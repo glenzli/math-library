@@ -34,8 +34,9 @@ async function loadFont(record, directory) {
 
 function outlinedLine(text, font, settings, width) {
   if (Array.isArray(settings.lines)) {
-    if (settings.lines.join(' ') !== text || !Number.isFinite(settings.lineGap) || settings.lineGap < 0) {
-      throw new Error('Cover lines must reproduce the title and have a nonnegative gap');
+    if (settings.lines.some((line) => typeof line !== 'string' || !line.trim())
+      || settings.lines.join(' ') !== text || !Number.isFinite(settings.lineGap) || settings.lineGap < 0) {
+      throw new Error('Cover lines must reproduce the text and have a nonnegative gap');
     }
     const lines = settings.lines.map((line, index) => outlinedLine(line, font, {
       ...settings, lines: undefined,
@@ -91,6 +92,32 @@ function outlinedLine(text, font, settings, width) {
   };
 }
 
+function artworkLayer(art, { width, height, artwork }) {
+  const source = `data:image/png;base64,${art.toString('base64')}`;
+  if (!artwork) return `<image x="0" y="0" width="${width}" height="${height}" href="${source}"/>`;
+
+  const { scale, top, background } = artwork;
+  if (!Number.isFinite(scale) || scale <= 0 || scale > 1 || !Number.isFinite(top)
+    || top < 0 || top + height * scale > height || !/^#[a-f\d]{6}$/iu.test(background)) {
+    throw new Error('Invalid cover artwork placement or background');
+  }
+  const artWidth = number(width * scale);
+  const artHeight = number(height * scale);
+  const x = number((width - artWidth) / 2);
+  const bounds = `x="${x}" y="${top}" width="${artWidth}" height="${artHeight}"`;
+  return `<defs>
+  <radialGradient id="paper-blend">
+    <stop offset="85%" stop-color="white"/>
+    <stop offset="100%" stop-color="white" stop-opacity="0"/>
+  </radialGradient>
+  <mask id="artwork-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="${width}" height="${height}">
+    <rect ${bounds} fill="url(#paper-blend)"/>
+  </mask>
+</defs>
+<rect width="${width}" height="${height}" fill="${background}"/>
+<image ${bounds} href="${source}" mask="url(#artwork-mask)"/>`;
+}
+
 async function prepareOutput(directory, inputs) {
   for (const file of inputs) {
     const relative = path.relative(directory, file);
@@ -142,7 +169,9 @@ async function main() {
   const layoutBytes = await readFile(layoutPath);
   const layout = JSON.parse(layoutBytes);
   if (layout.version !== 1 || layout.width !== 1024 || layout.height !== 1536) throw new Error('Unknown cover layout');
-  for (const [item, text] of [[layout.title, title], [layout.author, author]]) {
+  const creditLines = Array.isArray(layout.author.lines) ? layout.author.lines : null;
+  const coverAuthor = creditLines ? textField(creditLines.join(' '), 'cover credit') : author;
+  for (const [item, text] of [[layout.title, title], [layout.author, coverAuthor]]) {
     if (![item.fontSize, item.minFontSize, item.letterSpacing, item.maxWidth, item.baseline].every(Number.isFinite)
       || item.minFontSize <= 0 || item.fontSize < item.minFontSize || item.maxWidth <= 0 || item.maxWidth > layout.width
       || item.letterSpacing < 0 || item.baseline <= 0 || item.baseline >= layout.height || !/^#[a-f\d]{6}$/iu.test(item.fill)) {
@@ -166,8 +195,11 @@ async function main() {
     return record;
   });
   const fonts = await Promise.all(chosen.map((record) => loadFont(record, fontDirectory)));
-  const lines = [outlinedLine(title, fonts[0], layout.title, layout.width), outlinedLine(author, fonts[1], layout.author, layout.width)];
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${layout.width}" height="${layout.height}" viewBox="0 0 ${layout.width} ${layout.height}" role="img" aria-labelledby="cover-title cover-desc"><title id="cover-title">${xml(title)} — ${xml(author)}</title><desc id="cover-desc">${xml('镜头剖面与感光面的概念插画；书名和作者使用本地开源字体的字形轮廓合成。')}</desc><image x="0" y="0" width="${layout.width}" height="${layout.height}" href="data:image/png;base64,${art.toString('base64')}"/>${lines.map((line) => line.svg).join('')}</svg>\n`;
+  const lines = [
+    outlinedLine(title, fonts[0], layout.title, layout.width),
+    outlinedLine(coverAuthor, fonts[1], layout.author, layout.width)
+  ];
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${layout.width}" height="${layout.height}" viewBox="0 0 ${layout.width} ${layout.height}" role="img" aria-labelledby="cover-title cover-desc"><title id="cover-title">${xml(title)} — ${xml(author)}</title><desc id="cover-desc">${xml('镜头剖面与感光面的概念插画；书名和作者使用本地开源字体的字形轮廓合成。')}</desc>${artworkLayer(art, layout)}${lines.map((line) => line.svg).join('')}</svg>\n`;
   const options = { font: { loadSystemFonts: false, fontFiles: [] } };
   const png = new Resvg(svg, options).render().asPng();
   const thumbnail = new Resvg(svg, { ...options, fitTo: { mode: 'width', value: 192 } }).render().asPng();
@@ -175,6 +207,7 @@ async function main() {
   const output = { 'cover.svg': Buffer.from(svg), 'cover.png': png, 'cover-192.png': thumbnail };
   const report = {
     generator: 'photographic-imaging-science-cover', version: 1, title, author,
+    ...(creditLines && { creditLines }),
     width: layout.width, height: layout.height,
     source: {
       bookSha256: hash(bookBytes), artworkSha256: hash(art), layoutSha256: hash(layoutBytes),

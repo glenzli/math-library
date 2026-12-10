@@ -1,15 +1,15 @@
 # 封面源文件与排字
 
-本书已采用 V7 完整封面，文件位于 [assets/cover.png](../assets/cover.png)。
-插画为竖直镜头剖面与平面感光面。书名横排，作者名紧接下方，
-两行都用得意黑。文字取自 [book.json](../book.json)，由真实字形轮廓合成。
-[构建记录](published-build.json) 保存采用时的字体、输入和成品校验值。
+中文封面见 [assets/cover.png](../assets/cover.png)。书名横排于竖直镜头剖面和感光面上方，
+插画下方以 `[H]` 和 `[AI]` 分两行署名。排字使用得意黑字形轮廓。
+[book.json](../book.json) 保存书名和完整作者名单，封面版式中的 `author.lines` 定义印在
+图片上的署名。[构建记录](published-build.json) 保存字体、输入和成品校验值。
 
 ## 输入与构建
 
 - [artwork-vertical-v3.png](artwork-vertical-v3.png)：1024 × 1536 无字母版，保留原始图像字节。
 - [artwork-vertical-prompts.json](artwork-vertical-prompts.json)：Codex 内置 imagegen 的两轮完整提示词。
-- [cover-layout-horizontal-v7.json](cover-layout-horizontal-v7.json)：书名和作者名的字体、字号与位置。
+- [cover-layout-horizontal-v7.json](cover-layout-horizontal-v7.json)：中文版的插画比例、书名和署名。
 - [fonts](fonts/README.md)：外部字体的版本、来源和校验值，未附字体文件或许可副本。
 
 插画描绘镜头、光束与感光面的关系，属于封面概念图；定量光路和镜组处方见正文。
@@ -24,8 +24,8 @@ node build-cover.mjs --font-dir ../../../../storybook-co-editor/app/src/assets/f
 
 以上命令读取相邻的 Storybook Co-Editor 仓库已有字体；也可用 `--font-dir`
 指定另一目录，其中须有与清单校验值一致的 `SmileySans-Oblique.ttf.woff2`。
-书名为 124 px，基线位于 193 px；作者名为 37 px，基线位于 259 px。
-两行均横排居中，未增加底部署名。
+中文书名为 124 px，基线位于 230 px。插画缩至母版的 84%。两行署名均为 28 px，
+基线分别位于 1295 px 和 1342 px。
 
 输出位于 `out/candidate-horizontal-v7/`：
 
@@ -49,7 +49,7 @@ node build-cover.mjs --font-dir ../../../../storybook-co-editor/app/src/assets/f
 字体清单保留了 Noto 字体的来源和校验值。
 
 V4 的可选纵排使用 `direction: "vertical"`、`x`、`baseline` 与 `lineGap` 定位；
-当前 V7 使用横排，未启用这些选项。
+现行封面使用横排。
 
 ## 复现与发布
 
@@ -67,7 +67,8 @@ V4 的可选纵排使用 `direction: "vertical"`、`x`、`baseline` 与 `lineGap
 
 ## 英文版
 
-英文版沿用横排插画和 Smiley Sans Oblique。书名排两行，作者名放在书名下方。成品和构建记录在 locales/en，字体文件由同一份外部字体目录提供。
+英文版书名排两行，插画与底部署名采用相同的比例和位置。成品和构建记录位于
+`locales/en`，使用同一字体文件。
 
 ~~~bash
 node build-cover.mjs --font-dir ../../../../storybook-co-editor/app/src/assets/fonts/display --art artwork-vertical-v3.png --layout cover-layout-en.json --language en --out out/english

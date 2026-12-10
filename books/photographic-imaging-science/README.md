@@ -6,7 +6,7 @@
   <img src="assets/cover.png" alt="镜头剖面、光束与 CMOS 像素阵列" width="560">
 </p>
 
-作者与维护：Glen Li；与 AI 合作撰写、校核和修订。
+本书由 Glen Li、GPT 6 Astra、GPT 6.1 Sol 和 GPT 6.2 Sol 合著，由 Glen Li 维护。
 
 许可：[CC BY-NC-ND 4.0](../../LICENSE)。
 
