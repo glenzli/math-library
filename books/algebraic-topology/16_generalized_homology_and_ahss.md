@@ -1,0 +1,106 @@
+# 第十六章　广义同调与 Atiyah–Hirzebruch 谱序列
+
+实射影平面胞腔链中的乘 $2$，作用在整数和模 $2$ 系数上有不同结果。若系数改为一个在多个次数都具有同伦群的谱，每个胞腔会同时在若干总次数中作出贡献。这些贡献先按胞腔维数排列成表，然后由一系列微分和扩张决定过滤后的同调。有限 CW 复形为这个过程提供了可逐层核对的模型。
+
+## 16.1 谱系数与空间对
+
+给定谱 $E$ 和带基点空间 $X$，定义约化广义同调
+
+$$
+\widetilde E_n(X)=\pi_n(E\wedge\Sigma^\infty X)\qquad(n\in\mathbb Z).
+$$
+
+若原空间没有指定基点，可以加一个新的离散基点，记为 $X_+$，取 $E_n(X)=\widetilde E_n(X_+)$。对带基点的 CW 对 $(X,A)$，令 $E_n(X,A)=\widetilde E_n(X/A)$，这里 $A$ 含基点。
+
+**命题 16.1**　约化谱同调对带基点同伦不变，满足悬挂同构
+
+$$
+\widetilde E_{n+1}(\Sigma X)\cong\widetilde E_n(X)
+$$
+
+并且对 CW 对有长正合列
+
+$$
+\cdots\to\widetilde E_n(A)\to\widetilde E_n(X)\to E_n(X,A)
+\longrightarrow\widetilde E_{n-1}(A)\to\cdots.
+$$
+
+**证明**　在稳定范畴中悬挂可逆，同伦映射诱导同一态射；把一个球谱悬挂从源端向目标端移动便得到悬挂同构。对 CW 对，包含有同伦延拓性质，其同伦余纤维可取普通商 $X/A$，这是命题 14.6 的带基点版本。悬挂谱函子把带基点同伦余纤维序列送到谱的余纤维序列，再按外部输入 15.2 与 $E$ 作楔积并取同伦群，得到长正合列。
+
+在一只 $p$ 维球面上，公式化为 $\widetilde E_{p+q}(S^p)\cong\pi_q(E)$。因此每个 $p$ 胞腔在谱的每一个非零同伦次数 $q$ 都贡献一个候选项。与普通胞腔链不同，此时同一总次数允许来自多个不同胞腔维数。
+
+## 16.2 骨架过滤与谱序列
+
+**定理 16.2（有限 CW 复形的 AHSS）**　设 $X$ 为以一个 0 胞腔为基点的有限 CW 复形，$E$ 为谱。骨架过滤诱导一个谱序列，满足
+
+$$
+E^1_{p,q}=\widetilde E_{p+q}(X^p/X^{p-1}),\qquad
+E^2_{p,q}\cong\widetilde H_p(X;\pi_q E),\qquad
+d_r:E^r_{p,q}\to E^r_{p-r,q+r-1},
+$$
+
+其中约定 $X^{-1}=*$。对过滤
+
+$$
+F_p\widetilde E_n(X)=\operatorname{im}\big(\widetilde E_n(X^p)\to\widetilde E_n(X)\big),
+$$
+
+有 $E^\infty_{p,n-p}\cong F_p\widetilde E_n(X)/F_{p-1}\widetilde E_n(X)$。
+
+**证明**　用命题 16.1 的各相邻骨架长正合列代替命题 12.1 中的普通同调列，得到完全相同双次数的精确偶。因此微分、派生过程和有限过滤的收敛证明均可直接应用，即使 $q$ 可能为负。有限性限制的是 $p$ 的范围，所以每次微分向左走 $r$ 列时，充分大的 $r$ 必离开这一区间。
+
+坍缩前一层使同一层的每张特征圆盘边界变成共同的点，故 $X^p/X^{p-1}$ 是对应胞腔维数的球面楔。在 $p=0$ 时把已选基点作为楔点，其余顶点各贡献一只 $S^0$。有限楔在谱中给出有限直和，由悬挂同构，$E^1_{p,q}$ 正是约化胞腔链群在系数 $\pi_q E$ 下的版本。
+
+从连接态射再进入相对项的复合给出 $d_1$。在 CW 余纤维序列中，它由以下稳定映射诱导：
+
+$$
+\Sigma^\infty(X^p/X^{p-1})\longrightarrow
+\Sigma\Sigma^\infty X^{p-1}\longrightarrow
+\Sigma\Sigma^\infty(X^{p-1}/X^{p-2}).
+$$
+
+对一张有向的 $p$ 胞腔，取它的特征映射与边界限制，得到空间对 $(D^p,S^{p-1})\to(X^p,X^{p-1})$ 的映射。余纤维连接的自然性把这一项变成 $D^p/S^{p-1}\to\Sigma S^{p-1}$，后接附着映射的悬挂。按圆盘方向，前一箭头在顶次为 $+1$：圆盘可缩，其连接把圆盘相对生成元送到定向边界生成元。再从 $(p-1)$ 层的球面楔投到一个目标胞腔，便得到第七章的同维球面度数。对 $p\ge2$，球面度数 $a$ 在悬挂谱中仍是 $a$ 倍恒等，因此在 $\pi_q E$ 上乘 $a$。对 $p=1$，圆盘的两个定向端点给出终点减起点，若端点为基点则其约化项为零。这样 $E^1$ 的每一行和普通系数为 $\pi_q E$ 的约化胞腔链复形一致，取同调即得 $E^2$。有限过滤的稳定商由命题 12.1 的证明得到。
+
+特别地，当 $E=HA$ 时，只有 $q=0$ 一行可能非零。谱序列在 $E^2$ 稳定，每个总次数只有一个非零过滤商，于是 $\widetilde E_n(X)\cong\widetilde H_n(X;A)$。这在有限 CW 复形上验证了普通系数同调确是 Eilenberg–Mac Lane 谱的同调。对胞腔映射，骨架过滤与以上同一组连接态射相容；任意连续映射可通过胞腔逼近读出同样的自然性。
+
+## 16.3 在实射影平面和两胞腔空间上计算
+
+给 $\mathbb RP^2$ 取第七章的一顶点、一条边和一个面。对 $H\mathbb F_2$，约化谱序列只有 $q=0$ 一行；$E^1_{2,0}$ 与 $E^1_{1,0}$ 都为 $\mathbb F_2$，$d_1$ 为乘 $2$，即为零。所以 $E^2=E^\infty$，得到约化同调在 $1,2$ 次各为 $\mathbb F_2$，其余为零。改用 $H\mathbb Z$ 时，$d_1$ 成为整数上的乘 $2$，在次数 $2$ 的核为零，而在次数 $1$ 留下 $\mathbb Z/2$。高一维的模 $2$ 类是由系数变化在这条微分中产生的。
+
+进一步设 $P_m=S^1\cup_m D^2$，即第七章沿度数 $m\ge2$ 的映射附着 2 胞腔所得空间，以一个 0 胞腔为基点。取系数谱 $M_\ell$，$\ell\ge2$，即上一章的 Moore 谱。谱序列只有 $p=1,2$ 两列，在 $q<0$ 时为零。第零行的两个群是 $\mathbb Z/\ell$，$d_1:E^1_{2,0}\to E^1_{1,0}$ 为乘 $m$。从第 $2$ 页起，再无跨越两列以内的高次微分。
+
+在总次数一，唯一可能的项为
+
+$$
+E^\infty_{1,0}=\operatorname{coker}\big(m:\mathbb Z/\ell\to\mathbb Z/\ell\big)
+\cong\mathbb Z/\gcd(m,\ell).
+$$
+
+因此 $\widetilde{(M_\ell)}_1(P_m)$ 为该群。也可用 $S^1\xrightarrow{m}S^1\to P_m$ 的余纤维序列核对：$\widetilde{(M_\ell)}_1(S^1)=\pi_0(M_\ell)=\mathbb Z/\ell$，而 $\widetilde{(M_\ell)}_0(S^1)=\pi_{-1}(M_\ell)=0$，所以该次同调恰为乘 $m$ 的余核。这里不需要先算出 $M_\ell$ 的所有稳定同伦群，因为总次数一只涉及其第零次与负次。
+
+一个有两个过滤商的例子可取 $E=H\mathbb Z\vee\Sigma H\mathbb Z$，$X=T^2$，并用一顶点、两条边和一个面的分解。谱的系数在 $q=0,1$ 各为 $\mathbb Z$，所以 $E^1$ 只在 $p=1,2$ 的这两行非零，分别为 $\mathbb Z^2$ 和 $\mathbb Z$。环面的胞腔微分为零，得到相同的 $E^2$；由于只剩相邻两列，$r\ge2$ 的微分均为零。在总次数一和三各有一个过滤商，分别给出 $\mathbb Z^2$ 和 $\mathbb Z$。总次数二给出扩张
+
+$$
+0\longrightarrow\mathbb Z^2\longrightarrow\widetilde E_2(T^2)
+\longrightarrow\mathbb Z\longrightarrow0.
+$$
+
+左端来自 $(p,q)=(1,1)$，右端来自 $(2,0)$。选一个右端生成元的提升给出截面，因而 $\widetilde E_2(T^2)\cong\mathbb Z^3$。在这个例子里，系数谱本身的直和还提供一个复核：第二次群应是普通约化二次同调与一次同调的直和。
+
+从路径拼接到谱系数，贯穿这些计算的是同一个做法：取适合空间的局部、骨架或过滤模型，先算构成模型的项，再计算它们的粘合对不变量的影响。要进一步阅读稳定 $\infty$-范畴或凝聚谱，可以沿谱的余纤维、系数谱与有限过滤这三条线继续。 [Curio《范畴论》第 20 章](https://github.com/glenzli/curio/blob/0decbf8f465562ab9b288fe4ae53bd0e64c90e66/books/category-theory/20_stable_infinity_categories_and_spectra.md) · [Hatcher, *Spectral Sequences in Algebraic Topology*, §1.1, General Homology Theories](https://pi.math.cornell.edu/~hatcher/SSAT/SSch1.pdf#page=18)
+
+## 练习
+
+<div data-mb-exercise="generalized-sphere-shift">
+
+**练习 16.1**　对任意谱 $E$ 与整数 $n$，用胞腔谱序列计算 $\widetilde E_n(S^d)$，其中 $d\ge1$。用悬挂同构复核结果。
+
+</div>
+
+<div data-mb-exercise="generalized-moore-coprime">
+
+**练习 16.2**　若 $m$ 与 $\ell$ 互素，在 $P_m$ 的 $M_\ell$ 系数谱序列的 $q=0$ 行，$E^2_{1,0}$ 与 $E^2_{2,0}$ 分别是什么？由此能确定哪个最低的正次同调群？
+
+</div>
+
+[查看第十六章解答](SOLUTIONS.md#第十六章)

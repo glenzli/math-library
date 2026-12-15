@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "id": "arithmetic-tensor-geometry",
+  "title": "算术张量几何",
+  "description": "从张量限制与欧氏谱值出发，经双误差定理、数域传递和阿代尔比较进入周期与谱高度。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "volumes": [
+    { "id": "spectra", "title": "第一部分　张量谱与欧氏几何" },
+    { "id": "modular", "title": "第二部分　模比较与双误差" },
+    { "id": "adelic", "title": "第三部分　数域传递与阿代尔比较" },
+    { "id": "applications", "title": "第四部分　滤过、谱高度与应用" }
+  ],
+  "chapters": [
+    { "id": "contents", "file": "README.md", "title": "序与目录" },
+    { "id": "placed-tensors", "file": "01_placed_tensors.md", "volume": "spectra" },
+    { "id": "spectral-points", "file": "02_spectral_points.md", "volume": "spectra" },
+    { "id": "spectral-geometry", "file": "03_spectral_geometry.md", "volume": "spectra" },
+    { "id": "cut-rank-with-two-errors", "file": "cut_rank_with_two_errors.md", "volume": "modular" },
+    { "id": "modular-comparison", "file": "05_modular_comparison.md", "volume": "modular" },
+    { "id": "two-error-theorem", "file": "06_two_error_theorem.md", "volume": "modular" },
+    { "id": "flat-existence", "file": "07_flat_existence.md", "volume": "modular" },
+    { "id": "places-heights-trace", "file": "08_places_heights_trace.md", "volume": "adelic" },
+    { "id": "transfer", "file": "09_transfer.md", "volume": "adelic" },
+    { "id": "adelic-comparison", "file": "10_adelic_comparison.md", "volume": "adelic" },
+    { "id": "filtrations-and-periods", "file": "11_filtrations_and_periods.md", "volume": "applications" },
+    { "id": "joint-comparison-height", "file": "12_joint_comparison_height.md", "volume": "applications" },
+    { "id": "diophantine-applications", "file": "13_applications.md", "volume": "applications" },
+    { "id": "scored-exterior", "file": "14_scored_exterior.md", "volume": "applications" },
+    { "id": "solutions", "file": "SOLUTIONS.md" },
+    { "id": "sources", "file": "SOURCES.md" }
+  ]
+}

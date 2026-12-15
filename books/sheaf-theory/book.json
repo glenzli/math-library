@@ -1,0 +1,88 @@
+{
+  "formatVersion": 1,
+  "id": "sheaf-theory",
+  "title": "层论与层上同调",
+  "description": "从层的局部粘合出发，经导出全局截面和 Čech 计算，进入站点、下降与几何态射。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "readme",
+      "file": "README.md",
+      "title": "阅读入口"
+    },
+    {
+      "id": "presheaves-and-gluing",
+      "file": "01_presheaves_and_gluing.md",
+      "title": "第一章　预层、层与粘合"
+    },
+    {
+      "id": "stalks-and-etale-spaces",
+      "file": "02_stalks_and_etale_spaces.md",
+      "title": "第二章　茎、芽与层空间"
+    },
+    {
+      "id": "sheafification-and-abelian-sheaves",
+      "file": "03_sheafification_and_abelian_sheaves.md",
+      "title": "第三章　层化与阿贝尔群层"
+    },
+    {
+      "id": "direct-and-inverse-images",
+      "file": "04_direct_and_inverse_images.md",
+      "title": "第四章　推前、逆像与开嵌入"
+    },
+    {
+      "id": "ringed-spaces-tensor-and-line-bundles",
+      "file": "05_ringed_spaces_tensor_and_line_bundles.md",
+      "title": "第五章　环层、模层与线丛"
+    },
+    {
+      "id": "global-sections-and-derived-sections",
+      "file": "06_global_sections_and_derived_sections.md",
+      "title": "第六章　全局截面与导出全局截面"
+    },
+    {
+      "id": "acyclic-resolutions",
+      "file": "07_acyclic_resolutions.md",
+      "title": "第七章　松弛层与无环分解"
+    },
+    {
+      "id": "cech-complexes-and-comparison",
+      "file": "08_cech_complexes_and_comparison.md",
+      "title": "第八章　Čech 复形与比较"
+    },
+    {
+      "id": "derived-pushforward-and-leray",
+      "file": "09_derived_pushforward_and_leray.md",
+      "title": "第九章　导出推前与 Leray 谱序列"
+    },
+    {
+      "id": "affines-and-projective-line",
+      "file": "10_affines_and_projective_line.md",
+      "title": "第十章　仿射模层与射影直线"
+    },
+    {
+      "id": "grothendieck-sites",
+      "file": "11_grothendieck_sites.md",
+      "title": "第十一章　Grothendieck 站点"
+    },
+    {
+      "id": "descent-and-comparison",
+      "file": "12_descent_and_comparison.md",
+      "title": "第十二章　下降与站点比较"
+    },
+    {
+      "id": "geometric-morphisms-and-space-valued-descent",
+      "file": "13_geometric_morphisms_and_space_valued_descent.md",
+      "title": "第十三章　几何态射与空间值下降"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

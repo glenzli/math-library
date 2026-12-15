@@ -1,0 +1,28 @@
+{
+  "formatVersion": 1,
+  "id": "homological-algebra",
+  "title": "同调代数",
+  "description": "从正合列、链复形和分解出发，计算 Ext 与 Tor，进而学习谱序列、导出范畴、导出张量与逆极限。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "introduction", "file": "README.md" },
+    { "id": "abelian-categories-and-exact-sequences", "file": "01_abelian_categories_and_exact_sequences.md" },
+    { "id": "chain-complexes-and-chain-homotopy", "file": "02_chain_complexes_and_chain_homotopy.md" },
+    { "id": "shifts-mapping-cones-and-long-exact-sequences", "file": "03_shifts_mapping_cones_and_long_exact_sequences.md" },
+    { "id": "projective-and-injective-resolutions", "file": "04_projective_and_injective_resolutions.md" },
+    { "id": "derived-functors", "file": "05_derived_functors.md" },
+    { "id": "ext-and-extensions", "file": "06_ext_and_extensions.md" },
+    { "id": "tor-and-flat-resolutions", "file": "07_tor_and_flat_resolutions.md" },
+    { "id": "double-complexes-and-spectral-sequences", "file": "08_double_complexes_and_spectral_sequences.md" },
+    { "id": "homotopy-and-derived-categories", "file": "09_homotopy_and_derived_categories.md" },
+    { "id": "triangles-truncations-and-cohomology", "file": "10_triangles_truncations_and_cohomology.md" },
+    { "id": "derived-tensor-and-derived-hom", "file": "11_derived_tensor_and_derived_hom.md" },
+    { "id": "cyclic-groups-and-koszul-complexes", "file": "12_cyclic_groups_and_koszul_complexes.md" },
+    { "id": "unbounded-resolutions-and-derived-inverse-limits", "file": "13_unbounded_resolutions_and_derived_inverse_limits.md" },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

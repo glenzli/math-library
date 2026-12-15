@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "id": "algebraic-topology",
+  "title": "代数拓扑与同伦论",
+  "language": "zh-CN",
+  "description": "从基本群和胞腔计算出发，经纤维化、单纯集和稳定化进入谱与广义同调。",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "preface", "title": "代数拓扑与同伦论", "file": "README.md" },
+    { "id": "homotopy-and-deformation-retracts", "title": "同伦与变形收缩", "file": "01_homotopy_and_deformation_retracts.md" },
+    { "id": "fundamental-group-and-van-kampen", "title": "基本群与 van Kampen 定理", "file": "02_fundamental_group_and_van_kampen.md" },
+    { "id": "covering-spaces", "title": "覆盖空间", "file": "03_covering_spaces.md" },
+    { "id": "cw-complexes-and-cofibrations", "title": "CW 复形与余纤维化", "file": "04_cw_complexes_and_cofibrations.md" },
+    { "id": "singular-homology", "title": "奇异同调", "file": "05_singular_homology.md" },
+    { "id": "relative-homology-and-excision", "title": "相对同调与切除", "file": "06_relative_homology_and_excision.md" },
+    { "id": "cellular-homology", "title": "胞腔同调", "file": "07_cellular_homology.md" },
+    { "id": "cohomology-and-products", "title": "上同调、系数与杯积", "file": "08_cohomology_and_products.md" },
+    { "id": "orientation-and-duality", "title": "流形定向与对偶", "file": "09_orientation_and_duality.md" },
+    { "id": "higher-homotopy-and-fibrations", "title": "高阶同伦群与纤维列", "file": "10_higher_homotopy_and_fibrations.md" },
+    { "id": "whitehead-hurewicz-and-postnikov", "title": "Whitehead、Hurewicz 与 Postnikov 塔", "file": "11_whitehead_hurewicz_and_postnikov.md" },
+    { "id": "serre-spectral-sequence", "title": "纤维化的同调计算", "file": "12_serre_spectral_sequence.md" },
+    { "id": "simplicial-sets-and-realization", "title": "单纯集与几何实现", "file": "13_simplicial_sets_and_realization.md" },
+    { "id": "homotopy-limits-and-colimits", "title": "同伦拉回与同伦推出", "file": "14_homotopy_limits_and_colimits.md" },
+    { "id": "suspension-and-spectra", "title": "悬挂、稳定化与谱", "file": "15_suspension_and_spectra.md" },
+    { "id": "generalized-homology-and-ahss", "title": "广义同调与 Atiyah–Hirzebruch 谱序列", "file": "16_generalized_homology_and_ahss.md" },
+    { "id": "solutions", "title": "习题解答", "file": "SOLUTIONS.md" }
+  ]
+}

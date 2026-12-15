@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "id": "abstract-algebra",
+  "title": "抽象代数",
+  "description": "从群、环与域到模的张量、局部化与完备化。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    { "id": "contents", "file": "README.md" },
+    { "id": "groups-and-homomorphisms", "file": "01_groups_and_homomorphisms.md" },
+    { "id": "cosets-normal-subgroups-and-quotients", "file": "02_cosets_normal_subgroups_and_quotients.md" },
+    { "id": "group-actions-and-sylow", "file": "03_group_actions_and_sylow.md" },
+    { "id": "free-groups-and-presentations", "file": "04_free_groups_and_presentations.md" },
+    { "id": "rings-ideals-and-quotients", "file": "05_rings_ideals_and_quotients.md" },
+    { "id": "polynomials-and-factorization", "file": "06_polynomials_and_factorization.md" },
+    { "id": "field-extensions-and-finite-fields", "file": "07_field_extensions_and_finite_fields.md" },
+    { "id": "finite-galois-theory", "file": "08_finite_galois_theory.md" },
+    { "id": "modules-and-presentations", "file": "09_modules_and_presentations.md" },
+    { "id": "pid-modules-and-smith-normal-form", "file": "10_pid_modules_and_smith_normal_form.md" },
+    { "id": "hom-and-tensor-products", "file": "11_hom_and_tensor_products.md" },
+    { "id": "projective-injective-and-flat-modules", "file": "12_projective_injective_and_flat_modules.md" },
+    { "id": "localization-and-base-change", "file": "13_localization_and_base_change.md" },
+    { "id": "noetherian-rings-and-completion", "file": "14_noetherian_rings_and_completion.md" },
+    { "id": "group-algebras-and-representations", "file": "15_group_algebras_and_representations.md" },
+    { "id": "solutions", "file": "SOLUTIONS.md" }
+  ]
+}

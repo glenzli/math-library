@@ -21,6 +21,20 @@ Curio 收录我感兴趣、愿意长期研究，并与 AI 一起认真写成的�
   四卷中英双语教材，从凝聚集合、投射分解与 solid 张量讲到解析环、liquid 空间和复几何。
   附 175 道正文题、324 道编号附录题及题解。
 
+- [算术张量几何](books/arithmetic-tensor-geometry/)　从张量渐近谱、欧氏几何代价和双误差定理讲到数域传递、阿代尔比较、周期轨道与谱高度。
+
+### 数学基础教材
+
+五本基础教材共 71 章，附 211 道习题及逐题解答。
+
+- [点集拓扑](books/point-set-topology/README.md)　从度量、开集和商空间到紧空间、profinite 重建、Stone 对偶与 Gleason 投射覆盖。
+- [抽象代数](books/abstract-algebra/README.md)　从群、环、域到 Galois 对应、模的张量与局部化、完备化和群表示。
+- [同调代数](books/homological-algebra/README.md)　从正合列与链同伦到 Ext、Tor、谱序列、导出范畴与导出逆极限。
+- [层论与层上同调](books/sheaf-theory/README.md)　从限制与粘合到 Čech 比较、Leray 谱序列、射影直线的上同调、站点与下降。
+- [代数拓扑与同伦论](books/algebraic-topology/README.md)　从基本群、覆盖空间和同调计算到同伦纤维列、单纯集与稳定化。
+
+这五本与《范畴论》《凝聚数学讲义》之间的先修关系、证明范围与后续缺口见[系列写作与闭包方案](books/MATHEMATICS_FOUNDATIONS_PLAN.md)。
+
 ## 阅读与修订
 
 从各书的 README 进入目录，或用各书的 `book.json` 在 Markdown Book 中阅读。参考资料、
