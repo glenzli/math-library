@@ -1,6 +1,7 @@
 # Solutions to Lectures on Condensed Mathematics
 
-By Glen Li and GPT 6.2 Sol
+[H] Glen Li\
+[AI] GPT 6 Astra, 6.1 Sol, 6.2 Sol
 
 The chapter exercises are answered in each volume's solutions, in chapter order. Find appendix exercises by letter and exercise number. Longer solutions appear in the relevant volume.
 

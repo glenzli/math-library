@@ -1,6 +1,7 @@
 # Lectures on Condensed Mathematics, Volume II: Solid, Analytic, and Liquid Structures
 
-By Glen Li and GPT 6.2 Sol
+[H] Glen Li\
+[AI] GPT 6 Astra, 6.1 Sol, 6.2 Sol
 
 This volume studies how to extend Dirac combinations to measure objects and how the extension condition determines tensor products, base change, and pushforward. Integer-valued measures give solid modules. Specifying measures on a condensed base ring gives analytic modules. Controlled measures with real coefficients give liquid vector spaces. Each chapter states the hypotheses of an external input at its first use. The book develops the formal consequences and works through the examples. [Register of external inputs](D_precise_input_theorem_register.md)
 

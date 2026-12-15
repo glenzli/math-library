@@ -1,6 +1,7 @@
 # Category Theory: From Ordinary Categories to $\infty$-Categories
 
-Authors: Glen Li and GPT 6.2 Sol
+[H] Glen Li\
+[AI] GPT 6 Astra, 6.1 Sol, 6.2 Sol
 
 Starting with sets, posets, and presheaves, this book develops the Yoneda lemma, limits, adjunctions, and Kan extensions. It then uses quasi-categories to construct their higher-categorical counterparts. With these two strands in hand, readers can pursue questions in stable homotopy, geometry, algebra, or logic.
 

@@ -1,6 +1,7 @@
 # 第四卷习题解答
 
-作者：Glen Li 和 GPT 6.2 Sol
+[H] Glen Li\
+[AI] GPT 6 Astra, 6.1 Sol, 6.2 Sol
 
 本卷正文习题按题号排列。需要补查原定义或算例时，各节链接到对应章节。
 [全书题解入口与附录答案](../SOLUTIONS.md#卷四)

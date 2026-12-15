@@ -1,6 +1,7 @@
 # Theorem Index
 
-By Glen Li and GPT 6.2 Sol
+[H] Glen Li\
+[AI] GPT 6 Astra, 6.1 Sol, 6.2 Sol
 
 Follow the location links to the chapters or appendices. To check hypotheses, consult the constructions and external input theorems listed under dependencies.
 

@@ -1,6 +1,7 @@
 # Solutions to Volume I
 
-By Glen Li and GPT 6.2 Sol
+[H] Glen Li\
+[AI] GPT 6 Astra, 6.1 Sol, 6.2 Sol
 
 ## How to use these solutions
 

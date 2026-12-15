@@ -1,6 +1,7 @@
 # 凝聚数学讲义：第三卷
 
-作者：Glen Li 和 GPT 6.2 Sol\
+[H] Glen Li\
+[AI] GPT 6 Astra, 6.1 Sol, 6.2 Sol\
 状态：输入定理型严格教材稿
 副题：复几何与相干对偶
 

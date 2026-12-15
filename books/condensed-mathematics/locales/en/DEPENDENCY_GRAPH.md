@@ -1,6 +1,7 @@
 # Dependencies in Lectures on Condensed Mathematics
 
-By Glen Li and GPT 6.2 Sol
+[H] Glen Li\
+[AI] GPT 6 Astra, 6.1 Sol, 6.2 Sol
 
 This guide records proof dependencies across the four volumes and identifies the external theorems used by each result. The proofs themselves appear in the chapters and appendices.
 

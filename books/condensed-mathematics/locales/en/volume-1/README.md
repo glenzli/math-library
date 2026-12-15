@@ -1,6 +1,7 @@
 # Volume I — Foundations of Condensed Mathematics
 
-By Glen Li and GPT 6.2 Sol
+[H] Glen Li\
+[AI] GPT 6 Astra, 6.1 Sol, 6.2 Sol
 
 This volume starts with a convergent sequence, develops condensed sets and condensed abelian groups, and uses extremally disconnected test spaces to construct projective resolutions. The preface and Chapters 1–6 use compact spaces, the Hausdorff property, quotient topologies, contravariant functors, and finite limits. Chapters 7–11 require familiarity with free abelian groups, kernels and cokernels, chain complexes, and ordinary tensor products. Chapters 12–15 use basic derived categories and adjunctions. When introduced, these tools are accompanied by references to their use and proof dependencies.
 
