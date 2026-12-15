@@ -17,9 +17,13 @@ OpenAI 原稿及其形式化范围以下列仓库修订为准。纸面版的日�
   *Asymptotic spectra: theory, applications, and extensions*，2025 作者版
   定义 2.4、3.1 和定理 3.22。[作者版](https://www.math.ias.edu/~avi/PUBLICATIONS/Wigderson_Zuiddam_Final_2025.pdf)
 - David Bryant 与 Paul Tupper，*Diversities and the geometry of hypergraphs*，
-  均宽多样度及树上界的背景。更早的谱度量与共享标签给出 Haochen Zhou，
-  *Asymptotic spectral geometry and the complexity of tensors*，arXiv v3，
-  §3–4。[Zhou 原稿](https://arxiv.org/abs/2611.38525v3)
+  2014 年。Theorem 4 给树上界，Propositions 7、9 和 Example 10 给割多样度表示与均宽。
+  两位作者的讲稿把欧氏张量几何的相容性写成谱多样度的条件。
+  [2014 年论文](https://doi.org/10.46298/dmtcs.2080) ·
+  [讲稿](https://www.maths.otago.ac.nz/~dbryant/EuclideanTensorSlides.pdf)
+- Huanyi Zhou，*Asymptotic spectral geometry and the complexity of tensors*，
+  2026 年 11 月 28 日公开，12 月 7 日修订为 v3。§3–4 研究谱度量、共享标签、
+  辅助指标消去及三阶谱值区域。[Zhou 原稿](https://arxiv.org/abs/2611.38525v3)
 - Urs Lang 与 Viktor Schroeder，*Kirszbraun’s theorem and metric spaces
   of bounded curvature*，Geom. Funct. Anal. 7 (1997), 535–560。
   本书在第 6 章使用从欧氏子集到完备 CAT(0) 空间的保 Lipschitz 常数延拓，
@@ -30,42 +34,112 @@ OpenAI 原稿及其形式化范围以下列仓库修订为准。纸面版的日�
 
 - OpenAI，*Arithmetic tensor geometry*，12 月 11 日版。§2 给两种误差下的秩界。
   §5 给模限制、谱对偶与平坦问题。§§6–8 给高精度提升、边界通量和双误差界。
-  §§9–15 给缺失维数下的网络加速及控制器。§16 给多项式证书与跨处传递。
-  附录 A、B 给群码张量和评分外幂。纸面源码首页的成稿日期为 12 月 9 日。
+  §§9–15 的网络加速及控制器在第 7 章展开。§16 给多项式证书与跨处传递。
+  §17 将其用于重复区块矩阵积。附录 A、B 给群码张量和评分外幂。
+  纸面源码首页的成稿日期为 12 月 9 日。
   [原稿与源码位置](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026)
 - OpenAI，*Adelic comparison for tensors and Hodge filtrations*，12 月 11 日版。
-  §2 的阿代尔比较由初始高度估计、局部正则化、共享标签增益和同时选择给出。
-  该节末桥不等式联系 Frobenius 范数与算子范数。§§3–8 定义传输空间、过滤网格
-  及其能量，§9 给算术传输和同时选嵌入。
+  §§2.2–2.5 由分块比较、平面最小性和微观方格构造目标。随后用高度估计、
+  局部正则化、共享标签增益和同时选择给出阿代尔比较。§2.10 的桥不等式联系
+  Frobenius 范数与算子范数。§§3–7 构造呈示空间、能量及椭圆激活。
+  第十三章沿 §§8–9 证明扫掠守恒、霍奇网格、相邻型的能量估计、秩二校准、
+  两锚测量和算术传输，并展开体积集中如何给整张试验表选出同一对嵌入。
   [原稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf)
+- Christophe Cornut，*On Harder–Narasimhan filtrations and their compatibility with tensor products*，
+  2018 年，§2。有限长模格上的实滤过给出 CAT(0) 度量的先例，可与第十三章
+  由移位体积得到的距离公式对照。[论文](https://cml.centre-mersenne.org/item/CML_2018__10_2_3_0/)
+- Carlos T. Simpson，*Higgs bundles and local systems*，1992 年，§§2、4。
+  第十三章的水平估计使用其中的曲率计算与霍奇连接分解。
+  [论文](https://www.numdam.org/articles/10.1007/BF02699491/)
 - OpenAI，*Monodromy and algebraic relations among periods*，12 月 11 日版。
-  §6 的实际轨道估计和 §7 的周期轨道界为第 11 章的数论输入。§8 给三种实现的
+  §6 的实际轨道估计和 §7 的周期轨道界为第 14 章的数论输入。§8 给三种实现的
   相容呈示及横截旗的生成。
   [原稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf)
 - OpenAI，*Simultaneous adelic comparison and arithmetic tensor geometry*，
-  12 月 14 日版。开头同时比较定理、§2 的 Newton 截面和高度预算，与后段
-  的有限域频窗、Witt 高阶读数为第 12 章的输入。
+  12 月 14 日版。第 15 章使用开头同时比较定理和 §2 的 Newton 截面、
+  高度预算。第 16 章使用后段的有限域频窗和 Witt 高阶读数。
   [原稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf)
 - OpenAI，*Absolute spectral height inequalities on the projective line*，
   12 月 14 日版。§2 是绝对谱高度、共同槽、接触与两层模型，§3 是度量优化，
-  后段给校准、滤过体积和谱高度的推导。第 12 章独立算出单区间的局部权重最优。
+  后段给校准、滤过体积和谱高度的推导。第 17 章证明无穷处度量优化、单区间的
+  局部权重最优，并接上两个区间的常数计算。
   [原稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf)
 - Wojciech Banaszczyk，*New bounds in some transference theorems in the
   geometry of numbers*，Math. Ann. 296 (1993), 625–635，(2.2)。
   第 8 章使用格覆盖半径乘对偶格最短长至多维数的一半。
   [论文](https://doi.org/10.1007/BF01445125)
+- G. David Forney, Jr. 与 Mitchell D. Trott，*The dynamics of group codes:
+  state spaces, trellis diagrams, and canonical encoders*。第 10 章用切口两侧的
+  公共商表示状态，随后构造沿投影次序的群码实现。[群码论文](https://arxiv.org/abs/cs/0408038)
+- David Bryant 与 Paul Tupper，*Linear and sublinear diversities*，Theorems 5、7。
+  第 10 章把位置上的次线性函数表示成紧凸集的支撑函数，并用 Minkowski 和
+  表达分块后的上下界。[作者版](https://arxiv.org/abs/2412.07092v3)
+- Karl-Theodor Sturm，*Probability measures on metric spaces of nonpositive
+  curvature*，2003 年，§§4、6。第 11 章由方差不等式推导直线和势能平均
+  所需的等号条件。[作者版](https://www.iam.uni-bonn.de/fileadmin/WT/Inhalt/people/Karl-Theodor_Sturm/papers/paper41.pdf)
+
+## 应用原稿与算例
+
+- OpenAI，*Paths, trees, and grids separate Valiant’s hierarchy*，§§2–5。
+  第 18 章沿格网的支路证明超多项式下界。图族分类和边界模型可接着读原稿。
+  [原稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf)
+- OpenAI，*The abc conjecture*，§2、§§8–13。第 19 章从三个整数探针、
+  共同证书和有限障碍推出有反例的高度区间数。指定高度截止值使用
+  *Vojta’s conjecture and strong Bombieri–Lang* 的三标记射影线及附录 A。
+  [abc 原稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-abc-conjecture-December-11-2026/paper.pdf) ·
+  [Vojta 原稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf)
+- OpenAI，*The Erdős–Mollin–Walsh conjecture and gaps in powerful
+  progressions*，§§15–16。第 20 章从覆盖上的加权高度推出间隔界，并推导
+  理想格枚举的两个有限方程。配套材料附公差一、二的候选表、见证素数的
+  Pratt 证书及重新枚举入口。正文所引的有限搜索结论包括候选表的覆盖性。
+  [原稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf) ·
+  [枚举与验证材料](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/verification/computations/README.md)
+- OpenAI，*The extended Riemann hypothesis for Dedekind zeta functions*，
+  §§2–5。附录展开整数的 Vandermonde 预算、剩余标签与精确标签的区别、
+  高位插值，并用原稿两条界完成矛盾。Michael Rubinstein 发起的导读和
+  独立 Lean 复核日志给出另一条阅读路线。
+  [原稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf) ·
+  [导读与核验记录](https://www.math.uwaterloo.ca/~mrubinst/openai_erh/)
+- OpenAI，*An exponential bound for sunflowers*，第一部分。附录用字符和
+  复制引理、错配纠正递推和平面价证明固定花瓣数的界。第二部分改进底数对
+  花瓣数的依赖。
+  [原稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf)
 
 ## 正文的证明范围
 
-| 内容 | 正文承担的推导 | 进入证明的外部输入 |
+| 章节 | 书内推导 | 所用外部输入 |
 | --- | --- | --- |
-| 张量限制、渐近谱与欧氏均宽 | 局部构造、严格比较、换域、凸性、复制增量与平面均宽 | Strassen 的非严格半环对偶。高维三角形支撑函数稠密性 |
-| 双误差与模谱几何 | 切割秩界、模预序和对偶、固定块提升、终端高精度界、边界通量、格盒误差放大、模谱插点和升维矛盾 | 交叉刚性、Kirszbraun 延拓、升维的压缩和控制器构造 |
-| 域迹与算术传递 | 高度和覆盖的量化、证书截断与插值、无限处传递、有限处提升 | 经典数域和格论结论，及上述模谱平坦输入 |
-| 阿代尔比较 | 高度排斥的随机提升与迹、局部正则化、加性选择、共享位贡献、同时选择与比较不等式 | 最小模平坦与方格提取，群码的高斯切割公式 |
-| 霍奇滤过与周期 | 有限格精确性、读数条件熵、轨道的有理下降和超越次数推论 | 霍奇状态场及能量、算术传输与共同核 |
-| 同时比较、射影高度和应用 | 统一尺度律、两层读数优化、二次型细分。对截断计数、指数和完全幂的明确推论 | 绝对谱高度的全局体积比较与各应用所需的专门定理 |
-| 评分外幂 | 有限长度误差和两列逻辑分布公式 | 任意秩的极限识别 |
+| 1–3　张量限制、渐近谱与欧氏均宽 | 局部构造、严格比较、换域、凸性、复制增量、平面均宽 | Strassen 的非严格半环对偶，高维三角形支撑函数稠密性 |
+| 4–7　双误差与模谱几何 | 切割秩、模对偶、边界通量、格盒放大、插点与范数刚性。第 7 章证明有限换线式、六点收缩、端口图、负载减半、短地址置换、轨线接驳及控制器预算，并推出升维 | 移位交叉分解、Kirszbraun 延拓、CAT(0) 平行集分解及双调排序网络的层结构 |
+| 8–9　域迹与算术传递 | 高度和覆盖、证书截断与插值、无限处传递、有限处提升 | 数域格论的覆盖界，以及模谱平坦 |
+| 10　群码、带评分的外幂 | 高斯切割公式、沿段复制、有限长度误差、任意秩的最高权列基期望与固定因子的矩阵积证书 | 相容欧氏谱值与次线性函数的支撑函数表示。一般重复矩阵积的隐藏指标压缩见 ATG §17 |
+| 11–12　阿代尔比较 | 分块谱点比较、最小平面、微观方格与边界提取、局部正则化、同时选择与桥不等式 | 第 7 章的平坦存在、CAT(0) 重心及有理锥有限生成 |
+| 13　霍奇网格与传输 | 行对数体积、条件熵、扫掠与移位缺陷、热流延长、横截方格、水平能量、有限带分辨、柯西校准、交换与双外腿、体积集中、共同嵌入 | 呈示空间及分次、传输能量的解析构造与亚纯传输界、椭圆激活与 theta 试验场 |
+| 14　周期关系 | 有限共同核的秩损失、轨道下降与素数对数算例 | 实际轨道估计、横截旗的生成及共同推前测量 |
+| 15–16　同时比较与高阶读数 | 可数紧性、加权 Gauss 系数和 Newton 截面、Witt 乘法第二位、共同槽逐层消去与接触 | 统一尺度的局部函数轴，频窗饱和与普适 $p$ 进系数环 |
+| 17　射影线的绝对高度 | 两层核、度量优化、单区间权优化与常数计算 | 校准滤过体积、对称幂传递与全局绝对谱高度定理 |
+| 18　格网状态和 | VNP 表示、平衡切口、电路严格分离及定量下界 | 欧氏谱系统与平面格网的切边估计。额外的边界电路命题使用原稿的退化论证 |
+| 19　$abc$ | 整数探针预算、共同 jet 的线性代数、三类代表、隐藏标签的代价、反例区间与有效高度推论 | 辅助 Witt 多项式的全局存在、有限障碍与运输估计、三标记截断 Vojta 的有效版本 |
+| 20　强幂数 | 覆盖的高度与接触、任意公差下界、格点条件与两个截止值 | 加权绝对谱高度，理想格枚举的完整覆盖，Beal 定理 |
+| 附录　素数过剩、向日葵 | 行列式预算、高位插值、黎曼零点反证；等值测试的字母表无关界与向日葵的平面指数上界 | 素数过剩定理、全域阿代尔比较的剩余域形式、容许族上的算术上界、高位张量构造；第三、七章的欧氏谱系统 |
+
+## 全书证明的补写顺序
+
+第十四章与第十七章分属两条证明链。周期链依赖第十三章的同时传输；绝对谱高度链
+从第十五章的同时处律出发，经过第十六章的有限环与高阶读数，进入第十七章的全局比较。
+绝对谱高度及其加权版本随后用于第二十章。第十九章还需自身的共同证书和有限障碍。
+
+| 次序 | 可交付的证明 | 用来核对是否接通的结果 |
+| --- | --- | --- |
+| 1　[第十六章](witt_windows.md)与[第十七章](12_joint_comparison_height.md) | 先补第十七章实际使用的频窗饱和和共同槽容量。证明乘法树校准怎样选择同一层、辅助行如何进入滤过体积、对称幂如何将体积界转为全局高度。随后处理最优度量、非稳定权重及独立阶数。 | 从有限处的 $G_v$ 出发推出第 17.3 节的全局不等式，并在一套记号下导出第 20.2 节需要的加权版本。 |
+| 2　[第十三章](11_filtrations_and_periods.md)的解析基础 | 补云团 CAT(0) 空间与分次的构造、孔的正体积公式和椭圆 theta 比较场三处长引理。把能量的局部公式、圆盘比较和有限带极限贯通。 | 从第十二章的处泛函与呈示体积出发，得到二线种子及柯西泄漏界，再调用本章的网格和共同选择证明。 |
+| 3　[第十四章](period_orbits.md) | 先构造横截旗的生成和特殊化，再证明实际轨道估计、整轨道格指数界、线滤过的共同推前。整理成从第十三章至周期关系的独立证明链。 | 检查共同核论证的有理性、误差 $o(\ln k)$ 和各行共用嵌入三项，并导出周期轨道的维数下界。 |
+| 4　[第十九章](13_applications.md)与[第二十章](powerful_progressions.md) | 展开辅助 Witt 多项式的存在与零估计、有限障碍及运输，接上三标记截断高度。强幂数部分补齐加权特化的参数及枚举覆盖证明。 | 由已证的输入分别推出 $abc$ 的反例高度控制及指定目标的有效界、任意公差的强幂数间隔与公差一二的完整覆盖。 |
+| 5　其余基础及[进阶专题](advanced_topics.md) | 回查第 7 章借用的移位交叉分解、第 10 章的重复矩阵乘积、第 15 章统一尺度的局部函数轴。补清扩展黎曼假设使用的素数过剩、算术上界和高位张量构造。 | 正文各章的跨章调用有带假设的定理或引理；进阶专题各自标清它们从主线取得什么，并给一组贯穿到结论的算例。 |
+
+完成时逐条核对主定理的假设、量词和极限顺序，并从每个应用反查依赖链。
+原稿独有的结构性引理需要书内证明或有证明的附录。经典外部定理保留准确陈述和出处，
+再核对章节算例、练习及 Lean 对照是否与正文同版本。
 
 ## Lean 命题对照
 
@@ -78,4 +152,4 @@ OpenAI 原稿及其形式化范围以下列仓库修订为准。纸面版的日�
 | [385](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md) | Beal、Fermat 的目标与对应证明。Beal 所走的形式化证明与纸面证明不同。 |
 
 命题对照用于定位准确陈述。阅读时可由各页进一步进入 Comparator 目标、证明文件和
-核验配置。本书的证明范围以上一节的正文表为准。
+核验配置。本书的证明范围以正文证明表为准。

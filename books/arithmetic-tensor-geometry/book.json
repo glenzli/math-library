@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "arithmetic-tensor-geometry",
   "title": "算术张量几何",
-  "description": "从张量限制与欧氏谱值出发，经双误差定理、数域传递和阿代尔比较进入周期与谱高度。",
+  "description": "从张量谱、双误差与阿代尔比较到霍奇传输、绝对谱高度、格网电路与丢番图应用。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -12,7 +12,8 @@
     { "id": "spectra", "title": "第一部分　张量谱与欧氏几何" },
     { "id": "modular", "title": "第二部分　模比较与双误差" },
     { "id": "adelic", "title": "第三部分　数域传递与阿代尔比较" },
-    { "id": "applications", "title": "第四部分　滤过、谱高度与应用" }
+    { "id": "filtrations", "title": "第四部分　滤过、周期与绝对谱高度" },
+    { "id": "applications", "title": "第五部分　电路与数论应用" }
   ],
   "chapters": [
     { "id": "contents", "file": "README.md", "title": "序与目录" },
@@ -25,11 +26,18 @@
     { "id": "flat-existence", "file": "07_flat_existence.md", "volume": "modular" },
     { "id": "places-heights-trace", "file": "08_places_heights_trace.md", "volume": "adelic" },
     { "id": "transfer", "file": "09_transfer.md", "volume": "adelic" },
+    { "id": "scored-exterior", "file": "14_scored_exterior.md", "volume": "adelic" },
+    { "id": "adelic-square-extraction", "file": "adelic_square_extraction.md", "volume": "adelic" },
     { "id": "adelic-comparison", "file": "10_adelic_comparison.md", "volume": "adelic" },
-    { "id": "filtrations-and-periods", "file": "11_filtrations_and_periods.md", "volume": "applications" },
-    { "id": "joint-comparison-height", "file": "12_joint_comparison_height.md", "volume": "applications" },
+    { "id": "filtrations-and-periods", "file": "11_filtrations_and_periods.md", "volume": "filtrations" },
+    { "id": "period-orbits", "file": "period_orbits.md", "volume": "filtrations" },
+    { "id": "simultaneous-comparison", "file": "simultaneous_comparison.md", "volume": "filtrations" },
+    { "id": "witt-windows", "file": "witt_windows.md", "volume": "filtrations" },
+    { "id": "joint-comparison-height", "file": "12_joint_comparison_height.md", "volume": "filtrations" },
+    { "id": "grid-state-sums", "file": "grid_state_sums.md", "volume": "applications" },
     { "id": "diophantine-applications", "file": "13_applications.md", "volume": "applications" },
-    { "id": "scored-exterior", "file": "14_scored_exterior.md", "volume": "applications" },
+    { "id": "powerful-progressions", "file": "powerful_progressions.md", "volume": "applications" },
+    { "id": "advanced-topics", "file": "advanced_topics.md" },
     { "id": "solutions", "file": "SOLUTIONS.md" },
     { "id": "sources", "file": "SOURCES.md" }
   ]
