@@ -116,6 +116,28 @@ $$
 
 $P^\vee$ 仍有界且逐项有限生成投射，故本命题也把 $\mathbf R\underline{\operatorname{Hom}}(P,Z)$ 写成 $P^\vee\otimes_R^{\mathbf L}Z$。例如令 $S=\mathbb F_p$，前一节中 $S$ 的对偶由 $\mathbb Z\xrightarrow{-p}\mathbb Z$ 放在次数 $0,1$ 得到。与 $S$ 张量后微分为零，所以 $\mathbf R\underline{\operatorname{Hom}}_{\mathbb Z}(S,S)$ 在次数 $0,1$ 各为 $S$。这个结果和 $S\otimes_{\mathbb Z}^{\mathbf L}S$ 的两个次数相差一次平移，可从两个两项模型直接核对。
 
+## 11.6 导出 Hom 的换底
+
+**命题 11.6**　设 $R\to S$ 为交换含幺环的同态，$X$ 为完美 $R$-复形，$Y\in D^-(R)$。则有自然同构
+
+$$
+S\otimes_R^{\mathbf L}\mathbf R\underline{\operatorname{Hom}}_R(X,Y)
+\cong
+\mathbf R\underline{\operatorname{Hom}}_S(S\otimes_R^{\mathbf L}X,S\otimes_R^{\mathbf L}Y).
+$$
+
+**证明**　取 $X$ 的有界有限生成投射模型 $P$，取 $Y$ 的有界上方投射模型 $Q$。因 $P$ 有界，在每个总次数中，$\underline{\operatorname{Hom}}_R(P,Q)$ 只含有限多个 $\operatorname{Hom}_R(P^i,Q^j)$。每个这样的模是有限个 $Q^j$ 的直和项，所以投射。若 $P^i=0$ 对 $i<a$ 且 $Q^j=0$ 对 $j>b$，则 Hom 复形在 $b-a$ 次以上也为零。因此左侧可以直接用 $S\otimes_R\underline{\operatorname{Hom}}_R(P,Q)$ 计算。
+
+在复形上，定义换底映射为把 $s\otimes f$ 送到 $s'\otimes x\mapsto ss'\otimes f(x)$。它逐项尊重张量关系，并与第 11.1 节的 Hom 微分交换，因为 $S$ 集中在零次。若 $P^i$ 是有限自由模，换底后同一组基将此映射化为 $S\otimes_R(Q^j)^m\cong(S\otimes_RQ^j)^m$。对有限生成投射 $P^i$，利用它在有限自由模中的包含和投影限制到对应直和项，仍得同构。有限个分量可与张量交换，因此得到整个 Hom 复形的同构。右侧的 $S\otimes_RP$ 有界且逐项投射，$S\otimes_RQ$ 计算 $Y$ 的导出换底，所以它们的普通 Hom 复形正是右侧的一个模型。公式与链映射及链同伦相容，故给出所述自然同构。证毕。
+
+有限性可以用一个次数为零的例子检验。取 $R=\mathbb Z$、$S=\mathbb Q$，$X=\bigoplus_{n\ge1}\mathbb Z$，$Y=\mathbb Z$。$X$ 自由，换底也正合，故这次的导出比较直接化为
+
+$$
+\mathbb Q\otimes_{\mathbb Z}\prod_{n\ge1}\mathbb Z\longrightarrow\prod_{n\ge1}\mathbb Q .
+$$
+
+其像恰是有共同分母的有理数列。任一张量元素只用有限多个有理系数，可为它们通分。反过来，有共同分母 $d$ 的数列可写成 $d^{-1}\otimes(a_n)$。例如不存在被所有 $2^n$ 整除的非零整数，故 $(2^{-n})_{n\ge1}$ 不在像中。这里 Hom 产生的无限积已经足以使换底映射失去满射性。
+
 ## 练习
 
 [查看本章题解](SOLUTIONS.md#第十一章)

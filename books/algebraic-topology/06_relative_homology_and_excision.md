@@ -162,6 +162,20 @@ $$
 
 $k=0$ 时去掉原点后的空间仍非空，入映射在零次同调上满，因此相对群为零。唯一的非零局部群在次数 $n$ 上为 $\mathbb Z$。一个方向的选择，可以写成在连接同态下给出有向小球面生成元的那个局部类。
 
+## 6.4 悬挂同构与映射的度数
+
+取非空有限 CW 复形 $X$。把 $X\times[-1,1]$ 的两端分别压为顶点 $s_-,s_+$，得到非约化悬挂 $SX$。这是紧 Hausdorff 空间。原直积是紧 Hausdorff，两个被压缩的端面互不相交且闭，任两个等价类可取互不相交且饱和的开邻域。取 $U=SX\setminus\{s_-\}$、$V=SX\setminus\{s_+\}$。每块把高度线性推向留下的那个顶点，因而可缩。交叠是 $X\times(-1,1)$，沿高度方向收缩到赤道的 $X$。对有序覆盖 $(U,V)$ 取约化 Mayer–Vietoris 列，便有连接同构
+
+$$
+\partial_X:\widetilde H_{k+1}(SX;\mathbb Z)\xrightarrow{\ \cong\ }\widetilde H_k(X;\mathbb Z)\qquad(k\ge0).
+$$
+
+它与连续映射 $f:X\to Y$ 相容。$Sf$ 在悬挂坐标上按 $(x,t)\mapsto(f(x),t)$ 定义，逐块保持开覆盖，并在赤道上限制为 $f$。若 $u+v$ 是小闭链且两部分依次落在覆盖的两块里，连接态射由 $\partial u$ 给出。先作用 $Sf$ 得到的链满足 $\partial((Sf)_\#u)=(Sf)_\#(\partial u)$，这就是连接同构的自然性。
+
+若给 $X$ 选定顶点 $x_0$，还可以把 $A=\{[x_0,t]:-1\le t\le1\}$ 在 $SX$ 中压为一点，得到约化悬挂 $\Sigma X$。在 $SX$ 的胞腔分解中，两个顶点为零胞腔，$X$ 的每个开胞腔乘 $(-1,1)$ 给出提高一维的开胞腔。特征圆盘为旧圆盘乘区间，侧壁粘到较低维胞腔，顶部与底部粘到顶点。有限个圆盘与柱体给出的商拓扑就是悬挂拓扑。因此 $A$ 是由一条边和它的两端组成的子复形。把 $A$ 沿自身收缩到一个顶点，由同伦延拓性质把该收缩从 $\operatorname{id}_{SX}$ 延拓到 $SX$。末态在 $A$ 上恒定，故下降为 $s:\Sigma X\to SX$。若 $q:SX\to\Sigma X$ 为商映射，这给出 $sq\simeq\operatorname{id}_{SX}$。再将整个同伦后复合 $q$，每个时刻都把 $A$ 送到一点，故沿 $q\times\operatorname{id}_I$ 下降，给出 $qs\simeq\operatorname{id}_{\Sigma X}$。
+
+因此以 $\partial_X q_*^{-1}$ 也可把 $\widetilde H_{k+1}(\Sigma X)$ 识别为 $\widetilde H_k(X)$。商映射 $q$ 与保基点映射的悬挂交换，故这个识别仍然自然。对 $f:S^k\to S^k$，取 $k\ge1$，$f_*$ 在顶次同调上是乘 $\deg f$。自然性给出 $(\Sigma f)_*$ 乘同一个整数，于是悬挂保持度数。这一步将在第十一章中配合悬挂在同伦群上的稳定范围使用。
+
 ## 练习
 
 <div data-mb-exercise="relative-interval-ends">

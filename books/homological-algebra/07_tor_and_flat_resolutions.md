@@ -95,6 +95,45 @@ $$
 
 送 $[1]_n$ 到 $[1]_n$。下一个箭头在 $N$ 上乘 $n$，所以它的核是全部 $N$，正好由这一连接像给出。这里使用的坐标是固定左模分解所得的坐标，若改用右模分解，则按前面两个增广的比较转换生成元。
 
+## 7.5 同一份整数呈示的 Tor 与 Ext
+
+设 $M=\operatorname{coker} A$，$N=\mathbb Z/6$，取以下整数矩阵。
+
+$$
+A=\begin{pmatrix}2&4\\4&2\end{pmatrix},\qquad
+U=\begin{pmatrix}1&0\\2&-1\end{pmatrix},\qquad
+V=\begin{pmatrix}1&-2\\0&1\end{pmatrix},\qquad UAV=\operatorname{diag}(2,6).
+$$
+
+$U,V$ 的行列式分别为 $-1,1$，因而都是整数换基。$U$ 把 $M$ 识别为对角矩阵的余核 $\mathbb Z/2\oplus\mathbb Z/6$，同时原矩阵因两个对角项均非零而单射。因此 $Q_1=\mathbb Z^2\xrightarrow{A}Q_0=\mathbb Z^2$ 是 $M$ 的自由分解。张量复形的微分是模 $6$ 后的 $A$。在新坐标中两个分量分别乘 $2$ 和 $6$。写 $N[d]=\{x\in N:dx=0\}$，则
+
+$$
+\operatorname{Tor}_1^{\mathbb Z}(M,N)\cong N[2]\oplus N[6],\qquad
+M\otimes_{\mathbb Z}N\cong N/2N\oplus N/6N.
+$$
+
+一次循环的生成元在旧关系坐标中为 $V(3,0)^{\mathsf T}=(3,0)^{\mathsf T}$ 和 $V(0,1)^{\mathsf T}=(-2,1)^{\mathsf T}$，分别有阶 $2,6$。对短正合列 $0\to\mathbb Z\xrightarrow{\times6}\mathbb Z\to N\to0$ 应用 $Q_\bullet\otimes_{\mathbb Z}(-)$。在整数坐标提升这两个循环后，$A$ 分别把它们送到 $(6,12)^{\mathsf T}$ 和 $(0,-6)^{\mathsf T}$。除以 $6$ 并取在 $M$ 中的类，得到连接映射 $\operatorname{Tor}_1(M,N)\to M$ 的两个值，分别是 $[(1,2)^{\mathsf T}]$ 和 $[(0,-1)^{\mathsf T}]$。施加 $U$ 后正好是 $M\cong\mathbb Z/2\oplus\mathbb Z/6$ 的两个标准生成元。
+
+对同一份分解取 $\operatorname{Hom}_{\mathbb Z}(-,N)$。把泛函写成行向量，则上链微分是 $\mu\mapsto\mu A$。在新基中，零次泛函写成 $\mu U^{-1}$，一次泛函写成 $\lambda V$。两种写法确实相容，因为 $(\mu U^{-1})(UAV)=(\mu A)V$。所以
+
+$$
+\operatorname{Hom}_{\mathbb Z}(M,N)\cong N[2]\oplus N[6],\qquad
+\operatorname{Ext}^1_{\mathbb Z}(M,N)\cong N/2N\oplus N/6N.
+$$
+
+例如旧关系上的泛函 $(1,0)$ 在新基上取值 $(1,-2)$，代表 Ext 中的类 $([1]_{N/2N},[-2]_{N/6N})$。若给它加一个余边界 $\mu A$，在新基上增加的正是第一分量中 $2$ 的倍数和第二分量中 $6$ 的倍数，故此类保持。这里 Tor 记录张量后落入微分核的关系坐标，Ext 将关系上的泛函按来自生成元的限制取商。
+
+由第六章的推出公式，这个泛函 $\lambda=(1,0)$ 对应的扩张中项是 $(N\oplus Q_0)/\{(-\lambda(u),Au):u\in Q_1\}$。$N$ 的包含为单射，因为 $A$ 单射。到 $M$ 的箭头投影到 $Q_0$ 再取余核，且一旦第二坐标形如 $Au$，即可把对应类 $[(b,Au)]$ 写为 $[(b+\lambda(u),0)]$，所以核恰是 $N$。以 $f_1,f_2$ 记在新基下选的两个生成元的提升，关系为 $2f_1=\bar 1$ 和 $6f_2=\overline{-2}$，右端均在 $N$ 内。若扩张分裂，则 $M$ 中阶二的第一个生成元可以提升为阶二的元素。任一这种提升都形如 $f_1+b$，但其二倍 $\bar 1+2b$ 在 $\mathbb Z/6$ 中不会是零。故这个类对应一条不分裂的短正合列。
+
+**延伸算例（离散凝聚群）。** 给 $M,N$ 赋离散拓扑，以 $\underline{M},\underline{N}$ 表示相应的凝聚群，令 $R=\underline{\mathbb Z}$。《凝聚数学讲义》卷一命题 8.6 给出离散凝聚化的正合性与投射性，从而保证 $R^2\xrightarrow{A}R^2$ 仍是 $\underline M$ 的投射分解。其与 $\underline N$ 的张量微分仍是整数矩阵 $A$ 在 $\underline N^2$ 上的作用。凝聚化保持前面普通复形的核和余核，因而得到
+
+$$
+\operatorname{Tor}_1^R(\underline M,\underline N)
+  \cong\underline{N[2]\oplus N[6]}.
+$$
+
+这是凝聚群的同构。在紧 Hausdorff 测试空间 $T$ 上，右边取值于从 $T$ 到有限离散群 $N[2]\oplus N[6]$ 的连续映射。另一方面，凝聚阿贝尔群范畴中的 $\operatorname{Ext}^1_{\mathbf{CondAb}}(\underline M,\underline N)$ 是一个普通阿贝尔群，按同一命题由 $N=\underline N(*)$ 上的一次 Hom 余核算出，仍得 $N/2N\oplus N/6N$。这个转接用到了离散源、有限自由分解和单点取值的正合性。
+
 ## 练习
 
 [查看本章题解](SOLUTIONS.md#第七章)

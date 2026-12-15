@@ -6,7 +6,9 @@
 
 系列的长期目标是逐本完成当前数学教材的内容闭包。Curio 的五本基础教材与两本已有教材构成这轮依赖审查的起点。随机鹦鹉的相关书稿提供已定位的证明、例子和专题来源，在对应教材中核对实际使用范围。
 
-对每个已经写入的核心结论，沿正文用到的前提追到本章证明、系列中另一处可定位的证明，或注明版本、假设、来源和用途的外部输入。跨书复用时核对对象、系数、方差、大小条件和假设强度，尤其留意短正合、有限覆盖、查验茎与无界复形适用的范围。待用的结论先记录其调用位置。机械检查核对阅读入口、公式、编号和题解链接，内容审读核对证明、例子和适用条件。两者的记录沿用各书的审查文件。 [Curio 严格性标准](OET_RIGOR_STANDARD.md) · [《范畴论》终稿验收](category-theory/G_final_textbookization_audit.md)
+各册按自身的学科主线扩写，并写清开读需要的通用基础。正文实际使用的构造、关键证明和算例应在本书内连成可独立追读的论证。相同结果如果在两册各有用处，可以分别证明，并按各自的问题选择记号和例子。跨书链接用于并读和查考，采用深层输入的正文直接给出所用版本、假设与用途。
+
+审读每个核心结论时，沿正文的前提追到本书证明或明确列出的理论输入。本书声明的前置理论可引用其他书中可定位的证明。跨书采用结论时核对对象、系数、方差、大小条件和假设强度，尤其留意短正合、有限覆盖、查验茎与无界复形适用的范围。待用的结论先记录其调用位置。机械检查核对阅读入口、公式、编号和题解链接，内容审读核对证明、例子和适用条件。两者的记录沿用各书的审查文件。 [Curio 严格性标准](OET_RIGOR_STANDARD.md) · [《范畴论》终稿验收](category-theory/G_final_textbookization_audit.md)
 
 | 教材 | 当前正文与依赖入口 | 接下来要接上的理论 |
 | --- | --- | --- |
@@ -24,7 +26,7 @@
 | --- | --- | --- |
 | [代数拓扑的参数商映射](algebraic-topology/01_homotopy_and_deformation_retracts.md#13-商拓扑中的时间参数)和[凝聚数学的有限满覆盖](condensed-mathematics/volume-1/02_compact_hausdorff_and_profinite.md) | [积与商的泛性质](point-set-topology/03_subspaces_products_and_quotients.md) · [紧 Hausdorff 商映射](point-set-topology/06_compactness.md#64-从紧空间到-hausdorff-空间的商) | 参数区间的紧邻域、紧源到 Hausdorff 目标、覆盖族合并后的满射 |
 | [凝聚数学的极不连通测试空间](condensed-mathematics/volume-1/06_extremally_disconnected_spaces.md) | [有限商重建](point-set-topology/12_profinite_spaces_and_finite_quotients.md) · [Stone 对偶](point-set-topology/13_boolean_algebras_and_stone_duality.md) · [Gleason 覆盖](point-set-topology/14_extremal_disconnectedness_and_projective_covers.md) | 开闭基、投射提升的环境范畴与测试空间的大小层级 |
-| [极不连通测试站点的层比较](sheaf-theory/12_descent_and_comparison.md#123-稠密全子范畴上的比较) | [正则开代数与 Gleason 覆盖](point-set-topology/14_extremal_disconnectedness_and_projective_covers.md#143-正则开集与-gleason-覆盖) | 正则开代数及其超滤子空间取在同一宇宙，所得连续满射作为单个覆盖成员 |
+| [极不连通测试站点的层比较](sheaf-theory/12_descent_and_comparison.md#123-稠密全子范畴上的比较) | 层论独立构造[足以检查下降的超滤子覆盖](sheaf-theory/12_descent_and_comparison.md#124-极不连通测试对象为什么足够)，点集拓扑另外证明[不可约的 Gleason 覆盖](point-set-topology/14_extremal_disconnectedness_and_projective_covers.md#143-正则开集与-gleason-覆盖) | 两种超滤子空间均取在同一宇宙，层比较使用连续满射，覆盖的唯一性使用不可约性与投射性 |
 | [凝聚数学的 Ext](condensed-mathematics/volume-1/08_exactness_and_first_ext.md)与[派生张量](condensed-mathematics/volume-1/11_derived_tensor_and_tor.md) | [模的呈示](abstract-algebra/09_modules_and_presentations.md) · [张量–Hom](abstract-algebra/11_hom_and_tensor_products.md) · [导出张量与导出 Hom](homological-algebra/11_derived_tensor_and_derived_hom.md) | 凝聚模的投射或平坦对象、系数环、复形的次数和有界性 |
 | [层论的覆盖比较](sheaf-theory/08_cech_complexes_and_comparison.md)和[凝聚数学的射影直线例题](condensed-mathematics/volume-3/H_p1_line_bundle_cech_calculation.md) | [局部化与仿射模层](abstract-algebra/13_localization_and_base_change.md) · [射影直线的两图计算](sheaf-theory/10_affines_and_projective_line.md) | 基本开交叠的无环性、线丛的转移函数约定、代数与解析的比较定理 |
 | [Leray 谱序列](sheaf-theory/09_derived_pushforward_and_leray.md#92-两种过滤的总复形) | [滤过复形的翻页公式与收敛](homological-algebra/08_double_complexes_and_spectral_sequences.md#82-从滤过写出各页) | 把上链次数取负，将下降的列滤过重标为增滤过，再检查第一象限下每个总次数只有有限层 |
@@ -173,11 +175,25 @@
 
 **取材**　随机鹦鹉《同伦类型论与单值基础》里圆的计算采用类型论的 encode–decode，适合与本书的经典覆盖空间证明并读。《Motivic Homotopy and Six Functors》的带点稳定化和《Chromatic Homotopy Theory》的稳定谱章节提供后段衔接。经典拓扑证明从空间和链级构造展开。 [随机鹦鹉《同伦类型论与单值基础》第 11 章](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/homotopy-type-theory/11_fundamental_group_and_coverings.md) · [随机鹦鹉《Motivic Homotopy and Six Functors》附录 C](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/motivic-homotopy-six-functors/C_pointed_stabilization_and_symmetric_monoidal_spectra.md) · [随机鹦鹉《Chromatic Homotopy Theory》第 1 章](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/chromatic-homotopy-theory/01_stable_spectra_localization_and_bousfield_classes.md) · [《范畴论》第 20 章](category-theory/20_stable_infinity_categories_and_spectra.md)
 
-## 五本书完稿时的贯穿检验
+## 跨书算例
 
-1. **从拓扑到凝聚集合。** 由有限开闭分割重建测试空间，读出连续满射的商拓扑，用纤维积写出局部函数的粘合公式。对应点集拓扑末篇、层论末篇以及《凝聚数学讲义》卷一开头。
-2. **从模到凝聚同调代数。** 从整数矩阵给出的模呈示出发，算核、余核和张量，再选一项或两项投射分解，算出 Ext、Tor 与连接态射。对应抽象代数和同调代数，以及《凝聚数学讲义》卷一第 7–11 章。
-3. **从普通层到几何。** 由转移函数建立射影直线的线丛，证明所用覆盖满足比较条件，逐项算出上同调，把结果送入《凝聚数学讲义》卷三的对偶算例。
-4. **从空间到稳定对象。** 先用圆与球面解释路径空间和同伦纤维，再比较普通拉回与同伦拉回，最后给出一个能直接计算的谱的余纤维序列。对应代数拓扑第 13–16 章、《范畴论》第 17–20 章和《凝聚数学讲义》卷四。
+| 算例 | 可以沿正文逐步核对的内容 |
+| --- | --- |
+| Cantor 空间覆盖闭区间 | [两条二进展开何时同像](point-set-topology/12_profinite_spaces_and_finite_quotients.md#123-cantor-空间的两种读法) · [等化子如何识别可下降的函数](sheaf-theory/12_descent_and_comparison.md#122-紧-hausdorff-满覆盖上的连续映射) · [profinite 满射的截面反例及极不连通条件](point-set-topology/14_extremal_disconnectedness_and_projective_covers.md#142-极不连通与投射性) |
+| 同一个整数矩阵的普通与凝聚计算 | [保存 Smith 换基和余核生成元](abstract-algebra/10_pid_modules_and_smith_normal_form.md#103-结构定理和计算) · [算 Tor、Ext 与连接态射并转入离散凝聚群](homological-algebra/07_tor_and_flat_resolutions.md#75-同一份整数呈示的-tor-与-ext) · [离散源的比较假设](condensed-mathematics/volume-1/08_exactness_and_first_ext.md#85-与普通阿贝尔群的差异) |
+| 射影直线的线丛 | [用基本开交叠证明无环覆盖](sheaf-theory/10_affines_and_projective_line.md#104-仿射无环性) · [用 Laurent 系数计算上同调和配对](sheaf-theory/10_affines_and_projective_line.md#105-用两张仿射图计算线丛) · [凝聚数学中的对偶算例](condensed-mathematics/volume-3/H_p1_line_bundle_cech_calculation.md) |
+| 悬挂、球面度数与谱 | [用 Mayer–Vietoris 证明悬挂保持度数](algebraic-topology/06_relative_homology_and_excision.md#64-悬挂同构与映射的度数) · [结合 Freudenthal 辨认球面自映射](algebraic-topology/11_whitehead_hurewicz_and_postnikov.md#112-第一非零次数的-hurewicz-同态) · [用整数倍映射的余纤维计算 Moore 谱](algebraic-topology/15_suspension_and_spectra.md#153-余纤维和-moore-谱) |
+| 高斯整数在 $5$ 上的两个处 | [中国剩余定理](abstract-algebra/05_rings_ideals_and_quotients.md#54-中国剩余定理) · [独立计算两个素理想、逐级提升余数与迹整除](arithmetic-tensor-geometry/08_places_heights_trace.md#83-一个同时满足局部条件的乘数) · [有限处提升使用的同余条件](arithmetic-tensor-geometry/09_transfer.md#93-有限处提升与逐叶插值) |
+
+## 可以继续扩写的章内主题
+
+| 教材 | 接着可以做实的证明或计算 |
+| --- | --- |
+| 点集拓扑 | 用带序拓扑的序数区间 $[0,\omega_1]$ 说明不可数共尾性怎样改变序列和网的判据，明确比较局部基、紧致性及序列紧致性。 |
+| 抽象代数 | 由有限生成模的完备化正合性继续证明 Noether 局部环的完备化忠实平坦，并说明去掉局部条件时哪些结论仍适用。 |
+| 同调代数 | 在循环群的周期分解上使用带符号作用的系数，计算正奇数次的类及其与系数张量配对相容的杯积。 |
+| 层论与层上同调 | 用开嵌入比较导出推前的边界茎和实际纤维，追踪缺少基变换假设时局部上同调保留了哪些数据。 |
+| 代数拓扑与同伦论 | 从纤维丛在底空间特征圆盘上的平凡化出发，写出 Serre 谱序列首个链模型与局部系数边界。 |
+| 算术张量几何 | 用一个固定的多项式证书代入有限处传递，把素理想幂条件、系数分母和取迹后的整除估计算到同一实例中。 |
 
 泛函分析、测度理论、完整代数几何与复解析几何仍是各自的后续专题。这五本书提供其中反复使用的拓扑、代数、同调、层和同伦工具，并在已有两本书需要这些专题时给出可定位的入口。
