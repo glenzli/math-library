@@ -12,19 +12,68 @@ $$
 h^n(y,x)=a^{n-1}(y)+b^n(x).
 $$
 
-在第一分量上读零同伦方程，得到 $d_Ia=a d_Y$，所以 $a:Y\to I$ 是链映射。在第二分量上读该方程，得到 $f=-as+d_Ib+b d_X$，即 $-a$ 延拓了 $f$ 的同伦类。反之若 $a:Y\to I$ 满足 $as=d_Ib+b d_X$，则 $(y,x)\mapsto a(y)+b(x)$ 是从 $C(s)$ 到 $I$ 的链映射。它零同伦，限制回 $Y$ 便得 $a$ 零同伦。故前合成 $s$ 在 $\operatorname{Hom}_K(-,I)$ 上为双射。代入第九章的屋顶表示得 $\operatorname{Hom}_K(X,I)\cong\operatorname{Hom}_D(X,I)$。第十一章的 K-平坦定义也适用于无界复形，并仍给出张量保持拟同构的结论。用于计算的两种替代由以下存在定理提供。
+在第一分量上读零同伦方程，得到 $d_Ia=a d_Y$，所以 $a:Y\to I$ 是链映射。在第二分量上读该方程，得到 $f=-as+d_Ib+b d_X$，即 $-a$ 延拓了 $f$ 的同伦类。反之若 $a:Y\to I$ 满足 $as=d_Ib+b d_X$，则 $(y,x)\mapsto a(y)+b(x)$ 是从 $C(s)$ 到 $I$ 的链映射。它零同伦，限制回 $Y$ 便得 $a$ 零同伦。故前合成 $s$ 在 $\operatorname{Hom}_K(-,I)$ 上为双射。代入第九章的屋顶表示得 $\operatorname{Hom}_K(X,I)\cong\operatorname{Hom}_D(X,I)$。右端的内射替代可以在以下范畴中取得。
 
 **外部输入定理 13.2（无界 K-内射替代）**　若 $\mathcal A$ 为 Grothendieck 阿贝尔范畴，则任一复形 $X$ 有拟同构 $X\to I$，它逐次为单态射，$I$ 逐次内射且是 K-内射。存在定理还可给出对 $X$ 自然的选择。这里的 Grothendieck 条件包括小余积、滤过余极限正合以及一个生成元。 [Stacks Project，Theorem 19.12.6，Tag 079P](https://stacks.math.columbia.edu/tag/079P)
 
-**外部输入定理 13.3（无界 K-平坦替代）**　若 $R$ 为交换含幺环，则每个 $R$-模复形 $X$ 都有逐次满射的拟同构 $P\to X$，其中 $P$ 逐次平坦，并且 K-平坦。 [Stacks Project，Lemma 15.60.10，Tag 06Y4](https://stacks.math.columbia.edu/tag/06Y4)
-
 任意两个 K-内射替代在同伦范畴中可通过全忠实性比较。事实上，每个对象等价于某个这样的替代，而两个 K-内射对象之间的导出态射已由链同伦类算出。故可把任一加性函子逐次作用在 K-内射模型上，得到它的右导出。在层论中，对固定小环化站点上的模层，模层范畴具有 Grothendieck 性质，因而可用此输入为普通全局截面定义无界右导出。计算有界下方时，有界下方的内射分解已足够。 [Stacks Project，Cohomology of unbounded complexes，§21.19](https://stacks.math.columbia.edu/tag/07A5)
+
+在模范畴中也可以从源端替换无界复形。以下 $R$ 为交换含幺环。若从复形 $P$ 到任一无环复形的链映射都零同伦，称 $P$ 为 **K-投射**。为构造这种复形，可以按加入生成元的先后排序。称 $P$ **半自由**，若它有一个从 $P_{-1}=0$ 起的递增子复形序列 $P_j$，其并为 $P$。每步按分次模有分解 $P_j=P_{j-1}\oplus\bigoplus_e Re$，每个新生成元 $e$ 放在指定的次数，且 $d_Pe\in P_{j-1}$。最后这一条件使新生成元的微分可用前一步的数据定义。
+
+**定理 13.3（无界复形的半自由替代）**　每个 $R$-模上链复形 $X$ 都有逐次满射的拟同构 $\varepsilon:P\to X$，其中 $P$ 半自由。每个半自由复形都是 K-投射和 K-平坦的。
+
+**证明**　先对每个次数 $n$ 的每个闭元 $z\in Z^n(X)$，在 $P_0$ 中放一个 $n$ 次自由生成元 $e_z$，取 $de_z=0$，送到 $z$。再对每个 $x\in X^n$，在 $P_1$ 中加入 $n$ 次生成元 $u_x$，置 $du_x=e_{d_Xx}$ 并令 $\varepsilon(u_x)=x$。这给出了逐次满射，且每个上同调类已有闭代表的原像。
+
+从 $P_j$ 到 $P_{j+1}$，对每个 $j\ge1$、每个 $z\in Z^n(P_j)$ 及每个满足 $\varepsilon_j(z)=d_Xx$ 的 $x\in X^{n-1}$，加入 $n-1$ 次生成元 $v_{z,x}$，令 $dv_{z,x}=z$、$\varepsilon_{j+1}(v_{z,x})=x$。由于 $z$ 闭，新微分平方为零，指定的像也与微分相容。取并得到 $P$。若一个闭元 $z\in P$ 的像是边界，那么可取 $j\ge1$ 使 $z$ 已在 $P_j$ 中闭，便在下一层成为边界。因此 $H^n(\varepsilon)$ 单射，而 $P_0$ 中的闭代表已保证满射。
+
+给半自由复形 $P$ 到无环复形 $A$ 的链映射 $g$，沿 $P_j$ 归纳构造次数 $-1$ 的同伦 $h$。设 $h$ 已在 $P_{j-1}$ 上满足 $g=d_Ah+hd_P$。对新生成元 $e$，有
+
+$$
+d_A\bigl(g(e)-h(d_Pe)\bigr)=g(d_Pe)-d_Ah(d_Pe)=0,
+$$
+
+因为 $d_Pe$ 已在旧层且 $d_P^2e=0$。由 $A$ 无环，取 $h(e)$ 使 $d_Ah(e)=g(e)-h(d_Pe)$，再线性延拓。各层的同伦相容，因而在 $P$ 上给出零同伦，证明 K-投射性。
+
+每一层的短正合列 $0\to P_{j-1}\to P_j\to P_j/P_{j-1}\to0$ 逐次分裂，商复形是一族移位的 $R[0]$ 的直和。与无环复形 $A$ 作张量后仍有短正合列，右端是一族 $A$ 的移位的直和，故无环。由长正合列归纳得 $P_j\otimes_R A$ 无环。张量复形按直和总化，$P\otimes_R A$ 是这些复形的并，其中每个闭元都已在某一层闭且是边界。这证明 K-平坦性。证毕。
+
+给 $X$ 选这样的 $P$，就能用 $\underline{\operatorname{Hom}}_R(P,Y)$ 计算无界的 $\mathbf R\underline{\operatorname{Hom}}_R(X,Y)$。若 $A$ 无环，用第 11.1 节的上同调公式，有
+
+$$
+H^n\underline{\operatorname{Hom}}_R(P,A)
+=\operatorname{Hom}_{K(R)}(P,A[n])=0 .
+$$
+
+对拟同构 $s:Y\to Y'$，内部 Hom 逐分量与取锥相容。具体地，$\underline{\operatorname{Hom}}_R(P,C(s))$ 的第二分量是 $\underline{\operatorname{Hom}}_R(P,Y)[1]$，其微分恰带移位的负号。因此 $\underline{\operatorname{Hom}}_R(P,s)$ 的锥无环。特别地，若 $P'\to X$ 是另一份 K-投射替代，可用 $\operatorname{Hom}_{K(R)}(P,P')\to\operatorname{Hom}_{K(R)}(P,X)$ 的双射选比较映射。交换 $P,P'$ 可得反向比较，两个复合与各自的恒等映射在同伦范畴中有相同的像，所以互为同伦逆。若同时选取逐次内射的 K-内射替代 $Y\to I$，则
+
+$$
+\underline{\operatorname{Hom}}_R(P,Y)
+\longrightarrow \underline{\operatorname{Hom}}_R(P,I)
+\longleftarrow \underline{\operatorname{Hom}}_R(X,I)
+$$
+
+左箭头是刚证明的拟同构，右箭头用 K-内射性在每个移位上检验，也是拟同构。两种替代因此给出同一个导出 Hom。
+
+**算例（无上下界的复形）。** 令 $R=k[\epsilon]/(\epsilon^2)$，$k=R/(\epsilon)$，并令 $X^j=k$ 对所有 $j\in\mathbb Z$ 成立，取零微分。设 $Q$ 是 $k[0]$ 的自由分解，次数 $i\le0$ 各放一份 $R$，相邻非零项之间的微分乘 $\epsilon$，零次用商映射增广。相邻微分的核与像均为 $\epsilon R$，故 $Q\to k[0]$ 为拟同构。令
+
+$$
+P=\bigoplus_{j\in\mathbb Z} Q[-j] .
+$$
+
+每份 $Q[-j]$ 的最高次数为 $j$。先放入所有最高次数的生成元，再逐层放入比各自最高次数低一步、两步以及更低的生成元。微分总指向已加入的层，故 $P$ 半自由。直和逐坐标保持正合，所以 $P\to X$ 是拟同构。对目标 $k[0]$，内部 Hom 的第 $n$ 次是 $\operatorname{Hom}_R(P^{-n},k)$。其中 $P^{-n}$ 由所有 $j\ge -n$ 的移位各贡献一份 $R$，微分中的 $\epsilon$ 在 $k$ 上作用为零。于是
+
+$$
+H^n\mathbf R\underline{\operatorname{Hom}}_R(X,k[0])
+\cong\prod_{j\ge -n} k
+\qquad(n\in\mathbb Z).
+$$
+
+乘积来自对自由直和逐个指定泛函。普通复形 $\underline{\operatorname{Hom}}_R(X,k[0])$ 每次只有一份 $k$。
 
 无界导出张量可通过两侧 K-平坦替代的张量计算。K-平坦复形之间的拟同构在与另一份 K-平坦复形张量以后仍为拟同构。比较两份替代 $P,P'\to X$ 时，可取它们的逐次拉回再作 K-平坦替代。拉回到两边的箭头均逐次满射，核分别是 $P'\to X$、$P\to X$ 的核，它们因第三章的长正合列而无环。于是得到一份 K-平坦共同细化，并且任一导出屋顶也可先把中间对象换成这种替代。第九章的共同细化关系和第十一章的锥比较一起说明所得张量在导出范畴中独立于代表。对单侧保持 K-平坦的计算，另一侧可以直接用原复形。
 
 逐项自由这一条件在无界时有一个具体边界。令 $R=k[\epsilon]/(\epsilon^2)$，取每个次数都等于 $R$，每个微分都为乘 $\epsilon$ 的双向无限复形 $P$。它无环，因为相邻微分的核与像都是 $\epsilon R$。若它 K-平坦，则取 $Q\to k$ 的 K-平坦替代，$P\otimes_RQ$ 因 $Q$ 的性质无环，且 $P\otimes_RQ\to P\otimes_R k$ 因 $P$ 的性质为拟同构。可是后者复形每一项为 $k$ 且微分全零，矛盾。这给出逐项自由但非 K-平坦的无界例子。
 
-同一个 $P$ 还给出逐项内射但非 K-内射的例子。令 $\lambda:R\to k$ 取 $\epsilon$ 的系数。$R\to\operatorname{Hom}_k(R,k)$ 送 $x$ 到 $r\mapsto\lambda(rx)$，在基 $1,\epsilon$ 上的配对矩阵为 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$，故为同构，且与左 $R$-作用相容。后一个模内射，因为通过在 $1$ 上取值，从任意 $R$-模到它的同态对应于底层 $k$-线性泛函，而泛函可以沿向量空间包含延拓。所以 $P$ 逐项内射。若 $P$ 为 K-内射，无环 $P$ 的恒等态射应零同伦。每个同伦分量都是 $R$ 的自同态，$dh+hd$ 每一项的像均在 $\epsilon R$ 中，恒等态射却将 $1$ 送到 $1$，故这样的同伦不存在。
+同一个 $P$ 逐项内射。令 $\lambda:R\to k$ 取 $\epsilon$ 的系数。$R\to\operatorname{Hom}_k(R,k)$ 送 $x$ 到 $r\mapsto\lambda(rx)$，在基 $1,\epsilon$ 上的配对矩阵为 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$，故为同构，且与左 $R$-作用相容。后一个模内射，因为在 $1$ 上取值将从任意 $R$-模到它的同态对应到 $k$-线性泛函，而泛函可以沿向量空间包含延拓。若 $P$ 为 K-内射或 K-投射，无环 $P$ 的恒等态射应零同伦。每个同伦分量都是 $R$ 的自同态，$dh+hd$ 每一项的像均在 $\epsilon R$ 中，恒等态射却将 $1$ 送到 $1$，故这样的同伦不存在。
 
 ## 13.2 可数逆系统的两项计算
 
@@ -143,5 +192,11 @@ $$
 <div data-mb-exercise="ha-unbounded-3">
 
 **练习 13.3**　把整数乘二塔的每个 $\mathbb Z$ 放在复形次数零。用定理 13.6 求其导出逆极限的全部上同调。
+
+</div>
+
+<div data-mb-exercise="ha-semifree-unbounded-hom">
+
+**练习 13.4**　令 $\ell$ 为素数，上链复形 $X$ 在每个整数次数都有一份 $\mathbb Z/\ell$，微分为零。用 $\mathbb Z\xrightarrow{\ell}\mathbb Z$ 的移位直和构造 $X$ 的半自由替代，计算 $\mathbf R\underline{\operatorname{Hom}}_{\mathbb Z}(X,(\mathbb Z/\ell)[0])$ 的各次上同调。
 
 </div>

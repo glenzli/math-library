@@ -18,6 +18,28 @@
 
 例取 $R=k[t]_{(t)}$，$M=k(t)$。乘 $t$ 在 $M$ 上可逆，所以 $tM=M$，但 $M\ne0$。对任意有限个候选生成元，可找 $N\ge0$ 使它们都在 $t^{-N}R$ 中，因为各分母只需分出有限次 $t$ 幂，余因子在 $R$ 中可逆。这些元素生成的子模也留在 $t^{-N}R$ 内，达不到 $t^{-(N+1)}$。这正是去掉有限生成假设时引理会失效的情形。
 
+**命题（有限呈示、平坦性与局部基）。** 设 $R$ 为交换环，$M$ 为 $R$-模。以下条件等价。
+
+1. $M$ 有限生成且投射。
+2. $M$ 有限呈示且平坦。
+3. 对每个素理想 $\mathfrak p$，存在 $f\notin\mathfrak p$ 使 $M_f$ 为有限秩自由 $R_f$-模。
+
+在第三个条件中，所取局部基在 $\mathfrak p$ 处的秩为 $\dim_{\kappa(\mathfrak p)} M_{\mathfrak p}/\mathfrak pM_{\mathfrak p}$，其中 $\kappa(\mathfrak p)=R_{\mathfrak p}/\mathfrak pR_{\mathfrak p}$。
+
+**证明。** 若 $M$ 有限生成且投射，则有限自由满射 $R^r\to M$ 具有截面。其核是 $R^r$ 的直和项，由标准基在该项上的投影生成，故 $M$ 有限呈示。第十二章已经证明投射模平坦。
+
+从第二个条件推出第三个条件，先在局部环 $(R,\mathfrak m)$ 上证明。取 $M/\mathfrak mM$ 的一组基，提升到 $M$。由 Nakayama 引理，这些提升给出满射 $R^r\to M$。记其核为 $K$。第 9.2 节说明有限呈示的条件与有限生成元的选择无关，故 $K$ 有限生成。由基的选择，$R^r/\mathfrak mR^r\to M/\mathfrak mM$ 是同构，因而 $K\subseteq\mathfrak mR^r$。
+
+现在证明 $K\cap\mathfrak mR^r=\mathfrak mK$。给定交中的元素 $x$，在 $\mathfrak m\otimes_R R^r$ 中取一个乘法像为 $x$ 的代表 $y$。$y$ 在 $\mathfrak m\otimes_R M$ 中的像映到 $M$ 的零元。由 $M$ 平坦，$\mathfrak m\otimes_R M\to R\otimes_R M\cong M$ 单射，故这个像为零。张量的右正合性使 $y$ 来自 $\mathfrak m\otimes_R K$，再取乘法像便得 $x\in\mathfrak mK$。反向包含由乘法直接给出。于是 $K=\mathfrak m K$，再用 Nakayama 得 $K=0$。原来的任一组提升因此已是自由基。
+
+对一般 $R$，先在 $R_{\mathfrak p}$ 上应用刚证明的结论。有限呈示由局部化正合性保持。平坦性也保持，因为对任意 $R_{\mathfrak p}$-模 $N$，$N\otimes_{R_{\mathfrak p}}M_{\mathfrak p}\cong N\otimes_R M$，分母可以移到 $N$ 上。把 $M_{\mathfrak p}$ 的有限基逐个写成分式，并用各自的分母乘回去，得到仍是基的一组元素的像。用这些分子定义 $\phi:R^r\to M$。其余核有限生成且在 $\mathfrak p$ 处局部化为零，故存在 $s\notin\mathfrak p$ 同时消去余核的有限个生成元，得到满射 $\phi_s$。$M_s$ 有限呈示，故 $\ker\phi_s$ 有限生成，又因 $\phi_{\mathfrak p}$ 为同构，该核在 $\mathfrak p$ 处变为零。对其有限个生成元再取分母的共同乘积 $t\notin\mathfrak p$ 消去它们，便有 $\phi_{st}$ 为同构。取 $f=st$ 即得第三个条件。秩可对局部基模去 $\mathfrak pR_{\mathfrak p}$ 读取。
+
+最后，设 $M$ 满足第三个条件。各条基本开集所用的 $f$ 生成单位理想，否则某个极大理想会漏在覆盖之外。从 $1$ 的有限线性组合表示中取出有限覆盖 $D(f_1),\ldots,D(f_m)$。把每个 $M_{f_i}$ 的有限基的分子收在一起，得到 $M$ 的一个有限生成子模。对应商在每个 $f_i$ 处为零，因而在所有极大理想处为零，由第 13.4 节就是零模。于是有有限自由满射 $p:R^a\to M$。$p_{f_i}$ 的目标自由，故有截面 $s_i$。局部化后的核由自由模标准基到该核的投影生成。再次把这些局部生成元的分子收集起来，并用第 13.4 节检验商为零，可知 $\ker p$ 有限生成，所以 $M$ 有限呈示。
+
+对有限呈示的 $M$，从一组有限呈示可把 $\operatorname{Hom}_R(M,N)$ 写成两个 $N$ 的有限幂之间的核。局部化保持这个核，因而 $\operatorname{Hom}_R(M,N)_{f_i}\cong\operatorname{Hom}_{R_{f_i}}(M_{f_i},N_{f_i})$。把 $s_i$ 写成 $u_i/f_i^{d_i}$，其中 $u_i:M\to R^a$。等式 $p_{f_i}s_i=\operatorname{id}_{M_{f_i}}$ 说明在 $\operatorname{Hom}_R(M,M)$ 中再乘一个 $f_i$ 的幂就能消去 $pu_i-f_i^{d_i}\operatorname{id}_M$。于是有 $v_i:M\to R^a$ 与整数 $n_i\ge0$ 使 $pv_i=f_i^{n_i}\operatorname{id}_M$。由于 $D(f_i^{n_i})$ 仍覆盖，取 $c_i\in R$ 使 $\sum_i c_i f_i^{n_i}=1$。则 $\sum_i c_i v_i$ 是 $p$ 的截面，故 $M$ 有限生成且投射。零环时只有零模，三条条件也都成立。证毕。
+
+例取 $R=k\times k$，令 $e=(1,0)$、$M=Re$。由 $R=Re\oplus R(1-e)$，$M$ 投射且平坦。呈示 $R\xrightarrow{1-e}R\to M\to0$ 说明它有限呈示。在基本开集 $D(e)$ 上，$e$ 成为 $1$，$M_e=R_e\cong k$，秩为一。在 $D(1-e)$ 上，$e$ 变为零，$M_{1-e}=0$，秩为零。两个基本开集覆盖 $\operatorname{Spec}R$。若全局存在一组自由基，它在两处局部化应给出同一个秩，所以这里的局部基无法拼成全局基。
+
 ## 14.3 Artin–Rees 引理
 
 设 $R$ Noether、$I$ 理想、$M$ 有限生成、$N\subseteq M$。有 $c\ge0$ 使对 $n\ge c$，

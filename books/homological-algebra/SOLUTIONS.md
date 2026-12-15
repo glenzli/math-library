@@ -322,3 +322,9 @@ $$
 **解答 13.3**　每层只有零次的上同调 $\mathbb Z$。在次数零，Milnor 短正合列的左端为零，右端是整数乘二塔的逆极限，也为零。在次数一，右端为零，而左端是该塔的 $R^1\varprojlim=\mathbb Z_2/\mathbb Z$。其余次数两端均为零。因此导出逆极限唯一可能非零的上同调位于次数一，且等于这个商。
 
 </div>
+
+<div data-mb-solution="ha-semifree-unbounded-hom-solution" data-mb-for="ha-semifree-unbounded-hom">
+
+**解答 13.4**　对每个 $j\in\mathbb Z$，将两项分解 $Q_j$ 放在 $j-1,j$ 次，在 $j$ 次取商映射到 $X^j$。令 $P=\bigoplus_j Q_j$。先加入各份 $Q_j$ 的 $j$ 次生成元，再加入各份的 $j-1$ 次生成元，得到半自由过滤。每份 $Q_j$ 仅在 $j$ 次有上同调 $\mathbb Z/\ell$，故直和到 $X$ 的映射为拟同构。内部 Hom 的第 $n$ 次在 $P^{-n}$ 上取值。这个模由 $Q_{-n}$ 的末项与 $Q_{1-n}$ 的首项各贡献一份 $\mathbb Z$，所以 Hom 的各次项为 $(\mathbb Z/\ell)^2$。其微分由乘 $\ell$ 的箭头诱导，在目标中为零。因此每次上同调均为 $(\mathbb Z/\ell)^2$。
+
+</div>

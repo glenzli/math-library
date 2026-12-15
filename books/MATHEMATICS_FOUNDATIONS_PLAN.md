@@ -1,6 +1,6 @@
 # Curio 五本数学基础教材写作方案
 
-这五本书各自建立一门学科的主干，也给《范畴论》和《凝聚数学讲义》提供可回查的先修。点集拓扑与抽象代数从本科入门写起，同调代数与层论写到能独立构造和计算有界情形下的导出函子，代数拓扑从基本群和奇异同调写到稳定同伦的入口。以下章目对应已写的 71 章，深度说明列出各册承担的证明和留给后续教材的理论。
+这五本书各自建立一门学科的主干，也给《范畴论》和《凝聚数学讲义》提供可回查的先修。点集拓扑与抽象代数从本科入门写起。同调代数构造有界导出函子和普通模的无界半自由替代，层论从茎与层化推进到站点比较和空间值下降。代数拓扑从基本群和奇异同调写到稳定同伦的入口。以下章目对应已写的 71 章，深度说明列出各册承担的证明和留给后续教材的理论。
 
 ## 数学教材的闭包目标
 
@@ -27,11 +27,14 @@
 | [代数拓扑的参数商映射](algebraic-topology/01_homotopy_and_deformation_retracts.md#13-商拓扑中的时间参数)和[凝聚数学的有限满覆盖](condensed-mathematics/volume-1/02_compact_hausdorff_and_profinite.md) | [积与商的泛性质](point-set-topology/03_subspaces_products_and_quotients.md) · [紧 Hausdorff 商映射](point-set-topology/06_compactness.md#64-从紧空间到-hausdorff-空间的商) | 参数区间的紧邻域、紧源到 Hausdorff 目标、覆盖族合并后的满射 |
 | [凝聚数学的极不连通测试空间](condensed-mathematics/volume-1/06_extremally_disconnected_spaces.md) | [有限商重建](point-set-topology/12_profinite_spaces_and_finite_quotients.md) · [Stone 对偶](point-set-topology/13_boolean_algebras_and_stone_duality.md) · [Gleason 覆盖](point-set-topology/14_extremal_disconnectedness_and_projective_covers.md) | 开闭基、投射提升的环境范畴与测试空间的大小层级 |
 | [极不连通测试站点的层比较](sheaf-theory/12_descent_and_comparison.md#123-稠密全子范畴上的比较) | 层论独立构造[足以检查下降的超滤子覆盖](sheaf-theory/12_descent_and_comparison.md#124-极不连通测试对象为什么足够)，点集拓扑另外证明[不可约的 Gleason 覆盖](point-set-topology/14_extremal_disconnectedness_and_projective_covers.md#143-正则开集与-gleason-覆盖) | 两种超滤子空间均取在同一宇宙，层比较使用连续满射，覆盖的唯一性使用不可约性与投射性 |
+| [凝聚阿贝尔群的正合性](condensed-mathematics/volume-1/08_exactness_and_first_ext.md) | [局部提升、分割覆盖与极不连通取值的正合性](sheaf-theory/12_descent_and_comparison.md#124-极不连通测试对象为什么足够) | 先算层余核与像，再用有限联合满射及其在极不连通值域上的截面 |
 | [凝聚数学的 Ext](condensed-mathematics/volume-1/08_exactness_and_first_ext.md)与[派生张量](condensed-mathematics/volume-1/11_derived_tensor_and_tor.md) | [模的呈示](abstract-algebra/09_modules_and_presentations.md) · [张量–Hom](abstract-algebra/11_hom_and_tensor_products.md) · [导出张量与导出 Hom](homological-algebra/11_derived_tensor_and_derived_hom.md) | 凝聚模的投射或平坦对象、系数环、复形的次数和有界性 |
-| [层论的覆盖比较](sheaf-theory/08_cech_complexes_and_comparison.md)和[凝聚数学的射影直线例题](condensed-mathematics/volume-3/H_p1_line_bundle_cech_calculation.md) | [局部化与仿射模层](abstract-algebra/13_localization_and_base_change.md) · [射影直线的两图计算](sheaf-theory/10_affines_and_projective_line.md) | 基本开交叠的无环性、线丛的转移函数约定、代数与解析的比较定理 |
+| [模的无界导出 Hom](homological-algebra/13_unbounded_resolutions_and_derived_inverse_limits.md#131-无界替代所保证的性质) | 按层加入循环、提升元和关系，构造 K-投射且 K-平坦的源替代，再与 K-内射目标比较 | 源端构造用于普通环上的模。换到一般阿贝尔范畴时核对 K-内射存在性的假设 |
+| [层论的覆盖比较](sheaf-theory/08_cech_complexes_and_comparison.md)和[凝聚数学的射影直线例题](condensed-mathematics/volume-3/H_p1_line_bundle_cech_calculation.md) | [局部化](abstract-algebra/13_localization_and_base_change.md) · [有限投射模与局部基](abstract-algebra/14_noetherian_rings_and_completion.md#142-nakayama-引理) · [射影直线的两图计算](sheaf-theory/10_affines_and_projective_line.md) | 基本开交叠的无环性、线丛的转移函数约定、代数与解析的比较定理 |
 | [Leray 谱序列](sheaf-theory/09_derived_pushforward_and_leray.md#92-两种过滤的总复形) | [滤过复形的翻页公式与收敛](homological-algebra/08_double_complexes_and_spectral_sequences.md#82-从滤过写出各页) | 把上链次数取负，将下降的列滤过重标为增滤过，再检查第一象限下每个总次数只有有限层 |
 | [Whitehead、Hurewicz 与 Postnikov 截断](algebraic-topology/11_whitehead_hurewicz_and_postnikov.md) | [胞腔逼近](algebraic-topology/04_cw_complexes_and_cofibrations.md#43-胞腔映射与逼近) | 用相对逼近保持两端与基点线，比较同伦的定义域维数与第一个新胞腔的维数 |
 | [范畴论的拟范畴](category-theory/17_simplicial_sets_and_quasicategories.md)与[谱](category-theory/20_stable_infinity_categories_and_spectra.md) | [单纯集与实现](algebraic-topology/13_simplicial_sets_and_realization.md) · [悬挂与谱](algebraic-topology/15_suspension_and_spectra.md) | 普通 nerve、空间模型和拟范畴各自的等价关系，稳定化所用的连接度与系数 |
+| [高阶 topos](category-theory/21_higher_topos_theory.md)与[超完备凝聚谱](condensed-mathematics/volume-4/08_catalogue_and_open_problems.md) | [Čech 下降、逐级匹配与有限超覆盖算例](sheaf-theory/13_geometric_morphisms_and_space_valued_descent.md#134-空间值截面的下降条件) | 每一级的局部填充、离散取值的等化子、空间与谱取值的余单纯极限 |
 
 ## 读者起点与书间依赖
 
@@ -93,7 +96,7 @@
 | 11. Hom 与张量积 | 从双线性映射和生成关系构造张量，证明泛性质、结合约束、张量–Hom 伴随和右正合性 |
 | 12. 投射、内射与平坦 | 提升、延拓、直和项判据，比较有限自由模、投射模与平坦模。给出一个张量破坏单射的计算 |
 | 13. 局部化与换底 | 分式与环/模的局部化、正合性、扩张与限制标量、素谱及其基本开集 |
-| 14. Noether 环与局部代数 | Hilbert 基定理、Nakayama 引理、有限模与完备化。证明 Artin–Rees 引理与 Noether 环上有限生成模的理想进完备化正合性，用形式幂级数环与 $p$-进整数计算 |
+| 14. Noether 环与局部代数 | 用 Nakayama 引理证明有限投射、有限呈示平坦与有限秩局部自由之间的等价。证明 Hilbert 基定理、Artin–Rees 引理与 Noether 环上有限模的理想进完备化正合性 |
 | 15. 群代数与表示 | 表示作为模、张量表示、群不变量与余不变量。证明 Maschke 定理并算特征整除群阶时的例子 |
 
 **必证与结课**　群作用的计数、Sylow、有限 Galois 对应、PID 模结构、张量的构造、局部化与有限模完备化的正合性都在书内完成。结课从一个整数矩阵给出的有限呈示算出模、Hom 与张量，再说明哪些运算保持短正合列。概形的构造在第四本按层论需要接续。
@@ -118,9 +121,9 @@
 | 10. 三角、截断与上同调 | 映射锥三角、标准截断与标准 t-结构，用短正合列重看长正合列 |
 | 11. 导出张量与导出 Hom | 在明确的有界性和系数假设下建立构造、伴随和计算公式，算一次导出换底与一个完美复形的例子 |
 | 12. 两类贯穿计算 | 在群环上用周期分解算循环群的上同调，用正则序列的 Koszul 复形算一例 Tor。写出微分并检验分解的正合性 |
-| 13. 无界理论与逆极限 | 讨论可数逆系统的导出逆极限和 Mittag–Leffler 条件。以有出处的精确版本引入无界 K-内射与 K-平坦替代，说明它们在后续书中的调用处 |
+| 13. 无界理论与逆极限 | 构造模复形的半自由替代并计算无界导出 Hom 与张量。讨论可数逆系统的导出逆极限和 Mittag–Leffler 条件，给出 Grothendieck 阿贝尔范畴上 K-内射替代的引用版本 |
 
-**必证与结课**　分解的比较与独立性、连接态射、Ext 的扩张解释、Tor 的平衡性和有界导出计算都给出证明。谱序列写到读者能从滤过写出首几页和边缘映射，能说明所用收敛条件。结课先用整数乘法的两项分解计算循环模的 Ext 和 Tor，再用同一方法解释映射锥与导出张量中的非零同调。无界替代的一般存在性作为后续精确引用的深层输入。
+**必证与结课**　分解的比较与独立性、连接态射、Ext 的扩张解释、Tor 的平衡性和有界导出计算都给出证明。谱序列写到读者能从滤过写出首几页和边缘映射，能说明所用收敛条件。结课先用整数乘法的两项分解计算循环模的 Ext 和 Tor，再用双数环的周期自由分解计算双向无界复形的导出 Hom。一般 Grothendieck 阿贝尔范畴上的 K-内射存在性有单列的外部输入定理。
 
 **取材**　随机鹦鹉《Homological Mirror Symmetry》第 2 章可参考完美复形与导出范畴的接口，《Operad Theory》第 9 章可参考分次符号和 bar 构造。Curio 已给出分解比较、Horseshoe 引理和凝聚 Ext、Tor 的工作例题。新书把所需的普通模计算写成可独立完成的一条主线。 [随机鹦鹉《Homological Mirror Symmetry》第 2 章](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/homological-mirror-symmetry/02_derived_categories_and_b_side_enhancements.md) · [随机鹦鹉《Operad Theory》第 9 章](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/operad-theory/09_bar_cobar_constructions_and_twisting_morphisms.md) · [分解比较与导出函子](condensed-mathematics/volume-1/I_horseshoe_and_derived_functor_formalism.md) · [凝聚 Ext 与 Tor 的例题](condensed-mathematics/volume-1/M_worked_ext_tor_examples.md)
 
@@ -141,8 +144,8 @@
 | 9. 导出推前与 Leray | 写出适用条件、谱序列的两层导出与边缘映射，用局部为有限份平凡覆盖的映射检验谱序列退化条件 |
 | 10. 仿射上的模层 | 建立为计算所需的仿射概形、结构层和拟相干模，证明仿射无环性的所需版本，计算射影直线上的线丛 |
 | 11. Grothendieck 站点 | 构造筛、覆盖与层化，比较拓扑空间的开集站点、仿射几何站点和紧 Hausdorff 站点 |
-| 12. 层的下降与站点比较 | 从 Čech nerve 解释匹配与下降，证明在适当基与覆盖假设下的比较定理。用联合满射族算可表层的粘合 |
-| 13. 从层到 topos | 由几个具体站点解释几何态射与基变换。以有限覆盖为例写出空间值下降的形式，并与《范畴论》的高阶章节衔接 |
+| 12. 层的下降与站点比较 | 从 Čech 神经解释匹配与下降，证明稠密基的比较定理。用 Cantor 与圆周覆盖区分局部提升与取值满射，证明极不连通取值检验正合性 |
+| 13. 从层到 topos | 由具体站点解释几何态射与基变换。从线丛粘合进入空间值 Čech 下降，逐级写出有限超覆盖的匹配对象 |
 
 **必证与结课**　层化的泛性质、空间上的茎判据、正合性、内射与无环分解，以及选定版本的 Čech 比较要让读者能够复查完整证明。结课用两个标准仿射开集和转移函数，算出 $\mathbb P^1_k$ 上 $\mathcal O(m)$ 的 $H^0$ 与 $H^1$，再回到紧 Hausdorff 站点逐项写出一个覆盖的匹配条件。高阶 topos 的一般定理接《范畴论》第 21 章。Dolbeault、Serre 对偶与 GAGA 是应用入口，由《凝聚数学讲义》卷三继续。
 
@@ -169,7 +172,7 @@
 | 13. 单纯集与几何实现 | 单纯对象、几何实现与奇异复形、普通范畴的 nerve、Kan 填角和同伦类型 |
 | 14. 同伦极限和余极限 | 用路径空间计算同伦拉回，用映射柱计算同伦推出，说明模型范畴与 ∞-范畴如何组织这些替换 |
 | 15. 悬挂、稳定化与谱 | 用 Freudenthal 的精确版本解释稳定区间，引入悬挂谱和 Ω-谱，计算球谱、整数 Eilenberg–Mac Lane 谱与 Moore 谱的基本例子 |
-| 16. 广义同调的第一轮计算 | 纤维/余纤维序列和谱的长正合列，从有限胞腔过滤得到 Atiyah–Hirzebruch 谱序列并做一个计算，接凝聚谱与稳定 ∞-范畴 |
+| 16. 广义同调的第一轮计算 | 从有限胞腔过滤得到 Atiyah–Hirzebruch 谱序列。计算复射影平面的非零 $d_2$、实射影平面的 Moore 系数非分裂扩张 |
 
 **必证与结课**　覆盖的提升、van Kampen、奇异同调的同伦不变性、切除、胞腔同调、纤维列的长正合列以及第 11 章选定的两个定理版本安排完整证明。Serre 谱序列的一般构造、Kan–Quillen 模型结构定理、Freudenthal 可使用精确引用，正文承担适用条件与具体演算。结课从基本群和杯积算出环面的不同信息，从 Hopf 纤维化计算同伦群，再由整数倍球谱映射的余纤维计算 Moore 谱的零次同伦群与整系数同调。色层、动机和高阶 operad 通过后续阅读接入。
 

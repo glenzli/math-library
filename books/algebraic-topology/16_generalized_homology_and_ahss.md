@@ -99,6 +99,58 @@ $$
 
 左端来自 $(p,q)=(1,1)$，右端来自 $(2,0)$。选一个右端生成元的提升给出截面，因而 $\widetilde E_2(T^2)\cong\mathbb Z^3$。在这个例子里，系数谱本身的直和还提供一个复核：第二次群应是普通约化二次同调与一次同调的直和。
 
+**实射影平面上的非分裂扩张**　取 $P=P_2=\mathbb RP^2$ 和系数谱 $M=M_2$。记定义 $M$ 的余纤维列为
+
+$$
+\mathbb S\xrightarrow{2}\mathbb S\xrightarrow{i} M
+\xrightarrow{\rho}\Sigma\mathbb S .
+$$
+
+由第 10.4 节的 Hopf 映射 $S^3\to S^2$ 得稳定映射 $\eta:\Sigma\mathbb S\to\mathbb S$。这里调用第一稳定茎的计算 $\pi_1(\mathbb S)\cong\mathbb Z/2$，其生成元为 $\eta$。长正合列中乘 $2$ 在 $\pi_1(\mathbb S)$ 上为零，在 $\pi_0(\mathbb S)=\mathbb Z$ 上为单射。因此 $\pi_0M\cong\mathbb Z/2$ 由 $i$ 生成，$\pi_1 M\cong\mathbb Z/2$ 由 $i\eta$ 生成。 [Hatcher, *Spectral Sequences in Algebraic Topology*, 第 66 页](https://pi.math.cornell.edu/~hatcher/SSAT/SSch1.pdf#page=66)
+
+现在 $q=0,1$ 两行的胞腔微分都是 $\mathbb Z/2$ 上乘 $2$。两列相邻，所以总次数二的稳定项为 $E^\infty_{1,1}=E^\infty_{2,0}=\mathbb Z/2$。要判断扩张，先计算稳定自映射 $2\operatorname{id}_M$。
+
+若 $2\operatorname{id}_M$ 为零，则其余纤维为 $M\vee\Sigma M$，因为零映射的映射锥在基点处粘上源的悬挂。将定义 $M$ 的余纤维列与 $M$ 作谱楔积，同一个余纤维也等价于 $M\wedge M$。又因 $P$ 是 $S^1\xrightarrow{2}S^1$ 的余纤维，$\Sigma^\infty P\simeq\Sigma M$。将假设得到的谱等价悬挂两次，再按定理 15.2 的悬挂谱规则识别两端，就有
+
+$$
+\Sigma^\infty(P\wedge P)\simeq
+\Sigma^\infty(\Sigma P\vee\Sigma^2P).
+$$
+
+用稳定模二上同调运算 $Sq^2$ 检验这条等价。这里用到它在稳定映射下自然、与悬挂相容，并且对空间的二次类 $a$ 有 $Sq^2(a)=a\smile a$。 [Hatcher, *Algebraic Topology*, §4.L](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf#page=498)
+
+第 8.6 节给出 $u\in H^1(P;\mathbb F_2)$ 且 $u^2\ne0$。在 $P\times P$ 上，$b=\mathrm{pr}_1^*u\smile\mathrm{pr}_2^*u$ 限制到 $P\vee P$ 为零。对这个 CW 对，限制胞腔上链到子复形是满射，核是商空间 $P\wedge P$ 的约化胞腔上链。因此上同调长正合列给出一个类 $a\in\widetilde H^2(P\wedge P;\mathbb F_2)$，其拉回为 $b$。按第 8.3 节的 Alexander–Whitney 链比较，$b^2=\mathrm{pr}_1^*(u^2)\smile\mathrm{pr}_2^*(u^2)$ 在两个模二顶次生成元的积链上取值 $1$。所以 $a^2$ 拉回为非零类，得到 $Sq^2(a)\ne0$。
+
+在 $\Sigma P\vee\Sigma^2P$ 上，二次类都从 $\Sigma P$ 拉回。$\Sigma P$ 没有四次上同调，故这些二次类的 $Sq^2$ 全为零。自然性排除上述稳定等价，于是 $2\operatorname{id}_M\ne0$。 [Schwede, *Algebraic versus topological triangulated categories*, 命题 4](https://www.math.uni-bonn.de/~schwede/algebraic_topological.pdf#page=5)
+
+因为 $2\operatorname{id}_M\circ i=i\circ 2=0$，所取零同伦使 $2\operatorname{id}_M$ 经余纤维商 $\rho$ 分解。分解中的映射 $\Sigma\mathbb S\to M$ 必须给出 $\pi_1M$ 的非零类，所以 $2\operatorname{id}_M=i\eta\rho$。再对与 $M$ 作谱楔积的余纤维列取同伦群，得到
+
+$$
+0\longrightarrow\pi_1 M
+\xrightarrow{(i\wedge1)_*}\pi_1(M\wedge M)
+\xrightarrow{(\rho\wedge1)_*}\pi_0 M\longrightarrow0.
+$$
+
+取 $x\in\pi_1(M\wedge M)$ 提升右端的生成元 $[i]$。在第一因子上作用 $2\operatorname{id}_M=i\eta\rho$，便得到
+
+$$
+2x=(i\wedge1)_*([i\eta])\ne0,
+$$
+
+因为 $(\eta\wedge1)\circ(\Sigma i)=i\eta$，且左箭头是单射。中间群有四个元素，$x$ 的阶为四，故 $\widetilde{(M_2)}_2(P)\cong\pi_1(M\wedge M)\cong\mathbb Z/4$。左箭头对应一骨架 $S^1\to P$，所以计算所得的过滤是 $0\subset 2(\mathbb Z/4)\subset\mathbb Z/4$。
+
+**复射影平面上的非零 $d_2$**　取 $X=\mathbb{CP}^2$，即 $\mathbb C^3$ 的一维复子空间所成的空间，拓扑取自单位球面按相位取商。它是紧 Hausdorff 空间，因为把单位向量 $z$ 对应到正交投影 $zz^*$，给出从该紧商到 Hermitian 矩阵空间中其像的连续双射。取 $\mathbb{CP}^1\cong S^2$ 为末坐标为零的子空间，以第 10.4 节的 Hopf 映射所用识别为准。四胞腔的特征映射从 $D^4\subset\mathbb C^2$ 出发，将 $(z_1,z_2)$ 送到齐次坐标 $[z_1:z_2:\sqrt{1-|z_1|^2-|z_2|^2}]$。在开圆盘上除以末坐标，给出到仿射图 $\mathbb C^2$ 的同胚。在边界上则将 $(z_1,z_2)\in S^3$ 送到 $[z_1:z_2]\in\mathbb{CP}^1$，正是 Hopf 映射。附着所得的紧空间到 $X$ 连续双射，故给出以 $\mathbb{CP}^1$ 为二骨架的胞腔分解。
+
+以球谱为系数时，约化谱序列只有第 $2,4$ 两列，所以 $d_1=0$。按命题 12.1，计算 $d_2=j^2k^2$ 时，先从四胞腔取连接，再将结果提到二骨架。这里 $X^2=X^3=\mathbb{CP}^1$，提升就是恒等，且 $X^2/X^1=S^2$。由此 $d_2$ 在 $(4,0)$ 处就是余纤维列 $S^3\to S^2\to X$ 所给的连接
+
+$$
+\widetilde{\mathbb S}_4(S^4)=\mathbb Z
+\xrightarrow{\;\partial\;}
+\widetilde{\mathbb S}_3(S^2)=\mathbb Z/2.
+$$
+
+商 $X/X^2=S^4$ 到 $\Sigma S^2$ 的连接映射是附着映射的悬挂，所以 $d_2(1)=\eta$。源端在下一页留下 $2\mathbb Z$，目标端变成零。对 $r\ge3$ 已无跨两列的箭头，故 $E^\infty_{4,0}=2\mathbb Z$、$E^\infty_{2,1}=0$。总次数三的另一项在 $(4,-1)$，也因 $\pi_{-1}\mathbb S=0$ 而为零，于是 $\widetilde{\mathbb S}_3(\mathbb{CP}^2)=0$。
+
 从路径拼接到谱系数，贯穿这些计算的是同一个做法：取适合空间的局部、骨架或过滤模型，先算构成模型的项，再计算它们的粘合对不变量的影响。要进一步阅读稳定 $\infty$-范畴或凝聚谱，可以沿谱的余纤维、系数谱与有限过滤这三条线继续。 [Curio《范畴论》第 20 章](https://github.com/glenzli/curio/blob/0decbf8f465562ab9b288fe4ae53bd0e64c90e66/books/category-theory/20_stable_infinity_categories_and_spectra.md) · [Hatcher, *Spectral Sequences in Algebraic Topology*, §1.1, General Homology Theories](https://pi.math.cornell.edu/~hatcher/SSAT/SSch1.pdf#page=18)
 
 ## 练习
@@ -112,6 +164,12 @@ $$
 <div data-mb-exercise="generalized-moore-coprime">
 
 **练习 16.2**　若 $m$ 与 $\ell$ 互素，在 $P_m$ 的 $M_\ell$ 系数谱序列的 $q=0$ 行，$E^2_{1,0}$ 与 $E^2_{2,0}$ 分别是什么？由此能确定哪个最低的正次同调群？
+
+</div>
+
+<div data-mb-exercise="ahss-moore-split-comparison">
+
+**练习 16.3**　仍取 $P=\mathbb RP^2$，改用系数谱 $E'=H\mathbb F_2\vee\Sigma H\mathbb F_2$。求总次数二的稳定项和 $\widetilde E'_2(P)$，并与 Moore 谱系数的计算比较。
 
 </div>
 

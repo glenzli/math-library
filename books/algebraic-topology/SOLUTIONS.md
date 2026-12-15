@@ -341,4 +341,10 @@ $$
 
 </div>
 
+<div data-mb-solution="ahss-moore-split-comparison-answer" data-mb-for="ahss-moore-split-comparison">
+
+**解答 16.3**　$\pi_0 E'=\pi_1 E'=\mathbb F_2$，两个相关行的胞腔微分均为零。故 $E^\infty_{1,1}=E^\infty_{2,0}=\mathbb F_2$，与 $M_2$ 系数在总次数二的稳定项相同。谱楔积保持有限楔和，对两个系数谱分别取同调，得到 $\widetilde E'_2(P)=\widetilde H_2(P;\mathbb F_2)\oplus\widetilde H_1(P;\mathbb F_2)\cong(\mathbb Z/2)^2$。一骨架在第一分量的二次同调为零，在第二分量的一次同调上给出同构，因此第二分量就是较低的过滤项。这个短正合列由第一分量给出截面，$M_2$ 系数的短正合列则由 $\mathbb Z/4$ 给出非分裂扩张。稳定页在两种情况下记录了同样的过滤商。
+
+</div>
+
 [返回第十六章练习](16_generalized_homology_and_ahss.md#练习)
