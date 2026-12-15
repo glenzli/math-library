@@ -64,16 +64,122 @@ $$
 
 ## 7.2 曲率与立方体
 
-**外部输入（移位交叉分解）。** 给定 $t,u>0$，置 $S_0=t^2+u^2$。
-若 $-S_0<\delta<S_0$，欧氏几何原稿 §4 的 Shifted crossing 定理
-给两根尺寸 $2^{nt+o(n)},2^{nu+o(n)}$ 的线的乘积一个整数和式
-$T_++T_-$。其中两个项分别在平行和交叉的两种切口上有秩上界
-$2^{n\sqrt{S_0+\delta}+o(n)}$、$2^{n\sqrt{S_0-\delta}+o(n)}$。
-两种矩阵分解都可用整系数，故可在任意底域上使用。源构造用交叉的
-外代数算子和移位取系数，本节以该分解作代数输入。
-[Euclidean geometry 原稿 §4](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf)
+**引理 7.2a（移位交叉分解）。** 给定 $t,u>0$，置 $S_0=t^2+u^2$，
+并取 $-S_0<\delta<S_0$。存在尺寸 $2^{nt+o(n)},2^{nu+o(n)}$ 的两根线，
+其乘积可写成整数张量的和 $T_++T_-$。
+$T_+$ 在 $X_+Y_+\mid X_-Y_-$ 切口有至多 $2^{n\sqrt{S_0+\delta}+o(n)}$
+个因子，$T_-$ 在 $X_+Y_-\mid X_-Y_+$ 切口有至多
+$2^{n\sqrt{S_0-\delta}+o(n)}$ 个因子。每个因子是两侧整数向量的外积，
+故同一分解可在任意底域使用。
 
-**引理 7.2a（由交叉分解得到范数刚性）。** 若实二维赋范空间的一个开
+**证明。** 先用整系数的外代数得到一个有两种传输次序的算子恒等式。
+两个次序对移位读数给出相反的能量变化。最后数各次序需要的中间状态。
+
+**整系数配对。** 在以 $e_i$（$i\ge0$）为生成元的外代数内，
+基状态是有限子集 $I$，楔积按下标递增排列。
+令 $c_i$ 从左楔入 $e_i$，$a_i$ 为按同样符号删除 $e_i$ 的算子。
+从基状态可直接检查 $a_i c_j+c_j a_i=\mathbf1_{i=j}\mathrm{Id}$，
+两个插入或两个删除反交换。置
+$h(I)=\sum_{i\in I}(i+\tfrac12)$，定义形式算子
+
+$$
+ \psi(z)=\sum_{i\ge0}(c_i z^i+a_i z^{-i-1}),\qquad
+ \psi_j(z)=\partial_z^{(j)}\psi(z),\qquad
+ Y_I(z)={:}\prod_{i\in I}\psi_i(z){:}.
+$$
+
+$\partial_z^{(j)}z^b=\binom bj z^{b-j}$ 是 Hasse 导数。
+两道冒号表示用置换符号把插入算子全部搬到删除算子左侧，
+中间只重排，不加收缩项。$[z^b]Y_I(z)$ 将能量改变量固定为
+$b+h(I)$，因为每个 $\psi_i$ 的能量改变量等于幂指数加 $i+1/2$。
+
+取 $|I|=|J|=m\ge1$，令 $L=h(I)+h(J)-1$。先在
+$Y_I(z)Y_J(w)$ 内把两组算子一起重排：一个删除与另一组的
+插入相遇，可以换位，也可以用标量收缩，后者的和为
+
+$$
+ \partial_z^{(i)}\partial_w^{(j)}\frac1{z-w}
+    =\frac{(-1)^i\binom{i+j}{i}}{(z-w)^{i+j+1}},
+$$
+
+以 $w/z$ 展开。故展开式逐个匹配两组里待收缩的下标，
+每项为匹配的标量积和余下算子的正规序乘积。
+符号由把配对的算子搬到相邻位置的置换给出。
+反向乘积用相同的配对次序和剩余算子次序；整体交换的符号为
+$(-1)^{m^2}$，每一对换向的负号和有理收缩核换向的负号抵消，
+于是剩下相同的有理核，但在 $z/w$ 展开。
+任何未配满的项，其极点阶至多 $L$，乘 $(z-w)^L$ 以后
+两种有理展开相等。配满时的极点阶为 $L+1$，
+交错摆放两个递增下标表给 $(-1)^{\binom m2}$，
+配对置换的符号给行列式，导数还给各行 $(-1)^i$。
+最后两种 $1/(z-w)$ 展开相减，得到
+
+$$
+\begin{aligned}
+ &(z-w)^L\big(Y_I(z)Y_J(w)-(-1)^{m^2}Y_J(w)Y_I(z)\big)\\
+ &\qquad=C_{IJ}\sum_{s\in\mathbb Z}z^{-s-1}w^s\,\mathrm{Id},\\
+ &C_{IJ}=(-1)^{\binom m2+\sum_{i\in I}i}
+              \det\left[\binom{i+j}{i}\right]_{i\in I,j\in J}.
+\end{aligned}
+$$
+
+这个计算可先截断模式再逐系数取极限。固定输入、输出状态和
+$z^b w^{b'}$，中间能量由先作用的幂指数固定，因而只有有限多个
+候选状态。已经重排的算子在确定的输入和输出之间只用这些状态
+里的模式。对每个剩余正规序项的单项式，正向展开的收缩次数还被
+总 $w$ 幂限制：配对中插入算子在 $w$ 上的 Hasse 导数指数非负。
+反向用总 $z$ 幂作相同限制。于是配对展开也逐系数稳定。
+所有计算都在 $\mathbb Z$ 上进行。
+
+**两种切口及其能量上界。** 记 $D(H)=\#\{I:h(I)\le H\}$。
+令 $I,J$ 非空，能量至多 $H$，另取输入、输出状态 $\beta,\alpha$
+的能量至多 $E$。固定 $m,h=h(I),h'=h(J)$，在恒等式两边提取
+$[z^{-s-1}w^s]$。对乘子里的项 $z^{L-a}w^a$，$0\le a\le L$，
+第一乘积首先作用 $[w^{s-a}]Y_J$，故中间能量
+$\le E+h'+s-a\le E+H+s$。第二乘积首先作用
+$[z^{-s-1-L+a}]Y_I$，故中间能量 $\le E-s-h'+a\le E+H-s$。
+按 $a$ 和中间状态求和，第一个数组在 $(I,\alpha)\mid(J,\beta)$
+有至多 $(L+1)D(E+H+s)$ 个整数外积，第二个在
+$(I,\beta)\mid(J,\alpha)$ 有至多 $(L+1)D(E+H-s)$ 个。
+二项式系数和符号乘到其中一侧即可。
+$m,h,h'$ 的取值及 $L+1$ 的上界皆至多关于 $H+1$ 的多项式。
+将各块补零相加，令大小不同的 $I,J$ 的 $C_{IJ}=0$，
+便分解了 $C\otimes\mathrm{Id}_{D(E)}$。
+
+现在核对 $C$ 可在整数上换成单位阵。令 $P_{i\ell}=\binom{i}{\ell}$，
+Vandermonde 恒等式给 $(PP^t)_{ij}=\binom{i+j}{i}$。
+固定 $m$，对两侧取 $m$ 阶外幂的矩阵，并只留能量 $\le H$ 的
+下标组。由于 $P$ 下三角，其子式若非零，则列指标的递增表
+逐项不超过行指标表，所以保留的下闭集已经含所有需要的列。
+Cauchy–Binet 给出这一块的 $C$ 等于受限外幂矩阵与其转置的
+乘积，再乘行符号。受限外幂矩阵按字典序为单位下三角。
+因此每块幺模，从 $I$ 一侧以整数 $C^{-1}$ 换基得到
+$\mathrm{Id}_{D(H)-1}\otimes\mathrm{Id}_{D(E)}$。这个换基在两个切口
+上都是单边操作，保留两项的因子数上界。
+
+**数状态并选移位。** 取
+$A=\int_0^\infty\ln(1+e^{-x})\,dx$。
+配分函数 $\mathcal Z(\lambda)=\prod_{i\ge0}(1+e^{-\lambda(i+1/2)})$
+满足 $\ln\mathcal Z(\lambda)\sim A/\lambda$。按
+$\exp(-\lambda h(I))/\mathcal Z(\lambda)$ 给状态概率，
+各模式独立，平均能量为 $A/\lambda^2(1+o(1))$
+（对相应积分分部），方差为 $O(\lambda^{-3})$。
+上界 $D(H)\le e^{\lambda H}\mathcal Z(\lambda)$ 取
+$\lambda=\sqrt{A/H}$。下界先固定 $0<\epsilon<1/2$，
+取 $\lambda=\sqrt{A/((1-\epsilon)H)}$。Chebyshev 不等式使
+$[(1-2\epsilon)H,H]$ 内的概率趋一，而其中每个状态概率
+至多 $\exp(-\lambda(1-2\epsilon)H)/\mathcal Z(\lambda)$。
+令 $\epsilon\downarrow0$，得到
+$\log_2D(H)\sim c\sqrt H$，$c=2\sqrt A/\ln2$。
+最后设 $H=(nt/c)^2$、$E=(nu/c)^2$、
+$s=\lfloor\delta n^2/c^2\rfloor$。原线尺寸是 $D(H)-1$ 与 $D(E)$；
+两种切口的尺寸取 $D(E+H+s)$ 与 $D(E+H-s)$，
+乘多项式因子只增加 $o(n)$ 的对数。结论随即成立。证毕。
+
+[整系数交叉构造，Khoruzhii §§3–4](https://lemmata.iol.berlin/crossing-decomposition) ·
+[移位取系数，Euclidean geometry 原稿 §4](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf)
+
+**引理 7.2b（由交叉分解得到范数刚性）。** 若实二维赋范空间的一个开
 邻域等距嵌入谱空间，则该范数来自内积。
 
 **证明。** 任取有限个点，可以同时平移并放缩到给定的开邻域，故能以同一个
