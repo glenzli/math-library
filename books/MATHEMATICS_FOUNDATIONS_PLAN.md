@@ -185,15 +185,16 @@
 | 悬挂、球面度数与谱 | [用 Mayer–Vietoris 证明悬挂保持度数](algebraic-topology/06_relative_homology_and_excision.md#64-悬挂同构与映射的度数) · [结合 Freudenthal 辨认球面自映射](algebraic-topology/11_whitehead_hurewicz_and_postnikov.md#112-第一非零次数的-hurewicz-同态) · [用整数倍映射的余纤维计算 Moore 谱](algebraic-topology/15_suspension_and_spectra.md#153-余纤维和-moore-谱) |
 | 高斯整数在 $5$ 上的两个处 | [中国剩余定理](abstract-algebra/05_rings_ideals_and_quotients.md#54-中国剩余定理) · [独立计算两个素理想、逐级提升余数与迹整除](arithmetic-tensor-geometry/08_places_heights_trace.md#83-一个同时满足局部条件的乘数) · [有限处提升使用的同余条件](arithmetic-tensor-geometry/09_transfer.md#93-有限处提升与逐叶插值) |
 
-## 可以继续扩写的章内主题
+## 章内专题
 
-| 教材 | 接着可以做实的证明或计算 |
+| 教材 | 正文中的证明或计算 |
 | --- | --- |
-| 点集拓扑 | 用带序拓扑的序数区间 $[0,\omega_1]$ 说明不可数共尾性怎样改变序列和网的判据，明确比较局部基、紧致性及序列紧致性。 |
-| 抽象代数 | 由有限生成模的完备化正合性继续证明 Noether 局部环的完备化忠实平坦，并说明去掉局部条件时哪些结论仍适用。 |
-| 同调代数 | 在循环群的周期分解上使用带符号作用的系数，计算正奇数次的类及其与系数张量配对相容的杯积。 |
-| 层论与层上同调 | 用开嵌入比较导出推前的边界茎和实际纤维，追踪缺少基变换假设时局部上同调保留了哪些数据。 |
-| 代数拓扑与同伦论 | 从纤维丛在底空间特征圆盘上的平凡化出发，写出 Serre 谱序列首个链模型与局部系数边界。 |
-| 算术张量几何 | 用一个固定的多项式证书代入有限处传递，把素理想幂条件、系数分母和取迹后的整除估计算到同一实例中。 |
+| 点集拓扑 | [在序数区间上分别检验紧致、序列紧致、局部可数性与序列连续性](point-set-topology/06_compactness.md#65-第一个不可数序数处的收敛)，再用[任意积](point-set-topology/07_products_and_tychonoff.md#71-超滤子在积中的收敛)给出紧但非序列紧致的反例。 |
+| 抽象代数 | [用 Artin–Rees 和理想判据证明完备环平坦](abstract-algebra/14_noetherian_rings_and_completion.md#145-完备环的平坦性与忠实平坦性)，再用各极大理想的剩余域检验忠实性并判断方程的解能否下降。 |
+| 同调代数 | [为 $C_2$ 的周期分解写出对角链映射](homological-algebra/12_cyclic_groups_and_koszul_complexes.md#124-符号系数与杯积)，从符号系数的一次类计算其杯平方，并用模二约化核对。 |
+| 层论与层上同调 | [计算穿孔圆盘开嵌入在原点的导出推前茎](sheaf-theory/09_derived_pushforward_and_leray.md#94-开嵌入的边界茎与实际纤维)，用指数序列追踪正次上同调类，并和空纤维比较。 |
+| 代数拓扑与同伦论 | [从闭单纯形上的平凡化导出 Serre 谱序列的第一项和局部系数微分](algebraic-topology/12_serre_spectral_sequence.md#局部平凡束的第一条微分)。一般 Serre 纤维化的相对比较仍按第 12.2 节所注明的版本引用。 |
+
+《算术张量几何》可另用一个固定的多项式证书代入有限处传递，把素理想幂条件、系数分母和取迹后的整除估计放进同一实例。
 
 泛函分析、测度理论、完整代数几何与复解析几何仍是各自的后续专题。这五本书提供其中反复使用的拓扑、代数、同调、层和同伦工具，并在已有两本书需要这些专题时给出可定位的入口。

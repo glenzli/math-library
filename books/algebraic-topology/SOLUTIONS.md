@@ -259,6 +259,18 @@ $$
 
 </div>
 
+<div data-mb-solution="serre-three-edge-local-coefficients-answer" data-mb-for="serre-three-edge-local-coefficients">
+
+**解答 12.3**　用各边在起点的系数来记边坐标。第一、第二条边的终点系数原样传输，第三条边的终点系数要作用 $T_q$。故 $A_q^3\to A_q^3$ 的边界为
+
+$$
+(a_0,a_1,a_2)\longmapsto(T_q a_2-a_0,\ a_0-a_1,\ a_1-a_2).
+$$
+
+循环要求三个边坐标相同且被 $T_q$ 固定，所以 $E^2_{1,q}=\ker(T_q-1)$。对余核先模掉前两条边的边界，便把三个顶点的系数副本识别起来。第三条边的边界在这个商上是 $(T_q-1)a_2$，故 $E^2_{0,q}=\operatorname{coker}(T_q-1)$。这里只有两列，后续没有非零微分。
+
+</div>
+
 [返回第十二章练习](12_serre_spectral_sequence.md#练习)
 
 ## 第十三章

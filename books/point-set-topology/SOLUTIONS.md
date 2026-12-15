@@ -140,6 +140,12 @@ $$
 
 </div>
 
+<div data-mb-solution="ordinal-countable-open-cover-answer" data-mb-for="ordinal-countable-open-cover">
+
+**解答 6.4.** 若可数覆盖 $(U_n)_{n\ge1}$ 没有有限子覆盖，对每个 $n$ 可选 $x_n\notin U_1\cup\cdots\cup U_n$。由序列紧致性，某子列 $(x_{n_j})$ 收敛到一个 $x$。选 $U_m$ 含 $x$，则子列最终进入 $U_m$。但只要 $n_j\ge m$，就有 $x_{n_j}\notin U_m$，矛盾。全体初段组成的覆盖没有可数子覆盖，因为可数多个初段的端点仍有小于 $\omega_1$ 的共同上界。
+
+</div>
+
 ## 第七章
 
 <div data-mb-solution="products-sequence-limits-answer" data-mb-for="products-sequence-limits">

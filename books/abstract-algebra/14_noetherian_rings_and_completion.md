@@ -56,6 +56,24 @@ $$
 
 从而 $\widehat N=N$，但 $\widehat M=0$，完备化后的包含失去单射性。逐层短正合列中的左项 $N/(N\cap I^nM)$ 本来就是零。这里环仍是 Noether 环，失效的条件在于 $M$ 不是有限生成模。任取有限多个 Laurent 多项式代表，在所有负次项中都有一个最低指数。乘以 $k[t]$ 不会产生更低指数，因此这些代表无法生成任意低的幂次。这个例子直接显示了 Artin–Rees 在证明中承担的比较步骤。
 
+## 14.5 完备环的平坦性与忠实平坦性
+
+在有限生成模上，先对系数环完备化再张量，可以得到逐层取余的同一个结果。借此能把上一节的正合性转化为对完备环本身的平坦性检验。
+
+**定理。** 设 $R$ 为交换 Noether 环，$I\subseteq R$ 为理想，$B=\widehat R$ 为 $I$-进完备环。对每个有限生成 $R$-模 $M$ 有自然同构 $B\otimes_R M\cong\widehat M$，且 $B$ 为平坦 $R$-模。环映射 $R\to B$ 忠实平坦当且仅当 $I$ 包含在 $R$ 的每个极大理想中，也就是包含在 Jacobson 根中。特别地，Noether 局部环上按任意包含于极大理想中的理想完备化均忠实平坦。
+
+**证明。** 对 $b=(b_n)_n\in B$ 和 $m\in M$，将 $b\otimes m$ 送到由 $b_n[m]_n\in M/I^nM$ 组成的相容族。该公式是 $R$-平衡的，并与模同态交换。对有限自由模，它是同构，因为有限多个坐标的逆极限逐坐标计算。Noether 性使有限生成模 $M$ 有有限呈示 $R^a\to R^b\to M\to0$。将该列分成关于第一箭头之像的两段短正合列，上一节说明完备化保留这份余核，张量的右正合性则说明 $B\otimes_R(-)$ 也保留它。比较两边的有限自由项，得到自然同构 $B\otimes_R M\cong\widehat M$。
+
+对任意有限生成理想 $J\subseteq R$，映射 $B\otimes_R J\to B$ 在上述识别下是 $\widehat J\to\widehat R$。上一节将它给成单射。由第 12.5 节的理想判据，$B$ 平坦。
+
+平坦环映射称为**忠实平坦**，若张量函子 $B\otimes_R(-)$ 忠实。平坦性使张量保持态射的像，所以忠实等价于任一非零模张量后仍非零。要检验后者，只须检验每个极大理想 $\mathfrak m$ 的 $B/\mathfrak mB$ 非零。事实上，任一非零模中的非零元 $x$ 生成一个嵌入的循环模 $Rx\cong R/\operatorname{Ann}(x)$。将其湮灭理想包含在极大理想 $\mathfrak m$ 中，便有从 $B/\operatorname{Ann}(x)B$ 到 $B/\mathfrak mB$ 的满射。若后者非零，前者也非零，而且由平坦性，它嵌入原模的换底。
+
+对有限模 $R/\mathfrak m$ 使用完备化比较，有 $B/\mathfrak mB\cong\widehat{R/\mathfrak m}$。若 $I\subseteq\mathfrak m$，$I$ 在该域上作用为零，完备化仍为该域。若 $I\nsubseteq\mathfrak m$，$I$ 在域中的像生成单位理想，每一层的商都为零。这给出所述判据。证毕。 [Stacks Project，Noether 环的完备化与忠实平坦性](https://stacks.math.columbia.edu/tag/00MC)
+
+忠实平坦性还可以检验线性方程有没有原环上的解。设 $A:R^s\to R^t$ 是矩阵，$b\in R^t$，并记 $Q=\operatorname{coker}A$。在 $B$ 上可解的条件是 $[b]$ 在 $B\otimes_RQ$ 中为零。任一模 $Q$ 的自然映射 $q\mapsto1\otimes q$ 在忠实平坦时单射。事实上，对它再张量一次得到 $b'\otimes q\mapsto b'\otimes1\otimes q$，以两个 $B$ 因子相乘作左逆。由平坦性，原映射的核张量后为零，由忠实性，该核为零。因此 $[b]=0$，即 $Ax=b$ 在 $R$ 上也有解。
+
+例如 $\mathbb Z\to\mathbb Z_p$ 平坦。对素数 $q\ne p$，$p$ 在 $\mathbb Z/q$ 上可逆，故 $(\mathbb Z/q)^\wedge=0$，从而 $\mathbb Z_p/q\mathbb Z_p=0$，所以此映射不忠实平坦。换成局部环 $\mathbb Z_{(p)}$ 后，$\mathbb Z_{(p)}/(p^n)\cong\mathbb Z/(p^n)$，因为与 $p$ 互素的分母在每层都可逆。完备环仍为 $\mathbb Z_p$，此时映射忠实平坦。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第十四章)
@@ -75,5 +93,11 @@ $$
 <div data-mb-exercise="completion-intersection-power">
 
 **练习 14.3.** 令 $R=k[t]$、$I=(t)$、$M=R$ 和 $N=(t^2)$。求 $N\cap I^nM$ 并检验 Artin–Rees 的一个常数。
+
+</div>
+
+<div data-mb-exercise="completion-local-polynomial-fidelity">
+
+**练习 14.4.** 设 $k$ 为域，令 $R=k[x,y]_{(x,y)}$。求 $R$ 的 $(x)$-进完备环，并判定完备化是否忠实平坦。若把 $R$ 换为未局部化的 $k[x,y]$，找一个换底后变为零的非零模。
 
 </div>

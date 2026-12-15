@@ -299,6 +299,12 @@ $$
 
 </div>
 
+<div data-mb-solution="completion-local-polynomial-fidelity-answer" data-mb-for="completion-local-polynomial-fidelity">
+
+**解答 14.4.** 令 $A=k[y]_{(y)}$。在 $A[x]/(x^n)$ 中，任何 $f\notin(x,y)$ 的常数项 $f(0,y)$ 都是 $A$ 中的单位，其余项被 $x$ 整除。把常数项提出来，用有限几何级数求这个幂零扰动的逆，故 $R/(x^n)\cong A[x]/(x^n)$。逆向映射由 $A$ 的分母在 $R$ 中都可逆给出。逐层取极限得到 $A[[x]]$。$(x)$ 包含于 $R$ 的极大理想，故 $R\to A[[x]]$ 忠实平坦。若在 $k[x,y]$ 上取非零模 $k[x,y]/(x-1)$，$x$ 在该模上作用为恒等，每一层商为零。由张量与完备化的比较，它与 $k[y][[x]]$ 张量也为零。
+
+</div>
+
 ## 第十五章
 
 <div data-mb-solution="representations-order-two-answer" data-mb-for="representations-order-two">

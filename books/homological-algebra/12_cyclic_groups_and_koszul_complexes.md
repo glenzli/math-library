@@ -113,13 +113,46 @@ $S$ 是以 $1,x$ 为基的自由 $k[y]$-模，故乘 $y$ 单射。次二的核�
 
 这个代表仅依赖 $a$ 在 $S/(x,y)$ 中的类。$a$ 增加 $x$ 的倍数时第一分量不变；增加 $y c$ 时增加的循环为 $(xyc,0)=d_2(-xc)$。反过来，若 $(x a,0)=(-yt,xt)$，则 $xt=0$，而 $S=k[y]\oplus xk[y]$ 中被 $x$ 消去的子模是 $xS$。故 $t=x t_1$，在 $S/(y)$ 中有 $x a=0$，于是 $a\in(x,y)$。所以一次 Tor 恰为 $k$，可取循环 $(x,0)$ 的类为生成元。
 
+## 12.4 符号系数与杯积
+
+取 $G=C_2=\{1,g\}$。令 $L=\mathbb Z_-$ 为底层群 $\mathbb Z$、由 $g$ 作用为 $-1$ 的模。沿用第 12.1 节的自由分解 $P_n=\mathbb Z[G]e_n$。在这个记号下，对 $n\ge1$ 有 $d(e_n)=(g+(-1)^n)e_{n-1}$，零次增广将 $e_0$ 送到 $1$。在 $\operatorname{Hom}_{\mathbb Z[G]}(P_\bullet,L)$ 中，每项由 $e_n$ 上的值识别为 $\mathbb Z$，微分从零次起交替为 $-2,0$。因此 $H^{2j+1}(G,L)\cong\mathbb Z/2$，$H^{2j}(G,L)=0$ 对 $j\ge0$ 成立。
+
+要计算不同系数之间的杯积，给 $P\otimes_{\mathbb Z}P$ 赋对角作用 $g(a\otimes b)=ga\otimes gb$。总微分为 $d(a\otimes b)=da\otimes b+(-1)^i a\otimes db$，其中 $a$ 在次数 $i$。对角链映射由下式在自由生成元处规定，再作 $\mathbb Z[G]$-线性延拓。
+
+$$
+\Delta(e_n)=\sum_{i=0}^n e_i\otimes g^i e_{n-i}.
+$$
+
+在总微分的 $(p,q)$ 分量中，$p+q=n-1$。从 $(p+1,q)$ 和 $(p,q+1)$ 两格得到
+
+$$
+\begin{aligned}
+(d\Delta(e_n))_{p,q}
+&=(g+(-1)^{p+1})e_p\otimes g^{p+1}e_q\\
+&\quad+(-1)^p e_p\otimes g^p(g+(-1)^{q+1})e_q\\
+&=(g+(-1)^n)\cdot(e_p\otimes g^p e_q).
+\end{aligned}
+$$
+
+中间两项符号相反而抵消，最后的乘法使用对角作用。故 $d\Delta=\Delta d$，且 $e_0$ 的像在两边增广后都给出 $1$。这个 $\Delta$ 可用于计算标准杯积。理由是 $P\otimes_{\mathbb Z}P$ 本身给出平凡模的一份自由分解。各个 $P_i\otimes P_j$ 的群元基按对角作用分成自由轨道，故是自由 $\mathbb Z[G]$-模。沿第一因子增广后，每个横行仍正合，因为另一因子在 $\mathbb Z$ 上自由。引理 7.2 因而将总复形比较到 $P$。由分解比较定理，任何提升增广的两份对角链映射链同伦。
+
+给定左 $\mathbb Z[G]$-模 $M,N$，在 $M\otimes_{\mathbb Z}N$ 上也使用对角作用。对次数 $p,q$ 的上链 $a:P_p\to M$、$b:P_q\to N$，用 $a\otimes b$ 对 $\Delta$ 的 $(p,q)$ 分量求值。若 $a(e_p)=m$、$b(e_q)=v$，杯积上链在 $e_{p+q}$ 处的值就是
+
+$$
+(a\smile b)(e_{p+q})=m\otimes g^p v\in M\otimes_{\mathbb Z}N.
+$$
+
+可以再后复合任意 $G$-等变的系数配对。总微分的符号给出 $\delta(a\smile b)=\delta a\smile b+(-1)^p a\smile\delta b$，所以两项同为上闭链时得到一个上同调类，改上边界不改变它。若改用链同伦的对角映射，两份取值之差同样是上边界。展开三重对角时，无论哪一侧先应用 $\Delta$， $(i,j,k)$ 分量都是 $e_i\otimes g^i e_j\otimes g^{i+j}e_k$，所以逐次配对时杯积满足结合律。
+
+记 $u\in H^1(G,L)$ 为由 $a(e_1)=1$ 给出的生成元。乘法 $L\otimes_{\mathbb Z}L\to\mathbb Z$ 是等变的，因为两次符号相乘为正。$u\smile u$ 在 $e_2$ 处取值 $1\cdot g(1)=-1$，故是 $H^2(G,\mathbb Z)\cong\mathbb Z/2$ 的非零元。这就是第 12.1 节的二次生成元 $\eta$。取在 $e_2$ 上为 $1$ 的平凡系数代表，上式还说明乘 $\eta$ 将每个正奇数次符号系数的生成元送到高两次的生成元。因此 $H^{2j+1}(G,L)$ 的生成元可写为 $\eta^j\smile u$。这个算例同时读出了系数配对如何从符号作用回到平凡作用。
+
 ## 练习
 
 [查看本章题解](SOLUTIONS.md#第十二章)
 
 <div data-mb-exercise="ha-worked-1">
 
-**练习 12.1**　设 $G=C_2$，$M=\mathbb Z$ 且生成元 $g$ 以 $-1$ 作用。计算 $H^n(G,M)$ 的各次值。
+**练习 12.1**　对 $0\to\mathbb Z_-\xrightarrow{\times2}\mathbb Z_-\to\mathbb F_2\to0$，用周期分解计算连接同态 $H^{2j}(C_2,\mathbb F_2)\to H^{2j+1}(C_2,\mathbb Z_-)$，其中 $j\ge0$。
 
 </div>
 
@@ -132,5 +165,11 @@ $S$ 是以 $1,x$ 为基的自由 $k[y]$-模，故乘 $y$ 单射。次二的核�
 <div data-mb-exercise="ha-worked-3">
 
 **练习 12.3**　设 $R=k[x_1,x_2,x_3]$。验证 $(x_1,x_2,x_3)$ 正则，写出 Koszul 复形与 $k=R/(x_1,x_2,x_3)$ 张量后的各次项与同调。
+
+</div>
+
+<div data-mb-exercise="ha-c2-mod-two-cup">
+
+**练习 12.4**　用第 12.4 节的对角链映射计算 $H^*(C_2,\mathbb F_2)$ 的乘法。指出 $u$ 与 $\eta$ 模 $2$ 后分别落在哪些类上。
 
 </div>
