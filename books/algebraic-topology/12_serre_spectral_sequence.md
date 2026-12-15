@@ -106,6 +106,13 @@ $$
 
 再取上面用反射粘合的圆周束。$q=0$ 行是普通圆的两个 $\mathbb Z$；$q=1$ 行由链复形 $\mathbb Z\xrightarrow{-2}\mathbb Z$ 算出，只有 $p=0$ 处留下 $\mathbb Z/2$。由于只存在第 $0,1$ 两列，第 $2$ 页后无微分。于是 $H_0=\mathbb Z$，$H_2=0$，$H_1$ 是 $\mathbb Z/2$ 与 $\mathbb Z$ 的一个扩张，其中商为自由群 $\mathbb Z$，取一个商生成元的提升便分裂，得 $H_1=\mathbb Z\oplus\mathbb Z/2$。
 
+同一个计算适用于任意同胚 $h:F\to F$ 的映射环面，粘合约定为 $(1,z)\sim(0,h(z))$。记 $A_q=H_q(F;G)$，绕底圆一周的输运为 $T_q=h_*:A_q\to A_q$。把圆细分为若干有向边，从首顶点开始沿边选择坐标，可使除最后一条边外的输运为恒等。一次闭链的各边系数因此相等，最后一个顶点的方程要求该系数在 $T_q-1$ 的核中。零次群模掉前面各边的像后，各顶点的副本由这些差关系识别为同一份 $A_q$；最后一条边再除去 $(T_q-1)A_q$。两列稳定后，总次数 $n$ 的过滤便给出
+$$
+0\longrightarrow\operatorname{coker}(T_n-1)\longrightarrow H_n(E;G)
+\longrightarrow\ker(T_{n-1}-1)\longrightarrow0 .
+$$
+在 $n=0$ 时右项取零。对反射例，$T_0=1$、$T_1=-1$，直接得到上面的总群；对其他纤维，右项无自由性保证时还需判断此扩张。
+
 ## 练习
 
 <div data-mb-exercise="serre-hopf-coefficients">

@@ -79,7 +79,12 @@ $$
 
 因此 $\theta_f$ 在每个基本开集上是双射，并与限制相容。将普通开集上的截面限制到它的基本开覆盖，用两边的层条件粘合这些局部识别，就得到 $\widetilde N\cong\mathcal F$。最后，模层态射 $\widetilde M\to\widetilde N$ 作用于全局截面给出同态 $\varphi:M\to N$。在 $D(f)$ 上，由线性和与全局限制相容，$m/f^j$ 必映到 $\varphi(m)/f^j$。这在每个基本开集上确定态射，反之这些局部化公式又组成模层态射。$\square$
 
-一个概形是可用仿射空间 $(\operatorname{Spec}R,\widetilde R)$ 作开图的环化空间，开图上环层与该仿射结构层相识别。本章只用这些仿射图及可在图上写成 $\widetilde M$ 的层。
+一个概形是可用仿射概形 $(\operatorname{Spec}R,\widetilde R)$ 作开图的环化空间，开图上的环层与该仿射结构层相识别。在同一仿射图上，$M\mapsto\widetilde M$ 正合，因为每个茎是模在素理想处的局部化。它也保持张量。基本开上的分式配对
+$$
+M_f\times N_f\longrightarrow (M\otimes_R N)_f,\qquad
+(m/f^a,n/f^b)\longmapsto(m\otimes n)/f^{a+b}
+$$
+与限制相容，因而给出 $\widetilde M\otimes\widetilde N\to\widetilde{M\otimes_R N}$。在每个茎上，反向由 $(m\otimes n)/s\mapsto(m/s)\otimes(n/1)$ 给出。它良定义是因为两边都可将 $s\notin\mathfrak p$ 作为可逆标量，且普通张量的加法、配平关系保持。两种公式在纯张量上互逆，故比较是层同构。
 
 ## 10.4 仿射无环性
 

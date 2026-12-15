@@ -78,6 +78,8 @@ $$
 
 **证明**　取 $\tau_{\le r}X\to X$ 的逐次商复形 $Q$。它在第 $r$ 次为 $X^r/\ker d^r\cong\operatorname{im}d^r$，在 $r$ 以上同于 $X$，在 $r$ 以下为零。它自然满射到 $\tau_{\ge r+1}X$。核只有次数 $r,r+1$ 非零，微分识别为 $\operatorname{im}d^r$ 的恒等。故该核可缩，$Q$ 到下截断为拟同构。把第 10.2 节的短正合列三角用于 $\tau_{\le r}X\to X\to Q$，即得所求。证毕。
 
+截断之间的连接箭头可以非零。令 $R=k[\epsilon]/(\epsilon^2)$，取 $X=[R\xrightarrow{\epsilon}R]$，次数为 $-1,0$。低次上同调为 $\epsilon R\cong k$，高次上同调为 $k=R/\epsilon R$，所以三角为 $k[1]\to X\xrightarrow{q}k\to k[2]$。若末箭头为零，命题 10.3 对 $\operatorname{Hom}_D(k,-)$ 的正合性将给出 $q$ 的右逆。取第六章的周期自由分解 $P\to k$，由第九章可用链映射 $P\to X$ 代表这个右逆。次数 $0,-1$ 分别设为乘 $a,b$。合成 $q$ 给出恒等，要求 $a\equiv1\bmod\epsilon$。次数 $-1,-2$ 的链条件分别要求 $\epsilon b=a\epsilon$、$b\epsilon=0$，两式迫使 $a\epsilon=0$，与 $a\equiv1\bmod\epsilon$ 矛盾。因此这个连接箭头在 $\operatorname{Ext}^2_R(k,k)\cong k$ 中非零，它记录了两次上同调之间的数据。
+
 ## 10.4 标准 t-结构与心
 
 记 $D^{\le r}$ 为仅在 $n\le r$ 可能有上同调的对象所成的满子范畴，$D^{\ge r}$ 同理。标准 t-结构由 $D^{\le0}$ 与 $D^{\ge0}$ 组成。它的三个条件是移位封闭关系 $D^{\le0}[1]\subseteq D^{\le0}$、$D^{\ge0}[-1]\subseteq D^{\ge0}$，正交关系 $\operatorname{Hom}_D(D^{\le0},D^{\ge1})=0$，以及命题 10.4 在 $r=0$ 给出的截断三角。

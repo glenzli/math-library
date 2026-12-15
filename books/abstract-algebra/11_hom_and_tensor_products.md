@@ -18,6 +18,8 @@ $$
 
 ## 11.2 张量–Hom 伴随
 
+交换环上的张量还可以交换因子。$(m,n)\mapsto n\otimes m$ 对两变量线性，所以诱导 $M\otimes_R N\to N\otimes_R M$。再交换一次就在纯张量上恢复恒等。这给出自然同构。对一般环，记 $R^{\mathrm{op}}$ 为乘法次序反过来所得的反环。右 $R$-模是左 $R^{\mathrm{op}}$-模，左 $R$-模是右 $R^{\mathrm{op}}$-模。同一个换位公式从 $M\otimes_R N$ 给出到 $N\otimes_{R^{\mathrm{op}}}M$ 的同构，因为 $mr\otimes n=m\otimes rn$ 在换位后正是反环上的平衡关系。
+
 对阿贝尔群 $A$，$\operatorname{Hom}_{\mathbb Z}(M,A)$ 带有左 $R$-作用 $(r\varphi)(m)=\varphi(mr)$。结合律由 $m(rs)=(mr)s$ 得到。一个群同态 $u:M\otimes_R N\to A$ 给出左 $R$-模同态
 $$
 N\to\operatorname{Hom}_{\mathbb Z}(M,A),\qquad n\mapsto(m\mapsto u(m\otimes n)).
@@ -49,6 +51,8 @@ $$
 \operatorname{Hom}_R(R/I,N)\cong \{x\in N:Ix=0\}.
 $$
 例如对 $I=(2)$、$N=\mathbb Z$，前一个计算给张量的 $\mathbb Z/2$，后一个计算给 Hom 的零群。这分别是除去倍数关系与寻找被倍数消去的元素。
+
+对短正合列 $0\to A\xrightarrow{i}B\xrightarrow{p}C\to0$，$\operatorname{Hom}_R(T,-)$ 给出 $0\to\operatorname{Hom}_R(T,A)\to\operatorname{Hom}_R(T,B)\to\operatorname{Hom}_R(T,C)$，在前两项正合。$i$ 单射使第一个 Hom 箭头单射；若 $p f=0$，则 $f$ 的像落在 $i(A)$，因此唯一从 $A$ 分解。$\operatorname{Hom}_R(-,T)$ 则给出 $0\to\operatorname{Hom}_R(C,T)\to\operatorname{Hom}_R(B,T)\to\operatorname{Hom}_R(A,T)$，其中单射由 $p$ 满射给出，正合性由消去 $i(A)$ 的映射唯一穿过商给出。两列最右箭头的满射性分别等价于对给定短正合列的提升与延伸问题。
 
 ## 习题
 

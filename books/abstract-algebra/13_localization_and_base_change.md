@@ -28,6 +28,8 @@ $$
 
 $S^{-1}R$ 的素理想同 $R$ 中与 $S$ 不交的素理想一一对应。正向取原像，仍素且无法含映到单位的分母。反向对 $\mathfrak p\cap S=\varnothing$，取分子在 $\mathfrak p$ 的分式。等价关系保证这不依赖代表：若 $a/s=b/t$ 且 $a\in\mathfrak p$，则 $u(sb-ta)=0$，由 $us\notin\mathfrak p$ 得 $b\in\mathfrak p$。这些分式构成真素理想（分式乘积的分子相乘），往返由 $a/s=(a/1)(1/s)$ 恢复。取 $S=R\setminus\mathfrak p$ 时写 $R_{\mathfrak p}$，分子不在 $\mathfrak p$ 的元素都可逆，分子在 $\mathfrak p$ 的元素组成真理想，故该理想是唯一极大理想。
 
+素理想的对应也与拓扑相容。环同态 $\phi:R\to T$ 给出 $\operatorname{Spec}T\to\operatorname{Spec}R$，$\mathfrak q\mapsto\phi^{-1}(\mathfrak q)$，基本开集 $D(a)$ 的原像是 $D(\phi(a))$，故此映射连续。对 $R\to R_f$，其中 $R_f$ 表示使 $f$ 可逆的局部化，像恰为 $D(f)$，而基本开集 $D(a/f^n)$ 对应于 $D(a)\cap D(f)$，因为分母在所有素理想外。因此 $\operatorname{Spec}R_f$ 与子空间 $D(f)$ 同胚。
+
 ## 13.4 用局部化检验正合
 
 对 $R$-模 $M$，若在每个极大理想 $\mathfrak m$ 处均有 $M_{\mathfrak m}=0$，则 $M=0$。若 $x\in M$ 非零，其湮灭理想 $I=\{a:ax=0\}$ 为真，因而包含于某个极大理想 $\mathfrak m$。取分母集合 $R\setminus\mathfrak m$，其中没有元素能消去 $x$，所以 $x/1\ne0$，矛盾。反过来零模的局部化当然全为零。退化的零环只允许零模，结论也适用。

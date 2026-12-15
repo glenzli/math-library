@@ -10,7 +10,7 @@
 $$
 c=c\wedge(b\vee\neg b)=(c\wedge b)\vee(c\wedge\neg b)
 $$
-可知 $c\le\neg b$，所以 $\neg b\in u$。同时包含两者会包含 $0$。这一二选一性质也使任何滤子极大，因为扩张加入的新元素与原有的补相冲突。
+可知 $c\le\neg b$，所以 $\neg b\in u$。同时包含两者会包含 $0$。反过来，满足此二选一性质的滤子必极大，因为真扩张加入的新元素与原有的补相冲突。
 
 ## 13.2 从代数构造空间
 
@@ -35,7 +35,7 @@ $b\mapsto[b]$ 是代数同态，保交与补即保并。若 $b\ne c$，$b\wedge\
 
 对离散集合 $D$，令 $\beta D=\operatorname{Stone}(\mathcal P(D))$。点 $d$ 所对应的主超滤子是所有含 $d$ 的子集。它们组成 $D$ 的一个离散嵌入，因为 $[\{d\}]$ 只有该主超滤子；它们稠密，因为每个非空基开集 $[A]$ 都含来自某个 $d\in A$ 的主超滤子。
 
-若 $f:D\to K$ 且 $K$ 紧 Hausdorff，对每个超滤子 $u$ 令 $\bar f(u)$ 为像超滤子 $f_*u$ 的唯一极限。存在性由紧致性判据得到，唯一性由 Hausdorff 分离得到。主超滤子的像就在 $f(d)$ 收敛，所以这延拓 $f$。若 $O$ 是 $\bar f(u)$ 的开邻域，取开集 $V$ 含 $\bar f(u)$ 使 $\overline V\subseteq O$。由收敛，$f^{-1}(V)\in u$。任何 $w\in[f^{-1}(V)]$ 的像超滤子包含 $V$，其极限必须在 $\overline V$ 中（否则极限的开邻域 $K\setminus\overline V$ 与 $V$ 不相交）。这给出 $\bar f(u)$ 处的连续性。任意两连续延拓的相等集合是到 $K\times K$ 的对角线逆像，闭且包含稠密的主超滤子，故它们处处相同。这样得到离散集合的 Stone–Čech 性质。
+若 $f:D\to K$ 且 $K$ 紧 Hausdorff，对每个超滤子 $u$ 令 $\bar f(u)$ 为像超滤子 $f_*u$ 的唯一极限。存在性由紧致性判据得到，唯一性由 Hausdorff 分离得到。主超滤子的像就在 $f(d)$ 收敛，所以这延拓 $f$。若 $O$ 是 $\bar f(u)$ 的开邻域，取开集 $V$ 含 $\bar f(u)$ 使 $\overline V\subseteq O$。由收敛，$f^{-1}(V)\in u$。任何 $w\in[f^{-1}(V)]$ 的像超滤子包含 $V$，其极限必须在 $\overline V$ 中（否则极限的开邻域 $K\setminus\overline V$ 与 $V$ 不相交）。这证明 $\bar f$ 在 $u$ 处连续。任意两连续延拓的相等集合是到 $K\times K$ 的对角线逆像，闭且包含稠密的主超滤子，故它们处处相同。这样得到离散集合的 Stone–Čech 性质。
 
 ## 习题
 

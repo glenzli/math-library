@@ -26,6 +26,8 @@ H^n\underline{\operatorname{Hom}}_R(X,Y)
 \cong\operatorname{Hom}_K(X,Y[n]).
 $$
 
+复形张量的交换同构把 $x\otimes y$ 送到 $(-1)^{ij}y\otimes x$，其中 $x\in X^i$、$y\in Y^j$。先交换再微分时，$d_Yy\otimes x$ 与 $y\otimes d_Xx$ 的系数分别是 $(-1)^{ij}$ 和 $(-1)^{ij+j}$。先微分再交换时，相应系数为 $(-1)^{i+i(j+1)}$ 和 $(-1)^{(i+1)j}$，两组相等。交换两次恢复恒等。这个符号使任一侧的 K-平坦性都可用于保持拟同构。
+
 **命题 11.1（复形的张量–Hom 伴随）**　逐项的赋值 $\gamma(x\otimes y)\leftrightarrow \big(x\mapsto(y\mapsto\gamma(x\otimes y))\big)$ 给出内部 Hom 的自然同构
 
 $$
@@ -58,9 +60,9 @@ $$
 
 ## 11.3 有界条件下的导出 Hom
 
-设 $X$ 有界上方，$Y$ 有界下方。取 $P\to X$ 为上节的投射替代，定义 $\mathbf R\underline{\operatorname{Hom}}_R(X,Y)$ 为 $\underline{\operatorname{Hom}}_R(P,Y)$ 在导出范畴的像。若 $P^i=0$ 对 $i>a$，$Y^j=0$ 对 $j<b$，则内部 Hom 在次数 $n<b-a$ 为零。
+设 $X$ 有界上方，取 $P\to X$ 为上节的投射替代。对任意 $Y$，用 $\underline{\operatorname{Hom}}_R(P,Y)$ 在导出范畴的像定义 $\mathbf R\underline{\operatorname{Hom}}_R(X,Y)$。若 $Y$ 还有下界，且 $P^i=0$ 对 $i>a$、$Y^j=0$ 对 $j<b$，则内部 Hom 在次数 $n<b-a$ 为零。
 
-由第九章命题 9.3 的证明，$\operatorname{Hom}_K(P,-)$ 保拟同构，应用到所有移位便知 $\underline{\operatorname{Hom}}_R(P,-)$ 保拟同构。取有界下方逐项内射替代 $Y\to I$，对偶结论也表明 $\underline{\operatorname{Hom}}_R(-,I)$ 保拟同构。两种算法的比较由复形上的图给出：
+由第九章命题 9.3 的证明，$\operatorname{Hom}_K(P,-)$ 保拟同构，应用到所有移位便知 $\underline{\operatorname{Hom}}_R(P,-)$ 保拟同构。若 $Y$ 有界下方，可取有界下方逐项内射替代 $Y\to I$。对偶结论也表明 $\underline{\operatorname{Hom}}_R(-,I)$ 保拟同构。两种算法的比较由复形上的图给出。
 
 $$
 \underline{\operatorname{Hom}}_R(P,Y)

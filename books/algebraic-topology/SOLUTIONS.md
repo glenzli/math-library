@@ -337,7 +337,7 @@ $$
 
 <div data-mb-solution="generalized-moore-coprime-answer" data-mb-for="generalized-moore-coprime">
 
-**解答 16.2**　$q=0$ 行为 $\mathbb Z/\ell\xrightarrow{m}\mathbb Z/\ell$，其中 $m$ 与 $\ell$ 互素，故该箭头为同构，$E^2_{1,0}=E^2_{2,0}=0$。总次数一没有其他项，因此 $\widetilde{(M_\ell)}_1(P_m)=0$。总次数二还可能有 $(1,1)$ 项，单算零行无法从这个论证确定它。
+**解答 16.2**　$q=0$ 行为 $\mathbb Z/\ell\xrightarrow{m}\mathbb Z/\ell$，其中 $m$ 与 $\ell$ 互素，故该箭头为同构，$E^2_{1,0}=E^2_{2,0}=0$。总次数一只有零行的 $(1,0)$ 项，所以 $\widetilde{(M_\ell)}_1(P_m)=0$。总次数二还要看 $(1,1)$ 项。第 16.3 节用 $\pi_j(M_\ell)$ 被 $\ell^2$ 消去说明乘 $m$ 在每一行都可逆，故进一步得到所有次数均为零。
 
 </div>
 

@@ -58,6 +58,8 @@ $$
 
 左边由每个开集上的配平双线性映射 $b_U:\mathcal M(U)\times\mathcal N(U)\to\mathcal P(U)$ 给出，要求与限制相容。右边把 $m\in\mathcal M(U)$ 变成 $U$ 上的态射，它在 $V\subseteq U$ 上把 $n$ 送到 $b_V(m|_V,n)$。反向在 $U$ 上对 $n$ 求值即可。两种公式互逆，给出上述双射。
 
+局部态射取茎给出 $\underline{\operatorname{Hom}}(\mathcal N,\mathcal P)_x\to\operatorname{Hom}_{\mathcal O_{X,x}}(\mathcal N_x,\mathcal P_x)$。当 $\mathcal N$ 在 $x$ 附近有有限呈示 $\mathcal O_X^m\to\mathcal O_X^n\to\mathcal N\to0$ 时，这是同构。对任一子开集，从 $\mathcal N$ 出发的态射正是从 $\mathcal O_X^n$ 出发且消去关系像的态射。因此内部 Hom 是 $\mathcal P^n\to\mathcal P^m$ 的核。取茎保持核和这两个有限积，得到 $\mathcal P_x^n\to\mathcal P_x^m$ 的核。它由茎上的呈示计算，正是所求的普通 Hom。比较箭头由同一份局部态射给出，所以核的识别就是该箭头。
+
 ## 5.3 环化空间上的拉回
 
 环化空间的态射由连续映射 $f:X\to Y$ 和环层态射 $\mathcal O_Y\to f_*\mathcal O_X$ 给出。命题 4.1 的伴随对环运算仍相容，可以把第二项写为 $f^{-1}\mathcal O_Y\to\mathcal O_X$。对 $\mathcal O_Y$-模 $\mathcal N$，定义

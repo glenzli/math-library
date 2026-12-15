@@ -50,13 +50,22 @@ $$
 \longrightarrow\cdots\longrightarrow \pi_1(E,e)\xrightarrow{p_*}\pi_1(B,b).
 $$
 
-这里最后的 $p_*$ 仍可计算其核；对应纤维道路分支的低次接线见标准的带基点集合版本。 [Hatcher, *Algebraic Topology*, Theorem 4.41](https://pi.math.cornell.edu/~hatcher/AT/ATch4.pdf#page=40)
+最后的 $p_*$ 可继续接到纤维的道路分支集合，低次的正合性用带基点集合表述。 [Hatcher, *Algebraic Topology*, Theorem 4.41](https://pi.math.cornell.edu/~hatcher/AT/ATch4.pdf#page=40)
 
 **证明**　若一个 $E$ 中的带基点立方体在 $B$ 中可缩，将投影的收缩同伦从原立方体起升，并在边界上指定恒等于 $e$，由引理 10.2 得到 $E$ 中的同伦。终态全部投到 $b$，所以代表来自 $F$，这证明 $\ker p_*=\operatorname{im}i_*$；反向包含由 $pi$ 常值可见。
 
 若 $[\beta]$ 的连接像为零，则它的提升顶面在 $F$ 内可以相对边界收缩到 $e$。把这段收缩接到提升上，得到整张边界在 $e$ 的立方体。其投影是在 $\beta$ 之后接常值时间段，已经在 $B$ 中与 $\beta$ 保基点同伦。所以 $\ker\partial\subseteq\operatorname{im}p_*$。若 $\beta$ 从一张完整的带基点立方体投影而来，可用那张立方体作提升，其顶面常值，说明反向包含。
 
 若一个 $F$ 中的带基点立方体沿 $i$ 后在 $E$ 中可缩，取反向收缩作为 $E$ 中的下一维立方体。它的底面和侧面常值，顶面在 $F$，投影后整个边界在 $b$，故给出一类以原纤维类为连接像。反方向则由任一提升本身给出该顶面在 $E$ 内的收缩。这证明 $\ker i_*=\operatorname{im}\partial$。
+
+在低次数，对基于 $b$ 的环路从 $e$ 起升，取终点在 $\pi_0(F)$ 中的道路分支。这给出 $\partial:\pi_1(B,b)\to\pi_0(F)$。要比较两个提升，把底空间中的端点固定同伦看成一张正方形，用两条给定提升作侧边，用常值 $e$ 作底边。引理 10.2 延拓到整个正方形，顶边给出纤维内连接两终点的路径。若把起点换成同一纤维分支中的另一点，底边可取纤维内的连接路径，同一论证说明所得终点仍在同一纤维分支。沿环路拼接时可依次提升，所以这个操作也给出 $\pi_1(B,b)$ 对 $\pi_0(F)$ 的右作用，$\partial$ 是记录基点分支的轨道映射。
+
+接上的带基点集合列为
+$$
+\pi_1(E,e)\xrightarrow{p_*}\pi_1(B,b)\xrightarrow{\partial}
+\pi_0(F)\longrightarrow\pi_0(E)\longrightarrow\pi_0(B).
+$$
+若环路的提升终点与 $e$ 在同一纤维分支，沿纤维路径接回 $e$ 可得闭提升，其在底空间中的类仍是原环路类。这给出 $\partial^{-1}([e])=\operatorname{im}p_*$。若一个纤维分支在 $E$ 中能与 $e$ 相连，该连接路径的投影为环路，故这个纤维分支在 $\partial$ 的像中。最后，若 $E$ 中一点的像可沿路径到 $b$，提升该路径使此点和某个纤维点处于同一总空间分支。这分别核对了后两处正合性。
 
 ## 10.4 Hopf 纤维化
 

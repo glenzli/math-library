@@ -28,7 +28,7 @@ Cantor 空间 $C=\{0,1\}^{\mathbb N_{\ge1}}$ 有开闭基。令 $D_j$ 为第一�
 $$
 W\cap r(U\cup V)=r((W\cap U)\cup(W\cap V))
 $$
-看出。右侧因单调性包含于左侧。反向，左侧是开集，其中每点的小邻域只要与 $W$ 相交并含该点，就同 $U\cup V$ 相交（该点在其闭包），所以属于右侧的闭包的内部。这验证了分配格的补和任意上确界，故得到所称代数。
+看出。右侧因单调性包含于左侧。反向，若 $x$ 在左侧，则它的任意开邻域 $O$ 与 $W$ 的交仍是 $x$ 的开邻域。因为 $x\in\overline{U\cup V}$，有 $O\cap W\cap(U\cup V)\ne\varnothing$。所以左侧包含于 $\overline{(W\cap U)\cup(W\cap V)}$。左侧本身开，故也包含于该闭包的内部。这验证了分配性，连同上面的补和任意上确界，给出完备 Boolean 代数。
 
 对紧 Hausdorff 空间 $X$，构造 $E=\operatorname{Stone}(\operatorname{RO}(X))$。这个空间紧 Hausdorff 且极不连通。对每个超滤子 $u$，闭集族 $\{\overline U:U\in u\}$ 的有限交非空，因为 $u$ 中的有限交是非空正则开集。取全交中的点。它唯一：若有两个不同点 $x,y$，由正则性可选正则开集 $V$ 含 $x$ 而 $\overline V$ 避开 $y$。若 $V\in u$，$y$ 被排除；若 $\neg V\in u$，其闭包 $X\setminus V$ 排除 $x$。记唯一点为 $p(u)$。
 

@@ -28,7 +28,9 @@ E\longmapsto\operatorname{Gal}(L/E),\qquad H\longmapsto L^H
 $$
 反转包含关系，并且互逆。的确，$H\subseteq\operatorname{Gal}(L/L^H)$，而两群阶都等于 $[L:L^H]$，故相等。反向，$E\subseteq L^{\operatorname{Gal}(L/E)}$，而两个中间域作为基域测得的 $L$ 的次数都为 $|\operatorname{Gal}(L/E)|$；次数塔迫使两域相等。特别地，$L^{\operatorname{Gal}(L/F)}=F$。
 
-记 $G=\operatorname{Gal}(L/F)$。对 $\sigma\in G$，由固定条件直接有 $\sigma(L^H)=L^{\sigma H\sigma^{-1}}$，所以 $H$ 正规当且仅当 $E=L^H$ 被 $G$ 的全体元素稳定。若 $E/F$ 本身是可分分裂域，它由相关 $F$-多项式的根生成，故被稳定。若它被稳定，对任何 $a\in E$，将其不同 $G$-像作为根构造首一多项式，所得系数被 $G$ 固定，故属于 $F$。该多项式在 $E$ 中分裂且无重根。取 $E$ 的有限生成元，便说明 $E$ 是这些多项式的可分分裂域。此时限制 $G\to\operatorname{Gal}(E/F)$ 满射：从一个 $F$-自同构 $E\to E$ 出发逐个添 $L$ 的分裂根，按第 7 章的嵌入说明将之延拓至 $L$。核恰为 $H$，所以 $\operatorname{Gal}(E/F)\cong G/H$。
+记 $G=\operatorname{Gal}(L/F)$。任取 $a\in L$，将其不同的 $G$-像各取一次作根，得到首一轨道多项式。$G$ 置换这些根，所以系数在固定域 $F$ 中。它有根 $a$，故被 $a$ 的最小多项式整除。另一方面，最小多项式在 $F$ 上，故 $a$ 的每个 $G$-像也都是它的根，次数至少为轨道大小。比较次数，两个多项式相等。这同时证明了 $L$ 的每个元素都可分，并给出 $[F(a):F]=[G:\operatorname{Gal}(L/F(a))]$ 的逐根解释。
+
+对 $\sigma\in G$，由固定条件直接有 $\sigma(L^H)=L^{\sigma H\sigma^{-1}}$，所以 $H$ 正规当且仅当 $E=L^H$ 被 $G$ 的全体元素稳定。若 $E/F$ 本身是可分分裂域，它由相关 $F$-多项式的根生成，故被稳定。若它被稳定，$E$ 中每个元素的轨道多项式都在 $E$ 中分裂。取 $E$ 的有限生成元，便说明 $E$ 是这些多项式的可分分裂域。此时限制 $G\to\operatorname{Gal}(E/F)$ 满射：从一个 $F$-自同构 $E\to E$ 出发逐个添 $L$ 的分裂根，按第 7 章的嵌入说明将之延拓至 $L$。核恰为 $H$，所以 $\operatorname{Gal}(E/F)\cong G/H$。
 
 ## 8.4 两个例子
 

@@ -34,6 +34,8 @@ $$
 
 这就是用自由分解 $0\to B_{n-1}\to Z_{n-1}\to H_{n-1}(C)\to0$ 计算的 $\operatorname{Ext}^1$。为检查选择，设 $P_1\hookrightarrow P_0\twoheadrightarrow H$ 和 $Q_1\hookrightarrow Q_0\twoheadrightarrow H$ 是两份自由分解。先由 $P_0$ 自由把它到 $H$ 的映射提升到 $Q_0$，再限制到核得到 $P_1\to Q_1$。若换一份提升，两者在 $P_0$ 上的差取值于 $Q_1$，记作 $s:P_0\to Q_1$。对 $\lambda:Q_1\to A$，两个拉回在 $P_1$ 上的差是 $\lambda s$ 从 $P_0$ 的限制，在余核中为零。交换 $P,Q$ 构造反向比较，两向复合和恒等都提升 $H$ 的恒等映射，故在余核上互逆。由 $\lambda\mapsto[\lambda\partial_n]$ 得到所需的核嵌入。
 
+若 $f:C\to C'$ 是链映射，它在闭链和边界上的限制组成上述自由分解之间的态射。对 $\lambda:B_{n-1}(C')\to A$，有 $\lambda\,\partial'_n f_n=\lambda\, f_{n-1}\partial_n$，因此核的识别与前复合交换。求值箭头由限制给出，也与前复合交换；系数的同态则在所有公式中后复合。这证明短正合列的自然性。选取 $C_n\to Z_n$ 的分裂投影可将求值箭头分裂，所得截面依赖这项选择。
+
 例如对 $C$ 的某一段，若 $H_{n-1}(C)=\mathbb Z/m$，则自由分解中的单射可取 $\mathbb Z\xrightarrow{m}\mathbb Z$。上面余核即 $A/mA$。所以有时上同调含有无法由对同次同调求值得到的部分。
 
 ## 8.2 杯积与链对角线
@@ -110,7 +112,7 @@ $$
 \longrightarrow 0.
 $$
 
-**证明**　由命题 8.3 可在 $C=C_*(X;R)$、$C'=C_*(Y;R)$ 的张量复形中计算。对 $C$ 记 $Z_p,B_p$ 为闭链与边界，将 $Z$ 和 $B$ 看成带零微分的分次模。$0\to Z\to C\xrightarrow{d}B[-1]\to0$ 是逐次可分裂的链复形短正合列，其中第 $i$ 次的 $B[-1]$ 为 $B_{i-1}$，且末箭头在第 $i$ 次取 $d_i$。逐次分裂保证与 $C'$ 做张量后仍短正合。$Z_p$ 与 $B_p$ 自由，所以张量后的两端同调分别按相应分次求和，项为 $Z_p\otimes H_q(C')$ 与 $B_p\otimes H_q(C')$。
+**证明**　由命题 8.3 可在 $C=C_*(X;R)$、$C'=C_*(Y;R)$ 的张量复形中计算。对 $C$ 记 $Z_p,B_p$ 为闭链与边界，以 $Z_i$ 和 $W_i=B_{i-1}$ 为逐次对象、取零微分得到两个复形 $Z,W$。$0\to Z\to C\xrightarrow{d}W\to0$ 是逐次可分裂的链复形短正合列，末箭头在第 $i$ 次取 $d_i:C_i\to B_{i-1}$。逐次分裂保证与 $C'$ 做张量后仍短正合。$Z_p$ 与 $B_p$ 自由，所以张量后的两端同调分别按相应分次求和，项为 $Z_p\otimes H_q(C')$ 与 $B_p\otimes H_q(C')$。
 
 在该长正合列中，连接同态从后者送到前者。若 $b\in B_p$，取 $c\in C_{p+1}$ 使 $dc=b$，并用闭链 $z'$ 代表 $H_q(C')$ 中的类。提升 $b\otimes z'$ 为 $c\otimes z'$，其边界就是 $b\otimes z'$（现在 $b$ 看成 $Z_p$ 中的元素）。因此连接同态在每对 $(p,q)$ 上就是包含 $B_p\hookrightarrow Z_p$ 的张量。它的余核是 $H_p(C)\otimes H_q(C')$；它的核是由自由分解 $0\to B_p\to Z_p\to H_p(C)\to0$ 计算的 $\operatorname{Tor}_1^R(H_p(C),H_q(C'))$。取所需总次数便得到短正合列。第一箭头可在链层取两个闭链的张量，再用 $E$ 映往积空间。
 

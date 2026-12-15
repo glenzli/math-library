@@ -97,6 +97,18 @@ $$
 
 ## 8.4 两个开弧的计算
 
+对一般的两开集覆盖 $U=V\cup W$，仍可用交叠计算导出截面。对内射分解 $I^\bullet$ 的每一项，松弛性使下面的差映射满射，层条件描述其核，故得到复形短正合列
+$$
+0\longrightarrow I^\bullet(U)\longrightarrow I^\bullet(V)\oplus I^\bullet(W)
+\xrightarrow{\ (a,b)\mapsto b|-a|\ } I^\bullet(V\cap W)\longrightarrow0 .
+$$
+限制到任一开集后仍是内射分解。因此长正合列给出自然的 Mayer–Vietoris 片段
+$$
+\cdots\to H^n(U,F)\to H^n(V,F)\oplus H^n(W,F)
+\to H^n(V\cap W,F)\to H^{n+1}(U,F)\to\cdots .
+$$
+若三处都无环，正次数就由零次截面的差映射计算。这说明两开集计算中各处的无环假设具体用在哪一步。
+
 令 $X=S^1$，$F=\underline{\mathbb Z}$。取 $U_1=S^1\setminus\{(-1,0)\}$、$U_2=S^1\setminus\{(1,0)\}$。两者分别同胚于开区间，交集为两条开弧的不交并。沿同胚搬运层与分解可保持截面复形和上同调。由命题 7.6，两个开弧和它们的交对该系数层均无环。因此定理 8.2 适用。
 
 零次、第 1 次和更高次的 Čech 复形为

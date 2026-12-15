@@ -27,6 +27,13 @@ $$
 
 这两个箭头分别是第一分量的包含与第二分量的投影。对集中在次数零的乘 $m$ 映射，锥在次数 $1,0$ 上的唯一可能非零微分正是乘 $m$。
 
+若有 $u:C\to C'$、$v:D\to D'$ 与 $g:C'\to D'$，并且选定 $vf-gu=d^{D'}h+hd^C$，则锥之间有链映射
+$$
+\operatorname{Cone}(f)\longrightarrow\operatorname{Cone}(g),\qquad
+(x,y)\longmapsto(vx+h_{n-1}y,uy).
+$$
+先取源锥的微分再应用此映射，第一分量为 $v d^D x+vfy-hd^C y$；反过来取目标微分，得到 $d^{D'}vx+d^{D'}hy+guy$。两式由所给同伦相等，第二分量由 $u$ 的链条件相等。若原方块严格交换，可取 $h=0$。这给出了在锥上比较同调时可直接代入的映射。
+
 ## 3.2 同调长正合列
 
 **定理 3.2（复形短正合列的连接态射）**　设 $0\to A\xrightarrow{i}B\xrightarrow{p}C\to0$ 为复形列，每个次数上的模态射列或阿贝尔范畴态射列均为短正合。则存在自然的 $\partial:H_n(C)\to H_{n-1}(A)$，使

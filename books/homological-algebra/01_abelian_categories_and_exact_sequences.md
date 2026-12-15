@@ -79,6 +79,8 @@ $$
 
 若 $h:T\to W$ 满足 $he=0$，则 $h\operatorname{pr}_T:E\oplus T\to W$ 消去上述核，故可写为 $\lambda(p,-x)$，其中 $\lambda:Y\to W$。在 $E$ 上限制给出 $\lambda p=0$，故 $\lambda=0$。再限制到 $T$ 得 $h=0$。将此应用于两个态射之差便得 $e$ 为满态射。证毕。
 
+拉回一条短正合列 $0\to A\to E\xrightarrow{p}Y\to0$ 的末项，得到 $0\to A\to E\times_Y T\to T\to0$。后一箭头的满性由引理 1.6 给出，其核由 $p$ 的核与到 $T$ 的零箭头配对得到。对偶地，沿 $a:A\to S$ 推出一条短正合列的首项，得到 $0\to S\to E\amalg_A S\to Y\to0$。若原包含为 $i:A\to E$，中项可取 $(i,-a):A\to E\oplus S$ 的余核。这些构造允许分别改变短正合列的两个端项，第六章将用它们比较扩张。
+
 **引理 1.7（检测像）**　设 $f:X\to Y$。态射 $x:T\to Y$ 经过 $\operatorname{im}f$ 当且仅当存在满态射 $e:T'\to T$ 和态射 $y:T'\to X$，使 $xe=fy$。
 
 **证明**　若 $x$ 经过像，沿分解 $T\to\operatorname{im}f$ 拉回 $p_f:X\to\operatorname{im}f$，引理 1.6 给出所需的 $e$ 和 $y$。反之，$q_fxe=q_ffy=0$，消去满态射 $e$ 得 $q_fx=0$，再使用 $i_f$ 的核泛性质。证毕。

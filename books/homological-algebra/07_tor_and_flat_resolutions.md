@@ -200,7 +200,7 @@ $$
 
 <div data-mb-exercise="ha-tor-3">
 
-**练习 7.3**　设 $M$ 是无挠阿贝尔群。直接用整数模 $\mathbb Z/m$ 的两项分解证明 $\operatorname{Tor}^{\mathbb Z}_1(M,\mathbb Z/m)=0$，再用第 7.3 节的判据证明 $\mathbb Z/m$ 在 $m\ge2$ 时不是平坦模。
+**练习 7.3**　设 $m\ge2$。直接用 $\mathbb Z/m$ 的两项分解证明，若 $M$ 无挠，则 $\operatorname{Tor}^{\mathbb Z}_1(M,\mathbb Z/m)=0$。再选择一个使此群非零的 $M$，用第 7.3 节的判据判断 $\mathbb Z/m$ 的平坦性。
 
 </div>
 
