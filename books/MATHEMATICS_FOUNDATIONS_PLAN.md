@@ -189,11 +189,11 @@
 
 | 教材 | 正文中的证明或计算 |
 | --- | --- |
-| 点集拓扑 | [在序数区间上分别检验紧致、序列紧致、局部可数性与序列连续性](point-set-topology/06_compactness.md#65-第一个不可数序数处的收敛)，再用[任意积](point-set-topology/07_products_and_tychonoff.md#71-超滤子在积中的收敛)给出紧但非序列紧致的反例。 |
-| 抽象代数 | [用 Artin–Rees 和理想判据证明完备环平坦](abstract-algebra/14_noetherian_rings_and_completion.md#145-完备环的平坦性与忠实平坦性)，再用各极大理想的剩余域检验忠实性并判断方程的解能否下降。 |
-| 同调代数 | [为 $C_2$ 的周期分解写出对角链映射](homological-algebra/12_cyclic_groups_and_koszul_complexes.md#124-符号系数与杯积)，从符号系数的一次类计算其杯平方，并用模二约化核对。 |
-| 层论与层上同调 | [计算穿孔圆盘开嵌入在原点的导出推前茎](sheaf-theory/09_derived_pushforward_and_leray.md#94-开嵌入的边界茎与实际纤维)，用指数序列追踪正次上同调类，并和空纤维比较。 |
-| 代数拓扑与同伦论 | [从闭单纯形上的平凡化导出 Serre 谱序列的第一项和局部系数微分](algebraic-topology/12_serre_spectral_sequence.md#局部平凡束的第一条微分)。一般 Serre 纤维化的相对比较仍按第 12.2 节所注明的版本引用。 |
+| 点集拓扑 | [用序数区间](point-set-topology/06_compactness.md#65-第一个不可数序数处的收敛)和[任意积](point-set-topology/07_products_and_tychonoff.md#71-超滤子在积中的收敛)区分紧致与序列紧致。[函数空间](point-set-topology/11_completeness_and_function_spaces.md)一章证明度量值的 Arzelà–Ascoli 定理，并比较紧开和一致拓扑。 |
+| 抽象代数 | [用 Artin–Rees 和理想判据检验完备环的平坦性与忠实性](abstract-algebra/14_noetherian_rings_and_completion.md#145-完备环的平坦性与忠实平坦性)。[本原元定理](abstract-algebra/08_finite_galois_theory.md#85-本原元与中间域的有限性)给出有限可分扩张为何能用单个元素呈示，也处理不可分边界。 |
+| 同调代数 | [在主理想整环上由链构造 Künneth 与泛系数列](homological-algebra/07_tor_and_flat_resolutions.md)，追踪 Tor、Ext 与分裂的自然性。[循环群算例](homological-algebra/12_cyclic_groups_and_koszul_complexes.md#124-符号系数与杯积)用对角链映射计算带符号系数的杯平方。 |
+| 层论与层上同调 | [算出穿孔圆盘开嵌入的导出推前茎](sheaf-theory/09_derived_pushforward_and_leray.md#94-开嵌入的边界茎与实际纤维)。[投影公式](sheaf-theory/09_derived_pushforward_and_leray.md#95-有限局部自由系数的投影公式)说明有限局部自由系数如何移入推前，借无限离散纤维核对秩的限制。 |
+| 代数拓扑与同伦论 | [从平凡化推导 Serre 谱序列的第一项及局部系数微分](algebraic-topology/12_serre_spectral_sequence.md#局部平凡束的第一条微分)。[实射影平面](algebraic-topology/08_cohomology_and_products.md#86-bockstein-与实射影平面的模二杯积)的杯平方由模四提升障碍计算。一般 Serre 纤维化的相对比较按第 12.2 节注明的版本引用。 |
 
 《算术张量几何》可另用一个固定的多项式证书代入有限处传递，把素理想幂条件、系数分母和取迹后的整除估计放进同一实例。
 

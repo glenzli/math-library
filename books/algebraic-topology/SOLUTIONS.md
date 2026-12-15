@@ -195,6 +195,12 @@ $$
 
 </div>
 
+<div data-mb-solution="cohomology-bockstein-attachment-parity-answer" data-mb-for="cohomology-bockstein-attachment-parity">
+
+**解答 8.3**　胞腔微分从次数二到次数一为乘 $m$，故 $H_1(X_m)=\mathbb Z/m$。由泛系数公式，$H^1(X_m;A)=\operatorname{Hom}(\mathbb Z/m,A)$。当 $4\mid m$ 时，生成元可被送到模四的 $1$，它约化后给出 $u$。于是 $\beta(u)=0$，故 $u^2=0$。当 $m\equiv2\pmod 4$ 时，模四值只能为 $0$ 或 $2$，约化后均为零。由长正合列，$\beta(u)\ne0$，故 $u^2$ 非零。两类偶数给出相同的模二胞腔微分，但杯平方区分了它们。
+
+</div>
+
 [返回第八章练习](08_cohomology_and_products.md#练习)
 
 ## 第九章

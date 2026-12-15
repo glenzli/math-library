@@ -25,7 +25,7 @@ Curio 收录我感兴趣、愿意长期研究，并与 AI 一起认真写成的�
 
 ### 数学基础教材
 
-五本基础教材共 71 章，附 216 道习题及逐题解答。
+五本基础教材共 71 章，附 221 道习题及逐题解答。
 
 - [点集拓扑](books/point-set-topology/README.md)　从度量、开集和商空间到紧空间、profinite 重建、Stone 对偶与 Gleason 投射覆盖。
 - [抽象代数](books/abstract-algebra/README.md)　从群、环、域到 Galois 对应、模的张量与局部化、完备化和群表示。

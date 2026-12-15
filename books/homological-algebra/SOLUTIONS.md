@@ -186,6 +186,12 @@ $$
 
 </div>
 
+<div data-mb-solution="ha-universal-coefficients-two-relations-answer" data-mb-for="ha-universal-coefficients-two-relations">
+
+**解答 7.4**　整数同调为 $H_0(C)=\mathbb Z/6$、$H_1(C)=\mathbb Z/2$、$H_2(C)=0$。模 $4$ 后两个非零整数系数都成为乘 $2$，所以张量同调从零次起分别是 $N/2N$、$N[2]a\oplus (N/2N)b$、$N[2]c$。其中一次的 $a$ 分量记录乘 $6$ 后新出现的核，对应 $\operatorname{Tor}_1^{\mathbb Z}(H_0(C),N)$。Hom 的零次微分将 $u$ 送到 $(2u,0)$，一次将 $(v,w)$ 送到 $2w$。故上同调从零次起分别是 $N[2]$、$(N/2N)\oplus N[2]$、$N/2N$，一次的第一个分量对应 $\operatorname{Ext}^1_{\mathbb Z}(H_0(C),N)$。这里 $N[2]$ 与 $N/2N$ 都同构于 $\mathbb Z/2$。
+
+</div>
+
 ## 第八章
 
 <div data-mb-solution="ha-spectral-1-solution" data-mb-for="ha-spectral-1">

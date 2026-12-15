@@ -143,6 +143,48 @@ $$
 
 把自由分解 $\mathbb Z\xrightarrow{2}\mathbb Z$ 与 $\mathbb Z/2$ 张量后，微分为零，核为 $\mathbb Z/2$。故三次同调为 $\mathbb Z/2$。这个三次类来自两个一次群的扭项；给 $H_*(Y)$ 直接取有分次的张量，只会在次数至多二得到贡献。
 
+## 8.6 Bockstein 与实射影平面的模二杯积
+
+当一个模二上闭链无法提升为模四上闭链时，提升后的上边界会留下一个更高次的类。在次数一，这个障碍恰可用杯平方计算。
+
+对空间 $X$ 取系数短正合列
+
+$$
+0\longrightarrow\mathbb F_2
+\xrightarrow{\ \bar 1\mapsto\bar 2\ }\mathbb Z/4
+\longrightarrow\mathbb F_2\longrightarrow0.
+$$
+
+奇异链逐次自由，因而取 $\operatorname{Hom}_{\mathbb Z}(C_*(X),-)$ 后仍逐次短正合。连接同态 $\beta:H^n(X;\mathbb F_2)\to H^{n+1}(X;\mathbb F_2)$ 称为这个系数列的 **Bockstein 同态**。
+
+对模二上闭链 $a$，先选整数上链提升 $\widetilde a$。$\delta\widetilde a$ 在每个单纯形上是偶数，故 $\delta\widetilde a/2$ 是整数上链并且闭。按连接同态的构造，$\beta([a])$ 就是这个上链约化模二的类。换提升时，$\widetilde a$ 只加了 $2b$，所得模二代表因此只加了一个上边界。特别地，$\beta([a])$ 有整数上闭链提升，故 $\beta^2=0$。把整数提升的杯积当作乘积类的提升，再用命题 8.2 的 Leibniz 公式，除以二并约化，可得 $\beta(uv)=\beta(u)v+u\beta(v)$，其中整数符号在模二时化为正号。
+
+**命题（一次类的平方）**　对 $u\in H^1(X;\mathbb F_2)$，有 $\beta(u)=u\smile u$。
+
+**证明**　取一次上闭链 $a$ 表示 $u$，将它在每条奇异边上的值提升为整数 $0$ 或 $1$。在一个奇异三角形上，把三条边的提升值记为 $a_{01},a_{12},a_{02}$。因为 $a$ 闭，$a_{02}$ 是 $a_{01}+a_{12}$ 模二后的 $0$ 或 $1$，所以
+
+$$
+(\delta\widetilde a)(\sigma)
+=a_{12}-a_{02}+a_{01}
+=2a_{01}a_{12}.
+$$
+
+除以二后正是杯积定义中前后两条边的乘积。因此 $\beta$ 的代表与 $a\smile a$ 相同。证毕。
+
+令 $X=\mathbb RP^2$。由第七章，$H_0(X)=\mathbb Z$、$H_1(X)=\mathbb Z/2$、$H_2(X)=0$，更高次数为零。泛系数短正合列给出 $H^1(X;A)\cong\operatorname{Hom}(\mathbb Z/2,A)$，其识别与系数变化相容。取 $A=\mathbb Z/4$ 时，非零同态将生成元送到模四的 $2$，经模二约化后为零。因此
+
+$$
+H^1(X;\mathbb Z/4)\longrightarrow H^1(X;\mathbb F_2)
+$$
+
+是零映射，长正合列使 $\beta:H^1(X;\mathbb F_2)\to H^2(X;\mathbb F_2)$ 为单射。一次与二次上同调均为 $\mathbb F_2$，其中后二次群来自 $\operatorname{Ext}^1_{\mathbb Z}(\mathbb Z/2,\mathbb F_2)$。令 $u$ 为一次非零类，则 $u^2=\beta(u)$ 生成二次，三次以上因泛系数式两端均零而消失。加上连通空间的零次单位，得到
+
+$$
+H^*(\mathbb RP^2;\mathbb F_2)\cong\mathbb F_2[u]/(u^3),\qquad |u|=1.
+$$
+
+平方是否为零在这里由一次类能否提升到模四系数决定，这条信息可以直接从整系数胞腔链的乘 $2$ 边界读出。 [Hatcher, *Algebraic Topology*, §3.2，实射影空间的上同调环](https://pi.math.cornell.edu/~hatcher/AT/ATch3.pdf#page=36)
+
 ## 练习
 
 <div data-mb-exercise="cohomology-moore-space">
@@ -154,6 +196,12 @@ $$
 <div data-mb-exercise="cohomology-torus-kunneth">
 
 **练习 8.2**　使用 Künneth 公式重新计算 $T^2=S^1\times S^1$ 的三个非零整数系数同调群。指出哪个张量项产生二维同调。
+
+</div>
+
+<div data-mb-exercise="cohomology-bockstein-attachment-parity">
+
+**练习 8.3**　令 $X_m$ 为将一个二维胞腔沿度数 $m$ 的映射附着到圆所得的空间，其中 $m\ge2$ 为偶数。设 $u$ 为 $H^1(X_m;\mathbb F_2)$ 的非零类。确定哪些 $m$ 使 $u^2$ 非零。
 
 </div>
 

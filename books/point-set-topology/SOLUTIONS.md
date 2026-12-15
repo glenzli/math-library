@@ -246,6 +246,12 @@ $$
 
 </div>
 
+<div data-mb-solution="ascoli-incomplete-values-answer" data-mb-for="ascoli-incomplete-values">
+
+**解答 11.4.** 常值函数在任意两点的振荡都是零。给定 $\varepsilon>0$，足够靠后的 $q_n$ 都与某个固定尾项相距小于 $\varepsilon$，这是实数列的 Cauchy 性。再给剩余有限个值各取一个球，就得到取值集的有限覆盖。若有一致收敛子列，固定一点取值，便得到在 $\mathbb Q$ 中有极限的子列。但它在 $\mathbb R$ 中的极限必为 $\sqrt2$。因此取值集在 $\mathbb Q$ 中的闭包不紧，其全有界性无法保证函数族的相对紧致性。
+
+</div>
+
 ## 第十二章
 
 <div data-mb-solution="profinite-product-basic-answer" data-mb-for="profinite-product-basic">

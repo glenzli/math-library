@@ -286,6 +286,12 @@ $$
 
 </div>
 
+<div data-mb-solution="sh-answer-9-5" data-mb-for="sh-9-5">
+
+**解答 9.5.** 每个开弧上的系数层是常值整数层，交集由两个常值开弧组成。由命题 7.6，这是无环覆盖。用 $U$ 上的基写交叠处的值，Čech 微分为 $(a,b)\mapsto(b-a,-b-a)$。其核为零，因为 $b=a$ 和 $-b=a$ 迫使 $2a=0$。其像由两个分量同奇偶的整数组成，因为 $b=(s-t)/2$ 和 $a=-(s+t)/2$ 解出任意这样的目标对 $(s,t)$。所以余核是 $\mathbb Z/2$，由 $(s,t)\mapsto s+t\bmod 2$ 给出。故 $H^1(Y,L)=\mathbb Z/2$，其余非负次数均为零。有限张覆盖的直接像正合，且 $f_*\underline{\mathbb Z}=\underline{\mathbb Z}^2$。投影公式给出 $f_* f^{-1}L\cong L^{\oplus2}$，再由 Leray 得 $H^n(X,f^{-1}L)\cong H^n(Y,L)^{\oplus2}$，所以只在一次非零，值为 $(\mathbb Z/2)^2$。
+
+</div>
+
 ## 第十章解答
 
 [返回第十章练习](10_affines_and_projective_line.md#练习)

@@ -179,6 +179,12 @@ $$
 
 </div>
 
+<div data-mb-solution="galois-inseparable-no-primitive-answer" data-mb-for="galois-inseparable-no-primitive">
+
+**解答 8.4.** 因 $s,t$ 各自满足次数 $p$ 的方程，$[L:K]\le p^2$。考察 $s^it^j$，其中 $0\le i,j<p$。若它们在 $K$ 上有线性关系，清除所有分母后，每个系数可写为 $s^p,t^p$ 的多项式。把等式展开，各项中的 $s,t$ 指数模 $p$ 分别为 $i,j$，所以不同的 $(i,j)$ 不会产生同一个单项式。由 $s,t$ 独立，各系数多项式均为零。这给出 $p^2$ 个线性无关元，故次数为 $p^2$。对任意有理函数 $z(s,t)$ 取 $p$ 次幂，将分子分母逐项取幂后只含 $s^p,t^p$，所以 $z^p\in K$。于是 $z$ 在 $K$ 上满足次数 $p$ 的方程，不能单独生成次数 $p^2$ 的扩张。
+
+</div>
+
 ## 第九章
 
 <div data-mb-solution="module-free-cyclic-answer" data-mb-for="module-free-cyclic">

@@ -127,6 +127,45 @@ $$
 
 这样，同一张开嵌入在原点的高次推前茎是 $\mathbb Z$，而空纤维的一次层上同调为零。两个结果分别来自穿孔邻域的限制系统和实际纤维，故这里不能用取实际纤维的上同调替换茎公式。
 
+## 9.5 有限局部自由系数的投影公式
+
+若底空间上另有一个有限自由系数层，张量在局部只是取有限份副本。投影公式说明，当这些副本在不同开集上用不同基描述时，仍可以在推前之前或之后张量。以下的张量是第五章的层张量，系数环是相应空间上的常值整数环层。
+
+**定理（投影公式）.** 设 $f:X\to Y$ 连续，$F$ 是 $X$ 上的阿贝尔群层，$L$ 是 $Y$ 上有限局部自由的整数模层，即每点附近同构于某个 $\underline{\mathbb Z}^{\,r}$，其中 $r$ 有限。对每个 $q\ge0$ 有自然同构
+
+$$
+(R^qf_*F)\otimes L\longrightarrow R^qf_*(F\otimes f^{-1}L).
+$$
+
+**证明.** 先构造零次的比较映射。在开集 $V\subseteq Y$，给定 $s\in F(f^{-1}V)$、$t\in L(V)$，把 $t$ 拉至 $f^{-1}V$ 并取张量截面 $s\otimes f^{-1}t$。标量限制与拉回相容，所以在每个开集上这是配平映射，且与开集限制交换。层化得到
+
+$$
+f_*F\otimes L\longrightarrow f_*(F\otimes f^{-1}L).
+$$
+
+在 $L$ 有一组 $r$ 元基的开集 $U$ 上，$f^{-1}L$ 在 $f^{-1}U$ 上有拉回的基。无论先推前还是先张量，在任意 $V\subseteq U$ 上都得到 $F(f^{-1}V)$ 的 $r$ 份直和。这来自有限直和等于有限积，而取截面保持有限积。比较箭头按坐标为恒等，故它在覆盖 $Y$ 的这些开集上为同构，从而是层同构。
+
+为进入正次数，记 $M=f^{-1}L$。它有限局部自由，所以与它张量在每个茎上取有限份副本，是正合函子。它也保持内射层。确实，令 $M^\vee=\underline{\operatorname{Hom}}(M,\underline{\mathbb Z})$。局部对偶基验证自然映射 $M\otimes I\to\underline{\operatorname{Hom}}(M^\vee,I)$ 是同构，其公式为 $(m\otimes b)(\lambda)=\lambda(m)b$。由第五章的张量–Hom 伴随，
+
+$$
+\operatorname{Hom}(A,M\otimes I)\cong \operatorname{Hom}(A\otimes M^\vee,I).
+$$
+
+$M^\vee$ 仍有限局部自由，所以若 $A$ 嵌入 $B$，张量后 $A\otimes M^\vee$ 仍嵌入 $B\otimes M^\vee$。对右侧用 $I$ 的内射性延拓，再经伴随返回，即得到 $M\otimes I$ 的内射性。
+
+现在取 $F$ 的内射分解 $I^\bullet$。上面的两项性质使 $I^\bullet\otimes M$ 成为 $F\otimes M$ 的内射分解。把零次的比较逐项用在这一分解上，由其自然性得到一条复形同构。因为 $-\otimes L$ 在 $Y$ 上也正合，它与取上同调交换，遂得所述各 $q$ 的同构。$\square$ [Stacks Project，有限局部自由系数的投影公式](https://stacks.math.columbia.edu/tag/01E6)
+
+有限秩条件在零次就会影响结果。取 $X=\mathbb N$ 为离散空间，$f:X\to\{*\}$，$F=\underline{\mathbb Z}$，并取单点上的 $L=\bigoplus_{j\ge1}\mathbb Z e_j$。这时零次比较化为
+
+$$
+\left(\prod_{n\ge1}\mathbb Z\right)\otimes_{\mathbb Z}
+\left(\bigoplus_{j\ge1}\mathbb Z e_j\right)
+\longrightarrow
+\prod_{n\ge1}\left(\bigoplus_{j\ge1}\mathbb Z e_j\right).
+$$
+
+左边的每个元素只使用有限多个 $e_j$，所以它的像在所有 $n$ 处共享一个有限支撑集。右边的截面 $(e_n)_{n\ge1}$ 在每点都合法，却没有这样的共同有限支撑，故比较映射不满。
+
 ## 练习
 
 <div data-mb-exercise="sh-9-1">
@@ -150,6 +189,12 @@ $$
 <div data-mb-exercise="sh-9-4">
 
 **练习 9.4.** 令 $Y=\{o,a,b,c,d\}$，按 $o<a,b$ 及 $a,b<c,d$ 生成偏序，并取上闭集作开集。令 $X=Y\setminus\{o\}$，记开嵌入为 $j:X\hookrightarrow Y$。用开集 $\{a,c,d\}$ 与 $\{b,c,d\}$ 覆盖 $X$，证明对常值系数层 $\underline A$，$(R^1j_*\underline A)_o\cong A$，且 $(R^qj_*\underline A)_o=0$ 对 $q>1$ 成立。$j^{-1}(o)$ 是什么？
+
+</div>
+
+<div data-mb-exercise="sh-9-5">
+
+**练习 9.5.** 在 $Y=S^1$ 的两开弧覆盖 $U=S^1\setminus\{(-1,0)\}$、$V=S^1\setminus\{(1,0)\}$ 上分别取 $\underline{\mathbb Z}$。将它们在上半圆交叠上用恒等、下半圆交叠上用乘 $-1$ 粘成层 $L$。计算 $H^n(Y,L)$。再令 $f:X\to Y$ 为两份圆周分别恒等映到 $Y$ 的覆盖，利用投影公式计算 $H^n(X,f^{-1}L)$。
 
 </div>
 

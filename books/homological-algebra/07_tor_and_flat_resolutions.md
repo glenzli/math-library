@@ -134,6 +134,54 @@ $$
 
 这是凝聚群的同构。在紧 Hausdorff 测试空间 $T$ 上，右边取值于从 $T$ 到有限离散群 $N[2]\oplus N[6]$ 的连续映射。另一方面，凝聚阿贝尔群范畴中的 $\operatorname{Ext}^1_{\mathbf{CondAb}}(\underline M,\underline N)$ 是一个普通阿贝尔群，按同一命题由 $N=\underline N(*)$ 上的一次 Hom 余核算出，仍得 $N/2N\oplus N/6N$。这个转接用到了离散源、有限自由分解和单点取值的正合性。
 
+## 7.6 张量复形的 Künneth 公式
+
+设 $R$ 是主理想整环，$C$ 是逐次有限自由的 $R$-链复形，$D$ 是任意 $R$-链复形。张量复形用直和总化，微分在 $C_p\otimes_R D_q$ 上为 $d_C\otimes 1+(-1)^p1\otimes d_D$。下面把张量后的同调分成闭链的张量和一次 Tor 两部分。
+
+**定理。** 对每个总次数 $n$ 有自然短正合列
+
+$$
+0\longrightarrow\bigoplus_{p+q=n}H_p(C)\otimes_R H_q(D)
+\longrightarrow H_n(C\otimes_R D)
+\longrightarrow\bigoplus_{p+q=n-1}\operatorname{Tor}_1^R(H_p(C),H_q(D))
+\longrightarrow0.
+$$
+
+**证明。** 记 $Z_p=\ker d^C_p$、$B_p=\operatorname{im}d^C_{p+1}$。有限自由模的子模自由，可按自由模秩归纳证明。将子模投影至最后一个坐标，像是一个主理想。若像非零，从子模中取一个生成元的提升，便把这份秩一自由商分裂出来。投影的核位于少一个坐标的自由模中，故由归纳自由。于是 $Z_p,B_p$ 都是自由模。
+
+令 $Z$ 为以 $Z_p$ 作各次项、微分为零的复形，令 $W_p=B_{p-1}$，同样取零微分。微分 $C_p\to B_{p-1}$ 给出逐次可分裂的短正合复形列 $0\to Z\to C\to W\to0$。和 $D$ 张量后保持短正合。由于 $Z_p,W_p$ 自由，两端的同调分别由 $Z_p$ 与 $W_p$ 和 $H_q(D)$ 的张量按总次数求和。
+
+计算连接同态。取 $b\in B_p$、闭链 $z\in D_q$，则 $b\otimes[z]$ 位于 $H_{p+q+1}(W\otimes D)$。选 $c\in C_{p+1}$ 使 $d_Cc=b$，用 $c\otimes z$ 提升。它的边界是 $b\otimes z$，因为 $d_Dz=0$。所以连接同态在每对 $(p,q)$ 上恰是 $B_p\hookrightarrow Z_p$ 与 $H_q(D)$ 的张量。它的余核为 $H_p(C)\otimes H_q(D)$。其核由自由分解 $0\to B_p\to Z_p\to H_p(C)\to0$ 计算，正是 $\operatorname{Tor}_1^R(H_p(C),H_q(D))$。
+
+从长正合列取这一连接箭头的余核与下一连接箭头的核，得到所述短正合列。左箭头把闭链类的张量 $[x]\otimes[z]$ 送到 $[x\otimes z]$。右箭头来自 $C\to W$，在每一对次数进入相应的 Tor 核。这些比较与链映射交换，因为限制到闭链、边界以及取连接同态都是自然的。证毕。
+
+若 $D=N[0]$，其中 $N$ 为在零次的单个模，就得到同调的泛系数短正合列
+
+$$
+0\longrightarrow H_n(C)\otimes_R N\longrightarrow H_n(C\otimes_RN)
+\longrightarrow\operatorname{Tor}_1^R(H_{n-1}(C),N)\longrightarrow0.
+$$
+
+选择分裂 $C_j\cong Z_j\oplus B_{j-1}$，微分成为 $(z,b)\mapsto(b,0)$，这里把 $b$ 包含进 $Z_{j-1}$。张量后，闭链的第一分量任意，第二分量位于 $B_{j-1}\otimes N\to Z_{j-1}\otimes N$ 的核。边界全部在第一分量内。因此选择好这些坐标后，短正合列分裂，其第二个直和分量正是所求 Tor。
+
+## 7.7 对偶复形的泛系数公式
+
+沿用同一个 $C$。对 $R$-模 $N$，将 $\operatorname{Hom}_R(C_j,N)$ 放在上链次数 $j$，微分定义为预复合 $d^C_{j+1}$。于是有自然短正合列
+
+$$
+0\longrightarrow\operatorname{Ext}^1_R(H_{n-1}(C),N)
+\longrightarrow H^n(\operatorname{Hom}_R(C,N))
+\longrightarrow\operatorname{Hom}_R(H_n(C),N)\longrightarrow0.
+$$
+
+右箭头把上闭链限制到 $Z_n$，再经 $B_n$ 取商。上边界在 $Z_n$ 上为零。对任一 $H_n(C)\to N$，先沿 $Z_n\to H_n(C)$ 拉回，再用 $C_n\to Z_n$ 的分裂投影延拓，得到一个上闭链。所以右箭头满，所选投影还给出分裂。
+
+若一个上闭链的求值为零，则它在 $Z_n$ 上为零，唯一写成 $\lambda d^C_n$，其中 $\lambda:B_{n-1}\to N$。它是上边界当且仅当 $\lambda$ 可以延拓到 $C_{n-1}$。由 $C_{n-1}/Z_{n-1}$ 自由，此条件又等价于延拓到 $Z_{n-1}$。因此核由 $\operatorname{Hom}(B_{n-1},N)$ 模掉从 $Z_{n-1}$ 来的同态给出，正是第 6.1 节的 Ext 余核。表示公式 $\lambda\mapsto[\lambda d^C_n]$ 与系数变化以及链映射的前复合相容，所以核的识别自然。
+
+两条泛系数列的分裂确实会受链坐标选择影响。取只在次数 $1,0$ 非零的整数链复形，令 $C_1=\mathbb Z e\oplus\mathbb Z f$、$C_0=\mathbb Z g$，取 $d(e)=mg$、$d(f)=0$，其中 $m\ge2$。链自同构 $e\mapsto e+f$、$f\mapsto f$、$g\mapsto g$ 在所有同调群上为恒等。在整数系数的上同调中，用在 $e$ 上的模 $m$ 取值及在 $f$ 上的整数取值记一次类 $(a,b)$。拉回把它改为 $(a+b,b)$。右侧 Hom 的生成元 $b=1$ 的任何提升都会被改动，因此不存在与所有链映射相容的分裂。
+
+对同一复形改取 $N=\mathbb Z/m$ 的张量，微分成为零，$H_1(C\otimes N)=Ne\oplus Nf$。通往 Tor 的映射取 $e$ 的坐标，映到 $1$ 的任一类形如 $e+bf$，也被该自同构改动。这给出同调一侧同样的自然性障碍。
+
 ## 练习
 
 [查看本章题解](SOLUTIONS.md#第七章)
@@ -152,6 +200,12 @@ $$
 
 <div data-mb-exercise="ha-tor-3">
 
-**练习 7.3**　设 $M$ 是无挠阿贝尔群。直接用整数模 $\mathbb Z/m$ 的两项分解证明 $\operatorname{Tor}^{\mathbb Z}_1(M,\mathbb Z/m)=0$，再将上一节的判据用于证明 $\mathbb Z/m$ 在 $m\ge2$ 时不是平坦模。
+**练习 7.3**　设 $M$ 是无挠阿贝尔群。直接用整数模 $\mathbb Z/m$ 的两项分解证明 $\operatorname{Tor}^{\mathbb Z}_1(M,\mathbb Z/m)=0$，再用第 7.3 节的判据证明 $\mathbb Z/m$ 在 $m\ge2$ 时不是平坦模。
+
+</div>
+
+<div data-mb-exercise="ha-universal-coefficients-two-relations">
+
+**练习 7.4**　取 $C_2=\mathbb Z c$、$C_1=\mathbb Z a\oplus\mathbb Z b$、$C_0=\mathbb Z g$，其余项为零。微分为 $d(c)=2b$、$d(a)=6g$、$d(b)=0$。令 $N=\mathbb Z/4$。计算 $H_*(C\otimes N)$ 与 $H^*(\operatorname{Hom}(C,N))$，并分别指出次数一中哪部分来自 Tor 或 Ext。
 
 </div>
