@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "stochastic-calculus",
+  "title": "随机微积分",
+  "description": "随机微积分的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-stochastic-calculus",
+      "file": "01_introduction_to_stochastic_calculus.md",
+      "title": "第一章　简单被积过程与 Itô 等距"
+    },
+    {
+      "id": "brownian-quadratic-variation",
+      "file": "02_brownian_quadratic_variation.md",
+      "title": "第二章　为什么平方增量的总和没有消失"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

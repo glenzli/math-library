@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "proof-theory",
+  "title": "证明论",
+  "description": "证明论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-proof-theory",
+      "file": "01_introduction_to_proof_theory.md",
+      "title": "第一章　直觉主义蕴涵片段的自然演绎规约"
+    },
+    {
+      "id": "sequent-structural-rules",
+      "file": "02_sequent_structural_rules.md",
+      "title": "第二章　同一个前提为什么能用两次"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

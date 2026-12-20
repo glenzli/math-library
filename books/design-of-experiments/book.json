@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "design-of-experiments",
+  "title": "试验设计",
+  "description": "试验设计的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-design-of-experiments",
+      "file": "01_introduction_to_design_of_experiments.md",
+      "title": "第一章　四个单位的完全随机分配"
+    },
+    {
+      "id": "blocked-randomization",
+      "file": "02_blocked_randomization.md",
+      "title": "第二章　先配对再抽签究竟改变了什么"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

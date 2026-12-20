@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "queueing-theory",
+  "title": "排队论",
+  "description": "排队论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-queueing-theory",
+      "file": "01_introduction_to_queueing_theory.md",
+      "title": "第一章　单服务台的平稳队长"
+    },
+    {
+      "id": "queue-little-identity",
+      "file": "02_queue_little_identity.md",
+      "title": "第二章　在队人数怎样累计成等待时间"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

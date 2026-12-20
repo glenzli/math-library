@@ -1,0 +1,289 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 解。** 初始温差 $T_2(0)-T_1(0)=40\,\mathrm{K}$。由命题 1.3，$T_2(t)-T_1(t)$ 也按因子 $e^{-\lambda t}$ 衰减，因此
+$$
+e^{-\lambda(2\,\mathrm{s})}=\frac{10}{40}=\frac14,\qquad
+\lambda=(\log 2)\,\mathrm{s}^{-1}.
+$$
+用命题 1.3 中 $\lambda$ 与 $k$ 的关系，得到
+$$
+k=\frac{\lambda}{C_1^{-1}+C_2^{-1}}
+=\frac34\log 2\,\mathrm{W/K}.
+$$
+
+由命题 1.2 的守恒式，$T_*=(3\cdot 290+330)\,\mathrm{K}/4=300\,\mathrm{K}$。在 $2\,\mathrm{s}$ 时，式 (1.2) 的权重 $r$ 等于 $1/4$，所以
+$$
+T_1(2\,\mathrm{s})=\left(300-\frac{10}{4}\right)\mathrm{K}=297.5\,\mathrm{K},
+\qquad
+T_2(2\,\mathrm{s})=\left(300+\frac{30}{4}\right)\mathrm{K}=307.5\,\mathrm{K}.
+$$
+初始通量 $J(0)=k(-40\,\mathrm{K})<0$。按照定义 1.1 的正方向，能量最初从库 $2$ 流向库 $1$。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 解。** 两库热容相等，且 $k>0$，由命题 1.3，终温是初温的算术平均 $T_*=3T_0/2$。用定义 1.4 分别以极限温度的熵减去初温的熵，得到
+$$
+\Delta S_1=C\log\frac{3T_0/2}{2T_0}=C\log\frac34<0,\qquad
+\Delta S_2=C\log\frac{3T_0/2}{T_0}=C\log\frac32>0.
+$$
+因此
+$$
+\Delta S_{\mathrm{tot}}=C\log\frac98>0.
+$$
+改用 $\alpha T_{\mathrm{ref}}$ 后，每个库在每个温度上的熵值都比原来少 $C\log\alpha$。计算同一库的终态减初态时，这个常数相消，所以两个分库熵变与总熵变都不变。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 解。** 令 $x=T_1$，则约束给出 $T_2=y(x)=(B-C_1x)/C_2$。正温要求 $0<x<B/C_1$。在这个开区间上，定义 1.4 的总熵是
+$$
+F(x)=C_1\log\frac{x}{T_{\mathrm{ref}}}
+     +C_2\log\frac{y(x)}{T_{\mathrm{ref}}}.
+$$
+由于 $y'(x)=-C_1/C_2$，
+$$
+F'(x)=C_1\left(\frac1x-\frac1{y(x)}\right)
+     =\frac{C_1(y(x)-x)}{x\,y(x)}.
+$$
+分母为正，$y(x)-x=(B-(C_1+C_2)x)/C_2$。因此 $F'$ 在 $x_* = B/(C_1+C_2)$ 左边为正，在右边为负。因为 $0<x_*<B/C_1$，对任意不同于 $x_*$ 的可行 $x$，在连接 $x$ 与 $x_*$ 的闭区间上应用中值定理，就得到 $F(x)<F(x_*)$。
+
+所以唯一最大点是 $T_1=T_2=B/(C_1+C_2)$，最大值为
+$$
+(C_1+C_2)\log\frac{B}{(C_1+C_2)T_{\mathrm{ref}}}.
+$$
+若 $B=C_1a_1+C_2a_2$，这个最大点就在命题 1.2 给出的守恒约束上。极值计算找到了该约束下熵最高的状态，并没有假定实际演化一定能到达它。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 解。** 由命题 1.3 的温差公式和命题 1.5 的熵率公式，
+$$
+\dot S_{\mathrm{tot}}(u)
+=\frac{k\Delta_0^2}{T_1(u)T_2(u)}e^{-2\lambda u}.
+$$
+命题 1.3 保证 $m^2\le T_1(u)T_2(u)\le M^2$，且 $m>0$。所以
+$$
+\frac{k\Delta_0^2}{M^2}e^{-2\lambda u}
+\le \dot S_{\mathrm{tot}}(u)
+\le \frac{k\Delta_0^2}{m^2}e^{-2\lambda u}.
+$$
+在有限区间 $[t,b]$ 上，熵率连续，由微积分基本定理，其中间一项的积分为 $S_{\mathrm{tot}}(b)-S_{\mathrm{tot}}(t)$。令 $b\to\infty$，用命题 1.5 的极限和 $\lambda>0$，得到
+$$
+\frac{k\Delta_0^2}{2\lambda M^2}e^{-2\lambda t}
+\le S_*-S_{\mathrm{tot}}(t)
+\le \frac{k\Delta_0^2}{2\lambda m^2}e^{-2\lambda t}.
+$$
+
+要得到准确的极限，取任意 $0<\varepsilon<T_*$。由命题 1.3 的收敛结论，当 $t$ 足够大时，对所有 $u\ge t$，两温度都在 $[T_*-\varepsilon,T_*+\varepsilon]$ 内。用这两个端点替换积分估计中的 $m,M$，并令 $A=k\Delta_0^2/(2\lambda)$，便有
+$$
+\frac{A}{(T_*+\varepsilon)^2}
+\le e^{2\lambda t}\bigl(S_*-S_{\mathrm{tot}}(t)\bigr)
+\le \frac{A}{(T_*-\varepsilon)^2}.
+$$
+当 $\varepsilon\downarrow 0$，两个界趋于同一个值，故所求极限为
+$$
+\frac{k\Delta_0^2}{2\lambda T_*^2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 解。** 这里 $k<0$，不能直接套用命题 1.3 的正性结论。不过，式 (1.1) 相加仍给出 $T_1+T_2=700\,\mathrm{K}$，因为这一步只用到两个通量相消。令 $\Delta=T_1-T_2$，两式相减给出 $\dot\Delta=(2\,\mathrm{s}^{-1})\Delta$。用命题 1.3 证明中的乘积法，把 $e^{-2t/(1\,\mathrm{s})}$ 乘到 $\Delta$ 上，所得乘积的导数为零。由初值 $\Delta(0)=100\,\mathrm{K}$，解得
+$$
+T_1(t)=\left(350+50e^{2t/(1\,\mathrm{s})}\right)\mathrm{K},\qquad
+T_2(t)=\left(350-50e^{2t/(1\,\mathrm{s})}\right)\mathrm{K}.
+$$
+这两式满足初值，求导后也满足原方程。第一库一直为正；第二库严格降温，在 $e^{2t/(1\,\mathrm{s})}=7$ 时首次到达零。因此两温度保持为正的区间是 $0\le t<(\log 7)\,\mathrm{s}/2$。
+
+在这个区间内，定义 1.4 的对数仍有定义。对它求导，再用式 (1.1)，得到
+$$
+\dot S_{\mathrm{tot}}
+=-\frac{J}{T_1}+\frac{J}{T_2}
+=k\frac{(T_1-T_2)^2}{T_1T_2}<0.
+$$
+最后的符号来自 $k<0$、温差不为零且两温度为正。由中值定理，总熵在该区间严格下降。负系数让能量从较冷的库流向较热的库；能量依旧守恒，却不再保证温度始终为正，也不再给出增熵。到第二库温度为零时，定义 1.4 的熵公式已不能使用。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。**　右库无其他能量交换，由命题 2.1 的能量账，$J=\dot E_R=-7\,\mathrm W$。由定义 2.1，
+$$
+X=\left(\frac1{320}-\frac1{280}\right)\mathrm{K}^{-1}
+=-\frac{1}{2240}\,\mathrm{K}^{-1}.
+$$
+故 $\sigma=JX=(1/320)\,\mathrm{W/K}>0$。热流从较热的右库流向较冷的左库。若实际传热反向而温度不变，则 $J=+7\,\mathrm W$，$X$ 仍为负，所得 $\sigma=-(1/320)\,\mathrm{W/K}$。这不满足孤立系统的熵不减条件。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。**　按命题 2.1，$X\ge 0$ 时 $\sigma=aX^2$，$X<0$ 时 $\sigma=bX^2$，所以熵产率总是非负。由定义 2.1，在固定平均温度下，
+$$
+\frac{X}{\delta}=\frac{1}{T_0^2-\delta^2/4}\longrightarrow\frac1{T_0^2}
+\qquad(\delta\to 0,\ \delta\ne 0).
+$$
+因为 $X$ 与 $\delta$ 同号，$J/\delta$ 的右极限为 $a/T_0^2$，左极限为 $b/T_0^2$。若存在同一个 $G$ 使所给近似成立，两侧极限都必须等于 $G$，这与 $a\ne b$ 矛盾。该响应在零处连续，却不满足命题 2.2 的可微条件；熵产非负不能代替这个条件。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。**　将给定的线性关系代入命题 2.1 的准确式，得到
+$$
+\sigma=\frac{G\delta^2}{T_0^2-\delta^2/4},\qquad
+\sigma_{\mathrm{app}}=\frac{G\delta^2}{T_0^2}.
+$$
+对非零温差，两端温度为正，故 $0<T_0^2-\delta^2/4<T_0^2$，近似值偏小。相对误差为
+$$
+\frac{|\sigma_{\mathrm{app}}-\sigma|}{\sigma}
+=1-\frac{T_0^2-\delta^2/4}{T_0^2}
+=\frac{\delta^2}{4T_0^2}.
+$$
+所以误差不超过 $10^{-4}$ 当且仅当 $0<|\delta|\le 2T_0\sqrt{10^{-4}}=6\,\mathrm K$。在 $\delta=0$ 时两值均为零，按题意定义的相对误差没有分母。这个界只控制把 $T_LT_R$ 换成 $T_0^2$ 的误差；计算已假定热流服从线性关系，因而不能拿这个界去验证该假设。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。**　命题 2.3 保证两段稳态热流相等。要使 $J=12\,\mathrm W$，第一段温降须为 $J/G_1=4\,\mathrm K$，所以 $T_M=299\,\mathrm K$。第二段温降为 $2\,\mathrm K$，故 $G_2=J/(T_M-T_B)=6\,\mathrm{W/K}$。
+
+一般地，若 $G_2$ 有限且为正，两段热导都为正，又有 $T_A>T_B$。由命题 2.3 的加权平均公式，$T_M$ 严格介于两端之间。因此
+$$
+0<J=G_1(T_A-T_M)<G_1(T_A-T_B)=18\,\mathrm W.
+$$
+反过来，对任意满足这一不等式的 $J$，取 $T_M=T_A-J/G_1$，则 $T_B<T_M<T_A$。选 $G_2=J/(T_M-T_B)$ 就得到一个有限正值，而且两段接触律都给出指定的 $J$。所以全部可达热流构成开区间 $(0,18\,\mathrm W)$。下端只在 $G_2$ 趋于零时逼近，上端只在 $G_2$ 趋于无穷大时逼近。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。**　节点的能量收支仍是 $\dot E_M=J_1-J_2$；命题 2.3 只在求稳态时才把右侧置零。代入 $dE_M/dT_M=C$ 和两段接触律，有
+$$
+C\dot T_M
+=G_1(T_A-T_M)-G_2(T_M-T_B)
+=-(G_1+G_2)(T_M-T_*),
+\qquad
+T_*=\frac{G_1T_A+G_2T_B}{G_1+G_2}.
+$$
+令 $k=(G_1+G_2)/C>0$。上式给出 $e^{kt}(T_M-T_*)$ 的时间导数为零，其初值为 $T_i-T_*$。因此
+$$
+T_M(t)=T_*+(T_i-T_*)e^{-kt}.
+$$
+这是 $T_i$ 和 $T_*$ 的加权平均，始终留在两端温度之间。又因 $J_1-J_2=-(G_1+G_2)(T_M-T_*)$，若 $T_i=T_*$，两段热流始终相等；若 $T_i\ne T_*$，指数项在有限时刻不为零，两段只在 $t\to\infty$ 的极限中达到相等。
+
+命题 2.4 证明中的单段熵产式只要求该接触不积累熵，并不要求节点已稳态。因此任一时刻
+$$
+\begin{aligned}
+\sigma_1+\sigma_2
+&=J_1\left(\frac1{T_M}-\frac1{T_A}\right)
+ +J_2\left(\frac1{T_B}-\frac1{T_M}\right)\\
+&=\frac{J_2}{T_B}-\frac{J_1}{T_A}
+  +\frac{J_1-J_2}{T_M}.
+\end{aligned}
+$$
+每一段仍分别给出非负熵产。最后一项没有消去，是因为两段在节点处的熵流不同：节点净收到的热功率为 $J_1-J_2$。按第 1.3 节的平衡熵关系，这一项正是节点自身的熵变化率 $\dot E_M/T_M$。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 由（3.1），三个节点起初流入的净热量每秒分别为 $10+40=50$、$-10+10=0$、$-40-10=-50$，单位为 $\mathrm W$。各除以本节点的热容，得到
+$$
+(\dot T_1(0),\dot T_2(0),\dot T_3(0))=(50,0,-50/3)\,\mathrm{K/s}.
+$$
+由命题 3.3，初始产熵率为
+$$
+\dot S(0)=\left(
+\frac{100}{290\cdot300}
++\frac{100}{300\cdot310}
++\frac{800}{290\cdot310}
+\right)\mathrm{W/K}
+=\frac{1000}{290\cdot310}\,\mathrm{W/K}>0.
+$$
+节点 $2$ 的净热流为零，不意味着连到它的边没有热流或不产生熵。图连通且初温为正，由定理 3.4，最终共同温度为
+$$
+\bar T=\frac{290+2\cdot300+3\cdot310}{1+2+3}\,\mathrm K
+=\frac{910}{3}\,\mathrm K.
+$$
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 令 $d=x_1-x_2$。由约束 $C_1x_1+C_2x_2=0$，
+$$
+x_1=\frac{C_2d}{C_1+C_2},\qquad x_2=-\frac{C_1d}{C_1+C_2}.
+$$
+所以 $C_1x_1^2+C_2x_2^2=C_1C_2d^2/(C_1+C_2)$，而 $\mathcal D(x)=gd^2$。在归一化条件下 $d\ne 0$，故定理 3.4 取最小值时的每个可行向量都给出
+$$
+\lambda=\frac{g(C_1+C_2)}{C_1C_2}
+=g\left(\frac1{C_1}+\frac1{C_2}\right).
+$$
+这恰好是第 3.3 节的双热库温差衰减率。两个热容乘以 $r$ 后，$\lambda$ 变为原来的 $1/r$。第 3.2 节的 $L=gT_0^2$ 不含热容，因而不变。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 由（3.1），$\dot T_1(0)=2(301-300)\,\mathrm{K/s}=2\,\mathrm{K/s}$。导数连续，因此节点 $1$ 在初始时刻之后的一段时间内升温。图连通，各初温为正，由定理 3.4，
+$$
+\lim_{t\to\infty}T_1(t)=\bar T=\frac{300+301+290}{3}\,\mathrm K=297\,\mathrm K.
+$$
+取一个温度已经升到 $300\,\mathrm K$ 以上的早期时刻，再取一个它已低于 $300\,\mathrm K$ 的较晚时刻。由中值定理，两者之间至少有一点的导数为负；由导数连续，该点附近有一段降温时间。温度虽然改变了变化方向，却不能超出初始温区：命题 3.2 给出 $290\,\mathrm K\le T_1(t)\le 301\,\mathrm K$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 在 $A$ 上取 $x_i=1/C_A$，在 $B$ 上取 $x_i=-1/C_B$。其热容加权和为 $1-1=0$。记 $q=1/C_A+1/C_B$，则 $\sum_i C_i x_i^2=q$。组内各边的两端分量相等，只有跨组边对 $\mathcal D(x)$ 有贡献，所以 $\mathcal D(x)=\varepsilon q^2$。将 $x$ 除以 $\sqrt q$ 后代入定理 3.4 的最小值，得到 $\lambda\le\varepsilon q$。因此，即使每个 $\varepsilon>0$ 都使图连通，也没有一个与 $\varepsilon$ 无关的正的 $\lambda$ 下界。
+
+记跨组边的端点为 $a\in A$、$b\in B$，设 $U_A(t)=\sum_{i\in A}C_iT_i(t)$。按命题 3.2 的配对方法对 $A$ 内的节点求和，组内边相消，留下
+$$
+\dot U_A=\varepsilon(T_b-T_a)\le\varepsilon(M-m),
+$$
+其中不等式用的是命题 3.2 的温区结论。积分得到
+$$
+\frac{U_A(t)}{C_A}-m\le\frac{\varepsilon(M-m)t}{C_A}.
+$$
+由（3.2），$\bar T-m=C_B(M-m)/(C_A+C_B)$。因此，要使 $U_A(t)/C_A$ 到达 $(m+\bar T)/2$，必须有
+$$
+t\ge\frac{C_A C_B}{2\varepsilon(C_A+C_B)}.
+$$
+合并后的图连通，由定理 3.4，组内均温趋于 $\bar T$。它从 $m$ 连续变化到高于所要求的中间值，所以首次达到该值的时刻存在，并满足这个下界。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 令 $\Delta=T_1-T_2$，$\Delta_0=\Delta(0)>0$。能量平衡给出 $C\dot T_1=-a\Delta^3$、$C\dot T_2=a\Delta^3$，所以温度的平均值 $\bar T=(T_1(0)+T_2(0))/2$ 恒定，且
+$$
+\dot\Delta=-\frac{2a}{C}\Delta^3.
+$$
+在 $\Delta>0$ 的区间内，$(\Delta^{-2})'=4a/C$，故
+$$
+\Delta(t)=\left(\Delta_0^{-2}+\frac{4a}{C}t\right)^{-1/2}.
+$$
+右侧在任意有限的 $t\ge 0$ 都为正，不会在有限时刻失去求解时的正性条件。代回 $T_1=\bar T+\Delta/2$、$T_2=\bar T-\Delta/2$ 即得到全时解。由于 $0<\Delta(t)\le\Delta_0$，两座热库始终留在正的初始温区内。
+
+用第 3.2 节的热库熵账，不需要假定线性热流，便有
+$$
+\dot S=-\frac{a\Delta^3}{T_1}+\frac{a\Delta^3}{T_2}
+=\frac{a\Delta^4}{T_1T_2}\ge 0.
+$$
+但显式解给出 $\sqrt t\,\Delta(t)\to\sqrt{C/(4a)}>0$。若 $\Delta(t)\le Ke^{-\mu t}$ 对所有 $t\ge 0$ 成立，则 $\sqrt t\,\Delta(t)\le K\sqrt t\,e^{-\mu t}\to0$，矛盾。可见产熵非负并不单独保证指数逼近。
+
+</div>

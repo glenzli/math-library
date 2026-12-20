@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "monte-carlo-methods",
+  "title": "蒙特卡洛数值方法",
+  "description": "蒙特卡洛数值方法的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-monte-carlo-methods",
+      "file": "01_introduction_to_monte_carlo_methods.md",
+      "title": "第一章　用成对样本减少积分估计的方差"
+    },
+    {
+      "id": "importance-sampling-variance",
+      "file": "02_importance_sampling_variance.md",
+      "title": "第二章　改变抽样分布如何减少积分方差"
+    },
+    {
+      "id": "control-variates-regression",
+      "file": "03_control_variates_regression.md",
+      "title": "第三章　已知平均值的辅助变量怎样降低抽样误差"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

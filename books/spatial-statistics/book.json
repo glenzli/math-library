@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "spatial-statistics",
+  "title": "空间统计",
+  "description": "空间统计的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-spatial-statistics",
+      "file": "01_introduction_to_spatial_statistics.md",
+      "title": "第一章　未知常数均值下的最优线性插值"
+    },
+    {
+      "id": "spatial-variogram",
+      "file": "02_spatial_variogram.md",
+      "title": "第二章　两站的差值如何反映空间相关"
+    },
+    {
+      "id": "spatial-change-of-support",
+      "file": "03_spatial_change_of_support.md",
+      "title": "第三章　面平均值的波动为什么不同于点值"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

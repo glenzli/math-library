@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "metric-geometry",
+  "title": "度量几何",
+  "description": "度量几何的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-metric-geometry",
+      "file": "01_introduction_to_metric_geometry.md",
+      "title": "第一章　用有限网格逼近整条度量线段"
+    },
+    {
+      "id": "gh-correspondence",
+      "file": "02_gh_correspondence.md",
+      "title": "第二章　不放进共同空间也能比较两种形状"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

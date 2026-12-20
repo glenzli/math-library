@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-electromagnetism",
+  "title": "数学电磁学",
+  "description": "数学电磁学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-mathematical-electromagnetism",
+      "file": "01_introduction_to_mathematical_electromagnetism.md",
+      "title": "第一章　静电通量、球对称场与势"
+    },
+    {
+      "id": "electric-capacitance",
+      "file": "02_electric_capacitance.md",
+      "title": "第二章　导体几何如何改变同样电荷的电势"
+    },
+    {
+      "id": "dielectric-layer-boundary",
+      "file": "03_dielectric_layer_boundary.md",
+      "title": "第三章　两层介质中的电场为什么不按同一比例变化"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

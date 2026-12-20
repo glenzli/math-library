@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "mathematics-of-crystal-symmetry",
+  "title": "晶体对称性的数学",
+  "description": "晶体对称性的数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-mathematics-of-crystal-symmetry",
+      "file": "01_introduction_to_mathematics_of_crystal_symmetry.md",
+      "title": "第一章　周期平面图案允许哪些旋转角"
+    },
+    {
+      "id": "crystal-two-dimensional-groups",
+      "file": "02_crystal_two_dimensional_groups.md",
+      "title": "第二章　平移之外，反射和滑移怎样区分图案"
+    },
+    {
+      "id": "reciprocal-lattice-spots",
+      "file": "03_reciprocal_lattice_spots.md",
+      "title": "第三章　实空间的周期如何变成倒空间点阵"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

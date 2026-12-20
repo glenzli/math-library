@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "multigrid-methods",
+  "title": "多重网格方法",
+  "description": "多重网格方法的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-multigrid-methods",
+      "file": "01_introduction_to_multigrid_methods.md",
+      "title": "第一章　差分 Jacobi 迭代为何先消去高频误差"
+    },
+    {
+      "id": "two-grid-error",
+      "file": "02_two_grid_error.md",
+      "title": "第二章　为什么还要把误差拿到粗网格上处理"
+    },
+    {
+      "id": "galerkin-semidefinite-projector",
+      "file": "03_galerkin_semidefinite_projector.md",
+      "title": "第三章　粗网格为什么能从能量里消掉一个正交分量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

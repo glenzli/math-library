@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "verified-numerics",
+  "title": "验证数值计算",
+  "description": "验证数值计算的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-verified-numerics",
+      "file": "01_introduction_to_verified_numerics.md",
+      "title": "第一章　由残差和收缩系数认证线性解"
+    },
+    {
+      "id": "interval-root-enclosure",
+      "file": "02_interval_root_enclosure.md",
+      "title": "第二章　怎样用区间和导数确认根真的在里面"
+    },
+    {
+      "id": "condition-number-vs-residual",
+      "file": "03_condition_number_vs_residual.md",
+      "title": "第三章　为什么残差很小也可能离解很远"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

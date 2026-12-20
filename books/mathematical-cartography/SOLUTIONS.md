@@ -1,0 +1,234 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 解答。** 在 $t=0$，经纬速度分量为 $(2,1)$，纬度为 $\pi/6$。由命题 1.1，球面速率为
+$$
+\sqrt{4\cos^2(\pi/6)+1}=\sqrt{4\cdot\frac34+1}=2.
+$$
+命题 1.3 给出 $M'(\pi/6)=\sec(\pi/6)=2/\sqrt{3}$，所以 Mercator 像曲线在 $t=0$ 的速度为 $(2,2/\sqrt{3})$，速率为 $4/\sqrt{3}$。等距经纬网的像曲线速度为 $(2,1)$，速率为 $\sqrt{5}$。按定义 1.2，各自除以球面速率 $2$，得到该方向的局部长度比分别为 $2/\sqrt{3}$ 和 $\sqrt{5}/2$。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 解答。** 这里 $y'=c>0$，由命题 1.2，保角纬度恰是满足 $c=\sec\phi$ 的 $\phi\in I$。
+- 若 $0<c<1$，没有这样的纬度，因为 $\sec\phi\ge1$。
+- 若 $c=1$，只有 $\phi=0$。
+- 若 $c>1$，条件是 $\cos\phi=1/c$。余弦是偶函数，在 $[0,\pi/2)$ 上从 $1$ 严格递减至趋近 $0$，所以恰有两个解 $\phi=\pm\arccos(1/c)$，均在 $I$ 内。
+
+在每个找到的纬度上，命题 1.4 给出的局部面积比为 $c\sec\phi=c^2$。这个比不随经度变化。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 解答。** 由命题 1.4，所求条件等价于
+$$
+\sec\phi\,y'(\phi)=1\qquad(\phi\in I),
+$$
+亦即 $y'(\phi)=\cos\phi$。因此 $y-\sin$ 在 $I$ 上导数恒为零。按命题 1.3 证明中所用的中值定理，$y-\sin$ 是常数；由 $y(0)=0$ 得该常数为零。反过来，$y(\phi)=\sin\phi$ 在 $I$ 上的导数严格为正，代入命题 1.4 确实使局部面积比为 $1$，故它是唯一解。
+
+沿纬圈的局部长度比为 $\sec\phi$，沿经线的为 $\cos\phi$。由命题 1.2，这张图在 $\cos\phi=\sec\phi$ 时才保角。在 $I$ 内余弦为正，所以这等价于 $\cos\phi=1$，即 $\phi=0$。因此保角点恰是坐标区域内的赤道点。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 解答。** 令 $k=\sec\phi$。因为 $y'(\phi)=\cos\phi=1/k$，式（1.2）给出 $dF_p(u)=(ks,t/k)$。由定义 1.2，非零向量 $u$ 的局部长度比等于 $1$，当且仅当
+$$
+k^2s^2+k^{-2}t^2=s^2+t^2.
+$$
+若 $\phi=0$，则 $k=1$，每个非零切向量都满足条件。若 $\phi\ne0$，则 $k>1$，上式可写成
+$$
+(k^2-1)\left(s^2-\frac{t^2}{k^2}\right)=0.
+$$
+所以 $t=ks$ 或 $t=-ks$。在这两种情形下，若 $s=0$ 就会有 $t=0$，不合题意。因此所求恰为这两条直线上的非零向量，即 $u=s(E+kN)$ 或 $u=s(E-kN)$，其中 $s\ne0$。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 解答。** 由式（1.3），球面面积为 $(\lambda_2-\lambda_1)(\sin b-\sin a)$。Mercator 图上的格子宽为 $\lambda_2-\lambda_1$，高为 $M(b)-M(a)$，因此面积比为
+$$
+\frac{M(b)-M(a)}{\sin b-\sin a}
+=\frac{\int_a^b\sec\phi\,d\phi}{\int_a^b\cos\phi\,d\phi}.
+$$
+这里用到了命题 1.3 得到的 $M'=\sec$。在 $[0,\pi/2)$ 上，$\sec^2\phi$ 严格递增。因此对每个 $a<\phi<b$，乘以正数 $\cos\phi$ 后有
+$$
+\sec^2 a\,\cos\phi
+<\sec^2\phi\,\cos\phi
+=\sec\phi
+<\sec^2 b\,\cos\phi.
+$$
+两侧的差在开区间内连续且为正，积分后仍是严格不等式。除以正数 $\int_a^b\cos\phi\,d\phi$，就得到所求的上下界。
+
+若 $a=0$、$b=\pi/3$，则 $M(0)=0$，$M(\pi/3)=\ln(2+\sqrt{3})$，而 $\sin(\pi/3)=\sqrt{3}/2$。所求比值为
+$$
+\frac{2}{\sqrt{3}}\ln(2+\sqrt{3}).
+$$
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解答。** 由式 (2.2)，经差相同的两块球面区域面积相等，当且仅当纬度端点的正弦差相等。因此
+$$
+\sin v-\frac12=\frac15,
+\qquad v=\arcsin\frac7{10}.
+$$
+因为正弦在 $(-\pi/2,\pi/2)$ 内严格递增，这个纬度是唯一解。由命题 2.2 且 $a=R$，两块的图面高度均为 $R/5$，图面宽度均为 $R\delta$，共同面积为 $R^2\delta/5$。
+
+第一块的上端 $\arcsin(1/5)$ 低于第二块的下端 $\pi/6$。在两个纬度区间分别对正弦函数使用中值定理，正弦差都等于区间的纬差乘以某个内部纬度的余弦。余弦在这段北半球纬度内严格递减，所以第二块用到的余弦较小。两块的正弦差相同，第二块的纬差必定较大。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解答。** 图幅宽为 $2\pi R$。因为 $f(\varphi)$ 在两端分别趋于 $-R$ 和 $R$，图幅高为 $2R$，面积为 $4\pi R^2$，等于球面总面积。
+
+指定地块的纬差为 $\pi/3$，图面高度为 $(2R/\pi)(\pi/3)=2R/3$，图面宽度为 $R\delta$。由式 (2.2)，球面面积为
+$$
+R^2\delta\bigl(\sin(\pi/6)-\sin(-\pi/6)\bigr)=R^2\delta.
+$$
+所以图面面积与球面面积之比为 $2/3$，不等于 $1$。这个地块已经违反定义 2.1，故整张图虽有正确的总面积，却不是正积图。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解答。** 由命题 2.2，全纬度正积图的宽为 $2\pi a$，高为 $2R^2/a$，所以宽高比为 $\pi a^2/R^2$。令它等于 $4$，取正根，得
+$$
+a=\frac{2R}{\sqrt\pi}.
+$$
+赤道高度为零，故 $b=0$，从而
+$$
+f(\varphi)=\frac{\sqrt\pi\,R}{2}\sin\varphi.
+$$
+因为 $\pi<4$，有 $a>R$。命题 2.3 的保角条件 $\cos\varphi=a/R$ 无解，所以没有保角点。
+
+若要求赤道保角，就令 $\varphi=0$ 代入同一个条件，得到 $a=R$。此时图幅宽高比必须为 $\pi$。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解答。** 由命题 2.3，在此纬带中，东西尺度在 $\varphi=\pm\beta$ 处最大，值为 $a/(R\cos\beta)$；南北尺度在赤道处最大，值为 $R/a$。因此
+$$
+D(a)=\max\left\{\frac{a}{R\cos\beta},\,\frac Ra\right\}.
+$$
+大括号中的两个正数的乘积固定为 $1/\cos\beta$。两个正数中的较大者不小于其几何平均值，且只有两数相等才取到这个下界。令 $a/(R\cos\beta)=R/a$，得到唯一的最优半径及对应的最小值：
+$$
+a=R\sqrt{\cos\beta},
+\qquad
+D(a)=\frac{1}{\sqrt{\cos\beta}}.
+$$
+此时两侧边纬线的东西尺度和赤道的南北尺度都达到这个最大值。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解答。** 固定一段在 $J$ 内的经度区间，经差为 $\delta>0$。任取 $[u,v]\subset I$，其中 $u<v$。即使 $f$ 不单调，连续性仍保证它在该区间取遍最小值与最大值之间的所有高度。又因为经度和纬度可以独立变化，矩形的像恰是宽为 $a\delta$、高为 $\max_{[u,v]}f-\min_{[u,v]}f$ 的矩形；若高度为零，像的面积就是零。将像的面积与式 (2.2) 比较，再约去 $a\delta$，得
+$$
+\max_{[u,v]}f-\min_{[u,v]}f
+=\frac{R^2}{a}(\sin v-\sin u).
+$$
+
+固定任意 $t\in I$，取充分小的 $h>0$，使 $[t,t+h]\subset I$。在这个区间上，端点的高度差不超过最大与最小高度之差；而对取得最大、最小高度的两点使用中值定理，可得上界。因此
+$$
+\frac{|f(t+h)-f(t)|}{h}
+\le
+\frac{\max_{[t,t+h]}f-\min_{[t,t+h]}f}{h}
+\le
+\max_{\xi\in[t,t+h]}|f'(\xi)|.
+$$
+由于 $f'$ 连续，左右两端在 $h\to0^+$ 时都趋于 $|f'(t)|$。中间一项按前面的面积等式趋于 $(R^2/a)\cos t$。所以
+$$
+|f'(t)|=\frac{R^2}{a}\cos t>0
+\qquad (t\in I).
+$$
+连续函数 $f'$ 在区间 $I$ 上若有正值又有负值，就必须在两者之间取到零。这与上式矛盾，所以符号在整个纬带内固定。若符号为正，则 $f-(R^2/a)\sin$ 的导数恒为零；若为负，则 $f+(R^2/a)\sin$ 的导数恒为零。由中值定理，相应的差或和是常数，得到题中的两类函数。
+
+反过来，正号的高度函数满足命题 2.2，因而满足矩形的面积要求。负号的图可由零常数的正号图先作上下反射、再作竖直平移得到。这两步都保持平面面积，所以负号也满足要求。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 图上半径为
+$$
+\frac{\pi R}{6}\sqrt{3+1}=\frac{\pi R}{3}.
+$$
+由命题 3.4，这就是所求球面距离。将图上坐标除以半径得到 $(\sqrt 3/2,-1/2)$，故 $\theta=-\pi/6$，按模 $2\pi$ 读取。由定义 3.3，$\alpha=\pi/3$。将 $p=(0,0,1)$ 与所给的 $e_1,e_2$ 代入定义 3.1 的恢复公式，得到
+$$
+Q=\left(\frac{3R}{4},-\frac{\sqrt 3 R}{4},\frac R2\right).
+$$
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 由定义 3.3，两点的中心角之和是 $3\pi/4+r/R$。它们在相反的射线上，按命题 3.7，恰在此和不超过 $\pi$ 时图距等于球面距离，即 $0<r\le\pi R/4$。等号的端点 $r=\pi R/4$ 对应球面上互为对跖点的两点。
+
+当 $r=\pi R/2$ 时，图距为 $5\pi R/4$；这也是经过 $P$ 的那段大圆弧的长度。同一大圆上另一段弧经过 $P^\ast$，长度为 $2\pi R-5\pi R/4=3\pi R/4$。由命题 3.2 或命题 3.7，这段较短弧给出球面距离。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 由命题 3.2，$w_r,w_\theta$ 是两个正交的单位向量。因此两者的和与差的点积为 $1-1=0$，原夹角为 $\pi/2$。由命题 3.6，径向尺度为 $1$，横向尺度为
+$$
+k=\frac{\pi/6}{\sin(\pi/6)}=\frac{\pi}{3}.
+$$
+沿用第二章例题 2.4 的斜向点积算法。在图上的径向、横向正交单位基底中，两像向量是 $(1,k)$ 和 $(1,-k)$，各长 $\sqrt{1+k^2}$，故图上夹角的余弦为
+$$
+\frac{1-k^2}{1+k^2}=\frac{9-\pi^2}{9+\pi^2}.
+$$
+这个数为负，故图上的夹角是钝角。面积倍率为两个尺度的乘积，即 $\pi/3$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 由命题 3.2，球面片对应于 $0\le\alpha\le\beta$、方位转一整周。把面积元积分，得
+$$
+A_{\text{球面}}=\int_0^{2\pi}\int_0^\beta R^2\sin\alpha\,d\alpha\,d\theta
+=2\pi R^2(1-\cos\beta).
+$$
+由命题 3.4，它的像是半径为 $R\beta$ 的闭圆盘，面积为 $A_{\text{图面}}=\pi R^2\beta^2$。两者之比为
+$$
+\frac{A_{\text{图面}}}{A_{\text{球面}}}
+=\frac{\beta^2}{2(1-\cos\beta)}
+\longrightarrow \frac{\pi^2}{4}\qquad(\beta\to\pi^-).
+$$
+横向尺度发散说的是单点附近的倍率，不是整片区域的面积比。由命题 3.6，算图面面积时要把局部倍率 $\alpha/\sin\alpha$ 乘以球面面积元。这里 $\sin\alpha$ 恰好约去，得到 $R^2\alpha\,d\alpha\,d\theta$，积分到 $\alpha=\pi$ 仍然有限。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 图上坐标是 $\rho(\alpha)(\cos\theta,\sin\theta)$。对 $\alpha$ 和 $\theta$ 求偏导，两个方向仍然正交，长度分别为 $\rho'(\alpha)$ 和 $\rho(\alpha)$。与命题 3.2 的球面面积元相比，保持局部面积等价于
+$$
+\rho(\alpha)\rho'(\alpha)=R^2\sin\alpha.
+$$
+左边是 $(\rho^2)'/2$。积分并用 $\rho$ 在 $0$ 处连续且 $\rho(0)=0$，得 $\rho(\alpha)^2=2R^2(1-\cos\alpha)$。由于 $\rho'>0$ 且从零起步，必须取正根：
+$$
+\rho(\alpha)=2R\sin(\alpha/2).
+$$
+它的导数是 $R\cos(\alpha/2)>0$，代回上式确实得到 $\rho\rho'=R^2\sin\alpha$，所以它满足所要求的面积条件。
+
+对每个 $0<\alpha<\pi$，由 $\sin(\alpha/2)<\alpha/2$，图上半径 $\rho(\alpha)$ 小于命题 3.2 给出的球面距离 $R\alpha$。径向和横向尺度分别是
+$$
+\frac{\rho'(\alpha)}{R}=\cos(\alpha/2),\qquad
+\frac{\rho(\alpha)}{R\sin\alpha}=\frac{1}{\cos(\alpha/2)}.
+$$
+两者乘积为 $1$，却不相等。按命题 3.6 证明中比较斜向夹角的方法，原先与径向成 $\pi/4$ 角的方向，投影后与径向所成的角的正切为两尺度之比 $1/\cos^2(\alpha/2)>1$，所以局部角度也不全保持。
+
+</div>

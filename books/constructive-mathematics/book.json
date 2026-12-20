@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "constructive-mathematics",
+  "title": "构造数学",
+  "description": "构造数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-constructive-mathematics",
+      "file": "01_introduction_to_constructive_mathematics.md",
+      "title": "第一章　为什么连续函数的近似零点能显式构造"
+    },
+    {
+      "id": "located-real-apartness",
+      "file": "02_located_real_apartness.md",
+      "title": "第二章　为什么实数不相等有时不能给出分离量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

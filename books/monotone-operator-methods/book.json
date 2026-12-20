@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "monotone-operator-methods",
+  "title": "单调算子与分裂方法",
+  "description": "单调算子与分裂方法的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-monotone-operator-methods",
+      "file": "01_introduction_to_monotone_operator_methods.md",
+      "title": "第一章　旋转型单调场中的外梯度校正"
+    },
+    {
+      "id": "proximal-point-resolvents",
+      "file": "02_proximal_point_resolvents.md",
+      "title": "第二章　单调方程怎样改写成一次隐式更新"
+    },
+    {
+      "id": "proximal-descent-convex",
+      "file": "03_proximal_descent_convex.md",
+      "title": "第三章　近端一步究竟减少了多少凸目标"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

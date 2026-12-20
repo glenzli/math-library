@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "analysis-on-fractals",
+  "title": "分形分析",
+  "description": "分形分析的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-analysis-on-fractals",
+      "file": "01_introduction_to_analysis_on_fractals.md",
+      "title": "第一章　三角垫片一次细分为什么改变能量尺度"
+    },
+    {
+      "id": "fractal-discrete-harmonic-extension",
+      "file": "02_fractal_discrete_harmonic_extension.md",
+      "title": "第二章　递归延拓为什么能给出整张图的调和值"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

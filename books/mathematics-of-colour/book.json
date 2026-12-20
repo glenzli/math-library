@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "mathematics-of-colour",
+  "title": "色彩表征的数学",
+  "description": "色彩表征的数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-mathematics-of-colour",
+      "file": "01_introduction_to_mathematics_of_colour.md",
+      "title": "第一章　同一种颜色可以来自不同光谱吗"
+    },
+    {
+      "id": "chromatic-adaptation-geometry",
+      "file": "02_chromatic_adaptation_geometry.md",
+      "title": "第二章　一次重新定标如何改变三通道色度"
+    },
+    {
+      "id": "gamut-convex-mixtures",
+      "file": "03_gamut_convex_mixtures.md",
+      "title": "第三章　三盏原色为什么不能配出所有颜色"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

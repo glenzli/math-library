@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "analytic-combinatorics",
+  "title": "解析组合学",
+  "description": "解析组合学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-analytic-combinatorics",
+      "file": "01_introduction_to_analytic_combinatorics.md",
+      "title": "第一章　解析组合学的对象与第一个例子"
+    },
+    {
+      "id": "dominant-simple-poles",
+      "file": "02_dominant_simple_poles.md",
+      "title": "第二章　主极点怎样决定系数的首项"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

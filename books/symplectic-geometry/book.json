@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "symplectic-geometry",
+  "title": "辛几何",
+  "description": "辛几何的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-symplectic-geometry",
+      "file": "01_introduction_to_symplectic_geometry.md",
+      "title": "第一章　为什么闭一形式的图像是 Lagrange 子流形"
+    },
+    {
+      "id": "hamiltonian-flows-symplectic",
+      "file": "02_hamiltonian_flows_symplectic.md",
+      "title": "第二章　哈密顿流为什么保存辛形式"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

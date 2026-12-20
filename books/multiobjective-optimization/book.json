@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "multiobjective-optimization",
+  "title": "多目标优化",
+  "description": "多目标优化的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-multiobjective-optimization",
+      "file": "01_introduction_to_multiobjective_optimization.md",
+      "title": "第一章　加权和能找到哪些 Pareto 点"
+    },
+    {
+      "id": "pareto-epsilon-constraints",
+      "file": "02_pareto_epsilon_constraints.md",
+      "title": "第二章　限制一个目标怎样找回加权和看不到的解"
+    },
+    {
+      "id": "dominance-front-epsilon-net",
+      "file": "03_dominance_front_epsilon_net.md",
+      "title": "第三章　怎样用有限个点展示一条可行前沿"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

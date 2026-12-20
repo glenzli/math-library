@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-cartography",
+  "title": "地图投影的数学",
+  "description": "地图投影的数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-mathematical-cartography",
+      "file": "01_introduction_to_mathematical_cartography.md",
+      "title": "第一章　圆柱投影何时保持局部角度"
+    },
+    {
+      "id": "map-area-distortion",
+      "file": "02_map_area_distortion.md",
+      "title": "第二章　地图上面积保持怎样约束纬向缩放"
+    },
+    {
+      "id": "azimuthal-distance-map",
+      "file": "03_azimuthal_distance_map.md",
+      "title": "第三章　一张以某地为中心的地图能保证哪些距离"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

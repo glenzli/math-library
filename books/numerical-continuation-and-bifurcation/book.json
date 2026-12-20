@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "numerical-continuation-and-bifurcation",
+  "title": "数值延拓与分岔",
+  "description": "数值延拓与分岔的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-numerical-continuation-and-bifurcation",
+      "file": "01_introduction_to_numerical_continuation_and_bifurcation.md",
+      "title": "第一章　折点处把参数也当未知量"
+    },
+    {
+      "id": "bifurcation-stability",
+      "file": "02_bifurcation_stability.md",
+      "title": "第二章　同样的平衡曲线为什么会交换稳定性"
+    },
+    {
+      "id": "hopf-radial-normal-form",
+      "file": "03_hopf_radial_normal_form.md",
+      "title": "第三章　什么时候平衡点旁边会长出一个小周期轨道"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

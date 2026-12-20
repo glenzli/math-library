@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "online-convex-optimization",
+  "title": "在线凸优化",
+  "description": "在线凸优化的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-online-convex-optimization",
+      "file": "01_introduction_to_online_convex_optimization.md",
+      "title": "第一章　逐轮选择中的投影更新与后悔界"
+    },
+    {
+      "id": "regret-multiplicative-weights",
+      "file": "02_regret_multiplicative_weights.md",
+      "title": "第二章　多个预测意见怎样用乘法重分权重"
+    },
+    {
+      "id": "logarithmic-regret-strong-convex",
+      "file": "03_logarithmic_regret_strong_convex.md",
+      "title": "第三章　每轮损失有曲率时后悔量为何只按对数增长"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

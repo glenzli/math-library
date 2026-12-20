@@ -1,0 +1,248 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 题解。** 轴的单位代表为 $\mathbf u=(1,-1)/\sqrt2$。点积为 $\mathbf a\cdot\mathbf u=-1/\sqrt2$，故由命题 1.1，
+$$
+P_L\mathbf a=\left(-\frac12,\frac12\right),\qquad
+\mathbf a-P_L\mathbf a=\left(\frac32,\frac32\right).
+$$
+第二个向量与 $\mathbf v=(1,-1)$ 的点积是 $3/2-3/2=0$，所以它确实与轴垂直。入射、直行和被分出分量的长度平方依次是 $5$、$1/2$ 和 $9/2$。按第 1.1 节的强度公式，三者都乘同一系数 $\kappa$，所以直行占 $1/10$，旁路占 $9/10$，合计为全部入射强度。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 题解。** 水平入射可写成 $\mathbf a=(A,0)$，其中 $A\ne0$。用轴的单位代表 $(\cos\phi,\sin\phi)$ 计算，命题 1.1 给出投影长度 $|A\cos\phi|$。按第 1.1 节的标定，强度比是 $\cos^2\phi$。因此
+$$
+\cos^2\phi=\frac34\quad\Longleftrightarrow\quad
+\cos\phi=\frac{\sqrt3}{2}\ \text{或}\ \cos\phi=-\frac{\sqrt3}{2}.
+$$
+余弦在 $[0^\circ,180^\circ)$ 上严格递减，所以恰有 $\phi=30^\circ$ 和 $\phi=150^\circ$ 两个解。这是两条不同的透光轴，同一个强度读数不能区分它们。
+
+若入射非零而输出为零，则 $\cos\phi=0$，在给定范围内唯一的解是 $\phi=90^\circ$，即竖直轴。若入射本身为零，就不能用强度比。命题 1.1 给出任意轴对零振幅的投影都是零，所以零读数不约束透光轴。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 题解。** 若 $L=M$，两种次序做的是同一个投影两次，故末振幅相同。若 $L\perp M$，按命题 1.1，无论哪一片在先，其输出都在自己的轴内，因而在下一片上的投影为零。两种次序的末强度都为零。
+
+现在设 $L\ne M$ 且 $L$ 与 $M$ 不正交。分别取单位向量 $\mathbf u\in L$、$\mathbf v\in M$，令 $c=\mathbf u\cdot\mathbf v$。两轴既不重合也不正交，由夹角公式知 $0<|c|<1$。取沿 $L$ 入射的振幅 $A\mathbf u$，其中 $A>0$。由命题 1.1，两种顺序的作用为
+$$
+\begin{aligned}
+L\ \text{后接}\ M:\quad &A\mathbf u\ \longmapsto\ A\mathbf u\ \longmapsto\ Ac\mathbf v,\\
+M\ \text{后接}\ L:\quad &A\mathbf u\ \longmapsto\ Ac\mathbf v\ \longmapsto\ Ac^2\mathbf u.
+\end{aligned}
+$$
+所以末强度分别为 $\kappa A^2c^2$ 与 $\kappa A^2c^4$。因为 $0<c^2<1$，前者严格大于后者。这束入射光就能区分两种次序，也排除了其余情形下对所有入射振幅末强度都相同的可能。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 题解。** 写 $I_0=\kappa A^2$。首片保持振幅 $(A,0)$ 不变。中间一片取单位代表 $(\cos\phi,\sin\phi)$，由命题 1.1，其输出为 $A\cos\phi(\cos\phi,\sin\phi)$。末片只取竖直分量，所以
+$$
+\mathbf a_3=(0,A\cos\phi\sin\phi),\qquad
+\frac{I_3}{I_0}=\cos^2\phi\sin^2\phi=\frac14\sin^2(2\phi).
+$$
+因此最大值是 $I_0/4$。在 $2\phi\in[0^\circ,360^\circ)$ 内，$\sin^2(2\phi)=1$ 当且仅当 $2\phi=90^\circ$ 或 $270^\circ$，对应 $\phi=45^\circ$ 或 $135^\circ$。全黑要求 $\sin(2\phi)=0$，在同一范围内对应 $2\phi=0^\circ$ 或 $180^\circ$，即 $\phi=0^\circ$ 或 $90^\circ$。
+
+最大强度并不唯一确定实振幅：代入 $\phi=45^\circ$ 得 $(0,A/2)$，代入 $\phi=135^\circ$ 得 $(0,-A/2)$。两者的偏振方向都是竖直，强度相同，但在本章的相位约定下实振幅相反。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 题解。** 首片为水平轴，透过全部入射强度。此后共有 $n$ 次相邻轴之间的转向，每次夹角都是 $90^\circ/n$。改用弧度记 $x_n=\pi/(2n)$，命题 1.3 给出
+$$
+J_n=I_0\bigl(\cos^2 x_n\bigr)^n.
+$$
+例如 $n=1$ 时 $J_1=0$，$n=2$ 时 $J_2=I_0/4$，分别是第 1.5 节的两片和三片装置。
+
+记 $q_n=\cos^2 x_n$，则 $0\le q_n\le1$。有限乘积的差可用几何和估计：
+$$
+0\le 1-\frac{J_n}{I_0}
+=1-q_n^n
+=(1-q_n)(1+q_n+\cdots+q_n^{n-1})
+\le n\sin^2 x_n.
+$$
+对 $0\le x\le\pi/2$，有 $0\le\sin x=\int_0^x\cos t\,dt\le x$。于是
+$$
+0\le 1-\frac{J_n}{I_0}\le n x_n^2=\frac{\pi^2}{4n}\longrightarrow0.
+$$
+所以 $J_n\to I_0$。这不矛盾：固定 $n$ 后，每一步的强度因子都不超过 $1$。改变 $n$ 则是换了一整套装置，把同一个直角分成更小的转向。上面的估计说明，虽然转向次数增多，所有转向合计从直行光路中分走的比例却可以任意小。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 余弦和正弦的系数列矢量分别为 $(0,\sqrt3)^{\mathsf T}$ 和 $(1,1)^{\mathsf T}$。由命题 2.2，
+$$
+J=(i,\sqrt3+i)^{\mathsf T}.
+$$
+按定义 2.3，$A=1$，$B=2$。两分量的初相可分别取 $\pi/2$ 和 $\pi/6$，所以 $\delta=-\pi/3$（模 $2\pi$）。
+
+乘以 $e^{-i\pi/2}=-i$ 得 $J'=(1,1-i\sqrt3)^{\mathsf T}$。在 $t=0$ 取实部，旧场是 $(0,\sqrt3)^{\mathsf T}$，新场是 $(1,1)^{\mathsf T}$，两者不同。但由命题 2.2，新场是旧场的 $\boldsymbol E(t+\pi/(2\omega))$，只把记录提前了四分之一个周期，因此轨迹和绕转方向都相同。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 振幅为 $A=|1-\lambda|$ 和 $B=|\lambda|$。当 $\lambda=0$ 时，只有 $x$ 分量，沿 $x$ 轴线偏振；当 $\lambda=1$ 时，只有 $y$ 分量，沿 $y$ 轴线偏振。这两种退化情形都由命题 2.5 判定，不给零分量指定相位。
+
+其余情形，两分量都不为零，且 $\overline{J_x}J_y=i\lambda(1-\lambda)$ 是非零纯虚数，所以 $\delta=\pm\pi/2$。由命题 2.5，此时为圆恰在 $A=B$ 时。解 $(1-\lambda)^2=\lambda^2$ 得 $\lambda=1/2$。因此 $\lambda=1/2$ 为圆偏振，$\lambda\notin\{0,1/2,1\}$ 为非圆的椭圆偏振。
+
+由命题 2.10，手性由 $\eta=\lambda(1-\lambda)$ 判定。它在 $0<\lambda<1$ 时为正，故左旋（包括 $\lambda=1/2$ 的圆）；在 $\lambda<0$ 或 $\lambda>1$ 时为负，故右旋。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** 令 $u=x/2,\ v=y/3$。轨迹方程是 $u^2+v^2+uv=3/4$，配方可得
+$$
+(v+u/2)^2+\tfrac34u^2=\tfrac34.
+$$
+所以 $|u|\le1$，且 $u=\pm1$ 时分别取 $v=\mp1/2$，确实达到界限。原方程关于 $u,v$ 对称，故 $|v|$ 的最大值也是 $1$。因此两个分量的振幅是 $A=2,\ B=3$。
+
+在 $t=0$，$x$ 正好达到正峰值，式 (2.2) 中可取 $\phi_x=0$，即 $\theta=\omega t$。由 $y(0)=-3/2$ 得 $\cos\delta=-1/2$，所以 $\delta=\pm2\pi/3$（模 $2\pi$）。再由式 (2.2) 求导，$\dot y(0)=3\omega\sin\delta$。题给 $\dot y(0)>0$，只留下 $\delta=2\pi/3$，故
+$$
+J=(2,3e^{2\pi i/3})^{\mathsf T}.
+$$
+其 $\eta=6\sin(2\pi/3)>0$，按命题 2.10 为左旋。
+
+删去导数符号的条件后，还允许 $J=(2,3e^{-2\pi i/3})^{\mathsf T}$，它是右旋。两候选的 $\cos\delta$ 都是 $-1/2$，$\sin^2\delta$ 都是 $3/4$，代入命题 2.7 的式 (2.3) 都恰好给出题设轨迹，且在 $t=0$ 都经过指定点。因此这两个解都成立，也没有其他解。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 由式 (2.2)，轨迹是把单位圆经如下实线性变换所得的像：
+$$
+\begin{pmatrix}c\\s\end{pmatrix}
+\longmapsto
+\begin{pmatrix}
+A&0\\
+B\cos\delta&B\sin\delta
+\end{pmatrix}
+\begin{pmatrix}c\\s\end{pmatrix}.
+$$
+当 $\sin\delta\ne0$ 时，变换可逆。由命题 2.7 的消元关系，单位圆盘 $c^2+s^2\le1$ 映到椭圆及其内部。行列式是 $AB\sin\delta$，故单位圆盘的面积 $\pi$ 被乘以 $AB|\sin\delta|$。当 $\sin\delta=0$ 时，命题 2.5 给出线段，面积按题意为零，同一公式仍成立。因此
+$$
+S(\delta)=\pi AB|\sin\delta|.
+$$
+最大值为 $\pi AB$，恰在 $\delta=\pm\pi/2$ 时取得；最小值为零，恰在 $\delta=0$ 或 $\pi$ 时取得。相差均按模 $2\pi$ 理解。取得最大面积时，轨迹的两个半轴长仍是 $A,B$，由命题 2.5，只有 $A=B$ 才是圆。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 记 $\boldsymbol E_J$ 和 $\boldsymbol E_K$ 为在定义 2.1 下得到的实场。由式 (2.1)，
+$$
+\boldsymbol E_K(t)
+=\operatorname{Re}(\overline J e^{-i\omega t})
+=\operatorname{Re}\!\left(\overline{J e^{+i\omega t}}\right)
+=\boldsymbol E_J(-t).
+$$
+一周期内两者走过同样的点，只是时间次序反过来。题设给出 $\eta\ne0$，所以轨迹非退化，且按命题 2.10 两者的手性相反。
+
+对任意选定的透振轴，取沿轴的实单位矢量 $\boldsymbol a$。按题设采用的前章 1.2 理想投影模型，输出电场是 $(\boldsymbol a^{\mathsf T}\boldsymbol E(t))\boldsymbol a$。对 $K$，这个输出恰是 $J$ 的输出按时间倒放。由于实场以 $T=2\pi/\omega$ 为周期，$\boldsymbol E_J(-t)=\boldsymbol E_J(T-t)$；$t$ 取遍一个周期和 $T-t$ 取遍一个周期所得的峰值大小相同。这个等式对每个透振轴都成立，因此仅凭这些峰值不能区分两束光。
+
+若把 $K$ 与正号的时间因子配用，则
+$$
+\operatorname{Re}(K e^{+i\omega t})
+=\operatorname{Re}\!\left(\overline{J e^{-i\omega t}}\right)
+=\boldsymbol E_J(t).
+$$
+这时不仅轨迹和手性相同，每一时刻的实电场也完全相同。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 由定义 3.1，两窗内 $J_{xx}=4$、$J_{yy}=1$。对长度为 $L$、起点为零的窗，非对角元为
+$$
+J_{xy}=\frac{2}{L}\int_0^L e^{-2\pi i t/T}\,dt
+=\frac{2}{L}\frac{e^{-2\pi i L/T}-1}{-2\pi i/T}.
+$$
+当 $L=T$ 时，$J_{xy}=0$，故 $J=\operatorname{diag}(4,1)$，Stokes 参数为 $(5,3,0,0)$。由命题 3.4，
+$$
+(H,V,D,C)=(4,1,5/2,5/2).
+$$
+由定义 3.9，$p=3/5$；由命题 3.6，秩为二。
+
+当 $L=T/2$ 时，$J_{xy}=-4i/\pi$，所以
+$$
+J=\begin{pmatrix}4&-4i/\pi\\4i/\pi&1\end{pmatrix},
+\qquad (S_0,S_1,S_2,S_3)=(5,3,0,8/\pi).
+$$
+于是 $(H,V,D,C)=(4,1,5/2,5/2+4/\pi)$，且 $p=\sqrt{9+64/\pi^2}/5$。由于 $\pi>2$，有 $9+64/\pi^2<25$，由命题 3.6 知秩仍为二。只有 $C$ 改变：完整一周的相对相位使交叉项平均为零，取半周则留下了虚部。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 由命题 3.4，$S_0=5$、$S_1=3$、$S_3=2$。非零恒定 Jones 矢量给出的矩阵秩为一（命题 3.2），故由命题 3.6，
+$$
+S_2^2=5^2-3^2-2^2=12.
+$$
+所以 $S_2=\pm2\sqrt3$，相应地 $D=5/2\pm\sqrt3$。式 (3.2) 给出 $J_{xy}=\pm\sqrt3-i$。要求 $u_x$ 为正实数时，由 $|u_x|^2=4$ 得 $u_x=2$。再由 $u_x\overline{u_y}=J_{xy}$ 得到
+$$
+u=\begin{pmatrix}2\\(\pm\sqrt3+i)/2\end{pmatrix},
+$$
+其中正负号与 $D$ 中的一致。这两个矢量的第二分量都具有模方 $1$，其外积给出所需矩阵，故两个候选值都确实可实现。
+
+若 $H=0$，定义 3.1 和命题 3.4 给出 $\langle |u_x|^2\rangle=0$。由命题 3.2 证明中的非负积分性质，$u_x=0$ 几乎处处。于是 $J=\operatorname{diag}(0,V)$，因 $V>0$ 而秩为一；由式 (3.3)、(3.4)，$D=C=V/2$。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 取命题 3.6 中的正交单位特征向量 $v_+,v_-$ 及特征值 $\lambda_+\ge\lambda_-$。由命题 3.2，对任一单位向量 $a$，
+$$
+I(a)=\lambda_-+(\lambda_+-\lambda_-)|v_+^\dagger a|^2.
+$$
+因为 $|v_+^\dagger a|^2$ 在 $0$ 和 $1$ 之间，最大值为 $\lambda_+$，最小值为 $\lambda_-$。若两者不等，最大值恰在 $a$ 与 $v_+$ 相差一个单位模因子时取得，最小值恰在 $a$ 与 $v_-$ 相差一个单位模因子时取得。若两者相等，所有单位方向都同时取到最大、最小值。由命题 3.6 的特征值公式，
+$$
+\frac{\lambda_+-\lambda_-}{\lambda_++\lambda_-}=\frac{R}{S_0}=p.
+$$
+
+只用线检偏器时，由式 (3.3)，令 $r=\sqrt{S_1^2+S_2^2}$，则最大、最小读数为 $(S_0+r)/2$ 与 $(S_0-r)/2$。当 $r>0$，这是因为 $(\cos2\theta,\sin2\theta)$ 能分别与 $(S_1,S_2)$ 同向、反向；当 $r=0$，读数恒定，也符合公式。因此线检偏得到的比值是 $r/S_0$，它等于 $p$ 当且仅当 $S_3=0$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 用命题 3.6 的谱分解，写 $J=\lambda_+v_+v_+^\dagger+\lambda_-v_-v_-^\dagger$。因为秩为二，$\lambda_+,\lambda_-$ 都为正。给定实数 $\phi$，令
+$$
+w_\pm(\phi)=\sqrt{\lambda_+}\,v_+\ \pm e^{i\phi}\sqrt{\lambda_-}\,v_-.
+$$
+前半窗取 $w_+(\phi)$，后半窗取 $w_-(\phi)$。由正交性，两矢量的模方都是 $\lambda_++\lambda_-=S_0$。按定义 3.1 平均两个外积，交叉项符号相反，恰好抵消；留下的就是 $J$。
+
+取 $\phi=0$ 和 $\phi=\pi/2$，便得到两条记录。任取两条记录各一个矢量，若它们共用 Jones 方向，则一个是另一个的复数倍。比较 $v_+$ 系数，倍数只能为 $1$；比较 $v_-$ 系数，一边的相位因子为 $\pm1$，另一边为 $\pm i$，不可能相等。因此两条记录不共用任何 Jones 方向。
+
+若两个半窗的矢量正交且等强，把它们除以 $\sqrt{S_0}$ 便得到一组正交单位基。它们的外积平均必是 $(S_0/2)I_2$。反过来，若 $J=(S_0/2)I_2$，任取一组正交单位基，分别乘以 $\sqrt{S_0}$ 放入前后半窗即可。因此额外的正交要求恰好在 $J$ 对应 Poincaré 球心时可满足。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 由定义 3.3 及其逆式，二阶 Hermite 矩阵构成四维实向量空间。由命题 3.2，$m$ 个固定通道给出的测量映射为
+$$
+J\longmapsto(a_1^\dagger Ja_1,\ldots,a_m^\dagger Ja_m)\in\mathbb R^m,
+$$
+它是实线性的。当 $m\le3$ 时，秩与零化度公式给出一个非零的核元素 $K$。单有核元素还不够，因为 $K$ 未必是可实现的相干矩阵。取 $M$ 为 $K$ 的两个实特征值的绝对值中较大的一个，则 $M>0$。选择 $0<\varepsilon<1/M$，矩阵
+$$
+J_\pm=I_2\pm\varepsilon K
+$$
+在 $K$ 的正交特征基下的全部特征值都为正。它们各自可由命题 3.6 实现，且均为秩二。它们相异，但其差属于测量映射的核，所以读数完全相同。
+
+若已知总强度为 $P>0$，测 $H,D,C$ 三个通道即可：先算出 $V=P-H$，再用命题 3.4 重建。要证明两个通道不够，把测量映射限制到迹为零的 Hermite 矩阵空间。这个空间由 $S_0=0$ 切出，维数为三，因此两个通道仍有非零的核元素 $K$。以 $(P/2)I_2$ 为中心，取 $0<\varepsilon<P/(2M)$，其中 $M$ 仍为 $K$ 的最大特征值绝对值。两矩阵 $(P/2)I_2\pm\varepsilon K$ 都正定、迹都为 $P$，却给出相同读数。故已知总强度并不能把所需固定通道数减到两个。
+
+</div>

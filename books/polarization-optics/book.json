@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "polarization-optics",
+  "title": "偏振光学",
+  "description": "偏振光学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-polarization-optics",
+      "file": "01_introduction_to_polarization_optics.md",
+      "title": "第一章　投影为什么给出马吕斯定律"
+    },
+    {
+      "id": "polarization-phase",
+      "file": "02_polarization_phase.md",
+      "title": "第二章　同样的两束分量为何能出现椭圆偏振"
+    },
+    {
+      "id": "stokes-parameters-measurement",
+      "file": "03_stokes_parameters_measurement.md",
+      "title": "第三章　四种读数怎样拼回一束光的偏振状态"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

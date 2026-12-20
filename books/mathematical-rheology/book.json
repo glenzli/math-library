@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-rheology",
+  "title": "数学流变学",
+  "description": "数学流变学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-mathematical-rheology",
+      "file": "01_introduction_to_mathematical_rheology.md",
+      "title": "第一章　阶跃载荷下的蠕变与松弛"
+    },
+    {
+      "id": "linear-viscoelastic-superposition",
+      "file": "02_linear_viscoelastic_superposition.md",
+      "title": "第二章　多次加载的应力怎样按记忆核叠加"
+    },
+    {
+      "id": "maxwell-spectrum-relaxation",
+      "file": "03_maxwell_spectrum_relaxation.md",
+      "title": "第三章　几个简单弹簧和黏壶怎样留下多段松弛"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

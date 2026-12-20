@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "robust-statistics",
+  "title": "稳健统计",
+  "description": "稳健统计的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-robust-statistics",
+      "file": "01_introduction_to_robust_statistics.md",
+      "title": "第一章　少量任意污染怎样移动中位数"
+    },
+    {
+      "id": "robust-location-trimming",
+      "file": "02_robust_location_trimming.md",
+      "title": "第二章　截尾均值如何平衡抗污染和中心估计"
+    },
+    {
+      "id": "bounded-location-score",
+      "file": "03_bounded_location_score.md",
+      "title": "第三章　把极端残差截平后中心方程还会有几个解"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "finite-volume-mathematics",
+  "title": "有限体积法的数学",
+  "description": "有限体积法的数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-finite-volume-mathematics",
+      "file": "01_introduction_to_finite_volume_mathematics.md",
+      "title": "第一章　一维守恒流量与迎风单元更新"
+    },
+    {
+      "id": "godunov-scalar-flux",
+      "file": "02_godunov_scalar_flux.md",
+      "title": "第二章　有激波时怎样从小黎曼题取通量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

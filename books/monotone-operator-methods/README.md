@@ -1,0 +1,19 @@
+# 单调算子与分裂方法
+
+本书从具体例子进入单调算子与分裂方法，逐步建立定义与基本结论。
+
+当前版本为扩写中的阶段稿。
+
+## 正文
+
+1. [旋转型单调场中的外梯度校正](01_introduction_to_monotone_operator_methods.md)
+2. [单调方程怎样改写成一次隐式更新](02_proximal_point_resolvents.md)
+3. [近端一步究竟减少了多少凸目标](03_proximal_descent_convex.md)
+
+[习题解答](SOLUTIONS.md)
+
+## 继续阅读
+
+各章从所需先修与可检验的例子出发。
+
+下一批章节依学科主线安排如下。

@@ -1,0 +1,310 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1。** 由式 (1.1)，当 $s\ne R$ 时，
+$$
+\frac{\Delta A}{\Delta V}
+=\frac{4\pi(s^2-R^2)}{(4\pi/3)(s^3-R^3)}
+=\frac{3(s+R)}{s^2+sR+R^2}.
+$$
+令 $s\to R$，右端趋于 $2/R$。
+
+当 $s>R$ 时，在两个正体积 $V(R)$ 与 $V(s)$ 之间对面积函数 $A(V)$ 用中值定理。由式 (1.2)，面积函数在这个闭区间上连续、在内部可导，因此割线斜率等于某个内点的导数。该内点对应的半径 $r$ 满足 $R<r<s$，故由命题 1.2，
+$$
+\frac{2}{s}<\frac{\Delta A}{\Delta V}=\frac{2}{r}<\frac{2}{R}.
+$$
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2。** 由命题 1.4，
+$$
+p_{\mathrm{in},1}-p_{\mathrm{in},2}
+=p_{\mathrm{out},1}-p_{\mathrm{out},2}
++2\gamma\left(\frac1{R_1}-\frac1{R_2}\right).
+$$
+因此小滴内压严格较低，当且仅当
+$$
+p_{\mathrm{out},2}-p_{\mathrm{out},1}>
+2\gamma\left(\frac1{R_1}-\frac1{R_2}\right).
+$$
+记右侧为 $d$。因为 $R_1<R_2$ 且 $\gamma>0$，所以 $d>0$。任取正压强 $P$，令两滴的外压分别为 $P$ 和 $P+2d$，则外压差为 $2d>d$，而小滴内压恰比大滴低 $d$。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3。** 由式 (1.1)，$V_1=4\pi R^3/3$，第 1 滴的初始表面能为 $E(V_1)=4\pi\gamma R^2$。记两滴的能量改变量为 $\Delta E_1,\Delta E_2$。依命题 1.2 的能量导数，在两个正的初始体积处分别展开：
+$$
+\begin{aligned}
+\Delta E_1
+&=-\frac{2\gamma}{R}\varepsilon V_1+o(|\varepsilon|),\\
+\Delta E_2
+&=\frac{2\gamma}{3R}\varepsilon V_1+o(|\varepsilon|).
+\end{aligned}
+$$
+这里 $V_1$ 固定，所以关于 $h$ 的余项 $o(|h|)$ 换元后是 $o(|\varepsilon|)$。除以 $E(V_1)$，得到
+$$
+\begin{aligned}
+\frac{\Delta E_1}{E(V_1)}&=-\frac23\varepsilon+o(|\varepsilon|),\\
+\frac{\Delta E_2}{E(V_1)}&=\frac29\varepsilon+o(|\varepsilon|),\\
+\frac{F(h)-F(0)}{E(V_1)}&=-\frac49\varepsilon+o(|\varepsilon|).
+\end{aligned}
+$$
+对足够小的正 $\varepsilon$，第一式为负，第二式为正，而第三式为负。因此小滴省下的能量超过大滴增加的能量；两者之比在 $\varepsilon\downarrow0$ 时趋于 $3$。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4。** 设初始半径为 $R$。由命题 1.7，
+$$
+L(h)=ah^2+o(h^2),\qquad a=\frac{\gamma}{2\pi R^4}>0.
+$$
+由式 (1.1)，$V=4\pi R^3/3$，而 $F(0)=2E(V)=8\pi\gamma R^2$。所以第一个极限为
+$$
+\frac{aV^2}{F(0)}
+=\frac{\bigl(\gamma/(2\pi R^4)\bigr)(4\pi R^3/3)^2}{8\pi\gamma R^2}
+=\frac19.
+$$
+对足够小的非零 $h$，$h$ 与 $2h$ 都是允许的交换量，且 $L(h)>0$。由于 $L(2h)/(2h)^2$ 和 $L(h)/h^2$ 都趋于 $a$，第二个极限为
+$$
+4\lim_{h\to0}\frac{L(2h)/(2h)^2}{L(h)/h^2}=4.
+$$
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5。** 由式 (1.2)，总表面能是
+$$
+G(v)=\gamma c\bigl(v^{2/3}+(T-v)^{2/3}\bigr),
+\qquad c=(36\pi)^{1/3}.
+$$
+这个表达式连续延伸到 $[0,T]$。在 $0<v<T$ 时求导：
+$$
+G'(v)=\frac{2\gamma c}{3}
+\left(v^{-1/3}-(T-v)^{-1/3}\right).
+$$
+函数 $x\mapsto x^{-1/3}$ 在正半轴严格递减，所以 $v<T/2$ 时 $G'(v)>0$，$v>T/2$ 时 $G'(v)<0$。由中值定理，$G$ 在 $[0,T/2]$ 上严格递增，在 $[T/2,T]$ 上严格递减。即使比较区间含 $0$ 或 $T$，中值定理也只要求在区间内部可导，不要求在端点可导。
+
+因此最大值只在 $v=T/2$ 处取得，为 $\gamma c\,2^{1/3}T^{2/3}$。两个端点都有 $G(0)=G(T)=\gamma cT^{2/3}$。每个内点的值都严格更大，而从内部趋近端点可任意逼近这个值，因此它是开区间上的下确界，但不在开区间内取得。加入端点后，最小值恰在 $v=0$ 和 $v=T$ 两处取得；两种情形都只剩一滴。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 题解。** 按命题 2.4，$h(x)=H e^{-x/\ell_c}$。第一处测量值非零，所以 $H\ne 0$，可以将两个测量值相除：
+
+$$
+\frac{h(6\,\mathrm{mm})}{h(3\,\mathrm{mm})}
+=e^{-3\,\mathrm{mm}/\ell_c}=\frac12.
+$$
+
+于是 $\ell_c=3\,\mathrm{mm}/\ln 2\approx 4.33\,\mathrm{mm}$。从墙到第一处测量点也恰好是 $3\,\mathrm{mm}$，所以 $h(3\,\mathrm{mm})=H/2$，即 $H=-0.40\,\mathrm{mm}$。墙边斜率为
+
+$$
+m=-\frac{H}{\ell_c}=\frac{0.40\ln 2}{3}\approx 0.092.
+$$
+
+斜率为正，与下陷的液面向远处水位回升一致。若第二次测得的是正数，两次测量值的比为负数，不可能等于正的指数因子。此时没有符合模型的解。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 题解。** 由 2.3 节的接触角关系，$m=-\cot\theta$。代入命题 2.4 的斜率解，得到
+
+$$
+h(x)=\ell_c\cot\theta\,e^{-x/\ell_c},
+\qquad
+S=\ell_c^2\cot\theta=\frac{\gamma}{k}\cot\theta.
+$$
+
+所以 $\theta<\pi/2$ 时 $S>0$，相对平坦液面多出了一部分液体；$\theta>\pi/2$ 时 $S<0$；$\theta=\pi/2$ 时液面平坦，$S=0$。
+
+另将式（2.2）在 $[0,R]$ 上积分，得到
+
+$$
+k\int_0^R h(x)\,dx=\gamma\bigl(h'(R)-h'(0)\bigr).
+$$
+
+由命题 2.4 的指数解，$h'(R)=m e^{-R/\ell_c}\to0$，且 $h$ 的积分收敛。因此令 $R\to\infty$，有 $kS=-\gamma m=\gamma\cot\theta$，与上面一致。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 题解。** 记 $\ell_c=\sqrt{\gamma/k}$，并写 $\sinh t=(e^t-e^{-t})/2$。所求函数是
+
+$$
+h_L(x)=H\frac{\sinh((L-x)/\ell_c)}{\sinh(L/\ell_c)}.
+$$
+
+分母因 $L/\ell_c>0$ 而为正。代入 $x=0,L$，得到两个指定的高度；分子对 $x$ 求两次导数等于自身除以 $\ell_c^2$，所以方程也成立。
+
+若有两个解，它们的差满足同一方程，且在两个端点为零。命题 2.4 证明中求通解的步骤没有用到远场条件，在有限区间仍给出差的形式 $A e^{x/\ell_c}+B e^{-x/\ell_c}$。左端为零给出 $B=-A$，右端为零给出 $A(e^{L/\ell_c}-e^{-L/\ell_c})=0$。括号严格为正，故 $A=B=0$，解唯一。
+
+将解改写为
+
+$$
+h_L(x)=H e^{-x/\ell_c}
+\frac{1-e^{-2(L-x)/\ell_c}}{1-e^{-2L/\ell_c}}.
+$$
+
+当 $0<x<L$ 时，最后的分式严格介于 $0$ 与 $1$ 之间，所以 $H>0$ 时有 $0<h_L(x)<H e^{-x/\ell_c}$。固定 $x\ge0$ 后，随着 $L\to\infty$，分子和分母都趋于 $1$，故 $h_L(x)\to H e^{-x/\ell_c}$。这个极限对任意实数 $H$ 都成立。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 题解。** 先在有限区间 $[0,R]$ 上展开平方。用 $k=\gamma/\ell_c^2$ 和 $(h^2)'=2hh'$，得到
+
+$$
+\frac{\gamma}{2}\int_0^R\left(h'+\frac{h}{\ell_c}\right)^2dx
+=\frac12\int_0^R\bigl(\gamma(h')^2+kh^2\bigr)\,dx
++\frac{\gamma}{2\ell_c}\bigl(h(R)^2-H^2\bigr).
+$$
+
+由定义 2.1，右侧的积分项趋于有限的 $\mathcal E[h]$。由远场条件，$h(R)^2\to0$。取极限并移项，就得到题中的恒等式。
+
+因此 $\gamma H^2/(2\ell_c)$ 是能量的下界。要取到下界，连续的平方项必须处处为零；否则它在某个小区间上为正，积分就严格大于零。于是 $h'+h/\ell_c=0$，即 $(e^{x/\ell_c}h)'=0$。再用 $h(0)=H$，得 $h(x)=H e^{-x/\ell_c}$。该函数远处趋于零，能量有限，且平方项确实为零，所以它唯一地取到最小能量 $\gamma H^2/(2\ell_c)$。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 题解。** 对任意合格的 $h$，先记 $H=h(0)$。按练习 2.4 的恒等式，在墙高 $H$ 上配方：
+
+$$
+\begin{aligned}
+\mathcal E[h]-\sigma H
+={}&\frac{\gamma}{2}\int_0^\infty\left(h'+\frac{h}{\ell_c}\right)^2dx\\
+&+\frac{\gamma}{2\ell_c}
+\left(H-\frac{\sigma\ell_c}{\gamma}\right)^2
+-\frac{\sigma^2\ell_c}{2\gamma}.
+\end{aligned}
+$$
+
+前两项均非负。第二项为零要求 $H=\sigma\ell_c/\gamma$；对这个 $H$，按练习 2.4，第一项为零的唯一函数是
+
+$$
+h(x)=\frac{\sigma\ell_c}{\gamma}e^{-x/\ell_c}.
+$$
+
+它满足远场条件且能量有限，故同时实现两个等号，是唯一的极小者。它的墙边斜率为 $-\sigma/\gamma$，全段斜率的绝对值不超过 $|\sigma|/\gamma$，并在墙边取到这个值。因此，小斜率近似要求 $|\sigma|/\gamma$ 远小于 $1$。特别地，$\sigma=0$ 时墙面能没有偏好，极小者就是平坦液面。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 当 $|\varepsilon|<1$ 时，分子为正，半径是 $L$ 周期的光滑函数。由 $\langle\cos(kz)\rangle=0$、$\langle\cos^2(kz)\rangle=1/2$，
+$$
+\left\langle\left(\frac{r_\varepsilon}{R}\right)^2\right\rangle
+=\frac{1+\varepsilon^2/2}{1+\varepsilon^2/2}=1.
+$$
+按 (3.1)，这是精确保体积。展开分母的倒数，得到
+$$
+\frac{r_\varepsilon}{R}-1
+=\varepsilon\cos(kz)-\frac{\varepsilon^2}{4}+O(|\varepsilon|^3).
+$$
+余项对 $z$ 一致，其对 $z$ 的一阶导数也是 $O(|\varepsilon|^3)$，因为 $z$ 只出现在固定波数的余弦中。于是命题 3.2 中的 $X=\varepsilon^2/2+O(|\varepsilon|^3)$，$D=\varepsilon^2 R^2k^2/2+O(|\varepsilon|^3)$，且 $\delta=O(|\varepsilon|)$。由 (3.3)，所求二次系数为 $(R^2k^2-1)/4$。
+
+对同一个非零 $\varepsilon$，这里 $r_\varepsilon/R$ 的余弦系数是 $\varepsilon/\sqrt{1+\varepsilon^2/2}$，而 (3.2) 中的系数是 $\varepsilon$，所以半径函数不同。令 $\alpha=\varepsilon/\sqrt{1+\varepsilon^2/2}$，则
+$$
+r_\varepsilon/R=\sqrt{1-\alpha^2/2}+\alpha\cos(kz),
+$$
+恰好是 (3.2) 中以 $\alpha$ 为参数的半径。反过来，用 $\varepsilon=\alpha/\sqrt{1-\alpha^2/2}$ 可在零附近换回去。因此两种参数化在圆柱附近经过同一组形状。由于 $\alpha/\varepsilon\to1$，两种参数化的一阶方向相同，二次能量系数也相同。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 令 $x=2\pi z/L$。在一个周期内，$\cos x\cos 3x$ 和 $\sin x\sin 3x$ 的平均都为零：积化和差后只有非零整数频率的余弦。各正弦、余弦的平方平均都是 $1/2$。因此 $f$ 为零平均，并且
+$$
+\langle f^2\rangle=\frac{1+b^2}{2},
+\qquad
+R^2\langle(f')^2\rangle=\frac{1+9b^2}{8},
+$$
+其中求导时用了 $2\pi R/L=1/2$。命题 3.2 的 (3.4) 给出二次系数
+$$
+\frac12Q[f]=\frac{-3+5b^2}{16}.
+$$
+它在 $|b|<\sqrt{3/5}$ 时为负，在 $|b|>\sqrt{3/5}$ 时为正，在 $|b|=\sqrt{3/5}$ 时为零。前两种情况下，对固定的 $b$ 和充分小的非零振幅，实际能量变化也分别为负和正。等号处二阶计算不判定实际变化的符号。
+
+这个扰动始终含有波长为 $4\pi R$ 的长波，但例如 $b=1$ 时，短波的斜率代价足以使能量上升。所以含有长波并不保证整个扰动降能。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 若 $r$ 是 $P$ 周期的，则长度 $L=2P$ 上的体积和侧面积分别是长度 $P$ 上对应量的两倍。于是体积约束要求每个短单元恰有体积 $\pi R^2P$。又因 $P<2\pi R$，定理 3.5 第一条适用于短单元：每个充分接近圆柱但不同于圆柱的允许形状，在一个短单元内严格增能。乘以二，整个长单元也严格增能。这里重复一个单元并不改变 $\delta$ 的值。
+
+解除 $P$ 周期限制后，在 (3.2) 中取
+$$
+r_\varepsilon(z)=R\left(\sqrt{1-\varepsilon^2/2}
++\varepsilon\cos(2\pi z/L)\right).
+$$
+它正且精确保体积，只要 $|\varepsilon|$ 足够小。对 $\varepsilon\ne 0$，平移 $P$ 会使余弦变号，所以这不是原先受限的形状。此时 $2\pi R/L=3/4$，命题 3.3 给出二次系数 $((3/4)^2-1)/4=-7/64$，故充分小的非零振幅可以降能，并且 $\delta\to0$。两个结论不矛盾：解除限制后才允许跨越两个短单元的波长。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 记 $C=\cos x$、$S=\sin x$、$C_2=\cos 2x$、$S_2=\sin 2x$，平均仍记为 $\langle\cdot\rangle_x$。两个余弦的平均与乘积平均都为零，各自的平方平均为 $1/2$。因此
+$$
+\left\langle(r_\varepsilon/R)^2\right\rangle_x
+=c_\varepsilon^2+\varepsilon^2/2+b^2\varepsilon^4/2=1.
+$$
+当 $\varepsilon\to0$ 时，$r_\varepsilon/R$ 一致趋于 $1$，故根号有定义，半径为正，(3.1) 确认其精确保体积。
+
+由定义 3.1 的面积公式，$E[r_\varepsilon]/E_0$ 是 $(r_\varepsilon/R)\sqrt{1+(r_\varepsilon')^2}$ 的平均。因为 $x=z/R$，有 $r_\varepsilon'=-\varepsilon S-2b\varepsilon^2 S_2$。对固定 $b$，在 $x$ 上一致地展开得到
+$$
+\begin{aligned}
+c_\varepsilon
+&=1-\frac{\varepsilon^2}{4}
+-\left(\frac{b^2}{4}+\frac1{32}\right)\varepsilon^4+O(\varepsilon^6),\\
+\sqrt{1+(r_\varepsilon')^2}
+&=1+\frac{\varepsilon^2}{2}S^2+2b\varepsilon^3 SS_2
++\varepsilon^4\left(2b^2S_2^2-\frac18 S^4\right)+O(|\varepsilon|^5).
+\end{aligned}
+$$
+将第二式乘以 $c_\varepsilon+\varepsilon C+b\varepsilon^2 C_2$。一次项平均为零；二次项的平均是 $-1/4+\langle S^2\rangle_x/2=0$。三次项是 $2bSS_2+CS^2/2$，两项在平移 $\pi$ 后均变号，平均为零。四次项的平均为
+$$
+C(b)=-\frac{b^2}{4}-\frac1{32}
++2b^2\langle S_2^2\rangle_x-\frac18\langle S^4\rangle_x
++2b\langle CSS_2\rangle_x+\frac b2\langle C_2S^2\rangle_x
+-\frac18\langle S^2\rangle_x .
+$$
+由 $S_2=2SC$、$S^2=(1-C_2)/2$，有 $\langle CSS_2\rangle_x=1/4$、$\langle C_2S^2\rangle_x=-1/4$。又有 $\langle S^4\rangle_x=3/8$ 和 $\langle S_2^2\rangle_x=\langle S^2\rangle_x=1/2$，故
+$$
+C(b)=\frac{3b^2}{4}+\frac{3b}{8}-\frac{9}{64}
+=\frac{3}{64}(4b-1)(4b+3).
+$$
+它在 $-3/4<b<1/4$ 时为负，在 $b<-3/4$ 或 $b>1/4$ 时为正，两个端点处为零。所有这些路径的相对半径都有同一个一阶方向 $\cos x$。例如 $b=0$ 时是例题 3.6 的降能路径，而 $b=1$ 时，充分小的非零振幅使能量上升。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 因 $F'(a)=-\kappa a$，两条演化律分别为 $\dot a=m\kappa a$ 和 $\dot a=m\kappa a^3$。在 $[a_0,a_1]$ 上，两者都使 $a$ 严格增大，而 $F'(a)<0$，故 $\frac{d}{dt}F(a(t))=F'(a)\dot a<0$。
+
+分离变量，从 $a_0$ 积分到 $a_1$，得到两次首次到达的用时
+$$
+T_1=\frac{1}{m\kappa}\int_{a_0}^{a_1}\frac{da}{a}
+=\frac{1}{m\kappa}\log\frac{a_1}{a_0},
+\qquad
+T_2=\frac{1}{m\kappa}\int_{a_0}^{a_1}\frac{da}{a^3}
+=\frac{a_0^{-2}-a_1^{-2}}{2m\kappa}.
+$$
+当 $a_1$ 固定而 $a_0\to0^+$ 时，前者按 $\log(1/a_0)$ 增长，后者按 $a_0^{-2}$ 增长。同一个能量函数，甚至同一段单调降能的幅度区间，也可以对应不同量级的用时。
+
+</div>

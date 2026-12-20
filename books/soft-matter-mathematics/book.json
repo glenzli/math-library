@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "soft-matter-mathematics",
+  "title": "软物质数学",
+  "description": "软物质数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-soft-matter-mathematics",
+      "file": "01_introduction_to_soft_matter_mathematics.md",
+      "title": "第一章　球形液滴的表面能与压差"
+    },
+    {
+      "id": "capillary-interface",
+      "file": "02_capillary_interface.md",
+      "title": "第二章　表面张力如何与重力一起决定液面"
+    },
+    {
+      "id": "plateau-rayleigh-energy",
+      "file": "03_plateau_rayleigh_energy.md",
+      "title": "第三章　细长圆柱液柱为什么偏爱某些波长"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

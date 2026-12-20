@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "nonequilibrium-thermodynamics",
+  "title": "非平衡热力学",
+  "description": "非平衡热力学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-nonequilibrium-thermodynamics",
+      "file": "01_introduction_to_nonequilibrium_thermodynamics.md",
+      "title": "第一章　两个有限热库之间的能量与熵"
+    },
+    {
+      "id": "linear-irreversible-fluxes",
+      "file": "02_linear_irreversible_fluxes.md",
+      "title": "第二章　微小温差下热流为什么产生非负熵"
+    },
+    {
+      "id": "heat-network-entropy",
+      "file": "03_heat_network_entropy.md",
+      "title": "第三章　多座热库怎样通过一张网络走向同温"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
