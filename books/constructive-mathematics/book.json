@@ -29,6 +29,11 @@
       "title": "第三章　模数作为数据时怎样算出一致的网格精度"
     },
     {
+      "id": "constructive-integral-modulus",
+      "file": "04_constructive_integral_modulus.md",
+      "title": "第四章　知道函数摆动得多快就能算出积分吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

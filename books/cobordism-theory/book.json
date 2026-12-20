@@ -29,6 +29,11 @@
       "title": "第三章　沿着一条圈剪开以后，边界和亏格去了哪里"
     },
     {
+      "id": "dehn-twist-annulus-homology",
+      "file": "04_dehn_twist_annulus_homology.md",
+      "title": "第四章　沿着一圈扭一圈，为什么同调还记得"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

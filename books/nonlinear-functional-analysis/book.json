@@ -29,6 +29,11 @@
       "title": "第三章　规则改变一点，不动点跟着改变多少"
     },
     {
+      "id": "weighted-norm-affine-jacobi",
+      "file": "04_weighted_norm_affine_jacobi.md",
+      "title": "第四章　每个坐标速度不同，怎样换一种尺保证迭代收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

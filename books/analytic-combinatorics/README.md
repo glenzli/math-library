@@ -9,6 +9,7 @@
 1. [解析组合学的对象与第一个例子](01_introduction_to_analytic_combinatorics.md)
 2. [主极点怎样决定系数的首项](02_dominant_simple_poles.md)
 3. [系数什么时候会按余数类轮流变化](03_rational_counting_periods.md)
+4. [平方根型生成函数的系数为什么多一个幂次](04_transfer_square_root_coefficients.md)
 
 [习题解答](SOLUTIONS.md)
 

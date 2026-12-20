@@ -29,6 +29,11 @@
       "title": "第三章　两种运动怎样共享同一个守恒量"
     },
     {
+      "id": "action-angle-cylinder-oscillator",
+      "file": "04_action_angle_cylinder_oscillator.md",
+      "title": "第四章　同一条周期轨道能否用一个角度走完整圈"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

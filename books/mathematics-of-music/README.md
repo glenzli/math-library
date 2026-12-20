@@ -9,6 +9,7 @@
 1. [纯五度为何不能绕十二次恰好回来](01_introduction_to_mathematics_of_music.md)
 2. [近频率的两个音怎样产生有节奏的拍](02_musical_beats.md)
 3. [基频相同的两个音为何听起来不同](03_harmonic_spectrum_timbre.md)
+4. [房间的长宽怎样决定特别响的音](04_room_mode_two_dimensional.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -271,3 +271,93 @@ $$
 所以门槛不能早于 $n_*+1$。若 $d<mr$，上面的充分性论证已经给出 $N=0$，不可能再小。因此最小门槛确为 $\max(0,d-mr+1)$，而从 $n=0$ 起就成立的充要条件是 $d<mr$。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 按命题 4.2 的乘积公式，前四个系数为
+$$
+1,\qquad -\frac52,\qquad
+\frac{(-5/2)(-3/2)}{2!}=\frac{15}{8},\qquad
+\frac{(-5/2)(-3/2)(-1/2)}{3!}=-\frac5{16}.
+$$
+因为 $2<5/2<3$，乘积从 $n=3$ 起总有恰好三个负因子，故所有 $n\ge3$ 的系数均为负。由式 (4.2) 和例 4.8 的 $\Gamma(1/2)=\sqrt{\pi}$，
+$$
+\sqrt{\pi}
+=(-\tfrac12)(-\tfrac32)(-\tfrac52)\Gamma(-5/2)
+=-\frac{15}{8}\Gamma(-5/2).
+$$
+代入定理 4.6，得到
+$$
+a_n(5/2)=-\frac{15}{8\sqrt{\pi}}\,n^{-7/2}\bigl(1+O(n^{-1})\bigr).
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 按定义 4.1，$f_{\alpha+1}(z)=(1-z)f_\alpha(z)$，故取 $z^n$ 系数得到第一个等号。命题 4.2 的乘积从 $n-1$ 项增到 $n$ 项时，分子多一个因子 $n-1-\alpha$，分母多一个因子 $n$。因此
+$$
+a_n(\alpha)-a_{n-1}(\alpha)
+=\left(\frac{n-1-\alpha}{n}-1\right)a_{n-1}(\alpha)
+=-\frac{\alpha+1}{n}a_{n-1}(\alpha).
+$$
+对固定的非整数参数 $\alpha$ 使用定理 4.6。由于 $n/(n-1)\to1$，
+$$
+n^{\alpha+2}a_n(\alpha+1)
+=-(\alpha+1)n^{\alpha+1}a_{n-1}(\alpha)
+\longrightarrow-\frac{\alpha+1}{\Gamma(-\alpha)}.
+$$
+$\alpha$ 非整数保证 $-\alpha-1$ 在定义 4.3 的范围内。式 (4.2) 给出 $\Gamma(-\alpha)=(-\alpha-1)\Gamma(-\alpha-1)$，所以所得极限恰为 $1/\Gamma(-\alpha-1)$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 因为 $1+z-2z^2=(1-z)(1+2z)$，而 $1+2z=3-2(1-z)$，所以
+$$
+(1+z-2z^2)^2(1-z)^{-1/2}
+=9(1-z)^{3/2}-12(1-z)^{5/2}+4(1-z)^{7/2}.
+$$
+$n$ 足够大时，固定多项式 $P$ 的 $z^n$ 系数为零。定理 4.6 适用于这三个固定的非整数指数，给出的幂次分别是 $n^{-5/2}$、$n^{-7/2}$ 和 $n^{-9/2}$，所以后两项不能抵消第一项的首项。由式 (4.2) 和例 4.8，
+$$
+\Gamma(-3/2)=\frac{\Gamma(-1/2)}{-3/2}
+=\frac{4\sqrt{\pi}}{3}.
+$$
+所求系数为 $\dfrac{27}{4\sqrt{\pi}}n^{-5/2}(1+O(n^{-1}))$，最终为正。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 命题 4.2 给出 $a_0(-3/2)=1$、$a_1(-3/2)=3/2$ 和 $a_2(-3/2)=15/8$。换元 $z\mapsto 2z$ 后，分子的常数项和一次项恰好被减掉。因此除以 $z^2$ 后仍得到在 $|z|<1/2$ 收敛的 Taylor 级数，补上的值为
+$$
+H(0)=2^2a_2(-3/2)=\frac{15}{2}.
+$$
+对每个 $n\ge0$，$\,[z^n]H(z)=2^{n+2}a_{n+2}(-3/2)$，因为被减掉的两项对次数 $n+2$ 无贡献。定理 4.6 给出 $a_{n+2}(-3/2)=(n+2)^{1/2}(1+O(n^{-1}))/\Gamma(3/2)$。由式 (4.2) 和例 4.8，$\Gamma(3/2)=\sqrt{\pi}/2$，因此
+$$
+[z^n]H(z)=\frac{8}{\sqrt{\pi}}\,2^n n^{1/2}\bigl(1+O(n^{-1})\bigr).
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 命题 4.2 表明，$0<\beta<1$ 时所有 $n\ge1$ 的 $a_n(\beta)$ 都为负。由 $f_\beta=(1-z)f_{\beta-1}$ 取系数，对整数 $M>N$ 得到有限的抵消：
+$$
+\sum_{n=N+1}^{M}|a_n(\beta)|
+=\sum_{n=N+1}^{M}\bigl(a_{n-1}(\beta-1)-a_n(\beta-1)\bigr)
+=a_N(\beta-1)-a_M(\beta-1).
+$$
+参数 $\beta-1$ 在 $(-1,0)$ 内，定理 4.6 给出的幂次为 $-\beta<0$，所以 $a_M(\beta-1)\to0$。因此尾和收敛，且由命题 4.4，
+$$
+\sum_{n=N+1}^\infty |a_n(\beta)|
+=a_N(\beta-1)
+=\frac{\Gamma(N+1-\beta)}{\Gamma(1-\beta)\Gamma(N+1)}
+\sim \frac{N^{-\beta}}{\Gamma(1-\beta)}
+\qquad(N\to\infty).
+$$
+取 $N=0$，尾和是 $a_0(\beta-1)=1$。加上 $|a_0(\beta)|=1$，整个系数列的绝对值之和为 $2$。
+
+</div>

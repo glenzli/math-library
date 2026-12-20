@@ -29,6 +29,11 @@
       "title": "第三章　均匀外力怎样改变分形网格的调和值"
     },
     {
+      "id": "fractal-kron-reduction-levels",
+      "file": "04_fractal_kron_reduction_levels.md",
+      "title": "第四章　消去内部节点后边界电流还看到什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

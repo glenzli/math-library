@@ -29,6 +29,11 @@
       "title": "第三章　把每个基取补以后会得到什么"
     },
     {
+      "id": "matroid-contraction-rank",
+      "file": "04_matroid_contraction_rank.md",
+      "title": "第四章　先强制选一批元素还剩多少选择自由"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

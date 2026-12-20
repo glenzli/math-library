@@ -247,3 +247,98 @@ $$
 即 $\Delta x\sum_j(|D_j|-D_j)\le 0$。但每项 $|D_j|-D_j$ 都非负，且 $\Delta x>0$，所以每项都必须为零。这意味着每个 $D_j\ge 0$，也就是 $S(U)\le S(V)$。结合定理 3.4，在保持总量的更新中，保序性与离散 $L^1$ 收缩互相推出。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 循环平移只重排求和项，不改变离散 $L^1$ 范数。由
+$$
+U-S^kU=\sum_{\ell=0}^{k-1}S^\ell(U-SU)
+$$
+和三角不等式，得 $\|U-S^kU\|_{1,h}\le k\|U-SU\|_{1,h}$。除以 $h$，再用定义 4.1 后的距离恒等式，即得第一条。
+
+命题 4.2 的证明给出 $HS=SH$，连续交换 $k$ 次就有 $HS^k=S^kH$。$U$ 和 $S^kU$ 都在 $J^N$，所以可用定理 3.4：
+$$
+hQ_k(HU)=\|HU-H(S^kU)\|_{1,h}
+\le \|U-S^kU\|_{1,h}=hQ_k(U).
+$$
+取 $U=(2,-1,0,2,-1,0)$，则 $S^3U=U$，故 $Q_3(U)=0$，但 $U$ 不是常值。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 记 $a_j=\inf_{I_j}v_0$、$b_j=\sup_{I_j}v_0$。若 $a_j=b_j$，该格没有平均误差。否则令
+$$
+r(x)=\frac{v_0(x)-a_j}{b_j-a_j},\qquad
+\mu=\frac{U_j^0-a_j}{b_j-a_j}=\frac1h\int_{I_j}r(x)\,dx.
+$$
+因 $0\le r,\mu\le 1$，将 $r-\mu$ 写成 $(1-r)(-\mu)+r(1-\mu)$，有
+$$
+|r-\mu|\le (1-r)\mu+r(1-\mu).
+$$
+积分后得到 $\int_{I_j}|v_0-U_j^0|\le 2h(b_j-a_j)\mu(1-\mu)\le h(b_j-a_j)/2$。
+
+各格振幅之和不超过 $\operatorname{Var}_{\mathrm{per}}(v_0)$。具体地，给定 $\varepsilon>0$，在每格选两点，使其值差的绝对值距该格振幅不超过 $\varepsilon/N$。把这些点连同 $0,L$ 排成一个分割，去掉重复点。每格选出的两点在分割中相邻，因此分割和至少为 $\sum_j(b_j-a_j)-\varepsilon$。用定义 4.3 并令 $\varepsilon$ 趋于零，就得到振幅之和的上界。将各格误差相加，即得所求估计。
+
+取 $L=2$、$N=2$，在 $[1/2,3/2)$ 上令 $v_0=1$，在周期内其余部分令 $v_0=0$。两个格平均都是 $1/2$，所以误差的 $L^1$ 范数是 $1$。周期内有两道大小为 $1$ 的跳跃，分割和至多为 $2$，而分点 $0,1/2,3/2,2$ 取到 $2$。因此右端也是 $1$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 例 4.5 给出 $\sum_j p_j^n=1$ 和递推 $p_j^{n+1}=(1-\nu)p_j^n+\nu p_{j-1}^n$。每层只有有限项非零，可以直接换下标，得到
+$$
+\mu_{n+1}=(1-\nu)\mu_n+\nu\sum_j(j+1)p_j^n=\mu_n+\nu.
+$$
+初始权重都在 $j=0$，所以 $\mu_n=n\nu$。再记 $M_n=\sum_j j^2p_j^n$。同样换下标，并展开 $(j+1)^2$，得 $M_{n+1}=M_n+2\nu\mu_n+\nu$。由于 $\sigma_n^2=M_n-\mu_n^2$，
+$$
+\sigma_{n+1}^2-\sigma_n^2
+=2\nu\mu_n+\nu-\bigl[(\mu_n+\nu)^2-\mu_n^2\bigr]
+=\nu(1-\nu).
+$$
+初始方差为零，故 $\sigma_n^2=n\nu(1-\nu)$。由 $t_n=n\tau$ 和 $\nu=c\tau/h$，中心与标准差分别为
+$$
+h\mu_n=ct_n,\qquad h\sigma_n=\sqrt{ct_n h(1-\nu)}.
+$$
+后者衡量的是跳量在中心周围的分散程度，并不是所有中间格的总长度。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 设 $D_0^n=U_0^n-g^n$，并对 $1\le j\le N-1$ 设 $D_j^n=U_j^n-U_{j-1}^n$。第 $0$ 格更新后减去新的入口值，得到
+$$
+D_0^{n+1}=(1-\nu)D_0^n+g^n-g^{n+1}.
+$$
+对 $1\le j\le N-1$，相邻两格的更新式相减，得到 $D_j^{n+1}=(1-\nu)D_j^n+\nu D_{j-1}^n$。两条式子取绝对值后相加，因 $0\le\nu\le 1$，有
+$$
+B^{n+1}
+\le (1-\nu)B^n+\nu\sum_{j=0}^{N-2}|D_j^n|+|g^{n+1}-g^n|
+=B^n-\nu|D_{N-1}^n|+|g^{n+1}-g^n|.
+$$
+$N=1$ 时中间的求和为空，$D_{N-1}^n=D_0^n$，仍适用。从第 $0$ 步累加到第 $n-1$ 步，得
+$$
+B^n+\nu\sum_{\ell=0}^{n-1}|D_{N-1}^{\ell}|
+\le B^0+\sum_{\ell=0}^{n-1}|g^{\ell+1}-g^\ell|.
+$$
+特别地，固定入口值时，计入入口跳跃的 $B^n$ 不增；这与例 4.6 中只数内部跳跃的变差增加并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+每个输出格值都是输入格值的非负线性组合，所以逐格保序。两个变化格更新后的和仍为 $U_1+U_2$，另两格不变，因此加权总和守恒。给两组输入选一个包含所有分量的闭区间 $J$；凸组合保证 $G_\theta$ 将 $J^4$ 映入自身，于是可用定理 3.4，得到离散 $L^1$ 不扩张。
+
+对题设的 $U$，原变差为 $2$。更新得到 $(0,\theta,1-\theta,1)$，周期变差为
+$$
+1+2\theta+|1-2\theta|=
+\begin{cases}
+2,&0\le\theta\le 1/2,\\
+4\theta,&1/2<\theta\le 1.
+\end{cases}
+$$
+所以恰在 $\theta>1/2$ 时变差增加。命题 4.2 中失效的是与平移交换的那一步。这里 $SU=(1,0,0,1)$，故 $(G_\theta SU)_2=0$，但 $(SG_\theta U)_2=\theta$。更新挑出固定的一对格来混合，平移后再更新并不等于更新后再平移。因此，虽然 $U$ 与 $SU$ 的距离经同一步更新不会增加，却不能把更新后的这个距离当成 $h\operatorname{TV}_h(G_\theta U)$。
+
+</div>

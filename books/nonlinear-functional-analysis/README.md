@@ -9,6 +9,7 @@
 1. [闭有界球上为什么还要附加紧性](01_introduction_to_nonlinear_functional_analysis.md)
 2. [同一映射反复迭代为何稳定到唯一解](02_banach_contraction.md)
 3. [规则改变一点，不动点跟着改变多少](03_contraction_parametric_dependence.md)
+4. [每个坐标速度不同，怎样换一种尺保证迭代收敛](04_weighted_norm_affine_jacobi.md)
 
 [习题解答](SOLUTIONS.md)
 

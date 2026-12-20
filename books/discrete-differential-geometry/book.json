@@ -29,6 +29,11 @@
       "title": "第三章　三角网格上曲率为何集中在顶点"
     },
     {
+      "id": "polyhedral-dual-cell-curvature",
+      "file": "04_polyhedral_dual_cell_curvature.md",
+      "title": "第四章　从三角网格换成多边形网格，角缺失账还对不对"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -9,6 +9,7 @@
 1. [单服务台的平稳队长](01_introduction_to_queueing_theory.md)
 2. [在队人数怎样累计成等待时间](02_queue_little_identity.md)
 3. [满员即拒绝会怎样改变队长与有效到达率](03_birth_death_capacity.md)
+4. [多开一个窗口为什么不只是把服务速度加一](04_mmc_delay_probability.md)
 
 [习题解答](SOLUTIONS.md)
 

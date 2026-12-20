@@ -9,6 +9,7 @@
 1. [两个不碰撞的点与交换一次的闭路](01_introduction_to_configuration_space_topology.md)
 2. [三个移动点的次序为什么在直线上不能换](02_configuration_three_points.md)
 3. [平面上三点除去平移和缩放后还剩什么](03_ordered_plane_shape_space.md)
+4. [固定两点以后，第三点还能怎样来回绕](04_configuration_section_third_point.md)
 
 [习题解答](SOLUTIONS.md)
 

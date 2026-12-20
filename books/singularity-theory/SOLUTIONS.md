@@ -251,3 +251,114 @@ $$
 两种势在临界点 $(-1,0)$ 和 $(1,0)$ 之间的势值差同为 $4/3$。但负平方方向允许路径在经过 $x=-1$ 时仍保持低势值，故这个临界值之差并不等于允许横向绕行时的势垒。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** 命题 4.2 可用于 $\delta=b$，因为 $b>0$ 且 $t<0$。轨道从 $b$ 严格递减地走到 $-b$，必依次经过 $c,0,-c$。设三段的用时为 $\tau_1,\tau_2,\tau_3$。由该命题的分段计时公式，
+$$
+\begin{aligned}
+\tau_1&=\frac1a\left(\arctan\frac ba-\arctan\frac ca\right),\\
+\tau_2&=\frac1a\arctan\frac ca,\qquad
+\tau_3=\frac1a\arctan\frac ca .
+\end{aligned}
+$$
+后两段用时相等，因为积分中的速率倒数是位置的偶函数。
+
+第一段离原点有固定的距离。对 $c\le u\le b$，
+$$
+0\le \frac1{u^2}-\frac1{a^2+u^2}
+=\frac{a^2}{u^2(a^2+u^2)}\le\frac{a^2}{c^4}.
+$$
+积分后，两种被积函数给出的用时之差不超过 $(b-c)a^2/c^4$，故
+$$
+\lim_{t\uparrow0}\tau_1=\int_c^b\frac{\mathrm{d}u}{u^2}=\frac1c-\frac1b.
+$$
+而 $c/a\to+\infty$，所以 $a\tau_2$ 和 $a\tau_3$ 都趋于 $\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** 对正数 $z$，$\arctan z$ 的余角是 $\arctan(1/z)$，理由与例 4.4 相同：余角在 $(0,\pi/2)$ 内，正切为 $1/z$。因此命题 4.2 的精确式可写为
+$$
+T_\delta(t)=\frac{\pi}{a}-\frac2a\arctan\!\left(\frac a\delta\right).
+$$
+对任意 $r\ge0$，由微积分基本定理，
+$$
+r-\arctan r=\int_0^r\frac{u^2}{1+u^2}\,\mathrm{d}u.
+$$
+被积函数介于 $0$ 和 $u^2$ 之间，所以 $0\le r-\arctan r\le r^3/3$。取 $r=a/\delta$，再乘以 $2/a$，便得到
+$$
+0\le T_\delta(t)-\frac{\pi}{a}+\frac2\delta
+\le\frac{2a^2}{3\delta^3}.
+$$
+由于 $\delta$ 固定且 $a\to0$，夹逼可得 $T_\delta(t)-\pi/a\to-2/\delta$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 令 $a=\sqrt{-t}>0$。由命题 4.2，任取 $0<w<\delta$，整条穿越轨道都会先经过 $w$，再经过 $-w$，两次经过之间的用时为 $(2/a)\arctan(w/a)$。所求条件等价于
+$$
+\arctan(w/a)=p\,\arctan(\delta/a).
+$$
+右端严格介于 $0$ 与 $\arctan(\delta/a)$ 之间。正切在这个区间上严格递增，因此条件有唯一的解
+$$
+w(t)=a\tan\!\left(p\,\arctan\frac{\delta}{a}\right),
+$$
+并且 $0<w(t)<\delta$。当 $t\uparrow0$ 时，$\arctan(\delta/a)\to\pi/2$。因为 $0<p<1$，正切在 $p\pi/2$ 处连续，所以
+$$
+\lim_{t\uparrow0}\frac{w(t)}{\sqrt{-t}}
+=\tan\!\left(\frac{p\pi}{2}\right).
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** 由命题 4.7，从 $r>0$ 出发的解为 $r/(1+rs)$。令它等于 $r/2$，得到 $s=1/r$。从 $-r$ 出发的解为 $-r/(1-rs)$，向前存在到 $s=1/r$ 之前。令它等于 $-2r$，得到 $s=1/(2r)$，确实在存在区间内。两条解在各自的区间上严格递减，所以算出的都是第一次到达相应位置的时刻。
+
+若所求的 $C,\lambda,r_0$ 存在，取任意 $0<r\le r_0$，在正侧解的减半时刻 $s=1/r$ 应有
+$$
+\frac r2\le Cr e^{-\lambda/r},
+\qquad\text{即}\qquad
+\frac12\le C e^{-\lambda/r}.
+$$
+让 $r\downarrow0$，右端趋于零，而左端不变，矛盾。因此不存在这样的统一指数估计。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** 由命题 4.2 证明中的关系 $F(X_t(s))=s$，对 $0\le s\le T_\delta(t)$ 有
+$$
+\arctan\!\left(\frac{X_t(s)}a\right)=\arctan\frac{\delta}{a}-as.
+$$
+右端在这段时间内位于 $(-\pi/2,\pi/2)$，故可以取正切，得到
+$$
+X_t(s)=a\tan\!\left(\arctan\frac{\delta}{a}-as\right).
+$$
+
+1. 由命题 4.3，$T_\delta(t)\to+\infty$。因此固定的 $s\ge0$ 在 $t$ 足够接近零时落在穿越区间内。设 $\theta_a=\arctan(a/\delta)+as$，由反正切的余角关系，上式可写成 $X_t(s)=a\cot\theta_a$。因为 $\arctan$ 在零处的导数为 $1$，
+   $$
+   \theta_a\to0,\qquad \frac{\theta_a}{a}\longrightarrow\frac1\delta+s.
+   $$
+   又因为 $\tan$ 在零处的导数为 $1$，有 $\theta_a\cot\theta_a\to1$，所以
+   $$
+   X_t(s)=\frac{a}{\theta_a}\,\theta_a\cot\theta_a
+   \longrightarrow\frac{1}{1/\delta+s}=X_0(s).
+   $$
+   最后一个等号用了命题 4.7，初值为 $\delta$。
+
+2. 命题 4.3 给出 $aT_\delta(t)\to\pi$。固定的 $\sigma$ 严格小于 $\pi$，所以当 $t$ 足够接近零时，$\sigma<aT_\delta(t)$。代入 $s=\sigma/a$，
+   $$
+   \frac{X_t(\sigma/a)}a
+   =\tan\!\left(\arctan\frac{\delta}{a}-\sigma\right)
+   \longrightarrow \tan\!\left(\frac\pi2-\sigma\right)
+   =\cot\sigma.
+   $$
+   因为 $0<\sigma<\pi$，上式的极限角严格位于正切的连续区间内。若 $\sigma=\pi/2$，缩放后的极限虽是零，实际位置却不是零：用余角关系可得 $X_t(\pi/(2a))=a\tan(-\arctan(a/\delta))=-a^2/\delta<0$。这时轨道已经经过了原点。
+
+</div>

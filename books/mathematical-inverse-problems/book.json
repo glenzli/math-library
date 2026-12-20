@@ -29,6 +29,11 @@
       "title": "第三章　什么信号被截断奇异值丢掉，又怎样选截断点"
     },
     {
+      "id": "finite-discrepancy-quadratic-filter",
+      "file": "04_finite_discrepancy_quadratic_filter.md",
+      "title": "第四章　噪声预算给定时，怎样选一把软的滤波尺"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -29,6 +29,11 @@
       "title": "第三章　分布为何忘掉了马尔可夫链的起点"
     },
     {
+      "id": "stationary-reversal-detailed-balance",
+      "file": "04_stationary_reversal_detailed_balance.md",
+      "title": "第四章　把马尔可夫链倒着播，什么时候看不出区别"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

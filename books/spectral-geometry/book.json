@@ -29,6 +29,11 @@
       "title": "第三章　矩形的两条边怎样共同决定鼓面振动"
     },
     {
+      "id": "square-drum-mode-nodes",
+      "file": "04_square_drum_mode_nodes.md",
+      "title": "第四章　方形鼓上两种等频振型叠加，零线会变成什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

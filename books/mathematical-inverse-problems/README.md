@@ -9,6 +9,7 @@
 1. [对角反问题的噪声放大](01_mathematical_inverse_problems_foundations.md)
 2. [对角模型中的 Tikhonov 正则化](02_diagonal_tikhonov_regularization.md)
 3. [什么信号被截断奇异值丢掉，又怎样选截断点](03_truncated_svd_discrepancy.md)
+4. [噪声预算给定时，怎样选一把软的滤波尺](04_finite_discrepancy_quadratic_filter.md)
 
 [习题解答](SOLUTIONS.md)
 

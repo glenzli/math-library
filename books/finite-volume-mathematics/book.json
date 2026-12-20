@@ -29,6 +29,11 @@
       "title": "第三章　两组单元初值之间的误差为何不会放大"
     },
     {
+      "id": "finite-volume-tv-and-translates",
+      "file": "04_finite_volume_tv_and_translates.md",
+      "title": "第四章　为什么总变差不会因单调推进而增大"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

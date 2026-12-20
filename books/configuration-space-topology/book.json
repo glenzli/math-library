@@ -29,6 +29,11 @@
       "title": "第三章　平面上三点除去平移和缩放后还剩什么"
     },
     {
+      "id": "configuration-section-third-point",
+      "file": "04_configuration_section_third_point.md",
+      "title": "第四章　固定两点以后，第三点还能怎样来回绕"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

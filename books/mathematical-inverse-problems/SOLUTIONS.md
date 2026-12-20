@@ -277,3 +277,92 @@ $$
 假设存在题设的参数列。取 $b=\sigma_1u_1$，它的硬截断解为 $v_1$。软解是 $f_1(\alpha_j)v_1$，因而必须有 $f_1(\alpha_j)\to1$，即 $\alpha_j\to0$。再取 $b=\sigma_{k+1}u_{k+1}$，它的硬截断解为零；但 $\alpha_j\to0$ 意味着 $f_{k+1}(\alpha_j)\to1$，软解反而趋向非零向量 $v_{k+1}$。矛盾，所以不存在这样一列参数。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 两个标准坐标方向就是左右奇异方向，正奇异值分别为 $2$ 和 $1$。由命题 4.2 和式（4.3），
+$$
+x_\alpha=
+\begin{pmatrix}
+10/(4+\alpha)\\
+2/(1+\alpha)
+\end{pmatrix},
+\qquad
+\rho(\alpha)^2=
+\left(\frac{5\alpha}{4+\alpha}\right)^2+
+\left(\frac{2\alpha}{1+\alpha}\right)^2.
+$$
+矩阵值域是 $\mathbb R^2$，所以 $L=0$，而 $U=\sqrt{29}$。预算 $\sqrt2$ 严格介于两者之间，定理 4.4 保证等式只有一个正解。代入 $\alpha=1$，两个平方项都为 $1$，故 $\alpha_*=1$，对应的正则解为 $(2,1)^{\mathsf T}$，可行集合为 $(0,1]$。
+
+若预算为 $0$，由命题 4.3，每个正参数的残差都严格大于 $0$，故可行集合为空，等式无正解。若预算为 $\sqrt{29}$，每个正参数的残差都严格小于预算，故可行集合为 $(0,\infty)$，但等式仍无正解。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 令 $a=(1,2,2)^{\mathsf T}$。因为 $Ax=(x_1-x_2)a$，值域是 $a$ 张成的直线。由 $a^{\mathsf T}b=9$ 和 $\|a\|^2=9$，得到
+$$
+b_\parallel=a,\qquad b_\perp=b-a=(2,1,-2)^{\mathsf T}.
+$$
+式（4.2）给出最小残差 $\|b_\perp\|=3$。达到最小值当且仅当 $Ax=a$，也就是 $x_1-x_2=1$。因此所有达到最小值的向量为
+$$
+x=(1/2,-1/2)^{\mathsf T}+s(1,1)^{\mathsf T},\qquad s\in\mathbb R.
+$$
+求正则解时可取 $u=a/3$，$v=(1,-1)^{\mathsf T}/\sqrt2$。由 $A=a(1,-1)$，$A$ 在 $v$ 的正交补上为零，并且 $Av=3\sqrt2\,u$。故唯一的正奇异值为 $3\sqrt2$，读数系数为 $u^{\mathsf T}b=3$。代入命题 4.2 得
+$$
+x_\alpha=\frac{9}{18+\alpha}(1,-1)^{\mathsf T},
+\qquad
+\lim_{\alpha\downarrow0}x_\alpha=(1/2,-1/2)^{\mathsf T}.
+$$
+在前面求得的全部最小残差向量中，两项 $(1/2,-1/2)^{\mathsf T}$ 和 $s(1,1)^{\mathsf T}$ 正交，所以范数平方为 $1/2+2s^2$，仅在 $s=0$ 时取最小值。这正是正则解的极限。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 将 $e$ 正交分解成 $e=e_\parallel+e_\perp$，其中 $e_\parallel\in\operatorname{ran}A$，$e_\perp\perp\operatorname{ran}A$。由于 $Ax^\dagger$ 在值域内，$b_\perp=e_\perp$。又因为
+$$
+\|e\|^2=\|e_\parallel\|^2+\|e_\perp\|^2,
+$$
+所以 $\|b_\perp\|=\|e_\perp\|\le\|e\|\le\delta$。首尾相等当且仅当两个不等式都取等号：第一个等号要求 $e_\parallel=0$，第二个等号要求 $\|e\|=\delta$。反过来，这两个条件也使 $\|b_\perp\|=\delta$。
+
+记 $L=\|b_\perp\|$、$U=\|b\|$，已有 $L\le\delta$。若 $b_\parallel\ne0$，则 $L<U$。由定理 4.4，$\delta=L$ 时没有可行正参数；$L<\delta<U$ 时，预算等式的唯一正解是最大的可行正参数；$\delta\ge U$ 时，所有正参数都可行，因而没有最大者。若 $b_\parallel=0$，命题 4.3 给出 $\rho(\alpha)=U=L\le\delta$，所以所有正参数都可行。此时预算等式在 $\delta=L$ 时对所有正参数成立，在 $\delta>L$ 时没有正解。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 每个正奇异值对应的左奇异向量 $u_i$ 都在值域内，而 $h$ 与值域正交。因此 $u_i^{\mathsf T}(b+h)=u_i^{\mathsf T}b$。由命题 4.2，对同一个正参数，两组数据得到的 $x_\alpha$ 相同。
+
+分别用 $\rho_b$ 和 $\rho_{b+h}$ 表示两组数据的残差函数。因为 $Ax_\alpha-b$ 在值域内，所以它与 $h$ 正交，得到
+$$
+\rho_{b+h}(\alpha)^2=\rho_b(\alpha)^2+\|h\|^2.
+$$
+第一组的残差端点为 $0$ 和 $\|b\|$；第二组的端点为 $\|h\|$ 和 $\sqrt{\|b\|^2+\|h\|^2}$。给定的 $\eta$ 严格处在两组端点之间，由定理 4.4，两组各有一个阈值。设第一组的阈值为 $\alpha_b$，则在这个参数处，第二组的残差是 $\sqrt{\eta^2+\|h\|^2}>\eta$。第二组的可拟合分量仍为非零的 $b$，所以残差严格递增，要把它降到 $\eta$，就必须选比 $\alpha_b$ 小的参数。
+
+若要第二组仍取阈值 $\alpha_b$，新预算必须等于它在此处的残差，即 $\sqrt{\eta^2+\|h\|^2}$。该数严格处在第二组的两个端点之间，因此定理 4.4 保证 $\alpha_b$ 确实是新预算下的唯一阈值。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 由 $L<\eta<U$ 与 $U^2-L^2=\|b_\parallel\|^2$，得到 $0<t<1$，且 $b_\parallel\ne0$，所以至少有一个正奇异值。定理 4.4 给出 $\rho(\alpha_*)=\eta$。在式（4.3）中减去 $L^2$，再除以 $\|b_\parallel\|^2$，可得
+$$
+t^2=\sum_{i=1}^r w_i
+\left(\frac{\alpha_*}{\sigma_i^2+\alpha_*}\right)^2,
+\qquad
+w_i=\frac{c_i^2}{\|b_\parallel\|^2},\qquad \sum_{i=1}^r w_i=1.
+$$
+每个权重非负。括号中的比例介于 $\alpha_*/(\sigma_{\max}^2+\alpha_*)$ 与 $\alpha_*/(\sigma_{\min}^2+\alpha_*)$ 之间。将两端平方，夹住这个加权平均，再取非负平方根，得到
+$$
+\frac{\alpha_*}{\sigma_{\max}^2+\alpha_*}
+\le t\le
+\frac{\alpha_*}{\sigma_{\min}^2+\alpha_*}.
+$$
+右边的不等式给出 $t\sigma_{\min}^2\le (1-t)\alpha_*$，左边的不等式给出 $(1-t)\alpha_*\le t\sigma_{\max}^2$。除以 $1-t>0$，就是题设的两侧界。
+
+题设的下界取等号，当且仅当加权平均达到各平方比例的最大值。如果有一个正权重对应的值小于这个最大值，平均就会严格小于最大值；反之，所有正权重都落在最大值上，平均就等于最大值。因此下界取等号当且仅当每个满足 $c_i\ne0$ 的方向都有 $\sigma_i=\sigma_{\min}$。同理，上界取等号当且仅当每个满足 $c_i\ne0$ 的方向都有 $\sigma_i=\sigma_{\max}$，因为这时加权平均达到各平方比例的最小值。
+
+</div>

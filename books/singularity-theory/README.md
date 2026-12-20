@@ -9,6 +9,7 @@
 1. [平面映射的折叠与尖点如何改变原像个数](01_introduction_to_singularity_theory.md)
 2. [怎样用一个补充参数穿过折叠](02_singularity_transversality.md)
 3. [两个临界点怎样相遇并消失](03_cusp_birth_death_normal_model.md)
+4. [临界点合并后，轨道还要多久才能穿过去](04_stationary_inflection_gradient_flow.md)
 
 [习题解答](SOLUTIONS.md)
 

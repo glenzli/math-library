@@ -29,6 +29,11 @@
       "title": "第三章　系数什么时候会按余数类轮流变化"
     },
     {
+      "id": "transfer-square-root-coefficients",
+      "file": "04_transfer_square_root_coefficients.md",
+      "title": "第四章　平方根型生成函数的系数为什么多一个幂次"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

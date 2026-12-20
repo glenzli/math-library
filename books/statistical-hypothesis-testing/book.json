@@ -29,6 +29,11 @@
       "title": "第三章　可以容忍少量误报时如何控制错误发现比例"
     },
     {
+      "id": "permutation-exact-randomized-p",
+      "file": "04_permutation_exact_randomized_p.md",
+      "title": "第四章　怎样从可交换性得到真正有限样本的显著性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

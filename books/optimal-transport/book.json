@@ -29,6 +29,11 @@
       "title": "第三章　两次最优搬运能否拼成一次搬运"
     },
     {
+      "id": "finite-transport-cyclic-exchange",
+      "file": "04_finite_transport_cyclic_exchange.md",
+      "title": "第四章　搬运方案中哪几条路线能交换来省钱"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

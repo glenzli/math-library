@@ -29,6 +29,11 @@
       "title": "第三章　多变量临界点怎样拆成独立平方项"
     },
     {
+      "id": "explicit-morse-handles-torus",
+      "file": "04_explicit_morse_handles_torus.md",
+      "title": "第四章　一张平面扫过环面时，哪一步添了一个洞"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

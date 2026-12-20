@@ -29,6 +29,11 @@
       "title": "第三章　把阶梯过程逼近到极限还剩下哪些性质"
     },
     {
+      "id": "ito-isometry-weighted-covariation",
+      "file": "04_ito_isometry_weighted_covariation.md",
+      "title": "第四章　两个随机积分之间怎样计算协方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

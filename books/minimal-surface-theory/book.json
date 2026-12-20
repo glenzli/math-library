@@ -29,6 +29,11 @@
       "title": "第三章　两只同轴圆环之间何时能架起悬链面"
     },
     {
+      "id": "metric-area-enneper-disk",
+      "file": "04_metric_area_enneper_disk.md",
+      "title": "第四章　一张参数网格怎样同时告诉我们长度和面积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

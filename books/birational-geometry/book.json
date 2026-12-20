@@ -29,6 +29,11 @@
       "title": "第三章　尖点变光滑以后为什么还要再吹起"
     },
     {
+      "id": "transverse-branches-blowup",
+      "file": "04_transverse_branches_blowup.md",
+      "title": "第四章　为什么本来相切的两条分支吹起后更容易分开"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

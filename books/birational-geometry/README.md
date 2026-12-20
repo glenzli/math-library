@@ -9,6 +9,7 @@
 1. [把平面原点展开成一条射影直线](01_introduction_to_birational_geometry.md)
 2. [平面曲线抬开以后如何分开两支](02_blow_up_strict_transform.md)
 3. [尖点变光滑以后为什么还要再吹起](03_blowup_sequential_embedded_curve.md)
+4. [为什么本来相切的两条分支吹起后更容易分开](04_transverse_branches_blowup.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -9,6 +9,7 @@
 1. [圆与区间上的 Laplace 谱](01_spectral_geometry_foundations.md)
 2. [区间和圆的热迹](02_heat_traces_for_one_dimensional_spectra.md)
 3. [矩形的两条边怎样共同决定鼓面振动](03_rectangle_spectral_product.md)
+4. [方形鼓上两种等频振型叠加，零线会变成什么](04_square_drum_mode_nodes.md)
 
 [习题解答](SOLUTIONS.md)
 

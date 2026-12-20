@@ -9,6 +9,7 @@
 1. [有符号的点什么时候能作为一维边界](01_introduction_to_cobordism_theory.md)
 2. [可定向曲面边界怎样继承方向](02_surfaces_and_boundaries.md)
 3. [沿着一条圈剪开以后，边界和亏格去了哪里](03_oriented_surface_cutting_genus.md)
+4. [沿着一圈扭一圈，为什么同调还记得](04_dehn_twist_annulus_homology.md)
 
 [习题解答](SOLUTIONS.md)
 

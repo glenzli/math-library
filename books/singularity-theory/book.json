@@ -29,6 +29,11 @@
       "title": "第三章　两个临界点怎样相遇并消失"
     },
     {
+      "id": "stationary-inflection-gradient-flow",
+      "file": "04_stationary_inflection_gradient_flow.md",
+      "title": "第四章　临界点合并后，轨道还要多久才能穿过去"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

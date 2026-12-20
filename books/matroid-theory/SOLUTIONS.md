@@ -185,3 +185,90 @@ $$
 所以 $A\setminus B=\{e\}$。两基等大，故存在唯一的 $b\in B\setminus A$，使 $A=(B\setminus\{b\})\cup\{e\}$。由于 $A$ 保留了全部 $B\cap D$，这个 $b$ 必在 $B\setminus D$ 中。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 原拟阵的秩函数为 $r_M(X)=\min(3,|X|)$：若 $|X|\le 3$，整个 $X$ 独立；若 $|X|>3$，可取三个元素，但不能取更多。
+
+$M\setminus C$ 和 $M/C$ 的地面集都是 $T=\{3,4,5\}$。由命题 4.2，对每个 $X\subseteq T$，有 $r_{M\setminus C}(X)=|X|$，所以唯一的基是 $T$。由命题 4.4，
+$$
+r_{M/C}(X)=\min(3,2+|X|)-2=\min(1,|X|).
+$$
+故 $M/C$ 的基恰为 $\{3\}$、$\{4\}$、$\{5\}$。
+
+$M/C'$ 的地面集为 $\{5\}$。此时 $r_M(C')=3=r_M(E)$，所以对 $X=\varnothing$ 和 $X=\{5\}$，命题 4.4 的秩差都是 $0$。唯一的基是空集；地面集并不为空。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** $(V,C)$ 有两个分支，顶点集分别为 $\{p,q\}$ 和 $\{r,s\}$。记缩成的两个顶点为 $P,Q$。边 $b$ 原来连接 $q,r$，边 $d$ 原来连接 $s,p$，边 $e$ 原来连接 $p,r$，所以三条边的端点在新图中都是 $P,Q$。它们是三条不同的平行边，没有自环。
+
+由命题 4.10，$M(G)/C$ 的基就是新图的极大森林边集。任取一条边都能连接 $P,Q$，取两条却会构成回路，因此所有基为 $\{b\}$、$\{d\}$、$\{e\}$。补回 $C$ 后，三组边分别形成路径 $p,q,r,s$，路径 $q,p,s,r$，以及路径 $q,p,r,s$。每条路径都经过四个顶点，故都是原图的生成树。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 两个等式的共同地面集都是 $S=E\setminus(A\cup B)$。$A$ 与 $B$ 不交，保证第一步移去一个集合后，另一个仍在剩余地面集上。
+
+对任意 $X\subseteq S$，两次使用命题 4.4，得到
+$$
+\begin{aligned}
+r_{(M/A)/B}(X)
+&=r_{M/A}(X\cup B)-r_{M/A}(B)\\
+&=\bigl(r_M(X\cup A\cup B)-r_M(A)\bigr)
+ -\bigl(r_M(A\cup B)-r_M(A)\bigr)\\
+&=r_M(X\cup A\cup B)-r_M(A\cup B)\\
+&=r_{M/(A\cup B)}(X).
+\end{aligned}
+$$
+所以第一次收缩扣去的 $r_M(A)$ 在第二次求差时抵消了。
+
+对第二个等式，先用命题 4.4，再由命题 4.2 知删除 $A$ 不改变 $X\cup B$ 或 $B$ 的秩，故
+$$
+r_{(M\setminus A)/B}(X)
+=r_{M\setminus A}(X\cup B)-r_{M\setminus A}(B)
+=r_M(X\cup B)-r_M(B).
+$$
+而先收缩 $B$ 再删除 $A$，由命题 4.2 和命题 4.4 得
+$$
+r_{(M/B)\setminus A}(X)=r_{M/B}(X)=r_M(X\cup B)-r_M(B).
+$$
+两式各自在同一地面集上有相同的秩函数，因此所断言的拟阵等式都成立。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 由命题 4.8，$M^*\setminus C=(M/C)^*$。第 3.1 节的对偶基描述适用于地面集为 $T$ 的有限拟阵 $M/C$，所以 $D$ 是 $M^*\setminus C$ 的基，当且仅当 $I=T\setminus D$ 是 $M/C$ 的基。
+
+由命题 4.5，$I$ 在 $M/C$ 中独立，当且仅当 $B\cup I$ 在 $M$ 中独立。再由命题 4.2，$|B|=r_M(C)$，且 $B$ 与 $I$ 不交。用命题 4.4 的总秩公式可知
+$$
+|I|=r_{M/C}(T)
+\quad\Longleftrightarrow\quad
+|B\cup I|=r_M(E).
+$$
+因此，$I$ 独立且达到收缩拟阵总秩，当且仅当 $B\cup I$ 独立且达到原拟阵总秩。一旦指定 $D$，左边是否为基与 $B$ 无关；而上述论证适用于 $M|C$ 的任一组基，所以换一组 $B$ 不改变判定结果。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 若 $M/C=M\setminus C$，比较共同地面集 $T$ 上的总秩。由命题 4.2 和命题 4.4，
+$$
+r_M(T)=r_{M\setminus C}(T)=r_{M/C}(T)=r_M(E)-r_M(C).
+$$
+这给出必要条件。
+
+反过来，设 $r_M(E)=r_M(C)+r_M(T)$。写 $r=r_M$。对任意 $X\subseteq T$，把（R3）用于 $C\cup X$ 和 $T$；它们的并是 $E$，交是 $X$。于是
+$$
+r(C\cup X)+r(T)\ge r(E)+r(X),
+$$
+代入假设得到 $r(C\cup X)-r(C)\ge r(X)$。命题 4.4 已给出反向不等式，故 $r_{M/C}(X)=r_M(X)=r_{M\setminus C}(X)$，最后一个等号来自命题 4.2。两个拟阵的地面集与秩函数相同，因而相等。
+
+例如，取 $E=\{a,b\}$，使每个子集都独立，令 $C=\{a\}$。于是 $r_M(E)=2$，而 $r_M(C)=r_M(T)=1$。删除和收缩 $C$ 都得到地面集为 $\{b\}$、总秩为 $1$ 的拟阵。
+
+</div>

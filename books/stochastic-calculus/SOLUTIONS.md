@@ -310,3 +310,92 @@ $$
 $$
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 可取共同网格 $0,1,3/2,2,5/2,3$。两套系数都是确定的，所以满足共同网格的适应性与平方可积条件。$HK$ 在 $(0,1]$、$(1,2]$、$(2,3]$ 上分别为 $4,-2,-3$。由命题 4.2，
+$$
+\operatorname{Cov}(I_3(H),I_3(K))=4-2-3=-1.
+$$
+在 $(3/2,5/2]$ 上，前半单位时间的乘积系数为 $-2$，后半单位时间为 $-3$。由命题 4.3，所求给定 $\mathcal F_{3/2}$ 的条件交叉矩为
+$$
+-\frac{2}{2}-\frac{3}{2}=-\frac52.
+$$
+这里各段的系数乘积都是常数，条件期望不改变它们。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** $U$ 在时刻 $1$ 可测，$U,V$ 在时刻 $2$ 可测，所给系数均平方可积，可以应用命题 4.3。后两段长度均为 $1$，对应的系数乘积为
+$$
+(1+U)(1-U)=1-U^2,\qquad (U+V)(U-V)=U^2-V^2.
+$$
+由于 $V$ 独立于 $\mathcal F_1$，且 $\mathbb E V^2=1$，第一问的条件交叉矩为
+$$
+1-U^2+\mathbb E[U^2-V^2\mid\mathcal F_1]
+=1-U^2+U^2-1=0.
+$$
+第二问只有一段，两个系数在其左端时刻 $2$ 都已知，所以条件交叉矩为 $U^2-V^2$。
+
+分别对最后一段的两个系数取 $\mathcal F_1$-条件均值，得到的都是 $U$，相乘是 $U^2$，不是正确的 $U^2-1$。这是因为两个系数含有同一个尚未观测的 $V$，乘积中的 $-V^2$ 在取条件期望后并不消失。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 取一列最大步长趋于零的确定网格。把每段 $(v,w]$ 上的 $H,K$ 分别换成 $v,B_v^2-v$。这些左端值可测且平方可积；对 $B_v^2-v$，平方可积性来自正态分布的有限四阶矩。
+
+设 $v\le u$，记 $\delta=u-v$、$Z=B_u-B_v$。有
+$$
+K_u-K_v=2B_vZ+(Z^2-\delta).
+$$
+$Z$ 独立于 $B_v$，且 $Z$ 的分布关于零对称，所以展开平方后的交叉项均值为零。由例题 4.5 中使用的正态四阶矩，$\mathbb E Z^4=3\delta^2$，故
+$$
+\mathbb E|K_u-K_v|^2=4v\delta+2\delta^2.
+$$
+令 $v=0$ 也得到 $\mathbb E|K_u|^2=2u^2$，所以 $K$ 在乘积空间上平方可积。若网格最大步长为 $h$，把误差界在整个时间段上积分，得到 $K$ 的逼近误差平方至多为 $T(4Th+2h^2)$。$H$ 的逐点误差至多为 $h$，所以其误差平方至多为 $Th^2$。两者均趋于零，由定义 4.1 得 $H,K\in\mathcal H_T$。
+
+对 $u\ge s$，把 $B_u$ 写成 $B_s+(B_u-B_s)$。增量独立于 $\mathcal F_s$，均值为零，平方均值为 $u-s$，因此
+$$
+\mathbb E[K_u\mid\mathcal F_s]=B_s^2-s.
+$$
+由 Cauchy–Schwarz 不等式，$\mathbb E\int_s^t |uK_u|\,du<\infty$。所以，对任一 $D\in\mathcal F_s$，可用 Fubini 定理计算
+$$
+\mathbb E\left[\mathbf 1_D\int_s^t uK_u\,du\right]
+=\int_s^t u\,\mathbb E[\mathbf 1_D K_u]\,du
+=\mathbb E[\mathbf 1_D(B_s^2-s)]\int_s^t u\,du .
+$$
+这就核对了时间积分的条件期望。代入命题 4.4，所求为
+$$
+\frac{t^2-s^2}{2}(B_s^2-s).
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 写 $X=I_s(H)$、$Y=I_s(K)$、$U=I_{s,t}(H)$、$V=I_{s,t}(K)$。由定义 4.1 和 §3.2 的线性，两个终值的乘积是 $(X+U)(Y+V)$。四个变量都在 $L^2$ 中，且 $X,Y$ 可取 $\mathcal F_s$-可测的版本。由 §3.3，$U,V$ 给定 $\mathcal F_s$ 的条件均值都是零。
+
+因此两个混合项的条件均值为零。以 $XV$ 为例，先将 $X$ 截为有界的 $X_n=X\mathbf 1_{\{|X|\le n\}}$，则 $\mathbb E[X_nV\mid\mathcal F_s]=X_n\mathbb E[V\mid\mathcal F_s]=0$。由于 $X_n\to X$ 在 $L^2$ 中成立，$X_nV\to XV$ 在 $L^1$ 中成立，再用条件期望的 $L^1$ 收缩性即可去掉截断。$YU$ 的处理相同。剩下的两项中，$XY$ 已是 $\mathcal F_s$-可测的，$UV$ 则可用命题 4.4，得到
+$$
+\mathbb E[I_t(H)I_t(K)\mid\mathcal F_s]
+=I_s(H)I_s(K)+\mathbb E\left[\int_s^t H_uK_u\,du\,\middle|\,\mathcal F_s\right].
+$$
+
+记 $A_t=\int_0^t H_uK_u\,du$。它由 Cauchy–Schwarz 不等式可积。取简单适应逼近 $H_n,K_n$，合并网格并加入 $t$，则 $\int_0^t H_nK_n\,du$ 是 $\mathcal F_t$-可测的：每个计入的系数乘积在其左端已经可测，而左端不晚于 $t$。由命题 4.4 证明中的时间积分误差估计，这些量在 $L^1$ 中趋于 $A_t$。再用条件期望的收缩性，得到 $\mathbb E[A_t\mid\mathcal F_t]=A_t$，故 $A_t$ 可取 $\mathcal F_t$-可测的版本。
+
+这样 $M_t$ 在每个时刻都可积且适应。用已证的乘积公式和 $A_t-A_s=\int_s^t H_uK_u\,du$，得到
+$$
+\begin{aligned}
+\mathbb E[M_t\mid\mathcal F_s]
+&=I_s(H)I_s(K)+\mathbb E[A_t-A_s\mid\mathcal F_s]
+  -\mathbb E[A_t\mid\mathcal F_s]\\
+&=I_s(H)I_s(K)-A_s=M_s .
+\end{aligned}
+$$
+这就是鞅所需的条件期望等式。
+
+</div>

@@ -29,6 +29,11 @@
       "title": "第三章　满员即拒绝会怎样改变队长与有效到达率"
     },
     {
+      "id": "mmc-delay-probability",
+      "file": "04_mmc_delay_probability.md",
+      "title": "第四章　多开一个窗口为什么不只是把服务速度加一"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

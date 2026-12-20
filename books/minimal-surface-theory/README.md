@@ -9,6 +9,7 @@
 1. [图像面积的一阶变分与局部螺旋面](01_introduction_to_minimal_surface_theory.md)
 2. [面积驻点何时真的稳定](02_minimal_surface_second_variation.md)
 3. [两只同轴圆环之间何时能架起悬链面](03_catenoid_neck_boundary.md)
+4. [一张参数网格怎样同时告诉我们长度和面积](04_metric_area_enneper_disk.md)
 
 [习题解答](SOLUTIONS.md)
 

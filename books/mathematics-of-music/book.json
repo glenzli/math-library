@@ -29,6 +29,11 @@
       "title": "第三章　基频相同的两个音为何听起来不同"
     },
     {
+      "id": "room-mode-two-dimensional",
+      "file": "04_room_mode_two_dimensional.md",
+      "title": "第四章　房间的长宽怎样决定特别响的音"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
