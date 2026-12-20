@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-analysis",
+  "title": "数学分析",
+  "description": "从实数、极限与连续走向微积分、级数和多元分析。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "real-completeness-and-limits",
+      "file": "01_real_completeness_and_limits.md",
+      "title": "第一章　实数的完备性与数列极限"
+    },
+    {
+      "id": "cauchy-and-subsequences",
+      "file": "02_cauchy_and_subsequences.md",
+      "title": "第二章　Cauchy 判据与收敛子列"
+    },
+    {
+      "id": "continuity-and-uniform-continuity",
+      "file": "03_continuity_and_uniform_continuity.md",
+      "title": "第三章　连续性与一致连续"
+    },
+    {
+      "id": "derivatives-and-mean-value",
+      "file": "04_derivatives_and_mean_value.md",
+      "title": "第四章　导数与中值定理"
+    },
+    {
+      "id": "riemann-integration",
+      "file": "05_riemann_integration.md",
+      "title": "第五章　Riemann 积分与上下和"
+    },
+    {
+      "id": "fundamental-theorem-of-calculus",
+      "file": "06_fundamental_theorem_of_calculus.md",
+      "title": "第六章　微积分基本定理"
+    },
+    {
+      "id": "taylor-formula-and-remainders",
+      "file": "07_taylor_formula_and_remainders.md",
+      "title": "第七章　Taylor 公式与余项估计"
+    },
+    {
+      "id": "series-and-absolute-convergence",
+      "file": "08_series_and_absolute_convergence.md",
+      "title": "第八章　数项级数与绝对收敛"
+    },
+    {
+      "id": "uniform-convergence-of-functions",
+      "file": "09_uniform_convergence_of_functions.md",
+      "title": "第九章　函数列与一致收敛"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

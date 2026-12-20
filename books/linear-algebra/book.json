@@ -1,0 +1,72 @@
+{
+  "formatVersion": 1,
+  "id": "linear-algebra",
+  "title": "线性代数",
+  "description": "从方程、线性组合和有限维空间走向谱与矩阵分析。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "linear-systems-and-elimination",
+      "file": "01_linear_systems_and_elimination.md",
+      "title": "第一章　向量、线性方程组与消元"
+    },
+    {
+      "id": "vector-spaces-and-dimension",
+      "file": "02_vector_spaces_and_dimension.md",
+      "title": "第二章　线性空间、基与维数"
+    },
+    {
+      "id": "linear-maps-and-change-of-basis",
+      "file": "03_linear_maps_and_change_of_basis.md",
+      "title": "第三章　线性映射、矩阵与换基"
+    },
+    {
+      "id": "determinants-and-orientation",
+      "file": "04_determinants_and_orientation.md",
+      "title": "第四章　行列式与可逆性"
+    },
+    {
+      "id": "inner-products-and-orthogonal-bases",
+      "file": "05_inner_products_and_orthogonal_bases.md",
+      "title": "第五章　内积与正交分解"
+    },
+    {
+      "id": "eigenvalues-and-invariant-subspaces",
+      "file": "06_eigenvalues_and_invariant_subspaces.md",
+      "title": "第六章　特征值、特征向量与不变子空间"
+    },
+    {
+      "id": "spectral-theorem-for-real-symmetric-matrices",
+      "file": "07_spectral_theorem_for_real_symmetric_matrices.md",
+      "title": "第七章　实对称矩阵的谱定理"
+    },
+    {
+      "id": "singular-value-decomposition",
+      "file": "08_singular_value_decomposition.md",
+      "title": "第八章　奇异值分解与伸缩方向"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

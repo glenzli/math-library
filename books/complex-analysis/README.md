@@ -1,0 +1,30 @@
+# 复分析
+
+从复数乘法的几何意义与复导数开始。读者需要实数极限、连续和一元微分。
+
+当前版本为扩写中的阶段稿。
+
+## 正文
+
+1. [复平面、复导数与 Cauchy–Riemann 条件](01_complex_plane_and_holomorphic_derivative.md)
+2. [复曲线积分与 Cauchy 三角形定理](02_complex_line_integrals_and_cauchy.md)
+3. [原函数与圆盘上的 Cauchy 积分公式](03_primitives_and_cauchy_formula.md)
+4. [全纯函数的幂级数与 Liouville 定理](04_holomorphic_power_series_and_liouville.md)
+5. [零点的阶与全纯函数恒等定理](05_zeros_and_identity_theorem.md)
+6. [孤立奇点、可去奇点与极点](06_isolated_singularities_and_removability.md)
+7. [环域上的 Laurent 展开](07_laurent_expansion_on_annuli.md)
+
+[习题解答](SOLUTIONS.md)
+
+## 继续阅读
+
+依数学分析补多元微分与积分，后续衔接解析数论、位势及复几何。
+
+下一批章节依学科主线安排如下。
+
+1. Cauchy 积分公式
+2. 幂级数、解析性与零点
+3. Laurent 展开、留数及应用
+4. 最大模原理与保角映射
+5. Riemann 曲面初步
+6. 从单复变进入多复变

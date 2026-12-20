@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "id": "complex-analysis",
+  "title": "复分析",
+  "description": "从复平面和复导数进入积分、解析函数、留数和 Riemann 曲面。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "complex-plane-and-holomorphic-derivative",
+      "file": "01_complex_plane_and_holomorphic_derivative.md",
+      "title": "第一章　复平面、复导数与 Cauchy–Riemann 条件"
+    },
+    {
+      "id": "complex-line-integrals-and-cauchy",
+      "file": "02_complex_line_integrals_and_cauchy.md",
+      "title": "第二章　复曲线积分与 Cauchy 三角形定理"
+    },
+    {
+      "id": "primitives-and-cauchy-formula",
+      "file": "03_primitives_and_cauchy_formula.md",
+      "title": "第三章　原函数与圆盘上的 Cauchy 积分公式"
+    },
+    {
+      "id": "holomorphic-power-series-and-liouville",
+      "file": "04_holomorphic_power_series_and_liouville.md",
+      "title": "第四章　全纯函数的幂级数与 Liouville 定理"
+    },
+    {
+      "id": "zeros-and-identity-theorem",
+      "file": "05_zeros_and_identity_theorem.md",
+      "title": "第五章　零点的阶与全纯函数恒等定理"
+    },
+    {
+      "id": "isolated-singularities-and-removability",
+      "file": "06_isolated_singularities_and_removability.md",
+      "title": "第六章　孤立奇点、可去奇点与极点"
+    },
+    {
+      "id": "laurent-expansion-on-annuli",
+      "file": "07_laurent_expansion_on_annuli.md",
+      "title": "第七章　环域上的 Laurent 展开"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

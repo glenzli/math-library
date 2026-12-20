@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" role="img" aria-label="Terms of the increasing sequence and its limit">
+<title>Terms of the increasing sequence and its limit</title>
+<rect width="680" height="360" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="15">
+<line x1="105.47" y1="28.00" x2="105.47" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="105.47" y="324.00" fill="#263548" font-size="13" text-anchor="middle">1</text>
+<line x1="255.33" y1="28.00" x2="255.33" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="255.33" y="324.00" fill="#263548" font-size="13" text-anchor="middle">5</text>
+<line x1="292.80" y1="28.00" x2="292.80" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="292.80" y="324.00" fill="#263548" font-size="13" text-anchor="middle">6</text>
+<line x1="442.67" y1="28.00" x2="442.67" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="442.67" y="324.00" fill="#263548" font-size="13" text-anchor="middle">10</text>
+<line x1="592.53" y1="28.00" x2="592.53" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="592.53" y="324.00" fill="#263548" font-size="13" text-anchor="middle">14</text>
+<line x1="68.00" y1="304.00" x2="630.00" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="58.00" y="309.00" fill="#263548" font-size="13" text-anchor="end">0</text>
+<line x1="68.00" y1="253.82" x2="630.00" y2="253.82" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="58.00" y="258.82" fill="#263548" font-size="13" text-anchor="end">0.2</text>
+<line x1="68.00" y1="203.64" x2="630.00" y2="203.64" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="58.00" y="208.64" fill="#263548" font-size="13" text-anchor="end">0.4</text>
+<line x1="68.00" y1="153.45" x2="630.00" y2="153.45" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="58.00" y="158.45" fill="#263548" font-size="13" text-anchor="end">0.6</text>
+<line x1="68.00" y1="103.27" x2="630.00" y2="103.27" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="58.00" y="108.27" fill="#263548" font-size="13" text-anchor="end">0.8</text>
+<line x1="68.00" y1="53.09" x2="630.00" y2="53.09" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="58.00" y="58.09" fill="#263548" font-size="13" text-anchor="end">1</text>
+<line x1="68.00" y1="304.00" x2="630.00" y2="304.00" stroke="#263548" stroke-width="1.5"/>
+<line x1="68.00" y1="28.00" x2="68.00" y2="304.00" stroke="#263548" stroke-width="1.5"/>
+<text x="630.00" y="348.00" fill="#263548" font-size="15" text-anchor="end">n</text>
+<text x="68.00" y="19.00" fill="#263548" font-size="15" text-anchor="start">aₙ</text>
+<polyline points="68.00,53.09 630.00,53.09" fill="none" stroke="#16766f" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polyline points="68.00,103.27 630.00,103.27" fill="none" stroke="#ad591e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="105.47" cy="304.00" r="4.5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<circle cx="142.93" cy="178.55" r="4.5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<circle cx="180.40" cy="136.73" r="4.5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<circle cx="217.87" cy="115.82" r="4.5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<circle cx="255.33" cy="103.27" r="4.5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<circle cx="292.80" cy="94.91" r="4.5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<circle cx="330.27" cy="88.94" r="4.5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<circle cx="367.73" cy="84.45" r="4.5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<circle cx="405.20" cy="80.97" r="4.5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<circle cx="442.67" cy="78.18" r="4.5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<circle cx="480.13" cy="75.90" r="4.5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<circle cx="517.60" cy="74.00" r="4.5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<circle cx="555.07" cy="72.39" r="4.5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<circle cx="592.53" cy="71.01" r="4.5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<text x="480.13" y="46.82" fill="#16766f" font-size="15" text-anchor="start">L = 1</text>
+<text x="442.67" y="114.56" fill="#ad591e" font-size="15" text-anchor="start">L − ε = 0.8</text>
+<text x="296.55" y="183.56" fill="#263548" font-size="15" text-anchor="start">N = 6</text>
+<line x1="292.80" y1="178.55" x2="292.80" y2="102.91" stroke="#8296a9" stroke-width="1.2" stroke-dasharray="3 4"/>
+</g>
+</svg>

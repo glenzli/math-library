@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" role="img" aria-label="A triangle divided into four similar triangles by its side midpoints">
+<title>A triangle divided into four similar triangles by its side midpoints</title>
+<rect width="680" height="360" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="15">
+<polyline points="130.00,276.00 550.00,276.00 340.00,38.00 130.00,276.00" fill="none" stroke="#263548" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="340.00,276.00 445.00,157.00 235.00,157.00 340.00,276.00" fill="none" stroke="#365da6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="340.00" cy="276.00" r="4.2" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<circle cx="445.00" cy="157.00" r="4.2" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<circle cx="235.00" cy="157.00" r="4.2" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="235.00" y="227.00" fill="#16766f" font-size="20" text-anchor="middle">T₁</text>
+<text x="445.00" y="227.00" fill="#16766f" font-size="20" text-anchor="middle">T₂</text>
+<text x="340.00" y="117.00" fill="#16766f" font-size="20" text-anchor="middle">T₃</text>
+<text x="340.00" y="207.00" fill="#16766f" font-size="20" text-anchor="middle">T₄</text>
+<text x="340.00" y="320.00" fill="#263548" font-size="16" text-anchor="middle">P(Tⱼ) = P(T)/2;   D(Tⱼ) = D(T)/2</text>
+</g>
+</svg>
