@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "convex-and-discrete-geometry",
+  "title": "凸几何与离散几何",
+  "description": "从凸包、超平面到多面体、离散结构与几何不等式。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "convex-hulls-and-support",
+      "file": "01_convex_hulls_and_support.md",
+      "title": "第一章　凸包与支撑函数"
+    },
+    {
+      "id": "nearest-points-and-separation",
+      "file": "02_nearest_points_and_separation.md",
+      "title": "第二章　最近点与分离超平面"
+    },
+    {
+      "id": "polyhedra-faces-and-redundant-constraints",
+      "file": "03_polyhedra_faces_and_redundant_constraints.md",
+      "title": "第三章　多面体、支撑面与冗余约束"
+    },
+    {
+      "id": "minkowski-sums-and-support-functions",
+      "file": "04_minkowski_sums_and_support_functions.md",
+      "title": "第四章　Minkowski 和与支撑函数"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

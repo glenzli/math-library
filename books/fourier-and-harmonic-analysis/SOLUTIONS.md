@@ -293,3 +293,116 @@ $$
 对每个固定的 $\delta$，定理 3.7 令第二项随 $N$ 趋于零；再令 $\delta\downarrow0$ 即得 $\|f-S_N f\|_2\to0$。现在取有限投影的勾股式 $\|f\|_2^2=\|f-S_Nf\|_2^2+\sum_{|n|\le N}|\widehat f(n)|^2$ 的极限，得到 $\sum_{n\ge1}1/n^2=\pi^2/6$。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** 配合短弧平均公式，先看原点附近。写 $x=s\bmod 2\pi$，其中 $-r<s<r$。由于 $2r\le\pi$，对 $-r<t<r$，$s-t$ 落在 $(-\pi,\pi)$ 内。除边界点外，$f(s-t)=1$ 恰在 $t<s$ 时成立。因此
+$$
+(f*A_r)(s)=\frac{s+r}{2r}.
+$$
+在另一个跳点附近写 $x=\pi+s$，仍取 $-r<s<r$。由于 $f(y+\pi)=1-f(y)$ 几乎处处成立，短弧平均给出
+$$
+(f*A_r)(\pi+s)=1-(f*A_r)(s)=\frac{r-s}{2r}.
+$$
+
+在这两段弧之外，平均所用的短弧不跨过跳点，故 $f*A_r=f$，端点不影响积分。两段弧的内部不重叠；即使 $r=\pi/2$，也只有边界点相接。在每一段内，误差的绝对值几乎处处为 $(r-|s|)/(2r)$。于是
+$$
+\|f*A_r-f\|_2^2
+=\frac{2}{2\pi}\int_{-r}^r\left(\frac{r-|s|}{2r}\right)^2 ds
+=\frac{1}{2\pi r^2}\int_0^r(r-s)^2\,ds
+=\frac{r}{6\pi}.
+$$
+误差绝对值不超过 $1/2$，而对每个 $0<\eta<1/2$，它在跳点旁一段正长度的弧上大于 $1/2-\eta$。所以本质上确界恰为 $1/2$。平方积分误差趋于零，但这个上确界并不随 $r$ 缩小。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** 由命题 4.5，$f*K\in L^2(\mathbb T)$，因而 $f*K\in L^1(\mathbb T)$，其 Fourier 系数有定义。又因 $|e^{-ikx}|=1$，对绝对值用 Tonelli 定理和平移不变性可得
+$$
+\int_{\mathbb T}\int_{\mathbb T}|f(x-t)K(t)e^{-ikx}|\,dm(x)\,dm(t)
+=\int_{\mathbb T}|K(t)|\,\|f\|_1\,dm(t)
+=\|f\|_1\|K\|_1<\infty.
+$$
+现在用 Fubini 定理换序，并在内层令 $y=x-t$：
+$$
+\begin{aligned}
+\widehat{f*K}(k)
+&=\int_{\mathbb T}K(t)
+  \left(\int_{\mathbb T}f(x-t)e^{-ikx}\,dm(x)\right)dm(t)\\
+&=\int_{\mathbb T}K(t)e^{-ikt}\,dm(t)
+  \int_{\mathbb T}f(y)e^{-iky}\,dm(y)\\
+&=\widehat K(k)\widehat f(k).
+\end{aligned}
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 若质量集中成立，三个核条件都满足，由定理 4.7 对 $g\in L^2(\mathbb T)$ 应用即可。
+
+反之，从卷积定义直接得到 $g*K_n(x)=e^{ix}\widehat K_n(1)$。因为 $\|e^{ix}\|_2=1$，假设等价于 $|\widehat K_n(1)-1|\to0$。利用归一化和 $K_n$ 为实值，
+$$
+\int_{\mathbb T}(1-\cos t)K_n(t)\,dm(t)
+=1-\operatorname{Re}\widehat K_n(1)\longrightarrow0.
+$$
+固定 $0<\delta<\pi$。在 $|t|_{\mathbb T}\ge\delta$ 上，$1-\cos t\ge 1-\cos\delta>0$。由 $K_n\ge0$，
+$$
+0\le \int_{\{|t|_{\mathbb T}\ge\delta\}}K_n(t)\,dm(t)
+\le \frac{1-\operatorname{Re}\widehat K_n(1)}{1-\cos\delta}
+\longrightarrow0.
+$$
+这对每个这样的 $\delta$ 成立，故质量集中。单个频率之所以足够，是因为 $1-\cos t$ 在任何离开原点的小弧之外都有正的下界。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** 由命题 4.5，卷积存在于 $L^2$ 中。归一化仍给出
+$$
+(f*K_n)(x)-f(x)=\int_{\mathbb T}K_n(t)(f(x-t)-f(x))\,dm(t)
+$$
+对几乎处处的 $x$ 成立。先取绝对值，再用 Cauchy–Schwarz 不等式，得到
+$$
+|(f*K_n)(x)-f(x)|^2
+\le \|K_n\|_1\int_{\mathbb T}|K_n(t)|\,|f(x-t)-f(x)|^2\,dm(t).
+$$
+右边的积分核非负。先对 $x$ 积分，由式 (4.1) 和三角不等式，$\|\tau_t f-f\|_2^2\le4\|f\|_2^2$，所以这个二重积分有限。用 Tonelli 定理换序，并按 $|t|_{\mathbb T}<\delta$ 与否分开，得到
+$$
+\begin{aligned}
+\|f*K_n-f\|_2^2
+&\le \|K_n\|_1\int_{\mathbb T}|K_n(t)|\,\|\tau_t f-f\|_2^2\,dm(t)\\
+&\le M^2\sup_{|t|_{\mathbb T}<\delta}\|\tau_t f-f\|_2^2
+ +4M\|f\|_2^2\int_{\{|t|_{\mathbb T}\ge\delta\}}|K_n(t)|\,dm(t).
+\end{aligned}
+$$
+对固定的 $\delta$ 令 $n\to\infty$，第二项趋于零；再由命题 4.2 令 $\delta\downarrow0$，第一项也趋于零。于是误差平方的上极限为零。
+
+对定理 4.7 的核，非负性和归一化共同给出 $\|K_n\|_1=\int K_n\,dm=1$；此时绝对值的集中条件也就是原来的质量集中条件。例题 4.11 虽满足绝对值的集中条件，却没有统一的 $L^1$ 范数上界。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** 由例题 4.9 的有限展开和第一章的三角正交，
+$$
+\widehat F_n(k)=\max\{1-|k|/(n+1),0\},\qquad k\in\mathbb Z.
+$$
+特别地，$0\le\widehat F_n(k)\le1$。由练习 4.2，
+$$
+\widehat{f*F_n-f}(k)=(\widehat F_n(k)-1)\widehat f(k).
+$$
+命题 4.5 保证 $f*F_n-f\in L^2$。第三章 §3.4 的 $L^2$ Parseval 恒等式在归一化测度下适用于任意 $g\in L^2(\mathbb T)$，即 $\|g\|_2^2=\sum_{k\in\mathbb Z}|\widehat g(k)|^2$。因此
+$$
+\|f*F_n-f\|_2^2
+=\sum_{k\in\mathbb Z}|\widehat F_n(k)-1|^2|\widehat f(k)|^2
+\le\sum_{k\in\mathbb Z}|\widehat f(k)|^2=\|f\|_2^2.
+$$
+这证明了上界。取 $f_n(x)=e^{i(n+1)x}$，则 $\|f_n\|_2=1$，且 $f_n*F_n=e^{i(n+1)x}\widehat F_n(n+1)=0$，故上界恰好达到。
+
+定理 4.7 是先固定 $f$，再令 $n\to\infty$。本题取上确界时允许每次更换函数；这里正是用随 $n$ 改变的频率 $n+1$ 达到了最大误差。
+
+</div>

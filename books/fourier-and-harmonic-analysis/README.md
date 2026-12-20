@@ -9,6 +9,7 @@
 1. [三角正交与 Fourier 系数](01_trigonometric_orthogonality_and_coefficients.md)
 2. [Dirichlet 核与 Fejér 核](02_dirichlet_and_fejer_kernels.md)
 3. [平方积分与 Parseval 恒等式](03_l2_parseval_and_projections.md)
+4. [平移连续性与近似恒等核](04_translation_continuity_and_approximate_identities.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

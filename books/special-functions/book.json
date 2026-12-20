@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "special-functions",
+  "title": "特殊函数",
+  "description": "从 Gamma 和 Beta 函数进入正交多项式、Bessel 函数及经典微分方程。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "gamma-function-and-factorials",
+      "file": "01_gamma_function_and_factorials.md",
+      "title": "第一章　Gamma 函数与阶乘的积分延拓"
+    },
+    {
+      "id": "beta-integrals-and-symmetry",
+      "file": "02_beta_integrals_and_symmetry.md",
+      "title": "第二章　Beta 积分与参数关系"
+    },
+    {
+      "id": "gamma-asymptotic-ratios-by-convexity",
+      "file": "03_gamma_asymptotic_ratios_by_convexity.md",
+      "title": "第三章　由对数凸性夹逼 Gamma 比值"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

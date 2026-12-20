@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" role="img" aria-label="Planar embedding of the cube: two squares and four joining edges">
+<title>Planar embedding of the cube: two squares and four joining edges</title>
+<rect width="680" height="360" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="15">
+<polyline points="200.00,40.00 480.00,40.00 480.00,320.00 200.00,320.00 200.00,40.00" fill="none" stroke="#365da6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="270.00,110.00 410.00,110.00 410.00,250.00 270.00,250.00 270.00,110.00" fill="none" stroke="#365da6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="200.00" y1="40.00" x2="270.00" y2="110.00" stroke="#365da6" stroke-width="2.4"/>
+<line x1="480.00" y1="40.00" x2="410.00" y2="110.00" stroke="#365da6" stroke-width="2.4"/>
+<line x1="480.00" y1="320.00" x2="410.00" y2="250.00" stroke="#365da6" stroke-width="2.4"/>
+<line x1="200.00" y1="320.00" x2="270.00" y2="250.00" stroke="#365da6" stroke-width="2.4"/>
+<circle cx="200.00" cy="40.00" r="4.7" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="480.00" cy="40.00" r="4.7" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="480.00" cy="320.00" r="4.7" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="200.00" cy="320.00" r="4.7" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="270.00" cy="110.00" r="4.7" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="410.00" cy="110.00" r="4.7" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="410.00" cy="250.00" r="4.7" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="270.00" cy="250.00" r="4.7" fill="#263548" stroke="white" stroke-width="1.2"/>
+<text x="340.00" y="80.00" fill="#16766f" font-size="16" text-anchor="middle">F₂</text>
+<text x="445.00" y="185.00" fill="#16766f" font-size="16" text-anchor="middle">F₃</text>
+<text x="340.00" y="286.00" fill="#16766f" font-size="16" text-anchor="middle">F₄</text>
+<text x="235.00" y="185.00" fill="#16766f" font-size="16" text-anchor="middle">F₅</text>
+<text x="340.00" y="185.00" fill="#16766f" font-size="16" text-anchor="middle">F₁</text>
+<text x="553.00" y="185.00" fill="#16766f" font-size="16" text-anchor="middle">F₆ (outer)</text>
+</g>
+</svg>

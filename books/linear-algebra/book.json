@@ -54,6 +54,21 @@
       "title": "第八章　奇异值分解与伸缩方向"
     },
     {
+      "id": "least-squares-and-pseudoinverse",
+      "file": "09_least_squares_and_pseudoinverse.md",
+      "title": "第九章　最小二乘与广义逆"
+    },
+    {
+      "id": "quadratic-forms-and-inertia",
+      "file": "10_quadratic_forms_and_inertia.md",
+      "title": "第十章　二次型、合同与惯性"
+    },
+    {
+      "id": "jordan-chains-for-nilpotent-maps",
+      "file": "11_jordan_chains_for_nilpotent_maps.md",
+      "title": "第十一章　幂零映射的 Jordan 链"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

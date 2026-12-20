@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" role="img" aria-label="Alternating vertex colors on four- and five-vertex cycles">
+<title>Alternating vertex colors on four- and five-vertex cycles</title>
+<rect width="680" height="360" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="15">
+<line x1="177.00" y1="60.00" x2="274.00" y2="157.00" stroke="#263548" stroke-width="1.8"/>
+<line x1="274.00" y1="157.00" x2="177.00" y2="254.00" stroke="#263548" stroke-width="1.8"/>
+<line x1="177.00" y1="254.00" x2="80.00" y2="157.00" stroke="#263548" stroke-width="1.8"/>
+<line x1="80.00" y1="157.00" x2="177.00" y2="60.00" stroke="#263548" stroke-width="1.8"/>
+<circle cx="177.00" cy="60.00" r="15" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="177.00" y="65.00" fill="white" font-size="14" text-anchor="middle">1</text>
+<circle cx="274.00" cy="157.00" r="15" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<text x="274.00" y="162.00" fill="white" font-size="14" text-anchor="middle">2</text>
+<circle cx="177.00" cy="254.00" r="15" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="177.00" y="259.00" fill="white" font-size="14" text-anchor="middle">1</text>
+<circle cx="80.00" cy="157.00" r="15" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<text x="80.00" y="162.00" fill="white" font-size="14" text-anchor="middle">2</text>
+<text x="177.00" y="292.00" fill="#263548" font-size="20" text-anchor="middle">C4</text>
+<text x="177.00" y="320.00" fill="#16766f" font-size="14" text-anchor="middle">χ = 2</text>
+<line x1="503.00" y1="60.00" x2="595.25" y2="127.03" stroke="#263548" stroke-width="1.8"/>
+<line x1="595.25" y1="127.03" x2="560.02" y2="235.47" stroke="#263548" stroke-width="1.8"/>
+<line x1="560.02" y1="235.47" x2="445.98" y2="235.47" stroke="#263548" stroke-width="1.8"/>
+<line x1="445.98" y1="235.47" x2="410.75" y2="127.03" stroke="#263548" stroke-width="1.8"/>
+<line x1="410.75" y1="127.03" x2="503.00" y2="60.00" stroke="#ad591e" stroke-width="3"/>
+<circle cx="503.00" cy="60.00" r="15" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="503.00" y="65.00" fill="white" font-size="14" text-anchor="middle">1</text>
+<circle cx="595.25" cy="127.03" r="15" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<text x="595.25" y="132.03" fill="white" font-size="14" text-anchor="middle">2</text>
+<circle cx="560.02" cy="235.47" r="15" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="560.02" y="240.47" fill="white" font-size="14" text-anchor="middle">1</text>
+<circle cx="445.98" cy="235.47" r="15" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<text x="445.98" y="240.47" fill="white" font-size="14" text-anchor="middle">2</text>
+<circle cx="410.75" cy="127.03" r="15" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="410.75" y="132.03" fill="white" font-size="14" text-anchor="middle">1</text>
+<text x="503.00" y="292.00" fill="#263548" font-size="20" text-anchor="middle">C5</text>
+<text x="503.00" y="320.00" fill="#ad591e" font-size="14" text-anchor="middle">χ = 3, conflict with 2 colors</text>
+</g>
+</svg>

@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "numerical-analysis",
+  "title": "数值分析与误差理论",
+  "description": "从误差、稳定和逼近走向数值线代与微分方程的可验证计算。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "errors-and-conditioning",
+      "file": "01_errors_and_conditioning.md",
+      "title": "第一章　绝对误差、相对误差与条件性"
+    },
+    {
+      "id": "floating-point-and-rounding",
+      "file": "02_floating_point_and_rounding.md",
+      "title": "第二章　浮点数表示与舍入误差"
+    },
+    {
+      "id": "interpolation-and-error",
+      "file": "03_interpolation_and_error.md",
+      "title": "第三章　多项式插值与误差公式"
+    },
+    {
+      "id": "quadrature-and-trapezoidal-error",
+      "file": "04_quadrature_and_trapezoidal_error.md",
+      "title": "第四章　数值求积与复合梯形公式"
+    },
+    {
+      "id": "linear-systems-factorization-and-residuals",
+      "file": "05_linear_systems_factorization_and_residuals.md",
+      "title": "第五章　线性方程组、三角分解和残差"
+    },
+    {
+      "id": "bisection-and-safeguarded-newton",
+      "file": "06_bisection_and_safeguarded_newton.md",
+      "title": "第六章　二分法与受保护的 Newton 迭代"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

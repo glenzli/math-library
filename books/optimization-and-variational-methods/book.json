@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "id": "optimization-and-variational-methods",
+  "title": "优化与变分方法",
+  "description": "从有限维凸优化、投影与能量走向变分、控制和数学物理应用。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "convexity-and-minimization",
+      "file": "01_convexity_and_minimization.md",
+      "title": "第一章　极值问题与凸性"
+    },
+    {
+      "id": "projections-and-least-squares",
+      "file": "02_projections_and_least_squares.md",
+      "title": "第二章　投影、最小二乘与二次能量"
+    },
+    {
+      "id": "convex-conjugates-and-duality",
+      "file": "03_convex_conjugates_and_duality.md",
+      "title": "第三章　凸共轭与弱对偶"
+    },
+    {
+      "id": "constraints-and-multipliers",
+      "file": "04_constraints_and_multipliers.md",
+      "title": "第四章　等式约束与 Lagrange 乘子"
+    },
+    {
+      "id": "gradient-descent-for-smooth-convex-functions",
+      "file": "05_gradient_descent_for_smooth_convex_functions.md",
+      "title": "第五章　光滑凸函数的梯度下降"
+    },
+    {
+      "id": "euler-lagrange-first-variation",
+      "file": "06_euler_lagrange_first_variation.md",
+      "title": "第六章　变分问题的一阶变分"
+    },
+    {
+      "id": "convex-subgradients-and-optimality",
+      "file": "07_convex_subgradients_and_optimality.md",
+      "title": "第七章　凸次梯度与最优性"
+    },
+    {
+      "id": "strong-convexity-and-quadratic-growth",
+      "file": "08_strong_convexity_and_quadratic_growth.md",
+      "title": "第八章　强凸性与二次增长"
+    },
+    {
+      "id": "proximal-maps-and-firm-nonexpansiveness",
+      "file": "09_proximal_maps_and_firm_nonexpansiveness.md",
+      "title": "第九章　近端映射与牢固非扩张性"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

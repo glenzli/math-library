@@ -1,0 +1,72 @@
+{
+  "formatVersion": 1,
+  "id": "commutative-algebra-and-algebraic-geometry",
+  "title": "交换代数与代数几何",
+  "description": "从仿射几何和坐标环推进到谱、局部化与概形的入门。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "affine-zero-sets-and-coordinate-rings",
+      "file": "01_affine_zero_sets_and_coordinate_rings.md",
+      "title": "第一章　仿射零点集合与坐标环"
+    },
+    {
+      "id": "prime-spectrum-and-basic-opens",
+      "file": "02_prime_spectrum_and_basic_opens.md",
+      "title": "第二章　素谱与主开集"
+    },
+    {
+      "id": "local-rings-and-localization",
+      "file": "03_local_rings_and_localization.md",
+      "title": "第三章　局部化、局部环与几何邻域"
+    },
+    {
+      "id": "affine-schemes-and-local-functions",
+      "file": "04_affine_schemes_and_local_functions.md",
+      "title": "第四章　结构层与仿射概形"
+    },
+    {
+      "id": "morphisms-of-affine-schemes",
+      "file": "05_morphisms_of_affine_schemes.md",
+      "title": "第五章　仿射概形的态射"
+    },
+    {
+      "id": "gluing-schemes-and-projective-line",
+      "file": "06_gluing_schemes_and_projective_line.md",
+      "title": "第六章　概形粘合与射影直线"
+    },
+    {
+      "id": "closed-subschemes-and-nilpotent-structure",
+      "file": "07_closed_subschemes_and_nilpotent_structure.md",
+      "title": "第七章　闭子概形与幂零结构"
+    },
+    {
+      "id": "finite-morphisms-and-integral-elements",
+      "file": "08_finite_morphisms_and_integral_elements.md",
+      "title": "第八章　整元与仿射有限态射"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

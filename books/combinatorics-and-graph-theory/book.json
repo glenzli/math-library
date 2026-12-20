@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "id": "combinatorics-and-graph-theory",
+  "title": "组合数学与图论",
+  "description": "从有限计数、图与树走向组合结构与极值问题。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "counting-and-inclusion-exclusion",
+      "file": "01_counting_and_inclusion_exclusion.md",
+      "title": "第一章　计数、双计数与容斥"
+    },
+    {
+      "id": "graphs-and-trees",
+      "file": "02_graphs_and_trees.md",
+      "title": "第二章　图、连通与树"
+    },
+    {
+      "id": "vertex-colorings-and-bipartite-graphs",
+      "file": "03_vertex_colorings_and_bipartite_graphs.md",
+      "title": "第三章　顶点着色与二部图"
+    },
+    {
+      "id": "planar-graphs-and-euler",
+      "file": "04_planar_graphs_and_euler.md",
+      "title": "第四章　平面图与 Euler 公式"
+    },
+    {
+      "id": "matchings-and-hall-theorem",
+      "file": "05_matchings_and_hall_theorem.md",
+      "title": "第五章　二部图匹配与 Hall 定理"
+    },
+    {
+      "id": "generating-functions",
+      "file": "06_generating_functions.md",
+      "title": "第六章　普通生成函数与计数"
+    },
+    {
+      "id": "extremal-graphs-and-turan",
+      "file": "07_extremal_graphs_and_turan.md",
+      "title": "第七章　极值图论的三角形与 Turán 入口"
+    },
+    {
+      "id": "probabilistic-method-and-alteration",
+      "file": "08_probabilistic_method_and_alteration.md",
+      "title": "第八章　概率方法与删点修正"
+    },
+    {
+      "id": "double-counting-and-finite-design-obstructions",
+      "file": "09_double_counting_and_finite_design_obstructions.md",
+      "title": "第九章　有限区组设计中的双重计数"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -14,6 +14,9 @@
 6. [特征值、特征向量与不变子空间](06_eigenvalues_and_invariant_subspaces.md)
 7. [实对称矩阵的谱定理](07_spectral_theorem_for_real_symmetric_matrices.md)
 8. [奇异值分解与伸缩方向](08_singular_value_decomposition.md)
+9. [最小二乘与广义逆](09_least_squares_and_pseudoinverse.md)
+10. [二次型、合同与惯性](10_quadratic_forms_and_inertia.md)
+11. [幂零映射的 Jordan 链](11_jordan_chains_for_nilpotent_maps.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

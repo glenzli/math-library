@@ -723,3 +723,244 @@ $$
 令 $q=r_\tau(A)$。命题 8.10 给出的截断 $A_q$ 的秩为 $q$，误差不超过 $\tau$：若 $q<p$，下一项满足 $\sigma_{q+1}\le\tau$；若 $q=p$，没有舍去任何项。反过来，若某个 $B$ 的秩为 $k<q$，则 $k<p$，且 $\sigma_{k+1}>\tau$。刚证明的下界给出 $\|A-B\|_{2\to2}>\tau$，与要求矛盾。若 $q=0$，本来就没有更低的秩。因此最小可能的秩正是 $q$。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** 由命题 9.3，最小二乘解恰为下列法方程的解：
+$$
+\begin{pmatrix}2&1\\1&2\end{pmatrix}
+\begin{pmatrix}x_1\\x_2\end{pmatrix}
+=\begin{pmatrix}3\\2\end{pmatrix}.
+$$
+第一式乘以 $2$ 再减第二式，得 $3x_1=4$；代回得 $x_2=1/3$。这是唯一解。拟合向量与残差分别为
+$$
+Ax=\begin{pmatrix}4/3\\5/3\\1/3\end{pmatrix},
+\qquad
+b-Ax=\frac13\begin{pmatrix}-1\\1\\-1\end{pmatrix}.
+$$
+残差与第一列的内积是 $(-1+1)/3=0$，与第二列的内积是 $(1-1)/3=0$。最小残差范数为 $\sqrt3/3$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** 把 $A$ 写成列向量 $(1,0)^\mathsf{T}$ 与行向量 $(1,-1,2)$ 的乘积。两者的长度分别为 $1$ 和 $\sqrt6$，因此令
+$$
+u_1=\begin{pmatrix}1\\0\end{pmatrix},
+\qquad v_1=\frac1{\sqrt6}\begin{pmatrix}1\\-1\\2\end{pmatrix},
+\qquad \sigma_1=\sqrt6,
+$$
+就有 $A=\sigma_1u_1v_1^\mathsf{T}$。两向量都是单位向量，可各自补成正交归一基；这就是只有一个非零奇异值的 SVD。由定义 9.5 和定理 9.6，
+$$
+A^+=\frac16\begin{pmatrix}1&0\\-1&0\\2&0\end{pmatrix},
+\qquad
+x_*=A^+b=\begin{pmatrix}1/2\\-1/2\\1\end{pmatrix}.
+$$
+定理 9.6 给出 $AA^+b=u_1u_1^\mathsf{T}b=(3,0)^\mathsf{T}$。所以残差为 $(0,-1)^\mathsf{T}$，最小残差范数为 $1$。由命题 9.2，全部解恰好满足 $Ax=(3,0)^\mathsf{T}$，即 $x_1-x_2+2x_3=3$。写成参数形式就是 $(3+s-2t,s,t)^\mathsf{T}$，其中 $s,t\in\mathbb R$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** 记 $S=\operatorname{im}A$。由命题 9.2，$x=0$ 是最小二乘解当且仅当 $P_Sb=A0=0$。由前文的子空间正交分解，$P_Sb=0$ 当且仅当 $b\in S^\perp$。此时，全部最小二乘解恰是满足 $Ax=P_Sb=0$ 的向量，即 $\ker A$。
+
+若每个 $x\in\mathbb R^n$ 都是解，则零向量也是解，故由上一段知 $\ker A=\mathbb R^n$。于是 $A$ 把每个向量都映为零，所以 $A=0$。反过来，若 $A=0$，任意 $x$ 都有 $\|Ax-b\|_2=\|b\|_2$，因而每个 $x$ 都是最小二乘解。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** 若 $y\in\mathbb R^m$ 满足 $AA^\mathsf{T}y=0$，则
+$$
+\|A^\mathsf{T}y\|_2^2=y^\mathsf{T}AA^\mathsf{T}y=0.
+$$
+所以 $A^\mathsf{T}y=0$，即 $y$ 垂直于 $A$ 的每一列。满行秩条件保证这些列张成 $\mathbb R^m$，故 $y=0$。由方阵的零空间判据，$AA^\mathsf{T}$ 可逆。
+
+对任意 $b\in\mathbb R^m$，令 $c=(AA^\mathsf{T})^{-1}b$，$x_0=A^\mathsf{T}c$。则 $Ax_0=AA^\mathsf{T}c=b$，所以最小二乘解就是精确解。由命题 9.2，它们全是 $x_0+h$，其中 $h\in\ker A$。对这样的 $h$，
+$$
+h^\mathsf{T}x_0=h^\mathsf{T}A^\mathsf{T}c=(Ah)^\mathsf{T}c=0.
+$$
+因此 $\|x_0+h\|_2^2=\|x_0\|_2^2+\|h\|_2^2$，且恰在 $h=0$ 时取到最小值。由定理 9.6，$x_0=A^+b$。这个等式对每个 $b$ 都成立，所以 $A^+=A^\mathsf{T}(AA^\mathsf{T})^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** 若 $Gb$ 对每个 $b$ 都是最小二乘解，则由命题 9.2 和定理 9.6，$Gb$ 和 $A^+b$ 给出同一个拟合向量。因此 $(G-A^+)b\in\ker A$。令 $H=G-A^+$。由于 $I_n-A^+A$ 是投到 $\ker A$ 的正交投影，对每个 $b$ 都有 $(I_n-A^+A)Hb=Hb$，所以 $G=A^++(I_n-A^+A)H$。
+
+反过来，若 $G$ 有所给形式，则对任意 $b$，$Gb-A^+b=(I_n-A^+A)Hb$ 属于 $\ker A$。由命题 9.2，给最小二乘解 $A^+b$ 加上这个向量，仍然是最小二乘解。
+
+例如，取
+$$
+A=\begin{pmatrix}1&0\\0&0\end{pmatrix},
+\qquad G=\begin{pmatrix}1&0\\1&0\end{pmatrix}.
+$$
+$A$ 的非零奇异值为 $1$，对应的一对左右奇异向量均为 $(1,0)^\mathsf{T}$，故 $A^+=A$。直接相乘得 $AG=AA^+$，所以每个 $Gb$ 都给出正确的拟合向量。但当 $b=(1,1)^\mathsf{T}$ 时，$Gb=(1,1)^\mathsf{T}$，而 $A^+b=(1,0)^\mathsf{T}$。两者残差相同，前者的参数范数为 $\sqrt2$，大于后者的 $1$。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 题解。** 由 10.1 节的坐标公式，交叉项系数 $4$ 对应两个非对角元 $2$。以新基向量的旧坐标为列，得到
+$$
+A=\begin{pmatrix}1&2\\2&1\end{pmatrix},
+\qquad P=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+$$
+矩阵乘法给出
+$$
+P^\mathsf{T}AP
+=\begin{pmatrix}1&0\\1&1\end{pmatrix}
+ \begin{pmatrix}1&3\\2&3\end{pmatrix}
+=\begin{pmatrix}1&3\\3&6\end{pmatrix}.
+$$
+另一方面，若新坐标为 $(s,t)$，则旧坐标为 $(x,y)=(s+t,t)$。直接代入得
+$$
+q(s+t,t)=(s+t)^2+4(s+t)t+t^2=s^2+6st+6t^2.
+$$
+这给出同一个对称矩阵。配方得 $(s+3t)^2-3t^2$。取 $a=s+3t,\ b=\sqrt{3}\,t$，可由 $t=b/\sqrt{3},\ s=a-3t$ 反解，所以 $a^2-b^2$ 是可逆换元得到的标准形。由定理 10.5，惯性三元组为 $(1,1,0)$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 题解。** 令
+$$
+u=\frac{x+y}{\sqrt{2}},\qquad v=\frac{x-y}{\sqrt{2}},\qquad w=z.
+$$
+逆变换为 $x=(u+v)/\sqrt{2},\ y=(u-v)/\sqrt{2},\ z=w$，所以对每个 $t$ 都可用这组坐标。由 $x^2+y^2=u^2+v^2$、$2xy=u^2-v^2$ 得
+$$
+q_t=(t+1)u^2+(t-1)v^2+w^2.
+$$
+和命题 10.3 中一样，只缩放非零系数对应的坐标，不缩放零系数对应的坐标。由定理 10.5，数出三个系数的符号即可：
+
+| 参数 | 惯性三元组 |
+| --- | --- |
+| $t<-1$ | $(1,2,0)$ |
+| $t=-1$ | $(1,1,1)$ |
+| $-1<t<1$ | $(2,1,0)$ |
+| $t=1$ | $(2,0,1)$ |
+| $t>1$ | $(3,0,0)$ |
+
+在 $t=-1$ 时，对角矩阵的核由 $v=w=0$ 给出。取 $u=\sqrt{2}$，逆变换得到 $(1,1,0)$，故由命题 10.6，零空间的一组基是 $\{(1,1,0)\}$。在 $t=1$ 时，核由 $u=w=0$ 给出。取 $v=\sqrt{2}$，得到零空间的一组基 $\{(1,-1,0)\}$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 题解。** 记 $q_A(x)=x^\mathsf{T}Ax$、$q_B(y)=y^\mathsf{T}By$。由于 $A$ 实对称，$B$ 也实对称，且对任意 $y\in\mathbb R^k$ 都有 $q_B(y)=q_A(Py)$。
+
+若 $U$ 是 $q_B$ 的正定子空间，则 $P$ 在 $U$ 上为单射：若 $Py=0$，则 $q_B(y)=0$，而正定性要求这样的 $y\in U$ 只能是零向量。因此 $PU$ 与 $U$ 同维；对 $PU$ 的每个非零向量 $Py$，有 $q_A(Py)=q_B(y)>0$，故 $PU$ 是 $q_A$ 的正定子空间。由定理 10.5，$\dim U$ 不超过 $A$ 的正平方项数，对 $U$ 取最大维数即得第一个不等式。
+
+若 $U$ 是 $q_B$ 的负定子空间，$Py=0$ 同样会给出 $q_B(y)=0$，所以 $P$ 在 $U$ 上仍是单射。此时 $PU$ 的每个非零向量满足 $q_A(Py)=q_B(y)<0$。对 $U$ 取最大维数，由定理 10.5 得第二个不等式。
+
+例如取
+$$
+A=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
+\qquad P=\begin{pmatrix}1&0\\1&0\end{pmatrix}.
+$$
+$P$ 非零，但 $P(s,t)^\mathsf{T}=(s,s)^\mathsf{T}$，所以 $q_B(s,t)=s^2-s^2=0$。$A$ 的正、负平方项数都是 $1$，$B$ 的两项数都是 $0$。这里 $P$ 把整个空间送进一条取零值的直线，并不是一次可逆换基。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 题解。** 若 $A$ 的惯性三元组为 $(p,m,r)$，把它在标准坐标中的二次型乘以 $-1$，就会交换正块与负块的符号，零块不变。因此 $-A$ 的惯性为 $(m,p,r)$。由定理 10.5，二者合同的充要条件是 $p=m$。
+
+二者相似的充要条件是：对每个非零实数 $\lambda$，$\lambda$ 与 $-\lambda$ 作为 $A$ 的特征值出现的次数相同，未出现时次数计为零。事实上，$Ax=\lambda x$ 当且仅当 $(-A)x=-\lambda x$，而相似保持每个特征空间的维数，这给出必要性。由 10.2 节的实谱定理，$A,-A$ 都有正交归一的特征基，特征值的重数可在各自对角线上直接计数。若上述次数相同，连同不受变号影响的零特征值，两矩阵的对角线就能排成同一个 $D$。具体地，若 $Q_1^\mathsf{T}AQ_1=D=Q_2^\mathsf{T}(-A)Q_2$，则 $S=Q_1Q_2^\mathsf{T}$ 满足 $S^{-1}AS=-A$，这给出充分性。
+
+取 $A=\operatorname{diag}(1,-2)$，其正负平方项各有一个，但特征值 $1$ 出现而 $-1$ 不出现，故 $A$ 与 $-A$ 合同而不相似。可取
+$$
+P=\begin{pmatrix}0&\sqrt{2}\\1/\sqrt{2}&0\end{pmatrix}.
+$$
+两列线性无关，且 $P$ 把 $(x,y)^\mathsf{T}$ 送到 $(\sqrt{2}y,x/\sqrt{2})^\mathsf{T}$。代入 $A$ 的二次型得到 $2y^2-x^2$，即 $-A$ 的二次型，因此 $P^\mathsf{T}AP=-A$。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 题解。** 由命题 10.3 和定理 10.5，可在标准坐标 $(a,b,c)\in\mathbb R^p\times\mathbb R^m\times\mathbb R^r$ 中写成 $q=\|a\|^2-\|b\|^2$。坐标变换是线性同构，所以在这些坐标中求出的子空间维数就是原空间中的维数。
+
+1. 若 $q$ 在 $U$ 上非负，就把 $U$ 投影到 $(a,c)$ 坐标。一个向量若在投影的核中，便有 $a=c=0$；此时 $0\le q=-\|b\|^2$ 迫使 $b=0$。因此投影是单射，$\dim U\le p+r$。取 $b=0$、$a,c$ 任意，得到一个 $p+r$ 维、处处非负的子空间，故最大维数是 $p+r$。
+
+2. 若 $q$ 在 $U$ 上恒为零，上面的投影仍是单射。投影到 $(b,c)$ 也为单射，因为若 $b=c=0$，则 $0=q=\|a\|^2$，只能有 $a=0$。因此 $\dim U\le\min(p+r,m+r)=r+\min(p,m)$。令 $k=\min(p,m)$，取
+   $$
+   a=(h,0_{p-k}),\qquad b=(h,0_{m-k}),\qquad
+   h\in\mathbb R^k,\quad c\in\mathbb R^r,
+   $$
+   其中补在 $h$ 后面的都是零坐标。这个集合是一个线性子空间，$h,c$ 可独立选取，且能从向量的坐标中唯一读出，所以维数为 $k+r$。两块的平方和都是 $\|h\|^2$，故 $q$ 在这个子空间上恒为零，上界达到。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 由“线性映射”中的秩—零度公式，$N$ 的定义域为 $n$ 维，像为 $s$ 维，所以 $k_1=\dim\ker N=n-s$。又因 $N^2=0$，有 $k_2=k_3=n$。定理 11.8 给出：长度为 $2$ 的块有 $d_2-d_3=s$ 个，长度为 $1$ 的块有 $d_1-d_2=n-2s$ 个，没有更长的块。块数非负，所以 $2s\le n$。
+
+反过来，对 $F^n$ 的标准基，令
+$$
+Ne_{2i}=e_{2i-1}\qquad(1\le i\le s),
+$$
+把其余基向量送到零。所有像都被 $N$ 送到零，所以 $N^2=0$；像空间的基是 $e_1,e_3,\ldots,e_{2s-1}$，所以秩为 $s$。当 $s=0$ 时这就是零映射，也包括 $n=0$ 的情形。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** $e_1+e_2,e_2+e_3,e_4+e_2$ 线性无关：在它们的线性组合中比较 $e_1,e_3,e_4$ 的坐标，就能分别确定三个系数。它们是 $e_4,e_5,e_6$ 的像，因此 $\ker N=\operatorname{span}(e_1,e_2,e_3)$。求 $\ker N$ 与 $\operatorname{im}N$ 的交时，$e_4+e_2$ 的系数必须为零，否则会留下非零的 $e_4$ 坐标。又因为 $N^2e_6=e_1+e_2$，其余基向量都被 $N^2$ 送到零，所以 $N^3=0$，且
+$$
+\begin{aligned}
+D_1&=\operatorname{span}(e_1,e_2,e_3),\\
+D_2&=\operatorname{span}(e_1+e_2,e_2+e_3),\\
+D_3&=F(e_1+e_2),\qquad D_4=\{0\}.
+\end{aligned}
+$$
+
+从 $D_3$ 的基 $e_1+e_2$ 开始，加入 $e_2+e_3$ 得到 $D_2$ 的基。再加入 $e_2$ 得到 $D_1$ 的基：若 $e_2$ 能用前两个向量表示，比较 $e_1,e_3$ 的坐标会迫使两个系数都为零，这是不可能的。按定理 11.7，依次取 $e_6,e_5,e_2$ 作这三个底向量的链顶，得到链基
+$$
+(e_1+e_2,\ e_4+e_2,\ e_6),\qquad (e_2+e_3,\ e_5),\qquad (e_2).
+$$
+它满足两个指定条件。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 记 $d_j=k_j-k_{j-1}$。如果这样的 $N$ 存在，由定理 11.8，$d_j$ 数的是长度至少为 $j$ 的链，因此 $d_j\ge d_{j+1}$。
+
+反过来，若 $d_j$ 不增，对 $1\le j\le r$，令 $m_j=d_j-d_{j+1}$。这些数都是非负整数。因为 $d_{r+1}=0$，有
+$$
+\sum_{j=1}^r j m_j=\sum_{j=1}^r d_j=k_r-k_0=n.
+$$
+因此能把 $F^n$ 的一组基分成 $m_j$ 个长为 $j$ 的组（对每个 $1\le j\le r$）。定义 $N$ 把每组的第一个向量送到零，把组内其余向量送到前一个向量。所有组的长度至多为 $r$，故 $N^r=0$，且这些组就是 Jordan 链。按定理 11.8，第 $i$ 次核维数的增长量为 $\sum_{j=i}^r m_j=d_i$（$1\le i\le r$），第 $r+1$ 次为零。从 $k_0=0$ 逐项累加，得到指定的核维数。当 $n=0$ 时取空基，构造同样成立。
+
+第一列的增长量是 $4,3,1,1,0$，满足条件；块长为 $4,2,2,1$。第二列的增长量是 $3,3,1,2,0$，第四次增长大于第三次，不可能出现。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 对一条 $N$ 的链 $(v_1,\ldots,v_\ell)$，由定义 11.2，$N^2$ 把 $v_1$ 和存在时的 $v_2$ 送到零，把 $v_i$（$i\ge 3$）送到 $v_{i-2}$。所以奇数位置组成一条 $N^2$ 的链，偶数位置非空时也组成一条，长度分别为 $\lceil\ell/2\rceil$ 和 $\lfloor\ell/2\rfloor$；长度为零的组不计。对定理 11.7 给出的链基逐条这样拆分，只是把原基向量重新排列，因此得到 $N^2$ 的链基。
+
+在 $F^6$ 上分别取块对角矩阵
+$$
+\operatorname{diag}(J_4(0),J_2(0)),\qquad
+\operatorname{diag}(J_3(0),J_3(0)).
+$$
+它们的块长分别为 $4,2$ 和 $3,3$。第一个映射平方后，原来的长为 $4$ 的链给出 $2,2$，长为 $2$ 的链给出 $1,1$；第二个映射平方后，两条长为 $3$ 的链各给出 $2,1$。两者平方的块长都是 $2,2,1,1$，且都有长为 $2$ 的块，所以平方都非零。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 若某组链基完整地包含这条链，则 $N^\ell$ 把这条链上的全部向量送到零。对其余基向量，按命题 11.3，反复施加 $N$ 仍留在其所在链的张成空间内。因此 $\operatorname{im}N^\ell$ 包含在其余链的张成空间中。基的线性无关性保证这个空间不含 $v_1$，故 $v_1\notin\operatorname{im}N^\ell$。
+
+反过来，若 $v_1\notin\operatorname{im}N^\ell$，由引理 11.6，有 $v_1\in D_\ell$，但 $v_1\notin D_{\ell+1}$。在定理 11.7 的构造中扩充 $D_{\ell+1}$ 的基时，可以先加入 $v_1$，因为它不在已有基的张成空间中，然后再扩充到 $D_\ell$ 的基。对这个链底，直接选原来的 $v_\ell$ 作链顶：由定义 11.2，$N^{\ell-1}v_\ell=v_1$，并且 $N^{\ell-i}v_\ell=v_i$（$1\le i\le\ell$）。其余链仍按定理 11.7 构造，所以原链完整保留在所得的链基中。
+
+若 $\ell$ 等于幂零指数 $r$，则 $\operatorname{im}N^\ell=\{0\}$，而 $v_1\ne 0$，所以这样的链总能原样保留。
+
+</div>
