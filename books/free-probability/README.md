@@ -10,6 +10,7 @@
 2. [非交叉配对与一个半圆分布的矩](02_semicircle_moments_via_pairings.md)
 3. [怎样从前四个矩读出自由累积量](03_free_cumulants_low_orders.md)
 4. [独立不交换时，什么混合矩一定消失](04_boxed_free_moment_centering.md)
+5. [自由求和时，为什么平方范数像独立方差那样相加](05_free_quadratic_variance_growth.md)
 
 [习题解答](SOLUTIONS.md)
 

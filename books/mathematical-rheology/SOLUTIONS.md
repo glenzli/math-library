@@ -406,3 +406,103 @@ $$
 因此 $(e^{2\lambda_*t}V(t))'\le 0$，从而 $0\le V(t)\le V(0)e^{-2\lambda_*t}$。每个 $\eta_i$ 都为正，所以每个 $u_i$ 都趋于零。于是 $\sigma(t)\to\sigma_{\mathrm{eq}}$，除以 $\varepsilon_*$ 即得 $G(t)\to1/J_\infty$。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 原点的跳量为 $c$，正时刻的斜率在 $(0,L)$ 内等于 $d$，在 $(L,\infty)$ 内为零。按定义 5.1，
+$$
+\sigma(t)=cG(t)+d\int_0^{\min\{t,L\}}G(t-u)\,du
+=\begin{cases}
+cG(t)+d\displaystyle\int_0^t G(v)\,dv,&0\le t\le L,\\[6pt]
+cG(t)+d\displaystyle\int_{t-L}^t G(v)\,dv,&t>L.
+\end{cases}
+$$
+积分项是 $G$ 与区间 $(0,L)$ 的指示函数的卷积，再乘以 $d$。两因子均有界，满足引理 5.5 的绝对收敛条件，故对每个 $s>0$，
+$$
+\widehat\sigma(s)=\widehat G(s)\left(c+d\,\frac{1-e^{-sL}}{s}\right).
+$$
+只用普通导数会漏掉 $cG(t)$，即初始应变跳量在此后留下的全部松弛响应。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 候选模量的端点是 $G_*(0)=4$、$G_{*,\infty}=2$，而柔量的端点是 $J(0)=1/4$、$J_\infty=1/2$。两端的乘积确实各为 $1$。但在 $s=1$ 处，
+$$
+\widehat G_*(1)=2+\frac22=3,\qquad
+\widehat J(1)=\frac12-\frac18=\frac38.
+$$
+因此 $s^2\widehat G_*(s)\widehat J(s)$ 在 $s=1$ 处等于 $9/8$，由命题 5.7 可排除这一候选。
+
+对所有 $s>0$，
+$$
+s\widehat J(s)=\frac12-\frac{s}{4(s+1)}
+=\frac{s+2}{4(s+1)}.
+$$
+配对要求 $s\widehat G(s)=4(s+1)/(s+2)=2+2s/(s+2)$，所以 $G(t)=2+2e^{-2t}$。这条曲线有界且局部绝对连续，代回后对每个 $s>0$ 都满足乘积式，故由命题 5.7 确认配对。唯一性来自引理 5.6。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 记 $g=G(0)$、$j=J(0)$、$p=G'_+(0)$、$q=J'_+(0)$。对 $0\le u\le t$，当 $t\downarrow 0$ 时，
+$$
+G(t-u)=g+p(t-u)+o(t),\qquad J(u)=j+qu+o(t).
+$$
+余项对 $u$ 一致。例如，由右导数的定义，对任意 $\epsilon>0$，当 $v\ge 0$ 足够小时，$|G(v)-g-pv|\le\epsilon v$；在 $0\le v\le t$ 内便可用 $\epsilon t$ 统一控制。$J$ 的余项同理。
+
+将两式相乘再对 $u$ 积分。两个一次项分别给出 $pj\,t^2/2$ 和 $gq\,t^2/2$，其余非常数项的积分为 $o(t^2)$。因此
+$$
+(G*J)(t)=gj\,t+\frac{pj+gq}{2}\,t^2+o(t^2).
+$$
+命题 5.7 给出左端等于 $t$。先除以 $t$ 取极限得 $gj=1$，再减去一次项、除以 $t^2$ 取极限得 $pj+gq=0$。所以 $q=-p/g^2$；若 $p<0$，则 $J'_+(0)>0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 逐项积分并通分，
+$$
+s\widehat G(s)=4+\frac{3s}{s+2}+\frac{5s}{s+6}
+=12\,\frac{(s+1)(s+4)}{(s+2)(s+6)}.
+$$
+取它的倒数并作部分分式分解，得
+$$
+s\widehat J(s)=\frac1{12}\frac{(s+2)(s+6)}{(s+1)(s+4)}
+=\frac1{12}\left(1+\frac{5}{3(s+1)}+\frac{4}{3(s+4)}\right).
+$$
+由于 $1-e^{-rt}$ 的变换乘上 $s$ 后等于 $r/(s+r)$，所以
+$$
+J(t)=\frac1{12}+\frac5{36}(1-e^{-t})+\frac1{36}(1-e^{-4t}).
+$$
+此曲线有界且局部绝对连续，上面的计算核对了每个 $s>0$ 的乘积，故命题 5.7 保证它与 $G$ 配对。
+
+$G(0)=12$、$G_\infty=4$，相应的 $J(0)=1/12$、$J_\infty=1/4$，两端均通过命题 5.9 的校验。松弛偏离平台的两项按速率 $2,6$ 衰减，蠕变离平台的差则按速率 $1,4$ 衰减。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 先算得 $\int_0^\infty G(v)\,dv=2g/(3a)$。若配对的 $J$ 有界，则
+$$
+|(G*J)(t)|\le\frac{2g}{3a}\|J\|_\infty.
+$$
+这与命题 5.7 要求的 $(G*J)(t)=t$ 矛盾。
+
+逐项积分得 $\widehat G(s)=g(s+2a)/[(s+a)(s+3a)]$。若配对柔量允许线性增长，按命题 5.7 所求变换应为
+$$
+\begin{aligned}
+\widehat J(s)
+&=\frac{(s+a)(s+3a)}{g\,s^2(s+2a)}\\
+&=\frac1g\left(\frac{5}{4s}+\frac{3a}{2s^2}-\frac{1}{4(s+2a)}\right).
+\end{aligned}
+$$
+所以候选曲线是
+$$
+J(t)=\frac1g\left(1+\frac{3a}{2}t+\frac14(1-e^{-2at})\right).
+$$
+它在每个有限区间上绝对连续，且至多线性增长。对每个 $s>0$，$e^{-st}(1+t)$ 可积，所以它虽不有界，却满足定义 5.4 的绝对收敛条件。直接变换得到上面的 $\widehat J(s)$，与 $\widehat G(s)$ 相乘可核对 $s^2\widehat G(s)\widehat J(s)=1$。因此命题 5.7 仍然适用，这条无界曲线确实是配对柔量。
+
+</div>

@@ -34,6 +34,11 @@
       "title": "第四章　一段循环文字为什么有自己的最短周期"
     },
     {
+      "id": "labelled-exponential-formula",
+      "file": "05_labelled_exponential_formula.md",
+      "title": "第五章　一堆互不相交的小结构，怎样在级数里合成整体"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

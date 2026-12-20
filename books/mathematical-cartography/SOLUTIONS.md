@@ -315,3 +315,85 @@ $$
 取 $r=R\tan c$，得到 $f(c)=K\tan c$，其中 $K=Rh(r)>0$；在 $c=0$ 时也符合题设。反过来，如果 $f(c)=K\tan c$，则 $G(P)=C+(K/R)(F(P)-C)$。这只是在切平面内以 $C$ 为中心，对原图作统一缩放，直线仍是直线，因此满足条件。最后，$c\uparrow\pi/2$ 时 $K\tan c\to+\infty$，图上半径不可能有有限的边界极限。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 在标准的展开 Mercator 图上取射向东北的一整条直线，规定 $\tilde\lambda=M(\varphi)+\lambda_0$。由命题 5.4，它的球面反像是方位角为 $\pi/4$ 的恒方位线，随展开经度变化可以取到每个非极点纬度。若每一段在待定图上也画成直线，因其横坐标 $x=aM(\varphi)$ 严格递增，重叠的各段必在同一条非竖直直线上。于是 $f(\varphi)$ 是 $M(\varphi)$ 的仿射函数。由 $f(0)=0$ 去掉常数项，由 $f'>0$ 得到
+$$
+f(\varphi)=b\,M(\varphi),\qquad b>0.
+$$
+反过来，这些图都由标准 Mercator 图作纵向伸缩 $b/a$ 得到。非零伸缩把每一条直线都送到直线，所以任意恒方位线仍画直。而 $\pi/4$ 航线的切向横、纵增量现在之比为 $a/b$；图上相对向上的顺时针角为 $\arctan(a/b)$。它等于真实方位 $\pi/4$ 当且仅当 $b=a$。画直只要求保住一条线的方向不变，不要求保住这条线的方向角数值。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 令 $c=a/R$、$s=\sec\beta>1$。由第 5.5 节，尺度 $k$ 的取值区间为 $[c,sc]$，端点分别在赤道和纬带边缘达到。与练习 2.4 不同，这次要限制的是相对于 $1$ 的双向偏差，而不是单纯压低最大的尺度。区间内的数离 $1$ 最远时必在一个端点，所以最大误差为
+$$
+\mathcal D(c)=\max\{|c-1|,\ |sc-1|\}.
+$$
+取 $c_*=2/(1+s)$，则 $1-c_*=sc_*-1=(s-1)/(s+1)$，两端误差相等。若 $c<c_*$，赤道误差 $1-c$ 严格大于 $1-c_*$；若 $c>c_*$，边缘误差 $sc-1$ 严格大于 $sc_*-1$。因此唯一最优选择和最小误差分别为
+$$
+a=\frac{2R}{1+\sec\beta},
+\qquad
+\frac{\sec\beta-1}{\sec\beta+1}.
+$$
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 记
+$$
+D_m=\lambda_2-\lambda_1+2\pi m,\qquad
+U=M(\varphi_2)-M(\varphi_1)>0,
+$$
+其中 $M$ 见命题 5.2。展开图中两端点的坐标差是 $(aD_m,aU)$。由命题 5.4，连两点的线段反解后就是所求航线。反过来，恒方位段的像必须沿固定方向走在同一条直线上，所以这两个展开端点唯一确定航迹，不计走速。由于纵向增量为正，可以把方位角取在 $(-\pi/2,\pi/2)$ 内：
+$$
+A_m=\arctan(D_m/U).
+$$
+
+按定义 5.3，球面单位速度的向北分量是 $\cos A_m$。由 5.1 的球面度量，向北的有符号弧长增量是 $R\,d\varphi$，故 $R\,d\varphi=\cos A_m\,ds$。积分得到
+$$
+L_m=\frac{R(\varphi_2-\varphi_1)}{\cos A_m}
+=R(\varphi_2-\varphi_1)\sqrt{1+(D_m/U)^2}.
+$$
+因此取使 $|D_m|$ 最小的整数 $m$。等价地，把经差折到 $[-\pi,\pi]$ 中。若经差不与 $\pi$ 模 $2\pi$ 同余，这个取法唯一；若同余，则 $D_m=\pi$ 和 $D_m=-\pi$ 的两条航线并列最短。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 由 5.1 的球面参数式，给定的平面条件等价于
+$$
+\tan\varphi=\frac32\cos\lambda.
+$$
+所取经度范围内 $\cos\lambda>0$，故这段弧全在 $X>0$ 的开半球内。按 4.1 的球心投射法，沿球心到 $(X,Y,Z)$ 的射线乘 $R/X$，便到达切平面 $X=R$。像点为
+$$
+\left(R,\ R\tan\lambda,\ \frac{3R}{2}\right).
+$$
+因此像是切平面内 $Z=3R/2$、$-\sqrt3 R\le Y\le\sqrt3 R$ 的整条线段，与 4.2 的大圆画直结论一致。
+
+在 Mercator 图上，两端经度为 $\pm\pi/3$，此时 $\tan\varphi=3/4$，$\sec\varphi=5/4$。由命题 5.2，两端像点有不同的横坐标，却都有纵坐标 $a\log 2$。在经度 $0$ 处，$\tan\varphi=3/2$，纬度比两端大；因 $M$ 严格递增，这个像点的纵坐标严格大于 $a\log 2$。它不在两端像点确定的横线上，故三个像点不共线。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 由命题 5.4，方位角为 $\pi/4$ 时，展开图的横、纵增量相等。两坐标从零出发，因而 $\tilde\lambda=M(\varphi)$。由命题 5.2 的反解，射线上每个有限的 $\tilde\lambda\ge0$ 都对应一个 $\varphi<\pi/2$；反过来，当 $\varphi\to\pi/2$ 时，$M(\varphi)\to+\infty$。球面点趋向北极，但展开经度每增加 $2\pi$ 就绕一圈，故圈数无界。
+
+按定义 5.3 和 5.1 的球面度量，
+$$
+R\,d\varphi=\cos(\pi/4)\,ds.
+$$
+所以从赤道到纬度 $\varphi$ 的球面长度为 $\sqrt2 R\varphi$，总长度的极限为 $\pi R/\sqrt2$。完成 $n$ 圈时，纬度 $\varphi_n$ 满足 $M(\varphi_n)=2\pi n$，于是
+$$
+\frac{\pi}{2}-\varphi_n
+=\pi-2\arctan(e^{2\pi n})
+=2\arctan(e^{-2\pi n}).
+$$
+剩余路程为 $\sqrt2 R(\pi/2-\varphi_n)=2\sqrt2 R\arctan(e^{-2\pi n})$。这个长度是到极限点的路程，并不意味着极点处还能定义同一个方位角。
+
+</div>

@@ -34,6 +34,11 @@
       "title": "第四章　图上哪条边删掉，会让电流改道？"
     },
     {
+      "id": "effective-resistance-commute-time",
+      "file": "05_effective_resistance_commute_time.md",
+      "title": "第五章　来回走一趟的平均步数为何由有效电阻决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

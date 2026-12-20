@@ -34,6 +34,11 @@
       "title": "第四章　为什么这张地图上的直线恰好沿着大圆"
     },
     {
+      "id": "mercator-local-conformality",
+      "file": "05_mercator_local_conformality.md",
+      "title": "第五章　让罗盘恒角航线变直，要怎样拉开纬线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

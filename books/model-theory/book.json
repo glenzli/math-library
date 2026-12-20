@@ -34,6 +34,11 @@
       "title": "第四章　什么时候一个可数模型能避开某种元素"
     },
     {
+      "id": "atomic-theory-back-and-forth",
+      "file": "05_atomic_theory_back_and_forth.md",
+      "title": "第五章　什么样的可数模型能从有限片段一步一步拼出同构"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

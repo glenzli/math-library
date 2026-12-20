@@ -34,6 +34,11 @@
       "title": "第四章　为什么预测概率的对数损失能给常数级比较界"
     },
     {
+      "id": "brier-loss-exp-concave-aggregation",
+      "file": "05_brier_loss_exp_concave_aggregation.md",
+      "title": "第五章　不用对数损失，专家集成还能只付一笔初始代价吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

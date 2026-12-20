@@ -10,6 +10,7 @@
 2. [图上点热源如何展开成转移核](02_diffusion_time.md)
 3. [图的一段边界固定后内部怎样达到平衡](03_dirichlet_boundary_energy.md)
 4. [图上哪条边删掉，会让电流改道？](04_resistor_effective_transient.md)
+5. [来回走一趟的平均步数为何由有效电阻决定](05_effective_resistance_commute_time.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -10,6 +10,7 @@
 2. [表面张力如何与重力一起决定液面](02_capillary_interface.md)
 3. [细长圆柱液柱为什么偏爱某些波长](03_plateau_rayleigh_energy.md)
 4. [液滴的边缘为什么停在特定接触角](04_capillary_wetting_contact_line.md)
+5. [有重力的液面为什么离开壁面后会变平](05_small_slope_capillary_gravity.md)
 
 [习题解答](SOLUTIONS.md)
 

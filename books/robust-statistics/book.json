@@ -34,6 +34,11 @@
       "title": "第四章　多维数据的中位数为什么不能逐坐标独立取"
     },
     {
+      "id": "smoothed-geometric-median-descent",
+      "file": "05_smoothed_geometric_median_descent.md",
+      "title": "第五章　让一个点反复向加权中心移动，为什么会收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

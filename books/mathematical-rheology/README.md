@@ -10,6 +10,7 @@
 2. [多次加载的应力怎样按记忆核叠加](02_linear_viscoelastic_superposition.md)
 3. [几个简单弹簧和黏壶怎样留下多段松弛](03_maxwell_spectrum_relaxation.md)
 4. [材料在恒定应力下怎样一点点伸长](04_kelvin_spectrum_creep.md)
+5. [同一材料的两场实验，在变换域里怎样互相校验](05_relaxation_creep_transform_reciprocity.md)
 
 [习题解答](SOLUTIONS.md)
 

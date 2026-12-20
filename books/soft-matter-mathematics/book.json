@@ -34,6 +34,11 @@
       "title": "第四章　液滴的边缘为什么停在特定接触角"
     },
     {
+      "id": "small-slope-capillary-gravity",
+      "file": "05_small_slope_capillary_gravity.md",
+      "title": "第五章　有重力的液面为什么离开壁面后会变平"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -406,3 +406,90 @@ $$
 若 $\beta=1$，则 $e_1$ 严格递增，且 $\alpha\downarrow0$ 时 $e_1(\alpha)\to0$。若某个子列上 $w_j\le M$，其中 $M>0$ 有限，令 $w(\alpha_M)=M$，则该子列上 $\alpha_j\ge\alpha_M$，从而 $E_j/\gamma\ge e_1(\alpha_M)>0$，同样矛盾。因此 $w_j\to+\infty$。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 由命题 5.4，
+$$
+H_0=\frac{b\ell}{\gamma},
+\qquad H_1=H_0e^{-d/\ell}.
+$$
+若 $H_0=0$，就必须有 $b=0$、$H_1=0$；反过来，两点都为零时，任意 $\kappa>0$ 配上 $b=0$ 都符合数据。
+
+若 $H_0\ne0$，令 $r=H_1/H_0$。因为 $d>0$ 且 $\ell>0$，必要条件是 $0<r<1$，即两点同号，且远点的高度绝对值较小。满足这个条件时，唯一可能的参数是
+$$
+\ell=\frac{d}{-\log r},
+\qquad
+\kappa=\frac{\gamma}{\ell^2},
+\qquad
+b=\frac{\gamma H_0}{\ell}.
+$$
+这些参数满足 $\kappa>0$，代回指数解也确实给出两个测值，所以条件充分。小斜率检查用的是壁边最大坡度绝对值 $|H_0|/\ell$，而不只是 $|H_0|$ 小不小。
+
+这一比例和第二章练习 2.1 一样先确定衰减长度。若未测 $\gamma$ 且两点不全为零，仍可由上式确定 $\ell$、$\kappa/\gamma=1/\ell^2$ 和 $b/\gamma=H_0/\ell$，却不能把三个系数的共同倍率分开：三个系数同乘任一正数，液面不变。若两点都为零，则只有 $b=0$ 可确定，$\gamma,\kappa$ 的正值及其比不受约束。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 命题 5.4 给出
+$$
+w(x)=h_{b+\delta}(x)-h_b(x)=\frac{\ell\delta}{\gamma}e^{-x/\ell},
+\qquad w'=-w/\ell.
+$$
+在能量差公式中，$\gamma(w')^2=\kappa w^2$。积分得
+$$
+E_b[h_{b+\delta}]-E_b[h_b]
+=\kappa\left(\frac{\ell\delta}{\gamma}\right)^2\frac{\ell}{2}
+=\frac{\ell\delta^2}{2\gamma}.
+$$
+这里比较的两条曲线用的是同一份真实能量 $E_b$，而不是各用一套壁能。另一方面，第二章练习 2.5 在相同的 $\gamma,\kappa>0$ 下给出 $J(b)=-b^2\ell/(2\gamma)$；其要求的远处趋零由引理 5.3 自动满足。因此
+$$
+J'(b)=-b\ell/\gamma=-h_b(0).
+$$
+壁系数略微增大时，最小能量的一阶变化恰是当前负的壁边高度乘以系数变化；这与在一个固定壁面上改用错误曲线付出的二次代价不同。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 由命题 5.6，$-p_{\mathrm w}/\sqrt{1+p_{\mathrm w}^2}=\sigma$。平方求出大小，再根据原式取符号，得到 $p_{\mathrm w}=-\sigma/\sqrt{1-\sigma^2}$。命题 5.2 则给出 $p_{\mathrm q}=-\sigma$。将差值有理化：
+$$
+|p_{\mathrm w}-p_{\mathrm q}|
+=|\sigma|\left(\frac{1}{\sqrt{1-\sigma^2}}-1\right)
+=\frac{|\sigma|^3}
+{\sqrt{1-\sigma^2}\bigl(1+\sqrt{1-\sigma^2}\bigr)}.
+$$
+当 $|\sigma|\le1/2$ 时，$\sqrt{1-\sigma^2}\ge\sqrt{3}/2>3/4$，所以分母大于 $(3/4)(1+3/4)>1$，所求上界成立。
+
+要让二次模型给出坡度 $p_{\mathrm w}$，须取
+$$
+b=-\gamma p_{\mathrm w}
+=\frac{\gamma\sigma}{\sqrt{1-\sigma^2}}.
+$$
+由于 $b_{\mathrm w}=\gamma\sigma$，两者仅在 $\sigma=0$ 时相等。匹配了一个壁边坡度，并不意味着二次模型用了真实的壁能系数。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 因为没有壁项，能量非负。对任意 $\varepsilon>0$，取
+$$
+h_\varepsilon(x)=
+\begin{cases}
+-\dfrac{s\varepsilon}{2}(1-x/\varepsilon)^2,&0\le x\le\varepsilon,\\
+0,&x>\varepsilon.
+\end{cases}
+$$
+在 $x=\varepsilon$ 处，两段的函数值和导数都接得上，所以 $h_\varepsilon\in\mathcal A$。第一段的导数是 $s(1-x/\varepsilon)$，故 $h_\varepsilon'(0)=s$，且坡度绝对值始终不超过 $|s|$。积分得到
+$$
+E_0[h_\varepsilon]
+=\frac{\gamma s^2\varepsilon}{6}
++\frac{\kappa s^2\varepsilon^3}{40}
+\longrightarrow0\qquad(\varepsilon\to0^+).
+$$
+因此下确界为零。由于 $\kappa>0$ 且准许曲线连续，能量为零只能发生在 $h$ 恒为零时。若 $s=0$，零曲线是唯一极小解；若 $s\ne0$，它不满足约束，下确界不能取到。这与通过壁项使 $s$ 成为自然边界坡度是两个不同的问题。
+
+</div>

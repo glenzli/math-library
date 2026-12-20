@@ -332,3 +332,116 @@ $$
 反过来，若所有不重合的观测都写成 $y+t_i u$，其中 $\|u\|=1$、$t_i>0$，取 $T=\min_{i:x_i\ne y}t_i$。这些观测至少有一个，故 $T>0$。对任意 $0\le t\le T$，点 $y+tu$ 处的每个不重合项都恰好减少 $t$，每个重合项都恰好增加 $t$。因两类观测各占一半，总距离不变。于是 $y+tu$ 都是几何中位数。前面的等号条件又说明，任何不同于 $y$ 的最小点都必须沿这条射线，且离 $y$ 不超过 $T$。所以全部几何中位数恰为线段 $\{y+tu:0\le t\le T\}$。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 在 $x_0=0$ 处，三个权重是 $1/4,1/4,1/5$，其和为 $7/10$。因此
+$$
+x_1=\frac{3/5}{7/10}=\frac67.
+$$
+又有 $F_4(0)=4+4+5=13$，由命题 5.5，
+$$
+F_4(x_1)\le 13-\frac{7}{20}\left(\frac67\right)^2
+=13-\frac9{35}<13.
+$$
+
+对任意 $\varepsilon>0$，命题 5.2 的一阶条件和定理 5.7 证明中的梯度恒等式给出 $x_\varepsilon=T_\varepsilon(x_\varepsilon)$。更新式是三个点的加权平均，权重都为正。点 $3$ 的归一化权重严格介于 $0$ 和 $1$，所以这个平均严格介于 $0$ 和 $3$。另一方面，原目标满足
+$$
+F(x)=2|x|+|x-3|\ge |x|+3,
+$$
+且 $F(0)=3$。因此 $0$ 是唯一几何中位数。定理 5.8 只要求这个最小点唯一，并不要求样本非共线，故 $x_\varepsilon\to0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 由定理 5.7，$k\ge1$ 时，$x_k$ 是样本点的凸组合。更一般地，若 $x=\sum_j\alpha_j a_j\in K$，其中 $\alpha_j\ge0$、$\sum_j\alpha_j=1$，则对每个 $i$，
+$$
+\|x-a_i\|
+=\left\|\sum_j\alpha_j(a_j-a_i)\right\|
+\le \sum_j\alpha_j\|a_j-a_i\|\le D.
+$$
+所以 $W(x_k)\ge n/\sqrt{D^2+\varepsilon^2}$，在 $D=0$ 时也成立。把这个下界代入命题 5.5 的式 (5.1)，从 $k=1$ 加到 $N$，得到
+$$
+\begin{aligned}
+\frac{n}{2\sqrt{D^2+\varepsilon^2}}\sum_{k=1}^N\|x_{k+1}-x_k\|^2
+&\le F_\varepsilon(x_1)-F_\varepsilon(x_{N+1})\\
+&\le F_\varepsilon(x_1)-n\varepsilon.
+\end{aligned}
+$$
+最后一步用到每个平滑距离项都至少为 $\varepsilon$。令 $N\to\infty$ 即得所求不等式。
+
+平方和有限与原数列的和有限是两回事。例如，非负数列 $1/k$ 的平方和收敛，而它自身的和发散。这并不是说本题迭代的总路程一定无穷，只是说平方和估计本身不足以证明总路程有限。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 由命题 5.5 证明中的配方恒等式，$Q_\varepsilon(\cdot\mid x)$ 在任一点与其最小值之差，等于该点到 $b$ 的平方距离乘以 $W(x)/2$。因为 $y-b=(1-\lambda)(x-b)$，
+$$
+\begin{aligned}
+F_\varepsilon(x)-F_\varepsilon(y)
+&\ge Q_\varepsilon(x\mid x)-Q_\varepsilon(y\mid x)\\
+&=\frac{W(x)}2\bigl[1-(1-\lambda)^2\bigr]\|x-b\|^2\\
+&=\frac{W(x)}2\lambda(2-\lambda)\|x-b\|^2.
+\end{aligned}
+$$
+第一行用到上界在 $x$ 处贴住目标，在 $y$ 处不低于目标。若 $0<\lambda<2$ 且 $x\ne b$，最后一行严格为正。
+
+取一维的单个样本 $a_1=0$，令 $\varepsilon=1$、$x=1$。则 $b=0$、$y=1-\lambda$。当 $\lambda=2$ 时，$y=-1$，位置变了，但 $F_1(y)=F_1(x)=\sqrt2$。当 $\lambda>2$ 时，$|y|>1$，所以 $F_1(y)>\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 由命题 5.2 的一阶条件及定理 5.7 证明中的梯度恒等式，$x_\varepsilon=T_\varepsilon(x_\varepsilon)$。定理 5.7 还给出 $x_\varepsilon\in K$。样本凸包 $K$ 是有界的，样本点只有有限个，因此各个 $\|x_\varepsilon-a_i\|$ 有一个不随 $\varepsilon$ 变化的共同上界。于是
+$$
+b_{i,\varepsilon}=\varepsilon w_i(x_\varepsilon)
+=\frac{1}{\sqrt{1+\|x_\varepsilon-a_i\|^2/\varepsilon^2}}
+\longrightarrow 1
+\qquad(\varepsilon\to+\infty).
+$$
+更新式的分子和分母同乘 $\varepsilon$ 不改变比值，所以
+$$
+x_\varepsilon=\frac{\sum_{i=1}^n b_{i,\varepsilon}a_i}
+{\sum_{i=1}^n b_{i,\varepsilon}}
+\longrightarrow \frac{\sum_{i=1}^n a_i}{n}.
+$$
+这里分母趋于正数 $n$，可以对比值取极限。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 将原目标分为两对：
+$$
+F(x)=(|x|+|x-1|)+(|x|+|x-3|).
+$$
+这两对分别至少为 $1$ 和 $3$，由一维三角不等式的等号条件，分别在 $[0,1]$ 和 $[0,3]$ 取到各自的下界。所以最小值是 $4$，全体几何中位数恰为 $[0,1]$。
+
+固定 $0<t<1$。由命题 5.2 的梯度公式，
+$$
+F_\varepsilon'(t)=
+\frac{2t}{\sqrt{t^2+\varepsilon^2}}
+-\frac{1-t}{\sqrt{(1-t)^2+\varepsilon^2}}
+-\frac{3-t}{\sqrt{(3-t)^2+\varepsilon^2}}.
+$$
+对任意固定的 $r>0$，有理化给出
+$$
+\frac{1-r/\sqrt{r^2+\varepsilon^2}}{\varepsilon^2}
+=\frac{1}{\sqrt{r^2+\varepsilon^2}\bigl(\sqrt{r^2+\varepsilon^2}+r\bigr)}
+\longrightarrow \frac{1}{2r^2}.
+$$
+在导数式中，三个分式趋向的常数相消。由此得到
+$$
+\frac{F_\varepsilon'(t)}{\varepsilon^2}\longrightarrow \frac12 h(t),
+\qquad
+h(t)=\frac1{(1-t)^2}+\frac1{(3-t)^2}-\frac2{t^2}.
+$$
+$h$ 在 $(0,1)$ 上连续，三个加项都严格递增；它在 $t\downarrow0$ 时趋于 $-\infty$，在 $t\uparrow1$ 时趋于 $+\infty$。所以方程 $h(\xi)=0$ 在 $(0,1)$ 内恰有一个解。由于 $h(1/2)=4+4/25-8<0$，这个解满足 $\xi>1/2$。
+
+任取 $0<u<\xi<v<1$，则 $h(u)<0<h(v)$。由上述极限，当 $\varepsilon$ 足够小时，$F_\varepsilon'(u)<0<F_\varepsilon'(v)$。导数连续，故在 $(u,v)$ 内有一个零点；由命题 5.2，该零点就是唯一平滑最小点 $x_\varepsilon$。因为 $u,v$ 可以从两侧任意靠近 $\xi$，所以 $x_\varepsilon\to\xi$。这个样本的平滑极限不是几何中位数区间的中点。
+
+</div>

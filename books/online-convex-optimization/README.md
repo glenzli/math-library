@@ -10,6 +10,7 @@
 2. [多个预测意见怎样用乘法重分权重](02_regret_multiplicative_weights.md)
 3. [每轮损失有曲率时后悔量为何只按对数增长](03_logarithmic_regret_strong_convex.md)
 4. [为什么预测概率的对数损失能给常数级比较界](04_expert_mixability_log_loss.md)
+5. [不用对数损失，专家集成还能只付一笔初始代价吗](05_brier_loss_exp_concave_aggregation.md)
 
 [习题解答](SOLUTIONS.md)
 
