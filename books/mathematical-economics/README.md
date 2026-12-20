@@ -9,6 +9,7 @@
 1. [交换经济中的预算线与角点解](01_mathematical_economics_foundations.md)
 2. [两人两物品的交换均衡](02_exchange_equilibrium_two_goods.md)
 3. [看不见价格时如何判断还能不能改进](03_welfare_exchange.md)
+4. [两种商品的价格怎样一步步靠近均衡](04_tatonnement_two_goods.md)
 
 [习题解答](SOLUTIONS.md)
 

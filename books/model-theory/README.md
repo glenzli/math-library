@@ -9,6 +9,7 @@
 1. [模型论的对象与第一个例子](01_introduction_to_model_theory.md)
 2. [Tarski–Vaught 判据的量词见证](02_tarski_vaught_with_examples.md)
 3. [每次只满足有限条件为何能得到一个模型](03_compactness_order_extension.md)
+4. [什么时候一个可数模型能避开某种元素](04_type_omission_countable_henkin.md)
 
 [习题解答](SOLUTIONS.md)
 

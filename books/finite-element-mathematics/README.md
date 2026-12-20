@@ -9,6 +9,7 @@
 1. [有限元数学的对象与第一个例子](01_introduction_to_finite_element_mathematics.md)
 2. [一维有限元单元矩阵与组装](02_linear_fem_local_assembly.md)
 3. [能量误差和平均平方误差为何有两种量级](03_duality_fem_error.md)
+4. [网格缩一半，显式扩散时间步该缩多少](04_courant_element_diffusion.md)
 
 [习题解答](SOLUTIONS.md)
 

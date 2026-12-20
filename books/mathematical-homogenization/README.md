@@ -7,6 +7,8 @@
 ## 正文
 
 1. [一维层状介质及有效系数](01_mathematical_homogenization_foundations.md)
+2. [二维分层介质为何出现各向异性](02_layered_periodic_steady_conduction.md)
+3. [周期电阻网怎样从微观电流算出宏观导率](03_periodic_discrete_cell_corrector.md)
 
 [习题解答](SOLUTIONS.md)
 

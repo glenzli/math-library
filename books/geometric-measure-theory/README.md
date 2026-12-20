@@ -7,6 +7,8 @@
 ## 正文
 
 1. [覆盖尺度与 Hausdorff 测度](01_geometric_measure_theory_foundations.md)
+2. [Cantor 集与质量分布法](02_mass_distribution_on_the_cantor_set.md)
+3. [一条弯曲的线怎样用小区间量长度](03_lipschitz_arcs_hausdorff_length.md)
 
 [习题解答](SOLUTIONS.md)
 

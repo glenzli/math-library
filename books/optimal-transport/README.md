@@ -7,6 +7,8 @@
 ## 正文
 
 1. [有限空间的传输计划与边缘分布](01_optimal_transport_foundations.md)
+2. [直线上有限分布的单调搬运](02_transport_on_the_real_line.md)
+3. [两次最优搬运能否拼成一次搬运](03_finite_transport_gluing_metric.md)
 
 [习题解答](SOLUTIONS.md)
 

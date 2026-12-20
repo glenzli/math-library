@@ -9,6 +9,7 @@
 1. [黎曼曲面的对象与第一个例子](01_introduction_to_riemann_surfaces.md)
 2. [幂映射的局部坐标与分歧](02_branching_of_the_power_map.md)
 3. [分歧点为什么会改变曲面的欧拉数](03_riemann_hurwitz_count.md)
+4. [怎样从零点和极点读出亚纯函数的次数](04_meromorphic_functions_local_orders.md)
 
 [习题解答](SOLUTIONS.md)
 

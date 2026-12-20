@@ -273,3 +273,103 @@ $$
 令 $n\to\infty$，得到 $\mathbb P(Y\le M)=0$。由于 $Y$ 有限的事件是这些事件的可数并，$Y=+\infty$ 几乎必然成立。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 在 $A$ 上，$p(u,v)=u+v$。由定理 4.4，留点强度测度为
+$$
+\mu_R(A)=6\int_0^1\int_0^{1-u}(u+v)\,dv\,du
+=6\int_0^1\frac{1-u^2}{2}\,du=2.
+$$
+三角形 $A$ 的面积为 $1/2$，故 $\mu_D(A)=6/2-2=1$。另半块 $B$ 上的 $p$ 恒等于 $1$，所以 $\mu_R(B)=3$，$\mu_D(B)=0$。因此四个计数相互独立，依次服从
+$$
+\operatorname{Pois}(2),\quad \operatorname{Pois}(1),\quad
+\operatorname{Pois}(3),\quad \operatorname{Pois}(0).
+$$
+由于 $D(B)=0$ 几乎必然，$D(W)=D(A)$。所求概率为
+$$
+e^{-2}(1-e^{-3})e^{-1}=e^{-3}(1-e^{-3}).
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 记 $\rho(C)=\int_C p\,d\mu$，$M=\rho(W)>0$。由定理 4.4，$R(A)$ 和 $R(W\setminus A)$ 是独立泊松计数。恰有一个留点且它在 $A$ 内，等价于这两个计数分别是 $1$ 和 $0$。故
+$$
+\Pr(X\in A\mid R(W)=1)
+=\frac{\rho(A)e^{-\rho(A)}e^{-\rho(W\setminus A)}}{Me^{-M}}
+=\frac{\int_A p\,d\mu}{\int_W p\,d\mu}.
+$$
+因为 $0<M\le\mu(W)<\infty$，可以令 $c=M/\mu(W)$。若 $p=c$ 在 $W$ 内 $\mu$ 几乎处处成立，上式就是 $\mu(A)/\mu(W)$。反过来，若两者对所有 $A$ 都相等，则每个 Borel 集 $A\subseteq W$ 都满足 $\int_A(p-c)\,d\mu=0$。取 $A=\{x\in W:p(x)\ge c+1/n\}$，可知这个集合的测度为零；取 $A=\{x\in W:p(x)\le c-1/n\}$ 也一样。对正整数 $n$ 取并，得到 $\mu(\{x\in W:p(x)\ne c\})=0$。所以充要条件是 $p$ 在 $W$ 内对 $\mu$ 几乎处处为常数；由 $M>0$，这个常数为正。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 写 $S_f=\sum_{x\in\Phi\cap W}f(x)$。按定义 4.2，给定原图后是有限次独立的伯努利抽签，因此
+$$
+\mathbb E[R(W)\mid\Phi]=S_p,\qquad
+\mathbb E[D(W)\mid\Phi]=S_{1-p},\qquad
+\operatorname{Var}(R(W)\mid\Phi)=S_{p(1-p)}.
+$$
+给定原图时，$D(W)=\Phi(W)-R(W)$，所以
+$$
+\operatorname{Cov}(R(W),D(W)\mid\Phi)=-S_{p(1-p)}.
+$$
+只要窗口内有一个点的保留概率严格介于 $0$ 与 $1$ 之间，这个条件协方差就是负的。
+
+这里 $W$ 有界，原图均匀且单位面积强度为 $\lambda$，所用的权重都是确定性的有界 Borel 函数。若 $\lambda=0$，计数都为零；以下取 $\lambda>0$。命题 3.4 的均值公式 $\mathbb E[S_f]=\lambda\int_W f(x)\,dx$ 和命题 3.5 的方差公式 $\operatorname{Var}(S_f)=\lambda\int_W f(x)^2\,dx$ 都适用。条件协方差的期望为 $-\lambda\int_W p(x)(1-p(x))\,dx$。又因为 $S_p+S_{1-p}=S_1$，两个条件均值的协方差为
+$$
+\begin{aligned}
+\operatorname{Cov}(S_p,S_{1-p})
+&=\frac{\operatorname{Var}(S_1)-\operatorname{Var}(S_p)
+-\operatorname{Var}(S_{1-p})}{2}\\
+&=\frac{\lambda}{2}\int_W\big(1-p(x)^2-(1-p(x))^2\big)\,dx\\
+&=\lambda\int_W p(x)(1-p(x))\,dx .
+\end{aligned}
+$$
+两个计数都由平方可积的 $\Phi(W)$ 控制。全协方差公式把无条件协方差写成条件协方差的期望，加上两个条件均值的协方差，因此这两项正好抵消。零协方差本身不推出独立；这里的独立性由定理 4.4 给出。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 给定原图，一个位于 $x$ 的点进入三类的概率依次为
+$$
+r_1(x)=1-p(x),\qquad r_2(x)=p(x)(1-q(x)),\qquad
+r_3(x)=p(x)q(x).
+$$
+三项之和为 $1$。记三张图为 $Z_1,Z_2,Z_3$。取 $W$ 中任意有限组互不相交的 Borel 集 $C_i$，给计数 $Z_j(C_i)$ 配上变量 $z_{ij}\in[0,1]$。给定原图，位于 $C_i$ 的一个点的平均因子为 $h(x)=\sum_{j=1}^3 r_j(x)z_{ij}$。不同点使用独立随机数，故各点的因子相乘。因为 $\mu(W)<\infty$，可以对 $\bigcup_i C_i$ 用引理 4.3。联合生成函数为
+$$
+\exp\!\left(\sum_i\int_{C_i}(h(x)-1)\,d\mu(x)\right)
+=\prod_i\prod_{j=1}^3
+\exp\!\left((z_{ij}-1)\int_{C_i}r_j(x)\,d\mu(x)\right).
+$$
+由式 (4.2) 和生成函数的唯一性，这些计数相互独立，且各自是参数为 $\int_{C_i}r_j\,d\mu$ 的泊松计数。这既验证了三张图各自的泊松性质，也给出了它们的强度测度：第 $j$ 张图在 $C\subseteq W$ 上的强度测度是 $\int_C r_j\,d\mu$。
+
+为检验整张图的独立性，把三边任意有限组计数所用的区域细分成公共的不相交小块，如定理 4.4 的证明。每边的计数向量由本方的小块计数决定，于是三个向量相互独立。对三个有限计数事件族逐一用 $\pi$–$\lambda$ 定理延伸，得到三张图生成的 $\sigma$ 代数相互独立。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 固定硬币结果时，原图的分布不变，保留函数确定，定理 4.4 适用。无论硬币是哪一面，留点和删点在全窗的强度测度都是
+$$
+\frac{3a}{4}+\frac{a}{4}=a.
+$$
+因此在两个条件下，$R(W)$ 和 $D(W)$ 的联合分布都是两个独立的 $\operatorname{Pois}(a)$ 分布的乘积。不再给定硬币结果时，混合的是同一个联合分布。所以对任意非负整数 $r,d$，
+$$
+\Pr(R(W)=r,\ D(W)=d)=e^{-2a}\frac{a^{r+d}}{r!\,d!}.
+$$
+
+区域计数却不同。正面时，$R(A),R(B),D(A)$ 的条件均值依次是 $3a/4,a/4,a/4$；反面时依次是 $a/4,3a/4,3a/4$。每种结果下这三个计数都相互独立，仍由定理 4.4 保证。因此，无论取 $Y=R(B)$ 还是 $Y=D(A)$，两种结果下 $R(A)Y$ 的条件期望都为 $3a^2/16$。而 $R(A)$ 与 $Y$ 的无条件均值都为 $a/2$。两种情形的无条件协方差都是
+$$
+\operatorname{Cov}(R(A),Y)=\frac{3a^2}{16}-\frac{a^2}{4}
+=-\frac{a^2}{16}.
+$$
+取 $Y=R(B)$，说明不相交区域的留点计数不独立，故 $R$ 不是泊松过程。取 $Y=D(A)$，说明两张图的计数不独立，故 $R,D$ 作为过程也不独立。两个总数的联合分布没有记录下硬币把探测机会偏向了哪一边。
+
+</div>

@@ -7,6 +7,8 @@
 ## 正文
 
 1. [方格上的独立边与连通概率](01_percolation_theory_foundations.md)
+2. [有限矩形的开路与对偶闭路](02_crossing_duality_on_finite_grids.md)
+3. [什么时候局部连接多也长不成无限簇](03_bond_cluster_branching_bound.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -9,6 +9,7 @@
 1. [热量守恒和图连通性怎样控制平衡](01_introduction_to_graph_diffusion_mathematics.md)
 2. [图上点热源如何展开成转移核](02_diffusion_time.md)
 3. [图的一段边界固定后内部怎样达到平衡](03_dirichlet_boundary_energy.md)
+4. [图上哪条边删掉，会让电流改道？](04_resistor_effective_transient.md)
 
 [习题解答](SOLUTIONS.md)
 

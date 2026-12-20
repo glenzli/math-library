@@ -29,6 +29,11 @@
       "title": "第三章　分歧点为什么会改变曲面的欧拉数"
     },
     {
+      "id": "meromorphic-functions-local-orders",
+      "file": "04_meromorphic_functions_local_orders.md",
+      "title": "第四章　怎样从零点和极点读出亚纯函数的次数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

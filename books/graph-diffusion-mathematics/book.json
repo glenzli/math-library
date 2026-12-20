@@ -29,6 +29,11 @@
       "title": "第三章　图的一段边界固定后内部怎样达到平衡"
     },
     {
+      "id": "resistor-effective-transient",
+      "file": "04_resistor_effective_transient.md",
+      "title": "第四章　图上哪条边删掉，会让电流改道？"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

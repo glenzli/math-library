@@ -29,6 +29,11 @@
       "title": "第三章　禁词系统怎样用有限矩阵计数"
     },
     {
+      "id": "primitive-transition-shifts",
+      "file": "04_primitive_transition_shifts.md",
+      "title": "第四章　怎样从禁词的转移图看出混合"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

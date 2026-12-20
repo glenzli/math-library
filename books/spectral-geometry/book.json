@@ -19,6 +19,16 @@
       "title": "第一章　圆与区间上的 Laplace 谱"
     },
     {
+      "id": "heat-traces-for-one-dimensional-spectra",
+      "file": "02_heat_traces_for_one_dimensional_spectra.md",
+      "title": "第二章　区间和圆的热迹"
+    },
+    {
+      "id": "rectangle-spectral-product",
+      "file": "03_rectangle_spectral_product.md",
+      "title": "第三章　矩形的两条边怎样共同决定鼓面振动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

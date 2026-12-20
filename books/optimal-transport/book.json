@@ -19,6 +19,16 @@
       "title": "第一章　有限空间的传输计划与边缘分布"
     },
     {
+      "id": "transport-on-the-real-line",
+      "file": "02_transport_on_the_real_line.md",
+      "title": "第二章　直线上有限分布的单调搬运"
+    },
+    {
+      "id": "finite-transport-gluing-metric",
+      "file": "03_finite_transport_gluing_metric.md",
+      "title": "第三章　两次最优搬运能否拼成一次搬运"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

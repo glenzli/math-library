@@ -19,6 +19,16 @@
       "title": "第一章　多边形的转角与离散曲率"
     },
     {
+      "id": "polygonal-curvature-approximation",
+      "file": "02_polygonal_curvature_approximation.md",
+      "title": "第二章　圆弧多边形逼近与曲率"
+    },
+    {
+      "id": "triangulated-angle-defect",
+      "file": "03_triangulated_angle_defect.md",
+      "title": "第三章　三角网格上曲率为何集中在顶点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

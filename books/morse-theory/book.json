@@ -19,6 +19,16 @@
       "title": "第一章　从临界点的 Hessian 到 Morse 指标"
     },
     {
+      "id": "local-morse-lemma-in-dimension-one",
+      "file": "02_local_morse_lemma_in_dimension_one.md",
+      "title": "第二章　一维 Morse 引理"
+    },
+    {
+      "id": "morse-lemma-local-splitting",
+      "file": "03_morse_lemma_local_splitting.md",
+      "title": "第三章　多变量临界点怎样拆成独立平方项"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

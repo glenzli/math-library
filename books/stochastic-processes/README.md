@@ -7,6 +7,8 @@
 ## 正文
 
 1. [有限马尔可夫链与转移算子](01_stochastic_processes_foundations.md)
+2. [吸收链与首次到达时间](02_absorption_and_hitting_times.md)
+3. [分布为何忘掉了马尔可夫链的起点](03_finite_chain_uniform_contraction.md)
 
 [习题解答](SOLUTIONS.md)
 

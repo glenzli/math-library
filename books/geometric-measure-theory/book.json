@@ -19,6 +19,16 @@
       "title": "第一章　覆盖尺度与 Hausdorff 测度"
     },
     {
+      "id": "mass-distribution-on-the-cantor-set",
+      "file": "02_mass_distribution_on_the_cantor_set.md",
+      "title": "第二章　Cantor 集与质量分布法"
+    },
+    {
+      "id": "lipschitz-arcs-hausdorff-length",
+      "file": "03_lipschitz_arcs_hausdorff_length.md",
+      "title": "第三章　一条弯曲的线怎样用小区间量长度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

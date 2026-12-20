@@ -108,3 +108,232 @@ $$
 由定理 1.11，右边正是 $P^{1/2}$，故 $P^{1/2}\in\mathcal A$。
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 题解。** 由式 (2.1)，$\operatorname{Tr}(P_{e_1}A)=e_1^*Ae_1=a_{11}$。而 $\operatorname{Tr}((I_n/n)A)=\operatorname{Tr}(A)/n$。因此由命题 2.1，两个迹表示矩阵分别是 $P_{e_1}$ 和 $I_n/n$。
+
+这两个矩阵都自伴，二次型分别为 $|e_1^*x|^2$ 和 $x^*x/n$，迹都为一。由命题 2.3，它们是密度矩阵，两个泛函都是态。$P_{e_1}$ 的秩为一，$I_n/n$ 的秩为 $n\ge 2$，故由命题 2.7，$\varphi$ 是纯态，$\psi$ 是混合态。由 $I_n=\sum_{j=1}^n P_{e_j}$ 得
+$$
+\psi=\frac1n\sum_{j=1}^n \varphi_{P_{e_j}},
+$$
+其中每个 $\varphi_{P_{e_j}}$ 都是纯态。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 题解。** 由命题 2.1，迹表示矩阵是
+$$
+R=\begin{pmatrix}p&\overline z\\ z&1-p\end{pmatrix}.
+$$
+它总是自伴且迹为一。由命题 2.3，只需判断 $R$ 何时半正定。用 $e_1,e_2$ 检验二次型，得到必要条件 $0\le p\le 1$。
+
+若 $p=0$ 且 $R\ge 0$，则 $e_1^*Re_1=0$，由式 (2.2) 得 $Re_1=0$，所以 $z=0$。若 $p=1$，用 $e_2$ 同样得到 $z=0$。反过来，在这两个端点取 $z=0$，矩阵分别为 $P_{e_2}$ 和 $P_{e_1}$，都是密度矩阵。
+
+若 $0<p<1$，对任意 $x,y\in\mathbb C$，配方得到
+$$
+\begin{pmatrix}\overline x&\overline y\end{pmatrix}
+R\begin{pmatrix}x\\y\end{pmatrix}
+=p\left|x+\frac{\overline z}{p}y\right|^2+
+\left(1-p-\frac{|z|^2}{p}\right)|y|^2.
+$$
+若第二项的系数非负，则整个二次型非负；若该系数为负，取 $y=1$、$x=-\overline z/p$，便得到负值。因此，包括两个端点在内，成为态的充要条件是
+$$
+0\le p\le 1,\qquad |z|^2\le p(1-p).
+$$
+在这些参数中，$R$ 不可能为零，因为它的迹为一。二阶非零矩阵秩为一当且仅当行列式为零。这里 $\det R=p(1-p)-|z|^2$，故由命题 2.7，纯态恰好对应 $|z|^2=p(1-p)$，包括上述两个端点。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 题解。** 设 $R$ 是 $\varphi$ 的密度矩阵。由命题 2.3 和式 (2.1)，对任意单位向量 $w$ 有 $\varphi(P_w)=w^*Rw$，所以 $R_{jj}=d_j$。又因为 $R_{ji}=\overline{R_{ij}}$，对每个 $i<j$ 展开两个二次型可得
+$$
+\begin{aligned}
+r_{ij}
+&=\tfrac12(d_i+d_j+R_{ij}+R_{ji})
+=\tfrac12(d_i+d_j)+\operatorname{Re}R_{ij},\\
+s_{ij}
+&=\tfrac12(d_i+d_j+\mathrm{i}R_{ij}-\mathrm{i}R_{ji})
+=\tfrac12(d_i+d_j)-\operatorname{Im}R_{ij}.
+\end{aligned}
+$$
+因此
+$$
+R_{ij}=r_{ij}-\frac{d_i+d_j}{2}
++\mathrm{i}\left(\frac{d_i+d_j}{2}-s_{ij}\right)
+\qquad (i<j).
+$$
+下三角的条目由 $R_{ji}=\overline{R_{ij}}$ 确定。一阶情形没有非对角条目，只需 $R_{11}=d_1$。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 题解。** 由本章所引的有限维谱定理，取 $H$ 的标准正交特征基 $w_1,\ldots,w_n$，对应特征值为 $\mu_1,\ldots,\mu_n$。给定一个态 $\varphi$，设其密度矩阵为 $R$。由命题 2.3 和式 (2.1)，
+$$
+\alpha_j=\varphi(P_{w_j})=w_j^*Rw_j\ge 0,\qquad
+\sum_j\alpha_j=\varphi(I_n)=1.
+$$
+因此 $\varphi(H)=\sum_j\mu_j\alpha_j\le m$。取任一满足 $Hu=mu$ 的单位向量 $u$，则由命题 2.7 和式 (2.1)，纯态 $\varphi_{P_u}$ 在 $H$ 上取值 $u^*Hu=m$，所以上界确实取得。
+
+记 $V_m=\ker(H-mI_n)$。因为
+$$
+m-\varphi(H)=\sum_j(m-\mu_j)\alpha_j,
+$$
+等号成立当且仅当 $\alpha_j=0$ 对所有 $\mu_j<m$ 的下标成立。由式 (2.2)，这等价于 $Rw_j=0$ 对这些下标成立，也就是 $R$ 在 $V_m^\perp$ 上为零。由 $R=R^*$，这又等价于 $R$ 的像包含在 $V_m$ 中：对任意 $v\in V_m^\perp$ 和 $x\in\mathbb C^n$，有 $v^*Rx=(Rv)^*x$，所以一边恒为零正好等价于另一边恒为零。
+
+若 $V_m=\mathbb C u$，其中 $u$ 为单位向量，则达到最大值的密度矩阵在 $u^\perp$ 上为零，并把 $u$ 送到 $u$ 的标量倍数，故为 $P_u$ 的标量倍数。迹一迫使这个倍数为一。因此唯一取得最大值的态是 $A\mapsto u^*Au$。若 $H=mI_n$，则 $V_m=\mathbb C^n$，每个态都取得最大值。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 题解。** 整体相位不影响投影，因为 $P_{\eta u}=|\eta|^2P_u=P_u$ 对每个 $|\eta|=1$ 成立。反过来，两个单位向量若给出同一投影，就张成同一条直线，因此只差整体相位。
+
+（1）若 $u^*v=0$，将分解等式分别作用在 $u,v$ 上，得到 $D_pu=tu$、$D_pv=(1-t)v$。当 $p\ne 1/2$ 时，两个特征值互异，各自的特征空间就是 $\mathbb C e_1$ 和 $\mathbb C e_2$。因此忽略次序和相位后，唯一的分解是
+$$
+D_p=pP_{e_1}+(1-p)P_{e_2}.
+$$
+当 $p=1/2$ 时，$D_pu=tu$ 迫使 $t=1/2$；反过来，任一标准正交基 $u,v$ 都满足 $P_u+P_v=I_2$，因而给出等权分解。
+
+（2）当 $p=1/2$ 时，等权分解要求 $P_v=I_2-P_u$。作用在 $u$ 上得到 $P_vu=0$，也就是 $v^*u=0$。因此恰好还是第（1）问中的标准正交基分解。
+
+现在设 $p\ne 1/2$。写
+$$
+P_u=\begin{pmatrix}r&c\\\overline c&1-r\end{pmatrix},
+$$
+其中 $r=|u_1|^2$、$c=u_1\overline{u_2}$，故 $|c|^2=r(1-r)$。由 $P_v=2D_p-P_u$ 和 $P_v$ 的秩为一，
+$$
+0=\det P_v
+=(2p-r)(1-2p+r)-r(1-r)
+=(4p-2)(r-p).
+$$
+所以 $r=p$。由于 $0<p<1$，可以调整整体相位，使 $u$ 的第一坐标为正实数。这时对某个 $\theta\in\mathbb R$，
+$$
+u=\begin{pmatrix}\sqrt p\\ e^{\mathrm{i}\theta}\sqrt{1-p}\end{pmatrix}.
+$$
+$P_v=2D_p-P_u$ 保持这两个对角元，只反转非对角元的符号。因此可取
+$$
+v=\begin{pmatrix}\sqrt p\\ -e^{\mathrm{i}\theta}\sqrt{1-p}\end{pmatrix}.
+$$
+反过来，这两个向量对任意 $\theta$ 都是单位向量，且两个投影的平均正是 $D_p$。它们的内积为 $2p-1\ne 0$。第一坐标固定为正实数后，向量的整体相位已确定，交换两项恰好把 $\theta$ 改变 $\pi$；所以在不计次序时，这些分解由 $\theta$ 模 $\pi$ 分类。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** $\Phi$ 有一个 Kraus 矩阵 $J^*\in M_{2,3}$。由定理 3.6，它完全正，且对 $A=[a_{ij}]\in M_2$，
+$$
+\Phi^\vee(A)=JAJ^*=\begin{pmatrix}
+a_{11}&a_{12}&0\\
+a_{21}&a_{22}&0\\
+0&0&0
+\end{pmatrix}.
+$$
+因此 $\Phi^\vee(I_2)=\operatorname{diag}(1,1,0)\ne I_3$，由命题 3.2，$\Phi$ 不保持迹。
+
+令 $B:\mathbb C^3\to\mathbb C^2$ 为 $B(x_1,x_2,x_3)=(x_3,0)$。则 $BXB^*=x_{33}E_{11}^{(2)}$，所以 $\Psi$ 的两个 Kraus 矩阵为 $J^*$ 和 $B$。由 $JJ^*+B^*B=I_3$，定理 3.6 给出 $\Psi$ 是信道，且
+$$
+\Psi^\vee(A)=JAJ^*+B^*AB
+=\begin{pmatrix}
+a_{11}&a_{12}&0\\
+a_{21}&a_{22}&0\\
+0&0&a_{11}
+\end{pmatrix}.
+$$
+取输入密度矩阵 $E_{33}^{(3)}$。$\Phi$ 将它送到零矩阵，丢掉了全部的迹；$\Psi$ 将它送到 $E_{11}^{(2)}$，把第三格的权重转到了输出的第一格。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 对任意 $X\in M_n$、$A\in M_d$，两次使用式（3.1）得到
+$$
+\operatorname{Tr}_d(\Psi(\Phi(X))A)
+=\operatorname{Tr}_m(\Phi(X)\Psi^\vee(A))
+=\operatorname{Tr}_n(X\Phi^\vee(\Psi^\vee(A))).
+$$
+命题 3.2 的唯一性给出 $(\Psi\circ\Phi)^\vee=\Phi^\vee\circ\Psi^\vee$。
+
+在例 3.10 中，$\Phi_p^\vee(E_{11})=E_{11}+pE_{22}$，$\Phi_p^\vee(E_{22})=(1-p)E_{22}$。因此
+$$
+\Phi_p^\vee\bigl(\Phi_q^\vee(E_{11})\bigr)
+=E_{11}+\bigl[p+q(1-p)\bigr]E_{22}.
+$$
+令 $r=p+q-pq$，则 $1-r=(1-p)(1-q)$，故 $r\in[0,1]$。复合对偶保单位，所以它在 $E_{22}=I_2-E_{11}$ 上的值为 $(1-r)E_{22}$。在 $E_{12}$ 和 $E_{21}$ 上，复合对偶乘以 $\sqrt{1-p}\sqrt{1-q}=\sqrt{1-r}$。于是它和 $\Phi_r^\vee$ 在四个矩阵单位上都相同。由式（3.1）及迹配对的非退化性，对偶相同的两个正向映射也相同。这个 $r$ 由 $E_{11}$ 拉回后的右下元唯一确定。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 映射 $X\mapsto\operatorname{Tr}_2(X)I_2/2$ 是正的，因为半正定矩阵的迹非负；它也保持迹，因为 $\operatorname{Tr}_2(I_2/2)=1$。转置由例 3.4 具有这两个性质，因此它们以 $1-t,t$ 为权重的组合也正且迹保持。
+
+记 $F(e_a\otimes e_b)=e_b\otimes e_a$。由 $\operatorname{Tr}_2(E_{ab})=\delta_{ab}$ 和例 3.4 的计算，
+$$
+C_{L_t}=\frac{1-t}{2}I_4+tF.
+$$
+$F$ 在 $e_1\otimes e_1$、$e_2\otimes e_2$ 和 $(e_1\otimes e_2+e_2\otimes e_1)/\sqrt 2$ 上取特征值 $1$，在 $(e_1\otimes e_2-e_2\otimes e_1)/\sqrt 2$ 上取特征值 $-1$。这四个向量构成正交归一基。因此 $C_{L_t}$ 的特征值为三个 $(1+t)/2$ 和一个 $(1-3t)/2$。由定理 3.6，$L_t$ 成为信道恰当 $0\le t\le 1/3$。由命题 3.8，最小环境维数在 $0\le t<1/3$ 时为四，在 $t=1/3$ 时为三。
+
+当 $t=1/3$ 时，三个正特征值都为 $2/3$。按定理 3.6 的构造，把相应的单位特征向量乘以 $\sqrt{2/3}$，再按列还原为矩阵，得到
+$$
+\sqrt{\frac23}E_{11},\qquad
+\sqrt{\frac23}E_{22},\qquad
+\frac{E_{12}+E_{21}}{\sqrt 3}.
+$$
+它们给出的 Choi 矩阵正是 $C_{L_{1/3}}$，所以给出所求的三项表示。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 由 $\operatorname{Tr}_m(\sigma)=1$，$R_\sigma$ 保持迹。它的 Choi 矩阵为
+$$
+C_{R_\sigma}=\sum_{a,b} E_{ab}\otimes\operatorname{Tr}_n(E_{ab})\sigma
+=I_n\otimes\sigma.
+$$
+这是以 $\sigma$ 为对角块的半正定矩阵。由定理 3.6，$R_\sigma$ 完全正。记 $s=\operatorname{rank}\sigma$，则 $C_{R_\sigma}$ 的秩是 $ns$，故命题 3.8 给出的最小环境维数是 $ns$。另一方面，
+$$
+\operatorname{Tr}_m(R_\sigma(X)A)
+=\operatorname{Tr}_n(X)\operatorname{Tr}_m(\sigma A),
+$$
+所以由式（3.1）及其唯一性，$R_\sigma^\vee(A)=\operatorname{Tr}_m(\sigma A)I_n$。
+
+写 $\sigma=\sum_{\alpha=1}^s\lambda_\alpha u_\alpha u_\alpha^*$，其中 $u_\alpha$ 正交归一，$\lambda_\alpha>0$ 且 $\sum_\alpha\lambda_\alpha=1$。取 $K_{\alpha i}=\sqrt{\lambda_\alpha}\,u_\alpha e_i^*$，其中 $1\le i\le n$。则
+$$
+\sum_{\alpha,i}K_{\alpha i}XK_{\alpha i}^*
+=\sum_{\alpha,i}\lambda_\alpha x_{ii}u_\alpha u_\alpha^*
+=R_\sigma(X),
+\qquad
+\sum_{\alpha,i}K_{\alpha i}^*K_{\alpha i}=I_n.
+$$
+在 $\mathbb C^{ns}$ 中取按 $(\alpha,i)$ 编号的正交归一基 $f_{\alpha i}$。依命题 3.8，所求等距映射为
+$$
+Vx=\sum_{\alpha,i}\sqrt{\lambda_\alpha}(e_i^*x)\,u_\alpha\otimes f_{\alpha i}.
+$$
+它满足 $V^*V=I_n$，且取环境部分迹后恰留下上面的 Kraus 和式。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 记 $W_K,W_L$ 为两组 Kraus 矩阵按定理 3.6 的方式转换成列向量后得到的矩阵。该定理给出
+$$
+W_KW_K^*=C_\Phi=W_LW_L^*,\qquad \operatorname{rank}C_\Phi=r.
+$$
+两矩阵都有 $r$ 列，且各自的列线性无关。又因为 $\ker W_K^*=\ker C_\Phi=\ker W_L^*$，它们的列空间都是 $\ker C_\Phi$ 的正交补。因此 $W_L$ 的每一列都能唯一地用 $W_K$ 的列表示，得到一个 $r\times r$ 矩阵 $G$，使 $W_L=W_KG$。
+
+$W_K^*W_K$ 可逆，因为对非零 $x\in\mathbb C^r$，有 $x^*W_K^*W_Kx=\|W_Kx\|^2>0$。令 $D=(W_K^*W_K)^{-1}W_K^*$，则 $DW_K=I_r$。把
+$$
+W_KW_K^*=W_KGG^*W_K^*
+$$
+左乘 $D$、右乘 $D^*$，得到 $GG^*=I_r$。由于 $G$ 是方阵，它可逆且 $G^{-1}=G^*$，故为酉矩阵。按列还原矩阵，便有 $L_j=\sum_i K_iG_{ij}$。
+
+反过来，若 $G$ 是任意 $r\times r$ 酉矩阵，用上述公式定义 $L_j$，就有 $W_L=W_KG$，从而 $W_LW_L^*=W_KW_K^*$。两组矩阵给出的 Choi 矩阵相同，所以在每个矩阵单位上给出的像相同，因而给出同一个映射。新表示仍有 $r=\operatorname{rank}C_\Phi$ 项，由定理 3.6 仍是最少项表示。
+
+</div>

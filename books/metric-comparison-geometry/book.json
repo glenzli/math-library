@@ -29,6 +29,11 @@
       "title": "第三章　在有限度量树上何时存在自然的最近点"
     },
     {
+      "id": "median-and-four-point-tree",
+      "file": "04_median_and_four_point_tree.md",
+      "title": "第四章　树上的三个点为何只有一个共同交汇点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

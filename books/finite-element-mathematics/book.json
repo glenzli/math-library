@@ -29,6 +29,11 @@
       "title": "第三章　能量误差和平均平方误差为何有两种量级"
     },
     {
+      "id": "courant-element-diffusion",
+      "file": "04_courant_element_diffusion.md",
+      "title": "第四章　网格缩一半，显式扩散时间步该缩多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

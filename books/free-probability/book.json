@@ -29,6 +29,11 @@
       "title": "第三章　怎样从前四个矩读出自由累积量"
     },
     {
+      "id": "boxed-free-moment-centering",
+      "file": "04_boxed_free_moment_centering.md",
+      "title": "第四章　独立不交换时，什么混合矩一定消失"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

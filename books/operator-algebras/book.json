@@ -19,6 +19,16 @@
       "title": "第一章　矩阵星代数及其具体表示"
     },
     {
+      "id": "finite-operator-states",
+      "file": "02_finite_operator_states.md",
+      "title": "第二章　矩阵代数上的态与密度矩阵"
+    },
+    {
+      "id": "finite-matrix-channel-duality",
+      "file": "03_finite_matrix_channel_duality.md",
+      "title": "第三章　矩阵状态映射为何也能反过来作用于观测量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

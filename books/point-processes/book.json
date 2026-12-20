@@ -29,6 +29,11 @@
       "title": "第三章　随机点上的函数和为何有可算的波动"
     },
     {
+      "id": "spatial-point-process-thinning",
+      "file": "04_spatial_point_process_thinning.md",
+      "title": "第四章　保留每个点的机会不同，留下的还是泊松过程吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

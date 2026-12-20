@@ -19,6 +19,16 @@
       "title": "第一章　最小二乘中的正交化与条件数"
     },
     {
+      "id": "householder-reflections",
+      "file": "02_householder_reflections.md",
+      "title": "第二章　Householder 反射与 QR"
+    },
+    {
+      "id": "householder-qr-least-squares",
+      "file": "03_householder_qr_least_squares.md",
+      "title": "第三章　连续几次反射怎样把最小二乘变成回代"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

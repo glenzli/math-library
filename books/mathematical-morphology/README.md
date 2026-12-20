@@ -7,6 +7,8 @@
 ## 正文
 
 1. [有限像素集上的膨胀与腐蚀](01_mathematical_morphology_foundations.md)
+2. [有限图像的秩滤波](02_rank_filters_on_finite_images.md)
+3. [灰度模板怎样把明暗起伏也纳入形态学](03_nonflat_grayscale_adjunction.md)
 
 [习题解答](SOLUTIONS.md)
 

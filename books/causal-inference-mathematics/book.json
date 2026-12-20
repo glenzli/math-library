@@ -19,6 +19,16 @@
       "title": "第一章　有限结构因果模型中的观察和干预"
     },
     {
+      "id": "back-door-adjustment-finite-models",
+      "file": "02_back_door_adjustment_finite_models.md",
+      "title": "第二章　有限模型中的后门调整"
+    },
+    {
+      "id": "frontdoor-finite-identification",
+      "file": "03_frontdoor_finite_identification.md",
+      "title": "第三章　没有直接控住混杂时，中介变量还能告诉我们什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

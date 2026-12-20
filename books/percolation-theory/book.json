@@ -19,6 +19,16 @@
       "title": "第一章　方格上的独立边与连通概率"
     },
     {
+      "id": "crossing-duality-on-finite-grids",
+      "file": "02_crossing_duality_on_finite_grids.md",
+      "title": "第二章　有限矩形的开路与对偶闭路"
+    },
+    {
+      "id": "bond-cluster-branching-bound",
+      "file": "03_bond_cluster_branching_bound.md",
+      "title": "第三章　什么时候局部连接多也长不成无限簇"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
