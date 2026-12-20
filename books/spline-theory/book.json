@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "spline-theory",
+  "title": "样条理论",
+  "description": "样条理论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-spline-theory",
+      "file": "01_introduction_to_spline_theory.md",
+      "title": "第一章　三点之间的自然三次样条"
+    },
+    {
+      "id": "spline-local-bases",
+      "file": "02_spline_local_bases.md",
+      "title": "第二章　B 样条怎样在局部支撑上拼成常数"
+    },
+    {
+      "id": "knot-insertion-invariance",
+      "file": "03_knot_insertion_invariance.md",
+      "title": "第三章　加一个样条节点为什么不必改变原曲线"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

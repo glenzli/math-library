@@ -19,6 +19,16 @@
       "title": "第一章　局部化如何区分 Fourier 方向"
     },
     {
+      "id": "distributional-jumps-and-fourier-tail",
+      "file": "02_distributional_jumps_and_fourier_tail.md",
+      "title": "第二章　分布导数怎样读出跳跃"
+    },
+    {
+      "id": "localized-derivative-singularity",
+      "file": "03_localized_derivative_singularity.md",
+      "title": "第三章　函数连续时跳变为何还会留下频域痕迹"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

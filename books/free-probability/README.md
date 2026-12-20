@@ -7,6 +7,8 @@
 ## 正文
 
 1. [不交换的期望与矩](01_free_probability_foundations.md)
+2. [非交叉配对与一个半圆分布的矩](02_semicircle_moments_via_pairings.md)
+3. [怎样从前四个矩读出自由累积量](03_free_cumulants_low_orders.md)
 
 [习题解答](SOLUTIONS.md)
 

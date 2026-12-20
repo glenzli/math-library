@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "tropical-geometry",
+  "title": "热带几何",
+  "description": "热带几何的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-tropical-geometry",
+      "file": "01_introduction_to_tropical_geometry.md",
+      "title": "第一章　最大值折线怎样画出三支热带直线"
+    },
+    {
+      "id": "tropical-curve-weights",
+      "file": "02_tropical_curve_weights.md",
+      "title": "第二章　热带折线的三条边为何配重平衡"
+    },
+    {
+      "id": "tropical-polynomial-roots",
+      "file": "03_tropical_polynomial_roots.md",
+      "title": "第三章　折线斜率的跳跃怎样数出热带根"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

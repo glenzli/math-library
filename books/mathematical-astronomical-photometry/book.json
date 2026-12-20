@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-astronomical-photometry",
+  "title": "天体测光的数学",
+  "description": "天体测光的数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-mathematical-astronomical-photometry",
+      "file": "01_introduction_to_mathematical_astronomical_photometry.md",
+      "title": "第一章　凌星深度与不完整遮挡"
+    },
+    {
+      "id": "photometry-baseline",
+      "file": "02_photometry_baseline.md",
+      "title": "第二章　两条不同时间采样的光变怎样比较"
+    },
+    {
+      "id": "lensing-light-curve",
+      "file": "03_lensing_light_curve.md",
+      "title": "第三章　透镜为什么让背景星暂时变亮"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

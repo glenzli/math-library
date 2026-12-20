@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "point-processes",
+  "title": "点过程",
+  "description": "点过程的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-point-processes",
+      "file": "01_introduction_to_point_processes.md",
+      "title": "第一章　泊松计数的独立标记和拆分"
+    },
+    {
+      "id": "poisson-spatial-counting",
+      "file": "02_poisson_spatial_counting.md",
+      "title": "第二章　平面上的随机点为什么没有典型邻居距离"
+    },
+    {
+      "id": "campbell-integral-variance",
+      "file": "03_campbell_integral_variance.md",
+      "title": "第三章　随机点上的函数和为何有可算的波动"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "dimensional-analysis",
+  "title": "量纲分析",
+  "description": "量纲分析的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-dimensional-analysis",
+      "file": "01_introduction_to_dimensional_analysis.md",
+      "title": "第一章　量纲矩阵为什么能读出无量纲组合"
+    },
+    {
+      "id": "dynamic-similarity",
+      "file": "02_dynamic_similarity.md",
+      "title": "第二章　缩尺模型为什么不总能同时匹配两种力"
+    },
+    {
+      "id": "self-similar-unit-profile",
+      "file": "03_self_similar_unit_profile.md",
+      "title": "第三章　尺度对称怎样把扩散方程压缩成常微分方程"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

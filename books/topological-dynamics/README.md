@@ -7,6 +7,8 @@
 ## 正文
 
 1. [移位空间与拓扑传递性](01_topological_dynamics_foundations.md)
+2. [从字块计数读出子移位的拓扑熵](02_word_complexity_and_shift_entropy.md)
+3. [禁词系统怎样用有限矩阵计数](03_finite_type_transition_growth.md)
 
 [习题解答](SOLUTIONS.md)
 

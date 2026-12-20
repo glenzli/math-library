@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "riemann-surfaces",
+  "title": "黎曼曲面",
+  "description": "黎曼曲面的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-riemann-surfaces",
+      "file": "01_introduction_to_riemann_surfaces.md",
+      "title": "第一章　黎曼曲面的对象与第一个例子"
+    },
+    {
+      "id": "branching-of-the-power-map",
+      "file": "02_branching_of_the_power_map.md",
+      "title": "第二章　幂映射的局部坐标与分歧"
+    },
+    {
+      "id": "riemann-hurwitz-count",
+      "file": "03_riemann_hurwitz_count.md",
+      "title": "第三章　分歧点为什么会改变曲面的欧拉数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

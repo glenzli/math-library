@@ -19,6 +19,16 @@
       "title": "第一章　形式幂级数的有限卷积"
     },
     {
+      "id": "catalan-from-formal-path-series",
+      "file": "02_catalan_from_formal_path_series.md",
+      "title": "第二章　从 Dyck 路径首次返回到 Lagrange 反演例"
+    },
+    {
+      "id": "cycle-index-counting",
+      "file": "03_cycle_index_counting.md",
+      "title": "第三章　同一个圆形摆法为什么不能只除以座位数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

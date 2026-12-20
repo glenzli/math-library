@@ -19,6 +19,16 @@
       "title": "第一章　不交换的期望与矩"
     },
     {
+      "id": "semicircle-moments-via-pairings",
+      "file": "02_semicircle_moments_via_pairings.md",
+      "title": "第二章　非交叉配对与一个半圆分布的矩"
+    },
+    {
+      "id": "free-cumulants-low-orders",
+      "file": "03_free_cumulants_low_orders.md",
+      "title": "第三章　怎样从前四个矩读出自由累积量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

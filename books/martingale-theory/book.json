@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "martingale-theory",
+  "title": "鞅论",
+  "description": "鞅论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-martingale-theory",
+      "file": "01_introduction_to_martingale_theory.md",
+      "title": "第一章　逐步揭晓的信息与鞅的越界概率"
+    },
+    {
+      "id": "stopping-time-gambling-free",
+      "file": "02_stopping_time_gambling_free.md",
+      "title": "第二章　随机何时停下来不改变平均值"
+    },
+    {
+      "id": "martingale-upcrossing-finite",
+      "file": "03_martingale_upcrossing_finite.md",
+      "title": "第三章　一条价格路径反复越过区间时有什么约束"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

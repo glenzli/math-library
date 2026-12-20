@@ -7,6 +7,8 @@
 ## 正文
 
 1. [形式幂级数的有限卷积](01_generating_functions_foundations.md)
+2. [从 Dyck 路径首次返回到 Lagrange 反演例](02_catalan_from_formal_path_series.md)
+3. [同一个圆形摆法为什么不能只除以座位数](03_cycle_index_counting.md)
 
 [习题解答](SOLUTIONS.md)
 

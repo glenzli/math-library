@@ -19,6 +19,16 @@
       "title": "第一章　有限假设集的经验误差"
     },
     {
+      "id": "stability-of-strongly-convex-regularization",
+      "file": "02_stability_of_strongly_convex_regularization.md",
+      "title": "第二章　强凸正则化换一个样本会改变多少"
+    },
+    {
+      "id": "margin-surrogate-inequality",
+      "file": "03_margin_surrogate_inequality.md",
+      "title": "第三章　预测打分怎样控制分类错误"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

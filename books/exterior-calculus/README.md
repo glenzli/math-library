@@ -7,6 +7,8 @@
 ## 正文
 
 1. [从线积分到 Green 公式](01_exterior_calculus_foundations.md)
+2. [星形区域中的闭形式为什么可积分](02_exact_one_forms_on_star_shaped_sets.md)
+3. [把曲线换个参数为什么不改积分](03_pullback_and_boundary.md)
 
 [习题解答](SOLUTIONS.md)
 

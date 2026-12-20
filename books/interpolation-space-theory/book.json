@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "interpolation-space-theory",
+  "title": "插值空间理论",
+  "description": "插值空间理论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-interpolation-space-theory",
+      "file": "01_introduction_to_interpolation_space_theory.md",
+      "title": "第一章　混合两个范数时怎样做最佳拆分"
+    },
+    {
+      "id": "interpolation-operator-bound",
+      "file": "02_interpolation_operator_bound.md",
+      "title": "第二章　两个端点都有界如何控制中间空间"
+    },
+    {
+      "id": "log-convex-weighted-lp",
+      "file": "03_log_convex_weighted_lp.md",
+      "title": "第三章　端点的积分大小如何夹住中间指数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

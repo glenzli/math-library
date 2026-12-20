@@ -19,6 +19,16 @@
       "title": "第一章　交换经济中的预算线与角点解"
     },
     {
+      "id": "exchange-equilibrium-two-goods",
+      "file": "02_exchange_equilibrium_two_goods.md",
+      "title": "第二章　两人两物品的交换均衡"
+    },
+    {
+      "id": "welfare-exchange",
+      "file": "03_welfare_exchange.md",
+      "title": "第三章　看不见价格时如何判断还能不能改进"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

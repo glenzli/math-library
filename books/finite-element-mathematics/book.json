@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "finite-element-mathematics",
+  "title": "有限元数学",
+  "description": "有限元数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-finite-element-mathematics",
+      "file": "01_introduction_to_finite_element_mathematics.md",
+      "title": "第一章　有限元数学的对象与第一个例子"
+    },
+    {
+      "id": "linear-fem-local-assembly",
+      "file": "02_linear_fem_local_assembly.md",
+      "title": "第二章　一维有限元单元矩阵与组装"
+    },
+    {
+      "id": "duality-fem-error",
+      "file": "03_duality_fem_error.md",
+      "title": "第三章　能量误差和平均平方误差为何有两种量级"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

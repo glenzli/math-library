@@ -19,6 +19,16 @@
       "title": "第一章　从线积分到 Green 公式"
     },
     {
+      "id": "exact-one-forms-on-star-shaped-sets",
+      "file": "02_exact_one_forms_on_star_shaped_sets.md",
+      "title": "第二章　星形区域中的闭形式为什么可积分"
+    },
+    {
+      "id": "pullback-and-boundary",
+      "file": "03_pullback_and_boundary.md",
+      "title": "第三章　把曲线换个参数为什么不改积分"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

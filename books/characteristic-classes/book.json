@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "characteristic-classes",
+  "title": "特征类",
+  "description": "特征类的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-characteristic-classes",
+      "file": "01_introduction_to_characteristic_classes.md",
+      "title": "第一章　赤道上的转圈数怎样区分球面向量丛"
+    },
+    {
+      "id": "stiefel-whitney-obstruction",
+      "file": "02_stiefel_whitney_obstruction.md",
+      "title": "第二章　绕一圈换方向怎样阻止全局取向"
+    },
+    {
+      "id": "poincare-hopf-index-sphere",
+      "file": "03_poincare_hopf_index_sphere.md",
+      "title": "第三章　球面向量场的零点为何不能都消掉"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "term-rewriting-theory",
+  "title": "项重写理论",
+  "description": "项重写理论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-term-rewriting-theory",
+      "file": "01_introduction_to_term_rewriting_theory.md",
+      "title": "第一章　局部汇合何时足以保证唯一正规形"
+    },
+    {
+      "id": "rewrite-orderings",
+      "file": "02_rewrite_orderings.md",
+      "title": "第二章　替换次序怎样保证归约停下来"
+    },
+    {
+      "id": "completion-critical-example",
+      "file": "03_completion_critical_example.md",
+      "title": "第三章　怎样给一套不完备的改写规则补上一条规则"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "renewal-theory",
+  "title": "更新过程与更新理论",
+  "description": "更新过程与更新理论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-renewal-theory",
+      "file": "01_introduction_to_renewal_theory.md",
+      "title": "第一章　离散更新方程与两种寿命"
+    },
+    {
+      "id": "renewal-reward",
+      "file": "02_renewal_reward.md",
+      "title": "第二章　每次更新得到不同收益时长期均值怎么算"
+    },
+    {
+      "id": "residual-life-renewal",
+      "file": "03_residual_life_renewal.md",
+      "title": "第三章　从一个随机时刻观察更新过程会等多久"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

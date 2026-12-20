@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "high-dimensional-probability",
+  "title": "高维概率",
+  "description": "高维概率的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-high-dimensional-probability",
+      "file": "01_introduction_to_high_dimensional_probability.md",
+      "title": "第一章　高维高斯向量的半径为何集中"
+    },
+    {
+      "id": "random-projection-angles",
+      "file": "02_random_projection_angles.md",
+      "title": "第二章　高维随机方向为何大多接近垂直"
+    },
+    {
+      "id": "high-dimensional-random-projection",
+      "file": "03_high_dimensional_random_projection.md",
+      "title": "第三章　有限点云投影到几维后还能保住距离"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

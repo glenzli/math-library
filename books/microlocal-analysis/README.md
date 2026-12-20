@@ -7,6 +7,8 @@
 ## 正文
 
 1. [局部化如何区分 Fourier 方向](01_microlocal_analysis_foundations.md)
+2. [分布导数怎样读出跳跃](02_distributional_jumps_and_fourier_tail.md)
+3. [函数连续时跳变为何还会留下频域痕迹](03_localized_derivative_singularity.md)
 
 [习题解答](SOLUTIONS.md)
 

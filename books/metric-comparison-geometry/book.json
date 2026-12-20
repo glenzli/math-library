@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "metric-comparison-geometry",
+  "title": "度量比较几何",
+  "description": "度量比较几何的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-metric-comparison-geometry",
+      "file": "01_introduction_to_metric_comparison_geometry.md",
+      "title": "第一章　三脚树上的中点平方距离比较"
+    },
+    {
+      "id": "metric-four-point",
+      "file": "02_metric_four_point.md",
+      "title": "第二章　四点距离如何识别树状几何"
+    },
+    {
+      "id": "projection-to-tree-subsets",
+      "file": "03_projection_to_tree_subsets.md",
+      "title": "第三章　在有限度量树上何时存在自然的最近点"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

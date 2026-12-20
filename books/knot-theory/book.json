@@ -19,6 +19,16 @@
       "title": "第一章　从投影交叉到图中的纽结与链环"
     },
     {
+      "id": "linking-number-of-closed-braids",
+      "file": "02_linking_number_of_closed_braids.md",
+      "title": "第二章　闭二股辫子的链接数"
+    },
+    {
+      "id": "seifert-surface-genus",
+      "file": "03_seifert_surface_genus.md",
+      "title": "第三章　有向结图怎样长出一张曲面"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

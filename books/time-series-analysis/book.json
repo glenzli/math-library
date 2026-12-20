@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "time-series-analysis",
+  "title": "时间序列分析",
+  "description": "时间序列分析的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-time-series-analysis",
+      "file": "01_introduction_to_time_series_analysis.md",
+      "title": "第一章　时间序列分析的对象与第一个例子"
+    },
+    {
+      "id": "finite-filter-covariance",
+      "file": "02_finite_filter_covariance.md",
+      "title": "第二章　有限线性滤波的自协方差"
+    },
+    {
+      "id": "ar1-covariance-impulse",
+      "file": "03_ar1_covariance_impulse.md",
+      "title": "第三章　一次扰动在自回归序列里能留下多久"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

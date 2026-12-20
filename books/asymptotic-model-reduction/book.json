@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "asymptotic-model-reduction",
+  "title": "渐近模型降阶",
+  "description": "渐近模型降阶的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-asymptotic-model-reduction",
+      "file": "01_introduction_to_asymptotic_model_reduction.md",
+      "title": "第一章　小参数前的导数能直接删掉吗"
+    },
+    {
+      "id": "matched-layer-model",
+      "file": "02_matched_layer_model.md",
+      "title": "第二章　内层和外层近似怎样在同一方程接合"
+    },
+    {
+      "id": "averaging-periodic-forcing",
+      "file": "03_averaging_periodic_forcing.md",
+      "title": "第三章　周期振荡什么时候能用平均效应代替"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

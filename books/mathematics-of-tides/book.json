@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "mathematics-of-tides",
+  "title": "潮汐的数学",
+  "description": "潮汐的数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-mathematics-of-tides",
+      "file": "01_introduction_to_mathematics_of_tides.md",
+      "title": "第一章　减掉共同下落后还剩怎样的重力梯度"
+    },
+    {
+      "id": "tide-harmonics",
+      "file": "02_tide_harmonics.md",
+      "title": "第二章　水位序列如何拆成日潮与半日潮"
+    },
+    {
+      "id": "estuary-linear-amplification",
+      "file": "03_estuary_linear_amplification.md",
+      "title": "第三章　河口里的潮波为什么会放大"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

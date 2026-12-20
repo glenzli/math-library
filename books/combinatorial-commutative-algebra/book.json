@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "combinatorial-commutative-algebra",
+  "title": "组合交换代数",
+  "description": "组合交换代数的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-combinatorial-commutative-algebra",
+      "file": "01_introduction_to_combinatorial_commutative_algebra.md",
+      "title": "第一章　从单纯复形的面数读出面环级数"
+    },
+    {
+      "id": "simplicial-deletion-link",
+      "file": "02_simplicial_deletion_link.md",
+      "title": "第二章　删掉一个顶点后怎样分解面环级数"
+    },
+    {
+      "id": "join-and-cone-hilbert",
+      "file": "03_join_and_cone_hilbert.md",
+      "title": "第三章　把两个复形做连接时面环级数怎样相乘"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

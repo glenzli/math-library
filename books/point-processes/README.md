@@ -1,0 +1,19 @@
+# 点过程
+
+本书从具体例子进入点过程，逐步建立定义与基本结论。
+
+当前版本为扩写中的阶段稿。
+
+## 正文
+
+1. [泊松计数的独立标记和拆分](01_introduction_to_point_processes.md)
+2. [平面上的随机点为什么没有典型邻居距离](02_poisson_spatial_counting.md)
+3. [随机点上的函数和为何有可算的波动](03_campbell_integral_variance.md)
+
+[习题解答](SOLUTIONS.md)
+
+## 继续阅读
+
+各章从所需先修与可检验的例子出发。
+
+下一批章节依学科主线安排如下。

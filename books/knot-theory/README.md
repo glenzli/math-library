@@ -7,6 +7,8 @@
 ## 正文
 
 1. [从投影交叉到图中的纽结与链环](01_knot_theory_foundations.md)
+2. [闭二股辫子的链接数](02_linking_number_of_closed_braids.md)
+3. [有向结图怎样长出一张曲面](03_seifert_surface_genus.md)
 
 [习题解答](SOLUTIONS.md)
 

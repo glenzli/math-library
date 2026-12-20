@@ -7,6 +7,8 @@
 ## 正文
 
 1. [有限假设集的经验误差](01_mathematical_statistical_learning_foundations.md)
+2. [强凸正则化换一个样本会改变多少](02_stability_of_strongly_convex_regularization.md)
+3. [预测打分怎样控制分类错误](03_margin_surrogate_inequality.md)
 
 [习题解答](SOLUTIONS.md)
 

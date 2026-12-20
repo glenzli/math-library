@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "survey-sampling",
+  "title": "调查抽样",
+  "description": "调查抽样的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-survey-sampling",
+      "file": "01_introduction_to_survey_sampling.md",
+      "title": "第一章　不等纳入概率怎样估计总体总量"
+    },
+    {
+      "id": "ratio-estimation",
+      "file": "02_ratio_estimation.md",
+      "title": "第二章　辅助总体信息怎样降低抽样误差"
+    },
+    {
+      "id": "calibration-weight-projection",
+      "file": "03_calibration_weight_projection.md",
+      "title": "第三章　只知道总体边际时怎样校准调查权重"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

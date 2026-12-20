@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "combinatorial-game-theory",
+  "title": "组合博弈论",
+  "description": "组合博弈论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-combinatorial-game-theory",
+      "file": "01_introduction_to_combinatorial_game_theory.md",
+      "title": "第一章　组合博弈论的对象与第一个例子"
+    },
+    {
+      "id": "sprague-grundy-finite-sums",
+      "file": "02_sprague_grundy_finite_sums.md",
+      "title": "第二章　有限公平组合游戏的异或合成"
+    },
+    {
+      "id": "mex-cycle-counterexamples",
+      "file": "03_mex_cycle_counterexamples.md",
+      "title": "第三章　游戏的可达图有环时异或公式哪里失效"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

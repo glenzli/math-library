@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "latent-variable-models",
+  "title": "潜变量统计",
+  "description": "潜变量统计的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-latent-variable-models",
+      "file": "01_introduction_to_latent_variable_models.md",
+      "title": "第一章　两个已知来源的混合比例怎样估计"
+    },
+    {
+      "id": "mixture-identifiability",
+      "file": "02_mixture_identifiability.md",
+      "title": "第二章　两类潜在群体何时可以从三个观测恢复"
+    },
+    {
+      "id": "mixture-observed-information",
+      "file": "03_mixture_observed_information.md",
+      "title": "第三章　看不见分组会少掉多少参数信息"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

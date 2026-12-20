@@ -19,6 +19,16 @@
       "title": "第一章　等周问题的第一个离散模型"
     },
     {
+      "id": "first-variation-under-area-constraint",
+      "file": "02_first_variation_under_area_constraint.md",
+      "title": "第二章　面积约束下的平面曲线一阶变分"
+    },
+    {
+      "id": "simple-area-shape-sensitivity",
+      "file": "03_simple_area_shape_sensitivity.md",
+      "title": "第三章　改变边界而不一样地挪动内部会发生什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

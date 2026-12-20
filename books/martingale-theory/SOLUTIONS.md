@@ -1,0 +1,239 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 题解。** 按定义 1.1，细分割的两个正概率块 $\{a,b\}$ 和 $\{c,d\}$ 上的均值分别是
+$$
+\frac{5+2\cdot 2}{1+2}=3,\qquad
+\frac{0+4\cdot 5}{1+4}=4.
+$$
+因此 $\mathbb E[Y\mid\mathcal Q]$ 在 $a,b,c,d,e$ 上依次为 $3,3,4,4,0$。粗分割的正概率块 $\{a,b,c,d\}$ 的概率为一，直接计算得其均值为
+$$
+\frac{5+2\cdot 2+0+4\cdot 5}{8}=\frac{29}{8}.
+$$
+因此 $\mathbb E[Y\mid\mathcal P]$ 在前四个点上均为 $29/8$，在 $e$ 上为零。若先取细块均值，再在粗块上平均，两个细块的权重分别是 $3/8$ 和 $5/8$，结果仍为
+$$
+\frac38\cdot 3+\frac58\cdot 4=\frac{29}{8}.
+$$
+在零概率块 $\{e\}$ 上两种算法都按约定给出零。这验证了命题 1.2 第 3 项。改动 $Y(e)$ 不会改变任何条件均值：它不影响正概率块上的计算，而零概率块的条件均值由约定给定。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 题解。** 每个 $X_t$ 按定义 1.1 在 $\mathcal P_t$ 的各块上为常数，所以序列适应。对每个 $0\le t<N$，因为 $\mathcal P_{t+1}$ 加细了 $\mathcal P_t$，由命题 1.2 第 3 项，
+$$
+\mathbb E[X_{t+1}\mid\mathcal P_t]
+=\mathbb E[\mathbb E[Y\mid\mathcal P_{t+1}]\mid\mathcal P_t]
+=\mathbb E[Y\mid\mathcal P_t]=X_t
+$$
+几乎处处成立。故 $X$ 是鞅。又因 $Y$ 在每个末层块上取常值，在正概率块上取平均不会改变它，所以 $X_N=Y$ 几乎处处。
+
+设 $Z$ 是同一信息序列下另一个满足 $Z_N=Y$ 几乎处处的鞅。固定 $0\le t\le N$。命题 1.5 的鞅等式给出 $Z_t=\mathbb E[Z_N\mid\mathcal P_t]$ 几乎处处。由于 $Z_N$ 与 $Y$ 在所有正概率点上相等，式（1.1）给出的正概率块均值相同，故 $Z_t=\mathbb E[Y\mid\mathcal P_t]=X_t$ 几乎处处。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 题解。** $X_t$ 由前 $t$ 次抛掷决定，且 $X_t\ge 3-t\ge0$。给定任一前缀，下一抛使当前值加一或减一，各有概率 $1/2$，因此下一期的条件均值等于当前值。按定义 1.3，这是非负鞅。
+
+时刻零的值为三，故 $A_0=\varnothing$。第一抛若为正面就立刻到四，故 $A_1=\{HHH,HHT,HTH,HTT\}$。第一抛若为反面，时刻一的值是二，时刻二最多到三，故 $A_2=\varnothing$。要从第一抛反面的路径到达四，后两抛必须都是正面，所以 $A_3=\{THH\}$。每条路径的概率是 $1/8$，于是 $\mathbb P(A)=5/8$。
+
+这五条越界路径的终值依次为 $6,4,4,2,4$，故
+$$
+\mathbb E[X_3\mathbf 1_A]=\frac{6+4+4+2+4}{8}=\frac52
+=4\,\mathbb P(A).
+$$
+三次增量的期望都为零，因此 $\mathbb E X_3=3$。式（1.2）的第一步取等，第二步严格。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 题解。** $Z_t$ 在 $\mathcal P_t$ 的各块上为常数，$|Z_t|$ 也是如此。对每个 $0\le t<N$ 和每个正概率块 $C\in\mathcal P_t$，三角不等式给出
+$$
+\left|\frac{\sum_{\omega\in C}p_\omega Z_{t+1}(\omega)}{\mathbb P(C)}\right|
+\le
+\frac{\sum_{\omega\in C}p_\omega |Z_{t+1}(\omega)|}{\mathbb P(C)}.
+$$
+按式（1.1），左边是 $|\mathbb E[Z_{t+1}\mid\mathcal P_t]|$ 在该块上的值，右边是 $\mathbb E[|Z_{t+1}|\mid\mathcal P_t]$ 在该块上的值。由于 $Z$ 是鞅，左边等于 $|Z_t|$。所以 $|Z|$ 满足定义 1.3 的次鞅不等式，又因它非负，定理 1.6 应用于 $|Z|$ 就给出所求上界。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 题解。** 记 $W_t=\mathbb E[X_N\mid\mathcal P_t]$。在定理 1.6 的证明中，$A_t$ 是 $\mathcal P_t$ 的整块的并。因此命题 1.2 第 1 项给出 $\mathbb E[X_N\mathbf 1_{A_t}]=\mathbb E[W_t\mathbf 1_{A_t}]$。把 $A$ 按 $A_t$ 分拆，并从每组减去 $\lambda\mathbb P(A_t)$，得到
+$$
+\begin{aligned}
+\mathbb E X_N-\lambda\mathbb P(A)
+&=\mathbb E[X_N\mathbf 1_{A^c}]
+ +\sum_{t=0}^N\mathbb E[(W_t-X_t)\mathbf 1_{A_t}]\\
+&\quad+\sum_{t=0}^N\mathbb E[(X_t-\lambda)\mathbf 1_{A_t}].
+\end{aligned}
+$$
+第一项非负，因为 $X_N$ 非负；第二组的每一项非负，因为命题 1.5 给出 $W_t\ge X_t$；第三组的每一项非负，因为 $A_t$ 上有 $X_t\ge\lambda$。
+
+有限个非负数的和为零，当且仅当每一项都为零。有限概率空间上，一个非负随机变量的期望为零，当且仅当它在所有正概率点上为零：任何正概率点上的正值都会给期望带来正贡献。因此上式右边为零，恰好对应题中三个条件，没有正概率点的事件不施加额外限制。由于 $\lambda>0$，左边为零恰好是概率上界取等。若 $X$ 是鞅，命题 1.5 直接给出 $W_t=X_t$ 几乎处处，所以条件 3 自动满足。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 两个时刻都只取 $1,2$，所以只需检查时刻 $1$ 的事件。其余时刻的「已经停下」事件不是空集就是全集。对 $R$，
+$$
+\{R\le1\}=\{Y_1=1\}\in\sigma(Y_1),
+$$
+故 $R$ 是有界停止时刻。对 $L$，
+$$
+\{L\le1\}=\{Y_1=1,\ Y_2=0\}.
+$$
+在时刻 $1$ 的信息块 $\{Y_1=1\}$ 中，$Y_2=0$ 和 $Y_2=1$ 都有正概率，而上述事件只取了其中一部分，故它不属于 $\sigma(Y_1)$。因此 $L$ 虽然取值不超过 $2$，却不是停止时刻。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 信息流为 $\mathcal F_0=\sigma(C)$、$\mathcal F_1=\sigma(C,X_1)$ 和 $\mathcal F_n=\sigma(C,X_1,X_2)$（$n\ge2$）。读数 $M_n$ 由当时信息确定，且有界，因而可积。对 $j=1,2$，由于 $X_j$ 与 $\mathcal F_{j-1}$ 独立且均值为 $0$，有 $\mathbb E(M_j\mid\mathcal F_{j-1})=M_{j-1}$。后续读数不变，鞅等式也成立。停止条件由
+$$
+\{T\le0\}=\{C=0\},\qquad
+\{T\le1\}=\{C=0\}\cup\{C=1,\ X_1=1\}
+$$
+以及 $T\le2$ 得到。
+
+当 $C=0$ 时，记录值为 $0$，概率为 $1/2$。当 $C=1,X_1=1$ 时，记录值为 $3$，概率为 $1/4$。剩下的情形 $C=1,X_1=-1$ 要等到第二步：若 $X_2=1$，记录值为 $2$；若 $X_2=-1$，记录值又是 $0$。后两种情形各有概率 $1/8$。因此
+$$
+\mathbb P(M_T=0)=\frac58,\qquad
+\mathbb P(M_T=2)=\frac18,\qquad
+\mathbb P(M_T=3)=\frac14.
+$$
+直接计算得 $\mathbb E M_T=2/8+3/4=1$，与定理 2.4 所给的 $\mathbb E M_0=2\mathbb E C=1$ 一致。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** 对每个 $n\ge0$，
+$$
+Y_n=\sum_{j=0}^{n-1}\mathbf 1_{\{T=j\}}M_j
++\mathbf 1_{\{T\ge n\}}M_n.
+$$
+由命题 2.2，前面各项的指示事件属于 $\mathcal F_j\subseteq\mathcal F_n$，最后一个也属于 $\mathcal F_n$（$n=0$ 时是全集）。各项都 $\mathcal F_n$ 可测，且绝对值分别受对应的 $|M_j|$ 或 $|M_n|$ 控制，所以 $Y_n$ 可测且可积。
+
+若 $T\le n$，从 $n$ 到 $n+1$ 不再改变 $Y$；若 $T\ge n+1$，则这一步的改变量是 $M_{n+1}-M_n$。于是
+$$
+Y_{n+1}-Y_n=\mathbf 1_{\{T\ge n+1\}}(M_{n+1}-M_n).
+$$
+对任意 $B\in\mathcal F_n$，事件 $B\cap\{T\ge n+1\}$ 属于 $\mathcal F_n$。对这个事件使用定理 2.4 证明中的条件期望检验式和 $M$ 的鞅等式，得到 $\mathbb E[\mathbf 1_B(Y_{n+1}-Y_n)]=0$。由于 $Y_n$ 已知是 $\mathcal F_n$ 可测且可积的，这正说明 $\mathbb E(Y_{n+1}\mid\mathcal F_n)=Y_n$ 几乎处处。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 由定理 2.4，$M_R$ 和 $M_T$ 都可积。在 $R\le T\le N$ 的路径上，从第 $R+1$ 步到第 $T$ 步逐项相加，得到
+$$
+\mathbf 1_A(M_T-M_R)
+=\sum_{k=1}^N\mathbf 1_{A\cap\{R<k\}\cap\{T\ge k\}}(M_k-M_{k-1}).
+$$
+这个等式几乎处处成立，且 $R=T$ 时没有改变量被计入。对每个 $1\le k\le N$，事件
+$$
+A\cap\{R<k\}=\bigcup_{j=0}^{k-1}(A\cap\{R=j\})
+$$
+属于 $\mathcal F_{k-1}$，因为并中的每一项属于 $\mathcal F_j$。命题 2.2 又给出 $\{T\ge k\}\in\mathcal F_{k-1}$。所以每项的指示事件都在第 $k-1$ 步已知。用鞅等式和定理 2.4 证明中的事件检验式，每项期望都是 $0$。取期望后即得所求；$N=0$ 时和为空，等式同样成立。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 例 2.6 已证明 $\tau<\infty$ 几乎处处，因此几乎每条路径上的截断读数从时刻 $\tau$ 起保持不变，$H$ 几乎处处有限。对 $m\ge2$，由于截断读数不超过 $1$ 且都是整数，$H\ge m$ 当且仅当某个截断读数不超过 $-m$。步长为一格，所以这又等价于在到达 $1$ 之前先到达 $-m$。用例 2.6 中 $\sigma_m$ 的两端退出概率，得到
+$$
+\mathbb P(H\ge m)=\mathbb P(S_{\sigma_m}=-m)
+=1-\frac{m}{m+1}=\frac1{m+1}.
+$$
+此外，$\tau<\infty$ 时最终读数为 $1$，故 $\mathbb P(H\ge1)=1$。
+
+对每个整数 $N\ge2$，有 $H\wedge N=\sum_{m=1}^N\mathbf 1_{\{H\ge m\}}$，因为右边恰好数出了不超过 $H$ 的前 $N$ 个正整数。于是
+$$
+\mathbb E H\ \ge\ \mathbb E(H\wedge N)
+=1+\sum_{m=2}^N\frac1{m+1}.
+$$
+右端随 $N$ 增大而无界，故 $\mathbb E H=+\infty$。又因为每步只走一格，从 $0$ 出发有 $|S_{\tau\wedge n}|\le\tau\wedge n\le\tau$，所以 $H\le\tau$，从而 $\mathbb E\tau=+\infty$。若有可积随机变量 $Z$ 对每个 $n$ 都满足 $|S_{\tau\wedge n}|\le Z$ 几乎处处，则去掉这可数多个零概率例外后可取上确界，得到 $H\le Z$ 几乎处处。这与 $\mathbb E H=+\infty$ 矛盾。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解答。** 时刻 $0$ 虽然已经在线上方的端点 $2$，但此前没有买入，不能算一次完成。按定义 3.1，第一对是 $(1,3)$，第二次买入在时刻 $4$。
+
+当 $N=6$ 时，第二次买入还没有等到卖价，所以 $U_6=1$。由命题 3.4，
+$$
+G_6(x)=(x_3-x_1)+(x_6-x_4)=(2-0)+(0-(-1))=3.
+$$
+当 $N=7$ 时，第二对 $(4,7)$ 完成，且没有未完成的买入。因此 $U_7=2$，而
+$$
+G_7(x)=(x_3-x_1)+(x_7-x_4)=(2-0)+(2-(-1))=5.
+$$
+另一组合法配对是 $(1,3)$ 与 $(6,7)$，因为 $x_6=0$ 也符合买入条件。这一组同样达到两趟，由命题 3.2 知次数已是最大。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解答。** 过程适应且可积。因为 $\mathcal F_0$ 平凡，
+$$
+\mathbb E[X_1\mid\mathcal F_0]=7\cdot\tfrac14+3\cdot\tfrac34=4=X_0,
+$$
+故它是鞅。两条路径上都在时刻 $0$ 买入，所以 $H_1=1$。按原价的损益 $X_1-4$ 分别为 $3$ 和 $-1$，故 $\mathbb E G_1(X)=0$。仅当 $X_1=7$ 时完成一趟，所以 $\mathbb E U_1=1/4$。
+
+命题 3.8 左边为 $3/4$。右边的初始正部是零，终点正部以概率 $1/4$ 为 $3$，其余时候为零，因此右边也是 $3/4$，不等式取等。
+
+若把未完成的交易改记成从未买入，相当于使用 $\widetilde H_1=\mathbf 1_{\{X_1=7\}}$。这个事件的概率为 $1/4$，不属于平凡的 $\mathcal F_0$，所以该持仓不可预测。改记后得到的正平均值 $3/4$ 来自事后剔除了亏损，并不是从时刻 $0$ 就能执行的规则产生的期望损益。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解答。** $X_s\ge b$、$X_t\le a$ 等价于 $-X_s\le-b$、$-X_t\ge-a$，且时序不变。最早配对规则因此给出 $D_N(a,b;X)=U_N(-b,-a;-X)$。因为 $X$ 是实值、适应、可积的鞅，把条件期望等式两边乘以 $-1$，就知道 $-X$ 在同一信息流下仍是鞅。对 $-X$ 使用命题 3.8，得到
+$$
+(b-a)\mathbb E D_N(a,b)
+\le \mathbb E[(b-X_N)^+]-\mathbb E[(b-X_0)^+].
+$$
+
+对确定性路径，把不高于 $a$ 的时刻记为低，不低于 $b$ 的时刻记为高，略去中间价格。将连续相同的记号并成一组。按定义 3.1，从低组换到高组时，恰有一笔在低组开始的交易在高组的第一个时刻完成；在同一高组内不会再次完成，因为还没遇到新的低价。反过来，每次完成也必定发生在这样一次换组。下穿同理，对应从高组换到低组。两种换组交替出现，所以次数之差的绝对值至多为一。若没有换组，两种次数都是零。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解答。** $X_n$ 由截至时刻 $n$ 的信息决定，并且
+$$
+|X_n|\le 2\sum_{j=1}^n 3^{-j}=1-3^{-n}\le1,
+$$
+所以它适应、可积，并有同一个确定界。由于 $\mathbb E\xi_n=(-2)/3+2/3=0$，且 $\xi_n$ 独立于过去，给定时刻 $n-1$ 的信息时，增量 $3^{-n}\xi_n$ 的条件期望为零。因此它满足定理 3.9 的鞅条件。每个增量都非零；所有步同时非零的事件也有概率一。
+
+级数绝对收敛，极限为 $X_\infty=\sum_{j=1}^\infty 3^{-j}\xi_j$。对任意整数 $t\ge n$，
+$$
+|X_t-X_n|\le 2\sum_{j=n+1}^t3^{-j}\le 3^{-n}.
+$$
+这既给出了所求的上界，也给出了 $|X_\infty-X_n|\le 3^{-n}$。对固定的 $a<b$，选 $n$ 使 $3^{-n}<b-a$。若一趟上穿在 $s\ge n$ 时开始，在 $t>s$ 时完成，就要有 $X_t-X_s\ge b-a$；但同一尾项估计给出 $|X_t-X_s|\le3^{-s}\le3^{-n}$，矛盾。因此，不断变化并不意味着还能跨过具有固定宽度的区间。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解答。** 对整数 $N\ge m$，记 $U_{m,N}$ 为只用时刻 $m,\ldots,N$ 计算的上穿次数。把 $m$ 当作新的时刻零，过程仍相对于相应的信息流适应、可积，条件期望等式仍成立。因此命题 3.8 给出
+$$
+r(b-a)\mathbb P(U_{m,N}\ge r)
+\le (b-a)\mathbb E U_{m,N}
+\le \mathbb E[(X_N-a)^+]-\mathbb E[(X_m-a)^+].
+$$
+第一步用的是：在 $\{U_{m,N}\ge r\}$ 上次数至少为 $r$，其余地方也非负。
+
+由命题 3.2，左边的事件随 $N$ 递增，它们的并正是 $A_{m,r}$：任何给定的 $r$ 趟完整上穿，都在某个有限的时刻以前完成。由概率对递增事件的连续性，左边趋于 $r(b-a)\mathbb P(A_{m,r})$。右边的第一项也收敛，因为 $(X_N-a)^+$ 几乎必然趋于 $(X_\infty-a)^+$，且都被同一个有限常数 $(M-a)^+$ 控制；有界收敛定理给出期望的收敛。这就证明了所求不等式。再用一次同样的有界收敛，$\mathbb E[(X_m-a)^+]$ 趋于 $\mathbb E[(X_\infty-a)^+]$，故右边趋于零。
+
+</div>

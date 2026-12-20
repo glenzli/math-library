@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "finsler-geometry",
+  "title": "Finsler 几何",
+  "description": "Finsler 几何的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-finsler-geometry",
+      "file": "01_introduction_to_finsler_geometry.md",
+      "title": "第一章　一条朝左比朝右更长的直线"
+    },
+    {
+      "id": "finsler-dual-norm",
+      "file": "02_finsler_dual_norm.md",
+      "title": "第二章　不对称长度的单位球如何得到对偶"
+    },
+    {
+      "id": "finsler-asymmetric-geodesic",
+      "file": "03_finsler_asymmetric_geodesic.md",
+      "title": "第三章　长度不对称时来回的最短路线还能一样吗"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

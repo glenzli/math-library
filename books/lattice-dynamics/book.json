@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "lattice-dynamics",
+  "title": "晶格振动的数学",
+  "description": "晶格振动的数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-lattice-dynamics",
+      "file": "01_introduction_to_lattice_dynamics.md",
+      "title": "第一章　两种质量为何给出两条振动谱支"
+    },
+    {
+      "id": "lattice-group-velocity",
+      "file": "02_lattice_group_velocity.md",
+      "title": "第二章　离散波包怎样传递能量"
+    },
+    {
+      "id": "finite-chain-boundary-modes",
+      "file": "03_finite_chain_boundary_modes.md",
+      "title": "第三章　链条的边界怎样决定容许振动频率"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

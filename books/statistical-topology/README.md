@@ -7,6 +7,8 @@
 ## 正文
 
 1. [有限点云的连通分支条形码](01_statistical_topology_foundations.md)
+2. [四点正方形的持续一维环](02_degree_one_rips_persistence_of_square.md)
+3. [哪些一生一灭的环真的属于同一条杆](03_persistence_interval_decomposition.md)
 
 [习题解答](SOLUTIONS.md)
 

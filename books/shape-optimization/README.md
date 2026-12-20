@@ -7,6 +7,8 @@
 ## 正文
 
 1. [等周问题的第一个离散模型](01_shape_optimization_foundations.md)
+2. [面积约束下的平面曲线一阶变分](02_first_variation_under_area_constraint.md)
+3. [改变边界而不一样地挪动内部会发生什么](03_simple_area_shape_sensitivity.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "enumerative-algebraic-combinatorics",
+  "title": "代数组合学",
+  "description": "代数组合学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-enumerative-algebraic-combinatorics",
+      "file": "01_introduction_to_enumerative_algebraic_combinatorics.md",
+      "title": "第一章　代数组合学的对象与第一个例子"
+    },
+    {
+      "id": "p-partitions-of-small-posets",
+      "file": "02_p_partitions_of_small_posets.md",
+      "title": "第二章　有标号偏序的零件计数"
+    },
+    {
+      "id": "order-ideal-size-generating",
+      "file": "03_order_ideal_size_generating.md",
+      "title": "第三章　偏序下闭集的大小怎样沿树状分支递推"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 题解。** 两类过程的强度分别为 $8(1/4)=2$ 和 $8(3/4)=6$。区间 $I$ 长 $1/2$，区间 $J$ 长 $1$，且两者不交。由定理 1.6，$X(I),Y(I),X(J),Y(J)$ 相互独立，泊松参数依次为 $1,3,2,6$。因此所求概率为
+$$
+\left(e^{-1}\frac{1^1}{1!}\right)e^{-3}e^{-2}
+\left(e^{-6}\frac{6^2}{2!}\right)=18e^{-12}.
+$$
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 题解。** 由命题 1.4，$X(I)\sim\operatorname{Pois}(p\mu)$，$Y(I)\sim\operatorname{Pois}(q\mu)$，两者独立。因 $q\mu>0$，事件 $Y(I)=b$ 对每个非负整数 $b$ 都有正概率。给定该事件后，$X(I)$ 的分布不变，而 $N(I)=X(I)+b$，故
+$$
+\Pr(N(I)=n\mid Y(I)=b)=
+\begin{cases}
+0,&0\le n<b,\\[2mm]
+\displaystyle e^{-p\mu}\frac{(p\mu)^{n-b}}{(n-b)!},&n\ge b.
+\end{cases}
+$$
+
+给定 $N(I)=0$ 时，两类计数都恒为零，因而独立。给定 $N(I)=n\ge1$ 时，由引理 1.3，
+$$
+\Pr(X(I)=0\mid N(I)=n)=q^n,\qquad
+\Pr(Y(I)=0\mid N(I)=n)=p^n.
+$$
+两者均为正，但在此条件下两类不可能同时为零，因为它们的和为 $n$。所以当 $n\ge1$ 时不独立。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 题解。** $X(I)$ 与 $Y(J)$ 独立。它们是不同类别过程的增量，各只依赖本类过程在两个端点的值；定理 1.6 的过程独立不要求这两个观察区间不交。
+
+令 $\rho=p\lambda$。$X(I)=X(J)=0$ 当且仅当 $I\cup J=(0,3]$ 内没有 $A$ 类点。由定理 1.6，此事件概率为 $e^{-3\rho}$。另一方面，两段各长 $2$，所以
+$$
+\Pr(X(I)=0)\Pr(X(J)=0)=e^{-2\rho}e^{-2\rho}=e^{-4\rho}.
+$$
+当 $\rho>0$ 时，两式不等，两个同类计数不独立。当 $\rho=0$ 时，两个计数都恒为零，故独立。因此同类计数独立当且仅当 $p\lambda=0$。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 题解。** 令 $C$ 表示抽签结果，$C=1$ 表示全标为 $A$，且 $\Pr(C=1)=p$。每个点单独被标为 $A$ 的概率确是 $p$。但在已知一段内至少有两个点时，前两个点都标为 $A$ 的条件概率是 $p$ 而不是 $p^2$：它们使用的是同一个 $C$。因此不满足定义 1.2 的标记独立性。
+
+取正长度区间 $I$，令 $\mu=\lambda|I|>0$。有 $X(I)=CN(I)$，且 $C$ 与 $N(I)$ 独立，所以 $X(I)$ 的均值为 $p\mu$。如果它服从泊松分布，参数只能是 $p\mu$。然而
+$$
+\Pr(X(I)=0)=1-p+p e^{-\mu}>e^{-p\mu}.
+$$
+这个严格不等式来自 $x\mapsto e^{-x}$ 的严格凸性：$0$ 与 $\mu$ 不同，且权重 $1-p,p$ 都为正。右边才是 $\operatorname{Pois}(p\mu)$ 的零计数概率，故 $X(I)$ 不服从泊松分布。
+
+最后，$\Pr(X(I)>0)=p(1-e^{-\mu})>0$，$\Pr(Y(I)>0)=(1-p)(1-e^{-\mu})>0$。但两类计数不可能同时为正，因为一次抽签把所有点送往同一类。所以它们不独立。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 题解。** 记 $I_1=(0,1]$、$I_2=(1,2]$，两段门槛分别为 $p_1=1/3$、$p_2=2/3$。给定两段原计数 $n_1,n_2$，第一段使用前 $n_1$ 个均匀变量，第二段使用紧接着的 $n_2$ 个。两个编号块不交，且均匀变量列独立于原计数。因而可以按引理 1.3 的选位置方法在各段分别计算，只是两段用的参数不同。再乘上两段总数的联合概率，由定义 1.1 的独立增量，对任意非负整数 $a_j,b_j$ 得
+$$
+\begin{aligned}
+&\Pr(X(I_1)=a_1,\ Y(I_1)=b_1,\ X(I_2)=a_2,\ Y(I_2)=b_2)\\
+&\quad=\prod_{j=1}^2
+   \left[\pi_\lambda(a_j+b_j)\binom{a_j+b_j}{a_j}
+          p_j^{a_j}(1-p_j)^{b_j}\right]\\
+&\quad=\prod_{j=1}^2 \pi_{\lambda p_j}(a_j)\,\pi_{\lambda(1-p_j)}(b_j).
+\end{aligned}
+$$
+最后一步是在每一段分别做命题 1.4 的阶乘化简。四个计数因此相互独立。$X(K)=X(I_1)+X(I_2)$ 和 $Y(K)=Y(I_1)+Y(I_2)$ 是对互不重叠的两组计数分别求和，故也独立。
+
+若两个独立泊松变量的参数是 $u,v$，则它们的和在非负整数 $k$ 处的概率由二项式定理给出：
+$$
+\sum_{i=0}^k e^{-(u+v)}\frac{u^i v^{k-i}}{i!(k-i)!}
+=e^{-(u+v)}\frac{(u+v)^k}{k!}.
+$$
+这里 $p_1+p_2=1$，且 $(1-p_1)+(1-p_2)=1$，所以两类合计数的参数都是 $\lambda$。其联合概率为 $\pi_\lambda(a)\pi_\lambda(b)$。
+
+由定义 1.1，$N(K)\sim\operatorname{Pois}(2\lambda)$，且 $\lambda>0$，故每个非负整数 $n$ 都可以用作条件。又因为 $X(K)+Y(K)=N(K)$，对 $0\le k\le n$，
+$$
+\Pr(X(K)=k\mid N(K)=n)
+=\frac{\pi_\lambda(k)\pi_\lambda(n-k)}{\pi_{2\lambda}(n)}
+=\binom nk\,2^{-n}.
+$$
+其余取值的概率为零。这是给定合并总数后的二项分布，参数为 $n,1/2$，并不是固定每段总数之后的分布。若真的把 $I_1$ 的门槛改成 $1/2$，由命题 1.4，该段 $A$ 类计数将服从 $\operatorname{Pois}(\lambda/2)$，而反例 1.7 中它服从 $\operatorname{Pois}(\lambda/3)$。所以不能这样替换。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 有记录就是事件 $\{R_1\le L\}$，由命题 2.3，其概率 $1-e^{-\lambda\pi L^2}$ 为正。对 $0\le r\le L$，事件 $\{R_1\le r\}$ 包含在有记录事件中，所以
+$$
+\Pr(R_1\le r\mid R_1\le L)
+=\frac{1-e^{-\lambda\pi r^2}}{1-e^{-\lambda\pi L^2}}.
+$$
+在 $r<0$ 时分布函数为零，在 $r>L$ 时为一。
+
+对 $0<r\le L$，由 $\lim_{x\to0}(1-e^{-x})/x=1$，上式趋于 $r^2/L^2$；在 $r=0$ 时也得到零。极限是圆盘中一个按面积均匀的点到圆心的距离分布，这也与命题 2.7 取 $n=k=1$ 一致。它不是强度为零时的条件分布：按命题 2.3，那时没有记录，不能用一个概率为零的有记录事件作上述条件化。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 令 $h=|D_1\cap D_2|$。两个圆盘都空，恰好等价于它们的并集为空。并集是有界 Borel 集，面积为 $2\pi r^2-h$，故由定义 2.1，
+$$
+\Pr(E_1\cap E_2)=e^{-\lambda(2\pi r^2-h)}.
+$$
+每个圆盘单独为空的概率都是 $e^{-\lambda\pi r^2}>0$。因此
+$$
+\Pr(E_2\mid E_1)=e^{-\lambda(\pi r^2-h)}.
+$$
+这等于未加条件时的 $\Pr(E_2)$ 当且仅当 $h=0$，所以这也正是两事件独立的条件。
+
+若 $d<2r$，两站中点周围半径为 $r-d/2$ 的圆盘由三角不等式包含在交集中，故 $h>0$。若 $d>2r$，两盘不交；若 $d=2r$，它们只在中点相切，交集面积仍为零。因此独立当且仅当 $d\ge 2r$。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** 将大盘分成 $D(o,a)$、$D(o,b)\setminus D(o,a)$ 和 $D(o,L)\setminus D(o,b)$ 三块。由 $a^2=L^2/3$ 和 $b^2=2L^2/3$，三块面积各占大盘的 $1/3$。按命题 2.6，给定总数是四，每个随机编号点独立地以概率 $1/3$ 落入各块。
+
+由式 (2.1)，$R_1>a$ 要求第一块没有点，$R_3\le b$ 要求前两块合计至少三个点。因此第二、三块的点数只能分别为 $(3,1)$ 或 $(4,0)$。两种情况互斥，所求概率为
+$$
+\binom 43\left(\frac13\right)^3\frac13
++\left(\frac13\right)^4
+=\frac{5}{81}.
+$$
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 当 $0\le r<L$，小盘至多有 $n<k$ 个点，由式 (2.1)，条件尾概率为一。对 $r\ge L$，令
+$$
+A=D(o,r)\setminus D(o,L),\qquad
+\mu=\lambda\pi(r^2-L^2).
+$$
+$A$ 与内盘不相交，因而由定义 2.1，$N(A)$ 独立于内盘计数，并服从 $\operatorname{Pois}(\mu)$。给定内盘有 $n$ 个点后，$R_k>r$ 等价于 $N(A)\le k-n-1$，于是
+$$
+\Pr(R_k>r\mid N(D(o,L))=n)
+=e^{-\mu}\sum_{j=0}^{k-n-1}\frac{\mu^j}{j!},\qquad r\ge L.
+$$
+$r=L$ 时外环为空，公式给出一。
+
+当 $k=n+1$ 时，和式只剩 $j=0$ 一项。对每个 $s\ge 0$，取 $r=\sqrt{L^2+s/\pi}$，得到
+$$
+\Pr\bigl(\pi(R_{n+1}^2-L^2)>s\mid N(D(o,L))=n\bigr)=e^{-\lambda s}.
+$$
+因此面积增量的条件分布是率为 $\lambda$ 的指数分布。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 记 $Q=R_1^2/R_2^2$。由命题 2.9，分子、分母几乎必然为正且有限。固定 $b>0$ 和 $0\le q\le 1$，令 $M=N(D(o,b))$。按式 (2.1)，$R_2\le b$ 恰好等价于 $M\ge 2$。
+
+给定 $M=n\ge 2$，按命题 2.6 随机编号。各点的标准化平方半径
+$$
+V_i=\frac{\|X_i-o\|^2}{b^2},\qquad 1\le i\le n,
+$$
+相互独立，且由面积比例公式在 $[0,1]$ 上均匀。它们几乎必然不并列，而 $Q$ 是最小值除以第二小值。先指定不同的编号 $i,j$ 分别占据这两个名次。若第二小值 $V_j$ 落在 $v$ 处，要使 $Q\le q$，就要 $V_i\le qv$，其余 $n-2$ 个值都大于 $v$。利用独立的均匀密度对 $v$ 积分，这个指定名次且满足比值条件的概率是
+$$
+\int_0^1 qv(1-v)^{n-2}\,dv.
+$$
+对 $n(n-1)$ 个互斥的有序编号对求和。所得概率是取 $q=1$ 时的 $q$ 倍，而取 $q=1$ 时事件必然发生。因此 $\Pr(Q\le q\mid M=n)=q$。
+
+现在对 $n\ge 2$ 求全概率，得到
+$$
+\Pr(Q\le q,\ R_2\le b)
+=\sum_{n=2}^\infty q\,\Pr(M=n)
+=q\,\Pr(R_2\le b).
+$$
+令 $b$ 趋于无穷，由 $R_2$ 几乎必然有限可得 $\Pr(Q\le q)=q$。这给出均匀分布；上面的联合概率也正是两个边缘概率的乘积。范围以外的阈值由 $0\le Q\le 1$ 和 $R_2>0$ 直接处理，所以联合分布函数处处因子化，$Q$ 与 $R_2$ 独立。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解答。** 令 $U=N(A\setminus B)$、$V=N(A\cap B)$、$W=N(B\setminus A)$。这三个区域两两不交，面积都为 $1$，故按定义 3.1，$U,V,W$ 是相互独立的 $\operatorname{Pois}(\lambda)$ 随机变量。原来的读数是
+$$
+2(U+V)-(V+W)=2U+V-W.
+$$
+由命题 3.3，均值为 $(2+1-1)\lambda=2\lambda$，方差为 $(2^2+1^2+(-1)^2)\lambda=6\lambda$。
+
+另一方面，$\operatorname{Cov}(N(A),N(B))=\operatorname{Cov}(U+V,V+W)$。将协方差展开，不同计数间的项因独立性为零，只留下 $\operatorname{Var}(V)=\lambda$。这项正协方差正是两扇窗共享的点所贡献的。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解答。** 命题 3.4 把均值约束化为 $\int_D f(x)\,dx=m/\lambda$。令 $c=m/(\lambda a)$，则常权重 $c\mathbf{1}_D$ 满足该约束，且方差有限。不属于 $L^2$ 的候选权重按命题 3.5 有无穷方差，不可能达到最小值。
+
+对任一属于 $L^2$ 的候选权重，$\int_D(f-c)\,dx=0$。展开 $f=(f-c)+c$ 的平方并积分，得到
+$$
+\int_D f^2\,dx=\int_D(f-c)^2\,dx+ac^2.
+$$
+由命题 3.5，最小方差是 $\lambda ac^2=m^2/(\lambda a)$。等号恰在 $f=c$ 于 $D$ 上面积几乎处处成立时取得，因为非负的平方差积分为零恰好意味着平方差几乎处处为零。因此，达到最小值的权重正是与 $c\mathbf{1}_D$ 面积几乎处处相同的那些权重，包括 $m=0$ 时的零权重。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解答。** 权重处处有限，并且只在有界的单位方窗中非零。按定义 3.1，窗内计数几乎必然有限，所以不论 $\alpha$ 取何值，$I(u_\alpha)$ 都几乎必然有限。
+
+对 $p=1,2$，先沿 $y$ 积分，得到
+$$
+\int u_\alpha(x)^p\,dx=\int_0^1 t^{-p\alpha}\,dt.
+$$
+当 $p\alpha<1$ 时，积分等于 $1/(1-p\alpha)$；当 $p\alpha=1$ 时在零端对数发散，当 $p\alpha>1$ 时在零端幂次发散。因此，按命题 3.4，均值在 $0\le\alpha<1$ 时为 $\lambda/(1-\alpha)$，在 $\alpha\ge 1$ 时为 $+\infty$。按命题 3.5 的非负情形，二阶矩有限恰在 $0\le\alpha<1/2$ 时。
+
+对于均值有限的参数，命题 3.5 给出
+$$
+\operatorname{Var}(I(u_\alpha))=
+\begin{cases}
+\lambda/(1-2\alpha), & 0\le\alpha<1/2,\\
++\infty, & 1/2\le\alpha<1.
+\end{cases}
+$$
+当 $\alpha\ge1$ 时，均值已不是有限实数，不能按本章的定义把读数减去均值来求方差。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解答。** 固定 $Q$ 内一点，利用给定的不等式可知 $f$ 在 $Q$ 内有界。因此 $f,s_n$ 都属于 $L^1\cap L^2$。对每个方格 $C$，$s_n$ 的常数取值为 $|C|^{-1}\int_C f(y)\,dy$，故 $\int_C s_n\,dx=\int_C f\,dx$。将等式对各格相加，命题 3.4 就给出两个读数均值相等。
+
+对 $x\in C$，方格直径不超过 $\sqrt{2}/n$，所以
+$$
+|s_n(x)-f(x)|
+\le \frac{1}{|C|}\int_C |f(y)-f(x)|\,dy
+\le \frac{\sqrt{2}L}{n}.
+$$
+两权重之差在窗外为零，且窗面积为 $1$，故 $\int(s_n-f)^2\,dx\le 2L^2/n^2$。按定义 3.2，读数之差是 $I(s_n-f)$，它已有零均值。所以其二阶矩等于方差，由命题 3.5 得
+$$
+\mathbb E[(I(s_n)-I(f))^2]
+=\lambda\int(s_n-f)^2\,dx
+\le \frac{2\lambda L^2}{n^2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解答。** $f_n$ 在紧集 $[1,n+1]\times[0,1]$ 外为零。各 $A_k$ 两两不交且面积为 $1$，所以对 $n>m$，
+$$
+\int(f_n-f_m)^2\,dx=\sum_{k=m+1}^n \frac1{k^2}.
+$$
+平方倒数级数收敛，右边随 $m,n\to\infty$ 趋于零，这正是权重在面积 $L^2$ 中的柯西条件。
+
+记 $Y_n=I(f_n)$、$\mu_n=\mathbb E Y_n$、$Z_n=Y_n-\mu_n$。按命题 3.3，
+$$
+\mu_n=\lambda\sum_{k=1}^n\frac1k,\qquad
+\operatorname{Var}(Y_n)=\lambda\sum_{k=1}^n\frac1{k^2}.
+$$
+$Z_n-Z_m$ 是差权重 $f_n-f_m$ 的带权和减去它自身的均值，故仍由命题 3.3，
+$$
+\mathbb E[(Z_n-Z_m)^2]=\lambda\sum_{k=m+1}^n\frac1{k^2}\longrightarrow 0.
+$$
+题给的均方完备性因此保证 $Z_n$ 有均方极限。
+
+原始的 $Y_n$ 则随 $n$ 单调递增，因为加进来的项都是非负的。记其极限为 $Y$，允许 $Y=+\infty$。调和级数发散，所以 $\mu_n\to+\infty$；同时 $\operatorname{Var}(Y_n)$ 有统一的有限上界。对任一正整数 $M$，取 $n$ 足够大使 $\mu_n>M$。在 $Y_n\le M$ 时，$(Y_n-\mu_n)^2\ge(\mu_n-M)^2$，故
+$$
+\mathbb P(Y\le M)\le\mathbb P(Y_n\le M)
+\le\frac{\operatorname{Var}(Y_n)}{(\mu_n-M)^2}.
+$$
+令 $n\to\infty$，得到 $\mathbb P(Y\le M)=0$。由于 $Y$ 有限的事件是这些事件的可数并，$Y=+\infty$ 几乎必然成立。
+
+</div>

@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "graph-diffusion-mathematics",
+  "title": "图上扩散的数学",
+  "description": "图上扩散的数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-graph-diffusion-mathematics",
+      "file": "01_introduction_to_graph_diffusion_mathematics.md",
+      "title": "第一章　热量守恒和图连通性怎样控制平衡"
+    },
+    {
+      "id": "diffusion-time",
+      "file": "02_diffusion_time.md",
+      "title": "第二章　图上点热源如何展开成转移核"
+    },
+    {
+      "id": "dirichlet-boundary-energy",
+      "file": "03_dirichlet_boundary_energy.md",
+      "title": "第三章　图的一段边界固定后内部怎样达到平衡"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
