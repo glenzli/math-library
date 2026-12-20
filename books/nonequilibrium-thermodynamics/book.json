@@ -29,6 +29,11 @@
       "title": "第三章　多座热库怎样通过一张网络走向同温"
     },
     {
+      "id": "heat-network-equilibrium-sensitivity",
+      "file": "04_heat_network_equilibrium_sensitivity.md",
+      "title": "第四章　同一张导热网络在长期通电后哪里最热"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

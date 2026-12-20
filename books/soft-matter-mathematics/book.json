@@ -29,6 +29,11 @@
       "title": "第三章　细长圆柱液柱为什么偏爱某些波长"
     },
     {
+      "id": "capillary-wetting-contact-line",
+      "file": "04_capillary_wetting_contact_line.md",
+      "title": "第四章　液滴的边缘为什么停在特定接触角"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

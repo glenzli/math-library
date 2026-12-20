@@ -29,6 +29,11 @@
       "title": "第三章　已知平均值的辅助变量怎样降低抽样误差"
     },
     {
+      "id": "stratified-fixed-allocation",
+      "file": "04_stratified_fixed_allocation.md",
+      "title": "第四章　怎样把有限的样本分给差异很大的层"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

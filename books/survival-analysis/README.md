@@ -9,6 +9,7 @@
 1. [右删失下的风险集与乘积极限](01_introduction_to_survival_analysis.md)
 2. [风险集如何累加成累计风险](02_nelson_aalen.md)
 3. [两种事件竞争时哪一个先发生](03_competing_risk_incidence.md)
+4. [改变一个风险率会怎样改变另一种结果的发生率](04_competing_risk_discrete_intervention.md)
 
 [习题解答](SOLUTIONS.md)
 

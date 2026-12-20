@@ -29,6 +29,11 @@
       "title": "第三章　四种读数怎样拼回一束光的偏振状态"
     },
     {
+      "id": "polarization-jones-mueller",
+      "file": "04_polarization_jones_mueller.md",
+      "title": "第四章　一块理想波片怎样在偏振球上转动光"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -29,6 +29,11 @@
       "title": "第三章　两种事件竞争时哪一个先发生"
     },
     {
+      "id": "competing-risk-discrete-intervention",
+      "file": "04_competing_risk_discrete_intervention.md",
+      "title": "第四章　改变一个风险率会怎样改变另一种结果的发生率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -282,3 +282,127 @@ $$
 由命题 3.7 的低频和高频极限，可取 $0<\delta<1/100$ 和 $R>1$，使 $E''(\delta)$ 与 $E''(R)$ 都小于 $1/2$。损耗模量连续，所以在闭区间 $[\delta,1/10]$ 上取得最大值。内部点 $1/100$ 的值比两端都大，故最大值在区间内部取得，给出一个局部极大点。同理，在 $[1/10,R]$ 上，内部点 $1$ 的值也比两端都大，故又有一个内部极大点。这两个点分居 $1/10$ 两侧，因而不同。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 在 $0\le t<T$，载荷与一直保持 $\sigma_*$ 的阶跃试验相同，由命题 4.2 得 $\varepsilon(t)=\sigma_*J(t)$。
+
+在 $t\ge T$，单独弹簧的应变为零，而第 $i$ 个支路仍记得 $[0,T)$ 上的应力。用式 (4.2) 得
+$$
+\begin{aligned}
+\varepsilon_i(t)
+&=\frac{\sigma_*}{\eta_i}\int_0^T e^{-(t-s)/\tau_i}\,ds\\
+&=\sigma_*w_i(1-e^{-T/\tau_i})e^{-(t-T)/\tau_i}.
+\end{aligned}
+$$
+所以
+$$
+\varepsilon(t)=
+\begin{cases}
+0,&t<0,\\
+\sigma_*J(t),&0\le t<T,\\
+\sigma_*\displaystyle\sum_{i=1}^n
+w_i(1-e^{-T/\tau_i})e^{-(t-T)/\tau_i},&t\ge T.
+\end{cases}
+$$
+在 $T$ 左侧，总应变趋于 $\sigma_*J(T)$；在 $T$ 右侧，总应变趋于 $\sigma_*[J(T)-J_0]$。因此改变量是 $-J_0\sigma_*$。没有单独串联的弹簧时，卸载瞬间没有应变跳变。
+
+因为 $T>0$ 且各 $w_i,\tau_i>0$，卸载后各项都在有限时刻严格为正，长期则趋于零。单个支路的卸载是第一章练习 1.2 中的特例。
+
+若从 $T$ 起改施恒定应力 $S<0$，各支路在 $T$ 仍连续，其应变之和为 $A=\sigma_*[J(T)-J_0]>0$。新总应变的右极限是 $A+J_0S$，故 $J_0=0$ 时有限反拉无法让它立即归零；若 $J_0>0$，唯一能归零的是 $S=-A/J_0$。但此后由式 (4.2)，每个支路以 $w_i S<0$ 为终值，从正的 $\varepsilon_i(T)$ 出发按指数严格下降，而弹簧项恒为 $J_0 S$。所以总应变在每个 $t>T$ 都比零小，不可能一直保持为零。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 以 $\mathrm{MPa}^{-1}$ 为柔量单位，以 $\mathrm{MPa}^{-1}\mathrm{s}^{-1}$ 为斜率单位。由式 (4.3)，$J_0=1/8$，两个支路的权重之和为 $5/8-1/8=1/2$。由式 (4.4) 在 $m=0$ 时的右极限，初始斜率为 $w_1/\tau_1+w_2/\tau_2$。因此权重的数值满足
+$$
+w_1+w_2=\frac12,\qquad w_1+\frac{w_2}{4}=\frac14.
+$$
+解得 $w_1=1/6$、$w_2=1/3$。由 $E_i=1/w_i$、$\eta_i=\tau_i E_i$，得到
+$$
+\begin{aligned}
+E_0&=8\,\mathrm{MPa},\\
+E_1&=6\,\mathrm{MPa},&\quad \eta_1&=6\,\mathrm{MPa}\cdot\mathrm{s},\\
+E_2&=3\,\mathrm{MPa},&\quad \eta_2&=12\,\mathrm{MPa}\cdot\mathrm{s}.
+\end{aligned}
+$$
+这些数均为有限正数；两个线性方程唯一确定权重，所以在给定的时间标号下没有别的参数选择。
+
+若初始斜率的数值改为 $b$，其余要求不变，则
+$$
+b=w_1+\frac{1/2-w_1}{4}=\frac18+\frac34w_1.
+$$
+两条支路都存在且参数为有限正数，等价于 $0<w_1<1/2$，其中 $w_2=1/2-w_1$。因此 $b$ 的范围是 $(1/8,1/2)$，斜率单位仍为 $\mathrm{MPa}^{-1}\mathrm{s}^{-1}$。区间内每个 $b$ 都给出一对正权重，并可按前述公式构造元件。下端点要求快支路权重为零，上端点要求慢支路权重为零，均不符合题设。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 令 $\lambda_i=1/\tau_i$、$b_i=w_i e^{-\lambda_i t}>0$。由式 (4.3) 和式 (4.4)，$D=\sum_i b_i$、$J'=\sum_i b_i\lambda_i$、$-J''=\sum_i b_i\lambda_i^2$。因此
+$$
+r_D=\frac{\sum_i b_i\lambda_i}{\sum_i b_i},\qquad
+r_v=\frac{\sum_i b_i\lambda_i^2}{\sum_i b_i\lambda_i}.
+$$
+两分母均为正。通分并将分子中的非对角项配对，得到
+$$
+r_v-r_D=
+\frac{\sum_{i<j}b_i b_j(\lambda_i-\lambda_j)^2}
+     {(\sum_i b_i)(\sum_i b_i\lambda_i)}\ge0.
+$$
+在任何有限 $t$ 时各 $b_i$ 仍严格为正，所以取等当且仅当所有迟滞时间相同。也就是说，增长率的相对衰减至少与差额的相对衰减一样快。
+
+$D$ 与 $J'$ 都是有限正指数和，率集同为 $\{\lambda_i\}$，系数分别为 $w_i$ 和 $w_i\lambda_i$。第三章练习 3.3 的对数衰减率结论适用于这两个和：两种衰减率均不增，多速率时均严格下降，同速率时均恒定；两者都趋于最小速率 $1/\max_i\tau_i$。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 由命题 4.2，取 $J_0=0$、$w=1/E$、$\tau=\eta/E$，得
+$$
+J_E(t)=\frac{1-e^{-Et/\eta}}{E}
+=\frac1\eta\int_0^t e^{-Es/\eta}\,ds.
+$$
+对 $x\ge 0$，有 $0\le 1-e^{-x}=\int_0^x e^{-u}\,du\le x$。所以
+$$
+0\le \frac{t}{\eta}-J_E(t)
+=\frac1\eta\int_0^t(1-e^{-Es/\eta})\,ds
+\le \frac{Et^2}{2\eta^2}.
+$$
+在 $[0,T]$ 上，误差至多为 $ET^2/(2\eta^2)$，随 $E\downarrow 0$ 趋于零，故收敛一致。
+
+对每个固定的 $E>0$，$J_E(t)$ 不超过 $1/E$，而 $t/\eta$ 随 $t$ 无界增长。因此在整个半轴上，误差对每个 $E>0$ 都是无界的，不可能一致收敛。正模量模型有平台 $1/E$；极限曲线没有平台。它正是去掉弹簧后的黏壶柔量：在恒定应力 $\sigma_*$ 下，$\eta\dot\varepsilon=\sigma_*$ 从零初值给出 $\varepsilon(t)=\sigma_*t/\eta$。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 命题 4.8 的式 (4.6) 在 $t=0$ 时积分为零，故 $G(0)=1/J_0$。
+
+在静止状态，各支路应变不再变化。由式 (4.1)，若该状态的应力为 $\sigma_{\mathrm{eq}}$，则第 $i$ 个支路的应变是 $w_i\sigma_{\mathrm{eq}}$。所以
+$$
+\varepsilon_*=\left(J_0+\sum_i w_i\right)\sigma_{\mathrm{eq}}
+=J_\infty\sigma_{\mathrm{eq}},
+\qquad
+\sigma_{\mathrm{eq}}=\frac{\varepsilon_*}{J_\infty},
+$$
+其中 $J_\infty$ 的表达式来自命题 4.5。下面证明应力确实趋向这个值。
+
+记 $u_i(t)=\varepsilon_i(t)-w_i\sigma_{\mathrm{eq}}$。由于试验中总应变固定，式 (4.1) 给出
+$$
+\sigma(t)-\sigma_{\mathrm{eq}}=-\frac1{J_0}\sum_k u_k(t).
+$$
+将静止方程从支路微分方程中减去，得到
+$$
+\eta_i\dot u_i=-E_i u_i-\frac1{J_0}\sum_k u_k.
+$$
+令 $V(t)=\frac12\sum_i\eta_i u_i(t)^2$，以及 $\lambda_*=\min_i(E_i/\eta_i)>0$。逐项求导可得
+$$
+V'(t)=-\sum_iE_i u_i(t)^2-\frac1{J_0}\left(\sum_i u_i(t)\right)^2
+\le -2\lambda_* V(t).
+$$
+因此 $(e^{2\lambda_*t}V(t))'\le 0$，从而 $0\le V(t)\le V(0)e^{-2\lambda_*t}$。每个 $\eta_i$ 都为正，所以每个 $u_i$ 都趋于零。于是 $\sigma(t)\to\sigma_{\mathrm{eq}}$，除以 $\varepsilon_*$ 即得 $G(t)\to1/J_\infty$。
+
+</div>

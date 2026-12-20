@@ -9,6 +9,7 @@
 1. [逐轮选择中的投影更新与后悔界](01_introduction_to_online_convex_optimization.md)
 2. [多个预测意见怎样用乘法重分权重](02_regret_multiplicative_weights.md)
 3. [每轮损失有曲率时后悔量为何只按对数增长](03_logarithmic_regret_strong_convex.md)
+4. [为什么预测概率的对数损失能给常数级比较界](04_expert_mixability_log_loss.md)
 
 [习题解答](SOLUTIONS.md)
 

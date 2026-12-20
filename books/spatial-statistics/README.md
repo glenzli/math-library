@@ -9,6 +9,7 @@
 1. [未知常数均值下的最优线性插值](01_introduction_to_spatial_statistics.md)
 2. [两站的差值如何反映空间相关](02_spatial_variogram.md)
 3. [面平均值的波动为什么不同于点值](03_spatial_change_of_support.md)
+4. [知道几个地区的平均值怎样预测另一个地区](04_areal_gaussian_linear_prediction.md)
 
 [习题解答](SOLUTIONS.md)
 

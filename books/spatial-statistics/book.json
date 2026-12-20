@@ -29,6 +29,11 @@
       "title": "第三章　面平均值的波动为什么不同于点值"
     },
     {
+      "id": "areal-gaussian-linear-prediction",
+      "file": "04_areal_gaussian_linear_prediction.md",
+      "title": "第四章　知道几个地区的平均值怎样预测另一个地区"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

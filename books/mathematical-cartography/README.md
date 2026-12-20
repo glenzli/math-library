@@ -9,6 +9,7 @@
 1. [圆柱投影何时保持局部角度](01_introduction_to_mathematical_cartography.md)
 2. [地图上面积保持怎样约束纬向缩放](02_map_area_distortion.md)
 3. [一张以某地为中心的地图能保证哪些距离](03_azimuthal_distance_map.md)
+4. [为什么这张地图上的直线恰好沿着大圆](04_gnomonic_geodesic_map.md)
 
 [习题解答](SOLUTIONS.md)
 

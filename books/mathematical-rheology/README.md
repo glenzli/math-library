@@ -9,6 +9,7 @@
 1. [阶跃载荷下的蠕变与松弛](01_introduction_to_mathematical_rheology.md)
 2. [多次加载的应力怎样按记忆核叠加](02_linear_viscoelastic_superposition.md)
 3. [几个简单弹簧和黏壶怎样留下多段松弛](03_maxwell_spectrum_relaxation.md)
+4. [材料在恒定应力下怎样一点点伸长](04_kelvin_spectrum_creep.md)
 
 [习题解答](SOLUTIONS.md)
 

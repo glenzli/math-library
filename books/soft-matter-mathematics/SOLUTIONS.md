@@ -308,3 +308,101 @@ $$
 当 $a_1$ 固定而 $a_0\to0^+$ 时，前者按 $\log(1/a_0)$ 增长，后者按 $a_0^{-2}$ 增长。同一个能量函数，甚至同一段单调降能的幅度区间，也可以对应不同量级的用时。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 由命题 4.3，令 $d=w/2$，则 $d=R\sin\theta$、$h=R(1-\cos\theta)$。因此
+$$
+d^2+h^2=2R^2(1-\cos\theta)=2Rh.
+$$
+由 $h>0$ 可解出
+$$
+R=\frac{d^2+h^2}{2h},\qquad
+\beta=\cos\theta=1-\frac hR=\frac{d^2-h^2}{d^2+h^2},
+\qquad d=\frac w2.
+$$
+接触角为钝角当且仅当 $\beta<0$，也就是 $h>w/2$。等号对应直角。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 变换行列式为 $1$，故面积不变。它可逆，保持固面直线、上半平面和端点顺序，并用正因子乘高度及其导数，因此保留简单性、正则性和端部横截条件。
+
+设原弧的半径为 $R=\sqrt{A_0/f(\alpha)}$。由式 (4.4) 的参数化，变换后的弧长和宽度为
+$$
+L(t)=R\int_{-\alpha}^{\alpha}
+\sqrt{e^{2t}\cos^2\varphi+e^{-2t}\sin^2\varphi}\,d\varphi,
+\qquad w(t)=e^t\,2R\sin\alpha.
+$$
+在有限积分区间上，根号内的量在 $t=0$ 附近一致远离零，可在积分号内微分。于是
+$$
+L'(0)=R\int_{-\alpha}^{\alpha}(\cos^2\varphi-\sin^2\varphi)\,d\varphi
+=R\sin(2\alpha).
+$$
+代入式 (4.1)，得
+$$
+E'(0)=2\gamma R\sin\alpha\,(\cos\alpha-\beta).
+$$
+若 $\cos\alpha>\beta$，取充分小的 $t<0$ 降能，截面变窄；若 $\cos\alpha<\beta$，取充分小的 $t>0$ 降能，截面变宽。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 一条容许圆弧必须是其圆周在固面上侧连接两交点的那一段。命题 4.3 的几何公式给出其宽度
+$$
+w(\theta)=2\sqrt{A_0}\frac{\sin\theta}{\sqrt{f(\theta)}},
+\qquad 0<\theta<\pi.
+$$
+利用 $f'(\theta)=2\sin^2\theta$，得到
+$$
+w'(\theta)=2\sqrt{A_0}\,
+\frac{\theta\cos\theta-\sin\theta}{f(\theta)^{3/2}}.
+$$
+分子中的 $\theta\cos\theta-\sin\theta$ 在 $\theta=0$ 为零，在 $(0,\pi)$ 的导数为 $-\theta\sin\theta<0$，故 $w'(\theta)<0$。由命题 4.8 证明中的两个极限，$w(\theta)$ 从 $+\infty$ 连续减到 $0$。于是给定的正宽度只对应一个角，面积确定半径，端点确定水平位置。
+
+为比较弧长，暂取辅助材料参数 $\widehat\beta=\cos\theta\in(-1,1)$。命题 4.6 表明这条圆弧在面积 $A_0$ 下最小化 $L-\widehat\beta w$。固定端点的所有候选截面都有相同的 $w$，所以这也最小化了 $L$。命题 4.6 的等号条件只允许同一圆弧的平移，而端点已固定，故最短者唯一。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 在命题 4.2 的证明中限制 $V(0)=0$。修正面积的位移 $W$ 支撑在弧内，因而仍可使用。内部测试仍给出常曲率；式 (4.3) 的左端项不再受检验，但右端水平位移可以独立指定，所以 $\cos\theta_R=\beta$。若 $|\beta|\ge1$，这与 $\theta_R\in(0,\pi)$ 矛盾。
+
+虽然没有独立的左端变分条件，常曲率仍通过几何约束决定了左角。由 $n'=\kappa T$，且两端高度相同，
+$$
+\cos\theta_R-\cos\theta_L
+=n_y(L)-n_y(0)=\kappa\bigl(y(L)-y(0)\bigr)=0.
+$$
+故两角均为 $\arccos\beta$。当 $|\beta|<1$，命题 4.3 的圆弧可平移到左端的指定位置。它对两端自由的问题已是驻形，对左端固定的曲线族也就是驻形。反过来，任何固定左端的驻形都已满足命题 4.2 的全部条件，因此必为该圆弧；指定左端后不再有平移自由，故它唯一。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 由练习 4.3，每个 $w_j$ 都对应唯一的定面积圆弧角 $\alpha_j\in(0,\pi)$，且同宽圆弧的弧长不大于原弧长。因此若
+$$
+e_\beta(\alpha)=L(\alpha)-\beta w(\alpha)
+$$
+表示圆弧的能量除以 $\gamma$，就有 $E_j/\gamma\ge e_\beta(\alpha_j)$。
+
+由 $L(\alpha)=2\sqrt{A_0}\,\alpha/\sqrt{f(\alpha)}$ 和 $f'(\alpha)=2\sin^2\alpha$，
+$$
+L'(\alpha)
+=2\sqrt{A_0}\,\frac{\alpha\cos^2\alpha-\sin\alpha\cos\alpha}{f(\alpha)^{3/2}}
+=\cos\alpha\, w'(\alpha).
+$$
+故 $e_\beta'(\alpha)=(\cos\alpha-\beta)w'(\alpha)$，其中 $w'(\alpha)<0$。
+
+若 $\beta=-1$，则 $e_{-1}$ 严格递减，且由命题 4.8 证明中的极限，$e_{-1}(\alpha)\to2\sqrt{\pi A_0}$ 当 $\alpha\uparrow\pi$。若某个子列上 $w_j\ge\varepsilon>0$，令 $w(\alpha_\varepsilon)=\varepsilon$，则该子列上 $\alpha_j\le\alpha_\varepsilon$，从而
+$$
+E_j/\gamma\ge e_{-1}(\alpha_\varepsilon)>2\sqrt{\pi A_0}.
+$$
+这是一个固定的正能量差，与假设矛盾，故 $w_j\to0$。
+
+若 $\beta=1$，则 $e_1$ 严格递增，且 $\alpha\downarrow0$ 时 $e_1(\alpha)\to0$。若某个子列上 $w_j\le M$，其中 $M>0$ 有限，令 $w(\alpha_M)=M$，则该子列上 $\alpha_j\ge\alpha_M$，从而 $E_j/\gamma\ge e_1(\alpha_M)>0$，同样矛盾。因此 $w_j\to+\infty$。
+
+</div>

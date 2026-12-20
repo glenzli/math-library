@@ -29,6 +29,11 @@
       "title": "第三章　一张以某地为中心的地图能保证哪些距离"
     },
     {
+      "id": "gnomonic-geodesic-map",
+      "file": "04_gnomonic_geodesic_map.md",
+      "title": "第四章　为什么这张地图上的直线恰好沿着大圆"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

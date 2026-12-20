@@ -245,3 +245,111 @@ T=\frac{2\pi}{26/9}=\frac{9\pi}{13}.
 $$
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 把从新截面起算的转角记作 $s=\theta-\varphi$。角度方程的解为
+$$
+\rho(\varphi+s)=uG_\varphi(s),\qquad
+G_\varphi(s)=\exp\bigl(\sin(\varphi+s)-\sin\varphi-s/2\bigr).
+$$
+在 $0\le s\le2\pi$ 上有 $G_\varphi(s)\le e^2$，故例如 $|u|<1/(4e^2)$ 时，这段解一直在环带内。首次返回时 $s=2\pi$，所以
+$$
+P_\varphi(u)=uG_\varphi(2\pi)=e^{-\pi}u.
+$$
+按式 (4.2) 把角度换回时间，得到
+$$
+T_\varphi(u)=\int_0^{2\pi}\frac{ds}{1+uG_\varphi(s)}.
+$$
+由于 $T_\varphi(0)=2\pi$，差商为
+$$
+\frac{T_\varphi(u)-T_\varphi(0)}{u}
+=-\int_0^{2\pi}\frac{G_\varphi(s)}{1+uG_\varphi(s)}\,ds.
+$$
+$G_\varphi$ 有界，所以被积函数在 $u\to0$ 时一致趋于 $G_\varphi(s)$。因此
+$$
+T_\varphi'(0)=-\int_0^{2\pi}G_\varphi(s)\,ds<0,
+$$
+严格不等号来自 $G_\varphi(s)>0$。换射线没有改变本例的一圈偏差倍率，但这不意味着邻近轨线都用同一时间返回。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 在截面上 $\theta=0$，$\rho=u$，故对 $0<|u|<1/2$，由式 (4.2) 有
+$$
+\left.\frac{d|\rho|}{dt}\right|_{t=0}
+=(1+u)|u|(-2/3+u)<0.
+$$
+因此出发后的一小段时间里，距离确实在缩小。但沿整个圆的径向线性系数为
+$$
+F_\rho(0,\theta)=\tfrac13-\cos\theta.
+$$
+这个 $F$ 光滑、关于 $\theta$ 为 $2\pi$ 周期，且 $F(0,\theta)=0$，所以命题 4.4 适用，给出 $m=\exp(2\pi/3)>1$。再由命题 4.6，圆轨道不稳定。起点的系数是负的，一圈积分却是正的；二者回答的是不同的问题。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 负号场有 $F_\rho(0,\theta)=0$，也有 $F_\theta(0,\theta)=0$。把式 (4.2) 的原时间方程沿圆轨道线性化，得到 $\dot v=0$、$\dot w=v$。因此 $v(t)=v(0)$，$w(t)=w(0)+tv(0)$。经过时间 $2\pi$ 的线性变分矩阵是
+$$
+\begin{pmatrix}
+1&0\\
+2\pi&1
+\end{pmatrix}.
+$$
+它的两个特征值都是 $1$，却不是单位矩阵：非零径向变分会带来角度变分。这个角度变化不直接贡献到圆的距离。至于径向变分在线性方程中保持不变，也不排除原方程中的三次项使真实的径向偏差缩小。例 4.7 正是用原方程证明了这种吸引性，并没有要求相位误差也趋于零。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 在角度方程中求导，得
+$$
+\frac{dv}{d\theta}
+=e^{-\sin\theta}\left(\frac{d\rho}{d\theta}-\cos\theta\,\rho\right)
+=e^{\sin\theta}v^2.
+$$
+设 $v_0=e^{-\sin\theta_0}u$。当 $v_0\ne0$ 时，积分 $(1/v)'=-e^{\sin\theta}$ 得到
+$$
+v(\theta)=
+\frac{v_0}{1-v_0\int_{\theta_0}^{\theta}e^{\sin s}\,ds}.
+$$
+当 $v_0=0$ 时，解恒为零。令 $B=\int_0^{2\pi}e^{\sin s}\,ds>0$。从 $\Sigma$ 出发有 $v_0=u$，返回时也有 $v=\rho$，故
+$$
+P(u)=\frac{u}{1-Bu}
+$$
+对足够小的 $u$ 成立。这里一圈返回的存在性由命题 4.4 保证，因为本题的 $F$ 满足其中的光滑性、周期性及零偏差条件。
+
+从任意角度的内侧出发时，$v_0<0$，分母随角度增加且不小于 $1$。于是 $|\rho|\le e|v_0|\le e^2|u|$。取 $|u|<1/(4e^2)$，解便留在 $|\rho|<1/4$ 内，可以一直走下去，且 $\theta$ 趋于无穷。由于 $e^{\sin s}\ge e^{-1}$，分母趋于无穷，故 $v\to0$，进而 $\rho\to0$。
+
+在外侧，取固定 $\eta>0$，足够小，使得 $0<u<\eta$ 时返回公式适用且 $1-Bu>0$。从截面上任意 $0<u_0<\eta$ 出发，只要各次返回仍在这个区间，就有 $1/u_{n+1}=1/u_n-B$。若一直不离开，便有 $1/u_n=1/u_0-nB$ 对所有 $n$ 成立，右侧最终不再为正，与 $u_n>0$ 矛盾。所以某次返回的距离至少为 $\eta$。由定义 4.5，$\Gamma$ 不轨道稳定，尽管它从内侧吸引足够近的轨线。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 由例 4.7，负号场的轨线一直留在环带内，非零偏差保持符号，并满足
+$$
+|\rho(\theta)|^{-2}=|u_0|^{-2}+2H_0(\theta).
+$$
+第 $n$ 次返回在 $\theta=2\pi n$，而 $H_0(2\pi n)=2\pi n$，所以
+$$
+|u_n|^{-2}=|u_0|^{-2}+4\pi n,\qquad
+\lim_{n\to\infty}\sqrt n\,|u_n|=\frac{1}{\sqrt{4\pi}}.
+$$
+要按时间计算，不能把第 $n$ 次返回直接当作时刻 $2\pi n$。由例 4.7，$\rho(t)\to0$，而式 (4.2) 给出
+$$
+\frac{\theta(t)}{t}=1+\frac1t\int_0^t\rho(s)\,ds\longrightarrow 1.
+$$
+这里平均值趋于零：给定任意正的误差界，先取一个固定时刻，使之后的 $|\rho|$ 小于这个界；此前有限一段的积分除以 $t$ 后趋于零。再用 $2H_0(\theta)=2\theta+1-\cos\theta$，得到
+$$
+\frac{|\rho(t)|^{-2}}{t}
+=\frac{|u_0|^{-2}+2\theta(t)+1-\cos\theta(t)}{t}
+\longrightarrow 2.
+$$
+因 $\operatorname{dist}(z(t),\Gamma)=|\rho(t)|$，第二个极限是 $1/\sqrt{2}$。
+
+</div>

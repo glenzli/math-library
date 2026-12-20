@@ -29,6 +29,11 @@
       "title": "第三章　每轮损失有曲率时后悔量为何只按对数增长"
     },
     {
+      "id": "expert-mixability-log-loss",
+      "file": "04_expert_mixability_log_loss.md",
+      "title": "第四章　为什么预测概率的对数损失能给常数级比较界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

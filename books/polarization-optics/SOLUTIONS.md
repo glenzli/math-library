@@ -246,3 +246,77 @@ $$
 若已知总强度为 $P>0$，测 $H,D,C$ 三个通道即可：先算出 $V=P-H$，再用命题 3.4 重建。要证明两个通道不够，把测量映射限制到迹为零的 Hermite 矩阵空间。这个空间由 $S_0=0$ 切出，维数为三，因此两个通道仍有非零的核元素 $K$。以 $(P/2)I_2$ 为中心，取 $0<\varepsilon<P/(2M)$，其中 $M$ 仍为 $K$ 的最大特征值绝对值。两矩阵 $(P/2)I_2\pm\varepsilon K$ 都正定、迹都为 $P$，却给出相同读数。故已知总强度并不能把所需固定通道数减到两个。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 根据定义 4.2，$U_{0,\pi/2}$ 保持第一分量，把第二分量乘以 $i$。因此
+$$
+u'=(2,-3)^T,\qquad J'=u'u'^\dagger=\begin{pmatrix}4&-6\\-6&9\end{pmatrix}.
+$$
+两个分量的相对相位是 $\pi$，公共时间因子下的电场沿 $(2,-3)^T$ 所在的直线振荡，所以输出为完全线偏振。由式 (3.2)，
+$$
+S_0'=13,\qquad \boldsymbol s'=\left(-\frac5{13},-\frac{12}{13},0\right).
+$$
+用第 4.3 节的归一化读数关系，得到
+$$
+\frac{I_{45}'}{S_0'}=\frac{1-12/13}{2}=\frac1{26},
+\qquad
+\frac{I_+'}{S_0'}=\frac12.
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 略去不影响方向的公共复振幅，把入射列向量写成 $(\cos\alpha,\sin\alpha)^T$。定义 4.2 中的 $R_\theta^T$ 先把它写到波片轴坐标里，方向角变成 $\alpha-\theta$。接着 $D_\pi=\operatorname{diag}(1,-1)$ 将第二分量变号，所以在这组轴下，方向角变成 $-(\alpha-\theta)$。最后 $R_\theta$ 把向量换回实验室坐标，方向角加上 $\theta$。因此
+$$
+\alpha'\equiv 2\theta-\alpha\pmod{\pi}.
+$$
+代入题设的度数，$2\theta-12^\circ\equiv62^\circ\pmod{180^\circ}$，所以所有解为 $\theta=37^\circ+90^\circ k$，其中 $k\in\mathbb Z$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 记 $\boldsymbol e_1,\boldsymbol e_2,\boldsymbol e_3$ 为 Stokes 空间的三个正坐标方向。由命题 4.3，$A$ 绕 $\boldsymbol e_1$ 转 $\pi/2$，而 $B$ 的轴是 $(\cos(\pi/2),\sin(\pi/2),0)=\boldsymbol e_2$，同样转 $\pi/2$。
+
+先过 $A$，$r\boldsymbol e_3$ 变成 $-r\boldsymbol e_2$，它在 $B$ 的轴上，故再过 $B$ 不动。先过 $B$ 时，$r\boldsymbol e_3$ 变成 $r\boldsymbol e_1$，再过 $A$ 也不动。正负号来自右手约定：绕第一轴正转时第二轴朝第三轴转；绕第二轴正转时第三轴朝第一轴转。因此两种输出依次为
+$$
+(0,-r,0),\qquad (r,0,0).
+$$
+两次的总强度均为 $S_0$。按第 4.3 节的读数关系，横向归一化读数依次为 $1/2$ 和 $(1+r)/2$。两种顺序仅在 $r=0$ 时给出同一偏振状态，即球心。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 先记 $\rho=\sqrt{s_1^2+s_2^2}$。只用线偏振片时，由命题 4.4 和第三章练习 3.3 的线检偏极值，最小透射比例为 $(1-\rho)/2$，它为零当且仅当 $\rho=1$。由于 $\|\boldsymbol s\|\le1$，这恰要求入射态是赤道上的纯线偏振。
+
+加波片后，总强度和 $\|\boldsymbol s\|$ 都不变，故任意输出 $\boldsymbol s'$ 都有 $\sqrt{(s_1')^2+(s_2')^2}\le\|\boldsymbol s\|$。同一线检偏极值公式给出透射比例的下界 $(1-\|\boldsymbol s\|)/2$。为达到它，在 $\rho>0$ 时取命题 4.3 的波片转轴 $\boldsymbol n_\theta=(s_1,s_2,0)/\rho$，在 $\rho=0$ 时任取一条赤道轴。把 $\boldsymbol s$ 分成沿轴与垂直于轴两项。前一项在赤道上并保持不动，后一项是第三轴上的向量，经直角转动后也落在赤道上。因此 $s_3'=0$，方向调到相应线检偏极小处即达到下界。
+
+加波片能严格压得更暗当且仅当 $s_3\ne0$，并且能完全消光当且仅当入射态为纯态，即 $\|\boldsymbol s\|=1$。实际消光时没有可归一化的输出态。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 令 $M=T^\dagger T$。对于单位 Jones 输入 $p$，输出总强度为 $\|Tp\|^2=p^\dagger Mp$。横、竖两次测试先给出 $M_{xx}=M_{yy}=1$。由于 $M$ 是厄米矩阵，可写成
+$$
+M=\begin{pmatrix}1&z\\\overline z&1\end{pmatrix}.
+$$
+代入 $p_{45}=(1,1)^T/\sqrt2$ 与 $p_+=(1,i)^T/\sqrt2$，分别得到
+$$
+p_{45}^\dagger Mp_{45}=1+\operatorname{Re}z,\qquad
+p_+^\dagger Mp_+=1-\operatorname{Im}z.
+$$
+两次读数都为 1，所以 $z=0$，即 $T^\dagger T=I_2$。按命题 4.1，这便保证了任意相干矩阵输入的总强度不变。
+
+若省略正圆测试，只能推出 $\operatorname{Re}z=0$。例如取
+$$
+T=\begin{pmatrix}1&i/2\\0&\sqrt3/2\end{pmatrix}.
+$$
+此时 $T^\dagger T$ 的两个对角元均为 1，且 $z=i/2$。横、竖和 $45^\circ$ 的三个测试都通过，但正圆输入的输出强度是 $1/2$，所以这个 $T$ 并不幺正。
+
+</div>

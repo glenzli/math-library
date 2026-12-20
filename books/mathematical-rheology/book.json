@@ -29,6 +29,11 @@
       "title": "第三章　几个简单弹簧和黏壶怎样留下多段松弛"
     },
     {
+      "id": "kelvin-spectrum-creep",
+      "file": "04_kelvin_spectrum_creep.md",
+      "title": "第四章　材料在恒定应力下怎样一点点伸长"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

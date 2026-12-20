@@ -29,6 +29,11 @@
       "title": "第三章　什么时候平衡点旁边会长出一个小周期轨道"
     },
     {
+      "id": "planar-limit-cycle-return-map",
+      "file": "04_planar_limit_cycle_return_map.md",
+      "title": "第四章　绕一圈以后离周期轨道是更近还是更远"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

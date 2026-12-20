@@ -9,6 +9,7 @@
 1. [球形液滴的表面能与压差](01_introduction_to_soft_matter_mathematics.md)
 2. [表面张力如何与重力一起决定液面](02_capillary_interface.md)
 3. [细长圆柱液柱为什么偏爱某些波长](03_plateau_rayleigh_energy.md)
+4. [液滴的边缘为什么停在特定接触角](04_capillary_wetting_contact_line.md)
 
 [习题解答](SOLUTIONS.md)
 
