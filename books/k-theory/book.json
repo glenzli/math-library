@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "k-theory",
+  "title": "K 理论",
+  "description": "从直和的 Grothendieck 群进入向量丛、射影模及广义上同调。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "commutative-monoids-and-grothendieck-groups",
+      "file": "01_commutative_monoids_and_grothendieck_groups.md",
+      "title": "第一章　直和、交换幺半群与 Grothendieck 群"
+    },
+    {
+      "id": "vector-bundles-and-stable-classes",
+      "file": "02_vector_bundles_and_stable_classes.md",
+      "title": "第二章　向量丛与稳定同构类"
+    },
+    {
+      "id": "determinant-of-virtual-bundles",
+      "file": "03_determinant_of_virtual_bundles.md",
+      "title": "第三章　虚向量丛的秩与行列式"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

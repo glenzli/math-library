@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "several-complex-variables",
+  "title": "多复变函数与复几何入门",
+  "description": "从多复变量的圆盘积与全纯性进入解析子集、延拓和复几何。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "polydiscs-and-holomorphic-expansions",
+      "file": "01_polydiscs_and_holomorphic_expansions.md",
+      "title": "第一章　多复变量、圆盘积与局部幂级数"
+    },
+    {
+      "id": "holomorphic-differentials-and-identity",
+      "file": "02_holomorphic_differentials_and_identity.md",
+      "title": "第二章　复微分与多变量恒等原理"
+    },
+    {
+      "id": "holomorphic-functions-on-reinhardt-regions",
+      "file": "03_holomorphic_functions_on_reinhardt_regions.md",
+      "title": "第三章　Reinhardt 区域中的 Laurent 系数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

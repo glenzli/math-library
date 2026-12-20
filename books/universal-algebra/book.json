@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "universal-algebra",
+  "title": "通用代数",
+  "description": "从代数签名、多元运算、同余与商进入等式理论与代数类。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "signatures-and-homomorphisms",
+      "file": "01_signatures_and_homomorphisms.md",
+      "title": "第一章　运算签名、子代数与同态"
+    },
+    {
+      "id": "congruences-and-quotients",
+      "file": "02_congruences_and_quotients.md",
+      "title": "第二章　同余关系与商代数"
+    },
+    {
+      "id": "products-and-subdirect-embeddings",
+      "file": "03_products_and_subdirect_embeddings.md",
+      "title": "第三章　积代数与次直嵌入"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

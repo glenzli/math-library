@@ -1,0 +1,34 @@
+# 微分方程与科学计算
+
+由变化率和初值构造演化曲线，再研究误差、稳定性与空间变量。开读需熟悉一元微积分；线性系统需要线性代数。
+
+当前版本为扩写中的阶段稿。
+
+## 正文
+
+1. [初值问题与积分方程](01_initial_value_and_integral_equations.md)
+2. [局部存在唯一性](02_local_existence_and_uniqueness.md)
+3. [线性常微分方程系统](03_linear_ode_systems.md)
+4. [自治方程、相线与平衡](04_phase_lines_and_equilibria.md)
+5. [显式 Euler 法与全局误差](05_forward_euler_error.md)
+6. [时间离散的稳定性与测试方程](06_linear_stability_of_time_stepping.md)
+7. [显式中点法与二阶误差](07_midpoint_time_stepping_and_error.md)
+8. [线性振子、能量与相图](08_linear_oscillators_and_energy.md)
+9. [ODE 积分形式中的求积误差](09_quadrature_on_ode_integral_forms.md)
+
+- [近年研究导读](FRONTIER.md)
+- [研究资料与来源](SOURCES.md)
+
+[习题解答](SOLUTIONS.md)
+
+## 继续阅读
+
+配合数学分析的极限和完备性、线性代数的矩阵性质，并在后续接优化与变分方法。
+
+下一批章节依学科主线安排如下。
+
+1. 线性系统与相图
+2. 稳定性与 Lyapunov 方法
+3. Euler 与 Runge–Kutta 的一致性和误差
+4. 热方程、波方程与边值问题
+5. 续册：非线性动力系统、PDE、科学计算

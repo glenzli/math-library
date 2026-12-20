@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "id": "differential-equations-and-computation",
+  "title": "微分方程与科学计算",
+  "description": "从常微分方程、稳定性和离散化走向动力系统及偏微分方程。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "initial-value-and-integral-equations",
+      "file": "01_initial_value_and_integral_equations.md",
+      "title": "第一章　初值问题与积分方程"
+    },
+    {
+      "id": "local-existence-and-uniqueness",
+      "file": "02_local_existence_and_uniqueness.md",
+      "title": "第二章　局部存在唯一性"
+    },
+    {
+      "id": "linear-ode-systems",
+      "file": "03_linear_ode_systems.md",
+      "title": "第三章　线性常微分方程系统"
+    },
+    {
+      "id": "phase-lines-and-equilibria",
+      "file": "04_phase_lines_and_equilibria.md",
+      "title": "第四章　自治方程、相线与平衡"
+    },
+    {
+      "id": "forward-euler-error",
+      "file": "05_forward_euler_error.md",
+      "title": "第五章　显式 Euler 法与全局误差"
+    },
+    {
+      "id": "linear-stability-of-time-stepping",
+      "file": "06_linear_stability_of_time_stepping.md",
+      "title": "第六章　时间离散的稳定性与测试方程"
+    },
+    {
+      "id": "midpoint-time-stepping-and-error",
+      "file": "07_midpoint_time_stepping_and_error.md",
+      "title": "第七章　显式中点法与二阶误差"
+    },
+    {
+      "id": "linear-oscillators-and-energy",
+      "file": "08_linear_oscillators_and_energy.md",
+      "title": "第八章　线性振子、能量与相图"
+    },
+    {
+      "id": "quadrature-on-ode-integral-forms",
+      "file": "09_quadrature_on_ode_integral_forms.md",
+      "title": "第九章　ODE 积分形式中的求积误差"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

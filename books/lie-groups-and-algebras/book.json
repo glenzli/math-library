@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "id": "lie-groups-and-algebras",
+  "title": "李群与李代数",
+  "description": "从矩阵交换子、旋转群和光滑群作用进入李代数与表示。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "lie-brackets-and-matrix-algebras",
+      "file": "01_lie_brackets_and_matrix_algebras.md",
+      "title": "第一章　李括号与矩阵李代数"
+    },
+    {
+      "id": "matrix-lie-groups-and-tangent",
+      "file": "02_matrix_lie_groups_and_tangent.md",
+      "title": "第二章　矩阵李群与单位元处的切向量"
+    },
+    {
+      "id": "exponential-and-one-parameter-groups",
+      "file": "03_exponential_and_one_parameter_groups.md",
+      "title": "第三章　矩阵指数与单参数子群"
+    },
+    {
+      "id": "adjoint-action-and-matrix-commutators",
+      "file": "04_adjoint_action_and_matrix_commutators.md",
+      "title": "第四章　矩阵李群的伴随作用与交换子"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

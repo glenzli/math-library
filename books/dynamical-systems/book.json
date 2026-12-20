@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "id": "dynamical-systems",
+  "title": "动力系统与遍历理论",
+  "description": "从迭代、轨道、平衡点和稳定性推进到连续流、混沌与遍历。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "iteration-and-fixed-point-stability",
+      "file": "01_iteration_and_fixed_point_stability.md",
+      "title": "第一章　离散迭代、轨道与固定点稳定性"
+    },
+    {
+      "id": "periodic-orbits-and-invariance",
+      "file": "02_periodic_orbits_and_invariance.md",
+      "title": "第二章　周期轨道与不变集合"
+    },
+    {
+      "id": "continuous-flows-from-ode",
+      "file": "03_continuous_flows_from_ode.md",
+      "title": "第三章　自治微分方程与连续流"
+    },
+    {
+      "id": "poincare-map-and-return-time",
+      "file": "04_poincare_map_and_return_time.md",
+      "title": "第四章　截面、返回时间与 Poincaré 映射"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

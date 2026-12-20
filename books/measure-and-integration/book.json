@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "id": "measure-and-integration",
+  "title": "测度与积分",
+  "description": "从可列集合运算、测度和可测性走向 Lebesgue 积分。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "sigma-algebras-and-measures",
+      "file": "01_sigma_algebras_and_measures.md",
+      "title": "第一章　σ 代数与测度"
+    },
+    {
+      "id": "outer-measure-and-measurable-sets",
+      "file": "02_outer_measure_and_measurable_sets.md",
+      "title": "第二章　外测度与 Carathéodory 可测集"
+    },
+    {
+      "id": "measurable-functions",
+      "file": "03_measurable_functions.md",
+      "title": "第三章　可测函数与可测集合"
+    },
+    {
+      "id": "nonnegative-lebesgue-integrals",
+      "file": "04_nonnegative_lebesgue_integrals.md",
+      "title": "第四章　简单函数与非负 Lebesgue 积分"
+    },
+    {
+      "id": "monotone-convergence-and-additivity",
+      "file": "05_monotone_convergence_and_additivity.md",
+      "title": "第五章　单调收敛定理与非负积分的运算"
+    },
+    {
+      "id": "fatou-and-dominated-convergence",
+      "file": "06_fatou_and_dominated_convergence.md",
+      "title": "第六章　Fatou 引理与支配收敛"
+    },
+    {
+      "id": "product-measures-and-tonelli",
+      "file": "07_product_measures_and_tonelli.md",
+      "title": "第七章　积测度与 Tonelli 定理的有限矩形入口"
+    },
+    {
+      "id": "fubini-for-integrable-functions",
+      "file": "08_fubini_for_integrable_functions.md",
+      "title": "第八章　可积函数的 Fubini 定理"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

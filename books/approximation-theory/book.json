@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "id": "approximation-theory",
+  "title": "逼近论",
+  "description": "从连续函数的一致逼近进入多项式、最佳逼近及函数空间方法。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "bernstein-polynomials-and-uniform-approximation",
+      "file": "01_bernstein_polynomials_and_uniform_approximation.md",
+      "title": "第一章　Bernstein 多项式与一致逼近"
+    },
+    {
+      "id": "best-polynomial-approximation",
+      "file": "02_best_polynomial_approximation.md",
+      "title": "第二章　最佳多项式逼近的存在性"
+    },
+    {
+      "id": "chebyshev-extremal-monic-polynomials",
+      "file": "03_chebyshev_extremal_monic_polynomials.md",
+      "title": "第三章　Chebyshev 多项式的首一极值问题"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
