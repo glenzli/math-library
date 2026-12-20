@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-relativity",
+  "title": "相对论的几何基础",
+  "description": "从不定二次型、时空间隔进入 Lorentz 几何、测地线与曲率。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "minkowski-plane-and-lorentz-transformations",
+      "file": "01_minkowski_plane_and_lorentz_transformations.md",
+      "title": "第一章　Minkowski 平面与 Lorentz 变换"
+    },
+    {
+      "id": "timelike-curves-and-proper-time",
+      "file": "02_timelike_curves_and_proper_time.md",
+      "title": "第二章　类时曲线与固有时"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

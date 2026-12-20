@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-statistical-mechanics",
+  "title": "统计力学的数学基础",
+  "description": "从有限状态、配分函数和能量涨落进入平衡系综与热力学极限。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "finite-gibbs-distributions-and-partition-functions",
+      "file": "01_finite_gibbs_distributions_and_partition_functions.md",
+      "title": "第一章　有限 Gibbs 分布与配分函数"
+    },
+    {
+      "id": "entropy-and-variational-principle",
+      "file": "02_entropy_and_variational_principle.md",
+      "title": "第二章　自由能与有限态变分原理"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

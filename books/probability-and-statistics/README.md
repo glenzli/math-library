@@ -1,0 +1,34 @@
+# 概率论与数理统计
+
+先在有限样本空间逐点计算，再研究随机量和统计推断。开读需要高中代数；连续分布和高维统计需要数学分析与线性代数。
+
+当前版本为扩写中的阶段稿。
+
+## 正文
+
+1. [有限概率空间与条件概率](01_finite_probability_and_conditioning.md)
+2. [随机变量、期望与方差](02_random_variables_and_moments.md)
+3. [离散分布与等待时间](03_standard_discrete_distributions.md)
+4. [联合、边缘与条件分布](04_joint_distributions_and_conditioning.md)
+5. [抽样、估计量与均方误差](05_sampling_and_estimators.md)
+6. [连续分布、密度与分布函数](06_continuous_probability_densities.md)
+7. [弱大数定律](07_weak_law_of_large_numbers.md)
+8. [分布函数与依分布收敛](08_distribution_functions_and_weak_convergence.md)
+9. [特征函数、独立性与矩](09_characteristic_functions_and_moments.md)
+
+- [近年研究导读](FRONTIER.md)
+- [研究资料与来源](SOURCES.md)
+
+[习题解答](SOLUTIONS.md)
+
+## 继续阅读
+
+概率的测度化将与数学分析续册并读。
+
+下一批章节依学科主线安排如下。
+
+1. 常见离散与连续分布
+2. 联合分布、条件期望
+3. 大数定律与中心极限定理
+4. 参数估计、区间估计和假设检验
+5. 续册：测度概率、随机过程、高维统计

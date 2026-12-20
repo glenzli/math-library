@@ -1,0 +1,914 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**解答 1.1（点概率与事件计数）**
+
+由点概率之和为 $1$，$c(1+2+3+4+5+6)=21c=1$，所以 $c=\tfrac1{21}$。由 $A=\{2,4,6\}$、$B=\{4,5,6\}$ 和 $A\cap B=\{4,6\}$，得
+
+$$
+P(A)=\frac{12}{21}=\frac47,\qquad
+P(B)=\frac{15}{21}=\frac57,\qquad
+P(A\cap B)=\frac{10}{21}.
+$$
+
+由事件加法与补集的概率，
+
+$$
+P(A\cup B)=\frac{12+15-10}{21}=\frac{17}{21},
+\qquad
+P(A^c)=1-\frac47=\frac37.
+$$
+
+这里各点的点概率不相同，不能只数样本点。事实上，$|A|/|\Omega|=\tfrac12$，而 $P(A)=\tfrac47$。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**解答 1.2（至少满足一项与恰好满足一项）**
+
+记能被 $2,3,5$ 整除的事件分别为 $A,B,C$。同时满足几个整除条件，就是该整数为相应最小公倍数的倍数。于是
+
+$$
+\begin{aligned}
+|A|&=30,\qquad |B|=20,\qquad |C|=12,\\
+|A\cap B|&=10,\qquad |A\cap C|=6,\qquad |B\cap C|=4,\\
+|A\cap B\cap C|&=2.
+\end{aligned}
+$$
+
+由三事件的容斥公式，至少满足一项的概率为
+
+$$
+P(A\cup B\cup C)
+=\frac{30+20+12-10-6-4+2}{60}
+=\frac{11}{15}.
+$$
+
+要数恰好满足一项的整数，把三个单事件各计一次、三个两两交集各减两次，再把三重交集加三次。只满足一项的整数计一次；满足两项的整数净计 $2-2=0$ 次；满足三项的整数净计 $3-2\cdot3+3=0$ 次；一项也不满足的整数从未计入。因此，恰好满足一项的概率为
+
+$$
+\frac{30+20+12-2(10+6+4)+3\cdot2}{60}
+=\frac{28}{60}=\frac7{15}.
+$$
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**解答 1.3（不放回摸球与乘法公式）**
+
+（1）用 $\mathrm{R}$、$\mathrm{B}$ 分别表示红、蓝，用 $\mathrm{RBR}$ 等记相应的颜色顺序事件。由乘法公式，每一步都按前面摸球之后的剩余球数计算：
+
+$$
+\begin{aligned}
+P(\mathrm{RRR})&=\frac35\cdot\frac24\cdot\frac13=\frac1{10},\\
+P(\mathrm{RBR})&=\frac35\cdot\frac24\cdot\frac23=\frac15.
+\end{aligned}
+$$
+
+（2）记 $H$ 为恰好摸到两个红球的事件。它由 $\mathrm{RRB}$、$\mathrm{RBR}$、$\mathrm{BRR}$ 三个互斥的顺序事件组成。另两个顺序的概率为
+
+$$
+P(\mathrm{RRB})=\frac35\cdot\frac24\cdot\frac23=\frac15,\qquad
+P(\mathrm{BRR})=\frac25\cdot\frac34\cdot\frac23=\frac15.
+$$
+
+因此 $P(H)=\tfrac35>0$。记 $B_2$ 为第二次摸到蓝球的事件。在 $H$ 中，只有 $\mathrm{RBR}$ 的第二次是蓝球，所以
+
+$$
+P(B_2\mid H)
+=\frac{P(\mathrm{RBR})}{P(H)}
+=\frac{1/5}{3/5}
+=\frac13.
+$$
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**解答 1.4（不合格品来自哪个车间）**
+
+（1）记 $S_1,S_2,S_3$ 分别为产品来自甲、乙、丙车间的事件，$D$ 为抽到不合格品的事件。三个来源事件构成一个划分。由全概率公式，
+
+$$
+P(D)=\frac12\cdot\frac1{50}
++\frac13\cdot\frac1{25}
++\frac16\cdot\frac1{10}
+=\frac{3+4+5}{300}
+=\frac1{25}.
+$$
+
+（2）因为 $P(D)>0$，可用 Bayes 公式，把三个联合概率分别除以 $P(D)=\tfrac{12}{300}$，得到
+
+$$
+P(S_1\mid D)=\frac3{12}=\frac14,\qquad
+P(S_2\mid D)=\frac4{12}=\frac13,\qquad
+P(S_3\mid D)=\frac5{12}.
+$$
+
+已知抽到的是不合格品，最可能的来源是丙车间，虽然它的产品在总量中占比最小。
+
+（3）若三个不合格率均为 $0$，全概率公式给出 $P(D)=0$。这时三个 $P(S_i\cap D)$ 也都是 $0$，但不能用 $0$ 作分母，所以三个 $P(S_i\mid D)$ 都无定义，而不是都等于 $0$。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**解答 1.5（互斥、独立与零概率）**
+
+（1）$A\cap B=A\cap N=\varnothing$，两对事件都互斥。但 $P(A)P(B)=\tfrac14\ne 0=P(A\cap B)$，所以 $A$ 与 $B$ 不独立；而 $P(A)P(N)=0=P(A\cap N)$，所以 $A$ 与 $N$ 独立。后者反驳了“互斥的事件一定不独立”。这里 $N=\{c\}$ 不是空集，但它的概率为零。
+
+（2）因为 $P(A)=\tfrac12>0$，有 $P(N\mid A)=0/(\tfrac12)=0$。而 $P(N)=0$，所以 $P(A\mid N)$ 无定义。$A$ 与 $N$ 独立，并不能使这个条件概率有定义。
+
+（3）$E$ 是 $E\cap F$ 与 $E\cap F^c$ 的不交并。若 $E$ 与 $F$ 独立，则
+
+$$
+P(E\cap F^c)
+=P(E)-P(E\cap F)
+=P(E)\bigl(1-P(F)\bigr)
+=P(E)P(F^c).
+$$
+
+所以 $E$ 与 $F^c$ 独立。反过来，若 $E$ 与 $F^c$ 独立，对 $F^c$ 应用刚证得的结论，便知 $E$ 与 $(F^c)^c=F$ 独立。整个证明没有除以任何事件的概率，因此也适用于零概率的情形。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1　题解。** 函数的取值集合为 $D_X=\{-1,0,2,5\}$。结果 $b,c$ 都给出零，因此零的概率为 $3/8+1/4=5/8$。分布为
+
+$$
+\begin{array}{c|cccc}
+x&-1&0&2&5\\ \hline
+p_X(x)&1/8&5/8&1/4&0
+\end{array}
+$$
+
+其余实数的概率也为零。由分布加权，
+
+$$
+\mathbb E X=-\frac18+2\cdot\frac14=\frac38,\qquad
+\mathbb E(X^2)=\frac18+4\cdot\frac14=\frac98.
+$$
+
+所以 $\operatorname{Var}(X)=9/8-(3/8)^2=63/64$。指标 $Z$ 只在 $e$ 上取一，在其余结果上取零，因此它不是整个 $\Omega$ 上的常数。但 $e$ 的概率为零，故 $\mathbb P(Z=0)=1$，有 $\mathbb E Z=0$ 和 $\operatorname{Var}(Z)=0$。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2　题解。** 以球的有序对为试验结果，共有 $5\cdot4=20$ 个等可能结果。两球都蓝有 $3\cdot2=6$ 个结果，一红一蓝有 $2\cdot3+3\cdot2=12$ 个结果，两球都红有 $2\cdot1=2$ 个结果。故
+
+$$
+\mathbb P(S=0)=\frac{3}{10},\qquad
+\mathbb P(S=1)=\frac35,\qquad
+\mathbb P(S=2)=\frac{1}{10}.
+$$
+
+指定一个位置是红球，有两种选法，另一个位置有四种选法。所以 $\mathbb E I_1=\mathbb E I_2=8/20=2/5$。乘积 $I_1I_2$ 是两球都红的指标，其期望为 $1/10$。因此
+
+$$
+\operatorname{Cov}(I_1,I_2)=\frac{1}{10}-\left(\frac25\right)^2
+=-\frac{3}{50}.
+$$
+
+由 $I_i^2=I_i$，每个指标的方差为 $2/5-(2/5)^2=6/25$。总次数的方差为
+
+$$
+\operatorname{Var}(S)=\frac{6}{25}+\frac{6}{25}
+   +2\left(-\frac{3}{50}\right)=\frac{9}{25}.
+$$
+
+有放回时，每次仍以概率 $2/5$ 抽到红球。此时任意一对指定球（包括同一只球出现两次）的概率都是 $1/25$，等于两个单次概率之积；按颜色合并后，两个颜色指标也独立。协方差变为零，所以总次数的方差增为 $12/25$。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3　题解。** 记 $p=\mathbb P(U=1)$、$q=\mathbb P(V=1)$、$r=\mathbb P(U=1,V=1)$。因为 $UV$ 是两者同时为一的指标，
+
+$$
+\operatorname{Cov}(U,V)=r-pq.
+$$
+
+若协方差为零，则 $r=pq$。从边缘概率中减去 $r$，再用总概率为一，得到
+
+$$
+\begin{aligned}
+\mathbb P(U=1,V=0)&=p-r=p(1-q),\\
+\mathbb P(U=0,V=1)&=q-r=(1-p)q,\\
+\mathbb P(U=0,V=0)&=1-p-q+r=(1-p)(1-q).
+\end{aligned}
+$$
+
+连同 $\mathbb P(U=1,V=1)=pq$，四个取值对的概率都等于各自的边缘概率之积，所以 $U,V$ 独立。反过来，独立直接给出 $r=pq$，故协方差为零。整个论证没有除以 $p,q,1-p,1-q$ 中的任何一个，即使边缘概率为零或一，这些等式也成立。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4　题解。** 用一表示正面，零表示反面。令 $q(1)=p$、$q(0)=1-p$。由独立重复抛投的乘积模型，一条记录 $(b_1,\ldots,b_n)\in\{0,1\}^n$ 的概率是 $\prod_{i=1}^n q(b_i)$。这个写法在 $p=0$ 或 $p=1$ 时也适用。对全部记录求和，得到 $(q(0)+q(1))^n=1$。
+
+记 $B_i$ 为第 $i$ 次的正面指标。将乘积概率对其余位置求和，得到 $\mathbb P(B_i=b)=q(b)$；对两个不同位置以外的位置求和，得到 $\mathbb P(B_i=b,B_j=c)=q(b)q(c)$。所以 $\mathbb E B_i=p$，且由 $B_i^2=B_i$ 得 $\operatorname{Var}(B_i)=p(1-p)$。不同位置的指标独立，协方差为零。由 $H=\sum_{i=1}^n B_i$，
+
+$$
+\mathbb E H=np,\qquad \operatorname{Var}(H)=np(1-p).
+$$
+
+事件 $\{|H/n-p|\ge\varepsilon\}$ 等于 $\{|H-np|\ge n\varepsilon\}$，门槛 $n\varepsilon$ 为正。Chebyshev 不等式给出
+
+$$
+\mathbb P(|H/n-p|\ge\varepsilon)
+\le \frac{p(1-p)}{n\varepsilon^2}.
+$$
+
+由于 $p(1-p)=1/4-(p-1/2)^2\le 1/4$，取 $\varepsilon=1/10$ 时，对所有 $p$ 都适用的上界为 $25/n$。要使这个上界不超过 $1/20$，须 $n\ge 500$；而 $p=1/2$ 时，上式中的 $p(1-p)$ 正好取到 $1/4$，所以 $500$ 是按这个上界能够保证要求的最小次数。这并不判定实际概率所需的最小次数。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5　题解。** 令 $R=Z-t\mathbf 1_{\{Z\ge t\}}$。在正概率的结果上，$R$ 非负，而 Markov 不等式取等号恰好意味着 $\mathbb E R=0$。这是非负项的加权和，因此它为零当且仅当所有正概率的结果上都有 $R=0$。在 $\{Z\ge t\}$ 上，这要求 $Z=t$；在 $\{Z<t\}$ 上，这要求 $Z=0$。反过来，这两个取值也都使 $R=0$，所以等号条件正是 $\mathbb P(Z\in\{0,t\})=1$。
+
+对 Chebyshev 不等式，应用上述结论时的非负变量为 $(X-m)^2$，门槛为 $t^2$。因此等号成立当且仅当
+
+$$
+\mathbb P(X\in\{m-t,m,m+t\})=1.
+$$
+
+设两端的概率分别为 $q_-,q_+$。均值为 $m$ 要求 $t(q_+-q_-)=0$，故 $q_+=q_-$。方差为 $v$ 又要求 $t^2(q_-+q_+)=v$，所以三个点的概率只能是
+
+$$
+\begin{array}{c|ccc}
+x&m-t&m&m+t\\ \hline
+p_X(x)&v/(2t^2)&1-v/t^2&v/(2t^2)
+\end{array}
+$$
+
+这些概率非负当且仅当 $0\le v\le t^2$，且总和为一。对这个范围内的任意 $v$，取 $\Omega=\{m-t,m,m+t\}$，赋予表中的点概率，令 $X(\omega)=\omega$。两端权重相同保证均值为 $m$，两端的偏差平方均为 $t^2$，故方差为 $v$。尾事件恰好由两端组成，概率为 $v/t^2$，确实取到等号。$v=0$ 时概率全部在中点，$v=t^2$ 时概率全部在两端，两种退化情形都包含在内。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 将权重拆成两项：
+$$
+\frac1{k(k+1)(k+2)}
+=\frac12\left(\frac1{k(k+1)}-\frac1{(k+1)(k+2)}\right).
+$$
+从 $k=m+1$ 加到 $M$，括号内只余首项 $1/[(m+1)(m+2)]$ 与末项 $-1/[(M+1)(M+2)]$。令 $M\to\infty$，得到
+$$
+\sum_{k=m+1}^\infty \frac{c}{k(k+1)(k+2)}
+=\frac{c}{2(m+1)(m+2)}.
+$$
+取 $m=0$，总质量为 $c/4$，故 $c=4$。代回得到 $P(X>m)=2/[(m+1)(m+2)]$。变量非负，直接计算期望：
+$$
+\mathbb E X
+=4\sum_{k=1}^\infty\frac1{(k+1)(k+2)}
+=4\sum_{k=1}^\infty\left(\frac1{k+1}-\frac1{k+2}\right)
+=2.
+$$
+末式的第 $M$ 个部分和为 $4(1/2-1/(M+2))$，所以期望有限。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 由独立性及共同的成功概率，$X\sim\mathrm{Bin}(6,p)$。题设等式为
+$$
+15p^2(1-p)^4=20p^3(1-p)^3.
+$$
+因 $0<p<1$，可以除以 $p^2(1-p)^3$，得到 $15(1-p)=20p$，所以 $p=3/7$。
+
+事件 $\{X=2\}$ 的概率为正。每一对成功位置对应的无条件概率都等于 $p^2(1-p)^4$，所以给定 $X=2$，这 $\binom62=15$ 对位置等可能。前两次中恰有一次成功，要求从前两个位置选一个、从后四个位置再选一个，共 $2\cdot4=8$ 种。所求条件概率为 $8/15$。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 令 $Y$ 为不放回时的成功总数。第一次取到标 $1$ 的概率为 $1/2$，在此条件下，剩余三枚球只有一枚标 $1$，故
+$$
+P(Y=2)=\frac12\cdot\frac13=\frac16.
+$$
+同理，先取到标 $0$ 再取到标 $0$ 的概率为 $P(Y=0)=1/6$，因此 $P(Y=1)=2/3$。于是
+$$
+\mathbb E Y=0\cdot\frac16+1\cdot\frac23+2\cdot\frac16=1,\qquad
+\operatorname{Var}(Y)=1^2\cdot\frac16+0^2\cdot\frac23+1^2\cdot\frac16=\frac13.
+$$
+不放回时，第二次取到标 $1$ 的边缘概率仍为 $(1/2)(1/3)+(1/2)(2/3)=1/2$，但已知第一次取到标 $1$ 后，这一概率变成 $1/3$。失效的是独立性，而不是两次成功概率相同这一条件。
+
+放回并独立均匀抽取时，总数服从 $\mathrm{Bin}(2,1/2)$，在 $0,1,2$ 处的点概率依次为 $1/4,1/2,1/4$。均值仍为 $1$，方差变为 $2(1/2)(1/2)=1/2$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 写 $q=1-p$。当 $1\le k<N$ 时，$K=k$ 要求前 $k-1$ 次失败而第 $k$ 次成功。要有 $K=N$，只需前 $N-1$ 次失败，最后一次的结果不影响实际次数。因此
+$$
+P(K=k)=q^{k-1}p\quad(1\le k<N),\qquad P(K=N)=q^{N-1}.
+$$
+对 $0\le m<N$，$K>m$ 当且仅当前 $m$ 次都失败，概率为 $q^m$；对 $m\ge N$，该概率为零。由正整数值变量的尾和公式，
+$$
+\mathbb E K=\sum_{m=0}^{N-1}q^m
+=\begin{cases}
+(1-q^N)/p,&0<p\le1,\\
+N,&p=0.
+\end{cases}
+$$
+整个过程没有成功，就是 $N$ 次全失败，概率为 $q^N$。这件事包含在 $\{K=N\}$ 中，所以只要 $q^{N-1}>0$，所求条件概率就是 $q^N/q^{N-1}=q$。
+
+若 $p=0$，必做满 $N$ 次且全部失败。若 $p=1$，第一次就成功，$K=1$；此时只有 $N=1$ 才能对“做满 $N$ 次”取条件，条件失败概率为零。若 $N=1$，无论 $p$ 取何值，前零次都失败的条件总是满足，故 $K=1$ 且失败概率为 $q$。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 令 $a_m=P(W>m)$，并记 $q=a_1$。因为 $W$ 几乎必然取正整数值，$a_0=1$。若 $a_m>0$，在题设中取 $r=1$，得到 $a_{m+1}/a_m=q$。若 $a_m=0$，由于 $\{W>m+1\}\subseteq\{W>m\}$，也有 $a_{m+1}=0$。所以不论尾概率是否为零，递推式 $a_{m+1}=q a_m$ 都成立，进而 $a_m=q^m$。
+
+另一方面，$a_m=1-\sum_{k=1}^m P(W=k)$ 趋于零，因为这些正整数点的概率总和为 $1$。故 $q<1$。令 $p=1-q=P(W=1)$，则 $0<p\le1$，且对 $k\ge1$，
+$$
+P(W=k)=a_{k-1}-a_k=q^{k-1}(1-q)=q^{k-1}p.
+$$
+因此 $W\sim\mathrm{Geom}(p)$。其中 $q=0$ 对应 $p=1$，即 $W=1$ 的概率为 $1$；此时后续尾概率为零，并没有对零概率事件取条件。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 由命题 4.2，表中总质量为 $8a=1$，故 $a=1/8$。按行、列求和，得到
+$$
+(p_X(0),p_X(1))=(3/8,5/8),\qquad
+(p_Y(0),p_Y(1),p_Y(2))=(1/2,1/2,0).
+$$
+按定义 4.4，把 $Y=1$ 列除以 $1/2$，得到 $X$ 在 $0,1$ 上的条件质量 $(1/2,1/2)$。把 $X=0$ 行除以 $3/8$，得到 $Y$ 在 $0,1,2$ 上的条件质量 $(1/3,2/3,0)$。
+
+由于 $p_{X\mid Y}(0\mid 1)=1/2\ne 3/8=p_X(0)$，由命题 4.7，$X,Y$ 不独立。给定 $Y=2$ 的分母为零，由定义 4.4，不能从这张表得到该条件分布。注意这和 $p_{Y\mid X}(2\mid 0)=0$ 不同：后者的条件事件有正概率。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 由命题 4.2，$X=1$ 行的总质量是 $1/2$，所以 $p_{X,Y}(1,0)=1/2-t$。同理，$Y=1$ 列给出 $p_{X,Y}(0,1)=2/3-t$。总质量为 $1$，于是联合表为
+$$
+\begin{array}{c|cc}
+ &Y=0&Y=1\\ \hline
+X=0&t-1/6&2/3-t\\
+X=1&1/2-t&t
+\end{array}
+$$
+四项同时非负，恰好要求 $1/6\le t\le 1/2$。在此区间内，表的总和为 $1$，且行、列和符合题设，所以由命题 4.2，每个这样的 $t$ 都能实现。
+
+若独立，由命题 4.7，必须有 $t=(1/2)(2/3)=1/3$。反过来，将 $t=1/3$ 代入，四格依次为 $1/6,1/3,1/6,1/3$，每格都是对应边缘质量的乘积，故独立。最后，$\mathbb P(X=Y)=2t-1/6$，随 $t$ 增大而增大，因此最小值为 $1/6$，最大值为 $5/6$，且都能取到。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 数表非负。固定 $i\ge1$，用几何级数求行和：
+$$
+\sum_{j=i}^{\infty}2^{-(j+1)}=2^{-i}.
+$$
+再对 $i$ 求和得到 $1$，故按命题 4.2，这是一张联合概率表，且 $p_X(i)=2^{-i}$。固定 $j\ge1$，该列恰有 $j$ 个相同的非零项，所以 $p_Y(j)=j2^{-(j+1)}$。
+
+每个这样的 $j$ 都有正质量，故由定义 4.4，$X$ 在给定 $Y=j$ 时等可能取 $1,\ldots,j$，各有质量 $1/j$。其均值为 $(j+1)/2$，因为把 $i$ 换成 $j+1-i$ 不改变这个平均数，而两数之和恒为 $j+1$。为核对定义 4.8 的有限期望条件，用命题 4.2 证明中的非负项分组规则，有
+$$
+\mathbb E|X|=\sum_{i\ge1}i\,2^{-i}
+=\sum_{k\ge1}\sum_{i\ge k}2^{-i}
+=\sum_{k\ge1}2^{1-k}=2.
+$$
+因此 $\mathbb E[X\mid Y]=(Y+1)/2$。
+
+令 $D=Y-X$。对 $i\ge1,d\ge0$，有
+$$
+\mathbb P(X=i,D=d)=p(i,i+d)=2^{-i}2^{-(d+1)}.
+$$
+对 $i$ 求和得 $p_D(d)=2^{-(d+1)}$。于是上式等于 $p_X(i)p_D(d)$，由命题 4.7，$X$ 与 $D$ 独立。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 在一个给定的组内，记每次出正面的概率为 $q$。由题设的组内独立性，零次、一次、两次正面的概率分别为 $(1-q)^2,2q(1-q),q^2$；恰好一次正面来自两个互斥的次序。按定义 4.8，组内均值为 $2q(1-q)+2q^2=2q$，平方的组内均值为 $2q(1-q)+4q^2$。在定理 4.11 的组内方差定义中展开平方，用条件质量和为 $1$，得到组内方差
+$$
+2q(1-q)+4q^2-(2q)^2=2q(1-q).
+$$
+所以 $m(0)=1/2,\ m(1)=3/2$，而 $v(0)=v(1)=3/8$。也就是说，$\mathbb E[X\mid Y]$ 在两组分别取 $1/2,3/2$，$\operatorname{Var}(X\mid Y)$ 恒为 $3/8$。两个组各有概率 $1/2$，由定理 4.10，$\mathbb E X=1$；由定理 4.11，
+$$
+\operatorname{Var}(X)=\frac38
++\frac12\left(\frac12-1\right)^2
++\frac12\left(\frac32-1\right)^2
+=\frac58.
+$$
+
+不公布硬币时，对任一次投掷，分组相加得到正面概率 $\frac12\cdot\frac14+\frac12\cdot\frac34=1/2$。但由定义 4.4 乘回各组概率，再对两组相加，两次都为正面的概率是
+$$
+\frac12\left(\frac14\right)^2+\frac12\left(\frac34\right)^2
+=\frac5{16}\ne\frac14.
+$$
+这不是两个边缘正面概率的乘积，故由命题 4.7，两次结果在不指定硬币时不独立。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 固定 $y\in B_+$，把 $x-a(y)$ 写成 $(x-m(y))+(m(y)-a(y))$，展开平方。由定义 4.8 和定义 4.4，$\sum_x (x-m(y))p_{X\mid Y}(x\mid y)=0$，所以交叉项在该组内的平均为零。剩下两项的组内平均是 $v(y)+(m(y)-a(y))^2$。把每组结果乘以 $p_Y(y)$ 再相加：由定义 4.4，这把组内各格权重恢复为联合质量；由命题 4.2 截去全为零的列不影响总和。于是
+$$
+\begin{aligned}
+\mathbb E[(X-a(Y))^2]
+&=\sum_{y\in B_+}p_Y(y)\bigl[v(y)+(m(y)-a(y))^2\bigr]\\
+&=\mathbb E[v(Y)]+\mathbb E[(m(Y)-a(Y))^2],
+\end{aligned}
+$$
+其中最后一步用了定理 4.10 证明中的有限取值函数求平均公式。
+
+第二项是非负加权平方和，且每个列出的权重都为正。因此最小误差为 $\mathbb E[v(Y)]$，达到最小值的充要条件是 $a(y)=m(y)$ 对每个 $y\in B_+$ 成立。零概率处的 $a(y)$ 可以任意选取。
+
+若只报常数 $c$，令 $\mu=\mathbb E X$。由定理 4.10，$\mathbb E[m(Y)]=\mu$，故展开平方得到
+$$
+\mathbb E[(m(Y)-c)^2]=\operatorname{Var}(m(Y))+(\mu-c)^2.
+$$
+所以最优常数是 $\mu$，最小误差是 $\mathbb E[v(Y)]+\operatorname{Var}(m(Y))=\operatorname{Var}(X)$，最后一步用的是定理 4.11。两种最小误差相同，当且仅当 $\operatorname{Var}(m(Y))=0$，也就是每个正概率组的均值都等于 $\mu$。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 样本均值等于 $3/2$，当且仅当两个读数之和为 $3$。在给定的取值集合中，只有 $(0,3)$ 和 $(3,0)$ 符合。用定义 5.2 的乘积式求各向量的概率，再对两个互斥事件求和：
+$$
+\mathbb P_\theta(\overline X=3/2)=2(1-\theta)\frac{\theta}{2}=\theta(1-\theta).
+$$
+
+一次读数的均值为 $1\cdot\theta/2+3\cdot\theta/2=2\theta$。由命题 5.6，$\mathbb E_\theta[\overline X]=2\theta$，所以用它估计 $\theta$ 的偏差是 $\theta$。要使 $U=c\overline X$ 对每个 $\theta$ 都无偏，须有 $2c\theta=\theta$，故 $c=1/2$。
+
+一次读数的二阶矩为 $1^2\cdot\theta/2+3^2\cdot\theta/2=5\theta$。展开方差定义中的平方，得 $\sigma_\theta^2=5\theta-4\theta^2$。由于 $U-\theta=(\overline X-2\theta)/2$，再用命题 5.6 中 $n=2$ 时的方差公式，
+$$
+\operatorname{MSE}_\theta(U)=\frac14\operatorname{Var}_\theta(\overline X)
+=\frac{5\theta-4\theta^2}{8}.
+$$
+观测值为 $(0,3)$ 时，$\overline X=3/2$，所以 $U$ 报 $3/4$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 由同一有限概率空间上的期望线性性，
+$$
+\mathbb E_\theta[T_w]=\sum_i w_i\mu_\theta=\mu_\theta.
+$$
+这对每个 $\theta$ 都成立，故 $T_w$ 无偏。注意 $T_w-\mu_\theta=\sum_i w_i(X_i-\mu_\theta)$。平方后，命题 5.6 的证明已表明：在独立同分布条件下，不同坐标的中心化乘积的期望为零，每个中心化平方的期望为 $\sigma_\theta^2$。因而
+$$
+\operatorname{MSE}_\theta(T_w)=\mathbb E_\theta[(T_w-\mu_\theta)^2]
+=\sigma_\theta^2\sum_{i=1}^n w_i^2.
+$$
+由 $\sum_i w_i=1$，
+$$
+\sum_{i=1}^n w_i^2=\frac1n+\sum_{i=1}^n\left(w_i-\frac1n\right)^2.
+$$
+若 $\sigma_\theta^2>0$，右边的平方和必须取到 $0$ 才能最小化均方误差。因此唯一的最优权重是每个 $w_i=1/n$，最小值为 $\sigma_\theta^2/n$。若 $\sigma_\theta^2=0$，所有满足和为 $1$ 的权重都给出均方误差 $0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 四项之和为 $1$。四项非负当且仅当 $r\ge0$、$r\ge 2p-1$ 且 $r\le p$，所以允许范围是
+$$
+\max\{0,2p-1\}\le r\le p.
+$$
+按有限联合分布的边缘求和规则，$\mathbb P(X_1=1)=\mathbb P(X_2=1)=p$。若两者独立，$(1,1)$ 格必须等于 $p^2$，故 $r=p^2$。反过来，代入 $r=p^2$，四格分别是 $(1-p)^2,p(1-p),p(1-p),p^2$，都等于相应的边缘概率之积，满足独立的定义。
+
+$\overline X$ 取 $0,1/2,1$ 的概率分别是 $1-2p+r,2(p-r),r$。按有限期望公式，其均值为 $(p-r)+r=p$，所以在每个允许的 $(p,r)$ 下偏差都为零。二阶矩为 $\frac12(p-r)+r=(p+r)/2$。由命题 5.9，或直接展开定义 5.8 中的平方，
+$$
+\operatorname{MSE}_{(p,r)}(\overline X)=\frac{p+r}{2}-p^2.
+$$
+当 $p=1/2$ 时，$r\in[0,1/2]$，上式等于 $r/2$。两个端点分别给出 $0$ 和 $1/4$。相比之下，独立时 $r=1/4$，均方误差是 $1/8$。可见边缘分布相同，并不能决定样本均值的波动大小。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 将例题 5.10 中的两个均方误差相减，以平滑估计减去直接报比例，得
+$$
+\begin{aligned}
+\operatorname{MSE}_p(\widetilde p)-\operatorname{MSE}_p(\widehat p)
+&=\frac{n(1-2p)^2-(4n+4)p(1-p)}{n(n+2)^2}\\
+&=\frac{(2n+1)(1-2p)^2-(n+1)}{n(n+2)^2}.
+\end{aligned}
+$$
+第二步用了 $4p(1-p)=1-(1-2p)^2$。分母为正，故平滑估计严格较好当且仅当 $(1-2p)^2<(n+1)/(2n+1)$。令 $d=\sqrt{(n+1)/(2n+1)}$。由于 $n\ge1$，有 $0<d<1$，所以平滑估计严格较好的范围是
+$$
+\frac{1-d}{2}<p<\frac{1+d}{2}.
+$$
+在这一区间的两个端点，两个均方误差相等；在 $[0,1]$ 内其余的 $p$ 处，直接报比例的均方误差严格较小。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 例题 5.10 中，$n=4$ 时 $\widehat p$ 的均值为 $p$，方差为 $p(1-p)/4$。所以 $T_a$ 的偏差为 $(1-a)(1/2-p)$；由 $T_a-\mathbb E_p[T_a]=a(\widehat p-p)$，它的方差为 $a^2p(1-p)/4$。由命题 5.9，
+$$
+\operatorname{MSE}_p(T_a)=\frac{a^2}{4}p(1-p)+(1-a)^2(p-1/2)^2.
+$$
+用 $(p-1/2)^2=1/4-p(1-p)$ 改写，右边是关于 $p(1-p)$ 的一次式。$p(1-p)$ 的最小值 $0$ 在 $p=0,1$ 处取得，最大值 $1/4$ 在 $p=1/2$ 处取得。一次式在这两端必有一端达到最大值，故
+$$
+\max_{0\le p\le1}\operatorname{MSE}_p(T_a)
+=\max\left\{\frac{(1-a)^2}{4},\,\frac{a^2}{16}\right\}.
+$$
+在 $a=2/3$ 时，两项都等于 $1/36$。若 $0\le a<2/3$，第一项严格大于 $1/36$；若 $2/3<a\le1$，第二项严格大于 $1/36$。因此唯一的最优选择是 $a=2/3$，最坏均方误差为 $1/36$。这个选择恰好给出例题 5.10 中 $n=4$ 时的平滑估计。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 由定义 6.2，$f$ 非负，且总积分为
+$$
+c\int_0^1 x\,dx+c\int_1^2(2-x)\,dx=\frac c2+\frac c2=c.
+$$
+故唯一可用的常数为 $c=1$。由命题 6.5，当 $0<t<1$ 时，从左累积得到 $F_X(t)=\int_0^t x\,dx=t^2/2$；当 $1\le t<2$ 时，从总概率扣去右边的面积较方便：
+$F_X(t)=1-\int_t^2(2-x)\,dx=1-(2-t)^2/2$。完整写出即
+$$
+F_X(t)=
+\begin{cases}
+0,&t\le0,\\
+t^2/2,&0<t<1,\\
+1-(2-t)^2/2,&1\le t<2,\\
+1,&t\ge2.
+\end{cases}
+$$
+所以 $\mathbb P(1/2<X\le3/2)=F_X(3/2)-F_X(1/2)=7/8-1/8=3/4$。
+
+原来的密度在 $1$ 连续，故由命题 6.5，$F_X'(1)=f(1)=1$。修改单点的密度值不改变任何积分，因此 $F_X$ 不变，导数仍为 $1$。改后的密度在 $1$ 不连续，不能把该处的新密度值 $7$ 当成导数。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 由命题 6.5，单点概率等于该点分布函数的跳跃量。因此
+$$
+\mathbb P(X=0)=F_X(0)-F_X(0-)=\frac14,\qquad
+\mathbb P(X=1)=F_X(1)-F_X(1-)=1-\frac34=\frac14.
+$$
+而 $\{X<1\}$ 是 $\{X\le0\}$ 和 $\{0<X<1\}$ 的不交并，所以
+$$
+\mathbb P(0<X<1)=F_X(1-)-F_X(0)=\frac34-\frac14=\frac12.
+$$
+在 $(0,1)$ 上，导数是 $1/2$；在 $(-\infty,0)$ 和 $(1,\infty)$ 上，导数是 $0$。无论给 $0,1$ 处指定什么有限非负值，这个函数的积分仍只有 $1/2$，不满足定义 6.2。事实上，$X$ 在两个端点都有正概率，由命题 6.3 可知它根本没有密度。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 非负性要求 $c\ge0$。由定义 6.1，
+$$
+\int_0^1 cx^{-1/2}\,dx
+=\lim_{\varepsilon\downarrow0}2c(1-\sqrt{\varepsilon})=2c,
+$$
+故 $c=1/2$。由命题 6.5，对 $0<t<1$，从 $\varepsilon$ 积到 $t$ 再令 $\varepsilon\downarrow0$，得到 $F_X(t)=\sqrt t$。完整的分布函数是
+$$
+F_X(t)=
+\begin{cases}
+0,&t\le0,\\
+\sqrt t,&0<t<1,\\
+1,&t\ge1.
+\end{cases}
+$$
+命题 6.8 给出
+$$
+\mathbb EX=\frac12\int_0^1 x^{1/2}\,dx=\frac13,\qquad
+\mathbb E[X^2]=\frac12\int_0^1 x^{3/2}\,dx=\frac15,
+$$
+所以 $\operatorname{Var}(X)=1/5-1/9=4/45$。当 $t\downarrow0$ 时，$\sqrt t\to0$，与左侧的值和 $F_X(0)$ 一致，故 $F_X$ 在 $0$ 连续。但对 $0<h<1$，右差商为 $\sqrt h/h=1/\sqrt h$，趋于 $+\infty$，所以没有有限的右导数。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 由例题 6.10，$\mathbb P(X>s)=e^{-\lambda s}>0$。前文条件概率的比值公式要求条件事件 $B$ 满足 $\mathbb P(B)>0$，此时 $\mathbb P(A\mid B)=\mathbb P(A\cap B)/\mathbb P(B)$。这里 $t\ge0$，所以 $\{X>s+t\}\subseteq\{X>s\}$，从而
+$$
+\mathbb P(X>s+t\mid X>s)
+=\frac{e^{-\lambda(s+t)}}{e^{-\lambda s}}
+=e^{-\lambda t}.
+$$
+结果只和还需等待的时长 $t$ 有关，与已等的时长 $s$ 无关。
+
+取 $s=2$、$t=4$，得到 $e^{-4\lambda}=1/4$，故 $\lambda=(\ln 4)/4$。由例题 6.10，$\mathbb EX=1/\lambda=4/\ln 4$。若改用条件 $X=s$，命题 6.3 给出 $\mathbb P(X=s)=0$，所以比值公式在这个条件下不能使用。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 因 $p>1$，$f_p$ 非负。对 $q=0,1,2$ 以及 $T>1$，普通定积分给出
+$$
+\int_1^T x^q f_p(x)\,dx
+=\begin{cases}
+(p-1)\dfrac{T^{q+1-p}-1}{q+1-p},&p\ne q+1,\\[6pt]
+(p-1)\ln T,&p=q+1.
+\end{cases}
+$$
+按定义 6.1 令 $T\to\infty$。若 $p>q+1$，极限为 $(p-1)/(p-q-1)$；若 $p<q+1$，正幂项趋于无穷；若 $p=q+1$，对数项趋于无穷。取 $q=0$，因 $p>1$，积分等于 $1$，故 $f_p$ 是密度。
+
+由命题 6.8，取 $q=1$ 得均值在 $p>2$ 时有限，且 $\mu=(p-1)/(p-2)$。当 $1<p\le2$ 时，均值为 $+\infty$，其中 $p=2$ 是对数发散；按定义 6.7，此时没有以有限均值为中心的方差。
+
+当 $2<p\le3$ 时，均值有限，但取 $q=2$ 得二阶矩为 $+\infty$，其中 $p=3$ 是对数发散。若此时方差有限，用 $x^2\le2(x-\mu)^2+2\mu^2$ 乘以 $f_p(x)$ 后积分，就会得到有限的二阶矩，矛盾。因此这一区间内的方差为 $+\infty$。
+
+当 $p>3$ 时，二阶矩为 $(p-1)/(p-3)$。用命题 6.8 的方差公式可得
+$$
+\operatorname{Var}(X)
+=\frac{p-1}{p-3}-\left(\frac{p-1}{p-2}\right)^2
+=\frac{p-1}{(p-3)(p-2)^2}.
+$$
+所以方差有限恰好要求 $p>3$。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 因为 $X,Y$ 可积，积分线性给出
+$$
+\mathbb E T_a=a\theta+(1-a)\theta=\theta.
+$$
+写成 $T_a-\theta=a(X-\theta)+(1-a)(Y-\theta)$。由定义 7.1，平移后的两个变量仍独立；它们有有限二阶矩且均值为零。由引理 7.3，$\mathbb E[(X-\theta)(Y-\theta)]=0$。展开平方并取期望，得到
+$$
+\mathbb E[(T_a-\theta)^2]
+=a^2+4(1-a)^2
+=5\left(a-\frac45\right)^2+\frac45.
+$$
+因此唯一的最优权重是 $a=4/5$，最小均方误差为 $4/5$。方差较小的 $X$ 获得较大的权重。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 由命题 7.5 的 Chebyshev 不等式和概率不超过 $1$，所求最大值不超过 $\min\{1,v/a^2\}$。
+
+若 $0\le v\le a^2$，取 $q=v/a^2$，令 $Z$ 在 $a$ 和 $-a$ 处各有概率 $q/2$，在零处有概率 $1-q$。对称性给出 $\mathbb E Z=0$，二阶矩为 $a^2q=v$，所以方差为 $v$。由于事件包括边界 $|Z|=a$，其概率恰好是 $q$。这一构造也包括 $v=0$ 和 $v=a^2$。
+
+若 $v>a^2$，令 $Z$ 以相等概率取 $\sqrt v$ 和 $-\sqrt v$。均值为零，方差为 $v$，且每个取值的绝对值都大于 $a$，所求概率为 $1$。因此两种情形都能取到上界，最大值就是 $\min\{1,v/a^2\}$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 试验独立、成功概率相同，符合例题 7.8 的条件。取 $\varepsilon=0.03$，不依赖 $p$ 的上界为
+$$
+\frac{1}{4n(0.03)^2}=\frac{2500}{9n}.
+$$
+要求它不超过 $0.05=1/20$，等价于 $n\ge 50000/9$。因此该上界给出的最小整数门槛是 $n_0=5556$。对每个 $n\ge5556$ 和每个 $p\in[0,1]$，所要求的概率保证都成立。这不意味着实际误差概率一定需要这么多次试验才达到要求。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 对固定的 $k$，三元组 $(X_{3k-2},X_{3k-1},X_{3k})$ 的四个可能值是
+$$
+(0,0,0),\quad (0,1,1),\quad (1,0,1),\quad (1,1,0),
+$$
+各有概率 $1/4$。所以每一项都是成功概率为 $1/2$ 的伯努利变量。在同一组内，任选两个位置，四种二元取值各出现一次，联合概率等于边缘概率的乘积。由于每项只取 $0,1$，对单点取值的等式相加就得到定义 7.1 所需的 Borel 事件等式。
+
+在不同组内，任取两个输入状态 $(U_k,V_k)=(u,v)$ 和 $(U_\ell,V_\ell)=(s,t)$，其中 $k\ne\ell$。原变量相互独立，故这两个状态同时出现的概率是 $1/16=(1/4)(1/4)$。对使各自所选的 $X$ 落入指定 Borel 集的输入状态求和，联合概率仍分解为两个边缘概率的乘积。因此不同组中任意两项也独立。另一方面，第一组同时为零的概率是 $1/4$，不是三个边缘概率的乘积 $1/8$，故整列不独立。
+
+每项的均值为 $1/2$、方差为 $1/4$。两两独立已足够使用命题 7.4，得到 $\mathbb E\bar X_n=1/2$、$\operatorname{Var}(\bar X_n)=1/(4n)$。由命题 7.5，对每个 $\varepsilon>0$，
+$$
+\mathbb P(|\bar X_n-1/2|\ge\varepsilon)
+\le\frac{1}{4n\varepsilon^2}\longrightarrow0.
+$$
+按定义 7.6，样本均值依概率收敛于 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 因为 $Y_n^2=Y_n$，均匀分布的区间概率给出
+$$
+\mathbb E(Y_n^2)
+=\mathbb P\bigl(j2^{-k}\le U<(j+1)2^{-k}\bigr)
+=2^{-k}.
+$$
+当 $n$ 趋于无穷时，由 $2^k\le n<2^{k+1}$ 可知 $k$ 也趋于无穷。因此 $Y_n$ 按定义 7.10 均方收敛于零，再由命题 7.11 得到依概率收敛。
+
+但是，对每个 $u\in[0,1)$，在每一级 $k$ 的 $2^k$ 个半开区间中，恰好有一个含 $u$。因此在对应的每一组下标中，恰好有一项取到 $1$；当 $k\ge1$ 时，还有项取到 $0$。在概率为 $1$ 的事件 $\{U\in[0,1)\}$ 上，$Y_n$ 取到 $1$ 和 $0$ 都有无穷多次，逐点极限不存在。所以 $Y_n$ 不几乎处处收敛于零。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解**
+
+记 $B$ 为直接输出 $0$ 的事件。把 $\{X\le t\}$ 分成在 $B$ 内和在 $B$ 外的两部分。由于 $\mathbb P(B)=1/3$、$\mathbb P(B^{\mathrm c})=2/3$ 都为正，由条件概率的定义，
+$$
+F_X(t)=\frac13\,\mathbb P(X\le t\mid B)
+       +\frac23\,\mathbb P(X\le t\mid B^{\mathrm c}).
+$$
+第一项中的条件概率在 $t<0$ 时为 $0$，在 $t\ge0$ 时为 $1$。第二项中的条件概率由均匀密度 $1/2$ 积分得到：在 $t<-1$ 时为 $0$，在 $-1\le t<1$ 时为 $(t+1)/2$，在 $t\ge1$ 时为 $1$。因此
+$$
+F_X(t)=
+\begin{cases}
+0,&t<-1,\\
+(t+1)/3,&-1\le t<0,\\
+(t+2)/3,&0\le t<1,\\
+1,&t\ge1.
+\end{cases}
+$$
+在 $-1$ 和 $1$ 处，相邻两段的极限与函数值相等。在 $0$ 处，$F_X(0-)=1/3$，而 $F_X(0)=2/3$，所以唯一的不连续点是 $0$，跳跃大小为 $1/3$。
+
+把 $\{X\le-1/2\}$ 分别从 $\{X\le0\}$ 和 $\{X<0\}$ 中去掉，用命题 8.2 的差集公式及命题 8.4 的左极限公式，得到
+$$
+\begin{aligned}
+\mathbb P(-1/2<X\le0)&=F_X(0)-F_X(-1/2)=\frac23-\frac16=\frac12,\\
+\mathbb P(-1/2<X<0)&=F_X(0-)-F_X(-1/2)=\frac13-\frac16=\frac16.
+\end{aligned}
+$$
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解**
+
+由命题 8.4，$F_X$ 的连续点恰好是 $-1,0,1$ 以外的实数。固定其中一个连续点 $t$，令
+$$
+\delta=\min\{|t+1|,|t|,|t-1|\}>0.
+$$
+只要 $1/n<\delta$，三个可能值中的任何一个加上 $(-1)^n/n$ 后，都仍在 $t$ 的原来那一侧。于是事件 $\{Y_n\le t\}$ 与 $\{X\le t\}$ 相同，故对这个 $t$，最终有 $F_{Y_n}(t)=F_X(t)$。按定义 8.5，$Y_n\xrightarrow{\mathrm d}X$。
+
+在门槛 $0$ 处，当 $n\ge2$ 时，从 $-1$ 移动得到的值仍小于 $0$，从 $1$ 移动得到的值仍大于 $0$。从 $0$ 移动得到的值则在 $n$ 为奇数时小于 $0$，在 $n$ 为偶数时大于 $0$。所以 $F_{Y_n}(0)$ 在这些奇数项上是 $2/3$，在偶数项上是 $1/3$，不收敛。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解**
+
+任取 $\varepsilon>0$。常量 $C$ 的分布函数只在 $c$ 处不连续，且在 $c-\varepsilon$ 处为 $0$，在 $c+\varepsilon$ 处为 $1$。由定义 8.5，
+$$
+F_{X_n}(c-\varepsilon)\longrightarrow 0,\qquad
+F_{X_n}(c+\varepsilon)\longrightarrow 1.
+$$
+误差超过 $\varepsilon$ 的事件是不交的两部分：$\{X_n<c-\varepsilon\}$ 和 $\{X_n>c+\varepsilon\}$。第一部分包含于 $\{X_n\le c-\varepsilon\}$，第二部分是 $\{X_n\le c+\varepsilon\}$ 的补集。于是由可加性和单调性，
+$$
+0\le \mathbb P(|X_n-C|>\varepsilon)
+\le F_{X_n}(c-\varepsilon)+1-F_{X_n}(c+\varepsilon)
+\longrightarrow0.
+$$
+这里比较的是 $c$ 两侧的连续点，不需要知道 $F_{X_n}(c)$ 的极限。因为 $\varepsilon>0$ 任意，由定义 8.8 得 $X_n\xrightarrow{\mathbb P}C$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解**
+
+对 $k=1,\ldots,n$，$R_n=k/n$ 当且仅当 $(k-1)/n<U\le k/n$；而 $S_n=k/n$ 当且仅当
+$$
+1-k/n\le U<1-(k-1)/n.
+$$
+两段的长度都是 $1/n$，所以按 $U$ 的均匀密度计算，这两个事件的概率都为 $1/n$。由于 $0<U<1$，$R_n,S_n$ 不取网格以外的值。它们在每个门槛下计入的网格点及其概率都相同，故同分布。由例 8.7 对这组网格概率的计算，$S_n\xrightarrow{\mathrm d}U$。
+
+由向上取整的定义，$0\le R_n-U<1/n$。对任意 $\varepsilon>0$，只要 $1/n\le\varepsilon$，事件 $\{|R_n-U|>\varepsilon\}$ 就为空。因此 $R_n\xrightarrow{\mathbb P}U$。
+
+另一方面，$S_n\ge1-U$。只要 $U<1/4$，就有 $S_n-U\ge1-2U>1/2$。所以对每个 $n$，
+$$
+\mathbb P(|S_n-U|>1/2)\ge \mathbb P(U<1/4)=1/4.
+$$
+这不满足定义 8.8，故 $S_n$ 不依概率收敛到 $U$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解**
+
+记 $F_n=F_{X_n}$、$F=F_X$。任取 $\eta>0$，选整数 $m\ge3$ 使 $2/m<\eta$。由命题 8.4 的无穷端点极限，可以选取实数 $a<b$，使 $F(a)<1/m$、$F(b)>(m-1)/m$。微积分中的介值定理说，闭区间上的连续函数取到介于两个端点函数值之间的每个值。把它用于 $F$ 在 $[a,b]$ 上的限制，可选出 $t_j$ 满足
+$$
+F(t_j)=j/m,\qquad j=1,\ldots,m-1.
+$$
+这些门槛严格递增：它们的函数值严格递增，而 $F$ 非降。由定义 8.5，在每个 $t_j$ 都有 $F_n(t_j)\to F(t_j)$。门槛只有有限多个，故存在同一个 $N$，使得当 $n\ge N$ 时，每个 $j$ 都满足 $|F_n(t_j)-F(t_j)|<1/m$。
+
+固定 $n\ge N$。若 $t_j\le t\le t_{j+1}$，由命题 8.4，$F_n(t)$ 介于 $F_n(t_j)$ 和 $F_n(t_{j+1})$ 之间；$F(t)$ 也介于 $j/m$ 和 $(j+1)/m$ 之间。因此
+$$
+F(t)-2/m\le F_n(t_j)\le F_n(t)\le F_n(t_{j+1})\le F(t)+2/m.
+$$
+若 $t<t_1$，由非降性，$F(t)$ 和 $F_n(t)$ 都在 $[0,2/m]$ 内。若 $t>t_{m-1}$，两者都在 $[1-2/m,1]$ 内。于是对所有实数 $t$，$|F_n(t)-F(t)|\le2/m$，从而
+$$
+\sup_{t\in\mathbb R}|F_n(t)-F(t)|\le 2/m<\eta.
+$$
+因为 $\eta>0$ 任意，所求极限为 $0$。连续性条件不能删去：例 8.6 中，在门槛 $0$ 处两个分布函数值始终相差 $1$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 设 $p_j=\mathbb P(X=j)$，只有有限多个 $p_j$ 非零。由定义 9.1，$\varphi_X(t)=\sum_j p_j e^{itj}$，所以可以逐项积分：
+$$
+\frac1{2\pi}\int_{-\pi}^{\pi}e^{-itk}\varphi_X(t)\,dt
+=\sum_j p_j\frac1{2\pi}\int_{-\pi}^{\pi}e^{it(j-k)}\,dt.
+$$
+当 $j=k$ 时，归一化后的积分为 $1$。当整数 $m=j-k\ne 0$ 时，归一化后的积分为 $\sin(\pi m)/(\pi m)=0$。因此只剩下 $p_k$；若 $k$ 不在可能取值中，结果就是 $0$。
+
+每枚骰子的特征函数为 $\frac16\sum_{a=1}^6 e^{ita}$。由于两枚骰子的点数独立，命题 9.5 给出总点数的特征函数
+$$
+\frac1{36}\sum_{a=1}^6\sum_{b=1}^6 e^{it(a+b)}.
+$$
+把它乘以 $e^{-7it}$ 并按上式积分，只留下满足 $a+b=7$ 的项。每个 $a\in\{1,\ldots,6\}$ 都恰有一个合适的 $b=7-a$，故所求概率为 $6/36=1/6$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 设 $t\ne 0$ 且 $|\varphi_X(t)|=1$，记 $c=\varphi_X(t)$。由定义 9.1 和 $|e^{itX}|=|c|=1$，
+$$
+\mathbb E[|e^{itX}-c|^2]
+=2-2\operatorname{Re}\bigl(\overline c\,\varphi_X(t)\bigr)=0.
+$$
+非负随机变量若有正概率不为零，则有正概率超过某个正阈值，期望也就为正。因此 $e^{itX}=c$ 几乎处处。选取 $a\in\mathbb R$ 使 $e^{ita}=c$，可能的 $X$ 便满足 $t(X-a)\in 2\pi\mathbb Z$，即 $X\in a+(2\pi/|t|)\mathbb Z$ 几乎处处。
+
+反过来，若 $X$ 几乎处处落在这样的集合中，则 $e^{itX}$ 几乎处处等于同一个单位复数 $e^{ita}$，所以其期望也有模 $1$。当 $t=0$ 时，不论 $X$ 如何分布，都有 $\varphi_X(0)=1$。
+
+若 $0<p<1$，伯努利变量的两个取值 $0,1$ 都有正概率。达到上界要求这两点的指数相同，即 $e^{it}=1$，所以全部这样的 $t$ 是 $2\pi\mathbb Z$。若 $p=0$ 或 $p=1$，变量为常数，每个实数 $t$ 都达到上界。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 表中每行、每列之和都是 $6/18=1/3$，所以 $X$ 和 $Y$ 都在 $\{0,1,2\}$ 上均匀分布。但 $\mathbb P(X=0,Y=1)=3/18=1/6$，不等于 $\mathbb P(X=0)\mathbb P(Y=1)=1/9$，故两者不独立。
+
+按 $x+y=0,1,2,3,4$ 分别将对应的格子相加，可得
+$$
+\bigl(\mathbb P(X+Y=k)\bigr)_{k=0}^4
+=\frac1{18}(2,4,6,4,2)=\frac19(1,2,3,2,1).
+$$
+因此由定义 9.1，
+$$
+\begin{aligned}
+\varphi_{X+Y}(t)
+&=\frac{1+2e^{it}+3e^{2it}+2e^{3it}+e^{4it}}{9}\\
+&=\left(\frac{1+e^{it}+e^{2it}}{3}\right)^2
+=\varphi_X(t)\varphi_Y(t).
+\end{aligned}
+$$
+等式对每个实数 $t$ 都成立。知道和的特征函数恰好等于边缘特征函数的乘积，还不足以推出独立。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 由于取负号是 Borel 可测变换，$X$ 与 $-X'$ 仍独立：检验 $-X'$ 是否落在 Borel 集中，等价于检验 $X'$ 是否落在该集在取负号下的原像中。由命题 9.5，
+$$
+\varphi_{X-X'}(t)=\varphi_X(t)\varphi_{X'}(-t)
+=\varphi_X(t)\overline{\varphi_X(t)}
+=|\varphi_X(t)|^2.
+$$
+第二个等号用到同分布，以及定义 9.1 中取 $-t$ 会保留余弦部分、改变正弦部分的符号。
+
+$X-X'$ 的均值为零。因为 $X,-X'$ 独立且各有有限二阶矩，命题 7.4 给出
+$$
+\mathbb E[(X-X')^2]=\operatorname{Var}(X-X')
+=\operatorname{Var}(X)+\operatorname{Var}(-X')
+=2\operatorname{Var}(X).
+$$
+于是命题 9.8 给出 $|\varphi_X(t)|^2=1-t^2\operatorname{Var}(X)+o(t^2)$，移项并除以 $t^2$ 即得所求极限。极限为零当且仅当 $\mathbb E[(X-\mathbb E[X])^2]=0$，也就是 $X=\mathbb E[X]$ 几乎处处。此时分布集中在一个点上。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 若 $\lambda=0$，则 $T_n=0$ 几乎处处，特征函数恒为 $1$，正是集中在 $0$ 的分布的特征函数。以下设 $\lambda>0$。由例 9.6 和命题 9.5，对固定 $t\in\mathbb R$，
+$$
+\varphi_{T_n}(t)=\left(1+\frac zn\right)^n,\qquad z=\lambda(e^{it}-1).
+$$
+令 $a_n=1+z/n$，$b_n=e^{z/n}$。$a_n$ 是单个伯努利变量在 $t$ 处的特征函数，故由命题 9.3 有 $|a_n|\le 1$。又因 $\operatorname{Re}z=\lambda(\cos t-1)\le 0$，有 $|b_n|\le 1$。将命题 9.8 证明中的分部积分用于实参数函数 $s\mapsto e^{sz/n}$，得到
+$$
+b_n-a_n=\frac{z^2}{n^2}\int_0^1(1-s)e^{sz/n}\,ds,
+\qquad
+|b_n-a_n|\le \frac{|z|^2}{2n^2}.
+$$
+由命题 9.11 证明中的幂差估计，$|a_n^n-b_n^n|\le n|a_n-b_n|\to 0$。而 $b_n^n=e^z$，所以逐点极限为 $\exp(\lambda(e^{it}-1))$。
+
+由指数函数的幂级数，$q_k\ge 0$ 且 $\sum_{k=0}^\infty q_k=e^{-\lambda}e^\lambda=1$。在整数 $k$ 处赋概率 $q_k$，所得分布的特征函数由绝对收敛的级数给出：
+$$
+\sum_{k=0}^{\infty}e^{itk}q_k
+=e^{-\lambda}\sum_{k=0}^{\infty}\frac{(\lambda e^{it})^k}{k!}
+=\exp\!\bigl(\lambda(e^{it}-1)\bigr).
+$$
+它恰好等于前面得到的逐点极限。这里只比较特征函数，不使用它们的连续性定理来推出依分布收敛。
+
+</div>

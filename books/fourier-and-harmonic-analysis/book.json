@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "id": "fourier-and-harmonic-analysis",
+  "title": "Fourier 分析与调和分析",
+  "description": "从周期函数和三角正交进入 Fourier 级数、变换及现代调和分析。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "trigonometric-orthogonality-and-coefficients",
+      "file": "01_trigonometric_orthogonality_and_coefficients.md",
+      "title": "第一章　三角正交与 Fourier 系数"
+    },
+    {
+      "id": "dirichlet-and-fejer-kernels",
+      "file": "02_dirichlet_and_fejer_kernels.md",
+      "title": "第二章　Dirichlet 核与 Fejér 核"
+    },
+    {
+      "id": "l2-parseval-and-projections",
+      "file": "03_l2_parseval_and_projections.md",
+      "title": "第三章　平方积分与 Parseval 恒等式"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 题解。** 由二倍角公式，
+$$
+\cos^2 x=\frac{1+\cos 2x}{2},\qquad 2\sin x\cos x=\sin 2x.
+$$
+因此
+$$
+f(x)=\frac52+\sin x+\frac12\cos 2x+\sin 2x.
+$$
+由命题 1.7，$a_0(f)=5$，$a_2(f)=1/2$，$b_1(f)=b_2(f)=1$；其余正频率系数均为零。由定义 1.6，$S_1 f=5/2+\sin x$。余差只含第二频率的两项，由命题 1.4，它们正交，平方范数都按其系数的平方乘 $1/2$ 计算。因此
+$$
+E_1(f)=\left\|\frac12\cos 2x+\sin 2x\right\|_2^2
+=\frac12\left(\frac14+1\right)=\frac58.
+$$
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 题解。** $r_t$ 在一周期内有界且分段常值，属于 $\mathcal R$。它是偶函数，由定义 1.6，有 $b_n(r_t)=0$（$n\ge1$）。在 $0<t<\pi$ 时，只有 $[-t,t]$ 对余弦积分有贡献，故
+$$
+a_0(r_t)=\frac{2t}{\pi},\qquad
+a_n(r_t)=\frac2\pi\int_0^t\cos nx\,dx
+=\frac{2\sin(nt)}{\pi n}\quad(n\ge1).
+$$
+这两式在两个端点情形也成立：$t=0$ 时，函数仅在每周期的一个点为 $1$，积分均为零；$t=\pi$ 时，函数恒为 $1$，只有 $a_0=2$ 非零。
+
+由命题 1.8 在 $N=0$ 的情形，最佳常数为 $t/\pi$。又因 $r_t^2=r_t$，有 $\|r_t\|_2^2=t/\pi$，所以式（1-1）给出的最小平均平方误差为
+$$
+E_0(r_t)=\frac t\pi\left(1-\frac t\pi\right).
+$$
+在 $t=0$ 和 $t=\pi$ 时，最佳常数分别为 $0$ 和 $1$，误差均为零。
+
+现在设 $0<t<\pi$，记 $d=\sup_{x\in[-\pi,\pi]}|r_t(x)-p(x)|$。在 $t$ 的左侧充分靠近 $t$ 时，$r_t=1$；从右侧靠近时，$r_t=0$。由于 $p$ 连续，分别取单侧极限得 $|1-p(t)|\le d$ 和 $|p(t)|\le d$。两式相加给出 $1\le2d$。这个下界与 $p$ 的频率上限无关。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 题解。** 由定义 1.6 和命题 1.7，$S_N f$ 与 $f$ 有相同的常数系数和频率 $1$ 到 $N$ 的系数。由于 $M\le N$，对两者取第 $M$ 个部分和，保留的是同一批系数，故 $S_M(S_N f)=S_M f$。
+
+再把 $p=S_M f\in\mathcal T_N$ 代入命题 1.8 的误差恒等式，得
+$$
+E_M(f)=E_N(f)+\|S_N f-S_M f\|_2^2.
+$$
+由定义 1.6，两个部分和相减后只留下频率 $M+1$ 到 $N$ 的项。命题 1.4 给出
+$$
+\|S_N f-S_M f\|_2^2
+=\frac12\sum_{n=M+1}^N\bigl(a_n(f)^2+b_n(f)^2\bigr).
+$$
+因此严格下降的充要条件是：存在整数 $n$ 满足 $M<n\le N$，且 $a_n(f),b_n(f)$ 至少一个非零。若 $M=N$，空和为零，当然不会严格下降。对任意给定的 $M<N$，取 $f(x)=\cos((N+1)x)$，则由命题 1.7，两个部分和都为零；由命题 1.4，两个误差都为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 题解。** 先说明积分区间的问题。对于连续的 $2\pi$ 周期函数 $H$，在任意一个长度为 $2\pi$ 的区间上积分，结果都与在 $[-\pi,\pi]$ 上积分相同。事实上，先把区间平移整数个周期，使它写成 $[-\pi+r,\pi+r]$，其中 $0\le r<2\pi$。第一次平移不改变积分，因为平移后的被积函数取值相同。再在 $\pi$ 处分开，利用周期性，
+$$
+\int_{-\pi+r}^{\pi+r} H(u)\,du
+=\int_{-\pi+r}^{\pi} H(u)\,du+\int_{-\pi}^{-\pi+r}H(u)\,du
+=\int_{-\pi}^{\pi}H(u)\,du.
+$$
+
+在定义 1.6 的各个积分中作换元 $u=x-\theta$。区间变为 $[-\pi-\theta,\pi-\theta]$。被积函数是 $f(u)$ 或它与 $\cos(n(u+\theta))$、$\sin(n(u+\theta))$ 的乘积；因为 $n$ 是整数，这些函数都是连续的 $2\pi$ 周期函数，所以可以按上面的等式把区间移回 $[-\pi,\pi]$。对三角函数使用加法公式，得到
+$$
+\begin{aligned}
+a_0(g)&=a_0(f),\\
+a_n(g)&=a_n(f)\cos n\theta-b_n(f)\sin n\theta,\\
+b_n(g)&=a_n(f)\sin n\theta+b_n(f)\cos n\theta
+\qquad(n\ge1).
+\end{aligned}
+$$
+把后两式代入 $a_n(g)\cos nx+b_n(g)\sin nx$，余弦和正弦的差角公式将其化为
+$$
+a_n(f)\cos(n(x-\theta))+b_n(f)\sin(n(x-\theta)).
+$$
+常数项不变，故由定义 1.6，对所有 $N\ge0$ 都有 $(S_N g)(x)=(S_N f)(x-\theta)$。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 题解。** $h_m$ 在两端都为零，故周期延拓连续。函数只在 $|x|<1/m$ 时非零。按定义 1.1 计算，
+$$
+\|h_m\|_2^2=\frac1\pi\int_0^{1/m}(1-mx)^2\,dx
+=\frac{1}{3\pi m}.
+$$
+因为零函数属于 $\mathcal T_N$，命题 1.8 的最小性给出
+$$
+0\le\|h_m-S_N h_m\|_2^2\le\|h_m\|_2^2.
+$$
+所以平方误差和它的平方根都趋于零。
+
+另一方面，$\int_{-\pi}^{\pi}h_m(x)\,dx=2\int_0^{1/m}(1-mx)\,dx=1/m$。由 $h_m\ge0$ 和定义 1.6，对每个 $n\ge0$ 都有 $|a_n(h_m)|\le 1/(\pi m)$。在 $0$ 处正弦项全为零，因而
+$$
+|(S_N h_m)(0)|\le\frac{N+1/2}{\pi m}\longrightarrow0
+$$
+（这里 $N$ 固定）。由于 $h_m(0)=1$，该点的绝对误差趋于 $1$。这个例子改变的是目标函数 $h_m$，不是让同一个函数的部分和阶数趋于无穷；它说明即使目标函数连续，平均平方误差很小，也不能单凭这一点断定谷底或峰顶附近的某个点拟合得好。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1。** 由定义 2.1 和第一节的整周期正交式，对任意整数 $m,k$，
+$$
+\widehat{f_m}(k)=\int_{-\pi}^{\pi}e^{i(m-k)t}\,dm(t)
+=\begin{cases}1,&k=m,\\0,&k\ne m.\end{cases}
+$$
+如果 $n<|m|$，命题 2.6 的频率公式中没有 $k=m$，所以 $\sigma_n f_m=0$。如果 $n\ge |m|$，唯一可能非零的项就是 $k=m$，因此
+$$
+\sigma_n f_m(x)=\left(1-\frac{|m|}{n+1}\right)e^{imx}.
+$$
+因为 $|e^{imx}|=1$，所求的上确界为
+$$
+\begin{cases}
+1,&n<|m|,\\[2pt]
+|m|/(n+1),&n\ge |m|.
+\end{cases}
+$$
+当 $m=0$ 时，$f_0$ 恒为 $1$，每个平均也恒为 $1$，误差为零。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2。** 可积周期函数有界，故题中的上确界有限。由命题 2.6 的卷积表示、非负性和归一化，对任意 $x$，
+$$
+\begin{aligned}
+|\sigma_n f(x)-\sigma_n g(x)|
+&\le\int_{-\pi}^{\pi}|f(x-t)-g(x-t)|F_n(t)\,dm(t)\\
+&\le \|f-g\|_\infty\int_{-\pi}^{\pi}F_n(t)\,dm(t)
+=\|f-g\|_\infty.
+\end{aligned}
+$$
+对 $x$ 取上确界即得第一个结论。若 $a\le f\le b$，则逐点有 $aF_n(t)\le f(x-t)F_n(t)\le bF_n(t)$，积分后用同一个归一化式，得到 $a\le\sigma_n f(x)\le b$。
+
+原部分和没有这种保持取值范围的性质。取 $f(x)=(1-\cos x)^2/4$，由于 $0\le1-\cos x\le2$，它是取值在 $[0,1]$ 内的连续周期函数。展开为
+$$
+f(x)=\frac38-\frac12\cos x+\frac18\cos(2x).
+$$
+第一节的整周期正交式表明，这个有限三角和的系数正是其 Fourier 系数；按定义 2.1，$S_1$ 保留常数项和频率为 $1$ 的余弦项，删掉频率为 $2$ 的项。因此 $S_1 f(0)=3/8-1/2=-1/8<0$。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3。** 令 $\lambda=n+\tfrac12$，并在 $[\delta,\pi]$ 上令 $g(t)=1/\sin(t/2)$。由命题 2.3 的偶性和正弦商公式，
+$$
+\int_{\delta\le |t|\le\pi}D_n(t)\,dm(t)
+=\frac1\pi\int_\delta^\pi g(t)\sin(\lambda t)\,dt .
+$$
+分部积分给出
+$$
+\int_\delta^\pi g(t)\sin(\lambda t)\,dt
+=\left[-\frac{g(t)\cos(\lambda t)}{\lambda}\right]_\delta^\pi
++\frac1{\lambda}\int_\delta^\pi g'(t)\cos(\lambda t)\,dt.
+$$
+由于 $g'(t)=-\cos(t/2)/(2\sin^2(t/2))\le0$，有 $\int_\delta^\pi |g'(t)|\,dt=g(\delta)-g(\pi)$。所以右端的绝对值至多是
+$$
+\frac{g(\delta)+g(\pi)+g(\delta)-g(\pi)}{\lambda}
+=\frac{2}{\lambda\sin(\delta/2)}.
+$$
+乘以 $1/\pi$ 就得到所求的界。这里先积分再取绝对值，积分中正、负部分可以抵消；反例 2.4 是先对 $D_n(t)$ 逐点取绝对值再积分，不存在这种抵消。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4。** 由命题 2.6，$F_n$ 为偶函数且整周期积分为 $1$，所以 $\int_0^\pi F_n(t)\,dm(t)=1/2$。把卷积积分中的负半区间反射到正半区间，并用这个半区间积分式，得到
+$$
+\sigma_n f(x_0)-\frac{L_-+L_+}{2}
+=\int_0^\pi \bigl(f(x_0-t)-L_-+f(x_0+t)-L_+\bigr)F_n(t)\,dm(t).
+$$
+给定 $\varepsilon>0$，由两个单侧极限，可取 $0<\delta<\pi$，使 $0<t<\delta$ 时括号内的两个差各自小于 $\varepsilon/2$（指绝对值）。因此这段积分的绝对值至多为 $\varepsilon/2$。$t=0$ 的取值不影响积分。
+
+令 $M=\sup_{x\in\mathbb R}|f(x)|$，它有限，且 $|L_-|,|L_+|\le M$。在余下的 $[\delta,\pi]$ 上，括号的绝对值至多为 $4M$，而命题 2.6 的尾界把这段积分的绝对值控制在 $4M/((n+1)\sin^2(\delta/2))$ 以内。对充分大的 $n$，后一项小于 $\varepsilon/2$。于是误差趋于零，且极限不依赖于 $f(x_0)$。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5。** 题设的不等式保证 $f$ 连续。由命题 2.6 的卷积表示、归一化、非负性和偶性，
+$$
+|\sigma_n f(x)-f(x)|
+\le L\int_{-\pi}^{\pi}|t|F_n(t)\,dm(t)
+=\frac L\pi\int_0^\pi tF_n(t)\,dt.
+$$
+记 $A=n+1$。命题 2.6 的平方公式和三角不等式给出 $F_n(t)\le A$。在 $0<t\le\pi$ 上，$\sin(t/2)\ge t/\pi$：这是因为正弦在 $[0,\pi/2]$ 上是凹函数，图像不低于连接两端点的弦。再用命题 2.6 证明中的正弦商公式，得到 $F_n(t)\le\pi^2/(At^2)$。
+
+在 $t=\pi/A$ 处拆开积分，近处用第一个界，远处用第二个界，于是
+$$
+\begin{aligned}
+|\sigma_n f(x)-f(x)|
+&\le \frac L\pi\left(
+\int_0^{\pi/A}At\,dt+\int_{\pi/A}^\pi\frac{\pi^2}{At}\,dt
+\right)\\
+&=\frac L\pi\left(\frac{\pi^2}{2A}+\frac{\pi^2}{A}\log A\right)
+=\frac{\pi L}{n+1}\left(\frac12+\log(n+1)\right).
+\end{aligned}
+$$
+$n=0$ 时分点就是 $\pi$，第二段积分为零，公式仍成立。右端不依赖于 $x$，取上确界即得结论。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 用复指数写成
+$$
+f=e_0-ie_1+ie_{-1}-\frac32e_2-\frac32e_{-2}.
+$$
+由第 3.1 节的正交式和定义 3.2，这些就是相应频率的 Fourier 系数。命题 3.3 说明，最佳逼近是保留相应频率的部分和。因此三个空间中的最佳逼近依次是
+$$
+S_0 f=1,\qquad S_1 f=1+2\sin x,\qquad S_2 f=f.
+$$
+各自的平均平方误差等于被去掉的系数的模平方之和。对 $N=0$，误差为 $2\cdot1+2\cdot(3/2)^2=13/2$；对 $N=1$，误差为 $2\cdot(3/2)^2=9/2$；对 $N=2$，误差为 $0$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 命题 3.4 对连续周期函数给出
+$$
+\|f-S_N f\|_2^2=\|f\|_2^2-\sum_{|n|\le N}|\widehat f(n)|^2.
+$$
+由定理 3.7，右端的 $\|f\|_2^2$ 等于全部系数的平方和。减去有限和，留下的就是 $\sum_{|n|>N}|\widehat f(n)|^2$。
+
+若这部分系数全为零，则 $\|f-S_N f\|_2=0$。差 $f-S_N f$ 连续，由第 3.1 节的零长度判别，它恒为零。去掉连续性后，逐点结论不成立。反例 3.9 的 $h$ 的全部系数都为零，因而对任意 $N$ 都满足题设中的系数条件，但 $h(0)=1$，而 $S_Nh(0)=0$。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 写 $P=\sum_{|n|\le N}c_ne_n$。因为每个 $e_n(0)=1$，有限和的 Cauchy–Schwarz 不等式与命题 3.3 证明中的正交计算给出
+$$
+|P(0)|^2=\left|\sum_{|n|\le N}c_n\right|^2
+\le(2N+1)\sum_{|n|\le N}|c_n|^2
+=(2N+1)\|P\|_2^2.
+$$
+取
+$$
+Q_N(x)=\frac1{2N+1}\sum_{|n|\le N}e_n(x).
+$$
+它在 $0$ 处取值 $1$，而 $\|Q_N\|_2^2=(2N+1)/(2N+1)^2=1/(2N+1)$，所以恰好达到等号，常数不能减小。让 $N\to\infty$，则 $\|Q_N\|_2\to0$，但 $Q_N(0)$ 始终为 $1$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 对每个整数 $n$，
+$$
+2\big|\widehat f(n)\overline{\widehat g(n)}\big|
+\le|\widehat f(n)|^2+|\widehat g(n)|^2.
+$$
+命题 3.4 保证右边对 $n$ 求和为有限值，因此所求级数绝对收敛。
+
+由定义 3.2 和配对的共轭对称性，$\langle e_n,g\rangle=\overline{\widehat g(n)}$，故
+$$
+\langle S_N f,g\rangle
+=\sum_{|n|\le N}\widehat f(n)\overline{\widehat g(n)}.
+$$
+由于 $f$ 连续且周期，定理 3.7 给出 $\|f-S_N f\|_2\to0$。第 3.1 节的积分 Cauchy–Schwarz 不等式于是给出
+$$
+|\langle f,g\rangle-\langle S_N f,g\rangle|
+\le\|f-S_N f\|_2\|g\|_2\longrightarrow0.
+$$
+在有限和的等式中取极限，即得所求恒等式。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** $f$ 有界且 Riemann 可积，端点值不影响积分。奇性给出 $\widehat f(0)=0$；对非零整数 $n$，分部积分给出
+$$
+\widehat f(n)=\frac{1}{2\pi}\int_{-\pi}^{\pi}x e^{-inx}\,dx
+=\frac{i(-1)^n}{n}.
+$$
+由于 $\|f\|_2^2=(2\pi)^{-1}\int_{-\pi}^{\pi}x^2\,dx=\pi^2/3$，Bessel 不等式给出 $2\sum_{n\ge1}1/n^2\le\pi^2/3$。
+
+令 $g_\delta$ 在中间区间上等于 $x$；在左端从 $(-\pi,0)$ 线性接到 $(-\pi+\delta,-\pi+\delta)$，在右端从 $(\pi-\delta,\pi-\delta)$ 线性接到 $(\pi,0)$，再周期延拓。两条窄带上的差值绝对值至多为 $\pi$（端点值不影响积分），总长为 $2\delta$，故 $\|f-g_\delta\|_2^2\le \pi\delta$。由命题 3.3 的最优性，
+$$
+\|f-S_Nf\|_2\le\|f-S_Ng_\delta\|_2
+\le\sqrt{\pi\delta}+\|g_\delta-S_Ng_\delta\|_2.
+$$
+对每个固定的 $\delta$，定理 3.7 令第二项随 $N$ 趋于零；再令 $\delta\downarrow0$ 即得 $\|f-S_N f\|_2\to0$。现在取有限投影的勾股式 $\|f\|_2^2=\|f-S_Nf\|_2^2+\sum_{|n|\le N}|\widehat f(n)|^2$ 的极限，得到 $\sum_{n\ge1}1/n^2=\pi^2/6$。
+
+</div>

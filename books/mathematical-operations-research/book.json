@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-operations-research",
+  "title": "运筹学的数学基础",
+  "description": "从线性模型、可行多面体和资源约束进入对偶、网络与决策的数学。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "linear-programs-and-feasible-polyhedra",
+      "file": "01_linear_programs_and_feasible_polyhedra.md",
+      "title": "第一章　线性规划的可行域与对偶界"
+    },
+    {
+      "id": "vertices-and-active-constraints",
+      "file": "02_vertices_and_active_constraints.md",
+      "title": "第二章　顶点、活跃约束与线性目标"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

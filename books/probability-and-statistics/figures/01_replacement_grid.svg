@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" role="img" aria-label="Ordered outcomes of two draws, with and without replacement">
+<title>Ordered outcomes of two draws, with and without replacement</title>
+<rect width="680" height="360" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="15">
+<text x="158.00" y="34.00" fill="#263548" font-size="16" text-anchor="middle">With replacement</text>
+<text x="158.00" y="53.00" fill="#263548" font-size="12" text-anchor="middle">second draw</text>
+<text x="98.00" y="81.00" fill="#263548" font-size="15" text-anchor="middle">r₁</text>
+<text x="158.00" y="81.00" fill="#263548" font-size="15" text-anchor="middle">r₂</text>
+<text x="218.00" y="81.00" fill="#263548" font-size="15" text-anchor="middle">b</text>
+<text x="57.00" y="120.00" fill="#263548" font-size="15" text-anchor="end">r₁</text>
+<rect x="68" y="84" width="60" height="60" fill="#e3f3ef" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="98.00" cy="114.00" r="5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<rect x="128" y="84" width="60" height="60" fill="#e3f3ef" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="158.00" cy="114.00" r="5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<rect x="188" y="84" width="60" height="60" fill="white" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="218.00" cy="114.00" r="5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="57.00" y="180.00" fill="#263548" font-size="15" text-anchor="end">r₂</text>
+<rect x="68" y="144" width="60" height="60" fill="#e3f3ef" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="98.00" cy="174.00" r="5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<rect x="128" y="144" width="60" height="60" fill="#e3f3ef" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="158.00" cy="174.00" r="5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<rect x="188" y="144" width="60" height="60" fill="white" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="218.00" cy="174.00" r="5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="57.00" y="240.00" fill="#263548" font-size="15" text-anchor="end">b</text>
+<rect x="68" y="204" width="60" height="60" fill="white" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="98.00" cy="234.00" r="5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<rect x="128" y="204" width="60" height="60" fill="white" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="158.00" cy="234.00" r="5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<rect x="188" y="204" width="60" height="60" fill="white" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="218.00" cy="234.00" r="5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="158.00" y="291.00" fill="#16766f" font-size="18" text-anchor="middle">4 / 9</text>
+<text x="468.00" y="34.00" fill="#263548" font-size="16" text-anchor="middle">Without replacement</text>
+<text x="468.00" y="53.00" fill="#263548" font-size="12" text-anchor="middle">second draw</text>
+<text x="408.00" y="81.00" fill="#263548" font-size="15" text-anchor="middle">r₁</text>
+<text x="468.00" y="81.00" fill="#263548" font-size="15" text-anchor="middle">r₂</text>
+<text x="528.00" y="81.00" fill="#263548" font-size="15" text-anchor="middle">b</text>
+<text x="367.00" y="120.00" fill="#263548" font-size="15" text-anchor="end">r₁</text>
+<rect x="378" y="84" width="60" height="60" fill="#edf0f3" stroke="#b5c3d0" stroke-width="1"/>
+<line x1="401.00" y1="107.00" x2="415.00" y2="121.00" stroke="#8895a3" stroke-width="2"/>
+<line x1="401.00" y1="121.00" x2="415.00" y2="107.00" stroke="#8895a3" stroke-width="2"/>
+<rect x="438" y="84" width="60" height="60" fill="#e3f3ef" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="468.00" cy="114.00" r="5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<rect x="498" y="84" width="60" height="60" fill="white" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="528.00" cy="114.00" r="5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="367.00" y="180.00" fill="#263548" font-size="15" text-anchor="end">r₂</text>
+<rect x="378" y="144" width="60" height="60" fill="#e3f3ef" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="408.00" cy="174.00" r="5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<rect x="438" y="144" width="60" height="60" fill="#edf0f3" stroke="#b5c3d0" stroke-width="1"/>
+<line x1="461.00" y1="167.00" x2="475.00" y2="181.00" stroke="#8895a3" stroke-width="2"/>
+<line x1="461.00" y1="181.00" x2="475.00" y2="167.00" stroke="#8895a3" stroke-width="2"/>
+<rect x="498" y="144" width="60" height="60" fill="white" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="528.00" cy="174.00" r="5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="367.00" y="240.00" fill="#263548" font-size="15" text-anchor="end">b</text>
+<rect x="378" y="204" width="60" height="60" fill="white" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="408.00" cy="234.00" r="5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<rect x="438" y="204" width="60" height="60" fill="white" stroke="#b5c3d0" stroke-width="1"/>
+<circle cx="468.00" cy="234.00" r="5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<rect x="498" y="204" width="60" height="60" fill="#edf0f3" stroke="#b5c3d0" stroke-width="1"/>
+<line x1="521.00" y1="227.00" x2="535.00" y2="241.00" stroke="#8895a3" stroke-width="2"/>
+<line x1="521.00" y1="241.00" x2="535.00" y2="227.00" stroke="#8895a3" stroke-width="2"/>
+<text x="468.00" y="291.00" fill="#16766f" font-size="18" text-anchor="middle">2 / 6</text>
+<circle cx="177.00" cy="332.00" r="5" fill="#16766f" stroke="white" stroke-width="1.2"/>
+<text x="189.00" y="337.00" fill="#16766f" font-size="14" text-anchor="start">both red</text>
+<circle cx="311.00" cy="332.00" r="5" fill="#365da6" stroke="white" stroke-width="1.2"/>
+<text x="323.00" y="337.00" fill="#365da6" font-size="14" text-anchor="start">other outcome</text>
+</g>
+</svg>

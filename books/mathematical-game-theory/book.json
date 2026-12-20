@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-game-theory",
+  "title": "博弈论的数学基础",
+  "description": "从有限矩阵博弈和混合策略进入均衡、合作结构和数学经济模型。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "finite-zero-sum-games",
+      "file": "01_finite_zero_sum_games.md",
+      "title": "第一章　有限零和矩阵博弈与混合策略"
+    },
+    {
+      "id": "equilibrium-polytopes-and-linear-inequalities",
+      "file": "02_equilibrium_polytopes_and_linear_inequalities.md",
+      "title": "第二章　均衡集合、线性不等式与值的敏感性"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

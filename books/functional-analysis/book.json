@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "id": "functional-analysis",
+  "title": "泛函分析",
+  "description": "从赋范空间和完备性走向对偶、Hilbert 空间、算子与非线性分析。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "norms-and-banach-spaces",
+      "file": "01_norms_and_banach_spaces.md",
+      "title": "第一章　赋范空间与 Banach 空间"
+    },
+    {
+      "id": "bounded-linear-operators",
+      "file": "02_bounded_linear_operators.md",
+      "title": "第二章　有界线性算子与算子范数"
+    },
+    {
+      "id": "linear-functionals-and-dual-spaces",
+      "file": "03_linear_functionals_and_dual_spaces.md",
+      "title": "第三章　线性泛函与对偶空间"
+    },
+    {
+      "id": "hahn-banach-real-extension",
+      "file": "04_hahn_banach_real_extension.md",
+      "title": "第四章　实 Hahn–Banach 延拓定理"
+    },
+    {
+      "id": "hilbert-space-and-orthogonal-projections",
+      "file": "05_hilbert_space_and_orthogonal_projections.md",
+      "title": "第五章　Hilbert 空间与闭子空间投影"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

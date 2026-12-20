@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "id": "probability-and-statistics",
+  "title": "概率论与数理统计",
+  "description": "从有限概率模型推进到期望、分布与统计推断。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "finite-probability-and-conditioning",
+      "file": "01_finite_probability_and_conditioning.md",
+      "title": "第一章　有限概率空间与条件概率"
+    },
+    {
+      "id": "random-variables-and-moments",
+      "file": "02_random_variables_and_moments.md",
+      "title": "第二章　随机变量、期望与方差"
+    },
+    {
+      "id": "standard-discrete-distributions",
+      "file": "03_standard_discrete_distributions.md",
+      "title": "第三章　离散分布与等待时间"
+    },
+    {
+      "id": "joint-distributions-and-conditioning",
+      "file": "04_joint_distributions_and_conditioning.md",
+      "title": "第四章　联合、边缘与条件分布"
+    },
+    {
+      "id": "sampling-and-estimators",
+      "file": "05_sampling_and_estimators.md",
+      "title": "第五章　抽样、估计量与均方误差"
+    },
+    {
+      "id": "continuous-probability-densities",
+      "file": "06_continuous_probability_densities.md",
+      "title": "第六章　连续分布、密度与分布函数"
+    },
+    {
+      "id": "weak-law-of-large-numbers",
+      "file": "07_weak_law_of_large_numbers.md",
+      "title": "第七章　弱大数定律"
+    },
+    {
+      "id": "distribution-functions-and-weak-convergence",
+      "file": "08_distribution_functions_and_weak_convergence.md",
+      "title": "第八章　分布函数与依分布收敛"
+    },
+    {
+      "id": "characteristic-functions-and-moments",
+      "file": "09_characteristic_functions_and_moments.md",
+      "title": "第九章　特征函数、独立性与矩"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
