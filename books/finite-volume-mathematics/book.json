@@ -24,6 +24,11 @@
       "title": "第二章　有激波时怎样从小黎曼题取通量"
     },
     {
+      "id": "monotone-scalar-flux-contraction",
+      "file": "03_monotone_scalar_flux_contraction.md",
+      "title": "第三章　两组单元初值之间的误差为何不会放大"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

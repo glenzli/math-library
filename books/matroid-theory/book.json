@@ -24,6 +24,11 @@
       "title": "第二章　添进基的一个元素为何只产生一个回路"
     },
     {
+      "id": "matroid-dual-complement-bases",
+      "file": "03_matroid_dual_complement_bases.md",
+      "title": "第三章　把每个基取补以后会得到什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

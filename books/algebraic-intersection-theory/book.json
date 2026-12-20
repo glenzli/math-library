@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "algebraic-intersection-theory",
+  "title": "代数交叉理论",
+  "description": "代数交叉理论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-algebraic-intersection-theory",
+      "file": "01_introduction_to_algebraic_intersection_theory.md",
+      "title": "第一章　横交一次，切触怎样数出多重交点"
+    },
+    {
+      "id": "tangency-multiplicity",
+      "file": "02_tangency_multiplicity.md",
+      "title": "第二章　消去一个变量怎样读出局部相交次数"
+    },
+    {
+      "id": "intersection-resultant-length",
+      "file": "03_intersection_resultant_length.md",
+      "title": "第三章　把一个变量消掉，怎样数出一束交点的重数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

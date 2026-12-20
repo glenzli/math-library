@@ -1,0 +1,286 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 题解。** 记 $W=\sqrt{1+u_x^2+u_y^2}$。用乘积法则以及 $C^2$ 函数的混合偏导相等，得到
+$$
+\begin{aligned}
+\operatorname{div}F_u
+&=\frac{u_{xx}+u_{yy}}{W}
+-\frac{u_x(u_xu_{xx}+u_yu_{xy})
+       +u_y(u_xu_{xy}+u_yu_{yy})}{W^3}\\
+&=\frac{(1+u_y^2)u_{xx}-2u_xu_yu_{xy}+(1+u_x^2)u_{yy}}{W^3}.
+\end{aligned}
+$$
+因为 $W>0$，命题 1.4 的方程等价于分子为零，这是所求的非散度形式。
+
+对 $u=xy$，有 $u_{xx}=u_{yy}=0$，所以 $\Delta u=0$。但 $u_x=y$、$u_y=x$、$u_{xy}=1$，上式的分子为 $-2xy$，在 $(1,1)$ 处不为零。因此 $xy$ 不满足极小图像方程，也不在整个平面内平稳。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 题解。** 若所有方向的一阶变分都为零，取 $\varphi=u$。由命题 1.3，
+$$
+0=\delta A_D(u)[u]
+=\int_D\frac{|\nabla u|^2}{\sqrt{1+|\nabla u|^2}}\,dx\,dy.
+$$
+被积函数连续且非负；若它在某个内点为正，就在该点附近的小圆盘上给出正的积分。因此 $\nabla u=0$ 在 $D$ 内处处成立。任意两个内点之间的线段仍在圆盘内，沿线段求导可知两点高度相同。反过来，若 $u$ 在 $D$ 内为常数，则 $F_u=0$ 在 $D$ 内成立，命题 1.3 给出每个方向的一阶变分均为零。
+
+若只知道内部平稳，则由命题 1.4 得 $\operatorname{div}F_u=0$ 在 $D$ 内成立。此时取 $\varphi=u-c$；它在圆周上为零，故命题 1.5 给出 $\delta A_D(u)[u-c]=0$。又因为 $\nabla(u-c)=\nabla u$，命题 1.3 给出与上面相同的非负积分。于是 $u$ 在 $D$ 内为常数，由连续性和边界值知该常数就是 $c$。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 题解。** 平图像的通量 $F_0=0$，故由命题 1.3 有 $\delta A_D(0)[\varphi]=0$。对 $t\ne0$，由定义 1.1 把根式之差有理化：
+$$
+\frac{A_D(t\varphi)-A_D(0)}{t^2}
+=\int_D\frac{|\nabla\varphi|^2}{\sqrt{1+t^2|\nabla\varphi|^2}+1}\,dx\,dy.
+$$
+因为 $\nabla\varphi$ 在 $\overline D$ 上有界，右侧被积函数一致趋于 $|\nabla\varphi|^2/2$。底域有有限面积，所以积分趋于题中的极限。
+
+若这个极限为零，则由连续性和非负性，$\nabla\varphi$ 在 $D$ 内处处为零。由于 $\varphi$ 的支集紧含于 $D$，将它从 $D$ 向外补零得到平面上的 $C^1$ 函数，其梯度处处为零。沿线段积分可知这个延拓是常数，而它在支集之外为零，只能处处为零。这与 $\varphi$ 非零矛盾，故极限严格为正。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 题解。** 记 $e_r=(x,y)/r$、$e_\theta=(-y,x)/r$。由例题 1.7，$\nabla\theta=e_\theta/r$，而直接求导有 $\nabla r=e_r$。因此
+$$
+F_u=b(r,\theta)e_\theta,\qquad
+b(r,\theta)=\frac{f'(\theta)}{\sqrt{r^2+(f'(\theta))^2}}.
+$$
+由 $\partial_x(-y/r)=xy/r^3$、$\partial_y(x/r)=-xy/r^3$ 得 $\operatorname{div}e_\theta=0$。又因为 $e_r\cdot e_\theta=0$、$|e_\theta|=1$，所以
+$$
+\begin{aligned}
+\operatorname{div}F_u
+&=\nabla b\cdot e_\theta
+=\frac{1}{r}\,\partial_\theta b\\
+&=\frac{r f''(\theta)}{\bigl(r^2+(f'(\theta))^2\bigr)^{3/2}}.
+\end{aligned}
+$$
+这里对 $\theta$ 求偏导时固定 $r$。在 $H$ 上，$r>0$，而 $\theta$ 取遍 $(-\pi/2,\pi/2)$。由命题 1.4，平稳性等价于 $f''$ 在整个区间上为零。两次积分得到全部解 $f(\theta)=a\theta+b_0$，其中 $a,b_0\in\mathbb R$；代回上式可验证它们都满足方程。$a=0$ 的常值高度也包括在内。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 题解。** 写 $B=a(r)(-y,x)$，其中 $a(r)=1/(r\sqrt{r^2+1})$。例题 1.7 中对这个向量场的求导只用到了 $r>0$，并未用到 $x>0$。在 $P$ 上同样有
+$$
+\partial_x B_1=-y\,a'(r)x/r,\qquad
+\partial_y B_2=x\,a'(r)y/r,
+$$
+故 $\operatorname{div}B=0$。
+
+若 $F_v=B$，由命题 1.3 对 $F_v$ 的公式可知
+$$
+1-|B|^2=\frac{1}{1+|\nabla v|^2},\qquad
+\nabla v=\frac{B}{\sqrt{1-|B|^2}}=\frac{(-y,x)}{r^2},
+$$
+其中用了 $|B|^2=1/(1+r^2)$。令 $\gamma(s)=(\cos s,\sin s)$，$0\le s\le2\pi$。那么 $\nabla v(\gamma(s))=\gamma'(s)$，从而
+$$
+\frac{d}{ds}v(\gamma(s))=\gamma'(s)\cdot\gamma'(s)=1.
+$$
+从 $0$ 积分到 $2\pi$，得到 $v(\gamma(2\pi))-v(\gamma(0))=2\pi$。但两端是同一个底面点，单值函数在那里的高度差只能为零。因此这样的 $v$ 不存在。右半平面内的角度函数没有这个矛盾，因为单位圆的一整圈并不包含在右半平面内。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 因 $\nabla u=0$，取 $s=t^2|\nabla h|^2$ 后，所求面积差减去二次项的被积函数为 $\sqrt{1+s}-1-s/2$。对 $s\ge 0$，
+$$
+\sqrt{1+s}-1-\frac s2
+=\frac{s}{1+\sqrt{1+s}}-\frac s2
+=-\frac{s^2}{2(1+\sqrt{1+s})^2}.
+$$
+分母至少为 $8$。代回 $s$ 并积分，即得所求的两边不等式。当 $t\ne 0$ 时除以 $t^4$，被积函数变为
+$$
+-\frac{|\nabla h|^4}{2(1+\sqrt{1+t^2|\nabla h|^2})^2}.
+$$
+由于 $\nabla h$ 在闭域上有界，这个函数一致趋于 $-|\nabla h|^4/8$，而底域面积有限。所以所求极限为 $-\frac18\int_\Omega|\nabla h|^4$。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 若 $u$ 是驻点，取允许方向 $h=u$。式（2.1）给出
+$$
+0=L_u[u]=\int_\Omega \frac{|\nabla u|^2}{\sqrt{1+|\nabla u|^2}}.
+$$
+被积函数连续且非负，所以处处为零。于是 $\nabla u=0$，由命题 2.3 证明中的连通性论证，$u$ 为常数。反之，常数的梯度为零，式（2.1）对所有方向都给出零。
+
+对任意 $v$，$F(\nabla v)\ge 1$，所以 $A[v]\ge|\Omega|$。常数达到下界，而等号迫使连续的非负函数 $F(\nabla v)-1$ 处处为零，因此最小者也恰好是所有常数。在常数底图上，命题 2.2 给出 $Q_u[h]=\int_\Omega|\nabla h|^2$，它为零当且仅当 $h$ 是常数。这些方向对应整体竖直平移。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** 在一个底点记 $p=\nabla u$、$q=\nabla v$。两个法向都是单位向量，点积为 $(1+p\cdot q)/(F(p)F(q))$，所以
+$$
+\begin{aligned}
+\frac{F(q)}2|N_v-N_u|^2
+&=F(q)-\frac{1+p\cdot q}{F(p)}\\
+&=F(q)-F(p)-B(p)\cdot(q-p).
+\end{aligned}
+$$
+第二行用了 $F(p)^2=1+|p|^2$。积分时，最后一项的积分是式（2.1）的 $L_u[v-u]$；由于 $v-u$ 的边值为零且 $u$ 是驻点，该积分为零。
+
+若两张图像面积相等，右端积分为零。权重 $F(q)>0$，被积函数连续且非负，因此 $N_v=N_u$ 在底域内处处成立。用单位法向的前两分量除以其正的第三分量，再取负号，就能恢复梯度，故 $\nabla v=\nabla u$。由命题 2.3 证明中的零梯度论证及相同边值，$v-u=0$。反之，$v=u$ 时等号成立。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 题给的 $v_n$ 在正方形四边都为零，且 $\max_{\overline\Omega}|v_n|\le n^{-1/2}$。它的两个偏导分别为 $\sqrt n\cos(nx)\sin y$ 和 $n^{-1/2}\sin(nx)\cos y$。正弦、余弦的平方在这里各有一维积分 $\pi/2$，因此
+$$
+E_n:=\int_\Omega|\nabla v_n|^2=\frac{\pi^2}{4}(n+n^{-1}).
+$$
+对 $a\ge 0$ 有 $0\le\sqrt{1+a^2}-1\le a$。用这个不等式和积分的柯西–施瓦茨不等式，
+$$
+0\le A[v_n]-A[0]\le \int_\Omega|\nabla v_n|
+\le |\Omega|^{1/2}E_n^{1/2}.
+$$
+于是 $(A[v_n]-A[0])/E_n\le \pi/E_n^{1/2}\to 0$。无论给定多小的 $\rho>0$ 和 $c>0$，足够大的 $n$ 都满足高度限制而使该比值小于 $c$。这不否定 $0$ 的严格最小性；它说明不能只靠高度限制获得统一的二次下界。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 记 $w=u-v$、$w_+=\max\{w,0\}$。实函数 $a\mapsto(\max\{a,0\})^2$ 是 $C^1$ 的，包括在 $a=0$ 处，其导数为 $2\max\{a,0\}$。故 $h=w_+^2$ 属于 $C^1(\overline\Omega)$，且 $\nabla h=2w_+\nabla w$。边界上 $w\le 0$，故 $h$ 对 $u$ 和 $v$ 都是允许方向。由式（2.1），
+$$
+0=L_u[h]-L_v[h]
+=2\int_\Omega w_+\bigl(B(\nabla u)-B(\nabla v)\bigr)\cdot\nabla w.
+$$
+对任意 $p,q\in\mathbb R^2$，$B=DF$，所以沿连接 $q$ 与 $p$ 的线段用微积分基本定理和命题 2.2 的二阶导数公式，有
+$$
+(B(p)-B(q))\cdot(p-q)
+=\int_0^1 H_{q+s(p-q)}(p-q)\,ds.
+$$
+取 $p=\nabla u$、$q=\nabla v$。线段上的坡度至多为 $M=\max\{M_u,M_v\}$，故由命题 2.3 的逐点估计，右端至少为 $(1+M^2)^{-3/2}|\nabla w|^2$。于是 $\int_\Omega w_+|\nabla w|^2=0$，连续性又给出 $w_+|\nabla w|^2=0$ 处处成立。哪里 $w_+>0$，哪里就有 $\nabla w=0$；在其余点 $w_+=0$。两种情形都给出 $\nabla h=0$。由于 $h$ 在边界上为零，命题 2.3 证明中的零梯度论证给出 $h\equiv 0$，即 $u\le v$。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 命题 3.2 的一阶变分计算不要求两个端值相等。将积分区间换成 $[z_1,z_2]$，分部积分仍无边界项，因为扰动在两端都为零。用同样的局部同号检验，得到驻点条件仍是 $rr''=1+(r')^2$，且此条件也充分。
+
+命题 3.3 中的 Beltrami 恒等式是逐点计算，也不使用端值相等。因此在驻点上仍有 $r/\sqrt{1+(r')^2}=a>0$。令 $v=\operatorname{arsinh}(r')$，由面积方程和首积分得到 $v'=1/a$。这次不需要先在区间内找 $r'=0$ 的点：直接积分得到 $v(z)=z/a+c$。置 $b=-ac$，则
+$$
+r(z)=a\sqrt{1+(r')^2}=a\cosh((z-b)/a).
+$$
+反过来，任何这样的轮廓若满足给定端值，代入即可验证面积方程，因而是驻点。
+
+例如取 $z_1=0$、$z_2=1$，$R_1=\cosh 1$、$R_2=\cosh 2$。轮廓 $r(z)=\cosh(z+1)$ 正且满足两端条件，由上面的充分性可知它是驻点。这里 $b=-1$ 不在区间内。完整悬链线的腰在 $z=-1$，实际截出的曲面在 $[0,1]$ 上却一直变宽。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 记 $e_r=(\cos\theta,\sin\theta,0)$，$e_\theta=(-\sin\theta,\cos\theta,0)$，$e_z=(0,0,1)$。三个向量两两正交且均为单位向量。于是
+$$
+X_z=\rho_z e_r+e_z,\qquad X_\theta=\rho_\theta e_r+\rho e_\theta.
+$$
+用两切向量的长度与内积算面积元，得到
+$$
+|X_z\times X_\theta|^2
+=(1+\rho_z^2)(\rho_\theta^2+\rho^2)-\rho_z^2\rho_\theta^2
+=\rho^2(1+\rho_z^2)+\rho_\theta^2.
+$$
+面积公式因此为
+$$
+\int_0^{2\pi}\int_{-h}^h
+\sqrt{\rho^2(1+\rho_z^2)+\rho_\theta^2}\,dz\,d\theta.
+$$
+
+取允许的扰动 $\eta(z,\theta)$，代入 $\rho=r+\varepsilon\eta$。由 $r$ 的正最小值，充分小的双侧变分保持半径为正。在 $\varepsilon=0$ 时有 $\rho_\theta=0$，所以 $\rho_\theta^2$ 的参数导数为零。面积的一阶导数为
+$$
+\int_0^{2\pi}\int_{-h}^h
+\left(\sqrt{1+(r')^2}\,\eta+
+\frac{rr'}{\sqrt{1+(r')^2}}\,\eta_z\right)dz\,d\theta .
+$$
+对每个固定的 $\theta$，沿 $z$ 分部积分，端项因 $\eta(\pm h,\theta)=0$ 而消失。余下的 $\eta$ 的系数是命题 3.2 证明中的同一个系数。由于 $r$ 是旋转面积驻点，它满足 (3.2)，该系数为零。因此允许扰动随角度变化后，一阶导数仍为零。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 对 $a$ 求导得到
+$$
+w(z)=\cosh(z/a_*)-\frac z{a_*}\sinh(z/a_*).
+$$
+有 $w(0)=1$。又因为 $w$ 为偶函数，且 $h/a_*=u_*$，所以
+$$
+w(\pm h)=\cosh u_*(1-u_*\tanh u_*)=0.
+$$
+故 $r+\varepsilon w$ 在充分小的正、负 $\varepsilon$ 下都是可行轮廓。
+
+对每个 $a>0$，$r_a$ 都满足内部方程 $r_a r_a''=1+(r_a')^2$，这可由命题 3.3 证明末尾的代入计算核对，不要求该 $a$ 给出原来的端值。对这个等式关于 $a$ 求导，再取 $a=a_*$，得到
+$$
+rw''+r''w-2r'w'=0.
+$$
+令 $s_\varepsilon=r+\varepsilon w$。命题 3.2 证明中的一阶变分公式可用在每个充分小的 $\varepsilon$ 处，给出
+$$
+\frac{d}{d\varepsilon}A[s_\varepsilon]
+=2\pi\int_{-h}^h
+\frac{1+(s_\varepsilon')^2-s_\varepsilon s_\varepsilon''}
+     {(1+(s_\varepsilon')^2)^{3/2}}\,w\,dz .
+$$
+在 $\varepsilon=0$ 处，分子由 (3.2) 为零；分子的参数导数也为零，因为它是 $2r'w'-rw''-r''w$。分母始终为正，所以再对 $\varepsilon$ 求导，得到所求的二阶导数为零。
+
+这只给出一个非零的固定边界变分方向，没有构造第二张驻点曲面。$w$ 在两端为零，只说明改变 $a$ 时端半径的一阶变化为零；定理 3.5 则给出精确的边界结论：临界比下只有一张悬链面。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 由定理 3.5，两个根满足 $u_-<u_*<u_+$，且 $f(u_-)=f(u_+)=h/R$。因为 $a=h/u$，细腰面对应 $u_+$。两个面的圆盘基准 $D=2\pi R^2$ 相同，所以只需比较 $F(u_+)$ 和 $F(u_-)$。
+
+由式 (3.6) 和定理 3.5 中的 $f'$ 公式，
+$$
+F'(u)=\frac{2(1-u\tanh u)}{\cosh^2u}
+=\frac{2}{\cosh u}\,f'(u).
+$$
+又有 $\int_{u_-}^{u_+} f'(u)\,du=0$，从而
+$$
+F(u_+)-F(u_-)
+=\int_{u_-}^{u_+}
+\left(\frac{2}{\cosh u}-\frac{2}{\cosh u_*}\right) f'(u)\,du.
+$$
+在 $(u_-,u_*)$ 上，括号和 $f'$ 都为正。在 $(u_*,u_+)$ 上，它们都为负。这用到了 $\cosh u$ 在正半轴上严格递增，以及定理 3.5 证明中的 $f'$ 符号。因此积分严格为正，细腰面的面积较大。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 取 $0<\varepsilon<1$，记 $b=\varepsilon R$、$\delta=\varepsilon h$。在 $|z|\le h-\delta$ 上令 $r_\varepsilon(z)=b$。在 $h-\delta\le |z|\le h$ 上令
+$$
+r_\varepsilon(z)=b+(R-b)P\left(\frac{|z|-(h-\delta)}{\delta}\right),
+\qquad P(t)=10t^3-15t^4+6t^5.
+$$
+在 $[0,1]$ 上，$P(0)=0$、$P(1)=1$，且 $P'(t)=30t^2(1-t)^2\ge0$。$P$ 的一、二阶导数在 $t=0$ 处都为零，因而过渡段与常数段接成 $C^2$ 轮廓；$z=0$ 附近本来就是常数。整个轮廓正且端值为 $R$，符合定义 3.1。
+
+每个过渡段上，$r_\varepsilon$ 在 $b$ 与 $R$ 之间单调变化。由 $(r_\varepsilon^2)'=2r_\varepsilon r_\varepsilon'$，两端合计给出
+$$
+\int_{-h}^h r_\varepsilon|r_\varepsilon'|\,dz=R^2-b^2.
+$$
+常数段长不超过 $2h$，而两个过渡段总长为 $2\delta$，故
+$$
+\int_{-h}^h r_\varepsilon\,dz\le 2hb+2\delta R.
+$$
+将题给的不等式用于面积式 (3.1)，得到
+$$
+R^2-b^2\le \frac{A[r_\varepsilon]}{2\pi}
+\le R^2-b^2+2hb+2\delta R.
+$$
+当 $\varepsilon\to0^+$ 时，$b,\delta$ 都趋于零，两端都趋于 $R^2$，所以 $A[r_\varepsilon]\to2\pi R^2$。
+
+若驻点 $r$ 的面积严格大于 $2\pi R^2$，取足够小的 $\varepsilon$，就能找到同一可行类中面积严格小于 $A[r]$ 的曲面。但 $r_\varepsilon(0)\to0$，而 $r(0)>0$，所以用来作比较的这族轮廓并不趋近于 $r$，甚至不一致趋近。这个比较没有给出对 $r$ 的任意小降面积扰动，不能据此判定局部不稳定。
+
+</div>

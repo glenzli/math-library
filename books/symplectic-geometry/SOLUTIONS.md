@@ -164,3 +164,103 @@ $$
 若存在全局光滑实值 $H$ 使 $Y=X_H$，则定义 2.2 要求 $dH=\iota_{\partial_r}(d\theta\wedge dr)=-d\theta$。固定 $r_0\in\mathbb R$，令 $f(a)=H([a],r_0)$，其中 $[a]$ 是 $a$ 模 $2\pi$ 的角度。$f$ 必须是 $2\pi$ 周期函数，但 $dH=-d\theta$ 给出 $f'(a)=-1$，于是 $f(2\pi)-f(0)=-2\pi$，与周期性矛盾。因此不存在这样的全局 $H$。在选定一支角坐标的开集上，$H=-\theta$ 就满足方程。命题 2.5 给出的是从哈密顿向量场到保辛流的推论，并不保证反过来能找到一个全局函数。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 由定义 3.1 的坐标公式，
+$$
+\{q,H\}=\frac{\partial H}{\partial p}=e^qp,\qquad
+\{p,H\}=-\frac{\partial H}{\partial q}=-\tfrac12e^qp^2.
+$$
+对 $F_a$ 求偏导得 $\partial_q F_a=ae^{aq}p$、$\partial_p F_a=e^{aq}$，所以
+$$
+\{F_a,H\}
+=ae^{aq}p\cdot e^qp-e^{aq}\cdot\tfrac12e^qp^2
+=(a-\tfrac12)e^{(a+1)q}p^2.
+$$
+指数因子处处为正，而全平面上有 $p\ne0$ 的点。故由命题 3.2，$F_a$ 在全平面上守恒当且仅当 $a=\tfrac12$。若初始 $p=0$，两个速度分量都为零；常值轨线是解，由光滑向量场的解的唯一性，它就是该初值的轨线。因此在这些轨线上，每个 $F_a$ 都恒为零。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 因为 $H,K$ 都不含 $q_2$，定义 3.1 的坐标公式给出
+$$
+\{p_2,H\}=-\partial_{q_2}H=0,\qquad
+\{p_2,K\}=-\partial_{q_2}K=0.
+$$
+所以命题 3.2 说明 $p_2$ 是共同守恒量。但是
+$$
+\{H,K\}=(\partial_{q_1}H)(\partial_{p_1}K)=q_1p_1.
+$$
+其余项为零，因为 $H$ 不含 $p_1$，而 $H,K$ 都不含 $q_2$。取 $(q_1,p_1,q_2,p_2)=(1,1,0,0)$，由命题 3.2，$H$ 沿 $X_K$ 的初始导数为 $1$，所以 $H$ 不守恒。反向的括号 $\{K,H\}=-q_1p_1$ 也不恒为零，因此 $K$ 也不是 $X_H$ 的守恒量。
+
+由 $F=p_2$ 得 $X_F=\partial_{q_2}$。它只改变 $q_2$，而 $H,K$ 都不依赖 $q_2$，所以它同时保存二者。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 在 $Q>0$ 上，$\psi$ 的逆映射是 $(Q,P)\mapsto(\sqrt Q,2\sqrt Q\,P)$，所以 $\psi$ 是光滑微分同胚。拉回目标辛形式得
+$$
+\begin{aligned}
+\psi^*(\mathrm dQ\wedge\mathrm dP)
+&=\mathrm d(q^2)\wedge\mathrm d\!\left(\frac{p}{2q}\right)\\
+&=2q\,\mathrm dq\wedge
+\left(\frac{1}{2q}\,\mathrm dp-\frac{p}{2q^2}\,\mathrm dq\right)
+=\mathrm dq\wedge\mathrm dp.
+\end{aligned}
+$$
+因此它保辛。目标坐标满足 $\{Q,P\}=1$，命题 3.4 给出
+$$
+\left\{q^2,\frac{p}{2q}\right\}=\{Q,P\}\circ\psi=1.
+$$
+对 $\widetilde\psi$，左边改成 $\{q^2,p\}=2q$，而右边仍为 $1$，所以等式不在整个源开域上成立。相应地，$\widetilde\psi$ 拉回目标辛形式得到 $2q\,\mathrm dq\wedge\mathrm dp$，并不保辛。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** $F,H$ 都不含位置坐标，所以 $\{F,H\}=0$。又因 $H$ 只含动量，计算 $\{G,H\}$ 时只用到 $\partial_{q_1}G=p_2$ 和 $\partial_{q_2}G=-p_1$，从而
+$$
+\{G,H\}=p_2p_1-p_1p_2=0.
+$$
+由命题 3.2，$F,G$ 都沿 $X_H$ 守恒。再用定义 3.1 的坐标公式，
+$$
+\{F,G\}=-\partial_{q_1}G=-p_2.
+$$
+命题 3.5 的 Jacobi 恒等式给出
+$$
+\{\{F,G\},H\}=\{\{F,H\},G\}+\{F,\{G,H\}\}=0,
+$$
+所以这个括号也守恒。
+
+取两个初值 $q_1=q_2=0$、$p_1=1$，分别令 $p_2=1$ 和 $p_2=-1$。两点都有 $H=1$、$F=1$、$G=0$，但 $\{F,G\}$ 分别为 $-1$ 和 $1$。这里 $H$ 和 $F$ 确定了 $p_2^2$，却没有确定 $p_2$ 的符号；两个初值的 $G$ 也没有区分这个符号。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 由定义 3.1 的坐标公式，
+$$
+\begin{aligned}
+\{A,H_\lambda\}
+&=1\cdot p_1-p_1(1+\lambda p_2)
+=-\lambda p_1p_2,\\
+\{B,H_\lambda\}
+&=-p_2\partial_{q_2}H_\lambda=0.
+\end{aligned}
+$$
+由命题 3.2，两式就是 $A,B$ 的沿流导数，右边取轨线当前点的值。$B$ 对每个 $\lambda$ 都是全空间上的守恒量；$A$ 在全空间上守恒当且仅当 $\lambda=0$。
+
+现在固定 $\lambda\ne0$。Hamilton 方程给出
+$$
+\dot p_2=0,\qquad \dot p_1=-(1+\lambda p_2).
+$$
+若 $p_2(0)=0$，则 $p_2$ 始终为零，$A$ 的导数沿整条轨线为零。若 $p_2(0)\ne0$，这个动量一直等于非零初值，此时 $A$ 的导数沿整条轨线为零当且仅当 $p_1$ 始终为零。由上面的方程，这恰好要求 $p_1(0)=0$ 且 $1+\lambda p_2(0)=0$。
+
+因此，所求初值正好是 $p_2(0)=0$ 的所有初值，以及满足 $p_1(0)=0,\ p_2(0)=-1/\lambda$ 的所有初值。两种情形都不限制初始位置。
+
+</div>

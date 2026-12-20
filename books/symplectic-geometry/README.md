@@ -8,6 +8,7 @@
 
 1. [为什么闭一形式的图像是 Lagrange 子流形](01_introduction_to_symplectic_geometry.md)
 2. [哈密顿流为什么保存辛形式](02_hamiltonian_flows_symplectic.md)
+3. [两种运动怎样共享同一个守恒量](03_poisson_bracket_conserved.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -8,6 +8,7 @@
 
 1. [简单被积过程与 Itô 等距](01_introduction_to_stochastic_calculus.md)
 2. [为什么平方增量的总和没有消失](02_brownian_quadratic_variation.md)
+3. [把阶梯过程逼近到极限还剩下哪些性质](03_ito_integral_l2_completion.md)
 
 [习题解答](SOLUTIONS.md)
 

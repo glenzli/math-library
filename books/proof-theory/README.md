@@ -8,6 +8,7 @@
 
 1. [直觉主义蕴涵片段的自然演绎规约](01_introduction_to_proof_theory.md)
 2. [同一个前提为什么能用两次](02_sequent_structural_rules.md)
+3. [合取前提怎样拆开而不丢失可证性](03_invertible_antecedent_conjunction.md)
 
 [习题解答](SOLUTIONS.md)
 

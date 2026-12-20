@@ -8,6 +8,7 @@
 
 1. [为什么连续函数的近似零点能显式构造](01_introduction_to_constructive_mathematics.md)
 2. [为什么实数不相等有时不能给出分离量](02_located_real_apartness.md)
+3. [模数作为数据时怎样算出一致的网格精度](03_constructive_compact_modulus.md)
 
 [习题解答](SOLUTIONS.md)
 

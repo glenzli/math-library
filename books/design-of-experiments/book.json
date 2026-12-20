@@ -24,6 +24,11 @@
       "title": "第二章　先配对再抽签究竟改变了什么"
     },
     {
+      "id": "factorial-randomization-contrasts",
+      "file": "03_factorial_randomization_contrasts.md",
+      "title": "第三章　两个因素一起改变时怎样辨别交互"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

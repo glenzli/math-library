@@ -8,6 +8,7 @@
 
 1. [简单假设之间的最有力检验](01_introduction_to_statistical_hypothesis_testing.md)
 2. [同时检验时怎样控制至少一次误拒](02_testing_multiple_comparisons.md)
+3. [可以容忍少量误报时如何控制错误发现比例](03_fdr_linear_stepup.md)
 
 [习题解答](SOLUTIONS.md)
 

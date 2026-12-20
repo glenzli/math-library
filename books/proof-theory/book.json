@@ -24,6 +24,11 @@
       "title": "第二章　同一个前提为什么能用两次"
     },
     {
+      "id": "invertible-antecedent-conjunction",
+      "file": "03_invertible_antecedent_conjunction.md",
+      "title": "第三章　合取前提怎样拆开而不丢失可证性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

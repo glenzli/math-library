@@ -176,3 +176,74 @@ $$
 所需反例成立。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 由式 (3.1)，$T(W)_j=W_j-\nu(W_j-W_{j-1})$。两格时第 $0$ 格的左邻为第 $1$ 格，第 $1$ 格的左邻为第 $0$ 格，所以
+$$
+T(W)=\bigl((1-\nu)W_0+\nu W_1,\ (1-\nu)W_1+\nu W_0\bigr).
+$$
+两个系数都非负，故当输入逐项增大时，两个输出都不会减小。系数之和为 $1$，所以输出也仍在 $I$ 中。
+
+总量相同意味着 $\Delta x(U_0-V_0+U_1-V_1)=0$。由于 $\Delta x>0$，若记 $h=U_0-V_0$，则 $U_1-V_1=-h$。代入更新式，
+$$
+T(U)-T(V)=\bigl((1-2\nu)h,-(1-2\nu)h\bigr),
+$$
+故
+$$
+\|T(U)-T(V)\|_{1,\Delta x}
+=2\Delta x\,|1-2\nu|\,|h|
+=|1-2\nu|\|U-V\|_{1,\Delta x}.
+$$
+$\nu=0$ 时数据不变；$\nu=\tfrac12$ 时两格都变成原来两格的算术平均，故同总量的两组数据变得相同；$\nu=1$ 时两格交换位置，绝对误差总量不变。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 对任意实数 $x$，分别看 $x\ge 0$ 与 $x<0$，可得 $2x_+=|x|+x$。对更新后的差逐项使用这个恒等式：
+$$
+2\Delta x\sum_j\bigl(T(U)_j-T(V)_j\bigr)_+
+=\|T(U)-T(V)\|_{1,\Delta x}+\mathcal M(T(U))-\mathcal M(T(V)).
+$$
+右端的第一项由定理 3.4 不超过 $\|U-V\|_{1,\Delta x}$，而后两项之差由守恒等于 $\mathcal M(U)-\mathcal M(V)$。对更新前的差用同一个恒等式，便得到所求不等式。
+
+若 $U\le V$，保序性给出 $T(U)\le T(V)$。所以更新后的绝对误差总量恰是 $\mathcal M(T(V))-\mathcal M(T(U))$。由守恒，这等于 $\mathcal M(V)-\mathcal M(U)$；又因 $U\le V$，后者就是 $\|U-V\|_{1,\Delta x}$。若 $V\le U$，交换两组数据即可。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 若 $U\le V$，则用来计算 $S(U)_j$ 的两个数分别不超过用来计算 $S(V)_j$ 的两个数，取最大值后仍保持这个次序。常值输入时两个数相同，输出就是原来的常值。一般地，这两个数都在 $[\min_i U_i,\max_i U_i]$ 中，取最大值也还在这个区间内。
+
+取 $U=(1,0,0)$、$V=(0,0,0)$。按周期下标计算，$S(U)=(1,1,0)$，$S(V)=(0,0,0)$，因此离散 $L^1$ 误差由 $1$ 增到 $2$。同时 $\mathcal M(U)=1$，而 $\mathcal M(S(U))=2$，所以 $S$ 不保守。命题 3.2 表明，式 (3.1) 在这个周期网格上无论取何种通量都保守，故 $S$ 不能写成这种更新。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 把 $G_d$ 代入式 (3.1)，两个界面上的 $f(c)$ 抵消，整理得
+$$
+H(\ell,c,r)=(1-\lambda d)c
++\frac{\lambda}{2}\bigl[d\ell+f(\ell)+dr-f(r)\bigr].
+$$
+在 $I=[-1,2]$ 上，函数 $v\mapsto dv+f(v)$ 与 $v\mapsto dv-f(v)$ 的导数分别是 $d+v$ 与 $d-v$。因 $d\ge 2$，两者均非负，由中值定理，这两个函数都非减。又因 $\lambda\ge 0$，$H$ 对 $\ell,r$ 分别非减。对 $c$，斜率为 $1-\lambda d$。由于 $I$ 中有两个不同的值，若斜率为负，增大 $c$ 就一定使 $H$ 减小。因此所求步长恰为 $0\le\lambda\le 1/d$。
+
+对这些步长，命题 3.2 给出保守、保序和离散最大原理：每个 $T(U)_j$ 都在 $[\min_i U_i,\max_i U_i]$ 内，故 $T$ 把 $I^N$ 映到自身。定理 3.4 随即给出 $\|T(U)-T(V)\|_{1,\Delta x}\le \|U-V\|_{1,\Delta x}$，对所有 $U,V\in I^N$ 成立。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 设 $U\le V$，令 $D=S(V)-S(U)$。由于 $V_j-U_j\ge 0$，有 $\|V-U\|_{1,\Delta x}=\mathcal M(V)-\mathcal M(U)$。用收缩假设和总量保持，得到
+$$
+\Delta x\sum_j|D_j|
+\le\|V-U\|_{1,\Delta x}
+=\mathcal M(V)-\mathcal M(U)
+=\Delta x\sum_j D_j.
+$$
+即 $\Delta x\sum_j(|D_j|-D_j)\le 0$。但每项 $|D_j|-D_j$ 都非负，且 $\Delta x>0$，所以每项都必须为零。这意味着每个 $D_j\ge 0$，也就是 $S(U)\le S(V)$。结合定理 3.4，在保持总量的更新中，保序性与离散 $L^1$ 收缩互相推出。
+
+</div>

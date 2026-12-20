@@ -8,6 +8,7 @@
 
 1. [拟阵论的对象与第一个例子](01_introduction_to_matroid_theory.md)
 2. [添进基的一个元素为何只产生一个回路](02_fundamental_matroid_circuits.md)
+3. [把每个基取补以后会得到什么](03_matroid_dual_complement_bases.md)
 
 [习题解答](SOLUTIONS.md)
 

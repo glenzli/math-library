@@ -8,6 +8,7 @@
 
 1. [三角垫片一次细分为什么改变能量尺度](01_introduction_to_analysis_on_fractals.md)
 2. [递归延拓为什么能给出整张图的调和值](02_fractal_discrete_harmonic_extension.md)
+3. [均匀外力怎样改变分形网格的调和值](03_fractal_poisson_solver.md)
 
 [习题解答](SOLUTIONS.md)
 

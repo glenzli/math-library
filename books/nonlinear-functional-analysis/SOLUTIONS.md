@@ -1,0 +1,283 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 解。** 对 $x\in B$，由 Cauchy–Schwarz 不等式，
+$$
+|\langle x-a,u\rangle|\le\|x-a\|\|u\|\le R.
+$$
+所以 $\phi$ 的输入在其定义域内，且 $\|T(x)-a\|=|\phi(\langle x-a,u\rangle)|\le R$。内积坐标 $x\mapsto\langle x-a,u\rangle$ 连续，再与 $\phi$ 及 $s\mapsto a+su$ 复合，得到 $T$ 连续。
+
+$T(B)$ 包含在线段 $L=\{a+tu:t\in[-R,R]\}$ 中。$L$ 是紧区间 $[-R,R]$ 的连续像，故紧，并且在 $H$ 中闭。因此 $\overline{T(B)}$ 是 $L$ 的闭子集，因而紧。定理 1.7 的条件全部满足。
+
+若 $x=T(x)$，则 $x\in L$，可写成 $x=a+tu$，其中 $|t|\le R$。由于 $\langle x-a,u\rangle=t$，不动点方程化为 $\phi(t)=t$。反过来，若 $t\in[-R,R]$ 满足 $\phi(t)=t$，代入可知 $a+tu$ 是不动点。当 $\phi(t)=t$ 时，每个 $t\in[-R,R]$ 都满足方程，所以不动点集恰为 $L$。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 解。** 由引理 1.4，对 $x\in B$，
+$$
+\|\Pi_E(x)-a\|=\|P_E(x-a)\|\le\|x-a\|\le R.
+$$
+故 $\Pi_E(B)\subset B$。又因为 $0\in E$，引理 1.4 的最小距离公式给出
+$$
+\|x-\Pi_E(x)\|=\|(x-a)-P_E(x-a)\|\le\|x-a\|\le R.
+$$
+若 $R=0$，上确界为零。若 $R>0$，由于 $H$ 无限维而 $E$ 有限维，可取 $w\in H\setminus E$。令 $z=w-P_Ew$，则 $z\ne 0$，且由引理 1.4，$z\perp E$。取 $x=a+Rz/\|z\|$，则 $x\in B$，且 $P_E(x-a)=0$。这时 $\Pi_E(x)=a$，误差恰为 $R$。综上，所求上确界为 $R$。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 解。** 由例 1.2 的范数计算和引理 1.4 的投影估计，$P_mS$ 的值在 $B\cap E_m$ 内。若 $x=P_mS(x)$，比较第 $2$ 至第 $m$ 个坐标可知前 $m$ 个坐标都等于 $t=x_1$；$m=1$ 时只有一个坐标，也可这样写。其余坐标为零，故 $\|x\|^2=mt^2$。比较首坐标得
+$$
+t=\sqrt{1-mt^2}.
+$$
+因此 $t\ge 0$ 且 $(m+1)t^2=1$。取 $t=1/\sqrt{m+1}$ 时，右端也等于 $t$，且 $\|x\|^2=m/(m+1)\le 1$。所以唯一不动点为
+$$
+x^{(m)}=\frac{1}{\sqrt{m+1}}\sum_{j=1}^m e_j.
+$$
+不作投影时，$S(x^{(m)})$ 比 $x^{(m)}$ 多出第 $m+1$ 个坐标 $1/\sqrt{m+1}$，故
+$$
+\|x^{(m)}-S(x^{(m)})\|=\frac1{\sqrt{m+1}}.
+$$
+
+对每个固定的坐标 $j$，$x^{(m)}$ 的第 $j$ 个坐标趋于零。若有范数收敛子列，由坐标估计 $|z_j|\le\|z\|$，它的极限在每个坐标上都为零，只能是零向量。但 $\|x^{(m)}\|^2=m/(m+1)\to 1$，与范数的连续性矛盾。
+
+这里确实得到了误差趋于零的近似解，却不能从对应的像点 $S(x^{(m)})$ 中抽出范数收敛子列；否则，由误差趋于零，同一组下标下的 $x^{(m)}$ 也会收敛。这正是定理 1.7 的证明最后需要像相对紧的地方。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 解。** 先设 $A$ 相对紧。给定 $\varepsilon>0$，由定义 1.3 和紧集的有限子覆盖性质，可用有限个半径为 $\varepsilon/3$ 的开球覆盖 $K=\overline A$，记球心为 $p_1,\ldots,p_s\in K$。每个 $p_i$ 的坐标平方可和，所以 $\|p_i-P_mp_i\|\to 0$。球心只有有限个，故当 $m$ 足够大时，对所有 $i$ 都有 $\|p_i-P_mp_i\|<\varepsilon/3$。
+
+给定 $z\in A$，选取满足 $\|z-p_i\|<\varepsilon/3$ 的球心。由于取坐标尾部不会增大范数，
+$$
+\|z-P_mz\|
+\le\|(z-p_i)-P_m(z-p_i)\|+\|p_i-P_mp_i\|
+<2\varepsilon/3.
+$$
+取上确界后仍至多为 $2\varepsilon/3$，所求极限为零。
+
+反过来，设该极限为零。给定 $\varepsilon>0$，取 $m$ 使 $\sup_{z\in A}\|z-P_mz\|<\varepsilon/2$。由引理 1.4，$P_m(A)$ 有界。它在 $E_m$ 中的闭包是有限维闭有界集，因而紧。用有限个半径为 $\varepsilon/2$ 的球覆盖这个闭包。若 $P_mz$ 离其中一个球心 $c$ 不到 $\varepsilon/2$，则
+$$
+\|z-c\|\le\|z-P_mz\|+\|P_mz-c\|<\varepsilon.
+$$
+于是 $A$ 可被有限个半径为 $\varepsilon$ 的 $\ell^2$ 开球覆盖。由于 $\varepsilon$ 任意，且 $\ell^2$ 完备，由例 1.8 中使用的全有界性判据，$\overline A$ 紧。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 解。** 给定 $\varepsilon>0$，由一致收敛可选一个 $N$，使
+$$
+\sup_{x\in B}\|T_N(x)-T(x)\|<\varepsilon/2.
+$$
+由定义 1.3，$\overline{T_N(B)}$ 紧，故可用有限个半径为 $\varepsilon/2$ 的开球覆盖。对任意 $x\in B$，取覆盖 $T_N(x)$ 的一个球的球心 $c$，则
+$$
+\|T(x)-c\|\le\|T(x)-T_N(x)\|+\|T_N(x)-c\|<\varepsilon.
+$$
+同一组球心、半径改为 $\varepsilon$，就覆盖了 $T(B)$。Hilbert 空间完备，由例 1.8 中使用的全有界性判据，$\overline{T(B)}$ 紧。
+
+由定理 1.7，每个 $T_n$ 都有不动点。任意选取 $x_n$ 使 $T_n(x_n)=x_n$，则
+$$
+\|x_n-T(x_n)\|
+=\|T_n(x_n)-T(x_n)\|
+\le\sup_{x\in B}\|T_n(x)-T(x)\|\longrightarrow 0.
+$$
+从紧集 $\overline{T(B)}$ 中抽取一个收敛子列 $T(x_{n_k})\to y$。由上述误差估计，$x_{n_k}\to y$，这给出了所需的收敛子列。
+
+若 $(x_{n_k})$ 是任一范数收敛子列，记其极限为 $y$，则由 $B$ 的闭性，$y\in B$。误差估计给出 $T(x_{n_k})\to y$，而 $T$ 的连续性给出 $T(x_{n_k})\to T(y)$。故 $T(y)=y$。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解答。** 对 $x\in[0,1]$，$T(x)\in[1/3,1/2]\subset[0,1]$，并且对任意 $x,y\in[0,1]$，
+$$
+|T(x)-T(y)|=\frac{|x-y|}{(2+x)(2+y)}\le\frac14|x-y|.
+$$
+闭区间在通常距离下完备，故由定理 2.2 存在唯一不动点 $p$。逐次代入得到
+$$
+x_1=\frac12,\qquad x_2=\frac25,\qquad x_3=\frac5{12}.
+$$
+由式 (2.1)，$|x_3-p|\le (1/4)^3(1/2)/(1-1/4)=1/96$。由式 (2.3) 的第二条，
+$$
+|x_3-p|\le\frac{1/4}{1-1/4}\left|\frac5{12}-\frac25\right|=\frac1{180}.
+$$
+因为 $1/180<1/100<1/96$，使用 $q=1/4$ 得到的这两个界中，只有后验界能保证达到所要求的精度。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解答。** $T$ 把 $\mathbb R$ 送回自身，并且将每对点的距离乘以 $q$。解 $p=qp+1-q$ 得 $p=1$。递推式可写成 $x_{n+1}-1=q(x_n-1)$，由 $x_0=0$ 得 $x_n=1-q^n$。于是 $|x_n-p|=q^n$，而
+$$
+|x_{n+1}-x_n|=(1-q)q^n,\qquad n\ge0.
+$$
+除以 $1-q$ 就得到式 (2.3) 的第一条等号。对 $n\ge1$，用 $|x_n-x_{n-1}|=(1-q)q^{n-1}$ 乘以 $q/(1-q)$，得到第二条等号。
+
+令 $s=1+\delta/(1-q)$。它满足 $s=qs+1-q+\delta$，所以 $y_{n+1}-s=q(y_n-s)$，从而 $y_n=s(1-q^n)\to s$。本题每步的误差恰为 $|y_{n+1}-Ty_n|=\delta$，式 (2.5) 取 $\eta=\delta$，其右端趋于 $\delta/(1-q)$。实际误差 $|y_n-p|$ 也趋于 $|s-p|=\delta/(1-q)$，因此长期上界达到。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解答。** $T(x)\ge x\ge0$，所以 $T$ 是自映射。对 $x>y\ge0$，
+$$
+T(x)-T(y)=(x-y)\left(1-\frac1{(1+x)(1+y)}\right).
+$$
+括号中的数严格介于 $0$ 和 $1$ 之间，这证明了距离严格缩小。但令 $x=y+1$、$y\to\infty$，这个距离比趋于 $1$，故不可能有统一的 $q<1$。又因为 $T(x)>x$ 对每个 $x\ge0$ 成立，$T$ 没有不动点。
+
+迭代满足 $x_{n+1}-x_n=1/(1+x_n)>0$。如果递增列 $(x_n)$ 有上界 $M$，则每一步至少增加 $1/(1+M)$，从而 $x_n\ge x_0+n/(1+M)$，矛盾。因此 $(x_n)$ 递增而无上界，趋于 $+\infty$；代回步长公式便得 $|x_{n+1}-x_n|\to0$。本题的空间本身是完备的，缺少的是统一的压缩比例，而不是接纳极限的条件。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解答。** 给定 $\varepsilon>0$。因为 $\eta_j\to0$ 且 $1-q>0$，可取 $N$ 使得对所有 $j\ge N$，都有 $\eta_j\le(1-q)\varepsilon/2$。把 $y_N$ 当作新的起点，考察点列 $(y_{N+k})_{k\ge0}$。这些点都在 $X$ 中，其逐步误差不超过 $(1-q)\varepsilon/2$。由命题 2.7 的式 (2.5)，
+$$
+d(y_{N+k},p)\le q^k d(y_N,p)+(1-q^k)\frac{\varepsilon}{2}.
+$$
+第二项至多为 $\varepsilon/2$，而第一项在 $k$ 充分大时小于 $\varepsilon/2$，包括 $q=0$ 的情形。因此 $y_n$ 最终一直满足 $d(y_n,p)<\varepsilon$。早期误差已经包含在 $d(y_N,p)$ 中，不需要把所有误差直接加起来。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解答。** 记 $F=T^2$。它是非空完备度量空间 $X$ 上的压缩自映射，由定理 2.2 有唯一不动点 $p$。由复合的结合律，
+$$
+F(Tp)=T(Fp)=Tp,
+$$
+故 $Tp$ 也是 $F$ 的不动点，只能等于 $p$。反过来，$T$ 的每个不动点都是 $F$ 的不动点，所以 $p$ 也是 $T$ 的唯一不动点。对任意 $x_0\in X$，偶数步 $x_{2n}=F^n(x_0)$ 与奇数步 $x_{2n+1}=F^n(Tx_0)$ 分别是从两个起点出发的 $F$ 迭代。定理 2.2 保证两列都趋于 $p$，所以整列趋于 $p$。这里没有用 $T$ 保持极限。
+
+对给定的算式，在 $[0,1]$ 上有 $0\le T(x)\le1/2$；而对 $z\in[0,1/2]$ 有 $2z-3/2\le-1/2$，故 $T(z)=z/4$。所以 $T^2(x)=T(x)/4$。取两个实数的最大值时，若两个输入各自改变至多 $M$，最大值也改变至多 $M$：新最大值不超过旧最大值加 $M$，交换新旧再得另一方向。应用于 $x/4$ 和 $2x-3/2$，得到 $|T(x)-T(y)|\le2|x-y|$。因此 $T^2$ 的压缩常数可取 $1/2$，且 $[0,1]$ 在通常距离下完备。另一方面，$T(7/8)=1/4$，$T(1)=1/2$，输出的距离 $1/4$ 大于输入的距离 $1/8$，所以 $T$ 本身不是压缩映射。由于 $T(0)=0$，所有逐步迭代都收敛到 $0$。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解答。** 对任意 $x\in[-1,1]$ 和 $|p|\le 1/4$，有
+$$
+|T_p(x)|\le \frac14+\frac14\cdot\frac32=\frac58<1,
+$$
+所以 $T_p$ 是 $X$ 的自映射。状态导数满足
+$$
+\left|\frac14\cos x+\frac p2\right|\le \frac14+\frac18=\frac38.
+$$
+由中值定理可取公共收缩常数 $q=3/8$。另一方面，
+$$
+|T_p(x)-T_r(x)|=|p-r|\left|1+\frac x2\right|
+\le \frac32|p-r|,
+$$
+所以可取 $L=3/2$。闭区间 $X$ 非空且完备，命题 3.2 给出唯一不动点，以及
+$$
+|\xi(p)-\xi(r)|\le \frac{3/2}{1-3/8}|p-r|=\frac{12}{5}|p-r|.
+$$
+由于 $T_0(0)=0$，唯一性给出 $\xi(0)=0$。此时在式 (3.1) 的分子中只需比较两条规则在 $0$ 处的值。由 $|T_p(0)-T_0(0)|=|p|$，得到
+$$
+|\xi(p)-\xi(0)|\le \frac85|p|,
+$$
+在 $p\ne 0$ 时严格小于前一界。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解答。** 写 $z=(x,y)$、$w=(a,b)$。由 $|\sin x-\sin a|\le |x-a|$，
+$$
+\|T(p,z)-T(p,w)\|^2
+\le \frac14|y-b|^2+\frac1{16}|x-a|^2
+\le \frac14\|z-w\|^2.
+$$
+可取公共收缩常数 $q=1/2$。又因 $T(p,0)=(p,0)$，对 $z\in X$ 有
+$$
+\|T(p,z)\|\le \tfrac12\|z\|+|p|<\tfrac34,
+$$
+故自映射条件成立。参数区间是开集，状态空间是正半径闭球，而公式在全部参数与状态空间上为 $C^1$，所以可以使用定理 3.4。
+
+在 $p=0$ 处，原点是唯一不动点。在 $(p,z)=(0,0)$ 计算得到
+$$
+A=\begin{pmatrix}0&1/2\\1/4&0\end{pmatrix},
+\qquad B=\begin{pmatrix}1\\0\end{pmatrix},
+\qquad A^2=\tfrac18 I.
+$$
+式 (3.3) 中的级数绝对收敛，可以把相邻的偶次项和奇次项配对：
+$$
+\xi'(0)=\sum_{j=0}^\infty A^jB
+=\sum_{k=0}^\infty (1/8)^k(B+AB)
+=\frac87\begin{pmatrix}1\\1/4\end{pmatrix}
+=\begin{pmatrix}8/7\\2/7\end{pmatrix}.
+$$
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解答。** 对 $x\in X$，$|T_p(x)|\le |p|+q<1$。又有
+$$
+|T_p(x)-T_p(y)|=q\bigl||x|-|y|\bigr|\le q|x-y|,
+$$
+故全族有公共收缩常数 $q$。闭区间 $X$ 非空且完备，参数方向上的输出差为 $|p-r|$，所以命题 3.2 给出唯一且随参数 Lipschitz 变化的不动点。
+
+不动点方程等价于 $p=x-q|x|$。当 $x\ge 0$，右侧为 $(1-q)x$；当 $x<0$，右侧为 $(1+q)x$。所以 $x$ 与 $p$ 同号，且
+$$
+\xi(p)=
+\begin{cases}
+p/(1-q),&p\ge 0,\\
+p/(1+q),&p<0.
+\end{cases}
+$$
+这两个分支的值都在 $X$ 内。由于 $\xi(0)=0$，右差商的极限为 $1/(1-q)$，左差商的极限为 $1/(1+q)$。两者因 $q>0$ 而不同，故 $\xi$ 在 $0$ 处不可导。虽然参数方向的依赖是仿射的，$T$ 在 $x=0$ 处没有状态导数，因而不满足定理 3.4 的联合 $C^1$ 条件。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解答。** 由于 $\alpha\ge 1$ 且 $0<p<1$，有 $0<p^\alpha\le p$。因此对 $x\in[0,1]$，
+$$
+0\le T_p(x)\le 1-p+p^\alpha\le 1.
+$$
+固定 $p$ 时，输出差为 $(1-p)|x-y|$，所以每条规则都严格收缩，最小收缩常数是 $1-p$。固定 $x$ 时，
+$$
+\frac{d}{dp}T_p(x)=-x+\alpha p^{\alpha-1}\in[-1,\alpha].
+$$
+由中值定理，对任意 $p,r\in(0,1)$ 和 $x\in X$，有 $|T_p(x)-T_r(x)|\le\alpha|p-r|$。
+
+不动点方程是 $px=p^\alpha$，因而 $\xi(p)=p^{\alpha-1}\in X$，且解唯一。当 $\alpha=1$ 时它是常值。若 $\alpha\ge 2$，则 $\xi'(p)=(\alpha-1)p^{\alpha-2}$ 的绝对值至多为 $\alpha-1$，由中值定理，$\xi$ 在整个 $(0,1)$ 上是 Lipschitz 的。若 $1<\alpha<2$，对 $0<p<1/2$ 比较 $p$ 和 $2p$，得到
+$$
+\frac{|\xi(2p)-\xi(p)|}{|2p-p|}
+=(2^{\alpha-1}-1)p^{\alpha-2}\longrightarrow +\infty
+\qquad(p\downarrow 0).
+$$
+故所求范围是 $\alpha=1$ 或 $\alpha\ge 2$。这一族始终没有公共收缩常数，但只有在中间这段指数范围内，不动点才失去全区间的 Lipschitz 界。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解答。** 固定 $p_0\in U$。定理 3.4 证明中估计状态导数的那一步，只用了固定参数下的收缩不等式：先在球内取差商，再用连续性把界传到球面。因此
+$$
+\|D_xT(p_0,x)\|\le q_{p_0}\qquad(x\in X).
+$$
+取以 $p_0$ 为球心、正半径的闭球 $K\subset U$。$K\times X$ 是有限维欧氏空间中的闭有界集，故为紧集。连续的矩阵值函数 $D_xT$ 在其上一致连续。因此可取 $\delta>0$，使开球 $B(p_0,\delta)\subset K$，且对每个 $p\in B(p_0,\delta)$ 和每个 $x\in X$，
+$$
+\|D_xT(p,x)-D_xT(p_0,x)\|\le \frac{1-q_{p_0}}2.
+$$
+于是对这些 $p,x$，都有 $\|D_xT(p,x)\|\le q_*=(1+q_{p_0})/2<1$。
+
+任取 $x,y\in X$，连接它们的线段仍在闭球 $X$ 内。对 $t\mapsto T(p,y+t(x-y))$ 逐分量使用微积分基本定理，得到
+$$
+T(p,x)-T(p,y)=\int_0^1 D_xT(p,y+t(x-y))(x-y)\,dt.
+$$
+取范数即得 $\|T(p,x)-T(p,y)\|\le q_*\|x-y\|$。因此在开参数邻域 $B(p_0,\delta)$ 内，自映射条件和公共收缩条件都成立，可以应用定理 3.4。各邻域中得到的是同一个不动点映射，因为对每个参数，$X$ 上的不动点唯一。由于 $p_0$ 任意，$\xi$ 在整个 $U$ 上为 $C^1$，且每一点都满足式 (3.3) 的导数公式；范数估计中的公共常数可以在该点的邻域内选取，不必全域通用。
+
+</div>

@@ -24,6 +24,11 @@
       "title": "第二章　主极点怎样决定系数的首项"
     },
     {
+      "id": "rational-counting-periods",
+      "file": "03_rational_counting_periods.md",
+      "title": "第三章　系数什么时候会按余数类轮流变化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

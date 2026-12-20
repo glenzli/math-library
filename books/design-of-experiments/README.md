@@ -8,6 +8,7 @@
 
 1. [四个单位的完全随机分配](01_introduction_to_design_of_experiments.md)
 2. [先配对再抽签究竟改变了什么](02_blocked_randomization.md)
+3. [两个因素一起改变时怎样辨别交互](03_factorial_randomization_contrasts.md)
 
 [习题解答](SOLUTIONS.md)
 

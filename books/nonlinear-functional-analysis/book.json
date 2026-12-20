@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "nonlinear-functional-analysis",
+  "title": "非线性泛函分析",
+  "description": "非线性泛函分析的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-nonlinear-functional-analysis",
+      "file": "01_introduction_to_nonlinear_functional_analysis.md",
+      "title": "第一章　闭有界球上为什么还要附加紧性"
+    },
+    {
+      "id": "banach-contraction",
+      "file": "02_banach_contraction.md",
+      "title": "第二章　同一映射反复迭代为何稳定到唯一解"
+    },
+    {
+      "id": "contraction-parametric-dependence",
+      "file": "03_contraction_parametric_dependence.md",
+      "title": "第三章　规则改变一点，不动点跟着改变多少"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

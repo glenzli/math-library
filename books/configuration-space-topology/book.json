@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "configuration-space-topology",
+  "title": "构型空间拓扑",
+  "description": "构型空间拓扑的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-configuration-space-topology",
+      "file": "01_introduction_to_configuration_space_topology.md",
+      "title": "第一章　两个不碰撞的点与交换一次的闭路"
+    },
+    {
+      "id": "configuration-three-points",
+      "file": "02_configuration_three_points.md",
+      "title": "第二章　三个移动点的次序为什么在直线上不能换"
+    },
+    {
+      "id": "ordered-plane-shape-space",
+      "file": "03_ordered_plane_shape_space.md",
+      "title": "第三章　平面上三点除去平移和缩放后还剩什么"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

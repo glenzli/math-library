@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "singularity-theory",
+  "title": "奇点理论",
+  "description": "奇点理论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-singularity-theory",
+      "file": "01_introduction_to_singularity_theory.md",
+      "title": "第一章　平面映射的折叠与尖点如何改变原像个数"
+    },
+    {
+      "id": "singularity-transversality",
+      "file": "02_singularity_transversality.md",
+      "title": "第二章　怎样用一个补充参数穿过折叠"
+    },
+    {
+      "id": "cusp-birth-death-normal-model",
+      "file": "03_cusp_birth_death_normal_model.md",
+      "title": "第三章　两个临界点怎样相遇并消失"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

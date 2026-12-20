@@ -24,6 +24,11 @@
       "title": "第二章　为什么平方增量的总和没有消失"
     },
     {
+      "id": "ito-integral-l2-completion",
+      "file": "03_ito_integral_l2_completion.md",
+      "title": "第三章　把阶梯过程逼近到极限还剩下哪些性质"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

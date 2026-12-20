@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "equivariant-topology",
+  "title": "等变拓扑",
+  "description": "等变拓扑的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-equivariant-topology",
+      "file": "01_introduction_to_equivariant_topology.md",
+      "title": "第一章　球面上的两种对合留下哪些固定点"
+    },
+    {
+      "id": "burnside-fixed-points",
+      "file": "02_burnside_fixed_points.md",
+      "title": "第二章　数固定点可以算出多少轨道"
+    },
+    {
+      "id": "orbit-stabilizer-strata",
+      "file": "03_orbit_stabilizer_strata.md",
+      "title": "第三章　同一张图上哪里保留了更多对称"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

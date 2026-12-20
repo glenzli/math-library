@@ -207,3 +207,106 @@ $$
 固定 $k$ 后，右边的最大值涉及有限多个网格点，随 $m\to\infty$ 趋于零。因此左边的上极限至多是 $T2^{-k}$。再令 $k\to\infty$，得到所求一致收敛。整个比较都在同一个概率为一的事件上完成，无须对不可数多个时刻分别取事件的交集。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解答。** 令 $U=P_{s,t}H$、$V=P_{r,v}K$。由命题 3.3，$U,V\in\mathcal H_T$；因而 $U+V$、$U-V$ 也在这个线性空间内。定理 3.2 的线性和等距给出
+$$
+\begin{aligned}
+4\mathbb E[I_T(U)I_T(V)]
+&=\|I_T(U+V)\|_2^2-\|I_T(U-V)\|_2^2\\
+&=\|U+V\|_T^2-\|U-V\|_T^2\\
+&=4\mathbb E\int_0^T U_uV_u\,du .
+\end{aligned}
+$$
+乘积均可积：输出端用随机变量的柯西–施瓦茨不等式，输入端用乘积测度空间中的柯西–施瓦茨不等式。代入 $U,V$ 就得到题中的公式。如果交集没有正长度，交集的指标在时间上几乎处处为零，所以两个积分的混合矩为零。这个结论只给出正交性，不要求独立。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解答。** 在 $u=0$ 时，$G_n(0)$ 始终为零；对每个 $u>0$，当 $\varepsilon_n<u$ 后，$G_n(u)$ 也始终为零。但 $\|G_n\|_T^2=\varepsilon_n^{-1}\varepsilon_n=1$。在分割 $0<\varepsilon_n<T$ 上，两个系数都是确定的，故由式 (3.1) 和 $B_0=0$，
+$$
+Z_n=\frac{B_{\varepsilon_n}}{\sqrt{\varepsilon_n}}.
+$$
+把相邻两项的差写成
+$$
+Z_n-Z_{n+1}
+=\frac{B_{\varepsilon_n}-B_{\varepsilon_{n+1}}}{\sqrt{\varepsilon_n}}
++\left(\frac1{\sqrt{\varepsilon_n}}-\frac1{\sqrt{\varepsilon_{n+1}}}\right)
+ B_{\varepsilon_{n+1}}.
+$$
+右边是两个独立的中心正态变量之和：较晚的增量独立于 $\mathcal F_{\varepsilon_{n+1}}$。由于 $\varepsilon_{n+1}/\varepsilon_n=1/3$，方差之和为
+$$
+(1-1/3)+(1/\sqrt{3}-1)^2=2-2/\sqrt{3}.
+$$
+所以每个差都服从同一个非退化正态分布 $N(0,2-2/\sqrt{3})$。若 $Z_n$ 依概率趋于某个 $Z$，则由三角不等式，$|Z_n-Z_{n+1}|>\delta$ 蕴含 $|Z_n-Z|>\delta/2$ 或 $|Z_{n+1}-Z|>\delta/2$，其概率应趋于零。这与差的分布矛盾，故没有依概率极限。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解答。** 对 $0\le u\le v\le T$，命题 3.3 把差写成截出的一段积分，式 (3.2) 给出
+$$
+\|I_v(H)-I_u(H)\|_2^2
+=\int_u^v f(w)\,dw,\qquad f(w)=\mathbb E|H_w|^2 .
+$$
+由 Tonelli 定理和 $H\in E_T$，$f$ 非负且可积。对任意 $M>0$，右边至多是 $M(v-u)+\int_{\{f>M\}}f(w)\,dw$。先取 $M$ 使尾积分足够小，再令 $v-u$ 足够小，就得到均方连续性。这也覆盖 $0,T$ 两个端点处的单侧极限。
+
+再由定理 3.2 的线性与等距，对每个 $t$，
+$$
+\|I_t(G_n)-I_t(H)\|_2=\|P_{0,t}(G_n-H)\|_T\le\|G_n-H\|_T.
+$$
+右边与 $t$ 无关，故可在左边取上确界。这里取的是均方范数的上确界，不是先对随机轨道取上确界。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解答。** 由简单积分公式 (3.1)，$Z=XW$，其中 $W=B_t-B_s$ 独立于 $\mathcal F_s$，服从 $N(0,t-s)$。由命题 3.3，
+$$
+\mathbb E[Z^2\mid\mathcal F_s]=(t-s)X^2.
+$$
+若 $Z$ 独立于 $\mathcal F_s$，这个条件二阶矩就等于常数 $\mathbb E Z^2$。因 $t-s>0$，$|X|$ 必须几乎必然为常数。
+
+反过来，设 $|X|=d$ 几乎必然。若 $d=0$，则 $Z=0$，独立性成立。若 $d>0$，对任意 $A\in\mathcal F_s$ 和任意 Borel 集 $C\subseteq\mathbb R$，按 $X=d$ 与 $X=-d$ 拆开，有
+$$
+\begin{aligned}
+\mathbb P(A\cap\{Z\in C\})
+={}&\mathbb P(A\cap\{X=d\})\,\mathbb P(dW\in C)\\
+ &+\mathbb P(A\cap\{X=-d\})\,\mathbb P(-dW\in C).
+\end{aligned}
+$$
+这是因为 $W$ 独立于两个分拆事件。正态分布关于零对称，所以两个与 $W$ 有关的概率相同，右边等于 $\mathbb P(A)\mathbb P(dW\in C)$。取 $A=\Omega$ 可知 $\mathbb P(dW\in C)=\mathbb P(Z\in C)$，独立性得证。
+
+例如，$X=2\mathbf 1_{\{B_s>0\}}-1$ 非常数而绝对值恒为 $1$，对应的 $Z$ 独立于 $\mathcal F_s$。取 $X=1+\mathbf 1_{\{B_s>\sqrt{s}\}}$，则 $|X|$ 的两个值都有正概率，故对应的 $Z$ 不独立于 $\mathcal F_s$。两种情形的条件均值都为零。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解答。** 把 $[a,T]$ 等分为 $n$ 格，记 $t_i=a+i(T-a)/n$。在 $(t_i,t_{i+1}]$ 上用 $X(t_i-a)$，在 $(0,a]$ 上用零，得到 $G_n$。因 $X$ 对 $\mathcal F_a$ 可测且平方可积，各格系数满足定义 3.1 的要求。$H$ 也联合可测、平方可积，而且
+$$
+\|G_n-H\|_T^2
+=\mathbb E[X^2]\sum_{i=0}^{n-1}\int_{t_i}^{t_{i+1}}(u-t_i)^2\,du
+=\mathbb E[X^2]\,\frac{(T-a)^3}{3n^2}.
+$$
+由此 $H\in\mathcal H_T$。按定理 3.2，$J_T(G_n)$ 在均方下趋于 $I_T(H)$；由于 $H$ 在 $(a,T]$ 外为零，命题 3.3 给出 $I_T(H)=\int_a^T H_u\,dB_u$。
+
+为辨认这个极限，把每个 $t_i-a$ 写成 $\sum_{j=1}^i(t_j-t_{j-1})$。交换有限求和后，对每个 $j$，余下的布朗增量之和是 $B_T-B_{t_j}$。因此
+$$
+\begin{aligned}
+J_T(G_n)
+&=X\sum_{i=0}^{n-1}(t_i-a)(B_{t_{i+1}}-B_{t_i})\\
+&=X\sum_{j=1}^{n}(t_j-t_{j-1})(B_T-B_{t_j}).
+\end{aligned}
+$$
+第二行是普通的右端黎曼和乘以 $X$。在 $B$ 路径连续且 $X$ 有限的概率一事件上，它趋于 $X\int_a^T(B_T-B_u)\,du$。几乎必然收敛与均方收敛都推出依概率收敛，而依概率极限几乎必然唯一，所以两种写法表示同一个随机变量。最后由式 (3.2)，其二阶矩为
+$$
+\mathbb E[X^2]\int_a^T(u-a)^2\,du
+=\mathbb E[X^2]\frac{(T-a)^3}{3}.
+$$
+
+</div>

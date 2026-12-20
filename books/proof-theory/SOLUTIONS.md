@@ -151,3 +151,68 @@ $$
    两次都用同一份 $\Pi\Rightarrow A$ 的推导，各接入一份副本。第二次切的不是 $\Pi$ 里可能同样写作 $A$ 的位置。最后用第 1 问得到 $\Gamma,\Pi,\Delta\Rightarrow D$，这与先收缩再切的结论相同。这里展示的是怎样移动这一次切，而不是怎样消掉所有切。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 的解答。** 下面每个双箭头都表示两边的序列有无切推导这件事等价。对第一种括号写法，命题 3.5 先拆最外层，再拆 $B\land C$：
+$$
+\Gamma,A\land(B\land C),\Delta\Rightarrow F
+\quad\Longleftrightarrow\quad
+\Gamma,A,B\land C,\Delta\Rightarrow F
+\quad\Longleftrightarrow\quad
+\Gamma,A,B,C,\Delta\Rightarrow F.
+$$
+对另一种写法，先拆最外层，再拆 $A\land B$：
+$$
+\Gamma,(A\land B)\land C,\Delta\Rightarrow F
+\quad\Longleftrightarrow\quad
+\Gamma,A\land B,C,\Delta\Rightarrow F
+\quad\Longleftrightarrow\quad
+\Gamma,A,B,C,\Delta\Rightarrow F.
+$$
+例如要从第一种改成第二种，就沿第一行向右，再沿第二行向左；向左的两次合并分别使用 $\land L$。每一步都只作用在指定位置，不要求三个分量或表中其他公式互不相同。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 的解答。** 两个规则都能实现。第一个先在指定的 $A$ 后弱化插入 $B$，第二个先在指定的 $B$ 前弱化插入 $A$。两种做法都得到 $\Gamma,A,B,\Delta\Rightarrow F$，随后使用 $\land L$。
+
+两个规则都不可逆。取互异原子 $P,Q$，令 $A=P$、$B=Q$，两侧表均为空。对第一个规则取 $F=Q$。结论 $P\land Q\Rightarrow Q$ 有例 3.3 中的推导，逆向却要求 $P\Rightarrow Q$。对第二个规则取 $F=P$。结论 $P\land Q\Rightarrow P$ 同样有推导，逆向却要求 $Q\Rightarrow P$。按例 3.8 的原子判据，两条所要求的前提都不可证。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 的解答。** 不再可逆。取互异原子 $P,Q$，令 $D=P\land Q$。$D\Rightarrow D$ 仍是恒等公理，但 $P,Q\Rightarrow D$ 不可证。
+
+若后者有推导，从结论向上走，在遇到逻辑规则之前，只能经过交换和收缩。交换只重排，逆向经过收缩只复制一项。因此每一行的表仍只含原子，而且仍同时含有 $P,Q$。这样的表不能配合右侧的 $D$ 构成恒等公理，也没有可供左规则操作的复合公式。有限推导必须在某处遇到 $\land R$；该步的两个前提仍使用同时含有 $P,Q$ 的同一张原子表。
+
+但任何一张同时含有 $P,Q$ 的原子表都不能在无弱化系统中推出原子 $P$。从这样的序列向上走，左右都是原子，只能经过交换和收缩，两种原子始终都在表里，不能到达唯一可能的叶子 $P\Rightarrow P$。于是所需的 $\land R$ 前提没有推导，矛盾。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 的解答。** 沿引理 3.4 的构造对 $h$ 归纳。$h=0$ 时，未标记的恒等公理保持不动；带标记的恒等公理改成两支各做一次弱化，再用一次 $\land R$，高度为 $2$。
+
+若 $h\ge 1$，各直接子推导的原高度至多为 $h-1$，所以按归纳假设，改写后的高度都至多为 $3(h-1)+2$。在这些子推导下面，末步为逻辑规则时至多再添一步。末步为弱化时至多添两步；末步为交换时也至多添两步，因为两个位置都被标记时，拆出的两段同为 $A,B$，无需交换。末步为收缩时，最多添一次交换和两次收缩，共三步。高度取各支的最大值而不是相加，因此所得高度至多为
+$$
+3(h-1)+2+3=3h+2.
+$$
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 的解答。** 例 3.3 构造 $H,D\Rightarrow R$ 时，只用了恒等、弱化、$\land L$、$\to L$ 和收缩，没有用交换。现在证明拆开的序列不可证。
+
+令 $K=P\to R$。先证明一个观察：如果前提表的各项都在 $\{P,Q,R,H,K\}$ 中，但没有 $P$，就不能推出 $P$；将 $P$ 换成 $Q$ 也成立。若有推导，沿保持右侧原子的路径向上走。弱化只删去一项，收缩只复制一项；遇到 $\to L$ 就走第二前提，删去主箭头右边那段供应输入的表，并把 $H$ 换成 $K$，或把 $K$ 换成 $R$。这些操作都不会补入缺少的 $P$ 或 $Q$。右侧是原子、左侧没有合取，不能走其余逻辑规则。有限路径却必须到达该原子的恒等公理，矛盾。
+
+若有 $H,P,Q\Rightarrow R$ 的推导，沿保持 $R$ 的路径向上走。在第一次 $\to L$ 以前，逆向的弱化和收缩只会改变三个连续段各自的项数，顺序还是若干 $H$、再若干 $P$、再若干 $Q$。必须遇到一次 $\to L$ 才能得到含 $R$ 的前提；这一步只能使用某份 $H$。它的第一前提是 $\Gamma\Rightarrow Q$，其中 $\Gamma$ 紧接在该份 $H$ 之后。由上面的观察，$\Gamma$ 必须含一项 $Q$，因此已经越过并包含当前表中的所有 $P$。
+
+走到第二前提后，表内没有 $P$，也没有 $R$。继续逆向走时，弱化、收缩不会补入它们；用 $H$ 只会添入 $K$。对 $K$ 使用 $\to L$ 则需要第一前提从无 $P$ 的表推出 $P$，这已由观察排除。因此路径不能到达 $R\Rightarrow R$，矛盾。
+
+</div>

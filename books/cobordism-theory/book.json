@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "cobordism-theory",
+  "title": "配边理论",
+  "description": "配边理论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-cobordism-theory",
+      "file": "01_introduction_to_cobordism_theory.md",
+      "title": "第一章　有符号的点什么时候能作为一维边界"
+    },
+    {
+      "id": "surfaces-and-boundaries",
+      "file": "02_surfaces_and_boundaries.md",
+      "title": "第二章　可定向曲面边界怎样继承方向"
+    },
+    {
+      "id": "oriented-surface-cutting-genus",
+      "file": "03_oriented_surface_cutting_genus.md",
+      "title": "第三章　沿着一条圈剪开以后，边界和亏格去了哪里"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

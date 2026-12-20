@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "birational-geometry",
+  "title": "双有理几何",
+  "description": "双有理几何的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-birational-geometry",
+      "file": "01_introduction_to_birational_geometry.md",
+      "title": "第一章　把平面原点展开成一条射影直线"
+    },
+    {
+      "id": "blow-up-strict-transform",
+      "file": "02_blow_up_strict_transform.md",
+      "title": "第二章　平面曲线抬开以后如何分开两支"
+    },
+    {
+      "id": "blowup-sequential-embedded-curve",
+      "file": "03_blowup_sequential_embedded_curve.md",
+      "title": "第三章　尖点变光滑以后为什么还要再吹起"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

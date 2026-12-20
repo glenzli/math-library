@@ -24,6 +24,11 @@
       "title": "第二章　同时检验时怎样控制至少一次误拒"
     },
     {
+      "id": "fdr-linear-stepup",
+      "file": "03_fdr_linear_stepup.md",
+      "title": "第三章　可以容忍少量误报时如何控制错误发现比例"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

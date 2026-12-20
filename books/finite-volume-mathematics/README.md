@@ -8,6 +8,7 @@
 
 1. [一维守恒流量与迎风单元更新](01_introduction_to_finite_volume_mathematics.md)
 2. [有激波时怎样从小黎曼题取通量](02_godunov_scalar_flux.md)
+3. [两组单元初值之间的误差为何不会放大](03_monotone_scalar_flux_contraction.md)
 
 [习题解答](SOLUTIONS.md)
 

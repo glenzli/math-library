@@ -24,6 +24,11 @@
       "title": "第二章　在队人数怎样累计成等待时间"
     },
     {
+      "id": "birth-death-capacity",
+      "file": "03_birth_death_capacity.md",
+      "title": "第三章　满员即拒绝会怎样改变队长与有效到达率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
