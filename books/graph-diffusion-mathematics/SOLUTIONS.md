@@ -386,3 +386,118 @@ $$
 因此 $0<t<1$ 时平均往返步数变短，$t=1$ 时不变，$t>1$ 时变长。电阻虽然总在下降，往返步数还要看总度增加了多少。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 记 $d(t)=u(t,y)-u(t,x)$。由定义 6.1，
+$$
+\partial_tu(t,x)=2d(t),\qquad \partial_tu(t,y)=-d(t).
+$$
+两式相减得 $\dot d=-3d$，且 $d(0)=3$，所以 $d(t)=3e^{-3t}$。将第一式与第二式的两倍相加，得到 $u(t,x)+2u(t,y)=6$。联立可得
+$$
+u(t,x)=2-2e^{-3t},\qquad u(t,y)=2+e^{-3t}.
+$$
+因为 $d(t)>0$，在每个有限时刻，$x$ 都在升温，$y$ 都在降温，而且 $y$ 始终较热。故最高温为 $2+e^{-3t}$，它严格下降并趋于 $2$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 令
+$$
+v_+(t,x)=v(t,x)+\delta+\eta t.
+$$
+补上的项在空间上是常数，所以由定义 6.1，
+$$
+\partial_t v_+-\Delta v_+
+=\partial_t v-\Delta v+\eta
+\ge \partial_t u-\Delta u
+$$
+在内点成立。初始时刻内点有 $u(0,x)\le v_+(0,x)$；边界上则对所有时刻有 $u(t,b)\le v(t,b)+\delta\le v_+(t,b)$。命题 6.2 给出 $u\le v_+$。交换 $u,v$ 再作一次比较，得到 $v\le u+\delta+\eta t$。两式合起来就是所求估计。
+
+例如，取任意有限非空图和空边界，令 $v(t,x)=0$、$u(t,x)=\delta+\eta t$。两函数的初温之差为 $\delta$，内点方程的余量之差为 $\eta$，于是每个时刻、每个顶点都取等号。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 令 $S_t=e^{tA}$。若每个点的温度都单调不增，则在 $t=0$ 处的右导数必须逐点不大于零，而这个右导数就是 $Af$。
+
+反过来，若 $Af\le 0$，由矩阵指数的幂级数，$S_t$ 与 $A$ 交换，所以
+$$
+\frac{d}{dt}S_tf=S_tAf.
+$$
+在全图情形，命题 6.4 给出 $S_tAf\le S_t0=0$；在吸收边界情形，同样的结论来自命题 6.8 的保序性。每个分量的导数均不大于零，因此每个分量都单调不增。
+
+自由演化中，由边权的对称性，
+$$
+\sum_{x\in V}m_x(\Delta f)(x)
+=\sum_{x,y\in V}w_{xy}\bigl(f(y)-f(x)\bigr)=0.
+$$
+最后一个总和中，交换 $x,y$ 得到的两项抵消。若 $\Delta f\le 0$，由于每个 $m_x>0$，总和为零迫使 $\Delta f=0$。于是温度保持为 $f$，由定义 6.3 所用的唯一性，这就是自由解。
+
+对于吸收边界，由式（6.3），
+$$
+(\Delta_B\mathbf 1_D)(x)=-\frac{1}{m_x}\sum_{b\in B}w_{xb}\le 0.
+$$
+按刚证明的判据，$P_t^B\mathbf 1_D$ 在每个内点都单调不增。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 记小图的热算子为 $\Delta^D$，并令
+$$
+\kappa(x)=\frac{1}{m_x}\sum_{b\in B}w_{xb}.
+$$
+式（6.3）给出 $\Delta_B f=\Delta^D f-\kappa f$。小图仍是有限带权图，热容量为正，故命题 6.4 适用。把初温 $f$ 与零初温比较，得到 $v\ge 0$。
+
+把 $v$ 在 $B$ 上补零，作为原图上的函数。在内点，
+$$
+\partial_t(E_Bv)(t,x)-\Delta(E_Bv)(t,x)
+=(\Delta^Dv)(t,x)-(\Delta_Bv)(t,x)
+=\kappa(x)v(t,x)\ge 0.
+$$
+原图的吸收解在内点的相应差值为零。它与补零后的 $v$ 有相同的边界值和内点初值，故命题 6.2 给出 $E_B P_t^Bf\le E_Bv(t,\cdot)$，所求不等式随之成立。
+
+若指定的 $x$ 有正权边通向 $B$，则 $\kappa(x)>0$。在 $x$ 处，两份温度的初始差为零，而 $v(t,x)-(P_t^B f)(x)$ 的初始右导数为
+$$
+(\Delta^D f)(x)-(\Delta_B f)(x)=\kappa(x)f(x)>0.
+$$
+由右导数的定义，这个差在充分小的正时刻严格为正。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 若 $x$ 不能走到 $B$，则 $x$ 所在的连通分量完全在 $D$ 内。在这个分量上，没有通往外部的正权边，内点方程就是该分量上的自由热方程。初温恒为 $1$，由命题 6.4，它以后也恒为 $1$。
+
+若有正权路径 $x=x_0,x_1,\ldots,x_k=b$，其中 $b\in B$，取
+$$
+q=\max_{y\in V}\frac{1}{m_y}\sum_{z\in V}w_{yz},\qquad H=\Delta+qI.
+$$
+由定义 6.1，$H$ 的对角项非负，非对角项是 $w_{yz}/m_y$，也都非负。计算 $(H^k)_{xb}$ 时，沿所选路径得到的乘积
+$$
+H_{x_0x_1}H_{x_1x_2}\cdots H_{x_{k-1}x_k}
+$$
+严格为正，其余项均非负。因此 $(H^k)_{xb}>0$。由于 $qI$ 与 $H$ 交换，
+$$
+P_t=e^{-qt}\sum_{j=0}^{\infty}\frac{t^jH^j}{j!}.
+$$
+对 $t>0$，取级数的第 $k$ 项可知 $(P_te_b)(x)>0$，其中 $e_b$ 只在 $b$ 处取 $1$。
+
+令 $F=E_B\mathbf 1_D$。由命题 6.8，$h(t,x)\le(P_tF)(x)$。又因 $F\le\mathbf 1_V-e_b$，命题 6.4 给出
+$$
+h(t,x)\le (P_tF)(x)\le 1-(P_te_b)(x)<1.
+$$
+这就证明了严格不等式的判据。
+
+最后，若每个内点都能走到 $B$，由于 $D$ 有限非空，$\rho=\max_{x\in D}h(1,x)$ 满足 $0\le\rho<1$。记 $\|f\|_\infty=\max_{x\in D}|f(x)|$。由命题 6.8 的保序性，把 $f$ 夹在 $\pm\|f\|_\infty\mathbf 1_D$ 之间，得到
+$$
+|(P_t^B f)(x)|\le \|f\|_\infty h(t,x).
+$$
+所以演化一单位时间使最大绝对值至多变成原来的 $\rho$ 倍，演化任意时长则不会使它增大，因为 $h(t,x)\le 1$。用 $P_t^B$ 的半群性质，将 $t=n+r$ 分成 $n$ 个单位时间和余下的 $0\le r<1$，便有 $\|P_t^Bf\|_\infty\le\rho^n\|f\|_\infty$（$n\ge 1$）。右侧随 $t\to\infty$ 趋于零，故全体内点的温度都趋于零。
+
+</div>

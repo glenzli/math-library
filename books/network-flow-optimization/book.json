@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "network-flow-optimization",
+  "title": "网络流优化",
+  "description": "网络流优化的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-network-flow-optimization",
+      "file": "01_introduction_to_network_flow_optimization.md",
+      "title": "第一章　从有向搬运路线读出最大流与最小割"
+    },
+    {
+      "id": "lower-bound-circulation",
+      "file": "02_lower_bound_circulation.md",
+      "title": "第二章　带下界的环流何时可行"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

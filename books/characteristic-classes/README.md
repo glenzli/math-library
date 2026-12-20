@@ -9,6 +9,7 @@
 1. [赤道上的转圈数怎样区分球面向量丛](01_introduction_to_characteristic_classes.md)
 2. [绕一圈换方向怎样阻止全局取向](02_stiefel_whitney_obstruction.md)
 3. [球面向量场的零点为何不能都消掉](03_poincare_hopf_index_sphere.md)
+4. [欧拉类如何记录零点](04_euler_class_zero_obstruction.md)
 
 [习题解答](SOLUTIONS.md)
 

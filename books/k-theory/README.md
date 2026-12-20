@@ -9,6 +9,8 @@
 1. [直和、交换幺半群与 Grothendieck 群](01_commutative_monoids_and_grothendieck_groups.md)
 2. [向量丛与稳定同构类](02_vector_bundles_and_stable_classes.md)
 3. [虚向量丛的秩与行列式](03_determinant_of_virtual_bundles.md)
+4. [带基点空间的约化 K 群](04_reduced_k_group_of_pointed_spaces.md)
+5. [约化 K 群的拉回与基点变换](05_split_reduced_k_functoriality.md)
 
 [习题解答](SOLUTIONS.md)
 

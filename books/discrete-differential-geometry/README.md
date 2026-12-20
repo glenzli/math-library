@@ -10,6 +10,7 @@
 2. [圆弧多边形逼近与曲率](02_polygonal_curvature_approximation.md)
 3. [三角网格上曲率为何集中在顶点](03_triangulated_angle_defect.md)
 4. [从三角网格换成多边形网格，角缺失账还对不对](04_polyhedral_dual_cell_curvature.md)
+5. [折面测地线与展开](05_discrete_geodesic_unfolding.md)
 
 [习题解答](SOLUTIONS.md)
 

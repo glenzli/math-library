@@ -11,6 +11,8 @@
 3. [完备格与单调映射](03_complete_lattices_and_monotone_maps.md)
 4. [Galois 连接与闭包](04_galois_connections_and_closures.md)
 5. [主理想与偏序的理想完备化](05_principal_ideals_and_ideal_completion.md)
+6. [有限分配格与下闭集表示](06_distributive_lattices_and_finite_downsets.md)
+7. [格中的理想与素滤子](07_ideals_and_prime_filters.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

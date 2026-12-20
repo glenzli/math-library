@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "id": "logic-and-set-theory",
+  "title": "数学逻辑与集合论",
+  "description": "从集合、关系、基数与命题走向模型论、证明论及集合论基础。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "sets-relations-and-functions",
+      "file": "01_sets_relations_and_functions.md",
+      "title": "第一章　集合、关系与函数"
+    },
+    {
+      "id": "countability-and-cantor",
+      "file": "02_countability_and_cantor.md",
+      "title": "第二章　可数性与 Cantor 对角论证"
+    },
+    {
+      "id": "propositional-semantics",
+      "file": "03_propositional_semantics.md",
+      "title": "第三章　命题逻辑与真值语义"
+    },
+    {
+      "id": "first-order-language-and-semantics",
+      "file": "04_first_order_language_and_semantics.md",
+      "title": "第四章　一阶语言、结构与量词语义"
+    },
+    {
+      "id": "substitution-and-variable-binding",
+      "file": "05_substitution_and_variable_binding.md",
+      "title": "第五章　一阶公式的替换与变元绑定"
+    },
+    {
+      "id": "natural-deduction-and-soundness",
+      "file": "06_natural_deduction_and_soundness.md",
+      "title": "第六章　自然演绎规则与语义可靠性"
+    },
+    {
+      "id": "quantifier-rules-and-eigenvariables",
+      "file": "07_quantifier_rules_and_eigenvariables.md",
+      "title": "第七章　量词推导与新变元条件"
+    },
+    {
+      "id": "prenex-normal-forms",
+      "file": "08_prenex_normal_forms.md",
+      "title": "第八章　前束范式与量词移位"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -353,3 +353,75 @@ $$
 因 $\operatorname{dist}(z(t),\Gamma)=|\rho(t)|$，第二个极限是 $1/\sqrt{2}$。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** $F(0,0)=0$，且
+$$
+F_x=\lambda+2x,\qquad F_\lambda=1+x,\qquad F_{xx}=2.
+$$
+在原点，三个偏导依次为 $0,1,2$，所以由定义 5.1，原点是简单折叠点。命题 5.2 中的 $\gamma=-2$，因此充分靠近原点时，$\lambda>0$ 无解，$\lambda=0$ 有一解，$\lambda<0$ 有两解，分别在 $x<0$ 和 $x>0$。
+
+在 $|x|<1/2$ 内可以直接解出
+$$
+\lambda=g(x)=-\frac{x^2}{1+x},\qquad
+g'(x)=-\frac{x(2+x)}{(1+x)^2}.
+$$
+当 $\lambda\uparrow0$ 时，两支解均趋于原点，因为 $x^2=-(1+x)\lambda\le \tfrac32|\lambda|$。在两支上 $g'(x)\ne0$，故 $dx/d\lambda=1/g'(x)$。负 $x$ 支的 $g'(x)$ 从正值趋于零，所以 $dx/d\lambda\to+\infty$；正 $x$ 支的 $g'(x)$ 从负值趋于零，所以 $dx/d\lambda\to-\infty$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 原点满足 $F=F_x=0$，且 $F_\lambda=1$、$F_{xx}=2$，所以是简单折叠点，给定的 $t_0$ 也是该点的单位切向量。按第一章定义 1.5，预测点是 $(h,0)$，且
+$$
+G_h(x,\lambda)=
+\begin{pmatrix}
+x^2+\lambda+\lambda^2\\
+x-h
+\end{pmatrix}.
+$$
+在预测点，$G_h(h,0)=(h^2,0)$，雅可比的两行分别为 $(2h,1)$ 和 $(1,0)$。因此式（5.3）给出 $\Delta x=0$、$2h\Delta x+\Delta\lambda=-h^2$。一步之后，
+$$
+P^{(1)}=(h,-h^2),\qquad G_h(P^{(1)})=(h^4,0).
+$$
+准确校正点必须满足 $x=h$ 及 $\lambda^2+\lambda+h^2=0$。因为 $0<h<1/2$，判别式 $1-4h^2$ 为正。两根中，只有取正平方根的那一根在 $h\downarrow0$ 时趋于零，故所求点为
+$$
+\left(h,\frac{-1+\sqrt{1-4h^2}}{2}\right).
+$$
+另一根趋于 $-1$，不在基点附近。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 抛物线 $\lambda=x^2$ 在 $x=-s$ 处的切向量可取 $(1,-2s)$，所以
+$$
+t_0=\frac{(1,-2s)}{\sqrt{1+4s^2}}.
+$$
+按式（5.1），原点落在校正直线上，当且仅当
+$$
+h=t_0\cdot\bigl((0,0)-P_0\bigr)
+=\frac{s+2s^3}{\sqrt{1+4s^2}}>0.
+$$
+在原点 $F_x=0$、$F_\lambda=-1$，由式（5.2），
+$$
+\det DG_h(0,0)=\frac{1}{\sqrt{1+4s^2}}\ne0.
+$$
+将所求 $h$ 代入第二行，直线方程化为 $x-2s\lambda=0$。再代入 $\lambda=x^2$，得到 $x(1-2sx)=0$。故全部交点为
+$$
+(0,0),\qquad \left(\frac1{2s},\frac1{4s^2}\right).
+$$
+折点处的雅可比可逆，并不排除同一条直线在别处还与曲线相交。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 在原点，$F=F_x=0$、$F_\lambda=-1$，但 $F_{xx}=0$，所以不是定义 5.1 的简单折叠点。直接解 $x^4=\lambda$：$\lambda>0$ 时两解是 $\pm\lambda^{1/4}$，两点随 $\lambda\downarrow0$ 都趋于原点；$\lambda=0$ 时一解；$\lambda<0$ 时无实解。因此它确有折返，而例 5.5 的 $x^3=\lambda$ 始终只有一支。两个例子的二阶导数都为零，可见不满足简单折叠的二阶条件时，不能只凭这个二阶条件决定曲线是否折返。
+
+把原点的偏导代入式（5.2），矩阵为 $\begin{pmatrix}0&-1\\a&b\end{pmatrix}$，行列式为 $a$。所求方向即所有满足 $a^2+b^2=1$ 且 $a\ne0$ 的方向，与例 5.5 的同一行列式判据相符。
+
+</div>

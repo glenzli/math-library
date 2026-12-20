@@ -1,0 +1,563 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1**
+
+由例 1.2 与定义 1.3，$\|x\|^2=|1+i|^2+|2|^2=2+4=6$，所以 $v=(1+i,2)/\sqrt6$。两个 $h_\pm$ 都有长度平方 $(1+1)/2=1$，且
+$$
+\langle h_+,h_-\rangle=\frac{1+(-i)(-i)}2=0.
+$$
+另一个次序由共轭对称性也得到零。因此由命题 1.6，$\mathcal H$ 是标准正交基。
+
+在 $\mathcal E$ 中，对 $v$ 的两个坐标取模平方，按定义 1.8 得到概率对 $(2/6,4/6)=(1/3,2/3)$。在 $\mathcal H$ 中，要对放在第一变量的基向量取共轭：
+$$
+\langle h_+,v\rangle=\frac{1+i-2i}{\sqrt{12}}=\frac{1-i}{\sqrt{12}},
+\qquad
+\langle h_-,v\rangle=\frac{1+i+2i}{\sqrt{12}}=\frac{1+3i}{\sqrt{12}}.
+$$
+取模平方，依次得到 $2/12$ 和 $10/12$，所以概率对是 $(1/6,5/6)$。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2**
+
+因为 $|e^{i\theta}|=1$，所以 $v_\theta$ 的长度平方为 $1$。在 $\mathcal E$ 中，按定义 1.8 得到 $(1/2,1/2)$，与 $\theta$ 无关。在 $\mathcal F$ 中，沿用例题 1.10 的坐标公式，两项坐标是 $(1+e^{i\theta})/2$ 与 $(1-e^{i\theta})/2$。由于
+$$
+|1\pm e^{i\theta}|^2=(1\pm e^{i\theta})(1\pm e^{-i\theta})
+=2\pm 2\cos\theta,
+$$
+概率对为 $\bigl((1+\cos\theta)/2,(1-\cos\theta)/2\bigr)$。
+
+两组基中的对应概率都相同，当且仅当 $\cos\theta=\cos\phi$。利用
+$$
+\cos\theta-\cos\phi
+=-2\sin\!\left(\frac{\theta+\phi}{2}\right)
+   \sin\!\left(\frac{\theta-\phi}{2}\right),
+$$
+这个条件等价于 $\theta-\phi\in 2\pi\mathbb Z$ 或 $\theta+\phi\in 2\pi\mathbb Z$。
+
+例如取 $\theta=\pi/2$、$\phi=-\pi/2$。两个向量的第一坐标同为 $1/\sqrt2$，若它们按定义 1.4 相位等价，共同因子就必须是 $1$。而它们的第二坐标分别是 $i/\sqrt2$ 与 $-i/\sqrt2$，并不相等，所以这两个向量不全局相位等价。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3**
+
+令 $\ell_j=\|g_j\|$。基向量非零，故每个 $\ell_j>0$。令 $e_j=g_j/\ell_j$。按定义 1.3，$e_j$ 是单位向量；按定义 1.1，缩放只把 $\langle g_j,g_k\rangle$ 乘以 $1/(\ell_j\ell_k)$，所以不同向量仍然正交。这 $n$ 个向量由命题 1.6 构成标准正交基。
+
+将原展开改写为 $v=\sum_{j=1}^n b_j\ell_j e_j$。由命题 1.6 和定义 1.8，归一化后的基给出的标签 $j$ 的概率为
+$$
+|\langle e_j,v\rangle|^2=|b_j\ell_j|^2=|b_j|^2\|g_j\|^2.
+$$
+
+若每个 $g_j$ 都是单位向量，则原基本来就是标准正交基，命题 1.6 保证所问的模平方和对每个单位向量都为 $1$。反过来，假设该和对每个单位向量都为 $1$。固定任意 $k$，代入单位向量 $v=e_k$。由于正交，$\langle g_j,e_k\rangle=0$ 对 $j\ne k$ 成立，而 $\langle g_k,e_k\rangle=\langle \ell_k e_k,e_k\rangle=\ell_k$，因为 $\ell_k$ 是正实数。此时模平方和就是 $\ell_k^2$，所以 $\ell_k=1$。$k$ 是任意的，故每个 $g_j$ 都是单位向量。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4**
+
+先找一个与 $v$ 正交的单位向量。取 $u=(-\bar b,\bar a)$。由例 1.2，
+$$
+\langle v,u\rangle=-\bar a\bar b+\bar b\bar a=0,
+\qquad
+\|u\|^2=|b|^2+|a|^2=1.
+$$
+现在令
+$$
+m_1=\sqrt t\,v+\sqrt{1-t}\,u,\qquad
+m_2=\sqrt{1-t}\,v-\sqrt t\,u.
+$$
+由定义 1.1，展开内积时涉及 $\langle v,u\rangle$ 或 $\langle u,v\rangle$ 的项都为零。两个长度平方都是 $t+(1-t)=1$，且
+$$
+\langle m_1,m_2\rangle=\sqrt t\,\sqrt{1-t}-\sqrt{1-t}\,\sqrt t=0.
+$$
+故由命题 1.6，$(m_1,m_2)$ 是标准正交基。又因各系数为实数，$\langle m_1,v\rangle=\sqrt t$，$\langle m_2,v\rangle=\sqrt{1-t}$。由定义 1.8，概率依次为 $t$ 和 $1-t$。
+
+整个构造没有除以 $\sqrt t$ 或 $\sqrt{1-t}$。当 $t=0$ 时，所得基是 $(u,v)$；当 $t=1$ 时，所得基是 $(v,-u)$。两个端点都符合要求。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5**
+
+**证明。** 若 $v\sim w$，则命题 1.9 对任意有序标准正交基都适用，因此每个标签的概率相同。
+
+反过来，设两者在每组有序标准正交基中的概率都相同。因为 $v$ 是单位向量，可用命题 1.7 将它补成一组以 $e_1=v$ 开头的标准正交基 $(e_1,\ldots,e_n)$。在这组基中，$v$ 给标签 $1$ 的概率是 $|\langle v,v\rangle|^2=1$，所以 $w$ 给这个标签的概率也为 $1$。因此
+$$
+|\langle v,w\rangle|^2=1.
+$$
+由命题 1.6 和 $\|w\|=1$，其余坐标的模平方和为零。每项非负，故 $\langle e_j,w\rangle=0$ 对所有 $2\le j\le n$ 成立；若 $n=1$，原本就没有其余坐标。再用命题 1.6 的展开式，得到 $w=\langle v,w\rangle v$。这个因子的模是 $1$，故由定义 1.4，$v\sim w$。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 在标准内积下，$M^*=\begin{pmatrix}0&1\\4&0\end{pmatrix}\ne M$，所以 $M$ 不自伴。令 $G=\begin{pmatrix}1&0\\0&4\end{pmatrix}$，则 $\langle x,y\rangle_G=x^*Gy$。该式对第二个位置线性，满足共轭对称性，且 $\langle x,x\rangle_G=|x_1|^2+4|x_2|^2$ 只在 $x=0$ 时为零，确实是 Hermite 内积。计算得
+$$
+M^*G=\begin{pmatrix}0&4\\4&0\end{pmatrix}=GM.
+$$
+因此对所有 $x,y\in\mathbb C^2$，
+$$
+\langle Mx,y\rangle_G=x^*M^*Gy=x^*GMy=\langle x,My\rangle_G.
+$$
+按定义 2.2，$M$ 对这个内积自伴。
+
+特征多项式是 $t^2-4$。对特征值 $\pm2$，可分别取向量 $v_\pm=(2,\pm1)^{\mathsf T}$，因为 $Mv_\pm=(\pm4,2)^{\mathsf T}=(\pm2)v_\pm$。它们各自的范数平方是 $4+4=8$，而 $\langle v_+,v_-\rangle_G=4-4=0$。故 $v_+/\sqrt8$ 与 $v_-/\sqrt8$ 是所求的正交归一基。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 特征多项式是 $(t-1)(t-2)$。解 $(B-I)x=0$ 得 $x_2=0$；解 $(B-2I)x=0$ 得 $x_1=x_2$。故
+$$
+E_1=\mathbb C\begin{pmatrix}1\\0\end{pmatrix},
+\qquad
+E_2=\mathbb C\begin{pmatrix}1\\1\end{pmatrix}.
+$$
+一组特征向量基必须从这两条直线各取一个非零向量。但 $(a,0)^{\mathsf T}$ 和 $(b,b)^{\mathsf T}$ 的内积是 $\bar a b$，在 $a,b$ 都非零时不为零。因此不存在正交归一的特征向量基。
+
+$E_1^\perp$ 由 $(0,1)^{\mathsf T}$ 张成，而 $B(0,1)^{\mathsf T}=(1,2)^{\mathsf T}$ 不在其中。定理 2.8 的归纳在这里无法照搬：若取 $e=(1,0)^{\mathsf T}$、$w=(0,1)^{\mathsf T}$，则 $\langle e,Bw\rangle=1$，而 $\langle Be,w\rangle=0$，两者不能用自伴等式互换。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** $A^*=A$，且 $\|\psi\|^2=(1+1)/2=1$。令
+$$
+u=\frac1{\sqrt2}(1,1,0)^{\mathsf T},\qquad
+v=\frac1{\sqrt2}(1,-1,0)^{\mathsf T},\qquad
+w=(0,0,1)^{\mathsf T}.
+$$
+三者范数均为 $1$，且两两内积为零。矩阵相乘给出 $Au=3u$、$Av=v$、$Aw=w$。由于它们组成一组基，按命题 2.9 的分组，读数为 $3$ 和 $1$，对应的特征空间分别为 $\mathbb Cu$ 和 $\operatorname{span}\{v,w\}$。
+
+沿 $u$ 的系数是 $\langle u,\psi\rangle=1/2$，于是
+$$
+P_3\psi=\frac1{2\sqrt2}\begin{pmatrix}1\\1\\0\end{pmatrix},
+\qquad
+P_1\psi=\psi-P_3\psi=\frac1{2\sqrt2}\begin{pmatrix}1\\-1\\2i\end{pmatrix}.
+$$
+两者的范数平方分别为 $1/4$ 和 $3/4$。故读到 $3$ 的概率是 $1/4$，读到 $1$ 的概率是 $3/4$，期望为 $3\cdot(1/4)+1\cdot(3/4)=3/2$。
+
+由命题 2.9，$P_1\psi$ 是 $E_1$ 中唯一使 $\psi-P_1\psi$ 与 $E_1$ 正交的向量。改选 $E_1$ 的正交归一基，只会改变这个投影的坐标，不会改变投影向量或它的范数平方。因此读到 $1$ 的概率不变。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 设 $\psi$ 是单位状态。由定义 2.10 及概率之和为 $1$，
+$$
+\mathbb E_\psi[A]-a
+=\sum_{\lambda\in\Lambda}(\lambda-a)\|P_\lambda\psi\|^2.
+$$
+每项非负，所以期望等于 $a$ 当且仅当对每个 $\lambda>a$ 都有 $P_\lambda\psi=0$。由命题 2.9 的正交直和分解，这又等价于 $\psi\in E_a$。同样，
+$$
+b-\mathbb E_\psi[A]
+=\sum_{\lambda\in\Lambda}(b-\lambda)\|P_\lambda\psi\|^2.
+$$
+右边等于零当且仅当所有 $\lambda<b$ 的分量都为零，即 $\psi\in E_b$。
+
+若 $a=b$，由命题 2.9，整个空间就是 $E_a$，任一单位状态的期望都等于 $a$。若 $a<b$，取单位向量 $u\in E_a$、$v\in E_b$；由命题 2.5，$u\perp v$。对给定的 $m\in[a,b]$，取
+$$
+\psi=\sqrt{\frac{b-m}{b-a}}\,u+\sqrt{\frac{m-a}{b-a}}\,v.
+$$
+两个系数的平方之和为 $1$，所以 $\psi$ 是单位向量。它在 $E_a,E_b$ 上的投影就是所写的两个分量，在其余特征空间上的投影为零。因此期望为
+$$
+a\frac{b-m}{b-a}+b\frac{m-a}{b-a}=m.
+$$
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 令 $H=(C-C^*)/(2i)$。取共轭转置得到 $H^*=(C^*-C)/(-2i)=H$，故 $H$ 在标准内积下自伴。任取单位向量 $\psi$，记 $z=\langle\psi,C\psi\rangle$。由标准内积的表达式，
+$$
+\langle\psi,C^*\psi\rangle
+=\langle C\psi,\psi\rangle
+=\overline z.
+$$
+于是 $\langle\psi,H\psi\rangle=(z-\overline z)/(2i)=0$，最后一步用了题设中的实数条件。
+
+由定理 2.8，$H$ 有一组正交归一的特征向量基。若其中一个单位向量 $u$ 满足 $Hu=\eta u$，则 $0=\langle u,Hu\rangle=\eta$。因此 $H$ 在这组基的每个向量上都取零，线性性给出 $H=0$，即 $C=C^*$。
+
+只检验实坐标的单位向量则不够。例如在二维中取
+$$
+C=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+$$
+对任意实坐标向量 $x=(a,b)^{\mathsf T}$，有 $\langle x,Cx\rangle=ab-ba=0$，但 $C^*=-C\ne C$。对复单位向量 $(1,i)^{\mathsf T}/\sqrt2$，该内积反而等于 $i$。这个反例可以在其余坐标补上零块，适用于所有 $n\ge2$。当 $n=1$ 时，检验实单位向量 $1$ 已经能判定矩阵的唯一条目是否为实数。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 令 $u_+=(e_2+e_3)/\sqrt 2$，$u_-=(e_2-e_3)/\sqrt 2$，其中 $e_1,e_2,e_3$ 为标准基向量。由坐标内积可知，$e_1,u_+,u_-$ 构成正交归一基。直接相乘给出 $He_1=2e_1$、$Hu_+=2u_+$、$Hu_-=0$。因此特征值 $0$ 的子空间投影为
+
+$$
+P_0=u_-u_-^*=\frac12
+\begin{pmatrix}
+0&0&0\\
+0&1&-1\\
+0&-1&1
+\end{pmatrix}.
+$$
+
+特征值 $2$ 的子空间是它的正交补，故 $P_2=I-P_0$。记 $\eta=e^{-2it}$。由定义 3.1，
+
+$$
+U_H(t)=P_0+\eta P_2
+=\begin{pmatrix}
+\eta&0&0\\
+0&(1+\eta)/2&(\eta-1)/2\\
+0&(\eta-1)/2&(1+\eta)/2
+\end{pmatrix}.
+$$
+
+若 $U_H(t)=I$，把等式作用在 $e_1$ 上，得到 $\eta=1$。反过来，若 $\eta=1$，则 $U_H(t)=P_0+P_2=I$。所以全部解为 $t\in\pi\mathbb Z$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 因为 $c$ 为实数，$H+cI$ 仍然自伴。对 $H$ 的每个特征值 $\lambda$，有
+
+$$
+\ker\bigl((H+cI)-(\lambda+c)I\bigr)=\ker(H-\lambda I).
+$$
+
+这些子空间已经正交直和为整个空间，且不同的 $\lambda$ 平移后仍不同。所以 $H+cI$ 的谱分解使用相同的投影 $P_\lambda$，只是相应的特征值改为 $\lambda+c$。由定义 3.1，
+
+$$
+U_{H+cI}(t)=\sum_\lambda e^{-it(\lambda+c)}P_\lambda
+=e^{-itc}U_H(t).
+$$
+
+设单位初态为 $\psi_0$，测量基为 $b_1,\ldots,b_n$。由命题 3.3，两条演化后的状态都是单位向量，故可以使用第一章的基测量规则。对应 $b_j$ 的振幅只相差因子 $e^{-itc}$，而这个因子的模为一，所以每个结果的概率都相同。
+
+状态向量恰好相等的条件则是 $e^{-itc}=1$，因为 $U_H(t)\psi_0$ 的范数为一，不是零向量。也就是 $ct\in 2\pi\mathbb Z$。若 $c=0$，所有时刻都相等；若 $c\ne 0$，这些时刻恰为 $t=2\pi k/c$，其中 $k\in\mathbb Z$。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 令 $\omega=\sqrt{\Delta^2+g^2}$。直接计算得到 $H^2=\omega^2 I$。若 $\omega=0$，则 $\Delta=g=0$，所以 $H=0$。由定义 3.1，状态一直是 $e_1$，第二个结果的概率一直为零。
+
+现在设 $\omega>0$。对 $H$ 的任一特征值 $\lambda$，把 $H^2=\omega^2 I$ 作用在对应的非零特征向量上，得到 $\lambda^2=\omega^2$。于是
+
+$$
+e^{-it\lambda}=\cos(\omega t)-i\frac{\lambda}{\omega}\sin(\omega t).
+$$
+
+代入定义 3.1，再用第二章谱分解的 $\sum_\lambda P_\lambda=I$ 和 $\sum_\lambda\lambda P_\lambda=H$，有
+
+$$
+U_H(t)=\cos(\omega t)I-i\frac{\sin(\omega t)}{\omega}H.
+$$
+
+由于 $He_1=(\Delta,g)^{\mathsf T}$，演化后状态的第二个坐标是 $-ig\sin(\omega t)/\omega$。命题 3.3 保证状态仍是单位向量，所以按第一章的测量规则，
+
+$$
+p_2(t)=\frac{g^2}{\omega^2}\sin^2(\omega t).
+$$
+
+等式右边的两个因子都在 $[0,1]$ 内。要使乘积为 $1$，必须且只须两个因子都等于 $1$。第一个条件等价于 $\Delta=0$ 且 $g\ne 0$；在这个条件下，$\omega=|g|$，第二个条件给出全部时刻
+
+$$
+t=\frac{\pi/2+k\pi}{|g|},\qquad k\in\mathbb Z.
+$$
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 先设 $HK=KH$。若 $Ky=\mu y$，则 $K(Hy)=H(Ky)=\mu Hy$，所以 $H$ 把 $K$ 的每个特征子空间映入它自身。由定义 3.1，$U_K(s)$ 在这个子空间上是数乘 $e^{-is\mu}$，因此 $H$ 与 $U_K(s)$ 在每个这样的子空间上可交换。由于 $K$ 是有限维自伴矩阵，第二章谱定理保证这些子空间张成整个空间，故 $HU_K(s)=U_K(s)H$。
+
+若 $Hx=\lambda x$，上式给出 $H(U_K(s)x)=\lambda U_K(s)x$。这说明 $U_K(s)$ 也把 $H$ 的每个特征子空间映入自身。$U_H(t)$ 在这些子空间上分别是标量乘法，因此 $U_H(t)$ 与 $U_K(s)$ 在整个空间上可交换。
+
+反过来，假定两条演化对所有 $s,t$ 都可交换。固定 $s$，把等式两边作用在任一固定向量上，再对 $t$ 在 $0$ 处求导。由命题 3.6，$U_H'(0)=-iH$，所以 $HU_K(s)=U_K(s)H$。这个等式对所有 $s$ 成立。再对 $s$ 在 $0$ 处求导，由 $U_K'(0)=-iK$ 得到 $HK=KH$。
+
+对题给的一对矩阵，例题 3.8 给出 $U_H(\pi/4)=(I-iH)/\sqrt 2$。对角矩阵 $K$ 的特征值为 $1,-1$，对两条坐标轴应用定义 3.1，得到 $U_K(\pi/4)=(I-iK)/\sqrt 2$。相减可得
+
+$$
+U_H(\pi/4)U_K(\pi/4)-U_K(\pi/4)U_H(\pi/4)
+=-\frac12(HK-KH).
+$$
+
+直接相乘得到 $HK=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ 与 $KH=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，因此上式不为零。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 记 $A=W'(0)$。由定义 3.5，$W$ 的各列在零时刻可微，导数是 $A$ 的相应各列。时间变量是实数，标量复共轭可以与差商的极限交换，所以 $W(t)^*$ 在零时刻的导数是 $A^*$。用坐标乘法法则对 $W(t)^*W(t)=I$ 在零时刻求导，结合 $W(0)=I$，得
+
+$$
+A^*+A=0.
+$$
+
+令 $H=iA$，则 $H^*=-iA^*=iA=H$。
+
+接着固定任意 $t\in\mathbb R$ 和 $x\in\mathbb C^n$。由群律 $W(t+h)=W(h)W(t)$，有
+
+$$
+\frac{W(t+h)x-W(t)x}{h}
+=\frac{W(h)-I}{h}\,W(t)x
+\longrightarrow A W(t)x.
+$$
+
+这里应用零点的强可微性时，$W(t)x$ 是一个固定向量。因此 $t\mapsto W(t)x$ 在每个时刻都可微，且满足 $i(W(t)x)'=H W(t)x$，零时刻的值为 $x$。定理 3.7 的初值唯一性给出 $W(t)x=U_H(t)x$。因为这对所有 $x$ 成立，所以 $W(t)=U_H(t)$。
+
+最后，若某个自伴矩阵生成同一族 $W(t)$，命题 3.6 要求其零时刻导数为 $-iH$，于是只能有 $H=iW'(0)$。这就证明了唯一性。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** 由 4.1 节的制备公式，
+$$
+\rho_p=p e_1e_1^*+(1-p)Q_+
+=\frac12\begin{pmatrix}1+p&1-p\\1-p&1-p\end{pmatrix}.
+$$
+它的迹为 $1$，行列式为 $p(1-p)/2$，故特征多项式是 $\lambda^2-\lambda+p(1-p)/2$。两个根为
+$$
+\lambda_\pm=\frac{1\pm\sqrt{1-2p(1-p)}}{2}.
+$$
+当 $p=0$ 或 $p=1$ 时，特征值为 $1,0$，由命题 4.4 知此时为纯态。当 $0<p<1$ 时，两个非负特征值的乘积为正，所以两者都为正，状态是混合态。这时，特征值的乘积是制备权重乘积的一半，因而两组数并不相同。
+
+由命题 4.5 和引理 4.2，正号结果的概率是
+$$
+\operatorname{tr}(Q_+\rho_p)
+=p|\psi_+^*e_1|^2+(1-p)|\psi_+^*\psi_+|^2
+=1-\frac p2.
+$$
+负号结果的概率为 $p/2$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** 由命题 4.4，$\rho$ 有一组正交归一特征向量，特征值 $\lambda_j\ge 0$ 且 $\sum_j\lambda_j=1$。$\rho^2$ 在同一组基中的特征值为 $\lambda_j^2$，故由引理 4.2 的换基公式，$\operatorname{tr}(\rho^2)=\sum_j\lambda_j^2$。
+
+对于下界，
+$$
+0\le \sum_j\left(\lambda_j-\frac1d\right)^2
+=\sum_j\lambda_j^2-\frac1d.
+$$
+等号成立当且仅当所有 $\lambda_j=1/d$，即 $\rho=I_d/d$。
+
+对于上界，
+$$
+1=\left(\sum_j\lambda_j\right)^2
+=\sum_j\lambda_j^2+2\sum_{j<k}\lambda_j\lambda_k
+\ge \sum_j\lambda_j^2.
+$$
+等号成立当且仅当每一对不同指标的乘积均为零。由于特征值之和为 $1$，这等价于恰有一个正特征值，再由命题 4.4，等价于 $\rho$ 为纯态。两个等号同时成立要求 $1/d=1$，所以只在 $d=1$ 时发生，此时 $\rho=[1]$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 按不同特征值分组，三个谱投影是
+$$
+P_{-1}=e_1e_1^*,\qquad P_0=e_2e_2^*+e_3e_3^*,\qquad P_1=e_4e_4^*.
+$$
+对 $\psi$，三个投影分量的模平方依次为 $1/2,0,1/2$；对 $\varphi$，则为 $0,1,0$。依命题 4.5，$\rho_p$ 的读数分布和均值为
+$$
+\bigl(\Pr_{\rho_p}(-1),\Pr_{\rho_p}(0),\Pr_{\rho_p}(1)\bigr)
+=\left(\frac p2,1-p,\frac p2\right),
+\qquad
+\mathbb E_{\rho_p}[A]=-\frac p2+\frac p2=0.
+$$
+所以完整分布能通过 $p=1-\Pr_{\rho_p}(0)$ 确定 $p$，均值却对所有 $p$ 都相同。
+
+由于 $\psi,\varphi$ 正交，$\chi=\sqrt p\,\psi+\sqrt{1-p}\,\varphi$ 是单位向量。$P_{-1}$ 与 $P_1$ 都消去 $\varphi$，$P_0$ 消去 $\psi$，故对 $\chi$ 测量 $A$ 的分布仍为 $(p/2,1-p,p/2)$。要区分 $\chi\chi^*$ 和 $\rho_p$，可改用互补投影 $P=\chi\chi^*$ 和 $I_4-P$。纯态 $\chi\chi^*$ 得到第一个结果的概率是 $1$；对 $\rho_p$，该概率为
+$$
+p|\chi^*\psi|^2+(1-p)|\chi^*\varphi|^2
+=p^2+(1-p)^2=1-2p(1-p)<1.
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** 由定义 4.3，自伴且迹为 $1$ 的候选矩阵可写成
+$$
+\rho=\begin{pmatrix}a&x-iy\\x+iy&1-a\end{pmatrix},
+\qquad a,x,y\in\mathbb R.
+$$
+由命题 4.5 和引理 4.2，第一个结果的概率是 $v^*\rho v$。分别代入三个测量向量，得到
+$$
+e_1^*\rho e_1=a,\qquad
+\psi_+^*\rho\psi_+=\frac12+x,\qquad
+w^*\rho w=\frac12+y.
+$$
+所以若状态存在，其矩阵唯一，参数是 $a=\alpha$、$x=\beta-1/2$、$y=\gamma-1/2$。
+
+这个矩阵已经自伴且迹为 $1$。因为两个实特征值的和为 $1$，它们都非负当且仅当其乘积即行列式非负：若乘积非负而有一个负特征值，另一个也须非正，这与和为 $1$ 矛盾。因此由命题 4.4，可实现的充要条件是
+$$
+\left(\beta-\frac12\right)^2+\left(\gamma-\frac12\right)^2
+\le \alpha(1-\alpha).
+$$
+满足此条件时，上述矩阵给出的三项概率恰为指定数据。等号成立时，一个特征值为零，另一个为 $1$，故为纯态；严格不等时两个特征值都为正，故为混合态。例如，$(\alpha,\beta,\gamma)=(1/2,1,1)$ 的三项虽各在 $[0,1]$ 内，却不满足此条件。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** 若 $\rho(t)$ 对所有 $t$ 都等于 $\rho_0$，则它在 $t=0$ 的导数为零。命题 4.9 给出
+$$
+0=-i(H\rho_0-\rho_0H),
+$$
+故 $H\rho_0=\rho_0H$。反过来，若 $H$ 与 $\rho_0$ 可交换，归纳可知每个 $H^n$ 都与 $\rho_0$ 可交换。对矩阵指数的收敛级数取和，$e^{-itH}$ 也与 $\rho_0$ 可交换，于是
+$$
+e^{-itH}\rho_0e^{itH}
+=\rho_0e^{-itH}e^{itH}
+=\rho_0.
+$$
+
+在给定的三维例子中，记 $h_1=h_2=0$、$h_3=1$。交换式左边之差的第 $(j,k)$ 个元为
+$$
+(H\rho_0-\rho_0H)_{jk}=(h_j-h_k)(\rho_0)_{jk}.
+$$
+因此连接前两个坐标与第三个坐标的矩阵元必须为零，而左上角的 $2\times2$ 块内不必为对角形。所有不随时间变化的密度算符恰为
+$$
+\rho_0=\begin{pmatrix}B&0\\0&c\end{pmatrix},
+\qquad
+B\in\mathbb C^{2\times 2},\quad B=B^*,\quad
+x^*Bx\ge 0\ \ \text{对所有 }x\in\mathbb C^2,\quad
+c\ge 0,\quad \operatorname{tr}B+c=1.
+$$
+这些正半定条件来自二次型 $x^*Bx+c|s|^2$：它对所有 $(x,s)\in\mathbb C^2\times\mathbb C$ 非负，当且仅当两块各自正半定。
+
+例如，取 $u=(e_1+e_2)/\sqrt2$，则
+$$
+\rho_0=\tfrac12 uu^*+\tfrac12 e_3e_3^*
+=\frac14\begin{pmatrix}1&1&0\\1&1&0\\0&0&2\end{pmatrix}.
+$$
+它具有所需的分块形式，但不是对角矩阵。由于 $u,e_3$ 正交，它有两个正特征值 $1/2,1/2$，由命题 4.4 知它是混合态。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 在标准乘积基中，
+$|ij\rangle\langle k\ell|=(|i\rangle\langle k|)_A\otimes(|j\rangle\langle\ell|)_B$，因为两侧在每个乘积基向量上的作用相同。由命题 5.8，
+$$
+\operatorname{Tr}_B(|ij\rangle\langle k\ell|)=\delta_{j\ell}|i\rangle\langle k|,
+\qquad
+\operatorname{Tr}_A(|ij\rangle\langle k\ell|)=\delta_{ik}|j\rangle\langle\ell|.
+$$
+由命题 5.4 的线性，对 $B$ 取偏迹时，第一、第二、第五项留下；对 $A$ 取偏迹时，第四、第五项留下。因此
+$$
+\begin{aligned}
+\operatorname{Tr}_B T&=(2-\mathrm{i})|0\rangle\langle1|+|1\rangle\langle1|,\\
+\operatorname{Tr}_A T&=-|0\rangle\langle2|+|2\rangle\langle2|.
+\end{aligned}
+$$
+在联合基中，$T$ 只有 $|12\rangle\langle12|$ 一项提供非零对角元，该元为 $1$。两个偏迹也各只有一个非零对角元，且都为 $1$。所以三个迹都是 $1$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 由定义 5.1 的内积公式，$\|\psi\|^2=\|x\|^2+\|y\|^2=1$。在原基中展开 $|\psi\rangle\langle\psi|$，交叉项的 $B$ 因子是 $|f_0\rangle\langle f_1|$ 或 $|f_1\rangle\langle f_0|$，迹都为零。两项对角因子的迹都为 $1$。由命题 5.4 和 5.8，
+$$
+\operatorname{Tr}_B|\psi\rangle\langle\psi|=|x\rangle\langle x|+|y\rangle\langle y|.
+$$
+
+在新基中，$g_+,g_-$ 的范数都为一，内积为 $(1-1)/2=0$。由
+$f_0=(g_++g_-)/\sqrt2$、$f_1=-\mathrm{i}(g_+-g_-)/\sqrt2$，有
+$$
+\psi=z_+\otimes g_++z_-\otimes g_-,\qquad
+z_\pm=\frac{x\mp\mathrm{i}y}{\sqrt2}.
+$$
+对这组基重复求和，得到 $|z_+\rangle\langle z_+|+|z_-\rangle\langle z_-|$。注意内积对第一项共轭线性，因此
+$$
+|z_\pm\rangle\langle z_\pm|
+=\frac12\bigl(
+|x\rangle\langle x|+|y\rangle\langle y|
+\ \pm\mathrm{i}|x\rangle\langle y|
+\ \mp\mathrm{i}|y\rangle\langle x|
+\bigr).
+$$
+两个式子中的交叉项符号相反，相加后只剩 $|x\rangle\langle x|+|y\rangle\langle y|$，与原基的计算一致。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 由命题 5.8，对任一边取偏迹时，$|00\rangle\langle00|$ 留下另一边的 $|0\rangle\langle0|$，$|11\rangle\langle11|$ 留下另一边的 $|1\rangle\langle1|$。因此 $\sigma$ 的两个边缘为 $I_A/2$ 和 $I_B/2$，与例题 5.9 中的 $\rho_\Phi$ 相同。$\rho_\Phi$ 的秩为一。$\sigma$ 在正交向量 $|00\rangle,|11\rangle$ 上的特征值都为 $1/2$，在其正交补上为零，故秩为二，是混合态。
+
+记 $|++\rangle=|+\rangle\otimes|+\rangle$。问题中的联合事件对应投影 $P_+\otimes P_+=|++\rangle\langle++|$。在 $\rho_\Phi$ 下，由单位向量的正交测量规则，概率为
+$$
+\left|\langle++|\Phi^+\rangle\right|^2
+=\left|\frac{1/2+1/2}{\sqrt2}\right|^2
+=\frac12.
+$$
+在 $\sigma$ 下，由第四章的迹测量公式和迹的线性，概率是两项纯态概率的等权平均，即
+$$
+\frac12\left(\left|\langle++|00\rangle\right|^2
++\left|\langle++|11\rangle\right|^2\right)
+=\frac12\left(\frac14+\frac14\right)=\frac14.
+$$
+边缘相同保证只看一边时的概率相同，例如两态下 $P_+\otimes I_B$ 的概率都是 $1/2$。它并没有规定两边同时得到 $P_+$ 的概率。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 按定义 5.1 的乘积算符规则，题中的联合投影两两正交，其和为
+$$
+\bigl(P+(I_A-P)\bigr)\otimes\sum_\ell Q_\ell=I_A\otimes I_B.
+$$
+它们因此构成正交投影测量。不区分 $B$ 的读数，是把所有带有 $A$ 结果 $P$ 的互斥事件的概率相加。用第四章的密度算符测量公式，再用命题 5.3，得到
+$$
+\begin{aligned}
+\sum_\ell\operatorname{tr}\bigl(\rho(P\otimes Q_\ell)\bigr)
+&=\operatorname{tr}\bigl(\rho(P\otimes I_B)\bigr)\\
+&=\operatorname{tr}\bigl((\operatorname{Tr}_B\rho)P\bigr).
+\end{aligned}
+$$
+
+对 $\psi_p$，标准乘积基中只有 $|00\rangle$ 和 $|11\rangle$ 有可能读到，概率分别为 $p$ 和 $1-p$。所以 $\Pr(A=0)=p$。若 $p>0$，则
+$$
+\Pr(A=0\mid B=0)=\frac{\Pr(A=0,B=0)}{\Pr(B=0)}=\frac{p}{p}=1.
+$$
+若 $p<1$，则 $\Pr(A=0\mid B=1)=0/(1-p)=0$。在 $p=0$ 时，给定 $B=0$ 的条件概率没有定义；在 $p=1$ 时，给定 $B=1$ 的条件概率没有定义。不区分 $B$ 结果的概率 $p$ 在两个端点都仍有定义。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 对 $|\psi\rangle\langle\psi|$ 展开，含有 $|f_j\rangle\langle f_k|$ 的项，其 $A$ 因子为 $|x_j\rangle\langle x_k|$。由命题 5.4 和 5.8，只有 $j=k$ 的项在对 $B$ 取偏迹后留下，故
+$$
+\rho_A=\sum_j |x_j\rangle\langle x_j|.
+$$
+记 $L=\operatorname{span}\{x_j\}$。对任意 $z\in\mathcal H_A$，
+$$
+\langle z,\rho_A z\rangle=\sum_j|\langle x_j,z\rangle|^2.
+$$
+若 $z\in\ker\rho_A$，这个和为零，所以 $z$ 与每个 $x_j$ 正交，即 $z\in L^\perp$。反过来，若 $z\in L^\perp$，则 $\rho_A z=\sum_j x_j\langle x_j,z\rangle=0$。于是 $\ker\rho_A=L^\perp$，由秩与零空间维数之和等于 $\dim\mathcal H_A$，得到 $\operatorname{rank}\rho_A=\dim L$。
+
+若 $\rho_A$ 是纯态，则它的秩为一，故 $L$ 有单位基向量 $u$。写 $x_j=c_j u$，得到
+$$
+\psi=u\otimes v,\qquad v=\sum_j c_j f_j.
+$$
+由定义 5.1 的内积公式，$\|v\|^2=\|\psi\|^2=1$。反过来，若 $\psi=u\otimes v$ 且 $u,v$ 都是单位向量，则联合密度算符为 $|u\rangle\langle u|\otimes|v\rangle\langle v|$。命题 5.8 给出 $\rho_A=|u\rangle\langle u|$，所以它是纯态。证明也包括一边为一维的情形；单位范数保证至少一个 $x_j$ 非零。
+
+</div>

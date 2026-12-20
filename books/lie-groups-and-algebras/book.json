@@ -34,6 +34,11 @@
       "title": "第四章　矩阵李群的伴随作用与交换子"
     },
     {
+      "id": "left-invariant-vector-fields",
+      "file": "05_left_invariant_vector_fields.md",
+      "title": "第五章　左不变向量场与李括号"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

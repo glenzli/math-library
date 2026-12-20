@@ -11,6 +11,7 @@
 3. [广义坐标与 Lagrange 方程](03_generalized_coordinates_and_lagrange_equations.md)
 4. [从 Lagrange 方程到 Hamilton 方程](04_hamiltonian_form_and_energy.md)
 5. [正则坐标中的 Poisson 括号](05_poisson_brackets_in_canonical_coordinates.md)
+6. [正则变换与 Poisson 括号](06_canonical_transformations.md)
 
 [习题解答](SOLUTIONS.md)
 

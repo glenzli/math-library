@@ -7,6 +7,7 @@
 ## 正文
 
 1. [有限视野的停止或继续](01_optimal_stopping_foundations.md)
+2. [折扣无限时域下的停止值](02_discounted_optimal_stopping.md)
 
 [习题解答](SOLUTIONS.md)
 

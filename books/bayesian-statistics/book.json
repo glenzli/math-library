@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "bayesian-statistics",
+  "title": "贝叶斯统计",
+  "description": "贝叶斯统计的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-bayesian-statistics",
+      "file": "01_introduction_to_bayesian_statistics.md",
+      "title": "第一章　贝叶斯统计的对象与第一个例子"
+    },
+    {
+      "id": "poisson-gamma-posterior-prediction",
+      "file": "02_poisson_gamma_posterior_prediction.md",
+      "title": "第二章　Poisson 计数的 Gamma 后验预测"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

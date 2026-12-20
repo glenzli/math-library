@@ -24,6 +24,21 @@
       "title": "第二章　类时曲线与固有时"
     },
     {
+      "id": "relativity-simultaneity-and-length",
+      "file": "03_relativity_simultaneity_and_length.md",
+      "title": "第三章　同时性与长度的参考系"
+    },
+    {
+      "id": "rapidity-and-boost-composition",
+      "file": "04_rapidity_and_boost_composition.md",
+      "title": "第四章　快度与同向 Lorentz 变换的复合"
+    },
+    {
+      "id": "uniform-acceleration-proper-time",
+      "file": "05_uniform_acceleration_proper_time.md",
+      "title": "第五章　等固有加速度的世界线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

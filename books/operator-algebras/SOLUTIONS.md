@@ -337,3 +337,113 @@ $$
 反过来，若 $G$ 是任意 $r\times r$ 酉矩阵，用上述公式定义 $L_j$，就有 $W_L=W_KG$，从而 $W_LW_L^*=W_KW_K^*$。两组矩阵给出的 Choi 矩阵相同，所以在每个矩阵单位上给出的像相同，因而给出同一个映射。新表示仍有 $r=\operatorname{rank}C_\Phi$ 项，由定理 3.6 仍是最少项表示。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 坐标投影满足 $P_SP_T=P_TP_S=P_{S\cap T}$，其中空集对应零投影。于是
+$$
+E_{\mathscr P}(E_{\mathscr Q}(X))
+=\sum_{S\in\mathscr P,\ T\in\mathscr Q} P_{S\cap T}X P_{S\cap T}.
+$$
+每个坐标只属于 $\mathscr P$ 的一组和 $\mathscr Q$ 的一组，所以这些非空交集两两不交，而且覆盖全部坐标。上式就是 $E_{\mathscr R}(X)$。交换两划分的次序得到同一个和。
+
+对任何划分，压缩保留同组的行列位置，令异组位置为零。任何已在异组位置取零的矩阵又会被压缩固定，所以这些矩阵恰构成值域。因此，一个矩阵同时属于前两种压缩的值域，当且仅当每个非零条目的行、列指标在两个划分中都同组，也就是在 $\mathscr R$ 中同组。这给出值域等式。
+
+题中的 $\mathscr R$ 为 $\{\{1,3\},\{2\},\{4\},\{5\}\}$，所以保留的非对角位置只有 $(1,3)$ 和 $(3,1)$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 对每个 $B\in\mathcal B$，有 $B^*\in\mathcal B$，故由给定的左侧等式及保迹性，
+$$
+\operatorname{Tr}(B^*T(X))
+=\operatorname{Tr}(T(B^*X))
+=\operatorname{Tr}(B^*X).
+$$
+命题 4.2 的保迹性与双模性给出同样的等式 $\operatorname{Tr}(B^*E(X))=\operatorname{Tr}(B^*X)$。两式相减，有 $\operatorname{Tr}(B^*(T(X)-E(X)))=0$。由于两映射都取值于 $\mathcal B$，可以取 $B=T(X)-E(X)$，从而 $\|T(X)-E(X)\|_F^2=0$。这对每个 $X\in M_n$ 都成立，所以 $T=E$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 该配对对第一变量共轭线性，对第二变量线性。由 $H^*=H$ 和迹的循环性，
+$$
+\overline{\operatorname{Tr}(HY^*X)}
+=\operatorname{Tr}(X^*YH)
+=\operatorname{Tr}(HX^*Y).
+$$
+若 $e_1,\ldots,e_n$ 是标准基，则
+$$
+\operatorname{Tr}(HX^*X)
+=\operatorname{Tr}(XHX^*)
+=\sum_{j=1}^n (X^*e_j)^*H(X^*e_j).
+$$
+每项都非负。若 $X\ne 0$，至少一个 $X^*e_j\ne 0$，相应项严格为正。这就验证了内积的正定性。
+
+若 $H\in\mathcal B$，对任意 $D\in\mathcal B$ 都有 $DH\in\mathcal B$。由命题 4.3 的 Frobenius 正交性，
+$$
+\langle D,X-E(X)\rangle_H
+=\langle DH,X-E(X)\rangle_F
+=0.
+$$
+又因 $E(X)\in\mathcal B$，$E$ 就是加权内积下的正交投影。
+
+反过来，设 $E$ 是加权内积下的正交投影，令 $W=H-E(H)$。由命题 4.2 的伴随等式，$W=W^*$。由于 $I_n\in\mathcal B$，加权正交性给出 $\langle I_n,W\rangle_H=\operatorname{Tr}(HW)=0$。另一方面，命题 4.3 给出 $\langle E(H),W\rangle_F=0$；$E(H)$ 自伴，所以这就是 $\operatorname{Tr}(E(H)W)=0$。两式相减得到 $\operatorname{Tr}(W^*W)=0$。因此 $W=0$，即 $H=E(H)\in\mathcal B$。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 先设 $r\ge 2$。从第 $j$ 个坐标块选取单位向量 $u_j$，令 $u=\sum_j u_j$，取 $X=uu^*\ge 0$。因为 $P_j u=u_j$，定义 4.1 给出 $E(X)=\sum_j u_ju_j^*$。这些 $u_j$ 两两正交。代入 $T_t(X)=(1-t)E(X)+tX$，分别用 $u$ 和 $v=u_1-u_2$ 检验二次型：
+$$
+u^*T_t(X)u=r(1+(r-1)t),
+\qquad
+v^*T_t(X)v=2(1-t).
+$$
+第一式用了 $u^*u=r$，第二式用了 $u^*v=0$。若 $T_t$ 为正，两式都非负，故必须有 $-1/(r-1)\le t\le 1$。
+
+为证充分性，先看两个端点。$T_1$ 是恒等映射，每一阶扩张也都是恒等映射。另一个端点满足
+$$
+T_{-1/(r-1)}(X)
+=\frac{rE(X)-X}{r-1}
+=\frac1{r-1}\sum_{i<j}(P_i-P_j)X(P_i-P_j).
+$$
+最后一个等号可逐项展开：每个 $P_iXP_i$ 出现 $r-1$ 次，每个 $P_iXP_j$（$i\ne j$）出现一次并带负号，而 $\sum_{i,j}P_iXP_j=X$。按命题 4.7 的块计算，每一阶扩张都把上式中的 $P_i-P_j$ 换成 $I_k\otimes(P_i-P_j)$。这些夹乘项把半正定矩阵送到半正定矩阵，所以该端点也完全正。
+
+$T_t$ 随 $t$ 仿射变化，区间内的每个 $T_t$ 都是两个端点映射的凸组合。每一阶扩张保留这个凸组合，因而仍为正。所求范围恰为 $[-1/(r-1),1]$。若 $r=1$，$E$ 就是恒等映射，$T_t$ 对所有实数 $t$ 都是恒等映射，因而都完全正。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 将 $[a_{ab}I_q]$ 写作 $A\otimes I_q$，其中 $A=[a_{ab}]$。块乘法给出 $(A\otimes I_q)(B\otimes I_q)=AB\otimes I_q$，取伴随给出 $(A\otimes I_q)^*=A^*\otimes I_q$。因此 $\mathcal A$ 是含 $I_{pq}$ 的星子代数。$F$ 复线性，取值于 $\mathcal A$；由于 $\operatorname{Tr}(a_{ab}I_q)=q a_{ab}$，$F$ 逐点固定 $\mathcal A$。再对对角块取迹并求和，得到
+$$
+\operatorname{Tr}(F(X))
+=\sum_{a=1}^p\operatorname{Tr}(X_{aa})
+=\operatorname{Tr}(X).
+$$
+
+记 $e_{ij}$ 为 $q$ 阶矩阵单位。令 $K_{ij}=q^{-1/2}(I_p\otimes e_{ij})$，其中 $I_p\otimes e_{ij}$ 是以 $p$ 个 $e_{ij}$ 为对角块的矩阵。对每个块，有
+$$
+\sum_{i,j=1}^q e_{ji}X_{ab}e_{ij}
+=\sum_{i,j=1}^q (X_{ab})_{ii}e_{jj}
+=\operatorname{Tr}(X_{ab})I_q.
+$$
+故 $F(X)=\sum_{i,j}K_{ij}^*XK_{ij}$。对任意 $k\ge 1$，按回顾 4.5 逐块作用，得到
+$$
+F^{(k)}(Z)=\sum_{i,j}(I_k\otimes K_{ij})^*Z(I_k\otimes K_{ij}).
+$$
+当 $Z\ge 0$ 时，每项都自伴，且在向量 $w$ 上的二次型等于 $Z$ 在 $(I_k\otimes K_{ij})w$ 上的二次型，因而非负。故 $F$ 完全正。
+
+最后，$\mathcal A$ 中每个矩阵的块都是 $I_q$ 的标量倍数，因此每个这样的矩阵都与 $K_{ij}$ 和 $K_{ij}^*$ 交换。于是对所有 $B,C\in\mathcal A$，
+$$
+F(BXC)=\sum_{i,j} K_{ij}^*BXC K_{ij}
+=B\left(\sum_{i,j}K_{ij}^*XK_{ij}\right)C
+=BF(X)C.
+$$
+这补齐了定义 4.6 的双模性条件，所以 $F$ 是到 $\mathcal A$ 的保迹条件期望。
+
+</div>

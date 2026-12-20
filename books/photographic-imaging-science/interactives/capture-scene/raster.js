@@ -30,6 +30,9 @@ function chunk(type, data) {
   u32(a, a.length - 4, (crc ^ 0xffffffff) >>> 0);
   return a;
 }
+export function grayCode(linear, gamma = 2.2) {
+  return Math.round(255 * Math.max(0, Math.min(1, linear)) ** (1 / gamma));
+}
 export function grayPng(values, width, height, gamma = 2.2) {
   if (
     !Number.isInteger(width) ||
@@ -44,9 +47,7 @@ export function grayPng(values, width, height, gamma = 2.2) {
   const raw = new Uint8Array((width + 1) * height);
   for (let y = 0; y < height; y++)
     for (let x = 0; x < width; x++)
-      raw[y * (width + 1) + x + 1] = Math.round(
-        255 * Math.max(0, Math.min(1, values[y * width + x])) ** (1 / gamma),
-      );
+      raw[y * (width + 1) + x + 1] = grayCode(values[y * width + x], gamma);
   // Stored DEFLATE blocks: no dependency, no resampling, and bounded scene size.
   const blocks = [new Uint8Array([0x78, 0x01])];
   for (let i = 0; i < raw.length; i += 65535) {

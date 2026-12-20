@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "finite-operator-linear-response",
+  "title": "有限算子的线性响应",
+  "description": "有限算子的线性响应的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-finite-operator-linear-response",
+      "file": "01_introduction_to_finite_operator_linear_response.md",
+      "title": "第一章　矩阵不交换时怎样对 Gibbs 算符求导"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

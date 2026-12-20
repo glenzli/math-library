@@ -363,3 +363,129 @@ $$
 若 $S$ 有限，则 $S\in P$ 且 $I_S=\downarrow S$，由定理 5.10 知 $I_S$ 紧。若 $I_S$ 紧，则由同一定理，$I_S=\downarrow F=I_F$，其中 $F\in P$ 是有限集。表示的唯一性给出 $S=F$。因此紧元恰好是以有限 $S$ 得到的那些 $I_S$，其中也包括 $I_\varnothing=\{\varnothing\}$。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 在链中，二元并是两者中较大的一个，二元交是较小的一个。例 6.9 的全序计算说明这两种运算满足分配律，所以定理 6.8 适用。
+
+若 $c_i=a\vee b$，则 $c_i$ 必等于 $a,b$ 中的一个。由定义 6.1，除去最小元 $c_0$ 后，其余都是并不可约元素，故 $J(L)=\{c_1,\ldots,c_n\}$。在这条有限链中，每个非空下闭集都有最大元，若该最大元是 $c_k$，由下闭性，该集合正是 $\{c_1,\ldots,c_k\}$。反过来，这样的每个初段都下闭。它的原像是 $c_k$，因为 $J_{c_k}=\{c_1,\ldots,c_k\}$；空集的原像是 $c_0$。共得到 $n+1$ 个下闭集。若 $n=0$，则 $J(L)=\varnothing$，唯一的下闭集是空集，对应唯一的元素 $c_0$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 下闭性的全部要求是：若选 $r$，必须选 $p,q$；若选 $s$，必须选 $q$。这是全部要求，因为题中已经列出所有严格比较。先决定选哪些极小元素，再决定能否添加 $r,s$：
+
+- $p,q$ 都不选，只能得到 $\varnothing$；
+- 只选 $p$，只能得到 $\{p\}$；
+- 只选 $q$，可以得到 $\{q\}$、$\{q,s\}$；
+- 同时选 $p,q$，则 $r,s$ 可分别选或不选，得到 $\{p,q\}$、$\{p,q,r\}$、$\{p,q,s\}$、$\{p,q,r,s\}$。
+
+共八个下闭集。由命题 6.7，题给两个集合的并是并集 $\{p,q,r,s\}$，交是交集 $\{q\}$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 由[第二章练习 2.3](02_lattices_and_distributivity.md#习题)，不可比的两对 $\{a,c\}$、$\{b,c\}$ 的交为 $0$、并为 $1$；可比元素的并是较大者。
+
+$a,c$ 的严格下方各只有 $0$；$b$ 的严格下方只有 $0,a$，其中任意两个元素的并至多为 $a$。故 $a,b,c$ 都并不可约。$0$ 被定义 6.1 排除，而 $1=a\vee c$ 不是并不可约。所以 $J(N_5)=\{a,b,c\}$。
+
+若 $x,y$ 都不在 $a$ 的上方，也不等于 $a$，则二者都属于 $\{0,c\}$，其并至多为 $c$，仍不在 $a$ 的上方，也不等于 $a$。因此，只要 $a\le x\vee y$，就有 $a\le x$ 或 $a\le y$，所以 $a$ 并素。同样，若 $c\not\le x$ 且 $c\not\le y$，则 $x,y\in\{0,a,b\}$，其并至多为 $b$，故 $c\not\le x\vee y$，所以 $c$ 并素。至于 $b$，虽然 $b\le a\vee c=1$，却有 $b\not\le a$ 和 $b\not\le c$，故 $b$ 不并素。
+
+在 $J(N_5)$ 中，唯一的严格比较是 $a<b$，所以 $\{a,c\}$ 下闭。若它等于 $J_x$，则 $x$ 同时在 $a,c$ 上方，故 $x=1$，这又会使 $b\in J_x$，矛盾。直接合并也得到 $a\vee c=1$；把这个并重新写成清单，就被迫补上标签 $b$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 由传递性，每个 $\downarrow p$ 都下闭；由自反性，它包含 $p$，所以不是最小元 $\varnothing$。若 $\downarrow p=A\cup B$，其中 $A,B$ 都下闭，则 $p$ 至少属于 $A,B$ 中的一个。若属于 $A$，下闭性给出 $\downarrow p\subseteq A$，再由 $A\subseteq\downarrow p$ 得到 $A=\downarrow p$；若属于 $B$，同样得到 $B=\downarrow p$。由命题 6.7，并集是这个格的并，所以定义 6.1 给出 $\downarrow p$ 并不可约。
+
+反过来，设 $D$ 是 $\mathcal{D}(P)$ 中的并不可约元素。对每个 $p\in D$，有 $\downarrow p\subseteq D$，且 $p\in\downarrow p$。因此
+$$
+D=\bigcup_{p\in D}\downarrow p.
+$$
+按命题 6.7，右边是有限分配格 $\mathcal{D}(P)$ 中的有限并。命题 6.4 说明 $D$ 在该格中并素，于是引理 6.5 给出某个 $p\in D$，使 $D\subseteq\downarrow p$。结合反向包含，得到 $D=\downarrow p$。
+
+若 $p\le_P q$，则由传递性，$\downarrow p\subseteq\downarrow q$；若 $\downarrow p\subseteq\downarrow q$，则 $p\in\downarrow p\subseteq\downarrow q$，所以 $p\le_P q$。这既给出保序与反映序，也由反对称性给出单射。结合已经证明的满射，得到序同构。若 $P$ 为空，则 $\mathcal{D}(P)$ 只有最小元，没有并不可约元素，此时两边都是空偏序集。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 对给定的 $D$，令 $u=\bigvee_L D$。由于 $D$ 的每个元素都是不超过 $u$ 的并不可约元素，所以 $D\subseteq J_u$。若 $D\subseteq J_x$，则 $x$ 是 $D$ 在 $L$ 中的上界，故 $u\le x$。由传递性，$J_u\subseteq J_x$，这就证明了 $J_u$ 的最小性。若 $D$ 为空，则 $u=0$，同一个论证仍成立。这里实际用到的等价是 $\bigvee_L D\le x$ 当且仅当 $D\subseteq J_x$；两边的映射都是单调的，故按[第四章](04_galois_connections_and_closures.md)定义 4.1 与命题 4.7，$D\mapsto J_{\bigvee_L D}$ 也可看成伴随复合给出的闭包，恰好把一份清单补成能由原格元素实现的清单。
+
+若 $L$ 分配，由定理 6.8，$\mathcal{F}=\mathcal{D}(P)$，再由命题 6.7，$\mathcal{F}$ 对二元并集封闭。
+
+反过来，假设 $\mathcal{F}$ 对二元并集封闭。取 $x,y\in L$，令 $D=J_x\cup J_y$。一个元素是 $D$ 的上界，当且仅当它同时是 $J_x,J_y$ 的上界。由引理 6.2，后一个条件等价于它同时在 $x,y$ 上方。因此 $\bigvee_L D=x\vee y$。按第一问，$J_{x\vee y}$ 是 $\mathcal{F}$ 中包含 $D$ 的最小成员；因为 $D$ 本身就在 $\mathcal{F}$ 中，故 $J_{x\vee y}=D$。
+
+对交则不需要封闭性的假设：由最大下界的定义，$J_{x\wedge y}=J_x\cap J_y$。又由引理 6.2，若 $J_x=J_y$，取并便得 $x=y$。因此 $x\mapsto J_x$ 是到 $\mathcal{F}$ 的双射，并把 $L$ 的并、交分别对应到并集、交集。命题 6.7 证明中列出的两条集合分配式在 $\mathcal{F}$ 中都成立，通过这份对应带回 $L$，便得到 $L$ 的两条分配律。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1　解。** 由命题 7.2，全部理想是 $\downarrow_L c_t$，全部滤子是 $\uparrow_L c_t$，两处均有 $0\le t<n$。在链中，交是两项中较小的一项，并是两项中较大的一项。所以若交属于某个理想，就已有一项属于它；若并属于某个滤子，就已有一项属于它。由定义 7.3，这里每个真理想和每个真滤子都是素的。
+
+全部互补素对是
+$$
+\bigl(\downarrow_L c_{s-1},\ \uparrow_L c_s\bigr),
+\qquad 1\le s<n.
+$$
+确实，一个元素不超过 $c_{s-1}$，当且仅当它没有达到 $c_s$。若 $n=1$，这个指标范围为空，没有素对。若 $j<k$，则 $\uparrow_L c_s$ 含 $c_k$ 而不含 $c_j$ 当且仅当 $j<s\le k$，所以共有 $k-j$ 个。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2　解。** 若 $p\le q$，任何含 $q$ 的下闭集也含 $p$，所以 $F_q\subseteq F_p$。反过来，若 $F_q\subseteq F_p$，则下闭集 $\downarrow_P q$ 因为含 $q$ 而在 $F_q$ 中，于是它也含 $p$，即 $p\le q$。取补集使包含方向反转，因此 $F_q\subseteq F_p$ 等价于 $I_p\subseteq I_q$。
+
+若 $p$ 不是极大元，则存在 $q>p$。由刚证的包含关系和定理 7.5 的单射性，有 $I_p\subsetneq I_q$，且 $I_q$ 是真理想，故 $I_p$ 不极大。
+
+若 $p$ 是极大元，设 $K$ 是任一包含 $I_p$ 的真理想。$K$ 不含顶元 $P$，所以它与主滤子 $\{P\}=\uparrow_{\mathcal D(P)}P$ 不交。由定理 7.7，$K$ 包含在某个素理想中；按定理 7.5，将它写作 $I_q$。现在 $I_p\subseteq K\subseteq I_q$，故 $p\le q$。由 $p$ 的极大性知 $p=q$，从而 $K=I_p$。这证明了 $I_p$ 在真理想中极大。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3　解。** 若 $S=P$，任取 $A\setminus B$ 中的一点即可，因为 $A\nsubseteq B$ 正是说这个差集非空。反过来，固定任意 $p\in P$，取
+$$
+A=\downarrow_P p,\qquad B=\downarrow_P p\setminus\{p\}.
+$$
+$A$ 下闭。若 $y\in B$ 且 $x\le y$，则 $x\le p$；若 $x=p$，就有 $p\le y\le p$，这会推出 $y=p$，与 $y\in B$ 矛盾。因此 $x\in B$，证明了 $B$ 也下闭。
+
+这对下闭集满足 $A\setminus B=\{p\}$，所以能从 $S$ 中找到所需的点，就必须有 $p\in S$。对每个 $p$ 都如此，故 $S=P$。当 $P=\varnothing$ 时并无这样的点需要检查，且唯一的 $S$ 已等于 $P$。按定理 7.5，每个素滤子都是某个 $F_q$；它含 $A$ 而不含 $B$ 当且仅当 $q\in A\setminus B$。因此本题构造的这一对只能用 $F_p$ 来分开。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4　解。** 充要条件是
+$$
+\bigwedge U\nleq\bigvee V.
+$$
+设 $G$ 是素滤子。若 $U\subseteq G$，则由于 $U$ 有限，反复用交封闭性可得 $\bigwedge U\in G$；若 $U$ 为空，则用 $1\in G$。反过来，每个 $u\in U$ 都在 $\bigwedge U$ 上方，所以只要 $\bigwedge U\in G$，上闭性就给出 $U\subseteq G$。
+
+由命题 7.4，$J=L\setminus G$ 是素理想。要求 $G$ 不含 $V$ 中的任何元素，就是要求 $V\subseteq J$。若 $V\subseteq J$，反复用并封闭性得到 $\bigvee V\in J$；若 $V$ 为空，则用 $0\in J$。反过来，$\bigvee V\in J$ 时由下闭性得 $V\subseteq J$。所以所求恰是一个含 $\bigwedge U$ 而不含 $\bigvee V$ 的素滤子，定理 7.7 给出上述条件。
+
+在例题 7.6 中取 $U=\{A,B\}$、$V=\{O\}$。$A$ 和 $B$ 都不小于或等于 $O$，但 $\bigwedge U=A\cap B=O=\bigvee V$。任何同时含 $A,B$ 的滤子都要含它们的交 $O$，因而不可能满足排除 $O$ 的要求。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5　解。** 候选理想至少有 $I$，并且它们都是有限集 $L$ 的子集，所以只有有限多个。取基数最大的一个就得到按包含关系极大的候选。以下论证适用于任意这样的极大元 $M$。因为 $1\in F$ 且 $M\cap F=\varnothing$，所以 $1\notin M$，即 $M$ 为真理想。
+
+由命题 7.2，写 $M=\downarrow_L m$、$F=\uparrow_L f$。对任意 $x\in L$，$\downarrow_L(m\vee x)$ 是同时包含 $M$ 和 $x$ 的最小理想：它本身是理想且包含二者，而任何包含 $M$ 和 $x$ 的理想都必须含 $m\vee x$，进而含其下方的所有元素。
+
+若 $x\notin M$，则 $\downarrow_L(m\vee x)$ 严格包含 $M$。它仍包含 $I$，所以按 $M$ 的极大性，它必与 $F$ 相交。交集中任一元素都在 $f$ 上方、在 $m\vee x$ 下方，于是 $f\le m\vee x$。若 $y\notin M$，同样得到 $f\le m\vee y$。由交的最大下界性质和分配律，
+$$
+f\le (m\vee x)\wedge(m\vee y)=m\vee(x\wedge y).
+$$
+如果还有 $x\wedge y\in M$，则 $x\wedge y\le m$，右端等于 $m$。这样 $f\le m$，所以 $f\in M\cap F$，矛盾。因此 $x\wedge y$ 在 $M$ 中时，$x,y$ 至少有一项在 $M$ 中。按定义 7.3，$M$ 是素理想。
+
+</div>

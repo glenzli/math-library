@@ -29,6 +29,11 @@
       "title": "第三章　一次扰动在自回归序列里能留下多久"
     },
     {
+      "id": "ma1-invertibility-covariance",
+      "file": "04_ma1_invertibility_covariance.md",
+      "title": "第四章　相同的 MA(1) 协方差能来自两套参数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

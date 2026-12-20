@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "nonparametric-statistics",
+  "title": "非参数统计",
+  "description": "非参数统计的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-nonparametric-statistics",
+      "file": "01_introduction_to_nonparametric_statistics.md",
+      "title": "第一章　非参数统计的对象与第一个例子"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -912,3 +912,106 @@ $$
 它恰好等于前面得到的逐点极限。这里只比较特征函数，不使用它们的连续性定理来推出依分布收敛。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 题解。** 令 $B_j$ 表示第 $j$ 次试验的正面指示变量，令 $X_j=2B_j-1$。各 $X_j$ 相互独立，并以相同的概率取 $-1$ 和 $1$，所以对实数 $s$，
+$$
+\varphi_{X_j}(s)=\frac{e^{-is}+e^{is}}2=\cos s.
+$$
+由于 $Z_n=n^{-1/2}\sum_{j=1}^n X_j$，用独立变量和的特征函数乘积公式得到
+$$
+\varphi_{Z_n}(t)=\left(\cos\frac{t}{\sqrt n}\right)^n.
+$$
+把引理 10.3 的二次展开分别用于 $s$ 和 $-s$，取平均后，一次项相消，得到
+$$
+\left|\cos s-1+\frac{s^2}{2}\right|\le\frac{|s|^3}{6}.
+$$
+取 $s=t/\sqrt n$，可知对每个固定的 $t$，
+$$
+\left|n\left(\cos\frac{t}{\sqrt n}-1\right)+\frac{t^2}{2}\right|
+\le\frac{|t|^3}{6\sqrt n}\longrightarrow0.
+$$
+引理 10.5 给出 $\varphi_{Z_n}(t)\to e^{-t^2/2}$。这个极限在零处连续，且由命题 10.4 可知它是标准正态的特征函数。应用定理 10.2 的第二个方向即得结论。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 题解。** 由二项分布的概率公式，
+$$
+\Pr(S_n\ge k_n)=
+\sum_{k=k_n}^n\binom nk\left(\frac14\right)^k
+\left(\frac34\right)^{n-k}.
+$$
+记 $\sigma_n=\sqrt{3n}/4$，$Z_n=(S_n-n/4)/\sigma_n$。由于 $S_n$ 取整数，事件 $S_n\ge k_n$ 的补集是 $S_n\le k_n-1$，所以所求概率等于 $1-F_{Z_n}(b_n)$，其中
+$$
+b_n=\frac{k_n-1-n/4}{\sigma_n}.
+$$
+由上取整的定义，$1-1/\sigma_n\le b_n<1$，所以 $b_n\to1$。定理 10.6 直接给出的是固定阈值处的收敛。为处理移动阈值，取任意 $\varepsilon>0$。当 $n$ 足够大时，利用分布函数的单调性得到
+$$
+F_{Z_n}(1-\varepsilon)\le F_{Z_n}(b_n)\le F_{Z_n}(1+\varepsilon).
+$$
+左右两边由定理 10.6 分别趋于 $\Phi(1-\varepsilon)$ 和 $\Phi(1+\varepsilon)$。再令 $\varepsilon\downarrow0$，由 $\Phi$ 的连续性得 $F_{Z_n}(b_n)\to\Phi(1)$。故所求极限为 $1-\Phi(1)$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 题解。** $U_n$ 的密度在 $[-n,n]$ 上等于 $1/(2n)$，在区间外等于零。对 $t\ne0$，
+$$
+\varphi_{U_n}(t)=\frac1{2n}\int_{-n}^{n}e^{itx}\,dx
+=\frac{\sin(nt)}{nt}.
+$$
+在 $t=0$ 处，$\varphi_{U_n}(0)=1$。当 $t\ne0$ 固定时，$|\sin(nt)/(nt)|\le1/(n|t|)\to0$。所以逐点极限在零处等于 $1$，在其他各点等于 $0$，不在零处连续。
+
+由第九章命题 9.3，任意实值随机变量的特征函数连续，不需要矩条件。若 $U_n\xrightarrow{d}Y$，定理 10.2 的第一个方向要求逐点极限等于 $\varphi_Y$，这与已经算出的不连续极限矛盾。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 题解。** 记 $q_n=1-p_n$，$\sigma_n=\sqrt{np_nq_n}$，并将题中的标准化变量记为 $Z_n$。对每个 $n$，可用 $n$ 个相互独立、成功概率为 $p_n$ 的 Bernoulli 变量之和来计算 $S_n$ 的分布。取这一组中的一个变量 $B_n$。它满足
+$$
+\mathbb E(B_n-p_n)=0,\qquad
+\mathbb E[(B_n-p_n)^2]=p_nq_n,\qquad
+\mathbb E|B_n-p_n|^3\le p_nq_n,
+$$
+最后一个不等式来自 $|B_n-p_n|\le1$。
+
+固定 $t\in\mathbb R$，设 $s_n=t/\sigma_n$。由组内独立性，$\varphi_{Z_n}(t)=a_n(t)^n$，其中 $a_n(t)=\mathbb E[e^{is_n(B_n-p_n)}]$。按引理 10.3 展开，
+$$
+a_n(t)=1-\frac{s_n^2p_nq_n}{2}+r_n(t)
+=1-\frac{t^2}{2n}+r_n(t),\qquad
+n|r_n(t)|\le\frac{|t|^3}{6\sigma_n}.
+$$
+题设保证 $\sigma_n\to\infty$，所以 $n(a_n(t)-1)\to-t^2/2$。由引理 10.5，$\varphi_{Z_n}(t)\to e^{-t^2/2}$。极限在零处连续，由命题 10.4 和定理 10.2，得到标准正态极限。
+
+当 $p_n=n^{-1/2}$ 时，虽然 $p_n\to0$，但 $np_n(1-p_n)=\sqrt n-1\to\infty$，所以结论仍然成立。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 题解。** 计数的均值为 $\mathbb E S_n=1/n$。由于 $S_n$ 非负且在 $\{S_n\ge1\}$ 上至少为 $1$，有 $\Pr(S_n\ge1)\le1/n$。在 $\{S_n=0\}$ 上，
+$$
+Z_n=-\frac{1}{\sqrt{n(1-n^{-2})}},
+$$
+这个值趋于零。故对任意 $\varepsilon>0$，当 $n$ 足够大时，
+$$
+\Pr(|Z_n|>\varepsilon)\le\Pr(S_n\ge1)\le\frac1n.
+$$
+这就证明了 $Z_n$ 依概率收敛到零。
+
+由第八章命题 8.9，依概率收敛在同一概率空间上蕴含依分布收敛，所以 $Z_n$ 也依分布收敛到常数零。
+
+依分布收敛不要求方差收敛。本题中，$\mathbb E Z_n=0$ 且 $\mathbb E Z_n^2=1$，但在概率趋于一的事件 $\{S_n=0\}$ 上，二阶矩的贡献只有
+$$
+\mathbb E\!\left[Z_n^2\mathbf 1_{\{S_n=0\}}\right]
+=\frac{\Pr(S_n=0)}{n(1-n^{-2})}\longrightarrow0.
+$$
+几乎全部二阶矩来自越来越少见的事件 $\{S_n\ge1\}$。这些事件的概率趋于零，却仍能维持标准化变量的方差为一。
+
+</div>

@@ -361,3 +361,105 @@ $$
 取 $N=0$，尾和是 $a_0(\beta-1)=1$。加上 $|a_0(\beta)|=1$，整个系数列的绝对值之和为 $2$。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 令 $\lambda=1+i\sqrt3=2e^{i\pi/3}$，则分母是 $(1-\lambda z)(1-\bar\lambda z)$。通分可核对
+$$
+\frac{1}{(1-\lambda z)(1-\bar\lambda z)}
+=\frac{1}{\lambda-\bar\lambda}
+\left(\frac{\lambda}{1-\lambda z}-\frac{\bar\lambda}{1-\bar\lambda z}\right).
+$$
+由命题 5.2，
+$$
+u_n=\frac{\lambda^{n+1}-\bar\lambda^{\,n+1}}{\lambda-\bar\lambda}
+=2^n\frac{\sin((n+1)\pi/3)}{\sin(\pi/3)}.
+$$
+所以归一化系数按 $1,1,0,-1,-1,0$ 循环，$6$ 是一个周期。若有小于 $6$ 的正周期 $p$，下标 $p$ 处的归一化系数必须与下标 $0$ 处同为 $1$，只可能有 $p=1$。但下标 $1$ 和 $2$ 处的值不同，因此最小正周期是 $6$。零项正好对应 $n\equiv 2\pmod 3$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** $1/2$ 是简单极点，$\pm i/2$ 是二阶极点。每个极点只出现在一个加数中，另一个加数在该点解析，所以这些阶数不因相加而改变。三个极点的模都是 $1/2$，故 $R=1/2$、$M=2$。例如在 $\rho=i/2$ 处，$1-z/\rho=1+2iz$。由命题 5.2 中最高阶系数的极限公式，利用 $(1+4z^2)^2=(1+2iz)^2(1-2iz)^2$，得到
+$$
+A_{i/2,2}=\frac{1}{(1-2i\cdot i/2)^2}=\frac14.
+$$
+共轭极点的最高阶系数也是 $1/4$，所以命题 5.3 给出
+$$
+H_n=\frac14e^{-in\pi/2}+\frac14e^{in\pi/2}
+=\frac12\cos(n\pi/2).
+$$
+
+在命题 5.2 的取系数公式所用的二项式展开中取 $k=2$、$u=-4z^2$，可见第一个加数只有偶次项，且 $[z^{2j}](1+4z^2)^{-2}=(j+1)(-4)^j$。加上第二个加数，得到
+$$
+v_{2j}=2^{2j}\bigl(1+(j+1)(-1)^j\bigr),
+\qquad v_{2j+1}=2^{2j+1}.
+$$
+因此，奇数项上不只是二阶极点的最高阶贡献抵消，第一个加数的整个贡献都为零。但剩下的简单极点 $1/2$ 仍在同一圆上，给出的指数因子仍是 $2^n$。消失的是最高阶贡献所带的 $n$ 因子，不是指数尺度。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 由几何级数和例题 5.7，生成函数为
+$$
+\sum_{n\ge 0}b_nz^n
+=\frac{1}{1-5z}+\frac{1-3z}{1-6z+25z^2}.
+$$
+例题 5.7 中的整数递推说明 $a_n$ 是整数，且 $a_n=5^n\cos(n\theta)\ge -5^n$。所以 $b_n$ 是非负整数。
+
+固定 $p,r$ 后，
+$$
+\frac{b_{pj+r}}{5^{pj+r}}=1+\cos(jp\theta+r\theta).
+$$
+由于 $\theta/(2\pi)$ 无理，$p\theta/(2\pi)$ 也无理。引理 5.6 表明，任取下标的一个尾段，$e^{ijp\theta}$ 都会进入单位圆上的任意开弧。乘固定因子 $e^{ir\theta}$ 只把所有点旋转同一个角度，不改变这一性质。因而余弦可以在任意晚的下标任意接近 $1$ 或 $-1$。所求上极限为 $2$，下极限为 $0$。即使系数都是非负整数，也不能把这些振荡归入一个有限的余数类轮换。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 令 $x_n=\cos(n\theta)$。由倍角公式，
+$$
+w_n=1+x_n-2x_n^2=\frac98-2\left(x_n-\frac14\right)^2.
+$$
+在区间 $[-1,1]$ 上，这个二次式在 $x=1/4$ 处取得最大值 $9/8$。区间内离 $1/4$ 最远的是 $-1$，所以最小值在 $x=-1$ 处取得，为 $-2$。由例题 5.7 用引理 5.6 得到的稠密性，$x_n$ 在任意尾段中都能任意接近 $1/4$ 和 $-1$。二次式连续，故
+$$
+\limsup_{n\to\infty}w_n=\frac98,\qquad
+\liminf_{n\to\infty}w_n=-2.
+$$
+两个贡献的相位不能独立选择。例如，当 $\cos(n\theta)$ 接近自己的上界 $1$ 时，$\cos(2n\theta)=2x_n^2-1$ 也接近 $1$，于是第二个贡献 $-\cos(2n\theta)$ 接近的是下界，而非上界。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 对 $\rho\in D_M$，令
+$$
+u_\rho=R/\rho,\qquad c_\rho=\frac{A_{\rho,M}}{(M-1)!}.
+$$
+这些 $u_\rho$ 两两不同且模为 $1$，而命题 5.2 保证 $c_\rho\ne 0$。由命题 5.3，$s_n=H_n+O(n^{-1})$，其中 $H_n=\sum_{\rho\in D_M}c_\rho u_\rho^n$。
+
+若每个 $(\rho/R)^p=1$，则每个 $u_\rho^p=1$，所以 $H_{n+p}=H_n$。在任一余数类上，$H_n$ 固定不变，而误差趋于零，故 $s_n$ 有有限极限。
+
+反过来，若 $s_n$ 在每个余数类上都有有限极限，则 $s_{n+p}-s_n$ 在每个余数类上都趋于零。余数类只有有限多个，因此这个差沿全体正整数也趋于零。由命题 5.3 的误差估计，
+$$
+d_n:=H_{n+p}-H_n
+=\sum_{\rho\in D_M}c_\rho(u_\rho^p-1)u_\rho^n
+\longrightarrow 0.
+$$
+固定 $\sigma\in D_M$，考察
+$$
+\frac1N\sum_{n=0}^{N-1}d_n\,\bar u_\sigma^{\,n}.
+$$
+这个平均趋于零：任给正的误差阈值，充分靠后的 $|d_n|$ 都小于该阈值，而前面有限项除以 $N$ 后趋于零。另一方面，把 $d_n$ 的有限和代入。$\rho=\sigma$ 的一项在平均中恰好留下 $c_\sigma(u_\sigma^p-1)$；若 $\rho\ne\sigma$，则 $u_\rho\bar u_\sigma\ne 1$，几何求和给出
+$$
+\left|\frac1N\sum_{n=0}^{N-1}(u_\rho\bar u_\sigma)^n\right|
+\le \frac{2}{N|1-u_\rho\bar u_\sigma|}
+\longrightarrow 0.
+$$
+所以 $c_\sigma(u_\sigma^p-1)=0$。由于 $c_\sigma\ne 0$，必有 $u_\sigma^p=1$，即 $(\sigma/R)^p=1$。$\sigma$ 是任取的，必要性得证。
+
+</div>

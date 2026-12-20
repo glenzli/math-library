@@ -34,6 +34,11 @@
       "title": "第四章　同一条周期轨道能否用一个角度走完整圈"
     },
     {
+      "id": "cotangent-lifts-canonical-form",
+      "file": "05_cotangent_lifts_canonical_form.md",
+      "title": "第五章　余切提升与典范一形式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

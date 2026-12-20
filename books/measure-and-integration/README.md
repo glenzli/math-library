@@ -14,6 +14,7 @@
 6. [Fatou 引理与支配收敛](06_fatou_and_dominated_convergence.md)
 7. [积测度与 Tonelli 定理的有限矩形入口](07_product_measures_and_tonelli.md)
 8. [可积函数的 Fubini 定理](08_fubini_for_integrable_functions.md)
+9. [乘积空间零集与几乎处处截面](09_product_measure_null_sections.md)
 
 [习题解答](SOLUTIONS.md)
 

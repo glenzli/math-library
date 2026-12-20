@@ -9,7 +9,7 @@ import {
   HEIGHT,
   probePixel,
 } from "./model.js";
-import { sceneSample } from "./scene.js";
+import { sceneSample, windowSamples } from "./scene.js";
 import { grayPng } from "./raster.js";
 import { inflateSync } from "node:zlib";
 import { pipeline } from "../ei-monitor/model.js";
@@ -201,6 +201,20 @@ function decodedPng(bytes) {
   }
   return { width, height, pixels };
 }
+
+test("window presets reveal two shades in the displayed PNG by changing only the highlight curve", () => {
+  const hard = spec.presets.find((p) => p.label === "亮窗只在监看变白").values;
+  const soft = spec.presets.find((p) => p.label === "用肩部保留层次").values;
+  assert.deepEqual(soft, { ...hard, mapping: 1 });
+  assert.deepEqual(windowSamples.map(([x, y]) => sceneEV(x, y)), [4.2, 4.7]);
+  const display = (preset) => {
+    const { monitor } = captureScene(preset);
+    const { pixels } = decodedPng(grayPng(monitor, WIDTH, HEIGHT));
+    return windowSamples.map(([x, y]) => pixels[y * WIDTH + x]);
+  };
+  assert.deepEqual(display(hard), [255, 255]);
+  assert.deepEqual(display(soft), [243, 252]);
+});
 
 test("lossless scene raster keeps dimensions, display gamma, clamping and every sample", () => {
   const values = [-1, 0, 0.18, 0.5, 1, 2];

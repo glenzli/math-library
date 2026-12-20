@@ -11,6 +11,7 @@
 3. [图的一段边界固定后内部怎样达到平衡](03_dirichlet_boundary_energy.md)
 4. [图上哪条边删掉，会让电流改道？](04_resistor_effective_transient.md)
 5. [来回走一趟的平均步数为何由有效电阻决定](05_effective_resistance_commute_time.md)
+6. [图热方程的最大值原理](06_graph_heat_maximum_principle.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -35,6 +35,60 @@ Curio 收录我感兴趣、愿意长期研究，并与 AI 一起认真写成的�
 
 这五本与《范畴论》《凝聚数学讲义》之间的先修关系、证明范围与后续缺口见[系列写作与闭包方案](books/MATHEMATICS_FOUNDATIONS_PLAN.md)。
 
+### 数学教材扩展（阶段稿）
+
+新增教材由本科起点逐步扩展至研究生基础与近年研究。当前可读章节和答案见各册目录。全书系 [总纲](books/MODERN_MATHEMATICS_MASTER_PLAN.md)、[学科覆盖记录](books/MSC2020_COVERAGE_MATRIX.md) 和[写作进度](books/MATHEMATICS_EXPANSION_PROGRESS.md)随正文更新。
+
+- [数学分析](books/mathematical-analysis/README.md)
+- [线性代数](books/linear-algebra/README.md)
+- [概率论与数理统计](books/probability-and-statistics/README.md)
+- [组合数学与图论](books/combinatorics-and-graph-theory/README.md)
+- [微分方程与科学计算](books/differential-equations-and-computation/README.md)
+- [微分流形与黎曼几何](books/differential-geometry/README.md)
+- [交换代数与代数几何](books/commutative-algebra-and-algebraic-geometry/README.md)
+- [优化与变分方法](books/optimization-and-variational-methods/README.md)
+- [形式化数学与可检查证明](books/formal-mathematics/README.md)
+- [Langlands 纲领入门](books/langlands-program/README.md)
+- [测度与积分](books/measure-and-integration/README.md)
+- [复分析](books/complex-analysis/README.md)
+- [数学逻辑与集合论](books/logic-and-set-theory/README.md)
+- [数值分析与误差理论](books/numerical-analysis/README.md)
+- [经典数论](books/classical-number-theory/README.md)
+- [经典力学的数学基础](books/classical-mechanics/README.md)
+- [泛函分析](books/functional-analysis/README.md)
+- [动力系统与遍历理论](books/dynamical-systems/README.md)
+- [信息论的数学基础](books/information-theory/README.md)
+- [序理论与格](books/ordered-sets-and-lattices/README.md)
+- [李群与李代数](books/lie-groups-and-algebras/README.md)
+- [偏微分方程](books/partial-differential-equations/README.md)
+- [Fourier 分析与调和分析](books/fourier-and-harmonic-analysis/README.md)
+- [凸几何与离散几何](books/convex-and-discrete-geometry/README.md)
+- [通用代数](books/universal-algebra/README.md)
+- [逼近论](books/approximation-theory/README.md)
+- [特殊函数](books/special-functions/README.md)
+- [控制理论的数学基础](books/mathematical-control/README.md)
+- [K 理论](books/k-theory/README.md)
+- [仿射与射影几何](books/affine-and-projective-geometry/README.md)
+- [量子理论的数学基础](books/mathematics-of-quantum-theory/README.md)
+- [博弈论的数学基础](books/mathematical-game-theory/README.md)
+- [多复变函数与复几何入门](books/several-complex-variables/README.md)
+- [积分变换与积分方程](books/integral-transforms-and-equations/README.md)
+- [流体力学的数学基础](books/mathematical-fluid-dynamics/README.md)
+- [统计力学的数学基础](books/mathematical-statistical-mechanics/README.md)
+- [差分方程与泛函方程](books/difference-and-functional-equations/README.md)
+- [计算机科学的数学基础](books/mathematical-computer-science/README.md)
+- [弹性与连续固体力学的数学基础](books/mathematical-elasticity/README.md)
+- [数学光学与波动](books/mathematical-optics/README.md)
+- [热力学的数学基础](books/mathematical-thermodynamics/README.md)
+- [相对论的几何基础](books/mathematical-relativity/README.md)
+- [运筹学的数学基础](books/mathematical-operations-research/README.md)
+- [生命科学的数学模型](books/mathematical-biology/README.md)
+- [结合代数](books/associative-algebras/README.md)
+- [天体力学的数学基础](books/mathematical-celestial-mechanics/README.md)
+- [地球系统的数学模型](books/mathematical-geophysical-models/README.md)
+- [数学教学、学习与证明](books/mathematics-teaching-and-proof/README.md)
+
+
 ## 阅读与修订
 
 从各书的 README 进入目录，或用各书的 `book.json` 在 Markdown Book 中阅读。参考资料、

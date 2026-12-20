@@ -3,7 +3,7 @@
   "formatVersion": 1,
   "id": "photographic-imaging-science",
   "title": "摄影成像科学",
-  "description": "从光子、曝光和CMOS读出，到噪声、颜色、RAW与整套镜头成像。序章及18章正文配有可恢复参数的实验、光路回放和静态图，涵盖常见镜组、眩光、数字稳像与呼吸补偿、尺寸减重、增距和近摄附件及对焦驱动。计算保留已知输入与独立对照，练习均附答案。",
+  "description": "本书讨论现代相机和镜头怎样形成图像，以及哪些因素会影响成像质量。",
   "author": "Glen Li, GPT 6 Astra, GPT 6.1 Sol, and GPT 6.2 Sol",
   "language": "zh-CN",
   "license": {
@@ -11,11 +11,6 @@
     "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
   },
   "chapters": [
-    {
-      "title": "序章：从一次曝光开始",
-      "file": "00_preface_scope_and_measurement.md",
-      "id": "preface"
-    },
     {
       "title": "第一章：辐射度学、光圈与曝光量",
       "file": "01_radiometry_aperture_and_exposure.md",
@@ -341,6 +336,10 @@
       "entry": "interactives/signal-chain/index.js",
       "props": {}
     },
+    "exposure-and-gain": {
+      "entry": "interactives/exposure-and-gain/index.js",
+      "props": {}
+    },
     "absorption": {
       "entry": "interactives/absorption/index.js",
       "props": {}
@@ -489,122 +488,5 @@
   "source": {
     "repository": "https://github.com/glenzli/curio",
     "path": "books/photographic-imaging-science"
-  },
-  "locales": {
-    "en": {
-      "label": "English",
-      "title": "Photographic Imaging Science",
-      "description": "A textbook on how cameras turn light into images, from radiometry and CMOS readout to noise, color, RAW, and lens design. Eighteen chapters pair derivations and worked examples with interactive experiments, ray diagrams, and reference results.",
-      "cover": {
-        "src": "locales/en/cover.png",
-        "alt": "Lens cross-section, light rays, and a CMOS sensor"
-      },
-      "chapters": {
-        "preface": {
-          "file": "locales/en/00_preface_scope_and_measurement.md",
-          "title": "Preface. From Exposure to Image"
-        },
-        "radiometry": {
-          "file": "locales/en/01_radiometry_aperture_and_exposure.md",
-          "title": "Chapter 1. Radiometry, Aperture, and Exposure"
-        },
-        "photons": {
-          "file": "locales/en/02_photons_silicon_and_pixels.md",
-          "title": "Chapter 2. From Photons to Electrons in Silicon Pixels"
-        },
-        "cmos": {
-          "file": "locales/en/03_cmos_pixels_readout_and_adc.md",
-          "title": "Chapter 3. CMOS Pixels, the Readout Chain, and Analog-to-Digital Conversion"
-        },
-        "noise": {
-          "file": "locales/en/04_noise_snr_full_well_and_dynamic_range.md",
-          "title": "Chapter 4. Noise, SNR, Full Well, and Dynamic Range"
-        },
-        "iso": {
-          "file": "locales/en/05_iso_exposure_index_and_gain.md",
-          "title": "Chapter 5. ISO, Exposure Index, Gain, and Dual Native ISO"
-        },
-        "sensor-architectures": {
-          "file": "locales/en/06_shutters_bsi_stacking_and_curved_sensors.md",
-          "title": "Chapter 6. Rolling and Global Shutters, Backside Illumination, Stacking, and Curved Sensors"
-        },
-        "color-sampling": {
-          "file": "locales/en/07_color_filter_sampling_and_demosaicing.md",
-          "title": "Chapter 7. Color Filter Arrays, Sampling, Demosaicing, and Color Matrices"
-        },
-        "hdr": {
-          "file": "locales/en/08_computational_exposure_and_hdr.md",
-          "title": "Chapter 8. Exposure Bracketing, Multiframe Noise Reduction, and Modern HDR Fusion"
-        },
-        "transfer-curves": {
-          "file": "locales/en/09_gamma_log_exposure_index_and_display.md",
-          "title": "Chapter 9. Gamma, Log, Exposure Index, and Display Transforms"
-        },
-        "raw": {
-          "file": "locales/en/10_still_raw_video_raw_and_compression.md",
-          "title": "Chapter 10. Still RAW, Video RAW, Compression, and Metadata"
-        },
-        "geometrical-optics": {
-          "file": "locales/en/11_geometrical_optics_and_paraxial_systems.md",
-          "title": "Chapter 11. Geometrical Optics, Paraxial Matrices, and Basic Lens Parameters"
-        },
-        "diffraction": {
-          "file": "locales/en/12_diffraction_psf_otf_mtf_and_sampling.md",
-          "title": "Chapter 12. Diffraction, PSF, OTF, MTF, and Sampling"
-        },
-        "aberrations": {
-          "file": "locales/en/13_aberrations_and_field_behavior.md",
-          "title": "Chapter 13. Spherical Aberration, Coma, Astigmatism, Field Curvature, Distortion, and Chromatic Aberration"
-        },
-        "optical-materials": {
-          "file": "locales/en/14_optical_materials_glass_resin_and_fluorite.md",
-          "title": "Chapter 14. Glass, Resin, Fluorite, and Low-Dispersion Materials"
-        },
-        "optical-elements": {
-          "file": "locales/en/15_aspheres_fresnel_diffractive_optics_and_coatings.md",
-          "title": "Chapter 15. Aspheres, Fresnel Lenses, PF and DO Elements, and Coatings"
-        },
-        "lens-architectures": {
-          "file": "locales/en/16_lens_architectures_focus_zoom_and_stabilization.md",
-          "title": "Chapter 16. Lens Architectures, Focus, Zoom, Stabilization, and Telecentricity"
-        },
-        "system-testing": {
-          "file": "locales/en/17_lens_testing_and_system_analysis.md",
-          "title": "Chapter 17. Reading MTF Charts, Testing Lenses, and Analyzing Imaging Systems"
-        },
-        "lens-engineering": {
-          "file": "locales/en/18_lens_size_accessories_and_focus_drives.md",
-          "title": "Chapter 18. Lens Size, Close-Up Accessories, and Focus Drives"
-        },
-        "appendix-a": {
-          "file": "locales/en/A_probability_fourier_and_units.md",
-          "title": "Appendix A. Probability, Fourier Transforms, and Units"
-        },
-        "appendix-b": {
-          "file": "locales/en/B_calculation_reference.md",
-          "title": "Appendix B. Calculation Reference"
-        },
-        "notation": {
-          "file": "locales/en/NOTATION.md",
-          "title": "Notation and Conventions"
-        },
-        "solutions": {
-          "file": "locales/en/SOLUTIONS.md",
-          "title": "Solutions to the Exercises"
-        },
-        "terms": {
-          "file": "locales/en/TERM_INDEX.md",
-          "title": "Glossary"
-        },
-        "sources": {
-          "file": "locales/en/SOURCES.md",
-          "title": "Sources"
-        },
-        "source-notes": {
-          "file": "locales/en/CHAPTER_SOURCE_NOTES.md",
-          "title": "Source Notes by Chapter"
-        }
-      }
-    }
   }
 }

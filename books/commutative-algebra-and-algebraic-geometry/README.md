@@ -14,6 +14,7 @@
 6. [概形粘合与射影直线](06_gluing_schemes_and_projective_line.md)
 7. [闭子概形与幂零结构](07_closed_subschemes_and_nilpotent_structure.md)
 8. [整元与仿射有限态射](08_finite_morphisms_and_integral_elements.md)
+9. [整扩张的躺在上方定理](09_lying_over_for_integral_extensions.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

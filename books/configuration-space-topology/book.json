@@ -34,6 +34,11 @@
       "title": "第四章　固定两点以后，第三点还能怎样来回绕"
     },
     {
+      "id": "two-plane-points-braid",
+      "file": "05_two_plane_points_braid.md",
+      "title": "第五章　平面双点构型与半扭转"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

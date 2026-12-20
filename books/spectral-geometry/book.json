@@ -34,6 +34,16 @@
       "title": "第四章　方形鼓上两种等频振型叠加，零线会变成什么"
     },
     {
+      "id": "dirichlet-neumann-rectangle-comparison",
+      "file": "05_dirichlet_neumann_rectangle_comparison.md",
+      "title": "第五章　同一矩形的两种谱边界"
+    },
+    {
+      "id": "spectral-scaling-on-domains",
+      "file": "06_spectral_scaling_on_domains.md",
+      "title": "第六章　缩放区域后谱怎样变化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

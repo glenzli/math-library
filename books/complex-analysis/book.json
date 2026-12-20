@@ -49,6 +49,16 @@
       "title": "第七章　环域上的 Laurent 展开"
     },
     {
+      "id": "residue-theorem-and-contour-examples",
+      "file": "08_residue_theorem_and_contour_examples.md",
+      "title": "第八章　留数定理与围道积分"
+    },
+    {
+      "id": "rouche-and-zero-counting",
+      "file": "09_rouche_and_zero_counting.md",
+      "title": "第九章　辐角原理与 Rouché 定理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

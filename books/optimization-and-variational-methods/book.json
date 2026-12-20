@@ -59,6 +59,11 @@
       "title": "第九章　近端映射与牢固非扩张性"
     },
     {
+      "id": "projected-gradient-convergence",
+      "file": "10_projected_gradient_convergence.md",
+      "title": "第十章　投影梯度下降的收敛界"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

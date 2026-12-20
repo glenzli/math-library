@@ -227,3 +227,259 @@ $$
 若只有一个状态 $x$，则 $\log n=0$，而唯一的概率分布熵为零，平均能量为 $E(x)$。因此括号内对每个 $\beta>0$ 都等于 $E(x)$，不必取极限。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 由商法则与命题 1.3，
+$$
+p_{\beta,E}'(s)=\left(-E(s)-\frac{Z_E'}{Z_E}\right)p_{\beta,E}(s)
+=(U_E-E(s))p_{\beta,E}(s).
+$$
+对方差的有限和求导。平方项的导数贡献为 $-2U_E'\sum_s(E(s)-U_E)p_{\beta,E}(s)=0$，因为该和是中心化后的均值。其余项代入上式，就得到所求的负三阶中心矩。指定的三个状态在 $\beta=0$ 等概率，能量的均值为 $4\varepsilon/3$，偏差为 $-4\varepsilon/3,-\varepsilon/3,5\varepsilon/3$。代入得到 $V_E'(0)=-20\varepsilon^3/27$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 对每个 $s\in S$，相同的概率给出 $e^{-\beta_0 H(s)}/Z_H=e^{-\beta_0 E(s)}/Z_E$，其中两个配分函数都在 $\beta_0$ 处取值。取自然对数得
+$$
+H(s)-E(s)=\frac{\log Z_E(\beta_0)-\log Z_H(\beta_0)}{\beta_0}.
+$$
+右端与状态无关。反过来，若 $H-E$ 是常数，命题 3.2 的概率不变结论适用。当 $\beta_0=0$，所有状态都等概率；例如取两张能量表 $(0,1)$、$(0,2)$，概率相同，但差 $(0,1)$ 不是常数。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 对每个固定 $x>0$，$q(x)=r/(r+e^x)$ 随 $r$ 严格增大，所以 $H_{r_2}(x)>H_{r_1}(x)$。在 $H_{r_1}$ 的零点处，$H_{r_2}$ 仍为正。由定理 3.5 的严格递减性，新的零点必须更大。固定 $\Delta$ 时 $T_*=\Delta/(k_{\mathrm B}x_*)$，因此峰温降低。在峰值方程中解出 $q(x_*)=\tfrac12-1/x_*$，代入热容公式得到
+$$
+\frac{C_E(T_*)}{k_{\mathrm B}}=x_*^2q(x_*)(1-q(x_*))=\frac{x_*^2}{4}-1.
+$$
+这随正的 $x_*$ 严格增大，所以峰高度升高。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 指数权重变为 $e^{-\beta a}e^{-(c\beta)E(s)}$，公共因子约掉，故 $p_{\beta,\widehat E}=p_{c\beta,E}$。在这个分布下，均值与方差分别为
+$$
+U_{\widehat E}(\beta)=a+cU_E(c\beta),\qquad
+V_{\widehat E}(\beta)=c^2V_E(c\beta).
+$$
+代入命题 3.4 得
+$$
+C_{\widehat E}(T)=k_{\mathrm B}\beta^2c^2V_E(c\beta)
+=k_{\mathrm B}(c\beta)^2V_E(c\beta)=C_E(T/c),
+$$
+最后一步用到 $c/(k_{\mathrm B}T)=1/(k_{\mathrm B}(T/c))$。乘法尺度改变峰所在的温度，不改变峰的高度。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 命题 3.4 给出 $T^2 C_E(T)=V_E(\beta)/k_{\mathrm B}$，且 $\varepsilon/(k_{\mathrm B}T)=\beta\varepsilon$。最低能级有一个状态，第一激发能级有两个状态，能隙为 $\varepsilon$。因此练习 1.5 给出第一个极限 $2\varepsilon^2/k_{\mathrm B}$；其中的因子 $2$ 是第一激发能级与最低能级的简并度之比。
+
+高温极限下四个状态等概率，均值为 $\varepsilon/4$，二阶矩为 $5\varepsilon^2/4$。方差为 $5\varepsilon^2/4-(\varepsilon/4)^2=19\varepsilon^2/16$，故第二个极限是 $19\varepsilon^2/(16k_{\mathrm B})$。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解**
+
+因为 $\Delta>0$ 且 $a=0$，事件 $H_5=k\Delta$ 等于事件 $K_5=k$。由命题 4.2，$p=1/(1+2)=1/3$。记 $b_k=P_5(K_5=k)$。用命题 4.3 的二项公式，对 $0\le k\le 4$ 有
+$$
+\frac{b_{k+1}}{b_k}
+=\frac{5-k}{k+1}\frac{p}{1-p}
+=\frac{5-k}{2(k+1)}.
+$$
+这个比值在 $k=0$ 时大于 $1$，在 $k=1$ 时等于 $1$，在 $k\ge 2$ 时小于 $1$。所以概率最大的能量有两档，对应 $k=1$ 和 $k=2$。
+
+单个含 $k$ 个状态 $1$ 的构型，其未归一化权重是 $e^{-\beta k\Delta}=2^{-k}$，随 $k$ 严格递减。因此唯一概率最大的单个构型是五个坐标全为 $0$ 的构型。比较能量档时，要把该档的 $\binom{5}{k}$ 个构型的概率相加；比较单个构型时没有这个倍数。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解**
+
+由于 $-\beta H_N(x)+sK_N(x)=-\beta Na+\sum_i(s-\beta\Delta)x_i$，逐坐标求和给出
+$$
+Z_N(\beta,s)=e^{-\beta Na}(1+e^{s-\beta\Delta})^N,\qquad
+p_s=\frac{e^{s-\beta\Delta}}{1+e^{s-\beta\Delta}}.
+$$
+与命题 4.2 一样，归一化权重是单坐标权重的乘积，故各坐标相互独立，取 $1$ 的概率是 $p_s$。
+
+可对有限和逐项求导，而 $Z_N>0$。先对 $s$ 求导，得到 $\partial_s\log Z_N=\mathbb E_{\beta,s}K_N$。再用商法则对 $\beta$ 求导：
+$$
+-\partial_\beta\mathbb E_{\beta,s}K_N
+=\mathbb E_{\beta,s}(H_N K_N)-
+   (\mathbb E_{\beta,s}H_N)(\mathbb E_{\beta,s}K_N).
+$$
+这正是所求协方差。由 $H_N=Na+\Delta K_N$，协方差等于 $\Delta\operatorname{Var}_{\beta,s}(K_N)=N\Delta p_s(1-p_s)$；这也可从 $\partial_s\log Z_N=Np_s$ 与 $\partial_\beta p_s=-\Delta p_s(1-p_s)$ 直接验算。由于 $0<p_s<1$，它只在 $\Delta=0$ 时为零。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解**
+
+此时 $\beta\Delta=\log 2$，所以 $p=1/3$。命题 4.3 中的 $u=3(1/3)=1$，$v=9(1/3)(2/3)=2$。由命题 4.4，
+$$
+P_N(|U_N-1|\ge 1/5)\le \frac{2}{N(1/5)^2}=\frac{50}{N}.
+$$
+因此 $N\ge 1000$ 是充分条件。这不声称 $1000$ 是真实概率达到要求的最小自旋数。
+
+改取 $a=-1$ 后，每个构型的总能量都减去 $N$。所有未归一化权重同时乘以 $e^{\beta N}$，所以 Gibbs 概率不变。新的每自旋能量是 $U_N-1$，新均值是 $0$，中心化偏差与原来逐构型相等，故所问概率完全不变。总能量的标准差仍为 $\sqrt{2N}$，但总均值为零，以总均值的绝对值作分母的比值不再有定义。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解**
+
+对 $j\in\{A,B\}$，记
+$$
+z_j=1+e^{-\beta\Delta_j},\qquad
+p_j=\frac{1}{1+e^{\beta\Delta_j}},\qquad
+u_j=\Delta_jp_j,\qquad
+v_j=\Delta_j^2p_j(1-p_j).
+$$
+记两盒总能量分别为 $H_A,H_B$。拼合后的每个构型可唯一写成一对 $(x,y)$，能量是 $H_A(x)+H_B(y)$。因此对 $x,y$ 分别求和，得到
+$$
+Z_{m,n}=\left(\sum_x e^{-\beta H_A(x)}\right)
+         \left(\sum_y e^{-\beta H_B(y)}\right)=z_A^m z_B^n,
+$$
+最后一步在两盒内分别使用了命题 4.2。由于 Gibbs 权重与归一化因子都按盒分解，两盒的构型独立。拼合系统有限非空，能量实值且 $\beta>0$，故按第二章的有限态自由能公式，其每自旋自由能为
+$$
+\frac{F_{m,n}}{L}
+=-\frac{m\log z_A+n\log z_B}{\beta L}.
+$$
+
+令 $U=(H_A+H_B)/L$。由命题 4.3 分别求出两盒的均值与方差；因两盒独立，中心化能量的乘积期望为零，故
+$$
+\mathbb E U=\frac{mu_A+nu_B}{L},\qquad
+\operatorname{Var}(U)=\frac{mv_A+nv_B}{L^2}
+\le \frac{\max(v_A,v_B)}{L}.
+$$
+沿题设序列，$\mathbb E U$ 趋于 $u_*=\lambda u_A+(1-\lambda)u_B$。对任意固定的 $\varepsilon>0$，在序列的充分后面有 $|\mathbb E U-u_*|<\varepsilon/2$。由三角不等式，$|U-u_*|\ge\varepsilon$ 会推出 $|U-\mathbb E U|\ge\varepsilon/2$。命题 4.4 证明中的指示函数不等式也适用于这里的有限概率空间，所以
+$$
+P_{m,n}(|U-u_*|\ge\varepsilon)
+\le \frac{4\operatorname{Var}(U)}{\varepsilon^2}
+\le \frac{4\max(v_A,v_B)}{L\varepsilon^2}\longrightarrow 0.
+$$
+这就是所求集中结论。即使 $\lambda$ 为 $0$ 或 $1$，证明也不变，占比趋零的盒子不贡献集中位置。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解**
+
+令 $p=(1+e^{\beta\Delta})^{-1}$、$s(p)=-p\log p-(1-p)\log(1-p)$。由命题 4.2，$P_N(x)=\prod_i q(x_i)$，其中 $q(1)=p$、$q(0)=1-p$。因此
+$$
+S(P_N)=\mathbb E_{P_N}[-\log P_N(X)]
+=\sum_{i=1}^N\mathbb E_{P_N}[-\log q(X_i)]=Ns(p),
+$$
+这里 $X=(X_1,\ldots,X_N)$ 是随机构型。反例 4.6 的 $Q_N$ 只给全 $0$ 和全 $1$ 两个构型正概率，分别为 $1-p,p$，所以 $S(Q_N)=s(p)$。
+
+两个分布下的每个坐标都有均值 $p$。由定义 4.1 的能量公式，两者的平均能量都是 $N(a+\Delta p)$。第二章的有限态变分原理适用于本题的有限非空构型空间、实值能量、计数权重和 $\beta>0$：在该空间上的所有概率分布 $R$ 中，$\mathcal F_\beta(R)$ 的最小值为 $F_N=-\beta^{-1}\log Z_N$，由 Gibbs 分布 $P_N$ 取到。于是
+$$
+\mathcal F_\beta(Q_N)-F_N
+=\mathcal F_\beta(Q_N)-\mathcal F_\beta(P_N)
+=\frac{(N-1)s(p)}{\beta}>0.
+$$
+严格不等号来自 $N\ge 2$、$\beta>0$ 和 $0<p<1$。全同分布没有改变平均能量，但知道一个坐标便知道整盒构型，联合熵比乘积分布小。正是这个熵差使它的试探自由能高于最小值。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1　题解。** 由命题 5.2，同向与反向各有两个状态，且有限参数下四个状态的概率都为正。因此必须有 $0<q<1$，并且
+$$
+\frac{q}{1-q}=\frac{2e^{\beta J}}{2e^{-\beta J}}=e^{2\beta J}.
+$$
+反过来，对每个 $q\in(0,1)$，取
+$$
+J=\frac{1}{2\beta}\log\frac{q}{1-q}
+$$
+就满足这个概率比，因而同向概率恰为 $q$。因为 $\beta>0$ 且指数函数严格递增，这个 $J$ 唯一。端点 $q=0,1$ 都没有有限的解。
+
+在温度 $T_0$ 下，概率比为 $(9/10)/(1/10)=9$。温度加倍时，逆温减半，所以保持 $J$ 不变会使 $e^{2\beta J}$ 变为原值的平方根 $3$。新概率 $q'$ 满足 $q'/(1-q')=3$，故 $q'=3/4$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2　题解。** 令 $c=\tanh(\beta J)$。由命题 5.4，$c$ 是同向概率减去反向概率，故同向总概率为 $(1+c)/2$。命题 5.2 表明两个同向状态等概率。它们分别给出 $M=2$ 和 $M=-2$，而两个反向状态都给出 $M=0$。所以
+$$
+\mathbb P(M=2)=\mathbb P(M=-2)=\frac{1+c}{4},
+\qquad
+\mathbb P(M=0)=\frac{1-c}{2}.
+$$
+其余取值的概率为零。正负两项抵消，故 $\mathbb EM=0$，从而
+$$
+\operatorname{Var}(M)=\mathbb E[M^2]
+=4\left(\frac{1+c}{4}+\frac{1+c}{4}\right)=2(1+c).
+$$
+
+在同向状态中 $H=-J$，在反向状态中 $M=0$，所以在每个状态上都有 $MH=-JM$。于是 $\mathbb E[MH]=-J\mathbb E[M]=0$。由定义 5.3，$\operatorname{Cov}(M,H)=0$。
+
+若 $J=0$，则 $H$ 恒为零，所以与 $M$ 独立。若 $J\ne0$，则 $M=0$ 时必有 $H=J\ne-J$，故
+$$
+\mathbb P(M=0,H=-J)=0.
+$$
+但 $\mathbb P(M=0)$ 与 $\mathbb P(H=-J)$ 都为正，因为命题 5.2 中反向和同向状态都有正概率。因此这个联合概率不等于相应边际概率的乘积，二者不独立。独立的充要条件是 $J=0$。
+
+命题 5.5 讨论的是原来的两自旋，不是 $M$ 与 $H$。在这道题里，$H$ 能区分 $M=0$ 和 $|M|=2$，却不能区分 $M=2$ 和 $M=-2$。后两个取值的贡献恰好在协方差计算中抵消。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3　题解。** 令 $c=\tanh(\beta J)$。由命题 5.4 的边际概率与命题 5.5 的条件概率，原来的联合概率为
+$$
+p(a,b)=\mathbb P(\sigma_1=a,\sigma_2=b)=\frac{1+ab\,c}{4}.
+$$
+读到 $R=a$ 有两种互斥的来源：$N=+1$ 且 $\sigma_1=a$，或 $N=-1$ 且 $\sigma_1=-a$。利用 $N$ 与整对自旋的独立性，
+$$
+\begin{aligned}
+\mathbb P(R=a,\sigma_2=b)
+&=(1-\varepsilon)p(a,b)+\varepsilon p(-a,b)\\
+&=\frac{1+ab(1-2\varepsilon)c}{4}.
+\end{aligned}
+$$
+对 $b=+1,-1$ 求和得到 $\mathbb P(R=a)=1/2$。因此
+$$
+\mathbb P(\sigma_2=b\mid R=a)=\frac{1+ab(1-2\varepsilon)c}{2}.
+$$
+右自旋的边际仍为 $1/2$。上述条件概率对每个 $a,b$ 都等于边际概率，当且仅当 $(1-2\varepsilon)c=0$。所以独立性恰好出现在 $\varepsilon=1/2$ 或 $\beta J=0$ 时。
+
+$R$ 和 $\sigma_2$ 的均值都为零。用联合概率式将 $ab=+1$ 的两项相加，再减去 $ab=-1$ 的两项，由定义 5.3 得
+$$
+\operatorname{Cov}(R,\sigma_2)=\mathbb E[R\sigma_2]=(1-2\varepsilon)c.
+$$
+若 $c\ne0$，新协方差恰在 $\varepsilon>1/2$ 时与原来反号；$\varepsilon=1/2$ 时变为零，而不是反号。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4　题解。** 由命题 5.4，$c(\beta,J)=\tanh(\beta J)$。固定 $J>0$ 后令 $\beta\to+\infty$，由命题 5.7，协方差趋于 $1$，所以再令 $J\downarrow0$ 仍得到 $1$。若反过来，固定有限的 $\beta>0$ 后令 $J\downarrow0$，则 $\beta J\to0$，由连续性可知协方差趋于 $0$。再令 $\beta\to+\infty$ 得到的仍是 $0$。因此
+$$
+\lim_{J\downarrow0}\lim_{\beta\to+\infty}c(\beta,J)=1,
+\qquad
+\lim_{\beta\to+\infty}\lim_{J\downarrow0}c(\beta,J)=0.
+$$
+
+沿题给的调节方式，有 $\beta J=(\beta J_0)s^{-p}=s^{1-p}$。当 $0<p<1$ 时，$s^{1-p}\to+\infty$，协方差趋于 $1$；当 $p=1$ 时，$s^{1-p}=1$，协方差恒为 $\tanh 1$；当 $p>1$ 时，$s^{1-p}\to0$，协方差趋于 $0$。这里用到了 $\tanh$ 在零点的连续性，以及由 $\tanh x=(1-e^{-2x})/(1+e^{-2x})$ 得到的正无穷处极限 $1$。
+
+这三种情形都满足 $T\downarrow0$ 和 $J\downarrow0$，却给出不同的极限。因此仅知道温度与耦合都趋于零还不够；必须比较它们，使乘积 $\beta J$ 的极限行为得到确定。命题 5.7 的低温结论固定了 $J$，并没有让它随温度减小。
+
+</div>

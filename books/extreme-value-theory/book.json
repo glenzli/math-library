@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "extreme-value-theory",
+  "title": "极值统计理论",
+  "description": "极值统计理论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-extreme-value-theory",
+      "file": "01_introduction_to_extreme_value_theory.md",
+      "title": "第一章　指数样本的最大值如何出现 Gumbel 极限"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

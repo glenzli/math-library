@@ -280,21 +280,54 @@ def figure_01_radiance_geometry() -> None:
 
 
 def figure_01_fnumber_exposure() -> None:
-    s = SVG("图 1.2  f 数与像面辐照度")
-    for x0, aperture, label, color in [(80, 150, "大入瞳：较小 f 数", BLUE), (535, 75, "小入瞳：较大 f 数", RED)]:
-        s.panel(x0, 80, 385, 390, label)
-        lx, sx = x0 + 140, x0 + 325
-        s.line(lx, 160, lx, 400, color=INK, width=3)
-        s.line(sx, 150, sx, 410, color=GRAY, width=5)
-        top, bottom = 280 - aperture / 2, 280 + aperture / 2
-        s.line(lx, top, sx, 280, color=color, width=3)
-        s.line(lx, bottom, sx, 280, color=color, width=3)
-        s.line(x0 + 30, top, lx, top, color=color, width=2)
-        s.line(x0 + 30, bottom, lx, bottom, color=color, width=2)
-        s.line(lx, top - 15, lx, bottom + 15, color=color, width=8)
-        s.text(lx, 430, "入瞳 D", size=16, anchor="middle")
-        s.text(sx, 435, "像面", size=16, anchor="middle")
-    s.text(500, 535, "Eimage ∝ D²/f² = 1/N²", size=24, anchor="middle", weight="700")
+    s = SVG("图 1.2 像点所见的出瞳半角", width=850, height=414)
+    lens_x, image_x, axis_y = 310, 695, 224
+    pupil_radius = 80
+    top, bottom = axis_y - pupil_radius, axis_y + pupil_radius
+    image_point = (image_x, axis_y)
+
+    s.polygon([(lens_x, top), (lens_x, bottom), image_point], fill=PALE_BLUE, stroke="none", opacity=0.45)
+    s.polygon([(lens_x, top), (lens_x, axis_y), image_point], fill=PALE_BLUE, stroke="none")
+    s.line(64, axis_y, 757, axis_y, color=GRAY, width=1.5, dash="6 5")
+    s.text(67, axis_y - 12, "光轴", size=21, color=GRAY)
+    s.line(lens_x, top, lens_x, bottom, color=CYAN, width=2.5)
+    s.line(lens_x, 109, lens_x, top, color=INK, width=6)
+    s.line(lens_x, bottom, lens_x, 337, color=INK, width=6)
+    s.line(image_x, 109, image_x, 337, color=GRAY, width=3)
+    s.text(66, 93, "近似平行入射", size=22)
+    s.text(lens_x, 93, "薄透镜与光阑同面", size=22, anchor="middle")
+    s.text(image_x, 93, "像面", size=22, anchor="middle")
+
+    for height in (top, bottom):
+        s.polyline([(66, height), (lens_x, height), image_point], color=BLUE, width=2.8)
+        s.arrow(118, height, 160, height, color=BLUE, width=2.8)
+    s.polyline([(lens_x, axis_y - 17), (lens_x + 17, axis_y - 17), (lens_x + 17, axis_y)], color=GRAY, width=1.4)
+
+    radius_x = lens_x - 48
+    s.line(radius_x, top, radius_x, axis_y, color=INK, width=1.4)
+    for height in (top, axis_y):
+        s.line(radius_x - 6, height, radius_x + 6, height, color=INK, width=1.4)
+    s.text(radius_x - 13, (top + axis_y) / 2 + 8, "D/2", size=24, anchor="end")
+
+    alpha = math.atan2(pupil_radius, image_x - lens_x)
+    arc_radius = 136
+    arc_x = image_x - arc_radius * math.cos(alpha)
+    arc_y = axis_y - arc_radius * math.sin(alpha)
+    s.add(
+        f'<path d="M{image_x - arc_radius} {axis_y}'
+        f' A{arc_radius} {arc_radius} 0 0 1 {arc_x:.2f} {arc_y:.2f}"'
+        f' fill="none" stroke="{BLUE}" stroke-width="2"/>'
+    )
+    s.text(image_x - arc_radius - 17, axis_y - 8, "α", size=26, color=BLUE, anchor="end")
+    s.circle(*image_point, 5.5, fill=BLUE, stroke="#fff", sw=1.5)
+    s.text(image_x + 15, axis_y - 10, "像点 P", size=23)
+
+    dimension_y = 361
+    s.line(lens_x, dimension_y, image_x, dimension_y, color=INK, width=1.4)
+    for plane_x in (lens_x, image_x):
+        s.line(plane_x, 337, plane_x, dimension_y - 7, color=GRAY, width=1, dash="3 4")
+        s.line(plane_x, dimension_y - 7, plane_x, dimension_y + 7, color=INK, width=1.4)
+    s.text((lens_x + image_x) / 2, dimension_y + 32, "f", size=26, anchor="middle")
     s.save("01_fnumber_exposure.svg")
 
 

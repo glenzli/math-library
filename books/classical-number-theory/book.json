@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "classical-number-theory",
+  "title": "经典数论",
+  "description": "从整数的结构、算术函数与初等分布现象走向经典解析数论的教育。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "divisibility-and-primes",
+      "file": "01_divisibility_and_primes.md",
+      "title": "第一章　整除、素数与无穷性"
+    },
+    {
+      "id": "arithmetic-functions-and-divisor-sums",
+      "file": "02_arithmetic_functions_and_divisor_sums.md",
+      "title": "第二章　算术函数与有限除数和"
+    },
+    {
+      "id": "harmonic-sums-and-arithmetic-means",
+      "file": "03_harmonic_sums_and_arithmetic_means.md",
+      "title": "第三章　调和和与算术函数的平均"
+    },
+    {
+      "id": "power-sums-and-finite-differences",
+      "file": "04_power_sums_and_finite_differences.md",
+      "title": "第四章　整数幂和与有限差分"
+    },
+    {
+      "id": "dirichlet-hyperbola-method",
+      "file": "05_dirichlet_hyperbola_method.md",
+      "title": "第五章　双曲线分拆与约数和"
+    },
+    {
+      "id": "mobius-inversion-and-squarefree-count",
+      "file": "06_mobius_inversion_and_squarefree_count.md",
+      "title": "第六章　莫比乌斯反演与无平方因子整数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

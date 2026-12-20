@@ -11,6 +11,7 @@
 3. [禁词系统怎样用有限矩阵计数](03_finite_type_transition_growth.md)
 4. [怎样从禁词的转移图看出混合](04_primitive_transition_shifts.md)
 5. [换一种读法以后，混合现象还在吗](05_sliding_block_factor_onto_mixing.md)
+6. [高阶块表示与共轭](06_higher_block_conjugacy.md)
 
 [习题解答](SOLUTIONS.md)
 

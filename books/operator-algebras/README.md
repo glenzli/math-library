@@ -9,6 +9,7 @@
 1. [矩阵星代数及其具体表示](01_operator_algebras_foundations.md)
 2. [矩阵代数上的态与密度矩阵](02_finite_operator_states.md)
 3. [矩阵状态映射为何也能反过来作用于观测量](03_finite_matrix_channel_duality.md)
+4. [矩阵代数中的条件期望](04_matrix_conditional_expectation.md)
 
 [习题解答](SOLUTIONS.md)
 

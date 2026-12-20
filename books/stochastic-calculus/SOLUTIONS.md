@@ -399,3 +399,80 @@ $$
 这就是鞅所需的条件期望等式。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** $X=x+B$ 是定理 5.2 所要求的常数平移。取 $p(y)=y^4$，有 $p'(y)=4y^3$、$p''(y)=12y^2$，从而
+$$
+X_t^4=x^4+4\int_0^t X_s^3\,dB_s+6\int_0^t X_s^2\,ds.
+$$
+随机积分的平方可积性由定理 5.2 的证明保证：$\sup_{s\le T}\mathbb E|X_s|^6<\infty$，且多项式被积过程有左端点阶梯近似。代入 $\mathbb E X_s^2=x^2+s$，由该定理的期望公式得到
+$$
+\mathbb E X_t^4=x^4+6\int_0^t(x^2+s)\,ds=x^4+6x^2t+3t^2.
+$$
+特别地，$\mathbb E B_s^4=3s^2$。再对 $p(y)=y^6$ 应用同一个期望公式。此时 $p''(y)=30y^4$，随机积分所需的是十阶绝对矩的有限性，不需要它的具体数值。因此
+$$
+\mathbb E B_t^6=15\int_0^t\mathbb E B_s^4\,ds
+=15\int_0^t3s^2\,ds=15t^3.
+$$
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 两个积分都以同一个 $B$ 为积分过程，时段同为 $[0,t]$。其被积过程 $X$ 和 $X^2$ 都是左端点阶梯过程在 $L^2(ds\,d\mathbb P)$ 中的极限，分别可由命题 5.1 的证明和式（5.3）核对。因而第四章命题 4.2 的随机积分协方差公式适用：协方差等于两个被积过程的乘积先作时间积分、再取期望。乘积的绝对可积性由两者的平方可积性和柯西–施瓦茨不等式保证。用例 5.3 的三次矩，
+$$
+\operatorname{Cov}(I_t,J_t)
+=\int_0^t\mathbb E X_s^3\,ds
+=\int_0^t(x^3+3xs)\,ds
+=xt\left(x^2+\frac32t\right).
+$$
+若 $t=0$，两个积分都为零。若 $t>0$，括号内严格为正，故协方差为零当且仅当 $x=0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 由 $X_{t_{i+1}}=X_{t_i}+\Delta B_i$，
+$$
+R_\pi-\sum_i X_{t_i}^2\Delta B_i
+=2\sum_i X_{t_i}(\Delta B_i)^2+\sum_i(\Delta B_i)^3.
+$$
+由（5.3）取 $q(y)=y^2$，左端点和在 $L^2$ 中趋于 $\int_0^t X_s^2\,dB_s$。对带权平方增量，用（5.4）取 $q(y)=y$，第一项趋于 $2\int_0^t X_s\,ds$。若 $Z\sim N(0,1)$，则
+$$
+\left\|\sum_i(\Delta B_i)^3\right\|_2
+\le (\mathbb E|Z|^6)^{1/2}\sum_i(\Delta t_i)^{3/2}
+\le (\mathbb E|Z|^6)^{1/2}t|\pi|^{1/2}.
+$$
+所以右端点和的 $L^2$ 极限是
+$$
+\int_0^t X_s^2\,dB_s+2\int_0^t X_s\,ds.
+$$
+它比 Itô 积分多出的项是 $2xt+2\int_0^t B_s\,ds$，均值为 $2xt$，故当 $t>0$ 时两种极限的均值相同当且仅当 $x=0$。但由例 5.3，这个差的方差为 $4t^3/3>0$。无论 $x$ 取何值，两者都不是几乎处处相等的随机变量。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** $t=0$ 时各项都为零。设 $t>0$，把题给恒等式对 $i$ 相加，得到
+$$
+tB_t=\sum_i t_i\Delta B_i+\sum_i B_{t_{i+1}}\Delta t_i.
+$$
+确定性函数 $s\mapsto s$ 与它的左端点阶梯近似的平方距离至多为 $t|\pi|^2$。由第三章的等距延拓，第一项在 $L^2$ 中趋于 $\int_0^t s\,dB_s$。第二项沿任一网格趋零的分割序列，凭布朗路径的连续性几乎处处趋于 $\int_0^t B_s\,ds$。两项都依概率收敛，所以由依概率极限的唯一性，几乎处处有
+$$
+tB_t=\int_0^t s\,dB_s+\int_0^t B_s\,ds.
+$$
+将这个等式的三倍从（5.5）在 $x=0$ 时的等式中减去，普通时间积分相消。由 Itô 积分的线性，
+$$
+B_t^3-3tB_t=3\int_0^t (B_s^2-s)\,dB_s.
+$$
+被积过程是两个可由平方可积阶梯过程逼近的过程之差：$B_s^2$ 用（5.3）逼近，$s$ 用上面的确定性阶梯过程逼近。因此可以用第三章的零均值性质和 Itô 等距。所求均值为零；由 $\mathbb E B_s^2=s$ 和 $\mathbb E B_s^4=3s^2$，方差为
+$$
+9\int_0^t\mathbb E(B_s^2-s)^2\,ds
+=9\int_0^t(3s^2-2s^2+s^2)\,ds
+=6t^3.
+$$
+
+</div>

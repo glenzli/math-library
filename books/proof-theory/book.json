@@ -29,6 +29,16 @@
       "title": "第三章　合取前提怎样拆开而不丢失可证性"
     },
     {
+      "id": "cut-admissibility-atomic-fragment",
+      "file": "04_cut_admissibility_atomic_fragment.md",
+      "title": "第四章　原子片段中的切规则消去"
+    },
+    {
+      "id": "height-preserving-weakening-small-fragment",
+      "file": "05_height_preserving_weakening_small_fragment.md",
+      "title": "第五章　合取片段的保高度弱化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

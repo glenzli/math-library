@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "id": "differential-geometry",
+  "title": "微分流形与黎曼几何",
+  "description": "从曲线和局部坐标走向流形、联络、曲率与现代几何。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "regular-curves-and-arclength",
+      "file": "01_regular_curves_and_arclength.md",
+      "title": "第一章　正则曲线与弧长"
+    },
+    {
+      "id": "charts-and-smooth-manifolds",
+      "file": "02_charts_and_smooth_manifolds.md",
+      "title": "第二章　坐标图与光滑流形"
+    },
+    {
+      "id": "tangent-vectors-and-differentials",
+      "file": "03_tangent_vectors_and_differentials.md",
+      "title": "第三章　切空间、微分与切丛"
+    },
+    {
+      "id": "cotangent-vectors-and-one-forms",
+      "file": "04_cotangent_vectors_and_one_forms.md",
+      "title": "第四章　余切空间与一形式"
+    },
+    {
+      "id": "exterior-forms-and-exterior-derivative",
+      "file": "05_exterior_forms_and_exterior_derivative.md",
+      "title": "第五章　交替形式与外微分"
+    },
+    {
+      "id": "stokes-on-rectangles",
+      "file": "06_stokes_on_rectangles.md",
+      "title": "第六章　外微分、边界取向与 Stokes 的平面版本"
+    },
+    {
+      "id": "riemannian-metrics",
+      "file": "07_riemannian_metrics.md",
+      "title": "第七章　黎曼度量与曲线长度"
+    },
+    {
+      "id": "metric-connection-on-coordinate-domains",
+      "file": "08_metric_connection_on_coordinate_domains.md",
+      "title": "第八章　坐标域内的度量联络"
+    },
+    {
+      "id": "geodesic-equation-in-coordinates",
+      "file": "09_geodesic_equation_in_coordinates.md",
+      "title": "第九章　坐标域中的测地线"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

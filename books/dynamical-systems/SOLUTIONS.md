@@ -347,3 +347,108 @@ $$
 从 $T-\varepsilon$ 到 $\tau(x)$ 之前的时刻全在 $I$ 中。命题 4.2 保证该窗内只有 $\tau(x)$ 能命中原截面 $\Sigma$，因而其中没有更早的时刻命中 $\Sigma'$。三段合起来排除了所有更早的正时间，而 $\tau(x)$ 确实命中 $\Sigma'$。这就证明了所缩小截面上的首次正返回结论。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 沿系统的解求导，
+$$
+\dot W=-2u^2-2cv^2+(2c-8)uv .
+$$
+故且仅当 $c=4$ 才对所有初值恒有 $\dot W=-2W$。由回顾 5.4，线性解对所有时间存在。积分得 $W(y(t))=e^{-2t}W(y_0)$。因为 $|y|^2\le W(y)\le4|y|^2$，所以
+$$
+\tfrac12 e^{-t}|y_0|\le |y(t)|\le 2e^{-t}|y_0| .
+$$
+上界给出速率 $\gamma=1$。若 $\gamma>1$，对任一非零小初值，下界与 $C e^{-\gamma t}|y_0|$ 并用会要求 $e^{(\gamma-1)t}\le2C$ 对所有 $t\ge0$ 成立，不可能。因此最大速率是 $1$。在 $y_0=(h,-h)$，速度是 $(3h,2h)$，距离平方的初始导数为 $2(h,-h)\cdot(3h,2h)=2h^2>0$。新的二次型严格下降，原欧氏距离仍可短时增大。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 在严格负实部的谱条件下，命题 5.7 给出一个解。若 $P_1,P_2$ 都是解，令 $D=P_1-P_2$，则 $A^{\mathsf T}D+DA=0$。记 $E(t)=e^{tA}$，由 $E'(t)=AE(t)$ 得
+$$
+\frac{d}{dt}\bigl(E(t)^{\mathsf T}DE(t)\bigr)
+=E(t)^{\mathsf T}(A^{\mathsf T}D+DA)E(t)=0.
+$$
+故 $E(t)^{\mathsf T}DE(t)$ 恒等于其初值 $D$。而引理 5.5 给出 $\|E(t)^{\mathsf T}DE(t)\|\le M^2e^{-2at}\|D\|\to0$，所以 $D=0$。这里没有用到 $P_1$ 或 $P_2$ 对称。
+
+反过来，设 $P$ 实对称正定并满足该方程。取任一复特征值 $\lambda$ 及其非零特征向量 $z$。用 $z^*$ 表示共轭转置；写 $z=x+iy$，其中 $x,y$ 为实向量，则 $z^*Pz=x^{\mathsf T}Px+y^{\mathsf T}Py>0$，因为虚部的交叉项由对称性抵消。又因为 $A$ 是实矩阵，
+$$
+-|z|^2
+=z^*(A^{\mathsf T}P+PA)z
+=(\overline\lambda+\lambda)z^*Pz.
+$$
+所以 $\operatorname{Re}\lambda=-|z|^2/(2z^*Pz)<0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 记 $y=(u,v)^{\mathsf T}$，则
+$$
+A=\begin{pmatrix}-1&2\\0&-2\end{pmatrix},\qquad r(y)=\begin{pmatrix}0\\u^2\end{pmatrix}.
+$$
+$A$ 的特征值为 $-1,-2$，故命题 5.7 适用。设 $P=\begin{pmatrix}a&b\\b&c\end{pmatrix}$，代入矩阵方程后得到 $-2a=-1$、$2a-3b=0$、$4b-4c=-1$，故
+$$
+P=\begin{pmatrix}\frac12&\frac13\\[2pt]\frac13&\frac7{12}\end{pmatrix}.
+$$
+用 $2|uv|\le u^2+v^2$ 控制 $V(y)=y^{\mathsf T}Py$ 的交叉项，得到
+$$
+\tfrac16u^2+\tfrac14v^2\le V(y)\le \tfrac56u^2+\tfrac{11}{12}v^2.
+$$
+因此 $\tfrac16|y|^2\le V(y)\le |y|^2$。实对称正定矩阵在正交特征基下的算子范数等于最大特征值；将上界用于单位特征向量可知 $\|P\|\le1$。
+
+当 $|y|\le 1/4$ 时，$|r(y)|\le |y|^2\le |y|/4$，所以沿解有
+$$
+\dot V\le -|y|^2+2|y|\,|r(y)|\le -\tfrac12|y|^2\le -\tfrac12 V.
+$$
+取 $\rho=1/(8\sqrt6)$。当 $|y_0|<\rho$ 时，在解尚未离开半径 $1/4$ 的球期间，$V(y(t))\le e^{-t/2}V(y_0)$，且 $|y(t)|^2\le6V(y(t))\le6|y_0|^2<1/64$。因此若有首次到达球边界的时刻，连续性会使那一刻的距离也不超过 $1/8$，矛盾。解始终留在半径 $1/8$ 的闭球内，由引理 5.2 可知全时存在。对二次型的估计开平方，得到
+$$
+|y(t)|\le\sqrt6\,e^{-t/4}|y_0|,\qquad t\ge0.
+$$
+所求的一组常数为 $\rho=1/(8\sqrt6)$、$C=\sqrt6$、$\gamma=1/4$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 由例题 5.10 中 $s=-1$ 的第一分量公式，
+$$
+u(t)=\frac{u_0}{\sqrt{1+2u_0^2t}}.
+$$
+将第二个方程乘以 $e^t$ 再积分，得到
+$$
+v(t)=e^{-t}v_0+\int_0^t e^{-(t-s)}u(s)^2\,ds.
+$$
+两式给出对所有 $t\ge0$ 有定义的解。由 $|u(t)|\le |u_0|$ 得 $|v(t)|\le |v_0|+u_0^2$。对给定的 $\varepsilon>0$，取 $\delta=\min\{1,\varepsilon/3\}$；若 $|(u_0,v_0)|<\delta$，则
+$$
+|(u(t),v(t))|\le |u_0|+|v_0|+u_0^2<3\delta\le\varepsilon.
+$$
+这证明了稳定性。
+
+第一分量趋于零。对第二分量的积分，在 $[0,t/2]$ 上用 $u(s)^2\le u_0^2$，该段积分不超过 $u_0^2e^{-t/2}$；在 $[t/2,t]$ 上用 $u(s)^2\le u_0^2/(1+u_0^2t)$，而指数核在这一段的积分不超过 $1$。两段上界均趋于零，故 $v(t)\to0$，原点局部渐近稳定。
+
+若原点局部指数稳定，取满足其初值范围的 $u_0\ne0$、$v_0=0$。由于轨道的距离至少为 $|u(t)|$，就要有 $(1+2u_0^2t)^{-1/2}\le C e^{-\gamma t}$ 对所有 $t\ge0$ 成立。与例题 5.10 一样，乘上 $e^{\gamma t}$ 后，左端无界，故不可能。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 取定义 5.3 中的 $\rho,C,\gamma$。固定 $t\ge0$ 和 $v\in\mathbb R^n$，令 $y_h(s)=x(s;p+hv)-p$，其中 $h>0$ 足够小，使 $h|v|<\rho$。指数估计给出 $|y_h(s)|\le C h e^{-\gamma s}|v|$。按 5.1 节的展开，有 $\dot y_h=Ay_h+r(y_h)$，且 $r(y)=o(|y|)$。
+
+由回顾 5.4 的矩阵指数求导公式，$e^{(t-s)A}$ 与 $A$ 可交换，因此
+$$
+\frac{d}{ds}\bigl(e^{(t-s)A}y_h(s)\bigr)=e^{(t-s)A}r(y_h(s)).
+$$
+在 $[0,t]$ 上积分并除以 $h$，得到
+$$
+\frac{y_h(t)}{h}=e^{tA}v+\int_0^t e^{(t-s)A}\frac{r(y_h(s))}{h}\,ds.
+$$
+对任意 $\eta>0$，在足够小的球内有 $|r(y)|\le\eta|y|$，也包括 $y=0$。由于 $|y_h(s)|\le Ch|v|$ 对整个 $[0,t]$ 成立，当 $h$ 足够小时，$|r(y_h(s))|/h\le\eta C|v|$ 在这个区间上一致成立。矩阵指数在有限的时间区间上连续有界，所以该积分趋于零。由此 $y_h(t)/h\to e^{tA}v$。对指数估计除以 $h$ 并取极限，得到
+$$
+|e^{tA}v|\le C e^{-\gamma t}|v|.
+$$
+由于 $t$ 和实向量 $v$ 是任取的，这个估计对所有 $t\ge0$ 和所有实向量成立。对复向量 $z=v+iw$，实矩阵 $e^{tA}$ 分别作用于 $v,w$，相加两条范数平方估计便得到同一上界。现在取 $Az=\lambda z$ 的非零复特征向量 $z$。由矩阵指数的级数定义，$e^{tA}z=e^{t\lambda}z$。故 $e^{(\operatorname{Re}\lambda+\gamma)t}\le C$ 对所有 $t\ge0$ 成立，这迫使 $\operatorname{Re}\lambda\le-\gamma$。
+
+</div>

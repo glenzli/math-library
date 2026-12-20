@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-optics",
+  "title": "数学光学与波动",
+  "description": "从光学路径与射线几何进入线性波、衍射及波动模型的数学关系。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "optical-paths-and-refraction",
+      "file": "01_optical_paths_and_refraction.md",
+      "title": "第一章　光学路径与平面界面折射"
+    },
+    {
+      "id": "plane-waves-and-wavefronts",
+      "file": "02_plane_waves_and_wavefronts.md",
+      "title": "第二章　平面波、波前与波动方程"
+    },
+    {
+      "id": "thin-lens-paraxial-imaging",
+      "file": "03_thin_lens_paraxial_imaging.md",
+      "title": "第三章　薄透镜的近轴成像"
+    },
+    {
+      "id": "gaussian-beam-paraxial-model",
+      "file": "04_gaussian_beam_paraxial_model.md",
+      "title": "第四章　傍轴高斯束的传播"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

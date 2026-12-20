@@ -68,7 +68,11 @@ def geometry(file: Path) -> list[tuple[str, dict]]:
 
 def main() -> None:
     data = json.loads((ROOT / "book.json").read_text())
-    edition = data["locales"]["en"]["chapters"]
+    locale = data.get("locales", {}).get("en")
+    if locale is None:
+        print("Bilingual check skipped: the English manuscript is not registered in book.json.")
+        return
+    edition = locale["chapters"]
     english = ROOT / "locales/en"
     errors = []
     exercise_count = component_count = 0

@@ -8,6 +8,9 @@
 
 1. [有限 Gibbs 分布与配分函数](01_finite_gibbs_distributions_and_partition_functions.md)
 2. [自由能与有限态变分原理](02_entropy_and_variational_principle.md)
+3. [二能级系统的涨落](03_two_state_partition_functions_and_fluctuations.md)
+4. [独立自旋的配分函数与广延性](04_independent_spins_and_extensivity.md)
+5. [两个相邻自旋怎样互相影响](05_two_spin_ising_correlation.md)
 
 [习题解答](SOLUTIONS.md)
 

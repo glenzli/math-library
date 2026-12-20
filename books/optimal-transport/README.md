@@ -10,6 +10,7 @@
 2. [直线上有限分布的单调搬运](02_transport_on_the_real_line.md)
 3. [两次最优搬运能否拼成一次搬运](03_finite_transport_gluing_metric.md)
 4. [搬运方案中哪几条路线能交换来省钱](04_finite_transport_cyclic_exchange.md)
+5. [运输问题的双势函数](05_finite_kantorovich_dual.md)
 
 [习题解答](SOLUTIONS.md)
 

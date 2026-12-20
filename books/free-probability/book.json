@@ -39,6 +39,11 @@
       "title": "第五章　自由求和时，为什么平方范数像独立方差那样相加"
     },
     {
+      "id": "free-poisson-moments",
+      "file": "06_free_poisson_moments.md",
+      "title": "第六章　自由泊松矩与非交叉分拆"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

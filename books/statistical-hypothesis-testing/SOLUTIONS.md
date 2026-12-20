@@ -324,3 +324,83 @@ $$
 原数据在两点轨道上确实条件均匀，失败的是命题 4.7 对额外抽签的独立性要求。看见 $X=1$ 就知道 $U<1/2$，所以给定最高分块后，$U$ 不再在整个 $(0,1)$ 上均匀。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 的解。** 由命题 5.2 的逆向构造，接受域由 $\vartheta\in C(x)$ 决定。这等价于 $\bar x-z_{1-\alpha}s\le\vartheta$，所以
+$$
+A_\vartheta=\{x:\bar x\le\vartheta+z_{1-\alpha}s\}.
+$$
+在真值 $\mu$ 下，由例题 5.3 的正态分布计算，$(\bar X-\mu)/s$ 服从标准正态分布。因此拒绝概率为
+$$
+P_\mu(\bar X>\vartheta+z_{1-\alpha}s)
+=1-\Phi\!\left(z_{1-\alpha}+\frac{\vartheta-\mu}{s}\right).
+$$
+在 $\mu=\vartheta$ 处，右边恰好为 $\alpha$。若 $\mu\le\vartheta$，则 $\Phi$ 的自变量不小于 $z_{1-\alpha}$，所以拒绝概率不超过 $\alpha$。由于边界 $\mu=\vartheta$ 属于复合原假设且达到该值，原假设范围内的最大拒绝概率就是 $\alpha$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 的解。** 候选值 $\vartheta$ 被保留，当且仅当 $x-c\le\vartheta^2\le x+c$。因此
+$$
+C(x)=
+\begin{cases}
+\varnothing, & x<-c,\\
+[-\sqrt{x+c},\,\sqrt{x+c}], & -c\le x\le c,\\
+[-\sqrt{x+c},-\sqrt{x-c}]\ \cup\ [\sqrt{x-c},\sqrt{x+c}], & x>c.
+\end{cases}
+$$
+第一种情形的上界为负，不可能有平方数满足要求；第二种情形的下界不大于零，故只需保留上界限制，其中 $x=-c$ 时只留下 $0$；第三种情形同时限制 $|\vartheta|$ 的上下界，得到两个分开的区间。
+
+对每个真值 $\theta$，$X-\theta^2$ 都服从标准正态分布，故接受真值的概率为 $\Phi(c)-\Phi(-c)=1-\alpha$。接受域可测，由命题 5.2，覆盖率也是 $1-\alpha$。空集只是在某些样本上出现：事实上 $X<-c$ 蕴含 $X-\theta^2<-c$，其概率至多为 $\alpha/2$。覆盖保证允许这样的样本，它约束的是所有漏盖样本的总概率。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 的解。** 对候选值 $q$，$G_q(0)=(1-q)^2$，$H_q(2)=q^2$。在 $k=1$ 时，$H_q(1)=1-(1-q)^2$、$G_q(1)=1-q^2$。把它们代入命题 5.5 的端点方程，得到
+$$
+\begin{aligned}
+C(0)&=[0,\ 1-\sqrt a],\\
+C(1)&=[1-\sqrt{1-a},\ \sqrt{1-a}],\\
+C(2)&=[\sqrt a,\ 1].
+\end{aligned}
+$$
+
+在 $p=1/5$ 处，$S=0,1,2$ 的概率分别为 $16/25,8/25,1/25$。两侧尾概率为：
+
+| $k$ | $G_p(k)$ | $H_p(k)$ |
+|---|---:|---:|
+| $0$ | $16/25$ | $1$ |
+| $1$ | $24/25$ | $9/25$ |
+| $2$ | $1$ | $1/25$ |
+
+没有尾概率严格小于 $a=1/25$，故原规则无论观察到哪个计数都保留真值，覆盖率为 $1$。改用 $\le a$ 后，只有 $S=2$ 时会拒绝真值，故覆盖率为 $1-1/25=24/25$。等号改变了覆盖率，但并没有破坏 $1-\alpha=23/25$ 的覆盖保证：引理 5.4 的弱不等号版本仍把每侧误拒概率限制在 $a$ 以内。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 的解。** 因为 $n$ 固定，$(1-p)^n$ 在 $p$ 趋近于零时趋近于 $1$。取一个足够小但严格为正的 $p$，使
+$$
+P_p(S=0)=(1-p)^n>\max\{\gamma,1-\gamma\}.
+$$
+规则没有额外随机化，因此对这个固定的 $p$，只有两种情形。若 $p\in C(0)$，覆盖率至少为 $P_p(S=0)>\gamma$；若 $p\notin C(0)$，覆盖率至多为 $1-P_p(S=0)<\gamma$。两种情形都不能取等号。这个真值就在 $(0,1)$ 内，所以问题不只是边界点的退化。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 的解。** 记 $c=z_{1-\beta}$，因 $\beta<1/2$，有 $c>0$。第 $j$ 个分量被盖住当且仅当 $X_j-\theta_j\le c$，边际覆盖率为 $\Phi(c)=1-\beta$。
+
+1. 在独立模型下，两个覆盖事件独立，同时覆盖率是 $(1-\beta)^2$。在第二种模型下，同时覆盖要求 $Z\le c$ 且 $-Z\le c$，也就是 $-c\le Z\le c$。其概率为 $\Phi(c)-\Phi(-c)=1-2\beta$。
+2. 独立模型下，解 $(1-\beta)^2=1-\alpha$，得到 $\beta=1-\sqrt{1-\alpha}$，它在给定的 $\alpha$ 范围内属于 $(0,1/2)$。用同一个 $\beta$ 代入第二种模型，同时覆盖率变为
+   $$
+   1-2\beta=(1-\beta)^2-\beta^2=1-\alpha-\beta^2<1-\alpha.
+   $$
+   因此按独立性校准的预算不够稳妥。只知边际分布时，每项的漏盖概率仍为 $\beta$。命题 5.9 表明，只要 $2\beta\le\alpha$，就能在任意相依方式下保证同时覆盖率至少为 $1-\alpha$。而若 $\beta>\alpha/2$，第二种模型的同时覆盖率 $1-2\beta$ 就低于 $1-\alpha$。所以能保证达标的最大 $\beta$ 是 $\alpha/2$。
+
+</div>

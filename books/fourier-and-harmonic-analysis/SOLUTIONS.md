@@ -406,3 +406,89 @@ $$
 定理 4.7 是先固定 $f$，再令 $n\to\infty$。本题取上确界时允许每次更换函数；这里正是用随 $n$ 改变的频率 $n+1$ 达到了最大误差。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 由第一章的指数正交关系，$p$ 只有频率 $0,\pm1,\pm3$。命题 5.2 表明，平均保留常数项，把频率 $|k|<N$ 的系数乘以 $1-|k|/N$，并删去 $|k|\ge N$ 的项。因此
+$$
+\sigma_0p(x)=2,\qquad \sigma_2p(x)=2+\frac23\cos x.
+$$
+当 $N\ge4$ 时，
+$$
+\sigma_{N-1} p(x)=2+\left(1-\frac1N\right)\cos x
++2\left(1-\frac3N\right)\cos(3x).
+$$
+所以误差为 $-[\cos x+6\cos(3x)]/N$。它的绝对值至多为 $7/N$，且在 $x=0$ 处达到这个值，故 $\|\sigma_{N-1} p-p\|_\infty=7/N$。另一方面，$N-1\ge3$ 时普通部分和已经保留全部频率，所以 $S_{N-1}p=p$。平均保证的是最终收敛，不是每一步都比最后一次截断更准。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 为证明 $L^1$ 收敛，任取可积的 $u$ 和 $M>0$，置 $u_M=u\,\mathbf1_{\{|u|\le M\}}$。它有界，故属于 $L^2$；$\|u-u_M\|_1\to0$，因为 $|u-u_M|=|u|\mathbf1_{\{|u|>M\}}$ 趋于零且由可积的 $|u|$ 控制。命题 5.2 和 5.3 的卷积表示、非负性及归一化给出
+$$
+\|\sigma_{N-1}(u-u_M)\|_1
+\le \int_{-\pi}^{\pi}\int_{-\pi}^{\pi}
+|u(x-t)-u_M(x-t)|F_{N-1}(t)\,dm(t)\,dm(x)
+=\|u-u_M\|_1 .
+$$
+等号用 Tonelli 定理交换非负积分，再用整周期积分的平移不变性。固定 $M$，第四章例题 4.9 给出 $\|\sigma_{N-1}u_M-u_M\|_2\to0$，故由归一化测度上的柯西–施瓦茨不等式，同一差在 $L^1$ 中也趋于零。因此
+$$
+\limsup_{N\to\infty}\|\sigma_{N-1}u-u\|_1\le 2\|u-u_M\|_1 .
+$$
+令 $M\to\infty$ 即得 $L^1$ 收敛。
+
+现在取 $u=f-g$。非零频率全消失，所以所有 $\sigma_{N-1}u$ 等于同一个常数 $\widehat u(0)=\widehat f(0)-\widehat g(0)$；由 $L^1$ 收敛，$u$ 几乎处处等于这个常数。若 $f,g$ 都连续，零测集上的例外也不可能存在。只要求可积时，可以取 $g\equiv0$，而令 $f$ 在 $2\pi\mathbb Z$ 上取 $1$、其余处取 $0$；这样所有 Fourier 系数仍是零，但 $f-g$ 并不处处为零。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 由命题 5.2 的模平方公式及三角不等式，$F_{N-1}(t)\le N$。又因正弦函数在 $[0,\pi/2]$ 上凹，$\sin(|t|/2)\ge |t|/\pi$ 对 $|t|\le \pi$ 成立。由命题 5.3 的正弦商公式，对 $0<|t|\le\pi$ 有 $F_{N-1}(t)\le\pi^2/(Nt^2)$。
+
+用卷积公式、单位质量、核的偶性和题设的 Hölder 条件，逐点误差不超过
+$$
+\begin{aligned}
+\frac L\pi\int_0^\pi t^\alpha F_{N-1}(t)\,dt
+&\le \frac L\pi\left(N\int_0^{\pi/N}t^\alpha\,dt+
+\frac{\pi^2}N\int_{\pi/N}^{\pi}t^{\alpha-2}\,dt\right)\\
+&=\frac{L\pi^\alpha}{N^\alpha}
+\left[\frac1{1+\alpha}+\frac{1-N^{\alpha-1}}{1-\alpha}\right].
+\end{aligned}
+$$
+界与 $x$ 无关。若 $N=1$，后一段为空，第二项为零。对固定的 $N$，写 $N^{\alpha-1}=e^{-(1-\alpha)\log N}$，得到 $(1-N^{\alpha-1})/(1-\alpha)\to \log N$；第一项趋于 $1/2$。这正是指数为 $1$ 时直接积分 $t^{-1}$ 得到的对数。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 由 $K$ 的紧性与 $U$ 的开性，可取 $0<\eta<\pi$，使 $K+[-\eta,\eta]\subset U$。具体地，若 $U$ 的补集非空，到该闭集的距离函数连续且在 $K$ 上处处为正，故在 $K$ 上的最小值为正，取 $\eta$ 小于这个最小值即可。若补集为空，任取 $0<\eta<\pi$。集合 $K+[-\eta,\eta]$ 是紧集，$f$ 在其上一致连续。
+
+给定 $\varepsilon>0$，取 $0<\delta\le\eta$，使对所有 $x\in K$ 和 $|t|<\delta$，都有 $|f(x-t)-f(x)|<\varepsilon/2$。由命题 5.2 和 5.3，误差可用 $|f(x-t)-f(x)|$ 对 $F_{N-1}(t)\,dm(t)$ 的积分来控制。近处部分由单位质量控制在 $\varepsilon/2$ 以内。令 $M=\sup_{x\in K}|f(x)|<\infty$，则用命题 5.3 的逐点尾界，远处部分至多为
+$$
+\frac{1}{N\sin^2(\delta/2)}
+\int_{-\pi}^{\pi}\bigl(|f(x-t)|+|f(x)|\bigr)\,dm(t)
+\le \frac{\|f\|_1+M}{N\sin^2(\delta/2)}.
+$$
+最后一步用了 $|f|$ 的整周期积分不随区间平移而改变。取 $N$ 足够大，远处部分也小于 $\varepsilon/2$，而这个选择与 $x\in K$ 无关。因此收敛在 $K$ 上一致。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** $q(x)$ 等于 $x$ 到集合 $2\pi\mathbb Z$ 的距离。对任意 $z\in2\pi\mathbb Z$，有 $|x-z|\le|x-y|+|y-z|$。对 $z$ 取下确界，得到 $q(x)\le |x-y|+q(y)$；交换 $x,y$，就有 $|q(x)-q(y)|\le|x-y|$。
+
+命题 5.2 的积分公式以及命题 5.3 的偶性和正弦商公式给出
+$$
+\sigma_{N-1} q(0)=\frac1{\pi N}\int_0^\pi
+\frac{t\sin^2(Nt/2)}{\sin^2(t/2)}\,dt
+\ge \frac4{\pi N}\int_0^{N\pi/2}\frac{\sin^2 u}{u}\,du.
+$$
+此处先用 $\sin(t/2)\le t/2$，再令 $u=Nt/2$。记 $m=\lfloor N/2\rfloor$。对 $1\le r\le m$，区间 $((r-1)\pi,r\pi]$ 包含在积分区间内。在这段上，$1/u\ge1/(r\pi)$，而 $\sin^2 u$ 的积分为 $\pi/2$，所以每段对最后一个积分的贡献至少为 $1/(2r)$。相加即得
+$$
+\sigma_{N-1} q(0)\ge\frac2{\pi N}\sum_{r=1}^{m}\frac1r.
+$$
+由于 $q(0)=0$，$N\|\sigma_{N-1} q-q\|_\infty$ 至少为右端乘以 $N$。调和和 $\sum_{r=1}^m1/r\ge\log(m+1)$ 随 $m$ 增大而无界，故所说的常数 $C$ 不存在。
+
+</div>

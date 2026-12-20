@@ -34,7 +34,7 @@ export function parameters(input = {}) {
     throw RangeError("Invalid discrete capture scene mode");
   return p;
 }
-function display(linear, mapping) {
+export function display(linear, mapping) {
   return mapping ? shoulder(linear, 0.6) : Math.min(1, Math.max(0, linear));
 }
 export function pixel(input, ev) {

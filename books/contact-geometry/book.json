@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "contact-geometry",
+  "title": "接触几何",
+  "description": "接触几何的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-contact-geometry",
+      "file": "01_introduction_to_contact_geometry.md",
+      "title": "第一章　不能贴成曲面的二维切平面"
+    },
+    {
+      "id": "legendrian-curves",
+      "file": "02_legendrian_curves.md",
+      "title": "第二章　接触平面中的曲线怎样投影"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

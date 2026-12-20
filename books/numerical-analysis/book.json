@@ -44,6 +44,11 @@
       "title": "第六章　二分法与受保护的 Newton 迭代"
     },
     {
+      "id": "composite-simpson-error",
+      "file": "07_composite_simpson_error.md",
+      "title": "第七章　复合 Simpson 公式与误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1,0 +1,292 @@
+# MSC2020 二级覆盖与写作队列
+
+分类代码取自 [MSC2020 官方数据表](https://msc2020.org/MSC_2020.csv)（2026-12-20 核对）。官方介绍概述给出 529 个二级类，本次下载数据中按实际 `NNLxx` 形式逐条抽取到 534 个唯一代码。校验 SHA-256 为 `f7c889354c202551fe01f89bad2ae95ccadec4c57ac1f6f9de38bbd658d3c78c`。本表使用同一数据快照中的 534 个代码；代码名称与叶级分类以官方表为准。
+
+表中代码省略末尾 `xx`。旧章入口为已有章或明确先修，新章入口为新落盘正文，研究导读为已落盘的近期专题入口。每个标记仅说明存在教学材料；整类的核心结果、关键证明、反例、实例及习题仍需逐项验收。未定位项将按一级矩阵分派并细化。
+
+分类来源与授权说明见 [MSC2020 官网](https://msc2020.org/)。这里仅登记分类代码和 Curio 自建的写作任务及证据，不复刻官方分类描述。密码保护相关的混合方向限使用范围内的良性数学部分。
+
+## 全量二级代码盘点
+
+| 一级 | 既有入口代码 | 新正文入口代码 | 新研究导读代码 | 尚未定位正文或研究导读的代码 |
+| --- | --- | --- | --- | --- |
+| 00 | — | — | — | 00A, 00B |
+| 01 | — | — | — | 01A |
+| 03 | 03B, 03C, 03E, 03G | 03B, 03E, 03F | 03F | 03A, 03D, 03H |
+| 05 | — | 05A, 05C, 05D | 05D | 05B, 05E |
+| 06 | 06E | 06A, 06B | — | 06C, 06D, 06F |
+| 08 | 08B | 08A | — | 08C |
+| 11 | 11G | 11A, 11F, 11N | — | 11B, 11C, 11D, 11E, 11H, 11J, 11K, 11L, 11M, 11P, 11R, 11S, 11T, 11U, 11Y, 11Z |
+| 12 | 12E, 12F | 12J | — | 12D, 12G, 12H, 12K, 12L |
+| 13 | 13A, 13C, 13D, 13E, 13H, 13J | 13A, 13H | — | 13B, 13F, 13G, 13L, 13M, 13N, 13P |
+| 14 | 14A, 14F, 14G | 14A, 14R | 14F | 14B, 14C, 14D, 14E, 14H, 14J, 14K, 14L, 14M, 14N, 14P, 14Q, 14T |
+| 15 | — | 15A, 15B | — | — |
+| 16 | 16D, 16E, 16G | — | — | 16B, 16H, 16K, 16L, 16N, 16P, 16R, 16S, 16T, 16U, 16W, 16Y, 16Z |
+| 17 | — | 17B | — | 17A, 17C, 17D |
+| 18 | 18A, 18B, 18C, 18D, 18E, 18F, 18G, 18M, 18N | — | — | — |
+| 19 | — | 19A | — | 19B, 19C, 19D, 19E, 19F, 19G, 19J, 19K, 19L, 19M |
+| 20 | 20A, 20C, 20D, 20K | 20C | — | 20B, 20E, 20F, 20G, 20H, 20J, 20L, 20M, 20N, 20P |
+| 22 | 22A | 22E | — | 22B, 22C, 22D, 22F |
+| 26 | — | 26A | — | 26B, 26C, 26D, 26E |
+| 28 | 28C | 28A | 28A | 28B, 28D, 28E |
+| 30 | — | 30A | — | 30B, 30C, 30D, 30E, 30F, 30G, 30H, 30J, 30K, 30L |
+| 31 | — | — | — | 31A, 31B, 31C, 31D, 31E |
+| 32 | 32C, 32Q | 32A | — | 32B, 32D, 32E, 32F, 32G, 32H, 32J, 32K, 32L, 32M, 32N, 32P, 32S, 32T, 32U, 32V, 32W |
+| 33 | — | 33B | — | 33C, 33D, 33E, 33F |
+| 34 | — | 34A | — | 34B, 34C, 34D, 34E, 34F, 34G, 34H, 34K, 34L, 34M, 34N |
+| 35 | — | 35K, 35L | 35Q | 35A, 35B, 35C, 35D, 35E, 35F, 35G, 35H, 35J, 35M, 35N, 35P, 35R, 35S |
+| 37 | — | 37B, 37C | — | 37A, 37D, 37E, 37F, 37G, 37H, 37J, 37K, 37L, 37M, 37N, 37P |
+| 39 | — | 39A | — | 39B |
+| 40 | — | 40A | — | 40B, 40C, 40D, 40E, 40F, 40G, 40H, 40J |
+| 41 | — | 41A | 41A | — |
+| 42 | — | 42A | 42A | 42B, 42C |
+| 43 | — | — | — | 43A |
+| 44 | — | 44A | — | — |
+| 45 | — | 45D | — | 45A, 45B, 45C, 45E, 45F, 45G, 45H, 45J, 45K, 45L, 45M, 45N, 45P, 45Q, 45R |
+| 46 | 46M | 46B, 46E | — | 46A, 46C, 46F, 46G, 46H, 46J, 46K, 46L, 46N, 46S, 46T |
+| 47 | — | 47A | — | 47B, 47C, 47D, 47E, 47F, 47G, 47H, 47J, 47L, 47N, 47S |
+| 49 | — | 49J, 49K | — | 49L, 49M, 49N, 49Q, 49R, 49S |
+| 51 | 51F | 51A | — | 51B, 51C, 51D, 51E, 51G, 51H, 51J, 51K, 51L, 51M, 51N, 51P |
+| 52 | — | 52A | 52A | 52B, 52C |
+| 53 | — | 53A, 53B, 53C | 53C | 53D, 53E, 53Z |
+| 54 | 54A, 54B, 54C, 54D, 54E, 54F, 54G, 54H | — | — | 54J |
+| 55 | 55M, 55N, 55P, 55Q, 55R, 55T, 55U | — | — | 55S |
+| 57 | 57N, 57Q | 57R | — | 57K, 57M, 57P, 57S, 57T, 57Z |
+| 58 | — | 58A | — | 58B, 58C, 58D, 58E, 58H, 58J, 58K, 58Z |
+| 60 | — | 60A, 60E, 60F | 60F | 60B, 60C, 60D, 60G, 60H, 60J, 60K, 60L |
+| 62 | — | 62E, 62F, 62J | — | 62A, 62B, 62C, 62D, 62G, 62H, 62K, 62L, 62M, 62N, 62P, 62Q, 62R |
+| 65 | — | 65D, 65F, 65G, 65L | 65F | 65A, 65B, 65C, 65E, 65H, 65J, 65K, 65M, 65N, 65P, 65Q, 65R, 65S, 65T, 65Y, 65Z |
+| 68 | — | 68Q | — | 68M, 68N, 68P, 68R, 68T, 68U, 68V, 68W |
+| 70 | — | 70B, 70H, 70J | — | 70A, 70C, 70E, 70F, 70G, 70K, 70L, 70M, 70P, 70Q, 70S |
+| 74 | — | 74A | — | 74B, 74C, 74D, 74E, 74F, 74G, 74H, 74J, 74K, 74L, 74M, 74N, 74P, 74Q, 74R, 74S |
+| 76 | — | 76A, 76B | — | 76D, 76E, 76F, 76G, 76H, 76J, 76K, 76L, 76M, 76N, 76P, 76Q, 76R, 76S, 76T, 76U, 76V, 76W, 76X, 76Y, 76Z |
+| 78 | — | 78A | — | 78M |
+| 80 | — | — | — | 80A, 80M |
+| 81 | — | 81P | — | 81Q, 81R, 81S, 81T, 81U, 81V |
+| 82 | — | 82B | — | 82C, 82D, 82M |
+| 83 | — | — | — | 83A, 83B, 83C, 83D, 83E, 83F |
+| 85 | — | — | — | 85A |
+| 86 | — | — | — | 86A |
+| 90 | — | 90C | 90C | 90B |
+| 91 | — | 91A | — | 91B, 91C, 91D, 91E, 91F, 91G |
+| 92 | — | — | — | 92B, 92C, 92D, 92E, 92F |
+| 93 | — | 93B | — | 93A, 93C, 93D, 93E |
+| 94 | — | 94A | — | 94B, 94C, 94D |
+| 97 | — | — | — | 97A, 97B, 97C, 97D, 97E, 97F, 97G, 97H, 97I, 97K, 97M, 97N, 97P, 97U |
+
+全表唯一代码 534；已有入口 57，新正文章入口 75，新研究导读入口 12（可能交叉）。尚未定位入口 407。未定位须继续查书或安排新章。
+
+## 具体章证据
+
+| 二级码 | 既有入口 | 新章 | 研究导读 |
+| --- | --- | --- | --- |
+| 03B | [正则逻辑的范畴解释](category-theory/45_exact_completions_relations_allegories_and_regular_logic.md) | [命题与量词](formal-mathematics/02_propositions_and_quantifiers.md) | — |
+| 03C | [语法范畴及模型接口](category-theory/44_syntactic_categories_classifying_toposes_and_tripos.md) | — | — |
+| 03E | [集合层级与小性](condensed-mathematics/volume-1/A_universes_and_size.md) | [集合、函数、关系](logic-and-set-theory/01_sets_relations_and_functions.md) | — |
+| 03F | — | [依赖指标等式与保表传输（纸笔）](formal-mathematics/06_equality_substitution_and_transport.md) | [Carleson 定理形式化和语义核对](formal-mathematics/FRONTIER.md) |
+| 03G | [正则逻辑的代数结构](category-theory/45_exact_completions_relations_allegories_and_regular_logic.md) | — | — |
+| 05A | — | [整数系数形式生成函数和计数规则](combinatorics-and-graph-theory/06_generating_functions.md) | — |
+| 05C | — | [平面图和 Euler 公式](combinatorics-and-graph-theory/04_planar_graphs_and_euler.md) | — |
+| 05D | — | [Mantel 与 Turán 极值定理](combinatorics-and-graph-theory/07_extremal_graphs_and_turan.md) | [Ramsey 上界](combinatorics-and-graph-theory/FRONTIER.md) |
+| 06A | — | [偏序、链、上界和确界](ordered-sets-and-lattices/01_partial_orders_and_bounds.md) | — |
+| 06B | — | [完备格、闭包及 Tarski 不动点](ordered-sets-and-lattices/03_complete_lattices_and_monotone_maps.md) | — |
+| 06E | [Boolean 代数与 Stone 对偶](point-set-topology/13_boolean_algebras_and_stone_duality.md) | — | — |
+| 08A | — | [运算签名、同态与项求值](universal-algebra/01_signatures_and_homomorphisms.md) | — |
+| 08B | [单子及代数的部分先修](category-theory/07_monads_and_algebras.md) | — | — |
+| 11A | — | [整除、素数和无穷性](classical-number-theory/01_divisibility_and_primes.md) | — |
+| 11F | — | [有限群表示作为先修](langlands-program/03_finite_representations_and_invariant_subspaces.md) | — |
+| 11G | [算术张量几何专题入口](arithmetic-tensor-geometry/13_applications.md) | — | — |
+| 11N | — | [除数和的平均与基本渐近界](classical-number-theory/03_harmonic_sums_and_arithmetic_means.md) | — |
+| 12E | [域的基础性质](abstract-algebra/07_field_extensions_and_finite_fields.md) | — | — |
+| 12F | [有限域扩张及 Galois 对应](abstract-algebra/08_finite_galois_theory.md) | — | — |
+| 12J | — | [形式 Laurent 级数的赋值与超度量](langlands-program/06_valuations_and_formal_local_fields.md) | — |
+| 13A | [交换环基本工具](abstract-algebra/05_rings_ideals_and_quotients.md) | [素理想](commutative-algebra-and-algebraic-geometry/02_prime_spectrum_and_basic_opens.md) | — |
+| 13C | [模、生成元与关系](abstract-algebra/09_modules_and_presentations.md) | — | — |
+| 13D | [Tor 与平坦分解](homological-algebra/07_tor_and_flat_resolutions.md) | — | — |
+| 13E | [Noether 条件](abstract-algebra/14_noetherian_rings_and_completion.md) | — | — |
+| 13H | [局部环的先修](abstract-algebra/13_localization_and_base_change.md) | [局部化和局部环](commutative-algebra-and-algebraic-geometry/03_local_rings_and_localization.md) | — |
+| 13J | [完备化](abstract-algebra/14_noetherian_rings_and_completion.md) | — | — |
+| 14A | [仿射和射影直线](sheaf-theory/10_affines_and_projective_line.md) | [闭子概形与幂零结构](commutative-algebra-and-algebraic-geometry/07_closed_subschemes_and_nilpotent_structure.md) | — |
+| 14F | [Čech 比较与上同调接口](sheaf-theory/08_cech_complexes_and_comparison.md) | — | [几何 Langlands 范畴等价](commutative-algebra-and-algebraic-geometry/FRONTIER.md) |
+| 14G | [既有算术比较专题](arithmetic-tensor-geometry/13_applications.md) | — | — |
+| 14R | — | [素谱的拓扑入口](commutative-algebra-and-algebraic-geometry/02_prime_spectrum_and_basic_opens.md) | — |
+| 15A | — | [特征空间与对角化](linear-algebra/06_eigenvalues_and_invariant_subspaces.md) | — |
+| 15B | — | [实对称矩阵的谱定理](linear-algebra/07_spectral_theorem_for_real_symmetric_matrices.md) | — |
+| 16D | [模与表示](abstract-algebra/09_modules_and_presentations.md) | — | — |
+| 16E | [投射、内射分解](homological-algebra/04_projective_and_injective_resolutions.md) | — | — |
+| 16G | [群代数表示](abstract-algebra/15_group_algebras_and_representations.md) | — | — |
+| 17B | — | [交换子及李代数理想](lie-groups-and-algebras/01_lie_brackets_and_matrix_algebras.md) | — |
+| 18A | [范畴、函子、自然变换](category-theory/01_categories_functors_natural_transformations.md) | — | — |
+| 18B | [可表对象与生成元](category-theory/05_representables_density_generators.md) | — | — |
+| 18C | [单子与代数](category-theory/07_monads_and_algebras.md) | — | — |
+| 18D | [极限、余极限](category-theory/03_limits_and_colimits.md) | — | — |
+| 18E | [正合与阿贝尔范畴](category-theory/13_exact_abelian_grothendieck_categories.md) | — | — |
+| 18F | [站点、层与 Topos](category-theory/14_sites_sheaves_and_topoi.md) | — | — |
+| 18G | [导出函子](homological-algebra/05_derived_functors.md) | — | — |
+| 18M | [幺半范畴](category-theory/08_monoidal_categories.md) | — | — |
+| 18N | [单纯集合与拟范畴](category-theory/17_simplicial_sets_and_quasicategories.md) | — | — |
+| 19A | — | [Grothendieck 群的构造及泛性质](k-theory/01_commutative_monoids_and_grothendieck_groups.md) | — |
+| 20A | [群与同态](abstract-algebra/01_groups_and_homomorphisms.md) | — | — |
+| 20C | [表示基础](abstract-algebra/15_group_algebras_and_representations.md) | [Schur 引理与特征标正交](langlands-program/04_schur_lemma_and_characters.md) | — |
+| 20D | [有限群作用及 Sylow](abstract-algebra/03_group_actions_and_sylow.md) | — | — |
+| 20K | [有限生成阿贝尔群的模论入口](abstract-algebra/10_pid_modules_and_smith_normal_form.md) | — | — |
+| 22A | [profinite 对象的拓扑先修](point-set-topology/12_profinite_spaces_and_finite_quotients.md) | — | — |
+| 22E | — | [矩阵指数与单参数子群](lie-groups-and-algebras/03_exponential_and_one_parameter_groups.md) | — |
+| 26A | — | [微积分基本定理及换元、分部积分](mathematical-analysis/06_fundamental_theorem_of_calculus.md) | — |
+| 28A | — | [单调收敛及 Riemann–Lebesgue 积分一致性](measure-and-integration/05_monotone_convergence_and_additivity.md) | [Kakeya 的覆盖维数入口](mathematical-analysis/FRONTIER.md) |
+| 28C | [凝聚框架中的测度例子](condensed-mathematics/volume-4/05_analytic_ring_examples.md) | — | — |
+| 30A | — | [幂级数、Liouville 定理及代数基本定理](complex-analysis/04_holomorphic_power_series_and_liouville.md) | — |
+| 32A | — | [圆盘积上的柯西公式和局部幂级数](several-complex-variables/01_polydiscs_and_holomorphic_expansions.md) | — |
+| 32C | [第三卷复几何专题目录，正文待逐章细分](condensed-mathematics/volume-3/README.md) | — | — |
+| 32Q | [复几何专题目录，待逐章细分](condensed-mathematics/volume-3/README.md) | — | — |
+| 33B | — | [Gamma 积分及递推](special-functions/01_gamma_function_and_factorials.md) | — |
+| 34A | — | [常系数线性系统](differential-equations-and-computation/03_linear_ode_systems.md) | — |
+| 35K | — | [热方程弱最大值原理](partial-differential-equations/02_heat_maximum_principle.md) | — |
+| 35L | — | [一维波方程、达朗贝尔公式与能量](partial-differential-equations/03_wave_equation_and_energy.md) | — |
+| 35Q | — | — | [流体方程的残差估计](differential-equations-and-computation/FRONTIER.md) |
+| 37B | — | [离散迭代与固定点](dynamical-systems/01_iteration_and_fixed_point_stability.md) | — |
+| 37C | — | [自治方程、最大局部流和连续依赖](dynamical-systems/03_continuous_flows_from_ode.md) | — |
+| 39A | — | [一阶线性递推与初值解](difference-and-functional-equations/01_linear_recurrences_and_initial_data.md) | — |
+| 40A | — | [数项级数的收敛、绝对收敛及交错判据](mathematical-analysis/08_series_and_absolute_convergence.md) | — |
+| 41A | — | [Bernstein 一致逼近](approximation-theory/01_bernstein_polynomials_and_uniform_approximation.md) | [再生核空间中的 Bernstein 逼近](approximation-theory/FRONTIER.md) |
+| 42A | — | [Dirichlet、Fejér 核及一致收敛](fourier-and-harmonic-analysis/02_dirichlet_and_fejer_kernels.md) | [Fejér 平均在连续点闭集上一致收敛](fourier-and-harmonic-analysis/FRONTIER.md) |
+| 44A | — | [Laplace 变换、导数公式和初值方程](integral-transforms-and-equations/01_laplace_transforms_of_functions.md) | — |
+| 45D | — | [ODE 的特殊 Volterra 积分式](differential-equations-and-computation/01_initial_value_and_integral_equations.md) | — |
+| 46B | — | [Banach 完备空间](functional-analysis/01_norms_and_banach_spaces.md) | — |
+| 46E | — | [连续泛函与对偶完备性](functional-analysis/03_linear_functionals_and_dual_spaces.md) | — |
+| 46M | [liquid 化、连续与正合](condensed-mathematics/volume-4/06_liquid_functional_analysis_examples.md) | — | — |
+| 47A | — | [有界线性算子](functional-analysis/02_bounded_linear_operators.md) | — |
+| 49J | — | [有限维凸极小问题入口](optimization-and-variational-methods/01_convexity_and_minimization.md) | — |
+| 49K | — | [凸共轭和弱对偶](optimization-and-variational-methods/03_convex_conjugates_and_duality.md) | — |
+| 51A | — | [仿射子空间与重心坐标](affine-and-projective-geometry/01_affine_lines_and_barycentric_coordinates.md) | — |
+| 51F | [度量与收敛的先修](point-set-topology/01_metric_spaces_and_convergence.md) | — | — |
+| 52A | — | [Carathéodory 凸包定理和支撑函数](convex-and-discrete-geometry/01_convex_hulls_and_support.md) | [Bourgain 切片定理](convex-and-discrete-geometry/FRONTIER.md) |
+| 53A | — | [正则曲线与弧长](differential-geometry/01_regular_curves_and_arclength.md) | — |
+| 53B | — | [切空间与切丛](differential-geometry/03_tangent_vectors_and_differentials.md) | — |
+| 53C | — | [黎曼度量坐标律及曲线长度](differential-geometry/07_riemannian_metrics.md) | [稳定极小超曲面](differential-geometry/FRONTIER.md) |
+| 54A | [拓扑与基](point-set-topology/02_topological_spaces_and_bases.md) | — | — |
+| 54B | [子空间、积及商](point-set-topology/03_subspaces_products_and_quotients.md) | — | — |
+| 54C | [连续映射与度量化](point-set-topology/10_continuous_functions_and_metrization.md) | — | — |
+| 54D | [分离与可数性](point-set-topology/05_separation_and_countability.md) | — | — |
+| 54E | [度量空间](point-set-topology/01_metric_spaces_and_convergence.md) | — | — |
+| 54F | [连通与道路](point-set-topology/08_connectedness_and_paths.md) | — | — |
+| 54G | [极不连通空间](point-set-topology/14_extremal_disconnectedness_and_projective_covers.md) | — | — |
+| 54H | [拓扑与 Boolean 代数接口](point-set-topology/13_boolean_algebras_and_stone_duality.md) | — | — |
+| 55M | [基本群与 van Kampen](algebraic-topology/02_fundamental_group_and_van_kampen.md) | — | — |
+| 55N | [奇异同调](algebraic-topology/05_singular_homology.md) | — | — |
+| 55P | [同伦与形变收缩](algebraic-topology/01_homotopy_and_deformation_retracts.md) | — | — |
+| 55Q | [高阶同伦](algebraic-topology/10_higher_homotopy_and_fibrations.md) | — | — |
+| 55R | [纤维化](algebraic-topology/10_higher_homotopy_and_fibrations.md) | — | — |
+| 55T | [Serre 谱序列](algebraic-topology/12_serre_spectral_sequence.md) | — | — |
+| 55U | [同伦中的范畴工具](algebraic-topology/14_homotopy_limits_and_colimits.md) | — | — |
+| 57N | [流形定向与对偶](algebraic-topology/09_orientation_and_duality.md) | — | — |
+| 57Q | [胞腔结构的先修](algebraic-topology/04_cw_complexes_and_cofibrations.md) | — | — |
+| 57R | — | [光滑结构入口](differential-geometry/02_charts_and_smooth_manifolds.md) | — |
+| 58A | — | [矩形取向及平面 Stokes 公式](differential-geometry/06_stokes_on_rectangles.md) | — |
+| 60A | — | [有限概率空间](probability-and-statistics/01_finite_probability_and_conditioning.md) | — |
+| 60E | — | [连续密度和分布函数](probability-and-statistics/06_continuous_probability_densities.md) | — |
+| 60F | — | [独立同分布的弱大数定律](probability-and-statistics/07_weak_law_of_large_numbers.md) | [高维正态逼近](probability-and-statistics/FRONTIER.md) |
+| 62E | — | [联合和条件分布的统计先修](probability-and-statistics/04_joint_distributions_and_conditioning.md) | — |
+| 62F | — | [有限参数模型和偏差方差分解](probability-and-statistics/05_sampling_and_estimators.md) | — |
+| 62J | — | [最小二乘为线性回归先修](optimization-and-variational-methods/02_projections_and_least_squares.md) | — |
+| 65D | — | [Lagrange 插值和余项估计](numerical-analysis/03_interpolation_and_error.md) | — |
+| 65F | — | [三角分解与残差误差界](numerical-analysis/05_linear_systems_factorization_and_residuals.md) | [数值秩的随机估计](linear-algebra/FRONTIER.md) |
+| 65G | — | [相对误差与条件数](numerical-analysis/01_errors_and_conditioning.md) | — |
+| 65L | — | [显式中点法全局误差](differential-equations-and-computation/07_midpoint_time_stepping_and_error.md) | — |
+| 68Q | — | [有限字和确定自动机的形式语言](mathematical-computer-science/01_finite_words_and_automata.md) | — |
+| 70B | — | [一维位置、速度、加速度](classical-mechanics/01_motion_and_energy.md) | — |
+| 70H | — | [驻轨和 Lagrange 方程](classical-mechanics/03_generalized_coordinates_and_lagrange_equations.md) | — |
+| 70J | — | [理想谐振子初值解](classical-mechanics/01_motion_and_energy.md) | — |
+| 74A | — | [小应变、形变梯度和刚体运动](mathematical-elasticity/01_deformation_and_infinitesimal_strain.md) | — |
+| 76A | — | [固定矩形守恒、连续性方程与速度散度](mathematical-fluid-dynamics/01_velocity_fields_and_mass_conservation.md) | — |
+| 76B | — | [常正密度的不可压缩质量守恒先修](mathematical-fluid-dynamics/01_velocity_fields_and_mass_conservation.md) | — |
+| 78A | — | [光程极小与平面界面折射](mathematical-optics/01_optical_paths_and_refraction.md) | — |
+| 81P | — | [有限维状态及正交测量的数学基础](mathematics-of-quantum-theory/01_complex_states_and_orthogonal_measurements.md) | — |
+| 82B | — | [有限 Gibbs 分布与配分函数](mathematical-statistical-mechanics/01_finite_gibbs_distributions_and_partition_functions.md) | — |
+| 90C | — | [凸次梯度、最优性与求和条件](optimization-and-variational-methods/07_convex_subgradients_and_optimality.md) | [光滑凸优化步长研究](optimization-and-variational-methods/FRONTIER.md) |
+| 91A | — | [有限零和博弈及 minimax 定理](mathematical-game-theory/01_finite_zero_sum_games.md) | — |
+| 93B | — | [离散线性状态可达性](mathematical-control/01_linear_state_models_and_reachability.md) | — |
+| 94A | — | [熵的链式法则与有限条件独立](information-theory/03_chain_rules_and_finite_markov_relations.md) | — |
+
+## 已细化的首轮写作单位
+
+现阶段按读者先修推进。每条需产出可独立阅读的实质章和题解。经典基础的第一轮可与已就绪的高阶书并发，其余在先修就绪后继续；同一分类可延伸多章。已落盘的任务标出局部正文证据，审校状态以写作进度为准。
+
+| 二级码 | 教材落点 | 具体正文任务 | 先修 | 当前章证据 |
+| --- | --- | --- | --- | --- |
+| 03B | 候选/形式化 | 命题和量词的引入消去；纸笔证明与 Lean 语义 | 初等集合与函数 | [有对应正文入口](formal-mathematics/02_propositions_and_quantifiers.md) |
+| 03F | 候选/形式化 | 归纳论证、类型与证明对象 | 递归、逻辑 | [有对应正文入口](formal-mathematics/06_equality_substitution_and_transport.md) |
+| 03E | 逻辑与集合论 | 偏序与关系、基数、选择、公理的典型作用 | 初等集合 | [有对应正文入口](logic-and-set-theory/01_sets_relations_and_functions.md) |
+| 06A | 序与格 | 偏序、上下界、链、有限格 | 集合 | [有对应正文入口](ordered-sets-and-lattices/01_partial_orders_and_bounds.md) |
+| 05C | 组合数学 | 顶点着色、色数、完全图与二部图 | 图与树 | [有对应正文入口](combinatorics-and-graph-theory/03_vertex_colorings_and_bipartite_graphs.md) |
+| 05D | 组合数学 | 极值集合与图、Ramsey 的经典界 | 计数、图论 | [有对应正文入口](combinatorics-and-graph-theory/07_extremal_graphs_and_turan.md) |
+| 11A | 经典数论 | 整除、素数、同余的基本纸笔命题 | 整数运算 | [有对应正文入口](classical-number-theory/01_divisibility_and_primes.md) |
+| 11F | Langlands | 角色和表示的基础接口，模形式先修随后 | 群、线代、复分析 | [有对应正文入口](langlands-program/02_representations_and_characters.md) |
+| 11M | 解析数论 | Dirichlet 级数的收敛与 Euler 乘积的经典证明 | 级数、复分析、算术 | 待正文或具体复核 |
+| 11R | 代数数论 | 代数整数及二次数域的结构性小例子 | 域扩张、理想 | 待正文或具体复核 |
+| 11S | 代数数论 | 赋值和完备域作为局部对象的概念入口 | 度量完备、域 | 待正文或具体复核 |
+| 12J | 赋值理论 | 赋值、相应拓扑及完备性 | 域论、拓扑 | [有对应正文入口](langlands-program/06_valuations_and_formal_local_fields.md) |
+| 13H | 交换代数 | 局部化、局部环及局部截面 | 素谱、环 | [有对应正文入口](commutative-algebra-and-algebraic-geometry/03_local_rings_and_localization.md) |
+| 14A | 代数几何 | 仿射概形与环同态、基本例子 | 素谱、结构层 | [有对应正文入口](commutative-algebra-and-algebraic-geometry/07_closed_subschemes_and_nilpotent_structure.md) |
+| 14H | 代数曲线 | 曲线的仿射与射影表示、局部参数 | 仿射概形、局部环 | 待正文或具体复核 |
+| 15A | 线性代数 | 线性映射、矩阵及变基 | 基与维数 | [有对应正文入口](linear-algebra/03_linear_maps_and_change_of_basis.md) |
+| 15B | 矩阵分析 | 对称矩阵与正交对角化 | 内积、特征值 | [有对应正文入口](linear-algebra/07_spectral_theorem_for_real_symmetric_matrices.md) |
+| 17B | 李代数 | 矩阵的交换子与 Jacobi 恒等式 | 矩阵、群 | [有对应正文入口](lie-groups-and-algebras/01_lie_brackets_and_matrix_algebras.md) |
+| 19A | K 理论 | 幂等矩阵与 Grothendieck 群的思想 | 投射模、直和 | [有对应正文入口](k-theory/01_commutative_monoids_and_grothendieck_groups.md) |
+| 22E | 李群 | 矩阵李群、群作用与局部坐标 | 流形、群 | [有对应正文入口](lie-groups-and-algebras/03_exponential_and_one_parameter_groups.md) |
+| 26A | 数学分析 | 连续与一致连续、反例；导数与积分接续 | 数列极限 | [有对应正文入口](mathematical-analysis/03_continuity_and_uniform_continuity.md) |
+| 26B | 多元分析 | 方向导数与总微分、链式法则 | 一元微积分、线代 | 待正文或具体复核 |
+| 28A | 测度论 | σ 代数、可列可加与测度连续性 | 集合、数列 | [有对应正文入口](measure-and-integration/01_sigma_algebras_and_measures.md) |
+| 30A | 复分析 | 复数、复导数、Cauchy–Riemann 条件 | 一元与多元微分 | [有对应正文入口](complex-analysis/01_complex_plane_and_holomorphic_derivative.md) |
+| 31B | 位势论 | Laplace 方程和调和函数平均值 | 多元微分、积分 | 待正文或具体复核 |
+| 32A | 多复变 | 圆盘积、切片与多重幂级数 | 单复变、积分 | [有对应正文入口](several-complex-variables/01_polydiscs_and_holomorphic_expansions.md) |
+| 76A | 流体力学 | 质量守恒与速度场的基础 | 向量微积分 | [有对应正文入口](mathematical-fluid-dynamics/01_velocity_fields_and_mass_conservation.md) |
+| 33B | 特殊函数 | 指数、对数及其级数和边界 | 微积分、级数 | [有对应正文入口](special-functions/01_gamma_function_and_factorials.md) |
+| 34A | 微分方程 | 常系数线性系统和矩阵解 | 线代、局部存在 | [有对应正文入口](differential-equations-and-computation/03_linear_ode_systems.md) |
+| 35J | PDE | Poisson 方程、边值与最大值原理的基础 | 向量微积分、二阶导数 | 待正文或具体复核 |
+| 35K | PDE | 热方程和分离变量 | ODE、三角函数 | [有对应正文入口](partial-differential-equations/01_heat_equation_and_boundaries.md) |
+| 37B | 动力系统 | 连续映射迭代和轨道 | 拓扑、极限 | [有对应正文入口](dynamical-systems/01_iteration_and_fixed_point_stability.md) |
+| 39A | 差分方程 | 一阶与二阶线性递推 | 数列、线代 | [有对应正文入口](difference-and-functional-equations/01_linear_recurrences_and_initial_data.md) |
+| 40A | 数学分析 | 级数收敛、绝对收敛与反例 | Cauchy 判据 | [有对应正文入口](mathematical-analysis/08_series_and_absolute_convergence.md) |
+| 41A | 逼近论 | Bernstein 多项式与一致逼近 | 连续、有限概率 | [有对应正文入口](approximation-theory/01_bernstein_polynomials_and_uniform_approximation.md) |
+| 42A | Fourier 分析 | 三角正交和 Fourier 系数 | 积分、线代 | [有对应正文入口](fourier-and-harmonic-analysis/01_trigonometric_orthogonality_and_coefficients.md) |
+| 44A | 积分变换 | Laplace 变换与初值方程 | 反常积分、ODE | [有对应正文入口](integral-transforms-and-equations/01_laplace_transforms_of_functions.md) |
+| 46B | 泛函分析 | 范数、完备性、Cauchy 列 | 线代、实分析 | [有对应正文入口](functional-analysis/01_norms_and_banach_spaces.md) |
+| 46C | 泛函分析 | 内积空间、Hilbert 完备性与投影 | 有限维投影、测度 | 待正文或具体复核 |
+| 47A | 算子理论 | 有界线性算子和范数 | Banach 空间 | 待正文或具体复核 |
+| 49K | 优化 | 约束最优性与凸对偶 | 凸性、线代 | [有对应正文入口](optimization-and-variational-methods/03_convex_conjugates_and_duality.md) |
+| 51A | 经典几何 | 仿射空间、直线与射影坐标 | 线代 | [有对应正文入口](affine-and-projective-geometry/01_affine_lines_and_barycentric_coordinates.md) |
+| 52B | 凸几何 | 凸包、有限多面体与支撑面 | 凸集、线代 | 待正文或具体复核 |
+| 53B | 微分几何 | 切空间、微分和切丛 | 坐标、线代 | [有对应正文入口](differential-geometry/03_tangent_vectors_and_differentials.md) |
+| 55R | 几何拓扑 | 具体向量丛与非平凡丛例子 | 流形、同伦 | 待正文或具体复核 |
+| 58C | 整体分析 | 微分形式与外微分 | 流形、多元微积分 | 待正文或具体复核 |
+| 60E | 概率论 | Bernoulli、二项、几何分布 | 有限概率、级数 | [有对应正文入口](probability-and-statistics/03_standard_discrete_distributions.md) |
+| 60F | 概率论 | 弱大数定律和中心极限定理的先修 | 期望、方差与测度 | [有对应正文入口](probability-and-statistics/07_weak_law_of_large_numbers.md) |
+| 62F | 数理统计 | 样本、估计量、无偏与均方误差 | 概率分布 | [有对应正文入口](probability-and-statistics/05_sampling_and_estimators.md) |
+| 65F | 数值分析 | 矩阵条件数与舍入误差 | 矩阵、范数 | [有对应正文入口](numerical-analysis/05_linear_systems_factorization_and_residuals.md) |
+| 65G | 数值分析 | 绝对误差、相对误差和浮点示例 | 实数与误差 | [有对应正文入口](numerical-analysis/01_errors_and_conditioning.md) |
+| 35L | PDE | 一维波动方程、初值与能量 | 偏导、积分 | [有对应正文入口](partial-differential-equations/03_wave_equation_and_energy.md) |
+| 53C | 微分几何 | 黎曼度量、重参数化不变及长度 | 流形、内积 | [有对应正文入口](differential-geometry/07_riemannian_metrics.md) |
+| 68Q | 数学计算 | 有限字语言、自动机及封闭性质 | 集合、递归 | [有对应正文入口](mathematical-computer-science/01_finite_words_and_automata.md) |
+| 74A | 固体力学 | 形变梯度和小应变 | 矩阵、多元微分 | [有对应正文入口](mathematical-elasticity/01_deformation_and_infinitesimal_strain.md) |
+| 68W | 数学计算 | 有限图遍历、循环不变量及正确性 | 图和归纳 | 待正文或具体复核 |
+| 70H | 数学力学 | 动能、势能、Lagrange 方程的具体推导 | ODE、变分 | [有对应正文入口](classical-mechanics/03_generalized_coordinates_and_lagrange_equations.md) |
+| 74B | 固体力学 | 线性应力应变关系与弹性张量 | 矩阵、多元微分 | 待正文或具体复核 |
+| 76B | 流体力学 | 连续性方程与不可压缩模型 | PDE、向量微积分 | [有对应正文入口](mathematical-fluid-dynamics/01_velocity_fields_and_mass_conservation.md) |
+| 78A | 波动与光学 | 波动方程、平面波与边界 | PDE、复数 | [有对应正文入口](mathematical-optics/01_optical_paths_and_refraction.md) |
+| 80A | 热学 | 热量平衡和传热边界条件 | 积分、PDE | 待正文或具体复核 |
+| 81Q | 量子数学 | 有限维态、算子与谱测量 | 复线性代数 | 待正文或具体复核 |
+| 82B | 统计力学 | 离散能级和配分函数 | 概率、指数函数 | [有对应正文入口](mathematical-statistical-mechanics/01_finite_gibbs_distributions_and_partition_functions.md) |
+| 83A | 数学相对论 | 时空间隔和 Lorentz 变换 | 线代、二次型 | 待正文或具体复核 |
+| 85A | 数学天体力学 | 中心力、角动量与二体轨道 | ODE、力学 | 待正文或具体复核 |
+| 86A | 地球系统数学 | 扩散与平流的简化模型 | PDE、流体 | 待正文或具体复核 |
+| 90C | 运筹学 | 线性规划及可行域的几何 | 线代、凸性 | [有对应正文入口](optimization-and-variational-methods/07_convex_subgradients_and_optimality.md) |
+| 91A | 博弈论 | 零和混合策略与极小极大 | 概率、线性规划 | [有对应正文入口](mathematical-game-theory/01_finite_zero_sum_games.md) |
+| 92D | 生命数学 | 种群模型与平衡点的稳定性 | ODE | 待正文或具体复核 |
+| 93B | 控制论 | 有限维线性状态模型、可达与可观测 | 线性系统 | [有对应正文入口](mathematical-control/01_linear_state_models_and_reachability.md) |
+| 94A | 良性信息论 | 有限分布的熵、条件熵与信源概念 | 离散概率、对数 | [有对应正文入口](information-theory/03_chain_rules_and_finite_markov_relations.md) |
+| 97D | 教育研究 | 核心概念理解的观察与证据，须另核文献 | 学科教材、教育学研究 | 待正文或具体复核 |
+
+本轮将 72 个二级码拆出具体优先任务。后续细化逐条更新此表与章证据，未在本表列成具体章的分类仍留在全量盘点，不计覆盖。
+
+所有当前书根及章计数见 [一级覆盖矩阵](MSC2020_COVERAGE_MATRIX.md)，更广工程量见 [写作工程盘点](MODERN_MATHEMATICS_SCOPE_AUDIT.md)。

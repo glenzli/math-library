@@ -642,3 +642,72 @@ Tonelli 公式 (8.1) 用于 $\mathbf 1_N$，给出 $\nu(N_x)=0$ 对 $\mu$ 几乎
 再排除定理 8.4 对 $v$ 给出的不可积截面的参数集。在余下的参数上，$u$ 的相应截面与 $v$ 的截面几乎处处相等，因而可积，积分相等。把两个方向的内积分函数在各自排除的可测零测集上补零，就得到与 $v$ 的外层积分函数几乎处处相等的可测函数。由定理 8.4，两种迭代积分都等于 $\int v\,dm=\int u\,d\bar m$。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** 两个坐标函数在 $(I^2,\mathcal L\otimes\mathcal L)$ 上可测：对实线的 Borel 集 $C$，它们的原像分别是 $(C\cap I)\times I$ 和 $I\times(C\cap I)$。由命题 3.5，同一可测空间上的两个实值可测函数之差仍可测，故 $(x,y)\mapsto x-y$ 可测。$\mathbb Q$ 是可数个闭单点的并，是 Borel 集，因此 $\{(x,y)\in I^2:x-y\in\mathbb Q\}$ 积可测。加上可测矩形 $\{0\}\times I$，仍得积可测集。
+
+竖直截面和水平截面分别为
+$$
+E_x=
+\begin{cases}
+I,&x=0,\\
+(x+\mathbb Q)\cap I,&x\ne 0,
+\end{cases}
+\qquad
+E^y=((y+\mathbb Q)\cap I)\cup\{0\}\quad(y\in I).
+$$
+因为 $\mathbb Q=-\mathbb Q$，两种解法中出现的有理数平移都是上述形式。除 $E_0=I$ 外，列出的截面都至多可数，故长度为零。竖直方向恰在 $x=0$ 处有正长度截面，水平方向没有。两因子均为有限测度，且 $E$ 积可测，由定理 9.3 得 $(\lambda\otimes\lambda)(E)=0$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** 不能。若 $A,B$ 均在 $I$ 中具有全测度，则
+$$
+I\setminus(A\cap B)=(I\setminus A)\cup(I\setminus B)
+$$
+是零集，故 $\lambda(A\cap B)=1$。取 $t\in A\cap B$，则 $(t,t)\in\Delta\cap(A\times B)$。
+
+对每个固定的 $x$，只要从纵坐标中删去 $\{x\}$ 就避开了 $\Delta_x$。定理 9.3 允许纵坐标的例外集依赖于 $x$；它没有断言存在一个对所有 $x\in A$ 都管用的全测度集 $B$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** 若 $W\in\mathcal L$，则 $W\times I$ 是可测矩形，且 $D_W=(W\times I)\cap\Delta$。由例题 9.4，$D_W$ 积可测。
+
+反过来，令 $\delta:I\to I^2$，$\delta(t)=(t,t)$。对于每个 $A,B\in\mathcal L$，有 $\delta^{-1}(A\times B)=A\cap B\in\mathcal L$。原像属于 $\mathcal L$ 的那些子集构成 $I^2$ 上的一个 $\sigma$ 代数，因为取原像保补集和可数并。该 $\sigma$ 代数包含生成矩形，故包含 $\mathcal L\otimes\mathcal L$。若 $D_W$ 积可测，则 $W=\delta^{-1}(D_W)\in\mathcal L$。
+
+取 $W$ 为例题 9.8 中的 $V$，便有 $D_W\notin\mathcal L\otimes\mathcal L$。每个方向的截面都是空集或单点，因而都可测且零测。又因为 $D_W\subseteq\Delta$，而 $\Delta$ 是积可测零集，所以 $D_W$ 属于完成后的积 $\sigma$ 代数，且其完成测度为零。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** $X$ 可由有限子集穷尽，每个有限子集的测度有限，所以 $\mu$ 是 $\sigma$ 有限的。$\mathcal A$ 是幂集，故 $\overline{\mathcal A}=\mathcal A$。另外，$X_0$ 是至多可数个零测单点的并，故 $\mu(X_0)=0$。
+
+若 $E\in\overline{\mathcal P}$，命题 9.9 给出一个 $\mu$ 零集 $S$，使 $E_x\in\overline{\mathcal B}$ 对 $x\notin S$ 成立。若 $\mu(\{x\})>0$，由单调性 $x$ 不可能属于 $S$。这证明了必要性。
+
+反过来，若 $X\setminus X_0$ 上的截面都属于 $\overline{\mathcal B}$，则
+$$
+E\cap((X\setminus X_0)\times Y)
+=\bigcup_{x\in X\setminus X_0}(\{x\}\times E_x)
+$$
+是至多可数个 $\mathcal Q$ 中矩形的并，因而由命题 9.7 属于 $\overline{\mathcal P}$。剩下的部分包含于可测矩形 $X_0\times Y$。这个矩形在 $X_0$ 之外的竖直截面都是空集，故由定理 9.3 为 $\rho$ 零集。剩下的部分也属于 $\overline{\mathcal P}$，于是 $E\in\overline{\mathcal P}$。
+
+命题 9.2 用于完成后的因子表明，$\mathcal Q$ 中的集合在每个 $x$ 处都有 $\overline{\mathcal B}$ 可测截面。反过来，若所有截面都可测，就可把 $E$ 写成至多可数个矩形 $\{x\}\times E_x$ 的并，故 $E\in\mathcal Q$。因此，若 $X_0=\varnothing$，或 $\overline{\mathcal B}$ 已包含 $Y$ 的每个子集，两个 $\sigma$ 代数的截面条件就等价。若两项都不成立，取 $x_0\in X_0$ 和 $V\subseteq Y$、$V\notin\overline{\mathcal B}$。$\{x_0\}\times V$ 满足 $\overline{\mathcal P}$ 的截面条件，却不满足 $\mathcal Q$ 的截面条件，包含便是严格的。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** $\kappa$ 的有限测度集都是有限集，可数个有限集不能覆盖不可数的 $I$。所以 $\kappa$ 不 $\sigma$ 有限。
+
+例题 9.4 中对角线的可数矩形表示仍适用：两边的区间都是各自因子中的可测集。第二个因子的 $\sigma$ 代数是幂集，因而 $I\times V$ 也是生成矩形。于是 $E=\Delta\cap(I\times V)$ 积可测。
+
+当 $x\in V$ 时 $E_x=\{x\}$，否则 $E_x=\varnothing$，所以 $\kappa(E_x)=\mathbf 1_V(x)$。若这个函数在第一因子上可测，则其取值为 $1$ 的集合 $V$ 也应属于 $\mathcal L$，矛盾。对每个 $y$，$E^y$ 都是空集或单点，故 $\lambda(E^y)=0$，这个函数可测。练习 7.5 中两个截面测度函数都可测，只是逐次积分值不同；这里失效得更早：虽然每个截面都可测，且每次内积分都有限，其中一个内积分却不是外变量的可测函数。
+
+</div>

@@ -10,6 +10,8 @@
 2. [吸收链与首次到达时间](02_absorption_and_hitting_times.md)
 3. [分布为何忘掉了马尔可夫链的起点](03_finite_chain_uniform_contraction.md)
 4. [把马尔可夫链倒着播，什么时候看不出区别](04_stationary_reversal_detailed_balance.md)
+5. [有限马尔可夫链的长期报酬](05_finite_chain_reward_poisson_equation.md)
+6. [有限链的回返与再生计数](06_mean_return_cycles.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -17,6 +17,7 @@
 9. [最小二乘与广义逆](09_least_squares_and_pseudoinverse.md)
 10. [二次型、合同与惯性](10_quadratic_forms_and_inertia.md)
 11. [幂零映射的 Jordan 链](11_jordan_chains_for_nilpotent_maps.md)
+12. [广义特征空间与 Jordan 分解](12_jordan_chains_general_eigenvalues.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

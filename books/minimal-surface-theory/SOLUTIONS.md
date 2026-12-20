@@ -362,3 +362,80 @@ $$
 $Y(W)=(-1,1)\times(-1,1)\times\{0\}$，平面面积为 $4$，每点只有一个原像。$Z(W)=[0,1)\times(-1,1)\times\{0\}$，平面面积为 $2$；其中第一坐标为正的点各有两个原像，第一坐标为零的线段只有一个原像且面积为零。因此 $Z$ 的参数面积是像集面积的两倍。两例中都存在导数降秩的点，但面积是否重复，要看覆盖次数，而不是只看有没有降秩。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** $\nabla u=(2,-1)$，所以 $W_u=\sqrt 6$，且 $q_u$ 是常向量，满足式 (5.2)。由命题 5.4，竖直校准场是
+$$
+N_u=\frac{(-2,1,1)}{\sqrt 6}.
+$$
+由式 (5.1)，穿过 $\Gamma_{v_t}$ 的通量可回到平面计算：
+$$
+\begin{aligned}
+\Phi_u(v_t)
+&=\int_D \frac{(-2,1,1)}{\sqrt 6}
+       \cdot(-2+2tx,1+2ty,1)\,dx\,dy\\
+&=\int_D\frac{6-4tx+2ty}{\sqrt 6}\,dx\,dy
+=\pi\sqrt 6.
+\end{aligned}
+$$
+最后一步用到圆盘对两条坐标轴的对称性，含 $x$、$y$ 的两项积分均为零。这个通量就是 $\mathcal A(u)$，但不一定等于 $\mathcal A(v_t)$。两高度函数在闭圆盘的邻域内光滑，且边界上 $v_t=u$，所以定理 5.6 给出：面积相等当且仅当 $v_t=u$。由于在圆心 $v_t-u=t$，这恰好发生在 $t=0$；其余情形 $\mathcal A(v_t)>\mathcal A(u)$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** $M$ 的前两个散度项都为零，第三项为 $\partial_z(\cos z)$，所以 $\operatorname{div}_{xyz}M=-\sin z$，并不在柱体内恒为零。
+
+记 $\Phi_M(w)=\int_{\Gamma_w}M\cdot\nu_w\,dS$。$\Gamma_u$ 是水平圆盘，其上 $M=(0,0,1)$，故 $\Phi_M(u)=\pi$。对 $v_t$，由式 (5.1) 得
+$$
+\Phi_M(v_t)=\int_D\bigl(\cos(v_t)+2tx\sin(v_t)\bigr)\,dx\,dy.
+$$
+第二项关于 $x$ 是奇函数，在圆盘上的积分为零。第一项用极坐标计算：
+$$
+\Phi_M(v_t)
+=2\pi\int_0^1 r\cos\bigl(t(1-r^2)\bigr)\,dr
+=\pi\int_0^1\cos(ts)\,ds
+=\pi\frac{\sin t}{t},
+$$
+其中 $s=1-r^2$。当 $0<t<\pi$ 时，$\cos(ts)<1$ 对 $0<s\le 1$ 成立，故 $\Phi_M(v_t)<\pi$。两图像在圆周上的高度都为零，通量却不同。单位长度和在原图像上对准法向，都不能代替散度为零的条件。
+
+</div>
+
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 写 $u=f(r)$。由于 $R_1>a$，$f(r)$ 的表达式在闭环域的某个邻域上光滑。求导得
+$$
+f'(r)
+=a\frac{1+r/\sqrt{r^2-a^2}}{r+\sqrt{r^2-a^2}}
+=\frac{a}{\sqrt{r^2-a^2}}.
+$$
+令 $e_r=(x,y)/r$，则
+$$
+\nabla u=f'(r)e_r,\qquad W_u=\frac{r}{\sqrt{r^2-a^2}},
+\qquad q_u=\frac{a}{r}e_r=\frac{a}{r^2}(x,y).
+$$
+计算平面散度，
+$$
+\operatorname{div}_{xy}q_u
+=a\left(\frac{2}{r^2}-\frac{2x^2+2y^2}{r^4}\right)=0.
+$$
+因此 $\Gamma_u$ 为极小图像。环域是非空有界连通开集，两条边界圆都光滑。只要比较图像在两条圆上都与 $u$ 同高，定理 5.6 就给出 $\Gamma_u$ 的面积最小性和唯一性。
+
+在最后一种边界条件下，式 (5.4) 的外圈积分为零。内圈的外法向为 $-e_r$，故内圈上 $q_u\cdot n=-a/R_1$，从而
+$$
+\Phi_u(v)-\Phi_u(u)
+=c\left(-\frac{a}{R_1}\right)2\pi R_1=-2\pi ac.
+$$
+只固定外圈，不能保证通量不变。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** $u$ 满足式 (5.2)，因为 $q_u=(1,0)/\sqrt 2$ 是常向量。向量场 $q_u$ 与 $\nabla(v-u)=(0,h'(y))$ 正交，故命题 5.5 证明中的平面积分 $\int_D q_u\cdot\nabla(v-u)\,dx\,dy$ 为零。无须逐点保持边界高度，通量仍不变。在定理 5.6 中边界项因而为零，剩下的非负项等于零，当且仅当 $h$ 在 $[-1,1]$ 上为常数。常数可以不为零，这时两图面积相同却有不同的边界高度；若 $h$ 不恒定，则 $\mathcal A(v)>\mathcal A(u)$。
+
+</div>

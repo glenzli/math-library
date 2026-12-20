@@ -29,6 +29,16 @@
       "title": "第三章　虚向量丛的秩与行列式"
     },
     {
+      "id": "reduced-k-group-of-pointed-spaces",
+      "file": "04_reduced_k_group_of_pointed_spaces.md",
+      "title": "第四章　带基点空间的约化 K 群"
+    },
+    {
+      "id": "split-reduced-k-functoriality",
+      "file": "05_split_reduced_k_functoriality.md",
+      "title": "第五章　约化 K 群的拉回与基点变换"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

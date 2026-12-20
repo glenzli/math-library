@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "integral-transforms-and-equations",
+  "title": "积分变换与积分方程",
+  "description": "从 Laplace 变换和 Volterra 积分方程进入核、算子及变换方法。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "laplace-transforms-of-functions",
+      "file": "01_laplace_transforms_of_functions.md",
+      "title": "第一章　Laplace 变换与增长条件"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

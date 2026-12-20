@@ -54,6 +54,11 @@
       "title": "第八章　可积函数的 Fubini 定理"
     },
     {
+      "id": "product-measure-null-sections",
+      "file": "09_product_measure_null_sections.md",
+      "title": "第九章　乘积空间零集与几乎处处截面"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

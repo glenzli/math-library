@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "id": "difference-and-functional-equations",
+  "title": "差分方程与泛函方程",
+  "description": "从离散时间的递推与有限差分进入高阶方程、离散边值问题和函数恒等式。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "linear-recurrences-and-initial-data",
+      "file": "01_linear_recurrences_and_initial_data.md",
+      "title": "第一章　线性差分方程与初值"
+    },
+    {
+      "id": "second-order-recurrences",
+      "file": "02_second_order_recurrences.md",
+      "title": "第二章　二阶齐次差分方程"
+    },
+    {
+      "id": "finite-differences-and-discrete-boundary-values",
+      "file": "03_finite_differences_and_discrete_boundary_values.md",
+      "title": "第三章　有限差分与离散边值问题"
+    },
+    {
+      "id": "discrete-green-identity-and-dirichlet-energy",
+      "file": "04_discrete_green_identity_and_dirichlet_energy.md",
+      "title": "第四章　差分 Green 恒等式与能量"
+    },
+    {
+      "id": "discrete-maximum-principle",
+      "file": "05_discrete_maximum_principle.md",
+      "title": "第五章　一维差分的最大值原理"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

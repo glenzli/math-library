@@ -10,6 +10,7 @@
 2. [可定向曲面边界怎样继承方向](02_surfaces_and_boundaries.md)
 3. [沿着一条圈剪开以后，边界和亏格去了哪里](03_oriented_surface_cutting_genus.md)
 4. [沿着一圈扭一圈，为什么同调还记得](04_dehn_twist_annulus_homology.md)
+5. [沿边界粘合与欧拉示性数](05_euler_characteristic_gluing_cobordisms.md)
 
 [习题解答](SOLUTIONS.md)
 

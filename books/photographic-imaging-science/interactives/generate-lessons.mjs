@@ -3,6 +3,7 @@ import { fallback } from "./common/lesson-view.js";
 import { createDng } from "./dng-inspector/model.js";
 const ids = [
   "signal-chain",
+  "exposure-and-gain",
   "absorption",
   "calibration-drift",
   "demosaic-noise",

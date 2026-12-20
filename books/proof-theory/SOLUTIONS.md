@@ -216,3 +216,160 @@ $$
 走到第二前提后，表内没有 $P$，也没有 $R$。继续逆向走时，弱化、收缩不会补入它们；用 $H$ 只会添入 $K$。对 $K$ 使用 $\to L$ 则需要第一前提从无 $P$ 的表推出 $P$，这已由观察排除。因此路径不能到达 $R\Rightarrow R$，矛盾。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1。** 令 $K=p\wedge q$。所用切步的端序列是 $K,q\wedge r\Rightarrow p\wedge r$。在 $E$ 中标记独立的一份 $p$。按命题 4.3 穿过 $\wedge\mathrm L$ 向上时，$q,r$ 都不带标记。穿过 $\wedge\mathrm R$ 时，两个分支各保留一份带标记的 $p$。
+
+左支加入 $q,r$ 的两次弱化都保留。在叶子处用例题 4.5 的 $D$ 替换 $p\Rightarrow p$，再加回 $q,r$，得到 $K,q,r\Rightarrow p$。右支的最后一次弱化加入的是带标记的 $p$，所以到它上方的子树 $q,r\Rightarrow r$ 时，标记数变为零。保留这棵子树，在下面用 $\mathrm W$ 加入一份 $K$，得到 $K,q,r\Rightarrow r$，不加回 $p$。
+
+把这两棵树放在下式的两个上方位置，就完成了无切推导：
+$$
+\frac{\dfrac{K,q,r\Rightarrow p\qquad K,q,r\Rightarrow r}
+                  {K,q,r\Rightarrow p\wedge r}\;(\wedge\mathrm R)}
+     {K,q\wedge r\Rightarrow p\wedge r}\;(\wedge\mathrm L).
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2。** $D_p$ 从 $p\Rightarrow p$ 出发，用 $\mathrm W$ 加 $q$，再用 $\wedge\mathrm L$；$D_q$ 从 $q\Rightarrow q$ 出发，用 $\mathrm W$ 加 $p$，再用 $\wedge\mathrm L$。构造 $E$ 时，把 $p,q\Rightarrow q$ 放在左支，$p,q\Rightarrow p$ 放在右支，各自通过一次弱化从相应的初始序列得到。按定义 4.2，两次切的端序列依次是
+$$
+K,q\Rightarrow q\wedge p,\qquad K,K\Rightarrow q\wedge p.
+$$
+
+先消去 $p$ 上的切。在 $E$ 的左支，$p$ 由弱化引入。按命题 4.3，越过该步后保留 $q\Rightarrow q$，改用弱化加入 $K$，得到 $K,q\Rightarrow q$。在右支，$p$ 来自初始序列，于是用 $D_p$ 替换初始序列，再弱化加入未标记的 $q$，得到 $K,q\Rightarrow p$。用 $\wedge\mathrm R$ 合并这两支。
+
+再消去 $q$ 上的切，只标记新的右树前件里独立的一份 $q$，不标记 $K$ 中的合取项。这次左支从 $q\Rightarrow q$ 经弱化加入 $K$，所以替换初始序列为 $D_q$，再加一份 $K$，得到 $K,K\Rightarrow q$。右支从 $D_p$ 经弱化加入 $q$，所以去掉这次弱化，在 $D_p$ 下方改加一份 $K$，得到 $K,K\Rightarrow p$。最后用 $\wedge\mathrm R$ 得到 $K,K\Rightarrow q\wedge p$。若另要得到 $K\Rightarrow q\wedge p$，须在下方再用一次 $\mathrm C$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3。** 记 $M=\max\{h(D),|\Gamma|\}$，对 $h(E)$ 归纳，按命题 4.3 的构造区分情形。
+
+若 $m=0$，构造在 $E$ 下方接上恰好 $|\Gamma|$ 次弱化，所以 $h(T)=h(E)+|\Gamma|\le h(E)+M$。若 $m>0$ 且 $E$ 是叶子，$T=D$，于是 $h(T)=h(D)\le h(E)+M$。
+
+其余情况下，每棵被递归处理的上方树 $E_i$ 都满足 $h(E_i)\le h(E)-1$，归纳假设给出其替代树的高度至多为 $h(E_i)+M$。若保留末步，就取这些替代树的最大高度再加 $1$，至多为 $h(E)+M$。若去掉末步，即去掉一次引入标记的弱化或一次留下标记的收缩，构造直接返回那棵替代树，连这一步的高度都不必加。两种情形都满足所求上界。
+
+不能一律去掉 $|\Gamma|$ 这一项。取 $D$ 为 $p\Rightarrow p$ 的初始序列，$E$ 为 $q\Rightarrow q$ 的初始序列，且 $m=0$。两棵树的高度都是 $0$，但构造须经一次弱化得到 $p,q\Rightarrow q$，所得高度为 $1$。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4。** 对 $\Theta\Rightarrow a$ 的无切推导高度归纳。若末步是 $\mathrm{Id}$，前件就是一份 $a$。若末步是 $\mathrm W$，上方已有满足条件的公式，加进另一份公式不会使它消失。若末步是 $\mathrm C$，即使满足条件的公式恰是被收缩的公式，下方也仍留有一份。
+
+若末步是 $\wedge\mathrm L$，上方的见证公式若在其余上下文中，下方仍保留它；若它是被合并的 $u,v$ 之一，则它本身就是 $a$，因为 $u,v$ 都是原子。所形成的 $u\wedge v$ 因而含有 $a$ 这一项。最后，$\wedge\mathrm R$ 不可能产生原子后件 $a$。这就证明了必要条件。
+
+要证明充分性，若见证是一份独立的 $a$，从恒等公理出发，逐项弱化补齐 $\Theta$ 的其余位置。若见证是一份含 $a$ 的合取，则从同一公理弱化补入另一个分量，再用 $\wedge\mathrm L$ 合出指定的合取，最后弱化补足其余位置。两分量同为 $a$ 时也先补出第二份。
+
+若前件对 $u,v$ 都满足判据，把上述两份原子后件的推导用 $\wedge\mathrm R$ 合并即可。反过来，给每个公式标记它含有哪些原子，给前件标记各项所含原子的并集。沿定义 4.1 的树，任一步的后件所含原子都是前件所含原子：原子恒等成立；弱化只会扩大并集，收缩和合取左步不改并集；合取右步取两个后件的原子并集，两份前件原子集合相同。因此 $\Theta\Rightarrow u\wedge v$ 可导时，$\Theta$ 中必须既能找到 $u$，又能找到 $v$。
+
+取左前提 $p\wedge p\Rightarrow p$，由 $p\Rightarrow p$ 弱化加入一份 $p$，再用 $\wedge\mathrm L$ 得到。取右前提 $q,p\Rightarrow q$，由 $q\Rightarrow q$ 弱化加入 $p$ 得到。在 $p$ 上切，结论是 $p\wedge p,q\Rightarrow q$。若删去未标记的上下文 $\Delta=\{q\}$，就得到 $p\wedge p\Rightarrow q$，违反刚证明的必要条件。因此删去后的序列没有无切推导；由推论 4.4，允许原子切也不能推出它。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5。** 从 $p\Rightarrow p$ 弱化加入 $r$，再用 $\wedge\mathrm L$，得到 $K\Rightarrow p$。弱化加入 $q$，得到 $K,q\Rightarrow p$。另一支从 $q\Rightarrow q$ 弱化加入 $K$，得到 $K,q\Rightarrow q$。两支应用 $\wedge\mathrm R$，便构成 $D:K,q\Rightarrow A$。题设的 $E$ 则从 $q\Rightarrow q$ 弱化加入 $p$，再用 $\wedge\mathrm L$ 得到。
+
+在 $E$ 的末步，带标记的 $A$ 恰是这一步形成的公式。它的上方是 $p,q\Rightarrow q$，没有一份完整的 $A$ 可以继续标记。命题 4.3 的合取左情形要求该步形成的合取不带标记，才能在替换其他前提之后把它原样接回。这里若原样接回，反而会重新引入本该替换的 $A$。
+
+这说明原来的归纳步骤不能照抄，不说明这个端序列不可证。假想切步的端序列是 $K,q\Rightarrow q$，直接从初始序列 $q\Rightarrow q$ 用一次 $\mathrm W$ 加入 $K$ 即得。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 对每个公式 $E$，记它在 $\Gamma_i$ 中的重数为 $m_i(E)$。公共左端 $\Sigma$ 必须同时容纳两个原上下文，所以 $E$ 在 $\Sigma$ 中至少有 $\max(m_1(E),m_2(E))$ 份。令 $\Sigma$ 的重数恰为这些最大值。只有有限多个公式的重数非零，因而这确是一个有限上下文，并且不大于任何满足要求的公共左端。
+
+对第 $i$ 棵树，按重数之差取 $\Delta_i$，使 $\Gamma_i,\Delta_i=\Sigma$。命题 5.4 适用于这两棵 $\mathcal S$ 推导，分别得到高度仍为 $h_1,h_2$ 的新分支。它们具有公共左端 $\Sigma$，接上 $\land R$ 后高度为 $1+\max(h_1,h_2)$。这里的最小性限于只向指定分支添入前提的做法，并不是说任意证明 $A\land B$ 的推导都需要这个上下文。
+
+具体到题中的例子，$\Sigma=p,p,F,F$。左分支原来是初始式 $p,p,F\Rightarrow p$，给它添一份 $F$；右分支原来由 $p,F,q,r\Rightarrow q$ 经一次 $\land L$ 得到 $p,F,F\Rightarrow q$，给它添一份 $p$。拼出的树是
+
+$$
+\frac{
+  \overline{p,p,F,F\Rightarrow p}\;(\mathrm{Id})
+  \qquad
+  \dfrac{\overline{p,p,F,q,r\Rightarrow q}\;(\mathrm{Id})}
+       {p,p,F,F\Rightarrow q}\;(\land L)
+}{p,p,F,F\Rightarrow p\land q}\;(\land R).
+$$
+
+它的高度为 $2$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 设 $v$ 是一步 $\land L$ 的结论节点，$u$ 是其直接前提节点。若原结论左端为 $\Gamma,A\land B$，那么在保留原主公式的条件下，新规则要求前提左端为 $\Gamma,\Delta_v,A,B$。实际添出的左端却是 $\Gamma,A,B,\Delta_u$。对每种公式分别消去两边原有的重数，得到 $\Delta_v=\Delta_u$。
+
+若 $v$ 是一步 $\land R$ 的结论节点，原规则的三个左端都是同一个 $\Gamma$。对它的每个直接前提节点 $u$，新规则都要求 $\Gamma,\Delta_u=\Gamma,\Delta_v$，仍得到 $\Delta_u=\Delta_v$。因此每条边的两端所添的上下文都相同。每个节点都能沿树边走到末序列所在的节点，所以所有 $\Delta_v$ 相同。若树只有一个节点，条件自动满足。反过来，所有 $\Delta_v$ 相同时，命题 5.4 的构造给出的正是这棵新树，并且保留了每一步 $\land L$ 所选的原主公式。
+
+要看不固定主公式时的情形，取互异的 $p,q$。原树由初始式 $p,q\Rightarrow p$ 经 $\land L$ 得到 $p\land q\Rightarrow p$。给叶子添 $p\land q$，给结论添 $q\land p$，得到
+
+$$
+\frac{\overline{p,q,p\land q\Rightarrow p}\;(\mathrm{Id})}
+     {p\land q,q\land p\Rightarrow p}\;(\land L).
+$$
+
+这棵树合法，因为新选的主公式是 $q\land p$，原来的 $p\land q$ 成了旁项。两个新增上下文不同。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 由公式树的定义，
+$d_p(A\land B)=1+\min(d_p(A),d_p(B))$，其中 $1+\infty=\infty$。
+
+先证明每棵 $\Gamma\Rightarrow p$ 的推导高度都至少是 $d_p(\Gamma)$。对高度归纳。高度为 $0$ 时，初始式的左端有原子 $p$，故 $d_p(\Gamma)=0$。高度为 $h>0$ 时，右端是原子，末步只能是 $\land L$。写其左端的变化为从前提的 $\Theta,A,B$ 到结论的 $\Theta,A\land B$，令
+
+$$
+t=d_p(\Theta),\qquad u=\min(d_p(A),d_p(B)).
+$$
+
+归纳假设给出 $\min(t,u)\le h-1$。而结论左端的值满足
+
+$$
+d_p(\Theta,A\land B)
+=\min(t,1+u)
+\le \min(1+t,1+u)
+=1+\min(t,u)
+\le h.
+$$
+
+这也证明了 $d_p(\Gamma)=\infty$ 时没有推导。
+
+再对有限值 $k=d_p(\Gamma)$ 归纳，构造高度恰为 $k$ 的推导。若 $k=0$，左端有原子 $p$，直接用初始式。若 $k>0$，选一份达到最小值 $k$ 的公式。它不是原子，故可写成 $A\land B$。将它拆成 $A,B$ 后，两者中较小的深度是 $k-1$，而其余前提的深度都不小于 $k$。因此拆开后的上下文之值恰为 $k-1$。归纳假设给出高度为 $k-1$ 的前提树，再接一次 $\land L$ 就得到高度为 $k$ 的推导。
+
+最后取原子 $q\ne p$，置 $T_0=p$、$T_{j+1}=T_j\land q$。由深度的递推式，$d_p(T_j)=j$。取只含 $T_{n+1}$ 的上下文，原最小高度为 $n+1$；添入 $p\land q$ 后，最小高度变成 $\min(n+1,1)=1$，恰好下降 $n$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 对带标记的树的节点总数归纳。每个直接前提的子树都更小，即使它与结论节点所记的高度相同。
+
+若末步是 $\mathrm{Id}$，原样保留即可，高度为 $0$。若末步是 $\land L$，先由归纳假设替换前提树；它的末序列不变，所以原规则仍能接上，高度仍是前提所记高度加 $1$。若末步是 $\land R$，分别替换两棵前提树；两棵树的末序列都不变，特别是共有的左端不变，可以接回 $\land R$，高度是两棵替换树的高度取最大值再加 $1$。
+
+若末步是 $W$，归纳假设给出一棵真正属于 $\mathcal S$ 的 $\Gamma\Rightarrow C$ 的推导，其高度等于原前提树所记的高度。现在才对这棵不含 $W$ 的推导用命题 5.4，添入 $\Delta$，得到末序列为 $\Gamma,\Delta\Rightarrow C$ 的 $\mathcal S$ 推导。它的高度等于替换后的前提高度，也就等于原树在 $W$ 节点所记的高度。
+
+不能直接对所记高度作通常的归纳，因为末步是 $W$ 时，直接前提没有更小的所记高度；节点总数则在这一步也严格减少。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 先看只添原子的情形。可以逐节点做命题 5.4 中的改动。对 $\land L$，新增的原子在前提和结论中都是同样的旁项，原主公式不变；对 $\land R$，两个分支和结论仍有相同的左端。到初始式时，原左端全是原子，添进去的也全是原子，所以仍满足 $\mathcal S_{\mathrm a}$ 的限制。这一改动保留了每一步，因而高度不变。
+
+现在从 $\Delta_0=\Delta$ 出发，每次将其中一份合取式拆成两个直接成分，记所得上下文为 $\Delta_{i+1}$。每次恰好消去一个合取号；只要还存在合取号，就有一个可以拆开的成员。因此恰经 $c(\Delta)$ 次拆分，得到全由原子组成的 $\Delta_{c(\Delta)}$。在原推导中统一添入这个原子上下文，得到高度为 $h$ 的 $\Gamma,\Delta_{c(\Delta)}\Rightarrow C$ 的推导。再按拆分的相反顺序接回 $\land L$：由 $\Gamma,\Delta_{i+1}\Rightarrow C$ 推出 $\Gamma,\Delta_i\Rightarrow C$。接了 $c(\Delta)$ 层以后，就得到所需的推导。若 $c(\Delta)=0$，没有合取规则需要接回。
+
+为说明上界可以达到，取互异的原子 $p,q$，令 $U_0=q$，$U_{j+1}=U_j\land q$。从高度为 $0$ 的 $p\Rightarrow p$ 出发，添入一份 $U_m$，此时 $c(\Delta)=m$。在任何 $p,U_m\Rightarrow p$ 的推导中，右端始终是原子 $p$：从末序列往上，只能遇到保持右端不变的 $\land L$，直到到达初始式。因此整棵树是一条链。沿链往上每步消去一个合取号，而初始式的左端没有合取号，所以必经恰好 $m$ 步。上界的构造保证这条链确实存在，故最小高度为 $m$。
+
+</div>

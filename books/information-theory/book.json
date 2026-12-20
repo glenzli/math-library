@@ -34,6 +34,16 @@
       "title": "第四章　相对熵与 Bernoulli 经验频率"
     },
     {
+      "id": "finite-channel-capacity-binary-erasure",
+      "file": "05_finite_channel_capacity_binary_erasure.md",
+      "title": "第五章　有限信道与二元擦除容量"
+    },
+    {
+      "id": "data-processing-for-finite-channels",
+      "file": "06_data_processing_for_finite_channels.md",
+      "title": "第六章　有限信道的数据处理不等式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

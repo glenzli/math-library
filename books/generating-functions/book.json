@@ -39,6 +39,11 @@
       "title": "第五章　一堆互不相交的小结构，怎样在级数里合成整体"
     },
     {
+      "id": "labelled-cycles-logarithm",
+      "file": "06_labelled_cycles_logarithm.md",
+      "title": "第六章　有标号循环与对数级数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

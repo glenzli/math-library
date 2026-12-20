@@ -57,14 +57,6 @@ export const spec = {
       values: { defocus: 0.2, coma: 0, bin: 4, pattern: 1 },
     },
   ],
-  replay: {
-    key: "probeX",
-    start: 0,
-    end: 47,
-    startOnFirstPlay: true,
-    label: "逐列检查卷积",
-    durationMs: 8000,
-  },
   evaluate(s) {
     const input = { ...s, probeX: Math.round(s.probeX) };
     const key = JSON.stringify([s.defocus, s.coma, s.bin, s.pattern]);

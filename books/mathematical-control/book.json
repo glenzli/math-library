@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-control",
+  "title": "控制理论的数学基础",
+  "description": "从抽象线性状态模型与可达性进入稳定、观测和最优控制。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "linear-state-models-and-reachability",
+      "file": "01_linear_state_models_and_reachability.md",
+      "title": "第一章　离散线性状态与有限步可达性"
+    },
+    {
+      "id": "output-and-finite-observation",
+      "file": "02_output_and_finite_observation.md",
+      "title": "第二章　有限维线性模型的输出与可观测性"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

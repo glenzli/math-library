@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "robust-optimization",
+  "title": "稳健优化",
+  "description": "稳健优化的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-robust-optimization",
+      "file": "01_introduction_to_robust_optimization.md",
+      "title": "第一章　全年有效的线性约束如何化为范数约束"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

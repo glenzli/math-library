@@ -29,6 +29,11 @@
       "title": "第三章　哪些一生一灭的环真的属于同一条杆"
     },
     {
+      "id": "bottleneck-metric-small-barcodes",
+      "file": "04_bottleneck_metric_small_barcodes.md",
+      "title": "第四章　小条形码之间的瓶颈距离"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

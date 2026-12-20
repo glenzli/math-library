@@ -9,6 +9,8 @@
 1. [最小二乘中的正交化与条件数](01_numerical_linear_algebra_foundations.md)
 2. [Householder 反射与 QR](02_householder_reflections.md)
 3. [连续几次反射怎样把最小二乘变成回代](03_householder_qr_least_squares.md)
+4. [用 Givens 旋转追加一行数据](04_givens_incremental_least_squares.md)
+5. [带权最小二乘与行缩放](05_weighted_least_squares_scaling.md)
 
 [习题解答](SOLUTIONS.md)
 

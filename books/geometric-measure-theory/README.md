@@ -9,6 +9,8 @@
 1. [覆盖尺度与 Hausdorff 测度](01_geometric_measure_theory_foundations.md)
 2. [Cantor 集与质量分布法](02_mass_distribution_on_the_cantor_set.md)
 3. [一条弯曲的线怎样用小区间量长度](03_lipschitz_arcs_hausdorff_length.md)
+4. [盒维数怎样依赖覆盖尺度](04_finite_grid_box_dimensions.md)
+5. [积集的网格覆盖与盒维数](05_covering_bounds_for_products.md)
 
 [习题解答](SOLUTIONS.md)
 

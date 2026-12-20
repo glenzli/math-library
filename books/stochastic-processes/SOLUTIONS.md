@@ -422,3 +422,248 @@ $$
 非对角元为正，故权重均有定义且为正。这样选取权重已经使 $w_0P(0,1)=w_1P(1,0)$、$w_0P(0,2)=w_2P(2,0)$。剩下的等式 $w_1P(1,2)=w_2P(2,1)$，代入权重并乘上正数 $P(1,0)P(2,0)$，恰好就是题设的乘积等式。归一化不改变这些等式，对角项也总与自身相等，因此 $\pi$ 与 $P$ 满足细致平衡。由命题 4.3，$\pi$ 平稳，且 $P$ 关于 $\pi$ 可逆。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。**
+
+1. 所有状态沿轮转方向互通，且每个状态都能一步返回自身，所以链不可约且非周期。均匀分布是平稳的：每个状态从自身和前一个状态各收到 $1/6$ 的概率质量。因此 $\bar r=1/3$，中心化报酬按状态顺序为 $(2/3,-1/3,-1/3)$。Poisson 方程在状态 $i$ 上是
+   $$
+   \tfrac12\bigl(h(i)-h(i+1)\bigr)=f(i).
+   $$
+   因此 $h(0)-h(1)=4/3$，$h(1)-h(2)=-2/3$，$h(2)-h(0)=-2/3$。联立归一化条件 $h(0)+h(1)+h(2)=0$，得到
+   $$
+   (h(0),h(1),h(2))=(2/3,-2/3,0).
+   $$
+
+2. 由命题 5.5，起点为 $2$ 时，偏差为 $h(2)-(P^nh)(2)=-(P^nh)(2)$。一步后，$(Ph)(2)=(h(2)+h(0))/2=1/3$，所以 $n=1$ 时偏差为 $-1/3$。
+
+   为算第四期，令 $(Cg)(i)=g(i+1)$，仍按模 $3$ 计算。则 $P=(I+C)/2$，$C^3=I$；又因 $h$ 的三个值之和为零，$(I+C+C^2)h=0$。所以
+   $$
+   P^3h=\tfrac18(2I+3C+3C^2)h=-\tfrac18h,
+   \qquad
+   (P^4h)(2)=-\tfrac18(Ph)(2)=-\tfrac1{24}.
+   $$
+   因此 $n=4$ 时偏差为 $1/24$，与 $n=1$ 时符号相反。由式 (5.3) 用于中心化函数 $h$，$(P^nh)(2)\to 0$，所以偏差的极限为零。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。**
+
+1. 由 $\pi f=0$ 及 $\pi P=\pi$，
+   $$
+   \pi e=\pi f-\pi u+\pi Pu=0.
+   $$
+   又有 $(I-P)(h-u)=e$。由命题 5.4，$h-u$ 与 $\sum_{t\ge 0}P^t e$ 只差一个常数。因此只需估计该级数和的振幅。
+
+   对任意两个分布 $\nu,\eta$，从 $e$ 中减去其最大值与最小值的中点，不改变 $(\nu-\eta)e$，并给出
+   $$
+   |(\nu-\eta)e|\le \operatorname{osc}(e)\|\nu-\eta\|_{\mathrm{TV}}.
+   $$
+   若 $t=km+s$，其中 $0\le s<m$，可以对 $\delta_xP^s,\delta_yP^s$ 连用 $k$ 次式 (5.2)。于是对任意 $x,y$，
+   $$
+   |(P^te)(x)-(P^te)(y)|\le \operatorname{osc}(e)q^{\lfloor t/m\rfloor}.
+   $$
+   将两点的级数逐项相减，再对这个界求和。由于 $\sum_{t\ge 0}q^{\lfloor t/m\rfloor}=m/(1-q)$，取 $x,y$ 为级数和取到最大值与最小值的状态，便得到所求振幅界。
+
+2. 由命题 5.5，真实偏差是 $\mu h-\mu P^nh$。减去估计后，得到
+   $$
+   \mu(h-u)-\mu P^n(h-u).
+   $$
+   $\mu$ 与 $\mu P^n$ 都是概率分布，两项都介于 $h-u$ 的最小值与最大值之间。故绝对误差至多为 $\operatorname{osc}(h-u)$，再用第 1 问即可。这个界不要求先替 $u$ 选定零点。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。**
+
+1. $h(X_j)$ 与 $(Ph)(X_{j-1})$ 都位于 $h$ 的最小值与最大值之间，故 $|\Delta_j|\le B$。若 $i<j$，给定 $X_0,\ldots,X_{j-1}$ 时，$\Delta_i$ 已经确定，而命题 5.5 给出 $\Delta_j$ 的条件均值为零。因此
+   $$
+   \mathbb E_\mu[\Delta_i\Delta_j]
+   =\mathbb E_\mu\!\left[
+   \Delta_i\,\mathbb E_\mu[\Delta_j\mid X_0,\ldots,X_{j-1}]
+   \right]=0.
+   $$
+
+2. 令 $M_n=\sum_{j=1}^n\Delta_j$。展开平方后，交叉项的期望由第 1 问全部消去，故 $\mathbb E_\mu[M_n^2]=\sum_{j=1}^n\mathbb E_\mu[\Delta_j^2]\le nB^2$。式 (5.4) 的首尾差绝对值至多为 $B$。由 $(a+b)^2\le 2a^2+2b^2$，
+   $$
+   \mathbb E_\mu\!\left[\left(\frac{S_n}{n}-c\right)^2\right]
+   \le \frac{2B^2+2\mathbb E_\mu[M_n^2]}{n^2}
+   \le \frac{2B^2}{n}+\frac{2B^2}{n^2}.
+   $$
+
+3. 固定 $\varepsilon>0$。由第 2 问，
+   $$
+   \mathbb P_\mu\left(\left|\frac{S_{k^2}}{k^2}-c\right|>\varepsilon\right)
+   \le \frac{2B^2}{\varepsilon^2}\bigl(k^{-2}+k^{-4}\bigr).
+   $$
+   这里用的是：平方误差在超过阈值的事件上至少为 $\varepsilon^2$。右边对 $k\ge 1$ 可求和。因此，从 $k=K$ 开始至少发生一次这种超阈值事件的概率，至多为这串上界的尾和，随 $K\to\infty$ 趋于零。这说明对固定 $\varepsilon$，超阈值事件几乎必然只发生有限次。对 $\varepsilon=1,1/2,1/3,\ldots$ 同时应用这个结论，得到 $S_{k^2}/k^2\to c$ 几乎必然成立。
+
+   对 $k^2\le n<(k+1)^2$，令 $L=\max_{x\in E}|r(x)-c|$。第 $k^2$ 期之后最多增加 $2k+1$ 笔中心化报酬，每笔的绝对值不超过 $L$。于是
+   $$
+   \left|\frac{S_n}{n}-c\right|
+   \le \left|\frac{S_{k^2}}{k^2}-c\right|+\frac{(2k+1)L}{k^2}.
+   $$
+   两项都几乎必然趋于零。对命题 5.8 中的有限不可约链，取 $c=\pi r$，该命题保证 $h-Ph=r-c\mathbf 1$ 有解。因此无论链是否有周期，也无论从哪个分布起步，实际平均报酬都几乎必然趋于 $\pi r$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。**
+
+1. 每个状态从另一组的两个状态各收到 $1/8$ 的概率质量，所以均匀分布 $\pi$ 是平稳的。设 $g$ 在 $A$ 上取 $f$ 的 $A$ 组平均值，在 $B$ 上取 $f$ 的 $B$ 组平均值。由于 $\pi f=0$，两组的平均值互为相反数，所以 $Pg=-g$。令 $u=f-g$，则 $u$ 在每组内的平均值都为零，故 $Pu=0$。因此
+   $$
+   P^tf=(-1)^t g,\qquad t\ge 1.
+   $$
+   若任一组的平均值非零，级数的项不趋于零；若两组平均值都为零，则 $Pf=0$，级数只剩第零项 $f$。这给出了充要条件与收敛时的和。
+
+2. 由 $Pu=0$、$Pg=-g$，可得
+   $$
+   h=u+\tfrac12 g=f-\tfrac12 g,\qquad (I-P)h=u+g=f.
+   $$
+   $u$ 与 $g$ 的 $\pi$ 均值都为零，所以 $\pi h=0$。这条链不可约：可以一步到另一组的任意状态，也可以两步到本组的任意状态。因此由命题 5.8，这就是唯一的归一化解。对于 $n\ge 1$，有 $P^nh=(-1)^ng/2$。以 $f$ 作为报酬，在命题 5.5 中取 $c=0$，得到
+   $$
+   \mathbb E_x\!\left[\sum_{t=0}^{n-1}f(X_t)\right]
+   =\begin{cases}
+   f(x), & n\text{ 为奇数},\\
+   f(x)-g(x), & n\text{ 为正偶数}.
+   \end{cases}
+   $$
+   所以两组平均值都为零时，两个结果相同；否则在任一确定起点，两种账期的结果不同。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。**
+
+1. 因为 $a,b$ 都是吸收状态，在这两点上 $h-Ph$ 恒为零。方程因此要求 $u=c$ 且 $v=c$，所以 $u=v$ 是必要条件。若 $u=v$，取 $c=u=v$，则只剩状态 $s$ 处的一条方程：
+   $$
+   \tfrac12 h(s)-\tfrac14 h(a)-\tfrac14 h(b)=3-c.
+   $$
+   任取 $h(a),h(b)\in\mathbb R$，再令
+   $$
+   h(s)=2(3-c)+\tfrac12\bigl(h(a)+h(b)\bigr)
+   $$
+   即可。故 $u=v$ 也是充分条件，上式给出了全部解。
+
+2. $\delta_a,\delta_b$ 各自一步后保持不变，所以它们的平均 $\pi$ 也是平稳分布，且 $\pi r=1$。从 $s$ 出发，第 $t$ 期仍在 $s$ 的概率为 $2^{-t}$，因为离开后不会回来。其余概率平均分到 $a,b$，因为每次从 $s$ 跳往两者的概率相同。因此
+   $$
+   \mathbb E_s[r(X_t)]=3\cdot 2^{-t}+1\cdot(1-2^{-t})
+   =1+2\cdot 2^{-t}.
+   $$
+   对 $t=0,\ldots,n-1$ 求和，得到
+   $$
+   \mathbb E_s S_n-n\pi r=4(1-2^{-n}).
+   $$
+   有界性只针对从 $s$ 起步的**期望**。若改从 $a$ 起步，与同一基准 $n\pi r=n$ 的差为 $-n$；从 $b$ 起步则为 $n$。第 1 问需要一个在所有状态都成立的方程。这条链可约，相对于所选的一个平稳分布中心化，并不能使两个吸收状态接受同一个基准。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。**
+
+1. 从 $2$ 出发，最快也要走完 $2\to0\to1\to2$ 才能回到 $2$，故 $L$ 至少为 $3$。在三步内，从 $2$ 回返只能走这条路径，概率恰为 $p^2$。从 $0$ 出发可以沿 $0\to1\to2$ 在两步内命中，概率为 $p^2$；从 $1$ 出发一步命中的概率为 $p$，不小于 $p^2$。因此最小块长为 $3$，此时最大的共同下界为 $p^2$。按命题 6.2 的分块递推，对每个 $x\in\{0,1,2\}$ 和整数 $k\ge0$，
+   $$
+   \mathbb P_x(\tau_2^+>3k)\le(1-p^2)^k,\qquad
+   \mathbb E_x\tau_2^+\le\frac{3}{p^2}.
+   $$
+   改为 $\tau_2$ 后，从 $2$ 出发在时刻 $0$ 就命中，而从 $0$ 出发仍至少要两步。两步对所有起点已经足够给出正命中概率，所以最小块长为 $2$。
+
+2. 从 $0$ 出发，一圈内恰数一次 $0$。第一步前进才会数到 $1$，且只数一次，概率为 $p$；连续前进两步才会数到 $2$，也只数一次，概率为 $p^2$。所以 $m_0=1+p+p^2$。这条链沿 $0\to1\to2\to0$ 的每一步都有正概率，故不可约。由定理 6.4，
+   $$
+   \pi(2)=\frac{p^2}{1+p+p^2},\qquad
+   \mathbb E_2\tau_2^+=\frac{1+p+p^2}{p^2}<\frac{3}{p^2}.
+   $$
+   严格不等式来自 $0<p<1$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。**
+
+1. 对固定 $n$，事件 $\{n<T,\ X_n=x\}$ 属于 $\mathcal F_n$。按第一章的齐次马尔可夫性质，在这份记录下，下一步到 $y$ 的概率为 $P(x,y)$。对 $n$ 求和，非负项允许与期望交换，得到
+   $$
+   \mathbb E_a J(x,y)
+   =P(x,y)\sum_{n\ge0}\mathbb P_a(n<T,\ X_n=x)
+   =P(x,y)\mathbb E_a N_a(x).
+   $$
+   由定理 6.4，最后一项等于 $m_a\pi(x)P(x,y)$。
+
+2. 一圈恰有一步进入 $a$，就是最后一步；若 $T=1$，这一步是 $a\to a$，也照样计入。因此 $J(x,a)=\mathbf 1_{\{X_{T-1}=x\}}$。由第 1 问和定理 6.4，
+   $$
+   \mathbb P_a(X_{T-1}=x)=\frac{\pi(x)P(x,a)}{\pi(a)}.
+   $$
+   另一方面，$\mathbb P_a(X_1=x)=P(a,x)$。因为每个 $\pi(a)>0$，两种分布对每个 $a$ 都相等，等价于对每对 $a,x$ 都有 $\pi(x)P(x,a)=\pi(a)P(a,x)$。这正是第四章《把马尔可夫链倒着播，什么时候看不出区别》中的细致平衡等式。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。**
+
+1. 不可约性保证存在从 $a$ 到 $b$ 的正概率路径。取其中最短的一条，它在中途不可能回到 $a$，否则可以删掉回到 $a$ 为止的那一截。沿这条路径到达 $b$ 时尚未回到 $a$，故 $q_{ab}>0$。
+
+   由命题 6.8，各周期是否访问过 $b$ 相互独立，每段访问过的概率都是 $q_{ab}$。因此 $\mathbb P_a(K>0)=1$，且对整数 $k\ge1$，
+   $$
+   \mathbb P_a(K>k)=(1-q_{ab})^k.
+   $$
+   特别地，$K$ 几乎必然有限；若 $q_{ab}=1$，则 $K=1$。
+
+   记第 $i$ 段长度为 $L_i=S_i-S_{i-1}$。事件 $\{K\ge i\}$ 只检查前 $i-1$ 段，因此由命题 6.8 它与 $L_i$ 独立。不需要 $K$ 本身与 $L_i$ 独立。逐段加总并对非负项取期望，
+   $$
+   \mathbb E_a S_K
+   =\mathbb E_a\!\left[\sum_{i\ge1}L_i\mathbf 1_{\{K\ge i\}}\right]
+   =m_a\sum_{i\ge1}\mathbb P_a(K\ge i)
+   =\frac{m_a}{q_{ab}}.
+   $$
+
+2. 第一次到 $b$ 落在第 $K$ 段内，而段内在终点之前不会再见到 $a$。所以 $S_K$ 是 $\tau_b$ 之后第一次到达 $a$ 的时刻。命题 6.2 保证 $\tau_b$ 几乎必然有限。在每个事件 $\{\tau_b=n\}\in\mathcal F_n$ 上，$X_n=b$；按固定时刻 $n$ 的齐次马尔可夫性质，剩余等待 $S_K-n$ 的条件分布是从 $b$ 出发的 $\tau_a$ 的分布。对 $n$ 求和，得到 $\mathbb E_a(S_K-\tau_b)=\mathbb E_b\tau_a$。由第 1 问和定理 6.4，
+   $$
+   \mathbb E_a\tau_b+\mathbb E_b\tau_a
+   =\mathbb E_a S_K
+   =\frac{1}{\pi(a)q_{ab}}.
+   $$
+   对调 $a,b$ 后，左边不变，右边换成 $1/(\pi(b)q_{ba})$。两边分母都为正，故 $\pi(a)q_{ab}=\pi(b)q_{ba}$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。**
+
+固定整数 $j\ge0$，记 $g_j(x)=\mathbb P_x(\tau_a=j)$。对每个固定的时刻 $t$，令 $D_t=\inf\{s\ge0:X_{t+s}=a\}$，它允许取零。按第一章的齐次马尔可夫性质，给定 $\mathcal F_t$ 后，事件 $\{D_t=j\}$ 的条件概率为 $g_j(X_t)$。而 $\{t<T\}$ 由 $\mathcal F_t$ 判定，所以可以先在每个固定的 $t$ 上条件化，再对 $t$ 求和。
+
+用定理 6.4 将 $\pi(x)$ 换成 $\mathbb E_a N_a(x)/m_a$，得到
+$$
+\begin{aligned}
+m_a\mathbb P_\pi(\tau_a=j)
+&=\sum_{x\in S}\mathbb E_a N_a(x)\,g_j(x)\\
+&=\mathbb E_a\!\left[\sum_{t=0}^{T-1}g_j(X_t)\right]\\
+&=\mathbb E_a\!\left[\sum_{t=0}^{T-1}\mathbf 1_{\{D_t=j\}}\right].
+\end{aligned}
+$$
+最后一步使用了上述条件化；各项非负，交换求和与期望是合法的。
+
+现在逐条路径计数。时刻 $0$ 已经在 $a$，所以 $D_0=0$。对 $1\le t<T$，下一次见到 $a$ 恰在时刻 $T$，所以 $D_t=T-t$。因此 $0,1,\ldots,T-1$ 这些距离各出现一次，包括 $T=1$ 时只出现 $0$ 的情形。最后一行的计数恰为 $\mathbf 1_{\{T>j\}}$，这就证明了所求分布。
+
+再乘以 $j$ 并对 $j\ge0$ 求和，用非负项交换期望与求和，得到
+$$
+\mathbb E_\pi\tau_a
+=\frac{\mathbb E_a\!\left[\sum_{j=0}^{T-1}j\right]}{m_a}
+=\frac{\mathbb E_a[T(T-1)]}{2m_a}
+=\frac{\mathbb E_a[T^2]-m_a}{2m_a}.
+$$
+命题 6.2 给出的几何尾界保证 $\sum_{j\ge0}j\,\mathbb P_a(T>j)<\infty$：按每 $L$ 项分块，这个和至多为 $L^2\sum_{k\ge0}(k+1)(1-\varepsilon)^k$。因此上式中的二阶矩有限。
+
+</div>

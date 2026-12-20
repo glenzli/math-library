@@ -174,3 +174,303 @@ $$
 两段的固有时被积函数都是 $\sqrt{1-r^2}$，所以总固有时为 $(d_++d_-)\sqrt{1-r^2}=\eta$。因此全部可能值恰为 $(0,M]$。最大值 $M$ 可以取到，下确界是 $0$，但没有最小值。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 以 $Q_i$ 减 $P$，由式 (3.1) 得 $c\Delta t'=\gamma(c\Delta t-\beta\Delta x)$。由于 $\gamma>0$，只需判断括号中的量。
+
+- 对 $Q_1$，括号中的量为 $(2-5\beta)\,\mathrm{m}$。它仅在 $\beta=2/5$ 时为零，所以同时所需的速度为 $v=2c/5$。在 $2c/5<v<c$ 时，它为负，$Q_1$ 早于 $P$；在 $-c<v<2c/5$ 时，$Q_1$ 晚于 $P$。
+- 对 $Q_2$，括号中的量为 $3(1+\beta)\,\mathrm{m}$。因 $\beta>-1$，它总为正，故没有允许的同时速度，$Q_2$ 总晚于 $P$。这属于命题 3.2 中 $|c\Delta t|=|\Delta x|$ 的边界情形。
+- 对 $Q_3$，括号中的量为 $(4-2\beta)\,\mathrm{m}$。因 $\beta<1$，它大于 $2\,\mathrm{m}$，故也没有允许的同时速度，$Q_3$ 总晚于 $P$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** $A,B$ 是在 $S$ 中同时选取的端点事件，且顺序为左端到右端。由命题 3.5 的式 (3.3)，
+$$
+\frac{L_0}{\gamma}=8\,\mathrm{m},
+\qquad
+-\beta L_0=-6\,\mathrm{m}.
+$$
+因此 $\beta L_0=6\,\mathrm{m}$，并且
+$$
+L_0^2=\left(\frac{L_0}{\gamma}\right)^2+(\beta L_0)^2
+=100\,\mathrm{m}^2,
+$$
+其中用到了 $\gamma^{-2}=1-\beta^2$。测得的长度非零，所以 $L_0>0$，只能取 $L_0=10\,\mathrm{m}$。再由 $\beta L_0=6\,\mathrm{m}$ 得 $v=3c/5$。这个速度满足 $|v|<c$；代回得 $\gamma=5/4$，长度与有向时差均符合题设。因此解存在且唯一。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 设 $d=vL_0/c^2$，它有时间单位，也可能为负。两系有共同零事件，故可将逆变换 (3.2) 用于坐标本身。在左端 $x'=0$，有 $t=\gamma t'$，所以左端记录覆盖的 $S$ 时段为 $[0,\gamma T]$。在右端 $x'=L_0$，有 $t=\gamma(t'+d)$，所以右端记录覆盖 $[\gamma d,\gamma(T+d)]$。两式都随 $t'$ 严格增加，因此在各自区间内，每个 $S$ 时刻都恰好对应一条该端的记录。
+
+可配对的时刻恰为这两个闭区间的交集。其下界为 $\gamma\max(0,d)$，上界为 $\gamma[T+\min(0,d)]$，上界减去下界为 $\gamma(T-|d|)$。所以：
+
+- 若 $T<|d|$，完全配不出。
+- 若 $T=|d|$，只有 $t=\gamma\max(0,d)$ 可用，包括 $v=0$ 且 $T=0$ 的情形。
+- 若 $T>|d|$，可用时刻构成闭区间 $[\gamma\max(0,d),\,\gamma(T+\min(0,d))]$。
+
+凡能配出，所取事件都满足 $\Delta t=0$ 和 $\Delta x'=L_0$。按式 (3.1)，$\Delta x'= \gamma\Delta x$，故按定义 3.4 得到的长度是 $L_0/\gamma$。记录的限制只改变哪些时刻可以量，不改变这些时刻量出的长度。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 两次截取都使用 $O$ 作为两根杆的左端事件。在 $S$ 中，站台杆右端在 $x=D$；列车杆在 $S'$ 中静止，静长为 $D$，按命题 3.5，它在 $S$ 的 $t=0$ 截面上长 $D/\gamma$，故其右端在 $x=D/\gamma$。站台杆伸得更远，相差 $D(1-1/\gamma)$。
+
+在 $S'$ 中，列车杆右端在 $x'=D$；站台杆相对于 $S'$ 的速度为 $-v$，由式 (3.2) 可得。再用命题 3.5，站台杆在 $S'$ 的 $t'=0$ 截面上长 $D/\gamma$，其右端在 $x'=D/\gamma$。这次是列车杆伸得更远，相差仍为 $D(1-1/\gamma)$。
+
+因为 $D>0$ 且 $v\ne 0$，第一对右端事件在 $S$ 中同时而异地。按命题 3.2，它们在 $S'$ 中不同时。因此它们不可能也是第二次比较所用的那一对事件。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。**
+
+1. 钟固定在 $x'=0$，由式 (3.1) 及共同零事件的约定，其世界线在 $S$ 中为 $x=vt$。故 $t(P)=0$，$t(Q)=D/v$，坐标时差为 $D/v$。$P,Q$ 是同一只惯性钟先后经过的事件，满足命题 3.7 的条件。由式 (3.5)，这只钟积累的固有时是
+   $$
+   \Delta\tau=\frac{D}{\gamma v}.
+   $$
+2. $R$ 在第二个标记上，故 $x(R)=D$；它与 $P$ 在 $S'$ 中同时，故 $t'(R)=0$。将这两个条件代入式 (3.1)，先得到唯一的 $S$ 时刻 $t(R)=vD/c^2$，再得到
+   $$
+   x'(R)=\gamma\left(D-\frac{v^2D}{c^2}\right)=\frac{D}{\gamma}.
+   $$
+   因为 $v^2<c^2$，所以 $t(R)<D/v=t(Q)$，$R$ 与 $Q$ 不是同一事件。按定义 3.4，在 $S'$ 中量标记间距要选同时的 $P,R$，所得间距为 $D/\gamma$。而 $P,Q$ 是钟在同一位置 $x'=0$ 的两次经过；它们的空间坐标差为零，说的是钟没有离开 $S'$ 的原点，并不是两个标记在那里重合。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 由定义 4.1，$\beta=-3/5$，$\gamma=5/4$。由定义 4.2，
+$$
+\eta=\frac12\ln\frac{1-3/5}{1+3/5}=-\ln 2.
+$$
+代入定义 4.1 的变换公式：
+$$
+T'=\frac54\left(5L+\frac35L\right)=7L,\qquad
+x'=\frac54\left(L+\frac35\cdot5L\right)=5L.
+$$
+按命题 4.5，把同轴参数反号就得到逆变换。因此从 $(7L,5L)$ 换回去得到
+$$
+T=\frac54\left(7L-\frac35\cdot5L\right)=5L,\qquad
+x=\frac54\left(5L-\frac35\cdot7L\right)=L.
+$$
+这与给定的事件坐标一致。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 记 $\eta_{j|i}$ 为 $S_j$ 相对 $S_i$ 的快度。由定义 4.2，
+$$
+\eta_{1|0}=\ln 2,\qquad
+\eta_{2|0}=\frac12\ln\frac{1+5/13}{1-5/13}=\ln\frac32.
+$$
+三系满足命题 4.5 的同轴条件。从 $S_0$ 经 $S_1$ 换到 $S_2$，有 $\eta_{2|0}=\eta_{1|0}+\eta_{2|1}$，所以
+$$
+\eta_{2|1}=\ln\frac34.
+$$
+由命题 4.4 和定义 4.3，
+$$
+\beta_{2|1}=\frac{(3/4)^2-1}{(3/4)^2+1}=-\frac7{25},
+\qquad v_{2|1}=-\frac7{25}c.
+$$
+负号表示 $S_2$ 在 $S_1$ 中沿负轴运动，尽管两者在 $S_0$ 中都沿正轴运动。直接相减给出 $(5/13-3/5)c=-14c/65$，方向相同，但大小不对。复合中可直接相减的是这里的两个快度，而不是两个地面速度读数。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 钟在 $S$ 中匀速运动，且 $|v|<c$，所以两事件之间是未来指向的直线类时段，$\Delta t>0$。把[第二章](02_timelike_curves_and_proper_time.md)定义 2.2 对直线段的公式恢复量纲：时间坐标乘以 $c$ 变成长度，故
+$$
+c\Delta\tau=\sqrt{(c\Delta t)^2-(\Delta x)^2}.
+$$
+置 $\beta=v/c$。由 $\Delta x=v\Delta t=\beta c\Delta t$，
+$$
+U=\frac{(1,\beta)}{\sqrt{1-\beta^2}}
+=(\gamma,\gamma\beta)=(\cosh\eta,\sinh\eta),
+$$
+最后一步用的是命题 4.4。
+
+反过来，若 $u_0>0$ 且 $u_0^2-u_1^2=1$，取 $\beta=u_1/u_0$。条件给出 $|\beta|<1$ 和 $1-\beta^2=1/u_0^2$，故 $\gamma=u_0$，$\gamma\beta=u_1$。命题 4.4 给出相应的快度。若另一个快度也表示此二元组，它的双曲正切必为同一个比值 $u_1/u_0$；由命题 4.4 的一一对应，它只能是同一个快度。
+
+去掉 $u_0>0$ 后，$(-1,0)$ 满足平方之差为 $1$，却不能写成 $(\cosh\eta,\sinh\eta)$，因为实数的双曲余弦始终为正。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 每一步的 $\beta$ 都是 $1/3$。由定义 4.2，每一步的快度为 $\tfrac12\ln 2$。第零个系相对自身的快度为零，且命题 4.5 对每一步都适用。因此逐步相加得到 $\eta_n=\tfrac n2\ln 2$。由命题 4.4，
+$$
+v_n=c\tanh\eta_n=c\frac{2^n-1}{2^n+1}.
+$$
+所求不等式等价于
+$$
+\frac{2}{2^n+1}<\frac1{100},
+\qquad\text{即}\qquad 2^n>199.
+$$
+因为 $2^7=128<199<256=2^8$，且 $2^n$ 随 $n$ 严格递增，最小的 $n$ 是 $8$。
+
+又因为 $c-v_n=2c/(2^n+1)$，所以 $v_n$ 趋于 $c$。但由 4.2 节的光线坐标公式，总变换的 $q$ 倍率为 $e^{\eta_n}=2^{n/2}$。它使任何一个固定的非零 $q$ 分量的绝对值趋于无穷，因此变换矩阵没有有限极限。速度读数有极限，不等于存在一个以该速度运动的极限惯性系。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 取轨迹上两个事件，使 $\Delta T>0$。它们满足 $\Delta x=\beta_u\Delta T$。用定义 4.1 的矩阵变换坐标差，得到
+$$
+\Delta T'=\gamma(1-\beta\beta_u)\Delta T,\qquad
+\Delta x'=\gamma(\beta_u-\beta)\Delta T.
+$$
+因为 $|\beta\beta_u|\le|\beta|<1$，所以 $1-\beta\beta_u>0$，也就有 $\Delta T'>0$。于是
+$$
+\beta'_u=\frac{\Delta x'}{\Delta T'}
+=\frac{\beta_u-\beta}{1-\beta\beta_u},\qquad
+u'=c\beta'_u.
+$$
+
+$u'=u$ 等价于 $\beta'_u=\beta_u$。乘以正的分母并整理，得到 $\beta(1-\beta_u^2)=0$。若 $\beta\ne0$，恰有 $\beta_u=\pm1$，即两条光线的速度 $u=\pm c$ 不变。若 $\beta=0$，变换是恒等变换，所有 $u\in[-c,c]$ 都不变。
+
+最后，若 $|\beta_u|<1$，则
+$$
+1+\beta'_u=\frac{(1+\beta_u)(1-\beta)}{1-\beta\beta_u}>0,\qquad
+1-\beta'_u=\frac{(1-\beta_u)(1+\beta)}{1-\beta\beta_u}>0.
+$$
+因而 $|\beta'_u|<1$，可以使用定义 4.2。将两式相除后取自然对数的一半，得到
+$$
+\eta(\beta'_u)
+=\frac12\ln\frac{1+\beta_u}{1-\beta_u}
+ -\frac12\ln\frac{1+\beta}{1-\beta}
+=\eta(\beta_u)-\eta(\beta).
+$$
+这里减去的是新参考系相对旧参考系的快度。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 初始快度为
+$$
+\eta_0=\operatorname{artanh}(3/5)=\ln 2,\qquad
+\sinh\eta_0=\frac34,\qquad \cosh\eta_0=\frac54.
+$$
+将常数 $-a$ 代入命题 5.3 的积分公式，得到
+$$
+\eta=\ln2-\frac{a\tau}{c},\qquad
+t=\frac{c}{a}\left(\frac34-\sinh\eta\right),\qquad
+x=\frac{c^2}{a}\left(\frac54-\cosh\eta\right).
+$$
+因为 $v=c\tanh\eta$，静止恰发生在 $\eta=0$。快度严格递减，只经过零一次。此时
+$$
+\tau=\frac{c}{a}\ln2,\qquad
+t=\frac{3c}{4a},\qquad x=\frac{c^2}{4a}.
+$$
+返回 $x=0$ 要求 $\cosh\eta=\cosh\eta_0$。由于 $\cosh$ 是偶函数，且在非负半轴上严格递增，只有 $\eta=\eta_0$ 和 $\eta=-\eta_0$ 两个解。前者是起点，后者是唯一一次返回。此时
+$$
+\tau=\frac{2c}{a}\ln2,\qquad
+t=\frac{3c}{2a},\qquad v=-\frac{3c}{5}.
+$$
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 类时条件是 $|bt|<c$，所以从 $t=0$ 起的最大范围是 $0\le t<c/b$，不包含右端。由命题 5.2，
+$$
+\alpha(t)=\gamma^3 b
+=\frac{b}{\bigl(1-b^2t^2/c^2\bigr)^{3/2}}.
+$$
+它不恒定，而且在右端发散。尽管如此，车钟走过的时间是有限的。按[第二章](02_timelike_curves_and_proper_time.md)中未来指向类时曲线的固有时公式，
+$$
+\tau_*=\int_0^{c/b}\sqrt{1-b^2t^2/c^2}\,dt
+=\frac{c}{b}\int_0^1\sqrt{1-u^2}\,du
+=\frac{\pi c}{4b}.
+$$
+最后一步用 $u=\sin\phi$，所得积分为 $\int_0^{\pi/2}\cos^2\phi\,d\phi=\pi/4$。
+
+不能作题设的类时延拓。若有一条 $C^1$ 未来指向类时延拓，其在端点处的切向量具有严格为正的时间分量，因而仍可在端点附近用 $t$ 作参数，且 $dx/dt$ 在端点连续。但原曲线的 $dx/dt$ 从左侧趋于 $c$，所以连续性会迫使端点切向量为类光，而非类时。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 记 $\eta_i=\operatorname{artanh}(v_i/c)$，其中 $i=0,1$。所求充要条件为
+$$
+\frac{L}{cT}=\tanh\!\left(\frac{\eta_0+\eta_1}{2}\right).
+$$
+
+先设 $\eta_1\ne\eta_0$。如果所求运动存在，经过的固有时 $\Delta\tau$ 为正，由命题 5.2 得 $\eta_1-\eta_0=a\Delta\tau/c$，所以 $a\ne0$。命题 5.3 给出
+$$
+T=\frac{c}{a}(\sinh\eta_1-\sinh\eta_0),\qquad
+L=\frac{c^2}{a}(\cosh\eta_1-\cosh\eta_0).
+$$
+令 $m=(\eta_1+\eta_0)/2$、$d=(\eta_1-\eta_0)/2$。两式中的双曲函数之差分别为 $2\cosh m\,\sinh d$ 和 $2\sinh m\,\sinh d$；相除即得所述条件。同时，候选加速度和固有时只能是
+$$
+a=\frac{c}{T}(\sinh\eta_1-\sinh\eta_0),\qquad
+\Delta\tau=\frac{c(\eta_1-\eta_0)}{a}.
+$$
+反过来，若条件成立，取上式的 $a$ 和 $\Delta\tau$。由 $\sinh$ 严格递增可知 $\Delta\tau>0$。用初值 $(0,0,v_0)$ 和这个 $a$ 在命题 5.3 中构造曲线；当 $\tau=\Delta\tau$ 时，快度为 $\eta_1$，时间为 $T$，位置由充要条件恰为 $L$。同一命题也保证从这些初值出发的解唯一。
+
+若 $\eta_1=\eta_0$，由于 $\Delta\tau>0$，快度关系迫使 $a=0$。唯一可能的运动是 $x=v_0t$，因此恰在 $L=v_0T$ 时存在，这仍是上面的条件。此时 $\Delta\tau=T/\cosh\eta_0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 按命题 5.2，有
+$$
+\alpha(\tau)=\frac{ck}{T+\tau}.
+$$
+对每个 $k>0$，快度都趋于正无穷，故 $v=c\tanh\eta$ 趋于 $c$。但是，两个用于判断信号的量并不都以同样的方式增长。由 5.1 节的速度分量式，
+$$
+p'=c e^{-\eta}=c(1+\tau/T)^{-k},\qquad
+q'=c e^\eta=c(1+\tau/T)^k.
+$$
+因此 $q(\tau)\ge c\tau$，必趋于正无穷。由 $p(0)=0$，
+$$
+p(\tau)=
+\begin{cases}
+\displaystyle \frac{cT}{1-k}\bigl((1+\tau/T)^{1-k}-1\bigr),& k\ne1,\\[4pt]
+cT\ln(1+\tau/T),& k=1.
+\end{cases}
+$$
+当 $0<k\le1$ 时，$p$ 也趋于正无穷。对每个事件 $E$，可取有限的 $\tau$ 使 $p(\tau)>p_E$、$q(\tau)>q_E$，再用命题 5.5 证明中的未来指向直线段送达。
+
+当 $k>1$ 时，$p$ 严格递增到有限极限 $cT/(k-1)$，但从不取到该值。若 $p_E\ge cT/(k-1)$，未来信号不能减小 $p$，所以无法到达。若 $p_E<cT/(k-1)$，则可以在有限的 $\tau$ 同时使 $p(\tau)>p_E$、$q(\tau)>q_E$，仍可送达。故这一情形的接收范围恰是 $p_E<cT/(k-1)$。可见，速度趋近光速本身不足以判断是否存在接收界线。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 若往返可行，去程上 $q$ 不减，故 $q_E\ge q(\tau_-)>0$；回程上 $p$ 不减，故 $p_E\le p(\tau_+)<0$。这是必要条件。
+
+反过来，设 $p_E<0<q_E$。根据 5.4 节中 $\Gamma$ 的指数式，两条经过 $E$ 的光线 $p=p_E$、$q=q_E$ 分别与 $\Gamma$ 相交于唯一的固有时
+$$
+\tau_p=\frac{R}{c}\ln\frac{R}{-p_E},\qquad
+\tau_q=\frac{R}{c}\ln\frac{q_E}{R}.
+$$
+两时刻不同，否则同一观察者事件同时具有 $p_E,q_E$，也就是 $E$ 本身在 $\Gamma$ 上。若 $\tau_p<\tau_q$，则 $q(\tau_p)<q_E$，所以第一段沿 $p=p_E$ 从 $\Gamma(\tau_p)$ 向未来到 $E$；又有 $p(\tau_q)>p_E$，所以第二段沿 $q=q_E$ 向未来回到 $\Gamma(\tau_q)$。若 $\tau_q<\tau_p$，则 $p(\tau_q)<p_E$、$q(\tau_p)>q_E$，去程沿 $q=q_E$，回程沿 $p=p_E$。因此 $\tau_-$ 是两时刻中较早的一个，$\tau_+$ 是较晚的一个。
+
+由加速坐标的定义，$-p_E=\rho_E e^{-\theta_E}$、$q_E=\rho_E e^{\theta_E}$。于是
+$$
+\begin{aligned}
+\frac{\tau_-+\tau_+}{2}
+ &=\frac{R}{2c}\ln\frac{q_E}{-p_E}
+ =\frac{R}{c}\theta_E,\\
+\frac{c(\tau_+-\tau_-)}{2}
+ &=\frac{R}{2}\left|\ln\frac{(-p_E)q_E}{R^2}\right|
+ =R\left|\ln\frac{\rho_E}{R}\right|.
+\end{aligned}
+$$
+绝对值反映了两种可能的往返次序；若 $\rho_E=R$，则 $E$ 在观察者自身的世界线上，往返退化为零程，正是题设排除的情形。
+
+</div>

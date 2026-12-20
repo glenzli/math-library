@@ -34,6 +34,11 @@
       "title": "第四章　截面、返回时间与 Poincaré 映射"
     },
     {
+      "id": "linearization-at-hyperbolic-sinks",
+      "file": "05_linearization_at_hyperbolic_sinks.md",
+      "title": "第五章　平衡点的线性化与吸引性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

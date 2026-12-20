@@ -1,0 +1,166 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 题解。** 两臂的平均振幅分别为 $(1-1)/2=0$ 和 $(i-i)/2=0$。每臂在两个样本上的模都是 $1$，所以 $I_1=I_2=1$。两个样本的交叉乘积分别为 $1\cdot i=i$ 和 $(-1)(-i)=i$，故 $\Gamma=i$。
+
+由命题 1.2，$I(\phi)=2+2\operatorname{Re}(ie^{i\phi})=2-2\sin\phi$。最大值为 $4$，恰在 $\phi=-\pi/2+2k\pi$ 时取得；最小值为 $0$，恰在 $\phi=\pi/2+2k\pi$ 时取得，其中 $k\in\mathbb Z$。按定义 1.7，$V=(4-0)/(4+0)=1$。
+
+若先取平均振幅，得到 $|\mathbb E A_1+e^{i\phi}\mathbb E A_2|^2=0$，与 $\phi$ 无关。例如在 $\phi=0$ 时，两个合振幅为 $1+i$ 和 $-(1+i)$，它们的平均为零，但模平方都是 $2$，平均强度为 $2$。平均振幅相消不等于平均强度为零。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 题解。** 两臂强度均为 $1$，由命题 1.2 和 1.8，$\Gamma=p+(1-p)e^{i\alpha}$，且 $V=|\Gamma|$。因此
+$$
+\begin{aligned}
+V^2
+&=p^2+(1-p)^2+2p(1-p)\cos\alpha\\
+&=1-4p(1-p)\sin^2(\alpha/2).
+\end{aligned}
+$$
+若 $\alpha=0$，则 $V=1$，每个 $p$ 都使它达到最小值。若 $0<\alpha\le\pi$，则 $\sin^2(\alpha/2)>0$，所以要使 $V^2$ 最小，须使 $p(1-p)$ 最大。由 $p(1-p)=1/4-(p-1/2)^2$，唯一的最优权重是 $p=1/2$。此时 $V^2=\cos^2(\alpha/2)$，故最小可见度为 $\cos(\alpha/2)$。
+
+由命题 1.6 和 1.8，平均曲线没有起伏等价于 $V=0$，所以恰在 $\alpha=\pi$ 且 $p=1/2$ 时发生。又因 $S=2>0$，最暗处为零等价于 $V=1$。上式表明这恰在 $\alpha=0$ 或 $p\in\{0,1\}$ 时发生。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 题解。** 写 $\Gamma=x+iy$，其中 $x,y$ 为实数。由命题 1.2，
+$$
+I(\phi)=S+2x\cos\phi-2y\sin\phi.
+$$
+代入 $0,\pi$ 得 $S+2x=14$、$S-2x=6$，所以 $S=10$、$x=2$。代入 $\pi/2$ 得 $10-2y=4$，所以 $y=3$。因此 $\Gamma=2+3i$，且 $I(3\pi/2)=10+2\cdot 3=16$。由命题 1.8，
+$$
+V=\frac{2|\Gamma|}{S}=\frac{\sqrt{13}}5.
+$$
+所给单臂强度虽然满足 $9+1=S$，却不满足命题 1.4 的上界：$|\Gamma|^2=13$，而 $I_1I_2=9$。所以这两个单臂强度不能与前三个读数同时成立。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 题解。** 若模型存在，命题 1.4 直接给出 $|g|^2\le ab$，即 $|g|\le\sqrt{ab}$。
+
+反过来，设 $|g|\le\sqrt{ab}$。若 $ab=0$，则 $g=0$，取一个权重为 $1$ 的样本，令 $A_1=\sqrt a$、$A_2=\sqrt b$ 即可。它们的模平方分别为 $a,b$，交叉乘积为零。
+
+若 $ab>0$，取单位复数 $u$，使 $g=|g|u$；当 $g=0$ 时可取 $u=1$。设
+$$
+p=\frac12\left(1+\frac{|g|}{\sqrt{ab}}\right).
+$$
+给两个样本权重 $p$ 和 $1-p$。在两个样本上都令 $A_1=\sqrt a$，并让 $A_2$ 分别取 $\sqrt b\,u$ 和 $-\sqrt b\,u$。由假设，$p\in[1/2,1]$，所以权重合法；若一个权重为零，可以省去对应样本。每臂的模长固定，故平均强度分别为 $a,b$。按命题 1.2 中 $\Gamma$ 的定义，交叉乘积的平均为
+$$
+\sqrt{ab}\,u\bigl(p-(1-p)\bigr)=|g|u=g.
+$$
+构造满足全部要求。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 题解。** 记 $C=\overline{A_1}A_2$。由命题 1.2 的证明，$C$ 可积；$M$ 也有限，因为 $(|A_1|-|A_2|)^2\le |A_1|^2+|A_2|^2$。展开两个模平方并相减，由 $|C|=|A_1||A_2|$ 得
+$$
+I(\phi)-M=2\mathbb E\bigl[|C|+\operatorname{Re}(e^{i\phi}C)\bigr]\ge0.
+$$
+这里被平均的量逐样本非负，因为任意复数 $z$ 都满足 $\operatorname{Re}z\ge-|z|$。所以 $I_{\min}\ge M$。
+
+若 $I_{\min}=M$，由命题 1.6 取一个达到最小值的 $\phi_*$。对上式中被平均的非负量用引理 1.3，得到 $\operatorname{Re}(e^{i\phi_*}C)=-|C|$ 几乎处处。复数的实部等于其模的负值，当且仅当这个复数是非正实数。因此 $e^{i\phi_*}C=-|C|$ 几乎处处，取 $u=-e^{-i\phi_*}$ 即得所需条件。反过来，若存在这样的单位复数 $u$，选固定相位 $\phi$ 使 $e^{i\phi}u=-1$，则 $e^{i\phi}C=-|C|$ 几乎处处，上式给出 $I(\phi)=M$，故 $I_{\min}=M$。在 $C=0$ 的样本上，这个条件不限制相位。
+
+严格不等式的例子：取两个等权样本，$(A_1,A_2)$ 分别为 $(1,1)$ 和 $(1,i)$。有 $I_1=I_2=1$、$M=0$、$\Gamma=(1+i)/2$。由命题 1.6，$I_{\min}=2-\sqrt2>0$。
+
+达到等号但不完全相干的例子：取两个等权样本，$(A_1,A_2)$ 分别为 $(1,3)$ 和 $(3,1)$。有 $I_1=I_2=5$、$\Gamma=3$、$M=4$。由命题 1.6，$I_{\min}=10-6=4=M$；但按定义 1.5，$|\gamma|=3/5<1$。两个样本的相对相位相同，因而同一个相位可以使两路在每个样本中都反向；两臂的模长之比却不相同，因而并非完全相干。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。**　由命题 2.2 证明中的强度公式，
+$$
+J(\phi,\tau_*)=4(1+1/4)+2(1)(1/2)\Re(2i e^{i\phi})
+             =5-2\sin\phi.
+$$
+因此最亮时 $\phi=3\pi/2$、强度为 $7$；最暗时 $\phi=\pi/2$、强度为 $3$。相位均按模 $2\pi$ 计。可见度为 $(7-3)/(7+3)=2/5$。
+
+固定 $\tau_*$ 时，$|g(\tau_*)|=|2i|/4=1/2$。因此只调 $b$ 得
+$$
+V(\tau_*)=\frac{2b}{1+b^2}\cdot\frac12=\frac{b}{1+b^2}.
+$$
+由 $1+b^2-2b=(b-1)^2\ge0$，此值不超过 $1/2$，且恰在 $b=1$ 时达到。配平两路可以消除强度不等造成的损失，但不能把这一时差处的 $|g|$ 提到 $1$。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。**　两路等强使两套装置的 $V_0$ 都为 $1$。由命题 2.4，宽度为 $B$ 和 $3B/2$ 时，第一个正时差零点依次是
+$$
+\frac{2\pi}{B},\qquad \frac{2\pi}{3B/2}=\frac{4\pi}{3B}.
+$$
+首零确实向零时差靠近了。但在共同的时差 $\tau_*=2\pi/B$ 处，两者的可见度依次为
+$$
+|\operatorname{sinc}(\pi)|=0,\qquad
+|\operatorname{sinc}(3\pi/2)|=\frac{2}{3\pi}>0.
+$$
+此时较宽的谱反而给出更高的可见度。谱宽增大压缩的是整个包络的时差尺度，不是把包络在每个固定时差处都压低。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。**　两路都有光，所以 $V(0)>0$。由命题 2.5，
+$$
+V(\tau)\ge V(0)/2
+\quad\Longleftrightarrow\quad
+e^{-\sigma^2\tau^2/2}\ge\frac12
+\quad\Longleftrightarrow\quad
+|\tau|\le\frac{\sqrt{2\ln 2}}{\sigma}.
+$$
+故 $T=2\sqrt{2\ln 2}/\sigma$。定义 2.6 给出 $W=2\sqrt{2\ln 2}\,\sigma$，所以 $WT=8\ln 2$。这里的时间宽度取的是可见度的半高全宽，不是可见度平方的半高全宽。
+
+在给定的 $\tau_*$ 处，$e^{-\sigma^2\tau_*^2/2}=1/2$。时差加倍，指数变为原来的四倍，故
+$$
+V(2\tau_*)=\frac45\left(\frac12\right)^4=\frac1{20}.
+$$
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。**　两带互不重叠，每带的归一化密度为 $1/(2w)$。在命题 2.3 的积分中，上带令 $\Omega=d+u$，下带令 $\Omega=-d+u$。两带剩下同一个区间 $-w/2\le u\le w/2$，所以
+$$
+F(\tau)=\frac{e^{id\tau}+e^{-id\tau}}2
+         \cdot\frac1w\int_{-w/2}^{w/2}e^{iu\tau}\,du
+       =\cos(d\tau)\operatorname{sinc}(w\tau/2).
+$$
+最后一个积分是命题 2.4 中宽度为 $w$ 的矩形谱积分。由命题 2.2，归一化包络为 $|\cos(d\tau)\operatorname{sinc}(w\tau/2)|$。
+
+余弦因子的第一个正零点为 $\pi/(2d)$，矩形因子的第一个正零点为 $2\pi/w$。由 $d>w/2$，前者小于 $\pi/w$，所以乘积的第一个正零点是 $\pi/(2d)$。
+
+固定 $w>0$ 时，包络不超过 $2/(w|\tau|)$（$\tau\ne0$），因此在 $|\tau|\to\infty$ 时趋于零。固定 $\tau$ 时，$\operatorname{sinc}(w\tau/2)\to1$，故 $w\to0$ 的极限是 $|\cos(d\tau)|$，正是两条谱线的包络。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。**　因为 $p$ 为偶函数，命题 2.3 中正弦部分的积分为零，故
+$$
+F(\tau)=\int_{\mathbb R}p(\Omega)\cos(\Omega\tau)\,d\Omega.
+$$
+由 $1-\cos x\le x^2/2$，有 $F(\tau)\ge 1-m_2\tau^2/2$，所以在零时差附近 $F(\tau)>0$。两路都有光，由命题 2.2，在这邻域中 $V(\tau)/V(0)=|F(\tau)|=F(\tau)$。
+
+对每个固定的 $\Omega$，$(1-\cos(\Omega\tau))/\tau^2\to\Omega^2/2$。这个商非负且不超过 $\Omega^2/2$；乘上 $p(\Omega)$ 后，上界可积。因此由支配收敛，
+$$
+\lim_{\tau\to0}\frac{1-F(\tau)}{\tau^2}
+=\lim_{\tau\to0}\int_{\mathbb R}
+  \frac{1-\cos(\Omega\tau)}{\tau^2}p(\Omega)\,d\Omega
+=\frac{m_2}{2}.
+$$
+
+矩形谱的二阶矩是 $B^{-1}\int_{-B/2}^{B/2}\Omega^2\,d\Omega=B^2/12$；命题 2.5 的证明给出高斯谱的二阶矩 $\sigma^2$。两者有相同的二次下降系数，当且仅当 $B=\sqrt{12}\,\sigma$。这只保证零时差附近的二次项相同。矩形谱仍在 $2\pi/B$ 处有首个正零点，而高斯谱没有有限时差零点。
+
+</div>

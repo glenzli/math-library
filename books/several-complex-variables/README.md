@@ -9,6 +9,8 @@
 1. [多复变量、圆盘积与局部幂级数](01_polydiscs_and_holomorphic_expansions.md)
 2. [复微分与多变量恒等原理](02_holomorphic_differentials_and_identity.md)
 3. [Reinhardt 区域中的 Laurent 系数](03_holomorphic_functions_on_reinhardt_regions.md)
+4. [多圆盘上的 Cauchy 估计](04_cauchy_estimates_on_polydiscs.md)
+5. [双圆盘上的 Hartogs 图形](05_hartogs_figure_extension.md)
 
 [习题解答](SOLUTIONS.md)
 

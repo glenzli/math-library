@@ -39,6 +39,11 @@
       "title": "第五章　添一条观测，预测方差到底会少多少"
     },
     {
+      "id": "spatial-kriging-anisotropy",
+      "file": "06_spatial_kriging_anisotropy.md",
+      "title": "第六章　方向差异与空间协方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

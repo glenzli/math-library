@@ -358,3 +358,113 @@ $$
 最后取例题 4.8 的 $G=O(2)$。其中 $R_{\pi/2}=J$ 的共轭固定整个 $\mathfrak o(2)=\mathbb R J$，所以 $R_{\pi/2}\in\ker\operatorname{Ad}$。但反射 $F=\operatorname{diag}(1,-1)$ 满足 $FJF^{-1}=-J\ne J$，因此 $R_{\pi/2}\notin Z(G)$。这个群确实不满足乘积假设：$\mathfrak o(2)$ 中矩阵的指数都是行列式为 $1$ 的旋转，其有限乘积不可能等于行列式为 $-1$ 的 $F$。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 的解答。** 单位元处的切空间以实数为速度坐标。对任意 $c\in\mathbb R$，乘法给出 $xc=cx$，所以由命题 5.2 和 5.8，左不变场和右不变场都是且仅是 $cx\partial_x$。题中的 $U$ 属于这类场，$V$ 不属于，因为它的系数 $x^2$ 不是 $x$ 的常数倍。两场在 $1$ 处的值都是 $\partial_x|_1$。
+
+由命题 5.3 的坐标公式，
+$$
+[U,V]=(x\cdot 2x-x^2\cdot 1)\partial_x=x^2\partial_x.
+$$
+特别地，$[U,V]_1=\partial_x|_1\ne 0$，而两个单位元值作为一阶矩阵的交换子为零。任意光滑场的括号还取决于场在该点怎样变化，不能只用它们在该点的值来算。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 的解答。** 参数空间为 $\mathbb R^3$，在这套坐标中，$\partial_x,\partial_y,\partial_z$ 对应的速度矩阵分别是 $X,Y,Z$，所以 $T_IG$ 以 $X,Y,Z$ 为基。由命题 5.2，左不变场的速度矩阵分别是
+$$
+gX=X,\qquad gY=Y+xZ,\qquad gZ=Z.
+$$
+因此
+$$
+X^L=\partial_x,\qquad Y^L=\partial_y+x\partial_z,\qquad Z^L=\partial_z.
+$$
+由命题 5.3 的坐标公式，$[X^L,Y^L]=\partial_z=Z^L$，因为 $\partial_x x=1$。包含 $Z^L$ 的两个不同基场之间的括号都为零，因为所有系数与 $z$ 无关，而 $Z^L$ 的系数是常数。反序的括号取负，同一场与自身的括号为零，这两点都由定义 5.4 得到。矩阵方面，$XY=Z$ 而 $YX=0$，所以 $[X,Y]_{\mathrm{mat}}=Z$。
+
+任意左不变场由单位元值 $A=pX+qY+rZ$ 决定。用 $Xg=X+yZ$、$Yg=Y$ 和 $Zg=Z$，得到
+$$
+gA=A+qxZ,\qquad Ag=A+pyZ.
+$$
+由命题 5.9，该场同时右不变，当且仅当对所有 $x,y$ 都有 $qx=py$。分别令 $y=0$ 和 $x=0$，得到 $q=p=0$；反过来这两个系数为零就满足条件。所求场恰为 $r\partial_z$，其中 $r\in\mathbb R$。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 的解答。** 先说明对每个 $A\in T_IG$，$e^{tA}$ 对所有实 $t$ 属于 $G$。命题 5.2 给出光滑场 $A^L$。在 $I$ 的一张实坐标图中，它是欧氏开集上的光滑向量场；用《动力系统与遍历理论》第四章 §4.1引用的有限维局部存在定理，得到从 $I$ 出发的局部积分曲线 $b(t)\in G$。若群为零维，则 $A=0$，直接成立。否则，嵌入到矩阵空间后 $b'=bA$，故 $\bigl(b(t)e^{-tA}\bigr)'=0$，从而对充分小的 $|t|$ 有 $b(t)=e^{tA}$。这里指数的收敛、求导与同一矩阵的加法公式来自第三章命题 3.2、3.4；复矩阵用同样的绝对收敛级数与乘法。任给 $t\in\mathbb R$，选正整数 $m$ 使 $t/m$ 落在上述局部区间，则 $e^{tA}=(e^{(t/m)A})^m\in G$。这样不需要借用第三章对相对闭子群的论证。
+
+由命题 5.2 和 5.8，两条曲线的方程为 $c'=cX$ 和 $d'=Yd$。由刚证明的结论，
+$$
+c(t)=ge^{tX},\qquad d(t)=e^{tY}g
+$$
+对所有 $t\in\mathbb R$ 都在 $G$ 中。由矩阵指数求导公式，$c'=cX$、$d'=Yd$，且两条曲线都从 $g$ 出发。
+
+若 $\widetilde c$ 是含 $0$ 的区间上的另一条解，则
+$$
+\frac{d}{dt}\bigl(\widetilde c(t)e^{-tX}\bigr)
+=\widetilde c(t)Xe^{-tX}-\widetilde c(t)Xe^{-tX}=0.
+$$
+所以 $\widetilde c(t)e^{-tX}$ 恒等于它在 $0$ 处的值 $g$。同样，若 $\widetilde d'=Y\widetilde d$，则 $e^{-tY}\widetilde d(t)$ 的导数为零，因为 $Y$ 与 $e^{-tY}$ 交换。故两条积分曲线各自唯一。
+
+记 $\Phi_t(g)=ge^{tX}$、$\Psi_s(g)=e^{sY}g$。对任意实数 $s,t$，由乘法结合律，
+$$
+(\Phi_t\circ\Psi_s)(g)=e^{sY}ge^{tX}=(\Psi_s\circ\Phi_t)(g).
+$$
+注意，左不变场 $X^L$ 的时间映射是右平移，而右不变场 $Y^R$ 的时间映射是左平移。直接计算括号也能看到同样的相容性：$(dY^R)_g[X^L_g]=Y(gX)$，而 $(dX^L)_g[Y^R_g]=(Yg)X$。两项相等，由命题 5.3，$[X^L,Y^R]=0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 的解答。** 反演是光滑的，且是自己的逆。对 $W\in T_hG$，取一条经过 $h$、速度为 $W$ 的群内曲线 $\gamma$。把 $\gamma(t)\gamma(t)^{-1}=I$ 在 $0$ 处求导，得到
+$$
+Wh^{-1}+h(d\iota)_h[W]=0,\qquad
+(d\iota)_h[W]=-h^{-1}Wh^{-1}.
+$$
+这也表明反演送出的场是光滑的。用命题 5.2 中的 $X^L_h=hX$ 代入上述微分，得到 $-Xh^{-1}$。由命题 5.8，这正是 $-X^R$ 在 $\iota(h)$ 处的值。
+
+对任意局部光滑实值函数 $f$，链式法则给出
+$$
+\bigl((\iota_*U)f\bigr)\circ\iota=U(f\circ\iota).
+$$
+分别对两个求导次序应用此式，由定义 5.4 得
+$$
+\begin{aligned}
+\bigl([\iota_*U,\iota_*V]f\bigr)\circ\iota
+&=U\bigl(V(f\circ\iota)\bigr)-V\bigl(U(f\circ\iota)\bigr)\\
+&=[U,V](f\circ\iota)\\
+&=\bigl((\iota_*[U,V])f\bigr)\circ\iota.
+\end{aligned}
+$$
+反演是满射，故两个场对所有局部函数作用相同。由命题 5.3 的唯一性，它们是同一个场。
+
+最后，按定义 5.4，两个场同时取负不改变它们的括号。因此对 $X,Y\in T_IG$，由上式和命题 5.5，
+$$
+[X^R,Y^R]
+=[-X^R,-Y^R]
+=\iota_*[X^L,Y^L]
+=\iota_*\bigl([X,Y]_{\mathrm{mat}}\bigr)^L
+=-\bigl([X,Y]_{\mathrm{mat}}\bigr)^R.
+$$
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 的解答。** 固定 $X\in\mathfrak g$，记 $F(g)=gXg^{-1}$。由命题 5.9，$X^L=X^R$ 等价于 $F(g)=X$ 对所有 $g\in G$ 成立。由命题 5.2，每个 $g$ 处的速度都可写成 $gY$，其中 $Y\in\mathfrak g$。用练习 5.4 中的求逆微分和乘积法则，得到
+$$
+\begin{aligned}
+(dF)_g[gY]
+&=gYXg^{-1}-gXg^{-1}(gY)g^{-1}\\
+&=g(YX-XY)g^{-1}.
+\end{aligned}
+$$
+若 $F$ 恒等于 $X$，在 $I$ 处用此式就得到 $YX-XY=0$ 对所有 $Y\in\mathfrak g$ 成立。这一方向不需要连通性。
+
+反过来，若 $X$ 和每个 $Y\in\mathfrak g$ 都交换，上式说明 $(dF)_g$ 在每一点都是零映射。在任一点附近取坐标像为小开球的坐标域，沿坐标球内的直线段考察 $F$，其每个实坐标分量的导数都为零。因此 $F$ 在这样的邻域内是常量。集合 $\{g\in G:F(g)=X\}$ 含有 $I$，并且它与它的补集都开。**这一步之后才用到连通性**：该集合必须是整个 $G$，于是 $X^L=X^R$。不连通时，只能推出 $F$ 在每个连通分支内恒定，不同分支上的值可能不同。例 5.10 中，取 $X=J$ 就有 $F(I)=J$ 而 $F(S)=-J$。
+
+</div>

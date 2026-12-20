@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-optical-coherence",
+  "title": "光学相干性的数学",
+  "description": "光学相干性的数学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-mathematical-optical-coherence",
+      "file": "01_introduction_to_mathematical_optical_coherence.md",
+      "title": "第一章　干涉条纹的可见度取决于什么"
+    },
+    {
+      "id": "temporal-coherence",
+      "file": "02_temporal_coherence.md",
+      "title": "第二章　有限带宽为什么缩短干涉条纹"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

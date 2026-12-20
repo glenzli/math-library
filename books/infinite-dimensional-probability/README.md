@@ -7,6 +7,7 @@
 ## 正文
 
 1. [坐标高斯分布与 Hilbert 空间随机级数](01_infinite_dimensional_probability_foundations.md)
+2. [平方可和随机级数的协方差算子](02_covariance_operator_of_gaussian_series.md)
 
 [习题解答](SOLUTIONS.md)
 

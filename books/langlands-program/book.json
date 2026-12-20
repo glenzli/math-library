@@ -1,0 +1,72 @@
+{
+  "formatVersion": 1,
+  "id": "langlands-program",
+  "title": "Langlands 纲领入门",
+  "description": "从初等互反律进入数论、表示论与几何的互反问题。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "reciprocity-and-characters",
+      "file": "01_reciprocity_and_characters.md",
+      "title": "第一章　二次互反律与特征标"
+    },
+    {
+      "id": "representations-and-characters",
+      "file": "02_representations_and_characters.md",
+      "title": "第二章　群的表示与特征标"
+    },
+    {
+      "id": "finite-representations-and-invariant-subspaces",
+      "file": "03_finite_representations_and_invariant_subspaces.md",
+      "title": "第三章　不变子空间与有限群表示"
+    },
+    {
+      "id": "schur-lemma-and-characters",
+      "file": "04_schur_lemma_and_characters.md",
+      "title": "第四章　Schur 引理与有限群特征标正交"
+    },
+    {
+      "id": "finite-abelian-representations",
+      "file": "05_finite_abelian_representations.md",
+      "title": "第五章　有限阿贝尔群与一维角色"
+    },
+    {
+      "id": "valuations-and-formal-local-fields",
+      "file": "06_valuations_and_formal_local_fields.md",
+      "title": "第六章　赋值与形式局部域的入门例子"
+    },
+    {
+      "id": "completion-of-formal-laurent-series",
+      "file": "07_completion_of_formal_laurent_series.md",
+      "title": "第七章　形式局部域的度量完备性"
+    },
+    {
+      "id": "upper-half-plane-and-fractional-transformations",
+      "file": "08_upper_half_plane_and_fractional_transformations.md",
+      "title": "第八章　上半平面与分式线性变换"
+    },
+    {
+      "id": "modular-weight-and-cusp-coordinate",
+      "file": "09_modular_weight_and_cusp_coordinate.md",
+      "title": "第九章　模形式的变换律与尖点坐标"
+    },
+    {
+      "id": "eisenstein-series-absolute-convergence",
+      "file": "10_eisenstein_series_absolute_convergence.md",
+      "title": "第十章　格点 Eisenstein 级数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

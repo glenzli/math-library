@@ -10,6 +10,8 @@
 2. [互信息与分布相关性](02_mutual_information.md)
 3. [熵的链式法则与有限 Markov 关系](03_chain_rules_and_finite_markov_relations.md)
 4. [相对熵与 Bernoulli 经验频率](04_relative_entropy_and_empirical_deviations.md)
+5. [有限信道与二元擦除容量](05_finite_channel_capacity_binary_erasure.md)
+6. [有限信道的数据处理不等式](06_data_processing_for_finite_channels.md)
 
 [习题解答](SOLUTIONS.md)
 

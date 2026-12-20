@@ -59,6 +59,26 @@
       "title": "第九章　函数列与一致收敛"
     },
     {
+      "id": "multivariate-differentiability",
+      "file": "10_multivariate_differentiability.md",
+      "title": "第十章　多元函数的微分与链式法则"
+    },
+    {
+      "id": "implicit-functions-and-regular-level-sets",
+      "file": "11_implicit_functions_and_regular_level_sets.md",
+      "title": "第十一章　隐函数与正则等值线"
+    },
+    {
+      "id": "inverse-function-theorem",
+      "file": "12_inverse_function_theorem.md",
+      "title": "第十二章　逆函数定理与局部坐标"
+    },
+    {
+      "id": "change-of-variables-single-integral",
+      "file": "13_change_of_variables_single_integral.md",
+      "title": "第十三章　一元积分换元与方向"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-celestial-mechanics",
+  "title": "天体力学的数学基础",
+  "description": "从理想数学二体模型的对称性和守恒进入中心力、轨道几何和扰动理论。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "two-body-center-of-mass-reduction",
+      "file": "01_two_body_center_of_mass_reduction.md",
+      "title": "第一章　二体模型与质心化简"
+    },
+    {
+      "id": "central-force-planar-motion-and-areal-rate",
+      "file": "02_central_force_planar_motion_and_areal_rate.md",
+      "title": "第二章　中心力运动的平面性与面积率"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

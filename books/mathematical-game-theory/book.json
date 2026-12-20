@@ -29,6 +29,11 @@
       "title": "第三章　最优反应循环与势博弈"
     },
     {
+      "id": "mixed-equilibria-in-two-by-two-games",
+      "file": "04_mixed_equilibria_in_two_by_two_games.md",
+      "title": "第四章　二乘二双人博弈的混合均衡"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

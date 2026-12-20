@@ -19,6 +19,11 @@
       "title": "第一章　单摆线性化中的辛 Euler 方法"
     },
     {
+      "id": "verlet-harmonic-oscillator",
+      "file": "02_verlet_harmonic_oscillator.md",
+      "title": "第二章　蛙跳法的相位误差与可逆性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

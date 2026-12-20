@@ -15,6 +15,7 @@
 7. [凸次梯度与最优性](07_convex_subgradients_and_optimality.md)
 8. [强凸性与二次增长](08_strong_convexity_and_quadratic_growth.md)
 9. [近端映射与牢固非扩张性](09_proximal_maps_and_firm_nonexpansiveness.md)
+10. [投影梯度下降的收敛界](10_projected_gradient_convergence.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

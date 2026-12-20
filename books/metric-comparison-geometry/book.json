@@ -34,6 +34,11 @@
       "title": "第四章　树上的三个点为何只有一个共同交汇点"
     },
     {
+      "id": "metric-tree-triangle-centers",
+      "file": "05_metric_tree_triangle_centers.md",
+      "title": "第五章　树上三角形的中心"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -344,3 +344,94 @@ $$
 当 $0<k<I_*^2$ 时，方程 $K=k$ 给出两个不同的正作用量 $I_0=I_*+\sqrt{k}$ 与 $I_0=I_*-\sqrt{k}$。两条圆上角速率都不为零，且各自的运动绕完整圆，所以它们是两条周期轨道。两者转向相反，最小正周期却同为 $\pi/\sqrt{k}$。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 因为 $f'(q)=-1/q^2$，命题 5.5 给出
+$$
+\widehat f(q,p)=\left(\frac1q,-q^2p\right).
+$$
+由 $Q=1/q$ 解得 $q=1/Q$，再由 $P=-q^2p$ 解得 $p=-Q^2P$，故逆映射为 $(Q,P)\mapsto(1/Q,-Q^2P)$。代入目标一形式，
+$$
+\widehat f^*(P\,dQ)=(-q^2p)\,d(1/q)=(-q^2p)(-q^{-2}\,dq)=p\,dq.
+$$
+负号不能省去：正是两个负因子相乘才恢复了原读数。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 任取 $(q,p)\in T^*M$，记 $\widehat f(q,p)=(Q,P)$、$\widehat g(Q,P)=(r,R)$。由定义 5.3，$Q=f(q)$，$r=g(Q)$，并且 $P\circ D_qf=p$、$R\circ D_Qg=P$。链式法则给出
+$$
+R\circ D_q(g\circ f)
+=R\circ D_Qg\circ D_qf
+=P\circ D_qf=p.
+$$
+因为 $D_q(g\circ f)$ 可逆，满足此式的 $R$ 唯一。这就是 $\widehat{g\circ f}$ 在 $(q,p)$ 处给出的协向量，底点也相同，故两个映射相等。
+
+在给定的计算里，$f^{-1}(X,Y)=(X,Y-X^2)$，而 $g^{-1}=g$，两者确为微分同胚。设 $f$ 提升后的协向量分量为 $(P_X,P_Y)$。把它沿 $f$ 拉回，比较 $dx,dy$ 的系数：
+$$
+P_X\,dx+P_Y(dy+2x\,dx)=p_x\,dx+p_y\,dy.
+$$
+因此 $P_Y=p_y$、$P_X=p_x-2xp_y$。交换两个坐标的微分也交换两个速度分量，所以 $\widehat g$ 交换协向量的两个分量。由已证的复合公式，
+$$
+\widehat{g\circ f}(x,y,p_x,p_y)
+=(y+x^2,x,p_y,p_x-2xp_y).
+$$
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 取 $\beta=(f^{-1})^*\alpha$。若 $Q=f(q)$，则
+$$
+\beta_Q=\alpha_q\circ D_Q(f^{-1}),
+$$
+所以定义 5.3 给出 $\widehat f(q,\alpha_q)=(Q,\beta_Q)$。因为每个 $Q\in N$ 都是唯一一个 $q$ 的像，这些点恰好组成 $\beta$ 的整个图像。
+
+由外微分与光滑拉回的交换公式，$d\beta=(f^{-1})^*(d\alpha)$；又因为 $f^*\beta=\alpha$，也有 $d\alpha=f^*(d\beta)$。因此 $d\alpha=0$ 当且仅当 $d\beta=0$。第 5.4 节回顾的图像判据适用于这两个光滑一形式：在各自带有典范辛形式的余切丛中，图像是半维嵌入子流形，辛形式沿图像的参数化拉回后分别为 $-d\alpha$ 和 $-d\beta$。所以两个图像同时满足或同时不满足 Lagrange 条件。若 $\alpha=du$，则 $\beta=(f^{-1})^*(du)=d(u\circ f^{-1})$，一个原函数是 $u\circ f^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 固定 $z=(q,p)$，由投影等式可写 $F(z)=(f(q),P)$。任取 $v\in T_qM$。在命题 5.2 使用的余切坐标中，$\pi_M$ 就是舍去纤维坐标的投影，因此 $D_z\pi_M$ 满射。可取 $V\in T_z(T^*M)$ 满足 $D_z\pi_M\,V=v$。对投影等式取微分，有
+$$
+D_{F(z)}\pi_N\,D_zF\,V=D_qf\,v.
+$$
+再用 $F^*\theta_N=\theta_M$ 和定义 5.1，得到
+$$
+p(v)=(\theta_M)_z(V)=(\theta_N)_{F(z)}(D_zF\,V)=P(D_qf\,v).
+$$
+这对每个 $v$ 成立，故 $P\circ D_qf=p$。由定义 5.3 中配对条件的唯一性，$F(z)=\widehat f(z)$；$z$ 是任意的，故 $F=\widehat f$。
+
+只要求保持辛形式时，可以取 $F(q,p)=(2q,p/2+1)$。它满足投影等式，且
+$$
+F^*(dQ\wedge dP)=2\,dq\wedge \frac12\,dp=dq\wedge dp.
+$$
+但是命题 5.5 给出的实际提升是 $(q,p)\mapsto(2q,p/2)$。例如在 $p=0$ 处，两者的目标协向量就不同。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 记 $F=\widehat f$，$w=F(z)$。命题 5.4 给出 $F$ 是微分同胚且 $F^*\omega_N=\omega_M$。任取 $W\in T_w(T^*N)$，令 $V=D_w(F^{-1})W$，则 $D_zF\,V=W$。利用本章的哈密顿符号约定和 $K=H\circ F^{-1}$，得到
+$$
+\begin{aligned}
+(\omega_N)_w(D_zF\,X_H(z),W)
+&=(\omega_M)_z(X_H(z),V)\\
+&=dH_z(V)=dK_w(W)\\
+&=(\omega_N)_w(X_K(w),W).
+\end{aligned}
+$$
+对所有 $W$ 都成立。由命题 5.2 中 $\omega_N$ 的非退化性，$D_zF\,X_H(z)=X_K(w)$。
+
+若 $z(t)$ 在某个时间区间上满足 $\dot z(t)=X_H(z(t))$，则 $w(t)=F(z(t))$ 由链式法则满足
+$$
+\dot w(t)=D_{z(t)}F\,\dot z(t)=X_K(w(t)).
+$$
+时间变量没有改变，也不需要假定向量场完备。若 $z(t)$ 对所有实数 $t$ 有定义，则对任意 $T>0$，由 $F$ 的单射性，$w(t+T)=w(t)$ 对所有 $t$ 成立，当且仅当 $z(t+T)=z(t)$ 对所有 $t$ 成立。这就证明了正周期集合相同，包括常值曲线的情形。
+
+</div>

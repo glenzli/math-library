@@ -477,3 +477,118 @@ $$
 例如取 $A=q_1$、$B=p_1$，则 $\{A,B\}=1$。虽然两者的括号不为零，但上述两种运算次序仍给出相同结果。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 变换是 $C^2$ 的。若某处 $a(q)=0$，则该处导数的第二列为零，因为 $Q$ 不依赖 $p$，而 $\partial P/\partial p=a(q)$。导数不可逆，所以该处没有可微的局部逆。若 $a$ 处处不为零，则
+$$
+q=\sqrt Q,\qquad p=\frac{P-b(\sqrt Q)}{a(\sqrt Q)}
+$$
+给出 $V$ 上的 $C^2$ 逆，因而变换是局部微分同胚。故充要条件是 $a(q)\ne0$ 对所有 $q>0$ 成立。
+
+由式 (6.1)，两坐标写回旧坐标后的括号是
+$$
+\{q^2,a(q)p+b(q)\}_U=2q\,a(q).
+$$
+只有一对变量时，同一函数与自己的括号为零。因此，由命题 6.1，正则性要求且只要求 $a(q)=1/(2q)$ 对所有 $q>0$ 成立。这个选择也自动满足局部微分同胚的条件，而 $b$ 可以是任意给定的 $C^2$ 函数。
+
+在 $q=0$ 的点，$Q=q^2$ 的两个一阶偏导都为零。无论第二个分量 $P$ 如何选择，导数矩阵的第一行都是零；局部逆若可微，其导数就必须是这个矩阵的逆，故这样的局部微分同胚不存在。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 从新坐标先求 $p=P-CQ$，再求 $q=Q-B(P-CQ)$。这是定义在整个 $\mathbb R^{2n}$ 上的线性逆，所以无论 $B,C$ 取何值，原映射都是 $C^2$ 局部微分同胚。
+
+记 $\widehat Q_i,\widehat P_i$ 为新坐标写回旧坐标后的函数。由式 (6.1)，
+$$
+\{\widehat Q_i,\widehat Q_j\}_U=B_{ji}-B_{ij},
+\qquad
+\{\widehat Q_i,p_j\}_U=\delta_{ij}.
+$$
+因此，命题 6.1 的坐标条件中，仅第一组就要求 $B$ 对称；选取 $C$ 无法改变这一组括号。
+
+当 $B$ 对称时，$\{\widehat Q_i,\widehat Q_j\}_U=0$。利用 $\widehat P_j=p_j+\sum_\ell C_{j\ell}\widehat Q_\ell$，有
+$$
+\begin{aligned}
+\{\widehat Q_i,\widehat P_j\}_U&=\delta_{ij},\\
+\{\widehat P_i,\widehat P_j\}_U
+&=\sum_k C_{ik}\{\widehat Q_k,p_j\}_U
+  +\sum_\ell C_{j\ell}\{p_i,\widehat Q_\ell\}_U\\
+&=C_{ij}-C_{ji}.
+\end{aligned}
+$$
+第二行中，两项纯 $p$ 或纯 $\widehat Q$ 的括号都为零。于是还需要 $C$ 对称。反过来，若两个矩阵都对称，以上三组括号满足命题 6.1 的全部条件，故整个变换正则。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 由例题 6.2，所给剪切的正则性意味着 $\partial_j f_i=\partial_i f_j$ 在 $D$ 上成立，其中 $\partial_j$ 表示对第 $j$ 个分量求偏导。题设保证积分用到的整条线段都在 $D$ 内。
+
+固定 $q\in D$，取以 $q$ 为中心、包含在 $D$ 内的小闭球。星形条件保证对这只球内每个 $q'$ 与 $0\le t\le1$ 都有 $tq'\in D$。被积函数及其对位置的一阶偏导在 $[0,1]$ 与该球的乘积上连续；像[第三章](03_generalized_coordinates_and_lagrange_equations.md)命题 3.5 的证明一样，差商关于 $t$ 一致收敛，故可把偏导移入积分。于是
+$$
+\begin{aligned}
+\partial_j S(q)
+&=\int_0^1\left[f_j(tq)+t\sum_{i=1}^n q_i\,\partial_j f_i(tq)\right]dt\\
+&=\int_0^1\left[f_j(tq)+t\sum_{i=1}^n q_i\,\partial_i f_j(tq)\right]dt\\
+&=\int_0^1\frac{d}{dt}\bigl[t f_j(tq)\bigr]\,dt
+=f_j(q).
+\end{aligned}
+$$
+下端点的贡献是 $0\cdot f_j(0)=0$。这对每个 $q$ 和每个 $j$ 都成立，所以 $\nabla S=f$。由于各一阶偏导 $f_j$ 都是 $C^2$ 的，$S$ 就是 $C^3$ 的。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 这是例题 6.2 在 $n=1$ 时的剪切，$f(q)=cq$ 是 $C^2$ 的，导数是标量，故每个 $c$ 都给出正则变换。把 $q=Q$、$p=P-cQ$ 代入 $H$：
+$$
+K(Q,P)=\tfrac12P^2+(a-c)QP+\tfrac12(c^2-2ac+b)Q^2.
+$$
+所以唯一能消去混合项的选择是 $c=a$。记 $\Delta=b-a^2$。由命题 6.2，新坐标的方程为
+$$
+\dot Q=P,\qquad \dot P=-\Delta Q.
+$$
+
+若 $\Delta>0$，令 $\nu=\sqrt{\Delta}$，则
+$$
+Q(t)=Q_0\cos(\nu t)+\frac{P_0}{\nu}\sin(\nu t),\qquad
+P(t)=-\nu Q_0\sin(\nu t)+P_0\cos(\nu t).
+$$
+
+若 $\Delta=0$，则动量恒定，解为
+$$
+Q(t)=Q_0+tP_0,\qquad P(t)=P_0.
+$$
+
+若 $\Delta<0$，令 $\nu=\sqrt{-\Delta}$，则
+$$
+Q(t)=Q_0\cosh(\nu t)+\frac{P_0}{\nu}\sinh(\nu t),\qquad
+P(t)=\nu Q_0\sinh(\nu t)+P_0\cosh(\nu t).
+$$
+
+各式在 $t=0$ 给出指定初值，逐项求导都得到 $\dot Q=P$、$\dot P=-\Delta Q$。右端是 $\mathbb R^2$ 上的 $C^1$ 向量场，常微分方程的唯一性定理适用：同初值的解在共同的时间区间上相同。因此这些定义在全体实时间上的公式就是所求的解。若要还原旧坐标，只须取 $q=Q$、$p=P-aQ$。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 令 $r=\sqrt{2q}$。因为 $q>0$，映射是 $C^2$ 的，而且 $Q^2+P^2=r^2>0$，确实取值于 $V$。由 $dr/dq=1/r$，
+$$
+D\Phi(q,p)=
+\begin{pmatrix}
+\cos p/r&-r\sin p\\
+\sin p/r&r\cos p
+\end{pmatrix},\qquad
+\det D\Phi(q,p)=\cos^2 p+\sin^2 p=1.
+$$
+由《数学分析》第十二章定理 12.2，导数处处可逆给出 $C^1$ 局部逆 $\psi$；又因 $D\psi(y)=[D\Phi(\psi(y))]^{-1}$ 是 $C^1$ 的，局部逆是 $C^2$ 的。这里只有一对变量，由第 6.3 节的恒等式 $A^{\mathsf T}JA=(\det A)J$ 和命题 6.1，$\Phi$ 正则。
+
+对任意 $(Q,P)\in V$，取 $q=(Q^2+P^2)/2$，并取辐角 $p$，便得到一个原像。由半径及辐角的确定方式，同一像点的全部原像恰是 $(q,p+2k\pi)$，其中 $k\in\mathbb Z$，故 $\Phi$ 满射但不是单射。若 $K\circ\Phi=H$，则同一像点的每个原像都要给出相同的 $H$，这迫使所述周期条件成立。反过来，若该条件成立，则对所有正负整数平移也成立，于是按任意原像 $x$ 令 $K(y)=H(x)$，得到唯一且定义良好的函数。在每个局部逆支 $\psi$ 的开像上，$K=H\circ\psi$，因而 $K$ 在整个 $V$ 上是 $C^2$ 的。
+
+$H(q,p)=p$ 不满足周期条件；$p$ 和 $p+2\pi$ 会要求给同一点两个不同的函数值。命题 6.2 仍可在每个局部逆支上使用，但不能把这些局部函数当成同一个全局函数。
+
+</div>

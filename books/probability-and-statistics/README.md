@@ -15,6 +15,7 @@
 7. [弱大数定律](07_weak_law_of_large_numbers.md)
 8. [分布函数与依分布收敛](08_distribution_functions_and_weak_convergence.md)
 9. [特征函数、独立性与矩](09_characteristic_functions_and_moments.md)
+10. [从特征函数到二项分布的正态极限](10_de_moivre_laplace_from_characteristic_functions.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

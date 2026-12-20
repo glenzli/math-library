@@ -10,6 +10,7 @@
 2. [同样的平衡曲线为什么会交换稳定性](02_bifurcation_stability.md)
 3. [什么时候平衡点旁边会长出一个小周期轨道](03_hopf_radial_normal_form.md)
 4. [绕一圈以后离周期轨道是更近还是更远](04_planar_limit_cycle_return_map.md)
+5. [折叠点与伪弧长延拓](05_saddle_node_continuation_arclength.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -1,10 +1,11 @@
 import { multiply, translation, lens } from "../paraxial/model.js";
 export const PLANES = [
-  { id: "front", name: "前组孔径", z: 0 },
-  { id: "middle", name: "中间孔径", z: 25 },
-  { id: "rear", name: "后组孔径", z: 60 },
+  { id: "front", name: "前组孔径", z: 0, radiusKey: "frontRadius" },
+  { id: "middle", name: "中间孔径", z: 25, radiusKey: "middleRadius" },
+  { id: "rear", name: "后组孔径", z: 60, radiusKey: "rearRadius" },
 ];
 export const IMAGE_Z = 60 + 200 / 9; // Two thin powers 0.01/mm and 0.02/mm, infinity focus.
+const ENTRY_Z = -10;
 export function parameters({
   field = 2,
   frontRadius = 4,
@@ -37,11 +38,10 @@ export function traceRay(input, hx, hy = 0) {
     z = 0,
     blocked = null;
   const route = [
-      [-10, hx - 10 * u, hy],
+      [ENTRY_Z, hx + ENTRY_Z * u, hy],
       [0, hx, hy],
     ],
     heights = [];
-  const radii = [p.frontRadius, p.middleRadius, p.rearRadius];
   for (let i = 0; i < PLANES.length; i++) {
     const plane = PLANES[i];
     x += (plane.z - z) * ux;
@@ -49,7 +49,7 @@ export function traceRay(input, hx, hy = 0) {
     z = plane.z;
     if (i) route.push([z, x, y]);
     heights.push([x, y]);
-    if (x * x + y * y > radii[i] ** 2 + 1e-12) {
+    if (x * x + y * y > p[plane.radiusKey] ** 2 + 1e-12) {
       blocked = plane.id;
       break;
     }
@@ -66,12 +66,52 @@ export function traceRay(input, hx, hy = 0) {
     route.push([IMAGE_Z, x + (IMAGE_Z - z) * ux, y + (IMAGE_Z - z) * uy]);
   return { route, heights, blocked, passed: !blocked };
 }
+
+export function scanZ(progress) {
+  return ENTRY_Z + ((IMAGE_Z - ENTRY_Z) * progress) / 100;
+}
+
+// End a partial ray at a real axial position, including between aperture planes.
+export function visibleRoute(route, z) {
+  const next = route.findIndex(([axial]) => axial > z);
+  if (next === -1) return route;
+  if (next === 0) return [];
+  const start = route[next - 1];
+  const end = route[next];
+  const points = route.slice(0, next);
+  if (start[0] === z) return points;
+  const t = (z - start[0]) / (end[0] - start[0]);
+  return [...points, [z, start[1] + t * (end[1] - start[1]), start[2] + t * (end[2] - start[2])]];
+}
+
+// The three rays share their complete side projection up to their first stop.
+function probeRays(p) {
+  const hx = -2.5;
+  return [
+    ["A", 0, "#176da0"],
+    ["B", 1.4, "#a83761"],
+    ["C", 2, "#98621b"],
+  ].map(([label, hy, color]) => {
+    const ray = traceRay(p, hx, hy);
+    const plane = PLANES.find(({ id }) => id === ray.blocked);
+    const [, x, y] = ray.route.at(-1);
+    return {
+      ...ray,
+      label,
+      color,
+      hx,
+      hy,
+      end: plane?.name ?? "近轴像面",
+      height: Math.hypot(x, y),
+      radius: plane && p[plane.radiusKey],
+    };
+  });
+}
 // Independent ABCD mapping. A h + B u inside radius R becomes a disk in the
 // entrance plane. All three centres lie on the field axis in this example.
 export function apertureDisks(input = {}) {
   const p = parameters(input),
-    u = (p.field * Math.PI) / 180,
-    radii = [p.frontRadius, p.middleRadius, p.rearRadius];
+    u = (p.field * Math.PI) / 180;
   return PLANES.map((plane, i) => {
     const m = i ? multiply(translation(plane.z), lens(0.01)) : [1, 0, 0, 1];
     return {
@@ -79,7 +119,7 @@ export function apertureDisks(input = {}) {
       a: m[0],
       b: m[1],
       center: (-m[1] * u) / m[0],
-      radius: radii[i] / Math.abs(m[0]),
+      radius: p[plane.radiusKey] / Math.abs(m[0]),
     };
   });
 }
@@ -172,6 +212,7 @@ export function apertureBudget(input = {}, grid = 120) {
     sample,
     limiting,
     rays,
+    probes: probeRays(p),
     relativeArea: truth / axis,
     sampledRelative: sample.area / axis,
   };

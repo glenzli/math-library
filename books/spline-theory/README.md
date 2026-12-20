@@ -9,6 +9,8 @@
 1. [三点之间的自然三次样条](01_introduction_to_spline_theory.md)
 2. [B 样条怎样在局部支撑上拼成常数](02_spline_local_bases.md)
 3. [加一个样条节点为什么不必改变原曲线](03_knot_insertion_invariance.md)
+4. [分段三次多项式怎样接成 C¹](04_cubic_hermite_piecewise_splines.md)
+5. [自然三次样条为什么最小弯曲能量](05_variational_natural_cubic_splines.md)
 
 [习题解答](SOLUTIONS.md)
 

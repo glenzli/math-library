@@ -39,6 +39,11 @@
       "title": "第五章　什么样的可数模型能从有限片段一步一步拼出同构"
     },
     {
+      "id": "compactness-finite-coloring",
+      "file": "06_compactness_finite_coloring.md",
+      "title": "第六章　紧致性与无限图着色"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

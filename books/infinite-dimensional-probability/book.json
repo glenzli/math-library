@@ -19,6 +19,11 @@
       "title": "第一章　坐标高斯分布与 Hilbert 空间随机级数"
     },
     {
+      "id": "covariance-operator-of-gaussian-series",
+      "file": "02_covariance_operator_of_gaussian_series.md",
+      "title": "第二章　平方可和随机级数的协方差算子"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

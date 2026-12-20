@@ -34,6 +34,11 @@
       "title": "第四章　沿着一圈扭一圈，为什么同调还记得"
     },
     {
+      "id": "euler-characteristic-gluing-cobordisms",
+      "file": "05_euler_characteristic_gluing_cobordisms.md",
+      "title": "第五章　沿边界粘合与欧拉示性数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

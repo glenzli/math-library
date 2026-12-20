@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "hopf-algebra-theory",
+  "title": "Hopf 代数",
+  "description": "Hopf 代数的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-hopf-algebra-theory",
+      "file": "01_introduction_to_hopf_algebra_theory.md",
+      "title": "第一章　有限群的两种 Hopf 代数怎样互为对偶"
+    },
+    {
+      "id": "antipode-convolution",
+      "file": "02_antipode_convolution.md",
+      "title": "第二章　卷积单位与反极映射"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

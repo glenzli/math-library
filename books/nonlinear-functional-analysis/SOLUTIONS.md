@@ -371,3 +371,125 @@ $$
 两式的右端都趋于零，所以奇数步和偶数步都趋于 $p$，整条迭代也趋于 $p$。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 由 $(-v,u)=(u,v)$ 得 $-v=u=v$，所以唯一的不动点是 $(0,0)$。又有 $T^2x=-x$ 和 $T^4x=x$。若 $x_0\ne0$，纯迭代中下标为 $4k$ 和 $4k+2$ 的两条子列分别恒等于 $x_0$ 和 $-x_0$，故整列不收敛。
+
+对任意 $x=(u,v)$，有 $\|Tx\|=\|x\|$，且 $\langle x,Tx\rangle=-uv+vu=0$。因此
+
+$$
+\|(1-\alpha)x+\alpha Tx\|^2
+=\bigl((1-\alpha)^2+\alpha^2\bigr)\|x\|^2.
+$$
+
+逐步应用这个等式，对所有 $n\ge0$ 得
+
+$$
+\|x_n\|=\bigl((1-\alpha)^2+\alpha^2\bigr)^{n/2}\|x_0\|.
+$$
+
+每步的范数因子是 $\sqrt{(1-\alpha)^2+\alpha^2}$。因为 $(1-\alpha)^2+\alpha^2=2(\alpha-1/2)^2+1/2$，所以 $\alpha=1/2$ 时因子唯一地达到最小值 $1/\sqrt2$。若 $x_0=0$，则对所有参数，序列都恒为零，无须比较每步的比例。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 以 $Tx_n$ 为中间点，使用三角不等式及 $T$ 的非扩张性：
+
+$$
+\begin{aligned}
+r_{n+1}
+&\le \|x_{n+1}-Tx_n\|+\|Tx_n-Tx_{n+1}\|\\
+&\le (1-\alpha)r_n+\|x_{n+1}-x_n\|\\
+&=(1-\alpha)r_n+\alpha r_n=r_n.
+\end{aligned}
+$$
+
+第二行用了 $x_{n+1}-Tx_n=(1-\alpha)(x_n-Tx_n)$，第三行用了式（5.3）。所以 $0\le r_N\le r_n$ 对 $0\le n\le N$ 都成立。由命题 5.8，
+
+$$
+(N+1)r_N^2\le \sum_{n=0}^N r_n^2
+\le \frac{\|x_0-p\|^2}{\alpha(1-\alpha)}.
+$$
+
+除以 $N+1$ 后开平方，即得所求。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 先证闭性。若 $p_k\in\operatorname{Fix}(T)$ 且 $p_k\to p$，由 $C$ 闭可知 $p\in C$。利用 $Tp_k=p_k$ 及非扩张性，
+
+$$
+\|Tp-p\|\le \|Tp-Tp_k\|+\|p_k-p\|\le2\|p_k-p\|\longrightarrow0.
+$$
+
+故 $Tp=p$。不动点集包含其中每条收敛序列的极限，因此在欧氏空间中是闭集。
+
+再证凸性。任取 $p,q\in\operatorname{Fix}(T)$、$t\in[0,1]$，置 $z=(1-t)p+tq$。由 $C$ 凸知 $z\in C$。非扩张性给出
+
+$$
+\|Tz-p\|\le\|z-p\|=t\|p-q\|,
+\qquad
+\|Tz-q\|\le\|z-q\|=(1-t)\|p-q\|.
+$$
+
+将引理 5.5 用于 $Tz-p$ 和 $Tz-q$，得到
+
+$$
+\begin{aligned}
+\|Tz-z\|^2
+&=(1-t)\|Tz-p\|^2+t\|Tz-q\|^2-t(1-t)\|p-q\|^2\\
+&\le \bigl((1-t)t^2+t(1-t)^2-t(1-t)\bigr)\|p-q\|^2=0.
+\end{aligned}
+$$
+
+所以 $z$ 也是不动点，故不动点集是凸集。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** $C$ 中两点的凸组合，如果给第二坐标为正的点分配了正权重，则组合的第二坐标仍为正；否则，得到的就是原点。因此 $C$ 凸。序列 $(1,1/k)$（$k\ge1$）在 $C$ 中，却收敛到不在 $C$ 中的 $(1,0)$，故 $C$ 不闭。
+
+$T$ 将第二坐标为正的点仍映到第二坐标为正的点，并保持原点不变，所以 $T:C\to C$。对 $x=(u,v)$ 和 $y=(s,t)$，有
+
+$$
+\|Tx-Ty\|^2=(u-s)^2+\tfrac14(v-t)^2\le\|x-y\|^2.
+$$
+
+不动点必须有 $v/2=v$，即 $v=0$；在 $C$ 中只有原点符合这一条件。平均映射为 $A_\alpha(u,v)=(u,(1-\alpha/2)v)$，于是
+
+$$
+x_n=\bigl(1,(1-\alpha/2)^n\bigr)\longrightarrow(1,0).
+$$
+
+这里 $0<1-\alpha/2<1$，故每一项仍在 $C$ 中，但极限不在 $C$ 中，甚至不属于 $T$ 的定义域。这正是定理 5.9 中要求 $C$ 闭所排除的情形。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 代入 $Tx_n=-x_n$，得到
+
+$$
+x_{n+1}=(1-2\alpha_n)x_n
+=\frac{(n+1)(n+3)}{(n+2)^2}x_n.
+$$
+
+由此可用归纳法得到 $x_n=(n+2)/[2(n+1)]$：$n=0$ 时等于 $1$，而把该式代入递推式，恰得到 $x_{n+1}=(n+3)/[2(n+2)]$。所以 $x_n\to1/2$，而 $1/2$ 不是 $T$ 的不动点。
+
+由递推式，$|x_{n+1}-x_n|=2\alpha_n|x_n|\to0$；但 $|Tx_n-x_n|=2|x_n|\to1$。可见参数趋零时，步子变小并不意味着原规则的残差变小。
+
+命题 5.6 的单步估计仍可用于每一步：以 $x_n$ 为初值，将当步参数 $\alpha_n$ 代入式（5.2）。加起来只能得到带权和
+
+$$
+\sum_{n=0}^N\alpha_n(1-\alpha_n)|Tx_n-x_n|^2\le |x_0|^2,
+$$
+
+其中参照的不动点是 $0$。命题 5.8 的证明可以除以同一个正常数 $\alpha(1-\alpha)$，这里的权重却趋于零，没有统一的正下界。因此不能由带权和的上界推出无权残差平方和的上界。
+
+</div>

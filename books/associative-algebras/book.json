@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "associative-algebras",
+  "title": "结合代数",
+  "description": "从有限维带幺结合代数和矩阵例子进入理想、模及代数的结构理论。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "finite-dimensional-algebras-and-matrix-units",
+      "file": "01_finite_dimensional_algebras_and_matrix_units.md",
+      "title": "第一章　有限维结合代数、理想与矩阵单位"
+    },
+    {
+      "id": "regular-modules-and-endomorphisms",
+      "file": "02_regular_modules_and_endomorphisms.md",
+      "title": "第二章　正则模、代数表示与自同态"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

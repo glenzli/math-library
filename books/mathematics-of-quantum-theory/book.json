@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "id": "mathematics-of-quantum-theory",
+  "title": "量子理论的数学基础",
+  "description": "从有限维复 Hilbert 空间、概率和自伴算子进入状态、谱及数学模型。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "complex-states-and-orthogonal-measurements",
+      "file": "01_complex_states_and_orthogonal_measurements.md",
+      "title": "第一章　复向量状态与正交测量"
+    },
+    {
+      "id": "self-adjoint-operators-and-expectation",
+      "file": "02_self_adjoint_operators_and_expectation.md",
+      "title": "第二章　自伴矩阵与测量均值"
+    },
+    {
+      "id": "unitary-evolution-and-matrix-exponentials",
+      "file": "03_unitary_evolution_and_matrix_exponentials.md",
+      "title": "第三章　幺正演化与矩阵指数"
+    },
+    {
+      "id": "finite-dimensional-density-operators",
+      "file": "04_finite_dimensional_density_operators.md",
+      "title": "第四章　密度算符与混合态"
+    },
+    {
+      "id": "bipartite-reduced-density-matrices",
+      "file": "05_bipartite_reduced_density_matrices.md",
+      "title": "第五章　复合系统与约化密度算符"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-thermodynamics",
+  "title": "热力学的数学基础",
+  "description": "从状态变量、热量与功的数学区别进入状态函数、热平衡和连续热学模型。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "state-functions-and-path-integrals",
+      "file": "01_state_functions_and_path_integrals.md",
+      "title": "第一章　状态函数、路径积分与功"
+    },
+    {
+      "id": "exactness-and-maxwell-relations",
+      "file": "02_exactness_and_maxwell_relations.md",
+      "title": "第二章　状态微分与相容关系"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

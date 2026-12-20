@@ -34,6 +34,16 @@
       "title": "第四章　把马尔可夫链倒着播，什么时候看不出区别"
     },
     {
+      "id": "finite-chain-reward-poisson-equation",
+      "file": "05_finite_chain_reward_poisson_equation.md",
+      "title": "第五章　有限马尔可夫链的长期报酬"
+    },
+    {
+      "id": "mean-return-cycles",
+      "file": "06_mean_return_cycles.md",
+      "title": "第六章　有限链的回返与再生计数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "id": "mathematics-teaching-and-proof",
+  "title": "数学教学、学习与证明",
+  "description": "从数学活动和证明阅读出发，用具体任务理解学习、教学设计及教育研究的证据。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "constructing-reading-and-validating-proofs",
+      "file": "01_constructing_reading_and_validating_proofs.md",
+      "title": "第一章　构造、理解与核查数学证明"
+    },
+    {
+      "id": "examples-counterexamples-and-quantifiers-in-learning",
+      "file": "02_examples_counterexamples_and_quantifiers_in_learning.md",
+      "title": "第二章　例子、反例与量词的学习任务"
+    },
+    {
+      "id": "proof-feedback-and-error-classification",
+      "file": "03_proof_feedback_and_error_classification.md",
+      "title": "第三章　证明反馈与错误分类"
+    },
+    {
+      "id": "proof-revision-workshop",
+      "file": "04_proof_revision_workshop.md",
+      "title": "第四章　把有缺口的证明改成可核查的证明"
+    },
+    {
+      "id": "invariants-in-proof-teaching",
+      "file": "05_invariants_in_proof_teaching.md",
+      "title": "第五章　怎样发现和检验一个不变量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

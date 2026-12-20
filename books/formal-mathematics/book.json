@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "id": "formal-mathematics",
+  "title": "形式化数学与可检查证明",
+  "description": "从纸笔论证、形式命题与核检查进入逻辑、类型论和证明工程。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "paper-proof-to-lean",
+      "file": "01_paper_proof_to_lean.md",
+      "title": "第一章　从纸笔证明到 Lean 核检查"
+    },
+    {
+      "id": "propositions-and-quantifiers",
+      "file": "02_propositions_and_quantifiers.md",
+      "title": "第二章　命题、量词与证明构造"
+    },
+    {
+      "id": "sets-predicates-and-equality",
+      "file": "03_sets_predicates_and_equality.md",
+      "title": "第三章　集合谓词与外延等式"
+    },
+    {
+      "id": "inductive-types-and-structural-induction",
+      "file": "04_inductive_types_and_structural_induction.md",
+      "title": "第四章　归纳对象与结构归纳"
+    },
+    {
+      "id": "dependent-types-and-indexed-statements",
+      "file": "05_dependent_types_and_indexed_statements.md",
+      "title": "第五章　依赖类型与带指标的命题"
+    },
+    {
+      "id": "equality-substitution-and-transport",
+      "file": "06_equality_substitution_and_transport.md",
+      "title": "第六章　等号、替换与依赖类型中的传输"
+    },
+    {
+      "id": "proof-objects-and-conjunction-elimination",
+      "file": "07_proof_objects_and_conjunction_elimination.md",
+      "title": "第七章　合取的证明项与消去规则"
+    },
+    {
+      "id": "logical-disjunction-and-elimination",
+      "file": "08_logical_disjunction_and_elimination.md",
+      "title": "第八章　析取的构造与分情况证明"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "lean-review",
+      "file": "LEAN_REVIEW.md",
+      "title": "形式化校核记录"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

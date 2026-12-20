@@ -508,3 +508,79 @@ $$
 写 $1=\sum_i r_i s_i$，并令 $L=1+\sum_i(a_i-1)$。展开 $1=(\sum_i r_i s_i)^L$，每一项都含有某个 $s_i^{a_i}$ 作为因子；否则该项中各 $s_i$ 的指数之和至多为 $L-1$。因此 $1$ 属于 $(s_1^{a_1},\ldots,s_m^{a_m})$。将表示 $1$ 的这条线性组合乘以 $b$，便得 $b\in N$。由于 $b$ 任意，$B=N$，故 $B$ 是有限 $R$-代数。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 非零多项式 $h(u)$ 代入 $u=t^2$ 后仍非零，因为不同的幂 $u^j$ 变成不同的幂 $t^{2j}$。所以 $f$ 是单射。由第八章例题 8.11 的奇偶分解，每个 $g(t)\in B$ 唯一写成
+$$
+g(t)=a(t^2)+t b(t^2),\qquad a,b\in k[u].
+$$
+它满足 $A$ 上的首一方程 $(T-a(u))^2-u b(u)^2=0$，其中系数沿 $f$ 取像。因此按定义 9.2，$f$ 是整同态。
+
+若 $\mathfrak q$ 躺在 $(u)$ 上方，则 $t^2\in\mathfrak q$，由素性得 $t\in\mathfrak q$。由于 $B/(t)\cong k$，只能有 $\mathfrak q=(t)$。反过来，$h(t^2)$ 属于 $(t)$ 当且仅当 $h$ 的常数项为零，即 $h\in(u)$。所以 $(t)$ 是唯一的上方素理想。在 $B/uB=k[t]/(t^2)$ 中，$t$ 的类非零且平方为零。
+
+零理想是 $B$ 的素理想，由单射性，它躺在 $(0)$ 上方。若 $\mathfrak q$ 是 $B$ 的非零素理想，取非零的 $g(t)\in\mathfrak q$，仍按上述方式分解。则
+$$
+g(t)g(-t)=a(t^2)^2-t^2 b(t^2)^2
+=f\bigl(a(u)^2-u b(u)^2\bigr)
+$$
+属于 $\mathfrak q$，而且非零：$t\mapsto -t$ 是 $k[t]$ 的自同构，$k[t]$ 又是整环。这个论证在特征 $2$ 时也成立。于是 $f^{-1}(\mathfrak q)$ 含有非零元素。因此 $(0)$ 上方只有 $(0)$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 由命题 9.7，谱映射满射当且仅当 $\ker f$ 包含在 $A$ 的每一个素理想中。第七章命题 7.4.3 对 $I=(0)$ 给出 $\sqrt{(0)}=\bigcap_{\mathfrak p\in\operatorname{Spec}A}\mathfrak p$，并约定空族的交为 $A$。因此上述条件等价于 $\ker f\subseteq\sqrt{(0)}$，也就是核中每个元素都幂零。
+
+例如，取任意域 $k$，令 $A=k[E]/(E^2)$，记 $E$ 的类为 $\varepsilon$。商映射 $A\to A/(\varepsilon)\cong k$ 是整的，因为每个像元素都满足一个一次首一方程。它的核 $(\varepsilon)$ 非零，其中每个元素的平方都为零，所以谱映射满射。
+
+对非零环 $R$，多项式环中的 $T$ 不满足任何 $R$ 系数的首一方程：代入后，最高次项的系数仍是 $1\ne 0$。所以 $R\hookrightarrow R[T]$ 不整。但对任意 $\mathfrak p\in\operatorname{Spec}R$，有
+$$
+R[T]/\mathfrak pR[T]\cong (R/\mathfrak p)[T].
+$$
+右边是整环，所以 $\mathfrak pR[T]$ 是素理想。常数多项式在右边的像为零恰好意味着其系数属于 $\mathfrak p$，故该素理想收缩为 $\mathfrak p$。于是谱映射满射。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 若 $a\in\sqrt I$，则某个正整数次幂 $a^n$ 属于 $I$，从而属于 $IB$，故 $a\in\sqrt{IB}\cap A$。
+
+反过来，设 $a\in A\setminus\sqrt I$。由第七章命题 7.4.3 的根理想交式，存在包含 $I$ 而不含 $a$ 的素理想 $\mathfrak p$。由定理 9.5，对整的包含 $A\subseteq B$，存在躺在 $\mathfrak p$ 上方的素理想 $\mathfrak q$。从 $I\subseteq\mathfrak q$ 得到 $IB\subseteq\mathfrak q$，又因 $a\notin\mathfrak q$，$a$ 的任何正整数次幂都不在 $\mathfrak q$ 中。因此 $a\notin\sqrt{IB}$，所求等式成立。
+
+对给定的例子，练习 9.1 给出了 $k[t]$ 中每个元素在 $k[t^2]$ 上的整方程；同一方程的系数也在 $A$ 中，所以 $A\subseteq B$ 是整扩张。$IB=t^2k[t]$。环 $A$ 中的元素恰好是没有一次项的多项式，因为每个次数 $n\ge 2$ 都是 $2$ 或 $3$ 的非负整数倍之和。故 $IB\cap A$ 由 $A$ 中没有常数项的多项式组成，即
+$$
+IB\cap A=(t^2,t^3)A.
+$$
+具体地，除 $t^2,t^3$ 两项外，每个 $t^n$（$n\ge 4$）都是 $t^2\cdot t^{n-2}$，其中 $t^{n-2}\in A$。但 $t^3\notin t^2A$：若 $t^3=t^2a$，在整环 $k[t]$ 中约去 $t^2$，会得到 $a=t\notin A$。所以 $I\subsetneq IB\cap A$。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 令 $I=f^{-1}(J)$。若 $\mathfrak q\in V_B(J)$，则 $f^{-1}(\mathfrak q)$ 包含 $I$，所以给定等式的左边包含于右边。
+
+反过来，取包含 $I$ 的素理想 $\mathfrak p\subseteq A$。由引理 9.3，$A/I\to B/J$ 是整的单射。由于 $(A/I)/(\mathfrak p/I)\cong A/\mathfrak p$ 是整环，$\mathfrak p/I$ 是素理想。由定理 9.5，有 $B/J$ 的素理想 $\bar{\mathfrak q}$ 躺在 $\mathfrak p/I$ 上方。令 $\mathfrak q$ 为 $\bar{\mathfrak q}$ 在 $B$ 中的逆像，则 $\mathfrak q$ 是包含 $J$ 的素理想。对每个 $a\in A$，$f(a)\in\mathfrak q$ 当且仅当 $f(a)+J\in\bar{\mathfrak q}$，也就是 $a+I\in\mathfrak p/I$。所以 $f^{-1}(\mathfrak q)=\mathfrak p$，等式得证。
+
+由第二章定义 2.3 和命题 2.4，素谱的闭集都是某个 $V_B(J)$，因此整同态的谱映射是闭映射。对仿射概形之间的有限态射 $\operatorname{Spec}B\to\operatorname{Spec}A$，第八章定义 8.8 要求 $B$ 成为有限生成的 $A$-模；由同章命题 8.6，这样的 $A$-代数整于 $A$。故这里的底层谱映射满足刚证明的闭集像公式，是闭映射。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 假设已经选到收缩为 $\mathfrak p_j$ 的 $\mathfrak q_j$，其中 $0\le j<r$。由引理 9.3，商环同态
+$$
+A/\mathfrak p_j\longrightarrow B/\mathfrak q_j
+$$
+是整的单射。$\mathfrak p_{j+1}/\mathfrak p_j$ 是左边的素理想，因为再取商得到整环 $A/\mathfrak p_{j+1}$。由定理 9.5，右边有素理想 $\bar{\mathfrak q}$ 躺在它上方。令 $\mathfrak q_{j+1}$ 为 $\bar{\mathfrak q}$ 在 $B$ 中的逆像，则 $\mathfrak q_{j+1}$ 是包含 $\mathfrak q_j$ 的素理想，而 $a\in A$ 的像属于 $\mathfrak q_{j+1}$ 当且仅当 $a+\mathfrak p_j\in\mathfrak p_{j+1}/\mathfrak p_j$。所以 $\mathfrak q_{j+1}$ 收缩为 $\mathfrak p_{j+1}$。两次收缩不同，故 $\mathfrak q_j\subsetneq\mathfrak q_{j+1}$。从给定的 $\mathfrak q_0$ 起重复到 $j=r-1$，便得到所求的链。
+
+不能任意指定终点。取域 $k$，令 $A=k[u]$、$B=A\times A$，并用对角同态 $a\mapsto(a,a)$。这是整的单射：任意 $(b,c)\in B$ 满足 $A$ 上的首一方程 $(T-b)(T-c)=0$，因为分别在两个分量中代入 $b,c$ 都得到零。令 $\mathfrak p_0=(0)$、$\mathfrak p_1=(u)$，并取
+$$
+\mathfrak q_0=(0)\times A,\qquad
+\mathfrak q_1=A\times (u).
+$$
+它们的商环分别是整环 $A$ 和域 $A/(u)$，所以都是素理想；沿对角同态收缩，分别得到 $(0)$ 和 $(u)$。然而 $(0,1)\in\mathfrak q_0$，却不属于 $\mathfrak q_1$，所以这个指定的终点不能接在给定起点之后。
+
+</div>

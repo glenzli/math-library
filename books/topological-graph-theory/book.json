@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "topological-graph-theory",
+  "title": "拓扑图论",
+  "description": "拓扑图论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-topological-graph-theory",
+      "file": "01_introduction_to_topological_graph_theory.md",
+      "title": "第一章　拓扑图论的对象与第一个例子"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

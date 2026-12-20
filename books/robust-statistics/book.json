@@ -39,6 +39,11 @@
       "title": "第五章　让一个点反复向加权中心移动，为什么会收敛"
     },
     {
+      "id": "robust-huber-contamination-location",
+      "file": "06_robust_huber_contamination_location.md",
+      "title": "第六章　污染样本下的 Huber 位置"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

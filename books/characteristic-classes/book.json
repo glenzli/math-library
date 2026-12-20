@@ -29,6 +29,11 @@
       "title": "第三章　球面向量场的零点为何不能都消掉"
     },
     {
+      "id": "euler-class-zero-obstruction",
+      "file": "04_euler_class_zero_obstruction.md",
+      "title": "第四章　欧拉类如何记录零点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

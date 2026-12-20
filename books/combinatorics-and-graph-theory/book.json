@@ -59,6 +59,11 @@
       "title": "第九章　有限区组设计中的双重计数"
     },
     {
+      "id": "edge-matchings-in-trees",
+      "file": "10_edge_matchings_in_trees.md",
+      "title": "第十章　树上的匹配与顶点覆盖"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "spectral-numerical-methods",
+  "title": "谱数值方法",
+  "description": "谱数值方法的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-spectral-numerical-methods",
+      "file": "01_introduction_to_spectral_numerical_methods.md",
+      "title": "第一章　周期谱微分中的采样与混叠"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

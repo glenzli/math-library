@@ -1,0 +1,371 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1。** 两种介质的折射率相同，按第 1.4 节的直线交点公式，
+$$
+s_*=3+\frac{1}{1+2}(-1-3)=\frac53.
+$$
+在这个交点处，两段向量分别为 $(-4/3,-1)$ 和 $(-8/3,-2)$，长度分别为 $5/3$ 和 $10/3$。由定义 1.5，
+$$
+\sin\theta_1=\frac{-4/3}{5/3}=-\frac45,\qquad
+\sin\theta_2=\frac{-8/3}{10/3}=-\frac45.
+$$
+两个负号都表示向左传播。由于折射率相同，这两个正弦满足式 (1.3)，由命题 1.6 可知该交点确实是唯一最优交点。最小光程为
+$$
+j(s_*)=\frac32\left(\frac53+\frac{10}3\right)=\frac{15}2.
+$$
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2。** 取 $P=(4,0)$，则入射向量为 $(4,-3)$，折射向量为 $(3,-4)$，长度均为 $5$。按定义 1.5，两角的正弦分别为 $4/5$ 和 $3/5$。因此，命题 1.6 要求
+$$
+\frac45=n_2\frac35,
+$$
+从而唯一可能的值是 $n_2=4/3$。这个值为正，且使式 (1.3) 成立；由同一命题的充分性，$P$ 确为最优交点。最小光程是 $5+(4/3)\cdot5=35/3$。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3。** 用 $j_m$ 表示 $n_2=m$ 时的光程函数。由命题 1.4，$j_m'(s_m)=0$；由命题 1.6，$a<s_m<b$。若 $M>m>0$，用式 (1.2) 在原来的极小点处比较两个导数：
+$$
+j_M'(s_m)-j_m'(s_m)
+=(M-m)\frac{s_m-b}{\ell_2(s_m)}<0.
+$$
+所以 $j_M'(s_m)<0$。命题 1.4 说明 $j_M'$ 严格递增，且 $j_M'(s_M)=0$，故 $s_m<s_M$。
+
+再由式 (1.3)，
+$$
+b-s_m=\frac{n_1}{m}
+       \frac{s_m-a}{\ell_1(s_m)}\,\ell_2(s_m).
+$$
+其中 $0<(s_m-a)/\ell_1(s_m)<1$，而 $a<s_m<b$ 给出 $\ell_2(s_m)\le\sqrt{(b-a)^2+h_2^2}$。因此
+$$
+0<b-s_m\le\frac{n_1}{m}\sqrt{(b-a)^2+h_2^2}.
+$$
+右端趋于零，故 $s_m\to b$。对任意有限的 $m>0$，交点仍严格在 $b$ 的左侧。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4。** 受限问题的唯一极小点是
+$$
+s_{[L,U]}=\min\{U,\max\{L,s_*\}\}.
+$$
+若 $s_*\in[L,U]$，全局极小点仍可选，由命题 1.4 的唯一性，受限极小点就是 $s_*$。若 $s_*<L$，由命题 1.4，$j'$ 严格递增且在 $s_*$ 处为零，故在 $[L,U]$ 上处处为正。由中值定理，$j$ 在该区间上严格递增，唯一极小点是 $L$。若 $s_*>U$，则 $j'$ 在 $[L,U]$ 上处处为负，$j$ 严格递减，唯一极小点是 $U$。
+
+由命题 1.6，只有不受限制的极小点 $s_*$ 满足式 (1.3)。因此，受限极小点满足式 (1.3) 当且仅当 $s_*\in[L,U]$，包括 $s_*$ 恰好等于一个端点的情况。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5。** 此时 $j(s)=n_1|s|+n_2\sqrt{(s-b)^2+h^2}$。当 $s<0$ 时，因为 $b>0$，
+$$
+j'(s)=-n_1+n_2\frac{s-b}{\sqrt{(s-b)^2+h^2}}<0.
+$$
+当 $s>0$ 时，$j'(s)=g(s)$，其中
+$$
+g(s)=n_1+n_2\frac{s-b}{\sqrt{(s-b)^2+h^2}}.
+$$
+这个表达式在 $s=0$ 处也有定义。由命题 1.4 证明中对单个根式项的二阶导数计算，$g'(s)=n_2h^2/((s-b)^2+h^2)^{3/2}>0$，故 $g$ 在 $[0,+\infty)$ 上严格递增。
+
+若 $g(0)\ge0$，则对每个 $s>0$，$j'(s)=g(s)>0$。函数 $j$ 在 $0$ 处连续，利用中值定理在 $0$ 的两侧分别比较函数值，可知 $0$ 是唯一极小点。这里允许 $g(0)=0$，因为严格递增仍保证右侧的导数为正。
+
+若 $g(0)<0$，由于 $g(b)=n_1>0$，连续性和严格递增性给出唯一零点 $s_*\in(0,b)$。函数 $j$ 在 $0$ 的左侧和 $(0,s_*)$ 上均严格递减，并在 $0$ 处连续；在 $(s_*,+\infty)$ 上则严格递增。因此 $s_*$ 是唯一全局极小点。综上，极小点为 $0$ 的充要条件是
+$$
+n_1\ge \frac{n_2 b}{\sqrt{b^2+h^2}}.
+$$
+条件不成立时，设 $r=n_1/n_2$、$d=b-s_*>0$。由 $g(s_*)=0$，
+$$
+r=\frac{d}{\sqrt{d^2+h^2}}.
+$$
+此时 $0<r<b/\sqrt{b^2+h^2}<1$。平方后取正根，得到 $d=hr/\sqrt{1-r^2}$，故
+$$
+s_*=b-\frac{h n_1}{\sqrt{n_2^2-n_1^2}}.
+$$
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 题解。** 令 $\mathbf a=(2,-1,2)$，则 $|\mathbf a|=3$。取 $\mathbf n=\mathbf a/3$ 和 $G(r)=F(3r)$，有
+$$
+u(x,t)=G\!\left(\mathbf n\cdot x-\frac{\beta}{3}t\right).
+$$
+$G$ 是 $C^2$ 函数，且不是仿射函数，因为若 $G$ 仿射，则 $F(s)=G(s/3)$ 也仿射。由命题 2.2，解的条件是 $|\beta|/3=c$，所以 $\beta=\pm3c$。
+
+标记平面满足 $\mathbf n\cdot x=(\beta/3)t$。时间增加 $\tau$，沿 $\mathbf n$ 的带符号位移就是 $\beta\tau/3$，故法向速度向量为
+$$
+\frac{\beta}{3}\mathbf n=\frac{\beta}{9}(2,-1,2).
+$$
+若 $F$ 改为仿射函数，则 $G$ 也仿射。由命题 2.2，任意实数 $\beta$ 都允许。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 题解。** 按定义 2.4 读取参数，在题设单位下有 $\mathbf k=(3,4,0)$、$k=5$、$\omega=-10$、$\phi=\pi/3$。正振幅与非零波矢使本题属于命题 2.5 的非恒定情形。式 (2.2) 给出唯一的正值 $c=|\omega|/k=2\,\mathrm{m/s}$。同一命题给出
+$$
+f=\frac{5}{\pi}\,\mathrm{Hz},\qquad
+\lambda=\frac{2\pi}{5}\,\mathrm{m}.
+$$
+由命题 2.7，
+$$
+\mathbf v_{\mathrm{ph}}
+=\frac{-10}{25}(3,4,0)
+=\left(-\frac65,-\frac85,0\right)\,\mathrm{m/s}.
+$$
+原点在 $t=0$ 的相位为 $\pi/3$。跟踪同一张波前，要保持这个实数相位不变，而不是每个时刻重新选择一个同相位平面。因此其方程为 $3x_1+4x_2+10t=0$。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 题解。** 两条初始条件分别要求，对每个 $s\in\mathbb R$，
+$$
+P(s)+Q(s)=F(s),\qquad -cP'(s)+cQ'(s)=0.
+$$
+第二式给出 $P'=Q'$。对第一式求导，得到 $P'=Q'=F'/2$。由中值定理，$P-F/2$ 和 $Q-F/2$ 都是常数，两常数之和为零。因此所有剖面对恰为
+$$
+P(s)=\tfrac12 F(s)+b,\qquad Q(s)=\tfrac12 F(s)-b,\qquad b\in\mathbb R.
+$$
+反过来，这些剖面对都满足两条初始条件。两项分别是速度参数为 $c$ 和 $-c$ 的 $C^2$ 平面行波，由命题 2.2 各自满足方程，再由命题 2.8 知其和也是解。虽然剖面对可含任意常数，在题设的双行波形式中，和场只有一个：
+$$
+u(x,t)=\tfrac12\bigl(F(x_1-ct)+F(x_1+ct)\bigr).
+$$
+
+若 $F$ 不是仿射函数，假设这个解能写成 $H(\mathbf n\cdot x-vt)$，其中 $\mathbf n$ 为单位向量、$H\in C^2(\mathbb R;\mathbb R)$。令 $t=0$ 并在 $x_1$ 轴上取点，得到 $F(s)=H(n_1s)$，所以 $H$ 也不是仿射函数。命题 2.2 强制 $|v|=c$。然而零初始速度要求 $-vH'(\mathbf n\cdot x)=0$ 对所有 $x$ 成立。因为 $v\ne0$ 且 $\mathbf n\cdot x$ 取遍实数，$H'\equiv0$，与 $H$ 非仿射矛盾。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 题解。** 两项的波矢分别为 $(k,0,0)$ 和 $(0,k,0)$，角波数均为 $k$，而 $\omega=ck$。由命题 2.5，它们是同一方程的解，由命题 2.8，$w$ 也是解。
+
+固定 $x$，记 $\alpha=kx_1$、$\gamma=kx_2+\delta$。将 $w^2$ 展开，两项平方中的余弦平方在一个周期上的平均值都是 $1/2$，因为 $\cos^2 y=(1+\cos 2y)/2$，其中随时间振荡的部分在 $[0,T]$ 上积分为零。交叉项用恒等式
+$$
+2\cos(\alpha-\omega t)\cos(\gamma-\omega t)
+=\cos(\alpha-\gamma)+\cos(\alpha+\gamma-2\omega t).
+$$
+右边第二项在 $[0,T]$ 上走过两个完整周期，平均值为零。于是
+$$
+\frac1T\int_0^T w(x,t)^2\,dt
+=\frac{A_1^2+A_2^2}{2}+A_1A_2\cos\bigl(k(x_1-x_2)-\delta\bigr).
+$$
+由于 $A_1A_2>0$，最大值 $(A_1+A_2)^2/2$ 出现在 $k(x_1-x_2)-\delta=2\pi m$ 的平面上；最小值 $(A_1-A_2)^2/2$ 出现在 $k(x_1-x_2)-\delta=(2m+1)\pi$ 的平面上，均有 $m\in\mathbb Z$。若某处始终读零，均方也为零，因而必须有 $A_1=A_2$，且该处位于最小值平面上。反过来，振幅相等时，这些平面上的两项在所有时刻都相差半周，恰好相消。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 题解。** 由 $\nabla\Phi=k\mathbf n$、$\Phi_t=-ck$，按散度和旋度的定义求导得
+$$
+\nabla\cdot\mathbf E=-k(\mathbf n\cdot\mathbf a)\sin\Phi,\qquad
+\nabla\times\mathbf E=-k(\mathbf n\times\mathbf a)\sin\Phi,\qquad
+\partial_t\mathbf B=ck\mathbf b\sin\Phi.
+$$
+因为 $k>0$ 且 $\Phi$ 随位置取遍实数，$\sin\Phi$ 不恒为零。命题 2.10 的电场散度方程和 Faraday 方程分别要求
+$$
+\mathbf n\cdot\mathbf a=0,\qquad
+\mathbf b=\frac1c\,\mathbf n\times\mathbf a.
+$$
+它们既给出了必要条件，也唯一确定了题设形式下的 $\mathbf b$。
+
+现在假设 $\mathbf n\cdot\mathbf a=0$，并按上式取 $\mathbf b$。由于 $\mathbf n\cdot\mathbf b=0$，磁场的散度为零。题给恒等式又给出 $\mathbf n\times\mathbf b=-\mathbf a/c$，所以
+$$
+\nabla\times\mathbf B=-k(\mathbf n\times\mathbf b)\sin\Phi
+=\frac{k}{c}\mathbf a\sin\Phi
+=\varepsilon\mu\,\partial_t\mathbf E,
+$$
+最后一步使用 $\partial_t\mathbf E=ck\mathbf a\sin\Phi$ 和 $\varepsilon\mu=1/c^2$。电场散度方程和 Faraday 方程已由所取的 $\mathbf a,\mathbf b$ 满足，故四条方程都成立。所求条件正是电场振幅没有沿传播方向的分量；$\mathbf a=0$ 时，题设形式下也相应有 $\mathbf b=0$。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1。** 第一面有 $1/R_1=0$，第二面有 $R_2=+20\,\mathrm{cm}$。由命题 3.4，
+$$
+\Phi=(1.50-1)\left(0-\frac1{20\,\mathrm{cm}}\right)
+     =-\frac1{40\,\mathrm{cm}},
+\qquad f=-40\,\mathrm{cm}.
+$$
+实物在左侧，故 $u=-60\,\mathrm{cm}$。由命题 3.6，
+$$
+\frac1v=\Phi+\frac1u
+=-\frac1{40\,\mathrm{cm}}-\frac1{60\,\mathrm{cm}}
+=-\frac1{24\,\mathrm{cm}}.
+$$
+所以 $v=-24\,\mathrm{cm}$，$m=v/u=2/5$。像位于镜前，是正立虚像；其横向尺寸是物体的 $2/5$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2。** 设透镜到物面的距离为 $s$，则 $0<s<L$。以透镜平面为坐标原点，$u=-s$，所要求的像距为 $v=L-s>0$。根据命题 3.6，屏上成像等价于
+$$
+\frac1f=\frac1s+\frac1{L-s}=\frac{L}{s(L-s)},
+\qquad\text{即}\qquad
+s^2-Ls+fL=0.
+$$
+判别式为 $L(L-4f)$，所以必须有 $L\ge4f$。反过来，若 $L\ge4f$，两根（重根只计一个位置）为
+$$
+s_\pm=\frac{L\pm\sqrt{L^2-4fL}}2 .
+$$
+因为 $f,L>0$，根号内非负且根号的值小于 $L$，故两根都在 $(0,L)$ 内，代回即满足成像式。因此 $L\ge4f$ 也是充分条件。
+
+当 $L=4f$ 时，唯一位置是 $s=v=2f$，此时 $m=-1$。当 $L>4f$ 时，$s_-+s_+=L$，故两位置的放大率分别为 $-s_+/s_-$ 和 $-s_-/s_+$。两像都倒立，倍率的绝对值互为倒数；透镜离物标较近时得到较大的像。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3。** 入射线原本向右会聚，按定义 3.5，$x=u$ 处的点是虚物，物距取正。由命题 3.6，
+$$
+\Delta=\frac1u-\frac1{20\,\mathrm{cm}}.
+$$
+当 $u=12\,\mathrm{cm}$ 时，$\Delta=1/(30\,\mathrm{cm})$，所以 $v=+30\,\mathrm{cm}$，像点在镜后光轴上，是实像。
+
+当 $0<u<20\,\mathrm{cm}$ 时，$\Delta>0$，成实像；当 $u>20\,\mathrm{cm}$ 时，$\Delta<0$，成虚像。若 $u=20\,\mathrm{cm}$，则 $\Delta=0$，且轴上物点满足 $\mathbf h_o=\mathbf 0$，故出射线均平行于光轴，无有限像点。发散透镜在第一种情形仍能成实像，是因为入射束原先已经会聚，透镜只减弱了它的会聚程度。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4。** 记 $s=-u>0$，物标高度为 $H$。若虚像在眼前距离 $D$ 处，则 $v=e-D<0$。由命题 3.6，
+$$
+\frac1s=\frac1f+\frac1{D-e},\qquad
+u=-\frac{f(D-e)}{f+D-e},\qquad
+m=\frac{D-e}{s}=1+\frac{D-e}{f}.
+$$
+像到眼的距离是 $e-v=D$，故视角的一阶值为 $mH/D$。裸眼比较视角的一阶值为 $H/D$，因此一阶角放大率为 $1+(D-e)/f$。
+
+若各物点的出射光分别为平行束，按命题 3.6 必有 $\Delta=0$，即 $u=-f$。物标下端的出射光斜率为零，上端的出射光斜率为 $-H/f$。在均匀的镜外介质中，从镜面传播到眼不会改变这两个方向，所以视角的一阶值仍为 $H/f$，角放大率为 $D/f$。令 $e$ 趋于零，这两种调法分别给出 $1+D/f$ 和 $D/f$。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5。** 在一个过轴截面里，设光线以高度 $h$ 到达第一面。因入射线经过 $(-a,0)$，其斜率为 $h/a$。命题 3.2 在平面处给出折射率与斜率之积不变，所以板内斜率和出射斜率分别为
+$$
+p_g=\frac{n_0}{n}\frac h a,\qquad p_+=\frac h a .
+$$
+光线在板内传播轴向距离 $d$ 后，到达第二面的高度不是 $h$，而是 $h+dp_g$。出射线及其延长线的高度方程为
+$$
+h(x)=h+ d\frac{n_0}{n}\frac h a+(x-d)\frac h a
+    =h\left(1+\frac{d}{a}\frac{n_0}{n}+\frac{x-d}{a}\right).
+$$
+对不同的入板高度，共同交点只能在括号为零处，也就是轴上的
+$$
+x_*=-a+d\left(1-\frac{n_0}{n}\right).
+$$
+由于 $d-x_*=a+d\,n_0/n>0$，交点在出射面左侧，只能由出射线反向延长得到。这一计算在两个横向方向都成立，因为平面的式 (3.1) 对两分量分别成立。
+
+若置 $d=0$，交点回到 $x=-a$。保留厚度时，交点向右移了 $d(1-n_0/n)$。两次折射确实恢复了原来的斜率，但板内传播改变了光线到达第二面的高度；斜率相同的两条直线并不一定重合。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** 对给定的 $U$，$\Delta U=-(p^2+\beta^2)U$。由 Helmholtz 方程及 $\beta_{\mathrm H}\ge0$，
+$$
+\beta_{\mathrm H}=\sqrt{k^2-p^2}.
+$$
+另一方面，$u=e^{i(px+(\beta-k)z)}$，所以 $\Delta_\perp u=-p^2u$、$u_z=i(\beta-k)u$。式 (4.2) 要求 $-p^2-2k(\beta-k)=0$，从而
+$$
+\beta_{\mathrm P}=k-\frac{p^2}{2k}.
+$$
+利用 $p^2=(k-\beta_{\mathrm H})(k+\beta_{\mathrm H})$，得到
+$$
+\beta_{\mathrm P}-\beta_{\mathrm H}
+=\frac{(k-\beta_{\mathrm H})^2}{2k}
+=\frac{p^4}{2k(k+\sqrt{k^2-p^2})^2}.
+$$
+两种复振幅在 $z=0$ 的相位相同。到 $z\ge0$ 时，连续相位差为 $z(\beta_{\mathrm P}-\beta_{\mathrm H})$，它非负，且不超过 $zp^4/(2k^3)$。当 $p=0$，两种轴向波数同为 $k$，相位差为零。当 $p=k$，精确轴向波数为零，正是例 4.2 的掠射情形；傍轴模型却给出 $k/2$，相位差为 $kz/2$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** 指数函数不为零，且题设 $a$ 处处非零，所以可将导数除以 $u$。对两个横向坐标分别求两次导数并相加，再对 $z$ 求导，得到
+$$
+\frac{\Delta_\perp u}{u}=-4b+4b^2r^2,\qquad
+\frac{u_z}{u}=\frac{a'}a-b'r^2.
+$$
+将它们代入 (4.2)。所得表达式是 $r^2$ 的一次多项式，要求它对所有 $r\ge0$ 为零，常数项和一次项必须各为零。因此
+$$
+\frac{a'}a=-\frac{2i}{k}b,\qquad
+b'=-\frac{2i}{k}b^2.
+$$
+由 $b\ne0$，第二式给出 $(1/b)'=2i/k$。在所给区间内从 $0$ 积分到 $z$，得
+$$
+\frac1{b(z)}=w_0^2+\frac{2iz}{k}=w_0^2s(z),
+\qquad s(z)=1+\frac{iz}{z_R},\quad z_R=\frac{kw_0^2}{2}.
+$$
+两条微分式还给出 $a'/a=b'/b$，故 $(a/b)'=0$。用初值得 $a/b=A_0w_0^2$，于是 $a=A_0/s$、$b=1/(w_0^2s)$。这些值在所给函数形式内是唯一的。对任意实数 $z$，$s(z)$ 的实部是 $1$，所得公式无奇点；代回 $u$ 正是命题 4.3 已验证的全实轴解。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 由 (4.5)，固定 $z$ 时，写 $w=w(z)$，有
+$$
+I(r,z)=\frac{|A_0|^2w_0^2}{w^2}e^{-2r^2/w^2}.
+$$
+在极坐标中，角向积分给出 $2\pi$，径向面积因子为 $r\,dr$。令 $\xi=2r^2/w^2$，则 $r\,dr=(w^2/4)\,d\xi$，所以
+$$
+\int_{\mathbb R^2} I\,dx\,dy
+=\frac{2\pi|A_0|^2w_0^2}{w^2}\frac{w^2}{4}
+  \int_0^\infty e^{-\xi}\,d\xi
+=\frac{\pi}{2}|A_0|^2w_0^2.
+$$
+它不随 $z$ 改变：峰值下降的因子 $1/w^2$ 被积分中的面积因子 $w^2$ 抵消。对 $r\le\alpha w$，只需把积分上限改为 $2\alpha^2$，因此所求比例为 $1-e^{-2\alpha^2}$。特别地，$r\le w$ 的圆盘包含约 $86.5\%$ 的积分强度，而边沿的局部强度为轴上强度的 $e^{-2}$ 倍，约 $13.5\%$。前者是面积积分之比，后者是两点的强度之比。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** 由命题 4.5 的宽度公式和 $kw_0^2=2z_R$，
+$$
+B:=\frac{2}{kw_*^2}=\frac{z_R}{z^2+z_R^2}>0.
+$$
+同一命题给出 $\kappa_*=z/(z^2+z_R^2)$。两式平方相加，令 $D=\kappa_*^2+B^2$，便有 $D=1/(z^2+z_R^2)$。因此任何符合观测的解都必须满足
+$$
+z=\frac{\kappa_*}{D},\qquad z_R=\frac{B}{D},\qquad
+w_0=\sqrt{\frac{2B}{kD}}.
+$$
+反过来，按这些式子定义的 $z_R>0$、$w_0>0$ 满足 $kw_0^2=2z_R$，且 $z^2+z_R^2=1/D$。代回宽度和曲率公式，得到的确是 $w_*$ 与 $\kappa_*$，所以这组解存在且唯一。若 $\kappa_*=0$，公式给出 $z=0$、$w_0=w_*$，所测截面就是束腰。
+
+若只知道 $w_*$，则任取 $0<w_0\le w_*$，令 $z_R=kw_0^2/2$ 和 $z=z_R\sqrt{(w_*/w_0)^2-1}$，都能得到同样的测量半径。单独的宽度没有区分较细但已经展开的束，与恰在束腰的较宽的束。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** 由 (4.1) 和命题 4.3，$E=e^{ikz}u_{zz}$。记 $\rho=r^2/w_0^2$，对固定的 $x,y$，$\rho$ 不随 $z$ 变。用命题 4.3 证明中的一阶导数式、$s'=i/z_R$ 和乘积法则，得到
+$$
+u_z=\frac{i}{z_R}\left(-\frac1s+\frac{\rho}{s^2}\right)u,\qquad
+u_{zz}=-\frac{1}{z_R^2}
+\left(\frac2{s^2}-\frac{4\rho}{s^3}+\frac{\rho^2}{s^4}\right)u.
+$$
+依 (4.5)，$w(z)=w_0|s|$，故在指定区域内 $\rho\le c^2|s|^2$，而 $|s|\ge1$。括号中三项的模依次不超过 $2$、$4c^2$、$c^4$。因为 $A_0\ne0$，式 (4.4) 处处非零，且 $|U|=|u|$，所以
+$$
+\frac{|E|}{|U|/w_0^2}
+\le (2+4c^2+c^4)\frac{w_0^2}{z_R^2}
+=\frac{4(2+4c^2+c^4)}{(kw_0)^2}.
+$$
+在 $z=0,\ r=w_0$ 处，$s=1$、$\rho=1$，上面的导数式给出 $u_z=0$，却有 $u_{zz}=u/z_R^2\ne0$。所以这里不能以 $|2ik u_z|$ 归一化。即使只沿腰面从 $r<w_0$ 逼近该圆周，分母也趋于零、分子却趋于非零值，仍不存在统一上界。
+
+</div>

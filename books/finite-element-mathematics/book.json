@@ -39,6 +39,11 @@
       "title": "第五章　隐式扩散为什么大步也不会算出负温度"
     },
     {
+      "id": "fem-poisson-indicator-1d",
+      "file": "06_fem_poisson_indicator_1d.md",
+      "title": "第六章　一维有限元残差指示量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

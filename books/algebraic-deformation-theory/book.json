@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "algebraic-deformation-theory",
+  "title": "代数形变理论",
+  "description": "代数形变理论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-algebraic-deformation-theory",
+      "file": "01_introduction_to_algebraic_deformation_theory.md",
+      "title": "第一章　双数上的乘法扰动与一阶结合条件"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

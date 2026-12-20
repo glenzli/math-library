@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "intuitionistic-logic",
+  "title": "直觉主义逻辑",
+  "description": "直觉主义逻辑的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-intuitionistic-logic",
+      "file": "01_introduction_to_intuitionistic_logic.md",
+      "title": "第一章　部分信息如何改变命题真值"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

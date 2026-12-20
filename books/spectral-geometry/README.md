@@ -10,6 +10,8 @@
 2. [区间和圆的热迹](02_heat_traces_for_one_dimensional_spectra.md)
 3. [矩形的两条边怎样共同决定鼓面振动](03_rectangle_spectral_product.md)
 4. [方形鼓上两种等频振型叠加，零线会变成什么](04_square_drum_mode_nodes.md)
+5. [同一矩形的两种谱边界](05_dirichlet_neumann_rectangle_comparison.md)
+6. [缩放区域后谱怎样变化](06_spectral_scaling_on_domains.md)
 
 [习题解答](SOLUTIONS.md)
 

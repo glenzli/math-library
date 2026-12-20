@@ -4,6 +4,11 @@ export const WIDTH = 288,
   HEIGHT = 192;
 export const PROBE_WIDTH = 48,
   PROBE_HEIGHT = 32;
+// Fixed points inside the first pane: a leaf and the open sky.
+export const windowSamples = [
+  [205, 48],
+  [187, 38],
+];
 const ellipse = (x, y, cx, cy, rx, ry) =>
   ((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2;
 const segment = (x, y, ax, ay, bx, by) => {

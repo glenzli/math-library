@@ -29,6 +29,16 @@
       "title": "第三章　交比与射影不变量"
     },
     {
+      "id": "projective-duality-in-plane",
+      "file": "04_projective_duality_in_plane.md",
+      "title": "第四章　射影平面的点线对偶"
+    },
+    {
+      "id": "pencils-and-duality",
+      "file": "05_pencils_and_duality.md",
+      "title": "第五章　点列、线束与对偶对应"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -24,6 +24,11 @@
       "title": "第二章　顶点、活跃约束与线性目标"
     },
     {
+      "id": "linear-programming-duality-small-dimensions",
+      "file": "03_linear_programming_duality_small_dimensions.md",
+      "title": "第三章　线性规划对偶与互补松弛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

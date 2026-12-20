@@ -28,7 +28,7 @@ export const spec = {
     "每次重新采集16个信号级，再从观测拟合增益。同一次采集的成对差分和单帧空间方差并列比较；改变拟合范围时复用这批观测。",
   staticCaption:
     "24套采集；每级2对16×16 px平场；增益真值0.2 DN/e⁻、读噪10 e⁻；无PRNU或漂移，默认排除饱和级。",
-  note: "复用原PTC的Poisson计数、Gaussian读噪、满阱剪切和整数DN量化。增益0.2 DN/e⁻、读噪10 e⁻、满阱12000 e⁻；每套16个信号级。各次采集用不同确定性随机流，同一ROI的固定响应图样保持不变。改变ROI会重新生成该大小的模拟采集，不是裁切同一幅大图。拟合只接收观测矩和已知白点；差分先中心化，用N−1分母后除以2。读噪估计近似扣1/12 DN²量化方差，条件不足时留空。样本标准差描述24次参数估计的散布，不是单帧读噪，也不是置信区间。动画逐次显露观测，汇总始终使用完整24次。不是EMVA合格性测试。",
+  note: "增益 0.2 DN/e⁻、读噪 10 e⁻、满阱 12000 e⁻。每套采集含 16 个信号级。改变 ROI 会按新尺寸生成观测。拟合使用观测矩和已知白点，成对差分先求样本方差再除以 2。读噪估计近似扣除 1/12 DN² 的量化方差，条件不足时留空。",
   controls: [
     {
       ...control("roi", "每帧ROI", 0, 1, 1, 0),
@@ -55,7 +55,7 @@ export const spec = {
       hint: "仅当拟合范围包含接近饱和的观测时生效；用下方两个饱和段预设比较。",
     },
     {
-      ...control("study", "显露到第几次采集", 1, STUDIES, 1, STUDIES, ""),
+      ...control("study", "查看第几次采集", 1, STUDIES, 1, STUDIES, ""),
       numeric: { step: 1, unit: "次" },
     },
     {
@@ -129,14 +129,6 @@ export const spec = {
       },
     },
   ],
-  replay: {
-    key: "study",
-    start: 1,
-    end: STUDIES,
-    durationMs: 10000,
-    startOnFirstPlay: true,
-    label: "逐次显露估计",
-  },
   evaluate(s) {
     const cacheKey = JSON.stringify([
       s.roi,
@@ -154,18 +146,12 @@ export const spec = {
       f = m.fits[i],
       data = m.trials[i];
     const dots = (method) =>
-      m.fits
-        .slice(0, i + 1)
-        .flatMap((f, j) =>
-          f[method] === null
-            ? []
-            : [
-                [
-                  j + 1,
-                  typeof f[method] === "number" ? f[method] : f[method].slope,
-                ],
-              ],
-        );
+      m.fits.flatMap((fit, j) => {
+        const estimate = fit[method];
+        if (estimate === null) return [];
+        return [[j + 1, typeof estimate === "number" ? estimate : estimate.slope]];
+      });
+    const currentStudy = [{ value: i + 1, label: "" }];
     const estimates = m.fits.flatMap((f) => [
         f.temporal?.slope ?? null,
         f.spatial?.slope ?? null,
@@ -190,11 +176,12 @@ export const spec = {
           title: "重复采集的增益估计",
           leftPadding: 112,
           xMin: 0,
-          xMax: STUDIES,
+          xMax: STUDIES + 1,
           xLabel: "独立采集序号",
           yMin: gainRange[0],
           yMax: gainRange[1],
           yLabel: "拟合斜率 / DN/e⁻",
+          markers: currentStudy,
           curves: [
             ...scatter("成对差分", dots("temporal"), 0, gainRange),
             ...scatter("单帧空间方差", dots("spatial"), 1, gainRange),
@@ -248,11 +235,12 @@ export const spec = {
           title: "重复采集的读噪估计",
           leftPadding: 112,
           xMin: 0,
-          xMax: STUDIES,
+          xMax: STUDIES + 1,
           xLabel: "独立采集序号",
           yMin: noiseRange[0],
           yMax: noiseRange[1],
           yLabel: "读噪估计 / e⁻ RMS",
+          markers: currentStudy,
           curves: [
             ...scatter(
               "由暗场方差和拟合增益估计",
@@ -289,7 +277,7 @@ export const spec = {
           `${m.read.n}/24 次有效，e⁻`,
         ],
       ],
-      reading: `全部24次采集的统计保持不变，当前显示前${i + 1}次。第${i + 1}次选入${f.selected.length}/16个信号级：差分斜率${number(f.temporal?.slope ?? null, 6)} DN/e⁻，空间斜率${number(f.spatial?.slope ?? null, 6)} DN/e⁻，读噪估计${number(f.readNoise, 4)} e⁻。已知增益为0.200000 DN/e⁻，差分估计的平均偏差为${number(m.temporal.mean === null ? null : m.temporal.mean - GAIN, 6)} DN/e⁻。当前ROI内的固定响应图样在24次采集中共用；照明漂移与PRNU、饱和筛选会改变估计偏差，重复更多次不能自动消除这些偏差。`,
+      reading: `第 ${i + 1} 次采集纳入 ${f.selected.length}/16 个信号级。差分斜率为 ${number(f.temporal?.slope ?? null, 6)} DN/e⁻，空间斜率为 ${number(f.spatial?.slope ?? null, 6)} DN/e⁻，读噪估计为 ${number(f.readNoise, 4)} e⁻。24 次差分斜率的平均偏差为 ${number(m.temporal.mean === null ? null : m.temporal.mean - GAIN, 6)} DN/e⁻。`,
     };
   },
 };

@@ -59,6 +59,11 @@
       "title": "第九章　特征函数、独立性与矩"
     },
     {
+      "id": "de-moivre-laplace-from-characteristic-functions",
+      "file": "10_de_moivre_laplace_from_characteristic_functions.md",
+      "title": "第十章　从特征函数到二项分布的正态极限"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

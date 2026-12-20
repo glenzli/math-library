@@ -10,6 +10,7 @@
 2. [怎样用一个补充参数穿过折叠](02_singularity_transversality.md)
 3. [两个临界点怎样相遇并消失](03_cusp_birth_death_normal_model.md)
 4. [临界点合并后，轨道还要多久才能穿过去](04_stationary_inflection_gradient_flow.md)
+5. [一元莫尔斯引理](05_morse_lemma_one_variable.md)
 
 [习题解答](SOLUTIONS.md)
 

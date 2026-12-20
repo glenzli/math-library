@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "linear-state-space-filtering",
+  "title": "线性状态空间与滤波",
+  "description": "线性状态空间与滤波的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-linear-state-space-filtering",
+      "file": "01_introduction_to_linear_state_space_filtering.md",
+      "title": "第一章　两次有误差的温度读数怎样合并"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

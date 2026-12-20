@@ -10,6 +10,7 @@
 2. [递归延拓为什么能给出整张图的调和值](02_fractal_discrete_harmonic_extension.md)
 3. [均匀外力怎样改变分形网格的调和值](03_fractal_poisson_solver.md)
 4. [消去内部节点后边界电流还看到什么](04_fractal_kron_reduction_levels.md)
+5. [谢尔宾斯基垫片的能量重标](05_sierpinski_energy_renormalization.md)
 
 [习题解答](SOLUTIONS.md)
 

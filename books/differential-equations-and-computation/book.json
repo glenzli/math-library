@@ -59,6 +59,11 @@
       "title": "第九章　ODE 积分形式中的求积误差"
     },
     {
+      "id": "backward-euler-for-stiff-equations",
+      "file": "10_backward_euler_for_stiff_equations.md",
+      "title": "第十章　刚性与隐式 Euler 方法"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

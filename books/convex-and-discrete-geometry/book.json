@@ -34,6 +34,11 @@
       "title": "第四章　Minkowski 和与支撑函数"
     },
     {
+      "id": "supporting-hyperplane-separation",
+      "file": "05_supporting_hyperplane_separation.md",
+      "title": "第五章　凸集分离与支撑超平面"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

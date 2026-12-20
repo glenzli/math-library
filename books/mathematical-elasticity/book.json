@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-elasticity",
+  "title": "弹性与连续固体力学的数学基础",
+  "description": "从位移、应变和二次型能量进入平衡方程及弹性边值问题。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "deformation-and-infinitesimal-strain",
+      "file": "01_deformation_and_infinitesimal_strain.md",
+      "title": "第一章　形变、位移梯度与小应变"
+    },
+    {
+      "id": "quadratic-elastic-energy",
+      "file": "02_quadratic_elastic_energy.md",
+      "title": "第二章　二次弹性能量与正定条件"
+    },
+    {
+      "id": "stress-hooke-law-and-equilibrium",
+      "file": "03_stress_hooke_law_and_equilibrium.md",
+      "title": "第三章　线弹性应力与平衡方程"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

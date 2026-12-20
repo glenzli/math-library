@@ -10,6 +10,7 @@
 2. [最近点与分离超平面](02_nearest_points_and_separation.md)
 3. [多面体、支撑面与冗余约束](03_polyhedra_faces_and_redundant_constraints.md)
 4. [Minkowski 和与支撑函数](04_minkowski_sums_and_support_functions.md)
+5. [凸集分离与支撑超平面](05_supporting_hyperplane_separation.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

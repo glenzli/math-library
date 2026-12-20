@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-biology",
+  "title": "生命科学的数学模型",
+  "description": "从离散种群与生命阶段的抽象计数进入生态动力、随机模型和空间模型。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "stage-structured-populations",
+      "file": "01_stage_structured_populations.md",
+      "title": "第一章　带年龄阶段的离散种群模型"
+    },
+    {
+      "id": "population-models-and-equilibria",
+      "file": "02_population_models_and_equilibria.md",
+      "title": "第二章　连续种群模型、平衡与比较"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-geophysical-models",
+  "title": "地球系统的数学模型",
+  "description": "从一维被动输运与扩散进入守恒、环境连续介质和耦合方程的理想数学模型。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "constant-velocity-passive-advection",
+      "file": "01_constant_velocity_passive_advection.md",
+      "title": "第一章　常速输运与被动标量的守恒"
+    },
+    {
+      "id": "advection-diffusion-and-moving-frames",
+      "file": "02_advection_diffusion_and_moving_frames.md",
+      "title": "第二章　平流扩散方程与移动坐标"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

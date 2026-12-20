@@ -1,0 +1,280 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 解。**　矩形面积为 $2$，故
+$$
+M_B(t)=2t+2\int_1^2 x\,dx+\int_1^3 y\,dy=2t+7.
+$$
+质量通量分量为 $J_1=t+x+y$ 和 $J_2=-2(t+x+y)$。按定义 1.2 的式（1.2），左右两边合计为
+$$
+\int_1^3[(t+2+y)-(t+1+y)]\,dy=2,
+$$
+上下两边合计为
+$$
+\int_1^2[-2(t+x+3)+2(t+x+1)]\,dx=-4.
+$$
+所以 $\Phi_B(t)=-2$，即净流入率为 $2$。任给 $0<t_1<t_2$，
+$$
+M_B(t_2)-M_B(t_1)=2(t_2-t_1)=-\int_{t_1}^{t_2}\Phi_B(s)\,ds.
+$$
+在整个 $I\times\Omega$ 上，$\rho$ 为正且 $\rho,v$ 都是 $C^1$ 函数。连续性方程的左端处处为 $1+1-2=0$，所以由命题 1.3，无源守恒对所有允许的固定矩形成立。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 解。**　式（1.1）给出 $X_2'(t)=t$ 和 $X_1'(t)=X_2(t)$。按这个次序用一元微积分基本定理积分，并代入初值，得到
+$$
+X_2(t)=y_0+\frac{t^2}{2},\qquad
+X_1(t)=x_0+y_0t+\frac{t^3}{6}.
+$$
+任一满足初值的轨迹都必须有这两个分量；反过来，这两个分量的导数满足轨迹方程，故它们给出所求的全时段轨迹。
+
+固定点读数是 $v(t,p_0)=(y_0,t)$，实际的速度是 $X'(t)=(y_0+t^2/2,t)$。两者仅在 $t=0$ 相同。用固定点读数积分得到的是
+$$
+p_0+\int_0^t v(s,p_0)\,ds
+=\left(x_0+y_0t,\,y_0+\frac{t^2}{2}\right).
+$$
+它漏掉了横向位移 $t^3/6$：质点的高度已经改变，横向速度仍取初始高度处的值就不对了。最后，$v$ 是 $C^1$ 的，且 $\partial_x y+\partial_y t=0$；由命题 1.6，它与任一常正密度的无源守恒相容。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 解。**　若矩形 $B$ 不含原点，$F$ 在 $B$ 上恒为零。若 $B$ 含原点，任取 $\varepsilon>0$，用直线 $x=\pm\varepsilon$、$y=\pm\varepsilon$ 在落入 $B$ 的地方作分割。分割后，凡含原点的小矩形都包含在 $[-\varepsilon,\varepsilon]^2$ 内。即使原点在 $B$ 的边或角上，这一包含关系仍成立。
+
+每个正面积小矩形都含有原点以外的点，因此所有小矩形上的下确界都是零，下和为零。只有含原点的小矩形对上和有贡献，且这些小矩形的面积之和至多为 $4\varepsilon^2$，所以上和至多为 $4\varepsilon^2$。由黎曼积分的达布判据，下和的上确界与上和的下确界同为零，故积分存在且等于零。
+
+命题 1.3 的局部化用到了这一点：若连续的残差在某点为正，就能在该点附近找到一个正面积矩形，使残差处处有同一个正下界。此处 $F(0,0)=1$，但每个含原点的正面积矩形上都有 $F=0$ 的点。这正是不能照搬的那一步。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 解。**　给定的速度场为 $C^1$。对任一候选密度 $r$，有 $\rho_t=r'$，两个质量通量偏导分别是 $r\lambda$ 和 $r\mu$。由命题 1.3，无源守恒等价于对每个 $t\in I$ 都有
+$$
+r'(t)+(\lambda(t)+\mu(t))r(t)=0.
+$$
+令 $L(t)=\int_{t_0}^t(\lambda(s)+\mu(s))\,ds$。一元微积分基本定理和乘积法则给出
+$$
+\bigl(e^{L(t)}r(t)\bigr)'=e^{L(t)}\bigl(r'(t)+(\lambda(t)+\mu(t))r(t)\bigr)=0.
+$$
+因为 $I$ 是区间，积分得到 $e^{L(t)}r(t)=r_0$。因此唯一可能的解是
+$$
+r(t)=r_0\exp\!\left(-\int_{t_0}^t(\lambda(s)+\mu(s))\,ds\right).
+$$
+该式定义了非负 $C^1$ 函数，满足初值；直接求导也给出所需的微分方程，故由命题 1.3 确实满足守恒。
+
+当且仅当 $r_0=0$ 时，$r$ 恒为零。若 $r_0>0$，指数因子使 $r$ 处处为正；此时微分方程表明，$r$ 为常数当且仅当 $\lambda+\mu$ 在 $I$ 上恒为零。整个求解过程没有除以 $r$，所以同样适用于零初值。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 解。**　例题 1.7 取 $\gamma=1$ 时给出随流轨迹，且 $\operatorname{div}v=0$。任给时刻 $t$ 和位置 $(x,y)$，到达这一位置的轨迹为
+$$
+X(s)=(x+(s-t)y,\,y).
+$$
+它在 $s=0$ 时位于 $(x-ty,y)$，在 $s=t$ 时位于 $(x,y)$。若 $\rho$ 满足所求条件，由式（1.5），$\rho(s,X(s))$ 的导数为零，因此
+$$
+\rho(t,x,y)=f(x-ty,y).
+$$
+这证明了唯一性。反过来，该式由 $C^1$ 函数复合得到，非负且满足初值。它的偏导满足 $\rho_t=-y f_x(x-ty,y)$、$\rho_x=f_x(x-ty,y)$，所以 $\rho_t+\partial_x(y\rho)+\partial_y(0)=0$。由命题 1.3，它满足无源守恒。
+
+若 $f$ 不依赖 $x$，所得密度不随时间变化。反过来，若密度不随时间变化，在 $t=0$ 有 $y f_x(x,y)=0$。故 $y\ne0$ 时 $f_x(x,y)=0$；由 $f_x$ 的连续性，令 $y$ 趋向零也得到 $f_x(x,0)=0$。在每一个固定的 $y$ 上用一元微积分基本定理，知 $f$ 不依赖 $x$。因此，尽管 $y=0$ 上的质点各自不动，一份定义在整个平面上的 $C^1$ 静态密度仍不能在这条线上另行取沿 $x$ 变化的值。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 题解。** 该场的分量是多项式，并且
+$$
+P_x+Q_y=2x+\lambda x=(2+\lambda)x .
+$$
+闭矩形 $K$ 包含在 $R$ 内，由命题 2.2，
+$$
+\Phi(K)=(2+\lambda)\int_{-1}^1\int_{-1}^1 s\,ds\,dt=0 .
+$$
+所以通过这一个矩形边界的净通量为零，对 $\lambda$ 没有限制。要在整个开矩形 $R$ 上有流函数，按命题 2.4，散度必须处处为零。由于 $R$ 中有横坐标不为零的点，这恰好要求 $\lambda=-2$。
+
+在 $\lambda=-2$ 时，从原点按先横后竖的公式计算：
+$$
+\psi(x,y)=-\int_0^x s\,ds+\int_0^y(x^2+t)\,dt
+=-\frac{x^2}{2}+x^2y+\frac{y^2}{2}.
+$$
+其偏导为 $\psi_y=x^2+y$、$-\psi_x=x-2xy$，且 $\psi(0,0)=0$。由命题 2.4，这是所求的唯一归一化流函数。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 题解。** 这里 $P_x=Q_y=0$，而 $Q_x-P_y=0-(-2y)=2y$，故涡量为 $2y$。流函数须满足 $\psi_x=0$、$\psi_y=1-y^2$，在原点取零给出
+$$
+\psi(x,y)=y-\frac{y^3}{3}.
+$$
+这两个偏导验证了定义 2.3。由式 (2.2)，对任意题设曲线，右向净通量都是
+$$
+\psi(1,1)-\psi(0,-1)=\frac{2}{3}-\left(-\frac{2}{3}\right)=\frac{4}{3}.
+$$
+反向行进时，起点和终点互换，同一曲线的右侧也随之换边，故右向净通量变为 $-4/3$。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 题解。** 写 $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$。由 $P=ax+by$、$Q=cx+dy$ 得散度 $a+d$、涡量 $c-b$。因此条件是 $d=-a$、$c-b=\omega_0$。令 $s=(b+c)/2$，所有解恰为
+$$
+A=\begin{pmatrix}
+a & s-\omega_0/2\\
+s+\omega_0/2 & -a
+\end{pmatrix},
+\qquad a,s\in\mathbb R .
+$$
+在整个平面这个开矩形上，线性场为 $C^1$ 且无散，故命题 2.4 保证在原点取零的流函数唯一。积分 $\psi_x=-Q$ 和 $\psi_y=P$，得到
+$$
+\psi(x,y)=-\frac{\omega_0}{4}(x^2+y^2)+a xy+\frac{s}{2}(y^2-x^2).
+$$
+的确，它在原点为零，且 $\psi_y=ax+(s-\omega_0/2)y$、$-\psi_x=(s+\omega_0/2)x-ay$。
+
+给定 $\omega_0$，确定的是 $c-b$，不是 $a$ 或 $s$。具体地，
+$$
+\frac12(A-A^{\mathsf T})
+=\begin{pmatrix}0&-\omega_0/2\\ \omega_0/2&0\end{pmatrix}.
+$$
+它给出的速度是 $(-\omega_0 y/2,\omega_0 x/2)$，即例题 2.8 中角速度为 $\omega_0/2$ 的刚体转动。余下的矩阵 $\begin{pmatrix}a&s\\s&-a\end{pmatrix}$ 给出一个无散、无旋的场。即使已经指定涡量和流函数的归一值，这一部分仍可随 $a,s$ 改变。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 题解。** 写 $f(x)=x\mu(x)$，于是 $\boldsymbol w=(f(x),yf(x))$。其散度是 $f'(x)+f(x)$。零散度等价于 $(e^x f(x))'=0$，因此在区间 $(0,2)$ 上，$e^x f(x)$ 是常数 $C$。由于 $x>0$ 且 $\mu(x)>0$，必须有 $C>0$。反过来，每个 $C>0$ 都给出满足条件的正 $C^1$ 因子
+$$
+\mu(x)=\frac{C e^{-x}}{x}.
+$$
+相应的流函数是 $\psi(x,y)=Cye^{-x}$，因为 $\psi_y=Ce^{-x}$、$-\psi_x=Cye^{-x}$，而且 $\psi(1,0)=0$。命题 2.4 给出这一归一化下的唯一性。
+
+在扩大的矩形上，若 $\mu$ 是正 $C^1$ 函数，则 $f(0)=0$，由乘积法则有 $f'(0)=\mu(0)>0$。于是 $\boldsymbol w$ 在 $x=0$ 处的散度严格为正，不可能无散。因此不存在这样的正因子。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 题解。** 记 $(p,q)=(x,y)/r^2$。由例题 2.10 中的偏导计算，在圆环上有 $p_x+q_y=0$、$q_x-p_y=0$。另一项的分量是 $(-q,p)$，其散度为 $-q_x+p_y=0$，涡量为 $p_x+q_y=0$。由求导的线性性，任意 $\alpha,\beta$ 对应的场都无散、无旋。
+
+设 $r_0=3/2$，取 $\gamma(t)=r_0(\cos t,\sin t)$，$0\le t\le 2\pi$。沿圆有
+$$
+\boldsymbol v_{\alpha,\beta}(\gamma(t))
+=\frac{\alpha}{r_0}(\cos t,\sin t)+\frac{\beta}{r_0}(-\sin t,\cos t).
+$$
+这个向量与 $(y',-x')=r_0(\cos t,\sin t)$ 的点积恒为 $\alpha$，与 $\gamma'=r_0(-\sin t,\cos t)$ 的点积恒为 $\beta$。故右向净通量为 $2\pi\alpha$，环量为 $2\pi\beta$。
+
+若全圆环上存在流函数，由式 (2.2) 闭曲线的右向净通量必须为零，因此 $\alpha=0$。若 $\alpha=0$，取
+$$
+\psi(x,y)=-\beta\log(r/r_0).
+$$
+它在圆环上二阶连续可微，在 $(r_0,0)$ 处取零，且 $\psi_y=-\beta y/r^2$、$-\psi_x=\beta x/r^2$，正好给出 $\boldsymbol v_{0,\beta}$。若还有另一个同样归一的流函数，两者之差的梯度处处为零。从 $(r_0,0)$ 到圆环内任一点，可以先沿半径 $r_0$ 的圆走一段，再沿径向线段到达该点。这两段都在圆环内，差函数由链式法则在每段上恒定，所以它处处等于基点的值零。这证明了唯一性。特别地，$\alpha=0$、$\beta\ne0$ 时环量非零，仍然有全局流函数。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 两个速度分量的时间导数都是 $-x/(1+t)^2$，而两个分量的输运项都是 $x/(1+t)^2$。因此 $\partial_t\mathbf u+(\mathbf u\cdot\nabla)\mathbf u=0=-\nabla p$。不过，
+$$
+\nabla\cdot\mathbf u=\frac1{1+t},\qquad
+\omega=v_x-u_y=\frac1{1+t}.
+$$
+散度不为零，所以这不是不可压 Euler 流。
+
+由式（3.3），$X'=X/(1+t)$，故 $X/(1+t)$ 的导数为零，初值给出 $X(t)=a(1+t)$。再由 $Y'=X/(1+t)=a$，得到 $Y(t)=b+at$。这个推导没有除以 $X$，因而也包括 $a=0$。这里只检验动量方程，不把这个场当成常正密度的无源流。
+
+沿任意一条这样的轨迹，涡量都是 $1/(1+t)$，其时间导数为 $-1/(1+t)^2$。式（3.2）是在尚未使用不可压条件时由动量方程推出的；它的右端在此恰为
+$$
+-(\nabla\cdot\mathbf u)\omega=-\frac1{(1+t)^2}.
+$$
+因此，正是不可压流中被消去的那一项，在这里给出了涡量的变化率。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 按定义 3.3，在时刻 $s$ 冻结速度，取曲线参数 $\lambda$，令 $L(0)=(a,b)$。冻结后的竖直分速度为 $1$，所以 $y=b+\lambda$。积分水平分速度 $(b+\lambda-s)^2$，得到瞬时流线的方程
+$$
+x=a+\frac{(y-s)^3-(b-s)^3}{3}.
+$$
+另一方面，例题 3.5 的物质轨迹满足 $Y(t)-b=t-s$，所以其几何图像为
+$$
+x=a+(b-s)^2(y-b).
+$$
+两条曲线在 $y=b$ 处的 $dx/dy$ 都是 $(b-s)^2$，所以切线相同。将两式相减，瞬时流线与物质轨迹的横坐标差为
+$$
+(b-s)(y-b)^2+\frac{(y-b)^3}{3}.
+$$
+这个多项式不会在 $y=b$ 的任何邻域内恒为零。即使 $b=s$，两条切线都竖直，三次项也仍然存在，故曲线并不局部重合。
+
+冻结在时刻 $s$ 的涡量为 $-2(y-s)$。沿瞬时流线有 $y=b+\lambda$，该涡量随 $\lambda$ 以变化率 $-2$ 改变。命题 3.4 保证的是沿物质轨迹的涡量守恒，不是沿瞬时流线的涡量守恒。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 速度分量为 $u=-qy$、$v=qx$，故 $u_x+v_y=-2xy+2xy=0$。又因为
+$$
+(\mathbf u\cdot\nabla)q=2xu+2yv=0,
+$$
+所以
+$$
+(\mathbf u\cdot\nabla)\mathbf u
+=q(\mathbf u\cdot\nabla)(-y,x)
+=q(-v,u)=-q^2(x,y).
+$$
+取 $p=q^3/6$，则 $\nabla p=q^2(x,y)$ 且 $p(0,0)=0$。速度定常，时间导数为零，故动量方程也成立。速度和压力都是多项式，满足定义 3.1 的正则性要求。
+
+在单位圆周上，$\mathbf n=(x,y)$，且 $q=1$。因此 $\mathbf u\cdot\mathbf n=0$，但 $\lvert\mathbf u\rvert=1$。这满足命题 3.6 的无通量条件，不需要速度在壁上为零。
+
+涡量为
+$$
+\omega=(q+2x^2)-(-q-2y^2)=4q.
+$$
+用极坐标 $q=r^2$、$dA=r\,dr\,d\theta$，得到
+$$
+\int_D\omega\,dA=8\pi\int_0^1r^3\,dr=2\pi,\qquad
+\frac12\int_D\omega^2\,dA=16\pi\int_0^1r^5\,dr=\frac{8\pi}{3}.
+$$
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 对任一允许的圆盘 $B$，因为 $\overline B\subset\Omega$，$\partial_tf$ 在小闭时间区间与 $\overline B$ 的乘积上一致连续。和命题 3.6 的证明一样，时间求导可以移入积分。对 $C^1$ 场 $f\mathbf u$ 用散度定理，便有
+$$
+\int_B\bigl(\partial_tf+\nabla\cdot(f\mathbf u)\bigr)\,dA=0.
+$$
+固定任意 $t\in I$，把括号中的连续函数记作 $h(t,\cdot)$。若在某点 $z_0$ 有 $h(t,z_0)>0$，连续性保证在以 $z_0$ 为中心的充分小圆盘上，$h(t,\cdot)\ge h(t,z_0)/2$，且该圆盘的闭包包含于 $\Omega$。它的面积积分就严格为正，与上式矛盾。对 $-h$ 作同样论证可排除负值，所以 $h(t,z_0)=0$。时刻和点都是任取的，局部方程随之成立。
+
+若只给一个圆盘，取 $I=\mathbb R$、$\Omega=\mathbb R^2$、$\mathbf u=0$、$f(t,x,y)=tx$，并选单位圆盘。由于 $x$ 关于 $x=0$ 是奇函数，$\int_B f\,dA=0$；边界通量也为零，故积分式对每个时刻都成立。但 $\partial_tf+\nabla\cdot(f\mathbf u)=x$，在圆盘内 $x\ne0$ 的点并不为零。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 对每个 $\varepsilon>0$，$\Phi_\varepsilon$ 是整个实轴上的 $C^1$ 函数，因此命题 3.6 保证 $\int_D\Phi_\varepsilon(\omega)\,dA$ 恒定。对任意实数 $\xi$，
+$$
+0\le \sqrt{\xi^2+\varepsilon^2}-|\xi|\le\varepsilon.
+$$
+右侧不等式可由 $\xi^2+\varepsilon^2\le (|\xi|+\varepsilon)^2$ 得到，也适用于 $\xi=0$。所以在任一时刻，$\int_D\Phi_\varepsilon(\omega)\,dA$ 与 $\int_D|\omega|\,dA$ 的差不超过 $\varepsilon |D|$，其中 $|D|$ 是 $D$ 的有限面积。比较任意两个时刻，绝对涡量积分的差的绝对值不超过 $2\varepsilon |D|$。令 $\varepsilon\to0$，便知两个时刻的积分相同。
+
+再由命题 3.6 取 $\Phi(\xi)=\xi$，知 $\int_D\omega\,dA$ 也恒定。利用逐点恒等式
+$$
+\max(\omega,0)=\frac{|\omega|+\omega}{2},\qquad
+\max(-\omega,0)=\frac{|\omega|-\omega}{2},
+$$
+两者的积分都是已知守恒积分的线性组合，因而分别守恒。
+
+</div>

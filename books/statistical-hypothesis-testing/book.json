@@ -34,6 +34,11 @@
       "title": "第四章　怎样从可交换性得到真正有限样本的显著性"
     },
     {
+      "id": "confidence-set-test-inversion",
+      "file": "05_confidence_set_test_inversion.md",
+      "title": "第五章　从假设检验反推置信集"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -10,6 +10,7 @@
 2. [一维 Morse 引理](02_local_morse_lemma_in_dimension_one.md)
 3. [多变量临界点怎样拆成独立平方项](03_morse_lemma_local_splitting.md)
 4. [一张平面扫过环面时，哪一步添了一个洞](04_explicit_morse_handles_torus.md)
+5. [从临界点数读出欧拉示性数](05_morse_alternating_cell_count.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -10,6 +10,7 @@
 2. [为什么实数不相等有时不能给出分离量](02_located_real_apartness.md)
 3. [模数作为数据时怎样算出一致的网格精度](03_constructive_compact_modulus.md)
 4. [知道函数摆动得多快就能算出积分吗](04_constructive_integral_modulus.md)
+5. [带模连续函数的分段线性逼近](05_constructive_uniform_approximation_polynomials.md)
 
 [习题解答](SOLUTIONS.md)
 

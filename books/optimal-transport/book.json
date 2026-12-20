@@ -34,6 +34,11 @@
       "title": "第四章　搬运方案中哪几条路线能交换来省钱"
     },
     {
+      "id": "finite-kantorovich-dual",
+      "file": "05_finite_kantorovich_dual.md",
+      "title": "第五章　运输问题的双势函数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

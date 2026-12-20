@@ -29,6 +29,11 @@
       "title": "第三章　有向结图怎样长出一张曲面"
     },
     {
+      "id": "fox-three-coloring-knot",
+      "file": "04_fox_three_coloring_knot.md",
+      "title": "第四章　给结图的弧做三着色"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

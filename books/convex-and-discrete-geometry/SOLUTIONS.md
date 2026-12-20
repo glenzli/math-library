@@ -318,3 +318,96 @@ $$
 可以随 $\tau$ 增大而超过任意给定的有限上界。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** $C$ 是含原点的三个闭半空间的交，非空、闭且凸，故可用命题 5.2。
+
+对 $z_1=(1,1)$，取斜边中点 $p_1=(1/2,1/2)$。对每个 $(s,t)\in C$，
+$$
+\langle z_1-p_1,(s,t)-p_1\rangle=\frac{s+t-1}{2}\le 0.
+$$
+因此 $P_C(z_1)=p_1$，且 $d(z_1,C)=1/\sqrt{2}$。经过 $p_1$ 且垂直于 $z_1-p_1$ 的直线为 $s+t=1$，它与 $C$ 的交集是整条斜边 $\{(s,1-s):0\le s\le 1\}$。因为 $s+t$ 在 $C$ 上不超过 $1$，在 $z_1$ 处等于 $2$，所以 $s+t=3/2$ 严格分离二者。
+
+对 $z_2=(2,-1)$，取顶点 $p_2=(1,0)$。因为 $s-t\le s+t\le 1$，所以
+$$
+\langle z_2-p_2,(s,t)-p_2\rangle=s-t-1\le 0
+\qquad((s,t)\in C).
+$$
+因此 $P_C(z_2)=p_2$，且 $d(z_2,C)=\sqrt{2}$。经过 $p_2$ 且垂直于 $z_2-p_2$ 的直线为 $s-t=1$。要在 $C$ 内取到等号，须同时有 $t=0$ 和 $s+t=1$，故唯一接触点为 $(1,0)$。因为 $s-t$ 在 $z_2$ 处等于 $3$，直线 $s-t=2$ 严格分离 $z_2$ 与 $C$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 由命题 5.2，在 $p$ 的投影不等式中取比较点 $q$，在 $q$ 的投影不等式中取比较点 $p$，得到
+$$
+\langle r,p-q\rangle\ge0,\qquad \langle s,p-q\rangle\le0.
+$$
+因此 $\langle r-s,p-q\rangle\ge0$，也就是第二章练习 2.4 证明中用到的 $\langle z-w,p-q\rangle\ge\|p-q\|^2$。展开 $z-w=(p-q)+(r-s)$ 的平方范数，得
+$$
+\|z-w\|^2
+=\|p-q\|^2+\|r-s\|^2+2\langle r-s,p-q\rangle
+\ge\|p-q\|^2+\|r-s\|^2.
+$$
+若 $\|p-q\|=\|z-w\|$，则 $\|r-s\|^2=0$；反过来若 $r=s$，便有 $z-w=p-q$，所以取等号。
+
+若 $z,w$ 是不同的外点且等号成立，则 $r=s$ 非零且 $p\ne q$。上面两条投影不等式迫使 $\langle r,p-q\rangle=0$，而对每个 $x\in C$ 都有 $\langle r,x\rangle\le \langle r,p\rangle$。因此同一个支撑超平面 $H(r,\langle r,p\rangle)$ 同时包含 $p,q$，与至多一个接触点的假设矛盾。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 记 $p=(a,a^2)$。对任意 $(s,t)\in C$，
+$$
+t-(2as-a^2)\ge s^2-2as+a^2=(s-a)^2\ge 0.
+$$
+并且在 $p$ 处取等号。所以直线 $t=2as-a^2$ 在 $p$ 处支撑 $C$。
+
+为证唯一，设另一条在 $p$ 处支撑 $C$ 的直线按定义 5.7 取定向，非零法向为 $u=(u_1,u_2)$。将 $(a,a^2+r)$（$r>0$）代入支撑不等式，得到 $u_2r\le 0$，故 $u_2\le 0$。再将 $(a+h,(a+h)^2)$ 代入，得到
+$$
+(u_1+2au_2)h+u_2h^2\le 0
+\qquad(h\in\mathbb R).
+$$
+先取 $h>0$，除以 $h$ 并令 $h\to 0$，得 $u_1+2au_2\le 0$；再取 $h<0$，除以 $h$ 时不等号反向，得 $u_1+2au_2\ge 0$。所以 $u_1+2au_2=0$。由于 $u\ne 0$，必有 $u_2<0$，于是 $u$ 是 $(2a,-1)$ 的正倍数。经过 $p$ 且具有这个法向的直线只有一条，即 $t=2as-a^2$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 由命题 5.2，$p=P_C(z)$ 存在。对任意满足 $\|u\|\le 1$、$h_C(u)<+\infty$ 的 $u$，因 $p\in C$，有 $h_C(u)\ge\langle u,p\rangle$，故
+$$
+\langle u,z\rangle-h_C(u)
+\le\langle u,z-p\rangle
+\le\|u\|\|z-p\|
+\le d(z,C).
+$$
+若 $z\in C$，取 $u=0$，则 $h_C(0)=0$，右端的表达式取到 $0=d(z,C)$。若 $z\notin C$，取 $u=(z-p)/\|z-p\|$。由命题 5.5，$h_C(u)=\langle u,p\rangle$，因此这个单位向量使表达式等于 $\|z-p\|=d(z,C)$。两种情形都找到了取到最大值的向量。
+
+若只取单位向量，考虑 $\mathbb R^2$ 中的闭单位圆盘 $C$ 和圆心 $z=0$。对每个单位向量 $u$，由柯西–施瓦茨不等式，$\langle u,x\rangle\le 1$ 对所有 $x\in C$ 成立，并在 $x=u$ 时取等号。所以 $h_C(u)=1$，表达式恒为 $-1$，而 $d(0,C)=0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 先证明 $a\mapsto d(a,B)$ 连续。对任意 $a,a'\in E$ 和 $b\in B$，三角不等式给出
+$$
+\|a-b\|\le\|a-a'\|+\|a'-b\|.
+$$
+对 $b\in B$ 取下确界，再交换 $a,a'$，得到 $|d(a,B)-d(a',B)|\le\|a-a'\|$。因为 $A$ 非空且紧，该连续函数在 $A$ 中有最小点 $a_0$。因为 $B$ 非空、闭且凸，命题 5.2 给出 $b_0=P_B(a_0)$。记 $\delta=\|a_0-b_0\|$，则对每个 $a\in A$、$b\in B$，
+$$
+\|a-b\|\ge d(a,B)\ge d(a_0,B)=\delta.
+$$
+所以 $(a_0,b_0)$ 达到点对距离的下确界。又因 $A\cap B=\varnothing$，$a_0\ne b_0$，故 $\delta>0$。
+
+上式也说明，固定 $b_0$ 时，$a_0$ 是 $A$ 上的最近点，即 $a_0=P_A(b_0)$。分别在 $A$、$B$ 上使用命题 5.2 的投影不等式，得到
+$$
+\langle b_0-a_0,a-a_0\rangle\le 0,\qquad
+\langle a_0-b_0,b-b_0\rangle\le 0
+\qquad(a\in A,\ b\in B).
+$$
+取 $u=(b_0-a_0)/\delta$，$\alpha=\langle u,a_0\rangle$，$\beta=\langle u,b_0\rangle$。第一个不等式给出 $\langle u,a\rangle\le\alpha$，第二个给出 $\langle u,b\rangle\ge\beta$。而 $\beta-\alpha=\delta>0$，故满足定义 5.11 的强分离条件。
+
+</div>

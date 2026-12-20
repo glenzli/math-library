@@ -29,6 +29,16 @@
       "title": "第三章　连续几次反射怎样把最小二乘变成回代"
     },
     {
+      "id": "givens-incremental-least-squares",
+      "file": "04_givens_incremental_least_squares.md",
+      "title": "第四章　用 Givens 旋转追加一行数据"
+    },
+    {
+      "id": "weighted-least-squares-scaling",
+      "file": "05_weighted_least_squares_scaling.md",
+      "title": "第五章　带权最小二乘与行缩放"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

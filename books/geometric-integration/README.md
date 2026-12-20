@@ -7,6 +7,7 @@
 ## 正文
 
 1. [单摆线性化中的辛 Euler 方法](01_geometric_integration_foundations.md)
+2. [蛙跳法的相位误差与可逆性](02_verlet_harmonic_oscillator.md)
 
 [习题解答](SOLUTIONS.md)
 

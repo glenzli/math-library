@@ -34,6 +34,11 @@
       "title": "第四章　绕一圈以后离周期轨道是更近还是更远"
     },
     {
+      "id": "saddle-node-continuation-arclength",
+      "file": "05_saddle_node_continuation_arclength.md",
+      "title": "第五章　折叠点与伪弧长延拓"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

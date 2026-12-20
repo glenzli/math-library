@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "branching-processes",
+  "title": "分支过程",
+  "description": "分支过程的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-branching-processes",
+      "file": "01_introduction_to_branching_processes.md",
+      "title": "第一章　灭绝概率为什么取最小不动点"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

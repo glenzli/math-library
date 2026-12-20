@@ -11,6 +11,7 @@
 3. [把极端残差截平后中心方程还会有几个解](03_bounded_location_score.md)
 4. [多维数据的中位数为什么不能逐坐标独立取](04_geometric_median_optimality.md)
 5. [让一个点反复向加权中心移动，为什么会收敛](05_smoothed_geometric_median_descent.md)
+6. [污染样本下的 Huber 位置](06_robust_huber_contamination_location.md)
 
 [习题解答](SOLUTIONS.md)
 

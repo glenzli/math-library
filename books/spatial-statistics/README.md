@@ -11,6 +11,7 @@
 3. [面平均值的波动为什么不同于点值](03_spatial_change_of_support.md)
 4. [知道几个地区的平均值怎样预测另一个地区](04_areal_gaussian_linear_prediction.md)
 5. [添一条观测，预测方差到底会少多少](05_kriging_incremental_update.md)
+6. [方向差异与空间协方差](06_spatial_kriging_anisotropy.md)
 
 [习题解答](SOLUTIONS.md)
 

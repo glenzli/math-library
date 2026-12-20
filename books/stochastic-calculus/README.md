@@ -10,6 +10,7 @@
 2. [为什么平方增量的总和没有消失](02_brownian_quadratic_variation.md)
 3. [把阶梯过程逼近到极限还剩下哪些性质](03_ito_integral_l2_completion.md)
 4. [两个随机积分之间怎样计算协方差](04_ito_isometry_weighted_covariation.md)
+5. [多项式的伊藤公式](05_ito_formula_polynomial.md)
 
 [习题解答](SOLUTIONS.md)
 

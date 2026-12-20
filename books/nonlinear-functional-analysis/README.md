@@ -10,6 +10,7 @@
 2. [同一映射反复迭代为何稳定到唯一解](02_banach_contraction.md)
 3. [规则改变一点，不动点跟着改变多少](03_contraction_parametric_dependence.md)
 4. [每个坐标速度不同，怎样换一种尺保证迭代收敛](04_weighted_norm_affine_jacobi.md)
+5. [非扩张映射的平均迭代](05_nonexpansive_average_asymptotic_regularity.md)
 
 [习题解答](SOLUTIONS.md)
 

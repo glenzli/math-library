@@ -34,6 +34,11 @@
       "title": "第四章　怎样从零点和极点读出亚纯函数的次数"
     },
     {
+      "id": "divisors-on-riemann-sphere",
+      "file": "05_divisors_on_riemann_sphere.md",
+      "title": "第五章　黎曼球面上的除子"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

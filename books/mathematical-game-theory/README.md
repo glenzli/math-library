@@ -9,6 +9,7 @@
 1. [有限零和矩阵博弈与混合策略](01_finite_zero_sum_games.md)
 2. [均衡集合、线性不等式与值的敏感性](02_equilibrium_polytopes_and_linear_inequalities.md)
 3. [最优反应循环与势博弈](03_best_response_cycles_and_potential_games.md)
+4. [二乘二双人博弈的混合均衡](04_mixed_equilibria_in_two_by_two_games.md)
 
 [习题解答](SOLUTIONS.md)
 

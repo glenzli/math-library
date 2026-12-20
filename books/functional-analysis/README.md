@@ -14,6 +14,7 @@
 6. [Hilbert 空间中的 Riesz 表示](06_riesz_representation_for_hilbert_spaces.md)
 7. [Baire 定理与一致有界原理](07_baire_category_and_uniform_boundedness.md)
 8. [开映射定理与有界逆](08_open_mapping_and_bounded_inverses.md)
+9. [闭图像定理](09_closed_graph_theorem.md)
 
 [习题解答](SOLUTIONS.md)
 

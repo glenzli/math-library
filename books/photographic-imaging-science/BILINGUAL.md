@@ -1,6 +1,8 @@
 # 摄影成像科学的双语维护
 
-[中文序章](00_preface_scope_and_measurement.md) · [English preface](locales/en/00_preface_scope_and_measurement.md)
+[中文第一章](01_radiometry_aperture_and_exposure.md) · [英文稿](locales/en/00_preface_scope_and_measurement.md)
+
+当前 `book.json` 用于中文定稿预览。中文从第一章开始，英文稿留待同步。
 
 中文正文放在书根，英文稿放在 locales/en。book.json 为每个语言版本登记书名、说明和章文件。两版用同一套章节、练习、答案和互动编号。英文按常用科技英语写作，例题的条件、数值和公式保持对应。英译中常用 radiant exposure、read noise、focus breathing、entrance pupil 和 field curvature，具体量在首次使用时说明。
 

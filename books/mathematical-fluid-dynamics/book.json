@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-fluid-dynamics",
+  "title": "流体力学的数学基础",
+  "description": "从连续介质的速度、质量守恒和旋度进入经典流体方程的数学结构。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "velocity-fields-and-mass-conservation",
+      "file": "01_velocity_fields_and_mass_conservation.md",
+      "title": "第一章　速度场与质量连续性方程"
+    },
+    {
+      "id": "stream-functions-and-vorticity",
+      "file": "02_stream_functions_and_vorticity.md",
+      "title": "第二章　二维散度、流函数与涡量"
+    },
+    {
+      "id": "vorticity-transport-incompressible-euler",
+      "file": "03_vorticity_transport_incompressible_euler.md",
+      "title": "第三章　平面不可压 Euler 流的涡量输运"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

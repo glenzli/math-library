@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-computer-science",
+  "title": "计算机科学的数学基础",
+  "description": "从有限形式语言、自动机和程序语义进入数学计算的模型与正确性。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "finite-words-and-automata",
+      "file": "01_finite_words_and_automata.md",
+      "title": "第一章　有限字、正规语言与确定有限自动机"
+    },
+    {
+      "id": "regular-language-operations",
+      "file": "02_regular_language_operations.md",
+      "title": "第二章　正规语言的并、交与积自动机"
+    },
+    {
+      "id": "nondeterministic-automata-and-subset-construction",
+      "file": "03_nondeterministic_automata_and_subset_construction.md",
+      "title": "第三章　非确定自动机与子集构造"
+    },
+    {
+      "id": "pumping-lemma-for-regular-languages",
+      "file": "04_pumping_lemma_for_regular_languages.md",
+      "title": "第四章　正则语言的抽引引理"
+    },
+    {
+      "id": "context-free-grammars-and-derivation-trees",
+      "file": "05_context_free_grammars_and_derivation_trees.md",
+      "title": "第五章　上下文无关文法与推导树"
+    },
+    {
+      "id": "chomsky-normal-form",
+      "file": "06_chomsky_normal_form.md",
+      "title": "第六章　上下文无关文法的 Chomsky 范式"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

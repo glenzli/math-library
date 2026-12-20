@@ -34,7 +34,6 @@ COMPONENT_BLOCK_RE = re.compile(
     r'<div\b[^>]*\bdata-mb-component="([a-z0-9-]+)"[^>]*>.*?</div>', re.DOTALL
 )
 EXPECTED_EXERCISES = {
-    0: 0,
     1: 3,
     2: 4,
     3: 5,
@@ -55,7 +54,6 @@ EXPECTED_EXERCISES = {
     18: 7,
 }
 EXPECTED_FIGURES = {
-    0: 0,
     1: 2,
     2: 3,
     3: 2,
@@ -132,8 +130,9 @@ def validate_interactive_fallback(path: Path, text: str, match: re.Match, compon
 def main() -> None:
     markdown = sorted(ROOT.glob("*.md"))
     chapters = [path for path in markdown if CHAPTER_RE.match(path.name)]
-    if len(chapters) != 19:
-        fail(f"expected 19 numbered chapters, found {len(chapters)}")
+    chapter_numbers = [int(path.name[:2]) for path in chapters]
+    if chapter_numbers != list(EXPECTED_EXERCISES):
+        fail(f"expected chapters 1 through 18 in order, found {chapter_numbers}")
 
     for path in markdown:
         text = path.read_text(encoding="utf-8")
@@ -183,16 +182,15 @@ def main() -> None:
     referenced_figure_numbers: dict[Path, str] = {}
     referenced_figure_alts: dict[Path, str] = {}
     referenced_fallbacks: set[Path] = set()
-    components = json.loads((ROOT / "book.json").read_text(encoding="utf-8")).get("components", {})
+    book = json.loads((ROOT / "book.json").read_text(encoding="utf-8"))
+    components = book.get("components", {})
     for path in chapters:
         text = path.read_text(encoding="utf-8")
         number = int(path.name[:2])
         first_section = text.find("\n## ")
-        if first_section < 0 or first_section < 120:
+        if first_section < 120:
             fail(f"chapter lacks a substantive natural introduction: {path.name}")
-        if number == 0 and "## 练习" in text:
-            fail(f"preface should not contain exercises: {path.name}")
-        if number != 0 and "## 练习" not in text:
+        if "## 练习" not in text:
             fail(f"chapter lacks exercises: {path.name}")
         ids = EXERCISE_RE.findall(text)
         expected_exercises = EXPECTED_EXERCISES[number]
@@ -286,7 +284,7 @@ def main() -> None:
     # Appendices are declared reading pages too. Validate their component images
     # with the same ownership and caption contract as numbered chapters.
     numbered_names = {path.name for path in chapters}
-    for page in json.loads((ROOT / "book.json").read_text(encoding="utf-8"))["chapters"]:
+    for page in book["chapters"]:
         path = ROOT / page["file"]
         if path.name in numbered_names:
             continue
@@ -327,8 +325,12 @@ def main() -> None:
                 fail(f"unknown equation reference ({reference}) in {path.name}")
 
     figure_paths = sorted(path.resolve() for path in FIGURE_ROOT.glob("*.svg"))
-    if len(figure_paths) != 55:
-        fail(f"expected 55 generated SVG figures, found {len(figure_paths)}")
+    expected_figure_count = sum(EXPECTED_FIGURES.values())
+    if len(figure_paths) != expected_figure_count:
+        fail(
+            f"expected {expected_figure_count} generated SVG figures, "
+            f"found {len(figure_paths)}"
+        )
     if set(figure_paths) != set(referenced_figures):
         missing = sorted(
             str(path.relative_to(ROOT))
@@ -342,7 +344,19 @@ def main() -> None:
     if not (FIGURE_ROOT / "generate_figures.py").is_file():
         fail("missing deterministic figure generator")
     fallback_paths = {path.resolve() for path in (ROOT / "interactives").glob("*/fallback.svg")}
-    if fallback_paths != referenced_fallbacks:
+    # Translation drafts can use their own copies of shared experiment figures.
+    localized_components = {
+        component_id
+        for page in (ROOT / "locales").glob("*/*.md")
+        for component_id in COMPONENT_BLOCK_RE.findall(
+            page.read_text(encoding="utf-8")
+        )
+    }
+    localized_sources = {
+        (ROOT / components[component_id]["entry"]).resolve().parent / "fallback.svg"
+        for component_id in localized_components & components.keys()
+    }
+    if fallback_paths != referenced_fallbacks | (fallback_paths & localized_sources):
         fail("interactive fallback inventory does not match chapter references")
     for path in figure_paths:
         try:
@@ -370,7 +384,7 @@ def main() -> None:
             fail(f"SVG/text figure-title mismatch in {path.name}")
 
     source_notes = (ROOT / "CHAPTER_SOURCE_NOTES.md").read_text(encoding="utf-8")
-    for number in range(18):
+    for number in EXPECTED_EXERCISES:
         if f"| {number} |" not in source_notes:
             fail(f"missing chapter {number} in source notes")
 

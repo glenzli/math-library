@@ -29,6 +29,16 @@
       "title": "第三章　一条弯曲的线怎样用小区间量长度"
     },
     {
+      "id": "finite-grid-box-dimensions",
+      "file": "04_finite_grid_box_dimensions.md",
+      "title": "第四章　盒维数怎样依赖覆盖尺度"
+    },
+    {
+      "id": "covering-bounds-for-products",
+      "file": "05_covering_bounds_for_products.md",
+      "title": "第五章　积集的网格覆盖与盒维数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

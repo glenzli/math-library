@@ -10,6 +10,7 @@
 2. [同时检验时怎样控制至少一次误拒](02_testing_multiple_comparisons.md)
 3. [可以容忍少量误报时如何控制错误发现比例](03_fdr_linear_stepup.md)
 4. [怎样从可交换性得到真正有限样本的显著性](04_permutation_exact_randomized_p.md)
+5. [从假设检验反推置信集](05_confidence_set_test_inversion.md)
 
 [习题解答](SOLUTIONS.md)
 

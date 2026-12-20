@@ -29,6 +29,11 @@
       "title": "第三章　没有直接控住混杂时，中介变量还能告诉我们什么"
     },
     {
+      "id": "collider-selection-bias",
+      "file": "04_collider_selection_bias.md",
+      "title": "第四章　条件化为什么反会制造关联"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="310" viewBox="0 0 680 310" role="img" aria-label="A two-state deterministic automaton for even-length words">
+<title>A two-state deterministic automaton for even-length words</title>
+<rect width="680" height="310" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="15">
+<path d="M64 155 L170 155 M250 115 C310 55 370 55 430 115 M430 195 C370 255 310 255 250 195" fill="none" stroke="#365da6" stroke-width="2.8"/>
+<path d="M170 155 L158 149 L158 161 Z M430 115 L416 111 L426 101 Z M250 195 L264 199 L254 209 Z" fill="#365da6"/>
+<circle cx="220" cy="155" r="49" fill="none" stroke="#263548" stroke-width="2.6"/>
+<text x="220.00" y="163.00" fill="#263548" font-size="23" text-anchor="middle">E</text>
+<circle cx="460" cy="155" r="49" fill="none" stroke="#263548" stroke-width="2.6"/>
+<text x="460.00" y="163.00" fill="#263548" font-size="23" text-anchor="middle">O</text>
+<circle cx="220" cy="155" r="42" fill="none" stroke="#16766f" stroke-width="2.2"/>
+<text x="340.00" y="54.00" fill="#365da6" font-size="17" text-anchor="middle">0, 1</text>
+<text x="340.00" y="267.00" fill="#365da6" font-size="17" text-anchor="middle">0, 1</text>
+<text x="103.00" y="144.00" fill="#263548" font-size="14" text-anchor="middle">initial</text>
+<text x="220.00" y="287.00" fill="#16766f" font-size="15" text-anchor="middle">accepting</text>
+</g>
+</svg>

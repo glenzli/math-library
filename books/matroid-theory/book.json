@@ -34,6 +34,11 @@
       "title": "第四章　先强制选一批元素还剩多少选择自由"
     },
     {
+      "id": "matroid-greedy-intersection-certificates",
+      "file": "05_matroid_greedy_intersection_certificates.md",
+      "title": "第五章　拟阵贪心与交换证书"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

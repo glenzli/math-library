@@ -34,6 +34,11 @@
       "title": "第四章　平方根型生成函数的系数为什么多一个幂次"
     },
     {
+      "id": "two-pole-periodic-coefficients",
+      "file": "05_two_pole_periodic_coefficients.md",
+      "title": "第五章　多极点叠加与系数振荡"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

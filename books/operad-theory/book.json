@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "operad-theory",
+  "title": "Operad 与多元复合",
+  "description": "Operad 与多元复合的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-operad-theory",
+      "file": "01_introduction_to_operad_theory.md",
+      "title": "第一章　把一个运算插入另一个运算的指定输入"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

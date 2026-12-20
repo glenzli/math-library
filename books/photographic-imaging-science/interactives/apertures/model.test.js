@@ -7,6 +7,8 @@ import {
   intersectionArea,
   sampledArea,
   apertureBudget,
+  scanZ,
+  visibleRoute,
   IMAGE_Z,
 } from "./model.js";
 const near = (a, b, e = 1e-10) =>
@@ -47,6 +49,33 @@ test("first physical obstruction terminates the drawn route, with no propagation
     near(r.route.at(-1)[0], z);
   }
   assert.ok(traceRay({ field: 0 }, 0).passed);
+});
+test("rays with identical side projections separate in space and stop on different planes", () => {
+  const baseline = apertureBudget({}, 20);
+  const [a, b, c] = baseline.probes;
+  assert.deepEqual(baseline.probes.map((ray) => ray.blocked), [null, "rear", "middle"]);
+  for (const probe of [b, c]) {
+    probe.route.forEach(([z, hx], i) => {
+      assert.deepEqual([z, hx], a.route[i].slice(0, 2));
+    });
+    assert.ok(probe.height > probe.radius);
+  }
+  const open = apertureBudget({ rearRadius: 3 }, 20);
+  assert.deepEqual(open.probes.map((ray) => ray.blocked), [null, null, "middle"]);
+  assert.deepEqual(open.probes[2].route, c.route);
+  near(open.truth, 4 * Math.PI);
+});
+test("axial playback interpolates within segments and stops at the first obstruction", () => {
+  const [, b] = apertureBudget({}, 20).probes;
+  assert.deepEqual(visibleRoute(b.route, scanZ(0)), b.route.slice(0, 1));
+  assert.deepEqual(visibleRoute(b.route, 25), b.route.slice(0, 3));
+  const halfway = visibleRoute(b.route, 42.5).at(-1);
+  const [, middleX, middleY] = b.route[2];
+  const [, rearX, rearY] = b.route.at(-1);
+  assert.equal(halfway[0], 42.5);
+  near(halfway[1], (middleX + rearX) / 2);
+  near(halfway[2], (middleY + rearY) / 2);
+  assert.deepEqual(visibleRoute(b.route, scanZ(100)), b.route);
 });
 test("independent arc integration covers equal disks, containment, disjointness, tangency and a known lens area", () => {
   near(

@@ -10,6 +10,7 @@
 2. [哈密顿流为什么保存辛形式](02_hamiltonian_flows_symplectic.md)
 3. [两种运动怎样共享同一个守恒量](03_poisson_bracket_conserved.md)
 4. [同一条周期轨道能否用一个角度走完整圈](04_action_angle_cylinder_oscillator.md)
+5. [余切提升与典范一形式](05_cotangent_lifts_canonical_form.md)
 
 [习题解答](SOLUTIONS.md)
 

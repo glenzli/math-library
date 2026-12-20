@@ -69,6 +69,11 @@
       "title": "第十一章　幂零映射的 Jordan 链"
     },
     {
+      "id": "jordan-chains-general-eigenvalues",
+      "file": "12_jordan_chains_general_eigenvalues.md",
+      "title": "第十二章　广义特征空间与 Jordan 分解"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

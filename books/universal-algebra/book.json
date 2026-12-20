@@ -29,6 +29,11 @@
       "title": "第三章　积代数与次直嵌入"
     },
     {
+      "id": "free-term-algebras",
+      "file": "04_free_term_algebras.md",
+      "title": "第四章　项代数、赋值和自由性质"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

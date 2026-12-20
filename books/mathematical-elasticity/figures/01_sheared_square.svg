@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" role="img" aria-label="The square and its image under the horizontal shear">
+<title>The square and its image under the horizontal shear</title>
+<rect width="680" height="360" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="15">
+<polyline points="82.00,247.00 82.00,107.00" fill="none" stroke="#263548" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82.00,247.00 222.00,247.00" fill="none" stroke="#263548" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.00,247.00 152.00,107.00" fill="none" stroke="#e2e7ee" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82.00,177.00 222.00,177.00" fill="none" stroke="#e2e7ee" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="222.00,247.00 222.00,107.00" fill="none" stroke="#263548" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82.00,107.00 222.00,107.00" fill="none" stroke="#263548" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82.00,247.00 222.00,107.00" fill="none" stroke="#16766f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82.00,107.00 222.00,247.00" fill="none" stroke="#ad591e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="82.00" cy="247.00" r="3.4" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="82.00" cy="107.00" r="3.4" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="222.00" cy="247.00" r="3.4" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="222.00" cy="107.00" r="3.4" fill="#263548" stroke="white" stroke-width="1.2"/>
+<text x="177.00" y="70.00" fill="#263548" font-size="18" text-anchor="middle">Original</text>
+<text x="177.00" y="290.00" fill="#263548" font-size="15" text-anchor="middle">(x₁, x₂)</text>
+<polyline points="390.00,247.00 460.00,107.00" fill="none" stroke="#263548" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390.00,247.00 530.00,247.00" fill="none" stroke="#263548" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="460.00,247.00 530.00,107.00" fill="none" stroke="#e2e7ee" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="425.00,177.00 565.00,177.00" fill="none" stroke="#e2e7ee" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="530.00,247.00 600.00,107.00" fill="none" stroke="#263548" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="460.00,107.00 600.00,107.00" fill="none" stroke="#263548" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390.00,247.00 600.00,107.00" fill="none" stroke="#16766f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="460.00,107.00 530.00,247.00" fill="none" stroke="#ad591e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="390.00" cy="247.00" r="3.4" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="460.00" cy="107.00" r="3.4" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="530.00" cy="247.00" r="3.4" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="600.00" cy="107.00" r="3.4" fill="#263548" stroke="white" stroke-width="1.2"/>
+<text x="485.00" y="70.00" fill="#263548" font-size="18" text-anchor="middle">ε = 0.5</text>
+<text x="485.00" y="290.00" fill="#263548" font-size="15" text-anchor="middle">(x₁ + εx₂, x₂)</text>
+<text x="340.00" y="334.00" fill="#16766f" font-size="15" text-anchor="middle">d₊</text>
+<text x="382.00" y="334.00" fill="#ad591e" font-size="15" text-anchor="middle">d₋</text>
+</g>
+</svg>

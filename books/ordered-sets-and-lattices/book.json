@@ -39,6 +39,16 @@
       "title": "第五章　主理想与偏序的理想完备化"
     },
     {
+      "id": "distributive-lattices-and-finite-downsets",
+      "file": "06_distributive_lattices_and_finite_downsets.md",
+      "title": "第六章　有限分配格与下闭集表示"
+    },
+    {
+      "id": "ideals-and-prime-filters",
+      "file": "07_ideals_and_prime_filters.md",
+      "title": "第七章　格中的理想与素滤子"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

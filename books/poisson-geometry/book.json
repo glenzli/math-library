@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "poisson-geometry",
+  "title": "Poisson 几何",
+  "description": "Poisson 几何的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-poisson-geometry",
+      "file": "01_introduction_to_poisson_geometry.md",
+      "title": "第一章　退化的三维括号与球面 Casimir"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

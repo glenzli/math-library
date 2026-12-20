@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" role="img" aria-label="Two parametrizations of a single line segment">
+<title>Two parametrizations of a single line segment</title>
+<rect width="680" height="360" fill="white"/>
+<g font-family="system-ui, sans-serif" font-size="15">
+<line x1="68.00" y1="28.00" x2="68.00" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="68.00" y="324.00" fill="#263548" font-size="13" text-anchor="middle">0</text>
+<line x1="208.50" y1="28.00" x2="208.50" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="208.50" y="324.00" fill="#263548" font-size="13" text-anchor="middle">0.25</text>
+<line x1="349.00" y1="28.00" x2="349.00" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="349.00" y="324.00" fill="#263548" font-size="13" text-anchor="middle">0.5</text>
+<line x1="489.50" y1="28.00" x2="489.50" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="489.50" y="324.00" fill="#263548" font-size="13" text-anchor="middle">0.75</text>
+<line x1="630.00" y1="28.00" x2="630.00" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="630.00" y="324.00" fill="#263548" font-size="13" text-anchor="middle">1</text>
+<line x1="68.00" y1="304.00" x2="630.00" y2="304.00" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="58.00" y="309.00" fill="#263548" font-size="13" text-anchor="end">0</text>
+<line x1="68.00" y1="238.91" x2="630.00" y2="238.91" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="58.00" y="243.91" fill="#263548" font-size="13" text-anchor="end">0.25</text>
+<line x1="68.00" y1="173.81" x2="630.00" y2="173.81" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="58.00" y="178.81" fill="#263548" font-size="13" text-anchor="end">0.5</text>
+<line x1="68.00" y1="108.72" x2="630.00" y2="108.72" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="58.00" y="113.72" fill="#263548" font-size="13" text-anchor="end">0.75</text>
+<line x1="68.00" y1="43.62" x2="630.00" y2="43.62" stroke="#e2e7ee" stroke-width="1.5"/>
+<text x="58.00" y="48.62" fill="#263548" font-size="13" text-anchor="end">1</text>
+<line x1="68.00" y1="304.00" x2="630.00" y2="304.00" stroke="#263548" stroke-width="1.5"/>
+<line x1="68.00" y1="28.00" x2="68.00" y2="304.00" stroke="#263548" stroke-width="1.5"/>
+<text x="630.00" y="348.00" fill="#263548" font-size="15" text-anchor="end">t</text>
+<text x="68.00" y="19.00" fill="#263548" font-size="15" text-anchor="start">position x</text>
+<polyline points="68.00,304.00 630.00,43.62" fill="none" stroke="#365da6" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="68.00,304.00 73.62,302.69 79.24,301.34 84.86,299.98 90.48,298.58 96.10,297.17 101.72,295.72 107.34,294.25 112.96,292.75 118.58,291.23 124.20,289.68 129.82,288.10 135.44,286.50 141.06,284.88 146.68,283.22 152.30,281.54 157.92,279.84 163.54,278.11 169.16,276.35 174.78,274.56 180.40,272.75 186.02,270.92 191.64,269.06 197.26,267.17 202.88,265.26 208.50,263.32 214.12,261.35 219.74,259.36 225.36,257.34 230.98,255.30 236.60,253.23 242.22,251.13 247.84,249.01 253.46,246.86 259.08,244.69 264.70,242.49 270.32,240.26 275.94,238.01 281.56,235.73 287.18,233.42 292.80,231.09 298.42,228.74 304.04,226.36 309.66,223.95 315.28,221.51 320.90,219.05 326.52,216.57 332.14,214.05 337.76,211.51 343.38,208.95 349.00,206.36 354.62,203.74 360.24,201.10 365.86,198.43 371.48,195.74 377.10,193.01 382.72,190.27 388.34,187.49 393.96,184.70 399.58,181.87 405.20,179.02 410.82,176.14 416.44,173.24 422.06,170.31 427.68,167.35 433.30,164.37 438.92,161.37 444.54,158.33 450.16,155.27 455.78,152.19 461.40,149.08 467.02,145.94 472.64,142.77 478.26,139.58 483.88,136.37 489.50,133.13 495.12,129.86 500.74,126.57 506.36,123.25 511.98,119.90 517.60,116.53 523.22,113.13 528.84,109.71 534.46,106.26 540.08,102.78 545.70,99.28 551.32,95.75 556.94,92.20 562.56,88.62 568.18,85.01 573.80,81.38 579.42,77.72 585.04,74.03 590.66,70.32 596.28,66.59 601.90,62.83 607.52,59.04 613.14,55.22 618.76,51.38 624.38,47.52 630.00,43.62" fill="none" stroke="#16766f" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="68.00" cy="304.00" r="4" fill="#263548" stroke="white" stroke-width="1.2"/>
+<circle cx="630.00" cy="43.62" r="4" fill="#263548" stroke="white" stroke-width="1.2"/>
+<text x="202.88" y="220.68" fill="#365da6" font-size="15" text-anchor="start">x = t</text>
+<text x="360.24" y="215.47" fill="#16766f" font-size="15" text-anchor="start">x = (t + t²) / 2</text>
+</g>
+</svg>

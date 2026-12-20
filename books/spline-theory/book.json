@@ -29,6 +29,16 @@
       "title": "第三章　加一个样条节点为什么不必改变原曲线"
     },
     {
+      "id": "cubic-hermite-piecewise-splines",
+      "file": "04_cubic_hermite_piecewise_splines.md",
+      "title": "第四章　分段三次多项式怎样接成 C¹"
+    },
+    {
+      "id": "variational-natural-cubic-splines",
+      "file": "05_variational_natural_cubic_splines.md",
+      "title": "第五章　自然三次样条为什么最小弯曲能量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

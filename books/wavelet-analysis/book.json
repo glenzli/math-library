@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "wavelet-analysis",
+  "title": "小波分析",
+  "description": "小波分析的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-wavelet-analysis",
+      "file": "01_introduction_to_wavelet_analysis.md",
+      "title": "第一章　成对平均和差怎样构成 Haar 系数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

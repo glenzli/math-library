@@ -13,6 +13,8 @@
 5. [零点的阶与全纯函数恒等定理](05_zeros_and_identity_theorem.md)
 6. [孤立奇点、可去奇点与极点](06_isolated_singularities_and_removability.md)
 7. [环域上的 Laurent 展开](07_laurent_expansion_on_annuli.md)
+8. [留数定理与围道积分](08_residue_theorem_and_contour_examples.md)
+9. [辐角原理与 Rouché 定理](09_rouche_and_zero_counting.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -10,6 +10,7 @@
 2. [四点距离如何识别树状几何](02_metric_four_point.md)
 3. [在有限度量树上何时存在自然的最近点](03_projection_to_tree_subsets.md)
 4. [树上的三个点为何只有一个共同交汇点](04_median_and_four_point_tree.md)
+5. [树上三角形的中心](05_metric_tree_triangle_centers.md)
 
 [习题解答](SOLUTIONS.md)
 

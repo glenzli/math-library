@@ -9,6 +9,8 @@
 1. [仿射子空间、平行与重心坐标](01_affine_lines_and_barycentric_coordinates.md)
 2. [实射影平面的齐次坐标](02_projective_points_and_lines.md)
 3. [交比与射影不变量](03_cross_ratio_and_projective_invariance.md)
+4. [射影平面的点线对偶](04_projective_duality_in_plane.md)
+5. [点列、线束与对偶对应](05_pencils_and_duality.md)
 
 [习题解答](SOLUTIONS.md)
 

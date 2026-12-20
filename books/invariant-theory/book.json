@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "invariant-theory",
+  "title": "不变量论",
+  "description": "不变量论的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-invariant-theory",
+      "file": "01_introduction_to_invariant_theory.md",
+      "title": "第一章　平面旋转下哪些多项式不会改变"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

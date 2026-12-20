@@ -266,3 +266,200 @@ $$
 令 $\eta\downarrow0$，由连续性，右边趋于原划分的距离和。再取所有有限划分的上确界，得到 $\mathcal H^1(\gamma([a,b]))\ge\ell(\gamma)$。若上确界无穷，同一论证也说明轨迹测度无穷。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** 固定 $x_0\in E$。每个 $f(x)$ 到 $f(x_0)$ 的距离都不超过 $L\operatorname{diam}E$，故 $f(E)$ 非空有界。若 $L=0$，像集是单点，两种不等式都成立。以下设 $L>0$。
+
+对 $r>0$，取 $E$ 的一个最少尺度 $r/L$ 覆盖。先把覆盖块与 $E$ 相交，丢掉空块，再取各块在 $f$ 下的像。每个像的直径至多为 $L(r/L)=r$，且这些像盖住 $f(E)$。所以
+$$
+N_r(f(E))\le N_{r/L}(E).
+$$
+当 $0<r<\min\{1,L\}$ 时，
+$$
+\frac{\log N_r(f(E))}{\log(1/r)}
+\le
+\frac{\log N_{r/L}(E)}{\log(L/r)}
+\frac{\log(L/r)}{\log(1/r)}.
+$$
+右边第一个因子由第 4.1 节的覆盖数上界知是有界的，第二个因子趋于 $1$。又因为 $r/L$ 随 $r$ 遍历任意小的正尺度，右边的上下极限分别是 $E$ 的上下盒维数。对不等式两边分别取下极限和上极限，就得到所需的两个不等式。
+
+若还有题设的下界，则 $f$ 是单射，且逆映射 $f^{-1}:f(E)\to E$ 满足
+$$
+|f^{-1}(u)-f^{-1}(v)|\le\lambda^{-1}|u-v|
+\qquad (u,v\in f(E)).
+$$
+把已证结论用到这个逆映射，便得到反向的维数不等式，所以两种维数分别相等。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** 由定义 4.2，$\mathbb R^{d+m}$ 中的边长 $r$ 的网格立方体恰是 $\mathbb R^d$ 和 $\mathbb R^m$ 中相同边长的网格立方体的乘积。这样的乘积碰到 $A\times B$，当且仅当两个因子分别碰到 $A$ 和 $B$。所有占用格子因此一一对应于两个占用格号集合的笛卡尔积，故 $M_r(A\times B)=M_r(A)M_r(B)$。
+
+取对数，再除以 $\log(1/r)$，乘积的比值就成为两个因子的比值之和。若 $\dim_{\mathrm B}B=b$，由命题 4.3，$B$ 的网格比值趋于 $b$。给定 $\eta>0$，在充分小的尺度上，乘积的比值介于 $A$ 的比值加 $b-\eta$ 和加 $b+\eta$ 之间。分别取上下极限，再令 $\eta\downarrow0$，由命题 4.3 得
+$$
+\underline{\dim}_{\mathrm B}(A\times B)=\underline{\dim}_{\mathrm B}A+b,
+\qquad
+\overline{\dim}_{\mathrm B}(A\times B)=\overline{\dim}_{\mathrm B}A+b.
+$$
+
+例 4.5 的单坐标计数给出 $M_r([0,1])=\lfloor1/r\rfloor+1$，在 $0<r\le1$ 时介于 $r^{-1}$ 和 $2r^{-1}$ 之间。命题 4.4 因而给出 $\dim_{\mathrm B}[0,1]=1$。再用例 4.6，得到
+$$
+\dim_{\mathrm B}(C\times[0,1])=1+\frac{\log2}{\log3}.
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 记 $p=1/(1+\alpha)$。先取 $0<r<1$，令 $m=\lceil r^{-p}\rceil$。用 $m$ 个单点盖住前 $m$ 项，其余点连同 $0$ 都在 $[0,m^{-\alpha}]$ 中。这个区间可以等分成 $\lceil m^{-\alpha}/r\rceil$ 个长度不超过 $r$ 的闭区间。因为
+$$
+\frac{m^{-\alpha}}{r}\le r^{\alpha p-1}=r^{-p},
+$$
+所以 $N_r(A_\alpha)\le 2r^{-p}+2\le 4r^{-p}$。
+
+为得到下界，令 $X=(\alpha/(2r))^p$，并取 $m'=\lfloor X\rfloor$。当 $r$ 充分小时，$X\ge2$，从而 $m'\ge X/2$。函数 $x^{-\alpha}$ 在每个 $[n,n+1]$ 上连续、在内部可导。由微分中值定理，对 $1\le n<m'$ 有
+$$
+n^{-\alpha}-(n+1)^{-\alpha}
+\ge\alpha(n+1)^{-\alpha-1}
+\ge\alpha(m')^{-\alpha-1}
+\ge 2r.
+$$
+因此前 $m'$ 项两两至少相距 $2r$，一块直径不超过 $r$ 的集合至多盖住其中一点。故
+$$
+N_r(A_\alpha)\ge m'\ge \tfrac12(\alpha/2)^p r^{-p}.
+$$
+上下界都已得到。在 $r_n=2^{-n}$ 上应用命题 4.4 的幂次判据，得 $\dim_{\mathrm B}A_\alpha=1/(1+\alpha)$。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** 固定 $s>\underline{\dim}_{\mathrm B}E$，再选一个数 $t$，使 $\underline{\dim}_{\mathrm B}E<t<s$。由命题 4.4，在 $r_n=2^{-n}$ 中有无穷多个尺度满足
+$$
+\frac{\log N_{r_n}(E)}{\log(1/r_n)}<t,
+\qquad\text{因而}\qquad
+N_{r_n}(E)\le r_n^{-t}.
+$$
+在这些尺度中的任意一个，取由 $N_{r_n}(E)$ 块组成的覆盖。每块的直径至多为 $r_n$，故直径的 $s$ 次幂之和至多为
+$$
+N_{r_n}(E)r_n^s\le r_n^{s-t}.
+$$
+给定任意 $\delta,\varepsilon>0$，可在上述无穷多个尺度中取一个满足 $r_n<\delta$ 和 $r_n^{s-t}<\varepsilon$ 的尺度。于是按第一章《覆盖尺度与 Hausdorff 测度》的定义，和例 4.8 一样，任意尺度限制下的覆盖总和都能任意小，故 $\mathcal H^s(E)=0$。这对每个 $s>\underline{\dim}_{\mathrm B}E$ 都成立，因此 $\dim_{\mathrm H}E\le\underline{\dim}_{\mathrm B}E$。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** $F$ 包含 $0$，且所有允许的和都在 $[0,1]$ 中。记前 $n$ 个位置中允许选 $0$ 或 $2$ 的位置数为 $h_n$，令 $r_n=3^{-n}$。有 $2^{h_n}$ 种合规的前 $n$ 位选法。若两种选法第一次在位置 $j$ 不同，则相应的前缀和之差的绝对值至少为
+$$
+2\cdot3^{-j}-\sum_{\ell=j+1}^n2\cdot3^{-\ell}
+=3^{-j}+3^{-n}\ge2r_n.
+$$
+所以这 $2^{h_n}$ 个前缀和彼此不同。每个前缀和都在 $F$ 中，因为后面的位全取 $0$ 总是合规的。直径不超过 $r_n$ 的覆盖块至多盖住一个这样的点。
+
+另一方面，任何前缀和 $v$ 之后的尾部介于 $0$ 和 $\sum_{\ell>n}2\cdot3^{-\ell}=r_n$ 之间。因此，以所有前缀和 $v$ 为左端点的区间 $[v,v+r_n]$ 足以覆盖 $F$。两边合起来，得到 $N_{r_n}(F)=2^{h_n}$，所以
+$$
+\frac{\log N_{r_n}(F)}{\log(1/r_n)}
+=\frac{h_n}{n}\frac{\log2}{\log3}.
+$$
+
+当 $k$ 是奇数时，最后一整段都可自由选位，故 $h_{b_k}\ge b_k-b_{k-1}$；当 $k$ 是偶数时，最后一整段都固定为零，故 $h_{b_k}\le b_{k-1}$。由于 $b_{k-1}/b_k\to0$，比值 $h_{b_k}/b_k$ 沿奇数 $k$ 趋于 $1$，沿偶数 $k$ 趋于 $0$。所有 $h_n/n$ 又都在 $[0,1]$ 中。因此由命题 4.4，
+$$
+\underline{\dim}_{\mathrm B}F=0,
+\qquad
+\overline{\dim}_{\mathrm B}F=\frac{\log2}{\log3}.
+$$
+只看 $3^{-b_{2k}}$，归一化后的对数计数趋于 $0$，会漏掉达到上盒维数的那些尺度。这串取样的相邻尺度并非固定倍数，不能替代命题 4.4 中逐级取遍的等比尺度。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 边长为 $1$ 时，$-2/5$ 在格 $[-1,0)$ 中，$2/5$ 在格 $[0,1)$ 中。因此 $M_1(A)=M_1(B)=2$，由回顾 5.2，$M_1(A\times B)=4$。
+
+每个因子里的两点相距 $4/5$，用一个直径不超过 $1$ 的集合就可覆盖，所以 $C(A)=C(B)=1$。积集的两个对角点 $(-2/5,-2/5)$ 和 $(2/5,2/5)$ 相距 $4\sqrt{2}/5>1$，不可能被同一个允许的集合覆盖。但把积集分为横向的两行，每行两点相距 $4/5$，两行各用一个集合便足够。故 $C(A\times B)=2\ne C(A)C(B)$，不能直接替换。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 记 $P=A\times B$。若有题设的共同尺度列，由回顾 5.2，
+$$
+h_P(\delta_j)=h_A(\delta_j)+h_B(\delta_j)\longrightarrow\ell_A+\ell_B.
+$$
+全部尺度上的下极限不大于这列尺度上的极限，因此 $\ell_P\le\ell_A+\ell_B$。命题 5.4 给出反向不等式，故有等号。
+
+反过来，若 $\ell_P=\ell_A+\ell_B$，由下极限的定义可取 $\delta_j\downarrow0$，使 $h_P(\delta_j)\to\ell_P$。具体地，每一步都能在任意小的尺度中找到 $h_P(\delta_j)<\ell_P+1/j$ 的尺度；再把尺度取得足够小，就有 $h_P(\delta_j)>\ell_P-1/j$，也可要求 $\delta_j<\delta_{j-1}/2$。对任意 $\varepsilon>0$，当 $j$ 足够大时，
+$$
+\ell_A-\varepsilon
+\le h_A(\delta_j)
+=h_P(\delta_j)-h_B(\delta_j)
+\le h_P(\delta_j)-\ell_B+\varepsilon.
+$$
+右端趋于 $\ell_A+\varepsilon$，而 $\varepsilon$ 任意，故 $h_A(\delta_j)\to\ell_A$。交换两项的角色，得到 $h_B(\delta_j)\to\ell_B$，用的是同一列尺度。
+
+上盒维数的判据是：$u_P=u_A+u_B$ 当且仅当存在 $\delta_j\downarrow0$，使 $h_A(\delta_j)\to u_A$、$h_B(\delta_j)\to u_B$。若有这样的尺度列，则 $h_P$ 沿它趋于 $u_A+u_B$，结合命题 5.4 的上界即得等号。反过来，若有等号，取 $h_P(\delta_j)\to u_P$ 的尺度列。对任意 $\varepsilon>0$，最终有
+$$
+h_P(\delta_j)-u_B-\varepsilon
+\le h_A(\delta_j)\le u_A+\varepsilon.
+$$
+左端趋于 $u_A-\varepsilon$，故 $h_A(\delta_j)\to u_A$；用 $h_A$ 的最终上界估计 $h_B$，同样得到 $h_B(\delta_j)\to u_B$。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 固定 $\delta>0$，简记 $a=M_\delta(A)$、$b=M_\delta(B)$、$m=M_\delta(I)$。由回顾 5.2，两个部分占用的指标集分别是 $\Gamma_\delta(A)\times\Gamma_\delta(I)$ 和 $\Gamma_\delta(I)\times\Gamma_\delta(B)$。因为 $A,B\subset I$，这两个指标集的交正是 $\Gamma_\delta(A)\times\Gamma_\delta(B)$。对指标集的并计数，得到
+$$
+M_\delta(X)=m(a+b)-ab.
+$$
+特别地，$m\max\{a,b\}\le M_\delta(X)\le 2m\max\{a,b\}$：下界来自较大的那一部分，上界来自两部分格数之和。
+
+在尺度 $2^{-k}$，$I$ 恰占 $2^k$ 格。由引理 5.7 及例题 5.8 的位置分配，$a=2^{p(k)}$、$b=2^{k-p(k)}$。令 $q(k)=p(k)/k$，则
+$$
+1+\max\{q(k),1-q(k)\}
+\le h_X(2^{-k})
+\le 1+\max\{q(k),1-q(k)\}+\frac1k.
+$$
+中间的最大值项不超过 $1$，且在奇数块末趋于 $1$，故 $u_X=2$。它也不少于 $1/2$，因而 $\ell_X\ge3/2$。
+
+还需找到最大值项接近 $1/2$ 的尺度。因为 $p(k+1)-p(k)$ 只能是 $0$ 或 $1$，
+$$
+q(k+1)-q(k)=\frac{p(k+1)-p(k)-q(k)}{k+1},
+\qquad
+|q(k+1)-q(k)|\le\frac1{k+1}.
+$$
+充分大的奇数块末有 $q>1/2$，紧接着的偶数块末有 $q<1/2$。在两者之间，取第一个满足 $q(k)\le1/2$ 的 $k$。由前一步仍有 $q(k-1)>1/2$，可知 $0\le1/2-q(k)\le1/k$。这些 $k$ 趋于无穷，沿它们最大值项趋于 $1/2$。按 5.2 节的二进尺度公式，$\ell_X=3/2$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。**
+
+（1）记 $d_{ij}=\dim_{\mathrm B}(E_i\times E_j)$，其中 $i<j$。回顾 5.2 在每个共同尺度 $0<\delta<1$ 上给出
+$$
+2h_{E_1}(\delta)
+=h_{E_1\times E_2}(\delta)+h_{E_1\times E_3}(\delta)
+-h_{E_2\times E_3}(\delta).
+$$
+右侧三项都有极限，故 $\dim_{\mathrm B}E_1=(d_{12}+d_{13}-d_{23})/2$。同样，把含 $E_2$ 的两项相加再减去不含 $E_2$ 的一项，得到 $\dim_{\mathrm B}E_2=(d_{12}+d_{23}-d_{13})/2$；对 $E_3$ 得到 $(d_{13}+d_{23}-d_{12})/2$。再用回顾 5.2，三重积的尺度指数是三个因子的尺度指数之和，取极限得
+$$
+\dim_{\mathrm B}(E_1\times E_2\times E_3)=\frac{d_{12}+d_{13}+d_{23}}2.
+$$
+
+（2）沿用例题 5.8 的块 $J_j$，将它们循环分给三组：块 $J_j$ 分给指标 $i\in\{1,2,3\}$ 满足 $j\equiv i\pmod 3$ 的那一组。令 $S_i$ 为第 $i$ 组所有块的并，$E_i=D(S_i)$。每个 $S_i$ 的补集都无限，故引理 5.7 保证 $E_i$ 是非空紧集。
+
+给定非空的指标集 $L\subset\{1,2,3\}$，按指标升序取积。由引理 5.7 和回顾 5.2，这个积在尺度 $2^{-k}$ 上的指数为
+$$
+\frac{\#\bigl((\bigcup_{i\in L}S_i)\cap\{1,\ldots,k\}\bigr)}{k},
+$$
+因为各组位置互不重叠。若 $L$ 有一个或两个指标，无穷多个块被计入，也有无穷多个块没有被计入。沿被计入的块末 $M_j$，比值至少为 $1-M_{j-1}/M_j$，趋于 $1$；沿未计入的块末，比值至多为 $M_{j-1}/M_j$，趋于 $0$。比值始终在 $[0,1]$ 中，因此这些因子和两两积的上下盒维数分别为 $0,1$。若 $L=\{1,2,3\}$，每个位置都恰好被计入一次，比值恒为 $1$。由二进尺度公式，三重积的盒维数为 $1$。
+
+</div>

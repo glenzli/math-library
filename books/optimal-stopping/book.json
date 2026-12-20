@@ -19,6 +19,11 @@
       "title": "第一章　有限视野的停止或继续"
     },
     {
+      "id": "discounted-optimal-stopping",
+      "file": "02_discounted_optimal_stopping.md",
+      "title": "第二章　折扣无限时域下的停止值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

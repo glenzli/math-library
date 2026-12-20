@@ -1,6 +1,6 @@
 # 摄影成像科学
 
-[English edition](locales/en/00_preface_scope_and_measurement.md) · [双语维护说明](BILINGUAL.md)
+[英文稿](locales/en/00_preface_scope_and_measurement.md) · [双语维护说明](BILINGUAL.md)
 
 <p align="center">
   <img src="assets/cover.png" alt="镜头剖面、光束与 CMOS 像素阵列" width="560">
@@ -10,38 +10,19 @@
 
 许可：[CC BY-NC-ND 4.0](../../LICENSE)。
 
-当前封面包含横排书名与作者名，网站可直接使用完整图片。文件、来源和排字说明见[封面资料](assets/cover-notes.md)。本书的双语阅读需要 Markdown Book 0.10.0 或更新版本。两版共用实验模型，正文页顶部可切换语言。网站发布可用构建参数指定封面与返回书架入口。
+封面文件、来源和排字说明见[封面资料](assets/cover-notes.md)。当前 Markdown Book 预览载入中文稿。
 
-状态：修订稿。全书含序章及 18 章正文、55 幅可复现技术图、89 道练习及逐题答案。
-本轮修订重写叙述、补充技术推导，并核对关键公式与一手资料；尚无真实器材数据集的
-实验验证。具体审校范围见 [修订与核验记录](CONTENT_CLOSURE_AUDIT.md)。
+全书有 18 章正文、55 幅可复现技术图、89 道练习及逐题答案。本轮修订重写叙述、补充技术推导，并核对关键公式与一手资料；尚无真实器材数据集的实验验证。具体审校范围见[修订与核验记录](CONTENT_CLOSURE_AUDIT.md)。
 
-这本书不从品牌和器材型号出发，而从一次曝光怎样形成一幅图像出发。主线是
-
-$$
-\text{场景辐亮度}
-\longrightarrow \text{镜头像面曝光}
-\longrightarrow \text{光电子}
-\longrightarrow \text{读出码值}
-\longrightarrow \text{RAW/Log/RGB}
-\longrightarrow \text{显示或印刷图像}.
-$$
-
-沿着这条链，书中计算曝光怎样改变信噪比、增益怎样影响阴影与高光、RAW 保存了
-哪些样本，以及镜头形成的细节怎样被传感器采样。全书默认读者会高中数学；微积分、
-复数、Fourier 变换和概率论在使用处给出必要推导，较系统的工具集中在附录 A。
+本书讨论现代相机和镜头怎样形成图像，以及哪些因素会影响成像质量。全书以高中数学为起点，微积分、复数、Fourier 变换和概率论的常用工具见附录 A。
 
 写作约束见 [SKILL.md](SKILL.md)，符号见 [NOTATION.md](NOTATION.md)，资料源见
-[SOURCES.md](SOURCES.md)，逐章来源用途见 [CHAPTER_SOURCE_NOTES.md](CHAPTER_SOURCE_NOTES.md)。
-习题答案见 [SOLUTIONS.md](SOLUTIONS.md)，术语检索见 [TERM_INDEX.md](TERM_INDEX.md)。
-在 Markdown Book 0.8.0 及更新版本的阅读器和生成网页中，每道练习可直接查看对应解答，
-解答末尾可返回原题；普通 Markdown 阅读仍保留完整题目与答案。
+[SOURCES.md](SOURCES.md)，逐章来源用途见 [CHAPTER_SOURCE_NOTES.md](CHAPTER_SOURCE_NOTES.md)。习题答案见 [SOLUTIONS.md](SOLUTIONS.md)，术语检索见 [TERM_INDEX.md](TERM_INDEX.md)。在 Markdown Book 0.8.0 及更新版本的阅读器和生成网页中，每道练习可直接查看对应解答，解答末尾可返回原题；普通 Markdown 阅读仍保留完整题目与答案。
 55 幅编号技术图由 [generate_figures.py](figures/generate_figures.py) 生成，SVG 源文件位于
 [figures](figures/)；图版按模型参数生成，器材测量数据另行注明。
 
 ## 第一部分：光、曝光与传感器
 
-0. [序章：从一次曝光开始](00_preface_scope_and_measurement.md)
 1. [第一章：辐射度学、光圈与曝光量](01_radiometry_aperture_and_exposure.md)
 2. [第二章：从光子到电子：硅光电转换与像素](02_photons_silicon_and_pixels.md)
 3. [第三章：CMOS 像素、读出链与模数转换](03_cmos_pixels_readout_and_adc.md)
@@ -75,24 +56,31 @@ $$
 - [术语索引](TERM_INDEX.md)
 - [逐章来源注释](CHAPTER_SOURCE_NOTES.md)
 
-阅读顺序见[序章的分层指引](00_preface_scope_and_measurement.md)。同一组虚拟相机参数
-贯穿光子、噪声、增益、编码、RAW 与预采样响应；各章实验任务配有可手算输入和
-[逐题答案](SOLUTIONS.md)，分别练习校准漂移、曲率匹配、插值协方差、HDR有效位置、
-轴上比、热补偿、非球面斜率和系统报告。静态图与已知真值均保留。
+## 阅读指引
+
+查找具体的推导或实验时，可以按下表找对应章节。
+
+| 章节 | 第一遍阅读的重点 | 第二遍的推导或实验 |
+|---|---|---|
+| [1 辐射度学](01_radiometry_aperture_and_exposure.md) | 曝光量、像素能量、光子数；f 数平方律与 cos⁴θ 的条件 | §1.4 有限出瞳的面积分与圆周积分；区分数值误差和小瞳近似偏差 |
+| [2 光电转换](02_photons_silicon_and_pixels.md)、[3 读出](03_cmos_pixels_readout_and_adc.md) | QE、Poisson 计数、电子/电压/DN 与剪切位置 | 稀疏化证明、CDS 协方差、斜坡 ADC 和列误差 |
+| [4 噪声](04_noise_snr_full_well_and_dynamic_range.md)、[5 增益](05_iso_exposure_index_and_gain.md) | 用同一电子刻度比较曝光、噪声、增益与高光余量 | 成对平场、共享校准与双读出协方差；练习 4.5 |
+| [6 结构与快门](06_shutters_bsi_stacking_and_curved_sensors.md) | 曝光窗口、入光方向和功能层分别说明什么 | 快门时序、曲率匹配；练习 6.4 |
+| [7 颜色与采样](07_color_filter_sampling_and_demosaicing.md) | 相机通道、混叠、减黑后白平衡与颜色矩阵 | Luther 条件的线性空间证明；插值协方差实验 7.4 |
+| [8 HDR](08_computational_exposure_and_hdr.md) | 配准、未剪切支持与融合权重 | 二维搜索、局部运动和共同样本数；练习 8.4 |
+| [9 编码](09_gamma_log_exposure_index_and_display.md)、[10 RAW](10_still_raw_video_raw_and_compression.md) | 捕获、记录、监看各自的上限；按标签解码 | 分段 Log 连续性、逐码反解和微型 DNG 检查 |
+| [11 近轴光学](11_geometrical_optics_and_paraxial_systems.md) | 物像共轭、主平面、光阑与两侧瞳 | 矩阵连乘、厚系统及孔径截光 |
+| [12 衍射](12_diffraction_psf_otf_mtf_and_sampling.md)、[13 像差](13_aberrations_and_field_behavior.md) | PSF 的宽度与形状，MTF 的频率与方向；相位信息另读 OTF | 复瞳自相关证明、Bessel 积分、轴上比与峰值比；练习 13.5 |
+| [14 材料](14_optical_materials_glass_resin_and_fluorite.md)、[15 元件](15_aspheres_fresnel_diffractive_optics_and_coatings.md) | 色散、面形、衍射与镀膜解决的不同问题 | 消色差条件、温漂补偿和非球面斜率；练习 14.5、15.5 |
+| [16 镜组运动](16_lens_architectures_focus_zoom_and_stabilization.md) | 对焦、呼吸、补偿、防抖、景深与远心性 | 镜片处方、固定像面的变焦补偿与防抖残差 |
+| [17 系统测试](17_lens_testing_and_system_analysis.md) | 区分预采样模型、RAW 系统测量与处理后图像 | 斜边拟合、装夹重复性及贯穿算例的报告；练习 17.5 |
+| [18 镜头工程](18_lens_size_accessories_and_focus_drives.md) | 入瞳与尺寸、增距与延长、反装共轭、驱动与最近对焦 | 通光包络、附件追迹、瞳与光量；区分指令步距和实际位置 |
 
 ## 图版与校验
 
 全书已接入 [Markdown Book](https://github.com/glenzli/markdown-book) 格式 v1。
-[book.json](book.json) 按阅读顺序列出序章、18 章正文、两篇附录、符号表、答案、术语
-与资料页，共 26 个阅读页面。Markdown、55 幅 SVG 和互动模型仍是仓库中的源文件，
-阅读器从同一套源文件生成本地预览和静态网站。当前有 85 个组件、93 处章节插入，
-18 章正文均有演示；另外保留64张组件自带的无编号静态回退。
-从光子计数与 QE、单斜坡 ADC、双增益共享噪声，到曝光积累、4T/CDS、平场校准、采样与配准，以及
-浮动对焦、呼吸、景深和其他光学演示。演示按内容采用条件比较、可暂停回放或三维光路。模型与测试位于
-[interactives](interactives/)；逐章选择理由及后续安排见
-[逐章展示安排与模型复核](INTERACTIVE_REVIEW.md)。
-三维组件按需使用工具内置的 Three.js，不依赖在线 CDN；不支持 WebGL 2 时保留静态图。
-本地将工具仓库克隆在 Curio 旁边并安装其依赖后，从 Curio 根目录运行：
+[book.json](book.json) 按阅读顺序列出 18 章正文、两篇附录、符号表、答案、术语与资料页，共 25 个阅读页面。阅读器从 Markdown、SVG 和互动模型生成本地预览和静态网站。清单登记了 86 个组件，中文版有 89 处互动插入和 64 张无编号静态图。从光子计数与 QE、单斜坡 ADC、双增益共享噪声，到曝光积累、4T/CDS、平场校准、采样与配准，以及浮动对焦、呼吸、景深和其他光学演示。演示按内容采用条件比较、可暂停回放或三维光路。模型与测试位于
+[interactives](interactives/)；逐章选择理由及后续安排见[逐章展示安排与模型复核](INTERACTIVE_REVIEW.md)。三维组件按需使用工具内置的 Three.js，不依赖在线 CDN；不支持 WebGL 2 时保留静态图。本地将工具仓库克隆在 Curio 旁边并安装其依赖后，从 Curio 根目录运行：
 
 ```bash
 node ../markdown-book/bin/markdown-book.js check books/photographic-imaging-science
@@ -100,15 +88,12 @@ node ../markdown-book/bin/markdown-book.js serve books/photographic-imaging-scie
 node ../markdown-book/bin/markdown-book.js build books/photographic-imaging-science --out /tmp/imaging-book --base /books/photographic-imaging-science/
 ```
 
-最后一条生成可挂载到对应网址的完整静态目录，包含本地字体、公式、图版和互动代码。
-网站可在 CI 中固定工具版本，构建后将这个目录挂到对应路径；生成的网页不回写为
-书籍源码。源码以 Markdown 为准，构建目录无需提交。
+最后一条生成可挂载到对应网址的完整静态目录，包含本地字体、公式、图版和互动代码。网站可在 CI 中固定工具版本，构建后将这个目录挂到对应路径；生成的网页不回写为书籍源码。源码以 Markdown 为准，构建目录无需提交。
 
 安装 Markdown Book 的 Codex 插件后，可从侧栏进入书籍阅读器，也可在会话中调用
-`open_reader`，传入本书目录的绝对路径。侧栏和会话面板复用同一阅读器，支持章节
-导航、公式、静态图和各组互动；修改源文件后会更新预览。
+`open_reader`，传入本书目录的绝对路径。侧栏和会话面板复用同一阅读器，支持章节导航、公式、静态图和各组互动；修改源文件后会更新预览。
 
-重新生成55幅编号图：
+重新生成 55 幅编号图
 
 需要Python 3和Node.js；图16.2调用镜片剖面的共用绘图模块。
 
@@ -122,10 +107,7 @@ python3 books/photographic-imaging-science/figures/generate_figures.py
 node books/photographic-imaging-science/interactives/generate-all.mjs
 ```
 
-[统一入口](interactives/generate-all.mjs)调用各模型的生成器：23组教学页、
-[浮动对焦、变焦和远心图](interactives/generate-optics.mjs)，以及各目录中的专用
-生成器。光路图直接复用互动绘图函数，静态输入写在生成器中；RAW位流与景深页
-保留固定数值图。独立真值计算继续与主算法分开。
+[统一入口](interactives/generate-all.mjs)调用各模型的生成器：23组教学页、[浮动对焦、变焦和远心图](interactives/generate-optics.mjs)，以及各目录中的专用生成器。光路图直接复用互动绘图函数，静态输入写在生成器中；RAW位流与景深页保留固定数值图。独立真值计算继续与主算法分开。
 
 执行教材闭环检查：
 
@@ -135,22 +117,16 @@ python3 books/audit_oet_rigor.py photographic-imaging-science --strict
 python3 books/audit_textbook_narrative.py photographic-imaging-science --strict
 ```
 
-校验器检查章节数、练习--答案双射、方程编号、局部链接、图版 XML、图注、控制字符
-与来源章节覆盖。它不能替代数学审稿，但能阻止排版和清单层面的回归。
+校验器检查章节数、练习--答案双射、方程编号、局部链接、图版 XML、图注、控制字符与来源章节覆盖。它不能替代数学审稿，但能阻止排版和清单层面的回归。
 
 ## 范围边界
 
-本书讨论摄影和电影摄影所需的成像物理、电子学、计算成像与镜头分析。完整半导体
-器件工艺、镜头优化软件、感知色貌模型、压缩编码器实现和摄影艺术史属于外部学科，
-只在主线需要处建立接口。本书不替某一品牌评定器材，也不把实验室单一指标等同于
-照片价值。
+本书讨论摄影和电影摄影所需的成像物理、电子学、计算成像与镜头分析。完整半导体器件工艺、镜头优化软件、感知色貌模型、压缩编码器实现和摄影艺术史属于外部学科，只在主线需要处建立接口。本书不替某一品牌评定器材，也不把实验室单一指标等同于照片价值。
 
 
 ## 展示与互动
 
-各处互动前有具体的操作顺序：从哪组参数开始、改变什么，以及看哪幅图或哪项读数。
-比较前可先重置参数；有些预设只切换一个条件或观看步骤，其余设置会继续保留。
-跨章复用的实验按所在章节分别指引。静态图仍给出输入与参照，不操作也可以跟随计算。
+各处互动前有具体的操作顺序：从哪组参数开始、改变什么，以及看哪幅图或哪项读数。比较前可先重置参数；有些预设只切换一个条件或观看步骤，其余设置会继续保留。跨章复用的实验按所在章节分别指引。静态图仍给出输入与参照，不操作也可以跟随计算。
 
 - 第一章 `exposure`：同步回放均匀背景的光子积累与独立的点目标运动轨迹；数值圆锥积分对照解析值，精确等曝光预设仍保留不同运动区间。
 
@@ -179,9 +155,9 @@ python3 books/audit_textbook_narrative.py photographic-imaging-science --strict
 - 第五、九章共用 `ei-monitor`：固定曝光、按EI少曝与编码前增益分开，逐级跟踪电子/RAW/Log/监看；物理档位真值、有限码区间和三处白点另列。
 - 第九章 `encoding`：线性、Gamma 与带线性 toe 的教学 Log，比较码值跨度、量化后反解的暗部渐变及编码前高光剪切。
 - 第十章 `raw`：字节打包与解码的分步回放，比较丢低位和错误位序；保留独立位串对照、有符号归一化及样本载荷。
-- 第十一、十六章共用 `paraxial`：两薄镜组的光焦度、间距、有限共轭、主平面与实虚交点；总矩阵、逐面追迹与解析光焦度独立对照，无焦及平行出射分别处理。
+- 第十一章 `paraxial`：两薄镜组的光焦度、间距、共轭和主平面。第十六章链接到同一实验比较望远与反望远结构。
 - 第十一章 `pupils`：光阑两侧的实/虚瞳像、带符号放大率、无穷远与构图回放；矩阵和逐面求交互核。
-- 第十一章 `apertures`：三个真实圆孔逐面截光，入口平面三圆交集另用ABCD与圆弧积分核对；光阑随半径改变，面积比与照度分开。
+- 第十一章 `apertures`：同一组三条光线可切换侧面投影和等比例三维视图。在各孔面检查首次遮挡，入口通光面积另用三圆交集核对。
 - 第十二章 `spectrum`：同一像面尺度上的双波长强度与复OTF合成；Airy、连续瞳积分、直接瞳相关与错误取模顺序对照。
 - 第十二章 `optical-lowpass`：两点、四点分光与像素积分分别计算，比较有符号OTF、方向性零点及混叠；保留连续真值和直接面积求积。
 - 第十二章 `pupil`：复瞳、复振幅相量、PSF 和复 OTF 的分步回放；Airy、圆盘重叠、直接瞳相关、连续积分和归一化检验分别列出。
@@ -209,38 +185,31 @@ python3 books/audit_textbook_narrative.py photographic-imaging-science --strict
 - 第十八章 pupil-size：入瞳、实际光孔、空前部通光包络与圆柱毛坯质量。
 - 第十八章 optical-accessories：空延长管、负组增距镜与交换共轭的反装；各页签保留自己的参数和静态对照。
 
-以上模型均属于本书；`interactives/common/` 只共用展示、控件、会话适配、页签与有限回放生命周期。各组件保留 SVG 回退，正常阅读无需脚本。全书另有55幅编号技术图和64张组件自带的无编号静态示意。图中的教学模型与厂商数据分开，不能用来评价某支真实镜头。`make check` 包含解析模型的边界、单位及数值积分检验。
+以上模型均属于本书。`interactives/common/` 提供共用的绘图、控件、页签与会话恢复。`make check` 包含解析模型的边界、单位及数值积分检验。
 
 静态实验示意采用 `互动示意：` 开头的替代文本与相邻图注，放在对应的
-`data-mb-component` 容器中，图源为组件入口旁的 `fallback.svg`。书稿检查单独核对
-其归属、标题、SVG 与引用完整性；同一组件可跨章复用同一回退图，每处仍需图注。不将它们混入原有技术图编号。
+`data-mb-component` 容器中，图源为组件入口旁的 `fallback.svg`。书稿检查单独核对其归属、标题、SVG 与引用完整性；同一组件可跨章复用同一回退图，每处仍需图注。不将它们混入原有技术图编号。
 
 第3章的列ADC误差、第7章的白平衡噪声传播，以及第5、9章共用的EI监看链均已纳入当前展示。支持会话接口的阅读器会恢复控件、种子、预设与播放步骤；恢复后暂停。讨论草稿可附上打开时的实验参数、读数和模型条件。
 
-互动中的连续参数同时提供滑杆和数值框，可直接按题目输入秒、米、f数等实际数值。
-模式和展示步骤用具名选项选择，关键读数位于操作区下方。编辑会暂停动画；非法输入
-保留原参数并给出提示，距离控件另有“∞”按钮。详细操作见[序章](00_preface_scope_and_measurement.md)。
-控件共用[输入实现](interactives/common/controls.js)，各演示显式声明单位换算、整数约束和选项，
-模型仍接收原来的参数，静态图不依赖这些控件。
+复做正文的对照时，可按“重置参数”回到起始状态。预设可能只改变一个参数、模式或步骤，具体设置见图前指引。连续参数可用滑杆调整，也可按读数的单位直接输入，按回车或离开输入框提交。Esc 撤销尚未提交的输入，输入无效时保留原来的值。编辑会暂停动画，距离中的“∞”表示无穷远。控件共用[输入实现](interactives/common/controls.js)，各演示显式声明单位换算、整数约束和选项，模型仍接收原来的参数，静态图不依赖这些控件。
 
 
 按章节组织的展示：
 
-- 序章与附录B：成像链分步展示、带单位的光子/采样/衍射/SNR换算。
+- 第五章：并排比较基准拍摄、延长曝光和提高模拟增益，切换暗部与亮部查看上限。附录 B 提供贯穿算例参数和光子、采样、衍射、SNR 换算。
 - 第2、4、7、8章：吸收与收集深度、旧校准漂移、插值空间协方差、局部运动与观测权重。
 - 第9、10章：连续色调肩部与有限显示码、可下载微型DNG及逐码检查。
-- 第6、11—15、17章：厚玻璃、曲面焦面与包围对焦、三谱线轴向色差及对焦目标、
-  径向畸变、材料/镜筒温漂和非球面矢高差/斜率。
-- 第1、3、5、16章补条件比较与阅读步骤，复用已充分覆盖的演示。完整逐章取舍见
-  [展示分析](INTERACTIVE_REVIEW.md)，没有为凑数量重复已有模型。
+- 第6、11—15、17章：厚玻璃、曲面焦面与包围对焦、三谱线轴向色差及对焦目标、径向畸变、材料/镜筒温漂和非球面矢高差/斜率。
+- 第1、3、5、16章补条件比较与阅读步骤，复用已充分覆盖的演示。完整逐章取舍见[展示分析](INTERACTIVE_REVIEW.md)，没有为凑数量重复已有模型。
 
-跨章共用的三组展示：
+图像对照与测量：
 
 - 第十二、十三章 `psf-image`：已知二维点阵与细线、有限PSF线性卷积、像素面积采样，探针的空间求和另核FFT结果；截取能量与画面裁剪分开。
-- 第五、九、十章 `capture-scene`：窗边静物的满阱、RAW、Log与监看；288×192已知EV场景包含亮窗、织物和杯沿高光，六幅图分组对照，保留每层码值、单位与剪切位置。
+- 第九章 `capture-scene`：同一窗边静物通过硬白点和连续肩部监看，读枝叶和天空的实际灰阶。对照 RAW 和 Log 码值可以定位裁切发生在哪一步。
 - 第十七章 `repeatability`：平衡嵌套采集、原始矩估计与256次完整重复的均值分布；对焦包围另比选择读数、独立复测及生成峰值。
 
-三组都保留静态图、真值和可暂停回放；恢复时保持暂停。具体定义及复核入口见[展示分析](INTERACTIVE_REVIEW.md)。
+具体定义及复核入口见[展示分析](INTERACTIVE_REVIEW.md)。
 
 观测与估计的三组展示，沿用原模型的ADC、平场采集与RGGB格点：
 
@@ -248,22 +217,13 @@ python3 books/audit_textbook_narrative.py photographic-imaging-science --strict
 - 第四章 `ptc-repeat`：24套完整PTC的增益和读噪估计散布；同一观测比较成对差分与空间方差，保留真值、有效次数及样本标准差。
 - 第七章 `bayer-texture`：三组方向不同的已知正弦、像素积分、光学低通与双线性插值；逐项构造等价RGB反例，完整CFA样点另核一致性。
 
-三组均有默认SVG与可暂停回放，参数、播放位置和讨论读数沿用阅读器的会话接口。
+三组均有默认 SVG。列条带可选一行看校准残差，PTC 始终显示 24 次采集，可选一次看观测数据。
 
 镜片剖面与机构运动：
 
 - 第十六章 `lens-atlas`：六份公开处方的玻璃剖面、胶合组与逐面Snell追迹；点G编号同步查看L编号、组光焦度和作用，保留处方、来源、近轴对照、微束极限与静态图16.2。
 
-- 第十六章的三维镜组运动：浮动对焦和变焦补偿共用已有逐线模型，等效组沿固定导轨移动，固定传感器处的光束截面与原解析对照同步。
+- 第十六章的三维光锥可查看传感器在焦点前后的光束截面。浮动对焦和变焦补偿分别在各自的光路剖面内比较。
 - 第十八章的三维对焦驱动：步进丝杠换向间隙、音圈加速与反向制动、环形超声行波与局部椭圆。可旋转、暂停和恢复参数，静态图保留同一输入的曲线与读数。
 
-新增展示涵盖[CDS频谱](03_cmos_pixels_readout_and_adc.md#采样间隔与差分频率响应)、
-[暗场序列](04_noise_snr_full_well_and_dynamic_range.md#连续拍摄中的热像素与主暗场)、
-[旋转快门](06_shutters_bsi_stacking_and_curved_sensors.md#旋转叶片的滚动快门畸变)、
-[前后景视差](08_computational_exposure_and_hdr.md#同一相机移动近景与远景仍会错位)、
-[星芒](12_diffraction_psf_otf_mtf_and_sampling.md#孔径直边与点光源的星芒)、
-[猫眼散景](13_aberrations_and_field_behavior.md#离轴截光与猫眼散景)、
-[运动传递](16_lens_architectures_focus_zoom_and_stabilization.md#相同rms的轨迹模糊是否相同)、
-[锐化](17_lens_testing_and_system_analysis.md#将锐化带来的响应增益单独列出)与
-[自动对焦](18_lens_size_accessories_and_focus_drives.md#187-自动对焦的位移估计)。
-全书现有89道练习及逐题答案；这些模型保留已知真值和静态图，适合按预设先预测、再观察。
+新增展示涵盖[CDS频谱](03_cmos_pixels_readout_and_adc.md#采样间隔与差分频率响应)、[暗场序列](04_noise_snr_full_well_and_dynamic_range.md#连续拍摄中的热像素与主暗场)、[旋转快门](06_shutters_bsi_stacking_and_curved_sensors.md#旋转叶片的滚动快门畸变)、[前后景视差](08_computational_exposure_and_hdr.md#同一相机移动近景与远景仍会错位)、[星芒](12_diffraction_psf_otf_mtf_and_sampling.md#孔径直边与点光源的星芒)、[猫眼散景](13_aberrations_and_field_behavior.md#离轴截光与猫眼散景)、[运动传递](16_lens_architectures_focus_zoom_and_stabilization.md#相同rms的轨迹模糊是否相同)、[锐化](17_lens_testing_and_system_analysis.md#将锐化带来的响应增益单独列出)与[自动对焦](18_lens_size_accessories_and_focus_drives.md#187-自动对焦的位移估计)。全书现有89道练习及逐题答案；这些模型保留已知真值和静态图，适合按预设先预测、再观察。

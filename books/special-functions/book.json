@@ -29,6 +29,16 @@
       "title": "第三章　由对数凸性夹逼 Gamma 比值"
     },
     {
+      "id": "bessel-equation-regular-series",
+      "file": "04_bessel_equation_regular_series.md",
+      "title": "第四章　Bessel 方程与正则级数"
+    },
+    {
+      "id": "legendre-orthogonality",
+      "file": "05_legendre_orthogonality.md",
+      "title": "第五章　Legendre 多项式的 Rodrigues 公式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

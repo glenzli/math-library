@@ -1,0 +1,899 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 解。** 三个右端 $-3,14,-1$ 模 $7$ 分别为 $4,0,6$。按 $x=0,1,\ldots,6$ 的次序，平方后的余数是 $0,1,4,2,2,4,1$。因此：
+
+- $x^2\equiv-3\pmod7$ 的解是 $x\equiv2,5\pmod7$，所以 $\left(\frac{-3}{7}\right)=1$。
+- $x^2\equiv14\pmod7$ 的解只有 $x\equiv0\pmod7$，所以 $\left(\frac{14}{7}\right)=0$。
+- $x^2\equiv-1\pmod7$ 无解，因为平方余数中没有 $6$，所以 $\left(\frac{-1}{7}\right)=-1$。
+
+前两个同余都有解，但第一个右端是非零平方类，第二个右端是零类。符号为 $1$ 要求右端既是平方类又非零。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 解。** 模 $8$ 的偶数类不能有乘法逆元，因为偶数乘任何整数仍是偶数，不可能余 $1$。四个奇数类的平方为
+$$
+1^2\equiv3^2\equiv5^2\equiv7^2\equiv1\pmod8.
+$$
+这也表明四个奇数类都可逆，各自就是自己的逆元。因此 $U=\{\bar1,\bar3,\bar5,\bar7\}$。平方映射的像是 $\{\bar1\}$，核是整个 $U$。像只有一个元素，每个陪集也只有一个元素，因此像的指数为四。
+
+按题意给出的记号，$\bar3$ 和 $\bar5$ 都记作 $-1$，但 $3\cdot5\equiv7\pmod8$，$\bar7$ 也记作 $-1$。乘积的记号不是 $(-1)(-1)=1$，所以不保持乘法。
+
+命题 1.2 用到了模素数时两个非零类的乘积不能为零。模 $8$ 时，取 $x=\bar3$，则 $(x-\bar1)(x+\bar1)=\bar2\cdot\bar4=\bar0$，两个因子却都非零。于是从 $x^2=\bar1$ 不能推出 $x=\bar1$ 或 $x=\overline{-1}$。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 解。** $11\equiv4\equiv2^2\pmod7$，所以 $\left(\frac{11}{7}\right)=1$。模 $11$ 的非零类恰是 $1,2,3,4,5$ 所代表的类及它们的相反数。相反数的平方相同，所以查这五个平方就够了：
+$$
+1^2\equiv1,\quad 2^2\equiv4,\quad 3^2\equiv9,\quad
+4^2\equiv5,\quad 5^2\equiv3\pmod{11}.
+$$
+其中没有 $7$，因此 $\left(\frac{7}{11}\right)=-1$。乘积为 $-1$，与二次互反律右边的 $(-1)^{5\cdot3}=-1$ 一致。
+
+模 $7$ 的非零平方只有 $1,2,4$，所以 $\left(\frac{3}{7}\right)=-1$，与 $\left(\frac{11}{7}\right)=1$ 不同。尽管 $3,11,7$ 除以 $4$ 都余 $3$，$11$ 是模 $7$ 的平方，$3$ 却不是。这个模 $4$ 条件确定的是两个方向的符号相反，并不确定哪一个方向取 $-1$。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 解。** 恰有两个同态：恒等于 $1$ 的同态与 Legendre 特征标 $\chi_p$。前者保持乘法，后者由命题 1.3 知道是同态，且在非平方类上取 $-1$，故两者不同。
+
+为证明没有遗漏，设 $\psi:G_p\to\{1,-1\}$ 是任意一个不恒等于 $1$ 的群同态。对每个 $x\in G_p$，有 $\psi(x^2)=\psi(x)^2=1$，所以 $\psi$ 在整个平方子群 $H_p$ 上取 $1$。取 $u$ 使 $\psi(u)=-1$，则 $u\notin H_p$。命题 1.2 表明其余元素全在陪集 $uH_p$ 中，而对每个 $h\in H_p$，
+$$
+\psi(uh)=\psi(u)\psi(h)=-1.
+$$
+因此 $\psi$ 在平方类和非平方类上的值都与 $\chi_p$ 相同。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 解。** 设 $\eta$ 是只取值于 $\{1,-1\}$ 的一维复特征标。由乘法性，
+$$
+\eta(t)^3=\eta(t^3)=\eta(1)=1.
+$$
+在 $1,-1$ 中只有 $1$ 的立方等于 $1$。故 $\eta(t)=1$，并且 $\eta(t^2)=\eta(t)^2=1$，所以 $\eta$ 恒等于 $1$。
+
+对于 $\chi(t^k)=\omega^k$，先检查同一群元素不会得到两个不同的值。若 $t^k=t^\ell$，则 $t^{k-\ell}=1$。将 $k-\ell$ 除以 $3$，余数只能是 $0$，因为 $t$ 和 $t^2$ 都不是单位元。因此 $3\mid k-\ell$，由 $\omega^3=1$ 得 $\omega^k=\omega^\ell$。再由
+$$
+\chi(t^kt^\ell)=\omega^{k+\ell}=\omega^k\omega^\ell
+$$
+可知 $\chi$ 保持乘法。它的值都是非零复数，因而是一维复特征标；又因 $\chi(t)=\omega\ne1$，它不恒等于 $1$。这说明一维复特征标并不都只取正负两个值。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 的解答。** 依次记三条边为 $E_1,E_2,E_3$，相应基向量为 $f_1,f_2,f_3$。旋转 $r$ 把 $E_1$ 送到 $E_2$，把 $E_2$ 送到 $E_3$，把 $E_3$ 送回 $E_1$。反射 $s$ 交换顶点 $2,3$，所以交换 $E_1,E_3$ 而固定 $E_2$。按列写出这些基向量的像，得到
+$$
+P_Y(r)=\begin{pmatrix}0&0&1\\1&0&0\\0&1&0\end{pmatrix},
+\qquad
+P_Y(s)=\begin{pmatrix}0&0&1\\0&1&0\\1&0&0\end{pmatrix}.
+$$
+
+把每个顶点配给它的对边，定义 $T(e_1)=f_2,\ T(e_2)=f_3,\ T(e_3)=f_1$。这是把一组基双射到另一组基的线性同构。记 $O(j)$ 为顶点 $j$ 的对边，则 $O(j)=X\setminus\{j\}$。由于每个 $g\in D_3$ 都置换 $X$，
+$$
+gO(j)=g(X\setminus\{j\})=X\setminus\{gj\}=O(gj).
+$$
+因此 $P_Y(g)T(e_j)$ 与 $TP(g)e_j$ 都是对边 $O(gj)$ 对应的基向量。等式在每个基向量上成立，故 $TP(g)=P_Y(g)T$ 对每个 $g$ 成立。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 的解答。** $au+bv$ 的坐标为 $(a,-a+b,-b)$。每个零和三元组都能且只能如此写出：第一个坐标确定 $a$，第三个坐标确定 $b$，第二个坐标由零和条件确定。因此 $(u,v)$ 确为 $U$ 的一组基。
+
+在这组基下，
+$$
+\begin{aligned}
+P(r)u&=v, & P(r)v&=-u-v,\\
+P(s)u&=u+v, & P(s)v&=-v.
+\end{aligned}
+$$
+所以 $r,s$ 的限制矩阵分别为
+$$
+\begin{pmatrix}0&-1\\1&-1\end{pmatrix},
+\qquad
+\begin{pmatrix}1&0\\1&-1\end{pmatrix}.
+$$
+
+若一条直线被 $s$ 保持，$s$ 在这条直线上就作用为某个标量 $\mu$。由 $s^2=1$，$\mu$ 只能是 $1$ 或 $-1$。对非零向量 $au+bv$，反射后的向量为 $au+(a-b)v$。令它等于原向量，得 $a=2b$；令它等于原向量的相反向量，得 $a=0$。故 $s$ 保持的直线恰为 $\mathbb C(2u+v)$ 和 $\mathbb C v$。
+
+但 $P(r)(2u+v)=-u+v$ 不在第一条直线上，而 $P(r)v=-u-v$ 不在第二条直线上。于是 $U$ 中没有被整个群保持的一维子空间。若 $U$ 上的表示同构于两个一维表示的直和，取直和中的任一一维分量，经同构的逆映回 $U$，就会得到这样的子空间，矛盾。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 的解答。** 这些矩阵只依赖于 $i,j$ 的奇偶性，故在剩余类上有定义。它们的对角元都是 $\pm1$，所以可逆；在 $(0,0)$ 上都取 $I_2$。相加两个群元素时，指数相加，而 $(-1)^{m+n}=(-1)^m(-1)^n$。于是对应的对角元相乘，两者都满足表示的乘法律。
+
+记 $a=(1,0),\ b=(0,1)$。则
+$$
+\rho(a)=\rho(b)=\sigma(b)=\operatorname{diag}(1,-1),
+\qquad
+\sigma(a)=\operatorname{diag}(-1,1).
+$$
+在 $a$ 上，交换两个基向量就使两矩阵相似；在 $b$ 上，两矩阵已经相同。然而在 $a+b=(1,1)$ 上，
+$$
+\rho(a+b)=I_2,\qquad \sigma(a+b)=-I_2.
+$$
+它们的迹分别为 $2$ 和 $-2$。由同构表示的迹特征标相同可知，$\rho$ 与 $\sigma$ 不同构。分别在生成元上找到的相似变换，不能代替一个同时适用于两个生成元的同构。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 的解答。** 一维特征标由它在 $t$ 上的取值 $\zeta$ 决定。因为 $t^4=1$，必须有 $\zeta^4=1$，即 $\zeta\in\{1,\mathrm i,-1,-\mathrm i\}$。反过来，每个这样的 $\zeta$ 都给出特征标 $\lambda_\zeta(t^k)=\zeta^k$：取值不依赖于指数的模 $4$ 代表元，且指数相加对应取值相乘。
+
+记顶点集为 $X=\{0,1,2,3\}$。对每个 $\zeta$ 取
+$$
+w_\zeta=\sum_{j=0}^3\zeta^{-j}e_j.
+$$
+由 $P_X(t)e_j=e_{j+1}$，把求和指标换为 $j+1$，并用 $\zeta^4=1$ 处理绕回 $0$ 的一项，得到 $P_X(t)w_\zeta=\zeta w_\zeta$。因此每条 $\mathbb Cw_\zeta$ 都是群的不变直线，其上的特征标为 $\lambda_\zeta$。
+
+在使 $e_0,e_1,e_2,e_3$ 成为标准正交基的复内积下，$w_\zeta$ 的平方范数是 $4$；而对不同的 $\zeta,\eta$，
+$$
+\langle w_\zeta,w_\eta\rangle
+=\sum_{j=0}^3(\zeta/\eta)^j=0.
+$$
+最后一个等式来自几何级数：公比不为 $1$，但其四次方为 $1$。这四个非零且两两正交的向量构成一组基，因而给出四个一维表示的直和。
+
+由直和的可加性，
+$$
+\chi_{P_X}(t^k)=\sum_{\zeta\in\{1,\mathrm i,-1,-\mathrm i\}}\zeta^k
+=\begin{cases}
+4,&4\mid k,\\
+0,&4\nmid k.
+\end{cases}
+$$
+当 $4\nmid k$ 时，和式是以 $\mathrm i^k\ne1$ 为公比的四项几何级数。这个结果也与固定点计数一致：恒等旋转固定四个顶点，其他旋转把每个顶点送到不同的顶点。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 的解答。** 记全体不动向量所成的子空间为
+$$
+V_X^G=\{v\in V_X:P_X(h)v=v\text{ 对所有 }h\in G\}.
+$$
+对任意 $h\in G$，左乘 $h$ 是 $G$ 上的双射，所以
+$$
+P_X(h)M=\frac1{|G|}\sum_{g\in G}P_X(hg)=M.
+$$
+这说明 $Mv$ 总在 $V_X^G$ 中。若 $v\in V_X^G$，则定义 $Mv$ 的平均值中每一项都是 $v$，故 $Mv=v$。因此 $\operatorname{im}M=V_X^G$，而且 $M^2v=Mv$ 对每个 $v$ 成立。
+
+由于 $M^2=M$，任意向量可写为 $v=Mv+(v-Mv)$，前一项在像中，后一项在核中。两者交集为零，因为 $M$ 在像上是恒等映射、在核上是零映射。在由像和核的基拼成的基下，$M$ 的迹就是 $\dim V_X^G$。
+
+向量 $\sum_x a_x e_x$ 被所有 $P_X(g)$ 固定，当且仅当对每个 $g,x$ 都有 $a_{gx}=a_x$，也就是系数在每个轨道上为常数。若 $y\in Gx$，写 $y=gx$，则 $Gy=Gx$，因为 $hg$ 随 $h$ 遍历 $G$。所以不同轨道互不相交，每个轨道可独立选取一个系数，$\dim V_X^G$ 就是轨道数。另一方面，由迹的线性及置换表示的固定点公式，
+$$
+\operatorname{tr}M=\frac1{|G|}\sum_{g\in G}\operatorname{tr}P_X(g)
+=\frac1{|G|}\sum_{g\in G}\#\{x\in X:gx=x\}.
+$$
+这就证明了所求等式。
+
+应用时，把 $X$ 换成所有染色组成的集合。变换 $g$ 将每个顶点的颜色随该顶点搬到它的像上，即将染色 $c$ 送到 $c\circ g^{-1}$；由于 $(gh)^{-1}=h^{-1}g^{-1}$，这是左作用。一个染色被 $g$ 固定，当且仅当顶点置换的每个轮换里的顶点颜色相同。恒等元固定 $2^3=8$ 种染色；两个非恒等旋转各固定 $2$ 种；三个反射各固定 $2^2=4$ 种，因为每个反射交换一对顶点并固定另一个顶点。因此染色的轨道数是
+$$
+\frac{8+2\cdot 2+3\cdot 4}{6}=4.
+$$
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1**　记 $J(x,y)=(-y,x)$。有 $J^2=-I$ 和 $J^4=I$，所以指定 $\rho(t)=J$ 确实给出 $C_4$ 的表示。由于每个群元素都是 $t$ 的幂，一条直线是 $G$-不变的，当且仅当它对 $J$ 不变。
+
+若非零向量 $(x,y)$ 张成这样的直线，则 $J(x,y)=\lambda(x,y)$。再作用一次 $J$，得到 $\lambda^2=-1$。第一坐标给出 $y=-\lambda x$，且 $x\ne0$，否则 $y$ 也为零。因此 $\lambda=i$ 时直线为 $\mathbb C(1,-i)$，$\lambda=-i$ 时直线为 $\mathbb C(1,i)$。代回 $J$ 的公式可核对，$t$ 在这两条直线上分别作用为乘 $i$ 和乘 $-i$。它们加上 $\{0\}$ 和 $\mathbb C^2$，就是全部不变子空间。
+
+由于 $\rho(t^2)=-I$，每条直线都在 $\rho(t^2)$ 下不变。但 $J e_1=e_2$，所以 $\mathbb Ce_1$ 不是 $G$-不变的。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2**　矩阵相乘给出 $A_a^2=I$，故 $\rho(t)=A_a$ 给出一个表示。由命题 3.6，
+$$
+\langle v,w\rangle_G
+=\tfrac12\bigl(w^*v+(A_aw)^*A_av\bigr)
+=w^*\frac{I+A_a^*A_a}{2}v.
+$$
+因此
+$$
+H=\frac12\left(
+I+\begin{pmatrix}1&a\\\overline a&1+|a|^2\end{pmatrix}
+\right)
+=\begin{pmatrix}1&a/2\\\overline a/2&1+|a|^2/2\end{pmatrix}.
+$$
+向量 $(x,y)$ 与 $W$ 正交，当且仅当 $\langle(x,y),e_1\rangle_G=x+(a/2)y=0$。所以
+$$
+W^{\perp_G}=\mathbb C(-a/2,1).
+$$
+确实，$A_a(-a/2,1)=(a/2,-1)=-(-a/2,1)$，这条直线不变。标准内积下的正交补是 $\mathbb Ce_2$，而 $A_ae_2=(a,-1)$，故它不变当且仅当 $a=0$。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3**　旋转 $r$ 使顶点按 $1\to2\to3\to4\to1$ 移动，反射 $s$ 固定 $1,3$，交换 $2,4$。按基向量的换位规则计算：
+$$
+\begin{array}{c|cccc}
+ &u&v&p&q\\ \hline
+\rho(r)&u&-v&q&-p\\
+\rho(s)&u&v&p&-q
+\end{array}
+$$
+记 $M=\operatorname{span}_{\mathbb C}\{p,q\}$。表中两个生成元都保持 $\mathbb Cu,\mathbb Cv,M$。它们在这三个子空间上的限制可逆，逆映射也保持各子空间，故由定义 3.1，三个子空间都对 $G$ 不变。
+
+这四个向量在标准内积下两两正交：$u$ 与 $v$ 的内积为 $1-1+1-1=0$，$p$ 和 $q$ 的非零坐标位置不重合；而 $u,v$ 在每对相对顶点处的值相等，与 $p,q$ 在相对顶点处的相反值相乘求和便抵消。四个向量都非零，所以它们构成 $\mathbb C^4$ 的一组基，得到直和
+$$
+\mathbb C^4=\mathbb Cu\oplus\mathbb Cv\oplus M.
+$$
+前两块是一维的，因而不可约。在基 $p,q$ 下，$\rho(r)|_M$ 正是练习 3.1 的矩阵 $J$，所以对它不变的直线只有 $\mathbb C(p-iq)$ 和 $\mathbb C(p+iq)$。但 $\rho(s)$ 固定 $p$ 并把 $q$ 变成 $-q$，因而交换这两条直线。于是 $M$ 没有非零真不变子空间，也不可约。
+
+由上表取迹，得到
+$$
+\begin{array}{c|cc}
+ &r&s\\ \hline
+\chi_{\mathbb Cu}&1&1\\
+\chi_{\mathbb Cv}&-1&1\\
+\chi_M&0&0
+\end{array}
+$$
+作为核对，三块的迹相加，分别得到原表示在 $r,s$ 处的迹 $0,2$。这也正是它们各自固定的顶点数：置换矩阵只有在对应顶点固定时，对角元才为 $1$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4**　这样的 $P$ 可以通过把 $W$ 的一组基扩充为 $V$ 的一组基来选取：保留 $W$ 的基向量，把其余基向量送到零。
+
+由定义 3.1，每个 $\rho(g)$ 及其逆都保持 $W$。于是对任意 $v\in V$，$\rho(g)P\rho(g)^{-1}v$ 属于 $W$；若 $v=w\in W$，则 $P$ 在 $\rho(g)^{-1}w$ 上作用为恒等，故这一项等于 $w$。取平均，$\overline P$ 的像包含于 $W$，且它在 $W$ 上是恒等。因此 $\operatorname{im}\overline P=W$，它仍是到 $W$ 的投影。
+
+对任意 $h\in G$，由表示的乘法关系，
+$$
+\rho(h)\overline P\rho(h)^{-1}
+=\frac1{|G|}\sum_{g\in G}\rho(hg)P\rho(hg)^{-1}
+=\overline P,
+$$
+最后一步用了左乘 $h$ 是 $G$ 上的双射。因此 $\overline P$ 与 $\rho(h)$ 交换。若 $v\in\ker\overline P$，则 $\overline P\rho(h)v=\rho(h)\overline Pv=0$，所以 $\ker\overline P$ 不变。
+
+由于 $\overline P$ 在其像 $W$ 上是恒等，
+$$
+v=\overline Pv+(v-\overline Pv)
+$$
+的两项分别属于 $W$ 和 $\ker\overline P$。交集为零，因为 $W$ 中被 $\overline P$ 送到零的向量只能是零。于是 $V=W\oplus\ker\overline P$。
+
+不变补空间不一定唯一。例如令二阶群的非单位元在 $\mathbb C^2$ 上作用为 $-I$，则每条直线都不变。对 $W=\mathbb Ce_1$，$\mathbb Ce_2$ 和 $\mathbb C(e_1+e_2)$ 都是不变补空间，且它们不同。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5**　设 $(V,\rho)$ 是一个不可约表示，因此 $V\ne0$。任取 $g\in G$。由于 $\rho(g)$ 的特征多项式是正次数的复系数多项式，由代数基本定理，它有根 $\lambda$。相应的特征空间 $E=\ker(\rho(g)-\lambda I)$ 非零。对任意 $h\in G$ 和 $v\in E$，因为 $gh=hg$，
+$$
+\rho(g)\rho(h)v=\rho(h)\rho(g)v=\lambda\rho(h)v.
+$$
+所以 $\rho(h)v\in E$，即 $E$ 是不变子空间。由定义 3.3，只能有 $E=V$，于是 $\rho(g)=\lambda I$。由于 $g$ 是任取的，每个群元素都作用为数量乘法。如果 $\dim V>1$，任取一条直线就是非零真不变子空间，与不可约矛盾。因此 $\dim V=1$。
+
+现在对任意有限维复表示固定一个 $G$-不变的 Hermitian 内积。由推论 3.8，空间是两两正交的不可约子空间的直和；刚才已经证明每一块都是一维的。从每一块取一个单位向量，就得到一组标准正交基。每个 $\rho(g)$ 都把每个基向量送到它自身的倍数，因此在这一组基下，所有矩阵都为对角矩阵。零空间对应空基。
+
+在实数域上，第一个结论不成立。练习 3.1 的 $J(x,y)=(-y,x)$ 也给出 $C_4$ 在 $\mathbb R^2$ 上的表示，因为 $J^4=I$。若有一条不变实直线，则 $J$ 在其上作用为乘某个实数 $\lambda$；由 $J^2=-I$ 得 $\lambda^2=-1$，不可能。所以这个二维实表示不可约。复数情形中取到特征值的那一步，在实数域上不能照搬。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 记 $D=\operatorname{diag}(1,-1)$。因为 $s^{-1}=s$，$s$ 的作用是 $T\mapsto DTD$。因此
+$$
+T=\begin{pmatrix}a&b\\c&d\end{pmatrix}
+\quad\Longrightarrow\quad
+DTD=\begin{pmatrix}a&-b\\-c&d\end{pmatrix},
+\qquad
+P(T)=\tfrac12(T+DTD)=\begin{pmatrix}a&0\\0&d\end{pmatrix}.
+$$
+引理 4.6 说明平均投影的像是固定子空间；而 $DTD=T$ 等价于 $DT=TD$，正是对生成元 $s$ 的交错条件。所以 $\operatorname{End}_{C_2}(V)$ 是由所有对角矩阵组成的二维空间。其中 $\operatorname{diag}(1,0)$ 不是恒等映射的倍数。这不违反引理 4.2，因为第一条坐标轴是非零真不变子空间，$V$ 并不可约。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 因为 $\omega^3=1$，$\omega^{jk}$ 只依赖于 $k$ 模 $3$ 的余数，且 $\omega^{j(k+t)}=\omega^{jk}\omega^{jt}$。所以让 $r^k$ 在 $\mathbb C$ 上按 $\omega^{jk}$ 数乘，确实得到一维表示，其迹就是 $\eta_j(r^k)$。按定义 4.4，
+$$
+\langle\eta_j,\eta_\ell\rangle_{C_3}
+=\tfrac13\sum_{k=0}^2\omega^{(j-\ell)k}.
+$$
+若 $j=\ell$，三项都是 $1$。否则 $q=\omega^{j-\ell}$ 满足 $q^3=1$ 且 $q\ne1$，由 $(1-q)(1+q+q^2)=1-q^3=0$，三项之和为零。因此自内积为 $1$，不同特征标的内积为 $0$。
+
+去掉共轭后，指数中的差变成和。于是
+$$
+B(\eta_1,\eta_2)=\tfrac13\sum_{k=0}^2\omega^{3k}=1,
+\qquad
+B(\eta_1,\eta_1)=\tfrac13\sum_{k=0}^2\omega^{2k}=0.
+$$
+$\eta_1,\eta_2$ 在 $r$ 上的值不同，对应的是不同构的一维表示。第一个结果说明它们在 $B$ 下不再正交；第二个结果说明非零函数 $\eta_1$ 与自己的配对可以为零，因而 $B$ 不正定。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 命题 4.7 证明中的逐元迹公式给出
+$$
+\chi_E(g)=\chi_U(g)\chi_U(g^{-1})=|\chi_U(g)|^2,
+$$
+其中最后一步用命题 4.5。因此 $\chi_E$ 在 $1_{D_3},r,s$ 上依次为 $4,1,0$。按推论 4.9 与例题 4.10 的类大小，$L_+,L_-$ 的重数都是 $(4+2)/6=1$，而 $U$ 的重数是
+$$
+\frac{4\cdot2+2\cdot1\cdot(-1)+3\cdot0\cdot0}{6}=1.
+$$
+例题 4.10 已列尽不可约类型，所以 $E\simeq_{D_3} L_+\oplus L_-\oplus U$。
+
+一个 $T$ 在此作用下被每个 $g$ 固定，当且仅当它与每个 $\rho_U(g)$ 交换。所以 $E^{D_3}=\operatorname{End}_{D_3}(U)$。因为 $U$ 是复有限维不可约表示，引理 4.2 给出 $E^{D_3}=\{\lambda I_U:\lambda\in\mathbb C\}$。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 若 $S:X\to Y$ 是 $G$-同构，则对每个 $g\in G$，$\rho_Y(g)=S\rho_X(g)S^{-1}$。取迹得 $\chi_X(g)=\chi_Y(g)$。
+
+反之，假设 $\chi_X=\chi_Y$。由第三章的完全可约性，有限群 $G$ 的复有限维表示 $X,Y$ 都可写成不可约子表示的有限直和，零空间用空直和表示。对两份分解中出现的每一种不可约类型取一个代表 $V$。推论 4.9 给出它在两份分解中的重数分别为 $\langle\chi_X,\chi_V\rangle_G$ 和 $\langle\chi_Y,\chi_V\rangle_G$，两者相等。于是可以把两份分解的项按类型一一配对。对每一对选择一个 $G$-同构，再取这些同构的直和，就得到从 $X$ 到 $Y$ 的 $G$-同构。若两份分解都为空，则两者都是零表示，也同构。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 单位元固定每个基向量，先作用 $h$ 再作用 $g$ 会把 $e_x$ 送到 $e_{ghx}$，所以给定公式确实定义了表示。每个 $g$ 都置换这组基，迹就是被固定的基向量个数。若 $gx=x$，右乘 $x^{-1}$ 得 $g=1_G$，因此
+$$
+\chi_R(g)=
+\begin{cases}
+|G|,&g=1_G,\\
+0,&g\ne 1_G.
+\end{cases}
+$$
+对任一复有限维不可约表示 $V$，推论 4.9 给出的重数是
+$$
+\langle\chi_R,\chi_V\rangle_G
+=\frac{|G|\,\overline{\chi_V(1_G)}}{|G|}
+=\dim_{\mathbb C}V,
+$$
+因为单位元在 $V$ 上的作用是恒等映射。这个重数为正，所以每种不可约类型都出现在 $R$ 的不可约直和分解中。$R$ 有限维，而每项至少一维，故只有有限多种类型。每一类对直和总维数的贡献是重数 $\dim_{\mathbb C}V$ 乘上每项的维数 $\dim_{\mathbb C}V$。加起来等于 $\dim_{\mathbb C}R=|G|$，即为所求。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1　解。** 由命题 5.4，$\chi_{r,s}(a,b)=(-1)^{ra}\omega^{sb}$，且每个角色恰好对应一对 $(r,s)$。因此全部取值为
+$$
+\begin{array}{c|rrrrrr}
+ &(0,0)&(0,1)&(0,2)&(1,0)&(1,1)&(1,2)\\ \hline
+\chi_{0,0}&1&1&1&1&1&1\\
+\chi_{0,1}&1&\omega&\omega^2&1&\omega&\omega^2\\
+\chi_{0,2}&1&\omega^2&\omega&1&\omega^2&\omega\\
+\chi_{1,0}&1&1&1&-1&-1&-1\\
+\chi_{1,1}&1&\omega&\omega^2&-1&-\omega&-\omega^2\\
+\chi_{1,2}&1&\omega^2&\omega&-1&-\omega^2&-\omega
+\end{array}
+$$
+在每个 $(a,b)$ 处，$\chi_{1,1}(a,b)\overline{\chi_{1,2}(a,b)}=\omega^{-b}$，与 $a$ 无关。于是
+$$
+\langle\chi_{1,1},\chi_{1,2}\rangle_G
+=\frac{2}{6}(1+\omega^{-1}+\omega^{-2})=0.
+$$
+最后一个等号来自 $\omega^3=1$、$\omega\ne1$，故 $1+\omega+\omega^2=0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2　解。** $A$ 只交换前两个坐标，$B$ 只改变第三个坐标的符号，因此 $AB=BA$，且 $A^2=B^2=I$。所以 $A^aB^b$ 只依赖模 $2$ 的类，并且
+$$
+(A^aB^b)(A^{a'}B^{b'})=A^{a+a'}B^{b+b'}.
+$$
+这验证了表示的乘法条件。
+
+按 $(0,0),(1,0),(0,1),(1,1)$ 排列，迹依次为 $3,1,1,-1$。其中 $A$ 和 $AB$ 在前两个坐标上都是交换，前两个对角系数均为 $0$；它们在第三个坐标上分别乘 $1$ 和 $-1$。由定理 5.8，
+$$
+m_{\chi_{r,s}}=\frac{3+(-1)^r+(-1)^s-(-1)^{r+s}}4.
+$$
+故 $m_{\chi_{0,0}}=m_{\chi_{1,0}}=m_{\chi_{0,1}}=1$，而 $m_{\chi_{1,1}}=0$。
+
+同一定理的投影公式给出
+$$
+P_{\chi_{1,0}}=\tfrac14(I-A+B-AB)=\tfrac14(I-A)(I+B).
+$$
+作用于 $(x,y,z)$，结果是 $((x-y)/2,(y-x)/2,0)$。当 $x-y$ 取遍复数时，所得向量取遍 $\mathbb C(1,-1,0)$，这就是投影的像。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3　解。** 若 $f=\Theta_V$，则定理 5.8 给出 $\langle f,\alpha\rangle_G=\dim_{\mathbb C}V_\alpha$，一定是非负整数。反之，设每个 $c_\alpha=\langle f,\alpha\rangle_G$ 都是非负整数。取 $c_\alpha$ 份由 $\alpha$ 给出的一维表示，对所有 $\alpha$ 作直和。由命题 5.10，角色只有有限多个，而且所得表示的特征标 $\sum_\alpha c_\alpha\alpha$ 正好等于 $f$。若所有 $c_\alpha$ 都为零，取零空间上的表示。
+
+在 $C_2$ 上，命题 5.4 给出两行 $(1,1)$ 与 $(1,-1)$。所给函数与这两行的内积分别为 $(2+1)/2=3/2$ 和 $(2-1)/2=1/2$，不满足整数条件，所以它不是表示的特征标。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4　解。** 直接计算得 $R^3=S^2=I$、$SRS^{-1}=R^{-1}$。因此
+$$
+(R^aS^b)(R^cS^d)=R^{a+(-1)^bc}S^{b+d},
+\qquad
+(R^aS^b)^{-1}=R^{-(-1)^ba}S^b.
+$$
+把两个指数分别模 $3$ 和模 $2$ 化简，乘积和逆元仍在 $H$ 中；$H$ 也含单位矩阵，所以它是有限群。由于 $R$ 的阶为 $3$，有 $R^{-1}\ne R$，故 $S$ 与 $R$ 不交换。
+
+若有一条 $H$-不变直线，它首先必须在 $R$ 下不变，因而由一个 $R$ 的特征向量张成。$R$ 的两个特征值不同，故这样的直线只能是两条坐标轴之一，但 $S$ 交换这两条轴，不保留任何一条。于是这个二维复表示不可约。命题 5.2 中，正是交换律保证 $\rho(a)$ 与所有 $\rho(g)$ 交换，从而能对 $\rho(a)-\lambda I$ 使用 Schur 引理。在此表示中，取 $\rho(a)=R$，它就不与 $S$ 交换，所需的交织条件不成立。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5　解。** 在 $U_3$ 中，$[1]_3$ 和 $[2]_3$ 的平方都是 $[1]_3$。在 $U_7$ 中，每个非零元素与其相反数的平方相同，所以只需列出 $1,2,3$ 的平方，得到 $[1]_7,[4]_7,[2]_7$。因此
+$$
+\lambda_3([7]_3)=\lambda_3([1]_3)=1,
+\qquad
+\lambda_7([3]_7)=-1.
+$$
+两值相乘为 $-1$，等于第一章二次互反律在 $p=3,q=7$ 时给出的 $(-1)^{1\cdot3}$。
+
+$\lambda_3$ 和 $\lambda_7$ 分别是两个因子的角色，故由命题 5.4，它们的积是直积群上的角色。积为 $1$ 恰在两个符号相同的时候发生。$U_3$ 中各有一个元素取正号和负号；$U_7$ 中各有三个。因此积取值为 $1$ 的元素有 $1\cdot3+1\cdot3=6$ 个。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答**　由定义 6.1，第 $n$ 位的配对满足 $i+j=n$、$i\ge-2$、$j\ge-1$。给定 $i$，$j=n-i$ 唯一确定，因此只需数满足 $-2\le i\le n+1$ 的整数。若 $n<-3$，没有这样的整数。若 $n\ge-3$，共有 $n+4$ 个，每个贡献 $1_k$。所以
+$$
+[t^n](fg)=
+\begin{cases}
+0,&n<-3,\\
+(n+4)1_k,&n\ge-3,
+\end{cases}
+$$
+其中 $(n+4)1_k$ 表示在 $k$ 中把 $1_k$ 相加 $n+4$ 次。第 $-3$ 位恰好有一份贡献，故 $\nu(fg)=-3$。
+
+在 $\mathbb F_2$ 中，第 $n$ 位非零当且仅当 $n\ge-3$ 且 $n+4$ 为奇数。因此
+$$
+fg=\sum_{r\ge0}t^{2r-3}=t^{-3}+t^{-1}+t+t^3+\cdots .
+$$
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答**　由命题 6.5，任何可能值都不小于 $m$。对任意整数 $r>m$，取
+$$
+f=t^m,\qquad g=-t^m+t^r.
+$$
+两个最低次数都是 $m$，而 $f+g=t^r$，所以 $r$ 可以取到。取 $f=t^m$、$g=-t^m$，则还可以得到 $+\infty$。这两种构造适用于任何域。
+
+剩下的是 $m$ 本身。若 $k$ 只有两个元素，唯一的非零元素是 $1$，其加法逆元也只能是 $1$。两个级数的第 $m$ 位都为 $1$，相加必为零，因此 $m$ 不可取。此时可能值是所有大于 $m$ 的整数及 $+\infty$。
+
+若 $k$ 至少有三个元素，可以选 $b\in k$，使 $b\ne0$ 且 $b\ne-1$。取 $f=t^m$、$g=bt^m$，则 $f+g=(1+b)t^m$ 的最低次数为 $m$。此时可能值是所有不小于 $m$ 的整数及 $+\infty$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答**　在任意域上都有 $(1+t+t^2)(1-t)=1-t^3$。令 $H=\sum_{j\ge0}t^{3j}$，它属于 $k[[t]]$。按定义 6.1，$H-t^3H$ 的常数项为 $1$，而每个正的 $3$ 的倍数次项各出现一次正贡献和一次负贡献，其余次数没有贡献。故 $(1-t^3)H=1$。于是
+$$
+f\cdot t^2(1-t)H
+=(1+t+t^2)(1-t)H=1.
+$$
+所求逆元为
+$$
+f^{-1}=\sum_{j\ge0}\bigl(t^{3j+2}-t^{3j+3}\bigr).
+$$
+两列指数互不重叠，最低次数为 $2$。因此这个逆元属于 $k[[t]]$，但它的常数项为零，由命题 6.7，它本身在 $k[[t]]$ 中不可逆。它在大域中的倒数 $f$ 含有负幂项，并不属于 $k[[t]]$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答**　由定义 6.9，闭球的条件是 $\nu(x-a)\ge N$，开球的条件是 $\nu(x-a)>N$。因为赋值只取整数及 $+\infty$，后一个条件等价于 $\nu(x-a)\ge N+1$。对任意整数 $M$，$\nu(x-a)\ge M$ 表示 $x-a$ 在低于 $M$ 的所有位置上都为零；按定义 6.1，乘以 $t^{-M}$ 就得到一个形式幂级数，反过来也成立。所以闭球为 $a+t^Nk[[t]]$，开球为 $a+t^{N+1}k[[t]]$。例如 $a+t^N$ 在闭球内但不在开球内。
+
+记 $R=\rho^N$。若 $d_\rho(a,b)\le R$，则对闭球内任意 $x$，命题 6.10 给出
+$$
+d_\rho(x,b)\le\max\{d_\rho(x,a),d_\rho(a,b)\}\le R.
+$$
+所以以 $a$ 为中心的闭球包含于以 $b$ 为中心的闭球。交换 $a,b$ 得到反向包含，故两球相同。若 $d_\rho(a,b)>R$ 而两个闭球有公共点 $x$，则同一不等式给出 $d_\rho(a,b)\le\max\{d_\rho(a,x),d_\rho(x,b)\}\le R$，矛盾。因此两球不相交。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答**　先在柯西条件中取 $\varepsilon=1$。存在正整数 $n_0$，使得对所有 $n\ge n_0$，$d_\rho(f_n,f_{n_0})<1$。由命题 6.10 取 $N=0$，这些级数的所有负指数系数都与 $f_{n_0}$ 的相同。给 $f_{n_0}$ 选一个不大于 $0$ 的指数下界 $L$，则对所有 $n\ge n_0$，$f_n$ 在指数 $i<L$ 上的系数都为零。这就是所需的共同下界。
+
+对任意整数 $N$，柯西条件还给出一个尾段，其中任意两个级数的距离小于 $\rho^N$。由命题 6.10，这个尾段中的所有级数在每个 $i<N$ 的位置上都彼此相同。特别地，取 $N=i+1$，第 $i$ 位系数最终不再变化。记其最终值为 $a_i$。由于 $i<L$ 时 $a_i=0$，定义 6.1 保证 $f=\sum_{i\ge L}a_it^i$ 属于 $k((t))$。
+
+给定 $\varepsilon>0$，取整数 $N$ 使 $\rho^N<\varepsilon$。在上面与 $N$ 对应的尾段中，每个 $i<N$ 的共同系数就是 $a_i$。因此同一个尾段内的每个 $f_n$ 都与 $f$ 在所有 $i<N$ 的位置上一致。命题 6.10 给出 $d_\rho(f_n,f)\le\rho^N<\varepsilon$，这就证明了收敛。
+
+仅有逐系数的最终稳定还不够。例如令 $f_n=\sum_{j=1}^n t^{-j}$。每个负指数位置的系数最终都是 $1$，其余位置始终为零。若序列收敛到某个 $f\in k((t))$，对每个整数 $i$，命题 6.10 取 $N=i+1$ 就迫使 $[t^i]f$ 等于该位的最终值。这样 $f$ 的每个负指数位置都非零，没有指数下界，与定义 6.1 矛盾。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 若 $m>n$，则
+$$
+x_m-x_n=\sum_{j=n}^{m-1}t^{2j}.
+$$
+最低非零指数是 $2n$，故由定义 7.1，$d(x_m,x_n)=2^{-2n}$。令
+$$
+x=t^{-3}+\sum_{j=0}^{\infty}t^{2j}.
+$$
+它的指数有下界 $-3$，所以属于 $k((t))$。差 $x-x_n=\sum_{j=n}^{\infty}t^{2j}$ 的最低非零指数仍为 $2n$，故 $d(x_n,x)=2^{-2n}\to0$。按定义 7.4，$x$ 就是所求极限。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 若 $(x_n)$ 是 Cauchy 序列，由定理 7.5，它收敛于某个 $x\in k((t))$。若 $x\ne0$，取 $r=v(x)$ 和 $a=[t^r]x\ne0$。收敛性保证从某项起 $d(x_n,x)<2^{-(r+1)}$。由引理 7.2 取门槛 $r+1$，这些 $x_n$ 的 $t^r$ 系数都是 $a$。由于每一项至多有一个非零系数，从这时起必有 $x_n=at^r$。若 $x=0$，则对任意整数 $R$，从某项起 $d(x_n,0)<2^{-R}$，由引理 7.2 得 $v(x_n)\ge R$。每个非零项的赋值就是它的指数，故满足第二种情形。
+
+反过来，最终恒定的序列从恒定处起两两距离为零，所以是 Cauchy 序列。若是第二种情形，给定 $\varepsilon>0$，取 $R$ 使 $2^{-R}<\varepsilon$。从某项起，非零项的指数至少为 $R$，零项的距离本来就是零，故所有这些项都满足 $d(x_n,0)\le2^{-R}$。由式 (7.1)，这段尾部内任意两项的距离也至多为 $2^{-R}<\varepsilon$，所以序列是 Cauchy 序列。
+
+对于 $x_n=t^{-n}$，每个固定指数至多在一项中出现，因此相应系数最终为零。但 $d(x_n,0)=2^n$，不趋于零。事实上，指数 $-n$ 也不满足第二种情形，且序列不最终恒定，所以它不是 Cauchy 序列。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 固定 $R\in\mathbb Z$。若 $d(f,g)<2^{-R}$，则由引理 7.2，$f$ 和 $g$ 在所有 $j<R$ 处的系数相同。属于 $B_R$ 恰好表示这些系数全为零，所以此时 $f\in B_R$ 当且仅当 $g\in B_R$。因此以任一点为中心、半径为 $2^{-R}$ 的开球，要么全在 $B_R$ 内，要么全在它的补集内，取决于球心在哪一边。这证明了 $B_R$ 和它的补集都是开集，即 $B_R$ 既开又闭。
+
+$B_R$ 中的 Cauchy 序列在限制距离和原距离下满足同一条件。定理 7.5 于是给出它在 $k((t))$ 中的极限。若极限不在 $B_R$ 中，以它为中心、半径为 $2^{-R}$ 的开球就与 $B_R$ 不交，这与序列最终进入该球矛盾。故极限在 $B_R$ 中，$B_R$ 完备。
+
+取 $R=0$，有 $B_0=k[[t]]$。这是包含 $k[t]$ 的闭集，所以 $k[t]$ 的闭包包含在 $k[[t]]$ 中。反过来，由命题 7.9，对每个 $f\in k[[t]]$，其截断多项式 $P_N(f)$ 任意接近 $f$，故 $f$ 属于该闭包。因此 $k[t]$ 在 $k((t))$ 中的闭包恰为 $k[[t]]$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 固定 $N$，对 $M-N$ 归纳。当 $M=N+1$ 时，$s_M-s_N=u_M$，所求不等式是等式。若 $M>N+1$，由式 (7.1) 和归纳假设，
+$$
+\begin{aligned}
+d(s_M,s_N)
+&\le \max\{d(s_M,s_{M-1}),d(s_{M-1},s_N)\}\\
+&\le \max\left\{d(u_M,0),\max_{N<j\le M-1}d(u_j,0)\right\}\\
+&=\max_{N<j\le M}d(u_j,0).
+\end{aligned}
+$$
+其中 $d(s_M,s_{M-1})=d(u_M,0)$ 来自定义 7.1。
+
+若 $d(u_n,0)\to0$，给定 $\varepsilon>0$，选 $N_0$ 使每个 $j>N_0$ 都有 $d(u_j,0)<\varepsilon$。上式给出任意 $M>N\ge N_0$ 时 $d(s_M,s_N)<\varepsilon$；指标相同或次序反过来时，利用距离为零或对称性即可。因此部分和是 Cauchy 序列，由定理 7.5 收敛。反之，若 $s_N\to s$，则式 (7.1) 给出
+$$
+d(u_n,0)=d(s_n,s_{n-1})
+\le\max\{d(s_n,s),d(s_{n-1},s)\}\longrightarrow0.
+$$
+
+对于任意固定的 $j$，由 $d(u_n,0)\to0$ 和引理 7.2（取门槛 $j+1$），从某项起都有 $[t^j]u_n=0$。所以 $[t^j]s_N$ 最终等于有限个非零的 $[t^j]u_n$ 之和；若没有非零项，该和为零。再由 $s_N\to s$ 和同一个引理，$[t^j]s_N$ 最终等于 $[t^j]s$。这就得到极限的系数。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 若 $M>N\ge1$，则
+$$
+p_M-p_N=\sum_{h=N}^{M-1}(p_{h+1}-p_h)\in t^Nk[t],
+$$
+因为每个加数都是 $t^h$ 的多项式倍数，而 $h\ge N$。因此该差在所有 $j<N$ 处的系数为零，由引理 7.2 得 $d(p_M,p_N)\le2^{-N}$。给定 $\varepsilon>0$，选 $N_0$ 使 $2^{-N_0}<\varepsilon$，那么 $M>N\ge N_0$ 时距离小于 $\varepsilon$；再用对称性和对角线上的零距离，得到 $(p_N)$ 是 Cauchy 序列。由定理 7.5，它在 $k((t))$ 中有极限 $f$。对足够大的 $M$，有 $d(f,p_M)<1$。由引理 7.2 取门槛 $0$，$f$ 的所有负指数系数都和 $p_M$ 一样为零，所以 $f\in k[[t]]$。
+
+固定 $N\ge1$，取充分大的 $M>N$，使 $d(f,p_M)\le2^{-N}$。用式 (7.1) 得
+$$
+d(f,p_N)\le\max\{d(f,p_M),d(p_M,p_N)\}\le2^{-N}.
+$$
+由命题 7.9，$P_N(f)=P_N(p_N)=p_N$，最后一个等号使用了 $p_N$ 只含指数小于 $N$ 的项。若 $g\in k[[t]]$ 也有相同的各次截断，则由命题 7.9，对每个 $N\ge1$ 都有 $d(f,g)\le2^{-N}$。故 $d(f,g)=0$，即 $f=g$。
+
+最后，若 $p_N=P_N(f)$，由定义 7.8，
+$$
+p_{N+1}-p_N=([t^N]f)t^N\in t^Nk[t],
+$$
+所以相容条件确实是必要的。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解**
+
+$\det A=2\cdot1-1\cdot1=1$。代入 $z=-1+2i$，得到
+$$
+Az=\frac{2(-1+2i)+1}{(-1+2i)+1}
+=\frac{-1+4i}{2i}
+=2+\frac i2.
+$$
+独立地，用命题 8.2，分母的模平方为 $|z+1|^2=|2i|^2=4$，所以 $\operatorname{Im}(Az)=2/4=1/2$，与直接计算一致。对实数 $t$，分母 $t+1$ 恰在 $t=-1$ 时为零；$A$ 的原分式在该点没有定义。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解**
+
+按例题 8.7 中的矩阵相乘，得到
+$$
+U=\begin{pmatrix}0&-1\\1&1\end{pmatrix},\qquad
+U^2=\begin{pmatrix}-1&-1\\1&0\end{pmatrix},\qquad
+U^3=\begin{pmatrix}-1&0\\0&-1\end{pmatrix}=-I.
+$$
+由命题 8.5，复合 $m$ 次对应矩阵 $U^m$。由命题 8.6，$U^3$ 给出恒等映射，而 $U,U^2$ 都不等于 $I$ 或 $-I$，所以它们的映射都不是恒等映射。
+
+对 $z\in\mathbb H$，有 $Uz=-1/(z+1)$，且 $z+1\ne0$。因此 $Uz=z$ 等价于 $z^2+z+1=0$。两个根是
+$$
+\frac{-1+i\sqrt3}{2},\qquad \frac{-1-i\sqrt3}{2}.
+$$
+只有第一个根属于 $\mathbb H$，所以它是唯一的不动点。复合三次才得到整个上半平面上的恒等映射，并不妨碍这个点在一次变换后就回到自身。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解**
+
+先设 $g=\begin{pmatrix}a&b\\0&d\end{pmatrix}$，其中 $d>0$。行列式条件给出 $a=1/d$，于是
+$$
+gi=\frac{ai+b}{d}=\frac{b}{d}+\frac{i}{d^2}.
+$$
+要使它等于 $u+iv$，必须有 $b/d=u$ 和 $1/d^2=v$。由于 $v>0$ 且 $d>0$，这唯一确定了
+$$
+g_w=\begin{pmatrix}
+\sqrt v & u/\sqrt v\\
+0 & 1/\sqrt v
+\end{pmatrix}.
+$$
+该矩阵行列式为 $1$，代入得到 $g_w i=u+iv$，所以这样的矩阵确实存在。
+
+去掉对第二行的限制后，由命题 8.5，$gi=w$ 当且仅当 $(g_w^{-1}g)i=i$。设 $B=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in\mathrm{SL}_2(\mathbb R)$。由命题 8.2，$ci+d\ne0$，所以 $Bi=i$ 等价于
+$$
+ai+b=i(ci+d)=-c+di.
+$$
+比较实部和虚部得 $b=-c$、$a=d$。行列式条件随即变成 $a^2+c^2=1$。反过来，满足这些条件的矩阵行列式为 $1$，且上式成立，因而固定 $i$。综上，所有把 $i$ 送到 $w$ 的矩阵恰为
+$$
+g=g_w\begin{pmatrix}p&-q\\q&p\end{pmatrix},
+\qquad p,q\in\mathbb R,\quad p^2+q^2=1.
+$$
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解**
+
+写 $\gamma=\begin{pmatrix}a&b\\c&d\end{pmatrix}$。命题 8.2 给出
+$$
+\operatorname{Im}(\gamma z)=\frac{y}{(cx+d)^2+c^2y^2}.
+$$
+若 $c\ne0$，因 $c$ 是整数而有 $c^2\ge1$，故 $\operatorname{Im}(\gamma z)\le1/y<1$。所以在 $y>1$ 且 $\operatorname{Im}(\gamma z)>1$ 的条件下，必有 $c=0$。此时 $ad=1$，而 $a,d$ 为整数，故 $a=d=\varepsilon$，其中 $\varepsilon\in\{1,-1\}$。取 $n=\varepsilon b$，便有 $\gamma=\varepsilon\begin{pmatrix}1&n\\0&1\end{pmatrix}$。
+
+反过来，任一这种矩阵的分式都是 $z+n$，虚部仍是 $y>1$。这证明了等价关系。若两处都允许取等号，例题 8.7 的 $S$ 和点 $z=i$ 给出反例：两边的虚部都等于 $1$，因为 $Si=i$，但 $S$ 的左下角为 $1$，不是所列的矩阵。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解**
+
+先取 $\gamma=-I$。由命题 8.6，它固定 $\mathbb H$ 中的所有点，且它的第二行为 $(0,-1)$。所以式 (8.3) 对每个 $z\in\mathbb H$ 都给出
+$$
+f(z)=(-1)^k f(z).
+$$
+当 $k$ 为奇数时，右边是 $-f(z)$，故每个 $f(z)$ 都等于零。
+
+再取 $\gamma=S$ 并代入 $z=i$。由例题 8.7，$Si=i$，而 $S$ 的第二行为 $(1,0)$，所以
+$$
+f(i)=i^k f(i).
+$$
+若 $k\equiv2\pmod4$，由 $i^4=1$ 得 $i^k=-1$，故 $f(i)=0$。这里 $S$ 在 $\mathbb H$ 中只固定 $i$，所以这一步直接限制的是 $f(i)$；第一步中的 $-I$ 则在每一点都给出对同一个函数值的限制。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1　解答。** 连用两次 $f(z+1)=-f(z)$，得 $f(z+2)=f(z)$。令 $h(\zeta)=f(2\zeta)$，则 $h$ 在 $\mathbb H$ 上全纯且有周期 $1$。由命题 9.3，存在唯一全纯函数 $U:D_1^\ast\to\mathbb C$，使 $h(\zeta)=U(e^{2\pi i\zeta})$。令 $\zeta=z/2$，得到 $f(z)=U(u(z))$。又因为 $u(z+1)=-u(z)$，
+$$
+U(-u(z))=f(z+1)=-f(z)=-U(u(z)).
+$$
+$u$ 满射到 $D_1^\ast$，所以 $U$ 是奇函数。若 $f$ 也能通过 $q$ 下降，则 $q(z+1)=q(z)$ 会给出 $f(z+1)=f(z)$。这和反号条件合起来只能给出 $f=0$；零函数确实可以下降。
+
+在附加的有界条件下，若 $\Re\zeta\in[0,1]$ 且 $\Im\zeta>Y_0/2$，则 $|h(\zeta)|\le C$。对 $h$ 使用命题 9.6，得到 $U$ 在圆心的全纯延拓。奇性由连续性延续到圆心。比较 $U(-w)=-U(w)$ 两边的泰勒系数，每个偶数次系数（包括常数项）都为零。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2　解答。** 两个全纯函数的乘积全纯。对每个 $\gamma\in\Gamma$ 和 $z\in\mathbb H$，将两条变换律相乘得
+$$
+(fg)(\gamma z)=j(\gamma,z)^{k+\ell}(fg)(z).
+$$
+设 $F,G$ 分别为 $f,g$ 在 $q$ 坐标下的全纯延拓。由命题 9.3 的唯一下降，$fg$ 的下降函数在穿孔圆盘上等于 $FG$；后者已经在整个圆盘上全纯。因此 $fg$ 满足定义 9.8 的两项条件。
+
+把 $F(w)$ 写成 $w^r A(w)$，把 $G(w)$ 写成 $w^s B(w)$，其中 $A(0)=a_r\ne0$、$B(0)=b_s\ne0$。于是
+$$
+F(w)G(w)=w^{r+s}A(w)B(w),\qquad A(0)B(0)=a_r b_s\ne0.
+$$
+所以乘积的首个非零项为 $a_r b_s q^{r+s}$，特别地，乘积不恒为零。按定义 9.8，它是尖点形式当且仅当 $r+s>0$。由于 $r,s$ 都是非负整数，这恰好等价于至少一个因子是尖点形式。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3　解答。** 令 $M=\lfloor\sigma\rfloor$。先设条件 1 成立。对任意整数 $m>M$，有 $m>\sigma$；用命题 9.6 证明中的系数积分式，对 $y>Y_0$ 得
+$$
+|a_{-m}|
+\le\int_0^1 |f(x+iy)|e^{-2\pi m y}\,dx
+\le C e^{-2\pi(m-\sigma)y}.
+$$
+令 $y\to+\infty$，得 $a_{-m}=0$。因此 $w^M F(w)$ 的 Laurent 展开没有负幂，剩下的幂级数给出圆心处的全纯延拓。
+
+反过来，若 $H(w)=w^M F(w)$ 能在圆心全纯延拓，连续性保证 $H$ 在某个小圆盘内有界，设界为 $C$。取 $Y_0>0$ 充分大，使 $q(x+iy)$ 在 $y>Y_0$ 时落在这个小圆盘内。于是
+$$
+|f(x+iy)|\le C|q(x+iy)|^{-M}
+=C e^{2\pi M y}\le C e^{2\pi\sigma y}.
+$$
+最后，若 $\sigma\ge1$，取 $f(z)=q(z)^{-M}$。它全纯且有周期 $1$，满足条件 1，而 $F(w)=w^{-M}$ 在圆心恰有 $M$ 阶极点，因为乘上 $w^M$ 后得到非零常数。故阶数上界不能降低。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4　解答。** 先设 $\gamma\in\Gamma$ 固定 $z_0\in\mathbb H$，令 $m$ 为 $f$ 在 $z_0$ 的零点阶数。由《复分析》第五章的零点分解与恒等定理，$f$ 不恒为零保证这个阶数有限，可在 $z_0$ 附近写成 $f(z)=(z-z_0)^m g(z)$，其中 $g(z_0)\ne0$。代入定义 9.2 的变换律，对靠近 $z_0$ 的 $z\ne z_0$ 除以 $(z-z_0)^m$，得
+$$
+\left(\frac{\gamma z-z_0}{z-z_0}\right)^m g(\gamma z)
+=j(\gamma,z)^k g(z).
+$$
+令 $z\to z_0$ 并约去 $g(z_0)$，得到 $\gamma'(z_0)^m=j(\gamma,z_0)^k$。直接对分式求导，利用 $ad-bc=1$，有 $\gamma'(z_0)=j(\gamma,z_0)^{-2}$，所以
+$$
+j(\gamma,z_0)^{k+2m}=1.
+$$
+
+沿用[第八章](08_upper_half_plane_and_fractional_transformations.md)例题 8.7 与练习 8.2 的两个不动点。对于 $S$，有 $Si=i$，且 $j(S,i)=i$，其乘法阶为 $4$。故 $4$ 整除 $k+2m_i$，即 $m_i\equiv-k/2\pmod 2$。当 $k\equiv2\pmod4$ 时，$m_i$ 必为正奇数，故 $f(i)=0$。
+
+对于 $ST=\begin{pmatrix}0&-1\\1&1\end{pmatrix}$，由 $\rho^2+\rho+1=0$ 得 $-1/(\rho+1)=\rho$。因子 $j(ST,\rho)=\rho+1=e^{\pi i/3}$ 的乘法阶为 $6$。故 $6$ 整除 $k+2m_\rho$，即 $m_\rho\equiv-k/2\pmod3$。当 $k\not\equiv0\pmod6$ 时，这个余数不为零，故 $f(\rho)=0$。余数为零时，相应的同余条件允许阶数为零，并不要求该点一定不消失。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5　解答。** 若 $m\ne0$，则 $mz+n$ 的虚部为 $m\Im z\ne0$；若 $m=0$，则 $n\ne0$。所以每一项都在 $\mathbb H$ 上全纯。
+
+设 $K\subset\mathbb H$ 为非空紧集。取 $\eta>0$ 和 $L\ge0$，使 $z=x+iy\in K$ 时 $y\ge\eta$、$|x|\le L$。由 $n=(mx+n)-mx$ 可得
+$$
+m^2+n^2\le (1+2L^2)m^2+2(mx+n)^2
+\le B\bigl((my)^2+(mx+n)^2\bigr)=B|mz+n|^2,
+$$
+其中 $B=\max\{2,(1+2L^2)/\eta^2\}$。因此各项的绝对值不超过 $B^2/(m^2+n^2)^2$。对正整数 $N$，满足 $\max(|m|,|n|)=N$ 的整点有 $(2N+1)^2-(2N-1)^2=8N$ 个，且各点满足 $m^2+n^2\ge N^2$。按层求和，控制尾项的是收敛级数 $8B^2\sum_{N\ge1}N^{-3}$ 的尾和。这就证明绝对收敛和在 $K$ 上的一致收敛。在 $\mathbb H$ 中任取一个闭圆盘。对级数的有限部分和用 Cauchy 积分公式，再利用圆周上的一致收敛取极限，内点的极限仍由圆周的 Cauchy 积分表示；在小于圆盘半径处可将 Cauchy 核展开成收敛幂级数（《复分析》第四章定理 4.3 的证明）。所以 $G_4$ 在 $\mathbb H$ 上全纯。
+
+再取 $\gamma=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in\Gamma$。因为
+$$
+m(\gamma z)+n=\frac{(ma+nc)z+(mb+nd)}{j(\gamma,z)},
+$$
+将 $G_4(\gamma z)$ 的每一项提出因子 $j(\gamma,z)^4$ 后，只是把指标 $(m,n)$ 换成 $(ma+nc,mb+nd)$。$\gamma$ 的逆仍是整数矩阵，所以这是非零整数对的双射。绝对收敛允许这样重排，得到 $G_4(\gamma z)=j(\gamma,z)^4G_4(z)$。
+
+特别地，取 $\gamma=T$ 可知 $G_4$ 有周期 $1$。上面的估计在 $|x|\le1/2$、$y\ge1$ 时可统一取 $L=1/2$、$\eta=1$，所以级数的和在这个区域上有界。由周期性，$x\in[0,1]$、$y\ge1$ 时也有同一界。命题 9.6 因此给出在尖点处的全纯延拓。结合变换律，$G_4$ 是权 $4$ 模形式。
+
+最后，在 $z=iy$ 上让 $y\to+\infty$。$m\ne0$ 的项逐项趋于零，$m=0$ 的项为 $n^{-4}$。当 $y\ge1$ 时，$|miy+n|^2\ge m^2+n^2$，故截去 $\max(|m|,|n|)>N$ 的尾和，误差统一不超过 $8\sum_{j>N}j^{-3}$。于是可以先对有限和取极限，再让 $N\to\infty$。由命题 9.6，这个极限就是常数项：
+$$
+a_0=\lim_{y\to+\infty}G_4(iy)=\sum_{n\ne0}n^{-4}
+=2\sum_{n=1}^\infty n^{-4}>0.
+$$
+这个绝对收敛的和也可用 Parseval 恒等式（《Fourier 分析与调和分析》第三章，定理 3.7）求值。令 $g(x)=x^2$（$-\pi\le x\le\pi$）并周期延拓，两端同值使延拓连续。直接积分给出 $\widehat g(0)=\pi^2/3$；对 $n\ne0$，用偶性并在 $\int_0^\pi x^2\cos(nx)\,dx$ 中两次分部积分，得 $\widehat g(n)=2(-1)^n/n^2$。因此
+$$
+\frac{\pi^4}{5}=\frac1{2\pi}\int_{-\pi}^{\pi} x^4\,dx
+=\frac{\pi^4}{9}+8\sum_{n=1}^\infty n^{-4}.
+$$
+故 $a_0=\pi^4/45$，特别地，$G_4$ 既非零也不是尖点形式。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 题解。** 第一圈的四个轴上点为 $1,-1,i,-i$，每个点的四次幂倒数都是 $1$。另外四个点为 $\pm1\pm i$，每个点的四次幂都是 $-4$，所以
+$$
+P_{4,1}(i)=4+4(-1/4)=3.
+$$
+在第 $r$ 圈上，$|mi+n|=\sqrt{m^2+n^2}\ge r$。用命题 10.2 中每圈有 $8r$ 项的计数，得到
+$$
+\begin{aligned}
+|G_4(i)-3|
+&\le 8\sum_{r=2}^\infty r^{-3}\\
+&\le 8\left(2^{-3}+\int_2^\infty t^{-3}\,dt\right)=2.
+\end{aligned}
+$$
+第二步保留了 $r=2$ 的项，再用递减函数的积分控制 $r\ge3$ 的项。因此 $|G_4(i)|\ge 3-2=1$，特别地不为零。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 题解。** 在任意非空紧集 $K\subset\mathbb H$ 上，取 $\eta=\min_{z\in K}\operatorname{Im}z>0$。由虚部估计 $|m|\eta\le|mz+n|$，有
+$$
+\left|\frac{-km}{(mz+n)^{k+1}}\right|
+\le \frac{k}{\eta}|mz+n|^{-k}.
+$$
+右侧先在 $K$ 上取上确界再求和，由命题 10.2 可知所得和有限。这就证明了所需的一致绝对收敛。
+
+为确认和式给出的确是导数，固定 $z_0\in\mathbb H$，取 $0<R<\operatorname{Im}z_0$。命题 10.4 的证明用 Cauchy 核给出了幂级数，第 $1$ 次项的系数就是导数。同样的系数公式也适用于有限和 $P_{k,N}$。利用命题 10.2 在圆周上的一致收敛，有
+$$
+\begin{aligned}
+P_{k,N}'(z_0)
+&=\frac{1}{2\pi i}\int_{|\xi-z_0|=R}
+       \frac{P_{k,N}(\xi)}{(\xi-z_0)^2}\,d\xi\\
+&\longrightarrow
+\frac{1}{2\pi i}\int_{|\xi-z_0|=R}
+       \frac{G_k(\xi)}{(\xi-z_0)^2}\,d\xi
+=G_k'(z_0).
+\end{aligned}
+$$
+另一方面，对有限和直接求导，$P_{k,N}'(z_0)$ 就是题给右侧在 $1\le r(m,n)\le N$ 上的部分和。取极限即得等式。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 题解。** 取 $\gamma=\begin{pmatrix}0&-1\\1&1\end{pmatrix}$。它的行列式是 $1$，且它不同于 $\pm I$。由 $\rho^2+\rho+1=0$ 以及 $\rho+1\ne0$，得到
+$$
+\gamma\rho=-\frac1{\rho+1}=\rho.
+$$
+命题 10.7 给出 $G_k(\rho)=(\rho+1)^kG_k(\rho)$。因为 $\rho+1=\frac12+\frac{\sqrt3}{2}i=e^{\pi i/3}$ 的乘法阶为 $6$，当 $6\nmid k$ 时，乘子不为 $1$，只能有 $G_k(\rho)=0$。当 $6\mid k$ 时，等式变成 $G_k(\rho)=G_k(\rho)$，不再强制它为零。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 题解。** 在格子 $\Lambda_z$ 中，第一个条件 $m$ 为偶数给出子格子 $\Lambda_{2z}$；第二个条件 $n$ 为偶数给出 $2\Lambda_{z/2}$。第三个条件等价于 $n=m+2b$，其中 $b\in\mathbb Z$，于是
+$$
+mz+n=m(z+1)+2b,
+$$
+给出的子格子是 $2\Lambda_{(z+1)/2}$。这三个子格子的格点和由命题 10.6 的缩放公式给出，恰好分别是题目左侧的三项。
+
+在 $(m,n)$ 都为偶数时，三个条件都成立。其余三种奇偶组合中，恰好只有一个条件成立：一奇一偶时只有相应的偶数条件成立，两者都奇时只有同余条件成立。因此三项相加，相当于每个非零格点先算一次，再把 $2\Lambda_z$ 中的非零格点各多算两次。由命题 10.6，各格点和绝对收敛，这样按格点计数不会改变求和。故左侧为
+$$
+\mathcal G_k(\Lambda_z)+2\mathcal G_k(2\Lambda_z)
+=G_k(z)+2\cdot 2^{-k}G_k(z),
+$$
+即所求右侧。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 题解。** 对 $y>0$，例题 10.8 的反演等式给出
+$$
+(iy)^kG_k(iy)=G_k(i/y).
+$$
+当 $y\downarrow0$ 时，$i/y$ 的虚部趋于无穷，由命题 10.9，右侧趋于 $L_k$。
+
+对固定的 $N$，在 $(iy)^kP_{k,N}(iy)$ 中，若 $n\ne0$，则分母 $(miy+n)^k$ 趋于非零数 $n^k$，乘有 $(iy)^k$ 的这一项趋于零；若 $n=0$，则 $m\ne0$，对应项恰为 $m^{-k}$。由于方框内只有有限项，且 $k$ 为偶数，
+$$
+\lim_{y\downarrow0}(iy)^kP_{k,N}(iy)=2\sum_{m=1}^N m^{-k}.
+$$
+两式相减得到
+$$
+\lim_{y\downarrow0}(iy)^k\bigl(G_k(iy)-P_{k,N}(iy)\bigr)
+=2\sum_{m>N}m^{-k}>0.
+$$
+记这个正极限为 $c_N$。当 $y$ 充分小时，误差的模至少为 $c_N/(2y^k)$，因而在 $\mathbb H$ 上无界。命题 10.2 已给出逐点极限 $G_k$；但对每个 $N$，全域上的误差连有限上界都没有，所以不可能在全域一致收敛。
+
+</div>

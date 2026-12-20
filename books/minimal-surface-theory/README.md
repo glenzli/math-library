@@ -10,6 +10,7 @@
 2. [面积驻点何时真的稳定](02_minimal_surface_second_variation.md)
 3. [两只同轴圆环之间何时能架起悬链面](03_catenoid_neck_boundary.md)
 4. [一张参数网格怎样同时告诉我们长度和面积](04_metric_area_enneper_disk.md)
+5. [极小图像的校准](05_minimal_graph_calibration.md)
 
 [习题解答](SOLUTIONS.md)
 

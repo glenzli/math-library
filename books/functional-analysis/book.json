@@ -54,6 +54,11 @@
       "title": "第八章　开映射定理与有界逆"
     },
     {
+      "id": "closed-graph-theorem",
+      "file": "09_closed_graph_theorem.md",
+      "title": "第九章　闭图像定理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -34,6 +34,11 @@
       "title": "第四章　噪声预算给定时，怎样选一把软的滤波尺"
     },
     {
+      "id": "inverse-regularization-bias-variance",
+      "file": "05_inverse_regularization_bias_variance.md",
+      "title": "第五章　正则化的偏差与方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

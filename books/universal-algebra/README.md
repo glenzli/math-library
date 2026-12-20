@@ -9,6 +9,7 @@
 1. [运算签名、子代数与同态](01_signatures_and_homomorphisms.md)
 2. [同余关系与商代数](02_congruences_and_quotients.md)
 3. [积代数与次直嵌入](03_products_and_subdirect_embeddings.md)
+4. [项代数、赋值和自由性质](04_free_term_algebras.md)
 
 [习题解答](SOLUTIONS.md)
 

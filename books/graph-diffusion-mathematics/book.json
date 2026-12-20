@@ -39,6 +39,11 @@
       "title": "第五章　来回走一趟的平均步数为何由有效电阻决定"
     },
     {
+      "id": "graph-heat-maximum-principle",
+      "file": "06_graph_heat_maximum_principle.md",
+      "title": "第六章　图热方程的最大值原理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

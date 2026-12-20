@@ -8,6 +8,7 @@
 
 1. [线性规划的可行域与对偶界](01_linear_programs_and_feasible_polyhedra.md)
 2. [顶点、活跃约束与线性目标](02_vertices_and_active_constraints.md)
+3. [线性规划对偶与互补松弛](03_linear_programming_duality_small_dimensions.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -29,6 +29,11 @@
       "title": "第三章　矩阵状态映射为何也能反过来作用于观测量"
     },
     {
+      "id": "matrix-conditional-expectation",
+      "file": "04_matrix_conditional_expectation.md",
+      "title": "第四章　矩阵代数中的条件期望"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1,5 +1,28 @@
 import { focusSurvey, focalSurface, response } from "./model.js";
 import { control, curve, grid, number } from "../common/lesson-view.js";
+
+function fieldDiagram(model) {
+  const marks = model.locations.map(({ x, y, trueFoci }, i) => {
+    const dx = 360 + 263 * x;
+    const dy = 147 + 58 * y;
+    const defocus = model.p.focus - (trueFoci[0] + trueFoci[1]) / 2;
+    const color = defocus < 0 ? "#40879a" : defocus > 0 ? "#a16837" : "#747679";
+    const value = defocus > 0 ? "+" + number(defocus, 0) : number(defocus, 0);
+    const name = ["中心", "左上", "右上", "左下", "右下"][i];
+    return `<g transform="translate(${dx} ${dy})" text-anchor="middle">
+      <rect x="-63" y="-24" width="126" height="48" rx="6" fill="${color}" fill-opacity=".12" stroke="${color}"/>
+      <text y="-4" fill="currentColor" style="font:14px sans-serif">${name}</text>
+      <text y="15" fill="currentColor" style="font:bold 16px sans-serif">${value} μm</text>
+    </g>`;
+  }).join("");
+  return `<svg class="drawing" viewBox="0 0 720 253" role="img" aria-label="中心与四角的传感器位置减去两方向平均焦面">
+    <text x="34" y="28" fill="currentColor" style="font:bold 16px sans-serif">传感器位置 − 平均焦面</text>
+    <rect x="34" y="62" width="652" height="171" rx="6" fill="none" stroke="currentColor" opacity=".25"/>
+    <path d="M97 147H623M360 89V205" fill="none" stroke="currentColor" opacity=".18" stroke-dasharray="4 4"/>
+    ${marks}
+  </svg>`;
+}
+
 export const spec = {
   title: "传感器曲率与对焦包围",
   alt: "互动示意：两方向焦面、传感器曲率和四角对焦包围",
@@ -94,7 +117,7 @@ export const spec = {
     startOnFirstPlay: true,
     durationMs: 12000,
   },
-  evaluate(s) {
+  evaluate(s, { showField = true } = {}) {
     const m = focusSurvey(s),
       corner = m.locations[4],
       curves = [
@@ -108,6 +131,7 @@ export const spec = {
         ),
       ];
     return {
+      ...(showField ? { figure: fieldDiagram(m), figureHeight: 270 } : {}),
       panels: [
         {
           title: "沿右下对角线的表面坐标",

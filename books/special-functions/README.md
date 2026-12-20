@@ -9,6 +9,8 @@
 1. [Gamma 函数与阶乘的积分延拓](01_gamma_function_and_factorials.md)
 2. [Beta 积分与参数关系](02_beta_integrals_and_symmetry.md)
 3. [由对数凸性夹逼 Gamma 比值](03_gamma_asymptotic_ratios_by_convexity.md)
+4. [Bessel 方程与正则级数](04_bessel_equation_regular_series.md)
+5. [Legendre 多项式的 Rodrigues 公式](05_legendre_orthogonality.md)
 
 [习题解答](SOLUTIONS.md)
 

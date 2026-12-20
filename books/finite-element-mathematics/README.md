@@ -11,6 +11,7 @@
 3. [能量误差和平均平方误差为何有两种量级](03_duality_fem_error.md)
 4. [网格缩一半，显式扩散时间步该缩多少](04_courant_element_diffusion.md)
 5. [隐式扩散为什么大步也不会算出负温度](05_backward_euler_lumped_positivity.md)
+6. [一维有限元残差指示量](06_fem_poisson_indicator_1d.md)
 
 [习题解答](SOLUTIONS.md)
 

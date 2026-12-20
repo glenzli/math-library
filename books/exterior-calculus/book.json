@@ -29,6 +29,16 @@
       "title": "第三章　把曲线换个参数为什么不改积分"
     },
     {
+      "id": "integrals-forms-on-annulus",
+      "file": "04_integrals_forms_on_annulus.md",
+      "title": "第四章　闭一形式绕孔一圈会怎样"
+    },
+    {
+      "id": "stokes-on-planar-triangles",
+      "file": "05_stokes_on_planar_triangles.md",
+      "title": "第五章　三角形上的 Stokes 公式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

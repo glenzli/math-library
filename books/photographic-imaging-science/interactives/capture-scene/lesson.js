@@ -1,16 +1,25 @@
 import { captureScene, WIDTH, HEIGHT, probePixel } from "./model.js";
 import { control, number } from "../common/lesson-view.js";
 import { scenePanels } from "./figures.js";
+import { windowSamples } from "./scene.js";
+import { grayCode } from "./raster.js";
 let key, cached;
-const stages = ["场景", "RAW", "记录编码", "当前监看", "降低监看与真值对照"];
+const windowShowcase = {
+  exposure: 0,
+  eiStops: 0,
+  metered: 0,
+  record: 0,
+  bits: 10,
+  monitor: -1.5,
+};
 export const spec = {
   title: "捕获、记录与监看中的白点",
   alt: "互动示意：同一合成场景的捕获、记录、监看与未裁切真值对照",
   intro:
-    "窗外的枝叶和帘褶保留了细微的明暗差，杯沿高光更亮。把监看降三档，观察窗外细节能否重新显现，再与已知输入对照。",
+    "切换硬白点与连续肩部，比较枝叶和天空在屏幕上的灰阶。它们的 RAW 和 Log 录自同一次曝光。",
   staticCaption:
     "32000 e⁻满阱，14 bit RAW，10 bit教学Log；EI 800基准、曝光不变、硬白点监看。",
-  note: "固定288×192单色合成静物，各处EV由几何图案指定，相对基准1000 e⁻均值。复用EI监看链：先满阱裁切和14 bit RAW量化，再作可选的记录前数字增益、教学Log编码；该增益位于RAW量化之后。忽略噪声、暗电流与颜色。监看可用硬白点或C¹肩部，最后Gamma 2.2；场景EV图和Log码值图按显示指数1绘制。各图均以原始采样生成8 bit灰阶，读数保留显示量化前的线性值。真值图跳过捕获与记录的裁切、量化，采用与“降低三档”相同的监看映射。回放突出处理步骤。",
+  note: "288×192 单色合成场景。各处 EV 相对于 1000 e⁻，模型省略噪声与暗电流。满阱裁切和 14 bit RAW 量化在前，记录增益和教学 Log 编码在后。监看图先应用高光曲线，再用 Gamma 2.2 生成 8 bit 灰阶。图 5 和图 6 的探针读数采用显示量化前的线性值。",
   controls: [
     control("exposure", "实际曝光补偿", -2, 2, 0.5, 0, "档", 1),
     control("eiStops", "EI相对800", -2, 3, 1, 0, "档"),
@@ -44,7 +53,7 @@ export const spec = {
       ...control("bits", "教学Log位深", 8, 12, 1, 10, " bit"),
       numeric: { step: 1, unit: "bit" },
     },
-    control("monitor", "额外监看补偿", -4, 2, 0.5, 0, "档", 1),
+    control("monitor", "额外监看补偿", -4, 2, 0.5, windowShowcase.monitor, "档", 1),
     {
       ...control("mapping", "显示高光处理", 0, 1, 1, 0),
       options: [
@@ -75,25 +84,11 @@ export const spec = {
       hint: "只取32行像素中心，相邻位置相差3.125个百分点。",
       format: (v) => `${number(((v + 0.5) / 32) * 100, 0)}%`,
     },
-    {
-      ...control("progress", "高亮查看环节", 0, 4, 1, 4),
-      options: stages.map((label, value) => ({ value, label })),
-      discrete: true,
-      hint: "只切换处理环节的高亮；六幅图始终保留完整结果。",
-      format: (v) => stages[Math.min(4, Math.floor(v))],
-    },
   ],
   presets: [
     {
       label: "亮窗只在监看变白",
-      values: {
-        exposure: 0,
-        eiStops: 0,
-        metered: 0,
-        record: 0,
-        monitor: 0,
-        mapping: 0,
-      },
+      values: { ...windowShowcase, mapping: 0 },
     },
     {
       label: "亮窗在记录时合并",
@@ -102,6 +97,7 @@ export const spec = {
         eiStops: 3,
         metered: 0,
         record: 1,
+        bits: 10,
         monitor: -3,
         mapping: 0,
       },
@@ -113,30 +109,16 @@ export const spec = {
         eiStops: 0,
         metered: 0,
         record: 0,
+        bits: 10,
         monitor: -2,
         mapping: 0,
       },
     },
     {
       label: "用肩部保留层次",
-      values: {
-        exposure: 0,
-        eiStops: 0,
-        metered: 0,
-        record: 0,
-        monitor: 0,
-        mapping: 1,
-      },
+      values: { ...windowShowcase, mapping: 1 },
     },
   ],
-  replay: {
-    key: "progress",
-    start: 0,
-    end: 4,
-    startOnFirstPlay: true,
-    label: "查看处理顺序",
-    durationMs: 8000,
-  },
   evaluate(s) {
     const next = JSON.stringify([
       s.exposure,
@@ -157,6 +139,11 @@ export const spec = {
     return {
       ...scenePanels(m, s),
       stats: [
+        [
+          "图 4 的监看灰阶",
+          windowSamples.map(([x, y]) => grayCode(m.monitor[y * WIDTH + x])).join(" / "),
+          "枝叶 / 天空，8 bit",
+        ],
         [
           "探针场景 / 实际电子均值",
           `${number(r.ev, 2)} EV\n${number(r.mu, 1)} e⁻`,

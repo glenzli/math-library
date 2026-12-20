@@ -34,6 +34,11 @@
       "title": "第四章　平移连续性与近似恒等核"
     },
     {
+      "id": "fejer-sums-and-uniform-convergence",
+      "file": "05_fejer_sums_and_uniform_convergence.md",
+      "title": "第五章　Fejér 和与一致收敛"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

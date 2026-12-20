@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "empirical-processes",
+  "title": "经验过程",
+  "description": "经验过程的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-empirical-processes",
+      "file": "01_introduction_to_empirical_processes.md",
+      "title": "第一章　经验分布的联合波动与布朗桥协方差"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

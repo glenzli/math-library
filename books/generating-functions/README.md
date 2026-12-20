@@ -11,6 +11,7 @@
 3. [同一个圆形摆法为什么不能只除以座位数](03_cycle_index_counting.md)
 4. [一段循环文字为什么有自己的最短周期](04_primitive_word_mobius_inversion.md)
 5. [一堆互不相交的小结构，怎样在级数里合成整体](05_labelled_exponential_formula.md)
+6. [有标号循环与对数级数](06_labelled_cycles_logarithm.md)
 
 [习题解答](SOLUTIONS.md)
 

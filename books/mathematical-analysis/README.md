@@ -15,6 +15,10 @@
 7. [Taylor 公式与余项估计](07_taylor_formula_and_remainders.md)
 8. [数项级数与绝对收敛](08_series_and_absolute_convergence.md)
 9. [函数列与一致收敛](09_uniform_convergence_of_functions.md)
+10. [多元函数的微分与链式法则](10_multivariate_differentiability.md)
+11. [隐函数与正则等值线](11_implicit_functions_and_regular_level_sets.md)
+12. [逆函数定理与局部坐标](12_inverse_function_theorem.md)
+13. [一元积分换元与方向](13_change_of_variables_single_integral.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -27,9 +31,8 @@
 
 下一批章节依学科主线安排如下。
 
-1. 多元函数的微分与链式法则
-2. 导数、中值定理与 Taylor 展开
-3. Riemann 积分与微积分基本定理
-4. 函数项级数和一致收敛
-5. 多元微分与积分
-6. 续册：测度与积分、泛函分析、Fourier 分析
+1. 导数、中值定理与 Taylor 展开
+2. Riemann 积分与微积分基本定理
+3. 函数项级数和一致收敛
+4. 多元微分与积分
+5. 续册：测度与积分、泛函分析、Fourier 分析

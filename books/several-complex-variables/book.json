@@ -29,6 +29,16 @@
       "title": "第三章　Reinhardt 区域中的 Laurent 系数"
     },
     {
+      "id": "cauchy-estimates-on-polydiscs",
+      "file": "04_cauchy_estimates_on_polydiscs.md",
+      "title": "第四章　多圆盘上的 Cauchy 估计"
+    },
+    {
+      "id": "hartogs-figure-extension",
+      "file": "05_hartogs_figure_extension.md",
+      "title": "第五章　双圆盘上的 Hartogs 图形"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

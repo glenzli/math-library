@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "geometric-mechanics",
+  "title": "几何力学",
+  "description": "几何力学的中文教材，含证明、例题与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "introduction-to-geometric-mechanics",
+      "file": "01_introduction_to_geometric_mechanics.md",
+      "title": "第一章　自由刚体在自身坐标里的守恒量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -310,3 +310,83 @@ $$
 特别地，$R(w)=1/(w-a)^2$ 只在 $a$ 有二阶极点，只在 $\infty$ 有二阶零点（用 $s=1/w$ 得 $R=s^2/(1-as)^2$）。所以 $H$ 的极点恰是 $f(p)=a$ 的点，其阶为 $-2\operatorname{ord}_p(f-a)$；零点恰是 $f$ 的极点，其阶为 $-2\operatorname{ord}_p(f)>0$。这两类之外，$H$ 全纯且不为零。按定理 4.5，这两类的零阶、极阶总和各为 $2\deg F$，与 $\deg R=2$ 一致。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 约去公因子后，同一个亚纯函数写成
+$$
+f(z)=\frac{z-1}{3(z-4)}.
+$$
+由定义 5.1，$1$ 是一阶零点，$4$ 是一阶极点；其余有限点处分子与分母都不为零。由命题 5.2，分子与分母同为一次，所以无穷远处的阶为零，函数值为首项系数之比 $1/3$。因此
+$$
+\operatorname{div}(f)=[1]-[4].
+$$
+约分后的分母在 $-2$ 与 $1$ 处都非零，可以代入求值，得到
+$$
+f(-2)=\frac{-3}{3(-6)}=\frac16,\qquad f(1)=0,\qquad f(\infty)=\frac13.
+$$
+原式在 $-2$ 处分子、分母的阶完全抵消，在 $1$ 处则还剩一阶零点。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** $\deg D_k=1+k-2+1=k$，所以由定理 5.7，恰好在 $k=0$ 时 $D_k$ 是主除子。此时 $0$ 不在除子的支集里，即它的系数为零。所有实现 $D_0$ 的函数为
+$$
+f(z)=c\frac{z+1}{(z-1)^2},\qquad c\ne 0.
+$$
+未乘常数的分式在 $0$ 处取值为 $1$，所以 $f(0)=2$ 唯一确定 $c=2$。所求函数为 $2(z+1)/(z-1)^2$；按命题 5.2，它在 $\infty$ 处的阶确为 $2-1=1$。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 先设 $p=a$ 是非零有限点。在 $a$ 处取坐标 $z-a$，在 $T(a)=1/a$ 处取坐标 $\zeta-1/a$，其中 $\zeta$ 是目标的有限坐标。代入 $\zeta=T(z)$ 后，
+$$
+\frac{1}{z}-\frac{1}{a}=(z-a)\frac{-1}{az}.
+$$
+因子 $-1/(az)$ 在 $a$ 处全纯且非零。由定义 5.1 的局部分解，把目标坐标换成这个乘积，坐标的整数次幂只会多出一个全纯非零因子，所以阶不变。
+
+在 $p=0$ 处，源坐标是 $z$，目标点是 $\infty$，目标坐标 $1/\zeta$ 代入后正是 $z$。在 $p=\infty$ 处，源坐标是 $1/z$，目标点是 $0$，目标坐标 $\zeta$ 代入后正是 $1/z$。这两种情形的阶也不变，故所证等式对每个 $p$ 成立。
+
+由于 $T$ 交换 $0$ 与 $\infty$，并把 $1/2$ 映到 $2$，因此
+$$
+\operatorname{div}(f\circ T)=2[\infty]-[1/2]-[0].
+$$
+其他各点都被映到原除子系数为零的点，不会产生新项。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 在 $p$ 处取局部坐标 $t$。按定义 5.1，写 $f=t^m u$、$g=t^n v$，其中 $u,v$ 全纯且在 $0$ 处非零。不妨交换 $f,g$ 使 $m\le n$，则
+$$
+f+g=t^m\bigl(u+t^{n-m}v\bigr).
+$$
+括号里的函数全纯，又因 $f+g$ 不恒为零而不恒为零，所以它在原点的阶非负。这就给出 $\operatorname{ord}_p(f+g)\ge m$。若 $m<n$，括号在原点的值是 $u(0)\ne 0$，故阶恰为 $m$。
+
+对题给的 $f,g$，命题 5.2 给出 $\operatorname{ord}_\infty f=\operatorname{ord}_\infty g=-1$，而
+$$
+f(z)+g(z)=\frac{z^2-(z+1)(z-1)}{z-1}=\frac{1}{z-1}.
+$$
+再用命题 5.2，和在 $\infty$ 处的阶为 $1$，严格大于 $-1$。这里相加不但消除了极点，还在无穷远处留下了一个零点。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 若 $h^2=f$，由定义 5.1 的乘法规则，对每个 $p\in S$ 都有 $\operatorname{ord}_p f=2\operatorname{ord}_p h$，所以各有限点的阶必为偶数。
+
+反过来，设各有限点的阶都是偶数。由命题 5.5，$\operatorname{ord}_\infty f$ 是有限点各阶之和的相反数，因此也是偶数。把 $\operatorname{div}(f)$ 的每个系数除以二，得到整数系数的零次除子 $D$。按定理 5.7，可取
+$$
+R(z)=\prod_{\substack{a\in\mathbb C\\ \operatorname{ord}_a f\ne 0}}
+(z-a)^{\operatorname{ord}_a f/2},
+\qquad \operatorname{div}(R)=D.
+$$
+此积只有有限个因子。于是 $\operatorname{div}(R^2)=2D=\operatorname{div}(f)$。由定理 5.7 中的唯一性，两者只差一个非零常数因子，即 $f=C R^2$。若要确定 $C$，可取一个既不是 $f$ 的零点也不是其极点的有限点 $b$，代入 $C=f(b)/R(b)^2$。
+
+取一个复数 $c$ 使 $c^2=C$，则 $cR$ 和 $-cR$ 都是所求函数。任何满足 $h^2=f$ 的有理函数都有 $\operatorname{div}(h)=D$，所以必为 $R$ 的某个非零常数倍，而这个常数的平方必须是 $C$。因此没有其他解。若 $f$ 是非零常数，上面的积为空积，答案就是它的两个复数平方根。
+
+</div>
