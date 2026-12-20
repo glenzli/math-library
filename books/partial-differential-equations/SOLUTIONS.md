@@ -1,0 +1,639 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1　解。** 在所给时刻，
+$$
+u_x(x,t_*)=-\frac{4B(x-x_c)^3}{L^4},
+\qquad q(x,t_*)=\frac{4kB(x-x_c)^3}{L^4}.
+$$
+所以左端的热流密度为 $-4kBh^3/L^4$，右端为 $4kBh^3/L^4$，中点为零。式 (1.1) 中的净流入功率按单位面积计，是左端热流密度减右端热流密度，即 $-8kBh^3/L^4$。它为负，说明这小段确实在失热。
+
+但 $u_{xx}(x,t_*)=-12B(x-x_c)^2/L^4$，由命题 1.1 得 $u_t(x_c,t_*)=0$。更具体地，把式 (1.2) 沿小段积分，再用 $q=-ku_x$，可得该段的平均温度变化率为
+$$
+\frac1{2h}\int_{x_c-h}^{x_c+h}u_t(x,t_*)\,dx
+=\frac{-8kBh^3/L^4}{2h\rho c}
+=-\frac{4\kappa Bh^2}{L^4}.
+$$
+对每个允许的 $h$，这个平均值都为负，但当 $h\downarrow0$ 时，它趋于零，与中点的变化率一致。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2　解。** 初温满足 $f(0)=f(L)=0$，但 $f''(x)=-2B/L^2$。若两端温度恒为零，则 $g_0'(0)=g_L'(0)=0$，而 $\kappa f''(0)=\kappa f''(L)=-2\kappa B/L^2\ne0$。这违反命题 1.4，因而没有所要求的经典解。
+
+若两端温度都改为 $\beta t$，命题 1.4 要求 $\beta=-2\kappa B/L^2$。这个值也确实可行：取
+$$
+u(x,t)=\frac{Bx(L-x)}{L^2}-\frac{2\kappa B}{L^2}t .
+$$
+它是多项式，具有定义 1.2 的正则性，且 $u_t=-2\kappa B/L^2=\kappa u_{xx}$。取 $t=0$ 得到 $f$，取 $x=0,L$ 均得到 $\beta t$。这就验证了式 (1.3)，唯一性由定理 1.5 保证。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3　解。** 先减去直线温度分布 $\ell(x)=U_0+(U_L-U_0)x/L$。它不随时间变化，且 $\ell''=0$，自身满足热方程。余下的问题两端温度为零，初温为 $B\sin(2\pi x/L)$。按例题 1.6 的计算，把空间因子换成 $\sin(2\pi x/L)$ 后，两次求导产生的因子是 $-(2\pi/L)^2$。因此取
+$$
+u(x,t)=\ell(x)+B e^{-\kappa(2\pi/L)^2t}\sin(2\pi x/L).
+$$
+该函数在 $R$ 上有定义 1.2 的正则性，$u_t$ 与 $\kappa u_{xx}$ 都等于 $-\kappa(2\pi/L)^2$ 乘以正弦项。初温正确，正弦项在两个端点为零，所以边界值正确。由定理 1.5，这就是唯一的经典解。
+
+若 $B=0$，各处温度都不变。若 $B\ne0$，因为 $\kappa>0$ 且 $T>0$，指数因子在观察时间内严格下降，所以只有正弦为零的位置温度不变，即 $x=0,L/2,L$。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4　解。** 设 $u,v$ 是同初温的两个解，令 $w=u-v$。它满足热方程，并且 $w_x(0,t)=w_x(L,t)=0$。定理 1.5 证明中的式 (1.5) 在代入任何边界条件之前就已成立，故仍可用于 $w$。这次端点项消失是因为两端的 $w_x$ 为零。于是 $E'(t)\le0$，而 $E(0)=0$，故 $E(t)=0$。由 $w$ 的连续性，每个时刻平方积分为零都意味着 $w$ 处处为零，所以解唯一。
+
+对任何这样的解，$u_t$ 在闭矩形上连续，故可以对平均温度移入时间导数。这一步也可像定理 1.5 的证明那样，先沿时间积分再换序。对 $0<t<T$，
+$$
+\frac{d}{dt}\left(\frac1L\int_0^L u(x,t)\,dx\right)
+=\frac{\kappa}{L}\int_0^L u_{xx}(x,t)\,dx
+=\frac{\kappa}{L}\bigl(u_x(L,t)-u_x(0,t)\bigr)=0.
+$$
+平均温度在闭时间区间上连续，故始终等于其初值。
+
+对给定的余弦初温，取
+$$
+u(x,t)=M+B e^{-\kappa(\pi/L)^2t}\cos(\pi x/L).
+$$
+它有定义 1.2 的正则性，且 $u_t$ 与 $\kappa u_{xx}$ 都等于 $-\kappa(\pi/L)^2$ 乘以余弦项。初温正确，两端的 $u_x$ 也因正弦为零而为零，因此它是所求的唯一解。余弦项的空间积分为零，平均温度始终为 $M$。但在 $x=L/4$，余弦不为零且 $B\ne0$，温度随指数因子的衰减而改变。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5　解。** 令 $w=u-v$，$E(t)=\frac12\int_0^L w(x,t)^2\,dx$。相同的边界数据给出 $w(0,t)=w(L,t)=0$。由定理 1.5 证明中的式 (1.5)，对 $0<t<T$，有 $E'(t)=-\kappa\int_0^L w_x(x,t)^2\,dx$；这一步不需要初值相同。
+
+对固定的 $t$，用 $w(0,t)=0$ 和牛顿–莱布尼茨公式，再对积分使用 Cauchy–Schwarz 不等式，得到
+$$
+|w(x,t)|^2
+=\left|\int_0^x w_x(y,t)\,dy\right|^2
+\le x\int_0^x w_x(y,t)^2\,dy
+\le x\int_0^L w_x(y,t)^2\,dy.
+$$
+对 $x$ 积分，得 $2E(t)\le (L^2/2)\int_0^L w_x(y,t)^2\,dy$。因此 $E'(t)\le -(4\kappa/L^2)E(t)$。令 $\alpha=4\kappa/L^2$，则
+$$
+\frac{d}{dt}\bigl(e^{\alpha t}E(t)\bigr)
+=e^{\alpha t}\bigl(E'(t)+\alpha E(t)\bigr)\le0.
+$$
+这个乘积在 $[0,T]$ 上连续，故 $E(t)\le e^{-\alpha t}E(0)$ 对整个闭区间成立。代入 $w(x,0)=f(x)-\tilde f(x)$，两边乘以 $2$，即得所求估计。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解答。** 按定义 2.1，终止边上只有 $(0,T)$ 和 $(1,T)$ 属于 $\Gamma$。在 $K$ 上，$t\le T$ 且 $-(x-\tfrac12)^2\le0$，两个等号同时成立只可能在 $(\tfrac12,T)$。所以 $\max_K w=T$，最大值点唯一。初始线上的最大值为 $0$；两侧边上 $w=t-\tfrac14$，最大值均为 $T-\tfrac14$。故
+$$
+\max_\Gamma w=\max\{0,T-\tfrac14\}<T.
+$$
+在 $(\tfrac12,T)$，对 $0<h<T$，左差商是
+$$
+\frac{w(\tfrac12,T)-w(\tfrac12,T-h)}{h}
+=\frac{T-(T-h)}{h}=1.
+$$
+所以时间左导数为 $1$，虽然这里是 $K$ 上的最大值点。这不反驳定理 2.2：在 $Q$ 上 $w_t=1$、$w_{xx}=-2$，故 $L_\kappa w=1+2\kappa>0$，不满足上界所需的条件。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解答。** 用直线分别连接左端读数 $1$ 和右端读数的下、上限 $2$、$3$，得到
+$$
+p_-(x,t)=1+x,\qquad p_+(x,t)=1+2x.
+$$
+两者不依赖时间，且空间二阶导数都是零，所以 $L_\kappa p_-=L_\kappa p_+=0$。在初始线上，因为 $0\le x^2\le x$，有 $1+x\le1+x+x^2\le1+2x$。在左侧边三个值都等于 $1$；在右侧边则有 $p_-=2\le u\le3=p_+$。因此 $p_-\le u\le p_+$ 在 $\Gamma$ 上成立。这三个函数都具有命题 2.4 所要求的正则性，分别比较 $p_-$ 与 $u$、$u$ 与 $p_+$，得到
+$$
+1+x\le u(x,t)\le1+2x\qquad ((x,t)\in K).
+$$
+取 $x=\tfrac12$，得 $\tfrac32\le u(\tfrac12,t)\le2$，对所有 $0\le t\le T$ 成立。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解答。** 记 $M(t)=\max_{x\in[a,b]}u(x,t)$、$m(t)=\min_{x\in[a,b]}u(x,t)$。任取 $0\le t_1\le t_2\le T$。若 $t_1=t_2$，所要比较的值相等。若 $t_1<t_2$，令 $S=t_2-t_1$，并在 $[a,b]\times[0,S]$ 上令 $v(x,s)=u(x,t_1+s)$。它在闭柱体上连续，在开柱体内满足定理 2.2 的正则性和无源方程，因为 $0<s<S$ 时 $0<t_1+s<T$。
+
+新初始线上的最高值和最低值是 $M(t_1)$ 和 $m(t_1)$。新侧边均为零，而且 $m(t_1)\le0\le M(t_1)$，因为原解在两端点取零。因此新抛物边界上的最大值和最小值仍是 $M(t_1)$ 和 $m(t_1)$。由定理 2.2，整个新柱体上都有 $m(t_1)\le v(x,s)\le M(t_1)$。取 $s=S$，再对 $x$ 取极值，得
+$$
+M(t_2)\le M(t_1),\qquad m(t_2)\ge m(t_1).
+$$
+最后，$\max_{x\in[a,b]}|u(x,t)|=\max\{M(t),-m(t)\}$。右边两项都不增，因而这个最大绝对值也不增。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解答。** 令 $w=u-v$。它在 $Q$ 上满足 $L_\kappa w=F-G$。取
+$$
+\phi(t)=At+\tfrac12 Bt^2.
+$$
+它不依赖 $x$，所以 $L_\kappa\phi=\phi'(t)=A+Bt$，并且在 $[0,T]$ 上有 $\phi\ge0$。两个函数 $w-\phi$ 和 $-w-\phi$ 都具有定理 2.2 的正则性。在 $Q$ 上，
+$$
+L_\kappa(w-\phi)=(F-G)-(A+Bt)\le0,\qquad
+L_\kappa(-w-\phi)=-(F-G)-(A+Bt)\le0.
+$$
+在 $\Gamma$ 上，由 $|w|\le\delta$ 和 $\phi\ge0$，两个函数都不超过 $\delta$。定理 2.2 于是把这两个上界延伸到 $K$，即 $w\le\delta+\phi$ 且 $-w\le\delta+\phi$。合起来就是所求估计。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解答。** 由 $L_\kappa u\ge0$ 和 $u|_\Gamma=0$，命题 2.4 给出 $u\ge0$。又因为 $|L_\kappa u|\le B$ 且 $\max_\Gamma u=0$，命题 2.8 给出 $u(x,t)\le Bt$。
+
+为得到不随时间增长的界，找一个两端为零、满足 $-\kappa p''=B$ 的函数。取
+$$
+p(x)=\frac{B}{2\kappa}(x-a)(b-x).
+$$
+它满足 $p(a)=p(b)=0$，且 $p''=-B/\kappa$。把 $p$ 看作与时间无关的函数，则 $L_\kappa p=B\ge L_\kappa u$，并且 $p$ 和 $u$ 都具有命题 2.4 所要求的正则性。在两侧边上 $p=u=0$，在初始线上 $p\ge0=u$，所以比较原理给出 $u\le p$。与 $u\le Bt$ 合并即得所求的较小上界。由于
+$$
+(x-a)(b-x)=\frac{(b-a)^2}{4}-\left(x-\frac{a+b}{2}\right)^2,
+$$
+还得到 $\max_K u\le B(b-a)^2/(8\kappa)$，此上界与 $T$ 无关。当 $B=0$ 时，上下界一起给出 $u=0$。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解答。** 若解为 $f(x-ct)$，则对 $t$ 求导并取 $t=0$，得到 $g(x)=-cf'(x)$。反过来，若 $g=-cf'$，则 $g\in C^1(\mathbb R)$，在定理 3.2 的公式中可用微积分基本定理计算
+$$
+\frac1{2c}\int_{x-ct}^{x+ct}g(s)\,ds
+=-\frac{f(x+ct)-f(x-ct)}2.
+$$
+与初位移的两项相加，得到 $u(x,t)=f(x-ct)$。对每个固定的 $t$，当 $x$ 遍历实线时，$x-ct$ 也遍历实线，而且恰在 $x=x_0+ct$ 时等于 $x_0$。所以唯一的最高点为 $x_0+ct$，高度是 $f(x_0)$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解答。** 在 $s=\pm1$ 处，内侧的函数值及导数 $-4s(1-s^2)$ 都趋于零，与外侧接合，故 $g\in C^1(\mathbb R)$。由定理 3.2，
+$$
+u(x,t)=\frac1{2c}\int_{x-ct}^{x+ct}g(s)\,ds.
+$$
+$g$ 只在 $(-1,1)$ 内严格为正。对 $t>0$，积分为正当且仅当积分区间与 $(-1,1)$ 的交集有正长度。这等价于 $x-ct<1$ 且 $x+ct>-1$，所以所求位置是 $-1-ct<x<1+ct$。
+
+当 $t\ge1/c$ 时，积分区间长至少为 $2$，可以覆盖整个 $[-1,1]$。这是积分取最大值的充要条件：覆盖时积到全部非零部分；不覆盖时会漏掉 $(-1,1)$ 内一段正长度的区间，积分严格减小。覆盖条件为 $x-ct\le-1$、$x+ct\ge1$，即
+$$
+1-ct\le x\le ct-1.
+$$
+在这些位置，最大值为
+$$
+\frac1{2c}\int_{-1}^{1}(1-s^2)^2\,ds
+=\frac1c\left(1-\frac23+\frac15\right)=\frac{8}{15c}.
+$$
+当 $t=1/c$ 时，取到最大值的只有 $x=0$。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解答。** 记 $k=\pi/L$、$\omega=ck>0$。代入 $u(x,t)=h(t)\sin(kx)$，波动方程变成
+$$
+\bigl(h''(t)+\omega^2h(t)\bigr)\sin(kx)=0.
+$$
+在 $x=L/2$ 处正弦为 $1$，所以只需解 $h''+\omega^2h=0$，初值为 $h(0)=A$、$h'(0)=B$。取
+$$
+u(x,t)=\left(A\cos(\omega t)+\frac B\omega\sin(\omega t)\right)\sin(kx).
+$$
+括号内的函数直接求导便满足上述方程和初值。正弦因子在 $0,L$ 两端为零，且整个表达式光滑，因此它是所求经典解。数据具有命题 3.6 所要求的正则性，该命题保证唯一性。
+
+由半角公式，$\sin^2(kx)$ 和 $\cos^2(kx)$ 在 $[0,L]$ 上的积分都等于 $L/2$。代入定义 3.4 得
+$$
+E_u(t)=\frac L4\bigl(h'(t)^2+\omega^2h(t)^2\bigr).
+$$
+解满足命题 3.5 的固定端点条件，故能量恒等于初能量，即 $E_u(t)=\frac L4(B^2+\omega^2 A^2)$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解答。** 对 $h=f$ 或 $h=g$，先令 $H(x)=h(x)$ 于 $0\le x\le L$，令 $H(x)=-h(-x)$ 于 $-L\le x<0$，再用 $H(x+2L)=H(x)$ 延拓。由于 $h(0)=h(L)=0$，在 $0$ 处及周期接缝 $L$ 处，左右函数值都是零，延拓没有歧义。
+
+在 $-L<x<0$ 上，$H'(x)=h'(-x)$。因此在 $0$ 处，两侧的一阶导数都接到 $h'(0)$；在 $L$ 处，右侧从 $-L$ 的右侧平移过来，两侧的一阶导数都接到 $h'(L)$。这证明 $g$ 的延拓 $\widetilde g$ 是 $C^1$ 的。对 $h=f$，在 $-L<x<0$ 上还有 $H''(x)=-f''(-x)$。在 $0$ 和 $L$ 处，两侧的二阶导数虽来自相反的符号，但由 $f''(0)=f''(L)=0$ 知它们都接到零。各阶的单侧导数匹配，故 $f$ 的延拓 $\widetilde f$ 是 $C^2$ 的。其余接缝是这些点的周期平移。
+
+对任一个延拓 $H$，奇性和周期性给出
+$$
+H(-y)=-H(y),\qquad H(L+y)=H(y-L)=-H(L-y)
+\qquad(y\in\mathbb R).
+$$
+也就是说，$\widetilde f,\widetilde g$ 都分别关于 $0$ 和 $L$ 奇对称。用定理 3.2 对它们求实线解，再限制到 $[0,L]\times[0,T]$：
+$$
+u(x,t)=\frac{\widetilde f(x-ct)+\widetilde f(x+ct)}2
++\frac1{2c}\int_{x-ct}^{x+ct}\widetilde g(s)\,ds.
+$$
+对 $x=0$ 或 $x=L$，两个初位移取值关于该端点对称，因奇性而抵消；积分区间以该端点为中心，奇对称的被积函数在两半段上的积分也抵消。所以两端始终为零。定理 3.2 已保证方程、正则性和初值，且延拓在 $[0,L]$ 上就是原初值。最后，由命题 3.6，此限制给出的经典解是唯一的。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 对 $h=(h_1,h_2)$ 展开，有
+$$
+q(a+h)=q(a)+\nabla q(a)\cdot h+Ah_1^2+2Bh_1h_2+Ch_2^2.
+$$
+代入 $h=r(\cos\theta,\sin\theta)$。在式 (4.1) 的角度平均中，$\cos\theta$、$\sin\theta$ 的平均为零。$\cos\theta\sin\theta=\tfrac12\sin(2\theta)$ 的平均也为零；由 $\cos^2\theta=(1+\cos(2\theta))/2$ 和 $\sin^2\theta=(1-\cos(2\theta))/2$，两者的平方平均均为 $1/2$。所以
+$$
+M_q(a,r)=q(a)+\frac{A+C}{2}r^2.
+$$
+多项式在任意闭圆盘上连续，故可以使用式 (4.3)：
+$$
+A_q(a,r)=q(a)+\frac{2}{r^2}\frac{A+C}{2}\int_0^r\rho^3\,d\rho
+=q(a)+\frac{A+C}{4}r^2.
+$$
+若对某个 $a$ 和 $r>0$ 有 $M_q(a,r)=q(a)$，就有 $A+C=0$。而 $\Delta q=2(A+C)$ 在全平面上为常数，因此 $q$ 在全平面上调和。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。**
+
+（1）因为 $p\ne b$，距离函数 $p\mapsto |p-b|$ 在 $\Omega$ 上光滑，所以 $u$ 在 $\Omega$ 上为 $C^2$。以 $b$ 为极点，$v(\rho,\theta)=f(\rho)$，角向导数为零。命题 4.3 适用于每个 $\rho>0$，故 $u$ 调和当且仅当
+$$
+f''(\rho)+\frac{1}{\rho}f'(\rho)=0,
+\qquad\text{即}\qquad
+\bigl(\rho f'(\rho)\bigr)'=0.
+$$
+在连通区间 $(0,\infty)$ 上积分，得到 $f(\rho)=c\log\rho+d$，其中 $c,d\in\mathbb R$。反过来，这些函数都满足上式，故对应的 $u$ 都调和。$\rho\downarrow0$ 时，只有 $c=0$ 才有有限极限；此时在 $b$ 处填上 $d$ 即可连续延伸。
+
+（2）$a$ 不等于 $b$，而 $|b-a|=1$，所以 $b$ 不在半径为 $2$ 的圆周上。对该圆周上的任意 $p$，反三角不等式给出
+$$
+|p-b|\ge |p|-|b|=1.
+$$
+因此 $u(p)=\log|p-b|\ge0$。在 $p=(-2,0)$ 处，$u(p)=\log3>0$；由连续性，邻近的一段圆弧上 $u$ 也有正下界。所以 $M_u(a,2)>0$，而 $u(a)=\log1=0$。此时 $b$ 在圆盘内部，命题 4.4 所需的闭圆盘包含条件不成立。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 对每个 $0<r<R$，都有 $\overline{B(a,r)}\subset B(a,R)$。因此命题 4.4 可在开集 $B(a,R)$ 上使用，给出 $M_u(a,r)=u(a)$。当 $r\uparrow R$ 时，
+$$
+|(a+r e(\theta))-(a+R e(\theta))|=R-r,
+$$
+与 $\theta$ 无关。$u$ 在闭圆盘上一致连续，所以 $u(a+r e(\theta))$ 对 $\theta$ 一致趋于 $u(a+R e(\theta))$。在式 (4.1) 中取极限，得到 $M_u(a,R)=u(a)$。
+
+式 (4.3) 只用到闭圆盘上的连续性，故
+$$
+A_u(a,R)=\frac{2}{R^2}\int_0^R\rho\,u(a)\,d\rho=u(a).
+$$
+反例 4.7 的函数沿圆盘内部的 $(r,0)$ 趋近 $(1,0)$ 时无界，不能连续延伸到闭圆盘。只在圆周上填上一个有限值，并没有补足本题的连续性条件。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 令 $w=u-v$。它在 $\overline\Omega$ 上连续，在 $\Omega$ 上属于 $C^2$，且 $\Delta w=\Delta u-\Delta v=0$。由于 $\Omega$ 非空、有界、连通且开，推论 4.10 给出对所有 $p\in\overline\Omega$，
+$$
+w(p)\le\max_{\partial\Omega}w\le0.
+$$
+这就是 $u\le v$。特别地，如果两个函数的边界值相同，交换 $u,v$ 再比较一次，就得到两个函数相等。
+
+在单位圆周上，$x^2+y^2=1$，故
+$$
+x^2=\frac{1+x^2-y^2}{2}.
+$$
+于是取 $U(x,y)=(1+x^2-y^2)/2$。它在闭圆盘上连续，在开圆盘上满足 $\Delta U=(2-2)/2=0$，且具有所求的边界值。单位开圆盘满足上述比较所需的区域条件，故 $U$ 是唯一的解。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 固定 $a\in\Omega$，记 $H=D^2u$。当 $r>0$ 充分小时，从 $a$ 到 $a+r e(\theta)$ 的线段都在 $\Omega$ 内。对线段上的函数 $t\mapsto u(a+t r e(\theta))$ 使用带积分余项的二阶 Taylor 公式，得到
+$$
+u(a+r e)=u(a)+r\nabla u(a)\cdot e+\frac{r^2}{2}e^{\mathsf T}H(a)e
++r^2\varepsilon(r,\theta),
+$$
+其中 $e=e(\theta)$，且
+$$
+\varepsilon(r,\theta)=\int_0^1(1-t)e^{\mathsf T}
+\bigl(H(a+t r e)-H(a)\bigr)e\,dt .
+$$
+因为 $H$ 在 $a$ 处连续、$|t r e|\le r$ 且 $|e|=1$，所以 $\sup_{\theta}|\varepsilon(r,\theta)|\to0$。这保证了沿整圈取平均之后，余项仍是 $o(r^2)$。
+
+在式 (4.1) 中取角度平均。一次项平均为零，二次项中混合项的平均为零，$\cos^2\theta$ 和 $\sin^2\theta$ 的平均各为 $1/2$，与练习 4.1 的计算相同。因此
+$$
+M_u(a,r)-u(a)=\frac{r^2}{4}\bigl(u_{xx}(a)+u_{yy}(a)\bigr)+o(r^2).
+$$
+沿题设的 $r_n$，左边恒为零。除以 $r_n^2$ 再取极限，得到 $\Delta u(a)=0$。由于 $a$ 任意，$u$ 在 $\Omega$ 上调和。
+
+只检查一个圆则不够。例如，令 $U(x,y)=(x^2+y^2)^2-(x^2+y^2)$。它在原点和单位圆周上都等于零，所以 $M_U(0,1)=U(0)$。但沿两条坐标轴的限制分别为 $x^4-x^2$ 和 $y^4-y^2$，所以 $U_{xx}(0)=U_{yy}(0)=-2$，从而 $\Delta U(0)=-4$。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 由 $p''(x)=-2$ 和 $u_{yy}=0$ 得 $-\Delta u=2$。函数 $u$ 在闭矩形上是 $C^2$ 的，边值按定义就是 $g$，所以命题 5.3 给出唯一性。
+
+先计算 $J_f(u)$。由
+$$
+\int_0^1 p(s)\,ds=\frac16,\qquad
+\int_0^1 p'(s)^2\,ds=\int_0^1(1-2s)^2\,ds=\frac13,
+$$
+得到
+$$
+\int_R|\nabla u|^2=\frac13+1=\frac43,\qquad
+\int_R fu=2\left(\frac16+\frac12\right)=\frac43.
+$$
+故 $J_f(u)=-2/3$。令 $\phi(x,y)=p(x)p(y)$，则 $\phi$ 在四条边上为零，$u+\lambda\phi$ 与 $u$ 同边界。又有
+$$
+\int_0^1 p(s)^2\,ds
+=\int_0^1(s^2-2s^3+s^4)\,ds=\frac1{30},
+\qquad
+\int_R|\nabla\phi|^2=2\cdot\frac13\cdot\frac1{30}=\frac1{45}.
+$$
+命题 5.5 的能量差公式给出
+$$
+J_f(u+\lambda\phi)=-\frac23+\frac{\lambda^2}{90}.
+$$
+它在且仅在 $\lambda=0$ 时取得最小值。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 取 $w(x,y)=\sin x\,\sinh y$，其中 $\sinh y=(e^y-e^{-y})/2$。它满足 $w_{xx}=-w$、$w_{yy}=w$，所以 $-\Delta w=0$。三条指定的边上都有 $w=0$，而在 $y=1$ 上，$w(x,1)=\sin x\,\sinh 1$ 不恒为零。由于 $w$ 在闭矩形上是 $C^2$ 的且不恒为零，实数倍 $\lambda w$ 给出无穷多个不同的解。
+
+在引理 5.2 中取 $p=\phi=w$。面积项因 $-\Delta w=0$ 而消失，三条指定边上的项因 $w=0$ 而消失。只剩
+$$
+\int_R|\nabla w|^2
+=\int_0^\pi w_y(x,1)w(x,1)\,dx
+=\frac{\pi}{2}\cosh 1\,\sinh 1,
+$$
+其中 $\cosh y=(e^y+e^{-y})/2$，并用到了 $\int_0^\pi\sin^2 x\,dx=\pi/2$。这个正的边项正来自没有指定边值的那条边。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 假设存在这样的 $u$。对固定的 $0<s<t<1$，先在高度 $y\in(0,1)$ 处沿横线积分，再令 $y\downarrow0$。由于 $u,u_x,u_{xx}$ 都连续延拓到闭矩形，得到
+$$
+\begin{aligned}
+u(t,0)-u(s,0)&=\int_s^t u_x(\xi,0)\,d\xi,\\
+u_x(t,0)-u_x(s,0)&=\int_s^t u_{xx}(\xi,0)\,d\xi.
+\end{aligned}
+$$
+第一式左端恒为零。固定 $s$ 并对 $t$ 求导，再利用 $s$ 可任意选取，得到 $u_x(t,0)=0$ 对 $0<t<1$ 成立。第二式于是也有恒为零的左端，同样由微积分基本定理得到 $u_{xx}(t,0)=0$。
+
+在固定 $x\in(0,1)$ 的竖线上对 $u$ 和 $u_y$ 分别积分，再令 $x\downarrow0$，得到
+$$
+\begin{aligned}
+u(0,t)-u(0,s)&=\int_s^t u_y(0,\xi)\,d\xi,\\
+u_y(0,t)-u_y(0,s)&=\int_s^t u_{yy}(0,\xi)\,d\xi.
+\end{aligned}
+$$
+左边上的零边值先给出 $u_y(0,t)=0$，再给出 $u_{yy}(0,t)=0$。由二阶偏导数的延拓值在角点连续，遂有 $u_{xx}(0,0)=u_{yy}(0,0)=0$。但从内部令 $(x,y)\to(0,0)$，方程 $-u_{xx}-u_{yy}=1$ 又要求这两个延拓值的负和为 $1$。矛盾。这一论证排除的是闭矩形上的 $C^2$ 解，并未排除仅在内部为 $C^2$ 的解。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 设 $w=u_1-u_2$。它在边界上为零，且 $-\Delta w=f_1-f_2$。由左边的零值，对固定的 $y\in(0,b)$ 有
+$$
+w(x,y)=\int_0^x w_x(s,y)\,ds.
+$$
+一维 Cauchy–Schwarz 不等式给出
+$$
+|w(x,y)|^2\le x\int_0^x |w_x(s,y)|^2\,ds
+\le x\int_0^a |w_x(s,y)|^2\,ds.
+$$
+先对 $x$ 积分，利用 $\int_0^a x\,dx=a^2/2$，再对 $y$ 积分，得到
+$$
+\|w\|_2^2\le\frac{a^2}{2}\|w_x\|_2^2
+\le\frac{a^2}{2}\|\nabla w\|_2^2.
+$$
+这一估计只用了一阶连续偏导和左边的零值。现在用方程：引理 5.2 适用于 $p=\phi=w$，且边项全为零。因此
+$$
+\|\nabla w\|_2^2=\int_R(f_1-f_2)w
+\le\|f_1-f_2\|_2\,\|w\|_2
+\le\frac{a}{\sqrt2}\|f_1-f_2\|_2\,\|\nabla w\|_2.
+$$
+若 $\|\nabla w\|_2=0$，所求不等式已经成立；否则除以这一正数即得结论。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 任取 $\phi\in C^2(\overline R)$，使它在 $\partial R$ 上为零。对每个实数 $t$，$z+t\phi$ 仍在 $\mathcal A_2(g)$ 中。作为 $t$ 的二次多项式，$J_f(z+t\phi)$ 在 $t=0$ 处取最小值，故那里的导数为零。展开平方，再应用引理 5.2（取 $p=z$，且 $\phi$ 的边值为零），得到
+$$
+0=\int_R\nabla z\cdot\nabla\phi-\int_R f\phi
+=\int_R(-\Delta z-f)\phi.
+$$
+
+令 $r=-\Delta z-f$。若 $r(x_0,y_0)\ne0$，由连续性，可取一个以 $(x_0,y_0)$ 为中心、半径为 $\rho>0$ 的闭圆盘，完全落在 $R$ 内，并使 $r$ 在盘上同号且绝对值有正下界。取
+$$
+\phi(x,y)=\bigl(\rho^2-(x-x_0)^2-(y-y_0)^2\bigr)_+^3.
+$$
+函数 $s\mapsto(s_+)^3$ 在 $s=0$ 两侧的一阶、二阶导数都趋于零，因而是 $C^2$ 的。故 $\phi\in C^2(\overline R)$，在盘外为零、盘内为正，并满足零边值。于是 $\int_R r\phi$ 与 $r(x_0,y_0)$ 同号且非零，和上式矛盾。因此 $r$ 在 $R$ 内处处为零。
+
+对练习 5.3 的数据，任取 $v\in\mathcal A_2(0)$，沿用练习 5.4 题解中的水平线估计，因 $a=1$ 且 $v$ 在左边为零，有 $\|v\|_2\le\|\nabla v\|_2/\sqrt2$。单位方形上 $\|1\|_2=1$，所以记 $M=\|\nabla v\|_2$，有
+$$
+J_1(v)=\frac12M^2-\int_R v
+\ge\frac12M^2-\frac{M}{\sqrt2}\ge-\frac14.
+$$
+因此能量有下界，且试探类非空，因为它包含零函数。但若存在最小元，上面刚证明它必须是属于 $C^2(\overline R)$ 的经典解，这与练习 5.3 矛盾。所以下确界没有在这个试探类中取到。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 设 $g=u'$。由命题 6.4 的表示，对内点 $x$ 有
+$$
+u(x)=\int_a^x g(t)\,dt=-\int_x^b g(t)\,dt.
+$$
+在两段上分别使用 Cauchy–Schwarz，得到
+$$
+\int_a^x|g|^2\,dt\ge\frac{|u(x)|^2}{x-a},
+\qquad
+\int_x^b|g|^2\,dt\ge\frac{|u(x)|^2}{b-x}.
+$$
+相加并整理即得点值界。在端点，两边都为零。把点值界对 $x$ 积分，注意
+$$
+\int_a^b\frac{(x-a)(b-x)}{\ell}\,dx=\frac{\ell^2}{6},
+$$
+开平方即得所求的 $L^2$ 界。
+
+固定内点 $x$，取 $g$ 在 $(a,x)$ 上等于 $1/(x-a)$，在 $(x,b)$ 上等于 $-1/(b-x)$。它属于 $L^2(I)$，总积分为零，所以由命题 6.4，$u(y)=\int_a^y g(t)\,dt$ 属于 $H_0^1(I)$。此时 $u(x)=1$，且
+$$
+\|u\|_E^2=\frac{1}{x-a}+\frac{1}{b-x}.
+$$
+代回点值不等式，两边都等于 $1$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 两个因子都是光滑函数，且乘积在 $x\le1/n$ 或 $x\ge1-1/n$ 时为零，故 $\varphi_n\in C_c^\infty(0,1)$。在 $[2/n,1-2/n]$ 上它等于 $1$，在其余地方 $|1-\varphi_n|\le1$。故
+$$
+\|1-\varphi_n\|_2^2\le\frac4n\longrightarrow0.
+$$
+另一方面，$\varphi_n(1/n)=0$，而 $\varphi_n(2/n)=1$。由微积分基本定理和 Cauchy–Schwarz，
+$$
+1=\left|\int_{1/n}^{2/n}\varphi_n'(x)\,dx\right|
+\le\frac{1}{\sqrt n}\,\|\varphi_n'\|_2.
+$$
+这就得到斜率范数的下界，特别地，这列函数不是能量柯西列。
+
+若常函数 $1$ 的 $L^2$ 类在嵌入的像中，命题 6.4 就给出一个在闭区间上连续、几乎处处等于 $1$ 的代表。连续性迫使它在整个闭区间上等于 $1$，与两个端点值为零矛盾。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 记 $\ell=b-a$。由于 $f\in L^1(I)$，$F$ 在 $[a,b]$ 上连续，且 $F'=f$ 几乎处处。由命题 6.4，候选斜率须具有零积分。因此取
+$$
+c=\frac1\ell\int_a^b F(t)\,dt,\qquad
+u(x)=\int_a^x \bigl(c-F(t)\bigr)\,dt.
+$$
+斜率 $g=c-F$ 连续且有零积分，故由同一命题，$u\in H_0^1(I)$，且能量导数为 $g$。
+
+任取 $\varphi\in C_c^\infty(I)$。因为 $\varphi'$ 有界且 $f\in L^1(I)$，函数 $1_{s\le t}f(s)\varphi'(t)$ 的绝对积分至多为 $(b-a)\|f\|_1\|\varphi'\|_\infty$。对其正、负部分别使用《测度与积分》定理 7.7（Tonelli），再将两个有限积分相减，可交换下面的积分次序：
+$$
+\int_a^b F(t)\varphi'(t)\,dt
+=\int_a^b f(s)\left(\int_s^b\varphi'(t)\,dt\right)ds
+=-\int_a^b f(s)\varphi(s)\,ds.
+$$
+同时 $c\int_a^b\varphi'=0$，所以 $\int_a^b u'\varphi'=\int_a^b f\varphi$。由定理 6.6，这就是唯一弱解。
+
+因 $g$ 连续，普通微积分基本定理给出 $u'(x)=g(x)$ 对每个内点成立，且导数连续延伸到两端，等于相应的单侧导数。若 $f$ 有连续代表，则以该代表积分可得 $F'=f$ 在每个内点成立，于是 $u\in C^2(I)$，并且是按该代表理解的经典解。反之，若 $u\in C^2(I)$，由公式和 $F'=f$ 几乎处处可知，连续函数 $-u''$ 是 $f$ 的一个代表。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 令 $g=1$ 于 $(0,\frac12)$，$g=-1$ 于 $(\frac12,1)$。它的积分为零，且 $w(x)=\int_0^x g(t)\,dt$。因此由命题 6.4，$w\in H_0^1(0,1)$ 且 $w'=g$ 几乎处处。两段内 $w$ 都是一次函数，所以 $w''=0$ 几乎处处。
+
+但对任意 $\varphi\in C_c^\infty(0,1)$，
+$$
+\int_0^1w'\varphi'\,dx
+=\int_0^{1/2}\varphi'\,dx-\int_{1/2}^1\varphi'\,dx
+=2\varphi(1/2).
+$$
+取 $\eta\in C_c^\infty(-1,1)$ 且 $\eta(0)=1$，对 $n\ge3$ 令 $\varphi_n(x)=\eta(n(x-\tfrac12))$。这些是中点值为 $1$ 的测试函数，换元得
+$$
+\|\varphi_n\|_2^2=\frac1n\int_{-1}^1|\eta(t)|^2\,dt.
+$$
+若存在所求的 $f\in L^2(0,1)$，定义 6.5 将给出 $\int_0^1f\varphi_n=2$。但 Cauchy–Schwarz 给出的上界 $\|f\|_2\|\varphi_n\|_2$ 趋于零，矛盾。两段内部几乎处处的二阶导数没有记录中点的斜率跳跃，而弱式记录了它。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 命题 6.4 和 Cauchy–Schwarz 保证 $J$ 中的积分有限。对任意 $v\in H_0^1(I)$，记 $h=v-u$。展开内积得
+$$
+J(v)-J(u)
+=\frac12\|h\|_E^2+\langle u,h\rangle_E-\int_a^b fh\,dx.
+$$
+在定义 6.5 的弱式中取测试函数 $h$，后两项相消，便得到所求恒等式。因为能量范数只在零元素上为零，$u$ 是唯一的全局极小点。
+
+反过来，若 $w$ 是 $J$ 在整个空间上的极小点，任取 $h\in H_0^1(I)$，考察实参数 $t$：
+$$
+J(w+th)-J(w)
+=t\left(\langle w,h\rangle_E-\int_a^b fh\,dx\right)
++\frac{t^2}{2}\|h\|_E^2.
+$$
+右边这个多项式在 $t=0$ 处取最小值，因此它在该处的导数为零。于是 $\langle w,h\rangle_E=\int_a^b fh\,dx$ 对每个 $h\in H_0^1(I)$ 成立，即 $w$ 是弱解。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 用倍角公式将初温写成
+$$
+f(x)=\tfrac12-\tfrac12\cos 2x+\tfrac12\sin 2x.
+$$
+由命题 7.2 和命题 7.4，唯一经典周期解为
+$$
+u(x,t)=\tfrac12+\tfrac12e^{-4\kappa t}(\sin 2x-\cos 2x).
+$$
+正弦和余弦在一圈上的积分均为零，所以均温为 $\bar f=1/2$。两项的平方积分各为 $\pi$，乘积积分为零。因此
+$$
+\|u(\cdot,t)-\bar f\|_2^2
+=\tfrac14 e^{-8\kappa t}(\pi+\pi)
+=\tfrac{\pi}{2}e^{-8\kappa t}.
+$$
+所求范数为 $\sqrt{\pi/2}\,e^{-4\kappa t}$。这里没有第一模态，所以衰减比命题 7.8 的通用估计更快。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 两端的函数值都是 $\pi$，故周期延拓连续。沿用《Fourier 分析与调和分析》例题 2.8 关于 $|x|$ 的计算，按定义 7.6 的归一化，
+$$
+\bar f=\frac{\pi}{2},\qquad b_n(f)=0,\qquad a_n(f)=\frac{2((-1)^n-1)}{\pi n^2}.
+$$
+所以偶数频率的系数为零。由命题 7.7，
+$$
+u(x,t)=\frac{\pi}{2}-\frac4\pi\sum_{j=0}^{\infty}
+\frac{e^{-\kappa(2j+1)^2t}}{(2j+1)^2}\cos((2j+1)x),\qquad t>0.
+$$
+包括 $t=0$ 在内，每项的绝对值都不超过 $4/(\pi(2j+1)^2)$，这些上界可求和，所以级数在 $\mathbb T\times[0,\infty)$ 上一致收敛，和函数连续。由命题 7.7，正时间的和在 $t\downarrow0$ 时一致趋于 $f$，故 $t=0$ 的级数和就是 $f$。
+
+但这不能推出 $t=0$ 时可在整圈上逐项求导。例如 $x=0$ 处，每个余弦项的导数都为零，而 $f$ 的左导数是 $-1$、右导数是 $1$，经典导数并不存在。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 记周期解为 $u$，令 $\widetilde u(x,t)=-u(-x,t)$。反射和取负保持周期性及定义 7.1 的正则性，并且
+$$
+\widetilde u_t(x,t)=-u_t(-x,t),\qquad
+\widetilde u_{xx}(x,t)=-u_{xx}(-x,t).
+$$
+故 $\widetilde u$ 也满足热方程。其初值为 $-f(-x)=f(x)$，由命题 7.4 的唯一性，$\widetilde u=u$。因此 $u$ 关于 $x$ 是奇函数，$u(0,t)=0$；再由周期性，$u(2\pi,t)=0$。限制到区间后，它在初始时刻连续，在正时间经典，满足内部热方程、给定初值和两个齐次 Dirichlet 条件。
+
+反之，$f(x)=1-\cos x$ 的两个端点值都是零，但命题 7.2 给出的周期解是 $u(x,t)=1-e^{-\kappa t}\cos x$。两个端点在 $t>0$ 的温度均为 $1-e^{-\kappa t}>0$，并不满足齐次 Dirichlet 条件。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 在任意正时间附近，$w,w_t$ 在整圈上联合连续，可以在积分号内求导。又因减去常数不改变热方程，积分分部给出
+$$
+E'(t)=\int_0^{2\pi}w w_t\,dx
+=\kappa[ww_x]_0^{2\pi}-\kappa\int_0^{2\pi}w_x^2\,dx
+=-\kappa\int_0^{2\pi}w_x^2\,dx.
+$$
+边界项为零，是因为 $w$ 和 $w_x$ 各自在两端相等。
+
+由命题 7.7，正时间可对 $w$ 的级数逐项求空间导数。第 $n$ 模态的导数为 $ne^{-\kappa n^2t}(-a_n(f)\sin nx+b_n(f)\cos nx)$。对导数级数的有限和求平方积分，再由一致收敛取极限，有
+$$
+\int_0^{2\pi}w_x^2\,dx
+=\pi\sum_{n=1}^{\infty}n^2e^{-2\kappa n^2t}
+\bigl(a_n(f)^2+b_n(f)^2\bigr).
+$$
+而 $\int_0^{2\pi}w^2\,dx$ 由式 (7.2) 给出，正是上式去掉因子 $n^2$ 后的和。因 $n^2\ge1$，所求积分不等式成立。
+
+于是 $E'(t)\le-2\kappa E(t)$，即 $(e^{2\kappa t}E(t))'\le0$。对 $t\ge s>0$，得到 $E(t)\le e^{-2\kappa(t-s)}E(s)$。命题 7.7 保证 $w(\cdot,s)\to f-\bar f$ 一致，故 $E(s)\to E(0)$。令 $s\downarrow0$ 后开平方，即得所求估计；不需要在 $t=0$ 对能量求导。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 若所有正频率系数都为零，式 (7.1) 给出 $u(\cdot,t)=\bar f$ 对每个 $t>0$ 成立。再由命题 7.7 取回初值，就有 $f=\bar f$，与非恒定假设矛盾。因此首个非零正频率 $m$ 存在。
+
+将式 (7.1) 减去均值并乘以 $e^{\kappa m^2t}$，第 $m$ 项变为 $a_m(f)\cos mx+b_m(f)\sin mx$。对 $t\ge1$，用 $|a_n(f)|+|b_n(f)|\le4\|f\|_\infty$，可将其余各项之和的绝对值一致控制在
+$$
+4\|f\|_\infty\,e^{-\kappa((m+1)^2-m^2)(t-1)}
+\sum_{n=m+1}^{\infty}e^{-\kappa(n^2-m^2)}
+$$
+之内。这里把每个指数因子拆成时间 $1$ 和时间 $t-1$ 的两部分，再用 $n\ge m+1$ 估计后一部分。末尾的级数收敛，前面的时间因子趋于零，故得到所求的一致极限。
+
+在式 (7.2) 中，非零项都满足 $n\ge m$，故对 $t\ge s>0$，平方范数从 $s$ 到 $t$ 至多乘上 $e^{-2\kappa m^2(t-s)}$。令 $s\downarrow0$ 并开平方，便知 $\gamma=\kappa m^2$ 可行。若 $\gamma>\kappa m^2$ 也可行，则乘上 $e^{\kappa m^2t}$ 后，左端所对应的范数必须趋于零。但已证的一致极限也给出 $L^2$ 极限，其范数为 $\sqrt{\pi(a_m(f)^2+b_m(f)^2)}>0$。所以最大指数为 $\kappa m^2$。
+
+</div>

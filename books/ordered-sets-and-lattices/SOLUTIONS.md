@@ -1,0 +1,365 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 题解**
+
+对每个 $x\in P$，$x=1\cdot x$，所以 $x\preceq x$。若 $x\preceq y$ 且 $y\preceq x$，可写成 $y=kx$ 和 $x=\ell y$，其中 $k,\ell$ 是正整数。代入得 $x=\ell kx$。由于 $x>0$，可知 $\ell k=1$，于是 $k=\ell=1$，$x=y$。若 $x\preceq y$ 且 $y\preceq z$，写成 $y=kx$ 和 $z=\ell y$，则 $z=(\ell k)x$，故 $x\preceq z$。三条性质符合定义 1.1。
+
+$\{1,2,4\}$ 是链，因为 $1\preceq 2$、$2\preceq 4$，由传递性还有 $1\preceq 4$。$4$ 不是 $6$ 的倍数，$6$ 也不是 $4$ 的倍数，因此按定义 1.5，$\{4,6\}$ 是反链。由定义 1.6，$S$ 中的两个元素都是极小元和极大元，但没有最小元或最大元。
+
+在 $P$ 中，$4$ 的倍数为 $\{4,12\}$，$6$ 的倍数为 $\{6,12\}$；按定义 1.9，取交集得 $U_P(S)=\{12\}$。$P$ 中 $4$ 的因数为 $\{1,2,4\}$，$6$ 的因数为 $\{1,2,3,6\}$，故 $L_P(S)=\{1,2\}$。上界集只有一个元素；下界集中 $1\preceq 2$，所以 $2$ 是下界集的最大元。按定义 1.10，$\sup_P S=12$，$\inf_P S=2$。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 题解**
+
+由 $A\subseteq A$ 得 $A\preceq A$。若 $A\preceq B$ 且 $B\preceq A$，则 $B\subseteq A$ 且 $A\subseteq B$，所以 $A=B$。若 $A\preceq B$ 且 $B\preceq C$，则 $C\subseteq B\subseteq A$，故 $A\preceq C$。因此 $\preceq$ 满足定义 1.1。
+
+按定义 1.9，$\preceq$ 下的上界 $U$ 满足对每个 $A\in\mathcal F$ 都有 $A\preceq U$，也就是 $U\subseteq A$。这些恰是包含序下的下界。在同一批候选中，$\preceq$ 下的最小元必须包含每个候选，故是包含序下的最大元。由定义 1.10 和命题 1.14，$\preceq$ 下的上确界是 $\bigcap_{A\in\mathcal F}A$。
+
+同样按定义 1.9，$\preceq$ 下的下界 $L$ 满足对每个 $A\in\mathcal F$ 都有 $L\preceq A$，也就是 $A\subseteq L$。这些恰是包含序下的上界。$\preceq$ 下的最大候选必须包含于每个候选，故是包含序下的最小候选。由定义 1.10 和命题 1.14，$\preceq$ 下的下确界是 $\bigcup_{A\in\mathcal F}A$。
+
+当 $\mathcal F=\varnothing$ 时，上确界是空交 $X$，下确界是空并 $\varnothing$。当 $\mathcal F=\{\varnothing\}$ 时，交和并都只有一个参与运算的集合 $\varnothing$，因此两个确界都是 $\varnothing$。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 题解**
+
+若 $u$ 是 $T$ 的上界，则 $T$ 的每个元素都小于或等于 $u$。由于 $S\subseteq T$，$S$ 的每个元素也满足该条件，故 $U_P(T)\subseteq U_P(S)$。若 $\ell$ 是 $T$ 的下界，则 $\ell$ 小于或等于 $T$ 的每个元素，也就小于或等于 $S$ 的每个元素，故 $L_P(T)\subseteq L_P(S)$。这里两处都用了定义 1.9。
+
+因此 $\sup_P T$ 是 $S$ 的一个上界，按定义 1.10，$\sup_P S\le\sup_P T$。而 $\inf_P T$ 是 $S$ 的一个下界，所以 $\inf_P T\le\inf_P S$。
+
+取例 1.2 的菱形 $P=\{0,p,q,1\}$，令 $S=\{0,1\}$，$T=P$。从图中可知两个子集的最小元都是 $0$，最大元都是 $1$。由命题 1.11，两者在 $P$ 中的下确界都为 $0$，上确界都为 $1$，所以两式取等，而 $p\in T\setminus S$。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 题解**
+
+按定义 1.9，$Q$ 中的元素 $u$ 是 $S$ 在 $Q$ 中的上界，当且仅当它在 $P$ 中也满足对每个 $x\in S$ 都有 $x\le u$。这是因为限制序不改变 $Q$ 中元素彼此的比较。因此
+$$
+U_Q(S)=U_P(S)\cap Q.
+$$
+若两个上确界都存在，则 $\sup_Q S\in U_P(S)$。由定义 1.10，$\sup_P S$ 是 $U_P(S)$ 的最小元，故 $\sup_P S\le\sup_Q S$。
+
+若 $s=\sup_P S$ 存在且 $s\in Q$，则 $s\in U_Q(S)$。任取 $u\in U_Q(S)$，它也属于 $U_P(S)$，所以 $s\le u$。这个比较在 $Q$ 中同样成立。由定义 1.10，$s$ 就是 $\sup_Q S$。
+
+取三个不同元素 $a,b,c$，令 $X=\{a,b,c\}$，在 $P=\mathcal P(X)$ 中取包含序。设 $S=\{\{a\},\{b\}\}$，$Q=\{\{a\},\{b\},X\}$。$S$ 的两个元素互不包含。由命题 1.14，$\sup_P S=\{a,b\}$。在 $Q$ 中，按定义 1.9，只有 $X$ 同时包含 $S$ 的两个元素，所以 $\sup_Q S=X$。由于 $c\notin\{a,b\}$，有 $\{a,b\}\subsetneq X$，所求不等式严格成立。
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 题解**
+
+从任意 $x\in S$ 出发，令 $x_0=x$。若 $x_i$ 不是 $S$ 的极大元，按定义 1.6 就能取一个 $x_{i+1}\in S$，使 $x_i<x_{i+1}$。由命题 1.4，严格偏序具有传递性，因此每个先取到的元素都严格小于任何后取到的元素，途中不会重复。若走了 $|S|$ 步，就会得到 $|S|+1$ 个不同的 $S$ 中元素。因此一定在这之前停在某个极大元 $m$。若一步未走，则 $x=m$；若走过至少一步，则 $x<m$。两种情形都有 $x\le m$。
+
+若 $S$ 只有一个极大元 $m$，上述论证对每个 $x\in S$ 都只能得到这个 $m$。于是每个 $x\in S$ 都满足 $x\le m$，按定义 1.6，$m$ 是最大元。
+
+作为无限反例，取 $P=\mathbb N\cup\{p\}$，其中 $\mathbb N=\{0,1,2,\ldots\}$，$p\notin\mathbb N$。自然数之间用通常的次序，只另加 $p\preceq p$，不让 $p$ 与任何自然数可比。定义 1.1 的自反性在两部分都成立；检验反对称性和传递性时，凡有关系连接起来的元素都在同一部分内，故这两条性质也成立。每个自然数 $n$ 都严格小于 $n+1$，不是极大元；$p$ 没有严格上方的元素，是唯一的极大元。但 $0\not\preceq p$，所以 $p$ 不是最大元。由命题 1.7，最大元若存在必是极大元，因此这个偏序集没有最大元。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 设 $n>1$，写成 $n=p_1^{e_1}\cdots p_r^{e_r}$，其中 $p_i$ 是不同的素数，$e_i\ge 1$。由正整数素因数分解的存在性与唯一性，每个正因数都唯一写成 $\prod_{i=1}^r p_i^{a_i}$，其中 $0\le a_i\le e_i$。若 $d,d'$ 的指数分别为 $(a_i)$ 和 $(b_i)$，则 $d\mid d'$ 当且仅当对每个 $i$ 都有 $a_i\le b_i$：正向比较乘积 $d\cdot(d'/d)$ 的指数，反向则可取商 $\prod_i p_i^{b_i-a_i}$。
+
+因此
+$$
+d\wedge d'=\prod_{i=1}^r p_i^{\min(a_i,b_i)},\qquad
+d\vee d'=\prod_{i=1}^r p_i^{\max(a_i,b_i)}.
+$$
+两组指数都在允许范围内。一个共同下界的指数逐项不超过 $a_i,b_i$，故逐项不超过它们的最小值；一个共同上界的指数逐项不小于它们的最大值。所写出的两个因数本身分别是共同下界和共同上界，因此确实是交与并。
+
+为检验分配律，只需在每一项指数上计算。若 $b\le c$，则 $\min(a,b)$ 同时不超过 $a$ 和 $c$，故 $\min(a,b)\le\min(a,c)$。于是
+$$
+\min(a,\max(b,c))=\min(a,c)
+=\max(\min(a,b),\min(a,c)).
+$$
+若 $c\le b$，交换 $b,c$ 得到相同的恒等式，因为两边都不随这次交换改变。故交对并分配；由命题 2.8，$D(n)$ 是分配格。若 $n=1$，则 $D(1)=\{1\}$，所有运算的结果都是 $1$，两条分配律都成立。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 两运算的定义都不区分输入顺序，且输入相同时返回该元素，所以都满足交换律和幂等律。对 $\wedge$，任意三个输入的两种括法都取三者中最小的元素，故结合律成立。对 $\vee$，若三个输入全相同，两种括法都返回这个元素；否则，每种括法中，先合并的一对若不同便得到 $2$，而 $2\vee t=2$ 对每个 $t\in S$ 都成立。若先合并的一对相同，剩下的元素必与它不同，最后一步也得到 $2$。所以 $\vee$ 满足结合律。
+
+无论 $x=y$ 还是 $x\ne y$，按通常顺序都有 $x\le x\vee y$，故 $\min(x,x\vee y)=x$。然而
+$$
+1\vee(1\wedge 0)=1\vee 0=2\ne 1.
+$$
+由 $\min(x,y)=x$ 判定的正是通常顺序，其中 $0,1$ 的最小上界是 $1$，不是给定运算算出的 $2$。
+
+若只有一个元素，两条吸收律都成立。若恰有两个元素，由交的交换律，可把它们命名为 $a,b$，使 $a\wedge b=b\wedge a=a$。第一条吸收律要求 $b\wedge(b\vee a)=b$。若 $b\vee a=a$，左边便是 $a$，所以只能有 $b\vee a=b$。再由交换律和幂等律，交、并分别是顺序 $a<b$ 下取较小者、较大者的运算。因而 $x\wedge y$ 总是不超过 $x$，$x\vee(x\wedge y)$ 必等于 $x$。第二条吸收律也成立。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** 不可比对只有 $\{a,c\}$ 和 $\{b,c\}$。对每一对，沿题给的两条链检查，唯一的共同下界是 $0$，唯一的共同上界是 $1$。因此
+$$
+a\wedge c=b\wedge c=0,\qquad a\vee c=b\vee c=1.
+$$
+可比元素取较小者为交、较大者为并，所以 $N_5$ 是格。取 $x=b,y=a,z=c$，则
+$$
+b\wedge(a\vee c)=b\wedge 1=b,\qquad
+(b\wedge a)\vee(b\wedge c)=a\vee 0=a.
+$$
+因 $a\ne b$，交对并不分配。
+
+所求双射可取为 $f(0)=1$、$f(1)=0$、$f(a)=b$、$f(b)=a$、$f(c)=c$。对偶中的两条严格递增链依次是 $(1,b,a,0)$ 和 $(1,c,0)$，经 $f$ 分别变成原序中的严格递增链 $(0,a,b,1)$ 和 $(0,c,1)$。两个不可比对经 $f$ 仍是不可比对；相等关系也由双射保持和反映。这覆盖了所有比较，故 $x\le_{\mathrm{op}}y$ 当且仅当 $f(x)\le f(y)$。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 任取 $A,B\in\mathcal F$。若其中一个有限，则 $A\cap B$ 有限；若二者都不有限，则二者的补集有限，而 $A\cap B$ 的补集是这两个有限集的并。因此 $A\cap B\in\mathcal F$。若 $A,B$ 都有限，则 $A\cup B$ 有限；否则至少一个有有限补集，$A\cup B$ 的补集包含于那个有限补集，因而也是有限的。所以 $A\cup B\in\mathcal F$。
+
+这两个集合既然都在 $\mathcal F$ 中，例题 2.9 中对共同下界与共同上界的比较仍适用，故它们就是 $\mathcal F$ 中的交与并。两条集合分配律也仍适用，因此 $\mathcal F$ 是分配格。$\varnothing$ 与 $\mathbb N$ 分别是它的最小元与最大元。
+
+令 $\mathcal A=\{\{2n\}:n\in\mathbb N\}$。若 $U\in\mathcal F$ 是 $\mathcal A$ 的上界，则它包含所有偶数，因而不是有限集。这迫使 $\mathbb N\setminus U$ 有限。奇数有无穷多个，故可以选一个属于 $U$ 的奇数 $k$。删去 $k$ 后，$U\setminus\{k\}$ 仍有有限补集，仍包含所有偶数，却是严格更小的上界。因此没有哪个上界是最小的，$\mathcal A$ 没有上确界，$\mathcal F$ 不是完备格。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 任取 $A\subseteq P$，令
+$$
+B=\{b\in P:\forall a\in A,\ b\le a\}.
+$$
+这是 $A$ 的全部下界组成的集合。按假设，$s=\sup_P B$ 存在，此处不必预先知道 $B$ 非空。对每个 $a\in A$，由 $B$ 的定义，$a$ 是 $B$ 的上界，故 $s\le a$。因此 $s$ 是 $A$ 的下界；若 $A$ 为空，这个条件自动成立。另一方面，因为 $s$ 是 $B$ 的上界，每个 $A$ 的下界 $b$ 都满足 $b\le s$。故 $s$ 是 $A$ 的最大下界。这样每个子集都有下确界，再加上假设中的上确界，由定义 2.11 得 $P$ 是完备格。
+
+只要求非空子集有上确界则不够。取 $P=\{0,-1,-2,\ldots\}$，用通常的大小顺序。任取非空子集 $A\subseteq P$，集合 $\{-a:a\in A\}$ 有最小元：从中任选一个数 $m$，只需在其中不超过 $m$ 的有限个候选数里取最小的。将这个最小元取负，就得到 $A$ 的最大元。最大元本身是上界，而且作为 $A$ 的成员不超过任何上界，故它是 $A$ 的上确界。但 $P$ 没有最小元，因为对每个 $x\in P$，都有 $x-1\in P$ 且 $x-1<x$。所以空集在 $P$ 中没有上确界，$P$ 不完备。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 使用实数的确界性质：非空且在实数中有上界的集合有实数上确界，非空且在实数中有下界的集合有实数下确界。若 $B$ 是 $L_1$ 的任意非空子集，则 $0$、$1$ 分别是它的实数下界和上界。任取 $b\in B$，有
+$$
+0\leq \inf_{\mathbb R} B\leq b\leq \sup_{\mathbb R} B\leq 1.
+$$
+因此这两个实数确界都在 $L_1$ 中。它们在整个实数序中已经分别是最大的下界和最小的上界，限制到 $L_1$ 后仍然如此。由命题 3.2，$L_1$ 的空上确界是 $0$，空下确界是 $1$。所以 $L_1$ 是完备格。
+
+令 $A=(0,1)$。在两个偏序集中，$0$ 都是 $A$ 的下界，而任何 $x>0$ 都不是下界，因为 $x/2\in A$ 且 $x/2<x$。所以 $A$ 在两者中的下确界都是 $0$。在 $L_1$ 中，$1$ 是 $A$ 的上界，而每个 $x<1$ 都不是上界，因为 $(x+1)/2\in A$ 且 $(x+1)/2>x$。故 $A$ 在 $L_1$ 中的上确界是 $1$，在 $L_2$ 中则根本没有上界。
+
+$L_2$ 有最小元素 $0$，但没有最大元素，因为对每个 $x\in L_2$，$(x+1)/2$ 都是更大的成员。由命题 3.2，$L_2$ 的空上确界是 $0$，空下确界不存在。由定义 3.1，$L_2$ 不是完备格。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 空交是 $\mathbb N$，它的补集为空，故属于 $\mathcal C$。对非空的有限子族，若其中有一个有限集，交集包含于该有限集，因而有限。若各成员都余有限，则交集的补集是各成员补集的并，是有限多个有限集的并，因而有限。故 $\mathcal C$ 对有限交封闭。
+
+对每个 $n\in\mathbb N$，集合 $\mathbb N\setminus\{2n+1\}$ 都余有限，但
+$$
+\bigcap_{n\in\mathbb N}\bigl(\mathbb N\setminus\{2n+1\}\bigr)=E.
+$$
+偶数集 $E$ 和它的补集都无限，故 $E\notin\mathcal C$，任意交封闭性失败。
+
+再直接检查上界。$U\in\mathcal C$ 是 $\{\{e\}:e\in E\}$ 的上界，当且仅当 $E\subseteq U$。这样的 $U$ 不能是有限集，所以必为余有限集。由于 $\mathbb N\setminus U$ 有限而奇数有无限多个，$U$ 含某个奇数 $o$。删去 $o$ 后，$U\setminus\{o\}$ 仍余有限，也仍包含 $E$，是一个严格更小的上界。因此这个子族有上界（例如 $\mathbb N$），却没有最小上界。由定义 3.1，$(\mathcal C,\subseteq)$ 不是完备格。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 由 $X\subseteq c(X)\subseteq X$ 得 $c(X)=X$，所以空交 $X$ 属于 $\mathcal C$。设 $\mathcal A$ 是 $\mathcal C$ 的非空子族，记 $D=\bigcap\mathcal A$。对每个 $C\in\mathcal A$，有 $D\subseteq C$，从而由单调性得 $c(D)\subseteq c(C)=C$。因此 $c(D)\subseteq D$。又由题设有 $D\subseteq c(D)$，故 $c(D)=D$。所以 $D\in\mathcal C$，任意交封闭性得证。
+
+现在取任意 $A\subseteq X$。由 $c(c(A))=c(A)$ 可知 $c(A)\in\mathcal C$，且 $c(A)$ 包含 $A$。若 $C\in\mathcal C$ 也包含 $A$，则单调性给出 $c(A)\subseteq c(C)=C$。因此 $c(A)$ 是包含 $A$ 的最小成员。由命题 3.6，对这个任意交封闭族，最小成员正是 $\bigcap\{C\in\mathcal C:A\subseteq C\}$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 两个映射都是完备格上的单调自映射，故定理 3.10 保证所需的不动点存在。由于
+$$
+F(p_G)\leq G(p_G)=p_G,
+$$
+$p_G$ 属于 $\{x\in L:F(x)\leq x\}$。按定理 3.10，$p_F$ 是这批元素的下确界，故 $p_F\leq p_G$。同样，
+$$
+q_F=F(q_F)\leq G(q_F),
+$$
+所以 $q_F$ 属于 $\{x\in L:x\leq G(x)\}$。按同一定理，$q_G$ 是这批元素的上确界，故 $q_F\leq q_G$。
+
+两式可以同时取等号。取三元素链 $L=\{0,1,2\}$，用通常次序。非空子集的最大、最小元素就是上、下确界，空上确界为 $0$、空下确界为 $2$，故它是完备格。令两个映射都固定 $0$ 和 $2$，并令 $F(1)=0$、$G(1)=2$。按输入 $0,1,2$ 的顺序，两个映射的输出分别为 $0,0,2$ 和 $0,2,2$，都不下降，所以都单调。它们逐点满足 $F(x)\leq G(x)$，且在 $1$ 处严格，但最小不动点都是 $0$，最大不动点都是 $2$。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 若 $A\subseteq A'$，则从 $A\cap\mathbb N$ 中的数取后继所得到的每个数，也能从 $A'\cap\mathbb N$ 中得到。若 $\mathbb N\subseteq A$，则也有 $\mathbb N\subseteq A'$，所以 $B(A)\subseteq B(A')$；若 $\mathbb N$ 不包含于 $A$，则 $B(A)=\varnothing$，同一包含关系仍成立。再加上两边共有的 $\{0\}$，得到 $F(A)\subseteq F(A')$。
+
+对每个 $k\in\mathbb N$，有 $A_k=\{n\in\mathbb N:n<k\}$。当 $k=0$ 时右边是空集。若公式对 $k$ 成立，则 $k\notin A_k$，所以 $B(A_k)=\varnothing$。取这些自然数的后继再添入 $0$，所得恰是 $\{n\in\mathbb N:n<k+1\}$，归纳完成。由命题 3.4，这一族的上确界是并集。每个 $A_k$ 都包含于 $\mathbb N$，而每个 $n\in\mathbb N$ 都属于 $A_{n+1}$，所以这个并集是 $\mathbb N$。然而 $F(\mathbb N)=X$：$0$ 与所有自然数的后继合起来是 $\mathbb N$，而 $B(\mathbb N)=\{\ast\}$。故所得上确界不是不动点。
+
+若 $A=F(A)$，则 $0\in A$，并且每当 $n\in A\cap\mathbb N$，都有 $n+1\in F(A)=A$。由归纳，$\mathbb N\subseteq A$，于是 $\ast\in B(A)\subseteq F(A)=A$。所以 $A=X$。反过来，$F(X)$ 含 $0$、所有自然数的后继以及 $\ast$，因此 $F(X)=X$。唯一的不动点是 $X$。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 在 $P$ 的三个生成比较 $a<c$、$b<c$、$c<d$ 下，像分别满足 $u\le_Q w$、$v\le_Q w$、$w\le_Q w$。传递性保证由这些比较生成的其余比较也被保持，反身性则保证相等时的比较被保持。因此 $f$ 单调。
+
+按命题 4.4 的记号，
+$$
+S_u=\{a\},\qquad S_v=\{b\},\qquad S_w=P.
+$$
+前两个集合的最大元分别为 $a,b$；第三个的最大元是 $d$，因为 $a,b,c$ 都在 $d$ 下方。因此右伴随存在且唯一，由
+$$
+g(u)=a,\qquad g(v)=b,\qquad g(w)=d
+$$
+给出。
+
+$\{a,b\}$ 在 $P$ 中的上界是 $c,d$，最小的是 $c$。像集 $\{u,v\}$ 在 $Q$ 中唯一的上界是 $w$。因为 $f(c)=w$，所以 $f$ 保持了 $\{a,b\}$ 的上确界。最后，$a,b$ 在 $P$ 中没有共同下界，$u,v$ 在 $Q$ 中也没有共同下界，故两边都没有最小元。空集的上界是所在偏序集的所有元素，所以两边都没有空集的上确界。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 由闭包算子的幂等性，$c(c(x))=c(x)$，所以 $c(x)\in K$，从而 $r$ 的值确实在 $K$ 中。$r$ 单调，因为 $c$ 单调且 $K$ 沿用 $P$ 中的序；$i$ 单调也是因为两边的比较相同。
+
+任取 $x\in P$ 与 $z\in K$。若 $r(x)\le_K z$，则由扩张性，
+$$
+x\le_P c(x)\le_P z=i(z).
+$$
+反之，若 $x\le_P i(z)=z$，则由 $c$ 的单调性和 $z$ 是不动点，有 $c(x)\le_P c(z)=z$，即 $r(x)\le_K z$。由定义 4.1，$r\dashv i$。
+
+若 $S\subseteq K$ 在 $P$ 中有上确界 $p$，命题 4.8 应用于左伴随 $r$，给出 $r[S]$ 在 $K$ 中的上确界 $r(p)=c(p)$。由于 $r$ 固定 $S$ 的每个成员，$r[S]=S$，所以这正是所求的上确界。
+
+例如，在按包含排序的 $\mathcal{P}(\{a,b,d\})$ 上定义 $c$：若 $A$ 同时包含 $a,b$，就令 $c(A)=A\cup\{d\}$；否则令 $c(A)=A$。两种情况都有 $A\subseteq c(A)$。若 $A\subseteq B$ 且 $A$ 同时包含 $a,b$，则 $B$ 也包含它们，所以 $A\cup\{d\}\subseteq B\cup\{d\}$；若 $A$ 不同时包含 $a,b$，则 $c(A)=A\subseteq B\subseteq c(B)$。这证明了单调性。第一次应用 $c$ 不改变 $a,b$ 是否都在集合中；当需要加入 $d$ 时，第一次已经将它加入。因此 $c$ 幂等，是闭包算子。现在取 $S=\{\{a\},\{b\}\}$，两个成员都是不动点，但它们在原幂集中的上确界 $\{a,b\}$ 不是不动点。在 $K$ 中，上确界是 $\{a,b,d\}$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 令 $q=\bigwedge_Q T$。按前章关于上下界的定义，下确界是所有下界中的最大元。对每个 $t\in T$，有 $q\le_Q t$，故由 $g$ 的单调性得 $g(q)\le_P g(t)$。因此 $g(q)$ 是 $g[T]$ 的下界。
+
+任取 $g[T]$ 的下界 $x\in P$。对每个 $t\in T$，由 $x\le_P g(t)$ 和定义 4.1 得 $f(x)\le_Q t$。所以 $f(x)$ 是 $T$ 的下界，满足 $f(x)\le_Q q$。再次使用伴随不等式，得到 $x\le_P g(q)$。因此 $g(q)$ 是 $g[T]$ 的最大下界，所求的等式成立。
+
+若 $T=\varnothing$，每个元素都是空集的下界。因此结论是：若 $Q$ 有最大元，则 $P$ 也有最大元，且 $g$ 把前者送到后者。
+
+在练习 4.1 中，$\{u,v\}$ 在 $Q$ 中的上确界是 $w$，且 $g(w)=d$。但 $g[\{u,v\}]=\{a,b\}$ 在 $P$ 中的上确界是 $c$，不等于 $d$。可见右伴随未必保持上确界。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 若 $f$ 有右伴随，由命题 4.8，$f$ 保持所有在 $P$ 中已存在的上确界。
+
+反之，若 $f$ 保持所有这些上确界，则每个 $p_y=\bigvee_P S_y$ 都满足
+$$
+f(p_y)=\bigvee_Q f[S_y]\le_Q y.
+$$
+最后的不等式是因为 $S_y$ 的定义保证 $y$ 是 $f[S_y]$ 的上界；即使 $S_y$ 为空，这个上界条件也成立。因此 $p_y\in S_y$。它又是 $S_y$ 的上界，故是 $S_y$ 的最大元。由命题 4.4，右伴随存在且由 $g(y)=p_y$ 给出。
+
+作为反例，设 $P=\mathcal{P}(\{a,b\})$ 按包含排序，$Q=\{0,1\}$ 按 $0<1$ 排序。令 $f(\{a,b\})=1$，其余子集的像一律为 $0$。若 $A\subseteq B$ 且 $f(A)=1$，则 $A=B=\{a,b\}$；若 $f(A)=0$，则 $0\le_Q f(B)$。所以 $f$ 单调。此时
+$$
+S_0=\{\varnothing,\{a\},\{b\}\},\qquad S_1=P.
+$$
+二者都非空，上确界也都是 $\{a,b\}$：任何上界都必须同时包含 $a$ 和 $b$。但 $\{a,b\}\notin S_0$，所以 $S_0$ 没有最大元。命题 4.4 因而排除了右伴随。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 若 $A\subseteq A'$，则 $A'$ 中每件物品都有的特征，$A$ 中每件物品也有，所以 $\alpha(A')\subseteq\alpha(A)$。若 $B\subseteq B'$，一件物品只要具备 $B'$ 中的全部特征，就具备 $B$ 中的全部特征，所以 $\beta(B')\subseteq\beta(B)$。两个映射都反单调。
+
+对任意 $A\subseteq X$、$B\subseteq Y$，$B\subseteq\alpha(A)$ 与 $A\subseteq\beta(B)$ 都是在说：$A$ 中每件物品都具有 $B$ 中每项特征。$A$ 或 $B$ 为空时，这一断言仍成立，因为没有违反条件的物品与特征对。所以定义 4.11 的等价式成立。
+
+没有物品需要检查时，每个特征都满足要求，故 $\alpha(\varnothing)=Y$。没有特征需要满足时，每件物品都符合要求，故 $\beta(\varnothing)=X$。由于 $\alpha(\{3\})=\{b\}$，且物品 $1,3$ 都具有 $b$，得到 $\beta(\alpha(\{3\}))=\{1,3\}$。
+
+由命题 4.12，$\beta\circ\alpha$ 的不动点恰好是 $\beta$ 的像。按题给特征逐项筛选，例如同时具有 $a,b$ 的只有物品 $1$，同时具有 $b,c$ 的物品则没有。各个输入的结果为
+$$
+\begin{array}{c|c}
+B & \beta(B)\\ \hline
+\varnothing & X\\
+\{a\} & \{1,2\}\\
+\{b\} & \{1,3\}\\
+\{c\} & \{2\}\\
+\{a,b\} & \{1\}\\
+\{a,c\} & \{2\}\\
+\{b,c\} & \varnothing\\
+\{a,b,c\} & \varnothing
+\end{array}
+$$
+去掉重复值，全部不动点是 $\varnothing,\{1\},\{2\},\{1,2\},\{1,3\},X$。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 全部理想是
+$$
+\{a\},\qquad \{b\},\qquad \{a,b,c\},\qquad \{a,b,d\}.
+$$
+它们分别是 $a,b,c,d$ 的主理想，由命题 5.4 都是理想。为说明没有遗漏，设 $I$ 是理想。若 $c\in I$，则下闭性要求 $a,b\in I$，而 $c,d$ 在 $P$ 中没有共同上界，所以 $d\notin I$。这时 $I=\{a,b,c\}$。若 $d\in I$，也必须有 $a,b\in I$ 且 $c\notin I$，故 $I=\{a,b,d\}$。若 $c,d$ 都不在 $I$ 中，则 $I$ 是 $\{a,b\}$ 的非空子集；它不能同时含有 $a,b$，因为这两个元素没有留在 $\{a,b\}$ 内的共同上界。
+
+$\downarrow a$ 与 $\downarrow b$ 的共同上界恰为 $\{a,b,c\}$ 和 $\{a,b,d\}$。这两个上界互不包含，所以其中没有最小者，二者没有上确界。
+
+按第三章命题 3.2，每个理想都是空族的上界。若空族有上确界，它就必须是最小理想，从而同时包含在 $\{a\}$ 和 $\{b\}$ 中。二者交集为空，而理想非空，所以空族也没有上确界。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 对非空有限子集的元素个数作归纳。若子集只有一个元素，该元素就是属于 $I$ 的共同上界。设 $\{x_1,\ldots,x_n\}\subseteq I$ 已有共同上界 $u\in I$，再加入 $x_{n+1}\in I$。按定义 5.1，由 $I$ 的有向性可取 $v\in I$ 使 $u\le v$ 且 $x_{n+1}\le v$。由传递性，前 $n$ 个元素也都不超过 $v$，因此 $v$ 是新子集的共同上界，归纳完成。
+
+若 $I$ 本身有限，它是自己的一个非空有限子集，因而有共同上界 $u\in I$。这就是说 $u$ 是 $I$ 的最大元。由命题 5.4，$I=\downarrow u$。若 $P$ 有限，则它的每个理想都有限，故每个理想都是主理想嵌入的像，嵌入为满射。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 在链 $Q$ 中，每个非空子集都是有向的。设 $D\subseteq Q$ 非空。若 $t\in D$，则 $t$ 是 $D$ 的最大元，也是上确界。若 $D\subseteq\mathbb{N}_0$ 且在 $\mathbb{N}_0$ 中有上界，则 $D$ 包含在某个有限初段内，有最大元，该最大元仍是 $D$ 在 $Q$ 中的上确界。若 $D\subseteq\mathbb{N}_0$ 且在 $\mathbb{N}_0$ 中没有上界，则 $t$ 是它在 $Q$ 中的唯一上界。三种情形都存在上确界，所以 $Q$ 是 dcpo。
+
+特别地，$\bigvee_Q\mathbb{N}_0=t$。但没有 $n\in\mathbb{N}_0$ 满足 $t\le n$。以 $D=\mathbb{N}_0$ 检验定义 5.9，可知 $t$ 在 $Q$ 中不紧。
+
+在 $Q$ 中计算主理想时，$\downarrow n=\{0,\ldots,n\}$，这些主理想按包含排成非空链。由命题 5.6，
+$$
+\bigvee_{\operatorname{Idl}(Q)}\{\downarrow n:n\in\mathbb{N}_0\}
+=\bigcup_{n\in\mathbb{N}_0}\downarrow n
+=\mathbb{N}_0
+\subsetneq \downarrow t=Q.
+$$
+由定理 5.10，$\downarrow t$ 是紧元，尽管它是无限集。这也说明，主理想嵌入虽保留原来的次序，却未必保留原来已有的有向上确界。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 由于 $I$ 非空，两个投影都非空。若 $a\in A$ 且 $a'\le a$，取 $b$ 使 $(a,b)\in I$。由 $(a',b)\le(a,b)$ 和 $I$ 的下闭性，$(a',b)\in I$，故 $a'\in A$。若 $b\in B$ 且 $b'\le b$，取 $a$ 使 $(a,b)\in I$；由 $(a,b')\le(a,b)$ 得 $(a,b')\in I$，故 $b'\in B$。因此两个投影都是非空下集，而 $\mathbb{N}_0$ 中任意两数的较大者仍是这两数之一，故两个投影都是理想。
+
+按投影的定义，$I\subseteq A\times B$。任取 $(a,b)\in A\times B$，可在 $I$ 中分别找到 $(a,b_0)$ 与 $(a_0,b)$。由 $I$ 的有向性，存在 $(r,s)\in I$ 同时在这两点上方，于是 $a\le r$、$b\le s$。所以 $(a,b)\le(r,s)$，由下闭性得 $(a,b)\in I$，从而 $I=A\times B$。
+
+反过来，若 $A,B$ 都是 $\mathbb{N}_0$ 的理想，则 $A\times B$ 非空，且由两个坐标各自的下闭性可知它是下集。给定 $(a_1,b_1),(a_2,b_2)\in A\times B$，点 $(\max\{a_1,a_2\},\max\{b_1,b_2\})$ 仍在 $A\times B$ 中，且同时在两点上方。故 $A\times B$ 是理想。
+
+沿用例题 5.2 的记号 $I_m=\{0,\ldots,m\}$。对任意 $(m,n)\in P$，有 $\downarrow(m,n)=I_m\times I_n$。由定理 5.10，紧元恰为这些 $I_m\times I_n$，其中 $m,n$ 可取任意非负整数。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 对每个 $S\subseteq\mathbb{N}_0$，$I_S$ 都含有元素 $\varnothing$，所以 $I_S$ 本身不是空集。若 $F\in I_S$ 且 $G\in P$ 满足 $G\subseteq F$，则 $G\subseteq S$，故 $G\in I_S$。若 $F,G\in I_S$，则 $F\cup G$ 仍是 $S$ 的有限子集，并且同时包含 $F,G$。按定义 5.1，$I_S$ 是理想。
+
+给定理想 $I$，令 $S=\bigcup_{G\in I}G$。每个 $G\in I$ 都是 $S$ 的有限子集，因此 $I\subseteq I_S$。反过来，任取 $F\in I_S$。若 $F=\varnothing$，因为 $I$ 非空且是下集，故 $F\in I$。若 $F\ne\varnothing$，则每个 $x\in F$ 都在某个 $G\in I$ 中，因而 $\{x\}\in I$。对由这些单点集组成的非空有限子集使用练习 5.2，得到一个共同上界 $H\in I$。这里的次序是包含，所以 $F\subseteq H$。由下闭性，$F\in I$，从而 $I=I_S$。
+
+若 $S\subseteq T$，则每个 $S$ 的有限子集也是 $T$ 的有限子集，因此 $I_S\subseteq I_T$。若 $I_S\subseteq I_T$，则对每个 $x\in S$，都有 $\{x\}\in I_S\subseteq I_T$，故 $x\in T$。于是 $I_S\subseteq I_T$ 当且仅当 $S\subseteq T$，这也给出表示的唯一性。
+
+若 $S$ 有限，则 $S\in P$ 且 $I_S=\downarrow S$，由定理 5.10 知 $I_S$ 紧。若 $I_S$ 紧，则由同一定理，$I_S=\downarrow F=I_F$，其中 $F\in P$ 是有限集。表示的唯一性给出 $S=F$。因此紧元恰好是以有限 $S$ 得到的那些 $I_S$，其中也包括 $I_\varnothing=\{\varnothing\}$。
+
+</div>

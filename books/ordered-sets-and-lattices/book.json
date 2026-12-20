@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "id": "ordered-sets-and-lattices",
+  "title": "序理论与格",
+  "description": "从偏序、上下界和格进入分配性、完备格与序代数。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "partial-orders-and-bounds",
+      "file": "01_partial_orders_and_bounds.md",
+      "title": "第一章　偏序、链与上下界"
+    },
+    {
+      "id": "lattices-and-distributivity",
+      "file": "02_lattices_and_distributivity.md",
+      "title": "第二章　格、分配律与对偶"
+    },
+    {
+      "id": "complete-lattices-and-monotone-maps",
+      "file": "03_complete_lattices_and_monotone_maps.md",
+      "title": "第三章　完备格与单调映射"
+    },
+    {
+      "id": "galois-connections-and-closures",
+      "file": "04_galois_connections_and_closures.md",
+      "title": "第四章　Galois 连接与闭包"
+    },
+    {
+      "id": "principal-ideals-and-ideal-completion",
+      "file": "05_principal_ideals_and_ideal_completion.md",
+      "title": "第五章　主理想与偏序的理想完备化"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

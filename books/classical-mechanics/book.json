@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "id": "classical-mechanics",
+  "title": "经典力学的数学基础",
+  "description": "从位置、速度和力学演化走向能量、Lagrange 与 Hamilton 系统。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "motion-and-energy",
+      "file": "01_motion_and_energy.md",
+      "title": "第一章　一维运动与能量守恒"
+    },
+    {
+      "id": "momentum-and-central-motion",
+      "file": "02_momentum_and_central_motion.md",
+      "title": "第二章　动量、角动量与中心力"
+    },
+    {
+      "id": "generalized-coordinates-and-lagrange-equations",
+      "file": "03_generalized_coordinates_and_lagrange_equations.md",
+      "title": "第三章　广义坐标与 Lagrange 方程"
+    },
+    {
+      "id": "hamiltonian-form-and-energy",
+      "file": "04_hamiltonian_form_and_energy.md",
+      "title": "第四章　从 Lagrange 方程到 Hamilton 方程"
+    },
+    {
+      "id": "poisson-brackets-in-canonical-coordinates",
+      "file": "05_poisson_brackets_in_canonical_coordinates.md",
+      "title": "第五章　正则坐标中的 Poisson 括号"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -480,3 +480,283 @@ $$
 因此 $y$ 与 $M$ 正交。这一步只用了最近点的假设和内积展开，没有使用完备性。由上面的论证，$y=0$，即 $m=e_1$；但 $\langle e_1,b\rangle=1/2$，所以 $e_1\notin M$。因此最近点不存在。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1　解答。** 由定理 6.2，$F$ 属于复对偶，表示向量是 $v$，范数为 $\|v\|=\sqrt2$。但 $G(iv)=-iG(v)$，且 $G(v)=2\ne 0$，所以 $G$ 不满足复线性。
+
+令 $u=v/\sqrt2$。对任意单位向量 $x$，置 $\lambda=\langle x,u\rangle$、$w=x-\lambda u$。由于 $\langle w,u\rangle=0$，展开内积得
+$$
+1=\|x\|^2=|\lambda|^2+\|w\|^2,\qquad F(x)=\sqrt2\,\lambda.
+$$
+所以 $|F(x)|=\sqrt2$ 当且仅当 $w=0$。全部取等号的单位向量恰为 $\lambda v/\sqrt2$，其中 $\lambda\in\mathbb C$、$|\lambda|=1$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2　解答。** 令 $M=\ker f$。由命题 6.1，$M$ 闭。由定理 6.2，$y\ne 0$，且 $f(y)=\|y\|^2$。对任意 $m\in M$，有 $\langle m,y\rangle=f(m)=0$，所以由共轭对称性，$y\in M^\perp$。现在
+$$
+x=\left(x-\frac{f(x)}{\|y\|^2}y\right)+\frac{f(x)}{\|y\|^2}y.
+$$
+第一项的读数为零，第二项在 $M^\perp$ 中。第五章的闭子空间投影定理适用于 Hilbert 空间 $H$ 和闭线性子空间 $M$，所以第一项是 $P_Mx$，也是 $M$ 中的唯一最近点。于是
+$$
+\operatorname{dist}(x,M)=\|x-P_Mx\|=\frac{|f(x)|}{\|y\|}.
+$$
+
+令 $x_*=y/\|y\|^2$，则 $f(x_*)=1$。所有满足 $f(x)=1$ 的向量恰为 $x_*+m$，其中 $m\in M$。因 $x_*\in M^\perp$，有
+$$
+\|x_*+m\|^2=\|x_*\|^2+\|m\|^2.
+$$
+因此唯一的最小范数向量是 $x_*$，范数为 $1/\|y\|=1/\|f\|$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3　解答。** 假设有一个有界线性延拓 $L$。对每个正整数 $N$，令 $s_N=\sum_{n=1}^{N}|a_n|^2$，取
+$$
+x^{(N)}=(\overline{a_1},\ldots,\overline{a_N},0,\ldots).
+$$
+则 $L(x^{(N)})=L_0(x^{(N)})=s_N$，而 $\|x^{(N)}\|_2=\sqrt{s_N}$。有界性给出 $s_N\le\|L\|\sqrt{s_N}$，所以 $s_N\le\|L\|^2$；当 $s_N=0$ 时这个结论也成立。由于 $s_N$ 单调不减，$\sum_{n\ge 1}|a_n|^2$ 有限。
+
+反过来，若这一级数有限，令 $y=(\overline{a_n})_{n\ge 1}\in\ell^2(\mathbb F)$。在带通常内积的 Hilbert 空间 $\ell^2(\mathbb F)$ 上，定理 6.2 给出有界线性泛函
+$$
+L(x)=\langle x,y\rangle=\sum_{n=1}^{\infty}a_nx_n,\qquad
+\|L\|=\|y\|_2=\left(\sum_{n=1}^{\infty}|a_n|^2\right)^{1/2}.
+$$
+这里的级数绝对收敛：对前 $N$ 项用有限维的 Cauchy–Schwarz 不等式，绝对值的部分和不超过 $\|y\|_2\|x\|_2$。在有限支撑向量上，此式与 $L_0$ 一致。
+
+任意 $x\in\ell^2(\mathbb F)$ 的截断都在 $c_{00}(\mathbb F)$ 中，并按 $\|\cdot\|_2$ 收敛到 $x$，因为平方误差是平方可和级数的尾和。两个有界线性延拓在每个截断上取值相同，由连续性，它们在 $x$ 上也取值相同。这证明了唯一性。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4　解答。** $M$ 中的 Cauchy 列先在 $H$ 中有极限，而 $M$ 闭，故极限仍在 $M$ 中。因此 $M$ 带继承的内积是 Hilbert 空间。对 $M$ 应用定理 6.2，得到唯一的 $v\in M$ 使 $g(m)=\langle m,v\rangle$ 对所有 $m\in M$ 成立，且 $\|v\|=\|g\|$。
+
+对 $H$ 应用同一定理，每个有界线性延拓必形如 $\widetilde g(x)=\langle x,y\rangle$，其中 $y\in H$。它在 $M$ 上等于 $g$，当且仅当 $\langle m,y-v\rangle=0$ 对所有 $m\in M$ 成立，也就是 $y-v\in M^\perp$。所以所有延拓的表示向量恰为 $v+w$，其中 $w\in M^\perp$。由定理 6.2 的范数等式和 $v$、$w$ 的正交性，
+$$
+\|\widetilde g\|^2=\|v+w\|^2=\|g\|^2+\|w\|^2.
+$$
+因此等范当且仅当 $w=0$。第五章的闭子空间投影定理适用于 $H$ 和 $M$，给出 $x-P_Mx\in M^\perp$。于是唯一的等范延拓为
+$$
+\widetilde g(x)=\langle x,v\rangle=\langle P_Mx,v\rangle=g(P_Mx)
+\qquad (x\in H).
+$$
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5　解答。** 反例 6.5 中的估计 $|h(x)|\le\|x\|_2/\sqrt3$ 说明 $h$ 连续，故其零集 $M$ 在 $V$ 中闭。它是线性子空间，且 $h(e_1)=i/2\ne 0$，所以 $M\ne V$。
+
+若有非零的 $z\in M^\perp$，则 $h(z)\ne 0$；否则 $z\in M$，从而 $z$ 与自身正交。对任意 $x\in V$，向量 $x-\frac{h(x)}{h(z)}z$ 属于 $M$，所以它与 $z$ 的内积为零。整理得
+$$
+h(x)=\frac{h(z)}{\|z\|_2^2}\langle x,z\rangle
+    =\left\langle x,\frac{\overline{h(z)}}{\|z\|_2^2}z\right\rangle.
+$$
+这给出了 $h$ 在 $V$ 中的表示向量，与反例 6.5 矛盾。因此 $M^\perp=\{0\}$。
+
+再设某个 $x\in V\setminus M$ 有最近点 $m_0\in M$，记 $r=x-m_0$。任取非零 $v\in M$，置 $t=\langle r,v\rangle/\|v\|_2^2$，则 $\langle r-tv,v\rangle=0$。由于 $m_0+tv\in M$，由正交时的平方范数公式得到
+$$
+\|x-(m_0+tv)\|_2^2
+=\|r-tv\|_2^2
+=\|r\|_2^2-|t|^2\|v\|_2^2.
+$$
+最近点的性质迫使 $t=0$。这对每个非零 $v\in M$ 成立，故 $r\in M^\perp=\{0\}$。于是 $x=m_0\in M$，矛盾。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 若 $p\in D$，则 $S\setminus\{p\}$ 是开集：对任意 $q\ne p$，开球 $B(q,d(q,p)/2)$ 不含 $p$。这个补集也是稠密的。否则有非空开集与它不相交，该开集只能是 $\{p\}$，与 $p$ 不是孤立点矛盾。
+
+若 $D$ 为空，其补集就是 $S$。若 $D$ 非空，将它列为 $p_1,p_2,\ldots$；有限时可重复列出其中的点。于是
+$$
+S\setminus D=\bigcap_{n=1}^{\infty}(S\setminus\{p_n\}).
+$$
+空间 $S$ 完备，右边各集合稠密且开，由定理 7.2，$S\setminus D$ 稠密。
+
+若 $S$ 本身至多可数，取 $D$ 为 $S$ 中所有非孤立点组成的集合。它满足上面的条件，所以其补集，也就是孤立点集合，在 $S$ 中稠密。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 取值和积分都是线性的。对闭区间上的连续实函数，Riemann 积分的绝对值不超过区间长度乘函数绝对值的上界。因此
+$$
+|A_nf|\le n\frac1n\|f\|_\infty=\|f\|_\infty,\qquad
+|\delta_0f|\le\|f\|_\infty.
+$$
+这说明两类泛函都有界。用常值函数 $f=1$ 检验，得到 $\|A_n\|=\|\delta_0\|=1$。又因为
+$$
+|A_nf-\delta_0f|
+=\left|n\int_0^{1/n}(f(t)-f(0))\,dt\right|
+\le \sup_{0\le t\le 1/n}|f(t)-f(0)|,
+$$
+而 $f$ 在 $0$ 处连续，所以 $A_nf\to\delta_0f$。
+
+三角不等式给出 $\|A_n-\delta_0\|\le 2$。为求下界，固定 $n$，对 $0<a<1/n$ 取
+$$
+g_a(t)=\min\{2t/a-1,1\}.
+$$
+则 $\|g_a\|_\infty=1$、$g_a(0)=-1$。$g_a$ 在 $[0,a]$ 上的积分为零，在 $[a,1/n]$ 上恒为 $1$，故
+$$
+A_ng_a=1-na,\qquad (A_n-\delta_0)g_a=2-na.
+$$
+令 $a$ 趋于零，得到 $\|A_n-\delta_0\|=2$。
+
+这个范数不能取到。若 $\|f\|_\infty\le 1$ 且 $|A_nf-f(0)|=2$，则 $A_nf$ 与 $f(0)$ 必须分别取 $[-1,1]$ 的两个端点。必要时用 $-f$ 替换 $f$，可设 $f(0)=1$、$A_nf=-1$。由连续性，可取 $0<b<1/n$，使 $f$ 在 $[0,b]$ 上非负；其余地方也有 $f\ge -1$。于是 $A_nf\ge -1+nb>-1$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 趋零的序列有界，且逐项相加或数乘仍趋零。上确界范数的范数性质来自逐坐标应用实数绝对值的范数性质。
+
+设 $(x^{(j)})$ 是 $c_0$ 中的 Cauchy 序列。因为
+$$
+|x_k^{(j)}-x_k^{(\ell)}|\le \|x^{(j)}-x^{(\ell)}\|_\infty,
+$$
+每个坐标都在 $\mathbb R$ 中收敛，记极限为 $x_k$。给定 $\varepsilon>0$，取 $J$，使 $j,\ell\ge J$ 时上式右端小于 $\varepsilon/2$。固定 $j\ge J$，对每个 $k$ 令 $\ell\to\infty$，得 $|x_k^{(j)}-x_k|\le\varepsilon/2$。因为这个固定的 $x^{(j)}$ 属于 $c_0$，当 $k$ 足够大时，$|x_k^{(j)}|<\varepsilon/2$，于是 $|x_k|<\varepsilon$。这证明 $x=(x_k)$ 属于 $c_0$。再对所有 $k$ 取上确界，得到 $\|x^{(j)}-x\|_\infty\le\varepsilon/2$ 对 $j\ge J$ 成立，故 $c_0$ 完备。
+
+对任意 $x\in c_0$，保留前 $m$ 项、把其余项置零，得到一个属于 $c_{00}$ 的序列。它与 $x$ 的距离是 $\sup_{k>m}|x_k|$，随 $m\to\infty$ 趋于零，所以 $c_{00}$ 稠密。
+
+$T_n$ 线性，且 $|T_nx|\le n\|x\|_\infty$。例 7.7 中的 $e_n$ 仍在 $c_0$ 的闭单位球中，因此 $\|T_n\|=n$。对 $x_k=k^{-1/2}$，有 $x\in c_0$，但 $T_nx=\sqrt n$ 无界。对比之下，每个 $x\in c_{00}$ 的读数最终都是零。这说明即便定义域是 Banach 空间，只在稠密子集上有点态界，也不能推出一致有界。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 对每个 $x\in X$，序列 $(T_nx)$ 在 $Y$ 中收敛，所以它有界：足够靠后的项距极限不超过 $1$，其余只有有限项。因此这族算子在整个 $X$ 上点态有界。由定理 7.5，存在 $M\ge 0$，使 $\|T_n\|\le M$ 对所有 $n$ 成立。
+
+对 $x,y\in X$ 和标量 $a,b$，在线性等式 $T_n(ax+by)=aT_nx+bT_ny$ 中取范数意义下的极限，得到 $T(ax+by)=aTx+bTy$。这里加法和数乘保极限，由范数的三角不等式和齐次性可得。又因为 $\|T_nx\|_Y\le M\|x\|_X$，而范数连续，取极限给出 $\|Tx\|_Y\le M\|x\|_X$。所以 $T$ 有界线性，且 $\|T\|\le M$。
+
+现在给定 $\varepsilon>0$，取 $\delta=\varepsilon/[3(1+2M)]$。以 $K$ 中各点为中心、半径为 $\delta$ 的开球覆盖 $K$。由紧性，可选有限多个中心 $x_1,\ldots,x_s\in K$，使这些球仍覆盖 $K$。在这有限多个点上，取共同的 $N$，使 $n\ge N$ 时
+$\|T_nx_i-Tx_i\|_Y<\varepsilon/3$ 对每个 $i$ 成立。对任意 $x\in K$，选满足 $\|x-x_i\|_X<\delta$ 的中心，便有
+$$
+\begin{aligned}
+\|T_nx-Tx\|_Y
+&\le \|T_n(x-x_i)\|_Y+\|T_nx_i-Tx_i\|_Y+\|T(x_i-x)\|_Y\\
+&\le 2M\delta+\varepsilon/3.
+\end{aligned}
+$$
+右端小于 $\varepsilon$，且与 $x$ 无关。对 $x\in K$ 取上确界，即得所求收敛。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 对每个正整数 $m$，取
+$$
+E_m=\{x\in X:\|T_\alpha x\|_Y\le m\text{ 对所有 }\alpha\in A\text{ 成立}\},
+\qquad G_m=X\setminus E_m.
+$$
+由定理 7.5 证明中的连续性估计，各 $E_m$ 是闭集，所以 $G_m$ 是开集。
+
+若某个 $E_m$ 含有开球 $B_X(x_0,r)$，则对 $\|h\|_X<r$，可在 $x_0+h$ 和 $x_0$ 处作差，得到式 (7.1) 的估计 $\|T_\alpha h\|_Y\le 2m$。对每个闭单位球中的 $x$ 取 $h=(r/2)x$，便有 $\|T_\alpha x\|_Y\le 4m/r$，从而 $\|T_\alpha\|\le 4m/r$ 对所有 $\alpha$ 成立。这与算子范数集合无界矛盾。因此每个 $E_m$ 的内部都为空，它的补集 $G_m$ 稠密。
+
+一个点 $x$ 属于 $\bigcap_{m=1}^{\infty}G_m$，当且仅当对每个正整数 $m$，都有某个 $\alpha$ 使 $\|T_\alpha x\|_Y>m$。这正是题中上确界等于 $+\infty$ 的条件。由于 $X$ 的范数度量完备，定理 7.2 说明这个交集在 $X$ 中稠密。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** $X$ 的完备性见第一章定理 1.9；练习 1.3 已核对条件 $f(0)=0$ 所定子空间 $Y$ 的完备性。
+
+由定义，$(Tf)(0)=0$，而且 $T$ 线性，并满足
+$$
+\|Tf\|_\infty\le \|f\|_\infty+|f(0)|\le 2\|f\|_\infty .
+$$
+对任意 $g\in Y$，有 $Tg=g$，所以 $T$ 满射。
+
+固定 $g\in Y$。它的全部原像都是 $g+a$，其中 $a$ 是任意实常数：$Tf=g$ 蕴含 $f=g+f(0)$，反之 $T(g+a)=g$。连续实函数 $g$ 在闭区间上取得最小值 $m$ 和最大值 $M$。对任意 $a$，
+$$
+\|g+a\|_\infty=\max\{|M+a|,|m+a|\}\ge \frac{M-m}{2}.
+$$
+最后一个不等式来自 $M-m\le |M+a|+|m+a|$。选 $a=-(M+m)/2$ 时恰好取等号。因此
+$$
+T(B_X(0,r))
+=\left\{g\in Y:\max_{t\in[0,1]} g(t)-\min_{t\in[0,1]}g(t)<2r\right\}.
+$$
+
+若 $\|g\|_\infty<r$，则 $M-m\le 2\|g\|_\infty<2r$，所以像包含 $B_Y(0,r)$。而 $g(t)=r\sin(2\pi t)$ 属于 $Y$，范数等于 $r$，最大值与最小值之差等于 $2r$。它属于任何半径大于 $r$ 的同心开球，却不属于上面的像。因此最大的同心开球是 $B_Y(0,r)$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 对每个 $y\in Y$，满射性保证取下确界的集合非空，故 $0\le p(y)<\infty$。取 $x=0$ 可得 $p(0)=0$。由第二章的算子范数估计，对每个满足 $Tx=y$ 的 $x$ 都有 $\|y\|_Y\le\|T\|\|x\|_X$，取下确界便得 $\|y\|_Y\le\|T\|p(y)$。因此 $p(y)=0$ 蕴含 $y=0$。
+
+若标量 $\lambda\ne 0$，则 $x\mapsto\lambda x$ 把 $y$ 的原像集合双射到 $\lambda y$ 的原像集合，故 $p(\lambda y)=|\lambda|p(y)$。$\lambda=0$ 时由 $p(0)=0$ 得到同一等式。任给 $y,z\in Y$ 和 $\varepsilon>0$，可选 $Tx=y$、$Tw=z$，使 $\|x\|_X<p(y)+\varepsilon/2$、$\|w\|_X<p(z)+\varepsilon/2$。由于 $T(x+w)=y+z$，
+$$
+p(y+z)\le\|x+w\|_X<p(y)+p(z)+\varepsilon .
+$$
+令 $\varepsilon$ 趋于零，即得三角不等式。所以 $p$ 是范数。
+
+若 $y\in T(B_X(0,r))$，就有某个原像的范数小于 $r$，于是 $p(y)<r$。反过来，若 $p(y)<r$，按下确界的定义，原像范数不可能全都大于或等于 $r$。因此 $y\in T(B_X(0,r))$。
+
+$X,Y$ 都是 Banach 空间，且 $T$ 有界、线性、满射，所以定理 8.4 给出 $c>0$，使 $B_Y(0,cr)\subset T(B_X(0,r))$ 对所有 $r>0$ 成立。只要 $r>\|y\|_Y/c$，便有 $p(y)<r$。令 $r$ 从上方趋于 $\|y\|_Y/c$，结合先前的下界得到
+$$
+\frac{\|y\|_Y}{1+\|T\|}\le p(y)\le\frac{\|y\|_Y}{c}.
+$$
+两个比较常数均为正，即使 $Y=\{0\}$ 也适用。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 设下界成立，取任意 $y\in\overline{T(X)}$，闭包取在 $Y$ 中。可选 $x_n\in X$ 使 $Tx_n\to y$。由线性性和下界，
+$$
+\|x_n-x_k\|_X\le m^{-1}\|Tx_n-Tx_k\|_Y .
+$$
+右端在 $n,k$ 同时趋于无穷时趋于零，所以 $(x_n)$ 是 Cauchy 列。由 $X$ 完备，存在 $x\in X$ 使 $x_n\to x$。有界性给出 $\|Tx_n-Tx\|_Y\le\|T\|\|x_n-x\|_X\to0$，故 $y=Tx\in T(X)$。因此 $T(X)$ 是闭的。这里不需要 $Y$ 完备。
+
+反过来，设 $Y$ 完备，且 $R=T(X)$ 在 $Y$ 中闭。赋予 $R$ 从 $Y$ 继承的范数，则 $R$ 完备：$R$ 中的 Cauchy 列在 $Y$ 中收敛，而闭性保证极限留在 $R$ 中。把 $T$ 的目标空间改为 $R$，就得到 Banach 空间之间的有界线性双射。由定理 8.5，其逆 $S:R\to X$ 有界。对每个 $x\in X$，
+$$
+\|x\|_X=\|S(Tx)\|_X\le\|S\|\|Tx\|_Y .
+$$
+取 $m=(1+\|S\|)^{-1}>0$，即得所需下界；这个选择不必排除零空间。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 固定 $y\in B_Y(0,\rho)$，选实数 $a$ 使 $\|y\|_Y/\rho<a<1$。令
+$$
+a_1=a,\qquad a_k=(1-a)2^{-k}\quad(k\ge 2).
+$$
+这些数都为正，并且 $\sum_{k=1}^\infty a_k=a+(1-a)/2<1$。
+
+按引理 8.3 证明中的缩放，对每个 $k$ 都有 $B_Y(0,\rho a_k)\subset\overline{T(B_X(0,a_k))}$。令 $e_0=y$，则 $\|e_0\|_Y<\rho a_1$。若已有 $\|e_{k-1}\|_Y<\rho a_k$，就用缩放后的包含式选取 $x_k\in B_X(0,a_k)$，使
+$$
+e_k=e_{k-1}-Tx_k,\qquad \|e_k\|_Y<\rho a_{k+1}.
+$$
+这既给出下一步所需的条件，也保证 $e_k\to 0$。
+
+部分和 $s_n=\sum_{k=1}^n x_k$ 满足 $\|s_n-s_m\|_X\le\sum_{k=m+1}^{n}a_k$（$n>m$）。因为 $\sum a_k$ 收敛，$(s_n)$ 是 Cauchy 列。$X$ 完备，所以 $s_n\to x\in X$，且
+$$
+\|x\|_X\le\sum_{k=1}^{\infty}a_k<1.
+$$
+又因 $T$ 有界，$Ts_n\to Tx$，而 $Ts_n=y-e_n\to y$。因此 $Tx=y$，所求包含成立。
+
+左边一般不能换成闭球。取 $X=Y=\mathbb R$，用绝对值范数，令 $T$ 为恒等映射，取 $\rho=1$。假设成立，因为 $\overline{T((-1,1))}=[-1,1]$。但闭单位球中的点 $1$ 不属于 $T((-1,1))$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 积分范数的定义与验证见第一章例 1.13。
+
+恒等映射是线性双射，且 $\|f\|_1\le\|f\|_\infty$，所以它有界。取 $f_n(t)=t^n$，则 $\|f_n\|_\infty=1$，而 $\|f_n\|_1=1/(n+1)\to0$。这排除了逆映射的任何有限范数界。
+
+第一章练习 1.5 已给出一个在积分范数下为 Cauchy 列而在 $C[0,1]$ 中不收敛的例子，因此目标空间不完备。定理 8.4 要求两端都完备，此处不适用。
+
+</div>

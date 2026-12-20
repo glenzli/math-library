@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "id": "partial-differential-equations",
+  "title": "偏微分方程",
+  "description": "从空间变化、守恒和线性模型进入椭圆、抛物和双曲方程。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "heat-equation-and-boundaries",
+      "file": "01_heat_equation_and_boundaries.md",
+      "title": "第一章　热方程、初值与边界"
+    },
+    {
+      "id": "heat-maximum-principle",
+      "file": "02_heat_maximum_principle.md",
+      "title": "第二章　热方程的最大值原理"
+    },
+    {
+      "id": "wave-equation-and-energy",
+      "file": "03_wave_equation_and_energy.md",
+      "title": "第三章　一维波动方程与能量"
+    },
+    {
+      "id": "laplace-equation-and-harmonic-means",
+      "file": "04_laplace_equation_and_harmonic_means.md",
+      "title": "第四章　Laplace 方程与调和函数的平均值"
+    },
+    {
+      "id": "elliptic-dirichlet-energy",
+      "file": "05_elliptic_dirichlet_energy.md",
+      "title": "第五章　Poisson 方程与 Dirichlet 能量"
+    },
+    {
+      "id": "weak-dirichlet-problem-on-an-interval",
+      "file": "06_weak_dirichlet_problem_on_an_interval.md",
+      "title": "第六章　一维弱 Dirichlet 问题"
+    },
+    {
+      "id": "periodic-heat-modes-and-smoothing",
+      "file": "07_periodic_heat_modes_and_smoothing.md",
+      "title": "第七章　圆周热方程的模态衰减"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

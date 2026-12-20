@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "id": "information-theory",
+  "title": "信息论的数学基础",
+  "description": "从有限熵及其不等式走向统计信息、信源与良性通信模型。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "entropy-and-conditioning",
+      "file": "01_entropy_and_conditioning.md",
+      "title": "第一章　有限分布的熵与条件熵"
+    },
+    {
+      "id": "mutual-information",
+      "file": "02_mutual_information.md",
+      "title": "第二章　互信息与分布相关性"
+    },
+    {
+      "id": "chain-rules-and-finite-markov-relations",
+      "file": "03_chain_rules_and_finite_markov_relations.md",
+      "title": "第三章　熵的链式法则与有限 Markov 关系"
+    },
+    {
+      "id": "relative-entropy-and-empirical-deviations",
+      "file": "04_relative_entropy_and_empirical_deviations.md",
+      "title": "第四章　相对熵与 Bernoulli 经验频率"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

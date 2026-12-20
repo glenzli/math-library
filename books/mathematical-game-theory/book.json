@@ -24,6 +24,11 @@
       "title": "第二章　均衡集合、线性不等式与值的敏感性"
     },
     {
+      "id": "best-response-cycles-and-potential-games",
+      "file": "03_best_response_cycles_and_potential_games.md",
+      "title": "第三章　最优反应循环与势博弈"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

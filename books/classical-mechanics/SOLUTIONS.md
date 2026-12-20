@@ -1,0 +1,479 @@
+# 习题解答
+
+## 第一章
+
+<div data-mb-solution="ch01-ex01-answer" data-mb-for="ch01-ex01">
+
+**练习 1.1 的解答。** 力为 $-4.0\,\mathrm N$，所以定义 1.3 要求 $V'(q)=4.0\,\mathrm N$。结合 $V(0)=0$，得 $V(q)=(4.0\,\mathrm N)q$。按定义 1.1 的牛顿方程，加速度恒为 $-2.0\,\mathrm{m\,s^{-2}}$。积分两次并代入初值，用秒和米的数值写为
+$$
+v(t)=3-2t,\qquad x(t)=3t-t^2.
+$$
+势能和轨道分别为 $C^1$、$C^2$，且满足命题 1.4 的方程，因此机械能恒等于初始值。初始势能为零，初始动能为 $\tfrac12(2.0)(3.0)^2\,\mathrm J=9.0\,\mathrm J$。
+
+令 $x(t)=2$，得到 $t^2-3t+2=0$，两根为 $1,2$，都非负。在 $t=1.0\,\mathrm s$ 时，速度为 $+1.0\,\mathrm{m\,s^{-1}}$，向正方向通过；在 $t=2.0\,\mathrm s$ 时，速度为 $-1.0\,\mathrm{m\,s^{-1}}$，向负方向通过。
+
+</div>
+
+<div data-mb-solution="ch01-ex02-answer" data-mb-for="ch01-ex02">
+
+**练习 1.2 的解答。** 命题 1.4 证明中的求导式不依赖牛顿方程，只依赖 $V$ 和 $x$ 的可微性。对恒定的机械能求导，有
+$$
+0=\dot x(t)\bigl(m\ddot x(t)+V'(x(t))\bigr).
+$$
+所以在 $\dot x(t)\ne0$ 的任何时刻，括号内的量必为零。
+
+令 $G(t)=m\ddot x(t)+V'(x(t))$。由题设正则性，$G$ 连续。若 $G$ 在某个时刻不为零，它会在该时刻附近的一个开子区间上处处非零。由上式，$\dot x$ 在这个子区间上恒为零，于是中值定理说明 $x$ 在那里恒定。这与附加假定矛盾，故 $G$ 在整个 $I$ 上为零。
+
+去掉附加假定，取 $I=U=\mathbb R$，在国际单位制数值记法下令 $m=1$、$V(q)=q$、$x(t)\equiv 0$。此时机械能恒为零，但 $m\ddot x=0$ 而 $-V'(x)=-1$，并不满足牛顿方程。
+
+</div>
+
+<div data-mb-solution="ch01-ex03-answer" data-mb-for="ch01-ex03">
+
+**练习 1.3 的解答。** 对任一满足初值的 $C^2$ 解，命题 1.4 给出 $e=\tfrac12(-1)^2-\tfrac12(1)^2=0$，所以 $\dot x^2=x^2$。在含 $0$ 且 $x>0$ 的最大时间区间内，$\dot x$ 非零。按命题 1.5，它的符号不变；因为 $\dot x(0)=-1$，所以 $\dot x=-x$。乘积法则给出 $\frac{d}{dt}(e^t x(t))=e^t(x(t)+\dot x(t))=0$，代入初值便得 $x(t)=e^{-t}$。
+
+若这个正值区间在解的定义域内有一个有限端点 $t_*$，连续性给出 $x(t_*)=e^{-t_*}>0$，正值区间就还能延长，矛盾。另一方面，$e^{-t}$ 本身在全实轴上满足 $\ddot x=x=-V'(x)$ 和给定初值，故得到的轨道可延续到任意有限时间。它只在 $t\to+\infty$ 时趋于 $0$。
+
+由于 $V(q)=-q^2/2\le0=e$ 对所有实数 $q$ 成立，能量允许的集合是 $\mathbb R$。而 $t\ge0$ 时，这条轨道实际只经过 $(0,1]$。满足能量不等式的位置并不一定会被给定轨道经过。
+
+</div>
+
+<div data-mb-solution="ch01-ex04-answer" data-mb-for="ch01-ex04">
+
+**练习 1.4 的解答。** 初始位置为零且 $v_0>0$。按命题 1.7，$x(t)=A\sin(\omega t)$，其中 $A=v_0/\omega>0$。速度为 $\omega A\cos(\omega t)$，第一次从正变负是在 $\omega t=\pi/2$。此时 $x=A$，由题给数据得
+$$
+A=0.020\,\mathrm m,\qquad
+\omega=\pi\,\mathrm{s^{-1}},\qquad
+k=m\omega^2=\pi^2\,\mathrm{N\,m^{-1}}.
+$$
+所以初速度为 $0.020\pi\,\mathrm{m\,s^{-1}}$，周期为 $2.0\,\mathrm s$，机械能为 $\tfrac12 kA^2=2.0\times10^{-4}\pi^2\,\mathrm J$。
+
+折返后第一次达到 $x=A/2$，须取 $\pi/2$ 之后的第一个满足 $\sin(\omega t)=1/2$ 的相角，即 $\omega t=5\pi/6$。因此时刻为 $(5/6)\,\mathrm s$，速度为
+$$
+\omega A\cos(5\pi/6)=-0.010\sqrt3\,\pi\,\mathrm{m\,s^{-1}}.
+$$
+
+</div>
+
+<div data-mb-solution="ch01-ex05-answer" data-mb-for="ch01-ex05">
+
+**练习 1.5 的解答。** 取势能 $V(q)=\tfrac12 kq^2$，它在全实轴上为 $C^1$，所以命题 1.9 给出 $\dot E=-b\dot x^2$。由于势能非负，$\tfrac12 m\dot x^2\le E$。乘以负系数时不等号反向，故
+$$
+\dot E\ge -\frac{2b}{m}E.
+$$
+令 $\lambda=2b/m$。用乘积法则得到 $\frac{d}{dt}(e^{\lambda t}E(t))=e^{\lambda t}(\dot E+\lambda E)\ge0$。对每个 $t\in I$ 且 $t\ge0$，由中值定理，$e^{\lambda t}E(t)\ge E(0)$，这就是所求下界。因为 $E(0)=ka^2/2>0$，所以在这些时刻 $E(t)$ 始终为正。
+
+若有 $0\le t_1<t_2$ 且 $E(t_1)=E(t_2)$，命题 1.9 的等号条件说明 $x$ 在两时刻之间恒定，并且常值位置 $q$ 满足 $V'(q)=kq=0$。此时位置和速度都为零，机械能也为零，与刚证得的正下界矛盾。因此任意这样的两时刻都有 $E(t_2)<E(t_1)$。而 $\dot E(0)=-b\dot x(0)^2=0$，说明严格递减并不要求导数在每一刻都严格为负。
+
+</div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 的解答。** 速度为 $(1,2t)$，加速度为 $(0,2)$。由定义 2.1 和 Newton 方程，
+$$
+\mathbf p(t)=(2,4t),\qquad \mathbf F(t)=(0,4).
+$$
+由定义 2.3，按二维行列式计算，
+$$
+L_O(t)=4t^2-2(1+t^2)=2t^2-2,\qquad
+\tau_O(t)=4t.
+$$
+直接求导得 $\dot{\mathbf p}=(0,4)=\mathbf F$，$\dot L_O=4t=\tau_O$，与命题 2.2 和 2.4 一致。
+
+$L_O=0$ 的时刻是 $t=-1,1$，此时的力矩分别为 $-4,4$。力矩只在 $t=0$ 为零。任何包含 $0$ 的开时间区间都含有 $t\ne0$ 的时刻，故 $\dot L_O$ 在这样的区间上不恒为零，$L_O$ 也不恒定。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 的解答。** 从 $A$ 量起的位置矢量为 $\mathbf x-\mathbf a$。由于 $\mathbf a$ 不随时间变化，速度和加速度不变，线动量与合力也不变。由定义 2.3 和双线性，
+$$
+L_A=L_O-\mathbf a\times\mathbf p,\qquad
+\tau_A=\tau_O-\mathbf a\times\mathbf F.
+$$
+命题 2.4 对两个固定取矩点都适用。若 $L_O$ 守恒，则 $\tau_O\equiv0$。于是 $L_A$ 守恒当且仅当 $\mathbf a\times\mathbf F(t)=0$ 对每个 $t\in I$ 成立。若 $A=O$，此条件自动满足；若 $A\ne O$，则它要求每一时刻的合力都是 $\mathbf a$ 的标量倍数。
+
+在例题 2.9 中取 $A=(a,0,0)$。利用 $\tau_O=0$ 和 $\mathbf F=-k\mathbf x$，得到
+$$
+\tau_A(t)=k(a,0,0)\times\mathbf x(t)
+=(0,0,kab\sin\omega t).
+$$
+在 $t=\pi/(2\omega)$ 时，这个力矩非零。因此 $L_O$ 守恒，而 $L_A$ 不守恒。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 的解答。** 合力为 $(-k_1x_1,-k_2x_2)$，故由定义 2.3，
+$$
+\tau_O=x_1(-k_2x_2)-x_2(-k_1x_1)=(k_1-k_2)x_1x_2.
+$$
+由于 $k_1\ne k_2$，$\tau_O=0$ 当且仅当 $x_1=0$ 或 $x_2=0$，即位置在两条坐标轴的并集上。
+
+给定初值确实可以实现。例如，取 $x_j(t)=\cos(\sqrt{k_j/m}\,t)$，$j=1,2$；这两个分量在 $t=0$ 取值为 $1$，一阶导数为零，二阶导数满足 $m\ddot x_j=-k_j x_j$。对任何满足题设方程的轨道，由链式法则，
+$$
+\frac{d}{dt}\left(\frac m2\|\dot{\mathbf x}\|^2+U(\mathbf x)\right)
+=\dot{\mathbf x}\cdot(m\ddot{\mathbf x}+\nabla U(\mathbf x))=0.
+$$
+故给定初值下能量恒为 $(k_1+k_2)/2$。但是 $\tau_O(0)=k_1-k_2\ne0$，所以由命题 2.4，$\dot L_O(0)\ne0$，角动量不守恒。初始角动量为零，并不意味着此后也为零。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 的解答。** 由命题 2.6，角动量恒等于初值。用定义 2.1 和 2.3 计算，
+$$
+L_O=m(1,1,0)\times(0,1,1)=m(1,-1,1).
+$$
+因为 $m>0$，这个向量非零。命题 2.8 给出固定平面 $y_1-y_2+y_3=0$。点 $(1,1,1)$ 不满足平面方程，所以质点不能到达那里。
+
+点 $(2,2,0)$ 满足平面方程，但在平面内只是可到达的必要条件。取全空间上的中心势 $U=0$，则合力为零。由命题 2.2，速度保持初始值，轨道为 $\mathbf x(t)=(1,1+t,t)$。它满足给定初值，而第一分量始终为 $1$，从未到达 $(2,2,0)$。因此题设不足以保证到达该点。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 的解答。** 由命题 2.6 的运动方程和链式法则，
+$$
+\dot E=\dot{\mathbf x}\cdot(m\ddot{\mathbf x}+\nabla U(\mathbf x))=0.
+$$
+因此 $E$ 在时间区间 $I$ 上恒定。同一命题还给出 $L_O$ 恒定。由于 $L_O=\mathbf x\times m\dot{\mathbf x}\ne0$，每一时刻的速度都非零。因此
+$$
+E-U_*\ge E-U(\mathbf x)=\tfrac12m\|\dot{\mathbf x}\|^2>0.
+$$
+在两个维数中都可以使用恒等式
+$$
+|\mathbf u\times\mathbf v|^2
+=\|\mathbf u\|^2\|\mathbf v\|^2-(\mathbf u\cdot\mathbf v)^2.
+$$
+它在三维由叉积的分量展开得到，在二维可将两个向量补上零第三分量后使用同一公式。于是
+$$
+|L_O|\le m\|\mathbf x(t)\|\,\|\dot{\mathbf x}(t)\|
+\le \|\mathbf x(t)\|\sqrt{2m(E-U_*)}.
+$$
+除以右侧的正常数因子，得对所有 $t\in I$，
+$$
+\|\mathbf x(t)\|\ge \frac{|L_O|}{\sqrt{2m(E-U_*)}}>0.
+$$
+要在某一时刻取等号，上面两步不等式必须同时取等号。由范数恒等式，第一步等价于 $\mathbf x(t)\cdot\dot{\mathbf x}(t)=0$；由能量等式，第二步等价于 $U(\mathbf x(t))=U_*$。反过来，这两个条件同时满足时，所给下界便在该时刻达到。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 固定两端时，$L(q,v)=mv^2/2$ 是 $C^2$ 的。由命题 3.5，$C^2$ 驻轨满足 $m\ddot q=0$，故唯一能连接所给两端的驻轨是
+$$
+q_*(t)=x_a+\frac{x_b-x_a}{T}t.
+$$
+任何满足同样端点条件的 $C^1$ 轨道都可写成 $q_*+h$，其中 $h(0)=h(T)=0$。展开平方，利用 $\dot q_*$ 为常数，有
+$$
+\begin{aligned}
+S[q_*+h]-S[q_*]
+&=m\dot q_*\int_0^T\dot h\,dt+\frac m2\int_0^T\dot h^2\,dt\\
+&=\frac m2\int_0^T\dot h^2\,dt\ge0 .
+\end{aligned}
+$$
+等号要求连续的 $\dot h$ 恒为零；再由 $h(0)=0$ 得 $h\equiv0$。所以 $q_*$ 是唯一的全局最小轨道。
+
+若右端放开，驻轨仍须通过两端为零的扰动检验。以该轨道自己的右端位置暂作固定端点，命题 3.5 仍给出 $\ddot q=0$。但对一般的允许扰动，分部积分得到
+$$
+\delta S[q;h]=m\dot q(T)h(T)-m\int_0^T\ddot q\,h\,dt .
+$$
+右端的 $h(T)$ 可任取实数，例如用 $h(t)=ct/T$ 使 $h(T)=c$。因此新增条件为 $m\dot q(T)=0$。结合 $\ddot q=0$ 与 $q(0)=x_a$，只能有 $q(t)\equiv x_a$。这条轨道代回变分式确实给出零。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 指数映射把 $\mathbb R$ 双射到 $(0,\infty)$，导数处处为正，逆为光滑的对数。由定义 3.2，
+$$
+L(q,v)=\frac12me^{2q}v^2-\frac12ke^{2q}.
+$$
+它是 $C^2$ 的，所以命题 3.5 可用于题设的 $C^2$ 轨道和固定端点条件。沿轨道计算得
+$$
+\frac{d}{dt}L_v=me^{2q}\ddot q+2me^{2q}\dot q^2,\qquad
+L_q=me^{2q}\dot q^2-ke^{2q}.
+$$
+令两者相等并除以 $me^{2q}>0$，得到
+$$
+\ddot q+\dot q^2+\frac{k}{m}=0.
+$$
+另一方面，$\ddot x=e^q(\ddot q+\dot q^2)$，故
+$$
+m\ddot x+kx=me^q\left(\ddot q+\dot q^2+\frac{k}{m}\right).
+$$
+因此两式互相推出；任何取值为正的 $C^2$ 直角坐标解也可用 $q=\log x$ 写成相应的 $C^2$ 坐标解。如果轨道经过 $x=0$，那里没有有限的实数 $q$ 与之对应。不能跨过该点的是这张坐标，不是直角坐标方程。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 取
+$$
+p(t)=\frac{(t-a)(b-t)}{\int_a^b(s-a)(b-s)\,ds}.
+$$
+分母为正，且 $p$ 是两端为零、积分为 $1$ 的 $C^1$ 函数。任取满足 $\eta(a)=\eta(b)=0$ 的 $C^1$ 函数 $\eta$，令
+$$
+h(t)=\eta(t)-p(t)\int_a^b\eta(s)\,ds .
+$$
+则 $h$ 仍两端为零，且积分为零。把它代入题设，令 $c=\int_a^b f(t)p(t)\,dt$，得到
+$$
+\int_a^b(f(t)-c)\eta(t)\,dt=0.
+$$
+现在 $\eta$ 只须满足固定端点条件，不再受积分为零的限制。由于 $f-c$ 连续，引理 3.4 的标量情形给出 $f(t)=c$ 对每个 $t\in[a,b]$ 成立。反过来，任意常数函数 $f=c$ 都满足题设，因为 $c\int_a^b h(t)\,dt=0$。故答案恰为所有常数函数。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 沿题设的 $C^2$ 驻轨，对 $E$ 求导。由于 $L$ 不显含时间，链式法则给出
+$$
+\begin{aligned}
+\frac{dE}{dt}
+&=\ddot q\cdot L_v+\dot q\cdot\frac{d}{dt}L_v
+-L_q\cdot\dot q-L_v\cdot\ddot q\\
+&=\dot q\cdot\left(\frac{d}{dt}L_v-L_q\right)=0 ,
+\end{aligned}
+$$
+最后一步使用命题 3.5。于是 $E$ 恒定。对于定义 3.2 的 $L$，由 $M$ 的对称性有 $L_v=J^\mathsf{T}MJv$，所以 $v\cdot L_v=2K(q,v)$。沿轨道取 $v=\dot q$，即得 $E=2K-(K-V)=K+V$。
+
+反例是 $W(x)=x^2/2$、$x(t)\equiv1$。能量恒为 $1/2$，但 $m\ddot x=0$ 而 $-W'(1)=-1$。若另有稠密性条件，对恒定的能量求导可得
+$$
+\dot x(t)\bigl(m\ddot x(t)+W'(x(t))\bigr)=0 .
+$$
+括号内的表达式在每个 $\dot x(t)\ne0$ 的时刻为零。它是连续函数，在稠密集上为零就处处为零，包括两个端点。这一步没有在速度为零的时刻做除法。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 精确解满足例题 3.9 的 Lagrange 方程，按命题 3.5，它在固定自身两端位置时是驻轨。由练习 3.4 对不显含时间的 $C^2$ 函数 $L$ 得到的能量结论，
+$$
+\frac12m\ell^2\dot\theta(t)^2+mg\ell(1-\cos\theta(t))
+=mg\ell(1-\cos\alpha).
+$$
+动能非负，故 $1-\cos\theta(t)\le 1-\cos\alpha$。函数 $1-\cos u$ 是偶函数，在 $[0,\pi)$ 上严格递增，所以 $|\theta(t)|\le\alpha$。
+
+令 $e=\theta-\varphi$，由精确方程和线性方程相减得到
+$$
+e''+\omega_0^2e=r,\qquad
+r(t)=\omega_0^2\bigl(\theta(t)-\sin\theta(t)\bigr),\qquad e(0)=e'(0)=0.
+$$
+由例题 3.9 的 Taylor 余项界，$|r(t)|\le\omega_0^2\alpha^3/6$。为估计 $e$，取
+$$
+F(t)=\int_0^t\frac{\sin(\omega_0(t-s))}{\omega_0}\,r(s)\,ds.
+$$
+因为 $r$ 连续，且三角核对 $t$ 的前两阶偏导连续，可以对该积分求导。第一次求导的上限项为零，得到 $F'(t)=\int_0^t\cos(\omega_0(t-s))r(s)\,ds$；第二次求导的上限项为 $r(t)$，故 $F''=r-\omega_0^2F$。还有 $F(0)=F'(0)=0$。因此 $e-F$ 满足齐次线性方程及零初值，由例题 3.9 的线性解唯一性论证可知 $e=F$。
+
+最后用 $|\sin u|\le|u|$，得到
+$$
+|e(t)|\le\frac{\omega_0^2\alpha^3}{6}\int_0^t(t-s)\,ds
+=\frac{\omega_0^2\alpha^3t^2}{12}.
+$$
+因而在固定的 $[0,T]$ 上，误差有一个与 $\alpha^3$ 成正比的统一上界；这个上界本身随 $T$ 增大，并未给出任意长时间的近似保证。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 由 $x=2q$ 得 $\dot x=2\dot q$。将它们代入原来的动能和势能，得到
+$$
+L(q,v)=2mv^2-2kq^2,\qquad M=4m>0,\qquad V(q)=2kq^2.
+$$
+由定义 4.1，$p=4m\dot q$；而 $P=m\dot x=2m\dot q$，所以 $p=2P$。由定义 4.3，
+$$
+H(q,p)=\frac{p^2}{8m}+2kq^2,\qquad
+\dot q=\frac{p}{4m},\qquad \dot p=-4kq.
+$$
+用 $x=2q$ 和 $P=p/2$ 换回原变量，便有
+$$
+\dot x=2\dot q=\frac{p}{2m}=\frac{P}{m},\qquad
+\dot P=\frac{\dot p}{2}=-2kq=-kx.
+$$
+与 $q$ 配对的动量既不是 $m\dot q$，也不是原坐标中的 $P$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 因为 $1+q^2>0$，命题 4.2 的可逆条件成立。由定义 4.1 和定义 4.3，
+$$
+p=(1+q^2)\dot q,\qquad
+H(q,p)=\frac{p^2}{2(1+q^2)}+\frac{q^2}{2}.
+$$
+求 $\partial_q H$ 时固定 $p$，所以 Hamilton 方程是
+$$
+\dot q=\frac{p}{1+q^2},\qquad
+\dot p=\frac{qp^2}{(1+q^2)^2}-q.
+$$
+第一式给出 $p=(1+q^2)\dot q$。对它求时间导数，再用第二式，得到
+$$
+(1+q^2)\ddot q+2q\dot q^2=q\dot q^2-q,
+$$
+即 $(1+q^2)\ddot q+q\dot q^2+q=0$。
+
+直接从 $L(q,v)=(1+q^2)v^2/2-q^2/2$ 计算，得 $\partial_v L=(1+q^2)v$ 和 $\partial_q L=qv^2-q$。把 $v=\dot q$ 代入式（4.2），得到同一个二阶方程。在 $q=1$、$\dot q=1$ 时，$p=2$，故 $\dot p=q\dot q^2-q=0$，而 $-V'(1)=-1$。差别来自 $M$ 对位置的依赖。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 对 $v=(v_1,v_2)^{\mathsf T}$，配方得
+$$
+v^{\mathsf T}M_av=(v_1+av_2)^2+(1-a^2)v_2^2.
+$$
+若 $|a|<1$，两项均非负且只能在 $v=0$ 时同时为零，所以 $M_a$ 正定。若 $|a|\ge1$，取非零向量 $v=(-a,1)^{\mathsf T}$，二次型的值为 $1-a^2\le0$，所以不正定。另一方面，$\det M_a=1-a^2$，故可逆当且仅当 $|a|\ne1$。特别地，$|a|>1$ 时虽然不正定，仍可用命题 4.4 换元。
+
+当 $|a|\ne1$ 时，
+$$
+M_a^{-1}=\frac{1}{1-a^2}\begin{pmatrix}1&-a\\-a&1\end{pmatrix},
+\qquad
+H(q,p)=\frac{p_1^2-2ap_1p_2+p_2^2}{2(1-a^2)},
+$$
+其中 $H$ 由定义 4.3 得到。当 $|a|=1$ 时，$p_1=v_1+av_2$，而 $p_2=av_1+v_2=a(v_1+av_2)=ap_1$。因此可取到的动量恰为 $(r,ar)^{\mathsf T}$，其中 $r\in\mathbb R$；产生这个动量的所有速度是 $(r-as,s)^{\mathsf T}$，其中 $s\in\mathbb R$。代回两分量即可核对，每个这样的速度都给出所指定的动量。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 由 $p=m\dot q$，第一条 Hamilton 方程 $\dot q=p/m$ 已经成立。把 $p=m\dot q$ 代入例题 4.6 的 $H$，对恒等的能量求导，得到
+$$
+0=\frac{d}{dt}\left(\tfrac12 m\dot q^2+\tfrac12 kq^2\right)
+=\dot q\,(m\ddot q+kq).
+$$
+在 $\dot q\ne0$ 的时刻，可除以 $\dot q$，得到 $\dot p=m\ddot q=-kq$，即第二条 Hamilton 方程。
+
+若 $t_*$ 是 $\dot q$ 的孤立零点，则在 $I$ 内有一列趋于 $t_*$ 的时刻，其速度均不为零。在这些时刻 $m\ddot q+kq=0$，由 $q$ 是 $C^2$ 的，该式在 $t_*$ 也成立。若每个零点都是孤立的，这便覆盖了 $I$ 中的所有时刻。
+
+去掉该条件，取 $q(t)\equiv A$、$p(t)\equiv0$，其中 $A\ne0$。这条曲线满足 $p=m\dot q$，且 $H\equiv kA^2/2$，但 $\dot p=0$，而 $-kq=-kA\ne0$，所以第二条 Hamilton 方程不成立。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 在命题 4.5 的链式法则计算中，现在多出显含时间的一项。沿题设中的解，
+$$
+\frac{d}{dt}H(t,q(t),p(t))
+=\partial_t H+\partial_q H\,\dot q+\partial_p H\,\dot p
+=\partial_t H .
+$$
+最后两项代入 $\dot q=\partial_p H$、$\dot p=-\partial_q H$ 后抵消。右边的 $\partial_t H$ 要在 $(t,q(t),p(t))$ 处取值。
+
+对给定的 $H$，有 $\dot p=at$、$\dot q=p/m$。用零初值先积分第一式，再积分第二式，得到
+$$
+p(t)=\frac{at^2}{2},\qquad q(t)=\frac{at^3}{6m}.
+$$
+这两个函数定义在整个实轴上，求导即得原方程；两次积分的常数都由初值固定。沿此解，$\partial_t H=-a q(t)=-a^2t^3/(6m)$，不恒为零。事实上，代回 $H$ 得
+$$
+H(t,q(t),p(t))=-\frac{a^2t^4}{24m},
+$$
+所以它不守恒。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解**
+
+记 $\delta_{ij}$ 为 Kronecker 符号，即 $i=j$ 时为 $1$，否则为 $0$。坐标函数满足 $(q_i)_{q_k}=\delta_{ik}$、$(p_j)_{p_k}=\delta_{jk}$，而 $(q_i)_{p_k}=(p_j)_{q_k}=0$。因此定义 5.1 给出
+$$
+\{q_i,q_j\}=0,\qquad
+\{p_i,p_j\}=0,\qquad
+\{q_i,p_j\}=\sum_{k=1}^n\delta_{ik}\delta_{jk}=\delta_{ij}.
+$$
+由命题 5.6 的乘积公式，先拆第二槽：
+$$
+\{q_1p_2,q_2p_1\}=\{q_1p_2,q_2\}p_1+q_2\{q_1p_2,p_1\}.
+$$
+再拆第一槽。由于 $\{p_2,q_2\}=-1$、$\{q_1,q_2\}=0$，第一个内括号为 $-q_1$；由于 $\{p_2,p_1\}=0$、$\{q_1,p_1\}=1$，第二个内括号为 $p_2$。故结果为 $q_2p_2-q_1p_1$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解**
+
+由 $H_p=p/m$、$H_q=-f(t)$，定义 5.1 给出 $\{P,H\}=f(t)$。加上显式时间偏导，得到
+$$
+P_t+\{P,H\}=-a'(t)+f(t).
+$$
+对 $Q$，固定 $q,p$ 求导得 $Q_t=-p/m+b'(t)$，而 $Q_q=1$、$Q_p=-t/m$，所以
+$$
+\{Q,H\}=\frac{p}{m}-\frac{t}{m}f(t),\qquad
+Q_t+\{Q,H\}=b'(t)-\frac{t}{m}f(t).
+$$
+由命题 5.4，这两个全导数表达式必须在定义域上恒为零，也只需它们恒为零。结合零初值，由微积分基本定理得到唯一的选择
+$$
+a(t)=\int_0^t f(s)\,ds,\qquad
+b(t)=\frac{1}{m}\int_0^t s f(s)\,ds.
+$$
+这两个函数的光滑性足以使 $P,Q$ 为 $C^2$。最后，$P_p=1$、$P_q=0$，故
+$$
+\{Q,P\}=Q_qP_p-Q_pP_q=1.
+$$
+常数 $1$ 沿所有轨道都不变，符合定理 5.8。该定理要求括号守恒，并不要求它为零。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解**
+
+$c(t)$ 对所有相空间坐标的偏导都为零。因此 $\widetilde H_{p_i}=H_{p_i}$、$\widetilde H_{q_i}=H_{q_i}$，代入 (5.1) 得到相同的方程。
+
+将 $\widetilde H$ 视为这个共同系统的 Hamilton 量。它与自身的括号为零，所以由命题 5.4，它守恒当且仅当
+$$
+H_t(x,t)+c'(t)=0\qquad\text{对所有 }(x,t)\in U\times I.
+$$
+因此充要条件是：**对每个固定的 $t$，$H_t(x,t)$ 在整个 $U$ 上与 $x$ 无关。** 必要性来自同一个 $c'(t)$ 必须适用于所有 $x$。若条件成立，任选 $x_*\in U$，取 $c(t)=-H(x_*,t)$；它为 $C^2$，且 $c'(t)=-H_t(x_*,t)=-H_t(x,t)$，故充分。即使 $U$ 不连通，也必须在所有分支上使用同一个 $c$。
+
+练习 5.2 中 $H_t(q,p,t)=-f'(t)q$。因为 $q$ 可在 $\mathbb R$ 上任取，条件成立恰好当 $f'\equiv0$，即 $f$ 为常数。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解**
+
+由定义 5.1，第一对共轭坐标对 $\{B_c,H\}$ 的贡献为 $cq_2p_1-\omega_1^2q_1p_2$，第二对的贡献为 $cq_1p_2-\omega_2^2q_2p_1$。所以
+$$
+\{B_c,H\}=(c-\omega_2^2)q_2p_1+(c-\omega_1^2)q_1p_2.
+$$
+分别取 $(q_1,q_2,p_1,p_2)=(0,1,1,0)$ 与 $(1,0,0,1)$，可知该式恒为零必须有 $c=\omega_2^2=\omega_1^2$；反过来，这个条件也使该式恒为零。由于 $B_c$ 不显含时间，命题 5.4 给出的答案是：异频时没有这样的 $c$，同频时唯一的 $c$ 为共同频率的平方，包括两频率都为零时的 $c=0$。
+
+对 $\ell$，代入 $\ell_{q_1}=p_2$、$\ell_{q_2}=-p_1$、$\ell_{p_1}=-q_2$、$\ell_{p_2}=q_1$，得到
+$$
+\{\ell,H\}
+=\frac{p_1p_2}{m}+m\omega_1^2q_1q_2
+-\frac{p_1p_2}{m}-m\omega_2^2q_1q_2
+=m(\omega_1^2-\omega_2^2)q_1q_2.
+$$
+由命题 5.4 及 $\omega_1,\omega_2\ge0$，$\ell$ 在全域上守恒当且仅当两频率相等。异频时，本题所试的混合量 $B_c$ 不再守恒，因此不能把它作为定理 5.8 的一个输入。这不是两个守恒量取括号后失去守恒的例子。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解**
+
+因为 $F,A,B$ 为 $C^2$，先取一次括号所得的 $C^1$ 函数可以再取括号。对 $F,B,A$ 使用命题 5.7，再使用命题 5.6 的反对称性，得到
+$$
+T_A(T_BF)-T_B(T_AF)
+=\{\{F,B\},A\}-\{\{F,A\},B\}
+=\{F,\{B,A\}\}.
+$$
+设 $C=\{B,A\}$。若 $\{A,B\}$ 是常数，$C$ 也是常数，于是定义 5.1 给出 $\{F,C\}=0$，两种次序相同。
+
+反过来，若两种次序对每个 $C^2$ 的 $F$ 都相同，分别选 $F=q_i$ 和 $F=p_i$。定义 5.1 给出 $\{q_i,C\}=C_{p_i}$、$\{p_i,C\}=-C_{q_i}$，故 $C$ 的全部一阶偏导为零。在 $\mathbb R^{2n}$ 中任取两点，沿连接它们的线段对 $C$ 求导，链式法则给出的导数为零，由中值定理这两点的函数值相同。因此 $C$ 为常数，$\{A,B\}=-C$ 也为常数。
+
+例如取 $A=q_1$、$B=p_1$，则 $\{A,B\}=1$。虽然两者的括号不为零，但上述两种运算次序仍给出相同结果。
+
+</div>

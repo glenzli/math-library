@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "id": "affine-and-projective-geometry",
+  "title": "仿射与射影几何",
+  "description": "从平行、相交和仿射坐标进入射影空间、对偶和几何变换。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "affine-lines-and-barycentric-coordinates",
+      "file": "01_affine_lines_and_barycentric_coordinates.md",
+      "title": "第一章　仿射子空间、平行与重心坐标"
+    },
+    {
+      "id": "projective-points-and-lines",
+      "file": "02_projective_points_and_lines.md",
+      "title": "第二章　实射影平面的齐次坐标"
+    },
+    {
+      "id": "cross-ratio-and-projective-invariance",
+      "file": "03_cross_ratio_and_projective_invariance.md",
+      "title": "第三章　交比与射影不变量"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

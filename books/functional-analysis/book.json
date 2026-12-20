@@ -39,6 +39,21 @@
       "title": "第五章　Hilbert 空间与闭子空间投影"
     },
     {
+      "id": "riesz-representation-for-hilbert-spaces",
+      "file": "06_riesz_representation_for_hilbert_spaces.md",
+      "title": "第六章　Hilbert 空间中的 Riesz 表示"
+    },
+    {
+      "id": "baire-category-and-uniform-boundedness",
+      "file": "07_baire_category_and_uniform_boundedness.md",
+      "title": "第七章　Baire 定理与一致有界原理"
+    },
+    {
+      "id": "open-mapping-and-bounded-inverses",
+      "file": "08_open_mapping_and_bounded_inverses.md",
+      "title": "第八章　开映射定理与有界逆"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
