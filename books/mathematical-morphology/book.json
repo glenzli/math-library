@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "mathematical-morphology",
+  "title": "数学形态学",
+  "description": "从可完整核对的例子进入数学形态学，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "mathematical-morphology-foundations",
+      "file": "01_mathematical_morphology_foundations.md",
+      "title": "第一章　有限像素集上的膨胀与腐蚀"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

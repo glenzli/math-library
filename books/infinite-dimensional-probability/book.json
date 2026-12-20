@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "infinite-dimensional-probability",
+  "title": "无限维概率",
+  "description": "从可完整核对的例子进入无限维概率，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "infinite-dimensional-probability-foundations",
+      "file": "01_infinite_dimensional_probability_foundations.md",
+      "title": "第一章　坐标高斯分布与 Hilbert 空间随机级数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

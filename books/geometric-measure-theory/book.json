@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "geometric-measure-theory",
+  "title": "几何测度论",
+  "description": "从可完整核对的例子进入几何测度论，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "geometric-measure-theory-foundations",
+      "file": "01_geometric_measure_theory_foundations.md",
+      "title": "第一章　覆盖尺度与 Hausdorff 测度"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

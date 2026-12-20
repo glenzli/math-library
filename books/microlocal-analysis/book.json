@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "microlocal-analysis",
+  "title": "微局部分析",
+  "description": "从可完整核对的例子进入微局部分析，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "microlocal-analysis-foundations",
+      "file": "01_microlocal_analysis_foundations.md",
+      "title": "第一章　局部化如何区分 Fourier 方向"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

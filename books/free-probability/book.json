@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "free-probability",
+  "title": "自由概率",
+  "description": "从可完整核对的例子进入自由概率，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "free-probability-foundations",
+      "file": "01_free_probability_foundations.md",
+      "title": "第一章　不交换的期望与矩"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

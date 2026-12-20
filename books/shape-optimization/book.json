@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "shape-optimization",
+  "title": "形状优化",
+  "description": "从可完整核对的例子进入形状优化，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "shape-optimization-foundations",
+      "file": "01_shape_optimization_foundations.md",
+      "title": "第一章　等周问题的第一个离散模型"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

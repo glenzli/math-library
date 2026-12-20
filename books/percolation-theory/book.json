@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "percolation-theory",
+  "title": "渗流理论",
+  "description": "从可完整核对的例子进入渗流理论，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "percolation-theory-foundations",
+      "file": "01_percolation_theory_foundations.md",
+      "title": "第一章　方格上的独立边与连通概率"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

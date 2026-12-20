@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "optimal-stopping",
+  "title": "最优停止",
+  "description": "从可完整核对的例子进入最优停止，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "optimal-stopping-foundations",
+      "file": "01_optimal_stopping_foundations.md",
+      "title": "第一章　有限视野的停止或继续"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

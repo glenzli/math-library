@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "discrete-differential-geometry",
+  "title": "离散微分几何",
+  "description": "从可完整核对的例子进入离散微分几何，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "discrete-differential-geometry-foundations",
+      "file": "01_discrete_differential_geometry_foundations.md",
+      "title": "第一章　多边形的转角与离散曲率"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

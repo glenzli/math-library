@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "random-matrix-theory",
+  "title": "随机矩阵",
+  "description": "从可完整核对的例子进入随机矩阵，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "random-matrix-theory-foundations",
+      "file": "01_random_matrix_theory_foundations.md",
+      "title": "第一章　从一张随机矩阵到谱矩"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "exterior-calculus",
+  "title": "外微分与积分",
+  "description": "从可完整核对的例子进入外微分与积分，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "exterior-calculus-foundations",
+      "file": "01_exterior_calculus_foundations.md",
+      "title": "第一章　从线积分到 Green 公式"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "geometric-integration",
+  "title": "几何数值积分",
+  "description": "从可完整核对的例子进入几何数值积分，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "geometric-integration-foundations",
+      "file": "01_geometric_integration_foundations.md",
+      "title": "第一章　单摆线性化中的辛 Euler 方法"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

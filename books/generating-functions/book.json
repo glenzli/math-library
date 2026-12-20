@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "generating-functions",
+  "title": "生成函数与枚举",
+  "description": "从可完整核对的例子进入生成函数与枚举，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "generating-functions-foundations",
+      "file": "01_generating_functions_foundations.md",
+      "title": "第一章　形式幂级数的有限卷积"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

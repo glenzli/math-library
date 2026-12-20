@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "stochastic-processes",
+  "title": "随机过程",
+  "description": "从可完整核对的例子进入随机过程，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "stochastic-processes-foundations",
+      "file": "01_stochastic_processes_foundations.md",
+      "title": "第一章　有限马尔可夫链与转移算子"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

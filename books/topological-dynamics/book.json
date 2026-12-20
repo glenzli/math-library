@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "topological-dynamics",
+  "title": "拓扑动力系统",
+  "description": "从可完整核对的例子进入拓扑动力系统，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "topological-dynamics-foundations",
+      "file": "01_topological_dynamics_foundations.md",
+      "title": "第一章　移位空间与拓扑传递性"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

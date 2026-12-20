@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "statistical-topology",
+  "title": "拓扑数据分析",
+  "description": "从可完整核对的例子进入拓扑数据分析，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "statistical-topology-foundations",
+      "file": "01_statistical_topology_foundations.md",
+      "title": "第一章　有限点云的连通分支条形码"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}

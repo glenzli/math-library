@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "operator-algebras",
+  "title": "算子代数",
+  "description": "从可完整核对的例子进入算子代数，逐步建立基本定理和研究所需语言。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "operator-algebras-foundations",
+      "file": "01_operator_algebras_foundations.md",
+      "title": "第一章　矩阵星代数及其具体表示"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md",
+      "title": "习题解答"
+    }
+  ]
+}
