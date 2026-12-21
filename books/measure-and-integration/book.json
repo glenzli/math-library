@@ -59,6 +59,26 @@
       "title": "第九章　乘积空间零集与几乎处处截面"
     },
     {
+      "id": "radon-nikodym-and-lebesgue-decomposition",
+      "file": "10_radon_nikodym_and_lebesgue_decomposition.md",
+      "title": "第十章　Radon–Nikodym 导数与 Lebesgue 分解"
+    },
+    {
+      "id": "lp-norm-inequalities-and-completeness",
+      "file": "11_lp_norm_inequalities_and_completeness.md",
+      "title": "第十一章　Lᵖ 空间：范数、完备性与逼近"
+    },
+    {
+      "id": "convergence-in-measure-and-uniform-integrability",
+      "file": "12_convergence_in_measure_and_uniform_integrability.md",
+      "title": "第十二章　依测度收敛与一致可积"
+    },
+    {
+      "id": "radon-measures-and-riesz-markov",
+      "file": "13_radon_measures_and_riesz_markov.md",
+      "title": "第十三章　Radon 测度与 Riesz–Markov 表示"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

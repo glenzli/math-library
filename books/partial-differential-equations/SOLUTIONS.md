@@ -637,3 +637,163 @@ $$
 在式 (7.2) 中，非零项都满足 $n\ge m$，故对 $t\ge s>0$，平方范数从 $s$ 到 $t$ 至多乘上 $e^{-2\kappa m^2(t-s)}$。令 $s\downarrow0$ 并开平方，便知 $\gamma=\kappa m^2$ 可行。若 $\gamma>\kappa m^2$ 也可行，则乘上 $e^{\kappa m^2t}$ 后，左端所对应的范数必须趋于零。但已证的一致极限也给出 $L^2$ 极限，其范数为 $\sqrt{\pi(a_m(f)^2+b_m(f)^2)}>0$。所以最大指数为 $\kappa m^2$。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**解 8.1。** 对 $\alpha>0$，$u_\alpha$ 在闭区间上连续且有界，故属于每个有限指数的 $L^p(0,1)$。在开区间内它为 $C^1$，其经典导数为
+$$
+u_\alpha'(x)=x^{\alpha-1}\bigl(\alpha-(\alpha+1)x\bigr).
+$$
+由分部积分与测试唯一性，这是它唯一的局部可积弱导数。靠近 $0$ 时括号的绝对值有正的下界和有限的上界，因为它在 $0$ 处等于 $\alpha>0$；离开 $0$ 后导数有界。因此导数属于 $L^p$ 的充要条件是 $p(\alpha-1)>-1$，也就是 $\alpha>1-1/p$。若有等号，积分出现 $x^{-1}$，仍发散。在可行条件下，连续代表在两个端点都为零，由定理 8.8，$u_\alpha\in W^{1,p}_0(I)$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**解 8.2。** 用极坐标并令 $t=-\log r$，函数本身的 $p$ 次积分为
+$$
+2\pi\int_0^1|\log r|^p r\,dr
+=2\pi\int_0^\infty t^p e^{-2t}\,dt<\infty
+\qquad(1\le p<\infty).
+$$
+在原点之外，经典梯度是 $g(x)=x/|x|^2$，其长度是 $1/|x|$。因 $\int_0^1 r^{-1}r\,dr<\infty$，$g$ 的各分量至少局部可积。任取单位圆盘内的测试函数 $\varphi$。在 $\varepsilon<|x|<1$ 上作分部积分，外圆的边界项为零，内圆的边界项绝对值不超过
+$$
+2\pi\varepsilon\,|\log\varepsilon|\,\|\varphi\|_\infty\longrightarrow0.
+$$
+这是因为内圆的周长为 $2\pi\varepsilon$、法向第 $j$ 分量的绝对值至多为 $1$。两边的体积分都可用局部可积性取极限，所以 $\int u\,\partial_j\varphi=-\int g_j\varphi$。这就证明了弱梯度的公式，而不只是原点外的经典计算。
+
+再算 $\int |g|^p=2\pi\int_0^1 r^{1-p}\,dr$，它当且仅当 $p<2$ 时有限。在有限维中，向量长度的 $p$ 次可积等价于各分量的 $p$ 次可积（用 $|g_j|\le|g|\le |g_1|+|g_2|$ 即可）。由弱导数唯一性，不可能换另一组可积函数消掉发散。因此恰有 $1\le p<2$ 时 $u\in W^{1,p}$。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**解 8.3。** 使用 $u$ 的绝对连续代表，在 $[a,b]$ 上分部积分，有
+$$
+-\int_{\mathbb R}\widetilde u\,\varphi'
+=\int_a^b g\,\varphi+u(a)\varphi(a)-u(b)\varphi(b).
+$$
+若两个端点值都为零，此式表明 $D_1\widetilde u$ 正是 $g$ 的零延拓，因此 $\widetilde u\in W^{1,p}(\mathbb R)$。
+
+反过来，若 $\widetilde u$ 有 $L^p$ 弱导数 $G$，上式给出
+$$
+\int_{\mathbb R}(G-g\mathbf1_{(a,b)})\varphi
+=u(a)\varphi(a)-u(b)\varphi(b),
+$$
+其中 $g\mathbf1_{(a,b)}$ 表示零延拓。取一列介于 $0$ 和 $1$ 之间的测试函数，在 $a$ 处取 $1$，支撑缩到 $a$ 并避开 $b$。因左边的函数局部可积，左边沿这列测试函数趋零，而右边恒为 $u(a)$，所以 $u(a)=0$。交换两个端点得到 $u(b)=0$。最后由定理 8.8，两个端点值都为零恰等价于 $u\in W^{1,p}_0(I)$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**解 8.4。** 例 8.2 给出的弱导数在 $x<0$ 取 $-1$、在 $x>0$ 取 $1$，它与 $u$ 都本质有界。因此 $u\in W^{1,\infty}$。设 $v$ 光滑，记 $c=v'(0)$。由于 $v'$ 连续，靠近 $0$ 左侧的开区间上，$|v'-D_1u|$ 可任意接近 $|c+1|$；在右侧同样任意接近 $|c-1|$。这些区间都有正测度，故
+$$
+\|v'-D_1u\|_{L^\infty}\ge\max\{|c+1|,|c-1|\}\ge1.
+$$
+所以光滑函数不能在 $W^{1,\infty}$ 范数下逼近 $u$。
+
+但令 $v_\varepsilon(x)=\sqrt{x^2+\varepsilon^2}$，则 $0\le v_\varepsilon(x)-|x|\le\varepsilon$，从而函数本身一致收敛；并且
+$$
+v_\varepsilon'(x)=\frac{x}{\sqrt{x^2+\varepsilon^2}}
+$$
+在 $x\ne0$ 时逐点趋向所需的弱导数，绝对值始终不超过 $1$。区间测度有限，由支配收敛，导数在每个有限 $L^p$ 范数中收敛。因此取 $\varepsilon=1/n$ 即给出题目所求的共同光滑逼近列。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**解 8.5。** 取定理 8.8 给出的绝对连续代表。函数 $s\mapsto\max(s,0)$ 是 $1$-Lipschitz，因此对任意有限列互不相交的子区间，$u_+$ 的各端点变化量之和不大于 $u$ 的对应和。由绝对连续的定义，$u_+$ 仍绝对连续。
+
+在 $u(x)>0$ 或 $u(x)<0$ 的点，连续性确保 $u$ 在一个邻域中同号，因此在 $u$ 可导处，$u_+$ 分别具有导数 $u'$ 或 $0$。若 $u(x)=0$ 且 $u$ 在 $x$ 的导数非零，则 $u(x+h)=u'(x)h+o(|h|)$，在充分小的非零 $h$ 上不为零。这样的 $x$ 是零点集的孤立点；孤立点至多可数，因为每个都可放入一个只含它这一个零点的有理端点区间，不同孤立点不能使用同一区间。因此除去零测集后，零点处若 $u$ 可导，则 $u'(x)=0$；此时 $|u_+(x+h)-u_+(x)|\le |u(x+h)-u(x)|$ 也给出 $u_+'(x)=0$。
+
+综上，$u_+'=\mathbf1_{\{u>0\}}u'$ 几乎处处，所以 $u_+'$ 属于 $L^p$，且 $|u_+|\le|u|$。绝对连续函数是它的几乎处处导数的积分加常数。因此定理 8.8 给出 $u_+\in W^{1,p}$，其弱导数正是所求公式。若 $u(a)=u(b)=0$，取正部不会改变两个零端点，再用定理 8.8 即知 $u_+\in W^{1,p}_0$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解 9.1。** 令 $w(t)=t(\ell-t)$。它属于 $W^{1,2}(0,\ell)$ 且两端为零。由定理 8.8，取 $\varphi_n\in C_c^\infty(0,\ell)$ 使 $\varphi_n\to w$ 于 $W^{1,2}(0,\ell)$。令 $u_n(x_1,x')=\varphi_n(x_1)\eta(x')$，则 $u_n$ 是 $\Omega$ 上的测试函数。用 Fubini，$u_n-u=(\varphi_n-w)\eta$ 的 $L^2$ 范数是两个因子的 $L^2$ 范数之积；第一方向导数也一样，只将第一因子改成 $\varphi_n'-w'$，其余方向导数只将第二因子改成 $\eta$ 的相应偏导。所有这些差都趋零，所以 $u_n\to u$ 于 $H^1(\Omega)$，证明 $u\in H_0^1(\Omega)$。
+
+直接积分得
+$$
+\int_0^\ell t^2(\ell-t)^2\,dt=\frac{\ell^5}{30},
+\qquad
+\int_0^\ell(\ell-2t)^2\,dt=\frac{\ell^3}{3}.
+$$
+在 $\|u\|_2/\|D_1u\|_2$ 中约掉公共因子 $\|\eta\|_2$，得到 $\ell/\sqrt{10}$。因此在这族条带上，任何形如 $\|u\|_2\le C(\ell)\|D_1u\|_2$ 的统一估计都必须有 $C(\ell)\ge\ell/\sqrt{10}$。这说明定理 9.2 的线性宽度因子有正确量级，但并不宣称常数 $\ell$ 最优。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解 9.2。** 取 $B(a,r)\subseteq\Omega$，并固定非零 $\phi\in C_c^\infty(B(0,1))$。对充分大的 $\lambda$，令
+$$
+u_\lambda(x)=\lambda^{d/p-1}\,\phi\bigl(\lambda(x-a)\bigr).
+$$
+支撑包含于 $B(a,1/\lambda)\subseteq B(a,r)$。换元得
+$$
+\|u_\lambda\|_p=\lambda^{-1}\|\phi\|_p,\qquad
+G_p(u_\lambda;\Omega)=G_p(\phi;\mathbb R^d),
+$$
+所以 $W^{1,p}$ 范数有统一上界。若 $q<\infty$，同样的换元给出 $\|u_\lambda\|_q=\lambda^{d/p-1-d/q}\|\phi\|_q$。因为 $q>p^*$ 且 $d/p-1=d/p^*$，指数严格为正，故此范数趋于无穷。若 $q=\infty$，范数为 $\lambda^{d/p-1}\|\phi\|_\infty$，也趋于无穷。这一构造是把越来越高的峰值放进越来越小的球，而不改变其梯度的 $L^p$ 总量。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解 9.3。** 可将 $u$ 在单位球外取零，因为 $\eta$ 的支撑紧含在半径 $1/2$ 的球内。设 $r=|x|$。在 $r$ 足够小时 $\eta=1$，有
+$$
+|\nabla u(x)|=\frac{1}{r\log(e/r)}.
+$$
+其他地方的函数和经典梯度均光滑、支撑有界，故只需检查原点附近。令 $t=\log(e/r)$，对某个足够小的 $r_0$ 及其对应的 $t_0$，两个径向积分分别满足
+$$
+\int_0^{r_0}|\log\log(e/r)|^d r^{d-1}\,dr
+=e^d\int_{t_0}^{\infty}(\log t)^d e^{-dt}\,dt<\infty,
+\qquad
+\int_0^{r_0}\frac{dr}{r\log^d(e/r)}
+=\int_{t_0}^{\infty}t^{-d}\,dt<\infty.
+$$
+第二个积分用到 $d\ge2$。于是函数和原点外算出的梯度各分量均属于 $L^d$。
+
+还需证明这个梯度是全空间的弱梯度。对测试函数，在去掉半径 $\varepsilon$ 的球后分部积分，外端可以取在支撑以外，不留边界项；内球面项的绝对值至多为常数乘 $\varepsilon^{d-1}\log\log(e/\varepsilon)$，因为内球面的面积与 $\varepsilon^{d-1}$ 成正比。此项趋于零。体积分利用函数和梯度在紧集上的可积性取极限，正好得到弱导数的测试式。所以 $u\in W^{1,d}(\mathbb R^d)$。用半径充分小的磨光核，近似函数保留支撑于 $B$ 的性质；由引理 8.3 和推论 8.4，磨光在 $W^{1,d}$ 范数下趋近 $u$。限制到 $B$ 就证明 $u\in W^{1,d}_0(B)$。
+
+然而在 $\eta=1$ 的小球里，$\log\log(e/|x|)$ 在趋近原点时趋于无穷；对任意高的阈值，大于它的点集仍含一个去心小球，测度为正。故 $u$ 不本质有界，原点本身怎样赋值不影响这个结论。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解 9.4。** 若 $k>j$，两圆心相距至少 $2^{-j-1}$，而两半径相加至多为 $3\cdot 2^{-j-4}$，故这些球两两不交。记单位球体积为 $\omega_d$，则 $m_j=\omega_d 2^{-d(j+3)}$。于是
+$$
+\int_\Omega |u|^p=\sum_j m_j^{1-p/p^*}
+=\sum_j m_j^{p/d}<\infty,\qquad
+\int_\Omega |u|^{p^*}=\sum_j 1=\infty.
+$$
+因为这些球向 $0\notin\Omega$ 聚集，一个紧含于 $\Omega$ 的支撑只能和有限个 $B_j$ 相交。对测试函数 $\varphi$，在每个相交的球上，它的限制仍在开球内紧支撑，因为球面属于 $\Omega$ 的补集。于是 $\int_{B_j}\partial_i\varphi=0$。乘球内常值 $m_j^{-1/p^*}$ 并作有限求和得到 $\int_\Omega u\,\partial_i\varphi=0$，所以每个 $D_i u=0$。这证明 $u\in W^{1,p}(\Omega)$。
+
+但 $u$ 不在 $W^{1,p}_0(\Omega)$：若在，由于 $\Omega$ 有限宽，定理 9.2 应给出 $\|u\|_p\le \ell\cdot0=0$。本例中 $u$ 非零，故不能套用推论 9.6 的零边界估计。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解 9.5。** 记 $2^*=2d/(d-2)$，$q=2d/(d+2)$，两者互为 Hölder 共轭指数。由推论 9.6，
+$$
+\left|\int_\Omega f v\right|
+\le\|f\|_q\,\|v\|_{2^*}
+\le C_{d,2}\,\|f\|_q\, G_2(v;\Omega).
+$$
+因此右端是梯度范数下的有界线性泛函。因 $\Omega$ 有界，它位于某个有限宽度条带中。定理 9.2 使梯度范数与 $H^1$ 范数在 $H_0^1(\Omega)$ 上等价；后者是 Hilbert 空间 $H^1$ 的闭子空间，所以也在梯度内积下完备。这允许在该内积下使用 Riesz 表示定理，得到唯一 $u$，恰满足题目的弱等式。
+
+取 $v=u$，得 $G_2(u;\Omega)^2\le C_{d,2}\|f\|_q G_2(u;\Omega)$。若梯度范数为零，上界直接成立；否则相除。最终
+$$
+G_2(u;\Omega)\le C_{d,2}\|f\|_q
+=\frac{2(d-1)}{(d-2)\sqrt d}\,\|f\|_{2d/(d+2)}.
+$$
+证明只用了边界的闭包定义，没有假定 $\partial\Omega$ 光滑，也没有声称 $u$ 在每一点都能以经典二阶导数满足方程。
+
+</div>

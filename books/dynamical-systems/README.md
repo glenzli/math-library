@@ -11,6 +11,7 @@
 3. [自治微分方程与连续流](03_continuous_flows_from_ode.md)
 4. [截面、返回时间与 Poincaré 映射](04_poincare_map_and_return_time.md)
 5. [平衡点的线性化与吸引性](05_linearization_at_hyperbolic_sinks.md)
+6. [能量耗散与 LaSalle 不变性原理](06_energy_dissipation_and_lasalle.md)
 
 [习题解答](SOLUTIONS.md)
 

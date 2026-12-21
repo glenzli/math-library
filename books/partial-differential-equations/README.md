@@ -13,6 +13,8 @@
 5. [Poisson 方程与 Dirichlet 能量](05_elliptic_dirichlet_energy.md)
 6. [一维弱 Dirichlet 问题](06_weak_dirichlet_problem_on_an_interval.md)
 7. [圆周热方程的模态衰减](07_periodic_heat_modes_and_smoothing.md)
+8. [弱导数与 Sobolev 空间](08_weak_derivatives_and_sobolev_spaces.md)
+9. [Sobolev 嵌入与 Poincaré 不等式](09_sobolev_and_poincare_inequalities.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,7 +25,7 @@
 下一批章节依学科主线安排如下。
 
 1. Laplace 与 Poisson 方程
-2. Sobolev 空间与弱解
+2. 迹与高维弱解
 3. 能量方法与 Lax–Milgram
 4. 谱与 Green 函数
 5. 非线性 PDE 及可核验现代研究

@@ -288,3 +288,157 @@ $$
 由定理 3.6，首一三次多项式在整个 $[-1,1]$ 上的最小一致范数是 $\frac14$。两者恰在 $t=\frac12$ 时相等，此时四个采样点正是 $T_3$ 的交替极值点。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**解 4.1。** 任一候选函数 $q(x)=P(x^2)$ 都满足 $q(x)=q(-x)$，故
+$$
+|f(x)-f(-x)|\le |f(x)-q(x)|+|f(-x)-q(-x)|\le2\|f-q\|_\infty.
+$$
+取最大值得下界。设 $f_{\mathrm e}(x)=(f(x)+f(-x))/2$。它是连续偶函数，可写成 $h(x^2)$，其中 $h(t)=f_{\mathrm e}(\sqrt t)$ 在 $[0,1]$ 上连续。第一章的一致逼近定理说明 $P(x^2)$ 可以任意精确地逼近 $f_{\mathrm e}$。由三角不等式，此时对 $f$ 的误差至多为 $\|f-f_{\mathrm e}\|_\infty$ 加上任意小的正数；而 $\|f-f_{\mathrm e}\|_\infty=\frac12\max_x|f(x)-f(-x)|$。所以该下界正是下确界。
+
+对 $f(x)=x^3+x^2$，下确界为 $1$。取 $P(t)=t$ 即可达到，因为 $\|f-x^2\|_\infty=\|x^3\|_\infty=1$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**解 4.2。** 若没有公共零点，开集 $\{t:a(t)\ne0\}$（$a\in A$）覆盖 $K$。取有限子覆盖，对应函数记为 $a_1,\ldots,a_N$。令 $r=\sum_{j=1}^N a_j^2\in A$。它在每点都严格为正，由紧性取 $m=\min_K r>0$，$M=\max_K r\ge m$。多项式 $q_n(t)=1-(1-t/M)^n$ 的常数项为零，所以 $q_n(r)\in A$，即使没有单位也可以使用其中的每一项。并且
+$$
+\|1-q_n(r)\|_\infty\le(1-m/M)^n\longrightarrow0.
+$$
+因此 $B=\operatorname{cl}_\infty A$ 含单位。它是实子代数，沿用 $A$ 的分离性质。定理 4.4 说明 $B$ 稠密；再由 $B$ 闭，得 $B=C(K,\mathbb R)$。
+
+若有公共零点，分离点保证这样的点至多一个，记为 $x_0$。连续求值可沿一致极限保留零值，故 $B$ 中的函数都在 $x_0$ 为零。反过来，$A^+=A+\mathbb R1$ 是含单位且分离点的实子代数：展开两个元素的乘积，除常数项之外全部属于 $A$。对 $f(x_0)=0$ 的连续实函数和 $\varepsilon>0$，由定理 4.4 可取 $a\in A$、$c\in\mathbb R$ 使 $\|f-(a+c)\|_\infty<\varepsilon/2$。在 $x_0$ 处有 $a(x_0)=0$，故 $|c|<\varepsilon/2$，从而 $\|f-a\|_\infty<\varepsilon$。所以这类 $f$ 全在 $B$ 中。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**解 4.3。** 记 $A_X,A_Y$ 为两个给定代数。有限和构成线性空间，两个和相乘时，逐项展开成有限个乘积，每项在 $X$ 一侧是两个 $A_X$ 函数之积，在 $Y$ 一侧是两个 $A_Y$ 函数之积，因此仍属于该族。它含 $1_X(x)1_Y(y)$。两个积空间点的 $X$ 坐标若不同，用 $A_X$ 中的分离函数乘以 $1_Y$ 就可分离它们；若 $X$ 坐标相同，改用 $A_Y$ 中的分离函数乘以 $1_X$。由有限积的紧性，$X\times Y$ 紧 Hausdorff，定理 4.4 适用。
+
+但一个乘积有额外约束。设 $G(u,v)=a(u)b(v)$，$D=\|1+uv-G\|_\infty$，以 $G_{ij}=G(i,j)$ 表示四个角的值。它们满足 $G_{00}G_{11}=G_{01}G_{10}$。若 $D<1/5$，四个值都为正，于是
+$$
+G_{00}G_{11}-G_{01}G_{10}
+\ge (1-D)(2-D)-(1+D)^2=1-5D>0,
+$$
+矛盾。这就给出了 $D\ge1/5$。取
+$$
+a(u)=\frac45+\frac25u,\qquad b(v)=1+\frac v2,
+$$
+则 $1+uv-a(u)b(v)=(1-2u)(1-2v)/5$，误差范数恰为 $1/5$。一个乘积确实无法达到任意精度，尽管两个乘积已能精确写出这里的目标。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**解 4.4。** 令 $z=e^{it}$。$P(e^{it})e^{imt}$ 的每项频率至少为 $m>0$，所以它在一整周期上的平均为零。于是 $(e^{-imt}-P(e^{it}))e^{imt}$ 的平均是 $1$，由 $|e^{imt}|=1$ 得 $\|z^{-m}-P(z)\|_\infty\ge1$。零多项式达到 $1$。
+
+添入 $z^{-m}$ 后，利用原来已有的 $z^{m-1}$，可构造 $z^{m-1}z^{-m}=z^{-1}$。因此所有整数次幂都在新代数中。反过来，由 $z,z^{-m}$ 的多项式运算得到的都是有限 Laurent 多项式；故新代数恰是例 4.8 中的一致稠密代数。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**解 4.5。** 保留常数多项式就有单位。$\tanh:\mathbb R\to(-1,1)$ 是严格递增且连续可逆的双射，所以 $\tanh x$ 分离点。每个 $P(\tanh x)$ 在 $x\to+\infty$ 和 $x\to-\infty$ 时分别趋向 $P(1),P(-1)$。
+
+若 $f$ 能由这些函数任意一致逼近，给定 $\eta>0$ 取 $P$ 使 $\|f-P(\tanh(\cdot))\|_\infty<\eta/3$。$P(\tanh x)$ 在正无穷端有极限，故对充分大的 $x,y$，它的两点值相差小于 $\eta/3$。三角不等式于是给出 $|f(x)-f(y)|<\eta$。先令 $x,y$ 取正整数，知 $\{f(n)\}$ 是 Cauchy 列，故趋于某个实数；再在尾部不等式中令 $y=n\to\infty$，知所有实数 $x$ 趋正无穷时也趋于同一极限。负无穷端用 $f(-n)$ 同理。
+
+反之，若两端都有有限极限，函数 $g(t)=f(\operatorname{arctanh}t)$ 在 $(-1,1)$ 上连续，可用两端的极限值连续地补到 $[-1,1]$ 上。第一章的 Bernstein 一致逼近经仿射换元给出多项式 $P$ 任意一致逼近 $g$。将 $t=\tanh x$ 代回，就得到对 $f$ 的一致逼近。故闭包恰是两端各有有限极限的连续实函数。
+
+最后，对任意 $q\in A$，令 $L=\lim_{x\to+\infty}q(x)$。在 $x=\pi/2+2\pi n$ 和 $x=3\pi/2+2\pi n$ 上分别取极限，得 $\|\sin-q\|_\infty\ge\max\{|1-L|,|-1-L|\}\ge1$。取 $q=0$ 达到 $1$，所以所求距离为 $1$。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**解 5.1。** $S_2(t)=1+e^{it}$，所以 $|S_2(t)|^2=2+2\cos t$，再平方得 $|S_2(t)|^4=6+8\cos t+2\cos(2t)$。其平均值为 $6$，故
+$$
+J_2(t)=1+\frac43\cos t+\frac13\cos(2t).
+$$
+此时 $g(\theta)=\cos^2\theta=\frac12+\frac12\cos(2\theta)$。先代入 $\cos(2(\theta-t))$ 的和差角公式。正弦项因积分奇偶性而消失；而 $\int\cos(2t)J_2(t)\,d\mu(t)=1/6$，因为三个频率 $0,1,2$ 互相正交且 $\int\cos^2(2t)\,d\mu(t)=1/2$。因而
+$$
+Q_2(\theta)=\frac12+\frac1{12}\cos(2\theta),\qquad
+P_2[f](x)=\frac5{12}+\frac{x^2}{6}.
+$$
+误差 $P_2[f](x)-x^2=\frac5{12}(1-2x^2)$，绝对值最大为 $5/12$。但 $f$ 本身就是二次多项式，$E_2(f)=0$。所以即使次数足够精确表示目标，这个平均构造也不一定精确。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**解 5.2。** 由引理 5.3 中的 $|S_m(t)|\le\pi/|t|$ 与 $Z_m\ge 2m^3/3$，
+$$
+\begin{aligned}
+\int_{\rho\le |t|\le\pi}J_m(t)\,d\mu(t)
+&\le \frac{\pi^3}{Z_m}\int_\rho^\pi t^{-4}\,dt\\
+&=\frac{\pi^3}{3Z_m}(\rho^{-3}-\pi^{-3})
+\le \frac{\pi^3}{2m^3\rho^3}.
+\end{aligned}
+$$
+另一方面，积分不超过总质量 $1$。这证明了所需的最小值上界。
+
+从 $Q_m(\theta_0)$ 减去 $g(\theta_0)$ 时，利用 $\int J_m\,d\mu=1$ 把差放进积分。原点附近 $|t|<\rho$ 的部分恒为零，剩下部分的函数差绝对值不超过 $2\|g\|_\infty$，于是
+$$
+|Q_m(\theta_0)-g(\theta_0)|
+\le 2\|g\|_\infty\min\!\left\{1,\frac{\pi^3}{2m^3\rho^3}\right\}.
+$$
+对固定 $\rho>0$，这是该点上的 $m^{-3}$ 阶上界，并不是对整个函数的一致 $m^{-3}$ 阶上界。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**解 5.3。** 令 $h=2/(n+1)$，$a=h^\alpha/2$。在节点 $x_j=-1+jh$（$0\le j\le n+1$）上取 $f_n(x_j)=(-1)^j a$，每相邻节点间作线性插值。每段斜率的绝对值为 $2a/h=h^{\alpha-1}$；跨段逐段相加，所以整个函数的 Lipschitz 常数不超过 $h^{\alpha-1}$。设 $r=|x-y|$。若 $0<r\le h$，有
+$$
+|f_n(x)-f_n(y)|\le h^{\alpha-1}r
+=r^\alpha(r/h)^{1-\alpha}\le r^\alpha.
+$$
+若 $r\ge h$，函数的值域落在 $[-a,a]$，故差不超过 $2a=h^\alpha\le r^\alpha$。$r=0$ 时不等式显然成立。
+
+若某个次数不超过 $n$ 的多项式以小于 $a$ 的误差逼近 $f_n$，就必须在 $n+2$ 个节点上严格交替变号，从而有 $n+1$ 个不同零点。这不可能；零多项式恰给出误差 $a$。因此令 $\mathcal H_\alpha$ 表示题面这类函数，则
+$$
+2^{\alpha-1}(n+1)^{-\alpha}
+\le \sup_{f\in\mathcal H_\alpha}E_n(f)
+\le (2+3\pi)(n+1)^{-\alpha}.
+$$
+第二个不等式来自定理 5.4 与 $\omega_f(r)\le r^\alpha$。对于 $\alpha=1$，这个构造也回到命题 5.6。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**解 5.4。** $f$ 是 $1$-Lipschitz，故[第一章练习 1.3](01_bernstein_polynomials_and_uniform_approximation.md#mb-exercise-ch01-ex03)立即给出上界。对下界，令 $\varepsilon_1,\ldots,\varepsilon_n$ 为独立的均匀正负号，$S=\sum_{j=1}^n \varepsilon_j$。正号个数 $K$ 的概率为 $2^{-n}\binom nk$（$K=k$），且 $S=2K-n$。在 $t=1/2$ 处，Bernstein 权重正是这组概率，且 $f(1/2)=0$，所以
+$$
+(B_nf)(1/2)=\mathbb E|K/n-1/2|=\frac{\mathbb E|S|}{2n}.
+$$
+展开 $S^2$ 和 $S^4$。只要某个符号的幂是奇数，独立性和均值为零就使该项期望为零。对 $S^2$，只剩 $n$ 项单个符号的平方；对 $S^4$，有 $n$ 项单个符号的四次幂及 $6\binom n2$ 项两个不同符号各取平方，因此
+$$
+\mathbb E S^2=n,\qquad \mathbb E S^4=n+6\binom n2=3n^2-2n\le 3n^2.
+$$
+记 $M_j=\mathbb E|S|^j$。对 $|S|^{1/2}|S|^{3/2}$ 和 $|S|\cdot |S|^2$ 分别用 Cauchy–Schwarz，得到 $M_2^2\le M_1 M_3$ 与 $M_3\le\sqrt{M_2M_4}$。故 $M_1\ge M_2^{3/2}/\sqrt{M_4}\ge\sqrt{n/3}$。代回中点的误差即得所需下界。
+
+最后将 $t=(x+1)/2$ 代回 $f$，在 $[-1,1]$ 上得到 $F(x)=|x|/2$，它的连续模至多为 $r/2$。定理 5.4 给出次数不超过 $n$ 的近似多项式；再令 $x=2t-1$，不改变次数，也不改变整段一致误差。这就得到题目所述的 $(2+3\pi)/(2(n+1))$ 上界。于是对这个固定的 $f$，Bernstein 构造本身的误差确为 $n^{-1/2}$ 量级，而最佳误差可以保证不超过常数乘 $n^{-1}$；这里没有断言已经找到了最佳误差的下界。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**解 5.5。** 由引理 5.3 中的系数计算，$|S_m(t)|^2=\sum_j b_j e^{ijt}$。记 $c_k$ 为 $|S_m(t)|^4$ 中 $e^{ikt}$ 的系数。由于 $b_j=b_{-j}$，有 $c_0=\sum_j b_j^2=Z_m$，$c_1=\sum_j b_jb_{j-1}=c_{-1}$。对差平方展开，并利用 $\sum_j b_j^2=\sum_j b_{j-1}^2$，得到
+$$
+Z_m-c_1=\frac12\sum_j(b_j-b_{j-1})^2.
+$$
+从 $j=-m+1$ 到 $0$，差为 $1$；从 $j=1$ 到 $m$，差为 $-1$；其余为 $0$。故 $Z_m-c_1=m$。当 $f(x)=x$ 时，$g(\theta)=\cos\theta$。展开 $\cos(\theta-t)$ 后，正弦项的平均为零，余弦项的系数为 $\int\cos t\,J_m(t)\,d\mu(t)=c_1/Z_m$。因此
+$$
+P_m[f](x)
+=\frac{c_1}{Z_m}x
+=\left(1-\frac{m}{Z_m}\right)x
+=\left(1-\frac3{2m^2+1}\right)x.
+$$
+最后，积分定义给出线性。$J_m\ge0$、总质量为 $1$，因此 $P_m$ 将非负函数送到非负函数，保持常数，且 $\|P_m[f]\|_\infty\le\|f\|_\infty$。但当 $m\ge2$ 时，非零的一次函数已属于 $\mathcal P_{2m-2}$，其乘子严格介于 $0$ 和 $1$ 之间，没有被 $P_m$ 保留。投影必须在目标子空间上恒等，故 $P_m$ 不是这样的投影。
+
+</div>

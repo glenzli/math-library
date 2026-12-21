@@ -39,6 +39,26 @@
       "title": "第五章　带权最小二乘与行缩放"
     },
     {
+      "id": "conjugate-gradients-and-krylov-spaces",
+      "file": "06_conjugate_gradients_and_krylov_spaces.md",
+      "title": "第六章　共轭梯度法与 Krylov 子空间"
+    },
+    {
+      "id": "symmetric-eigenvalues-and-sturm-bisection",
+      "file": "07_symmetric_eigenvalues_and_sturm_bisection.md",
+      "title": "第七章　对称特征值的惯性计数与二分"
+    },
+    {
+      "id": "pivoted-qr-and-rank-deficient-least-squares",
+      "file": "08_pivoted_qr_and_rank_deficient_least_squares.md",
+      "title": "第八章　带列主元的 QR 与秩亏最小二乘"
+    },
+    {
+      "id": "arnoldi-and-gmres",
+      "file": "09_arnoldi_and_gmres.md",
+      "title": "第九章　Arnoldi 正交化与 GMRES"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

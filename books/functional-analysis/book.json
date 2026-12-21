@@ -59,6 +59,36 @@
       "title": "第九章　闭图像定理"
     },
     {
+      "id": "weak-convergence-and-hilbert-subsequences",
+      "file": "10_weak_convergence_and_hilbert_subsequences.md",
+      "title": "第十章　弱收敛与 Hilbert 空间的弱收敛子列"
+    },
+    {
+      "id": "bidual-spaces-and-reflexivity",
+      "file": "11_bidual_spaces_and_reflexivity.md",
+      "title": "第十一章　二次对偶与 Banach 空间的反射性"
+    },
+    {
+      "id": "compact-operators-and-finite-rank-approximation",
+      "file": "12_compact_operators_and_finite_rank_approximation.md",
+      "title": "第十二章　紧算子与有限秩逼近"
+    },
+    {
+      "id": "compact-selfadjoint-spectrum-and-galerkin",
+      "file": "13_compact_selfadjoint_spectrum_and_galerkin.md",
+      "title": "第十三章　紧自伴算子的谱与 Galerkin 逼近"
+    },
+    {
+      "id": "fredholm-alternative-and-compact-spectrum",
+      "file": "14_fredholm_alternative_and_compact_spectrum.md",
+      "title": "第十四章　Fredholm 择一与紧算子的非零谱"
+    },
+    {
+      "id": "resolvent-and-spectral-radius",
+      "file": "15_resolvent_and_spectral_radius.md",
+      "title": "第十五章　预解算子与谱半径"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

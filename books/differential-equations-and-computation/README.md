@@ -16,6 +16,7 @@
 8. [线性振子、能量与相图](08_linear_oscillators_and_energy.md)
 9. [ODE 积分形式中的求积误差](09_quadrature_on_ode_integral_forms.md)
 10. [刚性与隐式 Euler 方法](10_backward_euler_for_stiff_equations.md)
+11. [线性多步法的零稳定性与收敛](11_linear_multistep_zero_stability.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

@@ -15,6 +15,10 @@
 7. [积测度与 Tonelli 定理的有限矩形入口](07_product_measures_and_tonelli.md)
 8. [可积函数的 Fubini 定理](08_fubini_for_integrable_functions.md)
 9. [乘积空间零集与几乎处处截面](09_product_measure_null_sections.md)
+10. [Radon–Nikodym 导数与 Lebesgue 分解](10_radon_nikodym_and_lebesgue_decomposition.md)
+11. [Lᵖ 空间：范数、完备性与逼近](11_lp_norm_inequalities_and_completeness.md)
+12. [依测度收敛与一致可积](12_convergence_in_measure_and_uniform_integrability.md)
+13. [Radon 测度与 Riesz–Markov 表示](13_radon_measures_and_riesz_markov.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,11 +26,4 @@
 
 与概率论的测度化、泛函分析和 Fourier 分析并读。
 
-下一批章节依学科主线安排如下。
-
-1. 单调收敛和 Fatou 引理
-2. 支配收敛与 Lp 空间
-3. 外测度与 Lebesgue 测度构造
-4. 乘积测度及 Fubini
-5. Radon–Nikodym 与分解
-6. Hausdorff 测度和现代专题
+接下来的主线包括实线上的 Lebesgue 测度构造、微分定理及 Lᵖ 对偶；Hausdorff 测度可与《几何测度论》并读。

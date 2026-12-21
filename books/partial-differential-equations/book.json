@@ -49,6 +49,16 @@
       "title": "第七章　圆周热方程的模态衰减"
     },
     {
+      "id": "weak-derivatives-and-sobolev-spaces",
+      "file": "08_weak_derivatives_and_sobolev_spaces.md",
+      "title": "第八章　弱导数与 Sobolev 空间"
+    },
+    {
+      "id": "sobolev-and-poincare-inequalities",
+      "file": "09_sobolev_and_poincare_inequalities.md",
+      "title": "第九章　Sobolev 嵌入与 Poincaré 不等式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

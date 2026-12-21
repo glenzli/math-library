@@ -768,3 +768,163 @@ $$
 取 $\rho=R-\eta/2$。圆盘 $D_\rho=\{z:|z-c|<\rho\}$ 的闭包包含在开集 $D$ 内，因此 $f,g$ 在 $\overline{D_\rho}$ 的一个开邻域上全纯，而且在 $|z-c|=\rho$ 上满足 $|g|<|f|$。定理 9.5 给出 $f$ 与 $f+g$ 在 $D_\rho$ 内的零点数有限且相同。由于 $D$ 中余下的部分没有这两个函数的零点，这也就是整个 $D$ 内的计数。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 在 $|z|=1$ 上有 $|f(z)|=|2+z|\ge1$。若 $|w|<1$，则 $|(f(z)-w)-f(z)|=|w|<|f(z)|$。由 Rouché 定理，$f-w$ 和 $f$ 在单位圆盘中有相同的零点数，且都在圆周上无零点。$f$ 的三个按重数计的圆盘内零点都来自 $z^3$，因为另一个零点 $-2$ 在圆盘外。
+
+若 $w=0$，圆盘内是一个三阶零点 $0$。若 $w\ne0$，任何解都不是 $0$，而
+$$
+f'(z)=z^2(6+4z)
+$$
+的另一个零点 $-3/2$ 在圆盘外。因此这些解处导数非零，都是单根，有三个不同的解。边界例子是 $w=-1$：$f(-1)=-1$，而 $|-1|=1$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** $f$ 在闭环域的一个开邻域内全纯，且不恒定；最大模只能在边界上取得。对固定半径 $r>0$，写 $z=re^{it}$，则
+$$
+|f(z)|^2=r^2+r^{-2}+2\cos(2t)\le (r+r^{-1})^2.
+$$
+等号恰在 $t$ 是 $\pi$ 的整数倍时成立。内圆周的最大值是 $1/3+3=10/3$，外圆周的最大值是 $2+1/2=5/2$。故闭环域的最大值为 $10/3$，恰在 $z=\pm1/3$ 取得。只看外圆周会漏掉这一最大值。
+
+最小值为零，因为 $f(z)=0$ 等价于 $z^2=-1$，两个解 $z=\pm i$ 都在环域内。它们也是所有最小点。这并不违反最小模的边界推论：本题的 $f$ 有零点，不能把 $1/f$ 当作全环域上的全纯函数。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 若 $f\equiv0$，不等式与导数结论都成立，且不在任何 $a_j$ 的点不会取等号。以下设 $f$ 不恒为零，令 $h_0=f$。逐个定义
+$$
+h_j=\frac{h_{j-1}}{\phi_{a_j}}\qquad(1\le j\le m),
+$$
+并把 $a_j$ 处的值按可去奇点补上。理由是 $\phi_{a_j}$ 在 $a_j$ 只有一个一阶零点，在圆盘内无别的零点；按题意，已去掉先前各因子后，$h_{j-1}$ 在 $a_j$ 仍至少有一阶零点。这个除法在其他点不改变零点的阶，在 $a_j$ 则把阶数降一。
+
+归纳证明 $|h_j|\le1$。已知 $|h_{j-1}|\le1$，且 $h_{j-1}(a_j)=0$，故最大模原理排除了模为 $1$ 的内点：若有这样的点，$h_{j-1}$ 将是模为 $1$ 的常数，与它有零点矛盾。因此 $h_{j-1}$ 把圆盘送进圆盘。对它以 $a_j$ 为基点应用 Schwarz–Pick 的第一个不等式，利用 $\phi_0$ 是恒等函数，得到 $|h_{j-1}(z)|\le|\phi_{a_j}(z)|$。在 $a_j$ 外相除得 $|h_j|\le1$，在 $a_j$ 用连续性得到同一结论。归纳从 $h_0=f$ 开始。
+
+现在 $f=h_m\prod_{j=1}^m\phi_{a_j}$，得到所求上界。若在所有已知零点以外的某点取等号，则 $|h_m|$ 在该点达到最大值 $1$，故 $h_m\equiv\lambda$、$|\lambda|=1$。也就是 $f=\lambda\prod_{j=1}^m\phi_{a_j}$；反之这样的乘积在所求不等式中处处取等号。当所有 $a_j=0$ 时，$f(z)=z^m h_m(z)$；在零点比较幂级数系数，得 $|f^{(m)}(0)|=m!|h_m(0)|\le m!$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 令 $u=\phi_a(z)\ne0$、$v=\phi_b(w)$。若有这样的 $f$，则 $H=\phi_b\circ f\circ\phi_a^{-1}$ 满足 $H(0)=0$、$H(u)=v$，由 Schwarz 引理知 $|v|\le|u|$。反过来，若 $|v|\le|u|$，令 $c=v/u$，取 $H(\zeta)=c\zeta$。它全纯且把圆盘送入圆盘，所需的 $f$ 是 $\phi_b^{-1}\circ H\circ\phi_a$。所以充要条件为 $|\phi_b(w)|\le|\phi_a(z)|$。
+
+若 $|v|=|u|$，Schwarz 引理迫使 $H$ 是旋转，其系数只能是 $c$，解唯一。若 $|v|<|u|$，在 $H(\zeta)=c\zeta$ 之外，还可用
+$$
+H_\epsilon(\zeta)=\zeta\bigl(c+\epsilon(\zeta-u)\bigr)
+$$
+其中 $\epsilon\ne0$ 且 $|\epsilon|(1+|u|)<1-|c|$。圆盘内括号的模小于 $1$，所以 $H_\epsilon$ 也是圆盘自映射，并且 $H_\epsilon(0)=0$、$H_\epsilon(u)=v$。取不同的 $\epsilon$ 得到不同的 $f$。故可解时，解唯一恰发生在上面的等号情形。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 对 $z\in\mathbb H$，直接计算有
+$$
+1-|T(z)|^2=\frac{4\operatorname{Im}z}{|z+i|^2},\qquad
+|T'(z)|=\frac{2}{|z+i|^2}.
+$$
+第一式为正，故 $T(z)\in\mathbb D$。其逆为 $T^{-1}(w)=i(1+w)/(1-w)$。对 $|w|<1$，逆的虚部是 $(1-|w|^2)/|1-w|^2>0$，所以两式确给出双全纯映射。令 $G=T\circ F\circ T^{-1}$。对 $G$ 在 $T(z)$ 处应用 Schwarz–Pick 的导数式，再由链式法则与 $T'(z)\ne0$，
+$$
+\frac{|T'(F(z))|\,|F'(z)|}{1-|T(F(z))|^2}
+\le \frac{|T'(z)|}{1-|T(z)|^2}.
+$$
+代入前两式，左右两边分别成为 $|F'(z)|/(2\operatorname{Im}F(z))$ 与 $1/(2\operatorname{Im}z)$，即所求不等式。这些变换均保持等号，故在某点取等号等价于 $G$ 为圆盘自同构；通过 $T$ 共轭，这又等价于 $F$ 为 $\mathbb H$ 的自同构。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 写 $u(x,y)=\frac12\log(x^2+y^2)$。在穿孔圆盘上它为 $C^2$，且
+$$
+u_x=\frac{x}{x^2+y^2},\quad
+u_y=\frac{y}{x^2+y^2},\quad
+u_{xx}=\frac{y^2-x^2}{(x^2+y^2)^2},\quad
+u_{yy}=\frac{x^2-y^2}{(x^2+y^2)^2}.
+$$
+所以 $\Delta u=0$。假设存在单值共轭 $v$，则必须有 $v_x=-u_y$、$v_y=u_x$。固定 $0<r<1$，取 $\gamma(t)=(r\cos t,r\sin t)$，于是
+$$
+\frac{d}{dt}v(\gamma(t))
+=\frac{-r\sin t}{r^2}(-r\sin t)+\frac{r\cos t}{r^2}(r\cos t)=1.
+$$
+从 $0$ 积到 $2\pi$ 得 $v(\gamma(2\pi))-v(\gamma(0))=2\pi$，但两端是同一点，单值函数的差应为零。这就是障碍。它不妨碍在每个不含原点的小圆盘上选取共轭。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 取 $F(z)=-1+2z-i z^2$，它是全纯多项式。在圆周上，$\operatorname{Re}(2e^{it})=2\cos t$ 且 $\operatorname{Re}(-i e^{2it})=\sin(2t)$，所以 $\operatorname{Re}F$ 正好给出指定数据。由命题 11.2 和定理 11.6，它是唯一的调和解。两套坐标下分别为
+$$
+u(re^{i\theta})=-1+2r\cos\theta+r^2\sin(2\theta),
+\qquad u(x+iy)=-1+2x+2xy.
+$$
+故 $u(0)=-1$，$u_x(0)=2$、$u_y(0)=0$。二次角度模式不改变圆心值和圆心的一阶导数。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 在 $z=r>0$ 处，核 $p_r(t)$ 为偶函数而 $G(t)$ 为奇函数，所以它们的乘积在整个对称周期上的积分是零。
+
+先给一个可以随位置缩小的尾项估计。若 $h=1-r$、$1/2\le r<1$、$0<|s|\le\pi$，则由 $\sin(|s|/2)\ge |s|/\pi$，
+$$
+1-\cos s=2\sin^2(s/2)\ge \frac{2s^2}{\pi^2},\qquad
+p_r(s)\le \frac{\pi^2h}{s^2}.
+$$
+因此对 $0<\delta\le\pi$，
+$$
+\int_{\delta\le |s|\le\pi}p_r(s)\,d\mu(s)
+\le\pi h\int_\delta^\pi s^{-2}\,ds\le\frac{\pi h}{\delta}.
+$$
+取 $\theta_+=\sqrt h$、$\delta=\sqrt h$。若 $|s|<\delta$，则 $0<\theta_+-s<2\sqrt h<\pi$，于是 $G(\theta_+-s)=1$。按总质量为 $1$ 的卷积式写出 $U(re^{i\theta_+})-1$，只有尾部可能不为零，差的绝对值至多 $2\pi\sqrt h$。故 $U(z_+(r))\to1$。同理，当 $\theta_-=-\sqrt h$ 且 $|s|<\sqrt h$ 时，$-\pi<\theta_--s<0$，故 $U(z_-(r))\to-1$。两个曲线都趋向 $1$，沿正实半径的极限却是 $0$；因此在这个边界跳点处没有从圆盘内任意趋近的极限。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 记 $h=1-r$。由上题中的余弦估计及 $2r\ge1$，
+$$
+p_r(s)
+=\frac{h(1+r)}{h^2+2r(1-\cos s)}
+\le\frac{2h}{h^2+2s^2/\pi^2}
+\qquad(|s|\le\pi).
+$$
+从积分中减去 $G(\theta)$，再用假设中的 $L|s|$ 控制被积的函数差。用核的对称性计算
+$$
+\begin{aligned}
+|u(re^{i\theta})-G(\theta)|
+&\le L\int_{-\pi}^{\pi}|s|p_r(s)\,d\mu(s)\\
+&\le \frac{2Lh}{\pi}\int_0^\pi\frac{s}{h^2+2s^2/\pi^2}\,ds
+=\frac{\pi L h}{2}\log(1+2/h^2).
+\end{aligned}
+$$
+右端不含 $\theta$，故也控制一致误差。
+
+对题给周期函数 $G$，每个线段的斜率绝对值为 $1$，并且线段在接缝连续，故全实轴上有 Lipschitz 常数 $1$。在 $\theta=0$ 处，$G(0)=0$、$G(-s)=|s|$（$|s|\le\pi$）。由 $1-\cos s\le s^2/2$，得分母 $h^2+2r(1-\cos s)\le h^2+s^2$，而分子 $h(1+r)\ge h$，于是
+$$
+u(r)-G(0)\ge\frac h\pi\int_0^\pi \frac{s}{h^2+s^2}\,ds
+=\frac{h}{2\pi}\log(1+\pi^2/h^2).
+$$
+误差除以 $h$ 的下界随 $h\downarrow0$ 发散，所以这个固定数据的误差也不是 $O(h)$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** $u(z)=P_z(0)$ 是 $(1+z)/(1-z)$ 的实部，在圆盘内调和且严格为正，$u(0)=1$。对 $0\le r<1$，
+$$
+u(r)=\frac{1-r^2}{(1-r)^2}=\frac{1+r}{1-r},
+\qquad
+u(-r)=\frac{1-r^2}{(1+r)^2}=\frac{1-r}{1+r}.
+$$
+因此在同一半径上，上下两个系数都能取到。若固定的是另一个方向，可以将这些例子预先旋转到该方向，仍为正调和函数，仍有相同的圆心值。由此整个函数类的统一系数不能改进。
+
+当 $\zeta\in\mathbb T$ 且 $\zeta\ne1$ 时，$|1-r\zeta|^2\to|1-\zeta|^2>0$，$1-r^2\to0$，故 $u(r\zeta)\to0$。在 $\zeta=1$ 方向则有 $u(r)\to+\infty$。所以它和零函数有相同的几乎处处径向边界值 $0$；由于两者不同，在题目允许的较大解类中不唯一。这不和定理 11.6 矛盾，$u$ 没有连续延拓到整个闭圆盘。
+
+</div>

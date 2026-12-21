@@ -9,6 +9,8 @@
 1. [离散更新方程与两种寿命](01_introduction_to_renewal_theory.md)
 2. [每次更新得到不同收益时长期均值怎么算](02_renewal_reward.md)
 3. [从一个随机时刻观察更新过程会等多久](03_residual_life_renewal.md)
+4. [离散更新定理与周期相位](04_discrete_renewal_theorem_and_lattice_phases.md)
+5. [更新计数与报酬的正态波动](05_renewal_counts_and_reward_fluctuations.md)
 
 [习题解答](SOLUTIONS.md)
 

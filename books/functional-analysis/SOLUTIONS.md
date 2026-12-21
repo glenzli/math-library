@@ -842,3 +842,473 @@ $$
 若它在目标空间中有极限 $g$，则它也一致收敛到 $g$，所以 $g=0$。这与 $\|u_n\|_\ast\ge1$ 矛盾。由此直接看出目标空间不完备，而定义域仍是 Banach 空间。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解。** 固定正整数 $N$。有限和可以逐项取极限，故
+$$
+\sum_{j=1}^N|a_j|^2
+=\lim_{n\to\infty}\sum_{j=1}^N|x_j^{(n)}|^2\le R^2.
+$$
+左端随着 $N$ 增加而不减，且有统一上界，故 $\sum_{j\ge1}|a_j|^2\le R^2$，也就是 $a\in\ell^2(\mathbb F)$ 且 $\|a\|_2\le R$。
+
+固定 $h\in\ell^2(\mathbb F)$，令 $h^{[N]}$ 为只保留 $h$ 前 $N$ 项的截断。则
+$$
+|\langle x^{(n)}-a,h\rangle|
+\le |\langle x^{(n)}-a,h^{[N]}\rangle|+2R\|h-h^{[N]}\|_2.
+$$
+后一项当 $N\to\infty$ 时趋于零，与 $n$ 无关。选定 $N$ 后，第一项由前 $N$ 个坐标的收敛性趋于零。这给出对任意 $h$ 的内积极限，由式 (10.2) 得弱收敛。
+
+对于 $n e_n$，沿任何子列的固定坐标仍趋于零，因此若有弱极限，该极限的每个坐标都为零。可是固定 $h=(1/j)_{j\ge1}\in\ell^2(\mathbb F)$，有 $\langle n e_n,h\rangle=1$ 对所有 $n$ 成立，不可能在子列上收敛到 $\langle 0,h\rangle=0$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解。** 由 $\|Du\|_2\le(\sup_j|s_j|)\|u\|_2$，$D$ 确实有定义且有界线性。假设 $s_j\to0$，令 $u^{(n)}\rightharpoonup0$。由命题 10.3，取有限 $R$ 使 $\|u^{(n)}\|_2\le R$。固定 $N$ 后，
+$$
+\|Du^{(n)}\|_2^2
+\le \sum_{j=1}^{N}|s_j|^2|u_j^{(n)}|^2
+    +R^2\sup_{j>N}|s_j|^2.
+$$
+共同上界保证先选 $N$ 可以使第二项任意小；其后令 $n\to\infty$，第一项趋于零，因为每个坐标是连续线性泛函。故 $\|Du^{(n)}\|_2\to0$。
+
+反之，例题 10.4 已知 $e_n\rightharpoonup0$，由题中的性质应有 $\|De_n\|_2\to0$。但 $\|De_n\|_2=|s_n|$，故 $s_n\to0$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解。** 逐项的三角不等式与齐次性保证绝对可和数列组成线性空间，且绝对值之和满足范数公理。再验证完备性：若 $(u^{(n)})$ 是 Cauchy 列，每个坐标列都 Cauchy，因为 $|u_j^{(n)}-u_j^{(m)}|\le\|u^{(n)}-u^{(m)}\|_1$。记对应标量极限为 $u_j$。给定 $\varepsilon>0$，取 $N$ 使 $n,m\ge N$ 时差的范数小于 $\varepsilon$。固定 $n\ge N$ 和有限的 $L$，把前 $L$ 项的和取 $m\to\infty$，得 $\sum_{j=1}^L|u_j^{(n)}-u_j|\le\varepsilon$。令 $L\to\infty$ 得全和仍不超过 $\varepsilon$。于是 $u-u^{(n)}$ 绝对可和，故 $u$ 也绝对可和，且 $\|u^{(n)}-u\|_1\le\varepsilon$。这证明了完备性。
+
+每个 $e_n$ 的范数都是 $1$。若存在 $e_{n_k}\rightharpoonup u$，对每个固定的坐标泛函 $g_j(v)=v_j$，有 $|g_j(v)|\le\|v\|_1$，且 $g_j(e_{n_k})$ 最终为零。因此 $u_j=0$ 对所有 $j$ 成立，只可能有 $u=0$。
+
+然而 $g(v)=\sum_{j\ge1}v_j$ 是有界线性泛函：级数绝对收敛，且 $|g(v)|\le\|v\|_1$。它对每个 $e_{n_k}$ 都取值 $1$，并不趋向 $g(0)=0$，所以这样的子列不存在。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解。** 设 $(u^{(n)})$ 在上确界范数下为 Cauchy 列。由 $\left|u_j^{(n)}-u_j^{(m)}\right|\le\|u^{(n)}-u^{(m)}\|_\infty$，存在逐坐标极限 $u_j$。给定 $\varepsilon>0$，取 $N$ 使 $n,m\ge N$ 时差的范数小于 $\varepsilon/3$。固定 $n\ge N$，在每个坐标令 $m\to\infty$，得 $|u_j^{(n)}-u_j|\le\varepsilon/3$ 对所有 $j$ 成立。又因 $u^{(N)}$ 的坐标趋零，充分大的 $j$ 有 $|u_j|\le |u_j^{(N)}|+\varepsilon/3<2\varepsilon/3$。这证明 $u\in c_0(\mathbb F)$；对 $j$ 取上确界也得到 $\|u^{(n)}-u\|_\infty\le\varepsilon/3$。故 $c_0(\mathbb F)$ 完备。
+
+给定 $f\in c_0(\mathbb F)^*$ 和正整数 $L$，对每个 $j\le L$ 选取模为 $1$ 的标量 $\alpha_j$ 使 $\alpha_j f(e_j)=|f(e_j)|$；当 $f(e_j)=0$ 时取 $\alpha_j=1$。有限和 $v_L=\sum_{j=1}^L\alpha_j e_j$ 属于 $c_0(\mathbb F)$，且 $\|v_L\|_\infty=1$。因此
+$$
+\sum_{j=1}^L |f(e_j)|=f(v_L)\le\|f\|.
+$$
+这些非负部分和递增有界，故全和不超过 $\|f\|$，从而 $f(e_n)\to0$。这对每个 $f$ 成立，所以 $e_n\rightharpoonup0$。
+
+取 $x=e_1$，$x_n=e_1+e_{n+1}$。由泛函线性性可知 $x_n\rightharpoonup x$；同时 $\|x_n\|_\infty=\|x\|_\infty=1$，但 $\|x_n-x\|_\infty=1$，不能按范数收敛。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解。** 固定 $u\in C$，记 $d=u-u_*$。对于实数 $t\in(0,1)$，由凸性 $u_*+td\in C$。用内积展开两个平方范数（复情形对交叉项取实部），得到
+$$
+J(u_*+td)=(1-t)J(u_*)+tJ(u)
+          -t(1-t)\bigl(\|Td\|_K^2+\lambda\|d\|_H^2\bigr).
+$$
+由最小性 $J(u_*)\le J(u_*+td)$，整理并除以 $t>0$，得
+$$
+J(u)-J(u_*)\ge (1-t)\bigl(\|Td\|_K^2+\lambda\|d\|_H^2\bigr).
+$$
+令 $t$ 从右趋向零即得所求。将结论用在满足 $J(u_n)\to J(u_*)$ 的可行序列上，有 $0\le\lambda\|u_n-u_*\|_H^2\le J(u_n)-J(u_*)\to0$。因为 $\lambda>0$，这给出范数收敛。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解。** $T^*$ 的线性性来自复合对 $g$ 的线性性，且
+$$
+|(T^*g)(x)|=|g(Tx)|\le\|g\|\|T\|\|x\|.
+$$
+所以 $T^*g$ 确实有界，$\|T^*\|\le\|T\|$。反过来，由引理 10.2，
+$$
+\|Tx\|=\sup_{\|g\|\le1}|g(Tx)|\le\|T^*\|\|x\|.
+$$
+取 $X$ 的闭单位球上的上确界，给出 $\|T\|\le\|T^*\|$。
+
+对任意 $\Phi\in X^{**}$，映射 $g\mapsto\Phi(T^*g)$ 线性，且绝对值至多为 $\|\Phi\|\|T^*\|\|g\|$；于是 $T^{**}$ 有定义、线性且有界。逐点计算得到
+$$
+(T^{**}J_Xx)(g)=(J_Xx)(T^*g)=g(Tx)=(J_YTx)(g).
+$$
+因此 $T^{**}J_X=J_YT$。
+
+若 $S:Y\to X$ 是 $T$ 的有界线性逆，则 $T^*$、$S^*$ 互为逆：复合两次即为与恒等映射复合。因此 $T^{**}$ 与 $S^{**}$ 也互为逆。由于 $T$ 满射，上述恒等式给出 $J_Y(Y)=T^{**}(J_X(X))$。$T^{**}$ 是从 $X^{**}$ 到 $Y^{**}$ 的双射，所以 $J_Y(Y)=Y^{**}$ 当且仅当 $J_X(X)=X^{**}$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解。** 设 $X$ 反射，给定 $\Lambda\in X^{***}$，令 $f(x)=\Lambda(J_Xx)$。$f$ 线性，且 $|f(x)|\le\|\Lambda\|\|x\|$，故 $f\in X^*$。对任意 $\Phi\in X^{**}$，由反射性有 $\Phi=J_Xx$，于是
+$$
+(J_{X^*}f)(\Phi)=\Phi(f)=f(x)=\Lambda(J_Xx)=\Lambda(\Phi).
+$$
+因此 $\Lambda=J_{X^*}f$；而 $X^*$ 总是 Banach 空间，所以 $X^*$ 反射。
+
+反过来，设 $X^*$ 反射。若 $J_X(X)$ 不是 $X^{**}$ 全体，由命题 11.2 它仍是闭线性子空间，因为 $X$ 完备。引理 11.4 给出非零 $\Lambda\in X^{***}$，使 $\Lambda$ 在 $J_X(X)$ 上为零。由 $X^*$ 反射，存在 $f\in X^*$ 使 $\Lambda=J_{X^*}f$。现在对每个 $x\in X$，
+$$
+f(x)=(J_Xx)(f)=\Lambda(J_Xx)=0.
+$$
+于是 $f=0$，从而 $\Lambda=0$，矛盾。故 $J_X(X)=X^{**}$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解。** 由练习 10.4，任意 $f\in X^*$ 都满足 $\sum_j|f(e_j)|\le\|f\|$。所以 $f(s_N)=\sum_{j=1}^N f(e_j)$ 收敛。定义
+$$
+\Psi(f)=\lim_N f(s_N)=\sum_{j\ge1} f(e_j).
+$$
+极限保持线性，且 $|\Psi(f)|\le\|f\|$，故 $\Psi\in X^{**}$ 且 $\|\Psi\|\le1$。对每个正整数 $j$，坐标泛函 $g_j(u)=u_j$ 由 $|g_j(u)|\le\|u\|_\infty$ 和 $g_j(e_j)=1$ 得到 $\|g_j\|=1$。由于 $\Psi(g_j)=1$，有 $\|\Psi\|=1$。
+
+若存在 $x\in X$ 使 $J_Xx=\Psi$，则 $x_j=g_j(x)=\Psi(g_j)=1$ 对所有 $j$ 成立，但常数列 $1$ 不属于 $c_0$。若某子列 $s_{N_k}\rightharpoonup x$，则对任意 $f\in X^*$，一方面 $f(s_{N_k})\to f(x)$，另一方面它是已收敛数列 $f(s_N)$ 的子列，故 $f(x)=\Psi(f)$。这将意味着 $J_Xx=\Psi$，同样矛盾。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解。** 由 (11.2)，每个可行的 $u$ 都满足 $1\le\|a\|_q\|u\|_p$，所以最小可能的范数至少为 $\|a\|_q^{-1}$。令
+$$
+u_j^*=
+\begin{cases}
+\overline{a_j}|a_j|^{q-2}/\|a\|_q^q, & a_j\ne0,\\
+0,& a_j=0.
+\end{cases}
+$$
+因为 $(q-1)p=q$，
+$$
+\sum_j|u_j^*|^p=\frac{\sum_j|a_j|^q}{\|a\|_q^{qp}}=\|a\|_q^{-p}.
+$$
+所以 $u^*\in\ell^p$，且 $F_a(u^*)=\sum_j|a_j|^q/\|a\|_q^q=1$。这取到了下界。
+
+若两个可行向量 $u,v$ 不同，则至少有一个坐标 $u_j\ne v_j$ 处
+$$
+\left|\frac{u_j+v_j}{2}\right|^p<\frac{|u_j|^p+|v_j|^p}{2}.
+$$
+若两边的坐标模长不同，这由三角不等式和 $t\mapsto t^p$ 在 $[0,\infty)$ 上的严格凸性得到；若模长相同而坐标不同，则展开 $|u_j+v_j|^2$ 可知其中点的模长严格小于原模长，再取 $p$ 次方。其余坐标至少满足非严格不等式。所以 $\|(u+v)/2\|_p^p<(\|u\|_p^p+\|v\|_p^p)/2$。而中点仍满足线性约束；若两者都是最小点，这与最小性矛盾，故达到者唯一。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解。** 若 $X^*=\{0\}$，由引理 10.2 有 $X=\{0\}$。否则，由 $X^*$ 可分，取单位球面上的稠密列 $(g_j)$（用引理 11.6 中对原稠密列作归一化的办法）。因 $\|g_j\|=1$，按上确界的定义存在 $\|x_j\|=1$ 使 $|g_j(x_j)|>1/2$：先在闭单位球中取读数大于 $1/2$ 的点，再把这个非零点归一化。
+
+令 $M=\overline{\operatorname{span}}\{x_j:j\ge1\}$。若 $M\ne X$，由引理 11.4 可取非零 $f\in X^*$ 使 $f|_M=0$，并将它归一化为 $\|f\|=1$。由稠密性取 $g_j$ 使 $\|g_j-f\|<1/2$。因为 $x_j\in M$，有
+$$
+|g_j(x_j)|=|(g_j-f)(x_j)|\le \|g_j-f\|\|x_j\|<1/2,
+$$
+与选取 $x_j$ 的条件矛盾。故 $M=X$；这些 $x_j$ 的有限有理线性组合（复情形使用 $\mathbb Q+i\mathbb Q$）组成可数稠密集。因此 $X$ 可分。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解。** 若 $r_{N+1}=0$，至多有 $N$ 个非零 $a_j$，取 $F=D$ 即可。否则逐次选取模最大的坐标，得不同的指标 $j_1,\ldots,j_{N+1}$，其中 $|a_{j_i}|=r_i$。最大值的选取是合法的：在每一步，剩余模长的上确界 $r$ 若为正，则仅有限个模长达到或超过 $r/2$，由 $a_j\to0$ 得知；这个非空有限集的最大值就是 $r$。
+
+令 $F_0$ 只保留 $D$ 在 $j_1,\ldots,j_N$ 的输出，$N=0$ 时令 $F_0=0$。所有剩余的对角模长都不超过 $r_{N+1}$，故 $\|D-F_0\|\le r_{N+1}$；代入 $e_{j_{N+1}}$，等号成立。
+
+对任意秩至多为 $N$ 的 $F$，令 $E=\operatorname{span}\{e_{j_1},\ldots,e_{j_{N+1}}\}$。$F|_E$ 从一个 $N+1$ 维空间映到维数至多为 $N$ 的像，所以其核包含非零向量。取其中一个单位向量 $x$，则
+$$
+\|(D-F)x\|_2^2=\|Dx\|_2^2
+=\sum_{i=1}^{N+1}|a_{j_i}|^2|x_{j_i}|^2\ge r_{N+1}^2.
+$$
+故 $\|D-F\|\ge r_{N+1}$，而 $F_0$ 达到此下界。例如当 $a_{2j-1}=2^{-j-1}$、$a_{2j}=1/j$ 时，保留第一个坐标的误差为 $1$，保留第二个坐标才达到最佳秩一误差 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解。** 和与复合都是有界线性算子。对任意有界 $(x_n)$，先用 $K$ 的紧性选取一个使 $Kx_{n_k}$ 按范数收敛的子列，再用 $L$ 的紧性在同一输入子列内选出使 $L$ 的输出也收敛的进一步子列。在最后一条子列上，两个输出都收敛，故和也收敛。命题 12.2 给出 $K+L$ 紧。
+
+若 $(w_n)$ 在 $W$ 中有界，则由 $\|Aw_n\|\le\|A\|\|w_n\|$，$(Aw_n)$ 在 $X$ 中有界。用 $K$ 抽取收敛子列 $KAw_{n_k}\to y$，再用 $B$ 的连续性得到 $BKAw_{n_k}\to By$。命题 12.2 给出 $BKA$ 紧。两次都从紧性直接得到已有空间中的极限，未使用空间完备性。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解。** 由算子范数的定义，存在 $(x_n)$ 使 $\|x_n\|\le1$ 且 $\|Kx_n\|\to\|K\|$。定理 11.7 给出 $x_{n_k}\rightharpoonup x$ 且 $\|x\|\le1$。由定理 12.8，$Kx_{n_k}\to Kx$ 按范数成立，故 $\|Kx\|=\|K\|$。由于 $\|K\|>0$，$\|Kx\|\le\|K\|\|x\|$ 强制 $\|x\|\ge1$，所以 $\|x\|=1$。
+
+在 $X=c_0(\mathbb F)$ 中取第十一章的 $f(x)=\sum_{j\ge1}2^{-j}x_j$，视为从 $c_0$ 到 $\mathbb F$ 的算子。它非零，值域是一维，故由命题 12.4 紧。它的范数是 $1$，却没有任何 $\|x\|_\infty\le1$ 能使 $|f(x)|=1$，证明已见第十一章推论 11.8 后的算例。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解。** 由
+$$
+\|T(x)\|_Y^2=\sum_{j\ge1}\frac{|x_j|^2}{j^2}
+\le\|x\|_\infty^2\sum_{j\ge1}\frac{1}{j^2},
+$$
+$T$ 是有定义的有界线性算子，且 $Y=T(X)$ 为赋范线性子空间。令 $P_Nx$ 为 $x$ 的前 $N$ 项截断，并置 $T_N=T P_N$。$T_N$ 的像位于 $Y$ 中的有限维坐标子空间，故 $T_N$ 有限秩，且
+$$
+\|T-T_N\|\le\left(\sum_{j>N}\frac{1}{j^2}\right)^{1/2}\longrightarrow0.
+$$
+
+现在取 $x^{(N)}=(\underbrace{1,\ldots,1}_{N\ \text{项}},0,\ldots)$，则 $\|x^{(N)}\|_\infty=1$。$y^{(N)}=T(x^{(N)})$ 在 $\ell^2$ 中收敛到 $y=(1/j)_{j\ge1}$，所以它在继承 $\ell^2$ 范数的 $Y$ 中是 Cauchy 列。可是若 $y\in Y$，应有 $y_j=x_j/j$ 对某个 $x\in c_0$ 成立，迫使 $x_j=1$ 对每个 $j$ 成立，不可能。由于任何 $Y$ 中的范数极限也是 $\ell^2$ 中的极限，$(y^{(N)})$ 在 $Y$ 中没有收敛子列，特别地它不在 $Y$ 中收敛。由命题 12.2，$T$ 不紧。这个例子中 $X$ 本身完备，失效的是值域的完备性。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解。** 记 $h=1/m$、$v=Vf$。积分给出 $\|v\|_\infty\le\|f\|_\infty$，且 $|v(t)-v(s)|\le|t-s|\|f\|_\infty$，所以 $Vf$ 连续，$V$ 有界线性。插值算子线性，且每个插值点的取值是两个节点值的凸组合，所以 $\|I_m v\|_\infty\le\|v\|_\infty$。分段线性输出由 $m+1$ 个节点值决定，故 $I_m V$ 有界有限秩。
+
+对任意小区间 $[a,b]$，$b-a=h$，令 $t=a+\theta h$，其中 $0\le\theta\le1$。由插值公式，
+$$
+\begin{aligned}
+|v(t)-(I_m v)(t)|
+&\le (1-\theta)|v(t)-v(a)|+\theta|v(t)-v(b)|\\
+&\le 2\theta(1-\theta)h\|f\|_\infty
+\le \tfrac{h}{2}\|f\|_\infty .
+\end{aligned}
+$$
+所以 $\|V-I_m V\|\le h/2$。
+
+为证下界，取第一个小区间的中点 $c=h/2$。给定 $0<\delta<c$，选连续实函数 $f_\delta$：在 $[0,c-\delta]$ 上取 $1$，在 $[c-\delta,c+\delta]$ 上线性地从 $1$ 降至 $-1$，在 $[c+\delta,1]$ 上取 $-1$。它的上确界范数为 $1$，复情形也可用这个实值函数作输入。由于 $(I_m v)(c)=(v(0)+v(h))/2$，
+$$
+\begin{aligned}
+(Vf_\delta-I_m Vf_\delta)(c)
+&=\tfrac12\left(\int_0^c f_\delta(s)\,\mathrm ds-\int_c^h f_\delta(s)\,\mathrm ds\right)\\
+&=\tfrac12\bigl((c-\delta/2)-(-c+\delta/2)\bigr)
+=\tfrac{h}{2}-\tfrac{\delta}{2}.
+\end{aligned}
+$$
+令 $\delta$ 趋于零，给出 $\|V-I_m V\|\ge h/2$。故算子范数误差等于 $1/(2m)$，再由定理 12.5 和目标空间的完备性得 $V$ 紧。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解。** 算子对角元均为实数，因此对任意 $x,y$，有 $\langle Dx,y\rangle=\langle x,Dy\rangle$。由例题 12.10，对角元趋于零保证紧性。模长最大的对角元是 $-1$，故 $\|D\|=1$：算子范数至多为 $1$，而 $e_1$ 达到此上界。
+
+单位向量上有
+$$
+q_D(x)=\sum_{j\ge1}(-1)^j j^{-1}|x_j|^2,\qquad \sum_{j\ge1}|x_j|^2=1 .
+$$
+所有系数都在 $[-1,1/2]$，且这两个端点分别在 $j=1$ 与 $j=2$ 取到。所以 $q_D$ 的下确界是 $-1$，上确界是 $1/2$，分别由 $e_1,e_2$ 实现。只取最大正读数无法得到 $\|D\|$。
+
+每个对角元都是非零特征值，任何其他非零特征值也必等于某个对角元，因为若 $Dx=z x$ 且 $x_j\ne0$，则 $z=(-1)^j/j$。所有对角元非零，所以 $0$ 不是特征值。由推论 13.6，$\sigma(D)=\{(-1)^j/j:j\ge1\}\cup\{0\}$。也可直接核对零处：$y=(1/j)_{j\ge1}$ 属于 $\ell^2$，若 $Dx=y$，则 $x_j=(-1)^j$ 对每个 $j$ 成立，矛盾，所以 $D$ 不是满射。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解。** $S$ 在任意 $x\in\ell^2$ 上由 $(Sx)_1=0$、$(Sx)_{j+1}=x_j/j$ 定义，且 $\|Sx\|_2\le\|x\|_2$。把第 $N$ 个之后的输入坐标舍去，得到有限秩算子 $S_N$；逐项估计给出 $\|S-S_N\|\le 1/(N+1)$。所以 $S$ 紧。它不自伴，因为 $\langle S e_1,e_2\rangle=1$，而 $\langle e_1,S e_2\rangle=0$。
+
+若 $Sx=0$，各个移位后的坐标给出 $x_j=0$，故零不是特征值。若 $Sx=z x$ 且 $z\ne0$，第一坐标给出 $x_1=0$，之后 $x_{j+1}=x_j/(jz)$，仍只有零解。因此没有任何特征值。
+
+归纳得到 $S^k e_j=e_{j+k}/[j(j+1)\cdots(j+k-1)]$，其中 $k=0$ 时为空乘积。不同 $j$ 的像仍正交，坐标估计给出 $\|S^k\|\le1/k!$，代入 $e_1$ 取到。对每个 $z\ne0$，级数
+$$
+R_z=-\sum_{k=0}^\infty z^{-k-1}S^k
+$$
+按算子范数收敛：各项范数的和由 $|z|^{-1}\sum_{k\ge0}|z|^{-k}/k!$ 控制，而目标 $\ell^2$ 完备，所以算子范数空间完备（练习 2.5）。令 $R_z^{(N)}$ 为截至 $k=N$ 的部分和，则 $(S-zI)R_z^{(N)}=R_z^{(N)}(S-zI)=I-z^{-(N+1)}S^{N+1}$。余项由阶乘估计趋于零，故 $R_z$ 是双侧有界逆。$0$ 仍在谱中，因为所有 $Sx$ 的第一坐标为零，$S$ 不是满射。于是 $\sigma(S)=\{0\}$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解。** 对 $H_n=\operatorname{span}\{e_2,\ldots,e_{n+1}\}$（$n\ge1$），$P_n e_1=0$ 且 $P_n e_2=e_2$，因此 $P_nTP_n x=\tfrac12\langle x,e_2\rangle e_2$。实际 $n\times n$ 矩阵在 $e_2$ 的方向取值 $1/2$，其余方向取值零，所以仅有一个非零特征值 $1/2$。当 $n=1$ 时矩阵没有零特征值。两个算子的差是到 $\mathbb F e_1$ 的正交投影，范数一直为 $1$。失效的条件是 $P_nx\to x$ 对所有 $x$ 成立；在 $x=e_1$ 上误差始终为 $1$。
+
+若改为 $\operatorname{span}\{e_1,\ldots,e_n\}$，则 $n=1$ 时已纳入因子 $1$ 的方向，只漏掉因子 $1/2$ 的方向，范数误差为 $1/2$；从 $n=2$ 起两个方向都在其中，压缩的零延拓等于 $T$，误差为零。这里仅增加维数没有用，关键是增加的方向是否包含算子实际作用的部分。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解。** 这个核连续且实对称，所以由命题 13.9，$T$ 紧自伴。若 $Tf=\lambda f$ 且 $\lambda\ne0$，用 $\lambda^{-1}Tf$ 作为 $f$ 的连续代表；积分在更换等价代表后保持原值，因此特征方程对该代表逐点成立。对连续 $f$，
+$$
+(Tf)(t)=\int_0^t s f(s)\,\mathrm ds+t\int_t^1 f(s)\,\mathrm ds,\qquad
+(Tf)'(t)=\int_t^1 f(s)\,\mathrm ds,\qquad
+(Tf)''(t)=-f(t).
+$$
+可见 $f$ 二阶连续可微，且 $-\lambda f''=f$，$f(0)=0$、$f'(1)=0$。由自伴性 $\lambda$ 为实数。乘以 $\bar f$ 积分并分部积分，端点项为零，得 $\lambda\int_0^1|f'|^2=\int_0^1|f|^2>0$，所以 $\lambda>0$。设 $\beta=\lambda^{-1/2}$。解常系数方程 $f''+\beta^2 f=0$，由 $f(0)=0$ 得 $f(t)=c\sin(\beta t)$。$f'(1)=0$ 且 $c\ne0$ 使 $\beta=(j-\tfrac12)\pi$，其中 $j$ 为正整数。反过来，给定这样的正弦函数及 $\lambda=\beta^{-2}$，$Tf-\lambda f$ 的二阶导数为零，在左端取值为零、右端导数为零，故恒等于零。于是这些值全部实现，每个特征空间由相应的一个正弦函数张成。
+
+令 $h=1/m$。若 $i<j$，在 $I_i\times I_j$ 上有 $\min(t,s)=t$，代入 (13.5) 得 $(A_m)_{ij}=h^2(i-\tfrac12)$；若 $i>j$，由对称性将 $i$ 改为 $j$。若 $i=j$，将小区间左端 $(i-1)h$ 移为零，并使用 $\int_0^h\int_0^h \min(t,s)\,\mathrm ds\,\mathrm dt=h^3/3$（在两三角形分别积分），得到
+$$
+(A_m)_{ij}
+=h^2\begin{cases}
+\min\{i,j\}-\tfrac12,&i\ne j,\\
+i-\tfrac23,&i=j.
+\end{cases}
+$$
+例如 $m=1$ 的矩阵只有特征值 $1/3$；$m=2$ 的矩阵是 $\left(\begin{smallmatrix}1/12&1/8\\1/8&1/3\end{smallmatrix}\right)$，最大特征值为 $5/24+1/(4\sqrt2)$。
+
+这里 $K=\min$ 对最大坐标距离是 $1$-Lipschitz：若两个坐标各改变至多 $h$，它们的最小值也改变至多 $h$。所以 (13.6) 给出范数误差不超过 $1/m$。而谱分解及上面的 $\lambda_j>0$ 说明 $q_T$ 非负、其单位向量最大读数为 $\lambda_1=4/\pi^2$。$A_m$ 在 $H_m$ 的二次型与 $T$ 相同，故它的最大特征值不超过 $\lambda_1$。另一方面，$P_mTP_m$ 也非负，所以其范数是有限矩阵的最大特征值；由算子范数误差得 $0\le 4/\pi^2-\lambda_{\max}(A_m)\le1/m$。有限矩阵的计算因此可和连续问题直接比较。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解。** 设 $P_0$ 是到 $\ker T$ 的投影。按定理 13.4 作正交分解，在 $E_\lambda$ 上 $T-\lambda I$ 恒为零；在 $\ker T$ 上它乘以 $-\lambda$；在相应于 $\lambda_j\ne\lambda$ 的各个 $u_j$ 方向上乘以 $\lambda_j-\lambda$。由勾股式及题中的下界，
+$$
+\begin{aligned}
+\|(T-\lambda I)x\|^2
+&=|\lambda|^2\|P_0x\|^2+\sum_{\lambda_j\ne\lambda}|\lambda_j-\lambda|^2|\langle x,u_j\rangle|^2\\
+&\ge d^2\left(\|P_0x\|^2+\sum_{\lambda_j\ne\lambda}|\langle x,u_j\rangle|^2\right)
+=d^2\|x-P_\lambda x\|^2 .
+\end{aligned}
+$$
+无穷和的等式由正交部分和的范数极限给出。取平方根即得所求。
+
+给定题中的 $w_n$，由于 $w_n\in H_n$，有 $\widetilde A_n w_n=A_nw_n=\mu_n w_n$。故
+$$
+\operatorname{dist}(w_n,E_\lambda)=\|w_n-P_\lambda w_n\|
+\le \frac{\|T-\widetilde A_n\|+|\mu_n-\lambda|}{d}.
+$$
+即使右端为零，也只能把 $w_n$ 放在 $E_\lambda$ 里。比如在 $\mathbb R^2$ 中取 $T=I$、$H_n=\mathbb R^2$、$\lambda=\mu_n=1$。可以让 $w_n$ 在两根坐标轴的单位向量之间交替，距离始终为零，却没有单一的向量极限。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解 14.1。** 令 $w=Vu$。若 $u$ 连续，则 $w(0)=0$、$w'=u$，原方程变成
+$$
+w'-\alpha w=f,\qquad w(0)=0.
+$$
+乘以 $e^{-\alpha t}$ 再积分，得到唯一候选
+$$
+w(t)=\int_0^t e^{\alpha(t-s)}f(s)\,ds,\qquad
+u(t)=f(t)+\alpha\int_0^t e^{\alpha(t-s)}f(s)\,ds.
+$$
+只对核与变动的上限求导，不对 $f$ 求导，因此连续 $f$ 足以使 $w$ 连续可微且满足所需的方程。由 $w(0)=0$、$w'=u$ 知 $w=Vu$，故候选确实给出唯一解。该公式也直接有界，因为 $\sup_{0\le s\le t\le1}|e^{\alpha(t-s)}|\le e^{|\alpha|}$。它对 $\alpha=0$ 同样有效。
+
+若 $\lambda\ne0$，令 $\alpha=\lambda^{-1}$，便知 $\lambda I-V=\lambda(I-\alpha V)$ 有有界逆。另一方面 $V$ 紧，$C([0,1])$ 无限维，由推论 14.6 知 $0\in\sigma(V)$。所以 $\sigma(V)=\{0\}$，且 $0$ 不是特征值：$Vu=0$ 蕴含 $u=(Vu)'=0$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解 14.2。** 直接计算
+$$
+Tx=(-x_2,0,x_3,x_4,\ldots),\qquad
+T^2x=(0,0,x_3,x_4,\ldots).
+$$
+故 $\ker T=\operatorname{span}\{e_1\}$，$\ker T^2=\operatorname{span}\{e_1,e_2\}$，$T(X)=\{y:y_2=0\}$。原方程可解的充要条件是 $y_2=0$；此时全部解为 $(c,-y_1,y_3,y_4,\ldots)$，$c\in\mathbb C$ 任意。
+
+若 $Kx=\lambda x$ 且 $\lambda\ne0$，所有第三坐标以后的分量都为零。在前两个坐标上，方程为 $x_1+x_2=\lambda x_1$、$x_2=\lambda x_2$。若 $\lambda\ne1$，它迫使 $x_2=x_1=0$；若 $\lambda=1$，它迫使 $x_2=0$。因此非零特征值只有 $1$，其特征向量都在一维空间 $\operatorname{span}\{e_1\}$。特征值 $0$ 的特征向量恰是前两个坐标都为零的向量，所以不存在由特征向量组成的前两维空间的基。最后 $K$ 有限秩且有界，故紧；由推论 14.6，$\sigma(K)=\{0,1\}$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解 14.3。** 令右移位 $R(x_1,x_2,\ldots)=(0,x_1,x_2,\ldots)$，左移位 $L(x_1,x_2,\ldots)=(x_2,x_3,\ldots)$。两者有界，$R$ 为等距算子，$L$ 的范数至多为 $1$。$R$ 单射，但像中的第一坐标总是零，故不满射；$L$ 满射，因为可在任意目标序列前补零，但 $Le_1=0$，故不单射。
+
+考虑有界输入列 $(e_{2n})$（$n\ge1$）。其 $(I-R)$ 像是 $e_{2n}-e_{2n+1}$，其 $(I-L)$ 像是 $e_{2n}-e_{2n-1}$。在每个像序列中，各项的支撑两两不交，范数都等于 $\sqrt2$，故不同两项的距离为 $2$。两者都没有范数收敛子列，因此 $I-R$ 和 $I-L$ 都不紧。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解 14.4。** 记 $N_j=\ker T^j$、$Y_j=T^j(X)$。$N_j$ 闭，$Y_j$ 也闭，因为 $T^j$ 仍是恒等减紧算子。若 $Y_{j+1}=Y_j$，施加 $T$ 便得到下一次等号，向后类推。若 $N_{j+1}=N_j$，对 $x\in N_{j+2}$ 有 $Tx\in N_{j+1}=N_j$，所以 $x\in N_{j+1}$；这给出 $N_{j+2}=N_{j+1}$，向后也一样。因此每条链要么从某一项起恒定，要么每一步都严格。
+
+若值域链永远严格，取单位 $x_j\in Y_j$ 离 $Y_{j+1}$ 的距离大于 $1/2$。对 $i>j$，$Tx_j+Kx_i\in Y_{j+1}$，所以 $Kx_j-Kx_i=x_j-(Tx_j+Kx_i)$ 的范数大于 $1/2$，与紧性矛盾。若核链永远严格，取单位 $x_j\in N_{j+1}$ 离 $N_j$ 的距离大于 $1/2$。对 $i>j$，$Tx_i+Kx_j\in N_i$，故 $Kx_i-Kx_j=x_i-(Tx_i+Kx_j)$ 的范数又大于 $1/2$，同样矛盾。故两条链均稳定。
+
+取 $n$ 足够大，使 $Y_n=Y_{2n}$、$N_n=N_{2n}$。若 $y=T^n x\in Y_n\cap N_n$，有 $T^{2n}x=T^n y=0$，于是 $x\in N_{2n}=N_n$，故 $y=0$。另一方面，任给 $x\in X$，因 $T^n x\in Y_n=Y_{2n}$，可取 $z$ 使 $T^n x=T^{2n}z$。则 $x-T^n z\in N_n$、$T^n z\in Y_n$，说明 $X=N_n+Y_n$。两者交为零，所以是直和。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解 14.5。** 写 $\mathbf1(t)=1$、$s(t)=t$。直接积分得 $a(\mathbf1)=1$、$a(s)=0$、$b(\mathbf1)=0$、$b(s)=1$。令 $T=I-K$，对原方程左边施加两个泛函，
+$$
+a(Tu)=0,\qquad b(Tu)=a(u)-b(u).
+$$
+因此必要条件为 $a(f)=0$，解还须满足 $b(u)=a(u)-b(f)$。令 $c=a(u)$，再从 $u=f+Ku$ 得到候选
+$$
+u=f+c\,\mathbf1+\bigl(c-2b(f)\bigr)s.
+$$
+反过来，只要 $a(f)=0$，任取 $c\in\mathbb R$，这个候选满足 $a(u)=c$、$b(u)=c-b(f)$，代回 $Tu$ 正好得到 $f$。故 $a(f)=0$ 亦充分，且上式是全部解。
+
+所以 $T(X)=\ker a$；因 $a(\mathbf1)=1$，对任意 $v\in X$ 有 $v=a(v)\mathbf1+(v-a(v)\mathbf1)$，后项属于 $T(X)$。若 $\ell\in\ker T^*$，则 $\ell$ 在后项上为零，故 $\ell(v)=\ell(\mathbf1)a(v)$。反之 $a$ 自然消去 $T(X)$，所以 $\ker T^*=\operatorname{span}\{a\}$。与之不同，原算子的核为 $\operatorname{span}\{\mathbf1+s\}$，两者分别描述相容条件和解的不唯一性。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解 15.1。** 写 $d_j=1-1/(j+1)$。由于 $0\le d_j<1$，逐项乘以 $d_j$ 在 $\ell^2$ 上定义了有界线性算子 $D$。每个 $d_j$ 是特征值，对应向量 $e_j$。若 $\lambda$ 不等于任何一个 $d_j$，则 $(\lambda-d_j)x_j=0$ 对每个 $j$ 成立只能给出 $x=0$，所以没有别的特征值。
+
+若 $\lambda\notin\{d_j:j\ge0\}\cup\{1\}$，因 $d_j\to1$，充分靠后的分母 $|\lambda-d_j|$ 至少为 $|\lambda-1|/2>0$；剩下有限多个分母也有正下界。因而 $(y_j)\mapsto(y_j/(\lambda-d_j))$ 在 $\ell^2$ 上有界，是 $\lambda I-D$ 的双侧逆。对于 $\lambda=1$，有 $\|(I-D)e_j\|=1/(j+1)\to0$，所以 $1$ 是近似特征值，故在谱中。可见
+$$
+\sigma(D)=\{d_j:j\ge0\}\cup\{1\}.
+$$
+
+由于 $1-d_j\ne0$，每个有限支撑序列都可坐标相除后放入 $I-D$ 的值域中，故值域稠密。取 $y_j=1/(j+1)$，有 $\sum_{j\ge0}|y_j|^2<\infty$；可若 $(I-D)x=y$，则所有 $x_j$ 都等于 $1$，这并不是 $\ell^2$ 序列。故值域不满。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解 15.2。** 若各因子都可逆，它们的积可逆。反过来，若可交换因子的积 $P$ 可逆，任选其中一个因子 $A$，把其余因子之积记作 $B$，则 $AB=BA=P$。由 $AP=PA$ 知 $AP^{-1}=P^{-1}A$，所以
+$$
+A(BP^{-1})=I,\qquad (BP^{-1})A=BAP^{-1}=I.
+$$
+故 $A$ 可逆；这对每个因子都成立。
+
+对任意 $\mu\in\mathbb C$，若 $p$ 非常数，按《复分析》第四章定理 4.10（代数基本定理），把 $p(z)-\mu$ 分解为 $c\prod_{j=1}^d(z-\lambda_j)$，其中 $c\ne0$，根按重数列出。将 $z$ 替换为 $T$，乘法与系数展开相容，所以 $p(T)-\mu I=c\prod_{j=1}^d(T-\lambda_j I)$。这些因子都由同一算子的幂组成，因而两两可交换。按前述结论，$\mu$ 属于 $\sigma(p(T))$ 当且仅当某个 $\lambda_j$ 属于 $\sigma(T)$，即 $\mu=p(\lambda_j)$。若 $p$ 为常数 $c$，则 $\sigma(p(T))=\sigma(cI)=\{c\}$，又因 $\sigma(T)$ 非空，等式仍成立。
+
+例题 15.5 给出 $\sigma(S)=\{z:|z|\le1\}$。由平方把闭单位圆盘映满自身（每个模不超过 $1$ 的复数都有模不超过 $1$ 的平方根），得到
+$$
+\sigma(S^2-I)=\{w\in\mathbb C:|w+1|\le1\}.
+$$
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解 15.3。** 对 $\mu\in\rho(T)$，命题 15.2 的局部可逆性证明表明，以 $\mu$ 为中心、以 $1/\|R_T(\mu)\|$ 为半径的开圆盘不含任何谱点。因此
+$$
+\operatorname{dist}(\mu,\sigma(T))\ge1/\|R_T(\mu)\|,
+$$
+而距离为正，取倒数即得所求下界。
+
+取 $\mu_n\in\rho(T)$ 使 $\mu_n\to\lambda$。因为 $\lambda\in\sigma(T)$，有 $\operatorname{dist}(\mu_n,\sigma(T))\le|\mu_n-\lambda|$。对每个 $n$，选单位向量 $y_n$ 使 $\|R_T(\mu_n)y_n\|\ge\frac12\|R_T(\mu_n)\|>0$，再令 $x^{(n)}=R_T(\mu_n)y_n/\|R_T(\mu_n)y_n\|$。便有
+$$
+\begin{aligned}
+\|(\lambda I-T)x^{(n)}\|
+&\le|\lambda-\mu_n|+\frac{1}{\|R_T(\mu_n)y_n\|}\\
+&\le|\lambda-\mu_n|+2\operatorname{dist}(\mu_n,\sigma(T))\\
+&\le 3|\lambda-\mu_n|\longrightarrow0.
+\end{aligned}
+$$
+这解释了右移算子为什么在圆周上一定有近似特征向量，而这条一般结论并不管圆盘内部。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解 15.4。** 第二个标准基向量经 $T$ 后变为 $(4,1/2)$，其范数为 $\sqrt{16+1/4}>1$，所以 $\|T\|>1$。矩阵 $\lambda I-T$ 的行列式为 $(\lambda-1/2)^2$，故唯一谱点是 $1/2$，谱半径为 $1/2$。记 $E=\begin{pmatrix}0&1\\0&0\end{pmatrix}$，则 $E^2=0$，由二项式展开，对 $n\ge0$ 有
+$$
+T^n=2^{-n}(I+8nE)
+=2^{-n}\begin{pmatrix}1&8n\\0&1\end{pmatrix}.
+$$
+极限 $u=(I-T)^{-1}f$ 由 $u_2/2=1$、$u_1/2-4u_2=0$ 得到 $u=(16,2)$。由于 $u=f+Tu$，从 $u_0=0$ 迭代时有 $u-u_{n+1}=T(u-u_n)$，所以
+$$
+u-u_n=T^n u=2^{-n}\bigl(16(1+n),\,2\bigr).
+$$
+这个向量趋于零，尽管某些方向在头一步明显被放大。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解 15.5。** 对有限支撑的 $x$，$\|Wx\|^2=\sum_{j\ge0}|x_j|^2/(j+1)^2\le\|x\|^2$，且同一坐标表达式对任意 $\ell^2$ 序列收敛，因此给出唯一的有界延拓。对正整数 $n$，
+$$
+W^n e_j=\frac{e_{j+n}}{(j+1)(j+2)\cdots(j+n)}.
+$$
+各个 $e_{j+n}$ 两两正交，且分母随 $j$ 增大，所以用 $\ell^2$ 范数求和得 $\|W^n\|\le1/n!$。输入 $e_0$ 即达上界，因此 $\|W^n\|=1/n!$。从 $n!$ 至少有 $\lceil n/2\rceil$ 个因子不小于 $n/2$，可知 $(n!)^{1/n}\to\infty$。定理 15.6 给出 $r(W)=0$，而谱由定理 15.4 非空，所以 $\sigma(W)=\{0\}$。
+
+若 $Wx=0$，每个原坐标 $x_j$ 因 $1/(j+1)$ 非零都必须为零，故 $0$ 不是特征值。事实上 $W$ 不满射，第一格总是零。这与 $W^n e_0=e_n/n!\ne0$ 一样，都由坐标计算得出。于是幂的范数可以比任何固定速率的指数衰减还快，但每一个幂仍不为零。
+
+</div>

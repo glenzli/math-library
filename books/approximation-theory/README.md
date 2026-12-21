@@ -9,6 +9,8 @@
 1. [Bernstein 多项式与一致逼近](01_bernstein_polynomials_and_uniform_approximation.md)
 2. [最佳多项式逼近的存在性](02_best_polynomial_approximation.md)
 3. [Chebyshev 多项式的首一极值问题](03_chebyshev_extremal_monic_polynomials.md)
+4. [Stone–Weierstrass 定理](04_stone_weierstrass_theorem.md)
+5. [Jackson 定理与逼近速度](05_jackson_modulus_and_polynomial_rates.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -21,8 +23,7 @@
 
 下一批章节依学科主线安排如下。
 
-1. Chebyshev 多项式
-2. 等距交错及最优一致逼近
-3. 正交多项式
-4. 样条与局部逼近
-5. 函数空间的逼近性质
+1. 等距交错及最优一致逼近
+2. 正交多项式
+3. 样条与局部逼近
+4. 函数空间的逼近性质

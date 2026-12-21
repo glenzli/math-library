@@ -59,6 +59,16 @@
       "title": "第九章　辐角原理与 Rouché 定理"
     },
     {
+      "id": "open-mapping-and-schwarz-pick",
+      "file": "10_open_mapping_and_schwarz_pick.md",
+      "title": "第十章　开映射、最大模与圆盘映射"
+    },
+    {
+      "id": "harmonic-functions-and-poisson-integral",
+      "file": "11_harmonic_functions_and_poisson_integral.md",
+      "title": "第十一章　调和函数、Poisson 积分与圆盘边界值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

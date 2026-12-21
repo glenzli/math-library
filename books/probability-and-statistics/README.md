@@ -16,6 +16,10 @@
 8. [分布函数与依分布收敛](08_distribution_functions_and_weak_convergence.md)
 9. [特征函数、独立性与矩](09_characteristic_functions_and_moments.md)
 10. [从特征函数到二项分布的正态极限](10_de_moivre_laplace_from_characteristic_functions.md)
+11. [充分统计量与无偏估计](11_sufficient_statistics_and_unbiased_estimation.md)
+12. [似然、费舍尔信息与估计下界](12_likelihood_fisher_information_and_estimation.md)
+13. [从极大似然到大样本置信区间](13_maximum_likelihood_and_asymptotic_confidence.md)
+14. [点假设的似然比、得分与 Wald 检验](14_likelihood_ratio_score_and_wald_tests.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

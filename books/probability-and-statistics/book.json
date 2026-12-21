@@ -64,6 +64,26 @@
       "title": "第十章　从特征函数到二项分布的正态极限"
     },
     {
+      "id": "sufficient-statistics-and-unbiased-estimation",
+      "file": "11_sufficient_statistics_and_unbiased_estimation.md",
+      "title": "第十一章　充分统计量与无偏估计"
+    },
+    {
+      "id": "likelihood-fisher-information-and-estimation",
+      "file": "12_likelihood_fisher_information_and_estimation.md",
+      "title": "第十二章　似然、费舍尔信息与估计下界"
+    },
+    {
+      "id": "maximum-likelihood-and-asymptotic-confidence",
+      "file": "13_maximum_likelihood_and_asymptotic_confidence.md",
+      "title": "第十三章　从极大似然到大样本置信区间"
+    },
+    {
+      "id": "likelihood-ratio-score-and-wald-tests",
+      "file": "14_likelihood_ratio_score_and_wald_tests.md",
+      "title": "第十四章　点假设的似然比、得分与 Wald 检验"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

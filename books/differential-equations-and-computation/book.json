@@ -64,6 +64,11 @@
       "title": "第十章　刚性与隐式 Euler 方法"
     },
     {
+      "id": "linear-multistep-zero-stability",
+      "file": "11_linear_multistep_zero_stability.md",
+      "title": "第十一章　线性多步法的零稳定性与收敛"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

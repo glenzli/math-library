@@ -13,6 +13,7 @@
 5. [线性方程组、三角分解和残差](05_linear_systems_factorization_and_residuals.md)
 6. [二分法与受保护的 Newton 迭代](06_bisection_and_safeguarded_newton.md)
 7. [复合 Simpson 公式与误差](07_composite_simpson_error.md)
+8. [高斯求积与正交多项式](08_gaussian_quadrature_and_orthogonal_polynomials.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -49,6 +49,11 @@
       "title": "第七章　复合 Simpson 公式与误差"
     },
     {
+      "id": "gaussian-quadrature-and-orthogonal-polynomials",
+      "file": "08_gaussian_quadrature_and_orthogonal_polynomials.md",
+      "title": "第八章　高斯求积与正交多项式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

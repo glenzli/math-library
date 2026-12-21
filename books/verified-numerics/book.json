@@ -29,6 +29,11 @@
       "title": "第三章　为什么残差很小也可能离解很远"
     },
     {
+      "id": "krawczyk-boxes-for-nonlinear-systems",
+      "file": "04_krawczyk_boxes_for_nonlinear_systems.md",
+      "title": "第四章　用 Krawczyk 盒围住非线性方程组的根"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

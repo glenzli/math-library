@@ -15,6 +15,8 @@
 7. [环域上的 Laurent 展开](07_laurent_expansion_on_annuli.md)
 8. [留数定理与围道积分](08_residue_theorem_and_contour_examples.md)
 9. [辐角原理与 Rouché 定理](09_rouche_and_zero_counting.md)
+10. [开映射、最大模与圆盘映射](10_open_mapping_and_schwarz_pick.md)
+11. [调和函数、Poisson 积分与圆盘边界值](11_harmonic_functions_and_poisson_integral.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -24,9 +26,6 @@
 
 下一批章节依学科主线安排如下。
 
-1. Cauchy 积分公式
-2. 幂级数、解析性与零点
-3. Laurent 展开、留数及应用
-4. 最大模原理与保角映射
-5. Riemann 曲面初步
-6. 从单复变进入多复变
+1. 正规族与 Riemann 映射
+2. Riemann 曲面初步
+3. 从单复变进入多复变

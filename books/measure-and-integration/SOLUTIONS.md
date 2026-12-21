@@ -711,3 +711,344 @@ $$
 当 $x\in V$ 时 $E_x=\{x\}$，否则 $E_x=\varnothing$，所以 $\kappa(E_x)=\mathbf 1_V(x)$。若这个函数在第一因子上可测，则其取值为 $1$ 的集合 $V$ 也应属于 $\mathcal L$，矛盾。对每个 $y$，$E^y$ 都是空集或单点，故 $\lambda(E^y)=0$，这个函数可测。练习 7.5 中两个截面测度函数都可测，只是逐次积分值不同；这里失效得更早：虽然每个截面都可测，且每次内积分都有限，其中一个内积分却不是外变量的可测函数。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解。** 由推论 10.7，$\nu=f\mu$，且 $\int_X f\,\mathrm d\mu=\nu(X)<\infty$。因为 $f\mathbf1_{\{f\le M\}}$ 随 $M$ 增大递增到 $f$ 几乎处处（$f$ 几乎处处有限），单调收敛给出 $\int_{\{f>M\}} f\,\mathrm d\mu\to0$。给定 $\varepsilon>0$，选 $M\ge1$ 使尾部积分小于 $\varepsilon/2$，并取 $\delta=\varepsilon/(2M)$。若 $\mu(A)<\delta$，则
+$$
+\nu(A)=\int_A f\,\mathrm d\mu
+\le M\mu(A)+\int_{\{f>M\}} f\,\mathrm d\mu<\varepsilon.
+$$
+这里只要求 $\nu$ 是有限测度，不要求 $\mu(X)$ 有限。
+
+反例取 $\mu$ 为 $[0,\infty)$ 上的长度测度。令 $f(t)=n$ 当 $t\in[n,n+1)$、$n\ge1$，且令 $f=0$ 在 $[0,1)$ 上。则 $\nu=f\mu\ll\mu$。每段 $[n,n+1)$ 都有有限的 $\nu$ 测度，这些段连同 $[0,1)$ 覆盖全空间，故 $\nu$ 与 $\mu$ 都 $\sigma$ 有限，而 $\nu(X)=\sum_{n\ge1}n=\infty$。取 $A_n=[n,n+1/n)$，则 $\mu(A_n)=1/n\to0$，但 $\nu(A_n)=1$。所以一致的小集控制可能失效。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解。** 记 $f=\mathrm d\nu/\mathrm d\mu$、$g=\mathrm d\eta/\mathrm d\nu$。对任意可测 $A$，用公式 (10.1) 得
+$$
+\eta(A)=\int_A g\,\mathrm d\nu=\int_A gf\,\mathrm d\mu.
+$$
+由 $\eta\ll\nu\ll\mu$ 得 $\eta\ll\mu$，用推论 10.7 的唯一性即得链式法则。改变 $f$ 的代表只在 $\mu$ 零集上改变乘积。若改变 $g$ 的代表，改动可放在某个 $\nu$ 零集 $N$ 内；因 $\int_N f\,\mathrm d\mu=\nu(N)=0$，非负性给出 $f=0$ 在 $N$ 上 $\mu$ 几乎处处成立。所以采用 $0\cdot\infty=0$ 的约定后，这种改动也不影响乘积的 $\mu$ 几乎处处值。
+
+若 $\mu\ll\nu$ 也成立，令 $E=\{f=0\}$，则 $\nu(E)=\int_E f\,\mathrm d\mu=0$，故 $\mu(E)=0$。$f$ 也在 $\mu$ 几乎处处有限。令 $h=1/f$ 在 $\{0<f<\infty\}$ 上取值，其余处取零。于是 $hf=1$ 在 $\mu$ 几乎处处成立。由 (10.1)，对每个可测 $A$，
+$$
+\int_A h\,\mathrm d\nu=\int_A hf\,\mathrm d\mu=\mu(A).
+$$
+所以 $h$ 是 $\mathrm d\mu/\mathrm d\nu$ 的一个代表。因为 $\nu\ll\mu$，$h=1/f$ 同样在 $\nu$ 几乎处处成立。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解。** 令 $\gamma=\mu\otimes\alpha$，$\theta$ 为以 $f(x)g(y)$ 对 $\gamma$ 加权的测度。两个因子函数各自可测，拉回积空间后乘积仍为非负可测函数。对可测矩形 $A\times B$，由第七章的 Tonelli 定理，
+$$
+\theta(A\times B)
+=\left(\int_A f\,\mathrm d\mu\right)\left(\int_B g\,\mathrm d\alpha\right)
+=(f\mu)(A)\,\beta(B).
+$$
+这里取 $A=X$、$B=Y$ 可知 $\theta$ 有限。由有限测度在生成矩形上的唯一性，$\theta=(f\mu)\otimes\beta$。同样按矩形检验，
+$$
+\nu\otimes\beta=(f\mu)\otimes\beta+\nu_{\mathrm s}\otimes\beta,
+$$
+因为该等式两边都是有限测度，且在每个矩形上的值由 $\nu=f\mu+\nu_{\mathrm s}$ 直接相等。
+
+取 $\mu(N)=0$、$\nu_{\mathrm s}(X\setminus N)=0$ 的可测 $N$。此时 $\gamma(N\times Y)=0$，且 $(\nu_{\mathrm s}\otimes\beta)((X\setminus N)\times Y)=0$，所以第二项集中在 $N\times Y$ 这个乘积零集上。第一项由密度表示，故对 $\gamma$ 绝对连续。由定理 10.6 的唯一性，这正是要求的分解。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解。** $\mu$ 的零集只有空集，所以 $\nu\ll\mu$。假设有非负可测 $f$ 使 $\nu=f\mu$。对每个 $t\in[0,1]$，$\{t\}$ 是可测的，且 $\mu(\{t\})=1$、$\nu(\{t\})=0$。因此
+$$
+0=\nu(\{t\})=\int_{\{t\}}f\,\mathrm d\mu=f(t).
+$$
+最后一个等式即使 $f(t)=\infty$ 也成立：对这个点上按有限高度截断，积分就等于相应截断高度，再由单调收敛取极限。故 $f$ 必处处为零，与 $\nu([0,1])=1$ 矛盾。
+
+条件失效的是参考测度 $\mu$ 的 $\sigma$ 有限性：每个 $\mu$ 有限的集合都是有限集，可数个这样的集至多覆盖一个可数集，不能覆盖 $[0,1]$。另一方面，$\nu$ 本身是有限测度。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解。** 记 $Z_i=\mathbb E[Y\mid\mathcal G_i]$，再记 $W=\mathbb E[Z_2\mid\mathcal G_1]$；因为 $Z_2$ 可积，后一个条件期望有定义。$W$ 是 $\mathcal G_1$ 可测且可积的。对任意 $A\in\mathcal G_1$，也有 $A\in\mathcal G_2$，故两次使用式 (10.3) 得
+$$
+\int_A W\,\mathrm d\mathbb P
+=\int_A Z_2\,\mathrm d\mathbb P
+=\int_A Y\,\mathrm d\mathbb P.
+$$
+因此 $W$ 是给定 $\mathcal G_1$ 时 $Y$ 的条件期望，由唯一性知 $W=Z_1$ 几乎处处。
+
+算例中，令 $C_1=[0,1/2)$、$C_2=[1/2,1]$。任何 $\mathcal G_2$ 可测的实函数必须在每个分块上为常数，否则取一个介于不同取值之间的阈值便得到一个不由整块组成的可测水平集。式 (10.3) 给出两块的常值
+$$
+\frac{\int_0^{1/2}t\,\mathrm dt}{1/2}=\tfrac14,\qquad
+\frac{\int_{1/2}^1t\,\mathrm dt}{1/2}=\tfrac34.
+$$
+在平凡 $\sigma$ 代数 $\mathcal G_1$ 上，$Y$ 的条件期望只能取常值，由 $A=[0,1]$ 的积分要求，该常值就是 $\int_0^1t\,\mathrm dt=1/2$。对 $Z_2$ 取给定 $\mathcal G_1$ 的条件期望，也得到 $\tfrac12\cdot\tfrac14+\tfrac12\cdot\tfrac34=\tfrac12$，与上式一致。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解。** 令 $a=|f|/\|f\|_p$、$b=|g|/\|g\|_q$。Young 不等式给出非负函数 $a^p/p+b^q/q-ab$。Hölder 取等号当且仅当这个非负差值的积分为零，即差值几乎处处为零。由 Young 的等号条件，这等价于 $a^p=b^q$ 几乎处处，也就是题中的归一化关系。
+
+若 $1<p<\infty$，令
+$$
+g(x)=
+\begin{cases}
+\overline{f(x)}\,|f(x)|^{p-2}/\|f\|_p^{p-1},&f(x)\ne0,\\
+0,&f(x)=0.
+\end{cases}
+$$
+因为 $(p-1)q=p$，有 $\int |g|^q\,\mathrm d\mu=\int |f|^p\,\mathrm d\mu/\|f\|_p^p=1$。而 $fg=|f|^p/\|f\|_p^{p-1}$，所以其积分为 $\|f\|_p$。
+
+若 $p=1$，取 $g=\bar f/|f|$ 在 $\{f\ne0\}$ 上，其他点取 $0$。由于 $f$ 非零于等价类意义，$\{f\ne0\}$ 的测度为正，故 $\|g\|_\infty=1$；且 $fg=|f|$。这些积分若为复函数的积分，可对实部和虚部分别定义，因为绝对值可积。Hölder 给出上界，所以两种情形都找到了真正取到该上界的函数。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解。** Hölder 给出右端不超过 $M=\|f\|_\infty$。若 $M=0$，等式成立。否则任取 $0<a<M$，由引理 11.2，$E=\{|f|>a\}$ 的测度为正。由于 $\mu$ $\sigma$ 有限，可取有限测度的可测集列 $(X_n)$ 覆盖 $X$。若每个 $E\cap X_n$ 都为零集，则其并 $E$ 也为零集，所以存在 $B=E\cap X_n$ 使 $0<\mu(B)<\infty$。取
+$$
+g=\frac{\overline f}{|f|\,\mu(B)}\quad\text{在 }B\text{ 上},\qquad g=0\quad\text{在 }B\text{ 外}.
+$$
+则 $\|g\|_1=1$，且 $\int_X fg\,\mathrm d\mu=\mu(B)^{-1}\int_B |f|\,\mathrm d\mu\ge a$。令 $a$ 从下方趋向 $M$，得到所求等式。
+
+对 $f(t)=t$，由靠近 $1$ 的正长度区间可知 $\|f\|_\infty=1$。但 $0<t<1$，故对非零的 $g\in L^1$，$\int_0^1(1-t)|g(t)|\,\mathrm dt>0$。因此
+$$
+\left|\int_0^1 t g(t)\,\mathrm dt\right|\le\int_0^1 t|g(t)|\,\mathrm dt<\|g\|_1.
+$$
+零函数也不能取到上界 $1$，所以这里只能取上确界。
+
+最后，取仅有一点的集合 $X=\{x\}$，赋予测度 $\mu(X)=\infty$。它不 $\sigma$ 有限，其 $L^1$ 只有零元，而常函数 $1$ 的 $L^\infty$ 范数为 $1$。右端恒为零，公式不成立。这一反例中，正测度集合找不到有限正测度的可测子集，正是上述下界论证所欠缺的条件。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解。** 每个指标 $n\ge1$ 唯一地写成 $2^k+j$，其中 $0\le j<2^k$；当 $n\to\infty$ 时 $k\to\infty$。该项为一个长度 $2^{-k}$ 的区间的指示函数，故
+$$
+\|f_{2^k+j}\|_p=2^{-k/p}\quad(1\le p<\infty).
+$$
+所以原列按每个有限 $p$ 的范数趋于零。由于每个区间长度为正，$\|f_{2^k+j}\|_\infty=1$，不按 $L^\infty$ 范数趋零。
+
+对任意固定的 $t\in[0,1)$，每一级 $k$ 的半开小区间恰划分全区间，故这一组的函数中恰有一个在 $t$ 处取值 $1$；当 $k\ge1$ 时，还有至少一个在 $t$ 处取值 $0$。每一级的指标都大于此前各级的指标，所以原列在每一点都无限次取到 $1$，也无限次取到 $0$，没有逐点极限。
+
+只取 $n_k=2^k$，对应区间 $[0,2^{-k})$。当 $t>0$ 固定后，充分大的 $k$ 有 $2^{-k}<t$，故该子列在 $t$ 处最终为零；只有点 $0$ 一直取值 $1$。因此它几乎处处收敛到零。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解。** 若题设的逼近成立，给定 $\varepsilon>0$，取有限测度集 $E$ 上有支撑的简单函数 $s$，使 $\|f-s\|_\infty<\varepsilon/2$。由引理 11.2，在某个可测零集之外有 $|f-s|\le\varepsilon/2$。在 $E$ 外又有 $s=0$，所以 $\{|f|>\varepsilon\}$ 包含在 $E$ 与该零集之并中，测度有限。
+
+反之，若这些水平集均有有限测度，给定误差目标 $\varepsilon>0$，取 $E=\{|f|>\varepsilon/2\}$。令 $v=f\mathbf1_E$，则 $\|f-v\|_\infty\le\varepsilon/2$。先把 $v$ 在可测零集 $\{|v|>\|v\|_\infty\}$ 上改成零，使其代表处处有界；再将它在 $E$ 上的有界值域分成有限个直径小于 $\varepsilon/2$ 的区间或矩形，在每块的原像上用常数近似，并在 $E$ 外取零。所得简单函数 $s$ 仍在 $E$ 上有支撑，且 $\|v-s\|_\infty\le\varepsilon/2$，故 $\|f-s\|_\infty\le\varepsilon$。
+
+正整数的计数测度只有有限集才有有限测度。因此条件就是：对每个 $\varepsilon>0$，满足 $|f(n)|>\varepsilon$ 的指标只有有限多个。对有界数列，这等价于 $f(n)\to0$。所以在上确界范数中，有限支撑数列的闭包是趋零数列，而不是所有有界数列。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解。** 取 $(0,2)$ 上的长度测度，令 $f=\mathbf1_{(0,1)}$、$g=\mathbf1_{[1,2)}$。两者的 $p$ 次积分都是 $1$，但 $(\int |f+g|^p)^{1/p}=2^{1/p}>2$，故这个量不满足三角不等式。
+
+对非负 $a,b$，当 $a>0$ 时写 $t=b/a$。函数 $(1+t)^p-t^p$ 在 $t>0$ 上的导数为 $p[(1+t)^{p-1}-t^{p-1}]\le0$，且 $t=0$ 时值为 $1$，所以 $(a+b)^p\le a^p+b^p$。$a=0$ 时等号成立。用此不等式及标量三角不等式可知所给等价类对加减封闭，并有
+$$
+d(f,h)\le d(f,g)+d(g,h).
+$$
+$d$ 有限、对称，且 $d(f,g)=0$ 当且仅当 $f=g$ 几乎处处，所以它确实是度量。
+
+设 $(f_n)$ 是这个度量下的 Cauchy 列，取子列 $(f_{n_k})$ 使 $d(f_{n_{k+1}},f_{n_k})\le2^{-k}$，并记 $v_k=f_{n_{k+1}}-f_{n_k}$。由单调收敛，
+$$
+\int_X\sum_{k\ge1}|v_k|^p\,\mathrm d\mu\le \sum_{k\ge1}2^{-k}<\infty.
+$$
+故在一个可测零集之外，$\sum_k|v_k|^p$ 有限。在这些点，$|v_k|\to0$，所以充分靠后的项满足 $|v_k|\le1$，此时 $|v_k|\le|v_k|^p$，可知 $\sum_k|v_k|$ 也有限。令 $f=f_{n_1}+\sum_k v_k$ 在该零集之外成立，并在零集上补零。$f$ 可测，由有限和的次可加性再取极限，得到
+$$
+|f-f_{n_k}|^p\le\sum_{j\ge k}|v_j|^p\quad\text{几乎处处}.
+$$
+因此 $d(f,f_{n_k})\le\sum_{j\ge k}2^{-j}\to0$；由 $|f|^p\le |f-f_{n_k}|^p+|f_{n_k}|^p$，可知 $f$ 仍属于所给空间。再用度量三角不等式和原列的 Cauchy 性可推出 $d(f,f_n)\to0$。所以度量完备，即使原来的开方量不是范数。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解。** 积分不受代表的零测改动影响，且至多为 $\mu(X)$。若 $d(f,g)=0$，非负被积函数几乎处处为零，于是 $f=g$ 几乎处处；反过来也成立。对任何非负实数 $a,b$，$\min(1,a+b)\le\min(1,a)+\min(1,b)$：若有一项至少为 $1$，右侧至少为 $1$；否则右侧就是 $a+b$。和通常的三角不等式合用，便得到 $d$ 的三角不等式，对称性由定义给出。
+
+对 $A=\{|f-g|>\varepsilon\}$，有
+$$
+\min(1,\varepsilon)\mu(A)\le d(f,g).
+$$
+因此 $d(f_n,f)\to0$ 推出依测度收敛。反过来，在 $A$ 外被积函数至多为 $\varepsilon$，在 $A$ 上至多为 $1$，故
+$$
+d(f,g)\le\varepsilon\mu(X)+\mu(A).
+$$
+若 $f_n\xrightarrow{\mu}f$，先用 $\mu(X)<\infty$ 把第一项变小，再令 $n$ 足够大把第二项变小，便得到 $d(f_n,f)\to0$。
+
+若原列为 $d$-Cauchy 列，取子列使 $d(f_{n_{k+1}},f_{n_k})\le 2^{-2k}$。由第一个不等式，
+$$
+\mu\bigl(\{|f_{n_{k+1}}-f_{n_k}|>2^{-k}\}\bigr)\le 2^{-k}.
+$$
+临界事件的尾部并的测度至多为 $\sum_{k\ge m}2^{-k}$，故它们的尾部并之交为零集。在这个可测零集之外，相邻差最终逐点不超过 $2^{-k}$，因此 $(f_{n_k})$ 在每一点是标量 Cauchy 列。取逐点极限并在零集上补零，得到可测的有限值函数 $f$。由推论 12.5，$f_{n_k}\xrightarrow{\mu} f$，因而 $d(f_{n_k},f)\to0$。再用原列的 $d$-Cauchy 性与三角不等式，得到 $d(f_n,f)\to0$，即度量完备。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解。** 取 $E=(1-\delta,1]$，其测度为 $\delta$，在补集上 $\sup t^n=(1-\delta)^n$。
+
+反过来，给任意 $\mu(E)\le\delta$ 的可测 $E$，记 $s=\sup([0,1]\setminus E)$。补集有正测度，所以非空。若 $s<1-\delta$，则 $(s,1]\subseteq E$，其长度 $1-s>\delta$，矛盾。故 $s\ge1-\delta$。因为 $t\mapsto t^n$ 连续递增，即使补集没有最大点，$\sup_{t\notin E}t^n$ 仍为 $s^n$，所以它至少为 $(1-\delta)^n$。
+
+所求下确界正是 $(1-\delta)^n$，而选取同一个 $E=(1-\delta,1]$ 对每个 $n$ 都实现它。这给出统一误差随 $n$ 指数下降的具体 Egorov 估计。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解。** 对任何固定的正阈值，超出它的集合都包含于 $(0,n^{-b})$，其长度 $n^{-b}\to0$，所以总有依测度收敛。积分为
+$$
+\int_0^1 |f_n|\,\mathrm d\mu=n^a n^{-b}=n^{a-b},
+$$
+故 $L^1$ 收敛到零恰好要求 $a<b$。
+
+当 $a<b$ 时，给定 $\varepsilon>0$，先选 $N$ 使 $n\ge N$ 时整个绝对值积分已小于 $\varepsilon$。然后取 $M$ 至少等于前 $N-1$ 项的所有峰高，这些项的截尾积分都为零。对剩下的项，截尾积分不超过整个绝对值积分，故其上确界至多为 $\varepsilon$；这证明一致可积。
+
+若 $a\ge b$，因 $b>0$，峰高 $n^a$ 趋于无穷。给任何 $M$，取 $n$ 使 $n^a>M$，则在整个支撑区间上都超过阈值，截尾积分为 $n^{a-b}\ge1$。由 (12.1)，这列函数不一致可积。所以一致可积与 $L^1$ 收敛在此都恰对应 $a<b$；临界情形 $a=b$ 虽有统一 $L^1$ 界，却不一致可积。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解。** 由命题 12.7，$\mathcal U,\mathcal V$ 的 $L^1$ 范数分别有共同上界 $C,D$。于是 $\|a u+b v\|_1\le C+D$。给定 $\varepsilon>0$，先为两个函数族各选一个 $\delta$，保证小集上的绝对值积分的上确界各小于 $\varepsilon/2$，再取两者中较小的 $\delta$。由于 $|a u+b v|\le|u|+|v|$，在这样的集合上，新族的积分上确界小于 $\varepsilon$。用命题 12.7 得一致可积。
+
+令 $\overline{\mathcal U}$ 为 $\mathcal U$ 的 $L^1$ 范数闭包。对每个 $w\in\overline{\mathcal U}$，可取 $u_n\in\mathcal U$ 使 $u_n\to w$ 按范数成立，故 $\|w\|_1\le C$。给定 $\varepsilon>0$，选 $\delta>0$，使 $\mu(A)<\delta$ 时 $\sup_{u\in\mathcal U}\int_A|u|<\varepsilon/3$。对任意 $w\in\overline{\mathcal U}$，可选 $u\in\mathcal U$ 使 $\|w-u\|_1<\varepsilon/3$，于是
+$$
+\int_A |w|\,\mathrm d\mu\le\|w-u\|_1+\int_A|u|\,\mathrm d\mu<2\varepsilon/3.
+$$
+虽然近似的 $u$ 可随 $w$ 改变，但 $\delta$ 不变，所以上确界仍然小于 $\varepsilon$。再用命题 12.7，即得闭包一致可积。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解。** 先假定 $\{|f_n|^p\}$ 一致可积。由命题 12.7，$\sup_n\int_X|f_n|^p<\infty$，且这些幂函数在小集合上的积分可以统一控制。由命题 12.3 取一条几乎处处收敛到 $f$ 的子列，再用 Fatou 引理得
+$$
+\int_A |f|^p\,\mathrm d\mu\le \sup_n\int_A|f_n|^p\,\mathrm d\mu
+$$
+对每个可测集 $A$ 成立。取 $A=X$ 得 $f\in L^p$，也得到 $|f|^p$ 在小集合上的同样控制。令 $A_n=\{|f_n-f|>\eta\}$，则
+$$
+\|f_n-f\|_p^p\le \eta^p\mu(X)
++2^{p-1}\left(\int_{A_n}|f_n|^p\,\mathrm d\mu+\int_{A_n}|f|^p\,\mathrm d\mu\right).
+$$
+给定误差，先取 $\eta>0$ 使第一项足够小，再由依测度收敛知 $\mu(A_n)\to0$，使后两项也足够小。故 $\|f_n-f\|_p\to0$。
+
+反过来，若 $f\in L^p$ 且 $f_n\to f$ 按 $L^p$ 范数成立，则由三角不等式，$\sup_n\|f_n\|_p<\infty$。对任意可测 $A$，
+$$
+\int_A |f_n|^p\,\mathrm d\mu
+\le 2^{p-1}\left(\|f_n-f\|_p^p+\int_A|f|^p\,\mathrm d\mu\right).
+$$
+给定 $\varepsilon>0$，选 $N$ 使 $n\ge N$ 时第一项在乘以 $2^{p-1}$ 后小于 $\varepsilon/3$。再用各个固定的可积函数 $|f|^p,|f_1|^p,\ldots,|f_{N-1}|^p$ 的小集积分控制，选同一个 $\delta>0$，使 $\mu(A)<\delta$ 时这几个积分都小于 $\varepsilon/(3\cdot 2^{p-1})$。按上式，所有 $n$ 的幂积分在这类 $A$ 上的上确界至多为 $2\varepsilon/3$。由命题 12.7，$\{|f_n|^p\}$ 一致可积。
+
+若 $p<q<\infty$ 且 $\sup_n\|f_n\|_q\le C$，在 $\{|f_n|^p>M\}$ 上有 $|f_n|^p\le M^{1-q/p}|f_n|^q$，所以该集合上的 $|f_n|^p$ 积分至多为 $M^{1-q/p}C^q$，一致趋零。若 $q=\infty$ 且 $\sup_n\|f_n\|_\infty\le C$，则 $M\ge C^p$ 时每个截尾集合都是零集，所以截尾积分为零。两种情形都验证了 (12.1)。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解 13.1。** 在 $0$ 处，$\psi_n$ 和 $\mathbf1_{\{0\}}$ 都为 $1$，所以原子在误差的 $p$ 次积分中不贡献任何量。在 $(0,1]$，误差只有 $\psi_n$，且它在 $1/n$ 以外为零，故
+$$
+\|\psi_n-\mathbf1_{\{0\}}\|_{L^p(\mu)}^p
+=\int_0^{1/n}(1-nx)^p\,dx=\frac{1}{n(p+1)}.
+$$
+所求范数为 $[n(p+1)]^{-1/p}$。若待选函数 $h$ 必须满足 $h(0)=0$，则误差在原点原子的贡献固定是 $1$，故 $\|h-\mathbf1_{\{0\}}\|_{L^p(\mu)}\ge1$；取 $h=0$ 得到等号。这里不能用 Lebesgue 意义下的「单点可忽略」替代对给定 $\mu$ 的判断。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解 13.2。** 级数绝对收敛，因为 $|f(1/j)|\le\|f\|_\infty$ 且 $\sum_{j\ge1}2^{-j}=1$。有限非负测度 $\mu=\sum_{j\ge1}2^{-j}\delta_{1/j}$ 给出所述积分（可逐项用非负积分的单调收敛，再处理实值 $f$ 的正负部）。它就是由定理 13.6 唯一决定的表示测度。
+
+由于每个 $1/j$ 都不是 $0$，$\mu(\{0\})=0$。而 $1/j\in[0,1/n]$ 当且仅当 $j\ge n$，故
+$$
+\mu([0,1/n])=\sum_{j=n}^\infty 2^{-j}=2^{1-n}.
+$$
+每个 $1/j$ 都有正的点质量；任一个包含 $0$ 的相对开邻域又一定包含某个 $[0,1/n]$，因而有正质量。除这些点外，其他点都可以选与闭集 $\{0\}\cup\{1/j:j\ge1\}$ 不交的邻域，质量为零。所以支撑正是这闭集；$0$ 在支撑中，却不是原子。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解 13.3。** 对 $f\ge0$，$0\le A(f)\le\|L\|\|f\|_\infty$，正齐次性来自候选函数的缩放。若 $f,g\ge0$，将 $0\le h\le f$ 与 $0\le k\le g$ 的候选相加，得到 $A(f+g)\ge A(f)+A(g)$。反过来，任取 $0\le w\le f+g$，令 $h=\min(w,f)$、$k=w-h$。这两个函数连续，且 $0\le h\le f$、$0\le k\le g$，故 $L(w)\le A(f)+A(g)$。取上确界得等号。
+
+若实连续函数 $v$ 表示为 $v=f-g$，其中 $f,g\ge0$，令 $\widetilde A(v)=A(f)-A(g)$。如果也有 $v=f'-g'$，则 $f+g'=f'+g$，由可加性知两个取值相同。每个 $v$ 都有这种表示（取其正负部）。相加两个这样的表示、或对它们作数乘，即可得 $\widetilde A$ 线性；负数倍时只需交换正负两项。对非负 $f$，$\widetilde A(f)=A(f)\ge0$，又因为 $f$ 本身是 $A(f)$ 的可用候选，$\widetilde A(f)-L(f)\ge0$。所以 $\widetilde A$、$\widetilde A-L$ 均是正线性泛函。
+
+分别用定理 13.6，取相应的有限非负 Borel 测度 $\mu_1,\mu_2$；则 $L$ 由 $\sigma=\mu_1-\mu_2$ 表示。若另有 $\nu_1-\nu_2$ 给出同样读数，把两式重排，$\mu_1+\nu_2$ 与 $\nu_1+\mu_2$ 给出相同的正泛函，由唯一性，它们相等，故两种测度差相同。
+
+最后，可用[第十章引理 10.4](10_radon_nikodym_and_lebesgue_decomposition.md)的 Hahn 分割，取正部区域 $P$ 与负部区域 $N=K\setminus P$。令
+$$
+|\sigma|(E)=\sigma(E\cap P)-\sigma(E\cap N),\qquad s=\mathbf1_P-\mathbf1_N .
+$$
+这是有限非负测度。对任意可测划分，绝对值之和不超过这两个正量相加，而按 $P,N$ 划分能达到该上界，所以它就是全变差测度。由定义有 $L(f)=\int f s\,d|\sigma|$，所以 $\|L\|\le|\sigma|(K)$。反过来，由推论 13.3 取连续函数逼近 $s$ 于 $L^1(|\sigma|)$，再把它们截断在 $[-1,1]$ 得 $h_n$。截断不增加相对 $s$ 的逐点误差，故 $h_n\to s$ 于 $L^1(|\sigma|)$，且 $\|h_n\|_\infty\le1$。于是
+$$
+L(h_n)=\int h_n s\,d|\sigma|\longrightarrow
+\int s^2\,d|\sigma|=|\sigma|(K).
+$$
+这给出反向不等式，证明范数公式。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解 13.4。** 对每个整数 $j\ge1$，取覆盖 $K$ 的有限个半径 $1/j$ 的开球，圆心记为 $x_{j,i}$。令
+$$
+b_{j,i}(x)=\max\{0,2/j-d(x,x_{j,i})\},\qquad
+\theta_{j,i}(x)=\frac{b_{j,i}(x)}{\sum_k b_{j,k}(x)}.
+$$
+分母处处为正，因为至少有一个圆心离 $x$ 小于 $1/j$；因此权重连续且非负，总和为 $1$。有 $\theta_{j,i}(x)>0$ 时必有 $d(x,x_{j,i})<2/j$，故对 $f\in C(K)$，
+$$
+\left\|f-\sum_i f(x_{j,i})\theta_{j,i}\right\|_\infty
+\le\omega_f(2/j).
+$$
+由一致连续性，右端趋零。再把每个系数换成充分接近的有理数，因权重总和为 $1$，误差增加量不超过系数误差的最大值。对每个 $j$ 只使用有理系数组合，再对所有 $j$ 取并，就得到可数稠密集 $D$。
+
+枚举 $D$。对其中每个 $g$，数列 $\int g\,d\mu_n$ 有界于 $\|g\|_\infty$。逐个抽数列收敛的子列，再取对角子列 $(n_k)$，得到对每个 $g\in D$ 的积分收敛。对任意连续 $f$ 和 $g\in D$，
+$$
+\left|\int f\,d\mu_{n_k}-\int f\,d\mu_{n_\ell}\right|
+\le 2\|f-g\|_\infty
++\left|\int g\,d\mu_{n_k}-\int g\,d\mu_{n_\ell}\right|.
+$$
+先选 $g$ 逼近，再令 $k,\ell$ 充分大，知积分对每个 $f$ 都有极限。将其记为 $L(f)$，它是正线性泛函，且常函数 $1$ 的读数是 $1$。定理 13.6 给出有限非负 Borel 表示测度，质量 $L(1)=1$，所以它是所求的概率测度。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解 13.5。** 用有限个以 $x_i\in K$ 为心、半径为 $\delta$ 的开球 $B_i$ 覆盖 $K$。按顺序分配每个点，令 $E_i=B_i\setminus\bigcup_{j<i}B_j$。这些集合为 Borel 集，互不相交，其并为 $K$。取
+$$
+\nu_\delta=\sum_i\mu(E_i)\,\delta_{x_i}.
+$$
+它的总质量是 $\mu(K)$，且
+$$
+\left|\int f\,d\mu-\int f\,d\nu_\delta\right|
+\le\sum_i\int_{E_i}|f(x)-f(x_i)|\,d\mu(x)
+\le\sum_i\mu(E_i)\omega_f(\delta)
+=\mu(K)\omega_f(\delta).
+$$
+这里划分和点质量的选择与 $f$ 无关，所以同一构造对所有连续函数都给出了估计。
+
+在 $[0,1]$ 上取 $\mu=dx$。设 $S$ 是 $\nu_\delta$ 的有限支撑，则 $\mu(S)=0$、$\nu_\delta(S)=1$。同时 $\mu(K\setminus S)=1$、$\nu_\delta(K\setminus S)=0$。在 $S$ 内，$\mu-\nu_\delta$ 是非正测度；在 $K\setminus S$ 内，它是非负测度。因此全变差为
+$$
+|\mu-\nu_\delta|(K)=\nu_\delta(S)+\mu(K\setminus S)=2
+$$
+对每个 $\delta>0$ 都成立。即使所有连续函数的读数趋近，也没有全变差收敛。
+
+</div>

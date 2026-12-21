@@ -29,6 +29,16 @@
       "title": "第三章　从一个随机时刻观察更新过程会等多久"
     },
     {
+      "id": "discrete-renewal-theorem-and-lattice-phases",
+      "file": "04_discrete_renewal_theorem_and_lattice_phases.md",
+      "title": "第四章　离散更新定理与周期相位"
+    },
+    {
+      "id": "renewal-counts-and-reward-fluctuations",
+      "file": "05_renewal_counts_and_reward_fluctuations.md",
+      "title": "第五章　更新计数与报酬的正态波动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

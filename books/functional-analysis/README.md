@@ -15,6 +15,12 @@
 7. [Baire 定理与一致有界原理](07_baire_category_and_uniform_boundedness.md)
 8. [开映射定理与有界逆](08_open_mapping_and_bounded_inverses.md)
 9. [闭图像定理](09_closed_graph_theorem.md)
+10. [弱收敛与 Hilbert 空间的弱收敛子列](10_weak_convergence_and_hilbert_subsequences.md)
+11. [二次对偶与 Banach 空间的反射性](11_bidual_spaces_and_reflexivity.md)
+12. [紧算子与有限秩逼近](12_compact_operators_and_finite_rank_approximation.md)
+13. [紧自伴算子的谱与 Galerkin 逼近](13_compact_selfadjoint_spectrum_and_galerkin.md)
+14. [Fredholm 择一与紧算子的非零谱](14_fredholm_alternative_and_compact_spectrum.md)
+15. [预解算子与谱半径](15_resolvent_and_spectral_radius.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,11 +28,4 @@
 
 与数学分析、测度积分、优化及凝聚数学分析专题并读。
 
-下一批章节依学科主线安排如下。
-
-1. Hahn–Banach 与对偶
-2. Baire 定理及三个基础原理
-3. Hilbert 空间、投影与 Riesz
-4. 弱收敛与反射性
-5. 紧算子和谱
-6. 算子代数及现代分析
+从一般有界算子的谱，接下来可进入自伴及正规算子的谱表示；算子代数可另作专题阅读。

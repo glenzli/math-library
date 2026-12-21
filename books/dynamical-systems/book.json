@@ -39,6 +39,11 @@
       "title": "第五章　平衡点的线性化与吸引性"
     },
     {
+      "id": "energy-dissipation-and-lasalle",
+      "file": "06_energy_dissipation_and_lasalle.md",
+      "title": "第六章　能量耗散与 LaSalle 不变性原理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

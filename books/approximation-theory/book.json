@@ -29,6 +29,16 @@
       "title": "第三章　Chebyshev 多项式的首一极值问题"
     },
     {
+      "id": "stone-weierstrass-theorem",
+      "file": "04_stone_weierstrass_theorem.md",
+      "title": "第四章　Stone–Weierstrass 定理"
+    },
+    {
+      "id": "jackson-modulus-and-polynomial-rates",
+      "file": "05_jackson_modulus_and_polynomial_rates.md",
+      "title": "第五章　Jackson 定理与逼近速度"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"
