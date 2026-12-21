@@ -131,7 +131,7 @@ $$
 
 从 $c(t)$ 减去 $t^m b(t^{-1})-a(t)$，恰好去掉两张图分别能够吸收的项，只留下 $\sum_{m<j<0}c_jt^j$。这个代表唯一，因为任一余边界所含的指数须满足 $j\ge0$ 或 $j\le m$。例如 $m=-3$ 时，$2t^{-4}+t^{-2}+t^{-1}+t^2$ 的类由 $t^{-2}+t^{-1}$ 代表，去掉的两项来自截面对 $(-t^2,2u)$。
 
-因此 $m\le-2$ 时 $\dim H^1=-m-1$，$m\ge-1$ 时 $H^1=0$。次数 $n\ge2$ 时没有 Čech 项，故 $H^n=0$。特别地，$H^0(\mathcal O(2))$ 的三条截面在 $U$ 上分别由 $1,t,t^2$ 给出，$H^1(\mathcal O(-2))$ 则由 $t^{-1}$ 的类生成。 [《凝聚数学讲义》中的射影直线计算](https://github.com/glenzli/curio/blob/0decbf8/books/condensed-mathematics/volume-3/H_p1_line_bundle_cech_calculation.md)
+因此 $m\le-2$ 时 $\dim H^1=-m-1$，$m\ge-1$ 时 $H^1=0$。次数 $n\ge2$ 时没有 Čech 项，故 $H^n=0$。特别地，$H^0(\mathcal O(2))$ 的三条截面在 $U$ 上分别由 $1,t,t^2$ 给出，$H^1(\mathcal O(-2))$ 则由 $t^{-1}$ 的类生成。 [《凝聚数学讲义》中的射影直线计算](https://github.com/glenzli/math-library/blob/0decbf8/books/condensed-mathematics/volume-3/H_p1_line_bundle_cech_calculation.md)
 
 **命题 10.4（两组单项式基的对偶）.** 写全局截面 $s\in H^0(\mathbb P^1_k,\mathcal O(-m-2))$ 在 $U$ 上的系数为 $a_s(t)$。配对
 

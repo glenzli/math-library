@@ -151,7 +151,7 @@ $$
 
 商 $X/X^2=S^4$ 到 $\Sigma S^2$ 的连接映射是附着映射的悬挂，所以 $d_2(1)=\eta$。源端在下一页留下 $2\mathbb Z$，目标端变成零。对 $r\ge3$ 已无跨两列的箭头，故 $E^\infty_{4,0}=2\mathbb Z$、$E^\infty_{2,1}=0$。总次数三的另一项在 $(4,-1)$，也因 $\pi_{-1}\mathbb S=0$ 而为零，于是 $\widetilde{\mathbb S}_3(\mathbb{CP}^2)=0$。
 
-从路径拼接到谱系数，贯穿这些计算的是同一个做法：取适合空间的局部、骨架或过滤模型，先算构成模型的项，再计算它们的粘合对不变量的影响。要进一步阅读稳定 $\infty$-范畴或凝聚谱，可以沿谱的余纤维、系数谱与有限过滤这三条线继续。 [Curio《范畴论》第 20 章](https://github.com/glenzli/curio/blob/0decbf8f465562ab9b288fe4ae53bd0e64c90e66/books/category-theory/20_stable_infinity_categories_and_spectra.md) · [Hatcher, *Spectral Sequences in Algebraic Topology*, §1.1, General Homology Theories](https://pi.math.cornell.edu/~hatcher/SSAT/SSch1.pdf#page=18)
+从路径拼接到谱系数，贯穿这些计算的是同一个做法：取适合空间的局部、骨架或过滤模型，先算构成模型的项，再计算它们的粘合对不变量的影响。要进一步阅读稳定 $\infty$-范畴或凝聚谱，可以沿谱的余纤维、系数谱与有限过滤这三条线继续。 [Math Library《范畴论》第 20 章](https://github.com/glenzli/math-library/blob/0decbf8f465562ab9b288fe4ae53bd0e64c90e66/books/category-theory/20_stable_infinity_categories_and_spectra.md) · [Hatcher, *Spectral Sequences in Algebraic Topology*, §1.1, General Homology Theories](https://pi.math.cornell.edu/~hatcher/SSAT/SSch1.pdf#page=18)
 
 ## 练习
 

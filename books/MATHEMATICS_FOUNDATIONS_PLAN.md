@@ -1,14 +1,14 @@
-# Curio 五本数学基础教材写作方案
+# Math Library 五本数学基础教材写作方案
 
 这五本书各自建立一门学科的主干，也给《范畴论》和《凝聚数学讲义》提供可回查的先修。点集拓扑与抽象代数从本科入门写起。同调代数构造有界导出函子和普通模的无界半自由替代，层论从茎与层化推进到站点比较和空间值下降。代数拓扑从基本群和奇异同调写到稳定同伦的入口。以下章目对应已写的 71 章，深度说明列出各册承担的证明和留给后续教材的理论。
 
 ## 数学教材的闭包目标
 
-系列的长期目标是逐本完成当前数学教材的内容闭包。Curio 的五本基础教材与两本已有教材构成这轮依赖审查的起点。随机鹦鹉的相关书稿提供已定位的证明、例子和专题来源，在对应教材中核对实际使用范围。
+系列的长期目标是逐本完成当前数学教材的内容闭包。Math Library 的五本基础教材与两本已有教材构成这轮依赖审查的起点。随机鹦鹉的相关书稿提供已定位的证明、例子和专题来源，在对应教材中核对实际使用范围。
 
 各册按自身的学科主线扩写，并写清开读需要的通用基础。正文实际使用的构造、关键证明和算例应在本书内连成可独立追读的论证。相同结果如果在两册各有用处，可以分别证明，并按各自的问题选择记号和例子。跨书链接用于并读和查考，采用深层输入的正文直接给出所用版本、假设与用途。
 
-审读每个核心结论时，沿正文的前提追到本书证明或明确列出的理论输入。本书声明的前置理论可引用其他书中可定位的证明。跨书采用结论时核对对象、系数、方差、大小条件和假设强度，尤其留意短正合、有限覆盖、查验茎与无界复形适用的范围。待用的结论先记录其调用位置。机械检查核对阅读入口、公式、编号和题解链接，内容审读核对证明、例子和适用条件。两者的记录沿用各书的审查文件。 [Curio 严格性标准](OET_RIGOR_STANDARD.md) · [《范畴论》终稿验收](category-theory/G_final_textbookization_audit.md)
+审读每个核心结论时，沿正文的前提追到本书证明或明确列出的理论输入。本书声明的前置理论可引用其他书中可定位的证明。跨书采用结论时核对对象、系数、方差、大小条件和假设强度，尤其留意短正合、有限覆盖、查验茎与无界复形适用的范围。待用的结论先记录其调用位置。机械检查核对阅读入口、公式、编号和题解链接，内容审读核对证明、例子和适用条件。两者的记录沿用各书的审查文件。 [Math Library 严格性标准](OET_RIGOR_STANDARD.md) · [《范畴论》终稿验收](category-theory/G_final_textbookization_audit.md)
 
 | 教材 | 当前正文与依赖入口 | 接下来要接上的理论 |
 | --- | --- | --- |
@@ -50,7 +50,7 @@
 
 集合与函数、等价关系与商、积与偏序、量词、归纳和存在唯一性证明，可用随机鹦鹉的集合与逻辑附录复习。首次用到集合大小时沿用《范畴论》的宇宙约定。左模、右模和交换环的口径在张量公式附近声明。链复形的微分降次数，上链复形的微分升次数。 [《范畴论》附录 A](category-theory/A_universes_and_size.md) · [随机鹦鹉《计算理论、类型论与程序语义》附录 A](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/computation-types-semantics/A_set_logic_and_order_prerequisites.md)
 
-正文由具体构造进入定义，核心定理给完整证明。每章安排能实际使用定义的例题，习题包含计算、证明与反例，题解给出关键推导。定理索引记录证明位置。引用深层结果时，逐项写清使用的版本、假设、来源和后续用途。 [Curio 严格性标准](OET_RIGOR_STANDARD.md) · [教材叙事标准](TEXTBOOK_NARRATIVE_STANDARD.md) · [随机鹦鹉《如何写一本可收口的严格教材》第 2 章](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/textbook-writing-methodology/02_reader_model_and_prerequisite_contract.md)
+正文由具体构造进入定义，核心定理给完整证明。每章安排能实际使用定义的例题，习题包含计算、证明与反例，题解给出关键推导。定理索引记录证明位置。引用深层结果时，逐项写清使用的版本、假设、来源和后续用途。 [Math Library 严格性标准](OET_RIGOR_STANDARD.md) · [教材叙事标准](TEXTBOOK_NARRATIVE_STANDARD.md) · [随机鹦鹉《如何写一本可收口的严格教材》第 2 章](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/textbook-writing-methodology/02_reader_model_and_prerequisite_contract.md)
 
 ## 一　点集拓扑
 
@@ -75,7 +75,7 @@
 
 **结课算例**　从有限开闭分割重建 Cantor 空间，再把它映到闭区间。证明这张连续满射给出商拓扑，并写出在纤维积上检查连续函数能否下降的条件。用可数收敛列练习序列连续性，再算不可数个二点空间的积中，有限支撑点集的闭包和序列极限各是什么。这些例子接《凝聚数学讲义》卷一的覆盖与测试对象。
 
-**取材**　随机鹦鹉《数学物理基础》附录 A 的第二可数与 Lindelöf 论证适合作为短例。Curio 已有紧 Hausdorff 商映射、Stone 对偶、Gleason 覆盖的构造与提升证明，可以直接为相应章节提供证明来源。写作重心放在从开集定义到这些结果之间的推导和例题。 [随机鹦鹉《数学物理基础》附录 A](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/mathematical-physics-foundations/A_linear_algebra_topology_and_measure.md#拓扑和上同调) · [紧 Hausdorff 与 Profinite](condensed-mathematics/volume-1/02_compact_hausdorff_and_profinite.md) · [Stone 对偶](condensed-mathematics/volume-1/N_stone_duality_full_proof.md) · [Gleason 覆盖构造](condensed-mathematics/volume-1/J_regular_open_and_gleason_cover_details.md) · [Gleason 投射性](condensed-mathematics/volume-1/O_gleason_projectivity_modules.md)
+**取材**　随机鹦鹉《数学物理基础》附录 A 的第二可数与 Lindelöf 论证适合作为短例。Math Library 已有紧 Hausdorff 商映射、Stone 对偶、Gleason 覆盖的构造与提升证明，可以直接为相应章节提供证明来源。写作重心放在从开集定义到这些结果之间的推导和例题。 [随机鹦鹉《数学物理基础》附录 A](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/mathematical-physics-foundations/A_linear_algebra_topology_and_measure.md#拓扑和上同调) · [紧 Hausdorff 与 Profinite](condensed-mathematics/volume-1/02_compact_hausdorff_and_profinite.md) · [Stone 对偶](condensed-mathematics/volume-1/N_stone_duality_full_proof.md) · [Gleason 覆盖构造](condensed-mathematics/volume-1/J_regular_open_and_gleason_cover_details.md) · [Gleason 投射性](condensed-mathematics/volume-1/O_gleason_projectivity_modules.md)
 
 ## 二　抽象代数
 
@@ -125,7 +125,7 @@
 
 **必证与结课**　分解的比较与独立性、连接态射、Ext 的扩张解释、Tor 的平衡性和有界导出计算都给出证明。谱序列写到读者能从滤过写出首几页和边缘映射，能说明所用收敛条件。结课先用整数乘法的两项分解计算循环模的 Ext 和 Tor，再用双数环的周期自由分解计算双向无界复形的导出 Hom。一般 Grothendieck 阿贝尔范畴上的 K-内射存在性有单列的外部输入定理。
 
-**取材**　随机鹦鹉《Homological Mirror Symmetry》第 2 章可参考完美复形与导出范畴的接口，《Operad Theory》第 9 章可参考分次符号和 bar 构造。Curio 已给出分解比较、Horseshoe 引理和凝聚 Ext、Tor 的工作例题。新书把所需的普通模计算写成可独立完成的一条主线。 [随机鹦鹉《Homological Mirror Symmetry》第 2 章](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/homological-mirror-symmetry/02_derived_categories_and_b_side_enhancements.md) · [随机鹦鹉《Operad Theory》第 9 章](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/operad-theory/09_bar_cobar_constructions_and_twisting_morphisms.md) · [分解比较与导出函子](condensed-mathematics/volume-1/I_horseshoe_and_derived_functor_formalism.md) · [凝聚 Ext 与 Tor 的例题](condensed-mathematics/volume-1/M_worked_ext_tor_examples.md)
+**取材**　随机鹦鹉《Homological Mirror Symmetry》第 2 章可参考完美复形与导出范畴的接口，《Operad Theory》第 9 章可参考分次符号和 bar 构造。Math Library 已给出分解比较、Horseshoe 引理和凝聚 Ext、Tor 的工作例题。新书把所需的普通模计算写成可独立完成的一条主线。 [随机鹦鹉《Homological Mirror Symmetry》第 2 章](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/homological-mirror-symmetry/02_derived_categories_and_b_side_enhancements.md) · [随机鹦鹉《Operad Theory》第 9 章](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/operad-theory/09_bar_cobar_constructions_and_twisting_morphisms.md) · [分解比较与导出函子](condensed-mathematics/volume-1/I_horseshoe_and_derived_functor_formalism.md) · [凝聚 Ext 与 Tor 的例题](condensed-mathematics/volume-1/M_worked_ext_tor_examples.md)
 
 ## 四　层论与层上同调
 
@@ -149,7 +149,7 @@
 
 **必证与结课**　层化的泛性质、空间上的茎判据、正合性、内射与无环分解，以及选定版本的 Čech 比较要让读者能够复查完整证明。结课用两个标准仿射开集和转移函数，算出 $\mathbb P^1_k$ 上 $\mathcal O(m)$ 的 $H^0$ 与 $H^1$，再回到紧 Hausdorff 站点逐项写出一个覆盖的匹配条件。高阶 topos 的一般定理接《范畴论》第 21 章。Dolbeault、Serre 对偶与 GAGA 是应用入口，由《凝聚数学讲义》卷三继续。
 
-**取材**　随机鹦鹉《Prismatic / p-adic Hodge Theory》的站点、导出全局截面和 Čech 条件可以用来检查接口。《Motivic Homotopy and Six Functors》的 Nisnevich 方块适合做后段站点例题。紧 Hausdorff 覆盖、普通站点层化与射影直线的算例可沿用 Curio 已有证明和计算。 [随机鹦鹉《Prismatic / p-adic Hodge Theory》附录 G](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/prismatic-p-adic-hodge-theory/G_formal_schemes_sites_and_derived_global_sections.md) · [随机鹦鹉《Motivic Homotopy and Six Functors》附录 B](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/motivic-homotopy-six-functors/B_grothendieck_topologies_nisnevich_squares_and_cd_structures.md) · [《范畴论》第 14 章](category-theory/14_sites_sheaves_and_topoi.md) · [凝聚数学中的射影直线算例](condensed-mathematics/volume-3/H_p1_line_bundle_cech_calculation.md)
+**取材**　随机鹦鹉《Prismatic / p-adic Hodge Theory》的站点、导出全局截面和 Čech 条件可以用来检查接口。《Motivic Homotopy and Six Functors》的 Nisnevich 方块适合做后段站点例题。紧 Hausdorff 覆盖、普通站点层化与射影直线的算例可沿用 Math Library 已有证明和计算。 [随机鹦鹉《Prismatic / p-adic Hodge Theory》附录 G](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/prismatic-p-adic-hodge-theory/G_formal_schemes_sites_and_derived_global_sections.md) · [随机鹦鹉《Motivic Homotopy and Six Functors》附录 B](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/motivic-homotopy-six-functors/B_grothendieck_topologies_nisnevich_squares_and_cd_structures.md) · [《范畴论》第 14 章](category-theory/14_sites_sheaves_and_topoi.md) · [凝聚数学中的射影直线算例](condensed-mathematics/volume-3/H_p1_line_bundle_cech_calculation.md)
 
 ## 五　代数拓扑与同伦论
 

@@ -36,4 +36,4 @@
 | Leray、仿射无环性与射影直线 | [Leray](09_derived_pushforward_and_leray.md#92-两种过滤的总复形) · [仿射无环性](10_affines_and_projective_line.md#104-仿射无环性) · [线丛计算](10_affines_and_projective_line.md#105-用两张仿射图计算线丛) |
 | 站点层化、比较与空间值下降 | [两次 plus](11_grothendieck_sites.md#113-沿覆盖细化做层化) · [比较定理](12_descent_and_comparison.md#123-稠密全子范畴上的比较) · [空间值下降](13_geometric_morphisms_and_space_valued_descent.md#134-空间值截面的下降条件) |
 
-过渡到一般站点时，覆盖由指定的态射族或覆盖筛给出，匹配条件仍在重叠上比较限制。 [《范畴论》第十四章](https://github.com/glenzli/curio/blob/0decbf8/books/category-theory/14_sites_sheaves_and_topoi.md) · [《凝聚数学讲义》卷一第一章](https://github.com/glenzli/curio/blob/0decbf8/books/condensed-mathematics/volume-1/01_sites_and_sheaves.md)
+过渡到一般站点时，覆盖由指定的态射族或覆盖筛给出，匹配条件仍在重叠上比较限制。 [《范畴论》第十四章](https://github.com/glenzli/math-library/blob/0decbf8/books/category-theory/14_sites_sheaves_and_topoi.md) · [《凝聚数学讲义》卷一第一章](https://github.com/glenzli/math-library/blob/0decbf8/books/condensed-mathematics/volume-1/01_sites_and_sheaves.md)

@@ -76,7 +76,7 @@
 | 70 | 粒子与系统力学 | 空缺 | [一维运动](classical-mechanics/01_motion_and_energy.md)、[Lagrange 方程](classical-mechanics/03_generalized_coordinates_and_lagrange_equations.md) | Hamilton 方程、理想约束及守恒；力学与变分 | A |
 | 74 | 连续固体力学 | 空缺 | [形变与小应变](mathematical-elasticity/01_deformation_and_infinitesimal_strain.md) | 弹性能量及正定条件；矩阵、应变 | C |
 | 76 | 流体力学 | 空缺 | [速度场与连续性方程](mathematical-fluid-dynamics/01_velocity_fields_and_mass_conservation.md) | 物质导数、流线与理想流的动量方程；向量微积分、PDE | B |
-| 78 | 光学与电磁数学 | [成像科学](photographic-imaging-science/README.md)为邻接应用卷 | [光程与平面折射](mathematical-optics/01_optical_paths_and_refraction.md) | 平面波、波前与衍射模型；PDE、复数 | B |
+| 78 | 光学与电磁数学 | [Curio《摄影成像科学》](https://github.com/glenzli/curio/tree/main/books/photographic-imaging-science)为邻接应用卷 | [光程与平面折射](mathematical-optics/01_optical_paths_and_refraction.md) | 平面波、波前与衍射模型；PDE、复数 | B |
 | 80 | 热力学与传热 | 空缺 | — | 热流、守恒与热方程；微积分、PDE | B |
 | 81 | 量子理论 | 空缺 | [复向量状态及正交测量](mathematics-of-quantum-theory/01_complex_states_and_orthogonal_measurements.md) | 自伴矩阵的谱、演化和 Hilbert 空间；复线代 | B |
 | 82 | 统计力学 | 空缺 | [有限 Gibbs 分布与配分函数](mathematical-statistical-mechanics/01_finite_gibbs_distributions_and_partition_functions.md) | 熵、自由能与热力学极限的模型；概率、分析 | B |

@@ -37,7 +37,7 @@ $$
 
 ## 15.3 余纤维和 Moore 谱
 
-**外部输入定理 15.2（谱的稳定计算规则）**　在谱的稳定范畴中，每个序列预谱可由 $\Omega$ 谱表示稳定同伦类型，悬挂是等价，且球谱是谱楔积的单位。第 $k$ 次稳定同伦群由 $\Sigma^k\mathbb S$ 出发的稳定同伦类表示。余纤维序列 $A\to B\to C\to\Sigma A$ 给出稳定同伦群的长正合列。悬挂谱函子保持带基点空间的同伦余纤维和楔和 $\vee$。对带基点 CW 复形有 $\Sigma^\infty(X\wedge Y)\simeq\Sigma^\infty X\wedge\Sigma^\infty Y$，而与任意谱 $E$ 作谱楔积保持谱的余纤维序列。对阿贝尔群 $A$，存在 Eilenberg–Mac Lane 谱 $HA$，其第零稳定同伦群为 $A$，其余次数为零。本章把这些构造作为稳定范畴输入，用它们计算余纤维。 [May, *A Concise Course in Algebraic Topology*, 最后一章 §§6–7](https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf#page=239) · [Curio《范畴论》第 20 章](https://github.com/glenzli/curio/blob/0decbf8f465562ab9b288fe4ae53bd0e64c90e66/books/category-theory/20_stable_infinity_categories_and_spectra.md)
+**外部输入定理 15.2（谱的稳定计算规则）**　在谱的稳定范畴中，每个序列预谱可由 $\Omega$ 谱表示稳定同伦类型，悬挂是等价，且球谱是谱楔积的单位。第 $k$ 次稳定同伦群由 $\Sigma^k\mathbb S$ 出发的稳定同伦类表示。余纤维序列 $A\to B\to C\to\Sigma A$ 给出稳定同伦群的长正合列。悬挂谱函子保持带基点空间的同伦余纤维和楔和 $\vee$。对带基点 CW 复形有 $\Sigma^\infty(X\wedge Y)\simeq\Sigma^\infty X\wedge\Sigma^\infty Y$，而与任意谱 $E$ 作谱楔积保持谱的余纤维序列。对阿贝尔群 $A$，存在 Eilenberg–Mac Lane 谱 $HA$，其第零稳定同伦群为 $A$，其余次数为零。本章把这些构造作为稳定范畴输入，用它们计算余纤维。 [May, *A Concise Course in Algebraic Topology*, 最后一章 §§6–7](https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf#page=239) · [Math Library《范畴论》第 20 章](https://github.com/glenzli/math-library/blob/0decbf8f465562ab9b288fe4ae53bd0e64c90e66/books/category-theory/20_stable_infinity_categories_and_spectra.md)
 
 对整数 $m\ge2$，取球谱上的 $m$ 倍恒等态射，其余纤维记作 $M_m$，称为 Moore 谱。长正合列在次数零给出
 

@@ -67,7 +67,7 @@ $$
 
 若所有箭头可逆，2 维外角的缺边可由复合等式解出。对 3 维外角，若缺 $123$，已给等式先得到 $a_{23}a_{12}a_{01}=a_{13}a_{01}$，再约去 $a_{01}$；若缺 $012$，从其余三个三角形得到 $a_{23}a_{12}a_{01}=a_{23}a_{02}$，再约去 $a_{23}$。$n\ge4$ 的论证适用于任何角，1 维角只要求一条经过给定点的边，可以取恒等。所以群胚的 nerve 是 Kan 复形。反过来，对给定 $f:x\to y$，取一个 2 维外角，其顶点为 $x,y,x$，边 $01$ 为 $f$、边 $02$ 为 $\operatorname{id}_x$，填充给出左逆。再取顶点为 $y,x,y$、边 $12$ 为 $f$、边 $02$ 为 $\operatorname{id}_y$ 的外角，填充给出右逆。左右逆必相同，所以每条箭头可逆。
 
-因此普通范畴的 nerve 与拓扑空间的奇异单纯集都能处理三角形，但只有群胚的 nerve 拥有所有外角。拟范畴保留内角作为复合的输入。 [Curio《范畴论》第 17 章](https://github.com/glenzli/curio/blob/0decbf8f465562ab9b288fe4ae53bd0e64c90e66/books/category-theory/17_simplicial_sets_and_quasicategories.md)
+因此普通范畴的 nerve 与拓扑空间的奇异单纯集都能处理三角形，但只有群胚的 nerve 拥有所有外角。拟范畴保留内角作为复合的输入。 [Math Library《范畴论》第 17 章](https://github.com/glenzli/math-library/blob/0decbf8f465562ab9b288fe4ae53bd0e64c90e66/books/category-theory/17_simplicial_sets_and_quasicategories.md)
 
 ## 练习
 

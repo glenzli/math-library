@@ -1,6 +1,6 @@
-# Curio 数学教材扩展计划
+# Math Library 数学教材扩展计划
 
-本轮从已有的八本数学教材出发，首批为本科核心数学、研究生基础和现代专题建立八条独立写作线，随后按 MSC 分类与先修关系扩展到各分支。各线编写能够独立阅读和练习的主线章节，由共同的书架和索引连接。新书沿用 Curio 的[严格性标准](OET_RIGOR_STANDARD.md)与[叙事标准](TEXTBOOK_NARRATIVE_STANDARD.md)。书系范围、学科缺口、实际章节数及长期批次见[现代数学总纲](MODERN_MATHEMATICS_MASTER_PLAN.md)与[二级覆盖矩阵](MSC2020_LEVEL2_COVERAGE.md)。
+本轮从已有的八本数学教材出发，首批为本科核心数学、研究生基础和现代专题建立八条独立写作线，随后按 MSC 分类与先修关系扩展到各分支。各线编写能够独立阅读和练习的主线章节，由共同的书架和索引连接。新书沿用 Math Library 的[严格性标准](OET_RIGOR_STANDARD.md)与[叙事标准](TEXTBOOK_NARRATIVE_STANDARD.md)。书系范围、学科缺口、实际章节数及长期批次见[现代数学总纲](MODERN_MATHEMATICS_MASTER_PLAN.md)与[二级覆盖矩阵](MSC2020_LEVEL2_COVERAGE.md)。
 
 ## 起始八条写作线
 

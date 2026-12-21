@@ -78,7 +78,7 @@ $$
 
 对 $u\in E$，$X$ 中闭集族 $\{\overline A:A\in u\}$ 有有限交性质。由紧性取全交中的一点 $x$。它的每个开邻域 $W$ 都属于 $u$，因为若 $X\setminus W\in u$，其闭包会排除 $x$。若全交中有两个不同的点，则这两个点的互不相交邻域必须同时属于 $u$，矛盾。令 $p(u)=x$。给定 $p(u)$ 的开邻域 $V$，用 Hausdorff 性将 $p(u)$ 和每个 $y\in X\setminus V$ 以开邻域分开。用有限个 $y$ 的邻域覆盖紧集 $X\setminus V$ 后，取相应的 $p(u)$ 邻域之交，得到开集 $W$。它与那有限个 $y$ 邻域的并相离，故 $\overline W\subseteq V$。于是 $u\in[W]$ 且 $p([W])\subseteq\overline W\subseteq V$，证明连续性。每个 $x$ 是其主超滤子的像，故 $p$ 满射。$\square$
 
-若固定一个对幂集封闭的宇宙，$E$ 是 $\mathcal P(\mathcal P(D))$ 的子集，仍在该宇宙内。单条满射 $E\to X$ 是紧 Hausdorff 站点的覆盖，于是定理 12.3 可用该全子范畴检验与恢复层。还可进一步要求覆盖不可约，这时可用正则开代数构造 Gleason 覆盖。 [《凝聚数学讲义》卷一附录 J](https://github.com/glenzli/curio/blob/0decbf8/books/condensed-mathematics/volume-1/J_regular_open_and_gleason_cover_details.md)
+若固定一个对幂集封闭的宇宙，$E$ 是 $\mathcal P(\mathcal P(D))$ 的子集，仍在该宇宙内。单条满射 $E\to X$ 是紧 Hausdorff 站点的覆盖，于是定理 12.3 可用该全子范畴检验与恢复层。还可进一步要求覆盖不可约，这时可用正则开代数构造 Gleason 覆盖。 [《凝聚数学讲义》卷一附录 J](https://github.com/glenzli/math-library/blob/0decbf8/books/condensed-mathematics/volume-1/J_regular_open_and_gleason_cover_details.md)
 
 比较定理允许用极不连通对象细化交叠。交叠本身可能只在紧 Hausdorff 的大站点上存在。将上述超滤子构造用于 $D=\mathbb N$，记所得空间为 $E$。紧 Hausdorff 空间中的交叠 $E\times_*E$ 是 $E\times E$。它的对角线是开集 $\{(n,n):n\in\mathbb N\}$ 的闭包，因为主超滤子稠密。将余有限滤子延拓可得一个非主超滤子 $u$。$(u,u)$ 的每个积邻域还含有形如 $(n,u)$ 的点，故对角线不开。此时在 $E\times E$ 上先取命题 12.4 的满覆盖，再用极不连通对象检验相容性。
 
@@ -88,7 +88,7 @@ $$
 
 **有限余并判据。** 在极不连通空间的全子范畴上，集合值预层是层，当且仅当它把有限不交并（包括空并）送到乘积。证明的关键是每个覆盖筛 $S$ 都含一个有限开闭分割的各块包含。按诱导拓扑，$S$ 在紧 Hausdorff 站点中生成的筛含有一个有限联合满射族。把各成员按其在 $S$ 中的分解写成 $T_i\to D_i\to E$，则这些 $D_i\to E$ 也联合满射。用引理 12.5 为 $\coprod_iD_i\to E$ 取截面，各分支的逆像就是 $E$ 的有限开闭分割。每块仍极不连通，且它的包含通过相应的 $D_i\to E$ 分解，故在 $S$ 中。
 
-若预层把有限不交并送到乘积，在分割上便有唯一粘合。对 $S$ 的任一箭头 $D\to E$，将分割拉回得到 $D$ 的有限开闭分割，原匹配族和粘合结果在各块一致，故在 $D$ 上一致。反之，应用层条件到各分支的包含即可得到乘积公式。结合定理 12.3，紧 Hausdorff 站点上的集合值层可用极不连通对象上满足此公式的预层给出。 [《凝聚数学讲义》卷一第六章](https://github.com/glenzli/curio/blob/0decbf8/books/condensed-mathematics/volume-1/06_extremally_disconnected_spaces.md)
+若预层把有限不交并送到乘积，在分割上便有唯一粘合。对 $S$ 的任一箭头 $D\to E$，将分割拉回得到 $D$ 的有限开闭分割，原匹配族和粘合结果在各块一致，故在 $D$ 上一致。反之，应用层条件到各分支的包含即可得到乘积公式。结合定理 12.3，紧 Hausdorff 站点上的集合值层可用极不连通对象上满足此公式的预层给出。 [《凝聚数学讲义》卷一第六章](https://github.com/glenzli/math-library/blob/0decbf8/books/condensed-mathematics/volume-1/06_extremally_disconnected_spaces.md)
 
 **定理 12.6（极不连通测试空间上的正合性）.** 在本章固定大小层级的紧 Hausdorff 站点上，设 $A\xrightarrow{f}B\xrightarrow{g}C$ 是阿贝尔群层中复合为零的列。它在 $B$ 处正合，当且仅当它在每个极不连通的紧 Hausdorff 测试空间上取值后都在中间项正合。取零层作为相邻项即可检验单射和满射，因此同一判据也适用于短正合列。
 
@@ -107,7 +107,7 @@ $$
 \longrightarrow0 ,
 $$
 
-其中 $\mathbb Z$ 取离散拓扑，核逐测试空间由指数为 $1$ 的函数给出。到 $S^1$ 上取值时，恒等映射没有实值提升。若有提升 $h:S^1\to\mathbb R$，函数 $t\mapsto h(\exp(2\pi i t))-t$ 在 $[0,1]$ 上连续且取整数值，因而应恒定，但两端相差 $1$。同一列到任一极不连通的紧测试空间上取值则保持短正合。在此大小层级上，凝聚阿贝尔群正是上述站点的阿贝尔群层，取值正合性就是凝聚 Ext 计算所用的判据。 [《凝聚数学讲义》卷一第八章](https://github.com/glenzli/curio/blob/0decbf8/books/condensed-mathematics/volume-1/08_exactness_and_first_ext.md)
+其中 $\mathbb Z$ 取离散拓扑，核逐测试空间由指数为 $1$ 的函数给出。到 $S^1$ 上取值时，恒等映射没有实值提升。若有提升 $h:S^1\to\mathbb R$，函数 $t\mapsto h(\exp(2\pi i t))-t$ 在 $[0,1]$ 上连续且取整数值，因而应恒定，但两端相差 $1$。同一列到任一极不连通的紧测试空间上取值则保持短正合。在此大小层级上，凝聚阿贝尔群正是上述站点的阿贝尔群层，取值正合性就是凝聚 Ext 计算所用的判据。 [《凝聚数学讲义》卷一第八章](https://github.com/glenzli/math-library/blob/0decbf8/books/condensed-mathematics/volume-1/08_exactness_and_first_ext.md)
 
 ## 练习
 

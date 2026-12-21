@@ -15,7 +15,7 @@
 
 ## 继续阅读
 
-与微分方程、Fourier 分析、数学分析及现有摄影成像科学的物理背景并读，专注数学推导。
+与微分方程、Fourier 分析、数学分析及 [Curio《摄影成像科学》](https://github.com/glenzli/curio/tree/main/books/photographic-imaging-science) 的物理背景并读，专注数学推导。
 
 下一批章节依学科主线安排如下。
 

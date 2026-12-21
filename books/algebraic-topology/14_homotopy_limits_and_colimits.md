@@ -101,7 +101,7 @@ $$
 
 在 $Q$ 中，$qH(i(a),t)$ 恒为同一粘合点，因此 $qH$ 与 $Y$ 上的恒定同伦粘合，给出从 $\operatorname{id}_Q$ 到 $qs$ 的同伦。反方向，在 $X$ 上用 $H$，在 $Y$ 上固定，在柱上用 $[a,u]\mapsto[a,(1-t)u+t]$。两端与相邻部分的公式相容，在 $t=1$ 整条柱线都被送到 $j_Yg(a)$，这给出 $\operatorname{id}_M\simeq sq$。这两次粘合的联合连续性由引理 1.3 给出。
 
-两个单点都接收来自 $S^0$ 的唯一映射时，普通推出是单点，双映射柱却是两条边共有两个端点的图 $G_2$，同胚于圆。空间图形上的替换规律由模型范畴或 $\infty$-范畴中的同伦极限与余极限统一表述。本章的拉回模型先以路径空间替换一支映射，再取普通拉回；推出模型则把附着处的路径数据保存在双映射柱。 [Curio《范畴论》第 18 章](https://github.com/glenzli/curio/blob/0decbf8f465562ab9b288fe4ae53bd0e64c90e66/books/category-theory/18_limits_adjunctions_in_infinity_categories.md)
+两个单点都接收来自 $S^0$ 的唯一映射时，普通推出是单点，双映射柱却是两条边共有两个端点的图 $G_2$，同胚于圆。空间图形上的替换规律由模型范畴或 $\infty$-范畴中的同伦极限与余极限统一表述。本章的拉回模型先以路径空间替换一支映射，再取普通拉回；推出模型则把附着处的路径数据保存在双映射柱。 [Math Library《范畴论》第 18 章](https://github.com/glenzli/math-library/blob/0decbf8f465562ab9b288fe4ae53bd0e64c90e66/books/category-theory/18_limits_adjunctions_in_infinity_categories.md)
 
 ## 练习
 

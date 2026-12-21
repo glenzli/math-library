@@ -971,7 +971,7 @@
     }
   ],
   "source": {
-    "repository": "https://github.com/glenzli/curio",
+    "repository": "https://github.com/glenzli/math-library",
     "path": "books/condensed-mathematics"
   },
   "locales": {

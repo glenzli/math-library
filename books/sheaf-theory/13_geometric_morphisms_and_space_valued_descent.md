@@ -80,7 +80,7 @@ $$
 
 作为余单纯图形，沿 $\Delta$ 取其空间值极限。Čech 下降要求 $F(U)$ 到这个极限的比较映射为等价。为核对它与生成筛的一致性，令 $P=\coprod_i yU_i$，令 $S$ 为该族生成的筛，即 $P\to yU$ 的逐对象像。对任意测试对象 $T$ 和一个 $s\in S(T)$，所有指向 $s$ 的提升组成一个非空集合。$P\to S$ 的 Čech 神经在 $s$ 上的 $n$ 次项由这个集合的 $n+1$ 重积组成。它是一个群胚的神经，这个群胚以提升为对象，并在每对对象之间放恰好一支箭头。任选一个提升即可把该群胚与单点群胚等价，所以它的实现可缩。于是 $P\to S$ 的 Čech 神经在各 $T$ 处的实现等价于离散空间 $S(T)$。这种比较与限制自然相容。
 
-它的 $n$ 次项也可以直接写为由各 $(i_0,\ldots,i_n)$ 对应的纤维积所表出的预层之余并。这是因为限制到测试对象时，先选各分量的指标，再在相同的 $yU(T)$ 值上取纤维积。对神经的实现和各期项取到 $F$ 的映射空间，余极限变成极限，由空间值 Yoneda 得到上式。这样，一支生成覆盖族上的 Čech 下降正是它所生成的覆盖筛上的限制等价。一般由指定覆盖族检验所有覆盖筛的条件，使用所引的空间值层结果。 [《范畴论》第二十一章，第 21.2 节](https://github.com/glenzli/curio/blob/0decbf8/books/category-theory/21_higher_topos_theory.md) · [Lurie，《Higher Topos Theory》§6.2.2](https://people.math.harvard.edu/~lurie/papers/HTT.pdf#page=597)
+它的 $n$ 次项也可以直接写为由各 $(i_0,\ldots,i_n)$ 对应的纤维积所表出的预层之余并。这是因为限制到测试对象时，先选各分量的指标，再在相同的 $yU(T)$ 值上取纤维积。对神经的实现和各期项取到 $F$ 的映射空间，余极限变成极限，由空间值 Yoneda 得到上式。这样，一支生成覆盖族上的 Čech 下降正是它所生成的覆盖筛上的限制等价。一般由指定覆盖族检验所有覆盖筛的条件，使用所引的空间值层结果。 [《范畴论》第二十一章，第 21.2 节](https://github.com/glenzli/math-library/blob/0decbf8/books/category-theory/21_higher_topos_theory.md) · [Lurie，《Higher Topos Theory》§6.2.2](https://people.math.harvard.edu/~lurie/papers/HTT.pdf#page=597)
 
 第十二章已证明离散集合值时相容数据由等化子恢复。对群胚值的线丛，在第 13.3 节的具体计算中，两重交记录同构，三重交记录复合相等，局部态射也一并粘合。具有更高同伦的取值需要余单纯图形提供的各阶相容信息。
 
@@ -93,7 +93,7 @@ F(U)\longrightarrow
 \lim_{[n]\in\Delta}\prod_\alpha F(U_{n,\alpha}).
 $$
 
-这类空间值层也称超完备层。谱值时用谱的极限与乘积写同一个条件。《凝聚数学讲义》卷四的超完备凝聚谱使用这一下降条件。超完备化与倒置 $\infty$-连通态射的比较由《范畴论》第二十一章给出。 [《范畴论》第 21.2、21.5 节](https://github.com/glenzli/curio/blob/0decbf8/books/category-theory/21_higher_topos_theory.md) · [《凝聚数学讲义》卷四第八章](https://github.com/glenzli/curio/blob/0decbf8/books/condensed-mathematics/volume-4/08_catalogue_and_open_problems.md)
+这类空间值层也称超完备层。谱值时用谱的极限与乘积写同一个条件。《凝聚数学讲义》卷四的超完备凝聚谱使用这一下降条件。超完备化与倒置 $\infty$-连通态射的比较由《范畴论》第二十一章给出。 [《范畴论》第 21.2、21.5 节](https://github.com/glenzli/math-library/blob/0decbf8/books/category-theory/21_higher_topos_theory.md) · [《凝聚数学讲义》卷四第八章](https://github.com/glenzli/math-library/blob/0decbf8/books/condensed-mathematics/volume-4/08_catalogue_and_open_problems.md)
 
 **算例（给一对顶点增加一条边）。** 在紧 Hausdorff 站点中取有限离散空间 $V_0=\{a,b\}$，增广到单点。取 $V_1=V_0^2\amalg\{e\}$，其中 $e$ 是从 $a$ 到 $b$ 的第二条边，退化边为对角上的边。对 $n\ge2$，令 $V_n$ 的一个元素由 $n+1$ 个顶点和每对位置 $i<j$ 上一条指定的边组成。面映射删去相应顶点和边。对任一非降指标映射，按指标取回顶点与边，若两个指标重合就取该顶点的退化边。这与指标映射的复合相容，给出增广单纯对象。第一级到匹配对象的映射忘掉边而保留端点，满射且在 $(a,b)$ 上有两个原像。第二级的兼容边界已给出三个顶点与每对位置的边，高阶的每条边也都出现在某个面里。各面在交叠处一致，故这些数据唯一给出一张单形，证明第 $2$ 级起的匹配映射都是同构。于是 $yV_\bullet$ 是超覆盖，而 $V_0\to *$ 的 Čech 神经每对端点只有一条边。
 

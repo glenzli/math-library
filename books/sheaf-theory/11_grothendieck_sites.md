@@ -34,7 +34,7 @@
 
 在开集偏序范畴中，箭头是包含，拉回是开集之交，开覆盖满足恒等、拉回与复合要求。于是命题 11.4 恢复第一章。固定仿射概形后，也可只取其基本开集作为对象，覆盖为并等于被覆盖开集的基本开集族。基本开集在交下封闭，这时命题中的交叠仍是 $D(fg)$。第十章的 $\widetilde M$ 在该站点上的截面就是基本开集上的局部化模。
 
-紧 Hausdorff 空间的范畴中，可取有限联合满射为覆盖族。拉回是积中的闭子空间，因为目标的对角闭，故仍紧 Hausdorff。联合满射经拉回仍联合满射，有限族的复合也保持联合满射。这给出第三种站点。空覆盖只覆盖空空间。对单个连续满射 $T\to U$，匹配公式在纤维积 $T\times_U T$ 上比较两条限制。 [《凝聚数学讲义》卷一第一章](https://github.com/glenzli/curio/blob/0decbf8/books/condensed-mathematics/volume-1/01_sites_and_sheaves.md) · [随机鹦鹉《Prismatic / p-adic Hodge Theory》附录 G](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/prismatic-p-adic-hodge-theory/G_formal_schemes_sites_and_derived_global_sections.md)
+紧 Hausdorff 空间的范畴中，可取有限联合满射为覆盖族。拉回是积中的闭子空间，因为目标的对角闭，故仍紧 Hausdorff。联合满射经拉回仍联合满射，有限族的复合也保持联合满射。这给出第三种站点。空覆盖只覆盖空空间。对单个连续满射 $T\to U$，匹配公式在纤维积 $T\times_U T$ 上比较两条限制。 [《凝聚数学讲义》卷一第一章](https://github.com/glenzli/math-library/blob/0decbf8/books/condensed-mathematics/volume-1/01_sites_and_sheaves.md) · [随机鹦鹉《Prismatic / p-adic Hodge Theory》附录 G](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/prismatic-p-adic-hodge-theory/G_formal_schemes_sites_and_derived_global_sections.md)
 
 在代数几何中还可改变哪些箭头可用来覆盖。Nisnevich 覆盖使用平展箭头，并要求每个目标点有剩余域不变的一份提升。例如非平凡有限可分域扩张给出平展点覆盖，但在唯一点上没有剩余域不变的提升，故不能作为单箭头 Nisnevich 覆盖。此处取这个例子只是比较覆盖要求，平展态射和特征方块的进一步性质见所引材料。 [随机鹦鹉《Motivic Homotopy and Six Functors》附录 B，定义 B.4 与命题 B.7](https://github.com/glenzli/stochastic-parrot-lectures/blob/5db855746aa930cc445d0af84906a403d64dccff/books/motivic-homotopy-six-functors/B_grothendieck_topologies_nisnevich_squares_and_cd_structures.md)
 
@@ -50,7 +50,7 @@
 
 对任意层 $G$ 和态射 $F\to G$，将代表 $(S,\alpha)$ 送到 $G$ 中其像族的唯一粘合。共同细化上的相等保证良定义，拉回时粘合的唯一性保证它保持限制。它是沿 $\eta$ 的延拓。反过来，某个延拓在 $S$ 中每个箭头的限制都须等于原态射作用于 $\alpha(f)$，因而由 $G$ 的分离性唯一。迭代两次得到所述层化的泛性质。$\square$
 
-在开集站点，第三章已用芽空间构造层化。两种构造都带预层到层的同一泛性质，因而有保持单位的唯一互逆映射。本章的构造适用于一般站点，因为它只使用覆盖筛及其细化。 [《范畴论》第十四章的 plus 构造](https://github.com/glenzli/curio/blob/0decbf8/books/category-theory/14_sites_sheaves_and_topoi.md)
+在开集站点，第三章已用芽空间构造层化。两种构造都带预层到层的同一泛性质，因而有保持单位的唯一互逆映射。本章的构造适用于一般站点，因为它只使用覆盖筛及其细化。 [《范畴论》第十四章的 plus 构造](https://github.com/glenzli/math-library/blob/0decbf8/books/category-theory/14_sites_sheaves_and_topoi.md)
 
 **算例（两次 plus 各自改变什么）。** 设 $X$ 为拓扑空间，$A$ 是至少有两个元素的集合，$P$ 为每个开集都取 $A$、每个限制都为恒等的常值预层。若 $U\ne\varnothing$，任一覆盖筛都含某个非空开集的包含，也因此含 $\varnothing\to U$。一份匹配族在其中任意两个开集上的值都要限制到空开集，恒等限制使这些值相同。故 $P^+(U)=A$，而 $P^+(\varnothing)$ 为单点，因为空覆盖筛上的匹配族只有一份，它可用于比较其他代表。在两个相离的非空开集上，$P^+$ 可以各取不同的值，交叠取值在新产生的单点中自动一致；如果它们的并被覆盖，这两份值仍无法由该并上的一个共同值恢复。
 
