@@ -1,8 +1,12 @@
 # Math Library
 
-Math Library 收录我与 AI 共同编写、长期维护的数学教材，涵盖基础数学、现代数学专题
-及数学在科学和工程中的应用。选题、取舍、判断和最终修订由我负责。AI 参与资料查阅、
-推导、写作和校验。
+[English](README.en.md)
+
+Math Library 尝试将现有数学知识按学科与先修关系分类整理成册，逐步建成一座数学图书馆。
+书系从本科数学基础出发，延伸至研究生数学、现代研究专题及数学在科学和工程中的应用。
+
+书系参照 MSC 2020 数学主题分类检视学科覆盖，依据各分支的概念、定理和先修关系组织
+教材及阅读顺序。选题、取舍、判断和最终修订由我负责。AI 参与资料查阅、推导、写作和校验。
 
 每本教材独立维护正文、图版、习题与题解、参考资料和修订记录。重要结论给出明确的
 假设、证明、推导或外部输入来源。内容会随着理解加深和发现的问题持续修订。
@@ -11,10 +15,17 @@ Math Library 收录我与 AI 共同编写、长期维护的数学教材，涵盖
 
 ## 书架
 
-- [范畴论：从普通范畴到 ∞-范畴](books/category-theory/)
+完整书目见 [books/](books/)。书系的范围、分类与当前进展见[现代数学总纲](books/MODERN_MATHEMATICS_MASTER_PLAN.md)、
+[MSC 2020 一级覆盖](books/MSC2020_COVERAGE_MATRIX.md)、[二级覆盖](books/MSC2020_LEVEL2_COVERAGE.md)
+和[写作进度](books/MATHEMATICS_EXPANSION_PROGRESS.md)。以下列出部分主要教材。当前稿本以中文为主，
+已有英文版的教材附有对应入口。
+
+### 专题教材
+
+- [范畴论：从普通范畴到 ∞-范畴](books/category-theory/) · [英文版](books/category-theory/locales/en/)
   从 Yoneda 引理、极限和伴随讲到拟范畴，并设稳定同伦、几何和逻辑专题，附 907 道习题及题解。
 
-- [凝聚数学讲义](books/condensed-mathematics/) · [English](books/condensed-mathematics/locales/en/)
+- [凝聚数学讲义](books/condensed-mathematics/) · [英文版](books/condensed-mathematics/locales/en/)
   四卷中英双语教材，从凝聚集合、投射分解与 solid 张量讲到解析环、liquid 空间和复几何。
   附 175 道正文题、324 道编号附录题及题解。
 
@@ -22,7 +33,7 @@ Math Library 收录我与 AI 共同编写、长期维护的数学教材，涵盖
 
 ### 数学基础教材
 
-五本基础教材共 71 章，附 221 道习题及逐题解答。
+五本基础教材共 71 章，附 224 道习题及逐题解答。
 
 - [点集拓扑](books/point-set-topology/README.md)　从度量、开集和商空间到紧空间、profinite 重建、Stone 对偶与 Gleason 投射覆盖。
 - [抽象代数](books/abstract-algebra/README.md)　从群、环、域到 Galois 对应、模的张量与局部化、完备化和群表示。
@@ -34,7 +45,7 @@ Math Library 收录我与 AI 共同编写、长期维护的数学教材，涵盖
 
 ### 数学教材扩展（阶段稿）
 
-新增教材由本科起点逐步扩展至研究生基础与近年研究。当前可读章节和答案见各册目录。全书系 [总纲](books/MODERN_MATHEMATICS_MASTER_PLAN.md)、[学科覆盖记录](books/MSC2020_COVERAGE_MATRIX.md) 和[写作进度](books/MATHEMATICS_EXPANSION_PROGRESS.md)随正文更新。
+新增教材由本科起点逐步扩展至研究生基础与近年研究。当前可读章节和答案见各册目录。
 
 - [数学分析](books/mathematical-analysis/README.md)
 - [线性代数](books/linear-algebra/README.md)
@@ -85,14 +96,13 @@ Math Library 收录我与 AI 共同编写、长期维护的数学教材，涵盖
 - [地球系统的数学模型](books/mathematical-geophysical-models/README.md)
 - [数学教学、学习与证明](books/mathematics-teaching-and-proof/README.md)
 
-
 ## 阅读与修订
 
 从各书的 README 进入目录，或用各书的 `book.json` 在 Markdown Book 中阅读。参考资料、
 符号和审校记录随书维护。教材写作约束见
 [books/SKILL.md](books/SKILL.md)。
 
-使用 Python 3 和 Git，运行全部现有检查：
+使用 Python 3 和 Git 运行以下命令，执行仓库的检查。
 
 ```bash
 make check
@@ -103,5 +113,5 @@ make check
 本仓库采用 **[知识共享署名—非商业性使用—禁止演绎 4.0 国际许可协议
 （CC BY-NC-ND 4.0）](LICENSE)**。
 
-署名请使用：**glenzli，《相应书名》，Math Library**，并附本仓库或相应书籍的链接。
+请以 **glenzli，《相应书名》，Math Library** 署名，并附本仓库或相应书籍的链接。
 引用的外部资料及另有权利说明的素材遵循各自的许可。
