@@ -84,6 +84,16 @@
       "title": "第十七章　群上同调的转移与双陪集公式"
     },
     {
+      "id": "hypersurface-matrix-factorizations-and-periodicity",
+      "file": "18_hypersurface_matrix_factorizations_and_periodicity.md",
+      "title": "第十八章　把一个超曲面方程分成两张矩阵"
+    },
+    {
+      "id": "factorization-homotopy-and-stable-module-maps",
+      "file": "19_factorization_homotopy_and_stable_module_maps.md",
+      "title": "第十九章　矩阵分解的同伦忘掉哪些模映射"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md"
     }

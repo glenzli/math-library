@@ -21,10 +21,13 @@
 11. [闭流形上的紧预解算子与 Laplace 谱](11_compact_manifold_resolvent_and_laplace_spectrum.md)
 12. [闭流形的谱计数粗界与平方可积热核](12_counting_bounds_and_hilbert_schmidt_heat_kernels.md)
 
+13. [正时间的光滑热核：为什么能逐点看温度](13_smooth_heat_kernel_and_markov_semigroup.md)
+14. [Bochner 与 Li–Yau：沿时空路径比较温度](14_bochner_li_yau_and_heat_harnack.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第十一、十二章在一般闭流形上构造紧预解和完整弱本征系，给出谱计数的双边粗界、平方可积热核及热迹；后续再研究局部热核系数、带精确主系数的 Weyl 律与等谱问题。
+第十一、十二章在一般闭流形上构造紧预解和完整弱本征系，给出谱计数的双边粗界、平方可积热核及热迹；第十三、十四章构造光滑热核并证明非负 Ricci 下的 Li–Yau 与 Harnack 比较；后续再研究局部热核系数、带精确主系数的 Weyl 律与等谱问题。

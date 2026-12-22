@@ -718,3 +718,105 @@ $\sum_{h=1}^M(1-h/(M+1))^2=\sum_{j=1}^M j^2/(M+1)^2=M(2M+1)/(6(M+1))\sim M/3$；
 **练习 10.5 解答。** 当 $0<\alpha<1$ 时，$M+1\asymp n^\alpha$，(10.2) 给偏差平方 $O(n^{-2\alpha})$，(10.4) 给方差 $O(n^{\alpha-1})$。平衡指数 $-2\alpha=\alpha-1$ 得 $\alpha=1/3$，上界为 $O(n^{-2/3})$。但这是 $\sup_{\omega} \mathbb E|\widehat f_{n,M}(\omega)-f(\omega)|^2$ 的上界，不能把期望和上确界交换。比如非负随机量 $Y_j=\mathbf1_{\{U=j\}}$，其中 $U$ 在 $1,\ldots,n$ 上均匀，则 $\sup_j \mathbb E Y_j=1/n$，却有 $\mathbb E\sup_j Y_j=1$。谱估计若要改成后者，需另行控制不同频率上的共同波动。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** $D_3=0^2+1^2+3^2=10$，$\sum_{k=1}^3Y_kY_{k-1}=0+3+6=9$，故 $\widehat\rho_3=9/10$。增量为 $1,2,-1$；端点平方差为 $4$，增量平方和为 $6$，所以恒等式右侧为 $(4-6)/2=-1$。这也等于 $(9/10-1)\cdot10$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** $\mathbb EY_{k-1}^2=(k-1)\sigma^2$，故分母标准化后的期望为
+$\sum_{k=1}^n(k-1)/n^2=(n-1)/(2n)$。终值是 $n$ 个独立正态变量之和，$Y_n/(\sigma\sqrt n)$ 精确服从 $N(0,1)$。分母的极限 $I=\int_0^1 B(s)^2ds$ 确有期望 $1/2$，但它不是常数：高斯四阶矩给 $\operatorname{Cov}(B(s)^2,B(t)^2)=2\min(s,t)^2$，于是
+$$
+\operatorname{Var}(I)=4\int_0^1\int_0^t s^2\,ds\,dt=\tfrac13 .
+$$
+分子与分母来自同一条布朗路径；求联合极限后才能相除，不能把随机分母替成均值。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 分母严格正，符号仅取决于 $B(1)^2-1$。设 $Z\sim N(0,1)$，正概率为
+$\Pr(|Z|>1)=2[1-\Phi(1)]\approx0.3173$，取零的概率为零。标准正态大于零的概率是 $1/2$，故两者不可能同分布。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 乘 $a$ 后斜率的分子和分母同乘 $a^2$，$\widehat\rho_n$ 不变。每个残差乘 $a$，因而 $\widehat\sigma_n$ 乘 $|a|$；$\sqrt{D_n}$ 也乘 $|a|$，所以 $T_n$ 不变。加入截距则先把回归两列各自减掉样本均值，拟合的向量空间变了；这不是给整个样本换一种计量单位。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 写 $Y_k=\mu k+S_k$，$S_k=\sum_{j=1}^k\varepsilon_j$。强大数律给 $S_k/k\to0$ 几乎必然。对这样的路径，给定 $\eta>0$，足够大的 $k$ 有 $|S_k|\le\eta k$；有限初始项再除以 $n$ 可忽略，故 $\max_{k\le n}|S_k|/n\to0$。所以 $Y_n^2/n^2\to\mu^2$，而
+$$
+\frac{D_n}{n^3}=\frac1n\sum_{k=1}^n\left(\mu\frac{k-1}n+\frac{S_{k-1}}n\right)^2\to\frac{\mu^2}3 .
+$$
+另由强大数律，$n^{-1}\sum_k(\mu+\varepsilon_k)^2\to\mu^2+\sigma^2$，故增量平方和除以 $n^2$ 后趋零。端点恒等式给 $n(\widehat\rho_n-1)\to (\mu^2/2)/(\mu^2/3)=3/2$，上述收敛都几乎必然。漂移改变了整条路径的尺度，不是定理 11.1 的零漂移模型。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** 若 $c\ne0$，在三角形 $0\le r\le s\le t$ 上交换积分，得
+$$
+\int_0^t J_c(s)\,ds
+=\int_0^t B(r)\left[1+c\int_r^t e^{c(s-r)}ds\right]dr
+=\int_0^t e^{c(t-r)} B(r)\,dr .
+$$
+所以 $B(t)+c\int_0^tJ_c(s)ds$ 正是原定义的 $J_c(t)$。$c=0$ 时两边都只留下 $B(t)$，与第十一章的单位根路径相同。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 令 $c=-1$，协方差为
+$$
+\operatorname{Cov}(J_{-1}(s),J_{-1}(t))
+=e^{-(t-s)}\int_0^s e^{-2(s-r)}dr
+=\frac{e^{-(t-s)}}2(1-e^{-2s}),\qquad s\le t.
+$$
+令 $s=t$ 得方差 $(1-e^{-2t})/2$。初值固定为零，早期方差尚未达到 $1/2$；平稳模型需要相应的随机初值，而不是这条从零开始的路径。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 在同一创新下，两个归一化过程相差 $x(1+c/n)^{\lfloor nt\rfloor}$。当 $n$ 足够大底数为正，利用 $n\log(1+c/n)\to c$ 与 $|\lfloor nt\rfloor/n-t|\le1/n$ 可知这一差值一致趋于 $xe^{ct}$，所以新路径为 $J_c^x(t)=J_c(t)+xe^{ct}$。新归一化路径仍一致有界，故原证明的增量平方控制不变。端点恒等式中必须保留初值平方：
+$$
+n(\widehat\rho_n-1)\Rightarrow
+\frac{J_c^x(1)^2-x^2-1}{2\int_0^1[J_c^x(s)]^2ds}.
+$$
+若 $x\ne0$，连续路径在零点处非零保证分母正；若 $x=0$，直接用定理 12.2。实际初值若为固定常数 $y$，只需以 $y/(\sigma\sqrt n)$ 替换 $x$；因 $\sup_{k\le n}|1+c/n|^k$ 一致有界，归一化初值的影响消失。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** 用 $\rho_n=1+c/n$ 得恒等式
+$n(\widehat\rho_n-\rho_n)=n(\widehat\rho_n-1)-c$，故其极限为
+$$
+\frac{J_c(1)^2-1}{2I_c}-c .
+$$
+当 $c=0$ 时 $J_0=B$，退回定理 11.1。同一个 $c$ 下，两种中心的确只差常数；但不同 $c$ 改变了整个 $J_c$ 的协方差，因此这里不是拿同一个参考随机变量再平移。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 展开递推并利用创新独立得
+$\operatorname{Var}(Y_{n,n})/(\sigma^2n)=n^{-1}\sum_{j=0}^{n-1}\rho_n^{2j}$。固定系数 $0.8$ 时，该分子级数不超过 $1/(1-0.8^2)$，故极限为零。局部系数为 $1-1/n$ 时，几何和化为
+$$
+\frac{1-(1-1/n)^{2n}}{n[1-(1-1/n)^2]}
+\longrightarrow\frac{1-e^{-2}}2 .
+$$
+它与练习 12.2 在 $t=1$ 的值一致；一条链的终点波动在 $\sqrt n$ 尺度上消失，而另一条不消失。
+
+</div>

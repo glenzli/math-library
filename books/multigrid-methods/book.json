@@ -49,6 +49,16 @@
       "title": "第七章　粗格跟着边权变，收缩常数能否不变"
     },
     {
+      "id": "harmonic-elimination-on-grounded-graphs",
+      "title": "第八章　拿掉一批网格点后，原来不相邻的点怎样连起来",
+      "file": "08_harmonic_elimination_on_grounded_graphs.md"
+    },
+    {
+      "id": "schur-preconditioning-and-coarse-edge-certificates",
+      "title": "第九章　粗矩阵省掉一些边，怎样知道收敛不会变慢太多",
+      "file": "09_schur_preconditioning_and_coarse_edge_certificates.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

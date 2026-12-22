@@ -49,6 +49,16 @@
       "title": "第七章　微分方程能在哪些方向排除奇性"
     },
     {
+      "id": "pseudodifferential-symbols-and-pseudolocality",
+      "title": "第八章　算子可以看得很远，奇性为什么仍留在原处",
+      "file": "08_pseudodifferential_symbols_and_pseudolocality.md"
+    },
+    {
+      "id": "wavefront-pullback-and-transport-propagation",
+      "title": "第九章　一个断面随流移动时，原来的奇性朝哪里去",
+      "file": "09_wavefront_pullback_and_transport_propagation.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

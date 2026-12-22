@@ -54,6 +54,16 @@
       "title": "第八章　难以被完整看到的故障，怎样补回分量"
     },
     {
+      "id": "competing-risk-product-limit",
+      "file": "09_competing_risk_product_limit.md",
+      "title": "第九章　只跟踪到一半，也能估计各类故障发生了多少"
+    },
+    {
+      "id": "competing-risk-joint-covariance",
+      "file": "10_competing_risk_joint_covariance.md",
+      "title": "第十章　同一风险集分给不同出口，误差也会彼此牵连"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

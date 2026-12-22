@@ -74,6 +74,16 @@
       "title": "第十二章　图的 Hopf 代数与着色对称函数"
     },
     {
+      "id": "convolution-logarithm-and-eulerian-projection",
+      "file": "13_convolution_logarithm_and_eulerian_projection.md",
+      "title": "第十三章　卷积对数为什么能抽出本原元"
+    },
+    {
+      "id": "graded-cartier-milnor-moore-and-primitive-dimensions",
+      "file": "14_graded_cartier_milnor_moore_and_primitive_dimensions.md",
+      "title": "第十四章　连通余交换 Hopf 代数怎样由本原元决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

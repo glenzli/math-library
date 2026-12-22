@@ -54,6 +54,16 @@
       "title": "第八章　把带噪读数重建为合法的 Stokes 向量"
     },
     {
+      "id": "su2-sphere-rotations-and-synthesis",
+      "file": "09_su2_sphere_rotations_and_synthesis.md",
+      "title": "第九章　偏振球转一整圈，振幅为什么可能变号"
+    },
+    {
+      "id": "pancharatnam-geometric-phase",
+      "file": "10_pancharatnam_geometric_phase.md",
+      "title": "第十章　偏振回到了原点，干涉条纹为什么没有回去"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

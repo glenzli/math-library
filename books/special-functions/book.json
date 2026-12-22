@@ -59,6 +59,16 @@
       "title": "第九章　径向 Green 算子与 Fourier–Bessel 展开"
     },
     {
+      "id": "gauss-hypergeometric-series-and-equation",
+      "file": "10_gauss_hypergeometric_series_and_equation.md",
+      "title": "第十章　从相邻系数的比值认出超几何函数"
+    },
+    {
+      "id": "euler-integral-and-gauss-boundary-values",
+      "file": "11_euler_integral_and_gauss_boundary_values.md",
+      "title": "第十一章　用 Beta 积分判断超几何函数在端点的去向"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

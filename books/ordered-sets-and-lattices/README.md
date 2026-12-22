@@ -22,6 +22,8 @@
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
+14. [Scott 连续函数的空间也能逐步逼近吗](14_scott_function_spaces_and_compact_steps.md)
+15. [最小不动点怎样随参数和有限规则变化](15_scott_least_fixed_points_and_finite_rules.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -30,3 +32,5 @@
 与点集拓扑的 Boolean 代数、数学逻辑的关系以及范畴论中的偏序范畴并读。
 
 第十章的 Boolean 特例可与《点集拓扑》第十三章的 Stone 对偶并读。第十二章把任意并的分配律与 Heyting 蕴含相连，第十三章从保交闭包恢复框架上的商，并用正则开集展示双重伪补的 Boolean 化。
+
+第十四章在 Scott 函数空间里证明求值、柯里化与紧阶梯逼近；第十五章用有向迭代、参数连续性和有限前提解释最小不动点。

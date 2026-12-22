@@ -15,6 +15,8 @@
 7. [有界整数模型的分支与取整割](07_bounded_integer_models_branching_and_cuts.md)
 8. [从局部方案生成列](08_dantzig_wolfe_and_column_generation.md)
 9. [局部响应怎样生成两类约束](09_benders_feasibility_and_optimality_cuts.md)
+10. [把共享约束定价，得到的是哪一个上界](10_lagrangian_relaxation_and_convexified_menus.md)
+11. [调价格时，怎样恢复原问题的方案](11_dual_prices_and_averaged_primal_recovery.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -24,4 +26,4 @@
 
 第六章在第三章强对偶的基础上分析值函数与价格切换，第七章处理有界整数模型的分支定界及取整割。后续可并读《网络流优化》，再考察排队与随机决策、多目标优化。
 
-第八章用资源价格生成块线性规划的候选列，第九章分别用可行性与成本证据生成主问题的约束行。
+第八章用资源价格生成块线性规划的候选列，第九章分别用可行性与成本证据生成主问题的约束行。第十章证明耦合资源的拉格朗日价格精确界定哪一个凸化问题；第十一章从超额量更新价格，并用平均与可行混合恢复凸化原问题的近似方案。

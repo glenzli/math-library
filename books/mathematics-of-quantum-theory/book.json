@@ -49,6 +49,16 @@
       "title": "第七章　对单独系统是正的，和别的系统放在一起还会是正的吗"
     },
     {
+      "id": "minimal-stinespring-dilation-and-complements",
+      "title": "第八章　实现同一个通道，最少需要多大的环境",
+      "file": "08_minimal_stinespring_dilation_and_complements.md"
+    },
+    {
+      "id": "finite-quantum-semigroups-and-lindblad-generators",
+      "title": "第九章　一步很短的量子演化，怎样保证长时间仍是通道",
+      "file": "09_finite_quantum_semigroups_and_lindblad_generators.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

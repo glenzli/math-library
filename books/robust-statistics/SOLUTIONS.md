@@ -708,3 +708,87 @@ $$
 **练习 10.5 解答。** 取 $h=9$，(10.3) 得 $\min(1,9)=1$；这是普通最小二乘。取 $h=5$，得 $\min(5,5)=5$。后者允许四条极端替换而仍有界，但这个结果只比较最坏情况下的参数界，不给某个具体噪声分布下的方差或偏差。即使数据完全干净，截尾也会减小直接参与拟合的样本信息，因此不能由更高崩溃数推出有限样本均方误差总更小。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 令 $I_k$ 为各块的坏组指标，$p_k=\Pr(I_k=1)$，$B=\sum_kI_k$。独立性只用在
+$$
+\mathbb E2^B=\mathbb E\prod_k2^{I_k}=\prod_k(1+p_k)
+\le(1+1/16)^K\le e^{K/16}.
+$$
+由 $B>K/4$ 蕴含 $2^B>2^{K/4}$，得 $\Pr(B>K/4)\le e^{K/16}2^{-K/4}=e^{-c_0K}$。替换之后各组可以相关，这一步只应对替换之前的干净指示使用。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** $b=120/15=8$，$m=1\le15/8$，故估计误差半径 $4\sigma/\sqrt8=\sqrt2\,\sigma$，失败概率至多 $e^{-15c_0}\approx0.190$。改成 $m=2$ 有 $2>15/8$，不能原样引用定理的保证；可改用至少 $16$ 组，再按新组大小计算半径。这不表示 $K=15$ 一定失效，只是该定理的统一结论不覆盖它。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 九个数的和原为 $3$，替换把和加大 $998$，平均相应从 $3/9$ 变成 $1001/9$。第五个顺序统计量仍是 $0$，中位数不变。若改把一个值为 $0$ 的组均值替换成 $1000$，则剩下的两个负数和两个零只占前四位，第五个变成 $1$。中位数对大幅替换的作用是限制它能离开多少，而不保证所有替换下完全不变。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 由上取整与 $\max\{1,x,y\}\le1+x+y$，有
+$K\le 2+8m+c_0^{-1}\log(1/\delta)$。由于 $\log(2/\delta)\ge\log2$，
+$$
+4\sigma\sqrt{2K/n}\le 4\sqrt2\,\sigma
+\left[\sqrt{8m/n}+\sqrt{(2/\log2+c_0^{-1})\log(2/\delta)/n}\right].
+$$
+取一常数盖住两前系数即可。若 $K>n$，每组连一个独立观测都分不到，$\lfloor n/K\rfloor=0$，不能定义所用的组均值；那时这个按置信度和污染上限选组的保证不适用。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 设两干净均值为 $\mu_0=0,\mu_1=\sigma\sqrt p$，距离为 $\Delta$。对任一输出 $z$，由三角不等式，至少有一个 $|z-\mu_j|\ge\Delta/2$。两个实验中的观察分布相同，因而可对估计输出的共同概率律取期望：两个误差事件的概率之和至少为 $1$，所以至少一个事件的概率不小于 $1/2$。这是一个发生概率的下界；期望误差大本身还可能只来自极少数特别大的误差，不能单独推出这条结论。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** 令 $s^2=u^{\mathsf T}\Sigma u$。若 $s^2>0$，$u^{\mathsf T}X$ 服从 $N(0,s^2)$，所以四阶矩是 $3s^4$，满足 $\kappa=3$。若 $s^2=0$，平方投影以概率一为零，故每个干净组的均值都是零，四阶矩也是零。相对四阶条件写成乘积不等式，并未把方差平方拿来作分母；零方向也自然包含在内。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 取 $A=I_2$、$B=\begin{pmatrix}1&1/2\\1/2&1\end{pmatrix}$。$B$ 的特征值是 $1/2,3/2$，故它正定；两矩阵在 $e_1,e_2$ 上的二次型都是 $1$。而 $u=(1,1)^{\mathsf T}/\sqrt2$ 上，$u^{\mathsf T}Bu=3/2$，$u^{\mathsf T}Au=1$。$B-A$ 的特征值为 $-1/2,1/2$，所以矩阵差的算子范数恰为 $1/2$。坐标方差没有读出非对角的相关信息。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 假设给出 $D(\Sigma)\le r$。因为真实 $\Sigma$ 是半正定的，优化问题的下确界不超过 $D(\Sigma)$，所以 $D(A)\le r+\zeta$。于是对每个网点
+$$
+|u^{\mathsf T}(A-\Sigma)u|
+\le |u^{\mathsf T}Au-z_u|+|z_u-u^{\mathsf T}\Sigma u|
+\le 2r+\zeta .
+$$
+$A-\Sigma$ 是对称矩阵，套球面网不等式乘 $2$ 就得到 $4r+2\zeta$。半正定性只在「真实矩阵可参加拟合比较」这一步用到；并不是在说矩阵差也半正定。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** 任一单位向量有
+$u^{\mathsf T}\widehat\Sigma u\ge u^{\mathsf T}\Sigma u-\|\widehat\Sigma-\Sigma\|_{\rm op}\ge2-1/2=3/2$，
+故估计矩阵可逆。逆矩阵之差等于 $\widehat\Sigma^{-1}(\Sigma-\widehat\Sigma)\Sigma^{-1}$，范数至多 $(2/3)(1/2)(1/2)=1/6$。仅有半正定不排除零方向，例如 $\operatorname{diag}(1,0)$，故不能推出存在逆。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 设 $a=u^{\mathsf T}(X-\mu)$，$b=u^{\mathsf T}(\mu-\widehat\mu)$。条件在第一份样本下，$b$ 固定，$a$ 仍为原来的零均值投影，故二阶矩为 $u^{\mathsf T}\Sigma u+b^2$。由 $|a+b|^4\le8(|a|^4+|b|^4)$，四阶矩至多
+$8[\kappa(u^{\mathsf T}\Sigma u)^2+b^4]$。若对手在看过第二份后修改第一份，使 $\widehat\mu$ 取决于第二份，条件在修改后的第一份就未必保持 $a$ 的原分布。例如一维 $X$ 是等概率的 $-1,1$，若第一份只有一个读数并被改成恰好等于第二份首个 $X$，此时中心化的第二份首项恒为零，而独立推导却会给二阶矩 $1+\widehat\mu^2=2$。两份干净资料的独立性不能直接移到被跨份改写的资料上。
+
+</div>

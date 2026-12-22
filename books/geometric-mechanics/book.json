@@ -59,6 +59,16 @@
       "title": "第九章　选一套会动的坐标，让运动本身停下来"
     },
     {
+      "id": "routh-reduction-of-a-cyclic-coordinate",
+      "file": "10_routh_reduction_of_a_cyclic_coordinate.md",
+      "title": "第十章　固定一个动量之后，怎样正确消去速度"
+    },
+    {
+      "id": "circle-reduction-and-curvature",
+      "file": "11_circle_reduction_and_curvature.md",
+      "title": "第十一章　转角只能在局部读出时，什么还能化为全局方程"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

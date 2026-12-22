@@ -59,6 +59,16 @@
       "title": "第九章　让点沿曲线移动：零循环与范数推前"
     },
     {
+      "id": "zero-cycle-localization-and-closed-point-degrees",
+      "file": "10_zero_cycle_localization_and_closed_point_degrees.md",
+      "title": "第十章　删去边界以后，零循环还记得多少次数"
+    },
+    {
+      "id": "blowing-up-a-plane-point-and-its-intersections",
+      "file": "11_blowing_up_a_plane_point_and_its_intersections.md",
+      "title": "第十一章　吹起平面的一点，为什么多出一个负的自交数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

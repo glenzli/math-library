@@ -14,6 +14,8 @@
 6. [单次都不退偏，平均以后为什么会退偏](06_incoherent_mixtures_and_depolarization.md)
 7. [检偏方向怎样决定 Stokes 重建的稳定性](07_stokes_measurement_frames_and_conditioning.md)
 8. [把带噪读数重建为合法的 Stokes 向量](08_stokes_cone_constrained_least_squares.md)
+9. [偏振球转一整圈，振幅为什么可能变号](09_su2_sphere_rotations_and_synthesis.md)
+10. [偏振回到了原点，干涉条纹为什么没有回去](10_pancharatnam_geometric_phase.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第七章从理想投影读数推导 Stokes 测量矩阵、噪声与条件数；第八章用数据给出的度量约束重建到物理锥。仪器误差和非等方差噪声须另选观测模型。
+第七章从理想投影读数推导 Stokes 测量矩阵、噪声与条件数；第八章用数据给出的度量约束重建到物理锥。仪器误差和非等方差噪声须另选观测模型。第九章从无损 Jones 矩阵导出偏振球双覆盖与波片合成；第十章用三态重叠和连续路径解释有向干涉相位。

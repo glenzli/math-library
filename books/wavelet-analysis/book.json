@@ -54,6 +54,16 @@
       "title": "第八章　由四抽头尺度函数得到连续小波基"
     },
     {
+      "id": "haar-jumps-and-shifted-grids",
+      "file": "09_haar_jumps_and_shifted_grids.md",
+      "title": "第九章　一个跳变正好落在格线上，小波还能看见吗"
+    },
+    {
+      "id": "haar-fractional-sobolev-norms",
+      "file": "10_haar_fractional_sobolev_norms.md",
+      "title": "第十章　逐层细节能量，怎样量出半阶以下的光滑"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

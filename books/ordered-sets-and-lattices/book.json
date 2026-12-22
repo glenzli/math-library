@@ -79,6 +79,16 @@
       "title": "第十三章　框架上的核与正则开集"
     },
     {
+      "id": "scott-function-spaces-and-compact-steps",
+      "file": "14_scott_function_spaces_and_compact_steps.md",
+      "title": "第十四章　Scott 连续函数的空间也能逐步逼近吗"
+    },
+    {
+      "id": "scott-least-fixed-points-and-finite-rules",
+      "file": "15_scott_least_fixed_points_and_finite_rules.md",
+      "title": "第十五章　最小不动点怎样随参数和有限规则变化"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

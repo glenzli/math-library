@@ -481,3 +481,91 @@ $$
 直接求两次时间导数和空间 Laplace 算子，得到原场各乘 $-(ck)^2$ 与 $-k^2$（零场也满足），所以各自满足所给波动方程，初值和初速度也正确。电场只有第二分量而且与 $x_2$ 无关，故两场散度均为零。但若它们满足 Maxwell，在 $t=0$ 必有 $\partial_t\mathbf E(0)=c^2\nabla\times\mathbf B(0)=0$，与题设的非零函数矛盾。零散度并不能代替两条旋度方程对初速度的约束。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 常系数下，Gauss 约束 $\rho=\nabla\cdot(\varepsilon E)$ 由命题 8.1 保留，所以 $\nabla\cdot(\sigma E)=(\sigma/\varepsilon)\rho$。由连续方程，$\partial_t\rho=-(\sigma/\varepsilon)\rho$，从而 $\rho(t,x)=e^{-\sigma t/\varepsilon}\rho(0,x)$。周期空间中散度的积分为零，故满足该约束的 $\rho$ 必须均值为零。非零常数电荷背景不能出自这样的周期位移场。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 均匀场的旋度是零，(8.1) 退化为 $\varepsilon\dot E=-\sigma E$、$\mu\dot H=0$。解为 $E(t)=E_0e^{-\sigma t/\varepsilon}$、$H(t)=H_0$。单位体积场能
+$$
+e(t)=\tfrac12\varepsilon|E_0|^2e^{-2\sigma t/\varepsilon}+\tfrac12\mu|H_0|^2
+$$
+趋于 $\mu|H_0|^2/2$。其时间导数是 $-\sigma|E_0|^2e^{-2\sigma t/\varepsilon}=-\sigma|E(t)|^2$，而空间均匀的能流无散度，所以恰满足 (8.3)。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 特征多项式 $\lambda^2+5\lambda+4=(\lambda+1)(\lambda+4)$。写 $u(t)=A e^{-t}+B e^{-4t}$，初值给 $A+B=1$、$-A-4B=0$，故
+$$
+u(t)=\tfrac43e^{-t}-\tfrac13e^{-4t}.
+$$
+慢衰减分支的系数不为零，长期幅度以速率一衰减。若改用恰好落在另一个特征方向的初值，则只有速率四，说明应区分可出现的模态与某个给定初态实际留下的模态。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 第一重不等式 $|E\times H|\le|E||H|$ 在两者正交时取等（零场分量也不破坏该等式）；第二重由 $(\sqrt\varepsilon|E|-\sqrt\mu|H|)^2\ge0$，等号要求两个加权幅度相等。故完整等号是两场都零，或者两场非零、互相正交且 $\sqrt\varepsilon|E|=\sqrt\mu|H|$。自由横波若向单位方向 $n$ 传播，则 Faraday 方程给 $H=\sqrt{\varepsilon/\mu}\,n\times E$，并且 $n\cdot E=0$。于是 $S=\sqrt{\varepsilon/\mu}|E|^2n$，$e=\varepsilon|E|^2$，因此 $S=ce\,n$，其中 $c=1/\sqrt{\varepsilon\mu}$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 若目标点 $x_0$ 满足 $|x_0|>R+c_*t$，取 $0<\delta<|x_0|-R-c_*t$。考虑以 $x_0$ 为球心、时刻 $s$ 的半径为 $\delta+c_*(t-s)$ 的球。所有这些球离开初始及源支撑，所以圆锥底部场能为零且内部 $J=0$。缩球能量估计给末时球 $B_\delta(x_0)$ 上能量仍为零。由于正材料系数和场的连续性，两场都在此球为零，特别地目标点为零。这就得出所述支撑界。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 由于 $\sigma_*>0,\omega>0$，选取的 $\theta$ 确在 $(0,\pi/2)$。它使 $L^2$ 项的下界系数等于
+$$
+\omega\sigma_*\sin\theta-\omega^2\varepsilon_{\max}\cos\theta
+=\omega^2\varepsilon_{\max}\cos\theta.
+$$
+旋度项的下界则为 $\mu_{\max}^{-1}\cos\theta$，所以一个强制常数是 $\cos\theta\min\{\mu_{\max}^{-1},\omega^2\varepsilon_{\max}\}>0$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 波数 $k=2e_3$，而 $J$ 为横向，且 $|k|^2-\omega^2=0$。由 (9.4) 得 $-2i\sigma E=2iJ$，故 $E=-(J_0/\sigma)e_1e^{2ix_3}$。再由 $H=(i\omega)^{-1}\nabla\times E=(k/\omega)\times E$，得到 $H=-(J_0/\sigma)e_2e^{2ix_3}$。如果 $J_0\ne0$，两个响应的幅度都正比于 $\sigma^{-1}$；这个结论是在驱动频率恰固定于无损频率时得出的。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 取
+$$
+E=-\frac{\nabla f}{\sigma-i\omega\varepsilon},\qquad H=0,\qquad
+\rho=-\frac{\varepsilon\Delta f}{\sigma-i\omega\varepsilon}.
+$$
+该电场无旋度，且第一条同频方程恰由 $(\sigma-i\omega\varepsilon)E=-J$ 成立。电荷连续方程左边为
+$$
+-i\omega\rho+\nabla\cdot(\sigma E+J)
+=\frac{i\omega\varepsilon\Delta f}{\sigma-i\omega\varepsilon}
++\left(1-\frac{\sigma}{\sigma-i\omega\varepsilon}\right)\Delta f=0 .
+$$
+若 $\sigma>0$，定理 9.1 还说明这是唯一响应。若无损且频率是横向共振频率，这个纵向特解可以再加自由横波。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 取 $E=e_2e^{ix_1}$、$H=e_3e^{ix_1}$。两场旋度分别为 $iH,-iE$，因此满足 $\omega=1$ 的零源方程。现在改取 $J=e_2e^{ix_1}$。若有弱解，可在变分式中用 $F=e_2e^{ix_1}$ 测试，等价于取同一波数的横向分量。其系数为 $1^2-1^2=0$，右侧却有非零的 $i$ 倍对应振幅，矛盾。存在自由模态并不代表可以在任意驱动下取得同频解。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 全周期平均时，周期空间中能流的散度积分为零，时间周期首尾能量相同，故平均导电功率等于外加电流给场的平均输入。对复振幅，$|\operatorname{Re}(E e^{-i\omega t})|^2$ 的周期平均为 $|E|^2/2$，而电流与电场点乘的平均为 $\operatorname{Re}(J\cdot\overline E)/2$，于是得到 (9.3)。在练习 9.2 中，每单位体积的损失为 $\sigma|J_0/\sigma|^2/2=|J_0|^2/(2\sigma)$，输入为 $-\operatorname{Re}(J\cdot\overline E)/2=|J_0|^2/(2\sigma)$，二者确实相同。
+
+</div>

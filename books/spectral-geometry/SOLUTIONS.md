@@ -853,3 +853,99 @@ $$
 因 $G$ 单调不增，这个和被 $\int_h^\infty G(s)\,\mathrm ds$ 与 $\int_0^\infty G(s)\,\mathrm ds$ 夹住，故趋于后者。以 $r=s^{2/d}$ 换元，所得积分为 $\frac d2\Gamma(d/2)=\Gamma(1+d/2)$。第二张的极限是 $2^{-d/2}\Gamma(1+d/2)$。同样的幂次并不能区分这两个常数；弄清真正 Weyl 主系数必须保留尖锐的局部几何信息，而不能只用带未知上下常数的 (12.1)。
 
 </div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 在每个 $e_j$ 上，算子乘以 $(1+\lambda_j)^r e^{-t\lambda_j}$。Parseval 给范数上界为这些数的上确界，单取相应的单位本征函数给反向，故这就是精确谱表达。若放宽 $\lambda\ge0$，对数的导数是 $r/(1+\lambda)-t$，严格递减。$t\ge r$ 时最大在 $\lambda=0$，界为 $1$；$0<t<r$ 时最大在 $\lambda=r/t-1$，界为 $(r/t)^r e^{t-r}$。当 $t\ge r$，常数本征函数取得 $1$；其余情形连续最大点不必出现在真谱表上，因此不能把这个显式上界一律写成原算子的精确值。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 等距变换保持体积及梯度内积，故在弱形式中保持 Laplace 算子，作用 $f\mapsto f\circ\Phi$ 与 $H_t$ 交换。对任一连续 $f$ 使用核表示并以 $\Phi$ 换元，得到 $k(t,\Phi x,\Phi y)$ 和 $k(t,x,y)$ 给同一个算子；二者都是连续函数，由唯一性便处处相等。若等距群在 $M$ 上传递，则对角读数为某常数。对角积分是 $Z_g(t)$，故常数恰为 $Z_g(t)/\operatorname{vol}(M)$。平直环面的平移群传递，其 Fourier 热核的对角项确实与位置无关，每项为体积倒数乘相应热乘子，与这个一般论证一致。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 写 $a_j=\langle f,e_j\rangle$，差商的第 $j$ 项为 $a_j(e^{-t\lambda_j}-1)e_j/t$。每个固定乘子趋于 $-\lambda_j$；且对 $t>0$，由 $0\le1-e^{-s}\le s$ 得其绝对值不超过 $\lambda_j$。光滑初值的系数满足命题 13.3 中的任意幂次衰减，再用 (13.2) 及多项式谱可和性，得到 $\sum_j|a_j|\lambda_j\|e_j\|_{C^k}<\infty$。可在 $C^k$ 中逐项取极限，得到 $\sum_j-\lambda_j a_j e_j$。其 $L^2$ 读数正是 $\Delta_g f$，连续代表又唯一，所以极限就是所宣称的函数。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** $L^2(M)$ 是各分支的正交直和，能量型与弱 Laplace 算子分块，所以可取每个本征函数只支撑于一个分支的正交基。若 $x,y$ 不同分支，则 (13.3) 每一项都为零。零本征函数可取 $e_{0,\ell}=\mathbf1_{M_\ell}/\sqrt{\operatorname{vol}(M_\ell)}$。故零模核在同一分支上为 $1/\operatorname{vol}(M_\ell)$，不同分支之间为零。设 $\lambda_*>0$ 是所有分支的最小正本征值。正模态余项对 $t\ge1$ 的一致范数至多
+$$
+e^{-(t-1)\lambda_*}\sum_{\lambda_j>0} e^{-\lambda_j}\|e_j\|_\infty^2.
+$$
+这个和由 (13.2) 和热迹有界，因此给一致指数衰减与所需极限。总体积倒数只适用于连通的情形。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 固定 $t,x$，$k(t,x,y)\mathrm dV_g(y)$ 是一个概率测度。对常数 $1$ 与 $f$ 用 Cauchy–Schwarz，即 $(\int f\,k)^2\le\int f^2k$。$H_t$ 保持常数，且 $f-\bar f$ 与零模态正交。对展开 $f-\bar f=\sum_{j\ge1}b_j e_j$，Parseval 给
+$$
+\|H_tf-\bar f\|_2^2=\sum_{j\ge1}e^{-2t\lambda_j}|b_j|^2
+\le e^{-2t\lambda_1}\sum_{j\ge1}|b_j|^2 .
+$$
+当 $t>0$，后一个不等式等号当且仅当 $f-\bar f$ 属于 $\lambda_1$ 本征空间（包括零）。前一个点态不等式的等号条件是 $f$ 在给定核概率测度下几乎处处常值，和谱隙等号不是同一件事。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 在欧氏高斯读数下，(14.4) 两边取对数、约掉 $d/2$ 倍的 $\log(t/s)$ 后，左边减右边是
+$$
+-\frac{|x|^2}{4s}+\frac{|y|^2}{4t}-\frac{|y-x|^2}{4(t-s)}
+=-\frac{|t x-s y|^2}{4st(t-s)}.
+$$
+分母正，故此数非正，得到 Harnack 比较。等号恰在 $t x=s y$，即 $x/s=y/t$ 时成立。这个等号对应连接两点的匀速线同时满足完成平方要求的速度 $\dot\gamma=\gamma(\tau)/\tau$。若初始高斯不是以原点为中心，只需将 $x,y$ 同时平移到该中心的相对坐标。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** $u$ 满足 $u_t=u_{\theta\theta}$，且 $u\ge1-a>0$。在 $\theta=0,\pi$，空间一阶导数为零，而 $u_t=-a e^{-t}\cos\theta$。因此两点的读数依次为
+$$
+\frac{a e^{-t}}{1+a e^{-t}},\qquad -\frac{a e^{-t}}{1-a e^{-t}} .
+$$
+第二个为负，当然不超过 $1/(2t)$。第一个乘以 $t$ 后至多 $a t e^{-t}\le a/e<1/2$；最后用 $t e^{-t}$ 在 $t=1$ 处最大。这直接核对了一维 Li–Yau 估计在两个极值点的结果，而未假设对数温度本身满足线性热方程。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 对热解 $u(\tau,z)=k(\tau,x,z)$，将 (14.4) 应用于 $(t,x)$ 和 $(t+R^2,z)$。若 $z\in B(x,R)$，距离指数至多 $R^2/(4R^2)=1/4$，所以
+$$
+k(t,x,x)\le e^{1/4}\left(1+\frac{R^2}{t}\right)^{d/2}k(t+R^2,x,z).
+$$
+沿 $B(x,R)$ 积分，使用后一核遍全空间的积分为 $1$，得
+$$
+k(t,x,x)\le
+\frac{e^{1/4}(1+R^2/t)^{d/2}}{\operatorname{vol}B(x,R)}.
+$$
+$R=\sqrt t$ 时恢复 (14.5)。选较大半径虽然让分母体积增大，也同时提高时间比，故不能只根据球体积大小判断哪个界较好。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 新 Laplace 变为 $\widetilde\Delta=c^{-2}\Delta$，体积元乘 $c^d$，所以对同一个初值有 $\widetilde H_t f=H_{t/c^2}f$。在两边核积分中换体积，读出 $\widetilde k(t,x,y)=c^{-d}k(t/c^2,x,y)$。对相应解 $\widetilde u(t,x)=u(t/c^2,x)$（若取核还额外乘固定因子 $c^{-d}$，对数导数不受影响），空间梯度的平方范数乘 $c^{-2}$，时间导数也乘 $c^{-2}$，故左端是 $c^{-2}$ 倍的原读数在时间 $t/c^2$ 的值；右端相应为 $c^{-2}d/(2(t/c^2))=d/(2t)$。距离乘 $c$，得到
+$$
+\frac{\widetilde d(x,y)^2}{4(t-s)}
+=\frac{d_g(x,y)^2}{4(t/c^2-s/c^2)},
+$$
+且时间比不变，因而 (14.4) 的整项缩放相容。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 由命题 14.5，$k(t,x,y)>0$ 对固定的任意 $t>0$、$x,y$ 成立。连续非负 $f$ 不恒零，故在某个非空开集上严格正；该开集有正体积。积分 $H_tf(x)=\int k(t,x,y)f(y)\,\mathrm dV_g(y)$ 中这一部分正，其余非负，所以对每个 $x$ 都正。若去掉连通性，跨分支的核为零，例如在一分支给正温度、在另一分支给零温度，则第二分支仍为零。逐个应用同一论证可得：初值不恒零的每个分支在正时间处处正；任何初值恒零的分支在所有时间保持零。
+
+</div>

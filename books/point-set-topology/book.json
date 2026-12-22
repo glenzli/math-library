@@ -9,23 +9,89 @@
     "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
   },
   "chapters": [
-    { "id": "contents", "file": "README.md" },
-    { "id": "metric-spaces-and-convergence", "file": "01_metric_spaces_and_convergence.md" },
-    { "id": "topological-spaces-and-bases", "file": "02_topological_spaces_and_bases.md" },
-    { "id": "subspaces-products-and-quotients", "file": "03_subspaces_products_and_quotients.md" },
-    { "id": "nets-filters-and-choice", "file": "04_nets_filters_and_choice.md" },
-    { "id": "separation-and-countability", "file": "05_separation_and_countability.md" },
-    { "id": "compactness", "file": "06_compactness.md" },
-    { "id": "products-and-tychonoff", "file": "07_products_and_tychonoff.md" },
-    { "id": "connectedness-and-paths", "file": "08_connectedness_and_paths.md" },
-    { "id": "local-compactness-and-compactification", "file": "09_local_compactness_and_compactification.md" },
-    { "id": "continuous-functions-and-metrization", "file": "10_continuous_functions_and_metrization.md" },
-    { "id": "completeness-and-function-spaces", "file": "11_completeness_and_function_spaces.md" },
-    { "id": "profinite-spaces-and-finite-quotients", "file": "12_profinite_spaces_and_finite_quotients.md" },
-    { "id": "boolean-algebras-and-stone-duality", "file": "13_boolean_algebras_and_stone_duality.md" },
-    { "id": "extremal-disconnectedness-and-projective-covers", "file": "14_extremal_disconnectedness_and_projective_covers.md" },
-    {"id": "uniformities-and-pseudometrics", "file": "15_uniformities_and_pseudometrics.md", "title": "第十五章　一致结构：不选一把尺子也能比较远近"},
-    {"id": "uniform-completion-and-total-boundedness", "file": "16_uniform_completion_and_total_boundedness.md", "title": "第十六章　一致完备化与全有界性"},
-    { "id": "solutions", "file": "SOLUTIONS.md" }
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "metric-spaces-and-convergence",
+      "file": "01_metric_spaces_and_convergence.md"
+    },
+    {
+      "id": "topological-spaces-and-bases",
+      "file": "02_topological_spaces_and_bases.md"
+    },
+    {
+      "id": "subspaces-products-and-quotients",
+      "file": "03_subspaces_products_and_quotients.md"
+    },
+    {
+      "id": "nets-filters-and-choice",
+      "file": "04_nets_filters_and_choice.md"
+    },
+    {
+      "id": "separation-and-countability",
+      "file": "05_separation_and_countability.md"
+    },
+    {
+      "id": "compactness",
+      "file": "06_compactness.md"
+    },
+    {
+      "id": "products-and-tychonoff",
+      "file": "07_products_and_tychonoff.md"
+    },
+    {
+      "id": "connectedness-and-paths",
+      "file": "08_connectedness_and_paths.md"
+    },
+    {
+      "id": "local-compactness-and-compactification",
+      "file": "09_local_compactness_and_compactification.md"
+    },
+    {
+      "id": "continuous-functions-and-metrization",
+      "file": "10_continuous_functions_and_metrization.md"
+    },
+    {
+      "id": "completeness-and-function-spaces",
+      "file": "11_completeness_and_function_spaces.md"
+    },
+    {
+      "id": "profinite-spaces-and-finite-quotients",
+      "file": "12_profinite_spaces_and_finite_quotients.md"
+    },
+    {
+      "id": "boolean-algebras-and-stone-duality",
+      "file": "13_boolean_algebras_and_stone_duality.md"
+    },
+    {
+      "id": "extremal-disconnectedness-and-projective-covers",
+      "file": "14_extremal_disconnectedness_and_projective_covers.md"
+    },
+    {
+      "id": "uniformities-and-pseudometrics",
+      "file": "15_uniformities_and_pseudometrics.md",
+      "title": "第十五章　一致结构：不选一把尺子也能比较远近"
+    },
+    {
+      "id": "uniform-completion-and-total-boundedness",
+      "file": "16_uniform_completion_and_total_boundedness.md",
+      "title": "第十六章　一致完备化与全有界性"
+    },
+    {
+      "id": "paracompactness-and-locally-finite-refinements",
+      "file": "17_paracompactness_and_locally_finite_refinements.md",
+      "title": "第十七章　仿紧性：不能只留有限块，就让每点只遇上有限块"
+    },
+    {
+      "id": "partitions-of-unity-and-dugundji-extension",
+      "file": "18_partitions_of_unity_and_dugundji_extension.md",
+      "title": "第十八章　单位分解与向量值延拓：用局部权重拼成一份全局函数"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
   ]
 }

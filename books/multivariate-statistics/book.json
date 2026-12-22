@@ -59,6 +59,16 @@
       "title": "第九章　样本典型相关为什么容易冒出一个满分"
     },
     {
+      "id": "covariance-operator-norm-and-ridge",
+      "file": "10_covariance_operator_norm_and_ridge.md",
+      "title": "第十章　每个方向的方差都估得好，整张协方差才算估得好"
+    },
+    {
+      "id": "linear-covariance-shrinkage-risk",
+      "file": "11_linear_covariance_shrinkage_risk.md",
+      "title": "第十一章　把样本协方差往一张简单矩阵拉，能少犯多少错"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

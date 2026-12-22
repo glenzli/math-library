@@ -660,3 +660,96 @@ $$
 **练习 7.5 解答。** 转置和 $A\mapsto\operatorname{tr}(A)I/2$ 都正且保迹，$t\in[0,1]$ 的凸组合也正且保迹。在未归一化约定下，两者的 Choi 矩阵分别为交换算符 $F$ 与 $I\otimes I/2$。故 $C_{\Psi_t}=tF+(1-t)I\otimes I/2$。在三维对称子空间上 $F=I$，特征值为 $(1+t)/2$；在一维反对称子空间上 $F=-I$，特征值为 $(1-3t)/2$。前者始终正，后者非负恰在 $t\le1/3$。所以这族映射完全正的范围恰是 $0\le t\le1/3$，端点的反对称特征值为零，仍允许。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 展开 $B_0 A B_0^\dagger+B_1 A B_1^\dagger$，两个交叉项正负相消，余下原来两项。因此通道没变。因 $0<p<1$ 且 $I,Z$ 线性独立，两份 Kraus 列都张成二维空间；Choi 矩阵由这两个独立的展开向量作外积和，秩为二，所以两组都最小。令环境的幺正矩阵 $U=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}$，则新扩张是 $(I\otimes U)W$，其互补输出为 $U\Phi^{\rm c}(A)U^\dagger$。变化仅是环境坐标，不是给同一输入换了系统输出。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 令 $d_B=\dim\mathcal H_B$，把输入本来已有的张量分解看成等距扩张，$W(x\otimes y)=x\otimes y$，并取 $\mathcal H_B$ 为环境。其系统边缘是 $\operatorname{tr}_B$，互补输出是 $\operatorname{tr}_A$。在 $B$ 的正交基 $f_j$ 上展开得到 $K_j=I_A\otimes\langle f_j|$；这些矩阵在 Hilbert–Schmidt 内积下两两正交且非零，因为 $\operatorname{tr}(K_i^\dagger K_j)=\dim(\mathcal H_A)\delta_{ij}$。故其 Choi 外积和的秩是 $d_B$，由命题 8.1，环境不能再小。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 第七章定义给 $C_\Phi=I_n\otimes\rho$，秩为 $nr$。若 $\rho=\sum_{j=1}^r\lambda_j|g_j\rangle\langle g_j|$，令环境为 $\mathbb C^r\otimes\mathbb C^n$，用
+$$
+W\psi=\sum_{j=1}^r\sqrt{\lambda_j}\,g_j\otimes(f_j\otimes\psi)
+$$
+扩张，其中 $f_j$ 构成环境第一因子的正交基。由 $\sum_j\lambda_j=1$，$W$ 等距。取环境偏迹会得到 $\operatorname{tr}(A)\rho$；反过来取系统偏迹，$g_j$ 的正交性消掉交叉项，环境输出是 $\operatorname{diag}(\lambda_1,\ldots,\lambda_r)\otimes A$。环境维数恰达到下界。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 写 $\rho=\begin{pmatrix}a&b\\\overline b&d\end{pmatrix}$。根据式 (8.3) 的分量计算，
+$$
+\Phi^{\rm c}(\rho)=
+\begin{pmatrix}
+a+(1-p)d & \sqrt p\,b\\
+\sqrt p\,\overline b & pd
+\end{pmatrix}.
+$$
+纯输入使 $ad=|b|^2$，故此矩阵行列式为 $p(1-p)d^2$。原系统的二阶行列式是 $(a+pd)(1-p)d-(1-p)|b|^2$，同样化为 $p(1-p)d^2$；二者迹也同为一，可独立核对谱相同。这里 $d=|\beta|^2$，所以即使同样的弛豫参数，也要看初态有多少激发。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 两份最小扩张相张量，再把两份环境挪到张量末端，给一份维数 $r_1r_2$ 的环境。另一方面在乘积输入基中，未经归一的最大纠缠向量等于两份对应向量的张量积，差一个因子排列。由第七章 Choi 定义，$C_{\Phi_1\otimes\Phi_2}$ 就是 $C_{\Phi_1}\otimes C_{\Phi_2}$ 经同一个因子置换共轭后的矩阵。因此秩相乘，等于 $r_1r_2$，由命题 8.1 不能再减少。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** $J^\dagger J=\gamma I$，所以 $\mathcal L(A)=\gamma(ZAZ-A)$。$Z$ 共轭留下两个对角元，反转两个非对角元的符号，于是对角元固定，非对角元都乘 $e^{-2\gamma t}$。令 $p_t=(1+e^{-2\gamma t})/2$，则
+$$
+\Phi_t(A)=p_t A+(1-p_t)ZAZ
+$$
+在四个矩阵单位上的作用一致，便是所求的凸组合。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 对密度矩阵记 $d(t)=\rho_{11}(t)$、$z(t)=\rho_{01}(t)$。逐项代入得到
+$$
+d'=b-(a+b)d,\qquad z'=-\tfrac12(a+b)z.
+$$
+因此 $d(t)=d_*+(d(0)-d_*)e^{-(a+b)t}$，其中 $d_*=b/(a+b)$，而 $z(t)=z(0)e^{-(a+b)t/2}$。唯一稳态为 $\operatorname{diag}(a,b)/(a+b)$；占据弛豫速率为 $a+b$，相干则为其一半。当 $a,b>0$，若第 $1$ 能级比第 $0$ 能级高 $\Delta$，Gibbs 态的概率比恰为 $e^{-\beta\Delta}$，所以当且仅当 $b/a=e^{-\beta\Delta}$ 时有给定逆温度的 Gibbs 稳态。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 写 $\lambda=h\gamma>0$。Euler 步固定 $|0\rangle\langle0|$，把 $|1\rangle\langle1|$ 送到 $\lambda|0\rangle\langle0|+(1-\lambda)|1\rangle\langle1|$，两个非对角矩阵单位各乘 $1-\lambda/2$。按 Choi 定义，指定的主子块为
+$$
+\begin{pmatrix}1&1-\lambda/2\\1-\lambda/2&1-\lambda\end{pmatrix},
+$$
+其行列式为 $-\lambda^2/4<0$，故不是正半定的。即使步长小到对角转移本身仍保持正概率，这个主子块仍破坏完全正性；精确的半群不等于一步 Euler 更新。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 交换子部分在 $01$ 元上给 $-i\omega\rho_{01}$，退相干给 $-2\gamma\rho_{01}$，所以 $\rho_{01}(t)=e^{-(2\gamma+i\omega)t}\rho_{01}(0)$，$10$ 元是相应共轭，两个对角元固定。Hamilton 共轭 $A\mapsto e^{-itH}A e^{itH}$ 只给 $01$ 元乘 $e^{-i\omega t}$，练习 9.1 的通道只给它乘 $e^{-2\gamma t}$。按四个矩阵单位逐项比较，两个操作可交换，复合正是所求通道。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 由 $\mathsf T^2=\mathrm{id}$，
+$$
+e^{t(\mathsf T-\mathrm{id})}
+=\tfrac12(1+e^{-2t})\,\mathrm{id}+\tfrac12(1-e^{-2t})\,\mathsf T .
+$$
+两系数对 $t\ge0$ 非负且和为一，故正性、保迹性成立。设 $z=(|01\rangle-|10\rangle)/\sqrt2$，它在 $\Omega$ 的正交补且因子交换矩阵 $F$ 在其上为 $-1$。Choi 二次型为 $-\tfrac12(1-e^{-2t})<0$，因此并不完全正。直接检验生成元时，$C_{\mathcal L}=F-|\Omega\rangle\langle\Omega|$，故 $z^\dagger Q C_{\mathcal L}Q z=-1$，违反必要的压缩正性条件。
+
+</div>

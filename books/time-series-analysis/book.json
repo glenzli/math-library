@@ -64,6 +64,16 @@
       "title": "第十章　Bartlett 滞后窗与谱估计的一致性"
     },
     {
+      "id": "unit-root-and-nonstandard-ols",
+      "file": "11_unit_root_and_nonstandard_ols.md",
+      "title": "第十一章　没有回拉时，普通回归为什么不再给正态表"
+    },
+    {
+      "id": "local-to-unity-autoregression",
+      "file": "12_local_to_unity_autoregression.md",
+      "title": "第十二章　把回拉系数放在离一只有一格的地方"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

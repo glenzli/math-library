@@ -59,6 +59,16 @@
       "title": "第九章　局部响应怎样生成两类约束"
     },
     {
+      "id": "lagrangian-relaxation-and-convexified-menus",
+      "file": "10_lagrangian_relaxation_and_convexified_menus.md",
+      "title": "第十章　把共享约束定价，得到的是哪一个上界"
+    },
+    {
+      "id": "dual-prices-and-averaged-primal-recovery",
+      "file": "11_dual_prices_and_averaged_primal_recovery.md",
+      "title": "第十一章　调价格时，怎样恢复原问题的方案"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

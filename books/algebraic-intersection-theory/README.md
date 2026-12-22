@@ -16,6 +16,8 @@
 7. [射影直线积上的双次数与交叉数](07_bidegrees_and_intersections_on_product_lines.md)
 8. [用局部方程拼出线丛与 Picard 群](08_cartier_divisors_and_picard_groups.md)
 9. [让点沿曲线移动：零循环与范数推前](09_zero_cycles_and_norm_pushforward.md)
+10. [删去边界以后，零循环还记得多少次数](10_zero_cycle_localization_and_closed_point_degrees.md)
+11. [吹起平面的一点，为什么多出一个负的自交数](11_blowing_up_a_plane_point_and_its_intersections.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,4 +25,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第六章把光滑曲线的零极阶写成局部交叉数之差，第七章用消元计算射影直线积中的双次数配对。第八章从局部方程拼出线丛并计算两个 Picard 群，第九章用正规化与函数域范数研究零循环和推前。后续可读高维循环及其相交。
+第六章把光滑曲线的零极阶写成局部交叉数之差，第七章用消元计算射影直线积中的双次数配对。第八、九章从局部方程及正规化进入线丛与零循环；第十章把闭点次数纳入零循环局部化，第十一章在射影平面一点的吹起上从两张图计算例外曲线和完整的除子交叉型。

@@ -13,6 +13,8 @@
 5. [多块导体的电荷为什么互相对称](05_reciprocity_and_capacitance_matrices.md)
 6. [周期空间里的稳恒电流与磁矢势](06_periodic_magnetostatics_and_vector_potential.md)
 7. [真空 Maxwell 方程怎样限制传播速度](07_vacuum_maxwell_energy_and_domain_of_dependence.md)
+8. [场能流出去、变成热，还是由电流送进来](08_maxwell_energy_sources_and_conductivity.md)
+9. [把电流按一个频率驱动，什么时候场有唯一响应](09_lossy_periodic_maxwell_resolvent.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第六章说明稳恒电流何时能在周期空间中生成磁场，第七章从真空 Maxwell 方程证明能量输运与有限传播。后续可加入带电流的能量交换、介质界面以及波动边值问题。
+第六章说明稳恒电流何时能在周期空间中生成磁场，第七章从真空 Maxwell 方程证明能量输运与有限传播。第八章纳入外加电流、导电耗散与空间材料系数，第九章用变分形式构造正损耗下的同频场。介质界面条件和其他波动边值问题可接着阅读。

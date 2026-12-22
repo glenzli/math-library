@@ -13,6 +13,8 @@
 5. [复合系统与约化密度算符](05_bipartite_reduced_density_matrices.md)
 6. [不互相正交的测量结果，怎样分到总概率一](06_povms_and_naimark_dilation.md)
 7. [对单独系统是正的，和别的系统放在一起还会是正的吗](07_completely_positive_maps_and_choi.md)
+8. [实现同一个通道，最少需要多大的环境](08_minimal_stinespring_dilation_and_complements.md)
+9. [一步很短的量子演化，怎样保证长时间仍是通道](09_finite_quantum_semigroups_and_lindblad_generators.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 与线性代数的复内积及谱分解、泛函分析、Lie 理论和概率相互接续。
 
-第六章从广义测量的概率走到辅助扩张，第七章从完全正性得到有限量子通道的矩阵表示。后续可转入无限维 Hilbert 空间、无界算子与谱理论。
+第六章从广义测量的概率走到辅助扩张，第七章从完全正性得到有限量子通道的矩阵表示。第八章核对实现通道所需的最小环境与两个边缘输出；第九章找出有限维连续量子半群的生成元。后续可转入无限维 Hilbert 空间、无界算子与谱理论。

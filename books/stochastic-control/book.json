@@ -54,6 +54,16 @@
       "title": "第八章　把动作概率拉向一份基准，怎样改写 Bellman 方程"
     },
     {
+      "id": "multichain-gain-and-poisson-equation",
+      "file": "09_multichain_gain_and_poisson_equation.md",
+      "title": "第九章　有多个长期归宿时，平均成本也要看起点"
+    },
+    {
+      "id": "blackwell-optimality-in-finite-control",
+      "file": "10_blackwell_optimality_in_finite_control.md",
+      "title": "第十章　折扣快到一时，哪张策略表终于不再变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

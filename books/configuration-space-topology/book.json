@@ -69,6 +69,16 @@
       "title": "第十一章　每对点的方向怎样生成整个上同调环"
     },
     {
+      "id": "real-oriented-blowup-and-double-collisions",
+      "file": "12_real_oriented_blowup_and_double_collisions.md",
+      "title": "第十二章　实定向爆破：给两点的相撞留下方向"
+    },
+    {
+      "id": "three-point-collision-corners",
+      "file": "13_three_point_collision_corners.md",
+      "title": "第十三章　三点的两层相撞：总体尺度与先缩起来的一对"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

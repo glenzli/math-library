@@ -831,3 +831,67 @@ $$
 每个 $(-1/n,1/n)$ 正则。按 (13.1)，下确界在原开集格求，是这些区间集合交 $\{0\}$ 的内部，即 $\varnothing$。取交时没有另加一次 $U\mapsto\operatorname{int}\overline U$；但原开集格里的无穷交本身就不是简单的集合交。对于并，原开集格直接取并集，但进到正则框架就要再做补全。
 
 </div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** 有限偏序中的非空有向子集含有它的最大元，故保序函数自动保持有向上确界。三点链到二点链的保序值列为 $(0,0,0),(0,0,1),(0,1,1),(1,1,1)$，按逐点序正好照此排成一条链。所有输入点和输出点都紧，后三个分别是 $s_{1,1},s_{a,1},s_{0,1}$，第一个是常底空并；由定理 14.3，四个都紧。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** $f_n=s_{\{n\},1}$，有限集合 $\{n\}$ 紧，所以连续。逐点交在且仅在 $A=\mathbb N$ 时为一；用所有有限子集作为有向族，其并为 $\mathbb N$，而每项的交值为零，故不连续。任何连续共同下界在每个有限集上都不超过逐点交，因而为零。由连续性，它在 $\mathbb N$ 处也为零，且保序使它处处为零。所以函数格的下确界是常零函数。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** $f=s_{\{2\},1}\vee s_{\{1,3\},1}$，是两个紧阶梯的并，故本身紧。再取 $g_k=\bigvee_{n\le k}s_{\{n\},1}$，它们组成递增链，其逐点并是 $g$。由命题 14.1，$g$ 连续。但任意 $k$ 都有单点 $\{k+1\}$ 上 $g=1,g_k=0$，因此 $g$ 不在任何一项下方。这条有向链见证它不是紧元。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** 取 $x_n=a(1-1/n)$（$n\ge1$），递增且上确界为 $a$，各 $s(x_n)=0$ 而 $s(a)=1$，故不连续。若改作 $h(x)=\mathbf1_{\{a<x\}}$，它保序。对有向族若 $\sup A>a$，不可能每项都 $\le a$，故某项的 $h$ 为一；若 $\sup A\le a$ 则各项均为零。两种情况下都保持上确界，包含 $a=1$ 时恒零的情形。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** 在三元乘积上看 $(g,f,x)\mapsto g(f(x))$。先对 $(f,x)$ 求值，再把结果和 $g$ 组成一对求值。两处求值均由定理 14.2 连续；保序投影和配对也按坐标保持有向上确界，故整个三元映射连续。把 $(g,f)$ 视为一个参数，用定理 14.2 柯里化便得 $(g,f)\mapsto g\circ f$ 的连续性。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解答。** $x_0\le x_1=f(x_0)$，由保序归纳得到迭代链有向，所以上确界 $u$ 存在。连续性给 $f(u)=\bigvee_{n\ge0}x_{n+1}=u$，去掉首项不改上确界。如果不动点 $y\ge x_0$，逐步应用 $f$ 得 $x_n\le y$ 对所有 $n$ 成立，故 $u\le y$。这个证明只用 $x_0\le f(x_0)$ 保证起步向上，不使用全局底元。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解答。** $X_0=\varnothing$，归纳得 $X_n=\{0,\ldots,n-1\}$ 对 $n\ge1$ 成立。每步只添一个整数，而有限步从无全部 $\mathbb N$ 作为前提，所以不添 $\star$。有向链的并是 $\mathbb N$，此时触发无限前提，下一次得到 $U$。因此 $T_B(\bigcup_n X_n)=U$，而 $\bigcup_nT_B(X_n)=\mathbb N$，两者不同。有限前提情形的一项命中论证不能用于整组 $\mathbb N$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解答。** $H$ 逐坐标非减。设有向族的坐标上确界为 $p_*,x_*$。对每个 $\delta>0$，分别取一项的第一坐标大于 $p_*-\delta$、一项的第二坐标大于 $x_*-\delta$，再用有向性找到同一个项同时满足两条。因此 $H$ 值的上确界不低于 $(p_*+x_*)/2-\delta$；反向上界来自保序。令 $\delta$ 任意小，得到连续性。从零开始 $x_0=0$，归纳得 $x_n=p(1-2^{-n})$。上确界为 $p$，它确实满足固定点方程 $x=(p+x)/2$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解答。** 每个 $\operatorname{Cl}(B)$ 都在总闭包内，因为总闭包含 $B$ 且对规则封闭。反向取总闭包中的元素，按有限推导树表述，它只用了有限多个属于 $\bigcup\mathcal B$ 的种子。因 $\mathcal B$ 有向，这些种子集中在某个 $B\in\mathcal B$ 中，同一推导树即给出该元素属于 $\operatorname{Cl}(B)$。若未用种子，任选一个 $B$ 即可。为反例，取唯一规则 $\{p,q\}\Rightarrow r$，两种种子分别为 $\{p\},\{q\}$。各自的闭包都不含 $r$；联合的闭包含 $r$，故对非有向族此式不成立。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解答。** 定理 15.2 给 $\eta$ Scott 连续，故 $x\mapsto f(x,\eta(x))$ 连续，可以应用定理 15.1。按定义，第一个坐标满足 $f(x_*,\eta(x_*))=x_*$，第二个坐标满足 $g(x_*,\eta(x_*))=\eta(x_*)$，所以所得对是固定点。若 $(a,b)$ 满足 $f(a,b)\le a$、$g(a,b)\le b$，则 $\eta(a)\le b$。于是 $f(a,\eta(a))\le f(a,b)\le a$，得 $x_*\le a$；又由 $\eta$ 保序，$\eta(x_*)\le\eta(a)\le b$。特别地，所得对不超过任意固定点，故为最小。
+
+</div>

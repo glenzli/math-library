@@ -49,6 +49,16 @@
       "title": "第七章　把计数分给可能的来源，再改一次亮度"
     },
     {
+      "id": "radon-slices-and-filtered-backprojection",
+      "file": "08_radon_slices_and_filtered_backprojection.md",
+      "title": "第八章　从一张张投影，怎样拼回平面的频谱"
+    },
+    {
+      "id": "limited-angle-identifiability-and-instability",
+      "file": "09_limited_angle_identifiability_and_instability.md",
+      "title": "第九章　少照一段角度，还能知道图像是什么吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

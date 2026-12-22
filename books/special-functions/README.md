@@ -15,6 +15,8 @@
 7. [截断一串 Legendre 多项式时漏掉了什么](07_legendre_series_and_projection_kernel.md)
 8. [Bessel 的正零点与径向正交](08_bessel_positive_zeros_and_orthogonality.md)
 9. [径向 Green 算子与 Fourier–Bessel 展开](09_radial_green_operator_and_fourier_bessel.md)
+10. [从相邻系数的比值认出超几何函数](10_gauss_hypergeometric_series_and_equation.md)
+11. [用 Beta 积分判断超几何函数在端点的去向](11_euler_integral_and_gauss_boundary_values.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,7 +24,4 @@
 
 与数学分析的积分和级数、微分方程、Fourier 分析及数学物理并读。
 
-下一批章节依学科主线安排如下。
-
-1. 超几何函数
-2. 特殊函数的渐近分析（包括 Bessel 正零点的大编号行为）
+第十、十一章分别从系数递推和 Euler 积分建立 Gauss 超几何函数，并分析参数怎样改变边界行为。后续拟补特殊函数的渐近分析，包括 Bessel 正零点的大编号行为。

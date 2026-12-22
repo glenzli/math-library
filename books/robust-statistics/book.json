@@ -64,6 +64,16 @@
       "title": "第十章　最小截尾二乘能承受多少整条记录被替换"
     },
     {
+      "id": "block-median-of-means",
+      "file": "11_block_median_of_means.md",
+      "title": "第十一章　先在小组内取均值，再让多数小组投票"
+    },
+    {
+      "id": "robust-covariance-from-directional-blocks",
+      "file": "12_robust_covariance_from_directional_blocks.md",
+      "title": "第十二章　用稳健的方向方差拼回一张协方差矩阵"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

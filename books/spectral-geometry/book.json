@@ -74,6 +74,16 @@
       "title": "第十二章　闭流形的谱计数粗界与平方可积热核"
     },
     {
+      "id": "smooth-heat-kernel-and-markov-semigroup",
+      "file": "13_smooth_heat_kernel_and_markov_semigroup.md",
+      "title": "第十三章　正时间的光滑热核：为什么能逐点看温度"
+    },
+    {
+      "id": "bochner-li-yau-and-heat-harnack",
+      "file": "14_bochner_li_yau_and_heat_harnack.md",
+      "title": "第十四章　Bochner 与 Li–Yau：沿时空路径比较温度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

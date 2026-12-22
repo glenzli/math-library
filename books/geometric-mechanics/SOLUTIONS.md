@@ -528,3 +528,83 @@ $$
 **9.5** $S_q,S_P,S_{qP}$ 都不受只随时间变化的项影响，所以相空间变换及其局部可逆性完全不变。而 $S_t$ 变成 $S_t+r'$，定理 9.1 使新 Hamilton 量从 $K$ 变成 $K+r'$。若原 $K(t,Q,P)=\kappa(t)$，取 $r(t)=-\int_{t_0}^t\kappa(s)\,ds$，则新的 $K$ 为零，正是式（9.3）；混合偏导仍可逆，故得到完全积分。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 极坐标的动能为 $\tfrac12 m\dot r^2+\tfrac12 mr^2\dot\theta^2$，故 $I(r)=mr^2$、$A=0$。有效势为 $V_\mu(r)=kr^2/2+\mu^2/(2mr^2)$。其导数 $kr-\mu^2/(mr^3)$ 在正半轴只有一个零点 $r_0=(\mu^2/(mk))^{1/4}$。取 $r(t)\equiv r_0$ 重建，得角速度 $\dot\theta=\mu/(mr_0^2)$。有效势二阶导数是 $k+3\mu^2/(mr^4)$，在 $r_0$ 为 $4k$，所以 $m\,\delta\ddot r=-4k\,\delta r$，小振动角频率为 $2\sqrt{k/m}$。若 $\mu=0$，则 $kr>0$ 对所有 $r>0$ 成立，没有正半径的平衡；坐标排除的原点不是一条正半径圆轨道。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** $A'=-c(y\,dx+x\,dy)$。因此 $R_\mu'=R_\mu-\mu c\frac{d}{dt}(xy)$；由于 $A'=-d(cxy)$，有 $dA'=0$，未产生任何转向项。固定初始时刻 $0$，形状解是 $q(t)=q(0)+t v(0)$，旧角速度为 $\mu/I_0$。新角速度从 (10.2) 的被积项得到 $\dot\theta'=\mu/I_0+c\frac{d}{dt}(xy)$，故
+$$
+\theta'(t)=\theta'(0)+\mu t/I_0+c\bigl(x(t)y(t)-x(0)y(0)\bigr)\pmod {2\pi}.
+$$
+这与把旧重建角加上 $cx(t)y(t)$ 一致；非零的一形式不等于非零的曲率。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 转速参数 $\mu\kappa/m=3$，速度为 $(4\cos(3t),-4\sin(3t))$。积分并代入初值得
+$$
+x(t)=\tfrac43\sin(3t),\qquad y(t)=\tfrac43(\cos(3t)-1).
+$$
+所以 $x^2+(y+4/3)^2=(4/3)^2$，圆心 $(0,-4/3)$，半径 $4/3$。形状动能为 $\tfrac12\cdot2\cdot 4^2=16$，角方向动能为 $\mu^2/(2I_0)=9/2$，故完整能量为 $41/2$。这里 $\theta$ 的重建会动，但不会让这两部分能量随时间交换，因为 $I_0$ 不变。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 形状圆顺时针运动，周期 $T=2\pi m/(\mu\kappa)$。积分重建式给
+$$
+\Delta\theta=\mu T/I_0-\oint A\pmod{2\pi}.
+$$
+按逆时针为正定向，Green 公式给顺时针轨道的 $\oint A=-\int_{\rm disk}dA=-\kappa\pi r_0^2$。于是 $\Delta\theta=\mu T/I_0+\kappa\pi r_0^2\pmod{2\pi}$。第一项即使形状不扫过面积也来自垂直角速度；第二项来自路径的有向面积，反转积分方向会改变其符号。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** $w=W_\mu(q,v)=\mu e^{-2q}$。正确的 $R_\mu=\dot q^2/2-\mu^2e^{-2q}/2$，因此 $\ddot q=+\mu^2e^{-2q}$。只代入 $L$ 则得 $\widetilde L=\dot q^2/2+\mu^2e^{-2q}/2$，其 Euler–Lagrange 方程反而是 $\ddot q=-\mu^2e^{-2q}$。原方程要求先保持 $w$ 不动求偏导，给 $\ddot q=e^{2q}w^2$；再代入固定动量速度，得到正号。除 $\mu=0$ 外，直接代入的结果连加速方向都错了。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** $d(xy)=y\,dx+x\,dy$，故 $A_\beta=-y\,dx$。在 $(1,3)$，
+$$
+p_\beta\,dq=(5\,dx-dy)-2(3\,dx+dy)=-dx-3\,dy.
+$$
+从 $\alpha$ 侧得 $\xi=5\,dx-dy-2\,dy=5\,dx-3\,dy$；从 $\beta$ 侧减去 $2A_\beta=-6\,dx$ 也得 $5\,dx-3\,dy$。直接求导，$d(x\,dy)=dx\wedge dy$，$d(-y\,dx)=-dy\wedge dx=dx\wedge dy$，确为同一个 $F$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** $\Omega_\mu=dx\wedge d\xi_x+dy\wedge d\xi_y-6\,dx\wedge dy$。配对 $\partial_{\xi_x},\partial_{\xi_y}$ 给 $\dot x=\xi_x/2,\ \dot y=\xi_y/2$。配对 $\partial_x,\partial_y$ 分别给 $-\dot\xi_x+6\dot y=0$ 与 $-\dot\xi_y-6\dot x=0$，所以 $\dot\xi_x=3\xi_y,\ \dot\xi_y=-3\xi_x$。初始速度是 $(4,0)$，初始加速度是 $(0,-12)$，故形状轨迹向 $y$ 负方向弯。这个符号来自 $\Omega_\mu$ 中的 $-6\,dx\wedge dy$，不是在 $h$ 中另加一个位置势。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 球冠通量是 $\tfrac12\int_0^{u_0}\sin u\,du\int_0^{2\pi}d\phi=\pi(1-\cos u_0)$。外向定向下，北球冠边界沿 $\phi$ 增大方向，$\int A_N=\tfrac12(1-\cos u_0)2\pi$，与通量相等。取 $u_0=\pi/2$，北半球通量为 $\pi$；南半球直接从 $\pi/2$ 积到 $\pi$ 也为 $\pi$。南半球的边界方向与北半球相反，但积分的一形式是 $A_S=-d\phi/2$（在赤道上），所以其积分仍为 $\pi$。若有同一个全局势，两条边界贡献才会抵消；实际两图的环路势相差 $d\phi$，正向积分相差 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** $A'_\beta-A'_\alpha=A_\beta-A_\alpha=-d\chi_{\beta\alpha}$，而 $F'=F+dC$。取 $T_{\mu C}(q,\xi)=(q,\xi+\mu C_q)$。它覆盖基底恒等，故 $T_{\mu C}^*\tau^*F=\tau^*F$，又 $T_{\mu C}^*\Omega_M=\Omega_M-\mu\tau^*dC$，两式相加给 $T_{\mu C}^*\Omega_\mu(F)=\Omega_\mu(F')$。反向平移是 $T_{-\mu C}$。球面上的 $\int dC=0$，所以 $\int F'=2\pi$ 不变；只要 $\mu\ne0$，拉回零截面仍给非零通量，约化形式仍不恰当。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 展开 $(\Omega_M-\mu\tau^*F)^d$，其中二形式彼此交换。若某一项取了 $k\ge1$ 份曲率、$d-k$ 份标准辛形式，在局部坐标中每一份曲率有两个基底微分 $dq$，每一份标准项恰有一个。合计 $2k+d-k=d+k>d$ 个基底微分；只有 $d$ 个独立的 $dq^i$，故每个楔乘单项都因重复而为零。只剩 $(\Omega_M)^d$，除以 $d!$ 即得体积形式相同。体积相同不能推出辛形式等价：例 11.3 及 $\mu\ne0$ 时，标准形式恰当、约化形式不恰当；一个微分同胚不可能把二者联系起来。
+
+</div>

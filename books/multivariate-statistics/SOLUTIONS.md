@@ -623,3 +623,94 @@ $$
 **练习 9.5 解答。** 由强大数定律，样本方差分别趋于一，样本交叉协方差趋于 $1/2$。带恒定惩罚的岭值趋于 $(1/2)/\sqrt{(1+1)(1+1)}=1/4$。命题 9.4 要求两个惩罚趋于零，才能让分母最终还原为普通总体方差；在这道题中，惩罚永远和两个方差同量级，因此极限是正则化后的总体值。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** 对每个 $u$ 找一网点 $v$，则
+$|u^{\mathsf T}Au|\le|v^{\mathsf T}Av|+2\delta\|A\|_{\rm op}$。
+取所有单位 $u$ 的上确界并把第二项移到左边，得到
+$$
+\|A\|_{\rm op}\le\frac{1}{1-2\delta}\max_{v\in\mathcal N}|v^{\mathsf T}Av|.
+$$
+从球面上挑极大的两两距离 $>\delta$ 的点集，半径 $\delta/2$ 的各个开球不相交且包含在半径 $1+\delta/2$ 的球中。以总体积比除，点数不超过 $(1+2/\delta)^p$；极大性保证每个球面点距离某一网点不超过 $\delta$。这里缩小 $\delta$ 会使放大因子变小，却会增加需同时检查的方向。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** 取 $s=\log(2/\eta)$，定理 10.2 的失败概率不超过 $\eta$。记 $m=p\log9+s$，由样本数假设有 $\sqrt{m/n}\le\epsilon/8,\ m/n\le\epsilon^2/64$，故误差右界不超过
+$4\|\Sigma\|_{\rm op}(\epsilon/8+\epsilon^2/64)\le (9/16)\epsilon\|\Sigma\|_{\rm op}$。这已足以满足要求。它是由覆盖与并集界导出的充分条件，不说明较小样本必然不行；例如 $\Sigma=0$ 时样本矩阵恒等于零。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** 已知零均值时，样本矩阵像空间包含在 $X_1,\ldots,X_n$ 张成的空间中，秩至多 $\min(p,n)$。换用样本均值，中心化向量满足 $\sum_i(X_i-\bar X)=0$，秩至多 $\min(p,n-1)$。因此分别在 $p>n$ 和 $p>n-1$ 时必存在单位零方向 $v$；用目标 $I_p$ 得 $\|(\widehat\Sigma-I_p)v\|_2=1$，故算子误差至少为一。分母换成 $n-1$ 不会改变秩。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** 在 $\Sigma$ 的正交特征基上，若特征值为 $u\ge m$，则岭偏差的该项绝对值为
+$|1/(u+\lambda)-1/u|=\lambda/[u(u+\lambda)]\le\lambda/[m(m+\lambda)]$。取最大值，再加上同一岭参数下的样本与总体逆差，得到
+$$
+\|(\widehat\Sigma+\lambda I)^{-1}-\Sigma^{-1}\|_{\rm op}
+\le\frac{\|\widehat\Sigma-\Sigma\|_{\rm op}}{\lambda^2}
+      +\frac{\lambda}{m(m+\lambda)} .
+$$
+第一项是取逆时的样本误差界，第二项在无限数据时也在，二者不应混淆。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** 令 $Y$ 的各列是 $X_i-\mu$，并取正交矩阵 $Q$ 的第一列为 $n^{-1/2}\boldsymbol1$。$YQ$ 的每列是联合高斯向量，任意两列协方差为对应的 $Q$ 列内积乘 $\Sigma$，所以各列独立且均服从 $N_p(0,\Sigma)$。第一列为 $\sqrt n(\bar X-\mu)$。设后 $n-1$ 列为 $Z_2,\ldots,Z_n$，则
+$$
+\sum_i(X_i-\bar X)(X_i-\bar X)^{\mathsf T}
+=Y\bigl(I-\boldsymbol1\boldsymbol1^{\mathsf T}/n\bigr)Y^{\mathsf T}
+=\sum_{j=2}^n Z_jZ_j^{\mathsf T}.
+$$
+除以 $n-1$ 得所求分布，故第十章的界可用有效样本数 $n-1$。这里的独立性源自联合高斯，而非「任何正交变换都保独立」。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 向目标 $I_2$ 拉时，目标偏差为 $(1-1)^2+(3-1)^2=4$。样本本身的 $V=(4^2+10)/13=2$ 不因选目标而变，所以 $w_*=2/(2+4)=1/3$，风险为 $2\cdot4/(2+4)=4/3$。相比 $2I_2$，这个目标更远，理想权重从 $1/2$ 减小，而且可达风险从 $1$ 升至 $4/3$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** 写 $m=\operatorname{tr}(\Sigma)/p$，则 $\Sigma-mI_p$ 的迹为零，故它与 $I_p$ 在 Frobenius 内积下正交。
+$\|\tau I_p-\Sigma\|_F^2=p(\tau-m)^2+\|\Sigma-mI_p\|_F^2$，由此最小点为 $\tau=m$。若 $\Sigma=I_p$ 却取 $\tau=0$，则 $B=p$ 而 $V=p(p+1)/n$，故
+$w_*=(p+1)/(n+p+1)<1$；只有改用正确目标 $I_p$ 时才可完全相信目标并得零风险。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 设 $U_1$ 为所有 $i<j$ 的 $\|X_i\|_2^2\|X_j\|_2^2$ 的平均，$U_2$ 为所有 $i<j$ 的 $(X_i^{\mathsf T}X_j)^2$ 的平均。由本章两种配对期望，$(U_1+U_2)/n$ 无偏估计 $V$。展开 $\|T-\Sigma\|_F^2$，再用 $\mathbb E\widehat\Sigma=\Sigma$，得到无偏估计
+$\|T\|_F^2-2\operatorname{tr}(T\widehat\Sigma)+U_2$。不同配对通常不能当作独立。以一维标准正态为例，配对 $(1,2)$ 和 $(1,3)$ 都用到了 $X_1^2$；两者的配对乘积协方差为 $\operatorname{Var}(X_1^2)(\mathbb E X_2^2)^2=2$。无偏性只需要每个期望正确，并没有给出配对平均的方差。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 加上单位阵倍数不改变特征向量，故最小特征值为 $(1-w)a+w\tau\ge w\tau>0$，最大特征值为 $(1-w)b+w\tau$。它们的商对 $w$ 的导数为
+$$
+\frac{\tau(a-b)}{[(1-w)a+w\tau]^2},
+$$
+在 $0<w<1$ 非正，且 $a<b$ 时严格负。若 $a=b$，收缩前后都是球形，谱条件数恒为 $1$；若 $a=0<b$，$w=0$ 的样本矩阵不可逆，但任意 $w>0$ 后条件数都有限。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 两个验证分数之差为 $(3-v)^2-(1-v)^2=8-4v$。所以 $v<2$ 时选 $1$，$v>2$ 时选 $3$，$v=2$ 时相同。验证样本独立且 $\mathbb E_{\rm v}v=1.5$，差的条件期望为 $8-4(1.5)=2$，对照真实平方误差也有 $(3-1.5)^2-(1-1.5)^2=2$。但对有限个高斯验证样本，其平方平均仍可能超过 $2$，单次验证会排出相反名次；这一事实不影响分数差的期望等式。
+
+</div>

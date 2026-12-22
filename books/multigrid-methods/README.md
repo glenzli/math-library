@@ -13,6 +13,8 @@
 5. [网格越细，V 循环仍然快吗](05_uniform_v_cycle_for_1d_poisson.md)
 6. [哪一段边更硬，延拓就该少在那一段改变](06_harmonic_interpolation_and_variable_conductances.md)
 7. [粗格跟着边权变，收缩常数能否不变](07_contrast_independent_multigrid_on_chains.md)
+8. [拿掉一批网格点后，原来不相邻的点怎样连起来](08_harmonic_elimination_on_grounded_graphs.md)
+9. [粗矩阵省掉一些边，怎样知道收敛不会变慢太多](09_schur_preconditioning_and_coarse_edge_certificates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,3 +23,5 @@
 各章从所需先修与可检验的例子出发。
 
 第六章通过一维边权的串联关系得到调和粗化，第七章证明匹配边权时两网格与 V 循环的能量界不依赖正边权对比，并用直线插值构造对照。
+
+第八章把调和消去从一维链推广到一般接地图；第九章用能量比较验证粗矩阵删边、块近似与延拓误差。

@@ -779,3 +779,90 @@ $$
 （忽略平移）。高度趋零，却有 $b=3$，故远处水平覆盖是两片而不是一片；由定理 10.3，此端不嵌入。通量只读微分的负一次系数，并不限制决定覆盖重数的最高极阶，因而单独不能保证远处是一张图。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 若 $R\le d$，球内与平面不交，或仅在闭球上相切而面积为零。若 $R>d$，垂足是截面圆心，由直角三角形，截面半径为 $\sqrt{R^2-d^2}$，故面积为 $\pi(R^2-d^2)$。球心在平面上时，面积为 $\pi R^2$，而 (12.1) 的上界是 $2\pi R^2$，两者之比为 $2$（上界比实际值）。通量证明只用了球面上的法向内积绝对值至多 $1$，没有把半球上各点的不同入射角加起来，所以不要求这一上界被平面取得。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 取 $\psi$ 光滑，在 $s\le0$ 为 $1$、$s\ge1$ 为零，令 $\eta_R=\psi((r-R)/R)$。如同正文，靠近可能不光滑的距离中心处它恒为 $1$，而其支撑因固有性紧。梯度被 $\|\psi'\|_\infty/R$ 控制，且只在 $R<r<2R$ 可能非零。因此
+$$
+\int|\nabla\eta_R|^2\le \frac{\|\psi'\|_\infty^2}{R^2}\,C(2R)^{2-\alpha}
+=C2^{2-\alpha}\|\psi'\|_\infty^2 R^{-\alpha}\longrightarrow0 .
+$$
+面积比二次少一个正幂次，这个幂次已胜过截断所消耗的平方梯度，不必额外分摊到 $\log R$ 个尺度。这里 $\alpha>0$ 若改为零，所得只是一份有界、未必趋零的估计。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 在半径 $a$ 的圆柱上，参数 $(\theta,z)$ 的度量为 $a^2\mathrm d\theta^2+\mathrm dz^2$，Laplace 为 $a^{-2}\partial_{\theta\theta}+\partial_{zz}$，所以 $\Delta z=0$。梯度长度恒为 $1$，故从 $-L$ 到 $L$ 的能量正是柱段面积 $4\pi aL$。这是在正、负两侧都不受界的调和函数。不能给它加一个全局常数就成为正函数，也不能对它取负后再补常数令其正；因此不满足推论从一侧有界转换为正超调和的所需条件。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 固定半径 $R$，$|X|^2=a^2(\cosh^2s+s^2)$。因此若 $R<a$ 球内为空；若 $R\ge a$，球内逆像落在 $|s|\le S=\operatorname{arcosh}(R/a)$ 的闭环带，且逆像本身闭，故紧。任何环境紧集含在这种球中，所以浸入固有。参数面积元为 $a^2\cosh^2s\,\mathrm ds\,\mathrm d\theta$，所以球内面积至多
+$$
+2\pi a^2\int_{-S}^{S}\cosh^2s\,\mathrm ds
+=2\pi a^2(S+\sinh S\cosh S).
+$$
+因 $S\le\sinh S\le\cosh S$ 且 $1+\cosh S\le2\cosh S$，上式至多 $4\pi a^2\cosh^2 S=4\pi R^2$。这里仅用参数范围的外包络，所以不需先解实际球面与悬链面的相交方程。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 这个浸入不是固有的：环境中的闭单位球是紧的，其逆像却是整个开单位圆盘，在曲面的自身拓扑中不紧。圆盘作为开流形无边界，但原来的单位圆边缘在缺失的极限处，并不能被当成曲面内部的紧点。对 $R>1$，正文的径向截断在整个圆盘上都等于 $1$，支撑就是整个开圆盘，仍不紧。因此它不能作为分部积分所需的紧支撑测试函数；若强行积分，便会遗漏接近缺失边缘时的边界项。这说明只看球内面积上界不够。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 记 $w=\langle N,v\rangle\ge0$。若 $w$ 不恒为零，(13.1) 给 $\Delta w=-|A|^2w\le0$。取任意 $\varepsilon>0$，$w+\varepsilon$ 为处处正的超调和函数；由二次增长的 Liouville 结论，它恒定，故 $w$ 是正的常数。回代方程得 $|A|^2w=0$，即 $A=0$。若 $w\equiv0$，则恒定向量 $v$ 处处切于曲面且不为零。对任意切向 $Y$，$D_Y v=0$ 的法分量是 $\langle S Y,v\rangle=0$；形算子自伴，故 $S v=0$。在二维切平面内，另一个特征值由极小性 $\operatorname{tr}S=0$ 也为零，仍得 $A=0$。两种情形均可按定理 13.3 的末尾，从法向恒定及固有性推出像为整张平面。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 有 $X_s=(a\sinh s\cos\theta,a\sinh s\sin\theta,a)$、$X_\theta=(-a\cosh s\sin\theta,a\cosh s\cos\theta,0)$。按 $X_s\times X_\theta$ 的方向归一化，得
+$$
+N=(-\operatorname{sech}s\cos\theta,-\operatorname{sech}s\sin\theta,\tanh s).
+$$
+竖直分量 $\tanh s$ 在颈圈处为零，在上下两端异号；整体反转法向也不能让它处处为正。引理 13.1 不要求同号，所以它确是 Jacobi 函数，但命题 13.2 用 $\log w$，需要整张曲面上的一个正函数，不能越过零点或仅取其中一个端。两个半部各有正分量不等于全曲面稳定。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 用上一章练习 12.2 的紧支撑截断，$\eta_R=1$ 在 $r\le R$，且能量 $\le C'R^{-\alpha}$。代入 (13.2) 得
+$$
+\int_{\{r\le R\}}|A|^2\,\mathrm dA
+\le \int\eta_R^2|A|^2\le C'R^{-\alpha}\longrightarrow0 .
+$$
+所以曲面处处平坦，若有多个连通分支则每个分支都平坦；以任一非空分支为例，固有性和无边界性仍成立，像是整张平面。一个从平面某固定点或环境中任意固定中心量得的大球截面，面积为 $\pi(R^2-d^2)$，其中 $d$ 是球心到平面的固定距离；它不可能由 $CR^{2-\alpha}$ 控制。故在这些稳定性、无边界与固有性要求下，根本不存在非空的低于二次面积增长的极小曲面。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 若该方向是 $v$，位置读数 $\langle X,v\rangle$ 在极小浸入上调和（$\Delta_\Sigma X=0$）。题设保证它上下有界，便可用推论 12.3；事实上只一侧有界也足够。该函数常数，像落在相应平面内，固有局部微分同胚的开闭论证给全平面。若只知道法向读数 $\langle N,v\rangle$ 有界，这没有强制性，因为单位法向本来就使它总有 $|\langle N,v\rangle|\le|v|$，而它满足的是含势项 $|A|^2$ 的 Jacobi 方程，不是普通调和方程。练习 13.2 所问悬链面分量即有界而不恒定。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 第七章的约定给 $N_1+iN_2=2g/(1+|g|^2)$，$1+N_3=2|g|^2/(1+|g|^2)$，因而
+$$
+G=\frac{g}{|g|^2}=\overline{\frac1g}.
+$$
+向上法向使 $N_3>0$，所以 $g$ 若有限则 $|g|>1$；它若为 $\infty$，则 $1/g$ 延拓为零。故 $G$ 是反全纯的全局复函数，且 $|G|^2=(1-N_3)/(1+N_3)<1$。其两个实分量在任一共形坐标都调和；曲面 Laplace 与平面 Laplace 在共形图中只差正的因子。因此推论 12.3 使两个分量都常数，$G$ 常数；这个立体投影在上半球单射，故 $N$ 常定。由图像的正常量或定理 13.3 的末尾，$f$ 于是仿射。面积增长和截断回收的是调和函数的一侧有界性，未假设全曲面的共形型已知。
+
+</div>

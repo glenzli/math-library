@@ -530,3 +530,76 @@ $$
 **解 7.5。** 它们都是平直图形 $y=0$ 的密度，分别为 $1$ 与 $x$；两者的支撑都是整个参数实轴，所以由定理 6.3，它们在每个 $(x,0)$ 处都有 $(0,\tau)$（$\tau\ne0$），其余基点无波前。$P=\partial_x$ 的特征集合由 $\xi=0$ 给出，确实包含这两项的全部波前方向。用式（6.1）在 $x$ 上分部积分，得 $Pu_1=0$ 而 $Pu_2=u_1$。所以同一种特征方向上，奇性可能消失，也可能完整保留；仅凭最高次符号为零不能决定是哪一种。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 频率因子的第 $j$ 阶导数可写成 $P_j(\xi)(1+\xi^2)^{-1/2-j}$，其中 $P_0=1$，$P_{j+1}=(1+\xi^2)P'_j-(2j+1)\xi P_j$。归纳得 $\deg P_j\le j$，于是该导数由 $C_j\langle\xi\rangle^{-1-j}$ 控制。各阶 $x$ 导数只有 $\chi$ 的导数，保持有界和共同紧支撑。因此这是阶数 $-1$ 的符号，用命题 8.1 取 $s=0$，得到 $\|Au\|_{H^1}\le C\|u\|_2$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 乘 $1+\xi^2$ 对应 $1-\partial_x^2$，所以 $Au=\chi(\delta_b-\partial_x^2\delta_b)$。当 $b$ 不在 $\operatorname{supp}\chi$ 中时，$\chi$ 在 $b$ 邻域恒零，输出为零，波前为空。当 $\chi$ 在 $b$ 邻域恒一时，它不改变这个点支撑分布，输出的变换为 $(1+\xi^2)e^{-ib\xi}$。任何在 $b$ 附近等于一的窗都保持输出不变，正负两方向的变换都不快降，波前恰是 $\{(b,\xi):\xi\ne0\}$。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 写 $D=-i\partial_x$，则 $A=\chi D$。乘积求导给 $D(bu)=bDu-ib'u$，所以 $[A,b]u=-i\chi b'u$，对分布也成立。原来作用在 $u$ 上的唯一一阶项 $b\chi Du$ 在两个乘法次序中完全相消。剩下的是零阶乘法；若系数 $\chi b'$ 恒零，交换子就是零。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 直接积分得
+$$
+\int_{\mathbb R}\tfrac12e^{-|x|}e^{-ix\xi}\,dx
+=\tfrac12\left(\frac1{1+i\xi}+\frac1{1-i\xi}\right)=\frac1{1+\xi^2}.
+$$
+故 $A\delta_b(x)=\chi(x)e^{-|x-b|}/2$。它在 $b$ 的邻域处处非零，所以支撑不会只剩 $\{b\}$；但离开 $b$ 是光滑的。函数 $e^{-|x-b|}/2$ 的一阶导数在 $b$ 处跳了 $-1$，应用 $1-\partial_x^2$ 得到 $\delta_b$，对有 $\chi$ 的版本则至多再加光滑项。微分不添波前，故输出在 $b$ 的正负两方向都须已有奇性；与 (8.5) 合起来恰等于 $\operatorname{WF}(\delta_b)$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 紧支撑分布的 $\widehat u$ 至多多项式增长，所以 $e^{-|\xi|^2}\widehat u(\xi)$ 乘任何有限次的 $|\xi|$ 幂都绝对可积。式 (8.2) 可逐阶作 $x$ 导数；导数打在 $\chi$ 上不影响可积性，打在平面波上只增一个有界阶数的频率幂。因此输出光滑且支撑在 $\operatorname{supp}\chi$ 内。式 (8.5) 只说不会新增输入没有的波前；这里用全方向的任意次下降排除了输入原有的波前。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** $F$ 的 Jacobian 行列式为一，由测试配对可写 $\langle F^*u,\phi\rangle=\int \phi(x_1,-x_1^2)\,dx_1$，支撑是整个图形 $x_2=-x_1^2$。原分布的波前只在 $y_2=0$，方向为 $\lambda(0,1)$，$\lambda\ne0$；乘 $DF(x)^{\mathsf T}$ 得 $\lambda(2x_1,1)$。图形定义函数 $x_2+x_1^2$ 的微分也是 $(2x_1,1)$；第六章的非消失图形密度给完全相同的余法向。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 流为 $\Phi_t(y)=(e^t y_1,e^{-t}y_2)$。由 $\delta(e^{-t}x_1-1)=e^t\delta(x_1-e^t)$，得到 $u(t,x)=e^t\delta(x_1-e^t)$；因子来自在 $x_1$ 上对点质量测试，并非对普通函数再乘 Jacobian。空间波前是在 $x_1=e^t$ 的全部 $\xi=(\lambda,0)$，其中 $\lambda\ne0$。时空再加 $\tau=-e^t\lambda$，所以时空余法向为 $\lambda(-e^t,1,0)$，也就是断面 $x_1-e^t=0$ 的微分。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 剪切流 $\Phi_t(y)=(y_1+t y_2,y_2)$，故 $u(t,x)=1_{\{x_1-tx_2>0\}}$。初始法向 $(1,0)$ 乘 $D\Phi_t^{-\mathsf T}$ 得 $(1,-t)$，恰与固定时间对 $x_1-tx_2$ 求微分一致。在断面上，时空法向为 $\lambda(-x_2,1,-t)$、$\lambda\ne0$；它由直接时空微分给出，或用 $\tau=-b\cdot\xi=-\lambda x_2$ 得到。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 流是 $\Phi_t(y)=y+t$，$w=e^{-t^2/2}$，因此
+$$
+u(t,x)=e^{-t^2/2}\delta(x-t)+e^{-t^2/2}\int_0^t e^{s^2/2}\,ds .
+$$
+第二项光滑，第一项的系数无零点。时空波前恰为 $(t,t;\lambda(-1,1))$，$\lambda\ne0$，是 $x-t=0$ 的余法向。可用 $\partial_t+\partial_x$ 在这条点质量上恰相消检验等式，剩下的时间系数与零阶项相消；第二项满足普通带源的一阶方程。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 直接时间积分给 $u(t,x)=t\delta_0(x)$。在 $t=0$ 固定时刻，它是零空间分布，空间波前为空；在 $t\ne0$ 时则有空间点质量的全部方向。作为时空分布，$\operatorname{WF}(1\otimes\delta_0)$ 由乘积窗计算，等于 $\{(t,0;0,\xi):\xi\ne0\}$。乘以 $t$ 不会扩大波前，且在 $t\ne0$ 不改变它；波前集是闭集，所以这些点的 $t\to0$ 极限仍在波前内。故时空波前在 $(0,0)$ 仍有 $(0,\xi)$，而空间初值并没有这些奇性。这里是奇异源把奇性输入了方程。
+
+</div>

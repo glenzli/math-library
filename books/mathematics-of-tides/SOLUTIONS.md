@@ -472,3 +472,96 @@ $$
 **练习 7.5 解。** 模态方程为 $\ddot\eta+\omega^2\eta=\omega^2 a_0\cos(\omega t)$。将 $\eta=(a_0\omega/2)t\sin(\omega t)$ 代入，二阶导数与 $\omega^2\eta$ 中含 $t$ 的项抵消，剩下所需的 $\omega^2a_0\cos(\omega t)$；它也满足 $\eta(0)=\dot\eta(0)=0$，由唯一性即为解。若外势只有空间常数项，则 $\Phi_x=0$，从零水位偏差、零速度出发毫无驱动。对充分光滑的解，也可把水量方程乘 $g\eta$、速度方程乘 $Hu$ 并积分：总二次能量的边界通量因两端速度为零而消失，初始能量零使解一直为零。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** $c=\sqrt{gH}$，宽度相同而水深四倍，故 $Y_2=2Y_1$。由 (8.4)，$R=-1/3$、$T=2/3$，反射水位分量相对入射反相。反射能流比例 $R^2=1/9$，透射比例 $(Y_2/Y_1)T^2=2(4/9)=8/9$，正好相加为一。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 从槽内入射到右端时，封闭条件是 $q=0$。由 (8.2)，$\widehat\eta_-=\widehat\eta_+$，反射比 $R=1$，端点水位振幅是入射的两倍。沿槽平均净能流为入射与返回之差，因两个振幅模相同而为零。若右端改为给定零水位，则 $\widehat\eta_-=-\widehat\eta_+$，反射比 $-1$，端点水位为零；平均净能流仍为零。两类端点均全反射，但水位相位不同。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 未归一的两侧入射水位记为 $a_1,a_2$，出射水位记为 $b_1,b_2$。接缝要求 $a_1+b_1=a_2+b_2$ 及 $Y_1(a_1-b_1)=Y_2(b_2-a_2)$。解线性方程后，改用 $\widetilde a_j=\sqrt{Y_j}a_j$、$\widetilde b_j=\sqrt{Y_j}b_j$，得到
+$$
+\binom{\widetilde b_1}{\widetilde b_2}
+=\begin{pmatrix}R&U\\U&-R\end{pmatrix}
+\binom{\widetilde a_1}{\widetilde a_2},
+\qquad
+R=\frac{Y_1-Y_2}{Y_1+Y_2},\quad
+U=\frac{2\sqrt{Y_1Y_2}}{Y_1+Y_2}.
+$$
+$R^2+U^2=1$ 且两行内积为零，所以这个实矩阵作用于复振幅时也是幺正的，出射平方范数等于入射平方范数。乘共同的 $g/2$ 后正是两侧合计能流守恒。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 若 $\theta=\pi/2$，则 $Y_{\rm in}=Y_2^2/Y_3=36/18=2=Y_1$，故 $R=0$。若 $\theta=\pi$，$\sin\theta=0$、$\cos\theta=-1$，从 (8.5) 得 $Y_{\rm in}=Y_3=18$，左侧 $R=(2-18)/(2+18)=-4/5$。同一组槽段，在两种频率下看进去完全不同。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 分子分母同乘分母的共轭，分子实部为 $Y_3\cos^2\theta+Y_3\sin^2\theta=Y_3$；所以
+$$
+\operatorname{Re}Y_{\rm in}
+=\frac{Y_3}{\cos^2\theta+(Y_3/Y_2)^2\sin^2\theta}>0 .
+$$
+由于 $|Y_1+Y_{\rm in}|^2-|Y_1-Y_{\rm in}|^2=4Y_1\operatorname{Re}Y_{\rm in}>0$，分母非零且 $|R|<1$。这一严格性使用了右槽 $Y_3>0$ 且右方没有入射波。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** $\omega_H^2=g/(\mathcal I S)=4/16=1/4$，故角频率 $\omega_H=1/2$。方程中乘 $\dot\eta_b$ 的阻尼系数是 $\mathcal D/\mathcal I=1/4$；若把二阶方程的阻尼项写为 $2\gamma\dot\eta_b$，则 $\gamma=1/8$。当所给口门水位为零，(9.3) 得 $\dot E=-q^2/2$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 两条水道分别满足 $\mathcal I\dot q_j+\mathcal Dq_j=g(\eta_o-\eta_b)$，而 $S\dot\eta_b=q_1+q_2$。设总流量 $q=q_1+q_2$，将两式相加再除以二，得到等效 $\mathcal I_{\rm eff}=\mathcal I/2$ 和 $\mathcal D_{\rm eff}=\mathcal D/2$，故无阻尼固有频率是 $\sqrt{2g/(\mathcal I S)}$，为单水道的 $\sqrt2$ 倍。两式相减则给
+$$
+q_1(t)-q_2(t)=(q_1(0)-q_2(0))e^{-t\mathcal D/\mathcal I}.
+$$
+当 $\mathcal D=0$ 时差值不衰减；它不进入盆内蓄量的变化。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** $\omega_H=1/2$、$g/Y=2$。在此频率，$Z=\mathcal D=g/Y$，故 $H_r=RH_i=0$，$\widehat q=2gH_i/(2+2)=2H_i$。由 $\widehat\eta_b=i\widehat q/(\sigma S)$，盆内振幅为 $iH_i/2$。入射平均能流 $gY|H_i|^2/2=4|H_i|^2$，而水道平均损失 $\mathcal D|\widehat q|^2/2=4|H_i|^2$，两者相同；盆内复振幅的模并不等于入射水位的模。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 写 $d=\mathcal D+g/Y$。吸收峰的分母是 $d^2$；恰为一半时，分母等于 $2d^2$，即 $|g/(\sigma S)-\mathcal I\sigma|=d$。函数 $g/(\sigma S)-\mathcal I\sigma$ 从正无穷严格降到负无穷，故两符号各给一个正根：
+$$
+\sigma_-=\frac{\sqrt{d^2+4\mathcal I g/S}-d}{2\mathcal I},
+\qquad
+\sigma_+=\frac{\sqrt{d^2+4\mathcal I g/S}+d}{2\mathcal I}.
+$$
+差为 $d/\mathcal I$，乘积为 $g/(\mathcal I S)=\omega_H^2$。$\mathcal D=0$ 时吸收恒零，不会用半峰值定义这组频率。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 停止入射后，$\eta_b$ 满足 $\mathcal I\ddot\eta_b+(\mathcal D+g/Y)\dot\eta_b+(g/S)\eta_b=0$。三个系数都正：若特征根为实数，和负、积正，所以都负；若为复共轭，实部等于根和的一半，即 $-(\mathcal D+g/Y)/(2\mathcal I)$。重根时多一个 $t$ 因子也不影响指数趋零。因此 $\eta_b\to0$ 且 $q=S\dot\eta_b\to0$。按 (9.3) 与 (9.4) 积分，能量末值为零，故
+$$
+\int_0^\infty(\mathcal D+g/Y)q(t)^2\,dt
+=E(0)=\tfrac12\mathcal I q(0)^2+\tfrac12gS\eta_b(0)^2 .
+$$
+若水道没有损失，这份能量全部以离开口门的波流出。
+
+</div>

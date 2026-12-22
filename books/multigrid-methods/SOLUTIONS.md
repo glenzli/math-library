@@ -538,3 +538,76 @@ $$
 $\theta\to1$，而 $1-\theta=O(\varepsilon)$，所以后二项在分母除以 $2\varepsilon$ 后趋零，整个商趋 $1$。另一方面，$\|S\|_A\le1$、$\|C_{\rm lin}\|_A\le1$，故范数至多 $1$；夹逼得到所求极限。两种方法都精确求解各自的 Galerkin 粗问题，差别在直线粗空间没给这个低能量方向留下合适的粗表示。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 中心总边权 $d=2+3+6+1=12$。三条粗边 $(1,2),(1,3),(2,3)$ 的权依次为 $1/2,1,3/2$；三条地边依次为 $1/6,1/4,1/2$。当粗值为 $(1,0,-1)$ 时，调和中心值是 $(2\cdot1+3\cdot0+6(-1))/12=-1/3$。原图能量为 $2(4/3)^2+3(1/3)^2+6(2/3)^2+(1/3)^2=20/3$。由粗边和地边直接相加，能量为 $(1/2)\cdot1^2+1\cdot2^2+(3/2)\cdot1^2+(1/6)\cdot1^2+(1/2)\cdot1^2=20/3$。这两个能量相同，虽然后者已经没有中心变量。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 取端值 $u_0,u_3$，两个中点无注入，于是沿正向的电流 $I=a(u_0-u_1)=b(u_1-u_2)=c(u_2-u_3)$。把三个等式分别除以边权再相加，得 $u_0-u_3=I(a^{-1}+b^{-1}+c^{-1})$。因此端点间新增的导电权为 $(a^{-1}+b^{-1}+c^{-1})^{-1}$。只发生在端点上的其他边不参与这两个中点的调和方程，在上述 Schur 补中原样保留。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 第一条路径经串联后给 $2\cdot6/(2+6)=3/2$，第二条给 $3\cdot3/(3+3)=3/2$。两条合并即保留两点之间的一条权三的粗边。点一接地边仍是权一；于是
+$$
+S=\begin{pmatrix}4&-3\\-3&3\end{pmatrix}.
+$$
+两个中点不相连，各自的最小化在固定端值后互不牵扯；顺序也不会影响得到的粗矩阵。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 端点方程是 $w_i(u_i-u_f)=1$、$w_j(u_j-u_f)=-1$。相加后，中心没有流向公共地的净电流；由于地权 $w_0>0$，必有 $u_f=0$。于是 $u_i=1/w_i$、$u_j=-1/w_j$，电阻是 $1/w_i+1/w_j$。约化后
+$$
+S=\operatorname{diag}(w_i,w_j)-\frac1{w_0+w_i+w_j}
+\binom{w_i}{w_j}(w_i,w_j).
+$$
+向量 $(1/w_i,-1/w_j)^{\mathsf T}$ 与 $(w_i,w_j)^{\mathsf T}$ 的内积为零，故被减的秩一项消失，$S$ 作用的结果仍为源向量 $(1,-1)^{\mathsf T}$，直接核对了电位差。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 内点矩阵 $A=\begin{pmatrix}2&-1\\-1&1\end{pmatrix}$。因此 $D=2$、$B=-1$、$S=1-1/2=1/2$。右端 $f_F=1,f_C=0$，所以转移后的右端是 $0-(-1)(1/2)\cdot1=1/2$，得到粗值 $y=1$。再用 (8.3) 求 $z=(1+y)/2=1$。若忽略载荷转移则解出 $y=0$，无论将它用无源延拓还是有源重建接回，都不是原方程的解。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** $D=4$、$S=5-(-2)^2/4=4$，精确延拓的细分量为 $1/2$。由相似块分解，预条件后的两个特征值为 $D/\widetilde D=1/2$ 和 $S/\widetilde S=2$，条件数为 $4$。因为两块都是标量，最佳比较常数分别是 $\alpha_D=\beta_D=2$ 与 $\alpha_S=\beta_S=1/2$，代入 (9.3) 正好取到两个端点。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 细分量从 $1/2$ 改成 $1$，故误差标量 $E=1/2$。由于 $D=S=4$，归一误差 $\epsilon=\sqrt4\,(1/2)/\sqrt4=1/2$。两个特征值为 $(9+\sqrt{17})/8$ 与 $(9-\sqrt{17})/8$，乘积为一，所以条件数为 $(9+\sqrt{17})/(9-\sqrt{17})$。虽然两块求解都精确，但延拓改变后谱不再全为一。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 唯一删边沿两条单位权边走，路径电阻和为二，因此每条保留路径边的额外系数 $2w$，$\Gamma=2w$。取 $x=(1,0,-1)$，地边的能量为零，保留两边能量合计为二，删边原能量为 $4w$。故完整能量等于 $(1+2w)$ 乘保留能量；这是取等的向量。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 两条删边各沿两条单位边绕行，每条路径的系数为 $2\varepsilon$。边 $2$–$3$ 两条路径都经过，额外系数为 $4\varepsilon$；两端的链边各只经过一次，额外系数为 $2\varepsilon$。地边不经过，故 $\Gamma=4\varepsilon$。由命题 9.3，$\widetilde S\preceq S\preceq(1+4\varepsilon)\widetilde S$；精确细块和延拓令细谱固定为一，粗谱落在 $[1,1+4\varepsilon]$，从而总条件数不超过 $1+4\varepsilon$。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 这里 $D=1$、$S=\delta^2$，理想延拓细分量为零，故普通误差就是 $\sqrt\delta\to0$。能量归一却得到 $\epsilon=\sqrt\delta/\delta=\delta^{-1/2}\to\infty$。由 (9.4)，$\lambda_+(\epsilon)\ge1+\epsilon^2$；它和倒数分别为预条件矩阵的两端特征值，故条件数至少为 $(1+\delta^{-1})^2\to\infty$。粗块中这个方向的原始能量很小，绝对值很小的细误差仍会压过它。
+
+</div>

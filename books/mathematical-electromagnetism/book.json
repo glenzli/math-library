@@ -49,6 +49,16 @@
       "title": "第七章　真空 Maxwell 方程怎样限制传播速度"
     },
     {
+      "id": "maxwell-energy-sources-and-conductivity",
+      "title": "第八章　场能流出去、变成热，还是由电流送进来",
+      "file": "08_maxwell_energy_sources_and_conductivity.md"
+    },
+    {
+      "id": "lossy-periodic-maxwell-resolvent",
+      "title": "第九章　把电流按一个频率驱动，什么时候场有唯一响应",
+      "file": "09_lossy_periodic_maxwell_resolvent.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

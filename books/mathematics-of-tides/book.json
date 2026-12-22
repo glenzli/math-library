@@ -49,6 +49,16 @@
       "title": "第七章　海盆的水位怎样偏离平衡潮"
     },
     {
+      "id": "long-wave-matching-and-flux",
+      "title": "第八章　潮波过了深浅交界，水位和能量各剩多少",
+      "file": "08_long_wave_matching_and_flux.md"
+    },
+    {
+      "id": "helmholtz-basin-and-radiation-damping",
+      "title": "第九章　通过窄口接海，整片海盆怎样一同起落",
+      "file": "09_helmholtz_basin_and_radiation_damping.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

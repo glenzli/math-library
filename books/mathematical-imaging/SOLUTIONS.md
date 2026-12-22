@@ -425,3 +425,102 @@ $$
 平方可求和不同于步长本身可求和，不能据此证明序列是 Cauchy 列。例如可让一个有界序列在第 $j$ 段分 $2^j$ 个等步从 $0$ 走到 $1$ 或反向走，奇偶段交替。每段的步长平方之和是 $2^{-j}$，全程也可求和，但序列无限次回到 $0$ 与 $1$。要证明具体迭代整列收敛，还需用它的固定点结构或最优解唯一性等额外信息。
 
 </div>
+
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**8.1** 由于 $|sn_\alpha+tn_\alpha^\perp|^2=s^2+t^2$，
+$$
+Rf(\alpha,s)=e^{-as^2}\int_{\mathbb R}e^{-at^2}dt=\sqrt{\frac{\pi}{a}}\,e^{-as^2}.
+$$
+用本章的 Fourier 规范，一维高斯的变换是 $\sqrt{\pi/a}\,e^{-\sigma^2/(4a)}$，故 $\widehat{Rf}(\alpha,\sigma)=(\pi/a)e^{-\sigma^2/(4a)}$。另一方面二维高斯按坐标分离，给 $\widehat f(\xi)=(\pi/a)e^{-|\xi|^2/(4a)}$，在 $\xi=\sigma n_\alpha$ 处取同一个值。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**8.2** 分解 $z=(z\cdot n_\alpha)n_\alpha+(z\cdot n_\alpha^\perp)n_\alpha^\perp$。代入线积分后，在 $t$ 变量平移 $z\cdot n_\alpha^\perp$，因此 $Rf_z(\alpha,s)=Rf(\alpha,s-z\cdot n_\alpha)$。总积分用正交换元得到 $\int Rf(\alpha,s)ds=\int_{\mathbb R^2} f(x)dx$。第一矩中同一换元把 $s$ 改成 $x\cdot n_\alpha$，故
+$$
+\int s\,Rf(\alpha,s)ds=n_\alpha\cdot\int_{\mathbb R^2}x f(x)dx.
+$$
+当 $\int |f(x)|(1+|x|)\,dx<\infty$ 时，这两次交换都正当。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**8.3** 改变 $s$ 的符号在 Fourier 空间反转 $\sigma$，故 $\widehat{Rf}(\alpha+\pi,\sigma)=\widehat{Rf}(\alpha,-\sigma)$。乘子 $|\sigma|$ 是偶函数，换元再取逆变换便有 $g_{\alpha+\pi}(s)=g_\alpha(-s)$。因 $n_{\alpha+\pi}=-n_\alpha$，两角在 $x$ 的反投影项实际相同：
+$$
+g_{\alpha+\pi}(x\cdot n_{\alpha+\pi})=g_\alpha(x\cdot n_\alpha).
+$$
+所以整周积分是半周积分的两倍，前因子应为 $1/(4\pi)$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**8.4** 上界是 $M/B+\delta\sqrt{B/(2\pi)}$。让 $M/B$ 与 $\delta\sqrt B$ 同阶，选 $B=(M/\delta)^{2/3}$。代入得
+$$
+\|f_B^e-f\|_2\le\left(1+\frac1{\sqrt{2\pi}}\right)M^{1/3}\delta^{2/3}.
+$$
+这不是声称 $B$ 恰为上界的精确最优值，而是在两个误差来源之间取得同一个量级。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**8.5** 在线积分内把平行坐标平移 $x\cdot n_\alpha^\perp$，得到 $\int f(x+t n_\alpha^\perp)\,dt$。令 $y=x+t n_\alpha^\perp$，随着半周法向和有符号的 $t$ 变化，除零点外每个 $y$ 出现一次，Jacobian 是 $|t|=|x-y|$。于是
+$$
+B_0f(x)=\int_{\mathbb R^2}\frac{f(y)}{|x-y|}\,dy .
+$$
+对 Schwartz 函数，原点型奇性在二维可积，远处由快速衰减控制。取高斯在 $x=0$，用练习 8.1 得 $B_0f(0)=\pi\sqrt{\pi/a}$，而 $f(0)=1$ 与 $a$ 无关。因而不存在一个固定乘法常数能在所有 $a>0$ 上改正这件事；缺的是频率滤波，不是单独一个常数。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**9.1** 令 $f=\partial_{n_{\alpha_1}^\perp}\cdots\partial_{n_{\alpha_m}^\perp}\varphi$。这些常系数导数可交换；在第 $i$ 个方向，将对应导数移到最外层，在积分直线内便是对 $t$ 的总导数。其原函数沿该直线紧支撑，故投影恒为零。另一方面
+$$
+\widehat f(\xi)=i^m\left(\prod_{i=1}^m \xi\cdot n_{\alpha_i}^\perp\right)\widehat\varphi(\xi).
+$$
+$\widehat\varphi(0)=\int\varphi\ne0$，所以在零点的小邻域中仍不为零；有限条直线没有覆盖任何开球，故可在该邻域挑到使所有内积非零的 $\xi$。于是 $f\ne0$。有限角列表并不含任何开角区间，故不与定理 9.1 矛盾。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**9.2** 取非零非负实光滑小凸起 $\psi$，支撑在以 $(0,1)$ 为中心、半径 $1/4$ 的球内。它和它的反射球都不与 $\overline{\mathcal C_I}$ 相交。令 $\widehat f(\xi)=\psi(\xi)+\psi(-\xi)$，是实偶的光滑紧支撑函数，故其逆变换是非零实 Schwartz 函数；实性也可直接看出正弦项成对抵消。它的频谱在可见域及原点为零，故切片定理给零投影。若 $f$ 紧支撑，这将与定理 9.1 比较 $f$ 和零函数所得的唯一性矛盾。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**9.3** 取光滑紧支撑的非负 $b$，在 $\operatorname{supp}\varphi$ 上至少等于 $\sup|\varphi|$，例如用一个在该紧集附近取一的光滑截断乘这个常数。令 $g_N^\pm=b\pm f_N$。由于 $|f_N|\le|\varphi|$，二者非负，且支撑都包含在同一个紧集中。差正好为 $2f_N$；由（9.1）知，投影差在可见数据的 $L^2$ 范数中趋于零，图像差在 $L^2$ 中却趋于 $\sqrt2\|\varphi\|_2>0$。故单靠非负性不能得到所要求的连续逆。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**9.4** 由命题 9.4 与二维 Plancherel，
+$$
+\|(f_N)_{\rm vis}\|_2^2=(2\pi)^{-2}
+ \int_I\int_{\mathbb R}|\widehat{Rf_N}(\alpha,\sigma)|^2\,|\sigma|\,d\sigma\,d\alpha .
+$$
+定理 9.3 证明给 $|\widehat{Rf_N}|\le C_K(1+N+|\sigma|)^{-K}$。带 $|\sigma|$ 权的积分至多为常数乘
+$$
+\int_0^\infty r(1+N+r)^{-2K}\,dr
+=(1+N)^{2-2K}\int_0^\infty t(1+t)^{-2K}\,dt .
+$$
+取 $K>1$，最后积分有限，前因子趋于零；从而填零图趋于零，而（9.1）说明这组原图范数趋于正数。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**9.5** 对任一阶数 $|\beta|\le j$ 的偏导，乘积公式把 $\partial^\beta f_N$ 写成固定的包络导数乘振荡项的和；每次落在振荡项上的导数至多给一个 $N$ 因子，故 $\|\partial^\beta f_N\|_2\le C_j N^j$。因此 $N^{-j}f_N$ 的 $H^j$ 范数有统一上界。又由（9.1），$\|u_N\|_2\ge cN^{-j}$ 对充分大的 $N$ 成立，而 $\|Ru_N\|_{\mathrm{data}}\le C_K N^{-j-K}$ 对任意整数 $K\ge1$ 成立（在本题数据域 $I$ 上）。若有题设估计，固定任意 $\eta>0$，选 $K$ 使 $\eta(j+K)>j$，代入后右边衰减严格更快，不能界住 $cN^{-j}$。这证明了这类 Hölder 型误差界的失败，不是否定紧支撑先验下的唯一性。
+
+</div>

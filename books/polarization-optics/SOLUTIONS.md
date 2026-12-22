@@ -500,3 +500,81 @@ $$
 重排给第一个不等式，第二个是 $G$ 内积下的 Cauchy–Schwarz。若 $p=q$，非扩张结论直接成立；否则除以 $\|p-q\|_G$ 得 $\|p-q\|_G\le\|x-y\|_G$。它是在同一个固定 $G$ 下，从两份原始 Stokes 估计到两份合法重建的稳定性；这里的 $x,y$ 不是直接的原始光强向量，也没有改变测量架再比较结果。
 
 </div>
+
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**9.1** 有 $a=1/\sqrt2$、$\boldsymbol b=\boldsymbol e_3/\sqrt2$，所以半角为 $\pi/4$，球上绕第三轴转 $\pi/2$。直接乘 Jones 向量，$\sigma_3(1,0)^T=(0,i)^T$，故 $Uu=(1,1)^T/\sqrt2$。其对角强度相等、非对角相关项为 $1/2$ 且为实数，归一化 Stokes 坐标为 $(0,1,0)$，即原来的 $\boldsymbol e_1$ 转到了 $\boldsymbol e_2$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**9.2** 用（9.1）的矩阵关系，$AB=-\sigma_1\sigma_2=-i\sigma_3$，$BA=-\sigma_2\sigma_1=i\sigma_3$。两者相差负号，故都在 Stokes 球上给绕第三轴的半圈旋转。Jones 输出本身相差相位 $\pi$，而相干矩阵中的负号一左一右抵消。若与同一相干参照合束，交叉项可随相位差 $\pi$ 而变号；如果没有参照，仅靠选用不同检偏轴仍看不出这两个负号。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**9.3** 样品输出仍为单位范数，其归一化相干矩阵是 $Uuu^\dagger U^\dagger$，不依赖 $\phi$。但与同一个 $Uu$ 参照合束时，
+$$
+\|Uu+e^{i\phi}Uu\|^2=|1+e^{i\phi}|^2=2+2\cos\phi .
+$$
+例如 $\phi=0$ 时为 $4$，$\phi=\pi$ 时为零。这个结果是在与参照比较支路相位，不是在单束光中读出绝对相位。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**9.4** 取 $R=R_2(-\pi/2)R_1(-\pi/2)$。右边先把 $\boldsymbol e_1,\boldsymbol e_2,\boldsymbol e_3$ 分别送到 $\boldsymbol e_1,-\boldsymbol e_3,\boldsymbol e_2$；左边再把它们送到 $\boldsymbol e_3,\boldsymbol e_1,\boldsymbol e_2$，正合要求。光束要先过轴角 $0$、延迟 $-\pi/2$ 的波片，再过轴角 $\pi/4$、延迟 $-\pi/2$ 的波片。若延迟按非负角度表示，两处都可用 $3\pi/2$ 来实现相同球旋转。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**9.5** $|\boldsymbol b|=\sqrt3/2$，故轴为 $(1,1,1)/\sqrt3$，角度 $2\pi/3$。对 $\boldsymbol e_1$，式（9.3）的三项分别是 $-\boldsymbol e_1/2,\ (1,1,1)/2,\ (0,1,-1)/2$，相加为 $\boldsymbol e_2$；循环换标得到 $\boldsymbol e_2\mapsto\boldsymbol e_3,\ \boldsymbol e_3\mapsto\boldsymbol e_1$。整体变号使 $U$ 变成 $-U$，而（9.3）的三项都不变；每个 Jones 输出变号，球上的旋转不变。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**10.1** 第一对正交，$\langle u_1,u_2\rangle=0$，所以 $B_{123}=0$，没法对它定义辐角。依次投影时，只要经过这对正交偏振的直接投影就会被消光。输出绝对值为零时，所有候选相位乘零都给同一个结果，不能把这个情形特殊规定成零相移并据此解释干涉。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**10.2** $u_1$ 给纯横偏振，即 $\boldsymbol e_1$；$u_2$ 的相关项为实数 $1/2$，给 $\boldsymbol e_2$；$u_3 u_3^\dagger$ 的 $xy$ 项为 $-i/2$，由第三章的符号给 $\boldsymbol e_3$。直接算
+$$
+B_{123}=\frac1{\sqrt2}\cdot\frac{1+i}{2}\cdot\frac1{\sqrt2}
+=\frac{1+i}{4}.
+$$
+闭链相位为 $\pi/4$。实际投影 $1\to2\to3\to1$ 的振幅乘积为 $(1-i)/4$，而反向路径为 $(1+i)/4$。两者强度一样，复相位相反。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**10.3** 三个向量在同一个过球心的平面里，标量三重积为零，任意两者内积为 $\cos(2\pi/3)=-1/2$。故（10.1）给 $B_{123}=(1-3/2)/4=-1/8$，相位为 $\pi$ 模 $2\pi$。每对重叠的模为 $\sqrt{(1-1/2)/2}=1/2$，乘积模正是 $1/8$，但相位相加不是模的乘积。按这个路径取最短大圆边会在赤道上绕一圈，球冠面积为 $2\pi$；其半面积也给 $\pi$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**10.4** 在这条纬线上，连接一形式为 $\sin^2(\pi/6)d\varphi=\tfrac14 d\varphi$，积分是 $\pi/2$。同样，$\theta\le\pi/3$ 的球冠面积为 $2\pi(1-\cos(\pi/3))=\pi$，取一半得 $\pi/2$。在沿途换成 $v=e^{-i\varphi}u$ 后，
+$$
+\frac1i v^\dagger dv=\frac1i u^\dagger du-d\varphi,
+$$
+故闭路积分减去 $2\pi$，而该相位因子在首末相同，模 $2\pi$ 的相位不变。这样选的代表只需在路径上光滑，不要求延伸到球冠顶点。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**10.5** 对 $1\to2\to3\to1$，样品复振幅 $A=(1-i)/4$；反向 $A'=(1+i)/4$。两者都有 $|A|^2=1/8$，但用同一个参照 $e^{i\pi/2}u_1$ 时，交叉项是 $2\operatorname{Re}(-iA)$，对两个方向分别是 $-1/2,+1/2$。故总强度分别是 $5/8,13/8$。不合束时，样品自己的相干矩阵在两种情形都为 $(1/8)u_1u_1^\dagger$，其强度和偏振读数均相同，不能据此分辨路径方向。
+
+</div>

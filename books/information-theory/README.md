@@ -14,6 +14,8 @@
 6. [有限信道的数据处理不等式](06_data_processing_for_finite_channels.md)
 7. [长记录的主要概率并不摊在所有可能结果上](07_typical_sequences_and_entropy_rate.md)
 8. [把一份无噪记录写短，少写的比特从哪里来](08_lossless_source_coding_and_kraft.md)
+9. [先合并最少见的两个符号，为什么总是对的](09_huffman_trees_and_weighted_prefix_optimality.md)
+10. [不用展开整棵词树，也能逐步缩成一段区间](10_arithmetic_intervals_and_model_mismatch.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,3 +24,5 @@
 与《概率论与数理统计》《凸优化》并读，后续只处理普通信源、统计及通信数学。
 
 第七章从独立信源推进到有限平稳 Markov 信源，说明熵率与典型序列的关系。第八章建立 Kraft 长度条件与前缀平均长度界，区分零错误的可变长编码和错误概率趋零的定长模型。后续可读离散信道编码、率失真与连续信息量。
+
+第九章证明 Huffman 合并给最小平均前缀长度，第十章用有理概率区间解释逐字符算术编码、格子对齐开销与概率模型失配。

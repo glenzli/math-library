@@ -503,3 +503,67 @@ $$
 $C$ 是 Sylow $3$ 子群，限制在 $3$-主部分上单射到 $H^2(C_3,\mathbb Z)\cong\mathbb Z/3$。又 $A_4/V$ 有阶 $3$，商映射限制到 $C$ 为同构，因为 $C\cap V=\{1\}$。因此由商映射拉回的 $H^2(A_4/V,\mathbb Z)$，再限制到 $C$ 时给一个同构，特别是实际得到一个非零的 $3$-主类。所以 $H^2(A_4,\mathbb Z)\cong\mathbb Z/3$。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**练习 18.1 解答。** 从第 $3$ 项到第 $0$ 项写为 $R\xrightarrow{x^2}R\xrightarrow{x^4}R\xrightarrow{x^2}R\to R/(x^2)\to0$，再向左同样交替。与 $k=R/(x)$ 张量后，每个 $x^2,x^4$ 都作用为零，故复形在每个非负次数都是一维且微分为零，$\dim_k\operatorname{Tor}^R_i(R/(x^2),k)=1$ 对所有 $i\ge0$ 成立。在零次这也等于 $(R/(x^2))\otimes_R k\cong k$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**练习 18.2 解答。** 在 $S=k[x,y]$ 中 $xy$ 非零因子，乘 $x$ 与乘 $y$ 给矩阵分解。降到 $R$ 后，$\cdots\xrightarrow{x}R\xrightarrow{y}R\xrightarrow{x}R\to M\to0$ 为所求。张量 $N\cong k[x]$，正奇数次向右的微分为乘 $x$，单射，所以奇数次 Tor 为零；正偶数次向右的微分为乘 $y=0$，其入边像为 $xN$，故偶数次 Tor 是 $N/xN\cong k$。零次张量同样为 $k$，但理由是取最右微分的余核。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**练习 18.3 解答。** 此时 $R=k[x,y]/(xy,x^2)$，所有周期映射是乘 $x$。$y$ 非零且 $xy=0$，故 $y$ 在核内；它却不属于 $(x)$，因为再模 $x$ 后在 $k[y]$ 中仍非零。于是核严格包含像。定理的关键是由 $Au=ABv$ 消去 $A$；本例 $A$ 本身乘 $x$，已把非零的 $y$ 杀掉，无法消去。相邻乘积为零只建立复形，并不足以给正合性。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**练习 18.4 解答。** 直接相乘，两非对角项分别为 $-xz+zx$ 与 $zy-yz$，都为零；两个对角项为 $xy-z^2$，反乘也一样，故 $AB=BA=fI_2$。在 $S$ 中 $f$ 非零因子。$R$ 也是整环：局部化前 $k[x,y,z]/(xy-z^2)$ 的各元素可唯一写成关于 $z$ 次数小于二的式子；送 $x=s^2,y=t^2,z=st$ 后，不同的基单项式 $x^iy^j z^\epsilon$ 映成不同的 $s^{2i+\epsilon}t^{2j+\epsilon}$，故嵌入 $k[s,t]$，局部化后仍为整环。定义 $\psi:R^2\to R$ 为 $\psi(u,v)=-zu+xv$，其像为 $(x,z)$。它是 $\bar B$ 的第二行；若 $\psi(u,v)=0$，由 $xy=z^2$ 得 $x(yu-zv)=z(zu-xv)=0$，因 $x\ne0$ 得第一行也为零。故 $\ker\psi=\ker\bar B=\operatorname{im}\bar A$，余核 $M\cong(x,z)$。它有 (18.2) 的每次秩二分解。剩余域上三个坐标都为零，所以所有微分消失，$\operatorname{Tor}^R_i(M,k)\cong k^2$ 对 $i\ge0$ 成立。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**练习 18.5 解答。** 把单位条目用换行列移到首位，先缩放成 $1$，再用行列消元把同一行、列的其余条目清零。同步用这些基变换的逆方向改写 $B$，(18.1) 保持成立。写 $B$ 成相同分块，$AB=fI_{P_0}$ 迫使首行是 $(f,0)$，$BA=fI_{P_1}$ 迫使首列是 $(f,0)^{\mathsf T}$，故 $B=f\oplus B'$。模 $f$ 后，这块的 $A$ 是恒等映射，余核为零；$B$ 为零，周期项成对由恒等映射相连，每对都可缩约。因此它不改变余核，并提供一个可删的非最小自由子复形。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1 解答。** 以 $S=k[x]$、$f=x^3$，取源 $(A,B)=(x,x^2)$、目标 $(C,D)=(x^2,x)$。选 $u_0=x,u_1=1$，则 $u_0A=x^2=Cu_1$，$u_1B=x^2=Du_0$，且诱导 $1\mapsto x$。若从 $M=R/(x)$ 先映入自由模，其像各坐标必在 $\operatorname{ann}_R(x)=(x^2)$ 内，再映入 $N=R/(x^2)$ 都变成零。因此非零的 $1\mapsto x$ 不能经自由模分解，也非零同伦。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2 解答。** $M_3$ 的生成元必须送到 $M_4$ 中被 $x^3$ 杀死的元素，所以像值基为 $x,x^2,x^3$。经自由模的像值恰是 $x^{5-3}M_4=x^2M_4$，由 $x^2,x^3$ 张成。因此稳定 Hom 一维，代表取 $1\mapsto x$。这也与 (19.4) 给出的 $\min(3,4,2,1)=1$ 一致。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3 解答。** 对 $(f,1)$，同一个分解作为源和目标，取 $s_0=0,s_1=1$，(19.2) 的两右端都等于一；余核是自由的 $R$，故恒等映射在稳定 Hom 中为零。对 $(1,f)$ 取 $s_0=1,s_1=0$，同样两式都等于一；这里余核本来就是零。一个是在商类别中变成零，另一个已经在通常模类别中为零。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4 解答。** $R\to M_a$ 的核是 $(x^a)$。映射 $R\to(x^a)$ 取乘 $x^a$，满射且核为 $(x^{m-a})$，故 $(x^a)\cong M_{m-a}$。同时对 $M_a,M_b$ 取这一步，(19.4) 中四个数 $a,b,m-a,m-b$ 只是换了次序，最小值不变。这与该自由分解的周期二相符；这里只比较指定对象的稳定映射维数。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5 解答。** 用奇偶统一记法，设 $u=d_Qs+sd_P$，而 $v:Q\to W$ 是分解映射，故 $vd_Q=d_Wv$。于是 $vu=d_W(vs)+(vs)d_P$，见证为 $vs$。若在另一侧复合分解映射 $w:V\to P$，由 $d_Pw=wd_V$ 得 $uw=d_Q(sw)+(sw)d_V$，见证为 $sw$。在余核侧，一旦某映射经有限自由模因子分解，无论先复合还是后复合，都经过同一个自由模。因此两边商掉的都是复合下保持的零映射，(19.3) 与复合相容。
+
+</div>

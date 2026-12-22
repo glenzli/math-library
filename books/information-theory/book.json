@@ -54,6 +54,16 @@
       "title": "第八章　把一份无噪记录写短，少写的比特从哪里来"
     },
     {
+      "id": "huffman-trees-and-weighted-prefix-optimality",
+      "file": "09_huffman_trees_and_weighted_prefix_optimality.md",
+      "title": "第九章　先合并最少见的两个符号，为什么总是对的"
+    },
+    {
+      "id": "arithmetic-intervals-and-model-mismatch",
+      "file": "10_arithmetic_intervals_and_model_mismatch.md",
+      "title": "第十章　不用展开整棵词树，也能逐步缩成一段区间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

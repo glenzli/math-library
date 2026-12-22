@@ -69,6 +69,16 @@
       "title": "第十一章　平面端、悬链面型端与通量"
     },
     {
+      "id": "quadratic-area-growth-and-logarithmic-cutoffs",
+      "file": "12_quadratic_area_growth_and_logarithmic_cutoffs.md",
+      "title": "第十二章　球内面积与对数截断：让无穷远的边界项消失"
+    },
+    {
+      "id": "bernstein-rigidity-and-normal-jacobi-fields",
+      "file": "13_bernstein_rigidity_and_normal_jacobi_fields.md",
+      "title": "第十三章　Bernstein 定理：整个极小图像为什么只能是平面"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
