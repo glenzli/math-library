@@ -12,10 +12,13 @@
 4. [把每个热带顶点放回同一张 Newton 图](04_regular_newton_subdivisions_and_duality.md)
 5. [两条热带曲线相交，如何用面积计数](05_transverse_tropical_intersections_and_mixed_area.md)
 
+6. [两条曲线重合时，重数落到哪里](06_stable_intersections_and_local_mixed_area.md)
+7. [热带折线上的点怎样提升回代数曲线](07_puiseux_valuations_and_initial_form_lifting.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-后续可由一般位置下的计数进入逐点稳定交叉，再学习赋值如何从代数曲线构造热带曲线。
+接下来可以研究首项有重根时何以仍能作 Puiseux 提升，以及为何适当改变代数方程的系数能实现非横交位置的稳定重数。

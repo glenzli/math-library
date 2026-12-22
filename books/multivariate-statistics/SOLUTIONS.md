@@ -271,3 +271,140 @@ $$
 它沿 $(1,3)^\top$ 的特征值为 $5/2$，垂直方向的特征值为 $0$。由命题 3.4，样本第一主轴的单位方向可取 $(1,3)^\top/\sqrt{10}$，与总体方向 $e_1$ 不平行。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 三个观测的样本均值是 $\bar x=4$，所以 $S=((1-4)^2+(3-4)^2+(8-4)^2)/2=13$。两条与常量向量垂直的对比不必先减均值，读数分别是
+$$
+\frac{1-3}{\sqrt2}=-\frac2{\sqrt2},
+\qquad
+\frac{1+3-2\cdot8}{\sqrt6}=-\frac{12}{\sqrt6}.
+$$
+两平方和是 $2+24=26$，等于 $2S$，与式（4.2）同一尺度。对随机样本，两条对比相互独立，且每一条服从 $\mathcal N_1(0,\sigma^2)$。所以 $2S/\sigma^2\sim\chi^2_2$，并且由定理 4.2，它与 $\bar X\sim\mathcal N_1(\mu,\sigma^2/3)$ 独立。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 矩阵的首个主子式是 $9$，行列式为 $36-9=27$，故它正定。因 $(n-1)S=4S\sim W_2(4,\Sigma)$，由式（4.4）与式（4.5），
+$$
+\mathbb ES_{12}=-3,\qquad
+\operatorname{Var}(S_{12})=\frac{9\cdot4+(-3)^2}{4}=\frac{45}{4},\qquad
+\operatorname{Cov}(S_{11},S_{12})=\frac{2\cdot9\cdot(-3)}4=-\frac{27}2 .
+$$
+方向 $v$ 的总体方差为 $v^\top\Sigma v=9+4+2(-3)=7$，所以 $4v^\top Sv/7\sim\chi^2_4$。由四个独立标准正态平方的方差相加，$\operatorname{Var}(\chi^2_4)=4(3-1)=8$，故 $\operatorname{Var}(v^\top Sv)=(7/4)^2\cdot8=49/2$。这与先把一组数据压成单个方向、再求该方向样本方差的抽样波动完全一致。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 写
+$$
+X=A\begin{pmatrix}G\\H\end{pmatrix},
+\qquad
+A=\begin{pmatrix}1&0\\2&1\\0&3\\1&-1\end{pmatrix}.
+$$
+两个与每个观测都正交的向量是 $v=(-2,1,-1/3,0)^\top$ 与 $w=(-1,0,1/3,1)^\top$：直接代入知 $A^\top v=A^\top w=0$，并且它们线性独立。矩阵 $A$ 的两列线性独立（例如取第一、第三行已给出可逆二阶子矩阵），故 $\Sigma=AA^\top$ 的秩为 $2$。按式（4.3）与式（4.4），$n=2$ 时 $S$ 的秩几乎处处为 $1$，$n\ge3$ 时为 $2$。这两种秩都小于 $4$，故都不能用四维样本协方差的普通逆。这里的两个零方向是总体本身缺失的方向，不是多观察几次就能补上的噪声。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 对每组做定理 4.2 的正交分解，组散布 $(n_g-1)S_g$ 是该组 $n_g-1$ 个独立 $\mathcal N_p(0,\Sigma)$ 对比向量的外积和，且与该组均值独立。两组独立，所以合起来的全部对比向量仍相互独立，并独立于两个组均值的拼接。因此分子服从 $W_p(n_1+n_2-2,\Sigma)$，除以确定的 $n_1+n_2-2$ 后仍与两组均值独立。
+
+记 $N=n_1+n_2$、$\bar X_\bullet=(n_1\bar X_1+n_2\bar X_2)/N$、$\Delta=\bar X_1-\bar X_2$。对第 $g$ 组，把 $X_{g,i}-\bar X_\bullet$ 拆成 $X_{g,i}-\bar X_g$ 与 $\bar X_g-\bar X_\bullet$。展开外积并在该组求和，两项交叉项为零，因为 $\sum_i(X_{g,i}-\bar X_g)=0$。余下该组的散布 $(n_g-1)S_g$ 和 $n_g(\bar X_g-\bar X_\bullet)(\bar X_g-\bar X_\bullet)^\top$。两组的均值差向量分别为 $(n_2/N)\Delta$ 与 $-(n_1/N)\Delta$，故总散布为
+$$
+(n_1-1)S_1+(n_2-1)S_2+\frac{n_1n_2}{N}\,\Delta\Delta^\top .
+$$
+组内散布舍掉了最后这项，而直接围绕所有数据的共同均值会保留它。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 两次同号时，两观测均等于各自均值，所以可能的 $(\bar X,S)$ 是 $(-1,0)$ 和 $(1,0)$，各以概率 $1/4$ 出现。两次异号时，均值为零，离差平方和为 $2$，分母 $n-1=1$，故 $(\bar X,S)=(0,2)$，概率 $1/2$。于是 $\mathbb ES=2\cdot1/2=1=\operatorname{Var}(X_1)$；同时 $\bar X S=0$ 恒成立且 $\mathbb E\bar X=0$，故交叉协方差为零。
+
+但是
+$$
+\mathbb P(\bar X=0,S=2)=\tfrac12,\qquad
+\mathbb P(\bar X=0)\mathbb P(S=2)=\tfrac14 .
+$$
+所以二者并不独立。这个样本依然满足式（4.2）的平方和代数恒等式；失效的是把正交变换后不相关的块判为独立的高斯步骤。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 写总体方差 $\sigma^2>0$。在 $\mu=\mu_0$ 下，定理 4.2 与式（4.4）给出
+$$
+Z=\frac{\sqrt n(\bar X-\mu_0)}{\sigma}\sim\mathcal N_1(0,1),
+\qquad V=\frac{(n-1)S}{\sigma^2}\sim\chi^2_{n-1},
+$$
+且 $Z,V$ 独立。直接化简，
+$$
+\frac{\sqrt n(\bar X-\mu_0)}{\sqrt S}=\frac{Z}{\sqrt{V/(n-1)}}.
+$$
+右端按通常的正态与卡方构造就是 $n-1$ 自由度的 Student $t$ 随机变量；式（5.3）的 $T^2$ 是它的平方，因此服从 $F_{1,n-1}$，也与式（5.4）在 $p=1$ 的倍数 $1$ 一致。若用分母 $n$ 的矩阵 $S_{\rm av}=(n-1)S/n$，则 $n(\bar X-\mu_0)^2/S_{\rm av}$ 会变成正确 $T^2$ 的 $n/(n-1)$ 倍。直接沿用未改比例的临界值就没有同样的校准。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 原候选均值为零，所以变换后候选值为 $A\mu_0+b=(3,-1)^\top$，而 $\bar Y=A(1,1)^\top+b=(5,1)^\top$。两者之差为 $d_Y=(2,2)^\top$。样本协方差为
+$$
+S_Y=A\operatorname{diag}(2/3,8/3)A^\top
+=\tfrac13\begin{pmatrix}10&16\\16&32\end{pmatrix},
+\qquad
+S_Y^{-1}=\tfrac3{64}\begin{pmatrix}32&-16\\-16&10\end{pmatrix}.
+$$
+逆矩阵直接相乘可核对。于是
+$$
+d_Y^\top S_Y^{-1}d_Y=\tfrac3{64}\cdot4(32-16-16+10)=\tfrac{15}{8},
+\qquad T_Y^2=4\cdot\tfrac{15}8=\tfrac{15}2 .
+$$
+它等于变换前的值。若在新坐标里仍用零向量作候选，就不是换一种单位检验同一个假设了。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 矩阵 $S$ 的行列式为 $3$，故
+$$
+S^{-1}=\frac13\begin{pmatrix}1&-1\\-1&4\end{pmatrix},
+\qquad S^{-1}\bar X=(1,-2)^\top .
+$$
+二次型 $\bar X^\top S^{-1}\bar X$ 等于 $4$，所以 $T^2=5\cdot4=20$，缩放值为 $\frac{5-2}{2(5-1)}\cdot20=15/2$，在原假设下用 $F_{2,3}$ 校准。按命题 5.5 的 Cauchy–Schwarz 等号条件，所有最大化方向恰为 $(1,-2)^\top$ 的非零倍数，而最大值为 $4$；例如直接代入此向量，分子为 $16$，分母为 $4$。
+
+对 $v=(1,1)^\top$，$v^\top\bar X=1$、$v^\top S v=7$，而 $\kappa_\alpha=(8/3)f_{2,3;1-\alpha}$。因此该方向的区间是
+$$
+\left[\,1-\sqrt{\tfrac{56}{15}f_{2,3;1-\alpha}},\quad
+1+\sqrt{\tfrac{56}{15}f_{2,3;1-\alpha}}\,\right].
+$$
+它是同一只置信椭球在给定方向上的区间，不是对该方向另做一次边际 $t$ 校准。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 五维观测的总体协方差正定且 $p=5$，但 $n-1=2$，故五维 $S$ 几乎处处秩为 $2$，没有普通逆。实际上对任何三个五维观测，三条中心化向量之和为零，样本散布的秩都不可能超过 $2$。
+
+令 $A$ 为两行分别读取 $x_1$ 和 $x_3+x_5$ 的 $2\times5$ 矩阵。其行向量线性独立，故 $A^\top$ 单射。任取非零 $u\in\mathbb R^2$，有 $u^\top A\Sigma A^\top u=(A^\top u)^\top\Sigma(A^\top u)>0$，所以投影总体协方差正定。因 $A$ 是确定矩阵，投影观测仍独立同分布为 $\mathcal N_2(A\mu,A\Sigma A^\top)$。以二维样本计算式（5.3），现在 $n=3>2$，所以普通逆几乎处处存在；在相应二维均值的原假设下，$\tfrac14 T^2\sim F_{2,1}$。该检验只约束指定的两条对比。若用同一批观测临时挑选 $A$，就不能再把这些投影观测按一个预先给定的确定变换处理，独立性和原假设分布必须另外证明。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 按定义 5.1，$F_{2,1}$ 可由 $U/(2V)$ 构造。例题 5.6 给 $\mathbb P(U>x)=e^{-x/2}$；对给定 $V$，所以 $\mathbb P(U>2tV\mid V)=e^{-tV}$。写 $V=G^2$，其中 $G$ 为标准正态变量，则
+$$
+\mathbb P(F_{2,1}>t)
+=\mathbb E[e^{-tG^2}]
+=\frac1{\sqrt{2\pi}}\int_{\mathbb R} e^{-(t+1/2)g^2}\,dg
+=(1+2t)^{-1/2},\qquad t\ge0 .
+$$
+末式用换元 $s=\sqrt{1+2t}\,g$ 和标准正态密度积分为 $1$ 得到。因为式（5.4）的缩放值为 $T^2/4$，$T^2$ 在原假设下的右尾为 $\mathbb P(T^2>x)=(1+x/2)^{-1/2}$（$x\ge0$）。令此概率等于 $\alpha$，得 $\kappa_\alpha=2(\alpha^{-2}-1)$。观测 $T^2=12$ 时，右尾概率为 $1/\sqrt7$。
+
+</div>

@@ -29,6 +29,16 @@
       "title": "第三章　数据点云里的主轴为何是最大投影方差方向"
     },
     {
+      "id": "gaussian-sample-mean-and-wishart",
+      "file": "04_gaussian_sample_mean_and_wishart.md",
+      "title": "第四章　正态样本的均值和散布为什么独立"
+    },
+    {
+      "id": "hotelling-and-confidence-ellipsoids",
+      "file": "05_hotelling_and_confidence_ellipsoids.md",
+      "title": "第五章　Hotelling 检验与均值的置信椭球"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

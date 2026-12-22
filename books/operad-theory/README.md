@@ -11,6 +11,8 @@
 3. [加上关系：结合 Operad 与它的代数](03_associative_operads_and_presentations.md)
 4. [对称 Operad 与输入标签](04_symmetric_operads_and_labelled_inputs.md)
 5. [交换 Operad 与李 Operad](05_commutative_and_lie_operads.md)
+6. [分次端同态与 Koszul 符号](06_graded_operads_and_koszul_signs.md)
+7. [微分 Operad 与上同调运算](07_differential_operads_and_cohomology.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,7 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-接下来可读：
-
-1. 分次输入的换位与 Koszul 符号
-2. 微分 Operad 与相容的代数结构
+第六章从张量的 Koszul 符号建立分次插入，第七章证明端同态的上同调运算怎样传到上同调空间。后续可学习树上的微分、自由 dg Operad 与 bar、cobar 构造。

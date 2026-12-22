@@ -39,6 +39,16 @@
       "title": "第五章　交换 Operad 与李 Operad"
     },
     {
+      "id": "graded-operads-and-koszul-signs",
+      "file": "06_graded_operads_and_koszul_signs.md",
+      "title": "第六章　分次端同态与 Koszul 符号"
+    },
+    {
+      "id": "differential-operads-and-cohomology",
+      "file": "07_differential_operads_and_cohomology.md",
+      "title": "第七章　微分 Operad 与上同调运算"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

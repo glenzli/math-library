@@ -14,6 +14,8 @@
 6. [二分法与受保护的 Newton 迭代](06_bisection_and_safeguarded_newton.md)
 7. [复合 Simpson 公式与误差](07_composite_simpson_error.md)
 8. [高斯求积与正交多项式](08_gaussian_quadrature_and_orthogonal_polynomials.md)
+9. [梯形误差怎样从区间端点读出](09_euler_maclaurin_trapezoidal_expansion.md)
+10. [用两层网格消去同一项误差](10_romberg_extrapolation_and_diagnostics.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,9 +25,8 @@
 
 下一批章节依学科主线安排如下。
 
-1. 数值积分与误差
-2. 非线性方程的基本迭代（良性实函数）
-3. 矩阵条件数、直接与迭代法
-4. 数值特征值和奇异值
-5. ODE/PDE 离散化、稳定性与收敛
-6. 可复现实验与前沿科学计算
+1. 非线性方程的迭代与停止准则（良性实函数）
+2. 矩阵条件数、直接与迭代法
+3. 数值特征值和奇异值
+4. ODE/PDE 离散化、稳定性与收敛
+5. 可复现实验与前沿科学计算

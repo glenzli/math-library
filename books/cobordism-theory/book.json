@@ -39,6 +39,16 @@
       "title": "第五章　沿边界粘合与欧拉示性数"
     },
     {
+      "id": "oriented-bordism-groups-and-handlebodies",
+      "file": "06_oriented_bordism_groups_and_handlebodies.md",
+      "title": "第六章　给闭流形做加法与填充"
+    },
+    {
+      "id": "unoriented-surface-bordism-and-euler-parity",
+      "file": "07_unoriented_surface_bordism_and_euler_parity.md",
+      "title": "第七章　实射影平面为什么不能单独填充"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

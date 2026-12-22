@@ -54,6 +54,16 @@
       "title": "第八章　高斯求积与正交多项式"
     },
     {
+      "id": "euler-maclaurin-trapezoidal-expansion",
+      "file": "09_euler_maclaurin_trapezoidal_expansion.md",
+      "title": "第九章　梯形误差怎样从区间端点读出"
+    },
+    {
+      "id": "romberg-extrapolation-and-diagnostics",
+      "file": "10_romberg_extrapolation_and_diagnostics.md",
+      "title": "第十章　用两层网格消去同一项误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

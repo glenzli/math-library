@@ -29,6 +29,26 @@
       "title": "第三章　偏序下闭集的大小怎样沿树状分支递推"
     },
     {
+      "id": "young-tableaux-and-jacobi-trudi",
+      "file": "04_young_tableaux_and_jacobi_trudi.md",
+      "title": "第四章　从半标准杨表到一张行列式"
+    },
+    {
+      "id": "schur-basis-and-pieri-rule",
+      "file": "05_schur_basis_and_pieri_rule.md",
+      "title": "第五章　Schur 基与加一横条的乘法"
+    },
+    {
+      "id": "cauchy-identity-and-hall-pairing",
+      "file": "06_cauchy_identity_and_hall_pairing.md",
+      "title": "第六章　Cauchy 恒等式与 Hall 内积"
+    },
+    {
+      "id": "dual-jacobi-trudi-and-schur-involution",
+      "file": "07_dual_jacobi_trudi_and_schur_involution.md",
+      "title": "第七章　对偶 Jacobi–Trudi 公式与转置对合"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

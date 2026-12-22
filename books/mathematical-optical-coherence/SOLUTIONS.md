@@ -164,3 +164,164 @@ $$
 矩形谱的二阶矩是 $B^{-1}\int_{-B/2}^{B/2}\Omega^2\,d\Omega=B^2/12$；命题 2.5 的证明给出高斯谱的二阶矩 $\sigma^2$。两者有相同的二次下降系数，当且仅当 $B=\sqrt{12}\,\sigma$。这只保证零时差附近的二次项相同。矩形谱仍在 $2\pi/B$ 处有首个正零点，而高斯谱没有有限时差零点。
 
 </div>
+
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 令 $q=kb/z$。观察点对称，所以 $x_2^2-x_1^2=0$。在积分中换变量 $u=s-s_0$，可得
+
+$$
+\gamma_{\mathrm{par}}
+=\frac1W\int_{s_0-W/2}^{s_0+W/2}e^{iqs}\,ds
+=e^{iqs_0}\operatorname{sinc}(qW/2).
+$$
+
+这个式子在 $q=0$ 也成立，因为积分为 $1$。光路配平后，可见度为 $\left|\operatorname{sinc}(\pi b W/(\lambda z))\right|$，第一个正零点是 $b=\lambda z/W$。$s_0$ 只出现在单位模的因子 $e^{iqs_0}$ 中，无法由首零读出，事实上无法从这些可见度读数读出。要识别位移，至少要增加对复相位的测量并给出相位参考。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 按源权重求和，
+
+$$
+\widehat\mu(q)=\tfrac34 e^{-iqa/2}+\tfrac14 e^{iqa/2}.
+$$
+
+两项的相位之差为 $qa$，所以
+
+$$
+|\widehat\mu(q)|^2
+=\tfrac{9}{16}+\tfrac1{16}+\tfrac38\cos(qa)
+=1-\tfrac34\sin^2(qa/2).
+$$
+
+最小等强可见度是 $\sqrt{1/4}=1/2$，不存在到零的基线。第一次取到最小值时 $qa/2=\pi/2$，于是 $q=\pi/a$，$b=\lambda z/(2a)$。当 $b=n\lambda z/a$（$n\in\mathbb Z$）时，两个相位因子同向，可见度回到 $1$。这一结果是旁轴模型的周期性，不是任何有宽度的连续分布都能无限期复归。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 镜像分布为 $\mu^-=\tfrac14\delta_0+\tfrac34\delta_{-a}$，故
+
+$$
+\widehat\mu(q)=\tfrac14+\tfrac34 e^{iqa},\qquad
+\widehat{\mu^-}(q)=\tfrac14+\tfrac34 e^{-iqa}.
+$$
+
+它们互为共轭，因而等强可见度关于任意基线都相同。对称观察点时前置的二次位置相位因子为一。在指定 $q$ 上两个复相干度分别为 $1/4+3i/4$ 和 $1/4-3i/4$，模同为 $\sqrt{10}/4$。若要用平移把支撑 $\{0,a\}$ 变成 $\{-a,0\}$，唯一可能的平移为 $-a$；它会将 $1/4$ 的权重移到 $-a$，与镜像在该处的 $3/4$ 不符。因此这不只是平移造成的模长歧义。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 基线 $b=0.80\,\text{mm}=8.0\times10^{-4}\,\text{m}$，源宽 $W=10^{-3}\,\text{m}$。二次位置相位为一，且
+
+$$
+\frac{\pi W b}{\lambda z}=1.6\pi,\qquad
+V_{\mathrm{par}}=|\operatorname{sinc}(1.6\pi)|\simeq 0.1892.
+$$
+
+可以取 $M=0.90\,\text{mm}=9.0\times10^{-4}\,\text{m}$。用 $k=2\pi/(5.0\times10^{-7}\,\text{m})$，式 (3.3) 给出
+
+$$
+2(M/z)^2+\frac{kM^4}{4z^3}
+=1.62\times10^{-6}+2.0611989\ldots\times10^{-6}
+<3.7\times10^{-6}.
+$$
+
+未作旁轴近似的模型中，将强度积分里的源坐标 $s$ 换成 $-s$ 可把 $I(-x)$ 化为 $I(x)$，因为 $\mu$ 关于零点对称且距离只通过 $(x-s)^2$ 起作用。因此观察点等强，不需要另外调增益。由反三角不等式，复相干度的误差界也就是此处可见度的误差界。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 设 $S'$ 独立且与 $S$ 同分布。由独立性，
+
+$$
+|\widehat\mu(q)|^2=\mathbb E e^{iq(S-S')}=\mathbb E\cos(q(S-S')).
+$$
+
+最后一个等号是因为 $S-S'$ 和 $S'-S$ 同分布，正弦项平均为零。对 $q\ne0$，$0\le[1-\cos(q(S-S'))]/q^2\le (S-S')^2/2$，且当 $q\to0$ 时点态趋于 $(S-S')^2/2$。有限二阶矩允许用支配收敛。独立性给出 $\mathbb E(S-S')^2=2\operatorname{Var}(S)$，故
+
+$$
+\lim_{q\to0}\frac{1-|\widehat\mu(q)|^2}{q^2}=\operatorname{Var}(S).
+$$
+
+由支配收敛，$\widehat\mu(q)\to1$；再将上式的分子除以 $1+|\widehat\mu(q)|$，即得所求极限。若方差为零，$S$ 等于其均值几乎处处，$\widehat\mu(q)$ 是单位模的纯相位，等强可见度恒为 $1$。整个计算不需把光源中心放在零点。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 单路强度之和是 $7$。式 (4.3) 给出 $K_{12}=(9-7)/2+i(7-3)/2=1+2i$，所以
+
+$$
+K=\begin{pmatrix}2&1+2i\\1-2i&5\end{pmatrix},\qquad
+J_{12}(\phi)=7+2\cos\phi-4\sin\phi.
+$$
+
+因此 $J_{12}(\pi)=5$、$J_{12}(3\pi/2)=11$，而可见度为 $2|1+2i|/7=2\sqrt5/7$。矩阵的第一个主元是 $2>0$，行列式为 $10-|1+2i|^2=5>0$；等价地，关于第一个坐标配方后，第二个平方项的系数为 $5-|1+2i|^2/2=5/2>0$。于是 $K$ 正定，命题 4.2 保证数据可实现，且秩为二，最少需要两个形状。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 记左上块为 $C=\left(\begin{smallmatrix}1&r\\r&1\end{smallmatrix}\right)$，右上列为 $d=(r e^{i\phi},r)^{\mathsf T}$。因 $0<r<1$，$C$ 正定且可逆。对任意 $x\in\mathbb C^2,t\in\mathbb C$，把二次型写成
+
+$$
+(x+C^{-1}dt)^* C (x+C^{-1}dt)
++\bigl(1-d^*C^{-1}d\bigr)|t|^2.
+$$
+
+因此 $K_\phi\succeq0$ 恰当 $1-d^*C^{-1}d\ge0$。必要性可取 $x=-C^{-1}dt$、$t\ne0$ 检查。由于
+
+$$
+C^{-1}=\frac1{1-r^2}\begin{pmatrix}1&-r\\-r&1\end{pmatrix},\qquad
+d^*C^{-1}d=\frac{2r^2-2r^3\cos\phi}{1-r^2},
+$$
+
+条件化为 $1-3r^2+2r^3\cos\phi\ge0$。代入 $r=3/4$，得 $\cos\phi\ge22/27$。当余弦等于 $22/27$，配方后的第二项消失，第一项仍有两个正方向；变换 $(x,t)\mapsto(x+C^{-1}dt,t)$ 可逆，故秩恰为二。严格大于时三个方向均为正，秩为三；小于时存在负方向，不能成为相干矩阵。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 式 (4.1) 给出
+
+$$
+K=3\begin{pmatrix}1&i&-2\\-i&1&2i\\-2&-2i&4\end{pmatrix}
+=3v v^*,\qquad v=(1,-i,-2)^{\mathsf T}.
+$$
+
+$v^*v=6$，故唯一非零特征值是 $18$，且 $v/\sqrt6$ 是单位特征向量。两列增益分别为 $(1,i,0)^{\mathsf T}/\sqrt2$ 与 $v/\sqrt6$，它们的范数都是一，内积为 $(1+(-i)(-i))/\sqrt{12}=0$。代入瞬时场，$Y_1=0$，而 $Y_2=(1-i\cdot i+4)X/\sqrt6=\sqrt6 X$。故 $K_Y=\operatorname{diag}(0,18)$。两个输出只保留了一个非零模态，却没有损失平均总强度。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 前两个坐标的对称向量 $(1,1,0)^{\mathsf T}/\sqrt2$ 的特征值为 $7$；反对称向量 $(1,-1,0)^{\mathsf T}/\sqrt2$ 的特征值为 $3$；第三坐标向量的特征值为 $4$。按强度排序，保留 $7,4$ 两项，由定理 4.4 得最优截断
+
+$$
+K_2=\begin{pmatrix}7/2&7/2&0\\7/2&7/2&0\\0&0&4\end{pmatrix}.
+$$
+
+Frobenius 误差为 $\sqrt{3^2}=3$，保留的总平均强度为 $\operatorname{tr}K_2=11$，原来是 $14$。题设的 $c$ 正是被删掉的反对称方向，故 $c^*Kc=3$ 而 $c^*K_2c=0$。矩阵总体意义下的最优，不意味着任意指定输出的强度都不变。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 两种随机量均值为零，且 $\mathbb E|Z|^2=1$、$\mathbb E|W|^2=\tfrac12\cdot0+\tfrac12\cdot2=1$。按共轭在第一路的约定，两组相干矩阵均为
+
+$$
+K=\begin{pmatrix}1&i\\-i&1\end{pmatrix}.
+$$
+
+第一组的瞬时强度 $|Z|^2$ 恒为一，故均值为一、方差为零。第二组的 $|W|^2$ 等概率为零或二，故均值也是一，但方差为 $(0-1)^2/2+(2-1)^2/2=1$。每种增益组合的平均强度是同一个 $c^*Kc$；强度方差需要振幅的四阶信息。两组的两路都完全相干，这也不要求瞬时强度在不同样本中固定。
+
+</div>

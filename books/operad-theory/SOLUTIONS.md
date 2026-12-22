@@ -315,3 +315,98 @@ $$
 **练习 5.5 解。** 取基 $u,z$，令 $[u,u]=z$，其余基向量之间的括号都为零。由双线性，$[\lambda u+\xi z,\mu u+\eta z]=\lambda\mu z$。因此交换输入不改变结果，而在特征 $2$ 中取负也不改变结果，反对称性成立。所有括号值都属于 $kz$，这个子空间与任何向量的括号都为零，所以每个二层嵌套括号单独为零，特别满足 Jacobi。因此第四章的自由性给出求值态射，式 (5.1) 的两条关系都消失，便得到所要求的 Operad 代数。但 $[u,u]=z\ne0$，不是交替括号，因而不是要求交替性的李代数。这说明在特征 $2$ 时，不能从式 (5.1) 中的换位等式推出交替性。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** $(1\,3)$ 把输出次序改成 $(v_3,v_2,v_1)$，三对输入都颠倒，指数为 $1\cdot2+1\cdot3+2\cdot3=11$，故输出为 $-v_3\otimes v_2\otimes v_1$。$(1\,2\,3)$ 将旧位置 $1,2,3$ 送到 $2,3,1$，所以输出次序为 $(v_3,v_1,v_2)$；只有 $v_3$ 分别与 $v_1,v_2$ 颠倒，指数为 $3(1+2)=9$，故也带负号。将 $(1\,3)$ 实现为依次交换位置 $(1,2),(2,3),(1,2)$，三个被交换的向量对依次为 $(v_1,v_2),(v_1,v_3),(v_2,v_3)$，只有中间一对给负号，乘积与直接计算一致。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** $f\otimes g$ 的符号指数为 $(-1)(-2)=2$，其左侧输出 $f(v)$ 的次数为 $-2+1=-1$。随后 $f'\otimes g'$ 的指数为 $3(-1)=-3$，所以总符号为负。直接使用 $f'f\otimes g'g$ 时，右侧映射次数为 $-1+3=2$，指数为 $2(-2)=-4$，符号为正。两边输出同为 $f'f(v)\otimes g'g(w)$ 的相反符号倍；这个差正是式 (6.2) 中 $(-1)^{3\cdot1}$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 在第一槽插入 $a$ 没有前缀，得到一元运算 $w\mapsto f(a,w)$；向其唯一的槽再插入 $b$，得到 $f(a,b)$。若先在第二槽插入 $b$，所得是一元运算 $w\mapsto(-1)^{|w|}f(w,b)$，因为 $b$ 是一次的，而且第一槽的向量在其左边。再插入 $a$ 就得到 $-f(a,b)$。即使最终没有外部输入，在中间阶段跨过了次数为 $1$ 的向量，符号仍在；两式正差 $(-1)^{|a||b|}$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 依次记输入为 $v_1,\ldots,v_5$。左侧先求槽 $3$ 所插 $h$，前缀为 $v_1,v_2$，符号指数 $(-1)(1+2)=-3$；之后求插在第二槽的 $g$，指数为 $2\cdot1=2$，总指数 $-1$。右侧的复合 $g\circ_2h$ 次数为 $1$，插进 $f$ 时指数为 $1\cdot1=1$；在此复合内部求 $h$，它前面只有 $v_2$，指数为 $(-1)\cdot2=-2$，总指数也为 $-1$。因此两式都给
+$$
+-f(v_1,g(v_2,h(v_3,v_4)),v_5).
+$$
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 换标不变即
+$$
+\mu(v,w)=(-1)^{|v||w|}\mu(w,v).
+$$
+对奇次 $v=w$，指数为奇数，故 $2\mu(v,v)=0$。若 $2$ 在底域中可逆，得到 $\mu(v,v)=0$。在特征 $2$ 的域上取通常多项式环 $k[x]$，给 $x$ 次数 $1$，取 $\mu$ 为普通乘法。此时 $-1=1$，乘法因交换性满足上述换标关系，但 $x$ 是奇次且 $x^2\ne0$，即为反例。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 令 $\alpha:u\mapsto u$、$\beta:v\mapsto v$、$\gamma:u\mapsto v$、$\delta:v\mapsto u$，每个映射未列出的基向量像为零。次数分别为 $0,0,1,-1$，且 $d=\gamma$。用式 (7.2) 逐项相乘得到
+$$
+\partial\alpha=\gamma,\qquad
+\partial\beta=-\gamma,\qquad
+\partial\gamma=0,\qquad
+\partial\delta=\alpha+\beta.
+$$
+例如 $\partial\delta=d\delta+\delta d$ 在 $u,v$ 上分别取恒等。故 $-1$ 次没有非零循环，$0$ 次循环由 $\alpha+\beta$ 张成并恰是 $-1$ 次边界，$1$ 次由 $\gamma$ 张成并恰是 $0$ 次边界。其余次数为零，所以全复形无上同调，且在特征 $2$ 时也成立。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 次数 $0,1,2$ 的基分别为 $u\otimes u$，$u\otimes v,v\otimes u$，以及 $v\otimes v$。式 (7.1) 给出
+$$
+D(u\otimes u)=v\otimes u+u\otimes v,\quad
+D(u\otimes v)=v\otimes v,\quad
+D(v\otimes u)=-v\otimes v,\quad D(v\otimes v)=0.
+$$
+故两种先动一因子再动另一因子的次序分别给正、负 $v\otimes v$。零次微分单射，一次微分的核恰是 $u\otimes v+v\otimes u$ 张成的直线，等于零次的像；二次空间是一次微分的像。于是各次上同调均为零。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 分次乘法来自交换的 $k[x]$ 与关系 $\eta^2=0$，结合且单位为 $1$。两个零次多项式的乘积满足微分 Leibniz 规则，因为 $(fg)'=f'g+fg'$；如果恰有一个一次因子，乘积的一次微分为零，而右侧可能出现的项都含 $\eta^2$，也为零。如果两因子都是一次，乘积和两个微分都为零。又 $d$ 落在次数一后消失，所以 $d^2=0$。
+
+因此 $H^0$ 是通常多项式求导的核，$H^1$ 是求导的陪核乘 $\eta$。特征零时，除常数外的任何非零系数项都产生非零导数，每个 $x^j$ 又是 $x^{j+1}/(j+1)$ 的导数；故 $H^0=k$、$H^1=0$。特征 $p>0$ 时，$x^n$ 的导数恰在 $p\mid n$ 时消失，所以 $H^0=k[x^p]$。次数 $j$ 的单项 $x^j$ 不属于导数的张成，恰当且仅当 $p\mid j+1$。所以 $H^1$ 的 $k$-基是 $x^{p-1+pq}\eta$ 的类，$q\ge0$；等价地，它是 $k[x^p]$ 上由 $[x^{p-1}\eta]$ 自由生成的秩一模。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 改第二项后，新插入减去原插入为 $f\circ_i\partial b$。由于 $f$ 是循环，式 (7.4) 给出
+$$
+\partial\bigl((-1)^{|f|}f\circ_i b\bigr)=f\circ_i\partial b.
+$$
+因此括号里的元素正是所需原像。若第一项改成 $f+\partial a$，差为 $(\partial a)\circ_i g$，而 $\partial(a\circ_i g)=(\partial a)\circ_i g$，因为 $\partial g=0$。第一项的微分出现在 Leibniz 规则的第一项，不需要额外符号。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 给任意元数定义次数 $-1$ 的映射 $K(F)=s\circ F$，即先按 $F$ 求值，输出再经 $s$。由 $\partial s=ds+s d=\mathrm{id}_V$ 和式 (7.3) 得
+$$
+\partial K(F)=(\partial s)F+(-1)^{-1}s\,\partial F
+=F-K(\partial F).
+$$
+所以 $\partial K+K\partial=\mathrm{id}$，这就是收缩同伦。对零元运算，$F:k\to V$ 仍然可以后置 $s$，源微分为零而目标微分照旧，复合公式仍成立。于是所有元数的上同调均为零。
+
+</div>

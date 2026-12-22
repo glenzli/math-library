@@ -9,6 +9,10 @@
 1. [代数组合学的对象与第一个例子](01_introduction_to_enumerative_algebraic_combinatorics.md)
 2. [有标号偏序的零件计数](02_p_partitions_of_small_posets.md)
 3. [偏序下闭集的大小怎样沿树状分支递推](03_order_ideal_size_generating.md)
+4. [从半标准杨表到一张行列式](04_young_tableaux_and_jacobi_trudi.md)
+5. [Schur 基与加一横条的乘法](05_schur_basis_and_pieri_rule.md)
+6. [Cauchy 恒等式与 Hall 内积](06_cauchy_identity_and_hall_pairing.md)
+7. [对偶 Jacobi–Trudi 公式与转置对合](07_dual_jacobi_trudi_and_schur_involution.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -16,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第六章用 Cauchy 核比较几组对称函数基，第七章用互补子式和转置对合推导竖条乘法与对偶核。后续可用杨表插入理解矩阵计数，再学习一般的 Schur 乘积系数。

@@ -24,6 +24,16 @@
       "title": "第二章　中心力运动的平面性与面积率"
     },
     {
+      "id": "inverse-square-orbits-and-conics",
+      "file": "03_inverse_square_orbits_and_conics.md",
+      "title": "第三章　反平方引力为什么给出圆锥曲线"
+    },
+    {
+      "id": "elliptic-time-and-keplers-equation",
+      "file": "04_elliptic_time_and_keplers_equation.md",
+      "title": "第四章　椭圆上走到哪一刻：Kepler 方程"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

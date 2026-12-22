@@ -39,6 +39,16 @@
       "title": "第五章　两条热带曲线相交，如何用面积计数"
     },
     {
+      "id": "stable-intersections-and-local-mixed-area",
+      "file": "06_stable_intersections_and_local_mixed_area.md",
+      "title": "第六章　两条曲线重合时，重数落到哪里"
+    },
+    {
+      "id": "puiseux-valuations-and-initial-form-lifting",
+      "file": "07_puiseux_valuations_and_initial_form_lifting.md",
+      "title": "第七章　热带折线上的点怎样提升回代数曲线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

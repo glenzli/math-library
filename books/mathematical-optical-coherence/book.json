@@ -24,6 +24,16 @@
       "title": "第二章　有限带宽为什么缩短干涉条纹"
     },
     {
+      "id": "spatial-coherence-and-far-field",
+      "file": "03_spatial_coherence_and_far_field.md",
+      "title": "第三章　同一时刻的两处光怎样保持相干"
+    },
+    {
+      "id": "coherence-matrices-and-modes",
+      "file": "04_coherence_matrices_and_modes.md",
+      "title": "第四章　相干矩阵与可分开的场模态"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
