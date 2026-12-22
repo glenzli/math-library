@@ -49,6 +49,16 @@
       "title": "第七章　第一 Dirichlet 特征值的 Hadamard 变分公式"
     },
     {
+      "id": "torsional-rigidity-and-saint-venant",
+      "file": "08_torsional_rigidity_and_saint_venant.md",
+      "title": "第八章　同面积下，圆盘为何最大化扭转刚度"
+    },
+    {
+      "id": "torsion-shape-derivative-and-area-constraint",
+      "file": "09_torsion_shape_derivative_and_area_constraint.md",
+      "title": "第九章　把边界挪一点，扭转刚度会怎样变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

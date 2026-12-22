@@ -39,6 +39,16 @@
       "title": "第五章　平衡涨落与零频响应的缺项"
     },
     {
+      "id": "positive-frequency-spectral-sum-rules",
+      "file": "06_positive_frequency_spectral_sum_rules.md",
+      "title": "第六章　几条谱线的总账，为什么可以不先逐条找峰"
+    },
+    {
+      "id": "broadened-spectrum-and-dispersion",
+      "file": "07_broadened_spectrum_and_dispersion.md",
+      "title": "第七章　把谱线展宽以后，还能从吸收恢复色散吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -11,6 +11,8 @@
 3. [用 Legendre 展开的系数核算方差](03_legendre_expansion_and_variance_budget.md)
 4. [系数本来为零，为什么样本却算出了方差](04_sampling_orthogonal_coefficients_and_energies.md)
 5. [重抽一个坐标，怎样给总效应一个误差范围](05_pick_freeze_effects_and_confidence_bounds.md)
+6. [每个小格都抽到样本，方差为什么会变小](06_stratified_variance_and_integer_allocation.md)
+7. [点集看起来很均匀，就能把积分算好吗](07_star_discrepancy_and_smooth_quadrature.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第四章区分确定的截断误差与有限样本系数误差，并给出方差组贡献的无偏估计和精确方差。第五章直接用共享坐标的配对估计一阶与总效应，说明如何在总方差足够大时报告同时置信区间。后续可比较随机抽样与确定性积分、低差异点的适用范围。
+第四章区分截断误差与有限样本系数误差，第五章用配对样本估计一阶与总效应。第六章从精确方差推导分层抽样的整数预算分配和小格方差下降率，第七章用星差异与光滑混合变化量控制确定性积分误差，并区分一维边缘均匀与多维联合均匀。

@@ -54,6 +54,16 @@
       "title": "第八章　从一段记录估出自协方差"
     },
     {
+      "id": "periodogram-fejer-and-white-noise",
+      "file": "09_periodogram_fejer_and_white_noise.md",
+      "title": "第九章　周期图：频率漏出来，方差却没有消失"
+    },
+    {
+      "id": "bartlett-spectral-estimation-and-consistency",
+      "file": "10_bartlett_spectral_estimation_and_consistency.md",
+      "title": "第十章　Bartlett 滞后窗与谱估计的一致性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

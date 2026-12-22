@@ -390,3 +390,85 @@ $$
 若把岸边波形乘 $\sqrt{2/(gR_d)}$，固定点上的水位趋于零，而 (5.4) 的断面能量恒为 $F(x-ct)^2$。在非零能量断面，固定宽度 $W$ 内所占分数 $1-e^{-2W/R_d}$ 趋于零。于是有限断面能量不是在某个固定离岸位置变大，而是分布到越来越宽的横向范围；不能把逐点趋零误读为断面能量也趋零。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 梯度给
+$$
+-\nabla U_2(x)=\frac{\mu}{D^3}\bigl[3(\nu\cdot x)\nu-x\bigr].
+$$
+在 $R\nu$ 处为 $2\mu R\,\nu/D^3$，在 $-R\nu$ 处为 $-2\mu R\,\nu/D^3$，分别沿各自位置的球面径向向外。在 $Ru$ 且 $u\perp\nu$ 处为 $-\mu R u/D^3$，径向向内。两处沿天体轴的点有同样的二次势低值，用恢复项 $g\eta$ 补足等势时正好需要抬高，因此两个高点相容；不能用没先减共同下落的外天体加速度来判断这种对称性。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 最高为 $A_*$、最低为 $-A_*/2$，相差 $3A_*/2$。海面高于平均处满足 $|\nu\cdot u|>1/\sqrt3$。以 $\nu$ 为极轴，令 $z=\nu\cdot u$，单位球面在 $[z,z+dz]$ 条带的面积为 $2\pi\,dz$（从极角面积元换元）。故两个球冠总面积为 $4\pi(1-1/\sqrt3)$，占比 $1-1/\sqrt3$。零平均说的是高度积分为零，正、负部分的面积并不需要相等。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** $s=\sqrt2/4,\ c=\sqrt6/4$，因此 $s^2=1/8,\ c^2=3/8,\ sc=\sqrt3/8$。代入式（6.3），常数项为 $-1/32$，一次项系数 $3\sqrt3/8$，二次项系数 $9/32$，振幅比 $4\sqrt3/3$。这里 $0<s<c$，平方函数 $(s+c\cos h)^2$ 在 $h=0$ 附近随着 $\cos h$ 离开 $1$ 而下降，在 $h=\pi$ 附近随着 $\cos h$ 离开 $-1$ 也下降（这时括号为负，绝对值减小），所以两者都是局部高点，且 $h=0$ 更高。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 赤道有 $s=0,c=\cos\delta$，故
+$$
+\eta/A_*=\tfrac34\cos^2\delta-\tfrac12+\tfrac34\cos^2\delta\cos2h.
+$$
+$|\delta|<\pi/2$ 使二次项系数非零，故一整圈有 $h=0,\pi$ 两个高点（端点按模 $2\pi$ 算）。北极有 $s=\sin\delta,c=0$，故 $\eta/A_*=\tfrac32\sin^2\delta-\tfrac12$，不随时角变动；只有在 $\sin^2\delta=1/3$ 时正好为零。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 设第一个天体的高度尺度为 $A_*$，由 $D^{-3}$ 次方律，第二个为 $A_*/8$。在赤道且两者赤纬为零时，各自的二次项振幅是其高度尺度的 $3/4$。时角差 $\pi/2$ 时，二次相位差为 $\pi$，所以合成二次项是 $(3A_*/4)(1-1/8)\cos2h=(21A_*/32)\cos2h$。若时角相同，则是 $(3A_*/4)(1+1/8)\cos2h=(27A_*/32)\cos2h$，振幅由 $21A_*/32$ 增至 $27A_*/32$。常数项在两种情况下不变，所以这里的抵消只说二次时角项。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 写 $k=m\pi/L,\ \omega=\sqrt{gH}k$。由 $\eta_m(0)=A$、$\dot\eta_m(0)=0$ 和齐次振子方程，
+$$
+\eta(x,t)=A\cos(kx)\cos(\omega t),\qquad
+u(x,t)=\frac{A\omega}{Hk}\sin(kx)\sin(\omega t).
+$$
+速度系数由 $u_m=-\dot\eta_m/(Hk)$ 恢复。正弦在 $x=0,L$ 均为零，故不穿透；水位的空间余弦是一个非零编号模态，其整段积分为零，因此平均水位保持为零。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 式（7.3）给 $Q(2)=4/(-2i)=2i$，于是 $A=6,\delta=\pi/2$，稳态 $\eta(t)=6\sin(2t)$。$t=0$ 时外强迫在峰值，而水位过零、正在上升（$\dot\eta(0)=12$）；它是稳态相位，不是假定系统此刻从零速度启动。平均耗散为 $\gamma\sigma^2 A^2/2=72$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 式（7.4）给 $\sigma_{\rm peak}=\sqrt{9-4/2}=\sqrt7$。此时 $|Q|=9/\sqrt{(9-7)^2+4\cdot7}=9/\sqrt{32}$。在 $\sigma=3$ 的固有频率处，$|Q|=9/(2\cdot3)=3/2$，比峰值小。峰位时分母的实部 $9-7=2$、虚部 $-2\sqrt7$，给滞后 $\arctan(\sqrt7)$；固有频率处实部为零、滞后为 $\pi/2$。振幅最大化比较的是模方，不能决定相位相同。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 按式（7.3），在 $e^{-i\sigma t}$ 约定下，水位的复振幅沿 $x$ 是
+$$
+a_0 Q_1(\sigma)\cos(\pi x/L)+\tfrac12 a_0 Q_2(\sigma)\cos(2\pi x/L),
+\quad Q_m(\sigma)=\frac{\omega_m^2}{\omega_m^2-\sigma^2-i\gamma\sigma}.
+$$
+稳态为乘上时间因子后取实部，且平均为零。在 $x=L$，两个余弦分别为 $-1,1$，所以端点复振幅 $a_0[-Q_1(\sigma)+Q_2(\sigma)/2]$。实际幅值等于这个复数的模，只有两个带方向的复振幅同向时才是各自模的和；这里不同的模态响应相位和余弦符号都可能改变合成幅值。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 模态方程为 $\ddot\eta+\omega^2\eta=\omega^2 a_0\cos(\omega t)$。将 $\eta=(a_0\omega/2)t\sin(\omega t)$ 代入，二阶导数与 $\omega^2\eta$ 中含 $t$ 的项抵消，剩下所需的 $\omega^2a_0\cos(\omega t)$；它也满足 $\eta(0)=\dot\eta(0)=0$，由唯一性即为解。若外势只有空间常数项，则 $\Phi_x=0$，从零水位偏差、零速度出发毫无驱动。对充分光滑的解，也可把水量方程乘 $g\eta$、速度方程乘 $Hu$ 并积分：总二次能量的边界通量因两端速度为零而消失，初始能量零使解一直为零。
+
+</div>

@@ -59,6 +59,16 @@
       "title": "第九章　幂次退化圆柱的 Poisson 上同调"
     },
     {
+      "id": "symplectic-groupoids-and-base-poisson",
+      "file": "10_symplectic_groupoids_and_base_poisson.md",
+      "title": "第十章　箭头复合时，辛形式怎样传到底空间"
+    },
+    {
+      "id": "cotangent-groupoids-and-lie-poisson-integration",
+      "file": "11_cotangent_groupoids_and_lie_poisson_integration.md",
+      "title": "第十一章　Lie 群的余切丛怎样积分线性 Poisson 括号"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

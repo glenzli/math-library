@@ -626,3 +626,95 @@ $$
 中间项的 $L^2$ 范数至多为 $2\tau\sqrt{v/n}$：用 $S$ 与噪声的独立性，以及两个噪声和各自的均方范数即可。最后一项由定理 8.3 收敛到 $v\mathbf1_{\{k=0\}}$。因此 $G_n(k)$ 的概率极限为 $S^2+v\mathbf1_{\{k=0\}}$，由于 $S^2$ 不为常量，这不是总体协方差。每条路径只取到一个 $S$，加长这一条路径不会生成关于其他 $S$ 的观测。
 
 </div>
+
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 令 $\omega=0$，所有复指数都等于一，故
+$$
+I_n(0)=\frac1n\left(\sum_{t=0}^{n-1}X_t\right)^2=n\overline X^2.
+$$
+对中心化数据，和是零，所以相应零频读数恒为零。对均值已知为零的高斯白噪声，$\sum_t X_t/(\sigma\sqrt n)$ 是标准正态，平方即给 $I_n(0)/\sigma^2\sim\chi^2_1$。把零频设成零并不是从数据看出了真实谱为零，而是减去样本均值后的恒等式。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 内部正频的下标是 $k=1,2,3$；特殊实频为 $k=0,4$。常数向量和交替符号向量正交，也与三个内部格点的正余弦向量正交，这是定理 9.4 所用有限等比和在 $n=8$ 的特例。因此这五个读数独立；内部格点除以 $\sigma^2$ 后是指数分布，两个特殊读数对应卡方。$k=7$ 与 $k=1$ 共轭，所以它们的周期图读数逐样本相同。二者的平均恰等于原读数，方差仍为 $\sigma^4$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 零角度时定义式中的和为 $n$，故 $K_n(0)=n$。对 $\ell=1,\ldots,n-1$，$q=e^{2\pi i\ell/n}$ 满足 $q^n=1$、$q\ne1$，所以 $\sum_{t=0}^{n-1}q^t=(1-q^n)/(1-q)=0$，平方后得到所需零点。一个恰好落在格点的单原子，对其余格点的核贡献确实为零；对于实余弦，要同时计入另一侧的共轭原子（其本所在格点不是泄漏）。核在格点之间一般不为零，而未对齐的其他谱线也不具有上述整组零点，因而不能据此说连续频率图上没有泄漏。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 零阶平方和是 $1+4+1=6$；一阶乘积和是 $1\cdot2+2\cdot1+1\cdot0=4$；二阶为 $1\cdot1+2\cdot0=1$；三阶为 $1\cdot0=0$。都除以四，得到 $G_4(0)=3/2,\ G_4(1)=1,\ G_4(2)=1/4,\ G_4(3)=0$。由 (9.1)，积分取零阶系数，即 $3/2$；代入 $\omega=\pi$ 则是 $3/2-2+1/2=0$。也可直接看交替符号和 $1-2+1-0$ 为零。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 把 $\omega=\omega_0$ 代入例题 9.3 的结果，得
+$$
+\mathbb E I_n(\omega_0)=\frac{A^2n}{4}+\frac{A^2}{4}K_n(2\omega_0).
+$$
+因为 $\sin\omega_0\ne0$，第二项介于零和 $A^2/(4n\sin^2\omega_0)$ 之间。峰随记录增长而变高，但单核的总质量仍是一。这条谱是两个点质量，在 $A\ne0$ 时不能写成 $f\,dm$，更没有连续密度，因此没有触犯一致收敛的假设。$A=0$ 时过程恒为零，等式也仍成立。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** 三角窗权重在 $h=0,1,2$ 处分别为 $1,2/3,1/3$。合并正负次项后，
+$$
+K_3(u)=1+\frac43\cos u+\frac23\cos(2u),\qquad
+\widehat f_{n,2}(\omega)=G_n(0)+\frac43G_n(1)\cos\omega+\frac23G_n(2)\cos(2\omega).
+$$
+单看三项可以有负贡献，但 $K_3$ 本身是一个模平方除以三，非负且积分为一，所以 $\widehat f_{n,2}(\omega)$ 是由非负权重给出的周期图平均，不会得到负值。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** $|h|\ge2$ 的总体协方差均为零，因此期望只留两项，
+$$
+\mathbb E\widehat f_{n,M}(\omega)
+=\gamma(0)+2\left(1-\frac1{M+1}\right)\left(1-\frac1n\right)\gamma(1)\cos\omega.
+$$
+与 $f$ 相减，在 $\omega=0$ 或 $\pi$ 达到最大绝对值，即
+$$
+2|\gamma(1)|\left(\frac1{M+1}+\frac1n-\frac1{n(M+1)}\right).
+$$
+本例 $C_1=2|\gamma(1)|$，所以 (10.2) 只少写了两个三角衰减因子合并时的交乘修正，并非遗漏另一个滞后项。若 $\gamma(1)=0$，二者都给零偏差。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** 此时 $\Gamma=\sigma^2 I$，且 $A_{ij}=w_M(i-j)/n$。对角有 $n$ 个元素，每条滞后绝对值为 $h$ 的两条对角线共 $2(n-h)$ 个元素，故
+$$
+\operatorname{Var}(\widehat f_{n,M}(0))
+=\frac{2\sigma^4}{n^2}\left[n+2\sum_{h=1}^M(n-h)\left(1-\frac h{M+1}\right)^2\right].
+$$
+$\sum_{h=1}^M(1-h/(M+1))^2=\sum_{j=1}^M j^2/(M+1)^2=M(2M+1)/(6(M+1))\sim M/3$；又 $1-M/n\le (n-h)/n\le1$，故可将和中的 $n-h$ 一致换成 $n$ 并只引入相对 $o(1)$。对角项相对 $nM$ 可忽略，于是当 $\sigma^2>0$ 时方差等价于 $4\sigma^4M/(3n)$；$\sigma^2=0$ 时恒为零。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** 按定理 9.4，各读数独立且同均值 $\sigma^2$、同方差 $\sigma^4$。平均值的期望是 $\sigma^2$，方差是 $\sigma^4/q$。每个共轭点只是原值的精确重复，因此取 $2q$ 项平均仍是同一随机变量，有效独立频点数仍为 $q$，不是 $2q$。特别地，频点间隔再小也不能把这对共轭点误算成额外信息。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** 当 $0<\alpha<1$ 时，$M+1\asymp n^\alpha$，(10.2) 给偏差平方 $O(n^{-2\alpha})$，(10.4) 给方差 $O(n^{\alpha-1})$。平衡指数 $-2\alpha=\alpha-1$ 得 $\alpha=1/3$，上界为 $O(n^{-2/3})$。但这是 $\sup_{\omega} \mathbb E|\widehat f_{n,M}(\omega)-f(\omega)|^2$ 的上界，不能把期望和上确界交换。比如非负随机量 $Y_j=\mathbf1_{\{U=j\}}$，其中 $U$ 在 $1,\ldots,n$ 上均匀，则 $\sup_j \mathbb E Y_j=1/n$，却有 $\mathbb E\sup_j Y_j=1$。谱估计若要改成后者，需另行控制不同频率上的共同波动。
+
+</div>

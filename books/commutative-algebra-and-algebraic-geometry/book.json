@@ -89,6 +89,16 @@
       "title": "第十五章　微分正合列与无穷小提升"
     },
     {
+      "id": "associated-primes-and-depth",
+      "file": "16_associated_primes_and_depth.md",
+      "title": "第十六章　关联素理想、零因子与深度"
+    },
+    {
+      "id": "graded-complete-intersections-and-hilbert-samuel-multiplicity",
+      "file": "17_graded_complete_intersections_and_hilbert_samuel_multiplicity.md",
+      "title": "第十七章　分次完全交与 Hilbert–Samuel 重数"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

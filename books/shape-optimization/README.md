@@ -13,6 +13,8 @@
 5. [把竖直截线移到中间，再找最优凸体](05_steiner_symmetrization_and_convex_existence.md)
 6. [同面积的域，为什么圆盘的第一 Dirichlet 特征值最小](06_faber_krahn_via_level_set_rearrangement.md)
 7. [第一 Dirichlet 特征值的 Hadamard 变分公式](07_hadamard_variation_of_first_dirichlet_eigenvalue.md)
+8. [同面积下，圆盘为何最大化扭转刚度](08_torsional_rigidity_and_saint_venant.md)
+9. [把边界挪一点，扭转刚度会怎样变](09_torsion_shape_derivative_and_area_constraint.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第 4 章用等速 Fourier 系数给出连续等周不等式及亏量估计；第 5 章用 Steiner 对称化和支撑函数证明凸体最优解的存在、唯一性。第 6 章用水平集圆重排得到首 Dirichlet 特征值的 Faber–Krahn 不等式，第 7 章给出首特征值的 Hadamard 导数。后续可研究定量谱稳定性，以及一般有限周长集合上的紧性与最优形状。
+第 4 章用等速 Fourier 系数给出连续等周不等式及亏量估计；第 5 章用 Steiner 对称化和支撑函数证明凸体最优解的存在、唯一性。第 6 章用水平集圆重排得到首 Dirichlet 特征值的 Faber–Krahn 不等式，第 7 章给出首特征值的 Hadamard 导数。第 8 章从 Poisson 方程的层通量得到 Saint-Venant 不等式，第 9 章计算扭转刚度的域导数和等面积驻点。后续可研究定量谱稳定性，以及一般有限周长集合上的最优形状。

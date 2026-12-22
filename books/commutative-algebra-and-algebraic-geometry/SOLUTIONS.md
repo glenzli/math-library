@@ -895,3 +895,98 @@ $$
 反例取 $C=k[\varepsilon]/(\varepsilon^2)$、$J=(\varepsilon)$，令模 $J$ 的映射 $T\mapsto1$。每个 $1+c\varepsilon$ 都是合法的提升值：由二项展开和 $\varepsilon^2=0$ 得 $(1+c\varepsilon)^p=1+pc\varepsilon=1$。取 $c=0$ 与 $c=1$ 已得到两个不同提升。此处 $m=p$ 的像为零，导数 $p t^{p-1}$ 也是零，所以可逆子式条件不成立。
 
 </div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解答。** 记 $\mathfrak m=(x,y)R$。有理想等式 $(x^2,xy)=x\mathfrak m$，所以 $x\notin x\mathfrak m$，且 $\operatorname{ann}_R(\bar x)=\mathfrak m$：在整域 $R$ 中，$rx\in x\mathfrak m$ 等价于 $r\in\mathfrak m$。还有 $\operatorname{ann}_R(\bar y)=(x)$。事实上若 $ry\in x\mathfrak m$，模 $(x)$ 后，在整域 $k[y]_{(y)}$ 中用 $y\ne0$ 得 $r\in(x)$；反向由 $xy=0$ 于 $M$ 中成立。
+
+子模 $R\bar x\cong k$，而 $M/R\bar x\cong R/(x)$，故定理 16.1 证明中的短正合列包含关系将全部关联素理想限制在 $\mathfrak m$ 和 $(x)$。两者已有见证，故 $\operatorname{Ass}_R M=\{(x),\mathfrak m\}$。极大理想关联，因此深度为 $0$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解答。** $x$ 在整域 $R$ 上乘法单射，$y$ 在 $R/(x)=k[y]_{(y)}$ 上乘法单射；再取商得到 $k$，不能继续添项。故 $\operatorname{depth}_R R=2$。对 $R/(x)$ 本身，单独取 $y$ 即给同样的末商，所以其深度为 $1$。
+
+对任一自由分解 $F_\bullet\to k$ 和有限组 $R$-模 $M_i$，逐阶有 $\operatorname{Hom}_R(F_j,\bigoplus_i M_i)\cong\bigoplus_i\operatorname{Hom}_R(F_j,M_i)$，且同构与上同调微分相容。有限直和逐项取核和像，因此 $\operatorname{Ext}^j_R(k,\bigoplus_i M_i)\cong\bigoplus_i\operatorname{Ext}^j_R(k,M_i)$。第一次非零的阶恰是各项第一次非零阶的最小值。定理 16.4 遂给 $\operatorname{depth}_R(R\oplus R/(x))=1$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解答。** 若 $\operatorname{ann}_R(v)=\mathfrak q\subseteq\mathfrak p$，则 $v/1\ne0$ 于 $M_{\mathfrak p}$，因为任何杀掉 $v$ 的元素均在 $\mathfrak p$。若 $a/s$ 杀掉 $v/1$，存在 $u\notin\mathfrak p$ 使 $uav=0$；由 $\mathfrak q$ 为素理想且 $u\notin\mathfrak q$，得 $a\in\mathfrak q$。反向显然，所以局部零化子是 $\mathfrak qR_{\mathfrak p}$。
+
+反之，设局部有非零元素 $v/s$，其零化子为素理想 $\mathfrak qR_{\mathfrak p}$，其中 $\mathfrak q$ 为收缩。设 $a_1,\ldots,a_b$ 生成 $\mathfrak q$。各 $a_jv$ 局部为零，故存在 $u_j\notin\mathfrak p$ 使 $u_ja_jv=0$。取 $v'=(\prod_j u_j)v$，则 $v'/1$ 与 $v/s$ 相差局部单位，仍非零且有同一个局部零化子。$\mathfrak q$ 杀掉 $v'$；若一个 $a\in R$ 杀掉 $v'$，必有 $a/1\in\mathfrak qR_{\mathfrak p}$，故 $a\in\mathfrak q$。于是 $\operatorname{ann}_R(v')=\mathfrak q$，证明反向。若 $M_{\mathfrak p}=0$，第一段说明右边不能含任何一项。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解答。** $x,y$ 的类都非零，而 $xy=0$，所以二者各自是零因子。限制到两条坐标轴给单射
+$$
+A\longrightarrow k[[x]]\oplus k[[y]],\qquad
+[f]\longmapsto \bigl(f(x,0),f(0,y)\bigr).
+$$
+其核为零，因为同时不含纯 $x$ 项、纯 $y$ 项及常数项的级数恰是 $xy$ 的倍数。$x+y$ 的像为 $(x,y)$，逐坐标乘非零的幂级数变量均是单射，故 $x+y$ 在 $A$ 上正则。
+
+再令 $y=-x$ 得 $A/(x+y)\cong k[[x]]/(x^2)$。其 $x$ 类非零，且被像极大理想 $(x)$ 杀死，故这个商深度为 $0$。正则序列 $(x+y)$ 不能继续，原深度为 $1$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解答。** 设 $B=k[x,y]_{(x,y)}$。取模 $z^2$ 后，$R$ 的每个待反演分母都可写成 $a+bz$，其中 $a$ 在 $B$ 中为单位，其逆等于 $a^{-1}-a^{-2}bz$。故 $M\cong B[z]/(z^2)$，作为 $B$-模有基 $1,z$。由 $B$ 为整域，$x$ 在 $M$ 上乘法单射；模 $x$ 后两个基向量的系数环为 $k[y]_{(y)}$，所以 $y$ 仍乘法单射。双重商为 $k[z]/(z^2)$，$z$ 是非零且被极大理想杀掉的元素，故不能再添项。于是 $(x,y)$ 为最大长度的正则序列，$\operatorname{depth}_R M=2$。
+
+支撑是 $V(z^2)=V(z)$，与 $\operatorname{Spec}B$ 对应，维数为 $2$。原模上 $z$ 非零且 $z^2=0$，故 $z$ 不是正则元素；但深度 $0$ 意味着极大理想内的**每个**元素都不能作正则序列的第一项，而这里 $x$ 已经可以。二者不矛盾。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**练习 17.1 解答。** $x^3$ 在整环 $k[x,y]$ 中非零，其乘法单射。商 $k[x,y]/(x^3)$ 作为 $k[y]$-模自由，基为 $1,x,x^2$；乘 $y^2$ 在每一个系数上单射。因此题给两条关系是正则序列。再取模 $y^2$ 后，单项式 $x^iy^j$（$0\le i\le2,\ 0\le j\le1$）形成 $k$-基，按总次数排列得到
+$$
+H_A(t)=(1+t+t^2)(1+t)=1+2t+2t^2+t^3.
+$$
+按命题 17.1，前 $q$ 层的维数累加；$q=1,2,3,4$ 时依次为 $1,3,5,6$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**练习 17.2 解答。** $x^2$ 在整环中正则，模 $x^2$ 后的环以 $1,x$ 为 $k[y,z]$-自由基，故 $y^3$ 仍正则。于是 $d=3-2=1$，重数为 $2\cdot3=6$。Hilbert 级数为
+$$
+H_A(t)=\frac{(1+t)(1+t+t^2)}{1-t}
+=\frac{1+2t+2t^2+t^3}{1-t}.
+$$
+对 $q\ge4$，所有四项都进入 (17.2)。它们分别贡献 $q,2(q-1),2(q-2),q-3$，故 $L_R(q)=6q-9$。也可直接按 $x^i y^j z^h$ 中 $(i,j)$ 的六种选择分别计数，$h$ 从 $0$ 到 $q-1-i-j$，总数一致。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**练习 17.3 解答。** 最低非零齐次项依次是 $y^2,xy,y^3$。所以由命题 17.5，相伴分次环依次为 $k[x,y]/(y^2)$、$k[x,y]/(xy)$、$k[x,y]/(y^3)$。三者的最终截断长度都一次增长，最高次系数依次为 $2,2,3$。由 (17.2)，对最低次数 $s$，长度实际为 $sq-s(s-1)/2$（$q\ge s$）。
+
+前两者重数同为 $2$，但局部分支不同。对 $y^2-x^3$，用 $x=u^2,y=u^3$ 把坐标环嵌进 $k[u]$：模关系后每项可唯一写成 $a(x)+yb(x)$，映射下前一部分只有偶次项，后一部分只有不小于 $3$ 的奇次项，所以没有非零元落入核。坐标环为整域，局部化后仍只有一个极小素理想。对 $xy$，两条轴分别给两个不同的极小素理想 $(x),(y)$；两者都通过原点，局部化后均保留。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**练习 17.4 解答。** 单项式中，$x$ 的次数达到 $2$ 或同时含 $x,y$ 即归零。余下 $1,x,y,y^2,\ldots$ 构成 $k$-基。因此 $H_A(t)=(1-t)^{-1}+t$，且 $q\ge2$ 时，小于 $q$ 次的 $y$ 幂有 $q$ 项，加上 $x$ 给 $L_R(q)=q+1$。若把 $x^2,xy$ 错当成正则序列，会计算出 $(1-t^2)^2/(1-t)^2=(1+t)^2$，错误地预言维数为 $0$，且 $q\ge3$ 后长度恒为 $4$。实际在 $k[x,y]/(x^2)$ 中，$x$ 非零却被 $xy$ 杀掉，因为 $x(xy)=x^2y=0$，所以第二条关系对应的乘法不是单射。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**练习 17.5 解答。** $x+y$ 在 $k[x,y,z]$ 中非零且正则，模它可消去 $x$，得到 $k[y,z]$。$y^2-z^2$ 是此整环中的非零多项式，不论特征为何，均正则。遂由 (17.1)
+$$
+H_A(t)=\frac{(1-t)(1-t^2)}{(1-t)^3}=\frac{1+t}{1-t},
+\qquad d=1,\quad e=2.
+$$
+零次维数为 $1$，每个正次维数为 $2$，所以 $L_R(q)=1+2(q-1)=2q-1$ 对一切 $q\ge1$ 成立。若特征为 $2$，第二条关系事实上是 $(y-z)^2$，并没有两个不同的线性分支；重数计算并不需要这样的分支假设。
+
+</div>

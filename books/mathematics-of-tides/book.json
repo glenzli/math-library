@@ -39,6 +39,16 @@
       "title": "第五章　直岸怎样筛出一支沿岸波"
     },
     {
+      "id": "quadrupole-equilibrium-tide-and-harmonics",
+      "file": "06_quadrupole_equilibrium_tide_and_harmonics.md",
+      "title": "第六章　同一颗月亮，为什么给出两处平衡潮高点"
+    },
+    {
+      "id": "forced-basin-modes-and-phase-lag",
+      "file": "07_forced_basin_modes_and_phase_lag.md",
+      "title": "第七章　海盆的水位怎样偏离平衡潮"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

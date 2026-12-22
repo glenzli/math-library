@@ -405,3 +405,85 @@ $$
 **解 7.5。** 取 $0<\delta<(b-a)/2$。用连续函数 $f_-$ 从端点的 $0$ 线性升到 $[a+\delta,b-\delta]$ 上的 $1$，在区间外为零；用 $f_+$ 在 $[a,b]$ 上等于 $1$，向外经过宽 $\delta$ 的线性边坡变成零。则 $0\le f_-\le\mathbf 1_{(a,b)}\le f_+$。对两条不等式分别积分，将 $\mu_{H_n}$ 的上、下偏差用 $\int f_\pm\,d(\mu_{H_n}-\mu_{\rm sc})$ 及 $\int(f_+-f_-)\,d\mu_{\rm sc}$ 控制。固定 $\delta$ 时，定理 7.3 使前两个积分在 $L^1$ 中趋零；最后一项仅覆盖端点附近宽 $2\delta$ 的小区间，因半圆分布无原子而随 $\delta\downarrow0$ 趋零。于是落入 $(a,b)$ 的比例在 $L^1$ 中收敛。整个过程先选固定逼近函数再令 $n$ 大，没有对缩短区间的统一误差；并且区间的真质量可能随 $n$ 同时变小，需要额外估计才能谈相对误差。
 
 </div>
+
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 当 $v=u$，两族的增量方差都为零。当 $v=-u$，$X$ 增量仍为零，因为 $X_{-u}=X_u$；而 $Y_{-u}=-Y_u$，$\operatorname{Var}(Y_u-Y_{-u})=4\cdot(4/n)=16/n$。当 $u\perp v$，分别为 $4/n$ 和 $8/n$。正交时 (8.1) 给 $\mathbb E X_uX_v=0$，两者联合高斯，所以独立；$v=\pm u$ 时则只观察到了同一读数。这里单条 Rayleigh 商的方差总为 $2/n$，看不出方向之间的区别。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 对 $(Z,Z)$，最大值是 $Z$，均值为零。若 $U,V$ 独立服从标准正态，$\max(U,V)=(U+V+|U-V|)/2$。差 $U-V\sim\mathcal N(0,2)$，由标准正态绝对值的均值 $\sqrt{2/\pi}$ 得 $\mathbb E\max(U,V)=1/\sqrt\pi$。两组坐标的方差都是一，但是两读数的分歧大小不同，解释了非零的差值。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 令 $x=(a-d)/2$，$y=b$。它们独立，联合密度为 $\pi^{-1}e^{-x^2-y^2}$，故半径 $R=\sqrt{x^2+y^2}$ 的分布函数（$r\ge0$）为
+$$
+\mathbb P(R\le r)=\int_0^{2\pi}\int_0^r \pi^{-1}e^{-s^2}s\,ds\,d\theta=1-e^{-r^2}.
+$$
+于是 $\mathbb E R=\int_0^\infty e^{-r^2}\,dr=\sqrt\pi/2$。而 $\mathbb E[(a+d)/2]=0$，所以最大特征值的期望正好是这个值。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 让 $2e^{-nt^2/4}=\delta$，则 $t=2\sqrt{\log(2/\delta)/n}$。全部特征值的绝对值最大者等于算子范数，因而区间 $[-2-t,2+t]$ 同时覆盖所有特征值，概率至少 $1-\delta$。当 $\delta=n^{-2}$ 时，额外半宽是 $2\sqrt{(2\log n+\log 2)/n}$。这给一个可用的置信宽度，不是谱边涨落的精确阶。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 令 $V_n=\|H_n\|_{\rm op}$，用尾积分
+$$
+\mathbb E V_n^2=\int_0^\infty 2s\,\mathbb P(V_n>s)\,ds
+\le4+4\int_0^\infty (2+t)e^{-t^2/4}\,dt<\infty,
+$$
+其中对 $s>2$ 令 $s=2+t$，且 $n\ge1$。这个上界对 $n$ 统一。于是 $\sup_n\mathbb E[|\lambda_{\max}(H_n)|\,\mathbf1_{\{|\lambda_{\max}|>K\}}]\le\sup_n\mathbb E V_n^2/K\to0$；用定理 8.4 的几乎必然收敛，在固定截断区间先用有界收敛，随后令 $K\to\infty$，得到期望收敛。半圆律只控制经验测度；拿一枚特征值移到任意远处，对有界谱检验的影响仍不超过 $2\|f\|_\infty/n$，却足以改变最大值及其期望。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** $N=6$，所以 $T_3\sim\mathcal N(0,2)$、$S_3\sim(2/3)\chi^2_6$、$R_3\sim(2/3)\chi^2_5$。卡方均值等于自由度，方差为两倍自由度，故 $\mathbb E S_3=4,\ \operatorname{Var}(S_3)=16/3$。用 (9.2) 的独立性，
+$$
+\mathbb E(S_3\mid T_3)=\frac13T_3^2+\frac{10}{3}.
+$$
+条件期望依赖 $T_3$，再次说明虽不相关却不独立。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 连续线性映射 $(x,y)\mapsto ax+by$ 保持依分布收敛，故由定理 9.2 与极限独立性得 $\mathcal N(0,2a^2+4b^2)$；$a=b=0$ 时理解为在零点的质量。若把 $S_n-(n+1)$ 换成 $S_n-n$，整个变量恰多出常数 $b$，所以均值变为 $b$ 而方差不变。区分两种中心在这里是一步明确的平移，不是误差项。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 有序特征值为 $a=(4,1)$、$b=(2,0)$，左侧是 $(4-2)^2+(1-0)^2=5$。原矩阵按对角位置相减，Frobenius 平方是 $(4-0)^2+(1-2)^2=17$。若取 $B'=\operatorname{diag}(2,0)$，有序特征值不变，但 Frobenius 平方变成 $5$，恰好取等。矩阵特征值本身无位置标签；同一组特征值放在另一组共同特征向量上，会改变矩阵差而不改变有序谱的比较对象。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 绝对值函数为 $1$-Lipschitz，对非负变量取与常数 $r$ 的较小者仍是 $1$-Lipschitz。因此可取 $L=1$，由 (9.4) 得
+$$
+\mathbb P\left(|F_n-\mathbb E F_n|\le \frac2n\sqrt{\log(2/\delta)}\right)\ge1-\delta,\quad 0<\delta<1.
+$$
+与半圆积分比较还多出确定的 $\mathbb EF_n-\int\varphi_r\,d\mu_{\rm sc}$；(9.4) 对这个差没有任何估计。对有界的 $\varphi_r$，第七章可给这一差趋于零，但若要把它控制在 $1/n$ 的尺度，还要另做定量分析。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 对 $\varphi(x)=x$，$F_n=T_n/n\sim\mathcal N(0,2/n^2)$，其双尾精确值为 $2[1-\Phi(nt/\sqrt2)]$，这里 $\Phi$ 是标准正态分布函数。(9.4) 用 $L=1$ 给 $2e^{-n^2t^2/4}$，是同一高斯方差尺度上的指数上界而非精确值。对于 $\varphi(x)=x^2$，商 $|x^2-y^2|/|x-y|=|x+y|$（$x\ne y$）无统一上界，不能套定理；但此时 $F_n=S_n/n$，由命题 9.1 得其标准差 $(2/n)\sqrt{1+1/n}$，仍为 $1/n$ 量级。
+
+</div>

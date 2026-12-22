@@ -39,6 +39,16 @@
       "title": "第五章　重抽一个坐标，怎样给总效应一个误差范围"
     },
     {
+      "id": "stratified-variance-and-integer-allocation",
+      "file": "06_stratified_variance_and_integer_allocation.md",
+      "title": "第六章　每个小格都抽到样本，方差为什么会变小"
+    },
+    {
+      "id": "star-discrepancy-and-smooth-quadrature",
+      "file": "07_star_discrepancy_and_smooth_quadrature.md",
+      "title": "第七章　点集看起来很均匀，就能把积分算好吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

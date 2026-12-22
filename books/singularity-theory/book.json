@@ -49,6 +49,16 @@
       "title": "第七章　一元有限阶函数芽与局部代数"
     },
     {
+      "id": "smooth-finite-determinacy",
+      "file": "08_smooth_finite_determinacy.md",
+      "title": "第八章　多元光滑芽的有限决定性"
+    },
+    {
+      "id": "quartic-potential-and-maxwell-set",
+      "file": "09_quartic_potential_and_maxwell_set.md",
+      "title": "第九章　四次势的极小值交换与 Maxwell 集"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

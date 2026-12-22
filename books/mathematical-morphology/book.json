@@ -59,6 +59,16 @@
       "title": "第九章　标记分水岭：哪块区域归哪个标记"
     },
     {
+      "id": "grayscale-component-trees-and-attribute-openings",
+      "file": "10_grayscale_component_trees_and_attribute_openings.md",
+      "title": "第十章　灰度连通分量树与属性开运算"
+    },
+    {
+      "id": "peak-dynamics-and-h-maxima-reconstruction",
+      "file": "11_peak_dynamics_and_h_maxima_reconstruction.md",
+      "title": "第十一章　峰的动态高度与减高重建"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

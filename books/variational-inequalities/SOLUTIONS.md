@@ -340,3 +340,107 @@ $$
 取 $[0,1]$、网格 $(0,1/2,1)$、$f=0$。原节点障碍全为零，离散解是零；只把中点障碍提高到 $\delta>0$，离散解就是连接 $(0,0),(1/2,\delta),(1,0)$ 的凹折线。两解在中点差为 $\delta$，达到该界。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**解 6.1。** 在单位球，$-\Delta\psi=2d$。若 $F\le2d$，令 $u=\psi$、$\lambda=2d-F$；此时方程、非负反力和互补关系均成立。若 $F>2d$，令 $u=(F/(2d))\psi$、$\lambda=0$；因 $\psi>0$ 于球内，有 $u>\psi$，且 $-\Delta u=F$。由命题 6.3，两者分别是唯一解。$F<2d$ 时内部整片接触并有正反力；$F=2d$ 时仍整片接触但反力处处为零；$F>2d$ 时内部没有接触，反力也为零。接触不等价于存在正反力，边界因迹固定所以不作为内部接触区来区分。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**解 6.2。** 两个解都在同一可行集，因此在第一条（6.1）用 $v=u_2$、在第二条用 $v=u_1$，然后相加。置 $w=u_1-u_2$，得到
+$$
+\mathfrak a(w,w)\le(f_1-f_2,w)\le\|f_1-f_2\|_2\|w\|_2
+\le C_P\|f_1-f_2\|_2\|\nabla w\|_2 .
+$$
+若 $\|\nabla w\|_2=0$，所求界已成立；否则除以它即得结论。这里不需知道接触区，也不需 $f_1-f_2$ 有固定符号。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**解 6.3。** 展开 $\psi=1-2r^2+r^4$，由 $\Delta r^2=2d$、$\Delta r^4=4(d+2)r^2$，得到
+$$
+-\Delta\psi=4d-4(d+2)r^2.
+$$
+在 $\sqrt{d/(d+2)}<r<1$ 的开壳上此函数严格负。取非零的非负光滑测试函数 $w$ 紧支撑在这壳上，则 $\langle-\Delta\psi,w\rangle<0$。如果 $u=\psi,f=0$，这会违背反力正性。所以障碍虽是可行形状，却不能在需要负反力的区域维持为解，仍须由最小能量选择另一形状。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**解 6.4。** 球内 $\nabla\widetilde u=-2x$，球外为零。对光滑测试函数 $w$，在 $B_R$ 分部积分，
+$$
+\langle-\Delta\widetilde u,w\rangle
+=2d\int_{B_R} w-2R\int_{\partial B_R}w\,dS.
+$$
+因此球面项是负的面积测度，来自内侧外法向导数 $-2R$ 与外侧零导数不匹配。选择非负光滑 $w_\delta$，取值不超过 $1$，在 $\partial B_R$ 上恒为一，支撑留在 $|r-R|<\delta$ 的薄层内。球内的体积分随 $\delta\to0$ 趋于零；对任何 $f\in L^2$，$|(f,w_\delta)|\le\|f\|_2|\operatorname{supp}w_\delta|^{1/2}\to0$。而反力测试的球面项始终是 $-2R|\partial B_R|<0$。故 $\langle-\Delta\widetilde u-f,w_\delta\rangle<0$ 于充分小的 $\delta$，不满足（6.2）。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**解 6.5。** 因 $u$ 的迹为零、$v$ 的迹非负，Sobolev 正部截断 $w=(u-v)_+$ 的迹为零，故 $w\in H_0^1$。$u-w=\min(u,v)$ 仍在 $H_0^1$，也仍不低于 $\psi$。把它代入（6.1）得到 $\mathfrak a(u,w)\le(f,w)$，而 $v$ 的弱超解性质给 $\mathfrak a(v,w)\ge(f,w)$。作差再用截断导数公式，得 $\|\nabla w\|_2^2=\mathfrak a(u-v,w)\le0$，故 $w=0$。原解由（6.2）自身已经是非负反力的超解；这个比较说明它确是这些超解中的最小者。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**解 7.1。** 因 $u_\epsilon\le0$，反力等于 $-u_\epsilon/\epsilon$，即
+$$
+\lambda_\epsilon(x)=G\left(1-\frac{\cosh((x-L/2)/\sqrt\epsilon)}
+{\cosh(L/(2\sqrt\epsilon))}\right).
+$$
+积分分子时原函数是 $\sqrt\epsilon\sinh((x-L/2)/\sqrt\epsilon)$，故
+$$
+\int_0^L\lambda_\epsilon(x)\,dx
+=GL-2G\sqrt\epsilon\,\tanh(L/(2\sqrt\epsilon)).
+$$
+对 $0<x<L$ 固定，分子指数增长的速率小于分母，因为 $|x-L/2|<L/2$，所以比值趋于零、反力趋于 $G$。在两端，反力却对每个 $\epsilon$ 都为零。因而在闭区间上不可能一致趋于常数 $G$；体积分仍趋于 $GL$，因为端点附近的偏差只占趋小的区域。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**解 7.2。** 由 $g-f\le0$ 得 $M=0$。定理 7.2 此时直接给 $\lambda_\epsilon=0$ 且 $u=u_\epsilon$，因此（7.1）退回无约束的弱 Poisson 方程。反过来，如果无约束解 $z$ 已在 $\mathcal K$ 中，$z$ 同时使基础能量最小、使罚能为零，而其他函数的基础能量不可能更低、罚能也非负。所以 $z=u=u_\epsilon$ 对所有 $\epsilon$ 成立。不需要 $M=0$；在给出的区间例子，$f=0$ 的无约束解为零而 $\psi\le0$，它已可行。另一方面 $g=-\psi''=2-12x+12x^2$ 在近端处为正，所以 $M>0$。这是上界不总取等的例子。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**解 7.3。** 记 $w=(u_{\epsilon_2}-u_{\epsilon_1})_+$，在 $w>0$ 处有
+$(\psi-u_{\epsilon_2})_+\le(\psi-u_{\epsilon_1})_+$；再因 $\epsilon_2>\epsilon_1$ 且两量非负，得到 $\lambda_{\epsilon_2}\le\lambda_{\epsilon_1}$。用 $w$ 测试两个方程的差，载荷抵消，给出
+$$
+\|\nabla w\|_2^2=\int(\lambda_{\epsilon_2}-\lambda_{\epsilon_1})w\le0 .
+$$
+故 $u_{\epsilon_2}\le u_{\epsilon_1}$，且命题 7.1 又给二者都不超过原解。这是从下方接近原障碍解的一种单调性。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**解 7.4。** 由弱方程相减，$\langle\lambda-\lambda_\epsilon,w\rangle=\int\nabla(u-u_\epsilon)\cdot\nabla w$。按以 $\|\nabla w\|_2$ 为准的对偶范数，Cauchy–Schwarz 给不等式；若 $u-u_\epsilon\ne0$，选 $w=u-u_\epsilon$ 再归一化便取等，所以
+$$
+\|\lambda-\lambda_\epsilon\|_{H^{-1}}=\|\nabla(u-u_\epsilon)\|_2
+\le \tfrac12\sqrt\epsilon\,\|\lambda\|_2 .
+$$
+在 $(0,\pi)$，令 $g_n(x)=\sin(nx)$，$\|g_n\|_2=\sqrt{\pi/2}$ 恒定。但 $v_n(x)=\sin(nx)/n^2$ 是 $-\Delta v_n=g_n$ 的零迹解，用同样的对偶计算得 $\|g_n\|_{H^{-1}}=\|v_n'\|_2=\sqrt{\pi/2}/n\to0$。因此在弱范数中的量变小，不意味着在强范数中也变小。这只排除从范数关系直接推断，不判断这个具体罚问题是否还有更强收敛性质。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**解 7.5。** 对固定 $\psi$，函数 $r\mapsto(\psi-r)_+/\epsilon$ 关于 $r$ 非增，故逐点有 $(\lambda_{\epsilon,1}-\lambda_{\epsilon,2})(u_{\epsilon,1}-u_{\epsilon,2})\le0$。设 $w=u_{\epsilon,1}-u_{\epsilon,2}$，两式作差以 $w$ 测试，就有
+$$
+\|\nabla w\|_2^2
+=(f_1-f_2,w)+\int(\lambda_{\epsilon,1}-\lambda_{\epsilon,2})w
+\le C_P\|f_1-f_2\|_2\|\nabla w\|_2.
+$$
+零梯度时直接成立，否则约去梯度范数。这一步只利用罚力差乘位移差的符号，不使用罚映射的 Lipschitz 常数 $1/\epsilon$，所以稳定性没有随罚得更重而变差。
+
+</div>

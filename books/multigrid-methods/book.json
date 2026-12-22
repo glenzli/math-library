@@ -39,6 +39,16 @@
       "title": "第五章　网格越细，V 循环仍然快吗"
     },
     {
+      "id": "harmonic-interpolation-and-variable-conductances",
+      "file": "06_harmonic_interpolation_and_variable_conductances.md",
+      "title": "第六章　哪一段边更硬，延拓就该少在那一段改变"
+    },
+    {
+      "id": "contrast-independent-multigrid-on-chains",
+      "file": "07_contrast_independent_multigrid_on_chains.md",
+      "title": "第七章　粗格跟着边权变，收缩常数能否不变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

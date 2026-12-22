@@ -49,6 +49,16 @@
       "title": "第七章　带权圆作用与两点之间的同余"
     },
     {
+      "id": "projective-torus-actions-and-integral-interpolation",
+      "file": "08_projective_torus_actions_and_integral_interpolation.md",
+      "title": "第八章　在多个固定点上插值，不一定能拼成一个类"
+    },
+    {
+      "id": "cube-restrictions-and-equivariant-integration",
+      "file": "09_cube_restrictions_and_equivariant_integration.md",
+      "title": "第九章　在固定点立方体上，什么时候一条边不够"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -39,6 +39,16 @@
       "title": "第五章　用割告诉主问题：补不出来，还是补得太贵"
     },
     {
+      "id": "piecewise-affine-recourse-and-triangulation",
+      "file": "06_piecewise_affine_recourse_and_triangulation.md",
+      "title": "第六章　多面体上的连续分段仿射补救"
+    },
+    {
+      "id": "scenario-trees-and-nonanticipative-recursion",
+      "file": "07_scenario_trees_and_nonanticipative_recursion.md",
+      "title": "第七章　情景树、非前视与多阶段递推"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

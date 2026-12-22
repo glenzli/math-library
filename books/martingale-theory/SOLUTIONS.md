@@ -405,3 +405,77 @@ $$
 先取上确界，再平方和取期望，按推论 6.5 得到 $4\cdot4 B_m=16B_m$。$M_\infty$ 通常依赖时刻 $k$ 之后的信息，所以 $M_k-M_\infty$ 未必对 $\mathcal F_k$ 可测。例如 $M_0=0$，从时刻 $1$ 起恒为一个当时才揭晓的公平符号，那么 $M_0-M_\infty$ 对初始的平凡信息并不可测。没有适应性，就不能直接以该差值作原信息流下的鞅来套最大不等式。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 给定 $\mathcal F_{t-1}$ 后，$D_t$ 取 $-p_t$ 或 $1-p_t$，所以
+$$
+\mathbb E(e^{\lambda D_t}\mid\mathcal F_{t-1})
+=(1-p_t)e^{-\lambda p_t}+p_t e^{\lambda(1-p_t)}.
+$$
+$p_t$ 在这次条件期望中已知，且条件均值为零；引理 7.1 正是逐个过去状态处理这种区间。自然区间 $[-p_t,1-p_t]$ 宽度是 $1$，不随 $p_t$ 改变，因此指数矩至多 $e^{\lambda^2/8}$。即使 $p_t=0$ 或 $1$，真增量恒为零，固定宽度为 $1$ 的界也仍有效。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 第一轮若为 $+1$，已经越界；第一轮若为 $-1$，第二轮最多回零。所以前两轮的越界概率为 $1/2$。两轮区间宽度皆为 $2$，总平方宽度 $8$，定理 7.3 给上界 $e^{-2/8}=e^{-1/4}$，约 $0.779$。最后一轮至少为 $1$ 要求两步都为 $+1$，概率只有 $1/4$。两事件的区别是中途达到后可以回落。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 到第 $100$ 轮前有 $W_t=t\le100$，双侧界给 $2e^{-2x^2/100}$。令此等于 $0.05$，得到 $x=\sqrt{50\log40}\approx13.58$。被控制的累计量是 $\sum_{s\le t}(Y_s-m_s)$，其每一步条件均值为零。若把 $m_s$ 换成固定 $c$，该和会另外加上一项 $\sum_{s\le t}(m_s-c)$；未经控制的漂移不是鞅误差，不能直接使用同一条界。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 在 $\mathcal F_t=\sigma(\varepsilon_0,\ldots,\varepsilon_t)$ 下，开关 $I_t=\mathbf1_{\{\varepsilon_{t-1}=1\}}$ 已知于 $\mathcal F_{t-1}$，新符号独立且均值零，故 $\mathbb E(D_t\mid\mathcal F_{t-1})=0$。增量落在 $[-I_t,I_t]$，区间宽为 $2I_t$，所以 $W_t=4\sum_{s\le t} I_s$。要求越界且截至该时刻启用轮数至多 $k$，即 $M_t\ge x$ 且 $W_t\le4k$，式（7.3）给 $e^{-x^2/(2k)}$。若 $D_t=1$，必有 $\varepsilon_t=1$，下一轮开关必打开，$D_{t+1}$ 不可能为零；而无条件下它取零的概率为 $1/2$，所以增量不独立。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 取常数 $\lambda=2$。式（7.2）成为 $Z_t=e^{2M_t-W_t/2}$。若某时刻满足 $M_t\ge W_t/4+d$，则 $Z_t\ge e^{2d}$。命题 7.2 给任意有限越界时刻存在的概率至多 $e^{-2d}$。这里的斜率对应已经固定的 $\lambda/8=1/4$，没有在路径出现后重新挑参数。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** $\mathbb ED=0$、$v=\mathbb ED^2=b^2$，且 $\lambda b=\log2$。精确指数矩是 $(2+1/2)/2=5/4$。引理的上界为 $e^{g_b(\lambda)b^2}=\exp(1-\log2)=e/2\approx1.359$，高于 $1.25$。该引理同时控制了 $D=b$ 与 $D=-b$ 的值，后一项不需要另行处理。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** $\Psi(2)=3\log3-2$，第一条上界是 $e^2/27\approx0.274$。第二条是 $\exp[-4/(2(1+2/3))]=e^{-6/5}\approx0.301$。在未优化的指数 $-\lambda x+g_b(\lambda)v$ 中，此例给 $-\!2\lambda+e^\lambda-1-\lambda=e^\lambda-1-3\lambda$，其导数在 $\lambda=\log3$ 为零、二阶导数为正，代回恰是 $-\Psi(2)$。简式只用了对 $g_b$ 的较松上界，不要求取到这个最优值。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** $M_t=\sum_{s\le t}(Y_s-p_s)$，$D_s\le1$，且 $V_t=\sum p_s(1-p_s)\le\sum p_s$。题给的任意时刻事件因此包含在 $\{M_t\ge3,V_t\le4\text{ 对某个 }t\}$ 中，简式给 $e^{-9/(2(4+1))}=e^{-0.9}$。对向下偏差取 $-D_s=p_s-Y_s$，也有上界 $1$，条件方差不变，故若两侧都关心，用并集界得 $2e^{-0.9}$。没有用到各 $Y_s$ 独立或具有共同成功率。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** $\mathbb ED=(20-20)/21=0$，方差 $(20+400)/21=20$，且 $D\le1$。真实向下事件 $D\le-20$ 的概率为 $1/21$。若对 $-D$ 错用 $b=1$，取 $x=v=20$，会声称概率至多 $e^{-400/[2(20+20/3)]}=e^{-7.5}$，明显小于 $1/21$，是错误的。问题在于 $-D$ 可以等于 $20$，应取 $b=20$ 或更大的有效上界；取 $20$ 得 $e^{-30/23}$，确实是较松的上界。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 由于 $\{v_s=0\}\in\mathcal F_{s-1}$，
+$$
+\mathbb E[\mathbf1_{\{v_s=0\}}D_s^2]
+=\mathbb E[\mathbf1_{\{v_s=0\}}v_s]=0.
+$$
+非负性推出在 $\{v_s=0\}$ 上 $D_s=0$ 几乎处处。将这条结论的概率一事件对 $s=1,2,\ldots$ 取可数交，仍得一个概率一事件。其上若 $V_t=0$，所有 $s\le t$ 的非负 $v_s$ 都为零，于是所有对应增量也为零，故 $M_t=0$。先取可数交保证了结论在同一条路径上同时覆盖全部有限时刻。
+
+</div>

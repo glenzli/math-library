@@ -29,6 +29,16 @@
       "title": "第三章　势区压成一点之后还留下什么"
     },
     {
+      "id": "parity-channels-and-phase-shifts",
+      "file": "04_parity_channels_and_phase_shifts.md",
+      "title": "第四章　两边同时入射时，为什么只剩两个相移"
+    },
+    {
+      "id": "zero-energy-threshold-and-resonance",
+      "file": "05_zero_energy_threshold_and_resonance.md",
+      "title": "第五章　波数变到零，什么样的势还能让波透过"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -573,3 +573,82 @@ $$
 对 $H^2$，$k$ 的低次系数 $k_0,\ldots,k_{m-2}$ 仍必须为零，才能是 Lie 导数的系数。满足时写 $k=x^{m-1}G$。对任何 $G_m(\theta)$，在 $\mathbb R$ 上可令 $\alpha(\theta)=\int_0^\theta G_m(u)\,du$；将它放进定理 9.2 的公式，便构造了完整原像，所以没有二阶的平均障碍。于是 $H^2\cong(C^\infty(\mathbb R))^{\oplus(m-1)}$。特别在 $m=1$ 时，直条上的 $H^1=\mathbb R$、$H^2=0$。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解。** 乘法图的参数化是 $(g,h)\mapsto(g,h,gh)$，其逆是在图上投影到前两个分量，故为嵌入。所给积辛形式拉回为 $\operatorname{pr}_1^*\Omega+\operatorname{pr}_2^*\Omega-m^*\Omega$。式 (10.1) 使之为零。由命题 10.1，若对象维数为 $n$，箭头维数为 $2n$，而 $\dim\mathcal G^{(2)}=4n-n=3n$，恰为积空间的半维，所以图是 Lagrange。反过来，图为 Lagrange 的各向同性条件使同一个拉回为零，这就是式 (10.1)。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解。** 写箭头 $(x,y)$，形式为 $\omega_x\oplus(-\omega_y)$。由收缩方程，$X_{t^* f}(x,y)=(X_f(x),0)$，$X_{s^* f}(x,y)=(0,-X_f(y))$。让它们作用在任意另一个靶函数或源函数上，就分别得 $\{t^*f,t^*k\}=t^*\{f,k\}$、$\{s^*f,s^*k\}=-s^*\{f,k\}$ 与 $\{t^*f,s^*k\}=0$。单位在 $(x,x)$，其切向量为 $(v,v)$，而 $A_x$ 是 $(w,0)$ 的空间。因此 $I_x(w,0)(v)=-\omega_x(w,v)$，其锚是 $w$，符合 $\iota_{X_f}\omega=-df$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解。** 用 $q\in\mathbb R/\mathbb Z$ 表示角坐标，全局一形式 $dq$ 平凡化其余切丛。箭头商是 $(q,[p])\in S^1\times(\mathbb R/\mathbb Z)$，源、靶都为 $q$；在同一个 $q$ 上用模 $1$ 的加法，因而复合与选哪个代表无关。形式 $dq\wedge dp$ 在 $p\mapsto p+1$ 下不变，下降为非退化辛形式；在可复合对上 $dq\wedge d(p_1+p_2)=dq\wedge dp_1+dq\wedge dp_2$，故仍乘法。底括号为零，因为源和靶相同而分属相反符号。典范一形式在该变换下却变成 $p\,dq+dq$，并不不变，故它本身不下降。下降的是其负外微分。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解。** 可复合对可重排成 $\mathcal G_1^{(2)}\times\mathcal G_2^{(2)}$；乘法在两因子各自进行，因此两条式 (10.1) 相加就是积的乘法等式。积上的二形式闭且非退化，所以是辛群胚。积的 Hamilton 场对只依赖一个箭头因子的函数仅在该因子非零；来自两个因子的函数交叉括号因此为零。同因子的靶拉回括号等于该因子底括号。局部在两个对象因子分别取坐标，这些坐标括号已确定整个底括号，由定理 10.2 的唯一性可知正是直和。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解。** 互换源、靶后，新可复合对 $(g,h)$ 对应原可复合对 $(h,g)$，新乘法是原来的 $hg$。把式 (10.1) 沿交换因子的映射拉回，右端只是把两项交换，故 $\Omega$ 仍乘法。新靶是旧源；由定理 10.2 旧源反 Poisson，因此新底括号是旧底括号的负号。若再把 $\Omega$ 变为 $-\Omega$，乘法等式依然成立，而 Hamilton 场及总空间括号同时变号；两个负号相消，新底括号便与旧底括号相同。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解。** 加法群的伴随作用平凡，所以 $(g,\mu)$ 是 $\mu$ 到自己的箭头，复合为 $(g+h,\mu)$。典范一形式为 $\theta=\sum_i\mu_i\,dg^i$，故 $\Omega=\sum_i dg^i\wedge d\mu_i$。在 $T^*(\mathbb R^n)^*$ 中取底点 $q=\mu$、协向量 $p=-g$（用双对偶自然识别），映射 $(g,\mu)\mapsto(\mu,-g)$ 把群胚乘法变为同纤维协向量加法，且拉回标准形式 $\sum_i d\mu_i\wedge d(-g^i)=\sum_i dg^i\wedge d\mu_i$，所以是辛群胚同构。只交换变量不加负号会变成反辛。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解。** 若 $a=\theta^L_g(V)$，用路径 $g\exp(ta)$ 表示 $V$。其逆是 $\exp(-ta)g^{-1}=g^{-1}\exp(-t\operatorname{Ad}_g a)$，故 $\theta^L_{g^{-1}}(D_g\mathrm{inv}(V))=-\operatorname{Ad}_g a$。反演后的协向读数为 $g\cdot\mu$，因此
+$$
+(\mathrm{inv}^*\theta)_{(g,\mu)}(V,\dot\mu)
+  =\langle g\cdot\mu,-\operatorname{Ad}_g a\rangle=-\langle\mu,a\rangle.
+$$
+这说明 $\mathrm{inv}^*\theta=-\theta$。取负外微分，得到 $\mathrm{inv}^*\Omega=-\Omega$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解。** 在 $q=(a,b),p=(p_a,p_b)$ 中设 $u_s=a p_a,v_s=a p_b$，$u_t=a p_a+b p_b,v_t=p_b$。由 $\{a,p_a\}=\{b,p_b\}=1$，其余不同坐标间为零，
+$$
+\{u_s,v_s\}=-a p_b=-v_s,\qquad
+\{u_t,v_t\}=p_b=v_t .
+$$
+交叉项中，$\{u_s,u_t\}=\{u_s,v_t\}=\{v_s,v_t\}=0$ 由变量分离得到；同时 $\{v_s,u_t\}=a p_b-a p_b=0$。稳定条件是 $v/a=v$、$bv/a=0$。若 $v=0$，这两式对所有 $a>0,b\in\mathbb R$ 成立；若 $v\ne0$，它们分别要求 $a=1,b=0$，所以稳定群平凡。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解。** 在叉积识别下，$SO(3)$ 的伴随作用是旋转；由欧氏内积不变，余伴随也同样作用在对应向量上。若有箭头，则 $\nu=g\mu$，必有 $|\nu|=|\mu|$。反过来，两个非零同长向量可以分别补成正向标准正交标架，送第一个标架到第二个的旋转就把 $\mu$ 送到 $\nu$；如果都为零，单位箭头即可。零点由所有旋转固定，稳定群为 $SO(3)$。非零点的稳定群恰由固定其轴向量、在正交平面内保持定向的旋转组成，同构于 $SO(2)$。源纤维为了固定 $\mu$ 只固定第二坐标，因此始终是整个 $SO(3)$，与稳定群大小不同。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解。** 将两对切向量局部延拓成 $(a^L,\alpha)$、$(b^L,\beta)$，其中竖直分量常值。典范一形式在它们上的读数分别是 $\langle\mu,a\rangle$ 与 $\langle\mu,b\rangle$，且延拓的括号是 $([a,b]^L,0)$。由外微分定义，
+$$
+\Omega((a,\alpha),(b,\beta))
+=\langle\beta,a\rangle-\langle\alpha,b\rangle+\langle\mu,[a,b]\rangle.
+$$
+若 $X_{s^*\ell_c}=(a,\alpha)$，收缩方程的右边对 $(b,\beta)$ 是 $-\langle\beta,c\rangle$。先让 $b=0$，得 $a=-c$；再让 $\beta=0$，得 $\alpha(b)=-\mu([c,b])$。所以 $X_{s^*\ell_c}(s^*\ell_d)=\alpha(d)=-\ell_{[c,d]}(\mu)$，准确给出源的反 Lie–Poisson 符号。
+
+</div>

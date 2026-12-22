@@ -21,6 +21,8 @@
 13. [余切空间与平面曲线的正则点](13_cotangent_spaces_and_plane_curves.md)
 14. [Kähler 微分模](14_kahler_differentials.md)
 15. [微分正合列与无穷小提升](15_differentials_and_infinitesimal_lifting.md)
+16. [关联素理想、零因子与深度](16_associated_primes_and_depth.md)
+17. [分次完全交与 Hilbert–Samuel 重数](17_graded_complete_intersections_and_hilbert_samuel_multiplicity.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

@@ -429,3 +429,112 @@ $$
 因此 $\sqrt{r^{\mathsf T}Br}$ 是可计算的等价度量：运行一次循环求 $Br$ 并与 $r$ 点乘，不用先知道精确误差。在本章的设置下，它位于 $\sqrt{2/3}\,\|e\|_A$ 和 $\|e\|_A$ 之间，能对误差下降作有常数控制的衡量。已证的每轮 $1/3$ 收缩直接适用于 $\|e\|_A=\|r\|_{A^{-1}}$；改用 $\|r\|_2$ 时，范数转换涉及 $A$ 的最大、最小特征值，只凭这个估计最多推出系数 $\sqrt{\lambda_{\max}(A)/\lambda_{\min}(A)}/3$，不能把原来的 $1/3$ 不加说明地搬过去。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 给中点值 $1$，两个奇节点的加权补值为 $(3/4,1/4)$，即 $P=(3/4,1,1/4)^{\mathsf T}$。两条粗边系数依次为 $1\cdot3/(1+3)=3/4$ 和 $2\cdot6/(2+6)=3/2$，故 $A_{\mathrm c}=9/4$。右端 $(1,0,2)^{\mathsf T}$ 限制为 $P^{\mathsf T}b=3/4+2(1/4)=5/4$，所以 $x_2=5/9$。由奇点方程，$x_1=(1+3x_2)/4=2/3$、$x_3=(2+2x_2)/8=7/18$。确实，
+$$
+4x_1-3x_2=1,\quad -3x_1+5x_2-2x_3=0,\quad -2x_2+8x_3=2,
+$$
+分别是三个原方程。奇点带载荷时，最后两个值并不只是 $x_2$ 的调和补值。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 记各边增量为 $\Delta_i$，两端总差为 $\Delta=\sum_i\Delta_i$。由 Cauchy–Schwarz，
+$$
+\Delta^2=\left(\sum_i\sqrt{a_i}\Delta_i\,a_i^{-1/2}\right)^2
+\le\left(\sum_i a_i\Delta_i^2\right)\left(\sum_i a_i^{-1}\right).
+$$
+令 $\Delta_i=(\Delta/\sum_k a_k^{-1})a_i^{-1}$ 则增量和正确且取等，故得到最小值。给定四条边，阻力和是 $15/8$，各增量为 $(8,4,2,1)/15$，三个内点值为 $8/15,12/15,14/15$。先配成两组，粗系数分别是 $2/3,8/3$，再串联得到 $(3/2+3/8)^{-1}=8/15$，与直接消去三个内点一致。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 由式 (6.2)，取直线中点时，奇点值比 $s_*$ 大或小 $(a-b)\Delta y/[2(a+b)]$。平方损失因而是
+$$
+\frac{(a-b)^2}{4(a+b)}(\Delta y)^2.
+$$
+固定 $b=1$ 和 $\Delta y\ne0$，直线插值始终把 $\Delta y/2$ 分给两边，能量为 $(a+1)(\Delta y)^2/4$，随 $a$ 发散。调和延拓将 $\Delta y/(a+1)$ 分给系数为 $a$ 的左边、$a\Delta y/(a+1)$ 分给右边，能量为 $a(\Delta y)^2/(a+1)\to(\Delta y)^2$。因此变化几乎全落在代价较低的右边。若 $\Delta y=0$，两种延拓都没有增量，能量均为零。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 补值是 $a_{2j}y_j/(a_{2j}+a_{2j+1})+a_{2j+1}y_{j+1}/(a_{2j}+a_{2j+1})$。故 $P^{\mathsf T}$ 把奇点单位右端分给左、右粗端的份额依次为 $a_{2j}/(a_{2j}+a_{2j+1})$、$a_{2j+1}/(a_{2j}+a_{2j+1})$；固定边界端不作为粗未知量，所以落在它的份额不进入粗右端。
+
+以从左向右的量 $F_i=a_i(v_{i+1}-v_i)$ 记边通量，奇点方程是 $b_{2j+1}=F_{2j}-F_{2j+1}$。当载荷为零，有公共通量 $F$，两细边的增量和为 $y_{j+1}-y_j=F(a_{2j}^{-1}+a_{2j+1}^{-1})$，即 $F=\widetilde a_j(y_{j+1}-y_j)$，正是用粗边计算得到的量。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 单层消元式 (6.4) 由等价的奇、偶方程得到，所有奇点对角项非零，回填唯一；粗边系数也正，所以下一层可继续。消去直到一个内点之后，直接除以其正标量矩阵；按消元的逆序使用式 (6.4)，每次都恢复那一层的全部原方程。由归纳，最后的细向量就是原解。
+
+每个奇点的消元和回填只牵动它的两个相邻边，故每层工作量至多常数乘这层的内点数。这些内点数的和为 $\sum_{j=1}^L(2^j-1)=2^{L+1}-2-L<2n$，所以总工作量为 $O(n)$；读取全部数据本身也要看线性多个数。高维中同一被消元点可以有两个以上的保留邻点，消去它会把这些邻点之间连出新的矩阵项，原来的局部模板不一定保持，不能再直接用这里的工作量计算。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 三个原对角项依次为 $4,5,8$，奇偶相邻边权为 $3,2$，因此
+$$
+B=\begin{pmatrix}3/\sqrt{20}\\2/\sqrt{40}\end{pmatrix},\qquad
+\sigma^2=9/20+4/40=11/20.
+$$
+奇点空间中与 $B$ 的这一列垂直的方向，在 $M$ 下为零；另一个奇点方向与唯一偶点方向配对，给 $M$ 的特征值 $\pm\sqrt{11/20}$。所以 $\widehat A=I-M$ 的谱是 $\{1,1-\sqrt{11/20},1+\sqrt{11/20}\}$，每项均严格正。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 在 $C$ 的像上，定理 7.1 的能量恒等式及极化给 $\langle Sr,Sz\rangle_A=\langle r,z\rangle_A/9$。取 $r=Cx,z=Cy$ 并用 $S,C$ 的能量自伴性，在全空间得到 $CS^2C=C/9$。于是
+$$
+(SCS)^2=SCS^2CS=(SCS)/9 .
+$$
+$SCS$ 自伴，所以特征值只有 $0$ 或 $1/9$。上面的等距缩放还说明 $S$ 限制在 $C$ 的像上是单射，$\operatorname{rank}(SC)=\operatorname{rank}C$。由于 $(SC)(SC)^*=SCS$（星号取能量伴随），其秩相同，正好是奇点个数。整个 $S$ 的别处即使有核，也不影响这项结论。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 奇点对角项为 $1+\varepsilon$，偶点对角项为 $2$，$B$ 的两个分量都是 $1/\sqrt{2(1+\varepsilon)}$。于是 $\sigma=1/\sqrt{1+\varepsilon}\to1$。对应的 $a=(1-\sigma)/2,\ b=(1+\sigma)/2$ 满足 $ab\to0$。用引理证明中的记号，在这个能量平面取
+$$
+(U,V)=\left(\frac{\sqrt a\,p}{1-p^2},\frac{\sqrt b\,q}{1-q^2}\right).
+$$
+分母正，两分量不同时为零。加权 Cauchy–Schwarz 取等，故比值恰为 $\frac{3/2}{1+4ab/3}-1$，随 $\varepsilon\downarrow0$ 趋近 $1/2$。这证实平滑损失不等式的统一常数不能更小，并不声称 V 循环的最终收缩率也取到它的统一界。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 细层二次型非负，归一化取 $\|x\|_A=1$。设 $d=\|CSx\|_A^2$、$z=\|Sx\|_A^2\le1$，正交分解给二次型不超过 $(1-\rho)d+\rho z$。由定理 7.1，$d=\langle SCSx,x\rangle_A\le1/9$，故上界 $\rho+(1-\rho)/9$。由引理 7.2，$d\le(1-z)/2$，故二次型又不超过
+$$
+(1-\rho)/2+\bigl(\rho-(1-\rho)/2\bigr)z\le\max\{\rho,(1-\rho)/2\}.
+$$
+两者也界定能量算子范数。$\rho=0$ 时第一条给 $1/9$，优于第二条的 $1/2$；$\rho=1/6$ 时第一条给 $7/27$，优于 $5/12$；$\rho=1/3$ 时第二条给 $1/3$，优于第一条的 $11/27$。第二条较细地利用了平滑损失，这正是统一 V 循环归纳所需的一步。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 写 $p=(1/2,1,1/2)^{\mathsf T}$ 为直线延拓基，沿用算子 $S$ 并记由这条基生成的能量正交粗剩余为 $C_{\rm lin}$。由 $Ax=(\varepsilon,0,\varepsilon)^{\mathsf T}$，
+$$
+Sx=(\theta,1,\theta)^{\mathsf T},\qquad
+\theta=1-\frac{2\varepsilon}{3(1+\varepsilon)} .
+$$
+逐边算得 $\|x\|_A^2=2\varepsilon$、$\|Sx\|_A^2=2\varepsilon\theta^2+2(1-\theta)^2$、$\|p\|_A^2=(1+\varepsilon)/2$、$\langle p,Sx\rangle_A=\varepsilon\theta+1-\theta$。能量正交去掉 $p$ 方向后的 Rayleigh 商为
+$$
+\frac{\langle SC_{\rm lin}Sx,x\rangle_A}{\|x\|_A^2}
+=\frac{2\varepsilon\theta^2+2(1-\theta)^2
+  -(\varepsilon\theta+1-\theta)^2/\bigl((1+\varepsilon)/2\bigr)}{2\varepsilon}.
+$$
+$\theta\to1$，而 $1-\theta=O(\varepsilon)$，所以后二项在分母除以 $2\varepsilon$ 后趋零，整个商趋 $1$。另一方面，$\|S\|_A\le1$、$\|C_{\rm lin}\|_A\le1$，故范数至多 $1$；夹逼得到所求极限。两种方法都精确求解各自的 Galerkin 粗问题，差别在直线粗空间没给这个低能量方向留下合适的粗表示。
+
+</div>

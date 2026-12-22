@@ -44,6 +44,16 @@
       "title": "第六章　不指定基准风险怎样估计风险比"
     },
     {
+      "id": "delayed-entry-and-left-truncation",
+      "file": "07_delayed_entry_and_left_truncation.md",
+      "title": "第七章　迟到的设备不该进入早期风险集"
+    },
+    {
+      "id": "inverse-censoring-weights-and-restricted-means",
+      "file": "08_inverse_censoring_weights_and_restricted_means.md",
+      "title": "第八章　难以被完整看到的故障，怎样补回分量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

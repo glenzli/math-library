@@ -44,6 +44,16 @@
       "title": "第六章　用有限条读数更新一整条高斯曲线"
     },
     {
+      "id": "projection-tightness-and-weak-convergence",
+      "file": "07_projection_tightness_and_weak_convergence.md",
+      "title": "第七章　坐标都收敛了，随机向量为何还能逃走"
+    },
+    {
+      "id": "gaussian-covariance-trace-and-weak-limits",
+      "file": "08_gaussian_covariance_trace_and_weak_limits.md",
+      "title": "第八章　高斯律的弱极限为什么还要查总方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

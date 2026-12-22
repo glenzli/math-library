@@ -44,6 +44,16 @@
       "title": "第六章　同一张观测表，最乐观和最悲观能差多少"
     },
     {
+      "id": "binary-instruments-and-local-average-effects",
+      "file": "07_binary_instruments_and_local_average_effects.md",
+      "title": "第七章　随机发出邀请，为什么只能知道一部分人的参与效果"
+    },
+    {
+      "id": "instrumental-compatibility-and-sharp-bounds",
+      "file": "08_instrumental_compatibility_and_sharp_bounds.md",
+      "title": "第八章　同一张邀请试验表，能支持多少种未观察到的结果"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

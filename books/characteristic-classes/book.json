@@ -54,6 +54,16 @@
       "title": "第八章　Chern–Weil 形式与高阶陈类的曲率计算"
     },
     {
+      "id": "pontryagin-classes-and-two-torsion",
+      "file": "09_pontryagin_classes_and_two_torsion.md",
+      "title": "第九章　实向量丛复化以后，哪些陈类还能看见"
+    },
+    {
+      "id": "chern-character-and-virtual-bundles",
+      "file": "10_chern_character_and_virtual_bundles.md",
+      "title": "第十章　用陈特征把直和变成加法、张量积变成乘法"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

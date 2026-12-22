@@ -11,6 +11,8 @@
 3. [粗网格为什么能从能量里消掉一个正交分量](03_galerkin_semidefinite_projector.md)
 4. [粗解也用迭代：V 循环和 W 循环](04_recursive_v_w_cycles_and_energy.md)
 5. [网格越细，V 循环仍然快吗](05_uniform_v_cycle_for_1d_poisson.md)
+6. [哪一段边更硬，延拓就该少在那一段改变](06_harmonic_interpolation_and_variable_conductances.md)
+7. [粗格跟着边权变，收缩常数能否不变](07_contrast_independent_multigrid_on_chains.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第六章通过一维边权的串联关系得到调和粗化，第七章证明匹配边权时两网格与 V 循环的能量界不依赖正边权对比，并用直线插值构造对照。

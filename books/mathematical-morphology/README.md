@@ -15,6 +15,8 @@
 7. [把前景记成带半径的骨架](07_morphological_skeletons_and_ball_reconstruction.md)
 8. [边的瓶颈与连通分量的合并](08_bottleneck_paths_and_threshold_hierarchies.md)
 9. [标记分水岭：哪块区域归哪个标记](09_marker_watersheds_and_rooted_forests.md)
+10. [灰度连通分量树与属性开运算](10_grayscale_component_trees_and_attribute_openings.md)
+11. [峰的动态高度与减高重建](11_peak_dynamics_and_h_maxima_reconstruction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -27,3 +29,5 @@
 第六章由背景距离一次读出全部腐蚀层，并区分图距离与可分离的欧氏平方变换。第七章给骨架中心保留半径，证明怎样精确重建原图，并说明局部骨架、极大球覆盖和保连通细化的区别。
 
 第八章用带权路径构造合并层次，第九章区分标记分水岭中的无歧义区、并列区和最小根森林补全。后续可沿格值形态学及保拓扑细化继续。
+
+第十章以灰度最大树表示超水平连通分量，并证明一般的连通属性开；第十一章用更高祖先读出峰的动态高度，精确判定减高重建中的平台与扰动门槛。

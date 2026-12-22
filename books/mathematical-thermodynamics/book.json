@@ -44,6 +44,16 @@
       "title": "第六章　两相共存时，为什么压强不随平均体积改变"
     },
     {
+      "id": "coexistence-curve-and-clapeyron-slope",
+      "file": "07_coexistence_curve_and_clapeyron_slope.md",
+      "title": "第七章　共存压强怎样随温度移动"
+    },
+    {
+      "id": "critical-quartic-modes-and-scaling",
+      "file": "08_critical_quartic_modes_and_scaling.md",
+      "title": "第八章　两个相合成一个时，四次项接管了尺度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

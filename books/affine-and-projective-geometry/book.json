@@ -79,6 +79,16 @@
       "title": "第十三章　双曲垂足与双曲三角形的余弦律"
     },
     {
+      "id": "real-projective-quadrics-and-hyperplane-sections",
+      "file": "14_real_projective_quadrics_and_hyperplane_sections.md",
+      "title": "第十四章　同样是二次曲面，为什么有的能容纳直线"
+    },
+    {
+      "id": "split-quadric-rulings-and-segre-model",
+      "file": "15_split_quadric_rulings_and_segre_model.md",
+      "title": "第十五章　马鞍面的两族直线，和它们为何不能混搭"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

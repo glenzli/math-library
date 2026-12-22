@@ -14,6 +14,8 @@
 6. [用过去预测，留下新的扰动](06_linear_prediction_and_wold.md)
 7. [自回归和移动平均混在一起时，怎样认出模型](07_arma11_causality_identification.md)
 8. [从一段记录估出自协方差](08_sample_autocovariance_yule_walker.md)
+9. [周期图：频率漏出来，方差却没有消失](09_periodogram_fejer_and_white_noise.md)
+10. [Bartlett 滞后窗与谱估计的一致性](10_bartlett_spectral_estimation_and_consistency.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,3 +24,5 @@
 各章从所需先修与可检验的例子出发。
 
 第五、六章把有限滤波和 AR(1)、MA(1) 接到谱测度与线性预测：先区分频带密度和频率原子，再用闭空间投影识别真正的创新。第七章分开 ARMA(1,1) 的递推记忆和移动平均残留，并在无抵消时识别参数。第八章处理有限记录的协方差误差和 AR(1) 参数估计；继续阅读时可把这些估计送回频率域，考察谱估计中的分辨率与平滑。
+
+第九章由有限记录推出 Fejér 核，精确解释谱线泄漏以及白噪声周期图的随机起伏；第十章用 Bartlett 滞后窗证明高斯情形的一致均方误差界。接下来可进一步研究更高阶平滑、非高斯条件或整条谱曲线的置信带。

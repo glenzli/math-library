@@ -44,6 +44,16 @@
       "title": "第六章　只知道终点的波动，怎样控制途中最大偏移"
     },
     {
+      "id": "exponential-supermartingales-and-azuma",
+      "file": "07_exponential_supermartingales_and_azuma.md",
+      "title": "第七章　把鞅取指数，怎样控制整段路径的越界"
+    },
+    {
+      "id": "predictable-variance-and-freedman",
+      "file": "08_predictable_variance_and_freedman.md",
+      "title": "第八章　走得很宽却很少走：用条件方差重算越界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

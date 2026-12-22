@@ -486,3 +486,110 @@ $$
 得到 $C_j(E^*,\nabla^\vee)=(-1)^j C_j(E,\nabla)$。直和联络的总式是 $P(z)P(-z)$，其中 $P(z)=\det(I+z\Theta)$。它在 $z$ 反号时不变，所以所有奇数序号恒为零，包括第一项；第二项是 $2C_2(E,\nabla)-C_1(E,\nabla)^2$。这些是特定直和联络下的形式级等式，而不只是上同调中的等式。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** Whitney 公式的二次部分给
+$$
+p_1(E\oplus G)=p_1(E)+p_1(G)-c_1(E_{\mathbb C})c_1(G_{\mathbb C}).
+$$
+最后一项通常只有二倍为零，不能径直丢掉。对 $\gamma$，$p_1(\gamma)=0$，而 $c_1(\gamma_{\mathbb C})=x$。故 $p_1(\gamma\oplus\gamma)=-x^2$，由例题 9.3 非零；平凡实线的复化的第一陈类为零，故 $p_1(\gamma\oplus\mathbb R)=0$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** 两条线的实欧拉类分别为 $a+b$ 与 $a-b$，按直和定向
+$$
+e(E)=(a+b)(a-b)=a^2-b^2.
+$$
+每条的复化根是一对相反数，故没有奇编号陈类，整数直和公式可用：
+$$
+p_1(E)=(a+b)^2+(a-b)^2=2(a^2+b^2),\qquad
+p_2(E)=(a+b)^2(a-b)^2=(a^2-b^2)^2.
+$$
+在此底空间 $a^3=b^3=0$，故 $p_2(E)=-2a^2b^2$。该式恰等于 $e(E)^2$，与定理 9.4 一致；这里的平方是杯积，不是非负实数的平方。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** 用 $h^5=0$ 在 $(1+h^2)^5$ 中只留有效项，得到 $p_1=5h^2$、$p_2=10h^4$。所以 $p_1^2=25h^4$。标准复定向下 $\langle h^4,[\mathbb{CP}^4]\rangle=1$，两个特征数分别为 $25$、$10$。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** 对实秩六的正向基 $(e_1,\ldots,e_6)$，直和次序为 $(e_1,\ldots,e_6,ie_1,\ldots,ie_6)$，复定向的次序为 $(e_1,ie_1,\ldots,e_6,ie_6)$。把后半组逐个挪到对应位置需要 $5+4+3+2+1=15$ 次交换，符号为负。于是按复定向的欧拉类为 $c_6(E_{\mathbb C})=-e(E)^2$，按定义 $p_3(E)=-c_6(E_{\mathbb C})=e(E)^2$。反转 $E$ 的定向，只使 $e(E)$ 变号；复化的复结构、它的陈类和 $p_3$ 都不依赖实丛定向，也与 $e(E)^2$ 不改变相符。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** 每一斜对称块的平方在两个对角位置都等于 $-\omega_j\wedge\omega_j$，所以式 (9.4) 为
+$$
+\frac{\omega_1\wedge\omega_1+\omega_2\wedge\omega_2}{4\pi^2}.
+$$
+若取每个块的正向基 $(e_1,e_2)$，复结构以 $Je_1=e_2$ 定义，则该块的曲率在复线标架中为 $i\omega_j$，归一化的第一陈形式为 $-\omega_j/(2\pi)$。其类正是对应实平面丛欧拉类的实系数像。故上式的类是两条欧拉类平方的和，与 $p_1$ 在这两个实化线丛上具有整数直和公式相容。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解。** 逐次用式 (10.2) 比较系数，先有 $s_1=c_1$、$s_2=c_1s_1-2c_2$、$s_3=c_1s_2-c_2s_1+3c_3$。四次的递推为
+$$
+s_4=c_1s_3-c_2s_2+c_3s_1-4c_4
+=c_1^4-4c_1^2c_2+2c_2^2+4c_1c_3-4c_4.
+$$
+除以 $24$ 得 $\mathrm{ch}_4$。对实丛复化，$c_1=c_3=0$ 在有理系数中成立，$c_2=-p_1,c_4=p_2$，代入得 $(p_1^2-2p_2)/12$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解。** 二者秩都为二，第一陈类都为 $a+b$（$F$ 用第一陈类的张量加法）。此底空间 $a^2=b^2=0$、$ab$ 非零，所以
+$$
+\mathrm{ch}(E)=e^a+e^b=2+a+b,\qquad
+\mathrm{ch}(F)=e^{a+b}+1=2+a+b+ab .
+$$
+它们的差是四次类 $ab$。因陈特征在同构下不变，秩和第一陈类相同在此不足以判定这两个向量丛同构。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解。** 在 $\mathbb{CP}^2$ 上 $h^3=0$，故 $\mathrm{ch}(\eta)=e^h-1=h+\tfrac12h^2$。用环同态相乘，
+$$
+\mathrm{ch}(\eta^2)=\bigl(h+\tfrac12h^2\bigr)^2=h^2,\qquad
+\mathrm{ch}(\eta^3)=0.
+$$
+最后的等式只把 $\eta^3$ 放进陈特征的核。本章没有建立整 $K^0(\mathbb{CP}^2)$ 上的单射性或该元素的消失，因此单凭这个读数不能推出 $\eta^3=0$；例题 10.4 也说明这样的推论一般会失败。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解。** 写 $h=c_1(H)$。复切丛满足 $T\mathbb{CP}^3\oplus\mathbb C\cong H^{\oplus4}$，所以
+$$
+\mathrm{ch}(T\mathbb{CP}^3)=4e^h-1
+=3+4h+2h^2+\tfrac23h^3,
+$$
+依次是次数 $0,2,4,6$ 的分量，高次为零。因 $\langle h^3,[\mathbb{CP}^3]\rangle=1$，最高分量的积分为 $2/3$。陈特征的分量是有理类，积分不必是整数。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解。** 各定向平面丛通过正向四分之一转具有复线结构，第一陈类为 $u_i$，复化后得到两条相反根 $u_i,-u_i$。因此到八次为止，
+$$
+\mathrm{ch}((E_1\oplus E_2)_{\mathbb C})
+=e^{u_1}+e^{-u_1}+e^{u_2}+e^{-u_2}
+=4+(u_1^2+u_2^2)+\frac{u_1^4+u_2^4}{12}.
+$$
+每组根没有奇项，所以整数上 $p_1=u_1^2+u_2^2$、$p_2=u_1^2u_2^2$。代入式 (10.6)，四次项恰为 $p_1$，八次项因交叉项抵消而是 $(u_1^4+u_2^4)/12$。
+
+</div>

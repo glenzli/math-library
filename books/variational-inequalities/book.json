@@ -39,6 +39,16 @@
       "title": "第五章　只在节点检查障碍，节点之间会怎样"
     },
     {
+      "id": "multidimensional-obstacle-and-reaction",
+      "file": "06_multidimensional_obstacle_and_reaction.md",
+      "title": "第六章　障碍托住一张膜时，反力到底在哪里"
+    },
+    {
+      "id": "obstacle-penalty-and-uniform-bounds",
+      "file": "07_obstacle_penalty_and_uniform_bounds.md",
+      "title": "第七章　允许膜稍微穿过障碍，最多会穿进去多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

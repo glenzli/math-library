@@ -328,3 +328,98 @@ $$
 第一因子趋于 $\beta$，所以 $r<+\infty$ 时结果是 $\beta/(1+r^2)$，$r=+\infty$ 时是零。特别地 $\eta=g^2$ 与 $\eta=\sqrt g$ 都让两参数同时趋零，却分别让响应趋于 $\beta$ 和零。有限能隙处的零频读数保持一致的范围依赖这个能隙，不能在能隙消失时仍用一个与其无关的零频近似。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**解 6.1。** 相乘得
+$$
+[H,B]=\begin{pmatrix}0&-\Delta\\\Delta&0\end{pmatrix},
+\qquad
+[B,[H,B]]=2\Delta\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+$$
+其 Gibbs 平均为 $2\Delta(p_0-p_1)=2\Delta\tanh(\beta\Delta/2)$。正频只有 $d=\Delta$，第四章的权重 $g_\Delta=p_0-p_1$，故 $M_1=2\Delta g_\Delta$，完全一致。若交换外层括号里的两项，读数会错误地变号。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**解 6.2。** 按定义 $S=2(1+1/4)=5/2$，$P=2(1+1)=4$，$Q=2(1+4)=10$。式（6.2）给 $F(2)=2/3+2/6=1$；式（6.4）的下界为 $4/(2+10/4)=8/9$，上界为 $(5/2)4/(4+2(5/2))=10/9$。单根频率取 $d_*=\sqrt{P/S}=\sqrt{8/5}$，权重 $g_*=Sd_*/2$。这样 $2g_*/d_*=S$、$2d_*g_*=P$，而 $Q_*=P d_*^2=32/5<10$。这两份谱在零点与最高频的首项相配，但下一阶高频项已可区分它们。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**解 6.3。** 直接从式（6.3）有
+$$
+x^2(M_1/x-F(x))=M_3-x^2R(x),\qquad
+0\le M_3-x^2(M_1/x-F(x))\le M_5/x .
+$$
+右端趋零。也可逐线核对：$x^2(2dg_d/x-2dg_d/(x+d^2))=2g_d d^3\,x/(x+d^2)$，每一项从下方趋向三阶矩的对应权重。高频余项的正性不是由抵消猜出来的。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**解 6.4。** 若 $C$ 与 $H$ 交换，在能量特征基中 $(E_j-E_\ell)C_{j\ell}=0$，所以跨能隙的 $B$ 矩阵元保持原样。正谱权、正频矩及 $F$ 都不变。练习 6.1 中 $B$ 只有跨能级的矩阵元，初始的 $B_\parallel$ 为零，故初始的等温零频值等于动力学零频值。加 $H$ 后，中心化保留块变为 $H-\langle H\rangle I$，根据（5.3）额外增加 $\beta\operatorname{Var}_\rho(H)=\beta p_0p_1\Delta^2>0$。因此等温零频值增大，但整条动力学曲线没变。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**解 6.5。** 可取 $(d,g)=(1,1)$ 与 $(2,1/2)$。两者的 $M_1=2dg=2$，但 $M_{-1}=2g/d$ 分别为 $2$ 与 $1/2$。实际有限模型中，每个给定 $d,\beta>0$ 可用两能级 $0,d$，并选 $B$ 的非对角模平方为 $g/(p_0-p_1)$ 来实现该线权。由（6.1）和（6.3），两条响应的初始右斜率都为 $2$，高虚频首项都为 $2/\eta^2$；动力学零频值则分别为 $2$ 与 $1/2$。因此初始增长相同不保证静态响应相同。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**解 7.1。** 对 $L_\eta(s-d)/(\pi(s-z))$，向下半平面闭合，半圆弧积分趋零，且 $z$ 在上半平面，唯一被围的是 $d-i\eta$。$L_\eta(s-d)/\pi$ 在该点的留数为 $-1/(2\pi i)$，再乘 $1/(d-i\eta-z)$。闭合方向是顺时针，乘 $-2\pi i$ 后得到 $1/(d-z-i\eta)$。在 $x=d$，主值被积函数以 $s-d$ 为变量是偶核除以奇变量，故关于该点对称抵消；无穷远绝对可积，主值确为零。这也等于相应解析函数在中心 $x=d$ 处的实部。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**解 7.2。** 权重 $g$ 抵消后，面积比例 $q=2\arctan(d/\eta)/\pi$。因 $0<q<1$，故
+$$
+\frac{\eta}{d}=\frac{1}{\tan(\pi q/2)} .
+$$
+令 $q=1/2$，$\tan(\pi/4)=1$，得到 $\eta=d$。比例越接近一，所需的人工展宽就越小。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**解 7.3。** 对一对中心 $\pm d$ 的峰，
+$$
+L_\eta(s-d)-L_\eta(s+d)
+=\frac{4\eta s d}{((s-d)^2+\eta^2)((s+d)^2+\eta^2)} .
+$$
+乘以 $s^3$ 令 $s\to+\infty$，极限为 $4\eta d$，故相加后极限为 $4\eta\sum_d d g_d>0$。于是对充分大的 $s$，$s^2A_\eta(s)$ 至少为某个正数乘 $1/s$，积分发散。固定的 $\eta>0$ 给每对峰留下可量化的长尾；但未展宽谱是有界支撑的有限点质量之和，其正频二阶矩有限。这说明不能只凭弱收敛就在积分号下带入无界的权重 $s^2$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**解 7.4。** 式（7.3）令 $z=x+i\tau$ 并取虚部，得到
+$$
+A_{\eta+\tau}(x)=\frac1\pi\int A_\eta(s)\frac{\tau}{(s-x)^2+\tau^2}\,ds
+=(P_\tau*A_\eta)(x).
+$$
+对任一原始谱线，滞后时间 $t$ 中的第一份展宽相当于乘 $e^{-\eta t}$，第二份还要乘 $e^{-\tau t}$，两者的乘积正是 $e^{-(\eta+\tau)t}$。也就是两个虚部平移连续相加，并不将每条线的宽度相乘。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**解 7.5。** 有 $\chi(i)=2(1/3)/(1+1)+2\cdot2(1/2)/(4+1)=11/15$，$M_1=2(1/3+2(1/2))=8/3$。由（7.4），
+$$
+\int_0^\infty A_1(s)s^{-1}\,ds=\frac{11\pi}{30},
+\qquad
+\int_0^\infty s A_1(s)\,ds=\frac{4\pi}3 .
+$$
+无展宽的动力学零频值则为 $M_{-1}=2(1/3+(1/2)/2)=7/6$。不能据此断定等温值也为 $7/6$：这些读数全由非零频谱权决定，而等温响应还可能有第五章（5.3）中的正的同能级块贡献。比如加入与 $H$ 交换的 $C$，保持非零频读数不变，却一般会改变这份同能级贡献。
+
+</div>

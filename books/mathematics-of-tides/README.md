@@ -11,6 +11,8 @@
 3. [河口里的潮波为什么会放大](03_estuary_linear_amplification.md)
 4. [海面隆起为什么不全化成行波](04_rotating_shallow_water_and_poincare_modes.md)
 5. [直岸怎样筛出一支沿岸波](05_coastal_kelvin_waves_and_deformation_radius.md)
+6. [同一颗月亮，为什么给出两处平衡潮高点](06_quadrupole_equilibrium_tide_and_harmonics.md)
+7. [海盆的水位怎样偏离平衡潮](07_forced_basin_modes_and_phase_lag.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+前五章从潮汐梯度和水位谐波进入河口响应及旋转浅水。第六章推导球面平衡潮的有界二阶近似和时角项；第七章在封闭盆地作空间模态分解，分开静力水位、惯性放大和相位滞后。

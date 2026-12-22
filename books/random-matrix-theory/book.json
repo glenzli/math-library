@@ -49,6 +49,16 @@
       "title": "第七章　删掉一行一列，为什么还能读出半圆"
     },
     {
+      "id": "goe-extreme-eigenvalues-and-gaussian-comparison",
+      "file": "08_goe_extreme_eigenvalues_and_gaussian_comparison.md",
+      "title": "第八章　半圆的边缘：最大特征值真的停在二吗"
+    },
+    {
+      "id": "goe-linear-spectral-statistics",
+      "file": "09_goe_linear_spectral_statistics.md",
+      "title": "第九章　把全部特征值加起来，波动有多大"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

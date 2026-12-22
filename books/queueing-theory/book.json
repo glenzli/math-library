@@ -59,6 +59,16 @@
       "title": "第九章　让一类工单先做，另外一类会等多久"
     },
     {
+      "id": "open-jackson-network-product-form",
+      "file": "10_open_jackson_network_product_form.md",
+      "title": "第十章　开放 Jackson 网络的乘积形式"
+    },
+    {
+      "id": "mg1-stationary-heavy-traffic-limit",
+      "file": "11_mg1_stationary_heavy_traffic_limit.md",
+      "title": "第十一章　M/G/1 的平稳重交通极限"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

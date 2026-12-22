@@ -275,3 +275,105 @@ $$
 两组修正后的总量分别趋于 $4/8=1/2$ 和 $4/2=2$，消去共同的 $2^t$，第一组总量除以第二组总量趋于 $1/4$。因此报告长期比例和长期增长倍率之外，若还关心两组的总量比，就要保留初值通过左向量留下来的常数。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** $A^2=\begin{pmatrix}3&2\\1&2\end{pmatrix}>0$，所以可用本原情形。逐项相乘验证 $Av=2v$、$w^{\mathsf T}A=2w^{\mathsf T}$，其中 $v=(2,1)^{\mathsf T}$、$w=(1,1)^{\mathsf T}/3$，且 $w^{\mathsf T}v=1$。正向量给的倍率即 $\lambda=2$。把 $w_iv_j$ 和 $a_{ij}w_iv_j/\lambda$ 分别排成表，得到
+$$
+\begin{pmatrix}2/3&1/3\\2/3&1/3\end{pmatrix},
+\qquad
+\begin{pmatrix}1/3&1/3\\1/3&0\end{pmatrix}.
+$$
+弹性的两种边际和都为 $(2/3,1/3)$，等于逐项乘积 $(w_iv_i)_i$，总和为 $1$。右下条目的正单位灵敏度指从零增加该项的右导数，不是对现有零值作相对放大。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 因 $D_\eta$ 可逆，$A_\eta$ 与 $A$ 相似，即便计数坐标改了，特征值也没有改变。另一方面，矩阵第 $(i,j)$ 项为 $a_{ij}e^{\eta(d_i-d_j)}$，故式 (5.1) 除以 $\lambda$ 给
+$$
+\left.\frac d{d\eta}\log\lambda(A_\eta)\right|_0
+=\sum_{i,j}e_{ij}(d_i-d_j)
+=\sum_i d_iw_iv_i-\sum_j d_jw_jv_j=0 .
+$$
+最后一步用到了弹性的行、列边际相同。相似变换对应的状态是 $\tilde x=D_\eta x$；第 $j$ 阶段的输入尺度和第 $i$ 阶段的输出尺度同时换掉，不是实际把其中一个转移单独增强。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 只改左上角，式 (5.1) 给右导数 $w_1v_1=(1/5)\cdot2=2/5$。特征方程为 $(\lambda-\eta)(\lambda-1/2)=3/2$；微分后有
+$$
+(2\lambda-\eta-1/2)\lambda'=\lambda-1/2 .
+$$
+在 $\eta=0,\lambda=3/2$ 时右边为 $1$、左边系数为 $5/2$，仍得 $2/5$。弹性定义考察把原条目乘一个比例因子，原条目为零时这没有改动；本题是把它加上正数量，二者不是同一个扰动。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 因为 $b_\eta s_\eta=3/2$ 且 $p=1/2$ 固定，特征方程 $\lambda^2-p\lambda-b_\eta s_\eta=0$ 完全未变，正根始终为 $3/2$。右向量的第一行满足 $\lambda v_1=b_\eta v_2$，所以 $v_1/v_2=2e^\eta$，随 $\eta$ 变化。弹性读出的 $\log\lambda$ 导数为 $(2/5)\cdot1+(2/5)\cdot(-1)=0$，与精确式一致。这个例子中长期倍率不变，阶段组成仍变了。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 逐项有 $e^{-\delta}A\le B\le e^\delta A$。与 $A$ 相同的正条目模式保证 $B$ 本原：若 $A^p>0$，乘积的每个正条目至少有一条全为正的长度 $p$ 乘积项，这些项在 $B^p$ 仍正。由练习 4.4 的比较和标量缩放，
+$$
+e^{-\delta}\lambda(A)\le\lambda(B)\le e^\delta\lambda(A).
+$$
+两端取对数就是所要的界。若所有正条目都乘 $e^\delta$，则 $B=e^\delta A$，后一个不等式取等；统一乘 $e^{-\delta}$ 则前一个取等。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 以任一周期开始的数量为 $1$，第一、第二次更新后依次为 $2$ 和 $2/3$，第三次更新后是 $(2/3)(3/2)=1$。所以跨整周期及折算到每轮的倍率都为 $1$；相位内数量仍在变化。每轮用算术平均则给 $(2+1/3+3/2)/3=23/18>1$，即把没有长期增长的模型改成了有增长的模型。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 整周期矩阵为 $BA=\begin{pmatrix}3&2\\4&3\end{pmatrix}$，正右向量可取 $v=(1,\sqrt2)^{\mathsf T}$，其倍率是 $3+2\sqrt2$。周期起点阶段比为 $1/\sqrt2$；应用 $A$ 后，右向量变为 $(2+\sqrt2,1+\sqrt2)^{\mathsf T}$，阶段比为 $\sqrt2$。这两个比是式 (6.2) 的极限，不要求初值已经处于该相位组成。每轮折算倍率为 $\sqrt{3+2\sqrt2}=1+\sqrt2$。平均矩阵 $\begin{pmatrix}3/2&1\\1&3/2\end{pmatrix}$ 的正向量 $(1,1)^{\mathsf T}$ 给倍率 $5/2$，不等于 $1+\sqrt2$，且其稳定组成不再按相位轮换。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 若 $MNz=\alpha z$、$\alpha\ne0$ 且 $z\ne0$，则 $Nz\ne0$，并且 $NM(Nz)=\alpha Nz$。反向交换 $M,N$ 即得非零特征值集合相同，可在复数域上使用此论证。如果集合为空，两者谱半径都为零。把任一连续的季节块从乘积的一端挪到另一端，是交换两个方阵块，故循环移动保留谱半径。
+
+但直接算有
+$$
+CBA=\begin{pmatrix}11&8\\7&5\end{pmatrix},\qquad
+BCA=\begin{pmatrix}7&5\\10&7\end{pmatrix}.
+$$
+两矩阵行列式皆为 $-1$，迹依次为 $16,14$，正特征值依次为 $8+\sqrt{65}$ 和 $7+\sqrt{50}$。负特征值的绝对值均小于相应正根，故两数就是不同的谱半径。次序 $(A,B,C)$ 和 $(A,C,B)$ 不是同一周期的起点移动。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 有 $\mathbb E\log G_1=p(2\log2)+(1-p)(-\log2)=(3p-1)\log2$，所以典型轨迹的指数增长率严格为正当且仅当 $p>1/3$。又 $\mathbb E G_1=4p+(1-p)/2=(1+7p)/2$，故期望的指数增长率严格为正当且仅当 $p>1/7$。因此在开区间 $(1/7,1/3)$，平均增长而典型衰减；两个端点中各有一个指数为零。
+
+若 $A$ 每列和为 $1$，它每轮不改确定部分的总量。设 $K_t$ 为前 $t$ 轮取到 $4$ 的次数，则 $K_t$ 服从参数 $(t,p)$ 的二项分布，并且 $N_t/N_0=4^{K_t}(1/2)^{t-K_t}=2^{3K_t-t}$。于是
+$$
+\mathbb P(N_t>N_0)=\sum_{k=\lfloor t/3\rfloor+1}^t\binom tk p^k(1-p)^{t-k}.
+$$
+当 $p=0$ 或 $1$ 时，可直接用二项分布的退化情形分别读作 $0$ 和 $1$；这里阈值是严格大于，不能把恰好 $3K_t=t$ 的情形也算进去。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 矩阵相乘得到 $Av=(2,4)^{\mathsf T}=2v$，$Bv=(1/2,1)^{\mathsf T}=v/2$。因 $x_0>0$ 逐项成立，设 $\alpha=\min_i(x_{0i}/v_i)>0$、$\beta=\max_i(x_{0i}/v_i)$。对任意一次选中的矩阵，非负性保留逐项不等式。于是反复乘得
+$$
+\alpha\left(\prod_{j=1}^t g_j\right)v\le x_t\le
+\beta\left(\prod_{j=1}^t g_j\right)v ,
+$$
+其中 $g_j=2$ 或 $1/2$ 对应本轮矩阵的选择。两侧求和、取对数再除以 $t$，与 $t^{-1}\sum_j\log g_j$ 的差被趋零的常数除以 $t$ 夹住。强大数定律给几乎必然极限 $(\log2+\log(1/2))/2=0$。只用了共同正向量和顺序保持，不要求两个矩阵是比例倍数，也没据此断言阶段比例收敛。
+
+</div>

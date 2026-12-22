@@ -34,6 +34,16 @@
       "title": "第四章　种群为什么会形成稳定的阶段比例"
     },
     {
+      "id": "stage-matrix-sensitivity-and-elasticity",
+      "file": "05_stage_matrix_sensitivity_and_elasticity.md",
+      "title": "第五章　哪一个生命阶段最能改变长期倍率"
+    },
+    {
+      "id": "seasonal-products-and-random-growth",
+      "file": "06_seasonal_products_and_random_growth.md",
+      "title": "第六章　季节轮换与随机丰歉如何改变长期倍率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

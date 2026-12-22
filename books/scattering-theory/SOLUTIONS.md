@@ -193,3 +193,92 @@ $$
 若 $V_\epsilon$ 一直有界，$\chi_\epsilon$ 也有界，则 $C_{\chi_\epsilon}(\epsilon)\to1$、$F_{\chi_\epsilon}(\epsilon)\to0$、$\chi_\epsilon F_{\chi_\epsilon}(\epsilon)\to0$，所以端点矩阵趋于单位阵。式 (2.6) 给出 $T\to1$。在固定高度的极限，没有留下导数跳跃；而固定积分的极限在 $\lambda\ne0$ 时仍有接点散射，即使层厚已经趋于零。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**解 4.1。** 取 $u_{\rm e}(x)=\cos(kx)$、$u_{\rm o}(x)=\sin(kx)/k$。在右侧自由区，第一份解的两个系数都是 $1/2$，第二份解的右行系数是 $1/(2ik)$、左行系数是 $-1/(2ik)$。也即把各自的端点值与导数代入（4.4）时，第一份分式等于 $e^{2ikR}$，第二份等于 $-e^{2ikR}$，与前面的系数比一致。消去公共因子后 $s_{\rm e}=1,s_{\rm o}=-1$；按（4.2），$\delta_{\rm e},\delta_{\rm o}$ 都可取 $0$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**解 4.2。** 两相移之和为零、之差为 $\pi/3$，所以 $t=\cos(\pi/3)=1/2$，$r=i\sin(\pi/3)=i\sqrt3/2$，透射和反射率分别为 $1/4,3/4$。两个相移都加 $\gamma$ 后，差值不变，和加上 $2\gamma$，故 $r,t$ 同时乘 $e^{2i\gamma}$。两振幅的模和模的平方不变，公共相位却可能变化。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**解 4.3。** 原势左入射解 $\psi_{\rm L}$ 在左边为 $e^{ikx}+r e^{-ikx}$、右边为 $t e^{ikx}$。平移后取 $\psi_{\rm L}^{[d]}(x)=e^{ikd}\psi_{\rm L}(x-d)$，它仍解新方程，且入射系数归一为 $1$。新左反射系数为 $e^{2ikd}r$，透射系数为 $t$。原右入射解在右边为 $e^{-ikx}+r e^{ikx}$、左边为 $t e^{-ikx}$；平移后取 $e^{-ikd}\psi_{\rm R}(x-d)$，得新右反射系数 $e^{-2ikd}r$、透射仍为 $t$。两反射相位基于原坐标原点，不再以势的对称中心为参考，所以一般不同。两反射率保持相等。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**解 4.4。** 奇解在原点取零，按第三章匹配，导数跳跃为 $\lambda u(0)=0$。自由奇解 $\sin(kx)$ 满足全部条件，所以 $s_{\rm o}=-1$。偶解在原点两侧的导数互为相反数，故 $2u'(0^+)=\lambda u(0)$。写 $u(x)=B_+e^{ikx}+B_-e^{-ikx}$（$x>0$），端点条件为 $2ik(B_+-B_-)=\lambda(B_++B_-)$，给出
+$$
+s_{\rm e}=\frac{B_+}{B_-}=\frac{2ik+\lambda}{2ik-\lambda}.
+$$
+由 $s_{\rm e}=r+t,s_{\rm o}=r-t$ 反解，
+$$
+r=\frac{\lambda}{2ik-\lambda},\qquad t=\frac{2ik}{2ik-\lambda},
+$$
+与第三章一致。只有偶通道会改动，所以无需分别再做两次单边入射匹配。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**解 4.5。** 若偶解端点值为零、奇解端点导数为零，则式（4.4）给 $s_{\rm e}=-e^{-2ikR}$、$s_{\rm o}=e^{-2ikR}$，从而 $r=0,t=-e^{-2ikR}$。反过来若偶解导数为零、奇解值为零，则 $s_{\rm e}=e^{-2ikR}$、$s_{\rm o}=-e^{-2ikR}$，故仍 $r=0$，但 $t=e^{-2ikR}$。在每种情形中，若同一个解在端点的值与导数都零便违背初值唯一性，所以没有 $0/0$ 的歧义。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**解 5.1。** $k=0$ 时方程是 $\psi''=0$，由 $-R$ 到 $R$ 传播得到
+$$
+P(0)=\begin{pmatrix}1&2R\\0&1\end{pmatrix}.
+$$
+归一化的有界解 $\psi=1$ 在全线不平方可积。由 $A=1$ 代入（5.2），得到 $t(0+)=1$、$r_{\rm L}(0+)=r_{\rm R}(0+)=0$。任意 $k>0$ 仅从左边入射时，自由右行波 $e^{ikx}$ 直接满足两侧匹配，右入射亦然，所以这些振幅在正能量下已等于上述值。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**解 5.2。** 可平移区间至 $[-L/2,L/2]$，平移不影响透射振幅。零能量时区间内 $\psi''=U\psi$，由左端初值 $(1,0)$ 出发，按距左端的坐标 $s$ 写出 $\psi=\cosh(\sqrt U\,s)$，故 $c_0=\sqrt U\,\sinh(\sqrt U L)>0$。定理 5.4 给
+$$
+\lim_{k\downarrow0}\frac{|t(k)|^2}{k^2}
+=\frac{4}{U\sinh^2(\sqrt U L)} .
+$$
+对每个固定 $U>0$，先令 $k\downarrow0$ 得透射率零，所以再令 $U\downarrow0$ 仍为零。对每个固定 $k>0$，先令 $U\downarrow0$，第二章式（2.6）给透射率趋于一；随后让 $k$ 趋零，结果仍为一。两重极限不交换，这也从上面 $k^2$ 系数在 $U\downarrow0$ 发散看出一点端倪。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**解 5.3。** 把势阱中心放在零点。从左端以 $(1,0)$ 出发的零能量内解为 $\cos(\gamma s)$，其中 $s$ 为距左端的距离；右端给 $a_0=\cos(\gamma L)$、$c_0=-\gamma\sin(\gamma L)$。因 $\gamma L>0$，阈值共振恰在 $\gamma L=m\pi$（$m=1,2,\ldots$）。此时 $A=a_0=(-1)^m$，由（5.2）得 $t(0+)=(-1)^m$，相邻共振的振幅符号交替，但透射率极限在每次共振都为一。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**解 5.4。** 在 $[0,1]$ 上 $w'=6x(1-x)\ge0$，且 $w(0)=1,w(1)=2$，所以 $w$ 正且有界，并且两端的一阶导数接到常数段都是零。$w$ 是全线 $C^1$、各段 $C^2$ 函数，$V=w''/w$ 在内段有界且有有限单侧极限，外部为零，满足第二章的有限程条件。按构造 $-\psi''+V\psi=0$ 有解 $\psi=w$，在两端分别是 $1,2$，所以有阈值共振且 $A=2$。用包住整个势区的任意 $[-R,R]$（$R\ge1$），两端常数不改变。式（5.2）给
+$$
+t(0+)=4/5,\qquad r_{\rm L}(0+)=-3/5,\qquad r_{\rm R}(0+)=3/5 .
+$$
+两侧反射率都是 $9/25$，透射率为 $16/25$。这里有阈值共振却没有全透；要决定透射率，还需要知道两端常数的比例。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**解 5.5。** 若存在非零有界复解，其非零的实部或虚部也会给出一份有界实解 $w$，因为方程系数实。取有限区间 $[-R,R]$ 包住支撑，外侧有界解恒定，故 $w'(-R)=w'(R)=0$。乘 $w$ 后积分并分部积分，段间项由 $w,w'$ 连续相消，两端项则由端点导数为零而消失。因此
+$$
+0=\int_{-R}^R (|w'|^2+Vw^2)\,dx .
+$$
+两项都非负，故 $w'=0$，$w$ 在区间乃至全线上恒定。由于 $V$ 在正测度集合上为正，第二项为零迫使该常数也为零，与非零解矛盾。结论需要 $V$ 不只是某个孤立点取正；作为有限程普通势，它在方程中按各连续段起作用。
+
+</div>

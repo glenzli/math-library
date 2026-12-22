@@ -549,3 +549,93 @@ $$
 这里可直接求解域上的特征函数，而且能够逐边检查法向导数和其平方积分。一般有角区域的特征函数可能在角点附近缺少本章所用的边界正则性，不能由「角点本身的长度为零」就推断所有逼近中的边界项都正常；因此这只是该显例的独立核对，不是推出一般角域的 Hadamard 公式。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 两次积分再代入边值，得 $u(x)=x(L-x)/2$、$u'(x)=L/2-x$。直接积分，
+$$
+\int_0^L u\,dx=\frac12\left(\frac{L^3}{2}-\frac{L^3}{3}\right)=\frac{L^3}{12},\qquad
+\int_0^L (L/2-x)^2\,dx=\frac{L^3}{12}.
+$$
+将长度乘 $r$ 后，一维的值乘 $r^3$：解函数的幅度仍乘 $r^2$，但积分的长度只乘 $r$。平面对应的面积乘 $r^2$，故第八章的总幂次为 $4$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 分离的圆盘上各自解 $-\Delta u_j=1$、边界为零。将这些解在各自的分量上拼合，就是并集上的弱解：任意测试函数的积分分成在各分量上的贡献，且每一份满足对应的弱等式。于是总刚度为各圆盘刚度之和，即 $\sum_j A_j^2/(8\pi)$。若有两个等面积圆盘、每个面积 $A_0$，分开的刚度是 $2A_0^2/(8\pi)$，总面积 $2A_0$ 的圆盘则为 $4A_0^2/(8\pi)$，故只占其一半。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 记 $u_1,u_2$ 为两个区域的解。把 $u_1$ 零延拓到 $\Omega_2$，得到一个在该域可用的比较函数，并且在式 (8.2) 中的值与 $\Omega_1$ 的最大值相同。若两刚度相等，它就达到了 $\Omega_2$ 上的最大值；由唯一性，零延拓应与 $u_2$ 几乎处处相同。但在假设的开球上，零延拓为零，而 $u_2$ 逐点严格为正，矛盾。因此严格不等。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 由第六章的 Rayleigh 定义，$\|u\|_2^2\le \|\nabla u\|_2^2/\lambda_1=\mathcal T/\lambda_1$。再对 $u$ 与常函数 $1$ 使用 Cauchy–Schwarz，
+$$
+\mathcal T=\int_\Omega u<\sqrt{|\Omega|}\,\|u\|_2\le\sqrt{|\Omega|\mathcal T/\lambda_1}.
+$$
+第一处严格，是因为若取等，则 $u$ 几乎处处为常数。零边界使这个常数只能为零，但方程的非零源不允许恒零解。因此利用 $\mathcal T>0$ 平方、约去 $\mathcal T$，得到 $\mathcal T<|\Omega|/\lambda_1$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** $u=(R^2-r^2)/4$，因此 $0<t<R^2/4$ 的水平半径为 $r_t=\sqrt{R^2-4t}$。有
+$$
+m(t)=\pi r_t^2,\quad L(t)=2\pi r_t,\quad |\nabla u|=r_t/2.
+$$
+所以 $-m'=4\pi=\int_{\{u=t\}}|\nabla u|^{-1}ds$，且 $\int |\nabla u|\,ds=(r_t/2)(2\pi r_t)=\pi r_t^2=m(t)$，两式都吻合。再比较 $4\pi m(t)=4\pi^2 r_t^2=L(t)^2=m(t)(-m'(t))$，定理中两级估计在每个中间层都取等；前者因为一层是圆盘，后者因为梯度大小在该圆周上固定。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 圆盘的外法向导数为 $-R/2$，故式 (9.2) 的积分值是 $(R^2/4)v\cdot2\pi R=\pi R^3v/2$。直接取半径 $R+tv$，刚度为 $\pi(R+tv)^4/8$，其在 $t=0$ 的导数同为 $\pi R^3v/2$。若 $v<0$，两式一致给出负的变化；这里的正号并不是说向任意方向移动都增大刚度。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 取平移 $\Phi_t(x)=x+tc$、常向量 $c$。刚度不变，故式 (9.2) 给 $c\cdot\int_{\partial\Omega}(\partial_nu)^2 n\,ds=0$。对任意 $c$ 成立，推出向量恒等式。若 $X$ 在边界处处切向，则 $V_n=0$，刚度和面积的一阶导数都为零。切向条件只要求一阶法向速度为零，允许边界点沿边界的切向移动；它比 $X$ 在边界逐点为零的要求宽，也不对任意给定的变形断言所有高阶法向变化都为零。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 该椭圆族中 $a(t)b(t)=R^2$，故面积不变。式 (8.6) 给 $\mathcal T(t)=\mathcal T(B_R)/\cosh(2t)$，所以
+$$
+\mathcal T(t)=\mathcal T(B_R)\bigl(1-2t^2+O(t^4)\bigr),\quad
+\mathcal T'(0)=0,\quad \mathcal T''(0)=-4\mathcal T(B_R).
+$$
+这里 $t=0$ 是圆盘，不是非圆椭圆；而且驻点条件要求所有等面积初始方向的一阶导数为零，不能只检查某一个一参数族。该展开说明从圆盘沿这条族离开时，刚度从第二阶开始下降。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 椭圆解是 $u=C(1-x^2/a^2-y^2/b^2)$。在 $(\pm a,0)$ 处梯度沿内法向，大小为 $2C/a$；在 $(0,\pm b)$ 处大小为 $2C/b$。当 $a\ne b$，平方密度 $g=(\partial_nu)^2$ 不恒定。令 $v=g-\overline g$，其中上横线为对整个边界取长度平均值，则 $\int v\,ds=0$ 且
+$$
+\int_{\partial\Omega} gv\,ds=\int_{\partial\Omega}(g-\overline g)^2\,ds>0.
+$$
+将 $v n$ 延拓为边界附近的光滑速度，作变形得到 $\widetilde\Omega_t$，再乘缩放因子 $\sqrt{|\Omega|/|\widetilde\Omega_t|}$。该因子取值为 $1$、初导数为零于 $t=0$，故不改变初始速度，同时令面积精确不变，刚度的一阶导数仍为正。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 令 $A=|\Omega|$。由商法则、式 (9.2) 和面积导数，
+$$
+I'(0)= A^{-2}\int_{\partial\Omega}\left((\partial_nu)^2-\frac{2\mathcal T}{A}\right)V_n\,ds .
+$$
+圆盘上 $(\partial_nu)^2=R^2/4$，又 $2\mathcal T/A=2(\pi R^4/8)/(\pi R^2)=R^2/4$，括号处处为零。对任意区域整体伸缩，式 (9.4) 使第一项积分等于 $4\mathcal T$；又 $\int_{\partial\Omega} x\cdot n\,ds=2A$，一减也为零。这与 $\mathcal T$ 乘 $r^4$、面积平方同样乘 $r^4$ 的尺度不变性相吻合。
+
+</div>

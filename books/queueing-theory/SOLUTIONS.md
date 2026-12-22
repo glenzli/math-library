@@ -613,3 +613,78 @@ $$
 若 $m_1<m_2$，这个差负，故优先第一类；若 $m_2<m_1$，反之。平均服务时长相等时差为零，即使两类到达率不同。判断只比较了指定的两种固定次序，并未断言在所有可能调度规则中已实现全局最优。
 
 </div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** 第一站无内流，所以 $\nu_1=1/2$，它完工全进第二站，故 $\nu_2=1/2$。利用率为 $\rho_1=1/2,\rho_2=1/4$。平稳同时空的概率为 $(1-\rho_1)(1-\rho_2)=3/8$。各边际均值是 $\rho_i/(1-\rho_i)$，故队长和的均值为 $1+1/3=4/3$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** 交通方程为 $\nu_1=1/2+\nu_2/2,\ \nu_2=\nu_1$，所以两站实际访问率均为 $1$。第一站服务率 $9/10<1$，违反必要条件；第一站必须有超过一的忙概率才承载所需访问量，这是不可能的。因此即使外来到达率 $1/2$ 小于每台服务率，网络仍没有平稳概率。被外到率漏掉的是反馈后重复接受的服务。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** 对 $i=0,\ldots,k$，平稳联合概率 $\pi(i,k-i)=(1-\rho)^2\rho^k$，不依赖 $i$。将 $k+1$ 项相加得总长概率 $(k+1)(1-\rho)^2\rho^k$。再将任一项除以这总概率，得第一站队长条件于总长 $k$ 时在 $\{0,\ldots,k\}$ 上均匀。原边际的独立性不意味着给定总和之后仍独立。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** 代入 $\nu_1=1/5+\nu_2/4,\ \nu_2=3/10+\nu_1/2$，得 $\nu_1=11/35,\ \nu_2=16/35$。两站分别以概率 $1/2,3/4$ 离网，流量分别为 $11/70,12/35$，和是 $(11+24)/70=1/2$。这等于外到总率 $1/5+3/10$，核对 (10.2)。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** 当 $\rho_i=1$ 时，非归一化几何权重在每个非负整数上相同，总和发散，因此不存在概率边际。更根本地，任何平稳概率通过有界截断都必须满足完成流量 $b_i=\nu_i$，所以若 $\nu_i=\mu_i$，站 $i$ 的忙概率必须恰为一。不可约使空系统在任何平稳分布下有正概率，因此每站仍会以正概率空闲，矛盾。由此不能用另一个非乘积的稳态躲开这个边界。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 此时 $m_1=1/\mu$，$\lambda_\varepsilon=\mu(1-\varepsilon)$，而 $b(s)=\mu/(\mu+s)$。代入 P–K 公式得
+$$
+\mathbb E e^{-s W_\varepsilon}
+=\frac{\varepsilon(\mu+s)}{\mu-\lambda_\varepsilon+s}
+=\varepsilon+(1-\varepsilon)\frac{\mu-\lambda_\varepsilon}{\mu-\lambda_\varepsilon+s}.
+$$
+所以 $W_\varepsilon$ 零点质量为 $\varepsilon$，其余是率 $\mu\varepsilon$ 的指数分布。乘以 $\varepsilon$ 后，正部分的条件率恰为 $\mu$，零点质量趋零，极限均值为 $1/\mu$。代入 $m_2=2/\mu^2$、$m_1=1/\mu$ 的 $\theta$ 正是这个值。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** 对确定性服务，$\theta=m_1/2$，故 $0.9$ 分位数首项是 $m_1\log 10/(2\varepsilon)$；对指数服务，$\theta=m_1$，首项是 $m_1\log 10/\varepsilon$。原因是两者二阶矩分别为 $m_1^2$ 与 $2m_1^2$，而极限尺度用到 $m_2/(2m_1)$，并非只用平均时长。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 由残余尾公式和 Tonelli，$\mathbb E R^2=2\int_0^\infty t\mathbb P(R>t)dt=m_1^{-1}\int_0^\infty x^2\mathbb P(S>x)dx=m_3/(3m_1)$。令 $v_R=\operatorname{Var}R=m_3/(3m_1)-\theta^2$。对 $K_\varepsilon$ 条件化，用条件方差分解，得到 $\operatorname{Var}W_\varepsilon=(\mathbb E K_\varepsilon)v_R+\operatorname{Var}(K_\varepsilon)\theta^2$。几何分布的两项分别为 $(1-\varepsilon)/\varepsilon$、$(1-\varepsilon)/\varepsilon^2$，所以
+$$
+\operatorname{Var}(\varepsilon W_\varepsilon)=
+\varepsilon(1-\varepsilon)v_R+(1-\varepsilon)\theta^2\longrightarrow\theta^2.
+$$
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** $m_2=\infty$ 给 $\mathbb E R=\infty$。在任意固定 $\rho\in(0,1)$，事件 $K\ge1$ 的概率是 $\rho$，且与 $R_1$ 独立；由于 $W\ge R_1\mathbf1_{\{K\ge1\}}$ 在随机和实现中成立，故 $\mathbb E W=\infty$。这是每个固定负载下的积分发散，不排除几乎处处等待有限；本章的重标发散是当负载变化时，任意固定重标阈值迟早以趋于一的概率被超过。仅从每个均值无穷不能推出后一个结论，需要截断随机和的论证。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 在二阶矩有限条件下，第一问的极限是 $\mathbb P({\rm Exp}(\text{均值 }\theta)>a)=e^{-a/\theta}$。对固定 $M$，任取 $a>0$，充分小的 $\varepsilon$ 都有 $\varepsilon M<a$，故 $\mathbb P(W_\varepsilon\le M)\le\mathbb P(\varepsilon W_\varepsilon\le a)$。右边的极限为 $1-e^{-a/\theta}$，再令 $a\downarrow0$ 得左边趋零。换成固定时间阈值，在重标坐标里的阈值趋于零，所以不能把 $M$ 直接代进重标极限。
+
+</div>
