@@ -44,6 +44,16 @@
       "title": "第六章　选带宽时，别让一个点给自己打分"
     },
     {
+      "id": "nearest-neighbor-regression",
+      "file": "07_nearest_neighbor_regression.md",
+      "title": "第七章　先规定用几个点，再让窗口自己决定大小"
+    },
+    {
+      "id": "nearest-neighbor-density-and-coverage",
+      "file": "08_nearest_neighbor_density_and_coverage.md",
+      "title": "第八章　最近邻的球有多大：从随机覆盖读密度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

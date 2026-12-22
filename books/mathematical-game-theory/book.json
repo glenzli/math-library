@@ -54,6 +54,16 @@
       "title": "第八章　合作博弈的核心与平衡性"
     },
     {
+      "id": "single-parameter-truthfulness-and-payment-identity",
+      "file": "09_single_parameter_truthfulness_and_payment_identity.md",
+      "title": "第九章　单参数机制的单调性与支付公式"
+    },
+    {
+      "id": "groves-pivot-and-position-allocations",
+      "file": "10_groves_pivot_and_position_allocations.md",
+      "title": "第十章　Groves 规则、枢轴支付与位置分配"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

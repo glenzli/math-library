@@ -64,6 +64,16 @@
       "title": "第十章　带关系的箭图与最小投射分解"
     },
     {
+      "id": "quiver-source-sink-reflection-functors",
+      "file": "11_quiver_source_sink_reflection_functors.md",
+      "title": "第十一章　箭图的源汇反射函子"
+    },
+    {
+      "id": "type-a-quivers-and-interval-representations",
+      "file": "12_type_a_quivers_and_interval_representations.md",
+      "title": "第十二章　线形箭图与区间表示"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

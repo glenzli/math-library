@@ -642,3 +642,107 @@ $$
 全谱面积为 $\pi g/2$。对所给对称频带，因 $\arctan(1/\kappa)=\pi/2-\arctan\kappa$，要得到 $\pi g/4$ 就须有 $2\arctan\kappa-\pi/2=\pi/4$，即 $\arctan\kappa=3\pi/8$。因此 $\kappa=\tan(3\pi/8)=1+\sqrt2$，与峰位置 $a$ 及强度 $g$ 无关。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 提取公共的 $e^{-t}$，令 $p=3/(3+2e^{-3t})$，则速率 $1,4$ 在 $\mu_t$ 中的权分别为 $p,1-p$。因此
+$$
+m(t)=p+4(1-p)=\frac{3+8e^{-3t}}{3+2e^{-3t}},\qquad
+m'(t)=-9p(1-p).
+$$
+第二式中的 $9=(4-1)^2$，是两点方差的因子。有限 $t$ 时两权均正，故导数严格负。$t=0$ 读得 $11/5$，而 $t\to\infty$ 时 $p\to1$，速率趋于最慢支路的 $1$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** $R(0)=\int_1^\infty a^{-2}\,da=1$。对 $t>0$，
+$$
+-R'(t)=\int_1^\infty \frac{e^{-at}}a\,da
+\le\int_1^\infty e^{-at}\,da=e^{-t}/t<\infty .
+$$
+当 $t\downarrow0$，积分核单调增至 $1/a$，其积分发散，故 $R'(t)\to-\infty$。由正文中零时刻的差商公式，右差商同样趋于 $-\infty$。因此这里没有有限的瞬时斜率，尽管瞬时模量本身有明确的有限值。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 应变导数为常数 $v$，所以
+$$
+\int_0^t(t-s)^{-\alpha}\dot\varepsilon(s)\,ds
+=v\int_0^t u^{-\alpha}\,du=\frac{v t^{1-\alpha}}{1-\alpha}.
+$$
+由 $\Gamma(2-\alpha)=(1-\alpha)\Gamma(1-\alpha)$，应力为
+$$
+\sigma(t)=G_\infty vt+\frac{Bv\,t^{1-\alpha}}{\Gamma(2-\alpha)} .
+$$
+核在 $u=0$ 发散，但指数 $-\alpha>-1$，奇性可积，故上式对每个有限 $t$ 都有限，且 $t\downarrow0$ 时应力趋零。模型的无限初始模量不等于这种有限加载速率会立刻产生无穷应力。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 令 $\theta=\pi\alpha/2\in(0,\pi/2)$，$U=B\omega^\alpha>0$。由 (8.6)，损耗比为
+$$
+\frac{E''(\omega)}{E'(\omega)}=\frac{U\sin\theta}{G_\infty+U\cos\theta}.
+$$
+若 $G_\infty=0$，比值恒为 $\tan\theta$，两端极限相同。若 $G_\infty>0$，对 $U$ 的导数是 $G_\infty\sin\theta/(G_\infty+U\cos\theta)^2>0$，而 $U$ 对 $\omega$ 严格递增。因此比值从低频的零严格增加，高频极限为 $\tan\theta$。一个不耗散的平衡弹簧也会改变损耗和储能的比值，即使它没有改变损耗项本身。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 此处 $b_\alpha=1/\pi$ 且 $t_-=1$，式 (8.7) 给尾端误差不超过
+$$
+\frac1\pi\left(2\cdot10^{-2}+\frac{e^{-8}}{\sqrt8}\right)
+<\frac1{150}+\frac1{1536}<0.008 .
+$$
+其中只用了 $\pi>3,\sqrt8>2,e^8>2^8$。再把 $[10^{-4},8]$ 分成充分小的若干段，每段质量为系数、取其任一正的代表速率。由命题证明中的一致连续性，可使这一步误差低于 $0.002$；两步相加仍低于 $0.01$。所得有限正谱拟合的是给定时间窗口，不需要也不可能同时拟合零时刻的奇性。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 单支路有 $s_0=g$、$s_1=gz$，所以 $g=3,z=1/4$，$a=-\log z/h=(\log4)/h$。一般正权、正速率给 $0<z<1$，所以 $0<s_1<s_0$；若 $s_1=s_0>0$，相应 $z=1$ 会是零速率的常数项，若 $s_1>s_0$ 则节点大于 $1$。两者都不属于已扣除长期模量的单支正速率假设。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 代入 $Hc=-(s_2,s_3)^{\mathsf T}$ 得
+$$
+\begin{pmatrix}5&8/3\\8/3&14/9\end{pmatrix}
+\begin{pmatrix}c_0\\c_1\end{pmatrix}
+=-\begin{pmatrix}14/9\\26/27\end{pmatrix}.
+$$
+行列式为 $70/9-64/9=2/3$，核对解为 $(2/9,-1)$。于是 $q(z)=(z-2/3)(z-1/3)$。令权 $g_1,g_2$ 对应 $2/3,1/3$，由 $g_1+g_2=5$、$(2g_1+g_2)/3=8/3$ 得 $g_1=3,g_2=2$。直接求和给 $s_4=3(2/3)^4+2(1/3)^4=50/81$。递推也给 $s_4=s_3-(2/9)s_2=(78-28)/81=50/81$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 一个幂次序列满足 $\Delta z^k=z^k(z-1)$，反复作用得 $\Delta^\ell z^k=z^k(z-1)^\ell$。用非负权求和即得式 (9.3)。对系数向量 $v$，写 $p(z)=\sum_{i=0}^{r-1}v_i z^i$，普通矩阵减去移位矩阵的二次型是 $\sum_j g_j(1-z_j)p(z_j)^2\ge0$。
+
+数据 $(1,1/2,0)$ 本身非负，一阶的两个取反差分都等于 $1/2$，唯一可算的二阶差分为 $0$，所以这些有限差分条件全通过。但 $H_2=\begin{pmatrix}1&1/2\\1/2&0\end{pmatrix}$ 的行列式是 $-1/4$，不半正定，故不可能来自正谱。这个例子表明少量差分符号不足以完成模型检验。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 二项展开给 $k=2$ 的差 $2g\eta^2$、$k=3$ 的差 $6gz\eta^2$。若 $K=0$ 或 $1$，可见读数全部相同。若 $K\ge2$，只要取足够小的正 $\eta$，使 $z\pm\eta$ 都在 $(0,1)$ 且 $gK(K-1)\eta^2\le2\epsilon$，式 (9.5) 让每个已采样位置的精确读数差不超过 $2\epsilon$。取两条精确曲线在各个位置读数的中点，所得一组观测到两者各自的距离都不超过 $\epsilon$。所以在给定的有限误差界内，支路数不能仅凭这组允许观测唯一解出。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 小步长时 $z_j=e^{-ha_j}=1-ha_j+O(h^2)$，故 $z_1-z_2=h(a_2-a_1)+O(h^2)$。由式 (9.4)，
+$$
+\det H_2=g_1g_2 h^2(a_1-a_2)^2+O(h^3).
+$$
+所以当固定样本数而把时间窗压得很短时，两节点都贴近 $1$，早期读数很少看出松弛时间的区别。相反，$h\to\infty$ 时两节点都趋近 $0$，从 $k=1$ 开始的采样值都趋近 $0$，只有 $s_0=g_1+g_2$ 仍保留；在第一次非零时间采样之前，快速变化已经错过。两种极端都使行列式趋零，但一个过早、另一个过晚。
+
+</div>

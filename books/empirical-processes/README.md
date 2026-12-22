@@ -12,6 +12,8 @@
 4. [把分布函数的波动换算成分位数的波动](04_quantile_linearization.md)
 5. [把原样本变成一次新的抽样实验](05_empirical_bootstrap_and_conditional_clt.md)
 6. [同样用重抽样，为什么中位数可行而最大值不行](06_bootstrap_quantiles_and_endpoint_failure.md)
+7. [一致偏差、随机符号与有界差分](07_symmetrization_and_bounded_differences.md)
+8. [VC 维、Sauer 计数与一致估计](08_vc_dimension_and_uniform_deviation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第三章从网格增量出发证明布朗桥函数极限，并说明含原子时只访问哪些刻度。第四章把这套局部误差换算为分位数波动，比较正斜率、零斜率以及跳跃边缘。接下来可研究函数类上的一致极限与抽样重用时的近似。
+第三、四章从经验桥走到分位数波动，第五、六章讨论重抽样何时可用。第七、八章转向成组的统计查询，用独立副样本、随机符号和可实现的样本迹给出一致误差界。

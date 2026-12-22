@@ -44,6 +44,16 @@
       "title": "第六章　从强度相关读相干：高斯场与有限曝光"
     },
     {
+      "id": "closure-phase-and-interferometer-gains",
+      "file": "07_closure_phase_and_interferometer_gains.md",
+      "title": "第七章　三条基线兜一圈，哪些相位差还能留下"
+    },
+    {
+      "id": "third-order-intensity-and-closure-information",
+      "file": "08_third_order_intensity_and_closure_information.md",
+      "title": "第八章　不直接测相位，三路亮度知道多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

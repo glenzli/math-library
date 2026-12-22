@@ -49,6 +49,16 @@
       "title": "第七章　物质与辐射等密度前后的增长"
     },
     {
+      "id": "matter-vacuum-growth-and-growth-rate",
+      "file": "08_matter_vacuum_growth_and_growth_rate.md",
+      "title": "第八章　真空能量改变膨胀时，密度波还长得一样快吗"
+    },
+    {
+      "id": "density-power-spectra-and-smoothing",
+      "file": "09_density_power_spectra_and_smoothing.md",
+      "title": "第九章　把密度图抹平一点，哪一段波数会变得不重要"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

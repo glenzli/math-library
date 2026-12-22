@@ -69,6 +69,16 @@
       "title": "第十一章　壳化怎样同时控制链接和 $h$ 向量"
     },
     {
+      "id": "labelled-simplicial-resolutions-and-staircases",
+      "file": "12_labelled_simplicial_resolutions_and_staircases.md",
+      "title": "第十二章　带标签的单纯分解与二变量阶梯"
+    },
+    {
+      "id": "strongly-generic-monomial-ideals-and-scarf",
+      "file": "13_strongly_generic_monomial_ideals_and_scarf.md",
+      "title": "第十三章　强通用单项式理想与 Scarf 分解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -49,6 +49,16 @@
       "title": "第七章　点集看起来很均匀，就能把积分算好吗"
     },
     {
+      "id": "dependent-inputs-and-shapley-effects",
+      "file": "08_dependent_inputs_and_shapley_effects.md",
+      "title": "第八章　两个输入说的是同一件事，方差该记在谁名下"
+    },
+    {
+      "id": "gaussian-shapley-and-conditional-residuals",
+      "file": "09_gaussian_shapley_and_conditional_residuals.md",
+      "title": "第九章　相关的线性读数，怎样算出每一步新增的信息"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -639,3 +639,91 @@ $$
 交叉项消失是因为 $Q$ 对称。题中 $PA-B=(0,-1/2)^{\mathsf T}$，$Q^{-1}=\tfrac13\left(\begin{smallmatrix}2&-1\\-1&2\end{smallmatrix}\right)$，故 $Y=(1/6,-1/3)^{\mathsf T}$，能量 $2+1/6=13/6$。这是给定矩阵下的代数读数，与能否实现这组矩阵的几何问题分开。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 用光滑零平均的 Poisson 可解性，取 $v$ 使 $\Delta v=-2ih$；可以指定 $v$ 平均为零。按 (10.1)，$\partial\bar\partial v=(i/2)(-2ih)\,\mathrm dV=\beta$。取 $\alpha=-\partial v$，则
+$$
+\bar\partial\alpha=-\bar\partial\partial v=\partial\bar\partial v=\beta.
+$$
+两个负号一处来自选 $-\partial v$，另一处来自 $\partial\bar\partial$ 的反交换。若 $\int_Xh\,\mathrm dV\ne0$，任取一份光滑 $(1,0)$ 形式 $\alpha$，都有 $\int_X\bar\partial\alpha=\int_X\mathrm d\alpha=0$，不能等于 $\int_X\beta$。这个障碍与具体构造无关。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 从 $w=z(1+cz+O(z^2))$ 得
+$$
+w^{-2}=z^{-2}(1+cz+O(z^2))^{-2}=z^{-2}-2cz^{-1}+O(1).
+$$
+乘给定的微分后，$z^{-1}\,\mathrm dz$ 的系数为 $b-2ca$。反过来 $z=w-cw^2+O(w^3)$，所以 $\mathrm dz=(1-2cw+O(w^2))\,\mathrm dw$，原微分变成 $(a+(b-2ca)w+O(w^2))\,\mathrm dw$。同 $w^{-2}$ 相乘，留数仍为 $b-2ca$。函数主部中单独出现的负一次幂系数依图改变；几何上不变的是配上正确微分以后的留数。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 复环面的全纯微分为同一份全局 $\mathrm dz$ 的常数倍，在两个覆盖坐标中分别写作 $\mathrm dz,\mathrm dw$，系数均为 $1$。给定两份主部乘它后，两个留数为 $b,d$，其余两项分别是二次、三次负幂，对留数没有贡献。因此 (10.3) 恰为 $b+d=0$。在四个独立参数 $a,b,c,d$ 上这是一条非零线性约束，故可实现的主部子空间为三维。存在时两份解之差为无极点的全纯函数，因而是任意常数。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 两个规定留数是 $3,b$，由 (10.5) 必须有 $b=-3$。条件满足时取
+$$
+\omega=(z^{-2}+3z^{-1}-e)\,\mathrm dz.
+$$
+在有限的非零点没有极点；在 $0$ 处主部正合要求。换成 $z=w^{-1}$ 后，$\mathrm dz=-w^{-2}\,\mathrm dw$，故
+$$
+\omega=(e w^{-2}-3w^{-1}-1)\,\mathrm dw.
+$$
+在无穷远的负幂项也正合要求。尤其 $e$ 只设定二阶项，与总留数的约束无关。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 负幂和微分相乘所得留数是 $a v_j+b u_j$，因为只可能由 $z^{-2}$ 乘一次项，或由 $z^{-1}$ 乘常数项产生。对一个全纯微分基检验已经等价于对整个空间检验，因此条件为
+$$
+a v_j+b u_j=0 \qquad (1\le j\le g).
+$$
+两个列向量线性无关时，齐次系统只有 $a=b=0$。于是任何在 $p$ 最多二阶、其他处无极点的全局亚纯函数都没有主部，是无极点的全纯函数而只能为常数。两个独立约束把这两处可能的系数都压成了零。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** $\deg D=3-1-1=1$，在球面 $g=0$，且 $\deg K=-2$。所以 $i(D)=\ell(K-D)=0$，由 (11.6) 得 $\ell(D)=2$。直接看，函数在整个有限平面没有极点，只允许在无穷远有不超过三阶的极点，因此是次数不超过三的多项式（减去无穷远主部对应的多项式后为球面全纯函数）。它在 $0,1$ 都消失，故可且仅可写成 $z(z-1)(a+bz)$。于是 $z(z-1),z^2(z-1)$ 构成一组基，与维数公式吻合。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 环面亏格为 $1$，$\deg D=2-1=1>2g-2=0$，由 (11.7) 得 $\ell(D)=1$。取一份例题 11.3 给出的 $F\in\mathcal L(2[p])$，它在 $p$ 真有二阶极点。不在 $p$ 的点 $q$ 可代入其有限值，故 $f=F-F(q)$ 在 $q$ 为零，其他限制也仍满足，给 $\mathcal L(D)$ 的非零元。减去常数只能改局部 Laurent 的常数项，二阶项系数不变；所以在 $p$ 仍为二阶极点。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 两个除子 $D,D-[p]$ 的次数分别为 $d,d-1$，在 $d\ge2g$ 时均大于 $2g-2$。故 (11.7) 给
+$$
+\ell(D)-\ell(D-[p])=1.
+$$
+取 $f\in\mathcal L(D)\setminus\mathcal L(D-[p])$。两份除子只在 $p$ 相差一，因此 $f$ 未通过的恰是 $\operatorname{ord}_p f\ge-D(p)+1$，而它又满足 $\operatorname{ord}_p f\ge-D(p)$。阶数是整数，故恰为 $-D(p)$。当 $D(p)<0$，这是一个阶数恰为 $-D(p)>0$ 的零点，不是极点；当 $D(p)=0$ 时则是 $f(p)\ne0$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 对 $f\in\mathcal L(D)$，$z^{D(p)}f$ 在 $p$ 全纯。取其前两项给线性映射 $\mathcal L(D)\to\mathbb C^2$，其核恰为 $\mathcal L(D-2[p])$，因为两项同时为零等价于它比原来多消失两阶。$\deg(D-2[p])\ge2g-1>2g-2$；对 $D$ 和 $D-2[p]$ 用 (11.7)，两空间维数差为 $2$。故映射的像为全部 $\mathbb C^2$。两个不同点时，取两点的常数项也是到 $\mathbb C^2$ 的线性映射，此时核为 $\mathcal L(D-[p]-[q])$。该除子的次数同为 $\deg D-2$，完全相同的维数计算得满射。因此两份数据都可独立指定；换坐标可能变更这些数的表达，不改变满射性。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 若 $f\in\mathcal L(D)$ 非零，$\operatorname{div} f+D$ 是有效除子，而其次数为 $\deg D=0$，故每个系数都为零，得到 $\operatorname{div} f=-D$。因此 $D=\operatorname{div}(1/f)$。反过来若 $D=\operatorname{div}h$，则 $1/h$ 是所需非零函数。任意两份非零解有完全相同的除子，商无极点也无零点，因紧连通性是非零常数，所以只要存在解，空间维数恰为 $1$。若 $D$ 不是函数除子，则不存在非零解，维数为 $0$。由 (11.6)，$i(D)=\ell(D)+g-1$，两种情形分别为 $g$ 和 $g-1$。若 $g=0$，后一情形自然不会出现，因为维数不可能为负。
+
+</div>

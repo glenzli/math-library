@@ -345,3 +345,109 @@ $$
 **练习 6.5 题解。** 对标准正态 $Z$，由 Markov 不等式与 $\mathbb E e^{tZ}=e^{t^2/2}$，取 $t=u>0$ 得 $\mathbb P(Z>u)\le e^{-u^2/2}$；对 $-Z$ 相同，故 $\mathbb P(|Z|>u)\le 2e^{-u^2/2}$。取 $u=\sqrt{2\log(2N/\delta)}$，每个 $j$ 都有 $\mathbb P(|\eta_j|>\lambda_j)\le\delta/N$。不论坐标相关性如何，并集界都表明，以至少 $1-\delta$ 的概率，所有 $|\eta_j|\le\lambda_j$。在这个事件内逐坐标应用 (6.3)，多出来的尾部项全为零，平方求和得到 $\sum_j\min\{\theta_j^2,4\lambda_j^2\}$。若这些系数来自正交变换，原信号空间中的总平方误差也由 (6.1) 等于这个系数误差和。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 将 $a(z)=(1+z)(b_0+b_1z+b_2z^2)$ 按次数比较，得到 $b_0=a_0=(1+s)/4$、$b_1=a_1-b_0=1/2$、$b_2=a_2-b_1=(1-s)/4$，且 $b_2=a_3$ 核对最高次项。偶数行有权 $b_0,b_2$，奇数行只有 $b_1$，故算子范数不超过 $\max(|b_0|+|b_2|,|b_1|)=s/2$。取 $w_0=1$、$w_{-1}=-1$、其余为零，则 $(S_b w)_0=b_0-b_2=s/2$，而 $\|w\|_\infty=1$，因此上界在有限序列上就可达到。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** $U_2(z)=a(z)a(z^2)$，系数的第零项与第一项是 $a_0^2$、$a_1a_0$；最高次幂是 $3+6=9$，其系数为 $a_3^2$，对应格子 $[9/4,10/4)$。一般地，$U_m$ 的常数项只能从各因子的常数项相乘得到，为 $a_0^m$；最高次项也只有各因子最高次项相乘，次数 $d_m=3(2^m-1)$，系数 $a_3^m$。两系数都非零，所以右边最后一个非零格为 $[3-3\cdot2^{-m},3-2\cdot2^{-m})$，右端趋于 $3$。这不要求内部每一个系数都非零。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 令 $A_1=\sum_r r a_r=3-s$、$A_2=\sum_r r^2a_r=6-3s$，由四个权直接算得。将 $\phi=R\phi$ 乘 $x$ 或 $x^2$ 积分，逐项换元 $u=2x-r$，得到
+$$
+m_1=\tfrac14(2m_1+A_1),\qquad
+m_2=\tfrac18(2m_2+2A_1m_1+A_2).
+$$
+故 $m_1=(3-s)/2$，且 $m_2=(A_1^2+A_2)/6=3-\tfrac32s=m_1^2$。若 $\phi\ge0$，则 $\int(x-m_1)^2\phi(x)\,dx=m_2-m_1^2=0$，迫使 $\phi=0$ 在 $x\ne m_1$ 几乎处处成立；单点 Lebesgue 测度为零，因此与 $\int\phi=1$ 矛盾。这个零不是正分布的零方差，而是带符号函数的积分抵消。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 有 $\widetilde a(z)=z^3a(z^{-1})$；应用多项式乘积公式得
+$$
+\widetilde U_m(z)=z^{3(2^m-1)}U_m(z^{-1}).
+$$
+若 $x$ 不在第 $m$ 轮网格端点上，$\widetilde\phi_m(x)=\phi_m((d_m+1)2^{-m}-x)$，其中 $d_m=3(2^m-1)$：索引 $n$ 的格子被翻到索引 $d_m-n$，常数 $(d_m+1)2^{-m}$ 把格子的两个端点也正确反转。反向权的偶、奇组和仍为 $1$，而差分权为 $z^2 b(z^{-1})$，故差的收缩率仍为 $q$，证明了 $\widetilde\phi_m$ 收敛到连续极限。对不是任何网格端点的 $x$，利用 $\phi_m\to\phi$ 一致、$(d_m+1)2^{-m}\to3$ 以及 $\phi$ 连续，即得 $\widetilde\phi(x)=\phi(3-x)$。这样的 $x$ 稠密，再由两侧连续得到处处相等。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 由尾界 $\|\phi-\phi_m\|_\infty\le C q^m/(1-q)$，只需
+$$
+m\ge\left\lceil\frac{\log\bigl(C/((1-q)\delta)\bigr)}{\log(1/q)}\right\rceil .
+$$
+分子、分母都正，这正是将 $q^m\le (1-q)\delta/C$ 改写得到的轮数。对于 $a=(1,1)$，$a(z)=1+z$，差分掩码 $b(z)=1$，此时 $S_b$ 在偶位复制原序列，奇位补零，算子范数是 $1$。从 $\phi_0=\mathbf1_{[0,1)}$ 出发，$R\phi_0(x)=\phi_0(2x)+\phi_0(2x-1)=\phi_0(x)$，所有轮都没变。级联虽收敛，却收敛到有跳跃的 Haar 尺度函数；上确界级联收敛本身不保证连续，定理中特别用到了相邻差趋零。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 用第 8.3 节的换元式，当 $m=2$ 时，含 $\int u^2\phi(u)$ 与 $\int u\phi(u)$ 的两项分别被 $\sum g_r$ 和 $\sum r g_r$ 消掉。余项中的 $\int\phi=1$，且
+$$
+\sum_r r^2g_r=-h_2+4h_1-9h_0=-\frac{\sqrt3}{\sqrt2}.
+$$
+因此 $\int x^2\psi(x)\,dx=(\sqrt2/8)(-\sqrt3/\sqrt2)=-\sqrt3/8$，不为零。第零次、第一次的矩都消失，所以恰有两阶消失矩，即消去次数严格小于二的多项式。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 换元 $u=2^j x-k$，有
+$$
+\langle f,\psi_{j,k}\rangle
+=2^{-5j/2}\int(u+k)^2\psi(u)\,du
+=-\frac{\sqrt3}{8}\,2^{-5j/2}.
+$$
+展开后，常数项和一次项的矩均为零，故没有 $k$ 依赖。当 $f(x)=\alpha+\beta x$ 在小波支撑上成立，四抽头小波的细节系数为零，而 Haar 母小波 $\psi_{\mathrm H}$ 的一次矩为 $\int_0^{1/2}u\,du-\int_{1/2}^1u\,du=-1/4$，零次矩为零。相同的换元给 Haar 系数 $-(\beta/4)2^{-3j/2}$。两个积分只用相应支撑内的函数值，无需给全局多项式定义 $L^2$ 范数。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 细化后令 $\ell=2k+r$，则 $x-k=(2x-\ell+r)/2$。对每个固定 $\ell$，先对与 $\ell$ 同奇偶的 $r$ 求和。第一部分的权和为 $1$，第二部分是一阶加权和，两个奇偶类分别为
+$$
+2a_2=(3-s)/2,\qquad a_1+3a_3=(3-s)/2.
+$$
+所以 $M(x)=\frac12 M(2x)+\frac12m_1\sum_{\ell}\phi(2x-\ell)=\frac12 M(2x)+\frac12m_1$。$M$ 有界，因为每一点最多四个平移且 $|x-k|\le3$，反复代入有 $|M(x)-m_1|=2^{-n}|M(2^n x)-m_1|\to0$。令 $z=2^j x$，将 $f(y)=y$ 放进局部积分，用 $\int\phi=1$、$\int u\phi(u)\,du=m_1$，得到
+$$
+2^{-j}\sum_k\phi(z-k)(k+m_1)
+=2^{-j}\bigl(z-M(z)+m_1\bigr)=x.
+$$
+这个有限邻域的等式可逐点读出，不是对不在 $L^2$ 的函数施行全局 Hilbert 空间投影。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 每一层的 $\{\psi_{j,k}\}$ 是 $W_j$ 的标准正交基，所以这一层的系数平方和为 $\|Q_j f\|_2^2$。又 $P_{j+1}f=P_j f+Q_j f$ 是正交和，于是 $\|Q_j f\|_2^2=\|P_{j+1}f\|_2^2-\|P_j f\|_2^2$。对 $j=N,\ldots,M$ 求和，内部项全部抵消，得题设公式。当 $N\to-\infty$，末项 $\|P_N f\|_2^2\to0$；当 $M\to+\infty$，首项 $\|P_{M+1} f\|_2^2\to\|f\|_2^2$。左侧各项非负，区间扩张后的极限就是所有尺度的平方和。这就从投影极限推出整基的能量式。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 设 $x_0=2^{-j}k$。由微积分基本定理，
+$$
+|f(x_0+h)-f(x_0)-h f'(x_0)|
+\le \int_0^{|h|} K t^\beta\,dt=\frac{K|h|^{1+\beta}}{1+\beta}.
+$$
+零次和一次矩消掉前两项，取 $h=2^{-j}u$，再乘换元因子 $2^{-j/2}$，就有
+$$
+|\langle f,\psi_{j,k}\rangle|
+\le \frac{K}{1+\beta}\left(\int_0^3 |\psi(u)|u^{1+\beta}\,du\right)2^{-(3/2+\beta)j}.
+$$
+当 $j\ge0$，紧支撑只允许 $O(2^j)$ 个位置可能有非零系数。因此该层的系数平方和是 $O(2^{-(2+2\beta)j})$。从 $j$ 往细端累加这些正交的层，几何级数仍有同一量级，故投影的 $L^2$ 误差是 $O(2^{-(1+\beta)j})$。这里的常数依赖于 $f$ 的支撑和 Hölder 常数，不依赖于 $j,k$。
+
+</div>

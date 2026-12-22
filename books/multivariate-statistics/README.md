@@ -13,6 +13,8 @@
 5. [Hotelling 检验与均值的置信椭球](05_hotelling_and_confidence_ellipsoids.md)
 6. [两组平均读数不同，怎样比较整组差值](06_two_sample_hotelling.md)
 7. [新观测更像哪组：线性与二次判别](07_gaussian_discriminant_analysis.md)
+8. [两组读数各取一条轴，怎样找到最相关的一对](08_population_canonical_correlation.md)
+9. [样本典型相关为什么容易冒出一个满分](09_sample_cca_and_ridge_regularization.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第六、七章分别处理两样本均值比较和高斯判别分析。下一步从典型相关与高维协方差估计进入两组变量之间的联合结构。
+第六、七章分别处理两样本均值比较和高斯判别分析。第八章由双白化得到总体典型相关，第九章区分样本空间强制满分和岭估计，给固定维数下的一致性。维数与样本量同涨时的协方差估计仍可另行发展。

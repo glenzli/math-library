@@ -44,6 +44,16 @@
       "title": "第六章　单次都不退偏，平均以后为什么会退偏"
     },
     {
+      "id": "stokes-measurement-frames-and-conditioning",
+      "file": "07_stokes_measurement_frames_and_conditioning.md",
+      "title": "第七章　检偏方向怎样决定 Stokes 重建的稳定性"
+    },
+    {
+      "id": "stokes-cone-constrained-least-squares",
+      "file": "08_stokes_cone_constrained_least_squares.md",
+      "title": "第八章　把带噪读数重建为合法的 Stokes 向量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

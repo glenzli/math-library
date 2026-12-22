@@ -12,6 +12,8 @@
 4. [傍轴高斯束的传播](04_gaussian_beam_paraxial_model.md)
 5. [两面之间有厚度时，透镜的焦点怎么算](05_ray_transfer_and_thick_lenses.md)
 6. [孔径的远场为什么是一张 Fourier 图](06_fresnel_propagation_and_fourier_diffraction.md)
+7. [非相干成像为什么看瞳孔的重叠](07_incoherent_imaging_and_pupil_autocorrelation.md)
+8. [圆孔的截止频率与像素的采样界](08_circular_aperture_mtf_and_pixel_sampling.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,9 +21,4 @@
 
 与微分方程、Fourier 分析、数学分析及 [Curio《摄影成像科学》](https://github.com/glenzli/curio/tree/main/books/photographic-imaging-science) 的物理背景并读，专注数学推导。
 
-下一批章节依学科主线安排如下。
-
-1. 射线传输矩阵与近轴模型
-2. 标量衍射积分
-3. Fourier 光学与空间频率
-4. 偏振与电磁方程数学入口
+第五、六章分别补足近轴矩阵与标量衍射；第七、八章定量区分非相干光学传递、有限像素面积和离散采样。后续可将瞳孔相位像差、部分相干及偏振进一步纳入成像模型。

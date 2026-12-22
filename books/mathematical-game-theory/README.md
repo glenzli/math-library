@@ -14,6 +14,8 @@
 6. [相关均衡与私下建议](06_correlated_equilibrium_and_obedience.md)
 7. [合作博弈：Shapley 值怎样分配合作所得](07_cooperative_games_and_shapley_value.md)
 8. [合作博弈的核心与平衡性](08_cooperative_core_and_balancedness.md)
+9. [单参数机制的单调性与支付公式](09_single_parameter_truthfulness_and_payment_identity.md)
+10. [Groves 规则、枢轴支付与位置分配](10_groves_pivot_and_position_allocations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 与概率的有限分布、优化中的凸性和弱对偶、数学决策问题交叉。
 
-第五章从最佳回应推出有限 Nash 存在性，第六章把独立抽样与私下相关建议分开。第七章从排列与公理导出 Shapley 值，第八章用平衡权重判断核心是否为空。后续可进入机制与社会选择的数学模型。
+第五章从最佳回应推出有限 Nash 存在性，第六章把独立抽样与私下相关建议分开。第七章从排列与公理导出 Shapley 值，第八章用平衡权重判断核心是否为空。第九章从单参数如实约束推导阈值与支付公式，第十章从总评价最大化推出 Groves 规则和位置分配。后续可继续研究社会选择的数学公理。

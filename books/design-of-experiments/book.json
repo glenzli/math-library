@@ -49,6 +49,16 @@
       "title": "第七章　有限总体正态近似与学生化覆盖"
     },
     {
+      "id": "covariate-adjustment-by-design",
+      "file": "08_covariate_adjustment_by_design.md",
+      "title": "第八章　调整协变量能省下哪部分抽签波动"
+    },
+    {
+      "id": "rerandomization-balance-and-limit-law",
+      "file": "09_rerandomization_balance_and_limit_law.md",
+      "title": "第九章　分组不够平衡，重新抽一次会怎样"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -519,3 +519,137 @@ $$
 具体地，$s(1)=\sqrt2$，对 $D_+L-3s$ 求导得 $D_+' L-D_+/(ys)-3/(2s)$，在 $y=1$ 代入即可。$B\ne0$，所以不是纯增长支；初始斜率为零是两个基解的斜率互相抵消。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 当 $\Lambda_*=0$，$H(s)=\sqrt M\,s^{-3/2}$，故
+$$
+\int_0^a\frac{ds}{s^3H(s)^3}
+=M^{-3/2}\int_0^a s^{3/2}\,ds=\frac{2 a^{5/2}}{5M^{3/2}}.
+$$
+乘式 (8.2) 的因子便得 $D_+=a$，所以 $f=d\log a/d\log a=1$。又 $\dot D_+=aH$、$\dot H=-(3/2)M a^{-3}$，故
+$$
+H\dot D_+-\dot H D_+
+=aH^2+\tfrac32 M a^{-2}=\tfrac52 M a^{-2},
+$$
+与定理中的 Wronski 行列式相同。这里用的是时间导数；若改成对 $a$ 求导，行列式会多除以 $\dot a$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 加入 $C a^{-4}$ 后，$2H\dot H=(-3M a^{-4}-4C a^{-5})aH$，即
+$$
+\dot H=-\tfrac32M a^{-3}-2C a^{-4},\qquad
+\ddot H=\bigl(\tfrac92M a^{-3}+8C a^{-4}\bigr)H.
+$$
+由于引力源仍只计尘埃，$4\pi G\overline\mu_{\mathrm m}=\tfrac32M a^{-3}$。三项相加，物质部分 $\tfrac92-3-\tfrac32$ 恰为零，辐射部分却留下 $4C a^{-4}H$，严格正。因此这个 $H$ 不再是扰动方程的一支解，设 $D=HR$ 后也不能消掉全部不含 $R$ 导数的项。辐射仍影响背景的近似模型应像第七章那样重新解。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 因 $\Omega_{\mathrm m}=1/(1+x)$、$x_N=3x$，有
+$$
+(\Omega_{\mathrm m})_N=-\frac{3x}{(1+x)^2}
+=-3\Omega_{\mathrm m}(1-\Omega_{\mathrm m}).
+$$
+早期 $\Omega_{\mathrm m}=1-x+O(x^2)$、$h=-3/2+(3/2)x+O(x^2)$。将可微的早期展开 $f=1-cx+O(x^2)$ 代入 (8.3)，左侧各项依次为 $-3cx$、$1-2cx$、$1/2+(3/2-c/2)x$，各自未列的高阶项为 $O(x^2)$。右侧为 $3/2-(3/2)x+O(x^2)$，所以比较一次项，
+$$
+\tfrac32-\tfrac{11}2c=-\tfrac32,\qquad c=\tfrac6{11}.
+$$
+由 (8.5) 取对数再对 $N$ 求导也给同一系数。这里只是在早期的小 $x$ 展开中比较系数，不把它用于任意真空主导的时刻。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 写 $H_\Lambda=\sqrt{\Lambda_*}$、$I(a)=\int_0^a ds/(s^3H(s)^3)$，并记其有限正极限为 $I_\infty$。在高端，$H(a)=H_\Lambda+O(a^{-3})$，且
+$$
+I_\infty-I(a)=\frac{1}{2H_\Lambda^3 a^2}+O(a^{-5}).
+$$
+后式由把被积函数写成 $H_\Lambda^{-3}s^{-3}+O(s^{-6})$ 后逐项积分得到。于是
+$$
+D_\infty-D_+(a)
+=\tfrac52M\bigl[(H_\Lambda-H(a))I_\infty+
+                   H(a)(I_\infty-I(a))\bigr]
+=\frac{5M}{4\Lambda_*}a^{-2}+O(a^{-3}).
+$$
+$H$ 自身的改变只在 $a^{-3}$ 阶出现，不是首项。要计算 $f$，直接对式 (8.2) 求 $a$ 导数，不能只凭一个未经导数验证的余项展开：
+$$
+a\,\frac{dD_+}{da}=\tfrac52M\left[aH'(a)I(a)+\frac1{a^2H(a)^2}\right]
+=\frac{5M}{2\Lambda_*}a^{-2}+O(a^{-3}).
+$$
+由于 $D_+\to D_\infty>0$，所以 $f\to0$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 线性连续性方程给 $\Theta=-\partial_t\delta$。纯增长模态写成 $\delta=D_+(a)C(\mathbf x)$（取固定的实或复模态形状），因此
+$$
+\Theta/H=-\frac{1}{H}\frac{\dot D_+}{D_+}\delta=-f\delta .
+$$
+即使某位置恰有 $\delta=0$，这个乘法关系也成立，不必在该点除以 $\delta$。由 $f=d\log D_+/d\log a$，
+$$
+\frac{D_+(a_2)}{D_+(a_1)}
+=\exp\left(\int_{a_1}^{a_2} f(a)\frac{da}{a}\right).
+$$
+命题 8.2 中 $Y=D_+/a$ 严格下降，即 $f-1=d\log Y/d\log a<0$。所以这条积分严格小于 $\log(a_2/a_1)$，相应增长倍数也严格小于纯尘埃的 $a_2/a_1$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 平移 $\mathbf s$ 只把 $\Theta$ 改为 $\Theta+\mathbf k_0\cdot\mathbf s$，以 $2\pi$ 为模仍均匀，故分布不变。将余弦写成两个指数，
+$$
+\delta_{\mathbf k_0}=(A/2)e^{i\Theta},\qquad
+\delta_{-\mathbf k_0}=(A/2)e^{-i\Theta}.
+$$
+于是 $P_L(\pm\mathbf k_0)=L^3 A^2/4$，其他波矢的功率为零。高斯窗分别将两项的功率乘 $e^{-R^2|\mathbf k_0|^2}$，式 (9.3) 给方差 $A^2e^{-R^2|\mathbf k_0|^2}/2$。它也等于平滑后的余弦幅度的平方除以二，不依赖于选哪一个空间位置。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 因 $D_+(a),D_-(a)$ 可取实值，展开模平方得到
+$$
+P_L(\mathbf k,a)=L^3\left[
+D_+^2\mathbb E|U_{\mathbf k}|^2+D_-^2\mathbb E|V_{\mathbf k}|^2
++2D_+D_-\operatorname{Re}\mathbb E(U_{\mathbf k}\overline{V_{\mathbf k}})
+\right].
+$$
+交叉项不一定为零，也不一定正。在纯尘埃模型取 $D_+=a,D_-=a^{-3/2}$ 且 $V_{\mathbf k}=-U_{\mathbf k}$，其中 $\mathbb E|U_{\mathbf k}|^2>0$。那么 $a=1$ 时系数和功率均为零；$a>0,a\ne1$ 时，$a-a^{-3/2}\ne0$，功率严格正。用参考时刻 $a=1$ 的零功率乘任意有限的公共倍率，不可能得到后面的正功率，故不能套用式 (9.2)。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 记 $c_0=b^2+R^2>0$，平滑之后的谱是 $A e^{-c_0|\mathbf k|^2}$。各坐标的傅里叶积分分别给 $\int_{\mathbb R}e^{-c_0 k_i^2-ik_i r_i}dk_i=\sqrt{\pi/c_0}\,e^{-r_i^2/(4c_0)}$，故两点相关为
+$$
+C_R(\mathbf r)=\frac{A}{(4\pi c_0)^{3/2}}e^{-|\mathbf r|^2/(4c_0)} .
+$$
+令 $\mathbf r=0$ 得方差 $A/(4\pi(b^2+R^2))^{3/2}$。当 $R=b$ 时，$c_0$ 由不另平滑时的 $b^2$ 变为 $2b^2$，方差比是 $2^{-3/2}$；相同的指数宽度增加也能从相关函数的位置变量中读到。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 由式 (9.5)，方差随 $R$ 按 $R^{-(n+3)}$ 缩放。$n=-2$ 时，尺度加倍使方差乘 $1/2$、均方根乘 $1/\sqrt2$；$n=1$ 时则分别乘 $1/16,1/4$。在 $n=-3$ 时，(9.4) 的被积函数在 $k\downarrow0$ 与常数乘 $1/k$ 渐近，这一端的对数发散便无法通过任何有限正 $R$ 的高斯窗去掉，因为窗在 $k=0$ 的值始终是 $1$。要让这个理想模型得到有限方差，应改低波数模型或另设低波数截止，而不是只继续增大平滑尺度。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 两个窗的倍率相乘为
+$$
+e^{-R_1^2|\mathbf k|^2/2}e^{-R_2^2|\mathbf k|^2/2}
+=e^{-(R_1^2+R_2^2)|\mathbf k|^2/2},
+$$
+所以等效半径为 $\sqrt{R_1^2+R_2^2}$。共同的增长因子在每个模态里只是再乘一个标量，与窗倍率的乘法次序可换。若增长因子改为确定的 $D_{\mathbf k}$，它仍不耦合不同波矢，因此和窗依旧逐项交换。但方差中的每项要另乘 $|D_{\mathbf k}|^2$，通常不能提到求和或积分外；不同的窗口会按不同权重平均这些倍率。交换顺序是逐模态对角性的问题，是否有共同方差倍率则另外取决于各模式的增长是否相同。
+
+</div>

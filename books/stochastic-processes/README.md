@@ -16,6 +16,8 @@
 8. [瓶颈、导通率与 Cheeger 界](08_conductance_and_cheeger_bounds.md)
 9. [状态在不确定的时刻改变：有限连续时间链](09_finite_ctmc_generators.md)
 10. [让统一的随机时钟来计算连续时间转移](10_ctmc_uniformization_and_mixing.md)
+11. [首次到达的时间和出口由哪个矩阵决定](11_ctmc_hitting_killed_generators.md)
+12. [跳跃过程扣掉局部漂移之后，剩下什么鞅](12_dynkin_martingale_and_stopping.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,4 +25,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第九、十章把离散转移接到连续时间的跳跃过程，处理等待时间、转移概率、可控的数值误差与平稳收敛。接下来可进一步讨论连续时间的首次到达、鞅和停止问题。
+第九、十章把离散转移接到连续时间的跳跃过程，处理等待时间、转移概率、可控的数值误差与平稳收敛。第十一章从杀死生成元得到首次到达、占用时间及折现出口核；第十二章推导 Dynkin 鞅、停止恒等式和平方补偿。

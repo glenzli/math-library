@@ -13,6 +13,8 @@
 5. [用临界对检查局部汇合](05_critical_pairs_and_local_confluence.md)
 6. [正交重写与平行归约](06_orthogonal_rewriting_and_parallel_reduction.md)
 7. [依赖对与终止性](07_dependency_pairs_and_termination.md)
+8. [依赖图的强连通分量与链的删减](08_dependency_graph_components_and_chain_pruning.md)
+9. [最内优先终止与正规参数](09_innermost_termination_and_normal_arguments.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-正交系统不借助终止性即可证明汇合；依赖对则只追踪可能延续的调用来证明终止。下一步可用依赖图的强连通分量分组，并区分一般终止与最内优先的终止。
+正交系统不借助终止性即可证明汇合；依赖对则只追踪可能延续的调用来证明终止。第八章用合一模板近似依赖图，以强连通分量及非增解释逐批删对。第九章证明最内依赖链判据，并将最内终止与普通正规化区分。

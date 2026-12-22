@@ -12,6 +12,8 @@
 4. [剪切为什么让热纹消退得更快](04_linear_shear_and_diffusive_decay.md)
 5. [旋转的浅水：哪些量振荡，哪些量留下](05_rotating_shallow_water_and_geostrophic_modes.md)
 6. [旋转随纬度变时：位涡怎样跑成 Rossby 波](06_beta_plane_potential_vorticity_and_rossby_waves.md)
+7. [连续分层的内重力波](07_stratified_internal_gravity_waves.md)
+8. [双层浅水、快慢波与减重力](08_two_layer_shallow_water_modes.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,7 +21,7 @@
 
 与流体力学的连续性方程、PDE 的热模型和测度积分并读。
 
-第五章用线性旋转浅水方程区分平衡与惯性重力振荡；第六章从背景旋转梯度引出位涡慢模型和 Rossby 波。
+第五、六章从旋转浅水走到位涡和 Rossby 波；第七、八章再把竖直密度分层放回模型，分别处理连续内重力波和双层浅水的表面、界面波。
 
 按以下方向继续扩展；单层线性旋转是其中一个已落实的起点。
 

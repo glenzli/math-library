@@ -682,3 +682,100 @@ $$
 **练习 9.5 解。** 因 $G=1$，公式 (9.6) 变为 $2d=b_1+b_2+b_3$。若极阶是 $2,2,3$，右边为 $7$，不可能等于偶数，故这种读数不能同时成立。若总曲率是 $-16\pi$，则 (9.4) 给 $d=4$。因此 $8=2+2+b_3$，第三个端必须是 $b_3=4$。该三元组既满足整式，也符合完备单值端的最低极阶 $2$；但这仅是必要条件，未构造有这些端的全局亚纯数据，更未解决所有实部周期。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** $g^2\eta$ 和 $g\eta$ 都为零，$\eta$ 的一份原函数是 $-2z^{-(k-1)}/(k-1)$；因 $k\ge2$，没有对数项。由 (10.1)，
+$$
+\Pi(z)=-\frac{1}{k-1}\,\overline z^{-(k-1)},\qquad X_3(z)=\text{常数}.
+$$
+对任一充分大的 $w$，方程 $\Pi(z)=w$ 有 $k-1$ 个互不相同、同模长的根，都落在穿孔小圆盘。所以重数 $k-1$，且因高度相同，只有 $k=2$ 时端嵌入。Gauss 映射恒为同一点，拉回的球面面积密度为零，故所有这些浸入的总曲率密度都为零。零曲率并不减少参数的覆盖重数。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 有 $\eta=2z^{-4}\,\mathrm dz$、$g^2\eta=2z^{-2}\,\mathrm dz$、$g\eta=2z^{-3}\,\mathrm dz$，三个式子都没有负一次项，故 $\Phi$ 各分量实部周期都为零。对这三项各自积分，
+$$
+\Pi(z)=-\frac13\,\overline z^{-3}+z^{-1},\qquad
+X_3(z)=-\operatorname{Re}(z^{-2}).
+$$
+当 $\rho=|z|\to0$，$|\Pi|\ge \frac13\rho^{-3}-\rho^{-1}$，而 $|X_3|\le\rho^{-2}$，相除趋零。端的最大极阶是 $b=4$，由定理 10.2 得覆盖重数 $3$；显式公式的首项也绕三圈。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** $g^2\eta=(2z+c z^3)\,\mathrm dz$ 全纯，$g\eta=(2z^{-1}+c z)\,\mathrm dz$ 的留数为实数 $2$。水平两分量的留数分别为 $c/2,ic/2$，实部周期同时为零要求这两个数均为实，即 $c=0$。在这一情形 $\eta$ 为三阶极点，$g$ 在零点无极点，故 $b=3$、覆盖重数 $2$，定理 10.3 排除端的嵌入性。第三坐标虽能单值积分，却不能单独判定整体浸入的单值性或嵌入性。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 因 $F,G$ 局部全纯且 $F'=h,\ G'=g^2h$，有
+$$
+\Pi_z=-\frac{g^2 h}{2},\qquad
+\Pi_{\overline z}=\frac{\overline h}{2}.
+$$
+因此 $\det D\Pi=\frac14(|g|^4-1)|h|^2$。在 $g$ 有限的浸入点，$h\ne0$，故恰在 $|g|=1$ 时投影退化；在 $|g|<1$ 时行列式为负，反转由 $(x,y)$ 给定的局部定向。在 $g$ 有极点的浸入点，要用延拓后的两条微分计算：$h$ 消失而 $g^2h$ 有非零极限，所以行列式为正，并不退化。这与几何条件「法线在投影平面内时才退化」一致。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 令 $\delta(t)=h(t+2\pi)-h(t)$。周期条件给 $\delta(t+2\pi)=-\delta(t)$。若 $\delta(0)=0$ 已给出一对；否则 $\delta(0)$ 与 $\delta(2\pi)$ 异号，中值定理给某个 $t$ 使 $\delta(t)=0$。这里两参数点有同一圆周投影，走完一圈它们互相交换。若用高度把两片分开又想保持高度不相等，交换会迫使高度差变号，无法绕开相等的时刻。对应定理 10.3 中用连续性禁止高度顺序互换的步骤。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 这时 $\eta$ 的原函数为 $-2/z$，$g^2\eta=2z^2\,\mathrm dz$ 的原函数为 $2z^3/3$，故
+$$
+\Pi(z)=-\overline z^{-1}-z^3/3,\qquad
+X_3(z)=2\operatorname{Re}z
+$$
+（忽略平移）。三个分量微分都没有留数，所以端通量为零。水平首项模为 $|z|^{-1}$，远处有 $|z|=O(R^{-1})$，故 $X_3=O(R^{-1})$。又 $b=2$ 给远处单片图；高度虽然不是恒定函数，却趋近一张固定的平面，所以它是平面端。平面端要求渐近平面，并不要求实为平面的一部分。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** $\eta$ 和 $g^2\eta=A\,\mathrm dz$ 均无留数，竖直微分 $g\eta=A z^{-1}\,\mathrm dz$ 的留数为 $A$。绕零点逆时针一圈的实部周期是 $\operatorname{Re}(2\pi i A)=-2\pi\operatorname{Im}A$，所以单值当且仅当 $A$ 是实数。若 $A=1+i$，高度一圈变化 $-2\pi$。坐标换成 $w=e^{i\theta}z$ 后，$g=e^{-i\theta}w$、$\eta=Ae^{i\theta}w^{-2}\,\mathrm dw$，乘积仍是 $A w^{-1}\,\mathrm dw$，留数和周期都不变。因此旋转参数不能修正这个真实的单值性障碍。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 两个方向的切向量为
+$$
+X_u=(a\sinh u\cos v,\ a\sinh u\sin v,\ a),\quad
+X_v=(-a\cosh u\sin v,\ a\cosh u\cos v,\ 0).
+$$
+它们正交，长度均为 $a\cosh u$。沿正 $v$ 方向行进，右侧余法向是 $X_u/(a\cosh u)$，弧长元为 $a\cosh u\,dv$，所以
+$$
+\mathcal F=\int_0^{2\pi}X_u\,dv=2\pi a e_3.
+$$
+在 $z=e^{u+iv}$ 中，增大 $v$ 是绕零点逆时针，右余法向为增大 $u$，也就是指向更大半径。$X_3=au$ 对应 $a\,\mathrm dz/z$，留数为 $a$，故 (11.7) 给相同的正向通量。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 由 (11.8)，第三个端的 $\mathcal F_3/(2\pi)$ 必为 $-2e_1-3e_3$，非零。因此它不是平面端，而必须是悬链面型端；其极限切平面的法线与这个向量平行。旋转到该端的水平坐标后，$\mathcal F_3/(2\pi)=\beta e_3$，所以 $\lvert\beta\rvert=\sqrt{2^2+3^2}=\sqrt{13}$。高度中 $\log R$ 的系数为 $-\beta$，其绝对值也是 $\sqrt{13}$。这些只是在假设曲面存在时必须满足的条件；没有构造匹配的全局极小浸入，也未解完其余闭路的实部周期。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 有 $g^2\eta=2z^3\,\mathrm dz$、$g\eta=2\,\mathrm dz$、$\eta=2z^{-3}\,\mathrm dz$，三份微分都无留数，所以单值，且通量为零。直接积分给
+$$
+\Pi(z)=-\frac12\,\overline z^{-2}-\frac14 z^4,\qquad
+X_3(z)=2\operatorname{Re}z
+$$
+（忽略平移）。高度趋零，却有 $b=3$，故远处水平覆盖是两片而不是一片；由定理 10.3，此端不嵌入。通量只读微分的负一次系数，并不限制决定覆盖重数的最高极阶，因而单独不能保证远处是一张图。
+
+</div>

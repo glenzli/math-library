@@ -59,6 +59,16 @@
       "title": "第九章　Klein 球、双曲曲率与体积"
     },
     {
+      "id": "spray-jacobi-fields-and-index-form",
+      "file": "10_spray_jacobi_fields_and_index_form.md",
+      "title": "第十章　测地线怎样一起偏离：Jacobi 场与二阶变分"
+    },
+    {
+      "id": "flag-curvature-and-projective-examples",
+      "file": "11_flag_curvature_and_projective_examples.md",
+      "title": "第十一章　旗曲率：同样的直路可以有不同曲率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

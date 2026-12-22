@@ -59,6 +59,16 @@
       "title": "第九章　亚纯曲面端、完备性与总曲率"
     },
     {
+      "id": "end-projection-winding-and-embedding",
+      "file": "10_end_projection_winding_and_embedding.md",
+      "title": "第十章　端的水平投影、绕行数与嵌入性"
+    },
+    {
+      "id": "planar-logarithmic-ends-and-flux",
+      "file": "11_planar_logarithmic_ends_and_flux.md",
+      "title": "第十一章　平面端、悬链面型端与通量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

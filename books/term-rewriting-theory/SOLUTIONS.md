@@ -401,3 +401,97 @@ $$
 再取 $a^\sharp(t,u)$ 的值为 $t$，$m^\sharp(t,u)$ 的值为 $t+u$。三条依赖对分别给出 $x+1>x$、$x+1+y>y$、$x+1+y>x+y$，对所有自然数赋值都成立。这两个函数也逐坐标非减，因而是命题 7.4 所需证书。若把 $m^\sharp$ 也解释成只看第一参数，第二个对就会要求任意 $x,y$ 都满足 $x+1>y$，不能用来统一证明。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 依原规则顺序，前三条给
+$$
+P_1:f^\sharp(s(x),y)\to f^\sharp(x,s(s(y))),\quad
+P_2:f^\sharp(0,y)\to g^\sharp(y,y),\quad
+P_3:g^\sharp(x,s(y))\to g^\sharp(s(s(x)),y).
+$$
+最后一条没有依赖对。抽模板后，$P_1$ 的右端既与 $P_1$ 左端合一，也与 $P_2$ 左端合一；$P_2$、$P_3$ 的右端只可能接 $P_3$，且均可合一。因而 $\{P_1\}$ 与 $\{P_3\}$ 各含一个自环，$\{P_2\}$ 只在桥上。给 $0$ 赋值零、$s$ 取后继、原 $f,g$ 恒取零，四条原规则都不增。第一个含环分量用 $f^\sharp(x,y)=x$，给 $x+1>x$；第三个用 $g^\sharp(x,y)=y$，给 $y+1>y$。两分量内均不能有无限链，桥上的对不需严格下降。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 前两条规则分别给 $P:f^\sharp(x)\to F^\sharp(x,x)$ 和 $Q:F^\sharp(b,c)\to g^\sharp$（根 $g$ 定义在第三条规则左边）。取 $x=a$，右端可依次把左一份 $a$ 改为 $b$、右一份 $a$ 改为 $c$，得到真实串接
+$$
+F^\sharp(a,a)\to F^\sharp(b,a)\to F^\sharp(b,c).
+$$
+因此 $P\to Q$ 是必须保留的边。若将模板保成 $F^\sharp(x,x)$，与 $F^\sharp(b,c)$ 合一就要求 $x=b$ 与 $x=c$，因不同常量而失败。正确的模板是 $F^\sharp(x_1,x_2)$；独立填空准确保留了两份原始参数可以分别归约这一事实。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 依赖对为 $P:f^\sharp(a)\to f^\sharp(g(a))$ 与 $Q:f^\sharp(a)\to g^\sharp(a)$，从 $g(b)\to c$ 没有抽得依赖对。$P$ 右端模板是 $f^\sharp(z)$，与 $P$ 左端可合一，所以近似图有 $P$ 自环（也有 $P\to Q$）。但 $g(a)$ 已正规：根的规则只匹配 $g(b)$，且常量 $a$ 没有规则。故 $f^\sharp(g(a))$ 不能串接到任何左端 $f^\sharp(a)$，两条从 $P$ 出发的近似边都是假边。$Q$ 的标记根为 $g^\sharp$，而没有以此为左根的对，也无真实后续。真实图无边，所以由依赖对判据终止。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 两对是
+$$
+f^\sharp(s(x),y)\to f^\sharp(x,s(s(y))),\qquad
+f^\sharp(x,s(y))\to f^\sharp(x,y).
+$$
+两轮都取原 $f$ 为恒零，$s$ 为后继；因此原规则均不增。第一轮设标记 $f^\sharp(x,y)=x$，第一对 $x+1>x$ 严降，第二对 $x=x$ 不增，可以删第一对。若第一轮就看第二坐标，第一对相当于 $y\to y+2$，违反不增。删第一对后，第二轮令 $f^\sharp(x,y)=y$，第二对给 $y+1>y$，故也可删去。最终没有能留下无限尾链的对，系统终止。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 第二条规则产生 $f^\sharp(k(a))\to f^\sharp(h(a))$ 和 $f^\sharp(k(a))\to h^\sharp(a)$。令 $a=0$，$k(x)=x+1$，$h(x)=x$，原 $f$ 恒为零，并取 $f^\sharp(x)=x,h^\sharp(x)=0$。第二条原规则两端解释都为零，两条依赖对都给 $1>0$。只核对它们就会误称系统终止。然而第一条原规则的解释是 $x\to x+1$，并非不增；实际串接 $f^\sharp(h(a))\to_R f^\sharp(k(a))$ 正由它完成，能把第一对无限接回自己。对应的普通归约在 $f(k(a))$ 与 $f(h(a))$ 之间循环。是否出现在同一个依赖图分量，不能决定一条原规则是否需要核对。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 从 $f(b)$ 出发，反复在最内层那份 $f(b)$ 上使用第二条普通规则，给
+$$
+f(b)\to s(f(b))\to s(s(f(b)))\to\cdots .
+$$
+但 $f(b)$ 的真子项 $b$ 可由第一条规则改写，因此任何位置上的这种 $f(b)$ 都不是最内可改位置，第二条规则永不能在最内归约中使用。唯一可能的最内步 $b\to c$ 使整项的 $b$ 出现次数减少一，所以任意有限初项的最内归约都终止。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 普通归约允许直接在根用 $f(x)\to b$，所以 $f(a)\to b$；$b$ 没有任何可改项，故这是一条正规化路径。若取最内步，根 $f$ 处的唯一参数含有更深的 $a$，根步不允许。改写这一份 $a$ 只会把它裹进一层 $c$，仍留下一个最内位置，于是
+$$
+f(a)\to_{\mathrm i}f(c(a))\to_{\mathrm i}f(c(c(a)))\to_{\mathrm i}\cdots .
+$$
+普通正规化只要求存在一条到正规项的路径，并未保证限制策略后还允许那条路径。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 唯一依赖对为 $f^\sharp(s(x))\to f^\sharp(x)$，因为 $h$ 的右端根为构造符号 $s$，内部只有变量；$f(0)$ 的右端也不含定义符号。实际最内路径为
+$$
+f(h(h(0)))\to_{\mathrm i}f(h(s(0)))\to_{\mathrm i}f(s(s(0)))
+\to_{\mathrm i}f(s(0))\to_{\mathrm i}f(0)\to_{\mathrm i}0 .
+$$
+第一次用 $h$ 时参数 $0$ 正规；第二次用 $h$ 时参数 $s(0)$ 正规。之后每次 $f$ 归约的参数都是仅由 $s,0$ 构成的项，它们都正规，故根步全是最内的。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 第二条规则有对 $f^\sharp(g(x))\to f^\sharp(g(x))$ 与 $f^\sharp(g(x))\to g^\sharp(x)$。不论代换如何，左端实例都有可用 $g(x)\to a$ 改写的真子项，因此不符合最内依赖对的左端条件。直接看普通项也一样：能采用的最内步只有 $g(x)\to a$，它至少删除根的这个 $g$，并不引入新的 $g$，所以整项中 $g$ 的个数严格降低。有限项不能有无限这样的路径。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 只要当前项不是正规项，由引理 9.1 就可选一个最内位置实行一步，例如用固定的深度与位置顺序选，继续如此。假设排除了无限最内路径，故这条路径必有限步停下；停处不能有可改位置，否则还能取最内步。因此终点正规，而每一步最内步也是普通步，所求普通正规化路径存在。
+
+这并不说明普通的每条路径都有限。例如 $a\to b,f(a)\to g(a),g(a)\to f(a)$ 的最内路径只能减少 $a$ 的次数，故对任一项都停；普通路径则可以从 $f(a)$ 开始在两个根的规则间反复循环。存在正规化路径与禁止任何无限路径，是两个量词不同的判断。
+
+</div>

@@ -49,6 +49,16 @@
       "title": "第七章　新观测更像哪组：线性与二次判别"
     },
     {
+      "id": "population-canonical-correlation",
+      "file": "08_population_canonical_correlation.md",
+      "title": "第八章　两组读数各取一条轴，怎样找到最相关的一对"
+    },
+    {
+      "id": "sample-cca-and-ridge-regularization",
+      "file": "09_sample_cca_and_ridge_regularization.md",
+      "title": "第九章　样本典型相关为什么容易冒出一个满分"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

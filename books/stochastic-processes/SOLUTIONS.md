@@ -919,3 +919,93 @@ $$
 第一项用了行随机矩阵不放大总变差，第二项用了 $\mu B^k$ 仍是概率向量。由 $k=0$ 的误差零开始归纳，取 $k=\ell$ 即得所求，因为 $P^\ell=P(t)$。逐段归一化保持了概率质量，使每一步都能直接重用同一个误差界；未经归一的向量不是概率分布，应另外计入多段中遗漏的质量。
 
 </div>
+
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 取内部排序 $0,1$，则
+$$
+Q_E=\begin{pmatrix}-a&a\\0&-b\end{pmatrix},\quad Q_{EB}=(0,b)^{\mathsf T},\quad
+G_E=\begin{pmatrix}1/a&1/b\\0&1/b\end{pmatrix}.
+$$
+所以起点零的均值是 $1/a+1/b$。给定 $\alpha>0$，$(\alpha I-Q_E)^{-1}Q_{EB}$ 第一项为 $ab/[(a+\alpha)(b+\alpha)]$。直接从路径看，$\tau_B$ 是独立的参数为 $a,b$ 的两个指数等待时间之和；均值相加，拉普拉斯变换相乘，得到相同的答案。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** 修改后 $-Q_E=\begin{pmatrix}6&-4\\-1&4\end{pmatrix}$，故 $G_E=\frac1{20}\begin{pmatrix}4&4\\1&6\end{pmatrix}$。平均时间为 $(8/20,7/20)=(2/5,7/20)$，右出口向量是 $G_E(0,3)^{\mathsf T}=(3/5,9/10)^{\mathsf T}$。乘快状态零的所有出速率不改变从零出发的下一跳目的地比例，所以不改变跳跃链的路径和出口；它缩短每次在零的等待，从零或从一开始的总首达时间都可能随之缩短。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 第一次跳向 $b,c$ 的机会各为一半，时间独立地服从速率二的指数分布。故击中概率是 $1/2$，并以概率 $1/2$ 永不击中，均值为 $+\infty$。折现出口是 $(1/2)\cdot2/(\alpha+2)=1/(\alpha+2)$。若内部排序为 $0,c$，则 $Q_E=\begin{pmatrix}-2&1\\0&0\end{pmatrix}$，其零行使 $-Q_E$ 奇异；加入正折现 $\alpha$ 才能得到可逆矩阵。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 一单位时间恰有一次响铃的概率为 $4e^{-4}$。起点零时，该铃令链直跳 $L$ 的条件概率为 $1/4$；起点一时，直跳 $R$ 的条件概率为 $3/4$，故一格时间的最小到达概率至少为 $e^{-4}$。由确定时刻的马尔可夫性，$\Pr_i(\tau_B>k)\le(1-e^{-4})^k$ 对两起点都成立。将尾积分按单位长度分段，每段用左端点概率上界，得到 $\mathbb E_i\tau_B\le\sum_{k=0}^\infty(1-e^{-4})^k=e^4$。这个界主要是为了控制尾部，它远宽于例题精确均值。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 由定义，$(G_E)_{ij}$ 是起点 $i$ 在边界前累计待在 $j$ 的期望时间。以相应单位成本加权即得
+$$
+G_E(2,1)^{\mathsf T}
+=\frac1{10}\begin{pmatrix}4&2\\1&3\end{pmatrix}(2,1)^{\mathsf T}
+=(1,1/2)^{\mathsf T}.
+$$
+交换时间积分与期望合法，因为成本非负；也可用有界成本乘有限首达均值产生的可积上界。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** $\tau\sim\operatorname{Exp}(2)$，$Qf$ 在零为二、在一为零，故 $M_t^f=\mathbf1_{\{\tau\le t\}}-2(t\wedge\tau)$。平方率也是在零为二、在一为零；利用 (12.4)，
+$$
+\mathbb E(M_t^f)^2=2\mathbb E(t\wedge\tau)
+=2\int_0^t e^{-2s}\,ds=1-e^{-2t}.
+$$
+在 $\tau$ 停住得到 $M_\tau^f=1-2\tau$，均值零、方差 $4\operatorname{Var}(\tau)=1$，也与平方率累计的期望 $2\mathbb E\tau=1$ 一致。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 平方率分别为 $\Gamma_f(0)=a$、$\Gamma_f(1)=b$。设 $\nu=a+b$，从零出发在零的概率为 $b/\nu+(a/\nu)e^{-\nu s}$，可由一阶前向方程解出。故平方率期望为 $b+(a-b)[b/\nu+(a/\nu)e^{-\nu s}]$；积分得到
+$$
+\mathbb E(M_t^f)^2=\frac{2ab}{\nu}t+\frac{a(a-b)}{\nu^2}(1-e^{-\nu t}).
+$$
+当 $a=b$，指数修正项为零，直线斜率是 $a$，回到例题 12.5。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 内部值为 $h(0)=3/5,h(1)=9/10$。因此
+$$
+\Gamma_h(0)=2(3/10)^2+(3/5)^2=27/50,\qquad
+\Gamma_h(1)=(3/10)^2+3(1/10)^2=3/25.
+$$
+利用 $G_E(27/50,3/25)^{\mathsf T}$，两个平均平方率积分是 $6/25$ 与 $9/100$，恰为 $(3/5)(2/5)$ 和 $(9/10)(1/10)$。也可直接用停止链的 $Qh=0$，此时止住的鞅增量是边界的 Bernoulli 读数减去其条件起点均值，平方期望正好是相应 Bernoulli 方差。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** 对 $f=\mathbf1_{\{b\}}$，$Qf(0)=1$，$Qf(c)=Qf(b)=0$。在时刻 $s$ 还处于零的概率为 $e^{-2s}$，所以定理 12.1 的确定时刻公式给 $\mathbb E_0 f(X_t)=\int_0^t e^{-2s}\,ds=(1-e^{-2t})/2$。因为 $b$ 吸收，该期望就是 $\Pr_0(\tau_B\le t)$；随 $t$ 增长，事件单调增加至「曾击中」，得概率 $1/2$。但 $\tau_B=\infty$ 的概率也是 $1/2$，不能把 $X_{\tau_B}$ 当作总有定义的有限状态值；原公式的无界停止假设并未满足。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 给定 $\mathcal F_s$，在 $t\ge s$ 的指数加权读数的条件期望是 $(e^{-\alpha t}P(t-s)f)(X_s)$。对 $t$ 求导得 $(e^{-\alpha t}P(t-s)(Qf-\alpha f))(X_s)$，正是补偿项的条件被积函数。积分从 $s$ 到 $t$ 验证鞅性质。停在 $t\wedge\tau_B$ 后，内部的补偿积分恒为零，所以 $f(i)=\mathbb E_i[e^{-\alpha(t\wedge\tau_B)}f(X_{t\wedge\tau_B})]$。若已击中，取值为 $e^{-\alpha\tau_B}g(X_{\tau_B})$；若始终未击中，该项由有界性和 $e^{-\alpha t}\to0$ 而趋零。用支配收敛得到所求的折现出口，即使 $\tau_B$ 有无穷远质量也成立。
+
+</div>

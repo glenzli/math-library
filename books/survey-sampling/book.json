@@ -49,6 +49,16 @@
       "title": "第七章　两项从不一起入样，方差还能无偏估吗"
     },
     {
+      "id": "nonresponse-propensity-and-design-variance",
+      "file": "08_nonresponse_propensity_and_design_variance.md",
+      "title": "第八章　抽中了却没有答，权重还少哪一步"
+    },
+    {
+      "id": "response-cells-and-augmented-totals",
+      "file": "09_response_cells_and_augmented_totals.md",
+      "title": "第九章　同层漏答时，什么时候可以用留下的人代表这一层"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

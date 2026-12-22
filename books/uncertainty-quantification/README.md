@@ -13,6 +13,8 @@
 5. [重抽一个坐标，怎样给总效应一个误差范围](05_pick_freeze_effects_and_confidence_bounds.md)
 6. [每个小格都抽到样本，方差为什么会变小](06_stratified_variance_and_integer_allocation.md)
 7. [点集看起来很均匀，就能把积分算好吗](07_star_discrepancy_and_smooth_quadrature.md)
+8. [两个输入说的是同一件事，方差该记在谁名下](08_dependent_inputs_and_shapley_effects.md)
+9. [相关的线性读数，怎样算出每一步新增的信息](09_gaussian_shapley_and_conditional_residuals.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,3 +23,5 @@
 各章从所需先修与可检验的例子出发。
 
 第四章区分截断误差与有限样本系数误差，第五章用配对样本估计一阶与总效应。第六章从精确方差推导分层抽样的整数预算分配和小格方差下降率，第七章用星差异与光滑混合变化量控制确定性积分误差，并区分一维边缘均匀与多维联合均匀。
+
+第八章从条件方差增益建立相依输入的 Shapley 分配，第九章把联合高斯线性模型的增量化为一个条件残差公式。

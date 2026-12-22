@@ -64,6 +64,16 @@
       "title": "第十章　让统一的随机时钟来计算连续时间转移"
     },
     {
+      "id": "ctmc-hitting-killed-generators",
+      "file": "11_ctmc_hitting_killed_generators.md",
+      "title": "第十一章　首次到达的时间和出口由哪个矩阵决定"
+    },
+    {
+      "id": "dynkin-martingale-and-stopping",
+      "file": "12_dynkin_martingale_and_stopping.md",
+      "title": "第十二章　跳跃过程扣掉局部漂移之后，剩下什么鞅"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

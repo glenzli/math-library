@@ -44,6 +44,16 @@
       "title": "第六章　孔径的远场为什么是一张 Fourier 图"
     },
     {
+      "id": "incoherent-imaging-and-pupil-autocorrelation",
+      "file": "07_incoherent_imaging_and_pupil_autocorrelation.md",
+      "title": "第七章　非相干成像为什么看瞳孔的重叠"
+    },
+    {
+      "id": "circular-aperture-mtf-and-pixel-sampling",
+      "file": "08_circular_aperture_mtf_and_pixel_sampling.md",
+      "title": "第八章　圆孔的截止频率与像素的采样界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

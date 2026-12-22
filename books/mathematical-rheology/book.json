@@ -49,6 +49,16 @@
       "title": "第七章　哪些拉伸功存得住，哪些只能变成热"
     },
     {
+      "id": "continuous-relaxation-spectra-and-power-laws",
+      "file": "08_continuous_relaxation_spectra_and_power_laws.md",
+      "title": "第八章　很多松弛时间叠起来，为什么会出现幂律"
+    },
+    {
+      "id": "sampled-relaxation-and-hankel-identification",
+      "file": "09_sampled_relaxation_and_hankel_identification.md",
+      "title": "第九章　只看几个松弛读数，能分清几只支路"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

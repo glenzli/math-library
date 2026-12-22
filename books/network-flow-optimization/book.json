@@ -44,6 +44,16 @@
       "title": "第六章　全幺模与流多面体的整数顶点"
     },
     {
+      "id": "capacity-scaling-and-residual-cuts",
+      "file": "07_capacity_scaling_and_residual_cuts.md",
+      "title": "第七章　容量缩放：一轮还差多少，由残量割告诉我们"
+    },
+    {
+      "id": "tree-bases-and-network-simplex-pivots",
+      "file": "08_tree_bases_and_network_simplex_pivots.md",
+      "title": "第八章　从生成树读出网络单纯形的一步"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

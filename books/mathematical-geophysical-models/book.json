@@ -44,6 +44,16 @@
       "title": "第六章　旋转随纬度变时：位涡怎样跑成 Rossby 波"
     },
     {
+      "id": "stratified-internal-gravity-waves",
+      "file": "07_stratified_internal_gravity_waves.md",
+      "title": "第七章　水面不动，分层的水也能传波"
+    },
+    {
+      "id": "two-layer-shallow-water-modes",
+      "file": "08_two_layer_shallow_water_modes.md",
+      "title": "第八章　双层浅水里，水面和界面各有一种波"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

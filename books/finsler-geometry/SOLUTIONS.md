@@ -657,3 +657,98 @@ $$
 若 $0<\theta\le\pi$，令 $s=\sin(\theta/2)>0$，右边渐近于 $\tfrac12s^2 e^{2t}$，尤其 $D_t\to\infty$。由 $e^{D_t}=\cosh D_t+\sqrt{\cosh^2D_t-1}$，得 $e^{D_t}/e^{2t}\to s^2$，所以 $D_t=2t+2\log s+o(1)$。所问量就是 $t-D_t/2$，极限为 $-\log s$。若 $\theta=\pi$，两条在同一截线上反向，恰有 $D_t=2t$，读数恒零；若 $\theta=0$，两射线重合，$D_t=0$，读数等于 $t$ 而趋于无穷。后一情形不会满足前面要求 $s>0$ 的渐近式。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** $E$ 与 $x$ 无关，故 $E_x=E_{v x}=0$，式 (10.1) 给 $G=0$，再由 (10.3) 得 $N=0,R_v=0$。测地线有恒定速度，Jacobi 方程为 $\ddot J=0$，所以 $J(t)=u+t w$。若两端均为零，则先后推出 $u=w=0$，故没有共轭点。对固定端点场，(10.6) 为 $I(J,J)=\int g_v(\dot J,\dot J)\,dt$。$g_v$ 正定，若积分为零则 $\dot J$ 处处为零，固定端点又使 $J=0$。所以非零场的二阶变分严格为正。全程未用 $F(v)=F(-v)$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 坐标变换的导数 $dy/dx=y$，故变分场的新坐标为 $J_y=y(c+dt)$。这里 $w/y=a$，所以 $N=-a$，由 $\dot y=ay$ 得
+$$
+\mathcal D_t J_y
+=\frac d{dt}\bigl(y(c+dt)\bigr)-a y(c+dt)=d\,y(t),
+\qquad
+\mathcal D_t^2 J_y=0 .
+$$
+若取 $c=1,d=0$，则 $J_y=y$ 且 $\ddot J_y=a^2y\ne0$。所以直接取两次坐标导数会得到与几何上的零相对加速不同的结果。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** $E=h^2 v^2/2$，故 $g=h^2$，$E_{v x}=2hh'v$、$E_x=hh'v^2$。令 $k=h'/h$，由 (10.1) 得 $G=k v^2/2$，继而 $N=k v$。沿测地线 $\dot g=2hh'v=2gN$，正是 (10.5) 在一维中的相容条件。再用 $\dot v=-k v^2$，
+$$
+2G_x=k'v^2,\qquad
+\dot N=k'v^2+k\dot v=(k'-k^2)v^2,\qquad
+N^2=k^2v^2.
+$$
+三项代入 (10.3) 恰好相消，$R_v=0$。这不要求 $h$ 常数；在一维可另选局部弧长坐标 $\xi=\int h\,dx$，度量就写成 $d\xi^2$，零曲率反映的是几何而非原坐标的伸缩。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 在测地线有定义的小时间邻域内，令 $\gamma_s(t)=\gamma((1+sb)t+sa)$。小 $s$ 时缩放因子为正；仿射时间平移和正倍缩放由 (10.1) 的二次齐次性仍给能量参数的测地线。参数求导得到 $J=(a+bt)v$。另一方面，$\mathcal D_t v=0$，故 $\mathcal D_tJ=bv,\ \mathcal D_t^2J=0$；又 $R_vv=0$，直接符合 (10.4)。任意切向 Jacobi 场 $J=\varphi(t)v$ 的方程化为 $\varphi''=0$，因为 $v$ 始终非零。一个非零仿射函数不能在两个不同时间同时为零，故这种场不能单独造成共轭。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 记 $l(x)=\cosh x$。由 Euler–Lagrange 方程，
+$$
+\ddot x-l l' v_y^2=0,\qquad
+\ddot y+2(l'/l)v_x v_y=0,
+$$
+所以 $2G=(-l l' v_y^2,\,2(l'/l)v_xv_y)^{\mathsf T}$。沿 $x=0,y=t$ 有 $l=1,l'=0,l''=1$，且 $v_x=0,v_y=1$，先检查了 $G=0$，所以该曲线是测地线。对速度求偏导，因 $l'=0$，$N=0$ 沿整段恒成立，故 $\dot N=0$。对位置求偏导时仍要保留 $l''$ 项，得
+$$
+R_v=2G_x=
+\begin{pmatrix}-1&0\\0&0\end{pmatrix}.
+$$
+故横向系数 $J_x$ 满足 $J_x''-J_x=0$，切向系数 $J_y$ 满足 $J_y''=0$。若在 $0$ 为零，分别是 $\sinh t$ 与 $t$ 的倍数。两者在 $t>0$ 均不为零，所以两端同时为零的场只能是零场，没有共轭点。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 上一章已知 $R_vv=0$，所以在 $\mathbb Rv$ 上为零；自伴性还给 $g_v(R_vU,v)=0$，所以 $R_v$ 把 $v^\perp$ 映到自身。对任意 $U\in v^\perp$，分母简为 $F(v)^2g_v(U,U)$，因此 $g_v(R_vU,U)=\kappa F(v)^2g_v(U,U)$。将这份二次型在法空间上极化，再用 $g_v$ 非退化，得法空间上 $R_v=\kappa F(v)^2 I$。所以全空间迹为 $(n-1)\kappa F(v)^2$，并不是 $(n-1)\kappa$，除非已把速度归一。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 沿固定 $v$ 从 $x$ 移到 $x+sv$，向 $-v$ 走到原来出口的时参由 $t_-(x,v)=t_+(x,-v)$ 变为 $t_-+s$。故 $F_-(x+sv,v)=1/(t_-+s)$，给 $D_xF_-[v]=-F_-^2$，以及 $P_-=-F_-/2$。再用 $D_xP_-[v]=F_-^2/2$，得
+$$
+K_-=\frac{F_-^2/4-F_-^2/2}{F_-^2}=-1/4.
+$$
+这里改变的是整个度量（由 $\alpha+\beta$ 变成 $\alpha-\beta$）；后者仍与 Klein 共享不参数化直线路径。在原来的 $F_{\rm F}$ 下，$G_{\rm F}(x,v)=F_{\rm F}(x,v)v/2$。把原解倒放会改变速度的符号而不改变原加速度，但 $-2G_{\rm F}(x,-v)=F_{\rm F}(x,-v)v$ 与原加速度 $-F_{\rm F}(x,v)v$ 反向。因此不能保留原时间参数就号称仍是原度量的测地线。比较 $F_-$ 与 $F_{\rm F}$ 的方程，才是描述这次倒放的正确方式。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 向前沿 $u$ 到球面还要走 $1-s$，向后沿 $-u$ 还要走 $1+s$。Hilbert 范数是两份 Funk 范数的平均，故
+$$
+F_{\rm H}(s u,u)=\frac12\left(\frac1{1-s}+\frac1{1+s}\right)=\frac1{1-s^2}.
+$$
+对位置沿固定 $u$ 求导等同对 $s$ 求导，所以 $P=F'_{\rm H}/(2F_{\rm H})=s/(1-s^2)$，且 $D_xP[v]=(1+s^2)/(1-s^2)^2$。其差 $P^2-D_xP[v]=-(1-s^2)^{-2}$，除以 $F_{\rm H}^2$ 得 $-1$。这条径向计算与第九章从双曲面算出的截面曲率相符。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 半径 $a$ 的标准球面的形算子在每一点为 $\pm a^{-1}I$（符号取决于所选单位法向），Gauss 方程给截面曲率 $1/a^2$。由命题 11.1，这也是旗曲率。对单位速度大圆应用定理 11.4：首次共轭距离为 $\pi a$，重数 $n-1$。显式大圆可写为 $\gamma(t)=\cos(t/a)p+a\sin(t/a)u$，其中 $p$ 是出发点、$u$ 是单位切向量。$t=\pi a$ 时 $\gamma=-p$，与起点的对径点相符；不同的法向初速度微扰到这时仍有同一对径终点。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** $\widetilde F=cF$ 给 $\widetilde E=c^2E$、$\widetilde g_v=c^2g_v$。在 (10.1) 中 $g^{-1}$ 缩放 $c^{-2}$，括号内两项各缩放 $c^2$，所以 $G$、进而 $N,R_v$ 与原来相同。旗曲率的分子缩放 $c^2$、分母缩放 $c^4$，故整体缩放 $c^{-2}$。由于同一坐标初速度给同一条有参测地线和同一个线性化，沿该固定线路的共轭点位置完全不变。如果换成按新度量读弧长，同一路段的弧长乘 $c$，所以共轭距离乘 $c$。这与常正曲率时首个距离 $\pi/\sqrt{\kappa}$ 的缩放相符。
+
+</div>

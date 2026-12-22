@@ -44,6 +44,16 @@
       "title": "第六章　组间方差也未知，收缩该由谁决定"
     },
     {
+      "id": "marginal-likelihood-and-model-odds",
+      "file": "07_marginal_likelihood_and_model_odds.md",
+      "title": "第七章　一份记录支持哪一个模型"
+    },
+    {
+      "id": "normal-point-null-and-lindley-phenomenon",
+      "file": "08_normal_point_null_and_lindley_phenomenon.md",
+      "title": "第八章　同样的显著性，为什么给出不同的模型证据"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

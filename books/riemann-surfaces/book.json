@@ -59,6 +59,16 @@
       "title": "第九章　调和代表、全纯微分维数与周期矩阵"
     },
     {
+      "id": "principal-parts-and-residue-obstructions",
+      "file": "10_principal_parts_and_residue_obstructions.md",
+      "title": "第十章　给定主部：先检验不能被消去的留数"
+    },
+    {
+      "id": "riemann-roch-by-residue-duality",
+      "file": "11_riemann_roch_by_residue_duality.md",
+      "title": "第十一章　Riemann–Roch：把极点预算变成维数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

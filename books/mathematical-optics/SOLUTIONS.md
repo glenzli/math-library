@@ -474,3 +474,92 @@ $$
 **练习 6.5 题解。** 设 $P$ 是中心在原点的单孔振幅。两个位移分别引入 $e^{i\pi b\nu_x}$ 与 $e^{-i\pi b\nu_x}$，故变换为 $2\cos(\pi b\nu_x)\widehat P(\nu_x,\nu_y)$。在 $\nu_y=0$ 的轴上，第一正的干涉零点为 $\nu_x=1/(2b)$，对应自由传播远场模型中的 $x=\lambda z/(2b)$。因 $b>L_x$，有 $0<L_x/(2b)<1$，故单孔因子 $\operatorname{sinc}(L_x/(2b))$ 不为零。换一个孔的相位为 $\pi$，相加改为相减，变换多出的因子换成 $\pm2i\sin(\pi b\nu_x)$（符号取决于改哪一个孔）。中心因子为零，原来的相长中心变成相消暗点。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 对频率 $(1/2,1/4)$，两个因子分别为 $1-(1/2)/2=3/4$、$1-1/4=3/4$，所以 $H=9/16$，反差倍率也是 $9/16$。对 $(1/2,1)$，第一因子仍是 $3/4$，第二因子为零，故 $H=0$、反差倍率为零。矩形孔径的重叠要求两个坐标方向的移位都未达到对应的宽度；斜条纹虽在第一方向变化慢，第二方向若变化过快也不能留下调制。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 平移瞳函数在其 Fourier 变换上乘 $e^{-2\pi i\boldsymbol\xi\cdot\boldsymbol\rho_0}$。这个因子的模等于一，且瞳函数范数不变，所以 $p_1=p$、$H_1=H$。对 $P_2$ 则有 $\widehat P_2(\boldsymbol\xi)=\widehat P(\boldsymbol\xi-\boldsymbol\ell)$。于是 $h_2(\boldsymbol x)=h(\boldsymbol x-\Gamma\boldsymbol\ell)$，$p_2(\boldsymbol x)=p(\boldsymbol x-\Gamma\boldsymbol\ell)$，故
+$$
+H_2(\boldsymbol\nu)=e^{-2\pi i\Gamma\boldsymbol\nu\cdot\boldsymbol\ell}H(\boldsymbol\nu).
+$$
+也可直接用相关式核对：第一因子在 $\boldsymbol\rho$ 上得到正的相位，第二因子在 $\boldsymbol\rho+\Gamma\boldsymbol\nu$ 上共轭后得到负的相位；相减只剩 $-2\pi\Gamma\boldsymbol\nu\cdot\boldsymbol\ell$。两种操作都不改变 MTF，但第二种会平移点像。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 用 $H$ 乘正频率的复条纹系数再取实部，得
+$$
+(p*I)(\boldsymbol x)=I_0\left[1+\frac14\cos(2\pi\boldsymbol\nu\cdot\boldsymbol x+\pi/4)\right].
+$$
+平均仍为 $I_0$，相对调制从 $3/4$ 变成 $1/4$。若沿单位方向 $\boldsymbol n=\boldsymbol\nu/|\boldsymbol\nu|$ 读峰值位置，相位加 $\pi/4$ 后，为回到同一峰值需将沿 $\boldsymbol n$ 的坐标向负方向移 $1/(8|\boldsymbol\nu|)$。重复条纹不能区别再平移整数个周期，所以位移只在模 $1/|\boldsymbol\nu|$ 的意义下确定。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 记左窗面积为 $A_w$，其中心的横坐标比右窗小 $d$。在相关式中考察 $P(\boldsymbol\rho)\overline{P(\boldsymbol\rho+(d,0))}$。只要 $\boldsymbol\rho$ 位于左窗，它平移后正好位于右窗；位于右窗时平移后不在任一窗。因两窗分离，不发生同窗的其它交叠。因此积分在异号情形为 $-A_w$，范数平方是 $2A_w$，所以 $H=-1/2$、MTF 为 $1/2$。两窗同号时积分为 $A_w$，得到 $H=1/2$，MTF 仍为 $1/2$。这两幅条纹的差别是相位反转，单看 MTF 分不出来。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 正弦积分在中心反演下变号，偶的 $p$ 使其积分为零，故 $H(\boldsymbol\nu)=\int p(\boldsymbol x)\cos(2\pi\boldsymbol\nu\cdot\boldsymbol x)\,d^2\boldsymbol x$ 是实数。将 $p\,d^2\boldsymbol x$ 当成概率测度，写 $C=\cos(2\pi\boldsymbol\nu\cdot\boldsymbol x)$，那么
+$$
+H(2\boldsymbol\nu)=2\mathbb E(C^2)-1\ \ge\ 2(\mathbb E C)^2-1=2H(\boldsymbol\nu)^2-1 ,
+$$
+其中不等式是方差非负。仅有逐点 $|H|\le1$ 不够。例如沿一条频率轴取 $C_\nu=\cos(2\pi\nu)$、$H=C_\nu+(1-C_\nu^2)/4$，由于 $c\mapsto c+(1-c^2)/4$ 在 $[-1,1]$ 严格递增且端值为 $\pm1$，这一偶的连续函数有界且 $H(0)=1$。但 $H(1/4)=1/4$、$H(1/2)=-1<2(1/4)^2-1$，不能来自这样的 PSF。这一不等式只是必要条件，不是完整的实现判据。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 圆孔光学截止为 $1/(\lambda N_F)=1/(2\,\mu\mathrm m)=0.5$ 周期每微米，轴向 Nyquist 频率同为 $1/(2\Delta_x)=0.5$ 周期每微米。第一暗环半径约 $1.22\lambda N_F=2.44\,\mu\mathrm m$。频率界相等时，(8.1) 中 $\eta=1$，两圆盘只相切、无重叠面积，故其光学调制已为零。不是因为 Nyquist 算式本身必然把该频率消掉；零来自圆孔。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 由 (8.1) 求导（或从面积积分对其下限求导），
+$$
+M'(\eta)=-\frac4\pi\sqrt{1-\eta^2}.
+$$
+代入 $\eta=1/2$ 得 $\frac2\pi(\pi/3-\sqrt3/4)=2/3-\sqrt3/(2\pi)$。再用 $M(1)=0$ 写
+$$
+M(\eta)=\frac4\pi\int_\eta^1\sqrt{1-s^2}\,ds.
+$$
+其中 $\sqrt{1-s^2}=\sqrt{1+s}\sqrt{1-s}$，而在 $s\in[\eta,1]$ 上，$\sqrt{1+s}$ 介于 $\sqrt{1+\eta}$ 和 $\sqrt2$。因此积分与 $\sqrt2\int_\eta^1\sqrt{1-s}\,ds$ 渐近相等；后者等于 $(2\sqrt2/3)(1-\eta)^{3/2}$，得到所述系数。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** $h(0)=\pi R^2/\Gamma$ 而 $\|P\|_2^2=\pi R^2$，故归一化峰值 $p(0)=\pi R^2/\Gamma^2$，半径翻倍使峰值变为四倍。第一暗环由 $2\pi Rr_1/\Gamma=j_{1,1}$ 决定，半径变为原来的一半；由差集直径得到的截止 $2R/\Gamma$ 则变为两倍。积分为一并不锁定峰值。事实上当 $R$ 翻倍，整个归一化 PSF 变成 $4p(2\boldsymbol x)$，二维积分的体元缩放恰抵去因子四；不是总能量突然增加。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 设 $f_1=2/(5\Delta_x)$、$f_2=3/(5\Delta_x)$。两种轴向光学传递因子由 (8.1) 都严格为正；像素因子 $\operatorname{sinc}(w f_i)$ 也为正，因为 $0<w f_i\le3/5<1$。设二者相乘为 $G_i>0$。令 $C_*=\tfrac12\min(G_1,G_2)$，给输入条纹 $i$ 的反差取 $C_i=C_*/G_i$，这两个数都在 $(0,1/2]$。光学与像素平均后，连续信号的同一平均亮度不变，两个条纹的反差都变为 $C_*$，仍只是频率不同。对整数 $k$，有
+$$
+\cos(2\pi f_2 k\Delta_x)=\cos\bigl(2\pi k-2\pi f_1 k\Delta_x\bigr)
+=\cos(2\pi f_1 k\Delta_x).
+$$
+两个条纹都只沿横向变化，所以所有二维像素样本相同。这里并未假设两种频率的连续传递量相等，而是先用适当反差抵消两种滤波强度的差。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 两个向量的模都是 $1/\Delta_x$，又在光学截止内，所以圆孔的光学传递量正且相同。像素平方平均的乘子在第一条纹上是 $\operatorname{sinc}(1)\operatorname{sinc}(0)=0$，把它完全消掉；在第二条纹上是 $\operatorname{sinc}(1/\sqrt2)^2>0$，还保留一部分反差。原因是平方形感光区沿两个坐标轴分别平均，不像圆孔那样在平面旋转下不变。这里比较的是取样前的滤波，而不宣称两个频率都能从离散格点无混叠地恢复。
+
+</div>

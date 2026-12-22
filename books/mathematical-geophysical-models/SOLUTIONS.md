@@ -433,3 +433,101 @@ $$
 在 $k=2,\delta>0,\beta>0$ 时分子为正，故拍频向东。令 $\delta\downarrow0$ 得 $3\beta/25$，正是 (6.5) 在 $(2,0)$ 的横向群速度。每个载波自己的相速仍为负。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**解 7.1。** $m=j\pi/H=4$，故 $\omega=2\sqrt{3^2/(3^2+4^2)}=6/5$。记 $\Theta=3x-(6/5)t$，由 (7.6) 得
+$$
+u=\tfrac{4i}{3}\cos(4z)e^{i\Theta},\qquad
+p=\tfrac{8i}{15}\cos(4z)e^{i\Theta},\qquad
+b=-\tfrac{10i}{3}\sin(4z)e^{i\Theta}.
+$$
+在上下边界 $w=0$。再核对竖直动量：$-p_z+b=[(32i/15)-(10i/3)]\sin(4z)e^{i\Theta}=-(6i/5)w=w_t$，所以不仅满足了消元后的方程，也满足原系统。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**解 7.2。** $Q=5$，由 (7.7) 得 $\mathbf c_g=(16N/125,-12N/125)$。与 $(3,4)$ 内积为 $(48N-48N)/125=0$。原来 $m>0$，相速度竖直分量 $\omega m/Q^2$ 为正，群速度竖直分量为负；改为 $m<0$，两者竖直分量都反号，水平分量则不变。反号不能靠只看 $\omega$ 判断，因为色散值本身只依赖 $m^2$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**解 7.3。** 水团自身密度是 $\rho_*-az_0$，新位置背景密度是 $\rho_*-a(z_0+\xi)$，故密度差等于 $a\xi$。浮力加速度 $b=-ga\xi/\rho_*$，与 $\xi$ 反向。因此 $N^2=ga/\rho_*>0$。向上改变位置读到的是较轻的背景水，而不是说水团在移动中自身密度已经变轻了。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**解 7.4。** 对水平不变的模式，不可压给 $w_z=0$，结合顶底条件即 $w=0$。此时 $p_x=0$ 故 $u_t=0$，且 $b_t=0$；竖直动量变为 $p_z=b$，压强梯度静态平衡浮力。若 $k\ne0$ 且时间不变，先由 $b_t=-N^2w$ 得 $w=0$，再由不可压 $iku+w_z=0$ 得 $u=0$。水平动量给 $ikp=0$，即该模态压强为零；竖直动量随即给 $b=0$。这里直接用原方程，未对零频率除法。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**解 7.5。** 记 $Q=\sqrt{k^2+m^2}$，不含公共指数的复振幅分别为 $W,\ U=-mW/k,\ P=-\omega mW/k^2,\ B=-iN^2W/\omega$。对两项共频的实波，一周期乘积平均为两复振幅共轭内积实部的一半。故
+$$
+\overline{\mathcal E}
+=\frac{|W|^2}{4}\left(1+\frac{m^2}{k^2}+\frac{N^2}{\omega^2}\right)
+=\frac{|W|^2Q^2}{2k^2},
+$$
+其中用到 $\omega^2=N^2k^2/Q^2$。通量为
+$$
+\overline{(pu,pw)}
+=\frac{|W|^2}{2}\left(\frac{\omega m^2}{k^3},-\frac{\omega m}{k^2}\right)
+=\overline{\mathcal E}\,\frac N{Q^3}(m^2,-km).
+$$
+右端正是 (7.7) 的群速度乘平均能量。这一计算用的是单一行波而非有限层内的竖直站波。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**解 8.1。** 两层等深时，(8.4) 成为 $c_\pm^2=gH(1\pm\sqrt r)$。取 $r=1/4$，得快波 $c_+^2=3gH/2$，慢波 $c_-^2=gH/2$，并且 $h_2/h_1$ 分别为 $1/2,-1/2$。令 $h_1$ 幅值为 $1$，快波有 $(\eta,\zeta)=(3/2,1/2)$，慢波有 $(\eta,\zeta)=(1/2,-1/2)$。两者的水面虽然都向上，但慢波的界面与水面反相。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**解 8.2。** $\gamma=0.02$，故 $g'=0.196$，$H_\Sigma=200$，
+$$
+c_{\mathrm{lid}}^2=0.196\frac{50\cdot150}{200}=7.35,
+\qquad
+\epsilon=\frac{4(0.02)(50)(150)}{200^2}=0.015 .
+$$
+式 (8.6) 给 $7.35\le c_-^2\le 7.35(1+0.015)=7.46025$。若想取更紧的值，也可把该 $\epsilon$ 代进第一个比值式，避免从两个相近的根式数值相减。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**解 8.3。** 特征向量的第一行给 $h_2=(s-1)h_1$，所以 $\eta=s h_1$ 与 $\zeta=(s-1)h_1$，两者之比为 $s/(s-1)$。当 $0<s<1$ 时此比为负。固定层厚令 $\gamma\to0^+$，由 (8.5)–(8.6) 得 $c_-^2\to0$，故 $s\to0$、$\eta/\zeta\to0$。这说的是相对界面振幅，不能解释成流速或压力扰动都恒为零。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**解 8.4。** 刚盖使 $(h_1+h_2)_t=0$，故 $H_1(u_1)_x+H_2(u_2)_x=0$ 始终成立。若误令 $q_x=0$，则从 $u_1$ 的初值零得到 $u_1\equiv0$，于是要求 $(u_2)_x=0$；但下层加速度 $-g'\zeta_x$ 在 $\zeta_x$ 非常数时会使 $(u_2)_x$ 改变，矛盾。正确做法是对厚度约束求时间导数，再代动量式：
+$$
+0=H_1(u_1)_{xt}+H_2(u_2)_{xt}
+=-H_\Sigma q_{xx}-H_2g'\zeta_{xx}.
+$$
+因此 $q_{xx}=-(H_2/H_\Sigma)g'\zeta_{xx}$。上盖压力一般不是空间常数，正是它使两层的水平输运符合固定总厚度的条件。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**解 8.5。** 直接乘得 $DK=g\begin{pmatrix}r&r\\r&1\end{pmatrix}$，它对称，且对于非零 $(a,b)$ 的二次型是 $g[r(a+b)^2+(1-r)b^2]>0$。由对称性，
+$$
+c_-^2 v_+^{\mathsf T}D v_-=v_+^{\mathsf T}DKv_-
+=(Kv_+)^{\mathsf T}Dv_-=c_+^2 v_+^{\mathsf T}Dv_- .
+$$
+根不同，故中间的内积只能为零。普通内积下 $K$ 一般不对称，例如 $H_1\ne rH_2$ 时两条非对角项不同；两个线性无关的特征向量不能仅凭根不同就在普通内积下断言正交。矩阵 $D$ 给的是另一个正的内积。
+
+</div>

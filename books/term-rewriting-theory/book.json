@@ -49,6 +49,16 @@
       "title": "第七章　依赖对与终止性"
     },
     {
+      "id": "dependency-graph-components-and-chain-pruning",
+      "file": "08_dependency_graph_components_and_chain_pruning.md",
+      "title": "第八章　依赖图的强连通分量与链的删减"
+    },
+    {
+      "id": "innermost-termination-and-normal-arguments",
+      "file": "09_innermost_termination_and_normal_arguments.md",
+      "title": "第九章　最内优先终止与正规参数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

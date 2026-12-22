@@ -24,6 +24,8 @@
     { "id": "profinite-spaces-and-finite-quotients", "file": "12_profinite_spaces_and_finite_quotients.md" },
     { "id": "boolean-algebras-and-stone-duality", "file": "13_boolean_algebras_and_stone_duality.md" },
     { "id": "extremal-disconnectedness-and-projective-covers", "file": "14_extremal_disconnectedness_and_projective_covers.md" },
+    {"id": "uniformities-and-pseudometrics", "file": "15_uniformities_and_pseudometrics.md", "title": "第十五章　一致结构：不选一把尺子也能比较远近"},
+    {"id": "uniform-completion-and-total-boundedness", "file": "16_uniform_completion_and_total_boundedness.md", "title": "第十六章　一致完备化与全有界性"},
     { "id": "solutions", "file": "SOLUTIONS.md" }
   ]
 }

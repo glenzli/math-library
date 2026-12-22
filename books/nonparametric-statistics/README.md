@@ -12,6 +12,8 @@
 4. [用局部直线修正边界偏差](04_local_linear_regression.md)
 5. [观测位置随机时，局部曲线为什么会偏](05_random_design_bias_and_pointwise_inference.md)
 6. [选带宽时，别让一个点给自己打分](06_leave_one_out_bandwidth_selection.md)
+7. [最近邻回归与随机半径](07_nearest_neighbor_regression.md)
+8. [最近邻密度、覆盖概率与边界](08_nearest_neighbor_density_and_coverage.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第三、四章从核密度转向固定设计下的局部回归，比较局部常数与局部线性在边界的偏差。后续可讨论分位数区间、随机设计下的回归，以及怎样用数据选择带宽。
+第三至六章处理从核回归到随机设计和带宽选择；第七、八章令窗口随样本位置自动开合，分别控制最近邻回归的偏差和密度估计中随机体积的误差。

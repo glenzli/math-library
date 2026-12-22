@@ -12,6 +12,8 @@
 4. [相干矩阵与可分开的场模态](04_coherence_matrices_and_modes.md)
 5. [相干与不相干成像：孔径怎样传递条纹](05_coherent_and_incoherent_image_transfer.md)
 6. [从强度相关读相干：高斯场与有限曝光](06_gaussian_intensity_correlations_and_exposure.md)
+7. [三条基线兜一圈，哪些相位差还能留下](07_closure_phase_and_interferometer_gains.md)
+8. [不直接测相位，三路亮度知道多少](08_third_order_intensity_and_closure_information.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-先掌握复振幅的平均与可见度，再比较频谱造成的时间相干和光源形状造成的空间相干。第四章用相干矩阵整理多点观测；第五章区分复振幅与强度的成像传递，第六章用高斯四阶矩解释强度相关和曝光平均。
+先掌握复振幅的平均与可见度，再比较频谱造成的时间相干和光源形状造成的空间相干。第四章用相干矩阵整理多点观测；第五章区分复振幅与强度的成像传递，第六章用高斯四阶矩解释强度相关和曝光平均。第七章用闭环乘积区分光路相位和源相位，第八章从高斯六阶矩读出三路强度中的闭合信息及其符号限制。

@@ -44,6 +44,16 @@
       "title": "第六章　小波阈值怎样把噪声和细节分开"
     },
     {
+      "id": "four-tap-cascade-and-scaling-function",
+      "file": "07_four_tap_cascade_and_scaling_function.md",
+      "title": "第七章　四个权怎样长成连续尺度函数"
+    },
+    {
+      "id": "continuous-four-tap-wavelet-basis",
+      "file": "08_continuous_four_tap_wavelet_basis.md",
+      "title": "第八章　由四抽头尺度函数得到连续小波基"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

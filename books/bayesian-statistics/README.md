@@ -12,6 +12,8 @@
 4. [方差未知时的正态更新与 Student 预测](04_unknown_normal_variance_and_student_prediction.md)
 5. [几组读数，应该共享多少信息](05_hierarchical_normal_partial_pooling.md)
 6. [组间方差也未知，收缩该由谁决定](06_unknown_between_group_variance.md)
+7. [边际似然、模型赔率与模型平均](07_marginal_likelihood_and_model_odds.md)
+8. [正态点假设、先验尺度与 Lindley 现象](08_normal_point_null_and_lindley_phenomenon.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第五、六章用层级正态模型区分完全汇聚与部分汇聚，并把组间方差的不确定性纳入后验。后续可进一步处理组内方差未知以及无法直接配方的层级模型。
+第五、六章从层级正态模型解释部分汇聚；第七、八章比较不同模型的预测证据，讲清边际似然、模型平均、正态点假设和先验尺度。后续可处理不能直接积分的层级模型。

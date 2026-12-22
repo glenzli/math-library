@@ -12,6 +12,8 @@
 4. [一块理想波片怎样在偏振球上转动光](04_polarization_jones_mueller.md)
 5. [部分偏振片怎样同时改变强度和偏振](05_jones_mueller_and_diattenuation.md)
 6. [单次都不退偏，平均以后为什么会退偏](06_incoherent_mixtures_and_depolarization.md)
+7. [检偏方向怎样决定 Stokes 重建的稳定性](07_stokes_measurement_frames_and_conditioning.md)
+8. [把带噪读数重建为合法的 Stokes 向量](08_stokes_cone_constrained_least_squares.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第七章从理想投影读数推导 Stokes 测量矩阵、噪声与条件数；第八章用数据给出的度量约束重建到物理锥。仪器误差和非等方差噪声须另选观测模型。

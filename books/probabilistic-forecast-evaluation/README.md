@@ -13,6 +13,8 @@
 5. [预测窗口重叠时，平均分的方差从哪里来](05_dependent_forecast_scores.md)
 6. [不知道相依有多长，也能估出非负的长程方差](06_bartlett_long_run_variance.md)
 7. [重抽一段时间，而不是把每一天都打散](07_circular_block_bootstrap.md)
+8. [校准图的弯曲有多少只是取样误差](08_reliability_bins_and_sampling_bias.md)
+9. [不颠倒概率顺序，能怎样重新校准](09_isotonic_recalibration_and_pooling.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,3 +23,5 @@
 各章从所需先修与可检验的例子出发。
 
 第四章从共同结局的配对做起，给出有限样本区间和渐近区间；第五章处理有限长的时间相依性。第六章在相依上限未知时用 Bartlett 窗估长程方差，第七章用循环分块构造条件分布和区间。
+
+第八章区分分箱的粗化误差和样本平方偏差的上抬，并给固定分箱下的去偏与同时误差界。第九章从保序平方投影证明相邻违规合并的最优性，区分总体校准与训练集拟合。

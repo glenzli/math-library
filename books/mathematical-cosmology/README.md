@@ -13,6 +13,8 @@
 5. [空间有曲率时，沿光线走多远不等于横着看多大](05_curved_distance_and_expansion_consistency.md)
 6. [共动尘埃与密度扰动的线性增长](06_comoving_dust_and_linear_growth.md)
 7. [物质与辐射等密度前后的增长](07_matter_radiation_equality_and_growth.md)
+8. [真空能量改变膨胀时，密度波还长得一样快吗](08_matter_vacuum_growth_and_growth_rate.md)
+9. [把密度图抹平一点，哪一段波数会变得不重要](09_density_power_spectra_and_smoothing.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,3 +23,5 @@
 各章从所需先修与可检验的例子出发。
 
 第四章比较粒子视界、事件视界和 Hubble 半径；第五章区分视线与横向距离，并检验常曲率背景中的距离—膨胀率相容性。第六、七章研究平直膨胀背景中的尘埃线性扰动；下一步可将辐射扰动也纳入方程，并区分视界内外的推导。
+
+第八章在物质–真空背景中求线性增长及其增长率；第九章用随机傅里叶模态比较功率谱、窗平滑和两点相关。

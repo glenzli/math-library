@@ -59,6 +59,16 @@
       "title": "第九章　Segre 与 Veronese：两种代数环面商的纤维"
     },
     {
+      "id": "general-linear-matrix-pairs-and-closed-orbits",
+      "file": "10_general_linear_matrix_pairs_and_closed_orbits.md",
+      "title": "第十章　一般线性群的矩阵对与闭轨道"
+    },
+    {
+      "id": "tensor-commutants-and-gl-pairing-invariants",
+      "file": "11_tensor_commutants_and_gl_pairing_invariants.md",
+      "title": "第十一章　张量双交换子与一般线性群的配对不变量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -13,6 +13,8 @@
 5. [从随机化检验反推出常数效应的区间](05_constant_effect_test_inversion.md)
 6. [异质效应下的 Neyman 方差](06_heterogeneous_effects_and_neyman_variance.md)
 7. [有限总体正态近似与学生化覆盖](07_finite_population_clt_and_studentized_coverage.md)
+8. [调整协变量能省下哪部分抽签波动](08_covariate_adjustment_by_design.md)
+9. [分组不够平衡，重新抽一次会怎样](09_rerandomization_balance_and_limit_law.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-尖锐零假设的有限样本检验之后，第六章计算异质效应的设计方差，第七章证明有限总体正态近似和学生化区间的渐近覆盖。后续可讨论协变量调整、分层增益及不等概率设计。
+尖锐零假设的有限样本检验之后，第六章计算异质效应的设计方差，第七章证明有限总体正态近似和学生化区间的渐近覆盖。第八章用固定调整的设计方差及组别斜率估计区分事后调整，第九章用对称接受事件说明事前重随机，并推导截断高斯极限。不等概率设计可另行展开。

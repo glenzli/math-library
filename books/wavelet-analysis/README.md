@@ -12,6 +12,8 @@
 4. [两个短滤波器怎样做到完全重建](04_finite_orthogonal_filter_banks.md)
 5. [有限小波怎样处理边界，怎样只留几项](05_periodic_finite_wavelets_and_sparse_approximation.md)
 6. [小波阈值怎样把噪声和细节分开](06_orthogonal_wavelet_thresholding_and_risk.md)
+7. [四个权怎样长成连续尺度函数](07_four_tap_cascade_and_scaling_function.md)
+8. [由四抽头尺度函数得到连续小波基](08_continuous_four_tap_wavelet_basis.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第五章区分周期边界与真实接缝，给出正交变换的最佳少项逼近。第六章在有限高斯观测中分析软硬阈值和误差；连续光滑小波的构造仍是另外的问题。
+第五章区分周期边界与真实接缝，给出正交变换的最佳少项逼近。第六章在有限高斯观测中分析软硬阈值和误差；第七、八章从四抽头权构造连续尺度函数、实线正交小波基和定量逼近。这是一个固定四抽头系统的证明，不代替一般滤波器收敛与正则性理论。

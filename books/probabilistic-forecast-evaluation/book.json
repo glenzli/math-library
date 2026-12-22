@@ -49,6 +49,16 @@
       "title": "第七章　重抽一段时间，而不是把每一天都打散"
     },
     {
+      "id": "reliability-bins-and-sampling-bias",
+      "file": "08_reliability_bins_and_sampling_bias.md",
+      "title": "第八章　校准图的弯曲有多少只是取样误差"
+    },
+    {
+      "id": "isotonic-recalibration-and-pooling",
+      "file": "09_isotonic_recalibration_and_pooling.md",
+      "title": "第九章　不颠倒概率顺序，能怎样重新校准"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
