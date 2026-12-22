@@ -11,6 +11,8 @@
 3. [灰度模板怎样把明暗起伏也纳入形态学](03_nonflat_grayscale_adjunction.md)
 4. [掩膜里的亮度如何沿路径传播](04_masked_reconstruction_and_thresholds.md)
 5. [删掉一个小分量，不把大分量也削瘦](05_connected_and_area_openings.md)
+6. [用到背景的距离读出每一层腐蚀](06_graph_distance_transforms_and_erosion_layers.md)
+7. [把前景记成带半径的骨架](07_morphological_skeletons_and_ball_reconstruction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,8 +22,6 @@
 
 第四章把膨胀限制在掩膜内，说明它与图上的路径和连通分量如何对应。第五章用这个联系构造保留整块轮廓的开重建，再用面积在不同灰度层筛选分量。
 
-后续可沿以下方向继续：
+第六章由背景距离一次读出全部腐蚀层，并区分图距离与可分离的欧氏平方变换。第七章给骨架中心保留半径，证明怎样精确重建原图，并说明局部骨架、极大球覆盖和保连通细化的区别。
 
-1. 格值形态学
-2. 距离变换
-3. 骨架
+后续仍可沿格值形态学、带权路径以及保拓扑细化继续。

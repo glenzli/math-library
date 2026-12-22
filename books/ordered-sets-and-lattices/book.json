@@ -69,6 +69,16 @@
       "title": "第十一章　逼近关系与 Scott 拓扑"
     },
     {
+      "id": "frames-and-heyting-implication",
+      "file": "12_frames_and_heyting_implication.md",
+      "title": "第十二章　框架与 Heyting 蕴含"
+    },
+    {
+      "id": "frame-nuclei-and-regular-opens",
+      "file": "13_frame_nuclei_and_regular_opens.md",
+      "title": "第十三章　框架上的核与正则开集"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

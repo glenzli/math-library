@@ -559,3 +559,115 @@ $$
 纵坐标第一项是将 $\rho(0)-\rho(\phi)$ 的平方根之差有理化所得。两根号一致趋于 $1$，第二项一致趋于零，而横坐标一致趋于 $R\lambda$。所以极限为 $(R\lambda,R\sin\phi)$。两个无穷大的半径直接相减容易遮蔽极限；先写成上述差商，圆柱图的两种纬向读数就显现出来。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 当 $\varphi=0$，有 $(X,Y,Z)=(\sqrt3/2,1/2,0)$，故
+$$
+(x/R,y/R)=\left(\tfrac12\log3,0\right),\qquad k=2/\sqrt3.
+$$
+当 $\varphi=\pi/6$，有 $(X,Y,Z)=(3/4,\sqrt3/4,1/2)$。因此
+$$
+(x/R,y/R)=\left(\operatorname{arctanh}(\sqrt3/4),\,\arctan(2/3)\right),
+\qquad
+k=\frac4{\sqrt{13}}.
+$$
+由命题 8.1，两点到中央大圆的距离分别为 $R\arcsin(1/2)$、$R\arcsin(\sqrt3/4)$。因 $1/2>\sqrt3/4$，赤道上的点更远，其尺度 $2/\sqrt3$ 也更大。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 式 (8.4) 先给出 $Y=3/5$，以及 $\operatorname{sech}\xi=\sqrt{1-Y^2}=4/5$。所以
+$$
+(X,Y,Z)=\left(\frac{2\sqrt3}{5},\frac35,\frac25\right).
+$$
+原纬度 $\varphi=\arcsin(2/5)$，而原经差
+$$
+\delta=\operatorname{atan2}(Y,X)=\arctan\left(\frac3{2\sqrt3}\right)
+=\arctan(\sqrt3/2).
+$$
+经差取 $(-\pi/2,\pi/2)$，因为 $X>0$。核对时，正向横坐标用 $Y=3/5$，纵坐标用 $Z/X=1/\sqrt3$，反正切正是 $\pi/6$，恢复题给的两个读数。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 由两项独立条件，$|\cos\varphi|\le1/2$、$|\sin\delta|\le1/2$，所以 $|Y|\le1/4$，即
+$$
+1\le k/k_0\le\frac4{\sqrt{15}}.
+$$
+$\delta=0$、$\varphi=\pi/3$ 给下界；$\delta=\pi/6$、$\varphi=\pi/3$ 给上界，两点都在开半球里。不限制纬度时可在赤道取到 $|Y|=1/2$，上界为 $2/\sqrt3$，严格较大。添加纬度限制移走了对于同一经差、实际离中央大圆最远的赤道点。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 固定 $\varphi$ 时，$Z$ 不变，且 $\partial_\delta Y=\cos\varphi\cos\delta$、$\partial_\delta X=-\cos\varphi\sin\delta$。令 $\partial_\delta$ 表示原纬线朝东增加经差的切向，单位化只会乘正数，不改像方向。对 (8.2) 求导，
+$$
+\frac{\partial x}{\partial\delta}
+=\frac{k_0R\cos\varphi\cos\delta}{1-Y^2}>0,\qquad
+\frac{\partial y}{\partial\delta}
+=\frac{k_0R\sin\varphi\cos\varphi\sin\delta}{X^2+Z^2}.
+$$
+这里 $X^2+Z^2=1-Y^2$，所以有符号图面角为 $\arctan(\sin\varphi\tan\delta)$。到中央经线时 $\delta=0$，任何原纬线都在该点水平；若原纬线非赤道且 $\delta\ne0$，则有符号角不为零。赤道在整个图幅里是水平的。保角条件仍成立，但原纬切向可以相对图面横轴转动。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 用新经纬的面积元 $R^2\cos v\,du\,dv$，球面面积为
+$$
+A=R^2(u_2-u_1)\bigl(\sin(\pi/6)-\sin0\bigr)=\tfrac12R^2(u_2-u_1).
+$$
+图中是一个矩形，纵向高度为 $R(u_2-u_1)$，横向宽度为 $R\operatorname{arctanh}(1/2)=R(\log3)/2$，面积之比为 $\log3$。也可将局部面积倍率 $\sec^2 v$ 乘到球面面积元后积分：要积的是 $R^2\sec v\,du\,dv$，得到同一个面积。中央线仅在 $v=0$ 这一条线的面积倍率取 $1$；内部的倍率都大于 $1$，不能以这一条线的读数代替区域计算。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 从参数式知 $Z/\rho=(1-e^2)\tan\varphi=(b^2/a^2)\tan\varphi$，而 $Z/\rho$ 就是地心纬度的正切。因为 $a>b>0$，乘的常数严格小于 $1$。在正纬度半区由正切严格增加，便得 $0<\theta<\varphi$。本例 $\tan\varphi=1$，所以 $\tan\theta=16/25$，并非 $1$。取法线的角才是 $\pi/4$；椭球上这个法线不沿从地心出发的连线。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** $e^2=9/25$，赤道上 $W=1$，故 $N=5,\ M=5(1-9/25)=16/5$。球面纬向函数 $y=5\operatorname{arctanh}(\sin\varphi)$ 在赤道导数为 $5$。分别除以实地单位长度，得 $k_E=5/N=1$、$k_N=5/M=25/16$。两个尺度不同，因而不保角。
+
+椭球公式的导数在赤道应为 $5(1-e^2)=16/5$。此时 $k_E$ 仍为 $1$，而 $k_N=(16/5)/M=1$，所以赤道是真尺度纬线。改公式只改变了南北纬向读数，东西横坐标并未改变。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 当 $\varphi_0=\pi/6$，$W^2=1-(9/25)(1/4)=91/100$，故
+$$
+c=N(\varphi_0)\cos\varphi_0=\frac{50}{\sqrt{91}}\frac{\sqrt3}{2}
+=\frac{25\sqrt3}{\sqrt{91}}.
+$$
+赤道处尺度是 $c/N(0)=5\sqrt3/\sqrt{91}<1$。在 $\varphi=-\pi/6$ 时，$N$ 和 $\cos\varphi$ 都与 $+\pi/6$ 处相同，所以两个方向的尺度仍同为 $1$。选择的是一项公共尺度参数，而纵向尺度关于赤道对称；一次指定正纬度就自动兼顾它的对称纬度。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 按式 (9.2) 积分，先读出经差 $L$，再以 $u=\sin\varphi$ 换元：
+$$
+A=L\int_{-\varphi_0}^{\varphi_0} MN\cos\varphi\,d\varphi
+=2La^2 S(\sin\varphi_0),
+$$
+使用了 $S$ 为奇函数。图面宽为 $cL$，高为 $(a^2/c)[S(\sin\varphi_0)-S(-\sin\varphi_0)]$，相乘恰好是同一个数。$c$ 只重新分配宽与高，不改变其乘积。$e=0$ 时 $S(u)=u$，再取 $\varphi_0=\pi/6$，面积为 $2L a^2(1/2)=La^2$。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 当 $e>0$，被积函数 $(1-e^2)/(1-e^2t^2)^2$ 在 $0\le t\le1$ 上严格增加。因此对 $0<u<1$，它在 $[0,u]$ 上的平均值 $S(u)/u$ 小于在 $[u,1]$ 上的平均值，进而小于整体平均值 $S(1)$。所以 $S(u)/S(1)<u$。取 $u=\sin\varphi$，由式 (9.6) 得 $\sin\beta<\sin\varphi$，两角均在 $[0,\pi/2]$ 内，故 $\beta<\varphi$。
+
+按等积球计算全经度纬带，其面积是 $2\pi R_A^2(1/2-1/4)=\pi R_A^2/2$。除以总面积 $4\pi R_A^2$，比例为 $1/8$。这里使用的是 $\sin\beta$ 的跨度，不是原大地纬差或原大地纬度的正弦跨度。
+
+</div>

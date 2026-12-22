@@ -723,3 +723,111 @@ $0\ll1$，因为任意有向集非空。对 $a_i$ 使用整条 $b$ 链作测试�
 不要求 $\phi(\varnothing)=\varnothing$，因为这里只保存非空有向族的上确界；例如 $T$ 非空时可取恒为 $T$ 的连续映射。再取 $S=\{a,b\}$、$T=\{*\}$，定义 $f(A)=\{*\}$ 当且仅当 $\{a,b\}\subseteq A$，否则为 $\varnothing$。它由保序的有限观察规则给出，因而 Scott 连续。但 $f(\{a\})\cup f(\{b\})=\varnothing\ne f(\{a,b\})$，不是二元并同态。这里的两个单元素集合本来也不构成有向族。
 
 </div>
+
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** $U=\{o,p\}$、$V=\{o,q\}$。对 $U\Rightarrow V$，$o,q$ 的所有下方元素与 $U$ 相交至多得到 $\{o\}$；$p,t$ 的下方都含 $p$，而 $p$ 在 $U$ 却不在 $V$，故不合格。这样得到 $U\Rightarrow V=V$。交换 $p,q$ 得 $V\Rightarrow U=U$。任一点的下方都含 $o$，且 $o\in U$，所以没有点可以进入 $U\Rightarrow\varnothing$，即 $\neg U=\varnothing$；接着 $\neg\neg U=P$，因为与空集的交恒空。最后 $U\vee V=\{o,p,q\}$，还不是顶元 $P$。
+
+若直接取集合补，$P\setminus U=\{q,t\}$，它不是下闭集：包含 $t$ 就不能漏掉 $o,p$。逐点的集合判断对 $t$ 给出“本人不在 $U$”，而下闭集中的蕴含还要查它下面的点，结果不同。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 在 $M_3$ 中，能与 $a$ 相交为零的是 $0,b,c$。其中 $b,c$ 不可比，唯一同时盖住它们的元素是 $1$，而 $a\wedge1=a$。所以没有合格最大元，$a\Rightarrow0$ 不存在。就分配律而言，$b\vee c=1$，故 $a\wedge(b\vee c)=a$，而 $(a\wedge b)\vee(a\wedge c)=0$。
+
+在任意完备链中，$x\wedge a=\min(x,a)$。若 $a\le b$，每个 $x$ 都合格，最大为 $1$。若 $a>b$，当 $x\le b$ 时最小值至多为 $b$；当 $x>b$ 时，$x,a$ 都大于 $b$，它们的最小值仍大于 $b$。故合格元恰是所有不超过 $b$ 的元素，最大为 $b$。根据命题 12.2，这也验证了每条完备链都是框架。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 由 (12.5)，$(0,2)\Rightarrow(1,3)=\mathbb R\setminus\overline{(0,1]}=(-\infty,0)\cup(1,+\infty)$。取右侧为 $\varnothing$ 得 $\neg(0,2)=(-\infty,0)\cup(2,+\infty)$。记 $W=(0,1)\cup(1,2)$，则 $\overline W=[0,2]$，所以 $\neg W$ 也是 $(-\infty,0)\cup(2,+\infty)$。它的闭包是 $(-\infty,0]\cup[2,+\infty)$，再取补得 $\neg\neg W=(0,2)$，中间缺少的点 $1$ 被补进来。
+
+集合交 $\bigcap_{n\ge1}(-1/n,1/n)=\{0\}$：非零点 $x$ 取充分大的 $n$ 使 $1/n\le|x|$ 即被排除，而 $0$ 在每个开区间里。只在开集里取下界时，$\{0\}$ 的内部是空集，故开集格的下确界是 $\varnothing$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 令 $x=(a\Rightarrow b)\wedge(b\Rightarrow c)$。由 $x\le a\Rightarrow b$ 得 $x\wedge a\le b$；又因为 $x\wedge a\le x\le b\Rightarrow c$，所以
+$$
+x\wedge a\le b\wedge(b\Rightarrow c)\le c.
+$$
+再用伴随得 $x\le a\Rightarrow c$。在两元格取 $a=c=0,b=1$，左边为 $1\wedge0=0$，右边为 $1$，严格不等。
+
+在三点偏序上，$U\vee V=A$，所以 $A\Rightarrow(U\vee V)=A\Rightarrow A=P$。算 $A\Rightarrow U$ 时，$p$ 的下方与 $A$ 相交仅得 $p$，而 $q,t$ 的下方均含不合格点 $q$，故结果为 $U$。交换得到 $A\Rightarrow V=V$。两者的并为 $A$，不含顶点 $t$，比左边小。这说明第一式 (12.3) 中的交不能换成并。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 框架同态保序，因为 $u\le v$ 时 $u\vee v=v$，取像给 $h(u)\vee h(v)=h(v)$。把 $(a\Rightarrow b)\wedge a\le b$ 用 $h$ 保序、保交搬到 $M$，得到 $h(a\Rightarrow b)\wedge h(a)\le h(b)$。由 $M$ 中的伴随，$h(a\Rightarrow b)\le h(a)\Rightarrow h(b)$。
+
+从单点空间取连续映射 $f:\{*\}\to\mathbb R$，规定 $f(*)=0$。令 $U=\mathbb R\setminus\{0\}$、$V=\varnothing$。$U$ 稠密，所以 $U\Rightarrow V=\neg U=\varnothing$，其逆像为空；但 $f^{-1}(U)=f^{-1}(V)=\varnothing$，故 $f^{-1}(U)\Rightarrow f^{-1}(V)=\{*\}$。这给出严格不等。
+
+若 $f$ 还开，对任意 $C\subseteq Y$，$f^{-1}(\operatorname{int}C)$ 是包含在 $f^{-1}(C)$ 中的开集，因而包含于 $\operatorname{int}(f^{-1}(C))$。反过来，若 $x$ 有开邻域 $N\subseteq f^{-1}(C)$，则 $f(N)$ 是含 $f(x)$ 的开集且包含于 $C$，故 $f(x)\in\operatorname{int}C$。所以逆像与取内部交换。又逆像保持集合补和并，把这两点用到 (12.5) 的集合 $(Y\setminus U)\cup V$，就得相等。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 链上取并就是取较大者。练习 12.2 已给出蕴含公式，特别地 $x>0$ 时 $\neg x=0$，而 $\neg0=1$。于是三种规则的表为
+$$
+\begin{array}{c|cccc|c}
+x&0&a&b&1&\text{不动点框架的底}\\\hline
+b\vee x&b&b&b&1&b\\
+b\Rightarrow x&0&a&1&1&0\\
+\neg\neg x&0&1&1&1&0 .
+\end{array}
+$$
+不动点依次是 $\{b,1\}$、$\{0,a,1\}$、$\{0,1\}$。第一种把 $\{0,a,b\}$ 识别为 $b$；第二种把 $\{b,1\}$ 识别为 $1$；第三种把所有非零元素 $\{a,b,1\}$ 识别为 $1$。各行未提到的元素仍与别的等值类区分开。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 若 $m$ 极小，则 $\downarrow m=\{m\}$，故 $m\in\neg U$ 当且仅当 $m\notin U$。若 $M_p$ 含有一个 $m\notin U$，则 $m\in\downarrow p\cap\neg U$，由 (12.4) 得 $p\notin\neg\neg U$。反过来若 $p\notin\neg\neg U$，则有 $y\le p$ 且 $y\in\neg U$。在有限非空的 $\downarrow y$ 中可取极小元 $m$；它也是 $P$ 的极小元，因为任何更小的点仍在 $\downarrow y$。$\neg U$ 下闭，故 $m\in\neg U$，所以 $m\notin U$，而 $m\in M_p$。这证明了所求公式。
+
+对 $D\subseteq\operatorname{Min}(P)$，令 $W_D=\{p:M_p\subseteq D\}$。从 $y\le p$ 得 $M_y\subseteq M_p$，故 $W_D$ 下闭；又 $M_m=\{m\}$ 对每个极小元成立，故 $W_D\cap\operatorname{Min}(P)=D$。由刚证的公式，$\neg\neg W_D=W_D$。任一不动点 $U$ 满足 $U=W_{\,U\cap\operatorname{Min}(P)}$。这两个互逆的对应都保序，故是框架同构。同样的公式在 $P=\varnothing$ 时给出两个一元框架之间的同构。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 对一族核 $(j_\lambda)$，写 $k(a)=\bigwedge_\lambda j_\lambda(a)$。单调与扩张从逐项不等式得到。对每个 $\lambda$，
+$$
+k(k(a))\le j_\lambda(k(a))
+\le j_\lambda(j_\lambda(a))=j_\lambda(a).
+$$
+故 $k(k(a))\le k(a)$，反向来自扩张，得幂等。保持二元交是因为 $k(a\wedge b)=\bigwedge_\lambda(j_\lambda(a)\wedge j_\lambda(b))$，而右侧与 $k(a)\wedge k(b)$ 同为两批元素合在一起的最大下界。空族给常值 $1$，它同样是核。因此逐点下确界确实留在核之中。
+
+对三元链，按 $0,c,1$ 排值，令 $p(x)=c\vee x$、$q(x)=c\Rightarrow x$，则 $p=(c,c,1)$、$q=(0,1,1)$。因此 $p\circ q=(c,1,1)$，$q\circ p=(1,1,1)$。前者在 $0$ 处先给 $c$，再用一次给 $1$，不幂等；后者是常值 $1$ 的核。即使两规则分别稳定，交替一次也不保证稳定。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 写 $q(U)=U\cap Y$。按子空间拓扑定义，$q$ 取值于 $\Omega(Y)$，而每个相对开集都有这样的原像，故满射。交上 $Y$ 保持集合并和有限交；源与目标的空交分别为 $X,Y$，且 $X\cap Y=Y$，所以确为框架同态。
+
+给定 $W\in\Omega(Y)$，$U\cap Y\subseteq W$ 等价于 $U\subseteq(X\setminus Y)\cup W$。右边的最大开集是 $r(W)=\operatorname{int}_X((X\setminus Y)\cup W)$，这正是右伴随。因而
+$$
+r(q(U))=\operatorname{int}_X((X\setminus Y)\cup (U\cap Y))
+=\operatorname{int}_X((X\setminus Y)\cup U).
+$$
+若 $Y$ 开，由 (12.5) 这是 $Y\Rightarrow U$。若 $Y$ 闭，$X\setminus Y$ 与 $U$ 都开，二者的并不必再取内部，直接是 $(X\setminus Y)\cup U$。两条公式在 $Y=\varnothing$ 或 $Y=X$ 时也成立。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 两个区间的闭包分别为 $[-2,0]$、$[0,2]$，取内部返回原区间，故都正则。它们的交为空，已经是正则开集；原来的并漏掉 $0$，其闭包是 $[-2,2]$，故在正则开集框架中 $U\vee V=(-2,2)$。$U$ 的补是在开集格取伪补，得到 $(-\infty,-2)\cup(0,+\infty)$。它与 $U$ 的集合并为 $\mathbb R\setminus\{-2,0\}$，先闭包再取内部得到 $\mathbb R$，这才是正则框架的并，也就是顶元。
+
+每个 $(-1/n,1/n)$ 正则。按 (13.1)，下确界在原开集格求，是这些区间集合交 $\{0\}$ 的内部，即 $\varnothing$。取交时没有另加一次 $U\mapsto\operatorname{int}\overline U$；但原开集格里的无穷交本身就不是简单的集合交。对于并，原开集格直接取并集，但进到正则框架就要再做补全。
+
+</div>

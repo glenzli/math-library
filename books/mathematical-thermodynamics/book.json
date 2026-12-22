@@ -34,6 +34,16 @@
       "title": "第四章　改变控制变量：自由能、焓与热容差"
     },
     {
+      "id": "thermal-equilibrium-and-entropy-production",
+      "file": "05_thermal_equilibrium_and_entropy_production.md",
+      "title": "第五章　两个物体接触后，平衡温度由什么决定"
+    },
+    {
+      "id": "phase-coexistence-and-convex-envelope",
+      "file": "06_phase_coexistence_and_convex_envelope.md",
+      "title": "第六章　两相共存时，为什么压强不随平均体积改变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

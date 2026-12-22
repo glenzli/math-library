@@ -14,6 +14,8 @@
 
 6. [Tissot 变形椭圆：怎样同时读出尺度、面积和角度](06_tissot_indicatrix_and_distortion.md)
 7. [两条标准纬线：保角圆锥与正积圆锥](07_conformal_and_equal_area_conic_projections.md)
+8. [把保角带转到子午线：球面横轴 Mercator](08_transverse_mercator_on_the_sphere.md)
+9. [从球面到椭球：重算保角与正积圆柱图](09_ellipsoid_metric_and_cylindrical_projections.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第六章用变形椭圆比较任意两个局部方向；第七章把同一套尺度计算用到 Lambert 与 Albers 双标准纬线圆锥图，并接回两种圆柱图。后续可以讨论横轴投影与椭球上的局部尺度。
+第六章用变形椭圆比较任意两个局部方向；第七章把同一套尺度计算用到 Lambert 与 Albers 双标准纬线圆锥图，并接回两种圆柱图。第八章将球面的保角带移到子午线，第九章计算椭球线元，比较椭球上的保角与正积圆柱图及等积球。后续可继续研究椭球的横轴投影与局部误差。

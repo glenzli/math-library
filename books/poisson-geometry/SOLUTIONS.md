@@ -324,3 +324,153 @@ $$
 截面由 $(s,t)$ 参数化，故在 $s\ne0,-1$ 时秩二，在 $s=0$ 时秩零。对于 $s\ne0$，环境的辛形式是 $dq\wedge dp+s^{-1}ds\wedge dt$，且 $q=s,p=t$ 的截面拉回为 $(1+s^{-1})ds\wedge dt$，它在 $s\ne-1$ 时非退化，倒数系数为 $s/(1+s)$。在 $s=0$ 时环境 Poisson 秩已降到二，不存在这一四维邻域上的逆辛形式；但约束矩阵仍可逆，Dirac 括号在该点光滑且为零。这正说明公式不需要环境处处辛。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** $\rho(dx)=x\partial_y$、$\rho(dy)=-x\partial_x$，而 $[dx,dy]_\pi=dx$。用两边的乘积法则得
+$$
+[f\,dx,g\,dy]_\pi
+=(fg+xg f_x)\,dx+xf g_y\,dy .
+$$
+故取锚得到 $-x^2 f g_y\,\partial_x+(xfg+x^2g f_x)\,\partial_y$。另一方面，
+$$
+[fx\partial_y,-gx\partial_x]
+=fx\,\partial_y(-gx)\partial_x-(-gx)\partial_x(fx)\partial_y
+=-x^2 f g_y\,\partial_x+(xfg+x^2g f_x)\partial_y.
+$$
+注意后一项也对 $fx$ 里的坐标 $x$ 求导，否则会漏掉 $xfg\,\partial_y$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 锚依次送 $dx,dy,dz$ 到 $\partial_y,-\partial_x,0$，故其核为 $dz$ 张成的线丛。$[dx,dz]_\pi=d\{x,z\}=0$，式 (6.3) 给
+$$
+[dx,f\,dz]_\pi=(\partial_y f)dz.
+$$
+而 $[a\,dz,b\,dz]_\pi=0$，因为基元括号与两个锚导数项都为零。所以核截面彼此作括号为零，与每个稳定 Lie 代数交换一致。但例如 $f=y$ 时 $[dx,y\,dz]_\pi=dz\ne0$，因此一般的核截面不是全体截面 Lie 代数的中心元素。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 在原点锚为零，余切纤维全是稳定 Lie 代数。由式 (6.4) 与第一章坐标括号，
+$$
+[dx_1,dx_2]_0=dx_3,\quad
+[dx_2,dx_3]_0=dx_1,\quad
+[dx_3,dx_1]_0=dx_2;
+$$
+这是实三维叉积 Lie 代数，与 $\mathfrak{so}(3)$ 同构，特别不交换。在 $(r,0,0)$，锚是先将余向量按欧氏内积识别为向量再与 $(r,0,0)$ 左叉乘。核正是位置向量的方向，故由 $dx_1$ 张成、一维且交换。
+
+$C$ 是 Casimir，故 $\rho(dC)=0$、$[dC,dx_i]_\pi=d\{C,x_i\}=0$。任一截面按 $dx_i$ 展开，式 (6.3) 既没有系数导数项也没有基括号项，于是 $dC$ 与所有截面的括号为零。这只断言一个特殊截面在中心，且它在原点的值为零；不限制原点的一般余向量，不能据此得到原点的稳定 Lie 代数交换。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 锚的三个值是
+$$
+\rho(dx)=\partial_y-x\partial_z,\quad
+\rho(dy)=-\partial_x,\quad
+\rho(dz)=x\partial_x.
+$$
+式 (6.2) 的逐项计算本身不需要 Jacobi，所以这里仍有 $[dx,dy]_\pi=d1=0$，从而其锚为零。然而
+$$
+[\partial_y-x\partial_z,-\partial_x]=-\partial_z,
+$$
+所以锚不相容。
+
+再用同一运算的 Leibniz 公式（其推导也不需要 Jacobi）：$[dy,z\,dz]_\pi=0$，因为 $[dy,dz]_\pi=d0=0$ 且 $\rho(dy)z=0$。又
+$$
+[z\,dz,dx]_\pi=z\,dx+x\,dz
+$$
+，因为 $[dz,dx]_\pi=dx$、$\rho(dx)z=-x$。于是
+$$
+J_\pi(dx,dy,z\,dz)
+=[dy,z\,dx+x\,dz]_\pi=-dz.
+$$
+这里第一和第三项为零；在中间项里只有 $\rho(dy)x=-1$ 留下。故一形式运算的 Jacobi 确实失败，不只是锚检验失败。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 对常向量 $\xi,\eta\in\mathfrak g$，把其对应的常一形式写成 $d\ell_\xi,d\ell_\eta$。第三章的线性括号与式 (6.2) 给
+$$
+[d\ell_\xi,d\ell_\eta]_\pi=d\ell_{[\xi,\eta]_{\mathfrak g}}.
+$$
+在常基上展开 $a,b$，用式 (6.3) 与反对称性，得到
+$$
+[a,b]_\pi(\mu)
+=[a(\mu),b(\mu)]_{\mathfrak g}+
+(db)_\mu\bigl(\rho(a)(\mu)\bigr)
+-(da)_\mu\bigl(\rho(b)(\mu)\bigr).
+$$
+这里 $da,db$ 是从 $\mathfrak g^*$ 到 $\mathfrak g$ 的映射的通常微分；两份导数分别来自作用在第二、第一截面系数上的锚。
+
+用全部线性坐标函数 $\ell_\eta$ 测试锚的值，得到 $\rho(d\ell_\xi)(\mu)\ell_\eta=\mu([\xi,\eta]_{\mathfrak g})$。这些微分张成 $T_\mu^*(\mathfrak g^*)$，所以稳定 Lie 代数是
+$$
+\{\xi\in\mathfrak g:\mu([\xi,\eta]_{\mathfrak g})=0
+\text{ 对所有 }\eta\in\mathfrak g\}.
+$$
+对其中两个元素，在公式里两份锚值为零，纤维括号就是 $\mathfrak g$ 的原括号限制到这个子空间。其闭合也由命题 6.3 保证。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 超曲面每点的余法空间由单个非零 $\alpha$ 张成。因 $\alpha(\rho\alpha)=\pi(\alpha,\alpha)=0$，$\rho\alpha$ 落在 $\ker\alpha=T_cC$ 中，所以超曲面余等向。对标准辛平面与 $C=\{q=0\}$，$N^*C$ 由 $dq$ 张成，$\rho(dq)=\partial_p$，故特征分布恰为整条直线的切空间。把整条直线投到一点的映射符合满浸没与连通纤维条件；约化函数只有常数，括号全为零。
+
+尽管如此，$q$ 在 $I_C$ 中，而 $\{q,p\}=1$ 不在 $I_C$ 中。故 $I_C$ 不是整个 Poisson 代数的 Poisson 理想，不能对任意环境函数一律保括号地取商。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 约束函数 $\phi=p_2-a(q_1)$ 的 Hamilton 向量场为
+$$
+X_\phi=-\partial_{q_2}-a'(q_1)\partial_{p_1}.
+$$
+它沿 $C$ 相切且处处非零，张成特征方向。用 $(q_1,p_1,q_2)$ 作 $C$ 的全局坐标，映射 $(q_1,p_1,q_2)\mapsto(q_1,P)$ 在 $p_1$ 方向有 $\partial P/\partial p_1=1$，故为浸没，也可通过取 $q_2=0$ 看出它满射。每根纤维上 $q_1$ 固定、$q_2$ 自由且 $p_1=P+a'(q_1)q_2$，是一条直线。$X_\phi$ 杀死 $q_1,P$，且非零，故张成此映射的核。
+
+把辛形式拉到 $C$，有
+$$
+\omega_C=dq_1\wedge dp_1+dq_2\wedge a'(q_1)dq_1
+=dq_1\wedge dP.
+$$
+最后一步中 $dP=dp_1-a'(q_1)dq_2-a''(q_1)q_2dq_1$，沿 $dq_1$ 的项不会贡献外积。由定理 7.5，约化辛形式为 $dq_1\wedge dP$，按本文符号得到 $\{q_1,P\}=1$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 独立的约束微分在 $C$ 上张成余法空间，所以只需检查每个 $\rho(d\phi_i)$ 被所有 $d\phi_j$ 消去；其测试值就是 $d\phi_j(\rho(d\phi_i))=\{\phi_i,\phi_j\}$。这给充要条件。
+
+在题设的 $\mathbb R^6$ 中，约束面恰为 $p_1=p_2=0$。且 $\{\phi_1,\phi_2\}=-p_1$，沿约束面为零，故余等向，虽然这两个函数在环境里不处处交换。沿 $C$，
+$$
+X_{\phi_1}=-\partial_{q_1},\qquad
+X_{\phi_2}=-\partial_{q_2}-q_1\partial_{q_1},
+$$
+其中完整的 $X_{\phi_2}$ 另有在 $C$ 上消失的 $p_1\partial_{p_1}$ 项。它们张成 $\partial_{q_1},\partial_{q_2}$ 的平面。同一对 $(q_3,p_3)$ 的点构成一个连通的二维纤维，故投到 $(q_3,p_3)$ 给出光滑约化。$dp_1,dp_2$ 的拉回均为零，所以约化辛形式为 $dq_3\wedge dp_3$，括号为 $\{q_3,p_3\}=1$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** $\rho(dy)=-x\partial_x$，它沿 $y=0$ 相切，所以 $C$ 余等向。基本函数 $f(x,z)$ 恰满足 $x\,\partial_x f=0$。在 $x\ne0$ 时这给 $\partial_x f=0$，光滑性使导数在 $x=0$ 也为零；因此在每个固定 $z$ 的整条 $x$ 直线上常值，故 $f=F(z)$。反过来任何此类函数均基本。可直接用 $F(z)$ 作环境延拓，因 $z$ 为 Casimir，两两括号全为零。
+
+$\mathcal D$ 在 $x\ne0$ 时秩为一、在 $x=0$ 时秩为零；浸没映射的微分的核在每点附近都有恒定维数，所以不可能有一个浸没映射的核正好是 $\mathcal D$。此处式 (7.2) 给出的代数仍存在；代数同构于零括号的 $C^\infty(\mathbb R_z)$，并不等于特征叶的空间就是这条光滑直线。投到 $z$ 会把正半轴、负半轴和原点这三张不同特征叶合到同一纤维里。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** $N^*C$ 由 $dq_2,dp_2$ 张成，锚将它们送到 $\partial_{p_2},-\partial_{q_2}$，不落在 $TC$。故 $C$ 不是余等向。也可直接看到 $q_2,p_2\in I_C$，却有 $\{q_2,p_2\}=1\notin I_C$，所以 $I_C$ 连对自身都不闭合，不能用式 (7.2) 的商来计算。
+
+这两个约束的括号矩阵为 $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，可逆，符合第五章的第二类约束。此时环境辛形式的拉回是 $dq_1\wedge dp_1$，在 $C$ 上已经非退化；第五章的诱导结构因此给 $\{q_1,p_1\}_C=1$。等价地，$q_1,p_1$ 与两个约束都作零括号，所以 Dirac 修正式在这对函数上不改答。余等向约化是对原括号的基本函数取商、消去切于约束面的特征方向；本例则是先把偏离约束面的速度修正成切向速度，再在约束面上读取括号，没有要消去的非零特征切向方向。
+
+</div>

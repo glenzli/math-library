@@ -39,6 +39,16 @@
       "title": "第五章　怎样发现和检验一个不变量"
     },
     {
+      "id": "definitions-fibers-and-implication-maps",
+      "file": "06_definitions_fibers_and_implication_maps.md",
+      "title": "第六章　从定义到概念图：纤维、单射和逆"
+    },
+    {
+      "id": "from-finite-differences-to-proof",
+      "file": "07_from_finite_differences_to_proof.md",
+      "title": "第七章　从有限差分到可以核查的证明"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

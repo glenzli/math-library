@@ -44,6 +44,16 @@
       "title": "第六章　状态跨度与交替结图的最少交叉数"
     },
     {
+      "id": "seifert-form-and-cut-exterior",
+      "file": "07_seifert_form_and_cut_exterior.md",
+      "title": "第七章　Seifert 形式与截开后的结外部"
+    },
+    {
+      "id": "infinite-cyclic-cover-and-alexander-polynomial",
+      "file": "08_infinite_cyclic_cover_and_alexander_polynomial.md",
+      "title": "第八章　无限循环覆盖与 Alexander 多项式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

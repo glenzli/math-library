@@ -39,6 +39,16 @@
       "title": "第五章　Dirac 括号与约束子流形"
     },
     {
+      "id": "cotangent-lie-algebroid-and-isotropy",
+      "file": "06_cotangent_lie_algebroid_and_isotropy.md",
+      "title": "第六章　余切 Lie 代数丛与零速度方向"
+    },
+    {
+      "id": "coisotropic-reduction-and-basic-functions",
+      "file": "07_coisotropic_reduction_and_basic_functions.md",
+      "title": "第七章　余等向子流形、基本函数与约化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

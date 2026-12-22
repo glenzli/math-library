@@ -426,3 +426,119 @@ $$
 对题给函数，若 $0<\lambda<1$，则 $d_f(\lambda)=\lambda^{-p}-1$，当 $\lambda\ge1$ 时则为零。于是 $f^*(t)=(1+t)^{-1/p}$，$g(t)=(t/(1+t))^{1/p}$。它有界且在小刻度趋于零，但在大刻度趋于 $1$，因此 $f\in L^{p,\infty}$ 却不能以所要求的范数由交空间逼近。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 取 $a=1,p=2,b=4,A=1,B=2$。两个分子是 $2\lambda^{-1}$ 和 $4^4\lambda^2$，令其相等得 $\lambda^3=2^{-7}$，即 $\lambda=2^{-7/3}$。指数式 $1/2=(1-\theta)+\theta/4$ 给出 $\theta=2/3$。代入（6.3），两个积分因子相加是 $2/(2-1)+2/(4-2)=3$，故
+$$
+\|Tf\|_2\le 2^{5/3}\sqrt3\,\|f\|_2.
+$$
+在（6.5）直接代入 $\lambda$ 也得同一结果：两个分子都为 $2^{10/3}$，合并积分因子后再开平方。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 单点上 $\|f\|_{L^r}=|f|$ 对所有 $r$ 成立。若 $f\ne0$，则
+$$
+d_{Tf}(t)=\min\{1, (|f|/t)^s\},\qquad t>0;
+$$
+$f=0$ 时则恒为零。所以弱型 $(s,s)$ 常数为 $1$。但 $\int_0^1 |Tf|^s=|f|^s\int_0^1 y^{-1}dy=\infty$，不能有强型。若 $b>s$，在 $t\ge|f|$ 上 $t\,d_{Tf}(t)^{1/b}=|f|^{s/b} t^{1-s/b}$，随 $t\to\infty$ 发散，因而也没有弱型 $(b,b)$。这说明缺少第二端点时，不能在第一个弱端点直接取得强型结论。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 计算 $(0,x)\cap(a,b)$ 的长度，得到
+$$
+Hf(x)=\begin{cases}
+0,&0<x\le a,\\
+1-a/x,&a<x<b,\\
+(b-a)/x,&x\ge b.
+\end{cases}
+$$
+它在 $x=b$ 的值最大，是 $(b-a)/b$。当 $0<t<(b-a)/b$，大于 $t$ 恰要求 $a/(1-t)<x<(b-a)/t$（端点不影响测度），故
+$$
+d_{Hf}(t)=\frac{b-a}{t}-\frac{a}{1-t}.
+$$
+$t\ge(b-a)/b$ 时高度分布为零。因此 $t\,d_{Hf}(t)=b-a-at/(1-t)$ 在正值区小于 $b-a$，但当 $t\downarrow0$ 时趋于 $b-a=\|f\|_1$。弱型常数至少是 $1$，而第 6.4 节已证 $1$ 可取。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 取输入截断高度 $\lambda t=(\eta/B)t$，使 $T f_{\le t}$ 的上界恰为 $\eta t$。如果 $Tf>t$，则 $T f_{>t}>(1-\eta)t$。因此对（6.4）第一项，应以 $(A/(1-\eta))^a$ 取代 $(2A)^a$。同样换序给出
+$$
+\|Tf\|_p^p\le
+\frac{p}{p-a} A^a B^{p-a}
+(1-\eta)^{-a}\eta^{-(p-a)}\|f\|_p^p .
+$$
+与 $\eta$ 有关因子的对数导数为 $a/(1-\eta)-(p-a)/\eta$，在 $\eta=(p-a)/p$ 由负转正，且两端原因子均发散，所以此点给最小值。最小的因子是 $(p/a)^a[p/(p-a)]^{p-a}$。当 $p=2a$ 时最佳分配是 $\eta=1/2$；其他指数未必适合平分输出阈值。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 有 $\|f_R\|_2^2=\log R$。在 $x\le1$ 没有输入；在 $1<x<R$ 有 $Hf_R(x)=2(\sqrt x-1)/x$；在 $x\ge R$ 有 $Hf_R(x)=2(\sqrt R-1)/x$。于是
+$$
+\begin{aligned}
+\int_1^R (Hf_R)^2\,dx
+ &=4\bigl(\log R-3+4R^{-1/2}-R^{-1}\bigr),\\
+\int_R^\infty (Hf_R)^2\,dx
+ &=4\bigl(1-2R^{-1/2}+R^{-1}\bigr).
+\end{aligned}
+$$
+相加得 $4(\log R-2+2R^{-1/2})$。除以 $\|f_R\|_2^2$ 再开平方，极限为 $2$，等于（6.7）在 $p=2$ 的上界。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 当 $z=iy$，$\sin\pi z=\mathrm i\sinh(\pi y)$；当 $z=1+iy$，$\sin\pi z=-\mathrm i\sinh(\pi y)$。二者的实部均为零，故 $|F|=1$。而在 $z=1/2$，$|F(z)|=e>1$。更一般地，在 $z=1/2+iy$ 上 $\sin\pi z=\cosh(\pi y)$，所以 $|F|=\exp(\cosh(\pi y))$ 无界。函数解析且连续，失效的正是闭条带中的有界性，无法像引理 7.1 那样把有限矩形的两条水平边压到模不超过 $1$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 由三角不等式，$\|Tf\|_{\ell^\infty}\le(|f_0|+|f_1|)/2=\|f\|_{L^1}$。由复数的平行四边形恒等式，
+$$
+\|Tf\|_{\ell^2}^2
+=\frac{|f_0+f_1|^2+|f_0-f_1|^2}{4}
+=\frac{|f_0|^2+|f_1|^2}{2}=\|f\|_{L^2}^2 .
+$$
+两端常数均为 $1$，取 $\theta=1/2$ 得 $1/p_\theta=3/4$、$1/q_\theta=1/4$，所以所求界成立。取 $f=(1,0)$，输入范数为 $(1/2)^{3/4}$，输出是 $(1/2,1/2)$，$\ell^4$ 范数也为 $2^{-3/4}$，确实取等。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 输出范数恒为 $3|I_f|$。由 Hölder 不等式，$L^1$ 端点的上界为 $3\|2x\|_\infty=6$；取 $f_\varepsilon=\varepsilon^{-1}\mathbf1_{(1-\varepsilon,1)}$，其 $L^1$ 范数为 $1$，而 $I_{f_\varepsilon}=2-\varepsilon$，故上界不可降低。$L^\infty$ 端点为 $3\|2x\|_1=3$，取 $f=1$ 达到。以 $\theta=1/2$ 插值得 $L^2\to\ell^1$ 的范数至多 $\sqrt{6\cdot3}=3\sqrt2$。直接用 Cauchy–Schwarz，则有
+$$
+\|T\|_{L^2\to\ell^1}
+=3\left(\int_0^1(2x)^2\,dx\right)^{1/2}
+=2\sqrt3 .
+$$
+取 $f$ 与 $2x$ 成正比即可取等，故直接计算的上界准确且比 $3\sqrt2$ 小。几何插值给得出普遍界，却没有承诺端点之间的范数曲线恰好是一条直线。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 记 $\mu$ 为圆周上的归一化测度，则 $k\ge0,\int k\,d\mu=1$。由平移保持 $\mu$，Tonelli 给出
+$$
+\int_{\mathbb T}|Tf(x)|\,d\mu(x)
+\le\int_{\mathbb T}k(y)\int_{\mathbb T}|f(x-y)|\,d\mu(x)\,d\mu(y)=\|f\|_1.
+$$
+逐点用 $|f|\le\|f\|_\infty$ 得另一端 $\|Tf\|_\infty\le\|f\|_\infty$。定理 7.2 对每个 $1<p<\infty$ 给出 $\|T\|_{L^p\to L^p}\le1$；核有界且圆周测度有限，近似在 $L^p$ 收敛也在 $L^1$ 收敛，卷积输出由 $\|k\|_\infty$ 控制而一致收敛，故延拓与题中算式一致。取常数 $f=1$ 时 $Tf=1$，两范数同为 $1$，所以上界达到。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 对有限支撑系数，由三角不等式有 $\|Sa\|_{L^\infty}\le\sum_k|a_k|=\|a\|_{\ell^1}$。指数函数正交使 $\|Sa\|_2^2=\sum_k|a_k|^2$。对 $(p_0,q_0)=(1,\infty)$、$(p_1,q_1)=(2,2)$ 使用定理 7.2，得 $\|Sa\|_{p'}\le\|a\|_{\ell^p}$。给定 $a\in\ell^p$，将它截断到有限指标集，截断在 $\ell^p$ 收敛，故输出在 $L^{p'}$ 中是 Cauchy 列，极限定义了延拓，且与穷尽指标的次序无关。$p=1$ 时绝对可和使指数级数一致收敛；对 $1<p\le2$，这里的方法本身只给范数收敛，不能把它直接改成整个截断列处处收敛的断言。
+
+</div>

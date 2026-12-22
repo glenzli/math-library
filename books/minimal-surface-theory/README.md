@@ -14,10 +14,13 @@
 6. [共形参数与 Weierstrass 表示](06_conformal_harmonic_and_weierstrass.md)
 7. [Gauss 映射与共轭曲面](07_gauss_map_and_associate_surfaces.md)
 
+8. [法向二阶变分、Jacobi 算子与悬链面的指标](08_normal_second_variation_and_catenoid_index.md)
+9. [亚纯曲面端、完备性与总曲率](09_meromorphic_ends_and_total_curvature.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-下一步可比较一般极小浸入的二阶变分与 Jacobi 算子，再研究完备性、有限总曲率与曲面端的关系。
+第八章建立一般极小浸入的二阶变分与 Jacobi 算子，并算出悬链面的指标；第九章在穿孔紧化上联系完备性、亚纯端的极阶和总曲率。下一步可研究端的几何渐近、嵌入性与紧化存在。

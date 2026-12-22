@@ -39,6 +39,16 @@
       "title": "第五章　删掉一个小分量，不把大分量也削瘦"
     },
     {
+      "id": "graph-distance-transforms-and-erosion-layers",
+      "file": "06_graph_distance_transforms_and_erosion_layers.md",
+      "title": "第六章　用到背景的距离读出每一层腐蚀"
+    },
+    {
+      "id": "morphological-skeletons-and-ball-reconstruction",
+      "file": "07_morphological_skeletons_and_ball_reconstruction.md",
+      "title": "第七章　把前景记成带半径的骨架"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

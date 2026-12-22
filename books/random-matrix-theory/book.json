@@ -29,6 +29,16 @@
       "title": "第三章　一个秩一扰动能把谱边推多远"
     },
     {
+      "id": "sample-covariance-bipartite-moments",
+      "file": "04_sample_covariance_bipartite_moments.md",
+      "title": "第四章　样本协方差的谱矩：在行和列之间来回走"
+    },
+    {
+      "id": "marchenko-pastur-law-and-zero-atom",
+      "file": "05_marchenko_pastur_law_and_zero_atom.md",
+      "title": "第五章　Marchenko–Pastur 律：连续谱旁为什么还留着零点的质量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

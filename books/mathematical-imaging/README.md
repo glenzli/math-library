@@ -9,6 +9,8 @@
 1. [离散图像的扩散和平滑](01_mathematical_imaging_foundations.md)
 2. [一排像素的哪些变化会被卷积抹掉](02_finite_convolution_and_fourier_modes.md)
 3. [反卷积里，为什么不把每个读数拟合到底](03_deconvolution_and_tikhonov_regularization.md)
+4. [总变差去噪：哪几块像素会真正变得一样](04_discrete_total_variation_and_flux_certificates.md)
+5. [一维总变差：把累计读数穿进一根细绳](05_weighted_taut_string_and_levels.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -16,4 +18,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第二章把已知模糊当作正向成像算子，区分不可辨认的分量与容易放大误差的分量。第三章讨论两种二次正则化；后续可进一步研究总变差与其他变分图像模型。
+第二章把已知模糊当作正向成像算子，区分不可辨认的分量与容易放大误差的分量。第三章讨论两种二次正则化。第四章改用离散总变差并给出边流证书；第五章用带权累计折线与管道约束求一维去噪解。

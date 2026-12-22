@@ -10,6 +10,8 @@
 2. [状态微分与相容关系](02_exactness_and_maxwell_relations.md)
 3. [理想气体的熵与可逆路径](03_ideal_gas_entropy_and_reversible_paths.md)
 4. [改变控制变量：自由能、焓与热容差](04_thermodynamic_potentials_and_stability.md)
+5. [两个物体接触后，平衡温度由什么决定](05_thermal_equilibrium_and_entropy_production.md)
+6. [两相共存时，为什么压强不随平均体积改变](06_phase_coexistence_and_convex_envelope.md)
 
 [习题解答](SOLUTIONS.md)
 

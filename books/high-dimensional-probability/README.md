@@ -11,6 +11,8 @@
 3. [有限点云投影到几维后还能保住距离](03_high_dimensional_random_projection.md)
 4. [从次高斯独立和到平方的 Bernstein 界](04_subgaussian_sums_and_bernstein_bounds.md)
 5. [球面网与样本协方差的集中](05_sphere_nets_and_covariance_concentration.md)
+6. [换掉一条记录，统计量会改多少](06_product_bounded_differences.md)
+7. [高斯输入下，按距离变化的统计量如何集中](07_gaussian_lipschitz_concentration.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一步可比较球面网和更细的几何复杂度控制，并研究高斯输入下 Lipschitz 函数的集中。
+第六章通过有界差与独立替换，把独立样本的尾界扩展到非线性统计量。第七章用高斯平均证明 Lipschitz 集中，并区分全局 Lipschitz 尺度和平均梯度的方差界。接下来可比较球面网与高斯宽度等更细的几何复杂度。

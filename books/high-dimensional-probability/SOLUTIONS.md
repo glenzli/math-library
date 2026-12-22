@@ -415,3 +415,84 @@ $$
 对 $r$ 维向量 $Z$ 使用式（5.3），便得到题给上界。球面网用于估计 $Z$ 的协方差误差，所以计入的是 $r$ 维球面的大小，随后乘上 $B$ 只是确定性的范数估计。没有逆矩阵参与；$B$ 即使不满秩或为零，结论仍成立。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 替换 $X_i$ 对 $F$ 的影响绝对值至多 $|a_i|$，所以若 $C=\sum_i a_i^2>0$，式（6.2）给
+$\mathbb P(|F-\mathbb EF|\ge u)\le 2\exp(-2u^2/C)$；若 $C=0$，则 $F$ 恒为零。复制输入改变值的概率是 $p_i(1-p_i)+(1-p_i)p_i$。一旦改值，$F$ 的变化平方为 $a_i^2$。所以式（6.4）右边是 $\sum_i a_i^2p_i(1-p_i)$，恰等于由输入独立、协方差为零算出的和的真实方差。负权重与零权重都已经包含在这些平方里；当某个 $p_i=0$ 或 $1$ 时，相应替换根本不改值。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 记 $D_j=n^{-1}\sum_i f_j(X_i)-\mathbb Ef_j(X_1)$。更换一条记录使每个 $D_j$ 的变化绝对值都不超过 $1/n$；取绝对值与最大值也不放大这个统一差界，所以 $C=1/n$，得到所需上尾。分别对每个 $j$，由第四章的独立和指数矩界，
+$\mathbb E e^{\pm\lambda D_j}\le e^{\lambda^2/(8n)}$。对 $\lambda>0$，$e^{\lambda T}\le \sum_j(e^{\lambda D_j}+e^{-\lambda D_j})$，无需各 $j$ 独立。因此
+$$
+\mathbb ET\le\lambda^{-1}\log \mathbb Ee^{\lambda T}
+\le\frac{\log(2m)}{\lambda}+\frac{\lambda}{8n}.
+$$
+取 $\lambda=\sqrt{8n\log(2m)}$，得到 $\sqrt{\log(2m)/(2n)}$。它是对中心 $\mathbb ET$ 的额外控制，并没有把 $\mathbb ET$ 当成零。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 用 $h(X_i,X_j)=(1+X_iX_j)/2$ 得 $\mathbb ET=1/2$。每个 $X_iX_j$ 均值零、方差一。不同配对若没有共同下标，乘积期望为零；若共用一个下标，例如 $i$，则 $(X_iX_j)(X_iX_k)=X_jX_k$，两者独立且均值零，期望仍为零。故不同中心化配对项协方差为零，尽管不需要对它们作联合独立的假设。算得
+$$
+\operatorname{Var}T=\frac1{4\binom n2}.
+$$
+例 6.2 用的 $c_i=2/n$ 仍然有效，由范围给的方差界 $C/4$ 是 $1/n$。在这个例子中真实方差的阶为 $n^{-2}$，比仅用最坏替换幅度所得的 $n^{-1}$ 更好。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 写 $q=1-p$，则 $F=0$ 当且仅当全为零，故真实方差为 $q^n(1-q^n)$。比较 $F(X)$ 与 $F(X^{(i)})$，只有在其他 $n-1$ 个标记全为零、且 $X_i\ne X_i'$ 时才改值，变化平方等于 $1$，其期望为 $q^{n-1}\cdot 2pq=2pq^n$。式（6.4）给 $npq^n$。另一方面 $1-q^n$ 是至少一个标记成功的概率，按并集界至多 $np$，乘 $q^n$ 后便直接得到同一个方差上界。若大多数样本中已有一个成功，改动一个普通位置几乎总不影响最大值。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 实际 $F=Y$，均值 $1/2$，两种取值都恰好偏离均值 $1/2$，所以给定事件的概率为 $1$。错误套式（6.2）则会得到 $2e^{-n/2}$（$n\ge2$ 时严格小于 $1$）。在揭示 $X_1$ 时，原本尚未揭示的所有坐标现在已经都等于 $X_1$，其条件律显然依赖刚揭示的值。因此平均“同一批未来坐标”来比较两个条件均值这一步不成立；$M_1-M_0=Y-1/2$ 的区间长度是 $1$，不是 $1/n$。逐坐标人工替换的稳定性并没有补回被依赖破坏的抽样信息。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 记 $B=\|a\|$。线性组合 $a^\top G$ 为均值零、方差 $B^2$ 的高斯，指数矩恰为 $Z=e^{\lambda^2B^2/2}$，所以式（7.5）取等号。对 $\lambda$ 微分（线性高斯的所有指数矩均有限，局部可支配）得 $\mathbb E[h\log h]=\lambda Z'=\lambda^2 B^2Z$。减去 $Z\log Z$ 后，熵成为 $\lambda^2 B^2Z/2$。另一方面 $\nabla h=\lambda a h$，所以式（7.4）右边直接算出来也是 $\lambda^2 B^2Z/2$。这里计算的是两端的实际值，没有未经延拓就用有界函数版不等式涵盖这个 $h$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 反三角不等式表明 $R$ 对向量输入的 Lipschitz 常数为 $1$。由式（7.5）取对数，因所有指数矩在零附近有限，可将中心化后的对数指数矩在 $\lambda=0$ 展开为 $\lambda^2\operatorname{Var}R/2+o(\lambda^2)$，故 $\operatorname{Var}R\le1$。又 $\mathbb E R^2=\sum_i\mathbb E G_i^2=d$，所以 $d-1\le(\mathbb ER)^2\le d$，取非负平方根。式（7.5）给 $\mathbb P(|R-\mathbb ER|\ge u)\le 2e^{-u^2/2}$；因为 $\mathbb ER\le\sqrt d$，事件 $R\ge\sqrt d+u$ 蕴含 $R-\mathbb ER\ge u$，上尾不超过 $e^{-u^2/2}$。这并没有声称 $R$ 的均值正好是 $\sqrt d$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 两组数的最大值之差的绝对值至多是各分量差绝对值的最大值，故 $|f(x)-f(y)|\le\max_j|a_j^\top(x-y)|\le B\|x-y\|$。对 $\lambda>0$，
+$$
+e^{\lambda\mathbb E f(G)}\le\mathbb E e^{\lambda f(G)}
+\le\sum_{j=1}^m \mathbb E e^{\lambda a_j^\top G}
+\le m e^{\lambda^2B^2/2}.
+$$
+第一步用 Jensen，随后只加总各指数矩，无需独立。取 $\lambda=\sqrt{2\log m}/B$，便得 $\mathbb E f(G)\le B\sqrt{2\log m}$。以这个上界加 $u$ 作门槛，事件包含于 $f(G)-\mathbb E f(G)\ge u$，由定理 7.3 得所述概率界。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** $\mathbb EG_i^2=1$ 且 $\mathbb EG_i^4=3$，所以每个平方减一的方差是 $2$，各项独立而给出 $\operatorname{Var} f(G)=2\sum_i c_i^2$。梯度分量为 $2c_i x_i$，式（7.6）右边等于 $4\sum_i c_i^2$。若 $c_j\ne0$，取 $\lambda$ 与 $c_j$ 同号且满足 $\lambda c_j\ge1/2$，则 $\mathbb E e^{\lambda c_j(G_j^2-1)}=\infty$，因为高斯积分中的二次项不再压低远处尾部。独立性及正的被积函数使整个指数矩也无穷，不能由任何有限的全参数次高斯尺度控制。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 样本均值为 $\overline Y=\sqrt\rho\,V+(\sqrt{1-\rho}/n)\sum_{i=1}^n\varepsilon_i$，作为独立输入坐标的线性函数，其精确 Lipschitz 常数是系数向量的长度 $\sqrt{\rho+(1-\rho)/n}$。由输入独立，真实方差等于同一长度的平方 $\rho+(1-\rho)/n$。当 $n>1$ 且 $\rho>0$，该方差严格大于 $1/n$；按式（7.5）在零附近所隐含的方差界，$1/\sqrt n$ 无法覆盖真实波动。共同的 $V$ 被重复加到每个 $Y_i$，取均值不会把它除小到独立噪声的量级；$\rho$ 固定时方差趋于 $\rho$。
+
+</div>

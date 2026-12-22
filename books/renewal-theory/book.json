@@ -49,6 +49,16 @@
       "title": "第七章　抽中一个运行时刻，设备还能工作多久"
     },
     {
+      "id": "nonlattice-renewal-limits",
+      "file": "08_nonlattice_renewal_limits.md",
+      "title": "第八章　很久以后的一个短窗口里会更新几次"
+    },
+    {
+      "id": "regenerative-cycle-observations",
+      "file": "09_regenerative_cycle_observations.md",
+      "title": "第九章　抽一个观测时刻，而不是抽一轮周期"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

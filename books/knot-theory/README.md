@@ -13,10 +13,13 @@
 5. [Kauffman 括号与 Jones 多项式](05_kauffman_bracket_and_jones.md)
 6. [状态跨度与交替结图的最少交叉数](06_adequacy_and_alternating_crossing_number.md)
 
+7. [Seifert 形式与截开后的结外部](07_seifert_form_and_cut_exterior.md)
+8. [无限循环覆盖与 Alexander 多项式](08_infinite_cyclic_cover_and_alexander_polynomial.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一步可从第三章的 Seifert 曲面出发建立 Seifert 形式和 Alexander 多项式，再比较它们与 Jones 多项式各自能检测的结型信息。
+第七章从第三章构造的 Seifert 曲面出发，计算截开的结外部中的正、负推离；第八章在无限循环覆盖中把层间关系写成 Alexander 多项式，并用它约束结的亏格。下一步可比较 Alexander 多项式与 Jones 多项式各自能检测的结型信息。

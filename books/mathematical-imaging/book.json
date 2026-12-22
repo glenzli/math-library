@@ -29,6 +29,16 @@
       "title": "第三章　反卷积里，为什么不把每个读数拟合到底"
     },
     {
+      "id": "discrete-total-variation-and-flux-certificates",
+      "file": "04_discrete_total_variation_and_flux_certificates.md",
+      "title": "第四章　总变差去噪：哪几块像素会真正变得一样"
+    },
+    {
+      "id": "weighted-taut-string-and-levels",
+      "file": "05_weighted_taut_string_and_levels.md",
+      "title": "第五章　一维总变差：把累计读数穿进一根细绳"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

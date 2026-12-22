@@ -34,6 +34,16 @@
       "title": "第四章　房间的长宽怎样决定特别响的音"
     },
     {
+      "id": "balanced-rhythms-and-cyclic-windows",
+      "file": "05_balanced_rhythms_and_cyclic_windows.md",
+      "title": "第五章　把几次鼓点尽量匀地放在一圈里"
+    },
+    {
+      "id": "polyrhythm-alignment-and-fourier-periods",
+      "file": "06_polyrhythm_alignment_and_fourier_periods.md",
+      "title": "第六章　两条鼓轨什么时候会撞拍"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

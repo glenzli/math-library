@@ -17,6 +17,8 @@
 9. [代数格的紧元与理想表示](09_algebraic_lattices_and_compact_elements.md)
 10. [无限分配格的分离与 Priestley 对偶](10_priestley_spaces_and_distributive_duality.md)
 11. [逼近关系与 Scott 拓扑](11_continuous_posets_and_scott_topology.md)
+12. [框架与 Heyting 蕴含](12_frames_and_heyting_implication.md)
+13. [框架上的核与正则开集](13_frame_nuclei_and_regular_opens.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -27,4 +29,4 @@
 
 与点集拓扑的 Boolean 代数、数学逻辑的关系以及范畴论中的偏序范畴并读。
 
-第十章的 Boolean 特例可与《点集拓扑》第十三章的 Stone 对偶并读。接下来可考察格的完备性与同态的进一步例子。
+第十章的 Boolean 特例可与《点集拓扑》第十三章的 Stone 对偶并读。第十二章把任意并的分配律与 Heyting 蕴含相连，第十三章从保交闭包恢复框架上的商，并用正则开集展示双重伪补的 Boolean 化。

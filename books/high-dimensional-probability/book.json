@@ -39,6 +39,16 @@
       "title": "第五章　球面网与样本协方差的集中"
     },
     {
+      "id": "product-bounded-differences",
+      "file": "06_product_bounded_differences.md",
+      "title": "第六章　换掉一条记录，统计量会改多少"
+    },
+    {
+      "id": "gaussian-lipschitz-concentration",
+      "file": "07_gaussian_lipschitz_concentration.md",
+      "title": "第七章　高斯输入下，按距离变化的统计量如何集中"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

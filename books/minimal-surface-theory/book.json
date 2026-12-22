@@ -49,6 +49,16 @@
       "title": "第七章　Gauss 映射与共轭曲面"
     },
     {
+      "id": "normal-second-variation-and-catenoid-index",
+      "file": "08_normal_second_variation_and_catenoid_index.md",
+      "title": "第八章　法向二阶变分、Jacobi 算子与悬链面的指标"
+    },
+    {
+      "id": "meromorphic-ends-and-total-curvature",
+      "file": "09_meromorphic_ends_and_total_curvature.md",
+      "title": "第九章　亚纯曲面端、完备性与总曲率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

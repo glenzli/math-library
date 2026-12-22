@@ -202,3 +202,124 @@ $$
 当 $\tau>1$ 时，$-B_n$ 的外点特征向量也就是 $B_n$ 的最小特征值特征向量，重叠平方极限仍为 $1-\tau^{-2}$。这只用了原矩阵的下谱边收敛，没用其上谱边的任何界。
 
 </div>
+
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** $m_1(S_n)=(pn)^{-1}\sum_{i,j}X_{ij}^2$，所以期望为一，由平方项的独立性，其方差为 $(\mu_4-1)/(pn)$。对于 $m_2$，(4.2) 的积有形状 $X_{ij}X_{i'j}X_{i'j'}X_{ij'}$。若两组指标都相等，则贡献 $pn\mu_4$；只等行指标时，贡献 $pn(n-1)$；只等列指标时，贡献 $pn(p-1)$；两组都不等时四条边不同，期望为零。故
+$$
+\mathbb E m_2(S_n)=\frac{\mu_4+n+p-2}{n}.
+$$
+公平符号的 $\mu_4=1$，因此第一谱矩恰为一、方差为零，第二谱矩期望为 $1+(p-1)/n$。标准实高斯的 $\mu_4=3$，两个期望分别是一与 $1+(p+1)/n$，第一谱矩方差为 $2/(pn)$。四阶矩的影响在这里是有限维修正，不改变固定长宽比下的第二谱矩极限。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** $\gamma=1$ 时每棵树的权都为一，去子树和回父顶点的步词恰是第二章引理 2.4 中的 Dyck 路，故总数是 $C_k=(k+1)^{-1}\binom{2k}{k}$。另一方面，对 $k\ge1$，式 (4.6) 的二项式和等于 $(1/k)[u^{k-1}](1+u)^{2k}$，即
+$$
+\frac1k\binom{2k}{k-1}=\frac1{k+1}\binom{2k}{k}.
+$$
+$k=0$ 时两边都为一。这等于第二章标准半圆分布的第 $2k$ 阶矩，即把 Wigner 矩阵平方后的第 $k$ 阶极限矩。不是说协方差的第 $k$ 阶矩等于未平方 Wigner 矩阵的同阶矩。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 每个上步新建一个顶点；从深度零的行根出发，走完该上步后若在偶深度，则是非根行顶点，否则是列顶点。逐个记录三次上步到达的深度：
+
+| 步词 | 三个新点的深度 | 非根行数 | 列数 | 权重 |
+| --- | --- | ---: | ---: | ---: |
+| $UUUDDD$ | $1,2,3$ | $1$ | $2$ | $\gamma$ |
+| $UUDUDD$ | $1,2,2$ | $2$ | $1$ | $\gamma^2$ |
+| $UUDDUD$ | $1,2,1$ | $1$ | $2$ | $\gamma$ |
+| $UDUUDD$ | $1,1,2$ | $1$ | $2$ | $\gamma$ |
+| $UDUDUD$ | $1,1,1$ | $0$ | $3$ | $1$ |
+
+第三列不同，因为有些树沿深度走得远，有些树不断回到根再接列叶。行根的选择已由归一化抵掉，计权只看剩下的新行，所以加起来得到 $1+3\gamma+\gamma^2$。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 若 $XX^\top u=\lambda u$ 且 $\lambda>0$，$X^\top u$ 非零，且 $X^\top X(X^\top u)=\lambda X^\top u$。反向用 $\lambda^{-1}X$，即在相应特征空间上互逆。因此不除以任何尺度时两者的所有正特征值（含重数）相同。换成 $S_n,T_n$，正特征值的比例为 $1/\gamma_n$，而归一化分母从 $p_n$ 变成 $n$，所以对 $k\ge1$，
+$$
+m_k(T_n)=\frac{p_n}{n}\gamma_n^{-k}m_k(S_n)=\gamma_n^{1-k}m_k(S_n).
+$$
+式 (4.6) 中把 $r$ 与 $k+1-r$ 配对，因两二项式的乘积不变，指数 $r-1$ 与 $k-r$ 对称，因此 $\gamma^{1-k}M_k(\gamma)=M_k(1/\gamma)$。若 $X_n$ 的秩为 $r_n$，两边的零谱个数分别为 $p_n-r_n$ 与 $n-r_n$，且各自除以不同的阶数。特别地，第零矩是两边各自的一，而不是跟正阶矩一起乘 $\gamma_n$。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 设 $S_{Y,n}=Y_nY_n^\top/n$。把条目平方求和可得
+$$
+m_1(S_n')=m_1(S_{Y,n})+\frac{2a}{p_n n}\sum_{i,j}Y_{ij}+a^2.
+$$
+中间平均值均值为零，方差为 $1/(p_n n)$，对 $n$ 求和有限。切比雪夫不等式和 Borel–Cantelli 引理给出它几乎必然趋零。第一项由定理 4.4 趋一，故第一结论成立。又
+$$
+\frac{\|Y_n\|}{\sqrt{p_n n}}
+=\left(\frac{\lambda_{\max}(S_{Y,n})}{p_n}\right)^{1/2}
+\le \left(\frac{m_2(S_{Y,n})}{p_n}\right)^{1/4}\longrightarrow0,
+$$
+其中用到 $\lambda_{\max}^2\le\operatorname{Tr}(S_{Y,n}^2)$。而 $\|a\mathbf 1_{p_n}\mathbf 1_n^\top\|=|a|\sqrt{p_n n}$，所以由范数的三角及反三角不等式，
+$\|X_n\|/\sqrt{p_n n}\to |a|$。平方后便得 $\lambda_{\max}(S_n')/p_n\to a^2$。这个外点大到足以改变一阶矩，不能把条目非零均值省略成无关条件。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** $\gamma=1$ 时 $a_\gamma=0,\ b_\gamma=4$，没有零点原子。若 $V$ 服从标准半圆律，则 $V^2$ 在 $0<x<4$ 的密度有两个原像的贡献，等于
+$$
+\frac{1}{2\sqrt x}\frac{\sqrt{4-x}}{2\pi}
++\frac{1}{2\sqrt x}\frac{\sqrt{4-x}}{2\pi}
+=\frac{\sqrt{4-x}}{2\pi\sqrt x}.
+$$
+这恰是 (5.4) 的密度，亦与练习 4.2 的偶阶矩关系吻合。由于 $\sqrt{4-x}=2+O(x)$，积分给
+$$
+\mu_1([0,\epsilon])=\frac2\pi\sqrt{\epsilon}+O(\epsilon^{3/2}).
+$$
+密度虽在零点附近无界，区间质量还是趋于零；若零点有原子，则区间质量趋于该原子的大于零的权重。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 当 $\gamma=4$ 时，$a_4=1,\ b_4=9$，零点质量为 $3/4$。$z=10$ 在谱段右侧，选 $D_4(10)=\sqrt{(10-1)(10-9)}=3$，代入 (5.5) 得 $(10+3-3)/80=1/8$。$z=-1$ 在左侧，则 $D_4(-1)=-\sqrt{(-1-1)(-1-9)}=-2\sqrt5$，故 $G_4(-1)=-(1+\sqrt5)/4$。$z=10$ 大于测度支撑上所有 $x$，所以 $(z-x)^{-1}>0$；$z=-1$ 小于所有 $x$，所以被积函数为负。正负平方根若不按这个连通分支选取，就不对应同一个柯西变换。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 正特征值的总质量是 $1/\gamma$，故条件密度为 $\gamma w_\gamma(x)/x$。再取 $x=\gamma y$，并乘 Jacobian $\gamma$，得到 $y$ 的密度
+$$
+\gamma^2\,\frac{w_\gamma(\gamma y)}{\gamma y}
+=\frac{\sqrt{(b_\gamma/\gamma-y)(y-a_\gamma/\gamma)}}{2\pi\gamma^{-1} y}
+\quad\left(a_\gamma/\gamma<y<b_\gamma/\gamma\right).
+$$
+$a_\gamma/\gamma=a_{1/\gamma}$、$b_\gamma/\gamma=b_{1/\gamma}$，而 $1/\gamma<1$ 的分布在零点没有原子，故此为 $\mu_{1/\gamma}$。练习 4.4 的 $X_n^\top X_n/p_n$ 把共有正特征值的尺度除以 $\gamma_n$，并从 $p_n$ 个位置变为 $n$ 个位置，恰好移除了原来那批有正极限比例的补零位置。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 写 $u=\mathbf 1_{p_n}$、$v=\mathbf 1_n$。展开有
+$$
+X_nX_n^\top-Y_nY_n^\top
+=a(Y_nv)u^\top+a u(Y_nv)^\top+a^2 n\,uu^\top.
+$$
+右边的列都落在 $\operatorname{span}\{u,Y_nv\}$ 中，所以秩至多二。由命题 3.1，除以 $n$ 后的两个经验分布函数相差至多 $2/p_n$；结合定理 5.3，两者共享整体谱极限。样本均值中心化就是右乘 $I-vv^\top/n$，其将 $v$ 送到零，所以 $X_n(I-vv^\top/n)=Y_n(I-vv^\top/n)$。但不减样本均值时，练习 4.5 已表明一阶矩分别趋于 $1+a^2$ 与一，故并非所有矩都相同。被低秩比较忽略的少数谱点可能位置很大，对有界连续函数与对幂函数的影响不同。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** $a_\gamma>0$ 时，$a_\gamma/2$ 是极限分布函数的连续点，且 $\mu_\gamma([0,a_\gamma/2])=\mu_\gamma(\{0\})$。弱收敛给出 $\mu_{S_n}([0,a_\gamma/2])$ 的极限，而推论 5.4 给出 $\mu_{S_n}(\{0\})$ 的同一个极限。两者相减，即得题中的结论。
+
+固定同时满足定理 4.4 与定理 5.3 的一个样本，把矩阵按特征值排成对角阵。任选 $a_\gamma<c<d<b_\gamma$；连续密度在该区间严格为正，故对于充分大的 $n$ 至少存在一个特征值落在 $(c,d)$。每次将这样一个特征值改为 $1/p_n$，仍为正，因此零点次数不变。经验分布函数变化至多 $1/p_n$；对于任意固定 $k\ge1$，谱矩变化在绝对值上至多 $(d^k+p_n^{-k})/p_n$。这就保留了全部指定的极限。新的最小正特征值至多 $1/p_n$，因而趋于零。构造只说明整体收敛的信息不足，不声称原随机协方差模型实际有这样的孤立谱点。
+
+</div>

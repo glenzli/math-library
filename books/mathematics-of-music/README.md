@@ -10,6 +10,8 @@
 2. [近频率的两个音怎样产生有节奏的拍](02_musical_beats.md)
 3. [基频相同的两个音为何听起来不同](03_harmonic_spectrum_timbre.md)
 4. [房间的长宽怎样决定特别响的音](04_room_mode_two_dimensional.md)
+5. [把几次鼓点尽量匀地放在一圈里](05_balanced_rhythms_and_cyclic_windows.md)
+6. [两条鼓轨什么时候会撞拍](06_polyrhythm_alignment_and_fourier_periods.md)
 
 [习题解答](SOLUTIONS.md)
 

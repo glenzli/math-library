@@ -11,6 +11,8 @@
 3. [端点的积分大小如何夹住中间指数](03_log_convex_weighted_lp.md)
 4. [实插值的完备性、二进刻度与逼近](04_real_interpolation_completeness_and_dyadic_sampling.md)
 5. [递减重排与 Lorentz 空间](05_rearrangements_and_lorentz_spaces.md)
+6. [两个弱型估计怎样推出一个强范数](06_weak_type_and_marcinkiewicz_interpolation.md)
+7. [沿着复条带插出一个强型估计](07_three_lines_and_riesz_thorin_interpolation.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -54,6 +54,16 @@
       "title": "第八章　只用半变异做克里金，并把趋势留在模型里"
     },
     {
+      "id": "empirical-variogram-pair-dependence",
+      "file": "09_empirical_variogram_pair_dependence.md",
+      "title": "第九章　有很多点对，不等于有很多份独立信息"
+    },
+    {
+      "id": "spatial-gaussian-reml-prediction",
+      "file": "10_spatial_gaussian_reml_prediction.md",
+      "title": "第十章　不要让已经拟合的趋势替你低估空间波动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

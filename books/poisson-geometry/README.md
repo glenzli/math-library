@@ -12,12 +12,14 @@
 
 4. [Weinstein 分裂与横向秩](04_weinstein_splitting_and_transverse_rank.md)
 5. [Dirac 括号与约束子流形](05_dirac_brackets_and_constraint_submanifolds.md)
+6. [余切 Lie 代数丛与零速度方向](06_cotangent_lie_algebroid_and_isotropy.md)
+7. [余等向子流形、基本函数与约化](07_coisotropic_reduction_and_basic_functions.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-第一章用三维三重积看到，Poisson 括号的秩可以变化，Casimir 可以把运动限制在同一水平集。第二章把常秩区的 Hamilton 方向整理成切片，从括号恢复叶上的辛形式，再用带参数的 Moser 方法同时规范化各叶。第三章从 Lie 代数推出线性 Poisson 括号，用余伴随轨道处理一类秩可以变化的例子。第四章在秩变化处通过一对交换的 Hamilton 流逐对拆分辛方向，再读出横向秩和一阶稳定 Lie 代数。第五章用第二类约束构造 Dirac 括号，解释如何给实际横截面配上诱导结构。接下来可研究余切 Lie 代数丛、余等向约化和横向结构的线性化问题。
+第一章用三维三重积看到，Poisson 括号的秩可以变化，Casimir 可以把运动限制在同一水平集。第二章把常秩区的 Hamilton 方向整理成切片，从括号恢复叶上的辛形式，再用带参数的 Moser 方法同时规范化各叶。第三章从 Lie 代数推出线性 Poisson 括号，用余伴随轨道处理一类秩可以变化的例子。第四章在秩变化处通过一对交换的 Hamilton 流逐对拆分辛方向，再读出横向秩和一阶稳定 Lie 代数。第五章用第二类约束构造 Dirac 括号，解释如何给实际横截面配上诱导结构。第六章把函数括号推到余切 Lie 代数丛，用锚的核描述点上的稳定 Lie 代数；第七章从基本函数和正规化子得出余等向约化，再证明辛形式如何在光滑叶空间下传。后续可研究横向结构的线性化和 Lie 代数丛的积分。
 
 ## 参考文献
 

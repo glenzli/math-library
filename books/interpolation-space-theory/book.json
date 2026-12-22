@@ -39,6 +39,16 @@
       "title": "第五章　递减重排与 Lorentz 空间"
     },
     {
+      "id": "weak-type-and-marcinkiewicz-interpolation",
+      "file": "06_weak_type_and_marcinkiewicz_interpolation.md",
+      "title": "第六章　两个弱型估计怎样推出一个强范数"
+    },
+    {
+      "id": "three-lines-and-riesz-thorin-interpolation",
+      "file": "07_three_lines_and_riesz_thorin_interpolation.md",
+      "title": "第七章　沿着复条带插出一个强型估计"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

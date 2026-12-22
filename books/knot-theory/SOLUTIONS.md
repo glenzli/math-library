@@ -358,3 +358,141 @@ $$
 不过 $\sigma^4\sigma^{-1}$ 的最末两层可用第二类移动消去，得到 $D_3$。五层图的全 $A$ 配对相乘是四个 $I$ 加一个 $e$，闭合得 $s_A=1$；全 $B$ 配对相乘是四个 $e$ 加一个 $I$，闭合得 $s_B=4$，故 $r=(5+2-1-4)/2=1$。对 $D_3$ 则有 $s_A=2,s_B=3$，所以 $r=(3+2-2-3)/2=0$。两图都连通并表示同一个结，却得到不同的 $r$。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 由 (7.3)，$s(a,b)-s(b,a)=a\cdot_F b=1$，所以 $s(a,b)=4$；负推离的读数是 $s(b,a)=3$。于是
+$$
+V=\begin{pmatrix}2&4\\3&-1\end{pmatrix}.
+$$
+在 $(a,b)$ 坐标下，$x=(1,-2)^{\mathsf T}$、$y=(3,1)^{\mathsf T}$。正推离用 $V$，得 $x^{\mathsf T}Vy=10-2\cdot8=-6$；负推离用 $V^{\mathsf T}$，得 $x^{\mathsf T}V^{\mathsf T}y=9-2\cdot11=-13$。两者的差为 $7$。直接按交数矩阵，则
+$$
+x\cdot_F y=1\cdot1-(-2)\cdot3=7.
+$$
+负号来自 $b\cdot_F a=-1$，和从负侧扫到正侧的方向相合。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 换基矩阵与逆矩阵为
+$$
+U=\begin{pmatrix}1&1\\1&2\end{pmatrix},
+\qquad U^{-1}=\begin{pmatrix}2&-1\\-1&1\end{pmatrix}.
+$$
+若 $Q$ 以新对偶基的旧坐标作列，则链接配对矩阵为 $Q^{\mathsf T}U$，须等于 $I$。所以 $Q=U^{-\mathsf T}$，得到 $\zeta'_1=2\zeta_1-\zeta_2$、$\zeta'_2=-\zeta_1+\zeta_2$。新 Seifert 矩阵为
+$$
+U^{\mathsf T}\begin{pmatrix}2&1\\0&-1\end{pmatrix}U
+=\begin{pmatrix}2&2\\1&0\end{pmatrix}.
+$$
+直接用旧坐标算，
+$$
+I_+(b')=I_+(a)+2I_+(b)
+=2\zeta_1+\zeta_2-2\zeta_2=2\zeta_1-\zeta_2=\zeta'_1 .
+$$
+其新坐标是 $(1,0)^\mathsf T$，恰为新 Seifert 矩阵的转置的第二列。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 单独反向定向 $F$ 时环境定向不变，新的正法向就是原负法向；各基圈本身仍使用原方向。新矩阵便是负推离矩阵 $V^{\mathsf T}$，其交数矩阵为 $V^{\mathsf T}-V$，和反转了曲面定向一致。
+
+取镜像时，曲面定向随反射送到像曲面上，但环境仍用原来的标准定向，故原来的负侧才反射成新正侧。又因为反射逆转三维交点的符号，$\operatorname{lk}(R(A),R(B))=-\operatorname{lk}(A,B)$。所以新矩阵是 $-V^{\mathsf T}$，其交数矩阵是 $V-V^{\mathsf T}$，因为有向曲面及圈是一起运输的。若把反射后曲面再独立反向，这又是第三种操作；不能借它省掉上面的负号。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 由 (7.6) 和 (7.3)，差类的第 $i$ 个对偶坐标正是 $x\cdot_F x_i$。因此与 $a_1,b_1,a_2,b_2$ 的交数依次为 $1,2,0,1$：例如 $x$ 中的 $-b_1$ 与 $a_1$ 的交数为 $(-1)(-1)=1$，不同把手之间为零。这给出差类 $\zeta_1+2\zeta_2+\zeta_4$。将它与坐标为 $(0,1,-2,3)$ 的 $y$ 配对，得到
+$$
+1\cdot0+2\cdot1+0\cdot(-2)+1\cdot3=5.
+$$
+等价地，直接在两块交数矩阵中算 $x\cdot_F y=2+3=5$；两侧本身的链接数可能依赖 $V$ 的对称部分，差却与它无关。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 长正合列有一段
+$$
+H_3(S^3)\longrightarrow H_3(S^3,Y)\longrightarrow H_2(Y)\longrightarrow H_2(S^3)=0.
+$$
+切除领圈后，中间的相对群是 $H_3(N,\partial N)\cong H^0(N)=\mathbb Z$。在与分块相容的三角剖分里，将 $S^3$ 的定向三链按块分开，相对化后 $Y$ 内的三单形被置零，留下 $N$ 内的定向三链，正是相对基本类。因此第一个箭头把生成元化为生成元，是同构。由正合性，$H_2(Y)=0$。若 $F$ 为盘，(7.6) 还给 $H_1(Y)=0$；这些是同调结论，不是把边界嵌入和内部结构判为三球的证明。若要由嵌入球面推出三球区域，需另用相应的三维 Schoenflies 型结果或显式拓扑模型。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 对给定的矩阵，
+$$
+V-tV^\mathsf T=
+\begin{pmatrix}
+(1-t)a&k-t(k-1)\\
+k-1-tk&(1-t)b
+\end{pmatrix}.
+$$
+写 $d=ab-k(k-1)$。将对角线乘积减交叉项乘积，常数和二次项的系数都是 $d$；一次系数为 $-2ab+k^2+(k-1)^2=1-2d$。于是
+$$
+D_V(t)=d+(1-2d)t+d t^2,\qquad
+\Delta_K(t)=1+d(t+t^{-1}-2).
+$$
+代入 $a=3,b=1,k=2$ 得 $d=3-2=1$，所以跨度为 $2$，从 (8.4) 得 $g(K)\ge1$。练习已经给了一张属一曲面，故 $g(K)\le1$，合起来恰为 $1$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 写 $n=2g$、$P=V-tV^{\mathsf T}$。直接相减得到
+$$
+W-tW^{\mathsf T}=
+\begin{pmatrix}
+P&u-tv&0\\
+v^{\mathsf T}-tu^{\mathsf T}&(1-t)s&1\\
+0&-t&0
+\end{pmatrix}.
+$$
+最后一行只有第 $n+1$ 列非零，其余因子为零；这个位置的余子式带符号 $(-1)^{(n+2)+(n+1)}=-1$，所以留下 $t$ 倍的 $n+1$ 阶子式。该子式右下为 $1$、右上整列为零，行列式为 $\det P$。因此
+$$
+\det(W-tW^{\mathsf T})=t\det(V-tV^{\mathsf T}).
+$$
+新矩阵尺寸 $2(g+1)$，乘 $t^{-(g+1)}$ 后额外的 $t$ 正好抵消，两种表达式相等。不需对 $u,v,s$ 存在几何实现作任何断言。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 以 $A_K=\Lambda^{2g}/(V-tV^{\mathsf T})\Lambda^{2g}$ 计算。再商去 $(t-\xi)A_K$（$\xi=1$ 或 $-1$），相当于把生成元与关系列的系数环换成 $\Lambda/(t-\xi)\cong\mathbb Z$。所得呈示矩阵为 $V-\xi V^{\mathsf T}$。$\xi=1$ 时该矩阵行列式为 $1$，所以余核为零。$\xi=-1$ 时，$V+V^{\mathsf T}$ 模 $2$ 与 $V-V^{\mathsf T}$ 相同，故行列式为奇数，非零；整数矩阵余核有限且阶为行列式绝对值。
+
+给定示例在 $\xi=-1$ 得 $\begin{pmatrix}4&1\\1&-2\end{pmatrix}$。用生成元 $z_1,z_2$，第二列的关系 $z_1-2z_2=0$ 允许消去 $z_1=2z_2$。第一列 $4z_1+z_2=0$ 随即成为 $9z_2=0$。消元用的是系数为 $1$ 的关系，所以并未添入约束；所得群恰为 $\mathbb Z/9$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 极端的幂次是 $3$ 与 $-3$，系数均为 $-2$，所以跨度是 $6$，(8.4) 给 $g(K)\ge3$。另一方面，平滑所得曲面连通，且有一个边界；命题 3.4 给亏格 $(1-6+11)/2=3$，所以 $g(K)\le3$，恰为 $3$。若不知道乘过哪个 $t$ 的幂，仍可作同样判断：乘 $t^q$ 将两个极端幂次各移 $q$，差不变，而乘负号也不影响哪些幂次出现。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 交换化后可取 $x$ 升 $5$ 层、$y$ 升 $2$ 层。沿 $x^2y^{-5}$ 的提升走，正向 $x$ 边初层号是 $0,5$；反向 $y$ 边改按正向计账的初层号为 $8,6,4,2,0$。于是
+$$
+\partial_1=(t^5-1,\ t^2-1),\qquad
+\partial_2=\binom{1+t^5}{-(1+t^2+t^4+t^6+t^8)}.
+$$
+设 $P=1+t+t^2+t^3+t^4,\ Q=1+t$，则 $P-(t+t^3)Q=1$。同例题 8.4，去掉共因子 $t-1$ 后，核由 $(Q,-P)^\mathsf T$ 自由生成：若 $Pu+Qv=0$，将 Bézout 等式乘 $u$ 即知 $u$ 被 $Q$ 整除，随后推出另一坐标。记 $R=1-t+t^2-t^3+t^4$，有
+$$
+RQ=1+t^5,\qquad RP=1+t^2+t^4+t^6+t^8 ;
+$$
+所以 Alexander 模为 $\Lambda/(R)$，多项式归一化为
+$$
+t^{-2}-t^{-1}+1-t+t^2 .
+$$
+跨度 $4$ 要求至少两个把手；标准二股闭图有五次交换、平滑得到两个圆（每个位置平滑后保持原位），故构造曲面的亏格为 $(1-2+5)/2=2$。由上下界，$g(T(2,5))=2$。
+
+</div>

@@ -29,6 +29,16 @@
       "title": "第三章　临界家系还能坚持多少代"
     },
     {
+      "id": "total-progeny-and-cyclic-lemma",
+      "file": "04_total_progeny_and_cyclic_lemma.md",
+      "title": "第四章　一棵最终会断的家系总共出现多少人"
+    },
+    {
+      "id": "multitype-extinction-and-mean-matrix",
+      "file": "05_multitype_extinction_and_mean_matrix.md",
+      "title": "第五章　分支有多种类型，哪条家系会延续"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
