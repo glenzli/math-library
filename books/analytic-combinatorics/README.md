@@ -13,9 +13,11 @@
 5. [多极点叠加与系数振荡](05_two_pole_periodic_coefficients.md)
 6. [带标号的组合、分块与指数公式](06_labelled_products_and_exponential_formula.md)
 7. [置换的循环与 Poisson 极限](07_permutation_cycles_and_poisson_limits.md)
+8. [Lagrange 反演与带标号树](08_lagrange_inversion_and_labelled_trees.md)
+9. [Prüfer 双射与指定森林](09_prufer_codes_and_prescribed_forests.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-接下来一条路线是从指数生成函数继续研究带标号树与 Lagrange 反演；另一条是把已计算的极点、平方根和循环计数推广到有余项控制的奇点分析与随机组合结构。
+第八、九章分别用 Lagrange 反演和 Prüfer 双射计算带标号树，再按指定的度数、边和根集细分森林计数。后续可从根树的隐函数方程回到奇点分析，研究有余项控制的渐近估计与随机组合结构。

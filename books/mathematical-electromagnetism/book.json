@@ -29,6 +29,16 @@
       "title": "第三章　两层介质中的电场为什么不按同一比例变化"
     },
     {
+      "id": "electrostatic-dirichlet-energy-and-weak-solutions",
+      "file": "04_electrostatic_dirichlet_energy_and_weak_solutions.md",
+      "title": "第四章　规定边界电势以后，里面的电势怎样选出来"
+    },
+    {
+      "id": "reciprocity-and-capacitance-matrices",
+      "file": "05_reciprocity_and_capacitance_matrices.md",
+      "title": "第五章　多块导体的电荷为什么互相对称"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -18,6 +18,8 @@
 10. [树上的匹配与顶点覆盖](10_edge_matchings_in_trees.md)
 11. [Ramsey 数与随机边着色](11_ramsey_numbers_and_random_colorings.md)
 12. [反链与对称链分解](12_antichains_and_symmetric_chain_decompositions.md)
+13. [等大小相交族与 Erdős–Ko–Rado 定理](13_intersecting_families_and_erdos_ko_rado.md)
+14. [Bollobás 集合对不等式](14_bollobas_set_pairs_and_exterior_algebra.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -33,5 +35,5 @@
 1. 图着色与平面图
 2. 匹配与覆盖
 3. 生成函数
-4. 极值集合族与图：从反链扩展到等大小的相交族
+4. 极值集合族与图：从相交族和集合对继续读交叉相交与稳定性
 5. 概率方法与 Ramsey 理论：从双色递推扩展到多色问题

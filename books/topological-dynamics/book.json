@@ -54,6 +54,16 @@
       "title": "第八章　一致时间平均与唯一遍历"
     },
     {
+      "id": "symbolic-entropy-and-variational-principle",
+      "file": "09_symbolic_entropy_and_variational_principle.md",
+      "title": "第九章　符号熵与变分原理"
+    },
+    {
+      "id": "parry-measure-and-unique-maximum-entropy",
+      "file": "10_parry_measure_and_unique_maximum_entropy.md",
+      "title": "第十章　Parry 测度与最大熵的唯一性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

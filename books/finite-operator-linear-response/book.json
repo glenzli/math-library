@@ -29,6 +29,16 @@
       "title": "第三章　Gibbs 变分、相对熵与两种曲率"
     },
     {
+      "id": "retarded-response-and-finite-pulse-work",
+      "file": "04_retarded_response_and_finite_pulse_work.md",
+      "title": "第四章　给平衡态一个短脉冲，响应何时出现"
+    },
+    {
+      "id": "thermal-fluctuations-and-zero-frequency",
+      "file": "05_thermal_fluctuations_and_zero_frequency.md",
+      "title": "第五章　平衡涨落与零频响应的缺项"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

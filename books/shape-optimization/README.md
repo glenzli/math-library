@@ -11,6 +11,8 @@
 3. [改变边界而不一样地挪动内部会发生什么](03_simple_area_shape_sensitivity.md)
 4. [等周不等式与 Fourier 亏量](04_fourier_isoperimetry_and_deficit.md)
 5. [把竖直截线移到中间，再找最优凸体](05_steiner_symmetrization_and_convex_existence.md)
+6. [同面积的域，为什么圆盘的第一 Dirichlet 特征值最小](06_faber_krahn_via_level_set_rearrangement.md)
+7. [第一 Dirichlet 特征值的 Hadamard 变分公式](07_hadamard_variation_of_first_dirichlet_eigenvalue.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第 4 章用等速 Fourier 系数给出连续等周不等式及亏量估计；第 5 章用 Steiner 对称化和支撑函数证明凸体最优解的存在、唯一性。后续可再研究一般有限周长集合的紧性与极小问题。
+第 4 章用等速 Fourier 系数给出连续等周不等式及亏量估计；第 5 章用 Steiner 对称化和支撑函数证明凸体最优解的存在、唯一性。第 6 章用水平集圆重排得到首 Dirichlet 特征值的 Faber–Krahn 不等式，第 7 章给出首特征值的 Hadamard 导数。后续可研究定量谱稳定性，以及一般有限周长集合上的紧性与最优形状。

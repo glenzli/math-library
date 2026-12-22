@@ -34,6 +34,16 @@
       "title": "第四章　把分布函数的波动换算成分位数的波动"
     },
     {
+      "id": "empirical-bootstrap-and-conditional-clt",
+      "file": "05_empirical_bootstrap_and_conditional_clt.md",
+      "title": "第五章　把原样本变成一次新的抽样实验"
+    },
+    {
+      "id": "bootstrap-quantiles-and-endpoint-failure",
+      "file": "06_bootstrap_quantiles_and_endpoint_failure.md",
+      "title": "第六章　同样用重抽样，为什么中位数可行而最大值不行"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

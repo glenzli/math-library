@@ -11,6 +11,8 @@
 3. [预测打分怎样控制分类错误](03_margin_surrogate_inequality.md)
 4. [无限多条规则，在有限样本上能有几种判法](04_growth_functions_and_vc_dimension.md)
 5. [两份样本如何控制看过数据才选出的规则](05_vc_symmetrization_and_generalization.md)
+6. [随机符号怎样量出一类实值规则的灵活性](06_empirical_rademacher_complexity_and_concentration.md)
+7. [损失函数能把随机波动放大多少](07_contraction_margin_bounds_and_kernel_features.md)
 
 [习题解答](SOLUTIONS.md)
 

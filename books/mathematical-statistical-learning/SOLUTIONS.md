@@ -388,3 +388,115 @@ $$
 对每个 $j$，$P\ell_j=1/2$，而 $P_n\ell_j\in[0,1]$，故 $\Delta_n\le1/2$。固定 $n$ 时，第 $j$ 列在全部 $n$ 份观测中都为 $1$ 的概率是 $2^{-n}$，且对不同 $j$，这些事件独立。前 $k$ 列中不存在这样的列的概率是 $(1-2^{-n})^k$，随 $k\to\infty$ 趋于零。因此几乎必然存在一列使 $P_n\ell_j=1$，把 $\Delta_n$ 推到 $1/2$。最后将对每个 $n$ 都有概率一的事件作可数交，仍是概率一。每条规则各自的经验平均可以很准，但同一份样本同时照顾无限多条规则是另一回事。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 定义 (6.1) 下，单函数类 $\{1\}$ 的随机和为 $(\sigma_1+\sigma_2)/2$，期望为零。若取绝对值，符号同号时得到 $1$、异号时得到 $0$，各有一半概率，所以绝对值平均为 $1/2$。对 $\{0,1\}$，上确界是 $\max(0,(\sigma_1+\sigma_2)/2)$；只有两号同为正时才等于 $1$，其余三种组合都为零，故复杂度为 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 给定 $s>0$，先用对数和指数的单调性，再用 Jensen 不等式：
+$$
+\mathbb E_\sigma\max_v\langle\sigma,v\rangle
+\le \frac1s\,\mathbb E_\sigma\ln\sum_v e^{s\langle\sigma,v\rangle}
+\le \frac1s\ln\sum_v\mathbb E_\sigma e^{s\langle\sigma,v\rangle}.
+$$
+独立符号给出指数矩 $\prod_i\cosh(sv_i)\le e^{s^2\|v\|_2^2/2}\le e^{s^2R^2/2}$。所以归一化经验复杂度至多为 $n^{-1}(\ln M/s+sR^2/2)$。当 $M>1,R>0$，取 $s=\sqrt{2\ln M}/R$ 即得所求界。当 $M=1$ 时，随机和的期望直接为零；当 $R=0$ 时，所有向量都是零，结论也成立。
+
+在给定的两个向量上，最大值是 $\max(\sigma_1,\sigma_2)$，第三个符号不起作用。四对符号中三对给出 $+1$，一对给出 $-1$，平均为 $1/2$，除以 $3$ 得经验复杂度 $1/6$。同一大小清单的指数矩上界不必等于这个精确值。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 四条输入都是同一单位向量时，式 (6.2) 的范数项是 $|\sigma_1+\cdots+\sigma_4|$。其中和的绝对值为 $4,2,0$ 的符号组合数分别是 $2,8,6$，所以期望是 $(2\cdot4+8\cdot2)/16=3/2$，复杂度为 $(r/4)(3/2)=3r/8$。
+
+若四条输入互相正交，则每种符号都得到范数 $\sqrt4=2$，复杂度为 $r/2$。此时才达到式 (6.2) 的上界；重复输入时存在抵消，得到更小的数。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** $\mathbb ET=\sum_i w_iPf=Pf$。换第 $i$ 份观测，$T$ 最多改变 $w_i B$。分别对 $T$ 和 $-T$ 应用 (6.4)，得对每个 $t>0$，
+$$
+\Pr(|T-Pf|\ge t)\le
+\min\!\left\{1,\;2\exp\!\left(-\frac{2t^2}{B^2\sum_iw_i^2}\right)\right\}.
+$$
+由 $1=(\sum_iw_i)^2\le n\sum_iw_i^2$，$\sum_iw_i^2\ge1/n$，且等号恰在所有权重相等，即 $w_i=1/n$ 时成立。这个选择使指数界本身最小；若原式取上限 $1$ 后出现并列，也不会有更好的值。它只说明该通用界最紧的权重，不声称对每个具体分布都逐点最小化真实尾概率。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 替换一个样本点，固定符号时每条函数的归一化随机和最多改 $B/n$，取上确界与符号期望保留这个上界。故 $\widehat{\mathfrak R}_S$ 的有界差分平方和不超过 $B^2/n$，其中心为 $\mathfrak R_n$。用 (6.4) 分别管两个方向，再作并集，得到
+$$
+\Pr(|\widehat{\mathfrak R}_S-\mathfrak R_n|>t)
+\le 2e^{-2nt^2/B^2}.
+$$
+取题给半径便得所求概率。若 $B=0$，两种复杂度都为零，原结论直接成立。
+
+给定数据的半径是 $\sqrt{\ln20/400}\approx0.08654$。截掉负值后，对总体复杂度得到区间
+$$
+\bigl[0,\ 0.025+\sqrt{\ln20/400}\bigr],
+$$
+上端约为 $0.11154$，覆盖保证至少 $0.90$。这里的区间是随机抽样过程的保证，不是把总体复杂度本身当成随机变量。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 变换后的两个向量是 $(1,-2),(1,2)$，所以未归一化上确界为 $\sigma_1+2|\sigma_2|$。在四个符号组合上，它有两次为 $3$、两次为 $1$。式 (7.1) 左侧除以 $n=2$ 并取期望得 $1$。右侧候选是 $(1,-2),(-1,2)$，未归一化上确界为 $|\sigma_1-2\sigma_2|$，四个值同样两次为 $1$、两次为 $3$，故此处等号成立。
+
+为显示绝对值版本的危险，取 $n=1$、$T=\{0\}$、$\varphi_1(u)=1$。它是常数函数，例如可取 Lipschitz 常数 $L_1=1$。若对和取绝对值，左侧为 $\mathbb E|\sigma_1|=1$，右侧为 $\mathbb E|\sigma_1 L_1\cdot0|=0$，不等式失败。即便 $L_1$ 取得更大，也不会修好这个例子。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 二次型为 $\sigma^\top G\sigma=2+2\rho\sigma_1\sigma_2$，其中字母 $G$ 表示题中的 Gram 矩阵。符号乘积取 $\pm1$ 各一半，所以精确经验复杂度是
+$$
+\frac r4\bigl(\sqrt{2+2\rho}+\sqrt{2-2\rho}\bigr).
+$$
+$\rho=0$ 时为 $r/\sqrt2$，$\rho=\pm1$ 时为 $r/2$。迹上界恒为 $r\sqrt{2}/2=r/\sqrt2$。若 $r>0$，欲在 Cauchy–Schwarz 的平方根平均界中取等，两个可能的平方根必须相同，即 $\rho=0$，此时也确实取等。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 先为每个门槛分配 $\delta_\gamma=0.05/3=1/60$ 的失效概率，再对三条证书用并集界。共同的置信项是 $3\sqrt{\ln60/5000}$。因 $\widehat{\mathfrak R}\le2/50=0.04$，各复杂度项上界为 $0.08/\gamma$。用题中比例替代截断损失后，三个候选上界依次为
+$$
+0.36+3\sqrt{\ln60/5000},\quad
+0.24+3\sqrt{\ln60/5000},\quad
+0.28+3\sqrt{\ln60/5000}.
+$$
+因此选择 $\gamma=1/2$，最小上界约为 $0.326$，在三条同时成立的事件上可以按数据选这一条。若先从未列入清单的无穷多门槛任意挑，再沿用每条 $1/60$ 的保证，就没有完成这个并集估计。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 对 $s,t\in[-B,B]$ 和固定 $|y|\le A$，
+$$
+|(s-y)^2-(t-y)^2|=|s-t|\,|s+t-2y|\le2(A+B)|s-t|.
+$$
+因此可取 Lipschitz 常数 $2(A+B)$，损失的值域包含在 $[0,(A+B)^2]$。对预先给定的可数打分类，定理 6.4 应用于带标签的平方损失类，再用 (7.1) 把它的经验复杂度控制在 $2(A+B)\widehat{\mathfrak R}_{S_X}(\mathcal F)$，得到同时对每条规则成立的界
+$$
+P\ell(f)\le P_n\ell(f)+
+4(A+B)\widehat{\mathfrak R}_{S_X}(\mathcal F)
++3(A+B)^2\sqrt{\frac{\ln(1/\delta)}{2n}}
+$$
+其失效概率至多 $\delta$。对能由可数稠密子类在打分上确界和平方风险上逼近的参数族，可用正文同样的连续性论证延拓；这里并没有无条件消除可测性问题。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 因 $s>0$，$sf$ 与 $f$ 每次的正负和零分完全一致，预测不变。截断损失依赖的是 $y(sf(x))/(s\gamma)=yf(x)/\gamma$，所以经验损失和总体损失都不变。对固定符号，取上确界的打分和被乘以 $s$，故 $\widehat{\mathfrak R}_{S_X}(s\mathcal F)=s\,\widehat{\mathfrak R}_{S_X}(\mathcal F)$。在式 (7.4) 中，这个倍率恰与门槛变成 $s\gamma$ 的倍率抵消；置信项和样本数量也没有变化。故缩放后的右端与原来完全相同。要改善证书，需要改变相对于模型类的真实间隔，而不是只换分数的单位。
+
+</div>

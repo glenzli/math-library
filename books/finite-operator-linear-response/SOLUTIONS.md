@@ -207,3 +207,124 @@ $$
 对 $t$ 作二阶 Taylor 展开。$J_\rho$ 随正定基点连续，故余项为 $o(t^2)$，平方项为 $\frac12t^2D^2G(\rho)[U,U]=\frac12t^2\operatorname{Tr}(U J_\rho(U))$。若 $U=D\rho_A[B]$，由推论 3.7，此二阶系数中的配对等于 $D^2F(A)[B,B]$，和式 (3.5) 的结果一致。这里比较的是共享的一阶方向所决定的二阶系数，既不要求两条状态曲线重合，也不要求相对熵在有限位移下对称。
 
 </div>
+
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** $Z$ 在能量基中对角，而式 (4.3) 的等能级项都为零，所以 $K_{ZX}=0$，一阶响应消失。记 $m=p_0-p_1=\tanh(\beta\Delta/2)$，$\Omega_\epsilon=\sqrt{\Delta^2/4+\epsilon^2}$。去掉不改变状态的标量 $\Delta I/2$ 后，Hamiltonian 是 $-\Delta Z/2-\epsilon X$，其平方是 $\Omega_\epsilon^2 I$，因为 $ZX+XZ=0$。将指数的偶次、奇次项分开，得到两态互相跃迁的概率
+$$
+q_\epsilon(t)=\frac{\epsilon^2}{\Omega_\epsilon^2}\sin^2(\Omega_\epsilon t).
+$$
+初态是概率为 $p_0,p_1$ 的混合；演化后两态的概率差是 $(p_0-p_1)(1-2q_\epsilon(t))$，也就是 $Z$ 的平均。因此
+$$
+\langle Z\rangle_{\epsilon,t}
+=m\left(1-\frac{2\epsilon^2}{\Omega_\epsilon^2}\sin^2(\Omega_\epsilon t)\right)
+=m-\frac{8m}{\Delta^2}\sin^2(\Delta t/2)\,\epsilon^2+O(\epsilon^4)
+$$
+（固定 $t$）。这给出了线性核为零、但在大部分时刻二阶响应并不为零的例子。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** 在 (4.3) 中取 $A=Y,B=X$，正能级差处 $Y_{01}X_{10}=-\mathrm{i}$，负能级差处的乘积为 $\mathrm{i}$。两个概率差分别为 $m,-m$，故
+$$
+K_{YX}(u)=2m\cos(\Delta u),\qquad K_{XY}(u)=-2m\cos(\Delta u)\quad(u\ge 0).
+$$
+后一个等式来自两个非对角乘积都换了符号。若以常力驱动 $X$，将 $K_{YX}$ 积分到 $t$，得到 $Y$ 的一阶响应 $2m\sin(\Delta t)/\Delta$，初始斜率为 $2m$。自响应 $2m(1-\cos(\Delta t))/\Delta$ 的初始斜率则为零，因为自响应核在 $u=0$ 为零，而这里 $X,Y$ 的交换子在初态上有非零期望。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 三个能级的热权重比为 $1:1/2:1/4$，故 $p_0=4/7,\ p_1=2/7,\ p_2=1/7$。从 $0$ 到 $1$ 和从 $1$ 到 $2$ 的能级差同为 $\Delta$，两项在这条线上的权重分别是 $(p_0-p_1)\cdot1=2/7$ 和 $(p_1-p_2)\cdot4=4/7$。$0$ 到 $2$ 的能级差是 $2\Delta$，但对应矩阵元为零。于是
+$$
+K_{BB}(u)=\frac{12}{7}\sin(\Delta u),\qquad
+\chi_{BB}(z)=\frac67\left(\frac1{\Delta-z}+\frac1{\Delta+z}\right).
+$$
+改动 $2\mathrm{i}$ 的相位但保持模不改，两条跃迁的 $|B_{jk}|^2$ 都不变，自响应也不变。这里将两项**权重**相加，不是将复矩阵元先相加再取模平方。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** 由解出的原函数 $\arctan((\omega-d)/\eta)$，正中心的 Lorentz 形峰从 $0$ 到 $\infty$ 的面积是 $\pi/2+\arctan(d/\eta)$；对负中心则为 $\pi/2-\arctan(d/\eta)$。相减再按 $g_d$ 求和，即得题中的 $2\sum_{d>0}g_d\arctan(d/\eta)$，其极限是 $\pi\sum_{d>0}g_d$。另一方面，在 $\omega=d_*$ 将 (4.7) 再乘 $\eta$，只有正中心恰为 $d_*$ 的项分母是 $\eta^2$，它给出 $g_{d_*}$；其余项分母在极限非零，所以消失。峰高量级为 $1/\eta$ 不表示积分发散。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** 只需投影到 $d=\Delta$，其权为 $m=\tanh(\beta\Delta/2)$。在整周期区间内，
+$$
+\int_0^T f_1(t)e^{\mathrm{i}\Delta t}\,dt
+=\int_0^T\frac{e^{2\mathrm{i}\Delta t}-1}{2\mathrm{i}}\,dt
+=\frac{\mathrm{i}T}{2},\qquad
+\int_0^T f_2(t)e^{\mathrm{i}\Delta t}\,dt
+=\int_0^T\frac{e^{3\mathrm{i}\Delta t}-e^{-\mathrm{i}\Delta t}}{2\mathrm{i}}\,dt=0.
+$$
+代入 (4.9)，第一种的二阶系数为 $\Delta m T^2/4=\pi^2 m/\Delta$，第二种为零。对第二种只能得到本章的 $0\le W_\epsilon=O(|\epsilon|^3)$，并没有消掉所有可能的更高阶项，不能据此断言有限强度下严格零做功。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 写 $Z=\operatorname{diag}(1,-1)$、$m=\langle Z\rangle=\tanh(\beta\Delta/2)$。$B^\circ=Z-mI$ 仍然对角，全部谱权集中在零点；$Z^2=I$，故 $S_B=(1-m^2)\delta_0$。动力学不能重排概率，$\chi^{\mathrm{dyn}}_{BB}=0$；由 (5.3) 得 $\chi^{\mathrm{eq}}_{BB}=\beta(1-m^2)$。直接计算时，$H-hB$ 的两个能量的差为 $\Delta+2h$，因为 $-hbI$ 在两能量中相消。因此在新 Gibbs 态里 $B$ 的平均是
+$$
+b+\tanh(\beta\Delta/2+\beta h).
+$$
+在 $h=0$ 微分得到 $\beta(1-m^2)$，与 $b$ 无关。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 写 $p=1/(2+e^{-\beta\Delta})$ 为两个零能级各自的概率，$p_{\mathrm{exc}}=e^{-\beta\Delta}p$，则 $\langle B\rangle=0$。两个零能级相互之间的矩阵元为 $u$，虽是非对角元，仍给出两份零频权重 $p u^2$，所以 $S_B(\{0\})=2pu^2$。跨越 $\Delta$ 的矩阵元为 $v$，其正频差权为 $(p-p_{\mathrm{exc}})v^2$，得到
+$$
+\chi^{\mathrm{dyn}}_{BB}=\frac{2(p-p_{\mathrm{exc}})v^2}{\Delta},\qquad
+\chi^{\mathrm{eq}}_{BB}-\chi^{\mathrm{dyn}}_{BB}=2\beta pu^2.
+$$
+换到零能级的和、差基，原来的零能级块对角化为 $u,-u$，故两份零频平方权和不变。从新基到上能级的耦合分别为 $v/\sqrt2$、$-v/\sqrt2$，总模平方仍为 $v^2$。由此在新基里也能读出相同的三个量。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 对角的 $Z$ 部分都不进入 (4.3)，使用练习 4.2 的结果 $K_{XY}(u)=-2m\cos(\Delta u)$，$m=\tanh(\beta\Delta/2)$，直接积分得
+$$
+\chi_{AB}(\mathrm{i}\eta)=-\frac{2m\eta}{\eta^2+\Delta^2},\qquad
+\chi^{\mathrm{dyn}}_{AB}=0.
+$$
+两个中心化的保留块分别是 $A_\parallel=a(Z-mI)$、$B_\parallel=b(Z-mI)$，于是由 (5.3) 得 $\chi^{\mathrm{eq}}_{AB}=\beta ab(1-m^2)$。例如 $a=1,b=-1$ 时两种响应的差严格为负；自响应差为非负，并不意味着交叉配对逐项非负。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 热权重为 $p_0=8/13,\ p_1=4/13,\ p_2=1/13$。每个共轭对给一正一负两点，$B^\circ=B$，忽略的矩阵元没有贡献，故
+$$
+\begin{aligned}
+S_B&=\tfrac1{13}\bigl(8\delta_\Delta+4\delta_{-\Delta}
++32\delta_{3\Delta}+4\delta_{-3\Delta}\bigr),\\
+D_B&=\tfrac{\pi}{13}\bigl(4(\delta_\Delta-\delta_{-\Delta})
++28(\delta_{3\Delta}-\delta_{-3\Delta})\bigr).
+\end{aligned}
+$$
+负频与正频的权重比先是 $1/2$，再是 $1/8$，正合两条线的详细平衡。由 (5.10) 乘各正频点质量以 $2/(\pi\omega)$，得到 $\chi^{\mathrm{dyn}}_{BB}=8/(13\Delta)+56/(39\Delta)=80/(39\Delta)$。所有能级都不同且 $B$ 无对角元，所以 $B_\parallel=0$，此值也等于等温自响应。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 将 (5.11) 改写为
+$$
+\chi_{BB,g}(\mathrm{i}\eta)
+=\frac{2\tanh(\beta g/2)}{g}
+ \frac{1}{1+(\eta/g)^2}.
+$$
+第一因子趋于 $\beta$，所以 $r<+\infty$ 时结果是 $\beta/(1+r^2)$，$r=+\infty$ 时是零。特别地 $\eta=g^2$ 与 $\eta=\sqrt g$ 都让两参数同时趋零，却分别让响应趋于 $\beta$ 和零。有限能隙处的零频读数保持一致的范围依赖这个能隙，不能在能隙消失时仍用一个与其无关的零频近似。
+
+</div>

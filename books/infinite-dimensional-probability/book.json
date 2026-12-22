@@ -34,6 +34,16 @@
       "title": "第四章　高斯测度的平移与 Cameron–Martin 空间"
     },
     {
+      "id": "gaussian-kernel-continuous-paths",
+      "file": "05_gaussian_kernel_continuous_paths.md",
+      "title": "第五章　协方差核怎样长成一条连续曲线"
+    },
+    {
+      "id": "gaussian-conditioning-finite-observations",
+      "file": "06_gaussian_conditioning_finite_observations.md",
+      "title": "第六章　用有限条读数更新一整条高斯曲线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

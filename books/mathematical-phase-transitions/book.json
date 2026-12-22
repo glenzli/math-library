@@ -29,6 +29,16 @@
       "title": "第三章　临界磁化为什么不是高斯涨落"
     },
     {
+      "id": "planar-ising-peierls-contours",
+      "file": "04_planar_ising_peierls_contours.md",
+      "title": "第四章　二维近邻 Ising 模型：边界为什么能穿过一整个方盒"
+    },
+    {
+      "id": "high-temperature-ising-boundary-contraction",
+      "file": "05_high_temperature_ising_boundary_contraction.md",
+      "title": "第五章　高温下，边界差异怎样一层层变小"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

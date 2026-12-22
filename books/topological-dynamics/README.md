@@ -15,6 +15,8 @@
 
 7. [极小性、有界回返与 Sturmian 编码](07_minimality_and_sturmian_coding.md)
 8. [一致时间平均与唯一遍历](08_unique_ergodicity_and_uniform_averages.md)
+9. [符号熵与变分原理](09_symbolic_entropy_and_variational_principle.md)
+10. [Parry 测度与最大熵的唯一性](10_parry_measure_and_unique_maximum_entropy.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,4 +24,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第七、八章从无理旋转构造 Sturmian 子移位，先找有界回返，再精确读出各字块的频率。后续可讨论拓扑熵与不变测度的关系，以及间断编码如何改变因子映射的性质。
+第七、八章从无理旋转构造 Sturmian 子移位，先找有界回返，再精确读出各字块的频率。第九章从字块熵证明有限字母子移位的变分原理，第十章用 Parry 测度刻画原始一步移位的最大熵。后续可讨论一般因子上的测度提升、间断编码与非唯一最大熵的例子。

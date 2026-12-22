@@ -49,6 +49,16 @@
       "title": "第七章　置换的循环与 Poisson 极限"
     },
     {
+      "id": "lagrange-inversion-and-labelled-trees",
+      "file": "08_lagrange_inversion_and_labelled_trees.md",
+      "title": "第八章　Lagrange 反演与带标号树"
+    },
+    {
+      "id": "prufer-codes-and-prescribed-forests",
+      "file": "09_prufer_codes_and_prescribed_forests.md",
+      "title": "第九章　Prüfer 双射与指定森林"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

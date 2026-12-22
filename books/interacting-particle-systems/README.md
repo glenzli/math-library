@@ -11,6 +11,8 @@
 3. [两组粒子一起走时为什么可以保持包含](03_attractiveness_basic_coupling.md)
 4. [固定粒子数与伯努利平衡能有多像](04_canonical_and_product_equilibria.md)
 5. [用少数向前的粒子读出整套系统的相关](05_exclusion_duality_and_correlations.md)
+6. [完全图上的排斥过程多久忘掉初态](06_complete_graph_exclusion_mixing.md)
+7. [复制颜色的演化能从祖先倒着读](07_voter_consensus_coalescent.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-固定粒子数与独立平衡之间的区别见第四章；粒子对偶、时空相关及非平衡负相关见第五章。
+固定粒子数与独立平衡之间的区别见第四章；粒子对偶、时空相关及非平衡负相关见第五章。 第六章比较完全图的谱隙与直接耦合给出的混合界。第七章由有限复制模型的合并对偶理解共识和相关。后续可读更一般图上的谱与混合、复制模型在大图上的行为。

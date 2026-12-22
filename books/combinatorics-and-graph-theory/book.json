@@ -74,6 +74,16 @@
       "title": "第十二章　反链与对称链分解"
     },
     {
+      "id": "intersecting-families-and-erdos-ko-rado",
+      "file": "13_intersecting_families_and_erdos_ko_rado.md",
+      "title": "第十三章　等大小相交族与 Erdős–Ko–Rado 定理"
+    },
+    {
+      "id": "bollobas-set-pairs-and-exterior-algebra",
+      "file": "14_bollobas_set_pairs_and_exterior_algebra.md",
+      "title": "第十四章　Bollobás 集合对不等式：怎样数相互排斥的见证"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

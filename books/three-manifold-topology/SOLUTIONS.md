@@ -298,3 +298,107 @@ $$
 把 $T_f$ 同胚到 $S^1\times T_{\mathrm{conj}}$，逆由反向组合坐标给出。$T_{\mathrm{conj}}$ 是圆周按反射作成的映射环面：把圆周先写为区间两端相合，再将顶底以反向粘合，得到 Klein 瓶的方形模型。因此这个总空间是圆周与 Klein 瓶的积，纤维定向随底圆一周反转，三维总空间不可定向，和 $H_3=0$ 一致。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 两函数的度数都是 $3$，因为 $2\sin\theta$ 在一整周中的增量为零。在外块用恒等，在盘块的极坐标 $(re^{i\theta},u)$ 用
+$$
+(re^{i\theta},u)\longmapsto
+(re^{i\theta},\,e^{2ir\sin\theta}u).
+$$
+相位因子在 $r=0$ 取值 $1$ 并连续，反向将指数取负即可。外侧读数由 $\gamma_1e^{2i\sin\theta}=\gamma_0$ 恰好吻合，所以这是从 $\gamma_0$ 粘法到 $\gamma_1$ 粘法的主丛同构。由 $g=2,e=3$，一阶同调是 $\mathbb Z^4\oplus\mathbb Z/3$，且无截面。$\bar z^3$ 的度数为 $-3$，与 $3$ 不同，所以即使它们的一阶同调相同，也不是覆盖定向底面恒等的主丛同构。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 写 $\mu_4=\{t\in S^1:t^4=1\}$。对 $z\in S^1$ 定义商丛的作用 $[p]\cdot z=[pt]$，其中 $t^4=z$。换根或换 $p$ 的代表元只会在轨道内改动，故定义良好；局部相位坐标把它写成乘法。原坐标 $(x,u)$ 到商坐标是 $(x,u^4)$，所以它是四层覆盖：在新圆的短弧上有四条不交的连续四次根分支，分别给出四张逆图。跨盘边界由 $u_B=\gamma u_D$ 变成 $u_B^4=\gamma^4u_D^4$，所以新丛拼接整数为 $4(-2)=-8$，一阶同调为 $\mathbb Z^2\oplus\mathbb Z/8$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 在目标环面选一个足够小的盘 $D$，其完整逆像由六个不交的盘构成：第一坐标有三种逆分支，第二坐标有两种。在原丛的盘外截面和盘内截面上作拉回，得到六处的拼接函数 $\gamma\circ F$。每个逆像盘到 $D$ 都是定向反转的局部同胚，因坐标线性部分为 $\operatorname{diag}(3,-2)$；所以按正向读取每个逆像盘的边界，$F$ 的边界度数为 $-1$。每盘贡献 $-2$，多盘相加得 $-12$。因此一阶同调为 $\mathbb Z^2\oplus\mathbb Z/12$。负号来自底面定向，每条纤维本身的正向没有反转。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 由 $[a,b]=h^{-e}$ 得 $ba=abh^e$，而 $h$ 居中。反复交换相邻生成元，并对负幂使用同一关系的逆，得到 $b^n a^{m'}=a^{m'}b^n h^{e n m'}$。所以每个词都能重排成所给形式，乘法为
+$$
+(m,n,k)(m',n',k')=(m+m',\,n+n',\,k+k'+e n m').
+$$
+若两个标准词相等，先投影到 $\pi_1(T^2)=\mathbb Z^2$ 得 $m,n$ 相同；再用定理 6.3 中 $h$ 的无限阶得到 $k$ 相同。这证明唯一性。分别与 $a$、$b$ 作乘法比较，居中的充要条件是 $en=em=0$。由 $e\ne0$，中心恰为 $\langle h\rangle$。任意两标准词的交换子等于 $h^{e(nm'-n'm)}$，而 $[a,b]=h^{-e}$，故交换子子群等于 $\langle h^e\rangle$。所以交换化确实让纤维从无限阶变为阶 $|e|$。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 主丛在每块的底面方向和纤维方向都相容，边界过渡保持这两种方向，所以总空间闭、连通且可定向。故 $H_0(P;\mathbb Z)=H_3(P;\mathbb Z)=\mathbb Z$，高于三维的同调为零。对偶把 $H_2(P;\mathbb Z)$ 同构到 $H^1(P;\mathbb Z)$。泛系数正合列最左项是 $\operatorname{Ext}^1_{\mathbb Z}(H_0(P;\mathbb Z),\mathbb Z)=0$，所以
+$$
+H_2(P;\mathbb Z)\cong
+\operatorname{Hom}(H_1(P;\mathbb Z),\mathbb Z)
+\cong
+\begin{cases}
+\mathbb Z^{2g}, & e\ne0,\\
+\mathbb Z^{2g+1}, & e=0.
+\end{cases}
+$$
+$H_1$ 则如 (6.6)。有限群到无挠群 $\mathbb Z$ 的每个同态都为零，故 $H_1$ 的有限循环因子在这一步消失，而不是在 $H_2$ 中另添一个循环因子。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 第一组给 $c=-\mu-2\lambda$、$h=3\mu+5\lambda$，故 $5c+2h=\mu$。底盘坐标为 $w^5u^{-3}$。取 $F(w,u)=(wu,u)$，它的逆是 $(w,u)\mapsto(wu^{-1},u)$。第一组作用先转动再用 $F$，结果为 $(t^{3+5}wu,t^5u)$，等于第二组先用 $F$ 再转动；新底坐标为 $(wu)^5 u^{-8}=w^5u^{-3}$。第一组边界角度 $(\theta,\eta)$ 对应 $(w,u)$ 的两个指数（除去 $2\pi i$）分别为 $-\theta+3\eta$、$-2\theta+5\eta$。用 $F$ 后第一指数变为 $-3\theta+8\eta$，第二不变，正是第二组参数式。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 由 $7-2k_1=1$ 和 $-4-3k_2=2$，取 $k_1=3,k_2=-2$。总和为零要求 $k_3=-1$，于是 $\beta_3'=2-(-1)=3$。这组整数由引理 6.1 可实现，并且前两者的规范余数唯一。故新的数据为 $(2,1),(3,2),(1,3)$，而
+$$
+\varepsilon=\frac72-\frac43+2=\frac16(21-8+12)=\frac{25}{6}
+=\frac12+\frac23+3.
+$$
+若保持前两个规范值，$k_1,k_2$ 已固定；要让第三个系数变成零得改用 $k_3=2$，此时总和为 $3$ 而不是零，不能由一个外块截面变化产生。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 在余下生成元的交换群中，$c_1+c_2=0$，故可消去 $c_2=-c_1$；第一条填盘关系消去 $h=-3c_1$。第二条变成 $-3c_1-3c_1=0$，即 $6c_1=0$。这些是整数代换，不会添入新的关系。于是
+$$
+H_1(M;\mathbb Z)=\mathbb Z^2\oplus\mathbb Z/6,\qquad
+[h]=-3[c_1],
+$$
+其中 $[h]$ 恰为二阶元。确实 $\varepsilon=2/3$，余核阶为 $3\cdot3\cdot(2/3)=6$，而 $L|\varepsilon|=3\cdot(2/3)=2$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 用第一条填盘关系代去 $h=-2c_1$。改记 $x=c_2-c_1,\ y=c_3+c_1,\ z=c_4+c_1$，这是对剩下的四个生成元作整系数可逆换基。其余三个填盘关系成为 $2x=2y=2z=0$，总边界关系成为 $x+y+z=0$。消去 $z=-x-y$ 后，$2z=0$ 已由前两条推出，故
+$$
+H_1(M;\mathbb Z)\cong
+\mathbb Z[c_1]\oplus(\mathbb Z/2)[x]\oplus(\mathbb Z/2)[y].
+$$
+$[h]=-2[c_1]$ 有无限阶。虽然 $\varepsilon=1/2+1/2-1/2-1/2=0$，每个填盘模型的重数却为 $2$，由命题 7.2 后的局部阻碍，没有截面。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 环带的两条剪口都按被剪的盘定向，因此穿过环带把 $c_1$ 送成 $-c_2$，把 $h$ 送成 $h$。环带乘圆只有产品领圈的作用，所以可将两个实心环面直接按这条配对粘合。第一块的子午线为 $3c_1+h$；送到第二块后成为 $-3c_2+h$。用第二块的第一组解，
+$$
+c_2=-\mu_2-2\lambda_2,\qquad h=3\mu_2+5\lambda_2,
+$$
+故子午线送成 $6\mu_2+11\lambda_2$。第一个系数是在第二章记号中的 $q$，第二个是 $p$，得 $M(11,6)$。这里两块的边界基换矩阵都是行列式 $1$，中间的环带换向在 $(c,h)$ 坐标中是 $\operatorname{diag}(-1,1)$，所以总体配对恰有行列式 $-1$。
+
+若第二块改用 $(-3,8)$，则 $c_2=-3\mu_2-2\lambda_2$、$h=8\mu_2+5\lambda_2$，送来的子午线是 $17\mu_2+11\lambda_2$。第二章的重参数化将 $q$ 增加 $p$ 而不变同胚型；这里 $17=6+11$，它正是本章 (7.4) 中同时把 $w$ 乘以 $u$ 的选择变化。
+
+</div>

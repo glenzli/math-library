@@ -39,6 +39,16 @@
       "title": "第五章　把竖直截线移到中间，再找最优凸体"
     },
     {
+      "id": "faber-krahn-via-level-set-rearrangement",
+      "file": "06_faber_krahn_via_level_set_rearrangement.md",
+      "title": "第六章　同面积的域，为什么圆盘的第一 Dirichlet 特征值最小"
+    },
+    {
+      "id": "hadamard-variation-of-first-dirichlet-eigenvalue",
+      "file": "07_hadamard_variation_of_first_dirichlet_eigenvalue.md",
+      "title": "第七章　第一 Dirichlet 特征值的 Hadamard 变分公式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

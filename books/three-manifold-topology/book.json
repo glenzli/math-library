@@ -39,6 +39,16 @@
       "title": "第五章　映射环面与沿圆周绕回的单值变换"
     },
     {
+      "id": "circle-bundles-and-clutching-euler-number",
+      "file": "06_circle_bundles_and_clutching_euler_number.md",
+      "title": "第六章　曲面上的主圆丛与拼接 Euler 数"
+    },
+    {
+      "id": "seifert-fibers-and-homology",
+      "file": "07_seifert_fibers_and_homology.md",
+      "title": "第七章　Seifert 纤维化与例外纤维的同调"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

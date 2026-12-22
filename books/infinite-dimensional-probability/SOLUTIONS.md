@@ -320,3 +320,96 @@ $$
 在 $\mu$ 下 $\ell_h$ 为 $\mathcal N(0,S)$。定理 4.3 证明里的几乎处处收敛子列既在 $\mu$ 下成立，也在与之等价的 $\mu_h$ 下成立。对 $\mu$ 几乎每个 $x$，因此可在子列上同时取 $\ell_{h,N}(x)$ 与 $\ell_{h,N}(x+h)$ 的极限；两者之差为 $S_N$，故 $\ell_h(x+h)=\ell_h(x)+S$。这给出 $\ell_h$ 在 $\mu_h$ 下的 $\mathcal N(S,S)$ 分布。所以 $\mu_h(A)=\Phi(\sqrt S/2)$，$\mu(A)=1-\Phi(\sqrt S/2)$。相减得到 $2\Phi(\|h\|_C/2)-1$，其中未多乘一个 $2$，因为题目使用的是概率差的上确界。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 在 $L^2([0,1])$ 中取 $g_t(u)=\mathbf1_{[0,t]}(u)-t$，其内积恰为 $\langle g_s,g_t\rangle=\min(s,t)-st$，故式（5.1）的每个和是某个有限向量和的平方范数，非负。取 $s\le t$，$g_t-g_s=\mathbf1_{(s,t]}-(t-s)$ 几乎处处，积分其平方得到 $(t-s)-(t-s)^2$，即 $d_K(s,t)^2=|t-s|-(t-s)^2$。迹由式（5.3）给出 $\int_0^1(t-t^2)\,dt=1/6$。例如这个差界足以由定理 5.2 取得每个 $\eta<1/2$ 的连续版本。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 取标准正态 $Z$，令 $X(t)=Z\sin(\pi t)$。任何有限组读数的线性组合仍是同一个 $Z$ 的常数倍，故中心高斯，它的核就是题给的函数。协方差迹为 $\mathbb E Z^2\int_0^1\sin^2(\pi t)dt=1/2$。而路径积分等于 $(2/\pi)Z$，所以方差为 $4/\pi^2$。总迹衡量所有方向合起来的能量，路径积分只测量函数 $\mathbf1$ 的投影；$\sin(\pi t)$ 与常函数不共线，所以这个投影并没有包含全部能量。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 每个二阶主子矩阵的对角线都为一，非对角项为 $\pm3/4$，因而两个特征值均为 $1\pm3/4>0$。但取 $a=(-1,1,1)^{\mathsf T}$，三个非对角交叉项（每对只算一次）都是 $-3/4$，故
+$$
+a^{\mathsf T}Ga=3+2(-3/4-3/4-3/4)=-3/2.
+$$
+若 $G$ 是三条随机读数的协方差，这就会是 $-X_1+X_2+X_3$ 的方差，却小于零，矛盾。逐对合法没有检验这三个变量同时作线性组合时的约束。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 三角脉冲支撑在 $[1/2-1/n,1/2+1/n]$，所以
+$$
+\mathbb E\|X_n\|_{L^2}^2=2\int_0^{1/n}(1-nu)^2du=\frac{2}{3n}.
+$$
+另一方面 $X_n(1/2)=Z$ 对每个 $n$ 都有相同的非退化正态律。若在 $C[0,1]$ 中依分布收敛到一条连续随机曲线，则在每个固定有理时点 $t\ne1/2$，由于脉冲最终不再覆盖该点，极限评价必为零。对这样的时点取可数交并用连续性，极限曲线几乎必然处处为零；但 $1/2$ 处的评价也是连续映射，极限评价必须具有 $Z$ 的分布，矛盾。这显示观察一个点与观察 $L^2$ 误差并不是同一种收敛。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 对布朗运动，
+$$
+(C\mathbf1)(s)=\int_0^s t\,dt+\int_s^1 s\,dt=s-s^2/2,\qquad
+\langle C\mathbf1,\mathbf1\rangle=1/3 .
+$$
+对布朗桥，积分核多减去 $st$，因此 $C\mathbf1$ 再减去 $s/2$，得到 $(s-s^2)/2$，总积分为 $1/12$。这两个二次型分别是 $\int_0^1 W(t)\,dt$ 和 $\int_0^1 (W(t)-tW(1))\,dt$ 的方差。桥把终点的分量减掉，剩下的路径面积方差更小。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** $S=1/2+1/4+1/4=1$，$CA^\ast$ 的非零坐标为 $(1/2,1/4)$，所以读数 $2$ 给出条件均值 $(1,1/2,0,\ldots)$。从前两坐标协方差减去列向量 $(1/2,1/4)^{\mathsf T}$ 与自身的外积，得到
+$$
+\begin{pmatrix}1/4&-1/8\\-1/8&3/16\end{pmatrix}.
+$$
+其余坐标与读数独立，仍保留原来方差 $2^{-j}$（$j\ge3$），与前两坐标的交叉协方差仍为零。原协方差迹为一，读数减少的迹为 $1/4+1/16=5/16$，故剩余迹 $11/16$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 记 $v=(1,2)^{\mathsf T}$、第一坐标方向为 $e_1$。有 $S=\lambda vv^{\mathsf T}$，在 $\operatorname{span}\{v\}$ 的特征值为 $5\lambda$，正交方向特征值为零，故 $S^\dagger=vv^{\mathsf T}/(25\lambda)$。又 $CA^\ast=\lambda e_1v^{\mathsf T}$，因此 $B=e_1v^{\mathsf T}/5$。有效读数形如 $y=x_1v$，给 $By=x_1e_1$，剩余协方差是 $C-\lambda e_1\otimes e_1$。第一坐标已确定，其他坐标的条件律与原边际一样；这同直接观测 $X_1=x_1$ 并无差别。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 记 $G=\langle X,h\rangle$。$\operatorname{Cov}(G,Y)=v$、$\operatorname{Var}Y=v+\tau^2$，所以给定 $Y=y$ 后
+$$
+\mathbb E[G\mid Y=y]=\frac{v}{v+\tau^2}\,y,\qquad
+\operatorname{Var}(G\mid Y=y)=v-\frac{v^2}{v+\tau^2}
+=\frac{v\tau^2}{v+\tau^2}.
+$$
+若噪声方差趋于零，均值对读数的系数趋于一，剩余方差为零，符合精确观测。若噪声方差趋于无穷，对每个固定 $y$，均值系数趋于零；剩余方差趋于先验方差 $v$。这个传感器几乎没有解释原有的不确定性。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 读数矩阵为 $S=\begin{pmatrix}1/2&1/2\\1/2&1\end{pmatrix}$，逆为 $\begin{pmatrix}4&-2\\-2&2\end{pmatrix}$。时刻 $1/4,3/4$ 的交叉向量分别为 $(1/4,1/4)^{\mathsf T}$ 和 $(1/2,3/4)^{\mathsf T}$，乘逆得到两行系数 $(1/2,0)$、$(1/2,1/2)$，故条件均值是 $(a/2,(a+b)/2)$。式（6.4）给两条边际剩余方差均为 $1/8$，交叉项是 $1/4-(1/2,0)(1/2,3/4)^{\mathsf T}=0$。所以它们在给定读数后的条件律为独立高斯；即使未给定读数时有正的协方差，也不矛盾。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 令 $J=\int_0^1 W_t\,dt$。确定网格的 Riemann 和在均方下趋向 $J$，与 $W_1$ 联合高斯，可对它和读数作有限维回归。由布朗运动核，
+$$
+\operatorname{Var}J=\int_0^1\int_0^1\min(s,t)\,ds\,dt=\frac13,\quad
+\operatorname{Cov}(J,Y)=\int_0^1 t\,dt=\frac12,\quad
+\operatorname{Var}Y=1+\tau^2 .
+$$
+因此给定 $y$ 的均值是 $y/[2(1+\tau^2)]$，方差为 $1/3-1/[4(1+\tau^2)]$。无噪声时，剩余就是布朗桥的路径积分，其核积分在练习 5.5 算得 $1/12$，与 $1/3-1/4$ 一致。
+
+</div>

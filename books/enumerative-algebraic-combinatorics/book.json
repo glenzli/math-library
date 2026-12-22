@@ -59,6 +59,16 @@
       "title": "第九章　矩阵 RSK 与两条 Cauchy 双射"
     },
     {
+      "id": "standard-tableaux-and-hook-lengths",
+      "file": "10_standard_tableaux_and_hook_lengths.md",
+      "title": "第十章　标准杨表与钩长公式"
+    },
+    {
+      "id": "skew-schur-and-hall-adjoint",
+      "file": "11_skew_schur_and_hall_adjoint.md",
+      "title": "第十一章　斜 Schur 函数与乘法的伴随"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

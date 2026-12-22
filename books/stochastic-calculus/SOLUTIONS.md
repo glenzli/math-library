@@ -612,3 +612,92 @@ $$
 展开乘积和，含任一有限变差过程增量的项都趋于零于概率：其各自的平方和趋零，另一过程的平方和在概率上有界，使用练习 6.5 的 Cauchy–Schwarz 控制即可。这包含两项都是有限变差的情形。剩余乘积和由推论 6.4 在 $L^1$ 中趋向 $\int_0^t f'(X_s)g'(X_s)H_s^2ds$。故总和有题述的概率极限。若 $X=B$，则 $H=1$；$f=\sin$、$g=\cos$ 时，该极限是 $-\int_0^t \sin B_s\cos B_s\,ds=-\tfrac12\int_0^t\sin(2B_s)\,ds$。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 由式（8.1），$B_{t\wedge\tau}=\int_0^t\mathbf1_{\{s\le\tau\}}\,dB_s$，该积分平方可积且均值为零。对未停止的 $B^2$ 用 Itô 公式再停止，得
+$$
+B_{t\wedge\tau}^2
+=2\int_0^t B_s\mathbf1_{\{s\le\tau\}}\,dB_s+(t\wedge\tau).
+$$
+在被保留的时段内 $|B_s|\le b$，积分均值为零，所以 $\mathbb E B_{t\wedge\tau}^2=\mathbb E(t\wedge\tau)\le b^2$。令 $t$ 增大，单调收敛推出 $\mathbb E\tau\le b^2$，因此停时有限几乎必然。连续性给出 $|B_\tau|=b$，再对左边用有界收敛，得到 $\mathbb E\tau=b^2$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 能量是 $\int_0^t e^{2s}ds=(e^{2t}-1)/2$，达到 $n$ 的第一次为 $\tfrac12\log(1+2n)$，故 $\tau_n=\min(n,\tfrac12\log(1+2n))$。在任一有限时段上，这是连续的确定函数，其平方时间积分有限；左端简单近似在 $L^2(ds\,d\mathbb P)$ 中收敛。因此普通积分已经存在，和能量局部化构造相合。等距给均值零，方差为 $(e^{2t}-1)/2$。方差随时间可以无界，不妨碍每个固定有限时段上的平方可积性。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 对任何有限 $T$，连续的 $B_s$ 沿路径在 $[0,T]$ 有界，所以 $e^{2B_s^2}$ 沿路径也有界。对 $s>0$，若对 $N(0,s)$ 的密度积分，则
+$$
+\mathbb E e^{2B_s^2}=(2\pi s)^{-1/2}\int_{\mathbb R}
+                 \exp\big((2-1/(2s))x^2\big)\,dx .
+$$
+它在 $s<1/4$ 时为 $(1-4s)^{-1/2}$，而在 $s\ge1/4$ 时发散。$T>1/4$ 时无限的时刻构成正长度区间，由 Tonelli 得期望能量无穷。不过仍可在能量刚达到 $n$ 时停止，分别使用平方可积积分，再在相容路径上拼接。这里失去的是全窗口的普通平方可积构造；没有因此证明所构造的局部鞅不是真鞅。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 此时 $Z_t=\exp(\int_0^t s\,dB_s-t^3/6)$。确定性函数的布朗积分为正态变量，其均值为零、方差为 $\int_0^t s^2ds=t^3/3$；这由简单近似的独立高斯和及平方可积极限得到。高斯指数矩给出 $\mathbb E Z_t=1$、$\mathbb EZ_t^2=e^{t^3/3}$，故方差为 $e^{t^3/3}-1$。虽然 $s$ 在无限时域无界，但在每个先选定的 $[0,T]$ 都有界于 $T$，因此命题 8.6 可分别应用。任意确定的 $s<t<\infty$ 均落在一个这样的窗口里，故鞅条件在整个半轴成立。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 停止后的鞅在时刻 $1$ 仍保持均值 $1$。若 $\rho_n<1$，连续性使停止值恰为 $n$；若此前未达到 $n$，时刻 $1$ 的值已是零。所以 $M_{1\wedge\rho_n}=n\mathbf1_{\{\rho_n<1\}}$，从均值得 $\mathbb P(\rho_n<1)=1/n$，二阶矩则为 $n^2/n=n$。对任意 $K>0$，选 $n>K$，便有 $\mathbb E[M_{1\wedge\rho_n}\mathbf1_{\{M_{1\wedge\rho_n}>K\}}]=1$。因此一致可积性失败，不能把逐路径极限带进期望；极限 $M_1=0$ 正好展示了这点。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** 初始近似 $X_t^{(0)}=x$。若 $X_t^{(j)}=x\sum_{i=0}^j(a t)^i/i!$，则
+$$
+X_t^{(j+1)}=x+\int_0^t a x\sum_{i=0}^j\frac{(a s)^i}{i!}ds
+=x\sum_{i=0}^{j+1}\frac{(a t)^i}{i!}.
+$$
+所以这个表达由归纳对所有 $j$ 成立。在每个有界时间区间，指数级数一致收敛到 $x e^{at}$。直接微分得导数为 $a x e^{at}$，且在零时刻取值 $x$，因此它也满足已知的常微分初值方程。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** 由式（9.3）的高斯积分，$\mathbb E X_t=e^{-2t}$，$\operatorname{Var}(X_t)=(9/4)(1-e^{-4t})$。从 $s$ 往 $t$，新积分独立于 $X_s$，故
+$$
+\operatorname{Cov}(X_s,X_t)=e^{-2(t-s)}\operatorname{Var}(X_s)
+=\frac94e^{-2(t-s)}(1-e^{-4s}).
+$$
+起点确定使初始方差为零；平稳方差 $9/4$ 是当 $t$ 增大时由噪声逐步积起的极限。若在时刻零便用平稳高斯分布抽取初值，衰减下来的初始方差正好填补式中缺少的 $(9/4)e^{-4t}$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** 平稳方差 $\sigma^2/(2\kappa)=1$。对采样间隔 $\Delta=1$，式（9.3）给递推系数 $e^{-\log2}=1/2$，创新方差为 $1-(1/2)^2=3/4$。相隔两次读数意味着相隔两个时间单位，按式（9.4）相关系数为 $e^{-2\log2}=1/4$。$\Delta=2$ 时新的递推系数也变成 $1/4$，创新方差为 $1-(1/4)^2=15/16$。较长采样间隔之间，保留下来的旧读数更少，在同样平稳方差下，变化中来自新噪声的比例更大。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** 写 $Z_t=\exp(\gamma B_t-\gamma^2t/2)$，第七章或命题 8.6 给出 $dZ_t=\gamma Z_t\,dB_t$。令 $X_t=x e^{at}Z_t$，用带确定因子 $e^{at}$ 的乘积公式即得 $dX_t=aX_t\,dt+\gamma X_t\,dB_t$，初值也是 $x$。每个有限时段内，指数鞅有有限的上确界二阶矩，故这确在定理 9.1 的唯一解类中。对同一噪声，
+$$
+X_t-\widetilde X_t=(x-y)e^{at}Z_t,\qquad
+\mathbb E|X_t-\widetilde X_t|^2=(x-y)^2 e^{(2a+\gamma^2)t}.
+$$
+最后一步用 $\mathbb E Z_t^2=e^{\gamma^2t}$。当 $x\ne y$，这个均方差恰在 $2a+\gamma^2<0$ 时衰减到零，等号时保持不变。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** 对 $t<c$，$X_t=(t-c)_+^2=0$，漂移为零。对 $t>c$，导数为 $2(t-c)$，恰等于 $2\sqrt{|X_t|}$。在 $c$ 本身两边导数也都为零，因此积分式在所有时刻成立。同理恒零过程满足积分等式。因为 $(\sqrt{|x|}-1)^2\ge0$，有 $2\sqrt{|x|}\le1+|x|$，满足线性增长。可是 $x>0$ 时 $(b(x)-b(0))/x=2/\sqrt x$ 随 $x\downarrow0$ 无界，故全局 Lipschitz 的假设失效。这里并非布朗积分带来了不唯一性，停在零处等多久就已经由漂移本身留出了自由度。
+
+</div>

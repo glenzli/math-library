@@ -10,6 +10,8 @@
 2. [一条带子能同时罩住整条分布函数吗](02_uniform_empirical_distribution_bands.md)
 3. [为什么整条经验误差曲线也收敛](03_empirical_bridge_functional_limit.md)
 4. [把分布函数的波动换算成分位数的波动](04_quantile_linearization.md)
+5. [把原样本变成一次新的抽样实验](05_empirical_bootstrap_and_conditional_clt.md)
+6. [同样用重抽样，为什么中位数可行而最大值不行](06_bootstrap_quantiles_and_endpoint_failure.md)
 
 [习题解答](SOLUTIONS.md)
 

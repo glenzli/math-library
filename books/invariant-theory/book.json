@@ -49,6 +49,16 @@
       "title": "第七章　二面体不变量与商映射的纤维"
     },
     {
+      "id": "torus-weights-and-monomial-invariants",
+      "file": "08_torus_weights_and_monomial_invariants.md",
+      "title": "第八章　代数环面的权与单项式不变量"
+    },
+    {
+      "id": "segre-and-veronese-torus-quotients",
+      "file": "09_segre_and_veronese_torus_quotients.md",
+      "title": "第九章　Segre 与 Veronese：两种代数环面商的纤维"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

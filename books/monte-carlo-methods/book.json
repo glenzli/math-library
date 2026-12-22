@@ -44,6 +44,16 @@
       "title": "第六章　每次都能查误差，不等于随时停都有同一保证"
     },
     {
+      "id": "random-shift-quadrature",
+      "file": "07_random_shift_quadrature.md",
+      "title": "第七章　把整张积分网格随机挪一下"
+    },
+    {
+      "id": "multilevel-cost-allocation",
+      "file": "08_multilevel_cost_allocation.md",
+      "title": "第八章　少做最贵的模拟，多做大小模型的差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -13,6 +13,8 @@
 5. [多项式的伊藤公式](05_ito_formula_polynomial.md)
 6. [连续的 Itô 积分与二次变差](06_continuous_ito_integral_and_quadratic_variation.md)
 7. [连续 Itô 过程的伊藤公式](07_ito_formula_for_continuous_ito_processes.md)
+8. [先在安全界内计算：停时、局部积分与局部鞅](08_stopped_integrals_local_martingales.md)
+9. [给定同一团噪声，随机微分方程有几个解](09_lipschitz_stochastic_differential_equations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,8 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
-
-1. 停时局部化与连续局部鞅
-2. 随机微分方程的存在唯一性
-3. 换测度与生成元
+第八章把确定时域上的 Itô 积分推广到停时局部化，并区分局部鞅与真鞅。第九章用 Picard 迭代构造全局 Lipschitz 的随机微分方程，通过 OU 模型连到离散时间序列。继续阅读时可研究局部条件与爆炸、换测度以及生成元。

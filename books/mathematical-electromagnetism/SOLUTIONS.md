@@ -249,3 +249,135 @@ $$
 此时 $a/t=b/\varepsilon_2$。两段势降分别是共同的 $D$ 乘上这两个系数，因而相等，均为 $V/2$。总场能则是 $V^2/[2(a/t+\kappa)]$。随着 $t$ 增大，分母严格减小，所以总场能严格增大。第一层场能项过了最大点以后虽会减少，第二层场能项却在增加，且增加得更多；第一层的变化不能代表总和的变化。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** 取 $\phi(x)=\rho_0 x(L-x)/(2\varepsilon)$。它的两个端点都为零，且 $-\varepsilon\phi''=\rho_0$，因此经分部积分满足弱方程，是定理 4.2 的唯一解。场能按单位面积为
+$$
+\tfrac12\int_0^L\varepsilon|\phi'|^2\,dx
+=\frac{\rho_0^2}{8\varepsilon}\int_0^L(L-2x)^2\,dx
+=\frac{\rho_0^2L^3}{24\varepsilon}.
+$$
+又有 $\int_0^L\rho_0\phi\,dx=\rho_0^2L^3/(12\varepsilon)$，所以 $\mathcal I(\phi)=-\rho_0^2L^3/(24\varepsilon)$。独取场能最小会给出恒零势，因为它以零达到非负下界。若 $\rho_0\ne0$，恒零势不满足弱方程：取一个非负非零的内部光滑测试函数，右端积分不为零，左端却为零。自由电荷的源项不可删。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** 式 (4.5) 中
+$$
+S=\frac{L}{\varepsilon_0}\ln2,\qquad
+\phi(x)=V\frac{\ln\bigl(2/(1+x/L)\bigr)}{\ln2},\qquad
+\mathcal E=\frac{\varepsilon_0 V^2}{2L\ln2}.
+$$
+直线试探势 $u(x)=V(1-x/L)$ 的导数为 $-V/L$，所以它的场能为
+$$
+\frac{\varepsilon_0 V^2}{2L^2}\int_0^L(1+x/L)\,dx
+=\frac{3\varepsilon_0 V^2}{4L}.
+$$
+由于 $V\ne0$，势的斜率 $-V/[L\ln2(1+x/L)]$ 不是常数，故 $u$ 与 $\phi$ 不同。两者同边界，定理 4.2 的平方差项严格正，因此直线势的能量严格较大。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 令 $w=\phi_1-\phi_2$，因边界类相同，$w\in H_0^1(\Omega)$。两条弱方程相减，再用 $w$ 测试：
+$$
+\varepsilon_{\min}\|\nabla w\|_2^2
+\le a_\varepsilon(w,w)
+=\int_\Omega(\rho_1-\rho_2)w\,dx
+\le L\|\rho_1-\rho_2\|_2\|\nabla w\|_2 .
+$$
+最后一步用了 Cauchy–Schwarz 和盒上的 Poincaré 估计。若 $\nabla w$ 为零，不等式已成立；否则除以 $\varepsilon_{\min}\|\nabla w\|_2$，得
+$$
+\|\nabla(\phi_1-\phi_2)\|_2
+\le (L/\varepsilon_{\min})\|\rho_1-\rho_2\|_2 .
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** 对零端点试探函数，有 $|v(a)|=\bigl|\int_0^a v'(x)\,dx\bigr|\le\sqrt a\,\|v'\|_2$，故右端所给泛函有界。记 $U=\phi(a)$，试取以 $(0,0),(a,U),(a+b,0)$ 为折点的分段直线，斜率分别为 $U/a$、$-U/b$。把它代入弱方程，左边是
+$$
+\left(\frac{\varepsilon_1}{a}+\frac{\varepsilon_2}{b}\right)U v(a),
+$$
+所以必须取 $U=\sigma/(\varepsilon_1/a+\varepsilon_2/b)$，此时该势满足所有测试式；唯一性仍由定理 4.2 的能量论证给出，因为它只要求右端泛函有界。两边的电位移沿右方向分别为 $D_1=-\varepsilon_1 U/a$、$D_2=\varepsilon_2 U/b$，因此 $D_2-D_1=\sigma$。场能为 $\tfrac12(\varepsilon_1/a+\varepsilon_2/b)U^2=\sigma U/2$；也可直接以 $\phi$ 作测试得到同一数值。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** 固定 $\delta>0$ 时，所给势连续，其分段导数有界，故属于 $H^1$，且确有给定的两个端点值。左段斜率为零，右段斜率为 $-1/[x\ln(1/\delta)]$。于是场能为
+$$
+\frac12\int_\delta^1 x\,\frac{dx}{x^2\ln(1/\delta)^2}
+=\frac1{2\ln(1/\delta)}.
+$$
+令 $\delta\downarrow0$，能量趋于零；由于场能对所有试探势都非负，下确界是零。若某个 $H^1$ 势达到零能量，因 $x>0$ 几乎处处，其弱导数必须几乎处处为零，故绝对连续代表是常函数。这与两端分别为 $1,0$ 矛盾。因此下确界不可达；逐点正的介电率不能替代定理 4.2 的一致正下界。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 由式 (5.5)，
+$$
+Q_0=3(2-1)+2(2-0)=7,\quad
+Q_1=3(1-2)+(1-0)=-2,\quad
+Q_2=2(0-2)+(0-1)=-5.
+$$
+势差平方的写法给出 $E=\tfrac12(3\cdot1^2+2\cdot2^2+1\cdot1^2)=6$；由式 (5.4)，$E=(2\cdot7+1\cdot(-2)+0\cdot(-5))/2=6$。三电势同时加 $4$，所有差值不变，故电荷不变；能量在矩阵写法中只额外得到 $4(Q_0+Q_1+Q_2)/2=0$。这两条理由分别体现了边势差形式和矩阵的常数零模。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 令径向坐标为 $r$，满足两个端点值的无源径向势是
+$$
+\phi(r)=V_0+(V_1-V_0)
+\frac{r^{-1}-b^{-1}}{a^{-1}-b^{-1}},\qquad a<r<b.
+$$
+它的径向通量乘球面面积不变，在区域里满足无源方程，且有正确的边界值，故由定理 4.2 唯一。在内球面，介质区域的外法向为 $-\mathbf e_r$，所以
+$$
+Q_1=-4\pi a^2\varepsilon\,\phi'(a)
+   =\frac{4\pi\varepsilon}{a^{-1}-b^{-1}}(V_1-V_0).
+$$
+外球面的外法向为 $\mathbf e_r$，故 $Q_0=4\pi b^2\varepsilon\,\phi'(b)=-Q_1$。于是按 $0,1$ 排列的电容矩阵为
+$$
+C=\frac{4\pi\varepsilon ab}{b-a}
+\begin{pmatrix}1&-1\\-1&1\end{pmatrix}.
+$$
+前面的系数为正，这张矩阵的零空间恰为 $V_0=V_1$，即共同平移电势的常向量。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 第一组测量给出第 $1$ 列 $(-3,5,-2)^\top$。第二组给出 $C_{02}=-4$；由对称性 $C_{20}=-4,C_{12}=C_{21}=-2,C_{01}=C_{10}=-3$。行和为零依次补得 $C_{00}=7,C_{22}=6$，因此
+$$
+C=\begin{pmatrix}7&-3&-4\\-3&5&-2\\-4&-2&6\end{pmatrix}.
+$$
+非对角项非正，固定第 $0$ 块后留下的子块的首主子式是 $5>0$、行列式是 $5\cdot6-(-2)^2=26>0$，故子块正定。用两列线性组合得 $Q=2(-3,5,-2)^\top-(-4,-2,6)^\top=(-2,12,-10)^\top$，所以 $E=(2\cdot12+(-1)(-10))/2=17$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 记 $w=V_2$。由式 (5.5)，$Q_2=bw+d(w-V)$。令它为零，得 $w=dV/(b+d)$，再代入 $Q_1=aV+d(V-w)$，得到
+$$
+Q_1=\left(a+\frac{bd}{b+d}\right)V.
+$$
+另一种解法是写 $E(w)=\tfrac12\bigl[aV^2+bw^2+d(V-w)^2\bigr]$。其导数为 $(b+d)w-dV$，二次项系数严格为正，所以唯一最小点正是上述 $w$。代入得到 $E_{\min}=\tfrac12(a+bd/(b+d))V^2$，与读得的电荷比例相符。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 对任意固定的 $V$，两种介质的边界类相同，均无自由体电荷。将 (4.6) 的单调结论作用于它，得到 $E_2(V)-E_1(V)\ge0$，由 (5.4) 即 $V^\top(C_2-C_1)V\ge0$。
+
+但矩阵的这个二次型顺序不决定单个边权的顺序。令第一张系数表有 $c_{01}=c_{02}=c_{12}=2$，按 (5.5) 构造 $C_1$。设 $z=(1,1,-2)^\top$ 并取 $C_2=C_1+zz^\top$，则 $V^\top(C_2-C_1)V=(z^\top V)^2\ge0$。$z$ 的分量和为零，故两矩阵行和都为零。第二张表的三个边权为 $c_{01}=1,c_{02}=4,c_{12}=4$，仍都为正；按 (5.5)，两矩阵都半正定且仅有常数零模，删去一个参考坐标都正定。然而 $c_{01}$ 从 $2$ 降到 $1$。这个例子只检验二次型结论不能推出逐边比较，不声称某个实际几何一定能把材料变化实现为这两张表。
+
+</div>

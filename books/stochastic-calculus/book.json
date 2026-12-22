@@ -49,6 +49,16 @@
       "title": "第七章　连续 Itô 过程的伊藤公式"
     },
     {
+      "id": "stopped-integrals-local-martingales",
+      "file": "08_stopped_integrals_local_martingales.md",
+      "title": "第八章　先在安全界内计算：停时、局部积分与局部鞅"
+    },
+    {
+      "id": "lipschitz-stochastic-differential-equations",
+      "file": "09_lipschitz_stochastic_differential_equations.md",
+      "title": "第九章　给定同一团噪声，随机微分方程有几个解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

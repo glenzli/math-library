@@ -17,10 +17,13 @@
 8. [杨表行插入与排列的双射](08_young_tableau_row_insertion_and_permutations.md)
 9. [矩阵 RSK 与两条 Cauchy 双射](09_matrix_rsk_and_dual_cauchy_bijections.md)
 
+10. [标准杨表与钩长公式](10_standard_tableaux_and_hook_lengths.md)
+11. [斜 Schur 函数与乘法的伴随](11_skew_schur_and_hall_adjoint.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-第六章用 Cauchy 核比较几组对称函数基，第七章用互补子式和转置对合推导竖条乘法与对偶核。第八、九章建立杨表行插入、排列与矩阵 RSK 双射，并给出两条 Cauchy 恒等式的组合证明。后续可学习一般的 Schur 乘积系数。
+第六章用 Cauchy 核比较几组对称函数基，第七章用互补子式和转置对合推导竖条乘法与对偶核。第八、九章建立杨表行插入、排列与矩阵 RSK 双射，并给出两条 Cauchy 恒等式的组合证明。第十章将标准表计数变成倒阶乘行列式及直图形的钩长乘积；第十一章用斜杨表读取 Schur 乘法系数，并证明斜 Cauchy 恒等式。下一步可学习一般 Littlewood–Richardson 系数的杨表计数规则。

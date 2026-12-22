@@ -39,6 +39,16 @@
       "title": "第五章　用少数向前的粒子读出整套系统的相关"
     },
     {
+      "id": "complete-graph-exclusion-mixing",
+      "file": "06_complete_graph_exclusion_mixing.md",
+      "title": "第六章　完全图上的排斥过程多久忘掉初态"
+    },
+    {
+      "id": "voter-consensus-coalescent",
+      "file": "07_voter_consensus_coalescent.md",
+      "title": "第七章　复制颜色的演化能从祖先倒着读"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

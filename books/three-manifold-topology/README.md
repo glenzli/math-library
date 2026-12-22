@@ -13,11 +13,14 @@
 4. [Heegaard 图的交叉矩阵与整系数同调](04_heegaard_diagrams_and_intersection_matrices.md)
 5. [映射环面与沿圆周绕回的单值变换](05_mapping_tori_and_surface_monodromy.md)
 
+6. [曲面上的主圆丛与拼接 Euler 数](06_circle_bundles_and_clutching_euler_number.md)
+7. [Seifert 纤维化与例外纤维的同调](07_seifert_fibers_and_homology.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-第一章显式拆开三球面；第二章改换接缝斜率，算出透镜空间的基本群、同调及对角旋转商的边界坐标；第三章把一个实心环面填到给定外部空间上，区分子午线、首选经线与同调读数。第二、三章使用基本群、van Kampen 定理及 Mayer–Vietoris 正合列，可与《代数拓扑与同伦论》并读。第四章从更高属 Heegaard 分割面的两套子午线得到同调交叉矩阵；第五章把曲面沿圆周的单值变换写成映射环面的群关系与同调正合列。后续可读 Seifert 纤维化、不可压缩曲面与三维流形分解。
+第一章显式拆开三球面；第二章改换接缝斜率，算出透镜空间的基本群、同调及对角旋转商的边界坐标；第三章把一个实心环面填到给定外部空间上，区分子午线、首选经线与同调读数。第二、三章使用基本群、van Kampen 定理及 Mayer–Vietoris 正合列，可与《代数拓扑与同伦论》并读。第四章从更高属 Heegaard 分割面的两套子午线得到同调交叉矩阵；第五章把曲面沿圆周的单值变换写成映射环面的群关系与同调正合列。第六章把曲面主圆丛的过渡函数化为一个有符号的整数；第七章从 Seifert 实心环面模型的填盘斜率求整系数同调。后续可读不可压缩曲面与三维流形分解。
 
 ## 参考文献
 
@@ -27,3 +30,4 @@
 
 - Danny Calegari，[3-Manifolds, Chapter 0](https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf#page=6)，§1.3，查 Heegaard 分解、横盘图和由附着曲线读出的群表示。
 - Allen Hatcher，[Algebraic Topology, Chapter 2](https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html)，例 2.48，比较映射环面的同调正合列；[Notes on Basic 3-Manifold Topology, §2.2](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=47) 讨论环面丛和更细的分类。
+- Allen Hatcher，[Vector Bundles and K-Theory, §1.2](https://pi.math.cornell.edu/~Hatcher/VBKT/VB.pdf#page=24)，定理 1.6；[Notes on Basic 3-Manifold Topology, §2.1](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=33)，查 Seifert 实心环面的模型和纤维化分类。第六、七章使用自己的有向圈与斜率约定。

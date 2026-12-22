@@ -421,3 +421,131 @@ $$
 凸体闭合，所以每一个目标角度的旋转仍把每个点送入该凸体；对反向角也使用同一论证，得到任意旋转都把它映为自身。取最大半径上的一点，其完整轨道是一整圆周；借凸性便包含圆周内的圆盘，而最大半径又使它不超出该圆盘。若夹角取有理倍数 $\alpha=\pi/2$，非正方形的轴对齐矩形就关于相交的水平与竖直中线对称，但不是圆盘。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 对任何 $u\in H_0^1(\Omega)$，它限制到 $\Omega_j$ 后仍在 $H_0^1(\Omega_j)$ 中；这可先对紧支光滑函数验证，再由 $H^1$ 密度得到。由于各块互不相交，
+$$
+\int_\Omega|\nabla u|^2=\sum_j\int_{\Omega_j}|\nabla u|^2
+\ge(\min_j\lambda_1(\Omega_j))\sum_j\int_{\Omega_j}u^2 .
+$$
+反过来，在取最小值的一块上取其第一特征函数，向其余块延拓为零，便取得该下界。因此 $\lambda_1(\Omega)=\min_j\lambda_1(\Omega_j)$。
+
+令 $A_j=|\Omega_j|,A=\sum_j A_j$。第六章定理与圆盘的伸缩公式给出 $\lambda_1(\Omega_j)\ge \pi j_{0,1}^2/A_j$。若至少两块非空，则每个 $A_j<A$，且块数有限，故最小值仍严格大于 $\pi j_{0,1}^2/A$。若恰是两个等面积圆盘，各自的面积为 $A/2$，且各取上述不等式的等号；比值为 $2$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 忽略特征函数的符号归一化不影响商；取圆盘上正的 $u$ 且 $\int_{B_R}u^2=1$。令 $w(y)=u(T^{-1}y)$，则 $w\in H_0^1(TB_R)$ 且 $\int w^2=1$，因为 $|\det T|=1$。分子为
+$$
+\int_{B_R}\nabla u^{\mathsf T}T^{-1}T^{-\mathsf T}\nabla u\,dx
+=\operatorname{tr}\!\left(T^{-1}T^{-\mathsf T}
+               \int_{B_R}\nabla u\,\nabla u^{\mathsf T}\,dx\right).
+$$
+$u$ 径向，故括号中的积分矩阵在平面旋转下不变；可用旋转 $\pi/2$ 和它的对称性验证它是标量矩阵。其迹是 $\lambda_1(B_R)$，所以积分矩阵为 $\lambda_1(B_R)I_2/2$。将 $w$ 代入 Rayleigh 商得右侧上界，左侧下界来自等面积的 Faber–Krahn。
+
+对于题给的 $T$，迹的一半为 $(e^{-2t}+e^{2t})/2=\cosh(2t)$，故
+$$
+0\le\lambda_1(TB_R)-\lambda_1(B_R)
+\le\lambda_1(B_R)\big(\cosh(2t)-1\big)=O(t^2).
+$$
+这里只得到二阶的上界，没有计算真正的二阶系数。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 当 $0\le\tau\le R^2$，超水平集半径为 $\sqrt{R^2-\tau}$，故 $m(\tau)=\pi(R^2-\tau)$，$-m'=\pi$。该函数已经径向递减，它的重排就是自身，所以层积分为
+$$
+\int_0^{R^2}\frac{4\pi m(\tau)}{-m'(\tau)}\,d\tau=2\pi R^4.
+$$
+直接计算，$|\nabla u|^2=4r^2$，在圆盘积分也是 $2\pi R^4$。分母为
+$$
+\int_{B_R}u^2\,dx=2\pi\int_0^R(R^2-r^2)^2r\,dr=\pi R^6/3.
+$$
+故 Rayleigh 商为 $6/R^2$，给出 $j_{0,1}^2\le6$。若等号成立，试探函数本身达到（6.1）的下确界，必须满足第一特征方程。但 $-\Delta u=4$ 是常数，而 $\lambda_1u$ 不是常数，矛盾。故实际是不等号严格。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 当 $0\le\tau<1$，超水平集为半径 $1-\tau/2$ 的圆盘，故 $m(\tau)=\pi(1-\tau/2)^2$；$m(1)=0$，因为严格不等式排除了整个高度为 $1$ 的平台。因而 $m$ 在 $\tau=1$ 处跳下 $\pi/4$。对 $0<\tau<1$，水平圆周长 $2\pi(1-\tau/2)$、梯度模为 $2$，故 $b(\tau)=\pi(1-\tau/2)$，积分为 $3\pi/4$。
+
+余面积公式对梯度非零的区域计算得正是盘外的环带 $1/2<r<1$ 的面积 $3\pi/4$。梯度为零的核心盘不能用 $1/|\nabla u|$ 按通常水平集读出，其面积集中于单个高度 $1$。等价地，高度的面积分布在 $1$ 处有一个质量 $\pi/4$ 的原子；绝对连续部分才由上面的 $b$ 给出。第六章的第一特征函数没有正面积平台，所以那里的计算并未丢掉这笔面积。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 对紧支光滑试探函数固定 $y$，在区间 $(0,a)$ 用一维 Dirichlet 不等式，得 $\int |u_{x_1}|^2\,dx_1\ge(\pi/a)^2\int |u|^2\,dx_1$。在 $y$ 上积分；沿另一轴同理。用密度将两式延拓到 $H_0^1$，相加为
+$$
+\int|\nabla u|^2\ge\pi^2(a^{-2}+b^{-2})\int u^2.
+$$
+函数 $\sin(\pi x_1/a)\sin(\pi x_2/b)$ 两个方向都取等，故第一特征值恰为 $\pi^2(a^{-2}+b^{-2})$。由算术与几何平均不等式，$a^{-2}+b^{-2}\ge2/(ab)$，等号当且仅当 $a=b$；故正方形的最小谱值为 $2\pi^2/A$。同面积圆盘的值是 $\pi j_{0,1}^2/A<6\pi/A$，又因 $\pi>3$ 有 $6\pi/A<2\pi^2/A$。于是矩形族内的最优者仍严格输给圆盘。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 对任意常向量 $a$，平移族 $\Phi_t(x)=x+ta$ 的谱值不变，法向速度为 $a\cdot n$。由（7.5），$a\cdot\int_{\partial\Omega}g n\,ds=0$；$a$ 任意，故向量积分为零。二维绕原点转过角度 $t$ 的旋转族同样保持 Rayleigh 商，且 $\Phi_t(x)=x+tJx+O(t^2)$，法向速度是 $Jx\cdot n$，故第二个积分也为零。
+
+若把伸缩中心从原点换成 $a$，速度场由 $x$ 变为 $x-a$，右侧边积分的改变量是 $-a\cdot\int_{\partial\Omega}g n\,ds=0$。因此（7.7）的右端仍为 $2\lambda$，与伸缩的中心无关。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 初始速度 $X(x_1,x_2)=(x_1,-x_2)$。在 $x=(R\cos\theta,R\sin\theta)$ 上，$n=(\cos\theta,\sin\theta)$，故法向速度为
+$$
+v=R(\cos^2\theta-\sin^2\theta)=R\cos(2\theta).
+$$
+圆盘的第一特征函数径向，故 $g$ 常值；$\int_0^{2\pi}\cos(2\theta)\,d\theta=0$，从而谱导数为零。变形面积是 $(1-t^2)\pi R^2$，乘整体尺度 $s(t)=(1-t^2)^{-1/2}$ 后面积精确恢复。因 $s(t)=1+O(t^2)$，没有改变初始速度与（7.5）的导数。也可由修正后谱值为 $s(t)^{-2}\lambda_1(\Phi_t(B_R))=(1-t^2)\lambda_1(\Phi_t(B_R))$ 直接核对。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 在边界管邻域令 $X(z)$ 等于最近边界点的 $v n$ 乘一个径向截断函数，使边界上的 $X\cdot n=v$，再平滑延至全平面。取 $\Phi_t=\operatorname{id}+tX$，小 $t$ 时为微分同胚。因为 $v$ 零平均，$\Omega_t=\Phi_t(\Omega)$ 的面积与 $|\Omega|$ 相差 $O(t^2)$。定义 $\widehat\Omega_t=(|\Omega|/|\Omega_t|)^{1/2}\Omega_t$，则面积严格相同，初始法向速度仍为 $v$。由（7.5），
+$$
+\lambda_1(\widehat\Omega_t)
+=\lambda-t\int_{\partial\Omega}(g-\overline g)^2\,ds+o(|t|).
+$$
+$g$ 不恒定时，连续性使积分严格为正，故小的正 $t$ 下谱值下降。若 $X$ 只在内部作用，或更一般地 $X\cdot n=0$，则（7.5）给出的初始谱导数为零；后者并未断言任意这样的变形的高阶效应也为零。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 圆盘的正归一化第一特征函数径向，故边界上 $g=(\partial_n u)^2$ 是常量。而 $x\cdot n=R$，所以（7.7）化为 $g R(2\pi R)=2\lambda$，得 $g=\lambda/(\pi R^2)$。当法向速度是常数 $c$，Hadamard 导数为
+$$
+-cg(2\pi R)=-2\lambda c/R .
+$$
+同一个变形可直接写成半径 $R+tc$ 的圆盘，谱值为 $\lambda (R/(R+tc))^2$，其导数同样为 $-2\lambda c/R$。因此这个核对既检查了边界导数平方的归一化，也检查了外移导致谱值下降的符号。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 由矩形公式，
+$$
+\lambda_1(\Omega_t)=\frac{\pi^2}{a^2(1+\alpha t)^2}
+                    +\frac{\pi^2}{b^2(1+\beta t)^2},
+\qquad
+\lambda'_0=-2\pi^2(\alpha/a^2+\beta/b^2).
+$$
+在 $t=0$，归一化特征函数为 $u(x_1,x_2)=\frac{2}{\sqrt{ab}}\sin(\pi x_1/a)\sin(\pi x_2/b)$，因为两个正弦平方各积为边长的一半。初始速度场 $X=(\alpha x_1,\beta x_2)$。在左、下边，法向速度为零。在右边 $x_1=a$，$v=\alpha a$，并有
+$$
+\int_0^b(\partial_n u)^2\,dx_2
+=\frac{4\pi^2}{a^3b}\int_0^b\sin^2(\pi x_2/b)\,dx_2
+=\frac{2\pi^2}{a^3};
+$$
+上边 $x_2=b$ 同理给 $v=\beta b$、边积分 $2\pi^2/b^3$。含负号的贡献之和即 $-2\pi^2(\alpha/a^2+\beta/b^2)$，与精确导数一致。
+
+这里可直接求解域上的特征函数，而且能够逐边检查法向导数和其平方积分。一般有角区域的特征函数可能在角点附近缺少本章所用的边界正则性，不能由「角点本身的长度为零」就推断所有逼近中的边界项都正常；因此这只是该显例的独立核对，不是推出一般角域的 Hadamard 公式。
+
+</div>
