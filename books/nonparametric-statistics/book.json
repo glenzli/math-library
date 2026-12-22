@@ -24,6 +24,16 @@
       "title": "第二章　从局部计数到核密度估计"
     },
     {
+      "id": "kernel-regression",
+      "file": "03_kernel_regression.md",
+      "title": "第三章　从窗口中的读数估计一条回归曲线"
+    },
+    {
+      "id": "local-linear-regression",
+      "file": "04_local_linear_regression.md",
+      "title": "第四章　用局部直线修正边界偏差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

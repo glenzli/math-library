@@ -19,6 +19,16 @@
       "title": "第一章　尺度变换下的红移与膨胀率"
     },
     {
+      "id": "redshift-and-cosmological-distance-measures",
+      "file": "02_redshift_and_cosmological_distance_measures.md",
+      "title": "第二章　从红移到角直径距离与光度距离"
+    },
+    {
+      "id": "friedmann-fluids-and-expansion-histories",
+      "file": "03_friedmann_fluids_and_expansion_histories.md",
+      "title": "第三章　流体的状态方程与膨胀历史"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

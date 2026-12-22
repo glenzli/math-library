@@ -13,6 +13,8 @@
 5. [带模连续函数的分段线性逼近](05_constructive_uniform_approximation_polynomials.md)
 6. [从一致连续模构造 Bernstein 多项式](06_constructive_bernstein_approximation.md)
 7. [共用连续模与函数族的有限网](07_equiuniform_continuity_and_finite_nets.md)
+8. [从近似零点构造精确零点](08_exact_roots_from_separation_moduli.md)
+9. [带读数误差的收缩不动点](09_certified_contraction_fixed_points.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+后续可把区间上的误差证书推广到完备度量空间，并比较存在性和可计算性需要哪些资料。

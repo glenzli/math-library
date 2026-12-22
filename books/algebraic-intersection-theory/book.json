@@ -39,6 +39,16 @@
       "title": "第五章　射影平面里为何恰好数到次数的乘积"
     },
     {
+      "id": "orders-and-divisors-on-smooth-curves",
+      "file": "06_orders_and_divisors_on_smooth_curves.md",
+      "title": "第六章　光滑曲线上的零极阶与除子"
+    },
+    {
+      "id": "bidegrees-and-intersections-on-product-lines",
+      "file": "07_bidegrees_and_intersections_on_product_lines.md",
+      "title": "第七章　射影直线积上的双次数与交叉数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

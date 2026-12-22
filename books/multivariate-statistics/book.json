@@ -39,6 +39,16 @@
       "title": "第五章　Hotelling 检验与均值的置信椭球"
     },
     {
+      "id": "two-sample-hotelling",
+      "file": "06_two_sample_hotelling.md",
+      "title": "第六章　两组平均读数不同，怎样比较整组差值"
+    },
+    {
+      "id": "gaussian-discriminant-analysis",
+      "file": "07_gaussian_discriminant_analysis.md",
+      "title": "第七章　新观测更像哪组：线性与二次判别"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -7,6 +7,8 @@
 ## 正文
 
 1. [两颗不可分辨粒子的交换对称性](01_introduction_to_mathematics_of_quantum_statistics.md)
+2. [占据数基与固定粒子数的计数](02_occupation_bases_and_canonical_counting.md)
+3. [巨正则配分函数与单模式占据定律](03_grand_canonical_occupation_laws.md)
 
 [习题解答](SOLUTIONS.md)
 

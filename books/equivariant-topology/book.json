@@ -39,6 +39,16 @@
       "title": "第五章　类空间与 Borel 同伦商"
     },
     {
+      "id": "averaging-and-finite-group-equivariant-cohomology",
+      "file": "06_averaging_and_finite_group_equivariant_cohomology.md",
+      "title": "第六章　有限群的上同调平均与轨道商"
+    },
+    {
+      "id": "circle-actions-and-two-fixed-points",
+      "file": "07_circle_actions_and_two_fixed_points.md",
+      "title": "第七章　带权圆作用与两点之间的同余"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

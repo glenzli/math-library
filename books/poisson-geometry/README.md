@@ -10,12 +10,17 @@
 2. [正则 Poisson 括号怎样分出辛叶](02_regular_poisson_and_symplectic_leaves.md)
 3. [Lie–Poisson 括号与余伴随轨道](03_lie_poisson_and_coadjoint_orbits.md)
 
+4. [Weinstein 分裂与横向秩](04_weinstein_splitting_and_transverse_rank.md)
+5. [Dirac 括号与约束子流形](05_dirac_brackets_and_constraint_submanifolds.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-第一章用三维三重积看到，Poisson 括号的秩可以变化，Casimir 可以把运动限制在同一水平集。第二章把常秩区的 Hamilton 方向整理成切片，从括号恢复叶上的辛形式，再用带参数的 Moser 方法同时规范化各叶。第三章从 Lie 代数推出线性 Poisson 括号，用余伴随轨道处理一类秩可以变化的例子。后续可阅读一般秩变化处的 Weinstein 分裂与纵向、横向结构；本书的正则标准形不代替该定理。
+第一章用三维三重积看到，Poisson 括号的秩可以变化，Casimir 可以把运动限制在同一水平集。第二章把常秩区的 Hamilton 方向整理成切片，从括号恢复叶上的辛形式，再用带参数的 Moser 方法同时规范化各叶。第三章从 Lie 代数推出线性 Poisson 括号，用余伴随轨道处理一类秩可以变化的例子。第四章在秩变化处通过一对交换的 Hamilton 流逐对拆分辛方向，再读出横向秩和一阶稳定 Lie 代数。第五章用第二类约束构造 Dirac 括号，解释如何给实际横截面配上诱导结构。接下来可研究余切 Lie 代数丛、余等向约化和横向结构的线性化问题。
 
 ## 参考文献
 
-- Eckhard Meinrenken，[Introduction to Poisson Geometry](https://www.math.utoronto.ca/mein/teaching/MAT1341_PoissonGeometry/Poisson8.pdf)（2017 年讲义），§1.4、§3.2 可对照线性 Poisson 结构与辛叶，§8.6 可继续读一般分裂定理。本书沿用第一章 $X_f(g)=\{f,g\}$ 的约定。
+- Eckhard Meinrenken，[Introduction to Poisson Geometry](https://www.math.utoronto.ca/mein/teaching/MAT1341_PoissonGeometry/Poisson8.pdf)（2017 年讲义），§1.4、§3.2 可对照线性 Poisson 结构与辛叶，§8.6 为一般分裂定理的另一种证明，§3.6 可对照第五章的横截子流形。本书沿用第一章 $X_f(g)=\{f,g\}$ 的约定。
+
+- Alan Weinstein，[The local structure of Poisson manifolds](https://doi.org/10.4310/jdg/1214437787)，*Journal of Differential Geometry* 18（1983），第 2、4 节分别讨论分裂与线性近似。

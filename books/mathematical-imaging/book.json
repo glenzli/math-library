@@ -19,6 +19,16 @@
       "title": "第一章　离散图像的扩散和平滑"
     },
     {
+      "id": "finite-convolution-and-fourier-modes",
+      "file": "02_finite_convolution_and_fourier_modes.md",
+      "title": "第二章　一排像素的哪些变化会被卷积抹掉"
+    },
+    {
+      "id": "deconvolution-and-tikhonov-regularization",
+      "file": "03_deconvolution_and_tikhonov_regularization.md",
+      "title": "第三章　反卷积里，为什么不把每个读数拟合到底"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

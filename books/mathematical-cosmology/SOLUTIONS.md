@@ -126,3 +126,183 @@ $$
 不等式严格，是因为 $s_{\mathrm p}<T$，并且在整个 $[s_{\mathrm p},T)$ 上都有 $p/t>p/T$，权重 $1/a_{\mathrm p}(t)$ 也始终为正。
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 题解。** 例题 2.7 中无损光度距离为 $9\ell$，无损通量是 $F_{\mathrm o}=P_{\mathrm e}/[4\pi(9\ell)^2]$。现在实测 $F_{\mathrm{obs}}=F_{\mathrm o}/4$，按定义 2.5 反解得到
+$$
+D_{\mathrm L,obs}
+=\sqrt{P_{\mathrm e}/(4\pi F_{\mathrm{obs}})}
+=2\sqrt{P_{\mathrm e}/(4\pi F_{\mathrm o})}
+=18\ell.
+$$
+距离翻倍而非四倍，因为通量与距离平方成反比。题设没有改变光线方向和发射面面积与立体角的关系，按定义 2.3，理想几何上 $D_{\mathrm A}$ 仍为 $\ell$，并未变大。若由于变暗而无法实测角尺度，那是测量能见度问题，不是几何距离变了。定理 2.6 的无损假设在本题不成立，不能用它把新的表观光度距离和几何角直径距离强行等同。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 题解。** $H(t)\equiv h$，故对每个 $z\ge0$，命题 2.2 给出
+$$
+D_{\mathrm C}=\frac{cz}{h},\qquad T_{\mathrm{lb}}=\frac{\log(1+z)}h.
+$$
+于是由命题 2.4 与定理 2.6，
+$$
+D_{\mathrm A}=\frac ch\frac{z}{1+z},\qquad
+D_{\mathrm L}=\frac ch z(1+z).
+$$
+直接核对：命题 1.4 给 $e^{-h(s-t_0)}=1+z$，而定义 2.1 的时间积分为
+$$
+c\int_s^{t_0}e^{-h(t-t_0)}dt
+=\frac ch(e^{-h(s-t_0)}-1)=\frac{cz}h.
+$$
+在 $z=1$ 时，真实通量为 $P_{\mathrm e}/[4\pi D_{\mathrm C}^2(1+1)^2]$，除以错误的 $P_{\mathrm e}/(4\pi D_{\mathrm C}^2)$，得到 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 题解。** 将 $\mathcal H$ 代入命题 2.2：
+$$
+D_{\mathrm C}(z)=\frac c{H_0}\int_1^{1+z}v^{-m}\,dv
+=\frac c{H_0}
+\begin{cases}
+\big((1+z)^{1-m}-1\big)/(1-m),&m\ne1,\\
+\log(1+z),&m=1 .
+\end{cases}
+$$
+当 $m=2$，它化为 $(c/H_0)z/(1+z)$，故 $D_{\mathrm A}=(c/H_0)z/(1+z)^2$。其导数为
+$$
+D_{\mathrm A}'(z)=\frac c{H_0}\frac{1-z}{(1+z)^3}.
+$$
+所以在 $0\le z<1$ 上递增，在 $z>1$ 上递减，最大值唯一在 $z=1$ 取到，是 $c/(4H_0)$。$D_{\mathrm C}$ 仍对 $z$ 严格递增；角直径距离的下降来自发射时尺度额外乘了 $1/(1+z)$。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 题解。** 用命题 2.2 比较两种 $D_{\mathrm C}$，差除以 $c$ 为
+$$
+\int_0^z\left(\frac1{\mathcal H_1(\zeta)}-\frac1{\mathcal H_2(\zeta)}\right)d\zeta.
+$$
+括号连续非负；两个回望时间的差是对同一括号再乘正权 $1/(1+\zeta)$ 后积分，符号相同。命题 2.4 与定理 2.6 在固定 $z$ 分别把共动距离乘上同一个正数 $1/(1+z)$ 与 $1+z$，所以角直径距离与光度距离也有同样的不等式。
+
+若在 $[0,z]$ 上有一点使 $\mathcal H_1<\mathcal H_2$，连续性保证它在该区间内一段正长度的子区间也严格成立，即使这一点是端点。因此每个差都严格为正。若无这样的一点，两个膨胀率在 $[0,z]$ 上相等，四个差都为零。仅有 $H_0$ 相同，并不保证在积分所经过的整个区间相同。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 题解。** 若实现了这条角直径距离律，依据命题 2.4，$D_{\mathrm C}(z)=(1+z)L_*ze^{-z}$。对 $z$ 求导并与命题 2.2 比较：
+$$
+\frac c{\mathcal H(z)}=D_{\mathrm C}'(z)=L_*e^{-z}(1+z-z^2).
+$$
+由于正有限的 $\mathcal H$ 要求右边严格为正，在非负红移上只能取 $0\le z<z_{\max}=(1+\sqrt5)/2$，且候选值为
+$$
+\mathcal H_*(z)=\frac{c e^{z}}{L_*(1+z-z^2)}.
+$$
+当 $z=z_{\max}$，右边导数为零，并不是某个正有限 $\mathcal H$ 能达到的值；继续到 $z>z_{\max}$ 则导数为负。
+
+为证可实现性，把这个正光滑表达式保留在 $(-\eta,z_{\max})$ 上，其中 $\eta>0$ 足够小使 $\eta<1$ 且二次因子仍为正。定义
+$$
+\tau(z)=t_0-\int_0^z\frac{d\zeta}{(1+\zeta)\mathcal H_*(\zeta)}.
+$$
+$\tau'<0$，因此 $\tau$ 在其开像上有光滑反函数，记为 $z(t)$。令 $a(t)=(1+z(t))^{-1}$，则 $a(t_0)=1$、$a>0$，且由反函数导数，$a'/a=\mathcal H_*(z(t))>0$。这个 $a$ 可用命题 2.2，所得共动距离的导数恰为 $D_{\mathrm C}'(z)$，且在零红移都等于零，因此积分回到要求的 $D_{\mathrm C}$，再除以 $1+z$ 就回到给定 $D_{\mathrm A}$。这里的构造只要求一个平直的运动学模型，并不要求尺度因子来自第三章指定的成分方程。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 纯尘埃有 $\gamma=3/2$，纯辐射有 $\gamma=2$。在 $1+z=4$ 时，$\mathcal H(z)=H_0(1+z)^\gamma$ 分别给 $8H_0$ 和 $16H_0$。由推论 3.4，
+$$
+\begin{array}{c|c|c}
+ & T_{\mathrm{lb}}(3) & D_{\mathrm C}(3)\\ \hline
+\text{尘埃} & (1-4^{-3/2})/[(3/2)H_0]=7/(12H_0)
+            & (2c/H_0)(1-4^{-1/2})=c/H_0\\[3pt]
+\text{辐射} & (1-4^{-2})/(2H_0)=15/(32H_0)
+            & (c/H_0)(1-4^{-1})=3c/(4H_0).
+\end{array}
+$$
+在本书的归一化下，$D_{\mathrm C}$ 正是接收时的实际站距，故同样红移下纯尘埃模型的源站距更大；回望时间也更长。也可用练习 2.4 的比较法核对符号：对每个正红移，纯辐射模型的 $\mathcal H$ 更大，所以积分更小。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** $w=-4/3$ 给 $\gamma=-1/2$。由定理 3.3，
+$$
+a(t)=\left(1-\frac{H_0}{2}(t-t_0)\right)^{-2},\qquad
+-\infty<t<t_{\mathrm F}=t_0+\frac{2}{H_0}.
+$$
+因此未来剩余时间是 $2/H_0$，而 $q=\gamma-1=-3/2$，表示膨胀还在加速。对任一 $z\ge0$，令 $a(s)=1/(1+z)$，开正平方根后得
+$$
+1-\frac{H_0}{2}(s-t_0)=\sqrt{1+z},\qquad
+T_{\mathrm{lb}}(z)=\frac2{H_0}(\sqrt{1+z}-1).
+$$
+每个有限 $z\ge0$ 都给出一个有限的 $s\le t_0$；取命题 1.2 给出的共动距离便有相应径向观测，在 $z=0$ 取零距离的连续极限。随着 $z\to\infty$，$s\to-\infty$，故回望时间无界。这与未来端点有限不矛盾，两者考查的是同一时间解的相反两端。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 命题 3.2 给
+$$
+q=\frac{\rho_{\mathrm m}+2\rho_{\mathrm r}}{2(\rho_{\mathrm m}+\rho_{\mathrm r})}
+=\frac{\rho_{\mathrm m}}{\rho_{\mathrm m}+\rho_{\mathrm r}}\frac12
+ +\frac{\rho_{\mathrm r}}{\rho_{\mathrm m}+\rho_{\mathrm r}}.
+$$
+所以它是 $1/2$ 与 $1$ 按当时密度加权的平均，两密度相等时 $q=3/4$。给定参数下，命题 3.5 给 $a=\Omega_{\mathrm r}/\Omega_{\mathrm m}=1/4$，故 $z=3$。此时
+$$
+\mathcal H(3)
+=H_0(1/4)^{-2}\sqrt{1/5+(4/5)(1/4)}
+=16H_0\sqrt{2/5}.
+$$
+再代入距离式，得到
+$$
+D_{\mathrm C}(3)=\frac{3c}{2H_0(1+\sqrt{2/5})},\qquad
+D_{\mathrm L}(3)=4D_{\mathrm C}(3)=\frac{6c}{H_0(1+\sqrt{2/5})}.
+$$
+两密度相等并不等于两个成分对 $q$ 的加权数值相同：辐射的系数是 $1$，尘埃的是 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 记 $r=\Omega_{\mathrm r}$、$m=\Omega_{\mathrm m}=1-r$，其中 $r,m\in[0,1]$。由命题 3.2 和 3.5，年龄积分为
+$$
+T_{\mathrm{age}}=\frac1{H_0}\int_0^1\frac{u\,du}{\sqrt{r+mu}}.
+$$
+因为 $u\le r+mu\le1$（$0<u\le1$），被积函数夹在 $u$ 和 $\sqrt u$ 之间，故积分收敛，积分上下界分别是 $1/2$ 与 $2/3$。当 $0<r<1$，对 $0<u<1$ 两个界都严格；当 $r=1$，取下界；当 $r=0$，取上界。
+
+若 $m>0$，换元 $v=\sqrt{r+mu}$，则 $du=2v\,dv/m$ 且 $u=(v^2-r)/m$，所以
+$$
+T_{\mathrm{age}}
+=\frac{2}{H_0m^2}\int_{\sqrt r}^1(v^2-r)\,dv
+=\frac{2(1-3r+2r^{3/2})}{3H_0(1-r)^2}.
+$$
+这一步在 $r=0$ 时可以先对正下限作换元再令下限趋零，所得相同。分子有因式 $(1-\sqrt r)^2(1+2\sqrt r)$，分母中的 $(1-r)^2=(1-\sqrt r)^2(1+\sqrt r)^2$。约分后
+$$
+T_{\mathrm{age}}=\frac{2(1+2\sqrt r)}{3H_0(1+\sqrt r)^2}.
+$$
+它在 $r=0$ 给出 $2/(3H_0)$，并在 $r\uparrow1$ 时趋于 $1/(2H_0)$。完全辐射的情形直接积分也是 $1/(2H_0)$，所以约分后的式子适用于两个纯成分端点，无须在 $r=1$ 处使用原来的零分母。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 尘埃为 $P_{\mathrm m}=0$，真空能量为 $P_\Lambda=-\rho_\Lambda$，故加速度式中 $\sum_j(\rho_j+3P_j)=\rho_{\mathrm m}-2\rho_\Lambda$。由密度规律，这个量除以正的总初始能量密度等于
+$$
+\Omega_{\mathrm m}a^{-3}-2\Omega_\Lambda.
+$$
+它随 $a>0$ 严格递减，由 $+\infty$ 趋向 $-2\Omega_\Lambda<0$。因 $a$ 随时间增加而且加速度式有负的系数，早期加速度为负，转折后为正，且只有一次转折。给定的两个分数在 $a(t_0)=1$ 给 $1/3-4/3=-1<0$，所以现在的加速度为正。解零点得
+$$
+a_{\mathrm{tr}}=\left(\frac{\Omega_{\mathrm m}}{2\Omega_\Lambda}\right)^{1/3}
+=4^{-1/3},\qquad z_{\mathrm{tr}}=4^{1/3}-1.
+$$
+一般正参数下，转折在观察时刻之前恰当且仅当 $a_{\mathrm{tr}}<1$，即 $\Omega_{\mathrm m}<2\Omega_\Lambda$。等号对应现在，反向不等式对应未来转折，未来转折不能作为当前收到的某个过去发射事件。
+
+</div>

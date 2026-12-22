@@ -9,6 +9,8 @@
 1. [小参数前的导数能直接删掉吗](01_introduction_to_asymptotic_model_reduction.md)
 2. [内层和外层近似怎样在同一方程接合](02_matched_layer_model.md)
 3. [周期振荡什么时候能用平均效应代替](03_averaging_periodic_forcing.md)
+4. [快变量在追慢变量，慢变量也会被它推走](04_coupled_fast_relaxation.md)
+5. [给慢图加一阶补偿，能省下一阶误差吗](05_first_order_slow_graph_correction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -17,3 +19,7 @@
 各章从所需先修与可检验的例子出发。
 
 下一批章节依学科主线安排如下。
+
+1. 有多维慢变量时的稳定快子系统
+2. 初始层引起的慢初值修正
+3. 远离与接近临界点时的降阶差别

@@ -12,10 +12,19 @@
 4. [自由作用、覆盖与链转移](04_free_actions_coverings_and_transfer.md)
 5. [类空间与 Borel 同伦商](05_classifying_spaces_and_borel_quotients.md)
 
+6. [有限群的上同调平均与轨道商](06_averaging_and_finite_group_equivariant_cohomology.md)
+7. [带权圆作用与两点之间的同余](07_circle_actions_and_two_fixed_points.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-下一步可用 Borel 纤维列计算等变上同调，区分不动点与同伦不动点，再比较记录所有固定集的其他等变理论。
+第五章构造类空间与 Borel 同伦商。第六章在群阶可逆时用覆盖转移算出不变上同调，再用模二反射说明系数条件为何不可忽略。第七章从圆群类空间和有限稳定子出发，算出带权射影直线的固定点同余与局部化。后续可进入 Borel 纤维列的谱序列、高维环面作用与更一般的固定点局部化。
+
+## 补充参考
+
+- Allen Hatcher，[Algebraic Topology，第三章 §3.G](https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html)，可比较有限覆盖的转移、不变上同调与系数条件。
+- William Fulton、Dave Anderson，[Equivariant Cohomology in Algebraic Geometry](https://people.math.osu.edu/anderson.2804/eilenberg/)，第一、二、四讲可对照圆群类空间、Borel 上同调与固定点限制。注意左、右作用的约定对关联线丛权重符号的影响。
+- Allen Hatcher，[Vector Bundles and K-Theory](https://pi.math.cornell.edu/~hatcher/VBKT/VB.pdf)，§3.2 说明如何由圆盘丛与球面丛的长正合列推出 Gysin 序列。

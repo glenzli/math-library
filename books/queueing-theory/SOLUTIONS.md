@@ -415,3 +415,104 @@ $$
 第一个极限不是临界点的平稳概率。根据命题 5.8，$a=c$ 时无限等候系统没有平稳人数分布；有极限的是从可平稳的参数一侧算出的概率。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 从 $1$ 开始，逐步取正部给 $(W_1,W_2,W_3,W_4,W_5)=(3,2,5,0,1)$；从 $0$ 开始，则为 $(2,1,4,0,1)$。第一次相等在 $n=4$，共同值为零。式（6.2）在 $n=4$ 的非初始候选量为 $0,-5,3-5,-1+3-5$，最大值是零；全段净输入是 $-1$，故初始项分别为 $1-1=0$、$0-1=-1$，两次取最大值都得到零。之后使用同一输入，所以已经合并的两条路径不会再次分开。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 若 $s<a$，记 $d=a-s>0$，式（6.1）成为 $W_{n+1}=(W_n-d)_+$，归纳得 $W_n=(w-nd)_+$。它最迟在 $n=\lceil w/d\rceil$ 时到达零，零态保持不变，唯一不变概率为 $\delta_0$：即使初始值随机但有限，路径也最终为零，任何不变分布必与这个极限相同。若 $s=a$，递推等于恒等变换，$W_n=w$，每一种初值概率律都不变。若 $s>a$，每步都加上正数 $s-a$，故 $W_n=w+n(s-a)\to\infty$，没有有限的不变概率分布。三个情形不能只用“到达间隔和服务时长都没随机性”来概括，关键是净工作量的符号。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 令 $q=1-p$。对 $j\ge1$，链以概率 $p$ 向上一步、以概率 $q$ 向下一步；在 $0$ 处下降被截为留在 $0$。取 $r=p/q<1$，则 $\pi_j=(1-r)r^j$ 归一化，而且每条相邻边都有 $\pi_jp=\pi_{j+1}q$。在 $j\ge1$，两条边给入流 $\pi_{j-1}p+\pi_{j+1}q=\pi_j q+\pi_jp=\pi_j$；在 $0$ 给入流 $\pi_0q+\pi_1q=\pi_0q+\pi_0p=\pi_0$，故确实不变。由定理 6.4 的唯一性，它就是所求等待分布。平均等待为
+$$
+(1-r)\sum_{j\ge0}jr^j=\frac{r}{1-r}=\frac{p}{1-2p}.
+$$
+
+在 $p=q=1/2$ 时，零态的平稳式要求 $\pi_1=\pi_0$，其余状态的平稳式要求 $\pi_{j+1}=2\pi_j-\pi_{j-1}$。归纳得全部概率都相同，不可能归一化。因此这个零漂移随机模型与习题 6.2 中的零漂移确定模型不同，整数状态下没有不变概率。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 反向输入 $Z_{-1},Z_{-2},\ldots$ 和前向输入有同一独立同分布的律，故 $W_0^*$ 与 $\sup_{n\ge0}Q_n$ 同分布，其中 $Q_0=0$、$Q_n=\sum_{j=0}^{n-1}Z_j$。在负漂移下，$Q_n\to-\infty$ 几乎处处，故其上确界在某个有限时点取到。令 $M_n=e^{\theta Q_n}$，独立性给 $\mathbb E[M_{n+1}\mid Z_0,\dots,Z_{n-1}]=M_n\,\mathbb E e^{\theta Z_0}\le M_n$。令 $\tau$ 为第一次 $Q_n\ge b$ 的时刻，未达到时取 $\infty$。对每个确定 $N$，有
+$$
+M_{\tau\wedge N}=1+\sum_{n=0}^{N-1}1_{\{\tau>n\}}(M_{n+1}-M_n).
+$$
+事件 $\{\tau>n\}$ 只依赖前 $n$ 项，故每个增量的期望非正，$\mathbb E M_{\tau\wedge N}\le1$。又在 $\{\tau\le N\}$ 上 $M_{\tau\wedge N}\ge e^{\theta b}$，而其他事件上仍非负，所以 $\mathbb P(\tau\le N)\le e^{-\theta b}$。让 $N\to\infty$ 得 $\mathbb P(W_0^*\ge b)\le e^{-\theta b}$。
+
+对练习 6.3，取 $\theta=\log(q/p)>0$，$p e^\theta+q e^{-\theta}=q+p=1$。对任意正整数 $b$，由其平稳几何律，$\mathbb P(W_0^*\ge b)=r^b=e^{-\theta b}$，所以这时界取等。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 对固定 $z$，映射 $u\mapsto(u+z)_+$ 单调且 Lipschitz 常数为 $1$：若 $u\ge v$，两者都在正半轴时差不变，都被截到零时差为零，横跨截点时差不会超过 $u-v$。因此每一步都保持两路径的顺序，且等待差不增。
+
+若某一步的全段净和不超过 $-w$，在式（6.2）中，由两种初值得到的初始项均不大于零。另一组候选值是相同的后缀和，且含零；所以这一步两者的最大值必相同，今后沿同一输入不再分开。负漂移的独立同分布、可积情形，强大数定律给全段净和几乎必然趋于负无穷；对于固定有限 $w$，上述充分条件因此几乎必然在有限一步成立。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 确定服务给 $b(s)=e^{-sd}$、$\rho=\lambda d$。式（7.1）给
+$$
+w(s)=\frac{(1-\lambda d)s}{s-\lambda+\lambda e^{-sd}},\qquad
+\mathbb P(W=0)=1-\lambda d.
+$$
+二阶服务矩为 $d^2$，所以 $\mathbb EW=\lambda d^2/[2(1-\lambda d)]$。因 $\mathbb P(S>x)$ 在 $0\le x<d$ 恒为 $1$，在 $x\ge d$ 为零，式（7.3）是区间 $[0,d]$ 上的均匀分布；端点取值不影响密度。代入 $\lambda=1/2,d=1$，得平均等待与零等待概率都为 $1/2$，前者的单位是时间，后者没有单位。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 指数服务给 $b(s)=\mu/(\mu+s)$、$\rho=\lambda/\mu$。将式（7.1）的分母化为 $s(\mu+s-\lambda)/(\mu+s)$，于是
+$$
+w(s)=(1-\rho)\frac{\mu+s}{\mu-\lambda+s}
+=(1-\rho)+\rho\frac{\mu-\lambda}{\mu-\lambda+s}.
+$$
+依命题 7.5 证明中的 Laplace 唯一性，这是权重 $1-\rho$ 的零点质量与权重 $\rho$、速率 $\mu-\lambda$ 的指数律的混合。故 $u\ge0$ 时，$\mathbb P(W>u)=\rho e^{-(\mu-\lambda)u}$，特别是 $\mathbb P(W>0)=\rho$。其期望为 $\rho/(\mu-\lambda)$，也可由 $m_2=2/\mu^2$ 代入式（7.2）核对。指数部分描述的是条件于正等待的时长，而不是整个等待律。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 此时 $m_1=pb>0$、$m_2=pb^2$、$\rho=\lambda pb$。当 $0\le x<b$，$\mathbb P(S>x)=p$，在 $x\ge b$ 为零，所以式（7.3）的密度在 $[0,b)$ 为 $p/(pb)=1/b$，即均匀律。所求均值为
+$$
+\frac{\lambda pb^2}{2(1-\lambda pb)}.
+$$
+定时服务 $pb$ 仍有 $\rho=\lambda pb$，但二阶矩为 $(pb)^2$，故平均等待为 $\lambda p^2b^2/[2(1-\lambda pb)]$。前者除以后者为 $1/p$。两者的零等待概率仍相同；更大的平均延误来自一部分顾客遇到了更长的剩余服务时间。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 给定密度的积分为 $\int_1^\infty\alpha x^{-1-\alpha}\,dx=1$。一阶矩和二阶矩分别为
+$$
+m_1=\alpha\int_1^\infty x^{-\alpha}\,dx=\frac{\alpha}{\alpha-1},
+\qquad m_2=\alpha\int_1^\infty x^{1-\alpha}\,dx=+\infty.
+$$
+因此当 $0<\lambda<(\alpha-1)/\alpha$ 时，$\rho<1$，式（7.1）适用。零等待概率为 $1-\lambda\alpha/(\alpha-1)>0$，而式（7.2）给 $\mathbb EW=+\infty$。定理 6.4 用于构造平稳等待时只要求净输入可积且有负漂移；它保证上确界几乎处处有限，不保证这个上确界本身可积。因此有限的观测值、正的零等待概率和无穷的总体期望可以同时成立。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 令 $K$ 为命题 7.5 的几何计数，$R_i$ 为相互独立的 $[0,d]$ 均匀变量。若 $K\le\lfloor u/d\rfloor$，则 $\sum_{i=1}^K R_i\le Kd\le u$。于是
+$$
+\mathbb P(W>u)\le\mathbb P(K\ge\lfloor u/d\rfloor+1)
+=\rho^{\lfloor u/d\rfloor+1}.
+$$
+这一步只用了 $R_i\le d$，不需要知道它落入更小区间的概率。为下界，取 $k=\lfloor2u/d\rfloor+1$，只考虑 $K=k$ 且每个 $R_i>d/2$ 的事件。该事件中，和严格大于 $kd/2>u$，而其概率由独立性等于 $(1-\rho)\rho^k(1/2)^k$。由此得到所述下界；严格的越过号在 $u$ 恰为 $d$ 或 $d/2$ 的整数倍时也成立。
+
+</div>

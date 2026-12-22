@@ -12,10 +12,13 @@
 4. [最低次项何时决定局部重数](04_initial_forms_and_local_additivity.md)
 5. [射影平面里为何恰好数到次数的乘积](05_projective_plane_bezout.md)
 
+6. [光滑曲线上的零极阶与除子](06_orders_and_divisors_on_smooth_curves.md)
+7. [射影直线积上的双次数与交叉数](07_bidegrees_and_intersections_on_product_lines.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-后续可从曲线上的零点与极点进入除子，再比较零循环、线性等价和更高维的相交。
+第六章把光滑曲线的零极阶写成局部交叉数之差，第七章用消元计算射影直线积中的双次数配对。后续可读更一般的零循环、线性等价与高维相交。

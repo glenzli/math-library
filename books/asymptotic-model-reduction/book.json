@@ -29,6 +29,16 @@
       "title": "第三章　周期振荡什么时候能用平均效应代替"
     },
     {
+      "id": "coupled-fast-relaxation",
+      "file": "04_coupled_fast_relaxation.md",
+      "title": "第四章　快变量在追慢变量，慢变量也会被它推走"
+    },
+    {
+      "id": "first-order-slow-graph-correction",
+      "file": "05_first_order_slow_graph_correction.md",
+      "title": "第五章　给慢图加一阶补偿，能省下一阶误差吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

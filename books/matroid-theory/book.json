@@ -59,6 +59,16 @@
       "title": "第九章　闭集格与几何格"
     },
     {
+      "id": "matrix-representations-duals-and-fields",
+      "file": "10_matrix_representations_duals_and_fields.md",
+      "title": "第十章　矩阵表示、对偶与底域"
+    },
+    {
+      "id": "totally-unimodular-graphic-and-cographic-matroids",
+      "file": "11_totally_unimodular_graphic_and_cographic_matroids.md",
+      "title": "第十一章　全幺模矩阵、图拟阵与余图拟阵"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

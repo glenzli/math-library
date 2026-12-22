@@ -34,6 +34,16 @@
       "title": "第四章　怎样把有限的样本分给差异很大的层"
     },
     {
+      "id": "median-of-means-and-finite-variance",
+      "file": "05_median_of_means_and_finite_variance.md",
+      "title": "第五章　抽样读数偶尔很大，怎样给均值一个概率误差界"
+    },
+    {
+      "id": "time-uniform-confidence-and-stopping",
+      "file": "06_time_uniform_confidence_and_stopping.md",
+      "title": "第六章　每次都能查误差，不等于随时停都有同一保证"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

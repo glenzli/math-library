@@ -16,10 +16,13 @@
 8. [基的活动数与 Tutte 展开](08_basis_activity_and_tutte_expansion.md)
 9. [闭集格与几何格](09_flat_lattices_and_geometric_lattice_axioms.md)
 
+10. [矩阵表示、对偶与底域](10_matrix_representations_duals_and_fields.md)
+11. [全幺模矩阵、图拟阵与余图拟阵](11_totally_unimodular_graphic_and_cographic_matroids.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-第八章按基的内、外活动分解 Tutte 多项式；第九章刻画闭集格，并用几何格的原子重构简单拟阵。后续可研究矩阵可表示性及拟阵的几何模型。
+第八章按基的内、外活动分解 Tutte 多项式；第九章刻画闭集格，并用几何格的原子重构简单拟阵。第十章说明对偶怎样由矩阵的核给出、可表示性何时受底域限制；第十一章用全幺模矩阵讨论图拟阵与余图拟阵。后续可研究更多正则拟阵与其他表示类型。

@@ -14,13 +14,18 @@
 6. [有限投射模与代数 K₀](06_projective_modules_and_algebraic_k_zero.md)
 7. [有限投射分解与 G₀](07_finite_resolutions_and_g_zero.md)
 
+8. [代数 K₀ 的幂零不变性](08_nilpotent_invariance_of_algebraic_k_zero.md)
+9. [有限长度环上的 G₀ 与 Cartan 映射](09_finite_length_rings_and_cartan_map.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 与抽象代数的模、代数拓扑中的广义同调、同调代数的正合性、微分几何的向量丛接口并读。
 
-下一批章节依学科主线安排如下。
+第八章由幂等元提升证明代数 K₀ 的幂零不变性；第九章将有限长度环的 Cartan 映射逐局部分量化为乘法。
+
+之后可继续学习下列主题。
 
 1. 拉回函子与相对群
 2. 向量丛的分类空间

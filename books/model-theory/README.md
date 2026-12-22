@@ -14,6 +14,8 @@
 6. [紧致性与无限图着色](06_compactness_finite_coloring.md)
 7. [超积：用指标集传递公式真值](07_ultraproducts_and_los_theorem.md)
 8. [超积如何实现一整列条件](08_countable_saturation_and_ultrapowers.md)
+9. [从有限拼合到 Fraïssé 极限](09_fraisse_limits_and_amalgamation.md)
+10. [随机图的量词消去与零一律](10_random_graph_quantifier_elimination_zero_one.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+后续可沿有限图扩张性质，比较受禁子图约束的齐次结构与它们的理论。

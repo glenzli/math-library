@@ -29,6 +29,16 @@
       "title": "第三章　Lie–Poisson 括号与余伴随轨道"
     },
     {
+      "id": "weinstein-splitting-and-transverse-rank",
+      "file": "04_weinstein_splitting_and_transverse_rank.md",
+      "title": "第四章　Weinstein 分裂与横向秩"
+    },
+    {
+      "id": "dirac-brackets-and-constraint-submanifolds",
+      "file": "05_dirac_brackets_and_constraint_submanifolds.md",
+      "title": "第五章　Dirac 括号与约束子流形"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

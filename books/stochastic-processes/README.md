@@ -14,6 +14,8 @@
 6. [有限链的回返与再生计数](06_mean_return_cycles.md)
 7. [可逆链的谱间隙与混合](07_reversible_spectral_gap_and_mixing.md)
 8. [瓶颈、导通率与 Cheeger 界](08_conductance_and_cheeger_bounds.md)
+9. [状态在不确定的时刻改变：有限连续时间链](09_finite_ctmc_generators.md)
+10. [让统一的随机时钟来计算连续时间转移](10_ctmc_uniformization_and_mixing.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-接下来可把离散转移改成连续时间的跳跃过程，比较其生成元、等待时间与平稳律，再进入更一般的鞅和停止问题。
+第九、十章把离散转移接到连续时间的跳跃过程，处理等待时间、转移概率、可控的数值误差与平稳收敛。接下来可进一步讨论连续时间的首次到达、鞅和停止问题。

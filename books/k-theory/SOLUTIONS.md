@@ -440,3 +440,116 @@ $$
 这就是下一步。到 $j=d$，右端 $L_d\oplus V_d$ 是投射模，故左端的直和因子 $K_d$ 也投射（复合包含、提升及投影即可验证）。这与每一步的 $K_d\cong k\oplus k$ 不投射矛盾，亦包含 $d=0$ 的情形。维数可加是必要条件，但等于某个投射模的维数，甚至在 $G_0$ 中等于它的类，都不够推出有限投射分解存在。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 直接相乘得 $a^2-a=\varepsilon^2 1$。因此
+$$
+e=a-(2a-1)\varepsilon^2 1
+=\begin{pmatrix}1-\varepsilon^2&\varepsilon\\
+\varepsilon&\varepsilon^2\end{pmatrix}.
+$$
+式 (8.1) 中误差的平方是 $\varepsilon^4 1=0$，故 $e^2=e$。设其第一列为 $u=(1-\varepsilon^2,\varepsilon)^{\mathsf T}$，第二列为 $\varepsilon u$，因为 $\varepsilon^3=0$。所以像模为 $Ru$。$u$ 的第一分量是单位；若 $r u=0$，第一分量便推出 $r=0$，故 $Ru$ 为秩一自由模。在特征 $2$ 中，$1-\varepsilon^2$ 写作 $1+\varepsilon^2$，仍是单位；上述修正公式、像模及秩的结论不变。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 中国剩余定理给出 $R/I\cong k\times k$，两个坐标分别为在 $0$ 与 $1$ 处的值。$R$ 是主理想整环，有限投射模都是有限自由模（第七章例题 7.8），故 $K_0(R)=\mathbb Z[R]_K$。约化将 $[R]_K$ 送到 $[k\times k]_K$，而第六章的直积坐标把后者写成 $(1,1)$。所以群同态是 $n\mapsto(n,n)$，单射但不满射，特别遗漏 $(1,0)$。
+
+若某个 $R$ 上的幂等矩阵的像模 $P$ 在约化后同构于 $(k,0)$，则 $P$ 为自由模 $R^n$，因而其约化在两个坐标的秩都是 $n$，不可能是 $(1,0)$。增大幂等矩阵的尺寸也不能解除秩障碍。这个理想不是幂零的；例如 $t(t-1)$ 在整环中没有任何正幂为零。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 约化后 $e,f$ 的像相同，因此 $w$ 模 $I$ 等于 $\bar e^2+(1-\bar e)^2=1$。于是 $w-1$ 属于幂零矩阵理想 $M_n(I)$，有限几何和给出 $w$ 的逆。由幂等性，
+$$
+we=fe,\qquad fw=fe,
+$$
+因为 $(1-e)e=0$、$f(1-f)=0$，故 $wew^{-1}=f$。在具体例子中，
+$$
+w=\begin{pmatrix}1&-\varepsilon\\0&1\end{pmatrix},\qquad
+w^{-1}=\begin{pmatrix}1&\varepsilon\\0&1\end{pmatrix}.
+$$
+乘开验证 $wew^{-1}$ 的第一行是 $(1,\varepsilon)$，第二行全零，确为给出的 $f$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 理想 $(t)$ 幂零，约化环为 $k\times k$。在这个商上，可按两个坐标幂等元分解任何有限模，即得到两个有限维 $k$-向量空间，各自的维数 $(r,s)$ 唯一决定同构类。模 $(e_1R)^{\oplus r}\oplus(e_2R)^{\oplus s}$ 是有限投射，它约化后恰给出对应维数。由命题 8.2，这样的提升与任何有同样约化的有限投射模同构，并且不同的 $(r,s)$ 不会给同构模。
+
+若原模自由，则两坐标秩相等；反过来若 $r=s$，用 $R=e_1R\oplus e_2R$ 可将它重组为 $R^{\oplus r}$。按两个坐标作张量时，交叉项为零：若 $x=e_1x,y=e_2y$，则 $x\otimes y=x\otimes(e_1 y)=0$。同一分量的两个自由秩相乘，故群化之后
+$$
+(r,s)(r',s')=(rr',ss'),\qquad 1=(1,1).
+$$
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 商模上的自同构可以利用 $P$ 的投射性提升到 $P$ 的自同态，再由命题 8.2 知这个提升必可逆，故自同构群的约化映射满射。其核的成员恰有形式 $1_P+u$，其中 $u:P\to IP$ 是 $R$-线性映射；把 $u$ 作为 $P$ 的自同态时有 $u(IP)\subseteq I^2P=0$，所以 $1_P+u$ 是自同构，逆为 $1_P-u$。若 $u,v$ 都是这样的映射，则 $uv=0$，故
+$$
+(1_P+u)(1_P+v)=1_P+(u+v).
+$$
+于是核与 $\operatorname{Hom}_R(P,IP)$ 的加法群同构。
+
+在双数环例子中，自同态由在 $1$ 上的值决定，核是乘 $1+\lambda\varepsilon$ 的映射，$\lambda\in k$。乘法合成送 $\lambda,\mu$ 到 $\lambda+\mu$，这与 $\operatorname{Hom}_R(R,(\varepsilon))\cong k\varepsilon$ 的加法一致。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** 由 $72=8\cdot9$ 且两因子互素，$R\cong\mathbb Z/8\times\mathbb Z/9$。第一局部分量按理想 $(2)$ 的幂过滤，有三层一维 $\mathbb Z/2$；第二按 $(3)$ 的幂过滤，有两层一维 $\mathbb Z/3$。所以 $c_R(r,s)=(3r,2s)$，余核 $\mathbb Z/3\oplus\mathbb Z/2$（也同构于 $\mathbb Z/6$）。
+
+因 $12\mid72$，模 $\mathbb Z/12$ 可以沿商映射取作 $R$ 模。它在这两个局部坐标中分别是 $\mathbb Z/4$ 与 $\mathbb Z/3$：第一是 $\mathbb Z/8$ 的四元素商，第二是 $\mathbb Z/9$ 的三元素商。因而其 $G_0(R)$ 坐标为 $(2,1)$。第一坐标非 $3$ 的倍数，第二也非 $2$ 的倍数，所以这一类不在比较映射的像里。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** $R_1$ 的极大理想由 $u,v$ 的类张成，平方为零，作为实向量空间是二维。加上一维剩余域 $\mathbb R$，$R_1$ 的长度和实维数都是 $3$。$R_2$ 的极大理想 $t\mathbb C$ 与剩余域 $\mathbb C$ 各贡献一层，故长度为 $2$，但每层实维数 $2$，所以 $R_2$ 的实维数为 $4$。Cartan 映射按局部次序为 $(r,s)\mapsto(3r,2s)$，不应将第二个系数误写成 $4$。
+
+$R_1/(u)\cong\mathbb R[v]/(v^2)$ 由两份剩余域组成，第一坐标是 $2$。第二项 $\mathbb C^{\oplus3}$ 是三份简单模，第二坐标是 $3$。因此所求类为 $(2,3)$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** $R$ 的两个局部分量长度为 $3,2$；$S\cong k[a]/(a^2)\times k$ 的两个局部分量长度为 $2,1$。以投射基和各自剩余域的简单模基排列，四个矩阵分别是
+$$
+K_0(q)=\begin{pmatrix}1&0\\0&1\end{pmatrix},
+\quad q_*=\begin{pmatrix}1&0\\0&1\end{pmatrix},
+\quad c_R=\begin{pmatrix}3&0\\0&2\end{pmatrix},
+\quad c_S=\begin{pmatrix}2&0\\0&1\end{pmatrix}.
+$$
+第一个恒等矩阵的方向从 $R$ 到 $S$，第二个从 $S$ 到 $R$。相减可知式 (9.3) 的右端为 $(r,s)$。
+
+直接看模也一样：$P$ 在 $R$ 两个局部分量分别是秩 $r,s$ 的自由模，因为有限投射模在局部环上自由（第六章引理 6.7）。乘 $I$ 后，分量是 $(a^2)^{\oplus r}$ 与 $(b)^{\oplus s}$（在此表示相应理想的直和）。理想 $(a^2)$ 和 $(b)$ 各是所在分量的一份剩余域，故长度坐标为 $(r,s)$。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** $S\cong k[v]/(v^2)$。在 $G_0(R)$ 中，短正合列给出 $[R]_G=[I]_G+[S]_G$。按待检验的赋值，左边送到 $[S]_G$；右边送到 $[I/I^2]_G+[S/IS]_G=[I]_G+[S]_G$，这次两类都在 $G_0(S)$ 中。原因是 $I^2=0$，且 $I$ 在 $S$ 上作用为零。$I$ 是一份简单模，在 $G_0(S)\cong\mathbb Z$ 中的类非零，所以此赋值不尊重关系，不能定义群同态；其数值矛盾是 $2=1+2$。
+
+限制标量从 $S$ 的模到 $R$ 的模不改变底下的加法群、映射或正合性，只让 $R$ 通过 $S$ 作用。所以它确实诱导群同态，且把唯一的简单基类 $[k]_G$ 送到另一边的同名基类。故反方向的 $G_0(S)\to G_0(R)$ 是同构，与失败的逐模取商不矛盾。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** 若 $0\to P_d\to\cdots\to P_0\to M\to0$ 是有限投射分解，则在 $G_0(R)$ 中反复应用短正合列关系得
+$$
+[M]_G=\sum_{j=0}^d(-1)^j[P_j]_G.
+$$
+由式 (9.2)，每项 $[P_j]_G$ 的第 $i$ 个坐标是 $\lambda_i$ 的倍数，因此左边对应的 $\ell_{R_i}(e_iM)$ 也必然如此。
+
+取 $M=\kappa_i$，它在第 $i$ 坐标取值 $1$。若这一简单模有有限投射分解，便有 $\lambda_i\mid1$，即 $\lambda_i=1$；反过来 $\lambda_i=1$ 意味着 $R_i$ 为域，故 $\kappa_i=R_i$ 作为 $R$ 模就是投射直和项 $e_iR$，有长度零的分解。所以每个简单模都有有限投射分解，当且仅当所有 $R_i$ 都是域。此时任意有限生成模都分解成各域上的有限维向量空间，可逐项写成若干份 $e_iR$，故本身就是有限投射。
+
+</div>

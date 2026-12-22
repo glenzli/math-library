@@ -39,6 +39,16 @@
       "title": "第五章　先抽群，再抽单位：两阶段设计的方差"
     },
     {
+      "id": "systematic-random-start",
+      "file": "06_systematic_random_start.md",
+      "title": "第六章　每隔几项抽一个，为什么还要看排序"
+    },
+    {
+      "id": "zero-joint-inclusion-variance",
+      "file": "07_zero_joint_inclusion_variance.md",
+      "title": "第七章　两项从不一起入样，方差还能无偏估吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

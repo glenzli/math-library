@@ -54,6 +54,16 @@
       "title": "第八章　瓶颈、导通率与 Cheeger 界"
     },
     {
+      "id": "finite-ctmc-generators",
+      "file": "09_finite_ctmc_generators.md",
+      "title": "第九章　状态在不确定的时刻改变：有限连续时间链"
+    },
+    {
+      "id": "ctmc-uniformization-and-mixing",
+      "file": "10_ctmc_uniformization_and_mixing.md",
+      "title": "第十章　让统一的随机时钟来计算连续时间转移"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

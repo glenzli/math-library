@@ -19,6 +19,16 @@
       "title": "第一章　两颗不可分辨粒子的交换对称性"
     },
     {
+      "id": "occupation-bases-and-canonical-counting",
+      "file": "02_occupation_bases_and_canonical_counting.md",
+      "title": "第二章　占据数基与固定粒子数的计数"
+    },
+    {
+      "id": "grand-canonical-occupation-laws",
+      "file": "03_grand_canonical_occupation_laws.md",
+      "title": "第三章　巨正则配分函数与单模式占据定律"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

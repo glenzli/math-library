@@ -49,6 +49,16 @@
       "title": "第七章　有限投射分解与 G₀"
     },
     {
+      "id": "nilpotent-invariance-of-algebraic-k-zero",
+      "file": "08_nilpotent_invariance_of_algebraic_k_zero.md",
+      "title": "第八章　代数 K₀ 的幂零不变性"
+    },
+    {
+      "id": "finite-length-rings-and-cartan-map",
+      "file": "09_finite_length_rings_and_cartan_map.md",
+      "title": "第九章　有限长度环上的 G₀ 与 Cartan 映射"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

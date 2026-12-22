@@ -54,6 +54,16 @@
       "title": "第八章　超积如何实现一整列条件"
     },
     {
+      "id": "fraisse-limits-and-amalgamation",
+      "file": "09_fraisse_limits_and_amalgamation.md",
+      "title": "第九章　从有限拼合到 Fraïssé 极限"
+    },
+    {
+      "id": "random-graph-quantifier-elimination-zero-one",
+      "file": "10_random_graph_quantifier_elimination_zero_one.md",
+      "title": "第十章　随机图的量词消去与零一律"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

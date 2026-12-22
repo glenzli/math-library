@@ -39,6 +39,16 @@
       "title": "第五章　无等待排队与阻塞率"
     },
     {
+      "id": "lindley-recursion-and-stationary-wait",
+      "file": "06_lindley_recursion_and_stationary_wait.md",
+      "title": "第六章　把等待时间写成过去净工作量的最大值"
+    },
+    {
+      "id": "mg1-waiting-laplace-transform",
+      "file": "07_mg1_waiting_laplace_transform.md",
+      "title": "第七章　平均服务时间相同，为什么有的队要等更久"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

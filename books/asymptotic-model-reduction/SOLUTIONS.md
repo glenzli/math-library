@@ -273,3 +273,142 @@ $$
 因 $a\ge0$，积分项连同系数 $a$ 非负，且不超过 $2\varepsilon(1-e^{-at})\le2\varepsilon$；这里用到 $a\int_0^t e^{-a(t-s)}\,ds=1-e^{-at}$，该等式在 $a=0$ 时也成立。于是 $d(t)$ 是两个位于 $[0,2\varepsilon]$ 内的数之差，故 $|d(t)|\le2\varepsilon$。当 $a=0$ 时，第二项为零，上界在 $t=\pi\varepsilon$ 处取到。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 由 $\dot x=2$，有 $x(t)=\bar x(t)=x_0+2t$。令 $d=y-3x$，则 $\dot d=-(2/\varepsilon)d-6$。设 $d_0=y_0-3x_0$，用积分因子得
+$$
+d(t)=d_0e^{-2t/\varepsilon}-3\varepsilon(1-e^{-2t/\varepsilon}).
+$$
+所以真实快变量是 $3(x_0+2t)+d(t)$。加层的近似为 $3(x_0+2t)+d_0e^{-2t/\varepsilon}$，二者之差恰为 $-3\varepsilon(1-e^{-2t/\varepsilon})$。初始偏差衰减后，因目标仍以速度 $6$ 向上移动，追踪差趋于 $-3\varepsilon$，并不回到零。式（4.2）的强迫项常数为 $HM/a=3$，对此例正好达到。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 由 $\cos$ 与 $\tanh$ 的绝对值不超过 $1$、一阶导数绝对值不超过 $1$，可取 $M=2$、$H=1$、$L_x=L_y=1$，于是 $L_0=2$。初始偏差为 $d_0=1$，$q_\varepsilon=e^{-3t/\varepsilon}$。由式（4.2），
+$$
+|x(t)-\bar x(t)|\le\frac{\varepsilon}{3}e^{2t}(1-q_\varepsilon+2t)
+\le \varepsilon e^2,\qquad 0\le t\le1.
+$$
+加入层项的快近似为 $\sin(\bar x(t))+q_\varepsilon(t)$。其误差由式（4.2）第三条不超过
+$$
+\varepsilon e^2+\frac{2\varepsilon}{3}(1-q_\varepsilon)
+\le \varepsilon(e^2+2/3).
+$$
+这里既没有把真实的 $x$ 当成已知，也没有求出 $\bar x$，只用了所有可能轨迹上都成立的界。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 当 $t\ge t_\varepsilon$，$at/\varepsilon\ge\log(1/\varepsilon)$，所以 $q_\varepsilon(t)\le\varepsilon$，给出 $|d_0|q_\varepsilon(t)\le|d_0|\varepsilon$。反过来，在 $f=h=0$ 时，追踪差精确为 $d(t)=d_0e^{-at/\varepsilon}$。若只等 $t=C\varepsilon$，则 $|d(t)|=|d_0|e^{-aC}$ 是与 $\varepsilon$ 无关的正数，不是 $O(\varepsilon)$。等一个固定数目的快时间常数只能把初偏差缩小固定倍数；若要把固定偏差压到随 $\varepsilon$ 缩小的尺度，所需快时间会随 $\log(1/\varepsilon)$ 增大。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 反号后快变量为 $y(t)=\varepsilon e^{at/\varepsilon}$，而 $x(T)=\int_0^T\tanh(\varepsilon e^{as/\varepsilon})\,ds$。对任意 $0<\tau<T$，在 $[\tau,T]$ 上 $y(s)\ge\varepsilon e^{a\tau/\varepsilon}\to+\infty$，因为其对数为 $\log\varepsilon+a\tau/\varepsilon\to+\infty$。故在该区间 $\tanh y(s)\to1$ 一致成立。又在 $[0,T]$ 上 $0\le\tanh y\le1$，因而
+$$
+T-\tau\le\liminf_{\varepsilon\downarrow0}x(T)
+\le\limsup_{\varepsilon\downarrow0}x(T)\le T .
+$$
+令 $\tau\downarrow0$ 即得 $x(T)\to T$。虽然形式外解始终为零，初始偏差也趋于零，快回复力的符号却使任何正偏差增长，而非像式（4.2）的指数层那样衰减。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 必要性只看 $t=0$：真实快变量为 $y_0(\varepsilon)$，外解的快变量为 $h(x_0)$。若全区间误差是 $O(\varepsilon)$，这个差也必是 $O(\varepsilon)$。
+
+反之设 $|d_0|\le D\varepsilon$，其中 $D$ 与 $\varepsilon$ 无关。用三角不等式、式（4.2）第一、二条，对 $0\le t\le T$ 有
+$$
+|y(t)-h(\bar x(t))|\le |d_0|q_\varepsilon(t)+
+\frac{\varepsilon HM}{a}(1-q_\varepsilon(t))+H E_x(t).
+$$
+前两项是 $O(\varepsilon)$；由于 $|d_0|\le D\varepsilon$、$t\le T$ 且 $e^{L_0t}\le e^{L_0T}$，第三项也统一为 $O(\varepsilon)$。因此初值误差的条件已经足够，不要求各 $\varepsilon$ 都严格落在目标图上。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 此时 $f_0(x)=\tanh x$、$h'(x)=1$、$f_y(x,h(x))=\cosh^{-2}x$。由式（5.1），
+$$
+g(x)=-\tfrac12\tanh x,\qquad
+f_1(x)=-\tfrac12\tanh x\,\cosh^{-2}x,\qquad
+H_\varepsilon(x)=x-\tfrac{\varepsilon}{2}\tanh x .
+$$
+因 $y_0=x_0$，$w_0=\varepsilon\tanh(x_0)/2$，所以 $|w_0|\le\varepsilon/2$。这些函数满足定理 5.3 的有界导数条件，且其小参数条件在充分小的 $\varepsilon$ 下成立。因此在固定 $[0,T]$ 上，慢误差为 $O(\varepsilon^2)$；快误差在 $t\ge(2\varepsilon/a)\log(1/\varepsilon)=\varepsilon\log(1/\varepsilon)$ 时达到 $O(\varepsilon^2)$。若 $x_0=0$，$w_0=0$，所以同一个定理允许快误差也从 $0$ 时刻起为二阶。如果 $x_0$ 是固定非零数，快误差在 $0$ 时刻已有大小 $\tfrac12|\tanh x_0|\varepsilon$，不能全时段称为二阶。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 正根满足 $r_+=1-\varepsilon r_+^2$，故 $0<r_+\le1$。由此
+$$
+r_+-(1-\varepsilon)=\varepsilon(1-r_+^2)
+=\varepsilon^2r_+^2(1+r_+)\in[0,2\varepsilon^2].
+$$
+若 $y_0=r_+x_0$，取 $x(t)=x_0e^{r_+t}$、$y(t)=r_+x(t)$，直接由特征方程核对两式及初值。这是精确运动。形式一阶图由 $h=x,f_0=x$ 得 $g=-x$，于是 $f_1=-x$，修正的慢解为 $z(t)=x_0e^{(1-\varepsilon)t}$。由指数函数的中值定理，且 $r_+,1-\varepsilon\le1$，对 $0\le t\le T$，
+$$
+|x(t)-z(t)|\le |x_0|\,t e^t|r_+-(1-\varepsilon)|
+\le 2|x_0|\,T e^T\varepsilon^2 .
+$$
+所以这一例的二阶结论可以直接通过精确解验证，没用到定理中的全局有界性。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 有 $M=2$，$H=H_2=L_x=L_y=M_{yy}=1$，$M_{xy}=0$，所以 $L_0=2$。代入式（5.3）–（5.4）得
+$$
+G_0=1,\quad G_1=2,\quad B=3,\quad K=5,\quad C=\tfrac12,\quad L_*=5.
+$$
+小参数条件 $3\varepsilon\le a/2=1$ 给 $0<\varepsilon\le1/3$。在 $x=0$，$h(0)=0$、$h'(0)=1$、$f_0(0)=1$，所以 $g(0)=-1/2$、$H_\varepsilon(0)=-\varepsilon/2$，于是 $w_0=\varepsilon/2$。定理 5.3 给出
+$$
+\begin{aligned}
+|w(t)|&\le(\varepsilon/2)e^{-t/\varepsilon}
+          +5\varepsilon^2(1-e^{-t/\varepsilon}),\\
+|x(t)-z(t)|&\le \varepsilon^2e^{5t}\left(\tfrac12+\tfrac{11}2 t\right).
+\end{aligned}
+$$
+慢误差中的第一项来自初始层的面积：初偏差只有一阶大小，持续时间也是一阶，所以它对慢变量只留下二阶影响。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 快方程独立给 $y(t)=e^{-t/\varepsilon}$。慢方程积分后用 $r=e^{-s/\varepsilon}$ 换元，得到
+$$
+x(t)=\varepsilon\int_{e^{-t/\varepsilon}}^1\frac{\sin r}{r}\,dr .
+$$
+因 $h\equiv0$，$f_0=g=f_1=0$，所以只修图而取慢初值 $x_0=0$ 时，近似仍恒为零。然而固定 $t>0$ 后，$x(t)/\varepsilon\to I>0$，故这个误差不可能是 $O(\varepsilon^2)$。
+
+若把外部慢初值改为 $\varepsilon I$，修正慢方程仍为零速度，故其近似在慢时间上恒为 $\varepsilon I$。由 $|\sin r/r|\le1$，
+$$
+|x(t)-\varepsilon I|
+=\varepsilon\int_0^{e^{-t/\varepsilon}}\frac{\sin r}{r}\,dr
+\le \varepsilon e^{-t/\varepsilon}.
+$$
+对 $0<\varepsilon\le1$、$t\ge\varepsilon\log(1/\varepsilon)$，右端不超过 $\varepsilon^2$。但 $t=0$ 时已把原本为零的慢初值抬高 $\varepsilon I$，仍有一阶误差。如果既要求零时刻相容又要保留二阶外部精度，还需把慢初层本身配进近似，不能只改常数初值。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 代入图 $q_\varepsilon(x)$ 得切向速度 $q_\varepsilon'(x)f(x,q_\varepsilon(x))$；快方程给的速度是 $-a k(x)$。两者相减，除以原方程中快时间系数后的图残差是
+$$
+R_{q,\varepsilon}(x)=a k(x)+(h'(x)+\varepsilon k'(x))f(x,h(x)+\varepsilon k(x)).
+$$
+由于 $f$ 有界且对 $y$ 有统一 Lipschitz 界，$h',k,k'$ 都有界，故
+$$
+|R_{q,\varepsilon}(x)-[a k(x)+h'(x)f_0(x)]|
+\le\varepsilon\bigl(H L_y\|k\|_\infty+M\|k'\|_\infty\bigr)
+$$
+对每个 $x$ 成立。若 $R_{q,\varepsilon}$ 一致为 $O(\varepsilon)$，在固定 $x$ 令 $\varepsilon\downarrow0$，就有 $a k(x)+h'(x)f_0(x)=0$。因为 $a>0$，这等价于式（5.1）的 $k=g$，所以在这一类试探图中一阶改正是唯一的。
+
+</div>

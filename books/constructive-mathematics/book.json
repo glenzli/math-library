@@ -49,6 +49,16 @@
       "title": "第七章　共用连续模与函数族的有限网"
     },
     {
+      "id": "exact-roots-from-separation-moduli",
+      "file": "08_exact_roots_from_separation_moduli.md",
+      "title": "第八章　从近似零点构造精确零点"
+    },
+    {
+      "id": "certified-contraction-fixed-points",
+      "file": "09_certified_contraction_fixed_points.md",
+      "title": "第九章　带读数误差的收缩不动点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
