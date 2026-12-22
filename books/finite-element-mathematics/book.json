@@ -54,6 +54,16 @@
       "title": "第八章　平面上把三角形拼起来：能量误差与最大值原理"
     },
     {
+      "id": "planar-residual-reliability-and-efficiency",
+      "title": "第九章　二维三角网格上，怎样从现有解看出哪里没算准",
+      "file": "09_planar_residual_reliability_and_efficiency.md"
+    },
+    {
+      "id": "bulk-marking-and-adaptive-contraction",
+      "title": "第十章　把有限元格子切到最需要的地方，误差为什么会收缩",
+      "file": "10_bulk_marking_and_adaptive_contraction.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -79,6 +79,16 @@
       "title": "第十三章　测地完备、距离完备与 Hopf–Rinow 定理"
     },
     {
+      "id": "second-variation-and-conjugate-points",
+      "file": "14_second_variation_and_conjugate_points.md",
+      "title": "第十四章　第二变分、指标型与共轭点"
+    },
+    {
+      "id": "cartan-hadamard-and-distance-convexity",
+      "file": "15_cartan_hadamard_and_distance_convexity.md",
+      "title": "第十五章　Cartan–Hadamard 定理与距离的凸性"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

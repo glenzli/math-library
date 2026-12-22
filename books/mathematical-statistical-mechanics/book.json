@@ -69,6 +69,16 @@
       "title": "第十一章　两种系综为何局部等价，却能全局不同"
     },
     {
+      "id": "peierls-contours-and-low-temperature-order",
+      "file": "12_peierls_contours_and_low_temperature_order.md",
+      "title": "第十二章　低温下，把一个负自旋围起来需要多长边界"
+    },
+    {
+      "id": "extremal-ising-phases-and-pressure-cusp",
+      "file": "13_extremal_ising_phases_and_pressure_cusp.md",
+      "title": "第十三章　边界能挑选两个相，压力却仍是同一个函数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

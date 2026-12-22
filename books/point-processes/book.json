@@ -69,6 +69,16 @@
       "title": "第十一章　硬核点图：贴得太近不行，稍远却更常见"
     },
     {
+      "id": "conditional-clock-and-time-rescaling",
+      "file": "12_conditional_clock_and_time_rescaling.md",
+      "title": "第十二章　按预计到达率走钟，等候时间还能比较吗"
+    },
+    {
+      "id": "subcritical-hawkes-clusters",
+      "file": "13_subcritical_hawkes_clusters.md",
+      "title": "第十三章　每个到达都可能带来新一串到达"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

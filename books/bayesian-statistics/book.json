@@ -64,6 +64,16 @@
       "title": "第十章　先积分掉容易的参数，只抽真正难抽的方差"
     },
     {
+      "id": "posterior-predictive-tail-checks",
+      "file": "11_posterior_predictive_tail_checks.md",
+      "title": "第十一章　用拟合过的模型复演数据，尾概率怎样读"
+    },
+    {
+      "id": "leave-one-out-predictive-density",
+      "file": "12_leave_one_out_predictive_density.md",
+      "title": "第十二章　删除一条观测后，还能给它多大的预测密度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

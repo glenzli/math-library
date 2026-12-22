@@ -64,6 +64,16 @@
       "title": "第十章　带基点紧性：让局部极限组成一个空间"
     },
     {
+      "id": "spherical-triangle-comparison-and-cat-one",
+      "file": "11_spherical_triangle_comparison_and_cat_one.md",
+      "title": "第十一章　换成球面三角形以后，比较要加哪道长度限制"
+    },
+    {
+      "id": "nearby-projections-and-barycenters-in-cat-one",
+      "file": "12_nearby_projections_and_barycenters_in_cat_one.md",
+      "title": "第十二章　球面的小范围里还能投影和求重心吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -69,6 +69,16 @@
       "title": "第十一章　Lax–Milgram 定理与高维椭圆弱解"
     },
     {
+      "id": "weak-neumann-and-robin-boundary-conditions",
+      "file": "12_weak_neumann_and_robin_boundary_conditions.md",
+      "title": "第十二章　边界给通量时，常数由谁决定"
+    },
+    {
+      "id": "compact-elliptic-resolvent-and-minmax",
+      "file": "13_compact_elliptic_resolvent_and_minmax.md",
+      "title": "第十三章　椭圆方程的模态为什么排成一个序列"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

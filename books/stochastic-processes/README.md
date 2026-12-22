@@ -18,6 +18,8 @@
 10. [让统一的随机时钟来计算连续时间转移](10_ctmc_uniformization_and_mixing.md)
 11. [首次到达的时间和出口由哪个矩阵决定](11_ctmc_hitting_killed_generators.md)
 12. [跳跃过程扣掉局部漂移之后，剩下什么鞅](12_dynkin_martingale_and_stopping.md)
+13. [只看没停机的设备，分布会不会稳定](13_quasi_stationarity_in_finite_ctmc.md)
+14. [知道它能活到很久以后，眼前的跳转会怎样变](14_doob_transform_and_q_process.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -26,3 +28,5 @@
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
 第九、十章把离散转移接到连续时间的跳跃过程，处理等待时间、转移概率、可控的数值误差与平稳收敛。第十一章从杀死生成元得到首次到达、占用时间及折现出口核；第十二章推导 Dynkin 鞅、停止恒等式和平方补偿。
+
+第十三章用有限杀死半群的主特征向量区分生存速率与条件状态比例，第十四章从远期生存条件推导 Doob 变换，并比较截止处与长轨迹内部的分布。

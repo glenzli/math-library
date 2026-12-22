@@ -692,3 +692,76 @@ $$
 一个反例是三个顶点维数均为 $1$，候选 $R_{12}=R_{23}=1$、$R_{13}=0$。每个单箭秩都不超过端点维数，复合秩零也不超过两个单箭秩，但二阶差 $m_{22}=1-1-1+0=-1$，不可实现。直接看也是一样：一维空间之间的秩一映射是同构，两个复合不可能为零。
 
 </div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解答。** $e=E_{11}\otimes E_{11}+E_{21}\otimes E_{12}$。取 $a=E_{12}$ 时，两边均为 $E_{11}\otimes E_{12}$；取 $a=E_{21}$ 时，两边均为 $E_{21}\otimes E_{11}$，直接使用 $E_{ij}E_{kl}=\delta_{jk}E_{il}$ 即可。乘积和为 $E_{11}+E_{22}=1$。整个核对不需要除以二，特征二时完全成立。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解答。** 各因子 $A_i$ 可分时，将 $e_i\in A_i\otimes A_i$ 用两份块包含送进 $A\otimes A$ 并求和。乘积和为所有块单位之和，也就是 $1_A$。对任一块上的 $a_i$，其他块项两边都被杀掉；本块项满足第二条等式，故总和可分。反过来，将 $A$ 的可分元用 $\pi_i\otimes\pi_i$ 投影，其乘积和为 $\pi_i(1_A)=1_{A_i}$，并继续满足对 $A_i$ 中任意元素的交换等式，因为每个这样的元素有原像。因此所有块都可分。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解答。** 扩到 $\overline k$ 后，把 $g$ 写为 $\prod_j(x-\alpha_j)^{m_j}$（可先除以非零首项系数）。中国剩余定理将商拆成各 $\overline k[x]/(x-\alpha_j)^{m_j}$。当且仅当所有 $m_j=1$ 时这是域的直积；若有 $m_j>1$，该块含非零幂零元。由定理 13.4，这恰是可分条件；而根重复当且仅当是 $g'$ 的根，即 $\gcd(g,g')\ne1$。对 $g=x^n-1$，$g'=nx^{n-1}$，若 $p\nmid n$，则导数只可能在 $0$ 消失，而 $0$ 不是根；若 $p\mid n$，导数恒零且 $g$ 非常数，故不可分。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解答。** 记候选 $e=a\,1\otimes1+b\,\epsilon\otimes1+c\,1\otimes\epsilon+d\,\epsilon\otimes\epsilon$。乘积条件为 $a=1$、$b+c=0$。取外侧作用元素为 $\epsilon$，则两边之差是
+$$
+a(\epsilon\otimes1-1\otimes\epsilon)+(c-b)\epsilon\otimes\epsilon.
+$$
+在三个独立基张量上比较系数，必须有 $a=0$，矛盾。即使特征二，两项的负号变成正号，独立性仍在，结论不变。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解答。** 乘积和为 $\frac1{|G|}\sum_g gg^{-1}=1$。取 $a=h\in G$，左侧为 $\frac1{|G|}\sum_g hg\otimes g^{-1}$；令 $u=hg$，则 $g^{-1}=u^{-1}h$，和式等于外侧右乘 $h$ 的结果。群元素张成，故可分。反之若 $|G|=0$ 于 $k$，假设增广 $kG\to k$ 有左模截面，则 $1\in k$ 的像必须左乘每个 $h\in G$ 不变，因为 $k$ 是平凡模。左乘传递置换基 $G$，所以这个像只能是 $c\sum_g g$，增广为 $c|G|=0$，不可能为 $1$。由命题 13.3，代数不可分。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** 取可分元 $\sum_iE_{i1}\otimes E_{1i}$，有 $h(d)=m=\sum_iE_{i1}d(E_{1i})$。$d$ 是一次循环，故 $d=\delta h(d)$。按 (14.1) 的零次微分，$\delta m(a)=am-ma$，所以答案是 $am-ma$。若采用把内导子写成 $ma-am$ 的另一符号习惯，只需把表示元改为 $-m$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** 记两个块单位为 $p=(1,0),q=(0,1)$；可分元是 $p\otimes p+q\otimes q$。在给定双模上，$p$ 左作用为一、右作用为零，$q$ 左作用为零、右作用为一。故 $P(m)=pmp+qmq=0$，从而 $M^A=0$，$HH^0=0$。代数可分，定理 14.1 使所有正次 $HH^n$ 也为零。这个结果用的是指定的非对称双模，不是把 $M$ 当成交换代数的正则双模。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** 对任意导子和任意 $j$，Leibniz 规则给 $d(u^j)=j u^{j-1}d(u)$，所以 $u$ 的像决定所有值。反过来，给定 $v\in A$，在多项式代表元上令 $d(g(u))=g'(u)v$。若代表元相差 $(u^p-s)h(u)$，其导数在商中为零，因为 $(u^p-s)'=0$，所以这个定义良好且满足 Leibniz 规则。故导子空间与 $A$ 一一对应。内导子在交换代数上全零，因而 $\dim_k HH^1=p$。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** 设 $d(\epsilon)=a+b\epsilon$，关系的导数是 $0=d(\epsilon^2)=2\epsilon d(\epsilon)=2a\epsilon$。这一式也是充分的：在多项式环指定该生成元的像后，关系理想的导数在商中为零，故导子可降下来。若特征不为二，需 $a=0$，剩一维；若特征为二，$a,b$ 都可自由取值，得二维。由于 $A$ 交换，内导子仍全零，所以这些数就是 $HH^1$ 的维数。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** 只需在 $\{1,\epsilon\}$ 的三元基输入上检查 $\delta c$。若有一个输入为 $1$，相邻两项因单位律相消，其余含 $1$ 的 $c$ 项为零。例如中间输入为 $1$ 时，剩下 $-c(a,b)+c(a,b)=0$；在首末端也相同。在全 $\epsilon$ 的输入上，中间项因 $\epsilon^2=0$ 为零，首末项为 $\epsilon\cdot1-1\cdot\epsilon=0$。所以 $c$ 是循环。若 $c=\delta g$，则
+$$
+c(\epsilon,\epsilon)=\epsilon g(\epsilon)-g(\epsilon^2)+g(\epsilon)\epsilon
+=2\epsilon g(\epsilon)\in(\epsilon),
+$$
+然而左端是 $1$，不在这个理想中。故不是边界，包括特征二时也一样。
+
+</div>

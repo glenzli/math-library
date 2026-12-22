@@ -1009,3 +1009,98 @@ $$
 **练习 12.5 解答。** 给定 $\mathcal F_s$，在 $t\ge s$ 的指数加权读数的条件期望是 $(e^{-\alpha t}P(t-s)f)(X_s)$。对 $t$ 求导得 $(e^{-\alpha t}P(t-s)(Qf-\alpha f))(X_s)$，正是补偿项的条件被积函数。积分从 $s$ 到 $t$ 验证鞅性质。停在 $t\wedge\tau_B$ 后，内部的补偿积分恒为零，所以 $f(i)=\mathbb E_i[e^{-\alpha(t\wedge\tau_B)}f(X_{t\wedge\tau_B})]$。若已击中，取值为 $e^{-\alpha\tau_B}g(X_{\tau_B})$；若始终未击中，该项由有界性和 $e^{-\alpha t}\to0$ 而趋零。用支配收敛得到所求的折现出口，即使 $\tau_B$ 有无穷远质量也成立。
 
 </div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解答。** $Q$ 的迹为 $-5$、行列式为 $4$，所以特征多项式为 $z^2+5z+4$，根为 $-1,-4$。右方程 $Qh=-h$ 的第一行要求 $h_2=2h_1$；左方程 $\nu Q=-\nu$ 要求两分量相等。令 $\nu\boldsymbol1=1$ 得 $\nu=(1/2,1/2)$；再用 $\nu h=(3/2)h_1=1$ 得 $h=(2/3,4/3)^{\mathsf T}$。杀死率列向量为 $k=(2,0)^{\mathsf T}$，所以 $\nu k=1$，与 $\lambda=1$ 一致。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解答。** 主投影为
+$$
+J=h\nu=\begin{pmatrix}1/3&1/3\\2/3&2/3\end{pmatrix}.
+$$
+另一条特征方向的投影是 $I-J$，故 $K_t=e^{-t}J+e^{-4t}(I-J)$。相加各行得到从一、二出发的生存概率分别为 $(2e^{-t}+e^{-4t})/3$ 与 $(4e^{-t}-e^{-4t})/3$。从一出发在生存条件下处于二的概率为
+$$
+\frac{(e^{-t}-e^{-4t})/3}{(2e^{-t}+e^{-4t})/3}
+=\frac{1-e^{-3t}}{2+e^{-3t}},
+$$
+从零起步并趋于 $1/2$，与 $\nu_2$ 相同。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解答。** 标量矩阵 $\kappa I$ 与 $G$ 交换，故 $K_t=e^{-\kappa t}e^{tG}$。$e^{tG}$ 保守，$K_t\boldsymbol1=e^{-\kappa t}\boldsymbol1$，所以从任何活起点都有相同生存概率。取 $G$ 的不可约平稳分布 $\nu$，则 $\nu Q=-\kappa\nu$，且 $Q\boldsymbol1=-\kappa\boldsymbol1$，故 $\lambda=\kappa,\ h=\boldsymbol1$ 已按 $\nu h=1$ 归一化。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解答。** 起点固定在任一状态时，给定活着仍必在该状态，因此两个点质量都是准平稳。对起始分布 $(a,1-a)$、$0<a<1$，到时刻 $t$ 两个状态的未归一化质量分别为 $ae^{-t},(1-a)e^{-2t}$。归一化后第一项为 $a/[a+(1-a)e^{-t}]\to1$，条件极限是低杀死率的状态一。当 $a=0$，从状态二根本到不了一，极限仍是状态二。缺少不可约性后不再有共用极限。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解答。** 令两个活状态以速率 $1$ 互相跳转，每处均以同一速率 $\kappa>0$ 吸收。由练习 13.3，不论起点分布如何，吸收时刻都精确服从 $\operatorname{Exp}(\kappa)$。但起点 $\delta_1$ 时，给定未吸收的状态律就是无杀死两状态链的第 $t$ 时刻律，在任意 $t>0$ 已对状态二给正质量，因而不是起点的点质量。指数生存与条件比例不变是两个性质，前者不能单独推出后者。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** $h_2/h_1=2$，所以一到二的速率变为 $1\cdot2=2$，二到一变为 $2\cdot(1/2)=1$，也可直接代入 $H^{-1}QH+\lambda I$。因此
+$$
+\widetilde Q=\begin{pmatrix}-2&2\\1&-1\end{pmatrix}.
+$$
+流量平衡 $2\pi_1=\pi_2$ 加上总和为一，解得 $(1/3,2/3)$，和 $(\frac12\cdot\frac23,\frac12\cdot\frac43)$ 一致。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** $K_t=e^{-\kappa t}e^{tG}$，$\lambda=\kappa,\ h=\boldsymbol1$，所以 $H=I$，Doob 变换的指数因子恰把衰减消去，留下 $e^{tG}$。$\nu$ 就是 $G$ 的平稳分布，$\pi_j=\nu_jh_j=\nu_j$。因为杀死率不看状态，条件生存没有理由偏好哪一种活状态，跳转速率也不改动。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** 由练习 13.2 的两生存概率与 $\nu=(1/2,1/2)$，固定 $u$ 的极限向量为
+$$
+e^u\left(\tfrac12\frac{2e^{-u}+e^{-4u}}3,\quad
+\tfrac12\frac{4e^{-u}-e^{-4u}}3\right)
+=\left(\tfrac13+\tfrac16 e^{-3u},\ \tfrac23-\tfrac16 e^{-3u}\right).
+$$
+$u=0$ 时是截止处的 $\nu$；再让 $u$ 变长，额外的指数项消失，留下 $(1/3,2/3)$，是 Q 过程的平稳比例。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** 对 $i\ne j$，
+$$
+(m_i h_i^2)\widetilde q_{ij}
+=m_i q_{ij} h_i h_j
+=m_j q_{ji}h_j h_i
+=(m_j h_j^2)\widetilde q_{ji}.
+$$
+这是变换后的详细平衡。归一化后给一个概率平稳分布，而 Q 过程不可约、平稳分布唯一，所以它等于 $\pi_j=\nu_jh_j$。这也反推出原来的左向量 $\nu_j$ 与 $m_jh_j$ 成正比。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** 原过程从一出发，等待第一次离开一（包括吸收）的速率是 $3$，因此无条件不离开概率为 $e^{-3s}$。若还要求活到 $T$，窗口不离开后仍在状态一，由 Markov 性，此时条件概率为
+$$
+e^{-3s}\frac{(K_{T-s}\boldsymbol1)(1)}{(K_T\boldsymbol1)(1)}
+\longrightarrow e^{-3s}e^s=e^{-2s}.
+$$
+这正是变换后状态一的离开率 $2$ 对应的概率。不能因变换后没有杀死就把状态一的离开率草率改成原先向状态二的速率 $1$；生存条件也改变了跨活状态的相对权重。
+
+</div>

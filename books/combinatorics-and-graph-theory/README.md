@@ -20,6 +20,8 @@
 12. [反链与对称链分解](12_antichains_and_symmetric_chain_decompositions.md)
 13. [等大小相交族与 Erdős–Ko–Rado 定理](13_intersecting_families_and_erdos_ko_rado.md)
 14. [Bollobás 集合对不等式](14_bollobas_set_pairs_and_exterior_algebra.md)
+15. [有限 Turán 稳定性与分部平衡](15_finite_turan_stability_and_balancing.md)
+16. [团的超饱和与 Erdős–Stone 定理](16_clique_supersaturation_and_erdos_stone.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

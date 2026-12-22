@@ -14,6 +14,8 @@
 6. [孔径的远场为什么是一张 Fourier 图](06_fresnel_propagation_and_fourier_diffraction.md)
 7. [非相干成像为什么看瞳孔的重叠](07_incoherent_imaging_and_pupil_autocorrelation.md)
 8. [圆孔的截止频率与像素的采样界](08_circular_aperture_mtf_and_pixel_sampling.md)
+9. [折射角已经知道，界面两侧的振幅怎样算](09_tangential_admittance_and_fresnel_scattering.md)
+10. [有时反射恰好消失，有时全反射却仍有场](10_brewster_angles_and_total_internal_reflection.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 与微分方程、Fourier 分析、数学分析及 [Curio《摄影成像科学》](https://github.com/glenzli/curio/tree/main/books/photographic-imaging-science) 的物理背景并读，专注数学推导。
 
-第五、六章分别补足近轴矩阵与标量衍射；第七、八章定量区分非相干光学传递、有限像素面积和离散采样。后续可将瞳孔相位像差、部分相干及偏振进一步纳入成像模型。
+第五、六章分别补足近轴矩阵与标量衍射；第七、八章定量区分非相干光学传递、有限像素面积和离散采样。第九章从 Maxwell 切向条件推导 Fresnel 振幅，第十章区分 Brewster 消反射和全反射的倏逝能流。后续可将瞳孔相位像差、部分相干及偏振进一步纳入成像模型。

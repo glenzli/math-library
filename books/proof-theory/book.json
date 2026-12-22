@@ -59,6 +59,16 @@
       "title": "第九章　蕴涵自然演绎的强正规化"
     },
     {
+      "id": "implicational-cut-elimination-through-normal-forms",
+      "file": "10_implicational_cut_elimination_through_normal_forms.md",
+      "title": "第十章　把蕴涵的正规证明搬回相继式，就不必另猜切公式"
+    },
+    {
+      "id": "implicational-saturation-and-countermodels",
+      "file": "11_implicational_saturation_and_countermodels.md",
+      "title": "第十一章　有限子公式表怎样产出无切树或反模型"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

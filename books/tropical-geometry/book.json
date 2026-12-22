@@ -69,6 +69,16 @@
       "title": "第十一章　图除子的秩与 Riemann–Roch"
     },
     {
+      "id": "bergman-fans-from-circuits-and-flats",
+      "file": "12_bergman_fans_from_circuits_and_flats.md",
+      "title": "第十二章　热带线性空间为什么由闭集旗组织"
+    },
+    {
+      "id": "constant-linear-tropical-lifting-and-initial-spaces",
+      "file": "13_constant_linear_tropical_lifting_and_initial_spaces.md",
+      "title": "第十三章　怎样把热带线性权重提升成实际坐标"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

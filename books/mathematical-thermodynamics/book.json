@@ -54,6 +54,16 @@
       "title": "第八章　两个相合成一个时，四次项接管了尺度"
     },
     {
+      "id": "chemical-potential-and-ideal-mixing",
+      "file": "09_chemical_potential_and_ideal_mixing.md",
+      "title": "第九章　混合物里，挪动哪一种物质要付多少自由能"
+    },
+    {
+      "id": "regular-solutions-and-demixing",
+      "file": "10_regular_solutions_and_demixing.md",
+      "title": "第十章　平均组成一定时，为什么有时会分成两相"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

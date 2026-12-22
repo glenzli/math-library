@@ -538,3 +538,85 @@ $$
 对固定 $|y|<1$，最后因子严格正，故能量差按 $|\tau|^2$ 消失；若 $y=\pm1$，它从一开始就是零，因为不需要混合。
 
 </div>
+
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**9.1** 固定 $N_2$ 求偏导给 $\partial x/\partial N_1=(1-x)/N$，固定 $N_1$ 则给 $\partial x/\partial N_2=-x/N$。因此 $\mu_1=g+(1-x)g',\ \mu_2=g-xg'$。只在固定 $T,p$ 下改变组成时，$d\mu_1=(1-x)g''dx,\ d\mu_2=-xg''dx$。乘以 $x$、$1-x$ 后相加，得到零。零和不是说每一项都为零，而是两个偏导来自同一个广延自由能。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**9.2** 每种气体的始态为同温同压的纯气，终态分压为 $p/2$。各自的化学势变化是 $RT\log(1/2)=-RT\log2$。两种各一摩尔，故 $\Delta G_{\rm mix}=-2RT\log2$，在固定 $p,N_1,N_2$ 下取负温度导数得 $\Delta S_{\rm mix}=2R\log2$。由 $\Delta H_{\rm mix}=\Delta G_{\rm mix}+T\Delta S_{\rm mix}$ 得零。这里混合自由能的下降由熵项贡献。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**9.3** 写 $p_B=p$。组分 $1$ 在 $A$ 的分压是 $p/2$，在 $B$ 的分压是 $3p/4$。在同温纯气的参考下，由（9.3）或对 $RT/p$ 积分，$\mu_{1,B}-\mu_{1,A}=RT\log(3/2)>0$。若从 $B$ 转 $\tau>0$ 摩尔到 $A$，合计 $G$ 的一阶变化是 $-\tau RT\log(3/2)<0$。移动方向是 $B$ 到 $A$，虽然 $B$ 的总压更低；膜上该组分的驱动力看分压而非总压。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**9.4** 令 $h(x)=-x\log x-(1-x)\log(1-x)$。纯物质同温同压的参考自由能已在 $\Delta G_{\rm mix}$ 内减去，目标只剩 $RT h(x)$。$h'(x)=\log[(1-x)/x]$ 为零当且仅当 $x=1/2$；$h''(x)=-1/[x(1-x)]<0$，且端点 $h(0)=h(1)=0$。所以最大值为 $RT\log2$，只在等摩尔组成取得。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**9.5** 由于 $x(1-x)\le1/4$，（9.5）有 $g''(x)\ge4RT$。把 $g(x)-2RT x^2$ 记作 $k(x)$，则 $k$ 凸。用 $k$ 的中点不等式并移回二次项，得
+$$
+\frac{g(\bar x-a)+g(\bar x+a)}2-g(\bar x)\ge 2RT a^2 .
+$$
+对 $g$ 在 $\bar x$ 两侧展开，奇的一阶项相消，故差值也等于 $\tfrac12 g''(\bar x)a^2+o(a^2)=RT\,a^2/[2\bar x(1-\bar x)]+o(a^2)$。在 $\bar x=1/2$ 处，下界的系数恰是首项的系数。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**10.1** 纯组分线性项对两化学势的贡献分别为 $g_1^*,g_2^*$，理想项分别为 $RT\log x,RT\log(1-x)$。例如 $\mu_1$ 中的理想项除以 $RT$ 后是 $x\log x+(1-x)\log(1-x)+(1-x)\log[x/(1-x)]=\log x$。非理想项对 $\mu_1$ 的贡献是 $\Omega[x(1-x)+(1-x)(1-2x)]=\Omega(1-x)^2$，对 $\mu_2$ 的贡献是 $\Omega[x(1-x)-x(1-2x)]=\Omega x^2$。因此
+$$
+\mu_1=g_1^*+RT\log x+\Omega(1-x)^2,\qquad
+\mu_2=g_2^*+RT\log(1-x)+\Omega x^2.
+$$
+固定 $T>0$ 与内部 $x$，$\Omega\to 0$ 时只剩纯物质项与理想混合项。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**10.2** 比较的两态组成平均相同，因此纯组分项抵消。均匀态 $f_\eta(1/2)=-\log2+\frac12\log3$。分相态两相比例都为 $1/2$，各相 $f_\eta$ 相同，且 $f_\eta(1/4)=-\log4+\frac98\log3$。故所求为 $RT[\log2-\tfrac58\log3]=\tfrac{RT}{8}\log(256/243)>0$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**10.3** 在 $x=1/4$，有 $f_\eta''(1/4)=16/3-5=1/3>0$，故对保持平均组成、各组成足够近的扰动，局部凸性阻止自由能降低。同时 $f_\eta'(1/4)=-\log3+5/4>0$，因为 $e^{5/4}\ge 1+5/4+(5/4)^2/2>3$。这个点位于 $(0,1/2)$，而 $f_\eta'$ 在左半区由负变正的唯一内点就是 $x_{\rm b}^-$，故 $x_{\rm b}^-<1/4<1/2<x_{\rm b}^+$。由定理 10.1，取公切两相的适当权重便可使自由能严格下降。两项结论比较的是不同大小的组成变化。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**10.4** 边界 $\eta=2$ 等价于 $T_c=\Omega/(2R)$。在 $T=T_c$，
+$$
+g''(x)=RT_c\left(\frac1{x(1-x)}-4\right)\ge0,
+$$
+且只在 $x=1/2$ 等于零。任意内点区间上对此二阶导数积分为严格正，所以 $g'$ 严格递增；闭区间上的严格凸性由连续性延拓。凸性证明任何保总组成的分相都不能使 $G$ 降低，不同的实际相组成还会给严格增加。单点零曲率没有制造一条平直的共存段。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**10.5** 对 $m=m_{\rm b}\in(0,1/2)$，（10.3）的右端点满足 $\log[(1+2m)/(1-2m)]=2(2+\delta)m$。使用对 $0<2m<1$ 收敛且各项为正的级数，
+$$
+2\delta m=\frac{16}{3}m^3+\frac{64}{5}m^5+\cdots.
+$$
+第一项已给 $m^2\le3\delta/8$，所以 $m\to0$。除以 $2m>0$ 后可在固定的近零邻域截断为 $\delta=\frac83m^2+O(m^4)$，推出 $m_{\rm b}^2\sim3\delta/8$。另由（10.2）精确有 $m_{\rm s}^2=\tfrac14(1-2/(2+\delta))=\delta/[4(2+\delta)]$，故 $m_{\rm s}^2\sim\delta/8$。两者取正平方根，得到所求。
+
+</div>

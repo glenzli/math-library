@@ -18,6 +18,8 @@
 
 10. [跨过一个 Morse 临界点：把新增部分压成一张圆盘](10_crossing_a_morse_critical_point.md)
 11. [Morse 不等式：哪些临界点为同调留下了痕迹](11_morse_inequalities_and_euler_characteristic.md)
+12. [定向交数与不动点的符号](12_oriented_intersection_and_fixed_point_signs.md)
+13. [零截面、局部指标与 Poincaré–Hopf 定理](13_zero_section_indices_and_poincare_hopf.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -32,3 +34,5 @@
 对照阅读：Lee 同书 “Vector Bundles” 一章；Ana Cannas da Silva，[Lectures on Symplectic Geometry](https://link.springer.com/book/10.1007/978-3-540-45330-7)，§6.2 与该讲的管状邻域习题（一般法丛及欧氏特例）。
 
 对照阅读：John Milnor，[Morse Theory](https://press.princeton.edu/books/paperback/9780691080086/morse-theory)，第 2–3 节（非退化临界点、Morse 引理与临界值之间的子水平集）。
+
+第十二、十三章把定向计数推广到横截子流形、不动点与向量丛零截面，并由 Morse 指数和局部度得到闭定向流形的 Poincaré–Hopf 定理。

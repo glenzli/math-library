@@ -15,6 +15,8 @@
 7. [合取与析取：找到证明，或找到反赋值](07_positive_proof_search.md)
 8. [从无切树抽取正片段插值式](08_positive_sequent_interpolation.md)
 9. [蕴涵自然演绎的强正规化](09_strong_normalization_for_implication.md)
+10. [把蕴涵的正规证明搬回相继式，就不必另猜切公式](10_implicational_cut_elimination_through_normal_forms.md)
+11. [有限子公式表怎样产出无切树或反模型](11_implicational_saturation_and_countermodels.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,4 +24,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-后续可比较含蕴涵的直觉主义相继式、经典多后件相继式与各自的规约；本书目前只在已经列明的片段内证明相应的切消去结论。
+第十章用正规自然演绎给直觉主义蕴涵相继式删除切，第十一章在有限子公式表上寻找无切树或构造有限 Kripke 反模型。后续可比较经典多后件相继式与各自的规约；这里的结论只适用于已经列明的片段。

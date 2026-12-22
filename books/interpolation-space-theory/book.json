@@ -59,6 +59,16 @@
       "title": "第九章　把频率分箱：实插值的 q 指标与热平滑"
     },
     {
+      "id": "off-diagonal-weak-type-interpolation",
+      "title": "第十章　输入和输出的指数不同，截断高度还该怎么选",
+      "file": "10_off_diagonal_weak_type_interpolation.md"
+    },
+    {
+      "id": "general-real-reiteration-and-dyadic-splittings",
+      "title": "第十一章　先取两个中间空间，再插一次会到哪里",
+      "file": "11_general_real_reiteration_and_dyadic_splittings.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

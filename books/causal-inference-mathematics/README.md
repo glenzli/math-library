@@ -16,6 +16,8 @@
 8. [同一张邀请试验表，能支持多少种未观察到的结果](08_instrumental_compatibility_and_sharp_bounds.md)
 9. [检验两组变量独立，先找它们的祖先](09_ancestral_moral_graphs_and_independence.md)
 10. [选调整变量，先把处理的出边剪掉](10_backdoor_adjustment_by_graph_surgery.md)
+11. [看不见混杂时，中间环节何时足以识别总效应](11_front_door_with_latent_confounding.md)
+12. [把中间量固定住，还是让它取另一种处理下的值](12_natural_mediation_and_cross_world_limits.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -24,3 +26,5 @@
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
 第五章区分分层调整的识别条件和抽样误差，第六章计算缺重叠与反事实获益的尖锐界。第七章引入二元工具变量和局部平均因果效应；第八章从观测概率表构造相容模型、总体效应的尖锐界，以及允许反向者时的可行区间。第九章给祖先道德图的消元与条件独立证明，第十章通过删出边的辅助分布证明一般后门调整。连续工具变量仍可另行发展。
+
+第十一章用潜在混杂的离散结构推导前门总效应，第十二章区分控制、自然与随机中介干预，并以观察相容的两套模型检验跨处理情形的识别条件。

@@ -16,6 +16,8 @@
 8. [正态点假设、先验尺度与 Lindley 现象](08_normal_point_null_and_lindley_phenomenon.md)
 9. [层级正态的 Gibbs 抽样与相关性](09_gibbs_sampling_hierarchical_gaussian.md)
 10. [边缘后验的 Metropolis 抽样与条件平均](10_collapsed_metropolis_and_conditional_averaging.md)
+11. [用拟合过的模型复演数据，尾概率怎样读](11_posterior_predictive_tail_checks.md)
+12. [删除一条观测后，还能给它多大的预测密度](12_leave_one_out_predictive_density.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -24,3 +26,5 @@
 各章从所需先修与可检验的例子出发。
 
 第五、六章从层级正态模型解释部分汇聚；第七、八章比较不同模型的预测证据，讲清边际似然、模型平均、正态点假设和先验尺度。第九、十章从连续层级的 Gibbs 更新走到积分消元、独立建议及条件平均，并区分目标不变性、收敛与抽样精度。后续可处理联合未知组内、组间方差以及复杂层级的混合诊断。
+
+第十一章用凸序说明后验预测尾概率的校准，第十二章把它与留一预测区分，给出重算分数的调和恒等式、支持条件和方差边界。

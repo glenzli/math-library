@@ -19,6 +19,8 @@
 11. [测地线变分与 Jacobi 场](11_geodesic_variations_and_jacobi_fields.md)
 12. [指数映射、法坐标与局部最短路](12_exponential_map_and_normal_neighborhoods.md)
 13. [测地完备、距离完备与 Hopf–Rinow 定理](13_completeness_and_hopf_rinow.md)
+14. [第二变分、指标型与共轭点](14_second_variation_and_conjugate_points.md)
+15. [Cartan–Hadamard 定理与距离的凸性](15_cartan_hadamard_and_distance_convexity.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -30,3 +32,5 @@
 与 Math Library《点集拓扑》《代数拓扑与同伦论》及后续分析教材并读。
 
 测地线方程和 Jacobi 场刻画初始方向的局部变化。第十二章从指数映射推出小法球内径向测地线的最短性；第十三章由小球面和接点无拐角推得 Hopf–Rinow 定理，分清距离完备、测地完备与最短路的存在。它们为后续的割点、共轭点与曲率比较提供距离基础。第六章的矩形 Stokes 公式也可独立推广到带边界流形。
+
+第十四章用第二变分区分固定端点的局部改进与全局最短，第十五章由 Jacobi 场的长度凸性证明 Cartan–Hadamard 定理和平方距离不等式。

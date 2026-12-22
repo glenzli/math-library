@@ -946,3 +946,77 @@ $$
 取非负非零的 $\phi$，支撑在 $(0,1)\times(0,1/2)$ 内，则 $\partial_y w=\pi\sin(\pi x)\cos(\pi y)$ 在支撑上严格为正。导数为负，沿这个方向作充分小的正变动就使 $J$ 降低，所以 $w$ 不是最小元。
 
 </div>
+
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**12.1** 取
+$$
+u(x)=\frac1{24}-\frac1{2d}\sum_{\ell=1}^d(x_\ell-1/2)^2.
+$$
+每个坐标方向的二阶导数为 $-1/d$，故 $-\Delta u=1$。在 $x_\ell=1$ 时 $\partial_\ell u=-1/(2d)$，外法向为正；在 $x_\ell=0$ 时 $\partial_\ell u=+1/(2d)$，外法向为负，所以两面都是同一个 $-1/(2d)$。每个 $(x_\ell-1/2)^2$ 的积分为 $1/12$，故常数 $1/24$ 正好使平均为零。光滑核对加分部积分证明它满足弱式，由定理 12.2 即是归一化解。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**12.2** $u=x_1-1/2$ 平均为零，$A\nabla u=(2,0)$ 是常向量，散度为零。在左右两边点乘外单位法向分别给 $-2,+2$；在上下两边为零。于是分部积分得到弱式，这个零均值解唯一。普通法向导数只点乘 $\nabla u$ 而没有乘 $A$，所以在左右边只得 $-1,+1$，不是题设的加权通量。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**12.3** 令 $u=C+x_1$，则 $-\Delta u=0$。在 $x_1=0$ 上有 $\partial_\nu u+u=-1+C$，按数据为零，所以 $C=1$；在 $x_1=1$ 上只有法向导数 $1$，其余面法向导数和边界项均为零。故 $u=1+x_1$ 满足全部数据，且 $\int_{\partial Q}\beta u=1=\int_{\partial Q}g$，两面面积均为一。正权重只在一个面上，仍由定理 12.4 保证唯一。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**12.4** 常数 $u=s/\epsilon$ 梯度为零，Robin 项恰好等于 $s$，因此由唯一性它就是解。单位立方体的体积为一，所以 $\|u\|_{L^2}=|s|/\epsilon\to\infty$。当 $\epsilon=0$ 时，$\int_Q f+\int_{\partial Q}g=2ds\ne0$，故不是一个相容的 Neumann 问题。把 $v=1$ 代入（12.4），左端等于 $1$，右端等于 $C\cdot2d\epsilon$，所以最佳 $C$ 至少为 $1/(2d\epsilon)$，不可能有与 $\epsilon$ 无关的统一估计。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**12.5** 用 $\widetilde u$ 测试 $u$ 的弱式，所求左端即 $a(u,\widetilde u)$；用 $u$ 测试 $\widetilde u$ 的弱式，所求右端即 $a(\widetilde u,u)$。因 $A$ 对称，两体积分相等，边界乘积也对称。若 $A$ 不对称，边界乘积不会出问题，但两体积分之差为 $\int_Q ((A-A^{\mathsf T})\nabla u)\cdot\nabla\widetilde u$，没有理由自动为零。真正缺的步骤是交换测试与解，不是弱解的存在性。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**13.1** 两个函数都是光滑零迹函数，按第十章属于 $H_0^1$。对第一项两次偏导分别给 $-(2\pi)^2$ 和 $-\pi^2$ 倍自身，第二项的次序相反，因此 $-\Delta$ 都给 $5\pi^2$ 倍自身。分部积分即验证弱特征式。它们的内积含 $\int_0^1\sin(\pi x)\sin(2\pi x)\,dx=0$，且各自非零，所以 $5\pi^2$ 的特征空间至少二维。这不能单独排除其他特征函数也有同一特征值。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**13.2** 记 $s(x)=\sin(\pi x)$，令 $z=w/s$（在 $w$ 的紧支撑外取零）。展开 $(sz)'^2=(s')^2z^2+ss'(z^2)'+s^2(z')^2$。对中间项积分分部，有 $(s')^2-(ss')'=-ss''=\pi^2s^2$，故
+$$
+\int_0^1 |w'|^2-\pi^2\int_0^1|w|^2
+=\int_0^1 s^2|z'|^2\ge0.
+$$
+对立方体中紧支撑光滑的 $v$，固定其余坐标，沿坐标 $x_\ell$ 用这个估计再积分，得 $\int_Q|\partial_\ell v|^2\ge\pi^2\int_Q|v|^2$。求和及 $H_0^1$ 稠密性给 $\lambda_1\ge d\pi^2$。非零函数 $\prod_{\ell=1}^d\sin(\pi x_\ell)$ 零迹，且 $-\Delta$ 给 $d\pi^2$ 倍自身，分部积分验证弱式，故也达到下界。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**13.3** 记 $f_j=(f,\phi_j)_H$。Parseval 给 $\|u-u_M\|_H^2=\sum_{j>M}|f_j|^2/\lambda_j^2\le\|f\|_H^2/\lambda_{M+1}^2$；能量展开则给 $\|u-u_M\|_a^2=\sum_{j>M}|f_j|^2/\lambda_j\le\|f\|_H^2/\lambda_{M+1}$。都取平方根即得。取单位 $f=\phi_{M+1}$，尾部只含第 $M+1$ 项，两个不等式都取等号，重根时这个选择仍有效。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**13.4** 取任一个 $W\subset H_0^1(Q)$ 的 $k$ 维子空间。每个 $w\in W$ 的迹为零，所以 Robin 与 Dirichlet 能量在这上面相同。Robin 的极小极大还允许 $H^1(Q)$ 中有非零迹的子空间，而 $H_0^1(Q)\subset H^1(Q)$，故其最小值不大于 Dirichlet。增大两个 Robin 问题间的 $\beta$ 是在固定候选集合上抬高分子；改到 Dirichlet 则限制了候选集合，不能混作一种变化。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**13.5** $\lambda=0$ 时以特征函数自身测试，得梯度平方积分为零，因此它在连通立方体上为常数；反之各常数都是零特征函数。若 $\lambda>0$，用 $v=1$ 测试得 $0=\lambda\int_Q\phi$，故均值为零。对 $\phi(x)=\cos(\pi x_1)$，$-\Delta\phi=\pi^2\phi$，在 $x_1=0,1$ 的法向导数因正弦为零而消失，在其余面因为与有关坐标无关也为零，故这是弱特征函数。它表明第一正特征值至多为 $\pi^2$；要断言恰好等于 $\pi^2$，还需证明对应零均值 Poincaré 界或完整刻画比它更小的候选模态。
+
+</div>

@@ -746,3 +746,104 @@ $$
 所以当固定样本数而把时间窗压得很短时，两节点都贴近 $1$，早期读数很少看出松弛时间的区别。相反，$h\to\infty$ 时两节点都趋近 $0$，从 $k=1$ 开始的采样值都趋近 $0$，只有 $s_0=g_1+g_2$ 仍保留；在第一次非零时间采样之前，快速变化已经错过。两种极端都使行列式趋零，但一个过早、另一个过晚。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 对数峰位置是 $u_0=\log2$，即真实频率 $2\omega_\circ$；峰值为 $3/2$。令 $\cosh(\ell-u_0)=2$，得 $e^{\ell-u_0}=2\pm\sqrt3$。故两个半高频率是 $2\omega_\circ(2-\sqrt3)$ 和 $2\omega_\circ(2+\sqrt3)$。因对数轴上的核积分是 $\pi/2$，乘支路权重三得到总损耗面积 $3\pi/2$；这个面积不是在普通频率轴上算的。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 速率乘 $\lambda$ 后，谱在 $u$ 轴平移 $\log\lambda$。把 $u_{\rm new}=u+\log\lambda$ 代进 (10.2)，得到 $H_{\rm new}(\ell)=H(\ell-\log\lambda)$、$S_{\rm new}(\ell)=S(\ell-\log\lambda)$。整个损耗峰的对数面积不变，仍校验 $\pi m_0/2$，即瞬时与平衡模量之差的 $\pi/2$ 倍。$S$ 的端点差仍为 $m_0$。但面积不依赖这次横向平移，因此不能校验速率基准，更不提供额外的 $G_\infty$ 信息。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** $H(\ell)=g[K(\ell-s)+K(\ell+s)]$，由 $K$ 偶知 $H$ 偶，故一阶导在零点为零。逐次求导给 $K''(x)=K(x)(1-2\operatorname{sech}^2x)$。因此
+$$
+H''(0)=2gK(s)(1-2\operatorname{sech}^2s).
+$$
+当 $0<s<\log(\sqrt2+1)$，有 $\cosh s<\sqrt2$，二阶导为负，是局部极大；大于该阈值，二阶导为正，是局部极小；等于阈值时二阶导为零，这个二阶测试不分类。它只判定一个驻点附近的性质，不能在不分析其他 $\ell$ 的情况下先行数遍全曲线的峰。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** $L'(x)=\tfrac12 \operatorname{sech}^2 x$ 连续、有界、处处为正，所以可在有限谱积分下求导，且 $S'(\ell)=\int L'(\ell-u)d\nu(u)>0$。由 Tonelli 定理，
+$$
+\int_{\mathbb R}S'(\ell)d\ell
+= m_0\int_{\mathbb R}L'(x)dx
+= m_0,
+$$
+后一个积分等于 $L(+\infty)-L(-\infty)=1$。损耗面积则为 $\pi m_0/2$；两种面积都只是同一总质量乘已知系数，不能区分将相同质量放在不同速率上的两个单支路谱。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 先除以 $\omega$ 得被积函数 $a/(a^2+\omega^2)$，随 $\omega\downarrow0$ 单调增至 $1/a$，故第一极限是 $\int a^{-1}\,d\mu(a)$。把 (10.1) 乘 $\omega$ 得被积函数 $a\omega^2/(a^2+\omega^2)$，随 $\omega\uparrow\infty$ 单调增至 $a$，故第二极限是 $\int a\,d\mu(a)$。两处都用非负函数的单调收敛定理，结果允许为 $+\infty$；总谱质量有限并不自动控制这两个矩。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 共同观测与各自曲线的无穷范数差都等于 $\tfrac12\|H_{+,n}-H_{-,n}\|_\infty$，因此各自只需至多 $(C_0\epsilon/2)e^{-c_0 n}$ 的噪声。设重建方法对同一观测给出 $\widetilde f_n$。由三角不等式，
+$$
+\max\bigl(\|\widetilde f_n-f_{+,n}\|_1,\|\widetilde f_n-f_{-,n}\|_1\bigr)
+\ge\tfrac12\|f_{+,n}-f_{-,n}\|_1
+\ge\tfrac{\epsilon}{2}(1-e^{-2n^2}) .
+$$
+右侧不趋零。这里的观测误差用无穷范数、重建误差用 $L^1$，是两份非负有限谱之间的不稳定性；它没有否定固定一个额外平滑先验后的均方误差结论。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 保留段的误差 Fourier 变换为 $\mathbf 1_{|\xi|\le R}\widehat e/\widehat K$，舍去段的为 $-\mathbf 1_{|\xi|>R}\widehat f$，二者的 $L^2$ 内积为零。故 Plancherel 下误差范数平方是两项平方和，得到
+$$
+\|f_R-f\|_2\le
+\left[\left(\frac{2}{\pi}\cosh(c_0R)\delta\right)^2+
+M^2(1+R^2)^{-s}\right]^{1/2}.
+$$
+固定 $R$ 时，观测误差趋零只保证算法趋于无噪声的低频投影；如果 $\widehat f$ 在 $|\xi|>R$ 有非零质量，投影仍遗漏它。无噪并不会自动令已经截去的部分消失。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 置 $v=\ell-u$，利用余弦差角公式，
+$$
+(K*\cos(n\,\cdot))(\ell)
+=\cos(n\ell)\int K(v)\cos(nv)dv
+ +\sin(n\ell)\int K(v)\sin(nv)dv .
+$$
+第二积分因核偶、正弦奇而为零；第一积分为 $\widehat K(n)=\pi/[2\cosh(c_0n)]\sim\pi e^{-c_0n}$。这说明单个纯波形如何衰减。但 $\cos(nu)$ 变号且绝对不可积，不是一份有限的非负松弛谱；第一节才用归一化高斯把振荡包在一张合法谱里。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 由 $2\cosh x=e^{|x|}+e^{-|x|}\ge e^{|x|}$，有 $K(x)\le e^{-|x|}$。若 $|\ell|>T\ge S$ 且 $|u|\le S$，则 $|\ell-u|\ge|\ell|-S$，所以 $|H(\ell)|\le m_0 e^{-(|\ell|-S)}$。补零观测在窗口外的平方误差至多为
+$$
+2m_0^2\int_T^\infty e^{-2(\ell-S)}\,d\ell=m_0^2e^{-2(T-S)}.
+$$
+窗口内外支撑不相交，整轴误差平方至多为 $\delta_{\rm in}^2$ 加这一项。只有具备这样的支持先验或其他有效尾界时，窗口内读数误差才能转换成定理所用的整轴误差。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 由于 $\widehat H=\widehat K$，保留段上的商恒为一，故
+$$
+f_R(u)=\frac1{2\pi}\int_{-R}^{R}e^{i\xi u}d\xi
+=\frac{\sin(Ru)}{\pi u}\quad(u\ne0),\qquad f_R(0)=R/\pi .
+$$
+例如 $u=3\pi/(2R)$ 时正弦为 $-1$，因而值为负。定理 11.1 要求真实谱有 $H^s$ 密度；单位点质量不满足该前提。即便满足前提，定理也只界定 $L^2$ 误差，没有给出逐点非负性，所以形式算例与定理并不矛盾。
+
+</div>

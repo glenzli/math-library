@@ -74,6 +74,16 @@
       "title": "第十二章　线形箭图与区间表示"
     },
     {
+      "id": "separable-algebras-and-geometric-semisimplicity",
+      "file": "13_separable_algebras_and_geometric_semisimplicity.md",
+      "title": "第十三章　半单为什么还要问扩域之后"
+    },
+    {
+      "id": "hochschild-contraction-and-inseparable-examples",
+      "file": "14_hochschild_contraction_and_inseparable_examples.md",
+      "title": "第十四章　可分元怎样逐项消掉 Hochschild 上同调"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

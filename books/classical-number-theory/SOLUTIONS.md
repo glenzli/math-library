@@ -649,3 +649,105 @@ $$
 该积分绝对收敛，因为 $E$ 有界，而 $\int_2^\infty\mathrm dt/(t(\log t)^2)=1/\log2$。剩余误差由 $E(x)/\log x$ 和从 $x$ 起的积分尾部组成，二者都为 $O(1/\log x)$，故所求式成立。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** $12$ 以内的素数为 $2,3,5,7,11$，倍数个数依次为 $6,4,2,1,1$。因此 $\mathbb E\omega(U_{12})=14/12=7/6$。平方及更高次素幂在范围内只有 $4,8,9$，分别贡献 $3,1,1$ 次额外计数。故 $\mathbb E\Omega(U_{12})=(14+5)/12=19/12$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 当 $N=10$，$\Pr(I_2=1)=5/10$、$\Pr(I_3=1)=3/10$，同时出现只在 $6$，概率为 $1/10$。因此协方差为 $1/10-(5/10)(3/10)=-1/20$。一般地写 $\mathbb E I_p=p^{-1}+\epsilon_p$、$\mathbb E I_q=q^{-1}+\epsilon_q$、$\mathbb E I_pI_q=(pq)^{-1}+\epsilon_{pq}$，三个误差绝对值都至多 $1/N$。协方差等于
+$$
+\epsilon_{pq}-p^{-1}\epsilon_q-q^{-1}\epsilon_p-\epsilon_p\epsilon_q .
+$$
+用 $p^{-1}+q^{-1}\le1$，绝对值至多 $2/N+1/N^2\le3/N$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 若有 $h$ 个不同素因子均大于 $N^{1/h}$，它们的乘积大于 $N$，但又整除 $n\le N$，不可能。令 $y=N^{1/h}$。通过数倍数，所求期望为 $\sum_{y<p\le N}\lfloor N/p\rfloor/N$，它与 $\sum_{y<p\le N}1/p$ 之差绝对值不超过 $\pi(N)/N=O(1/\log N)$。两次使用素数倒数估计，后一个和为
+$$
+\log\log N-\log\log (N^{1/h})+O_h(1/\log N)
+=\log h+O_h(1/\log N).
+$$
+所以期望趋向 $\log h$。点态上限与这个极限相容，因为 $\log h\le h-1$。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 对任一取样，
+$$
+D_{N,p}^2=\sum_{j\ge2}(2j-3)\mathbf1_{\{p^j\mid U_N\}},
+$$
+因为最高指数为 $b$ 时，前 $b-1$ 个正奇数之和等于 $(b-1)^2$。对固定 $j$，该指示量期望趋于 $p^{-j}$，且对所有 $N$ 不超过 $p^{-j}$。可求和的上界 $\sum_{j\ge2}(2j-3)p^{-j}<\infty$ 允许逐项取极限。令 $x=1/p$，用等比级数及其导数得到
+$$
+\sum_{j\ge2}(2j-3)x^j
+=x^2\left(\frac1{1-x}+\frac{2x}{(1-x)^2}\right)
+=\frac{p+1}{p(p-1)^2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 充分大的 $N$ 满足 $L_N\ge2(k+1)$。若 $\omega(n)\le k$，偏差 $|\omega(n)-L_N|$ 至少为 $L_N/2$。由 (9.2)，该事件的比例至多 $4\mathbb E(\omega(U_N)-L_N)^2/L_N^2=O(1/L_N)$，因而趋零。因 $\Omega(n)\ge\omega(n)$，事件 $\Omega(n)\le k$ 包含于前一事件，沿用同一界即可。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 题解。** 展开三次方，任何用不同素数的项都有某个只出现一次，因独立与 $\mathbb E Y_p=0$ 而消失。对固定 $p$，$Y_p=1-q_p$ 的概率为 $q_p$，为 $-q_p$ 的概率为 $1-q_p$。故
+$$
+\mathbb E\left(\sum_pY_p\right)^3
+=\sum_p\bigl[q_p(1-q_p)^3-(1-q_p)q_p^3\bigr]
+=\sum_p v_p(1-2q_p).
+$$
+绝对值至多 $V_N$，除以 $V_N^{3/2}$ 后为 $O(V_N^{-1/2})$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 题解。** 有效项只有一个素数四次，或者两个不同素数各两次。后者的每对有 $\binom42=6$ 个位置安排。于是
+$$
+\mathbb E\left(\sum_pY_p\right)^4
+=\sum_p\mathbb E Y_p^4+6\sum_{p<q}v_pv_q
+=3V_N^2+\sum_p(\mathbb E Y_p^4-3v_p^2).
+$$
+因为 $|Y_p|\le1$，有 $0\le\mathbb E Y_p^4\le v_p$，且 $0\le v_p^2\le v_p$。每个差的绝对值至多 $4v_p$，求和即得。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 题解。** 若 $z_N=N^\alpha$，(10.1) 的未标准化误差界为 $2^m N^{\alpha m-1}$，在整数阶数 $m<1/\alpha$ 时趋零。若恰有 $\alpha m=1$，这个界并没有趋零；不过若再除以 $V_N^{m/2}$，有 $V_N\to\infty$，故该阶的标准化误差仍趋零。$\alpha m>1$ 时，连用这道界除以 $V_N^{m/2}=O_m(L_N^{m/2})$ 也不能推出结论。对 $z_N=N^{1/L_N^\beta}$，任意固定 $m$ 都有 $m/L_N^\beta\le1/2$ 最终成立，故未标准化误差也趋零。此时 $\log\log z_N=L_N-\beta\log L_N$，用素数倒数估计得被截去的期望不超过 $\beta\log L_N+O(1)=o(\sqrt{L_N})$。事实上，与倒数和之差至多 $\pi(N)/N$。因此固定正数 $\beta$ 的这种改变不影响证明。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 题解。** 记 $X_N=(\omega(U_N)-L_N)/\sqrt{L_N}$。每个实端点 $u$ 都有 $\Pr(X_N\le u)\to\Phi(u)$。对任意 $\delta>0$，$\Pr(X_N=u)\le\Pr(u-\delta<X_N\le u)$，所以端点原子的上极限至多 $\Phi(u)-\Phi(u-\delta)$，令 $\delta\downarrow0$ 得其趋零。于是
+$$
+\Pr(-a\le X_N\le a)\longrightarrow\Phi(a)-\Phi(-a)=2\Phi(a)-1.
+$$
+边界取等或者不取等都给同一极限。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 题解。** 因为 $\Omega\ge\omega$，若判断不同，必有 $\omega(U_N)\le L_N<\Omega(U_N)$。取任意 $\eta>0$，若 $D_N=\Omega(U_N)-\omega(U_N)\le\eta\sqrt{L_N}$，则 $-\eta<X_N\le0$，其中 $X_N=(\omega(U_N)-L_N)/\sqrt{L_N}$。因而判断不同的概率至多
+$$
+\Pr(-\eta<X_N\le0)+\Pr(D_N>\eta\sqrt{L_N}).
+$$
+第一项由定理 10.2 收敛到 $\Phi(0)-\Phi(-\eta)$，第二项由 $\mathbb E D_N^2\le7$ 至多为 $7/(\eta^2 L_N)$，趋零。最后令 $\eta\downarrow0$，所占比例趋零。
+
+</div>

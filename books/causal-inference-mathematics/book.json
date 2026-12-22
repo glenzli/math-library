@@ -64,6 +64,16 @@
       "title": "第十章　选调整变量，先把处理的出边剪掉"
     },
     {
+      "id": "front-door-with-latent-confounding",
+      "file": "11_front_door_with_latent_confounding.md",
+      "title": "第十一章　看不见混杂时，中间环节何时足以识别总效应"
+    },
+    {
+      "id": "natural-mediation-and-cross-world-limits",
+      "file": "12_natural_mediation_and_cross_world_limits.md",
+      "title": "第十二章　把中间量固定住，还是让它取另一种处理下的值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

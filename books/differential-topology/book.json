@@ -69,6 +69,16 @@
       "title": "第十一章　Morse 不等式：哪些临界点为同调留下了痕迹"
     },
     {
+      "id": "oriented-intersection-and-fixed-point-signs",
+      "file": "12_oriented_intersection_and_fixed_point_signs.md",
+      "title": "第十二章　定向交数与不动点的符号"
+    },
+    {
+      "id": "zero-section-indices-and-poincare-hopf",
+      "file": "13_zero_section_indices_and_poincare_hopf.md",
+      "title": "第十三章　零截面、局部指标与 Poincaré–Hopf 定理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -517,3 +517,88 @@ $$
 即使 $k=0$，这仍给一个半径足够的覆盖；若 $\delta\ge R$，直接用根当然也可。该界只依赖 $R,\delta,D$，于是定理 10.2 给任意带根序列都存在收敛子列。若忘了处理球心跑到原球之外，就不能直接把倍增覆盖当作本书定义下的内部网。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 记对边端点为 $u,v$、第三顶点为 $z$，三对点积均为 $\cos(\pi/3)=1/2$。短弧中点为 $(u+v)/|u+v|$，其中 $|u+v|^2=2+2\cdot(1/2)=3$。点积 $z\cdot(u+v)=1$，所以中点距离为 $\arccos(1/\sqrt3)$。由球面中点关系 (11.2) 的等号，余弦也等于 $(1/2+1/2)/(2\cos(\pi/6))=1/\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 若三个单位向量 $u,v,w$ 两两球面距离为 $3\pi/4$，每对的点积是 $-\sqrt2/2$，于是
+$$
+|u+v+w|^2=3+6\cos(3\pi/4)=3-3\sqrt2<0 .
+$$
+平方范数不可能为负，因此这样的比较三角形不存在。原三长度的确都小于 $\pi$，但周长 $9\pi/4$ 超过 $2\pi$；只检查单边不会排除这一例。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 写 $L=d(x,y)$，在任一已选测地段 $xy$ 上取中点 $m$。由于 $w$ 与两端都相距 $L/2<\pi$，两条边都能补成测地段，三角形 $w,x,y$ 的周长是 $2L<2\pi$。式 (11.2) 给 $\cos d(w,m)\ge 2\cos(L/2)/(2\cos(L/2))=1$。又由经 $x$ 的路径有 $d(w,m)\le L<\pi$，故只能 $d(w,m)=0$。这里只把 $w$ 当作比较顶点，不必先证它位于某条从 $x$ 到 $y$ 的测地段上。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 曲率上界 $\kappa>0$ 的检验是把周长乘 $\sqrt\kappa$，缩放后的圆周为 CAT(1) 当且仅当周长至少为 $2\pi$。故原周长 $P$ 的判据为 $P\ge2\pi/\sqrt\kappa$。半径 $2$ 给 $P=4\pi$：取 $\kappa=1/4$ 时正好达界，取 $\kappa=1/9$ 时要求 $P\ge6\pi$，未达界；取 $\kappa=1$ 时只要求 $P\ge2\pi$。所以它是 CAT($1/4$) 与 CAT($1$)，而不是 CAT($1/9$)。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 取每点为中心的开弧长球，半径 $0<s<P/4$。割开中心的对径点后，该球是长 $2s$ 的开区间，其中任意两点的区间距离小于 $P/2$，等于继承的圆周距离。又 $2s<\pi$，它可等距放入单位球面的一条短大圆弧，故为 CAT(1)。若 $P/4<s\le P/2$，取一对在中心两侧等距的点，距中心介于 $P/4$ 与 $s$ 之间且小于 $P/2$。两点在球内所见的区间距离大于 $P/2$，而更短的圆弧越过中心的对径点、离开开球。故该球在继承距离下甚至缺少连接这两点的短测地段。若 $s>P/2$，邻域是全圆周。而整体上，对径点间相距 $P/2<\pi$ 却有两条段，违反 CAT(1) 的短段唯一性。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解 12.1。** 用三维坐标写 $x=(\cos(\pi/6),0,\sin(\pi/6))$、$p=(1,0,0)$、$q=(\cos(\pi/3),\sin(\pi/3),0)$。有 $d(x,p)=\pi/6$、$d(p,q)=\pi/3$，故 $d(x,q)\le\pi/2$，周长至多 $\pi<2\pi$。点积 $x\cdot q=\sqrt3/4$，因而 $d(x,q)=\arccos(\sqrt3/4)$。这个点积正是 $\cos d(x,p)\cos d(p,q)$，故 (12.1) 取等。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解 12.2。** 从 $\cos s=\sin^2\alpha+\cos^2\alpha\cos\delta$ 得
+$$
+\sin(s/2)=\cos\alpha\,\sin(\delta/2)
+$$
+（两侧非负），所以小角正弦比趋一，给 $s/\delta\to\cos\alpha$，投影后与投影前的距离比趋于 $1/\cos\alpha>1$。对任何正的带宽，都可先取正纬度 $\alpha$ 小于带宽、再取任意小的经度差，故限制到任意窄的开带也无法使投影不扩张。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解 12.3。** 取 $0<r_0<R$，以弧长 $s$ 为参数，在点 $x$ 处作单位速度大圆弧，初速度垂直于从 $z$ 到 $x$ 的径向方向。因 $\cos r(s)=\cos r_0\cos s$，有 $r'(0)=0$；按命题 12.3 的计算，$\tfrac12(r^2)''(0)=r_0\cot r_0$。取对称端点 $s=\pm h$，足够小 $h>0$ 时两点仍在半径 $R$ 球内、距离为 $2h$。若平方凸性系数可换成 $c$，中点估计要求
+$$
+c h^2\le \tfrac12(r(-h)^2+r(h)^2)-r(0)^2 .
+$$
+除以 $h^2$ 并令 $h\downarrow0$，得 $c\le\tfrac12(r^2)''(0)=r_0\cot r_0$。再令 $r_0\uparrow R$，得到 $c\le R\cot R$，故无法统一改大。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解 12.4。** 设 $a=d(q,u)$、$b=d(q,v)$、$L=d(u,v)$。有
+$$
+(1-t)a^2+t b^2=t(1-t)(a+b)^2+\bigl((1-t)a-t b\bigr)^2
+\ge t(1-t)L^2 .
+$$
+沿 $uv$ 的比例为 $t$ 的点满足 $a=tL$、$b=(1-t)L$，由小球的短测地凸性它在球内，且两个不等式都取等。于是该点是重心，最小能量为 $t(1-t)L^2$；唯一性也由定理 12.4 给出。若 $u=v$，线段只有一个点，最小值仍为零。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解 12.5。** 此时 $2\rho=\pi/3$，系数 $2\rho\cot(2\rho)=\pi/(3\sqrt3)$。由 (12.3) 得
+$$
+d(q,b)\le \sqrt{\frac{3\sqrt3}{\pi}\,\varepsilon}.
+$$
+这个证书只管指定的小球 $K$ 内的点。若把搜索范围直接改成半径 $\pi/2$ 的球，候选点与数据点的距离可能达到或超过 $\pi/2$，用于证明 (12.2) 的正强凸性和合格比较三角形便无从保证；更根本地，(12.3) 的证明只在原球的测地段上使用近似极小与极小性，不能跳过定义域扩大这个前提。
+
+</div>

@@ -18,6 +18,8 @@
 9. [单模细分、Pick 公式与平面光滑性](09_unimodular_subdivisions_pick_and_smoothness.md)
 10. [有限图上的除子与约化代表](10_graph_divisors_and_reduced_representatives.md)
 11. [图除子的秩与 Riemann–Roch](11_graph_divisor_rank_and_riemann_roch.md)
+12. [热带线性空间为什么由闭集旗组织](12_bergman_fans_from_circuits_and_flats.md)
+13. [怎样把热带线性权重提升成实际坐标](13_constant_linear_tropical_lifting_and_initial_spaces.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -26,3 +28,5 @@
 各章从所需先修与可检验的例子出发。
 
 第八章用有界骨架和 Newton 细分计亏格、分辨边界权重；第九章证明 Pick 公式，以正则单模剖分实现光滑的最大亏格。第十章证明有限图除子的约化代表唯一性；第十一章用顶点序证明图除子的 Riemann–Roch 公式。沿第七章另可研究首项有重根时的 Puiseux 提升，以及适当改变代数方程的系数时怎样实现非横交位置的稳定重数。
+
+第十二章用闭集旗、回路与最大权基刻画 Bergman 扇；第十三章对常系数线性空间给出显式有限 Laurent 提升和余系数分块。

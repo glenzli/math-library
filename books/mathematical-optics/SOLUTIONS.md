@@ -563,3 +563,91 @@ $$
 **练习 8.5 解答。** 两个向量的模都是 $1/\Delta_x$，又在光学截止内，所以圆孔的光学传递量正且相同。像素平方平均的乘子在第一条纹上是 $\operatorname{sinc}(1)\operatorname{sinc}(0)=0$，把它完全消掉；在第二条纹上是 $\operatorname{sinc}(1/\sqrt2)^2>0$，还保留一部分反差。原因是平方形感光区沿两个坐标轴分别平均，不像圆孔那样在平面旋转下不变。这里比较的是取样前的滤波，而不宣称两个频率都能从离散格点无混叠地恢复。
 
 </div>
+
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**9.1** 法向入射下两类偏振导纳相同，$Y_j=k_j/(\mu\omega)$，所以 $Y_2=2Y_1$。式（9.3） 给出 $r=-1/3,\ t=2/3$；入射、反射同处媒质 $1$，故 $\mathcal R=1/9$，而 $\mathcal T=2(2/3)^2=8/9$。界面上 $1+r=2/3=t$，且上游总切向磁场变量是 $Y_1(1-r)=4Y_1/3$，下游是 $Y_2t=4Y_1/3$。两个连续条件逐一满足。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**9.2** 此时 $Y_1^s=3,Y_2^s=8,Y_1^p=25/3,Y_2^p=10$。代入 $t=2Y_1/(Y_1+Y_2)$ 得 $t_s=6/11,\ t_p=10/11$。于是
+$$
+\mathcal T_s=\frac83\frac{36}{121}=\frac{96}{121},\qquad
+\mathcal T_p=\frac65\frac{100}{121}=\frac{120}{121}.
+$$
+切向电场的平方模比为 $36/121$ 和 $100/121$，但每侧同样大小的切向电场所带法向功率正比于该侧导纳；因此不能直接比较电场平方模。也可用 $\mathcal R+\mathcal T=1$ 核对，因为 $r_s=-5/11,\ r_p=-1/11$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**9.3** $k_2/k_1=\sqrt{\mu_2\varepsilon_2/(\mu_1\varepsilon_1)}=4$。但法向导纳 $Y_j=\sqrt{\varepsilon_j/\mu_j}$ 完全相等，因此 $r=0,t=1$，全部法向平均功率透射。波数决定相位怎样沿传播方向积累，界面反射则取决于是否能同时匹配切向电场和磁场；改变前者不一定破坏后者。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**9.4** 写 $A=A_+e^{iqz}+A_-e^{-iqz}$、$G=Y(A_+e^{iqz}-A_-e^{-iqz})$。令 $C=A_+\overline{A_-}e^{2iqz}$，则
+$$
+A\overline G=Y\bigl(|A_+|^2-|A_-|^2-C+\overline C\bigr).
+$$
+交叉项纯虚，所以平均功率 $\tfrac12\Re(A\overline G)=\tfrac Y2(|A_+|^2-|A_-|^2)$ 不随位置变。反过来，$|A|^2=|A_+|^2+|A_-|^2+2\Re C$；例如 $A_+=A_-=1$ 时，法向功率恒为零，电场平方模却为 $4\cos^2(qz)$。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**9.5** 把从 $2$ 入射的切向电场取为 $1$，则该侧的总 $G$ 为 $-Y_2+Y_2r_{21}$，媒质 $1$ 侧的 $G$ 为 $-Y_1t_{21}$。连续条件化成 $1+r_{21}=t_{21}$、$Y_2(1-r_{21})=Y_1t_{21}$，给出
+$$
+r_{21}=\frac{Y_2-Y_1}{Y_1+Y_2}=-r_{12},\qquad
+t_{21}=\frac{2Y_2}{Y_1+Y_2}.
+$$
+从两个方向传输时，乘各自的出入导纳之比的平方根，均得 $2\sqrt{Y_1Y_2}/(Y_1+Y_2)$。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**10.1** 折射率之比为 $k_2/k_1=2$，故 $\theta_{\rm B}=\arctan 2$，互余的透射角是 $\arctan(1/2)$。Brewster 条件 $\varepsilon_1 q_2=\varepsilon_2 q_1$ 给出 $q_2/q_1=4$。对 $s$ 偏振则导纳之比就是 $q_2/q_1$，所以 $r_s=(1-4)/(1+4)=-3/5$，$\mathcal R_s=9/25$。消掉 $p$ 的反射并未消掉 $s$ 的反射。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**10.2** $q_1=\sqrt{25-16}=3,\ \chi=\sqrt{16-9}=\sqrt 7$。因为 $\mu\omega=1$，有 $\varepsilon_j\omega=k_j^2$。代入导纳，
+$$
+r_s=\frac{3-i\sqrt 7}{3+i\sqrt 7},\qquad
+r_p=\frac{25/3+i9/\sqrt 7}{25/3-i9/\sqrt 7}.
+$$
+每个式子的分子与分母共轭，所以模为一。以主辐角在 $(-\pi,\pi]$ 为约定，从 $x>0$ 得 $\arg[(x-iy)/(x+iy)]=-2\arctan(y/x)$；因此 $s$ 的主辐角为负，$p$ 的主辐角为正。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**10.3** 令 $Y_{1,c}^p=\varepsilon_1\omega/\sqrt{k_1^2-k_2^2}$，严格为正且有限；$s$ 的入射导纳也有有限正极限。因 $q_2=i\chi\to0$，$Y_2^s\to0$ 而 $|Y_2^p|\to\infty$，故 $r_s\to1,\ r_p\to-1$。$p$ 的电场满足 $E_z=-\kappa t_p/q_2$（取 $z=0$，去掉公共切向相位）。把 $t_p$ 改写成
+$$
+t_p=\frac{2q_2Y_1^p}{q_2Y_1^p+\varepsilon_2\omega}
+$$
+即知 $E_z\to-2k_2Y_{1,c}^p/(\varepsilon_2\omega)\ne0$。趋零的是切向 $E_x=t_p$，不是整个透射电场矢量。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**10.4** 振幅相对值是 $e^{-\chi z}$，半振幅深度为 $(\log 2)/\chi$。沿面平均功率相对值是 $e^{-2\chi z}$，半功率深度为 $(\log 2)/(2\chi)$。法向平均功率在任何深度都是零，因为 $G=i\chi A/(\mu_2\omega)$，从而 $A\overline G$ 纯虚；这与沿面功率可以为正并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**10.5** 写 $a=\varepsilon_2/\varepsilon_1\in(0,1)$。由 $\tan^2\theta_{\rm B}=a$ 得 $\sin^2\theta_{\rm B}=a/(1+a)$，由临界条件 $k_1\sin\theta_{\rm c}=k_2$ 得 $\sin^2\theta_{\rm c}=a$。因 $0<a/(1+a)<a$，而 $\sin^2$ 在 $(0,\pi/2)$ 上严格递增，所求严格不等式成立。若 $a=1/4$，两角分别为 $\arctan(1/2)$ 和 $\arcsin(1/2)=\pi/6$。
+
+</div>

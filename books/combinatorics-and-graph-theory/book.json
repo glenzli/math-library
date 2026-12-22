@@ -84,6 +84,16 @@
       "title": "第十四章　Bollobás 集合对不等式：怎样数相互排斥的见证"
     },
     {
+      "id": "finite-turan-stability-and-balancing",
+      "file": "15_finite_turan_stability_and_balancing.md",
+      "title": "第十五章　离 Turán 上界只差几条边时，图已经有多像多部图"
+    },
+    {
+      "id": "clique-supersaturation-and-erdos-stone",
+      "file": "16_clique_supersaturation_and_erdos_stone.md",
+      "title": "第十六章　禁止一张固定的图，为什么极限只看它的色数"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

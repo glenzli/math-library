@@ -17,12 +17,14 @@
 
 9. [带基点的 Gromov–Hausdorff 极限](09_pointed_gromov_hausdorff_limits.md)
 10. [带基点紧性：让局部极限组成一个空间](10_pointed_compactness_and_geodesic_limits.md)
+11. [换成球面三角形以后，比较要加哪道长度限制](11_spherical_triangle_comparison_and_cat_one.md)
+12. [球面的小范围里还能投影和求重心吗](12_nearby_projections_and_barycenters_in_cat_one.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-第九、十章将紧 GH 比较推广到适当测地空间上的逐根球比较，并用局部网数证明紧性与 CAT(0) 极限稳定性。进一步可将比较三角形换成球面或双曲平面的模型，区分局部与全局比较条件。
+第九、十章将紧 GH 比较推广到适当测地空间上的逐根球比较，并用局部网数证明紧性与 CAT(0) 极限稳定性。第十一、十二章改用球面模型，证明 CAT(1) 的中点判据，并用半球尺度研究投影与重心。后续可用双曲平面比较负曲率模型。
 
 对照阅读：Anton Petrunin，[Lectures in Metric Geometry](https://anton-petrunin.github.io/metric-geometry/tex/lectures.pdf)，第 1 讲（拼接、测地线与长度空间）和第 5 讲（GH 空间与紧性）；Mikhail Gromov，[Metric Structures for Riemannian and Non-Riemannian Spaces](https://link.springer.com/book/10.1007/978-0-8176-4583-0)。
 

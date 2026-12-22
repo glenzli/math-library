@@ -14,6 +14,8 @@
 6. [莫比乌斯反演与无平方因子整数](06_mobius_inversion_and_squarefree_count.md)
 7. [互素格点、欧拉函数与 Farey 分数](07_coprime_lattice_points_and_farey_fractions.md)
 8. [从中央二项式系数估计素数个数](08_elementary_chebyshev_prime_bounds.md)
+9. [素因子数的正常量级](09_normal_order_of_prime_divisor_counts.md)
+10. [截断矩与 Erdős–Kac 定理](10_erdos_kac_by_truncated_moments.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -609,3 +609,81 @@ $$
 **练习 10.5 解。** 第六章的协方差和各方差因子在 $t=0$ 处仍严格正定或正值，因为所有 $v_j>0$ 且 $V_0>0$，故 $L(t;z)$ 连续延伸到 $L(0;z)>0$。在某个 $(0,\eta)$ 上，$L(t;z)\ge L(0;z)/2$，从而 $\int_0^\eta L(t;z)\,dt/t=\infty$。因此不能得到后验概率。虽然两个固定正点上的相对权重都有限，仍能写出形式上的接受比，但没有正规目标就不能用命题 10.1 宣称产物是后验样本。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 在先验和数据共同产生的实验中，$U$ 均匀且 $p(Y)=\mathbb E[U\mid Y]$。全方差公式给
+$$
+\frac1{12}=\operatorname{Var}(U)=\mathbb E[\operatorname{Var}(U\mid Y)]+\operatorname{Var}(p(Y)).
+$$
+所以方差不超过 $1/12$。等号当且仅当 $\operatorname{Var}(U\mid Y)=0$ 几乎必然，即 $U=p(Y)$ 几乎必然，在知道 $Y$ 后没有剩余的随机性。这是以联合模型计算的方差，不能视为固定每个参数后都已经证明的界。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** $\tau=\sigma$ 给 $a=1/2$，故 $d=1/\sqrt3$。事件 $p(Y)\le0.05$ 等价于 $Z\ge\sqrt3\,\Phi^{-1}(0.95)$，概率为 $1-\Phi(\sqrt3\,\Phi^{-1}(0.95))$，显著小于 $0.05$。当 $\tau/\sigma\to0$，有 $a\to0,\ d\to1$，因此 $\Phi(-dZ)$ 收敛到均匀变量 $\Phi(-Z)$；当 $\tau/\sigma\to\infty$，$a\to1,\ d\to0$，故收敛到常数 $1/2$。这些都在先验生成的实验分布下解释。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 直接使用不小于，$Y=1$ 给 $1/2$，$Y=0$ 给 $1$，两值各占一半，当然不是均匀。随机打破并列时，$Y=1$ 得 $W/2$，$Y=0$ 得 $1/2+W/2$，分别均匀于下、上半区间。两个区间各占一半，于是总体恰是 $[0,1]$ 上的均匀分布。这里加入的 $W$ 独立于实验本身，不是将参数作额外拟合。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 当 $0<\alpha<1/2$ 时，事件是 $p(Y)\le\alpha$ 与 $p(Y)\ge1-\alpha$ 的并，用各自的 $2\alpha$ 上界得到至多 $\min(4\alpha,1)$；$\alpha=1/2$ 时上界 $1$ 仍适用。取 $\alpha=0.05/4=1/80$，可以保证给定联合模型下两端总概率不超过 $0.05$。这是安全上界，不说明实际超出概率恰为 $0.05$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 固定 $\theta$ 观察复演结果时，$D(Y^{\mathrm{rep}},\theta)$ 均匀于 $[0,1)$，所以 $U(y,\theta)=1-[(y+\theta)\bmod1]$。给定任意 $y$，后验 $\Theta$ 仍是均匀的，而把均匀角度平移后取模仍均匀。对 $U$ 积分即 $p(y)=1/2$。$U$ 具有均匀边缘分布；$p$ 则是对仍未确定的 $\Theta$ 作条件平均，二者可以有完全不同的分布。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** 完整后验方差 $v=\tau^2/(1+\tau^2)<1$，合并两个指数得到
+$$
+\mathbb EW=\sqrt{2\pi}(1-v)^{-1/2}
+=\sqrt{2\pi(1+\tau^2)}.
+$$
+其倒数就是先验预测 $N(0,1+\tau^2)$ 在零处的密度。当 $\tau^2=1$，$v=1/2$；二阶中要积分 $e^{\Theta^2}$，它恰好消去后验密度的二次衰减，因而二阶矩发散，而一阶期望仍有限。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 删除唯一观测，预测 $Y=1$ 的概率即先验的 $1/2$。保留观测时，完整后验把全部权重放在 $\Theta=1$，该处 $\ell_i=1$，所以完整后验倒数却得到 $1$。留一后验只在一半质量上有正似然，即 $q_i=1/2$；定理给 $\mathbb EW=q_i/p_i=(1/2)/(1/2)=1$，恰解释为何重算不了真实的 $p_i$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 记 $A=a+s,\ B=b+n-s$。留出一项成功后，后验是 $\operatorname{Beta}(A-1,B)$；由于确有成功被留出，$A>1$，所以预测成功概率是 $(A-1)/(A+B-1)$。完整后验 $\operatorname{Beta}(A,B)$ 下，$W=1/\Theta$，借助 Beta 积分，
+$$
+\mathbb EW=\frac{\mathrm B(A-1,B)}{\mathrm B(A,B)}
+=\frac{A+B-1}{A-1},
+$$
+取倒数得同一结果。若算二阶则积分在 $\theta=0$ 附近正比于 $\theta^{A-3}$；在 $1$ 附近仍可积。于是二阶期望有限当且仅当 $A>2$，等号时也是发散。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** 独立抽样及有限方差给 $\sqrt M(\overline W-1/p_i)\Rightarrow N(0,v_W)$。函数 $z\mapsto1/z$ 在 $1/p_i$ 处的导数是 $-p_i^2$，$z\mapsto-\log z$ 在该点的导数是 $-p_i$。一阶 Taylor 展开（以大数律控制余项）给两个极限方差分别为 $p_i^4v_W$ 与 $p_i^2v_W$。若 $v_W=0$，两个极限都退化为零；若抽样来自相关链，前面第一步就不能直接用此独立公式。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** $\log$ 严格凹，所以对 $1/\ell_i$ 或 $\ell_i$ 的任一 Jensen 比较，等号当且仅当似然在完整后验下几乎处处为常数。举例令完整后验两点各占一半，似然取值为 $1/5,4/5$。与此相容的留一后验两点权重依次是 $4/5,1/5$，对观测加权后两项确实相等。三个对数分数前的量分别是调和平均 $8/25$、几何平均 $2/5$、算术平均 $1/2$，严格递增，取对数仍严格递增。
+
+</div>

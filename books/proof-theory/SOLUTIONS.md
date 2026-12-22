@@ -593,3 +593,71 @@ $\mathcal R_A$ 按规约行为定义，不是类型判断。比如 $\Gamma=\{z:Q
 任一闭合 $P\to P$ 式的所有持续规约路径都有限，由保类型及上述分类，每条走到不能再走的路径都到达这个正规式。对单个给定式，最大长度存在；但不存在所有这种类型的式通用的步数上界，例如用 $\lambda f:P\to P.f$ 对 $\lambda x:P.x$ 嵌套应用 $n$ 次，可以做足 $n$ 次根部规约。也不要求同一式的两条路径恰好等长：在 $\lambda a:P.(\lambda x:P.a)((\lambda y:P.y)\,a)$ 内可先略去未用的实参，或先规约该实参再略去，分别用一步和两步。这里只分类了一个类型的闭合正规式，不能据此声称任意类型、任意开放式的一般合流性。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 记 $\Gamma'=\Gamma\cup\{q\to r\}$。在 $\Gamma'$ 下，取初始式 $\Gamma'\Rightarrow p$、$\Gamma',q\Rightarrow q$，以 $p\to q$ 作主式得到 $\Gamma'\Rightarrow q$。再将它与 $\Gamma',r\Rightarrow r$ 用 $q\to r$ 左规则合为 $\Gamma'\Rightarrow r$。最后在原 $\Gamma$ 下，以 $\Gamma\Rightarrow p$ 为第一支、刚得到的 $\Gamma'\Rightarrow r$ 为第二支，用 $p\to(q\to r)$ 左规则得到 $\Gamma\Rightarrow r$。若变量分别是 $x:p,f:p\to q,h:p\to(q\to r)$，正规项为 $(h\,x)(f\,x)$。相同前提 $p$ 在两个初始式中各读一次；在项里同一个 $x$ 出现两次，不需要假设有两种独立的 $p$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 用 $x:p,f:p\to q,g:q\to r$。第一支读为 $f\,x:q$；第二支读为 $g\,z:r$，其中 $z:q$ 是借用的假设。切就是把 $f\,x$ 代入 $z$，得到 $g(f\,x)$。令 $T=\{p,p\to q,q\to r\}$。取 $T\Rightarrow p$ 与 $T,q\Rightarrow q$ 两个初始式，以 $p\to q$ 左规则得 $T\Rightarrow q$；再与 $T,r\Rightarrow r$ 以 $q\to r$ 左规则得 $T\Rightarrow r$。这棵树没有切节点；它只是把原本单独提供的 $q$ 写成最后一条左规则的第一支。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 左向右是直接的 $\to R$。右向左设已有 $\Gamma\Rightarrow A\to B$。在前件 $\Gamma,A,A\to B$ 下，可以证明 $A$（读初始式）；在该前件另加 $B$ 后，可证明 $B$（仍读初始式）。用 $A\to B$ 左规则得到 $\Gamma,A,A\to B\Rightarrow B$。以 $A\to B$ 作切公式，将它与原先的 $\Gamma\Rightarrow A\to B$ 相接，得到 $\Gamma,A\Rightarrow B$。推论 10.4 把这棵含切树转换成无切树。就自然演绎而言，这一步是在多一个 $A$ 假设时把已证的函数应用于该假设。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 若有无切树，按定理 10.3 及第九章正规化，有只用 $f:p\to q,z:r$ 的正规项，类型为原子 $q$。它不能是抽象，只能是变量头接正规参数。$z$ 的类型是不同的原子 $r$，既不能带参数，结果也不是 $q$；故只能是 $f\,t$，其中 $t$ 是类型 $p$ 的正规项。但两种可用头变量分别只可能产生类型 $p\to q$、$q$ 或 $r$，没有任何一种得到 $p$。因此不存在该 $t$，与假设矛盾。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 取 $\Gamma=\{p\to p\}$，令 $A=B=C=p$。错误左规则允许以两份 $\Gamma,p\Rightarrow p$ 初始式接成 $\Gamma\Rightarrow p$，树高一。然而若正确演算能推出它，就有一个仅用 $f:p\to p$ 的 $p$ 型正规项。任取一个最小语法树大小的此类正规项；它必须是 $f\,t$，且 $t$ 也是同上下文中的 $p$ 型正规项，语法树更小。这不可能。错误规则正是在尚未得到 $p$ 时，已把它用于证明该用蕴涵去得到的 $p$。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 零轮在 $\Gamma$ 下可读 $p$，但 $q,r$ 不在其中。第一轮使用 $p\to q$，前提格子是 $(\Gamma,p)$ 和 $(\Gamma\cup\{q\},q)$，都已经在零轮标记，故添上 $(\Gamma,q)$。第二轮以它和 $(\Gamma\cup\{r\},r)$ 走 $q\to r$ 左规则，添上 $(\Gamma,r)$。若想在第一轮标记 $r$，最后一步不是 $\to R$（$r$ 是原子），故只能是两种左规则之一。以 $p\to q$ 为主时，第二支 $(\Gamma\cup\{q\},r)$ 非初始式；以 $q\to r$ 为主时，第一支 $(\Gamma,q)$ 非初始式。因此两者都不能在第一轮完成。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 写 $d=p\to q$。闭合集为
+$$
+\varnothing,\quad\{p\},\quad\{d\},\quad\{q,d\},\quad\{p,q,d\}.
+$$
+确实，$q$ 可经右规则推出 $d$，所以 $\{q\}$ 与 $\{p,q\}$ 未闭合；$p,d$ 可用左规则推出 $q$，所以 $\{p,d\}$ 未闭合。对列表中的集合，可以下列单世界赋值说明没有额外推论：空集下，全假的赋值排除两个原子，$p$ 真、$q$ 假排除 $d$；同一个 $p$ 真、$q$ 假的赋值排除 $\{p\}$ 下的 $q,d$；全假赋值满足 $d$，排除 $\{d\}$ 中新增原子；$p$ 假、$q$ 真排除 $\{q,d\}$ 中新增 $p$。最后一个集合已含全部公式。含 $d$ 的三个世界强迫 $d$，而 $\varnothing$ 与 $\{p\}$ 都有扩张 $\{p\}$，该扩张强迫 $p$ 而不强迫 $q$，因此这两个世界不强迫 $d$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 在 $w_1$，由 $p$ 成立、$q$ 不成立，$p\to q$ 失败；由于 $w_1$ 是 $w_0$ 的扩张，$p\to q$ 在 $w_0$ 也失败。因此整个链中没有世界强迫 $p\to q$，从而 $D=(p\to q)\to p$ 在两处都成立。$w_0$ 自己满足 $D$ 而不满足 $p$，所以它见证外层 $D\to p$ 失败。若只有一个世界，蕴涵按经典真值计算：若 $p$ 真，外层后件真；若 $p$ 假，则 $p\to q$ 真、$D$ 假，外层仍真。故一个世界不能给反例。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 零轮若有 $A\in T$，则 $A\in U$，结论成立。下一轮的旧标记用归纳假设即可。若新标记来自 $\to R$，其前提在 $T,B$ 下；这一集合包含于 $U,B$，前提可在上一轮同步扩大，于是右规则给扩大后的标记。若来自 $\to L$，主式还在 $U$ 中，两个前提背景分别从 $T$ 与 $T,B$ 扩为 $U$ 与 $U,B$，都在上一轮已有；重新应用左规则即得扩大后的结论。这没有利用另一次额外的饱和轮次。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 给 $\Gamma\Rightarrow C$ 增加前提 $r$ 用引理 10.2 即可。反过来，用推论 10.4 把 $\Gamma,r\Rightarrow C$ 的证明写成无切树。沿树从根向上，除单独的前提 $r$ 外，所有公式都不含 $r$；更具体地，所有后件都不含 $r$：右规则只分解已有后件，左规则的主式必为蕴涵，不可能是原子 $r$，因而取出的两个分量也不含 $r$。所以没有一片叶子用 $r$ 来证明后件，也没有左规则选 $r$ 为主式。删除每个前件集合中的 $r$ 后，初始式的归属关系仍真，两种规则也都能原样接上，得到 $\Gamma\Rightarrow C$ 的树。此论证假设 $r$ 在端序列的其余公式中完全不出现，而不只是它没有单独列为另一个前提。
+
+</div>

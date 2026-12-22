@@ -69,6 +69,16 @@
       "title": "第十一章　得分里有多少只是干扰参数在动"
     },
     {
+      "id": "bonferroni-holm-and-closed-testing",
+      "file": "12_bonferroni_holm_and_closed_testing.md",
+      "title": "第十二章　同时查一串假设，怎样控制至少错报一个"
+    },
+    {
+      "id": "false-discovery-rate-bh-by",
+      "file": "13_false_discovery_rate_bh_by.md",
+      "title": "第十三章　允许少量误拒时，怎样控制错误发现比例"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

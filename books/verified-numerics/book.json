@@ -54,6 +54,16 @@
       "title": "第八章　Sturm 计数：用符号区分第几个特征值"
     },
     {
+      "id": "cluster-subspace-residual-certificates",
+      "title": "第九章　几根方向贴得太近，怎样验证整个谱团",
+      "file": "09_cluster_subspace_residual_certificates.md"
+    },
+    {
+      "id": "definite-pencils-and-inertia-certificates",
+      "title": "第十章　当内积也变了，怎样给广义特征值点数",
+      "file": "10_definite_pencils_and_inertia_certificates.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

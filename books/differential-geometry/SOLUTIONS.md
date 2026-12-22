@@ -1018,3 +1018,99 @@ $$
 测地线 $\gamma(t)=(-1+t,0)$ 在 $t<1$ 时有定义且速率为 $1$，它在有限时刻 $1$ 趋于原点，不能继续为该流形内的连续曲线。另取 $(1/n,0)$，由距离的公式知它是 Cauchy 序列，欧氏极限是删去的原点，故在 $M$ 中也无极限。
 
 </div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 写 $T=\dot\gamma$。有 $D_t T=0$、$|T|=1$，故 $D_t(fT)=f'T$。又 $R(T,T)=0$，所以 $I(V,V)=\int_0^L(f')^2dt$。由 $\langle W,T\rangle=0$ 求导知 $\langle D_tW,T\rangle=0$，于是式 (14.1) 中混合项两部分都为零：$I(V,W)=0$。对一个两端为零且指标为负的场，拆作 $V+W$ 后切向部分的指标非负，故法向部分的指标仍严格为负。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** $N$ 平行且单位，$R(N,\dot\gamma)\dot\gamma=KN$。因此
+$$
+I(V,V)=\frac{\pi^2}{L^2}\int_0^L\cos^2(\pi t/L)dt-K\int_0^L\sin^2(\pi t/L)dt
+=\frac{\pi^2-KL^2}{2L}.
+$$
+两个三角函数的平方在这个区间都积分为 $L/2$。$L<\pi/\sqrt K$ 时结果为正，等于该阈值时为零，超过阈值时为负并实际给出缩短方向。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 在平行标架里分解初始导数为 $D_tJ(0)=cT(0)+w$，$w\perp T(0)$，将 $w$ 平行移动为 $W(t)$。曲率算子在切线上为零，在法空间上为 $K$ 倍恒等：其二次型对每个法向量等于 $K$ 倍范数平方，由对称性极化即得。于是
+$$
+J(t)=ctT(t)+s_K(t) W(t),\qquad
+s_K(t)=
+\begin{cases}
+\sin(\sqrt K\,t)/\sqrt K,&K>0,\\
+t,&K=0,\\
+\sinh(\sqrt{-K}\,t)/\sqrt{-K},&K<0.
+\end{cases}
+$$
+各式直接满足零初值和所给初导数。若 $t>0$ 时场为零，切向和法向分别为零，所以 $c=0$；非零解要求 $w\ne0$ 且 $s_K(t)=0$。当 $K>0$，这些时刻是区间内的 $j\pi/\sqrt K$，其中 $j=1,2,\ldots$，每个的初始导数空间为 $T(0)^\perp$，重数 $n-1$；当 $K\le0$ 无正根。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 展开到 $\mathbb R^2$ 后，指标型是 $\int_0^L |V'|^2\,dt$，Jacobi 方程为 $J''=0$，只能由零场在两个不同时刻同时取零。另一方面，连接给定端点的任意曲线从 $(0,0)$ 提升后，到达 $(L+2\pi k,0)$ 中的一个，且长度等于提升长度，不小于 $|L+2\pi k|$。直线段又能达到每个这样的长度。因此实际距离是 $2\pi-L$（取 $k=-1$），而原曲线走了 $L$。较短路径与原路径的提升终点不同，不能通过固定端点的连续变形互相变换，故不属于定理 14.2 所检验的二阶扰动。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 在定理 14.2 的平行标架中，所有始于零的 Jacobi 场写作 $Y(t)c$。$Y(L)$ 可逆，故给定 $w$ 后取唯一 $c=Y(L)^{-1}w$。任意同端点场 $V$ 可写成 $J+U$，其中 $U$ 在两端为零。分部积分并用 Jacobi 方程得 $I(J,U)=0$ 和 $I(J,J)=\langle D_tJ(L),w\rangle$。所以
+$$
+I(V,V)=\langle D_tJ(L),w\rangle+I(U,U).
+$$
+由定理 14.2，末项在 $U\ne0$ 时严格为正，因此最小值是 $\langle D_tJ(L),w\rangle$，且只有 $V=J$ 取到。这个最小值对非零末端 $w$ 本身不必为正；正性定理约束的是零端点的差场 $U$。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** 初速 $v$ 给提升为 $t\mapsto tv$ 的直线，故 $\exp_{[0]}(v)=[v]$。这是一个覆盖，不是全局微分同胚，因为任意格子向量的像都是 $[0]$。每条到 $[(a,b)]$ 的曲线提升后终点为 $((2k+1)a,(2\ell+1)b)$，其中 $k,\ell\in\mathbb Z$。由欧氏长度下界，其长度至少 $\sqrt{a^2+b^2}$，等号需要终点坐标分别为 $\pm a,\pm b$，且提升是直线段（规定恒速）。四种符号组合均给一条这样的测地线，且初速度不同。因此距离是 $\sqrt{a^2+b^2}$，恰有四条最短测地线；它们的存在不违反单连通情况下的唯一性。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** 用定理 15.2 把 $r>0$ 与切平面单位方向 $\theta\in\mathbb R/(2\pi\mathbb Z)$ 送到 $M\setminus\{p\}$。径向速度单位，角方向由 Jacobi 场 $J$ 给出。初始方向按单位角速率变化，故 $J(0)=0$，初导数是与径向垂直的单位向量。由练习 14.3，$J(r)=\kappa^{-1}\sinh(\kappa r)N(r)$，其中 $N$ 为平行单位法向；Gauss 引理也给两方向正交。故
+$$
+g=dr^2+\left(\frac{\sinh(\kappa r)}{\kappa}\right)^2d\theta^2.
+$$
+圆周上 $r$ 固定、角变化 $2\pi$，故其长度为 $2\pi\sinh(\kappa r)/\kappa$。当 $r\downarrow0$，它与欧氏公式 $2\pi r$ 的比趋于一。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** 令 $\sigma$ 为从 $q$ 到 $z$ 的恒速测地线。$C$ 的测地凸性保证 $\sigma(t)\in C$，因此 $d_M(p,q)^2\le d_M(p,\sigma(t))^2$。结合式 (15.6)，对 $0<t\le1$ 得
+$$
+d_M(p,q)^2\le(1-t)d_M(p,q)^2+t\,d_M(p,z)^2-t(1-t)d_M(q,z)^2.
+$$
+移项再除以 $t$，得到 $d_M(p,z)^2-d_M(p,q)^2\ge(1-t)d_M(q,z)^2$。令 $t\downarrow0$ 即得。仅闭性保证最近点存在所需的极限留在 $C$，不能确保这条比较的中间点仍在 $C$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 由式 (15.4) 及内积公式，
+$$
+d_M(x,y)\ge |a u-b v|
+=\sqrt{a^2+b^2-2ab\cos\theta}.
+$$
+$a=b$ 时，这是 $2a\sin(\theta/2)$。在 $\theta=0$ 时两点在同一径向线上，径向路段给上界 $|a-b|$，即等于下界。在 $\theta=\pi$ 时经 $p$ 的径向线从一侧走到另一侧，长度 $a+b$，也等于下界。对中间角度这里只断言下界。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 设 $r=d_M(p,x)>0$，写 $W=\dot\sigma(0)$。由练习 15.2 的 Jacobi 场形式，任何终点为这样的法向量 $W$ 的径向变分场，长度函数在径向时刻 $r$ 的对数导数是 $\kappa\coth(\kappa r)$。因为 $|W|=1$，正文中 Hessian 与 Jacobi 导数的关系给 $\operatorname{Hess}r(W,W)=\kappa\coth(\kappa r)$。又 $dr(W)=0$ 且 $\sigma$ 是测地线，所求二阶导是 $\kappa r\coth(\kappa r)$。对 $z=\kappa r>0$，令 $h(z)=z\cosh z-\sinh z$，则 $h(0)=0$、$h'(z)=z\sinh z>0$。所以 $z\coth z>1$，与欧氏相比确为严格不等式。
+
+</div>

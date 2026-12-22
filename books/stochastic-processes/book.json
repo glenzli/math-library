@@ -74,6 +74,16 @@
       "title": "第十二章　跳跃过程扣掉局部漂移之后，剩下什么鞅"
     },
     {
+      "id": "quasi-stationarity-in-finite-ctmc",
+      "file": "13_quasi_stationarity_in_finite_ctmc.md",
+      "title": "第十三章　只看没停机的设备，分布会不会稳定"
+    },
+    {
+      "id": "doob-transform-and-q-process",
+      "file": "14_doob_transform_and_q_process.md",
+      "title": "第十四章　知道它能活到很久以后，眼前的跳转会怎样变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

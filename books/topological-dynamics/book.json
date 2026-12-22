@@ -74,6 +74,16 @@
       "title": "第十二章　无理旋转的半共轭与 Denjoy 构造"
     },
     {
+      "id": "expansivity-shadowing-and-finite-type",
+      "file": "13_expansivity_shadowing_and_finite_type.md",
+      "title": "第十三章　扩张性、影随与有限型子移位"
+    },
+    {
+      "id": "topological-stability-and-periodic-shadowing",
+      "file": "14_topological_stability_and_periodic_shadowing.md",
+      "title": "第十四章　小扰动下的轨道对应与周期影随"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

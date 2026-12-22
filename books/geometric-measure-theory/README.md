@@ -18,6 +18,8 @@
 
 10. [Lipschitz 曲线的长度公式：每次经过都要计数](10_lipschitz_curve_area_and_multiplicity.md)
 11. [可数整流集：为什么放大后能看到一条直线](11_rectifiable_sets_and_approximate_tangents.md)
+12. [多个切片坐标与临界纤维的余面积公式](12_vector_coarea_and_critical_fibers.md)
+13. [Crofton 公式：平均每条直线穿过几次](13_crofton_formula_and_projection_widths.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -28,3 +30,5 @@
 第 8 章从归一化 Hausdorff 测度推导光滑单射的面积公式，第 9 章推导 C¹ 标量余面积及水平集推前密度。后续可研究 Lipschitz 参数与重数、向量值余面积及一般整流集。
 
 第十章证明一维 Lipschitz 参数的带重数面积公式；第十一章把可数一维整流集的近似切线、密度一和放大后的长度测度逐项联系起来。
+
+第十二章证明向量值余面积公式及临界纤维的覆盖估计；第十三章用整流集的方向投影及重数证明 Crofton 长度与凸边界的宽度积分公式。

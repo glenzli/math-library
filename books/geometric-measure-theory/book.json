@@ -69,6 +69,16 @@
       "title": "第十一章　可数整流集：为什么放大后能看到一条直线"
     },
     {
+      "id": "vector-coarea-and-critical-fibers",
+      "file": "12_vector_coarea_and_critical_fibers.md",
+      "title": "第十二章　多个切片坐标与临界纤维的余面积公式"
+    },
+    {
+      "id": "crofton-formula-and-projection-widths",
+      "file": "13_crofton_formula_and_projection_widths.md",
+      "title": "第十三章　Crofton 公式：平均每条直线穿过几次"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

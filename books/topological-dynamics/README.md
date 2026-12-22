@@ -20,6 +20,8 @@
 
 11. [圆周同胚的旋转数与周期轨道](11_circle_rotation_number_and_periodic_orbits.md)
 12. [无理旋转的半共轭与 Denjoy 构造](12_irrational_circle_semiconjugacy_and_denjoy_blowup.md)
+13. [扩张性、影随与有限型子移位](13_expansivity_shadowing_and_finite_type.md)
+14. [小扰动下的轨道对应与周期影随](14_topological_stability_and_periodic_shadowing.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -30,3 +32,5 @@
 第七、八章从无理旋转构造 Sturmian 子移位，先找有界回返，再精确读出各字块的频率。第九章从字块熵证明有限字母子移位的变分原理，第十章用 Parry 测度刻画原始一步移位的最大熵。后续可讨论一般因子上的测度提升、间断编码与非唯一最大熵的例子。
 
 第十一、十二章转向圆周同胚，证明旋转数的周期判据以及无理情形的半共轭、唯一遍历，并构造带游荡区间的例子。
+
+第十三、十四章用扩张性分辨轨道、用影随性修补误差，证明双侧子移位的有限型判据、近恒等交织映射与链回归的周期刻画。

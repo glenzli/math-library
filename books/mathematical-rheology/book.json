@@ -59,6 +59,16 @@
       "title": "第九章　只看几个松弛读数，能分清几只支路"
     },
     {
+      "id": "log-frequency-loss-and-relaxation-spectra",
+      "file": "10_log_frequency_loss_and_relaxation_spectra.md",
+      "title": "第十章　在对数频率上，损耗曲线怎样叠成一张谱"
+    },
+    {
+      "id": "noisy-spectral-inversion-and-cutoff",
+      "file": "11_noisy_spectral_inversion_and_cutoff.md",
+      "title": "第十一章　能唯一辨认的松弛谱，为什么仍会被小噪声淹没"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

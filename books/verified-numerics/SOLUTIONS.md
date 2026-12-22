@@ -574,3 +574,78 @@ $$
 计数解决的是编号，残差平方解决的是距离，不需要知道精确特征向量。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 两个框架都张成 $\operatorname{span}\{e_1,e_2\}$，而 $A$ 在此空间的限制为 $2I$。因此两者均有 $M=2I_2$、$R=0$，正交投影都等于 $\operatorname{diag}(1,1,0)$。目标团之外的距离为五，(9.2) 给出零子空间误差。证书辨认出了二维空间和重根二，并不能在这个空间中挑选一组更正确的正交特征向量。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** $M=\operatorname{diag}(1,1+9\cdot25/169)=\operatorname{diag}(1,394/169)$，团外唯一特征值是十，所以 $\delta=1296/169$。写 $c=12/13,s=5/13$；第二列的残差沿 $-s e_2+c e_3$，幅度 $9cs=540/169$，第一列残差为零。真实的团外投影只有第二列上的 $s e_3$，故 $\|(I-P)Q\|_{\mathrm F}=5/13$。证书给出的上界为 $(540/169)/(1296/169)=5/12$，确实大于 $5/13$，不应把两者当作等号。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** $M=\operatorname{diag}(1,100)$；$Q$ 的列恰是两个真特征向量，故 $R=0$。但是目标团 $\{1,2\}$ 之外含 $\lambda=100$，而 $M$ 也有 Ritz 值 $100$，使得所需 $\delta>0$ 无法取得。实际上 $(I-P)Q$ 保留了完整的一列 $e_3$，范数为一。零残差只说明是一个不变空间，不能证明是选定的那个空间。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** $G=\begin{pmatrix}2&1\\1&1\end{pmatrix}$，且 $T=\widetilde Q^{\mathsf T}A\widetilde Q=\begin{pmatrix}4&3\\3&3\end{pmatrix}$。$G$ 正定，正交化压缩矩阵为 $G^{-1/2}TG^{-1/2}$，所以其特征值由 $\det(T-\mu G)=0$ 给出。这里
+$$
+\det(T-\mu G)=(4-2\mu)(3-\mu)-(3-\mu)^2=(3-\mu)(1-\mu),
+$$
+故两值为一、三。直接对 $T$ 作普通特征值分解则忽略了框架的 Gram 内积。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 记 $s=\sin\theta,c=\cos\theta$，则 $\mu=\gamma s^2$。残差 $Aq-\mu q$ 与 $q$ 正交，沿 $(-s,c)^{\mathsf T}$ 的幅度为 $\gamma sc$；所以 $\|R\|_2=\gamma sc$。团外间隔 $\gamma-\mu=\gamma c^2>0$。两边直接核对 $\|R\|_2^2/(\gamma-\mu)=\gamma s^2=\mu$。真实方向误差是 $s$，而 (9.2) 的上界是 $s/c$；小角度下方向误差是一阶，特征值误差则是二阶。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 题解。** $\det(A-\lambda B)=(2-\lambda)(2-2\lambda)-1=2\lambda^2-6\lambda+3$，两个根是 $(3-\sqrt3)/2$ 与 $(3+\sqrt3)/2$。在移位一处，
+$A-B=\begin{pmatrix}1&1\\1&0\end{pmatrix}$；在移位二处，
+$A-2B=\begin{pmatrix}0&1\\1&-2\end{pmatrix}$。两个行列式皆为 $-1$，正负惯性都是各一，端点零惯性为零。由 (10.2)，区间 $(1,2)$ 内的值数为 $1-1=0$。第二个矩阵的首个对角主元为零，恰好说明不能只凭该主元作计数。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 题解。** 缩放误差是
+$$
+L^{-1}(B-LL^{\mathsf T})L^{-\mathsf T}
+=\begin{pmatrix}0&1/20\\1/20&0\end{pmatrix},
+$$
+特征值为 $\pm1/20$，可取 $\delta=1/20$。由于 $L^{-1}r=(1,1)^{\mathsf T}$，(10.3) 给 $\|B^{-1/2}r\|_2\le\sqrt{40/19}$；这里甚至能证明严格小于该上界：$(1,1)^{\mathsf T}$ 属于缩放误差的正特征方向，因此实际平方范数为 $2/(1+1/20)=40/21$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 题解。** 近似束的两个值是一、四，下界分母为 $1+\delta=6/5$，上界分母为 $1-\delta=4/5$，所以区间是 $[5/6,5/4]$ 与 $[10/3,5]$。若 $A=-I$，$\widetilde B=I$、$B=(6/5)I$，那么近似值为 $-1$、真实值为 $-5/6$；若照搬，会声称它同时不小于 $-5/6$ 且不大于 $-5/4$。根本原因是负分子时把正分母放大，Rayleigh 商反而增大。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 题解。** $A-I$ 的左上块 $D=\begin{pmatrix}0&1\\1&0\end{pmatrix}$，$\det D=-1$，所以给一个正和一个负方向。交叉列 $W=(0,1)^{\mathsf T}$，末块为二。$D^{-1}=D$，且 $W^{\mathsf T}D^{-1}W=0$，故 Schur 补为二，另给一个正方向。总惯性（负、零、正）是 $(1,0,2)$。由 (10.2) 知一个特征值小于一、没有恰等于一。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 题解。** $A-B=\operatorname{diag}(0,0,1,4)$，所以在一处 $(n_-,n_0)=(0,2)$。$A-2B=\operatorname{diag}(-1,-2,0,3)$，所以在二处为 $(2,1)$。闭区间的值数是 $2+1-0=3$；开区间的值数是 $2-(0+2)=0$。两端零惯性不为零时，简单地只相减负惯性并不等于闭区间的计数。
+
+</div>
