@@ -59,6 +59,16 @@
       "title": "第九章　测地射线、同向判定与边界紧性"
     },
     {
+      "id": "morse-stability-of-quasigeodesics",
+      "file": "10_morse_stability_of_quasigeodesics.md",
+      "title": "第十章　Morse 稳定性：近似最短路不能长期远离最短路"
+    },
+    {
+      "id": "quasi-isometries-and-visual-boundary",
+      "file": "11_quasi_isometries_and_visual_boundary.md",
+      "title": "第十一章　拟等距与无穷远：把方向可靠地搬到另一个空间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -49,6 +49,16 @@
       "title": "第七章　从双速输运到扩散：通量何时跟得上"
     },
     {
+      "id": "reversible-velocity-chains-and-diffusion-tensor",
+      "file": "08_reversible_velocity_chains_and_diffusion_tensor.md",
+      "title": "第八章　多种速度轮流出现，为什么不同方向会扩散得不一样"
+    },
+    {
+      "id": "multivelocity-diffusion-limit-and-initial-layer",
+      "file": "09_multivelocity_diffusion_limit_and_initial_layer.md",
+      "title": "第九章　多速模型怎样走到扩散方程，初始速度又去了哪里"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

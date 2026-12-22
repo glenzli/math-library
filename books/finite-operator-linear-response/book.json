@@ -49,6 +49,16 @@
       "title": "第七章　把谱线展宽以后，还能从吸收恢复色散吗"
     },
     {
+      "id": "imaginary-time-and-matsubara-samples",
+      "file": "08_imaginary_time_and_matsubara_samples.md",
+      "title": "第八章　把平衡相关放在一段虚时间里，零频为何仍是例外"
+    },
+    {
+      "id": "rational-spectral-identification-and-resolution",
+      "file": "09_rational_spectral_identification_and_resolution.md",
+      "title": "第九章　知道几处虚频读数，何时能认出有限条谱线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

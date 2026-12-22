@@ -49,6 +49,16 @@
       "title": "第七章　三阶迹零矩阵李代数的谐张量与权重数"
     },
     {
+      "id": "orthogonal-harmonic-polynomials",
+      "file": "08_orthogonal_harmonic_polynomials.md",
+      "title": "第八章　正交李代数的谐多项式"
+    },
+    {
+      "id": "harmonic-branching-under-dimension-drop",
+      "file": "09_harmonic_branching_under_dimension_drop.md",
+      "title": "第九章　固定一根轴后的正交分支"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

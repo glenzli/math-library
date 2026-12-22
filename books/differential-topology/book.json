@@ -59,6 +59,16 @@
       "title": "第九章　Morse 函数与子水平集"
     },
     {
+      "id": "crossing-a-morse-critical-point",
+      "file": "10_crossing_a_morse_critical_point.md",
+      "title": "第十章　跨过一个 Morse 临界点：把新增部分压成一张圆盘"
+    },
+    {
+      "id": "morse-inequalities-and-euler-characteristic",
+      "file": "11_morse_inequalities_and_euler_characteristic.md",
+      "title": "第十一章　Morse 不等式：哪些临界点为同调留下了痕迹"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

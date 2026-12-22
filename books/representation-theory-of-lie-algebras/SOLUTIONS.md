@@ -479,3 +479,87 @@ $$
 **练习 7.5 题解。** 零权的代表必须三个坐标都相等，所以若其和为 $a-b$，它只能是 $((a-b)/3,(a-b)/3,(a-b)/3)$。这个三元组为整数当且仅当 $a\equiv b\pmod 3$。整除时，若 $a\ge b$，正部分和为 $a-b$，故 $L=b$；若 $a<b$，正部分和为零，故 $L=a$。因此零权重数是 $\min(a,b)+1$，不整除时为零。三个例子的重数依次为 $3,0,1$。在 $H_{6,0}=P_{6,0}$ 中，最后的一维就由 $x_1^2x_2^2x_3^2$ 给出。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 一阶梯度是 $2Ax$，取散度得 $\Delta(x^{\mathsf T}Ax)=2\operatorname{tr}A$；又 $\Delta Q=2m$。所以
+$$
+x^{\mathsf T}Ax=x^{\mathsf T}\left(A-\frac{\operatorname{tr}A}{m}I\right)x+\frac{\operatorname{tr}A}{m}Q.
+$$
+第一项矩阵无迹，故谐；其余为半径项。任意二次齐次多项式唯一对应复对称矩阵，而迹条件去掉一个自由度，故维数为 $m(m+1)/2-1$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 由 (8.2)，在 $m=3$ 有 $\Delta(Qh_2)=14h_2$、$\Delta(Q^2h_0)=20Qh_0$，后者再取一次 Laplacian 得 $120h_0$。而 $\Delta^2x_1^4=24$，故 $h_0=1/5$。从 $\Delta x_1^4=12x_1^2=14h_2+4Q$ 得 $h_2=\frac67(x_1^2-Q/3)$，它确实谐。最后
+$$
+h_4=x_1^4-\frac67Qx_1^2+\frac{3}{35}Q^2.
+$$
+它是原式减去已经给出的两项，作用 $\Delta$ 时恰好抵消，故也是谐；(8.1) 保证这些因子唯一。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 当 $m=3$，(8.1) 给 $\binom{d+2}{2}-\binom d2$，展开是 $2d+1$；当 $m=4$ 给 $\binom{d+3}{3}-\binom{d+1}{3}$，展开是 $(d+1)^2$。在 $d=0$ 两者都是一维常数；$d=1$ 的所有线性多项式都谐，维数分别是 $3,4$。这也与二项式系数的小次数约定吻合。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 在 $m=3,d=4$，(8.3) 先给 $c_1=-12/4=-3$，再给 $c_2=-(2/16)c_1=3/8$。所以 $Z_4=t^4-3t^2Q_y+\frac38Q_y^2$。横向有两个变量，$\Delta_y Q_y=4$、$\Delta_y Q_y^2=16Q_y$，故
+$$
+\Delta Z_4=12t^2-3(2Q_y+4t^2)+\frac38(16Q_y)=0.
+$$
+最后 $Z_4(0,1)=1$，核对了规范化。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 设 $L=x_1+i x_2$。当 $d\ge2$，$\Delta(L^d)=d(d-1)L^{d-2}(1+i^2)=0$；$d=1$ 时两次导数都为零。该多项式非零，其旋转轨道的线性张成空间在所有旋转下不变，故由定理 8.3 不可能是真非零子空间。旋转把原先的两个坐标线性形式换成任意旋转得到的正交两方向，例如可换成 $x_1$ 和 $x_3$；保留的是谐性，不是固定的变量集合。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 横向维数为三。$\ell=0$ 时 (9.2) 的首个分式给系数 $-2/(2\cdot3)=-1/3$，得到一维 $\mathbb C(t^2-Q_y/3)$。$\ell=1$ 时 $a=1$，不补半径项，得到三维 $t P_1^{(3)}$。$\ell=2$ 时 $a=0$，直接取五维 $H_2^{(3)}$。三块的维数和 $1+3+5=9$，正好等于 $H_2^{(4)}$ 的维数；轴向最高次不同保证直和。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 此时 $a=3$，$c_1=-6/[2(2+4)]=-1/2$，故提升为
+$$
+y_1\left(t^3-\tfrac12tQ_y\right).
+$$
+$\Delta_y(Q_y y_1)=12y_1$，而 $\partial_t^2 t^3=6t$，其余导数项为零；两者抵消，得到谐性。球面上代入 $y_1=\sqrt{1-t^2}\,\omega_1$ 和 $Q_y=1-t^2$，得到 $\frac12\sqrt{1-t^2}(3t^3-t)\omega_1$。轴向符号不是任意选的，比例取决于二阶导数的抵消。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 先按 (9.3) 取得横向次数 $\ell=0,\ldots,d$ 各一次。对每个 $H_\ell^{(m-1)}$ 再做同样限制，$H_r^{(m-2)}$ 当且仅当 $0\le r\le\ell$ 时出现一次。因此固定 $0\le r\le d$ 的重数是 $\#\{\ell:r\le\ell\le d\}=d-r+1$，其他次数为零。$m=5,d=3$ 时，三维各段维数 $1,3,5,7$ 乘重数 $4,3,2,1$，得到 $4+9+10+7=30$，与 $H_3^{(5)}$ 的 $35-5=30$ 一致。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 由链式法则 $\Delta_y=4\partial_u\partial_v$。对 $\ell>0$ 的齐次多项式，混合单项式 $u^a v^{\ell-a}$（$0<a<\ell$）的二阶导数系数非零且所得单项式互异，故不可能彼此抵消。于是 $H_\ell^{(2)}=\mathbb C u^\ell\oplus\mathbb C v^\ell$，而 $\ell=0$ 只有常数。按逆旋转代入的作用，角度 $\theta$ 的旋转分别在这两条线上乘 $e^{-i\ell\theta}$ 与 $e^{i\ell\theta}$。由 (9.1)–(9.3) 的多项式证明（未使用不可约步骤，分母在 $m=3$ 仍非零），固定轴后权是 $-d,-d+1,\ldots,d$，各一次。两条非零权线在复数域已各是一维表示，故整个二维谐块分裂。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 横向记为 $h_\ell,h_r$，$\ell\ne r$。在横向实单位球体上，对向量场 $h_\ell\nabla\overline{h_r}-\overline{h_r}\nabla h_\ell$ 用散度定理。因二者都谐，散度为零。边界外法向是径向，齐次性给 $\partial_\nu h_\ell=\ell h_\ell$ 和 $\partial_\nu\overline{h_r}=r\overline{h_r}$，故
+$$
+(r-\ell)\int_{S^{m-2}}h_\ell(\omega)\overline{h_r(\omega)}\,d\sigma(\omega)=0.
+$$
+因为 $r-\ell\ne0$，角向内积为零。固定 $t$ 时 (9.4) 的两个其他因子与 $\omega$ 无关，乘上它们也不改变这个零值。
+
+</div>

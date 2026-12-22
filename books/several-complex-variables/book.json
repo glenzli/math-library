@@ -49,6 +49,16 @@
       "title": "第七章　沿复直线量弯曲：多重次调和与 Levi 形式"
     },
     {
+      "id": "holomorphic-implicit-functions-and-zero-sets",
+      "file": "08_holomorphic_implicit_functions_and_zero_sets.md",
+      "title": "第八章　全纯隐函数与零集的局部形状"
+    },
+    {
+      "id": "weierstrass-preparation-and-division",
+      "file": "09_weierstrass_preparation_and_division.md",
+      "title": "第九章　把局部零集变成首一多项式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

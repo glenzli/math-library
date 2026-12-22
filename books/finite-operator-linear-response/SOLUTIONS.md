@@ -423,3 +423,103 @@ $$
 无展宽的动力学零频值则为 $M_{-1}=2(1/3+(1/2)/2)=7/6$。不能据此断定等温值也为 $7/6$：这些读数全由非零频谱权决定，而等温响应还可能有第五章（5.3）中的正的同能级块贡献。比如加入与 $H$ 交换的 $C$，保持非零频读数不变，却一般会改变这份同能级贡献。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** Gibbs 权为 $p_0=2/3,p_1=1/3$，且 $B$ 的均值与同能级块都为零。非零条目给
+$$
+C_B(\tau)=\frac23e^{-\tau}+\frac13e^\tau,\qquad
+\widetilde C_n=\frac{2}{3(1+\nu_n^2)},\qquad
+\nu_n=\frac{2\pi n}{\log2}.
+$$
+两个指数的分母在积分后相加时都带相同的概率差 $1/3$。零系数为 $2/3$；因 $V_\parallel=0$，正好等于 $F(0)=\chi^{\mathrm{dyn}}_{BB}$，没有额外项。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** $\langle H\rangle=1/3$、$\langle H^2\rangle=1/3$，故中心化方差为 $1/3-(1/3)^2=2/9$。由于 $H^\circ$ 与 $H$ 交换，虚时共轭保持它不变，$C_B(\tau)\equiv2/9$。所以 $\widetilde C_0=2\log2/9$、$\widetilde C_n=0$（$n\ne0$）。所有方差都属于同能级块，没有可被因果响应读出的正频跃迁。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** $D^\circ$ 仍与 $H$ 交换，所以它只有同能级块。展开新相关，跨能级的 $B^\circ$ 乘 $D^\circ$ 后仍没有同能级对角块，取带 $\rho$ 的迹为零。因此
+$$
+C_{B+D}(\tau)-C_B(\tau)
+=2\operatorname{Tr}(\rho B_\parallel D^\circ)
+ +\operatorname{Tr}(\rho(D^\circ)^2).
+$$
+两个交叉项相等，是因为 $\rho$ 在每个同能级块上为标量，迹可循环。整个增量与 $\tau$ 无关，所以只可能改变 $n=0$ 的积分；非零虚频系数逐个不变。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 第一次分部积分的端点项为零，因为 $C_B(\beta)=C_B(0)$ 且 $e^{i\nu_n\beta}=1$。第二次不再能去掉端点：
+$$
+\nu_n^2\widetilde C_n=C_B'(\beta-)-C_B'(0+)
+-\int_0^\beta e^{i\nu_n\tau}C_B''(\tau)\,d\tau.
+$$
+有限能级的指数和给出 $C_B''\in L^1(0,\beta)$，Riemann–Lebesgue 引理使末项随 $|n|\to\infty$ 趋零。由两边接缝导数分别为 $+M_1/2$、$-M_1/2$，得到极限 $M_1$。若所有谱权为零，两边接缝导数也同为零。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 三个概率依次为 $1/2,1/4,1/4$，$B$ 的均值为零。条目 $(1,2),(2,1)$ 跨越能隙 $1$，贡献 $(1/2)e^{-\tau}+(1/4)e^\tau$；条目 $(2,3),(3,2)$ 在同能级内，贡献常数 $1/2$，故
+$$
+C_B(\tau)=\tfrac12e^{-\tau}+\tfrac14e^\tau+\tfrac12 .
+$$
+正频权重 $g_1=1/2-1/4=1/4$，故 $\chi^{\mathrm{dyn}}_{BB}=F(0)=1/2$，而 $\widetilde C_0=1/2+(\log2)/2$。后一组条目没有出现在正频吸收中，却进入了虚时相关的零模，恰好给出二者的差。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 由 $a/(1+\lambda)=3/4$、$a/(5+\lambda)=3/8$，两式相除得 $(5+\lambda)/(1+\lambda)=2$，故 $\lambda=3$，再得 $a=3$。还原为频率与谱权时，$d=\sqrt3$、$g_d=a/(2d)=\sqrt3/2$；$\lambda$ 是频率平方，不是频率本身。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 逐个乘 $x+j$ 并令 $x\to-j$，四个留数为 $-4,30,-60,35$。因此取
+$$
+F_+(x)=\frac{30}{x+2}+\frac{35}{x+4},\qquad
+F_-(x)=\frac4{x+1}+\frac{60}{x+3}.
+$$
+它们都具有两个不同的正 $\lambda$ 和正权重，且 $F_+-F_-=R$（留数相同并同在无穷处趋零）。在 $x=1,2,3$ 上差为零，极点和权重却明显不同。这给出了 $m=2$ 情况下，不能把保证唯一所需的四个点一般地减为三个的例子。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 写
+$$
+C=\begin{pmatrix}1/2&1/5\\1/3&1/6\end{pmatrix}.
+$$
+这里两条 $a_j$ 都是 $1$，故 $L=CC^{\mathsf T}$。$C$ 的行列式为 $1/12-1/15=1/60$，所以 $\det L=1/3600$。矩阵秩为 $2$，而每条线至多贡献一份秩，故单靠这个矩阵能保证 $r\ge2$，不能排除更多谱线；若另有 $r\le2$ 的先验，就能认定恰有两条。题面给出的 $F$ 本身当然也能直接数出两条，问题是区分公式透露的信息与矩阵透露的信息。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 因 $t=x+2\ge2$ 且 $\epsilon\le1$，式 (9.3) 给
+$$
+0<F_\epsilon(x)-F_0(x)
+\le \frac{4\epsilon^2}{2(4-\epsilon^2)}
+\le\frac23\,\epsilon^2 .
+$$
+取 $0<\epsilon\le \min(1,\sqrt{3\delta})$，则这项差至多为 $2\delta$，对每个采样点报告两份模型预测的中点。它与任一预测相差至多 $\delta$，故同一数据可由一条谱线或两条谱线加允许误差产生。即使算法完全准确，也没有足够信息保证选对谱线数。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 对每一项作差并除以 $y_j-x_i$，得到 $L=A_x\,\operatorname{diag}(a_\ell) A_y^{\mathsf T}$，其中 $(A_x)_{i\ell}=1/(x_i+\lambda_\ell)$，而 $A_y$ 类似。每组都有至少 $r$ 个互异点，所以第 9.2 节的通分和多项式根数论证给出两矩阵都满列秩。$A_y^{\mathsf T}$ 满射到 $\mathbb R^r$，对角权重可逆，$A_x$ 再单射，故乘积的秩为 $r$。两组点不重叠，所有除数 $y_j-x_i$ 都非零，整个构造未取导数。
+
+</div>

@@ -54,6 +54,16 @@
       "title": "第八章　调一个音是在调一张音程网"
     },
     {
+      "id": "pitch-class-intervals-and-autocorrelation",
+      "file": "09_pitch_class_intervals_and_autocorrelation.md",
+      "title": "第九章　同样多的音程，为什么不是同一个和弦"
+    },
+    {
+      "id": "cyclic-voice-leading-and-prefix-medians",
+      "file": "10_cyclic_voice_leading_and_prefix_medians.md",
+      "title": "第十章　沿音级圆移动声部：前缀和的中位数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -44,6 +44,16 @@
       "title": "第六章　平衡点附近会不会走散：线性稳定性的质量门槛"
     },
     {
+      "id": "radial-actions-and-kepler-frequencies",
+      "file": "07_radial_actions_and_kepler_frequencies.md",
+      "title": "第七章　不用追踪整条椭圆，怎样从作用量读出两个频率"
+    },
+    {
+      "id": "apsidal-precession-in-central-potentials",
+      "file": "08_apsidal_precession_in_central_potentials.md",
+      "title": "第八章　走完一个径向周期，近心点为什么没回原来的方向"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

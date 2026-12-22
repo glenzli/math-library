@@ -39,6 +39,16 @@
       "title": "第五章　波数变到零，什么样的势还能让波透过"
     },
     {
+      "id": "wave-packets-and-cook-wave-operators",
+      "file": "06_wave_packets_and_cook_wave_operators.md",
+      "title": "第六章　波包走远之后，怎样比较自由演化与真实演化"
+    },
+    {
+      "id": "outgoing-resolvent-and-born-remainders",
+      "file": "07_outgoing_resolvent_and_born_remainders.md",
+      "title": "第七章　波数大时，第一笔反射和剩下的误差各有多大"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

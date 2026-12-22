@@ -54,6 +54,16 @@
       "title": "第八章　同样的显著性，为什么给出不同的模型证据"
     },
     {
+      "id": "gibbs-sampling-hierarchical-gaussian",
+      "file": "09_gibbs_sampling_hierarchical_gaussian.md",
+      "title": "第九章　完整后验难抽时，轮流更新其中一块"
+    },
+    {
+      "id": "collapsed-metropolis-and-conditional-averaging",
+      "file": "10_collapsed_metropolis_and_conditional_averaging.md",
+      "title": "第十章　先积分掉容易的参数，只抽真正难抽的方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -54,6 +54,16 @@
       "title": "第八章　精确的 Reeb 返回映射与接触悬挂"
     },
     {
+      "id": "regular-reeb-fibrations-and-holonomy",
+      "file": "09_regular_reeb_fibrations_and_holonomy.md",
+      "title": "第九章　整齐闭合的 Reeb 轨道：圆丛、曲率与平行移动"
+    },
+    {
+      "id": "zero-level-contact-reduction",
+      "file": "10_zero_level_contact_reduction.md",
+      "title": "第十章　接触约化：先把对称方向送进接触平面"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

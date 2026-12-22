@@ -520,3 +520,88 @@ $$
 **练习 8.5 解。** 零层取 $U$，第一层的一个差是 $2V-V=V$，其中 $V$ 与 $U$ 独立时，总和的期望是 $1$、方差是 $1/12+1/12=1/6$。若跨层也重用同一个随机量，总和是 $2U$，期望仍为 $1$，方差为 $4/12=1/3$。第二种方案不满足式（8.1）所用的层间独立；两层的协方差为 $1/12$，将其乘二补回，正得到 $1/3$。两种方案的期望都如愿地做了望远镜相消，但不能因此忽略层间方差项。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** 递推和创新独立性给 $\gamma_0=(1/4)\gamma_0+1$，故 $\gamma_0=4/3$。间隔 $h\ge1$ 的协方差是 $\gamma_h=(1/2)^h\gamma_0$，因为之后的创新与 $X_t$ 独立。于是 $\Gamma=\gamma_0[1+2(1/2)/(1-1/2)]=4$。方差等效样本量的一阶近似为 $n\gamma_0/\Gamma=n/3$，比样本数小是因为正相关降低了均值的信息效率。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** $\gamma_0$ 仍为 $4/3$，但 $\gamma_h=(-1/2)^h\gamma_0$，故
+$$
+\Gamma=\gamma_0\left[1+\frac{2(-1/2)}{1+1/2}\right]=\frac49.
+$$
+方差等效样本量为 $3n$（第一阶），只表示 $\Gamma/n$ 等于以同样单点方差做 $3n$ 次独立平均的方差。输入仍有 $n$ 个相关读数；负相关的抵消不提供任何额外的独立观测。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** $\gamma_0=2\sigma^2$、$\gamma_{\pm1}=-\sigma^2$、其他滞后为零，故 $\Gamma=0$。也可以从端点望远镜相消看出 $\bar X_n=(\varepsilon_n-\varepsilon_0)/n$，方差为 $2\sigma^2/n^2$。有限样本的方差等效量为 $\gamma_0/\operatorname{Var}(\bar X_n)=n^2$；这反映消去低阶噪声，不是声称近似式 $n\gamma_0/\Gamma$ 可以在分母等于零时使用。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** $\gamma_0=1+1/4=5/4$、$\gamma_1=1/2$、其余正滞后为零，所以 $\Gamma=9/4$。取 $\ell=4$，标准化批的平方期望恰为
+$$
+4\operatorname{Var}(B_1)=\frac54+2(1-1/4)\frac12=2 .
+$$
+长度为 $4$ 的非相邻批仍独立，四阶矩有界；按定理 9.2 证明中那两次方差估计，只让 $b$ 增大也能使平方平均收敛到其期望、$\bar Z$ 收敛到零。但批长没有增加，估计量于是收敛到 $2$，并非 $9/4$。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** 对 $h\ne0$，$\mathbb E[\varepsilon_0\varepsilon_h]=0$，故 $\gamma_h=\mathbb E Z^2\,\mathbb E[\varepsilon_0\varepsilon_h]=0$；而 $\gamma_0=(1+4)/2=5/2$。给定 $Z$，独立符号的中心极限定理给 $\sqrt n\,\bar X_n\Rightarrow N(0,Z^2)$ 的条件结论，混合后是 $\tfrac12N(0,1)+\tfrac12N(0,4)$。它的四阶矩为 $3(1+16)/2=51/2$，而方差相同的中心正态四阶矩是 $3(5/2)^2=75/4$，两者不同。命题 9.1 只控制二阶方差，不曾声称分布是正态；同一个 $Z$ 也让整个过程不满足有限依赖。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解。** 独立抽得方差 $p(1-p)+q(1-q)=0.21+0.24=0.45$。用同一个均匀数时，差值仅当 $0.3<U\le0.4$ 才等于 $-1$，否则为零。方差为 $0.1\cdot0.9=0.09$。两种方法都估计同一个差 $-0.1$，减少的是差值噪声而非其期望。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解。** 同序取 $X=U,Y=2U$，差为 $-U$、方差 $1/12$。独立时把边缘方差 $1/12$ 和 $4/12$ 相加，得 $5/12$。反序取 $Y=2(1-U)$，差为 $3U-2$，方差 $9/12$。反序不是对差值无条件改进：它在这一组边缘下正好给出最大差值方差。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解。** 共用 $U$ 时，差商展开为 $h+2U$，方差为 $4\operatorname{Var}(U)=1/3$。独立时按两项方差相加，利用 $\operatorname{Var}(U^2)=4/45$、$\operatorname{Cov}(U^2,U)=1/12$ 得
+$$
+\frac{\operatorname{Var}((U_2+h)^2)+\operatorname{Var}(U_1^2)}{h^2}
+=\frac{8}{45h^2}+\frac{1}{3h}+\frac13 .
+$$
+共用随机数消去的是令 $h$ 很小时被放大的差值噪声；两种算法的期望都为 $1+h$，而 $\left.\frac{d}{d\theta}\mathbb E(\theta+U)^2\right|_{\theta=0}=1$，仍有偏差 $h$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解。** 对 $f(u)=u$，成对平均恒等于 $1/2$，方差为零；独立平均的方差是 $1/24$。对 $f(u)=(u-1/2)^2$，两个反向输出恰相同，方差还是
+$$
+\mathbb E(U-1/2)^4-\big(\mathbb E(U-1/2)^2\big)^2=1/80-(1/12)^2=1/180 .
+$$
+两次独立抽样平均则为 $1/360$。非单调的对称函数说明反向配对可能在相同计算次数下反而更差。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解。** 同序构造是 $(U^2,U)$，反序构造是 $(U^2,1-U)$，分别由定理 10.2 达到最大和最小协方差。两边缘方差为 $4/45,1/12$；因为 $\mathbb E U^3=1/4$ 且 $\mathbb E U^2\,\mathbb E U=1/6$，同序协方差是 $1/12$，反序协方差是其相反数。差值方差于是分别为
+$$
+\frac4{45}+\frac1{12}-\frac16=\frac1{180},\qquad
+\frac4{45}+\frac1{12}+\frac16=\frac{61}{180}.
+$$
+
+</div>

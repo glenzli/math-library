@@ -16,11 +16,14 @@
 8. [Morse 引理与临界点指数](08_morse_lemma_and_index.md)
 9. [Morse 函数与子水平集](09_morse_functions_and_sublevels.md)
 
+10. [跨过一个 Morse 临界点：把新增部分压成一张圆盘](10_crossing_a_morse_critical_point.md)
+11. [Morse 不等式：哪些临界点为同调留下了痕迹](11_morse_inequalities_and_euler_characteristic.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-进一步可研究正指数临界点处的柄附着，并比较临界点计数与流形的同调；也可以用带定向的横截原像定义交数，与映射度互相对照。
+第十、十一章在同伦意义下证明正指数临界点的胞腔附着，再用相对同调推出 Morse 不等式。保留正方向厚度的光滑柄附着，以及用带定向的横截原像定义交数，可沿此继续。
 
 对照阅读：John M. Lee，[Introduction to Smooth Manifolds](https://link.springer.com/book/10.1007/978-1-4419-9982-5)，第 2 版，第 4–6 章（正规形、子流形和横截），附录 C 定理 C.34、C.40（逆函数与隐函数定理）。
 

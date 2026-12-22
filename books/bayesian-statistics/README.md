@@ -14,6 +14,8 @@
 6. [组间方差也未知，收缩该由谁决定](06_unknown_between_group_variance.md)
 7. [边际似然、模型赔率与模型平均](07_marginal_likelihood_and_model_odds.md)
 8. [正态点假设、先验尺度与 Lindley 现象](08_normal_point_null_and_lindley_phenomenon.md)
+9. [层级正态的 Gibbs 抽样与相关性](09_gibbs_sampling_hierarchical_gaussian.md)
+10. [边缘后验的 Metropolis 抽样与条件平均](10_collapsed_metropolis_and_conditional_averaging.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第五、六章从层级正态模型解释部分汇聚；第七、八章比较不同模型的预测证据，讲清边际似然、模型平均、正态点假设和先验尺度。后续可处理不能直接积分的层级模型。
+第五、六章从层级正态模型解释部分汇聚；第七、八章比较不同模型的预测证据，讲清边际似然、模型平均、正态点假设和先验尺度。第九、十章从连续层级的 Gibbs 更新走到积分消元、独立建议及条件平均，并区分目标不变性、收敛与抽样精度。后续可处理联合未知组内、组间方差以及复杂层级的混合诊断。

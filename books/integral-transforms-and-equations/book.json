@@ -49,6 +49,16 @@
       "title": "第七章　带噪第一类方程：截断与 Tikhonov 正则化"
     },
     {
+      "id": "abel-equations-and-radial-projection",
+      "file": "08_abel_equations_and_radial_projection.md",
+      "title": "第八章　一个平方根核，为什么再积分一次就能反演"
+    },
+    {
+      "id": "fractional-integrals-and-caputo-relaxation",
+      "file": "09_fractional_integrals_and_caputo_relaxation.md",
+      "title": "第九章　能不能只积半次，再把另半次补回来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

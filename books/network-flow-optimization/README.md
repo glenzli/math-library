@@ -14,6 +14,8 @@
 6. [全幺模与流多面体的整数顶点](06_total_unimodularity_and_flow_vertices.md)
 7. [容量缩放：一轮还差多少，由残量割告诉我们](07_capacity_scaling_and_residual_cuts.md)
 8. [从生成树读出网络单纯形的一步](08_tree_bases_and_network_simplex_pivots.md)
+9. [怎样读出全部最小割](09_all_minimum_cuts_and_residual_order.md)
+10. [资源改变时，最小割怎样换边](10_parametric_cuts_and_nested_breakpoints.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,3 +24,5 @@
 各章从所需先修与可检验的例子出发。
 
 第三、四章从费用最优性切入，先用负圈和顶点势检验，再用最短路增广构造解。第五章回到不计费用的最大流，比较广搜增广与分层算法；第六章由自由弧森林和全幺模解释整数性。第七章给出整数最大流的容量缩放界；第八章用树基与换基步骤解释网络单纯形，区分正步、换界与退化。
+
+第九章从残量图读出全部最小割；第十章在单调容量参数下，把嵌套源侧及最优值折点连起来。

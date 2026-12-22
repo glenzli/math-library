@@ -13,6 +13,8 @@
 5. [一个简化的碰撞项怎样只放松不守恒的部分](05_bgk_relaxation_and_conserved_projection.md)
 6. [双速输运怎样给出电报方程](06_two_velocity_transport_and_telegraph.md)
 7. [从双速输运到扩散：通量何时跟得上](07_diffusion_limit_and_flux_initial_layer.md)
+8. [多种速度轮流出现，为什么不同方向会扩散得不一样](08_reversible_velocity_chains_and_diffusion_tensor.md)
+9. [多速模型怎样走到扩散方程，初始速度又去了哪里](09_multivelocity_diffusion_limit_and_initial_layer.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-从壁面压强读到分布的动能矩，再从 Maxwell 分布的刻画读到齐次碰撞的守恒和熵耗散。第四章加入空间输运，计算局部通量及 Maxwell 闭合；第五章用 BGK 模型把守恒与松弛写成平衡附近的速度投影。第六、七章用只保留质量的双速模型分清有限速输运、短时通量松弛和扩散极限。
+从壁面压强读到分布的动能矩，再从 Maxwell 分布的刻画读到齐次碰撞的守恒和熵耗散。第四章加入空间输运，计算局部通量及 Maxwell 闭合；第五章用 BGK 模型把守恒与松弛写成平衡附近的速度投影。第六、七章用只保留质量的双速模型分清有限速输运、短时通量松弛和扩散极限。第八章从可逆速度链和时间相关推出各向异性扩散张量，第九章证明多速度的周域扩散极限并分离初始层。

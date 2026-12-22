@@ -508,3 +508,84 @@ $$
 沿任一固定 $I$ 的角方向闭环积分为 $2\pi\ell\ne0$，故它不是恰当形式。若这是整个截面上的 Reeb 返回，(8.1) 要求它等于 $\mathrm d\tau$，闭环积分必须为零，矛盾。改用 $\widetilde\beta=\beta+\mathrm d\sigma$ 时，差仅额外加上 $\mathrm d(\sigma\circ P-\sigma)$，这项闭环积分为零。所以这种更换原始形式不能消除障碍。这个例子区分了“保辛二形式”与“原始一形式的改变量恰当”两个条件。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解。** 在平凡丛上，$a-\mathrm d\theta$ 在 $\partial_\theta$ 上取零且不变，故它就是 $\pi^*A$，其中 $A$ 是一份任意底面一形式。反过来 $\mathrm d\theta+\pi^*A$ 显然满足两条联络条件。曲率是 $\mathrm dA$。若 $B^{2n}$ 闭、连通，$n\ge1$，且 $\omega=\mathrm dA$ 非退化，则
+$$
+\omega^n=\mathrm d(A\wedge\omega^{n-1}).
+$$
+按辛体积定向，左边积分严格为正；右边积分由 Stokes 定理为零，矛盾。因而对这类闭底面，产生辛曲率的圆丛必须非平凡。非紧底面没有这个闭流形的积分障碍，零维底面也不在论证里。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解。** 曲率保持为 $\omega$，因为只加了 $\mathrm d\eta=0$。沿闭路配对两份水平提升，角速度相差 $-\eta(\dot\gamma)$；局部平凡化的角修正对两份提升相同，故把贡献沿整条路累积，得新旧群元素之比 $\exp(-i\oint_\gamma\eta)$。对环面闭路，取到覆盖空间 $\mathbb R^2$ 的提升，端点差 $(p,q)$，积分为 $bp+cq$。所求相对相位就是 $\exp[-i(bp+cq)]$。对所有闭路都为 $1$ 当且仅当 $b,c$ 各在 $2\pi\mathbb Z$：充分性直接代入，必要性取两个坐标环。恰当性却需要 $b=c=0$，因为 $\mathrm d\sigma$ 在任意闭路的积分为零。因此非零的 $2\pi\,\mathrm dx$ 已是保持全部群值相位、但并不恰当的例子。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解。** 在有限图，$x\,\mathrm dy-y\,\mathrm dx=R^2\mathrm dt$，故绕行的角差为 $-2\pi R^2/(1+R^2)$，群元素为其 $i$ 倍的指数。圆盘内将 (9.3) 积分，得
+$$
+2\pi\int_0^R\frac{2\rho}{(1+\rho^2)^2}\,\mathrm d\rho
+=\frac{2\pi R^2}{1+R^2},
+$$
+由 (9.2) 给同一个答案。若 $R>0$，在另一图 $w'=1/w=R^{-1}e^{-it}$，沿这条路有 $A'=-\mathrm dt/(1+R^2)$，因此角差为 $2\pi/(1+R^2)$。它同前一角差仅相差 $2\pi$，群元素不变。$R=0$ 时路是常值，群元素为恒等，无需第二张图。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解。** 记有限覆盖为 $q:S^3\to P_m$。有限纤维旋转严格保持 $a$，由覆盖的局部逆得到 $q^*\bar a=a$。同理 $q_*R_a=R_{\bar a}$；原流转过 $2\pi/m$ 就第一次回到同一商点，故 $\bar a$ 的 Reeb 最小周期为 $2\pi/m$。归一化是 $a_m=m\bar a$：它的 Reeb 场是 $R_{\bar a}/m$，于是周期变成 $2\pi$。因此 $P_m$ 底面仍为同一个 $\mathbb CP^1$，归一化曲率变为 $m\omega$，其积分 $2\pi m$。用例题末尾体积公式
+$$
+\int_{P_m}a_m\wedge\mathrm da_m=4\pi^2m.
+$$
+也可从 $q^*(a_m\wedge\mathrm da_m)=m^2a\wedge\mathrm da$，再除以覆盖度 $m$，得到同一数值。这区分了直接下沉的形式与为了圆角而归一化的形式。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解。** 记两粘合为 $T_x,T_y$。在 $T_x$ 下，$\mathrm d\theta$ 多出 $-2\pi k\,\mathrm dy$，而 $2\pi kx\,\mathrm dy$ 多出 $2\pi k\,\mathrm dy$，正好相消；$T_y$ 下两项都不变。两种次序的末角分别为 $\theta-2\pi k(y+1)$ 和 $\theta-2\pi ky$，正差一个整周倍数，故在 $\mathbb T$ 上相等。这给一个 $\mathbb Z^2$ 作用，底面是整格平移，所以自由适当；在小于一个格距的局部图中，选出唯一的底面提升便给局部主丛平凡化。两粘合与竖直圆平移交换，且不额外识别同一底面提升处的角，这是主圆丛。其曲率 $\omega=2\pi k\,\mathrm dx\wedge\mathrm dy$ 对 $k\ne0$ 非退化，故 $a$ 确接触。在通常 $\mathrm dx\wedge\mathrm dy$ 定向下总积分 $2\pi k$（若改取由 $\omega$ 给的定向则是 $2\pi|k|$）。非整数时粘合在交界的两种次序角度不同，不能定义所声称的 $\mathbb Z^2$ 主丛；这也与命题 9.3 的积分障碍一致。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 基本场为 $\partial_\theta$，所以 $J=-p_\theta$，零层就是 $p_\theta=0$。作用只转动 $\theta$，在零层商去这一坐标，留下 $(q,\zeta,z)\in T^*Q\times\mathbb R=J^1Q$，其中 $\zeta$ 是 $q$ 的余切向量。零层上 $i^*\alpha=\mathrm dz-\lambda_Q$，正是商的喷流接触形式的拉回。因为它在 $\partial_z$ 取 $1$，而 $\mathrm d\lambda_Q$ 没有 $\mathrm dz$ 分量，约化 Reeb 是 $\partial_z$，也正是原来的 $\partial_z$ 投影所得。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 对坐标 $z_\ell$ 上的权重 $m_\ell$，基本速度为 $im_\ell z_\ell$，标准形式的读数是 $\sum_\ell m_\ell|z_\ell|^2$。权重 $(1,1)$ 给 $J=1$，故零层空；这个群方向就是原 Reeb 方向，形式绝不在其上取零。权重 $(1,-1)$ 的零层为 $|z_0|=|z_1|=1/\sqrt2$，写 $z_\ell=e^{i\theta_\ell}/\sqrt2$。作用把二角改为 $\theta_0+t,\theta_1-t$，以 $\varphi=\theta_0+\theta_1\bmod2\pi$ 标记商圆；同一和角的两点可以用相位差互相送达。原形式限制为 $\tfrac12(\mathrm d\theta_0+\mathrm d\theta_1)$，故 $\alpha_{\rm red}=\tfrac12\,\mathrm d\varphi$。维数一时 $\mathrm d\alpha_{\rm red}=0$，Reeb 方程只要求取值 $1$，所以 $R=2\partial_\varphi$，最小周期 $\pi$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 动量为 $J=|z_1|^2+2|z_2|^2-2|z_3|^2$。由于三个权重都非零且球面点至少一个坐标非零，基本场处处非零；零层上它还在接触平面之中。因此由 $\mathrm dJ=-\iota_{A_M}\mathrm d\alpha$ 和接触平面上的非退化性，$\mathrm dJ\ne0$。零层上必有 $z_3\ne0$（否则其余坐标也为零）。若 $z_1\ne0$，固定点要求 $e^{it}=1$，稳定子平凡，例如 $|z_1|^2=2/3,|z_3|^2=1/3,z_2=0$。若 $z_1=0$，必有 $|z_2|=|z_3|=1/\sqrt2$，稳定子由 $e^{2it}=1$ 决定，是二元群。正则性只检测 Lie 代数里是否有无穷小固定方向，看不见这样的有限稳定子，所以不能由 $\mathrm dJ\ne0$ 就调用自由作用的光滑约化定理。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 原 Reeb 是 $\partial_t$，$G$ 的动量是 $J=-p$。先接触约化，置 $p=0$ 并去掉 $\theta$，所得为 $\mathbb T_t\times\mathbb R^2$，形式 $\mathrm dt+x\,\mathrm dy$。其 Reeb 圆仍转动 $t$，商为 $\mathbb R^2$，曲率为 $\mathrm dx\wedge\mathrm dy$。若先商原 Reeb 圆，底面是 $T^*\mathbb T_\theta\times\mathbb R^2$，辛形式 $-\mathrm dp\wedge\mathrm d\theta+\mathrm dx\wedge\mathrm dy$；底面读数为 $-p$，按本书辛约定的 Hamilton 函数是 $p$，直接收缩 $\partial_\theta$ 可核对。仍置 $p=0$，再商 $\theta$，留下同样的 $\mathbb R^2$ 与 $\mathrm dx\wedge\mathrm dy$；相应的上层 $\mathbb T_t$ 联络正是 $\mathrm dt+x\,\mathrm dy$。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 原两份动量读数相差 $f>0$，所以零集不变；在零层上 $f$ 沿轨道常值，故下沉为 $\bar f$，且新接触形式就是 $\bar f\alpha_{\rm red}$。两份约化辛化之间取
+$$
+(r,[p])\longmapsto\bigl(r/\bar f([p]),[p]\bigr).
+$$
+目标的尺度一形式拉回为 $(r/\bar f)\bar f\alpha_{\rm red}=r\alpha_{\rm red}$，外微分亦保持。原空间中的同类映射是 $(r,p)\mapsto(r/f(p),p)$，因为 $f$ 不变而与 $G$ 作用交换。它把 $\{r>0,\ J(p)=0\}$ 映到同一集合，所以取商后恰得上式。若不改变尺度，虽然接触分布相同，尺度一形式一般不会保持。
+
+</div>

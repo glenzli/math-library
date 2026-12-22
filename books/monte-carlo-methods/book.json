@@ -54,6 +54,16 @@
       "title": "第八章　少做最贵的模拟，多做大小模型的差"
     },
     {
+      "id": "correlated-means-and-batch-variance",
+      "file": "09_correlated_means_and_batch_variance.md",
+      "title": "第九章　样本挨得太近，误差还能除以根号次数吗"
+    },
+    {
+      "id": "common-random-numbers-and-antithetic-pairs",
+      "file": "10_common_random_numbers_and_antithetic_pairs.md",
+      "title": "第十章　比较两个模拟，哪些随机数该共用"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -492,3 +492,82 @@ $$
 迹随频率连续，且此处是严格不等式，故有一个含该频率的开区间仍满足 $\Delta<-1$，即存在开间隙。这里没有假定两段传播时间相等。
 
 </div>
+
+
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**8.1** 换成米制单位，$S=2\cdot10^{-4}\,\mathrm m^2,\ell=0.04\,\mathrm m,V=5\cdot10^{-4}\,\mathrm m^3$，故 $S/(\ell V)=10\,\mathrm m^{-2}$。由（8.4），
+$$
+f_{\mathrm H}=\frac{170\sqrt{10}}{\pi}\,\mathrm{Hz}\approx171.1\,\mathrm{Hz}.
+$$
+腔截面 $A=0.005\,\mathrm m^2$，所以 $L=V/A=0.10\,\mathrm m$。$k_{\mathrm H}=\sqrt{10}\,\mathrm m^{-1}$ 给出两段相位约 $0.1265,0.3162$。在这个两段模型里，定理 8.4 保证分布频率比集总值低，虽不能用这两个相位直接声称现实瓶子的测量误差。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**8.2** $1/(MC)=4$，解 $\ddot\xi+4\xi=0$，用给定初值有
+$$
+\xi(t)=3\cos(2t)-\sin(2t),\qquad
+q(t)=-6\sin(2t)-2\cos(2t).
+$$
+由（8.3），$\dot{\mathcal E}=0$；代初值便有 $\mathcal E=2\cdot4/2+9/(2/8)=40$。颈部动能与腔体压缩势能可以互换，但总和不变。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**8.3** 现在方程为 $\ddot\xi+\dot\xi+4\xi=0$。特征根是 $-1/2\pm i\sqrt{15}/2$，记 $\omega_{\mathrm d}=\sqrt{15}/2$，则
+$$
+\xi(t)=e^{-t/2}\left(3\cos(\omega_{\mathrm d}t)-\frac{1}{\sqrt{15}}\sin(\omega_{\mathrm d}t)\right).
+$$
+在零时刻，包络的导数贡献 $-3/2$，正弦项贡献 $-1/2$，恰得初速度 $-2$。自由振荡角频率 $\omega_{\mathrm d}<2$，而定压幅值的流量响应（8.2）仍在 $X=0$、即 $\omega_{\mathrm H}=2$ 处最大。另一方面，自由响应满足 $\dot{\mathcal E}=-2q^2\le0$，没有能量增长。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**8.4** 依定理 8.3，第一根在 $0<k\ell<\pi/2$，故 $\tan^2(k\ell)=1/4$ 在该区间只给 $\tan(k\ell)=1/2$。第一角频率为 $(c/\ell)\arctan(1/2)$；而 $k_{\mathrm H}\ell=1/2$，所以频率比为 $2\arctan(1/2)\approx0.92730$。正切在别的分支也可能平方等于 $1/4$，但它们给不出比这个首根更小的正角频率；这个事实依赖两段的边界条件及首区间，而不能仅从平方后的公式猜测。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**8.5** 集总公式中 $V=AL$ 变为 $4V$，故频率乘 $1/2$。记 $b=\sqrt{S/A}>0$，分布模型的频率从 $(c/\ell)\arctan b$ 变成 $(c/\ell)\arctan(b/2)$。由于反正切在正半轴严格递增，分子比原值小；又因其导数 $1/(1+t^2)$ 在正半轴严格下降，经积分比较两个半区间，有 $\arctan(b/2)>\frac12\arctan b$。故实际这一模型中的变化倍数严格大于 $1/2$ 且小于 $1$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**9.1** 当 $Z_{\mathrm b}=1+i$，代入（9.1）得 $r=(-2+i)/5,\ t=(3+i)/5$。功率比分别为 $|r|^2=1/5,\ |t|^2=2/5,\ \mathcal A=2/5$。当 $Z_{\mathrm b}=i$，得 $r=(-1+i)/2,\ t=(1+i)/2$，故反射、透射各占 $1/2$，耗散为零。后一种情形的透射变小是因为反射回来，不是被侧支吸收。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**9.2** 固定 $R>0$ 时，式（9.2）的分子与频率无关，分母随 $X^2$ 严格增大。$X(\omega)=M\omega-1/(C\omega)$ 在 $\omega>0$ 上严格递增，唯一零点是 $\omega_{\mathrm H}$，故峰值唯一。若同时在 $R>0$ 内优化，由 $(2R-Z_0)^2=0$ 的唯一解 $R=Z_0/2$ 取得全局最大 $1/2$。此时 $Z_{\mathrm b}=Z_0/2$，给 $r=-1/2,\ t=1/2$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**9.3** 共用的接头压力为 $P$，两只侧支的流量分别为 $P/(iX)$ 与 $-P/(iX)$，总流量为零。所以主线接头像没有侧支一样，满足 $1+r=t$ 及 $1-r=t$，从而 $r=0,\ t=P=1$。每个侧支的流量都非零，只是相消。每个阻抗又是纯虚数，所以它们各自平均功率为零；接头透射完全不妨碍有储能振荡。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**9.4** 由（9.3），正、负两种 $X$ 给半迹 $2$、$-2$。由（7.2），第一种的乘子为 $2\pm\sqrt3$，衰减的是 $2-\sqrt3$；第二种的乘子为 $-2\pm\sqrt3$，衰减的是 $-2+\sqrt3$。两者的模同为 $2-\sqrt3=1/(2+\sqrt3)$，故沿正向的指数衰减率都为 $\log(2+\sqrt3)/d$。负乘子还使状态每格多一次变号。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**9.5** 这里 $m=2$，定理 9.4 的极限为 $1+Z_0d/(4Mc)=2$。置 $k=2\pi/d$，相应段内 $Q=iP'/(k Z_0)=(ia/Z_0)\cos(ks)$。它在两端都是 $ia/Z_0$，而相邻段的流量为零。由 $Q_{\mathrm b}=Q_--Q_+$，左端侧支的流量是 $-ia/Z_0$，右端侧支的流量是 $ia/Z_0$，两幅值均为 $|a|/Z_0$，且相位相反。它们与出入两方向的声流符号一致；在两端压力都为零时没有平均功率传入左右相邻段。
+
+</div>

@@ -54,6 +54,16 @@
       "title": "第八章　重心上的 Jensen 不等式与逐点平均"
     },
     {
+      "id": "pointed-gromov-hausdorff-limits",
+      "file": "09_pointed_gromov_hausdorff_limits.md",
+      "title": "第九章　带基点的 Gromov–Hausdorff 极限"
+    },
+    {
+      "id": "pointed-compactness-and-geodesic-limits",
+      "file": "10_pointed_compactness_and_geodesic_limits.md",
+      "title": "第十章　带基点紧性：让局部极限组成一个空间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

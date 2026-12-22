@@ -14,6 +14,8 @@
 6. [两条鼓轨什么时候会撞拍](06_polyrhythm_alignment_and_fourier_periods.md)
 7. [弦有弯曲刚度，八度为何会拉宽](07_stiff_strings_and_stretched_octaves.md)
 8. [调一个音是在调一张音程网](08_interval_graphs_and_weighted_tuning.md)
+9. [同样多的音程，为什么不是同一个和弦](09_pitch_class_intervals_and_autocorrelation.md)
+10. [沿音级圆移动声部：前缀和的中位数](10_cyclic_voice_leading_and_prefix_medians.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,3 +24,5 @@
 各章从所需先修与可检验的例子出发。
 
 前六章从音律、拍和频谱走到房间模态与节奏。第七章在简支刚弦模型中比较非谐分音和不同八度匹配；第八章把多个相互牵制的目标音程放入一张加权图，分辨精确相容与最小二乘折衷。
+
+第九章用循环自相关说明音程向量保留及丢失的信息；第十章将音级配对变成圆边上的净流，从中位数读出最小代价。

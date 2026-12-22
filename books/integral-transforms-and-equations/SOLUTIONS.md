@@ -479,3 +479,116 @@ $$
 而噪声项不超过 $\delta/q$。把它们相加，并用 $\delta=Mq^{2\nu+1}$，得总误差不超过 $2Mq^{2\nu}=2M^{1/(2\nu+1)}\delta^{2\nu/(2\nu+1)}$。这个推导没有要求 $\nu\le1$；对于 $V$，式 (7.6) 给任意确定性反算相同幂次的最坏误差下界。因此截断法达到了这个类上可保证的幂次，普通 Tikhonov 的线性偏差限制不是整个逆问题的必然限制。
 
 </div>
+
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**8.1** 对常数，$A1=\int_0^x(x-t)^{-1/2}dt=2\sqrt x$。对 $f(t)=t$，令 $s=x-t$，得
+$$
+(Af)(x)=\int_0^x(x-s)s^{-1/2}\,ds
+=2x\sqrt x-\frac23x^{3/2}=\frac43x^{3/2}.
+$$
+对 $f(t)=\sqrt t$，令 $t=x\sin^2\theta$，得 $2x\int_0^{\pi/2}\sin^2\theta\,d\theta=\pi x/2$。因此 $A^2 1=A(2\sqrt t)=\pi x$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**8.2** 由练习 8.1，$A(3t)=4x^{3/2}$。对 $t^{3/2}$，以 $t=x\sin^2\theta$ 代换得
+$$
+A(t^{3/2})(x)=2x^2\int_0^{\pi/2}\sin^4\theta\,d\theta=\frac{3\pi}{8}x^2,
+$$
+因为 $\sin^4\theta=(3-4\cos(2\theta)+\cos(4\theta))/8$。所以 $G(x)=4x^{3/2}-3\pi x^2/8$ 是 $Ag$ 的绝对连续代表，初值为零。按（8.3），唯一解为 $f(x)=6\sqrt x/\pi-3x/4$。代入练习 8.1 的两个变换，重新得到 $3x-x^{3/2}$。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**8.3** $Ag(x)=b\pi+2c\sqrt x$ 对 $x>0$ 成立，其中第一项来自两根号的积分。其绝对连续代表在零点取 $b\pi$，故恰在 $b=0$ 时有解，解为 $c/(\pi\sqrt x)$。如果只求导，不管 $b$ 是多少都会算出这一个 $f$；但 $Af$ 只等于常数 $c$，完全没有 $b/\sqrt x$ 那一项。漏掉的正是原函数的初值。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**8.4** 反转平方半径变量得 $g(x)=\tfrac43 x^{3/2}$。由 $A(t)=\tfrac43 x^{3/2}$ 和单射性，$f(t)=t$，所以 $\varrho(r)=R^2-r^2$。直接核对：记 $h=\sqrt{R^2-s^2}$，弦上积分为
+$$
+\int_{-h}^h (R^2-s^2-y^2)\,dy=2h^3-\frac23h^3=\frac43(R^2-s^2)^{3/2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**8.5** 取 $0<h<T$，$\|f_h\|_1=1$。由于 $f_h\ge0$，命题 8.2 证明中换序所得的第一个等式可以直接用在这里，故
+$$
+\|Af_h\|_1=\frac2h\int_0^h\sqrt{T-t}\,dt
+=\frac4{3h}\big(T^{3/2}-(T-h)^{3/2}\big)
+\longrightarrow2\sqrt T.
+$$
+配合上界得范数恰为 $2\sqrt T$。质量放在左端，能进入后续很长一段的积分，因子 $\sqrt{T-t}$ 接近其最大值；放在右端，这个因子接近零。前一例寻找最大增益，后一例说明没有统一的正下界，所以不矛盾。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**9.1** 由（9.3），
+$$
+I_{3/4}(x^3)=\frac{\Gamma(4)}{\Gamma(19/4)}x^{15/4},\qquad
+I_{1/4}(x^{15/4})=\frac{\Gamma(19/4)}{\Gamma(5)}x^4.
+$$
+中间的 $\Gamma(19/4)$ 约掉，且 $\Gamma(5)=4\Gamma(4)$，故两次作用等于 $x^4/4=\int_0^x t^3\,dt$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**9.2** $q>0$ 时 $x^q$ 绝对连续，导数 $q x^{q-1}$ 可积。对它应用（9.3），得
+$$
+D^\alpha_{\mathrm C}(x^q)
+=q\frac{\Gamma(q)}{\Gamma(q+1-\alpha)}x^{q-\alpha}
+=\frac{\Gamma(q+1)}{\Gamma(q+1-\alpha)}x^{q-\alpha}.
+$$
+当 $q=0$，普通导数是零，不能从 $q>0$ 的式子直接代入。对 $7+\sqrt x$，常数导数为零，幂函数用 $\alpha=q=1/2$ 得 $\Gamma(3/2)/\Gamma(1)=\sqrt\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**9.3** 抽出（9.6）的 $n=0,1$ 两项。余项在 $0<x\le T$ 的绝对值至多是
+$$
+|u_0| x^{2\alpha}\sum_{n=2}^\infty
+\frac{|\mu|^n T^{(n-2)\alpha}}{\Gamma(n\alpha+1)},
+$$
+和式有限，由此得到题设展开。通常右差商等于 $x^{\alpha-1}\big(\mu u_0/\Gamma(\alpha+1)+O(x^\alpha)\big)$；因 $0<\alpha<1$ 且括号中的常数不为零，差商按该常数的符号发散，不存在有限右导数。这与整个闭区间上的绝对连续性不矛盾。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**9.4** 当 $\mu=0$，由命题 9.4 和（9.3），
+$$
+u(x)=u_0+I_\alpha b=u_0+\frac{b x^\alpha}{\Gamma(1+\alpha)}.
+$$
+其中 $I_\alpha b$ 绝对连续且在零点取零，故这确是满足初值的唯一解。若 $\mu\ne0$，令 $v=u+b/\mu$。常函数的 Caputo 导数是零，所以 $D^\alpha_{\mathrm C}v=\mu v$，而 $v(0)=u_0+b/\mu$。用定理 9.5 后减回常数得到
+$$
+u(x)=\big(u_0+b/\mu\big)E_\alpha(\mu x^\alpha)-b/\mu.
+$$
+平移是双向可逆的，故也给唯一性。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**9.5** 由定理 9.5 证明中的根值估计，幂级数及其逐项导数在每个有界实区间上一致绝对收敛（乘上 $n$ 不改变根值判别的极限）。故
+$$
+H'(z)=\sum_{n=0}^\infty\frac{(n+1)z^n}{\Gamma((n+3)/2)}
+=2\sum_{n=0}^\infty\frac{z^n}{\Gamma((n+1)/2)}
+=\frac2{\sqrt\pi}+2zH(z).
+$$
+第二步用 Gamma 递推，第三步单取 $n=0$ 再重排其余项。因 $H(0)=1$，将方程乘 $e^{-z^2}$ 后从零积分，得 $e^{-z^2}H(z)=1+(2/\sqrt\pi)\int_0^z e^{-s^2}\,ds$，即所求。
+
+</div>

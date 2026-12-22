@@ -49,6 +49,16 @@
       "title": "第七章　越界会成簇：极值指数能告诉我们什么"
     },
     {
+      "id": "convergence-of-types-and-max-stability",
+      "file": "08_convergence_of_types_and_max_stability.md",
+      "title": "第八章　换一组极值刻度，极限还能保持什么"
+    },
+    {
+      "id": "classification-of-max-stable-laws",
+      "file": "09_classification_of_max_stable_laws.md",
+      "title": "第九章　为什么极值极限恰好有三种形状"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

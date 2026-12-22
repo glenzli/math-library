@@ -518,3 +518,113 @@ $$
 第一次投影曾到达交点，下一轮却离开交点。原因是投影到了交集不意味着主迭代点已是不动点。这里 $F=\{0\}$（在线性坐标下），$x_1-p$ 不为零，所以仍会移动。投影序列最后确实收敛到交点，但其到该点的距离不一定每一步都减小。
 
 </div>
+
+
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**8.1** 总价对 $t$ 的一阶条件是 $at+(t-x)/\lambda=0$，二阶导数 $a+1/\lambda>0$，所以唯一最小点为 $p=x/(1+a\lambda)$。将 $x-p=a\lambda x/(1+a\lambda)$ 代回，得到
+$$
+f_\lambda(x)=\frac{a x^2}{2(1+a\lambda)},\qquad
+g_\lambda(x)=\frac{a}{1+a\lambda}x.
+$$
+梯度是线性函数，任意两个不同点的差商绝对值都是 $a/(1+a\lambda)$，故这就是精确常数。它严格小于 $1/\lambda$，因为 $a\lambda<1+a\lambda$；固定 $\lambda$、让 $a\to\infty$ 时，两者的差趋于零。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**8.2** 示性函数把候选点限制在 $C$ 内，因此 $(\iota_C)_\lambda=d_C^2/(2\lambda)$。平方欧氏距离对两个坐标分别最小化，把 $3$ 截到 $2$，把 $-3$ 截到 $-1$，所以 $p=(2,-1)$。于是
+$$
+(\iota_C)_\lambda(3,-3)=\frac5{2\lambda},\qquad
+\nabla(\iota_C)_\lambda(3,-3)=\frac{(1,-2)}{\lambda}.
+$$
+再取 $y=(4,-3)$，两点投影都是 $p$，其梯度之差为 $(y-x)/\lambda$，因此精确达到定理 8.3 给出的全局 Lipschitz 上界。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**8.3** 在 $t\ge0$ 上将总价配方：
+$$
+t+\frac{(t-x)^2}{2\lambda}
+=\frac{(t-(x-\lambda))^2}{2\lambda}+x-\frac{\lambda}{2}.
+$$
+故 $p=\max\{x-\lambda,0\}$，代回得
+$$
+f_\lambda(x)=
+\begin{cases}
+x^2/(2\lambda),&x\le\lambda,\\
+x-\lambda/2,&x>\lambda.
+\end{cases}
+$$
+固定负数 $x$，第一段使 $f_\lambda(x)\to+\infty=f(x)$；固定 $x=0$，总价恒为零。固定正数 $x$，当 $\lambda<x$ 时用第二段，得到 $f_\lambda(x)\to x=f(x)$。有限值和无穷值都被恢复，但固定步长下包络始终有限。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**8.4** 置 $u=t-3,\ s=x-3$，总价比 $|u|+(u-s)^2/4$ 多常数 $2$。由例题 8.6，包络在 $|s|\le2$ 时为 $2+s^2/4$，在 $|s|>2$ 时为 $1+|s|$。于是按题给顺序，函数值为 $4,2,9/4,3,4$，导数为 $-1,0,1/2,1,1$。最小点是 $x=3$。在 $x=1,5$ 处，一阶导数的两个单侧斜率分别来自常值段 $0$ 和斜率 $1/2$ 的中段，故没有二阶导数；其余点在某个光滑段内部。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**8.5** 用 $z=x$ 作候选点得到 $f_\lambda(x)\le f(x)$。对任意 $z$，记 $d=\|z-x\|$，则
+$$
+f(z)+\frac{d^2}{2\lambda}\ge f(x)-Ld+\frac{d^2}{2\lambda}
+=f(x)-\frac{\lambda L^2}{2}+\frac{(d-\lambda L)^2}{2\lambda}.
+$$
+取下确界即得上界。对 $L|t|$，近端条件在 $|x|\ge\lambda L$ 时给 $p=x-\lambda L\operatorname{sgn}(x)$，因此总价恰为 $f(x)-\lambda L^2/2$。对于 $|x|<\lambda L$，近端点为 $0$，差值是 $L|x|-x^2/(2\lambda)=\lambda L^2/2-(|x|-\lambda L)^2/(2\lambda)$，严格小于上界。所以等号点恰为 $|x|\ge\lambda L$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**9.1** 配方得到 $qt-at^2/2=q^2/(2a)-a(t-q/a)^2/2$，故 $f^*(q)=q^2/(2a)$。原近端令 $at+(t-x)/\lambda=0$ 得 $p=x/(1+a\lambda)$；共轭近端令 $q/a+\lambda(q-x/\lambda)=0$ 得 $q=ax/(1+a\lambda)$。所以 $p+\lambda q=x$。分别代入各自总价，
+$$
+f_\lambda(x)=\frac{a x^2}{2(1+a\lambda)},\qquad
+(f^*)_{1/\lambda}(x/\lambda)=\frac{x^2}{2\lambda(1+a\lambda)}.
+$$
+二者之和是 $x^2/(2\lambda)$，验证了包络恒等式。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**9.2** $C$ 由两个边界射线 $(1,1),(-1,1)$ 非负线性张成：$(s,t)=((t+s)/2)(1,1)+((t-s)/2)(-1,1)$。所以 $C^\circ=\{(u,v):u+v\le0,\ -u+v\le0\}=\{(u,v):v\le-|u|\}$。取 $p=(1,1)$、$r=(1,-1)$，它们分别落在 $C,C^\circ$，且 $p+r=x,\ \langle p,r\rangle=0$。按定理 9.5 的逆向断言，它们是两个投影。其范数平方分别为 $2,2$，相加为 $\|x\|^2=4$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**9.3** $x/2=(-2,1/2,1)$ 到 $[-1,1]^3$ 的投影是 $(-1,1/2,1)$，由（9.4）得 $p=(-2,0,0)$。直接核对：$(x-p)/2=(-1,1/2,1)$，负的第一坐标要求次梯度为 $-1$，其余两个零坐标允许次梯度在 $[-1,1]$ 内，故确实满足次微分条件。总价为
+$$
+f_2(x)=\|p\|_1+\frac{\|x-p\|^2}{4}=2+\frac94=\frac{17}{4}.
+$$
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**9.4** 由 Cauchy–Schwarz，闭单位球 $B$ 的支持函数是 $\|\cdot\|_2$：$x\ne0$ 时用 $x/\|x\|_2$ 取到，零点则每个候选点都取到。到 $B$ 的投影对球内点保持原值，在球外等于径向单位向量，因为平方距离不小于 $(\|x\|_2-\|z\|_2)^2$，而径向单位向量达到这个下界的最小值。由（9.4），
+$$
+\operatorname{prox}_{\tau f}(x)=
+\begin{cases}
+0,&\|x\|_2\le\tau,\\
+(1-\tau/\|x\|_2)x,&\|x\|_2>\tau.
+\end{cases}
+$$
+这里 $\|(3,4)\|_2=5$，故 $\tau=2$ 得 $(9/5,12/5)$，$\tau=6$ 得 $(0,0)$。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**9.5** 当 $q<0$ 时，$qz$ 在 $z=1$ 取最大；当 $q\ge0$ 时可在 $z=2$ 取最大。所以 $\sigma_K(q)=q$（$q<0$）或 $2q$（$q\ge0$）。由（9.4），近端点是 $x-P_Kx$，即在 $x<1$ 时为 $x-1$，在 $1\le x\le2$ 时为 $0$，在 $x>2$ 时为 $x-2$。例如 $x=0$ 给 $P_Kx=1$、$\operatorname{prox}_{\sigma_K}(x)=-1$，其内积是 $-1$ 而非零。于是近端分解普遍存在，正交性依赖于本章的锥结构。
+
+</div>

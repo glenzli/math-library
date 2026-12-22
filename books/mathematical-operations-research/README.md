@@ -13,6 +13,8 @@
 5. [没有起点时，先消掉人为缺口](05_two_phase_simplex_and_certificates.md)
 6. [改变右端以后，最优价格还能用多久](06_parametric_values_and_shadow_prices.md)
 7. [有界整数模型的分支与取整割](07_bounded_integer_models_branching_and_cuts.md)
+8. [从局部方案生成列](08_dantzig_wolfe_and_column_generation.md)
+9. [局部响应怎样生成两类约束](09_benders_feasibility_and_optimality_cuts.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,3 +23,5 @@
 与优化和变分、组合数学、概率统计及博弈论互补。
 
 第六章在第三章强对偶的基础上分析值函数与价格切换，第七章处理有界整数模型的分支定界及取整割。后续可并读《网络流优化》，再考察排队与随机决策、多目标优化。
+
+第八章用资源价格生成块线性规划的候选列，第九章分别用可行性与成本证据生成主问题的约束行。

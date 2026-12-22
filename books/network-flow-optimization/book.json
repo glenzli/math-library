@@ -54,6 +54,16 @@
       "title": "第八章　从生成树读出网络单纯形的一步"
     },
     {
+      "id": "all-minimum-cuts-and-residual-order",
+      "file": "09_all_minimum_cuts_and_residual_order.md",
+      "title": "第九章　怎样读出全部最小割"
+    },
+    {
+      "id": "parametric-cuts-and-nested-breakpoints",
+      "file": "10_parametric_cuts_and_nested_breakpoints.md",
+      "title": "第十章　资源改变时，最小割怎样换边"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

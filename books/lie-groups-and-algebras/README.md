@@ -15,6 +15,8 @@
 7. [从单位四元数到三维旋转的双覆盖](07_su2_so3_and_the_double_cover.md)
 8. [Haar 密度、右平移与模特征](08_haar_densities_and_the_modular_character.md)
 9. [紧李群平均与 Schur 正交](09_compact_group_averaging_and_schur_orthogonality.md)
+10. [紧群上的矩阵系数为什么足够多](10_peter_weyl_and_compact_convolution.md)
+11. [SU(2) 的类积分与不可约特征标](11_su2_class_integration_and_characters.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,4 +24,4 @@
 
 给出同态和覆盖之后，可以继续研究群作用与齐性空间、紧李群的环面，以及半单李代数的根、权与表示。基础的括号计算也可与《微分几何》和《李代数表示论》并读。
 
-第八章从单位元的密度描述左、右 Haar 密度，给出伴随行列式的换元规则；第九章用紧群平均构造不变内积、Schur 正交与同型分量投影。
+第八章从单位元的密度描述左、右 Haar 密度，给出伴随行列式的换元规则；第九章用紧群平均构造不变内积、Schur 正交与同型分量投影。第十章以紧卷积算子证明 Peter–Weyl 完备性，第十一章由三维球面的 Haar 权重算出 SU(2) 的全部不可约特征标与 经双覆盖下降到 SO(3) 的条件。

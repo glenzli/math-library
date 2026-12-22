@@ -15,11 +15,14 @@
 7. [把概率分布的重心从欧氏空间搬到树上](07_cat0_barycenters_and_transport_contraction.md)
 8. [重心上的 Jensen 不等式与逐点平均](08_cat0_jensen_and_inductive_means.md)
 
+9. [带基点的 Gromov–Hausdorff 极限](09_pointed_gromov_hausdorff_limits.md)
+10. [带基点紧性：让局部极限组成一个空间](10_pointed_compactness_and_geodesic_limits.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-进一步可将比较三角形换成球面或双曲平面的模型，并区分局部比较条件、全局比较条件和带基点的几何收敛。
+第九、十章将紧 GH 比较推广到适当测地空间上的逐根球比较，并用局部网数证明紧性与 CAT(0) 极限稳定性。进一步可将比较三角形换成球面或双曲平面的模型，区分局部与全局比较条件。
 
 对照阅读：Anton Petrunin，[Lectures in Metric Geometry](https://anton-petrunin.github.io/metric-geometry/tex/lectures.pdf)，第 1 讲（拼接、测地线与长度空间）和第 5 讲（GH 空间与紧性）；Mikhail Gromov，[Metric Structures for Riemannian and Non-Riemannian Spaces](https://link.springer.com/book/10.1007/978-0-8176-4583-0)。
 

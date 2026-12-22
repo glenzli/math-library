@@ -49,6 +49,16 @@
       "title": "第七章　高斯输入下，按距离变化的统计量如何集中"
     },
     {
+      "id": "gaussian-interpolation-and-comparison",
+      "file": "08_gaussian_interpolation_and_comparison.md",
+      "title": "第八章　两组高斯变量，哪组更容易冒出大值"
+    },
+    {
+      "id": "gaussian-width-covering-and-packing",
+      "file": "09_gaussian_width_covering_and_packing.md",
+      "title": "第九章　点很多时，决定高斯最大值的究竟是什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

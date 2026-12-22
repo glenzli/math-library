@@ -49,6 +49,16 @@
       "title": "第七章　重复的声管接头，为什么会选出通带和间隙"
     },
     {
+      "id": "helmholtz-resonators-and-neck-cavity-modes",
+      "file": "08_helmholtz_resonators_and_neck_cavity_modes.md",
+      "title": "第八章　短瓶颈和大空腔怎样选出一个音高"
+    },
+    {
+      "id": "side-branch-scattering-and-local-resonance-gaps",
+      "file": "09_side_branch_scattering_and_local_resonance_gaps.md",
+      "title": "第九章　一只旁接共振腔为什么能挡住一个音"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

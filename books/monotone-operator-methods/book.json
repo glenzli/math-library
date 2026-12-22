@@ -49,6 +49,16 @@
       "title": "第七章　子空间夹角决定分裂收敛速度"
     },
     {
+      "id": "moreau-envelope-and-yosida-gradient",
+      "file": "08_moreau_envelope_and_yosida_gradient.md",
+      "title": "第八章　怎样把一个尖点磨平而不移动最小点"
+    },
+    {
+      "id": "moreau-duality-and-polar-projections",
+      "file": "09_moreau_duality_and_polar_projections.md",
+      "title": "第九章　走完近端一步，剩下的那一段去了哪里"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

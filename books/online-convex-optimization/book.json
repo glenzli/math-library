@@ -49,6 +49,16 @@
       "title": "第七章　让每个坐标按自己的梯度历史走"
     },
     {
+      "id": "dynamic-regret-and-path-length",
+      "file": "08_dynamic_regret_and_path_length.md",
+      "title": "第八章　比较对象也在移动，后悔量该怎样算"
+    },
+    {
+      "id": "optimistic-updates-and-prediction-error",
+      "file": "09_optimistic_updates_and_prediction_error.md",
+      "title": "第九章　如果提前猜到了下一步梯度，怎样只为猜错的部分付费"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

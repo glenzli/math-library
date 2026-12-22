@@ -676,3 +676,100 @@ $$
 **练习 9.5 题解。** 令 $m_\tau,n_\tau$ 为不可约代表 $\tau$ 在 $V,W$ 的重数。分解成不可约直和后，交织映射是各分量之间的交织矩阵；不同代表间的块为零，相同代表间每一个副本对贡献一个自由标量（用 Schur 引理）。故维数为 $\sum_\tau m_\tau n_\tau$。另一方面，展开 $\chi_V=\sum m_\tau\chi_\tau$、$\chi_W=\sum n_\tau\chi_\tau$，用正交性得积分同样是这个和。题中 $\dim\operatorname{Hom}_G(W,V)=2\cdot3+1\cdot4=10$，而 $\dim\operatorname{End}_G(V)=2^2+1^2=5$。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 对 $f(\theta)=e^{in\theta}$，(10.1) 给 $T_k f(\theta)=e^{in\theta}\int k(t)e^{-int}\,\mathrm dt/(2\pi)$。由于 $k(t)=1+(e^{it}+e^{-it})/2$，特征值在 $n=0$ 为一，在 $n=\pm1$ 为 $1/2$，其余为零。三个非零空间张成像；核是这三个模态的正交补，由圆群的 Fourier 完备性知没有其他方向被遗漏。故秩为三，且算子在正交基上的对角值为实数，等价地可用核的实偶对称性，得自伴。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 模平方给非负，$\theta$ 取反使有限和变成共轭，故偶对称。展开模平方为 $\sum_{j,\ell}e^{i(j-\ell)\theta}$，只有 $j=\ell$ 的 $N$ 项积分不为零，乘 $1/N$ 后为一。对 $\theta\ne0\bmod 2\pi$，几何级数与 $|1-e^{i\theta}|=2|\sin(\theta/2)|$ 给
+$$
+k_N(\theta)=\frac{\sin^2(N\theta/2)}{N\sin^2(\theta/2)}
+\le \frac{1}{N\sin^2(\delta/2)}\quad(\delta\le|\theta|\le\pi).
+$$
+在卷积误差中写 $\int k_N(t)(f(\theta-t)-f(\theta))\,\mathrm dt/(2\pi)$。给定 $\epsilon>0$，用 $f$ 的一致连续性选 $\delta$，使内侧 $|t|<\delta$ 的差值绝对值至多 $\epsilon$，这部分总积分至多 $\epsilon$。外侧总积分至多 $2\|f\|_\infty/[N\sin^2(\delta/2)]$，随 $N$ 趋零。两界与 $\theta$ 无关，因此一致收敛。这里核只需把质量集中起来；在小区间外有少数零点不等于支撑缩在小区间内。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 单个矩阵元 $\rho_{ij}$ 的读数在 $\rho$ 处是 $E_{ji}/d_\rho$，在其他处为零。因此
+$$
+\widehat f(\rho)=\frac{3E_{21}-2E_{12}}{d_\rho},\qquad
+\widehat f(\sigma)=\frac{I_{d_\sigma}}{d_\sigma}.
+$$
+第二式因为 $\chi_\sigma=\sum_i\sigma_{ii}$，其他块均为零。由 (10.2)，第一块贡献 $(9+4)/d_\rho$，第二块贡献 $d_\sigma(d_\sigma/d_\sigma^2)=1$，故 $\|f\|_2^2=13/d_\rho+1$。由于 $i\ne j$，第一块的两个矩阵元在 Hilbert–Schmidt 内积下正交，没有交叉项。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 矩阵 $\int\rho(a)^*\rho(x)\rho(a)\,\mathrm d\mu(a)$ 与所有 $\rho(b)$ 交换，由 Haar 不变性换元得出。按 Schur 引理它是标量矩阵，取迹不受共轭影响，故矩阵为 $\chi_\rho(x)I_{d_\rho}/d_\rho$，取第 $(i,j)$ 项得
+$$
+C f(x)=\mathbf1_{\{i=j\}}\frac{\chi_\rho(x)}{d_\rho}.
+$$
+对一般连续 $f$，将 $x$ 换成 $b^{-1}xb$，在 $a^{-1}b^{-1}xba=(ba)^{-1}x(ba)$ 中用 $ba$ 换元，知 $Cf$ 在共轭下不变。若一个函数本已在共轭下不变，则每项被积函数都等于该函数在 $x$ 的值，故 $C$ 不再改变它。两点合起来给 $C^2=C$。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 以第二种卷积写法，$(f*g)(x)=\int f(a)g(a^{-1}x)\,\mathrm d\mu(a)$。在 Fourier 积分中交换积分再令 $x=ay$，得 $\rho(ay)^*=\rho(y)^*\rho(a)^*$，由 Haar 不变性和矩阵乘法可分离为
+$$
+\int\!\!\int f(a)g(y)\rho(y)^*\rho(a)^*\,\mathrm d\mu(y)\,\mathrm d\mu(a)
+=\widehat g(\rho)\widehat f(\rho).
+$$
+例如 $\widehat f(\rho)=E_{21}/d_\rho$、$\widehat g(\rho)=E_{12}/d_\rho$，其余块为零。因此 $f*g$ 的 $\rho$ 块为 $E_{11}/d_\rho^2$，而 $g*f$ 为 $E_{22}/d_\rho^2$。由 (10.2) 得 $f*g=\rho_{11}/d_\rho$、$g*f=\rho_{22}/d_\rho$；这两个等式也逐点成立，因为两边连续。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 配对角度 $\theta$ 和 $\pi-\theta$ 时，$\sin^2\theta$ 不变而 $t$ 变为 $-t$，所以一、三阶矩都为零。由 $\chi_2=t^2-1$ 和 $\int\chi_2=0$ 得 $\int t^2=1$。再用 $t^2=\chi_0+\chi_2$、两项正交且范数均为一，得 $\int t^4=\|\chi_0+\chi_2\|_2^2=2$。故所求顺次为 $0,1,0,2$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 对 $0<\theta<\pi$，$2\cos\theta\sin((n+1)\theta)=\sin((n+2)\theta)+\sin(n\theta)$，除以 $\sin\theta$ 得递推，两端由连续性成立。$t=\chi_1$，$t^2=\chi_2+\chi_0$；于是 $t^3=t(\chi_2+\chi_0)=\chi_3+2\chi_1$。由推论 11.3，$\rho_3$ 块是 $I_4/4$、$\rho_1$ 块是 $2I_2/2=I_2$，其余块都为零。不应把特征标展开的系数原样作为矩阵的对角元素；这里还必须除以维数。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 记 $v=\min(m,n)$。对 $0<\theta<\pi$，乘上 $2\sin^2\theta$ 后，候选右边的特征标和为
+$$
+\sum_{j=0}^{v}\Big(\cos((m+n-2j)\theta)-\cos((m+n-2j+2)\theta)\Big)
+=\cos((m-n)\theta)-\cos((m+n+2)\theta).
+$$
+第一步用两正弦的积化和差关系，第二步中间项抵消，且 $m+n-2v=|m-n|$。这与 $2\sin^2\theta\,\chi_m\chi_n$ 相同，同样由两个正弦的乘积公式得到。在角度两端用连续性延拓。张量积的迹是迹的乘积，所以两侧表示的特征标相等。按第九章的完全可约性和第十一章的列表，任何因子都是某个 $V_k$；与 $\chi_k$ 作内积能唯一读出该因子在两侧的重数。故两侧确实同构，不能只从维数或某个群元素处的迹相等推出。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 由 $t=2\cos\theta$，$|\mathrm dt/\mathrm d\theta|=2\sin\theta$ 在 $0<\theta<\pi$ 成立，故换元后的密度是
+$$
+p(t)=\frac{\sqrt{4-t^2}}{2\pi}\mathbf1_{\{-2<t<2\}}.
+$$
+两端无原子，因为 Haar 角度分布连续。事件 $t>1$ 等价于 $0\le\theta<\pi/3$，因此概率为
+$$
+\frac2\pi\int_0^{\pi/3}\sin^2\theta\,\mathrm d\theta
+=\frac13-\frac{\sqrt3}{4\pi}.
+$$
+这里只对类函数的迹这一读数改变量，不能把另一个方向坐标的分布也直接当成角度均匀。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 第七章给双覆盖的核 $\{I,-I\}$。在 $V_n$ 上，$-I$ 每个张量因子作用为 $-1$，故它的作用为 $(-1)^nI$。下降到商群的充要条件是核的作用平凡：必要性显然，充分性由令商元素的作用等于任一原像的作用来构造，且覆盖为商映射所以所得作用连续。由此恰为偶数 $n$ 可下降。满射拉回不改变不变子空间，因此任一 $\operatorname{SO}(3)$ 的连续有限维复不可约表示拉回后仍不可约，只能是某个 $V_n$；它在核上平凡，所以 $n$ 为偶数。反过来这些下降表示不可约且两两不同构，否则拉回会与定理 11.2 矛盾。三维旋转角 $\varphi$ 可取 $\operatorname{SU}(2)$ 的一个升举角 $\theta=\varphi/2$，因为双覆盖把四元数角变为两倍的转角；$V_2$ 的特征标为 $e^{2i\theta}+1+e^{-2i\theta}=1+2\cos\varphi$，也不受换另一个升举影响。
+
+</div>

@@ -54,6 +54,16 @@
       "title": "第八章　走得很宽却很少走：用条件方差重算越界"
     },
     {
+      "id": "martingale-clt-for-small-increments",
+      "file": "09_martingale_clt_for_small_increments.md",
+      "title": "第九章　每步都小，条件方差累积成正态"
+    },
+    {
+      "id": "mixed-normal-limits-and-observed-variation",
+      "file": "10_mixed_normal_limits_and_observed_variation.md",
+      "title": "第十章　随机方差何时能除掉，何时不能"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

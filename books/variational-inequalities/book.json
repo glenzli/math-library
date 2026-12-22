@@ -49,6 +49,16 @@
       "title": "第七章　允许膜稍微穿过障碍，最多会穿进去多少"
     },
     {
+      "id": "contact-density-and-pointwise-reaction",
+      "file": "08_contact_density_and_pointwise_reaction.md",
+      "title": "第八章　接触区的反力可以逐点算出来"
+    },
+    {
+      "id": "quadratic-growth-and-nondegeneracy",
+      "file": "09_quadratic_growth_and_nondegeneracy.md",
+      "title": "第九章　刚离开障碍，为什么上升是二次的"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -453,3 +453,105 @@ $$
 **练习 6.5 题解。** 设任意 $r>0$，取 $\xi=r e$，$\dot\xi=r\sqrt h\,e$。此时动能项为 $r^2h/2$，二次势项也为 $r^2h/2$，故守恒二次型取零，但相空间欧氏范数为 $r\sqrt{1+h}$，随 $r$ 可任意大。取 $r$ 很小时同样得到极小的非零状态且二次型为零，所以从常量等于零，不能同时读出幅度小或大。这仅说明这个不定守恒量不能控制大小；它没有构造一条从小扰动自行长成大扰动的轨迹，也没有排除在稳定质量比下的全体有界性。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 由 $h^2=\kappa a(1-e^2)$，有 $a=4/3$。因此
+$$
+J_r=\sqrt{4/3}-1=\frac2{\sqrt3}-1,\qquad
+\Omega_r=\Omega_\theta=\sqrt{\frac{\kappa}{a^3}}=\frac{3\sqrt3}{8},\qquad
+T_r=\frac{16\pi}{3\sqrt3}.
+$$
+两频率相同，不是说瞬时转速恒定；$e=1/2$ 时，靠近近心点仍然转得较快。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 代 $\varepsilon=-\kappa^2/(2h^2)+\delta$ 到 (7.4)，得到
+$$
+J_r=h\left[\left(1-\frac{2h^2\delta}{\kappa^2}\right)^{-1/2}-1\right]
+=\frac{h^3}{\kappa^2}\delta+O(\delta^2).
+$$
+圆半径 $\rho_0=h^2/\kappa$ 使 $U_h'=0$，直接算
+$$
+U_h''(\rho_0)=3h^2/\rho_0^4-2\kappa/\rho_0^3=\kappa^4/h^6.
+$$
+所以 $\ddot{\delta\rho}=-U_h''(\rho_0)\delta\rho$ 的径向频率为 $\kappa^2/h^3$，与作用量斜率的倒数一致。这个频率属于圆轨道附近的线性化，而非圆轨道上可见的往返。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** $J_r+h=\sqrt{\kappa a}=8$，所以两条轨道都取 $a=16$。由 $e^2=1-(h/8)^2$，$h=4$ 时 $e=\sqrt3/2$，$h=4\sqrt3$ 时 $e=1/2$。两者周期均为 $2\pi\sqrt{16^3/4}=64\pi$，每个径向周期都转过 $2\pi$。较大角动量对应较小径向作用量，两者之和未变；能量、半长轴及周期因而不必改变。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 在 $\varepsilon\in(-\kappa^2/(2h^2),0)$ 上，
+$$
+\partial_\varepsilon J_r=\kappa(-2\varepsilon)^{-3/2}>0,\qquad
+\partial_\varepsilon^2 J_r=3\kappa(-2\varepsilon)^{-5/2}>0.
+$$
+向左端趋近时，$J_r\to0$，而 $T_r=2\pi\partial_\varepsilon J_r\to 2\pi h^3/\kappa^2$，正是小径向振动所趋向的有限周期。向零能量趋近时，$J_r$ 与 $T_r$ 都趋无穷。两端不能当成仍有两个单根转向点的椭圆直接代入。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 这里 $\ddot\rho=h^2/\rho^3-\omega^2\rho$，且 $\dot\rho^2=2\varepsilon-h^2/\rho^2-\omega^2\rho^2$。所以
+$$
+s''=2\dot\rho^2+2\rho\ddot\rho=4\varepsilon-4\omega^2s .
+$$
+非圆时 $s$ 有一支非零的 $2\omega$ 振动；因 $\rho>0$，它与 $\rho$ 的径向周期同为 $\pi/\omega$。由 (7.2)，$\partial_\varepsilon J_r=1/(2\omega)$。圆半径满足 $\rho_0^2=h/\omega$，最低能量为 $\omega h$，靠近它时积分区间缩成一点、径向动量趋零，因此 $J_r\to0$。积分得
+$$
+J_r=\frac{\varepsilon-\omega h}{2\omega}.
+$$
+固定 $\varepsilon$ 求 $h$ 导数为 $-1/2$，由 (7.2) 得一次往返转角 $\Delta\theta=\pi$，而不是 Kepler 轨道的 $2\pi$。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** $b=\sqrt{9+7}=4$，半通径为 $b^2/\kappa=4$，由 $e^2=1+2\varepsilon b^2/\kappa^2$ 得 $e=1/2$。两个转向距离为 $4/(1+1/2)=8/3$ 与 $4/(1-1/2)=8$。一个径向周期转过 $2\pi(3/4)=3\pi/2$，相对一整圈少 $\pi/2$，近心方向后退。$3/4$ 已最简，四次径向往返内共转三整圈，首次闭合。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** $b=h/2$，所以 $\Delta\theta=4\pi$、$\delta\varpi=2\pi$。方向只当作圆上的点读，则由于转了两整圈，近心时它与从前一样。可是这个相同的方向来自两圈而非一圈，$\Omega_\theta/\Omega_r=\Delta\theta/(2\pi)=2$，两频率不同。圆上的同一个方向不能记录中间走过了几圈。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 径向积分把 Kepler 的 $h$ 替成 $b$，由 (7.4) 得 $J_r=\kappa/\sqrt{-2\varepsilon}-b$。故
+$$
+\mathcal E=-\frac{\kappa^2}{2(J_r+b)^2},\qquad
+\Omega_r=\frac{\kappa^2}{(J_r+b)^3},\qquad
+\Omega_\theta=\frac{\kappa^2}{(J_r+b)^3}\frac hb,
+$$
+其中角向导数固定 $J_r,\alpha$，用 $\partial_h b=h/b$。从 $\Delta\theta=2\pi\Omega_\theta/\Omega_r$ 得 (8.2)。同一能量给出同一 $J_r+b$，径向频率相同；但 $h/b$ 仍可随 $h$ 变（$\alpha=0$ 时例外），所以同周期不意味着同转角。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** $V'(\rho)=\lambda/\rho$，$V''(\rho)=-\lambda/\rho^2$。圆条件是 $h^2=\lambda\rho_0^2$，所以 $\rho_0=h/\sqrt\lambda$。角频率 $\omega_\theta=\sqrt\lambda/\rho_0$，径向频率的平方为 $2\lambda/\rho_0^2>0$。由 (8.3) 得小振动转角趋向 $2\pi/\sqrt2=\sqrt2\,\pi$。这不是任意偏心率下的值；大振幅会探到远离 $\rho_0$ 的区域，式 (8.3) 的二阶局部信息不足以决定整个往返积分。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 虽然此时不能定义正实数 $b$，有效势仍有意义：
+$$
+U_h'(\rho)=\frac{\kappa}{\rho^2}-\frac{h^2+\alpha}{\rho^3}>0 .
+$$
+因此同一有限能量在 $\rho>0$ 内至多遇见一个正转向点。没有一对不同转向点，就没有能反复从一端走到另一端的径向周期。定理 8.1 需要 $h^2+\alpha>0$ 形成一个有最低值的有效势阱；这项前提恰在该边界失效。
+
+</div>

@@ -59,6 +59,16 @@
       "title": "第九章　紧李群平均与 Schur 正交"
     },
     {
+      "id": "peter-weyl-and-compact-convolution",
+      "file": "10_peter_weyl_and_compact_convolution.md",
+      "title": "第十章　紧群上的矩阵系数为什么足够多"
+    },
+    {
+      "id": "su2-class-integration-and-characters",
+      "file": "11_su2_class_integration_and_characters.md",
+      "title": "第十一章　SU(2) 的类积分与不可约特征标"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

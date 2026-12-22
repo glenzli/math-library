@@ -49,6 +49,16 @@
       "title": "第七章　有界整数模型的分支与取整割"
     },
     {
+      "id": "dantzig-wolfe-and-column-generation",
+      "file": "08_dantzig_wolfe_and_column_generation.md",
+      "title": "第八章　从局部方案生成列"
+    },
+    {
+      "id": "benders-feasibility-and-optimality-cuts",
+      "file": "09_benders_feasibility_and_optimality_cuts.md",
+      "title": "第九章　局部响应怎样生成两类约束"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

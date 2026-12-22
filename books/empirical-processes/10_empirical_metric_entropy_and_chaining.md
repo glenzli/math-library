@@ -1,0 +1,92 @@
+# 第十章　从粗草图到细轮廓，多尺度能省下多少误差
+
+在同一份样本上，两套函数可能只在几处预测值略有差别。若每套函数都按完全不同的候选项计数，就会忽略这些共有的部分。我们可以先用几个粗轮廓代替全体曲线，然后只为从粗轮廓到细轮廓的变化付代价。较细尺度虽然需要更多轮廓，但一次改动也更小。把各层的代价加起来，就得到比单一分辨率更灵活的上界。这里的距离不是参数之间的距离，而是它们在已经看到的样本上，预测到底差了多少。
+
+## 10.1 经验距离决定符号和的增量尺度
+
+固定一个非空有限集合 $T\subseteq\mathbb R^n$，定义
+$$
+Z(t)=n^{-1}\sum_{i=1}^n\varepsilon_i t_i,\qquad
+d_n(s,t)=\left(n^{-1}\sum_{i=1}^n(s_i-t_i)^2\right)^{1/2}.
+$$
+$T$ 允许由样本确定，但条件在该样本后，它必须不再依赖待抽的符号 $\varepsilon$。独立性和 $\cosh x\le e^{x^2/2}$（比较偶次幂系数即可）给
+$$
+\mathbb E_\varepsilon e^{\lambda(Z(t)-Z(s))}
+\le \exp\!\left(\frac{\lambda^2d_n(s,t)^2}{2n}\right).
+$$
+任取不一定独立的 $m$ 个增量，如果所用距离都至多 $a$，则它们绝对值的最大值的期望不超过 $a\sqrt{2\log(2m)/n}$。这是因为 $e^{\lambda\max_i|U_i|}\le\sum_i(e^{\lambda U_i}+e^{-\lambda U_i})$；再用 Jensen 和对 $\lambda>0$ 优化得到。
+
+定义内部覆盖数 $N(u)$ 为最少用多少个中心在 $T$ 内、半径 $u$ 的 $d_n$ 闭球能覆盖 $T$。$\log N(u)$ 是度量熵；它依赖选的距离和尺度，不能只看集合有多少元素。
+
+## 10.2 链式逼近：把每一步的计数与步长配对
+
+**定理 10.1（固定样本的二进制熵界）。** 令 $D=\max_{s,t\in T}d_n(s,t)>0$，固定 $t_0\in T$。记 $\epsilon_j=D2^{-j}$。则对任意整数 $J\ge1$，
+$$
+\mathbb E_\varepsilon\sup_{t\in T}|Z(t)-Z(t_0)|
+\le \epsilon_J+\frac{6}{\sqrt n}\sum_{j=1}^J\epsilon_j\sqrt{\log(2N(\epsilon_j))}.
+$$
+特别地，
+$$
+\mathbb E_\varepsilon\sup_{t\in T}|Z(t)-Z(t_0)|
+\le \frac{12}{\sqrt n}\int_0^D \sqrt{\log(2N(u))}\,du .
+$$
+当 $D=0$ 时左侧为零。
+
+**证明。** 对每层 $j\ge1$ 选大小为 $N(\epsilon_j)$ 的内部网，为每个 $t$ 选距它不超过 $\epsilon_j$ 的代表 $\pi_j(t)$。令 $\pi_0(t)=t_0$，半径为 $\epsilon_0=D$。用
+$$
+Z(t)-Z(t_0)=Z(t)-Z(\pi_J(t))+\sum_{j=1}^J[Z(\pi_j(t))-Z(\pi_{j-1}(t))]
+$$
+分开各层。Cauchy–Schwarz 给首项的绝对值至多 $d_n(t,\pi_J(t))\le\epsilon_J$。第 $j$ 层实际使用的配对最多有 $N(\epsilon_j)N(\epsilon_{j-1})$ 个，并且每对距离不超过 $\epsilon_j+\epsilon_{j-1}=3\epsilon_j$。用上一节的最大值估计，再用 $N(\epsilon_{j-1})\le N(\epsilon_j)$，得到第 $j$ 层的贡献至多 $6\epsilon_j\sqrt{\log(2N(\epsilon_j))}/\sqrt n$。
+
+在区间 $[\epsilon_{j+1},\epsilon_j]$ 上，$N(u)\ge N(\epsilon_j)$，且区间长度为 $\epsilon_j/2$，因此相应的积分至少是 $\frac{\epsilon_j}2\sqrt{\log(2N(\epsilon_j))}$。故所有层的和可用积分控制，再令 $J\to\infty$，残差 $\epsilon_J$ 消失。 $\square$
+
+若只允许一个覆盖尺度，过细的覆盖会把大量细节的对数计数都放进同一个粗步长。分层后，粗步长只付少数粗代表的代价，细层即便多也各自乘了较小的 $\epsilon_j$。这是 Dudley 型熵积分背后的主要机制；历史上的高斯过程版本见 [Dudley 的原始论文](https://doi.org/10.1016/0022-1236(67)90017-1)。
+
+## 10.3 低维预测面不必按外部维数计数
+
+**例 10.2（落在 $p$ 维面上的有限类）。** 若 $T$ 在 $d_n$ 意义下包含于一个 $p$ 维子空间内的半径 $R$ 的球，$p\ge1$，则
+$$
+N(u)\le(1+2R/u)^p .
+$$
+证明这一点可取一个极大的两两距离大于 $u$ 的子集，它一定覆盖 $T$。以这些点为中心取 $u/2$ 的开球，两两不交，又全落在半径 $R+u/2$ 的球里。比较同一子空间内的 $p$ 维体积即得。
+
+因 $D\le2R$，定理中的积分上界至多
+$$
+2R\left[\sqrt{\log 2}
++\sqrt p\left(\sqrt{\log2}+\frac{\sqrt\pi}{2}\right)\right].
+$$
+具体地，代入 $s=u/(2R)$，用 $1+1/s\le2/s$（$0<s\le1$）及 $\int_0^1\sqrt{\log(1/s)}\,ds=\sqrt\pi/2$。所以对于这种几何，复杂度可以按 $R\sqrt{p/n}$ 的量级控制。这个界只利用了投影后的预测集合；如果还有额外结构，如[第九章](09_rademacher_contraction_and_lipschitz_loss.md)的线性对偶范数计算，则应选更贴合问题的界，而不是强行套熵估计。
+
+## 习题
+
+[查看本章题解](SOLUTIONS.md#第十章)
+
+<div data-mb-exercise="ch10-ex01">
+
+**练习 10.1。** 令 $n=4$，$s=(0,0,0,0)$、$t=(1,1,1,1)$。求 $d_n(s,t)$、$Z(t)-Z(s)$ 的精确指数矩，并算它的绝对值期望。
+
+</div>
+
+<div data-mb-exercise="ch10-ex02">
+
+**练习 10.2。** 在 $n=1$ 时取 $T=\{0,\eta,a,a+\eta\}$，其中 $a>3\eta>0$。求 $N(D/2)$，以及 $0<u<\eta$ 时的 $N(u)$。这两个数字各描述什么精度？
+
+</div>
+
+<div data-mb-exercise="ch10-ex03">
+
+**练习 10.3。** 将 $T$ 整体平移后再按正数 $b$ 缩放。给出锚定符号增量上确界、直径、覆盖数和定理 10.1 的积分各如何变化。
+
+</div>
+
+<div data-mb-exercise="ch10-ex04">
+
+**练习 10.4。** 已知 $0<D\le A$，且 $N(u)\le(A/u)^v$ 对所有 $0<u\le D$ 成立，其中 $v>0$。给出熵积分只用 $A,D,v$ 表示的上界。
+
+</div>
+
+<div data-mb-exercise="ch10-ex05">
+
+**练习 10.5。** 令 $T$ 是可由符号选择的随机单点集 $\{(\varepsilon_1,\ldots,\varepsilon_n)\}$。解释为何不能直接在这个随机集合上用 10.1 节固定增量的指数矩或有限最大值界来得到 $O(n^{-1/2})$。
+
+</div>

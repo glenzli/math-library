@@ -455,3 +455,92 @@ $$
 在固定 $T>0$ 时，积分趋于非零常数 $Lv^2\alpha^2/(2\nu)$。但是任意固定 $t_0>0$ 后，$|J^\varepsilon(t)|$ 的上界 $(v|\alpha|/\varepsilon)e^{-\nu t_0/\varepsilon^2}$ 趋于零。因此通量没有在包含零时刻的 $L^2$ 区间上强收敛，却在每个避开初始时刻的时间区间上一致收敛到零。这和密度本来就等于热解并不矛盾。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 由 $\pi_1 a=\pi_2 b$ 与 $\pi_1+\pi_2=1$ 得 $\pi=(b,a)/(a+b)$，故速度均值是 $(ba-ab)/(a+b)=0$。矩阵 $Q$ 的非零特征值为 $-(a+b)$；这里的速度向量本身就在那个特征方向上。其方差为 $(b a^2+a b^2)/(a+b)=ab$，所以
+$$
+D=\langle v,(-Q)^{-1}v\rangle_\pi=\frac{ab}{a+b}.
+$$
+$v$ 的方差和衰减速率同时参与了这个系数。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 平均速度为零，$(-Q)^{-1}$ 在零均值向量上乘 $1/\lambda$。因此
+$$
+D=\frac1{2\lambda}\left[
+\binom10(1,0)+\binom11(1,1)\right]
+=\frac1\lambda\begin{pmatrix}1&1/2\\1/2&1/2\end{pmatrix}.
+$$
+两坐标的长时方差除以 $2t$ 后分别趋于 $1/\lambda$、$1/(2\lambda)$，而互协方差除以 $2t$ 后趋于 $1/(2\lambda)$，非零。矩阵在给定坐标下并非对角，不能把“每个速度的正负成对”当成“坐标之间不相关”。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 两组速度均值为零，加权平方范数均为 $2/3$。直接乘矩阵得 $Qv=-v$、$Q\widetilde v=-3\widetilde v$。因此两个相关函数分别是 $(2/3)e^{-t}$ 与 $(2/3)e^{-3t}$，积分得 $D=2/3$ 与 $\widetilde D=2/9$。虽然在一个时刻看到的方差完全相同，第二组更快落入不相关的状态，长时位移的扩散就较慢。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 平稳相关为 $\sigma^2e^{-\lambda s}$。由 (8.3)，
+$$
+\operatorname{Var}X_t
+=2\sigma^2\int_0^t(t-s)e^{-\lambda s}\,ds
+=2\sigma^2\left(\frac{t}{\lambda}-\frac{1-e^{-\lambda t}}{\lambda^2}\right).
+$$
+短时展开 $1-e^{-\lambda t}=\lambda t-\lambda^2t^2/2+O(t^3)$，得到 $\sigma^2t^2+O(t^3)$，即先近似按初速度运动。长时为 $2(\sigma^2/\lambda)t+O(1)$，其线性系数是 $2D$，符合协方差极限。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 线性变换后的速度仍是零均值。由 (8.2) 的胞问题是线性的，每个新速度分量的解就是按 $A$ 的该行将旧解线性组合。因此新张量为 $A D A^{\mathsf T}$；也可从位移本身变成 $A X_t$ 后立即看出协方差的同样变换。新空间的方向 $u$ 的扩散量是 $(A^{\mathsf T}u)^{\mathsf T}D(A^{\mathsf T}u)$。投影到一根轴时，只读出老张量在对应方向的二次型；若原速度在那根轴上恒无分量，投影仍没有扩散。一般矩阵变换的张量秩也不会超过原秩。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** $V_k\mathbf1=(ck,-ck)$，故 $w_k=(ck,-ck)/\lambda$。两个状态中 $V_kw_k$ 都为 $c^2k^2/\lambda$，因而 $D_k=c^2k^2/\lambda$、$c_k=0$。把这些代入慢模残差式得 $i\varepsilon r(t)D_k w_k$，其固定频率范数为 $O(\varepsilon)|r_0|$。扩散方程的系数正是 $c^2/\lambda$，与第八章“速度方差除以速率”一致。这里的 $\lambda$ 是零均值模衰减率，若把单向翻转率写成 $\eta$，这个 $\lambda$ 就是 $2\eta$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 零频的 $V_0=0$，$D_0=0$，故没有输运或扩散衰减。真解精确为
+$$
+z^\varepsilon_0(t)=r_0\mathbf1+e^{tQ/\varepsilon^2}g_0 .
+$$
+密度模恒为 $r_0$；初层始终零均值，范数至多是 $e^{-\gamma t/\varepsilon^2}\|g_0\|_\pi$。所以全空间总质量守恒并不要求初始各个速度的质量比例已经平衡。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 设初值的频率集合为有限集 $K$；方程不混合不同空间频率，所以其他模始终为零。用 (9.5) 分别控制每个模，再由 Parseval 等式平方相加，得到
+$$
+\sup_{0\le t\le T}\|f^\varepsilon-\rho\mathbf1-e^{tQ/\varepsilon^2}(I-P)f_0\|_2
+\le \varepsilon\left(\max_{k\in K}C_{k,T}\right)\|f_0\|_2 .
+$$
+常数可对有限集取最大；一般 $L^2$ 初值的频率不有界，不能假定 $C_{k,T}$ 对全格点有同样的上界。定理证明用的是先截断、再让尾部变小，所以给出收敛，但没有由此给所有初值统一的线性速率。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 第二方向的速度向量恒为零，故对应胞问题的解为零，由 (8.2) 得 $D_{21}=D_{12}=D_{22}=0$。初始只依赖 $x_2$ 时，仅有 $k=(0,k_2)$ 模，此时 $V_k=0$。因此各点的真演化只是 $e^{tQ/\varepsilon^2}f_0(x_2)$，其速度平均始终是原来的 $\rho_0(x_2)$；不会产生别的空间频率。式 (9.6) 的右边对这类函数也恒为零，正好给出同一个不变密度。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 链式法则给 $\partial_t g^\varepsilon=(\partial_t f^\varepsilon)+\varepsilon^{-1}\bar v\cdot\nabla f^\varepsilon$，各项都在移动后的坐标取值，而速度碰撞 $Q$ 与平移交换。因此新方程的输运速度是 $v_i-\bar v$，均值为零。旧坐标中，第 $k$ 个密度模是移动坐标里的该模乘上 $e^{-ik\cdot\bar v\,t/\varepsilon}$。若 $k\cdot\bar v\ne0$，且该模极限在某固定 $t>0$ 非零，就可沿两列趋零的 $\varepsilon$ 分别使相位为 $1$ 与 $-1$，旧坐标的模态没有极限。先扣除快速平移是这类问题中真实的模型选择，不是记号上的装饰。
+
+</div>

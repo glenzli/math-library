@@ -282,3 +282,112 @@ $$
 两项都非负，故 $w'=0$，$w$ 在区间乃至全线上恒定。由于 $V$ 在正测度集合上为正，第二项为零迫使该常数也为零，与非零解矛盾。结论需要 $V$ 不只是某个孤立点取正；作为有限程普通势，它在方程中按各连续段起作用。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 写 $v=x-2t\xi$。当 $|t|\ge R/\delta$ 且 $t\ne0$，支撑上有 $|v|\ge\delta|t|$、$v'=-2t$。一次分部积分把振幅换成 $-(a/(iv))'$，故积分模不超过
+$$
+\frac1{|t|}\left(\frac{\|a'\|_1}{\delta}+\frac{2\|a\|_1}{\delta^2}\right).
+$$
+再做一次，忽略模为 $1$ 的常数后，振幅为 $\big((a/v)'/v\big)'=a''/v^2-3v'a'/v^3+3(v')^2a/v^4$，因此有界
+$$
+\frac1{|t|^2}\left(\frac{\|a''\|_1}{\delta^2}
++\frac{6\|a'\|_1}{\delta^3}+\frac{12\|a\|_1}{\delta^4}\right).
+$$
+$a$ 是光滑紧支撑函数，积分边界项均为零。尤其第二份界对足够大的正、负时间都可积。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 归一化傅里叶变换使 $\widehat f(\xi)=e^{-\xi^2/2}$。将乘子 $e^{-it\xi^2}$ 乘进去再做高斯积分，得到
+$$
+(e^{-itH_0}f)(x)=(1+2it)^{-1/2}
+  \exp\!\left(-\frac{x^2}{2(1+2it)}\right),\qquad
+|(e^{-itH_0}f)(x)|^2=\frac{e^{-x^2/(1+4t^2)}}{\sqrt{1+4t^2}}.
+$$
+平方根取从 $t=0$ 的 $1$ 连续延伸的分支。乘以 $|V(x)|^2$ 后积分，支撑区上指数一致趋于 $1$，于是
+$\|V e^{-itH_0}f\|_2\sim \|V\|_2/\sqrt{2|t|}$，其时间绝对积分发散。Cook 的绝对积分条件只是充分条件；定理 6.2 在另一稠密类上先证收敛，再用幺正的统一界扩张到全空间，所以也已包括这个高斯向量。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 由 $W_\pm^*W_\pm=I$，$P_\pm$ 自伴且 $P_\pm^2=P_\pm$，值域正是 $W_\pm$ 的值域；特别地，这个值域闭合。由 (6.3) 及其伴随版本 $W_\pm^*e^{-isH}=e^{-isH_0}W_\pm^*$，$P_\pm e^{-isH}=e^{-isH}P_\pm$。又
+$$
+\mathbf S^*\mathbf S=W_-^*P_+W_-,
+\qquad \|\mathbf S f\|^2=\|P_+W_-f\|^2.
+$$
+投影的范数保持恰要求被投向量已在投影值域中，所以等号当且仅当 $W_-f\in\operatorname{Ran}W_+$。若值域相等，对两个方向都能用这一论证，得到 $\mathbf S^*\mathbf S=\mathbf S\mathbf S^*=I$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 由 $U(0)=I$ 与导数积分，按两个方向分别有
+$$
+W_+f-f=i\int_0^\infty e^{itH}V e^{-itH_0}f\,dt,\qquad
+W_-f-f=-i\int_0^\infty e^{-itH}V e^{itH_0}f\,dt .
+$$
+在此测试类里两式都按 $L^2$ 范数绝对积分；负号来自把负向时间的积分改作正时间变量。与有限的 $\pm T$ 时刻相比，误差至多为 $\int_T^\infty B t^{-2}\,dt=B/T$。这个界随 $f$ 的频域支撑和光滑性而变，没有声称在全单位球上有同一收敛速度。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 因 $H,H_0$ 的系数为实，且 $K$ 把乘数 $i$ 变为 $-i$，$K e^{itH}K=e^{-itH}$，$K e^{-itH_0}K=e^{itH_0}$。于是 $K U(t)K=U(-t)$，取强极限得 $K W_+K=W_-$，也有 $K W_-K=W_+$。共轭保持取伴随的对应关系，所以
+$$
+K\mathbf S K=(KW_+K)^*(KW_-K)=W_-^*W_+=\mathbf S^*.
+$$
+这只给出一项时间反演对称，不给出 $\mathbf S^*\mathbf S=I$。例如把波算子的代数部分抽成两个等距嵌入 $w_+,w_-:\mathbb C\to\mathbb C^2$，由 $w_\pm z=(z,\pm iz)/\sqrt2$ 定义，它们在共轭下互换，但值域正交，$w_+^*w_-=0$。这个代数例不声称是真实短程散射；它说明单靠所列对称和等距关系不能推出幺正性。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 除原点之外 $G_k''=-k^2G_k$。在原点有 $G_k'(0+)=-1/2$、$G_k'(0-)=1/2$，连续函数的二阶分布导数因此含 $-\delta_0$；取 $-\partial_x^2-k^2$ 得 $\delta_0$。$-(i/2k)e^{-ik|x|}$ 是 $G_k$ 的共轭，实系数的分布方程仍成立。但在 $x>0$ 它含 $e^{-ikx}$，向左向原点传播；在 $x<0$ 含 $e^{ikx}$，向右向原点传播。因此它是入射核，并非给两侧都向外传播的边界条件所用的核。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** $\nu=|v|L$，故 $\rho=|v|L/(2k)$。透射首阶增量是 $-ivL/(2k)$，反射首阶是
+$$
+-\frac{iv}{2k}\int_0^L e^{2iky}\,dy
+=-\frac{v(e^{2ikL}-1)}{4k^2}.
+$$
+取 $L=\pi,k=1,v=1/4$，则 $\rho=\pi/8<1$，且 $kL=\pi$，首阶反射恰为零。可是第二章的精确完全透射条件要求 $\sqrt{k^2-v}\,L=\sqrt3\,\pi/2$ 为正整数倍 $\pi$，此处不成立，所以精确反射非零。余项虽小，却不是恒等于零。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 两段有相同长度而符号相反，$\int V=0$，故 $t$ 的首阶增量为零。写 $w=e^{2ik}$，则
+$$
+\int e^{2iky}V(y)\,dy=\frac{a}{2ik}\big((w-1)-(w^2-w)\big)
+=-\frac{a(w-1)^2}{2ik}.
+$$
+因此反射首阶是 $a(w-1)^2/(4k^2)$。固定 $k$ 且 $w\ne1$ 时，这个关于 $a$ 的一次系数非零，而 $\rho=|a|/k$ 使余项为 $O(a^2)$。所以这类势虽不改变透射的一次项，却确实产生反射的一次项。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 记原右入射解在右端是 $e^{-ikx}+r_{\mathrm R}e^{ikx}$，在左端是 $t e^{-ikx}$。平移后选 $\psi_{\mathrm R,a}(x)=e^{-ika}\psi_{\mathrm R}(x-a)$，右端入射系数重新成为 $1$。展开得右端反射系数 $e^{-2ika}r_{\mathrm R}$，左端透射系数仍为 $t$。左入射时的因子是 $e^{2ika}$，恰相反；两种反射率均不变。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 对光滑度足够的紧支撑势分部积分，或用 $W^{1,1}$ 的弱导数公式，得
+$$
+|r_{\mathrm L}(k)|\le \frac{\|V'\|_1}{4k^2}+\frac{\rho^2}{1-\rho},
+\qquad \rho=\frac{\|V\|_1}{2k}<1 .
+$$
+当 $k\to\infty$，右端是 $O(k^{-2})$，故 $1-|t|^2=|r_{\mathrm L}|^2=O(k^{-4})$。只从 $t=1+O(k^{-1})$ 展开模平方只能推出 $1-|t|^2=O(k^{-1})$；若再用首阶纯虚，可以改善到 $O(k^{-2})$，但还不足以直接得到这里的四次衰减。这里的强结论是由小反射和流量守恒一起给出的。
+
+</div>
