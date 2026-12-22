@@ -500,3 +500,83 @@ $$
 **练习 7.5 解答。** 因 $s>0$，$sf$ 与 $f$ 每次的正负和零分完全一致，预测不变。截断损失依赖的是 $y(sf(x))/(s\gamma)=yf(x)/\gamma$，所以经验损失和总体损失都不变。对固定符号，取上确界的打分和被乘以 $s$，故 $\widehat{\mathfrak R}_{S_X}(s\mathcal F)=s\,\widehat{\mathfrak R}_{S_X}(\mathcal F)$。在式 (7.4) 中，这个倍率恰与门槛变成 $s\gamma$ 的倍率抵消；置信项和样本数量也没有变化。故缩放后的右端与原来完全相同。要改善证书，需要改变相对于模型类的真实间隔，而不是只换分数的单位。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 最优规则恒判一。恒判零相对它的超额损失在 $Y=1$ 时取 $1$，在 $Y=0$ 时取 $-1$。所以 $\Delta_f=2\varepsilon$、$\mathbb E g_f^2=1$，方差为 $1-4\varepsilon^2$。当 $\varepsilon\downarrow0$，后者趋于一，而对任意固定的 $\beta>0$、有限的 $B$，$B(2\varepsilon)^\beta$ 趋于零。两条规则几乎难分风险高低，却在每次样本上都给完全相反的预测，这正是方差无法和风险差一起变小的原因。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 展开平方得到 $g_f=(f-f^\star)^2+2(f-f^\star)(f^\star-Y)$；给定 $X$ 后第二项期望为零，故 $\Delta_f=\mathbb E(f(X)-f^\star(X))^2$。另一方面
+$|g_f|=|(f-f^\star)(f+f^\star-2Y)|\le2|f-f^\star|$，所以方差不超过 $\mathbb E g_f^2\le4\Delta_f$。将 $\beta=1,B=4$代入式（8.3），以概率至少 $1-\delta$ 有
+$$
+\Delta_{\hat f}\le \frac{28}{3n}\log(m/\delta).
+$$
+这里归一化没有改动平方损失，因为标签和打分都在 $[0,1]$，其最大损失本来就不超过一。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 写 $A=\{f(X)\ne f^\star(X)\}$，$H=|2\eta(X)-1|$。由命题 8.3 中的恒等式，$\Delta_f=\mathbb E[H\mathbf1_A]$，$\mathbb Eg_f^2=\mathbb P(A)$。对 $0<t\le1$，
+$$
+\mathbb P(A)\le\mathbb P(H\le t)+t^{-1}\mathbb E[H\mathbf1_A]\le C t^\alpha+\Delta_f/t.
+$$
+若 $\Delta_f>0$，取 $t=\Delta_f^{1/(1+\alpha)}$，得 $\mathbb P(A)\le(C+1)\Delta_f^{\alpha/(1+\alpha)}$；若 $\Delta_f=0$，在原不等式令 $t\downarrow0$，得到同一结论。方差至多是这个二阶矩。故可用 $\beta=\alpha/(1+\alpha)$、$B=C+1$，式（8.3）的 $n$ 次幂为 $-(1+\alpha)/(2+\alpha)$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 当 $\Delta_f\ge r\ge2a$，若样本超额不超过 $a$，就有 $\Delta_f-P_n g_f\ge\Delta_f-a\ge\Delta_f/2$。仍用式（8.1）中 $b=2$，在门槛 $u=\Delta_f/2$ 上算得失败概率不超过
+$$
+\exp\!\left(-\frac{n\Delta_f^2}{8(B\Delta_f^\beta+\Delta_f/3)}\right)
+ \le\exp\!\left(-\frac{n\Delta_f^{2-\beta}}{8(B+1/3)}\right).
+$$
+对可能被选中的候选用并集界，即得题中结论。取 $r$ 为 $2a$ 和 $[8(B+1/3)\log(m/\delta)/n]^{1/(2-\beta)}$ 的较大值，就以至少 $1-\delta$ 的概率控制住超额风险；优化误差不必被误当成抽样误差的一部分。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 样本上的参考规则损失为零，候选要不输给它就必须样本损失全零。独立样本上各次的概率都为 $1-\Delta$，所以精确概率是 $(1-\Delta)^n$。当 $\Delta\ge r>0$，它至多 $e^{-nr}$；对不超过 $m$ 位这样的候选用并集界，得到 $\mathbb P(\Delta_{\hat f}\ge r)\le m e^{-nr}$。故以至少 $1-\delta$ 的概率，经验极小点的风险不超过 $\log(m/\delta)/n$，超出一时也可直接截成一。快率在这里来自独立地反复排除同一条坏规则，不需要先作一般的方差估计。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 若 $P\hat g\ge r$，则 $s=r/P\hat g\le1$，$h=s\hat g$ 属于星形类，$P h=r$ 而 $P_n h\le sa\le a$。所以 $D_n(r)\ge (P-P_n)h\ge r-a>r/2$，和给定事件矛盾。关键步骤是在还不知道 $\hat g$ 是否处于局部类时，就把它若位于外部会产生的证据缩回边界。若直接对 $\hat g$ 使用只适用于 $Pg\le r$ 的上界，就先假设了要证明的结论。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** $XX^\top=L^2 e_J e_J^\top$，对 $J$ 取平均得到 $\Sigma=(L^2/d)I_d$，故取 $\kappa=L^2/d$ 时 $L^2/\kappa=d$。式（9.3）的右边是 $16d(2+\sqrt{2\log(1/\delta)})^2/n$。因此若要求该上界不超过 $\epsilon>0$，取
+$n\ge16d(2+\sqrt{2\log(1/\delta)})^2/\epsilon$
+即可，量级为 $d(1+\log(1/\delta))/\epsilon$。单条记录的范数与维数无关，也不意味着它对所有方向同时有不衰减的风险曲率；这套输入每次只观察到一条坐标方向。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 对每组符号，最大化线性泛函 $\langle u,\sigma_1x_1+\sigma_2x_2\rangle$，由球的对偶范数，经验复杂度为 $(a/2)\mathbb E_\sigma\|\sigma_1x_1+\sigma_2x_2\|$。若正交，范数始终是 $\sqrt{2}L$，复杂度为 $aL/\sqrt2$；若完全相同，符号同向时范数为 $2L$，反向时为零，两事件各占一半，复杂度为 $aL/2$。迹上界在两种情况下都为 $(a/2)\sqrt{2L^2}=aL/\sqrt2$；只有正交情形使这里用到的 Jensen 不等式取等号。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 取 $n=1$，$Z\in\{0,1\}$ 且 $\mathbb P(Z=1)=3/4$，令 $g(1)=1,g(0)=-1$。则 $Pg=1/2$，在 $r=1/4$ 时局部类仅有 $0$，所以 $D_n(r)=0$。但样本 $Z=0$ 的事件有概率 $1/4$，此时 $P_n g=-1$，经验极小者恰是 $g$。将类扩为包含 $s g$ 的星形集合后，$h=g/2$ 在边界，$Ph=r$ 而 $P_n h=-1/2$，所以在这个样本上新的 $D_n(r)$ 至少为 $3/4$。此时局部偏差不再小于 $r$，正确反映了远处坏候选赢得样本比赛。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 对 $v\in\ker\Sigma$，$\mathbb E(v^\top X)^2=v^\top\Sigma v=0$，故 $v^\top X=0$ 几乎必然。只取核空间的一组有限基，便可在同一个全概率事件上得 $X\perp\ker\Sigma$，即 $X\in\operatorname{ran}\Sigma$。记 $\Pi$ 为投影到其像空间的正交投影，每个 $w$ 与 $\Pi w$ 给出相同预测。投影后的参数集仍紧且凸，条件均值仍由 $\Pi w_\star$ 表示，而在像空间上二阶矩阵的最小特征值正是原矩阵最小的非零特征值。以该值作 $\kappa$ 可直接应用定理 9.3。若 $\Sigma=0$，则 $X=0$ 几乎必然，所有规则给同一个预测，超额风险恒为零，不需要除以任何特征值。
+
+</div>

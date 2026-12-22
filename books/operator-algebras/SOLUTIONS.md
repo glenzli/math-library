@@ -553,3 +553,115 @@ $$
 若 $r=1$，交换子只含标量；若 $r>1$，右乘一个非平凡的坐标投影就给出非标量元素。因此由定理 6.6，态纯恰当 $r=1$，与第二章的秩判据一致。
 
 </div>
+
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 按第二章，态为 $\varphi(b)=\operatorname{Tr}(Rb)$，其中 $R$ 是迹为 $1$ 的正矩阵。$\varphi(E_{12})=R_{21}$；由正性，$|R_{21}|^2\le R_{11}R_{22}$。而两个对角项非负、和为 $1$，乘积至多是 $1/4$。取
+$$
+R=\tfrac12\begin{pmatrix}1&1\\1&1\end{pmatrix}
+$$
+可取到 $|\varphi(E_{12})|=1/2$，所以这就是最大值。
+
+另一方面，$a^*a=E_{22}$，取 $R=E_{22}$ 即使 $\varphi(a^*a)=1$，且任何态对 $0\le E_{22}\le I$ 的读数都不超过 $1$。$E_{12}$ 把第二个标准基向量送到第一个，并把它的正交补送为零，所以 $\|a\|=1$。因此 $a$ 的态读数绝对值至多 $1/2$，而 $a^*a$ 的最大读数确实等于 $\|a\|^2$，两者不能互换。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 对角矩阵的态读数只由密度矩阵的对角项决定，所以延拓的全部密度矩阵必形如
+$$
+R_z=\begin{pmatrix}t&z\\\overline z&1-t\end{pmatrix},
+\qquad |z|^2\le t(1-t).
+$$
+反过来，在这个范围内对角项非负、行列式非负，故 $R_z$ 为正；它的迹为 $1$，确实给一个态。若 $t=0$ 或 $1$，条件迫使 $z=0$，延拓唯一；若 $0<t<1$，不等式允许一个正半径的圆盘，故不唯一。第二章或第六章已给出矩阵态纯当且仅当密度矩阵秩一。此处因迹为 $1$，秩一恰是行列式为零，所以纯延拓为 $|z|^2=t(1-t)$ 的那些；两个端点各自唯一的延拓也纯。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 对单位向量 $u\in L^2([0,1])$，读数为 $\int_0^1 x|u(x)|^2\,dx\le1$。若等于 $1$，则 $\int_0^1(1-x)|u(x)|^2\,dx=0$，从而 $u$ 在几乎处处的 $x<1$ 为零。点 $1$ 的测度为零，得到 $\|u\|=0$，矛盾。取 $u_n=\sqrt n\,\mathbf 1_{[1-1/n,1]}$，它的范数是 $1$，读数为
+$$
+n\int_{1-1/n}^{1} x\,dx=1-\frac{1}{2n}.
+$$
+故上确界仍是 $1$。$f\mapsto f(1)$ 是一个态，直接在 $h$ 上读出 $1$，所以它不是这一个具体乘子表示里的单位向量态。
+
+这个态的 GNS 零空间是 $\{f:f(1)=0\}$，商由 $[f]\mapsto f(1)$ 等距同构到 $\mathbb C$；完备化不增加向量。循环向量对应 $1$，$f$ 的表示是数乘 $f(1)$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 若 $\varphi$ 是态，记 $p_i=\varphi(e_i)\ge0$。任取有限集 $F\subseteq I_0$，因为 $\sum_{i\in F}e_i\le I$，所以 $\sum_{i\in F}p_i\le1$。因此对每个正整数 $m$，满足 $p_i\ge1/m$ 的指标至多 $m$ 个；否则取 $m+1$ 个已经超出 $1$。$p_i>0$ 的全部指标都落在这些有限集的可数并中，故至多可数。$I_0$ 不可数，必有某个 $e_i\ne0$ 却 $\varphi(e_i^*e_i)=p_i=0$，不忠实。论证只用有限个投影相加的估计，不假定态对不可数和可加。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 定义 $\varphi(f)=\sum_{j\ge1}2^{-j} f(x_j)$，级数按 $\|f\|_\infty$ 控制而绝对收敛。各点求值都是态，故其加权和也为态。若 $f\ne0$，有一处 $|f|>0$，由连续性存在一个 $|f|>0$ 的开邻域，其中必有某个 $x_j$。于是 $\varphi(f^*f)\ge2^{-j}|f(x_j)|^2>0$，故忠实。单点求值只读一个点：若 $K$ 有另一个点，连续函数 $x\mapsto d(x,x_j)$ 非零却在 $x_j$ 为零，所以不忠实；若 $K$ 只有一个点，则其唯一点态忠实。
+
+对任意 $x\in K$，点求值态的 GNS 空间为一份 $\mathbb C$，表示为乘 $f(x)$。直和是 $\ell^2(K)$，$f$ 在每一坐标上乘 $f(x)$，所以表示的范数是 $\sup_{x\in K}|f(x)|$：上界逐坐标平方求和，下界在单个坐标向量上测量。只用这些态已足以等距。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 反向移位的幂删掉前 $n$ 项后向前平移，故对任一 $x=(x_j)$，
+$$
+\|(S^*)^n x\|^2=\sum_{j>n}|x_j|^2\to0.
+$$
+因此 $S^{*n}$ 强收敛到 $0$。对任意 $x,y$，$\langle y,S^n x\rangle=\langle (S^*)^n y,x\rangle\to0$，故 $S^n$ 弱收敛到 $0$；但 $\|S^n e_1\|=1$，所以不强收敛。对强收敛序列 $S^{*n}\to0$ 取伴随得到的序列不强收敛，说明取伴随不对 SOT 连续。两个序列都弱收敛到零，而 $S^{*n}S^n=I$ 恒成立，所以 WOT 下两个同时变动的因子的乘积不一定收敛到限值乘积。这不反驳固定一个因子时的连续性。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 将任意算子写成 $n\times n$ 个 $m$ 阶矩阵的块。与 $E_{ii}\otimes I_m$ 交换，意味着第 $i$ 个坐标块和其补空间都不变，所以所有非对角块必须为零。若与每个 $E_{ij}\otimes I_m$ 也交换，则从第 $j$ 块到第 $i$ 块的恒等拷贝在两个顺序下都要给相同值，迫使第 $i$、第 $j$ 对角块相同。因此 $\mathcal A'$ 只含 $I_n\otimes b$，而这样的算子显然与每个 $a\otimes I_m$ 交换，故交换子就是 $I_n\otimes M_m(\mathbb C)$。交换两个张量因素，再用同一块论证，得到它的交换子为 $M_n(\mathbb C)\otimes I_m$，亦即 $\mathcal A''=\mathcal A$。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 与 $\mathcal A$ 交换恰意味着与 $P$ 交换，因而须分别保持 $H_1,H_2$，所以 $\mathcal A'=\mathcal B(H_1)\oplus\mathcal B(H_2)$，作为块对角代数包含于 $\mathcal B(H)$。它还含有 $P$，故在其交换子里也只能有块对角算子；每块都要与该块上的全部有界算子交换。特别是与每个秩一投影交换，故保持每条直线，比较线性无关向量及其和便知是标量（若块只有一维则直接成立）。所以
+$$
+\mathcal A''=\{\lambda_1P+\lambda_2(I-P):\lambda_1,\lambda_2\in\mathbb C\}.
+$$
+$\mathcal A$ 本身强闭：若 $\lambda_\eta P$ 强收敛到 $T$，对 $H_1$ 中固定单位向量 $u$ 取 $\langle u,\lambda_\eta Pu\rangle=\lambda_\eta$，得这些标量趋于某个 $\lambda$。于是对任意向量，$\lambda_\eta P$ 作用的极限就是 $\lambda P$，故 $T=\lambda P$。$\mathcal A$ 与 $\mathcal A''$ 不同，因为 $I-P\ne0$ 不在前者中。这里 $\mathcal A$ 没有包含环境单位 $I$；它虽有自己的乘法单位 $P$，仍不能满足定理中的条件。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 标准基 $(e_j)$ 弱收敛到 $0$，因为任意 $\ell^2$ 向量的第 $j$ 项趋于零。若 $K$ 紧而 $\|Ke_j\|$ 不趋于零，可选一个范数下界为正的子序列；紧性给它一个范数收敛的子子序列，然而 $K$ 保持弱收敛，所以该极限一定是零，矛盾。因而 $\|Ke_j\|\to0$。对任意 $\lambda\in\mathbb C$ 和紧算子 $K$，
+$$
+\|(S-\lambda I-K)e_j\|
+\ge\|e_{j+1}-\lambda e_j\|-\|Ke_j\|
+=\sqrt{1+|\lambda|^2}-\|Ke_j\|.
+$$
+取极限下界，得 $\|S-\lambda I-K\|\ge1$；取 $\lambda=0,K=0$ 即等于 $1$，故距离恰为 $1$。
+
+令 $P_N$ 为投影到前 $N$ 条标准基的线性张成，$SP_N$ 为有限秩。任给向量 $x$，由 $S$ 等距，
+$$
+\|(S-SP_N)x\|=\|(I-P_N)x\|\to0.
+$$
+所以它们强逼近 $S$，但上面的距离表明不可能靠 $\mathcal A$ 在范数上逼近到误差小于 $1$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 若 $x=0$，任取 $A=0$。若 $x\ne0$，先取正交归一基 $u=x/\|x\|,v$。在这组基下把 $A$ 的第一列设为 $Tu$ 的坐标，这就强制 $Au=Tu$；把第二列的第二项设为第一列第一项的相反数，第二列的第一项任取，便得 $\operatorname{Tr}(A)=0$。于是 $Ax=Tx$。
+
+现在反设某个迹为零的 $A$ 同时使两个 $\|(I-A)e_j\|$ 小于 $1$。则
+$$
+2=|\operatorname{Tr}(I-A)|
+=\left|\sum_{j=1}^2\langle e_j,(I-A)e_j\rangle\right|
+\le\sum_{j=1}^2\|(I-A)e_j\|<2,
+$$
+矛盾。这里“对每条 $x$ 选一个 $A$”没有推出“对两条基向量选同一个 $A$”，正说明定理需要把有限向量族组成直和里的一条向量来约束共同近似元。这个线性空间并非含幺星子代数：$I$ 不在其中，且 $\operatorname{diag}(1,-1)$ 的平方是 $I$，所以它也不闭于相乘。
+
+</div>

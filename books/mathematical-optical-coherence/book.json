@@ -34,6 +34,16 @@
       "title": "第四章　相干矩阵与可分开的场模态"
     },
     {
+      "id": "coherent-and-incoherent-image-transfer",
+      "file": "05_coherent_and_incoherent_image_transfer.md",
+      "title": "第五章　相干与不相干成像：孔径怎样传递条纹"
+    },
+    {
+      "id": "gaussian-intensity-correlations-and-exposure",
+      "file": "06_gaussian_intensity_correlations_and_exposure.md",
+      "title": "第六章　从强度相关读相干：高斯场与有限曝光"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

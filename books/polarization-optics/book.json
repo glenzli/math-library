@@ -34,6 +34,16 @@
       "title": "第四章　一块理想波片怎样在偏振球上转动光"
     },
     {
+      "id": "jones-mueller-and-diattenuation",
+      "file": "05_jones_mueller_and_diattenuation.md",
+      "title": "第五章　部分偏振片怎样同时改变强度和偏振"
+    },
+    {
+      "id": "incoherent-mixtures-and-depolarization",
+      "file": "06_incoherent_mixtures_and_depolarization.md",
+      "title": "第六章　单次都不退偏，平均以后为什么会退偏"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

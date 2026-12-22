@@ -369,3 +369,108 @@ $$
 在 $z=0,\ r=w_0$ 处，$s=1$、$\rho=1$，上面的导数式给出 $u_z=0$，却有 $u_{zz}=u/z_R^2\ne0$。所以这里不能以 $|2ik u_z|$ 归一化。即使只沿腰面从 $r<w_0$ 逼近该圆周，分母也趋于零、分子却趋于非零值，仍不存在统一上界。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 平面界面对约化斜率是恒等，玻璃内传播长度的约化值是 $15/(3/2)=10\,\mathrm{mm}$。因此约化状态下的矩阵是
+$$
+M_q=\begin{pmatrix}1&10\\0&1\end{pmatrix},
+$$
+这里用毫米表示高度。输入 $q=1\cdot0.01=0.01$，出射参考面的 $q$ 仍为 $0.01$，高度为 $0.2+10\cdot0.01=0.3\,\mathrm{mm}$，裸斜率为 $0.01/(3/2)=1/150$。改用裸斜率，$M_p=\operatorname{diag}(1,2/3)M_q=\begin{pmatrix}1&10\\0&2/3\end{pmatrix}$，也给出同一结果。$\det M_q=1$，$\det M_p=2/3$；折射率的因子没有消失，而是被约化坐标吸收了。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 第一矩阵的行列式为 $1/2+10/20=1$。空气折射率取 $1$，且 $B=-10\,\mathrm{mm},D=1/2$，故由（5.3）求出像面在输出面右侧 $20\,\mathrm{mm}$，放大率 $2$。确实，左乘 $\mathsf P(20)$ 后首行变为 $(2,0)$。第二矩阵也有行列式 $1$，其中 $D=0$、$B=-6\,\mathrm{mm}\ne0$；输出面延长后这一项不变，因此给定输入面没有有限共轭像面。但是 $C=(1/6)\,\mathrm{mm}^{-1}\ne0$，轴向平行入射的焦点在离输出面 $-A/C=-12\,\mathrm{mm}$ 的位置，只是出射光线向后延长的虚焦点。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 以毫米为单位，$t=30/(3/2)=20$，$\varphi_1=1/100,\varphi_2=1/200$，由（5.4）得
+$$
+M=\begin{pmatrix}4/5&20\\-7/500&9/10\end{pmatrix}.
+$$
+等效焦距是 $500/7\,\mathrm{mm}$，后焦距是 $-A/C=400/7\,\mathrm{mm}$。式（5.5）给 $a_*=(9/10-1)/(-7/500)=50/7\,\mathrm{mm}$，$b_*=(4/5-1)/(-7/500)=100/7\,\mathrm{mm}$，后二者在空气中数值就是等效传播距离。厚度归零时 $t=0,A=D=1,C=-(1/100+1/200)=-3/200$，两种焦距都为 $200/3\,\mathrm{mm}$。在这组参数中，厚度使逆光焦度增大，后焦距却缩短，因为输出参考面的移位也参与了计算。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 以毫米为单位，从第一片之前到第二片之后的矩阵为
+$$
+M=\mathsf L(1/80)\mathsf P(120)\mathsf L(1/40)
+=\begin{pmatrix}-2&120\\0&-1/2\end{pmatrix}.
+$$
+因为 $C=0$，相同的入射斜率给出相同的出射斜率，系统把平行束映为平行束；对于轴向平行束，两射线高度差缩放为原来的 $-2$ 倍。改用第一片前 $40\,\mathrm{mm}$ 和第二片后 $80\,\mathrm{mm}$ 两平面，矩阵改为
+$$
+\mathsf P(80)M\mathsf P(40)=
+\begin{pmatrix}-2&0\\0&-1/2\end{pmatrix}.
+$$
+此时 $B=0$，两平面成像，横向放大率是 $-2$，说明像倒立且高度绝对值放大两倍。区分所选参考平面后，“内部系统无焦”和“这对外部平面成像”并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 同一物点发出的两条射线在输入面高度差为零，约化斜率差为 $n_{\mathrm{in}}\Delta p$。任意线性传输 $M$ 把差向量也按同一矩阵变换。因 $B=0$，输出高度差仍为零，约化斜率差为 $D n_{\mathrm{in}}\Delta p$。由 $\det M=1$ 得 $D=1/m$；最后除以 $n_{\mathrm{out}}$ 还原裸斜率差，正得 $n_{\mathrm{in}}\Delta p/(n_{\mathrm{out}}m)$。代入给定数值，比例为 $-1/3$。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 记 $\widetilde g(\boldsymbol x)=e^{2\pi i\boldsymbol\nu_0\cdot\boldsymbol x}g(\boldsymbol x)$。其变换为 $\widehat g(\boldsymbol\nu-\boldsymbol\nu_0)$。在逆变换中令 $\boldsymbol\eta=\boldsymbol\nu-\boldsymbol\nu_0$，展开
+$|\boldsymbol\eta+\boldsymbol\nu_0|^2=|\boldsymbol\eta|^2+2\boldsymbol\eta\cdot\boldsymbol\nu_0+|\boldsymbol\nu_0|^2$，可将混合项 $e^{-2\pi i\lambda z\boldsymbol\eta\cdot\boldsymbol\nu_0}$ 合到逆 Fourier 的指数，得到
+$$
+(\mathcal U_z\widetilde g)(\boldsymbol x)
+=e^{2\pi i\boldsymbol\nu_0\cdot\boldsymbol x-i\pi\lambda z|\boldsymbol\nu_0|^2}
+(\mathcal U_zg)(\boldsymbol x-\lambda z\boldsymbol\nu_0).
+$$
+可先对 Schwartz 函数计算，再由两边算子在 $L^2$ 上连续推广。新增的乘子模为一，故强度图只沿 $\lambda z\boldsymbol\nu_0$ 方向平移。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 理想焦面用（6.5），将 $\nu_x=x/(\lambda F),\nu_y=y/(\lambda F)$ 代入矩形孔径的（6.4）。因此第一暗纹距离分别为
+$$
+\frac{\lambda F}{L_x}=27.5\,\mu\mathrm m,\qquad
+\frac{\lambda F}{L_y}=55\,\mu\mathrm m .
+$$
+沿轴两侧都有一个对称的暗纹，所以中心亮斑宽度分别为 $55\,\mu\mathrm m$ 和 $110\,\mu\mathrm m$。横向孔径是竖向的两倍，焦面横向中心斑宽度是竖向的一半。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 圆盘的 $\|g\|_1=\pi a^2$，而
+$$
+\int |\boldsymbol\rho|^2 g(\boldsymbol\rho)\,d\boldsymbol\rho
+=2\pi\int_0^a r^3\,dr=\frac{\pi a^4}2 .
+$$
+由（6.3）可使绝对误差至多为 $\|g\|_1$ 的 $\pi a^2/(2\lambda z)$ 倍。因此 $z\ge50\pi a^2/\lambda$ 是充分条件。这个分母是整个孔径的 $\|g\|_1$，不等于每个频率的 $|\widehat g(\boldsymbol\nu)|$。在暗纹及其附近，后者可为零或极小，相对误差可能无定义或比百分之一大得多。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 由二维 Gaussian 公式，$\widehat g(\boldsymbol\nu)=\sigma^2 e^{-\pi\sigma^2|\boldsymbol\nu|^2}$。乘（6.1）的传播相位，再用同一 Gaussian 公式逆变换，得
+$$
+(\mathcal U_zg)(\boldsymbol x)=
+\frac{\sigma^2}{\sigma^2+i\lambda z}
+\exp\left[-\frac{\pi|\boldsymbol x|^2}{\sigma^2+i\lambda z}\right].
+$$
+在初始面应有 $g=e^{-r^2/w_0^2}$，所以 $w_0=\sigma/\sqrt\pi$。将分母写成 $\sigma^2(1+iz/z_R)$，得 $z_R=\sigma^2/\lambda=\pi w_0^2/\lambda=kw_0^2/2$。这正是第四章直接代入傍轴方程求出的包络。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 设 $P$ 是中心在原点的单孔振幅。两个位移分别引入 $e^{i\pi b\nu_x}$ 与 $e^{-i\pi b\nu_x}$，故变换为 $2\cos(\pi b\nu_x)\widehat P(\nu_x,\nu_y)$。在 $\nu_y=0$ 的轴上，第一正的干涉零点为 $\nu_x=1/(2b)$，对应自由传播远场模型中的 $x=\lambda z/(2b)$。因 $b>L_x$，有 $0<L_x/(2b)<1$，故单孔因子 $\operatorname{sinc}(L_x/(2b))$ 不为零。换一个孔的相位为 $\pi$，相加改为相减，变换多出的因子换成 $\pm2i\sin(\pi b\nu_x)$（符号取决于改哪一个孔）。中心因子为零，原来的相长中心变成相消暗点。
+
+</div>

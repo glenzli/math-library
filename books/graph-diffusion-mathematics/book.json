@@ -54,6 +54,16 @@
       "title": "第八章　带根森林与拉普拉斯预解核"
     },
     {
+      "id": "weighted-spanning-tree-edge-correlations",
+      "file": "09_weighted_spanning_tree_edge_correlations.md",
+      "title": "第九章　随机生成树的边如何相互牵制"
+    },
+    {
+      "id": "normalized-spectral-gap-and-cheeger-bounds",
+      "file": "10_normalized_spectral_gap_and_cheeger_bounds.md",
+      "title": "第十章　从一刀分图到扩散谱隙"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

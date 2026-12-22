@@ -13,6 +13,8 @@
 5. [两份样本如何控制看过数据才选出的规则](05_vc_symmetrization_and_generalization.md)
 6. [随机符号怎样量出一类实值规则的灵活性](06_empirical_rademacher_complexity_and_concentration.md)
 7. [损失函数能把随机波动放大多少](07_contraction_margin_bounds_and_kernel_features.md)
+8. [比较两条预测规则，有时只需看它们分歧的记录](08_excess_loss_bernstein_fast_rates.md)
+9. [只研究靠近最优值的那一圈规则](09_local_rademacher_and_risk_boundary.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第四章用增长函数和 VC 维记录样本上真正有区别的二值规则，第五章用双样本交换给出一致偏差、经验极小的风险界和可实现情形的单侧界。后续可进一步考察实值损失的 Rademacher 复杂度及局部复杂度。
+第四章用增长函数和 VC 维记录样本上真正有区别的二值规则，第五章用双样本交换给出一致偏差、经验极小的风险界和可实现情形的单侧界。第六、七章引入实值 Rademacher 复杂度和损失收缩。第八章从超额损失的 Bernstein 条件说明快率，第九章用局部复杂度和过边界论证控制平方损失。下一步可讨论按协方差谱刻画的局部复杂度与模型选择。

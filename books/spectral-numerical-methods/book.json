@@ -29,6 +29,16 @@
       "title": "第三章　Chebyshev 插值：把角度网格搬到区间上"
     },
     {
+      "id": "chebyshev-dirichlet-collocation",
+      "file": "04_chebyshev_dirichlet_collocation.md",
+      "title": "第四章　Chebyshev 配点：把端点条件和方程分开"
+    },
+    {
+      "id": "legendre-dirichlet-galerkin",
+      "file": "05_legendre_dirichlet_galerkin.md",
+      "title": "第五章　Legendre–Galerkin：用系住端点的基解方程"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

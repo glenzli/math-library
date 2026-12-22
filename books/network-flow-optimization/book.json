@@ -34,6 +34,16 @@
       "title": "第四章　逐次最短路与最便宜的指派"
     },
     {
+      "id": "shortest-augmentations-and-blocking-flows",
+      "file": "05_shortest_augmentations_and_blocking_flows.md",
+      "title": "第五章　最短增广与分层阻塞流"
+    },
+    {
+      "id": "total-unimodularity-and-flow-vertices",
+      "file": "06_total_unimodularity_and_flow_vertices.md",
+      "title": "第六章　全幺模与流多面体的整数顶点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

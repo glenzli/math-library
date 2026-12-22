@@ -10,6 +10,8 @@
 2. [同样的两束分量为何能出现椭圆偏振](02_polarization_phase.md)
 3. [四种读数怎样拼回一束光的偏振状态](03_stokes_parameters_measurement.md)
 4. [一块理想波片怎样在偏振球上转动光](04_polarization_jones_mueller.md)
+5. [部分偏振片怎样同时改变强度和偏振](05_jones_mueller_and_diattenuation.md)
+6. [单次都不退偏，平均以后为什么会退偏](06_incoherent_mixtures_and_depolarization.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -10,6 +10,8 @@
 2. [平面波、波前与波动方程](02_plane_waves_and_wavefronts.md)
 3. [薄透镜的近轴成像](03_thin_lens_paraxial_imaging.md)
 4. [傍轴高斯束的传播](04_gaussian_beam_paraxial_model.md)
+5. [两面之间有厚度时，透镜的焦点怎么算](05_ray_transfer_and_thick_lenses.md)
+6. [孔径的远场为什么是一张 Fourier 图](06_fresnel_propagation_and_fourier_diffraction.md)
 
 [习题解答](SOLUTIONS.md)
 

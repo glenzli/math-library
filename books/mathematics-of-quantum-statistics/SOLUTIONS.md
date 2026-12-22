@@ -305,3 +305,141 @@ $$
 再将相对标准差写成 $\sqrt{\delta^2\operatorname{Var}N}/(\delta\mathbb EN)$，因此极限为 $1/\sqrt g$。在固定有限模式下，这个极限非零；靠近收敛边界时均值变大，不足以推出相对涨落消失。
 
 </div>
+
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** $d=2$ 时 $g_2(E)=(4\pi\kappa)^{-1}$。对密度积分换元 $x=z e^{-\beta E}$，有 $dE=-dx/(\beta x)$，且 $n_\sigma(E)=x/(1-\sigma x)$，故
+$$
+\rho_\sigma\lambda_\beta^{2}=\int_0^z\frac{dx}{1-\sigma x}
+=\begin{cases}
+-\log(1-z),&\sigma=+1,\\
+\log(1+z),&\sigma=-1 .
+\end{cases}
+$$
+于是在密度 $\rho>0$ 下，玻色逸度为 $1-e^{-\rho\lambda_\beta^2}$，费米逸度为 $e^{\rho\lambda_\beta^2}-1$。当玻色逸度趋于一，$-\log(1-z)$ 发散，所以固定温度下没有有限的饱和密度。这不是让零模式本身进入了连续积分，而是零附近一片低能模式的积分发散。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 用 $q_i=\sqrt{\kappa_i}\,k_i$，则 $E=|q|^2$，且 $dk=(\prod_i\sqrt{\kappa_i})^{-1}dq$。球壳计数给出
+$$
+g(E)=\frac{(4\pi)^{-d/2}}{\Gamma(d/2)\prod_i\sqrt{\kappa_i}}E^{d/2-1}.
+$$
+亦可逐方向积分高斯，得到
+$$
+\frac{1}{(2\pi)^d}\int_{\mathbb R^d} e^{-r\beta E(k)}\,dk
+=r^{-d/2}\left(\prod_{i=1}^d\sqrt{4\pi\beta\kappa_i}\right)^{-1}.
+$$
+故替代 $\lambda_\beta^d$ 的体积尺度是 $\prod_i\sqrt{4\pi\beta\kappa_i}$。态密度只是改了系数，没有改动能量幂次；式 (4.6) 的分部积分仍给 $P_\sigma=2u_\sigma/d$。这里仍按各边长一起改变的定义谈压力，不需要假定任意各向异性的边界变化都等效。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 设 $a=2^{-s}, b=3^{-s}$，$s=d/2$。由 (4.7) 有
+$$
+r_0=z+\sigma a z^2+bz^3+O(z^4),\qquad
+\beta P_\sigma\lambda_\beta^d=z+\frac{\sigma a}2 z^2+\frac{b}3z^3+O(z^4).
+$$
+第一式的小 $z$ 导数趋于一，可以逐阶反解；对照系数得 $z=r_0-\sigma a r_0^2+(2a^2-b)r_0^3+O(r_0^4)$。代入第二式，
+$$
+\beta P_\sigma\lambda_\beta^d
+=r_0-\frac{\sigma}{2^{s+1}}r_0^2+
+\left(4^{-s}-\frac{2}{3^{s+1}}\right)r_0^3+O(r_0^4).
+$$
+三次系数中的两种统计符号都以 $\sigma^2$ 出现，因而相同。这个比较是固定密度展开后做出的，不等于直接比较固定逸度下的压力。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 令 $x=e^{-\beta(E-\mu)}$，则 $\partial_\mu x=\beta x$。由 (4.2) 得
+$$
+\partial_\mu\ell_\sigma(E)=\beta n_\sigma(E),\qquad
+\partial_\mu n_\sigma(E)=\beta\frac{x}{(1-\sigma x)^2}
+=\beta n_\sigma(E)(1+\sigma n_\sigma(E)).
+$$
+对玻色气体，在任意包含所考查 $\mu$ 的紧负参数区间，$z$ 一致小于一，两个导数分别可用常数乘 $e^{-\beta E}$ 控制；对费米气体，在任意有限的紧 $\mu$ 区间，$1+x\ge1$，同样有该上界。再乘 $g_d(E)$ 可积，所以可以对参数差商使用控制收敛。代回 (4.6) 得所需两式，且 $\partial_\mu n_\sigma(E)$ 在每个有限能量严格为正，$\partial_\mu\rho_\sigma>0$。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 对固定 $\beta$，连续费米密度由练习 4.4 严格递增；当 $\mu\to-\infty$ 时用 $n_-(E)\le e^{\beta\mu-\beta E}$ 得极限零，当 $\mu\to+\infty$ 时在 $0<E\le\mu$ 上有 $n_-(E)\ge1/2$，故密度趋于无穷。由连续性得到唯一的 $\mu_\beta$。
+
+设 $v_d$ 为 $d$ 维单位球的体积，定义 $k_{\mathrm F}>0$ 和 $E_{\mathrm F}$ 满足
+$$
+\rho=\frac{v_d k_{\mathrm F}^d}{(2\pi)^d},\qquad E_{\mathrm F}=\kappa k_{\mathrm F}^2 .
+$$
+在任一固定 $\mu>0$ 下，费米占据对 $E\ne\mu$ 逐点趋于 $\mathbf 1_{\{E<\mu\}}$，而对 $\beta\ge1$，$E>\mu+1$ 的尾可用 $e^{-(E-\mu)}$ 控制。故密度极限是动量半径 $\sqrt{\mu/\kappa}$ 的球体积除以 $(2\pi)^d$。取两个夹住 $E_{\mathrm F}$ 的固定正化学势，由有限温度下的单调性夹住 $\mu_\beta$，得 $\mu_\beta\to E_{\mathrm F}$。现在对随 $\beta$ 变化的 $\mu_\beta$，在 $E\ne E_{\mathrm F}$ 仍逐点得到球内占据一、球外占据零；有共同的上界控制高能尾，因而能量积分也可取极限。径向积分给
+$$
+u_0=\frac{\kappa}{(2\pi)^d}\frac{d v_d}{d+2} k_{\mathrm F}^{d+2}
+=\frac{d}{d+2}\rho E_{\mathrm F}.
+$$
+位于球面恰好的占据极限不改变这两个积分，因为球面本身没有体积质量。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** $d=3$ 的临界密度为 $(4\pi\beta\kappa)^{-3/2}\zeta(3/2)$。反解得到
+$$
+\beta_{\mathrm c}=\frac{1}{4\pi\kappa}\left(\frac{\zeta(3/2)}{\rho}\right)^{2/3}.
+$$
+若 $\beta=2\beta_{\mathrm c}$，则 $\rho_{\mathrm c}(\beta)=2^{-3/2}\rho$，所以剩下的比例是 $1-2^{-3/2}$。在固定总粒子数 $n_L$ 且 $n_L/V\to\rho$ 的正则系综，根据 (5.6)，$N_0/n_L$ 依概率收敛到该常数。巨正则下，调定的是总平均数，$\mathbb E N_0/\mathbb E N\to1-2^{-3/2}$；$N_0/V$ 仍有式 (5.4) 的非退化极限，不能把这个平均比例当作每次抽样的固定比例。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 写 $\delta=2\pi/L$。在 $d=2$，层 $\|j\|_\infty=m$（$m\ge1$）有 $(2m+1)^2-(2m-1)^2=8m$ 个点，且 $m^2\le |j|^2\le2m^2$。取固定的小半径 $r>0$，使 $\beta\kappa r^2\le1$。当 $m\le r/(\sqrt2\,\delta)$ 时整层都在小球里，其单点占据至少为 $C\delta^{-2}m^{-2}$；这是用 $e^{\beta\kappa |\delta j|^2}-1\le(e-1)\beta\kappa|\delta j|^2$。因此除以 $L^2$ 后，小球贡献至少为正数常量乘 $\sum_{m\le r/(\sqrt2\,\delta)}1/m$，与 $\log L$ 同阶。
+
+反过来用 $e^x-1\ge x$，小球的贡献至多为常量乘 $\sum_{m\le r/\delta}1/m$；对小球以外，$1/(e^{\beta\kappa |k|^2}-1)\le(1-e^{-\beta\kappa r^2})^{-1}e^{-\beta\kappa |k|^2}$。引理 4.1 的立方体尾界使这一部分除以体积后保持有界。因此下界与上界同为 $\log L$ 量级。零模式自始至终没有列入计数。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 对任一固定的负化学势，有限个零模式的均值除以体积仍趋于零，所以定理 5.2 的夹逼对激发态不变。零能模式总均值为 $r/(e^{-\beta\mu_L}-1)$；令 $q_L$ 为该均值除以 $V$，则 $q_L\to\rho_0$，且
+$$
+-\beta\mu_L=\log\left(1+\frac r{Vq_L}\right),
+\qquad \beta V|\mu_L|\longrightarrow r/\rho_0 .
+$$
+每个零模式的占据除以体积，按几何尾概率计算，趋于均值 $\rho_0/r$ 的指数分布。不同模式独立，例如它们的联合 Laplace 变换可逐项取极限，因而总占据除以体积的极限是 $r$ 个同分布独立指数变量之和，即形状参数 $r$、尺度 $\rho_0/r$ 的 Gamma 分布。方差直接从单模式公式得到
+$$
+\operatorname{Var}\left(\frac{N_{\mathrm{zero}}}{V}\right)
+=r\left(\frac{q_L}{rV}+\frac{q_L^2}{r^2}\right)
+\longrightarrow \frac{\rho_0^2}{r}.
+$$
+有限个简并模式分担了占据，尺度化涨落变小，却不会在 $L\to\infty$ 时被消灭。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 固定小半径 $r>0$ 使 $\beta\kappa r^2\le1$。在 $0<|k|\le r$ 上，$e^x-1$ 与 $x$ 同阶，且 $m(k)=(e^{\beta\kappa|k|^2}-1)^{-1}$ 有正下界，因此方差一项 $m(k)(1+m(k))$ 与 $|k|^{-4}$ 同阶。令 $\delta=2\pi/L$，$\|j\|_\infty=q$ 的层有 $\asymp q^{d-1}$ 个格点，且 $q\le |j|\le\sqrt d\,q$。所有 $q\le r/(\sqrt d\,\delta)$ 的层完全包含在小球中，小球也包含在 $q\le r/\delta$ 的层并集中。所以小球内的方差和夹在
+$$
+c_1 L^4\sum_{1\le q\le c_2 L}q^{d-5}
+\quad\text{与}\quad
+C_1 L^4\sum_{1\le q\le C_2 L}q^{d-5}
+$$
+之间，其中各常量为正。小球外，$m(k)(1+m(k))$ 有共同的高斯上界，故由立方体比较，外部和为 $O(L^d)$。最后 $d=3$ 时层和有正下界且有界，$d=4$ 时是调和级数的部分和，$d\ge5$ 时是 $L^{d-4}$ 量级。因此整个方差分别是 $L^4$、$L^4\log L$、$L^d$ 量级，并都有匹配的下界。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 缩写 $\mathbb P=\mathbb P_L^{\mathrm{ex}}$，并记 $p=\mathbb P(A_L)>0$。条件律相对于原律的密度是 $\mathbf 1_{A_L}/p$。总变差（对事件取概率差的绝对值的上确界）等于密度差的 $L^1(\mathbb P)$ 范数的一半，故
+$$
+\big\|\mathbb P(\,\cdot\mid A_L)-\mathbb P\big\|_{\mathrm{TV}}
+=\tfrac12\big[p(1/p-1)+(1-p)\big]=1-p.
+$$
+也可以直接用事件 $A_L^c$ 达到这个差，再由两侧符号相反得无更大的差。因为 $\rho>\rho_{\mathrm c}(\beta)$，对足够大的 $L$，$n_L-\mathbb E N_{\mathrm{ex}}\ge c V$，其中 $c>0$。切比雪夫不等式给 $1-p\le \operatorname{Var}(N_{\mathrm{ex}})/(c^2V^2)$。结合练习 5.4，这在 $d=3$ 是 $O(L^{-2})$，$d=4$ 是 $O(L^{-4}\log L)$，$d\ge5$ 是 $O(L^{-d})$。这个比较只涉及激发态，且参考的是不含基态的 $\mu=0$ 乘积分布；基态在正则中由粒子数约束决定，在完整巨正则中却有式 (5.4) 的非零尺度涨落。
+
+</div>

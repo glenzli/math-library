@@ -355,3 +355,134 @@ $$
 这因为拉回的两个一形式分别是 $b_{11}dx+b_{12}dy$ 与 $b_{21}dx+b_{22}dy$，外积系数为 $b_{11}b_{22}-b_{12}b_{21}$。在标准定向的单位方形上积分，得 $\deg(f_B^*E_m)=m\det B$。若 $\det B=0$，拉回的两个一形式线性相关，故第一陈形式为零，次数为零，结论不要求 $f_B$ 是覆叠映射。若行列式为负，线性映射反定向，定向面积形式的拉回带负号，次数相应变号。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 对平凡复三维丛，$P(E)=B\times\mathbb{CP}^2$；重言对偶线从第二因子拉回，所以 $\xi$ 也是该因子的正超平面类的拉回。由 $\mathbb{CP}^2$ 的上同调环，$\xi^3=0$。因此 (7.4) 变成
+$$
+0=\pi^*c_1(E)\xi^2+\pi^*c_2(E)\xi+\pi^*c_3(E).
+$$
+$1,\xi,\xi^2$ 是底空间系数上的自由基，每个系数必须单独为零，故三个陈类全为零。这个推论用的只是基的自由性；$H^2(B),H^4(B),H^6(B)$ 可以含很多非零类。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 在旗丛上把 $E$ 分裂成根为 $x_1,x_2,x_3$ 的三条线；按 (7.2)，张量后的根是 $x_i+\ell$，对偶的根是 $-x_i$。展开基本对称多项式得到
+$$
+\begin{aligned}
+c_1(E\otimes L)&=c_1(E)+3\ell,\\
+c_2(E\otimes L)&=c_2(E)+2\ell c_1(E)+3\ell^2,\\
+c_3(E\otimes L)&=c_3(E)+\ell c_2(E)+\ell^2c_1(E)+\ell^3 .
+\end{aligned}
+$$
+二次项中每个 $x_i\ell$ 出现两次，三次项中挑一个 $\ell$、两个 $\ell$ 或三个 $\ell$ 分别产生所列三种修正。对偶有 $c_i(E^*)=(-1)^i c_i(E)$，因为每个 $i$ 次基本对称单项都取 $i$ 个根。旗丛拉回单射，故这些等式在原底空间已成立。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** $a^2=b^2=0$，$ab$ 是两因子正定向的顶维生成元。总陈类为
+$$
+(1+2a+b)(1-a+3b)=1+(a+4b)+5ab.
+$$
+在 $P(E)$ 上省略 $\pi^*$ 写成
+$$
+\xi^2=-(a+4b)\xi-5ab .
+$$
+乘 $\xi$ 后再用一次关系，得
+$$
+\xi^3=\bigl((a+4b)^2-5ab\bigr)\xi+5ab(a+4b)=3ab\,\xi .
+$$
+这里 $(a+4b)^2=8ab$，最后的基底项含 $a^2b$ 或 $ab^2$，所以全为零。这个消元保留了 $\xi$ 基下的系数；不能把 $\xi$ 也看成底面类，并用底面无六次上同调来把 $\xi^3$ 删去。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** $k$ 个处处线性无关的截面给出一条平凡复秩 $k$ 子丛；选 Hermitian 内积取正交补，得 $E\cong\underline{\mathbb C}^{\,k}\oplus Q$，其中 $\operatorname{rank}_{\mathbb C}Q=r-k$。第一项总陈类为 $1$（同练习 7.1），由 (7.6) 得 $c(E)=c(Q)$，故高于 $r-k$ 的陈类为零。题给的 $E$ 明显有一条平凡直和项，所以至少有一个无零截面。又 $c_2(E)=-h^2\ne0$，若有两个处处独立截面，余下复秩只有一，按刚证明的结论应有 $c_2(E)=0$，矛盾。所以最多恰有一个。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 将两个丛同时拉到共同分裂空间，分别写根为 $x_i,y_j$。$\operatorname{Hom}(E,G)\cong E^*\otimes G$ 的各条线的根是 $y_j-x_i$，所以
+$$
+c_1(\operatorname{Hom}(E,G))=\sum_{i,j}(y_j-x_i)=r\,c_1(G)-s\,c_1(E).
+$$
+对于秩二 $E$，令 $w=x_1-x_2$。$\operatorname{End}(E)$ 的四根是 $0,0,w,-w$，故总陈类为 $1-w^2$。又
+$$
+-w^2=-(x_1+x_2)^2+4x_1x_2=4c_2(E)-c_1(E)^2.
+$$
+因此第一、第三、第四陈类全为零，第二陈类为上式所列。以上对称表达式均经单射拉回验证，所以不需要在原空间上逐条找到线丛。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 按行列式展开，有 $C_1=\alpha+\delta$、$C_2=\alpha\wedge\delta-\beta\wedge\bar\beta$。按迹公式，
+$$
+\operatorname{tr}(\Theta^2)=\alpha^2+\delta^2+
+                  \beta\wedge\bar\beta+\bar\beta\wedge\beta
+=\alpha^2+\delta^2+2\beta\wedge\bar\beta .
+$$
+另一方面 $(\operatorname{tr}\Theta)^2=\alpha^2+\delta^2+2\alpha\wedge\delta$。作差除以二，和行列式结果一致。取 $\beta=0$、$\alpha=dx_1\wedge dx_2+dx_3\wedge dx_4$、$\delta=-\alpha$，得 $C_1=0$，而 $C_2=-2\,dx_1\wedge dx_2\wedge dx_3\wedge dx_4$，不为零。它说明矩阵的迹不能代替两个独立方向上的曲率乘积。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 写 $p_{1,\tau}=\operatorname{tr}\Theta_\tau$、$p_{2,\tau}=\operatorname{tr}(\Theta_\tau^2)$。(8.3) 的逐时刻等式给 $\dot p_{1,\tau}=d\operatorname{tr}B$、$\dot p_{2,\tau}=2d\operatorname{tr}(B\wedge\Theta_\tau)$。由 (8.5)，
+$$
+\frac{d}{d\tau}C_2(\nabla_\tau)
+=p_{1,\tau}\wedge d\operatorname{tr}B-d\operatorname{tr}(B\wedge\Theta_\tau)
+=d\bigl(p_{1,\tau}\wedge\operatorname{tr}B-\operatorname{tr}(B\wedge\Theta_\tau)\bigr).
+$$
+末步用了 $p_{1,\tau}$ 闭，且其次数为偶。故把括号内的三形式对 $\tau\in[0,1]$ 积分，就是所求全局原函数：所有项都通过共轭不变的迹拼成。恰当形式只保证上同调类为零，原函数的外微分完全可能不在每点消失；下一题就是一个例子。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 因为联络形式对角，$\Gamma\wedge\Gamma=0$，所以 $\Theta$ 的对角项为 $-da_1/(2\pi)$ 与 $-da_2/(2\pi)$。相乘得
+$$
+C_2=\cos(2\pi x_1)\cos(2\pi x_3)\,
+ dx_1\wedge dx_2\wedge dx_3\wedge dx_4.
+$$
+它在例如 $x_1=x_3=0$ 处非零。定义周期性三形式
+$$
+T=\frac{\sin(2\pi x_1)}{2\pi}\cos(2\pi x_3)\,
+  dx_2\wedge dx_3\wedge dx_4 .
+$$
+微分时对 $x_3$ 求导的项又含 $dx_3$ 因而为零，对 $x_1$ 的项正给 $dT=C_2$。所以闭环面上的积分为零；也可直接在单位基本立方体上积分，两个余弦在各自整周期上的积分都是零。非零的局部曲率没有让平凡丛得到非零陈数。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 将三维环境复空间换成 $\mathbb C^4$，例题的图像坐标同样给 $T_{[\ell]}\mathbb{CP}^3=\operatorname{Hom}(\ell,\mathbb C^4/\ell)$，而 $\operatorname{Hom}(S,\underline{\mathbb C}^4)$ 是四份 $H$。短正合列的核依旧是平凡线，所以
+$$
+c(T\mathbb{CP}^3)=(1+h)^4=1+4h+6h^2+4h^3
+$$
+在 $h^4=0$ 的环中成立。定理 8.2 把 $C_1^3,C_1\wedge C_2,C_3$ 的上同调类依次给为 $64h^3,24h^3,4h^3$ 的实系数像。按复定向 $\langle h^3,[\mathbb{CP}^3]\rangle=1$，故三个积分为 $64,24,4$；换联络不会改变它们。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 对偶联络对恒等配对遵守乘积法则，所以 $\Gamma^\vee=-\Gamma^{\mathsf T}$。对两个矩阵一形式因子转置时，逐项交换两个一形式要多一个负号，即 $(\Gamma^{\mathsf T}\wedge\Gamma^{\mathsf T})=-(\Gamma\wedge\Gamma)^{\mathsf T}$。于是
+$$
+F^\vee=-d\Gamma^{\mathsf T}+\Gamma^{\mathsf T}\wedge\Gamma^{\mathsf T}
+      =-F^{\mathsf T}.
+$$
+规范化后同样 $\Theta^\vee=-\Theta^{\mathsf T}$。因 $\Theta$ 的各项是偶数次形式，
+$$
+\det(I+z\Theta^\vee)=\det(I-z\Theta)=\sum_j(-1)^j z^j C_j(E,\nabla).
+$$
+得到 $C_j(E^*,\nabla^\vee)=(-1)^j C_j(E,\nabla)$。直和联络的总式是 $P(z)P(-z)$，其中 $P(z)=\det(I+z\Theta)$。它在 $z$ 反号时不变，所以所有奇数序号恒为零，包括第一项；第二项是 $2C_2(E,\nabla)-C_1(E,\nabla)^2$。这些是特定直和联络下的形式级等式，而不只是上同调中的等式。
+
+</div>

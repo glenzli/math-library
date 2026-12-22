@@ -325,3 +325,106 @@ $$
 第一组的瞬时强度 $|Z|^2$ 恒为一，故均值为一、方差为零。第二组的 $|W|^2$ 等概率为零或二，故均值也是一，但方差为 $(0-1)^2/2+(2-1)^2/2=1$。每种增益组合的平均强度是同一个 $c^*Kc$；强度方差需要振幅的四阶信息。两组的两路都完全相干，这也不要求瞬时强度在不同样本中固定。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 把第一点的相位取为零。同相照明时，场在此像点为 $2+(1+i)=3+i$，强度为 $10$。在第二点额外加入相位 $\pi/2$，第二项乘 $i$，于是总场 $2+i(1+i)=1+i$，强度为 $2$。若两点二阶不相关，按式 (5.1) 不留交叉项，平均强度是 $|2|^2+|1+i|^2=6$。改变第二点的相位对这个最后的结果没有影响，因为零交叉相关乘任何相位仍为零。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 式 (5.3) 的积分中，指数改为 $e^{2\pi i\xi(x-x_0)}$，所以 $h_0(x)=h(x-x_0)$。孔径模平方不变，故单位积分点扩散函数为 $p_0(x)=p(x-x_0)$，取 Fourier 变换得 $T_0(\nu)=e^{-2\pi i x_0\nu}T(\nu)$。其模仍为 $|T|$。对于式 (5.5) 中留下的条纹，相位多了 $-2\pi x_0\nu$，也就是整条输出平移 $x_0$，并没有改变条纹对比度。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 记 $L_W(v)=(W-|v|)_+$。同一孔径条的两次出现产生一次 $L_W(\nu)$，两条合计 $2L_W(\nu)$。两条不同中心相差 $2a$，按两个顺序相关时分别得到 $L_W(\nu-2a)$ 与 $L_W(\nu+2a)$。因为原孔径两条不交，$C(0)=2W$，故
+$$
+T(\nu)=\frac{2L_W(\nu)+L_W(\nu-2a)+L_W(\nu+2a)}{2W}.
+$$
+正频率在 $(W,\,2a-W)$ 没有任何重叠，传递为零。再向上，外侧瓣在 $\nu=2a$ 达局部峰值 $1/2$，此处孔径由跨条配对而非同条重叠提供传递。$a>W$ 保证空档非空且这些峰不重叠。这个例子说明，支撑范围给一个总截止上界，并不保证截止前每个频率都能通过。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** $P(\xi+\nu)\overline{P(\xi)}$ 只有 $\xi,\xi+\nu\in[-B,B]$ 时非零，此时相位为 $\pi\alpha[(\xi+\nu)^2-\xi^2]=2\pi\alpha\nu(\xi+\nu/2)$。令 $u=\xi+\nu/2$，则重叠区以 $u=0$ 为中心，长度 $L=2B-|\nu|>0$，所以
+$$
+T(\nu)=\frac1{2B}\int_{-L/2}^{L/2}e^{2\pi i\alpha\nu u}\,du
+=\frac{L}{2B}\operatorname{sinc}(\alpha\nu L).
+$$
+分母是 $\int |P|^2=2B$。令 $\alpha=0$ 时回到三角传递；$\nu=0$ 时 $L=2B$、$\operatorname{sinc}(0)=1$，故仍然归一为 $1$。当 $|\nu|\ge2B$，重叠区没有正长度，传递为零。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 因通道间二阶不相关，合成的是两条强度而非两条振幅；归一化后点扩散函数为 $[p(x-d)+p(x+d)]/2$。由平移公式，传递函数为
+$$
+T_{\mathrm{mix}}(\nu)
+=\tfrac12\bigl(e^{-2\pi i d\nu}+e^{2\pi i d\nu}\bigr)T(\nu)
+=\cos(2\pi d\nu)T(\nu).
+$$
+例如取矩形孔径的点扩散函数，对应半宽 $B>0$，并令 $d=1/(4B)$。在 $\nu=B$ 处，两个单通道的模都为 $1/2$，但相位乘子为 $-i$ 与 $i$，合成传递为零。不相干叠加强度虽然没有光场的相消干涉，但两张强度图的明暗条纹若错开半周期，平均后仍可没有调制。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 由 $\mathbb E\overline Z_1 Z_2=0$ 和 $\mathbb E|Z_j|^2=1$，两路平均强度是 $A,B$，交叉相关为 $\sqrt{AB}\,c$。两路由独立正则复高斯量线性组合而来，故 $J$ 恒为零。于是 $\gamma_{12}=c$，由定理 6.1 两强度的协方差为 $AB|c|^2$，$g^{(2)}_{12}=1+|c|^2$。将 $c$ 改成 $ic$，复相干度乘 $i$（若 $c=0$ 同样为零），强度协方差与归一化强度相关都不变。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** $K_{12}=\mathbb E(\overline Z^2)=0$，两个 $J$ 的对角元也分别是 $\mathbb E Z^2$ 与 $\mathbb E\overline Z^2$，均为零；然而 $J_{12}=\mathbb E|Z|^2=1$。故式 (6.1) 给强度协方差 $1$，两强度均值都为 $1$，所以 $g^{(2)}_{12}=2$。直接看，两个瞬时强度都等于 $|Z|^2$，四阶矩 $\mathbb E|Z|^4=2$ 又给同一结果。若误把各路 $J_{jj}=0$ 当成整个向量正则，就会把非零的第二项丢掉。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 展开
+$$
+|E_j|^2=|a_j|^2+|U_j|^2+\overline{a_j}U_j+a_j\overline{U_j}.
+$$
+确定的项不进入协方差。二次项与一次项的交叉平均为零，因为中心化高斯向量与其相反数同分布，三次量取平均为零。二次项之间的协方差为 $|K^U_{jm}|^2$。一次项的乘积平均中，含 $\mathbb E(U_j U_m)$ 或其共轭的两项为零；另外两项互为共轭，其和为 $2\operatorname{Re}(a_j\overline{a_m}K^U_{jm})$。因此
+$$
+\operatorname{Cov}(|E_j|^2,|E_m|^2)
+=|K^U_{jm}|^2+2\operatorname{Re}(a_j\overline{a_m}K^U_{jm}).
+$$
+所给例里 $K^U_{12}=1$、$a_1\overline{a_2}=-1$，协方差就是 $1-2=-1$。定理 6.1 的中心化条件是关于振幅，而不只是最后减掉了强度均值。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 每个 $|Z_j|^2$ 均值和方差均为 $1$，两者独立。故 $\mathbb E Q=\lambda_1+\lambda_2$、$\operatorname{Var}Q=\lambda_1^2+\lambda_2^2$，从而
+$$
+n_{\mathrm{eff}}=\frac{(\lambda_1+\lambda_2)^2}{\lambda_1^2+\lambda_2^2}.
+$$
+固定总权重 $L>0$，用 $\lambda_1^2+\lambda_2^2=[L^2+(\lambda_1-\lambda_2)^2]/2$，相对方差的最小值是 $1/2$，只在两权重相等时达到。若一项趋零、总权重保持 $L$，相对方差趋 $1$、有效模数也趋 $1$。分子仍是总信号平方，真正下降的是被两项独立性分摊的方差。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 由两个模态不相关，
+$$
+g_1(\tau)=\cos(\omega t)\cos(\omega(t+\tau))
++\sin(\omega t)\sin(\omega(t+\tau))=\cos(\omega\tau).
+$$
+方差由 (6.4) 的等价双积分给出。把 $\cos^2(\omega(t-s))$ 拆为常数 $1/2$ 和一半的复指数实部，积分中 $\int_0^T\int_0^T e^{2i\omega(t-s)}\,dt\,ds=|\int_0^T e^{2i\omega t}dt|^2$。因此
+$$
+\frac{\operatorname{Var}Q_T}{I^2}
+=\frac12+\frac{1}{2T^2}\left|\int_0^T e^{2i\omega t}\,dt\right|^2
+=\frac12+\frac12\left(\frac{\sin(\omega T)}{\omega T}\right)^2.
+$$
+$T\to\infty$ 后只剩 $1/2$，而不是零。等价地，曝光变长时 $\sin^2,\cos^2$ 的时间平均各趋 $1/2$、交叉项趋零，故每次曝光趋于 $I(|Z_1|^2+|Z_2|^2)/2$；这仍然包含由两份固定随机振幅带来的噪动。
+
+</div>

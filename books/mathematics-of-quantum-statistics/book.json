@@ -29,6 +29,16 @@
       "title": "第三章　巨正则配分函数与单模式占据定律"
     },
     {
+      "id": "free-quantum-gases-density-of-states",
+      "file": "04_free_quantum_gases_density_of_states.md",
+      "title": "第四章　自由量子气体：把离散模式数成态密度"
+    },
+    {
+      "id": "bose-saturation-and-condensate-fluctuations",
+      "file": "05_bose_saturation_and_condensate_fluctuations.md",
+      "title": "第五章　玻色凝聚：激发态装满之后，粒子去哪了"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

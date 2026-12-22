@@ -14,6 +14,8 @@
 
 6. [光滑曲线上的零极阶与除子](06_orders_and_divisors_on_smooth_curves.md)
 7. [射影直线积上的双次数与交叉数](07_bidegrees_and_intersections_on_product_lines.md)
+8. [用局部方程拼出线丛与 Picard 群](08_cartier_divisors_and_picard_groups.md)
+9. [让点沿曲线移动：零循环与范数推前](09_zero_cycles_and_norm_pushforward.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第六章把光滑曲线的零极阶写成局部交叉数之差，第七章用消元计算射影直线积中的双次数配对。后续可读更一般的零循环、线性等价与高维相交。
+第六章把光滑曲线的零极阶写成局部交叉数之差，第七章用消元计算射影直线积中的双次数配对。第八章从局部方程拼出线丛并计算两个 Picard 群，第九章用正规化与函数域范数研究零循环和推前。后续可读高维循环及其相交。

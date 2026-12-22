@@ -320,3 +320,98 @@ $$
 此时 $T^\dagger T$ 的两个对角元均为 1，且 $z=i/2$。横、竖和 $45^\circ$ 的三个测试都通过，但正圆输入的输出强度是 $1/2$，所以这个 $T$ 并不幺正。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 入射的 $S$ 为 $(4,2,2,2)^{\mathsf T}$。本题 $\bar\tau=1/2,d=1/2,c=\sqrt3/2$，故（5.2）给
+$$
+(S'_0,S'_1,S'_2,S'_3)=(5/2,2,\sqrt3/2,\sqrt3/2).
+$$
+归一化后 $\boldsymbol s'=(4/5,\sqrt3/5,\sqrt3/5)$，从而 $p'=\sqrt{22}/5$。另一方面，$\det J=3-|1-\mathrm i|^2=1$，$\det J'=\tau_x\tau_y\det J=3/16$。于是 $4\det J'/(S'_0)^2=3/25=1-(p')^2$。若直接用（5.4），输入 $p^2=3/4$、$s_1=1/2$，代入 $(1-1/4)(1-3/4)/(1+1/4)^2$ 同样得 $3/25$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 因 $0<d<1$，对一切允许的非零输入都有 $1+d s_1>0$，且 $\sqrt{1-d^2}>0$。令（5.3）的三个输出坐标为零，依次得到 $s_1=-d$、$s_2=s_3=0$，因此归一化输入唯一。透射强度比为
+$$
+\bar\tau(1-d^2)=\frac{2\tau_x\tau_y}{\tau_x+\tau_y}.
+$$
+输入偏振度为 $d<1$，不是纯态。任意纯态也可从（5.4）看出在两轴都透光时仍得 $p'=1$，所以不能成为球心。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 计算
+$$
+T^\dagger T=\begin{pmatrix}5/8&3/8\\3/8&5/8\end{pmatrix}.
+$$
+它的特征向量 $2^{-1/2}(1,1)^{\mathsf T}$、$2^{-1/2}(1,-1)^{\mathsf T}$ 对应特征值 $1,1/4$。按（5.5），用这两个单位振幅的纯态分别取得最大、最小总强度透射率 $1$ 和 $1/4$；输入公共相位不影响结果。下界严格大于零，因此无论入射是纯态还是非纯态，只要有正强度，透射也有正强度。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 互换主轴后，第二片的 Jones 矩阵是 $\operatorname{diag}(\sqrt{\tau_y},\sqrt{\tau_x})$。与第一片相乘得到 $\sqrt{\tau_x\tau_y}I_2$，故输出相干矩阵为 $\tau_x\tau_y J$，强度比为 $\tau_x\tau_y$，归一化状态完全不变。若不换轴，Jones 乘积是 $\operatorname{diag}(\tau_x,\tau_y)$，强度透射率变成 $\tau_x^2,\tau_y^2$。整体参数是
+$$
+d_{\mathrm{tot}}=\frac{\tau_x^2-\tau_y^2}{\tau_x^2+\tau_y^2}
+=\frac{2d}{1+d^2}.
+$$
+因为 $0<d<1$，有 $2/(1+d^2)>1$，所以两片同轴时差别衰减更强。互换时恢复的是偏振态，不是把已损失的强度补回来。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** Stokes 坐标唯一确定 $J$，故对每个 $J\ge0$ 有 $T_1 J T_1^\dagger=T_2 J T_2^\dagger$。取 $C=T_2^{-1}T_1$，得 $CJC^\dagger=J$。令 $J=I_2$，可知 $C$ 幺正；用 $J=e_xe_x^\dagger$ 和 $J=e_ye_y^\dagger$，两个方向的投影必须保持，故 $C$ 为对角阵 $\operatorname{diag}(e^{\mathrm i a},e^{\mathrm i b})$。再用 $(e_x+e_y)/\sqrt2$ 的纯态，要求其方向不变，即 $e^{\mathrm i a}=e^{\mathrm i b}$。因此 $C=e^{\mathrm i a}I_2$，也就是 $T_1=e^{\mathrm i a}T_2$。反过来，公共相位在 $TJT^\dagger$ 中抵消，的确给同一个 Mueller 矩阵。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 计算
+$$
+g=\frac34e^{\mathrm i\pi/3}+\frac14e^{-\mathrm i\pi/3}
+=\frac12+\mathrm i\frac{\sqrt3}4 .
+$$
+由（6.4），$S'_2+\mathrm i S'_3=4g=2+\mathrm i\sqrt3$，且 $S'_0=4,S'_1=0$，故平均输出是 $(4,0,2,\sqrt3)^{\mathsf T}$，偏振度为 $\sqrt7/4$。两个分支都是幺正波片作用，单独测都给总强度 $4$；偏振度下降来自不同圆分量的加权抵消，不是丢光。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 均匀分布的半宽为 $\pi$，所以 $g=e^{\mathrm i\delta_c}\sin\pi/\pi=0$，与中心延迟无关。输出归一坐标为 $(3/5,0,0)$，偏振度为 $3/5$。对任意非零输入，输出总强度不变，且横向球坐标 $s_2,s_3$ 都变成零。故完全非偏振输出当且仅当入射 $s_1=0$；按定义 3.3，这等价于入射横、竖两检偏通道的强度相同。不管正圆方向的符号怎样命名，这一判据都不受影响。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 原矩阵为 $I_2/2$。恒等分支输出为 $I_2/2$，横向偏振片分支输出为 $e_xe_x^\dagger/2$。等权平均得
+$$
+J'=\tfrac12(I_2/2)+\tfrac12(e_xe_x^\dagger/2)
+=\operatorname{diag}(1/2,1/4).
+$$
+所以 $S'_0=3/4$、$\boldsymbol s'=(1/3,0,0)$、$p'=1/3$。式（6.2）给的强度权重为 $1/2$ 和 $1/4$；第一个方向向量为零，第二个为 $(1,0,0)$，故平均后首坐标是 $(1/4)/(3/4)=1/3$。直接平均两个分支的偏振度会给 $1/2$，漏掉强度差异；一般来说，偏振向量方向不同还会影响平均后的长度。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 将第一组缩放代入（6.6），得到
+$$
+(w_0,w_1,w_2,w_3)=(7/20,7/20,1/4,1/20).
+$$
+它们非负且和为 $1$，因此可实现。对第二组，$w_3=(1-4/5-4/5+0)/4=-3/20$，故不能由这四个分支混合。另一方面，第二组的归一输出平方范数为 $(16/25)(s_1^2+s_2^2)\le\|\boldsymbol s\|^2\le1$，所以不会出球。不能由这四类分支实现的判据，本身不需要以出球为原因。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 前半窗原样透过，输出是 $e_xe_x^\dagger$；后半窗因 $B_2e_y=e_x$，输出仍为 $e_xe_x^\dagger$。所以实际平均输出为同样的单位强度横向纯态，偏振度为 $1$。整体入射矩阵却为 $(e_xe_x^\dagger+e_ye_y^\dagger)/2=I_2/2$。若把它当成每个分支的输入，则两种幺正操作都不改变 $I_2/2$，错误地得到完全非偏振的输出。式（6.1）要求每个分支的条件入射相干矩阵相同，此处第一分支只遇到横向光，第二分支只遇到竖向光；必须分别变换这两个条件矩阵再相加。
+
+</div>

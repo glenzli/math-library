@@ -64,6 +64,16 @@
       "title": "第十章　项单子与它的代数"
     },
     {
+      "id": "jonsson-terms-and-congruence-distributivity",
+      "file": "11_jonsson_terms_and_congruence_distributivity.md",
+      "title": "第十一章　Jónsson 项怎样把同余分配律搬进等式"
+    },
+    {
+      "id": "near-unanimity-and-finite-product-interpolation",
+      "file": "12_near_unanimity_and_finite_product_interpolation.md",
+      "title": "第十二章　近一致项与有限积上的局部插值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

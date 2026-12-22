@@ -14,6 +14,8 @@
 
 6. [忘点纤维丛与平面的有序闭路](06_forgetful_bundles_and_plane_configuration.md)
 7. [球面构型、三点归一化与截面阻碍](07_sphere_configurations_and_mobius_normalization.md)
+8. [无序构型的覆盖与排列单值性](08_unordered_configurations_and_permutation_monodromy.md)
+9. [圆周构型的间隔坐标与收缩](09_circle_configurations_and_gap_coordinates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第六章把局部搬动与基本群正合列接起来；第七章比较球面与平面，说明忘点投影的全局性质为什么不同。下一步可以考察任意多个点忘记编号时的覆盖，以及其他曲面的构型空间。
+第六章把局部搬动与基本群正合列接起来；第七章比较球面与平面，说明忘点投影的全局性质为什么不同。第八章用覆盖追踪排列，第九章将圆周构型收缩到正多边形并与平面的绕行比较。后续可考察其他曲面的构型空间。

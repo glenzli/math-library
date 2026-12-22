@@ -49,6 +49,16 @@
       "title": "第七章　半空间深度、中心点与彩色 Helly"
     },
     {
+      "id": "polarity-and-finite-representations",
+      "file": "08_polarity_and_finite_representations.md",
+      "title": "第八章　极体与点表、约束表的互换"
+    },
+    {
+      "id": "dual-face-lattices-and-vertex-figures",
+      "file": "09_dual_face_lattices_and_vertex_figures.md",
+      "title": "第九章　对偶面格与顶点图形"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

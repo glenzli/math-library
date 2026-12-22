@@ -12,6 +12,8 @@
 4. [矩阵代数中的条件期望](04_matrix_conditional_expectation.md)
 5. [在算子子代数里取逆和开方](05_concrete_cstar_spectrum_and_order.md)
 6. [从一个态造出它的表示](06_positive_functionals_and_gns.md)
+7. [延拓一个态，用所有态重建表示](07_state_extensions_and_universal_gns_representation.md)
+8. [弱、强算子闭包与双交换子](08_operator_topologies_and_the_bicommutant.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第五章把有限维计算推广到具体含幺 $C^*$ 代数，第六章用正泛函构造表示，并以交换子刻画纯态。后续可接抽象 $C^*$ 代数的忠实表示、弱算子闭包与双交换子定理。
+第五章把有限维计算推广到具体含幺 $C^*$ 代数，第六章用正泛函构造表示，并以交换子刻画纯态。第七章延拓态、恢复范数并拼成通用 GNS 表示；第八章比较强弱算子拓扑，用双交换子描述含幺星子代数的闭包。后续可读抽象 $C^*$ 代数的具体表示与有界强闭包。

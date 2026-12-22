@@ -49,6 +49,16 @@
       "title": "第七章　损失函数能把随机波动放大多少"
     },
     {
+      "id": "excess-loss-bernstein-fast-rates",
+      "file": "08_excess_loss_bernstein_fast_rates.md",
+      "title": "第八章　比较两条预测规则，有时只需看它们分歧的记录"
+    },
+    {
+      "id": "local-rademacher-and-risk-boundary",
+      "file": "09_local_rademacher_and_risk_boundary.md",
+      "title": "第九章　只研究靠近最优值的那一圈规则"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

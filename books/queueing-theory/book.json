@@ -49,6 +49,16 @@
       "title": "第七章　平均服务时间相同，为什么有的队要等更久"
     },
     {
+      "id": "continuous-workload-and-pasta",
+      "file": "08_continuous_workload_and_pasta.md",
+      "title": "第八章　服务台在任意时刻还欠多少工时"
+    },
+    {
+      "id": "nonpreemptive-priority-waiting",
+      "file": "09_nonpreemptive_priority_waiting.md",
+      "title": "第九章　让一类工单先做，另外一类会等多久"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

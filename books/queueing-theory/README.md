@@ -13,6 +13,8 @@
 5. [无等待排队与阻塞率](05_blocking_loss_queue.md)
 6. [把等待时间写成过去净工作量的最大值](06_lindley_recursion_and_stationary_wait.md)
 7. [平均服务时间相同，为什么有的队要等更久](07_mg1_waiting_laplace_transform.md)
+8. [服务台在任意时刻还欠多少工时](08_continuous_workload_and_pasta.md)
+9. [让一类工单先做，另外一类会等多久](09_nonpreemptive_priority_waiting.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,8 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
-
-1. 连续时间工作量与到达时刻观测的关系
-2. 服务纪律、优先级与类间等待
-3. 多站网络与排队的重交通近似
+第八章构造连续时间工作量，并给出 Poisson 到达观察与时间观察的关系。第九章讨论非抢占双类优先：区分到达前残余、既有等待与后来的高级工作。接下来可研究其他服务纪律、多站网络与重交通近似。

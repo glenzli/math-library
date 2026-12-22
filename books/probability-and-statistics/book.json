@@ -84,6 +84,16 @@
       "title": "第十四章　点假设的似然比、得分与 Wald 检验"
     },
     {
+      "id": "multinomial-goodness-of-fit",
+      "file": "15_multinomial_goodness_of_fit.md",
+      "title": "第十五章　多类频数偏了多少才不寻常"
+    },
+    {
+      "id": "contingency-table-independence",
+      "file": "16_contingency_table_independence.md",
+      "title": "第十六章　列联表中，分清边际比例与相互关联"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

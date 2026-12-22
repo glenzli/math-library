@@ -49,6 +49,16 @@
       "title": "第七章　射影直线积上的双次数与交叉数"
     },
     {
+      "id": "cartier-divisors-and-picard-groups",
+      "file": "08_cartier_divisors_and_picard_groups.md",
+      "title": "第八章　用局部方程拼出线丛与 Picard 群"
+    },
+    {
+      "id": "zero-cycles-and-norm-pushforward",
+      "file": "09_zero_cycles_and_norm_pushforward.md",
+      "title": "第九章　让点沿曲线移动：零循环与范数推前"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

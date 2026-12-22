@@ -13,11 +13,14 @@
 5. [复线丛、张量积与第一陈数](05_complex_line_bundles_and_degree.md)
 6. [联络怎样从曲率读出第一陈数](06_connections_and_first_chern_form.md)
 
+7. [射影丛、分裂原理与高阶陈类](07_projective_bundles_and_splitting_principle.md)
+8. [Chern–Weil 形式与高阶陈类的曲率计算](08_chern_weil_and_higher_chern_forms.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-第一至第四章用绕数和零点理解实平面丛的欧拉类。第五章用它分类闭定向曲面上的光滑复线丛，算出重言线丛的次数。第六章再用酉联络的曲率核对同一个整数，并说明换联络、张量积及拉回怎样作用于计算。之后可进入高秩复向量丛与更高陈类。
+第一至第四章用绕数和零点理解实平面丛的欧拉类。第五章用它分类闭定向曲面上的光滑复线丛，算出重言线丛的次数。第六章再用酉联络的曲率核对同一个整数，并说明换联络、张量积及拉回怎样作用于计算。第七章通过射影丛与分裂原理定义高阶整数陈类，第八章再用 Chern–Weil 形式给出它们的实系数曲率表示。后续可研究实向量丛的 Pontryagin 类与陈特征。
 
 - Raoul Bott、Loring W. Tu，[Characteristic Classes](https://link.springer.com/chapter/10.1007/978-1-4757-3951-0_5)，见 *Differential Forms in Algebraic Topology*（1982，第 266–305 页）。可对照复线丛的陈类与欧拉类的关系。
 - Danny Calegari，[Introduction to Differential Geometry，第 4 章](https://math.uchicago.edu/~dannyc/courses/riem_geo_2019/differential_geometry.pdf#page=31)（2022 年讲义，第 31–38 页）。可并读联络、曲率与陈形式的规范化；本书第六章用曲面上的 Stokes 公式和零点绕数证明积分公式。

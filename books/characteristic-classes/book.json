@@ -44,6 +44,16 @@
       "title": "第六章　联络怎样从曲率读出第一陈数"
     },
     {
+      "id": "projective-bundles-and-splitting-principle",
+      "file": "07_projective_bundles_and_splitting_principle.md",
+      "title": "第七章　射影丛、分裂原理与高阶陈类"
+    },
+    {
+      "id": "chern-weil-and-higher-chern-forms",
+      "file": "08_chern_weil_and_higher_chern_forms.md",
+      "title": "第八章　Chern–Weil 形式与高阶陈类的曲率计算"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

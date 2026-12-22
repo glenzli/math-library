@@ -10,6 +10,8 @@
 2. [从局部计数到核密度估计](02_kernel_density_bias_variance.md)
 3. [从窗口中的读数估计一条回归曲线](03_kernel_regression.md)
 4. [用局部直线修正边界偏差](04_local_linear_regression.md)
+5. [观测位置随机时，局部曲线为什么会偏](05_random_design_bias_and_pointwise_inference.md)
+6. [选带宽时，别让一个点给自己打分](06_leave_one_out_bandwidth_selection.md)
 
 [习题解答](SOLUTIONS.md)
 

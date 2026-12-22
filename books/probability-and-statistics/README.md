@@ -20,6 +20,8 @@
 12. [似然、费舍尔信息与估计下界](12_likelihood_fisher_information_and_estimation.md)
 13. [从极大似然到大样本置信区间](13_maximum_likelihood_and_asymptotic_confidence.md)
 14. [点假设的似然比、得分与 Wald 检验](14_likelihood_ratio_score_and_wald_tests.md)
+15. [多类频数偏了多少才不寻常](15_multinomial_goodness_of_fit.md)
+16. [列联表中，分清边际比例与相互关联](16_contingency_table_independence.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -27,6 +29,8 @@
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
+
+第十五章用多项频数的投影解释拟合优度检验的自由度，并区分近似与精确尾概率；第十六章扣除估计边际造成的变化，再讨论小型表格的条件精确检验。
 
 概率的测度化将与数学分析续册并读。
 

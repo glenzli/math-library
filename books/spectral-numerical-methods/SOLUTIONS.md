@@ -190,3 +190,139 @@ $$
 这个等式中的级数对固定 $n$ 绝对收敛，因为 $\rho_n(k)^2\le n^2$。函数值的一致收敛并没有解决端点微分问题。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 端点仿射函数为 $\ell(x)=1/2+3x/2$。当 $N=2$ 时唯一内点是 $0$，故 $-p_2''=2$，即 $p_2=\ell+1-x^2$。真实解为
+$$
+u(x)=\ell(x)+1-x^2+\frac{x(1-x^2)}6 :
+$$
+末项在两端为零，且其负二阶导数为 $x$。因此误差绝对值最大为 $1/(9\sqrt3)$，在 $x=\pm1/\sqrt3$ 取得（$x-x^3$ 的导数为 $1-3x^2$，端点误差为零）。当 $N=3$ 时，$f\in\mathcal P_{N-2}$，命题 4.1 保证重现；也可直接看到两个内点样值定出的那条直线就是 $f$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 因 $\sin\theta_j\ne0$ 且 $\sin(N\theta_j)=0$，$U_{N-1}(x_j)=0$。此外，
+$$
+\sin((N+1)\theta_j)=(-1)^j\sin\theta_j,\qquad
+\sin((N-1)\theta_j)=-(-1)^j\sin\theta_j .
+$$
+所以 $U_N(x_j)=-U_{N-2}(x_j)$，而 $-U_{N-2}$ 已符合插值次数限制。若零端点且 $f=U_{N-1}$，配点替换的源项恒为零，得到 $p_N=0$；真实解若也为零，就从 $-u''=0$ 推得 $U_{N-1}\equiv0$，与其非零首项矛盾。这是某个随 $N$ 变化的模式被漏掉，并不与针对固定连续源项的逼近误差界矛盾。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 写 $I_N^{\mathrm{int}}g=\sum_{k=0}^{N-2}b_k U_k$。在第 $j$ 个内点乘 $\sin\theta_j$，有 $g_j\sin\theta_j=\sum_k b_k\sin((k+1)\theta_j)$。再乘 $\sin((m+1)\theta_j)$ 并对 $j$ 求和，由定理 4.3 证明中的离散正交性得
+$$
+b_m=\frac2N\sum_{j=1}^{N-1}g_j\sin\theta_j\sin((m+1)\theta_j),
+\qquad 0\le m\le N-2 .
+$$
+若样值为指定的第 $r$ 正弦模式除以 $\sin\theta_j$，和中留下两个正弦的内积，结果恰为 $b_{r-1}=1$、其余系数零。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 由命题 4.1，配点误差为内点数据误差的零端点响应，加上 $\Delta\ell(x)=\eta_-(1-x)/2+\eta_+(1+x)/2$。前者与它的一阶导数分别由定理 4.4 给出上界 $\pi\delta/(2\sqrt2)$ 与 $\pi\delta/\sqrt2$。后者的最大绝对值等于 $\max\{|\eta_-|,|\eta_+|\}$（它在两个值之间线性变化），导数是 $(\eta_+-\eta_-)/2$。相加得到
+$$
+\|\Delta p_N\|_\infty\le\frac{\pi\delta}{2\sqrt2}+\max\{|\eta_-|,|\eta_+|\},
+\qquad
+\|(\Delta p_N)'\|_\infty\le\frac{\pi\delta}{\sqrt2}+\frac{|\eta_+-\eta_-|}{2}.
+$$
+若两个端点误差相同，仿射误差只是整体平移，因此不贡献一阶导数误差。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 给定的 $r$ 满足 $0<r<1$，且 $a=(r+r^{-1})/2$、$\sqrt{a^2-1}=(r^{-1}-r)/2$。令 $x=\cos\theta$。两条收敛的几何级数给
+$$
+1+2\sum_{k\ge1}r^k\cos(k\theta)
+=\frac{1-r^2}{1-2r\cos\theta+r^2}.
+$$
+又因 $a-x=(1-2rx+r^2)/(2r)$，所以
+$$
+f(x)=\frac1{\sqrt{a^2-1}}\left(1+2\sum_{k\ge1}r^kT_k(x)\right).
+$$
+次数 $N-2$ 的截断使一致误差不超过 $2r^{N-1}/[\sqrt{a^2-1}(1-r)]$，因为 $|T_k|\le1$。代入 (4.6) 得
+$$
+\|u'-p_N'\|_\infty\le
+\frac{2\sqrt2\,\pi}{\sqrt{a^2-1}(1-r)}\,r^{N-1}.
+$$
+可见几何因子是 $r=a-\sqrt{a^2-1}$；若极点 $a$ 向右端点 $1$ 靠近，$r$ 向 $1$ 靠近，不能在这样的源项族上得到同一个严格小于 $1$ 的因子。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 从 $P_1=x$、$P_2=(3x^2-1)/2$、$P_3=(5x^3-3x)/2$ 积分得到
+$$
+\phi_1=\frac{x^2-1}{2},\qquad
+\phi_2=\frac{x^3-x}{2},\qquad
+\phi_3=\frac{5x^4-6x^2+1}{8}.
+$$
+这三个表达式在 $x=\pm1$ 都为零，一阶导数分别为对应的 $P_k$。由 (5.7) 刚度矩阵是 $\operatorname{diag}(2/3,2/5,2/7)$；改用 $\psi_k=\sqrt{(2k+1)/2}\phi_k$，每行、每列同尺度重标后矩阵为 $3\times3$ 单位矩阵。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 由 $-u''=P_m$，有 $u'=-\phi_m+C$。对 $m\ge2$，式 (5.6) 中 $P_{m+1},P_{m-1}$ 都与常数正交，所以 $\int\phi_m=0$；而真解两端相等给 $\int u'=0$，即 $C=0$。于是
+$$
+u'=\frac{P_{m-1}-P_{m+1}}{2m+1}.
+$$
+系数只在 $k=m-1,m+1$ 非零，分别为 $1/(2m+1),-1/(2m+1)$。由常系数时的积分截断性质，$u_N'$ 保留次数小于 $N$ 的项，故能量误差平方为
+$$
+\frac1{(2m+1)^2}
+\left(\frac{2\mathbf 1_{\{m-1\ge N\}}}{2m-1}
++\frac{2\mathbf 1_{\{m+1\ge N\}}}{2m+3}\right).
+$$
+当 $N\ge m+2$ 时两项都消失，这也正符合真实解的最高次数。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 导数项在对角线上等于 $2/(2k+1)$，非对角为零。反作用项为 $\lambda\int\phi_k\phi_m$。当 $m=k$，正交性消去 $P_{k+1}P_{k-1}$ 的交叉项；当 $m=k+2$，两个表达式里只有 $P_{k+1}$ 重合，且符号相反。所以
+$$
+\begin{aligned}
+S_{kk}
+&=\frac2{2k+1}
++\frac{\lambda}{(2k+1)^2}
+ \left(\frac2{2k-1}+\frac2{2k+3}\right),\\
+S_{k,k+2}
+&=-\frac{2\lambda}{(2k+1)(2k+3)(2k+5)} ,
+\end{aligned}
+$$
+第二行只在 $k+2\le N-1$ 时出现。更一般地，两组次数 $\{k-1,k+1\}$ 与 $\{m-1,m+1\}$ 若不相交，反作用项即为零；不同奇偶的下标必对应不同奇偶的次数组，故按奇、偶重排后得到两个独立的块。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 积分方程得 $a(x)u'(x)=-x+C$。因 $a$ 为偶函数，$\int_{-1}^1 x/a(x)\,dx=0$；零端点又给 $\int u'=0$，故 $C=0$。由右端点起积分，
+$$
+u(x)=\frac{\log(1+\alpha)-\log(1+\alpha x^2)}{2\alpha}.
+$$
+该函数也在 $-1$ 取零。$V_2$ 由 $\phi_1=(x^2-1)/2$ 张成。设 $u_2=y_1\phi_1$，将 $\phi_1$ 作测试函数得
+$$
+y_1\left(\frac23+\frac{2\alpha}{5}\right)
+=\int_{-1}^1\phi_1(x)\,dx=-\frac23,\qquad
+u_2(x)=\frac{1-x^2}{2(1+3\alpha/5)} .
+$$
+一个导数是 $-x/(1+\alpha x^2)$，另一个是 $-x/(1+3\alpha/5)$；若它们在整个区间一致，就会要求 $x^2=3/5$ 对所有非零 $x$ 成立。故 $\alpha>0$ 时两解不同。$\alpha\downarrow0$ 时两者则都趋于常材料解 $(1-x^2)/2$。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 因权重与节点上的 $a$ 值为正，求积能量为零恰当且仅当 $v_N'$ 在每个节点都为零。若 $M<N-1$，从维数 $N-1$ 的 $V_N$ 到 $\mathbb R^M$ 的导数取值映射必有非零核。若 $M\ge N$，次数至多 $N-1$ 的 $v_N'$ 有至少 $N$ 个不同零点便只能恒为零；再用端点值得 $v_N=0$，所以矩阵正定。
+当 $M=N-1$ 时，任何非零而在所有节点为零的候选导数应为 $q(x)=\prod_{j=1}^{N-1}(x-t_j)$ 的非零倍数。这个导数来自 $V_N$ 当且仅当 $\int_{-1}^1q(x)\,dx=0$，因为从 $-1$ 积分后还须在 $1$ 取零。因此矩阵正定当且仅当该积分**非零**。例如 $N=2$ 时，单节点 $t_1=1/2$ 给积分 $-1$，矩阵正定；单节点 $t_1=0$ 则积分为零，非零的 $\phi_1$ 被误判为零能量，矩阵奇异。
+
+</div>

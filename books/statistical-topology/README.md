@@ -14,10 +14,13 @@
 5. [Rips 滤过的交错与距离扰动](05_rips_interleaving_and_metric_stability.md)
 6. [从交错到瓶颈：有限持久模的等距定理](06_finite_persistence_isometry_and_induced_matching.md)
 
+7. [Čech 滤过与最小包围球的 Jung 界](07_cech_filtration_and_jung_bound.md)
+8. [闭凸神经、alpha 滤过与偏移的持久性](08_closed_convex_nerve_and_alpha_filtration.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第五、六章从点云对应推出 Rips 交错，再用满射与单射的配对证明有限条形码的瓶颈稳定性。后续可以比较 Čech 滤过与 Rips 滤过，再说明多参数情况下哪些区间配对方法不再适用。
+第五、六章从点云对应推出 Rips 交错，再用满射与单射的配对证明有限条形码的瓶颈稳定性。第七章用最小包围球比较 Čech 与 Rips 滤过；第八章证明闭凸神经对包含的自然性，比较 alpha 滤过与偏移，并给出 Hausdorff 扰动界。后续可说明多参数情况下哪些区间配对方法不再适用。

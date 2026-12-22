@@ -49,6 +49,16 @@
       "title": "第七章　切开大盒子，压力会改变多少？"
     },
     {
+      "id": "infinite-gibbs-specification-and-chain",
+      "file": "08_infinite_gibbs_specification_and_chain.md",
+      "title": "第八章　盒子变得无限大以后，怎样谈一处的条件概率"
+    },
+    {
+      "id": "high-temperature-boundary-decay",
+      "file": "09_high_temperature_boundary_decay.md",
+      "title": "第九章　高温下，边界的改变能传到多远"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

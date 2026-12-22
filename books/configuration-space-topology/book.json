@@ -49,6 +49,16 @@
       "title": "第七章　球面构型、三点归一化与截面阻碍"
     },
     {
+      "id": "unordered-configurations-and-permutation-monodromy",
+      "file": "08_unordered_configurations_and_permutation_monodromy.md",
+      "title": "第八章　无序构型的覆盖与排列单值性"
+    },
+    {
+      "id": "circle-configurations-and-gap-coordinates",
+      "file": "09_circle_configurations_and_gap_coordinates.md",
+      "title": "第九章　圆周构型的间隔坐标与收缩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

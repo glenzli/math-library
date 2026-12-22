@@ -14,6 +14,8 @@
 6. [图热方程的最大值原理](06_graph_heat_maximum_principle.md)
 7. [矩阵树定理与有效电阻的森林公式](07_matrix_tree_and_resistance_forest_ratios.md)
 8. [带根森林与拉普拉斯预解核](08_rooted_forests_and_laplacian_resolvent.md)
+9. [随机生成树的边如何相互牵制](09_weighted_spanning_tree_edge_correlations.md)
+10. [从一刀分图到扩散谱隙](10_normalized_spectral_gap_and_cheeger_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第七、八章把加权生成树、有效电阻和图热核连成一条线。后续可继续研究随机生成树的边相关与图的谱估计。
+第七、八章把加权生成树、有效电阻和图热核连成一条线。第九章由交叉电压判定生成树的边相关；第十章证明归一化扩散的谱隙与最窄割之间的上下界。

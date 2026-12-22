@@ -10,6 +10,8 @@
 2. [带下界的环流何时可行](02_lower_bound_circulation.md)
 3. [运量已经合格，费用还能不能下降](03_min_cost_flows_and_residual_optimality.md)
 4. [逐次最短路与最便宜的指派](04_successive_shortest_paths_and_assignment.md)
+5. [最短增广与分层阻塞流](05_shortest_augmentations_and_blocking_flows.md)
+6. [全幺模与流多面体的整数顶点](06_total_unimodularity_and_flow_vertices.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -17,4 +19,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第三、四章从费用最优性切入，先用负圈和顶点势检验，再用最短路增广构造解。后续可继续比较容量缩放、最小费用环流算法和网络单纯形的步骤复杂度。
+第三、四章从费用最优性切入，先用负圈和顶点势检验，再用最短路增广构造解。第五章回到不计费用的最大流，比较广搜增广与分层算法；第六章由自由弧森林和全幺模解释整数性。后续可继续比较容量缩放、最小费用环流算法和网络单纯形的步骤复杂度。

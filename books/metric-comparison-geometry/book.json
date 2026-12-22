@@ -49,6 +49,16 @@
       "title": "第七章　测地薄三角形与双曲性的换算"
     },
     {
+      "id": "gromov-sequence-boundary-and-visual-metrics",
+      "file": "08_gromov_sequence_boundary_and_visual_metrics.md",
+      "title": "第八章　Gromov 序列边界与视觉度量"
+    },
+    {
+      "id": "geodesic-rays-and-boundary-compactness",
+      "file": "09_geodesic_rays_and_boundary_compactness.md",
+      "title": "第九章　测地射线、同向判定与边界紧性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

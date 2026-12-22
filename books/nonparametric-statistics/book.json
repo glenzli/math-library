@@ -34,6 +34,16 @@
       "title": "第四章　用局部直线修正边界偏差"
     },
     {
+      "id": "random-design-bias-and-pointwise-inference",
+      "file": "05_random_design_bias_and_pointwise_inference.md",
+      "title": "第五章　观测位置随机时，局部曲线为什么会偏"
+    },
+    {
+      "id": "leave-one-out-bandwidth-selection",
+      "file": "06_leave_one_out_bandwidth_selection.md",
+      "title": "第六章　选带宽时，别让一个点给自己打分"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

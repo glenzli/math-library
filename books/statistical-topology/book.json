@@ -44,6 +44,16 @@
       "title": "第六章　从交错到瓶颈：有限持久模的等距定理"
     },
     {
+      "id": "cech-filtration-and-jung-bound",
+      "file": "07_cech_filtration_and_jung_bound.md",
+      "title": "第七章　Čech 滤过与最小包围球的 Jung 界"
+    },
+    {
+      "id": "closed-convex-nerve-and-alpha-filtration",
+      "file": "08_closed_convex_nerve_and_alpha_filtration.md",
+      "title": "第八章　闭凸神经、alpha 滤过与偏移的持久性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
