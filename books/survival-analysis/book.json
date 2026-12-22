@@ -34,6 +34,16 @@
       "title": "第四章　改变一个风险率会怎样改变另一种结果的发生率"
     },
     {
+      "id": "logrank-test",
+      "file": "05_logrank_test.md",
+      "title": "第五章　两组的故障次数怎样公平比较"
+    },
+    {
+      "id": "cox-partial-likelihood",
+      "file": "06_cox_partial_likelihood.md",
+      "title": "第六章　不指定基准风险怎样估计风险比"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

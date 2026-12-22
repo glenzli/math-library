@@ -44,6 +44,16 @@
       "title": "第六章　污染样本下的 Huber 位置"
     },
     {
+      "id": "median-absolute-deviation",
+      "file": "07_median_absolute_deviation.md",
+      "title": "第七章　稳健地量一组数据有多散"
+    },
+    {
+      "id": "theil-sen-regression",
+      "file": "08_theil_sen_regression.md",
+      "title": "第八章　用两点斜率估计一条稳健的直线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

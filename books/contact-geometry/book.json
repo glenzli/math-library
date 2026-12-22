@@ -34,6 +34,16 @@
       "title": "第四章　接触 Hamilton 场与辛化"
     },
     {
+      "id": "legendrian-neighborhoods-and-one-jets",
+      "file": "05_legendrian_neighborhoods_and_one_jets.md",
+      "title": "第五章　Legendrian 邻域与一阶喷流"
+    },
+    {
+      "id": "contact-type-hypersurfaces-and-periodic-reeb-orbits",
+      "file": "06_contact_type_hypersurfaces_and_periodic_reeb_orbits.md",
+      "title": "第六章　接触型超曲面与周期 Reeb 轨道"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

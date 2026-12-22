@@ -182,3 +182,124 @@ $$
 同步取前缀的封闭性保证这是树代码；每个输出坐标只依赖 $x$ 的有限前缀，故映入 $X$ 连续，也作为映入子空间 $\mathrm{Tr}$ 的映射连续。它编码的树有一条分支 $y$，当且仅当 $(x,y)\in[S]=C$，所以 $A=\varphi^{-1}(\mathrm{IF})$。若 $\mathrm{IF}$ 是 $\mathrm{Tr}$ 中的相对 Borel 集，连续原像会使每个解析 $A$ 都是 Borel 集，与定理 3.7 矛盾。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 取每对的 $F_\sigma$ 分离集 $H_{ij}$。它们都属于 $\Sigma^0_2(X)$。于是对固定 $i$，$\bigcap_j H_{ij}$ 的补集是可数个 $\Pi^0_2(X)$ 集的并，属于 $\Sigma^0_3(X)$；故该交属于 $\Pi^0_3(X)$。引理 4.2 构造的 $\bigcup_i\bigcap_j H_{ij}$ 因此属于 $\Sigma^0_4(X)$。
+
+若 $J$ 有限，设 $H_{ij}=\bigcup_{k\in\mathbb N} F_{ijk}$，其中每个 $F_{ijk}$ 闭。分配交与并得
+$$
+\bigcap_{j\in J} H_{ij}
+=\bigcup_{(k_j)_{j\in J}\in\mathbb N^J}\ \bigcap_{j\in J} F_{ij k_j}.
+$$
+有限个可数集的积至多可数，右边为可数个闭集的并，故每个这样的交是 $F_\sigma$ 集；再对有限的 $I$ 取并仍是 $F_\sigma$ 集（这一方向其实允许 $I$ 可数）。若 $J$ 为空，交为 $X$，是闭集；若 $I$ 为空，分离集是 $\varnothing$。这只是给出了分离集的层级上界，不排除还存在更低层的分离集。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 对 $a\in\{0,1\}$ 令
+$$
+A_a=\bigcup_{m\in\mathbb N}\bigcap_{i\ge m}\{x:x(i)=a\}.
+$$
+固定坐标的条件闭，所以每个 $A_a$ 是 $F_\sigma$ 集。若同一序列在某个起点后全为零，在另一个起点后全为一，取大于等于两个起点的坐标即矛盾，故 $A_0\cap A_1=\varnothing$。任意柱集中的前缀之后都可全填 $a$，所以每个 $A_a$ 都稠密。
+
+包含 $A_0$ 的开集非空，必遇到 $A_1$，不能分离；包含 $A_0$ 的闭集为 $X$，也不能分离。$F_\sigma$ 分离集可取 $H=A_0$。另取 $G=X\setminus A_1$，它是 $G_\delta$ 集且包含 $A_0$。序列 $x(i)=2$（对所有 $i$）既不最终全零，也不最终全一，所以 $x\in G\setminus H$；这说明 $G$ 严格大于 $A_0$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 若所有 $A_n$ 都 Borel，$E$ 是可数并，故 Borel。反过来，设 $E$ Borel，固定 $n$。由不交性，
+$$
+X\setminus A_n=(X\setminus E)\cup\bigcup_{m\ne n}A_m.
+$$
+右边每项解析：$X\setminus E$ 为 Borel 集，其余按假设。因此 $X\setminus A_n$ 解析。定理 4.4 可用于 $A_n$，故 $A_n$ Borel。
+
+反例取定理 3.7 的解析而非 Borel 集 $P$。令 $A_0=\{x:x(0)=0,\ \operatorname{tail}(x)\in P\}$，$A_1=[\langle 1\rangle]$，其他 $A_n=\varnothing$。$A_0$ 是解析集：$\operatorname{tail}$ 连续，再与一个开闭柱集相交。它不是 Borel 集，否则连续的添首项映射 $u\mapsto\langle 0\rangle^\frown u$ 将给出 Borel 原像 $P$。这些 $A_n$ 两两不交，并集解析，却至少有 $A_0$ 这一块不是 Borel 集。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 对固定 $s$，$f^{-1}(X\setminus[s])=X\setminus f^{-1}([s])$。定理 4.4 因而说明 $f^{-1}([s])$ 是 Borel 集。任意开集是至多可数个柱集的并，原像保持并，故每个开集的原像都 Borel。这就是 Borel 可测性。
+
+即使只给定所有柱集的原像解析，也有
+$$
+X\setminus[s]=\bigcup_{\substack{|t|=|s|\\t\ne s}}[t].
+$$
+因为每个序列恰有一个长度为 $|s|$ 的前缀。这列 $t$ 至多可数，所以补集的原像是解析集的可数并，仍解析。当 $s$ 为空串时，右边为空并，原像为空集。由前半部分再得 $f$ 为 Borel 可测。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 取定理 3.7 的解析但非 Borel 集 $P$，令 $Q=X\setminus P$。$Q$ 是余解析集，且与 $P$ 不交。如果 $H$ 包含 $P$ 且与 $Q$ 不交，则 $H\subseteq X\setminus Q=P$，故 $H=P$，不可能 Borel。可见不能只要求一方解析、另一方余解析。
+
+再把 $P$ 分解为 $(\{x\})_{x\in P}$，把 $Q$ 分解为 $(\{y\})_{y\in Q}$。每一对 $x\in P,\ y\in Q$ 都可由闭集 $\{x\}$ 分离，因为 $x\ne y$ 且单点集闭；但总体仍是上述不可分离的 $P,Q$。这说明任意指标集版本的引理 4.2 不成立。这里两族确实都不可数，否则某一方为可数个单点闭集的并，成为 Borel 集，其补集也会是 Borel 集。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 一个输出 $y$ 必须每个坐标都是偶数，而且有无穷多个坐标等于 $2$。反过来，若这两点成立，则 $x(i)=y(i)/2$ 定义了 $D$ 中的输入，并且 $f(x)=y$。所以
+$$
+f(D)=
+\left(\bigcap_i\{y:y(i)\in 2\mathbb N\}\right)
+\cap
+\left(\bigcap_m\bigcup_{i\ge m}\{y:y(i)=2\}\right).
+$$
+第一组括号中的每个因子是固定坐标取偶数的开集，第二组括号中的每个因子是开集的并，故整体是 $G_\delta$ 集。上述逐项除以二的逆连续，因为输出前缀只需读输入的同样长的前缀。
+
+在全空间令 $g(y)(i)=\lfloor y(i)/2\rfloor$。若 $y(i)=3$ 对所有 $i$ 成立，则 $g(y)$ 全为 $1$，属于 $D$，但 $y$ 不在 $f(D)$ 中。只有同时要求 $g(y)\in D$ 且 $f(g(y))=y$，才保证它真是一个原像；在本例，等式恰好检查每项为偶数。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 对每个开集 $O\subseteq X$，
+$$
+h^{-1}(O)=\pi_1\bigl(R\cap(X\times O)\bigr),\qquad
+X\setminus h^{-1}(O)=\pi_1\bigl(R\cap(X\times(X\setminus O))\bigr).
+$$
+第一个等式来自 $h(x)$ 的定义。第二个等式用到了截面在每一点都存在并且唯一：如果唯一值不在 $O$，它必在补集；反过来能在补集找到值，就不可能又在 $O$ 找到值。两个交集都解析，因为 $R$ 解析、两个乘积是 Borel 集，故解析。由投影封闭性，两边给出的原像及其补集都解析；定理 4.4 说明 $h^{-1}(O)$ Borel。于是 $h$ 为 Borel 映射。
+
+反例令 $P$ 为定理 3.7 的解析非 Borel 集，并取 $R=P\times\{\mathbf 0\}$。$R$ 解析，因为是第一坐标的连续解析原像与闭集 $X\times\{\mathbf 0\}$ 的交。它的截面不是空集就是单点，投影域却是 $P$，不是 Borel 集。这不与推论 5.4 矛盾，因为后者要求 $R$ 本身 Borel。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** $T^2$ 是恒等映射，所以 $T$ 为双射且 $T^{-1}=T$（作为逆映射）。给定开集 $O$，它的原像由 $O\setminus\{\mathbf0,\mathbf1\}$ 加上至多两个单点得到：$\mathbf0$ 加回当且仅当 $\mathbf1\in O$，$\mathbf1$ 加回当且仅当 $\mathbf0\in O$。单点闭且 Borel 集对差和有限并封闭，故两个方向都 Borel 可测。
+
+在 $\mathbf0,\mathbf1$ 以外，开集 $X\setminus\{\mathbf0,\mathbf1\}$ 是一个 $T$ 保持恒等的邻域，所以 $T$ 在这些点连续。令 $u_m$ 仅第 $m$ 项为 $1$、其余为零，$v_m$ 仅第 $m$ 项为 $0$、其余为一（$m\ge1$）。它们不等于 $\mathbf0,\mathbf1$，故 $T(u_m)=u_m\to\mathbf0$，$T(v_m)=v_m\to\mathbf1$；但 $T(\mathbf0)=\mathbf1$，$T(\mathbf1)=\mathbf0$。分别看第一坐标的柱集就知，这两个极限都不是连续性所要求的，故不连续点恰为 $\mathbf0,\mathbf1$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** $f|_{D_n}$ 是 Borel 映射，因为其任一开集原像只需把 $f$ 的相应原像与 $D_n$ 相交。它在 $D_n$ 上单射，故按定理 5.3，$B_n=f(D_n)$ 是 Borel 集，且存在 Borel 逆 $g_n:B_n\to D_n$。于是 $f(D)=\bigcup_n B_n$ Borel。令
+$$
+E_n=B_n\setminus\bigcup_{m<n} B_m.
+$$
+各 $E_n$ 两两不交并覆盖 $f(D)$。对 $y\in E_n$ 定义 $s(y)=g_n(y)$，这就是选取最小编号的分块中的原像；由逆映射定义，$f(s(y))=y$。对 $D$ 中相对开集 $W$，每个 $W\cap D_n$ 是 $D_n$ 中相对开集，因此
+$$
+s^{-1}(W)=\bigcup_n\bigl(E_n\cap g_n^{-1}(W\cap D_n)\bigr)
+$$
+在 $f(D)$ 中相对 Borel，因为各 $B_n$ 本来就是 $X$ 中的 Borel 集。故 $s$ 是 Borel 映射。这里得到的是右逆，不是逐点恢复所有原像：若某个 $y$ 有两个不同原像，$s(y)$ 只挑出其中一个。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 令 $P\subseteq X$ 是定理 3.7 给出的解析非 Borel 集。
+
+(a) 取 $D=P$，$f:D\to X$ 为包含映射。它在子空间拓扑下连续（开集 $O$ 的原像为 $O\cap D$）且单射，其像 $P$ 不是 $X$ 中的 Borel 集。像在它自己的子空间里是相对 Borel 集，不是定理 5.3 要求的环境 Borel 性。
+
+(b) 由解析性，取闭集 $C\subseteq X\times X$ 使 $\pi_1(C)=P$。用交错同胚 $\iota:X^3\to X$ 把 $(x,y,z)$ 编成 $w$，使 $w(3i)=x(i)$、$w(3i+1)=y(i)$、$w(3i+2)=z(i)$。取 $D=\iota(C\times X)$，这是闭集。令 $f(w)(i)=w(3i)$，它连续且 $f(D)=P$：属于 $P$ 的 $x$ 有一个 $C$ 中的见证 $y$，任选 $z$ 就能编码；反向则直接由 $D$ 定义。$P$ 非空，因为空集是 Borel 集。固定一个 $(x,y)\in C$，给 $z$ 两个不同取值会产生两个不同的 $w$，但输出都为 $x$，故 $f$ 非单射。
+
+</div>

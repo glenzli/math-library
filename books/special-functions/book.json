@@ -39,6 +39,16 @@
       "title": "第五章　Legendre 多项式的 Rodrigues 公式"
     },
     {
+      "id": "legendre-equation-and-generating-function",
+      "file": "06_legendre_equation_and_generating_function.md",
+      "title": "第六章　Legendre 方程怎样选出有界的解"
+    },
+    {
+      "id": "legendre-series-and-projection-kernel",
+      "file": "07_legendre_series_and_projection_kernel.md",
+      "title": "第七章　截断一串 Legendre 多项式时漏掉了什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

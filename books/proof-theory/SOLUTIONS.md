@@ -488,3 +488,108 @@ $
 **练习 7.5 解。** 左前提从 $p\Rightarrow p$ 用 $\lor R_1$ 得 $p\Rightarrow p\lor r$；右前提 $p,p\lor r\Rightarrow p$ 是带旁项的初始式。以 $p\lor r$ 为切公式，端序列就是 $p,p\Rightarrow p$。这里 $r$ 出现在切公式内，但不在端序列内。任何不含切的推导，由推论 7.7 的子公式性质，只能出现端序列里的原子 $p$ 的子公式，即 $p$ 本身，所以不会出现 $r$。同端序列本身正是一片 $\mathrm{Id}$ 叶，可直接用作无切推导。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 在 $p,r$ 分支中，证明 $p$ 的初始式所用的 $p$ 在第二边，故取 $\top$；证明 $r$ 的初始式所用的 $r$ 在第一边，故取 $r$。用 $\land R$ 合成 $p\land r$ 时，消息为 $\top\land r$；随后用 $\lor R_1$，消息不变。在 $q,r$ 分支同理，两个初始式分别抽出 $\top,r$，经过合取及 $\lor R_2$ 后仍得 $\top\land r$。最后的 $\lor L$ 处理第二边的 $p\lor q$，故
+$$
+I=(\top\land r)\land(\top\land r).
+$$
+它只含公共字母 $r$。也可直接选用 $I'=r$。左证 $r\Rightarrow r$ 是初始式；右证 $p\lor q,r\Rightarrow(p\land r)\lor(q\land r)$ 就是上述两棵支树用 $\lor L$ 合成的树。这么选不要求声称算法会自动对输出式作化简。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 两例的公共字母集合均为空。因此任何合格 $I$ 不含原子，其值只由常元和联结词决定，在每个赋值下相同。
+
+第一例要求 $p\Rightarrow I$。取一个使 $p$ 为真的赋值，由可靠性知 $I$ 在此赋值下真，故恒真。最简单可取 $\top$，$p\Rightarrow\top$ 用 $\top R$，$q,\top\Rightarrow q$ 用 $\mathrm{Id}$。第二例要求 $I\Rightarrow q$。若 $I$ 恒真，取 $q$ 为假的赋值即反驳这个序列，所以 $I$ 必恒假。最简单取 $\bot$，$\bot\Rightarrow\bot$ 和 $\bot\Rightarrow q$ 都用 $\bot L$。在不含常元、只含两种二元联结词的语言中，每个公式有至少一个原子叶，不能表达这两个分割要求的无字母消息。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 令
+$$
+P=\operatorname{At}(\Gamma_1)\setminus\bigl(\operatorname{At}(\Gamma_2)\cup\operatorname{At}(C)\bigr).
+$$
+令 $I$ 是将 $F$ 中所有 $P$ 的字母换成 $\top$ 后得到的式。它的原子字母符合所求限制。给任一赋值 $v$，写 $v^+$ 为把 $P$ 的字母改为 $1$、其余值保持的赋值。按公式结构归纳，$v(I)=v^+(F)$：被替换叶都取 $1$，其他叶及联结词不变。又因常元的值固定、两个联结词均单调，若 $v(F)=1$，就有 $v^+(F)=1$。这说明 $\Gamma_1\models I$。
+
+若 $v$ 使 $\Gamma_2$ 和 $I$ 都真，则 $v^+$ 仍使 $\Gamma_2$ 真，且 $v^+(F)=v(I)=1$，故也使 $\Gamma_1$ 真。原后承给出 $v^+(C)=1$。但 $C$ 不含 $P$ 的字母，所以 $v(C)=1$。从而 $\Gamma_2,I\models C$。两条语义后承分别用引理 8.2 得到无切推导。
+
+具体例子中只忘掉 $q$，结果是 $(p\land\top)\lor r$，与 $p\lor r$ 同真同假。这里向 $\top$ 的替换是利用正片段的单调性；在有否定的语言中，任意统一换成 $\top$ 不能普遍保证原式推出替换后的式。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 公共字母为 $p,q$。可以分别取 $I_1=p$、$I_2=q$。第一边拆掉 $p\land(q\land r)$ 的两层合取，在原子前件 $p,q,r$ 下，分别用 $\mathrm{Id}$ 得 $p$ 或 $q$，再合回左端。第二边：对于 $p,s$，先用 $\mathrm{Id}$ 与 $\lor R_1$ 得 $p\lor q$，另一支取出 $s$，由 $\land R$ 得目标；对 $q,s$ 重做同一构造，改用 $\lor R_2$。取 $v(p)=1,v(q)=0$，其余任意，两式的真值分别为 $1,0$。插值要求的是两段可推导性和字母限制，不要求消息在所有情形下唯一。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 按原树高度归纳。若 $h=0$，每个新树都由一个初始式构成，高度 $0$。若 $h>0$，每棵直接前提树的高度至多 $h-1$，故归纳后各新子树高至多 $2(h-1)$。一个前提的情形最多接一步。右合取时，左证只接一次 $\land R$；右证的每个分支因添前件而不升高，再接 $\land L,\land R$，总计最多两层。左析取落在第一边时，左证最多接 $\lor R_i,\lor L$ 两层，右证只接 $\lor L$；落在第二边时，左证只接 $\land R$，右证弱化不升高，再接 $\land L,\lor L$ 两层。故两棵结果树的高度不超过 $2(h-1)+2=2h$。
+
+取 $p,q\Rightarrow p\land q$ 的树，由两个初始式接 $\land R$，故 $h=1$。两份前提都在第一边。按算法，两个分支各抽出 $p,q$，合成 $I=p\land q$。右证从 $p\Rightarrow p$、$q\Rightarrow q$ 分别弱化成 $p,q\Rightarrow p$、$p,q\Rightarrow q$，仍高 $0$；每支接一次 $\land L$ 把左端换成 $p\land q$，再合用 $\land R$ 得 $p\land q\Rightarrow p\land q$，高度正好是 $2$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** $N:P$，并且在添入 $x:P$ 后，$g\,x:P\to P$、$(g\,x)\,x:P$。所以原抽象有类型 $P\to P$，整个应用有类型 $P$。根部优先的路径为
+$$
+(\lambda x:P.(g\,x)\,x)\,N
+\rightsquigarrow (g\,N)\,N
+\rightsquigarrow (g\,a)\,N
+\rightsquigarrow (g\,a)\,a.
+$$
+第一步复制了实参，后面两步分别规约一份，长度为 $3$。实参优先则为
+$$
+(\lambda x:P.(g\,x)\,x)\,N
+\rightsquigarrow(\lambda x:P.(g\,x)\,x)\,a
+\rightsquigarrow(g\,a)\,a,
+$$
+长度为 $2$。所有中间式按定理 1.10 仍有类型 $P$。共同末式以变量 $g$ 为头，两实参都是变量，没有可规约位置。在这里不同路径到同一末式，步数仍不同。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** 首例有两个自由的 $x$，所以
+$$
+(f\,N)\,N\rightsquigarrow (f\,a)\,N\rightsquigarrow(f\,a)\,a.
+$$
+也可以先做右边那份。恰一步不能到达目标：$f$ 是变量，两个含 $N$ 的实参位置互不嵌套，而两个位置各有一处红式；一步只改其中之一。
+
+第二例中的 $x$ 已被绑定，没有自由的 $x$，所以 $M[N/x]=\lambda x:P.x=M[a/x]$。这里是零步，而且这棵树没有一步结果。第一个例子需要复制一步到不同位置，第二个例子不需做那一步，都说明要用多步关系 $\rightsquigarrow^*$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** 取任意 $U\in\mathcal R_P$，先把第二层绑定标记 $y$ 改成不在 $U$ 中出现的名字。令 $K=\lambda x:P.\lambda y:Q.x$。要证 $K\,U\in\mathcal R_{Q\to P}$，先检验它的根部结果 $L=\lambda y:Q.U$。任取 $V\in\mathcal R_Q$，有 $U,V\in\mathrm{SN}$。因 $y$ 不自由出现于 $U$，有 $U[V/y]=U\in\mathcal R_P$。对体 $U$ 与实参 $V$ 用引理 9.6，得 $L\,V\in\mathcal R_P$，故 $L\in\mathcal R_{Q\to P}$。
+
+现在对外层红式 $K\,U$ 再用引理 9.6：它的体 $\lambda y:Q.x$ 已是正规式，因而强正规化；实参 $U$ 按引理 9.4 也强正规化；根部结果就是已检验的 $L$。因此 $K\,U\in\mathcal R_{Q\to P}$。由于 $U$ 是任取的，$K\in\mathcal R_{P\to(Q\to P)}$，所用都是集合定义和展开引理。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** 对固定类型 $A$，用 $\sum_{i=1}^k\eta(N_i)$ 归纳，空和为零。变量带实参的式是中性的，并且其函数位置各层的头都是同一个变量；那里没有根部红式。所以每一步只能改动某个 $N_i$。若有一步，应用后的实参仍强正规化，且总和严格下降；由归纳假设，得到的新式属于 $\mathcal R_A$。引理 9.4 的性质 3 将原式也纳入 $\mathcal R_A$。若总和为零，每个实参都是正规式，便没有要检查的一步结果，直接用同一性质；这也包括 $k=0$ 的变量情形。
+
+$\mathcal R_A$ 按规约行为定义，不是类型判断。比如 $\Gamma=\{z:Q\}$ 且原子类型 $P,Q$ 不同时，虽然 $z\in\mathcal R_P$，假设规则却不能判出 $\Gamma\vdash z:P$。定理 9.7 只从类型推到集合成员关系，没有给出一个反向的类型检查准则。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** 闭合正规式不能以变量为头，否则这个头变量自由，和闭合矛盾。故它是抽象。类型为 $P\to P$ 迫使它形如 $\lambda x:P.R$，并且 $R$ 正规而在前提表 $\{x:P\}$ 下有原子类型 $P$。$R$ 不能是抽象，否则它的类型有最外层蕴涵；所以有一个变量头。它唯一可能的自由头是 $x$；$x$ 的类型是原子，不能用作任何一次蕴涵消去的函数项，故没有实参。于是 $R=x$，闭合正规式只能是 $\lambda x:P.x$（直到绑定改名）。
+
+任一闭合 $P\to P$ 式的所有持续规约路径都有限，由保类型及上述分类，每条走到不能再走的路径都到达这个正规式。对单个给定式，最大长度存在；但不存在所有这种类型的式通用的步数上界，例如用 $\lambda f:P\to P.f$ 对 $\lambda x:P.x$ 嵌套应用 $n$ 次，可以做足 $n$ 次根部规约。也不要求同一式的两条路径恰好等长：在 $\lambda a:P.(\lambda x:P.a)((\lambda y:P.y)\,a)$ 内可先略去未用的实参，或先规约该实参再略去，分别用一步和两步。这里只分类了一个类型的闭合正规式，不能据此声称任意类型、任意开放式的一般合流性。
+
+</div>

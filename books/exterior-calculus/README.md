@@ -12,14 +12,13 @@
 4. [闭一形式绕孔一圈会怎样](04_integrals_forms_on_annulus.md)
 5. [三角形上的 Stokes 公式](05_stokes_on_planar_triangles.md)
 
+6. [任意维的外微分与同伦算子](06_differential_forms_and_homotopy_operator.md)
+7. [定向积分与流形上的 Stokes 定理](07_oriented_integration_and_stokes_theorem.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
-
-1. 微分形式
-2. 流形积分
-3. Stokes
+接下来可用闭形式与恰当形式定义 de Rham 上同调，从两张坐标覆盖开始计算圆周与球面的例子，再比较积分如何给出同调上的配对。

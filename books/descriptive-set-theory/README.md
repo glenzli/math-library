@@ -9,6 +9,8 @@
 1. [Baire 空间中的柱集与 Borel 层级](01_descriptive_set_theory_foundations.md)
 2. [用树编码闭集与紧见证](02_trees_closed_sets_and_compact_witnesses.md)
 3. [解析集：投影、通用集合与对角线](03_analytic_sets_and_universal_projection.md)
+4. [解析分离与 Souslin 定理](04_analytic_separation_and_souslin.md)
+5. [Borel 单射与 Lusin–Souslin 定理](05_borel_injections_and_lusin_souslin.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,5 +21,4 @@
 下一批章节依学科主线安排如下。
 
 1. Baire 性质与稠密开集法
-2. 解析分离与同时解析、余解析的集合
-3. 良基树与秩
+2. 良基树与秩

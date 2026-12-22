@@ -29,6 +29,16 @@
       "title": "第三章　素理论、典范模型与有限反例"
     },
     {
+      "id": "heyting-algebras-and-finite-representation",
+      "file": "04_heyting_algebras_and_finite_representation.md",
+      "title": "第四章　Heyting 代数与有限偏序表示"
+    },
+    {
+      "id": "intermediate-logics-and-frame-conditions",
+      "file": "05_intermediate_logics_and_frame_conditions.md",
+      "title": "第五章　中间逻辑与 Kripke 框架的形状"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -9,6 +9,8 @@
 1. [部分信息如何改变命题真值](01_introduction_to_intuitionistic_logic.md)
 2. [自然演绎为何尊重信息的增长](02_natural_deduction_and_kripke_soundness.md)
 3. [素理论、典范模型与有限反例](03_prime_theories_and_finite_countermodels.md)
+4. [Heyting 代数与有限偏序表示](04_heyting_algebras_and_finite_representation.md)
+5. [中间逻辑与 Kripke 框架的形状](05_intermediate_logics_and_frame_conditions.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -16,4 +18,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-后续从已证的命题 Kripke 完备性进入 Heyting 代数、中间逻辑及带量词的 Kripke 语义。
+后续把命题 Kripke 语义推广到带量词的情形，再比较不同的论域约定。

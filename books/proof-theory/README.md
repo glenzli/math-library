@@ -13,6 +13,8 @@
 5. [合取片段的保高度弱化](05_height_preserving_weakening_small_fragment.md)
 6. [保高度收缩与复合切的消去](06_contraction_and_compound_cut.md)
 7. [合取与析取：找到证明，或找到反赋值](07_positive_proof_search.md)
+8. [从无切树抽取正片段插值式](08_positive_sequent_interpolation.md)
+9. [蕴涵自然演绎的强正规化](09_strong_normalization_for_implication.md)
 
 [习题解答](SOLUTIONS.md)
 

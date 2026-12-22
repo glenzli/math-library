@@ -15,10 +15,13 @@
 7. [幂等元提升与投射覆盖](07_idempotent_lifting_and_projective_covers.md)
 8. [满幂等元与模范畴等价](08_full_idempotents_and_morita_equivalence.md)
 
+9. [箭图表示与道路代数](09_quiver_representations_and_path_algebras.md)
+10. [带关系的箭图与最小投射分解](10_bound_quivers_and_minimal_resolutions.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 承接抽象代数已写环论和模群代数，深入结合代数的代数结构，与李代数和表示相接。
 
-第五、六章把根基商、不可分解直和与投射模的顶串起来，第七、八章用幂等元与投射覆盖建立满角的模范畴等价。后续可学习箭图表示、带关系的道路代数与有限维代数的表示类型。
+第五、六章把根基商、不可分解直和与投射模的顶串起来，第七、八章用幂等元与投射覆盖建立满角的模范畴等价。第九、十章通过箭图给出道路代数、带关系表示和根基平方为零的最短投射分解。后续可比较同一箭图上表示的分类难度。

@@ -49,6 +49,16 @@
       "title": "第七章　合取与析取：找到证明，或找到反赋值"
     },
     {
+      "id": "positive-sequent-interpolation",
+      "file": "08_positive_sequent_interpolation.md",
+      "title": "第八章　从无切树抽取正片段插值式"
+    },
+    {
+      "id": "strong-normalization-for-implication",
+      "file": "09_strong_normalization_for_implication.md",
+      "title": "第九章　蕴涵自然演绎的强正规化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

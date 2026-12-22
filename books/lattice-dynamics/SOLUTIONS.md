@@ -285,3 +285,121 @@ $$
 没有零刚体模态。特别地，$N=1$ 时给出 $\omega_1=\Omega$，与单根弹簧的刚度 $\kappa$ 一致。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 每根弹簧的势能为 $\tfrac12(B/h)(h\varepsilon)^2=Bh\varepsilon^2/2$，所以直链总势能为 $BL\varepsilon^2/2$，与段数无关。周期链总质量则是 $Nm_h=N\rho h=\rho L$。两者说明加密改变了每一段的质量和劲度，却不改变所模拟材料在整体长度上的质量和均匀应变能量。这里用均匀伸长来检验参数的是直链，不是在固定环长的周期位移里硬加一个非周期的线性位移。
+
+若固定每颗质量和劲度为 $m,\kappa$，$N=L/h$ 颗珠子的总质量为 $mL/h$。由第三章的色散公式，固定物理波数 $k$、使 $|k|h$ 很小时，$\omega_h(k)=2\sqrt{\kappa/m}|\sin(kh/2)|\sim h\sqrt{\kappa/m}|k|$。因此低频传播速度是 $h\sqrt{\kappa/m}$，当 $h\downarrow0$ 时趋于零；总质量又发散，不是定义 4.1 的固定材料模型。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 记 $\omega=ck$。连续首次正过零时刻为 $\pi/(2\omega)$，离散首次正过零时刻为 $\pi/(2\omega_h)$。由式（4.3），$0<\omega_h\le\omega$，所以离散的时刻不早。$\sin s$ 在 $[0,\pi/2]$ 上二阶导数非正，故图像不低于连接两端点的弦，给出 $\sin s\ge2s/\pi$。代入 $s=kh/2$，有 $\omega_h\ge 2\omega/\pi$。于是
+$$
+\frac{\pi}{2\omega_h}-\frac{\pi}{2\omega}
+=\frac{\pi(\omega-\omega_h)}{2\omega_h\omega}
+\le\frac{\pi}{2}\frac{ck^3h^2/24}{2c^2k^2/\pi}
+=\frac{\pi^2k h^2}{96c}.
+$$
+所比较的是时间因子过零的时刻，某些格点因空间因子恰为零可能一直没有位移。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 由初值得 $u_j(0)=\cos(kx_j)$、$\dot u_j(0)=ck\sin(kx_j)$。这两个空间因子对应同一网格频率 $\omega_h=(2c/h)\sin(kh/2)>0$。按各系数的振子方程，
+$$
+u_j(t)=\cos(kx_j)\cos(\omega_h t)+
+\frac{ck}{\omega_h}\sin(kx_j)\sin(\omega_h t).
+$$
+检验时间导数在 $0$ 的值，第二项恰给 $ck\sin(kx_j)$；若系数直接取 $1$，会给 $\omega_h\sin(kx_j)$，一般没有正确取样初速度。对连续行波，$U_{xxxx}=k^4\cos(kx-ckt)$，所以可在任意固定时段上取 $M=k^4$。由式（4.5）及初值误差为零，
+$$
+\|u(t)-V(t)\|_h\le\frac{c^2h^2\sqrt L\,k^4}{24}\,t^2 \qquad(t\ge0).
+$$
+结论对每个有限的 $t$ 有效，不宣称一个不随 $t$ 增长的误差界。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 在复指数正交基中，去掉平均值恰好去掉零频项；基向量 $e^{2\pi\mathrm i rj/N}$ 的 $\|\cdot\|_h$ 范数为 $\sqrt L$。对每个剩余指标 $1\le r<N$，$D_h$ 的特征乘子模是
+$$
+\frac{|e^{2\pi\mathrm i r/N}-1|}{h}
+=\frac2h\sin\frac{\pi r}{N}
+\ge\frac2h\sin\frac{\pi}{N}
+\ge\frac4{Nh}=\frac4L.
+$$
+第一条下界来自正弦在对称区间 $[\pi/N,\pi-\pi/N]$ 的最小值，第二条用 $N\ge2$ 和练习 4.2 的弦界。对各非零频率的平方贡献分别用此界，再由正交性相加，得 $\|D_hv\|_h^2\ge(4/L)^2\|v-\bar v\mathbf1\|_h^2$。非零常量向量的 $D_hv$ 恒为零但范数为正，故左端不能省去平均值。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 因 $x_j=jh$，$\cos(2\pi x_j/h)=1$。在 $t=0$ 时，两份参照的取样位移全为 $1$，取样速度也全为零。式（4.1）的链方程使常量位移、零速度成为定常解；由初值唯一性，收到任一份数据都得到这份相同的链运动。
+
+在 $t=h/(2c)$，$U_1$ 的格点值仍为 $1$，而 $U_2$ 的格点值全为 $\cos\pi=-1$。两个目标向量之间的 $\|\cdot\|_h$ 距离为 $2\sqrt L$。只要一个重建方法只用这些初值取样，就必须对两者给出同一个结果；由三角不等式，对其中至少一个目标的误差不小于 $\sqrt L$。这与链的二阶一致性结论不矛盾：第二份参照用的物理波数为 $2\pi/h$，对象本身没有保持固定，且四阶导数没有统一上界。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 由式（5.4），取 $\beta=2/3$ 得
+$$
+r=-\tfrac12,\qquad \lambda=\tfrac92,\qquad \omega/\Omega=\tfrac3{\sqrt2},
+\qquad \phi_{\pm1}=-\tfrac12,\ \phi_{\pm2}=\tfrac14.
+$$
+在 $j=0$，式（5.1）的左端是 $2-2(-1/2)=3$，右端是 $(9/2)(2/3)=3$；在 $j=1$，左端是 $2(-1/2)-1/4-1=-9/4$，恰等于 $\lambda\phi_1$。普通平方和是 $1+2\sum_{j\ge1}4^{-j}=5/3$，质量加权平方和是
+$$
+m\bigl(\tfrac23+2\sum_{j\ge1}4^{-j}\bigr)=\tfrac43m .
+$$
+差别只在中心点的质量权重，而不是把整条链的质量一起换掉。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 当 $\beta\ge1$，式（5.2）及 $\sum|\phi_{j+1}-\phi_j|^2\le4\sum|\phi_j|^2$ 给出 $\lambda\le4$。$\lambda=0$ 时式（5.2）迫使 $\phi$ 恒定，平方可和要求它为零。若 $0<\lambda\le4$，引理 5.3 表明平方可和的左右尾部都为零，$j=1$ 的方程再使 $\phi_0=0$，也只给出零解。因此不用匹配得到的显式公式也能排除重珠子的局域模。
+
+在 $\beta=1,\lambda=4$ 时，$\phi_j=(-1)^j$ 对所有整数 $j$ 满足 $2\phi_j-\phi_{j+1}-\phi_{j-1}=4\phi_j$。它有界且非零，但 $\sum_j|\phi_j|^2=\sum_j1$ 发散，所以不是这里定义的局域模。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 由式（5.4），$\beta(2-\beta)=4/5$，所以
+$$
+(\beta-1)^2=\tfrac15,\qquad \beta=1\pm\tfrac1{\sqrt5}.
+$$
+定理 5.4 只允许 $0<\beta<1$，故应取 $\beta=1-1/\sqrt5$。由尾部方程（5.3），$\lambda=5$ 时，$r^2+3r+1=0$，在 $(-1,0)$ 的根为 $r=(-3+\sqrt5)/2$。这一值也等于 $-\beta/(2-\beta)$。若取 $\beta=1+1/\sqrt5$，同一个代数公式给 $r=(-3-\sqrt5)/2$，其模大于 $1$，不能拼出平方可和尾巴。先用频率平方解出的二次方程没有自动保留这一可和性条件。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 当 $\beta=1/2$，$\phi_j=C(-1/3)^{|j|}$。丢掉的平方和是 $2|C|^2\sum_{j\ge J+1}9^{-j}$，总平方和为 $|C|^2(1+2\sum_{j\ge1}9^{-j})$。求和并约去中心振幅，得比例
+$$
+\frac{2\,9^{-J-1}/(1-1/9)}{1+2\,(1/9)/(1-1/9)}
+=\frac{1}{5\cdot9^J}.
+$$
+该比例随 $J$ 严格递减。$J=3$ 时为 $1/3645>10^{-4}$，$J=4$ 时为 $1/32805<10^{-4}$，故最小 $J$ 为 $4$。这里衡量的是丢掉的平方和比例，而不是丢掉部分的范数比例；若改用范数，应再取平方根。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 令 $r=-\beta/(2-\beta)$。由平方和归一化，
+$$
+1=\phi_0^2\left(1+\frac{2r^2}{1-r^2}\right),\qquad
+\phi_0=\sqrt{\frac{1-r^2}{1+r^2}} .
+$$
+当 $\beta\uparrow1$，$r\to-1$ 而 $\phi_0\to0$。因此固定任何 $j$ 后，$|\phi_j|=\phi_0|r|^{|j|}\le\phi_0\to0$。取任意 $g\in\ell^2(\mathbb Z)$。给定 $\varepsilon>0$，先取有限 $J$ 使 $\bigl(\sum_{|j|>J}|g_j|^2\bigr)^{1/2}<\varepsilon$。由 Cauchy–Schwarz 和 $\|\phi\|_{\ell^2}=1$，尾部对内积 $\sum_j\phi_j\overline{g_j}$ 的贡献不超过 $\varepsilon$；$|j|\le J$ 的有限部分逐点趋于零。故该内积趋于零，证明弱收敛。
+
+若某条 $\beta\uparrow1$ 的子列在范数中收敛，其极限同时是弱极限，只能为零；也可以逐坐标取极限得同样的结论。但所有归一化模态的范数都为 $1$，不可能范数收敛到零。振幅在固定珠子处变小，与整条链上的平方和仍为 $1$ 并不冲突。
+
+</div>

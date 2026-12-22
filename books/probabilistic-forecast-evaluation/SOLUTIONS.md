@@ -231,3 +231,148 @@ $$
 左右端点是否纳入，在 $z$ 积分里只影响零测集。Tonelli 适用是因为两个被积函数非负；有限性已经由定理 3.2 给出。这一证明只需广义分位数与式 (3.5)，分布的原子和平坦区间都不造成问题。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解**
+
+当 $Y=1$，$(A,B)=(1/16,9/16)$；当 $Y=0$，$(A,B)=(9/16,1/16)$。两种情况各有概率 $1/2$，故两法期望都为 $5/16$。差 $D$ 在两种情况依次为 $-1/2,1/2$，均值为零，方差为 $1/4$。两项损失各自距均值都是 $1/4$，且中心化后符号相反，故
+$$
+\operatorname{Var}(A)=\operatorname{Var}(B)=1/16,\qquad
+\operatorname{Cov}(A,B)=-1/16.
+$$
+真实的样本均值差方差为 $1/(4n)$，忽略配对会算成 $(1/16+1/16)/n=1/(8n)$，只有真实方差的一半。两个预报随同一个结局往相反方向波动，减法不会抵消这种波动。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解**
+
+记 $p=P^A,q=P^B$，$t=|p-q|$。平方差分解为
+$$
+|D|=t|p+q-2y|.
+$$
+$p,q\in[0,1]$ 意味着 $t\le p+q\le 2-t$。若 $y=0$，第二因子是 $p+q\le2-t$；若 $y=1$，它是 $2-p-q\le2-t$。故 $|D|\le t(2-t)\le\delta(2-\delta)$，最后一步用到了函数 $t(2-t)$ 在 $[0,1]$ 上不减。令 $p=1,q=1-\delta,y=0$，则 $D=1-(1-\delta)^2=\delta(2-\delta)$，界能取到。
+
+新差值范围是 $[-\delta(2-\delta),\delta(2-\delta)]$。定理 4.4 的半宽与区间长度成正比，故 $\delta=1/4$ 时，半宽变为先前的 $(1/4)(7/4)=7/16$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解**
+
+代入 $\alpha=0.05$，定理 4.4 的半宽为 $(b-a)\sqrt{\log40/(2n)}$。要求它不超过 $1/40$，等价于
+$$
+n\ge 800(b-a)^2\log40.
+$$
+若只知 $[-1,1]$，则 $b-a=2$，所求的最小整数为 $\lceil 3200\log40\rceil=11805$。若能保证 $\delta=1/4$，练习 4.2 给出 $b-a=7/8$，故变为 $\lceil 800(7/8)^2\log40\rceil=\lceil(1225/2)\log40\rceil=2260$。两种计算使用的是事前给定的差值范围；不能拿验证集上碰巧出现的差值宽度替代。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解**
+
+每次实际结局都是 $1$，故两项对数损失分别是 $-\log e^{-X}=X$ 和 $-\log1=0$，差 $D=X$。有
+$$
+\mu=c\sum_{k=1}^{\infty}\frac1{k^2}<\infty,\qquad
+\mathbb E[D^2]=c\sum_{k=1}^{\infty}\frac1k=+\infty.
+$$
+差值无统一的有限上下界，不能套定理 4.4；方差也不是有限的，命题 4.5 的标准误和正态区间没有所需保证。但 $\mathbb E|D|<\infty$，所以独立同分布样本的均值仍由强大数定律几乎处处收敛到 $\mu$。一致性没有给出本章所用的 $\sqrt n$ 误差标度。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解**
+
+设 $\bar D_{n,j}$ 和 $\mu_j$ 为候选 $j$ 对基准的平均差与目标差，$j=1,\ldots,K$。把每个区间的未覆盖概率上界设成 $\alpha/K$，定理 4.4 给出的半宽为
+$$
+r=(b-a)\sqrt{\frac{\log(2K/\alpha)}{2n}}.
+$$
+令 $I_j=[\bar D_{n,j}-r,\bar D_{n,j}+r]$。由并集界，
+$\Pr(\text{至少一个 }\mu_j\notin I_j)\le\sum_j\Pr(\mu_j\notin I_j)\le\alpha$。
+在所有区间同时覆盖的事件上，任何由这些观察结果选出的下标 $J$ 都满足 $\mu_J\in I_J$。于是所选区间的未覆盖事件包含在至少一个区间未覆盖的事件中，概率至多 $\alpha$。并集界不需要各候选独立；需要的是每个候选自己的跨案例条件仍足以使用定理 4.4，并且候选集合在验证前确定。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解**
+
+整体平移保持独立同分布创新的联合律，因而序列严格平稳。任意两组窗口指标如果相隔至少 $h$，使用的创新没有交集，所以序列是 $(h-1)$ 依赖的。时点 $0,k$ 的窗口共有 $\max(h-k,0)$ 个创新，其中每一个对协方差分别贡献 $\tau^2/h^2$；两处使用不同创新的交叉项均为零。于是
+$$
+\gamma_k=\frac{\tau^2}{h^2}\max(h-k,0),\qquad
+\sigma_\star^2=\frac{\tau^2}{h^2}\left[h+2\sum_{k=1}^{h-1}(h-k)\right]=\tau^2.
+$$
+对 $n\ge h$，用命题 5.2 与恒等式
+$\sum_{k=1}^{h-1}k(h-k)=h(h^2-1)/6$
+可得
+$$
+n\operatorname{Var}(\bar D_n)=\tau^2\left[1-\frac{h^2-1}{3hn}\right].
+$$
+恒等式来自 $h\sum_{k=1}^{h-1}k-\sum_{k=1}^{h-1}k^2$，代入一阶、二阶求和公式即可。单期方差为 $\tau^2/h$，若用它代替真正的长程方差，渐近方差会乘上 $1/h$。$h=1$ 时窗口不重叠，两者相同。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解**
+
+创新序列平移不变，而每个 $D_t$ 都由两期创新以同一个公式得到，故严格平稳。时点集合相隔超过 $1$ 时，依赖的创新不相交，所以是 $1$ 依赖的。由独立性和 $\mathbb E\varepsilon_t=0$，$\mathbb E D_t=0$，并且
+$$
+\gamma_0=\mathbb E(1+\varepsilon_{t-1})^2=2,\qquad
+\gamma_1=\mathbb E[\varepsilon_t(1+\varepsilon_{t-1})\varepsilon_{t+1}(1+\varepsilon_t)]=0.
+$$
+后一式由独立的 $\varepsilon_{t+1}$ 均值为零得到。但 $D_t=2$ 强制 $\varepsilon_t=1$，于是 $D_{t+1}=2\varepsilon_{t+1}\ne0$。所以 $\Pr(D_{t+1}=0\mid D_t=2)=0$，而 $\Pr(D_{t+1}=0)=1/2$；它们不独立。长程方差是 $2+2\gamma_1=2$，在这例中恰与单期方差相同。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解**
+
+仍令 $k_n=\lfloor n/(b_n+m)\rfloor$。因 $b_n\to\infty$，有 $m/(b_n+m)\to0$；因 $b_n=o(\sqrt n)$，有 $(b_n+m)/n\to0$，故 $k_n b_n/n\to1$。各块相隔超过 $m$ 仍相互独立。用命题 5.2 计算长度为 $b_n$ 的块的方差，再乘 $k_n$，得到 $s_n^2/n\to\sigma_\star^2$。又因为 $s_n/\sqrt n$ 趋于正数，且绝对值上界 $Mb_n/s_n\to0$，每个固定阈值对应的 Lindeberg 项最终都是零。
+
+遗漏指标不超过 $k_n m+(b_n+m)$，除以 $n$ 后趋于零。每个遗漏指标只与至多左右各 $m$ 个指标有非零协方差，故遗漏和的方差除以 $n$ 趋于零。在这些界下，分块证明不变。
+
+若取 $b_n=\lfloor\sqrt n\rfloor$，总方差和遗漏和的估计仍成立，但 $Mb_n/s_n$ 不再趋于零，这个确定性上界不能保证对任意小的固定阈值，Lindeberg 项最终都消失。不能从这一点推出 Lindeberg 条件其实不成立，更不能否定原定理：原定理可照常使用较短的 $\lfloor n^{1/3}\rfloor$ 块，由此证明同一个全样本均值的极限。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解**
+
+三项平均为零，所以
+$$
+\widehat\gamma_0=(1+4+1)/3=2,\qquad
+\widehat\gamma_1=(-2-2)/3=-4/3,\qquad
+\widehat v_3=2-8/3=-2/3.
+$$
+取 $D_t$ 独立同分布，$1,-2$ 的概率分别为 $2/3,1/3$。它有界、严格平稳，且满足 $m=1$ 的相依上限（事实上 $m=0$ 已足够）。均值为零，单期方差为 $2$，所有非零滞后的协方差为零，故 $\sigma_\star^2=2$。题设数据的概率为 $(2/3)(1/3)(2/3)=4/27$，确实可能出现。命题 5.5 只保证依概率一致：对任意固定的正误差容许值，超差的概率在增大样本时趋于零。它不保证任意三项样本的估计非负；在这个具体样本上，$\widehat v_3/3<0$，不能开平方得到实数标准误。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解**
+
+奇数项的创新对 $(\varepsilon_{2j-1},\varepsilon_{2j-2})$ 彼此不重叠，故按创新的独立与同分布，$D_1,D_3,\ldots,D_{2n-1}$ 也是独立同分布的。这 $n$ 项均值的方差是 $(1+\theta^2)\tau^2/n$。按命题 5.2，全 $2n$ 项的均值方差为
+$$
+\frac{\tau^2}{2n}\left[(1+\theta^2)+2\left(1-\frac1{2n}\right)\theta\right].
+$$
+用共同的 $2n$ 倍方差尺度，以稀疏取样减去全样本，得到
+$$
+\tau^2\bigl[(1-\theta)^2+\theta/n\bigr]
+\ \longrightarrow\ \tau^2(1-\theta)^2.
+$$
+因为 $\tau^2>0$，两个极限恰在 $\theta=1$ 时相等。此时有限样本的差仍为 $\tau^2/n>0$。当 $\theta=-1$，全样本能利用相邻项相消，长程方差为零，而稀疏取样的极限方差为 $4\tau^2$。
+
+</div>

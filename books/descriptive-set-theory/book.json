@@ -29,6 +29,16 @@
       "title": "第三章　解析集：投影、通用集合与对角线"
     },
     {
+      "id": "analytic-separation-and-souslin",
+      "file": "04_analytic_separation_and_souslin.md",
+      "title": "第四章　解析分离与 Souslin 定理"
+    },
+    {
+      "id": "borel-injections-and-lusin-souslin",
+      "file": "05_borel_injections_and_lusin_souslin.md",
+      "title": "第五章　Borel 单射与 Lusin–Souslin 定理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -29,6 +29,16 @@
       "title": "第三章　链条的边界怎样决定容许振动频率"
     },
     {
+      "id": "periodic-chain-continuum-limit",
+      "file": "04_periodic_chain_continuum_limit.md",
+      "title": "第四章　把珠子排得更密，什么时候看起来像连续波"
+    },
+    {
+      "id": "single-mass-defect-localized-mode",
+      "file": "05_single_mass_defect_localized_mode.md",
+      "title": "第五章　只换一颗珠子，能不能留住一支振动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

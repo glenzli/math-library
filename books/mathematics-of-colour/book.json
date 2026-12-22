@@ -29,6 +29,16 @@
       "title": "第三章　三盏原色为什么不能配出所有颜色"
     },
     {
+      "id": "srgb-encoding-and-linear-light",
+      "file": "04_srgb_encoding_and_linear_light.md",
+      "title": "第四章　为什么黑白各一半不是代码正中间"
+    },
+    {
+      "id": "cielab-reference-white-and-colour-distance",
+      "file": "05_cielab_reference_white_and_colour_distance.md",
+      "title": "第五章　相对于哪一个白：CIELAB 与色差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

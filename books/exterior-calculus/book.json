@@ -39,6 +39,16 @@
       "title": "第五章　三角形上的 Stokes 公式"
     },
     {
+      "id": "differential-forms-and-homotopy-operator",
+      "file": "06_differential_forms_and_homotopy_operator.md",
+      "title": "第六章　任意维的外微分与同伦算子"
+    },
+    {
+      "id": "oriented-integration-and-stokes-theorem",
+      "file": "07_oriented_integration_and_stokes_theorem.md",
+      "title": "第七章　定向积分与流形上的 Stokes 定理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

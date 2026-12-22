@@ -448,3 +448,120 @@ $$
 这时 $g(x,y)=x-y$。交换 $x,y$ 保持 $T_{p,h}$ 和普通面积不变，却使 $g$ 变号，故 $g$ 在该三角形上的积分恒为零。由定理 5.3，每个对应的边界积分也为零。然而 $g(\varepsilon,0)=\varepsilon$，对任意小的 $\varepsilon>0$ 都不为零。因此 $\omega$ 在原点的任何邻域上都不闭。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 先按定义相乘：
+$$
+\alpha\wedge\beta=xy\,dy\wedge dz+yz\,dx\wedge dz.
+$$
+第一项微分中只有 $y\,dx$ 能留下，第二项微分中只有 $z\,dy$ 能留下。第二项需要把 $dy\wedge dx$ 重排为 $-dx\wedge dy$，故
+$$
+d(\alpha\wedge\beta)=(y-z)\,dx\wedge dy\wedge dz.
+$$
+再用 $d\alpha=dx\wedge dy+dz\wedge dx$、$d\beta=dy\wedge dz$ 检查。$d\alpha\wedge\beta$ 只留下 $y\,dx\wedge dy\wedge dz$；$\alpha\wedge d\beta$ 只留下 $z\,dx\wedge dy\wedge dz$。因 $\deg\alpha=1$，二者确为相减，得到同一结果。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 拉回后 $dx,dy,dz$ 分别成为 $du,dv,v\,du+u\,dv$。三项的 $du\wedge dv$ 系数依次是 $-uv,-uv,uv$，因此 $F^*\omega=-uv\,du\wedge dv$。另一方面，
+$$
+d\omega=dx\wedge dy\wedge dz+dy\wedge dz\wedge dx+dz\wedge dx\wedge dy
+=3\,dx\wedge dy\wedge dz.
+$$
+三个坐标循环排列都是偶排列。由于 $dF$ 的定义域为二维，三个像向量必相关，所以 $F^*(d\omega)=0$；也可直接楔入 $v\,du+u\,dv$ 得零。二维域上二形式却可以非零，因此这不迫使 $F^*\omega$ 为零。其外微分为零，正与 $F^*d\omega$ 一致。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 对三项的系数求微分并保持次序，得到 $d\omega=(1+1-2)\,dx\wedge dy\wedge dz=0$。在式（6.4）中，$k=2$ 给因子 $t$，三个原系数都是线性的，换到 $t(x,y,z)$ 又给因子 $t$。令 $E=x\partial_x+y\partial_y+z\partial_z$，则所求原形式为 $\tfrac13\omega(E,\cdot)$。代入第一个向量得到
+$$
+\omega(E,\cdot)=z(x\,dy-y\,dx)+x(y\,dz-z\,dy)-2y(z\,dx-x\,dz)
+=-3yz\,dx+3xy\,dz .
+$$
+所以 $\eta=-yz\,dx+xy\,dz$。直接微分得
+$d\eta=z\,dx\wedge dy+2y\,dx\wedge dz+x\,dy\wedge dz=\omega$，因为 $2y\,dx\wedge dz=-2y\,dz\wedge dx$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 在整个参数积上，$H^*\omega=(x+ty)\,dy$，不含 $dt$，故 $K_H\omega=0$，第一项 $d(K_H\omega)=0$。但 $d\omega=dx\wedge dy$，所以
+$$
+H^*(d\omega)=(dx+t\,dy+y\,dt)\wedge dy
+=dx\wedge dy+dt\wedge(y\,dy).
+$$
+因此 $K_H(d\omega)=\int_0^1y\,dy\,dt=y\,dy$，这里积分变量是 $t$，结果仍是一形式。两端的差为 $(x+y)\,dy-x\,dy=y\,dy$，完全由第二项给出。原形式不闭，且这次第二项并不为零。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 第一种计算给
+$$
+F^*\omega=(u-v)(du+dv)\wedge(dw+v\,du+u\,dv)
+=(u-v)(du+dv)\wedge dw+(u-v)^2du\wedge dv .
+$$
+后项的微分为零，因为系数只依赖 $u,v$；前项微分为 $(du-dv)\wedge(du+dv)\wedge dw=2\,du\wedge dv\wedge dw$。
+
+在目标中 $d\omega=dy^2\wedge dy^1\wedge dy^3=-dy^1\wedge dy^2\wedge dy^3$。$DF$ 的前两行为 $(1,1,0),(1,-1,0)$，末列的末项为一，故 $\det DF=-2$。拉回得到 $-(-2)\,du\wedge dv\wedge dw$，与第一种计算相同。若误取绝对行列式，第二种计算就会给出相反符号。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 记 $r=|x|$。外球面上 $M$ 的外法向是 $x/b$，故 $X\cdot n=1/b^2$，面积为 $4\pi b^2$，通量为 $4\pi$。内球面外法向指向被挖去的里层，是 $-x/a$，故 $X\cdot n=-1/a^2$，通量为 $-4\pi$。两项相加为零。
+
+在 $r>0$ 处，逐坐标求导得 $\operatorname{div}(x r^{-3})=3r^{-3}-3r^{-5}\sum_i x_i^2=0$，所以区域内的积分也为零。填掉内球会让区域包含原点，而 $x/r^3$ 在原点未定义并沿径向发散，不能作为充满整个闭球的光滑场供 Stokes 定理使用。只用外球面的话，漏掉的正是内球面的负通量。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 图形参数 $(x,y)\mapsto(x,y,x^2+y^2)$ 的两个切向量的叉积为 $(-2x,-2y,1)$，所以以圆盘的通常方向参数化，正对应向上定向。诱导的圆周方向是逆时针。在 $\partial S$ 上取 $(\cos\theta,\sin\theta,1)$，有 $x\,dy-y\,dx=d\theta$，故边界积分为 $2\pi$。
+
+令 $\Psi$ 为上述图形参数。在圆盘上，$\Psi^*\alpha$ 是 $(x^2+y^2)(x\,dy-y\,dx)$。对它微分：
+$$
+d(\Psi^*\alpha)=4(x^2+y^2)\,dx\wedge dy.
+$$
+确切地说，$d(x^2+y^2)\wedge(x\,dy-y\,dx)$ 和 $(x^2+y^2)d(x\,dy-y\,dx)$ 各贡献 $2(x^2+y^2)\,dx\wedge dy$。在单位盘上积分得到 $\int_0^{2\pi}\int_0^1 4r^3\,dr\,d\theta=2\pi$。这是直接拉回一个二形式，已由两个参数切向量决定系数；若再乘曲面面积放大率，就把积分要素计算两次。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 在南北极之外，设 $x=\sqrt{1-z^2}\cos\phi$、$y=\sqrt{1-z^2}\sin\phi$。则 $y\,dx-x\,dy=-(1-z^2)d\phi$，所以 $\lambda=-(1+z)d\phi$，$d\lambda=-dz\wedge d\phi$。为核对外向的符号，记这个参数化为 $p(z,\phi)$，直接可得 $\partial_zp\times\partial_\phi p=-p$。对有序参数 $(z,\phi)$，外向面积形式因此正是 $-dz\wedge d\phi$。南极处 $1-z=2$，原来的坐标表达式光滑；两种形式在南极附近除去该点处相同，连续性将等式延到南极。
+
+若 $\lambda$ 能光滑延拓到整个球面，等式 $d\lambda=\sigma$ 也会由连续性延到北极。式（7.1）会推出 $\int_{S^2}\sigma=0$，与单位球面的面积 $4\pi$ 矛盾。因此局部原形式无法作为这个全局原形式延过去。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** $df=(1+x^2)^{-1}dx$，系数非负且在 $|x|\ge1$ 时不超过 $x^{-2}$，故可积。对 $[-R,R]$，诱导边界为带负号的左端与带正号的右端，式（7.1）给出
+$$
+\int_{-R}^R df=f(R)-f(-R)=2\arctan R .
+$$
+令 $R\to\infty$ 得整线积分为 $\pi$。整条 $\mathbb R$ 没有有限边界，但 $f$ 没有紧支集，两端极限分别为 $-\pi/2,\pi/2$，远端的边界项并未在取极限时消失。定理需要的是原形式的紧支集，不只是它的微分可积，所以这里不矛盾。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 因 $\eta$ 已是 $C$ 的顶次形式，有 $d_C\eta=0$。因此
+$$
+d\alpha=\varphi'(t)\,dt\wedge\eta=(-1)^m\varphi'(t)\,\eta\wedge dt.
+$$
+在指定的积定向下，按坐标上的累次积分（或取 $C$ 上的单位分解逐项计算）得到
+$$
+\int_{C\times[0,1]}d\alpha=(-1)^m\bigl(\varphi(1)-\varphi(0)\bigr)\int_C\eta .
+$$
+另一方面，将 $t=1$ 的外向向量 $\partial_t$ 移到整个基的前面要跨 $m$ 个方向，所以该端相对于 $C$ 的符号为 $(-1)^m$；$t=0$ 处外向为 $-\partial_t$，符号为 $(-1)^{m+1}$。两端分别把 $\varphi$ 取成 $\varphi(1),\varphi(0)$，相加恰得到同一个式子。在题给例子中 $m=1$、$\int_C\eta=2\pi$、$\varphi(1)-\varphi(0)=1$，所求为 $-2\pi$。
+
+</div>

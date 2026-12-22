@@ -136,3 +136,111 @@
 定理 3.7 处理蕴涵失败的方向时，需要把原世界 $t$ 的 $p$ 真、$q$ 假同时传给新世界。那一步对两个子公式调用归纳假设，要求 $p,q\in\Sigma$。这里只有完整蕴涵在 $\Sigma$，没有它的子公式，归纳假设不能调用；恰好丢失了反例所需的 $p$ 的真值。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 由例题 4.3 的全序公式，
+$$
+\begin{aligned}
+\nu(p\to q)&=b\Rightarrow a=a,\\
+\nu((p\to q)\to q)&=a\Rightarrow a=1,\\
+\nu(q\to p)&=a\Rightarrow b=1,\\
+\nu(\neg\neg q)&=(a\Rightarrow0)\Rightarrow0=0\Rightarrow0=1,\\
+\nu(\neg\neg q\to q)&=1\Rightarrow a=a .
+\end{aligned}
+$$
+第二、第三、第四项达到 $1$。在 $p\to q$ 中，与 $b$ 取交之后不超过 $a$ 的元素恰好是那些不超过 $a$ 的元素，最大者等于后件值 $a$。在 $(p\to q)\to q$ 中，后件仍是 $a$，但前件也变成了 $a$；此时与前件取交无论如何都不会超过 $a$，所以最大的容许真值变成 $1$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 从根出发能到达 $a$ 和 $b$，从 $a,b$ 出发分别只需检查该点自身。用命题 4.4，$\neg U$ 是上方没有 $a$ 的点集 $\{b\}$，$\neg V=\{a\}$；再取一次伪补得 $\neg\neg U=\{a\}$。对 $U\Rightarrow V$ 而言，$a$ 在 $U$ 中却不在 $V$ 中，所以 $a$ 自己和能到达它的 $r$ 均不属于蕴涵；$b$ 上方没有 $U$ 中的点，故 $U\Rightarrow V=\{b\}$。
+
+由于 $U\cap V=\varnothing$，以此为前件的否定在每点成立，即 $\neg(U\cap V)=P$。但 $(\neg U)\cup(\neg V)=\{a,b\}$，不含 $r$。普通集合补满足「交的补等于两个补的并」，此处用伪补代替补集，等式恰好在根点失败：根虽无法走到 $U$ 与 $V$ 的交，却分别能走到 $U$ 和 $V$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 对任意测试元 $z$，
+$$
+\begin{aligned}
+z\le(a\wedge b)\Rightarrow c
+&\iff z\wedge(a\wedge b)\le c\\
+&\iff (z\wedge a)\wedge b\le c\\
+&\iff z\wedge a\le b\Rightarrow c\\
+&\iff z\le a\Rightarrow(b\Rightarrow c).
+\end{aligned}
+$$
+两边具有相同的下界元集合，分别以左右两项测试得到互相不超过，所以相等。
+
+若 $a\le a'$，则 $z=a'\Rightarrow b$ 满足 $z\wedge a\le z\wedge a'\le b$，故 $a'\Rightarrow b\le a\Rightarrow b$。若 $b\le b'$，则 $z=a\Rightarrow b$ 满足 $z\wedge a\le b\le b'$，故 $a\Rightarrow b\le a\Rightarrow b'$。在二元链上，$0<1$ 而 $0\Rightarrow0=1>0=1\Rightarrow0$，所以第一变元不必保持原次序。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 对给定 $a,b$，令 $S=\{z:z\wedge a\le b\}$。因为 $0\in S$，它非空；格有限，故 $h=\bigvee S$ 是有限并。分配律逐项给出
+$$
+h\wedge a=\bigvee_{z\in S}(z\wedge a)\le b .
+$$
+所以 $h$ 本身在 $S$ 中，又支配所有 $z\in S$，就是要找的最大元。最大元在偏序中唯一，故蕴涵运算也唯一。
+
+在五元格中，$b\wedge a=c\wedge a=0$，所以若 $a\Rightarrow0$ 存在，它要同时支配 $b,c$。两者的最小上界为 $1$，所以这个候选只能是 $1$。但 $1\wedge a=a\ne0$，故不存在合格的最大元。这个格不是分配格，例如 $a\wedge(b\vee c)=a$，而 $(a\wedge b)\vee(a\wedge c)=0$。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 每一坐标都是例题 4.3 的有界全序。逐坐标取合、并给出积次序的最大下界、最小上界。对任意 $z=(z_1,z_2)$、$a=(a_1,a_2)$、$b=(b_1,b_2)$，条件 $z\wedge a\le b$ 等价于两个坐标都满足 $z_i\wedge a_i\le b_i$，也就是分别满足 $z_i\le a_i\Rightarrow b_i$。因此蕴涵逐坐标计算，得到 Heyting 代数。
+
+并不可约元恰为 $j=(1,0)$、$k=(0,c)$ 和 $\ell=(0,1)$。每个只有一个非零坐标；若它写成两个较小或相等的元素的并，两个见证只在这个坐标上可能非零，而链中的最大值必取到其中一项，所以有一项等于整个元素。两个坐标都非零的元素可拆成 $(1,0)$ 与 $(0,u)$ 的并（$u=c$ 或 $1$），且两项都严格更小。零不算并不可约。反序偏序中 $\ell\prec k$，$j$ 与它们都不可比。
+
+逐坐标得 $(1,0)\Rightarrow(0,c)=(0,1)$。在偏序表示中，前件为 $\{j\}$，后件为 $\{k\}$。$j$ 自己见证失败；$k$ 与 $\ell$ 的上方都没有 $j$，所以蕴涵的向上闭集为 $\{k,\ell\}$，恰是 $\Phi(0,1)$。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 在任意上锥内，两点 $(a,b),(c,d)$ 的坐标最大值 $(\max(a,c),\max(b,d))$ 是共同上界，仍在这个上锥内。给任何点的第一坐标加 $1$ 就能严格增大它，所以没有最大点。
+
+在根 $o=(0,0)$ 处，$(1,0)$ 迫真 $p$，故 $o\nVdash\neg p$。任意 $(a,b)\ge o$ 都可以延长到 $(\max(a,1),b)$，后者迫真 $p$，因此 $o\Vdash\neg\neg p$，也就有 $o\Vdash\mathrm W(p)$。而 $(1,0)$ 迫真 $p$ 却不迫真 $q$，$(0,1)$ 迫真 $q$ 却不迫真 $p$。两个后续各反驳一条蕴涵，所以 $o\nVdash\mathrm L(p,q)$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** $p$ 真而 $q$ 假的唯一世界是 $a$；对任一点，$p\to q$ 当且仅当其上方没有 $a$，所以迫真集合为 $\{b,t\}$。交换 $p,q$，反例点变成 $b$，$q\to p$ 的迫真集合为 $\{a,t\}$。由析取从句，$\mathrm L(p,q)$ 的迫真集合是 $\{a,b,t\}$。最大点 $t$ 迫真 $p$，且位于每点上方，于是 $\neg p$ 处处不迫真，$\neg\neg p$ 处处迫真。
+
+单凭框架条件可知 $\mathrm W(p)$ 在所有点有效：每个上锥都有最大点。也能知 $a,b,t$ 上方全序，所以这三点不论赋值都迫真整个预线性模式。根上方不全序只保证存在一种使预线性失败的赋值，不保证当前赋值一定失败；题中的两个分支确实给出了该失败。否定的具体真值用了当前赋值中 $t\Vdash p$，例如若反而取 $V(p)=\varnothing$，则 $\neg p$ 处处迫真，$\neg\neg p$ 处处不迫真。两条蕴涵各自的真值也使用了当前的 $p,q$ 赋值。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 加入弱排中后，暂设 $H=\neg(A\wedge B)$，对实例 $\neg A\vee\neg\neg A$ 作析取消去。若有 $\neg A$，由析取引入得到 $\neg A\vee\neg B$。若有 $\neg\neg A$，欲得 $\neg B$，再暂设 $B$。在此分支中若另暂设 $A$，合取引入给出 $A\wedge B$，与 $H$ 用蕴涵消去得 $\bot$。解除 $A$ 得 $\neg A$，与 $\neg\neg A$ 再得 $\bot$；解除 $B$ 得 $\neg B$。由析取引入，这个分支也得到 $\neg A\vee\neg B$。析取消去后解除 $H$，便得到第二种模式的任意实例。
+
+反过来，对第二种模式取 $B=\neg A$。暂设 $A\wedge\neg A$，两次合取消去分别得到 $A,\neg A$，蕴涵消去得到 $\bot$。解除暂设得 $\neg(A\wedge\neg A)$；将它与公理实例作蕴涵消去，得到 $\neg A\vee\neg\neg A$。两个方向都没有调用经典排中律。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** $\mathrm W(p)=\neg p\vee\neg\neg p$ 在 $\mathrm{KC}$ 中是公理；由推论 5.6，它也在 $\mathrm{LC}$ 中可证。取单世界框架，它同时属于定理 5.5 的两个框架类。令 $p$ 在这个点迫真，则 $\neg p$ 不迫真；令 $p$ 不迫真，则该点迫真 $\neg p$，因而不迫真 $\neg\neg p$。两种赋值分别表明两支都不是这两个系统的定理（由定理 5.5 的可靠性）。所以两个系统都不具备该析取性质。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 用定理 5.5 先取得反例世界 $w$。限制到 $\uparrow w$：每个保留世界的全部后续仍被保留，故按公式结构递归，每条公式在保留世界的迫真不变。此时框架作为整体有向或全序，且有根 $w$。
+
+以 $\Gamma\cup\{C\}$ 的子公式集作第三章的过滤。定理 3.7 保留假设与结论在 $t(w)$ 的迫真和不迫真，世界是实际出现的记录，至多 $2^m$ 个。原框架有向时，任取记录 $t(u),t(v)$，有共同上界 $z$，由迫真单调性 $t(z)$ 同时包含两份记录。因此过滤框架作为整体有向；它有限，故存在最大点。全序时，原世界 $u,v$ 可比，单调性给出两份记录可比，所以过滤框架为有限链。$t(w)$ 都是最小记录，因此是根。
+
+单是「每个上锥」有向或全序，不保证过滤前的**整个**框架有这些性质，直接过滤可能引入破坏条件的比较。例如三点反链上，令三处关于 $p,q$ 的记录分别为 $\varnothing,\{p\},\{q\}$。每个旧上锥只是单点，但对 $\Sigma=\{p,q\}$ 过滤后，空记录之上出现不可比且没有共同上界的两个记录。先取反例点的上锥，就可利用整个所取框架的比较或共同上界来保证过滤后的条件。
+
+</div>

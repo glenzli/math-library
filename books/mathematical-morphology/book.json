@@ -29,6 +29,16 @@
       "title": "第三章　灰度模板怎样把明暗起伏也纳入形态学"
     },
     {
+      "id": "masked-reconstruction-and-thresholds",
+      "file": "04_masked_reconstruction_and_thresholds.md",
+      "title": "第四章　掩膜里的亮度如何沿路径传播"
+    },
+    {
+      "id": "connected-and-area-openings",
+      "file": "05_connected_and_area_openings.md",
+      "title": "第五章　删掉一个小分量，不把大分量也削瘦"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

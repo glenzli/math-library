@@ -12,10 +12,13 @@
 4. [Molien 公式与齐次不变量的计数](04_molien_formula_and_hilbert_series.md)
 5. [对称群的余不变量与单项式基](05_symmetric_group_coinvariant_algebra.md)
 
+6. [带号置换的不变量与反射超平面](06_signed_permutation_invariants_and_jacobians.md)
+7. [二面体不变量与商映射的纤维](07_dihedral_invariants_and_orbit_fibers.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-第四章用有限群的一次项矩阵计数，第五章用单项式基描述对称群的余不变量和分次迹。后续可考察其他反射群的不变量环，再比较有限群与正维代数群的轨道。
+第四章用有限群的一次项矩阵计数，第五章用单项式基描述对称群的余不变量和分次迹。第六、七章计算带号置换群与二面体群的基本不变量、反射超平面和 Jacobian，并给出二面体轨道的纤维。后续可比较有限群与正维代数群的轨道。

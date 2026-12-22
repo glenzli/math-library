@@ -29,6 +29,16 @@
       "title": "第三章　整条分布怎么打分：CRPS 与随机化 PIT"
     },
     {
+      "id": "paired-forecast-scores",
+      "file": "04_paired_forecast_scores.md",
+      "title": "第四章　同一批结局上的评分差有多可靠"
+    },
+    {
+      "id": "dependent-forecast-scores",
+      "file": "05_dependent_forecast_scores.md",
+      "title": "第五章　预测窗口重叠时，平均分的方差从哪里来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

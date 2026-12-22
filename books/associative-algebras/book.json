@@ -54,6 +54,16 @@
       "title": "第八章　满幂等元与模范畴等价"
     },
     {
+      "id": "quiver-representations-and-path-algebras",
+      "file": "09_quiver_representations_and_path_algebras.md",
+      "title": "第九章　箭图表示与道路代数"
+    },
+    {
+      "id": "bound-quivers-and-minimal-resolutions",
+      "file": "10_bound_quivers_and_minimal_resolutions.md",
+      "title": "第十章　带关系的箭图与最小投射分解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

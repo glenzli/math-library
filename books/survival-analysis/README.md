@@ -10,6 +10,8 @@
 2. [风险集如何累加成累计风险](02_nelson_aalen.md)
 3. [两种事件竞争时哪一个先发生](03_competing_risk_incidence.md)
 4. [改变一个风险率会怎样改变另一种结果的发生率](04_competing_risk_discrete_intervention.md)
+5. [两组的故障次数怎样公平比较](05_logrank_test.md)
+6. [不指定基准风险怎样估计风险比](06_cox_partial_likelihood.md)
 
 [习题解答](SOLUTIONS.md)
 

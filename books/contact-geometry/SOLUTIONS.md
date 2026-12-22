@@ -280,3 +280,120 @@ $$
 比较系数，得到 $\dot x=0,\ \dot z=xz,\ \dot P=-Qz,\ \dot Q=-Qx$。因此 $\dot r=-rx$，又由 $-r y=P$ 得 $-\dot r\,y-r\dot y=-r z$，即 $\dot y=z+xy$。直接用 (4.7)，有 $H_y=0,H_x=z,H_z=x$，所以底面的三个速度是 $0,z+xy,xz$；由 (4.11) 的尺度速度为 $-rx$，两边一致。此处 $dP\wedge dx$ 的因子顺序与常见的 $dx\wedge dP$ 相反，因此不能跳过收缩比较而套用未核对符号的坐标公式。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 由命题 5.1，方程是 $dh=(c+a\cos q)\,dq$。若 $h$ 周期，则沿 $0\le q\le2\pi$ 积分给 $0=2\pi c$，所以 $c=0$。反过来 $c=0$ 时，$h(q)=a\sin q+C$ 对任意常数 $C$ 均可；任意两个解的差导数为零，在连通圆上必为常数，所以没有别的解。
+
+真开弧可选不绕回的实坐标 $q$，其上 $cq+a\sin q+C$ 总是一个原函数。若 $c\ne0$，将这个函数在覆盖空间延一周会多出 $2\pi c$，这正是局部公式不能拼成圆上的全局高度的原因。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** Reeb 流固定 $(x,y,p_x,p_y)$，只增加高度。因此弦的底点须满足 $df=dh$。差 $f-h=x(y-1)-2$ 的微分为 $(y-1)\,dx+x\,dy$，故只在 $(0,1)$ 可行。该点 $df=dh=dx+2\,dy$，而 $f=1,\ h=3$，所以唯一的正时间弦是固定底点和余切坐标、从 $z=1$ 到 $z=3$ 的时间 $2$ 的线段。它不是交点；其他底点的斜率不相同，故两张喷流图不相交。
+
+在余切丛中两张投影图在 $(0,1;1,2)$ 相交。以底坐标和余切坐标分解一个切向量，两图的切空间分别是 $u\mapsto(u,D^2f\,u)$ 与 $u\mapsto(u,D^2h\,u)$ 的像。公共向量要求 $(D^2f-D^2h)u=0$，而这个差是
+$$
+\begin{pmatrix}0&1\\1&0\end{pmatrix},
+$$
+可逆。交为零且两图各二维，所以它们的切空间张成整个四维空间，交点横截。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** $\omega(\partial_{x_i},e_j)=\delta_{ij}$，所以 $e_1,e_2$ 是对偶基 $dx_1,dx_2$ 的初始逆像。$\omega(e_1,e_2)=a$，因此引理中的修正是 $b_1=-(a/2)\partial_{x_2}$ 和 $b_2=(a/2)\partial_{x_1}$。得到
+$$
+c_1=\partial_{p_1}+\tfrac a2\partial_{x_2},
+\qquad
+c_2=\partial_{p_2}+\tfrac a2\partial_{x_1}.
+$$
+给 $e_j$ 加一个 $V$ 向量不改变混合配对。直接展开，
+$\omega(c_1,c_2)=-(a/2)+(a/2)=0$；
+对角自配对由交替性为零。$c_1,c_2$ 的竖直投影仍是两根标准基向量，故它们的张成空间是 $V$ 的各向同性补。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 有 $d\beta_s=dx\wedge(dp+s\,dz)$，故 $\beta_s\wedge d\beta_s=dz\wedge dx\wedge dp$，对每个 $s$ 均非零。$x$ 轴的 $p=z=0$，其切向量 $\partial_x$ 被 $\beta_s$ 消掉，所以它是公共 Legendrian。这里 $\dot\beta_s=-z\,dx$，取 $Y_s=-z\,\partial_p$，则 $\beta_s(Y_s)=0$ 且
+$$
+\iota_{Y_s}d\beta_s=z\,dx=-\dot\beta_s.
+$$
+因此它就是 (5.7) 的唯一解；本例的等式在全切空间上都成立，所以比例变化率 $k_s=0$。
+
+微分方程给 $x,z$ 都恒定，而 $p$ 以速度 $-z$ 变化。因此 $\varphi_s(x,p,z)=(x,p-s z,z)$，直接代回 $\varphi_s^*\beta_s=dz-(p-s z+s z)\,dx=\beta_0$。比例恒为 $1$，不是只在零截面上等于 $1$。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** $\widehat\psi$ 的逆由 $\widehat{\psi^{-1}}$ 给出，且它不改变 $z$。对模型点的切向量 $v$，其底点投影经推前变为 $d\psi_q\,d\pi(v)$，新的余切向量作用其上得到
+$$
+\bigl(p\circ(d\psi_q)^{-1}\bigr)\bigl(d\psi_q\,d\pi(v)\bigr)=p(d\pi(v)).
+$$
+因此 $\widehat\psi^*\theta=\theta$，从而严格保持 $\beta_0$。若 $q'=\psi(q)$，导数链式法则给 $df_q\circ(d\psi_q)^{-1}=d(f\circ\psi^{-1})_{q'}$，高度也变为 $(f\circ\psi^{-1})(q')$，所以 $\widehat\psi(j^1f)=j^1(f\circ\psi^{-1})$，这里的等号表示子流形相同。
+
+对任意 $(q',p',z)$，先取 $\widehat\psi^{-1}$ 得 $(q,p'\circ d\psi_q,z)$，再加 $df_q$ 和 $f(q)$，最后取 $\widehat\psi$，余切增量恰为 $d(f\circ\psi^{-1})_{q'}$，高度增量为 $(f\circ\psi^{-1})(q')$。故
+$$
+\widehat\psi\circ T_f\circ\widehat\psi^{-1}=T_{f\circ\psi^{-1}}.
+$$
+喷流图、平移规则和接触形式都随底坐标按同一链式法则变换，不依赖碰巧选中的坐标式。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 在 $\mathbb C^2\setminus\{0\}$ 的极坐标 $(r,u)$ 中，$j(S^3)$ 是图 $r=\rho(u)$，所以 $j$ 是嵌入。取定义函数 $G(r,u)=r-\rho(u)$，有 $Y=\tfrac12 r\partial_r$，故 $dG(Y)=r/2>0$ 于图上，说明横截且由命题 6.1 得接触型。
+
+在 $\lambda$ 的每个分量里代入 $x_j=\rho x_j(u),y_j=\rho y_j(u)$，含 $d\rho$ 的贡献为 $\rho(x_j(u)y_j(u)-y_j(u)x_j(u))\,d\rho=0$，其余项乘 $\rho^2$，所以 $j^*(\lambda|_\Sigma)=\rho^2\alpha_0$，其中 $\alpha_0=\lambda|_{S^3}$。$\alpha_0$ 处处非零，且 $\rho>0$，故严格保持即 $\rho\equiv1$。其他 $\rho$ 仍保持对应的余定向接触平面。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 平直度量给 $E=|p|^2/2$，在 $|p|^2=\rho^2$ 上 $dE(Y)=\rho^2$，所以 $R_\alpha$ 的底点速度为 $p/\rho^2$，$p$ 保持常数。这是以每个时刻的欧氏坐标识别余切和向量分量后的式子。记绕行位移 $D=(m\ell_x,n\ell_y)$。若在正时间 $T$ 沿此有向绕行闭合，必须有 $T p/\rho^2=D$。取范数得到 $T=\rho |D|$，再代回得到唯一的
+$$
+p=\rho D/|D|,\qquad
+T=\rho\sqrt{m^2\ell_x^2+n^2\ell_y^2}.
+$$
+在该方向上，任何正返回位移都对应与 $(m,n)$ 同向成比例的整数对。因为 $m,n$ 互素，由 Bézout 恒等式比例系数必须是正整数。故列出的时间是最小正周期，且任意底点都可作为一条轨道的出发点。将有向绕行反号时，$p$ 反号而周期不变；等价的单位余切轨道的周期乘上 $\rho$ 就是本题的周期。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 第一轴圆是 $z_2=0$，第二轴圆是 $z_1=0$，最小正周期分别为 $3\pi,5\pi$。混合轨道要求 $T/(3\pi)$ 和 $T/(5\pi)$ 都是正整数，最小正时间 $T=15\pi$。这段时间内第一坐标转 $5$ 圈，第二坐标转 $3$ 圈。
+
+当 $T=5\pi$，第二相位回到 $1$，第一相位为 $e^{2\pi i\,5/3}\ne1$。因此不动点恰是 $z_1=0$ 的第二轴圆。当 $T=30\pi$，两个相位都为 $1$，所以整个椭球面都是不动点。这是**指定时间映射**的不动点，不能理解为生成元 $R_\alpha$ 在这些点等于零。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 第一轴圆遍历 $k$ 次的返回映射是乘 $e^{2\pi i k a/b}$ 的实平面旋转；有特征值 $1$ 正好要求 $km/n\in\mathbb Z$。由互素性，最早 $k=n$。同理第二轴圆遍历 $k$ 次的旋转角是 $2\pi k b/a$，最早为 $k=m$。相应作用量分别为 $n\pi a,m\pi b$，两数相等。写 $a=m\ell_0,\ b=n\ell_0$，则共同值为 $\pi mn\ell_0$，正是混合轨道的最小作用量。若 $a/b$ 无理，$ka/b$ 和 $kb/a$ 对任何正整数 $k$ 都不是整数，因此永远不满足这个退化条件。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** $Y$ 在边界朝外，命题 6.1 的体积收缩式表明 $\alpha\wedge d\alpha$ 与给定边界定向同号。Stokes 公式给
+$$
+\int_{\Sigma_{a,b}}\alpha\wedge d\alpha
+=\int_{D_{a,b}} d(\lambda\wedge d\lambda)
+=\int_{D_{a,b}}(d\lambda)^2.
+$$
+在 $(x_1,y_1,x_2,y_2)$ 的标准方向上，$(d\lambda)^2$ 是两倍欧氏四维体积形式。固定 $|z_1|=r$，$z_2$ 可取半径 $\sqrt{b(1-r^2/a)}$ 的圆盘，面积为 $\pi b(1-r^2/a)$；对 $z_1$ 平面的半径积分得到
+$$
+\operatorname{Vol}_4(D_{a,b})
+=2\pi\int_0^{\sqrt a} r\,\pi b(1-r^2/a)\,dr
+=\frac{\pi^2ab}{2}.
+$$
+于是所求为 $\pi^2ab=(\pi a)(\pi b)$，恰好是两条轴圆的最小作用量相乘。这个相等式来自椭球上的积分计算，没有把它当作任意接触流形上的公式。
+
+</div>

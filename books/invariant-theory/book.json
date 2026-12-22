@@ -39,6 +39,16 @@
       "title": "第五章　对称群的余不变量与单项式基"
     },
     {
+      "id": "signed-permutation-invariants-and-jacobians",
+      "file": "06_signed_permutation_invariants_and_jacobians.md",
+      "title": "第六章　带号置换的不变量与反射超平面"
+    },
+    {
+      "id": "dihedral-invariants-and-orbit-fibers",
+      "file": "07_dihedral_invariants_and_orbit_fibers.md",
+      "title": "第七章　二面体不变量与商映射的纤维"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
