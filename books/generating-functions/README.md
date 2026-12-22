@@ -16,9 +16,13 @@
 8. [从二面体着色到无标号图的循环指标](08_cycle_indices_and_graph_enumeration.md)
 9. [带权 Motzkin 路径与形式连分式](09_weighted_motzkin_paths_and_formal_continued_fractions.md)
 10. [从路径中点分解 Hankel 矩阵](10_hankel_moment_factors_and_orthogonal_polynomials.md)
+11. [有理函数的对角线不一定有理](11_rational_diagonals_and_formal_constant_terms.md)
+12. [递推有多项式系数时，生成函数满足什么](12_dfinite_series_and_polynomial_recurrences.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 第九章用带权路径将形式连分式和转移矩阵联系起来，第十章在路径的切点分解 Hankel 矩阵，并反过来由非退化的矩恢复三项递推。讨论系数的渐近大小时，可与《解析组合学》并读。
+
+第十一章连接形式常数项、代数简单根和有理对角线；第十二章证明多项式系数递推等价于微分有限，并用三元对角线分辨代数与微分有限。

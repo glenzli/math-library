@@ -64,6 +64,16 @@
       "title": "第十章　从路径中点分解 Hankel 矩阵"
     },
     {
+      "id": "rational-diagonals-and-formal-constant-terms",
+      "file": "11_rational_diagonals_and_formal_constant_terms.md",
+      "title": "第十一章　有理函数的对角线不一定有理"
+    },
+    {
+      "id": "dfinite-series-and-polynomial-recurrences",
+      "file": "12_dfinite_series_and_polynomial_recurrences.md",
+      "title": "第十二章　递推有多项式系数时，生成函数满足什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

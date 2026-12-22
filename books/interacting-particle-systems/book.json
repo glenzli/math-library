@@ -49,6 +49,16 @@
       "title": "第七章　复制颜色的演化能从祖先倒着读"
     },
     {
+      "id": "zero-range-product-equilibria",
+      "file": "08_zero_range_product_equilibria.md",
+      "title": "第八章　一个格子能住很多粒子，出发率怎样决定平衡"
+    },
+    {
+      "id": "critical-density-and-slow-site-condensation",
+      "file": "09_critical_density_and_slow_site_condensation.md",
+      "title": "第九章　普通站点装不下额外粒子时，一个慢点能留下多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

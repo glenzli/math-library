@@ -49,6 +49,16 @@
       "title": "第七章　重对称陀螺：倾角为什么只在两道坎之间动"
     },
     {
+      "id": "canonical-maps-and-generating-functions",
+      "file": "08_canonical_maps_and_generating_functions.md",
+      "title": "第八章　一个标量函数怎样同时换掉位置与动量"
+    },
+    {
+      "id": "time-dependent-maps-and-hamilton-jacobi",
+      "file": "09_time_dependent_maps_and_hamilton_jacobi.md",
+      "title": "第九章　选一套会动的坐标，让运动本身停下来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

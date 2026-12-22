@@ -49,6 +49,16 @@
       "title": "第七章　同一束光为什么会换频率，也会换方向"
     },
     {
+      "id": "four-momentum-and-mass-shell",
+      "file": "08_four_momentum_and_mass_shell.md",
+      "title": "第八章　能量和动量为什么必须一起换坐标"
+    },
+    {
+      "id": "center-of-momentum-and-two-body-kinematics",
+      "file": "09_center_of_momentum_and_two_body_kinematics.md",
+      "title": "第九章　两件东西合在一起，静质量还是直接相加吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

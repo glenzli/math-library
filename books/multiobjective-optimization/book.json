@@ -49,6 +49,16 @@
       "title": "第七章　参考点剖面与近似前沿的证书"
     },
     {
+      "id": "adaptive-epsilon-front-certification",
+      "file": "08_adaptive_epsilon_front_certification.md",
+      "title": "第八章　在哪段前沿上值得多算一个点"
+    },
+    {
+      "id": "dominated-hypervolume-and-stability",
+      "file": "09_dominated_hypervolume_and_stability.md",
+      "title": "第九章　支配超体积能衡量什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

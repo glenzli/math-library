@@ -13,6 +13,8 @@
 5. [黏性怎样改变速度和涡量的能量账](05_viscous_energy_and_enstrophy_decay.md)
 6. [想推动一小块流体，力是从哪里传进去的](06_newtonian_stress_and_momentum_balance.md)
 7. [壁面不漏水，为什么还没有说完边界条件](07_wall_conditions_and_viscous_power.md)
+8. [截下有限个波，怎样构造真正的二维黏性流](08_galerkin_construction_of_periodic_viscous_flow.md)
+9. [两份初态相同的流，为什么不会走散](09_uniqueness_and_energy_of_periodic_viscous_flow.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 与偏微分方程、向量场和外微分、经典力学的守恒及泛函分析接续。
 
-第六章从随流区域的力与动量平衡推导牛顿流体方程；第七章比较无滑移、自由滑移与有摩擦的滑移，并把壁面功率算进能量账。弱解、存在性与正则性是后续主题，本册目前所推导的能量等式针对光滑解。
+第六章从随流区域的力与动量平衡推导牛顿流体方程；第七章比较无滑移、自由滑移与有摩擦的滑移，并把壁面功率算进能量账。第八章用傅里叶截断构造二维周期黏性流；第九章恢复能量等式和压力，并证明这一正则类内的唯一性。壁面上的存在性和更低正则的初值需另外讨论。

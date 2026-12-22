@@ -688,3 +688,87 @@ $$
 **练习 11.5 解答。** 在二阶矩有限条件下，第一问的极限是 $\mathbb P({\rm Exp}(\text{均值 }\theta)>a)=e^{-a/\theta}$。对固定 $M$，任取 $a>0$，充分小的 $\varepsilon$ 都有 $\varepsilon M<a$，故 $\mathbb P(W_\varepsilon\le M)\le\mathbb P(\varepsilon W_\varepsilon\le a)$。右边的极限为 $1-e^{-a/\theta}$，再令 $a\downarrow0$ 得左边趋零。换成固定时间阈值，在重标坐标里的阈值趋于零，所以不能把 $M$ 直接代进重标极限。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解 12.1。** 在 $[0,1]$ 上 $x$ 斜率为 $-2$，到 $t=1/2$ 刚到零；此后至 $1$，$L_x=2t-1$，反射后为零。到 $t=1$ 时运行最低值为 $-1$。随后 $x$ 在 $[1,2]$ 回升，$L_x=1$，反射后从零升至 $3/2$。在最后一段 $x(t)=1/2-(5/2)(t-2)$，它到 $t=13/5$ 才再次达到记录 $-1$；到此之前 $L_x=1$，之后 $L_x=-x$，反射后再次为零。故 $L_x$ 的节点值为 $(0,1,1,2)$，斜率改变在 $1/2,1,13/5$；$\Gamma x$ 的节点值为 $(1,0,3/2,0)$，斜率改变在 $1/2,1,2,13/5$。若仅连接反射后的节点，在 $t=1/2$ 会得到 $1/2$ 而非零，漏掉了节点之间已经清空并保持空闲的事实。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解 12.2。** 写 $L=L_x$，并置 $\widetilde x(t)=y(s)+x(s+t)-x(s)$，$\widetilde L(t)=L(s+t)-L(s)$。则 $\widetilde x(0)=y(s)\ge0$、$\widetilde L(0)=0$，而
+$$
+\widetilde x(t)+\widetilde L(t)=y(s+t).
+$$
+$\widetilde L$ 非降，只在 $y(s+t)=0$ 处增加，这两个条件从原补偿直接继承。由引理 12.1 的唯一性，$\widetilde L=L_{\widetilde x}$，故 $y(s+t)=\Gamma\widetilde x(t)$，证明了重启公式。不需要知道从零时刻到 $s$ 的具体路径，当前反射值已包含要传递给未来的状态。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解 12.3。** 两个均值都为 $m=2$。服务偏差是 $\pm1$，间隔偏差是 $\pm3/2$，故由独立性 $\sigma^2=1+9/4=13/4$。改间隔后利用率为 $\rho_\varepsilon=2/(2+\varepsilon)$。同一条插值路径从乘 $\varepsilon$ 变为乘 $1-\rho_\varepsilon$，整体相差常数 $(1-\rho_\varepsilon)/\varepsilon=1/(2+\varepsilon)\to1/2$，不改变时间节点。故新极限是 $\tfrac12\Gamma(w+(\sqrt{13}/2)B-t)$，也可由反射公式的正齐次性写成 $\Gamma(w/2+(\sqrt{13}/4)B-t/2)$。这里 $w$ 仍指原来乘 $\varepsilon$ 时的尺度初值。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解 12.4。** $Z_k=0$，所以递推每次减 $\varepsilon$，直至截断为零，即 $W_n^{(\varepsilon)}=(W_0^{(\varepsilon)}-n\varepsilon)_+$，节点的重标值为 $(\varepsilon W_0^{(\varepsilon)}-t_n)_+$。曲线 $t\mapsto(\varepsilon W_0^{(\varepsilon)}-t)_+$ 对时间的 Lipschitz 常数不超过一，故它与节点线性插值在每个间隔差至多 $\varepsilon^2$，再用 $\varepsilon W_0^{(\varepsilon)}\to w$ 即得统一收敛。即使 $A_k=S_k$ 的共同分布并非常数，各边缘方差都正，由完全相关，$\operatorname{Var}(S_k-A_k)=0$。驱动项取决于差的方差，不能由边缘方差分别为正推出。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解 12.5。** 不含初值的插值部分和仍由 Donsker 定理收敛；它在每个 $\varepsilon$ 与 $\varepsilon W_0^{(\varepsilon)}$ 独立。两边边缘弱收敛，所以联合律（乘积律）也收敛到两个极限边缘的乘积。故可取 $U$ 与 $B$ 独立，连续相加得到驱动路径极限 $U+\sigma B(t)-t$。再按 (12.2) 反射，网格插值误差仍由相同的 $\varepsilon\max|Z_k-\varepsilon|$ 控制，与初值无关。所求极限为 $\Gamma(U+\sigma B(t)-t)$，而不是把改变后的初值换成它的期望。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解 13.1。** 练习 12.3 给 $\sigma^2=13/4$，故 (13.3) 的率 $2/\sigma^2=8/13$、极限均值为 $13/8$，是 $\varepsilon W_\varepsilon^*$ 的极限分布参数。又 $(1-\rho_\varepsilon)/\varepsilon\to1/2$，由 Slutsky 定理，另一种重标等待的极限是在分布上将前一个指数变量乘 $1/2$，因此率变为 $16/13$、极限均值变为 $13/16$。这一步只是缩放一个已经得到的分布，并没有自动证明任一族实际均值也收敛。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解 13.2。** 这里 $\sigma^2=2$，因而指数鞅的参数是 $\theta=1$。取 $a=b=\log2$，在命题 13.3 的退出公式中得 $p=(1-1/2)/(2-1/2)=1/3$。没有下方障碍时，曾到 $b$ 的概率是 $e^{-b}=1/2$。两个事件不同：在第一种计法中，先到达下界的路径立即被判失败；在第二种计法中，从下界回升后到达上界也成功。数值差 $1/2-1/3=1/6$ 正是后一种额外路径的概率。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解 13.3。** 固定 $0<c<2/\sigma^2$。有界的 $Z_0$ 允许用一致可控的三阶余项展开指数，且 $\mathbb EZ_0=0$，所以
+$$
+\mathbb E e^{c\varepsilon(Z_0-\varepsilon)}
+=1+\varepsilon^2\big(c^2\sigma^2/2-c\big)+O(\varepsilon^3).
+$$
+二阶系数为负，充分小 $\varepsilon$ 时满足所求不等式。以 $\theta=c\varepsilon$ 在第六章的指数超鞅界中取等待门槛 $b/\varepsilon$，得 $\mathbb P(\varepsilon W_\varepsilon^*\ge b)\le e^{-cb}$，$b>0$。对 $k=1,2$，由 Tonelli 定理，非负随机变量 $V$ 满足 $\mathbb E V^k=k\int_0^\infty b^{k-1}\mathbb P(V>b)\,\mathrm db$。重标等待依分布趋于连续的指数律，逐点尾概率收敛；统一的指数尾使这两个积分可用支配收敛。因此均值趋于 $\sigma^2/2$、二阶矩趋于 $2(\sigma^2/2)^2$，方差趋于 $(\sigma^2/2)^2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解 13.4。** 用同一条 Brownian 路径构造 $R^x$ 和 $R^{x'}$，由 (12.2) 有 $|R^x(h)-R^{x'}(h)|\le2|x-x'|$。$x'\to x$ 时由 $f$ 连续且有界，支配收敛给 $P_h f(x')\to P_h f(x)$。由重启公式，$R^0(t+h)$ 是从 $R^0(t)$ 反射未来增量；Brownian 的未来增量独立于过去，且具有同分布的增量过程。因此 $\mathbb E f(R^0(t+h))=\mathbb E P_h f(R^0(t))$。当 $t\to\infty$，$R^0(t)$ 与 $R^0(t+h)$ 都弱趋 (13.3) 的指数分布 $\pi$。因为 $P_h f$ 有界连续，可在两边分别取极限，得 $\int f\,\mathrm d\pi=\int P_h f\,\mathrm d\pi$。对任意有界连续 $f$ 都成立，故 $\pi$ 不变。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解 13.5。** 记 $Z_k=S_k-A_k$、$\varepsilon_\delta=m\delta/(1-\delta)$。将实际净输入加回其漂移，得到居中增量
+$$
+\widetilde Z_k^{(\delta)}=S_k-A_k/(1-\delta)+\varepsilon_\delta
+=Z_k-\frac{\delta}{1-\delta}(A_k-m).
+$$
+把它们置于同一列基础输入对上。在 $n\le N_\delta=\lceil T/\varepsilon_\delta^2\rceil$ 的窗口内，由 Kolmogorov 最大不等式，重标后两种居中部分和之差超过任意 $\eta>0$ 的概率不超过
+$$
+\frac{\varepsilon_\delta^2 N_\delta}{\eta^2}\left(\frac{\delta}{1-\delta}\right)^2\operatorname{Var}(A).
+$$
+这随 $\delta\downarrow0$ 趋零，线性插值上的差也不超过节点最大差。因此实际居中输入与基础输入具有同一个有限窗口扩散极限。漂移项按 $\varepsilon_\delta$ 重标正是 $-t$。此外，$\operatorname{Var}(\widetilde Z_k^{(\delta)})$ 当 $\delta$ 足够小时一致有界；(13.1) 的推导只用了行内独立居中、方差与该行负漂移，把 $\sigma^2$ 换成这个统一界即可继续控制无限时间截断。故 $\varepsilon_\delta W_\delta^*$ 仍有均值参数为 $\sigma^2/2$ 的指数极限，其中
+$\sigma^2=\operatorname{Var}(S)+\operatorname{Var}(A)=\operatorname{Var}(S)+m^2=\mathbb E S^2$。
+最后 $\delta/\varepsilon_\delta=(1-\delta)/m\to1/m$，所以 $\delta W_\delta^*$ 的指数极限均值为 $\mathbb E S^2/(2m)$，与第十一章的参数吻合。
+
+</div>

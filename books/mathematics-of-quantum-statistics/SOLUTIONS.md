@@ -531,3 +531,84 @@ $$
 **练习 7.5 解答。** 写 $w_j=W((E_j-\mu(T))/T)$，其中 $W(x)\le e^{-|x|}$。能隙条件给 $w_j\le e^{-\eta/T}$。由于模式数与能量固定有限，(7.3) 的括号在零与 $\sum_jE_j^2w_j$ 之间，故得所需界。三维连续态密度在费米能附近为正，任意窄的费米面带仍有模式可贡献，不能有这个固定正能隙；前者的贡献是积分体积量级 $T$，两结论针对不同的谱极限。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** $K_{11}=K_{22}=(3/4+1/4)/2=1/2$，$K_{12}=K_{21}=(3/4-1/4)/2=1/4$。两个位置全占据的概率是行列式 $1/4-1/16=3/16$。各自均值都是 $1/2$，协方差为 $3/16-1/4=-1/16$。全占据的概率也可在模式端独立计算为 $(3/4)(1/4)$，因为两个粒子时位置上没有别的结果。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 此时 $K=uu^*$，故 $K_A=u_Au_A^*$。若 $u_A\ne0$，$u_A$ 是唯一非零谱方向，特征值 $\lambda=\|u_A\|_2^2=\sum_{x\in A}|u_x|^2$，其他方向的特征值皆零。因此 $N_A\sim\operatorname{Bernoulli}(\lambda)$，其方差 $\lambda(1-\lambda)$。若 $u_A=0$（包括窗口为空），限制核没有非零特征值，计数恒为零。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** $K=K^*=K^2$ 给出 $K_{xx}=\sum_yK_{xy}K_{yx}=\sum_y|K_{xy}|^2$。去掉 $y=x$ 项得到 $\sum_{y\ne x}|K_{xy}|^2=K_{xx}(1-K_{xx})=\operatorname{Var}(n_x)$；由 (8.2) 可知所求协方差和是其相反数。也就是说，单个位置与总粒子数的协方差为零。这与投影核的全部特征值均为零或一对应：总粒子数恒等投影秩。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 对 $x,y\in\{0,1,2\}$，
+$$
+K_{xy}=\frac13\left(1+\frac12e^{2\pi i(x-y)/3}\right).
+$$
+对角元是 $1/2$；$x\ne y$ 时余弦为 $-1/2$，故 $|K_{xy}|^2=(1+1/4-1/2)/9=1/12$。一对同时占据的概率是 $1/4-1/12=1/6$。全环的谱是已给出的 $(1,1/2,0)$，因此总数是 $1+\operatorname{Bernoulli}(1/2)$，等概率取一和二。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 对 $A\subset R$，把 $x$ 排在首位，由 (8.1) 及块行列式消元，
+$$
+\mathbb P(A\subset X\mid n_x=1)=\frac{\det K_{A\cup\{x\}}}{p}
+=\det\left(K_A-\frac{K_{A,x}K_{x,A}}p\right).
+$$
+这恰是新核在 $A$ 上的子式。对任一 $R$ 上的向量 $b$，把它和 $x$ 处的标量 $a=-K_{x,R}b/p$ 组成向量，则原核的二次型是 $b^*(K_R-K_{R,x}K_{x,R}/p)b$，故它非负。同时减去的是正半定秩至多一的矩阵，所以新核不超过 $K_R\le I$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** $K(0)=1/2$、$K(1)=1/\pi$、$K(2)=0$，所以由 (9.2)，两个方差分别是 $1/2-2/\pi^2$ 和 $3/4-4/\pi^2$。位置 $0,1$ 同时占据的概率为 $1/4-1/\pi^2$；除以 $\mathbb P(n_0=1)=1/2$，得到条件概率 $1/2-2/\pi^2$，低于无条件概率 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 全环的 $K_L$ 投向恰被填满的 $2m_L+1$ 个正交频率；谱中这许多个一，其余为零。式 (8.3) 给生成函数 $t^{2m_L+1}$，所以总数没有随机性，方差为零。式 (9.4) 先让 $L$ 趋于无穷而保持窗口长度不变，随后在所得的极限分布中才让窗口增长；取整个环不是这种次序。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 若 $r\ne0$，$\sin(\pi(1-\alpha)r)=-(-1)^r\sin(\pi\alpha r)$；对 $r=0$，核值为 $1-\alpha$。记窗口上的 $D_{xx}=(-1)^x$，可逐项看出
+$$
+K_{1-\alpha,A}=D(I-K_{\alpha,A})D .
+$$
+因此两者谱的对应是 $\lambda_j\mapsto1-\lambda_j$。在填充率 $\alpha$ 下，窗口空位数 $\ell-N_\ell$ 按 (8.3) 是参数 $1-\lambda_j$ 的独立伯努利和；在填充率 $1-\alpha$ 下，粒子数也是同一分布。这里说的是窗口计数，不需要给每个独立谱变量指定一个位置。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 固定任一 $\ell$，有限压缩矩阵的极限仍满足 $0\le K_{\alpha,A}\le I$。式 (8.3) 随有限环取极限，给独立伯努利变量 $B_{\ell j}$ 的和与 $N_\ell$ 同分布，参数为有限窗口压缩谱。令 $X_{\ell j}=B_{\ell j}-\mathbb E B_{\ell j}$，则 $\sum_j\operatorname{Var}X_{\ell j}=\sigma_\ell^2=\operatorname{Var}N_\ell\to\infty$，且 $|X_{\ell j}|\le1$。对每个 $\epsilon>0$，当 $\ell$ 大到 $\epsilon\sigma_\ell>1$ 时，所有 Lindeberg 尾项 $\mathbb E[X_{\ell j}^2\,1_{\{|X_{\ell j}|>\epsilon\sigma_\ell\}}]$ 恒零。因此 Lindeberg 定理适用；再用均值 $\alpha\ell$ 得所求标准正态极限。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** $\int f=a$，$\int f^2=a^2+b^2/2$，所以线性项为 $\ell(a(1-a)-b^2/2)$。傅里叶积分给 $K_f(0)=a$、$K_f(1)=K_f(-1)=b/2$，其他系数零。因为 $\min(1,\ell)=1$，跨界项恒为 $2(b/2)^2=b^2/2$。故
+$$
+\operatorname{Var}(N_\ell)=\ell a(1-a)-\frac{\ell-1}{2}b^2.
+$$
+特取 $\ell=1$，仅剩一处的伯努利方差 $a(1-a)$，亦可直接核对。
+
+</div>

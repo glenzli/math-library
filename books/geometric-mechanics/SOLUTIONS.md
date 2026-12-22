@@ -450,3 +450,81 @@ $$
 靠近任一端点，$E_{\rm red}-V(\theta)$ 与到该端点的距离同阶，逆平方根可积。该时间之后倾角与其速度返回，但仍需按式（7.3）积分出两个循环角。它们通常不是各自增加 $2\pi$ 的整数倍，因而不能把倾角往返时间直接报成姿态周期。
 
 </div>
+
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**8.1** 用第二种公式得 $p=P+aq$、$Q=q$，故 $P=p-aq$，其逆由 $q=Q,\ p=P+aQ$ 给出。混合偏导 $S_{qP}=1$。因 $dQ=dq$，直接算 $p\,dq-P\,dQ=aq\,dq=d(aq^2/2)$。注意原函数 $aq^2/2$ 是 $S-QP$，而不是整个第二种生成函数 $S$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**8.2** $p=cQ,\ P=-cq$，所以 $Q=p/c,\ P=-cq$。以 $(q,p)$ 排序，导数矩阵是 $\begin{pmatrix}0&1/c\\-c&0\end{pmatrix}$，可逆。直接有 $dQ\wedge dP=(dp/c)\wedge(-c\,dq)=dq\wedge dp$。图上 $P=-cq$ 使 $(q,P)$ 的投影没有开内点，因此不是图的局部坐标；第二种生成函数不会产生这一张图。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**8.3** $\sum_i dQ^i\wedge dP_i=\sum_i dq^i\wedge dp_i+\sum_{i,j}A_{ij}dq^i\wedge dq^j$。对 $i<j$，末项的对应系数是 $A_{ij}-A_{ji}$，所以保持辛形式恰当 $A$ 对称。此时 $S(q,P)=q^\top P-\tfrac12 q^\top A q$，给 $p=P-Aq$、$Q=q$，即所求变换。混合偏导为 $I$，没有混合坐标奇点。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**8.4** $P=p-hq,\ Q=q+hP$，所以更新矩阵为 $\begin{pmatrix}1-h^2&h\\-h&1\end{pmatrix}$。代入先得
+$$
+Q^2+P^2-hQP=q^2+hqP+P^2=(P+hq)^2+q^2-hq(P+hq)
+=p^2+q^2-hqp.
+$$
+由于 $|qp|\le(q^2+p^2)/2$，在 $|h|<2$ 时不变量始终至少为 $(1-|h|/2)(q^2+p^2)$，所以所有迭代模长有统一上界。然而从 $(q,p)=(0,1)$ 出发，一步得 $(h,1)$，原能量由 $1/2$ 变成 $(1+h^2)/2$，非零步长时并不保持原能量。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**8.5** $p=P^2/2,\ Q=qP$，且 $S_{qP}=P$。在 $p>0$ 可分别选 $P=\sqrt{2p}$ 或 $P=-\sqrt{2p}$，然后令 $Q=qP$。两支分别取到 $P>0$ 或 $P<0$，逆写成 $q=Q/P,\ p=P^2/2$。二者各自光滑、正则，却对相同 $(q,p)$ 给不同的 $P$，故不能不选支就定义单值变换。到 $p=0$ 时 $P=0$，混合偏导退化，也没有上述逆。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**9.1** 生成函数给 $p=P,\ Q=q-at$，且 $S_t=-aP$。由定理 9.1 得
+$$
+K=\frac{P^2}{2m}+V(Q)-aP,\qquad \dot Q=P/m-a,\quad \dot P=-V'(Q).
+$$
+再用 $q=Q+at,\ p=P$，得到 $\dot q=p/m,\ \dot p=-V'(q-at)$，与旧 Hamilton 方程相同。若漏掉 $-aP$，速度的第一条就会多出 $a$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**9.2** $S_q=P,\ S_t=-P^2/(2m)$，故（9.3）成立，同时 $S_{qP}=1$ 不退化。由 $Q=S_P=q-tP/m$ 得 $(Q,P)=(a,b)$ 在全程为常数，于是 $q(t)=a+tb/m,\ p(t)=b$。在整条一维相空间上，这个混合坐标在每个有限 $t$ 都可逆，没有振子实例那样的时刻退化。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**9.3** 例题的轨迹给出 $t=\pi/2$ 时 $q=P,\ p=-Q$，因此 $(Q,P)=(-p,q)$。第一种生成函数 $F(q,Q)=-qQ$ 有 $p=F_q=-Q,\ P=-F_Q=q$，并有 $F_{qQ}=-1\ne0$。第二种需要 $(q,P)$ 在图上独立，但该时刻 $q=P$，所以它不是一套局部坐标。切换生成函数类型不改变轨迹的连续性。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**9.4** $E=p_0^2/(2m)+a q_0$。在正支 $p(q)=\sqrt{2m(E-aq)}>0$ 上，$dp/dq=-am/p$，所以
+$$
+\int_{q_0}^q\frac{m}{p(s)}\,ds=\frac{p_0-p(q)}{a}.
+$$
+因初时 $q=q_0,t=0$，（9.7）给 $Q=0$，故飞行时间为 $(p_0-p(q))/a$，即 $p(t)=p_0-at$。它和 $\dot p=-a$ 完全一致。当 $t=p_0/a$ 时 $p=0,\ q=E/a$，正支抵达转向点；之后不能再用这个取正平方根的混合坐标继续轨迹。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**9.5** $S_q,S_P,S_{qP}$ 都不受只随时间变化的项影响，所以相空间变换及其局部可逆性完全不变。而 $S_t$ 变成 $S_t+r'$，定理 9.1 使新 Hamilton 量从 $K$ 变成 $K+r'$。若原 $K(t,Q,P)=\kappa(t)$，取 $r(t)=-\int_{t_0}^t\kappa(s)\,ds$，则新的 $K$ 为零，正是式（9.3）；混合偏导仍可逆，故得到完全积分。
+
+</div>

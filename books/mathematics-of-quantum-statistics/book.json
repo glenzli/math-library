@@ -49,6 +49,16 @@
       "title": "第七章　费米占据的涨落与固定平均粒子数的响应"
     },
     {
+      "id": "fermion-site-correlations-and-determinantal-counts",
+      "title": "第八章　能量模式各自占据，换到位置上为什么会反相关",
+      "file": "08_fermion_site_correlations_and_determinantal_counts.md"
+    },
+    {
+      "id": "fermi-sea-sine-kernel-and-number-fluctuations",
+      "title": "第九章　零温费米海里，一段格子的粒子数涨落有多大",
+      "file": "09_fermi_sea_sine_kernel_and_number_fluctuations.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

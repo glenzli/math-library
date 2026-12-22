@@ -49,6 +49,16 @@
       "title": "第七章　振动模式在哪里聚集，谱隙里又能留下什么"
     },
     {
+      "id": "alternating-springs-and-bulk-winding",
+      "file": "08_alternating_springs_and_bulk_winding.md",
+      "title": "第八章　同样的振动谱带，为什么还要看振幅的相位"
+    },
+    {
+      "id": "spring-termination-and-edge-modes",
+      "file": "09_spring_termination_and_edge_modes.md",
+      "title": "第九章　把链切开以后，谱隙里的振动能留在端点吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

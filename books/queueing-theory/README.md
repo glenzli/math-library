@@ -17,6 +17,8 @@
 9. [让一类工单先做，另外一类会等多久](09_nonpreemptive_priority_waiting.md)
 10. [开放 Jackson 网络的乘积形式](10_open_jackson_network_product_form.md)
 11. [M/G/1 的平稳重交通极限](11_mg1_stationary_heavy_traffic_limit.md)
+12. [等待路径怎样反射成 Brownian 扩散](12_reflection_and_single_server_diffusion.md)
+13. [让观察窗走到无穷：平稳等待的指数极限](13_stationary_heavy_traffic_via_suprema.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -24,4 +26,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第八章构造连续时间工作量，并给出 Poisson 到达观察与时间观察的关系。第九章讨论非抢占双类优先：区分到达前残余、既有等待与后来的高级工作。第十章由全局平衡证明开放 Jackson 网络的乘积形式；第十一章用两条证法得到 M/G/1 的平稳重交通指数极限。接下来可研究一般到达的扩散近似及多站临界负载。
+第八章构造连续时间工作量，比较 Poisson 到达观察与时间观察；第九章讨论非抢占双类优先，第十章证明开放 Jackson 网络的乘积形式。第十一章从 M/G/1 的变换得到平稳重交通极限；第十二、十三章由反射映射处理一般到达的有限窗口扩散近似，再控制无限时段的最大值，证明一类一般到达的平稳指数极限。

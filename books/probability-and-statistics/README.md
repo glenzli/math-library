@@ -22,6 +22,8 @@
 14. [点假设的似然比、得分与 Wald 检验](14_likelihood_ratio_score_and_wald_tests.md)
 15. [多类频数偏了多少才不寻常](15_multinomial_goodness_of_fit.md)
 16. [列联表中，分清边际比例与相互关联](16_contingency_table_independence.md)
+17. [秩和、并列与精确置换检验](17_rank_sum_and_exact_permutation.md)
+18. [配对随机化、翻号与抽样尾秩](18_paired_randomization_and_monte_carlo_p_values.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -30,7 +32,7 @@
 
 ## 继续阅读
 
-第十五章用多项频数的投影解释拟合优度检验的自由度，并区分近似与精确尾概率；第十六章扣除估计边际造成的变化，再讨论小型表格的条件精确检验。
+第十五章用多项频数的投影解释拟合优度检验的自由度，并区分近似与精确尾概率；第十六章扣除估计边际造成的变化，再讨论小型表格的条件精确检验。第十七、十八章分别从标签可交换性与配对实验设计推导有限样本检验，并解释有并列和只抽部分分配时怎样计算尾概率。
 
 概率的测度化将与数学分析续册并读。
 

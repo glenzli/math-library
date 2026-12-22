@@ -14,6 +14,8 @@
 6. [选带宽时，别让一个点给自己打分](06_leave_one_out_bandwidth_selection.md)
 7. [最近邻回归与随机半径](07_nearest_neighbor_regression.md)
 8. [最近邻密度、覆盖概率与边界](08_nearest_neighbor_density_and_coverage.md)
+9. [正交级数密度、整体风险和非负投影](09_orthogonal_series_density_and_projection.md)
+10. [最小二乘密度选型与独立验证](10_least_squares_density_selection_and_holdout.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,3 +24,5 @@
 各章从所需先修与可检验的例子出发。
 
 第三至六章处理从核回归到随机设计和带宽选择；第七、八章令窗口随样本位置自动开合，分别控制最近邻回归的偏差和密度估计中随机体积的误差。
+
+第九章为正交投影密度给出精确整体风险和非负修正，第十章从无偏留一评分走到独立验证的有限样本选择保证。

@@ -564,3 +564,96 @@ $$
 按第四章，合成速度 $b_*=(b_1+b_2)/(1+b_1b_2)$，而 $\gamma_*=\gamma_1\gamma_2(1+b_1b_2)$（把 $b_*$ 代进 $1-b_*^2$，且 $1+b_1b_2>0$）。这使总倍率等于 $\gamma_*(1-b_*\mu)$。取 $b_2=-b_1$ 得 $b_*=0$，倍率为 $1$；由式（6.1）两矩阵互逆，整个光波向量复原，所以不只频率，全部传播方向也回到原值。
 
 </div>
+
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**8.1** $\gamma=1/\sqrt{1-(3/5)^2}=5/4$，故 $E=5mc^2/4$、$p_\parallel=3mc/4$，动能为 $mc^2/4$。有 $E^2-c^2p_\parallel^2=(25/16-9/16)m^2c^4=m^2c^4$。用 $b=3/5,\ \gamma_b=5/4$ 代入（8.3），得 $p_\parallel'=0,\ E'=mc^2$，这是粒子的静止系。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**8.2** 由质量壳和题给方向，$p_\parallel=-4mc/3$，故旧系速度为 $-4c/5$。取 $b=3/5$ 后，
+$$
+\frac{E'}{mc^2}=\frac54\left(\frac53+\frac45\right)=\frac{37}{12},\qquad
+\frac{p_\parallel'}{mc}=\frac54\left(-\frac43-1\right)=-\frac{35}{12}.
+$$
+所以新速度为 $-35c/37$。质量壳仍由 $37^2-35^2=12^2$ 核对；新系向正向走，使它读出的负向速度模增大但仍小于 $c$。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**8.3** 原轴向动量为零，第二轴动量为 $E/c$。新系 $\gamma_b=5/4$，由（8.3）得 $E'=5E/4$、$\mathbf p'=(-3E/(4c),E/c)$。其模为 $5E/(4c)=E'/c$，核对了无质量壳。除以动量模得方向 $(-3/5,4/5)$，与（7.3）从光波相位算出的方向一致。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**8.4** 从 $dp/dt=f$ 和静止初值得 $p(t)=ft$。由（8.2）的正根及速度公式，
+$$
+E(t)=\sqrt{m^2c^4+c^2f^2t^2},\qquad
+v(t)=\frac{c^2ft}{\sqrt{m^2c^4+c^2f^2t^2}}.
+$$
+直接对根式求导，$dE/dt=fv(t)$，所以三力从零时刻做的功为
+$$
+\int_0^t f v(s)\,ds=E(t)-mc^2.
+$$
+在任一有限时刻速度都小于 $c$；动量则随 $t$ 线性增大。这里的“恒定”指给定坐标系的 $dp/dt$，不是说沿固有时的四力向量各分量恒定。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**8.5** 由 $g(P,W)=mc(\cosh\eta\cosh\zeta-\sinh\eta\sinh\zeta)=mc\cosh(\eta-\zeta)$，得 $E_W=mc^2\cosh(\eta-\zeta)$。取观察者静止系的正向单位轴 $S_W=(\sinh\zeta,\cosh\zeta)$，有 $g(S_W,W)=0,\ g(S_W,S_W)=-1$，故有符号空间动量为 $-g(P,S_W)=mc\sinh(\eta-\zeta)$。$\cosh$ 在零处唯一取最小 $1$，因此恰当 $\eta=\zeta$ 时能量最小，且动量为零。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**9.1** 三种情形总能量皆为 $2e$。同向时总动量模为 $2e/c$，所以 $M=0$，没有质心系。反向时总动量为零，故 $M=2e/c^2$，旧系已是质心系。正交时总动量模为 $\sqrt2\,e/c$，故 $M=\sqrt2\,e/c^2$，有质心系，且其速度大小是 $c^2(\sqrt2\,e/c)/(2e)=c/\sqrt2$，方向沿两个光子动量的和。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**9.2** 动粒子 $\gamma=5/4$，和静止粒子相加得 $E=9mc^2/4,\ p_\parallel=3mc/4$，故
+$$
+M=\frac{\sqrt{81-9}}4\,m=\frac{3\sqrt2}{2}\,m,\qquad v_*=\frac c3 .
+$$
+质心系中两粒子动量反向等模，质量又相同，由质量壳它们能量相等，因此每个能量为 $Mc^2/2=3\sqrt2\,mc^2/4$。也可用（8.3）计算原先静止的粒子：$b=1/3$ 给 $\gamma_b=3/(2\sqrt2)$，所以 $E'=3\sqrt2\,mc^2/4$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**9.3** $4m>m+2m$，所以定理 9.3 的构造可用。代入（9.3）得到
+$$
+E_{1*}=\frac{13}{8}mc^2,\qquad E_{2*}=\frac{19}{8}mc^2,\qquad
+p_*=\frac{\sqrt{105}}8mc.
+$$
+因为 $(16-9)(16-1)=105$，且 $13^2-105=8^2,\ 19^2-105=16^2$，两个质量壳都可核对。质心系中总四动量固定为 $(Mc,\mathbf0)$，故这些数只由 $M,m_1,m_2$ 决定；若要求实验系中的分量，才需要给出两系相对运动及出射方向。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**9.4** 静止一方时用（9.5）得 $K_{A,\min}=(9-4)mc^2/2=5mc^2/2$。移动一方的总能量为 $7mc^2/2$，动量由质量壳给出 $3\sqrt5\,mc/2$。两者总能量为 $9mc^2/2$，故质心速度大小为 $(\sqrt5/3)c$，方向与移动一方相同。若两方相向且等能，使旧系已经是质心系，最少需要总能量 $3mc^2$，各份总能量 $3mc^2/2$，故各自动能只需 $mc^2/2$。这两个门槛分属不同的总动量条件。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**9.5** 若 $M=m$，质心总能量是 $mc^2$，单有质量粒子的能量就至少是 $mc^2$，没有给非零光子留下正能量，故不可行。若 $M=2m$，由（9.3）得
+$$
+E_{\gamma*}=\frac{3}{4}mc^2,\qquad p_*=\frac{3}{4}mc,\qquad
+E_{m*}=\frac54 mc^2.
+$$
+两能量相加确为 $2mc^2$，且有质量粒子满足 $(5/4)^2-(3/4)^2=1$，光子满足 $E_{\gamma*}=cp_*$。
+
+</div>

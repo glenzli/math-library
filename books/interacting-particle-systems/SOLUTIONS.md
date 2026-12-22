@@ -489,3 +489,105 @@ $$
 括号严格递增，初值 $-1/(n-1)$，极限一；因为 $0<p<1$，协方差在 $t=\tfrac n2\log[n/(n-1)]$ 处恰为零，此前负、此后正。负的开始值来自固定总数的抽取约束，正的后期值来自祖先合并。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 两站权重分别为 $1/k!$ 与 $1/(2^\ell\ell!)$。对总数 $M$，二项式定理给出
+$$
+Z_{2,M}=\sum_{k=0}^M\frac{(1/2)^{M-k}}{k!(M-k)!}=\frac{(3/2)^M}{M!}.
+$$
+于是 $\eta_1$ 是参数 $3$ 与 $2/3$ 的二项变量，取 $0,1,2,3$ 的概率依次为 $1/27,6/27,12/27,8/27$。$\mathbb E g_1(\eta_1)=\mathbb E\eta_1=2$，而 $\mathbb E g_2(\eta_2)=2(3-2)=2$；两者也都等于 $Z_{2,2}/Z_{2,3}=2$。若共同边权为 $p_{12}>0$，边的两向平均流量都是 $2p_{12}$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 三个 $(2,0,0)$ 的排列与三个 $(1,1,0)$ 的排列各有同一权重一。$\eta_1=0,1,2$ 的配置分别有 $3,2,1$ 个，故对应概率为 $1/2,1/3,1/6$。只有非空站才以单位强度出发，平均强度是 $1-\mathbb P(\eta_1=0)=1/2$。少一粒时有三种配置，恰有 $Z_{3,1}/Z_{3,2}=3/6$。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 用 $n-1$ 根隔板分开 $M$ 粒粒子，有 $Z_{n,M}=\binom{M+n-1}{n-1}$ 个弱组成。在第一站抽去恰好 $k$ 粒，将 $\eta_1\ge k$ 的配置一一对应到总数 $M-k$ 的配置。因此 $0\le k\le M$ 时
+$$
+\mathbb P(\eta_1\ge k)=\frac{Z_{n,M-k}}{Z_{n,M}}
+=\prod_{j=0}^{k-1}\frac{M-j}{M+n-1-j},
+$$
+对 $k>M$ 尾概率为零；$k=0$ 的空积为一。令 $z=\rho/(1+\rho)$。固定 $k$ 时每因子都趋于 $z$，尾概率趋于 $z^k$；相邻尾概率相减，得几何极限质量 $(1-z)z^k$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 给定目标配置 $\eta$。若上一跳到达 $j=i+1$，则必须有 $\eta_j\ge1$，且跳前配置是 $\zeta=\eta+e_i-e_j$。权重递推 $w_i(k)g_i(k)=w_i(k-1)$ 给出
+$$
+\pi_{n,M}(\zeta)g_i(\eta_i+1)=\pi_{n,M}(\eta)g_j(\eta_j).
+$$
+将右端对所有非空到达站 $j$ 求和，流入总量等于 $\pi_{n,M}(\eta)\sum_j g_j(\eta_j)$，这恰是 $\eta$ 的流出总量，也是逐状态平稳性方程。取 $M=1$，某站中的粒子能跳到下一站，直接跳回的边不存在，所以详细平衡失败；若 $M=0$，静止链则平凡可逆。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 在收敛半径内，幂级数及其导数可逐项处理。对 $0<z<R_i$，$\rho_i(z)=zZ_i'(z)/Z_i(z)$，故
+$$
+z\rho_i'(z)=\frac{zZ_i'(z)+z^2Z_i''(z)}{Z_i(z)}
+-\left(\frac{zZ_i'(z)}{Z_i(z)}\right)^2
+=\mathbb E\eta_i^2-(\mathbb E\eta_i)^2.
+$$
+第一项把 $\eta_i$ 与 $\eta_i(\eta_i-1)$ 的期望相加。常出发率下 $Z_i(z)=1/(1-z)$，故 $\rho_i(z)=z/(1-z)$，计算得到 $z\rho_i'(z)=z/(1-z)^2$，与几何分布的方差一致。$z=0$ 时分布退化在零，等式由连续性延伸。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 由命题 9.1 证明中的积分和 (9.1)，$Z(1)=4/3$、$\mathbb E\eta=1/2$。对 $0<u<1$，$\sum_{k\ge0}k(k-1)u^k=2u^2/(1-u)^3$。将非负项与积分交换得
+$$
+\sum_{k\ge0}k(k-1)w(k)=4\int_0^1(1-u)^3\frac{2u^2}{(1-u)^3}\,du=\frac83.
+$$
+除以 $Z(1)$ 后得到二阶阶乘矩 $2$，于是 $\operatorname{Var}(\eta)=2+1/2-(1/2)^2=9/4$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** $g(\ell)=(\ell+1)/\ell$ 使权重乘积望远镜化，得到 $w(k)=1/(k+1)$。对 $0<z<1$，
+$$
+Z(z)=\frac1z\sum_{m=1}^\infty\frac{z^m}{m}
+=\frac{-\log(1-z)}{z},
+\qquad
+\rho(z)=z\frac{d}{dz}\log Z(z)
+=\frac{z}{(1-z)[-\log(1-z)]}-1.
+$$
+对数级数可由几何级数在 $[0,z]$ 上逐项积分得到。因 $t\log(1/t)\to0$ 当 $t\downarrow0$，故 $\rho(z)\to\infty$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** $\rho_c=(1/3)/(1-1/3)=1/2$；总密度 $2$ 高于这个值。由 (9.3)，$\eta_0/n\xrightarrow{\mathbb P}2-1/2=3/2$，而 $\max_{1\le i<n}\eta_i/n\xrightarrow{\mathbb P}0$。有限坐标的条件分布趋近原独立几何律，故指定正常站非空概率趋于 $\sum_{k\ge1}(1-q)q^k=q=1/3$。这是单站占用的概率，不是该站占总数的比例。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 慢站固定 $k$ 粒时，两个正常站分掉 $3-k$ 粒，共有 $4-k$ 种；每个相应配置的未归一化权重是 $2^k$。总计权重依次为 $4,6,8,8$，合计 $26$。除以 $26$ 即为四种概率，平均值为 $(6+2\cdot8+3\cdot8)/26=23/13$。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 写 $p_n(j)=\mathbb P(\eta_0=j)$。剩下 $M_n-j$ 粒在 $n-1$ 个单位权重正常站作弱组成，故 $p_n(j)$ 正比于 $q^{-j}\binom{M_n-j+n-2}{n-2}$。对 $n\ge3$ 和 $0\le j<M_n$，
+$$
+\frac{p_n(j+1)}{p_n(j)}
+=\frac{M_n-j}{q(M_n-j+n-2)}
+\le\frac{M_n}{q(M_n+n-2)}
+\longrightarrow \frac{\rho}{q(1+\rho)}<1.
+$$
+取这个极限与 $1$ 之间的 $r$，充分大 $n$ 时有 $p_n(j)\le r^jp_n(0)\le r^j$；若 $M_n=0$，结论显然也成立。求和给出 $\mathbb P(\eta_0\ge k)\le r^k/(1-r)$。取 $k=\lceil\epsilon n\rceil$，对任意 $\epsilon>0$ 上界趋于零，故 $\eta_0/n\to0$（依概率），亚临界时慢站没有留下数量级为 $n$ 的粒子。
+
+</div>

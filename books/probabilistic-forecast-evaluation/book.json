@@ -59,6 +59,16 @@
       "title": "第九章　不颠倒概率顺序，能怎样重新校准"
     },
     {
+      "id": "pinball-interval-scores-and-quantile-crps",
+      "file": "10_pinball_interval_scores_and_quantile_crps.md",
+      "title": "第十章　不交整条分布，只交几个分位数怎么评分"
+    },
+    {
+      "id": "distribution-pooling-and-calibration",
+      "file": "11_distribution_pooling_and_calibration.md",
+      "title": "第十一章　两份分布的平均，有两种不同的意思"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -44,6 +44,16 @@
       "title": "第六章　概率表上画出成本：策略树、剪枝与网格误差"
     },
     {
+      "id": "discounted-occupations-and-linear-programming",
+      "file": "07_discounted_occupations_and_linear_programming.md",
+      "title": "第七章　不逐轮倒推，怎样用一张流量表找出折扣最优策略"
+    },
+    {
+      "id": "relative-entropy-regularized-bellman",
+      "file": "08_relative_entropy_regularized_bellman.md",
+      "title": "第八章　把动作概率拉向一份基准，怎样改写 Bellman 方程"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

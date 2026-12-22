@@ -49,6 +49,16 @@
       "title": "第七章　情景树、非前视与多阶段递推"
     },
     {
+      "id": "total-variation-ambiguity-and-mass-transfer",
+      "file": "08_total_variation_ambiguity_and_mass_transfer.md",
+      "title": "第八章　概率可以搬动时，怎样求最坏期望"
+    },
+    {
+      "id": "wasserstein-ambiguity-and-transport-pricing",
+      "file": "09_wasserstein_ambiguity_and_transport_pricing.md",
+      "title": "第九章　分布鲁棒性里的距离，怎样变成一张价目表"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

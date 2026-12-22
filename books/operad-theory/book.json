@@ -59,6 +59,16 @@
       "title": "第九章　平面 bar 复形与带号收边"
     },
     {
+      "id": "free-operad-bar-contraction",
+      "file": "10_free_operad_bar_contraction.md",
+      "title": "第十章　自由 Operad 的 bar 复形怎样缩成单顶点"
+    },
+    {
+      "id": "quadratic-monomial-operads-and-forced-cuts",
+      "file": "11_quadratic_monomial_operads_and_forced_cuts.md",
+      "title": "第十一章　二次树关系什么时候迫使我们保留切口"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

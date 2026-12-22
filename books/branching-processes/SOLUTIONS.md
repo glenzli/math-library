@@ -361,3 +361,84 @@ $$
 在 $x\le0$ 处为零，恰为（7.3）。因此 $\lambda\ge0$ 时的 Laplace 变换是 $(1+a\lambda)^{-2}$，均值是 $2a=\sigma^2$。命题 7.4 给 $\widehat{\mathbb E}Z_n/n=1/n+\sigma^2$，确实有相同极限。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** $f(s)=s+\frac12(1-s)^{3/2}$ 的常数、一次、二次项依次为 $1/2,1/4,3/16$。定理 8.1 给 $u_n\sim (n/4)^{-2}=16/n^2$。二阶导数是 $(3/8)(1-s)^{-1/2}$，在 $s\uparrow1$ 时发散；均值仍为 $1$，所以方差为无穷。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 子节点数为 $0,1,2$ 的概率分别是 $2/5,1/5,2/5$，均值为 $1$、方差 $4/5$。第三章给 $u_n\sim 2/(\sigma^2 n)=5/(2n)$，与本章 $\alpha=1$ 的结论一致。给定存活，$Z_n/n$ 的极限为均值 $\sigma^2/2=2/5$ 的指数分布；因为 $nu_n\to5/2$，$u_n Z_n$ 的极限为均值 $1$ 的指数分布，和本章变换 $(1+t)^{-1}$ 相同。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 当 $\alpha=1/2,t=4$，$\mathbb E e^{-4W_{1/2}}=1-(1+1/2)^{-2}=5/9$。而
+$$
+1-\mathbb E e^{-tW_{1/2}}=t(1+\sqrt t)^{-2}=t-2t^{3/2}+O(t^2).
+$$
+将其除以 $t$ 后趋于 $1$。用非负变量的公式 $\lim_{t\downarrow0}\mathbb E[(1-e^{-tW})/t]=\mathbb E W$，即得均值 $1$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** $n=1$ 时已经有 $\mathbb E Z_1^2=\infty$。若 $n\ge2$，给定 $Z_1$ 后，每个现存节点的期望后代数都为 $1$，所以 $\mathbb E[Z_n\mid Z_1]=Z_1$。由条件 Jensen 不等式（允许二阶矩为无穷），$\mathbb E Z_n^2\ge\mathbb E[Z_1^2]=\infty$。由于 $Z_n=0$ 时对平方无贡献，除以正的 $\mathbb P(Z_n>0)$ 得存活条件下二阶矩也无穷。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 各棵树独立、每棵的存活概率是 $u_n$，所以树数服从 $\operatorname{Bin}(k_n,u_n)$，收敛到 $\operatorname{Poisson}(\lambda)$。记单棵树在存活条件下的变换为 $L_n(t)=\mathbb E[e^{-tu_nZ_n}\mid Z_n>0]$。总节点数按 $u_n$ 标准化的变换为
+$$
+[1-u_n(1-L_n(t))]^{k_n}\longrightarrow
+\exp[-\lambda(1-L_\alpha(t))].
+$$
+这是以 $\operatorname{Poisson}(\lambda)$ 为个数、以 $W_\alpha$ 为独立标记的和的变换。每棵存活树的尺度是 $1/u_n\asymp n^{1/\alpha}$；在 $\alpha<1$ 时超出有限方差临界情形的线性尺度。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** 算术均值为 $(3/4)(1/2)+(1/4)4=11/8$，所以 $\mathbb EZ_n=(11/8)^n$。对数均值为
+$$
+\gamma=(3/4)(-\log2)+(1/4)(2\log2)=-(1/4)\log2<0.
+$$
+因此对几乎每个共同环境，给定环境后的期望 $M_n$ 指数衰减，存活概率至多 $M_n$，所以几乎必然灭绝。算术均值描述的是先对所有环境平均的节点数，不是给定共同环境的存活判据。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** 等概率环境给 $\gamma=(-\log2+2\log2)/2=(\log2)/2>0$，条件二阶矩在两个环境都有限，所以永存条件概率几乎处处为正，从而无条件永存概率也正。恒定均值 $2$ 的 Poisson 模型中，$\sigma^2=2,M_k=2^k$，故
+$$
+\sup_n\mathbb E W_n^2=1+\sum_{k=0}^\infty\frac{2}{4\cdot2^k}=2.
+$$
+命题证明中的 Cauchy–Schwarz 于是给永存概率至少 $1/2$；这是可验证的下界，不是精确灭绝概率。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** 两个对数是 $\pm\log2$ 且等概率，故 $\gamma=0$；算术均值是 $5/4$，所以 $\mathbb E Z_n=(5/4)^n$。$\log M_n$ 是步长为 $\log2$ 的对称随机游走，由定理 9.2 的下探论证，几乎必然掉到任何给定的负阈值以下，故 $\liminf M_n=0$。存活概率是递减的，因而即使后面的环境回暖，也不能在先前已经灭绝的轨迹上补回存活概率。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** 确定环境的 $f(s)=s$，所以 $g(u)=u$；非退化环境对应 $g(u)=u-u^2/2$。前面三次层间转移中若仅有一次非退化环境，三个 $g$ 的复合就等于对 $1$ 应用一次 $g(u)=u-u^2/2$，第三层存活概率为 $1/2$，与它出现的次序无关。长时间内非退化环境出现次数趋于无穷，迭代 $g$ 的次数也趋于无穷，所以存活概率趋零，几乎必然灭绝。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** 每个节点独立重抽环境时，所有节点的子节点规律是独立同分布的混合生成分布，单节点均值为 $(3/4)(1/2)+(1/4)4=11/8>1$。根据第一章的普通超临界分枝结论，以一个根开始也有正概率永存。练习 9.1 虽然算术均值相同，却是层内所有节点共用同一环境，零下界受几乎每条环境路径上的乘积控制，因而几乎必然灭绝。重抽的层级是两者的决定性区别。
+
+</div>

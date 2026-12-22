@@ -13,6 +13,8 @@
 5. [三轴刚体的相图、分界轨道与周期](05_triaxial_phase_portrait_and_periods.md)
 6. [体动量绕一圈，空间中的刚体转了多少](06_rigid_body_reconstruction_and_solid_angle.md)
 7. [重对称陀螺：倾角为什么只在两道坎之间动](07_heavy_symmetric_top_and_effective_potential.md)
+8. [一个标量函数怎样同时换掉位置与动量](08_canonical_maps_and_generating_functions.md)
+9. [选一套会动的坐标，让运动本身停下来](09_time_dependent_maps_and_hamilton_jacobi.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第二、三章先建立余切坐标的 Hamilton 形式，再借平面旋转构造动量与约化。第 4 章将这些工具用回自由刚体，算出体动量球面的约化辛形式；第 5 章在该球面上分析三轴转动的分界和周期。第 6 章由球面围成的有向面积重建姿态转角；第 7 章在重对称陀螺中固定两份动量，以有效势解释匀速进动、摆动及直立极限。
+第二、三章先建立余切坐标的 Hamilton 形式，再借平面旋转构造动量与约化。第 4 章将这些工具用回自由刚体，算出体动量球面的约化辛形式；第 5 章在该球面上分析三轴转动的分界和周期。第 6 章由球面围成的有向面积重建姿态转角；第 7 章在重对称陀螺中固定两份动量，以有效势解释匀速进动、摆动及直立极限。第 8 章用生成函数构造正则变换，第 9 章令坐标随时间变化并解 Hamilton–Jacobi 方程。

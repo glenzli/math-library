@@ -94,6 +94,16 @@
       "title": "第十六章　列联表中，分清边际比例与相互关联"
     },
     {
+      "id": "rank-sum-and-exact-permutation",
+      "file": "17_rank_sum_and_exact_permutation.md",
+      "title": "第十七章　把读数换成名次，两组怎样作精确比较"
+    },
+    {
+      "id": "paired-randomization-and-monte-carlo-p-values",
+      "file": "18_paired_randomization_and_monte_carlo_p_values.md",
+      "title": "第十八章　有配对的实验，只能在对内重排"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

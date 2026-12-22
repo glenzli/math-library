@@ -59,6 +59,16 @@
       "title": "第九章　减法游戏的有限周期与反常制偏移"
     },
     {
+      "id": "switches-and-pairwise-temperature",
+      "file": "10_switches_and_pairwise_temperature.md",
+      "title": "第十章　开关的两个端点与合局的温度"
+    },
+    {
+      "id": "alternating-switch-sums-and-cooling",
+      "file": "11_alternating_switch_sums_and_cooling.md",
+      "title": "第十一章　有限开关和的交错阈值与降温"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

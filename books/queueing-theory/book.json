@@ -69,6 +69,16 @@
       "title": "第十一章　M/G/1 的平稳重交通极限"
     },
     {
+      "id": "reflection-and-single-server-diffusion",
+      "file": "12_reflection_and_single_server_diffusion.md",
+      "title": "第十二章　等待路径怎样反射成 Brownian 扩散"
+    },
+    {
+      "id": "stationary-heavy-traffic-via-suprema",
+      "file": "13_stationary_heavy_traffic_via_suprema.md",
+      "title": "第十三章　让观察窗走到无穷：平稳等待的指数极限"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

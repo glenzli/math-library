@@ -54,6 +54,16 @@
       "title": "第八章　逼近得快，究竟说明哪一种光滑"
     },
     {
+      "id": "lagrange-barycentric-interpolation-and-stability",
+      "file": "09_lagrange_barycentric_interpolation_and_stability.md",
+      "title": "第九章　曲线穿过每个数据点，误差为什么还会放大"
+    },
+    {
+      "id": "chebyshev-nodes-and-equispaced-growth",
+      "file": "10_chebyshev_nodes_and_equispaced_growth.md",
+      "title": "第十章　把点布在端部附近，能少放大多少误差"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

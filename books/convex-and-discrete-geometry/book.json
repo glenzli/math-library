@@ -69,6 +69,16 @@
       "title": "第十一章　给凸体包一层，如何从体积读出表面积"
     },
     {
+      "id": "planar-mixed-area-and-support-functions",
+      "file": "12_planar_mixed_area_and_support_functions.md",
+      "title": "第十二章　平面混合面积：换一种外层，读出另一种系数"
+    },
+    {
+      "id": "surface-area-measures-and-wulff-inequality",
+      "file": "13_surface_area_measures_and_wulff_inequality.md",
+      "title": "第十三章　按法向分账：投影、周长与平面 Wulff 不等式"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

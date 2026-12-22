@@ -18,6 +18,8 @@
 10. [项单子与它的代数](10_term_monads_and_their_algebras.md)
 11. [Jónsson 项怎样把同余分配律搬进等式](11_jonsson_terms_and_congruence_distributivity.md)
 12. [近一致项与有限积上的局部插值](12_near_unanimity_and_finite_product_interpolation.md)
+13. [有限克隆能用它保持的关系刻画吗](13_finite_clones_and_pol_inv_separation.md)
+14. [可以只用合取与存在量词定义哪些关系](14_primitive_positive_definability_and_invariants.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -26,3 +28,5 @@
 与抽象代数的群、环和模，序理论与格，以及范畴论的单子和代数相互参照。
 
 第七、八章讨论怎样选出能区分元素的最粗商，以及何时可以拼接有限个商中的数据。第九、十章处理多排序代数的自由构造与项单子。第十一、十二章用 Jónsson 项刻画同余分配，再用近一致项解释小投影何时能确定子积、并把局部项合成一个。
+
+第十三章从有限求值表建立运算侧的 Pol–Inv 刻画；第十四章把关系侧的共同不变量用合取和存在量词精确定义。

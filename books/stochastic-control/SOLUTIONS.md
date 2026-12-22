@@ -277,3 +277,82 @@ $$
 所以从精确的末端表出发，$e_1\le 2/5$，$e_2\le (1/10)(5+(1/2)\cdot4)=7/10$。这个式子比较近似值表和真实最优值表，不是说用这张表选择的动作总是原问题的最优动作，也不是该规则执行后的损失上界。特别是两个动作的真实成本接近时，表值的有限误差可能改变动作排序。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 时刻零在 $A$ 留，给这一格 $(1-\beta)=1/2$；时刻一在 $A$ 转移，给第二格 $(1-\beta)\beta=1/4$；从时刻二起在 $B$，合计 $\beta^2=1/4$。因此在 $A$ 的复现规则以 $1/3$ 的概率转移、$2/3$ 留下，在 $B$ 唯一动作不变。用流量独立核算：$A$ 的总占用满足 $d(A)=1/2+(1/2)(2/3)d(A)$，故 $d(A)=3/4$，分成 $1/2,1/4$ 两格，正如原历史规则。两者归一化成本都为 $(1/2)\cdot1+(1/4)\cdot0+(1/4)\cdot3=5/4$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 取 $v(A)=2,v(B)=4$。$A$ 留下的松弛为 $1+(1/2)\cdot2-2=0$，转移为 $0+(1/2)\cdot4-2=0$；$B$ 留下为 $2+(1/2)\cdot4-4=0$。任一混合得到的占用表都满足流平衡，而它访问的格子全有零松弛，所以 (7.4) 给出成本 $(1-\beta)\nu^{\mathsf T}v$，这同时就是可行对偶下界。故任何这样的混合最优。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 由流平衡，$d(x)=(1-\beta)\nu(x)+\beta\sum_{y,b}P(x\mid y,b)d(y,b)$，第二项非负，故 $\nu(x)>0$ 时 $d(x)>0$。最优 $d$ 与 $v^\ast$ 的差额为零，在 (7.4) 中各项又都非负，故凡 $d(x,a)>0$ 的格都满足 $\delta_{v^\ast}(x,a)=0$。行归一化的规则因而在所有状态只采用 Bellman 最小动作，即从任一状态出发都最优。
+
+若 $A,B$ 两状态之间没有转移，初始集中在 $A$、$A$ 只有零成本的自循环，$B$ 可选零成本或成本 $1$ 的自循环，那么首个起点只会见到 $A$。在 $B$ 任意选成本 $1$ 的动作，也不改从 $A$ 出发的最优成本；若从 $B$ 出发，这个规则就不最优。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 取 $\underline v=v-\frac{\epsilon}{1-\beta}\mathbf1$。因为 $T(v-k\mathbf1)=Tv-\beta k\mathbf1$，有 $T\underline v-\underline v=Tv-v+\epsilon\mathbf1\ge0$，正是 (7.3) 的条件。其对偶目标为
+$$
+(1-\beta)\nu^{\mathsf T}\underline v=(1-\beta)\nu^{\mathsf T}v-\epsilon,
+$$
+这里 $\nu^{\mathsf T}\mathbf1=1$。用这个下界与任一可行占用表的归一化成本相比，即可检验该表离最优还有多少空间。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** “永远留”分支把全部占用给 $A$ 的留格；“立即去”分支把 $1/2$ 给转移格、$1/2$ 给 $B$ 留格。按整段规则的概率混合，两者给出三格分别为 $1/3,1/3,1/3$。于是 $A$ 的总占用是 $2/3$，在 $A$ 的留与走各以 $1/2$ 的概率选择便能复现该表。整段选择规则时，“永远留”以后持续访问 $A$，比“立即去”在 $A$ 只出现一次；条件在一个随机折扣观测时刻真的看到 $A$ 后，两份整段规则的相对权重已经改了，不再是初始的 $1/3,2/3$。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 两个候选成本包含同一个未来项 $\beta v_\tau$。令 $Z=q+(1-q)e^{-d/\tau}$，则低成本和高成本动作的最优概率分别是 $q/Z$ 与 $(1-q)e^{-d/\tau}/Z$。不动点满足 $v_\tau=\beta v_\tau-\tau\log Z$，所以 $v_\tau=-\tau\log Z/(1-\beta)$。当 $\tau\downarrow0$，$Z\to q$，故
+$$
+v_\tau/\tau\longrightarrow-\frac{\log q}{1-\beta}.
+$$
+高成本动作的概率虽然按指数变小，价值仍留有一阶的正则代价。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 当 $\tau\to\infty$，$e^{-d/\tau}=1-d/\tau+O(\tau^{-2})$，故 $Z=1-(1-q)d/\tau+O(\tau^{-2})$。概率向量趋于 $(q,1-q)$，而
+$$
+v_\tau=-\frac{\tau\log Z}{1-\beta}
+\longrightarrow \frac{(1-q)d}{1-\beta}.
+$$
+高温强化了偏离基准的代价，所以结果退回基准策略；该策略的 KL 项为零，平均每轮基本成本是 $(1-q)d$，无限折扣和正是所列极限。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 唯一状态的占用总量为 $1$。执行确定的低成本动作时，式 (8.4) 右侧是 $\tau\log(1/(q/Z))=\tau\log(Z/q)$。直接算该规则的归一化正则账为 $\tau\log(1/q)$，最优归一化账为 $-\tau\log Z$。二者相减确为 $\tau\log(Z/q)\ge0$。这个差不是无正则下的成本差；无正则时确定低成本动作本来就是最优。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 根据约定，给低成本动作任何正概率都会付无穷代价。因此唯一有限正则成本的规则是一直选成本 $1$ 的动作，KL 为零，给出 $v_\tau=1/(1-\beta)$，对所有 $\tau>0$ 都不变。无正则时可一直选成本零的动作，价值为零。这里基准没有对所有可行动作给正权，$q_{\min}=0$，全支撑的假设失效，不能用 (8.3) 得出趋近结论。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 无正则时 $A,B$ 都能始终花零成本，所以在 $S$ 两个动作并列。正则时 $v_\tau(A)=0$，而由一状态方程，令 $Z_B=(1+e^{-1/\tau})/2$，有 $v_\tau(B)=-2\tau\log Z_B$。在 $S$ 到 $B$ 的候选成本是 $\beta v_\tau(B)=-\tau\log Z_B$，到 $A$ 的为零，因此到 $B$ 的最优概率为 $Z_B/(1+Z_B)$，趋于 $1/3$。虽然两个未来价值之差随温度趋零，它在指数分配里还要除以 $\tau$，留下有限的比例差；$A,B$ 未来可行的低成本动作在基准下所占份额不一样。
+
+</div>

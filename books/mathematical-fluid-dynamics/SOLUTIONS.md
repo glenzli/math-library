@@ -531,3 +531,105 @@ $$
 这里只知体力的模，估计并未假定体力每时刻的功率都为正。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** $|k|^2=25$，$k\cdot(1,2)=11$。梯度方向的投影为 $(11/25)(3,4)=(33/25,44/25)$，余下的无散系数是 $(-8/25,6/25)$。后者与 $k$ 的内积为 $(-24+24)/25=0$；梯度系数平行于 $k$，所以两个分量正交。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** $N<3$ 时初态全部被删掉，唯一截断解是零。$N\ge3$ 时两份初始频率都保留；$u_N=(ae^{-9\nu t}\sin(3y),0)$ 无散且 $u_N\cdot\nabla u_N=0$，傅里叶热衰减直接解出 (8.1)。此时 $\omega_N=-3ae^{-9\nu t}\cos(3y)$，所以 $\|\omega_N\|_2^2=(9a^2/2)e^{-18\nu t}$、$\|\nabla\omega_N\|_2^2=(81a^2/2)e^{-18\nu t}$。把第一式求导后乘 $1/2$，恰等于 $-\nu$ 乘第二式。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** $u=(2\sin(2y),-\sin x)$，$\omega=\Delta\psi=-\cos x-4\cos(2y)$，故
+$$
+u\cdot\nabla\omega=2\sin(2y)\sin x-8\sin x\sin(2y)=-6\sin x\sin(2y).
+$$
+其所有频率都是 $(\pm1,\pm2)$，模长为 $\sqrt5$，超过 $2$，所以 $S_2$ 结果为零。原始两种速度波都在截断内，非线性的混频产物未必在截断内。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 归一化面积下 $\|f_N\|_2^2=1/(2N^2)$，而 $\|\nabla f_N\|_2^2=1/2$。这给出一致的 $H^1$ 界和 $L^2$ 强收敛至零。对固定 $K$，$N>K$ 时全函数都在 $(I-S_K)$ 尾部，该尾部的 $L^2$ 范数仍趋零。但 $H^1$ 范数不趋零，且如有 $H^1$ 强极限，其 $L^2$ 极限必须是零。因此没有 $H^1$ 强收敛。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 对任意平方可积测试场，配对只读取它第二分量在 $(\pm N,0)$ 的傅里叶系数；这些系数由平方可和性趋零。另一方面
+$$
+u_N\otimes u_N=\tfrac12(1-\cos(2Nx))e_2\otimes e_2,
+$$
+与 $e_2\otimes e_2$ 的平均配对恒等于 $1/2$，不是零。这个例子不能否定相应非线性散度的收敛（这里散度本来就是零），但它表明一般不能仅由弱 $L^2$ 收敛推出二次张量的所需极限，这就是第八章另证强 $L^2$ 紧性的原因。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 速度无散，且 $\Delta u=-u$，所以 $\partial_tu=\nu\Delta u$。它的非线性部分为
+$$
+(u\cdot\nabla)u
+=ABe^{-2\nu t}(\sin x\cos y,\cos x\sin y)
+=-\nabla(ABe^{-2\nu t}\cos x\cos y).
+$$
+因此 $p=ABe^{-2\nu t}\cos x\cos y$，均值为零。速度平均值为零，涡量为 $e^{-\nu t}(B\cos x-A\cos y)$，于是 $E=Z=e^{-2\nu t}(A^2+B^2)/4$，与 $E'=-2\nu Z$ 一致。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 记 $y=x-mt$。取时间导数产生 $(\partial_tu)(t,y)-(m\cdot\nabla)u(t,y)$；输运项产生 $(u\cdot\nabla)u(t,y)+(m\cdot\nabla)u(t,y)$，正好抵消。散度、Laplace 算子和压力梯度都与平移交换；这些链式法则在给定解类中也可通过测试函数的平移换元验证。平移保留空间范数，而额外的 $m\cdot\nabla u$ 在有限区间属于 $L^2(0,T;L^2)$，故仍属该解类。新初值是 $u^{\rm in}+m$，新均值是原均值加 $m$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 令 $w=u-m$，它无散且平均值为零。差值方程里的 $(w\cdot\nabla)m$ 为零，而 $(u\cdot\nabla)w$ 与 $w$ 配对也为零。因此
+$$
+\frac{d}{dt}\|w\|_2^2=-2\nu\|\nabla w\|_2^2\le-2\nu\|w\|_2^2,
+$$
+最后一步由每个非零 Fourier 频率的平方长度至少为一。积分即得所求。通用的 (9.2) 只见到 $\|m\|_\infty=|m|$，并没有记下 $\nabla m=0$ 与差值无零频，所以至多给一个可能增长的上界。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 初始正弦项的幅度为 $j^{-2}$，因此 $H^1$ 的平方为 $\tfrac12\sum_{j\ge1}(1+j^2)/j^4<\infty$，而 $H^2$ 中各项至少为 $1/2$，级数发散。取
+$$
+u(t,x,y)=\left(0,\sum_{j\ge1}j^{-2}e^{-\nu j^2t}\sin(jx)\right).
+$$
+只沿 $x$ 变化却只有 $y$ 向分量，所以非线性为零，压力可取零。逐项计算能量，用非负项换序，
+$$
+\int_0^T\|\Delta u(t)\|_2^2\,dt
+=\frac12\sum_{j\ge1}\int_0^T e^{-2\nu j^2t}\,dt
+=\frac1{4\nu}\sum_{j\ge1}\frac{1-e^{-2\nu j^2T}}{j^2}<\infty.
+$$
+逐项热方程也给 $\partial_tu=\nu\Delta u$ 在 $L^2(0,T;L^2)$ 中；初值由傅里叶系数的平方可和性强取到。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 写 $v=u_\mu$、$w=u_\nu-v$。差值方程与证明 (9.2) 的区别，是右侧出现 $(\nu-\mu)\Delta v$。与 $w$ 配对后，非线性项与新增黏性项分别受 $\|v\|_\infty\|w\|_2\|\nabla w\|_2$ 和 $|\nu-\mu|\|\nabla v\|_2\|\nabla w\|_2$ 控制。对两项分别用 $ab\le(\nu/4)b^2+a^2/\nu$，得到
+$$
+\frac{d}{dt}\|w\|_2^2+\nu\|\nabla w\|_2^2
+\le \frac{2}{\nu}\|v\|_\infty^2\|w\|_2^2
++\frac{2|\nu-\mu|^2}{\nu}\|\nabla v\|_2^2.
+$$
+设共同初值为 $u_0$。(9.1) 控制 $\sup_t\|\nabla v(t)\|_2^2\le\|\nabla u_0\|_2^2$，并且
+$$
+\int_0^T\|v\|_{H^2}^2\,dt\le 2T\|u_0\|_2^2+\nu_*^{-1}\|\nabla u_0\|_2^2,
+$$
+因为 $(1+|k|^2)^2\le2(1+|k|^4)$，用涡量耗散给二阶项积分界。再由 (8.3) 可知指数中的系数有统一时间积分上界。对 $\|w\|_2^2$ 从零初值用 Grönwall 估计，至多为 $|\nu-\mu|^2$ 乘一个只依赖 $T,\nu_*,\|u_0\|_{H^1}$ 的常数；开平方即得结论。这个常数的推导用了正下界 $\nu_*$ 来吸收空间梯度，不能令它为零来得出无黏极限。
+
+</div>

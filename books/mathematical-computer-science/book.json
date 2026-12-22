@@ -54,6 +54,16 @@
       "title": "第八章　上下文无关语言的抽引与正则限制"
     },
     {
+      "id": "pushdown-automata-and-grammar-equivalence",
+      "file": "09_pushdown_automata_and_grammar_equivalence.md",
+      "title": "第九章　一个栈为什么恰好读出上下文无关语言"
+    },
+    {
+      "id": "dyck-languages-and-regular-control",
+      "file": "10_dyck_languages_and_regular_control.md",
+      "title": "第十章　把任意栈运行写成配对括号"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

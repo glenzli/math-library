@@ -59,6 +59,16 @@
       "title": "第九章　抽一个观测时刻，而不是抽一轮周期"
     },
     {
+      "id": "semi-markov-time-occupancy",
+      "file": "10_semi_markov_time_occupancy.md",
+      "title": "第十章　状态访问得勤，不等于在里面待得久"
+    },
+    {
+      "id": "semi-markov-inspection-age-and-residual",
+      "file": "11_semi_markov_inspection_age_and_residual.md",
+      "title": "第十一章　随时去看，为什么容易撞见一段长停留"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

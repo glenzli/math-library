@@ -49,6 +49,16 @@
       "title": "第七章　壁面不漏水，为什么还没有说完边界条件"
     },
     {
+      "id": "galerkin-construction-of-periodic-viscous-flow",
+      "title": "第八章　截下有限个波，怎样构造真正的二维黏性流",
+      "file": "08_galerkin_construction_of_periodic_viscous_flow.md"
+    },
+    {
+      "id": "uniqueness-and-energy-of-periodic-viscous-flow",
+      "title": "第九章　两份初态相同的流，为什么不会走散",
+      "file": "09_uniqueness_and_energy_of_periodic_viscous_flow.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

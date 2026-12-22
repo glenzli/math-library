@@ -74,6 +74,16 @@
       "title": "第十二章　近一致项与有限积上的局部插值"
     },
     {
+      "id": "finite-clones-and-pol-inv-separation",
+      "file": "13_finite_clones_and_pol_inv_separation.md",
+      "title": "第十三章　有限克隆能用它保持的关系刻画吗"
+    },
+    {
+      "id": "primitive-positive-definability-and-invariants",
+      "file": "14_primitive_positive_definability_and_invariants.md",
+      "title": "第十四章　可以只用合取与存在量词定义哪些关系"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

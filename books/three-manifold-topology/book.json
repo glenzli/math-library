@@ -59,6 +59,16 @@
       "title": "第九章　从四维的整数交矩阵读出边界的分数链环"
     },
     {
+      "id": "sphere-cuts-and-connected-sums",
+      "file": "10_sphere_cuts_and_connected_sums.md",
+      "title": "第十章　沿球面切开：连通和与回绕的一圈"
+    },
+    {
+      "id": "incompressible-torus-gluings",
+      "file": "11_incompressible_torus_gluings.md",
+      "title": "第十一章　沿环面粘接：哪些回路没有被杀掉"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

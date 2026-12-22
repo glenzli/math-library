@@ -441,3 +441,83 @@ $$
 对于别的密度，枢轴的结论仍然关于随机球覆盖概率 $F_x(R_k)$，但 $F_x(R_k)$ 一般不是 $R_k$ 乘点密度；这里能够反解点值正是用了均匀模型。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** 由 $\int_0^1\cos(\pi x)\,dx=0$ 与 $\int_0^1\cos^2(\pi x)\,dx=1/2$，系数 $\theta_1=a/\sqrt2$。同时 $\int_0^1\cos^3(\pi x)\,dx=0$（相对中点反号），故 $\mathbb E_f[\phi_1(X)^2]=2\int_0^1\cos^2(\pi x)f(x)\,dx=1$。密度本身就在两项张成的子空间里，没有截断偏差，所以整体均方误差为 $(1-a^2/2)/n$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** 每格概率 $1/K$，真实密度属于任一等格分段常值子空间，故没有偏差。方差公式给
+$$
+\frac K n\left(1-K\cdot K^{-2}\right)=\frac{K-1}{n}.
+$$
+固定样本数时，格越多就为一个本来不需要分格的平坦模型引入越多的随机波动；$K=1$ 时估计直接等于 $1$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** 取 $\lambda=1$，修正后前半为 $0$、后半为 $2$，积分为 $1$；命题的唯一性说明此阈值就是答案。真实均匀密度为 $f=1$，修正前两半的差是 $-2,2$，整体平方误差为 $4$；修正后差为 $-1,1$，平方误差为 $1$。两个密度的总体积分原本相同，改善来自把负值与对应的过高值重新调整。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** 可取 $m=\lfloor n^{1/5}\rfloor$，则 $m+1>n^{1/5}$，尾偏差平方不超过 $C(m+1)^{-4}\le Cn^{-4/5}$；方差不超过 $Mm/n\le Mn^{-4/5}$。所以风险上界为 $(C+M)n^{-4/5}$。这只给了一个估计规则的上界。要证明极小极大下界，还需证明任意估计器在这个密度类里总有难到至少该量级的情形。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** 由多项计数的协方差 $\operatorname{Cov}(N_1,N_2)=-np_1p_2$，估计系数 $\sqrt3N_j/n$ 的协方差为 $-3p_1p_2/n=-9/(50n)$。整体方差部分为
+$$
+\frac3n\left(1-\frac1{25}-\frac9{100}-\frac14\right)=\frac{93}{50n}.
+$$
+同一次样本不能同时落在两个格里，故系数的负相关很自然。整体平方误差只加各系数的方差，是因为不同基函数的乘积积分为零，不是因为估计系数独立。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解。** $\widehat\theta_j=(-1+1+2)/3=2/3$，而 $\widehat s_j=(1+1+4)/3=2$。跨样本有序乘积总和是 $2[(-1)\cdot1+(-1)\cdot2+1\cdot2]=-2$，故 $U_j=-2/(3\cdot2)=-1/3$。该项的风险贡献为 $\widehat\theta_j^2-2U_j=4/9+2/3=10/9$。一个负的交叉估计并不意味着真实系数平方能为负；它只是一个无偏随机估计。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解。** $\phi_0=1$ 时 $\widehat\theta_0=\widehat s_0=U_0=1$，所以常数项的评分贡献为 $-1$。加入新项时，评分变化是
+$$
+\frac{2\widehat s_j-(n+1)\widehat\theta_j^2}{n-1},
+$$
+分母严格正。故评分严格下降恰当且仅当 $(n+1)\widehat\theta_j^2>2\widehat s_j$；等号是该项令两个相邻模型同分。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解。** 直方图各格的高度就是各格计数，所以平方范数为 $(2^2+1^2+1^2+0^2)/4=3/2$。若删一读数后在其原格评价，只有原来的两点格还能得到非零高度，每次为 $4(2-1)/(4-1)=4/3$，因而平均交叉项为 $(2/4)(4/3)=2/3$。总评分为 $3/2-2(2/3)=1/6$。单格模型的密度恒为 $1$，风险评分为 $1-2=-1$，这批样本下它的评分较小。只比较评分不表示真实密度一定均匀。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解。** 逐份数据的较小分数恒是 $-1$，所以选后报告的分数期望是 $-1$。而无论哪一个候选被选，真实比较量都是 $0$。两项分别无偏不能传过“取最小”这个非线性操作；最小值提取了向下的随机偏差。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解。** 有限样本额外误差上界为
+$$
+8\sqrt{\frac{2\log120}{200}}\approx1.75 .
+$$
+这个界比较保守，选取过程允许同时看三个候选。若给定训练和验证数据，选出的函数就固定；新的独立测试平均 $\overline{g_{\mathrm{selected}}(V)}$ 的期望是 $\int g_{\mathrm{selected}}f$。因此在新测试集上算出的 $\|g_{\mathrm{selected}}\|_2^2-2\overline{g_{\mathrm{selected}}(V)}$ 条件期望正是所选函数的 $r(g_{\mathrm{selected}})$。这一无偏性依赖测试集不参与选择。
+
+</div>

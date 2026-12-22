@@ -18,6 +18,9 @@
 10. [把截面对齐，体积的几次方根就变成凹的](10_brunn_minkowski_by_slices.md)
 11. [给凸体包一层，如何从体积读出表面积](11_steiner_parallel_volumes_and_isoperimetry.md)
 
+12. [平面混合面积：换一种外层，读出另一种系数](12_planar_mixed_area_and_support_functions.md)
+13. [按法向分账：投影、周长与平面 Wulff 不等式](13_surface_area_measures_and_wulff_inequality.md)
+
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
 
@@ -27,4 +30,4 @@
 
 与优化卷的凸函数、组合图论及数学分析中的紧性相互补充。
 
-第八、九章从支撑不等式建立极体、对偶面格和顶点图形。第十、十一章研究 Minkowski 和下的体积与平行外层；下一步可从体积系数进入一般混合体积，也可从中心点走向弱 ε 网和分数 Helly 定理。
+第八、九章从支撑不等式建立极体、对偶面格和顶点图形。第十、十一章研究 Minkowski 和下的体积与平行外层；第十二、十三章导出平面混合面积、法向测度与各向异性等周不等式的等号判定；往更高维可接着研究一般混合体积，组合方向亦可从中心点走向弱 ε 网和分数 Helly 定理。

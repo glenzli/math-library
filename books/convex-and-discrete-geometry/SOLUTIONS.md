@@ -705,3 +705,96 @@ $$
 因为 $A>0$，分母恒正，故对 $r\ge0$ 凹等价于 $P_0^2\ge4\pi A$。非退化长方形的 $A=ab$、$P_0=2(a+b)$，而 $4(a+b)^2\ge16ab>4\pi ab$（单位圆面积严格小于外接正方形的面积 $4$），所以不能取等号。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** $h+h''=R-(m^2-1)\varepsilon\cos(m\theta)$，故 $|\varepsilon|<R/(m^2-1)$ 保证处处为正，由引理 12.1 给光滑严格凸边界。用 (12.2)，交叉的余弦项积分为零，$\cos^2(m\theta)$ 和 $\sin^2(m\theta)$ 的一圈积分都为 $\pi$，因而
+$$
+A=\pi R^2+\frac{\pi}{2}(1-m^2)\varepsilon^2 .
+$$
+若 $m=1$，$h+h''=R$，多出的 $\varepsilon\cos\theta$ 是平移向量 $(\varepsilon,0)$ 在法线上的投影；图形不过是平移原圆盘，所以面积保持 $\pi R^2$。二次型也在这一频率给零贡献。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 两个矩形作 $K+tL$ 后，两个坐标方向的边长分别是 $a+tc,b+td$，故面积为
+$$
+ab+t(ad+bc)+t^2cd.
+$$
+与 (12.3) 比较，$2V=ad+bc$。而 $ad+bc\ge2\sqrt{ad\,bc}=2\sqrt{A(K)A(L)}$，等号当且仅当 $ad=bc$，即两矩形的长宽比例相同，恰为正伸缩加平移。若两条边的方向在两个矩形中并没按固定轴对应，不能把实际 Minkowski 和当成这个矩形；本题的轴向假设正用于展开。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 平移不影响混合面积，故可把两线段分别写成 $\{s v:0\le s\le1\}$、$\{s w:0\le s\le1\}$，其中 $|v|=a$、$|w|=b$。$K+tL$ 是由 $v,t w$ 张成的平行四边形（共线时退化），面积 $t|\det(v,w)|=tab|\sin\gamma|$。因此 $V(K,L)=ab|\sin\gamma|/2$。平行时它为零；任一集若为一点，作和只是平移，混合面积也为零。方向不平行时两原集本身虽都没有面积，组合却张开二维地区，只有中间项而没有两个平方项。这不是面积可加，而正是中间混合项存在的含义。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 令 $\ell=s\cos\theta+t\sin\theta$，则 $\ell''=-\ell$。对应 (12.4) 的增量为
+$$
+\tfrac12\int_0^{2\pi}(\ell h_L-\ell'h_L')\,\mathrm d\theta
+=\tfrac12\int_0^{2\pi}(\ell+\ell'')h_L\,\mathrm d\theta=0.
+$$
+没有新的边界项，因为两个函数都周期。即使 $h_L$ 不光滑，其 Lipschitz 性给弱一阶导数，上式也只是把光滑函数 $\ell'$ 的导数移回去，按弱分部积分同样成立。换用任一变量的平移可由对称性得到。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 真包含给 $h_L\le h_{L'}$，且必有一方向严格；若所有支撑值相同，两集由支撑半空间的表示就应相等。支撑值连续，所以严格发生在一个开角区间上。用弱分部积分将 (12.4) 改写为
+$$
+2(V(K,L')-V(K,L))=\int(h_{L'}-h_L)(h_K+h_K'').
+$$
+后一因子处处正，故积分严格为正（只须 $K$ 光滑，$L,L'$ 可不光滑）。若 $K=[0,1]\times\{0\}$，取 $L=[0,1]\times[0,1]$、$L'=[0,2]\times[0,1]$。两种 $K+tL$ 的面积分别为 $(1+t)t$ 和 $(1+2t)t$，它们的一阶系数同为 $1$，给 $V(K,L)=V(K,L')=1/2$。这里增厚只沿着原线段的方向发生，未改变横向宽度。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 两条竖边的外法分别是 $\pm e_1$，各有质量 $b$；两条横边外法分别是 $\pm e_2$，各有质量 $a$。对应两份切方向的投影绝对值分别是 $|\sin\theta|$、$|\cos\theta|$，故
+$$
+w_K(n_\theta)=b|\sin\theta|+a|\cos\theta|.
+$$
+这也可直接算：把矩形看成水平、竖直两线段的 Minkowski 和，正交投影保持这种相加，两个区间长度分别为 $a|\cos\theta|,b|\sin\theta|$。由全部质量求周长为 $2(a+b)$；积分 $w_K$ 在一半圈，两个绝对值的积分都为 $2$，同样得到 $2(a+b)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** $h_W=a|\cos\theta|+b|\sin\theta|$。由 $e_2\cdot\tau_\theta=\cos\theta$、$e_1\cdot\tau_\theta=-\sin\theta$ 与 (13.3)，
+$$
+P_W(K)=2a\,w_K(e_2)+2b\,w_K(e_1).
+$$
+给定 $A(K)=A$，$A(W)=4ab$，故 (13.5) 给 $P_W(K)\ge4\sqrt{abA}$。等号充要条件为 $K=v+sW$，其中 $s=\sqrt{A/(4ab)}$，即边长 $2as,2bs$ 的轴向矩形及其平移。这些图形把两轴跨度代入上式，确得最小值。$a=b$ 时四分之一圈旋转仅将同一个方形换到同样的位置，不产生新的取向。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 恒宽 $c$ 意味着 $w_K(n_\theta)=c$，由 (13.3) 周长为 $\pi c$。取 $W=B_2$，(13.5) 给 $A(K)\le(\pi c)^2/(4\pi)=\pi c^2/4$，等号由定理只对圆盘成立，半径是 $c/2$。作为严格例，令
+$$
+h(\theta)=c/2+\varepsilon\cos(3\theta),\qquad 0<|\varepsilon|<c/16.
+$$
+由 $h+h''=c/2-8\varepsilon\cos(3\theta)>0$，它确为光滑严格凸体的支撑函数；$\theta+\pi$ 处的余弦反号，故宽度为 $c$。但公式 (12.2) 给面积 $\pi c^2/4-4\pi\varepsilon^2$，严格小于圆盘。因而恒宽不会强制面积达到上界。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 令 $g=h_K-h_L$。相等测度给每份光滑周期 $\psi$ 都有 $\int g(\psi+\psi'')=0$。取 $\psi=1$，得 $g$ 的常数系数为零；取 $\cos(m\theta)$、$\sin(m\theta)$，除 $m=1$ 外，系数均被乘一个非零的因子 $1-m^2$，所以也全为零。由 Fourier 完备性和 $g$ 连续，$g=s\cos\theta+t\sin\theta$ 在所有角度成立。这个差恰是平移，故由支撑函数唯一性得结论。总周长相等只要求两测度的总质量相同，不能恢复各角度的分布，例如半径 $1$ 的圆盘和边长 $\pi/2$ 的方形都有周长 $2\pi$，前者的测度连续，后者集中在四个方向。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 若方形轴向摆放，两个轴跨度都是 $2$，由例题公式 $P_W(K)=2(2+2)=8$。转过 $\pi/4$ 后，顶点在两轴的正负方向上，距中心 $\sqrt2$，故每个轴跨度都是 $2\sqrt2$，于是 $P_W(K)=8\sqrt2$。两种图形由刚性旋转联系，面积均为 $4$、通常周长均为 $8$，自然不能区别取向。$W$ 没有随 $K$ 一同旋转，所以其法向代价固定；第一个取值也正是 $2\sqrt{A(W)A(K)}=8$，第二个严格偏大。
+
+</div>

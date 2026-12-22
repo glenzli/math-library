@@ -15,6 +15,8 @@
 7. [微分 Operad 与上同调运算](07_differential_operads_and_cohomology.md)
 8. [自由 dg Operad 与导子](08_free_dg_operads_and_derivations.md)
 9. [平面 bar 复形与带号收边](09_planar_bar_complex_and_edge_contractions.md)
+10. [自由 Operad 的 bar 复形怎样缩成单顶点](10_free_operad_bar_contraction.md)
+11. [二次树关系什么时候迫使我们保留切口](11_quadratic_monomial_operads_and_forced_cuts.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,3 +25,5 @@
 各章从所需先修与可检验的例子出发。
 
 第六章从张量的 Koszul 符号建立分次插入，第七章证明端同态的上同调运算怎样传到上同调空间。第八章构造树上的微分与自由 dg Operad，第九章用结合 Operad 的三、四元例子计算 bar 复形。后续可学习切树的余结构、cobar 构造及其与自由分解的关系。
+
+第十章将自由 Operad 的 bar 分量摊平为切边复形，并给出显式缩约；第十一章用强制切口算二次单项式商，说明三顶点关系的边界。

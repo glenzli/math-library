@@ -54,6 +54,16 @@
       "title": "第八章　最近邻的球有多大：从随机覆盖读密度"
     },
     {
+      "id": "orthogonal-series-density-and-projection",
+      "file": "09_orthogonal_series_density_and_projection.md",
+      "title": "第九章　把密度拆成几种轮廓，就能分别算出误差"
+    },
+    {
+      "id": "least-squares-density-selection-and-holdout",
+      "file": "10_least_squares_density_selection_and_holdout.md",
+      "title": "第十章　光滑到什么程度，让独立的读数来检验"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

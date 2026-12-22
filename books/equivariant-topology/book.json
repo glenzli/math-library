@@ -59,6 +59,16 @@
       "title": "第九章　在固定点立方体上，什么时候一条边不够"
     },
     {
+      "id": "borel-localization-for-torus-cells",
+      "file": "10_borel_localization_for_torus_cells.md",
+      "title": "第十章　Borel 局部化：逐个看非固定轨道为何消失"
+    },
+    {
+      "id": "thom-gysin-fixed-point-integration",
+      "file": "11_thom_gysin_fixed_point_integration.md",
+      "title": "第十一章　固定集积分：为什么每一项要除以 Euler 类"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

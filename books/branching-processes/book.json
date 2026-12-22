@@ -49,6 +49,16 @@
       "title": "第七章　只看最终活得很久的树，根附近会长成什么样"
     },
     {
+      "id": "critical-branching-infinite-variance",
+      "file": "08_critical_branching_infinite_variance.md",
+      "title": "第八章　偶尔出现极大的分枝，临界存活怎样改尺度"
+    },
+    {
+      "id": "branching-in-random-environments",
+      "file": "09_branching_in_random_environments.md",
+      "title": "第九章　所有树枝共用同一轮环境，为什么要平均对数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
