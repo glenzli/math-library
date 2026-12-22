@@ -321,3 +321,94 @@ $$
 **练习 7.5 解答。** 对任意固定对象 $a$，从世界 $a+1$ 开始 $a\in P_n$，所以 $P(a)$ 已迫真并一直保留，析取当然也一直迫真。反之，在任意世界 $n$，可选择对象 $a=n$。该处 $a\notin P_n$，而在 $n+1$ 处 $a\in P_{n+1}$，所以在 $n$ 既不迫真 $P(a)$，也不迫真 $\neg P(a)$。故每个世界的全称检查都在当前世界已经失败，整个链上没有任何点迫真 $\forall x(P(x)\vee\neg P(x))$。根据否定从句，每个世界都迫真这个全称句的否定。局部的「各自迟早能定」不等于有一个统一的「全部已定」。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 一方面，由 $\neg A$ 引入双重否定即得 $\neg\neg\neg A$。另一方面，给定 $h:\neg\neg\neg A$，暂设 $A$。再暂设 $\neg A$，两者推出 $\bot$；解除 $\neg A$ 得 $\neg\neg A$，作用于 $h$ 得 $\bot$，于是解除最初的 $A$ 得 $\neg A$。
+
+对合取，给定 $u:\neg\neg A$ 与 $v:\neg\neg B$，暂设 $k:\neg(A\wedge B)$。再暂设 $A$，在这个分支继续暂设 $B$，由 $A,B$ 得合取，与 $k$ 导致矛盾；解除 $B$ 得 $\neg B$，与 $v$ 矛盾；再解除 $A$ 得 $\neg A$，与 $u$ 矛盾。最后解除 $k$，得到 $\neg\neg(A\wedge B)$。这里没有从 $u$ 或 $v$ 单独取出原来的式子。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 暂设 $h:\neg(P\vee\neg P)$。在暂设 $P$ 的分支可作左析取引入，和 $h$ 矛盾；解除 $P$ 得 $\neg P$，再用右析取引入，仍和 $h$ 矛盾。解除 $h$ 即得 $\neg\neg(P\vee\neg P)$，对任意 $P$ 都可这么做。
+
+取根 $w$ 上方仅两个互不可比的极大点 $u,v$，令 $p$ 只在 $u$ 迫真。$v$ 迫真 $\neg p$，所以阻止根迫真 $P=\neg\neg p$；$u$ 迫真 $p$ 因此也迫真 $P$，又阻止根迫真 $\neg P$。两支在根都不迫真，故根不迫真 $P\vee\neg P$，而这不妨碍它迫真该析取的双重否定。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 令 $P=\neg\neg p$、$Q=\neg\neg q$，译式即 $((P\to Q)\to P)\to P$。暂设 $h:(P\to Q)\to P$，再暂设 $n:\neg P$。在这个上下文中，暂设 $P$ 后由 $n$ 得矛盾，爆炸推出 $Q$；解除该 $P$ 得 $P\to Q$。代给 $h$ 得 $P$，再与 $n$ 矛盾，于是解除 $n$ 得 $\neg\neg P$。$P$ 是否定式，故引理 8.1 给 $P$。最后解除 $h$ 即得整个译式。未翻译式不能这样结束，因为一般的原子 $p$ 不是稳定公式。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 假设有限 $\Gamma$ 有 $\Gamma\vdash_{\mathrm C}A$，却不能直觉主义推出 $\neg\neg A$。由推论 3.9，有有限模型和一点 $w$，其上迫真所有 $\Gamma$ 而不迫真 $\neg\neg A$。后者给某个 $v\ge w$ 迫真 $\neg A$，即 $v$ 的所有后续都不迫真 $A$。取一个极大后续 $u\ge v$。由持久性，$\Gamma$ 在 $u$ 仍迫真。在极大点，蕴涵只检查自身，其余命题联结词也给通常的二值计算；因而经典规则，包括双重否定消去，都在此点保真。经典证明使 $u$ 迫真 $A$，矛盾，故 $\Gamma\vdash_{\mathrm I}\neg\neg A$。若 $\Gamma$ 任意，原经典推导树只用有限多假设；第二章的有限支持归纳也覆盖不改变上下文的经典消去规则。先对有限支持使用已证结论，再由弱化回到 $\Gamma$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 取 $B=\neg p$。给定 $\neg\neg B=\neg\neg\neg p$，暂设 $p$ 即得 $\neg\neg p$，与给定式矛盾，故得 $\neg p=B$，证明稳定性。取根上分出两个极大点 $u,v$，只在 $u$ 迫真 $p$。因为 $u$ 迫真 $p$，根不迫真 $B$。另一方面，$v$ 无后续迫真 $p$，所以 $v$ 迫真 $B$，根便不迫真 $\neg B$。因此根不迫真 $B\vee\neg B$。稳定性只说在已有双重否定的条件下可以得到 $B$，没有无条件选出 $B$ 或 $\neg B$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 直接把 $x$ 换成 $y$ 会把 $R$ 的第一个参数误绑到外层存在量词。先用一个鲜变量 $u$ 重命名该量词，得到代换结果
+$$
+A[y/x]=\exists u\bigl(R(y,u)\vee\forall z\,Q(u,z)\bigr).
+$$
+翻译它得到
+$$
+\neg\neg\exists u\Bigl(\neg\neg\bigl(\neg\neg R(y,u)\vee\forall z\,\neg\neg Q(u,z)\bigr)\Bigr).
+$$
+若先翻译，得到相同结构、只是外层仍以 $y$ 标记，且 $R$ 的第一个参数仍为 $x$。再换外层束缚变量为 $u$ 并代换，恰得上式。$u$ 被存在量词约束、$z$ 被全称量词约束；唯一自由变量是代入的 $y$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 若已知 $\neg\exists xC$，对鲜变量 $y$ 暂设 $C[y/x]$，由存在引入与已知否定得矛盾。解除暂设得 $\neg C[y/x]$，用鲜变量作全称引入（再重命名束缚变量）得 $\forall x\neg C$。反向，若已知 $\forall x\neg C$，暂设 $\exists xC$。以鲜变量 $y$ 临时表示见证，则 $C[y/x]$ 与由全称消去得到的 $\neg C[y/x]$ 矛盾；存在消去解除临时见证得 $\bot$，再解除存在式得到 $\neg\exists x C$。取 $C=B^{\mathsf N}$，两边否定后仍等价（分别用逆向蕴涵构造一条否定的蕴涵），所以 $(\exists xB)^{\mathsf N}=\neg\neg\exists xB^{\mathsf N}$ 与 $\neg\forall x\neg B^{\mathsf N}$ 等价。没有移动双重否定跨越全称量词。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** $P_n\subseteq D_n$，且域、谓词都向后递增，故解释合法。对任意 $n$，选当前域中的新对象 $n$。它在 $n$ 处不满足 $P$，而在世界 $n+1$ 满足 $P$，所以在 $n$ 又不迫真 $\neg P(n)$。因此 $n$ 不迫真 $E$，因为全称从句必须检查当前世界和当前对象。每个世界同样失败，故根迫真 $\neg E$，不迫真 $\neg\neg E$。论域在单个点有限，但上方没有一个共同固定的有限域：任何当前名单核对完之后都会有还未检查的新对象。这不满足命题 7.3 的假设，而世界链也没有极大扩张。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 令 $D(x)=\neg\neg P(x)$，译式为
+$$
+\neg\forall xD(x)\to\neg\neg\exists x\,\neg D(x).
+$$
+给定 $h:\neg\forall xD(x)$，暂设 $k:\neg\exists x\neg D(x)$。取鲜变量 $y$，暂设 $\neg D(y)$，存在引入得 $\exists x\neg D(x)$，与 $k$ 矛盾。解除该暂设得 $\neg\neg D(y)$，即 $\neg\neg\neg\neg P(y)$；用引理 8.1 对 $D(y)$ 的稳定性得 $D(y)$。由于 $y$ 不在 $h,k$ 中自由出现，可全称化为 $\forall xD(x)$，与 $h$ 矛盾。解除 $k$ 再解除 $h$，得到整个译式。原结论的翻译是存在式的双重否定，这个推导没有抽出确定的 $P$ 反例见证。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 用 (9.1) 及命题翻译，
+$$
+F^{\mathsf N}
+=\forall x\,\neg\neg\left[
+  (\neg\neg P(x)\to\neg\neg Q(x))\vee\neg\neg\exists y\,\neg\neg R(x,y)
+\right].
+$$
+量词体内的蕴涵、析取等价用命题 8.3 的推导，其中的存在式用命题 9.2 证明中不需 DNS 的存在那一步。因此在纯直觉主义逻辑中已能得到 $B(x)^{\mathsf N}\leftrightarrow\neg\neg B(x)$，用实例转换再全称化就有 $F^{\mathsf N}\leftrightarrow\forall x\neg\neg B(x)$。从 $\neg\neg F$ 到后者的每个实例，直接对全称消去作双重否定提升，再全称化，不需 DNS。相反方向只要实例
+$$
+(\forall x\neg\neg B(x))\to\neg\neg\forall x B(x) .
+$$
+所以对这个具体公式，上述证明只需这一条，而不是分别为其中每个关系或存在子式添加同一模式。
+
+</div>

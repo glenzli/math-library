@@ -475,3 +475,80 @@ $$
 取 $P=\operatorname{diag}(p,1)$、$p>2c^2$、$R=I$。这时 $I-K_P=\operatorname{diag}(1/(p+1),1/2)$，取 $A=\begin{pmatrix}0&2c\\0&0\end{pmatrix}$ 就得到所求 $B$。且 $S_R(P)=\operatorname{diag}(p/(p+1),1/2)$，$AS_R(P)A^{\mathsf T}=\operatorname{diag}(2c^2,0)$。取 $Q=\operatorname{diag}(p-2c^2,1)\succ0$ 即使 $P$ 满足固定点方程。于是该例可以出现在定理的条件内；加权 $P$ 范数下的严格收缩并没有被违反。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** $B_L=\operatorname{diag}(0,1/2)$，而 $G_L=I_2+LL^\top=\operatorname{diag}(13/4,1)$。第一方向在稳态级数里只有 $j=0$ 的贡献 $13/4$，第二方向的贡献为 $\sum_{j\ge0}(1/4)^j=4/3$，所以 $U=\operatorname{diag}(13/4,4/3)$。$4U=\operatorname{diag}(13,16/3)\succeq 5I_2$，又由命题 8.2 是上解，故可以压住全过程。这个上界不需要把固定增益当成最优增益。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 第二坐标从零开始，每步增加一个独立的 $N(0,1)$；由于状态转移、噪声和初值在两轴间都没有耦合，第一坐标的观测完全不包含它。它的预测方差恰为 $k$。另一方面 $H e_2=0$、$A e_2=e_2$，所以对任意 $L$ 都有 $(A-LH)e_2=e_2$，特征值 $1$ 无法移动。这说明无二阶收缩不是观测增益选得不好。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 代入得 $B_L=\bigl(\begin{smallmatrix}-1&1\\-1&1\end{smallmatrix}\bigr)$，直接相乘得到 $B_L^2=0$，所以两个特征值都为 $0$，确为 Schur 稳定。无噪声时，写 $x_0=(u,v)^\top$，前两个读数是 $y_0=u$、$y_1=u+v$，因此 $v=y_1-y_0$。一个方向没有单时刻的直接读数，不等于没有跨时刻的信息。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** $H=0$，所以任何观测都只包含独立观测噪声，最优增益为零，$\Phi(X)=AXA^\top+I_2$。$U=\operatorname{diag}(4/3,9/8)$ 来自两个几何级数 $\sum_{j\ge0}(1/4)^j,\sum_{j\ge0}(1/9)^j$。从 $0$ 出发，第 $k$ 次递推只累加前 $k$ 项，故为 $\frac43(1-4^{-k})$ 和 $\frac98(1-9^{-k})$。此模型完全没有状态读数，仍能给误差有限上界。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 对下界，$\Phi(X)\preceq\Omega_{L_Y}(X)$，且 $\Phi(Y)=\Omega_{L_Y}(Y)$；相减得 $\Phi(Y)-\Phi(X)\succeq B_Y(Y-X)B_Y^\top$。上界反过来取 $L_X$，此时 $\Phi(Y)\preceq\Omega_{L_X}(Y)$、$\Phi(X)=\Omega_{L_X}(X)$，相减取得另一个方向。若 $A=0$，则对任意半正定 $X$ 都有 $\Phi(X)=Q$，取 $X=0,Y=I$ 就有 $X\prec Y$ 但像完全相同。这不破坏保序性，保序不一定保留严格不等式。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** $(A,H)$ 可检测，例如 $L=(1,0)^\top$ 给误差矩阵 $\operatorname{diag}(0,1/2)$。直接寻找对角候选 $P=\operatorname{diag}(p,s)$，有 $p=1+p/(1+p)$ 及 $s=1+s/4$，得到 $p=(1+\sqrt5)/2$、$s=4/3$。对应 $B_P=\operatorname{diag}(1/(1+p),1/2)$。对角结构这里只用于找出一个固定点；定理 9.2 说明所有半正定初值，包括有非零交叉项的初值，都收敛到它。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** 设 $P=\operatorname{diag}(p,s)$，固定点方程化成 $p=1+p/[4(p+1)]$、$s=s$，所以所有对角半正定固定点是
+$$
+P=\operatorname{diag}\!\left((1+\sqrt{65})/8,\ s\right),\qquad s\ge0 .
+$$
+第二个方向不受观测、也没有过程噪声，既不增长也不遗忘已有的方差。虽然它让 $(A,H)$ 不可检测，但 $Q$ 只有半正定；证明里利用 $Q\succ0$ 得到的严格收缩不再成立，因此不构成对定理的反例。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** $S_X=2,S_Y=3$，预测增益依次为 $(1/2,0)^\top,(2/3,1/3)^\top$，所以
+$$
+B_X=\begin{pmatrix}1/2&0\\0&1\end{pmatrix},\qquad
+B_Y=\begin{pmatrix}1/3&0\\-1/3&1\end{pmatrix}.
+$$
+由 Riccati 公式，$\Phi(X)-I_2=\bigl(\begin{smallmatrix}1/2&0\\0&2\end{smallmatrix}\bigr)$，$\Phi(Y)-I_2=\bigl(\begin{smallmatrix}2/3&1/3\\1/3&5/3\end{smallmatrix}\bigr)$。相减得到 $\bigl(\begin{smallmatrix}-1/6&-1/3\\-1/3&1/3\end{smallmatrix}\bigr)$，直接把 $X-Y=\bigl(\begin{smallmatrix}-1&-1\\-1&0\end{smallmatrix}\bigr)$ 放进 $B_X(X-Y)B_Y^\top$ 也得到该矩阵。$B_X$ 与 $B_Y$ 在这个例子并不相同。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** $\Phi(X)=1+X/(1+X)$，故 $P=(1+\sqrt5)/2$。固定后的传播系数为 $B_P=1/(1+P)$。由于初始误差 $3$ 非负，固定增益的一侧比较给
+$$
+0\le X_k-P\le \frac{3}{(1+P)^{2k}}.
+$$
+每步的方差比较因子是 $(1+P)^{-2}$，不是均值误差使用的 $(1+P)^{-1}$。也可直接由 $\Phi(X)-\Phi(P)=(X-P)/[(1+X)(1+P)]$ 和 $X_k\ge P$ 复核上界。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** 对任意 $X\succeq0$，新创新协方差是 $S'_X=c^2 S_X$，因此新增益为 $L'_X=c^{-1}L_X$。条件协方差公式中的两个 $c$ 被中间的 $c^{-2}$ 抵消，所以 $\Phi'=\Phi$，固定点相同；$A-L'_P H'=A-L_P H$。均值更新里拟合误差换成 $y'_k-H'\widehat x_k=c(y_k-H\widehat x_k)$，正好与增益的 $c^{-1}$ 抵消。读数单位变化没有给滤波器增减任何信息。
+
+</div>

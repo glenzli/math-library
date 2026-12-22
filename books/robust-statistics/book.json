@@ -54,6 +54,16 @@
       "title": "第八章　用两点斜率估计一条稳健的直线"
     },
     {
+      "id": "robust-regression-high-leverage",
+      "file": "09_robust_regression_high_leverage.md",
+      "title": "第九章　残差已经截平，为什么一个远点还能拉偏整条线"
+    },
+    {
+      "id": "least-trimmed-squares-breakdown",
+      "file": "10_least_trimmed_squares_breakdown.md",
+      "title": "第十章　最小截尾二乘能承受多少整条记录被替换"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

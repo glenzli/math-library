@@ -59,6 +59,16 @@
       "title": "第九章　按水平集切开积分：标量余面积公式"
     },
     {
+      "id": "lipschitz-curve-area-and-multiplicity",
+      "file": "10_lipschitz_curve_area_and_multiplicity.md",
+      "title": "第十章　Lipschitz 曲线的长度公式：每次经过都要计数"
+    },
+    {
+      "id": "rectifiable-sets-and-approximate-tangents",
+      "file": "11_rectifiable_sets_and_approximate_tangents.md",
+      "title": "第十一章　可数整流集：为什么放大后能看到一条直线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

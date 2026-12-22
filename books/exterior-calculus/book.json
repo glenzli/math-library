@@ -49,6 +49,16 @@
       "title": "第七章　定向积分与流形上的 Stokes 定理"
     },
     {
+      "id": "de-rham-cohomology-homotopy-and-circle",
+      "file": "08_de_rham_cohomology_homotopy_and_circle.md",
+      "title": "第八章　沿圆周积分为什么能读出 de Rham 上同调"
+    },
+    {
+      "id": "de-rham-mayer-vietoris-and-spheres",
+      "file": "09_de_rham_mayer_vietoris_and_spheres.md",
+      "title": "第九章　从两张开集拼出球面的 de Rham 上同调"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

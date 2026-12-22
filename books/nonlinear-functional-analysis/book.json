@@ -49,6 +49,16 @@
       "title": "第七章　Halpern 锚定迭代与强收敛"
     },
     {
+      "id": "sperner-brouwer-and-schauder",
+      "file": "08_sperner_brouwer_and_schauder.md",
+      "title": "第八章　没有收缩，能不能仍然找到一个不动点"
+    },
+    {
+      "id": "schaefer-bounds-and-integral-equations",
+      "file": "09_schaefer_bounds_and_integral_equations.md",
+      "title": "第九章　先挡住可能跑远的解，再解积分方程"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

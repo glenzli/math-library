@@ -17,9 +17,13 @@
 9. [Prüfer 双射与指定森林](09_prufer_codes_and_prescribed_forests.md)
 10. [根树的奇点与平方根展开](10_rooted_tree_singular_expansion.md)
 11. [随机带标号树的叶与最大度](11_random_labelled_tree_degree_statistics.md)
+12. [带标号树的标记路径与随机距离](12_marked_paths_and_random_tree_distances.md)
+13. [按度数标记与条件高斯极限](13_degree_marking_and_conditional_gaussian_limits.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 第八、九章分别用 Lagrange 反演和 Prüfer 双射计算带标号树，再按指定的度数、边和根集细分森林计数。第十章从根树方程推出平方根奇点和带余项的系数估计；第十一章计算随机标号树的叶数、典型点度数和最大度。下一步可考察树的高度与按顶点标记的双变量生成函数。
+
+第十二章以标记路径求出两点距离的精确分布及尺度，第十三章保留 Prüfer 占位总数约束，给出有限组度数计数的联合高斯极限。

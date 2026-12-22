@@ -49,6 +49,16 @@
       "title": "第七章　双尺度梯度分解与强正确子"
     },
     {
+      "id": "flux-corrector-and-dirichlet-boundary-strip",
+      "file": "08_flux_corrector_and_dirichlet_boundary_strip.md",
+      "title": "第八章　通量势与 Dirichlet 边界条带"
+    },
+    {
+      "id": "duality-and-l2-homogenization-rate",
+      "file": "09_duality_and_l2_homogenization_rate.md",
+      "title": "第九章　用对偶法得到温度的平方积分误差率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

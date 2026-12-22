@@ -565,3 +565,99 @@ $$
 另一方面，将 $t=1$ 的外向向量 $\partial_t$ 移到整个基的前面要跨 $m$ 个方向，所以该端相对于 $C$ 的符号为 $(-1)^m$；$t=0$ 处外向为 $-\partial_t$，符号为 $(-1)^{m+1}$。两端分别把 $\varphi$ 取成 $\varphi(1),\varphi(0)$，相加恰得到同一个式子。在题给例子中 $m=1$、$\int_C\eta=2\pi$、$\varphi(1)-\varphi(0)=1$，所求为 $-2\pi$。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 沿正向走一圈，$\cos\theta$ 和 $\sin(2\theta)$ 的积分都消失，只余 $3\cdot2\pi=6\pi$。因 $\eta$ 的积分为一，所给形式的类是 $6\pi[\eta]$。角参数中减去 $6\pi\eta=3\,d\theta$ 后，剩下 $(2\cos\theta-\sin(2\theta))d\theta$；函数 $2\sin\theta+\tfrac12\cos(2\theta)$ 的导数恰好给它，而且函数是周期的，所以确实给出圆上的单值原函数，而不只是角坐标中的局部原函数。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 令 $R^2=x^2+y^2$。两系数的交叉导数之差为
+$$
+\partial_x(x/R^2)-\partial_y(-y/R^2)
+=\frac{R^2-2x^2+R^2-2y^2}{R^4}=0,
+$$
+故 $d\omega=0$。限制到单位圆后 $\omega=d\theta$（周期参数表达），积分为 $2\pi$，任何全局恰当形式的闭路积分都为零，故非恰当。对任意闭一形式 $\xi$，取 $c=(2\pi)^{-1}\int_{S^1}\xi$。则 $\xi-c\omega$ 在圆周上的类为零；第八章的径向收缩给出限制到圆周的上同调同构，所以 $\xi-c\omega$ 在穿孔平面上恰当。若另一系数 $c'$ 也可行，相减并在圆上积分得 $(c-c')2\pi=0$，故 $c=c'$；原函数允许加常数，不要求唯一。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 在穿孔平面上 $x^2+y^2$ 严格正，
+$$
+\beta=d\left(\tfrac12\log(x^2+y^2)\right).
+$$
+这个函数全局光滑且单值，故 $\beta$ 的闭路积分全为零。相比之下，$\omega$ 测量的是绕原点转动的角增量，局部可写为角的微分，但在单位圆上一圈积了 $2\pi$，不能来自全局单值函数。径向与角向的分子不同，即使出现相同的尺度因子，也不会产生相同周期。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 在乘积空间中拉回得
+$$
+H^*\omega=(tx)d(ty)=t^2x\,dy+dt\wedge(txy).
+$$
+因此 $K\omega=xy/2$。又 $d\omega=dx\wedge dy$，
+$$
+H^*(d\omega)=d(tx)\wedge d(ty)
+=t^2dx\wedge dy+dt\wedge t(x\,dy-y\,dx),
+$$
+所以 $K(d\omega)=(x\,dy-y\,dx)/2$。相加 $dK\omega+K(d\omega)=x\,dy$，恰为从恒等映射的拉回减去常映射的拉回；后者对正次数形式是零。若漏掉 $K(d\omega)$，这里只会得到 $(y\,dx+x\,dy)/2$，并不等于 $\omega$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 在实线参数 $\theta$ 下，$g_m\circ\gamma(\theta)=e^{im\theta}$；沿该参数拉回角形式就是 $m\,d\theta/(2\pi)$，所以 $g_m^*\eta=m\eta$。因此该映射在一维上同调上的作用是乘 $m$，包括 $m=0$ 的常映射和 $m<0$ 的反向情形。若两映射光滑同伦，定理 8.1 要求它们在上同调上的拉回相同；由于 $[\eta]\ne0$，乘 $m$ 与乘 $n$ 相同只可能 $m=n$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 两个开弧均同胚且微分同胚于开区间，所以各自连通且 $H^1=0$。交叠去掉了两个点，留下两个分量，故 $H^0(W)=\mathbb R^2$。若 $U,V$ 上的常数分别为 $a,b$，交叠差是 $(a-b,a-b)$，像恰为对角直线。正合性给 $H^1(S^1)\simeq\mathbb R^2/\{(s,s):s\in\mathbb R\}$，是一维。对球面，交叠圆柱连通，其 $H^0$ 只有一份常数，所以两块常数的差可以覆盖交叠全空间，不能在一次上同调中留下同样的类。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** $\sigma$ 是将坐标向量场 $(x,y,z)$ 与标准三维体积形式收缩后限制到球面，恰为外向面积形式。在坐标 $(\theta,z)$ 中，$X_\theta\times X_z=X$，故 $\sigma$ 对应 $d\theta\wedge dz$。因此
+$$
+\int_{S^2}(c+z)\sigma
+=\int_{-1}^1\int_0^{2\pi}(c+z)\,d\theta\,dz=4\pi c.
+$$
+由第 9.3 节，形式恰当当且仅当 $c=0$。此时可取全局原一形式 $\tfrac12(x\,dy-y\,dx)|_{S^2}$：其微分是 $dx\wedge dy|_{S^2}$，在 $(\theta,z)$ 坐标中为 $z\,d\theta\wedge dz=z\sigma$。两边都是光滑全局形式，因此这条在极点外证得的等式也延伸到极点。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 原顺序中以 $(a,b)$ 提升 $\eta$，即 $a|_W-b|_W=\eta$。交换顺序后，$(b,a)$ 提升的是 $-\eta$；要提升同一个 $\eta$，可改用 $(-b,-a)$。因此粘成全局代表的是 $-db$ 与 $-da$，正好是原来全局代表的负号。故连接映射对同一个交叠类变号。若同时改变交叠类的生成元符号，则两种变化还可彼此抵消，这和两个开集的几何本身未改变相容。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 在交叠上，由 $d\eta=0$，
+$$
+d\chi_1\wedge\eta-d\chi_2\wedge\eta
+=d\bigl((\chi_1-\chi_2)\eta\bigr).
+$$
+两截止在每个极点的某个共同邻域中相等，故 $(\chi_1-\chi_2)\eta$ 可以在两个极点附近作零延拓，成光滑的球面一形式。两边均是光滑全局形式，所以上式同时给了差形式的全局原像，证明同类。这个证明确切显示了换截止改变的是哪个恰当项。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** $S^n$ 去两个不同极点所得的两块都微分同胚于 $\mathbb R^n$，交叠微分同胚于 $S^{n-1}\times(-1,1)$；对第二因子作直线收缩得到与 $S^{n-1}$ 的光滑同伦等价。因 $n\ge2$，交叠连通，零次差 $\mathbb R^2\to\mathbb R$ 满射，加上两块均无一次上同调，正合列给出 $H^1_{\mathrm{dR}}(S^n)=0$。对 $k\ge2$，两块的第 $k-1$ 与第 $k$ 次上同调都消失，于是
+$$
+H^k_{\mathrm{dR}}(S^n)\simeq H^{k-1}_{\mathrm{dR}}(S^{n-1}).
+$$
+以 $S^1$ 的一次上同调 $\mathbb R$、更高次为零作归纳基础，得到 $H^n_{\mathrm{dR}}(S^n)=\mathbb R$，$0<k<n$ 时为零，高于维数时也为零。零次由球面连通给 $\mathbb R$。一次必须单独算，正是因为前一项涉及交叠的 $H^0$ 而两块的 $H^0$ 不为零。
+
+</div>

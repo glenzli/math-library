@@ -54,6 +54,16 @@
       "title": "第八章　高斯律的弱极限为什么还要查总方差"
     },
     {
+      "id": "banach-gaussian-fernique-integrability",
+      "file": "09_banach_gaussian_fernique_integrability.md",
+      "title": "第九章　在 Banach 空间里，高斯曲线的范数也有指数矩"
+    },
+    {
+      "id": "covariance-range-and-gaussian-support",
+      "file": "10_covariance_range_and_gaussian_support.md",
+      "title": "第十章　高斯曲线究竟能靠近哪些确定函数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -13,6 +13,8 @@
 5. [给定边界位移时，弱解为什么存在](05_weak_dirichlet_solutions_and_coercivity.md)
 6. [纯牵引问题：先扣除刚体位移，再问解是否存在](06_pure_traction_and_rigid_motion_quotients.md)
 7. [平面应变的相容条件与 Airy 应力函数](07_planar_compatibility_and_airy_potentials.md)
+8. [各向异性能量、坐标旋转与强椭圆](08_anisotropic_energy_and_acoustic_tensor.md)
+9. [平面应变、平面应力与 Schur 补](09_plane_stress_and_schur_reduction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -27,3 +29,5 @@
 3. 平面应变相容、闭路障碍与 Airy 应力势（见第七章）
 4. 各向异性二次型
 5. 非线性弹性与变分理论
+
+第八章已展开各向异性刚度、材料轴旋转和强椭圆；第九章从三维能量比较平面应力与平面应变，并用 Schur 补给出清楚的块矩阵换算。

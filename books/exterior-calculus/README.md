@@ -14,6 +14,8 @@
 
 6. [任意维的外微分与同伦算子](06_differential_forms_and_homotopy_operator.md)
 7. [定向积分与流形上的 Stokes 定理](07_oriented_integration_and_stokes_theorem.md)
+8. [沿圆周积分为什么能读出 de Rham 上同调](08_de_rham_cohomology_homotopy_and_circle.md)
+9. [从两张开集拼出球面的 de Rham 上同调](09_de_rham_mayer_vietoris_and_spheres.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-接下来可用闭形式与恰当形式定义 de Rham 上同调，从两张坐标覆盖开始计算圆周与球面的例子，再比较积分如何给出同调上的配对。
+第八、九章从闭形式与恰当形式定义 de Rham 上同调，计算圆周及球面，并用配分单位显式构造连接映射。接下来可比较在更一般流形上积分怎样给出同调上的配对。

@@ -14,6 +14,8 @@
 
 6. [周期展开与双尺度紧性](06_periodic_unfolding_and_two_scale_compactness.md)
 7. [双尺度梯度分解与强正确子](07_two_scale_gradient_decomposition_and_strong_correctors.md)
+8. [通量势与 Dirichlet 边界条带](08_flux_corrector_and_dirichlet_boundary_strip.md)
+9. [用对偶法得到温度的平方积分误差率](09_duality_and_l2_homogenization_rate.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第六章展开周期小胞、证明双尺度紧性；第七章由梯度分解得到胞方程与全局强正确子。接下来可研究被边界截断的小胞，以及不具严格周期的介质。
+第六章展开周期小胞、证明双尺度紧性；第七章由梯度分解得到胞方程与全局强正确子。第八、九章在光滑周期系数和边界下用反对称通量势控制内部残差，用边界条带与对偶法分别得到能量和平方积分误差率。

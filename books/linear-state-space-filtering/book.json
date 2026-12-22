@@ -49,6 +49,16 @@
       "title": "第七章　噪声估计稍微偏一点，稳态方差会变多少"
     },
     {
+      "id": "detectability-and-covariance-bounds",
+      "file": "08_detectability_and_covariance_bounds.md",
+      "title": "第八章　有些方向看不见，为什么仍能限制误差"
+    },
+    {
+      "id": "partial-observation-riccati-convergence",
+      "file": "09_partial_observation_riccati_convergence.md",
+      "title": "第九章　部分观测的稳态，怎样忘记起点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -13,6 +13,8 @@
 5. [正态混合：方差塌缩与有下界的 EM](05_gaussian_mixture_variance_floor.md)
 6. [隐马尔可夫链的前向、后向与平滑](06_hidden_markov_forward_backward.md)
 7. [Baum–Welch：用后验次数重估隐马尔可夫链](07_baum_welch_expected_counts_and_em.md)
+8. [Viterbi 路径与边际决策](08_viterbi_paths_and_marginal_decisions.md)
+9. [正转移与滤波的指数遗忘](09_filter_stability_and_projective_contraction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第六章用前后向递推、过滤与平滑处理相邻潜状态相关的序列；第七章以期望次数推导 Baum–Welch 更新、似然单调性和不可识别例。后续可研究最可能整条路径、连续观测与识别条件。
+第六、七章用前后向递推做隐状态推断，再用后验期望次数重估参数。第八、九章分别比较整条路径与逐时刻的决策，并说明正转移条件下何时能定量控制初始分布的影响。

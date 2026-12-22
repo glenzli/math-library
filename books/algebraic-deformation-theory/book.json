@@ -59,6 +59,16 @@
       "title": "第九章　形式 Morse 引理与普通二重点的参数"
     },
     {
+      "id": "complete-intersection-lifts-and-jacobian-tangent",
+      "file": "10_complete_intersection_lifts_and_jacobian_tangent.md",
+      "title": "第十章　仿射完全交的平坦提升与 Jacobian 切空间"
+    },
+    {
+      "id": "complete-intersection-formal-families-and-normalization",
+      "file": "11_complete_intersection_formal_families_and_normalization.md",
+      "title": "第十一章　完全交的形式参数族与逐层归一"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

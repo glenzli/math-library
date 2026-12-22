@@ -14,6 +14,8 @@
 6. [污染样本下的 Huber 位置](06_robust_huber_contamination_location.md)
 7. [稳健地量一组数据有多散](07_median_absolute_deviation.md)
 8. [用两点斜率估计一条稳健的直线](08_theil_sen_regression.md)
+9. [残差已经截平，为什么一个远点还能拉偏整条线](09_robust_regression_high_leverage.md)
+10. [最小截尾二乘能承受多少整条记录被替换](10_least_trimmed_squares_breakdown.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-位置估计之后，第七、八章分别处理尺度与固定设计回归；继续讨论多协变量回归时，还要区分响应异常和设计点的高杠杆。
+位置估计之后，第七、八章分别处理尺度与固定设计回归；第九章区分响应残差与设计高杠杆，给有限污染下的局部曲率控制；第十章建立一般位置条件下最小截尾二乘的精确替换阈值。

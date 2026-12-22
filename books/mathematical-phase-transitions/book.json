@@ -49,6 +49,16 @@
       "title": "第七章　随机簇的比较与有限平面对偶"
     },
     {
+      "id": "lee-yang-circle-and-edge-contraction",
+      "file": "08_lee_yang_circle_and_edge_contraction.md",
+      "title": "第八章　有限的铁磁图，为什么把配分零点排在一个圆上"
+    },
+    {
+      "id": "field-analyticity-and-zero-moments",
+      "file": "09_field_analyticity_and_zero_moments.md",
+      "title": "第九章　零点能靠近哪里，极限压力才可能在哪里失去解析性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

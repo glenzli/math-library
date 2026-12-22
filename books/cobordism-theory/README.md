@@ -14,6 +14,8 @@
 
 6. [给闭流形做加法与填充](06_oriented_bordism_groups_and_handlebodies.md)
 7. [实射影平面为什么不能单独填充](07_unoriented_surface_bordism_and_euler_parity.md)
+8. [法标架与 Thom 塌缩](08_normal_framings_and_thom_collapse.md)
+9. [正则逆像与固定余维的 Pontryagin–Thom 对应](09_framed_bordism_and_pontryagin_thom.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-接下来可从流形嵌入和法丛出发，学习 Pontryagin–Thom 构造；再比较 Euler 奇偶与其他特征数如何给出高维配边的不变量。
+第八章画出法标架的管状塌缩并证明坐标选择独立性，第九章以正则逆像为反向、建立固定余维的 Pontryagin–Thom 对应。后续可研究稳定化及特征数如何给出高维配边不变量。

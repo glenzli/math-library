@@ -614,3 +614,103 @@ $$
 **练习 9.5 题解。** 由 $F=(x+t)(y+s)-st$，临界点为 $(-t,-s)$，临界值为 $-st$。在 $s=0$ 和 $t=0$ 的底变换中，参数均为零，平移已把方程化为 $xy$。沿对角线，参数为 $-u^2$，在 $k[u]/(u^3)$ 中非零，所以不平凡。原环中的 $st$ 也非零，它是二次补空间中的一个基单项式，故原形变不平凡。这里丢失的是一个混合参数，不是说两轴上的形变无法同时延拓；显式方程 $F$ 已给出一份同时延拓。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** 特殊纤维的 $(x^2,y^2)$ 是正则序列：先在整环中乘 $x^2$，取商后以 $1,x$ 为 $k[y]$ 的自由基，乘 $y^2$ 仍单射。由定理 10.2，新商为自由 $R$-模。$1,x,y,xy$ 在特殊纤维是基，故由自由模比较，四个提升本身为 $R$-基。用 $x^2=-\varepsilon y$、$y^2=-\varepsilon x-\varepsilon^2$ 得
+$$
+x^2y^2=(-\varepsilon y)(-\varepsilon x-\varepsilon^2)=\varepsilon^2xy,\qquad
+x^4=\varepsilon^2 y^2=0 .
+$$
+所以相对于所给基的坐标分别为 $(0,0,0,\varepsilon^2)$ 与 $(0,0,0,0)$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** 在模 $x^2$ 后，$x$ 的类非零，却被 $xy$ 杀死，所以第二项不正则。在提升后的商 $B$ 中，$x^2=-\varepsilon$、$xy=0$，相乘得 $\varepsilon y=-x^2y=0$。然而 $y$ 在特殊纤维 $k[x,y]/(x^2,xy)$ 中不为零。若 $B$ 平坦，则 $(\varepsilon)\hookrightarrow R$ 张量后仍单射；按 $(\varepsilon)\otimes_R B\cong B/\varepsilon B$，此单射就是将剩余类 $\bar b$ 送到 $\varepsilon b$。它不能杀掉 $\bar y$，与刚得到的事实矛盾。因此商不平坦。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** Jacobian 矩阵为 $\operatorname{diag}(2x,3y^2)$，而 $A$ 有基 $x^iy^j$（$0\le i<2,\,0\le j<3$），维数为六。若特征不为 $2,3$，则
+$$
+T^1=A/(x)\oplus A/(y^2),
+$$
+两部分分别有基 $1,y,y^2$ 与 $1,x,y,xy$，总维数为七。若特征为二，第一列变零，第二列仍生成第二分量中的 $(y^2)$，故 $T^1=A\oplus A/(y^2)$，维数十。若特征为三，第二列变零、第一列仍生成 $(x)$，所以 $T^1=A/(x)\oplus A$，维数九。变化来自导数的系数在底域中变为零，并非平坦提升定理失效。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** 在 $A$ 中 $y=x^2$，因此 $A\cong k[x]/(x^4)$。Jacobian 两列为 $(-2x,0)^{\mathsf T}$ 与 $(1,2y)^{\mathsf T}$。先模掉第二列生成的子模，借 $(u,v)\mapsto v-2yu$ 把商识别为 $A$；第一列的像为 $4xy=4x^3$，所以 $T^1\cong A/(x^3)=k[x]/(x^3)$。对扰动后的方程，从 $y-x^2+\varepsilon=0$ 得 $y=x^2-\varepsilon$，代入 $y^2=0$ 得
+$$
+x^4-2\varepsilon x^2=0.
+$$
+故这一扰动在单方程中的一阶方向为 $-2x^2$，在商 $k[x]/(x^3)$ 中仍为非零。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** 两组方程都还原为正则序列 $x^2,y^2$，故定理 10.2 保证平坦；令 $\delta=0$ 后两组呈示一致。若在 $R'$ 上带标记同构，再令 $\varepsilon=0$ 必仍带标记同构。但在双数 $k[\delta]/(\delta^2)$ 上，两者的扰动差为 $(0,1)$。特殊纤维 $A=k[x,y]/(x^2,y^2)$ 的 Jacobian 为 $\operatorname{diag}(2x,2y)$；第二分量的像包含于理想 $(y)$，而 $1\notin(y)$，即使特征为二也同样非零。因此 $(0,1)$ 在余核中不是零，由定理 10.3 得矛盾。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 第十章给 $T^1=A/(x)\oplus A/(y^2)$。可选第一分量的代表 $1,y,y^2$，第二分量的代表 $1,y,x,xy$。对应形式族为
+$$
+F_1=x^2+\alpha_0+\alpha_1y+\alpha_2y^2,\qquad
+F_2=y^3+\beta_0+\beta_1y+\beta_2x+\beta_3xy .
+$$
+当七个参数取在任何 Artin 底的极大理想中，特殊纤维仍为 $x^2,y^3$。这是正则序列，因为模 $x^2$ 的环是 $k[y]$ 上的秩二自由模，乘 $y^3$ 单射。故第十章保证整个族的每个 Artin 点都是自由、因而平坦；第十一章又证明任意带标记形变都可在这样的七个参数处取得。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** 先代入 $x\mapsto x-\varepsilon/2$、$y\mapsto y-\varepsilon/2$。在忽略 $\varepsilon^3$ 后，两式变为
+$$
+x^2+\varepsilon y+\varepsilon^2(xy-3/4),\qquad
+y^2-\varepsilon^2/4 .
+$$
+再作 $x\mapsto x-\varepsilon^2y/2$，只需关注它对首项 $x^2$ 的改动：新的一项 $-\varepsilon^2xy$ 抵消原来的混合项。于是归一方程为
+$$
+x^2+\varepsilon y-\tfrac34\varepsilon^2,\qquad y^2-\tfrac14\varepsilon^2 .
+$$
+对 $A=k[x,y]/(x^2,y^2)$，Jacobian 余核为 $A/(x)\oplus A/(y)$。第一分量只剩 $1,y$ 的系数，第二分量只剩 $1$ 的系数，正好都落在选定基方向。两次代换模极大理想为恒等，故保留标记。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 先任取原参数 $b$ 在 $\mathfrak m_{R'}$ 的提升 $\widetilde b$，则原方程与 $\mathcal F(\widetilde b)$ 的差 $D$ 的系数都在 $J$ 中。因为 $\mathfrak m_{R'}J=0$，可在 $k$-空间 $J$ 上逐个系数使用 $T^1$ 的基，精确写成
+$$
+D=\sum_\ell \Delta b_\ell g^{(\ell)}+J_f^{\mathrm{poly}}a+C f ,
+$$
+其中 $\Delta b_\ell,a,C$ 的系数都在 $J$ 中。$J\subseteq\mathfrak m_{R'}$，故 $J^2=0$。作 $x_j\mapsto x_j-a_j$，恰消去 $J_f^{\mathrm{poly}}a$；对其余项产生的二阶误差都是零。再乘 $I-C$ 消去 $Cf$，得 $\mathcal F(\widetilde b+\Delta b)$。上述代换和矩阵模 $J$ 均为恒等，且新参数仍还原为原来的 $b$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 令 $u=1-\frac{a}{m}\varepsilon$，它是单位，且 $u^m=1-a\varepsilon+O(\varepsilon^2)$。于是
+$$
+u^m(\varepsilon+a\varepsilon^2)=\varepsilon
+\quad\text{于 }k[\varepsilon]/(\varepsilon^3).
+$$
+故将第一个商的 $x$ 送到第二个商中的 $ux$ 给出同构，逆用单位 $u^{-1}$，且模 $\varepsilon$ 为恒等。两个参数的相同一阶分量都是 $\varepsilon$；推论 11.2 限制的是覆盖整个 $T^1\cong k[x]/(x^{m-1})$ 所需的一阶独立参数个数，并没有断言二阶或更高阶的参数唯一。这里的同构只改变了同一一阶方向上的更高项。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 对 $f=(x,y)$，Jacobian 是 $2\times2$ 恒等矩阵，所以 $T^1=0$。定理 11.1 中无需任何形式参数，所有 Artin 形变都与 $R[x,y]/(x,y)=R$ 带标记同构。对显式例子，由第一条得 $x=-\varepsilon y$，代入第二条得 $(1-\varepsilon^3)y+\varepsilon=0$，于是 $y=-\varepsilon$、$x=\varepsilon^2$。这些值也满足原两式，所以评价映射到 $R$ 与常数包含互逆，商确为 $R$。
+
+</div>

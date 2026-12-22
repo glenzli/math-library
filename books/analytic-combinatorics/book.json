@@ -69,6 +69,16 @@
       "title": "第十一章　随机带标号树的叶与最大度"
     },
     {
+      "id": "marked-paths-and-random-tree-distances",
+      "file": "12_marked_paths_and_random_tree_distances.md",
+      "title": "第十二章　带标号树的标记路径与随机距离"
+    },
+    {
+      "id": "degree-marking-and-conditional-gaussian-limits",
+      "file": "13_degree_marking_and_conditional_gaussian_limits.md",
+      "title": "第十三章　按度数标记与条件高斯极限"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

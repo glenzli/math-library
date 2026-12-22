@@ -701,3 +701,98 @@ $$
 **练习 9.5 解。** 对 $t<c$，$X_t=(t-c)_+^2=0$，漂移为零。对 $t>c$，导数为 $2(t-c)$，恰等于 $2\sqrt{|X_t|}$。在 $c$ 本身两边导数也都为零，因此积分式在所有时刻成立。同理恒零过程满足积分等式。因为 $(\sqrt{|x|}-1)^2\ge0$，有 $2\sqrt{|x|}\le1+|x|$，满足线性增长。可是 $x>0$ 时 $(b(x)-b(0))/x=2/\sqrt x$ 随 $x\downarrow0$ 无界，故全局 Lipschitz 的假设失效。这里并非布朗积分带来了不唯一性，停在零处等多久就已经由漂移本身留出了自由度。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解。** 当 $x_0\ne0$ 时，分离变量给出 $1/X_t=1/x_0-t$；或者直接对 $X_t=x_0/(1-x_0t)$ 微分以检验原方程及初始值。对 $x_0=1$，最大前向路径是 $X_t=1/(1-t)$，定义在 $[0,1)$，到 $1$ 前趋于正无穷，不能续为有限连续解。对 $x_0=-1$，$X_t=-1/(1+t)$ 对所有 $t\ge0$ 定义且趋于 $0$，最大寿命为 $\infty$。两种情况的唯一性都是由漂移在紧区间内的 Lipschitz 性保证的。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解。** 系数都在每个紧区间上 Lipschitz。取 $V(y)=y^2$，有 $V'=2y$、$V''=2$，从而
+$$
+LV(y)=-2y^4+1+y^2\le 1+y^2=1+V(y).
+$$
+$V$ 非负且在无穷远发散，定理 10.3 可用，取 $C=1$ 得 $\mathbb P(\tau_R\le T)\le e^T(1+x_0^2)/(1+R^2)$。这是退出概率的上界，并非声称达到等号。右侧随 $R\to\infty$ 消失，因此非爆炸。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解。** 直接微分得 $V'(y)=2y/(1+y^2)$，$V''(y)=2(1-y^2)/(1+y^2)^2$，所以
+$$
+LV(y)=\frac{2y^2}{1+y^2}+\frac{y^2(1-y^2)}{(1+y^2)^2}\le 2+1=3.
+$$
+第二项不超过 $y^2/(1+y^2)$。$V$ 非负且趋向无穷，所以可取 $C=3$。独立地，令 $X_t=x_0 e^{W_t+t/2}$，Itô 公式给 $dX_t=X_t\,dW_t+X_t(\tfrac12+\tfrac12)\,dt$，并且 $X_0=x_0$；在每个有限时刻路径有限连续。即使 $x_0=0$，这个写法也给出正确的恒零解。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解。** 计算 $LV(y)=2y(1+y^3)+y^2=2y^4+y^2+2y$。其与 $1+y^2$ 的比值随 $|y|\to\infty$ 趋于正无穷，所以不存在这样的全局常数 $C$。不过定理 10.3 只是防爆炸的充分条件；这个计算只排除了用当前 $V$ 和该不等式证明非爆炸，不能证明爆炸或排除其他方法。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解。** 因为 $\pi_R$ 是 $1$-Lipschitz 且值域在 $[-R,R]$，
+$$
+|b_R(y)-b_R(z)|
+=|\pi_R(y)-\pi_R(z)|\,|\pi_R(y)+\pi_R(z)|
+\le 2R|y-z|.
+$$
+到边界之前解仍为 $X_t=x_0/(1-x_0t)$，严格递增，故只会从 $R$ 端退出。解方程 $x_0/(1-x_0\tau_R)=R$，得到 $\tau_R=1/x_0-1/R$。该时刻严格早于 $1/x_0$，且之前路径在 $(-R,R)$，因此它确是截断解的首次退出时刻。取整数 $R\to\infty$，寿命为 $1/x_0$。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解。** $Z_T=e^{\nu W_T-\nu^2T/2}$，而 $\mathcal F_t$ 上的密度是 $Z_t=e^{\nu W_t-\nu^2t/2}$。乘入 $W_t$ 的原密度，指数部分为
+$$
+-\frac{w^2}{2t}+\nu w-\frac{\nu^2t}{2}=-\frac{(w-\nu t)^2}{2t}.
+$$
+正态归一化因子未变，所以 $\mathbb Q$ 下 $W_t\sim N(\nu t,t)$。该结果也确定了倾斜参数的符号。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解。** 写 $v=\kappa\,\mathrm{sgn}(W_m)$。由可预测阶梯积分，
+$$
+Z_T=\exp\!\left(v(W_T-W_m)-v^2(T-m)/2\right).
+$$
+因 $Z_m=1$，$\mathbb Q$ 与 $\mathbb P$ 在整个 $\mathcal F_m$ 上相等；这包括到 $m$ 为止的联合路径律，而不限于 $W_m$ 的边缘分布。按定理 11.2，$W_T-W_m=(W_T^{\mathbb Q}-W_m^{\mathbb Q})+v(T-m)$，第一项在 $\mathbb Q$ 下独立于 $\mathcal F_m$，故所求条件分布为 $N(v(T-m),T-m)$。也可以给定 $\mathcal F_m$ 后对旧增量的正态密度乘以 $Z_T$ 配方得到同一结论。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解。** 写 $\theta_s=\theta_j$ 于 $(t_j,t_{j+1}]$，用截到时间 $t$ 的各段，记其长度为 $\Delta t_j$。在每段上，$\Delta W_j=\Delta W_j^{\mathbb Q}+\theta_j\Delta t_j$，因此
+$$
+\sum_j \theta_j\Delta W_j
+=\sum_j\theta_j\Delta W_j^{\mathbb Q}+\sum_j\theta_j^2\Delta t_j.
+$$
+把它代入 $-\log Z_t=-\sum_j\theta_j\Delta W_j+\tfrac12\sum_j\theta_j^2\Delta t_j$，所求公式立得。对每个 $A\in\mathcal F_t$，由 $\mathbb Q$ 的密度为 $Z_t>0$ 可得 $\mathbb E_{\mathbb Q}[\mathbf 1_A/Z_t]=\mathbb P(A)$。所以 $1/Z_t$ 是用新概率表达旧概率时的密度。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解。** 取 $\theta=2$，使 $-4+2\theta=0$。此时 $Z_T=e^{2W_T-2T}$，而 $X_t=3+2W_t^{\mathbb Q}$，故 $X_T$ 在 $\mathbb P$ 下服从 $N(3-4T,4T)$，在 $\mathbb Q$ 下服从 $N(3,4T)$。对端点值 $u$，两种密度之比 $q(u)/p(u)$ 的对数为
+$$
+\frac{(u-3+4T)^2-(u-3)^2}{8T}=u-3+2T.
+$$
+沿旧的坐标等式 $u=3-4T+2W_T$ 代回，这个对数恰为 $2W_T-2T$，与路径权重一致。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解。** 对坐标 $\omega$，事件 $A=\{\lim_{n\to\infty}\omega(n)/n=0\}$ 可测，因为只用可数个时刻。标准布朗运动的单位时间增量独立同分布、均值 $0$；强大数定律给 $A$ 的概率为 $1$。带漂移 $\nu$ 时，单位增量仍独立同分布但均值为 $\nu\ne0$，因此 $A$ 的概率为 $0$。一个测度集中在 $A$ 而另一个集中在其补集，故互相奇异。$A$ 依赖无界未来，不是任一固定有限 $T$ 内的判定事件；定理 11.2 的有限时域等价并不延伸到整个路径空间。
+
+</div>

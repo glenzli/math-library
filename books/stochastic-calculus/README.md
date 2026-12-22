@@ -15,6 +15,8 @@
 7. [连续 Itô 过程的伊藤公式](07_ito_formula_for_continuous_ito_processes.md)
 8. [先在安全界内计算：停时、局部积分与局部鞅](08_stopped_integrals_local_martingales.md)
 9. [给定同一团噪声，随机微分方程有几个解](09_lipschitz_stochastic_differential_equations.md)
+10. [局部解、爆炸与 Lyapunov 界](10_local_sde_and_lyapunov_nonexplosion.md)
+11. [有界 Girsanov 换测度](11_bounded_girsanov_change_of_measure.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,4 +24,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第八章把确定时域上的 Itô 积分推广到停时局部化，并区分局部鞅与真鞅。第九章用 Picard 迭代构造全局 Lipschitz 的随机微分方程，通过 OU 模型连到离散时间序列。继续阅读时可研究局部条件与爆炸、换测度以及生成元。
+第八章把确定时域上的 Itô 积分推广到停时局部化，并区分局部鞅与真鞅。第九章用 Picard 迭代构造全局 Lipschitz 的随机微分方程，通过 OU 模型连到离散时间序列。第十章把有界区间内的解拼成最大局部解，再用 Lyapunov 界排除爆炸。第十一章在固定时域内用指数鞅换测度，并验证改写后的噪声仍是布朗运动。后续可研究无界倾斜的真鞅条件，以及随机微分方程与扩散半群的生成元。

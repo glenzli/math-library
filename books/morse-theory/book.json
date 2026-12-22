@@ -49,6 +49,16 @@
       "title": "第七章　Morse 不等式：临界点怎样成对抵消"
     },
     {
+      "id": "mountain-pass-and-sublevel-connectivity",
+      "file": "08_mountain_pass_and_sublevel_connectivity.md",
+      "title": "第八章　两片低地要连起来，至少得翻过多高的山口"
+    },
+    {
+      "id": "morse-bott-normal-forms-and-perturbations",
+      "file": "09_morse_bott_normal_forms_and_perturbations.md",
+      "title": "第九章　整条曲线都是临界点，还能不能用平方项描述"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -49,6 +49,16 @@
       "title": "第七章　平液面为什么仍然粗糙"
     },
     {
+      "id": "double-well-diffuse-interfaces",
+      "file": "08_double_well_diffuse_interfaces.md",
+      "title": "第八章　相界不画成一条线，过渡层有多厚"
+    },
+    {
+      "id": "conserved-phase-field-and-spinodal-modes",
+      "file": "09_conserved_phase_field_and_spinodal_modes.md",
+      "title": "第九章　保持总量时，哪一种小起伏会先长大"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

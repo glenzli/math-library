@@ -14,6 +14,8 @@
 6. [用有限条读数更新一整条高斯曲线](06_gaussian_conditioning_finite_observations.md)
 7. [坐标都收敛了，随机向量为何还能逃走](07_projection_tightness_and_weak_convergence.md)
 8. [高斯律的弱极限为什么还要查总方差](08_gaussian_covariance_trace_and_weak_limits.md)
+9. [在 Banach 空间里，高斯曲线的范数也有指数矩](09_banach_gaussian_fernique_integrability.md)
+10. [高斯曲线究竟能靠近哪些确定函数](10_covariance_range_and_gaussian_support.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第五章从正定协方差核构造连续高斯曲线，比较 $L^2$ 与一致范数保留的信息。第六章用有限高斯读数更新 Hilbert 高斯向量和连续曲线，并处理奇异读数协方差。第七章用前段投影和统一尾部掌握 Hilbert 概率律的紧性；第八章给出中心高斯弱收敛与协方差迹范数的等价判据。更一般的 Banach 空间概率律可作为后续主题。
+第五章从正定协方差核构造连续高斯曲线，比较 $L^2$ 与一致范数保留的信息。第六章用有限高斯读数更新 Hilbert 高斯向量和连续曲线，并处理奇异读数协方差。第七章用前段投影和统一尾部掌握 Hilbert 概率律的紧性；第八章给出中心高斯弱收敛与协方差迹范数的等价判据。第九章将 Gaussian 范数指数矩推进到可分 Banach 空间；第十章由协方差值域求支撑，区分路径可逼近性与平移后的测度等价。

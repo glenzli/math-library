@@ -49,6 +49,16 @@
       "title": "第七章　Baum–Welch：用后验次数重估隐马尔可夫链"
     },
     {
+      "id": "viterbi-paths-and-marginal-decisions",
+      "file": "08_viterbi_paths_and_marginal_decisions.md",
+      "title": "第八章　每一格最可能，不等于整条路径最可能"
+    },
+    {
+      "id": "filter-stability-and-projective-contraction",
+      "file": "09_filter_stability_and_projective_contraction.md",
+      "title": "第九章　滤波器什么时候会忘掉自己从哪里开始"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

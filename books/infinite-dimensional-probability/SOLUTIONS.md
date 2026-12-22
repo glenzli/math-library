@@ -494,3 +494,87 @@ $$
 **练习 8.5 解。** 对任意有界连续 $f$，$\left|\mathbb E f(Y_n)-f(0)\right|\le 2\|f\|_\infty/n$，故 $Y_n\Rightarrow0$。其均值为零，但总方差 $\mathbb E\|Y_n\|^2=n^2(1/n)=n$，没有收敛到零。弱收敛只用有界连续函数，不能直接用平方范数；定理 8.1 的逆向利用高斯四阶矩与总迹的关系来建立一致可积，此例不具备那个高斯假设。
 
 </div>
+
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 若原协方差为 $\Sigma$，记 $U=(X+Y)/\sqrt2,\ V=(X-Y)/\sqrt2$，由独立性
+$$
+\operatorname{Cov}(U)=\operatorname{Cov}(V)=(\Sigma+\Sigma)/2=\Sigma,\qquad
+\operatorname{Cov}(U,V)=(\Sigma-\Sigma)/2=0.
+$$
+联合向量仍是高斯；对任意两边的测试向量 $a,b$，$a^{\mathsf T}U+b^{\mathsf T}V$ 的方差为 $a^{\mathsf T}\Sigma a+b^{\mathsf T}\Sigma b$，故联合特征函数分解成两个边际特征函数。这个证明不用协方差逆矩阵或高斯密度，在 $\Sigma$ 奇异时仍成立。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 取 $s=1,p_0=3/4$，则 $c=\log3/[2(2+\sqrt2)^2]$。对每个变量、每个 $t\ge1$，都有 $F(t)\le(3/4)e^{-ct^2}$。共同取 $a=c/2$，对 $t\in[0,1]$ 用 $F(t)\le1$，之后用共同尾界，得
+$$
+\mathbb E e^{a\|X\|^2}
+\le 1+\int_0^1 2at e^{at^2}dt
++\frac34\int_1^\infty 2at e^{-(c-a)t^2}dt
+=e^a+\frac34 e^{-a}.
+$$
+右侧与具体分布无关，所以是统一上界。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** $\|X\|^2=\|v\|^2 Z^2$，因此所求积分为
+$$
+\frac1{\sqrt{2\pi}}\int_{\mathbb R} e^{-(1/2-a\|v\|^2)z^2}\,dz.
+$$
+它在 $a<1/(2\|v\|^2)$ 时有限，等号时 被积函数为常数、大于时指数随 $|z|$ 增长，均发散。Fernique 定理提供一个足够小的正参数，即可推出全部有限阶范数矩及可积尾界，并不声称该参数最优。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 对任意连续泛函 $\ell$，$\ell(X)$ 为中心正态且绝对值至多 $\|\ell\|M$。非退化正态没有有限的几乎必然上界，所以 $\ell(X)=0$ 几乎必然。选引理 9.1 的可数范数泛函，在它们各自为零的概率一事件上取可数交集，仍是概率一。此时 $\|X\|=\sup_j|\ell_j(X)|=0$，即 $X=0$。无需对整个不可数对偶空间同时取交。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 对每一条连续路径，取二进网格的左端 Riemann 和 $R_m$，几乎必然趋于 $R=\int_0^1X(t)\,dt$。每个 $R_m$ 是有限个高斯读数的线性组合，且 $|R_m|,|R|\le\|X\|_\infty$。Fernique 定理使包络的平方可积，故支配收敛还给 $L^2$ 收敛；中心性和方差均可传给极限，正态特征函数给 $R$ 为中心高斯。由于 $|X(s)X(t)|\le\|X\|_\infty^2$，Fubini 定理给
+$$
+\operatorname{Var}(R)=\mathbb E R^2=\int_0^1\int_0^1K(s,t)\,ds\,dt .
+$$
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** $\operatorname{Cov}(X)$ 是 $(1,2,0)^{\mathsf T}(1,2,0)$，其值域为该方向的直线，已经闭合，所以由 (10.1) 就是支撑。$\|X\|_2=\sqrt5|Z|$，小球概率为 $2\Phi(r/\sqrt5)-1$。若目标向量 $x$ 第三坐标为 $z\ne0$，则半径小于 $|z|$ 的球与第三坐标为零的平面不相交，因而概率为零。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** 协方差算子在奇数方向为零，在每个偶数方向乘 $2^{-j}>0$。它的值域包含所有只有有限多个偶坐标非零的序列；这些序列在闭的偶坐标子空间中稠密，故该子空间即为支撑。值域严格较小，例如偶数坐标取 $h_j=2^{-j}$、奇数坐标为零，则 $h\in\ell^2$。若 $h=Cz$，所有偶数 $j$ 必须满足 $z_j=1$，但这种 $z$ 不是 $\ell^2$ 序列。因此这个 $h$ 在支撑中而不在协方差值域中。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** $\operatorname{Var}(X_2)=1+4=5$，所以密度为 $\exp(X_2-5/2)$。第二个坐标读数的协方差方向是各坐标与 $X_2$ 的协方差列，即 $C\ell=(1,5)^{\mathsf T}$。命题 10.2 使联合均值改为 $(1,5)^{\mathsf T}$，协方差依旧是 $\begin{pmatrix}1&1\\1&5\end{pmatrix}$，因为只平移了确定向量。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** $K(s,1/2)=s/2$ 当 $s\le1/2$，而 $K(s,1/2)=(1-s)/2$ 当 $s\ge1/2$。所以所求折线是 $4K(s,1/2)$，在两端为零并在中点为一。该折线属于布朗桥支撑，一致范数下任何半径的球都有正概率；常数函数一不在支撑，因为所有布朗桥在零时刻都为零，距常数路径的范数至少为一，其半径 $1/2$ 的球就没有概率质量。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** 原支撑是整个 $\ell^2$，两个平移向量都属于这个空间，所以平移后仍是整个 $\ell^2$。令 $z_j=2^{-j/2}$，则 $z\in\ell^2$，相应连续线性泛函 $\ell(x)=\langle z,x\rangle$ 满足 $(C\ell)_j=2^{-j}z_j=2^{-3j/2}=g_j$。因此平移 $g$ 的律由命题 10.2 等价于原律。对于 $h$，原律与平移律在可测事件 $\{\lim_n n^{-1}\sum_{j=1}^n2^{j/2}x_j=0\}$ 上的概率分别是一与零，因为标准化坐标分别是 $Z_j$ 和 $Z_j+1$。这直接证明奇异，虽不能用支撑来区分。
+
+</div>

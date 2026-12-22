@@ -13,6 +13,8 @@
 5. [非扩张映射的平均迭代](05_nonexpansive_average_asymptotic_regularity.md)
 6. [无限维平均迭代、弱极限与残差](06_hilbert_weak_convergence_and_demiclosedness.md)
 7. [Halpern 锚定迭代与强收敛](07_halpern_iteration_and_strong_convergence.md)
+8. [Sperner、Brouwer 与一般 Schauder 不动点](08_sperner_brouwer_and_schauder.md)
+9. [Schaefer 先验界与非线性积分方程](09_schaefer_bounds_and_integral_equations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-接下来可研究紧性怎样保证不动点存在，以及怎样用投影和非扩张映射求解约束问题。
+第八章证明第一章所用 Brouwer 定理并把 Schauder 推广到 Banach 空间的闭凸集；第九章把先验有界性转成 Schaefer 存在结论，用于非线性积分方程和连续向量场的初值问题。

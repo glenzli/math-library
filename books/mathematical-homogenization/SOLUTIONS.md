@@ -574,3 +574,92 @@ $$
 分部积分对零边界 $H^1_0$ 由光滑紧支撑逼近成立，且单位立方体里余弦的 $L^2$ 范数是 $1/\sqrt2$。梯度为零时已满足估计，否则除以其范数，得 $\|\nabla z_N\|_2\le (2\pi N\sqrt2\,\lambda)^{-1}$。这是这个特定热源扰动带来的估计，不是对一般弱收敛热源声称同样的速率。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**解 8.1。** 记 $s=y_1+y_2$，取 $\Phi_{211}=-\cos(2\pi s)/(2\pi)$、$\Phi_{121}=\cos(2\pi s)/(2\pi)$，其余为零。对第一列，第一个输出分量来自 $\partial_{y_2}\Phi_{211}=\sin(2\pi s)$，第二个来自 $\partial_{y_1}\Phi_{121}=-\sin(2\pi s)$；其他列的散度都是零。两个分量加起来的通常散度为 $2\pi\cos(2\pi s)-2\pi\cos(2\pi s)=0$。反对称意味着对角项恒为零，任意非零的非对角项还需要其负号配对，所以至少两个数组元非零。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**解 8.2。** 直接沿 $x_1$ 分部积分，$\sin(2\pi x_2/\varepsilon)$ 不随 $x_1$ 变，故结果为 $-\int_\Omega\sin(2\pi x_2/\varepsilon)v$。另一方面，紧支撑测试不产生边界项，所以 (8.2) 中通量势的推导也可用于这个局部 $u$。唯一非零的 Hessian 分量是 $\partial_{x_1x_1}u=1$，于是反对称抵消之后只剩下
+$$
+-\varepsilon\int_\Omega\Phi_{121}^\varepsilon\,\partial_{x_2}v
+=-\frac{\varepsilon}{2\pi}\int_\Omega\cos(2\pi x_2/\varepsilon)\,\partial_{x_2}v .
+$$
+沿 $x_2$ 分部积分，也给 $-\int_\Omega\sin(2\pi x_2/\varepsilon)v$。$\partial_{y_1}\Phi_{121}=0$ 并不使 $\Phi_{121}$ 在抵消后消失：它还要乘上宏观 Hessian。当只保留 $\Phi_{211}$ 时，二阶测试导数没有反对称配对，不能去掉。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**解 8.3。** 写 $v_d$ 为单位球体积。在 $0<t<1$ 时，条带是去掉半径 $1-t$ 的同心球，故 $\|1\|_{L^2(\Omega_t)}^2=v_d(1-(1-t)^d)$。梯度为零给 $\|1\|_{H^1(\Omega)}^2=v_d$，比值是 $\sqrt{1-(1-t)^d}$。因 $(1-(1-t)^d)/t\to d$，比值与 $\sqrt t$ 之商趋 $\sqrt d$；把分母换作 $t^\beta$ 且 $\beta>1/2$，商则发散。这里证明的是任意 $H^1$ 函数的条带不等式不能统一提升指数。方程的实际误差中还可能有额外抵消，甚至恒为零，例如 $A$ 本身为常系数时；故不能由此断定 (8.7) 在某个或所有介质中达到上界。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**解 8.4。** 内部残差 (8.2) 不变。撤掉的项是 $\varepsilon(1-\eta_\delta)\sum_j\chi_j^\varepsilon\partial_{x_j}u_0$。由乘积法则，微观导数项的范数至多 $C\|\nabla u_0\|_{L^2(\Omega_{2\delta})}$，截断导数项至多 $C(\varepsilon/\delta)\|\nabla u_0\|_{L^2(\Omega_{2\delta})}$，宏观二阶导数项至多 $C\varepsilon\|D^2u_0\|_2$。由条带估计得到梯度范数界 $C(\sqrt\delta+\varepsilon/\sqrt\delta+\varepsilon)\|u_0\|_{H^2}$，用一致椭圆性测试截断误差即得到题设上界。对 $\delta>0$，$\sqrt\delta+\varepsilon/\sqrt\delta\ge2\sqrt\varepsilon$，等号当且仅当 $\delta=\varepsilon$；充分小的 $\varepsilon$ 使该选择落在条带估计的适用范围内。这只是优化了这个上界，不是对所有截断或实际误差的下界。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**解 8.5。** $x\mapsto\chi_j(nx)$ 和 $A(nx)$ 都按单位正方格周期延拓，因为 $x$ 平移任一整数向量会让微观变量平移一个整数向量。于是 $\Psi_\varepsilon(u_0)$ 是环面上的 $H^1$ 函数，令 $Z_\varepsilon=\Psi_\varepsilon(u_0)-\int_Y\Psi_\varepsilon(u_0)$；减常数改变均值，不改变梯度。命题 8.3 的计算在环面上也成立：先取光滑周期测试，在相对的格面上边界项互相抵消，再取 $H^1$ 极限。用零均值误差 $e=u_\varepsilon-Z_\varepsilon$ 测试两个方程之差，得 $\lambda\|\nabla e\|_2^2\le C\varepsilon\|D^2u_0\|_2\|\nabla e\|_2$。环面上的零均值 Poincaré 不等式再给 $\|e\|_{H^1}\le C\varepsilon\|D^2u_0\|_2$。整数条件保证一般周期系数与正确子确实接合，无它不能自动使用环面分部积分。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解 9.1。** 令 $P'=b-\bar b$，取一个有界的周期原函数，例如将 $b-\bar b$ 从零积分到 $y$ 得到的原函数，因每周期积分为零而周期。对 $h\in C^1([0,1])$ 与 $0\le x\le1$，
+$$
+\left|\int_0^x h(t)(b(t/\varepsilon)-\bar b)\,\mathrm dt\right|
+\le\varepsilon\|P\|_\infty\left(|h(x)|+|h(0)|+\int_0^x|h'(t)|\,\mathrm dt\right).
+$$
+根据同一通量积分，$c_\varepsilon=\int_0^1 t b(t/\varepsilon)\,\mathrm dt/\int_0^1 b(t/\varepsilon)\,\mathrm dt$。用 $h=t$ 和 $h=1$ 得分子为 $\bar b/2+O(\varepsilon)$、分母为 $\bar b+O(\varepsilon)$；分母还至少为 $\min b>0$，故 $c_\varepsilon=1/2+O(\varepsilon)$。再写
+$$
+u_\varepsilon(x)-\bar b\,x(1-x)/2
+=(c_\varepsilon-1/2)\int_0^x b(t/\varepsilon)\,\mathrm dt
++\int_0^x(1/2-t)(b(t/\varepsilon)-\bar b)\,\mathrm dt .
+$$
+首项用 $\|b\|_\infty$、第二项用 $h=1/2-t$ 的原函数界，两个上界都与 $x$ 无关，且为 $O(\varepsilon)$。常数只需要依赖 $\min b,\|b\|_\infty,\|P\|_\infty$。这里 $u_0=\bar b\,x(1-x)/2$，因为宏观导率为 $1/\bar b$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解 9.2。** $k=2\pi n$ 时 $\int_0^1\cos(kx)\,\mathrm dx=\int_0^1\sin(kx)\,\mathrm dx=\int_0^1x\cos(kx)\,\mathrm dx=0$，末式用一次分部积分。由 (9.4)，平均为 $(\alpha/k)(c_\varepsilon-1/2)=-\alpha^2/k^2$。一阶项与常数测试后正负抵消；这与平方积分后没有符号抵消不同。记 $e_\varepsilon=u_\varepsilon-u_0$，$\alpha\ne0$ 时该函数非零（空间平均已经非零）。令 $g_\varepsilon=e_\varepsilon/\|e_\varepsilon\|_2$，则 $\|g_\varepsilon\|_2=1$，且 $\int_0^1 g_\varepsilon e_\varepsilon=\|e_\varepsilon\|_2$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解 9.3。** 令 $u=T_\varepsilon f$、$v=T_\varepsilon g$，二者均可作为测试函数。$\int gu=a_\varepsilon(v,u)=a_\varepsilon(u,v)=\int fv$，且 $\int fu=a_\varepsilon(u,u)\ge0$。对 $T_0$ 同理，所以 $S$ 对称。设 $q(h)=\int hSh$，实值条件下 $4\int vSu=q(u+v)-q(u-v)$。若 $\|u\|_2=\|v\|_2=1$，其绝对值至多
+$$
+D\varepsilon(\|u+v\|_2^2+\|u-v\|_2^2)=4D\varepsilon .
+$$
+最后一步是平行四边形恒等式。将任意非零 $u,v$ 分别归一化（零向量时无需估计），得到 $|\int vSu|\le D\varepsilon\|u\|_2\|v\|_2$。取 $v$ 在单位球上的上确界得 $\|Su\|_2\le D\varepsilon\|u\|_2$，所求不等式成立，未使用谱定理。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解 9.4。** 写 $\widetilde E_u=u_\varepsilon-\widetilde W_\varepsilon(u_0)$，$\widetilde R$ 为题中的残差。零边界给 $a_\varepsilon(\widetilde E_u,v)=-\widetilde R(u_0;v)$，故 (9.3) 对 $\widetilde E_u,\widetilde R$ 成立而保持原来的 $E_v$。以 $W_\varepsilon(v_0)$ 测试时，全域项乘全域梯度界，阶为 $\varepsilon^p$；条带项乘条带梯度界，阶为 $\varepsilon^{q+1/2}$。以 $E_v$ 测试时，定理 8.5 给全域梯度界 $O(\varepsilon^{1/2})\|v_0\|_{H^2}$，条带范数不超过它，所以两项分别为 $\varepsilon^{p+1/2}$、$\varepsilon^{q+1/2}$。四项都还乘 $\|u_0\|_{H^2}\|v_0\|_{H^2}$。对 $0<\varepsilon\le1$ 只需保留最小指数，再用 (9.1) 和对偶上确界得
+$$
+\|\widetilde E_u\|_2
+\le C\varepsilon^{\min(p,q+1/2)}\|f\|_2 .
+$$
+加上近似和 $u_0$ 的 $L^2$ 差，最终指数是 $\min(p,q+1/2,r)$。这些指数描述由估计保证的上界，不应读作误差必有匹配下界。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解 9.5。** 仍写 $k=2\pi n$。完整周期内 $\int_0^1\cos(kx)=\int_0^1x\cos(kx)=0$，所以 $c_\varepsilon=1/2$，并有 $u_\varepsilon'-u_0'=\alpha(1/2-x)\cos(kx)$。平方后用 $\cos^2(kx)=(1+\cos(2kx))/2$，振荡项和固定多项式的积分由分部积分趋零，因此所求极限为 $\tfrac12\alpha^2\int_0^1(1/2-x)^2\,\mathrm dx=\alpha^2/24$。单位通量要求 $1+\chi'=b$，故零均值胞势为 $\chi(y)=\alpha\sin(2\pi y)/(2\pi)$。因为 $\sin(kx)$ 在两端为零，$\Psi_\varepsilon(u_0)$ 在两端也为零。其梯度为 $(1+(\chi')^\varepsilon)u_0'+\varepsilon\chi^\varepsilon u_0''=u_\varepsilon'-\varepsilon\chi^\varepsilon$。梯度差的范数正是 $\varepsilon|\alpha|/(2\pi\sqrt2)$，这和未校正梯度有非零极限形成对照（当 $\alpha\ne0$）。
+
+</div>

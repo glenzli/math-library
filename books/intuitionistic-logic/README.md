@@ -13,6 +13,8 @@
 5. [中间逻辑与 Kripke 框架的形状](05_intermediate_logics_and_frame_conditions.md)
 6. [旧的事实不会丢，新的对象还会进入](06_first_order_growing_domains.md)
 7. [固定了对象的名单，还能交换哪些逻辑符号](07_constant_domains_and_double_negation_shift.md)
+8. [经典命题证明怎样翻成直觉主义证明](08_propositional_negative_translation_and_glivenko.md)
+9. [量词为什么要在翻译时分别处理](09_first_order_negative_translation_and_shift.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第六章将命题 Kripke 语义推广到一阶扩域并证明量词规则可靠；第七章区分固定域公式与双重否定移位，并检查有限性和极大扩张的作用。
+第六章将命题 Kripke 语义推广到一阶扩域并证明量词规则可靠；第七章区分固定域公式与双重否定移位，并检查有限性和极大扩张的作用。第八、九章逐条翻译经典自然演绎，区分命题的 Glivenko 定理与一阶负翻译，以及添加量词移位后能恢复的结论。

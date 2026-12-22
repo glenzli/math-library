@@ -49,6 +49,16 @@
       "title": "第七章　固定了对象的名单，还能交换哪些逻辑符号"
     },
     {
+      "id": "propositional-negative-translation-and-glivenko",
+      "file": "08_propositional_negative_translation_and_glivenko.md",
+      "title": "第八章　经典命题证明怎样翻成直觉主义证明"
+    },
+    {
+      "id": "first-order-negative-translation-and-shift",
+      "file": "09_first_order_negative_translation_and_shift.md",
+      "title": "第九章　量词为什么要在翻译时分别处理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

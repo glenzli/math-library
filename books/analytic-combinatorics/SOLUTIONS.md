@@ -783,3 +783,85 @@ $$
 **练习 11.5 解答。** 由 $\mathbb E C_i=(n-2)/n\le1$，Markov 不等式给 $\mathbb P(C_i\ge k_n)\le 1/k_n\to0$。另一方面 $k_n=o(\sqrt n)$，故按定理 11.4 证明中独立于阈值选取的单盒计算，$\mathbb P(C_i=k_n)\sim e^{-1}/k_n!$。因为 $\log(k_n!)\le k_n\log k_n=o(\log n)$，有 $n/k_n!\to\infty$。令 $Y$ 为达阈值的顶点总数，则 $\mathbb E Y\to\infty$，而练习 11.4 给所有不同指标的协方差非正，所以 $\operatorname{Var}(Y)\le\mathbb E Y$。Chebyshev 不等式给 $\mathbb P(Y=0)\le1/\mathbb E Y\to0$。两个概率的不同极限来自检查顶点数的不同，不是矛盾。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** 依 (12.3)，$d=1,2,3,4,5$ 的尾依次为 $1,3/5,6/25,6/125,0$。相邻相减得 $(50,45,24,6)/125$。期望是非零尾概率之和 $1+3/5+6/25+6/125=236/125$，也等于 $(50+90+72+24)/125$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 每个无序对距离为 $2$ 的概率由 (12.2) 是 $(3/6)(1-2/6)=1/3$。无序对有 $15$ 个，故所求是 $5$。另一种算法：树中每个距离为 $2$ 的对，唯一中点 $v$ 确定了从 $v$ 的邻点中挑出的无序对；反之任两邻点的距离恰为 $2$，因为三角形会成环。于是对数是 $\sum_v\binom{\deg(v)}2$。单点 $C=\deg(v)-1$ 为 $\operatorname{Bin}(4,1/6)$，且 $\binom{1+C}2=C+\binom C2$。期望为 $4/6+\binom42/36=5/6$，乘以六也得 $5$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 对 (12.1) 关于 $u$ 求导再令 $u=1$，得 $T(z)^2/(1-T(z))^2=\sum_{d\ge1}dT(z)^{d+1}$。固定次数内是有限和，故该操作合法。由 Cayley 计数，$T=z+z^2+\tfrac32z^3+\tfrac83z^4+\cdots$。四次系数来自 $T^2+2T^3+3T^4$，依次贡献 $4,6,3$，总和 $13$。乘以 $4!=24$，得 $312$。这里给每一根和每一终点分别计数，故不再除以二。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** 用定理 12.2 的尾积分表达式，积分被 $re x^{r-1}e^{-x^2/2}$ 支配。原点附近可积是因为 $r>0$，无穷远处由指数衰减保证。支配收敛给极限 $r\int_0^\infty x^{r-1}e^{-x^2/2}\,dx$。令 $u=x^2/2$，得到 $r2^{r/2-1}\Gamma(r/2)=2^{r/2}\Gamma(1+r/2)$。分布收敛只控制固定阈值处的尾概率，不会自行排除很罕见的远尾对矩造成贡献；这里的统一估计 (12.5) 才把那部分积分压住。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 记 $d=\lceil b\sqrt{n\log n}\rceil$。直径达到 $d$ 时，至少一个无序对的距离达到 $d$。故概率不超过 $\binom n2 A_{n,d}\le \frac12e^{1/n} n^{2-b^2/2}$，当 $b>2$ 时趋零。另一方面，对固定根有 $\operatorname{diam}\le2H_n$，用 (12.6) 只能立即得到所有 $b>2\sqrt2$ 的对应结论。直接对无序对使用尾界在这里给的常数更小；两者都不是直径精确尺度的证明。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解答。** 取 $m=3$，(13.1) 内的单盒级数到三次是 $u+wz+z^2/2+z^3/6$。五次幂中三次系数由指数型 $(3),(2,1),(1,1,1)$ 三种给出，依次为 $5u^4/6$、$5\cdot4\,u^3w/2$、$\binom53 u^2w^3$。乘 $3!/5^3$ 得
+$$
+\mathbb E[u^{N_0}w^{N_1}]=\frac{u^4+12u^3w+12u^2w^3}{25}.
+$$
+直接数也如此：全同有 $5$ 个，恰有两个相同有 $5\cdot4\cdot3=60$ 个，全异有 $5\cdot4\cdot3=60$ 个。这三种的一次出现标签数分别是 $0,1,3$，从未出现的分别是 $4,3,2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解答。** 一个盒恰中一张的概率为 $\frac{n-2}{n}(1-1/n)^{n-3}$，即一个顶点度恰为二的概率。因此 $\mathbb E N_1=(n-2)(1-1/n)^{n-3}$。展开对数，
+$$
+(n-3)\log(1-1/n)=-1+\frac{5}{2n}+O(n^{-2}).
+$$
+再乘 $n-2=n(1-2/n)$，得 $np(1+\frac{1}{2n}+O(n^{-2}))=np+p/2+O(n^{-1})$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解答。** 两型的概率都是 $p=e^{-1}$，故 $Q$ 两个对角元为 $p-p^2$，非对角元为 $-p^2$。因 $v_0=-p$、$v_1=0$，所以 $\Sigma_{00}=p-2p^2$、$\Sigma_{11}=p-p^2$、$\Sigma_{01}=\Sigma_{10}=-p^2$。应用线性映射 $(x,y)\mapsto x-y$，得 $\mathcal N(0,2p-p^2)$；两项原有的 $np$ 中心相消，实际剩余均值至多有常数量级，除以 $\sqrt n$ 后趋零。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解答。** 条件是 $S_n-n=\ell_n$，故 (13.3) 的相位改为 $e^{-i\theta\ell_n}$，在 $\theta=y/\sqrt n$ 后趋于 $e^{-i\lambda y}$。相位模为一，定理 13.1 的同一个可积上界适用。令 $b=t\cdot v$，记 $A=t^{\mathsf T}Qt$，则极限分子为
+$$
+\int_{\mathbb R}e^{-(A+2by+y^2)/2-i\lambda y}\,dy
+=e^{-(A-b^2)/2+i\lambda b}
+\int_{\mathbb R}e^{-s^2/2-i\lambda s}\,ds,
+$$
+其中取 $s=y+b$。分母为最后的积分，等于 $\sqrt{2\pi}e^{-\lambda^2/2}>0$。因此极限特征函数为 $e^{i\lambda t\cdot v-t^{\mathsf T}\Sigma t/2}$，即均值 $\lambda v$、协方差仍为 $\Sigma$ 的高斯分布。额外纸条使叶的均值向负方向偏移，因为 $v_0=-p$。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解答。** 设 $p=e^{-1}$。取线性组合系数 $t=(1,2)$，因 $v_0=-p$、$v_2=p/2$，有 $t\cdot v=0$，所以 $t^{\mathsf T}\Sigma t=t^{\mathsf T}Qt$。在一个独立 Poisson 盒里，相应变量 $F=\mathbf 1_{\{X=0\}}+2\mathbf 1_{\{X=2\}}$ 的均值是 $p+2(p/2)=2p$，二次矩是 $p+4(p/2)=3p$。故
+$$
+\frac{N_0+2N_2-2np}{\sqrt n}\ \Longrightarrow\ \mathcal N(0,3p-4p^2).
+$$
+这里的不减少不是因为这两个计数独立，而是这个线性组合的单盒协方差与总占位方向恰好相消。
+
+</div>

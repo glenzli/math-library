@@ -416,3 +416,90 @@ $\mu(|\bar\sigma_\Lambda|\ge\varepsilon)\le[1+4\alpha/(1-\alpha)^2]/(\varepsilon
 **练习 7.5 解答。** $p_{\rm sd}=\sqrt2/(1+\sqrt2)$，所以 $e^{-2K}=1-p_{\rm sd}=1/(1+\sqrt2)$，即 $K=\tfrac12\log(1+\sqrt2)$。这只是使有限原对偶权重的边参数不变的数，没有给出无穷体积极限、自由和连线边界能否合并，也没有给出临界点上的连接行为。因此不能单凭此换算完成无穷正方格临界定理。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**解 8.1。** 只有一个负自旋时，左端贡献 $a$，中点贡献 $ab$，右端贡献 $b$。恰有两个负自旋时，按互补集合得到相同的系数。令 $c=a+b+ab$，于是
+$$
+P_G(z)=1+cz+cz^2+z^3=(1+z)[z^2+(c-1)z+1].
+$$
+由于 $0<c\le3$，有 $-1<c-1\le2$。若 $c<3$，二次因子的判别式为负，两根共轭且根积是 $1$，故各自模为 $1$。若 $c=3$，两根都为 $-1$。再加第一个因子的根 $-1$，即得到全部零点。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**解 8.2。** 展开得 $1+\alpha u+\beta v+\alpha\beta uv$，收缩为 $1+\alpha\beta z$。因 $|\alpha\beta|\le1$，在 $|z|<1$ 有 $|\alpha\beta z|<1$，故它不为零。直接代入 $u=v=z$ 则得 $1+(\alpha+\beta)z+\alpha\beta z^2$。一次项还混有“恰一个为负”的配置，二次项还把同一顶点的负自旋记了两遍。收缩丢掉不一致配置，又把一致的负配置只记一次，因而一般得到一次而不是二次多项式。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**解 8.3。** 令 $S_i=S\cap V(G_i)$。无互连边时，$\partial S$ 恰为两个子图的对应跨边的不交并，且 $z^{|S|}=z^{|S_1|}z^{|S_2|}$。按所有 $S_1,S_2$ 求和，凭分配律得到两多项式的乘积。每个孤立顶点的多项式是 $1+z$，于是 $-1$ 的重数至少为 $q$；其它连通块自己也可能有同一个根，不能把下界无条件当成等式。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**解 8.4。** 两根为 $-a+\sqrt{a^2-1}$ 与 $-a-\sqrt{a^2-1}$。都为负实数，后一个的模为 $a+\sqrt{a^2-1}>1$，且根积为 $1$，所以前一个的模小于 $1$。引理 8.1 的关键差值 $(1-a^2)(1-|u|^2)$ 此时在 $|u|<1$ 为负，不能再说常数部分大于变量部分。事实上这一例已经在单位圆内产生一个根。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**解 8.5。** $|e^{-2h_v}|=e^{-2\operatorname{Re}h_v}$。若场的实部全正，变量全进入开单位圆盘；若实部全负，变量全在圆外。这两种情况由定理 8.3 保证 $P_G\ne0$，而 (8.1) 的指数因子总不为零。对于单边 $a=1/2$，取 $u=1/2,\ v=-5/4$，有 $1+au=5/4$ 和 $a+u=1$，两部分刚好相消，且所取两变量分别在圆内、圆外。它们分别能由实部相反的复外场产生，故不能把场实部混号的情形当成已证无零。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解 9.1。** 无边时每个顶点各给因子 $1+z$，所以 $P_G(z)=(1+z)^N$，所有根均为 $-1$，$s_{G,r}=(-1)^r$。又 $\kappa_G=0$，故
+$$
+\Phi_G(h)=h+\log(1+e^{-2h})=\log(2\cosh h),\qquad
+\Phi_G'(h)=\tanh h .
+$$
+将 $s_{G,r}=(-1)^r$ 代入 (9.1)，对数级数刚好是 $\log(1+z)$。代入磁化展开则给 $1+2\sum_{r\ge1}(-z)^r=(1-z)/(1+z)=\tanh h$，结果一致。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解 9.2。** 用 $\log(1+w)=w-w^2/2+O(w^3)$，有
+$$
+\tfrac12\log(1+2az+z^2)=az+(\tfrac12-a^2)z^2+O(z^3).
+$$
+从 (9.1) 的系数 $-s_{G,r}/r$ 读出 $s_{G,1}=-a,\ s_{G,2}=2a^2-1$。于是由 (9.2)，磁化为 $1-2az+2(2a^2-1)z^2+O(z^3)$。其中的归一化 $1/2$ 对应的是两个顶点；不除以它，读到的是总磁化的系数。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解 9.3。** 因 $|s_{G,r}|\le1$，压力余项至多
+$$
+\sum_{r\ge R+1}\frac{z^r}{r}
+\le\frac{z^{R+1}}{(R+1)(1-z)}.
+$$
+磁化余项至多 $2\sum_{r\ge R+1}z^r=2z^{R+1}/(1-z)$。给定外场使 $z<1$，两界对图大小一致；若同时让 $h\to0^+$，这里的分母可能很小，不能保留同样的收敛保证。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解 9.4。** 写 $n=|V(G)|\ge1$。配分函数分解为 $Z_{G_\ell}(h)=Z_G(h)^\ell(2\cosh h)^{b_\ell}$。除以 $\ell n+b_\ell$ 后取对数压力，可见 $b_\ell=o(\ell)$ 使极限等于 $\Phi_G(h)=n^{-1}\log Z_G(h)$。根来自 $G$ 的固定有限根集或额外顶点的 $-1$，且 $P_G(1)>0$。故距离下界可取固定根集到 $1$ 的最短距离与 $2$ 的较小者，大于 $0$。模组数增长只反复增加这些固定位置的根的重数。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解 9.5。** $e^{i\pi/k_N}$ 是 $1+z^{k_N}$ 的一个根，随 $k_N\to\infty$ 趋向 $1$。对正实 $z$，
+$$
+0\le \frac1N\log(1+z^{k_N})
+\le \frac{\log 2}{N}+\frac{k_N}N\max(0,\log z)\longrightarrow0 .
+$$
+另一因子的归一化对数为 $(1-k_N/N)\log(1+z)$，所以限值为 $\log(1+z)$，在 $1$ 附近实解析。第二个因子的根按重数为 $k_N$ 个，占比 $k_N/N\to0$。这说明从“存在逼近正轴的根”到“平均后的压力失去解析性”，还缺少对根分布的约束。
+
+</div>

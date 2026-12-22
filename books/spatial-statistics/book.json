@@ -64,6 +64,16 @@
       "title": "第十章　不要让已经拟合的趋势替你低估空间波动"
     },
     {
+      "id": "spatial-cross-validation-and-block-deletion",
+      "file": "11_spatial_cross_validation_and_block_deletion.md",
+      "title": "第十一章　拿走一个站点，还是拿走一整片区域"
+    },
+    {
+      "id": "gaussian-markov-random-fields",
+      "file": "12_gaussian_markov_random_fields.md",
+      "title": "第十二章　邻点才进条件式：高斯马尔可夫随机场"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

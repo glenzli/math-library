@@ -49,6 +49,16 @@
       "title": "第七章　平面应变的相容条件与 Airy 应力函数"
     },
     {
+      "id": "anisotropic-energy-and-acoustic-tensor",
+      "file": "08_anisotropic_energy_and_acoustic_tensor.md",
+      "title": "第八章　材料换个方向拉，会不会一样硬"
+    },
+    {
+      "id": "plane-stress-and-schur-reduction",
+      "file": "09_plane_stress_and_schur_reduction.md",
+      "title": "第九章　厚度可以自由变薄，还是被夹住不动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

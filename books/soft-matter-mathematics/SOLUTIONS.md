@@ -621,3 +621,87 @@ $$
 单点方差用的是两个和的**和**，由式（7.2）按 $(k_{\mathrm B}T/(2\pi\gamma))\log N$ 发散。因此高度差方差 $2(C_N(\boldsymbol 0)-C_N(\boldsymbol r))$ 也发散，主项为 $(k_{\mathrm B}T/(\pi\gamma))\log N$。在这个固定分隔的例子里，两点的高频协方差发生抵消，但测它们的高度差不能消掉两端各自的高频方差。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 令 $y=(x-x_0)/(\sqrt2\,\varepsilon)$，$q=\tanh y$。梯度能密度为 $\varepsilon |u'|^2/2=(1-q^2)^2/(4\varepsilon)$，与 $W(u)/\varepsilon$ 相同。又 $dx=\sqrt2\,\varepsilon\,dy$，$dq=(1-q^2)\,dy$，所以两笔能量分别为
+$$
+\frac{\sqrt2}{4}\int_{-1}^1(1-q^2)\,dq=\frac{\sqrt2}{3},
+$$
+总值 $2\sqrt2/3$。两个阈值在 $y=\pm\operatorname{arctanh}(4/5)=\pm\log 3$，对应的距离是 $2\sqrt2\,\varepsilon\log 3$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 配方的下界在 $[-L,L]$ 仍是 $\Phi(1)-\Phi(-1)=\sigma_0$。若取等，剖面不减，依次取遍 $[-1,1]$，并且几乎处处满足 $\varepsilon u'=(1-u^2)/\sqrt2$。从有限点 $x=-L$ 的初值 $u=-1$ 出发，唯一解却是常数 $-1$，不能在 $L$ 取到 $1$，故严格大于下界。
+
+构造时取 $L>1$，在 $[-L+1,L-1]$ 用中心在零的双曲正切，其左右各接一段长为 $1$ 的线段到纯相。设右端落差 $d_L=1-\tanh((L-1)/(\sqrt2\,\varepsilon))$，则 $d_L\le 2e^{-\sqrt2(L-1)/\varepsilon}$。右线段上 $|u'|=d_L$ 且 $W(u)\le(1-u)^2\le d_L^2$，所以尾段能量至多为 $(\varepsilon/2+\varepsilon^{-1})d_L^2$，左边由对称性相同。两笔尾段能量都趋零，中央能量单调趋向完整剖面的 $\sigma_0$，故构造达到所需极限。接缝连续且分段光滑，满足 $H^1$ 的可行性。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 对每一对相邻采样点，在 $[x_{j-1},x_j]$ 上把能量密度下界换成 $|(\Phi(u))'|$。积分不小于 $|\Phi(u(x_j))-\Phi(u(x_{j-1}))|=\sigma_0$，不分从哪一相走到哪一相。共有 $N$ 个相邻区间，故总能量至少为 $N\sigma_0$。若 $N$ 为正偶数，两端确实同相，但只看整段的带符号原函数差会漏掉中间的往返；每次穿越都有正的能量支出。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 对常数 $m$，能量的二阶导数为
+$$
+\left.\frac{d^2}{d\eta^2} E_\varepsilon(m+\eta v)\right|_0
+=\int_0^L \left(\varepsilon|v'|^2+\frac{3m^2-1}{\varepsilon}v^2\right)\,dx.
+$$
+在给定周期盒中，$\cos x$ 与 $\sin x$ 的平方积分均为 $\pi$，所以结果是 $\pi(\varepsilon-\varepsilon^{-1})$，恰在 $0<\varepsilon<1$ 时为负。$\int_0^{2\pi}\cos x\,dx=0$，整个扰动路径都保持平均值，而不仅仅是保持到一阶。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 若 $u$ 是固定平均值的驻点，则 $\int_0^L\mu v\,dx=0$ 对所有光滑零平均 $v$ 成立。取 $v=\mu-\bar\mu$ 得 $\int_0^L(\mu-\bar\mu)^2\,dx=0$，故光滑的 $\mu$ 为常数。若 $\mu$ 是常数，任何零平均 $v$ 都使一阶导数为零，反向也成立。以 $u\equiv 1/2$ 为例，平均值为 $1/2$，而 $\mu=\varepsilon^{-1}((1/2)^3-1/2)=-3/(8\varepsilon)$；它在固定平均值的可行类中是驻点，但在无约束的可行类中不是。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 在 $u\equiv1/2$ 处，$\mu\equiv-3/(8\varepsilon)$。非约束下降给出初始速率 $u_t=3M_A/(8\varepsilon)>0$，每一点一起增加，平均也增加。投影规则因 $\mu-\bar\mu=0$ 而给出零，通量规则因 $\mu_{xx}=0$ 同样给出零。因此均匀函数 $u(t,x)\equiv1/2$ 是后两种方程的静止解。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 周期使 $k$ 为整数，而 $\lambda_C(k)=k^2(4-k^2/4)$。增长波数为 $\pm1,\pm2,\pm3$；边界的非零中性波数是 $\pm4$，更大的绝对值给负指数。三对增长模态的指数依次为 $15/4,12,63/4$，故盒中最快的是 $\pm3$。连续配方为 $\lambda_C=16-(k^2-8)^2/4$，顶点对应 $k^2=8$、最大值 $16$。没有整数的平方等于 $8$，所以盒中取不到该值。零波数因守恒不变，不计入非零中性波数。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 此时 $W''(1/2)=-1/4$，故 $\kappa=1/4$，增长存在恰当 $L>4\pi\varepsilon$。在给定的 $L=2\pi,\varepsilon=1/2$ 下刚好等于阈值，$k=\pm1$ 的指数为零，不增长也不衰减；任何其他非零整数 $k$ 有 $k^2>1$，指数为负。零模态单独守恒。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 写 $D=\varepsilon k^2+\varepsilon^{-1}W''(m)$。因非零周期正弦与余弦的平方积分都等于 $L/2$，$E_2=LDA^2/4$，而 $A'=-M_Ck^2DA$。微分得到
+$$
+\frac{dE_2}{dt}=-\frac{M_C L}{2}k^2D^2A^2.
+$$
+另一方面 $\mu_{\mathrm{lin}}=DA\cos(kx)$，故 $-M_C\int_0^L|\partial_x\mu_{\mathrm{lin}}|^2\,dx$ 恰为同一个值。若模态增长，则 $D<0$，$E_2$ 是相对常数态的负二次变差，振幅上升正使它进一步降低。这不与原能量非负矛盾，二次变差不是原能量的绝对值。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 对 $\kappa=-W''(m)>0$，非零模式的指数分别为
+$$
+\lambda_A(k)=M_A(\kappa/\varepsilon-\varepsilon k^2),\qquad
+\lambda_C(k)=M_C k^2(\kappa/\varepsilon-\varepsilon k^2).
+$$
+若增大周期盒，使最小非零波数趋于零，则沿这些非零波数 $\lambda_A\to M_A\kappa/\varepsilon>0$，$\lambda_C\to0$。在任一固定盒上，投影规则对平均的导数严格为零，因为 $\int_0^L(\mu-\bar\mu)\,dx=0$。$k=0$ 并不服从这里的非零波数公式：它被投影掉了，不能用一系列非零模态的增长率极限替代。
+
+</div>

@@ -54,6 +54,16 @@
       "title": "第八章　完整约束与 RATTLE：同时修正位置和动量"
     },
     {
+      "id": "symplectic-runge-kutta-and-quadratic-invariants",
+      "file": "09_symplectic_runge_kutta_and_quadratic_invariants.md",
+      "title": "第九章　用几个中间点走一步，怎样仍保持辛形式"
+    },
+    {
+      "id": "two-stage-gauss-collocation",
+      "file": "10_two_stage_gauss_collocation.md",
+      "title": "第十章　只在两处配上斜率，为什么能有四阶精度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

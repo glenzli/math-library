@@ -16,10 +16,15 @@
 8. [从一个函数恢复一次辛变换](08_generating_functions_for_symplectic_maps.md)
 9. [Lagrange 子流形附近为什么是余切丛](09_lagrangian_neighborhoods_and_deformations.md)
 
+10. [非交换对称的动量：每个方向都可读，还要能一起变换](10_equivariant_moment_maps_and_poisson_brackets.md)
+11. [非交换约化：从固定动量到多边形空间](11_nonabelian_reduction_and_polygon_spaces.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-下一步可把单个圆对称的动量推广到多个或非交换的对称方向，或研究局部生成函数及邻域模型在相交 Lagrange 子流形之间能给出哪些不变量。本书的约化限定为圆作用的正则自由情形。
+下一步可把单个圆对称的动量推广到多个或非交换的对称方向，或研究局部生成函数及邻域模型在相交 Lagrange 子流形之间能给出哪些不变量。第七章的约化限定为圆作用的正则自由情形。
 
 对照阅读：Ana Cannas da Silva，[Lectures on Symplectic Geometry](https://link.springer.com/book/10.1007/978-3-540-45330-7) 中的 “Moser Theorems”、“Darboux–Moser–Weinstein Theory” 和 “The Marsden–Weinstein–Meyer Theorem”。
+
+第十章扩展第七章的圆对称，检验动量等变性和 Poisson 括号；第十一章在一般紧李群的正则自由层，以稳定子作约化，并用折叠对角线读出四边形空间的辛面积。

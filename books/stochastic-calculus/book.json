@@ -59,6 +59,16 @@
       "title": "第九章　给定同一团噪声，随机微分方程有几个解"
     },
     {
+      "id": "local-sde-and-lyapunov-nonexplosion",
+      "file": "10_local_sde_and_lyapunov_nonexplosion.md",
+      "title": "第十章　局部解能走多远：截断、爆炸与 Lyapunov 界"
+    },
+    {
+      "id": "bounded-girsanov-change-of-measure",
+      "file": "11_bounded_girsanov_change_of_measure.md",
+      "title": "第十一章　给路径重新称重，漂移为什么会改变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

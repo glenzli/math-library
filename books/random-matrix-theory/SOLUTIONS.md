@@ -487,3 +487,103 @@ $$
 **练习 9.5 解答。** 对 $\varphi(x)=x$，$F_n=T_n/n\sim\mathcal N(0,2/n^2)$，其双尾精确值为 $2[1-\Phi(nt/\sqrt2)]$，这里 $\Phi$ 是标准正态分布函数。(9.4) 用 $L=1$ 给 $2e^{-n^2t^2/4}$，是同一高斯方差尺度上的指数上界而非精确值。对于 $\varphi(x)=x^2$，商 $|x^2-y^2|/|x-y|=|x+y|$（$x\ne y$）无统一上界，不能套定理；但此时 $F_n=S_n/n$，由命题 9.1 得其标准差 $(2/n)\sqrt{1+1/n}$，仍为 $1/n$ 量级。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** 有 $\operatorname{Tr}H^2=\sum_i H_{ii}^2+2\sum_{i<j}|H_{ij}|^2$。所以密度按独立实坐标分解：$H_{ii}$ 的方差为 $1/n$，每个 $H_{ij}$ 的实部、虚部各有方差 $1/(2n)$，都均值零。迹为对角项之和，故方差是 $n/n=1$。非对角处 $\mathbb E|H_{ij}|^2=1/n$，所以
+$$
+\mathbb E\operatorname{Tr}H^2
+=n\cdot \frac1n+2\binom n2\cdot \frac1n=n.
+$$
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** 变换 $\lambda_1=s-t/2,\lambda_2=s+t/2$ 的 Jacobian 绝对值为 $1$，且排序对应 $t>0$。$n=2$ 时高斯项是 $e^{-\lambda_1^2-\lambda_2^2}=e^{-2s^2}e^{-t^2/2}$，间距平方项为 $t^2$。有序联合密度因此是
+$$
+\left(\sqrt{2/\pi}\,e^{-2s^2}\right)
+\left(\sqrt{2/\pi}\,t^2 e^{-t^2/2}\mathbf 1_{\{t>0\}}\right).
+$$
+两因子各积分为一，故独立，且 $s$ 为方差 $1/4$ 的中心高斯。对间距作 $u=t^2/2$ 的换元，$\int_0^\infty t^3e^{-t^2/2}\,dt=2\int_0^\infty ue^{-u}\,du=2$，故 $\mathbb E t=2\sqrt{2/\pi}$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** 在 $\mathbb R^2$ 展开 $(x-y)^2e^{-x^2-y^2}$，混合项积分为零，因为 $\int x e^{-x^2}dx=0$。其余两项各给 $\left(\int e^{-x^2}\,dx\right)\left(\int x^2e^{-x^2}\,dx\right)=\sqrt\pi\cdot\sqrt\pi/2$，故总积分 $\mathcal Z_2=\pi$。式 (10.3) 也给 $2!\,(2\pi)\,2^{-2}(0!)(1!)=\pi$。由于交换 $x,y$ 不改被积函数且对角线零测，有序开室积分为 $\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** 实正交群的无穷小生成元 $K$ 为实反对称矩阵。对每个 $i<j$，独立角坐标 $K_{ij}$ 现在只有一个实自由度，不像反 Hermitian 情形可取实部、虚部两个。微分仍为 $\delta H_{ij}=(\lambda_j-\lambda_i)K_{ij}$，但它在一维实轴上的体积因子只有 $|\lambda_j-\lambda_i|$。各独立坐标相乘便得 $\prod_{i<j}|\lambda_j-\lambda_i|$，而不是平方；离散的特征向量符号选择只影响与特征值无关的常数。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** $\lambda_i=s+\eta_i$ 是从 $\mathbb R\times\{\sum_i\eta_i=0\}$ 到 $\mathbb R^n$ 的线性同构；选超平面上的欧氏 Lebesgue 测度，Jacobian 是常数。Vandermonde 因子只含差值 $\eta_i-\eta_j$，并有 $\sum_i\lambda_i^2=n s^2+\sum_i\eta_i^2$。故密度在这两个变量组上分解为一个 $e^{-n^2s^2/2}$ 因子和一个仅依赖 $\eta$ 的因子，定义域也是直积（即使排序，排序条件也只约束 $\eta$）。归一化后即得独立，$s$ 是均值零、方差 $1/n^2$ 的高斯。这与 $\operatorname{Tr}H=ns$ 的方差为一相符。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** $n=2$ 时 $\phi_0(x)=\pi^{-1/4}e^{-x^2/2}$，$\phi_1(x)=\sqrt2\,x\phi_0(x)$，故
+$$
+K_2(x,y)=\pi^{-1/2}e^{-(x^2+y^2)/2}(1+2xy).
+$$
+二阶行列式内的多项式部分为 $(1+2x^2)(1+2y^2)-(1+2xy)^2=2(x-y)^2$，于是
+$$
+\rho_2(x,y)=\frac2\pi(x-y)^2e^{-x^2-y^2}.
+$$
+它等于第十章中 $\mathcal Z_2=\pi$ 时的对称联合密度乘 $2!$，与二阶相关函数按有序互异标号对取和的约定一致。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** 由偶性，$\phi_0,\phi_1$ 的平方在半轴上的积分各为 $1/2$。交叉内积为
+$$
+\int_0^\infty\phi_0(x)\phi_1(x)\,dx
+=\sqrt{2/\pi}\int_0^\infty x e^{-x^2}\,dx
+=1/\sqrt{2\pi}.
+$$
+因此平均数为这两个平方积分之和 $1$。将 (11.2) 写作 $\int_AK_2(x,x)dx-\int_{A^2}|K_2(x,y)|^2\,dx\,dy$，后一积分是四个半轴内积的平方和，即 $1/4+1/4+2/(2\pi)=1/2+1/\pi$。故方差为 $1/2-1/\pi$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 因 $A,B$ 不交，积 $N_A N_B$ 的展开不含两次使用同一个标号的项。因此其均值是 $\int_{A\times B}\rho_2(x,y)\,dx\,dy$。代入二阶行列式，第一项的积分恰是 $\mathbb E N_A\,\mathbb E N_B$，抵消后得
+$$
+\operatorname{Cov}(N_A,N_B)=-\int_{A\times B}|K_n(x,y)|^2\,dx\,dy .
+$$
+右边为平方积分的相反数，故非正。$n=1$ 时也成立，因为相应二阶行列式恒零。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 令 $a=\phi_n,b=\phi_{n-1}$。由 (11.4)，
+$$
+(x^2-y^2)K_n(x,y)=(x+y)\bigl(a(x)b(y)-b(x)a(y)\bigr).
+$$
+记 $F=(x+y)a(x)b(y)$ 与 $G=(x+y)b(x)a(y)$。由三项递推和正交性，$\|xa\|_2^2=(2n+1)/n$、$\|xb\|_2^2=(2n-1)/n$，且 $\langle xa,b\rangle=\langle a,xb\rangle=1$。$\langle xa,a\rangle=\langle xb,b\rangle=0$，也即这些项的被积函数为奇函数。因此 $\|F\|_2^2=\|G\|_2^2=\|xa\|_2^2+\|xb\|_2^2=4$。展开 $\langle F,G\rangle$ 时，$x^2$ 或 $y^2$ 项各含 $\langle a,b\rangle=0$，只剩 $2xy$ 项，值为 $2\langle xa,b\rangle\langle a,xb\rangle=2$。故 $\|F-G\|_2^2=4+4-2\cdot2=4$，由 (11.3) 得方差为 $2$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** $z^{N_A}$ 等于 $\prod_{\ell=1}^n(1+(z-1)\mathbf 1_A(x_\ell))$。用 $n!^{-1}\det[\phi_j(x_i)]^2$ 的联合密度，展开两个行列式后逐坐标积分。每个坐标上的积分给
+$$
+\Gamma_{ij}=\int_{\mathbb R}\phi_i(x)\phi_j(x)(1+(z-1)\mathbf 1_A(x))\,dx
+=\delta_{ij}+(z-1)(M_A)_{ij}.
+$$
+若固定第一个排列并重新标号，第二个排列的带符号乘积之和恰为 $\det\Gamma$；有 $n!$ 个第一个排列，抵消联合密度的因子，故得到所需行列式。取其 $z$ 的常数项就是 $\mathbb P(N_A=0)=\det(I-M_A)$。用练习 11.2 的半轴矩阵，两对角元为 $1/2$、两非对角元为 $1/\sqrt{2\pi}$，所以该概率为 $1/4-1/(2\pi)$。
+
+</div>

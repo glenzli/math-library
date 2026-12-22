@@ -49,6 +49,16 @@
       "title": "第七章　反复剪叶，怎样认出一棵没有无限分支的树"
     },
     {
+      "id": "boundedness-for-analytic-families-of-trees",
+      "file": "08_boundedness_for_analytic_families_of_trees.md",
+      "title": "第八章　同一解析树族，能否用同一轮次剪空"
+    },
+    {
+      "id": "perfect-set-theorem-and-continuous-witnesses",
+      "file": "09_perfect_set_theorem_and_continuous_witnesses.md",
+      "title": "第九章　不可数解析集里有一整棵二叉分支"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

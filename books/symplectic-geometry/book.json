@@ -59,6 +59,16 @@
       "title": "第九章　Lagrange 子流形附近为什么是余切丛"
     },
     {
+      "id": "equivariant-moment-maps-and-poisson-brackets",
+      "file": "10_equivariant_moment_maps_and_poisson_brackets.md",
+      "title": "第十章　非交换对称的动量：每个方向都可读，还要能一起变换"
+    },
+    {
+      "id": "nonabelian-reduction-and-polygon-spaces",
+      "file": "11_nonabelian_reduction_and_polygon_spaces.md",
+      "title": "第十一章　非交换约化：从固定动量到多边形空间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

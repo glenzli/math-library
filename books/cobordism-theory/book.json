@@ -49,6 +49,16 @@
       "title": "第七章　实射影平面为什么不能单独填充"
     },
     {
+      "id": "normal-framings-and-thom-collapse",
+      "file": "08_normal_framings_and_thom_collapse.md",
+      "title": "第八章　法标架与 Thom 塌缩"
+    },
+    {
+      "id": "framed-bordism-and-pontryagin-thom",
+      "file": "09_framed_bordism_and_pontryagin_thom.md",
+      "title": "第九章　正则逆像与固定余维的 Pontryagin–Thom 对应"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

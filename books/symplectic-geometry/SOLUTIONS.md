@@ -657,3 +657,93 @@ $$
 **练习 9.5 解。** 两个角一形式都是闭的，$df$ 正合也闭，故 $t\alpha$ 闭，式 (9.4) 说明图像都为 Lagrange。在分别只绕一个角一圈的两条闭曲线上，$\alpha$ 的周期分别为 $2\pi a_1,2\pi a_2$，因为 $df$ 的积分为零。正合迫使两周期都零；反过来若 $a_1=a_2=0$，则 $\alpha=df$。由命题 9.4，给定路径可由哈密顿流实现当且仅当这两个常数都为零。可行情形取 $H=-f\circ\operatorname{pr}_L$；若要求辛邻域内的紧支流，则采用等于 $1$ 于全部图像附近的截断。无论是否截断，沿图像速度都是 $(0,df)$。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 外向单位法向是 $x/r$，故标准面积二形式在 $(u,w)$ 上取 $(x/r)\cdot(u\times w)$。式 (10.9) 比它多乘 $1/r$，而半径 $r$ 的面积为 $4\pi r^2$，所以辛面积为 $4\pi r$。$x_2$ 生成绕正 $e_2$ 方向的转动，其速度为 $e_2\times x=(x_3,0,-x_1)$。沿它读第一坐标的瞬时变化率是 $x_3$，故 $\{x_1,x_2\}=x_3$。定理 10.1 又给 $\{x_1,x_2\}=\mu^{e_1\times e_2}=\mu^{e_3}=x_3$，两个方向约定相同。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 方向 $(a,b)$ 的生成场是 $a\partial_q+b\partial_p$，同 $dq\wedge dp$ 收缩得 $a\,dp-b\,dq$，故可取读数 $ap-bq$。另一方向 $(u,w)$ 读 $up-wq$。标准坐标括号给
+$$
+\{ap-bq,\,up-wq\}=(-b)u-a(-w)=aw-bu .
+$$
+平移的李代数括号为零，所以这也是缺口 $c((a,b),(u,w))$。取 $(a,b)=(1,0)$ 和 $(u,w)=(0,1)$ 得非零缺口 $1$。加任意常量读数不改 Poisson 括号，也因李代数交换而无 $\lambda([\xi,\eta])$ 可消去；定理 10.1 因此排除了任何等变动量映射。普通动量映射仍然存在。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 底点的生成速度为 $\xi\times q$。由余切提升公式，$\mu(q,p)(\xi)=p\cdot(\xi\times q)=\xi\cdot(q\times p)$，故 $\mu=q\times p$。旋转保持叉积，且 $(q,p)$ 在欧氏识别后均按同一旋转变换，所以这份动量等变。直接算，
+$$
+\begin{aligned}
+\mu_1&=q_2p_3-q_3p_2,&
+(\partial_q\mu_1,\partial_p\mu_1)&=((0,p_3,-p_2),(0,-q_3,q_2)),\\
+\mu_2&=q_3p_1-q_1p_3,&
+(\partial_q\mu_2,\partial_p\mu_2)&=((-p_3,0,p_1),(q_3,0,-q_1)).
+\end{aligned}
+$$
+于是 $\partial_q\mu_1\cdot\partial_p\mu_2-\partial_p\mu_1\cdot\partial_q\mu_2=q_1p_2-q_2p_1=\mu_3$。用这种直接计算，也可避免在生成向量场的反同态约定上猜符号。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 两份动量满足同一个微分方程，所以各方向读数的差为常数；连通性使这些常数拼成全局同一份 $\lambda\in\mathfrak g^*$。若 $\mu$ 已等变，则 $(\mu+\lambda)(g\cdot p)=\operatorname{Ad}_g^*\mu(p)+\lambda$，而 $\operatorname{Ad}_g^*(\mu(p)+\lambda)=\operatorname{Ad}_g^*\mu(p)+\operatorname{Ad}_g^*\lambda$，故两式相等当且仅当 $\lambda$ 被每个余伴随元固定。对 $SO(3)$，旋转同时固定的向量只有零向量，所以选择唯一。紧环面是交换群，伴随与余伴随作用均为恒等，故可以加整个李代数对偶中的任意常量。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 对 $\rho(\exp(t\xi))$ 保辛求导，得 $\omega(A_\xi u,v)+\omega(u,A_\xi v)=0$。由辛形式反对称性，$\omega(A_\xi u,v)=-\omega(u,A_\xi v)=\omega(A_\xi v,u)$，所以
+$$
+d(\mu^\xi)_v(u)=\tfrac12\bigl(\omega(A_\xi u,v)+\omega(A_\xi v,u)\bigr)=\omega(A_\xi v,u).
+$$
+右边就是用生成向量 $A_\xi v$ 收缩 $\omega$，故满足动量方程。把 $v$ 换成 $\rho(g)v$ 后，利用 $\rho(g)$ 保辛，可在两槽同时把 $\rho(g)$ 提掉，第一槽留下 $\rho(g)^{-1}A_\xi\rho(g)=A_{\operatorname{Ad}_{g^{-1}}\xi}$（对共轭一参数子群求导）。因此 $\mu(\rho(g)v)(\xi)=\mu(v)(\operatorname{Ad}_{g^{-1}}\xi)$，即等变性。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 在层内有 $x_2=\lambda-x_1$，所以
+$$
+|x_1|=a,\qquad 2\lambda\cdot x_1=|\lambda|^2+a^2-b^2.
+$$
+严格三角不等式保证这个切平面式的截面为非零半径的圆（平面离原点的距离严格小于 $a$），所以层非空，且 $x_1,x_2$ 不平行。共同固定它们的旋转只有单位元，因此无穷小稳定方向为零，按定理 11.1 的秩判据，$d\mu$ 秩为 $3$。$G_\lambda$ 恰是绕有向轴 $\lambda$ 的旋转圆群，在这个截圆上自由、传递，故约化空间只有一个点，维数也是 $4-3-1=0$。一般 $SO(3)$ 元会把 $\lambda$ 转到另一个值，将构型带到另一个动量层，不能当成当前层内的等价。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 构型 $(e_1,e_1,-e_1,-e_1)$ 的四边之和为零，且绕 $e_1$ 的全部旋转固定它。无穷小固定方向恰是平行 $e_1$ 的一维空间，故 $d\mu$ 的秩为 $3-1=2$；也可直接看四个球切平面都是 $e_1^\perp$，求和的像恰是这张平面。另一构型 $(e_1,-e_1,e_2,-e_2)$ 也闭合，但同时固定 $e_1,e_2$ 的旋转只能是单位元，所以这一点自由、$d\mu$ 秩为 $3$。因此整个零层并非正则自由层，定理 11.1 不能当作对整个商已给出一张光滑辛曲面的结论；只看其中的好点不够。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 因 $dH(U)=\mu\cdot\sum_j u_j$，将 (10.9) 的收缩公式在各球分别应用，得到第 $j$ 个速度为 $\mu\times x_j$。于是 $\dot\mu=\sum_j\mu\times x_j=\mu\times\mu=0$。在非零层上，原运动把所有边同时绕固定的 $\lambda=\mu$ 转动；只要有不平行于 $\lambda$ 的边，就会实际转动。这样的旋转全属于 $G_\lambda$，故轨道在商上始终是同一个点。也可以从 $H_\lambda=|\lambda|^2/2$ 在约化空间恒定，直接得到其哈密顿向量场为零。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 四条长度总和为 $15$，不可能添正负号后和为零，故闭合构型不共线。存在性由对角线区间的交保证；两对范围分别为 $[|2-6|,2+6]=[4,8]$、$[|3-4|,3+4]=[1,7]$，所以共同为 $[4,7]$。至少两边不平行，稳定子平凡，动量微分满秩，因而约化是紧光滑曲面。开区间内两侧均非退化，标架和角的构造同例题 11.3；折叠速度为 $\partial_\theta$，形式为 $d\theta\wedge dL$。在 $L=4$ 时第一对反向共线，第二对不退化；在 $L=7$ 时第二对同向共线，第一对不退化。每个端点只给一个商点：已有一侧共线，给非退化一侧选定轴和朝向后便没有剩余折叠角。两个点不贡献积分，故总辛面积为 $2\pi(7-4)=6\pi$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 令 $\varphi(x_1,\ldots,x_k)=(cx_1,\ldots,cx_k)$。它是乘积球面的等变微分同胚，逆为乘 $1/c$，并把零层送到零层。商投影是浸没且有局部光滑截面，故由 $\pi'\circ\varphi=\bar\varphi\circ\pi$ 可得诱导映射 $\bar\varphi$ 光滑，逆也光滑。在每个球上，
+$$
+\omega'_{cx}(cu,cw)=\frac{(cx)\cdot((cu)\times(cw))}{(cr)^2}
+=c\,\omega_x(u,w).
+$$
+因此乘积形式的拉回也乘 $c$。把 (11.1) 对两个约化分别写出再拉回，得到 $\pi^*(\bar\varphi^*\omega'_0)=\pi^*(c\omega_0)$，借局部截面消去 $\pi^*$，即 $\bar\varphi^*\omega'_0=c\omega_0$。所以在二维四边形空间里辛面积正好乘 $c$；从折叠坐标也可看出，角的周期没变，对角线长度区间却伸长了 $c$ 倍。
+
+</div>

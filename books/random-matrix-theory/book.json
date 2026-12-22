@@ -59,6 +59,16 @@
       "title": "第九章　把全部特征值加起来，波动有多大"
     },
     {
+      "id": "gue-eigenvalue-jacobian-and-hermite-norms",
+      "file": "10_gue_eigenvalue_jacobian_and_hermite_norms.md",
+      "title": "第十章　GUE 的谱坐标与 Hermite 归一化"
+    },
+    {
+      "id": "gue-hermite-kernel-and-spectral-counts",
+      "file": "11_gue_hermite_kernel_and_spectral_counts.md",
+      "title": "第十一章　Hermite 核、特征值计数与谱方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

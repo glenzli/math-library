@@ -49,6 +49,16 @@
       "title": "第七章　连续曝光不独立时，怎样量凌星深度"
     },
     {
+      "id": "matched-psfs-and-difference-image",
+      "file": "08_matched_psfs_and_difference_image.md",
+      "title": "第八章　两张照片的星点不一样宽，应该怎样相减"
+    },
+    {
+      "id": "difference-noise-and-reference-covariance",
+      "file": "09_difference_noise_and_reference_covariance.md",
+      "title": "第九章　差分图消掉了恒星，怎样计算剩下的噪声"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
