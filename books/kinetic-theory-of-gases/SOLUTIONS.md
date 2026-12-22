@@ -336,3 +336,122 @@ $$
 这说明初始熵型范数没有碰撞耗散，也不能保证之后仍一直没有。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 齐次时空间导数都为零。相加得 $f_++f_-=a+b$，作差得 $\partial_t(f_+-f_-)=-\nu(f_+-f_-)$，初值差为 $a-b$。因此
+$$
+f_\pm(t)=\frac{a+b}{2}\pm\frac{a-b}{2}e^{-\nu t},\qquad
+j(t)=v(a-b)e^{-\nu t}.
+$$
+左右两群分别以 $\nu/2$ 的速率向另一群转移，作差后两个方向对差的影响同号，所以差和通量的衰减率是 $\nu$，是单粒子换向率的两倍。两群始终非负，因为两式都可写成 $a,b$ 的凸组合。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 令 $\gamma=\nu/2$，写 $\rho(t,x)=\rho_*+\eta d(t)\cos(kx)$。通量平均由初值为零一直为零，用第一条 (6.3) 得 $j=-(\eta/k)d'\sin(kx)$。密度系数满足 $d''+2\gamma d'+v^2 k^2d=0$，初值 $d(0)=1,d'(0)=0$。当 $vk>\gamma$，设 $\Omega=\sqrt{v^2k^2-\gamma^2}$，则
+$$
+d(t)=e^{-\gamma t}\bigl[\cos(\Omega t)+(\gamma/\Omega)\sin(\Omega t)\bigr],\qquad
+j(t,x)=\eta v^2k\,e^{-\gamma t}\frac{\sin(\Omega t)}{\Omega}\sin(kx).
+$$
+当 $vk=\gamma$，重根解给 $d(t)=e^{-\gamma t}(1+\gamma t)$，对应 $j(t,x)=(\eta\gamma^2/k)t e^{-\gamma t}\sin(kx)$。两式的初值均正确。分别求 $d'$ 和 $d''$ 即可核对第一条 (6.3)；第二条化为同一个 $d$ 的二阶方程，所以也满足。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 初始 $f_{\pm,0}=(\rho_*\pm (j_*/v)\sin(kx))/2$，给定振幅保证非负。写 $\rho=\rho_*+d(t)\cos(kx)$，由 $\partial_t\rho=-\partial_xj$ 得 $d(0)=0,d'(0)=-k j_*$。两根 $\lambda_\pm=-\nu/2\pm\sqrt{\nu^2/4-v^2k^2}$ 不同，因此
+$$
+d(t)=-k j_*\,\frac{e^{\lambda_+t}-e^{\lambda_-t}}{\lambda_+-\lambda_-}.
+$$
+它确有要求的初值，并满足该模态的二阶方程。配上 $j=-d'(t)\sin(kx)/k$ 即恢复初始通量并满足两条 (6.3)。在 $t=0$ 的导数已经非零，所以一开始均匀的密度立即产生非均匀成分；初始的通量分布本身提供了这个变化。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 乘第一条 (6.3) 以 $v^2\rho$、乘第二条以 $j$ 后相加并积分，
+$$
+\frac{d}{dt}\left(\tfrac12\int(v^2\rho^2+j^2)\,dx\right)
+=-v^2\int\partial_x(\rho j)\,dx-\nu\int j^2\,dx=-\nu\int j^2\,dx .
+$$
+若初值 $j=0$ 而 $\rho$ 不常，例如 $\rho=1+\tfrac12\cos(2\pi x/L)$，在初始瞬间能量导数为零，但 $\partial_t j=-v^2\partial_x\rho$ 不恒为零，故非稳态。若在一段正长度时间区间中能量恒定，连续性及上式给整个区间里 $j=0$。再用动量式得 $\partial_x\rho=0$，用连续性方程得 $\partial_t\rho=0$，于是确为均匀平衡。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 取差 $g_\pm$，其初值在 $[a,b]$ 为零。令 $T_*=(b-a)/(2v)$。在指定锥内的 $(t,x)$，(6.2) 的根据坐标 $x\mp vt$ 属于 $[a,b]$。对每个 $0\le s\le t$，有
+$$
+x\mp v(t-s)\ge a+vt-v(t-s)=a+vs,\qquad
+x\mp v(t-s)\le b-vt+v(t-s)=b-vs.
+$$
+因此积分所访问的点都还在同一锥内。设 $M$ 是该闭锥上两个差场绝对值的最大值，连续性和紧性保证有限。用 (6.2) 估计，锥中任何点的绝对值都不大于 $(1-e^{-\nu t/2})M\le(1-e^{-\nu T_*/2})M$，取最大值后只能 $M=0$。若 $a=b$，锥退化为初始一点，结论由初值直接得到。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 链式法则给 $\partial_t f^\varepsilon=\varepsilon^{-2}\partial_s f$、$\partial_x f^\varepsilon=\varepsilon^{-1}\partial_X f$，故将原式整体乘 $\varepsilon^{-2}$，输运系数成为 $\pm v/\varepsilon$、松弛系数成为 $\nu/(2\varepsilon^2)$，即 (7.1)。相加得到 $\rho_t^\varepsilon+J_x^\varepsilon=0$。作差乘 $v/\varepsilon$ 得 $J_t^\varepsilon+(v^2/\varepsilon^2)\rho_x^\varepsilon=-(\nu/\varepsilon^2)J^\varepsilon$。跟第六章一样求 $\rho^\varepsilon$ 的第二次时间导数并代回，
+$$
+\varepsilon^2\rho^\varepsilon_{tt}+\nu\rho^\varepsilon_t=v^2\rho^\varepsilon_{xx}.
+$$
+原周期 $L_0$ 在 $X$ 中，所以当 $x$ 增加 $\varepsilon L_0$，$x/\varepsilon$ 恰好增加 $L_0$。因而新解以 $\varepsilon L_0$ 为周期；若想由此得到固定的宏观周期 $L$，可从微观周期 $L/\varepsilon$ 出发。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 由密度与通量的线性关系，该选择唯一：
+$$
+f_{\pm,0}^\varepsilon=\frac12\left(\rho_0\mp\frac{\varepsilon D}{v}\rho_0'\right).
+$$
+逐点相加给 $\rho_0$，相减乘 $v/\varepsilon$ 给 $-D\rho_0'$。若 $M=\|\rho'_0\|_\infty>0$，充分条件是 $0<\varepsilon\le mv/(DM)$，因为此时待减项的绝对值不超过 $m$。若 $M=0$，左右初始密度都是 $\rho_0/2$，对任意 $\varepsilon$ 都非负且已匹配零通量。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 令 $z=4\varepsilon^2v^2k^2/\nu^2\in(0,1)$。将慢根分母提出 $\nu$，得到
+$$
+-\lambda_{\mathrm{slow}}-Dk^2
+=Dk^2\left(\frac{2}{1+\sqrt{1-z}}-1\right)
+=Dk^2\frac{z}{(1+\sqrt{1-z})^2}.
+$$
+右端在 $0$ 与 $Dk^2z=4\varepsilon^2v^4k^4/\nu^3$ 之间。这个估计仅给固定 $k$ 的 $O(\varepsilon^2)$，因常数含 $k^4$，而且根为实的前提也随 $k$ 变化。它不能直接用作全频一致的时间误差估计。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 热解为 $\rho(t,x)=\rho_*+Ae^{-Dk^2t}\cos(kx)$，从而 $J^0=DkAe^{-Dk^2t}\sin(kx)$，$\partial_tJ^0=-D^2k^3Ae^{-Dk^2t}\sin(kx)$。由 $\int_0^L\sin^2(kx)\,dx=L/2$ 并积分时间指数，
+$$
+\int_0^T\|\partial_tJ^0(t)\|_2^2\,dt
+=\frac{L A^2 D^3 k^4}{4}\left(1-e^{-2Dk^2T}\right).
+$$
+初值完全匹配，$\mathcal E(0)=0$；定理 7.1 的证明给 $\tfrac12v^2\|\rho^\varepsilon(T)-\rho(T)\|_2^2\le \varepsilon^4/(2\nu)$ 乘刚算出的积分。因此上界为
+$$
+\|\rho^\varepsilon(T)-\rho(T)\|_2
+\le \frac{\varepsilon^2 |A|D^{3/2}k^2\sqrt L}{2v\sqrt\nu}
+\sqrt{1-e^{-2Dk^2T}}.
+$$
+这一表达式在 $T=0$ 时为零，且对大时间有统一上界。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 初值空间齐次，解保持齐次，$\rho^\varepsilon=\rho=\rho_*$、$J^0=0$。$J^\varepsilon$ 由第二条 (7.2) 纯指数衰减，
+$$
+J^\varepsilon(t)=\frac{v\alpha}{\varepsilon}e^{-\nu t/\varepsilon^2},\qquad
+\int_0^T\|J^\varepsilon(t)\|_2^2\,dt
+=\frac{Lv^2\alpha^2}{2\nu}\left(1-e^{-2\nu T/\varepsilon^2}\right).
+$$
+在固定 $T>0$ 时，积分趋于非零常数 $Lv^2\alpha^2/(2\nu)$。但是任意固定 $t_0>0$ 后，$|J^\varepsilon(t)|$ 的上界 $(v|\alpha|/\varepsilon)e^{-\nu t_0/\varepsilon^2}$ 趋于零。因此通量没有在包含零时刻的 $L^2$ 区间上强收敛，却在每个避开初始时刻的时间区间上一致收敛到零。这和密度本来就等于热解并不矛盾。
+
+</div>

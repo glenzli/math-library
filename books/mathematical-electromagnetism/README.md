@@ -11,6 +11,8 @@
 3. [两层介质中的电场为什么不按同一比例变化](03_dielectric_layer_boundary.md)
 4. [规定边界电势以后，里面的电势怎样选出来](04_electrostatic_dirichlet_energy_and_weak_solutions.md)
 5. [多块导体的电荷为什么互相对称](05_reciprocity_and_capacitance_matrices.md)
+6. [周期空间里的稳恒电流与磁矢势](06_periodic_magnetostatics_and_vector_potential.md)
+7. [真空 Maxwell 方程怎样限制传播速度](07_vacuum_maxwell_energy_and_domain_of_dependence.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第六章说明稳恒电流何时能在周期空间中生成磁场，第七章从真空 Maxwell 方程证明能量输运与有限传播。后续可加入带电流的能量交换、介质界面以及波动边值问题。

@@ -381,3 +381,103 @@ $$
 但矩阵的这个二次型顺序不决定单个边权的顺序。令第一张系数表有 $c_{01}=c_{02}=c_{12}=2$，按 (5.5) 构造 $C_1$。设 $z=(1,1,-2)^\top$ 并取 $C_2=C_1+zz^\top$，则 $V^\top(C_2-C_1)V=(z^\top V)^2\ge0$。$z$ 的分量和为零，故两矩阵行和都为零。第二张表的三个边权为 $c_{01}=1,c_{02}=4,c_{12}=4$，仍都为正；按 (5.5)，两矩阵都半正定且仅有常数零模，删去一个参考坐标都正定。然而 $c_{01}$ 从 $2$ 降到 $1$。这个例子只检验二次型结论不能推出逐边比较，不声称某个实际几何一定能把材料变化实现为这两张表。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 因 $\mathbf J$ 无散度且平均为零，可取
+$$
+\mathbf A=\frac{\mu_0J_*}{k^2}\cos(kx_1)\mathbf e_2,\qquad
+\mathbf B_0=-\frac{\mu_0J_*}{k}\sin(kx_1)\mathbf e_3.
+$$
+$\mathbf A$ 没有沿变化方向的分量，无散度且零均值，其旋度是所写的 $\mathbf B_0$。后者也无散度；其旋度的第二分量为 $-\partial_{x_1}(B_0)_3=\mu_0J_*\cos(kx_1)$，其它分量为零，验证 (6.1)。盒子恰含整数周期，$\sin^2(kx_1)$ 的空间平均为 $1/2$，因此场能是 $\mu_0 L^3J_*^2/(4k^2)$；用 (6.3) 算 $\mathbf A\cdot\mathbf J$ 可得同一数值。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 第一种是常电流，散度确实等于零，但它的平均是 $J_*\mathbf e_1\ne0$。任何周期磁场的旋度各分量均为周期偏导的差，全盒积分为零，故不可能等于 $\mu_0\mathbf J$。第二种的均值为零，但散度是 $(2\pi J_*/L)\cos(2\pi x_1/L)$，不恒为零，而旋度的散度恒为零，仍无解。局部无散度条件与全局平均条件相互独立。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 若 $\mathbf B$ 是周期旋度，平均必为零，因此 $\mathbf b=0$。也可以逐个考虑与 $\mathbf e_j$ 垂直的坐标截面：$(\nabla\times A)_j$ 是两个切向周期偏导的差，在截面的两个周期方向上积分为零。而给定场在这个截面的通量是 $b_jL^2$。当 $j=1,2$，正弦项没有法向分量；当 $j=3$，正弦项沿截面内的 $x_1$ 积分为零。因此三个通量为零等价于 $\mathbf b=0$。此时取 $k=2\pi/L$，矢势 $A=-(\beta/k)\cos(kx_1)\mathbf e_2$ 的旋度正好为 $\beta\sin(kx_1)\mathbf e_3$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 令 $\Delta\chi=-\nabla\cdot A_0$。右端是周期导数之和，平均为零，可以用非零 Fourier 模求解：设 $f=-\nabla\cdot A_0$，取 $\widehat\chi(\mathbf k)=-\widehat f(\mathbf k)/|\mathbf k|^2$、$\widehat\chi(0)=0$。光滑性和实值性与定理 6.1 的构造相同。则
+$$
+A=A_0+\nabla\chi-\langle A_0\rangle
+$$
+无散度、零均值，且其旋度不变，因为梯度与常向量的旋度均为零。若从另一矢势出发得到另一规范矢势但旋度相同，两者的差无旋、无散度、平均为零，逐个查 Fourier 系数得差为零。因此没有原始选择的依赖。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 由 $\mu_0\mathbf J_2=\nabla\times\mathbf B_2$ 及周期分部积分，
+$$
+\int\mathbf A_1\cdot\mathbf J_2\,d^3x
+=\frac1{\mu_0}\int(\nabla\times\mathbf A_1)\cdot\mathbf B_2\,d^3x
+=\frac1{\mu_0}\int\mathbf B_1\cdot\mathbf B_2\,d^3x.
+$$
+右边交换 1、2 不变，故互易等式成立。又 $U_j=\|\mathbf B_j\|_{L^2}^2/(2\mu_0)$，Cauchy–Schwarz 给 $|\int\mathbf A_1\cdot\mathbf J_2\,d^3x|\le 2\sqrt{U_1U_2}$。若任一场为零，等号成立；若两者非零，等号当且仅当两场作为 $L^2$ 向量成实常数比例。因为两场光滑，几乎处处的比例也逐点成立。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 对每条旋度演化式取散度，右端为零，所以相应散度不变。对每条在盒上取平均，右端是旋度的平均，也为零，所以空间均值不变。取非恒定的周期实光滑函数 $\psi(x)=\cos(2\pi x_1/L)$，令 $\mathbf E(t,x)=\nabla\psi(x)$、$\mathbf B=0$。两场都不随时间变，电场是梯度，磁场为零，所以两条旋度方程都成立；但 $\nabla\cdot\mathbf E=\Delta\psi=-(2\pi/L)^2\psi$ 不恒为零，不满足无源电场的散度约束。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 对常向量 $v$，$\nabla\cdot(vg)=\mathbf n\cdot v\,g'$，$\nabla\times(vg)=\mathbf n\times v\,g'$，$\partial_t(vg)=-cv g'$。两种场的常向量都与 $\mathbf n$ 垂直，所以散度为零。$\partial_t\mathbf B=-(\mathbf n\times\mathbf e)g'=-\nabla\times\mathbf E$。又 $\mathbf n\times(\mathbf n\times\mathbf e)=-\mathbf e$，所以 $c^2\nabla\times\mathbf B=-c\mathbf e g'=\partial_t\mathbf E$。由 $|\mathbf n\times\mathbf e|=|\mathbf e|$ 及 $\mathbf e\times(\mathbf n\times\mathbf e)=|\mathbf e|^2\mathbf n$，有
+$$
+u=\varepsilon_0|\mathbf e|^2g^2,\qquad
+\mathbf S=c\,\varepsilon_0|\mathbf e|^2g^2\mathbf n=cu\,\mathbf n.
+$$
+这个结果不要求波形是正弦函数。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 设 $\omega=ck$。逆向波的电场是 $E_*\mathbf e_2\cos(kx_1+\omega t)$，磁场是 $-(E_*/c)\mathbf e_3\cos(kx_1+\omega t)$，磁场负号来自将传播方向换成 $-\mathbf e_1$。两束叠加后
+$$
+\mathbf E=2E_*\cos(kx_1)\cos(\omega t)\mathbf e_2,\qquad
+\mathbf B=(2E_*/c)\sin(kx_1)\sin(\omega t)\mathbf e_3.
+$$
+因此
+$$
+\begin{aligned}
+\mathbf S&=4c\varepsilon_0E_*^2\cos(kx_1)\sin(kx_1)\cos(\omega t)\sin(\omega t)\mathbf e_1,\\
+u&=2\varepsilon_0E_*^2\bigl(\cos^2(kx_1)\cos^2(\omega t)+\sin^2(kx_1)\sin^2(\omega t)\bigr).
+\end{aligned}
+$$
+在一个完整空间周期内，$\cos(kx_1)\sin(kx_1)$ 平均为零，两种平方平均都为 $1/2$。所以空间平均通量为零，而平均能量密度恒为 $\varepsilon_0E_*^2$。局部的瞬时通量一般不为零；“驻波”是说平均输运抵消，不是每一点从未交换能量。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 任取 $t>0$ 与 $|x_*|>R_0+ct$。以 $x_*$ 为中心、$ct$ 为半径的初始球中的每一点 $x$ 都满足 $|x|\ge |x_*|-|x-x_*|\ge |x_*|-ct>R_0$，所以在初始球上两场和零解相同。全空间光滑解包含这个球上方的整个闭锥。用定理 7.3 比较原解和零解，在锥尖 $(t,x_*)$ 相同。$t=0$ 就是题设。整个论证只依赖每个这样的球中的局部能量。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 显式的波动解是
+$$
+\mathbf E(t,x)=\frac{\sin(ck t)}{ck}\cos(kx_1)\mathbf e_2,\qquad \mathbf B(t,x)=0.
+$$
+直接求两次时间导数和空间 Laplace 算子，得到原场各乘 $-(ck)^2$ 与 $-k^2$（零场也满足），所以各自满足所给波动方程，初值和初速度也正确。电场只有第二分量而且与 $x_2$ 无关，故两场散度均为零。但若它们满足 Maxwell，在 $t=0$ 必有 $\partial_t\mathbf E(0)=c^2\nabla\times\mathbf B(0)=0$，与题设的非零函数矛盾。零散度并不能代替两条旋度方程对初速度的约束。
+
+</div>

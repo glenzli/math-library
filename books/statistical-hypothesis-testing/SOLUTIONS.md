@@ -655,3 +655,91 @@ Bernoulli 似然由 $K\log p+(n-K)\log(1-p)$ 给出，按其导数的符号，�
 模型 B 的受限估计为 $\max(1/3,K/n)$。零假设处的对数几率 $\log[(1/3)/(2/3)]=\log(1/2)$ 有限，信息量 $p_0(1-p_0)=2/9>0$。虽允许集上端还有 $1$，$K/n\to1/3$ 几乎必然，所以从某个样本量起只需考虑一个以 $1/3$ 为左端的固定小闭区间。对数几率参数下这就满足定理 9.2，得非退化的半卡方混合。在有限样本里，最大值在 $p=1/3$ 当且仅当 $K/n\le1/3$，故 $W_n=0$ 的精确条件是 $K\le\lfloor n/3\rfloor$。
 
 </div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** $p=1/2$ 时两个端点各有 $1/8$，用同一拒绝概率 $\gamma$ 则大小为 $\gamma/4$，故 $\gamma=1/2$。关于 $T$ 的拒绝一阶矩为 $3(1/8)(1/2)=3/16=(3/2)\alpha$，满足 (10.1)。因此是 UMPU。一般 $p$ 下其功效为
+$$
+\frac{p^3+(1-p)^3}{2}
+=\frac18+\frac32(p-1/2)^2.
+$$
+这也直接显示除零假设外功效严格大于大小。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** $p=1/2$ 时 $T=0,3,4$ 的概率分别是 $1/16,4/16,1/16$，所以功效为 $(7/12+4\cdot11/15+1)/16=271/960$。$p=2/3$ 时三项分别为 $1/81,32/81,16/81$，所以功效为 $(7/12+32\cdot11/15+16)/81=89/180$。若两个端点强制用同一概率 $\gamma$，一阶矩方程仍给 $24\gamma+4=108/5$，即 $\gamma=11/15$；大小方程左边却变成 $24\gamma+1=93/5\ne81/5$。因此统一两个端点的概率不能兼顾大小与无偏所需的一阶矩。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** 正态平移的密度比为 $e^{\theta Z-\theta^2/2}$，所以 $T=Z$ 属于本章设置。取 $c=z_{1-\alpha/2}$，对称标准正态给 $\mathbb P_0(|Z|>c)=\alpha$，且 $\mathbb E_0[Z\mathbf1_{\{|Z|>c\}}]=0$，因为函数关于零为奇函数，而零假设均值也是零。这正是 (10.1)，用 $c_-=-c,c_+=c$ 及定理 10.3 即得 UMPU。两个端点本身的概率均为零，不需额外随机化。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** 写 $c=z_{1-\alpha}$，功效为 $1-\Phi(c-\theta)$；对 $\theta$ 求导后在零点取标准正态密度于 $c$ 的值，严格正。于是略小于零的 $\theta$ 的功效严格小于 $\alpha$（也可直接由 $\Phi$ 的严格递增看出），违背双侧无偏。这里的导数不消失，正对应 (10.1) 的一阶矩约束失败。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** 若以概率 $a$ 直接拒绝，其余使用原规则，则大小为 $a+(1-a)/10$。令它等于 $1/4$，得 $a=1/6$。给定备择下功效变为 $1/6+(5/6)(3/5)=2/3$。对任意备择，新功效减去新大小等于 $5/6$ 乘以原功效减去原大小；符号不变，故无偏仍成立。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 由 (11.3)，$S_n=2-(2/3)\cdot1=4/3$，$J_e=4-4/3=8/3$，故 $S_n^2/J_e=2/3$。全逆矩阵是
+$$
+J^{-1}=\frac18\begin{pmatrix}3&-2\\-2&4\end{pmatrix},
+$$
+所以 $Z_n^{\mathsf T}J^{-1}Z_n=(12-8+4)/8=1$，限制二次型是 $Z_\eta^2/J_{\eta\eta}=1/3$，两者相减也给 $2/3$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** 由链式法则，$Z_\gamma=B^{\mathsf T}Z_\eta$、$J_{\beta\gamma}=J_{\beta\eta}B$、$J_{\gamma\gamma}=B^{\mathsf T}J_{\eta\eta}B$。把逆矩阵写成 $B^{-1}J_{\eta\eta}^{-1}(B^{\mathsf T})^{-1}$，得到
+$$
+J_{\beta\gamma}J_{\gamma\gamma}^{-1}Z_\gamma
+=J_{\beta\eta}J_{\eta\eta}^{-1}Z_\eta,
+\qquad
+J_{\beta\gamma}J_{\gamma\gamma}^{-1}J_{\gamma\beta}
+=J_{\beta\eta}J_{\eta\eta}^{-1}J_{\eta\beta}.
+$$
+因此有效得分与信息保持不变。若交叉块为零，投影为零，故 $S_n=Z_\beta$ 且 $J_e=J_{\beta\beta}$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 当 $\beta=0$ 时，$V$ 相对于对称符号只受 $e^{\eta V}$ 倾斜，故 $\mathbb E_{(0,\eta)}V=\tanh\eta$。限制极大点解 $\tanh\tilde\eta=2/5$，即 $\tilde\eta=\operatorname{artanh}(2/5)=(1/2)\log(7/3)$。倾斜只依赖 $V$，条件律 $U\mid V$ 未改变，仍有 $\mathbb E[U\mid V]=cV$；所以 $\mathbb E_{\tilde\theta}U=c\bar V=1/5$，计算得 $\sqrt{40}(\bar U-\mathbb E_{\tilde\theta}U)=0$。若把干扰错误固定为零，在 $(0,0)$ 的目标得分平方是 $40(1/5)^2=8/5$。它没有扣除背景可解释的那部分信号。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 当 $U=V$ 时，$T$ 集中在直线 $t_\beta-t_\eta=0$ 上，协方差矩阵的两个列相同而奇异，$J_e=0$。此时密度与似然只依赖 $\beta+\eta$。全模型的和可以取任意实数，限制 $\beta=0$ 时仍可由 $\eta$ 取任意实数，所以两个似然上确界相同，似然比统计量恒为零。即使极端数据的极大值只能在参数趋于无穷时逼近，上确界仍然相同，不影响结论。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 记 $h=(b,a)$，在 $\theta_n$ 下
+$$
+\sqrt n(\mathbb E_{\theta_n}\bar T-\nabla A(\theta_0))=Jh+o(1),
+\qquad
+\operatorname{Cov}_{\theta_n}(T)\to J.
+$$
+对每个固定线性投影，逐行中心化的独立观测有一致有界性，除以 $\sqrt n$ 后满足 Lindeberg 条件。多元三角阵中心极限定理遂给 $Z_n\Rightarrow\mathcal N(Jh,J)$。令线性算子 $P=(I,-J_{\beta\eta}J_{\eta\eta}^{-1})$，则 $PJ=(J_e,0)$，所以 $S_n=PZ_n$ 的极限均值为 $J_e b$、协方差为 $PJP^{\mathsf T}=J_e$。白化后均值为 $J_e^{1/2}b$、协方差为单位阵，平方范数服从自由度 $q$、非中心参数 $b^{\mathsf T}J_e b$ 的非中心卡方。此时 $Z_n$ 仍依概率有界，(11.1)–(11.2) 的局部展开照样成立，所以三种统计量亦有该极限；纯干扰变化 $a$ 在矩阵 $PJ$ 的零块处被抵消。
+
+</div>

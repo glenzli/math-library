@@ -11,6 +11,8 @@
 3. [弹性碰撞守住了什么，又耗散了什么](03_elastic_collisions_and_boltzmann_h_theorem.md)
 4. [分子的速度分布怎样变成流体方程](04_local_moments_and_euler_closure.md)
 5. [一个简化的碰撞项怎样只放松不守恒的部分](05_bgk_relaxation_and_conserved_projection.md)
+6. [双速输运怎样给出电报方程](06_two_velocity_transport_and_telegraph.md)
+7. [从双速输运到扩散：通量何时跟得上](07_diffusion_limit_and_flux_initial_layer.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-从壁面压强读到分布的动能矩，再从 Maxwell 分布的刻画读到齐次碰撞的守恒和熵耗散。第四章加入空间输运，计算局部通量及 Maxwell 闭合；第五章用 BGK 模型把守恒与松弛写成平衡附近的速度投影。
+从壁面压强读到分布的动能矩，再从 Maxwell 分布的刻画读到齐次碰撞的守恒和熵耗散。第四章加入空间输运，计算局部通量及 Maxwell 闭合；第五章用 BGK 模型把守恒与松弛写成平衡附近的速度投影。第六、七章用只保留质量的双速模型分清有限速输运、短时通量松弛和扩散极限。

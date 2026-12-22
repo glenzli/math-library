@@ -16,6 +16,9 @@
 7. [Seifert 形式与截开后的结外部](07_seifert_form_and_cut_exterior.md)
 8. [无限循环覆盖与 Alexander 多项式](08_infinite_cyclic_cover_and_alexander_polynomial.md)
 
+9. [结的签名：从对称形式辨认镜像](09_classical_knot_signature_and_mirrors.md)
+10. [沿单位圆读取 Levine–Tristram 签名](10_levine_tristram_signatures_and_jumps.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -23,3 +26,5 @@
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
 第七章从第三章构造的 Seifert 曲面出发，计算截开的结外部中的正、负推离；第八章在无限循环覆盖中把层间关系写成 Alexander 多项式，并用它约束结的亏格。下一步可比较 Alexander 多项式与 Jones 多项式各自能检测的结型信息。
+
+第九章用实对称型的签名辨认两个同多项式的镜像；第十章沿单位圆读 Hermitian 矩阵的正、负、零方向，并在单根处精确算出跳跃。

@@ -44,6 +44,16 @@
       "title": "第六章　从单元平均到周期熵解"
     },
     {
+      "id": "inflow-boundary-and-l1-stability",
+      "file": "07_inflow_boundary_and_l1_stability.md",
+      "title": "第七章　有限区间里，流入边界的量怎么记账"
+    },
+    {
+      "id": "minmod-reconstruction-and-tvd",
+      "file": "08_minmod_reconstruction_and_tvd.md",
+      "title": "第八章　用限斜率重构，让前缘少糊一点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

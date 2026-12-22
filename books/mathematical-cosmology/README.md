@@ -11,6 +11,8 @@
 3. [流体的状态方程与膨胀历史](03_friedmann_fluids_and_expansion_histories.md)
 4. [光从多远来，又能到多远去](04_conformal_time_and_cosmological_horizons.md)
 5. [空间有曲率时，沿光线走多远不等于横着看多大](05_curved_distance_and_expansion_consistency.md)
+6. [共动尘埃与密度扰动的线性增长](06_comoving_dust_and_linear_growth.md)
+7. [物质与辐射等密度前后的增长](07_matter_radiation_equality_and_growth.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第四章比较粒子视界、事件视界和 Hubble 半径；第五章区分视线与横向距离，并检验常曲率背景中的距离—膨胀率相容性。下一步可研究 FLRW 背景之外的小扰动与观测。
+第四章比较粒子视界、事件视界和 Hubble 半径；第五章区分视线与横向距离，并检验常曲率背景中的距离—膨胀率相容性。第六、七章研究平直膨胀背景中的尘埃线性扰动；下一步可将辐射扰动也纳入方程，并区分视界内外的推导。

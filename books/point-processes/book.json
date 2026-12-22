@@ -59,6 +59,16 @@
       "title": "第九章　点成群出现时，怎样认出同一簇"
     },
     {
+      "id": "finite-determinantal-point-processes",
+      "file": "10_finite_determinantal_point_processes.md",
+      "title": "第十章　哪些点越像，越少同时被留下"
+    },
+    {
+      "id": "matern-hard-core-priority-thinning",
+      "file": "11_matern_hard_core_priority_thinning.md",
+      "title": "第十一章　硬核点图：贴得太近不行，稍远却更常见"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

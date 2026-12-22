@@ -34,6 +34,16 @@
       "title": "第四章　怎样为衰减找一把尺：Lyapunov 方程"
     },
     {
+      "id": "finite-horizon-quadratic-control",
+      "file": "05_finite_horizon_quadratic_control.md",
+      "title": "第五章　调温时，眼前多花一点是否值得"
+    },
+    {
+      "id": "stationary-riccati-and-infinite-horizon",
+      "file": "06_stationary_riccati_and_infinite_horizon.md",
+      "title": "第六章　没有最后一轮，能否一直用同一条反馈"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

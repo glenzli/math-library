@@ -39,6 +39,16 @@
       "title": "第五章　Legendre–Galerkin：用系住端点的基解方程"
     },
     {
+      "id": "quadratic-products-and-dealiasing",
+      "file": "06_quadratic_products_and_dealiasing.md",
+      "title": "第六章　二次积的混叠：哪些模态必须在更细的网格上算"
+    },
+    {
+      "id": "burgers-energy-and-split-forms",
+      "file": "07_burgers_energy_and_split_forms.md",
+      "title": "第七章　非线性谱方程：空间能量、拆分和时间步"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

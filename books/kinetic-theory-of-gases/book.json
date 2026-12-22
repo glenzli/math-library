@@ -39,6 +39,16 @@
       "title": "第五章　一个简化的碰撞项怎样只放松不守恒的部分"
     },
     {
+      "id": "two-velocity-transport-and-telegraph",
+      "file": "06_two_velocity_transport_and_telegraph.md",
+      "title": "第六章　双速输运怎样给出电报方程"
+    },
+    {
+      "id": "diffusion-limit-and-flux-initial-layer",
+      "file": "07_diffusion_limit_and_flux_initial_layer.md",
+      "title": "第七章　从双速输运到扩散：通量何时跟得上"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -592,3 +592,123 @@ $$
 $H(q,p)=p$ 不满足周期条件；$p$ 和 $p+2\pi$ 会要求给同一点两个不同的函数值。命题 6.2 仍可在每个局部逆支上使用，但不能把这些局部函数当成同一个全局函数。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 广义特征值满足
+$$
+\det(K-\lambda M_0)=(3-\lambda)(3-2\lambda)-1=2\lambda^2-9\lambda+8=0.
+$$
+故 $\lambda_\pm=(9\pm\sqrt{17})/4>0$，频率为 $\sqrt{\lambda_\pm}$。第一行方程给出 $s_\pm=(1,3-\lambda_\pm)^{\mathsf T}$，第二行由行列式方程满足。质量长度是 $\sqrt{1+2(3-\lambda_\pm)^2}$，分别除以这个长度即可。由对称性，$s_+^{\mathsf T}Ks_-$ 同时等于 $\lambda_+s_+^{\mathsf T}M_0s_-$ 和 $\lambda_-s_+^{\mathsf T}M_0s_-$；特征值不同迫使质量内积为零。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 取 $u=(x_1+x_2)/2$、$w=(x_1-x_2)/2$。将两个原方程相加和相减，得到 $u''=0$、$w''+\omega^2w=0$，其中 $\omega=\sqrt{2\kappa/m}$。所以 $u(t)=u(0)+u'(0)t$，而 $w(t)=w(0)\cos\omega t+(w'(0)/\omega)\sin\omega t$。给定初值为 $u(0)=u'(0)=w(0)=0$、$w'(0)=v$，故
+$$
+x_1(t)=\frac v\omega\sin\omega t,\qquad x_2(t)=-\frac v\omega\sin\omega t.
+$$
+零频率的同向模只表示共同平移，不能把它理解为很慢但仍会往返的振动。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 沿用 $u=(x_1+x_2)/2$、$w=(x_1-x_2)/2$。若力的分量为 $F_1,F_2$，加、减原方程并除以 $2m$ 得
+$$
+u''+\omega_+^2u=\frac{F_1+F_2}{2m},\qquad
+w''+\omega_-^2w=\frac{F_1-F_2}{2m}.
+$$
+当 $F_1=F_2=F$ 时，第二式是齐次方程，零初值给 $w=0$，而第一式的右端为 $F/m$。当 $F_1=F$、$F_2=0$ 时，两式右端都为 $F/(2m)$。具体解是
+$$
+u(t)=\int_0^t\frac{\sin(\omega_+(t-s))}{\omega_+}\frac{F(s)}{2m}\,ds,\qquad
+w(t)=\int_0^t\frac{\sin(\omega_-(t-s))}{\omega_-}\frac{F(s)}{2m}\,ds.
+$$
+对积分求两次导数可核对方程与零初值。如果任何一个解恒零，把它代回自己的方程就迫使 $F$ 恒零。因此对不恒为零的 $F$，两个模态都不恒为零。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 两个势能在原点的二阶导数都为零，所以同为 $m x''=0$ 的线性化。对 $V=x^4$，守恒量 $E=m\dot x^2/2+x^4$ 同时给 $|x|\le E^{1/4}$、$|\dot x|\le\sqrt{2E/m}$；初值任意接近零即可使两界同时任意小，且解因保持在有界闭集而可继续。原点稳定。
+
+对 $V=-x^4$，取任意小的 $x(0)=x_0>0$、$\dot x(0)=0$。在 $x>0$ 时加速度为 $4x^3/m>0$，因此从初值开始，$\dot x$ 递增，$x(t)\ge x_0$，只要解存在就不会掉回原点。若假设它一直留在原点的某固定相空间小球内，光滑方程的继续定理保证解能继续，并且 $x(t)\ge x_0+2x_0^3t^2/m$，由对加速度下界积分两次得到。这迟早超出小球，矛盾。因此任意近的初点也能离开固定小球，原点不稳定。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 因 $a$ 只依赖 $x$、两种新动量都只依赖 $p$，同类括号均为零。若 $\pi=S^{\mathsf T}p$，
+$$
+\{a_i,\pi_j\}=\sum_k(S^{-1})_{ik}(S^{\mathsf T})_{jk}=(S^{-1}S)_{ij}=\delta_{ij}.
+$$
+若 $\widetilde\pi=S^{-1}p$，混合括号矩阵变为 $S^{-1}(S^{-1})^{\mathsf T}$。矩阵可逆，该矩阵等于 $I$ 当且仅当 $S$ 正交。例 $S=(2)$ 给出 $a=x/2$；正确动量 $2p$ 的混合括号为 $1$，错取 $p/2$ 则为 $1/4$。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 相椭圆的横、纵半轴为 $a_E=\sqrt{2E/(m\omega^2)}$、$b_E=\sqrt{2mE}$，所以 $J=\pi a_Eb_E/(2\pi)=E/\omega$。改用 $J$ 表示两个半轴为 $A(J)=\sqrt{2J/(m\omega)}$、$B(J)=\sqrt{2m\omega J}$，有 $A'=A/(2J)$、$B'=B/(2J)$。依 $(\theta,J)$ 的顺序对 $(q,p)=(-A\cos\theta,B\sin\theta)$ 求导：
+$$
+\det\begin{pmatrix}
+A\sin\theta & -A'\cos\theta\\
+B\cos\theta & B'\sin\theta
+\end{pmatrix}
+=\frac{AB}{2J}(\sin^2\theta+\cos^2\theta)=1.
+$$
+行列式取正号表示保持 $dq\wedge dp=d\theta\wedge dJ$，而不是把时间方向反过来。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 两端点是 $\pm(E/\gamma)^{1/(2r)}$，简单根条件对每个 $E>0$ 成立。令 $q=(E/\gamma)^{1/(2r)}y$，利用势能偶性，
+$$
+J(E)=C_r E^\alpha,\qquad
+\alpha=\tfrac12+\tfrac1{2r},\qquad
+C_r=\frac{2\sqrt{2m}}{\pi\gamma^{1/(2r)}}\int_0^1\sqrt{1-y^{2r}}\,dy.
+$$
+因积分连续且不恒为零，$C_r$ 有限且严格正。由 (8.3) 得 $T(E)=2\pi\alpha C_r E^{1/(2r)-1/2}$。$r=1$ 时周期不随能量变，大于 $1$ 时周期随能量升高而缩短。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 每个非零作用量对应一个非退化椭圆，该振子在时间 $T>0$ 回到同一相点，当且仅当 $\omega_jT=2\pi k_j$、$k_j$ 是正整数。因此两个都非零时，公共周期推出 $\omega_1/\omega_2=k_1/k_2$。反过来，若最简比是 $u/v$，取 $T=2\pi u/\omega_1=2\pi v/\omega_2$，两个都回到各自的初始相点；相同相点及自治方程的唯一性保证它是组合运动的周期，并且最简比保证它是最小正周期。某个作用量为零时，对应振子恒在平衡，不约束 $T$，最小正周期便是另一个作用量为正的振子的 $2\pi/\omega_j$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 配方得
+$$
+V(q)=\frac k2(q-f/k)^2-\frac{f^2}{2k}.
+$$
+平衡点为 $(q,p)=(f/k,0)$，最小能量为 $-f^2/(2k)$。平移到 $Q=q-f/k$、$P=p$ 保持 $dQ\wedge dP=dq\wedge dp$，平移后的谐振子能量是 $E+f^2/(2k)$。故
+$$
+J(E)=\frac{E+f^2/(2k)}{\sqrt{k/m}},\qquad
+\frac{1}{J'(E)}=\sqrt{k/m}.
+$$
+常力改变了平衡位置与零能量基准，但没有改变回复力的一阶系数 $k$，所以频率与 $f$ 无关。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 写 $k_E=\sqrt{E/2}$，正端点是 $q_+=2\arcsin k_E$。对 $0\le q\le q_+$ 代入 $\sin(q/2)=k_E\sin\varphi$，可得
+$$
+P_E(q)=2k_E\cos\varphi,\qquad
+dq=\frac{2k_E\cos\varphi}{\sqrt{1-k_E^2\sin^2\varphi}}\,d\varphi.
+$$
+因势能偶对称，周期是左到右、右到左两段合计，等于四倍由 $0$ 到正端点的时间：
+$$
+T(E)=4\int_0^{\pi/2}\frac{d\varphi}{\sqrt{1-(E/2)\sin^2\varphi}}.
+$$
+被积函数在内部每个 $\varphi>0$ 都随 $E$ 严格增加，因此积分严格增加。当 $E\downarrow0$ 时，被积函数趋于 $1$，例如对 $0<E\le1$ 统一用 $\sqrt2$ 控制，故趋于 $2\pi$。当 $E\uparrow2$ 时，被积函数单调升至 $1/\cos\varphi$，此函数在 $\pi/2$ 附近至少为 $1/(\pi/2-\varphi)$，积分发散；单调收敛给 $T(E)\to+\infty$。大角度单摆即不是等周期振动。
+
+</div>

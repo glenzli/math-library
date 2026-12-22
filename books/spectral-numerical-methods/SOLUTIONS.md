@@ -326,3 +326,85 @@ $$
 当 $M=N-1$ 时，任何非零而在所有节点为零的候选导数应为 $q(x)=\prod_{j=1}^{N-1}(x-t_j)$ 的非零倍数。这个导数来自 $V_N$ 当且仅当 $\int_{-1}^1q(x)\,dx=0$，因为从 $-1$ 积分后还须在 $1$ 取零。因此矩阵正定当且仅当该积分**非零**。例如 $N=2$ 时，单节点 $t_1=1/2$ 给积分 $-1$，矩阵正定；单节点 $t_1=0$ 则积分为零，非零的 $\phi_1$ 被误判为零能量，矩阵奇异。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**解 6.1。** 恒等式 $fg=\sin(6x)/2$ 表明连续投影为零。$M=9$ 时在所有节点上 $e^{i6x_m}=e^{-i3x_m}$，故样值等于 $-\sin(3x_m)/2$。这是保留带内的三角多项式，取回的正是 $-\sin(3x)/2$，不是零。$M=10$ 时样值等于 $-\sin(4x_m)/2$，其 $\pm4$ 与 $-3,\ldots,3$ 不同余，投影为零。第二种网格读对了低频，仍没有恢复真正的 $\pm6$ 项。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**解 6.2。** 由定理 6.2，只取 $|k|\le3$ 的最小点数是 $3\cdot3+1=10$。取 $f=g=e_3$，积为 $e_6$，在 $9$ 点网格上会被读为第 $-3$ 项，尽管其真实系数是零。若要取全 $|k|\le6$，这 $13$ 个频率在 $13$ 点网格上两两不同余，故够用。继续用 $e_6$ 做反例：当 $1\le M\le12$ 时，$6-M\in[-6,5]$，不存在的这一项会被读成 $1$。特别是 $M=12$ 时在 $-6$ 处出错。所以同时读回整带至少需要 $13$ 点。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**解 6.3。** 连续卷积的频率绝对值至多 $K_1+K_2$。对 $|k|\le K_0$ 和 $\ell\ne0$，有 $|k+\ell M|\ge M-K_0>K_1+K_2$，所以式 (6.3) 的非零折返项全无，只读到真实系数。若 $M=K_0+K_1+K_2$ 且 $M\ge2K_0+1$，取 $f=e_{K_1},g=e_{K_2}$。乘积的正频率 $K_1+K_2$ 恰好折到 $-K_0$，取到系数 $1$，但该项的真实系数为零。假定 $M\ge2K_0+1$ 也保证要取的频率本身没有互相重合。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**解 6.4。** 要求 $3K<M$，故 $M=24$ 时 $K\le7$，$M=25$ 时 $K\le8$；两个最大值都满足输入的 $M\ge2K+1$。当 $M=24,K=8$ 时，真实的 $e_8^2=e_{16}$ 在网格上与 $e_{-8}$ 完全相同，因为 $16-(-8)=24$。式 (6.2) 会在 $-8$ 读到 $1$，而真实的这一项为零。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**解 6.5。** 系数的指数上界保证 Fourier 级数绝对一致收敛，且其和为原函数：差函数的每个系数都为零，由三角多项式在 $L^2$ 中稠密，两者在 $L^2$ 中相等，再用连续性得逐点相等。于是可在 (6.2) 的有限采样和中逐项代入 Fourier 展开，仍得 (6.3)。对 $\ell\ne0$，$|k+\ell M|\ge|\ell|M-K$，所以
+$$
+|\widetilde h_k-\widehat h_k|
+\le\sum_{\ell\ne0} C e^{-\alpha(|\ell|M-K)}
+ =2Ce^{\alpha K}\sum_{n=1}^{\infty}e^{-\alpha nM}
+ =\frac{2Ce^{-\alpha(M-K)}}{1-e^{-\alpha M}} .
+$$
+此处求的是同一个 $h$ 的取样误差，不是先把 $h$ 截断后又乘了别的函数的误差。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**解 7.1。** 在 $0,2\pi/3,4\pi/3$ 上，$Da$ 为 $1,-1/2,-1/2$，$a^2$ 为 $0,3/4,3/4$，所以 $\langle Da,a^2\rangle_3=-1/4$。代入 (7.6)，保守写法的能量变化率为 $-1/8$，平流写法为 $1/4$。因为 $D(-a)=-Da$ 且 $(-a)^2=a^2$，共有因子变号，两变化率分别变为 $1/8,-1/4$。可见未拆分的空间方程不只是有时增加能量，在另一些初值上也会减少能量。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**解 7.2。** 由 (7.6)，
+$$
+\langle a,F_\theta(a)\rangle_M
+=\bigl(\theta/2-(1-\theta)\bigr)\langle Da,a^2\rangle_M .
+$$
+取 $\theta=2/3$ 使括号恒为零，适用于任意网格上的对应反对称 $D$ 和所有初值。若希望在 $M=3$ 也对所有初值守恒，练习 7.1 的非零因子强制 $\theta/2-(1-\theta)=0$，所以固定 $M=3$ 时已经唯一。均值对任一 $\theta$ 都守恒，并不能决定这个比例。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**解 7.3。** 在连续圆上，$a$ 对应的三角多项式平方为 $(1-\cos4x)/2$，导数只含 $\pm4$，所以 (7.2) 取样为零。$5$ 点网格上 $\cos4x_m=\cos x_m$ 且 $\sin4x_m=-\sin x_m$，故 $D(a^2)_m=\sin x_m/2$，而 $(aDa)_m=\sin4x_m=-\sin x_m$。代回得
+$$
+[F_{\mathrm{c}}(a)]_m=-\tfrac14\sin x_m,\quad
+[F_{\mathrm{a}}(a)]_m=\sin x_m,\quad
+[F_{\mathrm{s}}(a)]_m=\tfrac16\sin x_m.
+$$
+最后一个向量不为零，但 $\sin x_m$ 与 $\sin2x_m$ 在 $5$ 点采样内积下正交：乘积等于 $(\cos x_m-\cos3x_m)/2$，两项平均均为零。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**解 7.4。** 因为 $K\ge2$，$-P_K\partial_x(\sin^2x/2)=-\sin(2x)/2$ 不被截去。它的范数平方是 $1/8$，故一步 Euler 的增量是 $\tau^2/16$，初始能量 $1/4$ 变成 $1/4+\tau^2/16$。对隐式中点，在小步的局部唯一解 $b$ 上，令 $z=(u+b)/2$，有 $E(b)-E(u)=\langle z,b-u\rangle=\tau\langle z,F(z)\rangle=0$。这用到的是中点处仍有能量正交恒等式，而不要求沿时间的近似轨迹等于精确解。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**解 7.5。** 由 $P_K U_0\to U_0$ 在 $L^2$ 中成立，每个近似的能量恒定给出 $E(u_K(t))=E(P_KU_0)\to E(U_0)$。若 $u_K(t)\to U_*(t)$ 强 $L^2$，由反三角不等式范数收敛，便有 $E(U_*(t))=E(U_0)$，与严格下降矛盾。另一方面，$v_K(x)=\sqrt2\sin(Kx)$（$K\ge1$）是一列规范正交实函数，均值皆为零且 $E(v_K)=1/2$。对任意固定 $g\in L^2$，Bessel 不等式使 $\sum_K|\langle v_K,g\rangle|^2<\infty$，于是单项趋零。故弱极限为零、能量也为零，平方能量在弱极限中确实可能丢失。
+
+</div>

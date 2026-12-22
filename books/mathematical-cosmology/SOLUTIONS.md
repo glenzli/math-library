@@ -406,3 +406,116 @@ $$
 **练习 5.5 题解。** 在拼接点左侧，$S_K$ 的值为 $1/\sqrt K$、导数为零，右侧常数具有同一值和导数，故拼接函数为 $C^1$。左侧满足正弦的平方恒等式；右侧导数为零，且 $K D^2=1$，因此平方式在全段成立，连拼接点也成立。但左侧二阶导数的极限为 $-K/\sqrt K=-\sqrt K$，右侧二阶导数恒为零，函数不是 $C^2$。正曲率的光球截面到半球后应开始收缩，不会卡在最大值。定理 5.2 要求二阶关系，在 $\chi$ 坐标即 $D_{\chi\chi}=-KD$，这在右侧常数段显然不成立；对真正的二阶方程从原点初值出发又有唯一解，故不会得到这个拼接。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 令 $\mathbf e_1$ 为第一个坐标方向的单位向量，取
+$$
+\phi=-\frac{4\pi G a^2\overline\mu}{k^2}D(t)\cos(kx_1),\qquad
+\mathbf u=-\frac{a\dot D}{k}\sin(kx_1)\mathbf e_1.
+$$
+因为 $\Delta\cos(kx_1)=-k^2\cos(kx_1)$，势满足 Poisson 方程。速度散度为 $-a\dot D\cos(kx_1)$，故 $-a^{-1}\nabla\cdot\mathbf u=\partial_t\delta$。只余动量方程。其左端是 $-a(\ddot D+2H\dot D)\sin(kx_1)\mathbf e_1/k$，由 (6.3) 等于 $-(4\pi G a\overline\mu D/k)\sin(kx_1)\mathbf e_1$；后者正是 $-a^{-1}\nabla\phi$。这两场均没有零模。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 设 $D=A(t/t_\star)^{2/3}+B(t/t_\star)^{-1}$。给定初值分别化为 $A+B=d$ 与 $\tfrac23 A-B=t_\star e$。解得
+$$
+A=\tfrac35(d+t_\star e),\qquad B=\tfrac15(2d-3t_\star e).
+$$
+当 $e=0$ 且 $d>0$，初始时刻增长支占 $3/5$、衰减支占 $2/5$。开始时两支的斜率一正一负恰好抵消，这不表示增长支的系数为零。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 对线性动量方程取旋度。$H$ 只依赖时间，势梯度的旋度为零，故 $\partial_t\boldsymbol\zeta+H\boldsymbol\zeta=0$。这等价于 $\partial_t(a\boldsymbol\zeta)=0$，所以在固定共动位置上 $\boldsymbol\zeta(t)=a(t_0)\boldsymbol\zeta(t_0)/a(t)$。在固定时刻 $\nabla_{\mathbf r}=a^{-1}\nabla_{\mathbf x}$，均匀 Hubble 流 $H\mathbf r$ 的物理旋度也为零，于是对总物理速度求旋度得到 $a^{-1}\boldsymbol\zeta$，沿对应共动位置按 $a^{-2}$ 衰减。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 由 Poisson 方程，势系数为 $-4\pi G a^2\overline\mu D/|\mathbf k|^2$。背景质量密度满足 $\overline\mu\propto a^{-3}$，固定波矢后势系数只差一个常数便是 $a^{-1}D$。因此增长支 $D\propto a$ 给常量，衰减支 $D\propto a^{-3/2}$ 给 $a^{-5/2}$。前者并不矛盾：源是实际质量密度差 $\overline\mu D$，而共动 Poisson 方程还把物理坐标的二阶导数换成了共动导数，引入因子 $a^2$，两者结合在这个模态里正好抵消。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 乘上 $a^2$ 便得
+$$
+\frac{d}{dt}(a^2\dot D)=4\pi G a^2\overline\mu D.
+$$
+在 $D>0$ 的区间中，右端严格为正，所以若 $a(t_0)^2\dot D(t_0)\ge0$，任何稍晚时刻的 $\dot D$ 都严格为正，只要此前 $D$ 一直为正。假设 $D$ 有第一个零点，零点之前 $D$ 一直增加，因此达到该点前始终不低于 $D(t_0)>0$，由连续性矛盾。故在共同的模型时间区间后段始终严格增加。仅有 $D(t_0)>0$ 不够：纯尘埃的 $D(t)=(t/t_0)^{-1}$ 恒正却严格衰减。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** $dt/dy=(\dot y)^{-1}=\sqrt2\,y/(H_{\mathrm{eq}}\sqrt{1+y})$，在零附近可积。用 $z+1$ 代换积分变量，
+$$
+t(y)=\frac{\sqrt2}{H_{\mathrm{eq}}}\int_0^y\frac{z}{\sqrt{1+z}}\,dz
+=\frac{\sqrt2}{H_{\mathrm{eq}}}
+\left(\tfrac23(1+y)^{3/2}-2\sqrt{1+y}+\tfrac43\right).
+$$
+当 $y\downarrow0$，积分的被积函数与 $z$ 渐近相等，$t(y)\sim (\sqrt2/(2H_{\mathrm{eq}}))y^2$；当 $y\to\infty$，闭式的首项给 $t(y)\sim(2\sqrt2/(3H_{\mathrm{eq}}))y^{3/2}$。取反函数后，因为 $y=a/a_{\mathrm{eq}}$，早期 $a$ 正比于 $t^{1/2}$ 至主阶，晚期为 $t^{2/3}$；这对应辐射和尘埃各自主导背景的情形，而不是在 $y=1$ 突然切换。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 写 $s=\sqrt{1+y}$、$L(y)=\log[(s+1)/(s-1)]$。由 $s'=1/(2s)$，
+$$
+L'=\frac1{2s}\left(\frac1{s+1}-\frac1{s-1}\right)=-\frac1{ys}.
+$$
+再求导：
+$$
+\left(L-\frac{3s}{D_+}\right)'
+=-\frac1{ys}-\frac{3}{2sD_+}+\frac{9s}{2D_+^2}
+=\frac{-D_+^2-(3y/2)D_++(9y/2)s^2}{ysD_+^2}
+=-\frac1{ysD_+^2}.
+$$
+最后一式用 $D_+=1+3y/2$ 和 $s^2=1+y$ 展开即可。$y\to\infty$ 时，$L\to0$ 且 $s/D_+\to0$。因此该函数就是从 $y$ 到无穷远的相应积分，乘回 $D_+$ 得所求式。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 记 $w(y)=1/(y\sqrt{1+y})$。它严格递减，$D_+$ 正，故 (7.2) 直接给 $D_->0$。再记 $R(y)=\int_y^\infty w(z)D_+(z)^{-2}\,dz$。因 $z>y$ 时 $w(z)<w(y)$，有
+$$
+R(y)<w(y)\int_y^\infty(1+3z/2)^{-2}\,dz=\frac{2w(y)}{3D_+(y)}.
+$$
+所以 $D_-'=\tfrac32 R-w(y)/D_+(y)<0$。这一导数不存在从正变负或从负变正的时刻；“衰减支”在此归一化下确实随膨胀一直递减。早期它的对数是 $\log(1/y)$，不能把符号换成 $\log y$ 而仍说这是同一个正基函数。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 因 $y=a/a_{\mathrm{eq}}$，对 $\log a$ 微分就是 $y\,d/dy$。故
+$$
+f(y)=\frac{yD_+'(y)}{D_+(y)}=\frac{3y}{2+3y},\qquad
+f(1)=\tfrac35,\qquad f'(y)=\frac{6}{(2+3y)^2}>0.
+$$
+在 $y\downarrow0$ 与 $y\to\infty$ 分别趋于 $0$ 与 $1$；只有在晚期才渐近到纯尘埃增长率。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 初值要求
+$$
+\begin{pmatrix}D_+(1)&D_-(1)\\D_+'(1)&D_-'(1)\end{pmatrix}
+\binom A B=\binom 1 0.
+$$
+行列式为 $W(1)=-1/\sqrt2$，所以 $A=D_-'(1)/W(1)$，$B=-D_+'(1)/W(1)=3\sqrt2/2$。由练习 7.2，
+$$
+D_-'(1)=\tfrac32\log(3+2\sqrt2)-4/\sqrt2,\qquad
+A=4-\tfrac{3\sqrt2}{2}\log(3+2\sqrt2).
+$$
+具体地，$s(1)=\sqrt2$，对 $D_+L-3s$ 求导得 $D_+' L-D_+/(ys)-3/(2s)$，在 $y=1$ 代入即可。$B\ne0$，所以不是纯增长支；初始斜率为零是两个基解的斜率互相抵消。
+
+</div>

@@ -12,6 +12,8 @@
 4. [用 Krawczyk 盒围住非线性方程组的根](04_krawczyk_boxes_for_nonlinear_systems.md)
 5. [把定积分围在可核对的区间里](05_certified_quadrature_and_refinement.md)
 6. [用近似轨迹和方程缺陷围住初值解](06_picard_tubes_and_defect_bounds.md)
+7. [特征对残差、谱隔离与误差界](07_symmetric_eigenpair_residual_bounds.md)
+8. [Sturm 计数与认证二分](08_sturm_counts_and_certified_bisection.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第七、八章转到实对称矩阵的特征值：先用残差和隔离区间界住误差，再对三对角矩阵用严格计数和二分证明区间里到底有哪几个特征值。

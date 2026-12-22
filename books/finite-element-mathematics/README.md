@@ -12,6 +12,8 @@
 4. [网格缩一半，显式扩散时间步该缩多少](04_courant_element_diffusion.md)
 5. [隐式扩散为什么大步也不会算出负温度](05_backward_euler_lumped_positivity.md)
 6. [一维有限元残差指示量](06_fem_poisson_indicator_1d.md)
+7. [三角形线性单元与局部矩阵](07_triangle_element_matrices.md)
+8. [平面组装、能量误差和离散比较](08_planar_assembly_and_comparison.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第七、八章从一维区间走到二维三角剖分：先算一个单元的矩阵，再组装多边形上的弱方程，区分能量误差和离散最大值原理。

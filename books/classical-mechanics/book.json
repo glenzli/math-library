@@ -44,6 +44,16 @@
       "title": "第六章　正则变换与 Poisson 括号"
     },
     {
+      "id": "small-oscillations-and-normal-modes",
+      "file": "07_small_oscillations_and_normal_modes.md",
+      "title": "第七章　小振动与正规模"
+    },
+    {
+      "id": "action-angle-and-period",
+      "file": "08_action_angle_and_period.md",
+      "title": "第八章　作用量、角变量与振动周期"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

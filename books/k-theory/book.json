@@ -69,6 +69,16 @@
       "title": "第十一章　幂零约化下的 K₁ 与相对行列式"
     },
     {
+      "id": "bundle-homotopy-and-circle-clutching",
+      "file": "12_bundle_homotopy_and_circle_clutching.md",
+      "title": "第十二章　向量丛的同伦不变性与圆周拼接"
+    },
+    {
+      "id": "complex-sphere-clutching-and-k-ring",
+      "file": "13_complex_sphere_clutching_and_k_ring.md",
+      "title": "第十三章　二、三维球面的复向量丛与 K 环"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

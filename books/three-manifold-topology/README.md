@@ -15,6 +15,8 @@
 
 6. [曲面上的主圆丛与拼接 Euler 数](06_circle_bundles_and_clutching_euler_number.md)
 7. [Seifert 纤维化与例外纤维的同调](07_seifert_fibers_and_homology.md)
+8. [挠同调群还缺什么：模整数的链环配对](08_torsion_linking_pairings_and_duality.md)
+9. [从四维的整数交矩阵读出边界的分数链环](09_boundary_linking_and_intersection_matrices.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,6 +25,8 @@
 第一章显式拆开三球面；第二章改换接缝斜率，算出透镜空间的基本群、同调及对角旋转商的边界坐标；第三章把一个实心环面填到给定外部空间上，区分子午线、首选经线与同调读数。第二、三章使用基本群、van Kampen 定理及 Mayer–Vietoris 正合列，可与《代数拓扑与同伦论》并读。第四章从更高属 Heegaard 分割面的两套子午线得到同调交叉矩阵；第五章把曲面沿圆周的单值变换写成映射环面的群关系与同调正合列。第六章把曲面主圆丛的过渡函数化为一个有符号的整数；第七章从 Seifert 实心环面模型的填盘斜率求整系数同调。后续可读不可压缩曲面与三维流形分解。
 
 ## 参考文献
+
+第八、九章从三维挠链环出发，证明其非奇异性，再从四维围填的交矩阵读出边界的分数配对。
 
 - Allen Hatcher，[Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)，第 1、2 章。查基本群的粘合定理、同调正合列及透镜空间的同调背景。
 - Danny Calegari，[3-Manifolds, Chapter 0: Constructions and Examples](https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf)，§1–2。可并读透镜空间、结外部及 Dehn 填充；本书用明确的子午线第一列来消除记号方向的歧义。

@@ -54,6 +54,16 @@
       "title": "第八章　同一张邀请试验表，能支持多少种未观察到的结果"
     },
     {
+      "id": "ancestral-moral-graphs-and-independence",
+      "file": "09_ancestral_moral_graphs_and_independence.md",
+      "title": "第九章　检验两组变量独立，先找它们的祖先"
+    },
+    {
+      "id": "backdoor-adjustment-by-graph-surgery",
+      "file": "10_backdoor_adjustment_by_graph_surgery.md",
+      "title": "第十章　选调整变量，先把处理的出边剪掉"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

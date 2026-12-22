@@ -59,6 +59,16 @@
       "title": "第九章　参数碰到边界时，卡方分布为什么多了一个零点"
     },
     {
+      "id": "two-sided-unbiased-optimal-tests",
+      "file": "10_two_sided_unbiased_optimal_tests.md",
+      "title": "第十章　双侧检验怎样做到两边都好"
+    },
+    {
+      "id": "efficient-score-and-nuisance-parameters",
+      "file": "11_efficient_score_and_nuisance_parameters.md",
+      "title": "第十一章　得分里有多少只是干扰参数在动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

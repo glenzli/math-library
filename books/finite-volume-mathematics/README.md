@@ -12,9 +12,11 @@
 4. [为什么总变差不会因单调推进而增大](04_finite_volume_tv_and_translates.md)
 5. [单调通量如何传递离散熵](05_discrete_entropy_inequality.md)
 6. [从单元平均到周期熵解](06_compactness_and_entropy_convergence.md)
+7. [有限区间里，流入边界的量怎么记账](07_inflow_boundary_and_l1_stability.md)
+8. [用限斜率重构，让前缘少糊一点](08_minmod_reconstruction_and_tvd.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-第六章把变差、时间估计与熵条件接起来，证明周期问题上的收敛。有限区间上的流入边界与高分辨率重构需另行讨论。
+第六章把变差、时间估计与熵条件接起来，证明周期问题上的收敛。第七章在有限区间的常速输运上处理入口通量和 $L^1$ 收敛；第八章以周期 minmod 重构区分单轨总变差、两解收缩与局部精度。非线性边界熵条件与系统情形仍需进一步工具。

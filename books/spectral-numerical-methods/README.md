@@ -11,9 +11,11 @@
 3. [Chebyshev 插值：把角度网格搬到区间上](03_chebyshev_lobatto_interpolation.md)
 4. [Chebyshev 配点：把端点条件和方程分开](04_chebyshev_dirichlet_collocation.md)
 5. [Legendre–Galerkin：用系住端点的基解方程](05_legendre_dirichlet_galerkin.md)
+6. [二次积与消混叠](06_quadratic_products_and_dealiasing.md)
+7. [非线性谱方程与能量](07_burgers_energy_and_split_forms.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-第四章区分样值稳定性和逼近误差，第五章给出能量最佳逼近与矩阵带宽。再往后可比较不同边界条件与高维非周期问题中的离散选择。
+第四章区分样值稳定性和逼近误差，第五章给出能量最佳逼近与矩阵带宽。第六、七章回到周期网格：先把二次积算对，再区分空间守恒、时间积分和激波后的耗散。

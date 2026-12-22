@@ -49,6 +49,16 @@
       "title": "第七章　只有三个旧读数，新颜色还能落在哪些位置"
     },
     {
+      "id": "gamut-projection-and-neutral-rays",
+      "file": "08_gamut_projection_and_neutral_rays.md",
+      "title": "第八章　超出屏幕能显示的范围，最近的颜色怎么找"
+    },
+    {
+      "id": "local-lab-metric-and-quantisation",
+      "file": "09_local_lab_metric_and_quantisation.md",
+      "title": "第九章　一点代码的舍入，会变成多大的色差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -79,6 +79,16 @@
       "title": "第十三章　盒内平面分拆与 MacMahon 乘积"
     },
     {
+      "id": "frobenius-characteristic-and-schur-characters",
+      "file": "14_frobenius_characteristic_and_schur_characters.md",
+      "title": "第十四章　Frobenius 特征与 Schur 特征标"
+    },
+    {
+      "id": "symmetric-group-branching-and-border-strips",
+      "file": "15_symmetric_group_branching_and_border_strips.md",
+      "title": "第十五章　对称群分支与边带特征标"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

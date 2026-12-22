@@ -49,6 +49,16 @@
       "title": "第七章　有限盒的导数怎样找准亚临界的边界"
     },
     {
+      "id": "infinite-cluster-uniqueness-in-lattices",
+      "file": "08_infinite_cluster_uniqueness_in_lattices.md",
+      "title": "第八章　格点上的无限簇为什么至多只有一个"
+    },
+    {
+      "id": "many-infinite-clusters-on-regular-trees",
+      "file": "09_many_infinite_clusters_on_regular_trees.md",
+      "title": "第九章　树上可以同时有无穷多个无限簇"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -44,6 +44,16 @@
       "title": "第六章　用近似轨迹和方程缺陷围住初值解"
     },
     {
+      "id": "symmetric-eigenpair-residual-bounds",
+      "file": "07_symmetric_eigenpair_residual_bounds.md",
+      "title": "第七章　小残差能证明有个特征值，但不一定是你要找的那个"
+    },
+    {
+      "id": "sturm-counts-and-certified-bisection",
+      "file": "08_sturm_counts_and_certified_bisection.md",
+      "title": "第八章　Sturm 计数：用符号区分第几个特征值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

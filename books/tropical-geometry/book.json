@@ -59,6 +59,16 @@
       "title": "第九章　单模细分、Pick 公式与平面光滑性"
     },
     {
+      "id": "graph-divisors-and-reduced-representatives",
+      "file": "10_graph_divisors_and_reduced_representatives.md",
+      "title": "第十章　有限图上的除子与约化代表"
+    },
+    {
+      "id": "graph-divisor-rank-and-riemann-roch",
+      "file": "11_graph_divisor_rank_and_riemann_roch.md",
+      "title": "第十一章　图除子的秩与 Riemann–Roch"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

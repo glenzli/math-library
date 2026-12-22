@@ -44,6 +44,16 @@
       "title": "第六章　一维有限元残差指示量"
     },
     {
+      "id": "triangle-element-matrices",
+      "file": "07_triangle_element_matrices.md",
+      "title": "第七章　一个三角形的三个值怎样决定刚度"
+    },
+    {
+      "id": "planar-assembly-and-comparison",
+      "file": "08_planar_assembly_and_comparison.md",
+      "title": "第八章　平面上把三角形拼起来：能量误差与最大值原理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

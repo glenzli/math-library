@@ -21,6 +21,8 @@
 11. [斜 Schur 函数与乘法的伴随](11_skew_schur_and_hall_adjoint.md)
 12. [Schur 主特殊化与钩内容公式](12_principal_specialization_and_hook_content.md)
 13. [盒内平面分拆与 MacMahon 乘积](13_boxed_plane_partitions_and_macmahon.md)
+14. [Frobenius 特征与 Schur 特征标](14_frobenius_characteristic_and_schur_characters.md)
+15. [对称群分支与边带特征标](15_symmetric_group_branching_and_border_strips.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -28,4 +30,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第六章用 Cauchy 核比较几组对称函数基，第七章用互补子式和转置对合推导竖条乘法与对偶核。第八、九章建立杨表行插入、排列与矩阵 RSK 双射，并给出两条 Cauchy 恒等式的组合证明。第十章将标准表计数变成倒阶乘行列式及直图形的钩长乘积；第十一章用斜杨表读取 Schur 乘法系数，并证明斜 Cauchy 恒等式。第十二章推导 Schur 主特殊化的钩内容公式，第十三章用矩形杨表与下闭集枚举盒内平面分拆。沿第十一章也可继续学习一般 Littlewood–Richardson 系数的杨表计数规则。
+第六章用 Cauchy 核比较几组对称函数基，第七章用互补子式和转置对合推导竖条乘法与对偶核。第八、九章建立杨表行插入、排列与矩阵 RSK 双射，并给出两条 Cauchy 恒等式的组合证明。第十章将标准表计数变成倒阶乘行列式及直图形的钩长乘积；第十一章用斜杨表读取 Schur 乘法系数，并证明斜 Cauchy 恒等式。第十二章推导 Schur 主特殊化的钩内容公式，第十三章用矩形杨表与下闭集枚举盒内平面分拆。第十四章用 Frobenius 特征认出 Schur 函数对应的不可约特征标；第十五章用伴随证明分支规则，用幂和边带乘法递推循环型的特征标值。沿第十一章也可继续学习一般 Littlewood–Richardson 系数的杨表计数规则。

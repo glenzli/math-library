@@ -39,6 +39,16 @@
       "title": "第五章　多块导体的电荷为什么互相对称"
     },
     {
+      "id": "periodic-magnetostatics-and-vector-potential",
+      "file": "06_periodic_magnetostatics_and_vector_potential.md",
+      "title": "第六章　周期空间里的稳恒电流与磁矢势"
+    },
+    {
+      "id": "vacuum-maxwell-energy-and-domain-of-dependence",
+      "file": "07_vacuum_maxwell_energy_and_domain_of_dependence.md",
+      "title": "第七章　真空 Maxwell 方程怎样限制传播速度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

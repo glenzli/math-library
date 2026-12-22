@@ -49,6 +49,16 @@
       "title": "第七章　Seifert 纤维化与例外纤维的同调"
     },
     {
+      "id": "torsion-linking-pairings-and-duality",
+      "file": "08_torsion_linking_pairings_and_duality.md",
+      "title": "第八章　挠同调群还缺什么：模整数的链环配对"
+    },
+    {
+      "id": "boundary-linking-and-intersection-matrices",
+      "file": "09_boundary_linking_and_intersection_matrices.md",
+      "title": "第九章　从四维的整数交矩阵读出边界的分数链环"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

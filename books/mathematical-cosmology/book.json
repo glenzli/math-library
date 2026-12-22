@@ -39,6 +39,16 @@
       "title": "第五章　空间有曲率时，沿光线走多远不等于横着看多大"
     },
     {
+      "id": "comoving-dust-and-linear-growth",
+      "file": "06_comoving_dust_and_linear_growth.md",
+      "title": "第六章　共动尘埃与密度扰动的线性增长"
+    },
+    {
+      "id": "matter-radiation-equality-and-growth",
+      "file": "07_matter_radiation_equality_and_growth.md",
+      "title": "第七章　物质与辐射等密度前后的增长"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

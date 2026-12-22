@@ -402,3 +402,77 @@ $$
 若第二块改用 $(-3,8)$，则 $c_2=-3\mu_2-2\lambda_2$、$h=8\mu_2+5\lambda_2$，送来的子午线是 $17\mu_2+11\lambda_2$。第二章的重参数化将 $q$ 增加 $p$ 而不变同胚型；这里 $17=6+11$，它正是本章 (7.4) 中同时把 $w$ 乘以 $u$ 的选择变化。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 由双线性，$d\,\ell_M(x,y)=\ell_M(dx,y)=0$，所以每个值属于 $\frac1d\mathbb Z/\mathbb Z$，其化简后的分母整除 $d$。另一方面，定理 8.2 的同构把 $x$ 送到阶同为 $d$ 的特征 $\chi$。$\chi$ 的像是有限循环群 $\frac1d\mathbb Z/\mathbb Z$ 的子群；若它的阶为某个 $e<d$，则 $e\chi=0$，与特征的阶为 $d$ 矛盾。故像的阶恰为 $d$，取像中生成元的一个原像 $y$，即得 $\ell_M(x,y)$ 的阶为 $d$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 一个生成元的自配对为 $a/5$ 后，由双线性所有配对值均已确定；特征映射的分子相当于乘 $a\bmod5$，所以非奇异恰在 $a\in\{1,2,3,4\}$。变换生成元为 $k$ 倍只会乘 $k^2$；非零平方是 $1,4$，故两类是 $\{1,4\}$ 与 $\{2,3\}$。反定向令 $a\mapsto -a$，而 $-1=4$ 在这里是平方，故不会改变任一类。这只说明链环配对在这个群上不能单独识别定向反转，不等于存在反定向同胚。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 识别 $\{0,1/2\}\subset\mathbb Q/\mathbb Z$ 为 $\mathbb F_2$ 加法群后，两个配对分别由互换矩阵与单位矩阵表示，两者行列式都在 $\mathbb F_2$ 上非零，故非奇异。第一种的任意向量 $(a,b)$ 自配对为 $(ab+ba)/2=ab\bmod\mathbb Z=0$；第二种的 $(1,0)$ 自配对为 $1/2$。是否所有向量自配对为零在等价下不变，故两者不等价。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 连通和的群是 $\mathbb Z/2\oplus\mathbb Z/3$。两个生成元 $a,b$ 的和有阶 $\operatorname{lcm}(2,3)=6$，恰等于整个群的阶，故它生成循环群。正交直和使交叉配对为零，所以
+$$
+\ell(a+b,a+b)=\ell(a,a)+\ell(b,b)=\frac12+\frac13=\frac56\pmod{\mathbb Z}.
+$$
+其分母为 $6$，也符合该生成元的阶。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 因 $H_0(M)$ 自由，一次上同调均由一阶同调到系数群的同态给出。因此 $H^1(M;\mathbb Q)\cong\mathbb Q$，$H^1(M;\mathbb Q/\mathbb Z)\cong\mathbb Q/\mathbb Z\oplus\mathbb Z/3$；后一个有限分量写成取值于 $\{0,1/3,2/3\}$ 的特征。系数商映射让有理数模整数，且必在挠子群上为零，因此其像是整个第一分量、第二分量零。这个像就是 Bockstein 的核；其像是挠 $H^2(M;\mathbb Z)$，由 Poincaré 对偶同构于 $\mathbb Z/3$。对自由方向的任意特征都可先有理提升，故被 Bockstein 消掉，留下的才是挠配对所用的特征。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** 若新绝对基的第 $j$ 个向量是旧基列向量 $U$ 的第 $j$ 列，双线性交矩阵变为 $Q'=U^{\mathsf T}QU$。相对坐标记录「与每个绝对基向量的配对」，所以同一个相对类的新坐标为 $u'=U^{\mathsf T}u$，另一类同理 $v'=U^{\mathsf T}v$。因此
+$$
+(u')^{\mathsf T}(Q')^{-1}v'
+=u^{\mathsf T}U\,(U^{-1}Q^{-1}U^{-\mathsf T})\,U^{\mathsf T}v
+=u^{\mathsf T}Q^{-1}v.
+$$
+给 $Q$ 加块 $[1]$ 或 $[-1]$ 时，新分量的整数余核为零，故新旧商群自然相同。逆矩阵分块，新增坐标在模整数配对中的贡献也是整数，故配对同构类型不变。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** 由例题 9.3，纤维圈为 $\mathbb Z/7$ 的生成元，其自配对为 $-1/(-7)=1/7$ 模整数。若反转四维流形取向，绝对交数变号，故用相同绝对基重建对偶基后矩阵变为 $[7]$，而边界的向外定向也反转。对偶的相对生成元可以随取向改变而变号，自配对不受生成元变号影响。按式 (9.3) 自配对变为 $-1/7$，恰是第八章的反定向规则。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** 余核有关系 $2u_1+u_2=0$ 与 $u_1+4u_2=0$，消去 $u_2$ 得 $7u_1=0$，故是 $\mathbb Z/7$ 且以 $u_1$ 生成。$\det Q=7$，$Q^{-1}=\frac17\begin{pmatrix}4&-1\\-1&2\end{pmatrix}$，所以 $\ell(u_1,u_1)=-4/7$ 模整数。反定向自同胚若存在，会将生成元变成 $ku_1$ 并使配对变号；由于 $4$ 与 $7$ 互素，这要求 $k^2\equiv-1\bmod7$。模 $7$ 的非零平方为 $1,2,4$，不含 $6$，故不存在这样的自同胚。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** $Q\mathbb Z^2=m\mathbb Z^2$，故边界群为 $(\mathbb Z/m)^2$。逆矩阵是 $\frac1m\begin{pmatrix}0&1\\1&0\end{pmatrix}$，配对取其负的模整数值，即 $((a,b),(c,d))\mapsto-(ad+bc)/m$。当 $m=2$ 时每个向量的自配对为 $-ab$，在模整数后都为零。对 $Q'=\operatorname{diag}(2,2)$，群同样为 $(\mathbb Z/2)^2$，但第一个生成元自配对为 $-1/2\ne0$，所以两份配对不等价。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** $W$ 缩到 $S^2\times\{0\}$，该零截面的法丛平凡、自交为零，故 $Q=[0]$。边界为 $S^2\times S^1$，其一阶同调为 $\mathbb Z$；也正等于零矩阵的余核。此时不存在 $Q^{-1}$，且边界的一阶同调不是全挠群。举例说，自由生成元的任意正倍数仍非零，不能为它取式 (8.1) 的整数填充链；本例挠子群为零，挠配对当然平凡。由此可见，长正合列给出的余核表示不需要 $\det Q\ne0$，但从整个余核直接使用逆矩阵则需要这一条件。
+
+</div>

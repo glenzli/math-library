@@ -665,3 +665,90 @@ $$
 这里的理想 $5\mathbb Z$ 不是幂零的；例如 $1+5=6$ 模 $5$ 是单位，但在 $\mathbb Z$ 中不是单位，不能用有限几何和给出逆。这正是命题 11.1 中“随便提升两个互逆矩阵，再将误差取逆”不能执行的地方。另一方面，对任一初等矩阵 $e_{ij}(\bar a)$，任选一个整数代表 $a$，$e_{ij}(a)$ 就是可逆且为初等的提升。目标中缺失的是行列式等于 $2$ 的类，而初等矩阵全处于行列式为 $1$ 的部分，这两点不矛盾。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** 写 $c=\cos\theta,\ s=\sin\theta$，则
+$$
+P-Q_\theta=\begin{pmatrix}s^2&-cs\\-cs&-s^2\end{pmatrix},\qquad
+(P-Q_\theta)^2=s^2 I .
+$$
+此矩阵自伴，故其算子范数为 $|s|$。横轴单位向量 $(1,0)$ 被 $Q_\theta$ 送到 $c(c,s)$，所以限制恰在 $c=0$ 时不是同构。此刻 $|s|=1$，所以把 $\|P-Q\|<1$ 换成 $\|P-Q\|\le1$ 会错误地包含两条正交直线的例子。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 有 $p\circ i=\mathrm{id}_{S^1}$，而 $i\circ p:(z,w)\mapsto(z,0)$ 与恒等映射由 $(z,w)\mapsto(z,tw)$ 同伦。定理 12.2 给 $p^*i^*E\cong E$；另一方向，对任一 $S^1$ 上的丛 $B$ 有 $i^*p^*B\cong B$。所以两拉回在丛同构类上互逆，且保直和，延伸后也在实 K 群上互逆。取相应基点 $1$ 和 $(1,0)$，这两个同态保虚秩，遂给约化群间的同构
+$$
+\{0,\mu\}\xrightarrow{\ p^*\ }\{0,p^*\mu\}.
+$$
+其逆为 $i^*$，并由 $i^*p^*\mu=\mu\ne0$ 知 $p^*\mu$ 确为非零的二阶元。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 若 $g$ 延拓成 $G$ 在 $D_+$ 上的矩阵函数，取 $A_+=G^{-1},\,A_-=I$。赤道上 $A_+g=I A_-$，由 (12.2) 得 $E_g\cong E_I$，而恒等拼接给平凡丛。
+
+反之，若 $E_g$ 平凡，则命题 12.3 给 $A_+,A_-$ 使赤道上 $A_+g=A_-$。将 $D_-$ 与 $D_+$ 用保持赤道逐点不变的半球反射识别，可以把两者看成同一个圆盘上的矩阵函数。其乘积 $A_+^{-1}A_-$ 在整个圆盘上连续可逆，并在边界等于 $g$。这个论证不要求实可逆群道路连通。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** $\det G=-2$，$\det H=-4$，同为负。因此按第十二章的端点拼接分类，两者同构，且各自同构于 $M\oplus\varepsilon^2$。它们的直和由块对角矩阵拼接，行列式是 $(-2)(-4)=8>0$，所以该秩六丛平凡。各自相对平凡秩三丛的虚差都为 $[M]+2[\varepsilon^1]-3[\varepsilon^1]=\mu$，它非零，但两份相加为零。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 把 $M$ 写成 $\mathbb R\times\mathbb R$ 的商，其中 $(s,v)\sim(s+1,-v)$，底空间坐标为 $e^{2\pi i s}$。拉回的底圆周用 $t\in[0,1]$ 表示，映像的连续抬升可取 $s=dt$。沿 $t$ 此段的固定实纤维坐标在首尾识别时，从 $s=0$ 到 $s=d$ 经过 $d$ 次符号变换，总矩阵为 $(-1)^d$。负整数时逆变换仍是乘 $-1$，故同一公式成立；$d=0$ 时确实只有同一固定纤维。于是 $p_d^*M$ 在奇 $d$ 时为 $M$，在偶 $d$ 时平凡。由于平凡线丛的拉回仍平凡，$p_d^*\mu=(d\bmod2)\mu$。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解答。** 三个线丛分别是 $L_3,L_{-5},L_2$，其绕数都非零，所以各自不平凡。它们的直和绕数 $3-5+2=0$，秩为 $3$，故由第十三章的分类同构于 $\varepsilon^3$。最后一项改为 $z^4$ 后，绕数是 $3-5+4=2$，故新丛同构于 $L_2\oplus\varepsilon^2$，并不平凡。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解答。** 令 $g_t(z)=\begin{pmatrix}z^2&1-t\\0&z^{-1}\end{pmatrix}$，则各时刻的行列式都为 $z\ne0$。终点是块对角拼接，给 $L_2\oplus L_{-1}$。所以秩为 $2$、绕数为 $1$，其标准形式为 $L_1\oplus\varepsilon^1$，其类为 $2[\varepsilon^1]+\beta$。添平凡丛只改变秩，不改变行列式绕数，因此不能变成平凡丛。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解答。** 分配张量积，实际丛有分解
+$$
+E\otimes F\cong L_{-1}\oplus L_2\oplus L_{-3}^{\oplus 2}\oplus\varepsilon^2 .
+$$
+各因子都是线丛或平凡线的和，所以秩为 $1+1+2+2=6$，绕数为 $-1+2-6=-5$。另一方面，$[E]=3+2\beta$，$[F]=2-3\beta$，用 $\beta^2=0$ 相乘得 $[E\otimes F]=6-5\beta$，两算法一致。按实际丛分类，标准形式为 $L_{-5}\oplus\varepsilon^5$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解答。** 把 $L_n$ 拉回时，两个半球仍有对应的原标架；赤道的拼接因子由 $z^n$ 变成 $(z^d)^n=z^{dn}$。所以 $s_d^*L_n\cong L_{dn}$，并有 $s_d^*(3[L_{-2}]-2[\varepsilon^1])=3[L_{-2d}]-2[\varepsilon^1]=1-6d\,\beta$。若 $d=0$，拼接因子恒等，拉回的线丛变平凡，虚类只剩秩一部分。这里整张悬挂映射并非常值：它还沿南北方向经过一条经线；去掉的是绕数，不是把底空间上的全部点缩成一个点。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解答。** $g^*=-g$，且对任一点，
+$$
+g^2=-(x^2+y^2+z^2)I=-I,\qquad \operatorname{tr}g=0,\qquad \det g=1 .
+$$
+所以 $g^*g=I$，确为 $SU(2)$ 值映射。置
+$$
+G_t=\cos(\pi t/2)\,g+\sin(\pi t/2)\,I .
+$$
+记 $c=\cos(\pi t/2),s=\sin(\pi t/2)$，则 $G_t^*G_t=(-cg+sI)(cg+sI)=(c^2+s^2)I=I$，并有 $\det G_t=s^2+sc\operatorname{tr}g+c^2\det g=1$。故同伦全程仍在 $SU(2)$ 中，端点依次为 $g,I$。这直接将对应拼接丛化为平凡丛。
+
+</div>

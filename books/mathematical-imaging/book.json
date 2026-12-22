@@ -39,6 +39,16 @@
       "title": "第五章　一维总变差：把累计读数穿进一根细绳"
     },
     {
+      "id": "poisson-counts-and-nonnegative-likelihood",
+      "file": "06_poisson_counts_and_nonnegative_likelihood.md",
+      "title": "第六章　数到的是几个光子，为什么不先做最小二乘"
+    },
+    {
+      "id": "photon-allocation-and-multiplicative-em",
+      "file": "07_photon_allocation_and_multiplicative_em.md",
+      "title": "第七章　把计数分给可能的来源，再改一次亮度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

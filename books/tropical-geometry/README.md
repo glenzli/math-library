@@ -16,6 +16,8 @@
 7. [热带折线上的点怎样提升回代数曲线](07_puiseux_valuations_and_initial_form_lifting.md)
 8. [平面热带曲线的有界骨架与亏格](08_plane_tropical_skeletons_and_genus.md)
 9. [单模细分、Pick 公式与平面光滑性](09_unimodular_subdivisions_pick_and_smoothness.md)
+10. [有限图上的除子与约化代表](10_graph_divisors_and_reduced_representatives.md)
+11. [图除子的秩与 Riemann–Roch](11_graph_divisor_rank_and_riemann_roch.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,4 +25,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第八章用有界骨架和 Newton 细分计亏格、分辨边界权重；第九章证明 Pick 公式，以正则单模剖分实现光滑的最大亏格。沿第七章另可研究首项有重根时的 Puiseux 提升，以及适当改变代数方程的系数时怎样实现非横交位置的稳定重数。
+第八章用有界骨架和 Newton 细分计亏格、分辨边界权重；第九章证明 Pick 公式，以正则单模剖分实现光滑的最大亏格。第十章证明有限图除子的约化代表唯一性；第十一章用顶点序证明图除子的 Riemann–Roch 公式。沿第七章另可研究首项有重根时的 Puiseux 提升，以及适当改变代数方程的系数时怎样实现非横交位置的稳定重数。

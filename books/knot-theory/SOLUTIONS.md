@@ -496,3 +496,84 @@ $$
 跨度 $4$ 要求至少两个把手；标准二股闭图有五次交换、平滑得到两个圆（每个位置平滑后保持原位），故构造曲面的亏格为 $(1-2+5)/2=2$。由上下界，$g(T(2,5))=2$。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解。** $B=\begin{pmatrix}4&1\\1&-2\end{pmatrix}$，其二次型是
+$$
+4x^2+2xy-2y^2=4(x+y/4)^2-\frac94\,y^2.
+$$
+换元可逆，故恰有一正一负，签名为 $0$。这里 $g=1$、$\det B=-9$，由 (8.2) 在 $t=-1$ 处得到 $\Delta(-1)=(-1)^1\det B=9$。果然其符号为 $+1=(-1)^{0/2}$。负的 $\det B$ 不等于负的 $\Delta(-1)$，中间有归一化的因子 $(-1)^g$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解。** 旧坐标取 $(x,y)$，扩增后两坐标记作 $(a,b)$。由于 $u+v=(1,2)^{\mathsf T}$，新二次型是
+$$
+2x^2+2xy+2y^2+2a(x+2y)+14a^2+2ab.
+$$
+改用 $b'=b+x+2y+7a$，后面三项合为 $2ab'$。旧块的二次型为 $2(x+y/2)^2+\frac32 y^2$，有两个正方向；新块 $2ab'$ 可写成 $\tfrac12(a+b')^2-\tfrac12(a-b')^2$，一正一负。故扩增后三项指标按正、负、零排序是 $(3,1,0)$，签名仍为 $2$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解。** 反向和镜像分别给
+$$
+V^{\mathsf T}=\begin{pmatrix}3&1\\2&1\end{pmatrix},\qquad
+-V^{\mathsf T}=\begin{pmatrix}-3&-1\\-2&-1\end{pmatrix}.
+$$
+原对称型的矩阵 $B=\begin{pmatrix}6&3\\3&2\end{pmatrix}$ 的二次型可写成 $6(x+y/2)^2+\frac12y^2$，所以正定，签名 $2$。反向时仍是 $B$，签名仍为 $2$；镜像时为 $-B$，签名 $-2$。三份 Seifert 矩阵的行列式都是 $1$，因为转置不改行列式，给两行同时取负也不改变它；一个行列式读数无法分辨对称二次型是两正还是两负。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解。** 记 $\delta=t^{-1}-1+t$。由于镜像保留 $\Delta$ 而连通和使其相乘，两份多项式都是 $\delta^2$。签名则分别为 $-2-2=-4$ 与 $-2+2=0$，故这两个结不同。两种连通和都可用两张属一曲面做边界连通和，给属二曲面；另一方面，$\delta^2$ 的最低与最高幂分别为 $-2,2$，系数均为 $1$，跨度为 $4$，故 (8.4) 要求亏格至少为 $2$。所以两者亏格都恰为 $2$。签名界对第一种单独已足够，对第二种却要用多项式跨度。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解。** 对任意 $x\in E$，有 $x^{\mathsf T}Bx=2x^{\mathsf T}Vx=0$。由定理 9.2 的证明，$B$ 无核，把全空间正交分解成正特征空间 $P$ 与负特征空间 $N$。若 $x\in E$ 向 $P$ 投影为零，则 $x\in N$；$x\ne0$ 会使 $x^{\mathsf T}Bx<0$，矛盾。因此 $E\to P$ 单射，$\dim P\ge g$。交换正负得到 $\dim N\ge g$。二者维数和为 $2g$，故均为 $g$，签名为零。这个结论只用了矩阵中确有这么大的零子空间，不从签名为零反推原 Seifert 形式存在这样的子空间。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 当 $\omega=i$，$1-\overline\omega=1+i,\ 1-\omega=1-i$，所以
+$$
+H_V(i)=\begin{pmatrix}4&1+i\\1-i&2\end{pmatrix}.
+$$
+迹为 $6$，行列式为 $8-|1+i|^2=6>0$。实特征值同号，且和为正，故两正、无负无零，签名 $2$、零指标 $0$。$H_V(-i)=\overline{H_V(i)}$，取特征向量的共轭保持实特征值，所以不用重算。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** $\det V=-2$，所以 $D_V(t)=-2(1-t)^2+t=-(2t-1)(t-2)$。两个根是 $1/2,2$，都不在单位圆。由定理 10.2，去掉 $1$ 的单位圆是一个连通弧，签名其上常值；靠近 $1$ 的签名为零，故处处为零。也可直接在 (10.7) 中用 $d=-2$：对 $0<\rho\le4$，$\rho(-2\rho-1)<0$，所以矩阵一正一负，零指标为零、签名也为零。这两条计算分别看了多项式的根与 Hermitian 矩阵的行列式。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 这里 $d=2,\ a+b=3$，阈值在 $2\rho=1$，即 $\cos\theta=3/4$。取 $\theta_c=\arccos(3/4)\in(0,\pi)$。在 $\theta_c<\theta<2\pi-\theta_c$ 内有 $\rho>1/2$，两方向均为正，故 $(\sigma,\eta)=(2,0)$。在 $0<\theta<\theta_c$ 或 $2\pi-\theta_c<\theta<2\pi$ 内，行列式为负，故 $(\sigma,\eta)=(0,0)$。两个端点行列式为零、迹为正，故 $(\sigma,\eta)=(1,1)$：逆时针越过上半圆的端点，签名从 $0$ 升为 $2$。行列式的角度导数为 $(4\rho-1)2\sin\theta$；根处它等于 $2\sin\theta\ne0$。由 (10.5) 的非零因子以及复参数导数 $i e^{i\theta}\ne0$，这两处也都是 $\Delta$ 的单根。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 在 $\omega=-1$ 时 $\rho=4$。$K$ 的 $d=2$、迹系数 $3>0$，故签名为 $2$；$T^{\rm mir}$ 由例题 10.3 也为 $2$。取 $\operatorname{Re}\omega=5/8$ 时，$\rho=2-2(5/8)=3/4$。对 $K$ 有 $d\rho=3/2>1$，签名为 $2$；对 $T^{\rm mir}$ 有 $d=1$、$d\rho=3/4<1$，签名为 $0$。这样单位圆上另一个位置给出两种不同的值，即使经典签名读数完全相同。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 命题 9.3 给 $\Delta_J=(t^{-1}-1+t)^2$，在 $\omega=e^{\pm i\pi/3}$ 有两个二重根。取镜像使签名取反而零指标不变，且两项在连通和下相加，所以 $\sigma_J$ 恒为 $0$，包括两个根处；$\eta_J$ 在这两个根处为 $2$，其余位置为 $0$。因此有根并且真的有零方向，也可能没有签名跳跃；此处一正一负的两次过零彼此抵消。若每处都是单根，则定理 10.2 的一维核和行列式变号会排除这种抵消。
+
+</div>
