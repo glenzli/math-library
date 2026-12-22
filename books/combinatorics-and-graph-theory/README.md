@@ -16,6 +16,8 @@
 8. [概率方法与删点修正](08_probabilistic_method_and_alteration.md)
 9. [有限区组设计中的双重计数](09_double_counting_and_finite_design_obstructions.md)
 10. [树上的匹配与顶点覆盖](10_edge_matchings_in_trees.md)
+11. [Ramsey 数与随机边着色](11_ramsey_numbers_and_random_colorings.md)
+12. [反链与对称链分解](12_antichains_and_symmetric_chain_decompositions.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -31,5 +33,5 @@
 1. 图着色与平面图
 2. 匹配与覆盖
 3. 生成函数
-4. 极值集合族与图
-5. 概率方法与 Ramsey 理论
+4. 极值集合族与图：从反链扩展到等大小的相交族
+5. 概率方法与 Ramsey 理论：从双色递推扩展到多色问题

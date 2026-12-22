@@ -1,6 +1,6 @@
 # 双有理几何
 
-本书从具体例子进入双有理几何，逐步建立定义与基本结论。
+从平面曲线的切方向与严格变换出发，理解理想爆破如何提升映射，再用二次 Cremona 变换把三点爆破和三条边的收缩放进同一张图。
 
 当前版本为扩写中的阶段稿。
 
@@ -11,11 +11,14 @@
 3. [尖点变光滑以后为什么还要再吹起](03_blowup_sequential_embedded_curve.md)
 4. [为什么本来相切的两条分支吹起后更容易分开](04_transverse_branches_blowup.md)
 5. [吹起例外曲线的法丛](05_exceptional_divisor_normal_bundle.md)
+6. [理想的爆破与唯一提升](06_ideal_blowups_and_universal_property.md)
+7. [把二次 Cremona 变换解成两个投影](07_quadratic_cremona_and_its_resolution.md)
+
+8. [点爆破怎样改写典范除子](08_canonical_divisors_and_point_blowups.md)
+9. [总拉回与严格变换的交数](09_intersection_pairing_on_blowups.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-各章从所需先修与可检验的例子出发。
-
-下一批章节依学科主线安排如下。
+接下来可以研究两个光滑射影曲面之间的双有理映射，怎样通过两边的共同爆破空间比较；再看哪些曲线可以收缩到光滑点，以及最小模型为何不等于任意选择一条负自交曲线。

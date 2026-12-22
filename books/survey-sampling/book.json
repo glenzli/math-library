@@ -29,6 +29,16 @@
       "title": "第三章　只知道总体边际时怎样校准调查权重"
     },
     {
+      "id": "stratified-sampling-and-integer-allocation",
+      "file": "04_stratified_sampling_and_integer_allocation.md",
+      "title": "第四章　分层抽样：分别估计，再分配名额"
+    },
+    {
+      "id": "two-stage-cluster-sampling-and-variance",
+      "file": "05_two_stage_cluster_sampling_and_variance.md",
+      "title": "第五章　先抽群，再抽单位：两阶段设计的方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

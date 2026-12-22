@@ -11,6 +11,10 @@
 3. [平方积分与 Parseval 恒等式](03_l2_parseval_and_projections.md)
 4. [平移连续性与近似恒等核](04_translation_continuity_and_approximate_identities.md)
 5. [Fejér 和与一致收敛](05_fejer_sums_and_uniform_convergence.md)
+6. [实线上的 Fourier 变换与卷积](06_real_line_fourier_transform_and_convolution.md)
+7. [Fourier 反演与 Plancherel 定理](07_fourier_inversion_and_plancherel.md)
+8. [极大函数、弱型估计与 Lebesgue 点](08_maximal_functions_and_lebesgue_points.md)
+9. [Calderón–Zygmund 分解与 Hilbert 变换](09_calderon_zygmund_decomposition_and_hilbert_transform.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -23,8 +27,6 @@
 
 下一批章节依学科主线安排如下。
 
-1. 实线 Fourier 变换与卷积
-2. Plancherel 与反演
-3. 极大函数和弱型界
-4. 局部化、波包及几何测度
-5. 近年调和分析专题（与 Kakeya 导读并读）
+1. 更高维的奇异积分与权估计
+2. 局部化、波包及几何测度
+3. 近年调和分析专题（与 Kakeya 导读并读）

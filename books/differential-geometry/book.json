@@ -59,6 +59,26 @@
       "title": "第九章　坐标域中的测地线"
     },
     {
+      "id": "curvature-and-sectional-curvature",
+      "file": "10_curvature_and_sectional_curvature.md",
+      "title": "第十章　曲率张量与截面曲率"
+    },
+    {
+      "id": "geodesic-variations-and-jacobi-fields",
+      "file": "11_geodesic_variations_and_jacobi_fields.md",
+      "title": "第十一章　测地线变分与 Jacobi 场"
+    },
+    {
+      "id": "exponential-map-and-normal-neighborhoods",
+      "file": "12_exponential_map_and_normal_neighborhoods.md",
+      "title": "第十二章　指数映射、法坐标与局部最短路"
+    },
+    {
+      "id": "completeness-and-hopf-rinow",
+      "file": "13_completeness_and_hopf_rinow.md",
+      "title": "第十三章　测地完备、距离完备与 Hopf–Rinow 定理"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

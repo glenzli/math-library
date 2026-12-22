@@ -64,6 +64,36 @@
       "title": "第十章　格点 Eisenstein 级数"
     },
     {
+      "id": "gaussian-integers-and-two-squares",
+      "file": "11_gaussian_integers_and_two_squares.md",
+      "title": "第十一章　高斯整数与两平方和"
+    },
+    {
+      "id": "gaussian-theta-and-euler-factors",
+      "file": "12_gaussian_theta_and_euler_factors.md",
+      "title": "第十二章　高斯格子的 theta 级数与 Euler 因子"
+    },
+    {
+      "id": "hecke-operators-and-coefficients",
+      "file": "13_hecke_operators_and_coefficients.md",
+      "title": "第十三章　Hecke 算子与系数乘法"
+    },
+    {
+      "id": "eigenforms-and-l-series",
+      "file": "14_eigenforms_and_l_series.md",
+      "title": "第十四章　特征模形式与整体 L 级数"
+    },
+    {
+      "id": "frobenius-and-artin-local-factors",
+      "file": "15_frobenius_and_artin_local_factors.md",
+      "title": "第十五章　Frobenius 置换与 Artin 局部因子"
+    },
+    {
+      "id": "class-group-theta-and-the-cubic",
+      "file": "16_class_group_theta_and_the_cubic.md",
+      "title": "第十六章　类群 theta 级数与一个三次式的模形式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

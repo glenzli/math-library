@@ -12,6 +12,8 @@
 4. [正则语言的抽引引理](04_pumping_lemma_for_regular_languages.md)
 5. [上下文无关文法与推导树](05_context_free_grammars_and_derivation_trees.md)
 6. [上下文无关文法的 Chomsky 范式](06_chomsky_normal_form.md)
+7. [CYK：逐段填表，找回整棵推导树](07_cyk_membership_and_parse_trees.md)
+8. [上下文无关语言的抽引与正则限制](08_context_free_pumping_and_regular_intersection.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,9 +21,7 @@
 
 与计算逻辑、组合数学、形式化数学中的归纳对象和证明阅读连接。
 
-下一批章节依学科主线安排如下。
+后续可从两条主线继续：
 
-1. 非确定有限自动机与等价性
-2. 语法、递归与简单程序语义
-3. 类型系统与正确性证明
-4. 数值和符号计算的数学接口
+1. 下推自动机、与上下文无关文法的等价，以及歧义和确定性的区别。
+2. 语法递归、简单程序语义、类型系统与正确性证明。

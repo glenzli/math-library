@@ -12,6 +12,8 @@
 4. [什么时候一个可数模型能避开某种元素](04_type_omission_countable_henkin.md)
 5. [什么样的可数模型能从有限片段一步一步拼出同构](05_atomic_theory_back_and_forth.md)
 6. [紧致性与无限图着色](06_compactness_finite_coloring.md)
+7. [超积：用指标集传递公式真值](07_ultraproducts_and_los_theorem.md)
+8. [超积如何实现一整列条件](08_countable_saturation_and_ultrapowers.md)
 
 [习题解答](SOLUTIONS.md)
 

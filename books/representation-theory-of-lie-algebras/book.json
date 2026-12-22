@@ -19,6 +19,16 @@
       "title": "第一章　李代数表示论的对象与第一个例子"
     },
     {
+      "id": "highest-weights-and-polynomial-modules",
+      "file": "02_highest_weights_and_polynomial_modules.md",
+      "title": "第二章　最高权与不可约的多项式模"
+    },
+    {
+      "id": "complete-reducibility-and-tensor-products",
+      "file": "03_complete_reducibility_and_tensor_products.md",
+      "title": "第三章　完全可约性与张量积分解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

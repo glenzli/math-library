@@ -76,3 +76,134 @@ $$
 第二个等号使用 $m(a_i,a_i)=e^{a_i}$、$\sum_i p_i=1$ 和 $\sum_i p_i b_{ii}=\mu$。所有权重都严格为正，故两部分均非负。若总和为零，第一部分要求每个 $b_{ii}=\mu$，第二部分要求每个非对角元为零，所以 $B=\mu I_n$。反过来，实标量矩阵使这两部分都为零，故等号成立。
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 题解。** $A=aI$ 时 $\rho_A=I/n$。两段幂都是标量矩阵，所以 $\Omega_{\rho_A}(B)=B/n$。中心化为 $B^\circ=B-\operatorname{Tr}(B)I/n$，相应的密度微分与 Hessian 是
+$$
+D\rho_A[B]=\frac{B^\circ}{n},\qquad
+D^2F(A)[B,C]=\frac1n\operatorname{Tr}(B^\circ C^\circ).
+$$
+给定迹零的 $U$，取 $B=nU$，其普通迹为零，也就自动 $\rho_A$-中心化，且其状态微分为 $U$。其他产生同一微分的矩阵正是 $nU+bI$。当 $n=1$ 时迹零方向只能是零，这些式子依然成立。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 题解。** 先算 $\langle B\rangle_\rho=(1/2)-(1/4)=1/4$。对角部分在两种方差中的贡献相同，为
+$$
+\frac12\cdot1^2+\frac14\cdot(-1)^2-\left(\frac14\right)^2=\frac{11}{16}.
+$$
+位置 $2,3$ 的两个非对角元对应的是相同特征值 $1/4$，故两种方差都给这两个位置总贡献 $1/2$。位置 $1,2$ 的两个非对角元在 Hessian 中用对数平均，合计 $2(1/2-1/4)/\log2=1/(2\log2)$；通常方差用算术平均，合计 $1/2+1/4=3/4$。因此
+$$
+D^2F(A)[B,B]=\frac{19}{16}+\frac1{2\log2},\qquad
+\operatorname{Tr}(\rho(B^\circ)^2)=\frac{31}{16}.
+$$
+删去 $1,2$ 之间的两项后，两者都剩 $19/16$。剩下的非对角元只在特征值 $1/4$ 的同一特征子空间内混合方向，所以矩阵现在与 $\rho$ 交换。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 题解。** 按命题 2.2 除以对数平均。两对角位置分别除以 $2/3,1/3$，非对角位置除以 $1/(3\log2)$，故
+$$
+B=\begin{pmatrix}
+3/2&3\mathrm i\log2\\-3\mathrm i\log2&-3
+\end{pmatrix}.
+$$
+它满足 $\operatorname{Tr}(\rho B)=(2/3)(3/2)+(1/3)(-3)=0$，但普通迹为 $-3/2$。要改成通常的迹零，需加上 $(3/4)I$：
+$$
+B_{\mathrm{tr0}}=\begin{pmatrix}
+9/4&3\mathrm i\log2\\-3\mathrm i\log2&-9/4
+\end{pmatrix}.
+$$
+加标量不改变状态微分，故两者都产生 $U$。两种中心化分别用权重 $(2/3,1/3)$ 和等权 $(1/2,1/2)$，在这个例子里选出的代表不同。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 题解。** 对 $0\le t\le1$，$\|A+tB\|\le(1-t)\|A\|+t\|A+B\|\le R$。因 $A+tB$ 自伴，特征值在 $[-R,R]$ 内，所以其 Gibbs 权重 $p_i$ 不小于 $e^{-R}/(ne^R)=e^{-2R}/n$。对数平均 $\ell(p_i,p_j)$ 是两权重的几何插值的积分，亦至少为 $e^{-2R}/n$。由式 (2.5)，
+$$
+D^2F(A+tB)[B,B]\ge \frac{e^{-2R}}n\,\|B-\langle B\rangle_{\rho_{A+tB}}I\|_{\mathrm{HS}}^2
+\ge\frac{e^{-2R}}n\,\|B\|_{\mathrm{HS}}^2.
+$$
+最后一步用到 $\operatorname{Tr}B=0$：对任意实数 $b$，$\operatorname{Tr}(B-bI)^2=\operatorname{Tr}(B^2)+nb^2$。对 $g(t)=F(A+tB)$ 用积分余项，
+$$
+g(1)-g(0)-g'(0)=\int_0^1(1-t)g''(t)\,dt
+\ge\frac{e^{-2R}}{2n}\|B\|_{\mathrm{HS}}^2.
+$$
+从 $g'(0)=DF(A)[B]$ 得所求。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 题解。** 在自伴矩阵的实向量空间上，$\operatorname{Tr}(C_0\Omega_\rho(B_0))$ 是一个正定内积：由式 (2.5) 的谱权重表达式（不作中心化）可知它实、对称、正定。对 $B^\circ,C^\circ$ 用 Cauchy–Schwarz 不等式，得到所求界。等号恰在这两个中心化矩阵实线性相关时成立，包含一个为零的情形。这等价于两个方向在模去标量矩阵后线性相关。
+
+题给两个矩阵都是纯非对角，已经 $\rho$-中心化。若 $p_1,p_2$ 是占据权重，两种自响应均为 $2\ell(p_1,p_2)>0$。交叉项的两个非对角贡献分别为 $-\mathrm i\,\ell(p_1,p_2)$ 和 $\mathrm i\,\ell(p_1,p_2)$，相加为零。每个方向都能读到自身的响应，却不必读到另一个方向的响应。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** $\sigma$ 是秩一正交投影，特征值为 $1,0$，故 $S(\sigma)=0$。它在 $\rho$ 的对角基里的两个对角元均为 $1/2$，所以
+$$
+D_{\mathrm{rel}}(\sigma\Vert\rho)
+=-\tfrac12\log(2/3)-\tfrac12\log(1/3)
+=\tfrac12\log(9/2).
+$$
+这里零特征值只在 $\operatorname{Tr}\sigma\log\sigma$ 中贡献 $0$，不需要把 $\log\sigma$ 定为一个矩阵。取 $A=\log\rho$，因 $\operatorname{Tr}e^A=1$，有 $F(A)=0$。候选的变分值为 $\operatorname{Tr}(\sigma A)+0=\frac12\log(2/3)+\frac12\log(1/3)$，与最大值的差正好是上面的相对熵。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 令 $\beta=\log((1-e)/e)$。在 $A=-\beta H$ 处，
+$$
+\rho_A=\frac{\operatorname{diag}(1,e^{-\beta})}{1+e^{-\beta}}
+=\operatorname{diag}(1-e,e),
+$$
+所以 $\operatorname{Tr}(\rho_A H)=e$。对任何可行 $\sigma$，$\operatorname{Tr}(\sigma A)=-\beta e$ 都是同一个常数，故在可行类中最大化 $S(\sigma)$ 等价于最大化式 (3.2) 的目标。由全体密度矩阵上的唯一最大元结论，$\rho_A$ 已可行，因此也是约束问题的唯一最大元，无需预先把非对角候选排除。最大熵为 $-(1-e)\log(1-e)-e\log e$。
+
+当 $e=0$ 或 $e=1$ 时，迹和能量条件已固定两个对角元为 $(1,0)$ 或 $(0,1)$。半正定性给 $|\sigma_{12}|^2\le\sigma_{11}\sigma_{22}=0$，于是各自只有一个可行态，都是熵为零的纯基态，不能由有限 $\beta$ 的 Gibbs 分布精确得到。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** $F(0)=\log2$、$F(tB)=\log(2\cosh t)$，且 $\operatorname{Tr}(\rho_0 B)=0$、$\operatorname{Tr}(\rho_{tB}B)=\tanh t$。因此先在 $0$ 点线性化、再在 $tB$ 点线性化，分别得到
+$$
+D_{\mathrm{rel}}(\rho_A\Vert\rho_{A+tB})=\log\cosh t,\qquad
+D_{\mathrm{rel}}(\rho_{A+tB}\Vert\rho_A)=t\tanh t-\log\cosh t.
+$$
+由 $\cosh t=1+t^2/2+t^4/24+O(t^6)$ 得 $\log\cosh t=t^2/2-t^4/12+O(t^6)$，由 $\sinh t/\cosh t=t-t^3/3+O(t^5)$ 得逆序为 $t^2/2-t^4/4+O(t^6)$。二者的二阶项都为 $t^2/2$，与均匀态下 $D^2F(A)[B,B]=\operatorname{Tr}(B^2)/2=1$ 一致。相同的二阶响应并不要求相对熵在有限位移下对称。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 对 $A_t=\operatorname{diag}(t,0)$，
+$$
+\operatorname{Tr}(\sigma A_t)-F(A_t)=t-\log(e^t+1)
+=-\log(1+e^{-t})\ \longrightarrow\ 0
+$$
+（$t\to+\infty$）。因为 $\sigma$ 的熵为零，式 (3.3) 的上确界确为 $0$。若某个有限 $A$ 能达到它，式 (3.2) 的等号判定就会要求 $\sigma=\rho_A$，但前者秩一、后者正定，矛盾。式 (3.2) 是固定 $A$ 对 $\sigma$ 最大化，最大元 $\rho_A$ 正定；式 (3.3) 则固定边界态 $\sigma$ 对 $A$ 取上确界。两个可变对象不同，故“这一边总能取到”和“另一边可能取不到”完全相容。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** $U$ 迹零且 $\rho\succ0$，所以对足够小的 $|t|$，$\rho+tU$ 仍是正定状态。由定义 3.1 和式 (3.6)，
+$$
+D_{\mathrm{rel}}(\rho+tU\Vert\rho)
+=G(\rho+tU)-G(\rho)-t\,\operatorname{Tr}(U\log\rho)
+=G(\rho+tU)-G(\rho)-t\,DG(\rho)[U].
+$$
+对 $t$ 作二阶 Taylor 展开。$J_\rho$ 随正定基点连续，故余项为 $o(t^2)$，平方项为 $\frac12t^2D^2G(\rho)[U,U]=\frac12t^2\operatorname{Tr}(U J_\rho(U))$。若 $U=D\rho_A[B]$，由推论 3.7，此二阶系数中的配对等于 $D^2F(A)[B,B]$，和式 (3.5) 的结果一致。这里比较的是共享的一阶方向所决定的二阶系数，既不要求两条状态曲线重合，也不要求相对熵在有限位移下对称。
+
+</div>

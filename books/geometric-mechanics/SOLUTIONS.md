@@ -86,3 +86,150 @@ $$
 若 $q$ 严格位于两端之间，则 $0<s<1$，从而 $r>0$ 且 $c\ne0$。初值集合是分别位于 $c$ 两个符号所对应的平面上的两个圆。由命题 1.6，每个圆都是一条完整的非恒定轨道，且两圆上的 $\nu=(C-A)c/A$ 符号相反。若 $q=A$，则 $c=0$，初值集合是平面中的一个圆，但 $\nu=0$，圆上每一点各自是一条恒定轨道。若 $q=C$，则 $r=0$，初值集合只剩第三轴上的两个点，各自也是一条恒定轨道。
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 有 $dQ^1=dq^1$、$dQ^2=dq^2+2q^1\,dq^1$，因此
+$$
+P_1\,dQ^1+P_2\,dQ^2
+=(P_1+2q^1P_2)\,dq^1+P_2\,dq^2 .
+$$
+按分量与 $p_1\,dq^1+p_2\,dq^2$ 比较，得 $P_2=p_2$、$P_1=p_1-2q^1p_2$。由命题 2.2 这个变换也保持 $\omega$。若误取 $P=p$，则
+$$
+\sum_i dQ^i\wedge dP_i
+=dq^1\wedge dp_1+dq^2\wedge dp_2+2q^1\,dq^1\wedge dp_2 .
+$$
+最后一项不是在整个坐标区域中恒为零。例如取 $q^1=1$ 并分别代入沿 $q^1$ 与 $p_2$ 的单位坐标向量，其值是 $2$。所以错误的动量变换不保持标准辛形式。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 由推论 2.7，
+$$
+p=(1+q^2)v,\qquad
+H(q,p)=\frac{p^2}{2(1+q^2)}+\frac12q^2.
+$$
+Hamilton 方程为
+$$
+\dot q=\frac{p}{1+q^2},\qquad
+\dot p=\frac{q p^2}{(1+q^2)^2}-q=q\dot q^2-q .
+$$
+把第一式改写为 $p=(1+q^2)\dot q$ 并求导，得 $\dot p=(1+q^2)\ddot q+2q\dot q^2$。和第二式比较后得到 $(1+q^2)\ddot q+q\dot q^2+q=0$。
+
+直接由 $L$ 算 $\partial_q L=qv^2-q$、$\partial_v L=(1+q^2)v$。代入 $v=\dot q$，Euler–Lagrange 方程为 $(1+q^2)\ddot q+2q\dot q^2=q\dot q^2-q$，和前面一样。由于 $1+q^2>0$，两式的动量换算在每个位置上都可逆。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** 求导得 $p=L'(v)=v/\sqrt{1+v^2}$ 和 $L''(v)=(1+v^2)^{-3/2}>0$。动量严格递增，在 $v\to\pm\infty$ 时分别趋于 $\pm1$，所以像集恰为 $(-1,1)$。在这里，$v$ 与 $p$ 同号且 $v=p/\sqrt{1-p^2}$，故
+$$
+H(p)=p\,v-\sqrt{1+v^2}=\frac{p^2-1}{\sqrt{1-p^2}}=-\sqrt{1-p^2}.
+$$
+其导数是 $p/\sqrt{1-p^2}=v$，符合定理 2.6。定理只保证局部逆；本例甚至在整个像集上有一个逆，但在像集以外，根本没有对应速度。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 写 $\omega_0=\sqrt{k/m}$。由 $\dot q=p/m$、$\dot p=-kq$，得 $\ddot q+\omega_0^2q=0$。用初值 $(q_0,p_0)$ 求解，再以 $p=m\dot q$ 求动量，得到
+$$
+\begin{pmatrix}q(t)\\p(t)\end{pmatrix}
+=
+\begin{pmatrix}
+\cos(\omega_0t)&\dfrac{\sin(\omega_0t)}{m\omega_0}\\[4pt]
+-m\omega_0\sin(\omega_0t)&\cos(\omega_0t)
+\end{pmatrix}
+\begin{pmatrix}q_0\\p_0\end{pmatrix}.
+$$
+流矩阵行列式为 $\cos^2(\omega_0t)+\sin^2(\omega_0t)=1$。沿方程，
+$\dot H=kq\dot q+(p/m)\dot p=kq(p/m)+(p/m)(-kq)=0$，所以二次能量不变。这两个结论分别核对了定理 2.9 与命题 2.4 在该例中的预测。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 导数矩阵为 $\operatorname{diag}(e^t,e^{-t},1,1)$，所以行列式为 $1$。逐个坐标对计算拉回，
+$$
+\Psi_t^*\omega=e^t\,dq^1\wedge dp_1+e^{-t}\,dq^2\wedge dp_2.
+$$
+在第一组坐标向量上评估，保持 $\omega$ 要求 $e^t=1$，即 $t=0$；这个时刻 $\Psi_0$ 确实是恒等变换。任意非零小时间，它虽保持体积却不保持辛形式，与定理 2.9 给出的 Hamilton 流必要条件冲突。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 同时平移两个构形坐标，即 $\varphi_s(q_1,q_2)=(q_1+s,q_2+s)$。导数矩阵为恒等，所以动量不变，势能也因只依赖差而不变。生成向量为 $(1,1)$，定理 3.3 给出守恒量 $P=p_1+p_2$。记 $M=m_1+m_2$、$\mu=m_1m_2/M$，由构形换算
+$$
+q_1=Q+\frac{m_2}{M}r,\qquad
+q_2=Q-\frac{m_1}{M}r
+$$
+可将一形式写成
+$$
+p_1\,dq_1+p_2\,dq_2
+=(p_1+p_2)\,dQ+\frac{m_2p_1-m_1p_2}{M}\,dr.
+$$
+于是相对动量为 $p_r=(m_2 p_1-m_1p_2)/M$。反解为 $p_1=(m_1/M)P+p_r$、$p_2=(m_2/M)P-p_r$。代回动能，两项的交叉项恰好抵消，得到
+$$
+H=\frac{P^2}{2M}+\frac{p_r^2}{2\mu}+V(r).
+$$
+所以 $\dot Q=P/M$、$\dot P=0$，质心作匀速运动；相对运动独立地满足 $\dot r=p_r/\mu$、$\dot p_r=-V'(r)$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** Hamilton 方程为 $\dot q_i=p_i$、$\dot p_i=-k_iq_i$，所以
+$$
+\dot\ell=p_1p_2-k_2q_1q_2-p_2p_1+k_1q_1q_2=(k_1-k_2)q_1q_2.
+$$
+若 $k_1=k_2$，它恒为零。若 $k_1\ne k_2$，初值 $q_1=q_2=1$ 就让初始时刻的导数非零，所以不是每条解都守恒。动能总是旋转不变，势能只有在 $k_1=k_2$ 时才对全体旋转不变，因为四分之一圈就把 $(1,0)$ 换成 $(0,1)$，这两个点的势能须相同。结论符合定理 3.3。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 定半径要求 $p_r=0$ 且 $V_{\mathrm{eff}}'(r)=kr^3-c^2/(mr^3)=0$。唯一正解是 $r_*=(c^2/(mk))^{1/6}$。此时
+$$
+\dot\theta=\frac{c}{m r_*^2}=\operatorname{sgn}(c)\sqrt{k/m}\,r_*.
+$$
+又 $V_{\mathrm{eff}}''(r_*)=3k r_*^2+3c^2/(m r_*^4)=6k r_*^2$。线性化方程为 $m\,\delta\ddot r+6k r_*^2\,\delta r=0$，所以径向线性化角频率为 $\sqrt{6k/m}\,r_*$。这是固定 $c$ 的约化系统的频率，不是角度 $\theta$ 的走速。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 在 $\ell=c$ 的轨迹上，定理 3.6 给出
+$$
+E=\frac{p_r^2}{2m}+\frac{c^2}{2mr^2}+V(r)
+\ge \frac{c^2}{2mr^2}+V_{\min}.
+$$
+因为 $r>0$ 且 $c\ne0$，必有 $E>V_{\min}$。移项得到
+$$
+r(t)\ge\frac{|c|}{\sqrt{2m(E-V_{\min})}}>0
+$$
+对解存在期间每个 $t$ 成立。若 $c=0$，这个能量障碍消失。比如取单位质量与单位弹性系数的平面谐振子，$q(t)=(\cos t,0)$、$p(t)=(-\sin t,0)$ 就解笛卡尔方程，且角动量为零；从 $t=0$ 起它在 $t=\pi/2$ 抵达原点。穿孔平面的极坐标只覆盖抵达前的这一段，原方程本身可继续。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 由 $\dot q=p/m$、$\dot p=-kq$，有
+$$
+\dot s=2q^\top p/m,\qquad
+\ddot s=2|p|^2/m^2-2ks/m.
+$$
+能量式给出 $|p|^2=2mE-mks$，因此 $\ddot s+4ks/m=4E/m$。平面上的恒等式 $|q|^2|p|^2-(q^\top p)^2=(q_1p_2-q_2p_1)^2=c^2$ 则给出
+$$
+\frac{\dot s^2}{4k/m}
+=\frac{s|p|^2-c^2}{mk}
+=\frac{2E}{k}s-s^2-\frac{c^2}{mk}.
+$$
+移项完成平方即得题中的第二式。右端是 $s-E/k$ 的正弦运动振幅的平方。因 $c\ne0$，能量 $E>0$，所以恒定半径等价于右端为零，即 $E=|c|\sqrt{k/m}$；此时 $s=E/k$，就是例题的圆轨道。否则 $s-E/k$ 是非零的正弦运动，其角频率为 $2\sqrt{k/m}$、最小正周期为 $\pi\sqrt{m/k}$。这次没有使用小扰动近似。
+
+</div>

@@ -278,3 +278,143 @@ $$
 两者的积分都是已知守恒积分的线性组合，因而分别守恒。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 令 $\theta=2x-y$。因为 $-\Delta\cos\theta=(2^2+(-1)^2)\cos\theta=5\cos\theta$，故
+$$
+\psi=\tfrac35\cos\theta,\qquad
+\mathbf u=(2,-1)+\tfrac35(1,2)\sin\theta .
+$$
+这两个函数有要求的平均值，且 $\partial_y\psi=3\sin\theta/5$、$-\partial_x\psi=6\sin\theta/5$。对每个固定 $x$，沿一个 $y$ 周期，$\sin\theta$ 与 $\cos\theta$ 的平均值都为零，平方的平均值都为 $1/2$。因此
+$$
+\|\omega\|_2^2=\tfrac92,\qquad
+\|\mathbf u-m\|_2^2=\tfrac{9}{25}\tfrac{1^2+2^2}{2}=\tfrac9{10}.
+$$
+由波动部分平均值为零，整体速度的交叉项消失，故 $\|\mathbf u\|_2^2=|m|^2+9/10=59/10$。这也由式（4.3）把涡量范数平方除以波数平方 $5$ 得到。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 速度不依赖空间，散度与涡量都为零，输运项也为零。于是式（4.4）的两项都为零，无论 $m(t)$ 怎样变化。动量方程却要求 $\nabla p(t,z)=-m'(t)$。若 $p$ 周期，对空间取平均得 $0=-m'(t)$，故 $m$ 在区间上为常向量。此时 $p=0$ 给出一个解，并且梯度为零的周期压力只能依赖时间，所以归一后必为零。
+
+在 $\mathbb R^2$ 上不要求周期，$p(t,z)=-m'(t)\cdot z+c(t)$ 对任意光滑 $c$ 给出所需压力。反过来，满足同一梯度的两个函数的差在连通的平面上只能是空间常数，所以这些是全部解。遗漏的条件不是另一个旋度方程，而是周期梯度的平均值必须为零。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 写 $\eta=y-bt$，则散度为零，涡量为 $-F'(\eta)$。速度的时间导数是 $(-bF'(\eta),0)$，输运项是 $(bF'(\eta),0)$，所以 $p=0$ 满足动量方程和归一化。对起点 $(x_0,y_0)$，轨迹方程先给出 $Y(t)=y_0+bt$，再给 $X'(t)=a+F(Y(t)-bt)=a+F(y_0)$。因此在平面上的周期提升为
+$$
+X(t)=x_0+t(a+F(y_0)),\qquad Y(t)=y_0+bt ;
+$$
+把两个坐标按 $2\pi$ 取模得到周期平面上的轨迹。顺序积分也说明轨迹唯一。沿轨迹的涡量是 $-F'(y_0)$。在固定位置，$y-bt$ 随时间扫过整个周期；如果 $F'$ 为常数，周期性迫使该常数为零，从而 $F$ 恒定。因此在 $b\ne0$ 且 $F$ 非常数时，固定探头的涡量读数确实变化。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 令 $\mathbf u=(u_1,u_2)=(\psi_y,-\psi_x)$，则散度为零、涡量 $\omega=\lambda\psi$；于是 $\mathbf u\cdot\nabla\omega=0$。为求压力，逐分量比较非线性项和动能梯度：
+$$
+(\mathbf u\cdot\nabla)\mathbf u-\nabla(|\mathbf u|^2/2)
+=\omega(-u_2,u_1)=\lambda\psi\nabla\psi .
+$$
+例如第一分量的差为 $u_2(\partial_yu_1-\partial_xu_2)=-\omega u_2$，第二分量的差为 $\omega u_1$。因此非线性项恰为 $\nabla(|\mathbf u|^2/2+\lambda\psi^2/2)$。取负号并减去空间平均即给归一化压力，且确实满足定常动量方程。
+
+在所给例子中 $\lambda=4$，$\mathbf u=(-4\sin(2y),2\sin(2x))$。代入动能和流函数平方之和得
+$$
+|\mathbf u|^2/2+2\psi^2=10+8\cos(2x)\cos(2y).
+$$
+交叉项平均值为零，故归一后的压力是 $p=-8\cos(2x)\cos(2y)$。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 由式（4.3）和傅里叶平方范数公式，
+$$
+\|\omega\|_2^2-\|\mathbf u-m\|_2^2
+=\sum_{k\ne0}\bigl(1-|k|^{-2}\bigr)|\widehat\omega(k)|^2\ge0 .
+$$
+每项非负，因此恰当 $\widehat\omega(k)=0$ 对所有 $|k|>1$ 成立时取等；这包括 $\omega=0$，不是必须在第一壳层有能量。取正整数 $n$，令 $\mathbf u_n=(0,\sqrt2\sin(nx)/n)$。其散度为零、平均值为零；涡量为 $\partial_x(\sqrt2\sin(nx)/n)=\sqrt2\cos(nx)$。正弦、余弦平方的平均值均为 $1/2$，故 $\|\omega_n\|_2=1$ 而 $\|\mathbf u_n\|_2=1/n\to0$。只观测速度的平方平均，不能统一反向控制涡量的平方平均。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 写 $\theta=3(y-bt)$、$a_\nu=3e^{-9\nu t}$。速度场无散，漂流部分为 $m$。设 $g(t,y)=a_\nu\cos\theta$，则
+$$
+\partial_tg+b\partial_yg=-9\nu g,\qquad \nu\partial_y^2g=-9\nu g ,
+$$
+所以归一化压力为零。涡量为 $-\partial_y g=3a_\nu\sin\theta$，仅有的非零涡量偏导为 $\partial_y\omega=9a_\nu\cos\theta$。由平方平均为 $1/2$，
+$$
+E=\tfrac94 e^{-18\nu t},\qquad Z=\tfrac{81}{4}e^{-18\nu t},\qquad
+D=\tfrac{729}{4}e^{-18\nu t}.
+$$
+直接求导得 $E'=-18\nu E=-2\nu Z$、$Z'=-18\nu Z=-2\nu D$。频率始终在 $|k|^2=9$ 的壳层，故 $\Lambda(t)=9$ 并不严格递减，尽管 $E$ 和 $Z$ 都在严格减小。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 这是水平剪切流，散度和 $\mathbf u\cdot\nabla\mathbf u$ 都为零，两个正弦分量的时间导数分别等于 $\nu$ 乘各自的二阶 $y$ 导数，故满足式（5.1）。令 $w_1=e^{-2\nu t}$、$w_3=4e^{-18\nu t}$ 为振幅平方。由正交性，
+$$
+E=(w_1+w_3)/4,\qquad Z=(w_1+9w_3)/4,\qquad D=(w_1+81w_3)/4.
+$$
+在 $t=0$ 得 $E=5/4$、$Z=37/4$、$D=325/4$，并由式（5.6）得到
+$$
+\Lambda'(0)=-2\nu\,\frac{5\cdot325-37^2}{5^2}=-\frac{512}{25}\nu .
+$$
+两波均分能量恰当 $w_1=w_3$，即 $e^{16\nu t}=4$，唯一时刻是 $t=(\log 4)/(16\nu)$。那时 $\Lambda=(1+9)/2=5$。这里均分的是振幅平方所对应的能量，而不是涡量平方能。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 该场无散，第二个速度分量为零，第一分量不依赖 $x$，所以非线性项为零。直接求导得 $\partial_t\mathbf u=\nu\Delta\mathbf u$，故 $p=0$ 合适。此时 $\omega=Ae^{-\nu t}\cos y$，因而
+$$
+\langle\omega^4\rangle=\frac38A^4e^{-4\nu t},\qquad
+\|\omega\|_\infty=|A|e^{-\nu t} .
+$$
+这里 $\cos^4 y$ 的平均值是 $3/8$，由将 $\cos^2 y=(1+\cos(2y))/2$ 平方得到。直接对上述四次矩求导，得 $-(3/2)\nu A^4e^{-4\nu t}$。另一边，$\partial_y\omega=-Ae^{-\nu t}\sin y$，取 $\Phi(s)=s^4$ 后式（5.4）的右端是
+$$
+-12\nu A^4e^{-4\nu t}\langle\cos^2 y\sin^2 y\rangle
+=-\tfrac32\nu A^4 e^{-4\nu t}.
+$$
+最后用了 $\cos^2 y\sin^2 y=\sin^2(2y)/4$，所以两种导数计算吻合，也包括 $A=0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 设 $p_0$ 是练习 4.4 中由 $\mathbf u_0$ 得到的平均值为零的定常压力，令 $c(t)=e^{-\nu\lambda t}$。取
+$$
+\mathbf u(t)=c(t)\mathbf u_0,\qquad p(t)=c(t)^2p_0.
+$$
+由于 $\Delta$ 与 $\nabla^\perp$ 交换，$\Delta\mathbf u_0=-\lambda\mathbf u_0$，所以 $\partial_t\mathbf u=\nu\Delta\mathbf u$。非线性项则为 $c^2(\mathbf u_0\cdot\nabla)\mathbf u_0=-\nabla(c^2p_0)$。合并得到式（5.1）；散度、速度平均值、压力平均值均为零，而 $\mathbf u(0)=\mathbf u_0$。取 $-\Delta\psi_0=\lambda\psi_0$ 的系数可知，$\psi_0$ 的非零系数只能在 $|k|^2=\lambda$ 上，速度的非零系数也在那里。又 $\psi_0$ 不恒零且均值为零，故至少一项非零，$E(t)>0$。因此 $\Lambda=\lambda$ 不变。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 在所给剪切流类中，输运项恒为零。Euler 速度是 $U(t)=(F(y),0)$。对 Navier–Stokes，定义一维系数 $\widehat F(n)=(2\pi)^{-1}\int_0^{2\pi}F(y)e^{-iny}\,dy$，并取
+$$
+u_\nu(t,x,y)=\left(\sum_{n\in\mathbb Z\setminus\{0\}}e^{-\nu n^2t}\widehat F(n)e^{iny},\,0\right).
+$$
+$F$ 光滑，反复分部积分给出系数任意次多项式衰减，因此这个级数在 $t\ge0$ 上可逐项求时间和空间的任意阶导数，在 $t=0$ 取右导数。它给出实值、初始值为 $F$ 的剪切速度，且 $\partial_tu_\nu=\nu\Delta u_\nu$；零压力就满足动量方程。对所选剪切类，取每个频率的系数后，只剩一阶线性常微分方程，给定初态的零压力结果唯一。
+
+对 $r\ge0$，有 $0\le1-e^{-r}\le\min(r,1)$，故 $(1-e^{-r})^2\le r$。将 $r=\nu n^2t$ 代入，用平方范数公式得
+$$
+\|U(t)-u_\nu(t)\|_2^2
+=\sum_{n\ne0}(1-e^{-\nu n^2t})^2|\widehat F(n)|^2
+\le\nu t\sum_{n\ne0}n^2|\widehat F(n)|^2
+=\nu t\|F'\|_2^2 ,
+$$
+其中一维范数按归一化长度取，和把该函数看成只依赖 $y$ 的二维范数相同。为检查指数是否可以提高，令 $F_n(y)=\sqrt2\sin(ny)/n$、$\nu_n=1/n^2$。此时 $\|F_n'\|_2=1$，而在 $t=1$ 的差等于 $(1-e^{-1})/n=(1-e^{-1})\sqrt{\nu_n}$。若有一个对全部这些初态统一的 $o(\sqrt\nu)$ 上界，除以 $\sqrt{\nu_n}$ 后理应趋于零，与恒为 $1-e^{-1}$ 矛盾。
+
+</div>

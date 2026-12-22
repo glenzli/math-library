@@ -14,6 +14,10 @@
 6. [自然演绎规则与语义可靠性](06_natural_deduction_and_soundness.md)
 7. [量词推导与新变元条件](07_quantifier_rules_and_eigenvariables.md)
 8. [前束范式与量词移位](08_prenex_normal_forms.md)
+9. [从一致性构造模型：Henkin 完备性](09_henkin_completeness.md)
+10. [紧致性与可数初等子结构](10_compactness_and_elementary_substructures.md)
+11. [初等图、部分型与初等链](11_elementary_diagrams_and_chains.md)
+12. [稠密线序与量词消去](12_dense_orders_and_quantifier_elimination.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,11 +25,8 @@
 
 与《形式化数学与可检查证明》并读，后续进入模型论、集合论与范畴逻辑。
 
-下一批章节依学科主线安排如下。
+后续可沿三条主线阅读：
 
-1. 一阶语言、结构与量词
-2. 自然演绎与相继式
-3. 紧致性及 Löwenheim–Skolem
-4. 序数、基数与选择公理
-5. 公理化集合论与模型
-6. 构造性证明论和类型论
+1. 模型论：类型空间、饱和模型、向上 Löwenheim–Skolem 的一般基数口径。
+2. 集合论：序数、基数、选择公理与公理化集合论。
+3. 证明论：相继式、构造性推导与类型论。

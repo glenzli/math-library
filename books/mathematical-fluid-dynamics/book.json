@@ -29,6 +29,16 @@
       "title": "第三章　平面不可压 Euler 流的涡量输运"
     },
     {
+      "id": "periodic-velocity-and-pressure-reconstruction",
+      "file": "04_periodic_velocity_and_pressure_reconstruction.md",
+      "title": "第四章　在周期平面上，由涡量找回速度和压力"
+    },
+    {
+      "id": "viscous-energy-and-enstrophy-decay",
+      "file": "05_viscous_energy_and_enstrophy_decay.md",
+      "title": "第五章　黏性怎样改变速度和涡量的能量账"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

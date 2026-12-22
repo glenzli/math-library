@@ -318,3 +318,125 @@ $$
 若 $x,y$ 同属一个分支，虚秩的局部常值性给出 $r_x=r_y$。若分属不同分支，则 $y\notin Q_x$，故存在含 $x$ 而不含 $y$ 的开闭集。在该开闭集上取平凡线丛，在其补集上取零丛，所得类满足在 $x$ 处的秩为 $1$、在 $y$ 处的秩为 $0$，所以两个取秩同态不同。把这一判别用于 $Y$ 中的 $f(x)$ 与 $y$，由命题 5.7 可知，普通拉回能直接限制到约化群，当且仅当 $f(x)$ 与 $y$ 位于 $Y$ 的同一个连通分支。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** $E(x,y)=(x+ay,0)$，再作用一次还是 $(x+ay,0)$，故 $E^2=E$。任何 $(x,0)$ 都在像中，所以 $\operatorname{im}E=R(1,0)$；而 $E(x,y)=0$ 等价于 $x=-ay$，故 $\ker E=R(-a,1)$。取以这两个向量为列的矩阵及其逆：
+$$
+U=\begin{pmatrix}1&-a\\0&1\end{pmatrix},
+\qquad U^{-1}=\begin{pmatrix}1&a\\0&1\end{pmatrix}.
+$$
+第一列被 $E$ 保持，第二列被 $E$ 杀掉，故 $EU=U\operatorname{diag}(1,0)$，即所求。这里并未要求 $a$ 可逆。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 在例题 6.10 的坐标中，$[P]=(3,1)$，$[Q]=(1,2)$。因此
+$$
+[P]-[Q]=(2,-1),\qquad [P][Q]=(3,2).
+$$
+后者来自逐分量的张量积维数，也可直接观察 $e_1R\otimes_R e_2R=0$：对任意 $u\in e_1R,v\in e_2R$，$u\otimes v=e_1u\otimes v=u\otimes e_1v=0$。同一分量的秩一模自张量仍是该秩一模，由各分量上的域张量可见。自由秩一的类是 $(1,1)$，而 $(2,-1)$ 不在它的整数倍构成的对角线上。沿 $k\to k\times k$ 扩张标量时，$k^r$ 变成 $R^r$，故 $K_0(k)\to K_0(R)$ 为 $n\mapsto(n,n)$，也适用于负的群元素。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 对 $n$ 归纳，$n=0$ 时只有零模。设 $M\subset\mathbb Z^n$，把首坐标记为 $\pi$。若 $\pi(M)=0$，则直接将 $M$ 置于 $\mathbb Z^{n-1}$ 应用归纳。否则 $\pi(M)=d\mathbb Z$，取正的生成元 $d$ 及其提升 $m_0\in M$。若 $\pi(m)=ad$，则 $m-am_0\in\ker(\pi|_M)$；而 $\pi(am_0)=0$ 蕴含 $a=0$。因此
+$$
+M=\mathbb Zm_0\oplus\ker(\pi|_M).
+$$
+核在 $\mathbb Z^{n-1}$ 中，由归纳有限自由，故 $M$ 也是。有限投射模由命题 6.2 可视作某个这样的子模，因而有限自由。张量 $\mathbb Q$ 得到向量空间，其维数区分自由秩，所以 $V(\mathbb Z)$ 是 $\mathbb N$，$K_0(\mathbb Z)\cong\mathbb Z$，生成元为 $[\mathbb Z]$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 命题 6.5 给出 $[P]-[R^r]=0$ 当且仅当加同一个 $R^a$ 后 $P\oplus R^a\cong R^r\oplus R^a$。右侧正是 $R^{r+a}$，故第一结论成立。给该同构两侧同时加上 $Q$，左侧按 $P\oplus Q\cong R^n$ 等于 $R^{n+a}$，所以
+$$
+Q\oplus R^{r+a}\cong R^{n+a}.
+$$
+因此给 $Q$ 增加的自由秩可取 $r+a$，所得自由秩为 $n+a$。论证并没有声称 $P$ 或 $Q$ 不加任何补模便自由。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** $(x)$ 与 $(y)$ 都是素理想，因为商环分别是 $k[y]$、$k[x]$。每个素理想 $\mathfrak p$ 都含有 $(x)$ 或 $(y)$，因为 $xy=0$。若 $\mathfrak p$ 含 $(x)$，按命题 6.8 选 $D(s)$ 为含 $\mathfrak p$ 且 $r_P$ 恒定的基本开集。由 $s\notin\mathfrak p$ 可知 $s\notin(x)$，故 $(x)\in D(s)$，从而 $r_P(\mathfrak p)=r_P((x))$。含 $(y)$ 情形同理。在共同的点 $(x,y)$ 应用两种情况，得到 $r_P((x))=r_P((y))$，故全谱同秩。
+
+这只使秩函数降低为一个整数，并未证明两个同秩模加自由模后一定同构。它给出 $K_0(R)\to\mathbb Z$，且因 $[R]$ 的秩为 $1$ 而满射；若要用此映射得到所求同构，还需要证明其核为零。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 末端取常数项的商映射 $R\to k$，核是 $(x,y)$，正是前一映射的像。若 $xa+yb=0$，模去 $x$ 后在整环 $k[y]$ 中有 $y\overline b=0$，故 $b=xu$。代回 $x(a+yu)=0$，在 $R$ 中消去 $x$ 得 $a=-yu$。这说明中间的核就是第一映射的像；反向包含也由 $x(-yu)+y(xu)=0$ 直接成立。第一映射是单射，因为 $xu=0$ 蕴含 $u=0$，末映射显然满射。由这个分解，
+$$
+\chi_R(k)=[R]_K-[R^2]_K+[R]_K=0.
+$$
+在 $G_0(R)$ 中逐次对其像与核使用短正合关系，得到 $[k]_G=c_R(\chi_R(k))=0$。论证只用了该模有有限自由分解，不需要证明 $c_R$ 对整个环是同构。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 从 $\mathbb Z^4$ 到 $M$ 的满射保留前两坐标，后两坐标分别模 $6,10$。核由 $(0,0,6,0),(0,0,0,10)$ 自由生成。这给出
+$$
+0\to\mathbb Z^2\xrightarrow{(a,b)\mapsto(0,0,6a,10b)}
+\mathbb Z^4\to M\to0,\qquad
+\chi_{\mathbb Z}(M)=2[\mathbb Z]_K .
+$$
+所求短正合列取
+$$
+0\to\mathbb Z/2\xrightarrow{\bar a\mapsto\overline{3a}}
+\mathbb Z/6\xrightarrow{\bar b\mapsto\bar b\bmod3}
+\mathbb Z/3\to0 .
+$$
+第一箭头把两个元素送到 $0,3$，恰给出第二箭头的核，而后一箭头满射。这证明 $[\mathbb Z/6]_G=[\mathbb Z/2]_G+[\mathbb Z/3]_G$。对每个 $m=2,3,6$，用 $0\to\mathbb Z\xrightarrow{m}\mathbb Z\to\mathbb Z/m\to0$ 得 $[\mathbb Z/m]_G=0$。三个模都非零，只是群关系将它们送到零类。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** $R$ 是有限维 $k$-代数，因而 Noether；常数项非零的元素用有限几何级数求逆，所以 $R$ 局部，极大理想为 $(t)$。有限投射模都是自由的，$K_0(R)$ 以 $[R]_K$ 为基。对有限生成模 $M$ 有有限链
+$$
+M\supseteq tM\supseteq\cdots\supseteq t^{m}M=0.
+$$
+每个商被 $t$ 杀掉，故其 $G_0$ 类是其 $k$-维数乘 $[k]_G$，且各维数之和为 $\dim_k M$。因此 $[M]_G=\dim_k(M)[k]_G$；维数本身可加且 $[k]_G$ 的维数是 $1$，所以 $G_0(R)\cong\mathbb Z$。因 $\dim_k R=m$，在两组基中 $c_R$ 是乘 $m$。而 $R/(t^a)$ 的 $k$-维数是 $a$；若有有限投射分解，其类必属于 $c_R$ 的像（对分解逐步用短正合关系），与 $1\le a<m$ 矛盾。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** $R$ 是整环，故
+$$
+0\to R\xrightarrow{t}R\to R/(t)\to0
+$$
+短正合。因此 $[R/(t)]_G=0$。但 $S\otimes_R M\cong M/tM$，正向映射 $\bar r\otimes m\mapsto rm+tM$，逆映射 $m+tM\mapsto 1\otimes m$。当 $M=R/(t)$ 时，这个张量模为 $S$，而 $[S]_G$ 在 $G_0(S)\cong\mathbb Z$ 中对应维数 $1$，不能是零元素的像。所以给定规则不能定义群同态。
+
+不把增广项算入复形，把分解的两个自由项张量到 $S$ 后，在一次和零次得到二项复形 $S\xrightarrow{0}S$。一次同调是整个源 $S$，零次同调是整个靶 $S$。交错类为 $[S]_G-[S]_G=0$。错误的规则只计算到了零次同调 $S\otimes_R M$；另一个 $S$ 恰好是原来单射经过非平坦换环后新增的核。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 例题 7.2 给出 $[R]_G=2[k]_G=[k\oplus k]_G$。另一方面，从 $k\oplus k$ 开始，可以反复使用 $R^2$ 的自由满射：
+$$
+\cdots \xrightarrow{\ \varepsilon\ }R^2
+ \xrightarrow{\ \varepsilon\ }R^2
+ \longrightarrow k\oplus k\longrightarrow0 .
+$$
+最后一箭头模去 $\varepsilon$。在 $R$ 上乘 $\varepsilon$ 的核与像均是 $\varepsilon R$，因为 $\varepsilon(a+b\varepsilon)=a\varepsilon$。故以上各步的关系模都是 $(\varepsilon R)^2\cong k\oplus k$。它不是投射模：若为有限投射就必是有限自由模，但非零自由模不会被 $\varepsilon$ 整体杀掉。
+
+现在假设另有长度 $d$ 的有限投射分解。记周期分解与有限分解的关系模为 $K_j,L_j$，其中 $K_0=L_0=k\oplus k$，$L_d$ 是有限分解最高次投射项。记两边从 $P_j,Q_j$ 到相应关系模的满射。归纳证明存在有限投射模 $U_j,V_j$，使 $K_j\oplus U_j\cong L_j\oplus V_j$。在 $j=0$ 取 $U_0=V_0=0$。若第 $j$ 步成立，给 $P_j\to K_j$ 与 $Q_j\to L_j$ 各加上 $U_j,V_j$ 的恒等映射，便得到两条靶可视为同一个模的投射满射，其核仍分别是 $K_{j+1},L_{j+1}$。Schanuel 引理给出
+$$
+K_{j+1}\oplus(Q_j\oplus V_j)\cong
+L_{j+1}\oplus(P_j\oplus U_j).
+$$
+这就是下一步。到 $j=d$，右端 $L_d\oplus V_d$ 是投射模，故左端的直和因子 $K_d$ 也投射（复合包含、提升及投影即可验证）。这与每一步的 $K_d\cong k\oplus k$ 不投射矛盾，亦包含 $d=0$ 的情形。维数可加是必要条件，但等于某个投射模的维数，甚至在 $G_0$ 中等于它的类，都不够推出有限投射分解存在。
+
+</div>

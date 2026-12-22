@@ -19,6 +19,16 @@
       "title": "第一章　矩阵不交换时怎样对 Gibbs 算符求导"
     },
     {
+      "id": "log-partition-hessian-and-kubo-mori",
+      "file": "02_log_partition_hessian_and_kubo_mori.md",
+      "title": "第二章　配分函数的曲率与 Kubo–Mori 配对"
+    },
+    {
+      "id": "gibbs-variational-principle-and-relative-entropy",
+      "file": "03_gibbs_variational_principle_and_relative_entropy.md",
+      "title": "第三章　Gibbs 变分、相对熵与两种曲率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

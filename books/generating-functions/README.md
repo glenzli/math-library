@@ -12,15 +12,11 @@
 4. [一段循环文字为什么有自己的最短周期](04_primitive_word_mobius_inversion.md)
 5. [一堆互不相交的小结构，怎样在级数里合成整体](05_labelled_exponential_formula.md)
 6. [有标号循环与对数级数](06_labelled_cycles_logarithm.md)
+7. [用反演数带标号的树和森林](07_lagrange_burmann_and_labelled_trees.md)
+8. [从二面体着色到无标号图的循环指标](08_cycle_indices_and_graph_enumeration.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
-
-下一批章节依学科主线安排如下。
-
-1. 有理递推
-2. 指数生成函数
-3. Lagrange 反演
+可以沿着形式幂级数继续学习有理递推与转移矩阵，或沿着组合分解进一步研究树的细统计量与无标号结构。讨论系数的渐近大小时，可与《解析组合学》并读。

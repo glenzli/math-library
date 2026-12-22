@@ -39,6 +39,11 @@
       "title": "第五章　Jackson 定理与逼近速度"
     },
     {
+      "id": "chebyshev-alternation-and-uniqueness",
+      "file": "06_chebyshev_alternation_and_uniqueness.md",
+      "title": "第六章　等距交错与唯一的最佳多项式"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

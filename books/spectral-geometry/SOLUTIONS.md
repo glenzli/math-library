@@ -486,3 +486,248 @@ $$
 最后，$r\mapsto t_*/r^2$ 连续、严格递减，并取遍所有正时间。因此 $r\mapsto F(t_*/r^2)$ 连续、严格递增，值域是 $(m_0,\infty)$。所求方程有解当且仅当 $h>m_0$，有解时 $r$ 唯一。$h=m_0$ 只对应 $r\downarrow0$ 时的极限，不对应任何正的伸缩倍率。
 
 </div>
+
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 取 $F=\operatorname{span}\{e_1,\ldots,e_{k-1}\}$。对所有垂直于 $F$ 的非零 $u\in V_B(\Omega)$，由式（7.1）有 $\mathcal R_\Omega(u)\ge\lambda_k$；取 $u=e_k$ 时取等。故所求上确界至少为 $\lambda_k$。
+
+反过来，任取一个 $k-1$ 维 $F\subseteq L^2(\Omega)$，选它的一组基。与这些基向量正交给出 $k-1$ 个齐次线性约束，故在 $\operatorname{span}\{e_1,\ldots,e_k\}$ 中总能找到非零的 $u$ 满足全部约束。此 $u$ 在形式域中，且 $\mathcal R_\Omega(u)\le\lambda_k$，所以对任意 $F$ 内层下确界都不超过 $\lambda_k$。这些约束只使用 $L^2$ 内积，不对 $F$ 中的向量取能量或弱导数，因而无需 $F\subseteq V_B(\Omega)$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 写 $s=L\sqrt{\Lambda}/\pi$。每个小区间的长度为 $L/m$，所以式（7.5）给出
+$$
+m\lfloor s/m\rfloor\le N_I^{\mathrm D}(\Lambda)\le m(1+\lfloor s/m\rfloor).
+$$
+原区间的实际计数为 $\lfloor s\rfloor$。写 $s/m=q+r$，其中 $q$ 是非负整数、$0\le r<1$，则实际计数减下界为 $\lfloor mr\rfloor$，可取 $0,1,\ldots,m-1$ 的每个值。因为 $s$ 随 $\Lambda\ge0$ 遍历所有非负实数，取 $r=j/m$ 即可实现第 $j$ 个值。上界减实际计数为 $m-\lfloor mr\rfloor$，恰取 $1,\ldots,m$。在恰好越过小区间本征值的阈值处也适用，因为用了包含等号的计数。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 两个小区间的并具有两个独立的常值零模态，正特征值从 $\pi^2$ 开始。长度为 $3$ 的区间只有一个零模态，其特征值为 $(n\pi/3)^2$，其中 $n$ 遍历非负整数。因此
+$$
+N_U^{\mathrm N}(0)=2,\qquad N_V^{\mathrm N}(0)=1.
+$$
+在 $\Lambda=4\pi^2/9<\pi^2$ 处，$U$ 仍只有两个零模态；$V$ 则包含 $n=0,1,2$ 三个模态，所以
+$$
+N_U^{\mathrm N}(4\pi^2/9)=2,\qquad N_V^{\mathrm N}(4\pi^2/9)=3.
+$$
+第一组说明 $U\subseteq V$ 不能保证 $N_U^{\mathrm N}\le N_V^{\mathrm N}$；第二组说明反向不等式也不是一般规律。同一次域包含在不同阈值下可以给出相反的计数大小关系。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** $R$ 的弱 Dirichlet 特征值为 $\pi^2(m^2/4+n^2)$，其中 $m,n$ 是正整数。$G$ 则是两个开单位正方形的并。紧支撑光滑函数可以按这两个分支拆开，闭包中的能量和质量也相加，故 $G$ 的谱等于两个正方形的谱按重数合并。正方形的最低 Dirichlet 特征值是 $2\pi^2$，重数 $1$。
+
+在 $\Lambda=5\pi^2/4$ 时，$R$ 只含对 $(m,n)=(1,1)$，所以 $N_R^{\mathrm D}=1$、$N_G^{\mathrm D}=0$。在 $\Lambda=2\pi^2$ 时，$R$ 恰允许 $(1,1),(2,1)$，而 $G$ 恰好包含两个最低正方形模态，故两边都等于 $2$。相差的线段虽然面积为零，却是在 $G$ 中新添的 Dirichlet 边界；定义 $H^1_0$ 时，用的是原开集上的紧支撑光滑函数，而不是仅凭 $L^2$ 的几乎处处等同来确定形式域。这次面积相同但谱不同。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 在第 $j$ 个小区间 $I_j$，长度记为 $L_j$。积分为零说明 $u|_{I_j}$ 垂直于 Neumann 的常值零模态。由弱谱的能量展开式（7.1）和区间首个正特征值，
+$$
+\int_{I_j}|u'|^2\,dx\ge(\pi/L_j)^2\int_{I_j}|u|^2\,dx
+\ge(\pi/L_*)^2\int_{I_j}|u|^2\,dx.
+$$
+这些小区间覆盖原区间，除去有限个端点不改变积分；求和便给出所需估计。
+
+若一个满足能量门槛 $\Lambda$ 的线性空间维数大于 $m$，就可在其中找到非零向量同时满足 $m$ 个小区间积分为零的线性约束。它的 Rayleigh 商至少为 $(\pi/L_*)^2$，这在 $\Lambda$ 严格小于该值时矛盾。用式（7.2）得 $N_I^{\mathrm N}(\Lambda)\le m$。等于门槛时结论一般不成立：若将长度 $mL_*$ 的区间等分成 $m$ 段，则在 $\Lambda=(\pi/L_*)^2$ 处，原区间的 Neumann 指标 $0,1,\ldots,m$ 全被计入，合计 $m+1$ 项。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 设 $S=(0,1)^2$，并令 $s=\sqrt{\Lambda}/\pi$（$\Lambda\ge0$）。在立方体的 Neumann 指标中，三个坐标全为正时与 Dirichlet 指标相同。恰有两个正坐标时，先选掉哪一个坐标，再在剩下两维数正整数对，共 $3N_S^{\mathrm D}(\Lambda)$ 项。恰有一个正坐标时共 $3\lfloor s\rfloor$ 项，三个坐标全零另有一项。所以
+$$
+N^{\mathrm N}(\Lambda)-N^{\mathrm D}(\Lambda)
+=3N_S^{\mathrm D}(\Lambda)+3\lfloor s\rfloor+1
+=\frac{3}{4\pi}\Lambda+O(\sqrt{\Lambda})\qquad(\Lambda\to\infty).
+$$
+其中用了命题 5.4 的正方形计数。命题 8.4 的积分公式分别用于两种热迹，差值就是 $t\int_0^\infty e^{-t\Lambda}(N^{\mathrm N}-N^{\mathrm D})(\Lambda)\,d\Lambda$。主项积分为 $3/(4\pi t)$；将误差在全区间上用 $O(1+\sqrt{\Lambda})$ 控制，再换元 $s=t\Lambda$，误差是 $O(1+t^{-1/2})$。故
+$$
+Z^{\mathrm N}(t)-Z^{\mathrm D}(t)=\frac{3}{4\pi t}+O(t^{-1/2})\qquad(t\downarrow0).
+$$
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 按定理 8.2 的网格取内部格子和外覆盖格子。忽略格子面，$\Omega$ 内不落在内部格子中的点，到边界的距离至多为 $a\sqrt d$：该格子的闭包触到 $\Omega$ 外部，从点向那里连线，先到达的是 $\partial\Omega$。同样，外覆盖格子中的点若在 $\Omega$ 外，连到同一格内的 $\Omega$ 点，途中会穿过边界，因而到边界距离至多为 $a\sqrt d$。由假设（例如用半径 $2a\sqrt d$ 的开邻域覆盖等号处），
+$$
+|\Omega|-m_{\mathrm{in}}(a)a^d=O(a),\qquad
+m_{\mathrm{out}}(a)a^d-|\Omega|=O(a).
+$$
+同时两种格子数都为 $O(a^{-d})$，因为所有这些格子都在一个固定有界盒内（取 $a$ 充分小）。
+
+在 $a\sqrt{\Lambda}\ge1$ 时，把式（8.1）代入网格下界和式（8.3），两边的体积近似产生 $O(a\Lambda^{d/2})$，格点余项至多为
+$$
+O\big(a^{-d}(a\sqrt{\Lambda})^{d-1}\big)
+=O\big(a^{-1}\Lambda^{(d-1)/2}\big).
+$$
+所以原计数与 $c_d|\Omega|\Lambda^{d/2}$ 的差绝对值不超过某个常数乘这两个量之和。取 $a=\Lambda^{-1/4}$，当 $\Lambda$ 大时满足 $2a\sqrt d<\delta_0$ 和 $a\sqrt{\Lambda}\ge1$，两项误差都为 $O(\Lambda^{d/2-1/4})$，所求成立。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 两矩形面积同为 $1$，而周长分别为 $4$ 和 $5$。由命题 5.7，两种边界下首项都是 $1/(4\pi t)$，因此 $Z_R^B(t)/Z_Q^B(t)\to1$。相减时面积项抵消，常数项 $1/4$ 也抵消，留下周长之差带来的项：
+$$
+Z_R^{\mathrm D}(t)-Z_Q^{\mathrm D}(t)
+=-\frac{1}{8\sqrt{\pi t}}+O\big(t^{-1}e^{-1/(4t)}\big),\qquad
+Z_R^{\mathrm N}(t)-Z_Q^{\mathrm N}(t)
+=\frac{1}{8\sqrt{\pi t}}+O\big(t^{-1}e^{-1/(4t)}\big).
+$$
+乘以 $\sqrt t$ 后，两极限依次为 $-1/(8\sqrt{\pi})$ 与 $1/(8\sqrt{\pi})$。热迹之比趋于一，并不等价于热迹之差趋于零。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 三个开单位正方形的左下角分别为 $(0,0),(1,0),(0,1)$，在 $\Omega$ 内两两不交，且只漏掉若干零测线段。阈值 $2\pi^2$ 处，单位正方形的 Dirichlet 计数为 $1$（只含 $(1,1)$），Neumann 计数为 $4$（另含 $(0,0),(1,0),(0,1)$）。由式（7.5），
+$$
+3\le N_\Omega^{\mathrm D}(2\pi^2)\le N_\Omega^{\mathrm N}(2\pi^2)\le12.
+$$
+再用 $\Omega\subseteq(0,2)^2$，命题 7.3 给出 $N_\Omega^{\mathrm D}(2\pi^2)\le N_{(0,2)^2}^{\mathrm D}(2\pi^2)$。大正方形允许满足 $m^2+n^2\le8$ 的正整数对，恰为 $(1,1),(1,2),(2,1),(2,2)$ 四个。因此 Dirichlet 的上界可缩至 $4$；这个论证仍不声称给出了 L 形域的精确有限计数。
+
+三个小正方形的总面积为 $3$，推论 8.3 给出两种计数均为 $\sim 3\Lambda/(4\pi)$；推论 8.5 给出两种热迹均为 $\sim 3/(4\pi t)$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 给定 $0<\eta<1$，令 $\Lambda_j^\pm=(1\pm\eta)(j/C)^{1/\alpha}$。由计数渐近，
+$$
+\frac{N(\Lambda_j^-)}{j}\longrightarrow (1-\eta)^\alpha<1,
+\qquad
+\frac{N(\Lambda_j^+)}{j}\longrightarrow (1+\eta)^\alpha>1.
+$$
+所以大 $j$ 时 $N(\Lambda_j^-)<j\le N(\Lambda_j^+)$，由计数定义得 $\Lambda_j^-<\lambda_j\le\Lambda_j^+$。这一推理只用了按重数排列，未假定特征值互异。让 $\eta\downarrow0$，得 $\lambda_j\sim(j/C)^{1/\alpha}$。在定理 8.2 里 $C=c_d|\Omega|$、$\alpha=d/2$，所以
+$$
+\lambda_j^{\mathrm D}(\Omega)\sim
+\left(\frac{(2\pi)^d j}{\omega_d|\Omega|}\right)^{2/d}.
+$$
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 设第一、二坐标波数分别为 $a,b\in\mathbb Z$。由式（9.2），特征值除以 $\pi^2$ 后是 $a^2+4b^2$。在门槛 $5$ 内，若 $b=0$，可取 $a=0,\pm1,\pm2$；若 $b=\pm1$，可取 $a=0,\pm1$；$|b|\ge2$ 时第二项已经超过 $5$。因此完整的非负层次到这个门槛为
+$$
+\begin{array}{c|cccc}
+\lambda/\pi^2 & 0 & 1 & 4 & 5\\
+\hline
+\text{重数}&1&2&4&4
+\end{array}
+$$
+其中 $4$ 一层由 $(\pm2,0)$ 和 $(0,\pm1)$ 共同贡献，$5$ 一层是四个独立的符号组合 $(\pm1,\pm1)$。故所求的三个正值是 $\pi^2,4\pi^2,5\pi^2$，阈值计数为 $1+2+4+4=11$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 取 $\widetilde T$ 的基本矩形并沿第一坐标切成 $q$ 个长为 $L_1$ 的基本块。每一块上 $f\circ p$ 的平方积分都等于 $\|f\|_{L^2(T_{\mathbf L})}^2$，所以乘 $q^{-1/2}$ 得等距。像在平移 $L_1$ 下不变。
+
+$\widetilde T$ 上波数为 $\widetilde{\mathbf n}$ 的归一模态在此平移下乘以 $\exp(2\pi i\widetilde n_1/q)$。取任意不变函数的 Fourier 系数，可见只有 $\widetilde n_1\in q\mathbb Z$ 的模态能出现；反过来，这些模态都不变。取 $n_1=\widetilde n_1/q$、$n_j=\widetilde n_j$（$j\ge2$），该模态恰为原环面对应归一模态拉回后乘 $q^{-1/2}$。于是这些模态的闭线性包恰为等距映射的像，得酉同构。频率的第一分量 $2\pi\widetilde n_1/(qL_1)$ 等于 $2\pi n_1/L_1$，其余分量也不变；所以挑出上述波数后，含重数的谱就是原环面谱，而不是将 $\widetilde T$ 的所有谱值等比例缩放。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 记 $c_{\mathbf n}=\langle u,e_{\mathbf n}\rangle$。零均值即 $c_0=0$。对周期坐标分部积分给出 $\partial_{x_j}u$ 的系数为 $i(\boldsymbol{\xi}_{\mathbf n})_j c_{\mathbf n}$。分别使用 Parseval 再对 $j$ 求和：
+$$
+\int |u|^2=\sum_{\mathbf n\ne0}|c_{\mathbf n}|^2,\qquad
+\int |\operatorname{grad}u|^2=
+\sum_{\mathbf n\ne0}|\boldsymbol{\xi}_{\mathbf n}|^2|c_{\mathbf n}|^2.
+$$
+每个非零波数的特征值至少为 $(2\pi/L_{\max})^2$，给出所需不等式。选一个达到最长周期的坐标并令 $u(x)=\cos(2\pi x_j/L_{\max})$，便达到等号，所以系数不可减小。
+
+等号当且仅当所有非首层正特征值的系数为零（允许零函数），因为将不等式两边相减后各项非负。实函数因此是在各达到最长周期的坐标上取相应余弦、正弦的实线性组合。复函数也可用这些正弦、余弦的复线性组合，或对这批坐标的正负波数分别取独立复系数。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 用式（9.4）的第二行在对角线上积分，括号内的量为 $\sum_{\mathbf m\ne0}e^{-|\mathbf L\mathbf m|^2/(4t)}$，故乘上前面的因子后，每项变为
+$$
+\exp\big(-(|\mathbf L\mathbf m|^2-L_{\min}^2)/(4t)\big).
+$$
+对固定的 $\mathbf m\ne0$，在 $t\downarrow0$ 时极限是 $1$ 当且仅当 $|\mathbf L\mathbf m|^2=L_{\min}^2$，否则为零。可按推论 9.5 的证明固定 $t_0>0$，用 $t=t_0$ 的对应级数作可求和上界，所以控制收敛允许逐项取极限。等号意味着只有一个非零分量，该分量为 $\pm1$ 且对应周期最短。等号项数是 $2r_{\min}$，这就是所求极限。单说指数阶只证明归一后有界，没有分离出这一批最短位移的贡献。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 令 $\lambda_{\mathrm{gap}}$ 是从完整谱表读出的最小正值。由定理 9.2，较大的周期是 $L_{\max}=2\pi/\sqrt{\lambda_{\mathrm{gap}}}$。命题 9.3 又给
+$$
+V=4\pi\lim_{\Lambda\to\infty}\frac{N_{T_{\mathbf L}}(\Lambda)}{\Lambda}
+$$
+（此处 $\omega_2=\pi$）。因此另一周期必是 $V/L_{\max}$，无序对被唯一确定，包括两个周期相等的情况。但只知道 Weyl 首项，仅能确定乘积。例如 $(1,1)$ 和 $(2,1/2)$ 都有面积 $1$，而周期无序对不同。这个结论只针对二维矩形平直环面这一族，不是任意紧曲面的等谱判据。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** 在 $\mathbb R^{d+1}$ 中，$\Delta_{\rm E}x_1^2=2$、$\Delta_{\rm E}|x|^2=2(d+1)$，所以 $H_2=x_1^2-|x|^2/(d+1)$ 齐次二次且调和。限制到球面，
+$$
+x_1^2=\frac{R^2}{d+1}+H_2|_{S_R^d},
+\qquad
+A_R(H_2|_{S_R^d})=\frac{2(d+1)}{R^2}H_2|_{S_R^d}.
+$$
+二阶部分的零点正是 $x_1=\pm R/\sqrt{d+1}$ 与球面的交。两张平行超平面都不经过原点，各切出半径为 $R\sqrt{d/(d+1)}$ 的 $(d-1)$ 维小球面。大球面应由过原点的超平面切出，故这里是两张不同的小球面，不是一张大球面。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** 二球面第 $\ell$ 阶重数是 $2\ell+1$，加到第 $k$ 阶的总项数为 $\sum_{\ell=0}^k(2\ell+1)=(k+1)^2$。因此第 $j$ 项的次数 $k$ 是满足 $j\le(k+1)^2$ 的最小非负整数，即 $k=\lceil\sqrt j\rceil-1$（等价于 $k^2<j\le(k+1)^2$）。所以
+$$
+\mu_j=\frac{(\lceil\sqrt j\rceil-1)\lceil\sqrt j\rceil}{R^2}.
+$$
+第 $25$ 项还在第四阶，等于 $20/R^2$；第 $26$ 项已经是第五阶，等于 $30/R^2$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** 对球面上的方程积分，左边为零，因为常数是零模态，也可直接用分部积分。右边的 $x_1$、$x_1^2-R^2/(d+1)$ 分别是特征值为 $d/R^2$、$2(d+1)/R^2$ 的振型，两者都和常数正交。因此可解必有 $c=0$。此时逐模态除以相应的正特征值，得到光滑的零均值解
+$$
+u(x)=\frac{aR^2}{d}\,x_1+
+\frac{bR^2}{2(d+1)}\left(x_1^2-\frac{R^2}{d+1}\right).
+$$
+若两个零均值光滑解之差为 $w$，则 $A_Rw=0$，分部积分给 $\int|\operatorname{grad}w|^2=0$。光滑性使梯度处处为零，球面连通使 $w$ 为常数；零均值迫使该常数为零。若不要求零均值，所有解都是上述解加任意常数。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** 同一特征空间内更换正交归一基，相当于对各基函数在点 $x$ 的值列乘一个酉矩阵，不改变这列数的平方范数。因此 $J_\ell(x)=\sum_\nu|Y_{\ell,\nu}(x)|^2$ 与基的选择无关。任一正交变换 $U$ 作用在球面上保持体积；把基函数与 $U$ 复合后仍是同阶球谐函数，因为对应齐次多项式复合后次数、调和性都保持。因此复合后得到同一空间的正交归一基，推出 $J_\ell(Ux)=J_\ell(x)$。正交群在球面上传递，故 $J_\ell$ 为常数。积分等于 $m_\ell$，于是常数为 $m_\ell/\operatorname{Vol}(S_R^d)$。最后对 $P_\ell(x,y)$ 的有限和使用 Cauchy–Schwarz，得 $|P_\ell(x,y)|\le\sqrt{J_\ell(x)J_\ell(y)}$，恰为所需上界。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** 等面积给 $L^2=4\pi R^2$。由定理 9.2，环面的第一正值为 $4\pi^2/L^2=\pi/R^2$，有两个等长坐标，所以重数为 $4$。由定理 10.3，球面的第一正值在 $\ell=1$，为 $2/R^2$，重数为 $3$。因此球面的第一正值较小。
+
+由式（9.5），
+$$
+Z_{T_{(L,L)}}(t)
+=\frac{R^2}{t}+O\!\left(t^{-1}e^{-L^2/(4t)}\right)
+=\frac{R^2}{t}+o(1).
+$$
+由式（10.7），球面热迹等于 $R^2/t+1/3+O(t/R^2)$。短时差的极限因而为 $1/3$，虽然两者的体积首项完全一样。
+
+</div>

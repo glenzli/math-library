@@ -7,6 +7,7 @@
 ## 正文
 
 1. [非参数统计的对象与第一个例子](01_introduction_to_nonparametric_statistics.md)
+2. [从局部计数到核密度估计](02_kernel_density_bias_variance.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -14,4 +15,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+序统计量和核密度之后，可以继续读分位数的区间估计、局部回归及带宽的样本选择。

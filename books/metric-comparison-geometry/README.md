@@ -12,10 +12,13 @@
 4. [树上的三个点为何只有一个共同交汇点](04_median_and_four_point_tree.md)
 5. [树上三角形的中心](05_metric_tree_triangle_centers.md)
 
+6. [Gromov 积、四点误差与有限树近似](06_gromov_products_and_finite_tree_approximation.md)
+7. [测地薄三角形与双曲性的换算](07_slim_triangles_and_metric_hyperbolicity.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第六、七章把树上的精确四点条件推广到有统一误差的空间，构造有限树近似，再在测地空间中换算四点误差与薄三角形。下一步可研究近似测地线和无穷远边界。

@@ -15,6 +15,10 @@
 7. [黎曼度量与曲线长度](07_riemannian_metrics.md)
 8. [坐标域内的度量联络](08_metric_connection_on_coordinate_domains.md)
 9. [坐标域中的测地线](09_geodesic_equation_in_coordinates.md)
+10. [曲率张量与截面曲率](10_curvature_and_sectional_curvature.md)
+11. [测地线变分与 Jacobi 场](11_geodesic_variations_and_jacobi_fields.md)
+12. [指数映射、法坐标与局部最短路](12_exponential_map_and_normal_neighborhoods.md)
+13. [测地完备、距离完备与 Hopf–Rinow 定理](13_completeness_and_hopf_rinow.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -25,9 +29,4 @@
 
 与 Math Library《点集拓扑》《代数拓扑与同伦论》及后续分析教材并读。
 
-下一批章节依学科主线安排如下。
-
-1. 微分形式与 Stokes
-2. 黎曼度量、联络、测地线
-3. 曲率与几何比较
-4. 续册：辛几何、几何分析与几何拓扑
+测地线方程和 Jacobi 场刻画初始方向的局部变化。第十二章从指数映射推出小法球内径向测地线的最短性；第十三章由小球面和接点无拐角推得 Hopf–Rinow 定理，分清距离完备、测地完备与最短路的存在。它们为后续的割点、共轭点与曲率比较提供距离基础。第六章的矩形 Stokes 公式也可独立推广到带边界流形。

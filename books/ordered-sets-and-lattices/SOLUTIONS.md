@@ -489,3 +489,132 @@ $$
 如果还有 $x\wedge y\in M$，则 $x\wedge y\le m$，右端等于 $m$。这样 $f\le m$，所以 $f\in M\cap F$，矛盾。因此 $x\wedge y$ 在 $M$ 中时，$x,y$ 至少有一项在 $M$ 中。按定义 7.3，$M$ 是素理想。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1　解。** 非空子格沿用原格的交、并与序，所以对子格内 $x\le z$，模律在原格中成立，且两端都在子格内，故在子格中仍成立。特别地，每个非空区间是子格，因而也是模格。
+
+对偶格交换 $\vee,\wedge$ 并反向排列。若 $x\le_{\mathrm{op}}z$，则原格中 $z\le x$。在原格中对 $(z,y,x)$ 使用模律，得 $z\vee(y\wedge x)=(z\vee y)\wedge x$。交换二元运算的参数并调换等式左右，得到 $x\wedge(y\vee z)=(x\wedge y)\vee z$，正是所求的对偶格模律。
+
+若每个因子满足模律，则在直积中 $x\le z$ 蕴含各坐标分别成立 $x_i\le z_i$；左右两端的第 $i$ 个坐标按该因子的模律相等。因此整个直积满足模律。反过来，固定其余每个因子中的任意一点，通过只改变第 $i$ 个坐标，把第 $i$ 个因子嵌成直积的子格。应用第一部分，即得每个因子满足模律。零个因子的直积按一元格理解，此时结论也成立。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2　解。** $360=2^3\cdot3^2\cdot5$。把因数 $2^i3^j5^k$ 对应到坐标 $(i,j,k)$，其中 $0\le i\le3$、$0\le j\le2$、$0\le k\le1$。整除当且仅当三个坐标分别不减，因此这是三个有限链的积。交、并分别按坐标取最小、最大；一个全序对这两项运算满足分配律，因为比较另外两项后，较大（或较小）的那项控制两端。按坐标使用分配律，积也是分配格，因此是模格。
+
+覆盖恰是某一坐标增加一，其他不变：若增加的总量至少为二，可以先只把其中一个坐标增加一，插出中间元素；若总量为一则不能插入。底元对应 $(0,0,0)$，故 $\rho(2^i3^j5^k)=i+j+k$。
+
+$a=72,b=30$ 的最大公因数为 $6$，最小公倍数为 $360$。区间 $[6,72]$ 的因数取 $k=0$、$1\le i\le3$、$1\le j\le2$；区间 $[30,360]$ 取同样的 $i,j$，但 $k=1$。转置的正向映射是取和 $30$ 的最小公倍数，逐项为
+$$
+6\mapsto30,\quad12\mapsto60,\quad24\mapsto120,\qquad
+18\mapsto90,\quad36\mapsto180,\quad72\mapsto360.
+$$
+反向取和 $72$ 的最大公因数，逐项返回。左区间内从 $(1,1,0)$ 到 $(3,2,0)$，每条极大链必须有两次增加 $i$、一次增加 $j$；三步里选择哪一步增加 $j$ 得恰好三条链。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3　解。** $U\cap W=\mathbb Re_2$，$U+W=\mathbb R^4$。在 $U$ 中除去公共方向 $e_2$，任何严格介于 $\mathbb R e_2$ 与 $U$ 的子空间必是二维，其中另一独立方向可取 $a e_1+b e_3$，且 $(a,b)\ne(0,0)$：先从第二个生成向量减去其 $e_2$ 分量即可。若 $a\ne0$，可除以 $a$ 后写作 $e_1+t e_3$，其中 $t=b/a$；若 $a=0$，则取 $e_3$。因此全部中间子空间和它们的像是
+$$
+\begin{aligned}
+\operatorname{span}(e_2,e_1+t e_3)&\longmapsto
+   \operatorname{span}(e_2,e_4,e_1+t e_3),\qquad t\in\mathbb R,\\
+\operatorname{span}(e_2,e_3)&\longmapsto \operatorname{span}(e_2,e_4,e_3).
+\end{aligned}
+$$
+各参数给出不同的方向。定理 8.5 表明右边没有遗漏，也可将每个像与 $U$ 取交，逐一恢复左边。
+
+线性映射 $u\mapsto u+W$ 的核是 $U$ 中同时属于 $W$ 的向量，即 $U\cap W$。两个 $u,u'$ 的像相等当且仅当 $u-u'\in U\cap W$，因此在 $U/(U\cap W)$ 上给出定义良好的单射。对于任意 $(u+w)+W\in(U+W)/W$，有 $(u+w)+W=u+W$，故还满射。所得向量空间同构解释了两个格区间相比其底端恰好具有同样数量的可选方向。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4　解。** 固定 $x\le z$，记 $s=x\vee(y\wedge z)$、$t=(x\vee y)\wedge z$。任意格都有 $s\le t$。由公式和 $x\wedge z=x$，
+$$
+\begin{aligned}
+r(s)
+&=r(x)+r(y\wedge z)-r(x\wedge y)\\
+&=r(x)+r(y)+r(z)-r(y\vee z)-r(x\wedge y),\\
+r(t)
+&=r(x\vee y)+r(z)-r((x\vee y)\vee z)\\
+&=r(x)+r(y)-r(x\wedge y)+r(z)-r(y\vee z).
+\end{aligned}
+$$
+第一行用 $x\wedge(y\wedge z)=x\wedge y$；最后一行用 $(x\vee y)\vee z=y\vee z$。所以 $r(s)=r(t)$。若 $s<t$，严格保序会给出 $r(s)<r(t)$，矛盾，故 $s=t$。证明未使用链长。严格性不可只改为单调性：取任何格的常值函数，它单调且满足相同的加法公式，但并不能保证原格满足模律。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5　解。** 同链元素的交、并分别是较小、较大者；跨链的两个内点唯一共同下界是 $0$，唯一共同上界是 $1$。因此交、并总存在。若区间不同于 $[0,1]$，其端点至少有一项是内点，或者两端相同。这样的区间本身是链，故极大链唯一。在整个区间 $[0,1]$ 内，极大链必须任选一边并把该边两个内点都包含进去，因此两条链都长三步。
+
+取 $x=a_1,y=b_1,z=a_2$，则 $x\le z$，且
+$$
+x\vee(y\wedge z)=a_1\vee0=a_1,\qquad
+(x\vee y)\wedge z=1\wedge a_2=a_2 .
+$$
+所以不满足模律。取秩为从 $0$ 出发的极大链长度，$\rho(a_1)=\rho(b_1)=1$，但 $a_1\wedge b_1=0$、$a_1\vee b_1=1$，故秩公式的两边分别为 $2$ 与 $3$。可见所有区间的极大链等长并不自动给出模格的维数式。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1　解。** 对 $A\subseteq X$，令 $I_A=\{F:F\subseteq A,\ F\text{ 有限}\}$；它含空集且对取有限并封闭，是下闭的，故是理想。对理想 $I$，令 $A_I=\bigcup_{F\in I}F$。显然 $I\subseteq I_{A_I}$；反向，设有限集 $F\subseteq A_I$。若 $F$ 非空，对每个 $x\in F$ 取到一个含 $x$ 的 $G_x\in I$，则 $\bigcup_{x\in F}G_x\in I$，再用下闭性得 $F\in I$。若 $F$ 为空，则直接用 $\varnothing\in I$。故 $I=I_{A_I}$。另一方面，$A_{I_A}=A$：一侧由所有 $F\subseteq A$ 得到，另一侧由每个 $x\in A$ 都给出 $\{x\}\in I_A$ 得到。
+
+这些构造都保序，互为逆映射，因而为完备格同构。定理 9.5 说明理想格的紧元是 $\downarrow_{\operatorname{Fin}(X)}F$，它们恰对应有限子集 $F$。若 $X=\varnothing$，两侧都是一元格，唯一元素就是空集（或主理想 $\{\varnothing\}$），当然紧。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2　解。** 先设 $L_1,L_2$ 为两非空完备格。若 $k_1\in L_1,k_2\in L_2$ 都紧，且 $(k_1,k_2)\le\bigvee D$，$D$ 为直积中的有向子集，则两个坐标投影都是有向集，且 $\bigvee D$ 由两投影的上确界逐项组成。分别用紧性在 $D$ 中找到第一坐标不低于 $k_1$ 的一项和第二坐标不低于 $k_2$ 的一项，再在 $D$ 中取一个同时压住两项的元素。这个元素盖住 $(k_1,k_2)$，所以后者紧。
+
+反过来，设 $(k_1,k_2)$ 紧。对任意有向 $E\subseteq L_1$ 满足 $k_1\le\bigvee E$，取 $D=\{(e,k_2):e\in E\}$。它有向，且 $(k_1,k_2)\le(\bigvee E,k_2)=\bigvee D$。紧性给出一个 $e\in E$ 盖住 $k_1$，故 $k_1$ 紧；同理 $k_2$ 紧。
+
+由练习 9.1 与例题 9.3，本题的紧元恰是 $(F,0)$，其中 $F$ 有限。任取 $A\subseteq X$ 和 $t>0$，$(A,t)$ 下方的全部紧元之并是 $(A,0)$，因为有限子集的并集是 $A$，所以 $(A,t)$ 无法由它们恢复。乘积完备格不是代数格。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3　解。** 保并使 $f$ 保序：若 $s\le u$，由 $s\vee u=u$ 得 $f(s)\vee f(u)=f(u)$。集合 $\widehat f(I)$ 含 $0$ 且下闭。若 $t,t'$ 分别在 $f(s),f(s')$ 下方，其中 $s,s'\in I$，则
+$$
+t\vee t'\le f(s)\vee f(s')=f(s\vee s'),
+$$
+而 $s\vee s'\in I$，所以 $\widehat f(I)$ 是理想。又因 $f$ 保序，$\widehat f(\downarrow_S s)=\downarrow_T f(s)$，因此它保持紧元。
+
+令 $\mathcal A$ 为一族理想。任何 $I\in\mathcal A$ 都包含于 $\bigvee\mathcal A$，所以 $\bigvee_{I\in\mathcal A}\widehat f(I)\subseteq \widehat f(\bigvee\mathcal A)$。对反方向，若 $t\le f(s)$ 且 $s\in\bigvee\mathcal A$，定理 9.5 给出有限 $F\subseteq\bigcup_{I\in\mathcal A}I$ 满足 $s\le\bigvee F$。于是 $t\le\bigvee_{u\in F}f(u)$，并且每个 $f(u)$ 都属于某个 $\widehat f(I)$。再用定理 9.5，得 $t\in\bigvee_{I\in\mathcal A}\widehat f(I)$。若 $F=\varnothing$，用 $f(0)=0$，论证仍然给出 $t=0$，覆盖空族情形。
+
+反过来，令 $H:\operatorname{Idl}(S)\to\operatorname{Idl}(T)$ 保持任意上确界和紧元。按定理 9.5，$H(\downarrow_S s)$ 唯一写作 $\downarrow_T f(s)$。底理想分别为 $\downarrow_S0$、$\downarrow_T0$，用空并可知 $f(0)=0$。两个主理想的并是其生成元的并所生成的主理想，对这个等式用 $H$，得 $f(s\vee u)=f(s)\vee f(u)$。对任意理想 $I$，
+$$
+H(I)=\bigvee_{s\in I}H(\downarrow_S s)=\bigvee_{s\in I}\downarrow_T f(s).
+$$
+因 $I$ 有向且 $f$ 保序，最后一族有向，其上确界是并集。这个并集就是 $\widehat f(I)$。主理想的生成元唯一，故 $f$ 也唯一。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4　解。** $R$ 交换，理想就是其正则模的子模。每个 $I_n$ 由 $n$ 个元素生成，由命题 9.8 知它紧。对每个 $n$，取环同态 $\phi_n:R\to\mathbb R[t]$，令 $\phi_n(x_{n+1})=t$，令其他 $x_j$ 都映到 $0$，实系数不变。每个多项式只含有限变量，按这些值代入便有定义，代入保持加、乘及单位。$I_n$ 的所有生成元都在核内，所以 $I_n\subseteq\ker\phi_n$；但 $x_{n+1}$ 的像为 $t\ne0$，故它不在 $I_n$。
+
+全体 $I_n$ 递增，且 $I=\bigcup_{n\ge1}I_n$：$I$ 的每个元素按生成理想的定义是有限项 $r_j x_j$ 之和，只需把所有所用指标压在同一个 $n$ 内。其余方向是每个 $I_n\subseteq I$。因此 $I$ 是该有向族的上确界，并且其中没有一项包含 $I$。这证明 $I$ 不紧，由命题 9.8 也不有限生成。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5　解。** 在 $M=R\oplus R/I$ 中取 $A=R(1,0)$ 与 $B=R(1,1+I)$。它们分别由 $(r,0)$ 和 $(r,r+I)$ 类型的元素组成，故是循环子模。若某个元素同时在两者之内，第一坐标强制两种表示用的是同一个 $r$；第二坐标相等当且仅当 $r+I=0+I$，即 $r\in I$。反之，任意这样的 $r$ 确实给出公共元素。因此
+$$
+A\cap B=\{(r,0):r\in I\}\cong I
+$$
+为 $R$ 模同构，映射为第一坐标投影及其逆 $r\mapsto(r,0)$。若交有限生成，其有限生成元投影会生成 $I$，违反练习 9.4。故按命题 9.8，$A,B$ 都紧，但 $A\cap B$ 不紧。于是代数格的紧元一般只保证含底元、对有限并封闭，并不保证对原格的二元交封闭；这说明定理 9.6 使用的是并半格，不应要求紧元在原格中构成子格。
+
+</div>

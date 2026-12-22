@@ -39,6 +39,26 @@
       "title": "第五章　拟阵贪心与交换证书"
     },
     {
+      "id": "tutte-polynomial-and-deletion-contraction",
+      "file": "06_tutte_polynomial_and_deletion_contraction.md",
+      "title": "第六章　Tutte 多项式：用删除和收缩组织子集计数"
+    },
+    {
+      "id": "characteristic-polynomial-and-broken-circuits",
+      "file": "07_characteristic_polynomial_and_broken_circuits.md",
+      "title": "第七章　特征多项式：从图着色到断圈相消"
+    },
+    {
+      "id": "basis-activity-and-tutte-expansion",
+      "file": "08_basis_activity_and_tutte_expansion.md",
+      "title": "第八章　基的活动数与 Tutte 展开"
+    },
+    {
+      "id": "flat-lattices-and-geometric-lattice-axioms",
+      "file": "09_flat_lattices_and_geometric_lattice_axioms.md",
+      "title": "第九章　闭集格与几何格"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

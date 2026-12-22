@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "generating-functions",
   "title": "生成函数与枚举",
-  "description": "从可完整核对的例子进入生成函数与枚举，逐步建立基本定理和研究所需语言。",
+  "description": "从形式幂级数与组合分解进入 Lagrange 反演、标号树、带权群作用和无标号图枚举。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -42,6 +42,16 @@
       "id": "labelled-cycles-logarithm",
       "file": "06_labelled_cycles_logarithm.md",
       "title": "第六章　有标号循环与对数级数"
+    },
+    {
+      "id": "lagrange-burmann-and-labelled-trees",
+      "file": "07_lagrange_burmann_and_labelled_trees.md",
+      "title": "第七章　用反演数带标号的树和森林"
+    },
+    {
+      "id": "cycle-indices-and-graph-enumeration",
+      "file": "08_cycle_indices_and_graph_enumeration.md",
+      "title": "第八章　从二面体着色到无标号图的循环指标"
     },
     {
       "id": "solutions",

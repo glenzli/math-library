@@ -79,6 +79,11 @@
       "title": "第十三章　Radon 测度与 Riesz–Markov 表示"
     },
     {
+      "id": "lp-duality-via-radon-nikodym",
+      "file": "14_lp_duality_via_radon_nikodym.md",
+      "title": "第十四章　Lᵖ 对偶：积分权重能表示哪些泛函"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

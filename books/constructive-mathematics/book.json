@@ -39,6 +39,16 @@
       "title": "第五章　带模连续函数的分段线性逼近"
     },
     {
+      "id": "constructive-bernstein-approximation",
+      "file": "06_constructive_bernstein_approximation.md",
+      "title": "第六章　从一致连续模构造 Bernstein 多项式"
+    },
+    {
+      "id": "equiuniform-continuity-and-finite-nets",
+      "file": "07_equiuniform_continuity_and_finite_nets.md",
+      "title": "第七章　共用连续模与函数族的有限网"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

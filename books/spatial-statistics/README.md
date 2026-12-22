@@ -12,6 +12,8 @@
 4. [知道几个地区的平均值怎样预测另一个地区](04_areal_gaussian_linear_prediction.md)
 5. [添一条观测，预测方差到底会少多少](05_kriging_incremental_update.md)
 6. [方向差异与空间协方差](06_spatial_kriging_anisotropy.md)
+7. [半变异函数怎样定义一个增量模型](07_conditionally_negative_variograms.md)
+8. [只用半变异做克里金，并把趋势留在模型里](08_intrinsic_kriging_and_drift.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第七章在点值不必平稳时刻画可用的半变异，第八章在有未知趋势和观测误差时给出只依赖半变异的预测。后续可再讨论半变异的统计拟合与验证，以及预测中估计模型参数造成的不确定性。

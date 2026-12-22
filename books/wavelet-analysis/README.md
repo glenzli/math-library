@@ -7,6 +7,7 @@
 ## 正文
 
 1. [成对平均和差怎样构成 Haar 系数](01_introduction_to_wavelet_analysis.md)
+2. [从局部平均到区间上的 Haar 基](02_dyadic_averages_and_continuous_haar_basis.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -14,4 +15,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+有限和区间上的 Haar 变换已经建立。可继续读尺度函数与多分辨率分析，比较 Haar 的分段常值近似和更平滑的小波基。

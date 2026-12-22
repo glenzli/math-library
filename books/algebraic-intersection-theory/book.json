@@ -29,6 +29,16 @@
       "title": "第三章　把一个变量消掉，怎样数出一束交点的重数"
     },
     {
+      "id": "initial-forms-and-local-additivity",
+      "file": "04_initial_forms_and_local_additivity.md",
+      "title": "第四章　最低次项何时决定局部重数"
+    },
+    {
+      "id": "projective-plane-bezout",
+      "file": "05_projective_plane_bezout.md",
+      "title": "第五章　射影平面里为何恰好数到次数的乘积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

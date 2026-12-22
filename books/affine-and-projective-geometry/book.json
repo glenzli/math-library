@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "affine-and-projective-geometry",
   "title": "仿射与射影几何",
-  "description": "从平行、相交和仿射坐标进入射影空间、对偶和几何变换。",
+  "description": "从平行与重心坐标进入射影平面、交比、对偶与圆锥曲线。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -37,6 +37,26 @@
       "id": "pencils-and-duality",
       "file": "05_pencils_and_duality.md",
       "title": "第五章　点列、线束与对偶对应"
+    },
+    {
+      "id": "conics-tangents-and-polarity",
+      "file": "06_conics_tangents_and_polarity.md",
+      "title": "第六章　圆锥曲线的切线与极性"
+    },
+    {
+      "id": "conic-parametrization-and-affine-types",
+      "file": "07_conic_parametrization_and_affine_types.md",
+      "title": "第七章　圆锥曲线的参数与仿射类型"
+    },
+    {
+      "id": "conic-pencils-and-five-point-determination",
+      "file": "08_conic_pencils_and_five_point_determination.md",
+      "title": "第八章　四点的圆锥曲线束与五点的唯一性"
+    },
+    {
+      "id": "pascal-converse-and-brianchon-duality",
+      "file": "09_pascal_converse_and_brianchon_duality.md",
+      "title": "第九章　Pascal 直线与 Brianchon 共点"
     },
     {
       "id": "solutions",

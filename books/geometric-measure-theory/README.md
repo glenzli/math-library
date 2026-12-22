@@ -11,6 +11,10 @@
 3. [一条弯曲的线怎样用小区间量长度](03_lipschitz_arcs_hausdorff_length.md)
 4. [盒维数怎样依赖覆盖尺度](04_finite_grid_box_dimensions.md)
 5. [积集的网格覆盖与盒维数](05_covering_bounds_for_products.md)
+6. [从覆盖代价反推出测度](06_frostman_measures_and_dyadic_content.md)
+7. [Riesz 能量与平面上的典型投影](07_riesz_energy_and_planar_projections.md)
+8. [把切平面的面积拼成曲面的面积](08_normalized_hausdorff_and_smooth_area.md)
+9. [按水平集切开积分：标量余面积公式](09_scalar_coarea_and_level_sets.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,8 +22,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
-
-1. 质量分布下界
-2. 整流集
-3. 面积与余面积
+第 8 章从归一化 Hausdorff 测度推导光滑单射的面积公式，第 9 章推导 C¹ 标量余面积及水平集推前密度。后续可研究 Lipschitz 参数与重数、向量值余面积及一般整流集。

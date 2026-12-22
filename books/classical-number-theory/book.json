@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "classical-number-theory",
   "title": "经典数论",
-  "description": "从整数的结构、算术函数与初等分布现象走向经典解析数论的教育。",
+  "description": "从整数结构、算术函数和约数和进入互素格点、Farey 分数与素数分布的初等估计。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -42,6 +42,16 @@
       "id": "mobius-inversion-and-squarefree-count",
       "file": "06_mobius_inversion_and_squarefree_count.md",
       "title": "第六章　莫比乌斯反演与无平方因子整数"
+    },
+    {
+      "id": "coprime-lattice-points-and-farey-fractions",
+      "file": "07_coprime_lattice_points_and_farey_fractions.md",
+      "title": "第七章　互素格点、欧拉函数与 Farey 分数"
+    },
+    {
+      "id": "elementary-chebyshev-prime-bounds",
+      "file": "08_elementary_chebyshev_prime_bounds.md",
+      "title": "第八章　从中央二项式系数估计素数个数"
     },
     {
       "id": "solutions",

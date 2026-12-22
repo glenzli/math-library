@@ -12,6 +12,8 @@
 4. [把马尔可夫链倒着播，什么时候看不出区别](04_stationary_reversal_detailed_balance.md)
 5. [有限马尔可夫链的长期报酬](05_finite_chain_reward_poisson_equation.md)
 6. [有限链的回返与再生计数](06_mean_return_cycles.md)
+7. [可逆链的谱间隙与混合](07_reversible_spectral_gap_and_mixing.md)
+8. [瓶颈、导通率与 Cheeger 界](08_conductance_and_cheeger_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,8 +21,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
-
-1. 吸收时间
-2. 可逆链
-3. 鞅与停止
+接下来可把离散转移改成连续时间的跳跃过程，比较其生成元、等待时间与平稳律，再进入更一般的鞅和停止问题。

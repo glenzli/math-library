@@ -29,6 +29,16 @@
       "title": "第三章　有限点云投影到几维后还能保住距离"
     },
     {
+      "id": "subgaussian-sums-and-bernstein-bounds",
+      "file": "04_subgaussian_sums_and_bernstein_bounds.md",
+      "title": "第四章　从次高斯独立和到平方的 Bernstein 界"
+    },
+    {
+      "id": "sphere-nets-and-covariance-concentration",
+      "file": "05_sphere_nets_and_covariance_concentration.md",
+      "title": "第五章　球面网与样本协方差的集中"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

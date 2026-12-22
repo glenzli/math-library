@@ -9,6 +9,8 @@
 1. [等周问题的第一个离散模型](01_shape_optimization_foundations.md)
 2. [面积约束下的平面曲线一阶变分](02_first_variation_under_area_constraint.md)
 3. [改变边界而不一样地挪动内部会发生什么](03_simple_area_shape_sensitivity.md)
+4. [等周不等式与 Fourier 亏量](04_fourier_isoperimetry_and_deficit.md)
+5. [把竖直截线移到中间，再找最优凸体](05_steiner_symmetrization_and_convex_existence.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -16,8 +18,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
-
-1. 形状导数
-2. 连续等周
-3. 变分与存在性
+第 4 章用等速 Fourier 系数给出连续等周不等式及亏量估计；第 5 章用 Steiner 对称化和支撑函数证明凸体最优解的存在、唯一性。后续可再研究一般有限周长集合的紧性与极小问题。

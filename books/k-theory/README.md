@@ -11,6 +11,8 @@
 3. [虚向量丛的秩与行列式](03_determinant_of_virtual_bundles.md)
 4. [带基点空间的约化 K 群](04_reduced_k_group_of_pointed_spaces.md)
 5. [约化 K 群的拉回与基点变换](05_split_reduced_k_functoriality.md)
+6. [有限投射模与代数 K₀](06_projective_modules_and_algebraic_k_zero.md)
+7. [有限投射分解与 G₀](07_finite_resolutions_and_g_zero.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,5 +25,5 @@
 1. 拉回函子与相对群
 2. 向量丛的分类空间
 3. Bott 周期性
-4. 有限生成射影模的 K_0
+4. 代数 K₁ 与稳定一般线性群
 5. 高阶 K 群和广义上同调

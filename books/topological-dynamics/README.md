@@ -13,14 +13,13 @@
 5. [换一种读法以后，混合现象还在吗](05_sliding_block_factor_onto_mixing.md)
 6. [高阶块表示与共轭](06_higher_block_conjugacy.md)
 
+7. [极小性、有界回返与 Sturmian 编码](07_minimality_and_sturmian_coding.md)
+8. [一致时间平均与唯一遍历](08_unique_ergodicity_and_uniform_averages.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
-
-1. 子移位
-2. 遍历与极小
-3. 拓扑熵
+第七、八章从无理旋转构造 Sturmian 子移位，先找有界回返，再精确读出各字块的频率。后续可讨论拓扑熵与不变测度的关系，以及间断编码如何改变因子映射的性质。

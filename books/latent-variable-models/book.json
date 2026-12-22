@@ -29,6 +29,16 @@
       "title": "第三章　看不见分组会少掉多少参数信息"
     },
     {
+      "id": "finite-latent-em-and-likelihood-bounds",
+      "file": "04_finite_latent_em_and_likelihood_bounds.md",
+      "title": "第四章　有限潜标签的 EM：下界、支撑与固定点"
+    },
+    {
+      "id": "gaussian-mixture-variance-floor",
+      "file": "05_gaussian_mixture_variance_floor.md",
+      "title": "第五章　正态混合：方差塌缩与有下界的 EM"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -483,3 +483,127 @@ $$
 这三种情形都满足 $T\downarrow0$ 和 $J\downarrow0$，却给出不同的极限。因此仅知道温度与耦合都趋于零还不够；必须比较它们，使乘积 $\beta J$ 的极限行为得到确定。命题 5.7 的低温结论固定了 $J$，并没有让它随温度减小。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1　题解。** 仍用命题 6.2 的双射 $\sigma\leftrightarrow(\sigma_1,R_1,\ldots,R_{n-1})$。在新坐标下，权重为 $\prod_{k=1}^{n-1}e^{K_kR_k}$，对首格和各键分别求和便得到
+$$
+Z_n=2\prod_{k=1}^{n-1}2\cosh K_k.
+$$
+各键独立且 $\mathbb E R_k=\tanh K_k$。当 $i\le j$ 时，由 $\sigma_i\sigma_j=\prod_{k=i}^{j-1}R_k$，有 $\mathbb E(\sigma_i\sigma_j)=\prod_{k=i}^{j-1}\tanh K_k$。当 $i>j$ 时互换 $i,j$；同点时空乘积为 $1$。四格例中的首末相关为 $(1/2)(-1/2)(1/4)=-1/16$，故同向概率是 $(1-1/16)/2=15/32$。每条键为畴壁的概率是 $(1-\tanh K_k)/2$，相加得到均值 $1/4+3/4+3/8=11/8$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2　题解。** 令 $p=(1-c)/2$。给定 $\sigma_1=a$ 不改变任何键的概率，所以这一步之后 $D_n$ 仍是命题 6.2 的二项变量。再要求 $\sigma_n=b$ 等价于 $\prod_{i=1}^{n-1}R_i=ab$，即 $(-1)^{D_n}=ab$。由命题 6.3，在前一条件下该事件概率为 $(1+ab c^{n-1})/2>0$。因此对 $0\le k\le n-1$，
+$$
+P_n(D_n=k\mid\sigma_1=a,\sigma_n=b)
+=\frac{\binom{n-1}{k}p^k(1-p)^{n-1-k}\,1_{\{(-1)^k=ab\}}}{(1+ab c^{n-1})/2},
+$$
+其余 $k$ 概率为零。$n=4$、$p=1/4$ 且 $ab=-1$ 时，允许的两项二项权重为 $3(1/4)(3/4)^2=27/64$ 与 $(1/4)^3=1/64$。用两项之和归一化，得到 $27/28$ 与 $1/28$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3　题解。** 命题 6.6 中，$i=3,n=5$ 时 $c^{i-1}=c^{n-i}=1/4$、$c^{n-1}=1/16$。两端都向上时，第三格的条件均值是 $(1/2)/(17/16)=8/17$，向上的概率 $(1+8/17)/2=25/34$。$a=1,b=-1$ 时，分子为零，因而向上的概率为 $1/2$。一般地，当 $i-1=n-i$ 且 $b=-a$ 时，这两个同幂次的项一次乘 $a$、一次乘 $-a$，仍恰好相消。分母由于 $|c|<1$ 严格为正，所以对包括 $c<0$ 在内的所有有限参数，结论不变。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4　题解。** 记 $T_n=\sum_{i=1}^n\sigma_i$，$Z_n(h)=\sum_\sigma w_n(\sigma)e^{hT_n(\sigma)}$。对有限和求导，
+$$
+\frac{Z_n'(h)}{Z_n(h)}=\mathbb E_{n,h}T_n,\qquad
+\frac{Z_n''(h)}{Z_n(h)}=\mathbb E_{n,h}T_n^2.
+$$
+再由商法则，
+$$
+\frac{d}{dh}\mathbb E_{n,h}\bar\sigma_n
+=\frac1n\left(\frac{Z_n''(h)}{Z_n(h)}-\left[\frac{Z_n'(h)}{Z_n(h)}\right]^2\right)
+=n\operatorname{Var}_{n,h}(\bar\sigma_n).
+$$
+令 $h=0$，命题 6.4 给出 $n\to\infty$ 的极限 $e^{2K}$。在 $c=1/2,n=4$ 时，例题 6.5 给出零场方差 $33/64$，故导数等于 $33/16$。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5　题解。** 记 $\lambda=e^{-\alpha}>0$。单键畴壁概率为
+$$
+p_n=\frac1{1+e^{2K_n}}=\frac1{1+n e^\alpha}.
+$$
+所以 $(n-1)p_n\to\lambda$、$(n-1)p_n^2\to0$，而 $c_n=\tanh K_n=1-2p_n$。对充分大的 $n$，$c_n>0$；由 $\log(1-x)=-x+O(x^2)$（$x\to0$），
+$$
+(n-1)\log c_n\longrightarrow-2\lambda.
+$$
+命题 6.3 的相关是 $c_n^{n-1}$，故极限为 $e^{-2\lambda}$。给定固定的 $k\ge0$，当 $n>k$ 时由命题 6.2，
+$$
+P_n(D_n=k)=\frac{\prod_{j=1}^{k}(n-j)p_n}{k!}(1-p_n)^{n-1-k}
+\ \longrightarrow\ \frac{\lambda^k}{k!}e^{-\lambda}.
+$$
+第一因子各项 $(n-j)p_n$ 趋于 $\lambda$（$k=0$ 时空乘积为 $1$）；最后一个因子用同一对数估计。这个极限是参数 $\lambda$ 的 Poisson 概率。固定有限 $K$ 时畴壁概率是严格正的常数，$|c|^{n-1}\to0$。现在每条键出现畴壁的概率按 $1/n$ 下降，整条链只积累了有限的平均畴壁数，两端相关不会像固定温度那样消失。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1　题解。** 在任一方向 $e_j$ 上，只有坐标 $m,2m,\ldots,(q-1)m$ 到下一层的键被划开，共 $q-1$ 个切面。指定一条跨面键的起点时，其余 $d-1$ 个坐标各有 $n$ 种选法，故该方向的删键数为 $(q-1)n^{d-1}$。每条键只按正方向记一次，不能把到下一层、从下一层返回算成两条不同键。由命题 7.2，
+$$
+\left|\log Z_n(h)-q^d\log Z_m(h)\right|\le S(q-1)n^{d-1}.
+$$
+除以 $n^d$，并用 $n=qm$，得到所需界。估计对各方向都取了 $|K_j|$，不要求符号一致。$q=1$ 时没有切面，误差为零。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2　题解。** 固定 $m$，取 $n_j\ge m$，令 $q_j=\lfloor n_j/m\rfloor$、$N_j=q_jm$、$V=\prod_j n_j$、$V_0=\prod_j N_j$。先用边长 $m$ 的方箱填满内盒 $\prod_j\{1,\ldots,N_j\}$，其余 $V-V_0$ 格视作单格。核心区域沿第 $j$ 个方向删掉 $(q_j-1)\prod_{k\ne j}N_k$ 条键，至多是 $V/m$。接触余格的其余被删键的加权误差至多 $2S(V-V_0)$。和定理 7.3 同样应用命题 7.2、以及 $|p_1(h)-p_m(h)|\le2B$，得
+$$
+|p_\Lambda(h)-p_m(h)|\le S/m+(2S+2B)(1-V_0/V).
+$$
+由于 $1-\prod_j (N_j/n_j)\le\sum_j(1-N_j/n_j)\le\sum_j m/n_j$，只要最小边长趋于无穷，对固定 $m$ 就有 $V_0/V\to1$。定理 7.3 还给出 $|p_m(h)-p(h)|\le S/m$；合并后令 $m\to\infty$ 即证自由边界的极限。
+
+固定外部朝向多出第 $j$ 个方向的 $2V/n_j$ 条边界键，所以压力误差至多 $2\sum_j |K_j|/n_j$，也趋于零。这两处都没有使用边长比有界。若某个方向不变大，余条带不一定可忽略，边界键的每格权重也不一定趋零。例如取 $d=2$、$n_1=1$、$n_2\to\infty$、$K_1\ne0$、$K_2=0$、$h=0$，盒内没有带非零耦合的键，故每格压力恒为 $\log2$；而方箱压力极限是例题 7.4 的 $\log(2\cosh K_1)>\log2$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3　题解。** 加入环绕键就是对开链中的每个构型乘 $e^{K\sigma_n\sigma_1}$，所以配分函数之比为开链期望
+$$
+\mathbb E_n e^{K\sigma_n\sigma_1}
+=\cosh K+\sinh K\,\mathbb E_n(\sigma_n\sigma_1).
+$$
+命题 6.3 给出 $\mathbb E_n(\sigma_n\sigma_1)=c^{n-1}$，故比值等于 $\cosh K(1+c^n)$。因 $|c|<1$，$n(p_n^{\mathrm{per}}(0)-p_n(0))=\log\cosh K+\log(1+c^n)\to\log\cosh K$。此外每个构型的乘数介于 $e^{-|K|}$ 与 $e^{|K|}$ 之间；其期望也在同一区间，取对数再除以 $n$ 就得到有限箱误差界。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4　题解。** 配分函数是 $2\cosh(Vh+\delta_V)$。由 $e^{|x|}\le2\cosh x\le 2e^{|x|}$，
+$$
+|h+\delta_V/V|\le V^{-1}\log Z_V(h)\le |h+\delta_V/V|+(\log2)/V.
+$$
+代入假设，两边都趋于 $|h|$。在 $h=0$，磁化的可能值是 $+1,-1$，概率之差为 $\tanh\delta_V$，这就是均值。
+（a）常数取 $\delta_V=\tfrac12\log((1+u)/(1-u))$，则均值恒为 $u$。
+（b）取 $\delta_V=\sqrt V$，则均值趋于 $1$。
+（c）取 $\delta_V=(-1)^V\sqrt V$，则均值的偶、奇子序列分别趋于 $1,-1$。这三种做法都满足 $\delta_V/V\to0$，所以同一个极限压力尖点并没有选择出唯一有限体积磁化。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5　题解。** 所有方向的耦合都为零时，任一边界的配分函数都为 $(2\cosh h)^{n^d}$。于是有限箱压力和极限压力等于 $p(h)=\log(2\cosh h)$。按定理 7.6 的有限和求导公式，
+$$
+\mathbb E_{n,h}M_n=\tanh h,\qquad
+\operatorname{Var}_{n,h}(M_n)=\frac{1-\tanh^2 h}{n^d}.
+$$
+对任意实数 $t$，因 $p''(x)=1-\tanh^2 x\le1$，Taylor 公式给出 $p(h+t)-p(h)-t\tanh h\le t^2/2$。写 $V=n^d$，用同一定理证明中的矩生成函数公式，得到 $\mathbb E e^{t V(M_n-\tanh h)}\le e^{Vt^2/2}$。对上尾使用 $t=\varepsilon>0$，指数变量在事件上至少为 $e^{V\varepsilon^2}$；由 Markov 不等式，上尾至多 $e^{-V\varepsilon^2/2}$。对下尾取 $t=-\varepsilon$，阈值和上界相同。两项相加即可。
+
+</div>

@@ -13,6 +13,8 @@
 5. [主理想与偏序的理想完备化](05_principal_ideals_and_ideal_completion.md)
 6. [有限分配格与下闭集表示](06_distributive_lattices_and_finite_downsets.md)
 7. [格中的理想与素滤子](07_ideals_and_prime_filters.md)
+8. [模格的区间转置与秩](08_modular_lattices_and_rank.md)
+9. [代数格的紧元与理想表示](09_algebraic_lattices_and_compact_elements.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -25,6 +27,6 @@
 
 下一批章节依学科主线安排如下。
 
-1. Boolean 代数与 Stone 对偶接口
-2. 格的同态、理想和表示
-3. 连续格与应用
+1. 无限分配格的分离与表示（Boolean 代数和 Stone 对偶另见《点集拓扑》第十三章）
+2. 连续格、逼近关系与 Scott 拓扑
+3. 格的完备性与同态的进一步例子

@@ -39,6 +39,16 @@
       "title": "第五章　黎曼球面上的除子"
     },
     {
+      "id": "meromorphic-differentials-and-residues",
+      "file": "06_meromorphic_differentials_and_residues.md",
+      "title": "第六章　亚纯微分、留数与典范除子"
+    },
+    {
+      "id": "periods-and-single-valued-primitives",
+      "file": "07_periods_and_single_valued_primitives.md",
+      "title": "第七章　周期与单值原函数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

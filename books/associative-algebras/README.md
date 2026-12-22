@@ -8,6 +8,12 @@
 
 1. [有限维结合代数、理想与矩阵单位](01_finite_dimensional_algebras_and_matrix_units.md)
 2. [正则模、代数表示与自同态](02_regular_modules_and_endomorphisms.md)
+3. [简单模与合成列](03_simple_modules_and_composition_series.md)
+4. [半单模与矩阵块分解](04_semisimple_modules_and_matrix_blocks.md)
+5. [Jacobson 根基与半单商](05_jacobson_radical_and_semisimple_quotient.md)
+6. [Fitting 分解、Krull–Schmidt 定理与投射模](06_fitting_krull_schmidt_and_projective_tops.md)
+7. [幂等元提升与投射覆盖](07_idempotent_lifting_and_projective_covers.md)
+8. [满幂等元与模范畴等价](08_full_idempotents_and_morita_equivalence.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -15,10 +21,4 @@
 
 承接抽象代数已写环论和模群代数，深入结合代数的代数结构，与李代数和表示相接。
 
-下一批章节依学科主线安排如下。
-
-1. 有限维模和简单模
-2. 有限维半单代数与分解
-3. Jacobson 根基的基本结构
-4. 投射模与有限长度
-5. 代数和模的表示理论
+第五、六章把根基商、不可分解直和与投射模的顶串起来，第七、八章用幂等元与投射覆盖建立满角的模范畴等价。后续可学习箭图表示、带关系的道路代数与有限维代数的表示类型。

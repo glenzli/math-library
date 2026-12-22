@@ -1052,3 +1052,45 @@ $$
 对每个 $\delta>0$ 都成立。即使所有连续函数的读数趋近，也没有全变差收敛。
 
 </div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解。** 在 $L^1$ 上，范数为 $\|h\|_\infty=2$；取 $f=2\mathbf1_{(0,1/2)}$，则 $\|f\|_1=1$ 且 $\int fh=4(1/2)=2$。在 $L^2$ 上，
+$$
+\|h\|_2=\sqrt{4/2+1/2}=\sqrt{5/2}.
+$$
+取 $f=h/\|h\|_2$，它的 $L^2$ 范数为一，积分读数为 $\|h\|_2$。两个范数上界都来自定理 14.2，给出的测试函数分别达到上界。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解。** 有 $\|h\|_2=(\int_0^1 t^2\,\mathrm dt)^{1/2}=1/\sqrt3$。由定理 14.2，这也是泛函范数。选 $f=\sqrt3\,t\,e^{-2\pi i t}$，使 $fh=\sqrt3\,t^2$ 且 $\|f\|_2=1$，故读数为 $1/\sqrt3$。若用 $h/\|h\|_2$，乘积中相位变为 $e^{4\pi it}$，不是同一个相位；积分模严格小于 $\int|fh|$。若三角不等式取等，乘一个单位复数把积分转为非负实数后，非负函数 $|fh|-\operatorname{Re}(e^{i\theta}fh)$ 的积分必为零，迫使该相位几乎处处恒定，这里并非如此。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解。** 若延拓存在，定理 14.2 的密度在 $j$ 处必须等于 $\Lambda(e_j)=j^{-s}$，其中 $e_j$ 是第 $j$ 个单位向量。反之，若该序列属于 $\ell^q$，定理直接给出一个延拓；有限支撑序列在 $\ell^p$ 中稠密，故延拓唯一。对 $1<p<\infty$，$\sum_{j\ge1} j^{-sq}$ 有限当且仅当 $sq>1$（用积分判别），即 $s>1/q$。对 $p=1$，权重只需有界；$s>0$ 时 $j^{-s}\le1$，总有延拓，且范数等于 $1$。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解。** 每个 $\varepsilon\in(0,1)$ 都有正测度区间 $(1-\varepsilon,1)$ 使 $t>1-\varepsilon$，所以 $\|h\|_\infty=1$。若 $\|f\|_1=1$，则 $(1-t)|f(t)|$ 在 $\{|f|>0\}$ 上为正，而该集合有正测度，故 $\int(1-t)|f(t)|>0$。因此 $|\int tf|\le\int t|f|<1$。另一方面，$f_n=n\mathbf1_{(1-1/n,1)}$ 的 $L^1$ 范数为一，读数为 $1-1/(2n)$，故可任意接近范数。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解。** 若 $u\in c_0$，序列 $u+a\boldsymbol1$ 的普通极限就是 $a$，故表示中的 $a$ 唯一。极限是线性的，且
+$$
+|\Lambda_0(u+a\boldsymbol1)|=|a|
+=\lim_{j\to\infty}|u_j+a|
+\le\|u+a\boldsymbol1\|_\infty.
+$$
+取 $\boldsymbol1$ 给出等号，所以范数为 $1$。实 Hahn–Banach 定理给出到实 $\ell^\infty$ 的一个保范数延拓 $\Lambda$。若有 $h\in\ell^1$ 表示 $\Lambda$，逐个单位向量 $e_j$ 测试，因 $e_j\in c_0$，得到 $h_j=\Lambda_0(e_j)=0$。于是该权重对 $\boldsymbol1$ 的读数为零，与 $\Lambda(\boldsymbol1)=\Lambda_0(\boldsymbol1)=1$ 矛盾。
+
+</div>

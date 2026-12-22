@@ -435,3 +435,123 @@ $$
 时间变量没有改变，也不需要假定向量场完备。若 $z(t)$ 对所有实数 $t$ 有定义，则对任意 $T>0$，由 $F$ 的单射性，$w(t+T)=w(t)$ 对所有 $t$ 成立，当且仅当 $z(t+T)=z(t)$ 对所有 $t$ 成立。这就证明了正周期集合相同，包括常值曲线的情形。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 写坐标点为 $x=(q,p)$，向量为 $v=(v_q,v_p)$。在 $tx=(tq,tp)$，系数是 $t^2q^2$，而 $\bigl(dq\wedge dp\bigr)(x,v)=qv_p-pv_q$。因此
+$$
+\alpha_x(v)=\int_0^1 t^3 q^2(qv_p-pv_q)\,dt,\qquad
+\alpha=\tfrac14q^2(q\,dp-p\,dq).
+$$
+直接求外微分：
+$$
+d\alpha
+  =\tfrac34q^2\,dq\wedge dp-\tfrac14\,d(q^2p)\wedge dq
+  =\tfrac34q^2\,dq\wedge dp+\tfrac14q^2\,dq\wedge dp
+  =q^2\,dq\wedge dp .
+$$
+中间的一项用的是 $dq\wedge dq=0$ 和 $dp\wedge dq=-dq\wedge dp$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 取 $Q^1=q^1,Q^2=q^2,P_1=p_1,P_2=p_2-(q^1)^2$，则
+$$
+dQ^1\wedge dP_1+dQ^2\wedge dP_2
+=dq^1\wedge dp_1+dq^2\wedge dp_2
+     -2q^1dq^2\wedge dq^1=\omega .
+$$
+逆变换是 $q^i=Q^i,p_1=P_1,p_2=P_2+(Q^1)^2$，与原变换同为全局光滑多项式映射，故这些是全局坐标。也由此直接验证原来的二形式闭且非退化。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 由标准辛形式公式，$\omega_0=-d(p_1dq^1+p_2dq^2)$，故 $\omega_0$ 与 $\omega_1$ 都正合。将一个非退化双线性形式乘以 $-1$ 仍非退化，故两者都辛。四维中辛定向由 $\omega^2/2$ 给出（标准辛基中是两对辛坐标体积元的乘积）；$\omega_1^2=\omega_0^2$，故同向。然而 $(1-t)\omega_0+t\omega_1=(1-2t)\omega_0$ 在 $t=1/2$ 为零，不能用于定理 6.5。取线性同构 $F(q^1,q^2,p_1,p_2)=(q^1,q^2,-p_1,-p_2)$，则 $F^*\omega_0=-\omega_0$，所以 $F^*\omega_1=\omega_0$。直线路径失效并不意味着两个端点之间没有全局保辛变换。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 因 $1+t a\cos q\ge1-|a|>0$，整条路径均辛。取 $\alpha_t=a\sin q\,dp$，则 $d\alpha_t=\partial_t\omega_t$。若 $Y_t=A_t\partial_q+B_t\partial_p$，收缩方程为
+$$
+(1+ta\cos q)(A_t\,dp-B_t\,dq)=-a\sin q\,dp.
+$$
+故 $B_t=0$ 且 $A_t=-a\sin q/(1+ta\cos q)$。从初态 $(q_0,p_0)$ 出发，$p_t=p_0$，同时
+$$
+\frac{d}{dt}(q_t+ta\sin q_t)
+=(1+ta\cos q_t)\dot q_t+a\sin q_t=0 .
+$$
+所以新角满足 $q_t+ta\sin q_t=q_0$，在实数上可对任意实代表求解。左边关于 $q_t$ 严格递增、两端趋于无穷并与 $2\pi$ 平移相容，因而给出唯一角度及光滑逆。固定 $t$ 对方程微分，得 $(1+ta\cos q_t)dq_t=dq_0$，因此
+$$
+\Phi_t^*\omega_t=(1+ta\cos q_t)dq_t\wedge dp_0=dq_0\wedge dp_0 .
+$$
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 令 $\omega_0=dq\wedge dp$，用它定向环面。如果有微分同胚 $F$ 满足 $F^*(2\omega_0)=\omega_0$，由于两形式对所选定向均为正，$F$ 必保定向。故积分换元给出
+$$
+\int_{T^2}\omega_0=\int_{T^2}F^*(2\omega_0)
+             =2\int_{T^2}\omega_0,
+$$
+而 $\int_{T^2}\omega_0=(2\pi)^2>0$，矛盾。若拉回方向相反，可对逆映射使用同样论证。Darboux 定理是局部结论，不要求把整个环面一次放进同一坐标区，也不改变这种全局积分障碍。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** $z=q+ip$ 的速度为 $ikz=-kp+ikq$，故生成场 $Y=-kp\,\partial_q+kq\,\partial_p$。于是
+$$
+\iota_Y(dq\wedge dp)=-kp\,dp-kq\,dq
+   =d\left(-\tfrac{k}{2}(q^2+p^2)\right).
+$$
+所以在原点为零的动量函数为 $H=-k|z|^2/2$。若 $k=0$，作用恒等，所有点固定，$H=0$。若 $k\ne0$，只有原点被整个圆群固定；对任意非零 $z$，稳定子为满足 $kt\in2\pi\mathbb Z$ 的角类，共 $|k|$ 个。因而这一作用在非零集合上自由当且仅当 $|k|=1$；$|k|>1$ 时没有非零的全群固定点，却也不是自由作用。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 平移保持两角的微分，故保持 $dq\wedge dp$。生成场是 $\partial_q$，收缩得 $dp$。虽然后者是全局闭一形式，却不是全局正合一形式：取闭曲线 $\gamma(s)=(q_0,[s])$，$0\le s\le2\pi$，其中 $q_0$ 固定。拉回 $dp$ 得 $ds$，积分为 $2\pi$。任何形如 $dH$ 的一形式在闭曲线上的积分均为端点函数值之差 $0$，所以不存在全局 $H$ 满足式 (7.1)。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 第一复平面的速度是例题 7.2 的 $\bigl(p_1,-q^1\bigr)$，第二复平面速度为 $\bigl(2p_2,-2q^2\bigr)$。用相同的收缩计算，得到
+$$
+H=\tfrac12\bigl(|z_1|^2+2|z_2|^2\bigr).
+$$
+它的微分仅在 $z_1=z_2=0$ 时为零，所以每个正 $c$ 都是正则值。若 $z_1\ne0$，固定该点要求 $e^{-it}=1$，作用自由。若 $z_1=0$ 且 $H=c>0$，则 $z_2\ne0$，固定点条件仅为 $e^{-2it}=1$，稳定子是 $\{[0],[\pi]\}$。因此这条正则水平集上恰在 $z_1=0$ 的点不自由，尽管没有一点被整个圆群固定。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 生成向量场为 $\partial_q$，与 $\operatorname{pr}_N^*\omega_N$ 收缩为零，并有 $\iota_{\partial_q}(dq\wedge dp)=dp$，故取 $H=p$。每个实数都是正则值，且水平集 $P=\{(q,c,n):q\in S^1,\ n\in N\}$ 上的平移圆作用自由。投影 $(q,c,n)\mapsto n$ 将商识别为 $N$；在任意固定 $q$ 的切片中，这个识别与商图的光滑结构相容。在水平集上 $dp$ 的拉回为零，因此 $i^*(dq\wedge dp+\operatorname{pr}_N^*\omega_N)$ 恰为从 $N$ 拉回的 $\omega_N$。由式 (7.2) 的唯一性，约化形式就是 $\omega_N$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 在第二张图用截面 $\sqrt{2c/(1+|v|^2)}(v,1)$。和例题 7.5 一样，只是贡献二形式的复坐标换成第一个，因此本图中的形式是 $2c(1+|v|^2)^{-2}\,du\wedge ds$。在重叠处 $v=1/w$ 是全纯映射，实 Jacobian 的行列式为 $|-1/w^2|^2=|w|^{-4}$；这是由 Cauchy–Riemann 方程给出的行列式公式，也可对 $v=(x-iy)/(x^2+y^2)$ 直接求导。所以拉回本图的二形式，得到
+$$
+\frac{2c\,|w|^{-4}}{(1+|w|^{-2})^2}\,dx\wedge dy
+ =\frac{2c}{(1+|w|^2)^2}\,dx\wedge dy ,
+$$
+与第一张图一致。
+
+第一张图覆盖 $\mathbb{CP}^1$ 除一个点之外的全部。该点在第二张图的坐标中零面积，且辛形式系数光滑，故积分可在整张 $w$ 平面上计算。用极坐标、取 $\omega_c$ 给出的正定向，
+$$
+\int_{\mathbb{CP}^1}\omega_c
+ =\int_0^{2\pi}\int_0^\infty\frac{2c\,r}{(1+r^2)^2}\,dr\,d\theta
+ =2\pi c .
+$$
+
+</div>

@@ -17,6 +17,12 @@
 9. [辐角原理与 Rouché 定理](09_rouche_and_zero_counting.md)
 10. [开映射、最大模与圆盘映射](10_open_mapping_and_schwarz_pick.md)
 11. [调和函数、Poisson 积分与圆盘边界值](11_harmonic_functions_and_poisson_integral.md)
+12. [正规族与 Hurwitz 定理](12_normal_families_and_hurwitz.md)
+13. [Riemann 映射定理](13_riemann_mapping_theorem.md)
+14. [解析延拓与单值化定理](14_analytic_continuation_and_monodromy.md)
+15. [覆盖映射与单值分支](15_covering_maps_and_single_valued_branches.md)
+16. [无穷乘积与 Weierstrass 因子分解](16_infinite_products_and_weierstrass_factorization.md)
+17. [Mittag-Leffler 定理与部分分式](17_mittag_leffler_and_partial_fractions.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -24,8 +30,4 @@
 
 依数学分析补多元微分与积分，后续衔接解析数论、位势及复几何。
 
-下一批章节依学科主线安排如下。
-
-1. 正规族与 Riemann 映射
-2. Riemann 曲面初步
-3. 从单复变进入多复变
+解析延拓后的多值现象，可接着读 《Riemann 曲面》一册；之后可进入多复变。

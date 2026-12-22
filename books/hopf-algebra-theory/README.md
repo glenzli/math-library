@@ -1,6 +1,6 @@
 # Hopf 代数
 
-本书从具体例子进入Hopf 代数，逐步建立定义与基本结论。
+从群代数和群上的函数入手，说明余乘与卷积为什么是两个不同的操作，再计算本原元、连通分次反极与字上的洗牌。
 
 当前版本为扩写中的阶段稿。
 
@@ -8,6 +8,10 @@
 
 1. [有限群的两种 Hopf 代数怎样互为对偶](01_introduction_to_hopf_algebra_theory.md)
 2. [卷积单位与反极映射](02_antipode_convolution.md)
+3. [群状元与本原元](03_grouplike_and_primitive_elements.md)
+4. [连通分次的反极与洗牌对偶](04_connected_graded_antipodes_and_duals.md)
+5. [余模、矩阵系数与对偶代数作用](05_comodules_matrix_coefficients_and_dual_actions.md)
+6. [Hopf 模及其余不变元分解](06_hopf_modules_and_coinvariants.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -15,4 +19,8 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第五、六章从余模的群标签与对偶作用进入 Hopf 模基本定理。接下来可读：
+
+1. 李代数的泛包络与本原元
+2. 双代数态射、商与 Hopf 理想
+3. 对称函数及组合 Hopf 代数

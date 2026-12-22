@@ -476,3 +476,139 @@ $$
 $$
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 在确定网格上，按首次满足 $|M_{t_j}|>\lambda$ 的位置分成互不相交的事件 $A_j\in\mathcal F_{t_j}$。在 $A_j$ 上 $|M_{t_j}|^2>\lambda^2$，而条件 Jensen 给出 $|M_{t_j}|^2\le\mathbb E[|M_T|^2\mid\mathcal F_{t_j}]$。于是
+$$
+\lambda^2\sum_j\mathbb P(A_j)
+\le\sum_j\mathbb E[\mathbf1_{A_j}|M_{t_j}|^2]
+\le\mathbb E\left[|M_T|^2\mathbf1_{\cup_j A_j}\right]
+\le\mathbb E|M_T|^2.
+$$
+在递增的二进网格上取极限。连续路径的上确界严格超过 $\lambda$ 时，某个二进时刻的值也严格超过它，故超水平事件递增到题中的事件（不计零测集）。因此 $\mathbb P\{\sup_{s\le T}|M_s|>\lambda\}\le\lambda^{-2}\mathbb E|M_T|^2$。对 $M^H$ 用 Itô 等距得上界 $\lambda^{-2}\|H\|_T^2$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 两个过程在 $t\le a$ 时都是零；在 $t>a$ 时，分别为 $M_t^H=B_a(B_t-B_a)$、$M_t^K=B_t-B_a$。由定理 6.3 和推论 6.4，二次变差分别为
+$$
+B_a^2(t-a)_+,\qquad (t-a)_+,
+$$
+二次协变差为 $B_a(t-a)_+$。对 $t>a$，$B_t-B_a$ 独立于 $\mathcal F_a$，两个积分终点都是零均值，故终点协方差为
+$$
+\mathbb E[B_a(B_t-B_a)^2]=\mathbb E[B_a]\,\mathbb E[(B_t-B_a)^2]=0.
+$$
+但二次协变差 $B_a(t-a)$ 是随机变量，方差为 $a(t-a)^2>0$。零的是它的期望，而不是每条路径上的值。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** $B$ 的左端点简单近似的过程均方误差为 $\frac12\sum_i(\Delta t_i)^2$，所以 $B\in\mathcal H_T$。由第五章命题 5.1，$X_t=I_t(B)$ 对每个确定的 $t$ 几乎必然成立。两侧选择连续版本后，在稠密的可数时刻同时相等，就给出对所有时刻的同时等式。故由定理 6.3，
+$$
+V_t=\int_0^t B_s^2\,ds,\qquad
+\mathbb E V_t=\int_0^t s\,ds=t^2/2.
+$$
+若 $0\le s\le u\le t$，条件于 $\mathcal F_s$ 有 $\mathbb E[B_u^2\mid\mathcal F_s]=B_s^2+u-s$，所以 $\mathbb E[B_s^2B_u^2]=3s^2+s(u-s)=su+2s^2$。因此 $\operatorname{Cov}(B_s^2,B_u^2)=2\min(s,u)^2$ 对任意 $s,u$ 成立。各积分可交换，因为在有限时段上标准 Brownian 的四阶矩有界，交叉乘积也可由 Cauchy–Schwarz 控制。故
+$$
+\operatorname{Var}(V_t)=\int_0^t\int_0^t 2\min(s,u)^2\,ds\,du
+=4\int_0^t\frac{u^3}{3}\,du=\frac{t^4}{3}.
+$$
+这也验证了非零时段上的二次变差不是确定的数。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 在有限区间上，连续函数在 $L^2$ 中稠密（可先把有限测度集用有限区间并逼近，再把区间端点用短线段过渡）；连续函数可由确定网格的阶梯函数一致逼近。故取确定阶梯函数 $h_n\to h$ 于 $L^2([0,T])$，视为简单适应过程，得到 $h\in\mathcal H_T$。
+
+给定确定时刻 $t_0<\cdots<t_m$，把这些点插入每个 $h_n$ 的网格。对每个 $n$，$M^{h_n}$ 在这些时段的增量是对互不重叠的 Brownian 增量作确定系数的线性组合，因此互相独立，且是中心高斯变量，第 $j$ 个方差是 $v_{n,j}=\int_{t_{j-1}}^{t_j}h_n(s)^2\,ds$。由 $L^2$ 逼近及 Cauchy–Schwarz，$v_{n,j}\to v_j=\int_{t_{j-1}}^{t_j}h(s)^2\,ds$。又由分段等距，实际的增量向量在均方中趋于 $M^h$ 的对应增量向量。
+
+为明确识别极限分布，在辅助概率空间取相互独立的标准正态量 $Z_j$。第 $n$ 个增量向量与 $(\sqrt{v_{n,j}}\,Z_j)_j$ 同分布，而后者在均方中趋于 $(\sqrt{v_j}\,Z_j)_j$。对任意有界 Lipschitz 测试函数，均方收敛使期望收敛，故两种极限的测试期望相同。这些测试足以确定分布，例如对任意闭集 $F$，$\max(1-k\,\operatorname{dist}(\cdot,F),0)$ 递减到其指标。于是极限增量互相独立，且第 $j$ 个是 $N(0,v_j)$（$v_j=0$ 时恒为零）。令 $q(t)=\int_0^t h(s)^2\,ds$，相邻增量方差恰是 $q(t_j)-q(t_{j-1})$，而 $M^h_0=0$。因此 $M^h$ 的有限维分布与标准 Brownian 运动 $\widetilde B_{q(t)}$ 相同，这不要求 $\widetilde B$ 是构造积分时的同一条 Brownian 运动。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 固定一条连续且有限总变差的路径。在 $[0,t]$ 上，
+$$
+Q_\pi(A)\le\Big(\max_i|\Delta_i A|\Big)\operatorname{Var}_{[0,t]}(A).
+$$
+由路径一致连续性，第一因子随网格趋零而趋零，第二因子有限，所以 $Q_\pi(A)\to0$ 几乎必然。对交叉项用 Cauchy–Schwarz，
+$$
+\left|\sum_i\Delta_i A\,\Delta_i M^H\right|
+\le \sqrt{Q_\pi(A)Q_\pi(M^H)} .
+$$
+$Q_\pi(M^H)$ 由分段等距在期望上统一有界，因此在概率上统一有界；$Q_\pi(A)\to0$ 于概率。对乘积可先把前者限制在一个足够大的上界内，再用后者趋零，得到交叉项趋零于概率。故展开 $Q_\pi(A+M^H)$ 后，极限与 $M^H$ 的相同，即 $\int_0^t H_s^2ds$。整个证明只用了 $A$ 的逐路径有限总变差。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 对 $X=B$，$b=0,H=1$，应用公式得到
+$$
+\cos(\theta B_t)=1-\theta\int_0^t\sin(\theta B_s)\,dB_s
+-\tfrac12\theta^2\int_0^t\cos(\theta B_s)\,ds .
+$$
+随机积分的系数模不超过 $|\theta|$，故在有限时域上平方可积，且连续适应系数属于 $\mathcal H_T$（引理 7.1 取 $H=1$）。因此这是普通平方可积积分，其期望为零；时间积分可由余弦有界交换顺序。取期望得到 $m(t)=1-\tfrac12\theta^2\int_0^t m(s)\,ds$。$m$ 连续，由 Brownian 路径连续性与支配收敛可见；故可求导得到 $m'=-(\theta^2/2)m$、$m(0)=1$。解为 $e^{-\theta^2t/2}$，包含 $\theta=0$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 令 $X_s=B_s-\lambda s/2$、$f(z)=e^{\lambda z}$，则 $f'(X_s)=\lambda Z_s$、$f''(X_s)=\lambda^2 Z_s$、$b=-\lambda/2,H=1$。Itô 公式中的一阶时间项与二阶修正恰好抵消，故 $Z_t=1+\int_0^t\lambda Z_s\,dB_s$。先由公式将其理解为局部积分，再用高斯矩检查。由 $B_s\sim N(0,s)$，配方得 $\mathbb E e^{uB_s}=e^{u^2s/2}$，所以
+$$
+\mathbb E Z_s^2=e^{-\lambda^2s}\,\mathbb E e^{2\lambda B_s}=e^{\lambda^2s}.
+$$
+因此 $\mathbb E\int_0^T \lambda^2 Z_s^2ds<\infty$，公式中的积分可用平方可积构造，$Z$ 为鞅且 $\mathbb E Z_t=1$。等距给出
+$$
+\operatorname{Var}(Z_t)=\lambda^2\int_0^t e^{\lambda^2s}\,ds=e^{\lambda^2t}-1 .
+$$
+当 $\lambda=0$ 时，积分与方差均为零，同一最终公式仍成立。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 写 $c(t)=e^{-at}$、$U_t=x+\sigma\int_0^t e^{as}\,dB_s$，故 $X_t=c(t)U_t$。在任一确定网格上，乘积之差可以精确写成
+$$
+c(t_{i+1})U_{t_{i+1}}-c(t_i)U_{t_i}
+=c(t_i)(U_{t_{i+1}}-U_{t_i})+U_{t_{i+1}}(c(t_{i+1})-c(t_i)).
+$$
+第一项求和后按引理 7.1（取积分系数 $H_s=\sigma e^{as}$，乘确定权重 $Y=c$）在 $L^2$ 中趋向 $\sigma\int_0^t e^{-as}e^{as}dB_s=\sigma B_t$。第二项是把 $U_s$ 在每段内替换为其右端值后，对 $c'(s)$ 作普通积分；由 $U$ 路径连续与 $c'$ 可积，它几乎必然趋于 $\int_0^t U_s c'(s)ds=-a\int_0^t X_s\,ds$。乘积差求和给出 $X_t-x$；取极限得所需等式。两端路径连续，所以可从确定时刻的等式推广到全体时刻同时成立。
+
+积分均值为零且满足等距，因此
+$$
+\mathbb E X_t=e^{-at}x,\qquad
+\operatorname{Var}(X_t)=\sigma^2 e^{-2at}\int_0^t e^{2as}\,ds
+=\frac{\sigma^2}{2a}(1-e^{-2at}).
+$$
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 对 $\varepsilon>0$，$f_\varepsilon'(z)=z/\sqrt{z^2+\varepsilon^2}$ 有界且连续，$f_\varepsilon'(B_s)$ 属于 $\mathcal H_T$。它逐点趋向 $\operatorname{sgn}(B_s)$（在零处也成立），且模不超过 $1$，故由支配收敛在过程范数下趋向 $\operatorname{sgn}(B_s)$。由闭包性，这个极限属于 $\mathcal H_T$。定理 6.2 给出相应积分在平方上确界范数下收敛。
+
+Itô 公式给出
+$$
+L_t^\varepsilon=f_\varepsilon(B_t)-\varepsilon-\int_0^t f_\varepsilon'(B_s)\,dB_s
+=\tfrac12\int_0^t\frac{\varepsilon^2}{(B_s^2+\varepsilon^2)^{3/2}}\,ds .
+$$
+右端是连续的非负非减过程。而 $|f_\varepsilon(z)-\varepsilon-|z||\le\varepsilon$ 对任意 $z$ 成立，故结合积分的极大估计，$L^\varepsilon$ 在平方上确界范数下趋于题给的 $L$。可选 $\varepsilon_k\downarrow0$ 使 $\mathbb E\sup_{t\le T}|L_t^{\varepsilon_k}-L_t|^2\le2^{-3k}$，用 Chebyshev 不等式及可求和的例外概率得到该子列几乎必然关于全时段一致收敛。非负、非减及连续性都保留到此极限。最后，普通平方可积的 Itô 积分均值为零，所以 $\mathbb E L_t=\mathbb E|B_t|=\sqrt{2t/\pi}$；对 $t>0$ 由正态密度直接积分，$t=0$ 时也成立。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 对 $f(X)$ 与 $g(X)$ 各用定理 7.4。除起始常数外，二者分别是有限变差的连续过程加上 $M^{f'(X)H}$、$M^{g'(X)H}$。时间项确实有限变差：$f',g'$ 有界，而 $f'',g''$ 在每条路径所占的紧值域内有界，且 $\int|b|$、$\int H^2$ 沿路径都有限。两个随机积分的被积过程属于 $\mathcal H_T$ 是引理 7.1 的结论。
+
+展开乘积和，含任一有限变差过程增量的项都趋于零于概率：其各自的平方和趋零，另一过程的平方和在概率上有界，使用练习 6.5 的 Cauchy–Schwarz 控制即可。这包含两项都是有限变差的情形。剩余乘积和由推论 6.4 在 $L^1$ 中趋向 $\int_0^t f'(X_s)g'(X_s)H_s^2ds$。故总和有题述的概率极限。若 $X=B$，则 $H=1$；$f=\sin$、$g=\cos$ 时，该极限是 $-\int_0^t \sin B_s\cos B_s\,ds=-\tfrac12\int_0^t\sin(2B_s)\,ds$。
+
+</div>

@@ -113,3 +113,285 @@ $$
 反过来，若 $\mu$ 结合，对每个 $N\ge1$，在常量上令 $a\diamond_N b=s\mu(a,b)$，再按 $D_N$ 双线性展开。常量三元组的两种括号所得乘积分别为 $s^2\mu(\mu(a,b),c)$ 和 $s^2\mu(a,\mu(b,c))$，因假设而相等。由命题 1.3 证明所用的三线性论证，$\diamond_N$ 在整个 $V_{D_N}$ 上结合。这些乘法模 $s^2$ 都给出原来的一阶形变，且截断只改变系数环，不改变常量乘积的公式，所以延伸相容。
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 的解答。** $A$ 交换，故 $HH^0(A,A)=A$，且所有内导子为零。若 $D$ 为导子，从 $D(1)=D(1\cdot1)=2D(1)$ 得 $D(1)=0$。令 $v=D(x)$。导子律逐次给出 $D(x^2)=2xv$、$D(x^3)=3x^2v$，因此 $3x^2v=0$ 是必要条件。反过来，给定满足该条件的 $v$，定义 $k[x]\to A$ 的映射 $g\mapsto g'(x)v$（右边取剩余类）。多项式求导的乘积法则给出导子律。如果 $g=x^3h$，其导数乘 $v$ 的剩余类为 $3x^2h(x)v+x^3 h'(x)v=0$，所以此映射能下传到 $A$，且送 $x$ 到 $v$。基 $1,x,x^2$ 上的值已由 $v$ 决定，故无其他导子。
+
+写 $v=v_0+v_1x+v_2x^2$。若特征不为三，$3x^2v=0$ 等价于 $v_0=0$，所以 $HH^1$ 通过取 $D(x)$ 同构于 $kx\oplus kx^2$。若特征为三，$v$ 任意，$HH^1$ 因而通过同一对应同构于整个 $A$。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 的解答。** 一份规范化二上链由在 $W\times W$ 上的值决定。写 $\mu(a,b)=\phi(a,b)1+\psi(a,b)$，其中 $\phi$ 取值于 $k$、$\psi$ 取值于 $W$。对 $a,b,c\in W$，由 $W^2=0$ 得
+$$
+(\delta\mu)(a,b,c)=\phi(b,c)a-\phi(a,b)c .
+$$
+若 $\delta\mu=0$，固定任意非零 $a$ 和任意 $b$，选一个与 $a$ 线性无关的 $c$。上式为零，独立性迫使 $\phi(a,b)=0$。对 $a=0$ 时结论也由双线性成立，因此 $\phi=0$。反过来，所有取值在 $W$ 中的 $\psi$ 使这个式子为零；因为 $\delta\mu$ 规范化，输入含 $1$ 的情况也自动为零。于是二余循环空间正是 $\operatorname{Hom}_k(W^{\otimes2},W)$。
+
+一个规范化一上链在 $W$ 上写成 $f(a)=\lambda(a)1+\rho(a)$，其中 $\lambda$ 取标量、$\rho$ 取值于 $W$。在 $a,b\in W$ 上有
+$$
+(\delta f)(a,b)=\lambda(b)a+\lambda(a)b.
+$$
+任意 $\lambda$ 都能由某个这样的 $f$ 实现。映射 $\lambda\mapsto\delta f$ 是单射：若 $\lambda\ne0$，取 $b$ 使 $\lambda(b)\ne0$，再取非零 $a\in\ker\lambda$，因为 $d\ge2$ 可做到，此时 $\delta f(a,b)=\lambda(b)a\ne0$。故二边界维数是 $d$，二余循环维数是 $d^3$，二次上同调的维数为 $d^3-d$。论证未除以任何整数，特征二也适用。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 的解答。** 设 $e_i$ 是第 $i$ 个坐标为 $1$、其余为零的向量。取张量 $\sum_i e_i\otimes e_i$。由 $e_i^2=e_i$，其乘积和为 $\sum_i e_i=1$。对任意 $a=(a_1,\ldots,a_r)$，有
+$$
+\sum_i a e_i\otimes e_i
+=\sum_i a_i e_i\otimes e_i
+=\sum_i e_i\otimes e_i a .
+$$
+这核对了命题 2.5 的两个条件。于是给定规范化二余循环 $\mu$，取 $f(a)=\sum_i e_i\mu(e_i,a)$，即命题中 $h\mu$ 的公式。由于 $\mu(e_i,1)=0$，$f(1)=0$；又由 $\delta h+h\delta=\operatorname{id}$ 及 $\delta\mu=0$ 得 $\delta f=\mu$。所以 $\operatorname{id}+\varepsilon f$ 从给定形变送到原乘法。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 的解答。** 规范化 $n$ 上链 $f$（$n\ge1$）完全由 $f(x,\ldots,x)=u+vx$ 决定，因为 $1,x$ 是基，任何含 $1$ 的取值都规定为零。内部合并项在全为 $x$ 的输入上含 $x^2=0$，只剩
+$$
+(\delta f)(x,\ldots,x)=x(u+v x)+(-1)^{n+1}(u+v x)x
+=\bigl(1+(-1)^{n+1}\bigr)u x.
+$$
+从零次到一次的微分为零，因为 $A$ 交换。若特征为二，则所有微分都是零，对每个 $n\ge1$，$HH^n_{\mathrm{nor}}$ 都通过这组取值同构于 $A$。若特征不为二，正奇数次的微分把 $u+v x$ 送到 $2u x$，正偶数次的微分为零。故对正奇数 $n$，余循环的取值构成 $kx$，而边界为零；对正偶数 $n$，余循环取值任意，边界是 $kx$。于是分别得到一维空间 $kx$ 与 $A/kx$。这里的空间同构用的是规范化复形，不需要扩大到所有非规范化上链。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 的解答。** 标量环中 $E^2=0$。常量上的乘法唯一写成 $ab+\mu(a,b)$，其中 $\mu(a,b)\in A\otimes E$，再用标量双线性延拓。固定单位恰要求 $\mu$ 规范化。计算结合子时，两份修正相乘带两个 $E$ 系数而为零；留下的一份修正给出 $(\delta\otimes\operatorname{id}_E)\mu=0$。同构在常量上写成 $a\mapsto a+f(a)$，其中 $f(a)\in A\otimes E$，且 $f(1)=0$。它的修正在线性延拓后平方为零，所以以负修正为逆。和第二章的一次系数比较相同，两个乘法等价恰当且仅当其修正之差为 $(\delta\otimes\operatorname{id}_E)f$。
+
+为了用上 $HH^2_{\mathrm{nor}}(A,A)$，可对各次数使用自然映射
+$$
+C^n_{\mathrm{nor}}(A)\otimes E\longrightarrow
+\operatorname{Hom}_k(A^{\otimes n},A\otimes E)_{\mathrm{nor}},
+\qquad f\otimes e\longmapsto \bigl(\mathbf a\mapsto f(\mathbf a)\otimes e\bigr).
+$$
+它是同构：取 $E$ 的有限基后，每个右侧映射可按这一组基唯一取出有限多个 $A$ 值分量，规范化条件逐分量成立。自然映射的定义不依赖基。微分也逐分量计算，所以余循环与边界之商是 $HH^2_{\mathrm{nor}}(A,A)\otimes E$。换一组基只改变坐标，不改变上述自然映射。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 的解答。** 令 $\mu_1=0,\mu_2=\mu,\mu_3=0$。对来自 $W=kx\oplus ky$ 的三个输入，$\delta\mu$ 的四项均为零，因为 $W^2=0$ 且 $\mu$ 取值在 $W$ 中；若有单位输入，$\delta\mu$ 规范化也给零。所以二次系数满足结合条件，三次条件也是零：可能的两份正次数修正只能是 $\mu_1,\mu_2$ 的组合，而 $\mu_1=0$。故三阶结合。
+
+到了四次，正次数的组合只有 $(1,3),(2,2),(3,1)$，前后两种都有零因子。因此 $Q_4(x,x,x)=\mu(\mu(x,x),x)-\mu(x,\mu(x,x))=y$。对任意二上链 $\nu$，由于 $x^2=0$ 与原乘法交换，$(\delta\nu)(x,x,x)=x\nu(x,x)-\nu(x,x)x=0$，所以 $Q_4$ 不是边界，不能降下这个误差。更换三次系数只可能改变含 $\mu_1$ 的项，一律为零，故不改变这一结论。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 的解答。** 一个二阶延伸固定单位，全部还未给定的表项只有 $x\star x$ 的二次部分。因此它必须且可以写成
+$$
+x\star x=s(\alpha+\beta x)+s^2(u+vx),\qquad u,v\in k.
+$$
+在含有 $1$ 的基三元组中，结合性直接成立。对 $(x,x,x)$，写 $x\star x=\lambda+\gamma x$，其中 $\lambda,\gamma\in D_2$；则 $(x\star x)\star x=\lambda x+\gamma(x\star x)=x\star(x\star x)$。由三线性知任意 $u,v$ 都给延伸。
+
+若同构固定单位且模 $s^2$ 为恒等，则可写成 $\operatorname{id}+s^2 f$，其中 $f(1)=0$。令 $f(x)=b+c x$。在旧乘法里 $x^2=0$，故 $(\delta f)(x,x)=2b x$。由命题 3.4，两个次系数的差必须而且只须等于这种变化。若特征不为二，$u$ 必相同，但可取 $b=(v-v')/2$ 任意改动 $v$。若特征为二，变化全为零，两个坐标都必须相同。于是两种场合，类分别由 $u$ 或 $(u,v)$ 参数化。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 的解答。** 在 $D_2$ 上有 $F^{-1}=\operatorname{id}-sf+s^2f^2$，其中 $f^2=f\circ f$。因为
+$$
+F(a)F(b)=ab+s(f(a)b+af(b))+s^2 f(a)f(b),
+$$
+代入 $F^{-1}$ 后得到
+$$
+\begin{aligned}
+\mu(a,b)&=f(a)b+af(b)-f(ab)=(\delta f)(a,b),\\
+\nu(a,b)&=f(a)f(b)-f(f(a)b+af(b))+f^2(ab).
+\end{aligned}
+$$
+$F$ 固定 $1$，故新表保持旧单位；且由定义 $F$ 是到旧乘法的线性代数同构，因此新表结合。命题 3.1 说明 $\delta\nu=Q_2(\delta f)$。这就把 $Q_2$ 写成一个具体的规范化二上链的微分，而不是只断言它的类为零。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 的解答。** 在矩阵代数上，第二章例题 2.6 使用的 $h$ 是
+$$
+(h f)(a_1,\ldots,a_{n-1})=\sum_{j=1}^d E_{j1} f(E_{1j},a_1,\ldots,a_{n-1}).
+$$
+已知 $Q_{N+1}$ 是三余循环，且 $h$ 保持规范化，所以可以直接取
+$$
+\nu(a,b)=(h Q_{N+1})(a,b)=\sum_{j=1}^d E_{j1}Q_{N+1}(E_{1j},a,b).
+$$
+由 $\delta h+h\delta=\operatorname{id}$ 得 $\delta\nu=Q_{N+1}$，故确是延伸。若 $\nu,\nu'$ 是两个延伸次系数，$\xi=\nu-\nu'$ 是规范化二余循环。取
+$$
+f(a)=(h\xi)(a)=\sum_{j=1}^d E_{j1}\xi(E_{1j},a).
+$$
+同理 $\delta f=\xi$，且 $f(1)=0$。因此 $F=\operatorname{id}+s^{N+1}f$ 从 $\nu$ 的表送到 $\nu'$ 的表，固定单位，模 $s^{N+1}$ 也确为恒等。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 的解答。** 两张表的一次系数相同，二次系数在 $(x,x)$ 上的差为标量 $c-d$。若一个同构模 $s^2$ 是恒等，必有形如 $\operatorname{id}+s^2 f$，在 $(x,x)$ 上需要
+$$
+(c-d)1=(\delta f)(x,x)=2 b x
+$$
+其中 $b$ 是 $f(x)$ 的常数分量。这在 $c\ne d$ 时不可能，因为 $1,x$ 无关。
+
+令 $u=(c-d)/2$，取 $D_2$-线性映射 $F(1)=1$、$F(x)=(1+us)x$。$1+us$ 在截断环上可逆，故 $F$ 是双射，模 $s$ 为恒等。核对唯一可能不同的基向量积：
+$$
+F(x\star x)=s+c s^2,\qquad
+F(x)\star' F(x)=(1+us)^2(s+d s^2)=s+(d+2u)s^2=s+c s^2 .
+$$
+在含 $1$ 的其他基对上，$F$ 固定单位便足够，因此是同构。模 $s^2$ 后，它仍保持单位，而且 $(1+us)^2s=s$；故它是给定的一阶表的自同构，虽不必是恒等。这说明若允许非平凡的低阶自同构，可能识别原本属于不同挠子点的二阶延伸。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** $f$ 为一元时，$|f|=0$，所以把它放进 $\mu_0$ 的两个槽位都取正号，而 $f$ 只有一个位置来接收 $\mu_0$。因此
+$$
+[\mu_0,f](a,b)=f(a)b+a f(b)-f(ab)=(\delta f)(a,b).
+$$
+$g$ 为二元时，$|g|=|\mu_0|=1$。每个插入和式的后一项改取负号，而构成括号时又要减去带符号 $-1$ 的逆序插入，因此两个插入相加：
+$$
+[\mu_0,g](a,b,c)=g(a,b)c-a g(b,c)+g(ab,c)-g(a,bc)
+=-(\delta g)(a,b,c).
+$$
+一元与二元的差别来自 $(-1)^{|g|}$ 这类平移次数的符号，不是把 $\delta$ 改为另一种符号约定。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 由 $g(x,x)=0$，可知
+$$
+(f\circ g)(x,x,x)=f(0,x)-f(x,0)=0.
+$$
+而 $f(x,x)=x^2$，所以
+$$
+(g\circ f)(x,x,x)=g(x^2,x)-g(x,x^2)=1.
+$$
+两个函数的平移次数都是 $1$，括号在这里是两个插入相加，故 $[f,g](x,x,x)=1$。在 $(1,x,x)$ 上，四个候选项是
+$$
+f(g(1,x),x),\quad f(1,g(x,x)),\quad
+g(f(1,x),x),\quad g(1,f(x,x)).
+$$
+前一、三项因内层函数在输入 $1$ 时为零，第二、四项因外层函数直接收到 $1$，所以四项全零，$[f,g](1,x,x)=0$。把 $1$ 放到其他任一槽位，也只能落到内层或外层，所以同样消失。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 两个函数都是一元，插入就是普通复合，且次数都是零。所以 $[f,g]=fg-gf$。从
+$$
+f(x)=0,\quad f(y)=x,\qquad g(x)=y,\quad g(y)=0
+$$
+得到 $[f,g](x)=x$、$[f,g](y)=-y$。两个导子的交换子仍是导子：对 $ab$ 两次用 Leibniz 公式，$fg(ab)$ 与 $gf(ab)$ 的两个混合项 $g(a)f(b),f(a)g(b)$ 相同，在作差时取消，只留 $[f,g](a)b+a[f,g](b)$。导子在 $k[x,y]$ 上由 $x,y$ 的值确定，因为对每个单项式可以反复应用乘积公式；因此
+$$
+[f,g]=x\partial_x-y\partial_y.
+$$
+它是导子，故 Hochschild 一次微分为零。由 $d$ 与 $\delta$ 在一元上链上相同，得 $d[f,g]=0$。也可用命题 4.4 的微分规则，从 $df=dg=0$ 得到同一结论。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 在 $s^4=0$ 下，$d\varphi=s df+s^2 dg+s^3 dh$，而
+$$
+\varphi\circ\varphi=s^2(f\circ f)+s^3(f\circ g+g\circ f).
+$$
+插入 $h$ 至少再乘一个 $s$，所以不会进入这次截断。按定理 4.5 比较三个系数，结合恰要求
+$$
+df=0,\qquad dg+f\circ f=0,\qquad dh+f\circ g+g\circ f=0.
+$$
+三者均为二元上链，故 $d=-\delta$，也可写成
+$$
+\delta f=0,\qquad \delta g=f\circ f,\qquad
+\delta h=f\circ g+g\circ f.
+$$
+第一次混合项在三阶，是一次函数与二次函数的两种插入；二阶项只有一次函数与自身的插入。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 含 $1$ 的基三元组上，$f\circ f$ 因为两层均规范化而为零。其余输入只用 $x,x^2$。若内层 $f$ 取值为 $0$ 或 $1$，外层分别因线性性或规范化而为零。内层唯一可能产生非零且非标量值的基对是 $(x^2,x^2)$，输出是 $x$；此时外面的另一个输入必须是 $x^2$ 才有非零输出。故只有 $(x^2,x^2,x^2)$ 可能留下项，而在这一组两种插入都等于 $1$，相减为零。因此 $f\circ f=0$。
+
+若特征为二，任意二元上链 $b$ 都满足 $[b,b]=2b\circ b=0$，这并不约束 $b\circ b$。例如第三章中取 $A=k1\oplus kx\oplus ky$、$x,y$ 的积均为零，并令 $b(x,x)=b(y,x)=y$、其他基对取零，则
+$$
+(b\circ b)(x,x,x)=b(y,x)-b(x,y)=y\ne0.
+$$
+即使在特征二，这个值也不为零。所以需要直接检验结合子，而不能先将它乘以 $2$ 再判断消失。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 两个映射的源环都是 $R'=k[s]/(s^4)$，极大理想为 $(s)$。第一个的核是 $(s^3)$，与 $(s)$ 的乘积为 $(s^4)=0$，故为小扩张；核的平方当然也为零。第二个的核是 $(s^2)$，其平方依旧为 $(s^4)=0$，但 $s\cdot s^2=s^3\ne0$，所以不是小扩张。
+
+在第二种情况下，两次取核值的项仍会消去，因为核平方为零；但是一个核值修正与原试验乘法的正阶项混合，可能给出 $s$ 乘 $s^2$ 这种非零的 $s^3$ 项。因此不能把 $\widetilde m\circ\nu+\nu\circ\widetilde m$ 中的 $\widetilde m$ 自动替换为原乘法，定理 5.2 的线性化步骤缺了 $\mathfrak m'J=0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 先任选一个保持单位的试验表 $\widetilde m$。令 $Q$ 为它的结合子，定理 5.2 给出 $\delta Q=0$。把命题 2.5 的收缩记为 $H$，对 $J$ 系数逐项作用；即若写 $Q=\sum_\ell Q_\ell\otimes j_\ell$，取 $H Q=\sum_\ell(H Q_\ell)\otimes j_\ell$。由 $\delta H+H\delta=\operatorname{id}$，
+$$
+\delta(HQ)=Q-H(\delta Q)=Q.
+$$
+故 $\widetilde m+H Q$ 就是一个延伸。
+
+任取两个延伸，写作 $\widetilde m+\nu$ 与 $\widetilde m+\nu'$，相减给二余循环 $\nu-\nu'$。同一收缩给
+$$
+h=H(\nu-\nu'),\qquad \delta h=\nu-\nu'.
+$$
+$h$ 规范化且取值带 $J$，故 $F=\operatorname{id}+h$ 固定单位、模 $J$ 为恒等，逆为 $\operatorname{id}-h$。由命题 5.3 的方向约定，$F$ 把第一张延伸表送到第二张。这些公式不用除以矩阵代数的大小。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 在 $R'=k[s,t]/(s^2,t^2)$ 中，$1,s,t,st$ 是一组底域基，自然投影到 $R$ 的核恰为 $J=k\cdot st$。极大理想由 $s,t$ 生成，而 $s(st)=s^2t=0,\ t(st)=st^2=0$，故这是小扩张。
+
+沿用试验表 $\mu_0+s f+t g$，其结合子在新底环内只剩
+$$
+Q=st(f\circ g+g\circ f).
+$$
+在 $(x,x,x)$ 处，例题 5.4 的计算给出 $Q(x,x,x)=-y\otimes st\ne0$。然而对任何二元修正 $\nu$，按 $J=k\cdot st$ 的基写成 $u\otimes st$ 后，$(\delta\nu)(x,x,x)=0$，因为 $x^2=0$，且原代数中 $xu(x,x)=u(x,x)x$。因此 $\delta\nu=Q$ 无解，由定理 5.2 没有延伸。此时不只是纯平方的障碍类消失，而是底环根本没有 $s^2,t^2$ 这两个方向；混合方向仍保留。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 映射 $R/\mathfrak m^{j+1}\to R/\mathfrak m^j$ 的核为 $\mathfrak m^j/\mathfrak m^{j+1}$。源环中极大理想为 $\mathfrak m/\mathfrak m^{j+1}$，它乘核会进入 $\mathfrak m^{j+1}$，故在源中为零。这正是小扩张条件。取 $L$ 使 $\mathfrak m^L=0$，当 $j\ge L$ 时对应商已为 $R$。
+
+若 $HH^3_{\mathrm{nor}}=0$，每次向高一层延伸的障碍空间都是零。由定理 5.2 从已给的一层开始反复延伸，最多到第 $L$ 层便得到 $R$ 上的表。
+
+若 $HH^2_{\mathrm{nor}}=0$，取一张给定的 $R$ 上乘法表，从 $R/\mathfrak m=k$ 的恒等识别起步。假设已有一个等价把该表在第 $j$ 层的还原送到原乘法：选一个含 $1$ 的基，在第 $j+1$ 层提升等价的线性系数并固定 $1$。所得线性图模极大理想为恒等，因此它与恒等的差把向量送进极大理想倍数；反复应用会进入更高幂，最终为零。所以有限几何和给出逆。这张提升将第 $j+1$ 层的给定表传到一个延伸，它与原乘法在第 $j$ 层相同。由命题 5.3、二上同调为零，这两个延伸还有一个模该小扩张核为恒等的等价。将两张等价复合，就延长了已取的识别。有限次得到 $R$ 上的等价，而且每一步都没有改变模 $\mathfrak m$ 为恒等的条件。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 每个相对线性自同构都唯一写作 $\operatorname{id}+h$，其中 $h\in C^1_{\mathrm{nor}}(A)\otimes J$。在命题 5.3 中令两边为同一张表，保乘法条件恰为 $\delta h=0$，故 $h$ 必须是取 $J$ 系数的导子。又因 $J^2=0$，
+$$
+(\operatorname{id}+h_1)(\operatorname{id}+h_2)=\operatorname{id}+h_1+h_2.
+$$
+所以从 $h$ 到这个自同构的对应不仅是双射，而且保持加法和复合，给出所求群同构。这里不再取商掉内导子，故是 $Z^1_{\mathrm{nor}}$ 而不是 $HH^1_{\mathrm{nor}}$。
+
+在 $A=k[x]/(x^2)$ 上，规范化后 $h$ 由 $h(x)=1\otimes a+x\otimes b$ 决定，其中 $a,b\in J$。导子律对唯一非平凡的基对 $(x,x)$ 要求
+$$
+0=h(x^2)=x h(x)+h(x)x=2x\otimes a.
+$$
+这也是充足条件，因为含单位的基对已由 $h(1)=0$ 满足导子律。若特征不为二，只能 $a=0$，而 $b$ 任意，自同构群是 $J$ 的加法群；若特征为二，$a,b$ 均任意，群是 $J\oplus J$ 的加法群。
+
+</div>

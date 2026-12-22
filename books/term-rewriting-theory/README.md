@@ -9,6 +9,8 @@
 1. [局部汇合何时足以保证唯一正规形](01_introduction_to_term_rewriting_theory.md)
 2. [替换次序怎样保证归约停下来](02_rewrite_orderings.md)
 3. [怎样给一套不完备的改写规则补上一条规则](03_completion_critical_example.md)
+4. [一阶项的合一与最一般代换](04_first_order_unification_and_mgu.md)
+5. [用临界对检查局部汇合](05_critical_pairs_and_local_confluence.md)
 
 [习题解答](SOLUTIONS.md)
 

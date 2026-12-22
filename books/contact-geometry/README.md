@@ -8,11 +8,16 @@
 
 1. [不能贴成曲面的二维切平面](01_introduction_to_contact_geometry.md)
 2. [接触平面中的曲线怎样投影](02_legendrian_curves.md)
+3. [Reeb 流怎样给出 Darboux 坐标](03_reeb_flows_and_darboux_coordinates.md)
+4. [接触 Hamilton 场与辛化](04_contact_hamiltonians_and_symplectization.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-各章从所需先修与可检验的例子出发。
+第一、二章从三维平面场、Legendrian 曲线和前投影开读。第三章在一般接触形式上构造 Reeb 场，从横截面整理出 Darboux 坐标；三维用直接的积分构造，更高维只在横截面上调用《辛几何》第六章。第四章用接触 Hamilton 函数恢复保接触平面的速度场，再用辛化把接触流提升成辛 Hamilton 流。后续可继续研究 Legendrian 的邻域、周期 Reeb 轨道与接触结构的整体性质。
 
-下一批章节依学科主线安排如下。
+## 参考文献
+
+- Hansjörg Geiges，[Contact manifolds](https://www.cambridge.org/core/books/abs/an-introduction-to-contact-topology/contact-manifolds/A911837265740897F6D6777D63DB8EBB)，见 *An Introduction to Contact Topology*（Cambridge University Press，2008，第 51–92 页），可并读 Reeb 流、接触微分同胚与 Darboux 定理。
+- John B. Etnyre，[Convex Surfaces in Contact Geometry: Class Notes](https://etnyre.math.gatech.edu/preprints/papers/surfaces.pdf)，§2.1，比较接触向量场和 Reeb 场。第四章的辛收缩符号沿用本库《辛几何》第二章，故提升的辛 Hamilton 函数记作负的尺度乘积。

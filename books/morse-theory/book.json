@@ -39,6 +39,16 @@
       "title": "第五章　从临界点数读出欧拉示性数"
     },
     {
+      "id": "critical-bands-and-relative-homology",
+      "file": "06_critical_bands_and_relative_homology.md",
+      "title": "第六章　跨过临界值时添进哪一个胞腔"
+    },
+    {
+      "id": "strong-morse-inequalities-and-perfection",
+      "file": "07_strong_morse_inequalities_and_perfection.md",
+      "title": "第七章　Morse 不等式：临界点怎样成对抵消"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

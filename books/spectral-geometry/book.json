@@ -44,6 +44,26 @@
       "title": "第六章　缩放区域后谱怎样变化"
     },
     {
+      "id": "minimax-and-spectral-bracketing",
+      "file": "07_minimax_and_spectral_bracketing.md",
+      "title": "第七章　不解振型，也能比较谱表"
+    },
+    {
+      "id": "weyl-law-by-cube-bracketing",
+      "file": "08_weyl_law_by_cube_bracketing.md",
+      "title": "第八章　高频振型怎样数出体积"
+    },
+    {
+      "id": "flat-torus-spectrum-and-heat-kernel",
+      "file": "09_flat_torus_spectrum_and_heat_kernel.md",
+      "title": "第九章　平直环面的频率与热核"
+    },
+    {
+      "id": "round-sphere-spectrum-and-counting",
+      "file": "10_round_sphere_spectrum_and_counting.md",
+      "title": "第十章　圆球面怎样给振动排等级"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

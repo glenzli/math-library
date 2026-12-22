@@ -39,6 +39,16 @@
       "title": "第五章　平面双点构型与半扭转"
     },
     {
+      "id": "forgetful-bundles-and-plane-configuration",
+      "file": "06_forgetful_bundles_and_plane_configuration.md",
+      "title": "第六章　忘点纤维丛与平面的有序闭路"
+    },
+    {
+      "id": "sphere-configurations-and-mobius-normalization",
+      "file": "07_sphere_configurations_and_mobius_normalization.md",
+      "title": "第七章　球面构型、三点归一化与截面阻碍"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

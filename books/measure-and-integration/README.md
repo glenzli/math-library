@@ -19,6 +19,7 @@
 11. [Lᵖ 空间：范数、完备性与逼近](11_lp_norm_inequalities_and_completeness.md)
 12. [依测度收敛与一致可积](12_convergence_in_measure_and_uniform_integrability.md)
 13. [Radon 测度与 Riesz–Markov 表示](13_radon_measures_and_riesz_markov.md)
+14. [Lᵖ 对偶：积分权重能表示哪些泛函](14_lp_duality_via_radon_nikodym.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -26,4 +27,4 @@
 
 与概率论的测度化、泛函分析和 Fourier 分析并读。
 
-接下来的主线包括实线上的 Lebesgue 测度构造、微分定理及 Lᵖ 对偶；Hausdorff 测度可与《几何测度论》并读。
+接下来的主线包括实线上的 Lebesgue 测度构造与微分定理；Hausdorff 测度可与《几何测度论》并读。

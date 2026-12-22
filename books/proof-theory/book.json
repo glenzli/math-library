@@ -39,6 +39,16 @@
       "title": "第五章　合取片段的保高度弱化"
     },
     {
+      "id": "contraction-and-compound-cut",
+      "file": "06_contraction_and_compound_cut.md",
+      "title": "第六章　保高度收缩与复合切的消去"
+    },
+    {
+      "id": "positive-proof-search",
+      "file": "07_positive_proof_search.md",
+      "title": "第七章　合取与析取：找到证明，或找到反赋值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

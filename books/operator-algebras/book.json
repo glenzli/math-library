@@ -34,6 +34,16 @@
       "title": "第四章　矩阵代数中的条件期望"
     },
     {
+      "id": "concrete-cstar-spectrum-and-order",
+      "file": "05_concrete_cstar_spectrum_and_order.md",
+      "title": "第五章　在算子子代数里取逆和开方"
+    },
+    {
+      "id": "positive-functionals-and-gns",
+      "file": "06_positive_functionals_and_gns.md",
+      "title": "第六章　从一个态造出它的表示"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

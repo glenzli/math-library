@@ -509,3 +509,143 @@ $$
 由定理 6.2 的证明，$C=6/\pi^2$，从而 $C_{\text{奇}}=8/\pi^2$。代入误差界即得结论。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答**
+
+$36$ 和 $72$ 的不同素因子都为 $2,3$，所以 $\varphi(36)=36(1-1/2)(1-1/3)=12$，$\varphi(72)=72(1-1/2)(1-1/3)=24$。在 $1$ 到 $36$ 中，二的倍数有 $18$ 个，三的倍数有 $12$ 个，既为二的倍数又为三的倍数有 $6$ 个。两类都不属于的共有 $36-18-12+6=12$ 个，恰就是与 $36$ 互素的整数。
+
+$12$ 的正因子为 $1,2,3,4,6,12$，相应 $\varphi$ 值依次为 $1,1,2,2,2,4$，总和为 $12$，与命题 7.2 相符。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答**
+
+定理 7.3 的截断点为 $4$，其中 $d=1,2,3,4$ 的权重是 $1,-1,-1,0$。故
+$$
+P(4,6)=4\cdot6-2\cdot3-1\cdot2=16.
+$$
+逐行核对：第一坐标为 $1$ 时六个第二坐标均可；为 $2$ 时只有三个奇数可；为 $3$ 时五、四、二、一共四个可；为 $4$ 时又只有三个奇数可，合计 $6+3+4+3=16$。
+
+在两边为 $N,2N$ 的矩形中，$D=N$，所以
+$$
+P(N,2N)=\frac{12}{\pi^2}N^2+O(N\log(2N)),
+$$
+误差绝对值还可界为 $3NH_N+2N$。若短边恒为一，则 $\gcd(1,b)=1$ 对每个正整数 $b$ 都成立，所以比例恒为一。定理 7.3 的极限要求短边也趋于无穷，在此不适用。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答**
+
+对每个 $n\le N$ 应用命题 7.2，再交换有限和，得到
+$$
+\sum_{n\le N}\frac{\varphi(n)}n
+=\sum_{d\le N}\frac{\mu(d)}d\left\lfloor\frac Nd\right\rfloor.
+$$
+将取整换为 $N/d$ 所加的总误差，利用 $|\mu(d)|\le1$，绝对值至多为 $\sum_{d\le N}1/d=H_N$。下一步将 $N\sum_{d\le N}\mu(d)/d^2$ 延长到无穷，误差绝对值至多是 $N\sum_{d>N}d^{-2}\le1$。第六章定理 6.2 的证明给出完整级数为 $6/\pi^2$，且 $H_N\le1+\log N$，所以所求式成立，甚至误差绝对值至多是 $2+\log N$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答**
+
+先在 $\mathcal F_6$ 考察 $1/3<2/5<1/2$。左对的行列式为 $3\cdot2-1\cdot5=1$，分母和为 $8>6$；右对的行列式为 $5\cdot1-2\cdot2=1$，分母和为 $7>6$。所以左右邻项恰为 $1/3$ 与 $1/2$。到 $\mathcal F_7$，只在右侧插入中项 $(2+1)/(5+2)=3/7$；左侧的分母和为八，还未达到插入时刻。到 $\mathcal F_8$，左侧插入中项 $(1+2)/(3+5)=3/8$；此时右侧的 $2/5$ 与 $3/7$ 的分母和为十二，仍相邻。因此三阶的邻项依次为 $(1/3,1/2)$、$(1/3,3/7)$、$(3/8,3/7)$。
+
+对任一相邻对，定理 7.7 给出 $c/d-a/b=1/(bd)$。将这些差按序列的次序求和，中间所有分数一正一负抵消，只留下末项减首项 $1-0=1$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答**
+
+当 $b\ge3$，映射 $a\mapsto b-a$ 把 $1\le a<b$ 的互素分子两两配对，而且互素性不变，因为 $\gcd(b-a,b)=\gcd(a,b)$。一对中恰有一个分子小于 $b/2$：若 $b$ 偶且 $a=b/2$，这个分子与 $b$ 的公因子是 $b/2\ge2$，本来就不在集合内。因此分母为 $b\ge3$ 的合法分数有 $\varphi(b)/2$ 个落在 $(0,1/2]$。
+
+分母一的正既约分数只有 $1/1$，不在区间内。分母二的只有 $1/2$，正好计一个；这两个分母对总数的贡献合起来为 $1=(\varphi(1)+\varphi(2))/2$。所以 $N\ge2$ 时 $F_N(1/2)=\tfrac12\sum_{b\le N}\varphi(b)$。用推论 7.4，首项为 $3N^2/(2\pi^2)$，与命题 7.8 取 $t=1/2$ 完全一致。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答**
+
+对 $p=2$，幂 $2,4,8$ 的取整差分别是 $5-2\cdot2=1$、$2-2\cdot1=0$ 和 $1-2\cdot0=1$，所以 $v_2(B_5)=2$。对 $p=3$，幂 $3,9$ 的取整差是 $3-2\cdot1=1$ 与 $1-2\cdot0=1$，故 $v_3(B_5)=2$。$p=5$ 的差是 $2-2\cdot1=0$，$p=7$ 的差为 $1-2\cdot0=1$；更大的素数没有贡献。因此 $B_5=2^2 3^2\cdot7=252$。
+
+不超过 $5$ 的素幂是 $2,3,4,5$；相应地 $\exp(\psi(5))=2\cdot3\cdot2\cdot5=60$。从 $5$ 到 $10$ 只新添 $7,8,9$，故 $\exp(\psi(10))/\exp(\psi(5))=7\cdot2\cdot3=42$，$\exp(\psi(10))=2520$。所要检查的不等式取指数后就是 $42\le252\le2520$，两侧均成立。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答**
+
+对每个 $n<p\le2n$ 的素数，$p\ge n+1$，故其权至少为 $\log(n+1)>0$。这些素数的对数贡献又都被包含在 $\log B_n$ 中，由引理 8.2，
+$$
+(\pi(2n)-\pi(n))\log(n+1)
+\le\theta(2n)-\theta(n)\le\psi(2n)-\psi(n)
+\le\log B_n\le2n\log2.
+$$
+除以 $\log(n+1)$ 即得所求。这个不等式只给上界，区间内素数个数取零也完全满足它；若想证明区间非空，需要一个严格为正的下界，而不能把现有不等号倒置。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答**
+
+把 $\psi$ 先按指数 $k$ 分组。第 $k$ 组的素数条件是 $p\le x^{1/k}$，其权恰好加成 $\theta(x^{1/k})$；而 $2^k>x$ 时该组为空。去掉 $k=1$ 的项，得到第一条等式。
+
+当 $x\ge4$ 时，$k=2$ 的项是 $\theta(\sqrt{x})$。对其余每一项，$x^{1/k}\le x^{1/3}$，由第 8.3 节的上界 $\theta(y)\le4y\log2$，它们各至多 $4x^{1/3}\log2$。总项数不超过 $\log x/\log2$，故其和为 $O(x^{1/3}\log(2x))$。在 $2\le x<4$，原和与 $\theta(\sqrt{x})$ 都为零。因为 $\theta(\sqrt{x})=O(\sqrt{x})$，且 $\log(2x)=O(x^{1/6})$，后一条结论 $\psi(x)-\theta(x)=O(\sqrt{x})$ 随即成立。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答**
+
+对每个正整数 $j$，唯一分解给出 $\log j=\sum_{d\mid j}\Lambda(d)$：每个素数 $p$ 对和贡献 $v_p(j)\log p$，因为 $p,p^2,\ldots,p^{v_p(j)}$ 都是 $j$ 的因子。对 $1\le j\le m$ 求和并交换有限和，$d$ 被数到 $\lfloor m/d\rfloor$ 次，得到所求阶乘恒等式。将右边各取整换为 $m/d$，总误差不超过 $\sum_{d\le m}\Lambda(d)=\psi(m)=O(m)$，所以
+$$
+\sum_{d\le m}\frac{\Lambda(d)}d=\frac{\log(m!)}m+O(1).
+$$
+又因 $\log t$ 单调，用左、右端点矩形夹住 $\int_1^m\log t\,\mathrm dt$，可知 $\log(m!)$ 与积分之差在 $0$ 和 $\log m$ 之间。积分是 $m\log m-m+1$，故上式右端为 $\log m+O(1)$。实数 $x\ge2$ 可取 $m=\lfloor x\rfloor$，两边的截止整数相同，而 $\log x-\log m=O(1)$，并不改变估计。
+
+全部高次素幂的权有统一的有限上界：
+$$
+\sum_{p}\sum_{k\ge2}\frac{\log p}{p^k}
+=\sum_p\frac{\log p}{p(p-1)}
+\le\sum_{j\ge2}\frac{\log j}{j(j-1)}<\infty.
+$$
+最后的收敛可由 $\log j/j^2$ 的积分比较得到。故删去这些项最多改变一个有界量，留下的 $\sum_{p\le x}\log p/p$ 仍为 $\log x+O(1)$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答**
+
+令 $A(t)=\sum_{p\le t}\log p/p$、$E(t)=A(t)-\log t$。练习 8.4 保证 $E(t)$ 在 $t\ge2$ 时有界。把
+$$
+\frac1{\log p}=\frac1{\log x}+\int_p^x\frac{\mathrm dt}{t(\log t)^2}
+$$
+乘上 $\log p/p$，再对 $p\le x$ 求和。交换有限和与积分后，得到
+$$
+\sum_{p\le x}\frac1p
+=\frac{A(x)}{\log x}+\int_2^x\frac{A(t)}{t(\log t)^2}\,\mathrm dt.
+$$
+代入 $A(t)=\log t+E(t)$，前一项的主部为 $1$，积分的主部是 $\log\log x-\log\log2$。于是可取
+$$
+M=1-\log\log2+\int_2^\infty\frac{E(t)}{t(\log t)^2}\,\mathrm dt.
+$$
+该积分绝对收敛，因为 $E$ 有界，而 $\int_2^\infty\mathrm dt/(t(\log t)^2)=1/\log2$。剩余误差由 $E(x)/\log x$ 和从 $x$ 起的积分尾部组成，二者都为 $O(1/\log x)$，故所求式成立。
+
+</div>

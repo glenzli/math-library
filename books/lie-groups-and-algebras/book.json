@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "lie-groups-and-algebras",
   "title": "李群与李代数",
-  "description": "从矩阵交换子、旋转群和光滑群作用进入李代数与表示。",
+  "description": "从矩阵交换子、单参数子群和李群同态进入三维旋转的双覆盖。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -37,6 +37,16 @@
       "id": "left-invariant-vector-fields",
       "file": "05_left_invariant_vector_fields.md",
       "title": "第五章　左不变向量场与李括号"
+    },
+    {
+      "id": "lie-group-homomorphisms-and-kernels",
+      "file": "06_lie_group_homomorphisms_and_kernels.md",
+      "title": "第六章　李群同态的微分、核与覆盖"
+    },
+    {
+      "id": "su2-so3-and-the-double-cover",
+      "file": "07_su2_so3_and_the_double_cover.md",
+      "title": "第七章　从单位四元数到三维旋转的双覆盖"
     },
     {
       "id": "solutions",

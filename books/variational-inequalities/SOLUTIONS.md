@@ -86,3 +86,129 @@ $$
 （2）在 $u=0$ 处，残量 $Au-f=1$。对每个 $v\ge0$，有 $(Au-f)(v-u)=v\ge0$，所以式 (1.2) 成立。但 $J(v)=v-\tfrac12v^2$，于是 $J(3)=-\tfrac32<J(0)=0$。失效的是从变分不等式推回最小性的步骤：式 (1.1) 中的一阶项仍非负，二次项却可能为负，不能再作出式 (1.3) 中最后的非负判断。
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 若 $\langle a,z\rangle\le b$，则 $z\in K$，投影就是 $z$。若 $\langle a,z\rangle>b$，令 $\alpha=(\langle a,z\rangle-b)/\|a\|^2$，$p=z-\alpha a$，则 $\langle a,p\rangle=b$。对任意 $v\in K$，
+$$
+\langle z-p,v-p\rangle=\alpha(\langle a,v\rangle-b)\le0.
+$$
+由式 (2.1)，$p$ 是最近点。两种情形合起来，
+$$
+P_Kz=z-\frac{(\langle a,z\rangle-b)_+}{\|a\|^2}a,\qquad t_+=\max(t,0).
+$$
+对 $F(x)=x-w$，不等式 $\langle u-w,v-u\rangle\ge0$ 恰等价于 $\langle w-u,v-u\rangle\le0$，所以唯一解为 $u=P_Kw$，在上式把 $z$ 换成 $w$ 即可。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 由例题 2.4，逐坐标的不动点条件是 $u_i=\max\{\ell_i,u_i-\tau F_i(u)\}$，其中 $\tau>0$。特别地 $u_i\ge\ell_i$。若 $u_i>\ell_i$，最大值必须由第二项取得，故 $F_i(u)=0$。若 $u_i=\ell_i$，则 $u_i-\tau F_i(u)\le\ell_i=u_i$，等价于 $F_i(u)\ge0$。这正是所述三项互补条件。
+
+反过来，若互补条件成立，$u_i>\ell_i$ 时必有 $F_i(u)=0$，投影最大值等于 $u_i$；$u_i=\ell_i$ 时因 $F_i(u)\ge0$，最大值也为 $u_i$。故得到不动点，由命题 2.6 得到原变分不等式。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** 写 $s=\sqrt{L^2-\mu^2}$、$d=x-y$。因为 $\langle Jd,d\rangle=0$ 且 $\|Jd\|=\|d\|$，
+$$
+\langle F(x)-F(y),d\rangle=\mu\|d\|^2,\qquad
+\|F(x)-F(y)\|^2=(\mu^2+s^2)\|d\|^2=L^2\|d\|^2.
+$$
+于是不等式对每个非零 $d$ 都取等。无约束时投影为恒等，从 $x$ 的更新为 $(1-\tau\mu)x-\tau s Jx$，其平方范数比恰为
+$$
+(1-\tau\mu)^2+\tau^2s^2=1-2\tau\mu+\tau^2L^2 .
+$$
+唯一解是 $0$，因为 $\langle F(x),x\rangle=\mu\|x\|^2$ 只在 $x=0$ 可能为零。取 $\tau=2\mu/L^2$，从非零初值出发，范数保持正的常数；取更大的步长，范数严格指数增长。因此不能只用这两个算子界统一把端点或更大的步长纳入收敛条件。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 在 $u$ 的变分不等式中取比较点 $v$，在 $v$ 的变分不等式中取比较点 $u$，分别得到 $\langle F(u),u-v\rangle\le0$、$\langle G(v),u-v\rangle\ge0$。因此
+$$
+\begin{aligned}
+\mu\|u-v\|^2
+&\le\langle F(u)-F(v),u-v\rangle\\
+&\le \langle G(v)-F(v),u-v\rangle\\
+&\le \|G(v)-F(v)\|\,\|u-v\|.
+\end{aligned}
+$$
+若 $u=v$，所求界显然，否则除以末尾的距离即可。对 $G=F-d$，上界是 $\|d\|/\mu$。在 $H=K=\mathbb R$ 取 $F(x)=\mu x$、$G(x)=\mu x-d$，无约束解分别为 $0$ 与 $d/\mu$，故等号取到。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 投影不放大距离，而投影前两个试探点的差为 $(I-\tau A)(x-y)$。由对称矩阵谱定理，$I-\tau A$ 在同一组正交特征基下的特征值为 $1-\tau\lambda_i(A)$，故其算子范数为 $\max_i|1-\tau\lambda_i(A)|$。标量函数 $\lambda\mapsto|1-\tau\lambda|$ 在闭区间 $[\mu,L]$ 上的最大值发生在端点，而且两个端点确是特征值，于是得到所述上界。
+
+对 $\tau>0$，这个上界可写成 $\max\{1-\tau\mu,\tau L-1\}$：其余两项 $1-\tau L$、$\tau\mu-1$ 分别不超过这两个候选之一。两条直线一降一升，最大值在交点最小，故
+$$
+\tau_{\mathrm{opt}}=\frac{2}{\mu+L},\qquad
+q_{\mathrm{opt}}=\frac{L-\mu}{L+\mu}.
+$$
+两直线都小于 $1$ 当且仅当 $0<\tau<2/L$。当 $\mu<L$，这个充分范围比定理 2.8 的 $0<\tau<2\mu/L^2$ 更宽；因为这里额外知道 $A$ 对称，不能将此改进直接套到练习 2.3 的非对称模型上。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** $F(x)=x^3$ 单调递增，所以 $(F(x)-F(y))(x-y)\ge0$。取 $y=0$ 时，这个乘积与 $|x-y|^2$ 的比为 $x^2$，随 $x\to0$ 趋于零，不存在正的强单调常数。对非零 $u\in K$，取 $v=0$，则 $F(u)(v-u)=-u^4<0$，故唯一解是零。
+
+间隙为 $g_K(z)=\sup_{-1\le v\le1}v^3(z-v)$。先取 $z\ge0$，则 $v<0$ 或 $v>z$ 时乘积非正，最大值可以在 $[0,z]$ 中找。导数是 $v^2(3z-4v)$，所以当 $z>0$ 最大处为 $v=3z/4$，其值是 $(3z/4)^3(z/4)=27z^4/256$。$z=0$ 时最大值为零；对 $z<0$，同时将 $z,v$ 取反，乘积不变。于是
+$$
+g_K(z)=\frac{27}{256}|z|^4.
+$$
+若有常数 $C$ 使 $|z|\le Cg_K(z)$ 对每个可行点成立，对非零的 $z$ 除以 $|z|$，令 $z\to0$ 就有 $1\le0$ 的极限矛盾。因此一般的间隙估计不能直接换算成同样阶数的距离估计。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 此时 $F(x_0)=(0,-1)$，第一次试探点 $(1,1/2)$ 已在方盒中，所以 $y_0=(1,1/2)$。再算 $F(y_0)=(1/2,-1)$，第二次从原来的点 $x_0=(1,0)$ 更新，得到 $x_1=(3/4,1/2)$，也已经可行。对 $D=K$，
+$$
+\sup_{v\in K}\|x_0-v\|^2=\sup_{|v_1|,|v_2|\le1}\bigl((1-v_1)^2+v_2^2\bigr)=5.
+$$
+所以定理 3.7 给出 $g_K(\bar y_N)\le 5/N$。当 $N=1$，$\bar y_1=y_0$，由例题 3.8 的公式，实际间隙为 $1+1/2=3/2$，确实不超过 $5$。注意此处用于均值的是 $y_0$，不是本轮真正更新后的 $x_1$。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 由 $J^2=-I$，一轮更新矩阵是 $(1-\tau^2)I-\tau J$。对任意 $x$，$x$ 与 $Jx$ 正交且等长，所以平方范数倍率为
+$$
+(1-\tau^2)^2+\tau^2=1-\tau^2+\tau^4
+=\left(\tau^2-\tfrac12\right)^2+\tfrac34 .
+$$
+使倍率最小的步长为 $\tau=1/\sqrt2$，最小的范数倍率为 $\sqrt3/2$。当 $\tau=1$，更新为 $-J$，每轮顺时针旋转直角，非零轨迹以四步为周期而不趋于解。若 $\tau>1$，则 $1-\tau^2+\tau^4=1+\tau^2(\tau^2-1)>1$，每轮范数都乘一个大于 $1$ 的常数，故非零迭代发散。这不和定理 3.7 在端点步长的均值估计矛盾：对固定有界比较集的均值估计和逐点收敛本来就是两件事。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 取任意 $\tau>0$。推论 2.3 保证 $P_K$ 连续，故 $T_\tau(x)=P_K(x-\tau F(x))$ 是从 $K$ 到 $K$ 的连续映射。有限维中非空闭有界的 $K$ 紧，且有凸性。Brouwer 定理的紧凸集形式（若必要，在 $K$ 的仿射包内使用）保证 $T_\tau$ 至少有一个不动点。命题 2.6 把它识别为变分不等式解；这个存在性论证本身不需要单调性。
+
+取无界的 $K=\mathbb R$、$F(x)=1$。该常值映射连续、单调且满足任意正常数的 Lipschitz 上界。对任取的候选 $u$，使用 $v=u-1$ 就有 $F(u)(v-u)=-1<0$，所以不存在解。这说明定理 3.4 在无界集上的有解假设不能凭单调和 Lipschitz 条件删掉。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 在式 (3.2) 取 $v=u$。强单调和 $u$ 的变分不等式给出
+$$
+\langle F(y_k),y_k-u\rangle\ge
+\langle F(u),y_k-u\rangle+\mu\|y_k-u\|^2\ge\mu\|y_k-u\|^2.
+$$
+记 $d=\min\{1-\tau L,2\tau\mu\}>0$。将这项与式 (3.2) 中的 $\|x_k-y_k\|^2$ 项合并，丢掉还剩的非负改进量 $(1-\tau L)\|y_k-x_{k+1}\|^2$，得
+$$
+\|x_{k+1}-u\|^2
+\le\|x_k-u\|^2-d\bigl(\|x_k-y_k\|^2+\|y_k-u\|^2\bigr).
+$$
+由 $\|x_k-u\|^2\le2(\|x_k-y_k\|^2+\|y_k-u\|^2)$，代入就有题中的界。因为 $0<d\le1-\tau L<1$，平方距离每步由一个严格小于 $1$ 的常数控制；反复运用得到线性收敛。
+
+</div>

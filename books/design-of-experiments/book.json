@@ -29,6 +29,16 @@
       "title": "第三章　两个因素一起改变时怎样辨别交互"
     },
     {
+      "id": "fisher-randomization-tests-and-ties",
+      "file": "04_fisher_randomization_tests_and_ties.md",
+      "title": "第四章　Fisher 随机化检验：把所有可能的签再翻一遍"
+    },
+    {
+      "id": "constant-effect-test-inversion",
+      "file": "05_constant_effect_test_inversion.md",
+      "title": "第五章　从随机化检验反推出常数效应的区间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

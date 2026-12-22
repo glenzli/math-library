@@ -10,6 +10,10 @@
 2. [同余关系与商代数](02_congruences_and_quotients.md)
 3. [积代数与次直嵌入](03_products_and_subdirect_embeddings.md)
 4. [项代数、赋值和自由性质](04_free_term_algebras.md)
+5. [等式类与 Birkhoff 的 HSP 定理](05_equational_classes_and_hsp.md)
+6. [同余格与 Mal'cev 项](06_congruence_lattices_and_malcev_terms.md)
+7. [次直不可约代数与次直表示](07_subdirectly_irreducible_algebras_and_representation.md)
+8. [同余的中国剩余定理与有限拼接](08_finite_congruence_chinese_remainder.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -17,9 +21,4 @@
 
 与抽象代数的群、环和模，序理论与格，以及范畴论的单子和代数相互参照。
 
-下一批章节依学科主线安排如下。
-
-1. 自由代数与项代数
-2. 等式类与 HSP 定理
-3. 同余格与代数性质
-4. 多排序代数及范畴接口
+第七、八章讨论怎样选出能区分元素的最粗商，以及何时可以拼接有限个商中的数据。后续可转向多排序代数及其范畴接口。

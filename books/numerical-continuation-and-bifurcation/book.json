@@ -39,6 +39,16 @@
       "title": "第五章　折叠点与伪弧长延拓"
     },
     {
+      "id": "simple-kernel-branch-switching",
+      "file": "06_simple_kernel_branch_switching.md",
+      "title": "第六章　平凡支还在，怎样找到另一条支"
+    },
+    {
+      "id": "reflection-symmetry-and-pitchfork",
+      "file": "07_reflection_symmetry_and_pitchfork.md",
+      "title": "第七章　反射对称从哪里长出叉形"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

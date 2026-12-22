@@ -272,3 +272,129 @@ $$
 这里的函数随指定的 $k$ 而变。所以在只固定 $D$ 和 $\lambda$、对所有这类函数作统一估计时，不能把 $1/k$ 改成更小的阶；这与练习 3.3 的固定函数结论并不矛盾。
 
 </div>
+
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** 若 $(y,a)$ 同现有的所有图上点都满足单调性不等式，把它加到现有图中仍单调：新点同自身配对时不等式是 $0\ge0$，同其余点的相互顺序可以交换。极大性迫使它原已在图内。反过来，若存在真包含 $\operatorname{gra}A$ 的单调图，从中取一个不属于 $\operatorname{gra}A$ 的点。它同 $\operatorname{gra}A$ 每个点都满足不等式，因而违反所给条件。
+
+设 $(y_n,a_n)\in\operatorname{gra}A$ 且 $(y_n,a_n)\to(y,a)$ 在乘积范数下成立。固定任意 $(z,b)\in\operatorname{gra}A$，由内积连续性，
+$$
+\langle y-z,a-b\rangle=\lim_{n\to\infty}\langle y_n-z,a_n-b\rangle\ge0.
+$$
+由刚证明的判据，$(y,a)\in\operatorname{gra}A$。由于范数拓扑是度量拓扑，序列闭即闭。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** 设 $(y,a)$ 出现在 $S$ 的某个单调扩张中。若 $y>0$，分别取 $0<z_1<y<z_2$，两处旧值都是 $1$。以 $z_1$ 作比较得到 $a\ge1$，以 $z_2$ 作比较得到 $a\le1$；故 $a=1$。同样在负半轴取两侧点，得 $y<0$ 时只能有 $a=-1$。若 $y=0$，同任意正点、负点比较分别得到 $a\le1$、$a\ge-1$。
+
+因此任何单调扩张都包含在例 2.6 的 $B$ 中。该 $B$ 已经单调，且 $I+\lambda B$ 满射，由定理 4.3 知它极大单调。任何极大单调扩张若真小于 $B$ 就与自身极大性矛盾，所以只有这一种。$y=0$ 时允许取 $a=\pm1$，使 $x=y+\lambda a=\pm\lambda$；唯一性给出 $J_{\lambda B}(\lambda)=J_{\lambda B}(-\lambda)=0$。两端点恰好是要保留在中间闭区间里的点。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 在 $C$ 外法锥为空。当 $\langle n,y\rangle<\eta$ 时，若 $a\ne0$，则对足够小的 $t>0$ 有 $y+ta\in C$，也有 $\langle a,(y+ta)-y\rangle=t\|a\|^2>0$。故内部 $N_C(y)=\{0\}$。在边界上，任取 $\langle n,w\rangle=0$，$y+w$ 和 $y-w$ 都在 $C$。法锥不等式要求 $a$ 垂直于所有这样的 $w$，故 $a=t n$（将 $a$ 分解成沿 $n$ 和垂直 $n$ 的分量即可）；再取 $y-n\in C$，得 $t\ge0$。反过来，$t\ge0$ 且 $y$ 在边界时，$tn$ 满足法锥不等式。所以边界值为 $\{t n:t\ge0\}$。
+
+记 $s=\max\{0,\langle n,x\rangle-\eta\}/\|n\|^2$，则 $p=x-sn\in C$。若 $s=0$，$x-p=0$；若 $s>0$，$p$ 位于边界且 $(x-p)/\lambda$ 是 $n$ 的正倍数。因此 $x\in p+\lambda N_C(p)$，唯一性给出 $p=J_{\lambda N_C}x$。对任意 $z\in C$，距离估计中右端减左端为
+$$
+\|x-z\|^2-\|p-z\|^2-\|x-p\|^2=2s\langle n,p-z\rangle.
+$$
+当 $x\in C$ 时 $s=0$，所以对任意 $z$ 取等；当 $x\notin C$ 时 $s>0$ 且 $\langle n,p\rangle=\eta$，此时恰在 $z$ 位于边界时取等。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** 对初始两点作 $x=y+a,v=y-a$，得到 $R(-2)=R(2)=0$。若想在 $x=0$ 添上 $c$，比较其与两处旧值的距离可知 $|c|\le2$ 是必要条件。事实上对任意 $|c|\le2$，定义
+$$
+R_c(x)=c\max\{1-|x|/2,0\}\qquad(x\in\mathbb R).
+$$
+绝对值函数和正部函数都为 $1$-Lipschitz，所以 $R_c$ 的 Lipschitz 常数至多 $|c|/2\le1$。它在 $\pm2$ 处为零，在 $0$ 处为 $c$。
+
+逆变换将这些全域映射各自变成单调图 $\{((x+R_c(x))/2,(x-R_c(x))/2):x\in\mathbb R\}$，原两点在每张图中。前一换元坐标 $x$ 取遍 $\mathbb R$，由定理 4.3 知每张图都极大单调。若两个 $c$ 不同，则映射在 $0$ 处不同，故逆变换得到的图也不同。这也说明极大单调扩张一般不唯一。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** 任取 $x,x'$，记 $y=J_{\lambda A}x$、$z=J_{\lambda A}x'$。由 Minty 满射，两点都有定义；所用箭头分别为 $a=(x-y)/\lambda$、$b=(x'-z)/\lambda$。由假设，
+$$
+\langle y-z,x-x'\rangle
+=\|y-z\|^2+\lambda\langle y-z,a-b\rangle
+\ge (1+\lambda\mu)\|y-z\|^2.
+$$
+若 $y=z$，所需估计显然；否则以 Cauchy–Schwarz 估计左端，再除以 $\|y-z\|$，便得所求 Lipschitz 上界。在任意非零的实 Hilbert 空间上取 $A(y)=\{\mu y\}$，强单调不等式取等。$I+\lambda A$ 为乘以 $1+\lambda\mu$ 的满射，所以 $A$ 极大单调，其预解算子是乘以 $1/(1+\lambda\mu)$，达到上界。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** $A$ 为零算子，$I+\gamma A$ 处处有唯一逆且 $J_{\gamma A}=I$，由定理 4.3 知 $A$ 极大单调。$Bx=x/\beta$ 在余强单调不等式中取等，唯一解是 $0$。迭代闭式为 $x_k=(1-\gamma/\beta)^k x_0$。若 $0<\gamma<2\beta$，乘子绝对值小于 $1$，故收敛到 $0$；若 $\gamma=2\beta$，迭代点在 $x_0,-x_0$ 间来回，不收敛；若 $\gamma>2\beta$，乘子小于 $-1$，绝对值趋于无穷大。端点的非零初点反例满足定理 5.5 的其余全部假设，所以端点不能普遍并入。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 对输入差 $(s,t)$，输出差为 $(s,2t)$。两者的内积是 $s^2+2t^2$，而输出差范数平方的一半是 $\tfrac12s^2+2t^2$，所以可取 $\beta=1/2$。取 $\gamma=1/2$ 时，
+$$
+(u,v)-\gamma B(u,v)=((u+1)/2,-1).
+$$
+由命题 4.5，后向一步是投到 $C$；平方距离按两个坐标分离，故投影把每个坐标替换成非负部分。于是 $T(u,v)=(\max\{0,(u+1)/2\},0)$。不动点必须有 $u\ge0,v=0$，这时 $u=(u+1)/2$，所以唯一解为 $(1,0)$。
+
+从 $x_0=(-5,4)$ 出发得到 $x_1=(0,0)$；从这一步起第一坐标非负，故满足 $u_{k+1}=(u_k+1)/2$、$u_1=0$。即 $x_k=(1-2^{-(k-1)},0)$ 对所有 $k\ge1$ 成立。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 对解 $p,q$，$-Bp\in A(p)$、$-Bq\in A(q)$。由 $A$ 单调，$\langle Bp-Bq,p-q\rangle\le0$；由 $B$ 的余强单调性，同一项至少为 $\beta\|Bp-Bq\|^2$，故 $Bp=Bq$。
+
+迭代一步是 $x_k-\gamma Bx_k\in x_{k+1}+\gamma A(x_{k+1})$，这正好给出 $a_{k+1}\in A(x_{k+1})$。因此 $a_{k+1}+Bx_{k+1}$ 是包含式在 $x_{k+1}$ 处的一个可行残量向量，且由 $B$ 的 $1/\beta$-Lipschitz 性，
+$$
+\|a_{k+1}+Bx_{k+1}\|\le
+\frac1\gamma\|x_k-x_{k+1}\|+\|Bx_{k+1}-Bx_k\|
+\le(1/\gamma+1/\beta)\|x_k-x_{k+1}\|.
+$$
+故 $x_N$ 处零向量到 $A(x_N)+B(x_N)$ 的距离，不超过这个具体向量的范数，也就不超过 $(1/\gamma+1/\beta)\|x_0-z\|/\sqrt{cN}$，其中 $z$ 为任一解。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 写 $U=I+\omega(T-I)$ 和 $\theta=\omega\alpha\in(0,1)$，则 $U=(1-\theta)I+\theta V$，所以它非扩张（对两点差应用三角不等式即可），且 $\operatorname{Fix}U=\operatorname{Fix}T=\operatorname{Fix}V$。对任意共同不动点 $z$，用混合向量的平方恒等式，
+$$
+\begin{aligned}
+\|Ux-z\|^2
+&=(1-\theta)\|x-z\|^2+\theta\|Vx-z\|^2-\theta(1-\theta)\|x-Vx\|^2\\
+&\le\|x-z\|^2-\frac{\theta(1-\theta)}{\alpha^2}\|x-Tx\|^2.
+\end{aligned}
+$$
+把 $x=x_k$ 代入并相加，得到
+$$
+\sum_{k=0}^{N-1}\|Tx_k-x_k\|^2
+\le\frac{\alpha^2(\|x_0-z\|^2-\|x_N-z\|^2)}{\theta(1-\theta)}.
+$$
+故 $\|Ux_k-x_k\|=\omega\|Tx_k-x_k\|\to0$。引理 5.4 用于 $U$ 给出弱收敛到一个共同不动点；有限维时为范数收敛，正合原定理的极限结论。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 记 $d=x-y$、$b=Bx-By$。由余强单调性，$\|b\|^2\le\langle b,d\rangle/\beta$，因此
+$$
+\|(I-\gamma B)x-(I-\gamma B)y\|^2
+=\|d\|^2-2\gamma\langle b,d\rangle+\gamma^2\|b\|^2
+\le[1-\mu\gamma(2-\gamma/\beta)]\|d\|^2.
+$$
+这里 $2-\gamma/\beta>0$，最后用了强单调性。由 $B$ 的 $1/\beta$-Lipschitz 性，取 $x\ne y$ 有 $\mu\le1/\beta$，故中括号至少为 $(1-\gamma/\beta)^2$，并且严格小于 $1$。记其平方根为 $q$。后向一步非扩张，所以 $\|Tx-Ty\|\le q\|x-y\|$。
+
+从任意点迭代，相邻点距离按 $q^k$ 上界衰减；几何级数收敛，故迭代点组成 Cauchy 列，在 $H$ 中有极限 $z$。$T$ 连续意味着 $Tz=z$；若 $z'$ 也不动，则 $\|z-z'\|\le q\|z-z'\|$，故 $z'=z$。由第 5.2 节的不动点判别，这就是唯一解。逐次用收缩估计有 $\|x_k-z\|\le q^k\|x_0-z\|$；若 $q=0$，第一步便到达解。
+
+</div>

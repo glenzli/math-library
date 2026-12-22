@@ -373,3 +373,118 @@ $$
 为说明上界可以达到，取互异的原子 $p,q$，令 $U_0=q$，$U_{j+1}=U_j\land q$。从高度为 $0$ 的 $p\Rightarrow p$ 出发，添入一份 $U_m$，此时 $c(\Delta)=m$。在任何 $p,U_m\Rightarrow p$ 的推导中，右端始终是原子 $p$：从末序列往上，只能遇到保持右端不变的 $\land L$，直到到达初始式。因此整棵树是一条链。沿链往上每步消去一个合取号，而初始式的左端没有合取号，所以必经恰好 $m$ 步。上界的构造保证这条链确实存在，故最小高度为 $m$。
 
 </div>
+
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 先在前件 $A,p,q$ 下用两个高度为 $0$ 的初始式得到 $q$ 和 $p$，用 $\land R$ 得到 $A,p,q\Rightarrow q\land p$，高度为 $1$。接一次 $\land L$，得到 $A,A\Rightarrow q\land p$，高度为 $2$。
+
+两条序列的右端都是复合式，所以均不是初始式。对 $A,A\Rightarrow q\land p$，若末步是 $\land L$，其前提仍以后件合取结束，不可能高为 $0$；若末步是 $\land R$，其两个前提分别以后件 $q$、$p$ 结束，却只有前件 $A,A$，同样不能是初始式。所以最小高度分别是 $2$ 和 $1$。对上面构造的第一棵树，应用引理 6.1 的左拆分到末步合上的那份 $A$，直接取回 $A,p,q\Rightarrow q\land p$，另一份 $A$ 留在原处。随后应用右拆分，取回 $A,p,q\Rightarrow q$ 和 $A,p,q\Rightarrow p$ 两个高度为 $0$ 的初始式。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 对 $A$ 的构造归纳，允许 $\Gamma$ 任意。若 $A$ 为原子，所需树就是初始式，高度 $0=2d(A)$。若 $A=B\land E$，用归纳假设分别在前件 $\Gamma,E$、$\Gamma,B$ 上作恒等扩展，得到同左端的 $\Gamma,B,E\Rightarrow B$ 与 $\Gamma,B,E\Rightarrow E$。用 $\land R$ 合出右端 $B\land E$，再用 $\land L$ 合回左端相邻书写的那两项 $B,E$。总高度至多 $2+\max(2d(B),2d(E))=2d(A)$，前件的重数也正好符合要求。
+
+取 $\Gamma$ 为空、$A=p\land q$ 且 $p\ne q$。$A\Rightarrow A$ 不可能高度为 $0$；若高度为 $1$，末步为 $\land L$ 时前提的右端仍是合取，末步为 $\land R$ 时前提的左端只有 $A$ 而没有所求原子，均不能是高度 $0$ 的初始式。由前面的构造可得高度 $2$，故达到上界。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 用两个初始式 $p,p,p,p\Rightarrow p$ 经 $\land R$ 得 $p,p,p,p\Rightarrow A$，再用两次 $\land L$，先得 $A,p,p\Rightarrow A$，后得 $A,A\Rightarrow A$。整树高度 $3$，最后形成的 $A$ 是被标的两份之一。按照定理 6.2，把前提里剩余的 $A$ 拆成 $p,p$：在这棵例题的树里，它就是倒读上一次 $\land L$、取回 $p,p,p,p\Rightarrow A$。原来被拆除的一份和新拆的一份分别供应两次原子出现。收缩一对后有三份 $p$，收缩另一对后有两份 $p$，得 $p,p\Rightarrow A$。这两份是最后一次 $\land L$ 的两个输入；即使同写为 $p$，合取 $p\land p$ 的两项也对应两个出现位置。最后合回得 $A\Rightarrow A$。在这个例子里，收缩后的 $p,p\Rightarrow A$ 可直接用两个初始式和 $\land R$ 做到高度 $1$，所以最终替代树高 $2$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 第一棵树在左支把 $p\land r$ 拆开，从初始式 $p,r,q\Rightarrow p$ 得 $\Gamma\Rightarrow p$；右支 $\Gamma\Rightarrow q$ 是初始式。用 $\land R$ 接成 $\Gamma\Rightarrow p\land q$。第二棵树在同一个前件 $s,p,q$ 下分别取出 $q,p,s$，先合出 $p\land s$，再合出 $q\land(p\land s)$，最后把左端的 $p,q$ 合回。两树确实在切位上分别以 $\land R,\land L$ 结束。
+
+先用 $\Gamma\Rightarrow p$ 对 $s,p,q\Rightarrow q\land(p\land s)$ 切 $p$，端序列为 $\Gamma,s,q\Rightarrow q\land(p\land s)$。再用 $\Gamma\Rightarrow q$ 切去来自原右树的那一份 $q$，得到 $\Gamma,\Gamma,s\Rightarrow q\land(p\land s)$，不能把先前由 $\Gamma$ 新带进的 $q$ 也删掉。对 $p\land r$ 和 $q$ 各收缩一次，目标是 $\Gamma,s\Rightarrow q\land(p\land s)$。一棵具体无切树为
+$$
+\frac{
+ \dfrac{
+  \overline{p,r,q,s\Rightarrow q}\;(\mathrm{Id})
+  \qquad
+  \dfrac{
+   \overline{p,r,q,s\Rightarrow p}\;(\mathrm{Id})
+   \qquad
+   \overline{p,r,q,s\Rightarrow s}\;(\mathrm{Id})
+  }{p,r,q,s\Rightarrow p\land s}\;(\land R)
+ }{p,r,q,s\Rightarrow q\land(p\land s)}\;(\land R)
+}{p\land r,q,s\Rightarrow q\land(p\land s)}\;(\land L).
+$$
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 从 $p,q,q\Rightarrow p$ 先合回 $p\land q$、再合回 $K$，得到高 $2$ 的 $K\Rightarrow p$。从初始式 $p\Rightarrow p$ 的各份副本出发，先合出 $p\land p$，再与另一支 $p\Rightarrow p$ 合出 $p\Rightarrow C$，也高 $2$。一次切接成 $K\Rightarrow C$，高度是 $1+\max(2,2)=3$。
+
+要证无切下界，沿树从端序列向上选择一条分支。每遇到拆 $C$ 的 $\land R$，就选含指定最深 $p$ 叶子的分支。这样到初始式之前必须经过两次 $\land R$，因为初始式的右端必须是原子。与此同时，左端确实出现可由初始式使用的原子 $p$，在此之前必须依次拆开 $K$ 与 $p\land q$，至少两次 $\land L$；任何右规则都不改变左端。这是同一分支上的四个不同推步，故整个树至少高 $4$。反向先把前件拆到 $p,q,q$，再在此共同前件下用高 $2$ 的两层右规则得到 $C$，最后合回两层左规则，得到高度 $4$，故下界达到。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 正向先在 $p,q$ 下分别由初始式取出 $p,q$，用 $\land R$ 得 $p\land q$，再用 $\lor R_1$ 得目标析取。在 $p,r$ 下同理先得到 $p\land r$，再用 $\lor R_2$ 得同一析取。把所得两棵支树依次记作 $D_q,D_r$，并记 $X=(p\land q)\lor(p\land r)$、$Y=p\land(q\lor r)$。合回时这两棵子树的位置是
+$
+\frac{
+ \dfrac{D_q:p,q\Rightarrow X\qquad D_r:p,r\Rightarrow X}
+       {p,q\lor r\Rightarrow X}\;(\lor L)
+}{Y\Rightarrow X}\;(\land L).
+$
+
+反向记 $F=p\land(q\lor r)$。前件 $p,q$ 有高度 $0$ 的初始式证明 $p$，也可由 $q$ 经 $\lor R_1$ 得 $q\lor r$；接 $\land R$ 得 $p,q\Rightarrow F$，再由 $\land L$ 得 $p\land q\Rightarrow F$。前件 $p,r$ 做同样的树，但用 $\lor R_2$ 从 $r$ 得 $q\lor r$，最后得 $p\land r\Rightarrow F$。把两棵支树在合回合取之前分别记为 $E_q:p,q\Rightarrow F$ 和 $E_r:p,r\Rightarrow F$，整树为
+$
+\frac{
+ \dfrac{E_q:p,q\Rightarrow F}{p\land q\Rightarrow F}\;(\land L)
+ \qquad
+ \dfrac{E_r:p,r\Rightarrow F}{p\land r\Rightarrow F}\;(\land L)
+}{(p\land q)\lor(p\land r)\Rightarrow F}\;(\lor L).
+$
+反向的左析取恰好是最后一步，正向的左析取是在最后一层合取左步上面。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 取 $\Gamma$ 为空、$A=C=p$、$B=q$。假规则的前提 $p,q\Rightarrow p$ 是初始式，因而可靠；其结论 $p\lor q\Rightarrow p$ 在 $v(p)=0,v(q)=1$ 时失败。正确左规则还需要 $q\Rightarrow p$，恰好堵住这个反例。
+
+当 $\Gamma$ 全为原子，先算 $v_\Gamma(A)$ 和 $v_\Gamma(B)$。可证性及可靠性说明 $v_\Gamma(A\lor B)=1$，所以至少有一个分量取 $1$。引理 7.4 对该分量直接给出一个 $\Gamma$ 下的证明，再选它所对应的右规则。若两项都为真，两条规则都可用；若两项都假，$v_\Gamma$ 直接反驳原序列。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 先用 $\land L$ 向上拆出 $p\lor q,r\lor s$，再把两个析取都各自按 $\lor L$ 分开。四个左端及其最小赋值在下表中用“恰好为真的原子”表示；不在表里为真的原子一律取 $0$。
+
+| 原子前件 | 取 $1$ 的原子 | 后件真值 |
+| --- | --- | --- |
+| $p,r,t$ | $p,r,t$ | $1$，因为 $p\land r$ 为真 |
+| $p,s,t$ | $p,s,t$ | $0$，两项都假 |
+| $q,r,t$ | $q,r,t$ | $0$，两项都假 |
+| $q,s,t$ | $q,s,t$ | $1$，因为 $q\land s$ 为真 |
+
+四个赋值都满足原来前件，因为 $p,q$ 中有一项为真、$r,s$ 中有一项为真、$t$ 为真。第二、第三个使原后件为假，任一个都能作为反赋值。搜索只须遇到一个失败分支就可返回这个结果。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 按定义，$D_n$ 与 $C_k$ 在每个赋值下都与 $p$ 同真同假，可分别对 $n,k$ 归纳：$p$ 与自己作析取或合取不改变真值。故 $D_n\models C_k$。又有 $w(D_n)=n$、$d(C_k)=k$，定理 7.5 给出高不超过 $n+k$ 的无切树。
+
+为证下界，从任一无切树的端序列向上选分支。只要当前是 $D_i\Rightarrow C_j$，左端若非原子就只可能用 $\lor L$，选择前件 $D_{i-1}$ 的那一支；右端若非原子就只可能用 $\land R$，选择后件 $C_{j-1}$ 的那一支。没有合取左规则或析取右规则可作这条序列的末步。选到的叶子只有在 $i=j=0$ 时才是初始式 $p\Rightarrow p$，因为 $\mathrm{Id}$ 要求右侧为原子且同一原子显式在左端。每一步仅把 $i,j$ 中之一减 $1$，所选路径有 $n+k$ 步；所以整树高度至少为 $n+k$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 左前提从 $p\Rightarrow p$ 用 $\lor R_1$ 得 $p\Rightarrow p\lor r$；右前提 $p,p\lor r\Rightarrow p$ 是带旁项的初始式。以 $p\lor r$ 为切公式，端序列就是 $p,p\Rightarrow p$。这里 $r$ 出现在切公式内，但不在端序列内。任何不含切的推导，由推论 7.7 的子公式性质，只能出现端序列里的原子 $p$ 的子公式，即 $p$ 本身，所以不会出现 $r$。同端序列本身正是一片 $\mathrm{Id}$ 叶，可直接用作无切推导。
+
+</div>

@@ -292,3 +292,132 @@ $$
 函数 $s\mapsto(\max\{0,s\})^2$ 在 $s=0$ 处两侧导数都趋于零，故这个 $f$ 是全平面上的 $C^1$ 函数。它在半径 $\rho$ 的球外为零，在球内为正。因此 $f\delta$ 在整个边界上非负，并且在 $z_0$ 附近的一小段边界上严格为正。这样的弧段有正弧长：边界在 $z_0$ 附近是一个定义在非退化区间上的 $C^2$ 图像，缩短该区间即可使图像落在球内。于是 $\int_{\partial\Omega}f\delta\,ds>0$，与上式矛盾。所以 $\delta$ 在原边界上处处为零。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 设 $\beta(\theta)=\theta+\varepsilon\sin\theta$，则 $\beta'=1+\varepsilon\cos\theta>0$，两端角度相差 $2\pi$。因此
+$$
+|z'|=R(1+\varepsilon\cos\theta),\qquad
+\operatorname{Im}(\overline z z')=R^2(1+\varepsilon\cos\theta).
+$$
+积分给出 $L=2\pi R$、$A_{\rm sgn}=\pi R^2$，而平均速度平方是 $R^2(1+\varepsilon^2/2)$，因为余弦的平均为零、余弦平方平均为 $1/2$。将引理 4.2 的两个等式相减，得到
+$$
+\sum_k k(k-1)|c_k|^2=R^2\varepsilon^2/2.
+$$
+当 $\varepsilon\ne0$ 时，该和大于零，但几何亏量 $L^2-4\pi A_{\rm sgn}$ 恰好为零。这不矛盾：定理 4.3 用等速将平均速度平方换成平均速度的平方。这里这两项不同，差恰是速度的方差，而不是形状离圆的程度。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 除平移项 $c_0=z_\star$ 外，唯一系数为 $c_{n_{\rm turn}}=R$。由 $|z'|=|n_{\rm turn}|R$ 和（4.1），有
+$$
+L=2\pi |n_{\rm turn}|R,\qquad A_{\rm sgn}=\pi n_{\rm turn}R^2,
+\qquad
+\Delta=4\pi^2R^2 n_{\rm turn}(n_{\rm turn}-1).
+$$
+比较 $L^2$ 与 $4\pi|A_{\rm sgn}|$，等号要求 $n_{\rm turn}^2=|n_{\rm turn}|$，即 $n_{\rm turn}=\pm1$。有向等号（4.2）只认正向一次：$n_{\rm turn}=-1$ 的路径是反向的一圈，绝对面积等号成立，但有向亏量非零。$n_{\rm turn}=2$ 则是两次正向绕行，积分面积变成 $2\pi R^2$、长度变成 $4\pi R$；图像还是同一圆，它所围的几何面积没有加倍。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 记第 $j$ 条边界长度为 $L_j>0$，单独用这条曲线围出的几何面积为 $A_j>0$，有向面积为 $\sigma_jA_j$，其中 $\sigma_j=1$ 或 $-1$。由带有分支定向的格林公式，
+$$
+A=\sum_j\sigma_j A_j\le\sum_j A_j.
+$$
+对每条单独边界应用定理 4.3（若其反向，则先取反向参数使面积为正），得到 $4\pi A_j\le L_j^2$。故
+$$
+4\pi A\le\sum_j L_j^2\le\Bigl(\sum_j L_j\Bigr)^2=L_{\rm all}^2.
+$$
+若至少两条边界，最后一步中有严格为正的交叉项，故严格不等。若只有一条边界并且等号成立，该曲线必须正向且为圆周；区域为其有界内部即圆盘，确实取等。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 写 $\alpha=\pi/N$、$R_L=L/(2\pi)=Na/(2\pi)$。对等速走法有 $z(\theta+2\pi/N)=e^{2\pi i/N}z(\theta)$，所以 $e^{2\pi i k/N} c_k=e^{2\pi i/N}c_k$；不满足 $k\equiv1\pmod N$ 的系数必须为零，尤其 $c_0=0$。第一条边竖直向上，故其参数区间内 $z'=iR_L$。对于 $k\equiv1\pmod N$，每条边在 $\int z'e^{-ik\theta}$ 中贡献相同。由导数系数是 $ikc_k$，
+$$
+c_k=\frac{N R_L}{2\pi i k^2}(1-e^{-2\pi i/N})
+=\frac{N R_L\sin\alpha}{\pi k^2}\,e^{-i\alpha}.
+$$
+面积由 $N$ 个以圆心为顶点的三角形相加得 $A=\frac N2R^2\sin(2\alpha)$，周长为 $2NR\sin\alpha$，故
+$$
+\frac{4\pi A}{L^2}=\alpha\cot\alpha
+=\frac{1-\alpha^2/2+O(\alpha^4)}{1-\alpha^2/6+O(\alpha^4)}
+=1-\frac{\pi^2}{3N^2}+O(N^{-4}).
+$$
+这里趋近的是无量纲的等周比，和整体放大多少无关。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 圆周式 $w_{p,\omega}$ 的 Fourier 系数只有第 $0$ 项 $p$、第 $1$ 项 $R_L\omega$。故所求平均平方误差为
+$$
+|c_0-p|^2+|c_1-R_L\omega|^2+\sum_{k\notin\{0,1\}}|c_k|^2.
+$$
+第一项只在 $p=c_0$ 取最小。第二项为 $|c_1|^2+R_L^2-2R_L\operatorname{Re}(c_1\overline{\omega})$。若 $c_1\ne0$，最后的实部唯一在 $\omega=c_1/|c_1|$ 达到 $|c_1|$；若 $c_1=0$，每个单位 $\omega$ 都等价。因此最小值为
+$$
+(R_L-|c_1|)^2+\sum_{k\notin\{0,1\}}|c_k|^2
+$$
+且取等参数正是上述全部参数。推论 4.5 已有 $0\le R_L^2-|c_1|^2\le\Delta(z)/(2\pi^2)$；除以 $R_L+|c_1|\ge R_L>0$ 便得所求的改进半径界。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 竖截线长度为 $1+3x$，中点为 $(1+x)/2$，所以新边界是 $y=\pm(1+3x)/2$。两面积都为 $\int_0^2(1+3x)\,dx=8$；两端竖边共有 $1+7=8$ 的长度。原两张图的斜率分别是 $-1$、$2$，所以原周长为 $8+2\sqrt2+2\sqrt5$；新两张图的斜率分别是 $-3/2$、$3/2$，所以新周长为 $8+4\sqrt{1+(3/2)^2}=8+2\sqrt{13}$。因中点斜率恒为 $1/2\ne0$，定理 5.3 的严格凸性比较在整个内部区间都为严格不等，故周长下降。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 令 $c_M=(1+M^2)^{-3/2}$，则 $\psi''(t)\ge c_M$ 于 $[-M,M]$。因此 $g(t)=\psi(t)-c_Mt^2/2$ 在该区间凸。注意 $\rho'+m'=y_+'$，$\rho'-m'=-y_-'$，所以两个数和它们的中点 $\rho'$ 都在区间内。对 $g$ 用中点凸性再展开平方，得到
+$$
+\psi(\rho'+m')+\psi(\rho'-m')-2\psi(\rho')
+\ge \frac{c_M}{2}\big((\rho'+m')^2+(\rho'-m')^2-2(\rho')^2\big)
+=c_M|m'|^2.
+$$
+两条端部竖边不改变，用（5.1）逐点积分就得到结论。给所有截线的中点同时加一个常数只把 $K$ 竖直平移；$m'$ 没变，该界测量的是局部中点相对彼此如何移动，而不是它们离指定横轴多远。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 令 $\delta=d_{\rm H}(K,L)$。由（5.2），对每个方向都有 $|h_K(\xi)-h_L(\xi)|\le\delta$，故宽度之差的绝对值至多为 $2\delta$。在（5.3）中积分得 $\lvert P(K)-P(L)\rvert\le2\pi\delta$。
+
+若 $L=K+\delta\overline B$，对单位 $\xi$ 有
+$$
+h_L(\xi)=\max_{p\in K,\;q\in\delta\overline B}(p+q)\cdot\xi
+=h_K(\xi)+\delta,
+$$
+因为两项的最大值独立取得，圆盘一项在 $q=\delta\xi$ 取得。由（5.2）知 Hausdorff 距离为 $\delta$，而所有方向的宽度都增长 $2\delta$；所以周长增长恰为 $2\pi\delta$，不等式确实取等。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 给定单位方向 $\xi$，
+$$
+h_{K_\lambda}(\xi)=
+\max_{p\in K,\;q\in L}\big((1-\lambda)p+\lambda q\big)\cdot \xi
+=(1-\lambda)h_K(\xi)+\lambda h_L(\xi).
+$$
+系数均非负，且两点可独立选到各自方向的最大值，所以包括 $\lambda=0,1$ 在内都成立。相反方向也同理，宽度线性；用 Cauchy 周长公式积分即得所求的周长等式。
+
+矩形的 Minkowski 和可按两个坐标区间分别相加。取中点系数 $1/2$ 后，水平、竖直边长都是 $(4+1)/2=5/2$，面积为 $25/4$。原两个面积都是 $4$，平均仍为 $4$，因此与平均后的面积不同。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 以两轴交点为原点。依次作两次反射，复合为绕原点转过 $2\alpha$，所以凸体在这次转动及其所有整数次幂下不变。写 $\beta=\alpha/\pi$；无理性保证 $0,\beta,\ldots,N\beta$ 的模 $1$ 余数互异。把 $[0,1)$ 分成 $N$ 个等长半开区间，至少有两个余数在同一区间。取其差并择正号，就在旋转子群的模 $1$ 角度中得到一个 $0<d<1/N$。对任意目标角度余数 $a\in[0,1)$，取 $k=\lfloor a/d\rfloor$；则 $kd$ 在该子群中，距 $a$ 小于 $1/N$。让 $N$ 增大，得到子群稠密。
+
+凸体闭合，所以每一个目标角度的旋转仍把每个点送入该凸体；对反向角也使用同一论证，得到任意旋转都把它映为自身。取最大半径上的一点，其完整轨道是一整圆周；借凸性便包含圆周内的圆盘，而最大半径又使它不超出该圆盘。若夹角取有理倍数 $\alpha=\pi/2$，非正方形的轴对齐矩形就关于相交的水平与竖直中线对称，但不是圆盘。
+
+</div>

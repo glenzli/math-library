@@ -19,6 +19,16 @@
       "title": "第一章　周期谱微分中的采样与混叠"
     },
     {
+      "id": "periodic-poisson-fourier-methods",
+      "file": "02_periodic_poisson_fourier_methods.md",
+      "title": "第二章　周期 Poisson 方程：零频与混叠"
+    },
+    {
+      "id": "chebyshev-lobatto-interpolation",
+      "file": "03_chebyshev_lobatto_interpolation.md",
+      "title": "第三章　Chebyshev 插值：把角度网格搬到区间上"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -19,6 +19,26 @@
       "title": "第一章　拓扑图论的对象与第一个例子"
     },
     {
+      "id": "rotation-systems-and-surface-genus",
+      "file": "02_rotation_systems_and_surface_genus.md",
+      "title": "第二章　从旋转系统读出面与曲面亏格"
+    },
+    {
+      "id": "tree-cotree-and-mod-two-cycles",
+      "file": "03_tree_cotree_and_mod_two_cycles.md",
+      "title": "第三章　树–余树与模二圈的基"
+    },
+    {
+      "id": "face-lengths-and-orientable-genus-bounds",
+      "file": "04_face_lengths_and_orientable_genus_bounds.md",
+      "title": "第四章　从面边界长度压出可定向亏格下界"
+    },
+    {
+      "id": "dual-cuts-and-separating-cycles",
+      "file": "05_dual_cuts_and_separating_cycles.md",
+      "title": "第五章　用对偶割辨认曲面上的分离圈"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

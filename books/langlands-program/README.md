@@ -16,6 +16,12 @@
 8. [上半平面与分式线性变换](08_upper_half_plane_and_fractional_transformations.md)
 9. [模形式的变换律与尖点坐标](09_modular_weight_and_cusp_coordinate.md)
 10. [格点 Eisenstein 级数](10_eisenstein_series_absolute_convergence.md)
+11. [高斯整数与两平方和](11_gaussian_integers_and_two_squares.md)
+12. [高斯格子的 theta 级数与 Euler 因子](12_gaussian_theta_and_euler_factors.md)
+13. [Hecke 算子与系数乘法](13_hecke_operators_and_coefficients.md)
+14. [特征模形式与整体 L 级数](14_eigenforms_and_l_series.md)
+15. [Frobenius 置换与 Artin 局部因子](15_frobenius_and_artin_local_factors.md)
+16. [类群 theta 级数与一个三次式的模形式](16_class_group_theta_and_the_cubic.md)
 
 [习题解答](SOLUTIONS.md)
 

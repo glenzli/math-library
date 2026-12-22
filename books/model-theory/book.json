@@ -44,6 +44,16 @@
       "title": "第六章　紧致性与无限图着色"
     },
     {
+      "id": "ultraproducts-and-los-theorem",
+      "file": "07_ultraproducts_and_los_theorem.md",
+      "title": "第七章　超积：用指标集传递公式真值"
+    },
+    {
+      "id": "countable-saturation-and-ultrapowers",
+      "file": "08_countable_saturation_and_ultrapowers.md",
+      "title": "第八章　超积如何实现一整列条件"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

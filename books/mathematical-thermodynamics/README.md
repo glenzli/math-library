@@ -8,6 +8,8 @@
 
 1. [状态函数、路径积分与功](01_state_functions_and_path_integrals.md)
 2. [状态微分与相容关系](02_exactness_and_maxwell_relations.md)
+3. [理想气体的熵与可逆路径](03_ideal_gas_entropy_and_reversible_paths.md)
+4. [改变控制变量：自由能、焓与热容差](04_thermodynamic_potentials_and_stability.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -15,10 +17,4 @@
 
 与统计力学的有限能级模型、经典力学能量和偏微分方程的传热模型并读。
 
-下一批章节依学科主线安排如下。
-
-1. 热容量、能量与可逆模型
-2. 熵与热力学势
-3. 简单状态方程和凸性
-4. 导热、热平衡及耗散
-5. 统计模型接口与研究导读
+第三章从可逆熵的相容性检验计算理想气体的热容和绝热路径；第四章换到由温度、压强控制的热力学势，说明稳定性如何决定响应系数。后续可继续讨论热平衡、耗散与统计模型的接口。

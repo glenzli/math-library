@@ -19,6 +19,16 @@
       "title": "第一章　从一张随机矩阵到谱矩"
     },
     {
+      "id": "wigner-moments-and-semicircle",
+      "file": "02_wigner_moments_and_semicircle.md",
+      "title": "第二章　从闭路计数到半圆律"
+    },
+    {
+      "id": "rank-one-perturbations-and-outliers",
+      "file": "03_rank_one_perturbations_and_outliers.md",
+      "title": "第三章　一个秩一扰动能把谱边推多远"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

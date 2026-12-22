@@ -12,10 +12,13 @@
 4. [固定两点以后，第三点还能怎样来回绕](04_configuration_section_third_point.md)
 5. [平面双点构型与半扭转](05_two_plane_points_braid.md)
 
+6. [忘点纤维丛与平面的有序闭路](06_forgetful_bundles_and_plane_configuration.md)
+7. [球面构型、三点归一化与截面阻碍](07_sphere_configurations_and_mobius_normalization.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第六章把局部搬动与基本群正合列接起来；第七章比较球面与平面，说明忘点投影的全局性质为什么不同。下一步可以考察任意多个点忘记编号时的覆盖，以及其他曲面的构型空间。

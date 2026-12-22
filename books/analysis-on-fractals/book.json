@@ -39,6 +39,16 @@
       "title": "第五章　谢尔宾斯基垫片的能量重标"
     },
     {
+      "id": "resistance-metric-and-energy-space",
+      "file": "06_resistance_metric_and_energy_space.md",
+      "title": "第六章　有限能量空间与电阻距离"
+    },
+    {
+      "id": "weak-dirichlet-problems-and-green-kernel",
+      "file": "07_weak_dirichlet_problems_and_green_kernel.md",
+      "title": "第七章　垫片上的弱 Dirichlet 问题与 Green 核"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

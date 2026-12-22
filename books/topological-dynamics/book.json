@@ -44,6 +44,16 @@
       "title": "第六章　高阶块表示与共轭"
     },
     {
+      "id": "minimality-and-sturmian-coding",
+      "file": "07_minimality_and_sturmian_coding.md",
+      "title": "第七章　极小性、有界回返与 Sturmian 编码"
+    },
+    {
+      "id": "unique-ergodicity-and-uniform-averages",
+      "file": "08_unique_ergodicity_and_uniform_averages.md",
+      "title": "第八章　一致时间平均与唯一遍历"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

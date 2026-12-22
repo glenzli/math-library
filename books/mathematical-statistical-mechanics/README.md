@@ -11,6 +11,8 @@
 3. [二能级系统的涨落](03_two_state_partition_functions_and_fluctuations.md)
 4. [独立自旋的配分函数与广延性](04_independent_spins_and_extensivity.md)
 5. [两个相邻自旋怎样互相影响](05_two_spin_ising_correlation.md)
+6. [一维开链的畴壁与边界影响](06_ising_chain_domain_walls.md)
+7. [切开大盒子，压力会改变多少？](07_lattice_pressure_thermodynamic_limit.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,9 +20,4 @@
 
 与概率、信息论、经典力学和日后热力学数学专题并读。
 
-下一批章节依学科主线安排如下。
-
-1. 独立子系统与配分函数乘法
-2. 典型系综与热力学极限
-3. 一维 Ising 模型
-4. 相变的精确定义及代表性研究
+第六章用开链的独立键变量计算畴壁、相关与端点影响，第七章把删键时的配分函数比较推广到格点方箱。下一步可讨论无限体积 Gibbs 条件、不同系综的关系，以及更高维的相变。

@@ -381,3 +381,141 @@ $$
 两对观测都是有界的。若它们的联合分布相同，这两个混合矩就必须相等。因此，它们虽有相同的单期分布和自协方差，相邻两期的联合分布却不同。
 
 </div>
+
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 由定理 5.3，$Y$ 的谱密度是
+$$
+p_Y(\theta)=\frac{v}{M^2}\left|\sum_{j=0}^{M-1}e^{-ij\theta}\right|^2
+=\frac vM K_M(\theta).
+$$
+若 $\theta$ 不是 $0$（模 $2\pi$），几何和的分母不为零，故密度为零当且仅当 $\theta=2\pi j/M$（模 $2\pi$），其中 $j=1,\ldots,M-1$。在原点和式为 $M$，所以 $p_Y(0)=v$，不是零点。由 $K_M$ 的系数或两窗口共有的噪声数目，
+$$
+\gamma_Y(k)=\frac v{M^2}\max\{M-|k|,0\}.
+$$
+方差为 $\gamma_Y(0)=v/M$，即密度对 $m$ 的积分，不是密度在原点的值。几项接近的平均减小了总方差，但没有把零频的增益减小。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 当 $k=0$ 时，$\gamma(0)=\pi/(2\pi)=1/2$。当 $k\ne0$ 时，
+$$
+\gamma(k)=\frac{1}{2\pi}\int_{-\pi/2}^{\pi/2}e^{ik\theta}\,d\theta
+=\frac{\sin(k\pi/2)}{\pi k}.
+$$
+偶数阶（除零阶）为零；正奇数阶的绝对值为 $1/(\pi k)$。这些正奇数阶之和发散，因为 $1/(2j+1)\ge1/[2(j+1)]$ 对 $j\ge0$ 成立。另一方面，$pm$ 有限、非负、对称；定理 5.1 的正向积分计算保证它的整数矩正半定。可取 $\Theta$ 按 $2pm$ 分布、$U$ 为独立均匀相位，并令 $X_t=\cos(t\Theta+U)$，便由定理后的构造得到这些自协方差。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 各组成量互不相关的那些交叉项为零。振荡部分的协方差为
+$$
+\tau^2\big(\cos(\omega t)\cos(\omega(t+k))+\sin(\omega t)\sin(\omega(t+k))\big)
+=\tau^2\cos(k\omega).
+$$
+加上随机常数和白噪声部分，得到 $\gamma(k)=\tau_0^2+\tau^2\cos(k\omega)+v\mathbf 1_{\{k=0\}}$。从整数矩逐项对照式（5.2），
+$$
+\nu_X=\tau_0^2\delta_0+\frac{\tau^2}{2}(\delta_\omega+\delta_{-\omega})+v m.
+$$
+季节差分的乘子为 $1-e^{-is\theta}$，模平方为 $2-2\cos(s\theta)$。它在零频为零，故随机常数永远被去掉；差分后的谱为
+$$
+\nu_Y=v(2-2\cos(s\theta))m
++\frac{\tau^2}{2}(2-2\cos(s\omega))(\delta_\omega+\delta_{-\omega}).
+$$
+若 $\tau>0$，两处原子同时消失，当且仅当 $s\omega\in2\pi\mathbb Z$。这是频率和差分间隔配合的结果，不是“所有振荡都能被差分去掉”。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 取 $n=K+1$ 和 $0<\eta<1$，令 $p_\pm(\theta)=1\pm\eta\cos(n\theta)$。两者都光滑、偶且处处至少为 $1-\eta>0$。写 $\cos(n\theta)=(e^{in\theta}+e^{-in\theta})/2$，正交积分给出
+$$
+\gamma_\pm(k)=\mathbf 1_{\{k=0\}}\ \pm\ \tfrac{\eta}{2}\mathbf 1_{\{|k|=n\}}.
+$$
+所以 $|k|\le K$ 内两套相同，在 $k=n$ 处不同。由定理 5.1 后的构造，两个谱都能由实值弱平稳序列实现；而它们在 $k=n$ 的矩不同，故谱测度不同。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 令 $B_N(\theta)=N^{-1}\sum_{t=1}^N e^{it\theta}$，满足 $|B_N(\theta)|\le1$，并且 $B_N(0)=1$。当 $\theta\ne0$（模 $2\pi$）时，有限几何和的绝对值至多为 $2/|1-e^{i\theta}|$，因此 $B_N(\theta)\to0$。由控制收敛定理，$B_N\to\mathbf 1_{\{0\}}$ 在 $L^2(\nu)$ 中成立。对任意两个样本长度，把谱表示代入有限线性组合的方差，得
+$$
+\|\overline X_M-\overline X_N\|_2^2=\int_{\mathbb T}|B_M-B_N|^2\,d\nu.
+$$
+所以 $\overline X_N$ 在 $L^2$ 中 Cauchy，收敛到一个均值为零的随机变量。其方差为 $\lim_N\|\overline X_N\|_2^2=\lim_N\int|B_N|^2\,d\nu=\nu(\{0\})$。极限在均方意义下为零，当且仅当零频处没有原子。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 将级数从第 $h$ 项切开，得到
+$$
+X_{t+h}=\phi^h X_t+\sum_{j=0}^{h-1}\phi^j\varepsilon_{t+h-j}.
+$$
+和式中的噪声全在 $t$ 之后。对每个 $s\le t$，其 $X_s$ 是 $s$ 及以前噪声线性组合的均方极限；白噪声的正交性说明上述和式垂直于每个 $X_s$，也垂直于闭空间 $M_t$。而 $\phi^h X_t$ 本身属于单个 $X_t$ 张成的空间。因此它既是使用全部过去的投影，也是只使用 $X_t$ 的投影。各期噪声正交，误差方差为
+$$
+v\sum_{j=0}^{h-1}\phi^{2j}=v\,\frac{1-\phi^{2h}}{1-\phi^2}.
+$$
+当 $\phi=0$ 时，这给出零预测与方差 $v$，同样成立。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 由式（4.1），只有零阶和一阶协方差可能非零，且 $a>0$、$|b|\le a/2$。只用 $X_{t-1}$ 时，正规方程是 $a b_1=b$，给出系数 $b/a$、误差方差 $a-b^2/a$。用两期时，
+$$
+\begin{pmatrix}a&b\\ b&a\end{pmatrix}
+\begin{pmatrix}b_1\\b_2\end{pmatrix}
+=\begin{pmatrix}b\\0\end{pmatrix}.
+$$
+由于 $a^2-b^2>0$，解为 $b_1=ab/(a^2-b^2)$、$b_2=-b^2/(a^2-b^2)$，误差方差为 $a-ab^2/(a^2-b^2)$。因此减少量为
+$$
+\frac{ab^2}{a^2-b^2}-\frac{b^2}{a}
+=\frac{b^4}{a(a^2-b^2)}.
+$$
+它在 $b\ne0$、也就是 $\theta\ne0$ 时严格为正。尽管 $X_t$ 与 $X_{t-2}$ 的协方差为零，$X_{t-2}$ 仍能帮助分离 $X_{t-1}$ 中来自更早一期的部分。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 三角恒等式给出 $\gamma(k)=\tau^2\cos(k\omega)$，故一期的最优系数为 $\cos\omega$，误差方差为 $\tau^2(1-\cos^2\omega)=\tau^2\sin^2\omega>0$。另一方面，正弦和余弦序列都满足二阶递推
+$$
+X_t=2\cos(\omega) X_{t-1}-X_{t-2},
+$$
+所以两期能无误差预测，使用全部过去的误差也为零。$G_p$ 是 $p$ 个二维向量 $\tau(\cos((t-j)\omega),\sin((t-j)\omega))$ 的 Gram 矩阵，$1\le j\le p$。相邻两个向量不共线，因为夹角的正弦绝对值是 $\sin\omega>0$；因此 $G_1$ 秩为 $1$，其余 $G_p$ 秩为 $2$。由式（6.1），创新全为零，定理 6.4 中 $D_t=X_t$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** $\xi$ 的一阶与三阶矩为零、二阶矩为 $1$、四阶矩为 $2$。记 $W_t=\xi_t^2-1$，则 $W_t$ 是均匀随机符号，均值为零、方差为 $1$，且 $\mathbb E[\xi_t W_t]=0$。$X_t=\xi_t+W_{t-1}$ 的两项独立，故均值零、方差 $2$。相隔至少两期的 $X$ 由不相交的 $\xi$ 组生成，彼此独立；相邻的一对只有一项共享下标，其协方差是 $\mathbb E[\xi_{t-1}W_{t-1}]=0$。于是 $X$ 是白噪声，预测空间内的每个变量都和 $X_t$ 正交，线性预测为零且误差方差为 $2$。
+
+令 $Y=X_{t-1}^2-2$，它的均值为零。展开 $X_{t-1}^2=(\xi_{t-1}+W_{t-2})^2$，用独立性和零均值，得
+$$
+\mathbb E[X_tY]=\mathbb E[W_{t-1}\xi_{t-1}^2]=2-1=1.
+$$
+同样展开四次方得 $\mathbb E X_{t-1}^4=2+6\cdot 1\cdot 1+1=9$，故 $\mathbb E Y^2=9-4=5$。预测为 $cY$ 时，均方误差是 $2-2c+5c^2$，在 $c=1/5$ 取最小值 $9/5$，严格小于 $2$。过去的某个平方值能帮助预测，虽说全部过去的任何线性组合都无能为力。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 以 $\omega$ 为频率角。$X$ 的谱密度由定理 5.3 给出，为 $v|1+\theta e^{-i\omega}|^2$。$u$ 的权重绝对可和，其乘子是 $(1+\theta^{-1}e^{-i\omega})^{-1}$。由于 $\theta$ 实且 $|\theta|>1$，分母无零点，且
+$$
+|1+\theta e^{-i\omega}|^2
+=1+\theta^2+2\theta\cos\omega
+=\theta^2|1+\theta^{-1}e^{-i\omega}|^2.
+$$
+因此 $u$ 的密度为 $\theta^2v$，即 $u$ 是方差 $\theta^2v$ 的白噪声。由级数相消（或先做有限和、再取 $L^2$ 极限），$X_t=u_t+\theta^{-1}u_{t-1}$。从定义级数，每个 $u_s$ 都属于 $M_s$。由这个反向公式，任意 $X_s$ 都是当期与前期 $u$ 的线性组合。因此对每个 $t$，截至 $t$ 的 $u$ 与 $X$ 的闭线性张成空间相同。
+
+白噪声 $u_t$ 垂直于截至 $t-1$ 的 $u$ 的闭张成空间，也就是 $M_{t-1}$；同时 $\theta^{-1}u_{t-1}\in M_{t-1}$。故 $e_t=u_t$。由式（6.2）或正交分解，$\psi_0=1,\ \psi_1=\theta^{-1},\ \psi_j=0$（$j\ge2$），且 $D_t=0$。原配方的噪声方差为 $v$，实际一步创新方差却是 $\theta^2v$；这两个量在 $|\theta|>1$ 时不同。
+
+</div>

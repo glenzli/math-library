@@ -39,6 +39,16 @@
       "title": "第五章　双圆盘上的 Hartogs 图形"
     },
     {
+      "id": "holomorphic-hulls-and-domains-of-holomorphy",
+      "file": "06_holomorphic_hulls_and_domains_of_holomorphy.md",
+      "title": "第六章　全纯凸包与定义域的边界"
+    },
+    {
+      "id": "plurisubharmonicity-and-boundary-levi-forms",
+      "file": "07_plurisubharmonicity_and_boundary_levi_forms.md",
+      "title": "第七章　沿复直线量弯曲：多重次调和与 Levi 形式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

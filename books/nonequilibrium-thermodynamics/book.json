@@ -34,6 +34,16 @@
       "title": "第四章　同一张导热网络在长期通电后哪里最热"
     },
     {
+      "id": "jump-process-entropy-production",
+      "file": "05_jump_process_entropy_production.md",
+      "title": "第五章　跳跃模型中的两笔熵账"
+    },
+    {
+      "id": "stationary-currents-and-cycle-affinities",
+      "file": "06_stationary_currents_and_cycle_affinities.md",
+      "title": "第六章　分布已经稳了，环流为什么还在"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

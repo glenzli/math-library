@@ -19,6 +19,11 @@
       "title": "第一章　成对平均和差怎样构成 Haar 系数"
     },
     {
+      "id": "dyadic-averages-and-continuous-haar-basis",
+      "file": "02_dyadic_averages_and_continuous_haar_basis.md",
+      "title": "第二章　从局部平均到区间上的 Haar 基"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

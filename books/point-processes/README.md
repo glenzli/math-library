@@ -11,6 +11,8 @@
 3. [随机点上的函数和为何有可算的波动](03_campbell_integral_variance.md)
 4. [保留每个点的机会不同，留下的还是泊松过程吗](04_spatial_point_process_thinning.md)
 5. [泊松叠加与标记](05_poisson_superposition_marking.md)
+6. [泊松过程的 Laplace 泛函与随机和](06_poisson_laplace_functional_and_integrals.md)
+7. [从过程点看点图：Mecke 公式与 Palm 律](07_mecke_identity_and_palm_laws.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+接下来可看更一般点过程的强度、成对相关和 Palm 观察，比较聚集、排斥与泊松独立性。

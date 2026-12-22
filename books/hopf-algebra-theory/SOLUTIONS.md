@@ -228,3 +228,289 @@ $$
 因此 $F\circ S_H=S_K\circ F$。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 的解答。** 由例题 3.6，群状元就是乘法值的群同态。本原元就是加法值的群同态。乘法值同态取 $\lambda=f(a)$，关系 $a^n=1$ 恰要求 $\lambda^n=1$；对每个满足条件的 $\lambda\in k^\times$，公式 $f(a^j)=\lambda^j$ 定义所求函数，因为把 $j$ 改变 $n$ 的倍数不改函数值。把所有这些 $\lambda$ 各取一次，就是全体群状元，根必须属于底域。
+
+加法值同态取 $b=f(a)$，得到 $f(a^j)=j b$，相容的充要条件是 $n b=0$。在特征零时，这只允许 $b=0$；在特征为素数 $p$ 时，若 $p\nmid n$，$n$ 在 $k$ 中非零，也只允许 $b=0$。若 $p\mid n$，则任意 $b\in k$ 都允许，取值 $f\mapsto f(a)$ 是到 $k$ 的线性同构，故本原空间一维。其余两种情形本原空间是零维。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 的解答。** 由命题 3.2，$g^{-1}$ 群状。保乘法性给出
+$$
+\Delta(g^{-1}x)=(g^{-1}\otimes g^{-1})(x\otimes g+g\otimes x)
+=g^{-1}x\otimes1+1\otimes g^{-1}x.
+$$
+若反过来 $y$ 本原，则 $\Delta(gy)=(g\otimes g)(y\otimes1+1\otimes y)=gy\otimes g+g\otimes gy$。所以两种构造互为逆。由本原元余单位为零与 $\varepsilon(g)=1$，$\varepsilon(x)=\varepsilon(g)\varepsilon(g^{-1}x)=0$。左反极等式在 $x$ 处成为 $S(x)g+S(g)x=0$，代入 $S(g)=g^{-1}$ 后在右侧乘 $g^{-1}$，得到
+$$
+S(x)=-g^{-1}xg^{-1}.
+$$
+这个式子的次序也和 $S(gy)=S(y)S(g)=-yg^{-1}$ 一致。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 的解答。** 令 $(X_1,X_2)$ 和 $(Y_1,Y_2)$ 分别表示余乘的两组变量。$f$ 本原当且仅当
+$$
+f(X_1+Y_1,X_2+Y_2)=f(X_1,X_2)+f(Y_1,Y_2).
+$$
+代入 $X_2=Y_1=0$ 得 $f(x,y)=f(x,0)+f(0,y)$，因此没有混合项。令 $X_2=Y_2=0$、再令 $X_1=Y_1=0$，分别得到两个单变量多项式都满足加法的本原条件。反过来，两个这样的单变量多项式相加，显然满足两变量等式。应用定理 3.7，特征零时基为 $x,y$；特征 $p>0$ 时基为 $\{x^{p^r},y^{p^r}: r\ge0\}$。这些单项式的线性独立性来自多项式环的单项式基。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 的解答。** 使用张量积代数的乘法逐项展开 $\Delta(x)^2,\Delta(x)\Delta(y),\Delta(y)\Delta(x),\Delta(y)^2$。减去两端的 $z\otimes1+1\otimes z$，其中 $z=a x^2+bxy+cyx+d y^2$，余下
+$$
+2a\,x\otimes x+(b+c)(x\otimes y+y\otimes x)+2d\,y\otimes y.
+$$
+四个纯张量线性无关，所以 $z$ 本原恰在 $2a=0$、$b+c=0$、$2d=0$ 时成立。若特征不等于二，这要求 $a=d=0,c=-b$，本原空间由 $xy-yx$ 张成。若特征等于二，$a,d$ 任意，$c=-b$ 仍是唯一约束；因此一组基为 $x^2,xy-yx,y^2$，在特征二中 $xy-yx=xy+yx$。这些向量的独立性来自自由结合代数的字基。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 的解答。** 若 $x=\sum_t a_t t$，对 $t\notin\{g,h\}$，左侧不含 $t\otimes g$ 项，因为 $\Delta$ 在群基上只有对角项；右侧此项系数为 $a_t$，故 $a_t=0$。若 $g=h$，这只留下 $x=a_g g$，在 $g\otimes g$ 处得到 $a_g=2a_g$，所以 $x=0$。
+
+若 $g\ne h$，写 $x=a_g g+a_h h$。左侧为 $a_g g\otimes g+a_h h\otimes h$，右侧除这两项外还有 $(a_g+a_h)h\otimes g$。故所求条件恰是 $a_h=-a_g$，也就得到全部解 $x=a_g(g-h)$。该计算在任意特征下成立。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 的解答。** 在 $\Delta(a)\Delta(b)\Delta(c)$ 中，每个位置独立选择落到哪一边，且两边的乘积都保留原有先后。去掉左空和右空两项，得到
+$$
+\widetilde\Delta(abc)
+=a\otimes bc+b\otimes ac+c\otimes ab+ab\otimes c+ac\otimes b+bc\otimes a.
+$$
+对一次积，左递推给 $S(a)=-a$ 等，对任意两个本原元 $v,w$，同一递推给
+$$
+S(vw)=-vw-S(v)w-S(w)v=wv .
+$$
+于是
+$$
+\begin{aligned}
+S(abc)&=-abc-\bigl(S(a)bc+S(b)ac+S(c)ab+S(ab)c+S(ac)b+S(bc)a\bigr)\\
+&=-abc-\bigl(-abc-bac-cab+bac+cab+cba\bigr)=-cba .
+\end{aligned}
+$$
+这里每项只调用较低次数的反极，结果不靠预先知道反乘法式。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 的解答。** 代入 $t\otimes t$ 与 $1$ 定义两个保幺代数同态。两次余乘在 $t$ 上都给 $t\otimes t\otimes t$，取左或右余单位都给 $t$，所以作为代数同态这些等式在整个多项式代数上成立。双代数里 $t$ 群状；若有反极，必须满足 $S(t)t=1$。但 $t$ 不是 $k[t]$ 的乘法单位，因为 $t$ 乘任一多项式的常数项为零。因此没有反极。按通常次数，$\Delta(t)$ 的两侧次数是 $(1,1)$，总数为二，不是一；且 $\varepsilon(t)$ 并非零，故这里不适用定理 4.3。
+
+在 Laurent 多项式环中 $t$ 可逆，$t\otimes t$ 也可逆；所以代入延拓到 $t^{-1}$，得到 $\Delta(t^j)=t^j\otimes t^j$、$\varepsilon(t^j)=1$，对所有 $j\in\mathbb Z$ 有效。用这些基项即可检验余结合与余单位。令 $S(t^j)=t^{-j}$ 并线性延拓，对每个基项，左右反极式都变成 $t^{-j}t^j=t^jt^{-j}=1$。所以反极把 $f(t)$ 送到 $f(t^{-1})$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 的解答。** 记 $\bar t$ 为剩余类。要将余乘传过商，必须让生成关系 $t^d=0$ 在目标张量积代数里仍然为零，也就是
+$$
+(\bar t\otimes1+1\otimes\bar t)^d
+=\sum_{i=1}^{d-1}\binom d i\,\bar t^{\,i}\otimes\bar t^{\,d-i}=0.
+$$
+首尾两项已经因 $\bar t^d=0$ 消失；其他张量项都是张量积基里面的不同元素，尚未因商关系消失。因此恰要所有中间二项式系数在 $k$ 中为零。特征零时 $d\ne0$，故不可能。特征 $p>0$ 时按定理 3.7 的同一二项式论证，写 $d=p^r m$、$p\nmid m$；若 $m>1$，混合项 $X^{(m-1)p^r}Y^{p^r}$ 的系数 $m$ 非零；若 $m=1$，只出现首尾。所以恰当且仅当 $d=p^r$。
+
+此时取商余乘同态已定义；余单位因 $\varepsilon(t)=0$ 直接传过商，原来的余结合与余单位等式经商映射下传。原反极 $f(t)\mapsto f(-t)$ 也保持理想 $(t^d)$，因此落到商里并继续满足两条反极式。故可行情形下 $S(\bar t^{\,j})=(-1)^j\bar t^{\,j}$，对基中 $0\le j<d$ 有效。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 的解答。** 将单独的 $a$ 插在 $ab$ 的前面或中间，都得到 $aab$；插在末尾得到 $aba$。所以 $(ab)^\vee a^\vee=2(aab)^\vee+(aba)^\vee$。洗牌两个有标签的 $ab$ 时，选择给第一份的两个位置，有 $\binom42=6$ 种。在第 $1,2$ 位或第 $3,4$ 位给第一份，得到 $abab$，共两种；其余四种得到 $aabb$。因此
+$$
+(ab)^\vee(ab)^\vee=2(abab)^\vee+4(aabb)^\vee.
+$$
+按四个切口，
+$$
+\Delta^\vee((aab)^\vee)=
+\varnothing^\vee\otimes(aab)^\vee+
+a^\vee\otimes(ab)^\vee+
+(aa)^\vee\otimes b^\vee+
+(aab)^\vee\otimes\varnothing^\vee .
+$$
+由命题 4.4 的反极和定理 4.5 的对偶公式，$S^\vee((aab)^\vee)=-(baa)^\vee$。若特征为二，两个乘积分别变成 $(aba)^\vee$ 和零；这正是洗牌通过底域计数后允许的抵消。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 的解答。** 在原多项式 Hopf 代数里，
+$$
+\Delta(t^n)=\sum_{r+s=n}\binom n r\,t^r\otimes t^s,\qquad
+t^r t^s=t^{r+s},\qquad S(t^n)=(-1)^n t^n.
+$$
+因此对偶乘积 $e_i e_j$ 只在 $t^{i+j}$ 上可能非零，其取值为 $\binom{i+j}{i}$；对偶余乘 $\Delta^\vee e_n$ 在 $t^r\otimes t^s$ 上恰在 $r+s=n$ 时取 $1$；对偶反极直接取原反极后的值。故
+$$
+e_i e_j=\binom{i+j}{i}e_{i+j},\qquad
+\Delta^\vee e_n=\sum_{r+s=n}e_r\otimes e_s,\qquad
+S^\vee e_n=(-1)^n e_n,
+$$
+单位为 $e_0$，余单位为在 $1$ 处取值。
+
+对每个 $n\ge0$，由乘法归纳得到 $e_1^n=n!\,e_n$。在特征零时所有 $n!$ 可逆，所以把一个多项式变量送到 $e_1$ 给出代数同构；$e_1$ 本原、余单位为零、反极为负，同构也保持 Hopf 结构。在特征 $p>0$ 时，$e_1$ 非零而 $e_1^p=p!\,e_p=0$。普通多项式域系数环没有非零幂零元，因为多项式乘积的最高次系数是两个非零最高次系数的乘积。因此此时连代数也不同构。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 对 $v_1$，两条余模公理由 $g$ 群状直接满足。对 $v_2$，比较 $v_1$ 的系数，余结合律要求 $\Delta u=g\otimes u+u\otimes h$，余单位式要求 $\varepsilon(u)=0$；比较 $v_2$ 的系数则得到已知的 $h$ 群状条件。这些同样足够，因两公理只需在 $v_1,v_2$ 上检查。
+
+在 $k[G]$ 中，$g,h$ 是群元素基中的两个不同元素。写 $u=\sum_{z\in G}a_z z$。若 $z\ne g,h$，$z\otimes z$ 在 $\Delta u$ 中的系数是 $a_z$，在右侧的系数为零，故 $a_z=0$。再比较 $g\otimes h$ 的系数，得 $a_g+a_h=0$。因而 $u=a_g(g-h)$；直接取余乘及余单位可见每个这样的 $u$ 都符合条件。取 $w_1=v_1,\ w_2=v_2-a_gv_1$，则
+$$
+\rho(w_2)=v_1\otimes a_g(g-h)+v_2\otimes h-a_gv_1\otimes g
+=w_2\otimes h .
+$$
+所以在新基上，两向量分别只有一个群标签。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 先核对余结合：对 $c_{ij}$，
+$$
+(\Delta\otimes\operatorname{id})\Delta(c_{ij})
+=\sum_{\ell,a}c_{ia}\otimes c_{a\ell}\otimes c_{\ell j}.
+$$
+另一侧为 $\sum_{\ell,a}c_{i\ell}\otimes c_{\ell a}\otimes c_{aj}$，交换求和字母后相同。对任一张量槽用 $\varepsilon(c_{ij})=\delta_{ij}$，求和只剩原来的 $c_{ij}$。因此这是余代数。
+
+令 $\varphi_{ij}$ 为 $c_{ij}$ 的对偶基。计算
+$$
+(\varphi_{ij}*\varphi_{k\ell})(c_{ab})
+=\sum_m\varphi_{ij}(c_{am})\varphi_{k\ell}(c_{mb})
+=\delta_{jk}\delta_{ia}\delta_{\ell b}.
+$$
+故 $\varphi_{ij}*\varphi_{k\ell}=\delta_{jk}\varphi_{i\ell}$，单位为 $\sum_i\varphi_{ii}$，即对偶代数是矩阵单位给出的 $M_d(k)$。命题 5.3 的公式满足已核对的两条系数等式，给出了 $V$ 上的余作用。由定理 5.4，
+$$
+\varphi_{ij}\cdot v_a=\sum_b v_b\varphi_{ij}(c_{ba})=\delta_{ja}v_i,
+$$
+正是矩阵单位对列向量的标准左作用。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 按群乘法从右至左复合，$gh=(123)$，$hg=(132)$，二者不同；不论用哪种复合约定，它们仍不同。由命题 5.5，源向量 $v\otimes w$ 的标签为 $gh$，目标向量 $w\otimes v$ 的标签为 $hg$。记翻转为 $F$，则
+$$
+(F\otimes\operatorname{id})\rho(v\otimes w)
+=(w\otimes v)\otimes gh,\qquad
+\rho(F(v\otimes w))=(w\otimes v)\otimes hg.
+$$
+因 $w\otimes v$ 非零，且 $gh,hg$ 是群代数中不同的基元素，这两个输出不相等。故翻转不保余作用；失败来自标签相乘的非交换性，而不是向量空间的翻转本身有问题。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 在 $k^G$ 中，
+$$
+\Delta(\delta_a)=\sum_{bc=a}\delta_b\otimes\delta_c,\qquad
+\varepsilon(\delta_a)=\delta_{a,e}.
+$$
+因此 $(\rho\otimes\operatorname{id})\rho(v)$ 在最后两槽的 $\delta_g\otimes\delta_h$ 系数为 $T_g(T_h(v))$，而 $(\operatorname{id}\otimes\Delta)\rho(v)$ 的相同系数为 $T_{gh}(v)$。比较得到 $T_gT_h=T_{gh}$；余单位则给 $T_e=\operatorname{id}_V$。由前式，$T_{g^{-1}}$ 是 $T_g$ 的两侧逆，所以这正是一个左群表示。
+
+反过来，给定满足这些式子的表示，令 $\rho(v)=\sum_{g\in G}T_g(v)\otimes\delta_g$；群有限保证和式有限。上述系数计算可读成反方向：表示的两个条件分别保证余结合与余单位成立。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 展开 $\rho(v)=\sum_{n\ge0}D_n(v)\otimes x^n$，其中 $D_n:V\to V$ 为取 $x^n$ 系数得到的线性映射。因 $V$ 有有限基，每个基向量的余作用都只用有限多个 $x^n$，取各上界的最大值便得到对整个 $V$ 的统一上界。故当 $n$ 足够大时 $D_n=0$。余单位给 $D_0=\operatorname{id}$，由
+$$
+\Delta x^n=\sum_{i+j=n}\binom ni x^i\otimes x^j
+$$
+比较余结合式两边的 $x^i\otimes x^j$ 系数，得 $D_iD_j=\binom{i+j}{i}D_{i+j}$。令 $D=D_1$，则 $D D_j=(j+1)D_{j+1}$，递推给 $D^n=n!D_n$。因为 $D_n$ 最终为零，所以 $D$ 幂零。特征零允许解出 $D_n=D^n/n!$。
+
+反过来，任取幂零 $D$，用这一公式定义 $D_n$，高次项全零，故得到有限和；$D_0=\operatorname{id}$ 且
+$$
+D_iD_j=\frac{D^{i+j}}{i!j!}=\binom{i+j}{i}\frac{D^{i+j}}{(i+j)!}.
+$$
+比较同一组系数便得到两条余模公理。两个构造彼此逆；保持余作用的映射必与 $x$ 的系数 $D$ 交换，而与 $D$ 交换也会与所有 $D^n/n!$ 交换，故正好是相应的结构映射。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 对任意群元素 $a,b$，
+$$
+(\Delta S(f))(a,b)=f((ab)^{-1})=f(b^{-1}a^{-1}).
+$$
+而 $((S\otimes S)\operatorname{flip}\Delta(f))(a,b)$ 先交换变量次序再在各分量取逆，给出 $\Delta(f)(b^{-1},a^{-1})=f(b^{-1}a^{-1})$。两者在每个 $(a,b)$ 相等，故余乘相等。
+
+若去掉翻转，则相应值为 $f(a^{-1}b^{-1})$。取 $a=(12),b=(23)$，则 $a,b$ 不交换，所以 $b^{-1}a^{-1}\ne a^{-1}b^{-1}$。令 $f$ 为点函数 $\delta_{b^{-1}a^{-1}}$，正确的左侧取 $1$，去掉翻转后的值取 $0$，不能相等。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 按给定作用，先作用 $h$ 再作用 $k$ 得 $T_kT_h(w)\otimes ghk=T_{hk}(w)\otimes g(hk)$，作用单位时不变，故是右模。余作用的标签是当前的 $g$；由于 $g$ 群状，迭代后得到 $(w\otimes g)\otimes g\otimes g$，取余单位也给回原向量。
+
+相容式左边是 $(T_h(w)\otimes gh)\otimes gh$，右边同样是 $(T_h(w)\otimes gh)\otimes gh$，因为 $h$ 的余乘为 $h\otimes h$。这些基情形线性延拓即得一般结论。比较标签分量，余不变部分为 $W\otimes ke$。于是
+$$
+\Phi((w\otimes e)\otimes g)=T_g(w)\otimes g,\qquad
+\Psi(w\otimes g)=(T_{g^{-1}}(w)\otimes e)\otimes g.
+$$
+第一式来自右作用定义。第二式中 $P(w\otimes g)$ 是把 $S(g)=g^{-1}$ 作用回去，因此得到 $T_{g^{-1}}(w)\otimes e$。由于 $T_gT_{g^{-1}}$ 和 $T_{g^{-1}}T_g$ 均为恒等，两式直接互逆。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** $H$ 的正则右作用和余乘相容，是例题 6.3 中取 $V=k$ 的情形。由于 $x$ 本原，$S(x)=-x$，由反乘法性有 $S(x^j)=(-1)^jx^j$。因此
+$$
+P(x^n)=\sum_{j=0}^n\binom nj x^j S(x^{n-j})
+=x^n\sum_{j=0}^n\binom nj(-1)^{n-j}.
+$$
+当 $n>0$ 时最后的标量和是 $(1-1)^n=0$；当 $n=0$ 时只有一项，值为 $1$。于是
+$$
+\Psi(x^n)=\sum_{j=0}^n\binom nj P(x^j)\otimes x^{n-j}
+=1\otimes x^n.
+$$
+这些都是整数系数的二项式恒等式，没有除法，因此正特征中同样成立。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 由例题 6.3，两边的余不变元分别为 $U\otimes k1$ 和 $V\otimes k1$。凡保持余作用的映射都把余不变元送到余不变元。因此 Hopf 模映射 $F$ 在 $u\otimes1$ 上有唯一写法 $F(u\otimes1)=f(u)\otimes1$，其中 $f$ 为线性映射。由保持右作用，
+$$
+F(u\otimes h)=F((u\otimes1)\cdot h)
+=(f(u)\otimes1)\cdot h=f(u)\otimes h.
+$$
+反向任取线性 $f$，因它只作用在第一槽，$f\otimes\operatorname{id}_H$ 逐式与例题 6.3 的右作用与余作用相容。
+
+对一般 $M,N$，用定理 6.5 的同构把它们分别换成 $M^{\operatorname{co}H}\otimes H$ 和 $N^{\operatorname{co}H}\otimes H$。所得 Hopf 模映射恰由线性映射 $f:M^{\operatorname{co}H}\to N^{\operatorname{co}H}$ 决定，显式为 $\Phi_N(f\otimes\operatorname{id}_H)\Psi_M$。这个 $f$ 正是原映射在余不变子空间上的限制。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 每个 $t^{n+1}$ 都群状，因此两次余作用的比较给出同一个三重张量
+$$
+t^n\otimes t^{n+1}\otimes t^{n+1},
+$$
+而取余单位给 $t^n$。对基向量 $t^n$ 及作用元 $t^m$，相容式左边为 $t^{n+m}\otimes t^{n+m+1}$，右边为
+$$
+(t^n\cdot t^m)\otimes t^{n+1}t^m=t^{n+m}\otimes t^{n+m+1},
+$$
+故相容。若 $z=\sum_n a_n t^n$ 余不变，则 $\sum_n a_n t^n\otimes t^{n+1}=z\otimes1$。在左侧最后一个槽取常数项得到零，在右侧得到 $z$，所以 $z=0$。因此 $M^{\operatorname{co}B}=0$，而 $M=B$ 非零，不可能被 $M^{\operatorname{co}B}\otimes B$ 重建。
+
+这里确实无法取反极：$t$ 是群状元，反极等式将要求 $S(t)t=1$，但 $t$ 在 $k[t]$ 中不可逆。失败与定理 6.5 不矛盾，它说明两种结构相容本身不能代替反极公理。
+
+</div>

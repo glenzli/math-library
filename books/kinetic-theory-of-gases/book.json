@@ -19,6 +19,16 @@
       "title": "第一章　各向同性分子速度与压强"
     },
     {
+      "id": "maxwell-law-and-entropy",
+      "file": "02_maxwell_law_and_entropy.md",
+      "title": "第二章　什么条件选出了 Maxwell 速度分布"
+    },
+    {
+      "id": "elastic-collisions-and-boltzmann-h-theorem",
+      "file": "03_elastic_collisions_and_boltzmann_h_theorem.md",
+      "title": "第三章　弹性碰撞守住了什么，又耗散了什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -397,3 +397,165 @@ $$
 剩余路程为 $\sqrt2 R(\pi/2-\varphi_n)=2\sqrt2 R\arctan(e^{-2\pi n})$。这个长度是到极限点的路程，并不意味着极点处还能定义同一个方位角。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 把 $a,b$ 记为主尺度。因 $\det A=1$，有 $ab=1$。又有
+$$
+A^\mathsf TA=\begin{pmatrix}1&s\\s&1+s^2\end{pmatrix},
+\qquad a^2+b^2=2+s^2.
+$$
+所以 $(a+b)^2=4+s^2$、$(a-b)^2=s^2$，取非负根得
+$$
+a=\frac{\sqrt{4+s^2}+|s|}{2},\qquad
+b=\frac{\sqrt{4+s^2}-|s|}{2}.
+$$
+局部面积倍率为 $1$，而定理 6.3 给最大角变形
+$$
+2\arcsin\frac{|s|}{\sqrt{4+s^2}}.
+$$
+若 $s\ne0$，$A^\mathsf TA$ 将每个坐标方向送到不与它共线的向量，故这两个方向都不是其特征方向。也可直接看到，原两个轴方向在投影后变成 $(1,0)$、$(s,1)$，已不正交，不可能同为一对主方向。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 投影经度的单位速度为 $(R\cos\phi_0,0)$，纬度的单位速度为 $(0,R\cos\phi/\cos\phi_0)$；用实地的单位长度 $R\cos\phi$、$R$ 归一化，得到
+$$
+k_E=q=\frac{\cos\phi_0}{\cos\phi},\qquad
+k_N=1/q.
+$$
+主尺度是这两个正数按大小排列，面积倍率恒为 $1$。所以
+$$
+\Omega=2\arcsin\frac{|q-1/q|}{q+1/q}
+=2\arcsin\frac{|q^2-1|}{q^2+1}.
+$$
+在 $(-\pi/2,\pi/2)$ 上，$q=1$ 恰当且仅当 $\phi=\pm\phi_0$（$\phi_0=0$ 时两者是同一条纬线）。其他纬度仍有正交的经纬网，只是它们的长度倍率不相等；斜方向的角度可以改变。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 球面上沿径向转过 $dc$ 的实地长度为 $R\,dc$，而图上半径的微分为 $R\cos c\,dc$，故径向尺度为 $\cos c$。沿横向，实地和图上共享角度 $d\theta$；二者的半径因子都为 $R\sin c$，故横向尺度为 $1$。这两个方向及其像均垂直，因此面积倍率为 $\cos c$，最大角变形为
+$$
+2\arcsin\frac{1-\cos c}{1+\cos c}.
+$$
+从中心向边界走时，径向尺度和面积倍率都从 $1$ 降到 $0$ 的极限，横向长度比仍为 $1$，所以椭圆在径向逐渐压扁；最大角变形从零增大到 $\pi$ 的极限。边界处的微分已退化，不应把这个极限误称为一个可逆微分在边界上的角变形。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 源球面的极坐标线元为 $R^2(dc^2+\sin^2c\,d\theta^2)$，图面极坐标线元为 $d\rho^2+\rho^2d\theta^2$。两方向在前后都垂直，故尺度分别为
+$$
+k_r=|\rho'(c)|/R,\qquad k_\theta=\rho(c)/(R\sin c).
+$$
+对 $\rho=2R\tan(c/2)$，利用 $\sin c=2\sin(c/2)\cos(c/2)$，两尺度均为 $\sec^2(c/2)$。所以这张图保角，面积倍率为 $\sec^4(c/2)$。对 $\rho=2R\sin(c/2)$，两尺度分别为 $\cos(c/2)$ 与 $\sec(c/2)$，乘积为一，所以正积，但角变形为
+$$
+2\arcsin\frac{1-\cos^2(c/2)}{1+\cos^2(c/2)} .
+$$
+这些计算是在 $0<c<\pi$ 上进行的，避开了极坐标在中心的退化以及对跖点的方位不唯一。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 对任意 $v$，
+$$
+b_2b_1\|v\|\le b_2\|A_1v\|\le\|A_2A_1v\|
+\le a_2\|A_1v\|\le a_2a_1\|v\|.
+$$
+在单位圆上取最小、最大读数，得复合的最小尺度至少是 $b_2b_1$、最大尺度至多是 $a_2a_1$，故轴比不超过所写乘积。由行列式乘法，面积倍率 $|\det(A_2A_1)|=|\det A_2|\,|\det A_1|$。
+
+取 $s>1$，令 $A_1=\operatorname{diag}(s,s^{-1})$、$A_2=\operatorname{diag}(s^{-1},s)$。两个轴比均为 $s^2$，上界为 $s^4$，但复合恒等，实际轴比为 $1$。因此只凭各一步的最大变形不能判断总变形，不同的主方向可能正好抵消。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 写 $u=\rho(\phi_0)-y$，则 $u+ix=\rho e^{i\theta}$，所以 $\rho=\sqrt{u^2+x^2}>0$。取其落在 $(-n\pi,n\pi)$ 的唯一辐角 $\theta$，再令 $\lambda=\lambda_0+\theta/n$。若不固定辐角分支，读出的 $\theta$ 可以加上任意 $2\pi$ 的整数倍，不能由这个读数判定经度位于原图幅内何处。
+
+对 Lambert 图，式 (7.3) 给
+$$
+t=t_1\left(\frac{R\cos\phi_1}{n\rho}\right)^{1/n},\qquad
+\phi=2\arctan t-\pi/2 .
+$$
+对 Albers 图，平方并移项得
+$$
+\phi=\arcsin\!\left(\frac{C-(n\rho/R)^2}{2n}\right).
+$$
+在所取图幅中纬度严格介于两极之间，这些反函数取通常的单值分支；由于题设该点本在图像内，算出的纬度必在原图幅的值域中。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 记 $s_*=\sin\phi_*$、$t_*=t(\phi_*)$。Lambert 的参数介于两标准纬线的正弦之间，所以随它们合一趋于 $s_*$；Albers 的参数本就是二者的平均，同样趋于 $s_*$。由于 $s_*>0$，可直接在半径公式取极限：
+$$
+\rho_L(\phi)=\frac{R\cos\phi_*}{s_*}\left(\frac{t_*}{t(\phi)}\right)^{s_*},
+\qquad
+\rho_A(\phi)=\frac R{s_*}\sqrt{1+s_*^2-2s_*\sin\phi}.
+$$
+Lambert 的共同尺度在 $\phi_*$ 为 $1$，且其对数导数是 $(\sin\phi-s_*)/\cos\phi$，所以在 $\phi_*$ 为零。Albers 的公式给
+$$
+k_E^2-1=\frac{(\sin\phi-s_*)^2}{1-\sin^2\phi}.
+$$
+因此在 $\phi_*$ 处 $k_E=1$，由等积也有 $k_N=1$；上式右边有二阶零点，故 $k_E$ 的导数在该处亦为零。这说明两条过尺度一的交点合成一条标准纬线时，尺度函数在该处与水平线相切。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 区域投影后是圆心角为 $n\Delta\lambda$、外半径 $\rho(u)$、内半径 $\rho(v)$ 的环形扇区。Albers 图的面积由 (7.4) 为
+$$
+\frac{n\Delta\lambda}{2}\bigl(\rho(u)^2-\rho(v)^2\bigr)
+=R^2\Delta\lambda(\sin v-\sin u).
+$$
+球面的面积元为 $R^2\cos\phi\,d\lambda\,d\phi$，直接积分也给这一值。若 $u,v$ 都在 Lambert 的两条标准纬线之间，则每处的共同尺度 $k(\phi)<1$，面积倍率 $k(\phi)^2<1$，且区域有正面积。把这个倍率对球面区域积分，所得图面面积严格小于原面积。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 在两条标准纬线之间有 $k_E<1<k_N$，记 $K=k_E^2$，则长、短轴之比是 $1/K$。第六章给
+$$
+\sin(\Omega/2)=\frac{1-K}{1+K},
+$$
+它随 $K$ 严格减少，故最大角变形出现在 $K$ 最小处。令 $s=\sin\phi$，则
+$$
+K=\frac{C-2ns}{1-s^2},\qquad
+\frac{dK}{ds}=\frac{2(Cs-n(1+s^2))}{(1-s^2)^2}.
+$$
+$C>2n>0$，所以 $ns^2-Cs+n=0$ 有两个正实根，乘积为一；唯一在 $(0,1)$ 的根为
+$$
+s_*=\frac{C-\sqrt{C^2-4n^2}}{2n}.
+$$
+由于两个端点的 $K$ 都是 $1$ 而内部严格小于 $1$，最小值在内部达到；上式的唯一临界点必是该点。在该点用 $Cs_*=n(1+s_*^2)$ 化简，有 $K_{\min}=n/s_*$，也就是 $(C+\sqrt{C^2-4n^2})/2$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 对 Lambert，设 $\gamma=\cos\phi_1\,t_1^n$，因 $0<n<\sin\phi_2$，有 $n\to0$、$\gamma\to1$。半径为 $(R\gamma/n)t(\phi)^{-n}$，且 $\rho(0)=R\gamma/n$。因此
+$$
+x=R\gamma\,t(\phi)^{-n}\frac{\sin(n\lambda)}n,\qquad
+y=R\gamma\left(\frac{1-t(\phi)^{-n}}n+
+t(\phi)^{-n}\frac{1-\cos(n\lambda)}n\right).
+$$
+在固定紧图幅上 $\lambda$ 和 $\log t(\phi)$ 有界，故 $\sin(n\lambda)/n\to\lambda$、$(1-t^{-n})/n\to\log t$、$(1-\cos(n\lambda))/n\to0$、$t^{-n}\to1$ 都是一致收敛。所得为 $(R\lambda,R\log t)$。
+
+对 Albers，$n\to0$ 且 $C\to1$。写 $s=\sin\phi$，则
+$$
+\begin{aligned}
+x&=R\sqrt{C-2ns}\,\frac{\sin(n\lambda)}n,\\
+y&=\frac{2Rs}{\sqrt C+\sqrt{C-2ns}}
++R\sqrt{C-2ns}\,\frac{1-\cos(n\lambda)}n .
+\end{aligned}
+$$
+纵坐标第一项是将 $\rho(0)-\rho(\phi)$ 的平方根之差有理化所得。两根号一致趋于 $1$，第二项一致趋于零，而横坐标一致趋于 $R\lambda$。所以极限为 $(R\lambda,R\sin\phi)$。两个无穷大的半径直接相减容易遮蔽极限；先写成上述差商，圆柱图的两种纬向读数就显现出来。
+
+</div>

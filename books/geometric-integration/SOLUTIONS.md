@@ -204,3 +204,153 @@ $$
 因 $r_{s_m}>0$，可取共同上界 $1$。这些轨道始终有界，却在所选时刻与真解相差近半圈。这不违背练习 2.4 的估计，因为这里的终点时刻 $T_m=2\pi k_m/\omega$ 趋于无穷，并未固定。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 两子流是 $\phi_A^h(x,y)=(x+h,y)$、$\phi_B^h(x,y)=(x,y+hx)$。真系统中 $x(t)=x+t$，积分 $y'(t)=x+t$ 得 $\phi_F^h(x,y)=(x+h,y+hx+h^2/2)$。先 $A$ 后 $B$ 时，竖向增量使用 $x+h$，所以增量为 $hx+h^2$；先 $B$ 后 $A$ 时，竖向增量为 $hx$，两种方法的最终横坐标均为 $x+h$。Strang 步在竖移时用中间的横坐标 $x+h/2$，故恰好是精确坐标。
+
+由于 $DA=0$、$DB\,A=(0,1)$，有 $[A,B]=(0,1)$。两种 Lie–Trotter 的竖向误差依序是 $h^2/2$、$-h^2/2$，正合（3.2）。非零交换子只判定了 Lie–Trotter 的二次误差，并没有要求 Strang 的三次误差也非零。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 两子流分别是 $x\mapsto x+h$、$x\mapsto e^h x$。用积分因子解完整方程 $x'=1+x$，得真流 $e^h x+(e^h-1)$。式（3.1）给出
+$$
+L_h(x)=e^h x+h e^h,\qquad S_h(x)=e^h x+\tfrac h2(e^h+1).
+$$
+两种方法每一步的误差都与初值无关，分别为
+$$
+d_h^{\mathrm L}=h e^h-(e^h-1)=\tfrac12 h^2+O(h^3),\qquad
+d_h^{\mathrm S}=\tfrac h2(e^h+1)-(e^h-1)=\tfrac1{12}h^3+O(h^4).
+$$
+用其中一个数值步重复 $n$ 次，带符号的误差满足 $e_{j+1}=e^h e_j+d_h$、$e_0=0$。因此误差为
+$$
+e_n=d_h(1+e^h+\cdots+e^{(n-1)h})
+=d_h\,\frac{e^T-1}{e^h-1}.
+$$
+因为 $e^h-1=h+O(h^2)$，两种误差分别是 $(e^T-1)h/2+O(h^2)$、$(e^T-1)h^2/12+O(h^3)$。固定 $T>0$ 时，这两个首项系数都不为零，所以确实分别只到一阶与二阶。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 对固定 $z$ 记 $u(t)=\phi_A^t(z)$、$Y(t)=D\phi_A^t(z)$。变分方程给出 $Y'=DA(u)Y$，故 $Y(t)B(z)$ 满足 $b'=DA(u)b$，且初值为 $B(z)$。另一个候选 $B(u(t))$ 的导数为 $DB(u)A(u)=DA(u)B(u)$，初值相同。所以两个候选相等，所有 $t$ 都适用。
+
+固定 $t$，对 $s\mapsto \phi_A^t(\phi_B^s(z))$ 用链式法则及上面的恒等式，可知它沿 $B$ 流动，且 $s=0$ 时从 $\phi_A^t(z)$ 出发。唯一性给出 $\phi_A^t(\phi_B^s(z))=\phi_B^s(\phi_A^t(z))$。最后对 $w(t)=\phi_A^t(\phi_B^t(z))$ 求导，在外层时间参数上产生 $A(w(t))$，在内层初值上产生 $D\phi_A^t(\phi_B^t(z))B(\phi_B^t(z))=B(w(t))$。这条曲线对所有实数 $t$ 有定义，并从 $z$ 出发解 $\dot w=(A+B)(w)$，所以 $A+B$ 完备，且其流就是该复合。用两个流交换及 $\phi_A^{h/2}\circ\phi_A^{h/2}=\phi_A^h$，可知 $L_h$、$S_h$ 都恰好是真流。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 写 $q\wedge p=q_1p_2-q_2p_1$。由于 $\nabla V(q)=2W'(\|q\|^2)q$，动量子步由 $p$ 减去一个与 $q$ 平行的向量，$q\wedge p$ 的变化为零。位置子步给 $q$ 加上 $(t/m_0)p$，其与 $p$ 的楔积也为零。故每个子步都保持 $\ell$，复合照样保持。
+
+对于所给振子，$p_{1/2}=(-1/2,0)$，$q_1=(1/2,0)$，$p_1=(-3/4,0)$。能量从 $1/2$ 变成 $\tfrac12((1/2)^2+(3/4)^2)=13/32$。保持角动量并不要求保持原能量。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 固定参数的漂移有雅可比
+$\left(\begin{smallmatrix}1&t\\0&1\end{smallmatrix}\right)$，行列式为 $1$。二维中对任意矩阵 $D$ 都有 $D^{\mathsf T}JD=(\det D)J$，所以每个这种漂移都是辛映射，有限复合仍然是辛映射。也可直接把事先给定的全部漂移参数相加，得到同一族中的另一个固定参数漂移。
+
+若一步是 $(q,p)\mapsto(q+\tau(q)p,p)$，其导数为
+$$
+\begin{pmatrix}1+p\tau'(q)&\tau(q)\\0&1\end{pmatrix}.
+$$
+在 $(1,1/2)$，$\tau'=2$，行列式为 $2$，因而在那里不辛。命题 3.7 的变分方程是对固定流时间求初值导数，这里求导时还会对 $\tau(q)$ 多求一次，附加项正是 $p\tau'(q)$。对每个固定时间的流都有辛性，不能把流时间替换成初值函数而仍援用此结论。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 数值步为
+$$
+q_1=q+hp-\tfrac12h^2 q^2,\qquad
+p_1=p-\tfrac h2(q^2+q_1^2).
+$$
+展开 $q_1^2=q^2+2hqp+h^2(p^2-q^3)+O(h^3)$ 得
+$p_1=p-hq^2-h^2qp+\frac{h^3}{2}(q^3-p^2)+O(h^4)$。真流中，在初值点有 $q''=-q^2$、$q'''=-2qp$，以及 $p''=-2qp$、$p'''=2q^3-2p^2$。于是两个真流分量是
+$$
+q+hp-\tfrac12h^2q^2-\tfrac13 h^3qp+O(h^4),\qquad
+p-hq^2-h^2qp+\tfrac13 h^3(q^3-p^2)+O(h^4).
+$$
+数值减真解，三阶系数差为 $(qp/3,(q^3-p^2)/6)$。式（4.3）给出 $H_2=qp^2/6-q^4/24$，其 Hamilton 向量场为 $(\partial_p H_2,-\partial_q H_2)=(qp/3,(q^3-p^2)/6)$，符号和大小一致。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 交换 $\mathsf a=\mathcal D_{X_V}$、$\mathsf b=\mathcal D_{X_T}$ 后，（4.5）的差变为
+$-\tfrac1{24}[\mathsf b,[\mathsf b,\mathsf a]]+\tfrac1{12}[\mathsf a,[\mathsf a,\mathsf b]]$。用（4.2）和定理 4.2 已算出的两个括号，得到
+$$
+H_2^{\mathrm{pos}}
+=\tfrac1{12}g^{\mathsf T}M^{-1}g-\tfrac1{24}v^{\mathsf T}D^2V\,v.
+$$
+新步仍为前后同一子流的对称复合，四阶系数同样由三阶系数及 $P_{-h}P_h=I$ 确定，所以确实匹配到四阶。对振子，
+$$
+H_2^{\mathrm{pos}}=\omega^4q^2/12-\omega^2p^2/24,\qquad
+H_2=\omega^2p^2/12-\omega^4q^2/24.
+$$
+二者之差为 $(\omega^4q^2-\omega^2p^2)/8$，$\omega>0$ 时不是常数。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 这里 $V'(q)=\omega^2\sin q$、$V''(q)=\omega^2\cos q$，所以
+$$
+H_2(q,p)=\omega^2p^2\cos q/12-\omega^4\sin^2q/24.
+$$
+$H,H_2$ 对 $q$ 都是 $2\pi$ 周期的。数值步在 $q$ 平移整数倍 $2\pi$ 时只是把输出的 $q$ 同样平移，修正精确流也如此，因为向量场的系数周期。固定一个动量界 $P$，只需把初值平移到 $[0,2\pi]\times[-P,P]$ 应用定理 4.2 与推论 4.4 证明中的单步估计。故对于任意 $q$、$|p|\le P$，修正能量的一步变化都至多为同一个常数乘 $h^5$；$|H_2|$ 在这条无限长的带内也一致有界。
+
+令 $E_0=H(q_0,p_0)$，取 $P=\sqrt{2(E_0+2)}$。若能量不超过 $E_0+1$，由 $V\ge0$ 得 $|p|\le\sqrt{2(E_0+1)}$。从（3.4）知 $|p_1-p|\le h\omega^2$，所以充分小的 $h$ 下从这个较小界出发的一步还满足 $|p_1|\le P$。反设第 $j$ 步首次超过 $E_0+1$，且 $jh\le c h^{-2}$。则到这一步的所有动量都不超过 $P$。逐步相加单步变化并去掉初末端的 $h^2H_2$，得到
+$$
+H(q_j,p_j)-E_0\le 2h^2\sup_{|p|\le P}|H_2|+C_P jh^5
+\le (2\sup_{|p|\le P}|H_2|+cC_P)h^2<1
+$$
+（充分小的 $h$），矛盾。因此所有动量在所需时间范围内有界，同样的累加估计给出绝对能量误差上界。无需求解提升到实轴后的 $q$ 是否有界。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 对 $K_{a,b}$，正则系统是 $\dot q=ap,\ \dot p=-bq$。设 $\xi=h\sqrt{ab}>0$，矩阵指数在时间 $h$ 给出
+$$
+\begin{pmatrix}
+\cos\xi&\sqrt{a/b}\sin\xi\\
+-\sqrt{b/a}\sin\xi&\cos\xi
+\end{pmatrix}.
+$$
+速度 Verlet 的矩阵在坐标 $(q,p)$ 下是
+$\left(\begin{smallmatrix}1-s^2/2 & h\\-h\omega^2 r_h^2&1-s^2/2\end{smallmatrix}\right)$，其中 $s=\omega h$、$r_h$ 如第 4.4 节。上侧非对角元为正，故 $\sin\xi>0$；取两侧非对角元的绝对值之比，得 $b/a=\omega^2 r_h^2$。再比较两个对角元，$\cos\xi=1-s^2/2=\cos\theta_h$，且 $0<\theta_h<\pi$。结合正弦的正号和 $\xi>0$，只有 $\xi=\theta_h+2\pi k$，其中 $k$ 为任意非负整数。这些角的正弦为 $\sin\theta_h=s r_h$，所以两非对角元也确实匹配。
+
+写 $\gamma=\omega r_h>0$，全部解为
+$$
+a=\frac{\theta_h+2\pi k}{h\gamma},\qquad
+b=a\gamma^2,\qquad k=0,1,2,\ldots .
+$$
+要求转角在 $(0,\pi)$ 时只有 $k=0$，就是式（4.7）。同一张一步映射只能识别转过的余角，不能看出是否多走了整圈。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 由（3.2）与（4.2），辛 Euler 相对真流的二阶差是 $\frac12[X_V,X_T]=\frac12 X_{\{T,V\}}$。另一方面，在 $H+hH_1$ 的时间 $h$ 流里，改动的向量场贡献 $h^2X_{H_1}$ 到二阶项；二次时间项里再使用这个改动，只可能影响三阶及更高。匹配二阶便要求
+$$
+X_{H_1}=\tfrac12 X_{\{T,V\}},\qquad
+H_1=\tfrac12\{T,V\}=-\tfrac12v^{\mathsf T}g.
+$$
+若另有修正函数在每个紧集上也匹配二阶，它的 Hamilton 向量场须与上式相同。因 $J$ 可逆，差的梯度为零；相空间 $\mathbb R^{2m}$ 连通，故只差常数。
+
+固定 $h$ 后，$H+h H_1$ 沿自己的流守恒；与 $L_h$ 的一步点差为 $O(h^3)$。和推论 4.4 一样，在数值点所在紧集的稍大紧邻域用中值估计，得到每一步的修正能量变化至多为 $C_K h^3$。逐步相加，并减去初末端的 $hH_1$，得到
+$$
+|H(z_n)-H(z_0)|\le 2h\sup_K|H_1|+C_K n h^3.
+$$
+若 $nh\le c h^{-1}$，第二项至多为 $c C_K h$，这就得到结论。
+
+</div>

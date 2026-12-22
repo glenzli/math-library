@@ -39,6 +39,16 @@
       "title": "第五章　余切提升与典范一形式"
     },
     {
+      "id": "darboux-and-moser",
+      "file": "06_darboux_and_moser.md",
+      "title": "第六章　Darboux 坐标与 Moser 方法"
+    },
+    {
+      "id": "moment-maps-and-circle-reduction",
+      "file": "07_moment_maps_and_circle_reduction.md",
+      "title": "第七章　圆作用的动量与辛约化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

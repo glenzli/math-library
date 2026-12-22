@@ -39,6 +39,16 @@
       "title": "第五章　让罗盘恒角航线变直，要怎样拉开纬线"
     },
     {
+      "id": "tissot-indicatrix-and-distortion",
+      "file": "06_tissot_indicatrix_and_distortion.md",
+      "title": "第六章　Tissot 变形椭圆：怎样同时读出尺度、面积和角度"
+    },
+    {
+      "id": "conformal-and-equal-area-conic-projections",
+      "file": "07_conformal_and_equal_area_conic_projections.md",
+      "title": "第七章　两条标准纬线：保角圆锥与正积圆锥"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

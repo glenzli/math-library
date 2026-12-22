@@ -24,6 +24,26 @@
       "title": "第二章　不放进共同空间也能比较两种形状"
     },
     {
+      "id": "gh-completeness-and-precompactness",
+      "file": "03_gh_completeness_and_precompactness.md",
+      "title": "第三章　紧度量空间何时有收敛子列"
+    },
+    {
+      "id": "length-spaces-and-geodesic-limits",
+      "file": "04_length_spaces_and_geodesic_limits.md",
+      "title": "第四章　从中点构造最短路"
+    },
+    {
+      "id": "cat0-triangle-comparison",
+      "file": "05_cat0_triangle_comparison.md",
+      "title": "第五章　用欧氏三角形判断距离弯向哪里"
+    },
+    {
+      "id": "cat0-convexity-and-limits",
+      "file": "06_cat0_convexity_and_limits.md",
+      "title": "第六章　最近点、固定点与 CAT(0) 极限"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -95,3 +95,154 @@ $$
 所以乘 $n$ 放得太大：对任何固定的非负读数，放大后的间距落在该读数以内的概率都趋于零。
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 题设给出 $n\bar F(t_n)\sim c n^{1-\beta}$。若 $\beta<1$，该量趋于无穷，命题 2.1 给出 $\Pr(M_n\le t_n)\to0$；若 $\beta=1$，该量趋于 $c$，不越界概率趋于 $e^{-c}$；若 $\beta>1$，该量趋于零，不越界概率趋于 $1$。取补集，所求越界概率的三个极限依次为 $1,1-e^{-c},0$。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 对任意固定 $x>0$，充分大的 $t$ 满足 $tx\ge1$，故
+$$
+\frac{\bar F(tx)}{\bar F(t)}
+=x^{-2}\frac{1+\log t+\log x}{1+\log t}\longrightarrow x^{-2}.
+$$
+对 $n$ 充分大，$c_n\ge1$，且 $\log c_n=(\log n+\log\log n-\log2)/2$。于是
+$$
+n\bar F(c_n)=\frac{2(1+\log c_n)}{\log n}\longrightarrow1.
+$$
+结合尾比，$n\bar F(c_nx)\to x^{-2}$，由命题 2.1 得 $\Pr(M_n/c_n\le x)\to e^{-x^{-2}}$（$x>0$）；$x\le0$ 时概率为零。因此这是形状指数为 $2$ 的 Fréchet 极限。
+
+若换成 $\sqrt n$，对任意固定 $x>0$，$n\bar F(\sqrt n x)=x^{-2}(1+\tfrac12\log n+\log x)$ 趋于无穷。命题 2.1 给出 $\Pr(M_n/\sqrt n\le x)\to0$；该归一化的最大值发散到正无穷，不会留下同样的极限。尾部的幂指数虽然没改，对数因子却改变了有效尺度。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** 对 $n\ge2$，解方程 $\exp(-1/(1-U_n))=1/n$，得 $U_n=1-1/\log n$。记 $d=1-t>0$，则 $w(t)=d^2$；对固定 $x$，当 $d$ 充分小时 $1-(t+d^2x)=d(1-dx)>0$。于是
+$$
+\frac{\bar F(t+w(t)x)}{\bar F(t)}
+=\exp\!\left(-\frac{1}{d(1-dx)}+\frac1d\right)
+=\exp\!\left(-\frac{x}{1-dx}\right)\longrightarrow e^{-x}.
+$$
+由定理 2.6，
+$$
+(\log n)^2\bigl(M_n-1+1/\log n\bigr)\Longrightarrow G_0 .
+$$
+这里右端点为 $1$，但中心离端点的距离是 $1/\log n$，比波动尺度 $(\log n)^{-2}$ 大；在归一化坐标中，右端点移向正无穷。因此有限端点与 Gumbel 极限并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 记 $d_n=(\log\log n+\log(4\pi))/2$，则 $b_n=s_n-d_n/s_n$、$b_n\sim s_n$，且
+$$
+b_n^2=2\log n-2d_n+d_n^2/s_n^2=2\log n-2d_n+o(1).
+$$
+所以
+$$
+n\bar\Phi(b_n)\sim n\frac{\phi(b_n)}{b_n}
+=\frac{e^{d_n+o(1)}}{\sqrt{2\pi}\,b_n}
+=\frac{s_n}{b_n}(1+o(1))\longrightarrow1,
+$$
+其中 $e^{d_n}=\sqrt{4\pi\log n}=\sqrt{2\pi}s_n$。对固定 $x$，用同一正态尾估计，
+$$
+\frac{\bar\Phi(b_n+x/s_n)}{\bar\Phi(b_n)}
+=\frac{b_n}{b_n+x/s_n}
+  \exp\!\left(-\frac{b_n x}{s_n}-\frac{x^2}{2s_n^2}\right)(1+o(1))
+\longrightarrow e^{-x}.
+$$
+由命题 2.1，$s_n(M_n-b_n)$ 收敛到标准 Gumbel 分布。
+
+若改用中心 $s_n$，则 $n\bar\Phi(s_n)\sim(\sqrt{2\pi}s_n)^{-1}\to0$，而 $\bar\Phi(s_n+x/s_n)/\bar\Phi(s_n)\to e^{-x}$。所以对每个固定 $x$，$n\bar\Phi(s_n+x/s_n)\to0$，归一化最大值的分布函数在每个有限 $x$ 处趋于 $1$。该量趋向负无穷，而不是一个非退化的 Gumbel 随机变量。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 若 $\xi\ne0$，取 $A_m=m^\xi$、$B_m=(m^\xi-1)/\xi$。则
+$$
+1+\xi(A_mx+B_m)=m^\xi(1+\xi x).
+$$
+因此在定义区间内，$\tau_\xi(A_mx+B_m)=m^{-1}\tau_\xi(x)$。等式两侧的括号符号相同，故区间外补为 $0$ 或 $1$ 后也保持所求恒等式。若 $\xi=0$，取 $A_m=1,B_m=\log m$，则 $e^{-(x+\log m)}=e^{-x}/m$。于是两种情况都得到 $G_\xi(A_mx+B_m)^m=G_\xi(x)$。若 $Y_1,\ldots,Y_m$ 独立且都服从 $G_\xi$，这正是 $(\max_iY_i-B_m)/A_m$ 的分布函数；也就是说，最大值只改变了位置与尺度，没有改变形状。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 记 $N_n$ 为越界次数。由命题 3.1，$\Pr(N_n=0)\to e^{-2}$，$\Pr(N_n=1)\to2e^{-2}$。所以
+$$
+\Pr(N_n\ge2)\longrightarrow 1-3e^{-2}.
+$$
+条件概率 $\Pr(N_n=1\mid N_n\ge1)=\Pr(N_n=1)/(1-\Pr(N_n=0))$ 的分母趋于正数，故极限为 $2e^{-2}/(1-e^{-2})=2/(e^2-1)$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 在这两个水平上，尾强度分别为 $1$ 和 $1/2$。所以不交两段的强度分别为 $1-1/2=1/2$ 和 $1/2$。由定理 3.3，各恰有一个样本的联合概率极限为 $((1/2)e^{-1/2})^2=e^{-1}/4$。
+
+对同一个样本，记 $I=\mathbf1_{\{Z_{n,i}>0\}}$、$J=\mathbf1_{\{Z_{n,i}>\log2\}}$，则 $IJ=J$，所以 $\operatorname{Cov}(I,J)=p_n(\log2)(1-p_n(0))$。不同样本的交叉协方差为零，于是
+$$
+\operatorname{Cov}(N_n(0),N_n(\log2))
+=n p_n(\log2)\bigl(1-p_n(0)\bigr)\longrightarrow1/2.
+$$
+更直接地，若不交两段的极限计数分别为相互独立的 $C_1,C_2$，则两个嵌套计数联合趋于 $(C_1+C_2,C_2)$。这个极限的协方差为 $\operatorname{Var}(C_2)=1/2$，所以确实不独立。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 对 $0<u<1$，
+$$
+\Pr(U_i\le u)=\Pr(X_i\ge u^{-1/\alpha})=(u^{-1/\alpha})^{-\alpha}=u,
+$$
+因为 Pareto 分布在该阈值没有原子。逐个样本作变换保持独立性。$X$ 越大，$U=X^{-\alpha}$ 就越小，所以 $M_{n,k}^{-\alpha}=U_{(k)}$，其中 $U_{(k)}$ 是第 $k$ 小的 $U$ 值。对固定 $t>0$ 和充分大 $n$，$n U_{(k)}>t$ 等价于落在 $[0,t/n]$ 的样本至多为 $k-1$ 个。根据命题 3.1，该次数趋于参数 $t$ 的 Poisson 分布，所以生存函数趋于 $e^{-t}\sum_{j=0}^{k-1}t^j/j!$，即形状 $k$、速率 $1$ 的 Gamma 分布的生存函数。
+
+直接算有限样本的期望，不需要从弱收敛推矩收敛：
+$$
+\mathbb E U_{(k)}
+=\int_0^1\Pr(U_{(k)}>u)\,du
+=\sum_{j=0}^{k-1}\binom nj \int_0^1u^j(1-u)^{n-j}\,du
+=\frac{k}{n+1}.
+$$
+最后一步用分部积分 $j$ 次可得 $\int_0^1u^j(1-u)^{n-j}du=j!(n-j)!/(n+1)!$，从而每项等于 $1/(n+1)$。故 $\mathbb E[n M_{n,k}^{-\alpha}]=nk/(n+1)$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 对 $r-c<u<r$，从均匀分布直接得到 $\bar F(u)=((r-u)/c)^\alpha$。当 $0\le y<\alpha$，
+$$
+\Pr\left(\frac{X-u}{(r-u)/\alpha}>y\ \middle|\ X>u\right)
+=\frac{\bigl((r-u)(1-y/\alpha)/c\bigr)^\alpha}
+{\bigl((r-u)/c\bigr)^\alpha}
+=(1-y/\alpha)^\alpha .
+$$
+当 $y\ge\alpha$，相应的门槛 $u+(r-u)y/\alpha$ 至少是 $r$，故生存概率为零；当 $y<0$ 时为 $1$。这恰是形状 $\xi=-1/\alpha$ 的标准 GPD，且结论对每个所述阈值都精确成立。它的上端点是 $-1/\xi=\alpha$，对应未缩放超额不超过 $r-u$。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 对 $p>0$，$Y^p=\int_0^Y p y^{p-1}dy$；由 Tonelli，
+$$
+\mathbb E Y^p=p\int_0^\infty y^{p-1}Q_\xi(y)\,dy .
+$$
+在零附近，因为 $Q_\xi\le1$，积分有限。若 $\xi<0$，生存函数有有限上端点，所有正阶矩有限；若 $\xi=0$，指数尾也给出所有正阶矩有限。若 $\xi>0$，生存函数在无穷处与 $\xi^{-1/\xi}y^{-1/\xi}$ 渐近相等，积分在无穷处有限当且仅当 $p-1-1/\xi<-1$，即 $p<1/\xi$；等号时按对数发散。
+
+特别地，均值在 $\xi<1$ 时有限。$\xi=0$ 时直接积分得 $1$；$\xi\ne0$ 时用
+$$
+\int (1+\xi y)^{-1/\xi}\,dy=\frac{(1+\xi y)^{1-1/\xi}}{\xi-1}
+$$
+并按 $\xi<0$ 取上端点、按 $0<\xi<1$ 取无穷作为积分上限，得到 $\mathbb E Y=1/(1-\xi)$。当 $\xi\ge1$，均值发散。
+
+阈上分布的弱收敛只控制有界连续检验函数，$y^p$ 无界，单靠它不能排除越来越少但越来越大的超额。要推出矩收敛，还需要对这些 $p$ 次幂的一致可积性或其它足够的尾部控制。
+
+</div>

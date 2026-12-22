@@ -29,6 +29,16 @@
       "title": "第三章　近端一步究竟减少了多少凸目标"
     },
     {
+      "id": "minty-surjectivity",
+      "file": "04_minty_surjectivity.md",
+      "title": "第四章　极大单调与 Minty 满射定理"
+    },
+    {
+      "id": "forward-backward-splitting",
+      "file": "05_forward_backward_splitting.md",
+      "title": "第五章　前向一步，后向一步"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

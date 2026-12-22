@@ -288,3 +288,116 @@ $$
 按式 (2.1) 的三维情形和例题 2.9，在这个临界值上 $W(E)=\mu|E_0|^2\ge 0$，但任意球形应变 $qI$ 的能量密度都为零。没有外力功，也没有指定位移限制，所以两个位移都达到全局最小值零。另一方面，$e(u_1)$ 处处非零，$e(u_2)$ 因 $b\ne0$ 而不恒为零。由命题 3.6，它们都不是无穷小刚体位移。特别是，与零位移相比，极小位移的差不一定是刚体位移；命题 3.7 的严格正定条件不能在这里改成半正定。
 
 </div>
+
+## 第四章
+
+[返回第四章正文](04_korn_identity_with_zero_displacement.md)
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 两个位移都逐边为零，例 4.4 的截断论证将它们放进 $H_0^1$。对 $u+v$ 应用第一个 Korn 等式，减去分别关于 $u$ 和 $v$ 的等式，得到
+$$
+2\int_\Omega e(u):e(v)\,dx
+=\int_\Omega \nabla u:\nabla v\,dx+\int_\Omega(\operatorname{div}u)(\operatorname{div}v)\,dx.
+$$
+梯度的非零行可能在 $u$ 的第一行或 $v$ 的第二行，但没有同一行的非零乘积，所以第一项为零。由于 $\operatorname{div}u=A'(x_1)B(x_2)$、$\operatorname{div}v=B(x_1)A'(x_2)$，第二项等于 $(\int_0^1 A'B)^2$。直接积分得
+$$
+\int_0^1 A'B\,dt=\int_0^1(t^2-3t^3+2t^4)\,dt=-1/60.
+$$
+因此 $\int e(u):e(v)=1/7200$。直接求应变时，两者的对角元素没有同位置乘积，两个非对角元素的乘积加起来为 $A(x_1)B'(x_1)A(x_2)B'(x_2)/2$。分部积分给出 $\int_0^1 AB'=1/60$，结果仍是 $1/7200$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 令
+$$
+\psi(x)=
+\begin{cases}
+\exp\bigl(-1/(1-|x-x_0|^2/\rho^2)\bigr),& |x-x_0|<\rho,\\
+0,& |x-x_0|\ge\rho .
+\end{cases}
+$$
+指数在球面内侧趋于零，比任意正幂都快；求任意有限阶导数只会额外乘上有限次的逆幂和有界多项式，因此零延拓光滑。取 $v=(\partial_2\psi,-\partial_1\psi,0,\ldots,0)$，非零且有紧支集。两阶混合导数相消，故 $\operatorname{div}v=0$。梯度若恒为零，零延拓后的 $v$ 在整个空间是常向量，与它非零且有紧支集矛盾。因此 $\|\nabla v\|_2>0$，定理 4.2 给出比值恰为 $\sqrt2$。任何较小系数都在该测试场上失败。$d=1$ 则应变就是一阶导数，比值对任一非零紧支集光滑场等于 $1$，故最优常数为 $1$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 对 $v=\nabla\psi$，$\nabla v=\nabla^2\psi$ 对称，而 $\operatorname{div}v=\Delta\psi$。把它们代入 (4.1) 第二个等式，右侧为零，就得到所求等式。对一般的 $v\in H_0^1$，同一等式表明 $\|\operatorname{div}v\|_2=\|\nabla v\|_2$ 当且仅当 $\nabla v-\nabla v^{\mathsf T}$ 在 $L^2$ 中为零，即 $\nabla v$ 几乎处处对称。这只是对其一阶弱导数的判定，未要求在原区域上构造势。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 用仿射换元把例 4.4 的截断位移从单位方片拉到矩形，对固定 $a,b>0$，两坐标导数只各乘一个有限的确定比例，所以该位移属于 $H_0^1$。利用 $\int_0^1 A^2=1/30$、$\int_0^1(A')^2=1/3$ 计算
+$$
+\|v\|_2^2=\frac{ab}{900},\qquad
+\|\partial_1v\|_2^2=\frac{b}{90a},\qquad
+\|\partial_2v\|_2^2=\frac{a}{90b}.
+$$
+于是
+$$
+\frac{\|v\|_2}{\|\nabla v\|_2}
+=\frac{ab}{\sqrt{10(a^2+b^2)}}.
+$$
+当 $a\le b$ 时，该比值介于 $a/\sqrt{20}$ 与 $a/\sqrt{10}$ 之间，在 $a/b\to0$ 时与 $a/\sqrt{10}$ 的比值趋于 $1$。因此用带宽 $L=a$ 得到的 $a/2$ 并非最佳常数，但对这族区域不能把它统一改成比 $a$ 更低阶的量。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 取 $v(x)=(-x_2,x_1,0)$。在球面上 $n=x$，故 $v\cdot n=-x_1x_2+x_1x_2=0$。其梯度是非零的常反对称矩阵，所以 $e(v)=0$，而 $\|\nabla v\|_2^2=2|\Omega|>0$。对这种边界约束，不能沿用定理 4.2 的无刚体位移估计。完全没有边界条件时，再取任意非零常向量作位移，其梯度为零而 $L^2$ 范数非零，说明没有 Poincaré 型控制。
+
+</div>
+
+## 第五章
+
+[返回第五章正文](05_weak_dirichlet_solutions_and_coercivity.md)
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 令 $u(x)=(1-|x|^2)\mathbf e_1$。径向截断和例 5.3 相同，在二维圆盘中边界窄壳的面积也趋于零，因此 $u\in V$。有 $\Delta u=-4\mathbf e_1$、$\nabla\operatorname{div}u=-2\mathbf e_1$，故 $-\operatorname{div}\sigma[u]=6\mathbf e_1$，正是给定的体力。从紧支集测试扩展到 $V$ 后，得到弱平衡。由于 $\mu>0$、$\lambda+2\mu>0$，由定理 5.2、5.4 解唯一。取 $v=u$ 得
+$$
+a(u,u)=6\int_\Omega (1-|x|^2)\,dx=3|\Omega|=3\pi .
+$$
+其中 $1-|x|^2$ 的层集面积是 $(1-s)|\Omega|$，对高度 $s\in[0,1]$ 积分给出 $|\Omega|/2$。又 $J_0(u)=\frac12 a(u,u)-\ell(u)=-3\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 对紧支集光滑 $v$，因 $S_0$ 对称，$S_0:e(v)=S_0:\nabla v$。各一阶导数在全空间积分为零，因此常矩阵载荷的积分为零。再由估计 $|\int S_0:e(v)|\le\|S_0\|_2\|v\|_V$ 和密度，将等式延至 $V$。对 $S(x)=\operatorname{diag}(x_1,0,0)$，在紧支集测试上有
+$$
+\int_\Omega S:e(v)\,dx=\int_\Omega x_1\partial_1 v_1\,dx=-\int_\Omega v_1\,dx;
+$$
+同样由连续性延至 $V$，故等效体力为 $-\mathbf e_1$。例 5.3 中的体力和位移相差常数比例 $14$，取常向量 $b=-\mathbf e_1/14$，就得到唯一弱解 $u(x)=-(1-|x|^2)\mathbf e_1/14$。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** $e(g)=(B+B^{\mathsf T})/2$ 是常矩阵，故 $\sigma[g]=\mathbb C e(g)$ 是常对称矩阵。对任何 $v\in V$，与上一题同样通过紧支集分部积分和密度得 $a(g,v)=0$。所以 $u=g$ 已经满足零载荷弱平衡；由强制性它是唯一弱解。现在 $g^\sharp+V=g+V$，而以 $g^\sharp$ 表示时，修正为 $w^\sharp=u-g^\sharp=-w_0\in V$。改变的是把总位移拆成了哪两部分，而不是弱平衡问题或总位移。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 同一个可容许类保证 $z=\widetilde u-u\in V$。对任意 $v\in V$，两份弱式减去彼此，得到
+$$
+\int_\Omega \widetilde{\mathbb C}e(z):e(v)\,dx
+=\int_\Omega(\mathbb C-\widetilde{\mathbb C})e(u):e(v)\,dx.
+$$
+测试 $v=z$，有 $m\|e(z)\|_2^2\le\varepsilon\|e(u)\|_2\|e(z)\|_2$。若 $\|e(z)\|_2=0$，所求不等式成立；否则约去一因子，得到 $\|e(z)\|_2\le(\varepsilon/m)\|e(u)\|_2$。再用 (4.1) 得 $\|\nabla z\|_2\le(\sqrt2\,\varepsilon/m)\|e(u)\|_2$。过程只比较两个双线性型，没有对材料系数求导。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 在 $\lambda=-2\mu$ 时，(5.7) 和 (4.1) 给出
+$$
+a(w,w)=\frac{\mu}{2}\|\nabla w-\nabla w^{\mathsf T}\|_2^2\qquad(w\in V).
+$$
+极化后，$a(w,v)$ 就是两者反对称差的 $L^2$ 内积乘 $\mu/2$。取 $w=\nabla\psi$，其梯度 $\nabla^2\psi$ 对称，故 $a(\nabla\psi,v)=0$。零载荷时，任意 $u=c\nabla\psi$（$c\in\mathbb R$）都是弱解，存在而不唯一。若 $f=\nabla\psi$，即使有一个候选弱解 $u$，令 $v=\nabla\psi$ 也会使弱式左端因对称性为零而右端为 $\|\nabla\psi\|_2^2>0$，故无解。若 $\lambda<-2\mu$，则 (5.7) 给出 $a(\nabla\psi,\nabla\psi)=(\lambda+2\mu)\|\nabla^2\psi\|_2^2<0$。因此无载荷的能量 $J_0(c\nabla\psi)$ 随 $|c|\to\infty$ 趋于负无穷。
+
+</div>

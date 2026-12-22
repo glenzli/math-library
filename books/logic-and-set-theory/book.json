@@ -54,6 +54,26 @@
       "title": "第八章　前束范式与量词移位"
     },
     {
+      "id": "henkin-completeness",
+      "file": "09_henkin_completeness.md",
+      "title": "第九章　从一致性构造模型：Henkin 完备性"
+    },
+    {
+      "id": "compactness-and-elementary-substructures",
+      "file": "10_compactness_and_elementary_substructures.md",
+      "title": "第十章　紧致性与可数初等子结构"
+    },
+    {
+      "id": "elementary-diagrams-and-chains",
+      "file": "11_elementary_diagrams_and_chains.md",
+      "title": "第十一章　初等图、部分型与初等链"
+    },
+    {
+      "id": "dense-orders-and-quantifier-elimination",
+      "file": "12_dense_orders_and_quantifier_elimination.md",
+      "title": "第十二章　稠密线序与量词消去"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -19,6 +19,16 @@
       "title": "第一章　退化的三维括号与球面 Casimir"
     },
     {
+      "id": "regular-poisson-and-symplectic-leaves",
+      "file": "02_regular_poisson_and_symplectic_leaves.md",
+      "title": "第二章　正则 Poisson 括号怎样分出辛叶"
+    },
+    {
+      "id": "lie-poisson-and-coadjoint-orbits",
+      "file": "03_lie_poisson_and_coadjoint_orbits.md",
+      "title": "第三章　Lie–Poisson 括号与余伴随轨道"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

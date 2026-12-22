@@ -190,3 +190,325 @@ $$
 括号内是 $CB$ 的第 $(i,j)$ 个条目，因而 $F_BF_C=F_{CB}$。恒等映射对应对角条目为 $1_A$、其余条目为零的数组，因为代入后得到 $(x1_A,y1_A)=(x,y)$。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1　解。** 对任意 $X=\begin{pmatrix}a&b\\0&d\end{pmatrix}$，有 $XE_{12}=aE_{12}$、$E_{12}X=dE_{12}$，故 $J$ 是双边理想。又 $E_{12}^2=0$，所以 $J^2=0$。对简单模 $S$，记 $JS$ 为全部 $js$（$j\in J,s\in S$）的线性张成。因 $J$ 为左理想，$JS$ 是子模。若 $JS=S$，则 $S=JS=J(JS)=J^2S=0$，矛盾，所以 $JS=0$。
+
+取对角线是保幺满同态 $A\to k\times k$，核为 $J$，故 $S$ 的作用因子化到 $k\times k$。设 $e=(1,0)$、$f=(0,1)$。它们是中心幂等元，$e+f=1$、$ef=fe=0$，所以 $S=eS\oplus fS$：两边是子模，每个向量都能分成这两部分，且若一个向量同时在两项中，作用 $e$ 就表明它既等于自身又等于零。简单性要求恰有一个分量非零。在那一分量上作用只是对应坐标的标量乘法，子模就是 $k$-子空间；为保持简单性，该分量必须是一维。因此恰有两个类型：
+$$
+k_a:\ X\cdot z=az,\qquad k_d:\ X\cdot z=dz .
+$$
+它们都简单，但 $E_{11}$ 在第一种上为恒等、在第二种上为零，因此不可能同构。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2　解。** 标准列模 $k^n$ 简单：若 $v$ 的第 $j$ 个坐标 $v_j$ 非零，则 $E_{ij}v=v_je_i$，子模若含 $v$ 就含所有标准基向量。现在给定任意简单 $A$ 模 $S$，取非零 $v\in S$。由 $\sum_j E_{jj}=1$，存在 $j$ 使 $v'=E_{jj}v\ne0$，于是 $E_{jj}v'=v'$。对每个 $i$ 令 $u_i=E_{ij}v'$。若 $\sum_i\lambda_i u_i=0$，左作用 $E_{jh}$ 得 $\lambda_h E_{jj}v'=\lambda_h v'=0$，因此每个 $\lambda_h=0$。故 $u_i$ 线性无关。
+
+再由 $E_{pq}u_i=\delta_{qi}u_p$，它们的线性张成对全体矩阵单位、进而对全体矩阵封闭。这个张成是非零子模，等于 $S$。将标准基 $e_i$ 送到 $u_i$ 得到线性同构，矩阵单位在两边的作用式相同，故这个同构是 $A$-线性的。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3　解。** 题中的 $\varepsilon$ 作用满足 $\varepsilon^2=0$，故与标量作用合起来给出所述 $A$ 模。两条严格链
+$$
+0<ke_1<ke_1+ke_2<M,\qquad
+0<ke_3<ke_3+ke_1<M
+$$
+都是子模链，因为它们的各项都对 $\varepsilon$ 封闭。第一条链依次以 $e_1$、$e_2$、$e_3$ 的类给出一维商，$\varepsilon$ 在第二项商中把 $e_2$ 送到已除去的 $ke_1$ 内，其余两个生成向量本就被送到零。第二条链上生成向量依次是 $e_3,e_1,e_2$ 的类，末项的 $\varepsilon e_2=e_1$ 落在前一层，也成为零。故两条都为合成列，且因子都是三份一维零 $\varepsilon$ 作用的模。
+
+对任一简单 $A$ 模 $Q$，$\varepsilon Q$ 是子模（因为 $\varepsilon$ 与 $A$ 交换）。若非零，则 $\varepsilon Q=Q$，于是 $Q=\varepsilon Q=\varepsilon^2 Q=0$，矛盾。故 $\varepsilon$ 在简单模上必为零，进而在其任意直和上也为零。题中 $\varepsilon e_2=e_1\ne0$，所以 $M$ 不是简单模的直和。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4　解。** 任一非零真子模 $U$ 满足 $\ell_A(U)+\ell_A(M/U)=2$，且两项均为正，因此各为一。长度为一的模本身简单，故 $U$ 简单且是极大真子模。若 $U,V$ 是两个不同的非零真子模，则 $U\cap V=0$：若非零，它会等于 $U$，再由 $V$ 的简单性等于 $V$。又 $U+V$ 严格包含 $U$，故由极大性等于 $M$。所以 $M=U\oplus V$。反过来，若 $M$ 是两个简单模的内部直和，则两个直和分量本来就是不同的非零真子模。
+
+再设两项 $U,V$ 不同构。对非零真子模 $W$，它也是简单的。将 $W$ 分别投影到 $U,V$。这两张 $A$-线性映射不可能都为零，否则 $W=0$；也不可能都非零，否则 Schur 引理使 $W$ 与 $U,V$ 都同构。故恰有一个非零而将 $W$ 同构到相应分量，另一个为零。这说明 $W$ 恰是该分量，非零真子模只有 $U,V$ 两个。这里 $U,V$ 的不同构来自合成因子清单：直和给出的二步链的因子正是这两项。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5　解。** 引理 3.1 给出 $(U+V)/V\cong U/(U\cap V)$，所以这两个商对任意简单类型 $S$ 的重数相同。记 $[X:S]$ 为 $S$ 在 $X$ 的合成因子中的出现次数。由推论 3.8，
+$$
+[U+V:S]=[V:S]+[(U+V)/V:S],\qquad
+[U:S]=[U\cap V:S]+[U/(U\cap V):S].
+$$
+消去最后的商的重数，得 $[U+V:S]+[U\cap V:S]=[U:S]+[V:S]$。对所有出现过的简单类型相加即可得到长度公式；只有有限项需要相加。零子模及 $U=V$ 都由同一公式涵盖。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1　解。** 若 $M=N\oplus L$ 是子模直和，投影 $p(n+\ell)=n$ 与来自 $A$ 的作用相容，因为 $a(n+\ell)=an+a\ell$ 仍按两个分量拆开；并且 $p^2=p$、$\operatorname{im}p=N$。若反过来已知 $p$ 幂等，任意 $m$ 都等于 $p(m)+(m-p(m))$，第二项属于核。若 $x=p(y)$ 同时在核内，则 $0=p(x)=p^2(y)=p(y)=x$。所以 $M=\operatorname{im}p\oplus\ker p$ 是子模直和。
+
+由命题 2.10，$A$ 正则左模上的自同态是 $R_b:a\mapsto ab$，且 $R_b$ 幂等当且仅当 $b^2=b$（可以在 $1$ 上检验）。写 $b=\lambda+\mu\varepsilon$，条件等价于 $\lambda^2=\lambda$、$2\lambda\mu=\mu$。域中 $\lambda=0$ 或 $1$，两种情形都给出 $\mu=0$，任何特征皆然。因此只有零映射与恒等映射满足，二者的像分别是 $0,A$，没有其他子模可以成为这种像。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2　解。** 令 $e=(1,0)$、$f=(0,I_2)$。中心性使 $eM,fM$ 都是 $A$-子模，且 $e+f=1$、$ef=fe=0$，所以 $M=eM\oplus fM$：每个 $m$ 可写成 $em+fm$，公共向量在作用 $e$ 时既被固定又被送到零。$eM$ 只受 $k$ 的标量作用，因此是 $r=\dim_k eM$ 份一维简单模 $S=k$ 的直和。$fM$ 只受 $M_2(k)$ 作用。这个因子由定理 4.6 半单，因此 $fM$ 是简单模的直和；练习 3.2 说明这些简单模都同构于 $T=k^2$。设有 $s$ 份，则 $M\cong S^r\oplus T^s$。由于 $e,f$ 在模块同构下仍作用到对应分量，$r=\dim_k eM$、$s=\dim_k fM/2$ 唯一确定。任意 $r,s\ge0$ 都由该直和实现。
+
+于是 $\dim_k M=r+2s$，$\ell_A(M)=r+s$。两种类型的自同态代数都是 $k$：$S$ 上显然；$T$ 上用定理 4.6 证明中关于列模的右乘描述。由引理 4.5，$\operatorname{End}_A(M)\cong M_r(k)\times M_s(k)$，重数为零时省去对应因子。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3　解。** 若双边理想 $I\le M_n(\Delta)$ 含非零矩阵 $X=(x_{ij})$，取 $x_{ij}\ne0$。对任意 $p,q$，矩阵 $E_{pi} X E_{jq}$ 仅 $(p,q)$ 项可能非零，该项正是 $x_{ij}$，所以它属于 $I$。再左乘仅 $(p,p)$ 项为 $x_{ij}^{-1}$ 的矩阵，得到 $E_{pq}\in I$。特别地，单位矩阵 $\sum_p E_{pp}$ 在 $I$ 中，故 $I$ 是整个矩阵代数。
+
+记第 $i$ 因子代数为 $B_i$，令 $e_i$ 是第 $i$ 坐标为单位、其余为零的中心幂等元。若 $J$ 是直积中的双边理想，则对 $z\in J$，每个 $e_i z$ 都在 $J$ 内，从而 $J$ 是它在各个坐标所含部分的直和：一侧由 $z=\sum_i e_i z$ 得到，另一侧由每项都在 $J$ 内得到。每一部分像在 $B_i$ 中是双边理想，因而只能是零或整个 $B_i$。反过来，选若干完整坐标、其余置零，显然在逐坐标的左右乘法下保持封闭，确为双边理想。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4　解。** 正则模上的 $A$-线性映射 $f:A\to S_i$ 由 $f(1)$ 唯一确定，因为 $f(a)=a f(1)$；反之任意 $s\in S_i$ 都给出 $a\mapsto as$，而在 $1$ 处的值为 $s$。所以取值给出 $k$-线性同构 $\operatorname{Hom}_A(A,S_i)\cong S_i$。
+
+另一边，对正则模的直和分解分别限制该映射到各简单分量。第三章 Schur 引理保证不同类型的分量对 $S_i$ 贡献零，仅有 $m_i$ 份 $S_i$ 各贡献一份 $\operatorname{End}_A(S_i)$。因此 $d_i=m_i\delta_i$，从而
+$$
+m_i=\frac{d_i}{\delta_i},\qquad
+\dim_k A=\sum_i m_i d_i=\sum_i\frac{d_i^2}{\delta_i}.
+$$
+若 $k$ 代数闭，推论 4.7 的证明适用于各自同态除代数，故 $\delta_i=1$。给定的两个类型于是分别出现 $1,3$ 次，由定理 4.6 得 $A\cong k\times M_3(k)$，维数是 $1+9=10$。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5　解。** 取对角线得到 $A/J\cong k\times k$。这是两个 $1$ 阶矩阵代数的积，故半单。现在考察标准列模 $V=k^2$。直线 $ke_1$ 由上三角形状而不变。若存在子模补 $L$，它必须是一条含有 $v=xe_1+ye_2$ 且 $y\ne0$ 的直线。但 $E_{12}v=ye_1$ 是 $L$ 与 $ke_1$ 的共同非零向量，矛盾。由定理 4.3，$V$ 不半单；再由命题 4.4，$A$ 不半单。
+
+链 $0<ke_1<V$ 有两个简单因子，分别由左上、右下坐标作用，一如练习 3.1；它们都被 $J$ 消去。但 $E_{12}$ 在整个 $V$ 上把代表商方向的 $e_2$ 送进了 $ke_1$，所产生的这个非零向量在商里不再可见。各层都被 $J$ 消去，与原模里 $J$ 仍可有非零作用并不冲突。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 理想 $(x)$ 的四次幂为零，因此 $(x)\subseteq J$。商 $A/(x)\cong k$ 是半单代数，故定理 5.5 给出反向包含。因此 $J=(x)$，且
+$$
+J^2=kx^2+kx^3,\qquad J^3=kx^3,\qquad J^4=0.
+$$
+因为 $x^3$ 在 $A$ 中非零，最小的正幂零指数为 $4$。若 $a_0=0$，$a\in J$ 幂零，不能可逆。若 $a_0\ne0$，写 $a=a_0(1+u)$，其中 $u=a_0^{-1}(a_1x+a_2x^2+a_3x^3)$，有 $u^4=0$，故
+$$
+a^{-1}=a_0^{-1}(1-u+u^2-u^3).
+$$
+乘 $a$ 验算为 $1-u^4=1$，不要求底域的特征为零。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 取 $I=0\times kE_{12}$。第二因子中严格上三角矩阵构成取对角线的核，且平方为零，故 $I$ 是平方为零的双边理想，所以 $I\subseteq J(A)$。由坐标投影可得商
+$$
+A/I\cong M_2(k)\times k\times k.
+$$
+这个商是半单代数：$M_2(k)$ 的左正则模按两列拆分为两个自然二维简单模，另外两个因子的正则模是一维简单模，合并即得正则模的简单直和。由定理 5.5，$J(A)\subseteq I$，故 $J(A)=I$，上式也是所求半单商。
+
+元素 $(E_{12},0)$ 非零且平方为零，但第一坐标非零，因而不在 $I$ 中。定理 5.3 说的是**幂零双边理想**包含在根基中，不是每个幂零元素都在根基中。这里第一因子中的该元素生成整个矩阵代数的双边理想：$E_{i1}E_{12}E_{2j}=E_{ij}$，这个理想含有单位，不可能幂零。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 令 $U$ 是严格上三角部分。取对角线给出满射 $A\to k^n$，核为 $U$。矩阵单位乘积只有中间指标首尾相接时才非零；故 $r$ 个严格上三角矩阵单位的非零乘积形如 $E_{ij}$，其中从 $i$ 到 $j$ 经过 $r$ 次严格增加，必有 $j-i\ge r$。于是 $U^n=0$，由定理 5.3 得 $U\subseteq J$，又因 $A/U\cong k^n$ 半单，由定理 5.5 得 $J=U$。
+
+对 $r\ge1$，上述计算给出 $J^r$ 包含在所有满足 $j-i\ge r$ 的矩阵单位的张成空间内。反过来，若 $j-i\ge r$，可以从 $i$ 开始依次走到 $i+1,\ldots,i+r-1$，最后一步到 $j$。每一步都严格增加，沿途的 $r$ 个矩阵单位相乘恰为 $E_{ij}$，其中 $r=1$ 时直接就是 $E_{ij}$。因此所列矩阵单位确为一组基。$r=0$ 时 $J^0=A$，同一基公式恰取全部上三角矩阵单位。对 $r\le n$，可能的第一个指标 $i$ 为 $1,\ldots,n-r$，选定 $i$ 后 $j$ 有 $n-i-r+1$ 种，故
+$$
+\dim_k J^r=\sum_{i=1}^{n-r}(n-i-r+1)
+=\frac{(n-r)(n-r+1)}2.
+$$
+$J^{n-1}$ 仍含 $E_{1n}$，而 $J^n=0$，故指数为 $n$。这也包含 $n=1$：$J=0$，最小正指数为 $1$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 若 $JM=0$，$M$ 就是自己的顶，由命题 5.6 它半单。反之，若 $M$ 是简单模的有限直和，则由命题 5.2，$J$ 在每一项上作用都为零，故 $JM=0$。零模也满足两边的条件。
+
+取 $A=k[x]/(x^2)$、$M=A$、$M'=A/(x)$，令映射为取商。由于 $(x)^2=0$ 且商为半单的域，$J=(x)$。原映射的核 $k x$ 非零，$JM=kx$，$JM'=0$，所以它诱导同构 $M/JM=A/(x)\cong M'/JM'$。但是 $M$ 是二维、$M'$ 是一维，不能同构。顶把非零的根基层消去了。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 令 $B=A/I$、$K=(J(A)+I)/I$。$K$ 是 $J(A)$ 在商映射下的像，因 $J(A)$ 幂零，所以 $K$ 幂零；由定理 5.3 对 $B$ 的结论，有 $K\subseteq J(B)$。
+
+另一方面，$B/K$ 与 $A/(J(A)+I)$ 同构，它又是半单代数 $A/J(A)$ 的一个商代数。这个商的正则模，作为 $A/J(A)$ 模，是半单正则模的商，所以由定理 4.3 它半单。它的作用通过 $B/K$，故子模与简单性的判据不变，作为自己的正则模也半单。现在由定理 5.5 对 $B$ 应用，得到 $J(B)\subseteq K$。合并两边即得公式。
+
+此证明使用了有限维性得到的“根基幂零”和“根基商半单”，而没有假设任意环的根基都如此。例如在 $\mathbb Z$ 中，对于每个非零 $n$，取 $|n|+1$ 的任一个素因子即可找到不含 $n$ 的极大理想。故 $J(\mathbb Z)=0$；但 $\mathbb Z/p^2\mathbb Z$ 只有一个极大理想 $(p)/(p^2)$，因为包含 $(p^2)$ 的真理想只能是 $(p^2)$ 或 $(p)$。因此在不满足有限维代数假设的这个例子中，商的根基非零，不能把本题公式无条件移到任意环上。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 记 $b_0$ 为 $b\in A$ 的常数项。$b$ 在 $S=k$ 上按 $b_0$ 乘，因此
+$$
+f(ba,b_0\lambda)=(\varepsilon ba+b_0\lambda\varepsilon,b_0\lambda)
+=b f(a,\lambda);
+$$
+最后用到 $b\varepsilon=b_0\varepsilon$。加法与底域线性由公式直接得到，所以 $f$ 是 $A$-线性的。再施加一次 $f$，由 $\varepsilon^2=0$ 有
+$$
+f^2(a,\lambda)=(\lambda\varepsilon,\lambda),\qquad
+f^3(a,\lambda)=(\lambda\varepsilon,\lambda).
+$$
+因此稳定核是 $A\oplus0$，稳定像是 $L=\{(\lambda\varepsilon,\lambda):\lambda\in k\}$。两者交为零，且 $(a,\lambda)=(a-\lambda\varepsilon,0)+(\lambda\varepsilon,\lambda)$，和为全模。$f$ 在核上是乘 $\varepsilon$，平方为零且本身非零；在 $L$ 上则是恒等映射。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** $P_m$ 由 $1+(x^m)$ 生成，每个自同态完全由该向量的像 $b$ 决定，且任意 $b\in P_m$ 都可对应到乘法映射，因为 $(x^m)$ 消去 $P_m$。复合对应乘积，故
+$$
+\operatorname{End}_A(P_m)\cong k[x]/(x^m).
+$$
+其中常数项非零的元素可通过有限几何和求逆，常数项为零的元素幂零、不可逆。因此非单位为理想 $(x)$，自同态环局部。若 $P_m$ 拆成两个非零直和项，投影到两项是两个非单位，其和为 $1$，与局部性矛盾，故 $P_m$ 不可分解。
+
+若 $m=N$，它就是自由模 $A$，投射。若 $m<N$，满射 $A\to P_m$ 有非零的核 $(x^m)$，且 $P_m\ne0$。若 $P_m$ 投射，该满射分裂，会使 $A=P_N$ 分解成两个非零模，与已证不可分解性矛盾。因此当且仅当 $m=N$ 时投射。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 给定的 $x$ 作用第三次必为零，故确实给出了 $A=k[x]/(x^3)$ 模。取
+$$
+U=\operatorname{span}_k(u_3,u_2,u_1),\qquad
+V=\operatorname{span}_k(v_2,v_1+u_1).
+$$
+沿这两个列表，$x$ 把每个向量送到下一个，把末项送到零。因此 $U,V$ 是子模，按生成元 $u_3,v_2$ 可分别识别为 $A$ 和 $A/(x^2)$：相应的 $x$ 幂给出了各自的一组基。两个列表合在一起仍是全空间的一组基，因为把原来的 $v_1$ 替换为 $v_1+u_1$ 是可逆的基变换。所以 $M=U\oplus V$。两项都由练习 6.2 的计算知道不可分解。
+
+对 $A/(x^m)$，按 $(x^i)/(x^m)$ 的幂次过滤，每次相邻非零商都是一维且被 $x$ 杀掉，所以 $M$ 的合成因子共五份 $A/(x)$。$A\oplus(A/(x))^2$ 的清单也是五份 $A/(x)$。但 $x$ 在 $U,V$ 上的核各一维，故在 $M$ 上的核为二维；在 $A\oplus (A/(x))^2$ 上的核为三维。模同构会把 $x$ 的核同构到 $x$ 的核，故这两个模不同构。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** $P_i$ 是只保留第 $i$ 列的上三角矩阵组成的左理想，有基 $E_{1i},\ldots,E_{ii}$。按列分解给 $A=P_1\oplus P_2\oplus P_3$，所以各项投射。例题 5.7 中的根基 $J$ 是严格上三角部分。用矩阵单位相乘可得
+$$
+JP_i=\operatorname{span}_k(E_{1i},\ldots,E_{i-1,i}),
+$$
+因为乘积 $E_{ri}E_{ii}=E_{ri}$ 使每个 $r<i$ 的项都出现，而严格上三角左乘不会产生第 $i$ 行。于是顶一维，由第 $i$ 个对角条目作用。三个顶两两不同构，因对应的 $e_i$ 在自己这类上作用为 $1$，在另两类上为零；它们就是全部简单模，因为每个简单模通过 $A/J\cong k^3$，而 $k^3$ 的正则模拆成三条坐标轴，每个简单模都是正则模的商，必是其中一轴的像。定理 6.6 给出三类投射块。
+
+若 $f:P_i\to P_j$ 为 $A$-线性，令 $w=f(e_i)$，则 $w=e_i f(e_i)\in e_i A e_j$，而 $f(ae_i)=aw$ 完全由 $w$ 决定。反过来，当 $w\in e_iAe_j$，公式 $ae_i\mapsto aw$ 良定：若 $(a-a')e_i=0$，则 $(a-a')w=(a-a')e_iw=0$。它给出 $A$-线性映射。所以 $\operatorname{Hom}_A(P_i,P_j)\cong e_i A e_j$ 为向量空间同构。在 $T_3(k)$ 中，后者在 $i\le j$ 时为 $kE_{ij}$，在 $i>j$ 时为零，故维数分别为 $1$ 和 $0$。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 与定理 6.6 的证明一样，用 $P$ 的投射性把给定的顶同构提升为 $f:P\to Q$。命题 5.6 由顶上的满射性推出 $f$ 满射，而 $Q$ 投射给出截面，故 $P=K\oplus Q'$，其中 $K=\ker f$，$Q'\cong Q$ 且 $f$ 在 $Q'$ 上为同构。取顶得到
+$$
+P/JP\cong K/JK\oplus Q'/JQ'.
+$$
+在这两个分量上，$\overline f$ 分别为零和到 $Q/JQ$ 的同构。由于 $\overline f$ 是单射，$K/JK=0$，由命题 5.6，$K=0$，于是 $P\cong Q$。该证明也覆盖一方为零的情形：若另一方的顶为零，它也为零。
+
+回到 $A=T_2(k)$，取 $P=P_1\oplus P_2^2$。它投射，且由例题 6.7 它的顶为 $S_1\oplus S_2^2$。维数等于 $1+2\cdot2=5$。由刚证的结论，任一个具有该顶的有限维投射模都同构于这份 $P$。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 首次修正使用 $a^2=1+2\varepsilon+\varepsilon^2$ 与 $a^3=1+3\varepsilon+3\varepsilon^2+\varepsilon^3$，得到
+$$
+3a^2-2a^3=1-3\varepsilon^2-2\varepsilon^3.
+$$
+写成 $1+\eta$ 后，$\eta$ 是 $\varepsilon^2$ 的倍数，所以 $\eta^2=0$。第二次修正给出 $3(1+2\eta)-2(1+3\eta)=1$。这些式子按 $k$ 的特征解释即可，不需整数可逆。任何模 $I$ 为 $1$ 的提升 $e$ 都形如 $1+w$，其中 $w\in I$ 幂零，故 $e$ 是单位。若再要求 $e^2=e$，左乘 $e^{-1}$ 得 $e=1$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 令 $u=\sum_{i=1}^q f_i e_i$。模 $I$ 计算时，
+$$
+u+I=\sum_i (e_i+I)^2=\sum_i(e_i+I)=1+I.
+$$
+所以 $u-1$ 幂零，$u$ 由有限几何和可逆。对任意 $j$，用两组各自的正交性得到 $ue_j=f_j e_j=f_j u$；乘上 $u^{-1}$ 得 $u e_j u^{-1}=f_j$。同一个 $u$ 适用于每个 $j$，不必分别为每项构造共轭。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** $kv_1$ 是子模，因为上三角矩阵将 $v_1$ 乘成第一对角元素的标量倍。令 $P=AE_{33}$，它有基 $E_{13},E_{23},E_{33}$，是左正则模的投射直和项。按作用给
+$$
+p:P\to M,\qquad aE_{33}\longmapsto aE_{33}v_3+kv_1.
+$$
+三个基元依次映到 $0,\bar v_2,\bar v_3$，所以满射且核为 $kE_{13}$。根基 $J$ 由严格上三角矩阵组成：这一理想幂零而商为对角半单代数，第五章定理 5.5 给出它正是 $J$。因此 $JP$ 含 $E_{13}$（用 $E_{13}E_{33}=E_{13}$），覆盖条件成立。
+
+若有 $A$-线性截面 $s$，$s(\bar v_3)$ 必为 $E_{33}+\lambda E_{13}$。但 $E_{13}\bar v_3=0$，而 $E_{13}(E_{33}+\lambda E_{13})=E_{13}\ne0$，与 $A$-线性矛盾。因此覆盖并不分裂。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** $(\varepsilon)$ 幂零且商为域，故 $J=(\varepsilon)$。左正则模 $A$ 是投射模，$\ker p=(\varepsilon^2)\subseteq JA$，于是 $p$ 是覆盖。任意 $A$-线性 $u:A\to A$ 由 $u(1)=b$ 决定，并有 $u(a)=ab$。$pu=p$ 当且仅当 $b\equiv1\pmod{(\varepsilon^2)}$：必要性由在 $1$ 上求值得到，充分性由模理想乘法。所有这样的 $b$ 恰为 $1+\lambda\varepsilon^2$，$\lambda\in k$。其逆为 $1-\lambda\varepsilon^2$，故这些映射都是自同构。当 $\lambda=0$ 或 $\lambda=1$ 得到两个不同的保目标自同构，说明唯一性不是指唯一的态射。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 若 $p$ 是投射覆盖且 $pu=p$，则对每个 $z\in P$，$z-uz$ 落在 $\ker p\subseteq JP$。所以 $u(P)+JP=P$，用第五章命题 5.6 得 $u$ 满射。由有限维性，$u$ 可逆且其逆为 $A$-线性。
+
+反向若 $p$ 不是覆盖，核不包含于 $JP$。第 7.3 节中覆盖的等价条件给出真子模 $L\subsetneq P$ 使 $L+\ker p=P$，从而 $p|_L:L\to M$ 满射。因 $P$ 投射，可沿此满射提升 $p$，得到 $v:P\to L$ 使 $(p|_L)v=p$。将 $v$ 与包含 $L\hookrightarrow P$ 复合得自同态 $u$，则 $pu=p$，但 $u$ 的像包含于真子模 $L$，不可能可逆。这就证明了逆命题。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 左右分别乘 $e$ 把矩阵截到左上 $s\times s$ 块，其他坐标全为零；此块按普通矩阵乘法复合，所以 $eAe\cong M_s(R)$。因 $1\le s$，有 $E_{i1}e=E_{i1}$，故
+$$
+\sum_{i=1}^r E_{i1}eE_{1i}=\sum_{i=1}^r E_{ii}=1_A.
+$$
+这证明 $e$ 满。若 $A$ 按矩阵作用在列模 $N^{\oplus r}$ 上，$e$ 保留第一至第 $s$ 个分量并把其他分量置零，故所得是 $M_s(R)$ 左模 $N^{\oplus s}$。第八章的等价说明在这个角上仍足以恢复完整的 $M_r(R)$ 模。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 在 $T_2(k)$ 中，$Ae$ 由 $E_{12},E_{22}$ 张成。任意矩阵 $b$ 有 $eb=b_{22}e$，所以 $a e b=b_{22}ae$，得到 $AeA=Ae$，它就是第一列为零的上三角矩阵空间；该空间不含单位。第一个对角元素作用的一维模中，$e=E_{22}$ 作用为零，所以 $eM=0$。自然映射 $\mu_M:Ae\otimes_{eAe}0\to M$ 是零模到非零模的映射，不满射。虽然 $\eta_N$ 在每个角模上仍是同构，恢复原模的 $\mu_M$ 已经失败。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** $R$ 的根基是 $(\varepsilon)$，所以 $R\to R/(\varepsilon)$ 是其左正则模到一维模的投射覆盖。取 $e=E_{11}$ 后，$Ae$ 就是从矩阵第一列得到的左 $A$ 模 $R^2$，且作为右 $R$ 模是自由的。张量 $Ae\otimes_R R\to Ae\otimes_R R/(\varepsilon)$ 在列坐标中化为
+$$
+R^2\longrightarrow (R/(\varepsilon))^2,\qquad
+\binom{x}{y}\longmapsto \binom{x+(\varepsilon)}{y+(\varepsilon)} .
+$$
+左 $A$ 在目标上按矩阵逐项约化后的矩阵作用。核为 $\varepsilon R^2$。理想 $M_2(\varepsilon R)$ 的平方为零，商为半单代数 $M_2(k)$，因此第五章定理 5.5 给出 $J(A)=M_2(\varepsilon R)$。$J(A)R^2\subseteq\varepsilon R^2$，反向包含因为 $\varepsilon I_2$ 就在 $J(A)$ 中，所以核等于 $J(A)R^2$。而 $R^2\cong Ae$ 投射，故确是覆盖。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 用 $a_i=E_{i1}$、$b_i=E_{1i}$ 作式 (8.1) 的见证。对列 $m=(m_1,\ldots,m_r)^{\mathsf T}$，$e b_i m$ 只在第一个分量中有 $m_i$。在这个角上右乘 $c$ 得 $m_i c$，再左乘 $a_i e$ 把它搬到第 $i$ 个分量。因此式 (8.3) 给出
+$$
+\widehat h(m)=(m_1c,\ldots,m_rc)^{\mathsf T}.
+$$
+这确实与矩阵左乘交换，因为每项为 $(a_{ij}m_j)c=a_{ij}(m_jc)$。若 $c$ 不在中心，取 $b\in R$ 使 $bc\ne cb$。角上的左乘映射 $\ell_c$ 满足 $\ell_c(b\cdot1)=cb$，而 $b\ell_c(1)=bc$，所以它甚至不是左 $R$-线性的，不能用来替换右乘。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 因 $J$ 幂零，定理 7.1 能将所给幂等元 $\bar e$ 提升到 $e$。在每个半单矩阵块中，$E_{11}$ 是满的，因为 $E_{j1}E_{11}E_{1j}=E_{jj}$，故 $(A/J)\bar e(A/J)=A/J$。这说明有 $x\in AeA$ 满足 $x+J=1+J$；由于 $1-x\in J$ 幂零，$x$ 可逆。理想 $AeA$ 含单位 $x^{-1}x$，故 $e$ 满。
+
+限制商映射给出满射 $eAe\to\bar e(A/J)\bar e$，核为 $eJe$，和命题 7.2 的角商计算相同。其核幂零，而角商是在每块只保留第一个对角坐标所得的除代数直积 $\prod_\alpha D_\alpha$，因此半单。第五章定理 5.5 给出 $J(eAe)=eJe$，从而得到所需的商同构。由定理 8.1，$A$ 与 $eAe$ 的含幺左模范畴等价；若有 $r_\alpha>1$，则 $\bar e\ne1$，从而 $e\ne1$；角代数不含 $1_A$，否则 $1_A=eae$ 会推出 $e=1_A$。此时角是 $A$ 的真子空间，维数较低，原代数与角代数不可能同构。
+
+</div>

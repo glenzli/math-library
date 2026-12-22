@@ -39,6 +39,26 @@
       "title": "第五章　Fejér 和与一致收敛"
     },
     {
+      "id": "real-line-fourier-transform-and-convolution",
+      "file": "06_real_line_fourier_transform_and_convolution.md",
+      "title": "第六章　实线上的 Fourier 变换与卷积"
+    },
+    {
+      "id": "fourier-inversion-and-plancherel",
+      "file": "07_fourier_inversion_and_plancherel.md",
+      "title": "第七章　Fourier 反演与 Plancherel 定理"
+    },
+    {
+      "id": "maximal-functions-and-lebesgue-points",
+      "file": "08_maximal_functions_and_lebesgue_points.md",
+      "title": "第八章　极大函数、弱型估计与 Lebesgue 点"
+    },
+    {
+      "id": "calderon-zygmund-decomposition-and-hilbert-transform",
+      "file": "09_calderon_zygmund_decomposition_and_hilbert_transform.md",
+      "title": "第九章　Calderón–Zygmund 分解与 Hilbert 变换"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

@@ -39,6 +39,16 @@
       "title": "第五章　极小图像的校准"
     },
     {
+      "id": "conformal-harmonic-and-weierstrass",
+      "file": "06_conformal_harmonic_and_weierstrass.md",
+      "title": "第六章　共形参数与 Weierstrass 表示"
+    },
+    {
+      "id": "gauss-map-and-associate-surfaces",
+      "file": "07_gauss_map_and_associate_surfaces.md",
+      "title": "第七章　Gauss 映射与共轭曲面"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

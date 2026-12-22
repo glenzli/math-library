@@ -29,6 +29,26 @@
       "title": "第三章　把两个复形做连接时面环级数怎样相乘"
     },
     {
+      "id": "multigraded-koszul-and-betti-numbers",
+      "file": "04_multigraded_koszul_and_betti_numbers.md",
+      "title": "第四章　面环的多分次 Koszul 复形"
+    },
+    {
+      "id": "hochster-formula-and-induced-cohomology",
+      "file": "05_hochster_formula_and_induced_cohomology.md",
+      "title": "第五章　Hochster 公式：从诱导子复形读取 Betti 数"
+    },
+    {
+      "id": "taylor-resolution-and-multigraded-cancellations",
+      "file": "06_taylor_resolution_and_multigraded_cancellations.md",
+      "title": "第六章　Taylor 分解与多分次中的抵消"
+    },
+    {
+      "id": "alexander-duality-and-squarefree-ideals",
+      "file": "07_alexander_duality_and_squarefree_ideals.md",
+      "title": "第七章　Alexander 对偶与平方自由单项式理想"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

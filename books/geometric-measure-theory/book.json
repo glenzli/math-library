@@ -39,6 +39,26 @@
       "title": "第五章　积集的网格覆盖与盒维数"
     },
     {
+      "id": "frostman-measures-and-dyadic-content",
+      "file": "06_frostman_measures_and_dyadic_content.md",
+      "title": "第六章　从覆盖代价反推出测度"
+    },
+    {
+      "id": "riesz-energy-and-planar-projections",
+      "file": "07_riesz_energy_and_planar_projections.md",
+      "title": "第七章　Riesz 能量与平面上的典型投影"
+    },
+    {
+      "id": "normalized-hausdorff-and-smooth-area",
+      "file": "08_normalized_hausdorff_and_smooth_area.md",
+      "title": "第八章　把切平面的面积拼成曲面的面积"
+    },
+    {
+      "id": "scalar-coarea-and-level-sets",
+      "file": "09_scalar_coarea_and_level_sets.md",
+      "title": "第九章　按水平集切开积分：标量余面积公式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -19,6 +19,16 @@
       "title": "第一章　指数样本的最大值如何出现 Gumbel 极限"
     },
     {
+      "id": "gev-and-tail-domain-criteria",
+      "file": "02_gev_and_tail_domain_criteria.md",
+      "title": "第二章　尾部的形状决定最大值的刻度"
+    },
+    {
+      "id": "poisson-exceedances-and-pareto-excesses",
+      "file": "03_poisson_exceedances_and_pareto_excesses.md",
+      "title": "第三章　超越次数、前几大样本与阈上超额"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -19,6 +19,16 @@
       "title": "第一章　三球面如何由两个实心环面粘成"
     },
     {
+      "id": "genus-one-gluings-and-lens-spaces",
+      "file": "02_genus_one_gluings_and_lens_spaces.md",
+      "title": "第二章　两块实心环面的粘合与透镜空间"
+    },
+    {
+      "id": "dehn-filling-and-knot-exteriors",
+      "file": "03_dehn_filling_and_knot_exteriors.md",
+      "title": "第三章　Dehn 填充与结外部的子午线、经线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

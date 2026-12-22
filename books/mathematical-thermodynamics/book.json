@@ -24,6 +24,16 @@
       "title": "第二章　状态微分与相容关系"
     },
     {
+      "id": "ideal-gas-entropy-and-reversible-paths",
+      "file": "03_ideal_gas_entropy_and_reversible_paths.md",
+      "title": "第三章　理想气体的熵与可逆路径"
+    },
+    {
+      "id": "thermodynamic-potentials-and-stability",
+      "file": "04_thermodynamic_potentials_and_stability.md",
+      "title": "第四章　改变控制变量：自由能、焓与热容差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

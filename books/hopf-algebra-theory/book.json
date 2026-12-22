@@ -24,6 +24,26 @@
       "title": "第二章　卷积单位与反极映射"
     },
     {
+      "id": "grouplike-and-primitive-elements",
+      "file": "03_grouplike_and_primitive_elements.md",
+      "title": "第三章　群状元与本原元"
+    },
+    {
+      "id": "connected-graded-antipodes-and-duals",
+      "file": "04_connected_graded_antipodes_and_duals.md",
+      "title": "第四章　连通分次的反极与洗牌对偶"
+    },
+    {
+      "id": "comodules-matrix-coefficients-and-dual-actions",
+      "file": "05_comodules_matrix_coefficients_and_dual_actions.md",
+      "title": "第五章　余模、矩阵系数与对偶代数作用"
+    },
+    {
+      "id": "hopf-modules-and-coinvariants",
+      "file": "06_hopf_modules_and_coinvariants.md",
+      "title": "第六章　Hopf 模及其余不变元分解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

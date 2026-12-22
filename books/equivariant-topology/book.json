@@ -29,6 +29,16 @@
       "title": "第三章　同一张图上哪里保留了更多对称"
     },
     {
+      "id": "free-actions-coverings-and-transfer",
+      "file": "04_free_actions_coverings_and_transfer.md",
+      "title": "第四章　自由作用、覆盖与链转移"
+    },
+    {
+      "id": "classifying-spaces-and-borel-quotients",
+      "file": "05_classifying_spaces_and_borel_quotients.md",
+      "title": "第五章　类空间与 Borel 同伦商"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

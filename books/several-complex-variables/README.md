@@ -12,15 +12,13 @@
 4. [多圆盘上的 Cauchy 估计](04_cauchy_estimates_on_polydiscs.md)
 5. [双圆盘上的 Hartogs 图形](05_hartogs_figure_extension.md)
 
+6. [全纯凸包与定义域的边界](06_holomorphic_hulls_and_domains_of_holomorphy.md)
+7. [沿复直线量弯曲：多重次调和与 Levi 形式](07_plurisubharmonicity_and_boundary_levi_forms.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 与复分析的圆盘公式、微分流形、层论及凝聚数学的复几何专题交叉阅读。
 
-下一批章节依学科主线安排如下。
-
-1. Hartogs 延拓的具体域与定理
-2. 全纯函数域和凸性
-3. 解析集与局部模型
-4. 复流形的层与上同调
+第六、七章从 Hartogs 延拓转向边界，建立全纯凸包、实凸域的全局边界函数与 Levi 局部峰函数。后续可讨论解析集与局部模型，以及复流形上的层与上同调。

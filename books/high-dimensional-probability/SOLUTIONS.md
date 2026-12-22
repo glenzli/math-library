@@ -276,3 +276,142 @@ $$
 令 $h=\sqrt{2/5}$，取线性映射 $L(x_1,x_2)=2h x_1$。三个顶点的像从小到大是 $0,h,2h$，三对平方距离分别为 $h^2,h^2,4h^2$，即 $2/5,2/5,8/5$，恰好都落在 $[1-3/5,1+3/5]$ 内。因此最小误差是 $3/5$，而且可以由线性映射达到。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** 在标准正态的密度积分中配方：
+$$
+\mathbb E e^{tG}=\frac1{\sqrt{2\pi}}\int_{\mathbb R} e^{tx-x^2/2}\,dx
+=e^{t^2/2}\frac1{\sqrt{2\pi}}\int_{\mathbb R}e^{-(x-t)^2/2}\,dx=e^{t^2/2}.
+$$
+所以 $G$ 有尺度 $1$。$\varepsilon$ 中心化且取值于 $[-1,1]$，由引理 4.3 也有尺度 $1$。二者方差均为 $1$，由命题 4.2，尺度不能小于标准差，所以任何尺度都至少为 $1$。独立性给出 $2G-\varepsilon$ 的尺度 $\sqrt{2^2+(-1)^2}=\sqrt5$，而其方差也为 $4+1=5$，所以这个尺度不能再减小。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** $\sum_i w_i=1$ 确保估计量期望为 $m$。由 Cauchy–Schwarz，
+$$
+1=\left(\sum_i (w_iL_i)L_i^{-1}\right)^2
+\le \left(\sum_i w_i^2L_i^2\right)\left(\sum_i L_i^{-2}\right).
+$$
+最小分母因而至少为 $(\sum_i L_i^{-2})^{-1}$。等号恰当且仅当 $(w_iL_i)_i$ 与 $(L_i^{-1})_i$ 成比例，利用权重和为一可得唯一的最优权重 $w_i=L_i^{-2}/\sum_jL_j^{-2}$。这些权重确实令两向量成比例，故下界取到。对 $L_1=1,L_2=2$，权重为 $4/5,1/5$，最小分母为 $4/5$。这个选择是最小化 Hoeffding 界中只用区间长度的分母，不一定等同于按实际方差选权重。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 若 $a=0$ 或 $b=0$，由命题 4.2 相应变量为零，结论立即成立。以下设两者正。命题 4.2 给它们有限二阶矩，因此 $\mathbb E|XY|\le(\mathbb EX^2\,\mathbb EY^2)^{1/2}<\infty$。对整数 $p\ge2$，Cauchy–Schwarz 和式（4.4）给出
+$$
+\mathbb E|XY|^p
+\le(\mathbb E|X|^{2p}\,\mathbb E|Y|^{2p})^{1/2}
+\le 2(2ab)^p p!.
+$$
+用 $|x-y|^p\le 2^{p-1}(|x|^p+|y|^p)$ 及 $|\mathbb E XY|^p\le\mathbb E|XY|^p$，得到 $\mathbb E|W|^p\le 2^p\mathbb E|XY|^p\le 2(4ab)^p p!\le (8ab)^p p!$。计算中没有把 $\mathbb E|XY|^p$ 分成两个期望，只用 Cauchy–Schwarz 给乘积上界，故不要求独立。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** $\sigma=0$ 时每项几乎必然为零。对 $\sigma>0$，令 $U=\max_j|Z_j|$，由各项的尾界取并集，
+$$
+\Pr(U\ge u)\le\min(1,2m e^{-u^2/(2\sigma^2)})\qquad(u>0).
+$$
+又有 $\mathbb EU<\infty$，因为 $U\le\sum_j|Z_j|$。对每个 $t>0$，$e^{tU}$ 是各 $e^{tZ_j},e^{-tZ_j}$ 中最大的一个，故不超过这些指数的和。Jensen 不等式与式（4.1）给出
+$$
+e^{t\mathbb E U}\le\mathbb E e^{tU}\le 2m e^{\sigma^2 t^2/2},
+\qquad
+\mathbb EU\le\frac{\log(2m)}{t}+\frac{\sigma^2t}{2}.
+$$
+取 $t=\sqrt{2\log(2m)}/\sigma$，得到 $\sigma\sqrt{2\log(2m)}$。并集界和指数和的估计均未使用独立性。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** 由命题 1.3 的一维情形，$\mathbb E e^{tW_i}=e^{-t}/\sqrt{1-2t}$ 在 $t<1/2$ 时有限，在 $t\ge1/2$ 时发散，故不满足定义 4.1 的全实轴条件。对 $|t|\le1/4$，用对数的收敛幂级数，
+$$
+\log\mathbb E e^{tW_i}=-t-\tfrac12\log(1-2t)
+=\tfrac12\sum_{k\ge2}\frac{(2t)^k}{k}
+\le \tfrac14\sum_{k\ge2}(2|t|)^k
+=\frac{t^2}{1-2|t|}\le2t^2 .
+$$
+由独立性，在 $0<t\le1/4$ 时，上尾 $\Pr(\sum_iW_i\ge nu)$ 不超过 $\exp(-ntu+2nt^2)$。$0<u\le1$ 时取 $t=u/4$ 让指数等于 $-nu^2/8$；$u\ge1$ 时取 $t=1/4$，指数为 $-nu/4+n/8\le-nu/8$。下尾用 $-W_i$，对数矩母函数的界仍为 $2t^2$，所以上下相加分别得到 $2e^{-nu^2/8}$、$2e^{-nu/8}$。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 对矩阵 $A:\mathbb R^{d_2}\to\mathbb R^{d_1}$，有
+$$
+\|A\|_{\mathrm{op}}=\max_{\|x\|_2=\|y\|_2=1}|x^{\mathsf T}Ay| .
+$$
+一向是 Cauchy–Schwarz；反向对给定 $y$ 且 $Ay\ne0$ 取 $x=Ay/\|Ay\|_2$，再对 $y$ 取最大，零矩阵则直接成立。选达到最大的一对 $(x,y)$，再取网点 $u,v$ 使 $\|x-u\|_2\le\varepsilon_1$、$\|y-v\|_2\le\varepsilon_2$。由
+$$
+x^{\mathsf T}Ay-u^{\mathsf T}Av=(x-u)^{\mathsf T}Ay+u^{\mathsf T}A(y-v),
+$$
+右侧两项的绝对值和不超过 $(\varepsilon_1+\varepsilon_2)\|A\|_{\mathrm{op}}$。移项即得所求。一般矩形矩阵的输入和输出空间本来就不同；即使是方阵，斜对称非零矩阵的 $x^{\mathsf T}Ax$ 也可以对所有 $x$ 恒为零，故不能只检查这种二次型。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 对任何固定向量 $y\ne0$，让网中的 $v$ 距 $y/\|y\|_2$ 不超过 $1/2$。则 $|\langle v,y\rangle|\ge\|y\|_2-|\langle v-y/\|y\|_2,y\rangle|\ge\|y\|_2/2$，对 $y=0$ 也成立。由引理 5.2 可以固定大小不超过 $5^d$ 的这张网。每个固定 $v$ 下，$\langle v,\bar X\rangle$ 是 $n$ 个独立尺度不超过 $K$ 的投影的平均，次高斯尺度不超过 $K/\sqrt n$。用命题 4.2 在阈值 $r/2$ 处控制各网点，再取并集，即得 $2\cdot5^d e^{-n r^2/(8K^2)}$ 的界。
+
+直接展开中心化样本矩阵得 $\widetilde\Sigma=\widehat\Sigma-\bar X\bar X^{\mathsf T}$。秩一矩阵 $\bar X\bar X^{\mathsf T}$ 的算子范数等于 $\|\bar X\|_2^2$，因为对任意单位 $v$ 有 $\|\bar X\bar X^{\mathsf T}v\|_2\le\|\bar X\|_2^2$，在 $\bar X\ne0$ 时对 $v=\bar X/\|\bar X\|_2$ 取等。令
+$$
+z_1=d\log9+\log(4/\delta),\qquad z_2=d\log5+\log(4/\delta).
+$$
+分别以失败概率 $\delta/2$ 用式（5.3）和上面的均值尾界，后一式取 $r^2=8K^2z_2/n$。由三角不等式，以至少 $1-\delta$ 的概率，
+$$
+\|\widetilde\Sigma-\Sigma\|_{\mathrm{op}}
+\le32K^2\!\left(\sqrt{z_1/n}+z_1/n\right)+8K^2z_2/n .
+$$
+两个控制事件可以依赖，因为这里只使用了并集界。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** $n<d$ 时，至多 $n$ 个样本的张成空间有非零正交补。取补中的单位向量 $v$，则 $\widehat\Sigma v=0$。于是
+$$
+|v^{\mathsf T}(\widehat\Sigma-\Sigma)v|=v^{\mathsf T}\Sigma v\ge\lambda_{\min}(\Sigma)>0.
+$$
+对称矩阵的算子范数不小于这一个方向的绝对值，得所求界。对 $\widetilde\Sigma$，中心化样本满足 $\sum_i(X_i-\bar X)=0$，它们的张成空间维数至多 $n-1$，只要 $n\le d$，同样的正交补论证仍成立。
+
+当 $n\ge d+1$，这个结论不再对所有样本排列成立。事实上，在 $\mathbb R^n$ 取 $d$ 个相互正交的单位列向量，都与全一向量正交，把它们排成矩阵 $U$。令 $r_i\in\mathbb R^d$ 为第 $i$ 行的转置，则 $\sum_i r_i=0$、$\sum_i r_i r_i^{\mathsf T}=I_d$。取 $X_i=\sqrt n\,\Sigma^{1/2}r_i$，其中 $\Sigma^{1/2}$ 是由正特征值开平方得到的对称平方根。此时 $\bar X=0$ 且 $\widetilde\Sigma=\Sigma$，所以不可能再有严格正的统一下界。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 由独立等概率符号，$\mathbb E X=0$。单个样本外积是 $d e_J e_J^{\mathsf T}$，对 $J$ 取期望得到 $\Sigma=I_d$。固定任意坐标 $j$，$|\langle X,e_j\rangle|=\sqrt d$ 的概率为 $1/d$，其余时候为零。若单位方向共同尺度为 $K$，对该方向在阈值 $\sqrt d$ 使用式（4.2），得到
+$$
+\frac1d\le2e^{-d/(2K^2)},\qquad
+K\ge\sqrt{\frac{d}{2\log(2d)}} .
+$$
+这里 $K>0$ 是必要的，因为每个坐标方差为 $1$。虽然 $\Sigma$ 恰是单位矩阵，共同次高斯尺度却不能在 $d$ 增大时保持不变。
+
+对 $n=d$ 个样本，记 $C_j$ 为第 $j$ 个轴被抽到的次数，则 $\widehat\Sigma=\operatorname{diag}(C_1,\ldots,C_d)$。若每个轴都被抽到一次，矩阵就是 $I_d$；否则由于 $\sum_j C_j=d$，至少一个轴未被抽到，相应方向误差为 $1$。所有轴各抽到一次的概率为 $d!/d^d$，因为独立抽出 $d$ 个轴标签共有 $d^d$ 个等可能序列，其中 $d!$ 个是排列。故 $\Pr(\|\widehat\Sigma-I_d\|_{\mathrm{op}}\ge1)=1-d!/d^d$。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 对任意样本，$\widehat\Sigma_X=B\widehat\Sigma_Z B^{\mathsf T}$；由总体矩 $\Sigma_X=BB^{\mathsf T}$。故
+$$
+\|\widehat\Sigma_X-\Sigma_X\|_{\mathrm{op}}
+\le\|B\|_{\mathrm{op}}^2\|\widehat\Sigma_Z-I_r\|_{\mathrm{op}},
+$$
+这里使用了算子范数的乘法上界和 $\|B^{\mathsf T}\|_{\mathrm{op}}=\|B\|_{\mathrm{op}}$；后一个等式也可由练习 5.1 中的双向量最大值公式看出。又由
+$$
+\|BB^{\mathsf T}\|_{\mathrm{op}}=\sup_{\|u\|_2=1}u^{\mathsf T}BB^{\mathsf T}u
+=\sup_{\|u\|_2=1}\|B^{\mathsf T}u\|_2^2=\|B\|_{\mathrm{op}}^2,
+$$
+对 $r$ 维向量 $Z$ 使用式（5.3），便得到题给上界。球面网用于估计 $Z$ 的协方差误差，所以计入的是 $r$ 维球面的大小，随后乘上 $B$ 只是确定性的范数估计。没有逆矩阵参与；$B$ 即使不满秩或为零，结论仍成立。
+
+</div>

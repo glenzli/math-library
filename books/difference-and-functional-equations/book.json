@@ -39,6 +39,16 @@
       "title": "第五章　一维差分的最大值原理"
     },
     {
+      "id": "higher-order-recurrences-and-resonance",
+      "file": "06_higher_order_recurrences_and_resonance.md",
+      "title": "第六章　高阶递推的解怎样按根和重数分开"
+    },
+    {
+      "id": "cauchy-jensen-and-regularity",
+      "file": "07_cauchy_jensen_and_regularity.md",
+      "title": "第七章　加法关系为什么还需要正则性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

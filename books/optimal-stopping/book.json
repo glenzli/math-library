@@ -24,6 +24,16 @@
       "title": "第二章　折扣无限时域下的停止值"
     },
     {
+      "id": "doob-decomposition-and-stopping-duality",
+      "file": "03_doob_decomposition_and_stopping_duality.md",
+      "title": "第三章　Doob 分解与停止值的鞅对偶"
+    },
+    {
+      "id": "relative-ranks-and-the-secretary-problem",
+      "file": "04_relative_ranks_and_the_secretary_problem.md",
+      "title": "第四章　相对名次与经典秘书问题"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

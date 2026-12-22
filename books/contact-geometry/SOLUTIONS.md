@@ -143,3 +143,140 @@ $$
 现在 $x'=p$，$z'=|t|p(t)$，所以在 $t\ne0$ 时，$z'/x'=|t|$，极限为零。唯一连续延拓是 $|t|$ 本身，它在 $0$ 处左右导数不同，因而没有光滑延拓。由命题 2.4，不存在穿过 $0$ 的接触提升。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 有
+$$
+d\beta=2x\,dx\wedge dz+dx\wedge dy,\qquad
+\beta\wedge d\beta=(1+x^2)\,dx\wedge dy\wedge dz ,
+$$
+所以接触条件处处成立。写 $R=a\,\partial_x+b\,\partial_y+c\,\partial_z$，收缩给 $a\,dy+2xa\,dz-(b+2xc)\,dx$，故需有 $a=0$、$b=-2xc$。又 $\beta(R)=(1+x^2)c=1$，得到
+$$
+R_\beta=\frac{\partial_z-2x\,\partial_y}{1+x^2}.
+$$
+从 $(x_0,y_0,z_0)$ 出发时 $x$ 保持 $x_0$；另外两个速度均是常数，所以时间 $t$ 后到达
+$$
+\left(x_0,\ y_0-\frac{2x_0 t}{1+x_0^2},\ z_0+\frac{t}{1+x_0^2}\right).
+$$
+公式实际上对全部实时间都有定义。$R_\beta$ 与 $\partial_z$ 平行恰在 $x=0$ 时成立。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** $f=e^x$，所以 $f^{-2}df=e^{-x}dx$。在 $\xi$ 的基 $A=\partial_x+y\partial_z,\ B=\partial_y$ 中，若 $Z=aA+bB$，则 $\iota_Zd\alpha=a\,dy-b\,dx$。分别在 $A,B$ 上求值与右端比较，得 $a=0,\ b=-e^{-x}$，因此
+$$
+R_{e^x\alpha}=e^{-x}(\partial_z-\partial_y).
+$$
+从 $(x_0,y_0,z_0)$ 出发的轨道是 $(x_0,y_0-e^{-x_0}t,z_0+e^{-x_0}t)$。原来的 Reeb 轨道在给定 $x_0$ 后还保持 $y$ 不变；现在线的方向有非零 $y$ 分量，且保持的是 $y+z$。任何重新赋予时间速度的原轨道仍有固定 $y$，所以这不是原轨道的重新参数化。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 逐项微分，
+$$
+d\beta=dv\wedge du+(1+e^u)\,du\wedge dv=e^u\,du\wedge dv.
+$$
+所以 $\beta\wedge d\beta=e^u\,dt\wedge du\wedge dv$ 非零，而 $\beta(\partial_t)=1$、$\iota_{\partial_t}d\beta=0$，故 $R_\beta=\partial_t$。取
+$$
+x=u,\qquad y=e^u v,\qquad z=t+(u+e^u)v .
+$$
+计算
+$$
+dz-y\,dx=dt+\bigl((1+e^u)v-e^uv\bigr)\,du+(u+e^u)\,dv=\beta.
+$$
+这组变量的逆为 $u=x,\ v=e^{-x}y,\ t=z-(x+e^x)e^{-x}y$，两边都光滑，代入即可逐项恢复原坐标；因此不只是形式上相等，而是真正的坐标变换。$x,y$ 都与 $t$ 无关且 $\partial_t z=1$，故新坐标中 Reeb 场为 $\partial_z$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 由拉回定义，$\beta(\psi_*R_{\widehat\alpha})=\widehat\alpha(R_{\widehat\alpha})=1$。对目标的任意切向量 $v$，因为 $d\psi$ 可逆，可写 $v=d\psi(w)$。于是
+$$
+d\beta(\psi_*R_{\widehat\alpha},v)=(\psi^*d\beta)(R_{\widehat\alpha},w)
+=d\widehat\alpha(R_{\widehat\alpha},w)=0.
+$$
+这两式和唯一性给 $\psi_*R_{\widehat\alpha}=R_\beta$。
+
+在例中，以 $(X,Y,Z)=(x,e^z y,e^z)$ 作目标坐标，有 $\psi^*(dZ-Y\,dX)=e^z(dz-y\,dx)$。所以 $\widehat\alpha=e^z\alpha$，而 $R_\alpha=\partial_z$ 的推前是 $Y\partial_Y+Z\partial_Z$，并非目标标准形式的 Reeb 场 $\partial_Z$。正确的源场是 $R_{\widehat\alpha}$。也可用 (3.3) 复核：在 $\xi$ 上 $dz=y\,dx$，故 $e^{-2z}d(e^z)|_\xi=e^{-z}y\,dx|_\xi$，得到 $R_{\widehat\alpha}=e^{-z}(\partial_z-y\partial_y)$。推前时 $\partial_z$ 给 $Y\partial_Y+Z\partial_Z$，$y\partial_y$ 给 $Y\partial_Y$，相减再乘 $e^{-z}=Z^{-1}$ 恰得 $\partial_Z$。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 在位置 $q$ 处，有 $\alpha_q(v)=\tfrac12\langle Jq,v\rangle$、$d\alpha_q(v,w)=\langle Jv,w\rangle$。球面切空间是 $q^\perp$，$Jq$ 在其中，且 $\alpha_q(Jq)=1/2$。球面上 $\ker\alpha_q$ 是与 $q,Jq$ 都正交的子空间。它在 $J$ 下不变：$J$ 正交且转置是 $-J$，故 $v$ 与 $q,Jq$ 正交时 $Jv$ 也如此。对每个非零 $v$ 在此核中，$d\alpha_q(v,Jv)=\|v\|^2>0$，说明二形式在核上非退化。由命题 3.1，限制形式确为接触形式。
+
+取 $R(q)=2Jq$，则 $\alpha_q(R)=1$，对每个 $w\in q^\perp$ 有 $d\alpha_q(R,w)=-2\langle q,w\rangle=0$，故 $R$ 是 Reeb 场。解 $\dot q=2Jq$ 得 $\phi_t(q)=e^{2it}q$。因为每个球面点至少有一个复坐标非零，$\phi_t(q)=q$ 当且仅当 $e^{2it}=1$，所以每条轨道的最小正周期都是 $\pi$。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 代入 (4.7) 得
+$$
+X_x=\partial_y+x\partial_z,\qquad X_y=-\partial_x.
+$$
+从 $(x_0,y_0,z_0)$ 出发，第一场的流是 $(x_0,y_0+t,z_0+x_0t)$，第二场的流是 $(x_0-t,y_0,z_0)$。由于 $-\partial_x$ 作用到 $X_x$ 的 $\partial_z$ 系数给 $-1$，反过来作用到 $X_y$ 的常系数为零，故 $[X_x,X_y]=\partial_z$，于是 $\{x,y\}_\alpha=\alpha(\partial_z)=1$。这也和 $X_x(y)-yR(x)=1$ 相符。最后 $R(z)=1$，所以 $\{z,1\}_\alpha=-R(z)=-1$；也可用 $X_1=\partial_z$ 和例题 4.3 的 $X_z$，有 $[X_z,X_1]=-\partial_z$，得到同样的符号。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 在 $t=0$ 求导，生成元为 $X=x\partial_x+y\partial_y+2z\partial_z$，所以 $\alpha(X)=2z-xy=:H$。对照 (4.7) 可直接验证 $X=X_H$。同时
+$$
+\phi_t^*(dz-y\,dx)=e^{2t}dz-(e^t y)d(e^t x)=e^{2t}\alpha.
+$$
+因此它的辛化提升为 $(r,x,y,z)\mapsto(e^{-2t}r,e^t x,e^t y,e^{2t}z)$；相应辛 Hamilton 函数按约定是 $-r(2z-xy)$。
+
+由 $R(H)=2$ 和 (4.6)（$n=1$），得到 $\mathcal L_X\nu=4\nu$，于是 $\phi_t^*\nu=e^{4t}\nu$。另一方面 $\nu=dx\wedge dy\wedge dz$，坐标变换的雅可比行列式是 $e^t e^t e^{2t}=e^{4t}$，给同一个体积比例。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 此处 $H_x=H_z=0,\ H_y=p'(y)$，所以
+$$
+X_H=-p'(y)\partial_x+\bigl(p(y)-yp'(y)\bigr)\partial_z.
+$$
+沿轨道 $y=y_0$ 恒定，另两分量的速度也恒定，故
+$$
+\phi_t(x_0,y_0,z_0)=
+\bigl(x_0-tp'(y_0),\ y_0,\ z_0+t[p(y_0)-y_0p'(y_0)]\bigr).
+$$
+每个出发点的两个速度系数都是有限实数，所以这个公式对一切实时间存在，不需假设 $p'$ 全局有界。由于 $R(H)=\partial_zH=0$，按 (4.4) 流严格保持 $\alpha$。由定理 4.5，辛 Hamilton 函数是 $-r p(y)$，并且提升时 $\dot r=-rR(H)=0$，故尺度不变。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** $\phi_*X_H$ 的流与原流由 $\phi$ 共轭。因为 $\phi$ 及其逆都是接触微分同胚，共轭后的流保接触平面与余定向，故推前场也是接触向量场。在点 $\phi(p)$ 计算其 Hamilton 函数：
+$$
+\alpha_{\phi(p)}\bigl((\phi_*X_H)_{\phi(p)}\bigr)
+=(\phi^*\alpha)_p(X_H(p))=e^{g(p)}H(p).
+$$
+这正是 $K=(e^gH)\circ\phi^{-1}$，由定理 4.2 的唯一性知 $\phi_*X_H=X_K$。
+
+给定的缩放满足 $\phi^*(dz-y\,dx)=a(dz-y\,dx)$，故 $e^g=a$。对 $H=x$，练习 4.1 的 $X_H=\partial_y+x\partial_z$ 推前成 $a\,\partial_Y+a X\,\partial_Z$，其中 $(X,Y,Z)=(x,ay,az)$ 是目标坐标。另一方面，由第一坐标不变，$K=aX$，代入目标中的 (4.7) 得 $X_K=a\,\partial_Y+a X\,\partial_Z$，确实相等。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 新坐标满足 $Q>0$，其逆为 $r=Q,\ y=-P/Q$。由定义，
+$$
+\lambda=Q\,dz+P\,dx,\qquad
+\omega=dQ\wedge dz+dP\wedge dx .
+$$
+当 $H=xz$ 时，定理 4.5 给 $K=-Qxz$。计算 $\iota_{\dot\gamma}\omega=\dot Q\,dz-\dot z\,dQ+\dot P\,dx-\dot x\,dP$，与
+$$
+dK=-Qz\,dx-Qx\,dz-xz\,dQ
+$$
+比较系数，得到 $\dot x=0,\ \dot z=xz,\ \dot P=-Qz,\ \dot Q=-Qx$。因此 $\dot r=-rx$，又由 $-r y=P$ 得 $-\dot r\,y-r\dot y=-r z$，即 $\dot y=z+xy$。直接用 (4.7)，有 $H_y=0,H_x=z,H_z=x$，所以底面的三个速度是 $0,z+xy,xz$；由 (4.11) 的尺度速度为 $-rx$，两边一致。此处 $dP\wedge dx$ 的因子顺序与常见的 $dx\wedge dP$ 相反，因此不能跳过收缩比较而套用未核对符号的坐标公式。
+
+</div>

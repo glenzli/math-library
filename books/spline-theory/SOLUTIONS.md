@@ -459,3 +459,120 @@ $$
 再取距 $x$ 最近的节点端点 $e$，用 $g(e)=0$ 沿直线区间积分 $g'$，得到 $|g(x)|\le |x-e|\sqrt{\ell_i\Delta_i}\le(\ell_i^{3/2}/2)\sqrt{\Delta_i}$。局部误差由差曲线 $g$ 在本段的弯曲能量 $\Delta_i$ 控制，不必把其他区间的贡献也计入。因为 $\Delta_i\le\Delta$，对固定的数据节点，若 $\Delta$ 趋零，曲线和斜率都在全区间上一致趋近于最优者。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1　题解。** 这里只有一个内节点，$D=d^{\mathsf T}$，$R=((h_1+h_2)/3)$。令 $\rho=3/(h_1+h_2)$，由命题 6.3 得 $K=\rho dd^{\mathsf T}$。平滑方程左乘 $W^{-1}$ 后写成
+$$
+\widehat z=y-\lambda\rho W^{-1}d(d^{\mathsf T}\widehat z).
+$$
+再左乘 $d^{\mathsf T}$ 解出那个标量，得到
+$$
+\widehat z=y-\frac{\lambda\rho\,d^{\mathsf T}y}{1+\lambda\rho\,d^{\mathsf T}W^{-1}d}W^{-1}d.
+$$
+题给数据满足 $\rho=1$、$d=(1,-3/2,1/2)^{\mathsf T}$、$W^{-1}d=(1,-3/4,1/2)^{\mathsf T}$。内积 $d^{\mathsf T}W^{-1}d=19/8$，$d^{\mathsf T}y=5/2$。在 $\lambda=1$ 时，乘在 $W^{-1}d$ 前的系数是 $(5/2)/(27/8)=20/27$，于是
+$$
+\widehat z=(7/27,\ -4/9,\ -10/27)^{\mathsf T}.
+$$
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2　题解。** 只有位置 $1$ 与 $2$ 的读数计入损失。经过 $(1,2)$ 和 $(2,-1)$ 的直线是 $f(x)=5-3x$；两个正权点都没有误差，弯曲能量也为零，因此达到最小目标值 $0$。任何达到零的曲线必须曲率在几乎处处为零；由于导数绝对连续，它必是同一条过两个数据点的直线。外端拟合值 $5,-4$ 与两个零权读数无关。
+
+若 $w_3$ 也改为零，仍能取到最小值 $0$，但只需曲线为仿射函数并通过 $(1,2)$，即所有 $f(x)=2+d(x-1)$（$d\in\mathbb R$）均最优。矩阵 $K$ 的零空间中含节点值向量 $(x_i-1)_i$，它在唯一保留的节点取零，也在 $W$ 的零空间中，所以 $W+\lambda K$ 有非零核，不再正定。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3　题解。** 令新曲线为 $\widetilde f(x')=f((x'-\alpha)/\beta)$。各对应节点的预测值不变，所以数据项完全相同。二阶导数满足 $\widetilde f''(x')=\beta^{-2} f''((x'-\alpha)/\beta)$，积分换元为 $\mathrm dx'=\beta\,\mathrm dx$，故
+$$
+B(\widetilde f)=\beta^{-3}B(f).
+$$
+在新问题取 $\widetilde\lambda=\beta^3\lambda$ 时，整个新目标值就等于旧目标值。重新参数化是两个比较空间之间的双射，所以两条最优曲线也恰好对应。$\beta=2$ 时弯曲能量变为原来的 $1/8$，惩罚参数相应乘以 $8$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4　题解。** 把最优方程写成 $W(y-\widehat z)=\lambda K\widehat z$。左乘常数向量或坐标向量的转置，因为两者都属于 $\ker K$、且 $K$ 对称，右侧都为零，给出两条加权正交条件。令 $u_i=c+d x_i$，则
+$$
+(W+\lambda K)(\widehat z+u)=Wy+Wu=W(y+u),
+$$
+因为 $Ku=0$。由最优节点值的唯一性，$\widehat z+u$ 是新拟合值；自然样条构造对节点值线性，且对应 $u$ 的样条就是直线 $c+dx$，所以新曲线恰是旧曲线加这条直线。直线的二阶导数为零，弯曲能量没有变化。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5　题解。** 对任意 $g\in\mathcal H$，$J_\lambda(s+\varepsilon g)$ 在 $\varepsilon=0$ 处最小，所以其一次项为零。展开同一个二次式并令 $\varepsilon=1$，得到
+$$
+J_\lambda(s+g)-J_\lambda(s)=\sum_i w_i g(x_i)^2+\lambda\int_a^b |g''|^2\,\mathrm dx.
+$$
+因此 $|g(a)|\le\sqrt{\Delta/w_1}$、$|g(b)|\le\sqrt{\Delta/w_n}$，并且 $\|g''\|_2\le\sqrt{\Delta/\lambda}$。设 $\ell$ 为连接两端值的直线，$u=g-\ell$，则 $u(a)=u(b)=0$，且 $u''=g''$。由 Rolle 定理存在 $\xi\in(a,b)$ 使 $u'(\xi)=0$；由 $u'$ 绝对连续和柯西–施瓦茨不等式，
+$$
+|u'(x)|=\left|\int_\xi^x u''(t)\,\mathrm dt\right|
+\le \sqrt{b-a}\,\|g''\|_2.
+$$
+从 $x$ 到较近端点积分，路长不超过 $(b-a)/2$，故 $|u(x)|\le (b-a)^{3/2}\|g''\|_2/2$。又 $\|\ell\|_\infty=\max(|g(a)|,|g(b)|)$，两项相加得到题中上界。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1　题解。** 第六章例题 6.6 与定理 7.2 给出两个单位特征值，以及一个缩小为 $q=(1+9\lambda)^{-1}$ 的方向。要使迹等于 $5/2$，应取 $q=1/2$，即 $\lambda=1/9$。这一参数下，三个特征值为 $1,1,1/2$。代入例题 7.5 的 $S_\lambda=I-(1-q)dd^{\mathsf T}/6$，得到三个杠杆为
+$$
+(1-1/12,\ 1-4/12,\ 1-1/12)=(11/12,\ 2/3,\ 11/12).
+$$
+三者之和与特征值之和均为 $5/2$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2　题解。** 每次删去一个点，剩余两点都可由一条直线插值，从而损失和弯曲能量同时为零。所以对任意正 $\lambda$，最优预测由剩余两点连线给出。依次删掉 $0,1,3$ 后，留出点的预测值分别是 $-3/2,2/3,-5$，因此残差为 $(5/2,-5/3,5)$。按定义 7.4，
+$$
+\mathrm{CV}(\lambda)=\frac13\left(\frac{25}{4}+2\frac{25}{9}+25\right)=\frac{1325}{108}.
+$$
+为在 $\lambda=1$ 核对，练习 6.1 的线性方程给出 $S_\lambda=I-\tfrac8{27}(W^{-1}d)d^{\mathsf T}$。于是 $1-\ell_i$ 依次为 $8/27,1/3,2/27$。完整拟合的残差向量由该题的拟合值给出 $(20/27,-15/27,10/27)$。逐个除以对应分母，得到 $5/2,-5/3,5$，与直接删点一致。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3　题解。** 由定理 7.2，极限节点值来自加权最小二乘直线 $c+dx$。其正规条件为
+$$
+\sum_i w_i(y_i-c-dx_i)=0,\qquad
+\sum_i w_i x_i(y_i-c-dx_i)=0 .
+$$
+题中 $\sum_i w_i=4$、$\sum_i w_i x_i=4$、$\sum_i w_i x_i^2=6$，同时 $\sum_i w_i y_i=5$、$\sum_i w_i x_i y_i=6$。所以 $4c+4d=5,\ 4c+6d=6$，解得 $d=1/2,c=3/4$，极限拟合值为 $(3/4,5/4,7/4)$。残差是 $(-3/4,3/4,-3/4)$。加权求和为 $-3/4+2(3/4)-3/4=0$，加权乘上坐标后求和为 $2(3/4)+2(-3/4)=0$，两个条件均成立。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4　题解。** 写 $\widetilde y=W^{1/2}y$、$\widetilde y'=W^{1/2}y'$、$\widetilde\mu=W^{1/2}\mu$，变换后的两份噪声均值为零、协方差为 $\sigma^2 I$，且彼此独立。拟合值变成 $A_\lambda\widetilde y$。共同的确定性偏差为 $(I-A_\lambda)\widetilde\mu$，其平方范数在两个误差期望相减时抵消。训练残差的随机部分为 $(I-A_\lambda)\widetilde\varepsilon$，其平均平方范数为 $\sigma^2\operatorname{tr}((I-A_\lambda)^2)$，因为 $A_\lambda$ 对称。新读数误差的随机部分为 $\widetilde\varepsilon'-A_\lambda\widetilde\varepsilon$，独立性使交叉项的期望为零，故相应平方范数期望为 $\sigma^2(n+\operatorname{tr}(A_\lambda^2))$。两者相减为 $2\sigma^2\operatorname{tr}(A_\lambda)=2\sigma^2\mathrm{df}(\lambda)$。推导只用均值、协方差与两次读数的独立性。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5　题解。** 四节点情形有
+$$
+D=\begin{pmatrix}1&-2&1&0\\0&1&-2&1\end{pmatrix},\quad
+DD^{\mathsf T}=\begin{pmatrix}6&-4\\-4&6\end{pmatrix},\quad
+R=\begin{pmatrix}2/3&1/6\\1/6&2/3\end{pmatrix}.
+$$
+令 $B=R^{-1/2}D$。若 $B^{\mathsf T}Bv=\kappa v$ 且 $\kappa>0$，则 $Bv\ne0$ 并满足 $BB^{\mathsf T}(Bv)=\kappa(Bv)$；反方向用 $B^{\mathsf T}$。因此它们的非零特征值相同，且对应特征子空间的维数也相同。在向量 $(1,1)^{\mathsf T}$ 和 $(1,-1)^{\mathsf T}$ 上，$DD^{\mathsf T}$ 的特征值分别是 $2,10$，$R$ 的特征值分别为 $5/6,1/2$。由同一基底下 $R^{-1/2}DD^{\mathsf T}R^{-1/2}$ 的对角表示，$K$ 的两个正特征值是 $12/5$、$20$。单位权重下，定理 7.2 给出
+$$
+\mathrm{df}(\lambda)=2+\frac{1}{1+(12/5)\lambda}+\frac{1}{1+20\lambda}.
+$$
+令两分数的和为 $1$，展开分母，得 $48\lambda^2=1$。因此唯一的正参数是 $\lambda=1/(4\sqrt3)$。
+
+</div>

@@ -24,6 +24,16 @@
       "title": "第二章　平方可和随机级数的协方差算子"
     },
     {
+      "id": "gaussian-measures-on-hilbert-spaces",
+      "file": "03_gaussian_measures_on_hilbert_spaces.md",
+      "title": "第三章　Hilbert 空间上的高斯测度"
+    },
+    {
+      "id": "cameron-martin-translations",
+      "file": "04_cameron_martin_translations.md",
+      "title": "第四章　高斯测度的平移与 Cameron–Martin 空间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

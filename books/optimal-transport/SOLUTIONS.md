@@ -485,3 +485,107 @@ V(h)=
 $$
 
 </div>
+
+## 第六章
+
+[返回第六章正文](06_compact_transport_quantization_and_duality.md)
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 起点两行各有质量 $1/2$，终点两列的质量为 $(1,0)$，所以唯一表是
+$$
+P=\begin{pmatrix}1/2&0\\1/2&0\end{pmatrix}.
+$$
+中点间两条实际路线的距离为 $0$ 和 $1/2$，表的费用为 $1/4$。抬升时 $\nu_1=\nu$，零质量的 $\nu_2$ 不定义，故
+$$
+\pi_P=\tfrac12\mu_1\otimes\nu+\tfrac12\mu_2\otimes\nu=\mu\otimes\nu.
+$$
+对 $y\in[0,1]$，$\int_0^1|x-y|\,dx=(y^2+(1-y)^2)/2$；代 $1/8,3/8$ 分别得 $25/64,17/64$，取平均为 $21/64$。因而抬升费用与表相差 $5/64$。$c$ 对每个单独坐标都是 $1$-Lipschitz，两边舍入半径均为 $1/4$，所以命题 6.4 给出的表与抬升计划之间的误差界为 $1/2$，确实覆盖这个差额。这里没有声称抬升计划本身最优。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 对 $n\ge2$ 取 $a=1/n$，在 $[0,1)$ 上定义 $T_n(x)=x+a$ 若 $x<1-a$，否则 $T_n(x)=x+a-1$；在 $x=1$ 处任意补值。两段平移的像恰好分割 $[0,1)$，故 $T_n$ 保持均匀概率。令 $\pi_n=(x\mapsto(x,T_n(x)))_\#\mu$，两边缘符合要求。除零质量的端点外 $T_n(x)\ne x$，而前后两段长度是 $1-a,a$，对应走距为 $a,1-a$，所以总费用是 $2a(1-a)\to0$。费用 $c$ 却在每个点都严格为正：对角线上为一，外面则是正距离。因此任何概率计划的费用都严格为正；否则所有 $\{c\ge1/m\}$ 都为零质量，但它们的并集是整个积空间。故下确界零不取到。这个例子的费用在对角线不连续，也不下半连续。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 对任意可行计划，利用边缘性质可把两个加法项的积分分别改为 $\int a\,d\mu$ 和 $\int b\,d\nu$。所以 $\int\widetilde c\,d\pi$ 与 $\int c\,d\pi+\int a\,d\mu+\int b\,d\nu$ 的差不超过 $\varepsilon$，因为 $\pi$ 为概率。将上界和下界各自在同一个可行集合上取下确界，得到所需的两侧值界。若 $\varepsilon=0$，每份计划的费用增加同一个数，因此达到最低值的计划集合完全相同。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 取 $u(x)=x-x^2/2-1/4$，$v(y)=y-y^2/2-1/4$，则
+$$
+xy-u(x)-v(y)=\tfrac12(x+y-1)^2\ge0.
+$$
+反射 $T(x)=1-x$ 保持均匀概率，所以沿其图像的确定性计划可行，并且在每条实际路线的双势差额为零。其费用为 $\int_0^1 x(1-x)\,dx=1/6$，由弱对偶即知最优。任一其他最优计划也必须使非负差额的积分为零，所以 $y=1-x$ 几乎必然。此时 $(x,y)=(x,1-x)$ 的联合分布由第一边缘唯一确定：任意连续函数 $g(x,y)$ 的积分必为 $\int_0^1 g(x,1-x)\,dx$。故最优计划唯一。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 在第一边选代表 $0,2\varepsilon$，再把 $[2\varepsilon,1]$ 分成有限个长度至多 $2\varepsilon$ 的小段，取其端点也为代表。所有点离某个代表至多 $\varepsilon$。$x=\varepsilon$ 恰平距于 $0$ 与 $2\varepsilon$，破平时选 $0$；其他点继续按最近代表归类即可，所得分区是 Borel 的。第二边用第一边网格关于 $1/2$ 的镜像，并采用镜像的破平选择；于是 $1-\varepsilon$ 送到代表 $1$。
+
+原问题两边都是单点，只能把 $\varepsilon$ 送到 $1-\varepsilon$，费用 $1-2\varepsilon$；有限问题将 $0$ 送到 $1$，费用 $1$。偏差为 $2\varepsilon$，恰等于两边各 $1$-Lipschitz 费用所对应的振荡上界之和。两边的位置偏差可以同向加在路程上，不能只存一边的误差。
+
+</div>
+
+## 第七章
+
+[返回第七章正文](07_wasserstein_distance_and_weak_convergence.md)
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 至少 $|s-t|$ 的质量必须经过 $a,b$ 之间的边；在两点上分别留下共有质量，再把其余从多的一端送到少的一端，就恰好用这份跨边质量。因此 $W_p=D|s-t|^{1/p}$，而 $W_1=D|s-t|$。当 $s\ge t$ 时取 $f(a)=D,f(b)=0$，当 $s<t$ 时取 $f(a)=-D,f(b)=0$，都为 $1$-Lipschitz，积分差为 $D|s-t|$。对任意 $p\ge1$ 和这两个点上的任意概率，$W_p^p=D^{p-1}W_1$，故 (7.3) 第二条的系数不能对所有直径为 $D$ 的空间普遍缩小。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 取 $\pi$ 为 $\mu,\nu$ 的最优计划。$(F,F)_\#\pi$ 在目标空间的边缘为 $F_\#\mu,F_\#\nu$，故可行；其费用为
+$$
+\int d_Z(F(x),F(y))^p\,d\pi(x,y)
+\le L^p\int d(x,y)^p\,d\pi(x,y).
+$$
+取最小值再开 $p$ 次方根，得所需估计，包括 $L=0$ 的常映射。作为反例，令 $Z=\{0,1\}$ 取两点距离 $1$，$F(x)=\mathbf1_{\{x>0\}}$。在 $[0,1]$ 上 $\delta_{1/n}\rightharpoonup\delta_0$；推前却恒为 $\delta_1$，与 $F_\#\delta_0=\delta_0$ 不同，且由测试函数 $z\mapsto z$ 可见没有弱收敛到后者。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 取从 $\mu_j$ 到 $\mu$ 的 $W_1$ 最优计划。凡从 $x\in F$ 搬到 $y\notin F^{[r]}$，距离必大于 $r$，故这部分质量至多 $W_1/r$。所有其他起点在 $F$ 的质量，都计在目标边缘的 $\mu(F^{[r]})$ 中，得到所求不等式。若 $\mu_j\rightharpoonup\mu$，由定理 7.5，固定 $r$ 后 $W_1/r\to0$。再令 $r\downarrow0$，闭集的闭邻域递减到 $F$，故 $\limsup_j\mu_j(F)\le\mu(F)$（空集本来亦成立）。
+
+对任意 Borel 集 $B$，用闭集 $\overline B$ 给上界；用闭集 $K\setminus B^\circ$ 给补集的上界，等价于为 $B^\circ$ 给下界。于是
+$$
+\mu(B^\circ)\le \liminf_j\mu_j(B)\le \limsup_j\mu_j(B)\le\mu(\overline B).
+$$
+边界质量为零时两端都等于 $\mu(B)$，故收敛。弱收敛并不是任意事件概率的收敛；零质量边界使得这次比较可以从连续测试传过去。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 对每个半径 $\varepsilon>0$，从稠密集 $A$ 取有限的覆盖网，并用确定性搬运把 $\mu$ 送到各格代表，得到原子权重 $r_1,\ldots,r_m$ 的网格分布，费用开 $p$ 次方根不超过 $\varepsilon$。对整数 $M$，将前 $m-1$ 个权重改成 $\lfloor Mr_i\rfloor/M$，最后一个权重补足总和一，故所有权重非负且有理。若新权重是 $r'_i$，总变差 $\frac12\sum_i|r_i-r'_i|$ 不超过 $(m-1)/M$。从旧权重到新权重时，在每个点保留两者共同部分后，只有全变差质量剩下，随便配对剩下的供需也至多搬运距离 $D=\operatorname{diam}(K)$。因此这一步的 $W_p$ 不超过 $D((m-1)/M)^{1/p}$。
+
+现在先取足够小的 $\varepsilon$，再取足够大的 $M$，用三角不等式得到任意精度的有理近似。因为可数集的所有有限子集可数，每个给定有限支集上的有理权重列表也可数，故允许的分布总体可数。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 对任意有界连续 $g$，
+$$
+\left|\int g\,d\mu_n-g(0)\right|
+\le 2\|g\|_\infty/n\longrightarrow0.
+$$
+故弱收敛到 $\delta_0$。目标只有零这一点，任何可行计划都把每个起点送到零，位置 $n^{1/p}$ 上的质量 $1/n$ 必须走完这个距离。于是
+$$
+W_p(\mu_n,\delta_0)=\left(\tfrac1n(n^{1/p})^p\right)^{1/p}=1.
+$$
+若 $1\le q<p$，同样计算得 $W_q=n^{1/p-1/q}\to0$。用共同紧空间时这些路程有统一上界，此例恰是没有这一条件时，弱收敛无法看见的远距离费用。
+
+</div>

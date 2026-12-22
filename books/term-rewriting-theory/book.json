@@ -29,6 +29,16 @@
       "title": "第三章　怎样给一套不完备的改写规则补上一条规则"
     },
     {
+      "id": "first-order-unification-and-mgu",
+      "file": "04_first_order_unification_and_mgu.md",
+      "title": "第四章　一阶项的合一与最一般代换"
+    },
+    {
+      "id": "critical-pairs-and-local-confluence",
+      "file": "05_critical_pairs_and_local_confluence.md",
+      "title": "第五章　用临界对检查局部汇合"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

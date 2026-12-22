@@ -24,6 +24,16 @@
       "title": "第二章　接触平面中的曲线怎样投影"
     },
     {
+      "id": "reeb-flows-and-darboux-coordinates",
+      "file": "03_reeb_flows_and_darboux_coordinates.md",
+      "title": "第三章　Reeb 流怎样给出 Darboux 坐标"
+    },
+    {
+      "id": "contact-hamiltonians-and-symplectization",
+      "file": "04_contact_hamiltonians_and_symplectization.md",
+      "title": "第四章　接触 Hamilton 场与辛化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

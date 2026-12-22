@@ -11,6 +11,8 @@
 3. [加一个样条节点为什么不必改变原曲线](03_knot_insertion_invariance.md)
 4. [分段三次多项式怎样接成 C¹](04_cubic_hermite_piecewise_splines.md)
 5. [自然三次样条为什么最小弯曲能量](05_variational_natural_cubic_splines.md)
+6. [数据带噪时，样条不必穿过每个点](06_cubic_smoothing_spline_variational.md)
+7. [平滑矩阵和不重算的留一预测](07_smoothing_matrix_and_leave_one_out.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第六章由自然样条的最小弯曲性质构造三次平滑样条，第七章用矩阵谱解释平滑强度，并推导留一误差的精确公式。后续可讨论周期边界、非均匀惩罚和多维推广。

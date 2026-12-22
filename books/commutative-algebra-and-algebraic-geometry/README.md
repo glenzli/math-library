@@ -15,6 +15,12 @@
 7. [闭子概形与幂零结构](07_closed_subschemes_and_nilpotent_structure.md)
 8. [整元与仿射有限态射](08_finite_morphisms_and_integral_elements.md)
 9. [整扩张的躺在上方定理](09_lying_over_for_integral_extensions.md)
+10. [整扩张中的素理想链与纤维](10_prime_chains_and_integral_fibers.md)
+11. [诺特正规化与仿射维数](11_noether_normalization_and_dimension.md)
+12. [有限模的支撑与生成元数](12_module_support_and_generator_loci.md)
+13. [余切空间与平面曲线的正则点](13_cotangent_spaces_and_plane_curves.md)
+14. [Kähler 微分模](14_kahler_differentials.md)
+15. [微分正合列与无穷小提升](15_differentials_and_infinitesimal_lifting.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)

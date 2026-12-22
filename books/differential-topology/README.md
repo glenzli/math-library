@@ -1,17 +1,31 @@
 # 微分拓扑
 
-本书从具体例子进入微分拓扑，逐步建立定义与基本结论。
+球面上的水平集何时是一条圆，两张曲面何时沿曲线相交，哪些参数化会隐藏自交？从这些例子出发，引入光滑映射的正规形、嵌入和横截；随后用 Sard 定理选取好参数，并用正则原像的带符号计数定义映射度。再把逐点法空间拼成法丛，证明紧欧氏子流形的管状邻域与最近点投影；从非退化临界点的局部平方和出发，考察子水平集怎样随高度变化。先修为多元微积分中的逆函数定理、隐函数定理、Taylor 公式，以及点集拓扑的基础。第四章使用 Lebesgue 零测集与 Fubini 定理。
 
 当前版本为扩写中的阶段稿。
 
 ## 正文
 
 1. [微分拓扑的对象与第一个例子](01_introduction_to_differential_topology.md)
+2. [常秩映射、浸入与嵌入](02_rank_immersions_embeddings.md)
+3. [横截相交与纤维积](03_transversality_and_fiber_products.md)
+4. [Sard 定理与参数横截](04_sard_and_parametric_transversality.md)
+5. [从原像计数到映射度](05_degree_of_smooth_maps.md)
+6. [向量丛与法丛](06_vector_bundles_and_normal_bundles.md)
+7. [管状邻域与最近点投影](07_tubular_neighborhoods_and_retractions.md)
+8. [Morse 引理与临界点指数](08_morse_lemma_and_index.md)
+9. [Morse 函数与子水平集](09_morse_functions_and_sublevels.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-各章从所需先修与可检验的例子出发。
+进一步可研究正指数临界点处的柄附着，并比较临界点计数与流形的同调；也可以用带定向的横截原像定义交数，与映射度互相对照。
 
-下一批章节依学科主线安排如下。
+对照阅读：John M. Lee，[Introduction to Smooth Manifolds](https://link.springer.com/book/10.1007/978-1-4419-9982-5)，第 2 版，第 4–6 章（正规形、子流形和横截），附录 C 定理 C.34、C.40（逆函数与隐函数定理）。
+
+对照阅读：John Milnor，[Topology from the Differentiable Viewpoint](https://press.princeton.edu/books/paperback/9780691048338/topology-from-the-differentiable-viewpoint)，第 3–5 节（Sard 定理、模 2 度、整数度）；MIT [Geometry of Manifolds: Parametric Transversality](https://math.mit.edu/classes/18.965/2014FA/class3.pdf)，第 1 节（用参数投影判别横截）。
+
+对照阅读：Lee 同书 “Vector Bundles” 一章；Ana Cannas da Silva，[Lectures on Symplectic Geometry](https://link.springer.com/book/10.1007/978-3-540-45330-7)，§6.2 与该讲的管状邻域习题（一般法丛及欧氏特例）。
+
+对照阅读：John Milnor，[Morse Theory](https://press.princeton.edu/books/paperback/9780691080086/morse-theory)，第 2–3 节（非退化临界点、Morse 引理与临界值之间的子水平集）。

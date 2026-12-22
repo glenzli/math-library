@@ -59,6 +59,16 @@
       "title": "第九章　Sobolev 嵌入与 Poincaré 不等式"
     },
     {
+      "id": "traces-and-compactness-on-the-cube",
+      "file": "10_traces_and_compactness_on_the_cube.md",
+      "title": "第十章　立方体上的边界迹与紧性"
+    },
+    {
+      "id": "lax-milgram-and-weak-elliptic-problems",
+      "file": "11_lax_milgram_and_weak_elliptic_problems.md",
+      "title": "第十一章　Lax–Milgram 定理与高维椭圆弱解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

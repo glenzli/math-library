@@ -34,6 +34,16 @@
       "title": "第四章　给结图的弧做三着色"
     },
     {
+      "id": "kauffman-bracket-and-jones",
+      "file": "05_kauffman_bracket_and_jones.md",
+      "title": "第五章　Kauffman 括号与 Jones 多项式"
+    },
+    {
+      "id": "adequacy-and-alternating-crossing-number",
+      "file": "06_adequacy_and_alternating_crossing_number.md",
+      "title": "第六章　状态跨度与交替结图的最少交叉数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -12,10 +12,13 @@
 4. [怎样从零点和极点读出亚纯函数的次数](04_meromorphic_functions_local_orders.md)
 5. [黎曼球面上的除子](05_divisors_on_riemann_sphere.md)
 
+6. [亚纯微分、留数与典范除子](06_meromorphic_differentials_and_residues.md)
+7. [周期与单值原函数](07_periods_and_single_valued_primitives.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第六章从换图公式建立微分的阶与留数，用分歧公式计算典范次数；第七章用周期解释单值原函数和复环面上的全局阻碍。后续可以引入一般紧曲面上的 Riemann–Roch 定理和全纯微分空间的维数。

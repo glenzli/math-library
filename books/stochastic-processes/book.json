@@ -44,6 +44,16 @@
       "title": "第六章　有限链的回返与再生计数"
     },
     {
+      "id": "reversible-spectral-gap-and-mixing",
+      "file": "07_reversible_spectral_gap_and_mixing.md",
+      "title": "第七章　可逆链的谱间隙与混合"
+    },
+    {
+      "id": "conductance-and-cheeger-bounds",
+      "file": "08_conductance_and_cheeger_bounds.md",
+      "title": "第八章　瓶颈、导通率与 Cheeger 界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -667,3 +667,126 @@ $$
 命题 6.2 给出的几何尾界保证 $\sum_{j\ge0}j\,\mathbb P_a(T>j)<\infty$：按每 $L$ 项分块，这个和至多为 $L^2\sum_{k\ge0}(k+1)(1-\varepsilon)^k$。因此上式中的二阶矩有限。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 因 $\pi J=\pi$，有 $\pi P=\pi$。而
+$$
+\pi(x)P(x,y)=(1-a)\pi(x)\mathbf1_{\{x=y\}}+a\pi(x)\pi(y)
+$$
+对称，故细致平衡成立。$a>0$ 且 $\pi$ 处处正，链不可约。算子 $Jf=(\pi f)\mathbf1$，在常函数空间上为恒等，在中心化子空间上为零。因此 $P$ 在两个子空间上的特征值分别是 $1$ 与 $1-a$，且后一值非负，所以 $\gamma=\gamma_{\mathrm{abs}}=a$。对任意出发点 $x$，有
+$$
+\delta_xP^n-\pi=(1-a)^n(\delta_x-\pi).
+$$
+这由 $\delta_xJ=\pi$ 得递推后直接归纳。取总变差并最大化，得到 $d(n)=(1-a)^n(1-\pi_{\min})$（$n=0$ 时第一因子为 $1$）。若 $a=1$，一步以后已精确平稳。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 因每步必跨部，从 $\pi$ 开始时，一步后在 $A$ 的概率就是初始在 $B$ 的概率 $\pi(B)$；由平稳性，这又等于 $\pi(A)$，故各为 $1/2$。令 $f=\mathbf1_A-\mathbf1_B$，则 $Pf=-f$ 且 $\pi f=0$，所以 $-1$ 是非常数特征值。普通间隙由不可约性和命题 7.1 为正，但 $\rho=1$，由定理 7.4 不混合。
+
+令 $\widetilde P=(I+P)/2$。同一个特征基上的特征值变为 $(1+\lambda_j)/2$，全落在 $[0,1]$。所以 $\widetilde P$ 的普通间隙为 $1-(1+\lambda_2)/2=\gamma/2$，绝对间隙也等于 $\gamma/2$。加入停留不仅改变时间尺度，还去掉了特征值 $-1$ 引起的逐步换号。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 在中心化特征基 $(v_j)_{j\ge2}$ 上写 $f=\sum_{j\ge2}a_jv_j$。因为 $1-\lambda_j\ge1-\lambda_2=\gamma>0$，中心化解必为
+$$
+h=\sum_{j\ge2}\frac{a_j}{1-\lambda_j}v_j .
+$$
+该表达式也直接验证方程和中心化，因此唯一。由正交性，
+$$
+\|h\|_{2,\pi}^2=\sum_{j\ge2}\frac{a_j^2}{(1-\lambda_j)^2}
+\le \gamma^{-2}\|f\|_{2,\pi}^2 .
+$$
+对 $f=v_2$ 取到等号。周期性可能使 $P^n f$ 来回换号，例如 $\lambda_j=-1$，这时不能用 $\sum_{n\ge0}P^n f$ 的普通收敛来保证存在性；但该特征值在 $I-P$ 上变为 $2$，仍可除。因此有限维的中心化求逆不要求链混合。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** $\pi=(1/3,1/3,1/3)$ 由对称性平稳。直接相乘，$v=(1,0,-1)$ 与 $w=(1,-2,1)$ 分别对应特征值 $3/4$ 与 $1/4$，加上常函数的特征值 $1$，给出全部谱。矩阵对称，故同一向量转置作分布行向量的差时也按相应倍率演化。
+
+从左端出发，初始分布与 $\pi$ 的差为 $\tfrac12v+\tfrac16w$（此处将两个向量作行向量）。记 $r=(3/4)^n$、$s=(1/4)^n$，则第 $n$ 步误差向量为
+$$
+(r/2+s/6,\ -s/3,\ -r/2+s/6).
+$$
+因 $0<s\le r$，只有第一项为正，总变差为 $r/2+s/6$。从右端出发由反射对称得到同一结果。从中站出发，初始差为 $-w/3$，总变差为 $2s/3$。相减得到端站的距离大出 $(r-s)/2\ge0$，所以 $d(n)=\frac12(3/4)^n+\frac16(1/4)^n$；$n=0$ 时两种出发距离相同，之后端站较远。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 由定义，$\chi^2(\mu\mid\pi)=\|h_\mu\|_{2,\pi}^2$，且 $h_{\mu P^n}=P^n h_\mu$。在中心化子空间上，命题 7.1 的特征展开表明 $\|P^n h_\mu\|_{2,\pi}\le\rho^n\|h_\mu\|_{2,\pi}$，给出所求上界。
+
+选非零中心化特征函数 $v$，特征值 $\lambda$ 的绝对值等于 $\rho$。取足够小的实数 $c\ne0$，使 $1+cv(x)>0$ 对每个状态成立，定义 $\mu(x)=\pi(x)(1+cv(x))$。由于 $\pi v=0$，它确实是概率分布且不同于 $\pi$，而 $h_\mu=cv$。故分子分母之比恰为 $\lambda^{2n}=\rho^{2n}$（$n=0$ 时等于 $1$）。若 $\rho=0,n\ge1$，所有这些比较都为零，结论一样成立。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 在两状态上解 $\pi(0)a=\pi(1)b$ 与总质量为一，得 $\pi=(b/(a+b),a/(a+b))$，且细致平衡成立。特征值为 $1,1-a-b$，所以普通谱间隙 $\gamma=a+b$。若 $a\ge b$，状态 $0$ 的质量不超过一半，故 $\Phi=a$；若 $a\le b$，状态 $1$ 的质量不超过一半，故 $\Phi=b$。相等时两单点都可取，得到同一个流量比。因此 $\Phi=\max(a,b)$，而 $a=b$ 时确有 $\gamma=a+b=2\Phi$。这里计算的是普通间隙，允许 $a+b>1$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 此链对称，$\pi$ 均匀。环上任意非空真子集至少有两条边跨越边界：沿环走一周，既要离开又要返回。每条无向边的单向平稳流量为 $1/(4N)$。取连续的 $\lfloor N/2\rfloor$ 个点便恰有两条边跨越，故
+$$
+\Phi=\frac1{2\lfloor N/2\rfloor}.
+$$
+将状态编号为模 $N$ 的整数，$f_k(j)=e^{2\pi i kj/N}$（$0\le k<N$）由几何和公式正交，形成复值状态函数空间的一组基。直接代入 $P$，得特征值
+$$
+\lambda_k=\tfrac12+\tfrac14e^{2\pi i k/N}+\tfrac14e^{-2\pi i k/N}
+=\tfrac12+\tfrac12\cos(2\pi k/N).
+$$
+若只用实函数，可取这些模式的实部、虚部，所得实矩阵的特征值不变。除 $k=0$ 外，最大值出现在 $k=1,N-1$。故 $\gamma=\sin^2(\pi/N)$。Cheeger 下界为 $1/(8\lfloor N/2\rfloor^2)$，与精确间隙有同样的 $N^{-2}$ 量级，因为在 $[0,\pi/2]$ 上 $2u/\pi\le\sin u\le u$。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 自环在式（7.1）中没有贡献，逐条边的假设给出 $\mathcal E_P(f,f)\ge c\mathcal E_K(f,f)$。两链使用相同的方差分母，故取式（7.2）的最小值得 $\gamma(P)\ge c\gamma(K)$。对任意非空 $A$ 且 $\pi(A)\le1/2$，跨界边都是非自环边，故 $Q_P(A,A^c)\ge cQ_K(A,A^c)$。除以相同的 $\pi(A)$ 再取最小，得到 $\Phi(P)\ge c\Phi(K)$。
+
+当 $P=(1-a)I+aK$，每条非自环边的权重都恰被乘以 $a$。因此每个 Dirichlet 商与每个区域导通率都恰乘 $a$，得到 $\gamma(P)/\gamma(K)=\Phi(P)/\Phi(K)=a$，两分母在不可约情形为正。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 该链对称，平稳分布均匀。任一允许的 $A$ 至多有两站，且至少一条跨界边的转移概率不小于 $\varepsilon$，故 $Q(A,A^c)/\pi(A)\ge\varepsilon/2$。取 $A=\{1,2\}$，恰跨越中央一条边，故 $\Phi=\varepsilon/2$。
+
+记 $L=I-P$。反射将 $1,2,3,4$ 倒置。偶子空间的向量形如 $(u,v,v,u)$，此时中央边没有值差，$L$ 在 $(u,v)$ 上作用为 $(\tfrac14(u-v),\tfrac14(v-u))$，其特征值是 $0,1/2$。奇子空间的向量形如 $(u,v,-v,-u)$，其作用矩阵为
+$$
+\begin{pmatrix}1/4&-1/4\\-1/4&1/4+2\varepsilon\end{pmatrix}.
+$$
+两个特征值为 $1/4+\varepsilon\pm\sqrt{1/16+\varepsilon^2}$。较小值为正，因为 $(1/4+\varepsilon)^2>1/16+\varepsilon^2$；它至多为 $\varepsilon\le1/4$，故比偶子空间的 $1/2$ 小，也比奇子空间的另一值小。因此
+$$
+\gamma=\tfrac14+\varepsilon-\sqrt{1/16+\varepsilon^2}.
+$$
+下界用 $\sqrt{1/16+\varepsilon^2}\le1/4+2\varepsilon^2$，这可由对两个非负量直接平方得到。于是 $\gamma\ge\varepsilon-2\varepsilon^2\ge\varepsilon/2$，上界已由根号不小于 $1/4$ 得出。此例中实际间隙与 $\Phi$ 同阶，Cheeger 的平方下界不一定给出正确的量级。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 记 $\nu=\pi(\cdot\mid A)$。在证明式（8.2）时，真正控制的是跨界事件首次发生的概率，而不仅仅是第 $n$ 步落在 $A^c$。在平稳链上，事件 “$X_0\in A$ 且前 $n$ 步内退出” 包含于 $n$ 个一步跨界事件的并。因此其概率至多为 $nQ(A,A^c)$；对 $X_0\in A$ 条件化后得到
+$$
+\Pr_\nu(N\le n)\le n\Phi(A),\qquad
+\Pr_\nu(N>n)\ge (1-n\Phi(A))_+ .
+$$
+由正整数值等待时间的尾和公式（逐点 $N=\sum_{n\ge0}\mathbf1_{\{N>n\}}$，再用单调收敛），
+$$
+\mathbb E_\nu N\ge\sum_{n\ge0}(1-n\Phi(A))_+
+\ge\int_0^\infty(1-t\Phi(A))_+\,dt
+=\frac1{2\Phi(A)} .
+$$
+积分比较使用被积函数单调不增。若只知道第 $n$ 步在 $A^c$ 的概率，会漏掉退出后又回到 $A$ 的路径，不能直接推出这个首退时间估计。
+
+</div>

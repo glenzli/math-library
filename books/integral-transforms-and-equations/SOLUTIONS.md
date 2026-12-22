@@ -97,3 +97,142 @@ $$
 若 $s\le\lambda$，则当 $t\ge |c|+1$ 时，$c+t\ge 1$ 且 $e^{(\lambda-s)t}\ge 1$。因此被积函数 $(c+t)e^{(\lambda-s)t}$ 在该半轴上不小于 $1$，尾积分趋于 $+\infty$。无论初值 $c$ 取什么实数，原积分都恰在 $s>\lambda$ 时收敛。
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** $K_1(t,s)=1$。若 $K_n(t,s)=(t-s)^{n-1}/(n-1)!$，则
+$$
+K_{n+1}(t,s)=\int_s^t\frac{(r-s)^{n-1}}{(n-1)!}\,dr
+=\frac{(t-s)^n}{n!}.
+$$
+因此对所有 $n\ge1$ 公式成立，且 $R_\lambda(t,s)=\lambda e^{\lambda(t-s)}$。当 $\lambda=0$，方程立即给出 $u(t)=t$。当 $\lambda\ne0$，命题 2.5 给出
+$$
+u(t)=t+\lambda\int_0^t e^{\lambda(t-s)}s\,ds
+=\frac{e^{\lambda t}-1}{\lambda},
+$$
+最后一式可对积分分部积分得到。这个解满足 $u(0)=0$、$u'=1+\lambda u$，也是将原积分方程求导后的初值问题。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 对每个 $n\ge1$ 猜测
+$$
+K_n(t,s)=t\,\frac{\bigl((t^2-s^2)/2\bigr)^{n-1}}{(n-1)!}.
+$$
+$n=1$ 时是原核。由递推式，第 $n+1$ 个核等于
+$$
+\int_s^t t r \frac{\bigl((r^2-s^2)/2\bigr)^{n-1}}{(n-1)!}\,dr
+=t\,\frac{\bigl((t^2-s^2)/2\bigr)^n}{n!}.
+$$
+因此归纳完成，且 $R_\lambda(t,s)=\lambda t e^{\lambda(t^2-s^2)/2}$。代 $f=1$ 得
+$$
+u(t)=1+\lambda t e^{\lambda t^2/2}\int_0^t e^{-\lambda s^2/2}\,ds.
+$$
+另一方面，$y'=u=1+\lambda t y$、$y(0)=0$。乘上积分因子 $e^{-\lambda t^2/2}$ 后，左边变成 $(e^{-\lambda t^2/2}y)'$，积分给出 $y=e^{\lambda t^2/2}\int_0^t e^{-\lambda s^2/2}\,ds$，再取 $u=1+\lambda t y$ 就回到同一结果。沿着 $t-s$ 固定的一条线，核 $t$ 一般仍变化，所以它不是卷积核。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** 对 $A=I-\lambda V$，$Au=f$，而 $r=f-Av=A(u-v)$。由定理 2.3 的逆范数界，
+$$
+\|v-u\|_\infty\le e^{|\lambda|\|K\|_\infty T}\|r\|_\infty .
+$$
+令 $v=\widetilde u$，由 $\widetilde u=f+\lambda\widetilde V\widetilde u$ 知 $r=\lambda(V-\widetilde V)\widetilde u$。积上长度至多 $T$，所以
+$$
+\|r\|_\infty\le |\lambda| T\epsilon\,\|\widetilde u\|_\infty
+\le|\lambda|T\epsilon\,e^{|\lambda|\|\widetilde K\|_\infty T}\|f\|_\infty .
+$$
+把两界相乘，得到 $\|\widetilde u-u\|_\infty\le|\lambda| T\epsilon e^{|\lambda|T(\|K\|_\infty+\|\widetilde K\|_\infty)}\|f\|_\infty$。不需要假设 $\epsilon$ 很小才有解；小 $\epsilon$ 只用来让误差界变小。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 直接积分，
+$$
+(f*g)(t)=\int_0^t (t-r)e^{-r}\,dr=t-1+e^{-t}.
+$$
+对 $s>0$，卷积公式得到 $\mathcal L(f*g)(s)=1/(s^2(s+1))$；使用命题 2.8 时，$t$ 的指数上界可以取任意正的指数，从而可选得比 $s$ 小。直接变换也得
+$$
+\frac1{s^2}-\frac1s+\frac1{s+1}=\frac{1}{s^2(s+1)}.
+$$
+对于 $t\ge2$，$t-1+e^{-t}\ge t/2$。若 $s\le0$，变换的被积函数 在该范围内至少是 $t/2$，故积分发散。所以实收敛范围恰是 $s>0$。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 乘上 $e^t$ 得 $v=1+\lambda\int_0^t v(r)\,dr$，所以 $v'=\lambda v$、$v(0)=1$，从而 $u(t)=e^{(\lambda-1)t}$。反代同样核对了初值对应的积分方程。另一方面，取变换后
+$$
+\mathcal Lu(s)=\frac{1/(s+1)}{1-\lambda/(s+1)}=\frac1{s+1-\lambda}
+$$
+在充分大的 $s$ 成立，与该解的变换相同；可用引理 2.9 验证其唯一性。真解的变换积分是 $\int_0^\infty e^{-(s+1-\lambda)t}dt$，故实际收敛范围是 $s>\lambda-1$。取 $a=b=-1$、$M_g=1$，定理 2.10 的充分范围为 $s>-1+|\lambda|$，$\lambda\ge0$ 时两者相同，$\lambda<0$ 时充分范围比实际范围窄。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 令 $d=\int_0^1u(t)\,dt$。则方程是 $u=f+\lambda d$，积分得 $(1-\lambda)d=\int_0^1 f$。对 $f(x)=x$，右边为 $1/2$，所以 $\lambda\ne1$ 时唯一解为 $u(x)=x+\lambda/[2(1-\lambda)]$，$\lambda=1$ 时标量方程矛盾，因而无解。改用 $f(x)=x-1/2$ 后，$\lambda=1$ 时任意 $d\in\mathbb R$ 均可，全部解为 $u=x-1/2+d$。齐次空间是常数函数，与它正交要求 $\int_0^1u=0$，所以唯一正交解为 $u=x-1/2$。这个核的算子满足 $\mathcal K^2=\mathcal K$；在 $[0,1]$ 上其幂的范数不会像 Volterra 算子那样按阶乘变小。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** $\mathcal Ku=\int_0^1 u(t)\,dt+x\int_0^1 tu(t)\,dt$，所以像落在 $E=\operatorname{span}\{1,x\}$ 中。若 $Au=0$ 且 $u\ne0$，则 $\lambda\ne0$ 且 $u=\lambda\mathcal Ku$ 属于 $E$。在基底 $(1,x)$ 下，$\mathcal K|_E$ 的矩阵为
+$$
+B=\begin{pmatrix}1&1/2\\1/2&1/3\end{pmatrix}.
+$$
+其迹为 $4/3$，行列式为 $1/12$，两个特征值为 $\mu_\pm=(4\pm\sqrt{13})/6$，皆为正。齐次方程有非零解当且仅当 $\lambda=1/\mu_+$ 或 $1/\mu_-$。
+
+核对称，所以在共振参数需 $f$ 与相应的齐次空间正交。设对应特征函数是 $\alpha+\beta x$，由矩阵第一行知 $\alpha+\beta/2=\mu_\pm\alpha$。若 $\alpha=0$，第一行迫使 $\beta=0$，因此 $\alpha\ne0$，且 $\int_0^1(\alpha+\beta x)\,dx=\mu_\pm\alpha\ne0$。故 $f(x)=1$ 在这两个参数下都不满足相容条件，无解。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 直接代入，
+$$
+K^2u=\phi\langle\psi,\phi\rangle\langle\psi,u\rangle=0.
+$$
+因此 $(I-\lambda K)(I+\lambda K)=(I+\lambda K)(I-\lambda K)=I$，逆恰为 $I+\lambda K$，对任意 $\lambda$ 成立。例子中 $\int_0^1(x-1/2)\,dx=0$，故满足假设，而 $K1=x-1/2\ne0$。由 Cauchy–Schwarz 不等式，$\|K\|=\|\phi\|_2\|\psi\|_2$，等号可取 $u=\psi/\|\psi\|_2$ 验证。在本例该值为 $1/\sqrt{12}$，所以 $|\lambda|>\sqrt{12}$ 时 $\|\lambda K\|>1$，方程仍有唯一解。$\|\lambda K\|<1$ 只是普通 Neumann 级数收敛的一种充分条件，而这里级数因 $K^2=0$ 直接截断。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 连续核在紧正方形上均匀连续，故 $\|K_j-K\|_\infty\to0$。$K_j$ 可以写成有限和 $\sum_{i,l}a_{il}\mathbf 1_{I_i}(x)\mathbf 1_{J_l}(t)$，其中 $I_i,J_l$ 是网格区间，因此 $\mathcal K_j u$ 位于由有限个 $\mathbf 1_{I_i}$ 张成的空间。与命题 3.2 的估计同样，$\delta_j:=\|\mathcal K_j-\mathcal K\|_{H\to H}\le T\|K_j-K\|_\infty\to0$。
+
+令 $B=\|A^{-1}\|$；该值有限，因为定理 3.4 对可逆的 $A$ 给出全空间的逆范数界。分解
+$$
+A_j=A\bigl(I-\lambda A^{-1}(\mathcal K_j-\mathcal K)\bigr)
+$$
+可见当 $\theta_j=|\lambda| B\delta_j<1$ 时，第二个因子有收敛的 Neumann 逆且逆范数不超过 $(1-\theta_j)^{-1}$。故 $\|A_j^{-1}\|\le B/(1-\theta_j)$。写 $u=A^{-1}f$、$u_j=A_j^{-1}f$，则
+$$
+u_j-u=A_j^{-1}(A-A_j)u,\qquad
+\|u_j-u\|_2\le\frac{|\lambda|B\delta_j}{1-\theta_j}\|u\|_2\longrightarrow0.
+$$
+右端还可用 $\|u\|_2\le B\|f\|_2$ 改写为只含输入的界。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 写 $w=\mathcal Ku$。当 $t\le x$，核为 $t(1-x)$；当 $t\ge x$，核为 $x(1-t)$，故
+$$
+w(x)=(1-x)\int_0^x t u(t)\,dt+x\int_x^1(1-t)u(t)\,dt.
+$$
+对 $u\in L^2[0,1]$，两积分都是绝对连续函数。求导时两个来自移动积分端点的项互相抵消，得到
+$$
+w'(x)=-\int_0^x t u(t)\,dt+\int_x^1(1-t)u(t)\,dt,\qquad w''(x)=-u(x)
+$$
+最后一个等式几乎处处成立，并且 $w(0)=w(1)=0$。若 $\mathcal Ku=0$，连续代表 $w$ 处处为零，于是 $u=-w''=0$ 几乎处处，证得单射。
+
+对 $u_n(x)=\sqrt2\sin(n\pi x)$，函数 $u_n/(n\pi)^2$ 也满足 $w''=-u_n$ 及两个零端点条件；差的二阶导数为零、端点也为零，故两函数相同。由 $\|u_n\|_2=1$，得到 $\|\mathcal Ku_n\|_2=(n\pi)^{-2}\to0$。若其值域上的逆有界，就应有某个常数 $D$ 使 $1=\|u_n\|_2\le D\|\mathcal Ku_n\|_2$ 对每个 $n$ 成立，矛盾。这只用到一列具体输入，没有用正弦系的完备性。
+
+</div>

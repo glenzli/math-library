@@ -192,3 +192,149 @@ $$
 这个压强在 $S=2$ 时为 $4/V^2+2e^{-V}$，对每个 $V>0$ 都与新增要求相差 $e^{-V}$。已满足第一条压强数据的候选函数是唯一的，因此两条数据不能同时相容。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1　题解。** 给定压强的温度偏导为 $\kappa/V$。定理 3.2 给出 $E_V=T(\kappa/V)-p=a/V^2$。再用定容热容 $C=E_T$，沿两个坐标积分，得到
+$$
+E(T,V)-E(T_0,V_0)=C(T-T_0)+a(1/V_0-1/V).
+$$
+因此 $dE+p\,dV=C\,dT+(\kappa T/V)\,dV$：内能微分的 $a/V^2$ 正好抵消压强中的 $-a/V^2$。除以 $T$ 再积分，
+$$
+S(T,V)-S(T_0,V_0)=C\log(T/T_0)+\kappa\log(V/V_0).
+$$
+附加压强项改变了内能和体积功，但在这种相容模型里没有改变熵差。计算仅在题给的状态矩形内用到，不必将该压强假设延伸到其他状态。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2　题解。** 对理想气体，$E$ 只依赖温度。定容热容给出 $u'=C_0+\nu T$，故
+$$
+E-E_0=C_0(T-T_0)+\tfrac{\nu}{2}(T^2-T_0^2).
+$$
+再由命题 3.3，
+$$
+S-S_0=C_0\log(T/T_0)+\nu(T-T_0)+\kappa\log(V/V_0).
+$$
+因为沿可逆支路的热量变化率是 $T$ 乘熵变化率，$T>0$ 使可逆绝热等价于恒熵（与命题 3.4 的证明相同，并不依赖热容恒定）。于是隐式方程为
+$$
+C_0\log(T/T_0)+\nu(T-T_0)=-\kappa\log(V/V_0).
+$$
+左边的温度导数是 $C_0/T+\nu>0$，连续严格递增，并在 $T\downarrow0$、$T\uparrow\infty$ 分别趋于 $-\infty,+\infty$。因此对每个有限正 $V$ 对应唯一有限正温度；增大 $V$ 会令右边严格下降，解 $T$ 也严格下降。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3　题解。** 令 $R=V_2/V_1>1$。等温段能量差为零，热等于体积功。定容段体积功为零，热等于内能差。所以依次有
+$$
+Q_1=\kappa T_H\log R,\quad Q_2=C(T_L-T_H),\quad
+Q_3=-\kappa T_L\log R,\quad Q_4=C(T_H-T_L).
+$$
+其和为 $\kappa(T_H-T_L)\log R>0$。整个循环内能回到原值，故净作功也等于这个正数；它也是两个等温功的和。将各段热一形式除以沿途温度再积分，各段依次给出
+$$
+\kappa\log R,\quad C\log(T_L/T_H),\quad
+-\kappa\log R,\quad C\log(T_H/T_L).
+$$
+四者和为零，正好等于回到原状态的熵差。定容段温度在变，不能把该段热量除以某个端点温度来得到这个积分。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4　题解。** $C=\kappa$ 时，绝热线给出 $T_1=T_0/2$，且指数 $\gamma=2$，故 $p_1=p_0/4$。由命题 3.4，
+$$
+W_{\mathrm{ad}}=C(T_0-T_1)=\kappa T_0/2.
+$$
+等温支路末温是 $T_0$，末压是 $p_0/2$，故等温末压高于绝热末压。等温功 $W_{\mathrm{iso}}=\kappa T_0\log2$。因 $1/x>1/2$ 对 $1\le x<2$ 成立，积分得到 $\log2>1/2$，所以等温支路的功也更大。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5　题解。** 在 $T,V$ 坐标中，乘上因子得到
+$$
+f(T)\delta Q_{\mathrm{rev}}=Cf(T)\,dT+\frac{\kappa T f(T)}V\,dV .
+$$
+第一个系数的体积偏导为零，第二个系数的温度偏导为 $\kappa(Tf'(T)+f(T))/V$。由开矩形上的恰当性判据，这个一形式恰当当且仅当 $(Tf(T))'=0$，亦即 $f(T)=A/T$，其中 $A$ 是任意实常数；若还要求因子严格正，则 $A>0$。反过来，这时一形式就是 $A\,dS$。
+
+给定题中的 $g$，取原函数 $B(s)=\int_0^s g(t)\,\mathrm dt$。链式法则给出 $d(B\circ S)=g(S)\,dS=(g(S)/T)\delta Q_{\mathrm{rev}}$，故它也是恰当一形式。一般的 $g(S(T,V))/T$ 依赖 $V$，例如 $g(s)=s$ 时熵中的 $\kappa\log(V/V_0)$ 不能消掉，所以没有违反前一部分对只依赖 $T$ 的因子的刻画。恰当性本身不负责决定物理熵与温标的归一方式。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1　题解。** 求导有
+$$
+T=5+2x+y,\qquad p=5-x-3y,\qquad
+a=2,\ b=1,\ c=3,\ D_U=5.
+$$
+由于 $x,y\in(-1,1)$，所以 $T>2$、$p>1$；并且 $a,D_U>0$，满足所需稳定性。参考点 $x=y=0$ 处，$T=5,V=1$，用定理 4.3 得
+$$
+C_V=5/2,\qquad C_p=3,\qquad \alpha=-1/5,\qquad \chi_T=2/5.
+$$
+求 $(6,4)$ 的状态就是解 $2x+y=1$、$x+3y=1$，得 $x=2/5,\ y=1/5$，即 $(S,V)=(7/5,6/5)$，确在域内。该点的内能为 $1+(8+4+3)/50=13/10$，因此
+$$
+G(6,4)=13/10-6(7/5)+4(6/5)=-23/10.
+$$
+由定理 4.2，这个驻点给出唯一最小值。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2　题解。** $T=u'(S)>0$，而
+$$
+p=A\eta V^{-\eta-1}>0,\quad a=u''(S)>0,\quad b=0,\quad
+c=A\eta(\eta+1)V^{-\eta-2}>0,
+$$
+故 $D_U=ac>0$。$\chi_T=a/(VD_U)=1/(Vc)=1/[(\eta+1)p]$。由 $b=0$，$\alpha=0$、$C_p-C_V=0$。物理量上，固定 $p$ 就固定了 $V=(A\eta/p)^{1/(\eta+1)}$，而可以通过改变 $S$ 来改变 $T=u'(S)$；压强虽为正，相应体积却没有因升温而变化。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3　题解。** 记 $B=V^2/2-4V$。只需最小化 $e^S-TS$，其导数 $e^S-T$ 随 $S$ 严格递增。若 $0<T\le1$，它在允许的 $S$ 内恒正，下确界由 $S\downarrow0$ 达到极限 $1$、但域内取不到。若 $T\ge e$，导数在域内恒负，下确界是 $S\uparrow1$ 时的 $e-T$，仍取不到。若 $1<T<e$，导数在 $S=\log T$ 由负变正，唯一最小值是 $T-T\log T$。于是下确界为
+$$
+B+\begin{cases}
+1,&0<T\le1,\\
+T(1-\log T),&1<T<e,\\
+e-T,&T\ge e .
+\end{cases}
+$$
+实际对应内部状态的区域只有 $(T,V)\in(1,e)\times(1,2)$；两个端值的下确界也不能当作一个域内状态。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4　题解。** 在 $S$ 不变时，$dp=-c\,dV$，因此 $\chi_S=1/(Vc)>0$。与定理 4.3 比较得
+$$
+\frac{\chi_S}{\chi_T}=\frac{1/(Vc)}{a/(VD_U)}
+=\frac{D_U}{ac}=\frac{T/a}{Tc/D_U}=\frac{C_V}{C_p}.
+$$
+因 $D_U=ac-b^2\le ac$，比值不超过 $1$。对于常热容理想气体，固定熵的压强曲线满足 $p/p_0=(V/V_0)^{-\gamma}$，$\gamma=1+\kappa/C$。在该曲线上求导，$(\partial p/\partial V)_S=-\gamma p/V$，所以 $\chi_S=1/(\gamma p)$。等温下 $\chi_T=1/p$，故比值是 $1/\gamma=C/(C+\kappa)$，与两种热容比值一致。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5　题解。** $S$ 部分的一阶导为 $2+4S^3$，在所给区间内正且严格递增，故该部分严格凸。$V$ 部分二阶导为 $1$，也严格凸；任意两个不同的全状态至少有一个坐标不同，所以其和严格凸。Hessian 是对角阵，两个对角元是 $12S^2$ 与 $1$，在 $S=0$ 时并非正定。
+
+当 $|T-2|<1/2$，驻点方程 $2+4S^3=T$ 在域内有唯一解
+$$
+S_*=\sqrt[3]{(T-2)/4}.
+$$
+严格凸性保证驻点是唯一最小值。令 $B(V)=(V-2)^2/2-2(V-2)$，将 $2-T=-4S_*^3$ 代入，
+$$
+F(T,V)=B(V)-3S_*^4
+=B(V)-3\left(\frac{|T-2|}{4}\right)^{4/3}.
+$$
+在 $T=2$，一阶导为 $0$；在邻近的其他 $T$，由显式式子可求出一阶导为 $-S_*$。因此 $F_T(2+h,V)$ 与 $F_T(2,V)$ 的差商是 $-4^{-1/3}|h|^{-2/3}$，趋于 $-\infty$，不存在有限的二阶导数。唯一极小值可以在严格凸但 Hessian 退化时保留，可微逆映射和二阶响应却可能失效。
+
+</div>

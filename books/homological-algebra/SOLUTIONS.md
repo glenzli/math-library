@@ -328,3 +328,89 @@ $$
 **解答 13.4**　对每个 $j\in\mathbb Z$，将两项分解 $Q_j$ 放在 $j-1,j$ 次，在 $j$ 次取商映射到 $X^j$。令 $P=\bigoplus_j Q_j$。先加入各份 $Q_j$ 的 $j$ 次生成元，再加入各份的 $j-1$ 次生成元，得到半自由过滤。每份 $Q_j$ 仅在 $j$ 次有上同调 $\mathbb Z/\ell$，故直和到 $X$ 的映射为拟同构。内部 Hom 的第 $n$ 次在 $P^{-n}$ 上取值。这个模由 $Q_{-n}$ 的末项与 $Q_{1-n}$ 的首项各贡献一份 $\mathbb Z$，所以 Hom 的各次项为 $(\mathbb Z/\ell)^2$。其微分由乘 $\ell$ 的箭头诱导，在目标中为零。因此每次上同调均为 $(\mathbb Z/\ell)^2$。
 
 </div>
+
+## 第十四章
+
+<div data-mb-solution="ha-telescope-pruefer-solution" data-mb-for="ha-telescope-pruefer">
+
+**解答 14.1**　将第 $n$ 层的 $[a]\in\mathbb Z/2^{n+1}$ 送到 $a/2^{n+1}+\mathbb Z$。改变代表元只增加一个整数，所以上式良定义。下一层把 $a$ 送到 $2a$，而 $2a/2^{n+2}=a/2^{n+1}$，故各层公式相容。每个 $\mathbb Z[1/2]/\mathbb Z$ 中的元素可取这种形式，所以直极限到商群的映射满。若一个代表的像为零，则 $a/2^{n+1}$ 是整数，故 $a$ 已在该层模 $2^{n+1}$ 时为零，映射单射。由定理 14.4，望远镜的上同调是逐次直极限的上同调。后者只在零次有一项，就是所求的商群。
+
+</div>
+
+<div data-mb-solution="ha-telescope-nilpotent-shift-solution" data-mb-for="ha-telescope-nilpotent-shift">
+
+**解答 14.2**　对每个 $n$，$\sigma^m\iota_n$ 等于 $\iota_{n+m}$ 复合那 $m$ 张箭头的乘积，所以为零。因各 $\iota_n$ 的像生成直和，$\sigma^m=0$。有限和 $\sum_{j=0}^{m-1}\sigma^j$ 是链映射，左右与 $1-\sigma$ 相乘都等于 $1-\sigma^m=1$。因此 $\operatorname{Cone}(1-\sigma)$ 与 $\operatorname{Cone}(1)$ 同构（在锥的第二分量用 $1-\sigma$ 识别），后者由定理 14.4 证明中的 $h(y,x)=(0,y)$ 收缩。
+
+若只知道各箭头在上同调上为零，仍有 $\varinjlim H^j(X_n)=0$，因为每个元素走一步就成为零。由定理 14.4，望远镜无环；此时不能从给定假设推出 $\sigma$ 在复形层面幂零，所以前一段给出的链层可逆性与收缩公式不适用。
+
+</div>
+
+<div data-mb-solution="ha-telescope-localization-ext-solution" data-mb-for="ha-telescope-localization-ext">
+
+**解答 14.3**　由例 14.5，望远镜在导出范畴中同构于 $\mathbb Z[1/2][0]$。对 $Y=\mathbb Z[0]$，$\operatorname{Hom}_{D(\mathbb Z)}(X_n,Y)=\mathbb Z$，前合成转移乘二仍为乘二，故右端是第 13.3 节的零逆极限。左端塔的每一项 $\operatorname{Hom}_{D(\mathbb Z)}(\mathbb Z[1],\mathbb Z[0])$ 为零，因为将源移位移到目标后，它是 $\mathbb Z[0]$ 到 $\mathbb Z[-1]$ 的 Hom，而后者的零次上同调为零。故第一个 Hom 为零。
+
+对 $Y=\mathbb Z[1]$，右端塔每项是 $\operatorname{Hom}_{D(\mathbb Z)}(\mathbb Z[0],\mathbb Z[1])=0$。左端的塔各项是 $\operatorname{Hom}_{D(\mathbb Z)}(\mathbb Z[1],\mathbb Z[1])=\mathbb Z$，转移仍乘二。第 13.3 节给出它的 $R^1\varprojlim$ 为 $\mathbb Z_2/\mathbb Z$，故第二个 Hom 为 $\mathbb Z_2/\mathbb Z$。由第九章中 Ext 的导出范畴解释，这就是 $\operatorname{Ext}^1_\mathbb Z(\mathbb Z[1/2],\mathbb Z)$。虽然每一层都是自由模，跨层的相容性仍产生了一个扩张群。
+
+</div>
+
+<div data-mb-solution="ha-telescope-infinite-free-not-compact-solution" data-mb-for="ha-telescope-infinite-free-not-compact">
+
+**解答 14.4**　取 $Y_n=R[0]$，则逐次直和就是 $F$，且它代表导出范畴的余积。$F$ 作为零次自由模是有界投射复形；故从 $F$ 到 $F$ 或到 $Y_n$ 的导出态射都是普通模同态（度零链映射，不存在能改变它的同伦）。自然映射左侧的任何元素只在有限多个 $n$ 上有非零分量。因此其像作为 $F\to F$ 的线性映射，像落在相应的有限直和中。$F$ 的恒等映射并非如此，因为对不在那有限集合中的 $n$，第 $n$ 个基向量在该分量上仍为 $1\ne0$。所以自然映射不满，$F$ 不紧。
+
+</div>
+
+<div data-mb-solution="ha-telescope-compact-truncations-solution" data-mb-for="ha-telescope-compact-truncations">
+
+**解答 14.5**　对每个 $j$，当 $a>j$ 时 $X_a^j=X^j$，当 $a>-j$ 时 $Y_a^j=X^j$，从这些编号往后，转移就是恒等。两列转移均可用自然包含作为链映射：上截断的顶端是闭元，下方直接置零的截断在其保留部分保留原微分。由逐项最终稳定，两列逐次直极限均是 $X$；由定理 14.4，两列望远镜在导出范畴中都同构于 $C$。
+
+由紧性和推论 14.9，$\operatorname{id}_C$ 可表示为 $C\to X_a\to C$，其中 $a$ 为某个有限编号。对 $j>a$，$H^j(X_a)=0$，所以 $H^j(C)$ 的恒等映射经过零群，必有 $H^j(C)=0$。同理，将恒等态射表示为 $C\to Y_b\to C$，则 $j<-b$ 时 $H^j(C)=0$。非零上同调只能在有限区间 $[-b,a]$ 中。这给出的是上同调有界性，不单独构造有限生成投射复形的代表。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ha-bar-first-degrees-solution" data-mb-for="ha-bar-first-degrees">
+
+**解答 15.1**　记零次的自由基为 $[]=(1)$。由齐次边界公式，
+$$
+d_1[g]=(g)-(1)=(g-1)[],\qquad
+d_2[g|h]=(g,gh)-(1,gh)+(1,g)=g[h]-[gh]+[g].
+$$
+因此 $d_1d_2[g|h]=(g(h-1)-(gh-1)+(g-1))[]=0$。在 $S_3$ 的平凡系数 $\mathbb Z/6$ 上，推论 15.3 将 $H^1$ 认成到 $\mathbb Z/6$ 的群同态群。所有对换共轭，去往阿贝尔群时必须有同一个像 $a$，且 $2a=0$。对换生成 $S_3$，所以这个像决定整个同态。反过来，当 $a=0$ 或 $3$ 时，先取符号同态到 $\mathbb Z/2$，再把其非零类送成 $a$，就得到一个同态。故 $H^1(S_3,\mathbb Z/6)\cong\mathbb Z/2$。
+
+</div>
+
+<div data-mb-solution="ha-bar-commuting-generators-solution" data-mb-for="ha-bar-commuting-generators">
+
+**解答 15.2**　记两生成元为 $g,h$。由交叉条件，
+$$
+f(gh)=a+Tb,\qquad f(hg)=b+Ua.
+$$
+因两乘积相等，必要条件为 $(T-1)b=(U-1)a$。为证明存在性，令半直积中的乘法为 $(x,s)(y,t)=(x+s y,s+t)$，其中 $s$ 对 $y$ 按给定作用计算。这个乘法结合，因为 $(s+t)\cdot y=s\cdot(t\cdot y)$；单位为 $(0,0)$，$(x,s)$ 的逆为 $(-((-s)\cdot x),-s)$。条件恰好说明 $(a,g)$ 与 $(b,h)$ 可交换。于是由 $(i,j)\mapsto(a,g)^i(b,h)^j$ 得到唯一的群同态，其第二分量是 $\mathbb Z^2$ 上的恒等。写它为 $s\mapsto(f(s),s)$，乘法公式恰变成交叉条件。因此这样的 $f$ 存在且由 $(a,b)$ 唯一决定。零次余边界在两个生成元的值分别为 $(T-1)m,(U-1)m$，所以
+$$
+H^1(\mathbb Z^2,M)=
+\{(a,b)\in M^2:(T-1)b=(U-1)a\}
+\Big/\{((T-1)m,(U-1)m):m\in M\}.
+$$
+
+</div>
+
+<div data-mb-solution="ha-shapiro-trivial-subgroup-solution" data-mb-for="ha-shapiro-trivial-subgroup">
+
+**解答 15.3**　当 $H=\{1\}$，没有左 $H$ 作用的限制，余诱导模是全体函数 $f:G\to N$，不是只取有限支撑函数。作用仍为 $(g\cdot f)(x)=f(xg)$。若函数不随所有右平移改变，则 $f(g)=f(1)$ 对每个 $g$ 成立，故它是常值函数。反向常值函数固定，所以 $H^0$ 在 $1$ 处取值后等于 $N$。由 Shapiro 引理，正次上同调等于 $H^n(\{1\},N)=\operatorname{Ext}_{\mathbb Z}^n(\mathbb Z,N)$。$\mathbb Z$ 自由，因而 $n>0$ 时这些群均为零。
+
+</div>
+
+<div data-mb-solution="ha-shapiro-permutation-module-solution" data-mb-for="ha-shapiro-permutation-module">
+
+**解答 15.4**　因 $H$ 在 $\mathbb Z$ 上作用平凡，余诱导条件是 $f(hx)=f(x)$，即函数在每个陪集 $Hx$ 上恒定。通过陪集函数来写，右平移作用正是题中的作用，所以 $M=\operatorname{Coind}_H^G\mathbb Z$。由 Shapiro 引理，$H^n(G,M)\cong H^n(H,\mathbb Z)$。$H\cong C_2$，且系数作用平凡。第十二章周期分解给出余边界从次数零起交替为 $0,\times2,0,\times2,\ldots$。所以 $H^0=\mathbb Z$，$H^1=\ker(\times2)=0$，$H^2=\mathbb Z/2$。零次也可直接看：$G$ 在陪集集合上的右作用传递，所以固定函数恰是常值函数。
+
+</div>
+
+<div data-mb-solution="ha-averaging-failure-solution" data-mb-for="ha-averaging-failure">
+
+**解答 15.5**　设 $f:M\to N$ 满且 $n\in N^G$，任选 $m$ 使 $f(m)=n$。令 $m'=|G|^{-1}\sum_{g\in G}gm$。群作用将和中的项重排，所以 $m'$ 固定。由等变性，$f(m')=|G|^{-1}\sum_{g\in G}gn=n$，故固定子模上的箭头满。
+
+再取 $k=\mathbb F_p$、$G=C_p$。增广将每个群元素送到 $1$，是满且等变，右端 $k$ 取平凡作用。左正则作用下的固定元系数必须全相同，因为左乘群元素传递地置换全部基。因此左端固定子模由 $\sum_{g\in G}g$ 张成，这个生成元非零，但在增广下映为 $p=0$。右端固定子模仍是整个 $k$。故固定子模上的箭头是从一维到一维的零映射，不满；缺少 $1/p$ 时，平均不能把一个原像修正成固定原像。
+
+</div>

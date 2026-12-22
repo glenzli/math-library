@@ -450,3 +450,119 @@ $$
 右边趋于无穷，与 $G$ 在 $p$ 处连续矛盾。因此这样的邻域延拓不存在。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 总有 $K\subseteq\widehat K_D$。若 $p\in D\setminus K$，对每个 $q\in K$，选一个坐标 $j(q)$ 使 $p_{j(q)}\ne q_{j(q)}$。定义多项式
+$$
+P(z)=\prod_{q\in K}\bigl(z_{j(q)}-q_{j(q)}\bigr).
+$$
+它在每个 $q\in K$ 处至少有一个因子为零，但在 $p$ 处没有零因子。所以 $|P(p)|>\max_K|P|=0$，排除 $p$。因此有限集的全纯凸包就是它自己。例如取单位圆盘内的 $K=\{-1/2,1/2\}$，其实凸包是整个线段 $[-1/2,1/2]$，而全纯凸包仅有两个端点。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 设 $f\in\mathcal O(D)$。对 $|w|\le s$，先固定 $w$，在 $|z|\le r$ 用最大模原理，得
+$$
+|f(z,w)|\le\max_{|\zeta|=r}|f(\zeta,w)|.
+$$
+对每个 $|\zeta|=r$ 再固定 $\zeta$，在 $|w|\le s$ 用最大模原理，得 $|f(\zeta,w)|\le\max_{|\eta|=s}|f(\zeta,\eta)|$。两者接起来给 $|f(z,w)|\le\max_K|f|$，于是闭圆盘积含在凸包中。反之，坐标函数 $z$、$w$ 都全纯，且在 $K$ 上模的最大值分别为 $r,s$。超出任一闭圆盘的点会被相应坐标函数排除。因此 $\widehat K_D=\{|z|\le r,\ |w|\le s\}$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 取 $L(z,w)=\bar a z+2\bar b w$。边界点满足 $|a|^2+2|b|^2=1$，因而加权 Cauchy–Schwarz 给
+$$
+|L(z,w)|
+\le\sqrt{|a|^2+2|b|^2}\sqrt{|z|^2+2|w|^2}
+<1\qquad ((z,w)\in D).
+$$
+所以 $1-L$ 在 $D$ 上不为零，$f=1/(1-L)$ 在 $D$ 上全纯。沿 $(z,w)=(ta,tb)$，$0<t<1$，有 $L(ta,tb)=t$，故 $f(ta,tb)=1/(1-t)\to+\infty$。该径向路径在 $D$ 内趋于 $p$，于是不存在在 $p$ 附近全纯、且与该函数在域内交叠处一致的延拓。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 对 $f\in\mathcal O(D)$，固定任一 $|z|=a$，函数 $f(z,\cdot)$ 在 $\Delta$ 内全纯。最大模原理给 $|f(z,w)|\le\max_{|\eta|=b}|f(z,\eta)|$ 对 $|w|\le b$ 成立，所以集合 $\{|z|=a,\ |w|\le b\}$ 包含在凸包中。反向分别测试 $z,1/z,w$。这些函数在 $K$ 上的最大模依次是 $a,1/a,b$；它们强制
+$$
+|z|\le a,\qquad |z|^{-1}\le a^{-1},\qquad |w|\le b .
+$$
+前两个条件合为 $|z|=a$，得到等号。正是 $1/z$ 挡住了向较小模长的扩张；它在本题的带孔域上全纯，却不是双圆盘上的全纯函数。这就是全纯凸包依赖于环境域的具体方式。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 映射 $\gamma(\zeta)=(r\zeta,r^2\zeta^2)$ 将单位圆的边界送到 $K$，其闭圆盘像位于 $\Delta^2$，所以命题 6.2 说明 $\{(z,z^2):|z|\le r\}$ 含在凸包内。最大模原理这里只管 $\gamma$ 的像，不排除别的点也同时满足所有测试。对此用多项式 $P(z,w)=w-z^2$：它在 $K$ 上恒零，故凸包必须装在 $P=0$ 的集合中。再用坐标函数 $z$ 的最大模限制为 $r$，便得反向包含。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 令 $A=1+\|z\|^2$。从例 7.3 取 $f_j(z)=z_j$、$\epsilon=1$，得到
+$$
+\mathcal L_u(z;v)=\frac{A\|v\|^2-|\sum_j\overline z_jv_j|^2}{A^2}.
+$$
+由 Cauchy–Schwarz，分子至少为 $(A-\|z\|^2)\|v\|^2=\|v\|^2$，故对非零 $v$ 严格为正。对 $z\ne0$，单位平行方向 $v=z/\|z\|$ 的内积模平方为 $\|z\|^2$，所以读数是 $1/A^2$；若单位 $v$ 与 $z$ Hermitian 正交，则该项为零，读数为 $1/A$。在 $z=0$ 处全部单位方向的读数都是 $1$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 取 $\rho=|z|^2+|w|^4-1$，有
+$$
+\partial\rho(v)=\bar z\,v_z+2|w|^2\bar w\,v_w,\qquad
+\mathcal L_\rho(v)=|v_z|^2+4|w|^2|v_w|^2.
+$$
+$\partial\rho$ 同时在两个分量为零，只可能在 $(0,0)$，它不是边界点。因此边界光滑，且 Levi 形式在整个复空间已半正定，所以在复切空间也半正定。若 $w\ne0$，整个型正定，当然强拟凸。若 $w=0$，边界点满足 $|z|=1$；此时复切条件是 $v_z=0$，在这整个复切直线上 Levi 形式为零，故正好这些点不强拟凸。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 在边界点使用平移与实正交坐标，把边界局部写成 $x_{2n}=g(x')$，使域在上方。由实凸性，$g$ 在足够小的底部凸邻域上凸：对两个底点，先分别取图像上方很小距离的两点；它们的线段在域内，且可以选邻域使线段保持在同一图柱内。将这两个距离趋于零，得到插值时图像高度不超过两端高度的线性插值。
+
+于是 $\rho(x',x_{2n})=g(x')-x_{2n}$ 是局部定义函数，作为实函数，其 Hessian 半正定。原复坐标与这些实坐标只相差一个实仿射等距变换，所以回到原坐标后实 Hessian 仍半正定。对一个复方向 $v$，令 $v_{\mathbb R}$ 是对应实方向，$Jv_{\mathbb R}$ 是乘 $i$ 的方向，直接沿 $p+(t+is)v$ 求 Laplace 算子，得到
+$$
+4\mathcal L_\rho(p;v)
+=D^2\rho(p)[v_{\mathbb R},v_{\mathbb R}]
++D^2\rho(p)[Jv_{\mathbb R},Jv_{\mathbb R}].
+$$
+右边非负，所以在复切空间上非负，给出 Levi 拟凸性。这里没有说任意定义函数的**全空间**实 Hessian 都半正定；用的是这一种从凸图得到的定义函数。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 在原点 $\partial\rho(v)=v_w$，复切条件是 $v_w=0$。整个 Levi 形式为 $|v_z|^2-\alpha|v_w|^2$，其在复切空间限制为 $|v_z|^2$，所以原点强拟凸，但整个型有负方向。换成 $\rho_K=\rho+K\rho^2$ 后，按定理 7.5 的公式，整个型为
+$$
+|v_z|^2+(2K-\alpha)|v_w|^2.
+$$
+取 $K>\alpha/2$ 恰能使它正定。到二阶为止，$\rho^2=(w+\bar w)^2$ 加上三阶及以上项，所以
+$$
+\rho_K
+=2\Re(w+Kw^2)+|z|^2+(2K-\alpha)|w|^2+o(|z|^2+|w|^2).
+$$
+因此可以取 $P=w+Kw^2$。它的实部在足够小的 $\overline D\setminus\{0\}$ 中严格为负，便可用 $e^P$ 取局部峰值，用 $1/P$ 给出域内趋近边界点时的无界函数。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 令 $\rho=\Re w-|z|^{2m}$。在原点，$\partial\rho(v)=v_w/2$，所以复切空间为 $v_w=0$；$|z|^{2m}$ 对 $z$ 的混合导数是 $m^2|z|^{2m-2}$，在 $m\ge2$ 时于原点为零，故复切 Levi 型为零。
+
+仿照例 7.6，选 $r>0$、$0<s<r^{2m}$。在 $|\zeta|=r,\,|w|<s$ 时有 $\Re w<s<|\zeta|^{2m}$，所以用这一圈上的原值
+$$
+F(z,w)=\frac1{2\pi i}\int_{|\zeta|=r}\frac{f(\zeta,w)}{\zeta-z}\,d\zeta
+$$
+可在 $|z|<r,\ |w|<s$ 得到全纯函数。对于其中 $\Re w<0$ 的点，一变量 Cauchy 公式给 $F=f$。在双圆盘与 $D_m$ 的交集中，把 $w$ 直线移到 $-s/2$ 时，实部保持低于 $|z|^{2m}$；因此交集连通，恒等原理将相等推到整个交集。$F$ 便是越过原点的延拓。
+
+定理 7.5 要求复切型**正定**，零型不满足这个前提。况且本例靠近原点、$z\ne0$ 的边界点上仍有负的 Levi 方向：切条件允许 $v_z\ne0$，而 $\mathcal L_\rho(v)=-m^2|z|^{2m-2}|v_z|^2<0$。所以也不能把原点的一次零读数理解为整个边界邻域都 Levi 拟凸。
+
+</div>

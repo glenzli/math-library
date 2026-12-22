@@ -12,10 +12,13 @@
 4. [为什么这张地图上的直线恰好沿着大圆](04_gnomonic_geodesic_map.md)
 5. [让罗盘恒角航线变直，要怎样拉开纬线](05_mercator_local_conformality.md)
 
+6. [Tissot 变形椭圆：怎样同时读出尺度、面积和角度](06_tissot_indicatrix_and_distortion.md)
+7. [两条标准纬线：保角圆锥与正积圆锥](07_conformal_and_equal_area_conic_projections.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第六章用变形椭圆比较任意两个局部方向；第七章把同一套尺度计算用到 Lambert 与 Albers 双标准纬线圆锥图，并接回两种圆柱图。后续可以讨论横轴投影与椭球上的局部尺度。

@@ -237,3 +237,40 @@ $$
 由命题 3.2，左边的事件随 $N$ 递增，它们的并正是 $A_{m,r}$：任何给定的 $r$ 趟完整上穿，都在某个有限的时刻以前完成。由概率对递增事件的连续性，左边趋于 $r(b-a)\mathbb P(A_{m,r})$。右边的第一项也收敛，因为 $(X_N-a)^+$ 几乎必然趋于 $(X_\infty-a)^+$，且都被同一个有限常数 $(M-a)^+$ 控制；有界收敛定理给出期望的收敛。这就证明了所求不等式。再用一次同样的有界收敛，$\mathbb E[(X_m-a)^+]$ 趋于 $\mathbb E[(X_\infty-a)^+]$，故右边趋于零。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 在 $|X_n|>K$ 上，$|X_n|\le |X_n|^p/K^{p-1}$，故阈值外的期望统一不超过 $\sup_n\mathbb E|X_n|^p/K^{p-1}$，趋于零。给定过去，$\epsilon_n/n$ 的期望零，所以题中的部分和是鞅。由独立性、零均值和 $\epsilon_j^2=1$，有 $\mathbb E X_n^2=\sum_{j=1}^n 1/j^2$，一致有界。取 $p=2$ 并用定理 4.5，即得几乎必然及 $L^1$ 收敛。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 因为第 $j$ 轮的成功概率为 $j(j+2)/(j+1)^2$，将两个分式分别连乘并消去中间因子，得到
+$$
+r_n=\mathbb P(A_n)=\prod_{j=1}^n\frac j{j+1}\frac{j+2}{j+1}
+=\frac{n+2}{2(n+1)}\longrightarrow \tfrac12.
+$$
+条件于前 $n$ 轮，在 $A_n$ 上成功再乘 $\mathbb P(A_{n+1}\mid A_n)=r_{n+1}/r_n$，于是 $\mathbb E[X_{n+1}\mid\mathcal F_n]=X_n$；在补事件，两边均为零。由事件递减，$\mathbb P(A_\infty)=1/2$，其中 $A_\infty=\bigcap_n A_n$。所以 $X_\infty=2\mathbf1_{A_\infty}$，取 $0,2$ 各半。这里 $0\le X_n\le2$，所以还由支配收敛得 $L^1$ 收敛且极限均值仍为一。与例题 4.2 的区别是现在存活概率保持正限，不会把一整份均值集中到越来越罕见、越来越大的余额上。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** $-X_n$ 是次鞅，且 $(-X_n)^+=0$，故定理 4.1 说明 $-X_n$ 有可积有限的几乎必然极限。取相反数得所需的非负 $X_\infty$。Fatou 引理给出 $\mathbb E X_\infty\le\liminf_n\mathbb E X_n\le\mathbb E X_0$。反例可以取单点空间上的 $X_n=1/(n+1)$；它是超鞅，在 $L^1$ 中趋于零，但初值均值为一。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 写 $S=\tau\wedge n$、$D=\{|X_S|>K\}$。对 $0\le j\le n$，事件 $\{S=j\}\cap D=\{S=j\}\cap\{|X_j|>K\}$ 属于 $\mathcal F_j$。用定理 4.5 的 $X_j=\mathbb E[X_\infty\mid\mathcal F_j]$，分组后得 $\mathbb E[|X_S|\mathbf1_D]\le\mathbb E[|X_\infty|\mathbf1_D]$；同理取 $D=\Omega$ 得 $\mathbb E|X_S|\le\mathbb E|X_\infty|$。将右边按 $|X_\infty|$ 是否超过 $R$ 分割，用 $\mathbb P(D)\le\mathbb E|X_\infty|/K$，先取 $R$ 控制 $X_\infty$ 的尾部，再令 $K\to\infty$，尾界就一致于 $n$ 地趋零。故停住的变量族一致可积。又因 $\tau<\infty$ 几乎必然，几乎每条路径上 $X_{\tau\wedge n}$ 最终等于 $X_\tau$。命题 4.4 得 $L^1$ 收敛；[第二章](02_stopping_time_gambling_free.md)的有界停时保均值结论给出 $\mathbb E X_{\tau\wedge n}=\mathbb E X_0$，取极限即可。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** $X_0=\mathbb E Y=3/2$；对 $n\ge1$，由独立性 $\mathbb E[B\mid A]=1/2$，故 $X_n=2A+1/2$，这也是 $X_\infty$。实际的 $Y=2A+B$ 从未等于这个极限，因为 $B$ 只取 $0,1$。观察越来越久还不能知道 $B$，终值表示只承诺估计所使用信息下的条件均值。
+
+</div>

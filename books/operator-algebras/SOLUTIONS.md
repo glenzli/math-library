@@ -447,3 +447,109 @@ $$
 这补齐了定义 4.6 的双模性条件，所以 $F$ 是到 $\mathcal A$ 的保迹条件期望。
 
 </div>
+
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** $I+M_x$ 是乘以 $1+x$ 的算子，而 $1/(1+x)$ 在 $[0,1]$ 上有界，乘以这个函数就给出有界双侧逆。若逆为 $p(M_x)$，与 $I+M_x$ 相乘后得到恒等算子，因此 $(1+x)p(x)=1$ 几乎处处。等式两端连续，故在整个区间上相等；多项式 $(1+t)p(t)-1$ 在无穷多点为零，必恒为零。但在 $t=-1$ 处，它等于 $-1$，矛盾。
+
+令 $p_N(x)=\tfrac12\sum_{k=0}^N((1-x)/2)^k$。因 $|(1-x)/2|\le1/2$，有限几何和的余项满足
+$$
+\sup_{x\in[0,1]}\left|p_N(x)-\frac1{1+x}\right|\le 2^{-(N+1)}.
+$$
+相应乘子差的算子范数不超过这个上界，故 $p_N(M_x)$ 依算子范数趋于环境逆，而逆不在 $\mathcal P$ 中。所以 $\mathcal P$ 不闭。这正是定理 5.3 的范数闭假设不能随意丢去的反例。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 在 $\mathcal C$ 的可逆性定义里，单位是 $P$；$\lambda P-zP=(\lambda-z)P$ 当且仅当 $z\ne\lambda$ 时有双侧逆 $(\lambda-z)^{-1}P$。所以谱为 $\{\lambda\}$。在 $M_2(\mathbb C)$ 中，$\lambda P-zI$ 的对角元为 $\lambda-z,-z$，它们都非零时才可逆，故谱为 $\{0,\lambda\}$。$\mathcal C$ 不含环境单位 $I$，所以不是定理 5.3 所要求的含同一个单位的子代数。具体说，另一个坐标上的零谱点来自环境空间多看的那一段作用。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 对任何 $x\ne0$，至少有一个坐标非零，因此 $\langle x,Sx\rangle=\sum_{n\ge1}|x_n|^2/n>0$。然而 $\langle e_n,Se_n\rangle=1/n\to0$，所以不存在正的统一下界。和例题 5.7 一样逐对角项核对可逆性，$\sigma(S)=\{1/n:n\ge1\}\cup\{0\}$；$0$ 不是特征值，但 $Se_n\to0$，不能有有界逆。
+
+$S^{1/2}=\operatorname{diag}(1/\sqrt n)$，这是正算子且平方为 $S$，由推论 5.5 知它是唯一的。只保留各算子前 $N$ 个对角元，得到有限秩算子，截断误差的算子范数分别为 $1/(N+1)$ 和 $1/\sqrt{N+1}$，都趋于零。因有限秩算子紧，而且紧算子的算子范数极限仍紧，所以二者都是紧算子。对平方根同样有 $S^{1/2}e_n\to0$，故也没有有界逆。逐向量严格为正，和存在统一正下界，是两个不同的条件。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 若 $PQ=QP$，则 $Q$ 与 $P$ 的任意多项式交换，所以也与由多项式作范数极限得到的 $P^{1/2}$ 交换。因此 $PQ=P^{1/2}QP^{1/2}$ 是正算子，因为其二次型为 $\langle P^{1/2}x,Q P^{1/2}x\rangle$。若不交换，结论可以失败：取
+$$
+P=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad
+Q=\frac12\begin{pmatrix}1&1\\1&1\end{pmatrix}.
+$$
+两者是正交投影，而 $PQ=\frac12\begin{pmatrix}1&1\\0&0\end{pmatrix}$ 不自伴，当然不正。
+
+若 $\|h\|\le c$，由 Cauchy–Schwarz 有 $|\langle x,hx\rangle|\le c\|x\|^2$，即 $-cI\le h\le cI$。反过来，$cI+h$ 与 $cI-h$ 正且交换，所以 $c^2I-h^2\ge0$。于是 $\|hx\|^2=\langle x,h^2x\rangle\le c^2\|x\|^2$，得到 $\|h\|\le c$；这也涵盖 $c=0$ 的情形。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 若 $h$ 自伴，映射保持单位并保持乘法，因此把 $h-\lambda I$ 的任何双侧逆送到 $\rho(h)-\lambda I$ 的双侧逆。故 $\sigma_{\mathcal B}(\rho(h))\subseteq \sigma_{\mathcal A}(h)$。令 $K=\sigma_{\mathcal A}(h)$。对 $f\in C(K)$，由命题 5.6，$\rho$ 与算子范数极限交换；用同一多项式列同时逼近 $f$ 和它在 $\sigma_{\mathcal B}(\rho(h))$ 上的限制，得到
+$$
+\rho(f(h))=\big(f|_{\sigma_{\mathcal B}(\rho(h))}\big)(\rho(h)).
+$$
+若 $\|\rho(h)\|=m<\|h\|$，取 $f(t)=\max\{|t|-m,0\}$ 在 $K$ 上的限制。它在 $\sigma_{\mathcal B}(\rho(h))$ 上恒为零；另一方面，$\|h\|=\max_{t\in K}|t|$，故 $f$ 在 $K$ 上不恒为零。等距的连续演算给出 $f(h)\ne0$，而上式给出 $\rho(f(h))=0$，与单射性矛盾。因此自伴元范数保持。
+
+对任意 $a$，将此结论用于 $a^*a$，由 $C^*$ 恒等式，
+$$
+\|\rho(a)\|^2=\|\rho(a^*a)\|=\|a^*a\|=\|a\|^2.
+$$
+所以 $\rho$ 等距。若 $\rho(a_n)$ 在 $\mathcal B$ 中收敛，则 $(a_n)$ 是 Cauchy 列，因 $\mathcal A$ 完备，收敛到某个 $a\in\mathcal A$；连续性给出原极限为 $\rho(a)$，故像闭。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 令 $J=\{j:p_j>0\}$。$\varphi(a^*a)=\sum_{j\in J}p_j|a_j|^2$，故 $N_\varphi=\{a:a_j=0\text{ 对 }j\in J\}$。商空间可识别为 $\mathbb C^J$，使用内积 $\langle x,y\rangle=\sum_{j\in J}p_j\overline{x_j}y_j$，已完备。$\pi_\varphi(a)$ 在其中逐坐标乘以 $a_j$，而 $\xi_\varphi$ 是全 $1$ 向量，范数为一；让 $a$ 变化即可产生各个 $J$ 坐标，所以它循环。
+
+表示忠实恰当 $J$ 包含所有坐标。若 $J$ 只含一点，空间一维且表示不可约，故态纯；若 $J$ 至少含两点，每个单坐标方向都是非零真闭不变子空间，故态不纯。等价地，纯性恰当某个 $p_j=1$，其他全为零。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 由于
+$$
+\varphi(a^*a)=\tfrac12\|a e_1\|^2+\tfrac12\|a e_2\|^2,
+$$
+$N_\varphi$ 恰由前两列为零的矩阵组成。矩阵单位 $E_{13}$ 属于 $N_\varphi$，但乘在右边的 $E_{31}$ 给出 $E_{13}E_{31}=E_{11}\notin N_\varphi$，所以它不是右理想。由例题 6.4，此处 $n=3,r=2$，空间维数为 $6$。态不忠实，因为 $E_{33}\ne0$ 且 $\varphi(E_{33}^*E_{33})=0$。表示是忠实的：左乘算子若把所有前两列任取、第三列为零的矩阵都送到零，它就必须把任意第一列向量送到零，所以左乘的矩阵为零。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 积分给出正泛函，且 $\varphi(1)=1$。$\varphi(|f|^2)=0$ 恰当 $f$ 在 $[0,1/2]$ 上恒为零：若连续函数在该区间某点非零，则在区间内一个正测度的邻域内保持绝对值为正。于是 $[f]\mapsto f|_{[0,1/2]}$ 把商空间等距嵌入 $L^2([0,1/2],2\,dx)$。任一该子区间上的连续函数都可在右半区间外延成常值，所以限制像包含所有连续函数；连续函数在这个 $L^2$ 空间稠密（例如用连续分段线性函数逼近区间的示性函数，再逼近简单函数）。于是完备化就是该 $L^2$ 空间。
+
+$\pi_\varphi(f)$ 在这个空间上乘以 $f|_{[0,1/2]}$，循环向量为常数 $1$。乘子为零当且仅当 $f|_{[0,1/2]}=0$：正向将算子用在常数 $1$，得到此限制在 $L^2$ 中为零，再用连续性。因而 $\ker\pi_\varphi=\{f:f|_{[0,1/2]}=0\}$。例如 $f(x)=\max\{x-1/2,0\}$ 是原代数非零的连续函数，在这个表示中却为零；态没有对右半区间的取值赋予任何权重。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 记 $\pi=\pi_1\oplus\pi_2$，$\eta=\sqrt t\,\xi_1\oplus\sqrt{1-t}\,\xi_2$。则 $\|\eta\|=1$，且直和的内积公式给出 $\langle\eta,\pi(a)\eta\rangle=t\varphi_1(a)+(1-t)\varphi_2(a)$。记 $K=\overline{\{\pi(a)\eta:a\in\mathcal A\}}$。因为 $\pi(b)\pi(a)\eta=\pi(ba)\eta$，$K$ 对每个 $\pi(b)$ 不变，对其伴随也不变。在 $K$ 上限制表示，$\eta$ 为循环向量且实现 $\varphi$，故定理 6.3 的唯一性给出所求的酉等价。
+
+若两三元组相同，写为 $(\pi_0,H_0,\xi_0)$，则
+$$
+K=\{\sqrt t\,x\oplus\sqrt{1-t}\,x:x\in H_0\}.
+$$
+这是因为 $x=\pi_0(a)\xi_0$ 跑过 $H_0$ 的一个稠密子空间，而所写映射是等距的，故其全像为闭集。对任意 $x\ne0$，向量 $\sqrt{1-t}\,x\oplus(-\sqrt t\,x)$ 非零且垂直于 $K$，所以 $K$ 不是整个直和。即使混合公式确实给出正确的向量读数，也还必须检查那个向量是否循环。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 按各列把 $M_{n,r}(\mathbb C)$ 看作 $r$ 个 $\mathbb C^n$ 的直和。在这组坐标中，左乘 $a$ 在各列施加同一个 $a$。若算子 $T$ 与所有这种左乘交换，则它的每个列到列的块 $T_{ij}\in M_n(\mathbb C)$ 都与一切 $a\in M_n(\mathbb C)$ 交换。与各对角矩阵单位交换迫使 $T_{ij}$ 为对角矩阵，与各 $E_{kl}$ 交换进一步迫使其对角元相等；$n=1$ 时结论直接成立。故 $T_{ij}=q_{ij}I_n$。于是输出的第 $i$ 列为 $\sum_j q_{ij} X_j$（$X_j$ 是输入第 $j$ 列），这正是右乘矩阵 $B$ 的第 $i$ 列，其中 $B_{ji}=q_{ij}$。反过来，左乘与右乘由结合律总是交换，所以得到全部交换子。
+
+若 $r=1$，交换子只含标量；若 $r>1$，右乘一个非平凡的坐标投影就给出非标量元素。因此由定理 6.6，态纯恰当 $r=1$，与第二章的秩判据一致。
+
+</div>

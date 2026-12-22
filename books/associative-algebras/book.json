@@ -24,6 +24,36 @@
       "title": "第二章　正则模、代数表示与自同态"
     },
     {
+      "id": "simple-modules-and-composition-series",
+      "file": "03_simple_modules_and_composition_series.md",
+      "title": "第三章　简单模与合成列"
+    },
+    {
+      "id": "semisimple-modules-and-matrix-blocks",
+      "file": "04_semisimple_modules_and_matrix_blocks.md",
+      "title": "第四章　半单模与矩阵块分解"
+    },
+    {
+      "id": "jacobson-radical-and-semisimple-quotient",
+      "file": "05_jacobson_radical_and_semisimple_quotient.md",
+      "title": "第五章　Jacobson 根基与半单商"
+    },
+    {
+      "id": "fitting-krull-schmidt-and-projective-tops",
+      "file": "06_fitting_krull_schmidt_and_projective_tops.md",
+      "title": "第六章　Fitting 分解、Krull–Schmidt 定理与投射模"
+    },
+    {
+      "id": "idempotent-lifting-and-projective-covers",
+      "file": "07_idempotent_lifting_and_projective_covers.md",
+      "title": "第七章　幂等元提升与投射覆盖"
+    },
+    {
+      "id": "full-idempotents-and-morita-equivalence",
+      "file": "08_full_idempotents_and_morita_equivalence.md",
+      "title": "第八章　满幂等元与模范畴等价"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

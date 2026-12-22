@@ -462,3 +462,148 @@ $$
 二者不同：选到 $\widehat k=1$ 恰好说明这次噪声取了绝对值最大的读数。固定截断点的风险对所有读数取平均，并没有按这个事件筛过数据。
 
 </div>
+
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** $A$ 是先按 $1/j$ 缩放再平移到下一坐标，有限项截断的范数误差为 $1/(N+1)$，故紧。正奇异值为 $\sigma_j=1/j$，右奇异向量是 $v_j=e_j$，左奇异向量是 $u_j=e_{j+1}$；可直接验证 $A^*e_{j+1}=j^{-1}e_j$、$A^*e_1=0$。因此 $\ker A=\{0\}$、$\ker A^*=\operatorname{span}\{e_1\}$，且 $y_\perp=e_1$。
+
+由定理 6.2，最小残差下确界为 $1$，最小二乘解存在当且仅当 $\sum_j j^{2-2p}<\infty$，即 $p>3/2$。这时最小二乘解为 $\sum_j j^{1-p}e_j$，且唯一；由推论 6.5，$R_\alpha y$ 趋于该解。若 $1/2<p\le3/2$，读数仍在 $\ell^2$ 中，但下确界不取到，且 $\|R_\alpha y\|\to\infty$。两种情况下，$A R_\alpha y$ 都趋于 $y-e_1$。本题从来没有精确解，因为读数的第一坐标永远无法由 $A$ 产生。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 矩阵写为 $(1,2)^{\mathsf T}(2,1)$，故唯一正奇异值为 $5$，可取左右奇异向量
+$$
+u=(1,2)^{\mathsf T}/\sqrt5,\qquad v=(2,1)^{\mathsf T}/\sqrt5.
+$$
+读数系数 $c=\langle y,u\rangle=11/\sqrt5$，所以 $y_\parallel=(11/5)(1,2)^{\mathsf T}$，$y_\perp=(4,-2)^{\mathsf T}/5$。最小残差范数为 $2/\sqrt5$，而最小范数解与正则解分别为
+$$
+x^\dagger=\frac{c}{5}v=\frac{11}{25}(2,1)^{\mathsf T},\qquad
+R_\alpha y=\frac{5c}{25+\alpha}v=\frac{11}{25+\alpha}(2,1)^{\mathsf T}.
+$$
+核对时，$A^*A=\begin{pmatrix}20&10\\10&5\end{pmatrix}$，它将 $(2,1)^{\mathsf T}$ 乘以 $25$；$A^*y=(22,11)^{\mathsf T}$。所以所写的 $R_\alpha y$ 确实解正规方程 $(A^*A+\alpha I)x=A^*y$，且令 $\alpha\downarrow0$ 得所写的 $x^\dagger$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 对任意 $x$，$R_\alpha A x$ 和 $P x$ 在核空间的坐标都为零；在第 $j$ 个正奇异方向，两者之差是 $-\alpha/(\sigma_j^2+\alpha)$ 乘以 $\langle x,v_j\rangle$。该系数有统一上界 $1$，且对每个固定的 $j$ 趋于零。由 $\sum_j|\langle x,v_j\rangle|^2<\infty$，先截尾后取极限，即得强收敛。
+
+若有有限多个正奇异值，最大系数的绝对值为 $\alpha/(\sigma_{\min}^2+\alpha)\to0$；若没有正奇异值，差算子恒为零。因此有限秩情形在算子范数下收敛。若秩无限且 $\alpha>0$ 固定，$\sigma_j\to0$ 令这些系数的绝对值趋于 $1$。差算子的范数不超过 $1$，而单位向量 $v_j$ 给出任意接近 $1$ 的下界，故 $\|R_\alpha A-P\|=1$。这个上确界不必在某个坐标上达到。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 设 $B^*x=z$。把 $y$ 取在 $\ker A^*$，则 $By=0$，故 $z\perp\ker A^*$，即 $z\in\overline{\operatorname{ran}A}$。再取 $y=u_j$，它属于 $\operatorname{ran}A$，且 $Bu_j=v_j/\sigma_j$，所以
+$$
+\langle u_j,z\rangle=\frac{\langle v_j,x\rangle}{\sigma_j}.
+$$
+由 Bessel 不等式，这是平方可和的序列。因此 $x\in\operatorname{dom}B^*$ 必须满足 $\sum_j|\langle x,v_j\rangle/\sigma_j|^2<\infty$。
+
+反过来，若这条条件成立，取 $z=\sum_j(\langle x,v_j\rangle/\sigma_j)u_j$。任取 $y\in\operatorname{dom}B$，利用 $By=\sum_j(\langle y,u_j\rangle/\sigma_j)v_j$ 及 $z\perp\ker A^*$，逐坐标内积给出
+$$
+\langle By,x\rangle_X
+=\sum_j\frac{\langle y,u_j\rangle\langle x,v_j\rangle}{\sigma_j}
+=\langle y,z\rangle_Y.
+$$
+这两个内积中的级数都由 Cauchy–Schwarz 不等式保证收敛。因此所述条件也是充分条件，并给出了 $B^*x$ 的公式。
+
+$A^*$ 的奇异系统交换了 $u_j,v_j$，仍用同样的 $\sigma_j$；在 $\ker A^*$ 上为零。由其有限项截断在范数下收敛可知 $A^*$ 也紧。把定理 6.2 用于 $A^*$，得到 $(A^*)^\dagger$ 的定义域为满足上面同一平方可和条件的 $x$，并且所得公式也正是 $z$。故两个算子及其定义域相同。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 对 $L^2(0,1)$ 单位球中的 $f$，$Af$ 连续且
+$$
+|Af(t)|\le1,\qquad |Af(t)-Af(s)|\le |t-s|^{1/2}.
+$$
+这两式来自作用在积分区间上的 Cauchy–Schwarz 不等式，说明像族在 $C([0,1])$ 中一致有界且等度连续。由 Arzelà–Ascoli 定理，其任意序列有一致收敛子列，因而在 $L^2(0,1)$ 中也收敛，所以 $A$ 紧。Fubini 换序给出
+$$
+(A^*g)(s)=\int_s^1g(t)\,dt.
+$$
+换序合法，因为 $|f(s)g(t)|$ 在单位方形可积：两因子在有限测度上都为 $L^1$。
+
+若 $A^*A f=\sigma^2 f$ 且 $\sigma>0$，记 $G=A^*A f$。两次原函数的关系给出 $G'=-Af$、$G''=-f$，边界为 $G(1)=0$、$G'(0)=0$。因此 $f''=-\sigma^{-2}f$，$f(1)=0$、$f'(0)=0$。这些等式起初按弱导数理解，但 $G'$ 连续，$f=G/\sigma^2$ 连续，故 $G''=-f$ 也有连续代表，可按普通二阶常微分方程处理。非零解是 $t\mapsto\cos(t/\sigma)$ 的倍数，且 $\cos(1/\sigma)=0$。所以令 $\kappa_j=(j-\tfrac12)\pi$，可能的正奇异值为 $\sigma_j=1/\kappa_j$。
+
+反过来，取
+$$
+v_j(t)=\sqrt2\cos(\kappa_j t),\qquad
+u_j(t)=\sqrt2\sin(\kappa_j t).
+$$
+二者范数均为 $1$，直接积分得 $Av_j=\sigma_j u_j$、$A^*u_j=\sigma_jv_j$（后一式用到 $\cos\kappa_j=0$），因此每个候选都出现且由二阶方程知重数为一。原函数的弱导数关系也说明 $\ker A=\ker A^*=\{0\}$；结合定理 6.1，这些就是各自的完备奇异组。右组在 $t=0$ 处各取 $\sqrt2$，左组则各取零；连续函数不能只在这一点不同而几乎处处相同。因此左右不是同一组函数，并非同一算子逐坐标相乘的情形。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 由奇异系统，
+$$
+A^*z=\sum_j\sigma_j\langle z,u_j\rangle v_j.
+$$
+取 $w=\sum_j\langle z,u_j\rangle v_j$，则 $\|w\|^2=\sum_j|\langle z,u_j\rangle|^2\le\|z\|^2$，且 $S^{1/2}w=A^*z$。反过来，对任意 $w\in X$，令 $z=\sum_j\langle w,v_j\rangle u_j$，同样收敛且给出 $A^*z=S^{1/2}w$，所以两个值域相等。若 $x^\dagger=A^*z$，可在定理 7.2 中取 $\nu=1/2$、$R=\|z\|>0$，对应的常数 $c_{1/2}=1/2$。取 $\alpha=\delta/\|z\|$，有
+$$
+\|R_\alpha y^\delta-x^\dagger\|
+\le \frac{\delta}{2\sqrt{\alpha}}+\frac{\|z\|\sqrt{\alpha}}2
+=\sqrt{\delta\|z\|}.
+$$
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 由 $x^\dagger=S w$ 和式（6.4），
+$$
+\frac{x^\dagger-R_\alpha A x^\dagger}{\alpha}
+=\sum_j\frac{\lambda_j}{\lambda_j+\alpha}\langle w,v_j\rangle v_j
+=R_\alpha A w.
+$$
+练习 6.3 的强收敛给出所求极限。若 $x^\dagger\ne0$，则 $w$ 不会全在 $\ker A$ 中，故投影 $P_{(\ker A)^\perp}w$ 的范数严格大于零。于是准确数据的偏差范数除以 $\alpha$ 趋于这个正数；偏差不但为 $O(\alpha)$，对这份固定非零真解也不是 $o(\alpha)$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 在下标 $m$ 处，$\sigma_m=2^{-m}$，且 $R\sigma_m^{2\nu+1}=R\sigma_m^2=\delta$，所以式（7.4）给出任何重建规则的误差至少为 $R\sigma_m^{2\nu}=R\,2^{-m}$。另一方面，取 $\alpha=\delta/R=4^{-m}$，由于 $\nu=1/2$ 且 $c_\nu=1/2$，式（7.2）给出
+$$
+\mathfrak E_\delta(R_\alpha)\le\frac{\delta}{2\sqrt{\alpha}}+\frac{R\sqrt{\alpha}}2
+=R\,2^{-m}.
+$$
+因此在这些噪声水平下，所有重建规则中最小的最大误差正是 $R\,2^{-m}$，并由上述 Tikhonov 参数达到。下界中的两个真解在读数为零时就已给出最坏情形：$R_\alpha 0=0$，离它们各自都恰好这个距离。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 在保留坐标上，误差来自 $C_\tau\eta$；在丢弃坐标上，误差为 $-S^\nu w$ 的对应坐标，二者正交。分别用保留集上最大的噪声放大倍数 $1/s_+$ 和丢弃集上最大的解系数 $s_-^{2\nu}$，得到
+$$
+\|C_\tau(AS^\nu w+\eta)-S^\nu w\|^2
+\le\delta^2/s_+^2+R^2s_-^{4\nu}.
+$$
+若两个集合都非空，令 $w$ 沿达到 $s_-$ 的右奇异向量、长度 $R$；让 $\eta$ 沿达到 $s_+$ 的左奇异向量、长度 $\delta$。取 $w$ 与取 $\eta$ 没有相互限制，故两项同时达到上界。紧性使保留集有限，非空的丢弃集也有最大奇异值，因为序列按非增排列。若没有保留项，$C_\tau=0$，噪声项自然消失；若没有丢弃项，偏差为零。这与约定完全一致。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 取阈值 $\tau=s_j$，因 $\sigma_{j+1}<s_j<\sigma_j$，它恰保留前 $j$ 项。由练习 7.4，或者直接分别估计两项，
+$$
+\mathfrak E_{\delta_j}(C_{s_j})\le R\sigma_{j+1}^{2\nu}+\frac{\delta_j}{\sigma_j}.
+$$
+在这些噪声水平，$R^{1/(2\nu+1)}\delta_j^{2\nu/(2\nu+1)}=R s_j^{2\nu}$。将上式除以这个量，得到上界
+$$
+\left(\frac{\sigma_{j+1}}{s_j}\right)^{2\nu}
++\frac{s_j}{\sigma_j}
+=\left(\frac{\sigma_{j+1}}{\sigma_j}\right)^\nu
++\left(\frac{\sigma_{j+1}}{\sigma_j}\right)^{1/2}.
+$$
+因为 $\sigma_{j+1}/\sigma_j=2^{-2^j}\to0$，所以上界趋于零，得到所需小 $o$。因此不能删去式（7.5）的谱间距下界，就仍宣称对所有充分小的 $\delta$ 都有同一个正倍数的下界。这没有违反式（7.4）：它在具体奇异值处给出下界，却不保证每个给定噪声尺度附近都恰有一个奇异值。
+
+</div>

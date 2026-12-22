@@ -463,3 +463,248 @@ $$
 因为各组位置互不重叠。若 $L$ 有一个或两个指标，无穷多个块被计入，也有无穷多个块没有被计入。沿被计入的块末 $M_j$，比值至少为 $1-M_{j-1}/M_j$，趋于 $1$；沿未计入的块末，比值至多为 $M_{j-1}/M_j$，趋于 $0$。比值始终在 $[0,1]$ 中，因此这些因子和两两积的上下盒维数分别为 $0,1$。若 $L=\{1,2,3\}$，每个位置都恰好被计入一次，比值恒为 $1$。由二进尺度公式，三重积的盒维数为 $1$。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 每个二进格 $Q$ 都是直径 $\sqrt d\,\ell(Q)$ 的盖片。对任意二进覆盖用 $\mathcal H_\infty^s(E)$ 的定义得到左边不等式。为证明右边，固定任意有限总费用的覆盖 $E\subset\bigcup_iU_i$，先用 $U_i\cap E$ 替代原盖片，删去空集。各新盖片位于根格内，直径不超过原值。
+
+对直径为 $t\in(0,L]$ 的盖片，选二进层使 $t\le\ell<2t$。任一坐标的跨度不超过 $t$，所以至多遇到三个该层格子的坐标区间；这给出至多 $3^d$ 个二进格，总费用不超过 $3^d2^s t^s$。若 $t>L$，直接用根格，费用 $L^s\le t^s$。若 $t=0$，盖片只是一个点；它在根格里，所以可用含该点的任意深层子格。给所有这类盖片依次分配上界 $\varepsilon 2^{-i}$，取格子足够小使其费用低于对应上界。这样对整个覆盖得到总费用不超过 $3^d2^s\sum_i(\operatorname{diam}U_i)^s+\varepsilon$ 的二进盖法。先取原覆盖费用下确界再令 $\varepsilon\downarrow0$，即得右边。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 边长为 $1/4$ 的非空叶子容量为 $(1/4)^{1/2}=1/2$，所以从左到右的容量为 $(1/2,1/2,0,1/2)$。左半格容量是 $\min(1/\sqrt2,1)=1/\sqrt2$，右半格容量是 $\min(1/\sqrt2,1/2)=1/2$，故根容量为 $\min(1,1/\sqrt2+1/2)=1$。例如选叶子质量 $(1/3,1/3,0,1/3)$，其左右半格质量分别为 $2/3,1/3$，各不超过相应容量，叶子也都不超容量，且总质量为 $1$。这给出了达到根容量的一张表。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 对任意 $\mathbb R^k$ 中的闭球 $\overline B(y,r)$，若 $E\cap T^{-1}(\overline B(y,r))$ 为空，其推前质量为零。否则取其中一点 $x_0$。对同一原像内任一点 $x$，有 $|T(x)-T(x_0)|\le 2r$，从而 $|x-x_0|\le2Lr$。因此
+$$
+T_*\mu(\overline B(y,r))\le\mu(\overline B(x_0,2Lr))
+\le A(2L)^s r^s.
+$$
+连续性使原像可测，且 $T(E)$ 紧，推前测度集中在这个像集上。若只要求普通的 Lipschitz 上界，常值映射就给出反例：将非零总质量全部压到单点，任意小球的质量不会随半径趋零，故不可能满足任何正指数的球增长界。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 对每个整数 $m\ge1$，令 $A_m$ 由 $E$ 中所有满足下列条件的点构成：对每个有理数 $q\in(0,1/m)$，有 $\mu(\overline B(x,q))\le m q^s$。对固定 $q$，球质量是联合 Borel 指标函数 $\mathbf1_{\{|x-y|\le q\}}$ 对 $y$ 的积分，故关于 $x$ 可测。$A_m$ 是可数多个 Borel 条件的交。几乎所有 $x\in E$ 都属于至少一个这样的 $A_m$：只需把 $m$ 取到 $m\ge A_x$ 且 $1/m\le r_x$。所以有某个 $m$ 使 $\mu(A_m)>0$。对每个 $x\in A_m$ 与实数 $0<r<1/m$，取有理数 $q_j\downarrow r$ 且 $q_j<1/m$；闭球递减到闭球 $\overline B(x,r)$，由有限性和测度的上连续性得到 $\mu(\overline B(x,r))\le mr^s$。
+
+令 $\nu=\mu|_{A_m}$。若 $\overline B(y,r)$ 与 $A_m$ 相交且 $r<1/(2m)$，取其中一个 $x\in A_m$，则 $\overline B(y,r)\subseteq\overline B(x,2r)$，故 $\nu(\overline B(y,r))\le m(2r)^s$；若不交就是零。对更大的 $r$，用 $\nu(\overline B(y,r))\le\nu(\mathbb R^d)\le\nu(\mathbb R^d)(2m)^s r^s$。于是命题 6.2 可用于这个非零限制测度，给出 $\dim_HE\ge s$。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 若两边维数都正，任取 $0<a<\dim_HE$、$0<b<\dim_HF$。由定理 6.5 分别构造集中于 $E,F$ 的概率测度 $\mu,\nu$，对闭球的质量上界分别为 $C_1r^a,C_2r^b$。在 $\mathbb R^{d+k}$ 的欧氏距离下，半径 $r$ 的闭球包含在两个坐标空间上半径均为 $r$ 的闭球之积中。因此 $\mu\otimes\nu$ 对它的质量不超过 $C_1C_2r^{a+b}$。由命题 6.2，$\dim_H(E\times F)\ge a+b$。让两个指数分别从下方逼近，得到所求。
+
+若例如 $\dim_H F=0$，取 $y\in F$，则 $E\times\{y\}\subseteq E\times F$，且前者与 $E$ 等距。等距嵌入不会改变 Hausdorff 维数：向前送直径不增，反向用坐标投影也不增，故上下两个维数界一致。因此积集至少有 $\dim_HE$；若 $E$ 的维数是零、$F$ 的维数正则交换因子即可，若二者都是零则所求下界也为零。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 由对称性和 Tonelli，把二维积分写在 $0\le y<x\le1$ 上的积分的两倍；对角线的二维 Lebesgue 测度为零。对 $0<t<1$，
+$$
+I_t(\mu)=2\int_0^1\int_0^x(x-y)^{-t}\,dy\,dx
+=\frac{2}{1-t}\int_0^1x^{1-t}\,dx
+=\frac{2}{(1-t)(2-t)}.
+$$
+若 $t\ge1$，内积分对任意 $x>0$ 都在 $y\uparrow x$ 时发散，故 $I_t(\mu)=+\infty$。发散来自任意接近对角线的一带点对，而不是只来自对角线本身。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** $I>0$，因为核在每个点对上都严格正，总乘积质量为 $M^2>0$（核可为无穷，但不能为零）。由 Markov 不等式，$A=\{x\in E:U_t^\mu(x)\le2I/M\}$ 的质量至少为 $M/2$。对 $x\in A$，有 $\mu(\overline B(x,r))\le(2I/M)r^t$。将 $\mu$ 限制为 $\nu=\mu|_A$；对任意球，若其与 $A$ 相交，取交中的点重新作中心并把半径加倍，得到 $\nu(\overline B(x,r))\le (2I/M)2^t r^t$，不交情形为零。由命题 6.2，
+$$
+\mathcal H_\infty^t(E)\ge\frac{\nu(E)}{(2I/M)2^t}
+\ge \frac{M^2}{2^{t+2}I}.
+$$
+这里使用的是不限制覆盖尺度的内容界，而非先取测度极限再倒推的结论。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 由命题 2.6，$\mu$ 对长度不超过 $1$ 的闭区间满足 $s$ 次方质量估计。对半径 $r\le1/2$ 的球，将它看成长 $2r$ 的区间；对 $1/2<r\le1$，用总质量 $1$ 放大常数。因此可用引理 7.2 得 $I_t(\mu)<\infty$ 对 $0<t<s$ 成立。
+
+反过来，两次独立抽样同落入某个第 $n+1$ 层柱集的概率为 $2^{n+1}(2^{-n-1})^2=2^{-n-1}$，且相应距离至多 $3^{-n-1}$。若 $3^{-n-1}\le r<3^{-n}$，则
+$$
+(\mu\otimes\mu)\{|x-y|\le r\}\ge2^{-n-1}\ge r^s/2.
+$$
+这些区间覆盖 $0<r<1$。由式（7.2），$I_t(\mu)\ge(t/2)\int_0^1r^{s-t-1}\,dr$，当 $t\ge s$ 时发散。特别地，在临界指数上有球增长界，却不一定有有限能量。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 对任意 $w\ne0$，方向积分是 $|w|^{-t}\int_0^\pi|\cos\theta|^{-t}\,d\theta$。在 $\pi/2$ 附近，$\sin u\le u$ 对 $u\ge0$ 成立，故角度因子至少为 $|\theta-\pi/2|^{-t}$，当 $t\ge1$ 时积分无限。无原子性给出 $(\mu\otimes\mu)\{x=y\}=\int\mu(\{x\})\,d\mu(x)=0$，于是非对角线的乘积质量为 $M^2>0$。按引理 7.5 的推前公式并用 Tonelli，此正质量部分上的方向积分各为无穷，故整个平均无限。
+
+对单位圆盘的归一化面积测度，任意闭球质量至多为其面积除以 $\pi$，即不超过 $r^2$。由引理 7.2 以 $s=2,t=1$ 得 $I_1(\mu)<\infty$。这份测度没有原子，所以刚证的一次投影能量方向平均仍然无限：原空间和投影方向的两个积分条件不能混用。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 因为 $C\subseteq[0,1]$，和集显然包含于 $[0,2]$。反过来，对 $z_0\in[0,2]$，三个区间
+$$
+[0,2/3],\quad[2/3,4/3],\quad[4/3,2]
+$$
+覆盖整个区间。选 $d_1\in\{0,2,4\}$ 使 $z_0$ 落在 $[d_1/3,(d_1+2)/3]$，则 $z_1=3z_0-d_1\in[0,2]$。反复进行，得到 $z_n\in[0,2]$ 和 $d_n\in\{0,2,4\}$，且
+$$
+z_0=\sum_{j=1}^n \frac{d_j}{3^j}+\frac{z_n}{3^n}.
+$$
+末项趋零。每个 $d_j$ 都可写成两个属于 $\{0,2\}$ 的数字之和；将这两列数字分别作三进展开，所得的 $x,y$ 依定义 2.1 都属于 $C$，并满足 $x+y=z_0$。因此 $C+C=[0,2]$。又 $P_{\pi/4}(x,y)=(x+y)/\sqrt2$，所以投影恰为 $[0,\sqrt2]$。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 导数两列为 $(1,2,1)^{\mathsf T}$、$(2,-1,1)^{\mathsf T}$，两列平方长度均为 $6$，内积为 $1$。因此
+$$
+DF^{\mathsf T}DF=\begin{pmatrix}6&1\\1&6\end{pmatrix},
+\qquad J_2DF=\sqrt{35}.
+$$
+行列式非零说明这两列独立。参数矩形面积为 $6$，由（8.2）可得归一化的平面面积 $6\sqrt{35}$。直接相乘两列长度只给出 $6$；还须乘两列夹角的正弦。Gram 行列式将这个修正写成平方长度乘积减去内积平方。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 标量图函数 $u=x^2-y^2$ 有 $\nabla u=(2x,-2y)$，因此（8.5）给出图面积项 $\sqrt{1+4(x^2+y^2)}$。用平面极坐标，
+$$
+\mathscr H^2
+=2\pi\int_0^R r\sqrt{1+4r^2}\,dr
+=\frac{\pi}{6}\bigl((1+4R^2)^{3/2}-1\bigr).
+$$
+圆盘投影面积为 $\pi R^2$。除圆心外，图面积项严格大于 $1$，且圆盘有正面积，因此曲面面积严格大于投影面积。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 导数及其 Gram 矩阵为
+$$
+Du=\begin{pmatrix}1&1\\2&-1\end{pmatrix},
+\qquad
+Du^{\mathsf T}Du=\begin{pmatrix}5&-1\\-1&2\end{pmatrix}.
+$$
+图参数的 Gram 矩阵还需加单位阵，所得 $\begin{pmatrix}6&-1\\-1&3\end{pmatrix}$ 的行列式为 $17$，故单位正方形上的图面积为 $\sqrt{17}$。只取 $1+\operatorname{tr}(Du^{\mathsf T}Du)$ 会得到 $\sqrt 8$；漏掉的是 $\det(Du^{\mathsf T}Du)=9$，因为二阶矩阵满足 $\det(I+M)=1+\operatorname{tr}M+\det M$。标量图时 $Du^{\mathsf T}Du$ 秩至多一，正好没有这一项；这里有两个独立斜率方向，不能照搬。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 两个导数列为 $(-R\sin\theta,R\cos\theta,0)$ 和 $(0,0,1)$，正交且长度为 $R$ 和 $1$，所以 $J_2DF=R$。在全部参数域积分得 $4\pi RH$。而把 $\theta$ 限在 $(0,2\pi)$，得到一个单射参数片，像是整片圆柱侧面去掉 $(R,0,z)$ 这条接缝。由（8.3），这一片面积为 $2\pi RH$。接缝可用 $N$ 个长度不超过 $H/N$ 的小区间覆盖，按二维费用其和为 $O(N^{-1})$，故 $\mathscr H^2$ 测度为零，原图像面积仍为 $2\pi RH$。参数域中的大部分圆柱点被走过两遍，导数满秩并不能阻止这种重复。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 设 $A=DF(G(y))$、$B=DG(y)$。由链式法则与行列式乘法，
+$$
+\det((AB)^{\mathsf T}AB)
+=\det(B^{\mathsf T}(A^{\mathsf T}A)B)
+=(\det B)^2\det(A^{\mathsf T}A).
+$$
+两边开非负平方根，给出 $J_m D(F\circ G)(y)=J_m DF(G(y))|\det DG(y)|$。这样换坐标时，图的倍率与参数域的体积倍率正好相乘。
+
+在开圆盘 $r=\sqrt{x^2+y^2}<R$ 上，上半球是 $u(x,y)=\sqrt{R^2-r^2}$ 的图。其梯度范数平方为 $r^2/(R^2-r^2)$，所以面积项为 $R/\sqrt{R^2-r^2}$。在平面极坐标中积分：
+$$
+2\pi R\int_0^R\frac{r}{\sqrt{R^2-r^2}}\,dr=2\pi R^2 .
+$$
+极坐标可在开圆盘中先移去半径接缝和原点，余下由 $(0,R)\times(0,2\pi)$ 单射参数化；原像里删去的半径和点是平面零测集，应用（8.3）也知它们的图像没有二维面积。闭上半球还多了赤道，它是有界区间的 Lipschitz 圆周像，分成 $N$ 小段的二维覆盖费用为 $O(N^{-1})$，故不改变面积。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** 水平线为 $y=t-2x$。它在正方形内的横坐标范围是
+$$
+\max(0,(t-1)/2)\le x\le \min(1,t/2),
+$$
+若下界超过上界就无交。沿该线每走 $dx$ 的弧长为 $\sqrt5\,dx$。因此截线长度是 $\sqrt5$ 乘以
+$$
+b(t)=
+\begin{cases}
+t/2,&0\le t\le1,\\
+1/2,&1\le t\le2,\\
+(3-t)/2,&2\le t\le3,\\
+0,&\text{其他}.
+\end{cases}
+$$
+梯度长度恒为 $\sqrt5$，同（9.6）相除，故推前密度就是 $b(t)$。三个区段上的质量依次是 $1/4,1/2,1/4$，总和 $1$ 与原正方形面积一致。水平长的积分为 $\sqrt5\int b(t)\,dt=\sqrt5$，与 $\int_E|\nabla f|\,d\mathcal L^2=\sqrt5$ 相同。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** 若 $0<t<2$，水平曲线 $y=t/x$ 在给定矩形中的横坐标范围是 $[\max(1,t),2]$。沿这条曲线，
+$$
+d\mathscr H^1=\sqrt{1+t^2/x^4}\,dx,\qquad
+|\nabla f|=\sqrt{x^2+(t/x)^2}=x\sqrt{1+t^2/x^4}.
+$$
+因此（9.6）给出的密度是 $\int_{\max(1,t)}^2 dx/x$，即
+$$
+\rho(t)=
+\begin{cases}
+\log2,&0<t<1,\\
+\log(2/t),&1\le t<2,\\
+0,&\text{其他}
+\end{cases}
+$$
+（端点值不影响密度）。积分为
+$\log 2+[t\log(2/t)+t]_{1}^{2}=1$，和原矩形面积吻合。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** 一维函数 $f(x,y)$ 在 $x=1$ 两侧函数值都趋于零，一阶 $x$ 导数从左的 $0$ 与右的 $2(x-1)$ 连续相接，对 $y$ 的导数恒为零，所以 $f$ 为 $C^1$。$x\le1$ 的部分面积为 $1$，全部压到高度零，给出点质量 $\delta_0$。对 $0<t<4$，水平线为 $x=1+\sqrt t$，其长度为 $1$，梯度长度为 $2\sqrt t$。故其余部分按（9.6）给密度 $\mathbf1_{(0,4)}(t)/(2\sqrt t)$，质量为 $2$，连同原子总质量为 $3$。
+
+临界部分 $C_f\cap\Sigma_0$ 含任意多条两两不交、各长为 $1$ 的竖直线段，因此由 $\mathscr H^1$ 的可加性其测度为无穷。但在（9.5）中，高度上的测度是 $dt$ 而不是推前质量，零点处无穷的内积分对积分贡献仍为零。在其他高度，只有 $0<t<4$ 的水平线长为 $1$，故水平端积分为 $4$。体积端直接算 $\int_1^3 2(x-1)\,dx=4$，吻合。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** 在单位球内除去原点，$\nabla f=2x$；对 $0<t<1$，水平集是 $\sqrt t\,S^{d-1}$，其面积为 $t^{(d-1)/2}\mathscr H^{d-1}(S^{d-1})$，来自伸缩的 $(d-1)$ 次幂。因此单位球 Lebesgue 测度的推前密度是
+$$
+\frac{\mathscr H^{d-1}(S^{d-1})}{2}t^{d/2-1}\mathbf1_{(0,1)}(t).
+$$
+原点的 $d$ 维测度为零。积分该密度，得到 $\omega_d=\mathscr H^{d-1}(S^{d-1})/d$，即所求的球面面积。对半径 $R$ 的球，未归一的密度公式不变，只是范围改为 $(0,R^2)$。均匀概率还需除以球的体积 $\omega_d R^d$，故密度为
+$$
+\frac d{2R^d}t^{d/2-1}\mathbf1_{(0,R^2)}(t).
+$$
+积分为 $1$，在零点无原子。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** 写 $A_D=\mathcal L^{d-1}(D)$。对 $t>0$，负分支 $s=-\sqrt t$ 在 $0<t<a^2$ 出现，正分支 $s=\sqrt t$ 在 $0<t<b^2$ 出现。每张图的 $\mathscr H^{d-1}$ 面积是 $A_D$，而两处的梯度长度均为 $2\sqrt t$。因此密度为
+$$
+\frac{A_D}{2\sqrt t}\left[
+(1-\lambda\sqrt t)\mathbf1_{(0,a^2)}(t)
++(1+\lambda\sqrt t)\mathbf1_{(0,b^2)}(t)\right]\quad (t>0),
+$$
+其他地方为零，且 $t=0$ 没有点质量（$s=0$ 的 $d$ 维体积为零）。也就是说，$0<t<a^2$ 时密度是 $A_D/\sqrt t$，两张图的 $\lambda$ 项恰好抵消；$a^2<t<b^2$ 时只剩 $A_D(1+\lambda\sqrt t)/(2\sqrt t)$。总质量可逐分支计算：
+$$
+A_D\left(a-\frac{\lambda a^2}{2}+b+\frac{\lambda b^2}{2}\right)
+=A_D\int_{-a}^b (1+\lambda s)\,ds,
+$$
+与原测度的质量正好相同。
+
+</div>

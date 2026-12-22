@@ -12,6 +12,8 @@
 4. [图上哪条边删掉，会让电流改道？](04_resistor_effective_transient.md)
 5. [来回走一趟的平均步数为何由有效电阻决定](05_effective_resistance_commute_time.md)
 6. [图热方程的最大值原理](06_graph_heat_maximum_principle.md)
+7. [矩阵树定理与有效电阻的森林公式](07_matrix_tree_and_resistance_forest_ratios.md)
+8. [带根森林与拉普拉斯预解核](08_rooted_forests_and_laplacian_resolvent.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第七、八章把加权生成树、有效电阻和图热核连成一条线。后续可继续研究随机生成树的边相关与图的谱估计。

@@ -34,6 +34,16 @@
       "title": "第四章　欧拉类如何记录零点"
     },
     {
+      "id": "complex-line-bundles-and-degree",
+      "file": "05_complex_line_bundles_and_degree.md",
+      "title": "第五章　复线丛、张量积与第一陈数"
+    },
+    {
+      "id": "connections-and-first-chern-form",
+      "file": "06_connections_and_first_chern_form.md",
+      "title": "第六章　联络怎样从曲率读出第一陈数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

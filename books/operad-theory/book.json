@@ -19,6 +19,26 @@
       "title": "第一章　把一个运算插入另一个运算的指定输入"
     },
     {
+      "id": "free-operads-and-planar-trees",
+      "file": "02_free_operads_and_planar_trees.md",
+      "title": "第二章　自由 Operad 与平面树"
+    },
+    {
+      "id": "associative-operads-and-presentations",
+      "file": "03_associative_operads_and_presentations.md",
+      "title": "第三章　加上关系：结合 Operad 与它的代数"
+    },
+    {
+      "id": "symmetric-operads-and-labelled-inputs",
+      "file": "04_symmetric_operads_and_labelled_inputs.md",
+      "title": "第四章　对称 Operad 与输入标签"
+    },
+    {
+      "id": "commutative-and-lie-operads",
+      "file": "05_commutative_and_lie_operads.md",
+      "title": "第五章　交换 Operad 与李 Operad"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

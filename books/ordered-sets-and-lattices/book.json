@@ -49,6 +49,16 @@
       "title": "第七章　格中的理想与素滤子"
     },
     {
+      "id": "modular-lattices-and-rank",
+      "file": "08_modular_lattices_and_rank.md",
+      "title": "第八章　模格的区间转置与秩"
+    },
+    {
+      "id": "algebraic-lattices-and-compact-elements",
+      "file": "09_algebraic_lattices_and_compact_elements.md",
+      "title": "第九章　代数格的紧元与理想表示"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

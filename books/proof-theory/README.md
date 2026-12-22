@@ -11,6 +11,8 @@
 3. [合取前提怎样拆开而不丢失可证性](03_invertible_antecedent_conjunction.md)
 4. [原子片段中的切规则消去](04_cut_admissibility_atomic_fragment.md)
 5. [合取片段的保高度弱化](05_height_preserving_weakening_small_fragment.md)
+6. [保高度收缩与复合切的消去](06_contraction_and_compound_cut.md)
+7. [合取与析取：找到证明，或找到反赋值](07_positive_proof_search.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+后续可比较含蕴涵的直觉主义相继式、经典多后件相继式与各自的规约；本书目前只在已经列明的片段内证明相应的切消去结论。

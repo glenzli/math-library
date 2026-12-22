@@ -19,6 +19,46 @@
       "title": "第一章　微分拓扑的对象与第一个例子"
     },
     {
+      "id": "rank-immersions-embeddings",
+      "file": "02_rank_immersions_embeddings.md",
+      "title": "第二章　常秩映射、浸入与嵌入"
+    },
+    {
+      "id": "transversality-and-fiber-products",
+      "file": "03_transversality_and_fiber_products.md",
+      "title": "第三章　横截相交与纤维积"
+    },
+    {
+      "id": "sard-and-parametric-transversality",
+      "file": "04_sard_and_parametric_transversality.md",
+      "title": "第四章　Sard 定理与参数横截"
+    },
+    {
+      "id": "degree-of-smooth-maps",
+      "file": "05_degree_of_smooth_maps.md",
+      "title": "第五章　从原像计数到映射度"
+    },
+    {
+      "id": "vector-bundles-and-normal-bundles",
+      "file": "06_vector_bundles_and_normal_bundles.md",
+      "title": "第六章　向量丛与法丛"
+    },
+    {
+      "id": "tubular-neighborhoods-and-retractions",
+      "file": "07_tubular_neighborhoods_and_retractions.md",
+      "title": "第七章　管状邻域与最近点投影"
+    },
+    {
+      "id": "morse-lemma-and-index",
+      "file": "08_morse_lemma_and_index.md",
+      "title": "第八章　Morse 引理与临界点指数"
+    },
+    {
+      "id": "morse-functions-and-sublevels",
+      "file": "09_morse_functions_and_sublevels.md",
+      "title": "第九章　Morse 函数与子水平集"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

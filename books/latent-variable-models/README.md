@@ -9,6 +9,8 @@
 1. [两个已知来源的混合比例怎样估计](01_introduction_to_latent_variable_models.md)
 2. [两类潜在群体何时可以从三个观测恢复](02_mixture_identifiability.md)
 3. [看不见分组会少掉多少参数信息](03_mixture_observed_information.md)
+4. [有限潜标签的 EM：下界、支撑与固定点](04_finite_latent_em_and_likelihood_bounds.md)
+5. [正态混合：方差塌缩与有下界的 EM](05_gaussian_mixture_variance_floor.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -16,4 +18,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+此前的标签按记录独立。下一步可以改为相邻标签相关的有限状态模型，推导前向、后向与转移次数的条件期望。

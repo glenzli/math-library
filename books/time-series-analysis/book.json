@@ -34,6 +34,16 @@
       "title": "第四章　相同的 MA(1) 协方差能来自两套参数"
     },
     {
+      "id": "spectral-measure-and-filtering",
+      "file": "05_spectral_measure_and_filtering.md",
+      "title": "第五章　把协方差读成频率分布"
+    },
+    {
+      "id": "linear-prediction-and-wold",
+      "file": "06_linear_prediction_and_wold.md",
+      "title": "第六章　用过去预测，留下新的扰动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

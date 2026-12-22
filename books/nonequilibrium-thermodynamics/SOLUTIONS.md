@@ -372,3 +372,132 @@ $$
 因此总功率非零时，虽然相对平均值的温差有固定极限，平均值却线性漂移，不可能有稳态。总功率为零时，$s=0$，$v^*$ 加上任意共同常数都给出稳态；从给定初值演化时，常数取原先的平均值 $\bar u(0)$。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1　题解。** 两条边上的详细平衡分别要求 $\pi_2=2\pi_1$、$\pi_3=3\pi_2$。用 $\sum_i\pi_i=1$ 归一化，得到 $\pi=(1,2,6)/9$。在当前均匀状态，$J_{12}=(2-1)/3=1/3$、$J_{23}=(3-1)/3=2/3$。每条边的点概率比为 $1$，所以
+$$
+\dot S=0,\qquad
+\Phi=\frac13\log2+\frac23\log3,\qquad
+\sigma=\frac13\log2+\frac23\log3>0.
+$$
+最后一个等式可用命题 5.4，也可直接注意两个方向的流量比此时就是率比。均匀状态下系统熵的一阶变化为零，但分布不是稳态，边上的概率收支没有平衡。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2　题解。** 令 $\beta=1/(k_{\mathrm B}T)$、$Z=\sum_i e^{-\beta E_i}$，并令 $\pi_i=e^{-\beta E_i}/Z$。正反率比 $e^{-\beta(E_j-E_i)}$ 恰等于 $\pi_j/\pi_i$，所以每条边都满足 $\pi_i k_{ij}=\pi_j k_{ji}$。把主方程代入能量均值的导数，每条固定取向的边贡献 $J_{ij}(E_j-E_i)$，故
+$$
+\Phi=\sum_{(i,j)\in\mathcal E}J_{ij}\log\frac{k_{ij}}{k_{ji}}
+=-\beta\sum_{(i,j)\in\mathcal E}J_{ij}(E_j-E_i)=-\beta\dot{\bar E}.
+$$
+再由 $\log\pi_i=-\beta E_i-\log Z$，
+$$
+\bar E-k_{\mathrm B}T S(p)=k_{\mathrm B}T\big(D(p\Vert\pi)-\log Z\big).
+$$
+温度和能级都固定，$\log Z$ 为常数。正分量时，定理 5.6 给出自由能导数 $-k_{\mathrm B}T\sigma\le0$。若初始有零分量，质量为零的连通分量始终不贡献能量和熵。对其他分量，记其守恒的总质量为 $m_C>0$，并以 $p_i/m_C$ 作为分量内概率。命题 5.2 使它在 $t>0$ 的各项为正，详细平衡用分量内归一化的 Gibbs 分布仍成立，所以各分量内自由能不增。整个系统 自由能等于这些分量内自由能以 $m_C$ 加权之和，再加常数 $k_{\mathrm B}T\sum_C m_C\log m_C$，因此同样不增。由熵的连续性，结论延伸至初始时刻。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3　题解。** 对称转移率给出每个 $\log(k_{ij}/k_{ji})=0$，所以 $\Phi=0$，命题 5.4 变成 $\dot S=\sigma$。在正状态下，等号恰在各条边的两方向流量一致时成立，即相邻 $p_i=p_j$。若图连通，这迫使 $p_i=1/n$。图不连通时，只能推出每个分量内的分布相平。令四状态仅有两条边 $1\leftrightarrow2$、$3\leftrightarrow4$，正反率皆为 $1$；取 $p=(3/8,3/8,1/8,1/8)$。每条边净流为零，故这个分布始终保持、$\dot S=0$，但全图分布不均匀。若初始有零分量，连通模型的等号判据在任意 $t>0$ 仍适用，因为此时所有分量为正。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4　题解。** 例题给出 $p(t)\to\pi=(2/3,1/3)$。由定理 5.6，
+$$
+\int_0^\infty \sigma(p(t))\,\mathrm dt
+=D(p(0)\Vert\pi)-D(\pi\Vert\pi)
+=\tfrac12\log(3/4)+\tfrac12\log(3/2)
+=\tfrac12\log(9/8).
+$$
+对固定边 $1\to2$，由例中的净流得 $\Phi(p(t))=\tfrac12e^{-3t}\log2$，所以积分为 $(\log2)/6$。另一方面，系统熵差为
+$$
+S(\pi)-S(p(0))=\log3-\frac23\log2-\log2
+=\log3-\frac53\log2.
+$$
+把它与 $(\log2)/6$ 相加，得 $\log3-\tfrac32\log2=\tfrac12\log(9/8)$，与总熵产的直接积分一致。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5　题解。** 对称率使 $\pi=(1/3,1/3,1/3)$ 满足详细平衡，每边 $c_{ij}=k/3$。于是 $h=(3\varepsilon,-3\varepsilon,0)$，
+$$
+\|h\|_\pi^2=\frac{9\varepsilon^2+9\varepsilon^2}{3}=6\varepsilon^2,
+\qquad
+\mathscr D(h)=\frac k3(36\varepsilon^2+9\varepsilon^2+9\varepsilon^2)=18k\varepsilon^2.
+$$
+取 $\delta=3|\varepsilon|$。定理 5.6 将 $\sigma$ 夹在 $18k\varepsilon^2/(1+\delta)$ 与 $18k\varepsilon^2/(1-\delta)$ 之间；将 $D$ 夹在 $3\varepsilon^2/(1+\delta)$ 与 $3\varepsilon^2/(1-\delta)$ 之间。对 $\varepsilon\ne0$ 相除并让 $\delta\to0$，得 $\sigma/D\to6k$。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1　题解。** 以 $1\to2\to3\to1$ 为环方向，正反率比之积为 $(2/1)(3/2)(u/3)=u$，故亲和力为 $\log u$。定理 6.3 表明详细平衡恰在 $u=1$。由 $12$ 与 $23$ 两边上的详细平衡，$\pi_2=2\pi_1,\ \pi_3=\tfrac32\pi_2=3\pi_1$；归一化得 $\pi=(1,2,3)/6$。当 $u\ne1$ 时不存在详细平衡，真正的稳态上总熵产率严格正。顶点流量守恒使环上三个顺向净流等于同一个 $J$。命题 6.4 给出 $\sigma(\pi)=J\log u$，所以 $J$ 与 $\log u$ 同号：$u>1$ 时顺向，$u<1$ 时逆向。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2　题解。** 写 $\pi=(x,y,z)$。按顺向净流相等，
+$$
+4x-y=2y-z=2z-x.
+$$
+前一等式得 $z=3y-4x$，后一等式得 $3z=2y+x$。解得 $y=(13/7)x,\ z=(11/7)x$，所以
+$$
+\pi=(7,13,11)/31,\qquad J=4x-y=15/31.
+$$
+三条边的顺逆率比相乘为 $4\cdot2\cdot2=16$，故亲和力为 $\log16$，稳态熵产率为 $J\log16=(15/31)\log16$。该结果也能从每条稳态流独立核对：三条流量比依次为 $28/13,26/11,22/7$，它们的乘积确为 $16$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3　题解。** 将第一环三个顶点的流量守恒式相加，环内边的贡献两两抵消，所以唯一的跨环边 $3\to4$ 的稳态净流为零，即 $\pi_4=3\pi_3$。对第一个环内的平移对称率，三个顶点取相同质量会使各顶点的流入等于流出；第二个环也一样。于是取每个第一环状态质量 $c$、每个第二环状态质量 $3c$，桥上也守恒。归一化得 $c=1/12$，由命题 6.1 这就是唯一稳态。两个环的共同顺向净流依次为 $(2-1)/12=1/12$、$(1-3)/4=-1/2$；亲和力依次为 $3\log2$、$-3\log3$。桥无净流，故命题 6.4 给出
+$$
+\sigma(\pi)=\frac14\log2+\frac32\log3 .
+$$
+第二环净流为负只表示净流方向与所选正向相反，其亲和力也为负，故它的产熵贡献仍为正。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4　题解。** 稳态 $\pi=(1/3,1/3,1/3)$。在每个顶点，顺向项对 $\sigma_{\mathrm{keep}}$ 的贡献是 $2p_i\log2$，逆向项是 $p_i\log(1/2)$。合计为 $(\sum_i p_i)\log2=\log2$。由主方程直接算得
+$$
+\dot p=(-5/6,\,1/6,\,2/3),\qquad r=(3/2,\,1,\,1/2).
+$$
+于是
+$$
+-\dot D=-\sum_i\dot p_i\log r_i=\frac{5\log3-\log2}{6}.
+$$
+逐边核对：在 $1\to2,2\to3,3\to1$ 上，正反流量对依次为 $(1,1/3),(2/3,1/6),(1/3,1/2)$。因此总熵产是
+$$
+\sigma=\frac23\log3+\frac12\log4-\frac16\log(2/3)
+=\frac56\log6,
+$$
+恰等于上述两项之和。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5　题解。** 新率仍在同一双向图上为正。新的稳态候选流 $\pi_i k_{ij}^*$ 等于旧的 $\pi_j k_{ji}$，恰与旧流翻转，所以新净流为 $-J_{ij}^\pi$。原稳态净流的顶点和为零，新和也为零，故 $\pi$ 仍是稳态；连通性又保证唯一。逐条边，
+$$
+\log\frac{k_{ij}^*}{k_{ji}^*}
+=-\log\frac{k_{ij}}{k_{ji}}+2(\log\pi_j-\log\pi_i).
+$$
+沿闭环求和，最后一项消去，故每个环路的亲和力都变号。总熵产率可以用命题 6.4 得到：净流与亲和力同时变号，乘积不变。也可直接看定义 5.3，每对正、反稳态流量交换，所以净流和其对数比都变号。
+
+这里的率确实对应稳态下的时间反转：令 $D_\pi=\operatorname{diag}(\pi_i)$，由于 $\pi Q=0$，新生成矩阵的对角元也满足 $Q_{ii}^*=Q_{ii}$，从而 $Q^*=D_\pi^{-1}Q^{\mathsf T}D_\pi$。将相似变换代入指数的幂级数，得到 $(e^{tQ^*})_{ij}=\pi_j(e^{tQ})_{ji}/\pi_i$。这正是原过程在稳态下已知后一个时刻位于 $i$、追问此前位于 $j$ 的条件概率；逐个间隔应用此式，有限时刻的联合律也按相反时间次序读取。
+
+</div>

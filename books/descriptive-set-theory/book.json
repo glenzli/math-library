@@ -19,6 +19,16 @@
       "title": "第一章　Baire 空间中的柱集与 Borel 层级"
     },
     {
+      "id": "trees-closed-sets-and-compact-witnesses",
+      "file": "02_trees_closed_sets_and_compact_witnesses.md",
+      "title": "第二章　用树编码闭集与紧见证"
+    },
+    {
+      "id": "analytic-sets-and-universal-projection",
+      "file": "03_analytic_sets_and_universal_projection.md",
+      "title": "第三章　解析集：投影、通用集合与对角线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

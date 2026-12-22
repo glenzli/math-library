@@ -44,6 +44,16 @@
       "title": "第六章　能量耗散与 LaSalle 不变性原理"
     },
     {
+      "id": "measure-preserving-recurrence-and-kac",
+      "file": "07_measure_preserving_recurrence_and_kac.md",
+      "title": "第七章　概率守恒时，为什么会再回来"
+    },
+    {
+      "id": "time-averages-and-birkhoff",
+      "file": "08_time_averages_and_birkhoff.md",
+      "title": "第八章　一条轨道的时间平均会到哪里"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

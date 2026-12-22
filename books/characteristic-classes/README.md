@@ -10,11 +10,14 @@
 2. [绕一圈换方向怎样阻止全局取向](02_stiefel_whitney_obstruction.md)
 3. [球面向量场的零点为何不能都消掉](03_poincare_hopf_index_sphere.md)
 4. [欧拉类如何记录零点](04_euler_class_zero_obstruction.md)
+5. [复线丛、张量积与第一陈数](05_complex_line_bundles_and_degree.md)
+6. [联络怎样从曲率读出第一陈数](06_connections_and_first_chern_form.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-各章从所需先修与可检验的例子出发。
+第一至第四章用绕数和零点理解实平面丛的欧拉类。第五章用它分类闭定向曲面上的光滑复线丛，算出重言线丛的次数。第六章再用酉联络的曲率核对同一个整数，并说明换联络、张量积及拉回怎样作用于计算。之后可进入高秩复向量丛与更高陈类。
 
-下一批章节依学科主线安排如下。
+- Raoul Bott、Loring W. Tu，[Characteristic Classes](https://link.springer.com/chapter/10.1007/978-1-4757-3951-0_5)，见 *Differential Forms in Algebraic Topology*（1982，第 266–305 页）。可对照复线丛的陈类与欧拉类的关系。
+- Danny Calegari，[Introduction to Differential Geometry，第 4 章](https://math.uchicago.edu/~dannyc/courses/riem_geo_2019/differential_geometry.pdf#page=31)（2022 年讲义，第 31–38 页）。可并读联络、曲率与陈形式的规范化；本书第六章用曲面上的 Stokes 公式和零点绕数证明积分公式。

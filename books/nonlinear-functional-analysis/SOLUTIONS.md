@@ -493,3 +493,132 @@ $$
 其中参照的不动点是 $0$。命题 5.8 的证明可以除以同一个正常数 $\alpha(1-\alpha)$，这里的权重却趋于零，没有统一的正下界。因此不能由带权和的上界推出无权残差平方和的上界。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** $\alpha_n\ge3/4$，所以 $\sum_n\alpha_n$ 发散；而 $\alpha_n(1-\alpha_n)\le 1-\alpha_n=2^{-n-2}$，故后一个和有限。两种 $T_i$ 都是非扩张的，前者由截断正部的 Lipschitz 常数为一，后者是反号等距。在 $T_1$ 下，由于 $x_0=-1<0$ 且每一步乘的系数 $1-\alpha_n$ 为正，$x_n$ 始终为负，故
+$$
+x_n=-\prod_{j=0}^{n-1}(1-\alpha_j)\longrightarrow0.
+$$
+这里每个因子都不超过 $1/4$，所以乘积趋零，极限是 $T_1$ 的一个不动点。
+
+在 $T_2$ 下，$x_{n+1}=(1-2\alpha_n)x_n=-(1-2^{-n-1})x_n$。故符号逐步翻转，绝对值等于 $\prod_{j=0}^{n-1}(1-2^{-j-1})$。对 $0\le s\le1/2$，有 $0\le-\log(1-s)=\int_0^s (1-t)^{-1}dt\le2s$，所以这个乘积的对数收敛到有限实数，乘积极限为正。奇偶子列因而趋于相反的两个非零数，不能收敛。同一列 $\alpha_n$ 对第一种映射可以成功，却对第二种失败；只控制 $\sum_n\alpha_n$ 不足以保证定理的结论。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 引理 6.1 保证 $x\in C$，于是 $Tx$ 有定义。令 $u=Tx+w$，$e_n=x_n-Tx_n-w$，其中 $\|e_n\|\to0$。因为 $x_n-u=(Tx_n-Tx)+e_n$，有
+$$
+\|x_n-u\|\le\|x_n-x\|+\|e_n\|.
+$$
+又因 $(x_n)$ 有界，
+$$
+\limsup_{n\to\infty}\bigl(\|x_n-u\|^2-\|x_n-x\|^2\bigr)\le 0.
+$$
+但展开左边可得 $\|x-u\|^2+2\langle x_n-x,x-u\rangle\to\|x-u\|^2$。故 $x=u=Tx+w$，即 $x-Tx=w$。只用 $u$ 作范数中的参照向量，没有把 $u$ 送进映射 $T$，所以无须先证明 $u\in C$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 每个 $\alpha_n\le1/2$，故
+$$
+S_N=\sum_{n=0}^N\alpha_n(1-\alpha_n)
+\ge \frac12\sum_{n=0}^N \frac1{\sqrt{n+4}}
+\ge \frac12\int_0^{N+1}\frac{dt}{\sqrt{t+4}}
+=\sqrt{N+5}-2.
+$$
+第二个不等式使用被积函数递减；右侧对 $N\ge0$ 为正并趋于无穷。于是定理 6.4 适用，将该估计代入式（6.2）即得所求。这是原映射方程的残差 $\|Tx_N-x_N\|$ 的上界，为 $O(N^{-1/4})$，并不是到某个不动点的范数距离或其收敛速度。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 由定理 6.4 的证明，$(x_n)$ 有界且 $\|x_n-Tx_n\|\to0$。由额外紧性，$(Tx_n)$ 有一条范数收敛子列 $Tx_{n_j}\to p$。残差趋零意味着 $x_{n_j}\to p$ 同样在范数下成立。$C$ 闭，所以 $p\in C$，再由非扩张性，
+$$
+\|Tp-p\|\le\|Tp-Tx_{n_j}\|+\|Tx_{n_j}-p\|
+\le\|p-x_{n_j}\|+\|Tx_{n_j}-p\|\to0 .
+$$
+故 $p\in F$。式（6.3）表明 $\|x_n-p\|$ 单调不增，而它的子列趋零，所以整列强收敛到 $p$。这里不是从有界的轨道本身抽取范数收敛子列，而是在映射的像里借额外紧性抽取，再用残差把它传回轨道。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 令 $d_n=\|x_n-p_n\|$。因 $p_n\in F$ 且序列 Fejér 单调，有 $d_{n+1}\le\|x_{n+1}-p_n\|\le d_n$，故 $d_n$ 有极限。对 $m\ge n$，将式（6.1）用于 $p_m=P_Fx_m$ 及候选 $p_n\in F$，得 $\langle x_m-p_m,p_n-p_m\rangle\le0$。于是
+$$
+\|p_m-p_n\|^2\le \|x_m-p_n\|^2-\|x_m-p_m\|^2
+\le d_n^2-d_m^2.
+$$
+因此 $(p_n)$ 是范数柯西列，在非空闭子集 $F$ 中有范数极限 $p$。
+
+若 $x_n\rightharpoonup q\in F$，对每个 $n$ 应用投影不等式得 $\langle x_n-p_n,q-p_n\rangle\le0$。这里 $x_n-p_n\rightharpoonup q-p$ 且有界，$q-p_n$ 按范数趋于 $q-p$；用 Cauchy–Schwarz 先把第二因子换成 $q-p$ 再取弱极限，得 $\|q-p\|^2\le0$。所以 $p=q$。结论是投影序列强收敛，并不需要轨道本身也强收敛。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 记 $p=P_Ma$、$m_n=P_Mx_n$、$v_n=x_n-m_n$。正交投影线性，且 $P_M m_n=m_n$。由式（7.1），
+$$
+m_{n+1}-p=(1-\alpha_n)(m_n-p),\qquad v_{n+1}=\alpha_n(a-p).
+$$
+对 $\alpha_n=1/(n+2)$，连续相乘的因子 $(j+1)/(j+2)$ 望远镜相消。于是对 $n\ge1$，
+$$
+P_Mx_n=p+\frac{P_Mx_0-p}{n+1},\qquad x_n-P_Mx_n=\frac{a-p}{n+1}.
+$$
+两项分别趋于 $p$ 和 $0$，故 $x_n$ 确实强收敛到 $P_Ma$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 令 $d_n=\|x_n-x_{n-1}\|$（$n\ge1$）。因 $\alpha_n=1/(n+2)$，有 $1-\alpha_n=(n+1)/(n+2)$ 且 $|\alpha_n-\alpha_{n-1}|=1/[(n+1)(n+2)]$。将式（7.3）乘以 $n+2$ 得
+$$
+(n+2)d_{n+1}\le(n+1)d_n+\frac{L}{n+1}.
+$$
+从 $1$ 加到 $n$，得到 $(n+2)d_{n+1}\le2d_1+L\sum_{j=1}^n 1/(j+1)\le 2d_1+L\log(n+1)$，最后一步用 $1/t$ 的递减性和积分比较。定理 7.2 的证明中给出 $\|x_n-Tx_n\|\le d_{n+1}+\alpha_nL$，代入便得题给的估计。
+
+这个估计针对残差；若没有一个额外不等式把到选中点的距离用残差控制，不能据此估计 $\|x_n-p\|$。例如 $T=I$ 时，任意 $x_n$ 的残差恒为零，但只要 $x_0\ne a$，对这组参数，公式 $x_n-a=(x_0-a)/(n+1)$ 就说明有限步时仍有正距离。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 若只去掉 $\alpha_n\to0$，可取 $H=C=\mathbb R$、$T(x)=0$、$a=1$ 和 $\alpha_n=1/2$。此时 $\sum_n\alpha_n=+\infty$，总变动之和为零，但从第一步起 $x_n=1/2$，不是 $P_Fa=0$。
+
+若只去掉 $\sum_n\alpha_n=+\infty$，令 $H=C=\mathbb R$、$T(x)=x$、$a=1$、$x_0=0$，且 $\alpha_n=2^{-n-2}$。这列参数递减到 $0$，总变动之和为 $\alpha_0=1/4$，但它的和有限。此时 $F=\mathbb R$、$P_Fa=1$，而
+$$
+x_n-1=-\prod_{j=0}^{n-1}(1-\alpha_j).
+$$
+由 $-\log(1-\alpha_j)\le 2\alpha_j$（各 $\alpha_j\le1/2$），乘积极限严格为正。所以迭代虽有极限，却不趋于锚点 $1$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 记 $a_k=1/(k+2)$、$b_k=1/(k+2)^2$。两列都趋零，而 $\sum_k a_k=+\infty$，故前两条成立。每对相邻项的差 $|\alpha_{2k+1}-\alpha_{2k}|=a_k-b_k$ 的和发散，因为 $\sum_k b_k<\infty$，所以总变动条件不成立。
+
+由 $x_{n+1}=\alpha_n-(1-\alpha_n)x_n$，两步合并得到
+$$
+x_{2k+2}=b_k-(1-b_k)a_k+(1-b_k)(1-a_k)x_{2k}.
+$$
+令 $u_k=x_{2k}+1$、$\beta_k=1-(1-b_k)(1-a_k)$，则 $u_{k+1}=(1-\beta_k)u_k+2b_k$。注意 $\beta_k\ge a_k$ 且 $0<\beta_k<1$，所以 $\sum_k\beta_k$ 发散。对绝对值使用引理 7.1 第一部分（误差 $2b_k$ 可求和），得到 $u_k\to0$，即 $x_{2k}\to-1$。然后 $x_{2k+1}=a_k-(1-a_k)x_{2k}\to1$。锚点影响虽逐次减小且总量发散，但对奇偶步的不平衡足以维持折返。这个例子说明不能仅凭前两条给出定理里的强收敛保证，并不说明每一种收敛步长都必须满足总变动有限。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 从 $x_0=y_0$ 开始另外定义一条精确的 Halpern 轨道 $(x_n)$。对两条更新取差，锚点相同，由非扩张性有
+$$
+\|y_{n+1}-x_{n+1}\|
+\le(1-\alpha_n)\|Ty_n-Tx_n\|+\|e_n\|
+\le(1-\alpha_n)\|y_n-x_n\|+\|e_n\|.
+$$
+因 $\sum_n\alpha_n=+\infty$ 且误差的范数和有限，由引理 7.1 第一部分得 $\|y_n-x_n\|\to0$。定理 7.2 给出 $x_n\to P_Fa$，于是用三角不等式得 $y_n\to P_Fa$。必须知道 $y_n$ 始终在 $C$ 中，因为误差可能把一个凸组合推出 $C$，而题中的 $T$ 只在 $C$ 上定义，下一步可能根本没有意义。
+
+</div>

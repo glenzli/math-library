@@ -1,6 +1,6 @@
 # 度量几何
 
-本书从具体例子进入度量几何，逐步建立定义与基本结论。
+用有限网格记录一条线段，网越密，能看清的距离就越多。如果空间本身也在变化，怎么判断这些距离会拼成一个共同的极限？本书从 Gromov–Hausdorff 距离与对应失真开始，建立紧度量空间的收敛判据，再由曲线长度和中点构造说明最短路何时存在；最后用 CAT(0) 三角形比较研究最近点、等距作用的固定点，以及这些空间的 GH 极限。先修为度量空间的紧致性、完备性和实分析中的连续性。
 
 当前版本为扩写中的阶段稿。
 
@@ -8,11 +8,17 @@
 
 1. [用有限网格逼近整条度量线段](01_introduction_to_metric_geometry.md)
 2. [不放进共同空间也能比较两种形状](02_gh_correspondence.md)
+3. [紧度量空间何时有收敛子列](03_gh_completeness_and_precompactness.md)
+4. [从中点构造最短路](04_length_spaces_and_geodesic_limits.md)
+5. [用欧氏三角形判断距离弯向哪里](05_cat0_triangle_comparison.md)
+6. [最近点、固定点与 CAT(0) 极限](06_cat0_convexity_and_limits.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-各章从所需先修与可检验的例子出发。
+进一步可将比较三角形换成球面或双曲平面的模型，并区分局部比较条件、全局比较条件和带基点的几何收敛。
 
-下一批章节依学科主线安排如下。
+对照阅读：Anton Petrunin，[Lectures in Metric Geometry](https://anton-petrunin.github.io/metric-geometry/tex/lectures.pdf)，第 1 讲（拼接、测地线与长度空间）和第 5 讲（GH 空间与紧性）；Mikhail Gromov，[Metric Structures for Riemannian and Non-Riemannian Spaces](https://link.springer.com/book/10.1007/978-0-8176-4583-0)。
+
+对照阅读：Martin R. Bridson、André Haefliger，[Metric Spaces of Non-Positive Curvature](https://link.springer.com/book/10.1007/978-3-662-12494-9)，第二部分第 1–2 章（CAT(0) 比较、投影与等距作用）。

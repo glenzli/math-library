@@ -39,6 +39,16 @@
       "title": "第五章　多项式的伊藤公式"
     },
     {
+      "id": "continuous-ito-integral-and-quadratic-variation",
+      "file": "06_continuous_ito_integral_and_quadratic_variation.md",
+      "title": "第六章　连续的 Itô 积分与二次变差"
+    },
+    {
+      "id": "ito-formula-for-continuous-ito-processes",
+      "file": "07_ito_formula_for_continuous_ito_processes.md",
+      "title": "第七章　连续 Itô 过程的伊藤公式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

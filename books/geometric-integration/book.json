@@ -24,6 +24,16 @@
       "title": "第二章　蛙跳法的相位误差与可逆性"
     },
     {
+      "id": "exact-flow-splitting-and-order",
+      "file": "03_exact_flow_splitting_and_order.md",
+      "title": "第三章　精确子流分裂与 Strang 二阶法"
+    },
+    {
+      "id": "modified-hamiltonians-and-energy-drift",
+      "file": "04_modified_hamiltonians_and_energy_drift.md",
+      "title": "第四章　有限阶修正 Hamilton 量与长时能量误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

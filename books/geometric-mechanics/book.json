@@ -19,6 +19,16 @@
       "title": "第一章　自由刚体在自身坐标里的守恒量"
     },
     {
+      "id": "cotangent-hamiltonian-flows",
+      "file": "02_cotangent_hamiltonian_flows.md",
+      "title": "第二章　余切坐标中的 Hamilton 方程"
+    },
+    {
+      "id": "noether-and-rotational-reduction",
+      "file": "03_noether_and_rotational_reduction.md",
+      "title": "第三章　旋转对称怎样少掉一个变量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "analytic-combinatorics",
   "title": "解析组合学",
-  "description": "解析组合学的中文教材，含证明、例题与习题解答。",
+  "description": "用普通与指数生成函数研究树、周期振荡、带标号分块与置换循环。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -37,6 +37,16 @@
       "id": "two-pole-periodic-coefficients",
       "file": "05_two_pole_periodic_coefficients.md",
       "title": "第五章　多极点叠加与系数振荡"
+    },
+    {
+      "id": "labelled-products-and-exponential-formula",
+      "file": "06_labelled_products_and_exponential_formula.md",
+      "title": "第六章　带标号的组合、分块与指数公式"
+    },
+    {
+      "id": "permutation-cycles-and-poisson-limits",
+      "file": "07_permutation_cycles_and_poisson_limits.md",
+      "title": "第七章　置换的循环与 Poisson 极限"
     },
     {
       "id": "solutions",

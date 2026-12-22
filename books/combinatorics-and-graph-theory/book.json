@@ -64,6 +64,16 @@
       "title": "第十章　树上的匹配与顶点覆盖"
     },
     {
+      "id": "ramsey-numbers-and-random-colorings",
+      "file": "11_ramsey_numbers_and_random_colorings.md",
+      "title": "第十一章　Ramsey 数与随机边着色"
+    },
+    {
+      "id": "antichains-and-symmetric-chain-decompositions",
+      "file": "12_antichains_and_symmetric_chain_decompositions.md",
+      "title": "第十二章　反链与对称链分解"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

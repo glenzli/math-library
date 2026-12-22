@@ -19,6 +19,16 @@
       "title": "第一章　灭绝概率为什么取最小不动点"
     },
     {
+      "id": "supercritical-branching-growth",
+      "file": "02_supercritical_branching_growth.md",
+      "title": "第二章　永不灭绝的家系长多快"
+    },
+    {
+      "id": "critical-branching-survival-limit",
+      "file": "03_critical_branching_survival_limit.md",
+      "title": "第三章　临界家系还能坚持多少代"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -11,14 +11,13 @@
 3. [哪些一生一灭的环真的属于同一条杆](03_persistence_interval_decomposition.md)
 4. [小条形码之间的瓶颈距离](04_bottleneck_metric_small_barcodes.md)
 
+5. [Rips 滤过的交错与距离扰动](05_rips_interleaving_and_metric_stability.md)
+6. [从交错到瓶颈：有限持久模的等距定理](06_finite_persistence_isometry_and_induced_matching.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
-
-1. 持续同调
-2. 稳定性
-3. 多参数滤过
+第五、六章从点云对应推出 Rips 交错，再用满射与单射的配对证明有限条形码的瓶颈稳定性。后续可以比较 Čech 滤过与 Rips 滤过，再说明多参数情况下哪些区间配对方法不再适用。

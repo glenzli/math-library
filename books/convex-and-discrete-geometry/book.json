@@ -39,6 +39,16 @@
       "title": "第五章　凸集分离与支撑超平面"
     },
     {
+      "id": "radon-helly-and-infeasibility-certificates",
+      "file": "06_radon_helly_and_infeasibility_certificates.md",
+      "title": "第六章　Radon、Helly 与线性不相交证书"
+    },
+    {
+      "id": "halfspace-depth-and-colorful-helly",
+      "file": "07_halfspace_depth_and_colorful_helly.md",
+      "title": "第七章　半空间深度、中心点与彩色 Helly"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

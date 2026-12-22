@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "mathematics-of-crystal-symmetry",
   "title": "晶体对称性的数学",
-  "description": "晶体对称性的数学的中文教材，含证明、例题与习题解答。",
+  "description": "从平面晶格、滑移与倒格进入空间群扩张和有限基元的傅里叶相位规则。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -27,6 +27,16 @@
       "id": "reciprocal-lattice-spots",
       "file": "03_reciprocal_lattice_spots.md",
       "title": "第三章　实空间的周期如何变成倒空间点阵"
+    },
+    {
+      "id": "space-group-extensions-and-affine-lifts",
+      "file": "04_space_group_extensions_and_affine_lifts.md",
+      "title": "第四章　把空间群拆成平移和点群时，还差什么"
+    },
+    {
+      "id": "motif-fourier-selection-rules",
+      "file": "05_motif_fourier_selection_rules.md",
+      "title": "第五章　带权基元的结构因子与对称消光"
     },
     {
       "id": "solutions",

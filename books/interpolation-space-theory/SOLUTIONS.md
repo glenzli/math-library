@@ -281,3 +281,148 @@ $$
 命题 3.6 在 $p_0=1$、$p_1=\infty$、$\theta=1/2$ 时，给的是 $\|f\|_{2;\mu}\le \|f\|_{1;\mu}^{1/2}\|f\|_{\infty;\mu}^{1/2}$。本题否定的是加上统一常数后的反向估计，与该命题并不矛盾。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 对任意拆分 $x=u+v$，有
+$$
+\|u\|_X+t\alpha\|v\|_X
+\ge\min(1,t\alpha)(\|u\|_X+\|v\|_X)
+\ge\min(1,t\alpha)\|x\|_X .
+$$
+把 $x$ 全部交给便宜的一端即可达到，所以 $K_A(t,x)=\min(1,\alpha t)\|x\|_X$。将 $s=\alpha t$ 代入定义 2.3，有限 $q$ 时用 $dt/t=ds/s$，把积分在 $s=1$ 分成两段：
+$$
+\|x\|_{A_{\theta,q}}^q
+=\alpha^{q\theta}\|x\|_X^q
+\left(\frac1{q(1-\theta)}+\frac1{q\theta}\right).
+$$
+所以范数为 $D_{\theta,q}\alpha^\theta\|x\|_X$。对 $q=\infty$，$s^{-\theta}\min(1,s)$ 在 $0<s\le1$ 递增，在 $s\ge1$ 递减，最大值在 $s=1$ 处等于 $1$，同一公式取 $D_{\theta,\infty}=1$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** $P_N$ 线性，且删去坐标只会减少两端的加权绝对值和。它在和空间有定义并分别映两端到自身，由定理 2.5，$\|P_Nx\|_{A_{\theta,q}}\le\|x\|_{A_{\theta,q}}$。
+
+先取 $y\in A_0\cap A_1$。由于两个加权绝对值和都有限，两端的尾和都趋零，故 $P_Ny\to y$ 于交空间的最大值范数。命题 4.1 表明这个收敛也在所有相应的插值范数中成立。对交空间的闭包中的任意 $x$，先选其中一个 $y$ 使 $\|x-y\|_{A_{\theta,q}}$ 小，再利用
+$$
+\|x-P_Nx\|_{A_{\theta,q}}
+\le 2\|x-y\|_{A_{\theta,q}}+\|y-P_Ny\|_{A_{\theta,q}}
+$$
+令 $N$ 增大，可得收敛。对有限 $q$，这个闭包由定理 4.3 就是整个插值空间。对 $q=\infty$，反过来，若 $P_Nx\to x$ 于插值范数，则因每个 $P_Nx$ 有限支撑，两列权重又都有限，每个 $P_Nx$ 属于交空间，故 $x$ 必在交空间闭包中。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** $x\in\ell^1$。用命题 2.6，在二进价格 $t=2^{-m}$ 且 $m\ge1$ 时，
+$$
+\phi_x(2^{-m})=\sum_{1\le n\le m}2^{-(m-n)(1-\theta)}n^{-\beta}
+ +\sum_{n>m}2^{-(n-m)\theta}n^{-\beta}.
+$$
+其中 $n=m$ 一项给出下界 $m^{-\beta}$。对 $n>m$，每项中的 $n^{-\beta}\le m^{-\beta}$，后一个几何和给出常数倍的 $m^{-\beta}$。前一个和中，$n\ge m/2$ 时用 $n^{-\beta}\le2^\beta m^{-\beta}$，剩下几何和仍有统一上界；$n<m/2$ 时用 $n^{-\beta}\le1$，几何尾部不超过常数倍的 $2^{-m(1-\theta)/2}$，这也不超过另一常数乘 $m^{-\beta}$。这些常数只依赖 $\theta,\beta$，所以正整数 $m$ 上的读数与 $m^{-\beta}$ 两边可比。
+
+对 $m\le0$，有 $\phi_x(2^{-m})\le2^{m\theta}\|x\|_{\ell^1}$，这段对所有有限 $q$ 都可求和。由命题 4.2，有限 $q$ 的成员条件恰为 $\sum_{m\ge1}m^{-\beta q}<\infty$，也就是 $\beta q>1$。全部读数都有界，所以 $q=\infty$ 时总是成员。$t\uparrow\infty$ 时读数趋零，因 $\phi_x(t)\le t^{-\theta}\|x\|_{\ell^1}$；$t\downarrow0$ 时则按二进比较和刚才的上下界，恰在 $\beta>0$ 时趋于零。由定理 4.3，这恰是上确界范数下可由交空间逼近的条件。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** $A,B$ 的和空间相同。一个 $A$ 的拆分 $x=u+v$（$u\in A_0,v\in A_1$）对应一个 $B$ 的拆分 $x=v+u$，后者在价格 $t$ 的费用是
+$$
+\|v\|_{A_1}+t\|u\|_{A_0}
+=t\bigl(\|u\|_{A_0}+t^{-1}\|v\|_{A_1}\bigr).
+$$
+这是拆分之间的一一对应，取下确界得到所求等式。特别地，
+$$
+t^{-(1-\theta)}K_B(t,x)=(t^{-1})^{-\theta}K_A(t^{-1},x).
+$$
+有限 $q$ 时，在积分中换元 $s=t^{-1}$ 交换两端且 $|dt/t|=|ds/s|$，得到两个范数相等；$q=\infty$ 时由 $t\mapsto t^{-1}$ 遍历全体正数，同样得到相等。因而有限值集合一致，且保留范数。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** $x=0$ 时两端均为零。否则令 $a=\|x\|_{A_0}>0$、$b=\|x\|_{A_1}>0$。由两种把 $x$ 全交给一端的拆分，
+$$
+K_A(t,x)\le\min(a,tb).
+$$
+令 $s=tb/a$，则 $t^{-\theta}\min(a,tb)=a^{1-\theta}b^\theta s^{-\theta}\min(1,s)$。后一个函数在 $0<s\le1$ 是 $s^{1-\theta}$，在 $s\ge1$ 是 $s^{-\theta}$，故其 $L^q(ds/s)$ 范数为 $D_{\theta,q}$，上确界为 $D_{\theta,\infty}=1$。所得正是所求不等式。练习 4.1 的两个端点为同一非零 Banach 空间并只差一个正倍数时，所用的 $K$ 上界对每个 $t$ 都取等，最后的常数也取等。因此对一般相容空间对不能把这个倍数减小。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 对 $0\le\lambda<1$，有 $d_f(\lambda)=3$；对 $1\le\lambda<3$，第一原子仍在超水平集内，所以 $d_f(\lambda)=2$；对 $\lambda\ge3$ 则为零。由定义 5.1，$f^*(s)=3$ 当 $0<s<2$；$f^*(s)=1$ 当 $2\le s<3$；当 $s\ge3$ 时为零。应用定理 5.3，
+$$
+K(t,f)=
+\begin{cases}
+3t,&0<t\le2,\\
+t+4,&2<t\le3,\\
+7,&t>3 .
+\end{cases}
+$$
+在 $t=5/2$ 时，截断高度为 $c=1$，故 $v=(1,-1)$、$u=(2,0)$，按两个原子的测度计出的费用为 $4+(5/2)\cdot1=13/2$。若实际选一个测度不超过 $1$ 的集合，最多只能取第二个原子，所以积分最大为 $1$；而 $K(1,f)=3$。两者不同不影响最优截断。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 记 $b=|a|$。当 $b>0$ 时，$f^*(t)=b$ 当 $0<t<m$，在 $t\ge m$ 时为零；若 $a=0$，同一个表达式仍恒为零。由式（5.2），$K(t,f)=b\min(t,m)$。故有限 $q$ 时，
+$$
+R_{p,q}(f)=b\,m^{1/p}(p/q)^{1/q}.
+$$
+对插值范数，令 $\theta=1-1/p$，按 $t=m$ 分两段，得到
+$$
+\begin{aligned}
+\int_0^\infty[t^{-\theta}K(t,f)]^q\,\frac{dt}{t}
+&=b^q\int_0^m t^{q(1-\theta)}\,\frac{dt}{t}
++b^q m^q\int_m^\infty t^{-q\theta}\,\frac{dt}{t}\\
+&=b^q m^{q/p}\frac{1}{q\theta(1-\theta)} .
+\end{aligned}
+$$
+因而该范数为 $b\,m^{1/p}D_{\theta,q}$。当 $q=\infty$，第一个量的本性上确界从 $t<m$ 趋于 $m$ 得到，第二个量在 $t=m$ 处取得最大值；两者均为 $b\,m^{1/p}$，也就都包含 $a=0$ 的零值。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 记 $B=\sup_{\lambda>0}\lambda d_f(\lambda)^{1/p}$。若 $0<\lambda<f^*(t)$，由引理 5.2 得 $t<d_f(\lambda)$，因而 $\lambda t^{1/p}\le B$。固定 $t$，若 $f^*(t)>0$，让 $\lambda$ 上升到 $f^*(t)$（可为无穷）；$f^*(t)=0$ 时不等式自动成立。于是每个 $t$ 都有 $t^{1/p}f^*(t)\le B$，特别地 $R_{p,\infty}(f)\le B$。
+
+反之，若 $\lambda>0$ 且 $d_f(\lambda)>0$，在整个区间 $0<t<d_f(\lambda)$ 都有 $t^{1/p}f^*(t)>\lambda t^{1/p}$。若区间有限，在靠近右端的任一正长度子区间上取本性上确界，随后令其靠近右端，得到 $R_{p,\infty}(f)\ge\lambda d_f(\lambda)^{1/p}$；若区间无限，则让子区间向无穷远移，得到 $R_{p,\infty}(f)=+\infty$。$d_f(\lambda)=0$ 不会给出更大的值。对 $\lambda>0$ 取上确界，即得反向不等式。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 由定理 5.5，$L^{p,q}$ 是同一对空间在固定 $\theta=1-1/p$ 下的实插值空间；第 4.2 节的二进比较给出 $q_0<q_1$ 时的包含。为看出包含严格，取 $\beta=1/q_0$，再取 $L>p\beta$，设
+$$
+f(s)=s^{-1/p}(1+\log(1/s))^{-\beta}\mathbf1_{(0,e^{-L})}(s),
+$$
+这里在区间外直接定义为零，不在那里求幂。令 $u=\log(1/s)$，则区间内 $\log f=u/p-\beta\log(1+u)$，它关于 $u$ 的导数为 $1/p-\beta/(1+u)>0$，所以 $f$ 随 $s$ 严格下降。在区间内它连续，且区间外取零。对 $0<t<e^{-L}$，严格下降给出 $d_f(f(t))=t$、而每个 $\lambda<f(t)$ 都满足 $d_f(\lambda)>t$；因此 $f^*(t)=f(t)$。对于 $t\ge e^{-L}$，$f^*(t)=0$。
+
+对有限 $q$，换元 $u=\log(1/t)$ 得
+$$
+R_{p,q}(f)^q=\int_L^\infty (1+u)^{-\beta q}\,du .
+$$
+这当且仅当 $\beta q>1$ 有限。$q=q_0$ 时指数恰为 $1$，积分发散，而有限的 $q_1>q_0$ 时收敛。若 $q_1=\infty$，则 $(1+u)^{-\beta}$ 有界。故所构造的 $f$ 在 $L^{p,q_1}$ 内，却不属于 $L^{p,q_0}$。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 写 $g(t)=t^{1/p}f^*(t)$，$G(t)=t^{1/p}f^{**}(t)$。由定理 5.5，$f$ 是相应插值上确界空间的成员，且 $G$ 就是 $t^{-\theta}K(t,f)$。定理 4.3 因而把可逼近性等同于 $G$ 在两个尾端都趋零。因为 $0\le g(t)\le G(t)$，这推出 $g$ 也在两个尾端趋零。
+
+反过来，由 $g$ 的本性上确界有限且 $f^*$ 单调，$g$ 有逐点的统一上界：对任意 $t$ 选 $s<t$ 且 $s\uparrow t$，避开本性上确界的零测例外，有 $g(t)\le(t/s)^{1/p}g(s)$，取极限即可。若 $g$ 在两个尾端都趋零，则对每个 $0<u<1$，$g(tu)$ 在对应尾端趋零。由
+$$
+G(t)=\int_0^1u^{-1/p}g(tu)\,du
+$$
+和 $u^{-1/p}$ 的可积性，支配收敛得到 $G$ 在两个尾端都趋零。这就完成了充要性的证明。
+
+对题给函数，若 $0<\lambda<1$，则 $d_f(\lambda)=\lambda^{-p}-1$，当 $\lambda\ge1$ 时则为零。于是 $f^*(t)=(1+t)^{-1/p}$，$g(t)=(t/(1+t))^{1/p}$。它有界且在小刻度趋于零，但在大刻度趋于 $1$，因此 $f\in L^{p,\infty}$ 却不能以所要求的范数由交空间逼近。
+
+</div>

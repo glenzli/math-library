@@ -29,6 +29,16 @@
       "title": "第三章　线弹性应力与平衡方程"
     },
     {
+      "id": "korn-identity-with-zero-displacement",
+      "file": "04_korn_identity_with_zero_displacement.md",
+      "title": "第四章　夹紧边界后，为什么应变能控制位移"
+    },
+    {
+      "id": "weak-dirichlet-solutions-and-coercivity",
+      "file": "05_weak_dirichlet_solutions_and_coercivity.md",
+      "title": "第五章　给定边界位移时，弱解为什么存在"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "id": "birational-geometry",
   "title": "双有理几何",
-  "description": "双有理几何的中文教材，含证明、例题与习题解答。",
+  "description": "从平面曲线与例外曲线进入理想爆破、唯一提升和二次 Cremona 变换。",
   "language": "zh-CN",
   "license": {
     "name": "CC BY-NC-ND 4.0",
@@ -37,6 +37,26 @@
       "id": "exceptional-divisor-normal-bundle",
       "file": "05_exceptional_divisor_normal_bundle.md",
       "title": "第五章　吹起例外曲线的法丛"
+    },
+    {
+      "id": "ideal-blowups-and-universal-property",
+      "file": "06_ideal_blowups_and_universal_property.md",
+      "title": "第六章　理想的爆破与唯一提升"
+    },
+    {
+      "id": "quadratic-cremona-and-its-resolution",
+      "file": "07_quadratic_cremona_and_its_resolution.md",
+      "title": "第七章　把二次 Cremona 变换解成两个投影"
+    },
+    {
+      "id": "canonical-divisors-and-point-blowups",
+      "file": "08_canonical_divisors_and_point_blowups.md",
+      "title": "第八章　点爆破怎样改写典范除子"
+    },
+    {
+      "id": "intersection-pairing-on-blowups",
+      "file": "09_intersection_pairing_on_blowups.md",
+      "title": "第九章　总拉回与严格变换的交数"
     },
     {
       "id": "solutions",

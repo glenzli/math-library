@@ -12,6 +12,11 @@
 4. [方形鼓上两种等频振型叠加，零线会变成什么](04_square_drum_mode_nodes.md)
 5. [同一矩形的两种谱边界](05_dirichlet_neumann_rectangle_comparison.md)
 6. [缩放区域后谱怎样变化](06_spectral_scaling_on_domains.md)
+7. [不解振型，也能比较谱表](07_minimax_and_spectral_bracketing.md)
+8. [高频振型怎样数出体积](08_weyl_law_by_cube_bracketing.md)
+
+9. [平直环面的频率与热核](09_flat_torus_spectrum_and_heat_kernel.md)
+10. [圆球面怎样给振动排等级](10_round_sphere_spectrum_and_counting.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,6 +26,6 @@
 
 下一批章节依学科主线安排如下。
 
-1. 紧流形的谱
-2. 热核与 Weyl 律
+1. 一般紧流形上的谱定理与紧性
+2. 热核的局部系数与紧流形上的 Weyl 律
 3. 等谱问题

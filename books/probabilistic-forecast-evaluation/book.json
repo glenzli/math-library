@@ -19,6 +19,16 @@
       "title": "第一章　预测既要报得准，也要分得开"
     },
     {
+      "id": "proper-losses-entropy-and-divergence",
+      "file": "02_proper_losses_entropy_and_divergence.md",
+      "title": "第二章　有限类别的适当评分、熵与散度"
+    },
+    {
+      "id": "crps-and-randomized-pit",
+      "file": "03_crps_and_randomized_pit.md",
+      "title": "第三章　整条分布怎么打分：CRPS 与随机化 PIT"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

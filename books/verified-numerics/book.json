@@ -34,6 +34,16 @@
       "title": "第四章　用 Krawczyk 盒围住非线性方程组的根"
     },
     {
+      "id": "certified-quadrature-and-refinement",
+      "file": "05_certified_quadrature_and_refinement.md",
+      "title": "第五章　把定积分围在可核对的区间里"
+    },
+    {
+      "id": "picard-tubes-and-defect-bounds",
+      "file": "06_picard_tubes_and_defect_bounds.md",
+      "title": "第六章　用近似轨迹和方程缺陷围住初值解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

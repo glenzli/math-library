@@ -29,6 +29,16 @@
       "title": "第三章　怎样用有限个点展示一条可行前沿"
     },
     {
+      "id": "convex-upper-images-and-supports",
+      "file": "04_convex_upper_images_and_supports.md",
+      "title": "第四章　凸上像与弱有效点的支撑"
+    },
+    {
+      "id": "proper-efficiency-and-positive-weights",
+      "file": "05_proper_efficiency_and_positive_weights.md",
+      "title": "第五章　有界交换率与严格正权重"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

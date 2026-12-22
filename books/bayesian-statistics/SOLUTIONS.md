@@ -192,3 +192,133 @@ $$
 对固定的 $k\ge 1$，把 $q_k$ 写成 $q_0$ 乘上从 $j=0$ 到 $j=k-1$ 的有限个比值。逐因子取极限可得 $q_k\to e^{-m}m^k/k!$。加上已证的 $k=0$ 情形，这正是定义 2.1 中 $\operatorname{Poisson}(m)$ 的各项概率。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 先验精度为 $1/9$，旧读数精度分别为 $1/4,1$。按式 (3.1)，
+$$
+r_{\mathrm p}=\frac19+\frac14+1=\frac{49}{36},\qquad
+r_{\mathrm p}m_{\mathrm p}=0+\frac24+5=\frac{11}{2}.
+$$
+均值后验是 $\mathcal N(198/49,36/49)$。未来两条读数各有独立误差，但仍共享 $M$，所以式 (3.4) 给出的非对角协方差是 $36/49$。对平均值取式 (3.5) 中的 $(a_1,a_2)=(1/2,1/2)$，得到 $\mathcal N(198/49,\,36/49+5/4)=\mathcal N(198/49,389/196)$。对差取 $(1,-1)$，均值与后验均值的贡献都抵消，得到 $\mathcal N(0,5)$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 方差倒数都是正数，故由式 (3.3)
+$$
+(1/v_0+n/v_{\mathrm{obs}})^{-1}\le b
+\quad\Longleftrightarrow\quad
+n\ge v_{\mathrm{obs}}(1/b-1/v_0).
+$$
+最小非负整数为 $\max\{0,\lceil v_{\mathrm{obs}}(1/b-1/v_0)\rceil\}$。若 $b\ge v_0$，空记录已经达到标准；否则按上式向上取整。代入数值，右边为 $27/4$，所以需至少七条读数。此时均值后验方差为 $36/37$；若只有六条，则为 $12/11>1$。
+
+下一次读数的方差是 $9+(1/4+n/9)^{-1}$。任何有限的 $n$ 都使第二项严格为正，只在 $n\to\infty$ 时趋近 $0$。增加旧数据可以使预测方差逼近 $9$，不能使它小于或等于 $9$。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 边际上第一条读数为先验均值变量加独立 $\mathcal N(0,1)$ 误差，因此是 $\mathcal N(0,2)$。按式 (3.1)，在 $x_1=1$ 后，后验为 $\mathcal N(1/2,1/2)$；所以式 (3.5) 给出第二次读数的预测分布 $\mathcal N(1/2,3/2)$。联合边际密度的链式乘积给出
+$$
+d(1,2)=\phi(1;0,2)\phi(2;1/2,3/2)
+=\frac{e^{-1/4}e^{-(3/2)^2/3}}{\sqrt{4\pi}\sqrt{3\pi}}
+=\frac{e^{-1}}{2\pi\sqrt3}.
+$$
+逆序时先处理 $x_2=2$，它有边际密度 $\phi(2;0,2)=e^{-1}/\sqrt{4\pi}$。这时均值后验为 $\mathcal N(1,1/2)$，$x_1=1$ 恰好落在预测分布 $\mathcal N(1,3/2)$ 的中心，其密度是 $1/\sqrt{3\pi}$，乘积相同。两条读数之后总精度是 $3$，精度乘均值为 $1+2=3$，后验为 $\mathcal N(1,1/3)$。这里 $d(1,2)>0$ 是一个密度值；读数向量有联合密度，单点事件 $\{X=(1,2)\}$ 的概率是零。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 两张表的内容在模型中都是同一随机变量 $X$，所以观测表格有序对 $(X,X)$ 恰与观测 $X$ 提供同样的信息。先验与一次真实读数的精度均为 $1/2$。按式 (3.1)，正确的后验精度与均值分别为 $1$ 和 $(1/2+5/2)/1=3$，后验是 $\mathcal N(3,1)$。
+
+若误把两个密度因子乘入，精度会变成 $3/2$，精度乘均值变成 $1/2+5/2+5/2=11/2$，误算后验为 $\mathcal N(11/3,2/3)$。对将来一次给定 $M$ 后独立于过去的真实读数，按原模型应得到 $\mathcal N(3,3)$；误算则给出 $\mathcal N(11/3,8/3)$。把副本多算一次既拉动了中心，也虚假地缩小了方差。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 把读数拆成 $\overline X=M+B+\overline E$ 和残差向量 $R=(X_i-\overline X)_i=(E_i-\overline E)_i$。这个拆分不丢失信息，因为 $X_i=\overline X+R_i$。取正交变换的第一行是 $(1,\ldots,1)/\sqrt n$；其他行在它的正交补上，从而把 $E=(E_1,\ldots,E_n)$ 变成第一坐标 $\sqrt n\,\overline E$ 和其余坐标。$E$ 的联合密度只依赖 $\sum_i E_i^2$，正交变换保持这一量和体积，故变换后的联合密度仍是 $n$ 个 $\mathcal N(0,s^2)$ 密度的乘积。于是 $\overline E$ 与其余坐标独立，而 $R$ 由其余坐标决定。$n=1$ 时残差恒为零，同样成立。
+
+$M,B$ 又独立于整个误差向量，因此 $R$ 独立于 $(M,\overline X)$。按条件分布的定义，给定 $(\overline X,R)$ 的 $M$ 后验等于只给定 $\overline X$ 的后验：对两个变量上的矩形事件，联合概率可以把 $R$ 的概率单独乘出，再用 $\overline X$ 的后验；矩形生成乘积事件，便验证了这个后验版本。给定 $M=t$，$\overline X$ 是 $\mathcal N(t,b+s^2/n)$。把它作为一个新读数用命题 3.2，得到方差
+$$
+\left(\frac1{v_0}+\frac1{b+s^2/n}\right)^{-1}
+ \longrightarrow \frac{v_0 b}{v_0+b}>0.
+$$
+错误的独立模型却会给出 $(1/v_0+n/(b+s^2))^{-1}\to0$。在正确模型里，平均很多次只能压低独立误差 $\overline E$；共用偏差 $B$ 不会被平均掉。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 样本数为 $3$，$\overline x=2$，$S_x=9+0+9=18$。由式 (4.3)，
+$$
+\kappa_{\mathrm p}=5,\qquad m_{\mathrm p}=\frac65,\qquad
+\alpha_{\mathrm p}=3,\qquad
+\beta_{\mathrm p}=1+\frac12\left(18+\frac65\cdot4\right)=\frac{62}{5}.
+$$
+按式 (4.8)，单次未来读数的系数为 $c=6/5$。自由度为 $6$，尺度平方为 $c\beta_{\mathrm p}/\alpha_{\mathrm p}=124/25$，所以预测为 $\operatorname{Student}_{6}(6/5,124/25)$。由引理 4.5，它的均值为 $6/5$，方差为 $c\beta_{\mathrm p}/(\alpha_{\mathrm p}-1)=186/25$，不是 $124/25$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 两份记录均有 $\overline x=2$、$n=2$，所以 $m_{\mathrm p}=1$、$\kappa_{\mathrm p}=4$、$\alpha_{\mathrm p}=2$。前一份记录的 $S_x=8$，后一份为 $0$。式 (4.3) 给出 $\beta_{\mathrm p}=2+(S_x+4)/2$，分别为 $8$、$4$。取 $c=1+1/4=5/4$，由式 (4.8) 得到前者的预测 $\operatorname{Student}_{4}(1,5)$，后者为 $\operatorname{Student}_{4}(1,5/2)$。它们的预测方差分别为 $10$、$5$。
+
+式 (4.4) 中会随这两份记录变化的只有 $\beta_{\mathrm p}^{-\alpha_{\mathrm p}}$，故
+$$
+\frac{d(0,4)}{d(2,2)}=\left(\frac4{8}\right)^2=\frac14 .
+$$
+两份记录都是单点事件，点概率均为零。此比值比较的是各记录附近的小区域的平均密度：由于边际密度连续且严格为正，两个等面积正方形分别以这两组读数为中心并收缩时，它们的概率之比趋向上述密度比。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 在单条数据时 $n=1$、$\overline x=z$、$S_x=0$，式 (4.3) 化为
+$$
+\kappa^+=\kappa+1,\quad
+m^+=m+\frac{z-m}{\kappa+1},\quad
+\alpha^+=\alpha+\frac12,\quad
+\beta^+=\beta+\frac{\kappa}{2(\kappa+1)}(z-m)^2.
+$$
+每一步都乘入一个 $\phi(z;t,v)$ 因子再除以一个正有限的、与 $t,v$ 无关的常数。只有旧记录与新记录给定 $(M,V)$ 后独立，才可用这一因子。若前 $j$ 条已给出按各因子之积归一化的后验，则下一步的归一化会消掉前一步的常数，恰给前 $j+1$ 条的似然乘先验再归一化。由归纳法，最后的后验与批量结果相同。
+
+从 $\operatorname{NIG}(0,1,1,1)$ 开始，处理 $-1$ 后为 $(-1/2,2,3/2,5/4)$。接下来 $z=3$，位置更新为 $2/3$，而 $\beta$ 增加 $(1/3)(7/2)^2=49/12$，得最后参数 $(2/3,3,2,16/3)$。直接计算两点的 $\overline x=1$、$S_x=8$，式 (4.3) 给出 $\beta_{\mathrm p}=1+(8+2/3)/2=16/3$，其余参数也一致。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 两个对比的系数和都是零，消掉了 $M$；系数向量彼此正交且范数为一。这意味着给定 $(M,V)=(t,v)$ 和旧记录时，$(U_1,U_2)$ 是中心联合正态，二者方差均为 $v$，协方差为零。高斯的联合矩母函数因零交叉项分成两个边际矩母函数，所以它们此时独立。联合条件分布完全不依赖 $t$，给定 $V$ 和旧记录后仍然独立。
+
+按引理 4.5，两个边际均为 $\operatorname{Student}_{6}(0,2/3)$。给定 $V=v$，乘积 $U_1U_2$ 的期望等于两个零均值之积，所以 $\operatorname{Cov}(U_1,U_2)=0$。又因为给定 $V$ 后的两个平方条件均值均为 $V$，由同一条件独立性有 $\mathbb E[U_1^2U_2^2]=\mathbb E[V^2]$。由式 (4.2)，$\mathbb E[V]=2/(3-1)=1$，$\mathbb E[V^2]=2^2/((3-1)(3-2))=2$。因此
+$$
+\operatorname{Cov}(U_1^2,U_2^2)=2-1^2=1.
+$$
+若 $U_1,U_2$ 独立，它们的平方也应独立，协方差应为零。这里两个对比消掉了同一个均值，却没有消掉同一个随机方差。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 由于 $\sum_i(x_i-t)^2=S_x+n(t-\overline x)^2$，乘积相对于 $dt\,dv$ 的未归一化密度正比于
+$$
+v^{-n/2-1}\exp\!\left[-\frac{S_x+n(t-\overline x)^2}{2v}\right]
+\qquad(t\in\mathbb R,\ v>0).
+$$
+非负性允许用 Tonelli 定理先对 $t$ 积分。正态积分给出的因子是 $\sqrt{2\pi v/n}$，所以方差方向的积分有限性等价于
+$$
+\int_0^\infty v^{-(n+1)/2} e^{-S_x/(2v)}\,dv<\infty.
+$$
+在 $+\infty$，指数趋于一，须有 $(n+1)/2>1$，即 $n\ge2$；此时若 $S_x=0$，积分在零端发散。若 $S_x>0$，令 $u=S_x/(2v)$ 后由引理 2.2 得到正有限的积分。于是所述条件既必要又充分。在该条件下，$V$ 的后验为 $\operatorname{InvGamma}((n-1)/2,S_x/2)$，且给定 $V=v$ 时均值后验为 $\mathcal N(\overline x,v/n)$，后者由归一化 $t$ 的平方项得到。
+
+对 $x=(0,2)$，$\overline x=1$、$S_x=2$，方差后验是 $\operatorname{InvGamma}(1/2,1)$。未来单次读数给定 $V=v$ 和旧记录时为 $\mathcal N(1,3v/2)$，因为它的测量误差在给定参数时独立于旧数据。引理 4.5 得 $\operatorname{Student}_{1}(1,3)$，其中 $1$ 是对称中心，不是存在的期望；其一阶绝对矩与二阶中心矩都发散，预测既无均值也无有限方差。后验可归一化并不保证预测具有这些矩。
+
+</div>

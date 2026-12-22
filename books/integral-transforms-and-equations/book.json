@@ -19,6 +19,16 @@
       "title": "第一章　Laplace 变换与增长条件"
     },
     {
+      "id": "volterra-resolvents-and-laplace-convolution",
+      "file": "02_volterra_resolvents_and_laplace_convolution.md",
+      "title": "第二章　Volterra 方程为什么不怕迭代太多次"
+    },
+    {
+      "id": "fredholm-alternative-for-continuous-kernels",
+      "file": "03_fredholm_alternative_for_continuous_kernels.md",
+      "title": "第三章　Fredholm 方程在什么条件下有解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

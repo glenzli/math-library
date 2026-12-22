@@ -39,6 +39,16 @@
       "title": "第五章　从假设检验反推置信集"
     },
     {
+      "id": "monotone-likelihood-ratio-and-ump",
+      "file": "06_monotone_likelihood_ratio_and_ump.md",
+      "title": "第六章　一个拒绝阈值怎样照顾所有单侧备择"
+    },
+    {
+      "id": "conditional-exact-tests-and-similarity",
+      "file": "07_conditional_exact_tests_and_similarity.md",
+      "title": "第七章　把两组的成功总数固定后再比较"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

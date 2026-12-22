@@ -34,6 +34,26 @@
       "title": "第四章　项代数、赋值和自由性质"
     },
     {
+      "id": "equational-classes-and-hsp",
+      "file": "05_equational_classes_and_hsp.md",
+      "title": "第五章　等式类与 Birkhoff 的 HSP 定理"
+    },
+    {
+      "id": "congruence-lattices-and-malcev-terms",
+      "file": "06_congruence_lattices_and_malcev_terms.md",
+      "title": "第六章　同余格与 Mal'cev 项"
+    },
+    {
+      "id": "subdirectly-irreducible-algebras-and-representation",
+      "file": "07_subdirectly_irreducible_algebras_and_representation.md",
+      "title": "第七章　次直不可约代数与次直表示"
+    },
+    {
+      "id": "finite-congruence-chinese-remainder",
+      "file": "08_finite_congruence_chinese_remainder.md",
+      "title": "第八章　同余的中国剩余定理与有限拼接"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

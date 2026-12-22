@@ -19,6 +19,16 @@
       "title": "第一章　部分信息如何改变命题真值"
     },
     {
+      "id": "natural-deduction-and-kripke-soundness",
+      "file": "02_natural_deduction_and_kripke_soundness.md",
+      "title": "第二章　自然演绎为何尊重信息的增长"
+    },
+    {
+      "id": "prime-theories-and-finite-countermodels",
+      "file": "03_prime_theories_and_finite_countermodels.md",
+      "title": "第三章　素理论、典范模型与有限反例"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

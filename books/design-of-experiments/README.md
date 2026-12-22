@@ -9,6 +9,8 @@
 1. [四个单位的完全随机分配](01_introduction_to_design_of_experiments.md)
 2. [先配对再抽签究竟改变了什么](02_blocked_randomization.md)
 3. [两个因素一起改变时怎样辨别交互](03_factorial_randomization_contrasts.md)
+4. [Fisher 随机化检验：把所有可能的签再翻一遍](04_fisher_randomization_tests_and_ties.md)
+5. [从随机化检验反推出常数效应的区间](05_constant_effect_test_inversion.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -16,4 +18,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+尖锐零假设的有限样本检验之后，可以研究异质平均效应的方差界、学生化统计量与渐近检验条件。

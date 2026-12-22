@@ -11,6 +11,8 @@
 3. [两次最优搬运能否拼成一次搬运](03_finite_transport_gluing_metric.md)
 4. [搬运方案中哪几条路线能交换来省钱](04_finite_transport_cyclic_exchange.md)
 5. [运输问题的双势函数](05_finite_kantorovich_dual.md)
+6. [把连续搬运压成有限张表，再搬回来](06_compact_transport_quantization_and_duality.md)
+7. [Wasserstein 距离怎样读出弱收敛](07_wasserstein_distance_and_weak_convergence.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,8 +20,8 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
+本书已覆盖的主线及后续延伸：
 
-1. Kantorovich 对偶
-2. 一维单调耦合
-3. Wasserstein 几何
+1. Kantorovich 对偶：从有限表到紧空间连续费用（第五、六章）。
+2. 一维单调耦合（第二章）；可延伸到一般分位数耦合。
+3. Wasserstein 几何：紧空间的距离与弱拓扑（第七章）；非紧空间还需要控制矩。

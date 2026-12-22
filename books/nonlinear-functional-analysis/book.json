@@ -39,6 +39,16 @@
       "title": "第五章　非扩张映射的平均迭代"
     },
     {
+      "id": "hilbert-weak-convergence-and-demiclosedness",
+      "file": "06_hilbert_weak_convergence_and_demiclosedness.md",
+      "title": "第六章　无限维平均迭代、弱极限与残差"
+    },
+    {
+      "id": "halpern-iteration-and-strong-convergence",
+      "file": "07_halpern_iteration_and_strong_convergence.md",
+      "title": "第七章　Halpern 锚定迭代与强收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

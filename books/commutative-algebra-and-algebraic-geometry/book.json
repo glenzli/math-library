@@ -59,6 +59,36 @@
       "title": "第九章　整扩张的躺在上方定理"
     },
     {
+      "id": "prime-chains-and-integral-fibers",
+      "file": "10_prime_chains_and_integral_fibers.md",
+      "title": "第十章　整扩张中的素理想链与纤维"
+    },
+    {
+      "id": "noether-normalization-and-dimension",
+      "file": "11_noether_normalization_and_dimension.md",
+      "title": "第十一章　诺特正规化与仿射维数"
+    },
+    {
+      "id": "module-support-and-generator-loci",
+      "file": "12_module_support_and_generator_loci.md",
+      "title": "第十二章　有限模的支撑与生成元数"
+    },
+    {
+      "id": "cotangent-spaces-and-plane-curves",
+      "file": "13_cotangent_spaces_and_plane_curves.md",
+      "title": "第十三章　余切空间与平面曲线的正则点"
+    },
+    {
+      "id": "kahler-differentials",
+      "file": "14_kahler_differentials.md",
+      "title": "第十四章　Kähler 微分模"
+    },
+    {
+      "id": "differentials-and-infinitesimal-lifting",
+      "file": "15_differentials_and_infinitesimal_lifting.md",
+      "title": "第十五章　微分正合列与无穷小提升"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

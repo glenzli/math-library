@@ -281,3 +281,158 @@ $$
 若 $\widehat g(\xi)=o(\xi^{-2})$ 在正向成立，则 $(i\xi)^2\widehat g(\xi)\to0$，从而这些平均值都趋于零。逐一取 $b=a$，得到所有 $c_a=0$。反过来，若所有 $c_a=0$，（3.1）只剩 $o(|\xi|^{-2})$ 的余项，当然也在正向成立。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**解 4.1。** 对测试函数 $\phi$，由分布乘法和求导的定义，
+$$
+\langle aD_j\delta_p,\phi\rangle
+=-\partial_j(a\phi)(p)
+=-a(p)\partial_j\phi(p)-(\partial_j a)(p)\phi(p).
+$$
+故 $aD_j\delta_p=a(p)D_j\delta_p-(\partial_j a)(p)\delta_p$，其 Fourier 变换为
+$$
+e^{-ip\cdot\xi}\bigl(i\xi_j a(p)-(\partial_j a)(p)\bigr).
+$$
+取 $a(x)=x_j-p_j$，则 $a(p)=0$，但乘积等于 $-\delta_p$。要判定分布是否为零，取一扇在 $p$ 附近恒为 $1$ 的截断 $\rho$，分别用 $\phi=\rho$ 和 $\phi=(x_j-p_j)\rho$ 测试。如果分布为零，则 $(\partial_j a)(p)=0$ 与 $a(p)=0$；反之这两个条件由公式直接使其为零。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**解 4.2。** 写 $K_0=\operatorname{supp}T$、$K_\rho=\operatorname{supp}\rho$。$x$ 变动时，$\rho(x-y)$ 关于 $x$ 的差商及其在 $y$ 上任意固定有限阶导数，都在固定的 $y$ 紧集上一致趋向对应导数。由命题 4.2 可把 $x$ 导数反复传入配对，得
+$$
+\partial_x^\alpha v(x)=\langle T_y,\partial_x^\alpha\rho(x-y)\rangle.
+$$
+若 $x\notin K_0+K_\rho$，则 $x-K_0$ 与 $K_\rho$ 不交；两者紧，若均非空便有正距离，于是 $y\mapsto\rho(x-y)$ 在 $K_0$ 附近为零，故 $v(x)=0$。若 $T$ 或 $\rho$ 恒零，结论直接成立。所以 $v$ 光滑且有题述的紧支撑界。
+
+取一扇在 $K_0$ 附近为 $1$ 的紧支撑窗 $\theta(y)$。对 $\theta(y)\rho(x-y)$，全部有贡献的 $x$ 留在紧集 $\operatorname{supp}\theta+K_\rho$ 内。可选一个包含它的闭箱，为这个有界 $x$ 积分作 Riemann 和。带有 $e^{-ix\cdot\xi}$ 的被积函数及其有限阶 $y$ 导数在相应的两个紧变量中连续，因此积分的 Riemann 和在命题 4.2 需要的有限阶估计下收敛，可以交换积分与配对。换 $z=x-y$ 后得到
+$$
+\widehat v(\xi)
+=\left\langle T_y,\int_{\mathbb R^n}\rho(x-y)e^{-ix\cdot\xi}\,dx\right\rangle
+=\left\langle T_y,e^{-iy\cdot\xi}\widehat\rho(\xi)\right\rangle
+=\widehat T(\xi)\widehat\rho(\xi).
+$$
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**解 4.3。** $\widehat T$ 光滑且在某个有界闭球之外为零，因此全方向快降。定理 4.6 表明 $T$ 由紧支撑光滑函数
+$$
+v(x)=(2\pi)^{-n}\int_{\mathbb R^n}\widehat T(\xi)e^{ix\cdot\xi}\,d\xi
+$$
+表示。对任意 $p\in\mathbb R^n$，令
+$$
+G_p(z)=(2\pi)^{-n}\int\widehat T(\xi)e^{ip\cdot\xi}e^{iz\xi_1}\,d\xi,\qquad z\in\mathbb C.
+$$
+积分中的 $\xi$ 限制在同一个有界集内，所以在每个有界 $z$ 区域内，被积函数及其各 $z$ 导数都由常数倍的 $|\widehat T(\xi)|$ 控制。可在积分下作复微分，故 $G_p$ 为整函数。对实数 $t$，$G_p(t)=v(p+t e_1)$。因 $v$ 紧支撑，当实数 $t$ 足够大时右端恒为零，由一元复函数恒等定理（《复分析》第五章），$G_p$ 恒零。取 $t=0$ 给出 $v(p)=0$，而 $p$ 任意，所以 $T=0$。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**解 4.4。** 对每个测试函数 $\phi$，
+$$
+\langle T_h,\phi\rangle=\frac{\phi(h e_j)-\phi(0)}h\longrightarrow
+\partial_j\phi(0)=\langle-D_j\delta_0,\phi\rangle .
+$$
+另一方面，$\widehat{T_h}(\xi)=(e^{-ih\xi_j}-1)/h$，极限分布的变换为 $-i\xi_j$。对实数 $s$ 指数函数的 Taylor 余项满足 $|e^{-is}-1+is|\le s^2/2$（二阶导数绝对值为 $1$），所以
+$$
+|\widehat{T_h}(\xi)+i\xi_j|\le \frac{|h|}{2}|\xi_j|^2 .
+$$
+右端在任一固定有界频率集上趋零。可是对固定 $h\ne0$，$\widehat{T_h}$ 的模全局不超过 $2/|h|$，而 $|-i\xi_j|$ 不有界；两者之差的上确界已经是无穷大，所以不能全局一致收敛。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**解 4.5。** 由给定界，$(1+|\xi|)^k|\widehat T(\xi)|\le C(1+|\xi|)^{-n-\varepsilon}$ 可积。因此反演积分
+$$
+v(x)=(2\pi)^{-n}\int\widehat T(\xi)e^{ix\cdot\xi}\,d\xi
+$$
+绝对收敛，且可在积分下至多求 $k$ 阶导数，各导数由支配收敛连续。对测试函数与这个积分用 Fubini，定理 4.6 的配对公式给出 $\langle T,\phi\rangle=\int v\phi$，故 $v$ 是所需的 $C^k$ 代表。
+
+在一维取在 $0$ 附近恒为 $1$ 的 $\chi\in C_c^\infty(\mathbb R)$，记 $b(x)=x^k\chi(x)$、$T=Hb$。对 $k=0$，$b=\chi$，这就是窗截取的 $H$。在正半轴进行 $k+1$ 次分部积分；由于 $b^{(j)}(0)=0$ 对 $j<k$ 成立而 $b^{(k)}(0)=k!$，得到对 $\xi\ne0$，
+$$
+\widehat T(\xi)=\frac{k!}{(i\xi)^{k+1}}
++\frac1{(i\xi)^{k+1}}\int_0^\infty b^{(k+1)}(x)e^{-ix\xi}\,dx .
+$$
+余项中的导数可积，故无穷远处有 $O(|\xi|^{-k-1})$，有界频率处由 $T$ 的 $L^1$ 范数控制。这正满足 $n=1$、$\varepsilon=0$ 时的界。但若 $T$ 有 $C^k$ 代表，该代表在原点左侧必须逐点等于 $0$、在右侧充分近处等于 $x^k$，因为两侧都是连续函数且分布相同。它的 $k$ 阶导数就会从 $0$ 跳到 $k!$（$k=0$ 时是函数值本身），与连续性矛盾。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**解 5.1。** 对原点处的任意截断 $\chi$，记 $b(x)=x\chi(x)$。则 $b(0)=0$、$b'(0)=1$。在正半轴作两次分部积分得到
+$$
+\widehat{\chi xH}(\xi)
+=\frac1{(i\xi)^2}
++\frac1{(i\xi)^2}\int_0^\infty b''(x)e^{-ix\xi}\,dx.
+$$
+由于 $b''$ 在原点附近为零，它在正半轴的限制零延拓后是光滑紧支撑函数，故后面的积分由命题 1.2 至少为 $O(|\xi|^{-1})$。因此对充分大的正、负 $\xi$，$|\widehat{\chi xH}(\xi)|\ge \tfrac12|\xi|^{-2}$。任一截断都如此，故原点的两个方向都在波前集中。
+
+对第二个函数，$a(x)=e^{-1/x^2}$ 在 $x\ne0$ 时的各阶导数都是某个 $1/x$ 的多项式乘以 $e^{-1/x^2}$。每个这样的表达式在 $x\to0$ 时都趋零，且除以 $x$ 后也趋零。以这些极限逐阶检验差商，得 $a$ 在原点光滑且各阶导数均为零。函数 $aH$ 左侧恒零、右侧等于 $a$；由同样的逐阶差商论证，两侧在原点以各阶零导数接起来，所以它在整个实线上光滑，由定理 5.4 的光滑情形，波前集为空。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**解 5.2。** $T$ 的支撑包含于 $\{p\}$，故其他基点处没有波前方向。每扇在 $p$ 附近恒为 $1$ 的窗都满足 $\chi T=T$，由定理 4.3，其变换是 $e^{-ip\cdot\xi}P(i\xi)$。令 $Q_m(\xi)$ 为 $P(i\xi)$ 中非零的最高次齐次部分，次数为 $m\ge0$。在任何非空开锥中都可选 $\eta$ 使 $Q_m(\eta)\ne0$；否则这个多项式在某个开球上恒零，在球心的有限 Taylor 展开就迫使它是零多项式。沿 $\xi=r\eta$ 有
+$$
+r^{-m}P(ir\eta)\longrightarrow Q_m(\eta).
+$$
+相位因子的模为 $1$，所以沿这条射线，变换的模对充分大的 $r$ 至少为 $c r^m$，其中 $c>0$。任一开锥都因此不快降，任一局部窗也一样，得到 $\operatorname{WF}(T)=\{(p,\xi):\xi\ne0\}$。
+
+对 $D_1\delta_p$，变换是 $i\xi_1e^{-ip\cdot\xi}$，在 $\{\xi=r e_2:r>0\}$ 上恒为零。但含这条射线的每个开锥都有 $\xi_1\ne0$ 的方向，沿这种方向变换线性增长，所以单条射线的消失不能排除它所代表的波前方向。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**解 5.3。** 定义中的两次共轭使配对仍对 $\phi$ 线性，而配对估计不变，故 $\overline u$ 是分布。取实值截断 $\chi$，则
+$$
+\widehat{\chi\overline u}(\xi)
+=\overline{\langle u,\chi(x)e^{ix\cdot\xi}\rangle}
+=\overline{\widehat{\chi u}(-\xi)} .
+$$
+因而左边在 $\Gamma$ 内快降，当且仅当同一扇窗给出的 $\widehat{\chi u}$ 在反射锥 $-\Gamma$ 内快降。对所有可选窗和锥按定义 1.8 判定，就得到所求的波前集等式。若 $u=\overline u$，等式说明每个基点的频率集合关于取负不变。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**解 5.4。** 命题 5.5 给出 $\operatorname{WF}(Du)\subseteq\operatorname{WF}(u)$，且在 $p$ 外二者均光滑。反过来，若 $(p,\xi^0)$ 被 $Du$ 的某一扇窗和锥排除，取支撑留在该窗恒等于 $1$ 的位置邻域内的截断 $a$。由推论 5.2，$\widehat{aDu}$ 在一个仍含 $\xi^0$ 的较小锥内快降。分布乘积规则可由测试配对验证：
+$$
+D(au)=aDu+a'u.
+$$
+因为 $a'$ 在 $p$ 附近为零，它的支撑只落在 $u$ 光滑的区域内，所以 $a'u$ 由紧支撑光滑函数表示，其变换在全空间快降。由定理 4.3，
+$$
+i\xi\,\widehat{au}(\xi)=\widehat{aDu}(\xi)+\widehat{a'u}(\xi).
+$$
+在较小锥内且 $|\xi|\ge1$ 时除以 $i\xi$，仍得到任意阶的衰减；有界频率由 $\widehat{au}$ 的多项式界控制。故 $(p,\xi^0)$ 也被 $u$ 排除，给出反向包含。
+
+在二维令 $\langle u,\phi\rangle=\int_{\mathbb R}\phi(x_1,0)\,dx_1$。由例 5.6，这条线的所有非零法向都在 $\operatorname{WF}(u)$。但 $\langle D_1u,\phi\rangle=-\int_{\mathbb R}\partial_1\phi(x_1,0)\,dx_1=0$，因为被积项是紧支撑函数沿切向的导数，所以 $\operatorname{WF}(D_1u)=\varnothing$。反向包含在此失效。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**解 5.5。** 记 $T_1=\delta(x_1)$、$T_2=\delta(x_2)$。由例 5.6 的面密度计算，$T_1$ 的波前是 $x_1=0$ 上沿第一坐标的所有非零频率，$T_2$ 的波前是 $x_2=0$ 上沿第二坐标的所有非零频率。命题 5.5 给出和的波前包含于这两者之并，故原点没有斜向频率。离开原点而仍在某一轴上时，另一分布在邻域内为零，由局部性，相应的全部法向仍在波前集中。
+
+在原点，任取截断 $\chi$。令 $a(t)=\chi(0,t)$、$b(t)=\chi(t,0)$，则
+$$
+\widehat{\chi T}(\xi_1,\xi_2)=\widehat a(\xi_2)+\widehat b(\xi_1).
+$$
+$a$ 在零点附近为 $1$，故不恒零；由定理 4.6 取固定 $\eta$ 使 $\widehat a(\eta)\ne0$。取 $(\xi_1,\xi_2)=(\tau,\eta)$，令 $\tau$ 沿任一符号趋于无穷，则 $\widehat b(\tau)\to0$，而 $\widehat a(\eta)$ 不变，所以和的模不趋于零。频率的单位方向趋向相应符号的第一坐标方向，终将进入含它的任一开锥。于是这个法向不能被任何窗排除。交换两坐标作相同论证得到第二坐标的两个法向也未抵消。因此精确的集合为
+$$
+\left\{\big((0,x_2),(\tau,0)\big):x_2\in\mathbb R,\ \tau\ne0\right\}
+\ \cup\
+\left\{\big((x_1,0),(0,\tau)\big):x_1\in\mathbb R,\ \tau\ne0\right\}.
+$$
+
+</div>

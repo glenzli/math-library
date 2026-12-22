@@ -12,6 +12,8 @@
 4. [独立不交换时，什么混合矩一定消失](04_boxed_free_moment_centering.md)
 5. [自由求和时，为什么平方范数像独立方差那样相加](05_free_quadratic_variance_growth.md)
 6. [自由泊松矩与非交叉分拆](06_free_poisson_moments.md)
+7. [哪些自由累积量能混在一起](07_mixed_free_cumulants_and_freeness.md)
+8. [把自由求和变成函数相加](08_r_transform_and_free_convolution.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,8 +21,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
-
-1. 自由累积量
-2. 半圆律
-3. 自由卷积
+第七章证明自由性等价于混合累积量消失；第八章将这条规则转成 $R$ 变换加法，并构造自由卷积所需的 Hilbert 空间实现。后续可进入解析次从属、乘法自由卷积，以及它们在随机矩阵极限中的应用。

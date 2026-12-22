@@ -19,6 +19,16 @@
       "title": "第一章　全年有效的线性约束如何化为范数约束"
     },
     {
+      "id": "support-functions-and-polyhedral-certificates",
+      "file": "02_support_functions_and_polyhedral_certificates.md",
+      "title": "第二章　支持函数与多面体扰动的线性证书"
+    },
+    {
+      "id": "budget-uncertainty-and-exact-linearization",
+      "file": "03_budget_uncertainty_and_exact_linearization.md",
+      "title": "第三章　预算扰动：最坏情形不是每项都到头"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

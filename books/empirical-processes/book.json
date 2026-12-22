@@ -19,6 +19,11 @@
       "title": "第一章　经验分布的联合波动与布朗桥协方差"
     },
     {
+      "id": "uniform-empirical-distribution-bands",
+      "file": "02_uniform_empirical_distribution_bands.md",
+      "title": "第二章　一条带子能同时罩住整条分布函数吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

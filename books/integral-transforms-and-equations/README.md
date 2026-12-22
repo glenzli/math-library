@@ -7,6 +7,8 @@
 ## 正文
 
 1. [Laplace 变换与增长条件](01_laplace_transforms_of_functions.md)
+2. [Volterra 方程为什么不怕迭代太多次](02_volterra_resolvents_and_laplace_convolution.md)
+3. [Fredholm 方程在什么条件下有解](03_fredholm_alternative_for_continuous_kernels.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -14,10 +16,4 @@
 
 与特殊函数、微分方程、Fourier 分析和泛函分析并读。
 
-下一批章节依学科主线安排如下。
-
-1. 第二类 Volterra 积分方程
-2. 卷积与 Laplace 变换
-3. Fredholm 积分方程
-4. Fourier 与正交变换
-5. Green 函数和积分算子的谱
+第二章处理变上限的 Volterra 方程与卷积，第三章处理固定区间的 Fredholm 方程。后续可继续学习 Fourier 与正交变换、Green 函数和积分算子的谱。

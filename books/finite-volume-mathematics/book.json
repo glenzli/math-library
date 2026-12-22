@@ -34,6 +34,16 @@
       "title": "第四章　为什么总变差不会因单调推进而增大"
     },
     {
+      "id": "discrete-entropy-inequality",
+      "file": "05_discrete_entropy_inequality.md",
+      "title": "第五章　单调通量如何传递离散熵"
+    },
+    {
+      "id": "compactness-and-entropy-convergence",
+      "file": "06_compactness_and_entropy_convergence.md",
+      "title": "第六章　从单元平均到周期熵解"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -39,6 +39,16 @@
       "title": "第五章　树上三角形的中心"
     },
     {
+      "id": "gromov-products-and-finite-tree-approximation",
+      "file": "06_gromov_products_and_finite_tree_approximation.md",
+      "title": "第六章　Gromov 积、四点误差与有限树近似"
+    },
+    {
+      "id": "slim-triangles-and-metric-hyperbolicity",
+      "file": "07_slim_triangles_and_metric_hyperbolicity.md",
+      "title": "第七章　测地薄三角形与双曲性的换算"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

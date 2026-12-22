@@ -11,6 +11,8 @@
 3. [什么信号被截断奇异值丢掉，又怎样选截断点](03_truncated_svd_discrepancy.md)
 4. [噪声预算给定时，怎样选一把软的滤波尺](04_finite_discrepancy_quadratic_filter.md)
 5. [正则化的偏差与方差](05_inverse_regularization_bias_variance.md)
+6. [能把读数拟合好，不一定真有解](06_compact_singular_system_and_picard.md)
+7. [对真解知道多少，就能保证多快](07_source_conditions_and_rates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,8 +20,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
-
-1. Tikhonov 正则化
-2. 收敛率
-3. 反演与先验
+第六章将对角及有限维公式推广到 Hilbert 空间中的紧算子，区分精确可解、最小残差是否取到和正则化极限。第七章给出源条件下的收敛率及谱间距适用条件。后续可进入依数据选参、迭代正则化与反演先验。

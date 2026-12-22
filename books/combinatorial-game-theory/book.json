@@ -29,6 +29,16 @@
       "title": "第三章　游戏的可达图有环时异或公式哪里失效"
     },
     {
+      "id": "partizan-games-and-order",
+      "file": "04_partizan_games_and_order.md",
+      "title": "第四章　有限非公平博弈的加法与偏序"
+    },
+    {
+      "id": "dyadic-numbers-and-simplicity",
+      "file": "05_dyadic_numbers_and_simplicity.md",
+      "title": "第五章　二进有理数与最简单的中间值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

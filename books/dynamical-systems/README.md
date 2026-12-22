@@ -12,6 +12,8 @@
 4. [截面、返回时间与 Poincaré 映射](04_poincare_map_and_return_time.md)
 5. [平衡点的线性化与吸引性](05_linearization_at_hyperbolic_sinks.md)
 6. [能量耗散与 LaSalle 不变性原理](06_energy_dissipation_and_lasalle.md)
+7. [概率守恒时，为什么会再回来](07_measure_preserving_recurrence_and_kac.md)
+8. [一条轨道的时间平均会到哪里](08_time_averages_and_birkhoff.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,11 +21,4 @@
 
 与数学分析、微分方程、概率和一般拓扑并读，后续学习遍历和几何动力系统。
 
-下一批章节依学科主线安排如下。
-
-1. 连续流与相轨道
-2. 线性化和双曲固定点
-3. 分岔与稳定集
-4. 拓扑动力系统
-5. 不变测度与遍历定理
-6. 代表性现代动力学
+第七、八章从给定的不变概率出发，建立回返、诱导映射与逐点遍历定理。紧空间中不变测度的构造与唯一遍历见《拓扑动力系统》第八章。后续可分别沿分岔与双曲动力学、测度混合与熵两线继续。

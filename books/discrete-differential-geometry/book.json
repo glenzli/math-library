@@ -39,6 +39,16 @@
       "title": "第五章　折面测地线与展开"
     },
     {
+      "id": "cotangent-laplacian-and-dirichlet",
+      "file": "06_cotangent_laplacian_and_dirichlet.md",
+      "title": "第六章　余切 Laplace 算子与离散 Dirichlet 问题"
+    },
+    {
+      "id": "delaunay-flips-and-maximum-principle",
+      "file": "07_delaunay_flips_and_maximum_principle.md",
+      "title": "第七章　Delaunay 翻边与离散最大值原理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

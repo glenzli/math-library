@@ -11,6 +11,8 @@
 3. [两只同轴圆环之间何时能架起悬链面](03_catenoid_neck_boundary.md)
 4. [一张参数网格怎样同时告诉我们长度和面积](04_metric_area_enneper_disk.md)
 5. [极小图像的校准](05_minimal_graph_calibration.md)
+6. [共形参数与 Weierstrass 表示](06_conformal_harmonic_and_weierstrass.md)
+7. [Gauss 映射与共轭曲面](07_gauss_map_and_associate_surfaces.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+下一步可比较一般极小浸入的二阶变分与 Jacobi 算子，再研究完备性、有限总曲率与曲面端的关系。

@@ -19,6 +19,26 @@
       "title": "第一章　双数上的乘法扰动与一阶结合条件"
     },
     {
+      "id": "normalized-hochschild-and-tangent-space",
+      "file": "02_normalized_hochschild_and_tangent_space.md",
+      "title": "第二章　Hochschild 上同调与一阶形变"
+    },
+    {
+      "id": "obstructions-lifts-and-formal-rigidity",
+      "file": "03_obstructions_lifts_and_formal_rigidity.md",
+      "title": "第三章　逐阶障碍、延伸与形式刚性"
+    },
+    {
+      "id": "gerstenhaber-bracket-and-maurer-cartan",
+      "file": "04_gerstenhaber_bracket_and_maurer_cartan.md",
+      "title": "第四章　Gerstenhaber 括号与 Maurer–Cartan 方程"
+    },
+    {
+      "id": "small-artin-extensions-and-mixed-obstructions",
+      "file": "05_small_artin_extensions_and_mixed_obstructions.md",
+      "title": "第五章　Artin 底环的小扩张与混合障碍"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

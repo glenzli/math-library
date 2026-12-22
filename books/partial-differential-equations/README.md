@@ -15,6 +15,8 @@
 7. [圆周热方程的模态衰减](07_periodic_heat_modes_and_smoothing.md)
 8. [弱导数与 Sobolev 空间](08_weak_derivatives_and_sobolev_spaces.md)
 9. [Sobolev 嵌入与 Poincaré 不等式](09_sobolev_and_poincare_inequalities.md)
+10. [立方体上的边界迹与紧性](10_traces_and_compactness_on_the_cube.md)
+11. [Lax–Milgram 定理与高维椭圆弱解](11_lax_milgram_and_weak_elliptic_problems.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -24,8 +26,6 @@
 
 下一批章节依学科主线安排如下。
 
-1. Laplace 与 Poisson 方程
-2. 迹与高维弱解
-3. 能量方法与 Lax–Milgram
-4. 谱与 Green 函数
-5. 非线性 PDE 及可核验现代研究
+1. 椭圆弱解的内点正则性与更一般的边界
+2. 谱与 Green 函数
+3. 非线性 PDE 及可核验现代研究

@@ -89,6 +89,11 @@
       "title": "第十五章　预解算子与谱半径"
     },
     {
+      "id": "selfadjoint-continuous-functional-calculus",
+      "file": "16_selfadjoint_continuous_functional_calculus.md",
+      "title": "第十六章　有界自伴算子的连续函数演算"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

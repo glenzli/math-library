@@ -24,6 +24,16 @@
       "title": "第二章　Poisson 计数的 Gamma 后验预测"
     },
     {
+      "id": "normal-mean-precision-and-prediction",
+      "file": "03_normal_mean_precision_and_prediction.md",
+      "title": "第三章　正态均值的精度加权与预测"
+    },
+    {
+      "id": "unknown-normal-variance-and-student-prediction",
+      "file": "04_unknown_normal_variance_and_student_prediction.md",
+      "title": "第四章　方差未知时的正态更新与 Student 预测"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

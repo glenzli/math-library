@@ -468,3 +468,134 @@ $$
 反过来，若 $X$ 和每个 $Y\in\mathfrak g$ 都交换，上式说明 $(dF)_g$ 在每一点都是零映射。在任一点附近取坐标像为小开球的坐标域，沿坐标球内的直线段考察 $F$，其每个实坐标分量的导数都为零。因此 $F$ 在这样的邻域内是常量。集合 $\{g\in G:F(g)=X\}$ 含有 $I$，并且它与它的补集都开。**这一步之后才用到连通性**：该集合必须是整个 $G$，于是 $X^L=X^R$。不连通时，只能推出 $F$ 在每个连通分支内恒定，不同分支上的值可能不同。例 5.10 中，取 $X=J$ 就有 $F(I)=J$ 而 $F(S)=-J$。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 的解答。** $\mathrm{GL}_n^+(\mathbb R)$ 是行列式为正的开子群，故单位元切空间是 $M_n(\mathbb R)$；目标 $\mathbb R_{>0}$ 的单位元切空间是 $\mathbb R$。行列式展开中，一次项只能从主对角线的某一项取 $tX_{ii}$，其他项取单位矩阵的项，所以
+$$
+\det(I+tX)=1+t\operatorname{tr}X+O(t^2),\qquad D\det(X)=\operatorname{tr}X.
+$$
+群核是 $\mathrm{SL}_n(\mathbb R)$，它的李代数由命题 6.5 得为所有迹零矩阵。目标的一参数子群 $e^{tc}$ 的初速度是 $c$；由定理 6.1，
+$$
+\det(e^{tX})=e^{t\operatorname{tr}X}.
+$$
+取 $t=1$ 即得结论。微分满射，因为 $\operatorname{tr}E_{11}=1$。当 $n\ge2$ 时，它不单射，不能套用定理 6.8；这时核也不是离散的，例如非恒定路径 $I+tE_{12}$ 全在核内。$n=1$ 时原映射就是 $\mathbb R_{>0}$ 的恒等映射，确为一层覆盖。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 的解答。** 每个 $(z,w)$ 都是 $(z,1)(1,w)$，故同态由两个因子上的限制唯一决定。对每个因子应用例题 6.4，得到两个整数 $a,b$，且 $\phi(z,w)=z^aw^b$。反过来，每对整数都给出光滑同态，而在各因子上的微分分别可读出 $a,b$，所以二者唯一。
+
+当 $(a,b)\ne(0,0)$，写 $g=\gcd(|a|,|b|)>0$，$a=ga',b=gb'$。取整数 $u,v$ 使 $a'u+b'v=1$。换坐标
+$$
+(Z,W)=\bigl(z^{a'}w^{b'},z^{-v}w^u\bigr)
+$$
+的整数指数矩阵行列式为 $a'u+b'v=1$，故它的逆矩阵仍为整数矩阵，给出环面上的光滑逆。新坐标下同态就是 $(Z,W)\mapsto Z^g$，所以核由 $g$ 个圆 $\{Z=\zeta\}\times S^1$ 构成，其中 $\zeta$ 遍历 $g$ 次单位根。这些圆不相交，每个都连通，在核内又开又闭，恰是全部连通分支。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 的解答。** 直接相乘得 $S R(\theta) S^{-1}=R(-\theta)$。对任一 $\phi:\mathrm O(2)\to S^1$，目标交换，从而 $\phi(R(\theta))=\phi(R(-\theta))=\phi(R(\theta))^{-1}$。因此旋转子群的像只可能在 $\{1,-1\}$。旋转子群连通，且包含单位元，所以它的像恒为 $1$。又因 $S^2=I$，有 $\phi(S)\in\{1,-1\}$。每个行列式为负的正交矩阵都可写为 $SR(\theta)$，故这个符号决定整个同态；两种取值得到常值 $1$ 与行列式，均为光滑映射。
+
+$\mathrm O(2)$ 的单位元分支正是 $\mathrm{SO}(2)$：后者是连通的旋转圆，行列式的符号在任一连通分支内恒定。因此这两个同态在单位元分支上一致，微分均为零；推论 6.3 本来也只在该分支内从微分推出唯一性。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 的解答。** 用 $J$ 作为每个旋转因子的单位切空间基，则微分为
+$$
+D\Phi(s,t)=(2s+t,\,3t),\qquad
+[D\Phi]=\begin{pmatrix}2&1\\0&3\end{pmatrix}.
+$$
+核由 $2s+t=2\pi m,\ 3t=2\pi n$（$m,n\in\mathbb Z$）给出，故
+$$
+(s,t)=m(\pi,0)+n(-\pi/3,\,2\pi/3).
+$$
+这两向量线性无关，且所有核元素恰是它们的整数线性组合。因目标是连通环面且 $D\Phi$ 可逆，定理 6.8 说明它是覆盖。
+
+改为环面作为源，角度写成 $(z,w)=(e^{\mathrm i s},e^{\mathrm i t})$，诱导同态为 $(z,w)\mapsto(z^2w,w^3)$。它具有同一微分矩阵。核中 $w$ 可为三个三次单位根之一，每个 $w$ 唯一决定方程 $z^2=w^{-1}$，而该方程在圆上有两个解。因此诱导覆盖恰有六层。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 的解答。** 将 $(\mathbb R,+)$ 视为实上三角幺幂二阶矩阵的子群，即 $t\mapsto I+tE_{12}$。它的李括号为零。若 $f$ 是所求同态，定理 6.1 给出
+$$
+Df(E_{12})=Df([E_{11},E_{12}])=[Df(E_{11}),Df(E_{12})]=0.
+$$
+记 $Df(E_{11})=c$，这两个基向量上的值完全决定微分。函数 $f_c(g(a,b))=c\log a$ 是光滑同态：第一坐标在群乘法中相乘；在单位元处，它对 $E_{11}$ 的微分为 $c$、对 $E_{12}$ 的为零。由于 $(a,b)\in(0,\infty)\times\mathbb R$ 给出连通的坐标域，推论 6.3 说明 $f=f_c$。任意 $c\in\mathbb R$ 都可，且参数唯一。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 的解答。** 令 $K_u(v)=u\times v$。用定理 7.4，三个微分矩阵依次是
+$$
+2K_{\mathbf i}=2\begin{pmatrix}0&0&0\\0&0&-1\\0&1&0\end{pmatrix},\quad
+2K_{\mathbf j}=2\begin{pmatrix}0&0&1\\0&0&0\\-1&0&0\end{pmatrix},\quad
+2K_{\mathbf k}=2\begin{pmatrix}0&-1&0\\1&0&0\\0&0&0\end{pmatrix}.
+$$
+第一个不带系数 $2$ 的矩阵乘第二个不带该系数的矩阵，得到 $E_{21}$；换序得到 $E_{12}$。因此前两个微分矩阵的交换子等于 $4(E_{21}-E_{12})=4K_{\mathbf k}$。另一方面，四元数乘法给出 $[\mathbf i,\mathbf j]=2\mathbf k$，取微分也是 $4K_{\mathbf k}$，两边一致。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 的解答。** 这里 $a=1/2$，$u=(\mathbf i+\mathbf j+\mathbf k)/2$，所以单位轴 $n=(\mathbf i+\mathbf j+\mathbf k)/\sqrt3$，半角为 $\pi/3$，转角为 $2\pi/3$。将 $v=\mathbf i$ 代入命题 7.2 的公式，三项依次为
+$$
+-\tfrac12\mathbf i,\qquad
+\tfrac12(\mathbf i+\mathbf j+\mathbf k),\qquad
+\tfrac12(\mathbf j-\mathbf k).
+$$
+和为 $\mathbf j$。循环保留这组基的叉积关系，代入 $\mathbf j,\mathbf k$ 分别得到 $\mathbf k,\mathbf i$。因此 $\rho(q)$ 的阶为三。
+
+在由 $1,n$ 张成的实二维子代数中，$n^2=-1$，所以角加法公式给出 $q^3=\cos\pi+n\sin\pi=-1$、$q^6=1$。因为像的阶为三，$q$ 的阶必为三的倍数；又 $q^3\ne1$，故 $q$ 的阶为六。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 的解答。** 该旋转固定 $\mathbf i$，并将垂直平面转过 $\pi$。由命题 7.2，取 $q=\cos(\pi/2)+\mathbf i\sin(\pi/2)=\mathbf i$ 即得到它；由定理 7.4，另一个且唯一另一个原像是 $-\mathbf i$。两者写成
+$$
+\begin{pmatrix}\mathrm i&0\\0&-\mathrm i\end{pmatrix},\qquad
+\begin{pmatrix}-\mathrm i&0\\0&\mathrm i\end{pmatrix}.
+$$
+各自的平方都是 $-I_2$，而不是 $I_2$。但 $-I_2$ 对应 $-1$，在 $\rho$ 的核内，所以旋转的平方为 $I_3$。这正是核让群元素的阶在取像时下降的一个例子。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 的解答。** 记 $c=\cos(\pi t),s=\sin(\pi t)$。两条回路各自从 $1$ 出发的提升为 $c+s\mathbf i$、$c+s\mathbf j$。由于 $\rho$ 是同态，按原次序把两条提升逐点相乘，
+$$
+(c+s\mathbf i)(c+s\mathbf j)
+=c^2+cs(\mathbf i+\mathbf j)+s^2\mathbf k
+$$
+就得到 $A(t)B(t)$ 的提升。起点与终点都是 $1$，由引理 7.5 这是给定起点的唯一提升。终点为 $1$，故按推论 7.7，底面的乘积回路可缩；也可先把 $S^3$ 上的提升按引理 7.6 缩成常值，再投影回去。单独的两条回路却都提升到 $-1$，不可缩。这个检验用的是群乘法，不是对不同旋转轴的角度作加法。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 的解答。** 记 $q=a+u$，令 $K_u(v)=u\times v$。由命题 7.2，
+$$
+R=(a^2-|u|^2)I+2uu^{\mathsf T}+2aK_u.
+$$
+因此 $\operatorname{tr}R=3a^2-|u|^2=4a^2-1$，且 $R-R^{\mathsf T}=4aK_u$。若 $\operatorname{tr}R>-1$，定理 7.4 的两个原像实部互为相反数且不为零，恰有一个实部为正。由上式读出
+$$
+a=\tfrac12\sqrt{1+\operatorname{tr}R},
+\qquad
+u=\frac1{4a}(R_{32}-R_{23},\,R_{13}-R_{31},\,R_{21}-R_{12}).
+$$
+这给出该开集上的连续选取，尤其在单位元附近有效。
+
+若存在全局连续选取 $s$，使 $\rho(s(R))=R$，乘一个固定符号后可令 $s(I)=1$。将例题 7.3 的旋转回路代入 $s$，得到一条从 $1$ 出发、又回到 $1$ 的提升；然而该回路的唯一提升终点是 $-1$。这和引理 7.5 矛盾，所以全局连续选取不存在。
+
+</div>

@@ -101,3 +101,92 @@ $$
 零点是网格节点，所以最大节点误差在这列网格上也至少为 $1/J$。对任意 $s>0$，将这个下界除以 $N^{-s}=3^{-Js}$，所得 $3^{Js}/J$ 随 $J\to\infty$ 无界。因而没有任何正代数阶能给出所要求的误差上界。
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 题解。** $\sin(2x)$ 的周期平均为零，且离散平均也是零（引理 1.2，$5\nmid2$），所以 $\langle f\rangle=\bar f_5=2$。二者均不满足对应的可解条件。去平均后右端为 $\sin(2x)$，它属于 $V_2$ 且只有频率 $\pm2$，所以连续和配点解均为 $\tfrac14\sin(2x)$。配点时没有混叠，也没有截断其真实解的频率。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 题解。** 对 $f(x)=\cos(Nx)$，$\langle f\rangle=0$，但 $Nx_j=2\pi j$，所以每个样值为 $1$，$\bar f_N=1$。真正的零平均解是 $u(x)=N^{-2}\cos(Nx)$。中心化把所有样值变为零，故 $u_N^{\mathrm C}=0$。中心化右端下的节点残差处处为零；按 $-v''-f$ 定义的原方程残差为 $-\cos(Nx)$，全区间最大绝对值为 $1$。换成正弦后，每个样值为零、无需中心化，配点解仍是零。此时那两种残差分别是节点上的零向量和函数 $-\sin(Nx)$，后者全区间最大绝对值仍为 $1$。正弦例甚至在原右端的节点上也看不出残差。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 题解。** 两次分部积分得 $|\widehat f_\ell|\le\|f''\|_\infty/\ell^2$（$\ell\ne0$），边界项消失，因为 $f,f'$ 周期且整数频率的指数波在两端相同。这先给出命题 2.1 所需的绝对可和。命题 2.4 的第一项至多为
+$$
+2\|f''\|_\infty\sum_{\ell=m+1}^{\infty}\ell^{-4}
+\le 2\|f''\|_\infty\int_m^\infty t^{-4}\,\mathrm dt
+=\frac{2\|f''\|_\infty}{3m^3}.
+$$
+第二项中 $k_N(\ell)^2\ge1$，所以可把混叠项的上界放宽到 $2\|f''\|_\infty\sum_{\ell=m+1}^{\infty}\ell^{-2}\le 2\|f''\|_\infty/m$。两项相加得所求。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 题解。** 令 $a_k=c_k(v-z)$。在节点处写出插值展开后，展开模长平方的双重和。离散正交关系使不同频率的交叉项消失，故 $\|v-z\|_{2,N}^2=\sum_{|k|\le m}|a_k|^2$。对配点解差用同样的正交关系，
+$$
+\|W(v)-W(z)\|_{2,N}^2
+=\sum_{0<|k|\le m}\frac{|a_k|^2}{k^4}\le\sum_{|k|\le m}|a_k|^2.
+$$
+$m\ge1$ 时，只有 $k=\pm1$ 的非零频率权重等于 $1$，所以取等当且仅当 $v-z$ 的离散系数在 $\pm1$ 之外全为零，包括零频；零向量也属于此情形。$N=1$ 时 $W$ 恒为零，只有 $v=z$ 才取等。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 题解。** 记 $M_s=\sum_k|k|^s|\widehat f_k|$。只在 $|\ell|>m$ 的尾部估计，所以 $\ell\ne0$。对第一项，从 $|\widehat f_\ell|/\ell^2$ 中提出 $(m+1)^{-s-2}$，得 $\|u-u_m^{\mathrm G}\|_\infty\le (m+1)^{-s-2}M_s$；对混叠项只能统一使用 $1/k_N(\ell)^2\le1$，得上界 $(m+1)^{-s}M_s$。因此两个可保证的代数阶分别是 $O((m+1)^{-s-2})$ 和 $O((m+1)^{-s})$。例如每个网格的 $\ell=N+1$ 都折回 $k_N(\ell)=1$，没有一致的 $1/k_N(\ell)^2\lesssim1/\ell^2$ 可用于把同一步估计提升两阶。这只说明该论证的范围，不断言每个固定右端都会达到混叠界。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 模 $6$ 折返后，频率 $7,5$ 均落在 $1$，两项抵消；$4$ 落在 $2$，$6$ 落在 $0$。故 $J_3 f=2T_2-\tfrac12 T_0=4x^2-\tfrac52$。$x=1/2$ 对应 $\theta=\pi/3$，代入原函数的四个余弦项得到 $\tfrac12-\tfrac12+2(-\tfrac12)-\tfrac12=-\tfrac32$，与插值值相同。$x=0$ 对应 $\theta=\pi/2$，前两个奇次项均为零，$T_4(0)=1$、$T_6(0)=-1$，所以原函数值为 $5/2$，插值值为 $-5/2$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 对 $0\le\theta\le\pi$，$\cos(k(\pi-\theta))=(-1)^k\cos(k\theta)$，所以 $T_k(-x)=(-1)^kT_k(x)$。求导得到 $-T_k'(-x)=(-1)^kT_k'(x)$。用正文中 $T_k'(1)=k^2$ 得 $T_k'(-1)=(-1)^{k-1}k^2$。因为 $\rho_n(2n+1)=1$，端点 $1$ 的真实导数减插值导数为 $(2n+1)^2-1=4n(n+1)$。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 由 $|T_k(x)|\le1$，尾和的最大绝对值不超过 $\sum_{k>n}2q^k$。在 $x=1$ 每项都取其正上界，所以
+$$
+\|f_q-P_n f_q\|_\infty=\frac{2q^{n+1}}{1-q}.
+$$
+命题 3.2 给出的插值上界正好是这个数的两倍，但右侧仅为上界。例中 $x=1$ 处插值误差为零而截断误差达到最大；在任何区间内部，混叠是带符号地与尾和相减，不能把逐项绝对值上界当成实测误差。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 令 $p=J_n f$，并用 $\varepsilon=1$ 记偶函数、$\varepsilon=-1$ 记奇函数。因 $-x_j=x_{n-j}$，多项式 $x\mapsto\varepsilon p(-x)$ 在每个节点的值都是 $\varepsilon f(-x_j)=f(x_j)$。它的次数不超过 $n$，由唯一性等于 $p$，故保留奇偶性。偶多项式的所有奇次系数为零，若 $n$ 为奇数，最高可能次数因而是 $n-1$。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 因 $\sum_{k\ge1}k^{-2}<\infty$，定义 $f$ 的级数一致收敛。命题 3.2 给 $\|f-J_n f\|_\infty\le2\sum_{k>n}k^{-2}\le2/n$。又因 $T_k(1)=1$、$T_k(x)\le1$，对每个正整数 $M$ 和 $x<1$，
+$$
+\frac{f(1)-f(x)}{1-x}\ge
+\sum_{k=1}^M\frac{1-T_k(x)}{k^2(1-x)}.
+$$
+右侧在 $x\uparrow1$ 时趋于 $M$，因而左侧差商的下极限至少是任意 $M$。所以左差商趋于正无穷，没有有限左导数。最后，由混叠公式和 $T_s'(1)=s^2$（$s=0$ 时也成立），
+$$
+(J_n f)'(1)=\sum_{k\ge1}k^{-2}\rho_n(k)^2
+\ge\sum_{k=1}^n k^{-2}k^2=n.
+$$
+这个等式中的级数对固定 $n$ 绝对收敛，因为 $\rho_n(k)^2\le n^2$。函数值的一致收敛并没有解决端点微分问题。
+
+</div>

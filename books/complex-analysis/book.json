@@ -69,6 +69,36 @@
       "title": "第十一章　调和函数、Poisson 积分与圆盘边界值"
     },
     {
+      "id": "normal-families-and-hurwitz",
+      "file": "12_normal_families_and_hurwitz.md",
+      "title": "第十二章　正规族与 Hurwitz 定理"
+    },
+    {
+      "id": "riemann-mapping-theorem",
+      "file": "13_riemann_mapping_theorem.md",
+      "title": "第十三章　Riemann 映射定理"
+    },
+    {
+      "id": "analytic-continuation-and-monodromy",
+      "file": "14_analytic_continuation_and_monodromy.md",
+      "title": "第十四章　解析延拓与单值化定理"
+    },
+    {
+      "id": "covering-maps-and-single-valued-branches",
+      "file": "15_covering_maps_and_single_valued_branches.md",
+      "title": "第十五章　覆盖映射与单值分支"
+    },
+    {
+      "id": "infinite-products-and-weierstrass-factorization",
+      "file": "16_infinite_products_and_weierstrass_factorization.md",
+      "title": "第十六章　无穷乘积与 Weierstrass 因子分解"
+    },
+    {
+      "id": "mittag-leffler-and-partial-fractions",
+      "file": "17_mittag_leffler_and_partial_fractions.md",
+      "title": "第十七章　Mittag-Leffler 定理与部分分式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

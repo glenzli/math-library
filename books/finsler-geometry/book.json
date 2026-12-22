@@ -29,6 +29,16 @@
       "title": "第三章　长度不对称时来回的最短路线还能一样吗"
     },
     {
+      "id": "strong-convexity-and-legendre-duality",
+      "file": "04_strong_convexity_and_legendre_duality.md",
+      "title": "第四章　强凸性与 Legendre 对偶"
+    },
+    {
+      "id": "geodesic-flow-and-forward-normal-balls",
+      "file": "05_geodesic_flow_and_forward_normal_balls.md",
+      "title": "第五章　测地流与正向法邻域"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

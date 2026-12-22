@@ -29,6 +29,11 @@
       "title": "第三章　一条价格路径反复越过区间时有什么约束"
     },
     {
+      "id": "martingale-convergence-uniform-integrability",
+      "file": "04_martingale_convergence_uniform_integrability.md",
+      "title": "第四章　路径已经收敛，为什么均值还会跑掉"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

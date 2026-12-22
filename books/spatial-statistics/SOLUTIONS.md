@@ -530,3 +530,144 @@ $$
 把预测写成 $(w_1+\frac12w_2)Y_1+w_2R$，由于 $Y_1$ 和 $R$ 不相关，最小化误差方差时，$R$ 的系数单独由 $\operatorname{Cov}(R,Y_0)/\operatorname{Var}(R)$ 决定。这里 $\operatorname{Var}(R)=3/4$，所以该系数为 $-1/4$。负号来自第二站提供的剩余信息，而不是它与目标的原始相关。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1　题解。** 锚点两侧的协方差为零；同侧的协方差为 $2\kappa\min(|s|,|t|)$。因此所求矩阵是
+$$
+\kappa\begin{pmatrix}
+4&2&0&0\\
+2&2&0&0\\
+0&0&2&2\\
+0&0&2&6
+\end{pmatrix}.
+$$
+展开目标协方差，第一项为 $K_0(1,3)=2\kappa$，两个跨侧交叉项都为零，最后一项为 $K_0(-2,-1)=2\kappa$，故共为 $4\kappa$。改用 $o=2$ 不会改变两个零和差值的协方差：按定理 7.2 后的四点公式，
+$$
+\gamma(1-(-1))+\gamma((-2)-3)-\gamma(1-3)-\gamma((-2)-(-1))
+=\kappa(2+5-2-1)=4\kappa.
+$$
+这个公式完全没有锚点项。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2　题解。** 按相同站位给下标分组，令 $A_\ell$ 为第 $\ell$ 组系数和。则半变异二次型为
+$$
+\tau^2\sum_{\ell\ne m} A_\ell A_m
+=\tau^2\left(\left(\sum_\ell A_\ell\right)^2-\sum_\ell A_\ell^2\right).
+$$
+若全部系数和为零，就等于 $-\tau^2\sum_\ell A_\ell^2\le0$。站位互异时组只有单个下标，任何非零零和向量给出严格负值。对候选协方差 $C=v-\gamma$，一般二次型变为
+$$
+(v-\tau^2)\left(\sum_\ell A_\ell\right)^2+\tau^2\sum_\ell A_\ell^2.
+$$
+当 $v\ge\tau^2$ 时它总非负。若 $v<\tau^2$，取 $n$ 个互异站和全一系数，得到 $(v-\tau^2)n^2+\tau^2 n$，充分大 $n$ 时为负。最低方差就是 $v=\tau^2$。任意非零位移的差值方差都是 $2\tau^2$，即使位移趋近零也不趋零，故均方连续性不成立。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3　题解。** 由 $\operatorname{Cov}(X)=I$，有
+$$
+\operatorname{Cov}(W(s),W(t))=2\sigma^2(s-o)\cdot(t-o)
+=\sigma^2\big(\|s-o\|^2+\|t-o\|^2-\|s-t\|^2\big).
+$$
+因而半变异是 $\gamma(h)=\sigma^2\|h\|^2$。若 $\sum_i a_i=0$，则 $\sum_i a_i W(s_i)=\sqrt2\,\sigma(\sum_i a_i s_i)\cdot X$，方差为 $2\sigma^2\|\sum_i a_i s_i\|^2$，恰在 $\sum_i a_i s_i=0$ 时消失。例如在一维的站 $0,1,2$ 取 $(1,-2,1)$，和与加权站位都为零。即使单步差值的方差非零，这个二阶差值也为零；严格性在平方模型上失效。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4　题解。** 先设 $\gamma$ 条件负定。给定有限组站，定理 7.2 的锚定矩阵半正定，所以可写 $K_o(s_i,s_j)=z_i\cdot z_j$，其中 $z_i$ 是有限维实向量。对整数 $m\ge1$，把各 $m$ 重坐标乘积排成向量；其 Gram 矩阵正是逐元素幂 $[K_o(s_i,s_j)^m]$，故半正定。$m=0$ 时取全 $1$ 矩阵也是半正定。指数的级数系数 $t^m/m!$ 非负，而有限矩阵中每个级数收敛。因此 $[e^{tK_o(s_i,s_j)}]$ 半正定。由
+$$
+e^{-t\gamma(s_i-s_j)}
+=e^{-t\gamma(s_i-o)}e^{tK_o(s_i,s_j)}e^{-t\gamma(s_j-o)},
+$$
+在对应二次型中只需将每个系数 $a_i$ 换成 $a_i e^{-t\gamma(s_i-o)}$，即可得到所需非负性。
+
+反过来，设对所有 $t>0$ 指数核都半正定。只取任意零和向量 $a$，再将二次型除以 $t$。各项展开为 $1-t\gamma(s_i-s_j)+o(t)$，而常数项因系数和为零而消失。有限个位置允许逐项取极限，所得 $-\sum_{i,j} a_i a_j\gamma(s_i-s_j)$ 必非负。这正是条件负定。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5　题解。** 任一向量写为 $b e+u$，$b\in\mathbb R,u\in H$。其二次型为
+$$
+b^2(nv-e^{\mathsf T}\Gamma e)-2b\,u^{\mathsf T}g+u^{\mathsf T}Lu .
+$$
+条件负定保证 $L$ 半正定。若存在 $u_0\in\ker L$ 使 $u_0^{\mathsf T}g\ne0$，取 $b=1,u=t u_0$ 并让 $t$ 趋向适当的无穷方向，二次型趋于负无穷，故任何 $v$ 都不行。反过来，若 $g\perp\ker L$，由实对称矩阵的正交对角化，$g$ 属于 $L$ 在 $H$ 上的像，取 $w\in H$ 使 $Lw=g$。这样二次型可重写为
+$$
+(u-bw)^{\mathsf T}L(u-bw)+b^2(nv-e^{\mathsf T}\Gamma e-w^{\mathsf T}g).
+$$
+第一项非负且可由 $u=bw$ 取到零。因此最低 $v=(e^{\mathsf T}\Gamma e+w^{\mathsf T}g)/n$，它不依赖于所选的 $w$，因为任意两个解之差在 $\ker L$。
+
+对 $0,1,2$ 三站，$\Gamma(1,-2,1)^{\mathsf T}=(2,2,2)^{\mathsf T}$。所以 $u=(1,-2,1)^{\mathsf T}\in H$，且 $Lu=0$，但 $u^{\mathsf T}g=u^{\mathsf T}\Gamma e=2\sqrt3\ne0$。于是即使只需兼顾这三站，也没有常数 $v$ 能使 $v-\gamma$ 成为合法协方差；锚定核却由定理 7.2 保证合法。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1　题解。** 给最右站权重 $1$、其余权重 $0$，显然符合常数无偏约束。对任意观测站 $s_i\le R<x$，
+$$
+g_i-(\Gamma w)_i=\kappa[(x-s_i)-(R-s_i)]=\kappa(x-R).
+$$
+因此与定义中的常数列配合取 $\lambda=\kappa(x-R)$ 即可满足增广方程。最小误差为 $g^{\mathsf T}w+\lambda=2\kappa(x-R)$，也正好等于最近一站与目标之间的差值方差。由幂半变异的严格性和站位互异，这个权重唯一。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2　题解。** 在两个观测站，趋势向量都是 $(1,0)^{\mathsf T}$，所以 $F^{\mathsf T}w=(w_1+w_2,0)^{\mathsf T}$。目标 $(1,1)$ 的趋势向量是 $(1,1)^{\mathsf T}$，不可行；目标 $(0,1)$ 则只要求权重和为 $1$。后者的半变异列向量为 $g=(1,1)^{\mathsf T}$，$\Gamma$ 对角为零、非对角为 $2$。取 $w=(1/2,1/2)^{\mathsf T}$，便有 $\Gamma w=g$。增广方程要求 $\lambda_1=0$，但 $F$ 第二列为零，故 $\lambda_2$ 任意。由严格条件负定，权重仍然唯一，且 $E(w)=g^{\mathsf T}w+f_0^{\mathsf T}\lambda=1$。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3　题解。** 在锚点 $0$，按练习 7.3 可取 $W(s)=\sqrt2\,sX$，其中 $X$ 中心化且方差为 $1$。更一般地，定理 7.2 表明任何锚定模型的零和组合都有相同方差。记三站权重为 $(w_0,w_1,w_2)$，要求其和为 $1$；于是误差方差是
+$$
+2(w_1+2w_2-3/2)^2.
+$$
+该式能取到零，且所有最优权重恰满足 $w_1+2w_2=3/2$。令 $w_2=t$，得全部解
+$$
+(w_0,w_1,w_2)=(-1/2+t,\ 3/2-2t,\ t),\qquad t\in\mathbb R.
+$$
+例如 $(0,1/2,1/2)$ 和 $(1/4,0,3/4)$ 互不相同。两者的误差方差都为零，误差均值也为零，因此两者都几乎处处等于目标值，自然给出同一预测。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4　题解。** 令右站权重为 $u$，左站为 $1-u$。有 $g=(1,3)^{\mathsf T}$、$\Gamma$ 的非对角元为 $4$，观测噪声另贡献 $2(1-u)^2$。从命题 8.4 得
+$$
+E_D(u)=2(1+2u)-8u(1-u)+2(1-u)^2=4-8u+10u^2
+=10(u-2/5)^2+12/5.
+$$
+故左、右站最优权重分别为 $3/5,2/5$，最小误差为 $12/5$。若左站也无噪声，去掉最后的方差项，所得 $2-4u+8u^2$ 的最小点是 $u=1/4$，最小值为 $3/2$。左站更近但变吵后，最佳预测把更多权重放到右站，总的最小误差仍上升。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5　题解。** 设权重依次为 $a,b,c$。无偏条件是 $a+b+c=1$、$b+3c=4$，即 $a=-3+2c,\ b=4-3c$。锚点取 $0$，记
+$$
+\Delta_1=W(1)-W(0),\quad
+\Delta_2=W(3)-W(1),\quad
+\Delta_3=W(4)-W(3).
+$$
+定理 7.2 的差值公式给出方差依次 $2\kappa,4\kappa,2\kappa$；各区间的内部不交，代入同一定理后的四点公式得到两两协方差均为零。例如 $\operatorname{Cov}(\Delta_2,\Delta_3)=\kappa(0+3-1-2)=0$。中心误差展开为
+$$
+(b+c-1)\Delta_1+(c-1)\Delta_2-\Delta_3.
+$$
+代入 $b=4-3c$，误差方差为
+$$
+2\kappa\big[(3-2c)^2+2(c-1)^2+1\big]
+=2\kappa\big[6(c-4/3)^2+4/3\big].
+$$
+所以唯一最优权重为 $(-1/3,0,4/3)$，误差方差为 $8\kappa/3$。只对未知常数无偏时，练习 8.1 给出用最右站 $3$ 外推到 $4$，误差方差为 $2\kappa$。它的斜率项均值并不无偏；要求对任意斜率也成立，相当于缩小了可行集合，所以增加了误差。
+
+</div>

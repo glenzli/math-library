@@ -19,6 +19,8 @@
 - [第十一章　导出张量与导出 Hom](11_derived_tensor_and_derived_hom.md)
 - [第十二章　循环群的周期分解与 Koszul 复形](12_cyclic_groups_and_koszul_complexes.md)
 - [第十三章　无界分解与导出逆极限](13_unbounded_resolutions_and_derived_inverse_limits.md)
+- [第十四章　同伦直极限与紧性](14_homotopy_colimits_and_compactness.md)
+- [第十五章　群上同调的 Bar 分解与 Shapiro 引理](15_bar_resolution_and_shapiro.md)
 - [习题解答](SOLUTIONS.md)
 
-前七章从正合列写到 Ext 与 Tor 的两变量计算。第 8–11 章用滤过和导出范畴组织这些构造，第 12–13 章用周期分解、Koszul 复形和逆系统检验算法。局部化、三角结构与无界替代所用的外部输入可在对应章节查到精确版本。
+前七章从正合列写到 Ext 与 Tor 的两变量计算。第 8–11 章用滤过和导出范畴组织这些构造，第 12–13 章用周期分解、Koszul 复形和逆系统检验算法。第 14–15 章再讨论同伦直极限、紧性与一般群的上同调。局部化、三角结构与无界替代所用的外部输入可在对应章节查到精确版本。

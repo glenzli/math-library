@@ -454,3 +454,155 @@ $$
 如果无条件的 $N$ 是泊松点过程，不交窗口的计数必须独立，协方差为零。取面积都为正的两个窗口，得到 $v=0$，即 $T=m$ 几乎必然。反过来，若 $T$ 几乎必然为常数，所有有限组计数的条件分布都固定在该强度的泊松分布上，取无条件分布也不改变它们。故充分必要条件是 $T$ 几乎必然为常数，其中包括常数为零的情形。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 令 $\alpha=\mu(A\setminus B)$、$\beta=\mu(B\setminus A)$、$\gamma=\mu(A\cap B)$。参数函数 $s\mathbf1_A+t\mathbf1_B$ 在这三个不交区域上的值分别为 $s,t,s+t$。由式（6.1），
+$$
+\mathbb E e^{-sN(A)-tN(B)}
+=\exp\bigl(-\alpha(1-e^{-s})-\beta(1-e^{-t})-\gamma(1-e^{-s-t})\bigr).
+$$
+写这三个区域的计数为 $U,V,Z$，则 $N(A)=U+Z$、$N(B)=V+Z$，且 $U,V,Z$ 相互独立。由泊松二阶矩有限，展开协方差只有 $\operatorname{Var}(Z)=\gamma$ 留下。因而独立必有 $\gamma=0$；反过来若 $\gamma=0$，$Z$ 几乎必然为零，剩下的 $U,V$ 独立，结论成立。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 将原图的每一份 $x$ 送到 $\varphi(x)$，得到的计数在集合 $B$ 上是 $N(\varphi^{-1}(B))$。若 $B$ 有界，则后者是参数 $\nu(B)$ 的泊松变量，几乎必然有限。用可数个有界方窗覆盖 $\mathbb R^k$ 并取共同的全概率事件，就得到局部有限图；在异常事件上可置为空图。每个有界集合计数是可测的，故定义了随机点图。
+
+对目标空间上的非负有限值有界支撑简单函数 $g$，新点图的 $g$ 权重和是原图的 $g\circ\varphi$ 权重和。代入式（6.1）并由像测度的积分定义得到
+$$
+\mathbb E e^{-N(g\circ\varphi)}
+=\exp\!\left(-\int_{\mathbb R^d}(1-e^{-g\circ\varphi})\,d\mu\right)
+=\exp\!\left(-\int_{\mathbb R^k}(1-e^{-g})\,d\nu\right).
+$$
+定理 6.4 的逆命题便给出其整个律为 $\operatorname{PPP}(\nu)$。在取整的例子中，每个整数 $j$ 的原像是 $[j,j+1)$，故 $\nu=\sum_{j\in\mathbb Z}\lambda\delta_j$。当 $\lambda>0$ 时，一个整数处的 $\operatorname{Pois}(\lambda)$ 计数有正概率至少为二，所以不同原点映到同一整数的份数不能合并为一份。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 取 $D=B_1\cup B_2$。在命题 6.3 的有限窗表示中，$K=N(D)\sim\operatorname{Pois}(2)$。给定 $K$，各份贡献是相互独立的跳幅，取 $1$ 的概率为 $(1/2)/2=1/4$、取 $2$ 的概率为 $(3/2)/2=3/4$。于是 $N(f)$ 的律等于 $\sum_{i=1}^K J_i$，其中 $(J_i)$ 可取为独立于 $K$ 的独立同分布跳幅列。对 $u\ge0$，条件 Laplace 变换是 $(e^{-u}/4+3e^{-2u}/4)^K$，所以无条件变换为
+$$
+\exp\!\left(\tfrac12(e^{-u}-1)+\tfrac32(e^{-2u}-1)\right).
+$$
+要得到总和 $2$，可以是一份且跳幅为 $2$，也可以是两份且两个跳幅均为 $1$；没有第三种方式。概率为
+$$
+e^{-2}\frac{2}{1!}\frac34+
+e^{-2}\frac{2^2}{2!}\left(\frac14\right)^2
+=\frac{13}{8}e^{-2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 两个函数都不超过 $1$。由于每个区间长为 $1$，$\int(1\wedge f)\,dx=\sum_{n\ge1}1/n=\infty$，而 $\int(1\wedge g)\,dx=\sum_{n\ge1}1/n^2<\infty$，后一收敛也可用积分比较得到。定理 6.5 给出 $N(f)=+\infty$ 几乎必然、$N(g)<\infty$ 几乎必然，且 $\mathbb E N(g)=\sum_{n\ge1}1/n^2$。
+
+因为 $g$ 在每个区间 $[n,n+1)$ 都严格为正，$N(g)=0$ 当且仅当这些区间都无点。前 $m$ 个区间的合计强度为 $m$，没有点的概率是 $e^{-m}$；取这些递减事件的概率极限得到 $\mathbb P\{N(g)=0\}=0$。所以有限随机和并不要求只有有限个非零贡献。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 定理 6.4 给出 $0<L_\mu(f)\le1$，故所给非负密度的期望为 $1$。记新期望为 $\mathbb E_f$。对任意非负有界支撑的有限值简单函数 $g$，由非负积分的可加性，
+$$
+\mathbb E_f e^{-N(g)}
+=\frac{L_\mu(f+g)}{L_\mu(f)}.
+$$
+这里使用的点态恒等式为
+$$
+1-e^{-(f+g)}=(1-e^{-f})+e^{-f}(1-e^{-g}).
+$$
+即使 $f=+\infty$，按 $e^{-\infty}=0$ 也成立。第一项积分有限是题设；第二项的积分至多为 $g$ 的有界支撑上的 $\mu$ 测度，所以两项都有限。用式（6.1）消去第一项的指数，即得
+$$
+\mathbb E_f e^{-N(g)}
+=\exp\!\left(-\int (1-e^{-g}) e^{-f}\,d\mu\right).
+$$
+测度 $e^{-f}\mu$ 不超过 $\mu$，仍局部有限；由定理 6.4 的逆命题，点图律为 $\operatorname{PPP}(e^{-f}\mu)$。整个消去只涉及有限的指数积分，不出现无穷减无穷。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 在原概率下 $K=N(D)\sim\operatorname{Pois}(a)$。按 $K/a$ 加权以后，对每个整数 $k\ge1$，
+$$
+\mathbb P_{\rm w}\{K=k\}
+=\frac{k}{a}\frac{e^{-a}a^k}{k!}
+=\frac{e^{-a}a^{k-1}}{(k-1)!}.
+$$
+$k=0$ 的加权概率为零，故此时 $K-1\sim\operatorname{Pois}(a)$，它正是删去被选中份后的计数。因此加权实验中“唯一一份”的概率为 $e^{-a}$。在只条件化为非空的实验中，该概率为
+$$
+\frac{\mathbb P\{K=1\}}{\mathbb P\{K>0\}}
+=\frac{ae^{-a}}{1-e^{-a}} .
+$$
+两者之比为 $a/(1-e^{-a})>1$，因为 $1-e^{-a}=\int_0^a e^{-u}\,du<a$。已经条件化为非空并不等于按点数对图加权。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 由例题 7.4，位置 $x$ 的留点强度是 $\lambda e^{-\lambda\ell(x)}dx$，其中 $\ell(x)$ 是 $[x-r,x+r]\cap[0,L]$ 的长度。对 $0\le x<r$，有 $\ell(x)=x+r$；对 $r\le x\le L-r$，有 $\ell(x)=2r$；对 $L-r<x\le L$，有 $\ell(x)=L-x+r$。后者与第一段积分相等，故期望等于
+$$
+2\lambda\int_0^r e^{-\lambda(x+r)}\,dx+\lambda(L-2r)e^{-2\lambda r}
+=2(e^{-\lambda r}-e^{-2\lambda r})+\lambda(L-2r)e^{-2\lambda r}.
+$$
+若 $r=L/2$，中段长度为零，公式仍成立。与全实线比较，端点附近没有窗外过程点充当邻居，所以不能把留点强度恒定地乘同一个因子。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 在式（7.3）中取 $G(x,y,\eta)=\mathbf1_B(x)\mathbf1_B(y)\mathbf1_{\{x=y\}}$。同址但不同份的有序对都被计入；无序对是其一半。由 Tonelli，
+$$
+\frac12\int_B\int_B\mathbf1_{\{x=y\}}\,d\mu(y)\,d\mu(x)
+=\frac12\int_B\mu(\{x\})\,d\mu(x)
+=\frac12\sum_{\substack{x\in B\\\mu(\{x\})>0}}\mu(\{x\})^2 .
+$$
+最后一步成立，因为 $B$ 的强度有限，每个下界 $1/n>0$ 只能有有限个原子质量达到它，故正原子至多可数；在其余位置被积函数为零。若 $\mu$ 无原子，任一有界窗的同址对数是期望为零的非负整数，几乎必然为零。对覆盖全空间的可数立方窗取共同的全概率事件，就得到整张图几乎必然没有同址重数。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 写 $B_x=\overline B(x,r)$。考虑位于窗 $W$ 内的有序两份点 $x,y$。如果 $\|x-y\|\le r$，它们互为邻居，不能同时被计为孤立点。若 $\|x-y\|>r$，它们同时被计入当且仅当删去这两份后的图在 $B_x\cup B_y$ 中没有点。对
+$$
+G(x,y,\eta)=\mathbf1_W(x)\mathbf1_W(y)
+ \mathbf1_{\{\|x-y\|>r\}}\mathbf1_{\{\eta(B_x\cup B_y)=0\}}
+$$
+使用式（7.3），再用泊松零点概率，得到
+$$
+\mathbb E[I_r(W)(I_r(W)-1)]
+=\int_W\int_W \mathbf1_{\{\|x-y\|>r\}}e^{-\mu(B_x\cup B_y)}
+\,d\mu(y)\,d\mu(x).
+$$
+令 $m=\int_W e^{-\mu(B_x)}\,d\mu(x)$，这由例题 7.4 等于均值。由于 $W$ 有界而 $I_r(W)\le N(W)$，二阶矩有限。由 $I^2=I(I-1)+I$，方差为
+$$
+m+\int_W\int_W\left[
+ \mathbf1_{\{\|x-y\|>r\}}e^{-\mu(B_x\cup B_y)}
+ -e^{-\mu(B_x)-\mu(B_y)}
+\right]\,d\mu(y)\,d\mu(x).
+$$
+球不相交且两点距离超过 $r$ 时，括号中的两项恰好抵消；球有交叠时，必须用并集，而不能把两个零点概率直接相乘。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 任取不交有界 Borel 集 $B_i$，令 $K_i=M(B_i)$、$a_i=\mu(B_i)$、$P(z)=\mathbb E\prod_i z_i^{K_i}$。对 $z_i\in(0,1)$，这个函数可对每个 $z_j$ 求偏导。原因是在 $z_j$ 的任意闭子区间 $[c,r]\subset(0,1)$，$kz_j^{k-1}\le kr^{k-1}$（$k\ge1$），且右边对整数 $k$ 一致有界。其余因子都不超过 $1$，故可用支配收敛交换偏导和期望，无须预设 $K_j$ 的期望有限。
+
+把题给的 $F$ 代入式（7.1）。左边按 $x$ 只遍历 $B_j$ 中的 $K_j$ 份，每删去一份就把 $z_j$ 的幂减一，故等于 $\partial_j P(z)$，$K_j=0$ 时相应项为零。右边等于 $a_jP(z)$，所以
+$$
+\partial_j P(z)=a_jP(z)\qquad(1\le j\le m).
+$$
+因此 $\exp(-\sum_i a_i z_i)P(z)$ 沿每条坐标都不变，在立方体 $(0,1)^m$ 上是常数。让全部 $z_i\uparrow1$；局部有限性令每个 $K_i$ 有限，被积量有界且趋于 $1$，所以 $P(z)\to1$。常数由此等于 $\exp(-\sum_i a_i)$，得到
+$$
+P(z)=\prod_{i=1}^m e^{a_i(z_i-1)} .
+$$
+它正是相互独立的 $\operatorname{Pois}(a_i)$ 向量的生成函数。由引理 6.2 和命题 6.3，所有此类计数律决定整张图，故 $M\sim\operatorname{PPP}(\mu)$。
+
+</div>

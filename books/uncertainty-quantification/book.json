@@ -19,6 +19,16 @@
       "title": "第一章　两个输入的方差，怎样区分单独贡献和交互"
     },
     {
+      "id": "functional-anova-and-total-effects",
+      "file": "02_functional_anova_and_total_effects.md",
+      "title": "第二章　多个输入的方差拆分与总效应"
+    },
+    {
+      "id": "legendre-expansion-and-variance-budget",
+      "file": "03_legendre_expansion_and_variance_budget.md",
+      "title": "第三章　用 Legendre 展开的系数核算方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

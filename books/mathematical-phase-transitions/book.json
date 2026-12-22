@@ -19,6 +19,16 @@
       "title": "第一章　一维有限 Ising 环的转移矩阵"
     },
     {
+      "id": "curie-weiss-and-spontaneous-magnetization",
+      "file": "02_curie_weiss_and_spontaneous_magnetization.md",
+      "title": "第二章　每个自旋都相连时，磁化为什么分岔"
+    },
+    {
+      "id": "critical-window-and-quartic-fluctuations",
+      "file": "03_critical_window_and_quartic_fluctuations.md",
+      "title": "第三章　临界磁化为什么不是高斯涨落"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

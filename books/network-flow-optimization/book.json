@@ -24,6 +24,16 @@
       "title": "第二章　带下界的环流何时可行"
     },
     {
+      "id": "min-cost-flows-and-residual-optimality",
+      "file": "03_min_cost_flows_and_residual_optimality.md",
+      "title": "第三章　运量已经合格，费用还能不能下降"
+    },
+    {
+      "id": "successive-shortest-paths-and-assignment",
+      "file": "04_successive_shortest_paths_and_assignment.md",
+      "title": "第四章　逐次最短路与最便宜的指派"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

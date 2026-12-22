@@ -44,6 +44,16 @@
       "title": "第六章　图热方程的最大值原理"
     },
     {
+      "id": "matrix-tree-and-resistance-forest-ratios",
+      "file": "07_matrix_tree_and_resistance_forest_ratios.md",
+      "title": "第七章　矩阵树定理与有效电阻的森林公式"
+    },
+    {
+      "id": "rooted-forests-and-laplacian-resolvent",
+      "file": "08_rooted_forests_and_laplacian_resolvent.md",
+      "title": "第八章　带根森林与拉普拉斯预解核"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

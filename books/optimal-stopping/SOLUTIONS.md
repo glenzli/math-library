@@ -167,3 +167,133 @@ $$
 迭代可得 $\mathbb P_x(\tau^*>km)\le (1-\delta)^k$ 对 $k\ge 1$ 成立。永不命中的概率不超过这里的任一个上界，而这些上界趋于零，所以 $\mathbb P_x(\tau^*<\infty)=1$。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 首先，$M_\sigma$ 关于 $\mathcal F_\sigma$ 可测：对任一 Borel 集 $B$ 和 $u$，
+$$
+\{M_\sigma\in B\}\cap\{\sigma\le u\}
+=\bigcup_{k=0}^u(\{\sigma=k\}\cap\{M_k\in B\})\in\mathcal F_u.
+$$
+它可积，因为其绝对值至多为 $\sum_{k=0}^T|M_k|$。取任意 $D\in\mathcal F_\sigma$，有
+$$
+\mathbf 1_D(M_\tau-M_\sigma)
+=\sum_{u=0}^{T-1}\mathbf 1_{D\cap\{\sigma\le u\}\cap\{\tau>u\}}
+(M_{u+1}-M_u).
+$$
+每个指示数的事件都在 $\mathcal F_u$ 中：前两部分的交集来自 $\mathcal F_\sigma$ 的定义，最后一部分来自 $\tau$ 是停时。对各项先条件于 $\mathcal F_u$ 再取总期望，鞅增量均值为零，故 $\mathbb E[\mathbf 1_D M_\tau]=\mathbb E[\mathbf 1_D M_\sigma]$。结合可测性，这正是条件期望等式。
+
+反例取等概率为 $\pm1$ 的 $B$，初始无信息，时刻 $1$ 观察 $B$，时刻 $2$ 无新增信息。令 $Y_0=0,Y_1=B,Y_2=-B$。三个无条件期望都为零，但 $B=1$ 时在 $1$ 停，$B=-1$ 时在 $2$ 停，合法且 $Y_\tau\equiv1$。这里 $\mathbb E_1[Y_2]=-B$ 并不等于 $Y_1$，零均值不是鞅条件。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 时刻 $0$ 有 $\mathbb E_0[U_1]=1\le2$；时刻 $1$，由于 $C$ 独立于 $B$ 且均值为零，$\mathbb E_1[U_2]=1+B-\mathbf 1_{\{B=1\}}\le U_1$。由式 (3.3)，
+$$
+A_0=0,\quad A_1=1,\quad A_2=1+\mathbf 1_{\{B=1\}},\qquad
+M_0=0,\quad M_1=B,\quad M_2=B+2C.
+$$
+$M$ 的两步增量分别为 $B,2C$，其条件均值确实都为零。题定停时只在 $B=-1$ 的分支经过第二步，而该分支的 $A_2-A_1=0$，因此 $A_\tau\equiv1$。用式 (3.1) 得 $\mathbb E[U_\tau]=2-\mathbb E[A_\tau]=1$。也可直接核对：$B=1$ 时 $U_\tau=2$，$B=-1$ 时 $U_\tau=2C$，后一支条件平均为零。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** $S_2=X_2$，且时刻 $1$ 已经知道 $X_2$，所以 $S_1=\max(X_1,X_2)$。在 $B=1$ 时，$(X_1,X_2)=(3,4)$、$S_1=4$；在 $B=-1$ 时，$(X_1,X_2)=(1,0)$、$S_1=1$。初始继续值得 $5/2$，优于立即停，所以 $S_0=5/2$、$A_1=0$，而 $A_2=S_1-X_2=\mathbf 1_{\{B=-1\}}$。最早最优规则先等到时刻 $1$，在正支继续到 $2$，在负支立刻停；两次停在的收益分别为 $4,1$。
+
+固定在时刻 $1$ 时，$A_\tau-A_0=0$，但正支 $S_1-X_1=1$，故式 (3.5) 的第一项使平均少 $1/2$。固定在时刻 $2$ 时，$S_2-X_2=0$，但负支 $A_2-A_0=1$，故第二项使平均少 $1/2$。两条规则虽然都平均得 $2$，损失来自不同的分支和决策。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 令 $E_u=(\widehat M_u-\widehat M_s)-(M_u^*-M_s^*)$。沿任一路径，任一 $u\ge s$ 都有
+$$
+X_u-(\widehat M_u-\widehat M_s)
+=X_u-(M_u^*-M_s^*)-E_u
+\le S_s+\max_{s\le v\le T}|E_v|,
+$$
+其中用到了式 (3.7) 对每项的上界。取最大值再取 $\mathbb E_s$ 给出右侧估计；式 (3.6) 给出非负下界。又因 $E_s=0$，到 $u$ 的误差是第 $s$ 至第 $u-1$ 步的增量误差之和，故 $|E_u|\le\sum_{v=s}^{u-1}\varepsilon_v$。得到
+$$
+0\le D_s(\widehat M)-S_s\le\sum_{v=s}^{T-1}\varepsilon_v.
+$$
+$s=T$ 时两端相等，空和为零。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** $S_0=\max\{2,3/2\}=2$，而
+$$
+D_0(M)=\tfrac12\max\{2,a\}+\tfrac12\max\{2,3-a\}.
+$$
+这两项的平均为 $2$ 当且仅当 $a\le2$ 且 $3-a\le2$，即 $a\in[1,2]$。区间外至少有一项大于 $2$，另一项不低于 $2$，故不能取到最小值。Snell 包络的可预知增量是 $A_1=2-3/2=1/2$，于是
+$$
+M_1^*=S_1-S_0+A_1=(-3/2,3/2),
+$$
+对应 $a=3/2$。Doob 分解唯一，但对偶最小化的鞅可以不唯一。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 把位置从强到弱排列：第 $1$ 步是 $(1)$，第 $2$ 步把 $2$ 插到首位得 $(2,1)$，第 $3$ 步把 $3$ 插到底得 $(2,1,3)$，第 $4$ 步把 $4$ 插到第二位得 $(2,4,1,3)$。依次给这些位置分配标签 $4,3,2,1$，得到实际排列 $\pi=(2,4,1,3)$。
+
+记 $G=\{(R_1,R_2,R_3)=(1,1,3)\}$。在 $G$ 上，位置 $2$ 是前三张中的最大者。由引理 4.2 的子集计数，全局最大标签已落在前三张的条件概率为 $3/4$，所以 $\mathbb P(\pi_2=4\mid G)=3/4$。由独立均匀性，$\mathbb P(R_4=2\mid G)=1/4$。第四张是全局最强恰当且仅当 $R_4=1$，所以 $\mathbb P(\pi_4=4\mid G)=\mathbb P(R_4=1\mid G)=1/4$。后二者数值相同，但不是同一事件。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 由式 (4.3)，
+$$
+\begin{aligned}
+P_5(0)&=\frac15,\\
+P_5(1)&=\frac15\left(1+\frac12+\frac13+\frac14\right)=\frac5{12},\\
+P_5(2)&=\frac25\left(\frac12+\frac13+\frac14\right)=\frac{13}{30},\\
+P_5(3)&=\frac35\left(\frac13+\frac14\right)=\frac7{20},\\
+P_5(4)&=\frac45\cdot\frac14=\frac15.
+\end{aligned}
+$$
+最大者为 $13/30$，在 $r=2$ 取得。$n=2$ 时，$r=0$ 选第一张，$r=1$ 选第二张；最大者等概率出现在两处，因此两条规则的胜率同为 $1/2$。在式 (4.5) 中，这个平手对应 $r=0$ 时和式只有一项 $1$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 若 $t\le r+1$，没有机会在 $t$ 之前停，所以 $\mathbb P(\tau\ge t)=1$。若 $r+1\le t\le n$，恰当且仅当前 $t-1$ 张中的最大者落在前 $r$ 张内，才没有在 $r+1,\ldots,t-1$ 遇到纪录。最大者位置在 $\{1,\ldots,t-1\}$ 中均匀，故 $\mathbb P(\tau\ge t)=r/(t-1)$；两条公式在 $t=r+1$ 一致。由于 $\tau=\sum_{t=1}^n\mathbf 1_{\{\tau\ge t\}}$，
+$$
+\mathbb E[\tau]
+=r+r\sum_{j=r}^{n-1}\frac1j
+=r+nP_n(r).
+$$
+当 $n=6,r=2$，$t=1,\ldots,6$ 的六个概率依次为 $1,1,1,2/3,1/2,2/5$，总和为 $137/30$。当 $r=r_n$ 且 $n$ 足够大时，$r_n\ge1$，由推论 4.6 得 $\mathbb E[\tau]/n=r_n/n+P_n(r_n)\to 2/e$。这个极限是观察张数的比例，不是胜率。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 设 $W=\{\pi_\tau=n\}$。对 $k=r+1,\ldots,n$，定理 4.4 的条件计数给出 $\mathbb P(W,\tau=k)=r/(n(k-1))$。当 $n$ 足够大时 $r\ge1$ 且 $P_n(r)>0$。对 $c<x<1$，记 $m=\lfloor nx\rfloor$，则最后有 $r<m<n$，故
+$$
+\mathbb P(\tau/n\le x\mid W)
+=\frac{\sum_{j=r}^{m-1}1/j}{\sum_{j=r}^{n-1}1/j}
+\ \longrightarrow\ \frac{\log(x/c)}{\log(1/c)}.
+$$
+确实，对 $b>r\ge2$，单调积分给出 $\log(b/r)\le\sum_{j=r}^{b-1}1/j\le\log((b-1)/(r-1))$，用 $b=m,n$ 分别夹住分子、分母。若 $x<c$，最终 $m\le r$，概率为零；在 $x=c$ 时，分子即使非零也至多为 $\max(0,m-r)/r\to0$。$x\ge1$ 时概率为一。得到连续的极限分布函数，在 $[c,1]$ 内按上述对数公式增长。令其等于 $1/2$，得 $\log(x/c)=\frac12\log(1/c)$，故中位数 $x=\sqrt c$。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 给定 $Y_1=x$，独立性使 $Y_2$ 仍均匀在 $[0,1]$。现在选的条件胜率是 $\mathbb P(Y_2<x\mid Y_1=x)=x$，等待的条件胜率是 $1-x$；相等的情形概率为零，取任一分支均可。于是 $x\ge1/2$ 时选第一个，$x<1/2$ 时等第二个，最优胜率为
+$$
+\int_0^{1/2}(1-x)\,dx+\int_{1/2}^1x\,dx=\frac38+\frac38=\frac34.
+$$
+这个最优性是对每个已见 $x$ 比较两种合法动作，不是对整个二元样本事后挑选。定义 4.1 不公布 $x$，第一张的相对名次恒为 $1$，没有任何信息可以据此在两种动作间切换；两种固定动作胜率都为 $1/2$。差别是信息，而非排列是否均匀。
+
+</div>

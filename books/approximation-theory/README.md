@@ -11,6 +11,7 @@
 3. [Chebyshev 多项式的首一极值问题](03_chebyshev_extremal_monic_polynomials.md)
 4. [Stone–Weierstrass 定理](04_stone_weierstrass_theorem.md)
 5. [Jackson 定理与逼近速度](05_jackson_modulus_and_polynomial_rates.md)
+6. [等距交错与唯一的最佳多项式](06_chebyshev_alternation_and_uniqueness.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -23,7 +24,6 @@
 
 下一批章节依学科主线安排如下。
 
-1. 等距交错及最优一致逼近
-2. 正交多项式
-3. 样条与局部逼近
-4. 函数空间的逼近性质
+1. 正交多项式
+2. 样条与局部逼近
+3. 函数空间的逼近性质

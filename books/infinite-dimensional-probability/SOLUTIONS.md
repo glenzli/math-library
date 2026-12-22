@@ -187,3 +187,136 @@ $$
 各项非负，所以这等价于 $u$ 在每条方差小于 $b$ 的轴上的系数为零。也就是说，全部最优方向恰好是由方差为 $b$ 的那些基向量张成的空间中的单位向量。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 对 $t=(t_1,t_2)$，联合特征函数是投影 $\langle X,t\rangle$ 在参数 $1$ 的特征函数，由式（3.1）为
+$$
+\mathbb E e^{it\cdot X}
+=\exp\!\left(i(t_1-t_2)-t_1^2-t_1t_2-t_2^2\right).
+$$
+$X_1,X_2$ 的协方差是 $1$，而独立的均方有限变量协方差为零，故它们不独立。
+
+直接计算 $Cf_+=3f_+$，$Cf_-=f_-$；均值在两轴上的投影分别为 $0,\sqrt2$。因此 $U=\langle X,f_+\rangle\sim\mathcal N(0,3)$，$V=\langle X,f_-\rangle\sim\mathcal N(\sqrt2,1)$。将任意 $af_++bf_-$ 代入式（3.1），得 $U,V$ 的联合特征函数为 $\exp(-3a^2/2)\exp(i\sqrt2 b-b^2/2)$。它等于边缘律乘积的特征函数，所以由引理 3.2，$U,V$ 独立。式（3.3）给出 $\mathbb E\|X\|^2=2+4=6$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** $u\in\ell^2$，因为 $\sum_n 4^{-n}=1/3$。正的对角算子 $D$ 有界，由 Cauchy–Schwarz，秩一算子 $x\mapsto\langle x,u\rangle u$ 也有界。两者都自伴且非负，所以 $C$ 有这些性质。其标准基对角项为 $4^{-n}+u_n^2=2\cdot4^{-n}$，据定义 3.4，
+$$
+\operatorname{tr}C=2\sum_{n\ge1}4^{-n}=2/3 .
+$$
+若 $x\ne0$，至少一个 $x_n\ne0$，于是 $\langle Cx,x\rangle=\sum_n4^{-n}x_n^2+\langle x,u\rangle^2>0$，故 $\ker C=\{0\}$，定理 3.6 给出支集为整个 $\ell^2$。
+
+取独立标准正态 $G_0,G_1,G_2,\ldots$，令
+$$
+X=G_0u+\sum_{n\ge1}2^{-n}G_ne_n .
+$$
+由定理 1.2，第二项按范数几乎处处和在均方中收敛。每个投影的有限截断都是独立中心正态的有限线性组合；对其特征函数用有界收敛，所得投影是中心正态。独立性与均方收敛给出两项之间的投影交叉协方差为零，而两项各自的协方差分别是 $x\mapsto\langle x,u\rangle u$ 和 $D$。所以 $X$ 的律为 $\mathcal N_H(0,C)$。第一、二坐标的协方差仅来自公共项 $G_0u$，为 $u_1u_2=1/8$。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 对任意 $z\in K$，用有界伴随 $T^*:K\to H$ 写
+$$
+\langle TX+b,z\rangle=\langle X,T^*z\rangle+\langle b,z\rangle .
+$$
+这是正态变量（可能为常量），其均值为 $\langle Tm+b,z\rangle$。中心化后，对两个测试向量 $z,w\in K$，投影乘积期望为 $\langle CT^*z,T^*w\rangle=\langle TCT^*z,w\rangle$，所以协方差为 $TCT^*$；其正迹类性也由定理 3.6 的必要性保证。
+
+令 $M=(\ker C)^\perp$。$X$ 几乎必然落在 $m+M$，故 $TX+b$ 的支集包含在闭仿射空间 $F=Tm+b+\overline{T(M)}$。反过来，对任意 $y\in F$ 和 $r>0$，存在 $x\in m+M$ 使 $Tx+b\in B(y,r)$。此开球在仿射映射下的原像是开集且包含支集中的点 $x$，所以它有正的 $X$ 概率。由支集定义，$y$ 在 $TX+b$ 的支集中。因此支集恰为 $F$。
+
+例如，在 $H=K=\ell^2$ 取 $Ce_n=4^{-n}e_n$，$m=b=0$，而 $Te_n=2^{-n}e_n$。此时 $M=\ell^2$，$T(M)$ 包含所有仅有限多个非零坐标的向量，但 $(2^{-n})_{n\ge1}$ 不在它里面：其原像的所有坐标必须等于 $1$。故 $T(M)$ 稠密但不闭，不能省去闭包。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 由式（3.2）及 Parseval 等式，$\|X-m\|^2$ 的律是 $\sum_j\lambda_jG_j^2$ 的律。记 $Z_N=\sum_{j\le N}\lambda_jG_j^2$，有 $\mathbb EZ_N=\sum_{j\le N}\lambda_j$。单项四阶矩为 $\mathbb EG_j^4=3$，而不同 $j$ 的乘积期望由独立性为 $\mathbb E(G_j^2G_k^2)=1$。因此
+$$
+\mathbb EZ_N^2
+=\left(\sum_{j\le N}\lambda_j\right)^2+2\sum_{j\le N}\lambda_j^2 .
+$$
+由于 $\sum_j\lambda_j<\infty$，$\sum_j\lambda_j^2\le(\sum_j\lambda_j)^2<\infty$。非负的 $Z_N$ 和 $Z_N^2$ 都递增，所以用单调收敛取极限，再减去均值平方，得到 $\operatorname{Var}(\|X-m\|^2)=2\sum_j\lambda_j^2$。Chebyshev 不等式给出
+$$
+\mathbb P\!\left(\left|\|X-m\|^2-\operatorname{tr}C\right|>r\right)
+\le \frac{2\sum_j\lambda_j^2}{r^2}.
+$$
+若 $C=0$，向量恒等于 $m$，等式和上界的两端分别都是零。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 核 $k(s,t)=\min(s,t)-st$ 是有界对称实函数。对每个 $f\in L^2(0,1)$，按 Cauchy–Schwarz，$Cf$ 的逐点积分有定义，且 $|Cf(s)|\le\|k\|_\infty\|f\|_{L^2}$。因此它定义了有界线性算子。两个 $L^2$ 函数在此有限区间都属于 $L^1$，所以用 Fubini 和 $k(s,t)=k(t,s)$ 得自伴性。
+
+对连续的 $f$，令 $u=Cf$，则
+$$
+u(s)=(1-s)\int_0^s t f(t)\,dt+s\int_s^1(1-t)f(t)\,dt .
+$$
+求导后两项的区间端点贡献抵消，余下 $u'(s)=-\int_0^s t f(t)\,dt+\int_s^1(1-t)f(t)\,dt$。故 $u''(s)=-f(s)$，且 $u(0)=u(1)=0$。连续的 $e_n(s)=\sqrt2\sin(n\pi s)$ 满足 $e_n''=-(n\pi)^2 e_n$，所以 $Ce_n-e_n/(n\pi)^2$ 的二阶导数为零且两端为零，必须恒为零。
+
+正弦基是 $L^2(0,1)$ 的正交归一基（也可由将函数奇延拓到 $[-1,1]$ 后应用 Fourier 基完备性得到，见《Fourier 分析与调和分析》第三章）。按这组基展开，由 $C$ 的有界性取极限，得 $\langle Cf,f\rangle=\sum_{n\ge1}|\langle f,e_n\rangle|^2/(n\pi)^2\ge0$。对常函数 $1$ 用同一基的 Parseval 等式，
+$$
+1=\sum_{n\ge1}\frac{2(1-(-1)^n)^2}{(n\pi)^2}
+=\frac8{\pi^2}\sum_{n\ {\rm odd}}\frac1{n^2}.
+$$
+奇数项的和是全和的 $3/4$，因为偶数项是全和的 $1/4$；所以 $\sum_{n\ge1}(n\pi)^{-2}=1/6$。因此 $C$ 正迹类，定理 3.6 给出 $X=\sum_{n\ge1}(n\pi)^{-1}G_ne_n$ 的律为 $\mathcal N_H(0,C)$，$\mathbb E\|X\|_{L^2}^2=1/6$。这只构造了 $L^2$ 随机向量，没有为每个样本指定逐点版本。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 核是第三条标准坐标轴，故 $M=\{(a,b,0):a,b\in\mathbb R\}$。$C^{1/2}=\operatorname{diag}(2,1,0)$，故 $\mathcal H_C=M$ 并且 $\|(a,b,0)\|_C^2=a^2/4+b^2$。对 $h=(2,-1,0)$，有 $\|h\|_C^2=2$，而式（4.2）的全部正坐标给出 $\ell_h(x)=x_1/2-x_2$。因此式（4.3）的密度就是 $\exp(x_1/2-x_2-1)$，在 $\mu$ 全概率平面 $x_3=0$ 上成立。
+
+$k$ 的第三坐标非零。平移律的支集是 $x_3=10^{-6}$，原律全落在 $x_3=0$，两律互相奇异。不存在用“第三坐标方差很小”来近似这一步的必要：这里它正好为零。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 定义 4.1 与命题 4.2 给出
+$$
+\mathcal H_C=M\cap \bigcup_{m\ge1}\bigcap_{N\ge1}
+\left\{x\in H:\sum_{j\le N}\frac{x_j^2}{\lambda_j}\le m\right\}.
+$$
+有限加权平方和是连续函数，括号内的集合闭；$M$ 也闭，所以 $\mathcal H_C$ 是 Borel 集。当正特征值有无穷多个，由式（3.2），在 $\mu$ 下 $x_j/\sqrt{\lambda_j}$ 相互独立且服从标准正态。将定理 1.6 应用于 $a_j=1$，得到加权平方和是 $\sum_jG_j^2=+\infty$ 几乎处处，因此 $\mu(\mathcal H_C)=0$。若正特征值只有有限个，则 $\mathcal H_C=M$，而 $\mu(M)=1$。
+
+这里的稠密性只说明任意开球在 $M$ 中的非空相对部分都含某个 $\mathcal H_C$ 中的点，不说明整个 $\mathcal H_C$ 会获得正概率。不矛盾；例如一条具有连续密度的实轴上的有理数也稠密且概率为零。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 这里 $M=\ell^2$，且 $\sum_j h_j^2/\lambda_j=\sum_j1/j^2<\infty$，故 $h\in\mathcal H_C$。固定 $j$，当 $N\ge j$ 时，式（4.2）和坐标独立性给出 $\int\ell_{h,N}(x)x_j\,d\mu(x)=h_j$。因为 $x_j\in L^2(\mu)$ 且 $\ell_{h,N}\to\ell_h$ 于 $L^2(\mu)$，Cauchy–Schwarz 允许取极限，于是 $\int\ell_h(x)x_j\,d\mu(x)=h_j$。
+
+若有 $b\in\ell^2$ 满足题中的等式，则由定义 2.1，$\int\langle x,b\rangle x_j\,d\mu(x)=\lambda_j b_j$。二式结合，得到每个 $j$ 都有 $b_j=h_j/\lambda_j=2^j/j$，这些坐标甚至不趋于零，故不可能属于 $\ell^2$。所以公式中的 $\ell_h$ 是一个可测、均方有限的极限，未必是整个 $H$ 上的连续线性泛函。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 写 $L_{h,N}$、$L_{k,N}$ 为式（4.2）对两种位移的有限坐标密度。两者相乘时，线性项变成 $\ell_{h+k,N}$，但常数项是 $-(S_{h,N}+S_{k,N})/2$。由正态指数矩，
+$$
+\int L_{h,N}L_{k,N}\,d\mu
+=\exp\!\left(\tfrac12[S_{h+k,N}-S_{h,N}-S_{k,N}]\right)
+=\exp\!\left(\sum_{j\le N}\frac{h_jk_j}{\lambda_j}\right),
+$$
+其中 $S_{h,N}=\sum_{j\le N}h_j^2/\lambda_j$，其余同理。由 Cauchy–Schwarz，指数中的和绝对收敛到 $\langle h,k\rangle_C$。定理 4.3 的证明给出两个密度各自在 $L^2(\mu)$ 中的收敛，故它们的乘积在 $L^1(\mu)$ 中收敛：可将差拆成 $(L_{h,N}-L_h)L_{k,N}+L_h(L_{k,N}-L_k)$，分别用 Cauchy–Schwarz，且 $L_{k,N}$ 的 $L^2$ 范数有界。这便证明第一式。取 $k=h$ 并用 $\int L_h\,d\mu=1$，展开 $\int(L_h-1)^2\,d\mu$ 即得第二式。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 若 $h=0$，两律相等，公式的右侧为零。若 $h\notin\mathcal H_C$，由定理 4.3 的奇异性，有一个集合的概率差绝对值为 $1$，距离不可能更大，所以等于 $1$。
+
+现在设 $h\in\mathcal H_C$ 且 $S=\|h\|_C^2>0$，写 $L_h=\exp(\ell_h-S/2)$。对任意 Borel 集，概率差等于该集上 $L_h-1$ 的积分。$\int(L_h-1)\,d\mu=0$，故正、负部分的积分大小相同；上确界取在 $A=\{\ell_h>S/2\}$，距离为 $\mu_h(A)-\mu(A)$。
+
+在 $\mu$ 下 $\ell_h$ 为 $\mathcal N(0,S)$。定理 4.3 证明里的几乎处处收敛子列既在 $\mu$ 下成立，也在与之等价的 $\mu_h$ 下成立。对 $\mu$ 几乎每个 $x$，因此可在子列上同时取 $\ell_{h,N}(x)$ 与 $\ell_{h,N}(x+h)$ 的极限；两者之差为 $S_N$，故 $\ell_h(x+h)=\ell_h(x)+S$。这给出 $\ell_h$ 在 $\mu_h$ 下的 $\mathcal N(S,S)$ 分布。所以 $\mu_h(A)=\Phi(\sqrt S/2)$，$\mu(A)=1-\Phi(\sqrt S/2)$。相减得到 $2\Phi(\|h\|_C/2)-1$，其中未多乘一个 $2$，因为题目使用的是概率差的上确界。
+
+</div>

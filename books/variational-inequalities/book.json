@@ -19,6 +19,16 @@
       "title": "第一章　单侧障碍下的取等与互补"
     },
     {
+      "id": "metric-projection-and-strong-monotonicity",
+      "file": "02_metric_projection_and_strong_monotonicity.md",
+      "title": "第二章　把不等式变成投影的不动点"
+    },
+    {
+      "id": "extragradient-and-ergodic-gap",
+      "file": "03_extragradient_and_ergodic_gap.md",
+      "title": "第三章　为什么要先看一步，再从原处更新"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

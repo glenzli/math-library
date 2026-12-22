@@ -425,3 +425,114 @@ $$
 把原点的偏导代入式（5.2），矩阵为 $\begin{pmatrix}0&-1\\a&b\end{pmatrix}$，行列式为 $a$。所求方向即所有满足 $a^2+b^2=1$ 且 $a\ne0$ 的方向，与例 5.5 的同一行列式判据相符。
 
 </div>
+
+## 第六章
+
+[返回第六章正文](06_simple_kernel_branch_switching.md)
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 有
+$$
+A=\begin{pmatrix}0&2\\0&1\end{pmatrix},\qquad k=(1,0),\qquad
+\ell(v_1,v_2)=v_1-2v_2 .
+$$
+它的值域由 $(2,1)$ 张成，故 $\ell A=0$，并且 $\ell(k)=1$。取 $b=(1,0)$，输出投影条件等价于第二个方程等于零，得到 $y=x^2$。约化式
+$$
+g(x,\lambda)=\ell F(x,x^2,\lambda)=2\lambda x-x^2
+$$
+给出 $\beta=2,\ \gamma=-1$，于是 $\Lambda'(0)=1/2$，精确非零支为 $(x,y,\lambda)=(s,s^2,s/2)$；另外还有 $x=y=0$ 的零支。只读第一行的二阶项会得到 $-3$ 而不是 $-1$，因为它没有消去其他输出方向。等价地，横向状态补入 $y=x^2$ 后，第一行出现了额外的 $2x^2$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 二者在原点的状态导数都是零，状态空间只有一维，因此核为整个状态轴，确实是简单核。取 $k=1$、$\ell=1$，混合导数在原点都为零，故 $\beta=0$。对 $F_+$，$\lambda^2+x^2$ 只能在 $(0,0)$ 消失，故零点只有 $x=0$。对 $F_-$，零点则是 $x=0$ 与 $x=\lambda$、$x=-\lambda$。有限维隐函数定理用于除去平凡因子后的方程时，需要其对参数的导数不为零；这里这个条件失败，两个同核维数的例子便给出互不相同的分岔图。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 代入 $x=u+\lambda$ 得到 $\widetilde F(u,\lambda)=u(u-2\lambda)$，所以 $\beta=-2,\gamma=1$。非零支为 $\lambda=u/2$，换回原状态就是 $x=3\lambda$。原式展开为 $F=x^2-4x\lambda+3\lambda^2$，于是 $F_{x\lambda}(0,0)=-4$。但新方程对参数求导时，要沿着状态基点 $x=\lambda$ 再移动一份：
+$$
+\widetilde F_{u\lambda}(0,0)=F_{x\lambda}(0,0)+F_{xx}(0,0)\frac{d}{d\lambda}(\lambda)=-4+2=-2 .
+$$
+在原式坐标中 $x=0$ 并不是那条已知支，直接在这个坐标上套用零支的混合导数公式会少掉第二项。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 有
+$$
+A=\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad
+\ker A=\operatorname{span}\{(1,0)\}=\operatorname{ran}A .
+$$
+所以任何在值域上为零的 $\ell$ 都满足 $\ell(k)=0$。可取 $\alpha$ 读第一个状态坐标、$\ell$ 读第二个输出坐标、$b=(0,1)$。这时 $E$ 为第二坐标轴，$\beta=1,\gamma=-1$。令 $x=s,y=sz$，把 $z$ 写成第二坐标标量，切换方程为 $(z,\lambda-s)=0$，在 $s=0$ 处对 $(z,\lambda)$ 的导数就是 $2\times2$ 单位矩阵。非零支是 $(x,y,\lambda)=(s,0,s)$。这个例子之所以能切换，是因为两个校正方向补完了值域；零特征值代数上不单重并不妨碍这份几何论证，但后来讨论小特征值的动态符号时会有影响。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 在基点 $(z,\lambda;s)=(0,0;0)$，由 (6.5) 对 $s$ 求偏导，得到 $\partial_s\widehat F=\frac12D_u^2F(0,0)[k,k]$，其中 $\frac12$ 来自 $\int_0^1\theta\,d\theta$。所以支上的全导数满足
+$$
+A z'(0)+\lambda'(0)D_{u\lambda}F(0,0)[k]
++\tfrac12D_u^2F(0,0)[k,k]=0.
+$$
+先用 $\ell$ 得到 $\lambda'(0)=-\gamma/\beta$，再用 $P$ 并反解 $A|_E$ 得到 $z'(0)$。
+
+在所给例中，$A=\begin{pmatrix}0&1\\0&3\end{pmatrix}$，取 $\ell(v_1,v_2)=v_1-v_2/3$，则混合导数向量为 $(1,-1)$，二阶偏导的一半为 $(-3,1)$，故 $\beta=4/3,\gamma=-10/3$，所以 $\lambda'(0)=5/2$。代回全导数方程得到第二状态方向的 $z'(0)=1/2$。直接令 $x=s,y=sz$ 且除去 $s$ 后得 $\lambda-3s+z=0,\ 3z+s-\lambda=0$，解为 $\lambda=5s/2,\ z=s/2$，即 $y=s^2/2$，与方向计算一致。
+
+</div>
+
+## 第七章
+
+[返回第七章正文](07_reflection_symmetry_and_pitchfork.md)
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** $A=\operatorname{diag}(0,-2,-1)$，$k=(1,0,0)$，可取 $\alpha$、$\ell$ 读各自的第一分量，故 $\beta=1$。横向方程给 $y=x^2/2,\ z=2x^2$，所以 $w_2=(0,1/2,2)$。第一行直接代入得到
+$$
+g(x,\lambda)=x(\lambda+(1/2-4-3)x^2)=x(\lambda-\tfrac{13}{2}x^2),
+$$
+即直接三次项 $-3$ 与两项反馈 $1/2,-4$ 合成 $\kappa=-13/2$。定理 7.2 给出非零支在 $\lambda>0$，振幅 $x=\pm\sqrt{2\lambda/13}$。原点线性化的零特征值代数单重，两个横向特征值严格为负，满足命题 7.3 假设。因此小的正参数时零支不稳定，两条非零支局部渐近稳定；小的负参数时只有稳定的零支。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 解第二行给 $y=x^2$。第一行的零点是 $x=0$ 以及 $\lambda<0$ 时的 $x=\pm\sqrt{-2\lambda}$，故 $\Lambda(s)=-s^2/2$。雅可比是下三角矩阵，对角元为 $-2\lambda-3x^2$ 和 $-3$。在零支，第一特征值 $-2\lambda$ 表明 $\lambda<0$ 时不稳定、$\lambda>0$ 时局部渐近稳定；在非零支，它为 $4\lambda<0$，所以两条非零支均局部渐近稳定。这里 $\beta=-2,\kappa=-1$，非零支位于 $\beta\lambda>0$ 的一侧，也就是零支已经不稳定的一侧，因此仍是超临界。左右用原参数的正负标记时，会因参数方向反转而换位。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 零核和反射条件都满足，横向方程仍给 $y=x^2$，但是 $g=x(\lambda-x^4)$，故 $\beta=1,\kappa=0$。这使定理 7.2 要求非零的三次系数失效。非零解在 $\lambda>0$，为 $x=\pm\lambda^{1/4},\ y=\sqrt{\lambda}$；$\lambda\le0$ 时没有非零解。在非零解处，雅可比下三角，两个对角元是 $\lambda-5x^4=-4\lambda$ 和 $-1$，故两支都局部渐近稳定。这里平衡了除去平凡支后的 $\lambda$ 与 $x^4$，而不是通常的 $\lambda$ 与 $x^2$，所以振幅是四次方根尺度。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 平衡要求 $y=0$、$x(\lambda-x^2)=0$。非零支只在 $\lambda>0$，为 $(\pm\sqrt\lambda,0)$。其雅可比
+$$
+\begin{pmatrix}0&1\\-2\lambda&0\end{pmatrix}
+$$
+有特征值 $\pm\mathrm i\sqrt{2\lambda}$。令 $H=y^2/2-\lambda x^2/2+x^4/4$，沿任何解有
+$$
+\dot H=y(\lambda x-x^3)+(-\lambda x+x^3)y=0.
+$$
+给平衡点增加任意小的非零 $y$ 偏差后，能量比平衡点的能量严格大；若这条轨道趋于该平衡点，能量连续性将迫使能量差趋于零，与守恒矛盾。因此它不是局部渐近稳定。临界线性化 $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ 的核虽是一维，但零特征值的代数重数为二，违反命题 7.3 的单根假设。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 第二个方程给 $y=x^2$，非零支为
+$$
+(x,y,\lambda)=(s,s^2,s^2-\delta s).
+$$
+其在原点的参数斜率为 $-\delta\ne0$，所以固定 $\delta$ 后足够小的邻域内，每个非零小参数有一个非零解；另一支是零支。雅可比下三角，横向特征值为 $-1$，第一特征值在零支为 $\lambda$，在非零支为 $s(\delta-2s)$。当 $0<|s|<|\delta|/2$ 时，后者的符号与 $\delta s$ 相同，而 $\lambda=s(s-\delta)$ 的符号与 $\delta s$ 相反。因此小负参数时零支稳定、非零支不稳定；小正参数时非零支稳定、零支不稳定。
+
+非零支上的 $\lambda(s)$ 在 $s=\delta/2$ 处有严格极小值 $-\delta^2/4$。这个点 $s\ne0$，所以不是零支上的点；其状态坐标为 $(\delta/2,\delta^2/4)$。在约化方程 $g=x(\lambda+\delta x-x^2)$ 上，这里 $g_x=0$，$g_\lambda=\delta/2\ne0$、$g_{xx}=-\delta\ne0$，正是第五章的简单折叠条件。破坏反射把原来的对称分支变成了跨临界交叉及另一处分支折返，而没有删去零支。
+
+</div>

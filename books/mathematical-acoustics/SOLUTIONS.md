@@ -77,3 +77,171 @@ $$
 在开闭管中，平移一趟往返的时间 $2d$ 只会把波形变号；再平移一次才复原。
 
 </div>
+
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 令 $k=\pi/L$、$\omega=ck$。速度均值 $D$ 静止不变；第一对模态的导数号为 $+1$。由于正弦和余弦的归一化因子相同，直接用未归一化的幅值可写
+
+$$
+\begin{aligned}
+p(x,t)&=(P\cos\omega t+Q\sin\omega t)\sin(kx),\\
+v(x,t)&=D+(Q\cos\omega t-P\sin\omega t)\cos(kx).
+\end{aligned}
+$$
+
+初值无其他模态，且代回一阶方程两式均成立。余弦与常函数的内积为零，正弦和余弦的平方积分均为 $L/2$，故
+
+$$
+\mathcal E=\frac{L}{2\rho_0 c^2}\left(D^2+\frac{P^2+Q^2}{2}\right).
+$$
+
+在 $t=\pi/(2\omega)$ 时，$p=Q\sin(kx)$、$v=D-P\cos(kx)$；实际的质点速度在各处为 $v/Z$。这两幅值确实互换位置但带有一个负号，不能只交换不改符号。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 令 $k=\pi/(2L)$，$\omega=ck$。左闭右开的模态导数号为 $-1$，所以
+
+$$
+p=P\cos(kx)\cos(\omega t),\qquad u=\frac{P}{Z}\sin(kx)\sin(\omega t).
+$$
+
+左端 $\sin(k\cdot0)=0$，速度为零；右端 $\cos(kL)=0$，声压为零。因为 $P\ne0$ 且声压在左端的非恒定时间函数为 $P\cos(\omega t)$，最小正周期是 $2\pi/\omega=4L/c$。在 $t=\pi/(2\omega)=L/c$ 首次有 $\cos(\omega t)=0$，此时 $u(x,t)=(P/Z)\sin(kx)$。能量守恒并不要求声压在任一时刻都非零：此时全部能量都在动能中。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** 对 $n\ge1$，正确用开开的声压正弦基投影：
+
+$$
+a_n=P\sqrt{\frac2L}\int_0^L\sin(n\pi x/L)\,dx
+=\frac{P\sqrt{2L}}{n\pi}\,[1-(-1)^n].
+$$
+
+所有速度系数（包括静态项）均为零。总平方范数为 $LP^2$，而第一模态的平方范数为 $a_1^2=8LP^2/\pi^2$，故只保留基频时的能量占比为 $8/\pi^2$。取前 $N\ge1$ 项，由截断能量公式，
+
+$$
+\frac{\mathcal E(p-p_F,v-v_F)}{\mathcal E(p,v)}
+=\frac8{\pi^2}\sum_{\substack{n>N\\n\ {\rm odd}}}\frac1{n^2}
+\le\frac8{\pi^2}\int_N^\infty \frac{dx}{x^2}
+=\frac8{\pi^2 N}.
+$$
+
+积分估计用到了 $x^{-2}$ 的单调下降。这里的常值声压是区间内部的 $L^2$ 初值，不是端点上也要取 $P$ 的光滑开开初值。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 双闭时 $v(0,t)=v(L,t)=0$，对光滑解推出 $p_x(0,t)=p_x(L,t)=0$。令 $k_n=n\pi/L$，$n\ge1$，取声压基 $\varphi_n=\sqrt{2/L}\cos(k_nx)$，速度基 $\psi_n=\sqrt{2/L}\sin(k_nx)$。偶、奇延拓分别说明两套基的完备性，其中声压基须加 $\varphi_{\mathrm{st}}=1/\sqrt L$，速度基无需常值。由 $\varphi_n'=-k_n\psi_n$、$\psi_n'=k_n\varphi_n$，按同样的边界消项积分有
+
+$$
+A_n'=-ck_n B_n,\qquad B_n'=ck_n A_n.
+$$
+
+所以它仍是系数对的旋转，但相对于开开符号反过来。常值模式在声压侧；不靠展开也可看到
+
+$$
+\frac{d}{dt}\,\frac1L\int_0^L p(x,t)\,dx=-\frac{c}{L}\,[v(L,t)-v(0,t)]=0.
+$$
+
+任意常值 $p$ 配上恒零速度确实满足方程和边界。这与开开管的“静态速度、零静态声压”互换。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 先用 $v_x=-p_t/c$ 恢复空间形状，只剩一个随时间的积分常数。将空间平均固定为 $M$，得到唯一候选
+
+$$
+v(x,t)=M-\frac1c\int_0^x p_t(s,t)\,ds
++\frac1{cL}\int_0^L(L-s)p_t(s,t)\,ds.
+$$
+
+最后一项恰好抵消第二项的空间平均，这是将 $\int_0^L\int_0^x p_t(s,t)\,ds\,dx$ 交换积分次序所得。剩下要证它满足另一条一阶方程。由波动方程，
+
+$$
+\partial_x(v_t+cp_x)=-p_{tt}/c+cp_{xx}=0.
+$$
+
+$v_t+cp_x$ 对 $x$ 为常数；其积分等于 $\frac{d}{dt}\int_0^L v\,dx+c[p]_0^L=0$，故该常数为零。因而候选确实给出速度。两个符合要求的速度之差的 $x$ 导数为零，均值又同为 $M$，差只能为零。这个常值信息不能从声压的二阶方程中读出来。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** $Z_{\mathrm R}=Z_{\mathrm L}/2$ 给出 $r=-1/3$、$1+r=2/3$。按传播方向放入时延参数，出射声压为
+
+$$
+p_{\mathrm{ref}}(x,t)=-\tfrac13 f(t+x/c_{\mathrm L})\quad(x<0),\qquad
+p_{\mathrm{tr}}(x,t)=\tfrac23 f(t-x/c_{\mathrm R})\quad(x>0).
+$$
+
+例如 $t>T_0$ 时，反射波的支撑区间为 $[-c_{\mathrm L}t,-c_{\mathrm L}(t-T_0)]$，透射波的支撑区间为 $[c_{\mathrm R}(t-T_0),c_{\mathrm R}t]$。所以长度分别是 $c_{\mathrm L}T_0$ 与 $c_{\mathrm R}T_0=2c_{\mathrm L}T_0$。两者的时间波形只缩放和取反，并没有改变通过界面的时长。由单向能流的平方除以阻抗公式，
+
+$$
+\mathcal R=\tfrac19,\qquad
+\mathcal T=\frac{Z_{\mathrm L}}{Z_{\mathrm R}}\frac49=\tfrac89.
+$$
+
+这两项相加恰为一。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 相等的 $\rho_s c_s$ 与三倍的右侧密度迫使 $c_{\mathrm R}=c_{\mathrm L}/3$。两侧频率相同，波长为 $\lambda_s=2\pi c_s/\omega$，故 $\lambda_{\mathrm R}/\lambda_{\mathrm L}=1/3$。令左侧入射的界面压力复幅值为 $P_{\mathrm{inc}}$。相等的阻抗给 $r=0$、透射率 $1+r=1$，界面两侧压力幅值均为 $P_{\mathrm{inc}}$，速度幅值均为 $P_{\mathrm{inc}}/Z_{\mathrm L}$。然而右侧波数是左侧的三倍，对固定时刻的 $x$ 分布，右侧振荡更密。没有反射是界面条件，不是两侧波长相同。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 这里 $r=3/5$，故 $b_{\mathrm L}=(3/5)f+(2/5)a_{\mathrm R}$。令其恒为零唯一确定 $a_{\mathrm R}=-3f/2$。于是
+
+$$
+b_{\mathrm R}=(8/5)f-(3/5)(-3f/2)=5f/2.
+$$
+
+任意时刻的输入归一化平方和为 $f^2/Z+(9/4)f^2/(4Z)=25 f^2/(16Z)$；输出只有右侧一项，为 $(25/4)f^2/(4Z)=25 f^2/(16Z)$。如果改用压力平方而不除以各自阻抗，会把这个守恒关系算错。调成反向波形只让一个输出相消，没有造成能量损失。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 写 $\eta=Z_{\mathrm R}/Z_{\mathrm L}$。由匹配式，
+
+$$
+b_{\mathrm L}=\frac{\eta-1}{\eta+1}f,\qquad
+p(0,t)=\frac{2\eta}{1+\eta}f,\qquad
+u(0,t)=\frac{2}{Z_{\mathrm L}(1+\eta)}f,\qquad
+\mathcal R=\left(\frac{\eta-1}{\eta+1}\right)^2.
+$$
+
+在固定左介质下，当 $\eta\to0$，它们分别趋于 $-f,0,2f/Z_{\mathrm L},1$，对应理想泄压端（开口）。当 $\eta\to\infty$，它们分别趋于 $f,2f,0,1$，对应理想刚性端（闭口）。$f$ 有界使这两个逐项极限对 $t$ 一致。声压的反射符号不同，但两种理想端都不让净能流穿过，因为 $p$ 或 $u$ 为零。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 左、右阻抗不等。无反射要求 $(9Z-Z)\cos\theta=0$，所以 $\cos\theta=0$；而 $3Z=Z(9Z)/(3Z)$ 保证虚部条件自动满足。因此所有正角频率都是
+
+$$
+\omega_m=(m+\tfrac12)\pi\,c_{\mathrm M}/d,\qquad m=0,1,2,\ldots.
+$$
+
+在最低角频率处，$\theta=\pi/2$，且 $P(0)=1,\ U(0)=1/Z$，因为左侧没有反射。用层的状态传递矩阵直接得
+
+$$
+P(d)=-i(3Z)\,U(0)=-3i,\qquad U(d)=-iP(0)/(3Z)=-i/(3Z).
+$$
+
+它们满足 $P(d)=9Z\,U(d)$，且右行能流 $|P(d)|^2/(18Z)=1/(2Z)$ 与入射值一致。若 $\theta=\pi$，输入阻抗退回 $9Z$，左侧压力反射系数变成 $(9Z-Z)/(9Z+Z)=4/5$；同一层并不在整个频段消除反射。
+
+</div>

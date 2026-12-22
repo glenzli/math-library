@@ -7,6 +7,8 @@
 ## 正文
 
 1. [全年有效的线性约束如何化为范数约束](01_introduction_to_robust_optimization.md)
+2. [支持函数与多面体扰动的线性证书](02_support_functions_and_polyhedral_certificates.md)
+3. [预算扰动：最坏情形不是每项都到头](03_budget_uncertainty_and_exact_linearization.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -14,4 +16,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+固定决策的稳健对应式之后，可以研究先决定什么、观测场景后又能补做什么，以及有限场景下的第二阶段补救。

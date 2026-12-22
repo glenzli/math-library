@@ -797,3 +797,152 @@ $$
 证明只用了边界的闭包定义，没有假定 $\partial\Omega$ 光滑，也没有声称 $u$ 在每一点都能以经典二阶导数满足方程。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 令 $L=\operatorname{diag}(\ell_1,\ldots,\ell_d)$，用 $x=Lz$ 将单位立方体映到 $B$。若 $u\in H^1(B)$，取 $v(z)=u(Lz)$。在弱导数的积分定义中用这个仿射换元，得 $D_jv(z)=\ell_j(D_j u)(Lz)$：体积因子 $\det L$ 同时出现于两侧，而换元后的测试函数第 $j$ 个导数多出 $\ell_j^{-1}$，整理即得该式。逆换元同理。由于每个 $\ell_j>0$，这些常数给出两个方向的 $H^1$ 范数界。用引理 10.1 逼近 $v$，再把逼近函数推回 $B$，即得 $B$ 上的稠密性。
+
+对光滑 $u$，固定其余坐标，沿长度 $\ell_j$ 的坐标段记 $v(t)=u(x)$。对端点 $b$ 和任意 $s$，有
+$$
+|v(b)|^2\le |v(s)|^2+2\int_0^{\ell_j}|v(t)|\,|v'(t)|\,dt .
+$$
+先对 $s\in(0,\ell_j)$ **取平均**，再对其余坐标积分；得第一项为 $\ell_j^{-1}\|u\|_2^2$，第二项由 Cauchy–Schwarz 不超过 $2\|u\|_2\|D_j u\|_2$。由稠密性与 $L^2$ 的完备性，迹连续延拓，且原不等式在极限中保留。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** $u$ 已光滑到闭立方体，直接限制可见两条侧面 $x=0,1$ 以及底面 $y=0$ 的迹都为零，顶面 $y=1$ 的迹为 $x(1-x)$。这个顶面函数不为零，故由推论 10.3，$u\notin H_0^1(Q)$。
+
+对 $\phi\in C_c^\infty(\mathbb R^2)$，边项公式给出
+$$
+\int_{\mathbb R^2}U\,\partial_y\phi
+=-\int_Q x(1-x)\phi(x,y)\,dx\,dy+\int_0^1 x(1-x)\phi(x,1)\,dx .
+$$
+取非负非零的 $\eta\in C_c^\infty((0,1))$，再取 $\rho\in C_c^\infty(\mathbb R)$ 使 $\rho(0)=1$。令 $\phi_n(x,y)=\eta(x)\rho(n(y-1))$，则
+$$
+\|\phi_n\|_{L^2(\mathbb R^2)}^2
+=n^{-1}\|\eta\|_2^2\|\rho\|_2^2\longrightarrow0,
+\qquad
+\int_0^1 x(1-x)\phi_n(x,1)\,dx=\int_0^1 x(1-x)\eta(x)\,dx>0 .
+$$
+若边项能写成某个 $L^2$ 函数与测试函数的积分，由 Cauchy–Schwarz 它在这列测试函数上必须趋于零，矛盾。体积分项已由 $L^2$ 函数给出，故 $U$ 的 $y$ 方向弱导数不能是 $L^2$ 函数。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 对任意 $v\in H^1(Q)$，把定理 10.2 的单面不等式对两端和各方向求和，再用有限维 Cauchy–Schwarz，
+$$
+\|\gamma v\|_{L^2(\partial Q)}^2
+\le 2d\|v\|_2^2+4\|v\|_2\sum_{j=1}^d\|D_jv\|_2
+\le 2d\|v\|_2^2+4\sqrt d\,\|v\|_2\|\nabla v\|_2.
+$$
+对 $v=u_n-u_m$，因 $(u_n)$ 在 $H^1$ 中有界，$\|\nabla v\|_2$ 有一个与 $m,n$ 无关的上界。又因 $(u_n)$ 在 $L^2$ 中是 Cauchy 列，$\|v\|_2$ 双指标趋于零，故迹的平方误差也趋零。这比只知道 $\|\gamma v\|\le C\|v\|_{H^1}$ 多用了一个趋零的因子。
+
+从任意 $H^1(Q)$ 有界列出发，定理 10.5 先给出在 $L^2(Q)$ 收敛的子列。把刚证的结论用于该子列，其迹在 $L^2(\partial Q)$ 中是 Cauchy 列，因此由完备性收敛。这就是线性算子 $\gamma$ 的紧性。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 取 $0\ne\psi\in C_c^\infty(\mathbb R^d)$，使其支撑在半径为 $1$ 的球中，令 $u_n(x)=\psi(x-3n e_1)$，其中 $e_1$ 是第一个单位坐标向量。平移保持 $L^2$ 范数，导数也只作同一个平移，所以 $\|u_n\|_{H^1}=\|\psi\|_{H^1}$。不同项的支撑互不相交，故 $m\ne n$ 时
+$$
+\|u_n-u_m\|_2^2=\|u_n\|_2^2+\|u_m\|_2^2=2\|\psi\|_2^2>0.
+$$
+于是无 $L^2$ Cauchy 子列，也无 $L^2$ 收敛子列。这里函数和梯度的积分有界，并不能防止支撑整体移向无穷远。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 每个 $u_n$ 都光滑且在每个面上为零，因此由推论 10.3 属于 $H_0^1(Q)$。逐坐标积分，利用 $\int_0^1\sin^2(k\pi t)\,dt=\int_0^1\cos^2(k\pi t)\,dt=1/2$（正整数 $k$），得到
+$$
+\|u_n\|_2^2=\frac{1}{2^d n^2},\qquad
+\|D_1u_n\|_2^2=\frac{\pi^2}{2^d},\qquad
+\|D_j u_n\|_2^2=\frac{\pi^2}{2^d n^2}\quad(2\le j\le d).
+$$
+所以函数在 $L^2$ 中趋零，而整个序列在 $H^1$ 中有界。若 $n\ne m$，$\cos(n\pi t)$ 与 $\cos(m\pi t)$ 在 $(0,1)$ 上正交：将其乘积写为两项非零整数频率的余弦之和，每项积分为零。故 $D_1u_n$ 与 $D_1u_m$ 正交，于是
+$$
+\|u_n-u_m\|_{H^1}^2\ge\|D_1u_n-D_1u_m\|_2^2=2\pi^2/2^d .
+$$
+所以没有 $H^1$ 收敛子列。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 由 $1/n\le1$ 与 Cauchy–Schwarz，
+$$
+|a(u,v)|\le\sum_{n\ge1}|u_nv_n|\le\|u\|_2\|v\|_2 .
+$$
+又 $(1/n)_{n\ge1}\in\ell^2$，所以 $|F(v)|\le\bigl(\sum_{n\ge1}1/n^2\bigr)^{1/2}\|v\|_2$。若 $u\ne0$，至少一个平方项 $u_n^2/n$ 严格为正，因此 $a(u,u)>0$。然而令 $e_n$ 为第 $n$ 个标准单位向量，$a(e_n,e_n)=1/n$ 而 $\|e_n\|_2=1$，说明没有统一的强制常数 $\alpha>0$。若存在解，分别取 $v=e_n$ 得 $u_n/n=1/n$，故 $u_n=1$ 对所有 $n$ 成立，与 $u\in\ell^2$ 矛盾。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** Poincaré 不等式给出
+$$
+a(v,v)\ge\alpha\|\nabla v\|_2^2-\|c^-\|_\infty\|v\|_2^2
+\ge(\alpha-\ell^2\|c^-\|_\infty)\|\nabla v\|_2^2 .
+$$
+因给定的括号严格为正，可以用它替代原来的强制常数。连续性与载荷上界仍由同样的证明给出，故解唯一存在，且
+$$
+\|\nabla u\|_2\le
+\frac{\ell\|f\|_2+\|G\|_2}{\alpha-\ell^2\|c^-\|_\infty}.
+$$
+
+在 $(0,1)$ 上取 $A=1$、$c=-\pi^2$、$f=G=0$。函数 $u(x)=\sin(\pi x)$ 满足经典方程 $-u''-\pi^2u=0$ 与两端零值；由第八章定理 8.8，它在 $H_0^1(0,1)$。积分分部并用密度延伸，得它也是弱解，而零函数也是弱解。这个例子说明不加控制地允许负的零阶项会破坏唯一性，不说明前面的充分阈值最优。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 令 $e=u-\widetilde u$，并把两套双线性型和泛函记作 $a,\widetilde a$ 及 $F,\widetilde F$。将两套弱方程相减，得到
+$$
+a(e,v)=(F-\widetilde F)(v)+(\widetilde a-a)(\widetilde u,v),\qquad v\in H_0^1(\Omega).
+$$
+取 $v=e$，左端至少为 $\alpha\|\nabla e\|_2^2$。第一项的模由
+$$
+|(F-\widetilde F)(e)|
+\le(\ell\|f-\widetilde f\|_2+\|G-\widetilde G\|_2)\|\nabla e\|_2
+$$
+控制。第二项中矩阵差项的模至多为 $\|A-\widetilde A\|_\infty\|\nabla\widetilde u\|_2\|\nabla e\|_2$；零阶差项至多为 $\|c-\widetilde c\|_\infty\|\widetilde u\|_2\|e\|_2$，再用两次 Poincaré 上界可将后一项改写为 $\ell^2\|c-\widetilde c\|_\infty\|\nabla\widetilde u\|_2\|\nabla e\|_2$。若 $\|\nabla e\|_2=0$，所需估计自动成立；否则约去一个因子 $\|\nabla e\|_2$ 即得结果。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 对 $w(x)=x_1$，有 $A\nabla w=(1+x_1,0,\ldots,0)$，故 $-\operatorname{div}(A\nabla w)=-1$。它有题给迹，且对紧支撑测试函数做分部积分得到 $a(w,v)=-\int_Q v=F(v)$。由连续性，这一等式延伸到所有零迹测试函数。于是由推论 11.4，$u=w$ 是唯一弱解；减去原提升后的解为零。
+
+记 $\eta(x)=\prod_{j=1}^d x_j(1-x_j)$。它光滑且各面为零，故 $\eta\in H_0^1(Q)$，$\widetilde w=w+\eta$ 有相同的迹。减去新提升后的方程为
+$$
+a(z,v)=F(v)-a(\widetilde w,v)=-a(\eta,v).
+$$
+由唯一性，$z=-\eta$，所以 $\widetilde w+z=w$，原边值问题的解不变。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 写 $A=I+xJ$，其中 $J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$。由于 $J$ 反对称，$\xi\cdot A\xi=|\xi|^2$；又 $J^{\mathsf T}J=I$，故 $A^{\mathsf T}A=(1+x^2)I$，从而 $\|A\|_{\mathrm{op}}\le\sqrt2$。定理 11.2 的系数条件成立。对任意光滑 $v$，
+$$
+A\nabla v=(\partial_xv-x\partial_yv,\ x\partial_xv+\partial_yv),\qquad
+-\operatorname{div}(A\nabla v)=-\Delta v+\partial_yv
+$$
+（这里取足以交换混合偏导的光滑性）。后一个等式中，两个乘 $x$ 的混合偏导恰好抵消。$w$ 光滑且各面为零，由推论 10.3 在 $H_0^1(Q)$ 内。根据 $f$ 的定义，$w$ 满足右端方程；对紧支撑测试函数分部积分，再延伸到 $H_0^1(Q)$ 后即可用定理 11.2 的唯一性，故弱解是 $w$。
+
+但 $a(v,v)=\int_Q|\nabla v|^2$，因为反对称部分的二次型恒零。对 $\phi\in C_c^\infty(Q)$，
+$$
+\left.\frac{d}{ds}J(w+s\phi)\right|_{s=0}
+=\int_Q \nabla w\cdot\nabla\phi-\int_Q f\phi
+=-\int_Q\partial_y w\,\phi .
+$$
+取非负非零的 $\phi$，支撑在 $(0,1)\times(0,1/2)$ 内，则 $\partial_y w=\pi\sin(\pi x)\cos(\pi y)$ 在支撑上严格为正。导数为负，沿这个方向作充分小的正变动就使 $J$ 降低，所以 $w$ 不是最小元。
+
+</div>

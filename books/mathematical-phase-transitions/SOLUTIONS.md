@@ -96,3 +96,140 @@ $$
 $$
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 构型 $(+,+)$ 和 $(-,-)$ 分别有 $M_2=1,-1$，权重为 $e^{a+2b},e^{a-2b}$。其余两个构型的 $M_2=0$，权重都为 $1$。因此
+$$
+Z_2(a,b)=2+2e^a\cosh(2b),\qquad
+\mathbb E M_2=\frac{e^a\sinh(2b)}{1+e^a\cosh(2b)},\qquad
+\mathbb E M_2^2=\frac{e^a\cosh(2b)}{1+e^a\cosh(2b)} .
+$$
+取 $b=0$，均值为零，平方均值是 $e^a/(1+e^a)$，其关于 $a$ 的导数为 $e^a/(1+e^a)^2>0$。这分别反映了正负对称以及大磁化构型变多。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 记 $\Phi=\Phi_{a,b}$。由于 $\Phi'=am+b-\operatorname{arctanh}m$ 在左端附近为正、右端附近为负，每个全局极大点都在 $(-1,1)$ 中。取一个极大点 $m_0$，则 $\Phi'(m_0)=0$。令 $m_N$ 为最近格点，$|m_N-m_0|\le1/N$；对充分大 $N$，两点落在一个包含 $m_0$ 的固定紧子区间内。若在该区间上 $|\Phi''|\le K$，则 Taylor 公式给出
+$$
+0\le P(a,b)-\Phi(m_N)\le \frac{K}{2N^2}.
+$$
+网格最大值 $G_N$ 不低于 $\Phi(m_N)$，且不高于 $P(a,b)$。最后用定理 2.6 证明中的 $|P_N-G_N|\le\log(N+1)/N$，相加即得所述结论。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** Gibbs 权重只依赖 $S_N$，所以在格点的任意排列下不变，所有不同格点对的 $\mathbb E(\sigma_i\sigma_j)$ 都相同。利用 $\sigma_i^2=1$，得到
+$$
+N^2\mathbb E M_N^2=\mathbb E S_N^2=N+N(N-1)\mathbb E(\sigma_1\sigma_2).
+$$
+于是 $\mathbb E(\sigma_1\sigma_2)=(N\mathbb E M_N^2-1)/(N-1)$。由命题 2.7，$a\le1$ 时 $\mathbb E M_N^2\to0$，$a>1$ 时 $\mathbb E M_N^2\to m_*^2$：可直接用在 $[-1,1]$ 上有界连续的平方函数检验。故相关的极限分别为 $0$ 与 $m_*^2>0$。符号相反的两峰给相同的磁化平方，不会像均值那样彼此抵消。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 对 $m>0$，$\Phi_{a,b}(m)-\Phi_{a,b}(-m)=2bm>0$；在 $0$ 处导数为 $b>0$。因此全局极大点一定是正的，且在开区间 $(0,1)$ 内。它满足 $m(g(m)-a)=b$，其中 $g$ 如命题 2.7。因为右端为正，必须有 $m>m_*$。在 $(m_*,1)$ 上，$m$ 和 $g(m)-a$ 都严格递增且为正，乘积从零增到无穷大，所以恰有一个解。这就证明极大点唯一。
+
+先固定 $b>0$，由定理 2.6，$M_N$ 向 $m_b$ 集中，且其绝对值至多为 $1$，所以其均值趋于 $m_b$。由定理 2.8 的证明，$b\downarrow0$ 时 $m_b\to m_*$。第一个极限为 $m_*$。反过来，对固定 $N$，均值是有限指数和的比值，关于 $b$ 连续；其零场值由翻转所有自旋的对称性为零。因此先令 $b\downarrow0$ 得零，第二个极限也为零。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 记 $\delta=a-1>0$。因 $g$ 在 $(0,1)$ 上从 $1$ 严格增大，由 $g(m_*)=a\downarrow1$ 得 $m_*\to0$。几何级数或 $\operatorname{arctanh}$ 的 Taylor 展开给出
+$$
+g(m)=1+\tfrac13m^2+O(m^4).
+$$
+同时，积分式中 $(1-m^2t^2)^{-1}\ge1+m^2t^2$，故 $\delta\ge m_*^2/3$，且 $m_*^4=O(\delta^2)$。代回上面的展开，得到 $m_*^2=3\delta+O(\delta^2)$。
+
+再由 $s'(m)=-\operatorname{arctanh}m=-m-m^3/3+O(m^5)$、$s(0)=\log2$，
+$$
+\Phi_{a,0}(m_*)-\log2
+=\tfrac{\delta}{2}m_*^2-\tfrac1{12}m_*^4+O(m_*^6)
+=\left(\tfrac32-\tfrac{9}{12}\right)\delta^2+O(\delta^3).
+$$
+用 $P(a,0)=\Phi_{a,0}(m_*)$ 即得到压力的展开。二次非零项只出现在 $a>1$ 一侧。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 由引理 3.1，去掉前两项后剩下 $\sum_{j=3}^\infty m^{2j}/((2j-1)(2j))$。每项非负，且此处每项分母都至少为 $5\cdot6=30$，故余项不超过 $m^6\sum_{j=0}^\infty m^{2j}/30=m^6/(30(1-m^2))$。对 $N>R^4$，代入 $|m|\le RN^{-1/4}$ 得
+$$
+0\le N\bigl(I(m)-m^2/2\bigr)-y^4/12
+\le \frac{R^6}{30\sqrt N\,(1-R^2/\sqrt N)} .
+$$
+右端随 $N\to\infty$ 为零，并且与该范围内的 $y$ 取值无关。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** 总磁化是 $S_N=2k-N$，所以它与 $N$ 同奇偶；即便 $\sqrt N$ 不是整数，长度为 $2\sqrt N$ 的区间 $[-\sqrt N,\sqrt N]$ 也包含 $\sqrt N+O(1)$ 个这样的格点，因为格距是 $2$。对应的 $Y_N$ 值均满足 $|y_k|\le N^{-1/4}$。由推论 3.4 和密度在零处连续，在这些格点上有一致的估计
+$$
+\mathbb P(Y_N=y_k)=\Delta_N(1/C+o(1)),\qquad
+\Delta_N=2N^{-3/4}.
+$$
+乘以格点数后得到 $\mathbb P(|S_N|\le\sqrt N)\sim (2/C)N^{-1/4}$。若错误地每个整数都算作一个格点，常数会错一倍。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 写 $g(y)=e^{-y^4/12}$。由 $g'(y)=-y^3g(y)/3$，
+$$
+\frac{d}{dy}(y^{j+1}g(y))=(j+1)y^j g(y)-\tfrac13 y^{j+4}g(y).
+$$
+从 $-\infty$ 到 $\infty$ 积分，边界项为零，因为四次指数衰减快于任何多项式。两边除以 $C=\int_{\mathbb R}g$，得 $\mathbb E Y^{j+4}=3(j+1)\mathbb E Y^j$。依次取 $j=0$ 与 $j=4$ 得 $\mathbb E Y^4=3$、$\mathbb E Y^8=3\cdot5\cdot3=45$。函数 $y^8$ 连续且至多多项式增长，定理 3.3 即给出 $\mathbb E Y_N^8\to45$；仅有弱收敛本身不足以推出这个矩极限。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 设 $x_k=\sqrt N\,m_{k,N}$，格距 $\Delta=2/\sqrt N$，并仍记 $A_N(x_k)=w_N(k)/(2^N\sqrt{2/(\pi N)})$，此处用固定的参数 $a,b=0$。对 $x$ 的每个固定有界区间，令 $m=x/\sqrt N$。由引理 3.1，
+$$
+N(\Phi_{a,0}(m)-\log2)=-(1-a)x^2/2+O(x^4/N),
+$$
+而引理 3.2 的前因子 $(1-m^2)^{-1/2}(1+O(1/N))$ 一致趋于 $1$。所以在该区间内，格点权重一致趋近 $e^{-(1-a)x^2/2}$。
+
+对任意格点，由 $I(m)\ge m^2/2$，上述指数不超过 $-(1-a)x^2/2$。若 $|m|\le1/2$，再用引理 3.2 得 $A_N(x_k)\le C_a e^{-(1-a)x_k^2/2}$。和定理 3.3 的尾和估计一样，乘以格距的两侧尾和可用相应的高斯尾积分控制。若 $|m|>1/2$，则 $x_k^2>N/4$，用引理 2.5 得
+$$
+A_N(x_k)\le \sqrt{\pi N/2}\exp(-(1-a)N/8).
+$$
+乘上格距与至多 $N+1$ 个格点后仍趋于零。因而对任意有界连续检验函数，乘以格距后的加权和趋于它对高斯形权重的积分。以常数函数的积分为分母，即得均值 $0$、方差 $(1-a)^{-1}$ 的高斯分布。
+
+最后，
+$$
+\frac{Z_N(a,0)}{2^N}
+=\sqrt{\frac{2}{\pi N}}\sum_k A_N(x_k)
+=\frac{1}{\sqrt{2\pi}}\Delta\sum_k A_N(x_k)
+\longrightarrow
+\frac{1}{\sqrt{2\pi}}\int_{\mathbb R}e^{-(1-a)x^2/2}\,dx
+=(1-a)^{-1/2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** 每个格点磁化值为 $m$ 时，其权重关于 $b$ 的导数等于 $Nm$ 乘以权重。对均值的分子与分母按商法则求导，得
+$$
+\partial_b\mathbb E_{N,a,b}M_N
+=N\mathbb E_{N,a,b}M_N^2-N(\mathbb E_{N,a,b}M_N)^2.
+$$
+在 $a=1,b=0$，因 $Y_N=N^{1/4}M_N$，右端除以 $N^{1/2}$ 后正是 $\operatorname{Var}(Y_N)$。由定理 3.3 与例题 3.5，其极限为 $\sqrt{12}\,\Gamma(3/4)/\Gamma(1/4)$。
+
+对极限密度，固定 $\alpha$，写 $C(\gamma)=\int_{\mathbb R}e^{\alpha y^2/2+\gamma y-y^4/12}\,dy$。在任一有界的 $\gamma$ 区间（例如 $|\gamma|\le B$），前两阶导数被
+$$
+(1+y^2)\exp(|\alpha|y^2/2+B|y|-y^4/12)
+$$
+控制，后者可积。故可在积分号下求导两次。极限均值为 $C'(\gamma)/C(\gamma)$，其导数是 $C''(\gamma)/C(\gamma)-(C'(\gamma)/C(\gamma))^2$，恰为相应的方差。这同时给出了窗口参数中的响应公式。
+
+</div>

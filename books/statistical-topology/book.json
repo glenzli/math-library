@@ -34,6 +34,16 @@
       "title": "第四章　小条形码之间的瓶颈距离"
     },
     {
+      "id": "rips-interleaving-and-metric-stability",
+      "file": "05_rips_interleaving_and_metric_stability.md",
+      "title": "第五章　Rips 滤过的交错与距离扰动"
+    },
+    {
+      "id": "finite-persistence-isometry-and-induced-matching",
+      "file": "06_finite_persistence_isometry_and_induced_matching.md",
+      "title": "第六章　从交错到瓶颈：有限持久模的等距定理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

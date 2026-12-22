@@ -39,6 +39,16 @@
       "title": "第五章　自然三次样条为什么最小弯曲能量"
     },
     {
+      "id": "cubic-smoothing-spline-variational",
+      "file": "06_cubic_smoothing_spline_variational.md",
+      "title": "第六章　数据带噪时，样条不必穿过每个点"
+    },
+    {
+      "id": "smoothing-matrix-and-leave-one-out",
+      "file": "07_smoothing_matrix_and_leave_one_out.md",
+      "title": "第七章　平滑矩阵和不重算的留一预测"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -90,3 +90,118 @@ $$
 若 $S_0=\{0\}$，任意两个延拓的括号在原点都取值零，因为式 $(1.1)$ 在那里与零向量做点积。因此构造与延拓选择无关，并给出单点函数代数上的零括号。
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解。** 只需检验坐标三元组的 Jacobiator。前两项的内层括号为零，第三项为 $\{z,1+x^2\}=0$，因而由引理 1.3、1.4 的坐标检验，确是 Poisson 括号。令 $a=1+x^2$。$X_x=a\,\partial_y$、$X_y=-a\,\partial_x$，两者处处独立且都切于 $z$ 固定的平面，所以这些平面就是叶。由 (2.3) 得 $\omega_L=a^{-1}\,dx\wedge dy$。取
+$$
+q=x,\qquad p=\frac{y}{1+x^2},\qquad z=z .
+$$
+沿叶有 $dq\wedge dp=(1+x^2)^{-1} dx\wedge dy$，因为 $dp$ 中与 $dx$ 平行的项在楔积中消失。直接计算也是 $\{q,p\}=1$。逆映射是 $x=q,\ y=(1+q^2)p,\ z=z$，故这组坐标实际上在整个 $\mathbb R^3$ 上有效，坐标像为 $\mathbb R^3$。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解。** 在小开集把圆坐标提升到实坐标，令 $u=x,\ v=z,\ w=y-\lambda x$。这是真正的局部坐标，因为逆是 $x=u,\ y=w+\lambda u,\ z=v$；其中 $A=\partial_u,\ B=\partial_v$。于是括号变为 $\{u,v\}=1$，且 $\{w,u\}=\{w,v\}=0$。坐标 Jacobiator 为零，秩为二，$w$ 就是局部非恒定的 Casimir。这个 $w$ 不一定能当成整个环面的实值函数。
+
+每张叶包含从初始点沿 $A$、$B$ 作平移得到的所有点
+$$
+(x_0+t,\ y_0+\lambda t,\ z_0+s)\pmod{\mathbb Z^3},\qquad t,s\in\mathbb R.
+$$
+确实，$A=-X_v,\ B=X_u$ 在局部是 Hamilton 场，可把一段有限的平移在有限多个提升坐标片里分段实现。给定一个目标 $x$ 坐标，令 $t$ 取达到它的一个时间再加任意整数，则相应的 $y$ 坐标包含一个模 $1$ 的整数旋转轨道，其步长是 $\lambda$。证明它稠密的办法是：把 $0,\lambda,\ldots,N\lambda$ 的小数部分放入 $N$ 个长度为 $1/N$ 的区间，至少两点同区间。由于 $\lambda$ 无理，调整差的符号，得到某个非零整数倍 $\lambda$ 的小数部分 $0<\delta<1/N$。取 $0,\delta,\dots,\lfloor1/\delta\rfloor\delta$，它们都来自整数倍 $\lambda$，且把 $[0,1]$ 的每个点近似到误差小于 $\delta$。任取大的 $N$ 得稠密。再任意取 $s$ 调整 $z$，所以该叶在三维环面中稠密。任一全局光滑 Casimir 在一张叶上恒值，由连续性在其闭包即整个环面上恒值。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解。** 用 $\{q,p\}=1$，速度场为 $X_F=-F_p\partial_q+F_q\partial_p$。所以
+$$
+X_f=-q^2\partial_q+2qp\partial_p,\qquad X_g=-2qp\partial_q+p^2\partial_p.
+$$
+它们的 Lie 括号在 $q$ 上取值 $X_f(-2qp)-X_g(-q^2)=-2q^2p-4q^2p=-6q^2p$，在 $p$ 上取值 $X_f(p^2)-X_g(2qp)=4qp^2+2qp^2=6qp^2$。另一方面 $\{f,g\}=f_qg_p-f_pg_q=3q^2p^2$，其速度是 $-6q^2p\,\partial_q+6qp^2\,\partial_p$，和直接计算一致。收缩标准形式，$\iota_{X_f}(dq\wedge dp)=-q^2\,dp-2qp\,dq=-df$，正是定理 2.2 的符号，而不是 $df$。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解。** 新运算的每点双向量就是原来非退化双向量乘 $a>0$，所以秩不变。记新运算为 $\{\cdot,\cdot\}_a$，则 $\{q_2,p_2\}_a=a$，并且 $\{p_2,p_1\}_a=\{p_1,q_2\}_a=0$。故
+$$
+J_a(p_1,q_2,p_2)=\{p_1,a\}_a=-2q_1(1+q_1^2),
+$$
+不是零函数，所以新运算并非 Poisson。失败的项正是外层括号对内层新出现的 $a$ 求导。若同一个缩放因子 $a$ 是原括号的 Casimir，那么 $\{f,a\}_0=0$，展开各项便有 $J_a=a^2J_0=0$。例题 2.4 使用两个不同尺度，但它们都只依赖横向的 Casimir $z$，且跨坐标对的基本括号为零，故外层坐标括号仍不会对尺度产生非零项；其坐标 Jacobiator 已在正文检验。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解。** 因 $\{z,\cdot\}=0$，三个坐标的 Jacobiator 全为零，从而得到 Poisson 括号。当 $z\ne0$，$X_x=z^2\partial_y,\ X_y=-z^2\partial_x$ 处处独立，且两个常速度流在这个高度的平面上可移动到任意一点。因此这些平面是二维叶，且 $z\ne0$ 是秩二的正则区。在 $z=0$，每个 Hamilton 速度都为零，流的初值唯一性保证经过每个点的轨道都停在该点；这里的叶是单点。
+
+若 $C$ 为 Casimir，则 $\{x,C\}=z^2\partial_y C=0$、$\{y,C\}=-z^2\partial_xC=0$。在 $z\ne0$ 两个偏导都为零，而偏导连续，所以在稠密开集 $z\ne0$ 上为零推出在整个空间都为零。故 $C(x,y,z)=C(0,0,z)$，是 $z$ 的光滑函数；反过来，任何这样的函数显然是 Casimir。在 $z=0$ 的每个邻域内都有秩二的点，不能选到同一常秩的邻域。若硬取 $k=0$ 套 (2.4)，会把邻域内的括号全判为零，与 $\{x,y\}=z^2$ 矛盾。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解。** 若 $a$ 在中心，则 $[a,dF_\mu]=0$ 对任意 $F,\mu$，由 (3.1) 得 $\{\ell_a,F\}=0$。反过来，若 $\ell_a$ 为 Casimir，对每个 $b$ 取 $F=\ell_b$，有 $\ell_{[a,b]}=0$。由于对偶空间中的线性泛函分离 $\mathfrak g$ 中的向量，得到 $[a,b]=0$，所以 $a$ 在中心。
+
+若 $T:\mathfrak h\to\mathfrak g$ 是 Lie 代数同态、$F,G$ 是 $\mathfrak h^*$ 上的光滑函数，则链式法则和双对偶识别给
+$$
+d(F\circ T^*)_\mu=T(dF_{T^*\mu}).
+$$
+写 $\nu=T^*\mu$，应用 (3.1)，
+$$
+\{F\circ T^*,G\circ T^*\}_{\mathfrak g^*}(\mu)
+=\mu([T dF_\nu,T dG_\nu])
+=\mu(T[dF_\nu,dG_\nu])
+=\{F,G\}_{\mathfrak h^*}(\nu).
+$$
+中间用的正是 $T$ 保持 Lie 括号。这就验证了拉回和 Poisson 括号交换。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解。** $[A,B]=C$，且 $C$ 与 $A,B$ 都交换。直接用矩阵乘法，
+$$
+\operatorname{Ad}_g A=A-bC,\qquad
+\operatorname{Ad}_g B=B+aC,\qquad
+\operatorname{Ad}_g C=C.
+$$
+逆矩阵中相应的两个平移参数为 $-a,-b$。由 (3.2) 得
+$$
+g\cdot(x,y,z)=(x+bz,\ y-az,\ z).
+$$
+若 $z\ne0$，用 $a,b$ 可任意改变 $x,y$，因此轨道是该高度的平面；若 $z=0$，作用固定每一点，轨道为单点。Lie–Poisson 基本括号为 $\{x,y\}=z$，且 $\{z,x\}=\{z,y\}=0$；由双导子公式知 $z$ 为 Casimir。在非零维轨道上，$X_x=z\partial_y,\ X_y=-z\partial_x$。$dx\wedge dy$ 在这两个向量上的值是 $z^2$，而 (3.4) 的辛形式在其上的值是 $z$，所以 $\omega=z^{-1}dx\wedge dy$。零维轨道上的二形式为零；在零维切空间中这仍满足非退化性定义。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解。** 把 $a\in\mathbb R^3$ 送到反对称算子 $A_a:v\mapsto a\times v$。向量三重积公式给 $[A_a,A_b]=A_{a\times b}$，所以 Lie 括号是叉积。用欧氏内积识别对偶，(3.1) 便成为 $\{F,G\}(\nu)=\nu\cdot(\nabla F\times\nabla G)$。每个旋转 $g\in SO(3)$ 保持叉积，故 $\operatorname{Ad}_g A_a=A_{ga}$；由 (3.2) 和内积不变性，余伴随作用就是 $\nu\mapsto g\nu$。因此轨道是正半径球面及原点。
+
+在 $\nu$ 选一组正向标准正交基 $(e_1,e_2,e_3)$，使 $\nu=r e_3$。由 (3.3)，$a^\#_\nu=\nu\times a$。所以 $(e_1)^\#_\nu=r e_2,\ (e_2)^\#_\nu=-r e_1$；外向面积形式在这一对向量上取值 $r^2$，因为其叉积为 $r^2 e_3$。另一方面 (3.4) 给 $\omega_\nu((e_1)^\#_\nu,(e_2)^\#_\nu)=\nu\cdot(e_1\times e_2)=r$。因此每点都有 $\omega=r^{-1}dA_r$，方向与外向面积一致。积分得 $\int_{S_r}\omega=r^{-1}4\pi r^2=4\pi r$。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解。** 在 $(\mu_1,\mu_2)\in\mathfrak g_1^*\times\mathfrak g_2^*$，将任一函数的微分写成两分量。直和的 Lie 括号逐分量作用，因此
+$$
+\{F,G\}(\mu_1,\mu_2)=\mu_1([d_1F,d_1G])+\mu_2([d_2F,d_2G]).
+$$
+若一个函数只依赖第一因子，另一个只依赖第二因子，每个分量右边都有一个零输入，所以括号为零。共轭与余伴随作用也逐分量进行，因此轨道为两轨道的乘积；式 (3.4) 中的配对就是两个叶形式的拉回之和，没有跨因子项。秩相加，因为 $P$ 在这两个因子上分块对角。
+
+对 $(\nu,x,y)$，第一因子的秩在 $\nu\ne0$ 为 $2$、在 $\nu=0$ 为 $0$，第二因子的秩在 $y\ne0$ 为 $2$、在 $y=0$ 为 $0$。故 $\nu\ne0$ 且 $y\ne0$ 时秩为 $4$，恰有一个非零条件成立时秩为 $2$，两个都不成立时秩为 $0$，与 $x$ 无关。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解。** $\{x,y\}=y$，所以 $X_x=y\partial_y,\ X_y=-y\partial_x$。从 $(x_0,y_0)$ 出发，$X_x$ 的流为 $(x_0,e^t y_0)$，$X_y$ 的流为 $(x_0-t y_0,y_0)$。给定目标 $(x_1,y_1)$，若 $y_0,y_1$ 同号且都非零，先沿 $X_x$ 流过 $\log(y_1/y_0)$，变成 $(x_0,y_1)$；再沿 $X_y$ 流过 $(x_0-x_1)/y_1$，就到达目标。若 $y=0$，两场都为零。最后直接算 Lie 括号：$[y\partial_y,-y\partial_x]=-y\partial_x$，恰等于 $X_y=X_{\{x,y\}}$。
+
+</div>

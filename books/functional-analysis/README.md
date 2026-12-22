@@ -21,6 +21,7 @@
 13. [紧自伴算子的谱与 Galerkin 逼近](13_compact_selfadjoint_spectrum_and_galerkin.md)
 14. [Fredholm 择一与紧算子的非零谱](14_fredholm_alternative_and_compact_spectrum.md)
 15. [预解算子与谱半径](15_resolvent_and_spectral_radius.md)
+16. [有界自伴算子的连续函数演算](16_selfadjoint_continuous_functional_calculus.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -28,4 +29,4 @@
 
 与数学分析、测度积分、优化及凝聚数学分析专题并读。
 
-从一般有界算子的谱，接下来可进入自伴及正规算子的谱表示；算子代数可另作专题阅读。
+从有界自伴算子的连续函数演算，接下来可进入谱投影、Borel 函数和正规算子的谱表示；算子代数可另作专题阅读。

@@ -39,6 +39,16 @@
       "title": "第五章　两个相邻自旋怎样互相影响"
     },
     {
+      "id": "ising-chain-domain-walls",
+      "file": "06_ising_chain_domain_walls.md",
+      "title": "第六章　一维开链的畴壁与边界影响"
+    },
+    {
+      "id": "lattice-pressure-thermodynamic-limit",
+      "file": "07_lattice_pressure_thermodynamic_limit.md",
+      "title": "第七章　切开大盒子，压力会改变多少？"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -44,6 +44,16 @@
       "title": "第六章　方向差异与空间协方差"
     },
     {
+      "id": "conditionally-negative-variograms",
+      "file": "07_conditionally_negative_variograms.md",
+      "title": "第七章　半变异函数怎样定义一个增量模型"
+    },
+    {
+      "id": "intrinsic-kriging-and-drift",
+      "file": "08_intrinsic_kriging_and_drift.md",
+      "title": "第八章　只用半变异做克里金，并把趋势留在模型里"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

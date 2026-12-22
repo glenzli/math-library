@@ -39,6 +39,16 @@
       "title": "第五章　运输问题的双势函数"
     },
     {
+      "id": "compact-transport-quantization-and-duality",
+      "file": "06_compact_transport_quantization_and_duality.md",
+      "title": "第六章　把连续搬运压成有限张表，再搬回来"
+    },
+    {
+      "id": "wasserstein-distance-and-weak-convergence",
+      "file": "07_wasserstein_distance_and_weak_convergence.md",
+      "title": "第七章　Wasserstein 距离怎样读出弱收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -9,6 +9,8 @@
 1. [旋转型单调场中的外梯度校正](01_introduction_to_monotone_operator_methods.md)
 2. [单调方程怎样改写成一次隐式更新](02_proximal_point_resolvents.md)
 3. [近端一步究竟减少了多少凸目标](03_proximal_descent_convex.md)
+4. [极大单调与 Minty 满射定理](04_minty_surjectivity.md)
+5. [前向一步，后向一步](05_forward_backward_splitting.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -16,4 +18,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第二章把 Minty 满射用作经典输入，第四章给出完整证明并用它处理投影。第五章将显式梯度步和隐式预解步合在一起，证明固定步长下的收敛。后续可从两个预解算子的组合进入 Douglas–Rachford 分裂。

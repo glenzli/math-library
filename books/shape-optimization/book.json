@@ -29,6 +29,16 @@
       "title": "第三章　改变边界而不一样地挪动内部会发生什么"
     },
     {
+      "id": "fourier-isoperimetry-and-deficit",
+      "file": "04_fourier_isoperimetry_and_deficit.md",
+      "title": "第四章　等周不等式与 Fourier 亏量"
+    },
+    {
+      "id": "steiner-symmetrization-and-convex-existence",
+      "file": "05_steiner_symmetrization_and_convex_existence.md",
+      "title": "第五章　把竖直截线移到中间，再找最优凸体"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

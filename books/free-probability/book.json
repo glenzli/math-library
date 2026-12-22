@@ -44,6 +44,16 @@
       "title": "第六章　自由泊松矩与非交叉分拆"
     },
     {
+      "id": "mixed-free-cumulants-and-freeness",
+      "file": "07_mixed_free_cumulants_and_freeness.md",
+      "title": "第七章　哪些自由累积量能混在一起"
+    },
+    {
+      "id": "r-transform-and-free-convolution",
+      "file": "08_r_transform_and_free_convolution.md",
+      "title": "第八章　把自由求和变成函数相加"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

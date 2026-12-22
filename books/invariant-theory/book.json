@@ -19,6 +19,26 @@
       "title": "第一章　平面旋转下哪些多项式不会改变"
     },
     {
+      "id": "finite-group-invariants-and-orbits",
+      "file": "02_finite_group_invariants_and_orbits.md",
+      "title": "第二章　有限群作用、不变量环与轨道"
+    },
+    {
+      "id": "symmetric-and-alternating-polynomials",
+      "file": "03_symmetric_and_alternating_polynomials.md",
+      "title": "第三章　对称多项式与交错多项式"
+    },
+    {
+      "id": "molien-formula-and-hilbert-series",
+      "file": "04_molien_formula_and_hilbert_series.md",
+      "title": "第四章　Molien 公式与齐次不变量的计数"
+    },
+    {
+      "id": "symmetric-group-coinvariant-algebra",
+      "file": "05_symmetric_group_coinvariant_algebra.md",
+      "title": "第五章　对称群的余不变量与单项式基"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -29,6 +29,16 @@
       "title": "第三章　两组粒子一起走时为什么可以保持包含"
     },
     {
+      "id": "canonical-and-product-equilibria",
+      "file": "04_canonical_and_product_equilibria.md",
+      "title": "第四章　固定粒子数与伯努利平衡能有多像"
+    },
+    {
+      "id": "exclusion-duality-and-correlations",
+      "file": "05_exclusion_duality_and_correlations.md",
+      "title": "第五章　用少数向前的粒子读出整套系统的相关"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

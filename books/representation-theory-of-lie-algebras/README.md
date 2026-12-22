@@ -7,6 +7,8 @@
 ## 正文
 
 1. [李代数表示论的对象与第一个例子](01_introduction_to_representation_theory_of_lie_algebras.md)
+2. [最高权与不可约的多项式模](02_highest_weights_and_polynomial_modules.md)
+3. [完全可约性与张量积分解](03_complete_reducibility_and_tensor_products.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -14,4 +16,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+《李群与李代数》前几章可补充矩阵李群与伴随作用的背景。本书后续主线是根系、Cartan 子代数与半单李代数的最高权分类。

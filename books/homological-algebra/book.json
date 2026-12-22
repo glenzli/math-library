@@ -23,6 +23,8 @@
     { "id": "derived-tensor-and-derived-hom", "file": "11_derived_tensor_and_derived_hom.md" },
     { "id": "cyclic-groups-and-koszul-complexes", "file": "12_cyclic_groups_and_koszul_complexes.md" },
     { "id": "unbounded-resolutions-and-derived-inverse-limits", "file": "13_unbounded_resolutions_and_derived_inverse_limits.md" },
+    { "id": "homotopy-colimits-and-compactness", "file": "14_homotopy_colimits_and_compactness.md" },
+    { "id": "bar-resolution-and-shapiro", "file": "15_bar_resolution_and_shapiro.md" },
     { "id": "solutions", "file": "SOLUTIONS.md" }
   ]
 }

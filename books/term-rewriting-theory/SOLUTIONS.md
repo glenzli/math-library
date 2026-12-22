@@ -185,3 +185,106 @@ $$
 这三对不同的匹配都出现在同一个片段 $uvx$ 内：改整个片段得到 $v$，改末尾的 $vx$ 得到 $uv$，改开头的 $uv$ 得到 $vx$。后两者都能再走一步到 $v$，所以每一对都可合。由命题 3.8，$V'$ 局部汇合。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 同时替换原来两个变量叶子，得到 $t\sigma=f(f(y,a),a)$，这里新放进去的 $y$ 不在同一步换成 $a$。再做 $\tau$，得 $t(\sigma;\tau)=f(f(b,a),a)$。若先做 $\tau$，原项变成 $f(x,b)$，然后做 $\sigma$ 得 $t(\tau;\sigma)=f(f(y,a),b)$。此外，
+$$
+x(\sigma;\sigma)=(f(y,a))\sigma=f(a,a)\ne f(y,a)=x\sigma,
+$$
+所以 $\sigma$ 不幂等。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 先拆外层 $f$，再拆 $h(y)=h(w)$，得到方程
+$$
+x=g(z),\qquad y=w,\qquad z=a,\qquad w=y.
+$$
+消 $x$ 与 $y$ 时，$w=y$ 化成 $w=w$，可删去。再消 $z$，并把 $z\mapsto a$ 复合到前面的 $x\mapsto g(z)$ 上，得到
+$$
+\theta=\{x\mapsto g(a),\ y\mapsto w,\ z\mapsto a\}.
+$$
+代入可核对这是解。若 $\sigma$ 是任意解，拆分方程要求 $z\sigma=a$、$x\sigma=g(a)$、$y\sigma=w\sigma$。因此 $\theta;\sigma=\sigma$：在列出的三个变量上由这些等式给出，在其他变量上由 $\theta$ 恒等给出。故 $\theta$ 最一般，$w$ 可继续代入任意项。也可选择反向消去 $w$，这时留下的是等价的另一个自由参数 $y$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 若 $\sigma$ 解第一表，则由 $x\sigma=g(y\sigma)$ 和 $y\sigma=f(x\sigma,a)$ 得
+$$
+y\sigma=f(g(y\sigma),a).
+$$
+右边以 $y\sigma$ 为真子项，其节点数比左边大，在有限项中不可能。按定理 4.5 消去 $x$ 后得到 $y=f(g(y),a)$，同样会因为出现检查失败。第二表的两端顶端分别是不同的符号 $f,g$，代换只改变量叶子而不能使它们的顶端相同。所以第二表也无解，但没有出现循环，它是符号冲突。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 若 $\theta,\eta$ 都是 MGU，则 $\eta$ 是合一子，由 $\theta$ 的最一般性写成 $\eta=\theta;\alpha$；反过来，由 $\eta$ 的最一般性也有 $\theta=\eta;\beta$。对题中的 $\theta=\{x\mapsto y\},\eta=\{y\mapsto x\}$，逐变量算得 $\theta;\eta=\eta$、$\eta;\theta=\theta$：前一个复合把 $x,y$ 都放到 $x$，后一个把两者都放到 $y$，其余变量保持不变。两者各自是 MGU，因为对任一合一子 $\sigma$，$x\sigma=y\sigma$ 保证 $\theta;\sigma=\sigma=\eta;\sigma$。
+
+令 $\gamma=\{x\mapsto a,y\mapsto a\}$。它确实使方程两边都成为 $a$，但对任意 $\rho$，有 $x(\gamma;\rho)=a$，而 $x\theta=y$。因此合一子 $\theta$ 不能从 $\gamma$ 继续代入得到，$\gamma$ 不是 MGU。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 若每个输入变量 $x$ 的像 $x\theta$ 都是闭项（不含变量），则任意合一子 $\sigma=\theta;\rho$ 都满足 $x\sigma=(x\theta)\rho=x\theta$，因为代换不改变闭项。反过来，若某个 $x\theta$ 含变量 $v$，取一个未出现在该项里的新变量 $u$，令 $\rho=\{v\mapsto u\}$。$\theta;\rho$ 仍是解：经 $\theta$ 已相同的两棵树，再应用同一代换后仍相同。但 $x(\theta;\rho)$ 在原先某个 $v$ 的位置变成了 $u$，不同于 $x\theta$，所以输入变量的值并不由方程唯一确定。这也覆盖空输入变量集：两边的逐变量条件都真。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 把第二条规则改名写为 $f(y,b)\to y$。两个根的合一方程为 $f(a,x)=f(y,b)$，拆分后得 $y=a,x=b$，这是一个 MGU。临界峰为
+$$
+b\ \longleftarrow\ f(a,b)\ \longrightarrow\ a.
+$$
+若对调规则顺序，只会反转这一对。每条规则自己的根放置都给相同的两端；真非变量子项是常量 $a$ 或 $b$，不能与任何规则的 $f$ 顶端合一。因此除次序外，上面是唯一非平凡临界对。$a,b$ 都是正规形且不相等，故不局部汇合。
+
+若强行共用一个变量，错误地求 $f(a,x)=f(x,b)$，会同时要求 $x=a$、$x=b$，从而以为没有重叠。但真实的两次匹配分别在第一条规则代入 $b$、在第二条代入 $a$；两次选择本来独立，改名正是为了保留这一点。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 改根得到 $k(g(b),g(b),g(b))$，依次在三个子项内部做 $b\to a$：
+$$
+k(g(b),g(b),g(b))\to_R k(g(a),g(b),g(b))
+\to_R k(g(a),g(a),g(b))\to_R k(g(a),g(a),g(a)).
+$$
+先改左支得到 $h(g(a),g(b))$。此时根不匹配，因为两个输入不同。先在右支做 $b\to a$，得到 $h(g(a),g(a))$，再改根即得 $k(g(a),g(a),g(a))$。若外规则改成 $h(x,x)\to c$，先改根的路径已经到 $c$，后面零步；先改左支的路径仍须先同步右支，再改根，才能到 $c$。这是右边丢弃输入时的接合方式。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 每次把两层 $f$ 换成一层 $g$，在任意代换实例和上下文中都减少一个节点，故终止。取副本 $f(f(x))\to g(x)$ 和 $f(f(y))\to g(y)$。非根的唯一非变量位置是第一层子项 $f(x)$，与第二份左边合一给 $x=f(y)$。于是临界峰为
+$$
+g(f(y))\ \longleftarrow\ f(f(f(y)))\ \longrightarrow\ f(g(y)).
+$$
+两端不同，且没有一处以两层连续的 $f$ 为头，均已是正规形。所以此对不可合，系统不局部汇合，当然也不汇合。即使规则表只有一条，也不能省去同一规则在不同位置的重叠。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 从 $t\to_R^*N(t)$ 与命题 5.2 得 $t\sigma\to_R^*N(t)\sigma$。再归约到 $N(N(t)\sigma)$；该项是从 $t\sigma$ 可达的正规形，唯一性给出题中的等式。
+
+对只有 $g(a)\to b$ 的系统，每步严格减少节点数，临界对只有同一规则根位置的平凡对（真子项是常量 $a$），所以由临界对引理和 Newman 引理，该系统终止且汇合。取 $t=g(x)$、$\sigma=\{x\mapsto a\}$。模式 $g(a)$ 不能匹配 $g(x)$，因而 $N(t)=g(x)$。此时 $N(t)\sigma=g(a)$，但 $N(t\sigma)=b$，说明代入可能新造出可改写的子项。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 给 $f$ 计重 $2$，给 $g,h$、常量与变量各计重 $1$，树重为各节点的和。前两条各把一个重为 $2$ 的节点换成重为 $1$ 的节点，其他部分相同；后两条各删除一个重为 $1$ 的一元节点。因此每步都严格减重，系统终止。
+
+在这个符号表上，任一不含变量且不是 $a$ 的有限项都是有限个一元符号裹着 $a$。最里层若是 $g(a)$ 或 $h(a)$ 就能直接改；若是 $f(a)$ 也能改。故 $a$ 是唯一的闭项正规形。所有闭项的后继仍闭，终止性保证从每个闭项和其每个后继都能归约到 $a$。
+
+但在含变量项 $f(x)$ 处，有两条根步去往 $g(x)$、$h(x)$。在重写目标上看，$x$ 是已经写在树上的变量，不是待求的子项；$g(a)$ 和 $h(a)$ 不能分别匹配这两棵开项。两端都是不同的正规形，不能接合。因此全体项上的系统不局部汇合。只检查闭项会漏掉这个含自由变量的临界对；它的闭实例能接合，并不推出这个对本身能接合。
+
+</div>

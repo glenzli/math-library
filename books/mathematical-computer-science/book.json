@@ -44,6 +44,16 @@
       "title": "第六章　上下文无关文法的 Chomsky 范式"
     },
     {
+      "id": "cyk-membership-and-parse-trees",
+      "file": "07_cyk_membership_and_parse_trees.md",
+      "title": "第七章　CYK：逐段填表，找回整棵推导树"
+    },
+    {
+      "id": "context-free-pumping-and-regular-intersection",
+      "file": "08_context_free_pumping_and_regular_intersection.md",
+      "title": "第八章　上下文无关语言的抽引与正则限制"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

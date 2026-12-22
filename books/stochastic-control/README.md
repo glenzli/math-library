@@ -7,6 +7,7 @@
 ## 正文
 
 1. [随机控制的对象与第一个例子](01_introduction_to_stochastic_control.md)
+2. [没有最后一轮时怎样倒推](02_discounted_infinite_horizon_control.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -14,4 +15,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+有限期和无限期折扣模型之后，平均成本问题需要换一种办法处理尾部；后续再引入平均成本与相对价值。

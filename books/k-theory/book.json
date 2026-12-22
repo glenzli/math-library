@@ -39,6 +39,16 @@
       "title": "第五章　约化 K 群的拉回与基点变换"
     },
     {
+      "id": "projective-modules-and-algebraic-k-zero",
+      "file": "06_projective_modules_and_algebraic_k_zero.md",
+      "title": "第六章　有限投射模与代数 K₀"
+    },
+    {
+      "id": "finite-resolutions-and-g-zero",
+      "file": "07_finite_resolutions_and_g_zero.md",
+      "title": "第七章　有限投射分解与 G₀"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

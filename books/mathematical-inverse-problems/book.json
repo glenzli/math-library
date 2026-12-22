@@ -39,6 +39,16 @@
       "title": "第五章　正则化的偏差与方差"
     },
     {
+      "id": "compact-singular-system-and-picard",
+      "file": "06_compact_singular_system_and_picard.md",
+      "title": "第六章　能把读数拟合好，不一定真有解"
+    },
+    {
+      "id": "source-conditions-and-rates",
+      "file": "07_source_conditions_and_rates.md",
+      "title": "第七章　对真解知道多少，就能保证多快"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
