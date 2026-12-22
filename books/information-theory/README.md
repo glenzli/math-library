@@ -12,6 +12,8 @@
 4. [相对熵与 Bernoulli 经验频率](04_relative_entropy_and_empirical_deviations.md)
 5. [有限信道与二元擦除容量](05_finite_channel_capacity_binary_erasure.md)
 6. [有限信道的数据处理不等式](06_data_processing_for_finite_channels.md)
+7. [长记录的主要概率并不摊在所有可能结果上](07_typical_sequences_and_entropy_rate.md)
+8. [把一份无噪记录写短，少写的比特从哪里来](08_lossless_source_coding_and_kraft.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,10 +21,4 @@
 
 与《概率论与数理统计》《凸优化》并读，后续只处理普通信源、统计及通信数学。
 
-下一批章节依学科主线安排如下。
-
-1. 典型序列和熵率
-2. 无噪信源编码的教学模型
-3. 离散通信信道与容量
-4. 率失真与统计推断接口
-5. 连续信息量与高维统计
+第七章从独立信源推进到有限平稳 Markov 信源，说明熵率与典型序列的关系。第八章建立 Kraft 长度条件与前缀平均长度界，区分零错误的可变长编码和错误概率趋零的定长模型。后续可读离散信道编码、率失真与连续信息量。

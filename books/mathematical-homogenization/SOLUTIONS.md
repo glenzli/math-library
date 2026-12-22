@@ -435,3 +435,142 @@ $$
 由 $A$ 有界、两个梯度均在 $L^2$，它是周期 $L^1$ 函数。定理 4.2 给 $\langle g_{ij}\rangle=e_i\cdot A_{\rm hom}e_j$。在 $N_\varepsilon=\sum_{i,j}\int_\Omega\varphi p_i p_j\, g_{ij}(x/\varepsilon)$ 使用引理 5.1 的紧支撑测试结论，得 $N_\varepsilon\to H_0^\varphi$。故加权误差能量趋向 $H_0^\varphi-2H_0^\varphi+H_0^\varphi=0$。因为 $\varphi\ge0$，椭圆下界将所求的积分乘 $\lambda$ 之后界在此加权误差能量之下；所以所求极限为零。这只证明保留胞内振荡后的局部强逼近，无修正梯度并没有这样的结论。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 格内写 $x=(k+s)/N$，其中 $0<s<1$，则 $(\mathcal U_Nv)(x,y)=(k+y)/N$，差为 $(y-s)/N$。逐格换元、相加，
+$$
+\|\mathcal U_Nv-v(x)\|_2^2
+=\frac1{N^2}\int_0^1\int_0^1(y-s)^2\,\mathrm dy\,\mathrm ds
+=\frac1{6N^2}.
+$$
+格平均为 $(k+1/2)/N$，另一个平方误差为 $N^{-2}\int_0^1(s-1/2)^2\,\mathrm ds=1/(12N^2)$。事实上 $\int_Y\mathcal U_Nv(x,y)\,\mathrm dy=E_Nv(x)$，所以 $\mathcal U_Nv-E_Nv$ 与任何只依赖 $x$ 的平方可积函数正交。将展开误差分成这一项与 $E_Nv-v(x)$。首项平方范数同为 $1/(12N^2)$，二者相加给 $1/(6N^2)$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 若 $x\in(k/N,(k+1)/N)$，展开的原始取样位置为 $(k+y)/N$，该位置的胞内坐标为 $y$，故取到 $1$ 当且仅当 $y<(k+y)/N$，即 $y<q_k=k/(N-1)$。两个指标函数平方差在 $y$ 上的积分为 $|q_k-x|$。点 $q_k$ 在第 $k$ 格的闭包内，距左右端分别为 $k/[N(N-1)]$ 与 $(N-1-k)/[N(N-1)]$。所以
+$$
+\|\mathcal U_Nv_N-V\|_2^2
+=\frac12\sum_{k=0}^{N-1}\frac{k^2+(N-1-k)^2}{N^2(N-1)^2}
+=\frac{2N-1}{6N(N-1)}\longrightarrow0.
+$$
+普通弱极限是 $\int_0^1 V(x,y)\,\mathrm dy=x$。展开强收敛与等距给 $\|v_N\|_2^2\to\|V\|_2^2=1/2$；而 $\|x\|_2^2=1/3$，故不可能在物理 $L^2$ 中强收敛到 $x$。实际上每个 $N\ge2$ 都有 $\|v_N\|_2^2=N^{-1}\sum_k q_k=1/2$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 写 $x\in C_{N,k}$，将 $(k+y)/N$ 代入后可去掉相位中的整周：
+$$
+\mathcal U_Ns_N(x,y)=\cos\bigl(2\pi(y+(k+y)/N)\bigr),\qquad
+\mathcal U_Nr_N(x,y)=\cos(2\pi Ny).
+$$
+第一个与 $S(x,y)=\cos(2\pi(y+x))$ 的差至多 $2\pi/N$，故强收敛。第二个在所有固定胞内三角多项式上最终正交；与宏观因子相乘仍然如此，由张量测试稠密性和统一界推出弱收敛到零。它的平方范数恒为 $1/2$，故不强收敛。相加得 $\mathcal U_Nv_N\rightharpoonup S$，又有
+$$
+\lim_N\|\mathcal U_Nv_N-S\|_2^2
+=\lim_N\|\mathcal U_Nr_N\|_2^2=\tfrac12,
+$$
+这里把剩余平方和交叉项用 $\mathcal U_Ns_N-S\to0$ 控制掉。$r_N$ 和自身的双尺度弱极限均为零，两者内积却恒为 $1/2$，故不能用两个弱极限的乘积代替。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 由命题 6.4，展开像为按 $x$ 小胞常值的子空间，正交投影是 $E_N^xF$，最优展开因此唯一，原函数也由等距嵌入唯一确定。对第 $k$ 格，投影为 $((k+1/2)/N)y$，故
+$$
+v(x)=\frac{k+1/2}{N}y_N(x),\qquad x\in C_{N,k}.
+$$
+最小平方误差是 $\|E_Nx-x\|_2^2\|y\|_2^2=(12N^2)^{-1}/3=1/(36N^2)$。投影强趋于 $F$，故定理 6.7 给物理弱极限 $\int_0^1xy\,\mathrm dy=x/2$。不能将最优展开反过来理解成任一 $L^2$ 代表都可沿对角直接读出：这里先投影使它在每格的 $x$ 上是常值，折回才是定义良好的。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 展开后两项分别为 $\sin(2\pi y)$ 和 $\sin(2\pi Ny)$，后者因三角多项式稠密和频率正交弱趋于零，故 $V=\sin(2\pi y)$。记 $\theta=2\pi y$。当 $N\ge3$，在权 $2+\cos\theta$ 下二者的交叉积分为零：常数权用 $\sin\theta$ 与 $\sin N\theta$ 正交，变权部分用 $\cos\theta\sin\theta=\tfrac12\sin2\theta$。两个平方的常数权积分各为 $1$，变权部分都为零，因为 $\sin^2(n\theta)=\frac12(1-\cos(2n\theta))$。所以能量左边为 $2$，右边是极限的能量 $1$，差为 $1$。
+
+为了说明一致正性不能省，改用 $A(y)=\mathbf 1_{(0,1/2)}(y)$，取物理函数使展开为 $W_N(x,y)=\mathbf1_{(1/2,1)}(y)\sin(2\pi Ny)$，这可由折回得到，也可直接用对应的周期函数在 $y_N(x)$ 处取值。对任意乘积 $L^2$ 测试，先乘有界指标再用正弦的弱收敛知 $W_N\rightharpoonup0$。能量恒为零，与右侧下界相等；无权平方范数却恒为 $1/4$，故没有双尺度强收敛。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 记 $\theta=2\pi(y_1+y_2)$。向频率方向 $(1,1)$ 正交投影得到 $\tfrac32(1,1)$，其余为 $\tfrac12(1,-1)$，所以可写
+$$
+G=\nabla_y\!\left(\frac3{4\pi}\sin\theta\right)+D(y),
+\qquad D(y)=\tfrac12(1,-1)\cos\theta.
+$$
+所写势的均值为零。$D$ 无散，因为 $(1,-1)$ 垂直于 $(1,1)$，且其平方范数为 $\tfrac12\int_Y\cos^2\theta=1/4$。用 $D$ 测试，任何周期梯度与 $D$ 的积分内积为零，由胞内无散性对光滑势分部积分，再用 $H^1$ 稠密性推广；但 $\int_Y G\cdot D=1/4$。所以该 $G$ 不是周期梯度，不可成为定理 7.1 的纯微观余项。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 设 $\theta_N(x)=2\pi N(x_1+2x_2)$，则
+$$
+\nabla u_N=\tfrac1N\nabla\varphi\cos\theta_N-2\pi\varphi(x)(1,2)\sin\theta_N.
+$$
+首项范数至多 $\|\nabla\varphi\|_2/N$；第二项展开后，慢变量因子变为 $\mathcal U_N\varphi\to\varphi(x)$，周期因子精确变为 $\sin(2\pi(y_1+2y_2))$。故展开强极限为 $-2\pi\varphi(x)(1,2)\sin(2\pi(y_1+2y_2))$。在 $y$ 上平均为零，所以物理梯度普通弱收敛至零。由等距与强极限，
+$$
+\lim_N\|\nabla u_N\|_2^2
+=4\pi^2\cdot5\cdot\tfrac12\|\varphi\|_2^2=10\pi^2\|\varphi\|_2^2>0.
+$$
+函数本身的范数至多 $\|\varphi\|_2/N$；取导数时快相位产生 $N$，正好与此前的 $1/N$ 抵消，这解释了斜率能量为何仍留在微观尺度。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 给定方向 $p=(p_1,p_2)$，设胞内势为仅依赖 $y_1$ 的 $w$。令
+$$
+s=\langle1/a\rangle,\qquad r=\langle c/a\rangle,\qquad
+t=\langle b-c^2/a\rangle .
+$$
+第一分量通量 $q_1$ 若为常数，则 $p_1+w'=(q_1-cp_2)/a$。周期要求 $w'$ 的均值是零，故 $p_1=sq_1-rp_2$，即 $q_1=(p_1+rp_2)/s$。这给出有界的零均值导数，积分后减掉势的均值即可得到合适的周期 $w$。第二分量是
+$$
+q_2=(c/a)q_1+(b-c^2/a)p_2.
+$$
+完整通量 $(q_1,q_2(y_1))$ 的胞内散度为零：第一分量常值，第二分量不依赖 $y_2$，对周期光滑测试分别沿两个坐标积分都没有边界项，之后用稠密性推广。由胞问题唯一性，$w$ 就是该方向的正确子。平均 $q_2$ 后得
+$$
+A_{\rm hom}=
+\begin{pmatrix}1/s&r/s\\r/s&t+r^2/s\end{pmatrix}.
+$$
+题中 $s=1/3,\ r=1/6,\ t=13/6$，故矩阵为 $\left(\begin{smallmatrix}3&1/2\\1/2&9/4\end{smallmatrix}\right)$。方向 $(1,1)$ 的常值第一通量是 $7/2$，所以两个层内的校正梯度分别为 $(5/4,1)$ 与 $(3/4,1)$。其平均是 $(1,1)$，相应通量第二分量的平均是 $11/4$，与矩阵第二行乘方向的结果一致。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 调和平均为 $(\frac12(1/2+1/6))^{-1}=3$，单位通量方程给两个层内因子 $P=3/2,1/2$。因此 $\int_Y P=1$、$\int_Y P^2=5/4$、$\int_Y(P-1)^2=1/4$。展开后的 $R_N$ 是 $(E_Np)(x)P(y)$，故
+$$
+\|\mathcal U_NR_N-p(x)P(y)\|_2^2
+=\|E_Np-p\|_2^2\|P\|_2^2
+=\frac5{48N^2};
+$$
+这里格平均对 $p=x-1/2$ 的平方误差是练习 6.1 的 $1/(12N^2)$，减常数不改差。故 $R_N$ 的双尺度强极限是 $p(x)P(y)$，普通弱极限为 $p$。物理空间的 $p$ 展开强趋于 $p(x)$，展开等距给
+$$
+\lim_N\|R_N-p\|_2^2
+=\|p\|_2^2\|P-1\|_2^2=\frac1{48}.
+$$
+强正确子要求微观梯度接近 $R_N$ 这类仍有胞内摆动的场，而不是直接强接近 $p$，因此这个正读数与它完全相容。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 弱收敛的热源列在 $L^2$ 中一致有界，所以命题 5.2 的一致能量界和紧性证明照用。宏观固定测试 $v$ 的右端 $\int f_Nv$ 由弱收敛趋于 $\int fv$；带 $N^{-1}$ 的微观测试范数趋于零，用 $\sup_N\|f_N\|_2<\infty$ 给其右端趋零。因此胞方程不变、宏观解由热源 $f$ 决定，定理 7.3 的结论仍成立。能量读数 $\int f_Nu_N$ 收敛到 $\int fu_0$，因为 $f_N$ 弱而 $u_N$ 强于 $L^2$。所以推论 7.4 的强展开结论仍成立，进一步推论 7.5 的格平均重构和未校正梯度的残差公式也不变。
+
+对指定的振荡热源，记两微观解之差为 $z_N$，其弱方程右端是 $\sin(2\pi N x_1)$。取 $z_N$ 测试，并用 $\sin(2\pi N x_1)=-(2\pi N)^{-1}\partial_{x_1}\cos(2\pi N x_1)$，有
+$$
+\lambda\|\nabla z_N\|_2^2
+\le\frac1{2\pi N}\int_\Omega\cos(2\pi N x_1)\partial_{x_1}z_N
+\le\frac1{2\pi N\sqrt2}\|\nabla z_N\|_2 .
+$$
+分部积分对零边界 $H^1_0$ 由光滑紧支撑逼近成立，且单位立方体里余弦的 $L^2$ 范数是 $1/\sqrt2$。梯度为零时已满足估计，否则除以其范数，得 $\|\nabla z_N\|_2\le (2\pi N\sqrt2\,\lambda)^{-1}$。这是这个特定热源扰动带来的估计，不是对一般弱收敛热源声称同样的速率。
+
+</div>

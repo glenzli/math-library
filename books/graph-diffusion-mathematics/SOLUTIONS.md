@@ -764,3 +764,88 @@ $$
 最后 $Pf=(1,0,1)$，所以 $(f+Pf)/2=(1/2,1/2,1/2)$。等价地，懒游走一步就消去了归一化特征值为 $2$ 的非恒定成分。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** 依左、中、右次序，平衡分布为 $(1/4,1/2,1/4)$。从中点开始，每个偶数时刻都在中点，分布为 $(0,1,0)$；每个奇数时刻分布为 $(1/2,0,1/2)$。两者与平衡律的总变差同为 $1/2$。懒游走的第一步分布是初态与原游走一步结果的平均，正好为 $\pi$，以后保持它。原始 $P$ 在三个方向上的特征值为 $1,0,-1$（常数、两端反对称、二部交替）；归一化拉普拉斯的首个正谱值仍是 $1$。周期性的障碍来自 $-1$ 方向不会衰减，而不是出现另一个常数方向或零谱隙。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** 常数向量的特征值为 $1$，$v_1=(1,0,-1,0)$ 与 $v_2=(0,1,0,-1)$ 的特征值均为 $1/2$，$v_3=(1,-1,1,-1)$ 的特征值为 $0$，可按这个环的相邻点代入 $K$ 逐项核对。均匀 $\pi$ 下把初始有符号概率差写成 $\delta_0-\pi=\tfrac12v_1+\tfrac14v_3$，因为矩阵对称，对概率列也能用同一特征分解。故 $t\ge1$ 时差为 $2^{-(t+1)}v_1$，总变差 $2^{-(t+1)}$。与定理 11.1 的谱隙下界比较，本例从点 $0$ 已恰好达到下界；初始另一个分量在第一步被完全抹去。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** 相对密度为 $r_0=\mathbf1_A/\pi(A)$，故 $\|r_0-1\|_{2,\pi}^2=1/\pi(A)-1$。代入式（11.2），用指数放宽后，达到 $\delta$ 的步数不超过
+$$
+\left\lceil \max\left\{0,\,\gamma^{-1}
+  \log\frac{\sqrt{1/\pi(A)-1}}{2\delta}\right\}\right\rceil .
+$$
+非正对数意味着初时由 Cauchy–Schwarz 得到的总变差界已经不超过 $\delta$，不需等待。与一位最偏初始点相比，这个起始分布在 $A$ 内已经按平衡权重分配，初值代价只看该集合在平衡中的总质量。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 单个特征方向给 $C_t=\langle f,K^t f\rangle_\pi=\theta^t$（$C_0=1$）。所以
+$$
+T\operatorname{Var}(\bar f_T)
+=1+2\sum_{t=1}^{T-1}(1-t/T)\theta^t
+\longrightarrow 1+\frac{2\theta}{1-\theta}=\frac{1+\theta}{1-\theta}.
+$$
+逐项取极限由 $2\theta^t$ 的可和上界保证。独立同方差记录的系数为 $1$；$\theta=0$ 时仍为一倍，$\theta=0.9$ 时为十九倍。$\theta=0$ 只说明这些线性读数的各个非零时间协方差为零，并未证明整个状态序列独立。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 第十章给 $\lambda_2\ge h^2/2$，而懒链的谱隙是 $\gamma=\lambda_2/2$，故 $\gamma\ge h^2/4$。将它代入式（11.4）得到步数上界
+$$
+\left\lceil\frac4{h^2}\log\frac{\sqrt{1/\pi_{\min}-1}}{2\delta}\right\rceil .
+$$
+将 $\gamma$ 误换成 $\lambda_2$，意味着使用了不属于懒链的速率；这会把该保证的未取整步数减为一半。连续热半群在首个非恒定方向上按 $e^{-t\lambda_2}$ 衰减，而一步懒游走的该方向乘子是 $1-\lambda_2/2$，两者的时间单位不应混用。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 命中右端的概率依次是 $1/4,1/2,3/4$。平均出界步数为 $2i(4-i)$，所以依次是 $6,8,6$。例如在中点，$h(2)-(\frac12h(2)+\frac14h(1)+\frac14h(3))=8-(4+6/4+6/4)=1$。在边界我们已出界，因此 $h(0)=h(4)=0$；$u(0)=0,u(4)=1$ 则把右端和左端这两种结果分别标记出来。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 写 $F(i)$ 为题给的右边，延拓为 $F(0)=F(m)=0$。$i\le j$ 时它为 $4i(m-j)/m$，$i\ge j$ 时为 $4j(m-i)/m$，两边在 $i=j$ 相同。内部除 $j$ 外二阶差分为零；$j$ 两侧的一阶斜率分别为 $4(m-j)/m$ 与 $-4j/m$，左减右正好为 $4$。因懒链的 $(I-K)$ 在内点等于负二阶差分除以四，故 $(I-K)F$ 在 $j$ 为一，其余内点为零。由边界零值和 $I-K_D$ 可逆，$F$ 就是 $G_D$ 的第 $j$ 列，确为从 $i$ 起直到出界以前访问 $j$ 的期望次数。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 唯一内点 $x$ 的所有邻居都在边界，故一次懒转移有一半留在 $x$、一半出界。于是 $\mathbb P_x(\tau_B=t)=2^{-t}$（$t=1,2,\ldots$），$\mathbb P_x(\tau_B>t)=2^{-t}$，均值为二。$K_D$ 是一阶矩阵 $(1/2)$，所以 $\lambda_D=1/2$，$G_D(x,x)=(1-1/2)^{-1}=2$。式（12.4）中的 $\pi(D)/\pi(x)$ 恰等于一，同时只有一个特征方向，故生存概率和平均时间的两个界都取等。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 无论目前在哪个内点，懒转移每步向任一个其他顶点的概率都是 $1/[2(m-1)]$。所以每步出界概率是 $p=b/[2(m-1)]$，给定已经存活的下一步存活概率仍为 $1-p$；因此 $\mathbb E_x\tau_B=p^{-1}$。$K_D$ 的各行和均为 $1-p$，常数内向量给特征值 $1-p$，最大绝对特征值又不超过最大行和，因此 $\lambda_D=p$。全图非恒定方向的 $P$ 特征值为 $-1/(m-1)$，故 $\gamma=m/[2(m-1)]$。平衡律均匀，$\pi(B)=b/m$，其积正好是 $p$。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 用命题 12.1 的幂公式，按 $\pi(\cdot\mid D)$ 平均后有
+$$
+\mathbb P_{\pi(\cdot\mid D)}(\tau_B>t)
+ =\frac{\langle\mathbf1_D,K_D^t\mathbf1_D\rangle_\pi}{\pi(D)}
+ \le(1-\lambda_D)^t.
+$$
+这里分子按谱范数至多为 $(1-\lambda_D)^t\|\mathbf1_D\|_{2,\pi}^2$，所以额外的点初值系数已消失。若尝试数是 $N_s\sim\mathrm{Poisson}(\beta s)$，条件在 $N_s=t$ 下使用这个界，再对时钟平均得到 $\mathbb E(1-\lambda_D)^{N_s}=e^{-\beta\lambda_D s}$（零次乘子取一）。对 $s\in[0,\infty)$ 积分，连续出界时间的均值至多 $1/(\beta\lambda_D)$。
+
+</div>

@@ -14,6 +14,8 @@
 6. [等号、替换与依赖类型中的传输](06_equality_substitution_and_transport.md)
 7. [合取的证明项与消去规则](07_proof_objects_and_conjunction_elimination.md)
 8. [析取的构造与分情况证明](08_logical_disjunction_and_elimination.md)
+9. [存在消去：临时见证与可计算数据](09_existential_elimination_and_witness_data.md)
+10. [可以判定、可以分情况，不是一回事](10_decidability_classical_logic_and_kripke_examples.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -26,11 +28,4 @@
 
 以《数学分析》《抽象代数》的已有定理为练习材料，随章节扩展到类型论与大型证明工程。
 
-下一批章节依学科主线安排如下。
-
-1. 集合、谓词与等价
-2. 归纳类型和结构归纳
-3. 函数、类型与依赖类型
-4. 构造逻辑和经典公理
-5. 数学库与证明重构
-6. 可检查的大型数学项目与语义审计
+第九、十章区分存在量词与见证数据，比较构造推理、有限 Kripke 模型和经典原理。后续可继续研究数学库与证明重构，再进入大型形式化项目的可检查接口和语义审计。

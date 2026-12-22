@@ -49,6 +49,16 @@
       "title": "第七章　对真解知道多少，就能保证多快"
     },
     {
+      "id": "landweber-iteration-filters-and-rates",
+      "file": "08_landweber_iteration_filters_and_rates.md",
+      "title": "第八章　不求逆，逐步改正读数，也要知道何时停"
+    },
+    {
+      "id": "landweber-discrepancy-stopping",
+      "file": "09_landweber_discrepancy_stopping.md",
+      "title": "第九章　残差够小就停，能否替代事先知道真解的光滑度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

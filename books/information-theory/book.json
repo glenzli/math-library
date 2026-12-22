@@ -44,6 +44,16 @@
       "title": "第六章　有限信道的数据处理不等式"
     },
     {
+      "id": "typical-sequences-and-entropy-rate",
+      "file": "07_typical_sequences_and_entropy_rate.md",
+      "title": "第七章　长记录的主要概率并不摊在所有可能结果上"
+    },
+    {
+      "id": "lossless-source-coding-and-kraft",
+      "file": "08_lossless_source_coding_and_kraft.md",
+      "title": "第八章　把一份无噪记录写短，少写的比特从哪里来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -493,3 +493,131 @@ $$
 因此下确界为零。由于 $\kappa>0$ 且准许曲线连续，能量为零只能发生在 $h$ 恒为零时。若 $s=0$，零曲线是唯一极小解；若 $s\ne0$，它不满足约束，下确界不能取到。这与通过壁项使 $s$ 成为自然边界坡度是两个不同的问题。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 在单层极限取 $\rho_-= \rho$、$\rho_+=0$、$\kappa=\rho g$，则
+$$
+\omega^2=(gk+(\gamma/\rho) k^3)\tanh(kd).
+$$
+由 $\tanh s=s-s^3/3+O(s^5)$（可将 $\sinh s$ 和 $\cosh s$ 的级数相除）得到
+$$
+\omega^2=gd\,k^2+\left(\frac{\gamma d}{\rho}-\frac{gd^3}{3}\right)k^4+O(k^6).
+$$
+长波时，重力项 $gk$ 比表面张力项 $(\gamma/\rho)k^3$ 少两个波数因子；两者再同乘来自有限水深的 $kd$，故 $k^2$ 主项只保留重力。有限深度与表面张力在 $k^4$ 项对频率平方的影响符号相反。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 两层深度相同，因此分母为 $(\rho_-+\rho_+)\coth(kd)$。所以
+$$
+\omega_{\mathrm{finite}}^2=\omega_{\mathrm{deep}}^2\,\tanh(kd),\qquad
+\omega_{\mathrm{deep}}^2=\frac{\kappa k+\gamma k^3}{\rho_-+\rho_+}.
+$$
+当 $kd=\tfrac12\log3$，$\tanh(kd)=(3-1)/(3+1)=1/2$。故有限深度的频率平方是深层的 $1/2$，角频率是深层的 $1/\sqrt2$；不是将频率本身除以二。有限水深提高了此模式带动的模态惯性，而不改变同一界面振幅的势能。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 令 $\omega=\sqrt{K/m}$，简谐解为 $a(t)=a_0\cos(\omega t)$，$\dot a(t)=-a_0\omega\sin(\omega t)$。所以
+$$
+E_{\mathrm{potential}}(t)=\frac{Ka_0^2}{2}\cos^2(\omega t),
+\qquad
+E_{\mathrm{kinetic}}(t)=\frac{m a_0^2\omega^2}{2}\sin^2(\omega t)
+=\frac{Ka_0^2}{2}\sin^2(\omega t).
+$$
+两者的和恒等于 $Ka_0^2/2$。一个整周期上 $\sin^2$ 和 $\cos^2$ 的平均值都为 $1/2$，两项的平均值均为 $Ka_0^2/4$。这只是给定振子在确定性轨迹上的时间平均，不是高度统计所需的 Gibbs 假设。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 相速度平方为 $c_p^2=(\kappa/k+\gamma k)/R$，由算术–几何平均不等式，
+$$
+c_p^2\ge\frac{2\sqrt{\kappa\gamma}}R ,
+$$
+等号当且仅当 $\kappa/k=\gamma k$，即 $k_c=\sqrt{\kappa/\gamma}$，故最小相速度是 $\sqrt{2\sqrt{\kappa\gamma}/R}$。$d(c_p^2)/dk=(\gamma-\kappa/k^2)/R$，所以 $c_p'<0$ 在 $k<k_c$，$c_p'>0$ 在 $k>k_c$。由 $\omega=k c_p$，有 $c_g=c_p+k c_p'$，故重力侧 $c_g<c_p$、毛细侧 $c_g>c_p$，等号只在 $k_c$。这不等同于声称群速度的最小值也在 $k_c$。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 正波数为 $k_n=2\pi n/L$，$n=1,2,\ldots$。式（6.2）中 $m(k_n)>0$，所以指数增长恰在 $\kappa+\gamma k_n^2<0$ 时发生。令
+$$
+Q=\frac{L}{2\pi}\sqrt{\frac{-\kappa}{\gamma}} .
+$$
+增长的正波数对应 $1\le n<Q$，因此有 $\max(0,\lceil Q\rceil-1)$ 个；每个带一个实余弦和一个实正弦方向，实模式数是两倍。若 $Q$ 恰为正整数，$k_Q$ 的恢复系数为零，故 $a(t)=a(0)+t\dot a(0)$，可恒定或线性变化，不是指数增长或正频率振荡。其余更大的波数振荡。负波数在实解中是正波数的共轭，不能在两组实模式之外再计入一遍。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** $N=1$ 只留下 $(\pm1,0),(0,\pm1)$ 四个格点，刚度都是 $K_1=\kappa+\gamma(2\pi/L)^2$。因此
+$$
+C_1(\boldsymbol r)=\frac{2k_{\mathrm B}T}{L^2K_1}
+  \left[\cos(2\pi r_1/L)+\cos(2\pi r_2/L)\right].
+$$
+$C_1(\boldsymbol 0)=4k_{\mathrm B}T/(L^2K_1)$，而 $C_1((L/2,0))=0$，因为两个方向的贡献一正一负。由式（7.1）高度差方差为 $8k_{\mathrm B}T/(L^2K_1)$，即单点方差的两倍。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 在一个水平周期方形上，非零模态的正弦和余弦的平方积分均为 $L^2/2$，交叉积分为零。因此 $\mathcal E=L^2K(b^2+c^2)/4$，各实振幅独立、方差为 $2k_{\mathrm B}T/(L^2K)$。复振幅 $a_{\boldsymbol n}=(b-ic)/2$，所以
+$$
+\mathbb E|a_{\boldsymbol n}|^2
+=\tfrac14(\mathbb E b^2+\mathbb E c^2)=\frac{k_{\mathrm B}T}{L^2K},
+$$
+与式（7.1）一致。另添常数高度 $a_0\in\mathbb R$ 时，它与其余模式正交，只增添 $\kappa L^2 a_0^2/2$。$\kappa>0$ 时归一化得到均值零的 Gaussian，方差 $k_{\mathrm B}T/(\kappa L^2)$；$\kappa=0$ 时，所有 $a_0$ 权重相同，不能在整条实轴上归一化。固定体积时本来就不许这个自由度改变。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** Fourier 求导在每模态引入 $i\boldsymbol k_{\boldsymbol n}$，乘积取期望后仍只有正负波数的配对留下，故
+$$
+\mathbb E|\nabla\eta(\boldsymbol 0)|^2
+ =\frac{k_{\mathrm B}T}{L^2}\sum_{\boldsymbol n\in S_N}
+     \frac{|\boldsymbol k_{\boldsymbol n}|^2}
+          {\kappa+\gamma|\boldsymbol k_{\boldsymbol n}|^2}.
+$$
+按命题 7.4 的波数网格取 Riemann 极限，等值于 $(k_{\mathrm B}T/(2\pi))\int_0^\Lambda k^3/(\kappa+\gamma k^2)\,dk$。若 $\kappa>0$，令 $v=k^2$ 积分，结果为
+$$
+\frac{k_{\mathrm B}T}{4\pi\gamma}
+ \left[\Lambda^2-\frac{\kappa}{\gamma}
+   \log\left(1+\frac{\gamma\Lambda^2}{\kappa}\right)\right].
+$$
+若 $\kappa=0$，除零波数外，每个谱项恒为 $1/\gamma$，或者直接积 $k/\gamma$，结果为 $(k_{\mathrm B}T/(4\pi\gamma))\Lambda^2$。因此坡度方差的高波数主阶是 $\Lambda^2$，比有重力时高度方差的 $\log\Lambda$ 对分辨率敏感得多。无重力的高度方差在固定 $\Lambda$ 的大面积极限已经受长波影响而发散，但坡度不受这个长波发散支配。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 把 $1-\cos u\le u^2/2$ 用在式（7.1），可得
+$$
+\mathbb E|\eta(\boldsymbol r)-\eta(\boldsymbol 0)|^2
+\le\frac{k_{\mathrm B}T}{L^2}
+\sum_{\boldsymbol n\in S_N}\frac{(\boldsymbol k_{\boldsymbol n}\cdot\boldsymbol r)^2}{K(|\boldsymbol k_{\boldsymbol n}|)}.
+$$
+混合项 $\sum k_1k_2/K$ 在反射一个坐标后变号，故为零；两对角和 $\sum k_1^2/K$ 与 $\sum k_2^2/K$ 由交换坐标相等，各等于 $\tfrac12\sum|\boldsymbol k|^2/K$。于是右侧等于 $|\boldsymbol r|^2\mathbb E|\nabla\eta(\boldsymbol 0)|^2/2$。固定 $N$ 时，逐项展开 $1-\cos u=u^2/2+O(u^4)$，只有有限项，故高度差方差等于该二次项加 $O(|\boldsymbol r|^4)$，所称主项成立。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 取 $\boldsymbol r=(L/2,0)$ 后 $\cos(\boldsymbol k_{\boldsymbol n}\cdot\boldsymbol r)=(-1)^{n_1}$。令 $S_{\mathrm{even}}(N)$、$S_{\mathrm{odd}}(N)$ 为半径 $N$ 中去掉原点的 $|\boldsymbol n|^{-2}$ 之和，按 $n_1$ 偶奇分开。协方差为
+$$
+C_N(\boldsymbol r)=\frac{k_{\mathrm B}T}{4\pi^2\gamma}
+                (S_{\mathrm{even}}(N)-S_{\mathrm{odd}}(N)).
+$$
+平移 $\boldsymbol n\mapsto \boldsymbol n+(1,0)$ 将奇格点与偶格点配对。配对时单项的差至多是 $C|\boldsymbol n|^{-3}$（除去原点附近有限项），由定理 7.3 的环计数，这些差可绝对求和。平移后在截断圆盘边缘可能有漏配，但只发生在固定厚度圆环，那里有 $O(N)$ 项、每项 $O(N^{-2})$，合计趋零；原点只需固定漏掉一项。故差值趋于一个有限数，协方差有有限极限。
+
+单点方差用的是两个和的**和**，由式（7.2）按 $(k_{\mathrm B}T/(2\pi\gamma))\log N$ 发散。因此高度差方差 $2(C_N(\boldsymbol 0)-C_N(\boldsymbol r))$ 也发散，主项为 $(k_{\mathrm B}T/(\pi\gamma))\log N$。在这个固定分隔的例子里，两点的高频协方差发生抵消，但测它们的高度差不能消掉两端各自的高频方差。
+
+</div>

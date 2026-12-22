@@ -64,6 +64,16 @@
       "title": "第十章　从一刀分图到扩散谱隙"
     },
     {
+      "id": "variation-mixing-and-autocorrelation",
+      "file": "11_variation_mixing_and_autocorrelation.md",
+      "title": "第十一章　游走何时不再记得起点，样本何时还记得彼此"
+    },
+    {
+      "id": "killed-walk-green-and-hitting-times",
+      "file": "12_killed_walk_green_and_hitting_times.md",
+      "title": "第十二章　把边界当作出口，离开之前会经过哪些点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

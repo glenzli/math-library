@@ -34,6 +34,16 @@
       "title": "第四章　剪切为什么让热纹消退得更快"
     },
     {
+      "id": "rotating-shallow-water-and-geostrophic-modes",
+      "file": "05_rotating_shallow_water_and_geostrophic_modes.md",
+      "title": "第五章　旋转的浅水：哪些量振荡，哪些量留下"
+    },
+    {
+      "id": "beta-plane-potential-vorticity-and-rossby-waves",
+      "file": "06_beta_plane_potential_vorticity_and_rossby_waves.md",
+      "title": "第六章　旋转随纬度变时：位涡怎样跑成 Rossby 波"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

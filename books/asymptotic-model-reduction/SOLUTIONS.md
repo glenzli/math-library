@@ -412,3 +412,117 @@ $$
 对每个 $x$ 成立。若 $R_{q,\varepsilon}$ 一致为 $O(\varepsilon)$，在固定 $x$ 令 $\varepsilon\downarrow0$，就有 $a k(x)+h'(x)f_0(x)=0$。因为 $a>0$，这等价于式（5.1）的 $k=g$，所以在这一类试探图中一阶改正是唯一的。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 写 $P=\begin{pmatrix}p&q\\q&r\end{pmatrix}$。矩阵方程依次给 $4r=1,\ 4q-5r=0,\ 4p-10q=1$，所以
+$$
+P=\begin{pmatrix}33/32&5/16\\5/16&1/4\end{pmatrix}.
+$$
+$p>0$、$\det P=41/256>0$，故 $P$ 正定。由 $\lambda_{\max}(P)\le\operatorname{tr}P=41/32$，可取 $\alpha=16/41$。在快时间方程 $u'=-Au$ 中，从 $u=(1,1)^{\mathsf T}$ 出发，$Au=(2,-3)^{\mathsf T}$，所以欧氏范数平方的导数为 $-2\langle u,Au\rangle=2>0$。共同度量中的衰减与这个欧氏瞬态不冲突。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** $A(x)$ 的反对称部分在 $A^{\mathsf T}+A$ 中抵消，故 $A^{\mathsf T}+A=2\operatorname{diag}(2,4)\succeq4I$，可取 $\alpha=2$。$|f|\le2$，$L_x=L_y=1$ 可由 $\sin$、$\tanh$ 的导数界得到；$h'(x)=(-\sin x,\cos x)^{\mathsf T}$，所以 $H=1$，从而 $L_0=2$。若 $z$ 解 $\dot z=\sin z+\tanh(\cos z)$、$z(0)=x_0$，定理给出
+$$
+\begin{aligned}
+\|y(t)-h(x(t))\|&\le e^{-2t/\varepsilon}\|y_0-h(x_0)\|
+       +\varepsilon(1-e^{-2t/\varepsilon}),\\
+|x(t)-z(t)|&\le\varepsilon e^{2t}\bigl(\|y_0-h(x_0)\|/2+t\bigr).
+\end{aligned}
+$$
+旋转耦合没有降低这个共同二次型给出的收缩率。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 两个矩阵的非对角部分平方为零，所以指数的展开在这一部分的一次项结束。按先 $A_1$ 再 $A_2$ 的顺序，一周期的矩阵为
+$$
+e^{-A_2}e^{-A_1}=e^{-2}\begin{pmatrix}1&c\\c&1+c^2\end{pmatrix}.
+$$
+去掉因子 $e^{-2}$ 后，迹是 $2+c^2$，行列式为 $1$，故较大的特征值是 $(2+c^2+c\sqrt{c^2+4})/2=(c+\sqrt{c^2+4})^2/4$。它随 $c>0$ 严格增加，在 $c=e-e^{-1}$ 时等于 $e^2$，所以所求范围为 $c>e-e^{-1}$。此时沿相应特征方向每个周期增长，而各 $A_i$ 的两个特征值都是 $1$。这反驳的是“逐个稳定就能在任意切换下衰减”，不是式（6.2）：若存在共同的 $P,\alpha$，把引理 6.2 的估计在两段上相乘，就会给出一周期范数不超过 $e^{-2\alpha}<1$，与增长矛盾。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 快解为 $y(t)=e^{-At/\varepsilon}y_0$。利用 $\int_0^t e^{-As/\varepsilon}ds=\varepsilon A^{-1}(I-e^{-At/\varepsilon})$，
+$$
+x(t)=x_0+\varepsilon b^{\mathsf T}A^{-1}(I-e^{-At/\varepsilon})y_0.
+$$
+慢约化解是 $z(t)=x_0$。对固定 $t>0$，矩阵指数按命题 6.4 的度量趋零，所以 $(x(t)-z(t))/\varepsilon\to b^{\mathsf T}A^{-1}y_0$。当右侧非零且数据固定时，真实误差不能比一阶小；若它是零，误差只剩 $\varepsilon$ 倍的指数小尾项。即使 $y_0\ne0$，快偏差在慢速度所能读到的方向上也可能彼此抵消。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** $x(t)=t$，故在 $0\le t\le1$ 时有 $\varepsilon\dot y=-t^2y$，从而 $y(t)=\exp(-t^3/(3\varepsilon))$。对 $0<\varepsilon\le1/3$，首次达到 $e^{-1}$ 的时间为 $(3\varepsilon)^{1/3}\le1$。它与 $\varepsilon$ 的比是 $3^{1/3}\varepsilon^{-2/3}$，会趋于无穷。这不是系数太大或无界造成的，而是起点的回复率为零，式（6.2）没有可能取统一的正下界 $\alpha$；正是这个下界在定理中给出了 $\varepsilon$ 级的层厚。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 快解为 $y=d e^{-t/\varepsilon}$，$F_\varepsilon=0$，冻结驱动是 $k(s)=d^2e^{-2s}/(1+d^2e^{-2s})$。由于
+$$
+\frac{d}{ds}\log(1+d^2e^{-2s})=-2k(s),
+$$
+可得 $\Delta=\tfrac12\log(1+d^2)$、$B(s)=\tfrac12\log(1+d^2e^{-2s})$，精确慢解为
+$$
+x(t)=x_0+\frac{\varepsilon}{2}\log\frac{1+d^2}{1+d^2e^{-2t/\varepsilon}}.
+$$
+这里 $D_y f(x,0)=0$，但当 $d\ne0$ 时 $\Delta>0$。固定的非零层幅持续时间虽短，整个非线性驱动在快时间上的积分是常数量级，故在慢时间上确实有一阶位移。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** $h=0$，所以 $g=0$、$F_\varepsilon(x)=\ell x$，且 $\Delta=b^{\mathsf T}A^{-1}y_0$、$B(s)=b^{\mathsf T}A^{-1}e^{-As}y_0$。利用 $y(t)=e^{-At/\varepsilon}y_0$ 和慢方程的积分因子，直接得到
+$$
+x(t)=e^{\ell t}x_0+\varepsilon b^{\mathsf T}(A+\varepsilon\ell I)^{-1}
+                  (e^{\ell t}I-e^{-At/\varepsilon})y_0.
+$$
+这里 $(A+\varepsilon\ell I)^{-1}$ 存在，由命题 6.4 的 $P$ 与 $\ell\ge0$，且它的 $P$ 算子范数不超过 $1/\alpha$。复合近似的公式只需将上述逆矩阵换为 $A^{-1}$。由
+$$
+(A+\varepsilon\ell I)^{-1}-A^{-1}
+=-\varepsilon\ell(A+\varepsilon\ell I)^{-1}A^{-1},
+$$
+逆矩阵的误差是 $O(\varepsilon)$。固定时窗里 $e^{\ell t}I-e^{-At/\varepsilon}$ 有界，因此原式与复合式相差 $O_T(\varepsilon^2)$。这证明不要求 $f$ 全局有界；它只针对这一可独立求解的线性模型。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 因为 $Dh=0$，$g=0,\ F_\varepsilon=1$。令 $a_0=2+\sin x_0\ge1$，冻结后的快偏差是 $d e^{-a_0 s}$，驱动为 $k(s)=d e^{-a_0s}/(1+d^2e^{-2a_0s})$。从 $\frac{d}{ds}\arctan(d e^{-a_0s})=-a_0 k(s)$ 得
+$$
+\Delta=\frac{\arctan d}{a_0},\qquad
+X_{\mathrm{c}}(t)=x_0+t+\frac{\varepsilon}{a_0}
+              \bigl(\arctan d-\arctan(d e^{-a_0t/\varepsilon})\bigr).
+$$
+故 $X_{\mathrm{c}}(0)=x_0$，且 $\dot X_{\mathrm{c}}(0)=1+d/(1+d^2)$，与原系统两项都吻合。只取修正外解 $Z(t)=x_0+\varepsilon\Delta+t$，则初值和初速度对一般非零 $d$ 都不同；外解的精度适用于初始层已消退之后。这里 $A$ 随 $x$ 变化，复合式一般不等于精确解。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** $f_0(x)=\sin x$，$g(x)=-\tfrac12\sin x$，所以 $F_\varepsilon(x)=\sin x-\tfrac{\varepsilon}{2}\cos x\sin x$。在 $x_0=0$ 冻结时，$h_0=0$、$d_0=\pi/2$，故 $k(s)=\sin((\pi/2)e^{-2s})$。用 $u=(\pi/2)e^{-2s}$ 换元得
+$$
+\Delta=\frac12\int_0^{\pi/2}\frac{\sin u}{u}\,du ,
+$$
+在 $u=0$ 用连续值 $1$。严格凹性使 $\sin u>2u/\pi$ 在 $0<u<\pi/2$ 成立，且同一区间有 $\sin u<u$。分别积分即得 $1/2<\Delta<\pi/4$。若直接按小偏差线性化，得到的是上界 $\pi/4$，不是本例实际的位移系数。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 由 $P$ 范数中的冻结收缩性，$\|k(s)\|\le L_y\|d_0\|_P e^{-\alpha s}$，故 $\Delta$ 和 $B(s)$ 都是 $O(\varepsilon)$，一致于 $s\ge0$。乘上 $\varepsilon$ 后，改起点和尾项均只有二阶。令 $Z_0$ 解同一个修正慢方程，但从 $x_0$ 启动，则 $\|Z-Z_0\|\le e^{LT}\varepsilon\|\Delta\|=O_T(\varepsilon^2)$。定理 7.1 于是给 $\sup_{0\le t\le T}\|x(t)-Z_0(t)\|=O_T(\varepsilon^2)$。
+
+快跟踪要检查 $w(0)=y_0-q_\varepsilon(x_0)$。若 $y_0=h(x_0)$，则 $w(0)=-\varepsilon g(x_0)$，一般只是一阶；若按修正图准备到 $O(\varepsilon^2)$，则 $w(0)$ 已是二阶。保留式（7.6）推导中的初值因子，可写成 $\|w(t)\|_P\le e^{-\alpha t/(2\varepsilon)}\|w(0)\|_P+C\varepsilon^2$。故后者从起点就是二阶，而前者一般要等到 $t\ge (2\varepsilon/\alpha)\log(1/\varepsilon)$ 才能保证同阶。因 $q_\varepsilon$ 有统一 Lipschitz 界，改为与 $q_\varepsilon(Z_0(t))$ 比较也保持上述结论。
+
+</div>

@@ -506,3 +506,139 @@ $$
 它在每个有限区间上绝对连续，且至多线性增长。对每个 $s>0$，$e^{-st}(1+t)$ 可积，所以它虽不有界，却满足定义 5.4 的绝对收敛条件。直接变换得到上面的 $\widehat J(s)$，与 $\widehat G(s)$ 相乘可核对 $s^2\widehat G(s)\widehat J(s)=1$。因此命题 5.7 仍然适用，这条无界曲线确实是配对柔量。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 令 $G_0=h+g$、$b=ah/G_0$。变换为 $M(z)=G_0(z+b)/(z+a)$，于是
+$$
+J_h(t)=\frac1{G_0}
+ +\left(\frac1h-\frac1{G_0}\right)(1-e^{-bt})
+=\frac1{G_0}+\frac{ag}{G_0^2}\int_0^t e^{-bu}\,du .
+$$
+最后一步用到了 $b(1/h-1/G_0)=ag/G_0^2$。对 $t\in[0,T]$，有
+$$
+0\le t-\int_0^t e^{-bu}\,du=\int_0^t(1-e^{-bu})\,du\le bT^2/2 .
+$$
+因 $b\to0,G_0\to g$、$ag/G_0^2\to a/g$，故 $J_h(t)\to 1/g+(a/g)t$ 在 $[0,T]$ 上一致。纯 Maxwell 元件的弹簧柔量为 $1/g$、黏壶黏度为 $g/a$，这个线性项正好是后一元件在单位应力下的伸长。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 变换乘数与其倒数分别是
+$$
+C(z)=\frac12+\frac1{z+1}+\frac1{z+4}
+ =\frac{(z+2)(z+7)}{2(z+1)(z+4)},\qquad
+M(z)=\frac{2(z+1)(z+4)}{(z+2)(z+7)}.
+$$
+$M$ 在 $-2$ 的留数是 $-4/5$，在 $-7$ 的留数是 $-36/5$。因为模量的指数对应留数 $-a_jg_j$，正系数分别为 $2/5,36/35$。又 $M(0)=4/7$，所以
+$$
+G(t)=\frac47+\frac25 e^{-2t}+\frac{36}{35}e^{-7t}.
+$$
+在两端，$G(0)=2=1/J(0)$、$G_\infty=4/7=1/J(\infty)$；速率满足 $1<2<4<7$。变换乘积等于一，因此不只是端点一致，这两条核对整个历史都互逆。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 通分得
+$$
+M(z)=\frac{8z}{z+2}+\frac{6z}{z+9}
+     =\frac{14z(z+6)}{(z+2)(z+9)},\qquad
+\frac1{M(z)}=\frac1{14}+\frac{3}{14z}+\frac1{7(z+6)}.
+$$
+于是
+$$
+J(t)=\frac1{14}+\frac3{14}t+\frac1{42}(1-e^{-6t}).
+$$
+零极点给线性项，另一个速率 $6$ 夹在 $2$ 与 $9$ 之间。积分 $\int_0^\infty G(t)\,dt=8/2+6/9=14/3$，倒数为 $3/14$，确与线性增长率相同；这一步也可由 $M'(0)=\int_0^\infty G$ 读出，无需计算另一个留数。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 当 $z\to+\infty$，记 $L=\sum_j a_jg_j$，由有限个分式展开得 $M(z)=G_0-L/z+O(z^{-2})$，取倒数便是 $1/G_0+(L/G_0^2)/z+O(z^{-2})$。而将定理 6.2 的倒数部分分式展开，$z^{-1}$ 的系数为 $\sum_j r_j$，两者相同。若 $G_\infty>0$，由极点、根和首项系数，
+$$
+M(z)=G_0\prod_{j=1}^n\frac{z+b_j}{z+a_j}.
+$$
+代入 $z=0$ 得 $G_\infty/G_0=\prod_j b_j/a_j$。若 $n=0$，空和为零、空积为一，此时 $G_0=G_\infty$，两式都成立。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 写 $M_h(z)=h+Q(z)$，$Q(z)=\sum_j g_j z/(z+a_j)$。每根位于同一个由极点分开的区间内，且 $Q$ 在该区间严格递增。提高 $h$ 时，要使 $Q(-b_j)=-h$，就须把 $-b_j$ 向左移，故 $b_j$ 严格增加。由 $Q'(-b_j)>0$ 可用一元反函数定理，对 $h+Q(-b_j(h))=0$ 求导得到
+$$
+b_j'(h)=\frac1{Q'(-b_j(h))}=\frac1{M'_h(-b_j(h))}.
+$$
+随 $h\to\infty$，$Q(-b_j(h))\to-\infty$，不能在区间内部趋于有限值，故只能趋于该区间左端的极点 $-a_j$，即 $b_j(h)\to a_j$。反之当 $h\downarrow0$，$-b_1(h)$ 向右、始终在 $(-a_1,0)$；任取 $h_0>0$，对 $h\le h_0$ 它位于避开极点的闭区间 $[-b_1(h_0),0]$。取极限得 $Q(-\lim b_1(h))=0$，而这个区间内 $Q$ 严格递增且 $Q(0)=0$，故 $b_1(h)\to0$。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 令 $r=e^{-aT}$、$q=gv/a$。从积分因子方程得到
+$$
+\sigma_1(t)=q(1-e^{-at})\quad(0\le t\le T),\qquad
+\sigma_1(T+u)=q[-1+(2-r)e^{-au}]\quad(0\le u\le T).
+$$
+后半段初值为 $q(1-r)$，与前一段接合。第一段功为 $qv[T-(1-r)/a]$，第二段功为 $qv[T-(2-r)(1-r)/a]$，所以
+$$
+W=\frac{gv^2}{a}\left[2T-\frac{3-4r+r^2}{a}\right].
+$$
+结束应力为 $q[-1+(2-r)r]=-q(1-r)^2$，故余下支路储能是 $g v^2(1-r)^4/(2a^2)$。应变的起点和终点都是零，平衡弹簧两端储能均为零，因而它既没有循环净功，也没有结束时的储能；另有些支路储能尚未在循环结束前耗散。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 解 $\dot\sigma_1+\sigma_1=1$、$\sigma_1(0)=-1$ 得 $\sigma_1(t)=1-2e^{-t}$。因无平衡弹簧，且 $\dot\varepsilon=1$，总功是
+$$
+W=T-2(1-e^{-T})=\log(4/3)-\frac12<0.
+$$
+不等式也可直接从 $\sigma_1(t)\le-1/2$（$0\le t\le T$）看出。初始和终止的储能分别为 $1/2$、$1/8$，因此式（7.1）给 $\int_0^T\mathcal D\,dt=W+3/8=\log(4/3)-1/8>0$（它等于 $\int_0^T(1-2e^{-t})^2\,dt$）。负的外界输入来自支路释放初始储能，不是负耗散。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 两个频率为 $1,2$，公共周期 $P=2\pi$。由损耗公式，
+$$
+E''(1)=1+\frac85=\frac{13}5,\qquad
+E''(2)=\frac45+2=\frac{14}5 .
+$$
+命题 7.3 给
+$$
+W=\pi\left(\frac{13}5+2\cdot\frac{14}5\cdot\frac14\right)=4\pi .
+$$
+把 $G_\infty$ 加倍时应力的同相部分改变，功率曲线也会变，但各频率的损耗模量及周期净功不变。额外的平衡弹簧项在周期积分中为一个储能全导数，两个端点相同而抵消。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 对 $\omega>0$，
+$$
+E''(\omega)=\omega\left[\frac{\beta}{1+\omega^2}-\frac2{4+\omega^2}\right].
+$$
+所以每个正频率损耗都非负，等价于 $\beta\ge \sup_{\omega>0}2(1+\omega^2)/(4+\omega^2)=2$。这个上确界由趋于无穷的频率逼近，且对任何有限频率比值小于 $2$。定理 7.4 将该逐频率条件与所有紧支撑应变历史的净功非负等同。若 $\beta=2$，则
+$$
+G''(t)=2e^{-t}-4e^{-2t}<0\qquad(0<t<\log 2).
+$$
+任何有限正 Maxwell 谱的二阶导数都等于 $\sum_j a_j^2g_j e^{-a_jt}\ge0$，所以不可能与这条曲线相同。这个例子区分了净功检验与逐支路可由正元件实现。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 直接对单支路的 $E''(\omega)/\omega=g a/(a^2+\omega^2)$ 积分，频带面积为
+$$
+g\bigl(\arctan(\omega_2/a)-\arctan(\omega_1/a)\bigr).
+$$
+全谱面积为 $\pi g/2$。对所给对称频带，因 $\arctan(1/\kappa)=\pi/2-\arctan\kappa$，要得到 $\pi g/4$ 就须有 $2\arctan\kappa-\pi/2=\pi/4$，即 $\arctan\kappa=3\pi/8$。因此 $\kappa=\tan(3\pi/8)=1+\sqrt2$，与峰位置 $a$ 及强度 $g$ 无关。
+
+</div>

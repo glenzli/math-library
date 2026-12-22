@@ -54,6 +54,16 @@
       "title": "第八章　从二面体着色到无标号图的循环指标"
     },
     {
+      "id": "weighted-motzkin-paths-and-formal-continued-fractions",
+      "file": "09_weighted_motzkin_paths_and_formal_continued_fractions.md",
+      "title": "第九章　带权 Motzkin 路径与形式连分式"
+    },
+    {
+      "id": "hankel-moment-factors-and-orthogonal-polynomials",
+      "file": "10_hankel_moment_factors_and_orthogonal_polynomials.md",
+      "title": "第十章　从路径中点分解 Hankel 矩阵"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

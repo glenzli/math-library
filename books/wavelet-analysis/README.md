@@ -10,6 +10,8 @@
 2. [从局部平均到区间上的 Haar 基](02_dyadic_averages_and_continuous_haar_basis.md)
 3. [整条实线上的 Haar 多分辨率](03_real_line_multiresolution_haar.md)
 4. [两个短滤波器怎样做到完全重建](04_finite_orthogonal_filter_banks.md)
+5. [有限小波怎样处理边界，怎样只留几项](05_periodic_finite_wavelets_and_sparse_approximation.md)
+6. [小波阈值怎样把噪声和细节分开](06_orthogonal_wavelet_thresholding_and_risk.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -17,4 +19,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-有限和区间上的 Haar 变换已经建立。可继续读尺度函数与多分辨率分析，比较 Haar 的分段常值近似和更平滑的小波基。
+第五章区分周期边界与真实接缝，给出正交变换的最佳少项逼近。第六章在有限高斯观测中分析软硬阈值和误差；连续光滑小波的构造仍是另外的问题。

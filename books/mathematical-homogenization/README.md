@@ -12,14 +12,13 @@
 4. [连续周期胞中的变分正确子与通量界](04_continuous_periodic_cell_and_dual_energy.md)
 5. [从单胞到整块介质：振荡检验函数](05_periodic_elliptic_limit_and_oscillating_tests.md)
 
+6. [周期展开与双尺度紧性](06_periodic_unfolding_and_two_scale_compactness.md)
+7. [双尺度梯度分解与强正确子](07_two_scale_gradient_decomposition_and_strong_correctors.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
-
-1. 多尺度收敛
-2. 胞元问题
-3. 非周期介质
+第六章展开周期小胞、证明双尺度紧性；第七章由梯度分解得到胞方程与全局强正确子。接下来可研究被边界截断的小胞，以及不具严格周期的介质。

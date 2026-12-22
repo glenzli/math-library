@@ -34,6 +34,16 @@
       "title": "第四章　相对名次与经典秘书问题"
     },
     {
+      "id": "continuous-stopping-and-dyadic-approximation",
+      "file": "05_continuous_stopping_and_dyadic_approximation.md",
+      "title": "第五章　连续时间能停在哪一刻：用网格逼近"
+    },
+    {
+      "id": "brownian-first-passage-and-threshold-verification",
+      "file": "06_brownian_first_passage_and_threshold_verification.md",
+      "title": "第六章　布朗运动的首达与最优停止阈值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

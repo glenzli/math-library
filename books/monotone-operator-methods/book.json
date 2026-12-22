@@ -39,6 +39,16 @@
       "title": "第五章　前向一步，后向一步"
     },
     {
+      "id": "douglas-rachford-splitting",
+      "file": "06_douglas_rachford_splitting.md",
+      "title": "第六章　两个预解算子怎样合成一次分裂"
+    },
+    {
+      "id": "subspace-angles-and-relaxation",
+      "file": "07_subspace_angles_and_relaxation.md",
+      "title": "第七章　子空间夹角决定分裂收敛速度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

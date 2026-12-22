@@ -49,6 +49,16 @@
       "title": "第七章　热带折线上的点怎样提升回代数曲线"
     },
     {
+      "id": "plane-tropical-skeletons-and-genus",
+      "file": "08_plane_tropical_skeletons_and_genus.md",
+      "title": "第八章　平面热带曲线的有界骨架与亏格"
+    },
+    {
+      "id": "unimodular-subdivisions-pick-and-smoothness",
+      "file": "09_unimodular_subdivisions_pick_and_smoothness.md",
+      "title": "第九章　单模细分、Pick 公式与平面光滑性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

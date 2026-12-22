@@ -49,6 +49,16 @@
       "title": "第七章　加法关系为什么还需要正则性"
     },
     {
+      "id": "discrete-euler-lagrange-and-boundary-terms",
+      "file": "08_discrete_euler_lagrange_and_boundary_terms.md",
+      "title": "第八章　离散 Euler–Lagrange 方程与边界项"
+    },
+    {
+      "id": "scalar-iterations-fixed-points-and-two-cycles",
+      "file": "09_scalar_iterations_fixed_points_and_two_cycles.md",
+      "title": "第九章　一维迭代何时停在固定点，何时来回摆"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

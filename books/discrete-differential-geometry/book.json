@@ -49,6 +49,16 @@
       "title": "第七章　Delaunay 翻边与离散最大值原理"
     },
     {
+      "id": "area-variation-and-discrete-mean-curvature",
+      "file": "08_area_variation_and_discrete_mean_curvature.md",
+      "title": "第八章　三角面面积的一阶变分与平均曲率"
+    },
+    {
+      "id": "vertex-scaling-and-curvature-jacobian",
+      "file": "09_vertex_scaling_and_curvature_jacobian.md",
+      "title": "第九章　顶点缩放怎样改变角缺失"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

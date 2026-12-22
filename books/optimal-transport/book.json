@@ -49,6 +49,16 @@
       "title": "第七章　Wasserstein 距离怎样读出弱收敛"
     },
     {
+      "id": "real-line-quantiles-and-wp",
+      "file": "08_real_line_quantiles_and_wp.md",
+      "title": "第八章　实线上的概率质量如何按分位数配对"
+    },
+    {
+      "id": "wp-weak-convergence-and-moment-tails",
+      "file": "09_wp_weak_convergence_and_moment_tails.md",
+      "title": "第九章　很少的质量跑得很远，为什么还能挡住收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

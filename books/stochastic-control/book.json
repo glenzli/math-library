@@ -34,6 +34,16 @@
       "title": "第四章　没有折扣时，怎样比较两张维护动作表"
     },
     {
+      "id": "partial-observation-and-belief-state",
+      "file": "05_partial_observation_and_belief_state.md",
+      "title": "第五章　看不见状态时，用后验概率做决策"
+    },
+    {
+      "id": "policy-trees-alpha-vectors-and-belief-error",
+      "file": "06_policy_trees_alpha_vectors_and_belief_error.md",
+      "title": "第六章　概率表上画出成本：策略树、剪枝与网格误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

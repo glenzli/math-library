@@ -11,6 +11,8 @@
 3. [几个简单弹簧和黏壶怎样留下多段松弛](03_maxwell_spectrum_relaxation.md)
 4. [材料在恒定应力下怎样一点点伸长](04_kelvin_spectrum_creep.md)
 5. [同一材料的两场实验，在变换域里怎样互相校验](05_relaxation_creep_transform_reciprocity.md)
+6. [松弛与蠕变的时间尺度为什么交错](06_interlacing_relaxation_and_creep_spectra.md)
+7. [哪些拉伸功存得住，哪些只能变成热](07_energy_balance_and_spectral_passivity.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第六章从变换域互逆推出有限正谱速率交错；第七章把任意加载的能量账本与频率损耗联系起来。

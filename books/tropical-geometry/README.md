@@ -14,6 +14,8 @@
 
 6. [两条曲线重合时，重数落到哪里](06_stable_intersections_and_local_mixed_area.md)
 7. [热带折线上的点怎样提升回代数曲线](07_puiseux_valuations_and_initial_form_lifting.md)
+8. [平面热带曲线的有界骨架与亏格](08_plane_tropical_skeletons_and_genus.md)
+9. [单模细分、Pick 公式与平面光滑性](09_unimodular_subdivisions_pick_and_smoothness.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-接下来可以研究首项有重根时何以仍能作 Puiseux 提升，以及为何适当改变代数方程的系数能实现非横交位置的稳定重数。
+第八章用有界骨架和 Newton 细分计亏格、分辨边界权重；第九章证明 Pick 公式，以正则单模剖分实现光滑的最大亏格。沿第七章另可研究首项有重根时的 Puiseux 提升，以及适当改变代数方程的系数时怎样实现非横交位置的稳定重数。

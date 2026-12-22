@@ -10,6 +10,8 @@
 2. [平流扩散方程与移动坐标](02_advection_diffusion_and_moving_frames.md)
 3. [流动坐标怎样改写体积与密度](03_flow_maps_and_material_conservation.md)
 4. [剪切为什么让热纹消退得更快](04_linear_shear_and_diffusive_decay.md)
+5. [旋转的浅水：哪些量振荡，哪些量留下](05_rotating_shallow_water_and_geostrophic_modes.md)
+6. [旋转随纬度变时：位涡怎样跑成 Rossby 波](06_beta_plane_potential_vorticity_and_rossby_waves.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -17,7 +19,9 @@
 
 与流体力学的连续性方程、PDE 的热模型和测度积分并读。
 
-下一批章节依学科主线安排如下。
+第五章用线性旋转浅水方程区分平衡与惯性重力振荡；第六章从背景旋转梯度引出位涡慢模型和 Rossby 波。
+
+按以下方向继续扩展；单层线性旋转是其中一个已落实的起点。
 
 1. 有限体积守恒的概念模型
 2. 旋转坐标与理想地球流体

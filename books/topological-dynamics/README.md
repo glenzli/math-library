@@ -18,6 +18,9 @@
 9. [符号熵与变分原理](09_symbolic_entropy_and_variational_principle.md)
 10. [Parry 测度与最大熵的唯一性](10_parry_measure_and_unique_maximum_entropy.md)
 
+11. [圆周同胚的旋转数与周期轨道](11_circle_rotation_number_and_periodic_orbits.md)
+12. [无理旋转的半共轭与 Denjoy 构造](12_irrational_circle_semiconjugacy_and_denjoy_blowup.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -25,3 +28,5 @@
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
 第七、八章从无理旋转构造 Sturmian 子移位，先找有界回返，再精确读出各字块的频率。第九章从字块熵证明有限字母子移位的变分原理，第十章用 Parry 测度刻画原始一步移位的最大熵。后续可讨论一般因子上的测度提升、间断编码与非唯一最大熵的例子。
+
+第十一、十二章转向圆周同胚，证明旋转数的周期判据以及无理情形的半共轭、唯一遍历，并构造带游荡区间的例子。

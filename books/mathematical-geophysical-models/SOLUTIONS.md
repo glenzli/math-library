@@ -316,3 +316,120 @@ $$
 在任意给定的 $y$，沿周期坐标都可以选到 $|\sin(x-ty)|=1$；故最大梯度长度为 $\sqrt{1+t^2}e^{-\kappa(t+t^3/3)}$。初始值为 $1$，时刻 $1$ 为 $\sqrt2 e^{-4\kappa/3}$，严格大于 $1$ 当且仅当 $0<\kappa<(3/8)\log2$。振幅却为 $e^{-4\kappa/3}<1$。振幅度量冷热相差多少，梯度还受条带之间距离的影响。这条无限平面波本身不在柱面 $L^2$ 中，不能直接代入能量等式 (4.8)。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 因 $H$ 是常数，代入并除以 $\epsilon$ 后得到
+$$
+W_t+fJW+\epsilon(W\cdot\nabla)W=-g\nabla\eta,\qquad
+\eta_t+H\operatorname{div}W+\epsilon\operatorname{div}(\eta W)=0.
+$$
+舍去的是 $\epsilon(W\cdot\nabla)W$ 和 $\epsilon\operatorname{div}(\eta W)$。例如在一个固定时间窗和区域内，若 $\eta,W$ 及其一阶空间导数都由与 $\epsilon$ 无关的常数统一有界，两项便逐点一致为 $O(\epsilon)$，从而给出未知量为 $(W,\eta)$ 的一次模型。这个代数计算确定线性项，不自动给出非线性解与线性解的长时间接近误差。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 空间均匀时所有空间导数均为零，故 $\eta(t)=h_0$，$u'=fv$、$v'=-fu$。解是
+$$
+u(t)=u_0\cos(ft)+v_0\sin(ft),\qquad
+v(t)=v_0\cos(ft)-u_0\sin(ft).
+$$
+两者平方相加等于 $u_0^2+v_0^2$。$f\ne0$ 时 (5.3) 的静止部分为 $U_{\rm b}=0,\eta_{\rm b}=h_0$，剩下整个旋转的均匀速度是位涡为零的波部分。这里没有水平水面坡度，速度仍因旋转项改变朝向。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 记 $\Omega^2=f^2+c^2k^2$、$b=f^2/\Omega^2$。由 (5.3)，平衡高度为 $b\eta_0$，波高度起于 $(1-b)\eta_0$，且初始高度时间导数为零（总速度初始为零，平衡部分无时间导数）。由 $\eta_{tt}=c^2\Delta\eta-Hf\zeta$ 和波部分的 $\zeta_{\rm w}=f\eta_{\rm w}/H$，可知波高度随单一余弦频率 $\Omega$ 振荡。因此
+$$
+\eta(t,x,y)=\eta_0(x,y)\bigl[b+(1-b)\cos(\Omega t)\bigr].
+$$
+平衡高度振幅比例为 $b$。初始能量只有势能 $g\int\eta_0^2/2$。平衡速度 $U_{\rm b}=(g/f)J\nabla(b\eta_0)$，有 $\int|\nabla\eta_0|^2=k^2\int\eta_0^2$，故平衡能量比例是
+$$
+b^2\left(1+\frac{gH k^2}{f^2}\right)=b.
+$$
+这次相同的比例来自平衡速度的动能与高度项配合；只看平衡势能，则比例是 $b^2$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 取
+$$
+U_{\mathrm b}=\frac gf J\nabla\eta_0,\qquad
+U_{\mathrm w}=-\frac{f}{H|\xi|^2}J\nabla\eta_0.
+$$
+两者都只用与 $\eta_0$ 相同的波数，且散度为零。前一个满足 $fJU_{\mathrm b}=-g\nabla\eta_0$，所以为平衡初态；其旋度是 $(g/f)\Delta\eta_0=-(g/f)|\xi|^2\eta_0$。后一个的旋度是 $-f\Delta\eta_0/(H|\xi|^2)=f\eta_0/H$，正好使 $q_{\rm w}=0$，于是高度非零却没有平衡部分。两者共同说明，高度相同并不能单独决定哪个部分会平衡而不动。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** $J\nabla\cos x=(0,-\sin x)$，所以两个初始速度都散度为零，$\eta_t=-H\operatorname{div}U$ 都给初始 $\eta_t=0$。但 $\operatorname{div}(JU)=-\zeta$，从动量方程再求一次导数得到 $\eta_{tt}=gH\Delta\eta-Hf\zeta$。第一个初值的初始 $\zeta=0$，故 $\eta_{tt}(0)=0$；第二个的 $\zeta=\partial_x(-\sin x)=-\cos x$，故 $\eta_{tt}(0)=Hf\cos x$。初始散度看不见后一项旋转速度的涡量；旋转耦合会在后续时间把它送进高度的演化。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 在 $(2,1)$，分母 $D=4+1+1=6$。式 (6.3) 给 $\omega=-\beta/3$，固定 $y$ 的横向相速是 $\omega/k=-\beta/6$；式 (6.5) 给
+$$
+v_{\mathrm g}=\left(\frac{\beta}{18},\frac{\beta}{9}\right).
+$$
+因此条纹过固定纬线时沿 $x$ 向西，窄波包沿 $x$ 则向东。一般 $\beta>0$ 时，由式 (6.5) 知横向群速度在 $k^2=\ell^2+a$ 时为零；若要求是该周期域上的波数，还要令 $(k,\ell)\in(2\pi/L)\mathbb Z^2$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 对 $f(y)JU=(-fv,fu)$ 取旋度得到 $f(y)(\partial_xu+\partial_yv)+f'(y)v$。故 $\zeta_t+f(y)\operatorname{div}U+f'(y)v=0$。由 $\eta_t=-H\operatorname{div}U$，消去散度得到
+$$
+\left(\zeta-\frac{f(y)}H\eta\right)_t+f'(y)v=0 .
+$$
+当 $f(y)=f_0+\beta y$，原括号的时间导数比常值括号的时间导数多了 $-(\beta y/H)\eta_t$。用常值诊断替换就是丢弃这项，并不是它在变系数方程中精确为零。$\beta v$ 却来自旋度中的 $f'$，它在慢模型中作为驱动项保留。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 对 $(k,0)$，令 $\omega_k=-\beta k/(k^2+a)$；对 $(0,\ell)$，频率为零。因此
+$$
+\begin{aligned}
+\psi(t,x,y)&=A\cos(kx-\omega_k t)+B\cos(\ell y),\\
+q(t,x,y)&=-(k^2+a)A\cos(kx-\omega_k t)-(\ell^2+a)B\cos(\ell y).
+\end{aligned}
+$$
+第二支只沿南北变化，$\partial_x$ 看不见它，因此不传播。第一支的横向相速为 $\omega_k/k=-\beta/(k^2+a)$，在 $\beta>0$ 时向西，无论波数 $k$ 取正还是取负。若其中一支的振幅为零，当然没有那一支可供观察。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 对波数 $\xi$，记 $D_\xi=|\xi|^2+a$。由周期指数的正交性（两个式子有共同的归一化体积因子）得
+$$
+\frac{Z}{E_{\mathrm{bal}}}
+=\frac{\sum_\xi D_\xi^2|\widehat\psi(\xi)|^2}
+       {\sum_\xi D_\xi|\widehat\psi(\xi)|^2}.
+$$
+因初值非零且 $D_\xi>0$，分母为正。这是以 $D_\xi|\widehat\psi(\xi)|^2$ 为权的 $D_\xi$ 平均，故在 $a+m^2$ 与 $a+M^2$ 之间。要取左端等号，每个非零系数都必须位于 $|\xi|=m$ 的圆上；右端则都须位于 $|\xi|=M$ 的圆上（若对应的圆无允许波数，则这个等号无法达到）。一般多个不同模长的波数都出现，结果减去 $a$ 是多个波数平方的加权平均，不等同于选中了某个单独模式。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 记 $\omega_1=\omega(k,0)$、$\omega_2=\omega(k+\delta,0)$。两式相加得到
+$$
+2e^{i[(k+\delta/2)x-(\omega_1+\omega_2)t/2]}
+\cos\left(\frac{\delta x-(\omega_2-\omega_1)t}{2}\right).
+$$
+包住快条纹的拍频因子以 $(\omega_2-\omega_1)/\delta$ 的速度移动。由 $\omega(k',0)=-\beta k'/(1+(k')^2)$，差商为
+$$
+\frac{\beta[k(k+\delta)-1]}{(1+k^2)(1+(k+\delta)^2)}.
+$$
+在 $k=2,\delta>0,\beta>0$ 时分子为正，故拍频向东。令 $\delta\downarrow0$ 得 $3\beta/25$，正是 (6.5) 在 $(2,0)$ 的横向群速度。每个载波自己的相速仍为负。
+
+</div>

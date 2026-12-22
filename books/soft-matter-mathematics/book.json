@@ -39,6 +39,16 @@
       "title": "第五章　有重力的液面为什么离开壁面后会变平"
     },
     {
+      "id": "capillary-gravity-dispersion",
+      "file": "06_capillary_gravity_dispersion.md",
+      "title": "第六章　液面的波长怎样决定重力与表面张力谁占上风"
+    },
+    {
+      "id": "thermal-capillary-fluctuations",
+      "file": "07_thermal_capillary_fluctuations.md",
+      "title": "第七章　平液面为什么仍然粗糙"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

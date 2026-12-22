@@ -11,6 +11,8 @@
 3. [近端一步究竟减少了多少凸目标](03_proximal_descent_convex.md)
 4. [极大单调与 Minty 满射定理](04_minty_surjectivity.md)
 5. [前向一步，后向一步](05_forward_backward_splitting.md)
+6. [两个预解算子怎样合成一次分裂](06_douglas_rachford_splitting.md)
+7. [子空间夹角决定分裂收敛速度](07_subspace_angles_and_relaxation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第二章把 Minty 满射用作经典输入，第四章给出完整证明并用它处理投影。第五章将显式梯度步和隐式预解步合在一起，证明固定步长下的收敛。后续可从两个预解算子的组合进入 Douglas–Rachford 分裂。
+第二章把 Minty 满射用作经典输入，第四章给出完整证明并用它处理投影。第五章将显式梯度步和隐式预解步合在一起，证明固定步长下的收敛。第六章从两个预解构造 Douglas–Rachford 分裂，第七章计算子空间问题的精确收敛因子。

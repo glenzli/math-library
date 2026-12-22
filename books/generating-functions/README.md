@@ -14,9 +14,11 @@
 6. [有标号循环与对数级数](06_labelled_cycles_logarithm.md)
 7. [用反演数带标号的树和森林](07_lagrange_burmann_and_labelled_trees.md)
 8. [从二面体着色到无标号图的循环指标](08_cycle_indices_and_graph_enumeration.md)
+9. [带权 Motzkin 路径与形式连分式](09_weighted_motzkin_paths_and_formal_continued_fractions.md)
+10. [从路径中点分解 Hankel 矩阵](10_hankel_moment_factors_and_orthogonal_polynomials.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-可以沿着形式幂级数继续学习有理递推与转移矩阵，或沿着组合分解进一步研究树的细统计量与无标号结构。讨论系数的渐近大小时，可与《解析组合学》并读。
+第九章用带权路径将形式连分式和转移矩阵联系起来，第十章在路径的切点分解 Hankel 矩阵，并反过来由非退化的矩恢复三项递推。讨论系数的渐近大小时，可与《解析组合学》并读。

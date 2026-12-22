@@ -543,3 +543,117 @@ $C_n\varepsilon^4\int_U s(x)^4\,d\mu_\alpha(x)\le C_n B^4\mu_\alpha(U)\varepsilo
 这给出只依赖于维数、范数上界和黎曼体积的余项常数。二阶系数正当且仅当 $\beta_x\ne0$ 的点集在 $U$ 内具有正的黎曼测度；只在某个零测度子集上非零不足以得到正系数。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 区间的两出口为 $0,1$。当 $x<z$ 时，
+$$
+d_{\rm F}(x,z)=\log\frac{1-x}{1-z},\qquad
+d_{\rm F}(z,x)=\log\frac{z}{x},\qquad
+L(x)=\tfrac12\log\frac{x}{1-x}.
+$$
+Hilbert 距离是 $|L(z)-L(x)|$。对题给的 $x_n$，
+$$
+0\le d_{\rm F}(x_m,x_n)=\log(x_m/x_n)\le-\log x_n\to0\qquad(m\ge n).
+$$
+反过来 $d_{\rm F}(x_n,x_m)=\log((m+2)/(n+2))$；固定任一 $n$ 后，$m$ 可任意大，故没有关于整个尾部的一致趋零。又 $L(x_n)=\tfrac12\log(n+1)\to+\infty$，因此这列点在等距的实线坐标下发散，不可能 Hilbert 收敛。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 若 $x\ne z$，沿射线 $x+t(z-x)$ 向前，各坐标和保持 $1$。必须有至少一个坐标减小，否则这些坐标的增量都是非负且和为零，导致 $z=x$。第一次有坐标降到零的时间为
+$$
+t_+=\min_{i:z_i<x_i}\frac{x_i}{x_i-z_i}.
+$$
+Funk 比为 $(1-1/t_+)^{-1}$，而 $1-1/t_+=\min_i z_i/x_i$；未减小的坐标比至少为 $1$，不可能争得最小值。由此得到其公式。互换两点时 $\log(z_i/x_i)=-\log(x_i/z_i)$，正反读数相加给振幅的一半。同一点两个公式仍给零。题中三坐标比是 $3/2,1,1/2$，故 $d_{\rm F}(x,z)=\log(3/2)$，反向为 $\log2$，$d_{\rm H}(x,z)=\frac12\log3$。插入中间点 $w$ 后，对数坐标向量满足 $\log(x_i/z_i)=\log(x_i/w_i)+\log(w_i/z_i)$；任意两向量相加的最大值至多为两个最大值之和，最小值至少为两个最小值之和，正好得到所需的振幅三角界。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 对不同的 $x,z$，设 $t_+$ 是以 $x$ 为零、$z$ 为一的射线参数下的前方出口时间。扩大域之后，$t_+$ 不会减小；函数 $-\log(1-1/t_+)$ 在 $t_+>1$ 上严格递减，所以正向 Funk 距离不会增大，且取等号恰在这个出口没有移动时。交换 $x,z$ 后对反向同理。对称平均中两个差都非负，因此若 Hilbert 距离不变，前后出口必须都没有移动，反过来也足够。
+
+在半径 $R$ 的球内，从中心沿径向到欧氏距离 $r$ 处，两个出口在有向直线坐标 $-R,R$，因而 $d_{{\rm H},B_R}(0,z)=\tfrac12\log((R+r)/(R-r))=\operatorname{artanh}(r/R)$；在较大球中替换为 $S$。对 $0<r<R<S$，$r/S<r/R$，而 $\operatorname{artanh}$ 严格递增，所以新距离严格较小。若 $r=0$，两距离同为零。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** $P_s$ 的分母在闭区间中为正，且它固定两端点、严格递增，故为区间自同胚。这里 $L(t)=\tfrac12\log((1+t)/(1-t))$。因
+$$
+\frac{1+P_s(t)}{1-P_s(t)}
+=\frac{(1+s)(1+t)}{(1-s)(1-t)},
+$$
+有 $L(P_s(t))=L(t)+\operatorname{artanh}s$。在这个坐标它就是刚性平移，因而是 Hilbert 等距。正向读数 $d_{\rm F}(0,t)=-\log(1-t)$。而 $P_s(0)=s<P_s(t)$，继续用右端出口 $1$ 得
+$$
+d_{\rm F}(P_s(0),P_s(t))
+=\log\frac{1-s}{1-P_s(t)}
+=-\log(1-t)+\log(1+st).
+$$
+$t>0$ 时仅 $s=0$ 才与原读数相同。仅取一个出口保留了 $\log(1+st)$，它被反向 Funk 比中的相反项抵消，才使对称平均不变。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 若 Hilbert 三角取等号，正、反 Funk 三角都必须取等号。对 $x\to z$，选右侧单位法向 $u=(1,0)$，它实现 (8.2)。在用这个方向分解经过 $w$ 的对数比时，两段的上界也都须实现，否则相加就严格小于两段 Funk 距离之和。因此 $u$ 也在 $x\to w$ 的出口处支撑，出口必须在右侧。这条射线写作 $(-1/2,0)+t(1/2,s)$，到右侧时 $t=3$、高度为 $3s$，所以 $|s|\le1/3$ 是必要条件。
+
+若 $|s|\le1/3$，同一射线确可到右侧且不先遇上下边；$w\to z$ 在右侧的高度为 $-s$，也不超界。反向的 $z\to w$ 与 $w\to x$ 到左侧时的高度分别为 $3s$、$-s$。因此两个方向各有一张共同的支撑面，对数比相消给两个 Funk 三角的等号，Hilbert 三角也取等号。端点 $s=\pm1/3$ 允许射线先到角点；该角点仍在所选侧面上，不破坏支撑公式。答案为闭区间 $[-1/3,1/3]$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 置 $Q_x=1-r^2$。由 (9.2)，径向单位向量的平方范数为 $1/Q_x+r^2/Q_x^2=1/Q_x^2$，故范数是 $1/(1-r^2)$。与 $e_1$ 垂直的单位向量使第二项为零，范数为 $1/\sqrt{1-r^2}$。Funk 无穷小读数是正向出口参数的倒数：沿 $e_1$ 的距离到出口为 $1-r$，沿 $-e_1$ 为 $1+r$，所以两个读数分别为 $1/(1-r)$ 与 $1/(1+r)$，算术平均为 $1/(1-r^2)$，和 Klein 径向范数一致。当 $r=3/5$，正、反 Funk 读数为 $5/2,5/8$，平均为 $25/16$，而 Klein 的单位切向范数是 $5/4$。不同方向的欧氏单位尺在同一点被放大不同次数。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 由原点径向距离公式，欧氏半径分别为 $\tanh S,\tanh T$，因此 $x\cdot z=\tanh S\tanh T\cos\theta$，$\sqrt{Q_x}=1/\cosh S$，$\sqrt{Q_z}=1/\cosh T$。代入 (9.4) 得
+$$
+\cosh d_{\rm H}(x,z)=\cosh S\cosh T-\sinh S\sinh T\cos\theta.
+$$
+题给两径向垂直，$S=\operatorname{artanh}(3/5)=\log2$，$T=\operatorname{artanh}(4/5)=\log3$。两个双曲余弦分别为 $5/4,5/3$，相乘得 $25/12$；用 (9.4) 直接算，分子为 $1$，分母为 $12/25$，一致。于是两点之间的距离是 $\operatorname{arcosh}(25/12)=\log((25+\sqrt{481})/12)$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 写 $x=x_\parallel u+x_\perp$。在 (9.5) 变换后，把空间分量除以新的时间分量，$\Psi$ 带来的共同因子 $Q_x^{-1/2}$ 消去，得到
+$$
+x_\parallel'=\frac{x_\parallel-r}{1-rx_\parallel},\qquad
+x_\perp'=\frac{\sqrt{1-r^2}\,x_\perp}{1-rx_\parallel}.
+$$
+分母总正，因为 $|r|,|x_\parallel|<1$。当 $x=ru$ 时两分量都为零。把 $r$ 换成 $-r$ 即给逆，来自 (9.5) 中 $s\mapsto-s$，也可以将两个分式直接复合核对。展开平方可验
+$$
+1-|x'|^2=\frac{(1-r^2)(1-|x|^2)}{(1-rx_\parallel)^2}>0.
+$$
+故式子确实在单位球内给出变换，不会把内点送到球外。变换的有理形式展示了球内换基点的射影结构。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 假设 $a,b>0$，取线性坐标 $y=(x_1/a,x_2/b)$，把椭圆送到单位圆。命题 8.6 保持 Hilbert 距离，所以椭圆中的张量是 (9.2) 的拉回。面积密度将单位圆密度代入 $y(x)$ 并乘 Jacobian $1/(ab)$，即
+$$
+\mathrm dA_g=\frac{(1-x_1^2/a^2-x_2^2/b^2)^{-3/2}}{ab}\,\mathrm dx_1\,\mathrm dx_2.
+$$
+Hilbert 球对应 $|y|<\tanh T$，在 $x$ 坐标的半轴为 $a\tanh T,b\tanh T$，所以欧氏面积 $\pi ab\,\tanh^2 T$。对黎曼面积，应在上述密度下积分，坐标缩放的 $ab$ 与密度中的 $1/(ab)$ 消去，仍得到 $2\pi(\cosh T-1)$。等距映射变换的是坐标，不改黎曼面积；欧氏面积则用的是另一份密度。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 两个径向距离都是 $t$，用练习 9.2 的公式，记 $D_t=d_{\rm H}(x_t,z_t)$，则
+$$
+\cosh D_t=\cosh^2t-\sinh^2t\cos\theta=1+2\sinh^2t\,\sin^2(\theta/2).
+$$
+若 $0<\theta\le\pi$，令 $s=\sin(\theta/2)>0$，右边渐近于 $\tfrac12s^2 e^{2t}$，尤其 $D_t\to\infty$。由 $e^{D_t}=\cosh D_t+\sqrt{\cosh^2D_t-1}$，得 $e^{D_t}/e^{2t}\to s^2$，所以 $D_t=2t+2\log s+o(1)$。所问量就是 $t-D_t/2$，极限为 $-\log s$。若 $\theta=\pi$，两条在同一截线上反向，恰有 $D_t=2t$，读数恒零；若 $\theta=0$，两射线重合，$D_t=0$，读数等于 $t$ 而趋于无穷。后一情形不会满足前面要求 $s>0$ 的渐近式。
+
+</div>

@@ -69,6 +69,16 @@
       "title": "第十一章　斜 Schur 函数与乘法的伴随"
     },
     {
+      "id": "principal-specialization-and-hook-content",
+      "file": "12_principal_specialization_and_hook_content.md",
+      "title": "第十二章　Schur 主特殊化与钩内容公式"
+    },
+    {
+      "id": "boxed-plane-partitions-and-macmahon",
+      "file": "13_boxed_plane_partitions_and_macmahon.md",
+      "title": "第十三章　盒内平面分拆与 MacMahon 乘积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

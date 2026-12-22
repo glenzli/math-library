@@ -49,6 +49,16 @@
       "title": "第七章　切球、余切球与 Finsler 体积"
     },
     {
+      "id": "funk-and-hilbert-metrics-on-convex-domains",
+      "file": "08_funk_and_hilbert_metrics_on_convex_domains.md",
+      "title": "第八章　凸域中的 Funk 距离和 Hilbert 度量"
+    },
+    {
+      "id": "klein-model-and-hyperbolic-measure",
+      "file": "09_klein_model_and_hyperbolic_measure.md",
+      "title": "第九章　Klein 球、双曲曲率与体积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -39,6 +39,16 @@
       "title": "第五章　从单胞到整块介质：振荡检验函数"
     },
     {
+      "id": "periodic-unfolding-and-two-scale-compactness",
+      "file": "06_periodic_unfolding_and_two_scale_compactness.md",
+      "title": "第六章　周期展开与双尺度紧性"
+    },
+    {
+      "id": "two-scale-gradient-decomposition-and-strong-correctors",
+      "file": "07_two_scale_gradient_decomposition_and_strong_correctors.md",
+      "title": "第七章　双尺度梯度分解与强正确子"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

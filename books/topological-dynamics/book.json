@@ -64,6 +64,16 @@
       "title": "第十章　Parry 测度与最大熵的唯一性"
     },
     {
+      "id": "circle-rotation-number-and-periodic-orbits",
+      "file": "11_circle_rotation_number_and_periodic_orbits.md",
+      "title": "第十一章　圆周同胚的旋转数与周期轨道"
+    },
+    {
+      "id": "irrational-circle-semiconjugacy-and-denjoy-blowup",
+      "file": "12_irrational_circle_semiconjugacy_and_denjoy_blowup.md",
+      "title": "第十二章　无理旋转的半共轭与 Denjoy 构造"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

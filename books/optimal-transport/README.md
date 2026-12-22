@@ -13,6 +13,8 @@
 5. [运输问题的双势函数](05_finite_kantorovich_dual.md)
 6. [把连续搬运压成有限张表，再搬回来](06_compact_transport_quantization_and_duality.md)
 7. [Wasserstein 距离怎样读出弱收敛](07_wasserstein_distance_and_weak_convergence.md)
+8. [实线上的概率质量如何按分位数配对](08_real_line_quantiles_and_wp.md)
+9. [很少的质量跑得很远，为什么还能挡住收敛](09_wp_weak_convergence_and_moment_tails.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,5 +25,5 @@
 本书已覆盖的主线及后续延伸：
 
 1. Kantorovich 对偶：从有限表到紧空间连续费用（第五、六章）。
-2. 一维单调耦合（第二章）；可延伸到一般分位数耦合。
-3. Wasserstein 几何：紧空间的距离与弱拓扑（第七章）；非紧空间还需要控制矩。
+2. 一维单调耦合：从离散原子到一般分位数的 Wasserstein 公式（第二、八章）。
+3. Wasserstein 几何：紧空间的距离与弱拓扑（第七章）；实线上非紧情形还需要按阶控制尾矩（第九章）。

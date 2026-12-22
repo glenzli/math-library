@@ -39,6 +39,16 @@
       "title": "第五章　只换一颗珠子，能不能留住一支振动"
     },
     {
+      "id": "single-mass-defect-scattering",
+      "file": "06_single_mass_defect_scattering.md",
+      "title": "第六章　传播波遇到一颗异重的珠子"
+    },
+    {
+      "id": "mode-density-and-evanescent-gaps",
+      "file": "07_mode_density_and_evanescent_gaps.md",
+      "title": "第七章　振动模式在哪里聚集，谱隙里又能留下什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

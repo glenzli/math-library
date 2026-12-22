@@ -39,6 +39,16 @@
       "title": "第五章　给慢图加一阶补偿，能省下一阶误差吗"
     },
     {
+      "id": "vector-fast-relaxation-and-lyapunov-metrics",
+      "file": "06_vector_fast_relaxation_and_lyapunov_metrics.md",
+      "title": "第六章　快变化不止一个方向，怎样保证它们都跟得上"
+    },
+    {
+      "id": "initial-layer-shift-and-composite-error",
+      "file": "07_initial_layer_shift_and_composite_error.md",
+      "title": "第七章　初始层怎样挪动慢运动的起点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

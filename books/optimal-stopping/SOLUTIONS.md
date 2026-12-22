@@ -297,3 +297,106 @@ $$
 这个最优性是对每个已见 $x$ 比较两种合法动作，不是对整个二元样本事后挑选。定义 4.1 不公布 $x$，第一张的相对名次恒为 $1$，没有任何信息可以据此在两种动作间切换；两种固定动作胜率都为 $1/2$。差别是信息，而非排列是否均匀。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 记正面事件为 $A$。$t<3/4$ 时 $\{\tau\le t\}$ 为空；$3/4\le t<1$ 时它是已揭示的 $A$；$t\ge1$ 时它是全集。因此 $\tau$ 为停时。向下取整后送到 $1/2$ 的恰为 $A$，故 $\{\lfloor\tau\rfloor_D\le1/2\}=A$，而 $A$ 在 $1/2$ 尚不可测，不是停时。向上取整则在正面和反面都取 $1$，是停时。这并不是说向下取整总会失败，而是它没有像向上取整那样的一般可执行性保证。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 对 $s<t$ 展开 $B_t=B_s+(B_t-B_s)$，由增量条件均值为零、条件二阶矩为 $t-s$，
+$$
+\mathbb E(B_t^2-t\mid\mathcal F_s)=B_s^2+(t-s)-t=B_s^2-s,
+$$
+故这是连续鞅。同理 $B$ 本身是鞅。因为 $\mathbb E B_T^2=T$，引理 5.2 给 $\mathbb E\sup_{t\le T}B_t^2\le4T$；于是 $\sup_{t\le T}|B_t^2-t|\le\sup_{t\le T}B_t^2+T$ 可积，$\sup_{t\le T}|B_t|$ 也可积。对两个鞅分别使用定理 5.1，起点都为零，得到 $\mathbb E B_\tau=0$ 及 $\mathbb E(B_\tau^2-\tau)=0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 每条曲线最高为 $1$，在 $t=\Theta$ 达到。由于 $\Theta$ 在时刻零可测，选择 $\tau=\Theta$ 是合法停时，连续值为 $1$。网格策略在最接近 $\Theta$ 的网格点停，若有两个最近点固定选较早的；因为该选择在时刻零就能算出，也合法。任何网格时刻的收益都不会比这个选择更高，故
+$$
+v_n=1-\mathbb E[\operatorname{dist}(\Theta,D_n)^2],\qquad
+0\le1-v_n\le\Delta_n^2/4.
+$$
+网格总包含两端，最远的内点是相邻两点的中点；取 $\Theta=\Delta_n/2$ 为常数即达上界。这显示通用连续模的误差界不必刻画某个光滑峰顶的真实收敛阶。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 对任何随机或确定时刻 $\tau$，都有 $R_\tau<1$，所以其期望严格小于 $1$；常时刻从左逼近 $1$ 又使收益逼近 $1$，故连续停止值恰为不可达的上确界 $1$。在 $D_n$ 上，$1$ 处收益为零，最大的前一个网格值为 $1-\Delta_n=1-2^{-n}$，故 $v_n=1-2^{-n}$（$n=0$ 时也是零）。定理 5.3 假定路径连续；这个例子的 $\omega_R(\Delta)$ 对任何 $\Delta>0$ 实际为 $1$，因可取 $s\uparrow1$、$t=1$。因此用连续性让连续模趋零的证明步骤失效，虽然此处可另外直接算出网格值的收敛。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 设 $M_t=e^{\lambda B_t-\lambda^2t/2}$。因 $B_t-B_s$ 独立于 $\mathcal F_s$ 且为 $N(0,t-s)$，有 $\mathbb E(e^{\lambda(B_t-B_s)}\mid\mathcal F_s)=e^{\lambda^2(t-s)/2}$，所以 $\mathbb E(M_t\mid\mathcal F_s)=M_s$。$M_T$ 有二阶矩，依据引理 5.2 可对 $H_b\wedge T$ 使用定理 5.1，其中 $H_b$ 是首次到达 $b$；它的停时性来自路径连续和可数稠密时刻的上确界。在 $H_b\le T$ 时首次到达处取值恰为 $b$，所以 $M_{H_b\wedge T}\ge e^{\lambda b-\lambda^2 T/2}$ 在该事件上成立。其余时候 $M$ 非负，故
+$$
+1=\mathbb E M_{H_b\wedge T}\ge e^{\lambda b-\lambda^2T/2}\mathbb P(H_b\le T).
+$$
+取 $\lambda=b/T$ 优化指数，并用 $\{H_b\le T\}=\{\sup_{t\le T}B_t\ge b\}$，得到所需上界。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 当 $b\ge\max\{x,0\}$ 时，(6.1) 给横线规则收益 $F_x(b)=b e^{-\alpha(b-x)}$；$x=b$ 时也包括立即停止。$F_x'(b)=e^{-\alpha(b-x)}(1-\alpha b)$，在 $b_*=1/\alpha$ 前为正、之后为负。若 $x<b_*$，允许区间包含 $b_*$，取 $b_*$ 得 $b_* e^{\alpha(x-b_*)}$；若 $x\ge b_*$，区间从 $x$ 开始，取 $b=x$ 得 $x$。这些恰是公式 (6.2) 的数值，但单凭此计算只是一个可达下界，全体停时可能按路径信息使用不同于确定横线的规则。排除更高收益要用正文的上鞅覆盖证明。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 令 $Y_t=X_t-k=(x-k)+\sigma B_t$。它使用相同的信息流，改后的收益恰等于 $(Y_t)_+$，折扣也未改变。所以值等于正文函数 $v$ 在 $x-k$ 的值：
+$$
+V_k(x)=
+\begin{cases}
+b_* e^{\alpha(x-k-b_*)},&x<k+b_*,\\
+x-k,&x\ge k+b_* .
+\end{cases}
+$$
+阈值在 $X$ 的坐标中是 $k+b_*$。从下面开始，首次到达它时停；从它上面或正好在它上面则立即停。平移初值不改变布朗增量、折扣及允许停时的集合，所以已经由定理 6.2 证明了上界，不必另证上鞅性质。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 在 $t>0$，$B_t$ 与 $\sqrt t Z$ 同分布，其中 $Z$ 标准实高斯。由积分 $\mathbb E Z_+=\int_0^\infty z e^{-z^2/2}\,dz/\sqrt{2\pi}=1/\sqrt{2\pi}$，确定时刻的折扣收益为 $\sigma e^{-rt}\sqrt{t/(2\pi)}$。它在 $t=0$ 为零，$t\to\infty$ 时趋零，在 $t>0$ 的对数导数为 $-r+1/(2t)$，故最大在 $t=1/(2r)$，值为 $\sigma e^{-1/2}/(2\sqrt{\pi r})$。定理 6.2 给可适应停止的值 $\sigma e^{-1}/\sqrt{2r}$，两值之比 $\sqrt{e/(2\pi)}<1$。可适应的优势来自观察到高读数时就收下，而不是把所有路径锁在同一时刻。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 高斯增量变换的指数率现在是 $\mu\alpha+\sigma^2\alpha^2/2$；令它等于 $r$ 得唯一正根
+$$
+\alpha=\frac{\sqrt{\mu^2+2r\sigma^2}-\mu}{\sigma^2}.
+$$
+对从 $x<b$ 出发的首达时刻，正文的停止证明仍成立：剩余项在未到达时至多 $e^{-rT}$，所以折扣变换仍是 $e^{-\alpha(b-x)}$，不必假定负漂移时总能到达。取 $b_*=1/\alpha$，同样候选 $v(x)=b_*e^{\alpha(x-b_*)}$（$x<b_*$）并在 $x\ge b_*$ 取 $x$，仍覆盖收益且在 $b_*$ 处 $C^1$。
+将验证中的算子换成 $\mathcal L_\mu f=(\sigma^2/2)f''+\mu f'-rf$。在 $x<b_*$，根方程给 $\mathcal L_\mu v=0$；在 $x>b_*$，有
+$$
+\mathcal L_\mu v=\mu-rx\le\mu-r/\alpha=-\sigma^2\alpha/2<0 .
+$$
+卷积仍保留不等式，因为算子的系数都是常数。对 $e^{-rt}\mathbb E v_\epsilon(z+\mu t+\sigma B_t)$ 求导，在正文两项基础上增加 $\mu v_\epsilon'$，故同样得到覆盖所有折扣收益的上鞅；有限时间上确界仍由 $(1+|x|+|\mu|T+\sigma\sup_{t\le T}|B_t|)$ 的常数倍控制。先有界停止再用 Fatou，给全体停时的上界；首达折扣变换或立即停止达到它。因此新阈值确为 $1/\alpha$。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 令式 (6.1) 中 $r\downarrow0$。按无限时刻收益为零的约定，左边单调趋于 $\mathbb P(H_b<\infty)$，右侧趋 $1$，故几乎必到。现可用
+$$
+\frac{1-e^{-rH_b}}{r}=\int_0^{H_b}e^{-rs}\,ds
+$$
+随 $r\downarrow0$ 单调趋于 $H_b$。因此
+$$
+\mathbb E H_b=\lim_{r\downarrow0}\frac{1-e^{-c\sqrt r}}{r}=\infty,\qquad
+c=\frac{\sqrt2(b-x)}{\sigma}>0,
+$$
+因 $1-e^{-c\sqrt r}$ 与 $c\sqrt r$ 的比趋 $1$。另一方面，若 $x=0$ 且没有折扣，任意确定时刻 $t$ 的平均收益是 $\sigma\sqrt{t/(2\pi)}$，随 $t$ 发散。因此没有折扣的优化问题已不具有有限的最优值，不能用简单去掉指数因子的方式继续套用 (6.2)。
+
+</div>

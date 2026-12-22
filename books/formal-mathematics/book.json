@@ -54,6 +54,16 @@
       "title": "第八章　析取的构造与分情况证明"
     },
     {
+      "id": "existential-elimination-and-witness-data",
+      "file": "09_existential_elimination_and_witness_data.md",
+      "title": "第九章　存在消去：临时见证与可计算数据"
+    },
+    {
+      "id": "decidability-classical-logic-and-kripke-examples",
+      "file": "10_decidability_classical_logic_and_kripke_examples.md",
+      "title": "第十章　可以判定、可以分情况，不是一回事"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

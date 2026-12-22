@@ -398,3 +398,123 @@ $$
 从任意点迭代，相邻点距离按 $q^k$ 上界衰减；几何级数收敛，故迭代点组成 Cauchy 列，在 $H$ 中有极限 $z$。$T$ 连续意味着 $Tz=z$；若 $z'$ 也不动，则 $\|z-z'\|\le q\|z-z'\|$，故 $z'=z$。由第 5.2 节的不动点判别，这就是唯一解。逐次用收缩估计有 $\|x_k-z\|\le q^k\|x_0-z\|$；若 $q=0$，第一步便到达解。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**6.1** 两算子单调，且 $I+A,I+B$ 是斜率非零的仿射函数，故由 Minty 定理得极大单调性。由 $x=u+A(u)=3u-1$ 得 $u=(x+1)/3$，第二次输入 $2u-x=(2-x)/3$。解 $2u-x=v+B(v)=2v-2$，得到 $v=(8-x)/6$。于是
+$$
+Tx=x+\frac{8-x}{6}-\frac{x+1}{3}=\frac{x}{2}+1.
+$$
+不动点为 $x_\star=2$。由 $x_{k+1}-2=(x_k-2)/2$ 得 $x_k=2+2^{-k}(x_0-2)$。在极限处 $u_\star=v_\star=1$，所用箭头分别是 $A(1)=1$ 与 $B(1)=-1$；主迭代的极限 $2$ 不是零点。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**6.2** 第四章命题 4.5 给出 $J_A=P_C,J_B=P_D$，与 $\gamma$ 无关。给定 $x=(r,t)$，$u=(r,0)$，$2u-x=(r,-t)$，故 $v=(r,1)$，于是 $Tx=(r,t+1)$。从 $x_0=(r_0,t_0)$ 出发有
+$$
+x_k=(r_0,t_0+k\lambda),\qquad u_k=(r_0,0),\qquad v_k=(r_0,1).
+$$
+主迭代不收敛，两个投影点始终相距 $1$。$A+B$ 的定义域至多是 $C\cap D$，这里为空，所以没有零点，$T$ 也没有不动点；不满足定理的存在性假设。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**6.3** 令 $S=R_B R_A$、$\alpha_k=\lambda_k/2$，则 $x_{k+1}=(1-\alpha_k)x_k+\alpha_k Sx_k$。非扩张性和三角不等式给出
+$$
+\begin{aligned}
+\|Sx_{k+1}-x_{k+1}\|
+&\le\|Sx_{k+1}-Sx_k\|+\|Sx_k-x_{k+1}\|\\
+&\le\alpha_k\|Sx_k-x_k\|+(1-\alpha_k)\|Sx_k-x_k\|
+=\|Sx_k-x_k\|.
+\end{aligned}
+$$
+因为 $Tx-x=(Sx-x)/2$，所求残差不增。定理的距离下降式逐轮仍成立，故对任意不动点 $z$，
+$$
+\sum_{k\ge0}\lambda_k(2-\lambda_k)\|Tx_k-x_k\|^2\le\|x_0-z\|^2.
+$$
+若残差不趋零，它的非增极限为正，权重和发散便与上式矛盾。剩余证明照定理 6.3：有界序列的子列极限是不动点，到该点的距离不增，故整个序列以及两个预解序列都依范数收敛到对应极限。
+
+反例中 $J_A=I,J_B=0$，所以 $T=0$，原问题唯一零点是 $0$。取 $x_0=1$，$\lambda_k=2^{-k-2}$（$k\ge0$），则 $u_k=x_k=\prod_{j=0}^{k-1}(1-\lambda_j)$。由 $(1-a)(1-b)\ge1-a-b$ 对 $a,b\in[0,1]$ 成立，或直接归纳，有限积至少是 $1-\sum_{j=0}^{k-1}\lambda_j\ge 1/2$。因此 $u_k$ 不可能收敛到零点；仅有逐轮 $\lambda_k\in(0,2)$ 还不够。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**6.4** 对 $x=(r,t)$，$J_Ax=P_Cx=(r,0)$。而 $J_By=(y+(1,2))/2$，所以第二次预解得到 $v=((r+1)/2,(2-t)/2)$。代入 $Tx=x+v-u$，
+$$
+Tx=((r+1)/2,(t+2)/2).
+$$
+故唯一不动点为 $(1,2)$，并有 $x_k-(1,2)=2^{-k}(x_0-(1,2))$。第一次投影趋于 $(1,0)$。在 $C$ 上目标值是 $((r-1)^2+4)/2$，确实唯一在 $r=1$ 处最小。此处 $B((1,0))=(0,-2)$，相反向量 $(0,2)$ 垂直于 $C$，因而是法锥中允许的箭头。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**6.5** 若 $x\in\operatorname{Fix}T$，则 $R_B R_Ax=x$。令 $y=R_Ax$，可得 $R_By=x$、$R_A R_By=y$，即 $y\in\operatorname{Fix}\widetilde T$。反过来，若 $y\in\operatorname{Fix}\widetilde T$，则 $x=R_By$ 满足 $R_Ax=y$，故 $R_B R_Ax=x$。这两个限制互为逆映射；不需要假设两个反射预解在全空间都可逆。
+
+由 $y=2J_Ax-x$、$x=2J_By-y$，得 $J_Ax=(x+y)/2=J_By$。即交换计算顺序后，对应的不动输入通常改变，但读出的零点相同。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**7.1** 设 $c=3/5$、$s=4/5$，代入两线矩阵得到
+$$
+T=\frac1{25}\begin{pmatrix}9&-12\\12&9\end{pmatrix},
+\qquad x_1=(-12/5,9/5),\qquad P_Ux_1=(-12/5,0).
+$$
+$\|x_1\|=3$，故 $\|x_1\|/\|x_0\|=3/5$。反序时 $R_U R_V=(R_V R_U)^{\mathsf T}$，所以与旧点取中点得到 $\widetilde T=T^{\mathsf T}$，转向反了但缩放相同，相应主迭代一步是 $(12/5,9/5)$。其投到 $U$ 的值为 $(12/5,0)$；若要读反序算法的第一次预解，则应改投到 $V$，所得为 $(216/125,288/125)$，因为与单位向量 $(3/5,4/5)$ 的内积为 $72/25$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**7.2** 交集为 $M=\mathbb R e_1$，而 $U+V=\operatorname{span}(e_1,e_2,e_3)$，所以 $N=(U+V)^\perp=\mathbb R e_4$，$F=\operatorname{span}(e_1,e_4)$。在剩余平面 $\operatorname{span}(e_2,e_3)$ 上两线夹角余弦是 $3/5$，即 $c_F=3/5$。由两线矩阵，
+$$
+x_1=(1,-12/5,9/5,2),\qquad P_Ux_1=(1,-12/5,0,0).
+$$
+剩余平面的范数由 $5$ 缩到 $3$，继续迭代就按 $(3/5)^k$ 缩小。主迭代极限是 $(1,0,0,2)$，而第一次投影极限是 $(1,0,0,0)$。多出的 $2e_4$ 是共同法向，不影响可行点。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**7.3** $R_U=\operatorname{diag}(1,-1,-1)$、$R_V=\operatorname{diag}(1,1,-1)$，故 $R_VR_U=\operatorname{diag}(1,-1,1)$。所以
+$$
+T=\operatorname{diag}(1,0,1),\qquad
+T_\lambda=\operatorname{diag}(1,1-\lambda,1).
+$$
+固定空间为 $\operatorname{span}(e_1,e_3)$；从其正交补 $\mathbb R e_2$ 出发一步误差恰乘 $|1-\lambda|$，第 $k$ 步是其 $k$ 次幂。因此 $\lambda=1$ 时一步即可到固定空间。$M=U$，故 $U\cap M^\perp=\{0\}$，没有可选的单位 $u$；定义按约定给出 $c_F=0$，不是拿公共方向算出的 $1$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**7.4** 平面 $\operatorname{span}(e_1,e_2)$ 与 $\operatorname{span}(e_3,e_4)$ 各自保持，两线余弦分别是 $1/2$、$3/5$，因此普通分裂中对应的范数因子是 $1/2$、$3/5$。两者均非平行也非正交，所以没有额外固定块或单反射变号块。$\lambda=1/2$ 给出 $\lambda(2-\lambda)=3/4$，于是两松弛因子依次为
+$$
+\sqrt{1-(3/4)(3/4)}=\frac{\sqrt7}{4},\qquad
+\sqrt{1-(3/4)(16/25)}=\frac{\sqrt{13}}5.
+$$
+较大的第二个因子就是 $\rho_{1/2}$，第二平面中任意非零初点都达到它。交替投影从 $U$ 出发，一轮的矩阵在基 $(e_1,e_3)$ 下是 $\operatorname{diag}(1/4,9/25)$，因为先后两次投影各乘相应余弦。因此最坏相对误差因子为 $9/25$，可由 $e_3$ 达到。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**7.5** 以交点 $p=(0,1)$ 为原点，$U=\mathbb R(1,0)$、$V=\mathbb R(1,1)$，故
+$$
+T=\frac12\begin{pmatrix}1&-1\\1&1\end{pmatrix}.
+$$
+$x_0-p=(2,2)$，先乘一次 $T$ 得 $(0,2)$，再乘一次得 $(-1,1)$。加回 $p$，得到
+$$
+x_1=(0,3),\quad x_2=(-1,2),\qquad P_Cx_1=(0,1),\quad P_Cx_2=(-1,1).
+$$
+第一次投影曾到达交点，下一轮却离开交点。原因是投影到了交集不意味着主迭代点已是不动点。这里 $F=\{0\}$（在线性坐标下），$x_1-p$ 不为零，所以仍会移动。投影序列最后确实收敛到交点，但其到该点的距离不一定每一步都减小。
+
+</div>

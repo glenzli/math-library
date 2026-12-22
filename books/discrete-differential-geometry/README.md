@@ -13,6 +13,8 @@
 5. [折面测地线与展开](05_discrete_geodesic_unfolding.md)
 6. [余切 Laplace 算子与离散 Dirichlet 问题](06_cotangent_laplacian_and_dirichlet.md)
 7. [Delaunay 翻边与离散最大值原理](07_delaunay_flips_and_maximum_principle.md)
+8. [三角面面积的一阶变分与平均曲率](08_area_variation_and_discrete_mean_curvature.md)
+9. [顶点缩放怎样改变角缺失](09_vertex_scaling_and_curvature_jacobian.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一步可研究以余切算子定义离散平均曲率，用面积变分核对其符号；再区分一般折面的内蕴 Delaunay 剖分、离散调和参数化与离散共形变形。
+第八、九章分别用面积变分和顶点缩放导出余切公式，区分嵌入位置的面积梯度与内在角缺失的雅可比。后续可考察内蕴 Delaunay 剖分、调和参数化，以及离散共形变形跨越剖分更新时的性质。

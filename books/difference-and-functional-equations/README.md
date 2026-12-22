@@ -13,6 +13,8 @@
 5. [一维差分的最大值原理](05_discrete_maximum_principle.md)
 6. [高阶递推的解怎样按根和重数分开](06_higher_order_recurrences_and_resonance.md)
 7. [加法关系为什么还需要正则性](07_cauchy_jensen_and_regularity.md)
+8. [离散 Euler–Lagrange 方程与边界项](08_discrete_euler_lagrange_and_boundary_terms.md)
+9. [一维迭代何时停在固定点，何时来回摆](09_scalar_iterations_fixed_points_and_two_cycles.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 与组合数学的生成函数、动力系统中的迭代及数值分析的离散化互相连接。
 
-第六章完成高阶线性递推的重根、共振与输入卷积，第七章说明加法及中点方程在何种正则条件下只能是直线。后续可继续处理离散变分、差分动力系统和更多泛函方程。
+第六章完成高阶线性递推的重根、共振与输入卷积，第七章说明加法及中点方程在何种正则条件下只能是直线。第八章从逐段代价导出自然边界和非线性通量平衡；第九章区分局部吸引、中性收敛和单调迭代的二周期。后续可处理高维差分动力系统和更多泛函方程。

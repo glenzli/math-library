@@ -403,3 +403,100 @@ $$
 若某条 $\beta\uparrow1$ 的子列在范数中收敛，其极限同时是弱极限，只能为零；也可以逐坐标取极限得同样的结论。但所有归一化模态的范数都为 $1$，不可能范数收敛到零。振幅在固定珠子处变小，与整条链上的平方和仍为 $1$ 并不冲突。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** $q=\pi/2$ 时 $\lambda=2,\omega=\sqrt2\,\Omega$；$\beta=2$ 给 $s=2$。代入得
+$$
+r=-\frac{1}{1+i}=\frac{-1+i}{2},\qquad
+t=\frac{i}{1+i}=\frac{1+i}{2}.
+$$
+故 $U_0=(1+i)/2$, $U_{-1}=(-1-3i)/2$, $U_1=(-1+i)/2$，有 $U_{-1}+U_1=-(1+i)=(2-\beta\lambda)U_0$。两种振幅的模平方都是 $1/2$，入射能流是 $\kappa\omega/2$，反射能流的大小为 $\kappa\omega/4$。左侧净向右能流和右侧透射能流都为 $\kappa\omega/4$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 轻缺陷有 $s=-1$，反射振幅为 $1/(-1+2i)=(-1-2i)/5$；重缺陷有 $s=1$，反射振幅为 $-1/(1+2i)=(-1+2i)/5$。两者互为共轭，反射率同为 $1/5$。按第五章定理 5.4，只有轻缺陷 $\beta=1/2$ 有带外平方可和模态，频率为 $4\Omega/\sqrt3$；重缺陷没有。反射率在某个带内频率相同不意味着带外的模态也相同。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 此时 $\mathcal T=(1+\tan^2(q/2)/9)^{-1}$，故 $\mathcal T\ge3/4$ 当且仅当 $\tan^2(q/2)\le3$。在 $0<q<\pi$ 内正切取正且严格递增，故 $0<q\le2\pi/3$。再用 $\omega=2\Omega\sin(q/2)$，得到 $0<\omega\le\sqrt3\,\Omega$。虽然低端极限为全透射，题目问的是带内的左右行波比较，因此不把零频点本身纳入。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 设 $A=c e^{i\alpha},B=c e^{i\gamma}$，$c>0$。由引理 6.2 的公式，净平均能流为 $\kappa\omega(|A|^2-|B|^2)\sin q/2=0$。而在实位移中，直接合并两项得
+$$
+u_j(\tau)=2c\cos\bigl(qj+(\alpha-\gamma)/2\bigr)
+                \cos\bigl(\omega\tau-(\alpha+\gamma)/2\bigr).
+$$
+因此空间振幅的零点固定不动，不是一个向左或向右平移的波包。若只改变相对相位，空间包络的节点位置会移动（它也可能不再恰好落在格点上），但净平均能流仍为零。两列行波的能流方向相反，且大小各由 $c$ 决定。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** $q\downarrow0$ 时 $\tan(q/2)\sim q/2$，利用
+$$
+\mathcal R=\frac{d^2\tan^2(q/2)}{1+d^2\tan^2(q/2)}
+$$
+可得 $\mathcal R/q^2\to d^2/4$。写 $\epsilon=\pi-q$，则 $\tan(q/2)=\cot(\epsilon/2)\sim2/\epsilon$。对固定 $d\ne0$，所以 $\mathcal T/\epsilon^2\to1/(4d^2)$。若改为 $d=b\epsilon$，则 $d\tan(q/2)\to 2b$，所以 $\mathcal T\to1/(1+4b^2)$。不同的 $b$ 给不同极限，故不能为 $(\beta,q)=(1,\pi)$ 指定唯一连续值。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 轻、重质量分别为 $1,4$。声学端点平方为 $0$ 与 $2K/M=1$，光学端点平方为 $2K/m=4$ 与 $2K(1/m+1/M)=5$。取非负平方根，得声学频带 $[0,1]$、光学频带 $[2,\sqrt5]$，两条频带间的开谱隙为 $(1,2)$。定理 7.2 给零频处的密度极限
+$$
+\frac1\pi\sqrt{\frac{2(m+M)}{K}}=\frac{\sqrt5}{\pi}.
+$$
+这里是每格的密度；若换成每个质点归一化，还要除以 $2$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** $m=M$ 时，式（7.1）的两根化为
+$$
+\Lambda_\pm=\frac{2K}{m}\bigl(1\pm\cos(\theta/2)\bigr),\qquad -\pi\le\theta\le\pi,
+$$
+因为这段区间 $\cos(\theta/2)\ge0$。取单个质点作一格时，格距为原来一半，单原子链的频率平方是 $2K(1-\cos q)/m$。在 $q=\theta/2$ 给出低支；在 $q=\theta/2+\pi$，余弦变号，给出高支。两个单点相位在跨两点时都给同一格间相位 $\theta$，这就是折叠。两支在 $\theta=\pm\pi$（同一区边相位）接触，频率平方为 $2K/m$。此时根号为零，两根不再简单，不能套用不等质量时端点的二次展开。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** $N=6$ 时，相位为 $0,\pm\pi/3,\pm2\pi/3,\pi$，其中 $\pi$ 与 $-\pi$ 是同一个。每一支上，频率随 $|\theta|\in[0,\pi]$ 严格单调，故有四个不同频率，由 $|\theta|=0,\pi/3,2\pi/3,\pi$ 产生，重数依次为 $1,2,2,1$。奇数 $N$ 的 $2\pi j/N$ 不可能等于 $\pi$ 模 $2\pi$，所以两支的区边频率均取不到。最大绝对相位随 $N$ 增长仍趋于 $\pi$，等距相位的 Riemann 和无论沿奇数还是偶数 $N$ 都收敛到相同积分，因而不会改变极限的态密度。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 频率平方的低根为 $\Lambda_-=\tfrac32-\sqrt{\tfrac94-2\sin^2(\theta/2)}$。令 $\epsilon=\pi-\theta$，则 $\sin^2(\theta/2)=1-\epsilon^2/4+O(\epsilon^4)$，故
+$$
+\sqrt{\tfrac94-2\sin^2(\theta/2)}
+=\tfrac12+\tfrac12\epsilon^2+O(\epsilon^4),
+\qquad
+\omega_-(\pi-\epsilon)=1-\epsilon^2/4+O(\epsilon^4).
+$$
+所以 $\omega_-'(\theta)=\epsilon/2+O(\epsilon^3)$；这里的展开来自可微的偶解析函数。由 $\rho_-=1/(\pi\omega_-')$，结合 $\sqrt{1-\omega_-}=\epsilon/2+O(\epsilon^3)$，得到极限 $1/\pi$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 代入命题 7.3 得 $s=(9-9/2)/4=9/8$，所以格间乘子的和为 $2-4s=-5/2$、积为 $1$，两根为 $-1/2,-2$。向右衰减的一支可取 $A_j=C(-1/2)^j$。第二个原方程中 $2K-M\Lambda=-1$，因此
+$$
+B_j=-(A_j+A_{j+1})=-A_j/2 .
+$$
+这支向右衰减但向左增长；乘子 $-2$ 的另一支正相反。无缺陷的整条链必须在每格满足同一个递推，不能只在中间把增长根和衰减根任意互换。若右边平方可和，$-2$ 项的系数必须为零；若左边也平方可和，余下的 $-1/2$ 项也只能为零。要匹配两端衰减通常必须改变中间的方程。
+
+</div>

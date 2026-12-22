@@ -34,6 +34,16 @@
       "title": "第四章　两个短滤波器怎样做到完全重建"
     },
     {
+      "id": "periodic-finite-wavelets-and-sparse-approximation",
+      "file": "05_periodic_finite_wavelets_and_sparse_approximation.md",
+      "title": "第五章　有限小波怎样处理边界，怎样只留几项"
+    },
+    {
+      "id": "orthogonal-wavelet-thresholding-and-risk",
+      "file": "06_orthogonal_wavelet_thresholding_and_risk.md",
+      "title": "第六章　小波阈值怎样把噪声和细节分开"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
