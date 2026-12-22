@@ -20,6 +20,8 @@
 12. [稠密线序与量词消去](12_dense_orders_and_quantifier_elimination.md)
 13. [序数与超限递归](13_ordinals_and_transfinite_recursion.md)
 14. [基数比较与选择公理](14_cardinal_comparison_and_choice.md)
+15. [从空集一层层往上，为什么每个集合都有秩](15_cumulative_hierarchy_and_rank.md)
+16. [检查一批集合论公式，怎样找一个够高的层](16_bounded_absoluteness_and_finite_reflection.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -30,5 +32,5 @@
 后续可沿三条主线阅读：
 
 1. 模型论：类型空间、饱和模型、向上 Löwenheim–Skolem 的一般基数口径。
-2. 集合论：从序数、基数比较与选择继续到累积层级、基数算术和公理化集合论。
+2. 集合论：第十五、十六章从序数和基数进入累积层级、秩、绝对性与有限反射；后续可接上基数算术和公理化集合论专题。
 3. 证明论：相继式、构造性推导与类型论。

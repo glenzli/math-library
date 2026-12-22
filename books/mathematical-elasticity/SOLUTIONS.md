@@ -615,3 +615,82 @@ $$
 **解 9.5。** 固定任意面内应力 $s$，面外应力取零。三维柔度给 $x=(C^{-1})_{xx}s$。同一方程的下块给 $z=-D^{-1}B^{\mathsf T}x$，代入上块得到 $A_{\mathrm{ps}}x=s$，故也有 $x=A_{\mathrm{ps}}^{-1}s$。对每个 $s$ 比较，两矩阵相同。该块等于 $A^{-1}$ 恰当且仅当 $A_{\mathrm{ps}}=A$，即 $BD^{-1}B^{\mathsf T}=0$。因 $D^{-1}$ 正定，用任意向量作二次型得 $B^{\mathsf T}x=0$ 对所有 $x$ 成立，所以 $B=0$；反向代入即得。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 两列分别为 $(0,3)^{\mathsf T}$ 与 $(-2,0)^{\mathsf T}$，正交，平方范数为 $9,4$。因此 $C=\operatorname{diag}(9,4)$，$U=C^{1/2}=\operatorname{diag}(3,2)$。将 $F$ 第一列除以 $3$、第二列除以 $2$ 得 $R=FU^{-1}=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$。它的两列构成正定向正交基，而且把列重新乘回 $3,2$ 就得 $RU=F$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 对任意左转 $R$，$RFe_1$ 的长度等于 $Fe_1$ 的长度，故有客观性。以 $F=\operatorname{diag}(2,1)$ 和 $Qe_1=e_2$ 的四分之一圈右转为例，$W(F)=|2e_1|^2/2=2$，$W(FQ)=|e_2|^2/2=1/2$。一个右转反例已排除各向同性。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** $F$ 为对角全为 $1$ 的上三角矩阵，故 $J=1$。直接乘得
+$$
+C=\begin{pmatrix}1&\gamma\\\gamma&1+\gamma^2\end{pmatrix},
+\qquad
+E=\tfrac12\begin{pmatrix}0&\gamma\\\gamma&\gamma^2\end{pmatrix}.
+$$
+迹给 $|F|^2=2+\gamma^2$，而 $\log J$ 和 $J-1$ 都为零，所以 $W=\mu\gamma^2/2$。小应变只保留 $\gamma$ 的一次项，故 $E_{22}=\gamma^2/2$ 在近似中消失，$E_{12}=\gamma/2$ 仍保留。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** $\exp(hK)$ 的正交性由 $K^{\mathsf T}=-K$ 得到，且其行列式随 $h$ 连续、在 $h=0$ 为 $1$，所以是转动，$W=0$。对 $F=I+hK$，$J=1+h^2$、$|F|^2=2+2h^2$。由 (10.4)
+$$
+W(F)=\mu[h^2-\log(1+h^2)]+\tfrac{\lambda}{2}h^4
+=\tfrac{\mu+\lambda}{2}h^4+O(h^6).
+$$
+因为 $\mu>0,\lambda\ge0$，四次项系数严格为正。两条矩阵路径一阶相同，但直线路径并不精确保长。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** Jacobi 公式给 $DJ(F)[H]=JF^{-\mathsf T}:H$，从而 $D\log J(F)[H]=F^{-\mathsf T}:H$。分别微分三个依赖 $F$ 的项，可得
+$$
+P=\mu F+[\lambda(J-1)J-\mu]F^{-\mathsf T}.
+$$
+右乘 $F^{\mathsf T}$ 后有 $PF^{\mathsf T}=\mu FF^{\mathsf T}+[\lambda(J-1)J-\mu]I$，两项都对称。代入 $F=I,J=1$，两项应力 $\mu I$ 和 $-\mu I$ 抵消。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** $F\mapsto|F|^4$ 为凸函数，因为范数凸，且 $t\mapsto t^4$ 在 $[0,\infty)$ 上凸且单调。$\psi''(s)=s^{-2}>0$；它扩张为 $+\infty$ 的部分保持凸性，而 $s\downarrow0$ 时趋于无穷，故仍下半连续。因此 $g(F,s)=|F|^4+\psi(s)$ 是正常凸下半连续函数，代入 $s=\det F$ 正好得到所求。平面 $I,-I$ 的行列式都为 $1$，$\psi(1)=0$，故两端的能量都是 $|\pm I|^4=4$。中点能量却因 $\psi(0)=+\infty$ 为无穷，不满足凸性不等式。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** $\partial_y\varphi_2=1$，所以第一项是 $\partial_x(x+xy)=1+y$。$\partial_x\varphi_2=2x$，第二项为 $\partial_y(2x(x+xy))=2x^2$。两项相减得 $1+y-2x^2$。另外，梯度两行是 $(1+y,x)$、$(2x,1)$，直接按交叉乘法也得到同一多项式。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** $F_0$ 上三角，行列式为 $1$，故仿射形变可行。命题 11.5 的梯度平均和 Jensen 不等式给 $\int_\Omega|\nabla\varphi|^4\ge |\Omega||F_0|^4=|\Omega|(2+s^2)^2$。对 Frobenius 范数，四次方严格凸：不同矩阵的严格凸平均使平方范数严格小于相应平方范数的平均，再用平方函数在非负轴的严格递增及凸性即可。故 Jensen 取等要求梯度几乎处处相同，等于其平均 $F_0$。零迹差 $\varphi-F_0x$ 的梯度为零，由 Poincaré 不等式可知它为零，因此极小解唯一。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 取 $\varphi(x,y)=(e^x\cos y,e^x\sin y)$，其两列偏导分别为 $(e^x\cos y,e^x\sin y)^{\mathsf T}$ 与 $(-e^x\sin y,e^x\cos y)^{\mathsf T}$。于是 $\det\nabla\varphi=e^{2x}(\cos^2y+\sin^2y)=e^{2x}>0$。然而若 $0<y<2\pi$，两个不同点 $(x,y)$ 与 $(x,y+2\pi)$ 均在域内且像相同。正行列式保证这个例子里的局部可逆，不排除绕一圈后的重叠。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 对 $F_0$，命题 11.5 强制行列式平均为 $\det F_0=2$；若它几乎处处为 $1$，平均应是 $1$，故无解。$F_1$ 的行列式为 $2\cdot(1/2)=1$，因此仿射形变 $(x,y)\mapsto(2x,y/2)$ 本身满足给定边界与保面积约束。取平均得到的是必要条件，在第二个仿射例中又由显式形变证明了可行。
+
+</div>

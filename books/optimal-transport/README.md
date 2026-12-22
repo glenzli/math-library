@@ -15,6 +15,8 @@
 7. [Wasserstein 距离怎样读出弱收敛](07_wasserstein_distance_and_weak_convergence.md)
 8. [实线上的概率质量如何按分位数配对](08_real_line_quantiles_and_wp.md)
 9. [很少的质量跑得很远，为什么还能挡住收敛](09_wp_weak_convergence_and_moment_tails.md)
+10. [位移插值与 Wasserstein 测地线](10_displacement_interpolation_and_wasserstein_geodesics.md)
+11. [一维 Wasserstein 重心与中位律](11_one_dimensional_wasserstein_barycenters.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -27,3 +29,4 @@
 1. Kantorovich 对偶：从有限表到紧空间连续费用（第五、六章）。
 2. 一维单调耦合：从离散原子到一般分位数的 Wasserstein 公式（第二、八章）。
 3. Wasserstein 几何：紧空间的距离与弱拓扑（第七章）；实线上非紧情形还需要按阶控制尾矩（第九章）。
+4. 位移插值：欧氏空间恒速测地线、一维二次重心及一次距离的中位律（第十、十一章）。

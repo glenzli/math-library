@@ -16,6 +16,9 @@
 8. [各向异性能量、坐标旋转与强椭圆](08_anisotropic_energy_and_acoustic_tensor.md)
 9. [平面应变、平面应力与 Schur 补](09_plane_stress_and_schur_reduction.md)
 
+10. [有限变形里，怎样不把转动错认成应变](10_frame_indifference_and_small_strain_limits.md)
+11. [能量不是凸的，为什么仍可能取得最小值](11_planar_polyconvexity_and_direct_method.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -31,3 +34,5 @@
 5. 非线性弹性与变分理论
 
 第八章已展开各向异性刚度、材料轴旋转和强椭圆；第九章从三维能量比较平面应力与平面应变，并用 Schur 补给出清楚的块矩阵换算。
+
+第十章从有限转动推到小应变；第十一章给出平面多凸能量的直接法，并说明行列式约束及仿射边界的含义。

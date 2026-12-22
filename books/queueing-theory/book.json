@@ -79,6 +79,16 @@
       "title": "第十三章　让观察窗走到无穷：平稳等待的指数极限"
     },
     {
+      "id": "mg1-busy-period-branching",
+      "file": "14_mg1_busy_period_branching.md",
+      "title": "第十四章　一个订单开忙，为什么可能忙完一整串"
+    },
+    {
+      "id": "workload-area-and-regeneration",
+      "file": "15_workload_area_and_regeneration.md",
+      "title": "第十五章　忙期下方的面积，怎样给出长期平均工作量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

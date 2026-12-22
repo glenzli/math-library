@@ -59,6 +59,16 @@
       "title": "第九章　很少的质量跑得很远，为什么还能挡住收敛"
     },
     {
+      "id": "displacement-interpolation-and-wasserstein-geodesics",
+      "file": "10_displacement_interpolation_and_wasserstein_geodesics.md",
+      "title": "第十章　让质量一路移动，比在两头改变份额更短吗"
+    },
+    {
+      "id": "one-dimensional-wasserstein-barycenters",
+      "file": "11_one_dimensional_wasserstein_barycenters.md",
+      "title": "第十一章　给一组分布找中心，为什么要平均分位数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

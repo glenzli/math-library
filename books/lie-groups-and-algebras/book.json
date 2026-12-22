@@ -69,6 +69,16 @@
       "title": "第十一章　SU(2) 的类积分与不可约特征标"
     },
     {
+      "id": "unitary-spectral-coordinates-and-weyl-integration",
+      "file": "12_unitary_spectral_coordinates_and_weyl_integration.md",
+      "title": "第十二章　酉矩阵的特征值为什么不能独立均匀取"
+    },
+    {
+      "id": "alternants-and-unitary-trace-moments",
+      "file": "13_alternants_and_unitary_trace_moments.md",
+      "title": "第十三章　用交替 Fourier 基算酉群上的迹矩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

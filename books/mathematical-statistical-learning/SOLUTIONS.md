@@ -580,3 +580,85 @@ $n\ge16d(2+\sqrt{2\log(1/\delta)})^2/\epsilon$
 **练习 9.5 题解。** 对 $v\in\ker\Sigma$，$\mathbb E(v^\top X)^2=v^\top\Sigma v=0$，故 $v^\top X=0$ 几乎必然。只取核空间的一组有限基，便可在同一个全概率事件上得 $X\perp\ker\Sigma$，即 $X\in\operatorname{ran}\Sigma$。记 $\Pi$ 为投影到其像空间的正交投影，每个 $w$ 与 $\Pi w$ 给出相同预测。投影后的参数集仍紧且凸，条件均值仍由 $\Pi w_\star$ 表示，而在像空间上二阶矩阵的最小特征值正是原矩阵最小的非零特征值。以该值作 $\kappa$ 可直接应用定理 9.3。若 $\Sigma=0$，则 $X=0$ 几乎必然，所有规则给同一个预测，超额风险恒为零，不需要除以任何特征值。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** 原集合由 $w_1^2+w_2^2\le1$ 与 $4w_1^2\le1$ 共同定义，后者完全不限制 $w_2$。此时 $a_1^2=1/4,a_2^2=1$，所以 $E_a=\{4w_1^2+w_2^2\le1\}$。方向二是协方差的零空间，沿它的线性打分平方期望为零；只剩整体参数半径对该方向有关。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** 三项贡献分别是 $\min(1,0.1)=0.1$、$\min(0.01,0.1)=0.01$、$0$，故 $S(0.1)=0.11$，上界为 $\sqrt{0.22/n}$。在 $0<r<0.01$ 时两个正谱方向都贡献 $r$、零方向仍无贡献，故 $S(r)=2r$，上界是 $2\sqrt{r/n}$。这段精确出现的是秩二，而不是最小正特征值的倒数。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** 约束是 $|w|\le1/2$，符号后的样本平均向量是 $B=\sigma_1+\sigma_2$。所以复杂度为
+$\frac12\mathbb E_\sigma|\sigma_1+\sigma_2|$。两符号相同与不同各占一半，绝对和依次为 $2,0$，结果精确为 $1/2$。由二阶矩代替一阶绝对值只能给 $\frac12\sqrt{\mathbb E_\sigma B^2}=\sqrt2/2$。本题是一维，不需要再对交集与椭球额外乘上 $\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** 这里 $\beta=1$，记 $K=R^2C$；对 $0<r\le K$，拆分上界为 $S(r)\le3\sqrt{Kr}$。因此要求
+$\sqrt6\,K^{1/4}r^{1/4}/\sqrt n\le cr$
+是充分的，等价于
+$$
+r\ge 6^{2/3}K^{1/3}c^{-4/3}n^{-2/3}.
+$$
+当其他量固定且 $n$ 足够大，所选尺度落在 $r\le K$ 内。这个计算比较的是确定的复杂度上界，并未把任何未核验的风险过程集中结论包含进来。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** 令 $e$ 为非零特征方向。$X$ 几乎必然沿 $e$，故只有 $w^{\mathsf T}e$ 影响打分。把其他坐标零掉，能达到的最大绝对坐标正是 $\min(R,\sqrt{r/s})$。签名平均沿 $e$ 的分布为 $N(0,s/n)$，所以
+$$
+\mathfrak R_n(R,r)
+=\min(R,\sqrt{r/s})\sqrt{\frac{s}{n}}\,\mathbb E|G|
+=\sqrt{\frac2{\pi n}}\min(R\sqrt{s},\sqrt r)
+$$
+（$G$ 为标准正态）。当 $r<R^2s$ 时，限制方向长度的决定因素改为预测半径；超过阈值后才由参数半径限制。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 岭风险为 $0.41+0.089=0.499$。两个谱方向都非零，不加岭时偏差为零，每个方向的预测方差都是 $\sigma^2/n=0.1$，风险为 $0.2$。岭虽然把方差减小 $0.111$，却引入 $0.41$ 的平方偏差，故总风险更大。已经固定一个 $\lambda$ 后，不能只根据方差下降就保证成为更好的预测估计。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** $\lambda=1$ 时谱份额为 $9/10,1/2,0$，故有效维数为 $1.4$，方差谱和为 $(9/10)^2+(1/2)^2=1.06$。当 $\lambda\downarrow0$，每个正方向的份额趋于一，零方向恒为零，有效维数趋于二；当 $\lambda\to\infty$ 时所有份额趋于零，所以有效维数趋于零。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** $(s+\lambda)^2-4s\lambda=(s-\lambda)^2\ge0$，故 $s\lambda^2/(s+\lambda)^2\le\lambda/4$，等号恰在 $s=\lambda$。将它乘 $\theta_j^2$ 加总，若某个 $\theta_j\ne0$ 且 $s_j\ne\lambda$，就有一项严格小于上界、其余项至多相等，所以整体严格。故整体取等当且仅当 $w_*$ 只在特征值恰为 $\lambda$ 的方向上有非零成分（$w_*=0$ 也平凡取等）。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 训练行 $(1,0)$ 给观测 $Y=0$，所以 $\widehat w_\lambda=(0,0)^{\mathsf T}$。原行预测和真实值皆零，误差为零；新行 $(0,1)$ 的预测是零，真实响应为一，平方误差为 $1$。定理计量的是原来的 $A=\operatorname{diag}(1,0)$，不会为第二方向的错误加权。新设计沿第二方向采样，恰好改变了衡量预测误差的矩阵。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 记 $\eta=\sigma^2/n$。单方向的设计风险为
+$$
+L(\lambda)=\frac{s\theta^2\lambda^2+\eta s^2}{(s+\lambda)^2},\qquad
+L'(\lambda)=\frac{2s^2(\theta^2\lambda-\eta)}{(s+\lambda)^3}.
+$$
+当 $\theta\ne0$，导数在 $\lambda=\eta/\theta^2$ 的左右从负变正，所以唯一最优点为 $\lambda_*=\sigma^2/(n\theta^2)>0$。若 $\theta=0$，导数恒负，风险随 $\lambda$ 增大趋于零，但不会在有限正参数处取得最小值。这是知道真实信号强度后的比较，不自动给出如何从数据选择该最优参数。
+
+</div>

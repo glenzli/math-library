@@ -54,6 +54,16 @@
       "title": "第八章　作用量、角变量与振动周期"
     },
     {
+      "id": "point-symmetries-and-noether-charges",
+      "file": "09_point_symmetries_and_noether_charges.md",
+      "title": "第九章　连续对称究竟保存了哪个量"
+    },
+    {
+      "id": "pendulum-separatrix-and-log-period",
+      "file": "10_pendulum_separatrix_and_log_period.md",
+      "title": "第十章　单摆走到顶点为什么要花无限久"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

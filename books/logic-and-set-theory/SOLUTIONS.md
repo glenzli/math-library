@@ -857,3 +857,78 @@ $$
 Zorn 引理给出极大线性无关集 $B\supseteq S$。若有 $v\in V\setminus\operatorname{span}B$，则 $B\cup\{v\}$ 仍线性无关：若有限线性关系中 $v$ 的系数非零，可解出 $v$ 是 $B$ 中向量的有限线性组合；若系数为零，则余下关系违反 $B$ 线性无关，除非所有系数都零。因此 $B\cup\{v\}$ 是一个严格更大的允许子集，矛盾。所以 $B$ 张成 $V$，是基。特别地，零空间的空集满足线性无关与张成条件。
 
 </div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解 15.1。** $V_0=\varnothing$，$V_1=\{\varnothing\}$，$V_2=\{\varnothing,\{\varnothing\}\}$。$V_3$ 的四个成员依次可列为
+$$
+\varnothing,\qquad \{\varnothing\},\qquad
+\{\{\varnothing\}\},\qquad \{\varnothing,\{\varnothing\}\}.
+$$
+所以 $|V_4|=2^4=16$。最后一个成员就是 von Neumann 序数 $2$；它不在 $V_2$ 里，且 $\operatorname{rk}(2)=2$，因此第一次出现于 $V_3$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解 15.2。** 写 $a=\operatorname{rk}(x),\,b=\operatorname{rk}(y)$。按 (15.1)，$\operatorname{rk}(\{x,y\})=\max(a,b)+1$，$\operatorname{rk}(\{x\})=a+1$。再对有序对的两个成员用一次同样的计算，得 $\operatorname{rk}((x,y))=\max(a,b)+2$；即使 $x=y$，秩的最大值仍按此式。对任意 $z\subseteq x$，(15.1) 的取上确界项只会减少，故 $\operatorname{rk}(z)\le a$。幂集的秩因此至多 $a+1$；而 $x$ 本身是幂集的一个成员，故也至少为 $a+1$。所以 $\operatorname{rk}(\mathcal P(x))=a+1$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解 15.3。** 展开两层定义可交换取上确界的顺序，得到
+$$
+\operatorname{rk}(\bigcup x)
+=\sup_{y\in x}\sup_{z\in y}(\operatorname{rk}(z)+1)
+=\sup_{y\in x}\operatorname{rk}(y).
+$$
+若 $\operatorname{rk}(x)=\beta+1$，所有成员秩至多 $\beta$，并且必须有一个成员秩恰为 $\beta$：否则成员秩的后继都不超过 $\beta$，与它们的上确界为 $\beta+1$ 矛盾。故并集秩为 $\beta$。若 $\operatorname{rk}(x)=\lambda$ 是非零极限，成员秩的后继在 $\lambda$ 中无界，成员秩自身也无界；若它们被某个 $\eta<\lambda$ 界住，后继便被 $\eta+1<\lambda$ 界住，矛盾。故并集秩为 $\lambda$。差别在于后继上界必须由某项达到，极限上界来自无界的一串项。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解 15.4。** 由从空集反复取幂集，所有有限层都是有限集，所以 $x\in V_\omega$ 的成员只有有限个。它们的秩小于 $x$ 的有限秩，可递归定义 $b(x)=\sum_{y\in x}2^{b(y)}$，空和为零。对 $x,x'$ 的秩的最大值归纳：它们的成员编码按归纳假设互不混淆；因此两个有限二进制和相等，只能是指数集合相同，于是两个成员集合也相同。基础情形空集唯一。故 $b$ 给 $V_\omega$ 到 $\mathbb N$ 的注入。另一方面所有有限序数都在 $V_\omega$，给反向注入；用 Cantor–Bernstein 定理得到可数无限，没有对任意有限集族作选择。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解 15.5。** 因 $\operatorname{rk}(\alpha)=\alpha$ 对序数成立，$\operatorname{rk}(A)=\sup_{\alpha\in A}(\alpha+1)$。若 $A$ 有最大元素 $\gamma$，则 $\sup A=\gamma$、$\operatorname{rk}(A)=\gamma+1$。若 $A$ 非空且无最大元素，对每个 $\alpha\in A$ 有更大的 $\alpha'\in A$，故 $\alpha+1\le\alpha'\le\sup A$，从而 $\operatorname{rk}(A)\le\sup A$；反向由 $\alpha\le\alpha+1$ 得到。空集两者都为零。若所有序数组成一个集合 $A$，其上确界 $\eta$ 仍是序数，则 $\eta+1$ 也必在 $A$ 中，与 $\eta$ 为上界矛盾。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解 16.1。** $x\subseteq y$ 写作 $\forall z\in x\ (z\in y)$，仅有有界量词，故由命题 16.1 对传递集合绝对。具体反例令 $y=\varnothing$、$a=\{\varnothing\}$、$x=\{a\}$，取 $M=\{x,y\}$。有 $a\in x$ 但 $a\notin M$，所以 $M$ 不传递；全体集合中 $a\notin y$，因此 $x\nsubseteq y$。而在 $M$ 中没有任何元素属于 $x$（唯一那个成员 $a$ 不在 $M$），限制后的全称公式空真。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解 16.2。** 在全体集合中见证唯一为 $\mathcal P(x)$，由练习 15.2，秩为 $\operatorname{rk}(x)+1$。若 $x\in V_\beta$，则 $\operatorname{rk}(x)<\beta$，所以见证秩至多为 $\beta$，因而属于 $V_{\beta+1}$。若 $\beta$ 是非零极限，$\operatorname{rk}(x)+1<\beta$，故见证已经在 $V_\beta$。反例取 $\beta=1$、$x=\varnothing$：见证 $\{\varnothing\}$ 的秩为一，不在 $V_1$。这里比较的是全体集合中的见证是否落入某层，并没有仅从内部表示猜测谁是外部幂集。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解 16.3。** 记序列为 $\lambda_0<\lambda_1<\cdots$，其上确界为 $\lambda$。偶数项和奇数项的两个子序列都仍以上确界 $\lambda$ 为极限。对 $\mathcal A$，用偶数项的旧反射层：任何有限参数元组都落入某个这样的旧层，全体集合中若有见证，由旧层反射先取一个旧层的见证，再用旧层对其子公式的反射确认它在全体集合中也是见证。于是 $\lambda$ 对 $\mathcal A$ 有完整见证性质，定理证明中的结构归纳即给反射。对 $\mathcal B$ 使用奇数项同理。没有假设哪一个偶数层也反射 $\mathcal B$，所以不能把结论写成「每个旧层都反射两份表」。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解 16.4。** 最小非零极限序数是 $\omega$，并且 $\operatorname{rk}(\omega)=\omega$。若把最小秩 $\omega$ 当作能容纳见证的层号，就指向 $V_\omega$；但 $\omega\notin V_\omega$，因为 (15.3) 要求元素的秩严格小于层号。要把见证放进层，须至少取其秩的后继 $\omega+1$。在一般收集步骤中应对所有最小见证秩先取后继，再一起取上确界；单取最小秩本身会在某个最大最小秩达到上确界时漏掉它。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解 16.5。** 在 $V_1=\{\varnothing\}$ 取 $a=\varnothing$。限制到 $V_1$ 后，没有不同于 $a$ 的元素，故否定存在式为真；在全体集合中，$\{\varnothing\}$ 就是一份不同于 $a$ 的见证，所以原公式为假。若只看原始公式的最外形状，它是一个否定，没有任何表面存在式需要检验；于是错误地放过了 $V_1$。对子公式封闭后，$\exists z(z\ne a)$ 被单独列入存在式的见证检查。选层时必须把至少一份不同于 $a$ 的元素保留下来，这样否定步骤才能继承内层真假，从而修复问题。
+
+</div>

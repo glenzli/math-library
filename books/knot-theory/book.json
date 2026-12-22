@@ -64,6 +64,16 @@
       "title": "第十章　沿单位圆读取 Levine–Tristram 签名"
     },
     {
+      "id": "torus-knots-and-van-kampen-groups",
+      "file": "11_torus_knots_and_van_kampen_groups.md",
+      "title": "第十一章　环面结的外部怎样给出两个生成元"
+    },
+    {
+      "id": "centers-and-peripheral-slopes-of-torus-knots",
+      "file": "12_centers_and_peripheral_slopes_of_torus_knots.md",
+      "title": "第十二章　环面结群的中心与边界斜率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

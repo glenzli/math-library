@@ -59,6 +59,16 @@
       "title": "第九章　厚度可以自由变薄，还是被夹住不动"
     },
     {
+      "id": "frame-indifference-and-small-strain-limits",
+      "file": "10_frame_indifference_and_small_strain_limits.md",
+      "title": "第十章　有限变形里，怎样不把转动错认成应变"
+    },
+    {
+      "id": "planar-polyconvexity-and-direct-method",
+      "file": "11_planar_polyconvexity_and_direct_method.md",
+      "title": "第十一章　能量不是凸的，为什么仍可能取得最小值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

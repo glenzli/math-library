@@ -15,6 +15,8 @@
 7. [有限总体正态近似与学生化覆盖](07_finite_population_clt_and_studentized_coverage.md)
 8. [调整协变量能省下哪部分抽签波动](08_covariate_adjustment_by_design.md)
 9. [分组不够平衡，重新抽一次会怎样](09_rerandomization_balance_and_limit_law.md)
+10. [按班抽签时，实验是要代表学生还是代表班级](10_cluster_randomization_and_estimand_weights.md)
+11. [同组有人接受处理，没有接受的人会怎样](11_two_stage_randomization_and_spillovers.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,3 +25,5 @@
 各章从所需先修与可检验的例子出发。
 
 尖锐零假设的有限样本检验之后，第六章计算异质效应的设计方差，第七章证明有限总体正态近似和学生化区间的渐近覆盖。第八章用固定调整的设计方差及组别斜率估计区分事后调整，第九章用对称接受事件说明事前重随机，并推导截断高斯极限。不等概率设计可另行展开。
+
+第十章分开整群随机下的个人平均与群平均，并在抽签层计算方差。第十一章加入第二层群内抽签，给出覆盖策略下的溢出目标、正性边界和尖锐检验条件。

@@ -84,6 +84,16 @@
       "title": "第十四章　基数比较与选择公理"
     },
     {
+      "id": "cumulative-hierarchy-and-rank",
+      "file": "15_cumulative_hierarchy_and_rank.md",
+      "title": "第十五章　从空集一层层往上，为什么每个集合都有秩"
+    },
+    {
+      "id": "bounded-absoluteness-and-finite-reflection",
+      "file": "16_bounded_absoluteness_and_finite_reflection.md",
+      "title": "第十六章　检查一批集合论公式，怎样找一个够高的层"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

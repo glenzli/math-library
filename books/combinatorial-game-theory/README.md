@@ -17,6 +17,8 @@
 9. [减法游戏的有限周期与反常制偏移](09_subtraction_games_periodicity_and_misere_shift.md)
 10. [开关的两个端点与合局的温度](10_switches_and_pairwise_temperature.md)
 11. [有限开关和的交错阈值与降温](11_alternating_switch_sums_and_cooling.md)
+12. [Wythoff 博弈与 Beatty 互补](12_wythoff_positions_and_beatty_partitions.md)
+13. [放宽对角走法：带宽与一步必胜策略](13_wythoff_move_bandwidth_and_winning_choices.md)
 
 [习题解答](SOLUTIONS.md)
 

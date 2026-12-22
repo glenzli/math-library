@@ -19,6 +19,8 @@
 11. [M/G/1 的平稳重交通极限](11_mg1_stationary_heavy_traffic_limit.md)
 12. [等待路径怎样反射成 Brownian 扩散](12_reflection_and_single_server_diffusion.md)
 13. [让观察窗走到无穷：平稳等待的指数极限](13_stationary_heavy_traffic_via_suprema.md)
+14. [一个订单开忙，为什么可能忙完一整串](14_mg1_busy_period_branching.md)
+15. [忙期下方的面积，怎样给出长期平均工作量](15_workload_area_and_regeneration.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -27,3 +29,5 @@
 各章从所需先修与可检验的例子出发。
 
 第八章构造连续时间工作量，比较 Poisson 到达观察与时间观察；第九章讨论非抢占双类优先，第十章证明开放 Jackson 网络的乘积形式。第十一章从 M/G/1 的变换得到平稳重交通极限；第十二、十三章由反射映射处理一般到达的有限窗口扩散近似，再控制无限时段的最大值，证明一类一般到达的平稳指数极限。
+
+第十四章用分枝表示证明忙期的变换和矩，第十五章对工作量的再生面积作平方账本，给出无需平稳变换的长期均值计算。

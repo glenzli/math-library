@@ -17,6 +17,8 @@
 9. [ODE 积分形式中的求积误差](09_quadrature_on_ode_integral_forms.md)
 10. [刚性与隐式 Euler 方法](10_backward_euler_for_stiff_equations.md)
 11. [线性多步法的零稳定性与收敛](11_linear_multistep_zero_stability.md)
+12. [θ 格式与 BDF2 的刚性阻尼](12_a_stable_theta_and_bdf2_methods.md)
+13. [BDF2 二步能量与收敛](13_bdf2_dissipative_energy_and_convergence.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -27,7 +29,7 @@
 
 配合数学分析的极限和完备性、线性代数的矩阵性质，并在后续接优化与变分方法。
 
-下一批章节依学科主线安排如下。
+第十二章把 A 稳定与刚性远端阻尼分开；第十三章用二步能量证明耗散 BDF2 的稳定性与二阶误差。后续章节仍依学科主线安排如下。
 
 1. 线性系统与相图
 2. 稳定性与 Lyapunov 方法

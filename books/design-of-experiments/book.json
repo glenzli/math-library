@@ -59,6 +59,16 @@
       "title": "第九章　分组不够平衡，重新抽一次会怎样"
     },
     {
+      "id": "cluster-randomization-and-estimand-weights",
+      "file": "10_cluster_randomization_and_estimand_weights.md",
+      "title": "第十章　按班抽签时，实验是要代表学生还是代表班级"
+    },
+    {
+      "id": "two-stage-randomization-and-spillovers",
+      "file": "11_two_stage_randomization_and_spillovers.md",
+      "title": "第十一章　同组有人接受处理，没有接受的人会怎样"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

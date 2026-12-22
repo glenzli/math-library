@@ -59,6 +59,16 @@
       "title": "第九章　量词为什么要在翻译时分别处理"
     },
     {
+      "id": "heyting-nuclei-and-double-negation",
+      "file": "10_heyting_nuclei_and_double_negation.md",
+      "title": "第十章　双重否定怎样把 Heyting 代数变成布尔代数"
+    },
+    {
+      "id": "regular-opens-and-maximal-kripke-worlds",
+      "file": "11_regular_opens_and_maximal_kripke_worlds.md",
+      "title": "第十一章　正则开集和极大世界，怎样算出布尔化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

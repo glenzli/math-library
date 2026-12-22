@@ -772,3 +772,85 @@ $\sigma^2=\operatorname{Var}(S)+\operatorname{Var}(A)=\operatorname{Var}(S)+m^2=
 最后 $\delta/\varepsilon_\delta=(1-\delta)/m\to1/m$，所以 $\delta W_\delta^*$ 的指数极限均值为 $\mathbb E S^2/(2m)$，与第十一章的参数吻合。
 
 </div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** 此时 $b_1=b_2=1$，$\rho=1/2$，且忙期等于总人数，因为每人恰好消耗一单位服务。总人数和忙期的期望都为 $1/(1-1/2)=2$，$\mathbb EB^2=1/(1-1/2)^3=8$，方差为 $8-2^2=4$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** 指数服务的变换代入定理得
+$\beta=\mu/[\mu+u+\lambda(1-\beta)]$，乘开就是正文的二次式。选择小根：$u>0$ 时多项式在 $0,1$ 分别为正、负，$u=0$ 时小根是 $1$，所以都落在允许区间，且分母正。矩公式给
+$$
+\operatorname{Var}(B)=\frac{2\mu}{(\mu-\lambda)^3}-\frac1{(\mu-\lambda)^2}
+=\frac{\mu+\lambda}{(\mu-\lambda)^3}.
+$$
+同均值的一份指数变量方差为 $(\mu-\lambda)^{-2}$，相差 $2\lambda/(\mu-\lambda)^3>0$。指数服务并不使整个忙期只有一次指数等待。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** 给定第一笔服务 $S=s$，没有任何后来订单当且仅当其服务区间没有到达，概率为 $e^{-\lambda s}$。故无条件概率为 $\mathbb E e^{-\lambda S}=\phi(\lambda)$。这一条件概率随 $s$ 减小而增加，因此除非 $S$ 恒定等退化情形，单订单忙期与第一笔服务长度并不独立。至少一个直接孩子出现后，因为每次服务严格为正，整个忙期会超过 $S$；所以「只有初始订单」和 $B=S$ 在此模型中确是同一事件。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** 可取 $\Pr(S=k)=C/k^3$，$k=1,2,\ldots$，其中 $C$ 为归一化常数。第一矩由 $\sum k^{-2}$ 有限，第二矩由 $\sum k^{-1}$ 发散。选择 $\lambda=1/(2\mathbb ES)$，负荷为 $1/2$。忙期均值是 $2\mathbb ES<\infty$；但 $B\ge S$，故二阶矩与方差都无限。稳定负荷控制的是期望繁殖数，不会自动增加服务时长的有限矩阶数。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** 初始连续做 $w$ 单位工作时新增 $K_w\sim\operatorname{Pois}(\lambda w)$ 个直接孩子，每个子树的服务总量同分布于普通的 $B$。所以
+$$
+\mathbb E e^{-u B_w}
+=e^{-uw}\mathbb E[\beta(u)^{K_w}]
+=\exp[-w(u+\lambda(1-\beta(u)))].
+$$
+直接对总和求期望，$\mathbb EB_w=w+\lambda w\,\mathbb EB=w/(1-\rho)$。初始工作量不是服务分布抽样，但后代的每笔服务仍服从原分布。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解答。** 此时 $\rho=1/2,b_1=b_2=1$。固定 $w=2$ 时 $\mathbb E\tau_w=4$，面积由定理为
+$(2^2+(1/2)\cdot1\cdot4)/(2\cdot(1/2))=6$。从空开始每次重新开忙的初始量实际上是 $1$，平均周期面积为 $1/[2(1/2)^2]=2$。周期平均长度为 $1/[(1/2)(1/2)]=4$，故长期工作量平均为 $2/4=1/2$。固定的较大初始量与周期里的典型开忙不能互换。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解答。** 周期忙时为 $B$、闲时为一个均值 $1/\lambda$ 的等待，所以长期忙比例为
+$$
+\frac{\mathbb EB}{1/\lambda+\mathbb EB}
+=\frac{b_1/(1-\rho)}{1/[\lambda(1-\rho)]}=\lambda b_1=\rho .
+$$
+周期独立，同样可由强大数律得出比值，且最后不完整周期排除的方法只使用周期长度可积。两项都只依赖第一矩，因此即使二阶矩无限，忙的时间比例仍可这样算出。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解答。** 负荷都为 $0.7$。确定时长时 $b_2=1$，平均工作量为 $0.7/[2(0.3)]=7/6$；均值一的指数时长给 $b_2=2$，故为 $7/3$。忙的时间比例都为 $0.7$，因为比例由第一矩决定。等负荷不意味着到达时面对同样的残余工作；更大的服务变异通过第二矩体现为更大的平均积压。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解答。** 无到达时 $W(t)=(w-t)_+$，到空前面积为 $\int_0^w(w-t)dt=w^2/2$。保持 $b_1,b_2$ 固定，在定理中令 $\lambda\to0$，有 $\rho\to0$，结果同样趋于 $w^2/2$。当 $\lambda=0$，先前的积压结束后系统永远空，不再有「下一次到达触发的新忙期」，因此以再次开忙建立的周期无须也无法原样定义。此时长期工作量直接为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解答。** 负荷小于一给 $\mathbb EB=b_1/(1-\rho)<\infty$，空闲期又有有限期望 $1/\lambda$，所以周期平均长度有限。初始订单时长为 $S$ 时，忙期最初 $S$ 时间内工作量至少为 $S-t$，因为后来到达只能增加工作量，且最初的任务在此之前尚未结束。因此忙期面积至少为 $S^2/2$，期望无限。这里不必使用只在有限二阶矩下证明的平方账本期望公式。
+
+</div>

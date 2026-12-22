@@ -69,6 +69,16 @@
       "title": "第十一章　线性多步法的零稳定性与收敛"
     },
     {
+      "id": "a-stable-theta-and-bdf2-methods",
+      "file": "12_a_stable_theta_and_bdf2_methods.md",
+      "title": "第十二章　同样 A 稳定，谁能压掉极快的模态"
+    },
+    {
+      "id": "bdf2-dissipative-energy-and-convergence",
+      "file": "13_bdf2_dissipative_energy_and_convergence.md",
+      "title": "第十三章　二步法的收缩要把两项历史一起量"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

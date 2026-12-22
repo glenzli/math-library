@@ -1036,3 +1036,84 @@ $$
 这和 $\operatorname{Re}z<0$ 矛盾。因此在整个开左半平面，两个特征根都严格在单位圆内，正是第 11.5 节的 A 稳定条件。若还考察虚轴，则能取到 $\operatorname{Re}z=0$ 的上述情形必须有 $a=1,\ b=0$，因而 $z=0$。这与 $z=0$ 时确有一个根等于 $1$ 一致。
 
 </div>
+
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**12.1** 代 $z=iy,\theta=3/4$，得
+$$
+|R_\theta(iy)|^2=\frac{1+y^2/16}{1+9y^2/16}\ \longrightarrow\ \frac19
+$$
+当 $y\to\infty$。对 $y\ne0$ 此值严格小于一，但远端模趋于 $1/3$，非零，所以不是 L 稳定。把振荡幅度压小与把未解析的远端模态压到零是两种要求。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**12.2** 写 $R_\theta(z)=1+z/(1-\theta z)=1+z+\theta z^2+\theta^2 z^3+O(z^4)$。精确因子 $e^z=1+z+z^2/2+z^3/6+O(z^4)$，故只有 $\theta=1/2$ 匹配二次；此时三次系数差为 $1/4-1/6=1/12$，即 $R_\theta-e^z=z^3/12+O(z^4)$。这是标量局部乘子比较，不单独给出一般非线性模型的误差定理。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**12.3** 在 $z=-1$，两根为 $(2\pm i)/5$，模为 $1/\sqrt5$。在 $z=-1/2$，两根都是 $1/2$，通解 $U_n=(c_0+c_1 n)2^{-n}$。给定 $U_0,U_1$，有 $c_0=U_0,\ c_1=2U_1-U_0$。虽然重根带来一个线性因子 $n$，但 $n2^{-n}\to0$；重根位于单位圆内部，不同于单位圆上的重根。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**12.4** 梯形给 $(1-50)/(1+50)=-49/51$，后向 Euler 给 $1/(1+100)=1/101$。BDF2 此时 $D=203$，两根模为 $1/\sqrt{203}$。从给定历史实际递推，
+$$
+U_2=\frac{4}{203},\qquad U_3=\frac{4U_2-U_1}{203}=-\frac{187}{203^2}.
+$$
+模长 $1/\sqrt{203}$ 描述固有指数模态，不是 $U_n$ 前的递推系数 $4/203$，也不是一个给定初始历史每一步的实际缩放因子。两个模态的系数由两项初值共同决定。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**12.5** 写 $z=-s,\ s\ge0$，分母为 $1+\theta s>0$。由（12.2），$|R_\theta|\le1$ 等价于 $2s-(1-2\theta)s^2\ge0$，所以点集是 $[-2/(1-2\theta),0]$。在原点 $R_\theta=1$，左端点代入分式得 $R_\theta=-1$，二者都没有严格衰减。开区间内不等式严格。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**13.1** 与恒零轨道比较，令 $a=U_{n+1},b=U_n,c=U_{n-1}$。式（13.2）给 $3a-4b+c=-2h\alpha a$。因此
+$$
+\mathcal E(a,b)+\|a-2b+c\|^2+4h\alpha\|a\|^2=\mathcal E(b,c).
+$$
+最后一项来自原方程的耗散系数 $\alpha$；中间项是二步离散产生的非负二阶差分量，即使 $\alpha=0$ 也可能不为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**13.2** 对 $F=0$，递推特征根为 $1,1/3$，所以 $U_n=c_0+c_1 3^{-n}$。由 $U_0=0,U_1=1$ 得 $U_n=\tfrac32(1-3^{-n})$，从零严格递增，因此最新坐标的模长不是单调不增。头两组历史能量为 $\mathcal E(1,0)=5$ 和 $\mathcal E(4/3,1)=16/9+25/9=41/9<5$。下降的 $4/9$ 恰是 $|4/3-2|^2$，符合（13.3）。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**13.3** $u\mapsto\tanh u$ 递增且导数 $1/\cosh^2u$ 介于 $0$ 与 $1$，故 $F=-\tanh u$ 单调不增，是耗散的，且全局 Lipschitz 常数可取 $L=1$。此时 $G(x)=3x+2h\tanh x$，取 $C=3+2h,\ \tau=3/(3+2h)^2$。命题 13.1 的 $x-\tau(G(x)-b)$ 的收缩率不超过 $\sqrt{1-9/(3+2h)^2}<1$ 对任意 $h>0$ 成立，所以任意正步长都给唯一新值。这个收缩率是求解固定一步方程的迭代率，不是两条时间轨道的每步衰减率。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**13.4** 由 $(t-h)^3=t^3-3t^2h+3th^2-h^3$、$(t-2h)^3=t^3-6t^2h+12th^2-8h^3$，得
+$$
+\frac{3t^3-4(t-h)^3+(t-2h)^3}{2h}=3t^2-2h^2.
+$$
+所以缺陷为 $-2h^2$，确为二阶，$|-2h^2|\le h^2\max|u'''|=6h^2$。二次函数没有三次余项，并且常数与二阶 Taylor 项正好抵消，因此差分公式与导数完全一致。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**13.5** 起步相同给 $\mathcal E(e_1,e_0)=0$。直接用（13.4）得 $\|e_m\|\le\sqrt{\mathcal E(e_m,e_{m-1})}\le4\sum_{j=2}^m h\|\delta_j\|\le4T\eta$。若只有第 $k$ 步有非零扰动，$m<k$ 时两列相同，之后的统一界是 $4h\|\delta_k\|\le4h\eta$，不是 $4T\eta$。扰动只在进入时付一次代价，之后的无扰动二步能量不增。
+
+</div>

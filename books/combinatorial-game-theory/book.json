@@ -69,6 +69,16 @@
       "title": "第十一章　有限开关和的交错阈值与降温"
     },
     {
+      "id": "wythoff-positions-and-beatty-partitions",
+      "file": "12_wythoff_positions_and_beatty_partitions.md",
+      "title": "第十二章　Wythoff 博弈的败局为什么排成黄金比例"
+    },
+    {
+      "id": "wythoff-move-bandwidth-and-winning-choices",
+      "file": "13_wythoff_move_bandwidth_and_winning_choices.md",
+      "title": "第十三章　把对角走法放宽一格之后，败局怎样重排"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

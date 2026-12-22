@@ -412,3 +412,67 @@ $$
 所以对这个具体公式，上述证明只需这一条，而不是分别为其中每个关系或存在子式添加同一模式。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 在链上，若 $x\le y$，任意 $z$ 都满足 $z\wedge x\le y$，故 $x\to y=1$；若 $x>y$，则 $z\wedge x\le y$ 当且仅当 $z\le y$，故 $x\to y=y$。因此 $\neg0=1,\neg a=0,\neg1=0$，给 $\neg\neg0=0,\neg\neg a=1,\neg\neg1=1$。固定点只有 $0,1$，以通常二元布尔运算构成布尔化。原来互异的 $a,1$ 被合并，$0$ 仍与它们不同。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 映射 $0\mapsto a,\ a\mapsto a,\ 1\mapsto1$ 显然单调、扩张、幂等。线序中任一单调映射保持两个元素的最小值，所以它还保合取，确是核。在原链 $a\to0=0$，故 $j(a\to0)=a$。另一方面 $ja=j0=a$，固定点代数的 $a\to_j a$ 是顶元 $1$。由于两值不等，保蕴涵不能从核的定义推出。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 若 $ja=jb$，取一次否定并用 $\neg\neg\neg a=\neg a$，得 $\neg a=\neg b$；反向再取否定即得 $ja=jb$。定理 10.2 说明 $j$ 是到新代数的 Heyting 同态，因此将一份运算中的 $a$ 换为有同一像的 $b$，再作 $j$ 的结果不变。例如 $j(a\to c)=ja\to_j jc=jb\to_j jc=j(b\to c)$；在第二个参数上交换同样成立，合取与并也同理。这里说的是替换前后属于同一个等价类，不是原代数里结果必须相等。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** $\neg U$ 恰是 $\{n\}$：$r$ 能扩张到 $m$，$m$ 本身在 $U$，只有 $n$ 的全部扩张不在 $U$。再取否定得 $\neg\neg U=U$；同理 $\neg\neg V=V$。原并为 $\{m,n\}$，其否定为 $\varnothing$，故原并的双重否定为全世界 $\{r,m,n\}$。所以固定元素 $U,V$ 的原并不是固定点，新并才是全世界，不能把布尔化的并理解成原并的限制。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 由保合取与假设，$k(a)\wedge k(\neg a)=k(a\wedge\neg a)=k(0)=0$。扩张性给 $\neg a\le k(\neg a)$，故 $k(a)\wedge\neg a=0$，即 $k(a)\le\neg\neg a$。而双重否定本身是核且固定零，所以在按逐点序比较的所有固定零的核中，它是最大者。条件 $k(0)=0$ 不能省去：练习 10.2 的核在 $0$ 处严格大于双重否定。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 两区间本身已是正则开集。交为空，而新并为 $\operatorname{int}([-2,2])=(-2,2)$；普通并是 $(-2,0)\cup(0,2)$，恰比新并少零。$U$ 的补是 $\operatorname{int}(\mathbb R\setminus(-2,0))=(-\infty,-2)\cup(0,\infty)$。原补集包含端点 $-2,0$，但是布尔补是正则开集，必须取内点。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** $r$ 的极大扩张是 $a,b$，$s$ 的是 $b,c$。因此由 (11.3)，$S=\{a,b\}$ 对应的固定点为 $\{r,a,b\}$。它的补对应极大点集的补 $\{c\}$，且只有 $c$ 的所有极大扩张在 $\{c\}$ 内，所以补为 $\{c\}$。原并是 $\{r,a,b,c\}$，少了 $s$；新并再取双重否定时，由于 $s$ 的极大扩张 $b,c$ 均在原并内，它也被收进来，得到全世界。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 任取非空上闭集 $U$ 及 $u\in U$。对每个 $x\in\mathbb N$，点 $\max(x,u)$ 是 $x$ 的一个扩张且属于 $U$，所以没有点在 $\neg U$ 内，故 $\neg\neg U=\mathbb N$。空集的双重否定仍为空。因此不动点恰为 $\varnothing,\mathbb N$ 两个。无限链没有极大元素，$\mathcal P(\varnothing)$ 却只有一个值；若硬套有限公式，会把本来不同的两个固定点合并，出错处正是每个点不必有极大扩张。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 这些正则开区间递减，最大的一项是 $U_1=(-1,2)$，故它就是上确界。集合交为 $[0,1]$：两个端点均在每一项内，但区间外任一点都会被足够大的 $n$ 排除。集合交不是开集，所以不能在正则开集代数中作为下界。取内点得下确界 $(0,1)$，它是正则开集，且包含所有同时在各 $U_n$ 内的开集。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** $p$ 的迫真集合 $U$ 是 $\{w_1\}$。每个点都有扩张 $w_1\in U$，故 $\neg U=\varnothing,\ \neg\neg U=W$。蕴涵 $\neg\neg p\to p$ 的迫真集合是 $W\to U=U$：从 $w_0$ 检查蕴涵时，$w_0$ 自己满足前件但不满足后件，而 $w_1$ 满足两者。把这三个原值分别应用 $j$，得到 $W,W,W$；布尔化只看到极大点 $w_1$ 的取值。故即使在布尔化后为真，也不能推出公式在原根世界成立。
+
+</div>

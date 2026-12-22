@@ -18,6 +18,8 @@
 
 9. [结的签名：从对称形式辨认镜像](09_classical_knot_signature_and_mirrors.md)
 10. [沿单位圆读取 Levine–Tristram 签名](10_levine_tristram_signatures_and_jumps.md)
+11. [环面结的外部怎样给出两个生成元](11_torus_knots_and_van_kampen_groups.md)
+12. [环面结群的中心与边界斜率](12_centers_and_peripheral_slopes_of_torus_knots.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -28,3 +30,5 @@
 第七章从第三章构造的 Seifert 曲面出发，计算截开的结外部中的正、负推离；第八章在无限循环覆盖中把层间关系写成 Alexander 多项式，并用它约束结的亏格。下一步可比较 Alexander 多项式与 Jones 多项式各自能检测的结型信息。
 
 第九章用实对称型的签名辨认两个同多项式的镜像；第十章沿单位圆读 Hermitian 矩阵的正、负、零方向，并在单根处精确算出跳跃。
+
+第十一、十二章从两个实心环面的开覆盖计算环面结群，再用自由积词型读出中心、无序绕行参数及原环面平行线的边界斜率。

@@ -773,3 +773,95 @@ $$
 **解 11.5。** 第七章给双覆盖的核 $\{I,-I\}$。在 $V_n$ 上，$-I$ 每个张量因子作用为 $-1$，故它的作用为 $(-1)^nI$。下降到商群的充要条件是核的作用平凡：必要性显然，充分性由令商元素的作用等于任一原像的作用来构造，且覆盖为商映射所以所得作用连续。由此恰为偶数 $n$ 可下降。满射拉回不改变不变子空间，因此任一 $\operatorname{SO}(3)$ 的连续有限维复不可约表示拉回后仍不可约，只能是某个 $V_n$；它在核上平凡，所以 $n$ 为偶数。反过来这些下降表示不可约且两两不同构，否则拉回会与定理 11.2 矛盾。三维旋转角 $\varphi$ 可取 $\operatorname{SU}(2)$ 的一个升举角 $\theta=\varphi/2$，因为双覆盖把四元数角变为两倍的转角；$V_2$ 的特征标为 $e^{2i\theta}+1+e^{-2i\theta}=1+2\cos\varphi$，也不受换另一个升举影响。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 写 $b=e^{i\theta}$，直接相乘给
+$$
+[X,D]=\begin{pmatrix}0&(b-1)w\\(b-1)\bar w&0\end{pmatrix},
+\qquad
+D^*[X,D]=\begin{pmatrix}0&(b-1)w\\(1-\bar b)\bar w&0\end{pmatrix}.
+$$
+后者的下三角项确为上三角项的负共轭。因而独立复坐标被乘以 $b-1$，面积乘 $|b-1|^2=2-2\cos\theta$。对 $b=-1$，坐标被乘 $-2$，面积乘 $4$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 取出现至少两次的特征值为 $z$。若另有特征值 $w$，设其单位特征向量为 $v$。酉矩阵正规，特征正交分解给它在 $v^\perp$ 上乘 $z$、在 $\mathbb C v$ 上乘 $w$，所以是 $zI+(w-z)vv^*$。若三个特征值都为 $z$，取 $w=z$，任意单位 $v$ 都可。$vv^*$ 只依赖直线 $[v]$；这些直线由复射影平面 $\mathbb{CP}^2$ 参数化，三个标准坐标片都是两复维。故这些矩阵是 $\mathbb T^2\times\mathbb{CP}^2$ 的光滑像，实维至多 $2+4=6$，小于 $\dim_{\mathbb R}\mathrm U(3)=9$。用正文的低维小立方覆盖估计，像对于体积从而 Haar 测度为零。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 有向角差模 $2\pi$ 的密度为 $(1-\cos t)/(2\pi)$。较短弧不超过 $a$ 等价于 $t\in[0,a]\cup[2\pi-a,2\pi]$。两个区间除端点外不交，并且密度关于 $0$ 对称，所以所求概率为
+$$
+2\int_0^a\frac{1-\cos t}{2\pi}\,\mathrm dt=\frac{a-\sin a}{\pi}.
+$$
+在 $a=0$ 与 $\pi$ 分别得到 $0$ 与 $1$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 给任意 $b\in\mathbb T$，用 $E=\operatorname{diag}(b,1,\ldots,1)$ 左乘，$EU$ 与 $U$ 同分布，且 $\det(EU)=b\det U$。故 $\det U$ 的分布对所有圆周转动不变，只能是圆周上的均匀概率测度。直接积分 $e^{ik\theta}$ 即得 $k=0$ 时为 $1$，整数 $k\ne0$ 时为 $0$；函数在圆周上从不遇到零，负次幂也有定义。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 若 $a\ne b$，通过在左侧乘一个把第 $a$ 行乘以 $-1$、其余行不动的酉对角矩阵，$\mathbb E(U_{aa}\overline{U_{bb}})$ 变号，故为零。对固定一列，左侧的置换矩阵使这一列中每个元素的模平方有同一期望，而列的模平方总和为 $1$，故每个模平方的期望为 $1/n$。所以 $\mathbb E|\operatorname{tr}U|^2=\sum_a\mathbb E|U_{aa}|^2=1$。又 $|z_a|=1$，展开两侧得
+$$
+\sum_{a<b}|z_a-z_b|^2=n\sum_{a=1}^n|z_a|^2-\left|\sum_{a=1}^n z_a\right|^2
+=n^2-|\operatorname{tr}U|^2 .
+$$
+取期望得到 $n^2-1$。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 设 $d=\lambda_1-\lambda_2\ge0$。分子为 $z_1^{\lambda_1+1}z_2^{\lambda_2}-z_2^{\lambda_1+1}z_1^{\lambda_2}$，分母为 $z_1-z_2$，故
+$$
+s_\lambda(z_1,z_2)
+=(z_1z_2)^{\lambda_2}\frac{z_1^{d+1}-z_2^{d+1}}{z_1-z_2}
+=(z_1z_2)^{\lambda_2}\sum_{j=0}^d z_1^{d-j}z_2^j.
+$$
+右侧在 $z_1=z_2=z\in\mathbb T$ 有值 $(d+1)z^{\lambda_1+\lambda_2}$，这也是 Laurent 多项式延伸的取值。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 在行列式的第 $j$ 列提取因子 $z_j^h$，同样等于把每个行指数都加 $h$。因此 $(\det U)^h s_\mu(U)=s_{\mu+(h,\ldots,h)}(U)$，后一个指标仍弱递减。因为 $|z_j|=1$，只要用 Laurent 幂，负的 $h$ 不产生奇点。定理 13.1 的正交性给积分为 $1$ 当且仅当 $\lambda=\mu+(h,\ldots,h)$，其余为 $0$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** $V=D_{(2,1,0)}$。在 (13.2) 中把三个位置分别加 $2$，得 $D_{(4,1,0)}+D_{(2,3,0)}+D_{(2,1,2)}$。第二项交换前两行为 $-D_{(3,2,0)}$，第三项有两相同行而为零。除以 $V$ 并将两个递减指数列分别逐位置减去基线 $(2,1,0)$，得到
+$$
+\operatorname{tr}(U^2)=s_{(2,0,0)}(U)-s_{(1,1,0)}(U).
+$$
+两函数单位范数且正交，故均方为 $2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 记 $p_m=\operatorname{tr}(U^m)$。由定理 13.2，$\mathbb EZ=0$ 且 $\mathbb E|Z|^2=\sum_{m=1}^M|c_m|^2\min(m,n)$。对任意正 $m,l$，乘中央标量 $cI$ 会给 $p_mp_l$ 乘 $c^{m+l}$；选择这个幂不为 $1$ 的 $c$，由 Haar 不变性得 $\mathbb E[p_mp_l]=0$，故 $\mathbb E Z^2=0$。用 $\operatorname{Re}Z=(Z+\bar Z)/2$ 展开方差，所得为
+$$
+\operatorname{Var}(\operatorname{Re}Z)=\tfrac12\sum_{m=1}^M|c_m|^2\min(m,n).
+$$
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 令 $e_k(z)$ 为所有 $k$ 个不同变量之积的和。逐项展开 $V$，再乘 $e_k$，相当于在每项中选择 $k$ 个不同列；该项中的列通过置换与行一一对应。因此 $e_kV$ 等于把基线指数中的 $k$ 个不同位置各加 $1$，对所有位置选择求行列式之和。若选择了第 $i>1$ 行但没有选第 $i-1$ 行，则被抬高的第 $i$ 行指数与其上行相等，行列式为零。故唯一非零选择恰为前 $k$ 行；其指数仍严格递减，商为 $s_{(1^k,0^{n-k})}$，其中 $1^k$ 表示连续 $k$ 个 $1$。由 $\det(I+tU)=\prod_j(1+tz_j)=\sum_{k=0}^n t^k e_k(z)$，以及这些函数的单位范数与相互正交，平方积分即得 $\sum_{k=0}^n |t|^{2k}$。
+
+</div>

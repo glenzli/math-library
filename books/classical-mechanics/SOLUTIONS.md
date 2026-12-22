@@ -712,3 +712,71 @@ $$
 被积函数在内部每个 $\varphi>0$ 都随 $E$ 严格增加，因此积分严格增加。当 $E\downarrow0$ 时，被积函数趋于 $1$，例如对 $0<E\le1$ 统一用 $\sqrt2$ 控制，故趋于 $2\pi$。当 $E\uparrow2$ 时，被积函数单调升至 $1/\cos\varphi$，此函数在 $\pi/2$ 附近至少为 $1/(\pi/2-\varphi)$，积分发散；单调收敛给 $T(E)\to+\infty$。大角度单摆即不是等周期振动。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解 9.1。** 同时平移 $(q_1,q_2)$ 不动弹簧伸长，取 $\xi=(1,1)$ 得 $p_1+p_2=v_1+2v_2$ 为常数，它的初始值为 $2-2=0$。两条运动方程为 $\dot p_1=-(q_1-q_2)$、$\dot p_2=q_1-q_2$。初始相对位移为 $1$，所以初始导数为 $-1$、$1$；单车动量各自都不恒定，但两项始终互相抵消。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解 9.2。** 绕 $b$ 转动将 $q-b$ 及 $v$ 乘同一个正交矩阵，故保持 $L$。生成元为 $\xi=(-(q_2-b_2),q_1-b_1)$，因此 $J=(q_1-b_1)p_2-(q_2-b_2)p_1$。给定数值中 $q-b=(2,0)$，所以 $J=2\cdot4-0\cdot2=8$；绕别的原点计算的角动量不必是这项对称的守恒量。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解 9.3。** 变分为 $\delta q=t,\ \delta v=1$，所以 $\delta L=Ft+mv=d(mq+Ft^2/2)/dt$。取 $B=mq+Ft^2/2$，定理给 $J=mvt-mq-Ft^2/2$。代入 $v=v_0+Ft/m$ 与题给 $q$，
+$$
+J=mv_0t+Ft^2-mq_0-mv_0t-\tfrac12Ft^2-\tfrac12Ft^2=-mq_0.
+$$
+多出的线性力修正在守恒量中恰抵消两个二次时间项。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解 9.4。** $\delta q=q$ 给 $\delta v=v$，故 $\delta L=mv^2$。对固定 $(t,q)$，任意 $B(t,q)$ 的全导数 $\partial_tB+\partial_qB\,v$ 是 $v$ 的仿射函数；当 $m>0$ 时，它不可能等于所有 $v$ 上的二次函数 $mv^2$。沿自由轨道，$\dot p=0$，所以 $(qp)'=vp=mv^2$，有非零速度就不守恒。初始速度恰为零只是特例，不能把它提升为对称性。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解 9.5。** $\partial_qJ=(p_2,-p_1)$，$\partial_pJ=(-q_2,q_1)$。第一项 $\partial_qJ\cdot p=p_2p_1-p_1p_2=0$。等频时 $\partial_pJ\cdot\partial_qH=(-q_2,q_1)\cdot(\omega^2q_1,\omega^2q_2)=0$，故 $\dot J=0$。异频时第二项为 $(\omega_2^2-\omega_1^2)q_1q_2$，括号用第一项减第二项，故 $\dot J=(\omega_1^2-\omega_2^2)q_1q_2$。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 取局部变量 $x=q-\pi$，一阶系统为 $\dot x=p,\dot p=x$。特征值 $-1$ 对应 $p=-x$，随正时间衰减；特征值 $1$ 对应 $p=x$，随正时间增长。从 $q<\pi$ 看，$2\cos(q/2)=-2\sin(x/2)=-x+O(x^3)$，所以正动量分支入点方向为 $p=-x$，负分支出点方向为 $p=x$。从圆柱另一侧看，利用 $2\pi$ 周期在另一局部侧得到同样两条切线。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 令 $y=\tan(q/4+\pi/4)>0$，则 $\cos(q/2)=2y/(1+y^2)$，且 $dq/dy=4/(1+y^2)$。代入 $\dot q=2\cos(q/2)$ 得 $\dot y=y$，$q(0)=0$ 对应 $y(0)=1$，故 $y=e^t$。还原 $q=4\arctan(e^t)-\pi$，其导数为 $4e^t/(1+e^{2t})=2/\cosh t$。全过程在 $-\pi<q<\pi$ 内，端点只在无穷时刻达到。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 写 $T_{\mathrm{rot}}(E)=\int_0^{2\pi}(2E-2+2\cos q)^{-1/2}\,dq$。对每个 $q$，正根分母随 $E>2$ 严格增大，故周期严格减小。乘 $\sqrt{2E}$ 后被积函数是 $[1-(1-\cos q)/E]^{-1/2}$，它一致趋于 $1$；例如 $E\ge4$ 时被积函数至多 $\sqrt2$。于是所求极限为 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 被积函数是偶函数，令 $u=\alpha x/\sqrt{2h}$，总积分为 $(2/\alpha)\operatorname{arsinh}(\alpha c/\sqrt{2h})$。用 $\operatorname{arsinh}z=\log(z+\sqrt{1+z^2})=\log(2z)+o(1)$，得到 $(1/\alpha)\log(1/h)+O(1)$。半区间恰好为一半，系数变成 $1/(2\alpha)$。比较周期时，需先数清一个周期包含几个这种慢区积分。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** $I_{\mathrm{lib}}(2^-)-I_{\mathrm{lib}}(2-h)=\int_0^h [\pi^{-1}\log(1/u)+O(1)]\,du$，其中变元是 $u=2-E$。因为 $\int_0^h \log(1/u)\,du=h\log(1/h)+h$，主项是 $\pi^{-1}h\log(1/h)$，余项 $O(h)$。正转动一侧 $I_+(2+h)-I_+(2^+)$ 改用 $u=E-2$，导数系数是 $(2\pi)^{-1}$，所以主项是 $(2\pi)^{-1}h\log(1/h)$，余项仍 $O(h)$。
+
+</div>

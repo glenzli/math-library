@@ -59,6 +59,16 @@
       "title": "第九章　只研究靠近最优值的那一圈规则"
     },
     {
+      "id": "covariance-spectrum-and-local-complexity",
+      "file": "10_covariance_spectrum_and_local_complexity.md",
+      "title": "第十章　不必让最弱的方向决定整个局部复杂度"
+    },
+    {
+      "id": "effective-dimension-and-ridge-prediction",
+      "file": "11_effective_dimension_and_ridge_prediction.md",
+      "title": "第十一章　岭回归压掉了哪些方向，偏差又留在哪里"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

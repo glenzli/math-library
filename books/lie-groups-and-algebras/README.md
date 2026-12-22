@@ -17,6 +17,8 @@
 9. [紧李群平均与 Schur 正交](09_compact_group_averaging_and_schur_orthogonality.md)
 10. [紧群上的矩阵系数为什么足够多](10_peter_weyl_and_compact_convolution.md)
 11. [SU(2) 的类积分与不可约特征标](11_su2_class_integration_and_characters.md)
+12. [酉群的谱坐标与 Weyl 积分](12_unitary_spectral_coordinates_and_weyl_integration.md)
+13. [交替 Fourier 基与酉群迹矩](13_alternants_and_unitary_trace_moments.md)
 
 [习题解答](SOLUTIONS.md)
 
