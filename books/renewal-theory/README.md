@@ -11,6 +11,8 @@
 3. [从一个随机时刻观察更新过程会等多久](03_residual_life_renewal.md)
 4. [离散更新定理与周期相位](04_discrete_renewal_theorem_and_lattice_phases.md)
 5. [更新计数与报酬的正态波动](05_renewal_counts_and_reward_fluctuations.md)
+6. [为什么最后一轮会改变更新计数的平均](06_renewal_measure_wald_overshoot.md)
+7. [抽中一个运行时刻，设备还能工作多久](07_alternating_renewal_availability.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第六章用越界时间与更新测度给出期望更新率和计数偏差界。第七章处理交替更新的指定时刻可用率与平衡起步。接下来可研究非格点的更新卷积极限以及更一般的再生过程。

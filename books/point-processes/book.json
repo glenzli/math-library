@@ -49,6 +49,16 @@
       "title": "第七章　从过程点看点图：Mecke 公式与 Palm 律"
     },
     {
+      "id": "cox-processes-random-intensity",
+      "file": "08_cox_processes_random_intensity.md",
+      "title": "第八章　先抽一层强度，再抽一张点图"
+    },
+    {
+      "id": "poisson-cluster-pairs",
+      "file": "09_poisson_cluster_pairs.md",
+      "title": "第九章　点成群出现时，怎样认出同一簇"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -9,6 +9,8 @@
 1. [线性规划的可行域与对偶界](01_linear_programs_and_feasible_polyhedra.md)
 2. [顶点、活跃约束与线性目标](02_vertices_and_active_constraints.md)
 3. [线性规划对偶与互补松弛](03_linear_programming_duality_small_dimensions.md)
+4. [单纯形法怎样换一列继续走](04_feasible_bases_and_simplex_pivots.md)
+5. [没有起点时，先消掉人为缺口](05_two_phase_simplex_and_certificates.md)
 
 [习题解答](SOLUTIONS.md)
 

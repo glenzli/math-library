@@ -39,6 +39,16 @@
       "title": "第五章　更新计数与报酬的正态波动"
     },
     {
+      "id": "renewal-measure-wald-overshoot",
+      "file": "06_renewal_measure_wald_overshoot.md",
+      "title": "第六章　为什么最后一轮会改变更新计数的平均"
+    },
+    {
+      "id": "alternating-renewal-availability",
+      "file": "07_alternating_renewal_availability.md",
+      "title": "第七章　抽中一个运行时刻，设备还能工作多久"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

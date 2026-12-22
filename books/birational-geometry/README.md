@@ -16,9 +16,11 @@
 
 8. [点爆破怎样改写典范除子](08_canonical_divisors_and_point_blowups.md)
 9. [总拉回与严格变换的交数](09_intersection_pairing_on_blowups.md)
+10. [Hirzebruch 曲面的截面与交数](10_hirzebruch_surfaces_sections_and_intersection.md)
+11. [直线族的初等变换](11_elementary_transformations_of_ruled_surfaces.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-接下来可以研究两个光滑射影曲面之间的双有理映射，怎样通过两边的共同爆破空间比较；再看哪些曲线可以收缩到光滑点，以及最小模型为何不等于任意选择一条负自交曲线。
+第 10 章从两图粘合计算 Hirzebruch 曲面的 Picard 群、典范类与负截面；第 11 章用显式的公共爆破比较不同的直线族。后续可研究一般光滑曲面的双有理映射如何找到共同爆破，以及哪些曲线能够收缩到光滑点。

@@ -54,6 +54,16 @@
       "title": "第八章　泛包络代数与 PBW 定理"
     },
     {
+      "id": "symmetric-functions-as-a-hopf-algebra",
+      "file": "09_symmetric_functions_as_a_hopf_algebra.md",
+      "title": "第九章　拆分变量得到对称函数的 Hopf 代数"
+    },
+    {
+      "id": "quasisymmetric-functions-and-their-graded-dual",
+      "file": "10_quasisymmetric_functions_and_their_graded_dual.md",
+      "title": "第十章　拟对称函数、合并洗牌与分次对偶"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

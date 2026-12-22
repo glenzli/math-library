@@ -245,3 +245,148 @@ $$
 它们满足 $P(d)=9Z\,U(d)$，且右行能流 $|P(d)|^2/(18Z)=1/(2Z)$ 与入射值一致。若 $\theta=\pi$，输入阻抗退回 $9Z$，左侧压力反射系数变成 $(9Z-Z)/(9Z+Z)=4/5$；同一层并不在整个频段消除反射。
 
 </div>
+
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 写 $\mathcal Z_{\mathrm L}=\rho c/A_{\mathrm L}$，则 $\mathcal Z_{\mathrm R}=\mathcal Z_{\mathrm L}/3$。令反射、透射压力复幅值为 $r,t$。压力连续给 $1+r=t$，体积流量连续给 $(1-r)/\mathcal Z_{\mathrm L}=t/\mathcal Z_{\mathrm R}$，联立得 $r=-1/2,\ t=1/2$。两份出射平均功率分别是入射功率的
+
+$$
+|r|^2=\frac14,\qquad
+\frac{\mathcal Z_{\mathrm L}}{\mathcal Z_{\mathrm R}}|t|^2=\frac34.
+$$
+
+接头上各侧总流量幅值都是 $3/(2\mathcal Z_{\mathrm L})$，除以各自截面积后，左侧总质点速度 $u_{\mathrm L}$ 的复幅值为 $3/(2\rho c)$，而右侧为 $1/(2\rho c)$，左是右的三倍。直接令速度连续会违反接头的质量平衡。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 基频比是 $\sqrt{\lambda_1/\lambda_{\mathrm{flat}}}$，由 (4.7) 得
+
+$$
+\frac{\sqrt3}{2}\le\frac{f_1}{f_{\mathrm{flat}}}\le \frac{2}{\sqrt3}.
+$$
+
+写 $\widetilde A(x)=A(L-x)$、$\widetilde P(x)=P(L-x)$。则 $\widetilde A\widetilde P'=-(A P')(L-x)$，再次求导使两个负号相消，所以 $\widetilde P$ 在新截面中仍解同一特征值的压力方程。两端泄压时两边仍取零，而反演两次就是原函数，故不是单向包含，而是特征值集合完全相同，模态也一一对应。如果原来左刚右泄，则 $\widetilde P(0)=0,\ \widetilde P'(L)=0$，即反演同时把两种边界换位，不能据此宣称只翻管形、不翻边界时混合谱也不变。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 两根管的 $S''/S$ 都是 $\alpha^2$，且 $\psi$ 两端取零，故正角频率的集合相同，都是 $c\sqrt{\alpha^2+(n\pi/L)^2}$。令 $k_0=\pi/L$，第一根管的正基本压力可写为 $P(x)=e^{-\alpha x}\sin(k_0x)$。在 $(0,L)$，
+
+$$
+P'(x)=e^{-\alpha x}\sin(k_0x)\bigl[k_0\cot(k_0x)-\alpha\bigr].
+$$
+
+余切严格递减，由正无穷变为负无穷，导数因此恰好由正转负一次。波腹在 $x_*=\arctan(k_0/\alpha)/k_0\in(0,L/2)$。第二根管取 $e^{\alpha x}\sin(k_0x)$，它等于 $e^{\alpha L}P(L-x)$，故波腹为 $L-x_*$。频率虽一样，探头沿管移动看到的压力峰值位置却不同。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 变换使 $\psi''+k^2\psi=0$，右端取零的非零解为 $\psi(x)=C\sin(k(L-x))$。左端要求 $\psi'(0)=\beta\psi(0)$，即 $-k\cos(kL)=\beta\sin(kL)$。若 $\sin(kL)=0$，则 $k>0$ 和 $\cos(kL)=\pm1$ 使方程不可能成立，所以可写成
+
+$$
+\theta\cot\theta=-\beta L,\qquad \theta=kL.
+$$
+
+在 $(0,\pi/2)$ 左侧为正，不会出现根；在 $[\pi/2,\pi)$ 左侧从零严格降到负无穷，因为导数为 $\cot\theta-\theta\csc^2\theta<0$。故该区间恰有一根并且是第一根（零特征值已由 (4.5) 排除）。右侧随 $\beta$ 严格减小，根严格增大；若 $\beta L\to+\infty$，根必趋向 $\pi$，否则左侧在离 $\pi$ 有正距离的子区间上有下界。对应的角频率趋于 $\pi c/L$，不是从压力变量错误保留 $\psi'(0)=0$ 会得到的 $\pi c/(2L)$。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 记 $k_0=\pi/L$，则 $P_0=\sqrt{2/L}\sin(k_0x)$，$\lambda_0=k_0^2$。设 $b=\cos(2k_0x)$，有
+
+$$
+|P_0'|^2-\lambda_0 P_0^2=\frac{2k_0^2}{L}\cos(2k_0x),\qquad
+\int_0^L b\bigl(|P_0'|^2-\lambda_0 P_0^2\bigr)\,dx=k_0^2.
+$$
+
+第二个等式用了 $\int_0^L\cos^2(2k_0x)\,dx=L/2$。故 $\lambda_\epsilon=\lambda_0(1+\epsilon+o(\epsilon))$，而 $f_\epsilon/f_0=\sqrt{\lambda_\epsilon/\lambda_0}=1+\epsilon/2+o(\epsilon)$。从积分看，原模态的压力梯度能超过压力能处是两端，那里给正的面积扰动；压力能占先的中段则给负扰动。两类改变在一阶频移中同号累加。导数正，所以足够小的正 $\epsilon$ 确实提高基频。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** $r=(3-1)/(3+1)=1/2$，所以一圈留下 $1/4$ 的能量。令 $\tau=2L/c$，由 (5.6)，
+
+$$
+E(3\tau)/E(0)=1/64>1/100,\qquad
+E(4\tau)/E(0)=1/256<1/100.
+$$
+
+能量连续且单调，首次达到 $1\%$ 的时刻严格在 $(3\tau,4\tau)$。但每圈内能量掉下来的时段由初始波包的分布决定。例如在展开坐标中把 $w_0$ 支撑限制在 $(L-h,L)$，每圈的右端撞击都挤在开头 $h/c$ 内；改为 $(L,L+h)$，就挤在每圈最后 $h/c$。取 $0<h<L$ 时这两组撞击时段不相交，所以精确时刻不可能只由管的参数确定。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 在展开坐标中，初始位置 $y_0\in(L,L+h)$ 已在负载之后；向前遇到的下一处负载是在直线坐标 $3L$。所需时间为 $(3L-y_0)/c$。波包初始振幅处处一而匹配端没有反射，所以在任意时刻能量比例恰是还没到达负载的那段初始区间长度除以 $h$。即
+
+$$
+\frac{E(t)}{E(0)}
+=
+\begin{cases}
+1,&0\le t\le (2L-h)/c,\\[2mm]
+(2L-ct)/h,&(2L-h)/c<t<2L/c,\\[2mm]
+0,&t\ge 2L/c .
+\end{cases}
+$$
+
+因此这个初值在任何 $t<2L/c$ 都还留有正能量，证实统一上界不能缩短。这并不要求波包的每个位置都正好花一整圈，关键是支撑中有点可以无限靠近负载的下游一侧。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 两端反射规则给 $r_-=-1/2$、$r_+=1/2$。模态存在当且仅当 $e^{\sigma\tau}=r$，即
+
+$$
+\sigma_-=\frac{-\log 2+i(2m+1)\pi}{\tau},\qquad
+\sigma_+=\frac{-\log 2+2im\pi}{\tau},\qquad m\in\mathbb Z.
+$$
+
+因此最小正振荡角频率分别为 $\pi/\tau$ 与 $2\pi/\tau$。正反射一组还有 $m=0$ 的不振荡衰减模态。两组幅值包络的指数率同为 $\log 2/\tau$；能量率为 $2\log 2/\tau$，任意初值两组都满足每圈能量乘 $1/4$ 的关系。相同的反射幅值并不确定相位格的位置。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 记 $\eta=2\mathcal Z/M$。(5.11) 给出 $0<t<T$ 时 $q_{\mathrm{end}}=a_0(1-e^{-\eta t})/\mathcal Z$，$t>T$ 时入射为零，故 $q_{\mathrm{end}}=a_0(1-e^{-\eta T})e^{-\eta(t-T)}/\mathcal Z$。于是反射声压为
+
+$$
+b(L,t)=
+\begin{cases}
+a_0 e^{-\eta t},&0<t<T,\\
+-a_0(1-e^{-\eta T})e^{-\eta(t-T)},&t>T .
+\end{cases}
+$$
+
+入射能量是 $a_0^2T/\mathcal Z$。两段反射能量的和为
+
+$$
+\frac{a_0^2}{2\eta\mathcal Z}
+\bigl(1-e^{-2\eta T}+(1-e^{-\eta T})^2\bigr)
+=\frac{a_0^2}{\eta\mathcal Z}(1-e^{-\eta T}).
+$$
+
+所以能量比为 $(1-e^{-\eta T})/(\eta T)$，在 $T\downarrow0$ 时趋于一，在 $T\to\infty$ 时趋于零。直流阻抗等于管的特性阻抗，不能由此判断短脉冲不反射；刚开始时端流量还来不及响应，而入射停了以后还有一段惯性释放。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 写 $\theta=\omega L/c$。此时 $\omega M/\mathcal Z=4\theta/\pi$，所以基频的相位条件是 $\theta+\arctan(4\theta/\pi)=\pi/2$。左侧严格递增，$\theta=\pi/4$ 恰使两项各为 $\pi/4$，得 $\omega_1=c\pi/(4L)$。
+
+另一种核对从动量方程开始：在右端，$p_x=-(\rho/A)\dot q$，并有 $p=M\dot q$，因而 $P'(L)=-\mathcal Z P(L)/(cM)$。左刚性端取 $P(x)=C\cos(\omega x/c)$。右端条件化为 $\theta\tan\theta=\mathcal Z L/(cM)=\pi/4$；在 $(0,\pi/2)$ 左侧严格递增，第一根仍为 $\pi/4$。两端条件同时排除了非零静态模态：静态时 $q$ 为零且 $p$ 恒定，纯惯性端又要求该常数为零。
+
+低频附加长度为 $\delta_0=4L/\pi$，给出的近似为 $\omega_{\mathrm{low}}=c\pi/[2(L+4L/\pi)]$。其与精确基频的比为 $2/(1+4/\pi)<1$。这里真实相位对应的是 $\delta_{\omega_1}=L$，小于 $\delta_0$，因此把低频附加长度固定采用会把有效管长估大。
+
+</div>

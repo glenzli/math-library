@@ -15,6 +15,8 @@
 
 7. [Hopf 理想与群的两种商](07_hopf_ideals_and_group_quotients.md)
 8. [泛包络代数与 PBW 定理](08_universal_enveloping_and_pbw.md)
+9. [拆分变量得到对称函数的 Hopf 代数](09_symmetric_functions_as_a_hopf_algebra.md)
+10. [拟对称函数、合并洗牌与分次对偶](10_quasisymmetric_functions_and_their_graded_dual.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,4 +24,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第五、六章从余模的群标签与对偶作用进入 Hopf 模基本定理。第七、八章建立 Hopf 商，再用消元证明泛包络代数的 PBW 基并读出本原空间。后续可读对称函数及组合 Hopf 代数。
+第五、六章从余模的群标签与对偶作用进入 Hopf 模基本定理。第七、八章建立 Hopf 商，再用消元证明泛包络代数的 PBW 基并读出本原空间。第九章用拆分变量构造对称函数的余乘；第十章保留指数的顺序，给出拟对称函数、对偶的非交换生成元及反极公式。后续可研究基本拟对称函数基及其组合解释。

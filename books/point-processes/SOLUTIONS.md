@@ -606,3 +606,90 @@ $$
 它正是相互独立的 $\operatorname{Pois}(a_i)$ 向量的生成函数。由引理 6.2 和命题 6.3，所有此类计数律决定整张图，故 $M\sim\operatorname{PPP}(\mu)$。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 强度 $R$ 的均值是 $2/3$，方差是 $2/9$。窗口的随机泊松均值为 $2R$，自身均值 $4/3$、方差 $8/9$，故计数均值 $4/3$、方差 $4/3+8/9=20/9$。在式（8.4）中分别取 $k=0,1$，
+$$
+\mathbb P(N(A)=0)=(3/5)^2=9/25,\qquad
+\mathbb P(N(A)=1)=2(3/5)^2(2/5)=36/125 .
+$$
+这里 $8/9$ 是日与日之间强度变化贡献的方差，不是给定某天强度时的泊松波动。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 不交窗的条件协方差为零，混合后为 $\operatorname{Cov}(R,2R)=2\operatorname{Var}(R)>0$。对任意 $r>0$，给定 $R=r$ 时两计数独立泊松，参数为 $r,2r$。在总数为 $3$ 的事件里，用联合泊松概率除以总数的概率，得
+$$
+\mathbb P(N(A)=j\mid N(A)+N(B)=3,\ R=r)
+=\binom 3j(1/3)^j(2/3)^{3-j}.
+$$
+这个答案不随 $r$ 变；$R=0$ 时总数为 $3$ 的概率是零。因此只给定总数也得到同样的分布，恰一个的概率为 $4/9$。此时 $N(B)=3-N(A)$，条件协方差为 $-\operatorname{Var}(N(A)\mid N(A)+N(B)=3)=-2/3$。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 两窗强度质量是等可能的 $(4,0),(0,4)$，各边际均值为 $2$、方差为 $4$，且乘积恒零，故强度的协方差为 $-4$。由式（8.3），计数同样的均值为 $2$，方差为 $2+4=6$，协方差仍为 $-4$。每次总强度都等于 $4$，故两窗都空的概率为 $e^{-4}$；各窗单独空的概率为 $(1+e^{-4})/2$。乘积与联合概率之差为 $(1-e^{-4})^2/4>0$。两扇窗争的是同一份强度，并不是泊松条件下彼此影响。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** $R$ 均值为 $1$，$S=(R-1)^2$ 均值为 $2/3$，又 $\mathbb E(RS)=(0+0+2)/3=2/3$，所以两强度不相关，两窗不交使计数协方差也为零。令 $a=e^{-1}$，给定强度时用泊松空窗公式，得
+$$
+\mathbb P(N(A)=N(B)=0)=(2a+a^3)/3,\quad
+\mathbb P(N(A)=0)\mathbb P(N(B)=0)=(1+a+a^2)(1+2a)/9.
+$$
+联合概率减去乘积是 $(a-1)^3/9<0$。空窗事件不是独立的，因此计数不独立，尽管这一依赖在协方差里没有留下痕迹。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 有限计数二阶矩给出 $\Lambda(A)$ 的有限二阶矩，因为给定 $\Lambda$ 的计数二阶矩是 $\Lambda(A)+\Lambda(A)^2$。于是式（8.3）与题设推出 $\operatorname{Var}\Lambda(A)=0$，即 $\Lambda(A)=\mathbb E\Lambda(A)$ 几乎必然。所有有理半开矩形可数，取这些概率一事件的交，得到同一次抽样中在全部此类矩形上同时相等。写 $\mu=\mathbb E\Lambda$；它是测度，由有理盒子包住任意有界集可见局部有限。矩形族对有限交封闭（加入空集），生成 Borel 集，并存在一列这样的有界盒子覆盖全空间。由各盒子上有限测度的唯一性再取递增极限，得到 $\Lambda=\mu$ 几乎必然。所以条件泊松律已经不随实际抽到的 $\Lambda$ 变化，$N\sim\operatorname{PPP}(\mu)$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 写 $C=N_{\mathrm{par}}(A)\sim\operatorname{Pois}(\lambda|A|)$，则 $N(A)=2C$。所以 $\mathbb P(N(A)=2j)=e^{-\lambda|A|}(\lambda|A|)^j/j!$，奇数概率为零。线性变换给出均值 $2\lambda|A|$、方差 $4\lambda|A|$，空窗概率 $e^{-\lambda|A|}$。若有 Cox 表示，则因 $\mathbb P(N(A)>0)>0$，必须有 $\mathbb P(\Lambda(A)>0)>0$。局部有限性使 $\Lambda(A)$ 有限，因此 $\mathbb E[\Lambda(A)e^{-\Lambda(A)}]>0$，即 $\mathbb P(N(A)=1)>0$，与偶数计数矛盾。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 此处 $\lambda=3$、$m_1=2$、$m_2=2$，所以 $\rho=6$，
+$$
+g(w)=1+\frac{(2-|w|)_+}{24}.
+$$
+对 $A=[0,1]$，三角形核在 $A\times A$ 上是 $(2-|y-z|)/4$。因为 $\int_0^1\int_0^1|y-z|\,dy\,dz=2\int_0^1 y^2/2\,dy=1/3$，有 $\int q_A^2=(2-1/3)/4=5/12$。代入式（9.3），均值为 $6$，方差是 $6+3\cdot2\cdot5/12=17/2$。增加的 $5/2$ 完全来自同母的不同份点对。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 能给 $A$ 供点的母点都在 $[-1,2]$，能给 $B$ 供点的母点都在 $[s,3+s]$。$s>2$ 时两区不交；$s=2$ 时只交于端点 $2$，该点的母点强度为零，几乎必然没有母点，仍可把两区视为独立来源。若 $0\le s<2$，在 $A$ 的右缘与 $B$ 的左缘附近选足够窄的两个正长度子区间，其中所有位置对的距离都严格小于 $2$。三角形核 $(2-|y-z|)_+/4$ 在这些对子上正，因此式（9.3）的同簇贡献严格大于零。$s=0$ 时两个观察窗只共享一个端点，没有 Lebesgue 体积，不会改变这一结论。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 给定窗内有 $C$ 个母点，$C$ 个独立的 $\operatorname{Pois}(m)$ 相加，故条件计数服从 $\operatorname{Pois}(mC)$。这里 $C\sim\operatorname{Pois}(\lambda t)$，所以
+$$
+\mathbb P(N(A)=0)=\mathbb E e^{-mC}=e^{-\lambda t(1-e^{-m})}.
+$$
+由簇过程公式，$m_1=m,m_2=m^2,q_A=\mathbf1_A$，故均值 $\lambda tm$、方差 $\lambda t(m+m^2)$。命题 9.6 的强度 $mC$ 给出同一空窗概率，而式（8.3）再将其均值与方差合成相同的计数均值、方差。等均值泊松的空窗概率为 $e^{-\lambda tm}$，因为 $1-e^{-m}<m$，所以簇窗的空窗概率更高。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 第一种的 $m_1=1,m_2=1$，第二种的泊松前两个阶乘矩也都是一，因此 $\rho$ 和式（9.4）的 $g$ 相同。令 $q=q_A(x)$，第一种的 $H(1-q)=1-q+q^2/2$，第二种为 $e^{-q}$。当 $q>0$，Taylor 公式的三阶余项为负，故第一种的 $H(1-q)$ 更大。正体积窗口满足 $\int q_A(x)\,dx=|A|>0$，所以 $q_A>0$ 在一个正测度集合上。由式（9.2），第一种的空窗概率严格更高。又因为重叠核积分为一，$\rho\int(g-1)=m_2/m_1$。按子点数选择母簇时，簇大小 $k$ 的权重是 $k\mathbb P(K=k)/m_1$；选中一份子点后它有 $k-1$ 个同簇伙伴，权重下的均值正是 $\sum_k(k-1)k\mathbb P(K=k)/m_1=m_2/m_1$。
+
+</div>

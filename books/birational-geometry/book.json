@@ -59,6 +59,16 @@
       "title": "第九章　总拉回与严格变换的交数"
     },
     {
+      "id": "hirzebruch-surfaces-sections-and-intersection",
+      "file": "10_hirzebruch_surfaces_sections_and_intersection.md",
+      "title": "第十章　Hirzebruch 曲面的截面与交数"
+    },
+    {
+      "id": "elementary-transformations-of-ruled-surfaces",
+      "file": "11_elementary_transformations_of_ruled_surfaces.md",
+      "title": "第十一章　直线族的初等变换"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

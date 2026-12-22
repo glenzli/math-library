@@ -276,3 +276,117 @@ $$
 若有两个 $T$ 周期解，它们的差也满足同一组线性方程与封闭端条件，但口门水位为零。对差解用上面的周期积分，左端为零，故差解的流速处处为零。再用 (3.8)，差解的水位满足 $g\eta_x=0$，且在口门为零，所以整条水道上的水位差也为零。由此得到至多一个周期解，而不是至少一个：能量论证约束了已有的周期解，并未构造它。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** 没有空间导数，所以 $\eta_t=0$，而速度只满足 $u_t=fv$、$v_t=-fu$。解为
+$$
+\eta=\eta_0,\qquad
+u=u_0\cos(ft)+v_0\sin(ft),\qquad
+v=v_0\cos(ft)-u_0\sin(ft).
+$$
+代回可核对初值与两条速度方程；线性 ODE 的唯一性确定这一均匀解。非零速度的模保持 $\sqrt{u_0^2+v_0^2}$，方向角改变 $-ft$，所以 $f>0$ 时顺时针、$f<0$ 时逆时针，周期为 $2\pi/|f|$；零速度不转动。由于涡度为零，$Q=-(f/H)\eta_0$ 恒定。能量密度为 $(g\eta_0^2+H(u_0^2+v_0^2))/2$，也恒定。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** 波数大小 $K=\sqrt{3^2+4^2}=5$，波速 $c=2$，故正频率 $\omega=\sqrt{1+4\cdot25}=\sqrt{101}$。式 (4.5) 给出
+$$
+U_{\parallel,0}=\sqrt{101}/5,\qquad
+U_{\perp,0}=-i(-1)\frac{U_{\parallel,0}}{\sqrt{101}}=i/5 .
+$$
+垂直分量在复数表示中相较平行分量多出正的四分之一周相位；这里时间因子固定为 $e^{-i\omega t}$。相速大小为 $\sqrt{101}/5$，群速度是 $c^2\mathbf k/\omega=(12,16)/\sqrt{101}$，大小 $20/\sqrt{101}<2$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 初始涡度为 $\partial_x(V\sin(kx))=kV\cos(kx)$，所以 $Q=kV\cos(kx)$。令 $\Omega^2=f^2+c^2k^2$、$B=fHkV/\Omega^2$。由 (4.4)，平衡水位为 $-B\cos(kx)$。完整水位在 $t=0$ 为零，且 $\eta_t(0)=0$，因此振荡部分为 $B\cos(\Omega t)\cos(kx)$，即
+$$
+\eta=B\bigl(\cos(\Omega t)-1\bigr)\cos(kx).
+$$
+水量方程确定这个模态的 $u$，再由 $v_t=-fu$ 并用初值确定 $v$：
+$$
+u=\frac{fV}{\Omega}\sin(\Omega t)\sin(kx),\qquad
+v=\frac{V}{\Omega^2}\bigl(c^2k^2+f^2\cos(\Omega t)\bigr)\sin(kx).
+$$
+由于只有同一个非零波数，水量方程并未留下一个均匀的 $u$ 分量。恢复公式 (4.6) 保证这两个分量也满足另一条动量方程。直接计算 $\zeta=\partial_x v$；减掉 $(f/H)\eta$ 后，分子中的 $f^2\cos(\Omega t)$ 消去，只剩 $c^2k^2+f^2=\Omega^2$，得到 $Q=kV\cos(kx)$，与初值完全一致。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** 当 $f=0$ 且 $K=|\mathbf k|>0$，沿波数方向和平行于等相位线的方向仍可分开。前者与水位满足 $E'+iHK U_\parallel=0$、$U_\parallel'=-igK E$；后者满足 $U_\perp'=0$。若为静止模态，前两式迫使 $E=0,U_\parallel=0$，但 $U_\perp$ 可任意，此速度的散度为零。若频率非零，则横向系数必须为零，而 $E''+c^2K^2E=0$ 给出两个频率 $\omega=\pm cK$。两者都有非零纵向速度，关系为 $U_{\parallel,0}=\omega E_0/(HK)$。若 $\mathbf k=0$，所有空间导数都消失，三项时间导数均为零，任意均匀水位和均匀速度都可静止，没有非零频率的均匀模态。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** 由于 $\mathbf U_{\rm b}=(g/f)J\nabla\eta_{\rm b}$，速度交叉项可写成
+$$
+H\int \mathbf U_{\rm b}\cdot\mathbf U_{\rm w}\,d\mathbf x
+=\frac{Hg}{f}\int(-\partial_y\eta_{\rm b}\,u_{\rm w}
+                   +\partial_x\eta_{\rm b}\,v_{\rm w})\,d\mathbf x.
+$$
+对两项分别沿 $y,x$ 分部积分；周期对边上的边界项相消，得 $-(Hg/f)\int\eta_{\rm b}(v_{{\rm w},x}-u_{{\rm w},y})\,d\mathbf x$。零位涡条件就是 $v_{{\rm w},x}-u_{{\rm w},y}=(f/H)\eta_{\rm w}$，故该积分等于 $-g\int\eta_{\rm b}\eta_{\rm w}\,d\mathbf x$，与水位交叉项抵消。这是积分意义的正交，不要求每个点的交叉能量分别为零。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 模态方程不变，仍有 $\omega=\varepsilon ck$、$U=(\varepsilon c/H)Y$、$Y(y)=Y(0)e^{-\varepsilon f y/c}$，其中 $\varepsilon=\pm1$。但在 $y\to-\infty$ 的衰减要求 $-\varepsilon f>0$，所以 $\varepsilon=-\operatorname{sgn}(f)$。沿岸速度为 $-\operatorname{sgn}(f)c$，横向振幅因子为 $e^{y/R_d}$。当 $f>0$，波沿负 $x$ 传播，陆地 $y>0$ 位于朝向负 $x$ 的右侧。以离岸距离 $|y|$ 计，指数衰减长度仍是 $R_d$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 根据 (5.4)，宽度 $W$ 内的能量分数是 $1-e^{-2W/R_d}$。对于指定分数 $\beta\in(0,1)$，解得 $W_\beta=(R_d/2)\ln(1/(1-\beta))$，在这条位置的振幅比是 $e^{-W_\beta/R_d}=\sqrt{1-\beta}$。故半数能量需 $(R_d/2)\ln 2$，该位置振幅比为 $1/\sqrt2$；九成能量需 $(R_d/2)\ln10$，振幅比为 $1/\sqrt{10}$。当 $R_d=200\,\mathrm{km}$ 时，两宽度约为 $69.3\,\mathrm{km}$ 与 $230.3\,\mathrm{km}$。振幅降到一半的位置与累计能量达到一半的位置不同。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 设沿岸相速为 $V_{\rm p}$，则 $\omega=kV_{\rm p}$。水量方程给出沿岸流速的复振幅是水位复振幅的 $V_{\rm p}/H$ 倍；沿岸动量方程进一步要求 $V_{\rm p}^2=gH=c^2$。由指定的横向指数，$\eta_y=-\eta/L$。垂岸动量方程要求 $fV_{\rm p}/H=g/L$，故 $fV_{\rm p}>0$ 且 $L=c/|f|$。这正好确定唯一允许的传播方向和宽度。相反，满足这些条件时直接代入 (5.1) 即得解，因此也充分。
+
+给定沿正 $x$ 方向的相速为 $15\,\mathrm{m\,s^{-1}}$，模型要求 $c=15\,\mathrm{m\,s^{-1}}$、$f>0$。于是
+$$
+H=c^2/g=22.5\,\mathrm m,\qquad
+f=c/R_d=15/(150000)\,\mathrm{s^{-1}}=10^{-4}\,\mathrm{s^{-1}}.
+$$
+这是单层常深模型内由波速与衰减长反推的值，并不说明不规则岸线上的实测水深可这样直接读出。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 式 (5.5) 给出
+$$
+\begin{aligned}
+e&=\tfrac g2\bigl[(\eta_0+\eta_W)^2+(\eta_0-\eta_W)^2\bigr]
+  =g(\eta_0^2+\eta_W^2),\\
+F_x^{\rm energy}&=gH\eta u
+  =sc\,g(\eta_0+\eta_W)(\eta_0-\eta_W)
+  =sc\,g(\eta_0^2-\eta_W^2).
+\end{aligned}
+$$
+第二式的 $F_x^{\rm energy}$ 表示能量通量的 $x$ 分量，不是波形的导数。记 $P=F_0(x-sct)$、$M=F_W(x+sct)$，两个指数平方在 $[0,W]$ 上的积分都为 $(R_d/2)(1-e^{-2W/R_d})$。因此断面能量和通量分别为
+$$
+\frac{gR_d}{2}(1-e^{-2W/R_d})(P^2+M^2),\qquad
+\frac{scgR_d}{2}(1-e^{-2W/R_d})(P^2-M^2).
+$$
+若 $|P|=|M|$，净通量为零；若共同的绝对值非零，断面能量仍严格为正。相反方向携带的能量抵消的是通量，不是能量密度。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 由于 $f>0$，传播方向始终为正 $x$，而 $R_d=c/f\to\infty$。固定 $(x,y,t)$，$e^{-y/R_d}\to1$，故固定岸边振幅时，水位趋于 $F(x-ct)$。在 $F(x-ct)\ne0$ 的断面，能量为 $gR_d F(x-ct)^2/2$，趋于无穷；若 $F(x-ct)=0$，该断面能量始终为零。趋于无穷的是横向积分，并非点上的水位。
+
+若把岸边波形乘 $\sqrt{2/(gR_d)}$，固定点上的水位趋于零，而 (5.4) 的断面能量恒为 $F(x-ct)^2$。在非零能量断面，固定宽度 $W$ 内所占分数 $1-e^{-2W/R_d}$ 趋于零。于是有限断面能量不是在某个固定离岸位置变大，而是分布到越来越宽的横向范围；不能把逐点趋零误读为断面能量也趋零。
+
+</div>

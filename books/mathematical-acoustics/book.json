@@ -29,6 +29,16 @@
       "title": "第三章　声阻抗、界面散射与透射"
     },
     {
+      "id": "variable-area-pipes-and-webster-modes",
+      "file": "04_variable_area_pipes_and_webster_modes.md",
+      "title": "第四章　截面改变后，声管还按半波和四分之一波振动吗"
+    },
+    {
+      "id": "passive-pipe-terminations-and-echo-decay",
+      "file": "05_passive_pipe_terminations_and_echo_decay.md",
+      "title": "第五章　回声何时衰减，管口何时只改相位"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -7,6 +7,8 @@
 ## 正文
 
 1. [一维界面的反射与透射](01_scattering_theory_foundations.md)
+2. [把整个势区压进一张转移矩阵](02_stationary_scattering_and_transfer_matrices.md)
+3. [势区压成一点之后还留下什么](03_delta_interaction_and_bound_states.md)
 
 [习题解答](SOLUTIONS.md)
 

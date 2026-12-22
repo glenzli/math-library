@@ -83,3 +83,113 @@ $$
 固定 $x>0$，取 $\varepsilon_n=k_-x/(2\pi n)$ 及 $\widetilde\varepsilon_n=k_-x/((2n+1)\pi)$。当 $n$ 足够大，两列参数都在 $(0,1)$ 中且趋于零。第一列的指数因子始终为 $1$，第二列始终为 $-1$，相应的 $U(x)$ 分别趋于 $2A$ 和 $-2A$。因为 $A\ne0$，这两个值不同，故第二种情形在任何固定 $x>0$ 处都没有极限。
 
 </div>
+
+## 第二章
+
+<div data-mb-solution="ch02-ex01-answer" data-mb-for="ch02-ex01">
+
+**练习 2.1 解答。** 这里 $|\alpha|^2=5$、$|\beta|^2=4$，满足 $|\alpha|^2-|\beta|^2=1$。由 (2.5)，
+$$
+\mathcal S=\frac1{2-i}\begin{pmatrix}-2&1\\1&2\end{pmatrix}.
+$$
+单侧透射率为 $|1/(2-i)|^2=1/5$，反射率为 $|-2/(2-i)|^2=4/5$。两侧同时以振幅 $1$ 入射时，矩阵给出 $A_-=-1/(2-i)$、$B_+=3/(2-i)$。以 $k$ 为单位，两侧向外流分别为 $1/5$、$9/5$，总和为 $2$，与全部入射流相等。单看右侧出射大于一份入射并非增益，因为右出射叠加了来自两个输入的贡献。
+
+</div>
+
+<div data-mb-solution="ch02-ex02-answer" data-mb-for="ch02-ex02">
+
+**练习 2.2 解答。** 若 $\psi_{\rm L}$ 是原势的单位左入射解，则 $e^{ik\ell}\psi_{\rm L}(x-\ell)$ 解平移后的方程。左侧的入射项仍为 $e^{ikx}$，反射项变为 $e^{2ik\ell}r_{\rm L}e^{-ikx}$；右侧的透射项仍为 $t e^{ikx}$。右入射则用 $e^{-ik\ell}\psi_{\rm R}(x-\ell)$，入射归一后反射项变为 $e^{-2ik\ell}r_{\rm R}e^{ikx}$，左侧的透射不变。因此
+$$
+t_{\ell}=t,\qquad
+r_{{\rm L},\ell}=e^{2ik\ell}r_{\rm L},\qquad
+r_{{\rm R},\ell}=e^{-2ik\ell}r_{\rm R}.
+$$
+这些相位是在始终使用同一个全局原点的平面波基时得到的。
+
+</div>
+
+<div data-mb-solution="ch02-ex03-answer" data-mb-for="ch02-ex03">
+
+**练习 2.3 解答。** $k=1,V_0=2$ 时 $\chi=-1$，故 $F_\chi(L)=\sinh(\ln3)=(3-1/3)/2=4/3$。式 (2.6) 给出 $T=1/(1+16/9)=9/25$。令 $V_0\downarrow1$，则 $\kappa=\sqrt{V_0-1}\downarrow0$，$\sinh(\kappa L)/\kappa\to L$。所以 $T\to1/(1+(\ln3)^2/4)$。
+
+在阈值 $V_0=1$，势内方程是 $\psi''=0$，故端点矩阵等于 $\begin{pmatrix}1&L\\0&1\end{pmatrix}$。取第二个左侧振幅基向量 $(0,1)^\top$ 所对应的端点数据 $(1,-i)^\top$，传播后为 $(1-iL,-i)^\top$，右侧左行振幅为 $e^{iL}(1-iL/2)$。它的模平方是 $1+L^2/4$；取倒数正好核对了极限。
+
+</div>
+
+<div data-mb-solution="ch02-ex04-answer" data-mb-for="ch02-ex04">
+
+**练习 2.4 解答。** 两段势之间是自由区。在固定全局基 $(e^{ikx},e^{-ikx})$ 中，整段自由区的系数相同，故第一段的右振幅是第二段的左振幅。总矩阵因此是 $M_\ell M$，不是把两组反射强度相加。
+
+对原势的任意解作平移 $x\mapsto x-\ell$，其两侧系数都乘以 $D_\ell=\operatorname{diag}(e^{-ik\ell},e^{ik\ell})$。由定义 (2.3)，$M_\ell=D_\ell M D_\ell^{-1}$，所以它的左上元素仍为 $\alpha$、左下元素为 $e^{2ik\ell}\beta$。总矩阵的左下元素为
+$$
+\beta_{\rm tot}=\beta\bigl(e^{2ik\ell}\alpha+\overline\alpha\bigr).
+$$
+定理 2.2 说明完全透射等价于 $\beta_{\rm tot}=0$。因题设 $\beta\ne0$ 且 $\alpha\ne0$，这等价于 $e^{2ik\ell}=-\overline\alpha/\alpha$。写 $\alpha=|\alpha|e^{i\theta}$，可以表示成 $2k\ell+2\theta\equiv\pi\pmod{2\pi}$，并且只选满足 $\ell>L$ 的解。这是在同一波数下振幅的相干抵消，并不表示每一段单独没有反射。
+
+</div>
+
+<div data-mb-solution="ch02-ex05-answer" data-mb-for="ch02-ex05">
+
+**练习 2.5 解答。** 由势的偶对称性，$\psi_{\rm L}(-x)$ 满足同一个方程。它在右侧含单位左行入射 $e^{-ikx}$ 和右行反射 $r_{\rm L}e^{ikx}$，在左侧只含透射 $t e^{-ikx}$。由散射解的唯一性，这就是右入射解，所以 $r_{\rm R}=r_{\rm L}$。按式 (2.5) 的两种反射系数，$-\beta=\overline\beta$，即 $\beta$ 纯虚。由 $t=1/\overline\alpha\ne0$，$r_{\rm L}/t=-\beta$ 也是纯虚；非零时相对相位是 $\pi/2$ 或 $-\pi/2$，为零时没有反射相位可读。
+
+</div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 解答。** 左振幅 $(A_+,A_-)$ 给出接点值和左导数 $(A_++A_-,ik(A_+-A_-))$。右导数是在左导数上加 $\lambda(A_++A_-)$。按右端自由波的系数恢复公式，两侧振幅的关系为
+$$
+G(0;k)^{-1}J_\lambda G(0;k)=
+\begin{pmatrix}
+1+\lambda/(2ik)&\lambda/(2ik)\\
+-\lambda/(2ik)&1-\lambda/(2ik)
+\end{pmatrix}.
+$$
+行列式是 $(1+\lambda/(2ik))(1-\lambda/(2ik))+(\lambda/(2ik))^2=1$。因 $\lambda/(2ik)$ 纯虚，上右元素是下左元素的共轭，下右元素是上左元素的共轭，正合定理 2.2。故 $t=1/(1-\lambda/(2ik))$，$r_{\rm L}=(\lambda/(2ik))/(1-\lambda/(2ik))$，化简即得 $2ik/(2ik-\lambda)$、$\lambda/(2ik-\lambda)$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 解答。** 由定理 3.3，$\kappa=2$、$E=-4$，归一化解为 $\sqrt2\,e^{-2|x|}$。平方模在两侧相同，故尾部概率为
+$$
+\Pr(|x|>a)=4\int_a^\infty e^{-4x}\,dx=e^{-4a}.
+$$
+期望为 $4\int_0^\infty x e^{-4x}\,dx$。分部积分的端点项 $xe^{-4x}$ 在零点和无穷远均为零，所余积分给出 $1/4$。能量越低的这个束缚态，相比 $\lambda=-2$ 的例子，具有更短的指数衰减长度。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 解答。** 势关于原点偶对称，每个匹配解都可分成仍满足匹配条件的偶部分和奇部分，故可分别检查。$E\ge0$ 时两条外半线不能有非零平方可积自由解；若外侧为零，则端点值和导数都为零，连续及跳跃公式给出内侧也同样为零，故无非零束缚态。取 $E=-\kappa^2<0$，令右外侧为 $C e^{-\kappa(x-a)}$。
+
+偶态内侧取 $B\cosh(\kappa x)$；在 $a$ 处连续要求 $C=B\cosh(\kappa a)$。导数跳跃为 $-\kappa C-B\kappa\sinh(\kappa a)=-\gamma C$。对非零解，$C\ne0$，所以
+$$
+\gamma=\kappa(1+\tanh(\kappa a))=\frac{2\kappa}{1+e^{-2\kappa a}}.
+$$
+右侧严格递增，从 $0$ 增至无穷大；每个 $\gamma>0$ 恰给一个偶态能量。奇态内侧改用 $B\sinh(\kappa x)$，连续给 $C=B\sinh(\kappa a)$，跳跃给 $-\kappa C-B\kappa\cosh(\kappa a)=-\gamma C$，于是
+$$
+\gamma=\kappa(1+\coth(\kappa a))=\frac{2\kappa}{1-e^{-2\kappa a}}.
+$$
+此函数在 $\kappa\downarrow0$ 时趋于 $1/a$，而在无穷远趋于无穷大。对 $\kappa>0$，导数符号等于 $1-(1+2\kappa a)e^{-2\kappa a}$ 的符号；由 $e^u>1+u$ 对 $u>0$，严格为正。因此 $\gamma>1/a$ 时恰有一个奇态能量，$\gamma\le1/a$ 时没有奇态束缚能量。按各自奇偶性向左延拓后，左接点的跳跃也满足同一规则，因而这些条件既必要又充分。在同一 $\kappa>0$，奇态所需 $\gamma$ 严格较大，两种能量不会重合。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 解答。** 对固定 $\lambda\ne0$，$T=4k^2/(4k^2+\lambda^2)$ 在 $k\downarrow0$ 时趋于 $0$，再让 $\lambda$ 从非零值趋于 $0$，结果仍为 $0$。对固定 $k>0$，先让 $\lambda\to0$，则 $T\to1$；再让 $k\downarrow0$，结果为 $1$。若沿 $\lambda=\mu k$ 接近原点，则
+$$
+T=\frac4{4+\mu^2}
+$$
+与 $k$ 无关，取不同斜率会得到不同极限值。因此没有唯一的联合极限。这不是在 $k=0$ 代一条非零入射波，而是在讨论正波数上的流量比怎样接近阈值。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 解答。** 令 $\chi_\epsilon=k^2-V_\epsilon$。若 $V_\epsilon=\lambda/\epsilon$，则 $\chi_\epsilon\epsilon^2=k^2\epsilon^2-\lambda\epsilon\to0$，由命题 3.5 中的同一幂级数，$F_{\chi_\epsilon}(\epsilon)/\epsilon\to1$。代入 (2.6)，$V_\epsilon F_{\chi_\epsilon}(\epsilon)\to\lambda$，所以 $T\to4k^2/(4k^2+\lambda^2)$。移动矩形层的起点不改变透射振幅，故这一计算适用于以原点对称的层。
+
+若 $V_\epsilon$ 一直有界，$\chi_\epsilon$ 也有界，则 $C_{\chi_\epsilon}(\epsilon)\to1$、$F_{\chi_\epsilon}(\epsilon)\to0$、$\chi_\epsilon F_{\chi_\epsilon}(\epsilon)\to0$，所以端点矩阵趋于单位阵。式 (2.6) 给出 $T\to1$。在固定高度的极限，没有留下导数跳跃；而固定积分的极限在 $\lambda\ne0$ 时仍有接点散射，即使层厚已经趋于零。
+
+</div>

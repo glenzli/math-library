@@ -39,6 +39,16 @@
       "title": "第五章　给定边界位移时，弱解为什么存在"
     },
     {
+      "id": "pure-traction-and-rigid-motion-quotients",
+      "file": "06_pure_traction_and_rigid_motion_quotients.md",
+      "title": "第六章　纯牵引问题：先扣除刚体位移，再问解是否存在"
+    },
+    {
+      "id": "planar-compatibility-and-airy-potentials",
+      "file": "07_planar_compatibility_and_airy_potentials.md",
+      "title": "第七章　平面应变的相容条件与 Airy 应力函数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

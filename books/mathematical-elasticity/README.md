@@ -11,6 +11,8 @@
 3. [线弹性应力与平衡方程](03_stress_hooke_law_and_equilibrium.md)
 4. [夹紧边界后，为什么应变能控制位移](04_korn_identity_with_zero_displacement.md)
 5. [给定边界位移时，弱解为什么存在](05_weak_dirichlet_solutions_and_coercivity.md)
+6. [纯牵引问题：先扣除刚体位移，再问解是否存在](06_pure_traction_and_rigid_motion_quotients.md)
+7. [平面应变的相容条件与 Airy 应力函数](07_planar_compatibility_and_airy_potentials.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,6 +23,7 @@
 当前进度与后续阅读方向：
 
 1. 一阶变分与线性弹性平衡（见第三章）
-2. Korn 型不等式及弱解（见第四、五章）
-3. 各向异性二次型
-4. 非线性弹性与变分理论
+2. Korn 型不等式、全位移与纯牵引弱解（见第四至六章）
+3. 平面应变相容、闭路障碍与 Airy 应力势（见第七章）
+4. 各向异性二次型
+5. 非线性弹性与变分理论

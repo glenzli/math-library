@@ -233,3 +233,147 @@ $$
 移项完成平方即得题中的第二式。右端是 $s-E/k$ 的正弦运动振幅的平方。因 $c\ne0$，能量 $E>0$，所以恒定半径等价于右端为零，即 $E=|c|\sqrt{k/m}$；此时 $s=E/k$，就是例题的圆轨道。否则 $s-E/k$ 是非零的正弦运动，其角频率为 $2\sqrt{k/m}$、最小正周期为 $\pi\sqrt{m/k}$。这次没有使用小扰动近似。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 以 $(\eta,\xi)$ 表示 Hamilton 向量场，令（4.2）等于对测试向量 $(\zeta,\nu)$ 的导数 $D_R^{\mathrm b}H\cdot\zeta+\nabla_m H\cdot\nu$。按 $\nu,\zeta$ 独立比较，得到 $\eta=\nabla_m H$、$m\times\eta-\xi=D_R^{\mathrm b}H$。即
+$$
+\dot R=R\widehat{\nabla_m H},\qquad
+\dot m=m\times\nabla_m H-D_R^{\mathrm b}H.
+$$
+对 $J=Rm$ 求导，前两项叉乘恰抵消，故 $\dot J=-R D_R^{\mathrm b}H$。在题设的势能中，
+$$
+d_RH(R\widehat\zeta)=\lambda\,a\cdot R(\zeta\times b)
+=\lambda\,\zeta\cdot(b\times R^{\mathsf T}a),
+$$
+故 $\dot J=-\lambda R(b\times R^{\mathsf T}a)=\lambda\,a\times Rb$。它在 $a$ 与 $Rb$ 不共线且 $\lambda\ne0$ 时不为零，所以 $J$ 不再是普遍守恒量。势能选出了一个固定空间方向，不具有原来完整的空间旋转不变性。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 写 $\rho=\sqrt{r^2-z^2}$，$m=(\rho\cos\varphi,\rho\sin\varphi,z)$，其中 $|z|<r$。两个坐标切向量为
+$$
+m_\varphi=(-\rho\sin\varphi,\rho\cos\varphi,0),\qquad
+m_z=(-z\cos\varphi/\rho,-z\sin\varphi/\rho,1).
+$$
+计算 $m_\varphi\times m_z=m$，故由（4.6）有 $\Omega_r(m_\varphi,m_z)=-1$，即 $\Omega_r=dz\wedge d\varphi=d\varphi\wedge d(-z)$。因此正则位置为 $\varphi$ 时，共轭动量应取 $p=-z$，不是 $z$。$h=kz=-kp$，给出 $\dot\varphi=-k,\dot p=0$。另一方面，$m\times\nabla h=k(m_2,-m_1,0)$，是方位角按同一个 $-k$ 转动，二式相符。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 命题 4.3 给出 $X_{b\cdot J}$ 的流，是空间旋转 $(R,m)\mapsto(\exp(t\widehat b)R,m)$。所以 $J$ 沿它的导数是 $b\times J$，而 $m$ 的导数为零。故
+$$
+\{a\cdot J,b\cdot J\}=a\cdot(b\times J)=(a\times b)\cdot J,\qquad
+\{f(m),b\cdot J\}=0.
+$$
+若在体坐标中另取固定向量 $u,v$，式（4.5）给出 $\{u\cdot m,v\cdot m\}=-(u\times v)\cdot m$。前者是空间分量在空间旋转下的正号，后者是体分量在所用左平凡化里的负号；二者不能把所读向量不变、只替换记号来互推。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 除两极外，练习 4.2 的 $(\varphi,z)$ 依该顺序给出向外定向，因为 $m_\varphi\times m_z=m$。而 $\Omega_r=-d\varphi\wedge dz$，所以球冠积分为
+$$
+-\int_0^{2\pi}\int_c^r dz\,d\varphi=-2\pi(r-c).
+$$
+极点及所选方位角切缝是面积为零的集合，不影响积分；因此该式在 $c=\pm r$ 也成立。整球面向外积分是 $-4\pi r$，从形式取绝对值所得辛面积为 $4\pi r$。辛微分同胚拉回辛形式本身，故也拉回其无符号面积密度；由换元公式，两个辛面积必须相等。正半径不同则面积不同，因此不存在这样的同胚。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 由两向量长度相等，可以选择 $R_0\in SO(3)$ 使 $R_0m_0=\mu$。将已知的 $m(t)$ 代入 $\dot R=R\widehat{I^{-1}m(t)}$，这是系数已知的线性矩阵初值问题。它在 $m(t)$ 的整个定义区间有唯一解；由 $\frac{d}{dt}(RR^{\mathsf T})=0$ 和初始行列式为 $1$，解一直在 $SO(3)$ 内。用 Euler 方程对 $Rm$ 求导，得它始终等于 $\mu$。
+
+若两个初始姿态是 $R_0,\widetilde R_0$，取 $Q=\widetilde R_0R_0^{-1}$，则 $Q\mu=\mu$。$QR(t)$ 满足同一个矩阵方程且初值为 $\widetilde R_0$，由唯一性 $\widetilde R(t)=QR(t)$。反过来任意固定的 $Q\in G_\mu$ 均给出允许的重建。若 $m_0$ 是惯量矩阵特征向量，$m_0\times I^{-1}m_0=0$，体动量解恒为 $m_0$，于是
+$$
+R(t)=R_0\exp\big((t-t_0)\widehat{I^{-1}m_0}\big).
+$$
+它在垂直于 $I^{-1}m_0$ 的平面上以角速率 $|I^{-1}m_0|$ 旋转；由于这个向量非零，姿态的最小正周期为 $2\pi/|I^{-1}m_0|$。所以体动量在约化空间中是一个定点，原姿态却确实在转。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 三个差为 $d_{21}=d_{32}=1$、$d_{31}=2$。低能级在 $u_3=0$ 时由（5.3）得 $u_2^2=1/2$，故交点是
+$$
+(\pm1/\sqrt2,\ \pm1/\sqrt2,\ 0),
+$$
+两符号独立，按第一分量的符号分为两条轨道，每条各经过两个点。取第一、二分量都为正的点，（5.2）给出 $\dot u=(0,0,r d_{21}/2)=(0,0,1)$。
+
+高能级的关系式为 $2u_1^2+u_2^2=1/2$。在 $u_1=0$ 的交点是 $(0,\pm1/\sqrt2,\pm1/\sqrt2)$，按第三分量的符号分组。在第二、三分量都为正的点，（5.2）给出 $\dot u=(r d_{32}/2,0,0)=(1,0,0)$。由 $h(m)=r^2\lambda/2=2\lambda$，两种能级的能量分别是 $5$ 和 $7$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 以 $\sigma\in\{1,-1\}$ 记极点符号。在 $\sigma e_j$ 附近，用其余两坐标作球面切平面坐标，$u_j=\sigma$ 加二阶小量，因此只需在（5.2）的一阶项中将 $u_j$ 换成 $\sigma$。按顺序选择 $(u_2,u_3)$、$(u_1,u_3)$、$(u_1,u_2)$，得到：
+$$
+\begin{array}{c|c|c}
+\text{平衡点}&\text{线性化矩阵}&\text{特征值}\\ \hline
+\sigma e_1&r\sigma\begin{pmatrix}0&-d_{31}\\d_{21}&0\end{pmatrix}
+   &\pm i r\sqrt{d_{21}d_{31}}\\
+\sigma e_2&r\sigma\begin{pmatrix}0&d_{32}\\d_{21}&0\end{pmatrix}
+   &\pm r\sqrt{d_{21}d_{32}}\\
+\sigma e_3&r\sigma\begin{pmatrix}0&d_{32}\\-d_{31}&0\end{pmatrix}
+   &\pm i r\sqrt{d_{31}d_{32}}.
+\end{array}
+$$
+各矩阵的特征多项式直接由两个非对角元的积给出，极点的符号改变并不影响谱的集合。纯虚值仅说明线性模型中振幅不增长；高阶项仍可产生振幅漂移。比如平面系统 $\dot x=-y+x(x^2+y^2)$、$\dot y=x+y(x^2+y^2)$ 在原点线性化是纯旋转，但半径满足 $\dot\rho=\rho^3$，使任意小的非零初值离开一个固定小圆盘。刚体外侧主轴的非线性稳定要靠命题 5.3 的能量论证。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 令 $B_1=\sqrt{(a_3-\lambda)/d_{31}}$、$B_2=\sqrt{(a_3-\lambda)/d_{32}}$。所给参数化使 $u_1=B_1\cos\theta,u_2=B_2\sin\theta$，且 $u_3=\sigma\sqrt{1-B_1^2\cos^2\theta-B_2^2\sin^2\theta}$。用（5.2）的第一式并约去 $\sin\theta$，得
+$$
+\dot\theta=-r\sqrt{d_{31}d_{32}}\,u_3 .
+$$
+若 $\sin\theta=0$ 可由第二式验证同样公式。故一周时长为
+$$
+T_{\mathrm{hi}}(\lambda)=\frac1{r\sqrt{d_{31}d_{32}}}
+\int_0^{2\pi}\frac{d\theta}{\sqrt{1-B_1^2\cos^2\theta-B_2^2\sin^2\theta}}.
+$$
+随着 $\lambda$ 增加，两平方系数都减小，故周期严格递减。$\lambda\uparrow a_3$ 时被积函数一致趋于 $1$，周期趋于 $2\pi/(r\sqrt{d_{31}d_{32}})$。$\lambda\downarrow a_2$ 时，令 $\delta'=1-B_2^2\downarrow0$。在 $\theta=\pi/2+s$ 的小区间，根号内等于 $\delta'+(B_2^2-B_1^2)\sin^2 s\le\delta'+s^2$；对 $s\in[\sqrt{\delta'},b]$ 积分，得到无界的对数下界。因此靠近中间能级时周期趋无穷。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 当 $\sigma=1$ 时，$\operatorname{artanh}(u_2)=-\omega_*(t-t_0)$，所以从 $1-\varepsilon$ 到 $-(1-\varepsilon)$ 的时间为
+$$
+\Delta t=\frac{2}{\omega_*}\operatorname{artanh}(1-\varepsilon)
+        =\frac1{\omega_*}\log\frac{2-\varepsilon}{\varepsilon}
+        =\frac1{\omega_*}\log(1/\varepsilon)+O(1).
+$$
+速度方程 $\dot u_2=-\omega_*(1-u_2^2)$ 中没有 $u_1$ 的符号；这项选择只把所走的分界弧在同一大圆上换到另一边，不改变这段时间。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 根号内为 $\delta+c_\delta\sin^2\theta$，其中
+$$
+c_\delta=P_\lambda^2-Q_\lambda^2=(1-\delta)c_*,\qquad c_*=\frac{d_{32}}{d_{31}}>0 .
+$$
+四个象限的积分相同。在一个象限取固定 $0<b<\pi/2$。从 $b$ 到 $\pi/2$，由于 $c_\delta\ge c_*/2$（$\delta$ 足够小），积分一致有界。在 $[0,b]$，$\sin\theta$ 与 $\theta$ 可用固定的正常数互相比较，且 $|\sin^2\theta-\theta^2|\le K\theta^4$。由 $x^{-1/2}$ 的导数界，
+$$
+\left|\frac1{\sqrt{\delta+c_\delta\sin^2\theta}}
+-\frac1{\sqrt{\delta+c_\delta\theta^2}}\right|
+\le \frac{K'\theta^4}{(\delta+K''\theta^2)^{3/2}}
+\le K'''\theta
+$$
+对 $0<\theta\le b$ 成立。故替换所造成的积分误差为 $O(1)$。替换后的积分为
+$$
+\int_0^b\frac{d\theta}{\sqrt{\delta+c_\delta\theta^2}}
+=\frac1{\sqrt{c_\delta}}\operatorname{arsinh}\!\left(b\sqrt{c_\delta/\delta}\right)
+=\frac1{2\sqrt{c_*}}\log(1/\delta)+O(1).
+$$
+最后一步用 $\operatorname{arsinh}x=\log(x+\sqrt{x^2+1})$，以及 $c_\delta^{-1/2}=c_*^{-1/2}+O(\delta)$，于是多出的 $\delta\log(1/\delta)$ 有界。将一个象限的结果乘 $4/(r\sqrt{d_{21}d_{31}})$，对数系数变成 $2/(r\sqrt{d_{21}d_{32}})=2/\omega_*$，即所求。
+
+</div>

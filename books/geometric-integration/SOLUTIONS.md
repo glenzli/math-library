@@ -482,3 +482,158 @@ $$
 若积分精确而近似迭代没有解出隐式方程，$r$ 仍可能非零，此时实际能量差就是 $\overline G\cdot r$。除非残差为零或与 $\overline G$ 恰好正交，不能仅凭精确积分宣布精确保能量。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 由自由粒子的离散端点导数，
+$$
+p=P=M(Q-q)/h.
+$$
+因此相邻位置的增量不变。给定 $q_0,q_1$，位置序列为 $q_j=q_0+j(q_1-q_0)$，每步动量为 $M(q_1-q_0)/h$。加入端点项后，新读数是 $\bar p=p+df_q$、$\bar P=P+df_Q$。给定 $(q,\bar p)$，应先取 $p=\bar p-df_q$，再令 $Q=q+hM^{-1}p$，最后取 $\bar P=p+df_Q$。若记 $S_f(q,p)=(q,p+df_q)$，则新映射为 $\bar F_h=S_f\circ F_h\circ S_f^{-1}$。因此在输入动量按此对应时位置更新相同；若两种方法硬用同一份数字动量，未必得到同一位置序列。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** $q\times Q=(Jq)\cdot Q$，且 $J^{\mathsf T}=-J$，所以其对两端的梯度分别为 $-JQ$、$Jq$。因此
+$$
+p=(Q-q)/h+\gamma JQ,\qquad P=(Q-q)/h+\gamma Jq.
+$$
+第一式化为 $(I+h\gamma J)Q=q+hp$。因为 $\det(I+h\gamma J)=1+h^2\gamma^2>0$，所以任意初态给出唯一 $Q$。同时转动两端保持两点间距离和平面有向积，故离散作用量旋转不变。生成方向是 $Jq$，离散 Noether 动量就是 $p\cdot Jq=q\times p$，故它等于 $Q\times P$。
+
+直接算也得到
+$$
+q\times p=(q\times Q)/h+\gamma q\cdot Q,\qquad
+Q\times P=(q\times Q)/h+\gamma Q\cdot q .
+$$
+两式相等，且这个核对没有把加上的交叉项当作一个独立势能子流。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 对第一种，相邻两项对内部 $q_j$ 的导数为 $-q_j$、$q_j$，总和为零；固定端点时任意内部位置都驻定，也可直接从总和的望远镜消去看出。端点关系是 $p=-q,\ P=-Q$，故 $p\ne-q$ 时不存在一步，$p=-q$ 时任意 $Q$ 都满足第一式，不唯一。
+
+对第二种，两项各给 $q_j$，故所有内部位置须为 $0$。端点关系变成 $p=-q,\ P=Q$；作为单步，从输入判断仍是 $p\ne-q$ 时无解，$p=-q$ 时任意 $Q$。区别在于，要把这个输出再接上一个同类步，新的输入还须满足 $P=-Q$，于是与 $P=Q$ 一起迫使 $Q=0$。这正是内部驻定条件。两种离散作用量的混合导数均为零，所以都不满足定义可逆辛步的正则性前提。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 写 $w=(q+Q)/2$。对两个构形求微分，得到
+$$
+p=\frac{M(Q-q)}h+\frac h2\nabla V(w),\qquad
+P=\frac{M(Q-q)}h-\frac h2\nabla V(w).
+$$
+相加与相减给出 $(Q-q)/h=M^{-1}(p+P)/2$、$(P-p)/h=-\nabla V(w)$，恰是隐式中点方程。题给点对中 $w=1/2$，$V'(w)=1/8$，两个关系分别给出 $Q-q=1$ 和 $P-p=-1/8$，确实满足这一步。此处混合导数 $-1-\tfrac14V''(1/2)=-19/16$ 非零，因此也属局部正则支。
+
+初始能量为 $289/512$，终点能量为 $225/512+1/4=353/512$，真能量增加 $1/8$。平均向量场步在这条位置割线上应使用 $\int_0^1 V'(s)\,ds=1/4$，而非 $V'(1/2)=1/8$；故这对点不是第六章的平均向量场步，也不与第六章的精确保能量结论冲突。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 记 $c=\cos(\omega h)$、$s=\sin(\omega h)$。解为
+$$
+\gamma(t)=q\cos(\omega t)+\frac{Q-qc}{s}\sin(\omega t),
+$$
+它满足两端且在 $s\ne0$ 时唯一。沿此解，$\frac{d}{dt}(\gamma\dot\gamma)=\dot\gamma^2-\omega^2\gamma^2$，所以作用量是端点差 $m[Q\dot\gamma(h)-q\dot\gamma(0)]/2$。代入
+$$
+\dot\gamma(0)=\omega(Q-qc)/s,\qquad
+\dot\gamma(h)=\omega(Qc-q)/s
+$$
+得
+$$
+L_h^{\mathrm{ex}}(q,Q)=\frac{m\omega}{2s}\bigl(c(q^2+Q^2)-2qQ\bigr).
+$$
+直接求导得到 $-D_1 L_h^{\mathrm{ex}}=m\omega(Q-qc)/s$、$D_2L_h^{\mathrm{ex}}=m\omega(Qc-q)/s$，正是两端的真实动量。$s=0$ 时，所有从 $q$ 出发的轨迹都在时间 $h$ 到达 $cq$，不依赖初速度。若指定 $Q\ne cq$，就没有这样的轨迹；若 $Q=cq$，任意初速度均符合位置端点，因而仍不唯一。这不是给定位置和初始动量的连续流有歧义，而是只给两端位置时会丢失信息。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 此时 $G=A$、$W=AM^{-1}A^{\mathsf T}$ 为常矩阵。由 $Aq=b$、$AM^{-1}p=0$，位置约束是 $AM^{-1}p_{1/2}=0$，代入（8.4）得
+$$
+\lambda=-\tfrac h2 W^{-1}AM^{-1}\nabla V(q),\qquad
+p_{1/2}=p-\tfrac h2\Pi^*\nabla V(q).
+$$
+所以 $Q=q+hM^{-1}p_{1/2}$ 沿仿射平面漂移。中点动量已满足 $AM^{-1}p_{1/2}=0$，代入（8.5）得到
+$$
+\mu=-\tfrac h2 W^{-1}AM^{-1}\nabla V(Q),\qquad
+P=p_{1/2}-\tfrac h2\Pi^*\nabla V(Q).
+$$
+这就是先半步投影力、再整步切向漂移、再半步投影力的速度 Verlet。若用平面中的线性坐标，两个投影梯度正是受限势能的余切梯度的环境代表；质量矩阵沿该平面的限制给出同一速度读数。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 取 $g(q)=(|q|^2-1)/2$，故 $G=q^{\mathsf T}$。有
+$$
+W=q^{\mathsf T}M^{-1}q=\frac{9}{50}+\frac{16}{75}=\frac{59}{150},\qquad
+q^{\mathsf T}M^{-1}u=\frac75 .
+$$
+所以质量加权投影为
+$$
+\Pi_q^*u=u-q\frac{210}{59}
+       =(-8/59,\,9/59).
+$$
+欧氏正交投影是 $u-q(q\cdot u)=u-q(18/5)=(-4/25,\,3/25)$。两者都只从 $u$ 中减去了 $q$ 的倍数，故对任意切向量 $v$（$q\cdot v=0$）读数相同。但是
+$$
+q^{\mathsf T}M^{-1}\Pi_q^*u=0,\qquad
+q^{\mathsf T}M^{-1}(-4/25,\,3/25)^{\mathsf T}=-2/125\ne0 .
+$$
+因此只有第一个代表换成速度后仍切于圆周。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 令逆向的第一乘子为 $\bar\lambda=-\mu$。由（8.5），逆向中间动量是
+$$
+P+\tfrac h2\nabla V(Q)-G(Q)^{\mathsf T}\bar\lambda
+=P+\tfrac h2\nabla V(Q)+G(Q)^{\mathsf T}\mu=p_{1/2}.
+$$
+逆漂移 $Q-hM^{-1}p_{1/2}$ 正是 $q$，满足位置约束。令逆向末乘子 $\bar\mu=-\lambda$，则从中间动量再加 $\tfrac h2\nabla V(q)+G(q)^{\mathsf T}\lambda$ 正好还原 $p$，它满足原点的动量约束。
+
+还需确认首个逆向乘子取的是局部小步支。原正则支满足 $Q-q=O(h)$、$\widetilde P-p=O(h)$，而 $G(q)M^{-1}p=0$，故 $G(Q)M^{-1}\widetilde P=O(h)$，由 $W(Q)$ 在附近的可逆性知 $\mu=O(h)$。因此逆向缩放乘子 $\bar\lambda/(-h)=\mu/h$ 有界。由于逆向状态 $(Q,P)$ 趋于 $(q,p)$，原来构造的每个逆向候选都满足定理 8.2 的光滑除幂方程。任取 $h\to0$ 的序列，其缩放乘子的任意聚点必须解 $h=0$ 的方程（8.6），而该方程只有一个解，故候选趋向这个解并最终落在隐函数定理的唯一邻域内。于是逆向真的取该正则支，$F_{-h}=F_h^{-1}$ 在相应局部区域成立。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 在 $g(q)=0$ 的点，乘积求导给出 $\bar G(q)=C(q)G(q)$，所以 $\bar W(q)=C(q)W(q)C(q)^{\mathsf T}$。代入（8.2），
+$$
+\bar G(q)^{\mathsf T}\bar W(q)^{-1}\bar G(q)
+=G(q)^{\mathsf T}W(q)^{-1}G(q),
+$$
+故投影相同。令
+$$
+\bar\lambda=C(q)^{-\mathsf T}\lambda,\qquad
+\bar\mu=C(Q)^{-\mathsf T}\mu .
+$$
+此时两次环境动量修正相同，得到同一 $Q,P$，且 $\bar g(Q)=0$ 等价于 $g(Q)=0$，新动量约束也与旧的等价。为确认选支，对切速度 $v$ 有 $g(q)=0,G(q)v=0$，故 $D^2\bar g(q)[v,v]=C(q)D^2g(q)[v,v]$；所有来自 $DC,D^2C$ 的项都消失。于是（8.6）中新的 $\bar\alpha_0$ 正是 $C(q)^{-\mathsf T}\alpha_0$，而上述乘子的缩放趋于它。因此变换后的候选就在新的唯一正则支内，证明一步映射不变。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 设初始速度为 $v=M^{-1}p$。对位置约束求两次时间导数，在初始点得到
+$$
+G(q)\ddot q+D^2g(q)[v,v]=0.
+$$
+代入连续方程，得
+$$
+W(q)\eta=D^2g(q)[v,v]-G(q)M^{-1}\nabla V(q).
+$$
+由于 $W(q)$ 可逆，这确定了初始反力乘子，并与（8.6）比较得 $\alpha_0=\eta/2$。正则分支有 $\lambda=h(\alpha_0+O(h))$，代入（8.4）便得
+$$
+Q=q+hv-\frac{h^2}{2}M^{-1}\bigl(\nabla V(q)+G(q)^{\mathsf T}\eta\bigr)+O(h^3).
+$$
+圆括号内的量乘 $-M^{-1}$ 正是初始加速度，所以它与连续构形 $q(h)=q+hv+\tfrac12h^2\ddot q(0)+O(h^3)$ 有相同的二阶 Taylor 多项式。这里未比较最终动量 $P$ 的同阶展开，也未用稳定性估计将一步误差逐步累加。
+
+</div>

@@ -29,6 +29,16 @@
       "title": "第三章　超越次数、前几大样本与阈上超额"
     },
     {
+      "id": "pareto-hill-estimators",
+      "file": "04_pareto_hill_estimators.md",
+      "title": "第四章　用排在最前面的样本估计尾巴有多厚"
+    },
+    {
+      "id": "return-levels-threshold-stability",
+      "file": "05_return_levels_threshold_stability.md",
+      "title": "第五章　从一条越界概率换算到重现水准"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

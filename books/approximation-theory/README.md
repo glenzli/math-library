@@ -12,6 +12,8 @@
 4. [Stone–Weierstrass 定理](04_stone_weierstrass_theorem.md)
 5. [Jackson 定理与逼近速度](05_jackson_modulus_and_polynomial_rates.md)
 6. [等距交错与唯一的最佳多项式](06_chebyshev_alternation_and_uniqueness.md)
+7. [为什么多项式在端点附近能转得更快](07_bernstein_and_markov_derivative_bounds.md)
+8. [逼近得快，究竟说明哪一种光滑](08_inverse_approximation_in_cosine_metric.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -22,8 +24,4 @@
 
 与数学分析的一致收敛、数值分析的插值、Fourier 调和分析并读。
 
-下一批章节依学科主线安排如下。
-
-1. 正交多项式
-2. 样条与局部逼近
-3. 函数空间的逼近性质
+第七章证明内部与端点的 Bernstein、Markov 导数尺度，第八章回到第五章的 Jackson 核，说明怎样在余弦角度上把逼近速度倒推为正则性。后续可继续学习正交多项式、样条和局部逼近、函数空间的逼近性质。

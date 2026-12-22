@@ -49,6 +49,16 @@
       "title": "第七章　带符号的旋转系统与定向双覆盖"
     },
     {
+      "id": "cutting-surfaces-along-simple-cycles",
+      "file": "08_cutting_surfaces_along_simple_cycles.md",
+      "title": "第八章　沿简单圈切开曲面"
+    },
+    {
+      "id": "cut-graphs-and-one-face-spines",
+      "file": "09_cut_graphs_and_one_face_spines.md",
+      "title": "第九章　树–余树、割图与单面骨架"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

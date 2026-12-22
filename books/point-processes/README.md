@@ -13,6 +13,8 @@
 5. [泊松叠加与标记](05_poisson_superposition_marking.md)
 6. [泊松过程的 Laplace 泛函与随机和](06_poisson_laplace_functional_and_integrals.md)
 7. [从过程点看点图：Mecke 公式与 Palm 律](07_mecke_identity_and_palm_laws.md)
+8. [先抽一层强度，再抽一张点图](08_cox_processes_random_intensity.md)
+9. [点成群出现时，怎样认出同一簇](09_poisson_cluster_pairs.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-接下来可看更一般点过程的强度、成对相关和 Palm 观察，比较聚集、排斥与泊松独立性。
+第八章从随机强度解释过离散与窗口依赖，第九章把泊松簇的同簇点对从普通强度中分离出来，比较何时得到 Cox 过程。接下来可用相同的一阶、二阶观察尺度研究有排斥的点图。

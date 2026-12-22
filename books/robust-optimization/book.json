@@ -29,6 +29,16 @@
       "title": "第三章　预算扰动：最坏情形不是每项都到头"
     },
     {
+      "id": "adjustable-recourse-and-information",
+      "file": "04_adjustable_recourse_and_information.md",
+      "title": "第四章　先订好的与看清需求后再补的"
+    },
+    {
+      "id": "feasibility-and-value-cuts-for-recourse",
+      "file": "05_feasibility_and_value_cuts_for_recourse.md",
+      "title": "第五章　用割告诉主问题：补不出来，还是补得太贵"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

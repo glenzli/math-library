@@ -19,6 +19,16 @@
       "title": "第一章　一维界面的反射与透射"
     },
     {
+      "id": "stationary-scattering-and-transfer-matrices",
+      "file": "02_stationary_scattering_and_transfer_matrices.md",
+      "title": "第二章　把整个势区压进一张转移矩阵"
+    },
+    {
+      "id": "delta-interaction-and-bound-states",
+      "file": "03_delta_interaction_and_bound_states.md",
+      "title": "第三章　势区压成一点之后还留下什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

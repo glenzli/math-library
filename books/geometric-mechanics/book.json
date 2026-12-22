@@ -29,6 +29,16 @@
       "title": "第三章　旋转对称怎样少掉一个变量"
     },
     {
+      "id": "cotangent-reduction-of-the-free-rigid-body",
+      "file": "04_cotangent_reduction_of_the_free_rigid_body.md",
+      "title": "第四章　从刚体的余切丛约化到动量球面"
+    },
+    {
+      "id": "triaxial-phase-portrait-and-periods",
+      "file": "05_triaxial_phase_portrait_and_periods.md",
+      "title": "第五章　三轴刚体的相图、分界轨道与周期"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -29,6 +29,16 @@
       "title": "第三章　完全可约性与张量积分解"
     },
     {
+      "id": "cartan-subalgebra-and-roots-of-sl-n",
+      "file": "04_cartan_subalgebra_and_roots_of_sl_n.md",
+      "title": "第四章　迹零矩阵的 Cartan 子代数与根"
+    },
+    {
+      "id": "highest-weight-classification-for-sl-n",
+      "file": "05_highest_weight_classification_for_sl_n.md",
+      "title": "第五章　迹零矩阵李代数的有限维最高权分类"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

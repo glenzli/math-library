@@ -29,6 +29,16 @@
       "title": "第三章　河口里的潮波为什么会放大"
     },
     {
+      "id": "rotating-shallow-water-and-poincare-modes",
+      "file": "04_rotating_shallow_water_and_poincare_modes.md",
+      "title": "第四章　海面隆起为什么不全化成行波"
+    },
+    {
+      "id": "coastal-kelvin-waves-and-deformation-radius",
+      "file": "05_coastal_kelvin_waves_and_deformation_radius.md",
+      "title": "第五章　直岸怎样筛出一支沿岸波"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -13,6 +13,8 @@
 5. [用对偶割辨认曲面上的分离圈](05_dual_cuts_and_separating_cycles.md)
 6. [用双层图寻找最短非分离圈](06_shortest_nonseparating_cycles_and_parity_lifts.md)
 7. [带符号的旋转系统与定向双覆盖](07_signed_rotation_systems_and_orientation_double_covers.md)
+8. [沿简单圈切开曲面](08_cutting_surfaces_along_simple_cycles.md)
+9. [树–余树、割图与单面骨架](09_cut_graphs_and_one_face_spines.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,4 +24,4 @@
 
 第 4 章用面长下界和显式嵌入夹定若干图的可定向亏格；第 5 章用对偶割辨认分离圈。
 
-第 6 章把非分离判据变成双层最短路，第 7 章用曲面定向本身作为双层状态。可接着研究沿非分离圈切开后的边界、曲面嵌入的割图和三角剖分，以及不同的最短圈约束。
+第 6 章把非分离判据变成双层最短路，第 7 章用曲面定向本身作为双层状态。第 8 章计算沿简单圈切开后的边界和亏格，第 9 章用树–余树构造割图与单面配边。后续可研究三角剖分的局部修改以及不同的最短圈约束。

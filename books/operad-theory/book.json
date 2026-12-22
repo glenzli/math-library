@@ -49,6 +49,16 @@
       "title": "第七章　微分 Operad 与上同调运算"
     },
     {
+      "id": "free-dg-operads-and-derivations",
+      "file": "08_free_dg_operads_and_derivations.md",
+      "title": "第八章　自由 dg Operad 与导子"
+    },
+    {
+      "id": "planar-bar-complex-and-edge-contractions",
+      "file": "09_planar_bar_complex_and_edge_contractions.md",
+      "title": "第九章　平面 bar 复形与带号收边"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

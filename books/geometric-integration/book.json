@@ -44,6 +44,16 @@
       "title": "第六章　每步精确保能量，为什么仍可能不辛"
     },
     {
+      "id": "discrete-variational-integrators-and-momentum",
+      "file": "07_discrete_variational_integrators_and_momentum.md",
+      "title": "第七章　离散作用量、辛映射与离散动量"
+    },
+    {
+      "id": "holonomic-constraints-and-rattle",
+      "file": "08_holonomic_constraints_and_rattle.md",
+      "title": "第八章　完整约束与 RATTLE：同时修正位置和动量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

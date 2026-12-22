@@ -69,6 +69,16 @@
       "title": "第十一章　全幺模矩阵、图拟阵与余图拟阵"
     },
     {
+      "id": "independence-and-base-polytopes",
+      "file": "12_independence_and_base_polytopes.md",
+      "title": "第十二章　独立集、基与秩不等式"
+    },
+    {
+      "id": "base-polytope-faces-and-exchange",
+      "file": "13_base_polytope_faces_and_exchange.md",
+      "title": "第十三章　最大权基的面与单元素交换"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

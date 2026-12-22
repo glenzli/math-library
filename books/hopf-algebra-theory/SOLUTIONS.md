@@ -638,3 +638,169 @@ $$
 设 $\tau(a\otimes b)=b\otimes a$。$\tau$ 是张量积代数的自同构，因而 $\tau\Delta$ 与 $\Delta$ 都是代数同态。每个一次生成元上，$x\otimes1+1\otimes x$ 在交换两槽后不变，所以全代数上 $\tau\Delta=\Delta$。这只检查余乘的输出；若 $\mathfrak g$ 的某对基向量的括号非零，则 PBW 单射性保证该交换子在 $U(\mathfrak g)$ 中仍非零，故乘法仍可能非交换。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 给第一组分到的指数 $2$ 可以选零个、一个或两个，指数 $1$ 则选零个或一个；这里不同的选择按分到的部件数计，不给两个 $2$ 编号。得到
+$$
+\begin{aligned}
+\Delta m_{(2,2,1)}={}&1\otimes m_{(2,2,1)}
++m_{(1)}\otimes m_{(2,2)}
++m_{(2)}\otimes m_{(2,1)}\\
+&+m_{(2,1)}\otimes m_{(2)}
++m_{(2,2)}\otimes m_{(1)}
++m_{(2,2,1)}\otimes1 .
+\end{aligned}
+$$
+又 $\Delta(e_1)=e_1\otimes1+1\otimes e_1$，两个张量项交换，平方得到
+$$
+\Delta(e_1^2)=e_1^2\otimes1+2e_1\otimes e_1+1\otimes e_1^2.
+$$
+但 $\Delta m_{(1,1)}$ 的交叉项是 $e_1\otimes e_1$，系数只有 $1$：原来每个 $x_i x_j$（$i<j$）只数一次。$e_1^2$ 中，两份因子各选同一对不同下标的两种顺序都要算，所以其系数是 $2$；若特征为二，该交叉项便消失。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 比较 $E(-z)H(z)=1$ 的前三次项：
+$$
+e_1=h_1,\qquad e_2=h_1^2-h_2,\qquad e_3=h_1^3-2h_1h_2+h_3.
+$$
+由于反极反乘且本代数交换，有
+$$
+S(f)=-e_1e_2+e_3=-h_1h_2+h_3=-f.
+$$
+乘开 $\Delta(h_1)\Delta(h_2)$，再减 $\Delta(h_3)$，其中交叉项 $h_1\otimes h_2$ 与 $h_2\otimes h_1$ 相消，故
+$$
+\widetilde\Delta(f)=h_1^2\otimes h_1+h_1\otimes h_1^2.
+$$
+两项各非零（$h_1$ 是多项式生成元），且双次数不同，故无论何种特征都不相消。因此 $f$ 不是本原元，说明只满足 $S(f)=-f$ 并不够。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 由式 (9.3) 依次得到
+$$
+p_1=h_1,\qquad p_2=2h_2-h_1^2,\qquad
+p_3=3h_3-3h_1h_2+h_1^3.
+$$
+所以
+$$
+\begin{aligned}
+p_4&=4h_4-p_1h_3-p_2h_2-p_3h_1\\
+   &=4h_4-4h_1h_3-2h_2^2+4h_1^2h_2-h_1^4.
+\end{aligned}
+$$
+若特征为二，只有 $-h_1^4=h_1^4$ 留下。此时在张量代数里，$h_1\otimes1$ 与 $1\otimes h_1$ 交换，故它们的和平方时交叉项消失。再平方一次，就有
+$$
+\Delta(h_1^4)=(h_1\otimes1+1\otimes h_1)^4
+=h_1^4\otimes1+1\otimes h_1^4.
+$$
+它非零且本原，与 $p_4$ 的结论吻合。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 记限制映射为 $\rho_N$。$e_j$ 对 $j>N$ 限制为零，而前 $N$ 个 $e_j$ 在 $N$ 变量的对称多项式环中仍代数独立且生成，已由定理 9.2 的有限变量证明核实。故核正是 $(e_{N+1},e_{N+2},\ldots)$。若这个核是余理想，则对任一核元，余乘施加 $\rho_N\otimes\rho_N$ 后必须为零。可是
+$$
+(\rho_N\otimes\rho_N)\Delta(e_{N+1})
+=\sum_{a=1}^{N}\rho_N(e_a)\otimes\rho_N(e_{N+1-a})
+$$
+含有非零项 $\rho_N(e_1)\otimes\rho_N(e_N)$，且它的双次数只出现一次，不会被另项抵消，故并不为零。于是 $\rho_N$ 不能把拆分余乘传到这个商：若有相容余乘，左侧应是零元素的余乘，造成矛盾。问题不是有限变量多项式不能相乘，而是分别评估两份变量不等于事先把总变量数截到 $N$。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** $e_p=m_{(1^p)}$ 的交叉项包含 $e_1\otimes e_{p-1}$，系数为 $1$，因此不本原。另一方面，$e_1^p=p_1^p=p_p$，因为特征 $p$ 时求 $p$ 次幂对交换环的和可逐项展开而无交叉项；按命题 9.5，$p_p$ 是非零本原元。
+
+若 $h_p$ 是幂和的多项式，取右侧权重为 $p$ 的齐次部分即可得到仍等于 $h_p$ 的表达式。此部分只用 $p_1,\ldots,p_p$。其中 $p_p$ 可换成 $p_1^p$，而由式 (9.3)，各 $p_j$（$j<p$）是 $h_1,\ldots,h_j$ 的多项式：将 $p_j$ 单独留在右侧，递推消去较低指标即可。于是 $h_p$ 会属于 $k[h_1,\ldots,h_{p-1}]$，与定理 9.2 的代数独立性矛盾。这里比较的是幂和能否**代数生成**，并没有改变本原元作为向量空间的基。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 题解。** 将右列的 $2$ 插入左列 $(1,2)$ 的前面、中间、末尾，依次给 $(2,1,2),(1,2,2),(1,2,2)$。中间和末尾的输出相同，但下标选择不同，要算两次。若右列的 $2$ 与左列的第一部件共用下标，就得到 $(3,2)$；若和第二部件共用，就得到 $(1,4)$。因此
+$$
+M_{(1,2)}M_{(2)}
+=M_{(2,1,2)}+2M_{(1,2,2)}+M_{(3,2)}+M_{(1,4)}.
+$$
+前三个严格插入选择给右侧前两种形式，最后两项是合并。在特征二时只有 $2M_{(1,2,2)}$ 消失。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 题解。** 割开指数列的四处给出
+$$
+\Delta M_{(1,2,1)}
+=1\otimes M_{(1,2,1)}+M_{(1)}\otimes M_{(2,1)}
++M_{(1,2)}\otimes M_{(1)}+M_{(1,2,1)}\otimes1.
+$$
+倒序仍是 $(1,2,1)$；粗化是 $(1,2,1),(3,1),(1,3),(4)$，所以反极为这四个对应基元之和的相反数。为直接检验卷积消去，式 (10.6) 另给 $S(M_{(1)})=-M_{(1)}$、$S(M_{(1,2)})=M_{(2,1)}+M_{(3)}$。故左卷积相加得
+$$
+\begin{aligned}
+&m(S\otimes\operatorname{id})\Delta M_{(1,2,1)}\\
+&=M_{(1,2,1)}-M_{(1)}M_{(2,1)}
+ +(M_{(2,1)}+M_{(3)})M_{(1)}
+ -M_{(1,2,1)}-M_{(3,1)}-M_{(1,3)}-M_{(4)}\\
+&=M_{(3)}M_{(1)}-M_{(3,1)}-M_{(1,3)}-M_{(4)}
+=0.
+\end{aligned}
+$$
+倒数第二步用交换性，最后一步用两个单部件列的合并洗牌。余单位在该正权重上为零，确实得到需要的值。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 题解。** 式 (10.5) 给 $\Delta\mathbf H_2=\mathbf H_2\otimes1+\mathbf H_1\otimes\mathbf H_1+1\otimes\mathbf H_2$，$\mathbf H_1$ 本原。保持张量中各边的乘法先后次序展开：
+$$
+\begin{aligned}
+\Delta(\mathbf H_2\mathbf H_1)={}&
+\mathbf H_2\mathbf H_1\otimes1+1\otimes\mathbf H_2\mathbf H_1\\
+&+\mathbf H_2\otimes\mathbf H_1+\mathbf H_1\otimes\mathbf H_2\\
+&+\mathbf H_1^2\otimes\mathbf H_1+\mathbf H_1\otimes\mathbf H_1^2.
+\end{aligned}
+$$
+若交换两因子的输入次序，四个交叉项仍是以上四项：它们每边只乘到了单位或同一个 $\mathbf H_1$；仅两端的 $\mathbf H_2\mathbf H_1$ 换成 $\mathbf H_1\mathbf H_2$。故相减时交叉项完全消失，交换子本原。又 $S(\mathbf H_1)=-\mathbf H_1$、$S(\mathbf H_2)=-\mathbf H_2+\mathbf H_1^2$，因此
+$$
+S(\mathbf H_2\mathbf H_1)
+=S(\mathbf H_1)S(\mathbf H_2)
+=\mathbf H_1\mathbf H_2-\mathbf H_1^3.
+$$
+换回乘法输入方向就不能得到这一项的正确字序。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 题解。** 正权重的单部件列只有首尾切口，因此 $M_{(n)}$ 是本原元。反过来，设某个本原元在长度至少二的 $\alpha$ 上有系数 $c_\alpha$。比较它的余乘在基向量
+$$
+M_{(\alpha_1)}\otimes M_{(\alpha_2,\ldots,\alpha_{\ell(\alpha)})}
+$$
+上的系数。这对基向量只由将 $\alpha$ 在第一部件之后切开得到，故系数正是 $c_\alpha$。本原等式要求所有这种交叉项系数为零，所以 $c_\alpha=0$。比较权重零的分量，常量本原元也只能为零（其常值必须等于自身的两倍）。所以本原空间由 $M_{(n)}$（$n\ge1$）张成且这组向量独立。按式 (10.2)，嵌入的幂和 $p_n$ 恰为 $M_{(n)}$，因此更大的代数没有增加本原元。这与对称函数那边的证明不同之处只是唯一复原原基元的操作：这里用两列串接，那里用多重集并。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 题解。** 权重三的基按式 (10.5) 可取 $\mathbf H_3,\mathbf H_2\mathbf H_1,\mathbf H_1\mathbf H_2,\mathbf H_1^3$。令
+$$
+U=\mathbf H_2\otimes\mathbf H_1+\mathbf H_1\otimes\mathbf H_2,\qquad
+V=\mathbf H_1^2\otimes\mathbf H_1+\mathbf H_1\otimes\mathbf H_1^2 .
+$$
+$U,V$ 含不同的张量基向量，因此线性独立。四个基元的约化余乘依次是 $U,U+V,U+V,3V$；最后一式由对 $\Delta\mathbf H_1$ 取三次幂展开。若相应系数为 $a,b,c,d$，本原条件正是 $a+b+c=0$、$b+c+3d=0$。取 $b,d$ 自由，再用 $c=-b-3d$、$a=3d$，得到在所有特征都有效的一组基
+$$
+\mathbf H_2\mathbf H_1-\mathbf H_1\mathbf H_2,\qquad
+3\mathbf H_3-3\mathbf H_1\mathbf H_2+\mathbf H_1^3 .
+$$
+在特征三时第二项就是 $\mathbf H_1^3$，没有因除法而丢失。交换商杀掉第一个交换子，把第二项送到 $3h_3-3h_1h_2+h_1^3=p_3$，等号来自式 (9.3) 或练习 9.3 的逐阶式。
+
+</div>

@@ -401,3 +401,145 @@ $$
 极化后，$a(w,v)$ 就是两者反对称差的 $L^2$ 内积乘 $\mu/2$。取 $w=\nabla\psi$，其梯度 $\nabla^2\psi$ 对称，故 $a(\nabla\psi,v)=0$。零载荷时，任意 $u=c\nabla\psi$（$c\in\mathbb R$）都是弱解，存在而不唯一。若 $f=\nabla\psi$，即使有一个候选弱解 $u$，令 $v=\nabla\psi$ 也会使弱式左端因对称性为零而右端为 $\|\nabla\psi\|_2^2>0$，故无解。若 $\lambda<-2\mu$，则 (5.7) 给出 $a(\nabla\psi,\nabla\psi)=(\lambda+2\mu)\|\nabla^2\psi\|_2^2<0$。因此无载荷的能量 $J_0(c\nabla\psi)$ 随 $|c|\to\infty$ 趋于负无穷。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 圆周上 $t=\tau Jx$ 是奇函数，积分为零；但它的平面力矩为
+$$
+\int_{\partial B_1}(x_1t_2-x_2t_1)\,dS
+=\tau\int_{\partial B_1}|x|^2\,dS=2\pi\tau\ne0 .
+$$
+故零体力时不相容。体力 $-kJx$ 也是奇函数，不改合力；其力矩为 $-k\int_{B_1}|x|^2dx=-k\pi/2$。因此必须且只需 $k=4\tau$。
+
+为求位移，记 $s=|x|^2$。对 $u=\gamma(s-b)Jx$，
+$$
+e(u)=\gamma\big((Jx)x^{\mathsf T}+x(Jx)^{\mathsf T}\big),\qquad
+\operatorname{tr}e(u)=0,\qquad \Delta u=8\gamma Jx.
+$$
+第一式由乘积求导得到，其中梯度里的 $(s-b)J$ 是反对称部分；最后一式用 $\Delta s=4$、$Jx$ 线性和 $2\,D(Jx)\nabla s=4Jx$。于是 $-\operatorname{div}\sigma[u]=-\mu\Delta u=-8\mu\gamma Jx$。边界上 $n=x$ 且 $(Jx)\cdot x=0$，故 $\sigma[u]n=2\mu\gamma Jx$。取 $\gamma=\tau/(2\mu)$ 同时满足体力和牵引。
+
+$u$ 为奇函数，与平移正交；与唯一转动方向 $Jx$ 正交要求 $\int_{B_1}(s-b)s\,dx=0$。极坐标给出 $\int_{B_1}s\,dx=\pi/2$ 和 $\int_{B_1}s^2\,dx=\pi/3$，故 $b=2/3$。因此所求归一化位移为 $\frac{\tau}{2\mu}(|x|^2-2/3)Jx$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 二维本构 $\Sigma=2\mu E+\lambda\operatorname{tr}E\, I_2$ 给出 $\operatorname{tr}E=\operatorname{tr}\Sigma/[2(\lambda+\mu)]$，所以
+$$
+E=\frac1{2\mu}\left(\Sigma-\frac{\lambda}{2(\lambda+\mu)}\operatorname{tr}\Sigma\,I_2\right).
+$$
+任意 $\gamma$ 下 $u=(E+\gamma J)x$ 都具有这个应变，都给出所需的牵引和平衡。矩形中心在原点，仿射位移在这里是奇函数，故与所有平移正交。再和 $Jx$ 做 $L^2$ 内积，利用
+$$
+(Ex)\cdot Jx=E_{12}(x_1^2-x_2^2)+(E_{22}-E_{11})x_1x_2,
+$$
+知混合项在矩形上积分为零。两平方项的积分分别为 $4a^3b/3,4ab^3/3$。于是 $\int_\Omega u\cdot Jx\,dx=0$ 等价于
+$$
+\gamma=-E_{12}\frac{a^2-b^2}{a^2+b^2}.
+$$
+所以 $Ex$ 本身已归一化当且仅当 $a=b$ 或 $E_{12}=0$。选的规范是位移的 $L^2$ 正交，不是简单要求位移梯度对称。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 新原点为空间点 $z$ 时，在（6.8）中用 $x-z$ 代替 $x$，直接展开得 $M_{ij}^{\text{新}}=M_{ij}-z_i F_j+z_j F_i$。所以零合力使力矩不依赖原点。
+
+两个圆盘面积同为 $\pi$，故题给合力为 $\pi e_1-\pi e_1=0$。每个圆盘内部的 $x_2$ 关于自身中心的水平线都奇对称；由于力只有 $x_1$ 分量，各圆盘的力矩积分各自为零。虽然整体条件全满足，但可取 $v$ 在左盘恒为 $e_1$、在右盘恒为 $0$。它在这个不连通开集上属于 $H^1$，且 $e(v)=0$，而 $\ell(v)=\pi$，与弱平衡矛盾。不能仅配对同一个全局刚体位移：各分量的刚体位移可以独立选择，所以载荷也要逐分量相容。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 惩罚后二次型满足
+$$
+a(v,v)+\varepsilon\|v\|_2^2
+\ge \min(c,\varepsilon)\bigl(\|e(v)\|_2^2+\|v\|_2^2\bigr)
+\ge \frac{\min(c,\varepsilon)}{2C_K^2}\|v\|_{H^1}^2
+$$
+（最后一步用（6.3））。该形式连续且强制，故 Lax–Milgram 给唯一解，不需要先有载荷相容。对任意 $r\in\mathcal R$ 作测试，有 $\varepsilon\int_\Omega u_\varepsilon\cdot r=\ell(r)$。以 $z_\ell\in\mathcal R$ 表示 $\ell|_{\mathcal R}$ 在 $L^2$ 内积下的有限维 Riesz 表示，则
+$$
+P_{\mathcal R}u_\varepsilon=\varepsilon^{-1}z_\ell .
+$$
+不相容时 $z_\ell\ne0$，刚体分量的 $L^2$ 范数按 $1/\varepsilon$ 发散；相容时它恒为零。
+
+在相容的情形令 $w=u_\varepsilon-u_\perp\in V_\perp$。两条方程相减再用 $w$ 作测试，得
+$$
+a(w,w)+\varepsilon\|w\|_2^2=-\varepsilon\int_\Omega u_\perp\cdot w\,dx.
+$$
+左侧不小于 $c C_\perp^{-2}\|w\|_{H^1}^2$，右侧绝对值不超过 $\varepsilon\|u_\perp\|_2\|w\|_{H^1}$。约去一份范数（零情形显然）可得 $\|w\|_{H^1}\le \varepsilon C_\perp^2 c^{-1}\|u_\perp\|_2$。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 真应力 $\sigma$ 由弱平衡满足所有约束，故 $\mathcal S_\ell$ 非空。对任意 $S\in\mathcal S_\ell$ 令 $T=S-\sigma$，则 $\int_\Omega T:e(v)\,dx=0$ 对所有 $v\in V$ 成立。$\mathbb C$ 的一致正定与有界性说明逆映射可测且在对称矩阵上仍一致正定。展开互补能，对称性使线性交叉项等于 $\int_\Omega T:\mathbb C^{-1}\sigma\,dx=\int_\Omega T:e(u_\perp)\,dx=0$。因此
+$$
+\frac12\int_\Omega S:\mathbb C^{-1}S\,dx
+-\frac12\int_\Omega\sigma:\mathbb C^{-1}\sigma\,dx
+=\frac12\int_\Omega T:\mathbb C^{-1}T\,dx\ge0.
+$$
+只有 $T=0$ 几乎处处才能取等，故极小应力唯一，不受位移规范的选择影响。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 相容算子给 $\operatorname{inc}E=2+4-2k$，故须取 $k=3$。此时（7.3）给出
+$$
+\kappa_E=(k-2)x_2\,dx_1+(4-k)x_1\,dx_2=d(x_1x_2).
+$$
+选旋转常数为零，$\theta=x_1x_2$。于是（7.4）两行分别为 $x_2^2\,dx_1+2x_1x_2\,dx_2$ 与 $4x_1x_2\,dx_1+2x_1^2\,dx_2$，正是 $d(x_1x_2^2)$ 与 $d(2x_1^2x_2)$。所以一个位移是 $(x_1x_2^2,2x_1^2x_2)$。直接按定义计算，它的旋转量也为 $(4x_1x_2-2x_1x_2)/2=x_1x_2$。其余位移恰由加入任意常向量和 $\gamma Jx$ 得到。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 在选好局部极角的区域内，$\nabla\varphi=Jx/|x|^2$。因此
+$$
+D(\varphi Jx)=(Jx)(\nabla\varphi)^{\mathsf T}+\varphi J
+=\frac{(Jx)(Jx)^{\mathsf T}}{|x|^2}+\varphi J .
+$$
+第一项对称，第二项反对称，故应变为 $\widetilde E$，旋转量正是 $\varphi$。根据（7.3），全局定义的 $\kappa_{\widetilde E}$ 在每个局部区域都是 $d\varphi$；故它在环域上是 $(-x_2\,dx_1+x_1\,dx_2)/|x|^2$。逆时针绕孔一圈参数化为 $x=(R\cos s,R\sin s)$ 时，拉回为 $ds$，积分 $2\pi$。所以即使 $\operatorname{inc}\widetilde E=0$，也不能把 $\kappa_{\widetilde E}$ 积成全局的单值旋转 $\theta$；这次在定理 7.1 的第一道闭路检验便失败。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 写 $x=x_1,y=x_2$。由（7.5），$\Sigma_{11}=0,\ \Sigma_{12}=-3x^2,\ \Sigma_{22}=6xy$。故 $\Delta\Phi=6xy$ 不恒为零，而 $\Delta(6xy)=0$。令 $\gamma=\lambda/[2(\lambda+\mu)]$。由本构的逆，
+$$
+E_{11}=-3\gamma xy/\mu,\qquad
+E_{22}=3(1-\gamma)xy/\mu,\qquad
+E_{12}=-3x^2/(2\mu).
+$$
+可取
+$$
+u_1=-\frac{3\gamma}{2\mu}x^2y-\frac{1-\gamma}{2\mu}y^3,\qquad
+u_2=\frac{3(1-\gamma)}{2\mu}xy^2+\frac{\gamma-2}{2\mu}x^3.
+$$
+第一、二分量沿自身坐标的导数分别为 $E_{11},E_{22}$；另外 $\partial_y u_1+\partial_x u_2=-3x^2/\mu$，因为两项中的 $y^2$ 正好抵消。故 $e(u)=E$，它与本构给出的应力一致。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 由 $\nabla\Phi=|x|^2x$ 得 $D^2\Phi=|x|^2 I_2+2xx^{\mathsf T}$，故
+$$
+\Sigma=|x|^2I_2+2(J^{\mathsf T}x)(J^{\mathsf T}x)^{\mathsf T}.
+$$
+它是 Airy 表示，所以应力对称且散度为零。在单位圆上 $n=x$，$J^{\mathsf T}x$ 垂直于 $n$，因此 $\Sigma n=n$。但 $\Delta\Phi=4|x|^2$，$\Delta^2\Phi=16$，由（7.6）知它对所给均匀各向同性材料不相容。
+
+常应力 $I_2$ 也散度为零、牵引为 $n$，而且由位移 $u=x/[2(\lambda+\mu)]$ 产生，因其恒应变代入本构恰得 $I_2$。于是两应力都是该载荷下的平衡应力，但只有后一应力是真应力。第六章练习 6.5 的互补能差等于两应力差的正定二次积分；二者在圆盘内部不相同，故 $I_2$ 的互补能严格更低。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 沿每个边界分量，式（7.7）给出 $\Sigma n=0$ 当且仅当 $d(\nabla\Phi)/ds=0$，即 $\nabla\Phi$ 在该分量恒等于某个常向量 $a$。因此 $\Phi-a\cdot x$ 的切向导数为零，在该分量上恒等于某个常数 $b$。如果边界只有一个连通分量，减去全局仿射函数 $a\cdot x+b$，边界上的函数及梯度都变成零，特别有 $\partial_n\Phi=0$。反过来，若这两条归一化条件成立，函数迹为零给出切向导数为零，与法向导数共同说明边界梯度为零，故牵引为零。
+
+在 $1<|x|<2$ 的环域，令 $s=|x|-1$、$\Phi(x)=3s^2-2s^3$。它光滑到两个边界，且在 $s=0,1$ 处导数 $6s-6s^2=0$，故两边界的梯度均为零，两边都零牵引。然而内边界的势值是 $0$、外边界是 $1$。若减去一个仿射函数后两边都能有零函数值与零法向导数，则减后的全梯度在两边都应为零，该仿射函数的线性部分因而只能为零。一个常数无法同时消掉两个不同的势值，故不存在这种统一归一化。
+
+</div>

@@ -478,3 +478,111 @@ $$
 由于 $T_n$ 的首项系数为 $2^{n-1}$，$r$ 是首一 $n$ 次多项式，故 $p=x^n-r\in\mathcal P_{n-1}$。对 $x\in[a,b]$，$(x-m)/h\in[-1,1]$，由余弦表示 $|T_n|\le1$。在 $x_i=m+h\cos((n-i)\pi/n)$、$0\le i\le n$ 这些严格递增的点上，$T_n((x_i-m)/h)=(-1)^{n-i}$。所以 $r$ 在 $n+1$ 点交错达极值，定理 6.4 给出的最小误差为 $2^{1-n}h^n=2^{1-2n}(b-a)^n$。$n=1$ 时也包含在这个论证内。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 作仿射换元 $x=(a+b)/2+(b-a)t/2$，令 $q(t)=p(x)$。则 $q'(t)=(b-a)p'(x)/2$，两函数在各自区间有相同的最大绝对值。由定理 7.3 得
+$$
+\|p'\|_{\infty,[a,b]}\le \frac{2n^2}{b-a}\|p\|_{\infty,[a,b]}.
+$$
+在区间内部，$(b-a)^2(1-t^2)/4=(x-a)(b-x)$，故推论 7.2 给出
+$$
+(x-a)(b-x)|p'(x)|^2+n^2|p(x)|^2\le n^2\|p\|_{\infty,[a,b]}^2 .
+$$
+特别地，$|p'(x)|\le n\|p\|_\infty/\sqrt{(x-a)(b-x)}$。取 $p(x)=T_n((2x-a-b)/(b-a))$，端点斜率绝对值恰为 $2n^2/(b-a)$，而 $\|p\|_\infty=1$，所以全局界的常数可达到。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 记 $G(x)=(x^2-1)T_n'(x)$。其全部根恰是 $x_0,\ldots,x_n$，互不相同，故 $L_j(x)=G(x)/[(x-x_j)G'(x_j)]$。由本章的微分恒等式，$G'(x)=xT_n'(x)+n^2 T_n(x)$。因此 $G'(1)=2n^2$，在内部节点 $G'(x_j)=n^2(-1)^j$，且 $G'(-1)=2(-1)^n n^2$。对 $j\ge1$，$1-x_j\ne0$，求导并代入 $1$ 得
+$$
+L_j'(1)=
+\begin{cases}
+2(-1)^j/(1-x_j),&1\le j<n,\\
+(-1)^n/2,&j=n.
+\end{cases}
+$$
+$j=0$ 时，由 $L_0=(x+1)T_n'(x)/(2n^2)$ 得 $L_0'(1)=(2n^2+1)/6$。
+
+这些导数都非零，符号交替，绝对值和等于 $\sum_j(-1)^jL_j'(1)=T_n'(1)=n^2$。若 $\|p\|_\infty=1$ 且 $|p'(1)|=n^2$，则 $\left|\sum_j p(x_j)L_j'(1)\right|\le\sum_j|L_j'(1)|$ 的每一项都必须取到其最大绝对值，且同号相加。因此存在一个共同符号 $\sigma=\pm1$，使 $p(x_j)=\sigma(-1)^j$。次数至多 $n$ 的多项式由这 $n+1$ 个节点值唯一确定，故 $p=\sigma T_n$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 每求一次导数，次数至少降一，所以对 $k\le n$，
+$$
+\|p^{(k)}\|_\infty\le \left(\frac{n!}{(n-k)!}\right)^2\|p\|_\infty.
+$$
+对于 $n\ge2$，本章已经得到 $T_n''(1)=n^2(n^2-1)/3$。与二阶上界 $n^2(n-1)^2$ 相除，得到 $(n+1)/(3(n-1))$；$n=2$ 时为 $1$，$n>2$ 时严格低于 $1$。
+
+事实上，对次数上界 $n\ge2$，一阶最优界只可能在端点达到。定理 7.3 的证明在中间段给出了严格小于 $n^2$ 的系数（因 $1-x^2>1/n^2$）；靠端点而不是端点本身时，$|\sin(nt)|<n\sin t$ 对 $0<t<\pi$ 成立。这个严格不等式在 $n=2$ 由 $|\cos t|<1$ 得到，再用正弦加法公式归纳。故若重复的一阶界在二阶上也达到等号，第一次取等迫使 $p$ 经归一化是 $\pm T_n$（对左端用反射和练习 7.2），第二次又须在一个端点取等。上面的比值已经排除了 $n>2$ 的这种可能。单位球面在有限维多项式空间中紧，二阶导数范数可取最大，所以当 $n>2$ 时重复界确实不是最优常数。这里并未先假定二阶的精确最优值。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 写 $x=\cos t$，$0<t<\pi$。则 $T_n(x)=\cos(nt)$、$\sqrt{1-x^2}T_n'(x)=n\sin(nt)$。二者各带相应的系数平方相加，得到 $n^2(\sin^2(nt)+\cos^2(nt))=n^2$，正是带函数值的上界。不带函数值的界在 $\cos(nt)=0$ 时取等，例如 $x=\cos(\pi/(2n))$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** $\|p_n\|_\infty=1/n\to0$，而 $|p_n'(1)|=n$，由 Markov 界知这恰是全局导数范数。在 $x=0$，有 $p_n'(0)=\sin(n\pi/2)$。奇数子列上该值的绝对值为 $1$，所以任何包含 $0$ 的内部区间上的导数上确界都不会趋于零。一致逼近控制的是函数的高度，不控制变化发生的水平尺度。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 角度函数是 $g(t)=|\sin t|^\alpha$。由 $||\sin s|-|\sin t||\le|s-t|$ 和例题 8.2 的幂差估计，$|g(s)-g(t)|\le|s-t|^\alpha$。用定理 8.1 的直接界即得 $E_n(f)=O((n+1)^{-\alpha})$。在右端，$f(1-h)-f(1)=(2h-h^2)^{\alpha/2}$；在左端取 $-1+h$ 得同样差值。除以 $h^{\beta}$，若 $\beta>\alpha/2$，商在 $h\downarrow0$ 时趋于无穷。这判定了端点的普通 Hölder 指数边界，但所给逼近结论仍只是上界，未给出最佳误差的下界或精确常数。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 若 $2^j\le n<2^{j+1}$，由逼近空间嵌套有 $E_n(f)\le E_{2^j}(f)\le A2^{-j\alpha}\le2^\alpha A n^{-\alpha}$。事实上 $n$ 为整数，$n+1\le2^{j+1}$，故同样还有 $E_n(f)\le2^\alpha A(n+1)^{-\alpha}$。取最佳一次多项式 $l(x)=a+bx$，则 $\|f-l\|_\infty=E_1(f)\le A$，且对 $n\ge1$，因 $l\in\mathcal P_n$，$E_n(f-l)=E_n(f)$。连同 $E_0(f-l)\le A$，满足定理 8.1 的全部条件。加回 $a+b\cos t$ 后，常数项不产生增量；另一个增量满足 $|b|\,|\cos s-\cos t|\le |b|\min(|s-t|,2)$，故角度 $\alpha$-Hölder 界还可加上 $2|b|$。若没有 $E_0$ 的控制，任意大的斜率 $b$ 也可能对应 $E_n=0$ 对所有 $n\ge1$，所以不能把这项略去。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 仍作定理 8.1 的分解，先减去最佳常数，取 $g=P_0+\sum_{j\ge0}D_j$。动用第七章的导数界，
+$$
+\|D_j'\|_\infty\le4A2^{-(\alpha-1)j},\qquad
+\|D_j''\|_\infty\le8A2^{(2-\alpha)j}.
+$$
+第一式说明导数级数一致收敛；对每个部分和从任意固定点积分，取极限，微积分基本定理表明其和恰为 $g'$。对 $g'$ 的增量，取 $J$ 使 $2^{-(J+1)}<\delta\le2^{-J}$。低频 $j<J$ 用第二式乘以 $\delta$，高频 $j\ge J$ 用第一式的两倍，两者的和都被 $C_\alpha A\delta^{\alpha-1}$ 控制；基项 $P_0'$ 的增量为 $O(A\delta)$。对 $\delta>1$ 直接用导数级数给出的 $\|g'\|_\infty=O(A)$，得全角度的 Hölder 界。
+
+因 $g$ 偶且可微，$g'(0)=0$。遂有 $|g(t)-g(0)|\le\int_0^t |g'(s)|ds\le C_\alpha A t^\alpha$ 对 $0\le t\le\pi$ 成立。取 $t=\arccos x$，用定理 8.1 后的距离比较 $t\le(\pi/\sqrt2)\sqrt{1-x}$，便得题给端点界。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 按第五章记 $Q_m(t)=\int g(t-u)J_m(u)\,d\mu(u)$。利用 $J_m$ 偶、积分为 $1$，把它与换元 $u\mapsto-u$ 后的同一表达式取平均，
+$$
+Q_m(t)-g(t)
+=\frac12\int \bigl(g(t-u)-2g(t)+g(t+u)\bigr)J_m(u)\,d\mu(u).
+$$
+由二阶差假设和引理 5.3，绝对值不超过 $A C_0/(2m)$，其中 $C_0=3\pi/2$。$Q_m$ 偶且次数至多 $2m-2$，取 $m=\lfloor n/2\rfloor+1$ 并换回代数多项式即得 $E_n(f)\le A C_0/(n+1)$。命题 8.3 反过来给出同阶二阶对称差界，在 $|u|>1$ 时可用减去最佳常数后的最大值来延伸。因此临界速率对应的是角度上二阶对称差的线性界，不是普通一阶 Lipschitz 条件。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 令 $P_j$ 为次数至多 $2^j$ 的最佳代数多项式。由定理 7.3，
+$$
+\|(P_{j+1}-P_j)'\|_\infty
+\le (2^{j+1})^2\|P_{j+1}-P_j\|_\infty
+\le 8A\,2^{(2-\alpha)j}.
+$$
+因为 $\alpha>2$，这个级数求和有限，故导数级数在整个闭区间一致收敛。对从 $-1$ 到 $x$ 的积分取极限，$P_j$ 一致趋于 $f$，所以 $f$ 是导数级数之和加上初值的原函数，且在两端有相应的单侧导数。因而 $\|P_J'-f'\|_\infty\le C_\alpha A2^{(2-\alpha)J}$。
+
+对一般 $n\ge1$，取 $J$ 使 $2^J\le n<2^{J+1}$。对任一 $n$ 次以下最佳多项式 $p_n$，$p_n-P_J$ 的次数至多 $n$，而 $\|p_n-P_J\|_\infty\le A((n+1)^{-\alpha}+(2^J+1)^{-\alpha})\le C_\alpha A n^{-\alpha}$。再用一次 Markov 界得 $\|p_n'-P_J'\|_\infty\le C_\alpha A n^{2-\alpha}$。加上二进尺度的导数尾界（$2^J>n/2$），即得所求。
+
+</div>

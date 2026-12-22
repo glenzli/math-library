@@ -9,6 +9,8 @@
 1. [减掉共同下落后还剩怎样的重力梯度](01_introduction_to_mathematics_of_tides.md)
 2. [水位序列如何拆成日潮与半日潮](02_tide_harmonics.md)
 3. [河口里的潮波为什么会放大](03_estuary_linear_amplification.md)
+4. [海面隆起为什么不全化成行波](04_rotating_shallow_water_and_poincare_modes.md)
+5. [直岸怎样筛出一支沿岸波](05_coastal_kelvin_waves_and_deformation_radius.md)
 
 [习题解答](SOLUTIONS.md)
 

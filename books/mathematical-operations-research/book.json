@@ -29,6 +29,16 @@
       "title": "第三章　线性规划对偶与互补松弛"
     },
     {
+      "id": "feasible-bases-and-simplex-pivots",
+      "file": "04_feasible_bases_and_simplex_pivots.md",
+      "title": "第四章　单纯形法怎样换一列继续走"
+    },
+    {
+      "id": "two-phase-simplex-and-certificates",
+      "file": "05_two_phase_simplex_and_certificates.md",
+      "title": "第五章　没有起点时，先消掉人为缺口"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

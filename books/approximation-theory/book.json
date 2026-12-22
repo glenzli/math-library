@@ -44,6 +44,16 @@
       "title": "第六章　等距交错与唯一的最佳多项式"
     },
     {
+      "id": "bernstein-and-markov-derivative-bounds",
+      "file": "07_bernstein_and_markov_derivative_bounds.md",
+      "title": "第七章　为什么多项式在端点附近能转得更快"
+    },
+    {
+      "id": "inverse-approximation-in-cosine-metric",
+      "file": "08_inverse_approximation_in_cosine_metric.md",
+      "title": "第八章　逼近得快，究竟说明哪一种光滑"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

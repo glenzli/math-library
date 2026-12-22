@@ -34,6 +34,16 @@
       "title": "第四章　条件化为什么反会制造关联"
     },
     {
+      "id": "weighting-augmented-estimators",
+      "file": "05_weighting_augmented_estimators.md",
+      "title": "第五章　把见到的人群重新称重，再补上一项残差"
+    },
+    {
+      "id": "partial-identification-bounds",
+      "file": "06_partial_identification_bounds.md",
+      "title": "第六章　同一张观测表，最乐观和最悲观能差多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

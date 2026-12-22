@@ -234,3 +234,146 @@ $$
 定理 3.5 中的每个非平凡不可约因子都不含同时被 $h,e,f$ 消去的非零向量：若含有，该向量就张成非零的平凡子模。故题求维数等于张量积分解中 $V_0$ 的重数。$m+n-2r=0$ 且 $r\le\min(m,n)$ 恰在 $m=n$、$r=m$ 时可行，所以维数在 $m=n$ 时为 $1$，否则为 $0$。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 直接应用式 (4.2)：
+$$
+[E_{13},E_{34}]=E_{14},\qquad
+[E_{13},E_{31}]=E_{11}-E_{33}=H_1+H_2,\qquad
+[E_{23},E_{14}]=0.
+$$
+第一项的权是 $\alpha_{14}=\alpha_{13}+\alpha_{34}=\alpha_1+\alpha_2+\alpha_3$；第二项是对角矩阵，在零权空间；第三项是零向量，不提供新的根空间。$H_\star=\operatorname{diag}(3,1,-1,-3)=3H_1+4H_2+3H_3$。在这个对角矩阵上，$\alpha_{13}$、$\alpha_{34}$ 分别取 $4,2$，而 $\alpha_{14}$ 取 $6$，确实相加。高度不是顺序因子的权向量个数，而是指定的根函数在 $H_\star$ 上的值。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 根和的零和代表是 $u_i-u_j+u_a-u_b$。要剩一正一负，必须在两个根之间取消一个正负对，因为每个根内部的两个下标不同。取消 $-u_j$ 与 $u_a$ 要求 $j=a$；取消 $u_i$ 与 $-u_b$ 要求 $i=b$。依此分三类：
+$$
+\begin{array}{c|c|c}
+\text{条件}&\text{根和}&[E_{ij},E_{ab}]\\ \hline
+j=a,\ i\ne b&\epsilon_i-\epsilon_b&E_{ib}\\
+i=b,\ j\ne a&\epsilon_a-\epsilon_j&-E_{aj}\\
+j=a,\ i=b&0&E_{ii}-E_{jj}.
+\end{array}
+$$
+最后一栏由式 (4.2) 得出。若一个正负对也不消掉，就仍有总重数为二的正系数与总重数为二的负系数，不可能是一个根或零；此时式 (4.2) 也给出零括号。因零和代表唯一，不能靠给所有坐标加同一个数将这种向量伪装成根。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 由式 (4.4)，矩阵及三个基本权为
+$$
+A=
+\begin{pmatrix}2&-1&0\\-1&2&-1\\0&-1&2\end{pmatrix},\qquad
+\omega_1=\tfrac14(3,-1,-1,-1),\quad
+\omega_2=\tfrac14(2,2,-2,-2),\quad
+\omega_3=\tfrac14(1,1,1,-3).
+$$
+每个零和代表由原来的指示向量减去其平均值的全常向量得到；在迹零对角矩阵上这不改变函数。于是
+$$
+\lambda=\tfrac14(7,-1,-1,-5),\qquad
+s_{24}\lambda=\tfrac14(7,-5,-1,-1).
+$$
+第一项最高标签为 $(2,0,1)$，也可逐个相邻作差检验。四种坐标位置重排时，两个 $-1/4$ 无法区分，其余两个值互异，故权的轨道有 $4!/2!=12$ 个成员。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 自然模中的共同权空间是各坐标直线 $\mathbb C u_i$，对应的对角函数 $\epsilon_i$ 不同。若 $g$ 正规化 $\mathfrak h$，则对任意 $H\in\mathfrak h$，
+$$
+H(gu_i)=g(g^{-1}Hg)u_i=\epsilon_i(g^{-1}Hg)\,gu_i.
+$$
+所以 $gu_i$ 仍在某条坐标直线上；因 $g$ 可逆，各像所在的坐标线两两不同。因此存在一个置换 $\sigma$ 和非零数 $c_i$，满足 $gu_i=c_i u_{\sigma(i)}$，即 $g$ 是每行每列各有一个非零元的矩阵。反过来，这样的矩阵共轭任一对角矩阵时只重排其对角元，也保持迹为零，因此确为全部正规化矩阵。
+
+对应到权上的作用是 $\lambda\mapsto\lambda\circ\operatorname{Ad}(g)^{-1}$，将 $\epsilon_i$ 送成 $\epsilon_{\sigma(i)}$。因此在根的零和代表中仅重排坐标。系数 $c_i$ 会改变根空间中个别向量的倍数，例如 $E_{ij}$ 的像是 $(c_i/c_j)E_{\sigma(i),\sigma(j)}$；它们不改变排列所决定的根作用。所有排列都能由排列矩阵实现。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 式 (4.1) 已给 $[H,E_{1n}]=\alpha_{1n}(H)E_{1n}$。若 $a<b$，则由式 (4.2)
+$$
+[E_{ab},E_{1n}]=\delta_{b1}E_{an}-\delta_{na}E_{1b}=0,
+$$
+因为 $b$ 不会为 $1$、$a$ 不会为 $n$。对 $H_i$ 取值有 $\alpha_{1n}(H_i)=\delta_{i1}+\delta_{i,n-1}$；由基本权的对偶关系，可写成 $\omega_1+\omega_{n-1}$。当 $n=2$ 时两个下标相同，故就是 $2\omega_1$，不是 $\omega_1$。在伴随表示中，子模的条件恰是对所有与 $\mathfrak g$ 的括号不变，也就是理想。$E_{1n}$ 生成的子模非零，故由定理 4.3 它是整个伴随模。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** $u_a\wedge u_b$ 的权为 $\epsilon_a+\epsilon_b$。标签是指标集合指示向量的三个相邻差，得到
+$$
+\begin{array}{c|rrrrrr}
+(a,b)&(1,2)&(1,3)&(1,4)&(2,3)&(2,4)&(3,4)\\ \hline
+\text{标签}&(0,1,0)&(1,-1,1)&(1,0,-1)&(-1,0,1)&(-1,1,-1)&(0,-1,0).
+\end{array}
+$$
+最高向量是 $u_1\wedge u_2$，标签 $(0,1,0)$。由式 (5.2)，$E_{32}(u_1\wedge u_2)=u_1\wedge u_3$，此后 $E_{41}$ 只作用于 $u_1$，得到 $u_4\wedge u_3=-u_3\wedge u_4$。负号来自重排楔积，不来自某个根算子的定义。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 令 $z=u_1\wedge u_2$，在 $W\otimes W\otimes\bigwedge^2W$ 中取 $v=u_1\otimes u_1\otimes z$。三个因子分别被正根算子杀死，权分别是 $\omega_1,\omega_1,\omega_2$，所以 $v$ 具有所需最高权。记 $F_1=E_{21}$，它在 $u_1$ 上给 $u_2$，但在 $z$ 上因出现重复向量而给零。故
+$$
+\begin{aligned}
+F_1v&=(u_2\otimes u_1+u_1\otimes u_2)\otimes z,\\
+F_1^2v&=2u_2\otimes u_2\otimes z,\qquad F_1^3v=0.
+\end{aligned}
+$$
+$F_2=E_{32}$ 在前两个因子的 $u_1$ 上为零，但 $F_2z=u_1\wedge u_3$，其上再作用 $F_2$ 为零，故
+$$
+F_2v=u_1\otimes u_1\otimes(u_1\wedge u_3),\qquad F_2^2v=0.
+$$
+所以分别以 $F_1$、$F_2$ 下降时，首个零项是三次、二次，对应起点标签 $2,1$ 的两条秩一最高权链。这并未把两种下降动作当成彼此交换。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 固定体积形式 $\operatorname{vol}:\bigwedge^n W\to\mathbb C$，使 $\operatorname{vol}(u_1\wedge\cdots\wedge u_n)=1$。配对
+$$
+\langle a,b\rangle=\operatorname{vol}(a\wedge b),
+\quad a\in\bigwedge^rW,\ b\in\bigwedge^{n-r}W
+$$
+是完美的：第一组基的每个指标集合仅与补集的基元配成非零值，且值为 $\pm1$。式 (5.2) 在最高阶外幂上给 $X$ 作用为乘 $\operatorname{tr}X$，因为只有替换成同一个基向量的项不重复，留下各个对角系数之和。对迹零 $X$，因此
+$$
+\langle Xa,b\rangle+\langle a,Xb\rangle
+=\operatorname{vol}\bigl(X(a\wedge b)\bigr)=0.
+$$
+这正说明 $b\mapsto(a\mapsto\langle a,b\rangle)$ 相容于给定的对偶作用。完美性给出同构。由命题 5.2，对偶的最高权因而是 $\omega_{n-r}$，例如自然模的对偶最高权为 $\omega_{n-1}$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 先给全矩阵代数的矩阵单位赋算子 $D_{ab}=x_a\partial_{x_b}$，保持总次数。用求导乘法法则，两个复合中的二阶导数项因次序可换而抵消，留下
+$$
+[D_{ab},D_{cd}]=\delta_{bc}D_{ad}-\delta_{da}D_{cb}.
+$$
+这与矩阵单位的括号一致，按线性扩张并限制到迹零矩阵就得到表示。单项式 $x^q=x_1^{q_1}\cdots x_n^{q_n}$ 的权为 $\sum_i q_i\epsilon_i$，因为 $x_i\partial_{x_i}$ 作用为乘 $q_i$。同一总次数的两个指数列之差为零和向量；若它们的权相同，第四章的唯一性强迫指数列相同。
+
+任一非零子模因权投影包含一个单项式。若要把这个单项式改到另一指数列，每步从次数过多的 $b$ 坐标移一单位给次数不足的 $a$ 坐标，施加 $D_{ab}$ 即可；其系数是移出前的 $q_b>0$，在 $\mathbb C$ 中非零。有限次后达到任意次数为 $m$ 的单项式，故子模只能是全模。$x_1^m$ 的权是 $m\epsilon_1=m\omega_1$；任一正根算子对它求的是 $x_b$（$b\ge2$）的导数，故为零。最后，维数是非负整数解 $\sum_i q_i=m$ 的个数 $\binom{m+n-1}{n-1}$，可用 $m$ 个单位与 $n-1$ 个分隔符的排列数得到。$m=0$ 时只剩常数直线，权为零且不可约，公式仍给 $1$。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 由练习 5.3 识别 $\bigwedge^2W$ 与 $W^*$，其中 $b$ 送到 $\phi_b(w)=\operatorname{vol}(w\wedge b)$。再用
+$$
+W\otimes W^*\longrightarrow\operatorname{End}(W),\qquad
+v\otimes\phi\longmapsto\bigl(w\mapsto\phi(w)v\bigr)
+$$
+作同构：自然基与对偶基的张量恰好送到所有矩阵单位。由于对偶作用带负号，张量上的 $X$ 对应 $A\mapsto XA-AX$。$\operatorname{End}(W)=\mathbb C I\oplus\mathfrak{sl}_3(\mathbb C)$，因为任一矩阵可减去 $\operatorname{tr}(A)I/3$ 变成迹零。该分解对交换子作用不变。第一项是维数 $1$、最高权为零的平凡模，第二项维数 $8$，由定理 4.3 是不可约伴随模，最高权为 $\omega_1+\omega_2$。
+
+最后 $\phi_{u_1\wedge u_2}(u_3)=1$，因为将 $(u_3,u_1,u_2)$ 循环为标准次序需要两次交换；在 $u_1,u_2$ 上取值为零。所以 $\phi_{u_1\wedge u_2}=u_3^*$，给定张量送到 $E_{13}$，全落在伴随因子里。
+
+</div>
