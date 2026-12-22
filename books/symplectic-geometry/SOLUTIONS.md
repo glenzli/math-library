@@ -555,3 +555,105 @@ $$
 $$
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 记 $\mathbb J=\begin{pmatrix}0&I\\-I&0\end{pmatrix}$ 及 $M=\begin{pmatrix}A&B\\C&D\end{pmatrix}$。由 $M^{\mathsf T}\mathbb J M=\mathbb J$，也有 $M\mathbb J M^{\mathsf T}=\mathbb J$（利用可逆性、$\mathbb J^{-1}=-\mathbb J$）。分别读出
+$$
+B^{\mathsf T}D=D^{\mathsf T}B,\quad
+AB^{\mathsf T}=BA^{\mathsf T},\quad D^{\mathsf T}A-B^{\mathsf T}C=I .
+$$
+前两式说明 $DB^{-1}$ 与 $B^{-1}A$ 对称；第三式配合第一式给 $C-DB^{-1}A=-B^{-\mathsf T}$。解出 $p=B^{-1}(Q-Aq)$，代入 $P$，得 $P=-B^{-\mathsf T}q+DB^{-1}Q$。因此可取
+$$
+S(q,Q)=\tfrac12q^{\mathsf T}B^{-1}Aq-q^{\mathsf T}B^{-1}Q
+            +\tfrac12Q^{\mathsf T}DB^{-1}Q .
+$$
+对称性使两个梯度正好是 $-p$ 和 $P$；混合矩阵为 $-B^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 由于 $Q=q$，保持 $q$ 变化不动而改变 $p$ 时，$(q,Q)$ 不变，故它不是图像坐标。因为 $P=p+\nabla U(q)$，$p=P-\nabla U(q)$，可取 $T(q,P)=q\cdot P-U(q)$，其梯度给出 $(p,Q)$。全局逆为 $(Q,P)\mapsto(Q,P-\nabla U(Q))$。直接拉回典范一形式，
+$$
+\Phi^*(P\cdot dQ)=(p+\nabla U(q))\cdot dq=p\cdot dq+dU,
+$$
+取负外微分得到辛形式不变。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 令 $c=\cos t,\ s=\sin t$。当 $c\ne0$，从 $P=-sq+cp$ 解出 $p=P/c+sq/c$；代入 $Q=cq+sp$ 得 $Q=q/c+sP/c$。因此
+$$
+T(q,P)=qP/c+\frac{s}{2c}(q^2+P^2)
+$$
+满足式 (8.3)，混合导数为 $1/c\ne0$，可先由 $p=\partial_qT$ 唯一解 $P$。当 $t=\pi/2$ 时 $P=-q$，这组选取失效，但 $\partial_p Q=1$，可取 $S(q,Q)=-qQ$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** 驻值和为 $\bigl(|Q-q|^2-|r-Q|^2\bigr)/(2a)$。其 $Q$ 梯度为 $(r-q)/a$，与 $Q$ 无关。若 $r\ne q$，无驻值点；若 $r=q$，每个 $Q$ 都是驻值点。后者恰表示复合要求输出位置等于输入位置，却不指定输入动量：给定 $Q$ 后输入动量 $p=(Q-q)/a$，同时输出动量 $\pi=(r-Q)/(-a)=p$。故原复合是恒等变换，只是 $(q,r)$ 不能作为它的图像坐标。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 全部变换直接写成 $Q=q+ap$、$P=p+\nabla U(Q)$。从 $q,Q$ 唯一还原 $p=(Q-q)/a$，因此
+$$
+S(q,Q)=\frac{|Q-q|^2}{2a}+U(Q)
+$$
+满足 $-\partial_q S=(Q-q)/a$、$\partial_Q S=(Q-q)/a+\nabla U(Q)$，没有额外分支。反过来给输出 $(Q,P)$，先取 $p=P-\nabla U(Q)$，再取 $q=Q-ap$，也总有唯一解。混合矩阵为 $-I/a$，与定理 8.2 的局部可逆条件一致。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解。** 由标准公式 $\omega((u,0),(A\eta,\eta))=\eta(u)$，初选 $v_\eta=(A\eta,\eta)$ 就对应引理 9.1 的 $v_\eta$。其斜配对是
+$$
+B(\eta,\zeta)=\zeta^{\mathsf T}A\eta-\eta^{\mathsf T}A\zeta
+=\zeta^{\mathsf T}(A-A^{\mathsf T})\eta .
+$$
+引理的切向修正为 $(-\tfrac12(A-A^{\mathsf T})\eta,0)$，故新补空间为 $\{(\tfrac12(A+A^{\mathsf T})\eta,\eta)\}$。原补空间已是 Lagrange 当且仅当 $B$ 恒为零，即 $A=A^{\mathsf T}$。所有这些补空间因第二坐标保留 $\eta$ 都与 $L$ 横截。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解。** $\rho_s(\vartheta,p)=(\vartheta,sp)$，$\partial_s\rho_s=p\partial_p$，而 $d\vartheta(D\rho_s\,\xi)=d\vartheta(\xi)$。将第一个槽的竖直向量代入 $d\vartheta\wedge dp$，得到
+$$
+\beta=-\left(\int_0^1 f(\vartheta,sp)p\,ds\right)d\vartheta
+     =-\left(\int_0^p f(\vartheta,u)\,du\right)d\vartheta .
+$$
+第二式对负 $p$ 也成立，积分带符号。取外微分，$\vartheta$ 导数部分因 $d\vartheta\wedge d\vartheta=0$ 消失，剩下 $-f\,dp\wedge d\vartheta=\Delta$。由于 $f(\vartheta,0)=0$，积分内的 $f(\vartheta,u)$ 在零附近为 $O(|u|)$，故积分系数为 $O(p^2)$。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解。** 由 $x=r\cos\vartheta,y=r\sin\vartheta$，$dx\wedge dy=r\,dr\wedge d\vartheta$。要使它等于 $d\vartheta\wedge dp$，必须令 $p'(r)=-r$，以 $p(1)=0$ 确定 $p=(1-r^2)/2$。若取 $0<\varepsilon<1/2$，则
+$$
+(\vartheta,p)\longmapsto
+ \bigl(\sqrt{1-2p}\cos\vartheta,\sqrt{1-2p}\sin\vartheta\bigr)
+ \quad (|p|<\varepsilon)
+$$
+是到相应圆环的微分同胚，拉回辛形式为 $d\vartheta\wedge dp$。$p=a$ 对应半径 $\sqrt{1-2a}$，所以正 $a$ 对应更小的圆。这也用面积方向独立核对了符号。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解。** 两图像的同一个点必须有相同底点 $x$，并满足 $df_x=dg_x$，即 $d(f-g)_x=0$。在 $x$ 附近取同一组余切坐标，图像切空间分别为 $\{(u,D^2 f(x)u)\}$ 与 $\{(u,D^2g(x)u)\}$。两个半维子空间横截等价于交为零；对应条件是 $(D^2 f(x)-D^2g(x))u=0$ 只允许 $u=0$。在临界点坐标转换的二阶修正乘在 $d(f-g)_x$ 上，因而消失，故这正是坐标无关 Hessian 的非退化性。对 $\cos\vartheta$，导数 $-\sin\vartheta$ 在 $0,\pi$ 消失，二阶导数分别为 $-1,+1$，所以交点为 $(0,0),(\pi,0)$，均横截。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解。** 两个角一形式都是闭的，$df$ 正合也闭，故 $t\alpha$ 闭，式 (9.4) 说明图像都为 Lagrange。在分别只绕一个角一圈的两条闭曲线上，$\alpha$ 的周期分别为 $2\pi a_1,2\pi a_2$，因为 $df$ 的积分为零。正合迫使两周期都零；反过来若 $a_1=a_2=0$，则 $\alpha=df$。由命题 9.4，给定路径可由哈密顿流实现当且仅当这两个常数都为零。可行情形取 $H=-f\circ\operatorname{pr}_L$；若要求辛邻域内的紧支流，则采用等于 $1$ 于全部图像附近的截断。无论是否截断，沿图像速度都是 $(0,df)$。
+
+</div>

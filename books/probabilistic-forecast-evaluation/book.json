@@ -39,6 +39,16 @@
       "title": "第五章　预测窗口重叠时，平均分的方差从哪里来"
     },
     {
+      "id": "bartlett-long-run-variance",
+      "file": "06_bartlett_long_run_variance.md",
+      "title": "第六章　不知道相依有多长，也能估出非负的长程方差"
+    },
+    {
+      "id": "circular-block-bootstrap",
+      "file": "07_circular_block_bootstrap.md",
+      "title": "第七章　重抽一段时间，而不是把每一天都打散"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -435,3 +435,84 @@ $$
 最后，对任意 $\pi_i>0$，用式 (5.4) 的第二个不等式界定右侧，再减去 $L_{T,i}$ 和分歧项，就得到所求的界。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** $h''(s)=e^s\ge1$ 对 $[0,1]$ 成立；把二阶 Taylor 余项写成沿线段的积分得到 $D_h(u,x)\ge(u-x)^2/2$。指定三点下，左式为 $(\sqrt e-1)/2$。三个散度分别是
+$$
+D_h(1,0)=e-2,\qquad D_h(1,1/2)=e-\tfrac32\sqrt e,\qquad
+D_h(1/2,0)=\sqrt e-\tfrac32 .
+$$
+第一个减去后两个同样是 $(\sqrt e-1)/2$。但 $D_h(0,1)=1-e+e=1$，不同于 $D_h(1,0)=e-2$；散度记的是从所选切点出发的一阶余量。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 展开可得 $D_h(u,x)=\tfrac12\sum_i\lambda_i(u_i-x_i)^2$。因此定义 $\|v\|_\lambda=(\sum_i\lambda_i v_i^2)^{1/2}$，强凸下界恰取等。把 $g_i v_i$ 写成 $(g_i/\sqrt{\lambda_i})(\sqrt{\lambda_i}v_i)$ 并用 Cauchy–Schwarz，取 $v_i$ 正比于 $g_i/\lambda_i$ 可取等，故 $\|g\|_{\lambda,*}=(\sum_i g_i^2/\lambda_i)^{1/2}$。目标在盒子上逐坐标分离；先配方找无约束中心 $x_{t,i}-\eta g_{t,i}/\lambda_i$，再把它截断到 $[a_i,b_i]$。定理 6.1 给出
+$$
+R_T(u)\le \frac{1}{2\eta}\sum_i\lambda_i(u_i-x_{1,i})^2
++\frac{\eta}{2}\sum_{t=1}^T\sum_i g_{t,i}^2/\lambda_i .
+$$
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 乘法因子依次是 $1,1/2,1/4$，归一化后得 $(4/7,2/7,1/7)$。初始概率为 $1/3$，向任何顶点 $e_i$ 的散度按式（6.3）都是 $\log3$。给梯度各坐标加 $7$，未归一化的每项同乘 $e^{-7}$，分子分母抵消；初值散度也没有改变。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 第 $t$ 轮从各坐标减去 $c_t=(\max_i\ell_{t,i}+\min_i\ell_{t,i})/2$。这不会影响单纯形上的损失差，也不改变式（6.4）的分配；得到的梯度满足 $\|\ell_t-c_t\mathbf1\|_\infty\le L/2$。均匀初值下任意比较点初始散度不超过 $\log d$，故式（6.2）的右侧可取 $(\log d)/\eta+\eta T L^2/8$。令两项相等，取 $\eta=\sqrt{8\log d/(TL^2)}$，得到 $L\sqrt{T\log d/2}$。每个 $c_t$ 只需在该轮损失公布后计算，不破坏时序。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 记当前误差 $e_t=\langle v_t,p_t\rangle-y_t$。由链式法则 $g_{t,i}=e_t v_{t,i}$，所以更新以 $e^{-\eta e_t v_{t,i}}$ 乘旧权重并归一化。$p_t$ 是概率向量，故 $|\langle v_t,p_t\rangle|\le1$，再由 $|y_t|\le1$ 得 $\|g_t\|_\infty\le2$。当 $d\ge2$ 时，取 $\eta=\sqrt{\log d/(2T)}$，式（6.2）给
+$$
+R_T(u)\le\frac{\log d}{\eta}+2T\eta=2\sqrt{2T\log d}.
+$$
+$d=1$ 时只有一个决策，后悔量为零。误差 $e_t$ 可正、可负，也可为零；直接用 $v_t$ 更新不仅丢失其大小，还可能把下降方向弄反。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 依次累加平方得 $s_t=0,3,3,5$。分式和为 $0+9/3+0+16/5=31/5$，不超过 $10$。更一般地，当分母正时，
+$$
+g_t^2/s_t=(s_t-s_{t-1})(1+s_{t-1}/s_t).
+$$
+右侧括号在 $[1,2]$，所以总和夹在 $\sum_t(s_t-s_{t-1})=s_T-\delta$ 与其两倍之间。零尺度轮的差和分式均为零，不改变两侧。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 此处 $\eta_i=\sqrt2$。首轮尺度为 $(1,0)$，首坐标截断到 $-1$，得 $x_2=(-1,0)$；第二轮尺度 $(1,2)$，第二坐标截断到 $1$，得 $x_3=(-1,1)$；第三轮尺度 $(\sqrt2,2)$，首坐标增加 $1$，得 $x_4=(0,1)$。交出的三个决策是 $x_1,x_2,x_3$，损失分别为 $0,0,1$。系数总和 $(0,-2)$ 的固定最小损失为 $-2$，任意第二坐标为 $1$ 的点达到；后悔量为 $3$。式（7.3）给出的上界是 $\sqrt2(2\sqrt2+2\cdot2)=4+4\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 设共同宽度为 $D>0$，共有 $d$ 个坐标，活动坐标的共同平方和为 $S>0$。坐标界为 $\sqrt2D k\sqrt S$，统一尺度用直径 $D\sqrt d$、梯度平方和 $kS$，得到 $\sqrt2D\sqrt{dkS}$。后者是前者的 $\sqrt{d/k}$ 倍；$1\le k\le d$ 时仅 $k=d$ 相等。它比较的是一列给定梯度上的两个证明上界，不等于实际损失，也不能保证两算法会访问相同点并获得相同梯度。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 记两系统当前点对应。若用 $y$ 表达同一个损失，则 $g_{x,i}=c_i g_{y,i}$；在先前各点也对应的归纳假设下，取 $\delta_i=0$ 时 $s_{t,x,i}=c_i s_{t,y,i}$。此外 $D_{y,i}=c_iD_{x,i}$，$\eta_{y,i}=c_i\eta_{x,i}$，所以在 $y$ 中的试探步恰为在 $x$ 中试探步的 $c_i$ 倍。正仿射变换与区间截断交换，零尺度坐标也同时不动。由对应初值归纳，所有决策对应。若给两者填相同正数 $\delta_i$，通常有 $s_{t,x,i}\ne c_i s_{t,y,i}$，因而会失去对应；要保持它，正起始尺度应满足 $\delta_{x,i}=c_i\delta_{y,i}$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 首轮试探点 $1-2/2=0$，所以 $x_2=0$；第二轮梯度为零，$x_3=0$。对 $u=0$，加权势差是 $2(1^2-0^2)+1(0^2-0^2)=2$，而 $D^2s_T=1^2\cdot1=1$，界失效。分部求和本身仍是恒等式；问题在于中间出现 $(s_2-s_1)d_2^2$ 的负系数，不能用 $d_2^2\le D^2$ 推它不大于 $(s_2-s_1)D^2$。本章历史平方和产生的正是所需的非降尺度。
+
+</div>

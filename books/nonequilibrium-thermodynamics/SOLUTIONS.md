@@ -501,3 +501,87 @@ $$
 这里的率确实对应稳态下的时间反转：令 $D_\pi=\operatorname{diag}(\pi_i)$，由于 $\pi Q=0$，新生成矩阵的对角元也满足 $Q_{ii}^*=Q_{ii}$，从而 $Q^*=D_\pi^{-1}Q^{\mathsf T}D_\pi$。将相似变换代入指数的幂级数，得到 $(e^{tQ^*})_{ij}=\pi_j(e^{tQ})_{ji}/\pi_i$。这正是原过程在稳态下已知后一个时刻位于 $i$、追问此前位于 $j$ 的条件概率；逐个间隔应用此式，有限时刻的联合律也按相反时间次序读取。
 
 </div>
+
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 平衡等式为 $\pi_1\alpha=\pi_2\beta$，联合 $\pi_1+\pi_2=1$ 得 $\pi=(\beta,\alpha)/(\alpha+\beta)$。因此 $s_{12}=\log(\pi_1\alpha/(\pi_2\beta))=0$，且 $s_{21}=0$。任一允许路径上所有增量都为零。只算跳率的比值 $\log(\alpha/\beta)$ 会遗漏初末状态权重；式 (7.2) 已把这部分望远镜差计入。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 两独立时钟的均值分别为 $3,1$。恰一次顺跳等于 $N_+=1,N_-=0$，概率 $3e^{-4}$，熵产 $\log3$；恰一次逆跳概率 $e^{-4}$，熵产 $-\log3$。期望收集所有路径而非只收集这两种，所以由 $\mathbb E(N_+-N_-)=3-1=2$ 得 $\mathbb E\Sigma_1=2\log3$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 对 $l\ge0$，两种配对 $(N_+,N_-)=(l+k,l)$ 和 $(l,l+k)$ 的 Poisson 质量之比为
+$$
+\frac{(aT)^{l+k}(bT)^l\,l!(l+k)!}
+     {(aT)^l(bT)^{l+k}\,(l+k)!l!}=(a/b)^k.
+$$
+两种情况的公因子 $e^{-(a+b)T}$ 已约去。对所有 $l\ge0$ 求和仍是这个常比，且分母正（$l=0$ 项已正）。同一个 $k$ 的指数因子也等于 $e^{k c}$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 记 $w_p,w_q$ 为以 $p,q$ 起始时的路径密度。等待因子照样抵消，故 $w_p(\gamma)=e^{\widetilde\Sigma(\gamma)} w_q(\Theta\gamma)$。对 $\gamma$ 积分，$\int e^{-\widetilde\Sigma}w_p=\int w_q(\Theta\gamma)=1$。但倒放把 $p$ 的路径分布与从 $q$ 开始的参考路径分布联系起来；通常 $p\ne q$，且反向计算时边界项应交换 $p,q$。因此需要比较两个不同分布，不能直接把它写成定理 7.3 中同一稳态分布的正负概率比。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 由两时钟独立且 $\operatorname{Var}(\operatorname{Pois}(u))=u$，
+$$
+\operatorname{Var}(\Sigma_T)=T(a+b)(\log(a/b))^2.
+$$
+在 $a\ne b$ 时总量标准差为 $|\log(a/b)|\sqrt{a+b}\,\sqrt T$，单位时间总量的标准差为同一常数乘 $T^{-1/2}$。当 $a=b$，跳数仍随机，但 $c=0$，熵产恒为零，方差公式也给零。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 每一行的和都等于 $a e^{-\theta c}+b e^{\theta c}-(a+b)$，因此全一向量为严格正的右特征向量。加常数倍单位矩阵后仍正，Perron–Frobenius 定理识别出此特征值就是 $g(\theta)$。取 $\theta=1/2$，两项均为 $\sqrt{ab}$，所以 $g(1/2)=2\sqrt{ab}-a-b=-(\sqrt a-\sqrt b)^2$，与 (7.5) 的直接计算一致。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 非对角项 $k_{ij}e^{-s_{ij}}=\pi_j k_{ji}/\pi_i$ 正是倒放跳率。其离开率总和为 $\pi_i^{-1}\sum_{j\ne i}\pi_j k_{ji}=\lambda_i$，最后用到稳态方程 $\pi Q=0$，所以对角项也吻合。对于 $a\ne b$ 的均匀环，$L_{1/2}$ 行和为 $-(\sqrt a-\sqrt b)^2<0$，不满足马尔可夫生成元的行和为零，尽管非对角项仍非负。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 由 (8.4)，严格正熵产率给 $g'(0)<0$，所以存在 $\epsilon\in(0,1)$，使 $0<\theta\le\epsilon$ 时 $g(\theta)<0$。若 $\epsilon<\theta<1$，将 $\theta$ 写成 $\epsilon,1$ 之间的严格凸组合；由凸性、$g(\epsilon)<0$ 与 $g(1)=0$，仍有 $g(\theta)<0$。反之在详细平衡下 $s_{ij}=0$，$\Sigma_T$ 恒为零，故指数矩为一，$g$ 恒为零。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 若 $a=b$，熵产恒零，所求为 $0$。否则将 (8.5) 的阈值设为零，取 $\theta=1/2$，给上界 $2\sqrt{ab}-(a+b)$。令 $k=\lfloor T\sqrt{ab}\rfloor$，若 $N_+=N_-=k$ 则熵产为零，所以所求概率不少于
+$$
+e^{-(a+b)T}(abT^2)^k/(k!)^2 .
+$$
+它的对数除以 $T$ 为
+$$
+-(a+b)+\frac{k}{T}\log\frac{abT^2}{k^2}+\frac{2k}{T}
+             +O\!\left(\frac{\log k}{T}\right)
+\longrightarrow -(a+b)+2\sqrt{ab}.
+$$
+这里 $k/T\to\sqrt{ab}>0$，Stirling 公式适用且对数项趋零。上下界一致即得结论。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 由凸性、$g(0)=0$ 与 (8.4)，切线给出 $g(\theta)\ge -J\theta$。于是 $-\theta J-g(\theta)\le0$ 对所有 $\theta$ 成立，$\theta=0$ 达到零，故 $I(J)=0$。由 (8.6)，$I(-J)=I(J)+J=J$。这两个恒等式是凸变换的代数结论；要把 $I$ 识别为一般事件的实际指数，还须建立与上界相配的概率下界，不是只验证两个点的代数值就够了。
+
+</div>

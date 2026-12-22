@@ -13,9 +13,13 @@
 5. [左不变向量场与李括号](05_left_invariant_vector_fields.md)
 6. [李群同态的微分、核与覆盖](06_lie_group_homomorphisms_and_kernels.md)
 7. [从单位四元数到三维旋转的双覆盖](07_su2_so3_and_the_double_cover.md)
+8. [Haar 密度、右平移与模特征](08_haar_densities_and_the_modular_character.md)
+9. [紧李群平均与 Schur 正交](09_compact_group_averaging_and_schur_orthogonality.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 给出同态和覆盖之后，可以继续研究群作用与齐性空间、紧李群的环面，以及半单李代数的根、权与表示。基础的括号计算也可与《微分几何》和《李代数表示论》并读。
+
+第八章从单位元的密度描述左、右 Haar 密度，给出伴随行列式的换元规则；第九章用紧群平均构造不变内积、Schur 正交与同型分量投影。

@@ -64,6 +64,16 @@
       "title": "第十章　拟对称函数、合并洗牌与分次对偶"
     },
     {
+      "id": "incidence-hopf-algebra-and-mobius-characters",
+      "file": "11_incidence_hopf_algebra_and_mobius_characters.md",
+      "title": "第十一章　偏序区间的 Hopf 代数与 Möbius 反演"
+    },
+    {
+      "id": "graph-hopf-algebra-and-chromatic-functions",
+      "file": "12_graph_hopf_algebra_and_chromatic_functions.md",
+      "title": "第十二章　图的 Hopf 代数与着色对称函数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -13,6 +13,8 @@
 5. [谢尔宾斯基垫片的能量重标](05_sierpinski_energy_renormalization.md)
 6. [有限能量空间与电阻距离](06_resistance_metric_and_energy_space.md)
 7. [垫片上的弱 Dirichlet 问题与 Green 核](07_weak_dirichlet_problems_and_green_kernel.md)
+8. [紧 Green 算子与 Dirichlet 谱](08_compact_green_operator_and_dirichlet_spectrum.md)
+9. [垫片上的热流、谱计数与热迹](09_fractal_heat_and_spectral_counting.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-接下来可把能量空间嵌入测度空间 $L^2$，再用 Green 算子的紧性研究 Dirichlet 谱与热流。
+第八章用紧 Green 算子构造 Dirichlet 谱和变分公式，第九章从谱读出热流，再用胞元夹逼得到计数和热迹指数。后续可学习谱抽取、局部热核与不同边界条件。

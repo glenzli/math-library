@@ -376,3 +376,105 @@ $$
 因为 $\tau^2>0$，两个极限恰在 $\theta=1$ 时相等。此时有限样本的差仍为 $\tau^2/n>0$。当 $\theta=-1$，全样本能利用相邻项相消，长程方差为零，而稀疏取样的极限方差为 $4\tau^2$。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 样本均值为零。三个样本协方差是 $\widehat\gamma_0=(1+4+1)/3=2$，$\widehat\gamma_1=(-2-2)/3=-4/3$，$\widehat\gamma_2=1/3$。所以不加权的固定滞后一直接和是 $2-8/3=-2/3$，而两窗的估计分别为
+$$
+\widehat v_{3,2}=2+\widehat\gamma_1=\tfrac23,\qquad
+\widehat v_{3,3}=2+\tfrac43\widehat\gamma_1+\tfrac23\widehat\gamma_2=\tfrac49.
+$$
+平方和方法中，长度二的补零段和是 $(1,-1,-1,1)$，长度三的是 $(1,-1,0,-1,1)$。两次的平方和都是 $4$，分别除以 $3\cdot2$ 和 $3\cdot3$ 就得到同样的正值。相同数据的方差估计符号差异来自权重，而非均值中心化。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 只有 $\gamma_0=(1+\theta^2)\tau^2$、$\gamma_1=\theta\tau^2$ 可能非零。由式（6.3），$\gamma_1$ 在期望中乘 $(1-1/b)(1-1/n)$，而真实长程方差中的权重是 $1$。所以
+$$
+\mathbb E\widetilde v_{n,b}-\sigma_\star^2
+=-2\theta\tau^2\left(\frac1b+\frac1n-\frac1{bn}\right).
+$$
+括号为正，所以正相关时这部分偏差为负，负相关时为正。当 $\theta=-1$，真实 $\sigma_\star^2=0$，上一章还表明 $\bar D_n-\mu=(\varepsilon_n-\varepsilon_0)/n$。尽管有限的 Bartlett 估计可以为正，不能把它视为趋于正的标准化因子；定理 6.3 的普通正态比值结论明确要求正长程方差。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 只要两组指标的所有交叉距离都大于 $m$，两个乘积便独立。对固定 $t$，可能相依的 $s$ 必须使 $s-t$ 落在以 $0,k,-\ell,k-\ell$ 为中心、半径为 $m$ 的某个整数区间。这是分别比较 $(t,s),(t+k,s),(t,s+\ell),(t+k,s+\ell)$ 得到的。所以每行最多有 $4(2m+1)$ 个候选。每个协方差绝对值至多为 $M^4$；计数之后，除以两个平均数的归一化因子 $n^2$，得
+$$
+|\operatorname{Cov}(\widetilde\gamma_k,\widetilde\gamma_\ell)|
+\le\frac{4(2m+1)M^4}{n}.
+$$
+这只是绝对值的上界，且有限样本时它允许非零。两个估计量使用同一批 $Y_t$，一般会依赖；即使某种对称模型中的协方差碰巧为零，也仍不能从不相关推出独立。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** $\gamma_0=2\tau^2$、$\gamma_1=\tau^2$，真实的 $\sigma_\star^2=4\tau^2$。$b=1$ 时估计量就是 $\widehat\gamma_0$，由第五章的固定滞后一致性趋于 $2\tau^2$。因此用该估计作归一化，$\sqrt n(\bar D_n-\mu)/\sqrt{\widehat\gamma_0}$ 的极限分布是 $N(0,2)$，非 $N(0,1)$。双侧覆盖事件的极限概率是
+$$
+2\Phi(z/\sqrt2)-1<2\Phi(z)-1=1-\alpha,
+$$
+因为 $0<\alpha<1$ 时 $z=z_{1-\alpha/2}>0$，而 $\Phi$ 严格增加。错误不在于方差估计可能为负，而在于它估计了单期方差，漏掉了真实相关项。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 当 $b=n$，补零窗口的左端不完整项分别是前缀和 $S_j$（$1\le j\le n-1$），右端不完整项是相应的后缀和 $-S_j$，完整段和是零。式（6.2）给 $\widehat v_{n,n}=2n^{-2}\sum_{j=1}^{n-1}S_j^2$。令 $U_j=\sum_{t=1}^j(D_t-\mu)$，则 $S_j=U_j-(j/n)U_n$。由独立性，$\operatorname{Cov}(U_j,U_n)=j\tau^2$，因而
+$$
+\mathbb E S_j^2=\tau^2(j-j^2/n),\qquad
+\mathbb E\widehat v_{n,n}
+=\frac{2\tau^2}{n^2}\sum_{j=1}^{n-1}(j-j^2/n)
+=\frac{\tau^2}{3}(1-n^{-2}).
+$$
+若非负的 $\widehat v_{n,n}$ 依概率收敛到 $\tau^2$，则对任意 $\epsilon\in(0,\tau^2)$，期望至少为 $(\tau^2-\epsilon)\mathbb P(\widehat v_{n,n}\ge\tau^2-\epsilon)$，下极限至少为 $\tau^2-\epsilon$。令 $\epsilon\downarrow0$，这与期望极限 $\tau^2/3$ 矛盾。这里不需要将依概率收敛误当作期望收敛。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 原均值为 $2$，中心化得 $(-1,1,0,0)$。循环长度二块的和按起点次序是 $(0,1,0,-1)$，所以 $v^\circ_{4,2}=2/(4\cdot2)=1/4$。两次独立地抽这些值再相加除以 $2$，得到 $Z_4^*=-1,-1/2,0,1/2,1$ 的概率依次为 $1/16,4/16,6/16,4/16,1/16$。对称性给均值为零，二阶矩为 $2(1/16+(1/2)^2\cdot4/16)=1/4$，与式（7.1）一致。原尺度的伪样本均值为 $2+Z_4^*/2$，其条件方差是 $1/16$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 在 $b=2$ 时，补零比循环多了单项端窗 $X_1$ 和 $X_n$，循环则多了一个跨尾段和 $X_n+X_1$。其余窗口一样。因此两者差为
+$$
+\frac{(X_n+X_1)^2-X_n^2-X_1^2}{2n}=\frac{X_1X_n}{n}.
+$$
+取 $(1,-2,1)$，首尾同号则差为 $1/3>0$；取 $(1,0,-1)$，首尾异号则差为 $-1/3<0$。这个结果只说明两种边界处理在固定窗长、观测有界时的差异趋零。若 $b=2$ 固定，$\widehat v_{n,2}$ 在有限依赖下趋于 $\gamma_0+\gamma_1$，并非必等于 $\gamma_0+2\sum_{j=1}^m\gamma_j$，循环方案也不能因此自动一致。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 真实 $\gamma_0=2\tau^2$、$\gamma_1=\tau^2$，所以 $\sigma_\star^2=4\tau^2$。当 $b=1$，逐个中心观测独立重抽，$N=n$，式（7.1）给 $N\operatorname{Var}^*(\bar D_N^*)=\widehat\gamma_0\to2\tau^2$（依概率），只剩单期方差。当 $b=n$，每个候选块都是原序列的一次循环移位，均值完全相同，故 $N\operatorname{Var}^*(\bar D_N^*)=0$ 恒成立。前者把有用关联打散了，后者又让任何重新抽取都不能改变总和；二者都没有近似真实的长程方差。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 以 $Z_n^*/\sqrt{v^\circ_{n,b}}$ 为标准化和，一个块的贡献因 $|B_i|\le2Mb$，绝对值至多是
+$$
+\frac{2Mb}{\sqrt{N}\sqrt{v^\circ_{n,b}}}.
+$$
+在条件方差趋于正数的样本路径上，$\sqrt{v^\circ_{n,b}}$ 终会有一个正的下界；$N/n\to1$ 且 $b/\sqrt n=O(n^{-1/6})$，所以这个确定性最大界趋零。对任意固定截断阈值，最终没有标准化块会超过它，故 Lindeberg 截尾和为零。若观测不有界，连 $|B_i|\le2Mb$ 中统一而固定的 $M$ 都没有；不能再仅凭块长推断极端块的贡献可以忽略。此时可能可用矩条件和尾概率估计来另证 Lindeberg，但本证明没有给出这样的结论。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 在同一抽取块内，两位置的中心观测可写成 $X_{I+j},X_{I+j+k}$。因为 $I$ 在全部起点均匀，循环平移 $j$ 不改变索引分布；两变量条件均值都为零，乘积的条件均值就是 $\widehat\gamma_k^\circ$。在不同块时使用独立的起点，条件协方差为零。一个块和的条件方差因此为
+$$
+b\widehat\gamma_0^\circ+2\sum_{k=1}^{b-1}(b-k)\widehat\gamma_k^\circ ,
+$$
+按式（7.1）除以 $b$ 便得到 $v^\circ_{n,b}=\widehat\gamma_0^\circ+2\sum_{k=1}^{b-1}(1-k/b)\widehat\gamma_k^\circ$。与普通协方差相比，额外项恰是 $n^{-1}\sum_{i=n-k+1}^{n} X_iX_{i+k-n}$，在本章有界条件下绝对值不超过 $4M^2k/n$，固定 $k$ 时趋于零。若 $k$ 随块长增加，就应控制这些差异加权后的总和；不能只用每个固定 $k$ 的极限来替代那一步。
+
+</div>

@@ -561,3 +561,102 @@ $$
 由定义 5.1 的内积公式，$\|v\|^2=\|\psi\|^2=1$。反过来，若 $\psi=u\otimes v$ 且 $u,v$ 都是单位向量，则联合密度算符为 $|u\rangle\langle u|\otimes|v\rangle\langle v|$。命题 5.8 给出 $\rho_A=|u\rangle\langle u|$，所以它是纯态。证明也包括一边为一维的情形；单位范数保证至少一个 $x_j$ 非零。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 令 $E=\sum_i\lambda_iP_i$ 是它的谱分解，则 $\operatorname{tr}(\rho E)=\sum_i\lambda_i\operatorname{tr}(\rho P_i)$，其中权重非负且和为一。因此该值在 $[\lambda_{\min},\lambda_{\max}]$ 内。选极小、极大特征值各对应的一个单位特征向量，其纯态分别达到区间两端；按任意比例混合这两个纯态，就得到区间内的每一点。若所有概率相同，则 $\lambda_{\min}=\lambda_{\max}=c$，所以 $E=cI$（$0\le c\le1$）；反过来 $cI$ 显然给出恒定概率。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 每个 $E_j$ 为正；其矩阵是 $\frac13\begin{pmatrix}1&\omega^{-j}\\ \omega^j&1\end{pmatrix}$。利用 $1+\omega+\omega^2=0$，三项之和的非对角元抵消而对角元为一，所以是 POVM。输入第一个标准基向量时，每一项概率都是 $(2/3)\cdot(1/2)=1/3$。输入 $\psi_0$ 时，第零项为 $2/3$；对 $j=1,2$ 有 $|\langle\psi_j,\psi_0\rangle|^2=|1+\omega^{-j}|^2/4=1/4$，故概率为 $1/6,1/6$。这个例子没有要求三个向量在同一个二维空间里彼此正交。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 两组测量算符都满足 $M_j^\dagger M_j=I/2$（第二组相同），所以每个结果概率是 $1/2$。记第一个和第二个标准基纯态密度分别为 $\rho_0,\rho_1$。第一组不论得到哪项，都把分子 $\rho_0/2$ 除以概率 $1/2$，条件态仍为 $\rho_0$。第二组在结果 $0$ 时也是 $\rho_0$，在结果 $1$ 时则为 $U\rho_0 U^\dagger=\rho_1$。忽略结果后，第一组平均态仍为 $\rho_0$，第二组平均态为 $(\rho_0+\rho_1)/2=I/2$。因此相同的结果概率连未记录结果后的平均扰动也不唯一决定。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** $E^\dagger=E$，且 $V^\dagger V=I$。若 $P$ 保持 $\operatorname{ran}V$，则 $PV=V(V^\dagger PV)=VE$；由 $P^2=P$，$VE^2=PVE=P^2V=PV=VE$，应用 $V^\dagger$ 得 $E^2=E$。反过来，令 $Q=VV^\dagger$ 为到 $\operatorname{ran}V$ 的正交投影。对任意 $\psi$，
+$$
+\|(I-Q)PV\psi\|^2
+=\langle\psi,V^\dagger P(I-Q)PV\psi\rangle
+=\langle\psi,(E-E^2)\psi\rangle .
+$$
+若 $E^2=E$，这条长度处处为零，所以 $PV\psi$ 在 $\operatorname{ran}V$ 中，得到所需的保持性。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 无论细分再合并还是直接粗测量，「$1$ 或 $2$」的概率都是 $\operatorname{tr}(\rho(P_1+P_2))$，因为两个细结果概率可加；「$3$」概率也相同。给定 $\psi=(e_1+e_2)/\sqrt2$，粗标签「$1$ 或 $2$」的概率为一。若先测三个细结果再忘掉区分，得到 $(|e_1\rangle\langle e_1|+|e_2\rangle\langle e_2|)/2$。若直接测两个粗投影，因 $(P_1+P_2)\psi=\psi$，条件态仍是 $|\psi\rangle\langle\psi|$，其中 $|e_1\rangle\langle e_2|$ 与其共轭项都还在。粗事件概率不能区分两种实现，后续状态却能。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 对输入标准基 $(e_a)$ 取 $K_a=|\phi\rangle\langle e_a|$，则
+$$
+\sum_a K_a A K_a^\dagger
+=\sum_a\langle e_a,A e_a\rangle\,|\phi\rangle\langle\phi|
+=\operatorname{tr}(A)|\phi\rangle\langle\phi|.
+$$
+又 $\sum_a K_a^\dagger K_a=I_n$，故保迹。$\Phi(L_{ab})=\delta_{ab}|\phi\rangle\langle\phi|$，从而 $C_\Phi=I_n\otimes|\phi\rangle\langle\phi|$、秩为 $n$。定理 7.2 表明最少有 $n$ 个非零 Kraus 算符，所以 $n>1$ 时不能只有一个；$n=1$ 时用上面唯一的 $K_1$ 即可。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 共轭 $ZAZ$ 保留对角元、把非对角元变号，故 $\Phi_t$ 保留两对角元、把两非对角元乘以 $1-2t$。两个 Kraus 算符为 $\sqrt{1-t}\,I,\sqrt t\,Z$。按定理 7.2 的列向量编码，这给出两条未归一化 Choi 向量
+$$
+\sqrt{1-t}(|00\rangle+|11\rangle),\qquad
+\sqrt t(|00\rangle-|11\rangle).
+$$
+它们正交，范数平方为 $2(1-t)$、$2t$，故非零的那些数就是非零特征值。$t=1/2$ 时两个非对角元都被去掉，Choi 秩为 $2$；在 $t=0,1$ 时非对角元并非被去掉，而是分别保持和变号，通道是恒等共轭和 $Z$ 共轭，Choi 秩都是 $1$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 连续两次作用时，第二个布居乘上 $(1-p)(1-q)$，非对角元乘上 $\sqrt{(1-p)(1-q)}$，迹依旧为一。因此过程仍是例题中的形式，合成参数是 $p+q-pq$。直接计算左上元也可见相同结论：转入的量为 $pd+q(1-p)d=(p+q-pq)d$。
+
+一般地，若第一、第二个映射的 Kraus 算符分别是 $K_\ell$、$L_j$，则复合的 Kraus 算符可取 $L_jK_\ell$。它们满足
+$$
+\sum_{\ell,j}(L_jK_\ell)^\dagger(L_jK_\ell)
+=\sum_\ell K_\ell^\dagger\left(\sum_j L_j^\dagger L_j\right)K_\ell
+=\sum_\ell K_\ell^\dagger K_\ell=I.
+$$
+由定理 7.2 与命题 7.3，复合完全正且保迹。这个乘积列表不一定是最短表示。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 对输出效应 $E_j\succeq0$，每项 $K_\ell^\dagger E_jK_\ell$ 都为正，所以反推结果为正。又
+$$
+\sum_j\Phi^\dagger(E_j)=\sum_\ell K_\ell^\dagger I_m K_\ell=I_n,
+$$
+所以反推后确为输入 POVM。对任意输入态 $\rho$，
+$$
+\operatorname{tr}(\Phi(\rho)E_j)
+=\sum_\ell\operatorname{tr}(K_\ell\rho K_\ell^\dagger E_j)
+=\operatorname{tr}(\rho\,\Phi^\dagger(E_j)).
+$$
+等式逐项成立，因此不是只匹配某个均值，而是匹配整个结果分布。它没有宣称 $\Phi^\dagger$ 反转了通道，也没有指定任一个测量实现的后验状态。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 转置和 $A\mapsto\operatorname{tr}(A)I/2$ 都正且保迹，$t\in[0,1]$ 的凸组合也正且保迹。在未归一化约定下，两者的 Choi 矩阵分别为交换算符 $F$ 与 $I\otimes I/2$。故 $C_{\Psi_t}=tF+(1-t)I\otimes I/2$。在三维对称子空间上 $F=I$，特征值为 $(1+t)/2$；在一维反对称子空间上 $F=-I$，特征值为 $(1-3t)/2$。前者始终正，后者非负恰在 $t\le1/3$。所以这族映射完全正的范围恰是 $0\le t\le1/3$，端点的反对称特征值为零，仍允许。
+
+</div>

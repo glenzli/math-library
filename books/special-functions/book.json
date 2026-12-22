@@ -49,6 +49,16 @@
       "title": "第七章　截断一串 Legendre 多项式时漏掉了什么"
     },
     {
+      "id": "bessel-positive-zeros-and-orthogonality",
+      "file": "08_bessel_positive_zeros_and_orthogonality.md",
+      "title": "第八章　Bessel 的正零点与径向正交"
+    },
+    {
+      "id": "radial-green-operator-and-fourier-bessel",
+      "file": "09_radial_green_operator_and_fourier_bessel.md",
+      "title": "第九章　径向 Green 算子与 Fourier–Bessel 展开"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

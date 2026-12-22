@@ -39,6 +39,16 @@
       "title": "第五章　滤波误差什么时候会稳定下来"
     },
     {
+      "id": "full-observation-matrix-riccati",
+      "file": "06_full_observation_matrix_riccati.md",
+      "title": "第六章　每个方向都有读数时，协方差如何稳定"
+    },
+    {
+      "id": "steady-covariance-sensitivity-lyapunov",
+      "file": "07_steady_covariance_sensitivity_lyapunov.md",
+      "title": "第七章　噪声估计稍微偏一点，稳态方差会变多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

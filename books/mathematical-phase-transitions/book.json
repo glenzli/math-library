@@ -39,6 +39,16 @@
       "title": "第五章　高温下，边界差异怎样一层层变小"
     },
     {
+      "id": "ising-random-cluster-coupling",
+      "file": "06_ising_random_cluster_coupling.md",
+      "title": "第六章　Ising 自旋与随机簇的耦合"
+    },
+    {
+      "id": "random-cluster-comparison-and-planar-duality",
+      "file": "07_random_cluster_comparison_and_planar_duality.md",
+      "title": "第七章　随机簇的比较与有限平面对偶"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

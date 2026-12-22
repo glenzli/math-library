@@ -367,3 +367,111 @@ $$
 按定理 5.2 证明中的符号判据，$\widetilde F(p)>p$ 恰在 $0\le p<\widetilde p_*$ 成立。所以 $p_*<\widetilde p_*$。严格的 $r$-单调性用到了 $h\ne0$ 且 $s>0$；$q>0$ 保证后一个条件在所有 $p\ge0$ 上成立。若去掉正过程噪声或有效观测，是否仍有唯一稳态须区分命题 5.4 的情形。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** $X+R=\begin{pmatrix}3&1\\1&4\end{pmatrix}$，逆为 $\begin{pmatrix}4&-1\\-1&3\end{pmatrix}/11$。按式 (6.1)、(6.3) 得
+$$
+K_X=\frac1{11}\begin{pmatrix}7&1\\2&5\end{pmatrix},
+\quad S_R(X)=K_XR=\frac1{11}\begin{pmatrix}7&2\\2&10\end{pmatrix},
+\quad F(X)=\frac1{11}\begin{pmatrix}32&12\\12&21\end{pmatrix}.
+$$
+$K_X$ 不对称；$S_R(X)$ 和 $F(X)$ 都是协方差，且由算式可见对称。反过来相乘 $RK_X=\begin{pmatrix}7&1\\4&10\end{pmatrix}/11$，与 $K_XR$ 不同。不能把标量公式里通常无关紧要的乘法次序原样搬到矩阵。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 从零协方差迭代时各矩阵始终对角，所以由定理 6.2，这个迭代得到的唯一稳态也是对角的。第一方向因 $a=0$，预测方差每次都是 $2$，校正后是 $2\cdot3/(2+3)=6/5$。第二方向的预测方差 $p$ 满足 $p=1+p/(p+1)$，等价于 $p^2-p-1=0$。取正根 $p=(1+\sqrt5)/2$，校正后为 $p/(p+1)=p-1$。所以
+$$
+P=\operatorname{diag}(2,p),\quad S_R(P)=\operatorname{diag}(6/5,p-1),\quad B_P=\operatorname{diag}(0,1/(p+1)).
+$$
+任何其他初始半正定协方差都趋向同一个固定点；从零开始只是识别该固定点的办法，不是初值限制。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 将 $X_0$ 作正交对角化，$F(X)=4[X-X(X+I)^{-1}X]$ 保持其对角方向，每个初始特征值满足 $p_{k+1}=4p_k/(1+p_k)$。零初值永远是零；若 $p_0>0$，取倒数得 $p_{k+1}^{-1}=p_k^{-1}/4+1/4$，故倒数趋向 $1/3$，原特征值趋向 $3$。于是极限为 $3\Pi_{\mathrm{ran}(X_0)}$，其中 $\Pi$ 表示欧氏正交投影。不同初值支撑空间可给出不同固定点，至少 $0$、$3I$ 都固定。
+
+原证明中从 $0$ 出发不能再得到严格正定的下界；而且在零方向上 $B_P$ 的传播因子是 $2$，不能由式 (6.7) 推出严格收缩。故用双边传播证明固定点差消失的那一步不再适用。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 对固定的 $X\succeq0$，若 $R$ 增大，则 $(X+R)^{-1}$ 按定理证明中的取逆次序反向变化。从式 (6.1)，$S_R(X)$ 按矩阵次序不减。由命题 6.1，它对 $X$ 也不减。两个模型从零迭代，逐步比较得第二个协方差始终不小于第一个，取极限即 $P_2\succeq P_1$。于是
+$$
+P_2-P_1=(Q_2-Q_1)+A[S_{R_2}(P_2)-S_{R_1}(P_1)]A^{\mathsf T}
+\succeq Q_2-Q_1 .
+$$
+若 $A=0$ 且 $Q_1=Q_2$，两预测稳态恒等于共同的 $Q$，无论 $R$ 变化多少。所以只增加读数噪声不一定严格改变预测协方差。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 令 $C=P^{-1/2}B_P P^{1/2}$。由式 (6.7)，$CC^{\mathsf T}\preceq I-P^{-1/2}QP^{-1/2}$。对任意单位向量 $z$，
+$$
+z^{\mathsf T}P^{-1/2}QP^{-1/2}z
+\ge\lambda_{\min}(Q)\|P^{-1/2}z\|^2
+\ge\frac{\lambda_{\min}(Q)}{\lambda_{\max}(U)} .
+$$
+最后一步由 $P\preceq U$ 及 $\lambda_{\max}(P)\le\lambda_{\max}(U)$。因此 $\|C\|_2^2=\lambda_{\max}(CC^{\mathsf T})$ 满足题给上界，且上界严格小于 $1$。若 $A=0$，实际 $B_P=0$、$U=P=Q$，此上界为 $1-\lambda_{\min}(Q)/\lambda_{\max}(Q)$；仅在 $Q$ 是正倍数的单位矩阵时取零。这个粗界比直接用 $B_P=0$ 少用了一些信息。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 式 (7.1) 的 $(i,j)$ 项为 $(1-b_i b_j)Z_{ij}=W_{ij}$。所以
+$$
+Z=\begin{pmatrix}4/3&6/5\\6/5&0\end{pmatrix}.
+$$
+第一方差项每轮按 $b_1^2=1/4$ 传播，累计倍率为 $1/(1-1/4)=4/3$；两方向之间的协方差每轮按 $b_1 b_2=1/6$ 传播，倍率为 $6/5$。右端 $W$ 是一个有正有负方向的微小改动，并不需要自身是协方差。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 预测稳态方差的方程是 $p=q+rp/(p+r)$，故 $p^2-qp-qr=0$，从而
+$$
+p=\frac{q+\sqrt{q^2+4qr}}2.
+$$
+求导再代入 $q=r=1$，得 $p_q=(p+1)/\sqrt5$、$p_r=1/\sqrt5$，其中 $p=(1+\sqrt5)/2$。式 (7.4) 给 $p_q=1/(1-B^2)$ 与 $p_r=K_P^2/(1-B^2)$。此时 $B=1/(p+1)$、$K_P=p/(p+1)$，且 $p^2=p+1$，有
+$$
+(p+1)^2-1=3p+1=(p+1)(2p-1)=(p+1)\sqrt5.
+$$
+将这个分母代入两个导数式，恰得正根求导的相同结果。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 式 (6.1) 对 $X,R$ 同比例放大是一次齐次的，即 $S_{cR}(cX)=cS_R(X)$，$c>0$。所以改用 $cQ,cR$ 时，$cP$ 满足新固定点式，且由唯一性确是新稳态。对 $c=1+t$ 求一阶项，得导数 $P$。
+
+另一方面，式 (7.4) 的右端取 $W=Q+A K_P R K_P^{\mathsf T}A^{\mathsf T}$，正好是式 (6.7) 中的 $P-BPB^{\mathsf T}$。按式 (7.1) 取前 $N$ 项，望远镜消去后得 $P-B^N P(B^{\mathsf T})^N$；由式 (6.6) 最后一项趋于零。这从级数也核对了导数为 $P$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 旧残差 $E=W-\widetilde Z+\mathcal L(\widetilde Z)$，故更新等于 $\widetilde Z^+=\widetilde Z+E$。再代入残差定义得到
+$$
+E^+=W-\widetilde Z-E+\mathcal L(\widetilde Z)+\mathcal L(E)
+=\mathcal L(E).
+$$
+每步残差的 $P$ 范数至多乘 $\rho^2=1/4$，所以两步后至多 $(1/4)^2\cdot(3/100)=3/1600$。由式 (7.3)，对应解误差至多 $(3/1600)/(1-1/4)=1/400$。这个保证不需要事先知道精确解。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 由于 $B^2=0$，式 (7.1) 只余两项，$Z=I+BB^{\mathsf T}=\operatorname{diag}(1+c^2,1)$。尽管 $B$ 两个特征值都是零，单步仍可能把第二方向的误差放大到第一方向上，至第二步才消失。因此仅看特征值不能限制未经换尺度的欧氏敏感性大小。
+
+取 $P=\operatorname{diag}(p,1)$、$p>2c^2$、$R=I$。这时 $I-K_P=\operatorname{diag}(1/(p+1),1/2)$，取 $A=\begin{pmatrix}0&2c\\0&0\end{pmatrix}$ 就得到所求 $B$。且 $S_R(P)=\operatorname{diag}(p/(p+1),1/2)$，$AS_R(P)A^{\mathsf T}=\operatorname{diag}(2c^2,0)$。取 $Q=\operatorname{diag}(p-2c^2,1)\succ0$ 即使 $P$ 满足固定点方程。于是该例可以出现在定理的条件内；加权 $P$ 范数下的严格收缩并没有被违反。
+
+</div>

@@ -49,6 +49,16 @@
       "title": "第七章　从单位四元数到三维旋转的双覆盖"
     },
     {
+      "id": "haar-densities-and-the-modular-character",
+      "file": "08_haar_densities_and_the_modular_character.md",
+      "title": "第八章　Haar 密度、右平移与模特征"
+    },
+    {
+      "id": "compact-group-averaging-and-schur-orthogonality",
+      "file": "09_compact_group_averaging_and_schur_orthogonality.md",
+      "title": "第九章　紧李群平均与 Schur 正交"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

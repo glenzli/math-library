@@ -11,6 +11,8 @@
 3. [透镜为什么让背景星暂时变亮](03_lensing_light_curve.md)
 4. [从星像孔径的计数里扣掉天空](04_aperture_counts_and_photometric_noise.md)
 5. [从每秒电子数到宽带星等](05_photon_bandpasses_and_magnitude_calibration.md)
+6. [两颗星挤在一起，哪一份光还能量出来](06_blended_stars_and_identifiable_fluxes.md)
+7. [连续曝光不独立时，怎样量凌星深度](07_correlated_light_curve_and_transit_depth.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+前五章从凌星几何和基线辨识，走到微引力透镜、孔径计数与宽带星等。第六章联合处理邻星和背景，辨认混光带来的方差与偏差；第七章在相关噪声下估计凌星深度，分开固定模板与搜索多份模板的误报率。

@@ -11,6 +11,8 @@
 3. [两个因素一起改变时怎样辨别交互](03_factorial_randomization_contrasts.md)
 4. [Fisher 随机化检验：把所有可能的签再翻一遍](04_fisher_randomization_tests_and_ties.md)
 5. [从随机化检验反推出常数效应的区间](05_constant_effect_test_inversion.md)
+6. [异质效应下的 Neyman 方差](06_heterogeneous_effects_and_neyman_variance.md)
+7. [有限总体正态近似与学生化覆盖](07_finite_population_clt_and_studentized_coverage.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-尖锐零假设的有限样本检验之后，可以研究异质平均效应的方差界、学生化统计量与渐近检验条件。
+尖锐零假设的有限样本检验之后，第六章计算异质效应的设计方差，第七章证明有限总体正态近似和学生化区间的渐近覆盖。后续可讨论协变量调整、分层增益及不等概率设计。

@@ -13,6 +13,8 @@
 5. [自然三次样条为什么最小弯曲能量](05_variational_natural_cubic_splines.md)
 6. [数据带噪时，样条不必穿过每个点](06_cubic_smoothing_spline_variational.md)
 7. [平滑矩阵和不重算的留一预测](07_smoothing_matrix_and_leave_one_out.md)
+8. [首尾接成环：周期三次样条](08_periodic_cubic_splines_and_seam_matching.md)
+9. [均匀周期网格上的插值误差与频率平滑](09_uniform_periodic_error_and_fourier_smoothing.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第六章由自然样条的最小弯曲性质构造三次平滑样条，第七章用矩阵谱解释平滑强度，并推导留一误差的精确公式。后续可讨论周期边界、非均匀惩罚和多维推广。
+第六章由自然样条的最小弯曲性质构造三次平滑样条，第七章用矩阵谱解释平滑强度，并推导留一误差的精确公式。第八章用周期接缝改变最小弯曲的边界条件，第九章在均匀周期网格上给出插值误差和频率增益。后续可讨论非均匀惩罚和多维推广。

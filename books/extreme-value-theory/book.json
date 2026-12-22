@@ -39,6 +39,16 @@
       "title": "第五章　从一条越界概率换算到重现水准"
     },
     {
+      "id": "marked-poisson-limits-for-extremes",
+      "file": "06_marked_poisson_limits_for_extremes.md",
+      "title": "第六章　把越界的时刻和高度一起留下"
+    },
+    {
+      "id": "dependent-exceedance-clusters-and-extremal-index",
+      "file": "07_dependent_exceedance_clusters_and_extremal_index.md",
+      "title": "第七章　越界会成簇：极值指数能告诉我们什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

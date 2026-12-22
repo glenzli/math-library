@@ -49,6 +49,16 @@
       "title": "第七章　圆作用的动量与辛约化"
     },
     {
+      "id": "generating-functions-for-symplectic-maps",
+      "file": "08_generating_functions_for_symplectic_maps.md",
+      "title": "第八章　从一个函数恢复一次辛变换"
+    },
+    {
+      "id": "lagrangian-neighborhoods-and-deformations",
+      "file": "09_lagrangian_neighborhoods_and_deformations.md",
+      "title": "第九章　Lagrange 子流形附近为什么是余切丛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

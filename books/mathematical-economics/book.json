@@ -49,6 +49,16 @@
       "title": "第七章　一次涨价里，替代和购买力各起了什么作用"
     },
     {
+      "id": "finite-exchange-equilibrium-existence",
+      "file": "08_finite_exchange_equilibrium_existence.md",
+      "title": "第八章　有限纯交换经济的一般均衡"
+    },
+    {
+      "id": "welfare-theorems-and-transfers",
+      "file": "09_welfare_theorems_and_transfers.md",
+      "title": "第九章　福利定理与禀赋转移"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

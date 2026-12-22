@@ -11,6 +11,8 @@
 3. [幺正演化与矩阵指数](03_unitary_evolution_and_matrix_exponentials.md)
 4. [密度算符与混合态](04_finite_dimensional_density_operators.md)
 5. [复合系统与约化密度算符](05_bipartite_reduced_density_matrices.md)
+6. [不互相正交的测量结果，怎样分到总概率一](06_povms_and_naimark_dilation.md)
+7. [对单独系统是正的，和别的系统放在一起还会是正的吗](07_completely_positive_maps_and_choi.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,9 +20,4 @@
 
 与线性代数的复内积及谱分解、泛函分析、Lie 理论和概率相互接续。
 
-下一批章节依学科主线安排如下。
-
-1. 张量积及复合系统的数学模型
-2. 密度矩阵与迹
-3. 无限维 Hilbert 空间与无界算子
-4. 经典方程和谱理论的接口
+第六章从广义测量的概率走到辅助扩张，第七章从完全正性得到有限量子通道的矩阵表示。后续可转入无限维 Hilbert 空间、无界算子与谱理论。

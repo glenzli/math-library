@@ -49,6 +49,16 @@
       "title": "第七章　垫片上的弱 Dirichlet 问题与 Green 核"
     },
     {
+      "id": "compact-green-operator-and-dirichlet-spectrum",
+      "file": "08_compact_green_operator_and_dirichlet_spectrum.md",
+      "title": "第八章　紧 Green 算子与 Dirichlet 谱"
+    },
+    {
+      "id": "fractal-heat-and-spectral-counting",
+      "file": "09_fractal_heat_and_spectral_counting.md",
+      "title": "第九章　垫片上的热流、谱计数与热迹"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

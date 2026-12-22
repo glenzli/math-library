@@ -39,6 +39,16 @@
       "title": "第五章　波前集与锥内局部化"
     },
     {
+      "id": "wavefront-of-graph-singularities",
+      "file": "06_wavefront_of_graph_singularities.md",
+      "title": "第六章　弯曲的面上，奇性仍然只指向法线吗"
+    },
+    {
+      "id": "constant-coefficient-microlocal-ellipticity",
+      "file": "07_constant_coefficient_microlocal_ellipticity.md",
+      "title": "第七章　微分方程能在哪些方向排除奇性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

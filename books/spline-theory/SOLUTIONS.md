@@ -576,3 +576,115 @@ $$
 令两分数的和为 $1$，展开分母，得 $48\lambda^2=1$。因此唯一的正参数是 $\lambda=1/(4\sqrt3)$。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 两个割线斜率为 $1/a,-1/b$，循环矩阵的两个对角元都为 $2(a+b)$，两个非对角元都为 $a+b$。两式相加有 $M_0+M_1=0$，第一式再给 $M_0=6(1/a+1/b)/(a+b)=6/(ab)$。故 $M_1=-6/(ab)$。首段左右斜率分别为 $1/a-a(2M_0+M_1)/6$ 与 $1/a+a(M_0+2M_1)/6$，都等于 $1/a-1/b$；另段的两端因式 (8.1) 也与这些值相同。按式 (8.3) 每段括号等于 $M_0^2$，所以总能量是 $(a+b)M_0^2/3=12(a+b)/(a^2b^2)$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 固定节点 $x_k$，构造周期的分段 Hermite 曲线 $v$，令每个节点值为零，斜率除 $x_k$ 为 $1$ 外全部为零。若 $k=0$，断开的区间表示中在 $x_0$ 和 $x_n$ 都指定斜率为 $1$，两者是同一个节点，故延拓后仍为 $C^1$ 周期函数。对任意实 $\epsilon$，$s+\epsilon v$ 都在比较类内，所以能量关于 $\epsilon$ 的一次项必须为零。逐段分部积分，并用所有节点上 $v=0$，有
+$$
+\mathcal E(s+\epsilon v)-\mathcal E(s)
+=2\epsilon\sum_i (s''(x_i^-)-s''(x_i^+))v'(x_i)+\epsilon^2\mathcal E(v).
+$$
+周期接缝的左值是最后一段的右值，右值是首段的左值，二者乘同一个 $v'(x_0)$。构造让一次项只含第 $k$ 个接缝，故该处两侧二阶导数相等。逐点可得全部匹配条件。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 段长为 $(1,2,1)$，割线斜率为 $(1,-1/2,0)$。循环系统为
+$$
+\begin{pmatrix}4&1&1\\1&6&2\\1&2&6\end{pmatrix}M
+=\begin{pmatrix}6\\-9\\3\end{pmatrix}.
+$$
+后两式相减得 $M_1-M_2=-3$，相加得 $2M_0+8(M_1+M_2)=-6$。用第一式消去后两项之和，得 $M_0=9/5,M_1=-21/10,M_2=9/10$。能量 $M^{\mathsf T}Dy=9/5+(3/2)(21/10)+(1/2)(9/10)=27/5$。从首段左端求斜率得 $1-(2M_0+M_1)/6=3/4$；从末段右端得 $(M_2+2M_0)/6=3/4$，所以接缝两侧确实一致。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 写 $\Delta M=M-\widetilde M$、$\Delta d=d-\widetilde d$。由数据界 $|\Delta d_i|\le 2\varepsilon/h_i$。在 $|\Delta M_i|$ 最大的一行，式 (8.1) 及三角不等式给出
+$$
+(h_{i-1}+h_i)|\Delta M_i|\le6|\Delta d_i-\Delta d_{i-1}|
+\le12\varepsilon(1/h_i+1/h_{i-1}).
+$$
+约去 $h_{i-1}+h_i$ 即得所求全局界。若各段都长 $h$，则式 (8.2) 中线性数据项误差至多 $\varepsilon$，而两个二阶导数系数的绝对值和为
+$$
+\frac{h^2}{6}\bigl(1-(1-t)^3-t^3\bigr)
+=\frac{h^2}{2}t(1-t)\le h^2/8.
+$$
+乘上 $12\varepsilon/h^2$，相加得到 $\|\Delta s\|_\infty\le(5/2)\varepsilon$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 新节点为 $\widetilde x_i=x_0+\alpha(x_i-x_0)$。设 $\widetilde s(x)=s(x_0+(x-x_0)/\alpha)$，它是周期 $\alpha L$ 的 $C^2$ 分段三次函数，穿过全部新节点；由命题 8.1 唯一性即是新样条。其二阶导数为 $\alpha^{-2}s''$ 在相应旧点处的值，积分变量贡献一个因子 $\alpha$，故 $\mathcal E(\widetilde s)=\alpha^{-3}\mathcal E(s)$。矩阵中 $\widetilde h_i=\alpha h_i$，所以 $\widetilde D=\alpha^{-1}D$、$\widetilde B=\alpha B$、$\widetilde K=\alpha^{-3}K$。用未变的节点向量代入，同样得到能量缩放。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 写 $\theta=\omega h$、$c=\cos\theta$。左右节点值之和为 $2cy_i$，故循环矩阵 $M_{i-1}+4M_i+M_{i+1}$ 对 $y$ 的特征值为 $4+2c$。右端 $6D_h f(x_i)$ 等于 $12(c-1)y_i/h^2$，因而
+$$
+M_i=-\frac{6(1-c)}{h^2(2+c)}\, y_i.
+$$
+这是按模 $n$ 取值，即使采样后落在常数方向，公式仍给出正确的零二阶导数。对固定 $\omega$、$h\to0$，代入 $1-c=\theta^2/2-\theta^4/24+O(\theta^6)$、$2+c=3-\theta^2/2+O(\theta^4)$，得到 $M_i=-\omega^2(1+\theta^2/12+O(\theta^4))y_i$。而 $f''(x_i)=-\omega^2y_i$，故差为 $-\omega^4h^2y_i/12+O(h^4)$。因 $|y_i|\le1$，余量对节点一致。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 该函数两端为零且 $u''=-1$，最大值在 $x=h/2$，为 $h^2/8$。又有 $u'(x)=h/2-x$，两端取绝对值 $h/2$。所以只要求两端为零、以 $\|u''\|_\infty$ 控制这两种误差时，系数 $1/8$ 与 $1/2$ 都不能普遍缩小。但周期插值误差还有整体连续、周期和循环方程的结构，未必能在每一次估计中同时取到等号。单段抛物线不是整套误差不等式的等号例。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 节点向量写为
+$$
+y=2(1,1,1,1)+(1,0,-1,0)+(1,-1,1,-1).
+$$
+这是常数、首频余弦和交替方向。式 (9.2) 在 $k=0,1,2,3$ 的值依次为 $0,6,48,6$；代入 $\lambda=1/6$，增益依次为 $1,1/2,1/9,1/2$。故
+$$
+\widehat z=(47/18,\;17/9,\;29/18,\;17/9),\qquad
+\mathrm{df}=19/9,\qquad \ell_i=19/36.
+$$
+其中 $k=3$ 与 $k=1$ 具有相同增益，虽然该组数据在独立的首频正弦方向上没有分量，但有效自由度仍计入这个方向。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 在 $t=1/2$，式 (8.2) 的两项二阶导数系数均为 $-h^2/16$，且 $y_0=1,y_1=c=\cos\theta$。用练习 9.1 的 $M$ 倍数，得
+$$
+s(x_0+h/2)=\frac{1+c}{2}+\frac{3(1-c^2)}{8(2+c)}
+=\frac{(1+c)(11+c)}{8(2+c)}.
+$$
+代入 $c=1-\theta^2/2+\theta^4/24+O(\theta^6)$，第一项是 $1-\theta^2/4+\theta^4/48+O(\theta^6)$，第二项是 $\theta^2/8-\theta^4/48+O(\theta^6)$，四阶项恰抵消。而精确值为 $\cos(\theta/2)=1-\theta^2/8+\theta^4/384+O(\theta^6)$。故差为 $-\omega^4h^4/384+O(h^6)$，首项非零。于是即使只研究固定的光滑周期函数，一般也不能把定理中函数一致误差的四次幂换成更高次幂。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 所有杠杆都等于 $\ell=\operatorname{tr}(S_\lambda)/n$。当 $\lambda\downarrow0$，对式 (9.3) 的有限个特征值展开得 $S_\lambda=I-\lambda H+O(\lambda^2)$，故 $y-\widehat z=\lambda Hy+O(\lambda^2)$、$1-\ell=\lambda\bar\eta+O(\lambda^2)$。$H$ 除常数方向外特征值都严格为正，所以 $\bar\eta>0$。带入留一公式得到
+$$
+\lim_{\lambda\downarrow0}\mathrm{CV}(\lambda)
+=\frac{h}{n\bar\eta^2}\|Hy\|_2^2 .
+$$
+若数据不是常数，该值严格为正：训练残差的分子趋零时，用来扣除自我影响的分母也以同阶趋零。另一端只有常数方向保留，$\widehat z\to\bar y\,\mathbf1$，其中 $\bar y=\sum_i y_i/n$，$\ell\to1/n$，故
+$$
+\lim_{\lambda\to\infty}\mathrm{CV}(\lambda)
+=\frac{h}{n(1-1/n)^2}\sum_i(y_i-\bar y)^2 .
+$$
+两个公式都在固定同一网格和数据的前提下成立。
+
+</div>

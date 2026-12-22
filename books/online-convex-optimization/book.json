@@ -39,6 +39,16 @@
       "title": "第五章　不用对数损失，专家集成还能只付一笔初始代价吗"
     },
     {
+      "id": "bregman-mirror-descent",
+      "file": "06_bregman_mirror_descent.md",
+      "title": "第六章　镜像下降：不必总拿欧氏距离量一步"
+    },
+    {
+      "id": "adaptive-diagonal-gradient-bounds",
+      "file": "07_adaptive_diagonal_gradient_bounds.md",
+      "title": "第七章　让每个坐标按自己的梯度历史走"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

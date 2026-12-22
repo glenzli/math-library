@@ -39,6 +39,16 @@
       "title": "第五章　从随机化检验反推出常数效应的区间"
     },
     {
+      "id": "heterogeneous-effects-and-neyman-variance",
+      "file": "06_heterogeneous_effects_and_neyman_variance.md",
+      "title": "第六章　异质效应下的 Neyman 方差"
+    },
+    {
+      "id": "finite-population-clt-and-studentized-coverage",
+      "file": "07_finite_population_clt_and_studentized_coverage.md",
+      "title": "第七章　有限总体正态近似与学生化覆盖"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

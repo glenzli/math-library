@@ -13,6 +13,8 @@
 5. [二进有理数与最简单的中间值](05_dyadic_numbers_and_simplicity.md)
 6. [删去支配选项，绕过可逆选项](06_dominated_and_reversible_options.md)
 7. [规范形的唯一性和正无穷小](07_canonical_forms_and_infinitesimals.md)
+8. [反常制 Nim 与可替换的局面](08_misere_nim_and_its_outcome_quotient.md)
+9. [减法游戏的有限周期与反常制偏移](09_subtraction_games_periodicity_and_misere_shift.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,3 +23,5 @@
 各章从所需先修与可检验的例子出发。
 
 后续可研究开关局面的温度及局部近似，继续区别数值比较、胜负结果和合局等值。
+
+第八章分析「无步者胜」的 Nim，给出在所有 Nim 合局中恰可替换的等价类。第九章用有限窗口认定减法游戏的最终周期，并证明改成反常制后单堆败局表的精确偏移。

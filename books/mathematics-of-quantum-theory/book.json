@@ -39,6 +39,16 @@
       "title": "第五章　复合系统与约化密度算符"
     },
     {
+      "id": "povms-and-naimark-dilation",
+      "file": "06_povms_and_naimark_dilation.md",
+      "title": "第六章　不互相正交的测量结果，怎样分到总概率一"
+    },
+    {
+      "id": "completely-positive-maps-and-choi",
+      "file": "07_completely_positive_maps_and_choi.md",
+      "title": "第七章　对单独系统是正的，和别的系统放在一起还会是正的吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -39,6 +39,16 @@
       "title": "第五章　从每秒电子数到宽带星等"
     },
     {
+      "id": "blended-stars-and-identifiable-fluxes",
+      "file": "06_blended_stars_and_identifiable_fluxes.md",
+      "title": "第六章　两颗星挤在一起，哪一份光还能量出来"
+    },
+    {
+      "id": "correlated-light-curve-and-transit-depth",
+      "file": "07_correlated_light_curve_and_transit_depth.md",
+      "title": "第七章　连续曝光不独立时，怎样量凌星深度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

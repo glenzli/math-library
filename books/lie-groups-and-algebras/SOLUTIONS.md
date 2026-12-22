@@ -599,3 +599,80 @@ $$
 若存在全局连续选取 $s$，使 $\rho(s(R))=R$，乘一个固定符号后可令 $s(I)=1$。将例题 7.3 的旋转回路代入 $s$，得到一条从 $1$ 出发、又回到 $1$ 的提升；然而该回路的唯一提升终点是 $-1$。这和引理 7.5 矛盾，所以全局连续选取不存在。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 取 $H=\begin{pmatrix}1&0\\0&0\end{pmatrix}$、$N=\begin{pmatrix}0&1\\0&0\end{pmatrix}$，以及 $g=\begin{pmatrix}a&b\\0&1\end{pmatrix}$。矩阵乘法给 $gHg^{-1}=H-bN$、$gNg^{-1}=aN$；故伴随矩阵在这组基下为 $\begin{pmatrix}1&0\\-b&a\end{pmatrix}$，$J(g)=a$。从 $(a,b)\exp(tH)=(ae^t,b)$ 得 $H^{\mathrm L}=a\partial_a$。左密度系数为 $a^{-2}$，于是其散度为
+$$
+a^2\partial_a(a^{-2}a)=-1.
+$$
+而 $[H,N]=N$、$[H,H]=0$，所以 $\operatorname{tr}(\operatorname{ad}_H)=1$，与推论 8.4 一致。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 固定左因子时，平移对输入坐标的线性部分是单位矩阵加上 $(3,2)$ 位的 $x$；固定右因子时是单位矩阵加上 $(3,1)$ 位的 $b$。两者行列式都为 $1$，故 $|dx\,dy\,dz|$ 双侧不变。将单位元的三个坐标方向左移，得到 $X=\partial_x,\ Y=\partial_y+x\partial_z,\ Z=\partial_z$。唯一基本非零括号为 $[X,Y]=Z$（及反序的负号），而 $Z$ 与全部基向量交换。故任一 $\operatorname{ad}$ 都把全李代数送到中央的 $Z$ 方向，并杀死 $Z$；这些算子的迹全为零，与 $J=1$ 相符。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 左乘固定 $B$ 是对 $n$ 个列向量各作同一个线性变换 $B$，故雅可比绝对值是 $|\det B|^n$。而密度系数在 $BA$ 处为 $|\det B|^{-n}|\det A|^{-n}$，正好抵消。右乘 $B$ 可将每一行作行向量变换来读，雅可比绝对值仍是 $|\det B|^n$，同样抵消。计算对任意可逆 $A,B$ 成立，不要求行列式为正。绝对值已经正确处理方向翻转，也使可把一个分支搬到另一分支的平移保持同一份密度。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 在第 $m$ 条直线上，左乘 $(n,x)$ 将输入 $y$ 改为 $x+2^ny$，并送到第 $n+m$ 条直线。该分支取 $2^{-(n+m)}|dy_{\rm new}|$，拉回为 $2^{-m}|dy|$，故左密度在第 $m$ 分支是 $2^{-m}|dy|$。右乘固定 $(m,y)$ 时，在第 $n$ 条线只对连续坐标作平移（导数为 $1$），所以各分支统一取 Lebesgue 密度便右不变。两份在单位元处取同值，比值是 $J(n,x)=2^n$。单位连通分支是 $n=0$ 的加法群，李代数交换，迹确为零；迹判据只直接推出该分支幺模，不能约束离散方向的模特征。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 左乘 $(t,v)$ 的雅可比为 $e^{tA}$ 在连续 $\mathbb R^k$ 方向上的行列式（另一方向为 $1$），即 $e^{t\operatorname{tr}A}$。所以 $e^{-s\operatorname{tr}A}|ds\,dw|$ 拉回时，分子中的 $s$ 变为 $t+s$，恰与这一雅可比抵消。右乘 $(s,w)$ 对 $(t,v)$ 的微分是块下三角矩阵，主对角块是 $1,I_k$；$v$ 分量随 $t$ 的变化不影响行列式。因此均匀的 $|dt\,dv|$ 为右 Haar 密度，在单位元处与左密度同值。两者比值 $J(t,v)=e^{t\operatorname{tr}A}$ 全为一当且仅当 $\operatorname{tr}A=0$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 用 (9.4) 的圆群版本，在权 $j$ 的坐标上积分 $\frac1{2\pi}\int_0^{2\pi}e^{i(j-1)\theta}\,d\theta$，仅 $j=1$ 给 $1$。所以 $P_1=\operatorname{diag}(0,0,1,1,0)$。固定子空间等于权零空间，为第二个基向量所张成。内积的 $(i,j)$ 元在群作用下会乘两个权一正一负的指数，若权不同，这个相位不恒为一，不变性迫使该元为零；相同权内相位相消。故矩阵只可在单重权的各对角块和权 $1$ 的 $2\times2$ 块中非零；这些块要求 Hermitian 正定，但后一个块不必对角。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 归一化平均是 $(I+r+r^2)/3$，对每个 $e_j$ 都给 $(e_0+e_1+e_2)/3$，所以固定投影矩阵的每项为 $1/3$。令 $\omega=e^{2\pi i/3}$，取
+$$
+v_k=\sum_{j=0}^2 \omega^{-kj}e_j,\qquad k=0,1,2 .
+$$
+循环换位后，按新下标重排得 $rv_k=\omega^k v_k$。这三个特征值彼此不同，故三个向量给一组基；每条特征线都是一维不可约分量，$v_0$ 所在的线就是固定空间。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 若一个非零不变复子空间中有非零向量 $v$，选它的一个非零坐标 $v_i$。绕第 $i$ 轴转半圈的矩阵 $D_i$ 在该方向取 $+1$、其余取 $-1$，故 $(I+D_i)v/2=v_ie_i$ 也在子空间中。适当的旋转把 $e_i$ 转到其他坐标轴，因而子空间含三条坐标线，只能是全空间。这证明不可约。它非平凡，所以固定空间为零，由命题 9.2 得 $\int R_{ij}\,d\mu(R)=0$。标准基在此为酉内积下的正交归一基，矩阵系数都实；代入 (9.2)，得到
+$$
+\int_{\operatorname{SO}(3)} R_{ij}R_{k\ell}\,d\mu(R)=\frac{\delta_{ik}\delta_{j\ell}}3.
+$$
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 积群的归一化 Haar 密度是两密度的乘积（它双侧不变、积分为一）；因张量积矩阵的迹相乘，积表示的特征标为 $\chi_\rho(g)\chi_\sigma(h)$。其平方积分范数按 Fubini 分为两因子的平方范数之积，故为 $1$。由完全可约性与特征标正交，这个范数平方等于不可约重数的平方和；只有一个重数为一才可能等于 $1$，所以积表示不可约。
+
+再比较 $\rho'\otimes\sigma'$，特征标内积也分成两对因子特征标的内积。它为 $1$ 恰在 $\rho\cong\rho'$ 且 $\sigma\cong\sigma'$ 时，否则为 $0$。两边都是不可约表示，所以这恰是两个积表示同构的条件。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 令 $m_\tau,n_\tau$ 为不可约代表 $\tau$ 在 $V,W$ 的重数。分解成不可约直和后，交织映射是各分量之间的交织矩阵；不同代表间的块为零，相同代表间每一个副本对贡献一个自由标量（用 Schur 引理）。故维数为 $\sum_\tau m_\tau n_\tau$。另一方面，展开 $\chi_V=\sum m_\tau\chi_\tau$、$\chi_W=\sum n_\tau\chi_\tau$，用正交性得积分同样是这个和。题中 $\dim\operatorname{Hom}_G(W,V)=2\cdot3+1\cdot4=10$，而 $\dim\operatorname{End}_G(V)=2^2+1^2=5$。
+
+</div>

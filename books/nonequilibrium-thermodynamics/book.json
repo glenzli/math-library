@@ -44,6 +44,16 @@
       "title": "第六章　分布已经稳了，环流为什么还在"
     },
     {
+      "id": "path-reversal-entropy-fluctuations",
+      "file": "07_path_reversal_entropy_fluctuations.md",
+      "title": "第七章　路径反演与有限时间熵产涨落"
+    },
+    {
+      "id": "tilted-generator-fluctuation-symmetry",
+      "file": "08_tilted_generator_fluctuation_symmetry.md",
+      "title": "第八章　倾斜生成元与长期涨落对称"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

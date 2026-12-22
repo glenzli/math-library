@@ -49,6 +49,16 @@
       "title": "第七章　周期与单值原函数"
     },
     {
+      "id": "riemann-bilinear-relations-and-real-periods",
+      "file": "08_riemann_bilinear_relations_and_real_periods.md",
+      "title": "第八章　实周期和 Riemann 双线性关系"
+    },
+    {
+      "id": "harmonic-representatives-and-period-matrices",
+      "file": "09_harmonic_representatives_and_period_matrices.md",
+      "title": "第九章　调和代表、全纯微分维数与周期矩阵"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

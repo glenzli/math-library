@@ -512,3 +512,77 @@ $$
 $H_m u$ 保留原外角边值，故由唯一性，它是新源 $\nu_m$ 的连续弱解。
 
 </div>
+
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** $V_{m+1}$ 是三个 $F_i(V_m)$ 的并。它们两两恰交在一个角点，且三者没有公共点，所以 $v_{m+1}=3v_m-3$，其中 $v_m=|V_m|$、$v_0=3$。改写为 $v_{m+1}-3/2=3(v_m-3/2)$，得 $v_m=(3^{m+1}+3)/2$。外角固定零后，其余顶点仍可独立指定，调和延拓唯一，因此空间维数为 $v_m-3=(3^{m+1}-3)/2$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 取 $v=Gf$，由 Cauchy–Schwarz 和锚定估计，
+$$
+E(Gf)\le\|f\|_2\|Gf\|_2
+\le C_0\|f\|_2\sqrt{E(Gf)}.
+$$
+若能量正则约去平方根，再用 $\|Gf\|_\infty\le C_0\sqrt{E(Gf)}$；若为零，则 $Gf=0$，同一界也成立。若 $f\ge0$，则源 $f\mu$ 是非负测度，第七章定理 7.2 的比较原理给所有点 $Gf(x)\ge0$。这是保序意义下的正性；而 $\langle f,Gf\rangle_2=E(Gf)\ge0$ 对有正有负的 $f$ 也成立，只是一个二次型不等式，并不声称这时 $Gf$ 逐点非负。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 写 $f_j=\langle f,\phi_j\rangle_2$，则 $Gf=\sum_j \lambda_j^{-1}f_j\phi_j$。从额外项开始的能量平方和为 $\sum_{j>m}\lambda_j|\lambda_j^{-1}f_j|^2=\sum_{j>m}\lambda_j^{-1}|f_j|^2\le\lambda_{m+1}^{-1}\|f\|_2^2$，所以级数也按能量收敛。对余项作锚定的一致范数估计，得所需上界。这里控制的是逐点代表，而不仅是 $L^2$ 的等价类。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 分块调和空间嵌套，且都在 $\mathcal F_0$ 中，所以 $\lambda_j^{(m)}\ge\lambda_j$ 且随 $m$ 不增。设 $W$ 张成前 $j$ 个特征函数，则 $E(u)\le\lambda_j\|u\|_2^2$ 对 $u\in W$ 成立。由 (8.2)，对 $\epsilon_m=C_0\rho^m\sqrt{\lambda_j}$ 有 $\|H_mu-u\|_2\le\epsilon_m\|u\|_2$；充分大时 $\epsilon_m<1$，因此 $H_m$ 在 $W$ 上单射，$H_mW$ 是一个 $j$ 维试探空间。能量正交性又给 $E(H_mu)\le E(u)$。故其最大能量商不超过 $\lambda_j/(1-\epsilon_m)^2$，令 $m\to\infty$ 即得所求收敛。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 原弱式 $E(\phi_j,v)=\lambda_j\langle\phi_j,v\rangle_2$ 乘 $c$ 后右边应按新内积 $d\langle\cdot,\cdot\rangle_2$ 读取，所以新特征值是 $(c/d)\lambda_j$。新单位的特征函数是 $d^{-1/2}\phi_j$，因为两个范数的平方相差 $d$。同样 $(cE)(\widetilde G f,v)=d\langle f,v\rangle_2$ 及旧弱式说明 $\widetilde G f=(d/c)Gf$。能量和质量对时间尺度的作用方向相反。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 在 $K_w$ 上写 $u(x)=b\phi_j(F_w^{-1}x)$，其余处为零。它的 $L^2$ 范数平方是 $b^2 3^{-m}$，选正振幅 $b=3^{m/2}$ 即归一。对任意 $v\in\mathcal F_m^0$，能量配对为 $(5/3)^m b E(\phi_j,v\circ F_w)$，由原弱式等于 $(5/3)^m b\lambda_j\langle\phi_j,v\circ F_w\rangle_2$。全局内积 $\langle u,v\rangle_2$ 则等于 $3^{-m}b\langle\phi_j,v\circ F_w\rangle_2$，故新的弱系数是 $5^m\lambda_j$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 当 $m=1$，$|V_1|-3=3$。在 $\Lambda=5\lambda_1$ 时，(9.3) 的下界给 $N(5\lambda_1)\ge3$，故 $\lambda_3\le5\lambda_1$。对所有 $\Lambda<5\lambda_1$，有 $N(\Lambda/5)=0$，上界给 $N(\Lambda)\le3$，所以 $\lambda_4\ge5\lambda_1$。计数是在同一个 $\Lambda$ 处按重数一次计入特征值，既没有排除 $\lambda_3$ 恰在阈值处，也没有排除 $\lambda_4$ 恰在该处，故只得非严格关系。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 用能量 Parseval，
+$$
+E(P_t f)=\sum_j\lambda_j e^{-2t\lambda_j}|f_j|^2.
+$$
+实变量 $x e^{-2t x}$ 在 $x\ge0$ 上的最大值为 $(2et)^{-1}$，所以该和有给定的上界。另一方面 $\|P_t f\|_2^2=\sum_j e^{-2t\lambda_j}|f_j|^2$。在任意 $t_0>0$ 附近对导数项用常数乘 $|f_j|^2$ 作可和控制，即可逐项求导，得到 $-2E(P_t f)$，符号说明总平方温度不会增加。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 去掉头 $k$ 项后，$e^{t\lambda_1}Z(t)-k=\sum_{j>k}e^{-t(\lambda_j-\lambda_1)}$。对固定 $t_0>0$ 与 $t\ge t_0$，各项被 $e^{-t_0(\lambda_j-\lambda_1)}$ 控制，而其和不超过 $e^{t_0\lambda_1}Z(t_0)<\infty$。每一项又趋零，故整和趋零。长时极限只读到第一特征空间的重数；短时 $Z(t)$ 按 $t^{-\alpha}$ 双边有界的增长，反映的是越来越多高频成分的总数。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 命题 9.2 给 $Z_m^0(t)=3^m\sum_j e^{-t5^m\lambda_j}=3^mZ(5^m t)$。再由 (9.3)，逐 $\Lambda$ 有 $0\le N(\Lambda)-N_m^0(\Lambda)\le |V_m|-3$。应用两份谱的 (9.5) 并相减，积分权重 $t e^{-t\Lambda}$ 在 $[0,\infty)$ 的总质量为 $1$，故得到 $0\le Z(t)-Z_m^0(t)\le|V_m|-3$。
+
+</div>

@@ -49,6 +49,16 @@
       "title": "第七章　规范形的唯一性和正无穷小"
     },
     {
+      "id": "misere-nim-and-its-outcome-quotient",
+      "file": "08_misere_nim_and_its_outcome_quotient.md",
+      "title": "第八章　反常制 Nim 与可替换的局面"
+    },
+    {
+      "id": "subtraction-games-periodicity-and-misere-shift",
+      "file": "09_subtraction_games_periodicity_and_misere_shift.md",
+      "title": "第九章　减法游戏的有限周期与反常制偏移"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

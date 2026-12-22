@@ -436,3 +436,97 @@ $$
 $$
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**解 6.1。** 把仿射函数代进相位，得
+$$
+\widehat{T_{a,\varphi}}(\xi,\tau)=e^{-ic\tau}\widehat a(\xi+\tau b).
+$$
+若 $\int a=0$，则沿 $\xi=-\tau b$ 恰为零；但 Fourier 反演保证有某个 $\eta$ 满足 $\widehat a(\eta)\ne0$，否则 $a$ 恒零。令 $\xi=\eta-\tau b$，让 $\tau$ 分别向正、负无穷，得到两列频率趋向两个余法向，变换的模始终等于 $|\widehat a(\eta)|$。对任一局部窗，公式只需把 $a$ 改为 $A(x)=a(x)\chi(x,b\cdot x+c)$。只要取窗的点在支撑上，且窗在该点附近恒为 $1$，$A$ 仍不恒为零；改选使 $\widehat A(\eta)\ne0$ 的 $\eta$ 即能重复论证，即使 $\widehat A(0)=0$ 也一样。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**解 6.2。** 两点都在上半圆内，可在各自附近写成 $\varphi(x)=\sqrt{R^2-x^2}$。弧长因子是 $\sqrt{1+|\varphi'(x)|^2}$，在所选邻域内光滑且正，所以定理 6.3 给出全部非零余法向。因 $\varphi'(x)=-x/\sqrt{R^2-x^2}$，在 $x=0$ 时它等于零，故频率是 $(0,\lambda)$，与水平切向 $(1,0)$ 配对为零；在 $x=R/\sqrt2$ 时它等于 $-1$，故频率是 $(\lambda,\lambda)$，与 $(1,-1)$ 配对为零。两处 $\lambda$ 均可取任意非零实数。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**解 6.3。** $a(0)=0$，但每个零点邻域内都有 $a$ 不为零的点，故 $0\in\operatorname{supp}a$。又 $\varphi'(0)=0$，由定理 6.3 得 $(0,\lambda)$（$\lambda\ne0$）全在原点的波前中。取 $\chi$ 关于 $x$ 为偶函数，在 $\xi=0$ 时有
+$$
+\widehat{\chi T_{a,\varphi}}(0,\tau)=\int_{\mathbb R}x\chi(x,x^2)e^{-i\tau x^2}\,dx.
+$$
+被积函数紧支撑且为奇函数，所以该值对每个 $\tau$ 都为零。这与波前计算不冲突：快降必须对整个开锥一致，而不仅是对中心射线。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**解 6.4。** 对固定 $x$ 写 $s=y-\varphi(x)$。在一维，对 $s_+^j$ 做一次分布求导得到 $j s_+^{j-1}$（$j\ge1$，$s_+^0$ 在这里表示 $\mathbf 1_{\{s>0\}}$）：在正半轴分部积分，边界项是 $0^j$ 乘上测试函数在零点的值，故为零。按 $y$ 求 $k$ 次导数，迭代此式并对 $x$ 积分，得 $\partial_y^k (y-\varphi(x))_+^k=k!\mathbf 1_{\{y>\varphi(x)\}}$。由命题 5.5 和命题 6.5，全部余法向必须在原函数波前中。
+
+反过来，图形外此函数分片光滑；在图形附近，沿命题 6.5 的同一代换得到内积分振幅 $s^k\chi(x,s+\varphi(x))$。$s$ 在固定有界区间，振幅的 $x$ 导数界仍可一致选择，所以非余法向上的任意次衰减不受影响。两边合并，精确得到图形的全部非零余法向。提高 $k$ 改变普通光滑程度，但没有抹掉波前方向。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**解 6.5。** $X$ 的系数散度为 $\partial_x 1+\partial_y\varphi'(x)=0$。按分布乘法、导数的定义，
+$$
+\langle XT_{a,\varphi},f\rangle
+=-\int a(x)\{\partial_x f(x,\varphi(x))+\varphi'(x)\partial_y f(x,\varphi(x))\}\,dx
+=-\int a(x)\frac{d}{dx} f(x,\varphi(x))\,dx .
+$$
+测试函数沿图形的限制在参数域内紧支撑，分部积分得到 $XT_{a,\varphi}=T_{a',\varphi}$。若 $a=1$，导数为零，没有波前方向；若 $a=x^2$，$a'=2x$ 虽在原点为零，原点仍在 $a'$ 的支撑内。故后一情形在 $(0,\varphi(0))$ 有 $\lambda(-\varphi'(0),1)$（$\lambda\ne0$）全体方向。所谓沿切向，不等于一律把密度抹掉：它还可以沿曲线真正改变密度。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**解 7.1。** 完整符号为 $p(\xi,\tau)=1-\xi^2-2\tau^2$，在椭圆 $\xi^2+2\tau^2=1$ 上为零。最高次项 $-(\xi^2+2\tau^2)$ 只在零频率为零，所以没有非零特征方向。当 $r=|(\xi,\tau)|\ge2$ 时，
+$$
+|p(\xi,\tau)|=\xi^2+2\tau^2-1\ge r^2-1\ge3r^2/4 .
+$$
+有限频率处的零不妨碍高频衰减。按定理 7.3，两者波前集相同；若 $Pu$ 光滑，它的波前集为空，定理 5.4 使 $u$ 也光滑。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**解 7.2。** 定理 6.3 给出每个波前向量形如 $\lambda(-\nabla\varphi(x),1)$，其 $y$ 频率分量 $\lambda$ 非零。对 $P=\partial_y$，最高次符号为 $i\tau$，这些方向全部椭圆。定理 7.3 给出它们也都在 $\operatorname{WF}(\partial_y T_{a,\varphi})$ 中；同一定理的第一包含排除新增方向。因此 $\operatorname{WF}(\partial_y T_{a,\varphi})=\operatorname{WF}(T_{a,\varphi})$。反例是 $T_{1,0}$：它的法向是 $(0,\lambda)$，是任一切向坐标导数的特征方向。沿该坐标积分一个紧支撑导数为零，所以切向导数实际为零。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**解 7.3。** 常数系数给
+$$
+\langle(\partial_t+c\partial_x)w,f\rangle
+=-\int_0^\infty\frac{d}{dt}f(t,ct)\,dt=f(0,0).
+$$
+在 $t<0$ 或离半直线的任意点附近，$w=0$，所以没有波前；在 $t>0$ 的半直线上，$w$ 局部是密度为一的完整直线分布，定理 6.3 给出 $\lambda(-c,1)$（$\lambda\ne0$）的全部方向。在原点，右端 $\delta_{(0,0)}$ 的任何见证窗口截取后 Fourier 变换恒为 $1$，故在每个非零方向都不快降。由定理 7.3 的第一包含，这些方向也全在 $w$ 的波前集。半直线的开段只有横穿直线的奇性，截断的端点却给出了真正的点源。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**解 7.4。** 记 $u_+=\mathbf 1_{\{x>ct\}}$、$u_-=\mathbf 1_{\{x>-ct\}}$。第七章例题给 $(\partial_t+c\partial_x)u_+=0$；把 $c$ 改成 $-c$ 得 $(\partial_t-c\partial_x)u_-=0$。两个常系数因子交换，乘积为 $\partial_t^2-c^2\partial_x^2$，所以它消去两项，也消去 $u$。由命题 6.5，在交点两项的余法向集合分别为
+$$
+\{\lambda(-c,1):\lambda\ne0\},\qquad
+\{\lambda(c,1):\lambda\ne0\}.
+$$
+由于 $c>0$，两集合不交。命题 5.5 的加法包含说明两集合的并已包住全部波前。对其中任一方向，恰有一项奇异；若和在该方向无奇性，利用这项等于和减去另一项，再应用同一个加法包含，会推出这项也无奇性，矛盾。故并集中的每个方向都保留。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**解 7.5。** 它们都是平直图形 $y=0$ 的密度，分别为 $1$ 与 $x$；两者的支撑都是整个参数实轴，所以由定理 6.3，它们在每个 $(x,0)$ 处都有 $(0,\tau)$（$\tau\ne0$），其余基点无波前。$P=\partial_x$ 的特征集合由 $\xi=0$ 给出，确实包含这两项的全部波前方向。用式（6.1）在 $x$ 上分部积分，得 $Pu_1=0$ 而 $Pu_2=u_1$。所以同一种特征方向上，奇性可能消失，也可能完整保留；仅凭最高次符号为零不能决定是哪一种。
+
+</div>

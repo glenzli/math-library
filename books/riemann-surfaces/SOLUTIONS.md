@@ -507,3 +507,135 @@ $$
 改变道路只变更一个实周期，故 $u$ 单值。每个小坐标圆盘上，$u$ 与局部全纯原函数的虚部只差常数，因此它是实调和函数。由紧致性，$u$ 在某点取到全局最大值。调和函数的局部最大值原理使取最大值的集合是开的；它也闭，因此连通性给出 $u$ 恒定。在每张图内，局部全纯原函数虚部恒定，Cauchy–Riemann 方程迫使其导数为零，故旋转后的微分为零，原微分也为零。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** $(s,t)\in[0,1]^2$ 正向参数化基本平行四边形，因为坐标 Jacobian 为 $\operatorname{Im}\tau>0$。第一、第二基周期分别来自 $s,t$ 各走一圈，所以 $\eta,\zeta$ 的周期为 $(p,q)$ 与 $(p',q')$。另一方面
+$$
+\eta\wedge\zeta=(pq'-qp')\,\mathrm ds\wedge\mathrm dt.
+$$
+积分等于 $pq'-qp'$，与 (8.2) 一致。又 $dz=ds+\tau\,dt$、$d\bar z=ds+\bar\tau\,dt$，故 $dz\wedge d\bar z=(\bar\tau-\tau)ds\wedge dt=-2i\operatorname{Im}\tau\,ds\wedge dt$。乘 $i/2$ 并积分，得到 $\operatorname{Im}\tau$，也就是这张基本平行四边形的欧氏面积。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 在曲面既定定向下，如果反转了环带切向，为了使“切向在前、横向在后”仍正向，就必须把横向正方向一并倒转。所以每个从一侧到另一侧的横贯，原先读 $1$ 现在读 $-1$，原先读 $-1$ 现在读 $1$；未横贯仍读零。故 $\int_\gamma\chi_{-c}=-\int_\gamma\chi_c$。具体有
+$$
+A_j(\theta_i)=\delta_{ij},\quad B_j(\theta_i)=0,\qquad
+A_j(\psi_i)=0,\quad B_j(\psi_i)=\delta_{ij}.
+$$
+将这些读数代入 (8.2)，
+$$
+\int_X\theta_i\wedge\psi_j=\sum_k\delta_{ik}\delta_{jk}=\delta_{ij},\qquad
+\int_X\theta_i\wedge\theta_j=0.
+$$
+如果交换两形式的顺序，楔积改变符号，与交叉配对的反对称性一致。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 第一份指定数据给
+$$
+\overline A^{\mathsf T}B=(1,-i)\cdot(-i,1)=-2i,
+$$
+其虚部为负，违反 (8.4)，所以一条全纯微分也不可能这样实现。后面两份数据对自身分别给 $\operatorname{Im}\overline{A^{(j)}}^{\mathsf T}B^{(j)}=1$，皆通过各自的正性检查。但把两份放在一起，(8.3) 的左边为
+$$
+(A^{(1)})^{\mathsf T} B^{(2)}-(B^{(1)})^{\mathsf T}A^{(2)}
+=0-1=-1.
+$$
+这与两个全纯一形式的楔积点态为零矛盾。所以各自的正性虽为必要条件，却不能替代它们之间的双线性关系。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 有 $a_i\cdot b'_j=\delta_{ij}$、$a_i\cdot a_j=0$；而
+$$
+b_i'\cdot b_j'=S_{ij}-S_{ji}=0
+$$
+由对称性成立。这是一组同调基，因为变换的逆是将 $S$ 改为 $-S$。将周期写成列向量，变换下 $A'=A,\ B'=B+SA$。于是用 $\eta,\zeta$ 计算 (8.2) 时，新的右边比旧的多
+$$
+A(\eta)^{\mathsf T}S A(\zeta)-(S A(\eta))^{\mathsf T}A(\zeta)
+=A(\eta)^{\mathsf T}(S-S^{\mathsf T})A(\zeta)=0.
+$$
+对正性式，增量是 $\operatorname{Im}(\overline A^{\mathsf T} S A)$，因为 $S$ 实对称，所以 $\overline A^{\mathsf T} S A$ 等于其复共轭，是实数，故这一项也不变。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 令 $W=\sum_i\overline{A_i(\omega)}B_i(\omega)$。按所给共轭关系，$\sum_i\overline{A_i(\nu)}B_i(\nu)=\overline W$，故两条全纯微分在 (8.4) 中的面积分别为 $\operatorname{Im}W$ 与 $-\operatorname{Im}W$。它们都是非负数；和为零，故各自为零。由等号判据，两条微分都为零。虽然把 $\omega$ 取点态复共轭确实会共轭所有周期，但局部的 $\overline{f}\,\mathrm d\bar z$ 属于反全纯类型，而不是全纯类型。要想用一条全纯微分实现它的周期，在非零情形会违反上述正性。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** $\eta=\mathrm d(xy)$，因而闭；由 (9.1)，$\star\eta=y\,\mathrm dy-x\,\mathrm dx=\mathrm d(\frac12(y^2-x^2))$ 也闭，故 $\eta$ 调和。在复坐标内
+$$
+\eta+i\star\eta=(y-ix)\,\mathrm dz=-iz\,\mathrm dz
+$$
+确为全纯。另一形式 $\theta=\mathrm d(\frac12(x^2+y^2))$ 同样恰当，但 $\star\theta=x\,\mathrm dy-y\,\mathrm dx$，它的外微分为 $2\,\mathrm dx\wedge\mathrm dy\ne0$；等价地 $\delta\theta=-2/\varrho$，仍不为零。故它不调和，$\theta+i\star\theta=(x-iy)\mathrm dz=\bar z\,\mathrm dz$ 也不全纯。局部的恰当性只控制闭方程，不自动控制余闭方程。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 写 $\tau=u+iv$，$v>0$。有 $x=s+ut,y=vt$，所以 $\mathrm dt=\mathrm dy/v$、$\mathrm ds=\mathrm dx-(u/v)\mathrm dy$。实形式
+$$
+A\,\mathrm ds+B\,\mathrm dt
+=A\,\mathrm dx+\frac{B-uA}{v}\,\mathrm dy
+$$
+具有指定周期；它系数常值，且 (9.1) 不依赖共形因子，所以它和它的 $\star$ 都闭。由定理 9.2，它就是唯一调和代表。每一点能量密度相对于 $\mathrm dx\,\mathrm dy$ 恰为 $A^2+((B-uA)/v)^2$，因为内积和体积中的共形因子抵消。基本平行四边形的坐标面积为 $v$，所以能量是
+$$
+v A^2+\frac{(B-uA)^2}{v}.
+$$
+题中 $v=2,u=1/2,A=2,B=3$，在 $\mathrm dx,\mathrm dy$ 中的系数为 $(2,1)$，读出能量 $2(4+1)=10$。整个计算既确定了能量，也给出了为什么任意共形因子下仍得到同一结果。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 用调和性和分部积分，$\int\langle\eta,\mathrm du\rangle\mathrm dV=\int u\delta\eta\,\mathrm dV=0$，所以能量之差只是 $\|\mathrm du\|_2^2$。在二维中该能量不受共形缩放影响，可用复坐标里的平直度量。因 $z=s+iat$，度量写成 $\mathrm ds^2+a^2\mathrm dt^2$，体积为 $a\,\mathrm ds\,\mathrm dt$。故
+$$
+\|\mathrm du\|_2^2
+=4\pi^2\int_{[0,1]^2}\bigl(\cos^2(2\pi s)+a^{-2}\cos^2(2\pi t)\bigr)a\,\mathrm ds\,\mathrm dt
+=2\pi^2(a+a^{-1}).
+$$
+两个余弦平方在各自的一整周期内均值为 $1/2$。交叉能量已经因调和性为零，所以不需要代入 $\eta$ 的周期数值。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 原微分在新环路上的周期为 $m+n\tau$ 与 $p+q\tau$。$m+n\tau\ne0$，因为 $\tau$ 非实且 $m,n$ 不同时为零。将原微分除以 $m+n\tau$ 归一，得到
+$$
+\tau'=\frac{p+q\tau}{m+n\tau},\qquad
+\operatorname{Im}\tau'=\frac{(mq-np)\operatorname{Im}\tau}{|m+n\tau|^2}
+=\frac{\operatorname{Im}\tau}{|m+n\tau|^2}.
+$$
+中间等式可把分子分母同乘 $m+n\bar\tau$ 后取虚部核对。对 $(a',b')=(b,-a)$，有 $(m,n,p,q)=(0,1,-1,0)$，故 $\tau'=-1/\tau$、$\operatorname{Im}\tau'=\operatorname{Im}\tau/|\tau|^2>0$，正性不会因这个有向换基而变号。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 令 $v=X+iY$，$X,Y$ 实。全纯组合的 $A,B$ 周期分别是 $v,\Pi v$，取实部以后为 $X,\ PX-QY$。因此必须有
+$$
+X=A,\qquad Y=Q^{-1}(PA-B),\qquad
+v=A+iQ^{-1}(PA-B).
+$$
+因 $Q$ 正定可逆，这个系数唯一。用 (8.4) 与 (9.5)，实调和代表的能量为
+$$
+\overline v^{\mathsf T}Qv
+=A^{\mathsf T}QA+Y^{\mathsf T}QY
+=A^{\mathsf T}QA+(PA-B)^{\mathsf T}Q^{-1}(PA-B).
+$$
+交叉项消失是因为 $Q$ 对称。题中 $PA-B=(0,-1/2)^{\mathsf T}$，$Q^{-1}=\tfrac13\left(\begin{smallmatrix}2&-1\\-1&2\end{smallmatrix}\right)$，故 $Y=(1/6,-1/3)^{\mathsf T}$，能量 $2+1/6=13/6$。这是给定矩阵下的代数读数，与能否实现这组矩阵的几何问题分开。
+
+</div>

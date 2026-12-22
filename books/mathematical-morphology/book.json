@@ -49,6 +49,16 @@
       "title": "第七章　把前景记成带半径的骨架"
     },
     {
+      "id": "bottleneck-paths-and-threshold-hierarchies",
+      "file": "08_bottleneck_paths_and_threshold_hierarchies.md",
+      "title": "第八章　边的瓶颈与连通分量的合并"
+    },
+    {
+      "id": "marker-watersheds-and-rooted-forests",
+      "file": "09_marker_watersheds_and_rooted_forests.md",
+      "title": "第九章　标记分水岭：哪块区域归哪个标记"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

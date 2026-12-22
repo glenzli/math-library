@@ -49,6 +49,16 @@
       "title": "第七章　平滑矩阵和不重算的留一预测"
     },
     {
+      "id": "periodic-cubic-splines-and-seam-matching",
+      "file": "08_periodic_cubic_splines_and_seam_matching.md",
+      "title": "第八章　首尾接成环：周期三次样条"
+    },
+    {
+      "id": "uniform-periodic-error-and-fourier-smoothing",
+      "file": "09_uniform_periodic_error_and_fourier_smoothing.md",
+      "title": "第九章　均匀周期网格上的插值误差与频率平滑"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

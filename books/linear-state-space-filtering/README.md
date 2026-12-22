@@ -11,6 +11,8 @@
 3. [用后来的读数重估过去：固定区间平滑](03_fixed_interval_gaussian_smoothing.md)
 4. [同一支温度计，连续读几次能分清哪些状态](04_finite_window_observability.md)
 5. [滤波误差什么时候会稳定下来](05_scalar_kalman_steady_state.md)
+6. [每个方向都有读数时，协方差如何稳定](06_full_observation_matrix_riccati.md)
+7. [噪声估计稍微偏一点，稳态方差会变多少](07_steady_covariance_sensitivity_lyapunov.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第四、五章区分窗口内的可观测性和滤波方差的稳态。下一步可以讨论多维系统的可检测性、矩阵 Riccati 方程和参数误差的影响。
+第四、五章区分窗口内的可观测性和滤波方差的稳态。第六章证明全观测的矩阵 Riccati 迭代收敛，第七章将稳态噪声敏感性化为离散 Lyapunov 方程。下一步可独立讨论部分观测下的可检测性与稳态条件。

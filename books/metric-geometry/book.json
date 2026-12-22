@@ -44,6 +44,16 @@
       "title": "第六章　最近点、固定点与 CAT(0) 极限"
     },
     {
+      "id": "cat0-barycenters-and-transport-contraction",
+      "file": "07_cat0_barycenters_and_transport_contraction.md",
+      "title": "第七章　把概率分布的重心从欧氏空间搬到树上"
+    },
+    {
+      "id": "cat0-jensen-and-inductive-means",
+      "file": "08_cat0_jensen_and_inductive_means.md",
+      "title": "第八章　重心上的 Jensen 不等式与逐点平均"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
