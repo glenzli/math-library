@@ -377,3 +377,76 @@ $$
 最后一步用 $\operatorname{arsinh}x=\log(x+\sqrt{x^2+1})$，以及 $c_\delta^{-1/2}=c_*^{-1/2}+O(\delta)$，于是多出的 $\delta\log(1/\delta)$ 有界。将一个象限的结果乘 $4/(r\sqrt{d_{21}d_{31}})$，对数系数变成 $2/(r\sqrt{d_{21}d_{32}})=2/\omega_*$，即所求。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 由 $u\times a=b,\ u\times b=-a$，得到 $b'=-\sin\chi\,a+\cos\chi\,b$。对 $a'$ 先微分两个标量系数，所产生的向量正是 $b'\,d\chi$。其余项与 $b'$ 作内积时，只用 $b\cdot da=\kappa,\ a\cdot db=-\kappa,\ a\cdot da=b\cdot db=0$，得到 $(\cos^2\chi+\sin^2\chi)\kappa$，故 $\kappa'=\kappa+d\chi$。在空间中 $Ra'$ 相对 $Ra$ 转过正角 $\chi$；闭轨两端的 $\chi$ 相同，所以 $\alpha$ 的净变化不变，也可直接用 $\oint_\Gamma d\chi=0$ 核对。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 有 $a=(\cos\theta\cos\varphi,\cos\theta\sin\varphi,-\sin\theta)$、$b=(-\sin\varphi,\cos\varphi,0)$。于是 $b\cdot\partial_\theta a=0$、$b\cdot\partial_\varphi a=\cos\theta$，所以 $\kappa=\cos\theta\,d\varphi$。纬圈沿经度递增，环积分为 $2\pi\cos\theta$。北冠面积是 $\int_0^{2\pi}\int_0^\theta\sin\vartheta\,d\vartheta\,d\varphi=2\pi(1-\cos\theta)$，所以环积分恰好等于负面积再加 $2\pi$。这个球坐标标架在北极没有定义，不能跨北冠用同一一形式直接套 Stokes；第六章正文的半球标架则在整个北冠上光滑。两种读法给相同的模 $2\pi$ 旋转。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 经度角速度为 $(3/4)(1/2-1/4)=3/16$，故 $T=32\pi/3$。又 $2E/r=(1-9/16)/2+(9/16)/4=23/64$，动力项为 $23\pi/6$。正向球冠面积 $2\pi(1-3/4)=\pi/2$，所以几何项为 $-\pi/2$，净角 $10\pi/3$ 模 $2\pi$ 等于 $4\pi/3$。从空间对称轴进动另算角度 $rT/I_\perp=16\pi/3$，模 $2\pi$ 同为 $4\pi/3$。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 记 $\delta=\lambda-a_1$。有 $P_\lambda Q_\lambda=\delta/\sqrt{d_{21}d_{31}}$，并且 $0\le k_\lambda(\theta)\le\delta/d_{21}$，故对全部 $\theta$ 一致地有 $(1+\sqrt{1-k_\lambda})^{-1}=\tfrac12+O(\delta)$（该函数在零附近可微）。式（6.2）的积分为 $\pi+O(\delta)$，乘回 $P_\lambda Q_\lambda$ 得所求。投影椭圆的平面面积是 $\pi P_\lambda Q_\lambda$；小幅时 $u_1=1+O(\delta)$，把平面面积换算成球面面积的系数 $1/u_1$ 的偏离只影响二阶量。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 体角速度 $\omega=I^{-1}ru$ 也是 $T$ 周期的。所以 $t\mapsto R(t+T)$ 和 $t\mapsto QR(t)$ 都满足同一方程 $\dot R=R\widehat{\omega(t)}$，在 $t=0$ 相同，由初值唯一性得恒等。于是 $R(kT)=Q^kR(0)$。若某个正时刻姿态回到初始值，则 $u=R^{\mathsf T}\mu/r$ 也返回，故该时刻是最小体周期 $T$ 的整数倍：将其除以 $T$ 后若有正余数，由自治方程唯一性，该余数就会是更小周期。若角度比值为既约分数 $p/q$，最小的 $k$ 使 $Q^k=1$ 是 $q$，所以完整姿态最小周期为 $qT$。无理时不存在这样的正整数，因而没有精确返回。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** $\cos\theta=1/2,\ \sin^2\theta=3/4$，所以 $\dot\phi=(5-3/2)/(2\cdot3/4)=7/3$，$\dot\psi=3-(7/3)(1/2)=11/6$。轴向角速度 $\dot\psi+\dot\phi\cos\theta=3=s/I_\parallel$。这些值不决定 $\dot\theta$，而且规则进动还要求倾角方程右侧为零；在这个算例中，必须另外有 $\mu=s\dot\phi-I_\perp\dot\phi^2\cos\theta=14/9$ 和 $\dot\theta=0$ 才能在该倾角维持匀速进动。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 式（7.6）的进动条件化为 $\Omega^2-6\Omega+2=0$，根是 $3\pm\sqrt7$。相应动量为 $j_\pm=3/2+(3/4)(3\pm\sqrt7)=(15\pm3\sqrt7)/4$。这是同一个 $\theta,s$ 出现在两个不同的 $j$ 上，不是同一个 $j,s$ 给出两个不同的极小倾角；因此和定理 7.3 一致。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** $j=0,s\ne0$ 保证 $j\ne\pm s$，因此唯一极小点 $z_0$ 存在。式（7.7）的两个分式在 $z=0$ 的导数相消，故 $U'(0)=\mu>0$。由 $U''>0$，导数严格递增，根只能在 $z_0<0$，即 $\theta_0>\pi/2$。小幅倾角摆动的线性化角频率为
+$$
+\omega_{\rm nut}=\sin\theta_0\,\sqrt{U''(z_0)/I_\perp}.
+$$
+因 $U'(z_0)=0$，把 $z=\cos\theta$ 代回二阶导数时只剩 $(\sin^2\theta_0)U''(z_0)$ 这一项。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 阈值 $4I_\perp\mu=8$。$s=2$ 时 $s^2=4$，势能从直立点向小倾角下降；$s=3$ 时 $s^2=9$，直立点附近为严格极小，势差的二次项系数为 $9/16-1/2=1/16$。$s=\sqrt8$ 时，由式（7.8），势差为 $(1-\cos\theta)^2/(1+\cos\theta)=\theta^4/8+O(\theta^6)$。这是四次而非二次的势垒，仍限制足够低能量的倾角扰动。稳定或不稳定的判定是在固定 $j=s$ 和固定轴动量 $s$ 的约化倾角空间里作的，不等于完整姿态连同两个相位的稳定性结论。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 有效势端点发散，以 $z$ 为自变量严格凸，故从唯一极小点向两侧严格上升；把 $z$ 单调变回 $\theta$ 后，任何大于最小值的能级仍恰有两个根，且在两根上 $V'$ 非零。由式（7.5），倾角的往返时间为
+$$
+T_{\rm nut}=\sqrt{2I_\perp}\int_{\theta_-}^{\theta_+}
+                    \frac{d\theta}{\sqrt{E_{\rm red}-V(\theta)}}.
+$$
+靠近任一端点，$E_{\rm red}-V(\theta)$ 与到该端点的距离同阶，逆平方根可积。该时间之后倾角与其速度返回，但仍需按式（7.3）积分出两个循环角。它们通常不是各自增加 $2\pi$ 的整数倍，因而不能把倾角往返时间直接报成姿态周期。
+
+</div>

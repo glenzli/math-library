@@ -44,6 +44,16 @@
       "title": "第六章　两条鼓轨什么时候会撞拍"
     },
     {
+      "id": "stiff-strings-and-stretched-octaves",
+      "file": "07_stiff_strings_and_stretched_octaves.md",
+      "title": "第七章　弦有弯曲刚度，八度为何会拉宽"
+    },
+    {
+      "id": "interval-graphs-and-weighted-tuning",
+      "file": "08_interval_graphs_and_weighted_tuning.md",
+      "title": "第八章　调一个音是在调一张音程网"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

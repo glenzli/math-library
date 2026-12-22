@@ -39,6 +39,16 @@
       "title": "第五章　等固有加速度的世界线"
     },
     {
+      "id": "lorentz-cones-and-causal-order",
+      "file": "06_lorentz_cones_and_causal_order.md",
+      "title": "第六章　换一个惯性系，哪些事件的先后不会翻转"
+    },
+    {
+      "id": "light-frequency-and-aberration",
+      "file": "07_light_frequency_and_aberration.md",
+      "title": "第七章　同一束光为什么会换频率，也会换方向"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

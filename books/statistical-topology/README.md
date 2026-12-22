@@ -16,6 +16,8 @@
 
 7. [Čech 滤过与最小包围球的 Jung 界](07_cech_filtration_and_jung_bound.md)
 8. [闭凸神经、alpha 滤过与偏移的持久性](08_closed_convex_nerve_and_alpha_filtration.md)
+9. [持久度地景：把条形码放到同一个函数空间](09_persistence_landscapes_and_mean_stability.md)
+10. [二维持久模：相同的秩可以有不同的汇合](10_multiparameter_rank_and_branch_intersections.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,4 +25,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第五、六章从点云对应推出 Rips 交错，再用满射与单射的配对证明有限条形码的瓶颈稳定性。第七章用最小包围球比较 Čech 与 Rips 滤过；第八章证明闭凸神经对包含的自然性，比较 alpha 滤过与偏移，并给出 Hausdorff 扰动界。后续可说明多参数情况下哪些区间配对方法不再适用。
+第五、六章从点云对应推出 Rips 交错，再用满射与单射的配对证明有限条形码的瓶颈稳定性。第七章用最小包围球比较 Čech 与 Rips 滤过；第八章证明闭凸神经对包含的自然性，比较 alpha 滤过与偏移，并给出 Hausdorff 扰动界。第九章用持久度地景比较与平均条形码，第十章用实际滤过反例说明二维秩表和逐链切片不能读出支路汇合。后续可进入多参数交错和模的表示。

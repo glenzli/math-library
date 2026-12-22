@@ -39,6 +39,16 @@
       "title": "第五章　Marchenko–Pastur 律：连续谱旁为什么还留着零点的质量"
     },
     {
+      "id": "stieltjes-inversion-and-rank-bounds",
+      "file": "06_stieltjes_inversion_and_rank_bounds.md",
+      "title": "第六章　只知道一条复变换曲线，怎样数回区间里的特征值"
+    },
+    {
+      "id": "schur-complements-and-global-semicircle",
+      "file": "07_schur_complements_and_global_semicircle.md",
+      "title": "第七章　删掉一行一列，为什么还能读出半圆"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

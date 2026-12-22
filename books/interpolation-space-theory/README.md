@@ -13,6 +13,8 @@
 5. [递减重排与 Lorentz 空间](05_rearrangements_and_lorentz_spaces.md)
 6. [两个弱型估计怎样推出一个强范数](06_weak_type_and_marcinkiewicz_interpolation.md)
 7. [沿着复条带插出一个强型估计](07_three_lines_and_riesz_thorin_interpolation.md)
+8. [加权 Hilbert 空间：把中间刻度算出来](08_weighted_hilbert_k_functional_and_reiteration.md)
+9. [把频率分箱：实插值的 q 指标与热平滑](09_dyadic_fourier_blocks_and_heat_smoothing.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -20,4 +22,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-接下来可比较实插值与复插值，研究多次插值如何合并，以及在调和分析中如何利用端点估计。
+第八章在共同坐标的 Hilbert 刻度上算清二次实插值和重插值。第九章给出周期频箱范数、不同累加指标的严格区别及热流的阶数。后续可研究一般重插值与非对角端点估计。

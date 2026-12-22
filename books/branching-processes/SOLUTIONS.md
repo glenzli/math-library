@@ -258,3 +258,106 @@ $$
 **练习 5.5 题解。** 按 $A,B$ 排列，$M=\begin{pmatrix}0&r\\0&2p\end{pmatrix}$，所以谱半径是 $2p>1$。从 $B$ 起步只出现 $B$，其灭绝概率是 $1-p+ps^2=s$ 的较小根 $q_B=(1-p)/p<1$。从 $A$ 出发，无子代先发生的概率是 $1-r$，否则得到正好一支 $B$ 家系，所以 $q_A=1-r+r q_B$。当且仅当 $r=0$ 时 $q_A=1$，此时 $A$ 根本到不了超临界的 $B$。即使 $r>0$ 图仍可约，因为 $B$ 永远不能产生 $A$，只是从所问初始类型已经能够走到持续生长的那一类。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**解 6.1。** 记 $\rho=x/(at)$，$Y$ 为均值 $at$ 的指数变量，故 $\operatorname{Var}Y=(at)^2$。条件于 $J$，$W_t(x)$ 的均值为 $atJ$、方差为 $(at)^2J$。Poisson 变量的均值和方差都为 $\rho$，故
+$$
+\mathbb E W_t(x)=at\rho=x,\qquad
+\operatorname{Var}W_t(x)=(at)^2\rho+(at)^2\rho=2atx.
+$$
+有限 $n$ 的人数来自 $k_n$ 棵独立的树，每棵 $\mathbb E Z_{m_n}=1$、$\operatorname{Var}Z_{m_n}=m_n\sigma^2$（第三章的条件方差递推）。因此总人数除以 $n$ 后的均值为 $k_n/n\to x$，方差为 $k_n m_n\sigma^2/n^2\to xt\sigma^2=2atx$，与极限分布的两阶矩吻合。这里吻合是独立计算出来的，不是仅由弱收敛推出的。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**解 6.2。** 写 $j_n=\lfloor nt\rfloor$、$m_n=\lfloor ns\rfloor$，并令 $r_n=m_n-j_n$。给定第 $j_n$ 代人数为 $z$，后续 $r_n$ 代来自 $z$ 棵独立树，故后一项的条件 Laplace 变换为 $f_{r_n}(e^{-\mu/n})^z$。乘上前一项再对第 $j_n$ 代积分，得到总体变换
+$$
+\left[f_{j_n}\bigl(e^{-w_n/n}\bigr)\right]^{k_n},
+\qquad
+w_n=\lambda-n\log f_{r_n}(e^{-\mu/n}).
+$$
+由 $r_n/n\to s-t$ 和式（6.4），$w_n\to\lambda+v_{s-t}(\mu)$。再用式（6.4）的可变参数版本，且 $k_n/n\to x$，便得极限
+$$
+\exp\!\left[-xv_t\bigl(\lambda+v_{s-t}(\mu)\bigr)\right].
+$$
+若 $\lambda=0$，半群关系将其化为第二时刻的单点公式；若 $\mu=0$，则化为第一时刻的单点公式。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**解 6.3。** 由式（6.2），要对 $e^{-x\lambda/(1+at\lambda)}$ 在 $t=0$ 取右导。链式法则给 $ax\lambda^2e^{-x\lambda}=ax\,\phi_\lambda''(x)$。这也适用于 $\lambda=0$（常数测试函数）或 $x=0$（吸收状态），两边均为零。它只是对指数测试函数计算转移算子的初始导数；没有构造路径，也没有控制相邻时刻的随机振荡，因而不能单独推出路径连续性。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**解 6.4。** 利用独立性，和的 Laplace 变换为 $e^{-xv_t(\lambda)}e^{-yv_t(\lambda)}=e^{-(x+y)v_t(\lambda)}$，按命题 6.4 证明中的唯一性论证，等于 $W_t(x+y)$ 的分布。由于两项均非负，和正的概率为 $1-e^{-(x+y)/(at)}$。两项均正已保证和为正，所以所求条件概率为
+$$
+\frac{(1-e^{-x/(at)})(1-e^{-y/(at)})}{1-e^{-(x+y)/(at)}} .
+$$
+分子里的乘法仍来自独立性；加上和为正的条件以后，不能再把两个条件概率随意相乘。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**解 6.5。** $J=0$ 不贡献所求概率。$J=1$ 的贡献为 $e^{-\rho}\rho(1-e^{-\epsilon/(at)})$。若 $J\ge2$，总规模小于等于 $\epsilon$ 必要求前两个独立指数变量各小于等于 $\epsilon$，故这一部分的概率至多为 $(1-e^{-\epsilon/(at)})^2=O(\epsilon^2)$。因此除以 $\epsilon$ 后极限为 $e^{-\rho}\rho/(at)$。零点本身还有质量 $e^{-\rho}$，这与所求的零点右侧小区间的增长率是两个不同的数据。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**解 7.1。** 原分布下，根没有子代的概率为 $1/2$；有两个子代时，分别独立地有零或两个子代，所以 $Z_2=0,2,4$ 的概率为 $1/2+(1/2)(1/4)=5/8,\ (1/2)(1/2)=1/4,\ (1/2)(1/4)=1/8$。按 $Z_2$ 加权后，$0$ 的质量为零，$2$ 与 $4$ 的概率各为 $1/2$，均值 $3$。另按脊柱构造，$\widehat p_2=1$。第 1 代中标记的顶点必给出两个第 2 代顶点，另一个非标记顶点仍按原分布给出 $0$ 或 $2$ 个，故同样得到 $2$ 与 $4$ 各半。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**解 7.2。** 记 $u=u_{n-1}$。根有一个子代时存活概率为 $u$，有两个子代时为 $2u-u^2$，没有子代时为零。故 $u_n=\frac12u+\frac14(2u-u^2)=u-u^2/4>0$，给定存活后的三个概率依次为
+$$
+0,\qquad\frac{2}{4-u},\qquad\frac{2-u}{4-u}.
+$$
+由于 $u_{n-1}\to0$，极限为 $(0,1/2,1/2)$，恰是 $(0\cdot p_0,1\cdot p_1,2\cdot p_2)$。在 $n=1$ 时，$u_0=1$，这个公式也给出正常的条件概率 $2/3$ 与 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**解 7.3。** 给定前缀后，定理 7.3 说明每个第 $\ell$ 代顶点都同样可能是标记端点。端点使第一条边通过第 $j$ 个子代，当且仅当它在该子代的后裔中，故条件概率为 $d_j/\sum_i d_i$。分母是正的，因为脊柱分布下所有代都非空。刚生成根的子代数时还没有看到后续形状，此时按构造是均匀选子代；额外条件于已完成的前缀后，会按各分支在所看的这一代的大小重新加权。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**解 7.4。** 在原分布下给定 $\mathcal F_r$，第 $n$ 代人数由 $Z_r$ 棵独立的单根树经过 $n-r$ 代所得，故
+$$
+\mathbb E[Z_n^2\mid\mathcal F_r]=Z_r^2+Z_r(n-r)\sigma^2.
+$$
+对任意 $A\in\mathcal F_r$，按第 $n$ 代人数加权，
+$$
+\widehat{\mathbb E}[\mathbf 1_A Z_n]
+=\mathbb E[\mathbf 1_A Z_n^2]
+=\mathbb E[\mathbf 1_A Z_r\{Z_r+(n-r)\sigma^2\}]
+=\widehat{\mathbb E}[\mathbf 1_A\{Z_r+(n-r)\sigma^2\}].
+$$
+第一、末等号在各自有限深度用（7.1），非有界量借截断扩张。取条件期望即得结论。因此 $M_r=Z_r-r\sigma^2$ 在 $\widehat{\mathbb P}$ 下是关于 $\mathcal F_r$ 的可积鞅，$M_0=1$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**解 7.5。** 对 $x\ge0$，分部积分给出尾概率 $e^{-x/a}(1+x/a)$。若 $Y_1,Y_2$ 是独立的均值为 $a$ 的指数变量，它们的卷积密度在 $x>0$ 处为
+$$
+\int_0^x a^{-1}e^{-y/a}\,a^{-1}e^{-(x-y)/a}\,dy
+=\frac{x}{a^2}e^{-x/a},
+$$
+在 $x\le0$ 处为零，恰为（7.3）。因此 $\lambda\ge0$ 时的 Laplace 变换是 $(1+a\lambda)^{-2}$，均值是 $2a=\sigma^2$。命题 7.4 给 $\widehat{\mathbb E}Z_n/n=1/n+\sigma^2$，确实有相同极限。
+
+</div>

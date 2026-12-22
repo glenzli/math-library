@@ -11,6 +11,8 @@
 3. [三盏原色为什么不能配出所有颜色](03_gamut_convex_mixtures.md)
 4. [为什么黑白各一半不是代码正中间](04_srgb_encoding_and_linear_light.md)
 5. [相对于哪一个白：CIELAB 与色差](05_cielab_reference_white_and_colour_distance.md)
+6. [换灯的三个读数，何时真能由旧读数算出](06_relighting_factorization_and_metamer_error.md)
+7. [只有三个旧读数，新颜色还能落在哪些位置](07_reflectance_fibres_and_sharp_channel_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-前三章把光谱、色度与原色的可配范围分开。第四章辨认线性光与数字编码；第五章在固定参考白下构造 CIELAB，说明它的可逆范围及色差度量。
+前三章把光谱、色度与原色的可配范围分开。第四章辨认线性光与数字编码；第五章在固定参考白下构造 CIELAB，说明它的可逆范围及色差度量。第六章用最小列依赖分类可精确换灯的照明倍数，并给出球模型的最坏误差；第七章在有界反射率集合上求给定读数的新通道范围。

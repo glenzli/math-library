@@ -602,3 +602,106 @@ $$
 又 $h_P(u,a)=h_K(u)+|a|$。若 $(u,a)$ 在极体，则 $|a|\le1$；若 $|a|<1$，由正齐次性有 $u/(1-|a|)\in K^\circ$。当 $a\ne0$ 时，可将 $(u,a)$ 写成底面点 $(u/(1-|a|),0)$ 与同侧尖顶 $(0,0,\operatorname{sgn} a)$ 的凸组合，尖顶权重为 $|a|$；当 $a=0$ 时它已经在底面上。若 $|a|=1$，因 $0$ 是 $K$ 的内点，$h_K(u)\ge r\|u\|$ 对某个 $r>0$ 成立，故只能有 $u=0$。底面点与两个尖顶都满足极体不等式，凸性给出反向包含，因而恰得到双锥。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解。** 设 $A=(\prod_i a_i)^{1/d}$、$B=(\prod_i b_i)^{1/d}$，$M=(1-\lambda)A+\lambda B$。盒子组合后第 $i$ 个边长为 $(1-\lambda)a_i+\lambda b_i=M((1-\theta)a_i/A+\theta b_i/B)$，其中 $\theta=\lambda B/M$。加权算术—几何平均给出
+$$
+(1-\theta)a_i/A+\theta b_i/B\ge(a_i/A)^{1-\theta}(b_i/B)^\theta.
+$$
+两边对 $i$ 连乘，右边为 $1$，从而组合体积的 $d$ 次方根至少为 $M$。当 $0<\lambda<1$ 时，每项的等号条件恰为 $a_i/A=b_i/B$，且各项正，整体等号当且仅当所有这些条件同时成立，也就是盒子的对应边长具有同一个比例。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解。** 该锥体为底面和尖端的凸包。在 $0\le s\le h$，点可按权重 $s/h$ 从底面走向尖端，所以截面为 $(1-s/h)L+(s/h)\{p\}$（只写横向坐标）。其 $(d-1)$ 维体积是 $(1-s/h)^{d-1}\operatorname{vol}_{d-1}(L)$。再按高度积分：
+$$
+\operatorname{vol}_d(K)
+=\operatorname{vol}_{d-1}(L)\int_0^h(1-s/h)^{d-1}\,ds
+=\frac{h}{d}\operatorname{vol}_{d-1}(L).
+$$
+改变 $p$ 只是在每个高度横向平移切片，故不改变任何截面体积，也不改变总体积。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解。** 组合是 $[0,1-\lambda]\times[0,\lambda]$，面积为 $\lambda(1-\lambda)$。式 (10.3) 的右边为零；左边是面积的平方根，$0<\lambda<1$ 时严格正，端点取等号。若改取 $L=[0,2]\times\{0\}$，与 $K$ 同一直线，组合仍是这条直线内的线段，面积处处为零，于是任意权重等号成立。维数不足的情形不能凭满维盒子的等号条件来判断。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解。** 令 $m=d-1\ge1$。由式 (10.1) 和 $m$ 维的式 (10.3)，
+$$
+a((1-\lambda)s_0+\lambda s_1)^{1/m}
+\ge (1-\lambda)a(s_0)^{1/m}+\lambda a(s_1)^{1/m}
+\ge a(s_0)^{(1-\lambda)/m}a(s_1)^{\lambda/m}.
+$$
+最后用加权算术—几何平均；两边取 $m$ 次方即得所求。单位球在 $|s|<1$ 的截面是半径 $\sqrt{1-s^2}$ 的 $(d-1)$ 维球，所以 $a(s)=\kappa_m(1-s^2)^{m/2}$。对应的根为 $\kappa_m^{1/m}\sqrt{1-s^2}$，其二阶导数是 $-\kappa_m^{1/m}(1-s^2)^{-3/2}<0$，故凹。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解。** 若 $0<r<R$，沿 $0,R$ 之间的线段对凹函数 $\Phi_K$ 取权重 $r/R$，得
+$$
+\Phi_K(r)-\Phi_K(0)\ge (r/R)(\Phi_K(R)-\Phi_K(0)).
+$$
+除以 $r$ 即知差商不增。取 $x\in K$，并选 $D$ 使 $K\subset x+DB_d$，则 $x+rB_d\subset K+rB_d\subset x+(r+D)B_d$。两边体积的根分别为 $r\kappa_d^{1/d}$ 与 $(r+D)\kappa_d^{1/d}$，所以 $\Phi_K(r)/r\to\kappa_d^{1/d}$；减去趋零的 $\Phi_K(0)/r$ 不影响极限。对半径为 $a$ 的球，$\Phi_K(r)=\kappa_d^{1/d}(a+r)$，每个差商都等于 $\kappa_d^{1/d}$。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解。** 投影在原长方形内部的点恰贡献原面积 $ab$。投影在四条开边上的新增块是边长乘厚度 $r$ 的条带，总面积 $2(a+b)r$。四个顶点的外法锥为四个四分之一圆，合计面积 $\pi r^2$。因此
+$$
+\operatorname{area}(P+rB_2)=ab+2(a+b)r+\pi r^2.
+$$
+当 $b\downarrow0$，外平行集可取为递减地趋于线段外平行集，面积趋于 $2ar+\pi r^2$。对线段直接核对：两侧组成 $a$ 乘 $2r$ 的长方形，两端是两个半圆，给出相同结果。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解。** 内部体积为 $abc$。六个面贡献底为各面、厚为 $r$ 的长方体，总为 $2(ab+bc+ca)r$。每条棱的正交法平面内有一个四分之一半径 $r$ 的圆盘，按棱长伸出。长度 $a,b,c$ 的棱各四条，总贡献 $\pi(a+b+c)r^2$。八个顶点的法区各为八分之一球，合为 $4\pi r^3/3$。各块的投影相对面不交，所以
+$$
+\operatorname{vol}_3(P+rB_3)=abc+2(ab+bc+ca)r+\pi(a+b+c)r^2+\frac{4\pi}{3}r^3 .
+$$
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解。** 在顶点 $v$，指向相邻顶点的单位向量 $e_1,e_2$ 夹角为 $\alpha_v\in(0,\pi)$。由两边的支撑半平面，所有 $y-v$ 都在这两条内向边射线张成的凸角内。因此 $u$ 是外法向当且仅当 $u\cdot e_1,u\cdot e_2$ 都不大于零：必要性来自相邻边，充分性来自非负线性组合。单位圆上的两个闭半圆方向区间相交成弧长 $\pi-\alpha_v$ 的外角。乘在 $r^2$ 上的顶点法区面积就是半径一的扇形面积 $(\pi-\alpha_v)/2$。所以 $c_2(P)=\tfrac12\sum_v(\pi-\alpha_v)$，而定理 11.2 给 $c_2(P)=\kappa_2=\pi$，故这些角的和为 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解。** 记 $\delta_\ell=d_{\rm H}(K_\ell,K)\to0$。按第四章 Hausdorff 距离与加球的对应，对每个固定 $r>0$，当 $\delta_\ell<r$ 时有
+$$
+K+(r-\delta_\ell)B_d
+ \subset K_\ell+rB_d
+ \subset K+(r+\delta_\ell)B_d .
+$$
+例如第一包含由 $K\subset K_\ell+\delta_\ell B_d$ 得到。由定理 11.2，左右两端体积是 $K$ 的平行体积多项式在 $r-\delta_\ell$ 与 $r+\delta_\ell$ 的值，均趋于其在 $r$ 的值。故中间体积也收敛。在 $d+1$ 个不同的正半径上同时利用此点，再乘固定 Vandermonde 逆矩阵，得全部系数收敛；没有用到内球或满维假设。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解。** 令 $q(r)=A+P_0r+\pi r^2$。两次求导得到
+$$
+\frac{d^2}{dr^2}\sqrt{q(r)}
+=\frac{2q(r)q''(r)-(q'(r))^2}{4q(r)^{3/2}}
+=\frac{4\pi A-P_0^2}{4q(r)^{3/2}}.
+$$
+因为 $A>0$，分母恒正，故对 $r\ge0$ 凹等价于 $P_0^2\ge4\pi A$。非退化长方形的 $A=ab$、$P_0=2(a+b)$，而 $4(a+b)^2\ge16ab>4\pi ab$（单位圆面积严格小于外接正方形的面积 $4$），所以不能取等号。
+
+</div>

@@ -44,6 +44,16 @@
       "title": "第六章　布朗运动的首达与最优停止阈值"
     },
     {
+      "id": "bounded-brownian-concave-envelope",
+      "file": "07_bounded_brownian_concave_envelope.md",
+      "title": "第七章　有界布朗观测的最小凹上包络"
+    },
+    {
+      "id": "brownian-running-cost-and-two-sided-thresholds",
+      "file": "08_brownian_running_cost_and_two_sided_thresholds.md",
+      "title": "第八章　观察有成本：凹包络与双侧停止阈值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

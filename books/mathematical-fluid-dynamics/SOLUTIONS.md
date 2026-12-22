@@ -418,3 +418,116 @@ $$
 其中一维范数按归一化长度取，和把该函数看成只依赖 $y$ 的二维范数相同。为检查指数是否可以提高，令 $F_n(y)=\sqrt2\sin(ny)/n$、$\nu_n=1/n^2$。此时 $\|F_n'\|_2=1$，而在 $t=1$ 的差等于 $(1-e^{-1})/n=(1-e^{-1})\sqrt{\nu_n}$。若有一个对全部这些初态统一的 $o(\sqrt\nu)$ 上界，除以 $\sqrt{\nu_n}$ 后理应趋于零，与恒为 $1-e^{-1}$ 矛盾。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**解 6.1。** 矩阵乘法给 $\sigma\mathbf n=(-1/5,2/5)$。用给出的正交单位方向投影，法向标量是 $(-3+8)/25=1/5$，切向标量是 $(4+6)/25=2/5$。法向翻转后，牵引力向量为 $-\sigma\mathbf n$，在保持不变的切向 $\mathbf e$ 上的分量变成 $-2/5$；在**新的法向** $-\mathbf n$ 上的标量仍为 $1/5$，因为力与投影方向同时翻转。法向投影向量本身也翻转。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**解 6.2。** 速度为零，黏性应力消失。局部静力平衡为 $-\nabla p+(0,-g\rho(y))=0$，故 $p'(y)=-g\rho(y)$。从高度 $y$ 积到 $H$，得到 $p(y)=p(H)+g\int_y^H\rho(s)\,ds$。底面的外法向为 $(0,-1)$，所以流体受到的单位面积力是 $-p(0)(0,-1)=(0,p(0))$。在所给 $p(H)\ge0$、$\rho>0$、$H>0$ 下，这股力指向上方。它不是杯底所受的力，后者方向相反。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**解 6.3。** 按（6.2），给定剪切时 $S(A)_{12}=2\mu(1/2)=\mu$，故 $\mu=2$。若 $A=I$，则 $S(A)=(4+3\lambda)I=9I$，所以 $\lambda=5/3$、$\zeta=\lambda+2\mu/3=3$。对 $A=\operatorname{diag}(2,-1,0)$ 有 $|A|^2=5$ 与 $\operatorname{tr}A=1$，故
+$$
+S(A):A=2\mu|A|^2+\lambda(\operatorname{tr}A)^2=20+\frac53=\frac{65}3.
+$$
+也可由 $|A_0|^2=5-1/3=14/3$ 代回（6.3）核对。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**解 6.4。** 切应力为 $\tau_{12}=\mu(y)w'(y)$，因输运项、压强梯度、体力均为零，局部动量方程第一分量为 $(\mu w')'=0$。设恒定切应力为 $s_*$，则
+$$
+w(y)=s_*\int_0^y\frac{du}{\mu(u)}=\frac{s_*H}{\mu_0}\log(1+y/H).
+$$
+由 $w(H)=U$ 得 $s_*=\mu_0 U/(H\log 2)$，故 $w(y)=U\log(1+y/H)/\log 2$。对于 $U\ne0$，它不是直线，因为黏度变大处要由更小的速度梯度维持同一切应力。若写 $\mu w''=0$，就漏了 $\mu'w'$，会错误地一般给出直线。$U=0$ 的零解两种写法恰好一致，但不能据此更换方程。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**解 6.5。** 对第 $i$ 分量用乘积法则：
+$$
+\partial_t(\rho u_i)+\sum_j\partial_j(\rho u_i u_j)
+=\rho(\partial_t u_i+\mathbf u\cdot\nabla u_i)
++u_i\bigl(\partial_t\rho+\operatorname{div}(\rho\mathbf u)\bigr).
+$$
+括号由连续性方程为零，得到所需保守形式。给定空间常速度 $\mathbf u=U(t)\mathbf e_1$，散度、空间黏性项及输运项都为零，而 $\mathrm D_t\mathbf u=U'(t)\mathbf e_1$。取 $p(t,\mathbf x)=-\rho_0 U'(t)x_1+p_0(t)$，则 $-\nabla p=\rho_0 U'(t)\mathbf e_1$，故满足（6.4）。任意时间函数 $p_0$ 不影响压力梯度；若要求空间周期且 $U'$ 不为零，上述线性压力就不能直接使用。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**解 7.1。** $\mu w''=0$，边值 $w(0)=0,w(H)=U$，故 $w(y)=Uy/H$。上壁外法向向上，切向牵引力为 $\mu U/H$；上壁的流体速度为 $U$，所以每周期得到的功率为 $L\mu U^2/H$。底壁速度为零，不做功。体耗散是
+$$
+2\mu L\int_0^H |D(\mathbf u)|^2\,dy
+=\mu L\int_0^H |w'|^2\,dy
+=\frac{L\mu U^2}{H},
+$$
+其中两个相同的非对角分量都是 $w'/2$。这虽然也是无相对滑移，但不同于第 7.2 节的固定无滑移壁面：移动壁面可以输入机械功。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**解 7.2。** 记 $\ell_0=\mu/\kappa_0$、$\ell_H=\mu/\kappa_H$，速度写作 $w(y)=-Gy^2/(2\mu)+Ay+B$。下壁条件为 $w(0)=\ell_0w'(0)$，故 $B=\ell_0 A$；上壁为 $w(H)=-\ell_Hw'(H)$，代入得
+$$
+A=\frac{G}{\mu}\frac{H^2/2+\ell_H H}{H+\ell_0+\ell_H},\qquad
+w(y)=-\frac{G}{2\mu}y^2+A(y+\ell_0).
+$$
+$G>0$ 时抛物线严格向下，唯一最大值在 $y_*=\mu A/G=(H^2/2+\ell_HH)/(H+\ell_0+\ell_H)$。分子正，且 $H$ 乘分母再减分子等于 $H^2/2+H\ell_0>0$，故 $0<y_*<H$。增大 $\ell_0$ 只会增大分母，最大流速位置向下板靠近。若两壁滑移长度相同，代入得 $y_*=H/2$，回到对称结果。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**解 7.3。** 由（7.3），体力输入为
+$$
+LG\mathcal Q=LG^2\left(\frac{H^3}{12\mu}+\frac{H^2}{2\kappa}\right).
+$$
+梯度为 $w'(y)=G(H-2y)/(2\mu)$，故体内耗散
+$$
+\mu L\int_0^H(w')^2\,dy=\frac{LG^2H^3}{12\mu}.
+$$
+上下壁速度都为 $GH/(2\kappa)$，所以两壁总耗散为 $2\kappa L(GH/(2\kappa))^2=LG^2H^2/(2\kappa)$。两项相加正好等于输入。增大滑移长度后体内耗散不变；在相同体力下速度整体增加，额外输入恰通过把更多功耗在壁面上而平衡。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**解 7.4。** 梯度为常反对称矩阵，故散度为零、$D(\mathbf u)=0$、$\Delta\mathbf u=0$。在外法向 $(x,y)/R$ 的圆周，$\mathbf u\cdot\mathbf n=0$，黏性切向力也为零。输运项为 $-\omega^2(x,y)$，所以取 $p=\rho_0\omega^2(x^2+y^2)/2+p_0$ 得 $\rho_0(\mathbf u\cdot\nabla)\mathbf u=-\nabla p$，是无体力的稳态解。极坐标积分得到
+$$
+E=\tfrac12\rho_0\omega^2\int_0^{2\pi}\int_0^R r^3\,dr\,d\theta
+=\frac{\pi\rho_0\omega^2R^4}{4}.
+$$
+能量不衰减；边界切向速度大小是 $|\omega|R>0$，所以不满足固定壁面的无滑移。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**解 7.5。** 用 Cauchy–Schwarz、Poincaré 及 Young，
+$$
+\int_\Omega\mathbf f\cdot\mathbf u
+\le F C_P\|\nabla\mathbf u\|_2
+\le\frac\mu2\|\nabla\mathbf u\|_2^2+\frac{C_P^2}{2\mu}F^2 .
+$$
+按命题 7.2，完整体耗散是 $\mu\|\nabla\mathbf u\|_2^2$，故能量式还保留它的一半。用 $\|\nabla\mathbf u\|_2^2\ge2E/(\rho_0 C_P^2)$ 得 $E'+aE\le(C_P^2/(2\mu))F^2$，其中 $a=\mu/(\rho_0 C_P^2)$。乘 $e^{at}$ 后从 $t_0$ 积到 $t$，
+$$
+E(t)\le e^{-a(t-t_0)}E(t_0)
++\frac{C_P^2}{2\mu}\int_{t_0}^t e^{-a(t-s)}F(s)^2\,ds .
+$$
+这里只知体力的模，估计并未假定体力每时刻的功率都为正。
+
+</div>

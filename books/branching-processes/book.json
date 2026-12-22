@@ -39,6 +39,16 @@
       "title": "第五章　分支有多种类型，哪条家系会延续"
     },
     {
+      "id": "many-ancestor-compound-poisson-limits",
+      "file": "06_many_ancestor_compound_poisson_limits.md",
+      "title": "第六章　许多棵临界家系加起来，为什么只剩几棵大树"
+    },
+    {
+      "id": "critical-size-biased-spine",
+      "file": "07_critical_size_biased_spine.md",
+      "title": "第七章　只看最终活得很久的树，根附近会长成什么样"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

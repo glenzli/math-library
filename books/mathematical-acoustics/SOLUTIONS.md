@@ -390,3 +390,105 @@ $$
 低频附加长度为 $\delta_0=4L/\pi$，给出的近似为 $\omega_{\mathrm{low}}=c\pi/[2(L+4L/\pi)]$。其与精确基频的比为 $2/(1+4/\pi)<1$。这里真实相位对应的是 $\delta_{\omega_1}=L$，小于 $\delta_0$，因此把低频附加长度固定采用会把有效管长估大。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 写 $J=\begin{pmatrix}0&Z\\1/Z&0\end{pmatrix}$，则 $T(Z,\theta)=\cos\theta\,I-i\sin\theta\,J$，且 $J^2=I$。两矩阵相乘后，$I$ 与 $-iJ$ 的系数分别为角和的余弦与正弦，故得到 $T(Z,\theta_1+\theta_2)$。右行波上 $P=ZQ$，状态是 $J$ 的 $+1$ 特征方向，乘子为 $\cos\theta-i\sin\theta=e^{-i\theta}$。左行波上 $P=-ZQ$，是 $-1$ 特征方向，乘子为 $e^{i\theta}$。在使用 $e^{i\omega t}$ 的约定下，这两个符号恰对应向右和向左传播。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 式 (6.2) 在四分之一波时给输入阻抗 $Z^2/(3Z)=Z/3$，在半波时给 $3Z$。四分之一波时，由右端反传得 $Q_{\mathrm l}=i(Z_{\mathrm L}/Z)Q_{\mathrm r}=3iQ_{\mathrm r}$。左端平均功率为
+$$
+\tfrac12(Z/3)|Q_{\mathrm l}|^2
+=\tfrac12(Z/3)\cdot9|Q_{\mathrm r}|^2
+=\tfrac12(3Z)|Q_{\mathrm r}|^2,
+$$
+与右端相等。阻抗在左端变小并不代表有功率在管段内部被消耗，因为同一负载下左右的体积流量幅值不同。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 令 $\theta=\omega\ell/c$。式 (6.4) 在 $0<\theta<\pi/2$ 变为 $\tan^2\theta=1/4$，故 $\omega_1=(c/\ell)\arctan(1/2)$。交换两段后为 $\tan^2\theta=4$，所以 $\widetilde\omega_1=(c/\ell)\arctan2$。均匀管的第一角频率是 $(c/\ell)\pi/4$，处在这两数之间。因为 $\arctan(1/2)+\arctan2=\pi/2$，两频率之和等于 $(c/\ell)\pi/2$，即均匀值的两倍。这里的比较依赖两段传播时间相等。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 左端压力为零，只能以 $(0,Q_0)^{\mathsf T}$ 出发，$Q_0\ne0$。右端压力等于 $(T_2T_1)_{12}Q_0=-i(Z_1+Z_2)\sin\theta\cos\theta\,Q_0$，故第 $n$ 个正根为 $\theta=n\pi/2$（$n\ge1$），即 $\omega_n=n\pi c/(2\ell)$。中间状态由第一段给出
+$$
+(P,Q)=(-iZ_1\sin\theta\,Q_0,\ \cos\theta\,Q_0).
+$$
+第一根 $\theta=\pi/2$ 时流量为零而压力不为零，是流量节点；第二根 $\theta=\pi$ 时压力为零而流量不为零，是压力节点。总频率在此边界组合下不随阻抗比改变，不代表每个模态的流量、压力幅度都不变。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 代入式 (6.2)，
+$$
+Z_{\mathrm{in}}=i\frac{X\cos\theta+Z\sin\theta}{\cos\theta-(X/Z)\sin\theta}.
+$$
+分式的分子、分母在抽掉前面的 $i$ 后都是实数，故分母非零时输入阻抗纯虚。取 $X=Z$、$\theta=\pi/4$，分母为零、分子非零，输入端关系为 $Q_{\mathrm l}=0$，相当于刚性。无论以右端纯虚负载或左端零流量计算 $\operatorname{Re}(P\overline Q)/2$，功率均为零。管内可以存储声能，但该条件没有造成平均损失。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 原胞元矩阵 $M=M_2M_1$，从接头开始先走第二段、再走下一格的第一段，故新矩阵为
+$$
+M_1M_2=M_1(M_2M_1)M_1^{-1}.
+$$
+共轭矩阵是 $M_1$，所以特征值、迹和行列式不变。但只有一格的左刚右泄管，左端可取的初始状态必须在 $Q=0$ 的轴上，右端状态必须在 $P=0$ 的轴上。这两个轴一般不会在共轭变换下同时保持，因此驻波用的是矩阵的具体元素而非迹。第六章的两等长段交换例已经给出不同的第一角频率。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** $g=(4+1/4)/2=17/8$，于是 $2/(1+g)=16/25$。在 $[0,\pi]$，间隙为
+$$
+\arcsin(4/5)<\theta<\pi-\arcsin(4/5).
+$$
+在 $\theta=\pi/2$ 时，$M=\operatorname{diag}(-4,-1/4)$。正向衰减方向是状态 $Y=(0,iQ)^{\mathsf T}$ 的轴，即各个同相位格点上压力为零；这并不意味着胞元内部压力处处为零。单格幅值模乘 $1/4$，所以指数率为 $\log4/d$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 将 $\sin\theta=4/5$ 代入 $\Delta=1-(25/8)\sin^2\theta$ 得 $\Delta=-1$。此时 $M_{12}=-(Z_1+Z_2)\cos\theta\sin\theta=-12(Z_1+Z_2)/25\ne0$，故 $M\ne-I$。由 Cayley–Hamilton，$N:=M+I$ 非零而 $N^2=0$。对两个维度来说，这样的 $N$ 秩为 $1$，核也恰一维。分解 $M=-(I-N)$ 得
+$$
+M^n=(-1)^n(I-nN).
+$$
+在 $\ker N$ 中的状态只交替变号，其他状态因 $NY\ne0$ 而有线性项，不能把两个方向都当作传播通道。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 对 $N$ 格，式 (7.4) 给 $a=(-4)^N$。当 $N=1$，式 (7.5) 给 $r=-15/17$、$t=-8/17$，两端阻抗相同故反射功率比为 $225/289$、透射功率比为 $64/289$，相加恰为 $1$。对任意 $N$，
+$$
+|t_N|=\frac{2\cdot4^{-N}}{1+4^{-2N}},
+\qquad
+\frac{|t_{N+1}|}{|t_N|}
+=\frac14\frac{1+4^{-2N}}{1+4^{-2N-2}}\longrightarrow\frac14.
+$$
+所以透射压力模的长链衰减因子与胞元的衰减根的模一致。这里不是在说每增加一格恰损失固定的功率比例，前后端反射的影响体现在分母中。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 若两阻抗相同，则 $g=1$、$\Delta=\cos(\theta_1+\theta_2)$，所以 $|\Delta|\le1$。若两阻抗不同，$g>1$。在 $\omega=\pi/(\tau_1+\tau_2)$ 时，$\theta_1+\theta_2=\pi$ 且两相位都在 $(0,\pi)$，所以
+$$
+\Delta=\cos(\theta_1+\theta_2)-(g-1)\sin\theta_1\sin\theta_2
+=-1-(g-1)\sin\theta_1\sin\theta_2<-1.
+$$
+迹随频率连续，且此处是严格不等式，故有一个含该频率的开区间仍满足 $\Delta<-1$，即存在开间隙。这里没有假定两段传播时间相等。
+
+</div>

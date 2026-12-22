@@ -39,6 +39,16 @@
       "title": "第五章　回声何时衰减，管口何时只改相位"
     },
     {
+      "id": "pipe-transfer-matrices-and-coupled-modes",
+      "file": "06_pipe_transfer_matrices_and_coupled_modes.md",
+      "title": "第六章　把两段声管接起来：传递矩阵与驻波"
+    },
+    {
+      "id": "periodic-pipe-cells-and-bloch-bands",
+      "file": "07_periodic_pipe_cells_and_bloch_bands.md",
+      "title": "第七章　重复的声管接头，为什么会选出通带和间隙"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

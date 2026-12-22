@@ -39,6 +39,16 @@
       "title": "第五章　三轴刚体的相图、分界轨道与周期"
     },
     {
+      "id": "rigid-body-reconstruction-and-solid-angle",
+      "file": "06_rigid_body_reconstruction_and_solid_angle.md",
+      "title": "第六章　体动量绕一圈，空间中的刚体转了多少"
+    },
+    {
+      "id": "heavy-symmetric-top-and-effective-potential",
+      "file": "07_heavy_symmetric_top_and_effective_potential.md",
+      "title": "第七章　重对称陀螺：倾角为什么只在两道坎之间动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

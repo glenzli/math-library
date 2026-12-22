@@ -20,6 +20,8 @@
 11. [全幺模矩阵、图拟阵与余图拟阵](11_totally_unimodular_graphic_and_cographic_matroids.md)
 12. [独立集、基与秩不等式](12_independence_and_base_polytopes.md)
 13. [最大权基的面与单元素交换](13_base_polytope_faces_and_exchange.md)
+14. [拟阵交、最短增广路与极小极大证书](14_matroid_intersection_and_exchange_paths.md)
+15. [拟阵并、边集分配与生成树打包](15_matroid_union_and_spanning_tree_packing.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -28,3 +30,5 @@
 各章从所需先修与可检验的例子出发。
 
 第八章按基的内、外活动分解 Tutte 多项式；第九章刻画闭集格，并用几何格的原子重构简单拟阵。第十章说明对偶怎样由矩阵的核给出、可表示性何时受底域限制；第十一章用全幺模矩阵讨论图拟阵与余图拟阵。第十二、十三章从贪心给出秩不等式的凸包刻画，再用删收和交换说明最大权面、棱和仿射维数。后续可研究更多正则拟阵与其他表示类型。
+
+第十四章用最短交换路径增广共同独立集，并从不可达顶点得到极小极大证书。第十五章将彩色副本的交转成拟阵并，进而给出森林分配与边不交生成树的判据。

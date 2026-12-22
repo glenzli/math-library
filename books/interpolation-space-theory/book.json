@@ -49,6 +49,16 @@
       "title": "第七章　沿着复条带插出一个强型估计"
     },
     {
+      "id": "weighted-hilbert-k-functional-and-reiteration",
+      "file": "08_weighted_hilbert_k_functional_and_reiteration.md",
+      "title": "第八章　加权 Hilbert 空间：把中间刻度算出来"
+    },
+    {
+      "id": "dyadic-fourier-blocks-and-heat-smoothing",
+      "file": "09_dyadic_fourier_blocks_and_heat_smoothing.md",
+      "title": "第九章　把频率分箱：实插值的 q 指标与热平滑"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

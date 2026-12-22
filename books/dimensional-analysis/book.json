@@ -39,6 +39,16 @@
       "title": "第五章　扩散趋弱时，为什么梯度反而变大"
     },
     {
+      "id": "variable-drift-outflow-and-uniform-layers",
+      "file": "06_variable_drift_outflow_and_uniform_layers.md",
+      "title": "第六章　流速不均匀时，哪个速度决定出口层"
+    },
+    {
+      "id": "degenerate-drift-and-turning-point-layers",
+      "file": "07_degenerate_drift_and_turning_point_layers.md",
+      "title": "第七章　出口减速到零，薄层会变多厚"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

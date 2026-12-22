@@ -59,6 +59,16 @@
       "title": "第九章　对偶面格与顶点图形"
     },
     {
+      "id": "brunn-minkowski-by-slices",
+      "file": "10_brunn_minkowski_by_slices.md",
+      "title": "第十章　把截面对齐，体积的几次方根就变成凹的"
+    },
+    {
+      "id": "steiner-parallel-volumes-and-isoperimetry",
+      "file": "11_steiner_parallel_volumes_and_isoperimetry.md",
+      "title": "第十一章　给凸体包一层，如何从体积读出表面积"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

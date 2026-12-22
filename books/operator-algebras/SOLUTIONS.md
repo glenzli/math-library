@@ -665,3 +665,97 @@ $$
 矛盾。这里“对每条 $x$ 选一个 $A$”没有推出“对两条基向量选同一个 $A$”，正说明定理需要把有限向量族组成直和里的一条向量来约束共同近似元。这个线性空间并非含幺星子代数：$I$ 不在其中，且 $\operatorname{diag}(1,-1)$ 的平方是 $I$，所以它也不闭于相乘。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** $\mathcal B$ 由两个正交投影 $P,I-P$ 张成。前块的迹为 $1+5=6$，秩为 $2$，后块的迹为 $4$，秩为 $1$。所以由 (9.2)，$E_{\mathcal B}(A)=\operatorname{diag}(3,3,4)$。第四章的块对角压缩给 $\begin{pmatrix}1&2&0\\2&5&0\\0&0&4\end{pmatrix}$。两者都删除了跨块的 $3$；块对角压缩仍保留前块的 $2$ 和两个不同的对角元 $1,5$，而 $E_{\mathcal B}$ 只保留前块的平均值 $3$，因为 $\mathcal B$ 不能区分前块内的方向。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 因 $E_{\mathcal B}(A)\in\mathcal B\subseteq\mathcal C$，$E_{\mathcal C}E_{\mathcal B}=E_{\mathcal B}$。取迹内积伴随，再得 $E_{\mathcal B}E_{\mathcal C}=E_{\mathcal B}$。以两个块的单位投影作为 (9.2) 的 $P_j$，对给出的矩阵，投到 $\mathcal B$ 得 $(4/2)I_2\oplus(3/3)I_3=2I_2\oplus I_3$。投到全体标量矩阵只保普通迹 $4+3=7$，故为 $(7/5)I_5$。这不是两个块均值的算术平均 $3/2$：两个块的大小不同，必须按秩加权。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** $F$ 的两列编号相差 $k$ 时，内积为 $n^{-1}\sum_{a=0}^{n-1}\omega^{ak}$；若相同为 $1$，否则为 $0$（几何级数），故 $F$ 酉。新基向量与每个标准基向量的内积模平方都为 $1/n$，所以例 9.3 适用：若 $\mathcal C=F\mathcal B F^*$，就有 $E_{\mathcal C}E_{\mathcal B}(A)=\tau_n(A)I$。这一复合是自伴投影，故反次序也相同。若 $A$ 属于交，复合应固定它，于是 $A=\tau_n(A)I$；反之任何标量矩阵在交里。因此交为 $\mathbb C I$，两个期待交换。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** $I,Z,H$ 都有迹二范数 $1$，$Z,H$ 的迹为零，且 $\tau_2(ZH)=\cos\theta$。记 $\gamma=\cos\theta$。于是
+$$
+E_{\mathcal B}E_{\mathcal C}(A)=\tau_2(A)I+\gamma\,\tau_2(HA)Z.
+$$
+复合再作用在 $Z$ 上，先由 $E_{\mathcal C}$ 送到 $\gamma H$，再送到 $\gamma^2 Z$，故
+$$
+(E_{\mathcal B}E_{\mathcal C})^m(A)=\tau_2(A)I+\gamma^{2m-1}\tau_2(HA)Z.
+$$
+对 $A=H$，正次序给 $\gamma Z$，反次序给 $\gamma^2 H$；因 $0<\gamma<1$ 且 $H,Z$ 不是同一条线，它们不同。每多交替一轮，非共同方向的系数乘 $\gamma^2$；共同方向为标量，一直不变。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 若 $(PQ)^m=R$，左右各乘 $Q$，利用 $Q^2=Q$ 和 $QRQ=R$，得到 $S^m=(QPQ)^m=R$。$S$ 自伴且所有特征值在 $[0,1]$；其 $1$ 特征空间已知为 $\operatorname{ran}R$。其他特征值的 $m$ 次方必须为零，故也全为零，从而 $S=R$。对任意 $A$，
+$$
+\|PQA\|_2^2=\langle A,SA\rangle_2=\|RA\|_2^2.
+$$
+又 $RPQ=R$（因为 $RP=RQ=R$），所以 $PQA$ 在共同空间上的正交投影是 $RA$。两者范数相等，说明垂直分量为零，故 $PQA=RA$。对任意 $A$ 成立，所以 $PQ=R$。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 题解。** 取 $A=E_{12}$，$\Phi(A)=0$，而 $\Phi(A^*A)=\Phi(E_{22})=0$、$\Phi(AA^*)=\Phi(E_{11})=1$，所以只有第一条等式成立。压缩的等距像是 $\mathbb C e_1$，定理 10.2 要求 $A$ 与 $E_{11}$ 交换，即 $A$ 的两个非对角元都必须为零。反过来，任意对角矩阵都与 $E_{11}$ 交换，故完整乘法域正是对角代数。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 题解。** $X,Y$ 都是自伴酉矩阵，其相对酉矩阵 $YX=-i\operatorname{diag}(1,-1)$ 有两个不同特征值。按例 10.3，乘法域是其交换子，即所有对角矩阵。直接乘开也可见
+$$
+\Phi\begin{pmatrix}a&b\\c&d\end{pmatrix}
+=\begin{pmatrix}d&0\\0&a\end{pmatrix}.
+$$
+于是它在乘法域上交换两个对角坐标，并非恒等。要被固定，矩阵必须对角且 $a=d$，所以固定代数是 $\mathbb C I$，严格小于乘法域。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 题解。** $p=0$ 时为恒等，乘法域为 $M_2$。设 $0<p<1$，记 $s=\sqrt{1-p}>0$。在本章记号中，这个对偶映射的 $L_1=\operatorname{diag}(1,s)$，$L_2=\sqrt p E_{12}$。若 $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ 在乘法域中，两个等号推出 $A L_1=L_1\Phi_p^\vee(A)$，以及对 $A^*$ 的同一关系。第三章的公式给
+$$
+A L_1-L_1\Phi_p^\vee(A)=
+\begin{pmatrix}0&0\\p c&s p(d-a)\end{pmatrix}.
+$$
+故 $c=0,d=a$，对 $A^*$ 再得 $b=0$。所以只可能是标量，且标量当然在域中。若 $p=1$，$\Phi_p^\vee(A)=aI$，两条标量平方缺陷分别是 $|c|^2,|b|^2$，均为零恰当 $A$ 对角。故三段答案为 $M_2,\mathbb C I$、对角代数。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 题解。** 若 $A$ 固定，第一条缺陷 $Z=\Phi(A^*A)-A^*A\ge0$，而 $\omega_H(Z)=0$ 由不变性得到。因为 $H\ge\lambda I$ 对某 $\lambda>0$ 成立，有
+$$
+\operatorname{Tr}(HZ)\ge\lambda\operatorname{Tr}(Z),
+$$
+差额是 $\operatorname{Tr}(Z^{1/2}(H-\lambda I)Z^{1/2})\ge0$。所以 $\operatorname{Tr}(Z)=0$，即 $Z=0$。对 $A^*$ 同样，故 $A$ 在乘法域。定理 10.4 剩下的等距坐标比较不再用迹，原样给固定代数为 Kraus 交换子。对 $\Phi_p^\vee$，有 $\Phi_p^\vee(E_{22})=(1-p)E_{22}$；若 $p>0$ 且 $\omega_H$ 不变，必有 $\omega_H(E_{22})=0$，而正定 $H$ 会给 $\omega_H(E_{22})=H_{22}>0$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 题解。** 对假设的等式取归一化迹。$E_{\mathcal B}$ 保迹，左边为 $\|A\|_2^2$，右边为 $\|E_{\mathcal B}(A)\|_2^2$。由正交投影的勾股公式，
+$$
+\|A\|_2^2-\|E_{\mathcal B}(A)\|_2^2=\|A-E_{\mathcal B}(A)\|_2^2.
+$$
+故等式迫使 $A=E_{\mathcal B}(A)\in\mathcal B$。反过来，$\mathcal B$ 对伴随和乘法封闭，且投影逐点固定它，所以其中的 $A$ 满足两条等式。由定理 10.2，乘法域正是 $\mathcal B$；因值域为 $\mathcal B$ 且 $E_{\mathcal B}$ 幂等，固定代数也正是它。
+
+</div>

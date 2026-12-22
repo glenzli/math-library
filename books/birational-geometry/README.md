@@ -18,9 +18,13 @@
 9. [总拉回与严格变换的交数](09_intersection_pairing_on_blowups.md)
 10. [Hirzebruch 曲面的截面与交数](10_hirzebruch_surfaces_sections_and_intersection.md)
 11. [直线族的初等变换](11_elementary_transformations_of_ruled_surfaces.md)
+12. [曲线的正规化、导理想与半群缺口](12_curve_normalization_conductor_and_semigroup_gaps.md)
+13. [平面曲线的算术亏格与正规化差额](13_arithmetic_genus_and_normalization_defect.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 第 10 章从两图粘合计算 Hirzebruch 曲面的 Picard 群、典范类与负截面；第 11 章用显式的公共爆破比较不同的直线族。后续可研究一般光滑曲面的双有理映射如何找到共同爆破，以及哪些曲线能够收缩到光滑点。
+
+第十二章用有限参数化、导理想与半群缺口计算曲线的正规化差额。第十三章把局部差额与平面算术亏格连接，并核准单项式射影模型在仿射端和无穷远端的贡献。

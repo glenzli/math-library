@@ -11,6 +11,8 @@
 3. [什么时候局部连接多也长不成无限簇](03_bond_cluster_branching_bound.md)
 4. [关键边与连通事件的正关联](04_pivotal_edges_and_positive_association.md)
 5. [闭对偶环、无限簇与有限盒误差](05_closed_dual_circuits_and_finite_size_bounds.md)
+6. [一小片网格怎样给出整个大盒子的衰减率](06_finite_set_exploration_and_exponential_decay.md)
+7. [有限盒的导数怎样找准亚临界的边界](07_russo_boundary_clusters_and_sharp_threshold.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一步从高开边率的初等估计过渡到临界附近的矩形跨越：何时能把局部跨越拼成长路，以及临界点的证明比本册区间估计多了什么。
+第六章用有限集合内部开簇探索建立指数判据，第七章用外部簇和 Russo 公式证明这个判据恰好识别亚临界区。这个锐性结果不直接给出二维精确临界值；临界附近的矩形跨越与平面对偶仍是后续主题。

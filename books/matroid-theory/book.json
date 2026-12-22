@@ -79,6 +79,16 @@
       "title": "第十三章　最大权基的面与单元素交换"
     },
     {
+      "id": "matroid-intersection-and-exchange-paths",
+      "file": "14_matroid_intersection_and_exchange_paths.md",
+      "title": "第十四章　拟阵交、最短增广路与极小极大证书"
+    },
+    {
+      "id": "matroid-union-and-spanning-tree-packing",
+      "file": "15_matroid_union_and_spanning_tree_packing.md",
+      "title": "第十五章　拟阵并、边集分配与生成树打包"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

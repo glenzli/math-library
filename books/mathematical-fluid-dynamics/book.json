@@ -39,6 +39,16 @@
       "title": "第五章　黏性怎样改变速度和涡量的能量账"
     },
     {
+      "id": "newtonian-stress-and-momentum-balance",
+      "file": "06_newtonian_stress_and_momentum_balance.md",
+      "title": "第六章　想推动一小块流体，力是从哪里传进去的"
+    },
+    {
+      "id": "wall-conditions-and-viscous-power",
+      "file": "07_wall_conditions_and_viscous_power.md",
+      "title": "第七章　壁面不漏水，为什么还没有说完边界条件"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

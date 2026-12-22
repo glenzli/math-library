@@ -11,6 +11,8 @@
 3. [同时性与长度的参考系](03_relativity_simultaneity_and_length.md)
 4. [快度与同向 Lorentz 变换的复合](04_rapidity_and_boost_composition.md)
 5. [等固有加速度的世界线](05_uniform_acceleration_proper_time.md)
+6. [换一个惯性系，哪些事件的先后不会翻转](06_lorentz_cones_and_causal_order.md)
+7. [同一束光为什么会换频率，也会换方向](07_light_frequency_and_aberration.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,10 +20,4 @@
 
 与微分几何、李群及经典力学并读。
 
-下一批章节依学科主线安排如下。
-
-1. Lorentz群、光锥和因果关系
-2. 伪黎曼度量与联络
-3. 测地线、曲率及守恒
-4. 广义相对论的几何方程和标准教学实例
-5. 数学研究的精确入口
+第六章把平面换系推广到任意空间维数，给出因果偏序和保未来的 Lorentz 变换分解。第七章以同一光波的相位计算测得的频率与方向。可接着转向位置相关的伪黎曼度量、联络、测地线、曲率及标准广义相对论模型。

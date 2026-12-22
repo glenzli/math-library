@@ -49,6 +49,16 @@
       "title": "第七章　初始层怎样挪动慢运动的起点"
     },
     {
+      "id": "fold-branches-and-critical-tracking",
+      "file": "08_fold_branches_and_critical_tracking.md",
+      "title": "第八章　折叠分支：慢跟踪何时失去统一尺度"
+    },
+    {
+      "id": "dynamic-fold-riccati-delay",
+      "file": "09_dynamic_fold_riccati_delay.md",
+      "title": "第九章　动态折叠：平衡消失之后还要等多久"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

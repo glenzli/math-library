@@ -39,6 +39,16 @@
       "title": "第五章　闭对偶环、无限簇与有限盒误差"
     },
     {
+      "id": "finite-set-exploration-and-exponential-decay",
+      "file": "06_finite_set_exploration_and_exponential_decay.md",
+      "title": "第六章　一小片网格怎样给出整个大盒子的衰减率"
+    },
+    {
+      "id": "russo-boundary-clusters-and-sharp-threshold",
+      "file": "07_russo_boundary_clusters_and_sharp_threshold.md",
+      "title": "第七章　有限盒的导数怎样找准亚临界的边界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

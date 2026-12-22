@@ -1,6 +1,6 @@
 # 凸几何与离散几何
 
-由有限点集合和凸包的图形问题入手，需要欧氏空间、线性代数与基本凸性。
+由有限点集合和凸包的图形问题入手，用最近点、支撑和分离研究凸性，经 Helly 型定理与极体进入面格，最后比较 Minkowski 和下的体积，并从平行外层读出表面积。先修为欧氏空间、线性代数与基本凸性。
 
 当前版本为扩写中的阶段稿。
 
@@ -15,6 +15,8 @@
 7. [半空间深度、中心点与彩色 Helly](07_halfspace_depth_and_colorful_helly.md)
 8. [极体与点表、约束表的互换](08_polarity_and_finite_representations.md)
 9. [对偶面格与顶点图形](09_dual_face_lattices_and_vertex_figures.md)
+10. [把截面对齐，体积的几次方根就变成凹的](10_brunn_minkowski_by_slices.md)
+11. [给凸体包一层，如何从体积读出表面积](11_steiner_parallel_volumes_and_isoperimetry.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -25,4 +27,4 @@
 
 与优化卷的凸函数、组合图论及数学分析中的紧性相互补充。
 
-第八、九章从支撑不等式建立极体、对偶面格和顶点图形。下一步可研究 Minkowski 和下的体积，以及从中心点走向弱 ε 网和分数 Helly 定理。
+第八、九章从支撑不等式建立极体、对偶面格和顶点图形。第十、十一章研究 Minkowski 和下的体积与平行外层；下一步可从体积系数进入一般混合体积，也可从中心点走向弱 ε 网和分数 Helly 定理。

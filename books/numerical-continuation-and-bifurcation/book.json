@@ -49,6 +49,16 @@
       "title": "第七章　反射对称从哪里长出叉形"
     },
     {
+      "id": "periodic-shooting-phase-and-period-sensitivity",
+      "file": "08_periodic_shooting_phase_and_period_sensitivity.md",
+      "title": "第八章　求一圈回到原点：打靶、相位与周期导数"
+    },
+    {
+      "id": "multiple-shooting-and-monodromy-elimination",
+      "file": "09_multiple_shooting_and_monodromy_elimination.md",
+      "title": "第九章　把长周期分段：多段打靶的线性系统"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

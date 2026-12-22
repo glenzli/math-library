@@ -54,6 +54,16 @@
       "title": "第八章　弱、强算子闭包与双交换子"
     },
     {
+      "id": "general-matrix-expectations-and-commuting-squares",
+      "file": "09_general_matrix_expectations_and_commuting_squares.md",
+      "title": "第九章　一般矩阵条件期望与交换方"
+    },
+    {
+      "id": "schwarz-defect-multiplicative-domain-and-fixed-algebra",
+      "file": "10_schwarz_defect_multiplicative_domain_and_fixed_algebra.md",
+      "title": "第十章　Schwarz 缺陷、乘法域与固定代数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

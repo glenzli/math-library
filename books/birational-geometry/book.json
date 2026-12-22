@@ -69,6 +69,16 @@
       "title": "第十一章　直线族的初等变换"
     },
     {
+      "id": "curve-normalization-conductor-and-semigroup-gaps",
+      "file": "12_curve_normalization_conductor_and_semigroup_gaps.md",
+      "title": "第十二章　曲线的正规化、导理想与半群缺口"
+    },
+    {
+      "id": "arithmetic-genus-and-normalization-defect",
+      "file": "13_arithmetic_genus_and_normalization_defect.md",
+      "title": "第十三章　平面曲线的算术亏格与正规化差额"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

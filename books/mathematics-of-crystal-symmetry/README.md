@@ -14,6 +14,8 @@
 
 6. [仿射环面的固定点与 Wyckoff 位置](06_wyckoff_positions_and_affine_torus_fixed_loci.md)
 7. [位点对称性怎样约束局部张量](07_site_symmetry_and_tensor_averaging.md)
+8. [位点轨道与诱导表示](08_site_orbits_and_induced_representations.md)
+9. [对称模态的分块与选择规则](09_symmetry_blocks_and_mode_selection_rules.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,6 +24,8 @@
 各章从所需先修与可检验的例子出发。
 
 第六章从空间群的仿射环面作用计算原胞轨道重数、精确位点稳定子与 Wyckoff 位置；第七章用位点群求局部张量的允许分量及最近的对称拟合。后续可读子群下轨道的分裂、常规胞与原胞之间的设置转换，以及三维空间群的系统分类。
+
+第八章由位点稳定子构造轨道上的诱导表示，用互反定理分解正方形的径向与切向模式。第九章给出完备的对称分块以及带一维标签的耦合选择规则。
 
 ## 补充参考
 

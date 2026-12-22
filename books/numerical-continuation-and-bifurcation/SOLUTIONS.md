@@ -536,3 +536,98 @@ $$
 非零支上的 $\lambda(s)$ 在 $s=\delta/2$ 处有严格极小值 $-\delta^2/4$。这个点 $s\ne0$，所以不是零支上的点；其状态坐标为 $(\delta/2,\delta^2/4)$。在约化方程 $g=x(\lambda+\delta x-x^2)$ 上，这里 $g_x=0$，$g_\lambda=\delta/2\ne0$、$g_{xx}=-\delta\ne0$，正是第五章的简单折叠条件。破坏反射把原来的对称分支变成了跨临界交叉及另一处分支折返，而没有删去零支。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 沿 $r=1$ 转一圈的周期是 $T=2\pi/\omega$。半径偏差一圈乘 $e^{-\kappa T}$，角度初始偏差原样保留，所以在 $(r,\vartheta)$ 的局部坐标中
+$$
+M=\operatorname{diag}(e^{-\kappa T},1),\qquad a=(0,\omega)^{\mathsf T}.
+$$
+对 $\vartheta=0$，$c=(0,1)^{\mathsf T}$，故 $c^{\mathsf T}a=\omega\ne0$；$1$ 代数单重，边接矩阵可逆，其行列式为 $\omega(1-e^{-\kappa T})>0$。若取 $r=1$，则 $c=(1,0)^{\mathsf T}$，$c^{\mathsf T}a=0$，整条原圆轨道都待在这个所谓的截面里，不能固定时间起点。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** 在 $r=1$，角速度为 $1$、周期 $T=2\pi$。固定运行时间 $T$ 后，角度偏差成为初角偏差加 $T$ 倍的半径偏差，半径偏差不变。因此
+$$
+M=\begin{pmatrix}1&T\\0&1\end{pmatrix},\qquad a=(1,0)^{\mathsf T}.
+$$
+取相位 $\vartheta=0$，即 $c=(1,0)^{\mathsf T}$，确有 $c^{\mathsf T}a=1$。但令 $h=(0,1/T)^{\mathsf T}$、$\tau=-1$，便有 $(M-I)h+a\tau=0$ 与 $c^{\mathsf T}h=0$。尽管 $M-I$ 的核仅一维，$a$ 也在它的像内；广义特征方向能用缩短周期抵消。这里附近每个固定半径本来就有自己的周期，定好相位仍不能将这一整族压成一个局部唯一解。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 三个分量方程依次是 $2\tau=4$、$-h_2/2=1$、$-3h_3/4=-3/4$，故 $\tau=2,h_2=-2,h_3=1$。相位方程 $3h_1+h_2+h_3=0$ 使 $h_1=1/3$。在截面上以 $(u,v)$ 表示后两坐标，第一坐标为 $-(u+v)/3$。式 (8.4) 的投回只沿 $a$ 方向改第一坐标，后两坐标由 $M$ 作用后为 $(u/2,v/4)$，故回归导数在所选截面坐标中是 $\operatorname{diag}(1/2,1/4)$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 写 $\Omega=\omega_0+\lambda>0$。仍用 $(r,\vartheta)$ 坐标，则 $a=(0,\Omega)^{\mathsf T}$，沿轨道变分矩阵 $U(t)=\operatorname{diag}(e^{-\kappa t},1)$。满足式 (8.3) 的 $w=(0,1/\Omega)^{\mathsf T}$，所以 $p(t)=w$。参数导数 $f_\lambda=(0,1)^{\mathsf T}$，积分给
+$$
+T'=-\int_0^T \Omega^{-1}dt=-T/\Omega=-2\pi/\Omega^2 .
+$$
+直接对 $T=2\pi/\Omega$ 求导，得到同一个负值，符合速度增大时一圈变短。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 若旧流为 $\Phi_0^t(x)$，则 $\Phi_0^{(1+\lambda)t}(x)$ 对 $t$ 的导数恰是 $(1+\lambda)f_0$ 在当前点的值，且起点不变。由初值唯一性，这是新流，所以轨道集合不变，周期为 $T_*/(1+\lambda)$。用伴随公式时，在 $\lambda=0$ 有 $f_\lambda=f_0$，而 $p(t)^{\mathsf T}f_0(\gamma(t))=1$，故 $T'(0)=-\int_0^{T_*}1\,dt=-T_*$。两种计算相同，不必求初点对参数的变化。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 按正向次序
+$$
+M=A_2A_1A_0=\begin{pmatrix}1&1/3\\0&1/3\end{pmatrix},\qquad
+A_2A_1r_0+A_2r_1+r_2=\binom{2/3}{5/6}.
+$$
+由相位得 $(h_0)_1=0$，消元式的第二行给 $-(2/3)(h_0)_2=5/6$，得 $(h_0)_2=-5/4$。第一行为 $(h_0)_2/3+\tau=2/3$，得 $\tau=13/12$。用 $\alpha_i=1/3$ 逐段递推，
+$$
+h_1=\binom{-8/9}{-7/2},\qquad h_2=\binom{-55/36}{-7/6},\qquad
+h_3=A_2h_2+(13/36)e_1-r_2=\binom{0}{-5/4}.
+$$
+最后回到 $h_0$，所以该解满足全部段式，而不只是合成后的首尾式。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 周期 $T=2\pi/\omega$；经过一段时长 $d$，角度偏差不变，半径偏差乘 $e^{\kappa d}$。故单圈矩阵是 $\operatorname{diag}(1,e^{\kappa T})$，其欧氏算子范数是 $e^{\kappa T}$，逆的算子范数是 $1$，条件数为 $e^{\kappa T}$。等分时单段相应两个数都改成 $e^{\kappa T/m}$。但把 $m$ 段的径向乘子相乘，仍得 $e^{\kappa T}$，所以每次单独的传播虽然更短，原轨道每圈的横向不稳定并未改变。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 缩放后，各段残差的和仍为零。对段方程相加，所有 $h_i-h_{i+1}$ 抵消，且 $\sum_i\alpha_i=1$，所以仍有 $\tau=0$。从 $h_0=0$ 出发，每步以 $h_{i+1}=h_i-r_i$ 更新，前半每步减 $1/m$，后半每步加 $1/m$。因此最大绝对改动为 $(m/2)(1/m)=1/2$，不随 $m$ 减小。这里端点局部误差是 $O(1/m)$，但积累了 $m/2$ 步；用原始段最大残差作右端范数时，不能声称全系统逆的范数有与 $m$ 无关的上界。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 取
+$$
+h_0=v-\frac{c^{\mathsf T}v}{c^{\mathsf T}f_0}f_0,\qquad \tau=-1.
+$$
+因为 $(M-I)f_0=0$，有 $(M-I)h_0=f_0$，同时 $c^{\mathsf T}h_0=0$。按零右端的式 (9.2) 递推，即 $h_{i+1}=A_i h_i+\alpha_i f_{i+1}\tau$。式 (9.3) 的消元计算给 $h_m=Mh_0+f_0\tau=h_0$，从而全系统有非零齐次解（至少 $\tau\ne0$）。换任何分段仍有 $\sum_i\alpha_i=1$，周期列仍然合成 $f_0$，不能消除这个广义特征方向。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 固定段首状态和段时长 $\alpha_iT$，由流的时间重标关系 $\Phi_\lambda^{\alpha_iT}(x_i)=\Phi_0^{(1+\lambda)\alpha_iT}(x_i)$，取 $\lambda=0$ 的导数得 $v_i=\alpha_iT f_{i+1}$。再用 $L_{m:i+1}f_{i+1}=f_0$，所以
+$$
+T'=-\sum_i w^{\mathsf T}L_{m:i+1}v_i
+=-T\sum_i\alpha_i\, w^{\mathsf T}f_0=-T.
+$$
+只用到了各段比例之和为 $1$，答案不依赖具体怎样分段。
+
+</div>

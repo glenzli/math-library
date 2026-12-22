@@ -59,6 +59,16 @@
       "title": "第九章　圆周构型的间隔坐标与收缩"
     },
     {
+      "id": "euclidean-configurations-and-general-position",
+      "file": "10_euclidean_configurations_and_general_position.md",
+      "title": "第十章　多一维空间，哪些绕行就能解开"
+    },
+    {
+      "id": "direction-classes-and-configuration-cohomology",
+      "file": "11_direction_classes_and_configuration_cohomology.md",
+      "title": "第十一章　每对点的方向怎样生成整个上同调环"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

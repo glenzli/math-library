@@ -39,6 +39,16 @@
       "title": "第五章　玻色凝聚：激发态装满之后，粒子去哪了"
     },
     {
+      "id": "fermi-surface-and-sommerfeld-expansion",
+      "file": "06_fermi_surface_and_sommerfeld_expansion.md",
+      "title": "第六章　费米面附近的 Sommerfeld 展开"
+    },
+    {
+      "id": "fermi-number-energy-fluctuations-and-response",
+      "file": "07_fermi_number_energy_fluctuations_and_response.md",
+      "title": "第七章　费米占据的涨落与固定平均粒子数的响应"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

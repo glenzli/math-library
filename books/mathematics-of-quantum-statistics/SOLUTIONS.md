@@ -443,3 +443,91 @@ $$
 也可以直接用事件 $A_L^c$ 达到这个差，再由两侧符号相反得无更大的差。因为 $\rho>\rho_{\mathrm c}(\beta)$，对足够大的 $L$，$n_L-\mathbb E N_{\mathrm{ex}}\ge c V$，其中 $c>0$。切比雪夫不等式给 $1-p\le \operatorname{Var}(N_{\mathrm{ex}})/(c^2V^2)$。结合练习 5.4，这在 $d=3$ 是 $O(L^{-2})$，$d=4$ 是 $O(L^{-4}\log L)$，$d\ge5$ 是 $O(L^{-d})$。这个比较只涉及激发态，且参考的是不含基态的 $\mu=0$ 乘积分布；基态在正则中由粒子数约束决定，在完整巨正则中却有式 (5.4) 的非零尺度涨落。
 
 </div>
+
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** $g'(E)=0$，因此 (6.1) 的二次项为零。直接积分得 $I_T=AT\log(1+e^{\mu/T})$，即 $I_T-A\mu=AT\log(1+e^{-\mu/T})$。当 $A\ge0$，有 $0\le I_T-A\mu\le AT e^{-\mu/T}$，对任意实 $A$ 用 $|A|$ 给绝对值上界也成立。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 在 (6.2) 的第一段，括号恰是 $2Tx$。把这个线性项积分延长到无穷后，得到 $\mu^2/2+(\pi^2/6)T^2$。在超出 $\mu/T$ 的部分，实际被积项（含外部的 $T$）是 $T(\mu+Tx)F(x)$，而延长的项是 $2T^2xF(x)$，所以余量恰等于 $T\int_{\mu/T}^\infty(\mu-Tx)F(x)\,dx$。它非正，绝对值至多
+$$
+T^2\int_{\mu/T}^\infty (x-\mu/T)e^{-x}\,dx=T^2e^{-\mu/T}.
+$$
+该估计利用的不只是三阶导数有界，而是线性函数在整条积分中的精确抵消。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 对 $g(E)=A\sqrt E$ 在 $\mu=E_{\rm F}$ 使用 (6.1)，得
+$$
+\rho_T(E_{\rm F})-\rho
+=\frac{\pi^2 A}{12\sqrt{E_{\rm F}}}T^2+O(T^4).
+$$
+对充分小的正 $T$，这高于目标密度。因 $\rho_T(\mu)$ 关于 $\mu$ 严格递增，要把密度压回 $\rho$ 就必须下移 $\mu$。变化方向与定理 6.3 中二次项的负号一致。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 由例 6.2，固定密度等式是 $AT\log(1+e^{\mu/T})=A E_{\rm F}$。解得
+$$
+\mu(T)=T\log(e^{E_{\rm F}/T}-1)
+=E_{\rm F}+T\log(1-e^{-E_{\rm F}/T}).
+$$
+低温时最后一项为 $-T e^{-E_{\rm F}/T}(1+O(e^{-E_{\rm F}/T}))$，比 $T^2$ 更小。常态密度的导数为零，所以在 Sommerfeld 展开中本来也没有这一阶。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 第四章的 $P=2u/3$ 对这个三维二次色散成立。因此由 (6.3)，
+$$
+\frac P\rho=\frac25 E_{\rm F}+\frac{\pi^2}{6E_{\rm F}}T^2+O(T^4).
+$$
+$E_{\rm F}>0$，两项都为正；特别是零温压力没有消失，因为固定非零密度时仍填满一段能量带，而不是把所有粒子放到最低能量。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 所有模式能量相同，只说明 $H=E_0N$，而 $N$ 仍由独立 Bernoulli 的占据数相加，有限参数下 $\operatorname{Var}N>0$。故 $\partial_\mu\mathbb E N>0$。沿固定 $\mathbb E N=n$ 的曲线，$\mathbb E H=E_0n$ 是常数，热容为零；或直接看 (7.3) 的方差被协方差项恰好全扣去。前一个导数在说改变粒子数的共轭参数能改平均数，后一个导数在说平均数被保持后没有其他能量差异可重排。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 取 $\mu=\varepsilon/2$，两个费米占据参数互为 $1-f,f$，故平均粒子数为 $1$，严格单调性保证这是唯一化学势。令 $f=(1+e^{\varepsilon/(2T)})^{-1}$，两模式的权重 $w=f(1-f)$ 相同，故加权均值能量 $\varepsilon/2$，(7.3) 给
+$$
+C_{\bar N}=\frac{\varepsilon^2}{2T^2}f(1-f)
+\sim \frac{\varepsilon^2}{2T^2}e^{-\varepsilon/(2T)}.
+$$
+正则系综只允许一个模式被占据，较高能量态的概率为 $f_{\rm c}=(1+e^{\varepsilon/T})^{-1}$。因此 $C_{\rm can}=(\varepsilon^2/T^2) f_{\rm c}(1-f_{\rm c})\sim (\varepsilon^2/T^2)e^{-\varepsilon/T}$，指数尺度确实不同。不是把两体系都限制到 $N=1$ 后才得出这个差异；第一个体系只固定了均值。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 同时平移 $E_j,\mu$ 保持差 $E_j-\mu$ 不变，因此所有 $f_j,w_j$ 及平均粒子数不变，原 $\mu(T)$ 曲线整体平移 $c$。加权均值能量 $\bar E_w$ 也同移 $c$，所以 (7.3) 的加权平方差和不变。也可看新总能量为 $H+cN$，固定平均数下所加的平均能量 $cn$ 是常数，对温度的导数为零。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 直接对积分求 $\mu$ 偏导，得 $\partial_\mu\rho_T=L_0/T$（在目标曲线上取值）。命题 7.3 的极限给 $L_0/T\to g(E_{\rm F})$。偏导是在固定 $T$ 下略调化学势，因而允许粒子密度发生变化；沿目标曲线改变 $T,\mu$ 时，两项导数恰好抵消，$\rho$ 沿这条曲线恒定。不能把沿曲线的零变化当成偏导也为零。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 写 $w_j=W((E_j-\mu(T))/T)$，其中 $W(x)\le e^{-|x|}$。能隙条件给 $w_j\le e^{-\eta/T}$。由于模式数与能量固定有限，(7.3) 的括号在零与 $\sum_jE_j^2w_j$ 之间，故得所需界。三维连续态密度在费米能附近为正，任意窄的费米面带仍有模式可贡献，不能有这个固定正能隙；前者的贡献是积分体积量级 $T$，两结论针对不同的谱极限。
+
+</div>

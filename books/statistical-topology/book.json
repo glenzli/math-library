@@ -54,6 +54,16 @@
       "title": "第八章　闭凸神经、alpha 滤过与偏移的持久性"
     },
     {
+      "id": "persistence-landscapes-and-mean-stability",
+      "file": "09_persistence_landscapes_and_mean_stability.md",
+      "title": "第九章　持久度地景：把条形码放到同一个函数空间"
+    },
+    {
+      "id": "multiparameter-rank-and-branch-intersections",
+      "file": "10_multiparameter_rank_and_branch_intersections.md",
+      "title": "第十章　二维持久模：相同的秩可以有不同的汇合"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

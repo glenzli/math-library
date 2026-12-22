@@ -400,3 +400,79 @@ $$
 因 $1-e^{-c\sqrt r}$ 与 $c\sqrt r$ 的比趋 $1$。另一方面，若 $x=0$ 且没有折扣，任意确定时刻 $t$ 的平均收益是 $\sigma\sqrt{t/(2\pi)}$，随 $t$ 发散。因此没有折扣的优化问题已不具有有限的最优值，不能用简单去掉指数因子的方式继续套用 (6.2)。
 
 </div>
+
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 上界触及概率为 $(x-a)/(b-a)=3/5$，平均时间为 $(x-a)(b-x)/\sigma^2=3\cdot2/2=3$。下界概率相应为 $2/5$，且两端混合的均值为 $(3/5)3+(2/5)(-2)=1$，与起点一致。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 当 $g$ 凹时 $\mathbb E X_\tau=x$，Jensen 给 $\mathbb E g(X_\tau)\le g(x)$，立即停取得等号。若 $g$ 仿射，Jensen 对一切合法 $\tau$ 都取等，收益期望恒为 $g(x)$；所以没有两种规则可以仅按期望收益严格排序，尽管它们的时间或终点分布可以不同。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 凸函数位于由 $(a,g(a))$、$(b,g(b))$ 连接的弦之下。任意凹上界又必须位于这条弦之上，故这条弦恰为 $C_g$。等到外边界的首达规则由它取得最优值。若严格凸且 $a<x<b$，弦在 $x$ 处严格高于 $g(x)$，故立即停严格次优。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 包络在 $[-2,-1]$ 为 $x+2$，在 $[-1,1]$ 为 $1$，在 $[1,2]$ 为 $2-x$。三段斜率 $1,0,-1$ 递减，所以凹；它支配给定分段线，且只在中部可能严格大于 $g$。任意凹上界都须压住 $(-1,1)$ 与 $(1,1)$ 两点的水平弦，所以这的确最小。从 $x=1/2$ 起，值为 $1$，等到第一次碰 $-1$ 或 $1$ 即可；两个终点收益都为 $1$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 由 (7.1)，
+$$
+\mathbb E_x X_{\tau_2}^2-\mathbb E_x X_{\tau_1}^2
+=\sigma^2\bigl(\mathbb E_x\tau_2-\mathbb E_x\tau_1\bigr)
+=\sigma^2\mathbb E_x(\tau_2-\tau_1)\ge0.
+$$
+若二者有正概率严格不等，右边严格正。读数作为鞅，合法停止后的均值仍是 $x$；变化的是其二阶矩（也是方差），这就是二次收益能上升的原因。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** $\kappa=1/2$，故 $b_*=\min(4,1)=1$。从 $x=1/4$ 起到 $\pm1$ 的平均时间为 $(1-1/16)/2=15/32$。两端毛收益都是 $1$，平均成本是 $1\cdot15/32=15/32$，所以净值为 $17/32$。也可按 (8.3) 得 $(1/2)(1/16)+1-1/2=17/32$。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 对每个允许 $\tau$，
+$$
+\mathbb E[(X_\tau)_+-c\tau]
+=\frac{x}{2}+\frac12\mathbb E[|X_\tau|-2c\tau],
+$$
+因为停止读数的均值仍为 $x$。右边第一项固定，故阈值为 $b=\min(B,\sigma^2/(4c))$，最优值为 $x/2+(1/2)v_{2c}^{|\cdot|}(x)$。详细地，在 $|x|\le b$ 时等于 $x/2+(c/\sigma^2)x^2+b/2-(c/\sigma^2)b^2$，而在外段等于 $x_+$。虽然原收益不对称，去掉均值固定的仿射部分后，停时的优化与对称的绝对值问题完全相同。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 由 (7.1) 和 Jensen，$\mathbb E g(X_\tau)\le g(x)$。扣去非负成本便得 $\mathbb E[g(X_\tau)-c\tau]\le g(x)$；$\tau=0$ 给 $g(x)$。若 $\mathbb E\tau>0$，因为 $c>0$，从同一个上界至少扣去一项严格正数，所以严格比立即停差，不必知道包络形状。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 令 $c_0=\sigma^2/(2B)$。当 $c\le c_0$，$b_*=B$，零点值 $v_c(0)=B-cB^2/\sigma^2$；当 $c\ge c_0$，$b_*=\sigma^2/(2c)$，零点值 $\sigma^2/(4c)$。在 $c_0$ 两式同为 $B/2$，左导数 $-B^2/\sigma^2$ 与右导数 $-\sigma^2/(4c_0^2)$ 相等，故可微。两段导数分别为 $-B^2/\sigma^2$ 和 $-\sigma^2/(4c^2)$，恰等于 $-b_*^2/\sigma^2$，是从零出发的最优平均观察时间的相反数。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 对任意允许时刻，(7.1) 给净值 $x^2+(\sigma^2-c)\mathbb E\tau$。若 $c<\sigma^2$，等待系数为正，$\tau=H$ 使期望时间最大，值为 $x^2+(1-c/\sigma^2)(x-a)(b-x)$。若 $c>\sigma^2$，立即停达到最大值 $x^2$。若 $c=\sigma^2$，等待时间系数正好为零，所以所有合法停时都给净值 $x^2$。初始在边界时只容许立即停，三个公式都适用。
+
+</div>

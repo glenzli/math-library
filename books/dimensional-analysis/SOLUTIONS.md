@@ -439,3 +439,119 @@ $$
 真实出口导数为 $(b-a)/[\varepsilon(1-r_\varepsilon)]$，不为零。因此比值为 $(1-e^{-s})/s$，其中 $s=h/\varepsilon$。当 $s\to0$，此比值趋于 $1$；当 $s$ 趋于固定正数 $s_0$，它趋于 $(1-e^{-s_0})/s_0$，严格介于 $0$ 和 $1$（用 $1-e^{-s_0}=\int_0^{s_0}e^{-t}\,dt$ 即知）；当 $s\to\infty$，比值至多 $1/s$，趋于零。这个差分若不解析层的厚度，即使浓度读数没有舍入误差，也会系统性低估梯度的绝对值。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** $\beta=2$、$\ell=\varepsilon/2$，且 $\Phi(1-z)=2z-z^2/2$。因此 $F_\varepsilon(s)=e^{-s+\varepsilon s^2/8}$ 在 $0\le s\le2/\varepsilon$ 内成立，区间外延拓为零。对固定 $s$，$(F_\varepsilon(s)-e^{-s})/\varepsilon$ 趋于 $s^2e^{-s}/8$。在区间内，由指数的中值估计，差商绝对值至多 $s^2e^{-3s/4}/8$，因为 $\varepsilon s^2/8\le s/4$。在区间外，绝对值为 $e^{-s}/\varepsilon\le(s/2)e^{-s}$。两段都可积，故差商在 $L^1$ 中趋于同一个极限。
+
+对任一 $s$ 取尾积分，$L^1$ 的余项给出一致的 $o(\varepsilon)$。而 $\int_s^\infty z^2 e^{-z}\,dz=(s^2+2s+2)e^{-s}$，在 $s=0$ 得 $Z_\varepsilon=1+\varepsilon/4+o(\varepsilon)$。归一化后，整个放大区间上
+$$
+H_\varepsilon(1-\ell s)=e^{-s}+\frac{\varepsilon}{8}(s^2+2s)e^{-s}+o(\varepsilon).
+$$
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** $v'=g/\alpha=1+2x$，故 $v=x+x^2$，$v(1)=2$，组合近似为 $x+x^2-2H_\varepsilon(x)$。因 $\|v''\|_\infty=2$，式 (6.3) 给 $|u-u_{\mathrm{app}}|\le (2\varepsilon/a_*)(x-H_\varepsilon(x))$，一致误差不超过 $2\varepsilon/a_*$。若 $\alpha=2$，误差满足 $\mathcal L_\varepsilon(u-u_{\mathrm{app}})=2\varepsilon$，两端为零；而 $\mathcal L_\varepsilon[\varepsilon(x-H_\varepsilon)]=2\varepsilon$，两端也为零。由唯一性，误差精确为 $\varepsilon(x-H_\varepsilon)$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 相对层高就是 $(u(x)-u_L)/(u_R-u_L)=H_\varepsilon(x)$，不论 $u_R-u_L$ 的符号。因 $H_\varepsilon$ 严格递增，$x_{\theta_2}>x_{\theta_1}$。式 (6.6) 给
+$$
+\frac{x_{\theta_2}-x_{\theta_1}}{\ell}
+=\frac{1-x_{\theta_1}}{\ell}-\frac{1-x_{\theta_2}}{\ell}
+\longrightarrow \log(1/\theta_1)-\log(1/\theta_2)
+=\log(\theta_2/\theta_1).
+$$
+另一方面 $u'(1)=(u_R-u_L)H_\varepsilon'(1)$ 且 $\varepsilon/\ell=\beta$。由定理 6.2，$\varepsilon u_\varepsilon'(1)\to\beta(u_R-u_L)$。边界层很薄并没有使这个缩放后的梯度消失。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 令 $z=1-x$，则 $u'(x)=-\widetilde u'(z)$、$u''(x)=\widetilde u''(z)$。所以变换后的问题为
+$$
+-\varepsilon\widetilde u''(z)-\alpha(1-z)\widetilde u'(z)=g(1-z),
+\quad \widetilde u(0)=u_R,\quad \widetilde u(1)=u_L.
+$$
+新速度 $-\alpha(1-z)>0$。无源时内区趋于新的入口值 $u_R$，层在新坐标的右端 $z=1$，即原坐标的左端 $x=0$，长度尺度为 $\varepsilon/|\alpha(0)|$。这仍是沿传播方向的出口速度大小，并没有因为改坐标而改用原右端的速度。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 对固定 $s$ 展开 $\alpha(1-z)=\beta-\alpha'(1)z+o(z)$ 并积分：
+$$
+\Phi(1-\ell s)/\varepsilon
+=s-\varepsilon\frac{\alpha'(1)}{2\beta^2}s^2+o(\varepsilon).
+$$
+故 $(F_\varepsilon(s)-e^{-s})/\varepsilon$ 点态趋于 $\alpha'(1)s^2 e^{-s}/(2\beta^2)$。在放大区间内，定理 6.2 的指数估计给出支配函数 $Ks^2e^{-\eta s}/(2\beta^2)$；在外部因 $s>\beta/\varepsilon$，有 $e^{-s}/\varepsilon\le(s/\beta)e^{-s}$。支配收敛及 $\int_0^\infty s^2e^{-s}\,ds=2$ 因此给出所求。由于 $\ell H_\varepsilon'(1)=1/Z_\varepsilon$，第一修正为 $-\alpha'(1)\varepsilon/\beta^2$，当 $\alpha'(1)<0$ 时为正。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 令 $p=m+1$，则 $\Phi(1-z)=cz^p/p$ 是精确式。由 $\ell^p=p\varepsilon/c$，放大后
+$$
+H_\varepsilon(1-\ell s)=\frac{\int_s^{1/\ell}e^{-z^p}\,dz}{\int_0^{1/\ell}e^{-z^p}\,dz}.
+$$
+换元 $t=z^p$ 给 $C_p=\Gamma(1/p)/p=\Gamma(1+1/p)$。当 $m=1$ 时 $p=2$，$C_2=\sqrt\pi/2$，故 $\ell H_\varepsilon'(1)\to2/\sqrt\pi$，等价于 $\sqrt{\varepsilon}\,H_\varepsilon'(1)\to\sqrt{2c/\pi}$。厚度的幂次是平方根，而不是按非退化出口计算得到的一次幂。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 令 $F(s)=C_p^{-1}\int_s^\infty e^{-z^p}\,dz$。它从 $F(0)=1$ 严格连续下降到 $0$，所以有唯一 $s_\theta>0$ 满足
+$$
+\int_{s_\theta}^\infty e^{-z^p}\,dz=\theta C_p .
+$$
+在 $s_\theta$ 两边任取充分接近的正数，$F$ 的值分别严格高于、低于 $\theta$。由定理 7.1 的一致近似，两处精确层函数也夹住 $\theta$；它对放大变量严格下降，所以所对应的 $(1-x_\theta)/\ell$ 夹在两处之间。任意逼近左右两界即得收敛。当 $p=2$，$s_\theta$ 是非负半轴上密度 $2e^{-z^2}/\sqrt\pi$ 的上尾分位点：右边恰占概率 $\theta$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 由式 (7.2) 对 $s$ 求导，中心处 $\ell H_\varepsilon'(c)$ 等于分母的倒数，因为分子导数为 $e^{-0^2}=1$。该分母趋于 $\sqrt\pi$，故极限为 $1/\sqrt\pi$。若 $c=1/2$，积分区间两端关于零对称，所以在中心分子恰是分母的一半，任何 $\varepsilon>0$ 都有 $H_\varepsilon(c)=1/2$。真实解 $u_\varepsilon=u_L+(u_R-u_L)H_\varepsilon$，故
+$$
+u_\varepsilon'(c)=\frac{u_R-u_L}{\sqrt\pi\,\ell}+o(1/\ell)
+=(u_R-u_L)\sqrt{\frac{\kappa}{2\pi\varepsilon}}+o(\varepsilon^{-1/2}).
+$$
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** $\Psi(x)=\kappa(x-1/2)^2/2$，所以积分密度关于 $1/2$ 对称。用 $t\mapsto1-t$ 将分子变成从 $x$ 到 $1$ 的积分，即得 $H_\varepsilon(1-x)=1-H_\varepsilon(x)$。由式 (7.3) 两个分量均等价于 $(2\varepsilon/\kappa)e^{\Psi(1)/\varepsilon}$，所以
+$$
+\varepsilon H_\varepsilon'(1)
+=\frac{\varepsilon e^{\Psi(1)/\varepsilon}}{I_L+I_R}\longrightarrow \kappa/4.
+$$
+写 $\ell=2\varepsilon/\kappa$。从 $1-\ell s$ 到 $1$ 的积分除以 $\ell e^{\Psi(1)/\varepsilon}$，以 $1-t=\ell z$ 换元后在固定 $0\le z\le s$ 上，指数趋于 $-z$，故积分趋于 $1-e^{-s}$。总分母除以同一量趋于 $2$，于是
+$$
+H_\varepsilon(1-\ell s)\longrightarrow 1-\tfrac12(1-e^{-s})
+=\tfrac12+\tfrac12e^{-s}.
+$$
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 因 $\Psi(1)-\Psi(0)=\kappa(1-2c)/2>0$，两个等价式相除给出
+$$
+\frac{I_L}{I_R}\sim \frac{1-c}{c}\exp\left(-\frac{\kappa(1-2c)}{2\varepsilon}\right).
+$$
+所以 $I_L+I_R\sim I_R$。由原积分比求导，
+$$
+\varepsilon H_\varepsilon'(1)
+=\frac{\varepsilon e^{\Psi(1)/\varepsilon}}{I_L+I_R}\longrightarrow \kappa(1-c).
+$$
+左端的同一个表达式改用 $e^{\Psi(0)/\varepsilon}$，多一个指数趋零因子，所以 $\varepsilon H_\varepsilon'(0)\to0$。命题 7.3 又给出内区极限 $0$，与左端值已经相合；整个 $0$ 到 $1$ 的主要变化集中在右端附近，而非左右各一半。
+
+</div>

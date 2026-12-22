@@ -12,6 +12,8 @@
 4. [相对名次与经典秘书问题](04_relative_ranks_and_the_secretary_problem.md)
 5. [连续时间能停在哪一刻：用网格逼近](05_continuous_stopping_and_dyadic_approximation.md)
 6. [布朗运动的首达与最优停止阈值](06_brownian_first_passage_and_threshold_verification.md)
+7. [有界布朗观测的最小凹上包络](07_bounded_brownian_concave_envelope.md)
+8. [观察有成本：凹包络与双侧停止阈值](08_brownian_running_cost_and_two_sided_thresholds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第五章由网格推出有界可选停止和停止值的量化近似；第六章计算布朗首达的折扣变换，并用上鞅验证一类连续时间的最优阈值。
+第五章由网格推出有界可选停止和停止值的量化近似；第六章计算布朗首达的折扣变换，并用上鞅验证一类连续时间的最优阈值。第七章构造有界布朗观测的凹包络和接触停时；第八章吸收线性时间成本，推出双侧阈值及外边界截断。

@@ -39,6 +39,16 @@
       "title": "第五章　正态混合：方差塌缩与有下界的 EM"
     },
     {
+      "id": "hidden-markov-forward-backward",
+      "file": "06_hidden_markov_forward_backward.md",
+      "title": "第六章　隐马尔可夫链的前向、后向与平滑"
+    },
+    {
+      "id": "baum-welch-expected-counts-and-em",
+      "file": "07_baum_welch_expected_counts_and_em.md",
+      "title": "第七章　Baum–Welch：用后验次数重估隐马尔可夫链"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

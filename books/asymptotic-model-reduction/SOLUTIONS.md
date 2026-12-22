@@ -526,3 +526,77 @@ $$
 快跟踪要检查 $w(0)=y_0-q_\varepsilon(x_0)$。若 $y_0=h(x_0)$，则 $w(0)=-\varepsilon g(x_0)$，一般只是一阶；若按修正图准备到 $O(\varepsilon^2)$，则 $w(0)$ 已是二阶。保留式（7.6）推导中的初值因子，可写成 $\|w(t)\|_P\le e^{-\alpha t/(2\varepsilon)}\|w(0)\|_P+C\varepsilon^2$。故后者从起点就是二阶，而前者一般要等到 $t\ge (2\varepsilon/\alpha)\log(1/\varepsilon)$ 才能保证同阶。因 $q_\varepsilon$ 有统一 Lipschitz 界，改为与 $q_\varepsilon(Z_0(t))$ 比较也保持上述结论。
 
 </div>
+
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 平衡的二次式为 $x^2-cyx-y=0$，根为 $x_\pm=(cy\pm\sqrt{c^2y^2+4y})/2$。对小正 $y$ 展开平方根，得到 $x_\pm=\pm\sqrt y+(c/2)y+O(y^{3/2})$。代回 $F_x=cy-2x$，在正支路取 $-\sqrt{c^2y^2+4y}<0$，在负支路取其相反数，故正支路吸引，负支路排斥。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 换元后有 $(\varepsilon K/L)X'=-a Ls-b K^2 X^2$。三个系数须相等，即 $\varepsilon K/L=aL=bK^2$。由 $K=\sqrt{aL/b}$ 得 $L^3=\varepsilon^2/(ab)$，从而
+$$
+L=(\varepsilon^2/(ab))^{1/3},\qquad
+K=(a\varepsilon/b^2)^{1/3}.
+$$
+两尺度严格正，除以公因子得到 $X'=-s-X^2$。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 代入 $-t=k\varepsilon^{2/3}$，得 $0\le e\le\varepsilon^{1/3}/(4k)$，而 $h=\varepsilon^{1/3}\sqrt k$，故 $0\le e/h\le1/(4k^{3/2})$。在内层变量中 $s=-k$，重标误差 $X-\sqrt k$ 至多 $1/(4k)$。当 $k$ 大时，相对误差小；仍令 $k\varepsilon^{2/3}$ 小于外层的固定初始尺度，便能同时处于近折叠区域和准静态小误差区域。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 误差方程 (8.5) 不因初值改变。下屏障 $0$ 的右边值严格向上，上屏障 $U=\varepsilon/(4(-t))$ 处的误差导数不超过零，而 $U'>0$。只要初值在闭屏障之间，包括恰在端点的情形，解向前都不可能穿出去，所以结论照旧。依固定 $y$ 分析，负支路 $x=-\sqrt y$ 的线性化为 $2\sqrt y/\varepsilon>0$，偏离在近邻被放大，不是一条吸引支路。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 在 $[-t_0,-\eta]$ 上，$-t\ge\eta$，(8.4) 给 $\sup e\le\varepsilon/(4\eta)$，所以对固定 $\eta$ 一致趋零。若 $\eta=\varepsilon^\gamma$，绝对误差上界为 $\varepsilon^{1-\gamma}/4$，相对误差上界为 $\varepsilon^{1-3\gamma/2}/4$。所以 $0<\gamma<2/3$ 可推出相对跟踪，$\gamma=2/3$ 只给常量级界，$\gamma>2/3$ 甚至不给一个变小的界。这并不是说单凭上界已证明后两种情形误差一定大。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 若 $s\in[-1,0]$ 且 $X_R=5/4$，右边 $-s-X_R^2\le1-(5/4)^2<0$。所以从不超过 $5/4$ 的初值出发，轨迹不可能向上穿过这个常值屏障，特别 $X_R(0)\le5/4$。同样取 $R\to\infty$ 得 $X_*(0)\le5/4$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 在 $[0,1]$，原方程的右边不低于 $-1-X^2$，且 $X_*(0)\ge1/2$。比较解 $Y(s)=\tan(\arctan(1/2)-s)$ 在 $[0,1]$ 有限，所以 $X_*\ge Y$，而 $X_*$ 自身不增，故解有限且可过 $1$，于是 $s_*>1$。另一方面，只要解尚存在就有 $X_*(s)\le B_0-s^2/2$。到 $s_0=\sqrt{2(B_0+1)}$ 时，若还存在，则已不超过 $-1$。令 $Z=-X_*$，从此 $Z\ge1$、$(1/Z)'\le-1$，故至多再坚持一单位时间。这也涵盖了在 $s_0$ 之前就发散的情形。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 在单零点附近，$u_*(s)=u_*'(s_*)(s-s_*)+o(|s-s_*|)$、$u_*'(s)=u_*'(s_*)+o(1)$，且 $u_*'(s_*)\ne0$。两式相除得 $X_*(s)\sim1/(s-s_*)=-1/(s_*-s)$。任何由同一 Riccati 比值表示获得的单零点发散，都同时在分子和分母含相同的非零导数因子，故首项系数不依赖初值；发散时刻本身却可以依赖初值。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 在 $s<0$，下屏障 $H(s)=\sqrt{-s}/2$ 的导数为 $-1/(4\sqrt{-s})$，而代入方程右边得到 $-s-H^2=3(-s)/4>0$，所以新解在 $H$ 之上。导数上界 $-s$ 又保证它在每个有限的 $[-R,0]$ 上向上有界。原来的 $X_R$ 也在这个下屏障之上。两解差的绝对值乘以 $\exp(-\int(X_R+\widetilde X_R))$ 随时间变化，在 $[-R,-1]$ 上这因子不超过 $\exp(-\int_{-R}^{-1}\sqrt{-v}\,dv)$。初始差至多 $O(\sqrt R)$，故到 $-1$ 已趋零，之后两解仍非负、差不增，到零也趋零。任意早于零的固定紧区间可用同样估计。两个零点处的初值于是都趋向 $X_*(0)$，再用命题 9.2 的线性首次过零连续性，得到同一首发散常数。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 令 $L=(\varepsilon^2/(ab))^{1/3}$、$K=(a\varepsilon/b^2)^{1/3}$，重标方程为 $X'=-s-X^2$。在 $t=-t_0$，冻结正平衡为 $\sqrt{a t_0/b}$，除以 $K$ 正是 $\sqrt{t_0/L}$，所以缩放初态为 (9.1) 的 $R=t_0/L\to\infty$。由 (9.5) 的论证，原时间延迟为
+$$
+L(s_*+o(1))=\varepsilon^{2/3}(ab)^{-1/3}(s_*+o(1)).
+$$
+相应的扫动参数为 $-aL(s_*+o(1))=-\varepsilon^{2/3}a^{2/3}b^{-1/3}(s_*+o(1))$。它为负，意思是轨迹越过了静态折叠参数 $y=0$；若报越过的正距离，应取其绝对值。
+
+</div>

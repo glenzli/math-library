@@ -59,6 +59,16 @@
       "title": "第九章　树–余树、割图与单面骨架"
     },
     {
+      "id": "flag-subdivision-and-polygon-flips",
+      "file": "10_flag_subdivision_and_polygon_flips.md",
+      "title": "第十章　从面盘细分到多边形翻边"
+    },
+    {
+      "id": "delaunay-flips-and-parabolic-lifting",
+      "file": "11_delaunay_flips_and_parabolic_lifting.md",
+      "title": "第十一章　翻边时下降的高度，和外接圆的内外"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

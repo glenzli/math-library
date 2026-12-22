@@ -39,6 +39,16 @@
       "title": "第五章　相对于哪一个白：CIELAB 与色差"
     },
     {
+      "id": "relighting-factorization-and-metamer-error",
+      "file": "06_relighting_factorization_and_metamer_error.md",
+      "title": "第六章　换灯的三个读数，何时真能由旧读数算出"
+    },
+    {
+      "id": "reflectance-fibres-and-sharp-channel-bounds",
+      "file": "07_reflectance_fibres_and_sharp_channel_bounds.md",
+      "title": "第七章　只有三个旧读数，新颜色还能落在哪些位置"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

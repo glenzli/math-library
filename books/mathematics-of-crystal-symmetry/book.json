@@ -49,6 +49,16 @@
       "title": "第七章　位点对称性怎样约束局部张量"
     },
     {
+      "id": "site-orbits-and-induced-representations",
+      "file": "08_site_orbits_and_induced_representations.md",
+      "title": "第八章　位点轨道与诱导表示"
+    },
+    {
+      "id": "symmetry-blocks-and-mode-selection-rules",
+      "file": "09_symmetry_blocks_and_mode_selection_rules.md",
+      "title": "第九章　对称模态的分块与选择规则"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

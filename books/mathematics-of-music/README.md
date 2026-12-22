@@ -12,6 +12,8 @@
 4. [房间的长宽怎样决定特别响的音](04_room_mode_two_dimensional.md)
 5. [把几次鼓点尽量匀地放在一圈里](05_balanced_rhythms_and_cyclic_windows.md)
 6. [两条鼓轨什么时候会撞拍](06_polyrhythm_alignment_and_fourier_periods.md)
+7. [弦有弯曲刚度，八度为何会拉宽](07_stiff_strings_and_stretched_octaves.md)
+8. [调一个音是在调一张音程网](08_interval_graphs_and_weighted_tuning.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +21,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+前六章从音律、拍和频谱走到房间模态与节奏。第七章在简支刚弦模型中比较非谐分音和不同八度匹配；第八章把多个相互牵制的目标音程放入一张加权图，分辨精确相容与最小二乘折衷。
