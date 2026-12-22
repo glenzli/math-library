@@ -298,3 +298,98 @@ $$
 在 $7/4<q<15/4$ 中，整数候选是 $2,3$，值选 $2$；中点为 $11/4$，反而离 $3$ 较近。在 $-23/4<q<-15/4$ 中，整数候选是 $-5,-4$，值选 $-4$；中点为 $-19/4$，反而离 $-5$ 较近。这里最小化的是标准局面的高度，不是到中点的距离。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 第五章的标准数比较给 $\mathbf{-1}<\mathbf0$，所以左方的 $\mathbf{-1}$ 被 $\mathbf0$ 支配。又有 $\mathbf1<\mathbf2$，所以右方的 $\mathbf2$ 被 $\mathbf1$ 支配。左方偏好较大的值，右方偏好较小的值，故两次各删去的是不同方向上的劣选项。依命题 6.3 得
+$$
+\{\mathbf{-1},\mathbf0\mid\mathbf1,\mathbf2\}
+\equiv\{\mathbf0\mid\mathbf1\}=\mathbf{1/2}.
+$$
+最后的相同写法来自标准二进局面定义，而非对左右数值取平均。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 先有 $A\ge0$：它的右选项 $\mathbf1$ 不 $\le0$，而 $0$ 没有左选项。由于 $A$ 是 $G$ 的左选项，比较 $0\ge G$ 在 $A\ge0$ 这一项失败。比较 $G\ge\mathbf1$ 时，$G$ 没有右选项；$\mathbf1$ 唯一的左选项 $0$ 也不满足 $0\ge G$。两条条件都合格，所以 $G\ge\mathbf1$。
+
+$A$ 的右回应 $B=\mathbf1\le G$，故 $A$ 可逆。$\mathbf1$ 的左选项只有 $0$，将 $A$ 换成 $0$ 得 $\{0\mid\}=\mathbf1$，与 $G$ 等值。若只删 $A$，两边都无选项，就会得到 $0$。$\mathbf1$ 严格大于 $0$；前者左方无论谁先走都赢，后者只让后手赢。只有反向见证没有同侧后续时，绕行才真的是只删不添。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 写 $A'=\{\mathbf{-1}\mid\mathbf{-1}\}$。由于 $0$ 无右选项，且 $A'$ 的左选项 $\mathbf{-1}$ 不 $\ge0$，有 $0\ge A'$。$A'$ 又是 $H$ 的右选项，所以 $H\ge0$ 不成立。比较 $\mathbf{-1}\ge H$ 时，唯一需检查的右选项 $0$ 不 $\le H$，而 $H$ 没有左选项，故 $\mathbf{-1}\ge H$。$A'$ 的左回应是 $B'=\mathbf{-1}\ge H$，所以该右方选项可逆。绕过时用 $B'$ 的右选项 $0$ 替代 $A'$，得 $\{\mid0\}=\mathbf{-1}$。
+
+也可以直接取负：$-H=\{\{\mathbf1\mid\mathbf1\}\mid\}$，就是练习 6.2 的 $G$，所以 $-H\equiv\mathbf1$。取负保持等值，故 $H\equiv\mathbf{-1}$；这与逐步查右方条件得到同一结果。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 练习 6.2 中正确的反向见证为 $B=\mathbf1$；绕行应接上它的左选项 $0$，给出 $\{0\mid\}=\mathbf1$。若把 $B$ 本身误接上，会得到 $\{\mathbf1\mid\}=\mathbf2$。取搭配 $X=\mathbf{-1}$：正确的合局等值于 $\mathbf1+\mathbf{-1}=\mathbf0$，是后手胜；错误的合局等值于 $\mathbf2+\mathbf{-1}\equiv\mathbf1$，是左方胜。特别是左方先走时，前者输而后者赢，所以错误替换不保持等值。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 要证 $H\ge G$，它们共有的右选项都不 $\le G$，满足判据第一项。对 $G$ 的左选项，除了 $A$ 外都仍是 $H$ 的左选项，故不 $\ge H$。若 $A\ge H$，则 $B\ge A\ge H$，但 $B$ 是 $H$ 的左选项，违背自比较的排除。因此旧选项 $A$ 也不能阻止 $H\ge G$。
+
+严格增值可取 $G=\{0\mid\}$：把左选项 $0$ 换成 $\mathbf1$，得到的 $H=\{\mathbf1\mid\}$ 等值于 $\mathbf2>\mathbf1\equiv G$。仍等值可取 $G=\{0,\mathbf2\mid\}$：把 $0$ 换成 $\mathbf1$，得到 $H=\{\mathbf1,\mathbf2\mid\}$。两局都可删去被 $\mathbf2$ 支配的较小左选项，化成 $\{\mathbf2\mid\}=\mathbf3$。后一例虽然 $B>A$，升级的仍是一条受支配的走法，所以总值不变。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 在 $\mathbf1+*$ 中，左方在第一局走一步得到 $*$，或者在第二局走得 $\mathbf1$；右方只有在第二局走得 $\mathbf1$。所以这局可写作 $\{*,\mathbf1\mid\mathbf1\}$。命题 7.5 的证明给出 $*<\mathbf1$，可删左方的 $*$，得到 $S$。
+
+$S$ 两侧各只有一条选项，无支配。左方的 $\mathbf1$ 没有右回应，不能可逆。右方的 $\mathbf1$ 有左回应 $0$，但 $0\not\ge S$，因为 $S$ 的左选项 $\mathbf1\ge0$ 阻止了这个比较；故右方也不可逆。两选项已按命题 7.4 规范，$S$ 遂规范。
+
+$S\ge0$，因为其右选项 $\mathbf1$ 不 $\le0$，所以结合 $0\not\ge S$ 得 $S>0$。$S\ge\mathbf1$ 被右选项 $\mathbf1$ 阻止，$\mathbf1\ge S$ 被左选项 $\mathbf1$ 阻止，故不可比。$\mathbf2\ge S$ 因 $\mathbf2$ 无右选项且 $S$ 左选项 $\mathbf1$ 不 $\ge\mathbf2$，而 $S\not\ge\mathbf2$ 由其右选项 $\mathbf1\le\mathbf2$ 得出，故 $S<\mathbf2$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 左方先走时，可在 $*$ 中走到 $0$，把 $\uparrow$ 留给右方起手；因为 $\uparrow>0$，左方仍赢。右方先走时，可把 $\uparrow$ 走成 $*$，留下 $*+*\equiv0$，现在轮到左方，左方输，故右方赢。因此 $\uparrow+*$ 是先手胜，单局结果和 $*$ 一样。
+
+取搭配 $X=*$，有 $(\uparrow+*)+*\equiv \uparrow$，所以两种起手条件下都是左方胜；但 $*+*\equiv0$ 是后手胜。搭配后结果不同，按定理 4.7 两者不等值。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 由平移不变性，若 $G>H$，则 $G+X>H+X$：非严格比较可平移，而反向比较若平移后成立，平移回来也成立。因此从 $\uparrow>0$ 逐次相加，得 $n\uparrow>0$。给定正二进数 $q$，取充分大的整数 $k$，使 $n2^{-k}<q$，令 $d=2^{-k}$。由命题 7.5，$\uparrow<\mathbf d$。逐次用严格比较的平移性质和传递性，有 $n\uparrow<n\mathbf d$。定理 5.6 认出 $n\mathbf d\equiv\mathbf{nd}$，而 $nd<q$，故 $n\uparrow<\mathbf q$。$q$ 任意，得到正无穷小；这里不要求 $q/n$ 能当成标准数使用。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 两侧各一个选项，不可能有支配，且两选项为规范形。左选项 $\mathbf a$ 的任一右回应若存在，是某个 $\mathbf c$，其中 $c>a>b$；$S\ge\mathbf c$ 会被 $S$ 的右选项 $\mathbf b\le\mathbf c$ 阻止，所以 $\mathbf c\not\le S$，不能见证可逆。右选项 $\mathbf b$ 的任一左回应 $\mathbf d$ 满足 $d<b<a$；$\mathbf d\ge S$ 被 $S$ 的左选项 $\mathbf a\ge\mathbf d$ 阻止，不能见证可逆。故 $S$ 规范。
+
+若 $q\ge b$，右选项 $\mathbf b\le\mathbf q$ 阻止 $S\ge\mathbf q$。若 $q<b$，它不再阻止；任一存在的左邻点 $\boldsymbol{\lambda(q)}$ 也不 $\ge S$，因为左选项 $\mathbf a\ge\boldsymbol{\lambda(q)}$ 阻止这个比较，故 $S\ge\mathbf q$。另一方向，若 $q\le a$，左选项 $\mathbf a\ge\mathbf q$ 阻止 $\mathbf q\ge S$；若 $q>a$，此障碍消失。此时任一存在的右邻点 $\boldsymbol{\rho(q)}$ 的值大于 $q>a>b$，所以 $S$ 的右选项 $\mathbf b$ 阻止 $S\ge\boldsymbol{\rho(q)}$，即 $\boldsymbol{\rho(q)}\not\le S$，故 $\mathbf q\ge S$。两个结论取严格不等式；于是 $q=a$ 或 $q=b$ 时均不可比，整个闭区间 $[b,a]$ 内的标准数亦如此。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 原局 $G\ge0$，因为两个右选项 $*,\mathbf1$ 都不 $\le0$；而 $G$ 有左选项 $0$，所以 $0\not\ge G$。因此左方的 $*$ 有右回应 $0\le G$，可以绕过，且 $0$ 没有左续步。右侧有 $*<\mathbf1$，故 $\mathbf1$ 被 $*$ 支配。若先绕行，路径为
+$$
+\{0,*\mid*,\mathbf1\}\ \longmapsto\ \{0\mid*,\mathbf1\}
+ \ \longmapsto\ \{0\mid*\}=\uparrow .
+$$
+若先删右侧 $\mathbf1$，路径为
+$$
+\{0,*\mid*,\mathbf1\}\ \longmapsto\ \{0,*\mid*\}
+ \ \longmapsto\ \{0\mid*\}=\uparrow .
+$$
+中间的 $\{0,*\mid*\}$ 仍大于等于零（也可由等值知），所以仍能以 $0$ 为右回应绕过左侧的 $*$。终点 $\uparrow$ 的规范性已由命题 7.5 证明。
+
+同一个 $*$ 在右侧却不可照搬左侧的删法：其左回应 $0$ 不 $\ge G$，且它不受较大的右选项 $\mathbf1$ 支配。若误删右侧的 $*$，再绕过左侧的 $*$，所得 $\{0\mid\mathbf1\}=\mathbf{1/2}$，与 $\uparrow$ 严格不同。因此同一个先手胜的子局面出现在不同侧，不能仅凭该子局面的单局结果取舍。
+
+</div>

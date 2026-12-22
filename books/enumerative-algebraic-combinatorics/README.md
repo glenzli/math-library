@@ -14,10 +14,13 @@
 6. [Cauchy 恒等式与 Hall 内积](06_cauchy_identity_and_hall_pairing.md)
 7. [对偶 Jacobi–Trudi 公式与转置对合](07_dual_jacobi_trudi_and_schur_involution.md)
 
+8. [杨表行插入与排列的双射](08_young_tableau_row_insertion_and_permutations.md)
+9. [矩阵 RSK 与两条 Cauchy 双射](09_matrix_rsk_and_dual_cauchy_bijections.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-第六章用 Cauchy 核比较几组对称函数基，第七章用互补子式和转置对合推导竖条乘法与对偶核。后续可用杨表插入理解矩阵计数，再学习一般的 Schur 乘积系数。
+第六章用 Cauchy 核比较几组对称函数基，第七章用互补子式和转置对合推导竖条乘法与对偶核。第八、九章建立杨表行插入、排列与矩阵 RSK 双射，并给出两条 Cauchy 恒等式的组合证明。后续可学习一般的 Schur 乘积系数。

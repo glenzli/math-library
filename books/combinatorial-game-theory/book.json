@@ -39,6 +39,16 @@
       "title": "第五章　二进有理数与最简单的中间值"
     },
     {
+      "id": "dominated-and-reversible-options",
+      "file": "06_dominated_and_reversible_options.md",
+      "title": "第六章　删去支配选项，绕过可逆选项"
+    },
+    {
+      "id": "canonical-forms-and-infinitesimals",
+      "file": "07_canonical_forms_and_infinitesimals.md",
+      "title": "第七章　规范形的唯一性和正无穷小"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

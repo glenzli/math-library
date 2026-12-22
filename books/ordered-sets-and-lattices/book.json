@@ -59,6 +59,16 @@
       "title": "第九章　代数格的紧元与理想表示"
     },
     {
+      "id": "priestley-spaces-and-distributive-duality",
+      "file": "10_priestley_spaces_and_distributive_duality.md",
+      "title": "第十章　无限分配格的分离与 Priestley 对偶"
+    },
+    {
+      "id": "continuous-posets-and-scott-topology",
+      "file": "11_continuous_posets_and_scott_topology.md",
+      "title": "第十一章　逼近关系与 Scott 拓扑"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

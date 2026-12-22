@@ -29,6 +29,16 @@
       "title": "第三章　预测打分怎样控制分类错误"
     },
     {
+      "id": "growth-functions-and-vc-dimension",
+      "file": "04_growth_functions_and_vc_dimension.md",
+      "title": "第四章　无限多条规则，在有限样本上能有几种判法"
+    },
+    {
+      "id": "vc-symmetrization-and-generalization",
+      "file": "05_vc_symmetrization_and_generalization.md",
+      "title": "第五章　两份样本如何控制看过数据才选出的规则"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

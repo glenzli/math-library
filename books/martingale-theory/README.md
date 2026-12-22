@@ -10,6 +10,8 @@
 2. [随机何时停下来不改变平均值](02_stopping_time_gambling_free.md)
 3. [一条价格路径反复越过区间时有什么约束](03_martingale_upcrossing_finite.md)
 4. [路径已经收敛，为什么均值还会跑掉](04_martingale_convergence_uniform_integrability.md)
+5. [未来的方差怎样逐步累加](05_square_integrable_martingales.md)
+6. [只知道终点的波动，怎样控制途中最大偏移](06_doob_lp_maximal_inequality.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -17,4 +19,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-由终值表示可进一步研究递增信息的条件期望、鞅差的平方函数与多种最大不等式。
+第五章从鞅差得到可预测二次变差与平方等距，第六章用 Doob 最大不等式控制整段路径。之后可以讨论有界鞅差的集中界，以及条件方差如何进入鞅的中心极限定理。

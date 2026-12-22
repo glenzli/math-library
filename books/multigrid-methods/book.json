@@ -29,6 +29,16 @@
       "title": "第三章　粗网格为什么能从能量里消掉一个正交分量"
     },
     {
+      "id": "recursive-v-w-cycles-and-energy",
+      "file": "04_recursive_v_w_cycles_and_energy.md",
+      "title": "第四章　粗解也用迭代：V 循环和 W 循环"
+    },
+    {
+      "id": "uniform-v-cycle-for-1d-poisson",
+      "file": "05_uniform_v_cycle_for_1d_poisson.md",
+      "title": "第五章　网格越细，V 循环仍然快吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

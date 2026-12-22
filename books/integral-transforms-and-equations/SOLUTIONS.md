@@ -236,3 +236,140 @@ $$
 对 $u_n(x)=\sqrt2\sin(n\pi x)$，函数 $u_n/(n\pi)^2$ 也满足 $w''=-u_n$ 及两个零端点条件；差的二阶导数为零、端点也为零，故两函数相同。由 $\|u_n\|_2=1$，得到 $\|\mathcal Ku_n\|_2=(n\pi)^{-2}\to0$。若其值域上的逆有界，就应有某个常数 $D$ 使 $1=\|u_n\|_2\le D\|\mathcal Ku_n\|_2$ 对每个 $n$ 成立，矛盾。这只用到一列具体输入，没有用正弦系的完备性。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 齐次解的通量恒定，因此 $U(x)=x/\kappa$、$V(x)=(\ell-x)/\kappa$、$D=\ell/\kappa$。代入得
+$$
+G(x,t)=\frac{\min(x,t)(\ell-\max(x,t))}{\kappa\ell}.
+$$
+令 $f=1$，直接对 $-\kappa u''=1$ 积分并施加两端为零，得 $\mathcal G1(x)=x(\ell-x)/(2\kappa)$。由于 $G\ge0$，
+$$
+|(\mathcal Gf)(x)|\le \|f\|_\infty(\mathcal G1)(x)\le \|f\|_\infty\frac{\ell^2}{8\kappa}.
+$$
+取 $f=1$、$x=\ell/2$ 达到等号，所以算子范数恰为 $\ell^2/(8\kappa)$。若端点改为给定的 $A_0,A_\ell$，仿射函数 $L_0(x)=A_0+(A_\ell-A_0)x/\ell$ 已有这两个端点且 $LL_0=0$；于是解为 $L_0+\mathcal Gf$。相同的核只积分右端，不会自行改变边界值。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 这里 $R(x)=x/(1+x)$、$R_b=1/2$。令 $m=\min(x,t)$、$M=\max(x,t)$，则
+$$
+G(x,t)=\frac{m}{1+m}\,\frac{1-M}{1+M}.
+$$
+对 $f=1$，积分一次得 $pu'=c-x$。用
+$$
+\int_0^x\frac{t}{(1+t)^2}\,dt=\log(1+x)-\frac{x}{1+x}
+$$
+和左端值，得到 $u(x)=(c+1)x/(1+x)-\log(1+x)$。右端值要求 $c+1=2\log2$，故
+$$
+u(x)=2\log2\,\frac{x}{1+x}-\log(1+x).
+$$
+$u(0)=u(1)=0$，且 $(1+x)^2u'=2\log2-(1+x)$，导数为 $-1$。由定理 4.2，该解也正是 $\int_0^1G(x,t)\,dt$。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 取 $U(x)=\sinh(\rho x)/\rho$、$V(x)=\sinh(\rho(\ell-x))/\rho$，它们满足两端的归一化初值，$D=\sinh(\rho\ell)/\rho$。设 $m=\min(x,t)$、$M=\max(x,t)$，得到
+$$
+G_\rho(x,t)=\frac{\sinh(\rho m)\sinh(\rho(\ell-M))}{\rho\sinh(\rho\ell)}.
+$$
+令 $\sigma(y)=\sinh y/y$（$y\ne0$），$\sigma(0)=1$。它在 $0$ 连续，因此
+$$
+G_\rho(x,t)=\frac{m(\ell-M)}{\ell}\frac{\sigma(\rho m)\sigma(\rho(\ell-M))}{\sigma(\rho\ell)}.
+$$
+三个 $\sigma$ 的自变量均属于 $[0,\rho\ell]$，因而都一致趋于 $1$，分母最终离零有界。第一个因子有界，与练习 4.1 的 $\kappa=1$ 的核相同，故所示收敛是整张正方形上的一致收敛，包括两支相交的对角线。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 定义
+$$
+w(x)=-\frac1\pi\int_0^x\sin(\pi(x-t))f(t)\,dt .
+$$
+求导得 $w'(x)=-\int_0^x\cos(\pi(x-t))f(t)\,dt$，再求导得 $w''=-f-\pi^2w$。$w(0)=w'(0)=0$，故所有满足左端条件的解是 $w(x)+c\sin(\pi x)$：两解之差满足齐次常微分方程，其余弦系数由左端条件消去。由于 $\sin(\pi)=0$，右端条件无法由选择 $c$ 来补救，并且
+$$
+w(1)=-\frac1\pi\int_0^1\sin(\pi t)f(t)\,dt.
+$$
+因此存在解的充要条件为 $\int_0^1 f(t)\sin(\pi t)\,dt=0$；满足时以上表达式允许任意 $c\in\mathbb R$。$f=1$ 时积分为 $2/\pi\ne0$，无解。这与 Fredholm 相容条件一致，但这里可以直接从端点值读出来。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 给任一连续右端 $f$，记 $u_i=\mathcal G_i f$、$h=q_2-q_1$。同一端点条件下，
+$$
+L_1(u_1-u_2)=f-(L_2u_2-hu_2)=hu_2 .
+$$
+由解的唯一性，$\mathcal G_1 f-\mathcal G_2 f=\mathcal G_1(h\,\mathcal G_2f)$。连续核和有限区间使两重积分绝对可积，交换积分后得到题给右端的积分算子。对每个固定 $x$，两侧核之差是关于 $t$ 的连续函数；取这个差本身为 $f$，得它平方的积分为零，所以核逐点相等。
+
+若 $h\ge0$ 连续且不恒零，必有内部开区间使 $h>0$。由命题 4.3，第一个和第二个核在内部均正，对任意 $x,t\in(a,b)$，积分因此严格正。所以 $G_1(x,t)>G_2(x,t)$；在端点处两核为零。再用 $f\ge0$ 连续且不恒零，在内部取一段 $f>0$ 的区间积分，就有 $(\mathcal G_1f)(x)>(\mathcal G_2 f)(x)$ 对每个内部 $x$ 成立。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 对点 $0,1$，矩阵是 $\left(\begin{smallmatrix}0&1\\1&2\end{smallmatrix}\right)$，行列式为 $-1$。例如用系数 $(2,-1)$，二次型是 $-2<0$。连续输入也可直接见到同一失败：取 $f(x)=x-7/12$，有 $\int_0^1f=-1/12$、$\int_0^1xf=1/24$，所以
+$$
+\langle\mathcal K f,f\rangle
+=2\left(\int_0^1f\right)\left(\int_0^1x f(x)\,dx\right)=-\frac1{144}.
+$$
+相反，$K_+(x,t)=(2x-1)(2t-1)$ 在 $x=0,t=1$ 处取 $-1$，但其二次型是 $\bigl(\int_0^1(2x-1)f(x)\,dx\bigr)^2\ge0$。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 令 $h(x)=2x-1$，则 $\int_0^1h=0$、$\|h\|_2^2=1/3$。因此 $1$ 和 $\sqrt3 h$ 构成积分算子值域的一组标准正交基，分别有特征值 $2$ 和 $(3/4)(1/3)=1/4$。其正交补的特征值是 $0$，所以迹为 $2+1/4=9/4$，亦等于 $\int_0^1(2+\tfrac34h(x)^2)\,dx$。只保留首项后，算子余项在 $\sqrt3 h$ 的方向将向量乘以 $1/4$、其余方向消去，所以算子误差是 $1/4$。核余项是 $(3/4)h(x)h(t)$，其最大绝对值在 $(0,0)$ 可取到，为 $3/4$。在同一个截断下，两种误差并不相等。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 将关于 $t$ 的积分在 $t=x$ 处分开，得
+$$
+w(x)=\int_0^x t f(t)\,dt+x\int_x^1 f(t)\,dt,\qquad
+w'(x)=\int_x^1f(t)\,dt .
+$$
+$f\in L^2$ 时，移动端点的两项在几乎处处求导中抵消，后一式连续且绝对连续，故 $w''=-f$ 几乎处处，端点条件也立即成立。分部积分的边界项由于 $w(0)=w'(1)=0$ 消失，给出 $\langle\mathcal K f,f\rangle=\int_0^1|w'|^2\ge0$。
+
+若 $\mathcal K e=\lambda e$ 且 $\lambda>0$，先取其连续代表再用微分关系，得到 $-e''=\lambda^{-1}e$、$e(0)=e'(1)=0$。写 $e(x)=c\sin(\omega x)$，其中 $\omega=1/\sqrt\lambda>0$。非零解要求 $\cos\omega=0$，从而对 $n\ge1$
+$$
+\omega_n=(n-\tfrac12)\pi,\qquad
+\lambda_n=\frac{1}{\omega_n^2},\qquad e_n(x)=\sqrt2\sin(\omega_n x).
+$$
+归一化用到 $\int_0^1\sin^2(\omega_n x)\,dx=1/2$。反过来，$\lambda_n e_n$ 满足以 $e_n$ 为右端的同一混合边值问题；任意两解之差为一次多项式，其左端值和右端导数为零，故差为零。这样已列出全部正特征值。由定理 5.3，
+$$
+\sum_{n=1}^\infty\frac{4}{\pi^2(2n-1)^2}=\int_0^1x\,dx=\frac12,
+$$
+故 $\sum_{n\ge1}(2n-1)^{-2}=\pi^2/8$。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 若有无穷多个正特征值，因 $\lambda_j\to0$，后面所有 $|1-\alpha\lambda_j|$ 皆可统一下界为 $1/2$；前面剩有限个数，各非零，所以 $\delta>0$。若序列有限或为空，由定义亦得 $\delta>0$。在 $\ker\mathcal K$ 上两个算子 $\mathcal K,\mathcal K_N$ 为零；在 $e_j$ 上分别乘以 $\lambda_j$ 和 $\lambda_j\mathbf 1_{\{j\le N\}}$。由引理 5.2 的完备分解，有界的系数倒数定义出两个真正的逆（与原算子复合后沿每个分量是恒等）。
+
+逆之差在零空间及前 $N$ 个方向为零，在每个余下方向乘以
+$$
+\frac{1}{1-\alpha\lambda_j}-1=\frac{\alpha\lambda_j}{1-\alpha\lambda_j}.
+$$
+其绝对值至多 $|\alpha|\lambda_{N+1}/\delta$。由正交分量的平方范数求和可知，这也是整个算子差的范数上界。余项没有时两逆相同，所以约定出的零上界有效。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 若 $\partial_xK_N(\cdot,t)$ 一致收敛，其极限 $v$ 必连续。对每个 $x\in[0,1]$，有限和光滑且 $K_N(0,t)=0$，所以
+$$
+K_N(x,t)=\int_0^x\partial_xK_N(s,t)\,ds .
+$$
+一致收敛允许积分取极限，由定理 5.3 的核值收敛得 $G(x,t)=\int_0^x v(s)\,ds$。右侧应为 $C^1$ 函数，但 $G(x,t)$ 在 $x<t$ 的斜率为 $1-t$、在 $x>t$ 的斜率为 $-t$，在内部的 $x=t$ 处相差 $1$。因此普通导数不可能在整个区间一致收敛。这不否定远离对角线的其他收敛方式。
+
+</div>

@@ -29,6 +29,16 @@
       "title": "第三章　用后来的读数重估过去：固定区间平滑"
     },
     {
+      "id": "finite-window-observability",
+      "file": "04_finite_window_observability.md",
+      "title": "第四章　同一支温度计，连续读几次能分清哪些状态"
+    },
+    {
+      "id": "scalar-kalman-steady-state",
+      "file": "05_scalar_kalman_steady_state.md",
+      "title": "第五章　滤波误差什么时候会稳定下来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

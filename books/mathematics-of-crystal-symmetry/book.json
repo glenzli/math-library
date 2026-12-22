@@ -39,6 +39,16 @@
       "title": "第五章　带权基元的结构因子与对称消光"
     },
     {
+      "id": "wyckoff-positions-and-affine-torus-fixed-loci",
+      "file": "06_wyckoff_positions_and_affine_torus_fixed_loci.md",
+      "title": "第六章　仿射环面的固定点与 Wyckoff 位置"
+    },
+    {
+      "id": "site-symmetry-and-tensor-averaging",
+      "file": "07_site_symmetry_and_tensor_averaging.md",
+      "title": "第七章　位点对称性怎样约束局部张量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

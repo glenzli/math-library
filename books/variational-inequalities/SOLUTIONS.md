@@ -212,3 +212,131 @@ $$
 由 $\|x_k-u\|^2\le2(\|x_k-y_k\|^2+\|y_k-u\|^2)$，代入就有题中的界。因为 $0<d\le1-\tau L<1$，平方距离每步由一个严格小于 $1$ 的常数控制；反复运用得到线性收敛。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 因 $\int_0^L v'=0$，
+$$
+v(x)=\int_0^L \left(\mathbf 1_{(0,x)}(t)-\frac{x}{L}\right)v'(t)\,dt .
+$$
+括号内的函数记为 $k_x$，它的积分为零，且
+$$
+\|k_x\|_2^2=x(1-x/L)^2+(L-x)(x/L)^2=\frac{x(L-x)}{L}.
+$$
+故点值泛函的范数至多为 $\sqrt{x(L-x)/L}$。取 $v(t)=\int_0^t k_x(s)\,ds$，它属于 $V$ 且不为零，Cauchy–Schwarz 正好取等。对 $x$ 取最大值得 $\|v\|_\infty\le\frac{\sqrt L}{2}\|v\|_V$；在 $x=L/2$ 处用刚才的函数取等，因此嵌入的范数是 $\sqrt L/2$。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 取连接 $(0,0),(c,h),(L,0)$ 的两段折线
+$$
+u(x)=\begin{cases} hx/c,&x\le c,\\ h(L-x)/(L-c),&x\ge c.\end{cases}
+$$
+左侧障碍从 $c-d$ 开始上升，斜率 $h/d$ 大于该折线的左斜率 $h/c$；它们在 $c$ 取同高，所以在 $c-d\le x<c$ 折线严格高于障碍。右边比对两条降线，或将 $x$ 换成 $L-x$ 作同一推理，也得严格不等式；在障碍支撑外的内部点，折线为正。故 $u$ 唯一的内部接触点是 $c$。对任意 $\phi\in V$，分段积分得
+$$
+a(u,\phi)=\frac h c\bigl(\phi(c)-\phi(0)\bigr)
+-\frac h{L-c}\bigl(\phi(L)-\phi(c)\bigr)
+=h\left(\frac1c+\frac1{L-c}\right)\phi(c).
+$$
+取 $\phi=v-u$，对 $v\in K_\psi$ 有 $\phi(c)\ge0$，故由定理 4.1，$u$ 确是唯一解。
+
+若这个反力等于 $\int_0^L \lambda\phi$ 且 $\lambda\in L^2$，取一列在 $c$ 处值为 $1$、支撑缩到 $c$ 的非负尖顶函数 $\phi_\epsilon$。每个都在 $V$ 中，且 $\|\phi_\epsilon\|_2\le\sqrt{2\epsilon}\to0$。Cauchy–Schwarz 迫使积分趋于零，但已算出的反力在每个 $\phi_\epsilon$ 上都是同一个正数，矛盾。所以这里的反力只能通过点值等更一般的泛函表示，而不是平方可积密度。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 取 $\eta=(u_1-u_2)_+\in V$。则 $u_1-\eta=\min(u_1,u_2)$ 不低于 $\psi_1$，因为 $u_1\ge\psi_1$ 且 $u_2\ge\psi_2\ge\psi_1$；$u_2+\eta=\max(u_1,u_2)$ 也不低于 $\psi_2$。两者都是合法试探函数。代入两个变分不等式有
+$$
+a(u_1,\eta)\le\int_0^L f_1\eta,\qquad
+a(u_2,\eta)\ge\int_0^L f_2\eta.
+$$
+相减，并用正部导数公式，得到 $\|\eta\|_V^2=a(u_1-u_2,\eta)\le\int_0^L(f_1-f_2)\eta\le0$。因此 $\eta=0$，即 $u_1\le u_2$ 处处成立。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 无障碍解为 $w(x)=(F/2)x(1-x)$。令 $B=1/4-c>0$、$\beta=1-F/2$，去载荷后的障碍为 $g(x)=\beta x(1-x)-B$。$w$ 可行恰当且仅当 $\beta\le4B$：必要性只需在中点代入；充分性在 $\beta\ge0$ 时由 $x(1-x)\le1/4$，在 $\beta<0$ 时由 $x(1-x)\ge0$。所以临界载荷 $F_*=8c$。当 $F=F_*$ 时，$u=w$，仅在 $x=1/2$ 接触，反力为零；$F>F_*$ 时 $u=w$、没有接触，反力仍为零。
+
+若 $F<F_*$，则 $\beta>4B>0$。取 $a=\sqrt{B/\beta}\in(0,1/2)$，令
+$$
+z(x)=\begin{cases}
+\beta(1-2a)x,&0\le x\le a,\\
+\beta x(1-x)-B,&a\le x\le1-a,\\
+\beta(1-2a)(1-x),&1-a\le x\le1 .
+\end{cases}
+$$
+它与 $g$ 在中段重合，左端直线比 $g$ 高 $\beta(x-a)^2$，右端由对称性得到。接点导数连续且 $z''=-2\beta$ 仅在中段、段外为零。因此 $u=w+z$ 可行，对任意 $v\in K_\psi$，其残量在 $v-u$ 上的值为 $2\beta\int_a^{1-a}(v-\psi)\ge0$，所以它是唯一解。接触集为 $[a,1-a]$，反力泛函为 $\mathscr R(v)=2\beta\int_a^{1-a}v(x)\,dx$。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 记 $b$ 为连接共同端点值的仿射函数，设 $d_i=\psi_i-b\in V$，则 $K_{\psi_i}=d_i+K_b$。投影公式改写为
+$$
+P_{K_{\psi_i}}w_i=d_i+P_{K_b}(w_i-d_i)
+=w_i-(\operatorname{Id}-P_{K_b})(w_i-d_i).
+$$
+对任意 $x,y\in V$，令 $p=P_{K_b}x-P_{K_b}y$。由推论 2.3，$\|p\|_V^2\le a(p,x-y)$，故
+$$
+\|(x-y)-p\|_V^2=\|x-y\|_V^2-2a(p,x-y)+\|p\|_V^2\le\|x-y\|_V^2.
+$$
+所以固定同一个无障碍解 $w$ 时，上面的投影公式说明改变障碍使解的变化不超过 $\|d_1-d_2\|_V$。固定同一个障碍时，推论 2.3 说明改变 $w$ 使解的变化不超过 $\|w_1-w_2\|_V$。依次改变这两项并用三角不等式，即得所求。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 两个内部节点的帽函数面积均为 $1/3$，网格步长为 $1/3$，故
+$$
+A=\begin{pmatrix}6&-3\\-3&6\end{pmatrix},\qquad F=(-1,-1)^{\mathsf T}.
+$$
+若两个节点都贴障碍，$U=(1/2,0)^{\mathsf T}$，此时第二残量为 $-3/2+1=-1/2<0$，不能满足互补条件。令第一点取 $1/2$，第二点离开障碍，其残量必须为零，于是 $-3/2+6U_2+1=0$ 得 $U_2=1/12$。此时第一残量为 $3-1/4+1=15/4$，因此 $R=(15/4,0)^{\mathsf T}$，两个节点的间隙为 $(0,1/12)^{\mathsf T}$。间隙和残量均非负，互补成立，故这组节点值加上两端的零值所确定的折线，就是唯一离散解。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 障碍本身连续凹且两端为零，故 $u=\psi$。$I_{\mathcal T}\psi$ 的折线斜率不增，亦为凹函数，所以是插值障碍自己的最小凹上界。由定理 5.1，$u_{\mathcal T}=I_{\mathcal T}\psi$。记 $D=m_--m_+>0$。只有包含 $c$ 的网格段与原障碍不同，其插值斜率为 $(a m_-+b m_+)/(a+b)$。于是误差在 $[r,c]$ 的斜率为 $bD/(a+b)$，在 $[c,s]$ 的斜率为 $-aD/(a+b)$。由此
+$$
+\|u-u_{\mathcal T}\|_V^2
+=a\left(\frac{bD}{a+b}\right)^2+b\left(\frac{aD}{a+b}\right)^2
+=\frac{ab}{a+b}D^2,\qquad
+\|u-u_{\mathcal T}\|_\infty=\frac{ab}{a+b}D .
+$$
+后一极值在 $c$ 取得。若在一列等分网格上 $a,b$ 均占该段固定正比例，则 $a+b=h$，两种范数误差分别与 $h^{1/2}$、$h$ 成正比。例如尖点在中点、等分段数不断取奇数时即如此。该障碍的斜率有跃变，不满足定理 5.2 中光滑误差率的假设。若某一网格把 $c$ 直接取为节点，插值就精确，不能用这一特例替代一般误差率。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** $z_{\mathcal T'}$ 是连续凹函数，在所有粗网格节点处不低于 $g$。由凹性，它位于粗网格上相邻节点的 $g$ 值连线之上，也就是 $z_{\mathcal T'}\ge I_{\mathcal T}g$。由粗网格最小凹上界的定义，$z_{\mathcal T'}\ge z_{\mathcal T}$；而 $z_{\mathcal T'}\le z$ 已见定理 5.1。若 $f\ge0$，$w''=-f\le0$，所以 $w$ 凹。细网格插值不超过 $w$，在粗节点与粗插值相同，且细网格折线本身凹（相邻网格段的平均斜率不增），故 $I_{\mathcal T}w\le I_{\mathcal T'}w\le w$。与刚才的 $z$ 比较相加，即得 $u_{\mathcal T}\le u_{\mathcal T'}\le u$。
+
+在 $[0,1]$ 上取 $f=-2,\psi=-1$，则 $w(x)=x^2-x\ge-1/4>-1$，障碍在连续问题中不生效。$g<0$，且各插值 $I_{\mathcal T}g<0$，故 $z=z_{\mathcal T}=0$。$u_{\mathcal T}=I_{\mathcal T}w$，而 $w$ 严格凸，它的弦处处不低于 $w$、加密所得的诸弦处处不高于粗弦。所以 $u_{\mathcal T}\ge u_{\mathcal T'}\ge u$，新增内部节点所在处第一个不等号严格。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** $\psi$ 本身是凹函数且两端为零，故 $u=\psi$。其节点插值也凹，恰为插值障碍的最小凹上界，故 $u_{\mathcal T}=I_{\mathcal T}\psi$。记 $h=1/N$。在任意网格段 $[r,s]$ 上，误差是 $(x-r)(s-x)$，峰值为 $h^2/4$。其导数为 $r+s-2x$，在这一段平方积分为 $4\int_{-h/2}^{h/2}t^2\,dt=h^3/3$。对 $N$ 段求和得到
+$$
+\|u-u_{\mathcal T}\|_V=\frac h{\sqrt3},\qquad
+\|u-u_{\mathcal T}\|_\infty=\frac{h^2}{4}.
+$$
+定理 5.2 的一致误差上界是 $h^2\|\psi''\|_\infty/8=h^2/4$，恰好达到。这个例子中，所有节点上的误差都为零，最大误差却在每段的中点。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 从原障碍与改动后的障碍分别减去同一个无障碍解的节点值，再将两组数据线性插值，得到 $g_1,g_2$。每个网格段上的差是仿射的，端点差绝对值不超过 $\delta$，故 $\|g_1-g_2\|_\infty\le\delta$。令 $z_1,z_2$ 为两条最小凹上界。$z_1+\delta$ 是 $g_2$ 的凹上界并且端点非负，故 $z_2\le z_1+\delta$；交换二者同得 $z_1\le z_2+\delta$。按定理 5.1，加回同一个 $I_{\mathcal T}w$ 后，两解的一致误差与 $\|z_1-z_2\|_\infty$ 相同，所以不超过 $\delta$。
+
+取 $[0,1]$、网格 $(0,1/2,1)$、$f=0$。原节点障碍全为零，离散解是零；只把中点障碍提高到 $\delta>0$，离散解就是连接 $(0,0),(1/2,\delta),(1,0)$ 的凹折线。两解在中点差为 $\delta$，达到该界。
+
+</div>

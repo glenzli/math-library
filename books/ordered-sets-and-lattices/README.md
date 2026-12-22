@@ -15,6 +15,8 @@
 7. [格中的理想与素滤子](07_ideals_and_prime_filters.md)
 8. [模格的区间转置与秩](08_modular_lattices_and_rank.md)
 9. [代数格的紧元与理想表示](09_algebraic_lattices_and_compact_elements.md)
+10. [无限分配格的分离与 Priestley 对偶](10_priestley_spaces_and_distributive_duality.md)
+11. [逼近关系与 Scott 拓扑](11_continuous_posets_and_scott_topology.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -25,8 +27,4 @@
 
 与点集拓扑的 Boolean 代数、数学逻辑的关系以及范畴论中的偏序范畴并读。
 
-下一批章节依学科主线安排如下。
-
-1. 无限分配格的分离与表示（Boolean 代数和 Stone 对偶另见《点集拓扑》第十三章）
-2. 连续格、逼近关系与 Scott 拓扑
-3. 格的完备性与同态的进一步例子
+第十章的 Boolean 特例可与《点集拓扑》第十三章的 Stone 对偶并读。接下来可考察格的完备性与同态的进一步例子。

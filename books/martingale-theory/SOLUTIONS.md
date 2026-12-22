@@ -274,3 +274,134 @@ $$
 **练习 4.5 题解。** $X_0=\mathbb E Y=3/2$；对 $n\ge1$，由独立性 $\mathbb E[B\mid A]=1/2$，故 $X_n=2A+1/2$，这也是 $X_\infty$。实际的 $Y=2A+B$ 从未等于这个极限，因为 $B$ 只取 $0,1$。观察越来越久还不能知道 $B$，终值表示只承诺估计所使用信息下的条件均值。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 第一项均值为零；对后两项，系数 $1+\epsilon_1$ 与 $1+\epsilon_2$ 在相应的前一步已经知道，而新 $\epsilon_k$ 独立于已知信息且均值为零。所以三项都是鞅差。由于 $\epsilon_k^2=1$，各项平方在前一步已经确定：
+$$
+[M]_3=\langle M\rangle_3=1+(1+\epsilon_1)^2+(1+\epsilon_2)^2.
+$$
+每个后续的平方项以概率 $1/2$ 取零、以概率 $1/2$ 取四，期望为二。因此由命题 5.2，$\mathbb E M_3^2=1+2+2=5$。事件 $\{D_2=0\}$ 恰好是 $\{D_1=-1\}$，概率是 $1/2$；它们的交集概率也是 $1/2$ 而不是 $1/4$。所以 $D_1,D_2$ 虽然正交，仍然相互依赖。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 若 $H_k=\epsilon_k$，每项变换后的增量是 $\epsilon_k^2=1$，故从零起步的过程恒等于 $n$。条件平均每步增加一，所以它不是鞅；这里的权重用了本步才揭晓的信息。
+
+若 $H_1=0$ 而 $H_k=\epsilon_{k-1}$（$k\ge2$），则权重对 $\mathcal F_{k-1}$ 可测。条件平方 $\mathbb E(D_k^2\mid\mathcal F_{k-1})=1$，故按命题 5.6，变换是零起点鞅，方差为 $\mathbb E\sum_{k=1}^n H_k^2=n-1$。这一步并不需要证明变换后的增量彼此独立，只用它们是平方可积鞅差。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 因为 $T$ 是停止时刻，$\{T\ge k\}$ 是 $\{T\le k-1\}$ 的补集，故 $H_k=\mathbf 1_{\{T\ge k\}}$ 对 $\mathcal F_{k-1}$ 可测。即使 $T=0$，都有
+$$
+M_T-M_0=\sum_{k=1}^n\mathbf 1_{\{T\ge k\}}D_k
+$$
+（若 $T=0$，所有指示量均为零）。$H_k$ 有界且 $H_k^2=H_k$，用命题 5.6 得
+$$
+\mathbb E(M_T-M_0)^2
+=\mathbb E\sum_{k=1}^n\mathbf 1_{\{T\ge k\}}\mathbb E(D_k^2\mid\mathcal F_{k-1})
+=\mathbb E\langle M\rangle_T.
+$$
+右边是可预测的条件平方记账，在每一步先取上一刻下的条件平均，然后只累计被停止规则保留的那些步；它并不把某一条路径上的实际平方和等同于这个预测值。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 展开乘积增量，
+$$
+M_kN_k-M_{k-1}N_{k-1}= M_{k-1}E_k+N_{k-1}D_k+D_kE_k.
+$$
+这些乘积可积，由 Cauchy–Schwarz 和鞅差条件（如有需要先截断前一时刻因子）可得前两项对 $\mathcal F_{k-1}$ 的条件均值为零。第三项的条件均值正是题设要减去的那一个增量，故扣除其累计和后所得过程是鞅。
+
+对题中具体的两列增量，$(\epsilon_k,\eta_k)$ 独立于前一刻信息且坐标间独立。所以
+$$
+\mathbb E[\epsilon_k(a\epsilon_k+b\eta_k)\mid\mathcal F_{k-1}]=a.
+$$
+补偿量是 $na$。与另一个鞅共有的那部分增量贡献了 $a$，独立且中心化的一部分没有贡献。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 在顺次揭晓的信息下，$D_k$ 是鞅差，且 $\mathbb E D_k^2=1/k^2$。总和收敛，故由命题 5.7 得到平方可积的极限。对固定 $n$，令 $m\to\infty$ 用 $M_m$ 的 $L^2$ 收敛及命题 5.2，
+$$
+\mathbb E|M_\infty-M_n|^2
+=\lim_{m\to\infty}\sum_{k=n+1}^m\frac1{k^2}
+=\sum_{k>n}\frac1{k^2}\le\int_n^\infty x^{-2}\,dx=\frac1n.
+$$
+改成 $\epsilon_k/\sqrt k$ 后，$\mathbb E D_k^2=1/k$，调和级数发散，因而 $\sup_n\mathbb E M_n^2=+\infty$，按命题 5.7 不会有 $L^2$ 收敛。这一推理直接否定的是平方收敛，并没有单独判定路径是否收敛。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 两个符号相同的两种情况，终点为 $2$ 或 $-2$，沿途最大绝对值为 $2$。符号相反的两种情况，终点是零，最大绝对值为第一步的 $1$。每种符号对等概率，故
+$$
+\Pr(M_2^*=1)=1/2,\quad \Pr(M_2^*=2)=1/2,\quad
+\mathbb E(M_2^*)^2=\frac{1+4}{2}=\frac52.
+$$
+两个增量方差各为 $1$，$B_{0,2}=2$。命题 6.4 的阈值概率上界等于 $2/2^2=1/2$，这次恰好等于真概率；二阶矩上界是 $4B_{0,2}=8$，大于真值 $5/2$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 若前面已有零，则之后一直是零；若前面全为一，下一项以概率 $q$ 变成旧值的 $1/q$ 倍，以概率 $1-q$ 变成零。条件平均为旧值，所以过程是非负鞅，$\mathbb E M_n=\mathbb E M_0=1$。若首次零出现在第 $j+1$ 步，$j<n$，最大值为 $q^{-j}$，概率为 $q^j(1-q)$；若一直为一，最大值为 $q^{-n}$，概率为 $q^n$。故
+$$
+\mathbb E M_n^*=\sum_{j=0}^{n-1}q^{-j}q^j(1-q)+q^{-n}q^n
+=1+n(1-q).
+$$
+对任意固定的 $q<1$，这个数随 $n$ 无界，而终点的 $L^1$ 范数始终是 $1$。因此无法用独立于时域的常数控制两者之比。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 各项方差是 $4^{-k}$，所以 $B_m=\sum_{k>m}4^{-k}=4^{-m}/3$。推论 6.5 给出
+$$
+\Pr\!\left(\sup_{k\ge m}|M_k-M_m|>\epsilon\right)
+\le\frac{4^{-m}}{3\epsilon^2},\qquad
+\mathbb E\!\left[\sup_{k\ge m}|M_k-M_m|^2\right]\le\frac43\,4^{-m}.
+$$
+取 $\epsilon=1/8$，概率界变为 $64/(3\cdot4^m)$；要求它至多为 $1/100$，等价于 $4^m\ge6400/3$。由于 $4^5=1024$、$4^6=4096$，最小的 $m$ 为 $6$。这只是用这个概率界确定的时点，并非对实际路径的断言。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 条件 Jensen 应用于凸函数 $x\mapsto\|x\|_2$，给出
+$$
+\mathbb E(\|M_{k+1}\|_2\mid\mathcal F_k)
+\ge\|\mathbb E(M_{k+1}\mid\mathcal F_k)\|_2=\|M_k\|_2.
+$$
+各分量可积，因而欧氏长度也可积。定理 6.2 取 $p=2$ 后提供
+$$
+\mathbb E\max_{k\le n}\|M_k\|_2^2\le4\mathbb E\|M_n\|_2^2.
+$$
+终点平方可积也确保每个先前分量平方可积，因为 $M_k$ 是 $M_n$ 的条件期望。逐分量应用命题 5.2，再对有限的分量求和，便得
+$$
+\mathbb E\|M_n\|_2^2
+=\mathbb E\|M_0\|_2^2+\sum_{k=1}^n\mathbb E\|M_k-M_{k-1}\|_2^2.
+$$
+由此得到用增量平方量控制向量最大偏移的上界。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 在路径收敛的事件上，$|M_\infty-M_m|\le\sup_{j\ge m}|M_j-M_m|$，因为左边是右边所列数值的一个极限。因此对每个 $k\ge m$，
+$$
+|M_k-M_\infty|\le |M_k-M_m|+|M_\infty-M_m|
+\le2\sup_{j\ge m}|M_j-M_m|.
+$$
+先取上确界，再平方和取期望，按推论 6.5 得到 $4\cdot4 B_m=16B_m$。$M_\infty$ 通常依赖时刻 $k$ 之后的信息，所以 $M_k-M_\infty$ 未必对 $\mathcal F_k$ 可测。例如 $M_0=0$，从时刻 $1$ 起恒为一个当时才揭晓的公平符号，那么 $M_0-M_\infty$ 对初始的平凡信息并不可测。没有适应性，就不能直接以该差值作原信息流下的鞅来套最大不等式。
+
+</div>

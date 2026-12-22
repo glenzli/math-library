@@ -14,10 +14,13 @@
 6. [Taylor 分解与多分次中的抵消](06_taylor_resolution_and_multigraded_cancellations.md)
 7. [Alexander 对偶与平方自由单项式理想](07_alexander_duality_and_squarefree_ideals.md)
 
+8. [线性商怎样逐个给出 Betti 数](08_linear_quotients_and_betti_numbers.md)
+9. [平方自由强稳定与移位复形](09_squarefree_stability_and_shifted_complexes.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-第六、七章分别从单项式生成元和对偶链接读取多分次 Betti 数。后续可继续研究线性分解、Reisner 判据与 Cohen–Macaulay 面环。
+第六、七章分别从单项式生成元和对偶链接读取多分次 Betti 数。第八、九章由线性商计算多分次 Betti 数，再将移位复形的对偶线性分解与链接消失对应起来。后续可继续研究 Reisner 判据与 Cohen–Macaulay 面环。

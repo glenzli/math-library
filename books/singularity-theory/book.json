@@ -39,6 +39,16 @@
       "title": "第五章　一元莫尔斯引理"
     },
     {
+      "id": "parametric-splitting-and-reduced-hessian",
+      "file": "06_parametric_splitting_and_reduced_hessian.md",
+      "title": "第六章　带参数分裂引理与约化 Hessian"
+    },
+    {
+      "id": "finite-order-germs-and-local-algebra",
+      "file": "07_finite_order_germs_and_local_algebra.md",
+      "title": "第七章　一元有限阶函数芽与局部代数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

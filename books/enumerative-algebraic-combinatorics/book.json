@@ -49,6 +49,16 @@
       "title": "第七章　对偶 Jacobi–Trudi 公式与转置对合"
     },
     {
+      "id": "young-tableau-row-insertion-and-permutations",
+      "file": "08_young_tableau_row_insertion_and_permutations.md",
+      "title": "第八章　杨表行插入与排列的双射"
+    },
+    {
+      "id": "matrix-rsk-and-dual-cauchy-bijections",
+      "file": "09_matrix_rsk_and_dual_cauchy_bijections.md",
+      "title": "第九章　矩阵 RSK 与两条 Cauchy 双射"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

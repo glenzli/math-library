@@ -54,6 +54,16 @@
       "title": "第八章　同余的中国剩余定理与有限拼接"
     },
     {
+      "id": "many-sorted-equations-and-free-algebras",
+      "file": "09_many_sorted_equations_and_free_algebras.md",
+      "title": "第九章　多排序等式演绎与自由代数"
+    },
+    {
+      "id": "term-monads-and-their-algebras",
+      "file": "10_term_monads_and_their_algebras.md",
+      "title": "第十章　项单子与它的代数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -49,6 +49,16 @@
       "title": "第七章　Alexander 对偶与平方自由单项式理想"
     },
     {
+      "id": "linear-quotients-and-betti-numbers",
+      "file": "08_linear_quotients_and_betti_numbers.md",
+      "title": "第八章　线性商怎样逐个给出 Betti 数"
+    },
+    {
+      "id": "squarefree-stability-and-shifted-complexes",
+      "file": "09_squarefree_stability_and_shifted_complexes.md",
+      "title": "第九章　平方自由强稳定与移位复形"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

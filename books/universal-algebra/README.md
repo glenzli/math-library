@@ -14,6 +14,8 @@
 6. [同余格与 Mal'cev 项](06_congruence_lattices_and_malcev_terms.md)
 7. [次直不可约代数与次直表示](07_subdirectly_irreducible_algebras_and_representation.md)
 8. [同余的中国剩余定理与有限拼接](08_finite_congruence_chinese_remainder.md)
+9. [多排序等式演绎与自由代数](09_many_sorted_equations_and_free_algebras.md)
+10. [项单子与它的代数](10_term_monads_and_their_algebras.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 与抽象代数的群、环和模，序理论与格，以及范畴论的单子和代数相互参照。
 
-第七、八章讨论怎样选出能区分元素的最粗商，以及何时可以拼接有限个商中的数据。后续可转向多排序代数及其范畴接口。
+第七、八章讨论怎样选出能区分元素的最粗商，以及何时可以拼接有限个商中的数据。第九、十章处理多排序代数的自由构造与项单子；后续可比较这一接口与有限积上的代数理论。

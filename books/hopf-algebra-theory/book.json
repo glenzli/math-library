@@ -44,6 +44,16 @@
       "title": "第六章　Hopf 模及其余不变元分解"
     },
     {
+      "id": "hopf-ideals-and-group-quotients",
+      "file": "07_hopf_ideals_and_group_quotients.md",
+      "title": "第七章　Hopf 理想与群的两种商"
+    },
+    {
+      "id": "universal-enveloping-and-pbw",
+      "file": "08_universal_enveloping_and_pbw.md",
+      "title": "第八章　泛包络代数与 PBW 定理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

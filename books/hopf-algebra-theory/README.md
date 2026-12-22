@@ -13,14 +13,13 @@
 5. [余模、矩阵系数与对偶代数作用](05_comodules_matrix_coefficients_and_dual_actions.md)
 6. [Hopf 模及其余不变元分解](06_hopf_modules_and_coinvariants.md)
 
+7. [Hopf 理想与群的两种商](07_hopf_ideals_and_group_quotients.md)
+8. [泛包络代数与 PBW 定理](08_universal_enveloping_and_pbw.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 各章从所需先修与可检验的例子出发。
 
-第五、六章从余模的群标签与对偶作用进入 Hopf 模基本定理。接下来可读：
-
-1. 李代数的泛包络与本原元
-2. 双代数态射、商与 Hopf 理想
-3. 对称函数及组合 Hopf 代数
+第五、六章从余模的群标签与对偶作用进入 Hopf 模基本定理。第七、八章建立 Hopf 商，再用消元证明泛包络代数的 PBW 基并读出本原空间。后续可读对称函数及组合 Hopf 代数。

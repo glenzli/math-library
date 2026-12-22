@@ -514,3 +514,127 @@ $$
 这里确实无法取反极：$t$ 是群状元，反极等式将要求 $S(t)t=1$，但 $t$ 在 $k[t]$ 中不可逆。失败与定理 6.5 不矛盾，它说明两种结构相容本身不能代替反极公理。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** $\varepsilon(t^m)=0$，$S(t^m)=(-t)^m$，所以余单位与反极总是满足条件。记 $X=t\otimes1$、$Y=1\otimes t$。两槽同时模去 $(t^m)$ 后，$\Delta(t^m)$ 在 $k[X,Y]/(X^m,Y^m)$ 中的像为
+$$
+\sum_{j=1}^{m-1}\binom mj X^jY^{m-j}.
+$$
+这里出现的单项式互异且都未被模去，故像为零当且仅当各中间系数都在 $k$ 中为零。特征零时，$m>1$ 的 $j=1$ 项系数为 $m\ne0$，所以只有 $m=1$ 可行。特征 $p$ 时，若 $m=p^a$，便有 $(X+Y)^m=X^m+Y^m$。若 $m=p^a u$、$p\nmid u$ 且 $u>1$，则 $(X+Y)^m=(X^{p^a}+Y^{p^a})^u$，其中 $X^{p^a}Y^{m-p^a}$ 的系数是 $u\ne0$，这一项两指数都严格小于 $m$，故不行。由命题 7.4 的生成元判据，恰是所列情形给出 Hopf 理想。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 共轭 $(123)(12)(123)^{-1}=(23)$ 不在 $L$，所以 $L$ 不是正规子群。但限制映射 $r:k^G\to k^L$ 仍是满射 Hopf 态射。它的核是所有在 $1_G,(12)$ 处为零的函数，基可取 $\delta_g$（$g\in G\setminus L$），故维数为 $6-2=4$。
+
+对任意 $l\in L$ 和 $f\in k^G$，转置 $r^*$ 在群基元 $[l]$ 上经配对读出的值是 $r(f)(l)=f(l)$。因此 $r^*:kL\to kG$ 就是把每个 $[l]$ 送到同名群基元的包含。这里转置方向是由函数商变成群代数的嵌入，而不是群代数的商。使嵌入保乘法、余乘和逆，只要求 $L$ 是子群，不需要它在 $G$ 中正规。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 将生成元右乘 $[g^{-2}]$，得到 $[1_G]-[g^3]$；反过来再右乘 $[g^2]$，得到原生成元。这两个生成元给出同一个理想。由命题 7.4 它是 Hopf 理想，并且由群元素在商中与单位元相等这一关系，其对应的子群是 $N=\langle g^3\rangle$。确实，$N=\{1_G,g^3\}$，由 $[g^3]-[1_G]$ 已生成 $N$ 所有单位差构成的理想。定理 7.5 给出商 $k(G/N)\cong kC_3$，可取 $[1_G],[g],[g^2]$ 的像作基。
+
+特征 $3$ 中仍有这三个不同的群基元，其中的线性独立性不受特征影响；所以正规子群、商的群代数描述与商基都不变。代数内部却会表现出不同性质，例如记 $u$ 为 $[g]$ 的像，特征 $3$ 时 $(u-1)^3=u^3-1=0$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 写 $\pi:H\to H/I$。转置 $\pi^*:\psi\mapsto\psi\pi$ 是单射，像恰是杀掉 $I$ 的函数：这样的线性函数唯一经商向量空间分解。对 $\psi,\theta\in (H/I)^*$，由 $\pi$ 保余乘，
+$$
+\bigl((\psi\pi)(\theta\pi)\bigr)(h)
+=(\psi\otimes\theta)((\pi\otimes\pi)\Delta_H(h))
+=(\psi\theta)(\pi(h)).
+$$
+所以转置保乘法。由 $\pi(ab)=\pi(a)\pi(b)$，对 $a\otimes b$ 取值可同样核查它保余乘。有限维性保证配对张量与完整的张量对偶空间一致，故逐项取值确定了余乘映射。单位、余单位和反极的检查分别是 $\pi$ 保余单位、单位和反极的转置。因此 $\pi^*$ 是 Hopf 嵌入，像是 Hopf 子代数 $I^\perp$。
+
+反过来，$B\hookrightarrow H^*$ 是 Hopf 嵌入；转置得到满射 $(H^*)^*\to B^*$，满射性可用任意线性函数从子空间延拓到全空间。按自然配对 $(H^*)^*\cong H$ 保持 Hopf 结构，且由上面同样的乘法、余乘配对检查，这个满射是 Hopf 态射。其核按定义是 $B^\perp$，定理 7.3 说明它是 Hopf 理想。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 余单位在 $x,y$ 上均为零，因此 $\varepsilon(xy)=0$，整个理想也被余单位杀掉。反极给 $S(xy)=(-y)(-x)=xy$，因而保持该主理想。可是
+$$
+\Delta(xy)=xy\otimes1+x\otimes y+y\otimes x+1\otimes xy .
+$$
+令 $A=k[x,y]/(xy)$，在 $A\otimes A$ 中首尾两项为零，中间两项 $\bar x\otimes\bar y$ 与 $\bar y\otimes\bar x$ 非零且线性无关：$A$ 有基 $1,x,x^2,\ldots,y,y^2,\ldots$ 的剩余类，这两项是不同的张量基元。即使特征为 $2$，二者之和也非零。所以式 (7.1) 的余乘条件失败。
+
+若要求 $A$ 上的 $\bar x,\bar y$ 都本原，且余乘保乘法，那么零元素 $\bar x\bar y=0$ 的余乘反而会等于这两个非零基元之和，矛盾。需要额外的余乘相容关系，不能只在乘法中删去它们的乘积。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解。** 括号为零时，定义关系只要求 $xy=yx$，PBW 基是 $x^a y^b$，故 $U(\mathfrak g)\cong k[x,y]$，其中 $x,y$ 都本原。非零多项式 $f$ 本原当且仅当满足
+$$
+f(X+X',Y+Y')=f(X,Y)+f(X',Y').
+$$
+置 $X'=0$、$Y=0$ 给 $f(X,Y')=f(X,0)+f(0,Y')$；所以 $f$ 分解成两个单变量的加法多项式。反过来两个这样的函数相加当然满足上述式子。用第三章定理 3.7 的单变量结论，特征零的本原空间为 $kx\oplus ky$，特征 $p$ 的为
+$$
+\bigoplus_{j\ge0}kx^{p^j}\ \oplus\ \bigoplus_{j\ge0}ky^{p^j}.
+$$
+这些直和中的元素只含有限多项；不存在另一个非零常数本原元，因为本原元的余单位为零。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解。** 由 $yx=xy-z$ 与 $z$ 中心，先得
+$$
+yx^2=(xy-z)x=x(xy-z)-zx=x^2y-2xz.
+$$
+再左乘 $y$ 得
+$$
+y^2x^2=(x^2y-2xz)y-2(xy-z)z=x^2y^2-4xyz+2z^2.
+$$
+所列各项按 $x<y<z$ 有序，整数系数在底域按其特征理解。由 $x,y$ 本原、余乘保乘法，
+$$
+\Delta(xy)=xy\otimes1+x\otimes y+y\otimes x+1\otimes xy .
+$$
+反极反转乘法，所以 $S(xy)=S(y)S(x)=yx=xy-z$。这里最后的 $-z$ 来自反极要求反序，而不是余乘展开中的交叉项。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解。** 关系 $hx=x(h+1)$ 给出两式的基础。若已知 $hx^m=x^m(h+m)$，则
+$$
+hx^{m+1}=x^m(h+m)x=x^{m+1}(h+m+1).
+$$
+若 $h^m x=x(h+1)^m$，则 $h^{m+1}x=hx(h+1)^m=x(h+1)^{m+1}$。两式在 $m=0$ 时均成立，故归纳完成。
+
+在特征 $p$ 中，第一式给 $hx^p=x^p h$；$x^p$ 显然也与 $x$ 交换，所以它中心。由第二式及 $(h+1)^p=h^p+1$，
+$$
+(h^p-h)x=x\bigl((h+1)^p-(h+1)\bigr)=x(h^p-h).
+$$
+它又与 $h$ 交换，所以也是中心元。$x,h$ 都本原，而本原元的 $p$ 次幂仍本原，故 $x^p$ 与 $h^p-h$ 均本原。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解。** Lie 理想条件使投影 $\mathfrak g\to\mathfrak g/\mathfrak a$ 保括号，故用泛性质诱导出保幺代数态射
+$$
+\Phi:U(\mathfrak g)\longrightarrow U(\mathfrak g/\mathfrak a).
+$$
+像中包含所有一次生成元，所以满射。两边一次生成元都本原，因此在生成元上可核查 $\Phi$ 保余乘与余单位；由于这些映射是代数同态，检查拓展到全体元素。反极相容性由命题 7.1 自动得到。
+
+先选 $\mathfrak a$ 的基，再添基向量补成 $\mathfrak g$ 的一组有序基。补进来的一组向量在商中给 $\mathfrak g/\mathfrak a$ 的基。PBW 有序字中，凡含有 $\mathfrak a$ 基向量的字都被 $\Phi$ 杀掉，也明显属于 $\iota(\mathfrak a)$ 生成的双边理想；其余有序字则一一送到商代数的一组 PBW 基，像线性无关。因此 $\ker\Phi$ 只由含有 $\mathfrak a$ 基向量的有序字张成，恰好就是所说的双边理想。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解。** 设 $g$ 是群状元，利用 PBW 过滤记其最高长度为 $d$。$\Delta(g)$ 属于张量积的总长度至多 $d$ 的过滤分量；另一方面 $g\otimes g$ 的最高总长度为 $2d$，其最高符号是 $\bar g\otimes\bar g$，其中 $\bar g$ 是 $g$ 的非零最高次符号。域上的两个非零向量的纯张量非零，所以若 $d>0$，$\Delta(g)=g\otimes g$ 会矛盾。故 $d=0$，$g$ 是标量倍单位，而 $\varepsilon(g)=1$ 迫使 $g=1$；$1$ 确实是群状元。
+
+设 $\tau(a\otimes b)=b\otimes a$。$\tau$ 是张量积代数的自同构，因而 $\tau\Delta$ 与 $\Delta$ 都是代数同态。每个一次生成元上，$x\otimes1+1\otimes x$ 在交换两槽后不变，所以全代数上 $\tau\Delta=\Delta$。这只检查余乘的输出；若 $\mathfrak g$ 的某对基向量的括号非零，则 PBW 单射性保证该交换子在 $U(\mathfrak g)$ 中仍非零，故乘法仍可能非交换。
+
+</div>

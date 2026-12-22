@@ -11,6 +11,8 @@
 3. [游戏的可达图有环时异或公式哪里失效](03_mex_cycle_counterexamples.md)
 4. [有限非公平博弈的加法与偏序](04_partizan_games_and_order.md)
 5. [二进有理数与最简单的中间值](05_dyadic_numbers_and_simplicity.md)
+6. [删去支配选项，绕过可逆选项](06_dominated_and_reversible_options.md)
+7. [规范形的唯一性和正无穷小](07_canonical_forms_and_infinitesimals.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+后续可研究开关局面的温度及局部近似，继续区别数值比较、胜负结果和合局等值。

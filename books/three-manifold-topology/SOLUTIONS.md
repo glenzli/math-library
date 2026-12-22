@@ -183,3 +183,118 @@ $$
 用 (3.4)，首选坐标的子午系数为 $1$，所以填充的一次同调为零。也可直接交换化验算：第一条关系给 $2x=3y$，以 $u=x-y$ 记生成元时有 $x=3u,\ y=2u$；第二条给 $6u=5u$，故 $u=0$。因此群虽非平凡，交换化却平凡。$S^3$ 的基本群平凡（例如对第一章的交换配对应用定理 2.5），所以这个填充不可能同胚于 $S^3$。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** 用例题 4.2 的半球接合，新的属为 $g+1$，分割面上各侧的子午线在原有区域和新增环面区域内分别画出。原有交叉矩阵不变，不同区域间没有交叉；因为 $M(1,0)$ 的子午线配对是一次经线，新增块为 $(1)$（反向取定向时也可写成 $(-1)$）。故新矩阵是 $D\oplus(1)$。这个一维块在整数上可逆，核与余核均为零，所以 $\ker(D\oplus(1))\cong\ker D$，$\operatorname{coker}(D\oplus(1))\cong\operatorname{coker}D$。第二章给出 $M(1,0)=S^3$，与 $S^3$ 作连通和没有改动原流形；同一个流形已经有两个不同尺寸的分解矩阵，因而从给定尺寸不能断言它就是最小属数。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** 两个属一块分别给 $(0)$ 与 $(6)$，所以取 $D=\operatorname{diag}(0,6)$。其余核是 $\mathbb Z\oplus\mathbb Z/6$，核是 $\mathbb Z(1,0)$，由定理 4.1 得
+$$
+H_0=H_3=\mathbb Z,\qquad
+H_1=\mathbb Z\oplus\mathbb Z/6,\qquad H_2=\mathbb Z,
+$$
+更高次为零。右侧基 $\beta_1,\beta_2$ 中，核生成元 $(1,0)$ 对应 $M(0,1)$ 的子午线 $\beta_1$。它在左图上的粘合斜率是左侧子午线（可取同方向），左、右都能用横盘填住。在这两个横盘的边界上将它们粘起来可得一张球面；把球面在分割面处分开，Mayer–Vietoris 的连接同态正给共同边界这条子午线类（至多差一个整体符号）。这解释了核的几何意义，不只是一个秩的计算。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 第一组交叉矩阵为 $\operatorname{diag}(2,6)$，已经满足 $2\mid6$，所以 $H_1\cong\mathbb Z/2\oplus\mathbb Z/6$。每个元素的阶都整除 $\operatorname{lcm}(2,6)=6$，没有十二阶元素。第二组为 $\operatorname{diag}(3,4)$，最大公因数 $1$、行列式绝对值 $12$，Smith 因子为 $1,12$，所以 $H_1\cong\mathbb Z/12$。在未作 Smith 化简的直和 $\mathbb Z/3\oplus\mathbb Z/4$ 中，元素 $(1,1)$ 的阶就是 $12$。两群元素数相同，却有不同的最大元素阶，因而不同构。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** 每条横穿环形邻域的有向弧，扭转后相对于原弧多出一圈 $\alpha_k$ 或其反向，符号由横穿方向与扭转方向共同决定。因此扭转在同调上的公式为
+$$
+T(v)=v+\varepsilon(v\cdot\alpha_k)\alpha_k
+$$
+（$\varepsilon=\pm1$ 取决于符号约定和转向；交换交叉数的两输入也只会换该符号）。于是
+$$
+\alpha_i\cdot T(\beta_j)=
+\alpha_i\cdot\beta_j+\varepsilon(\beta_j\cdot\alpha_k)(\alpha_i\cdot\alpha_k)
+=\alpha_i\cdot\beta_j
+$$
+，因为左侧子午线互不相交。更内在地说，$T(v)-v\in L_\alpha$，所以在取商到 $G/L_\alpha$ 后，变化后的右侧关系子群的像与原来一样；且 $T$ 保持 $L_\alpha$，所以 $L_\alpha\cap T(L_\beta)=T(L_\alpha\cap L_\beta)$。这给出 (4.2) 两个读数保持的原因，无论 $\varepsilon$ 取何值。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** 左右两块的同调在域系数下也是一批自由坐标，分割面上用同一批曲线约化，Mayer–Vietoris 的推导给 $H_1=\operatorname{coker}D$、$H_2=\ker D$（改在该域看矩阵）。在 $\mathbb F_2$ 中矩阵为零，核和余核维数都是 $2$；在 $\mathbb F_3$ 中矩阵第一行为 $(1,2)$、第二行是零，秩一，两者维数都是 $1$；在 $\mathbb F_5$ 中行列式 $-12$ 非零，都是零。整数的零核只说明在 $\mathbb Z^2$ 中没有非零整数向量被送到严格的零；模 $p$ 后只要矩阵像被 $p$ 整除就会进入核，故模 $p$ 可能出现新向量。例如模三时 $(1,1)$ 被送到 $(6,6)$，在整数中不是零，在模三中却为零。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 两种情形在 $H_0(S^2)$ 上都作用为恒等，$H_1(S^2)=0$，所以 $H_0(T_f)=H_1(T_f)=\mathbb Z$。恒等映射在 $H_2(S^2)$ 上为 $+1$，于是由 (5.4)，$H_2(T_{\mathrm{id}})=H_3(T_{\mathrm{id}})=\mathbb Z$。这就是可定向的积 $S^2\times S^1$。反足在 $H_2(S^2)$ 上为 $-1$，因为它由三维球上的 $-I$ 限制而来，三维行列式为负。此时 $I-f_{*,2}$ 是乘 $2$，故
+$$
+H_2(T_f)=\mathbb Z/2,\qquad H_3(T_f)=0.
+$$
+两者在三次以上均无同调。反足反转球面取向，所以反足映射环面不可定向。
+
+反足没有不动点，不能直接用固定不动基点得到的直柱闭路写 (5.3)。但 $S^2\times\mathbb R$ 在两种情况下都单连通，故 (5.2) 给的就是普遍覆盖，其覆盖变换群为无限循环群。因此两个基本群都为 $\mathbb Z$，虽然流形的同调和定向性并不相同。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 两矩阵都在 $SL_2(\mathbb Z)$ 中，迹都是 $-2$。$A-I=-2I$ 的 Smith 因子为 $2,2$。而
+$$
+B-I=\begin{pmatrix}-1&-1\\1&-3\end{pmatrix}
+$$
+的元素最大公因数为 $1$，行列式为 $4$，所以 Smith 因子为 $1,4$。代入 (5.7)，
+$$
+H_1(T_A)=\mathbb Z\oplus(\mathbb Z/2)^2,\qquad
+H_1(T_B)=\mathbb Z\oplus\mathbb Z/4.
+$$
+两矩阵减去单位阵都满秩，故 $H_2(T_A)=H_2(T_B)=\mathbb Z$。两个 $H_1$ 的挠子群一个没有四阶元素，一个有，因此一阶同调已能排除两丛总空间同胚。同样的迹在这里只决定挠子群的大小 $4$。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 线性自同胚固定环面原点，且按列读 $A_k$ 得 $u\mapsto u$、$v\mapsto u^k v$。从 (5.3) 得到表示
+$$
+\pi_1(T_{A_k})=
+\langle u,v,\sigma\mid uv=vu,\ \sigma u\sigma^{-1}=u,\
+\sigma v\sigma^{-1}=u^k v\rangle .
+$$
+命题 5.1 保证纤维群 $\mathbb Z^2$ 单射，故 $u^k\ne1$。由 $\sigma v\sigma^{-1}v^{-1}=u^k$，基本群不交换。交换化后唯一额外的整数关系是 $k[u]=0$；$[v]$ 和 $[\sigma]$ 无关系，因此 $[u]$ 的阶恰为 $|k|$，当 $|k|=1$ 时它就是零类。总群为 $\mathbb Z^2\oplus\mathbb Z/|k|$，与矩阵算法吻合。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** 由 (5.2) 取覆盖变换的二次幂或四次幂，得到单值变换分别为 $A^2=-I$ 和 $A^4=I$。原矩阵 $A-I$ 的行列式为 $2$，元素最大公因数为 $1$，所以
+$$
+H_1(T_A)=\mathbb Z\oplus\mathbb Z/2,\qquad H_2(T_A)=\mathbb Z.
+$$
+两层覆盖的 $A^2-I=-2I$，故其 $H_1=\mathbb Z\oplus(\mathbb Z/2)^2$、$H_2=\mathbb Z$。四层覆盖的差矩阵为零，故其 $H_1=\mathbb Z^3$、$H_2=\mathbb Z^3$。事实上 $A^4$ 是作为线性映射的恒等，不只是诱导同调上的恒等，所以四层覆盖的端面直接按原位置粘，确为 $T^2\times S^1$。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 在 $H_1(T^2)$ 上，$f_*$ 为 $\operatorname{diag}(1,-1)$，$I-f_{*,1}=\operatorname{diag}(0,2)$，核为 $\mathbb Z$、余核为 $\mathbb Z\oplus\mathbb Z/2$。在 $H_2(T^2)$ 上 $f_*$ 取负，$I-f_{*,2}$ 乘 $2$，核零、余核 $\mathbb Z/2$。从 (5.4) 得
+$$
+H_0=\mathbb Z,\qquad H_1=\mathbb Z^2\oplus\mathbb Z/2,\qquad
+H_2=\mathbb Z\oplus\mathbb Z/2,\qquad H_3=0,
+$$
+更高次为零。这里 $H_2$ 的短正合列以自由群 $\mathbb Z$ 为商，所以可作阿贝尔群分裂。
+
+映射环面的等价关系不改变第一坐标 $z$，故
+$$
+[(z,w),t]\longmapsto \bigl(z,[w,t]\bigr)
+$$
+把 $T_f$ 同胚到 $S^1\times T_{\mathrm{conj}}$，逆由反向组合坐标给出。$T_{\mathrm{conj}}$ 是圆周按反射作成的映射环面：把圆周先写为区间两端相合，再将顶底以反向粘合，得到 Klein 瓶的方形模型。因此这个总空间是圆周与 Klein 瓶的积，纤维定向随底圆一周反转，三维总空间不可定向，和 $H_3=0$ 一致。
+
+</div>

@@ -24,6 +24,16 @@
       "title": "第二章　从局部平均到区间上的 Haar 基"
     },
     {
+      "id": "real-line-multiresolution-haar",
+      "file": "03_real_line_multiresolution_haar.md",
+      "title": "第三章　整条实线上的 Haar 多分辨率"
+    },
+    {
+      "id": "finite-orthogonal-filter-banks",
+      "file": "04_finite_orthogonal_filter_banks.md",
+      "title": "第四章　两个短滤波器怎样做到完全重建"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -29,6 +29,16 @@
       "title": "第三章　Dehn 填充与结外部的子午线、经线"
     },
     {
+      "id": "heegaard-diagrams-and-intersection-matrices",
+      "file": "04_heegaard_diagrams_and_intersection_matrices.md",
+      "title": "第四章　Heegaard 图的交叉矩阵与整系数同调"
+    },
+    {
+      "id": "mapping-tori-and-surface-monodromy",
+      "file": "05_mapping_tori_and_surface_monodromy.md",
+      "title": "第五章　映射环面与沿圆周绕回的单值变换"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

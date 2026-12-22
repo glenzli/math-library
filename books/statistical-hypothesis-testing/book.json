@@ -49,6 +49,16 @@
       "title": "第七章　把两组的成功总数固定后再比较"
     },
     {
+      "id": "regular-likelihood-ratio",
+      "file": "08_regular_likelihood_ratio.md",
+      "title": "第八章　放开参数限制后，似然能多提高多少"
+    },
+    {
+      "id": "boundary-likelihood-ratio",
+      "file": "09_boundary_likelihood_ratio.md",
+      "title": "第九章　参数碰到边界时，卡方分布为什么多了一个零点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

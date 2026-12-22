@@ -34,6 +34,16 @@
       "title": "第四章　方差未知时的正态更新与 Student 预测"
     },
     {
+      "id": "hierarchical-normal-partial-pooling",
+      "file": "05_hierarchical_normal_partial_pooling.md",
+      "title": "第五章　几组读数，应该共享多少信息"
+    },
+    {
+      "id": "unknown-between-group-variance",
+      "file": "06_unknown_between_group_variance.md",
+      "title": "第六章　组间方差也未知，收缩该由谁决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

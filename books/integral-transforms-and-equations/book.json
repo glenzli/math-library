@@ -29,6 +29,16 @@
       "title": "第三章　Fredholm 方程在什么条件下有解"
     },
     {
+      "id": "dirichlet-green-kernels",
+      "file": "04_dirichlet_green_kernels.md",
+      "title": "第四章　边界条件怎样进入 Green 函数"
+    },
+    {
+      "id": "positive-kernel-mercer-expansion",
+      "file": "05_positive_kernel_mercer_expansion.md",
+      "title": "第五章　何时能把连续核按特征函数一致展开"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
