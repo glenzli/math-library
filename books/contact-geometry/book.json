@@ -44,6 +44,16 @@
       "title": "第六章　接触型超曲面与周期 Reeb 轨道"
     },
     {
+      "id": "gray-stability-of-contact-structures",
+      "file": "07_gray_stability_of_contact_structures.md",
+      "title": "第七章　Gray 稳定性：移动接触平面而非固定接触形式"
+    },
+    {
+      "id": "exact-reeb-return-maps-and-suspensions",
+      "file": "08_exact_reeb_return_maps_and_suspensions.md",
+      "title": "第八章　精确的 Reeb 返回映射与接触悬挂"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

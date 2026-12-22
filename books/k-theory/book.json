@@ -59,6 +59,16 @@
       "title": "第九章　有限长度环上的 G₀ 与 Cartan 映射"
     },
     {
+      "id": "algebraic-k-one-and-elementary-matrices",
+      "file": "10_algebraic_k_one_and_elementary_matrices.md",
+      "title": "第十章　代数 K₁ 与稳定初等矩阵"
+    },
+    {
+      "id": "nilpotent-reduction-and-k-one-determinant",
+      "file": "11_nilpotent_reduction_and_k_one_determinant.md",
+      "title": "第十一章　幂零约化下的 K₁ 与相对行列式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

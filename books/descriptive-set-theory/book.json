@@ -39,6 +39,16 @@
       "title": "第五章　Borel 单射与 Lusin–Souslin 定理"
     },
     {
+      "id": "baire-property-and-generic-continuity",
+      "file": "06_baire_property_and_generic_continuity.md",
+      "title": "第六章　去掉一层又一层例外，还能剩下哪些点"
+    },
+    {
+      "id": "well-founded-trees-and-countable-ranks",
+      "file": "07_well_founded_trees_and_countable_ranks.md",
+      "title": "第七章　反复剪叶，怎样认出一棵没有无限分支的树"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

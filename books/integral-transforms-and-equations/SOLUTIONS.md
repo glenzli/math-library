@@ -373,3 +373,109 @@ $$
 一致收敛允许积分取极限，由定理 5.3 的核值收敛得 $G(x,t)=\int_0^x v(s)\,ds$。右侧应为 $C^1$ 函数，但 $G(x,t)$ 在 $x<t$ 的斜率为 $1-t$、在 $x>t$ 的斜率为 $-t$，在内部的 $x=t$ 处相差 $1$。因此普通导数不可能在整个区间一致收敛。这不否定远离对角线的其他收敛方式。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 令 $e_1,e_2,e_3$ 为标准坐标向量。计算
+$$
+A^*A=\begin{pmatrix}4&4&0\\4&4&0\\0&0&1\end{pmatrix}.
+$$
+其正特征值 $8,1$ 的归一化方向为 $v_1=(e_1+e_2)/\sqrt2$ 与 $v_2=e_3$。于是 $\sigma_1=2\sqrt2$、$\sigma_2=1$，相应 $u_1=e_1$、$u_2=e_2$。核为 $\mathrm{span}\{e_1-e_2\}$。数据 $(4,3,0)$ 的最小范数原像为 $(4/(2\sqrt2))v_1+3v_2=(1,1,3)$；其他原像都是再加核中的向量。$(4,3,1)$ 含非零的 $e_3$ 数据分量，任何 $A(x)$ 的第三坐标都是零，故无原像。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 记小区间长度 $h=1/N$，左端为 $a$。在该区间内，$A_N f$ 已经累加了之前所有小区间的积分，故
+$$
+((V-A_N)f)(t)=\int_a^t f(s)\,ds .
+$$
+将 $L^2(a,a+h)$ 上的 $f$ 送到 $Uf(r)=\sqrt h\,f(a+hr)$，变量代换说明这是到 $L^2(0,1)$ 的等距同构，且 $U(\int_a^{\,\cdot} f)=hV(Uf)$。每一块的算子范数便为 $h\|V\|=2h/\pi$。将各块的误差范数平方相加，得整个算子范数不超过同一数。只在第一块放置经 $U^{-1}$ 传回的 $v_1$，其他块置零，块内达到等号，故整个范数也达到 $2/(\pi N)$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 因为 $(u_n)$ 标准正交且 $\sum_n n^{-2}<\infty$，$g$ 在 $L^2$ 中有定义。若它有原像，以式 (6.2) 检验的平方和为 $\sum_{n\ge1}(\omega_n/n)^2$。每项的平方根 $\pi(1-1/(2n))\ge\pi/2$，故级数发散。
+
+用 $\int_{N+1}^\infty x^{-2}\,dx\le\sum_{n>N}n^{-2}\le\int_N^\infty x^{-2}\,dx$，得
+$$
+(N+1)^{-1/2}\le\|g-g_N\|\le N^{-1/2}.
+$$
+而 $g_N$ 的唯一原像为 $x_N=\sum_{n=1}^N (\omega_n/n)v_n$。因 $\pi/2\le\omega_n/n<\pi$，有 $(\pi/2)\sqrt N\le\|x_N\|<\pi\sqrt N$。数据越来越接近某个极限，不能推出原像也越来越接近一个有限量。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 对所有 $\alpha>0$，$t^\alpha=\int_0^t \alpha s^{\alpha-1}\,ds$，这里导数在 $L^1$ 中，故函数在 $[0,1]$ 绝对连续，且左端为零。但导数属于 $L^2$ 当且仅当 $2\alpha-2>-1$，即 $\alpha>1/2$。此时原像唯一，为 $f(s)=\alpha s^{\alpha-1}$，其范数为 $\alpha/\sqrt{2\alpha-1}$。在 $\alpha=1/2$ 时平方积分对数发散，在 $0<\alpha<1/2$ 时幂次积分发散。这两种情况下都没有另一个 $L^2$ 导数可作原像：绝对连续函数的导数几乎处处唯一。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 令 $Uf(s)=\sqrt L\,f(Ls)$。代换积分变量可得 $\|Uf\|_{L^2(0,1)}=\|f\|_{L^2(0,L)}$，且任意 $g\in L^2(0,1)$ 的原像为 $g(t/L)/\sqrt L$。对累计积分，直接计算 $UV_LU^{-1}=LV$。于是单位区间的每个右、左奇异函数经 $U^{-1}$ 传回后分别为
+$$
+v_n^{(L)}(t)=\sqrt{2/L}\cos(\omega_n t/L),\qquad
+u_n^{(L)}(t)=\sqrt{2/L}\sin(\omega_n t/L).
+$$
+奇异值都乘以 $L$，即 $L/\omega_n$；最大的是 $2L/\pi$，故 $\|V_L\|=2L/\pi$。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 两边的归一化方向都是标准坐标。只保留第一项得到 $(2,0)$；保留两项须分别除以 $1,1/4$，得 $(2,2)$。Tikhonov 两个增益为
+$$
+\frac{1}{1+1/16}=\frac{16}{17},\qquad
+\frac{1/4}{1/16+1/16}=2,
+$$
+故解为 $(32/17,1)$。第二坐标增加 $\delta$ 时，只留一项的结果不变；保留两项增加 $(0,4\delta)$；Tikhonov 增加 $(0,2\delta)$。这里 Tikhonov 确实减弱了噪声增益，但连原先的真实第二分量也一同缩小了。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 截断尾项范数平方是 $\sum_{n>N}n^{-3}$。单调积分比较给出
+$$
+\frac1{2(N+1)^2}\le \sum_{n>N}n^{-3}\le\frac1{2N^2}.
+$$
+取平方根即偏差界。第 $N$ 个奇异值的倒数为 $\omega_N=\pi(N-\tfrac12)\le\pi N$，所以由式 (7.1)，总误差至多 $\pi\delta N+1/(\sqrt2 N)$。所给 $N$ 满足 $\delta^{-1/2}\le N\le\delta^{-1/2}+1\le2\delta^{-1/2}$，其中最后一步用 $\delta\le1$。代入得不超过 $(2\pi+1/\sqrt2)\sqrt\delta$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 令 $F(\lambda)=\delta/(2\sqrt\lambda)+M\lambda$。其导数为 $M-(\delta/4)\lambda^{-3/2}$，随 $\lambda$ 由负变正且只过零一次；$F$ 在两端亦都趋于无穷。故 $\lambda=(\delta/(4M))^{2/3}$ 是唯一最小点。由极值等式可写第一项为 $2M\lambda$，所以最小界为
+$$
+3M\left(\frac{\delta}{4M}\right)^{2/3}
+=3\,2^{-4/3}M^{1/3}\delta^{2/3}.
+$$
+这是最小化已知的统一上界，没有证明它使每份数据对应的真实误差最小。比如噪声只在 $\ker A^*$ 内，所有 $\lambda$ 都自动忽略它，真实误差不会包含该噪声增益项。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 此时 $x^\dagger=\sigma_k^{2\nu}v_k$、$y=\sigma_k^{2\nu+1}u_k$。式 (7.2) 得 $x_\lambda(y)=(\sigma_k^2/(\sigma_k^2+\lambda))x^\dagger$，所以偏差范数为
+$$
+\frac{\lambda\sigma_k^{2\nu}}{\sigma_k^2+\lambda}.
+$$
+除以 $\lambda$ 后趋于 $\sigma_k^{2\nu-2}>0$，但 $C\lambda^{\nu-1}\|w\|$ 趋于零。两边除以 $\lambda$ 即得矛盾；这说明即使真解只有一个谱方向、满足很强的源条件，普通 Tikhonov 仍有自身的线性偏差阶。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 因 $\sigma_1>q>0$ 且 $\sigma_j\to0$，最大的所求 $N$ 存在，满足 $\sigma_N\ge q>\sigma_{N+1}$。由式 (7.3) 与正交性，
+$$
+\|(I-P_N)x^\dagger\|^2=\sum_{j>N}\sigma_j^{4\nu}|\langle w,v_j\rangle|^2
+\le M^2\sigma_{N+1}^{4\nu}\le M^2 q^{4\nu}.
+$$
+而噪声项不超过 $\delta/q$。把它们相加，并用 $\delta=Mq^{2\nu+1}$，得总误差不超过 $2Mq^{2\nu}=2M^{1/(2\nu+1)}\delta^{2\nu/(2\nu+1)}$。这个推导没有要求 $\nu\le1$；对于 $V$，式 (7.6) 给任意确定性反算相同幂次的最坏误差下界。因此截断法达到了这个类上可保证的幂次，普通 Tikhonov 的线性偏差限制不是整个逆问题的必然限制。
+
+</div>

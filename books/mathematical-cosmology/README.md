@@ -9,6 +9,8 @@
 1. [尺度变换下的红移与膨胀率](01_introduction_to_mathematical_cosmology.md)
 2. [从红移到角直径距离与光度距离](02_redshift_and_cosmological_distance_measures.md)
 3. [流体的状态方程与膨胀历史](03_friedmann_fluids_and_expansion_histories.md)
+4. [光从多远来，又能到多远去](04_conformal_time_and_cosmological_horizons.md)
+5. [空间有曲率时，沿光线走多远不等于横着看多大](05_curved_distance_and_expansion_consistency.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -16,4 +18,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+第四章比较粒子视界、事件视界和 Hubble 半径；第五章区分视线与横向距离，并检验常曲率背景中的距离—膨胀率相容性。下一步可研究 FLRW 背景之外的小扰动与观测。

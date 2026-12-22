@@ -49,6 +49,16 @@
       "title": "第七章　底变换与 Artin 纤维积上的拼接"
     },
     {
+      "id": "flat-hypersurface-deformations-and-tjurina-space",
+      "file": "08_flat_hypersurface_deformations_and_tjurina_space.md",
+      "title": "第八章　超曲面的平坦形变与一阶空间"
+    },
+    {
+      "id": "formal-morse-lemma-and-node-parameters",
+      "file": "09_formal_morse_lemma_and_node_parameters.md",
+      "title": "第九章　形式 Morse 引理与普通二重点的参数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

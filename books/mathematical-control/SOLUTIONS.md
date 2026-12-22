@@ -189,3 +189,124 @@ $$
 在题给的二维模型里，取 $u=(1,0)^{\mathsf{T}}$ 和 $v=(0,1)^{\mathsf{T}}$。它们在时刻 $0$ 的读数分别为 $1$ 和 $0$，但更新一次后有 $Au=Av=(1,0)^{\mathsf{T}}$。从此两个状态都保持为 $(1,0)^{\mathsf{T}}$，所以从时刻 $1$ 起的全部读数都相同。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** 写 $A=-2I+N$，其中 $N=\begin{pmatrix}0&1\\0&0\end{pmatrix}$、$N^2=0$。因 $-2I$ 与 $N$ 交换，级数相乘得
+$$
+e^{tA}=e^{-2t}(I+tN)=e^{-2t}\begin{pmatrix}1&t\\0&1\end{pmatrix}.
+$$
+于是 $e^{sA}B=e^{-2s}(s,1)^{\mathsf T}$。在 (3.2) 中换剩余时间变量并积分，
+$$
+x_1(t)=\int_0^t s e^{-2s}\,ds=\frac{1-(1+2t)e^{-2t}}4,\qquad
+x_2(t)=\int_0^t e^{-2s}\,ds=\frac{1-e^{-2t}}2 .
+$$
+第一分量虽没有直接接收输入，但 $N$ 把第二分量的旧作用送到了第一分量，对应指数矩阵中的 $t e^{-2t}$ 项。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** $e^{tA}B=(e^{-t},0)^{\mathsf T}$，故
+$$
+G_T=\begin{pmatrix}(1-e^{-2T})/2&0\\0&0\end{pmatrix}.
+$$
+从 $x_0=(x_{01},x_{02})^{\mathsf T}$ 出发，终点组成 $\{(e^{-T}x_{01}+a,e^{-2T}x_{02})^{\mathsf T}:a\in\mathbb R\}$。第二坐标由零输入轨迹完全决定。对 $d=(a,0)^{\mathsf T}$，广义逆作用给 $(2a/(1-e^{-2T}),0)^{\mathsf T}$；代入 (3.5) 得
+$$
+u_*(s)=\frac{2a}{1-e^{-2T}}e^{-(T-s)},\qquad
+\int_0^T u_*(s)^2\,ds=\frac{2a^2}{1-e^{-2T}}.
+$$
+矩阵不可逆并不妨碍在它的像上求最优输入；只是不可能用输入修改第二个方向。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 例题 3.4 的矩阵逆为
+$$
+G_T^{-1}=\begin{pmatrix}12/T^3 & -6/T^2\\ -6/T^2 & 4/T\end{pmatrix}.
+$$
+又 $B^{\mathsf T}e^{(T-s)A^{\mathsf T}}=(T-s,1)$，故
+$$
+\begin{aligned}
+u_*(s)&=(T-s)(12a/T^3-6b/T^2)-6a/T^2+4b/T,\\
+\int_0^T u_*(s)^2\,ds&=12a^2/T^3-12ab/T^2+4b^2/T .
+\end{aligned}
+$$
+$(a,b)=(1,0)$ 时，$u_*(s)=6/T^2-12s/T^3$。直接积分得 $\int_0^T u_*(s)\,ds=0$，而 $\int_0^T(T-s)u_*(s)\,ds=1$。两个坐标看到的不是同一个时间加权，因此一个坐标回到零并不妨碍另一个坐标留下位移。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 在从 $jh$ 到 $(j+1)h$ 的区间内，取 $u(t)=v_j$，把 $x(jh)$ 当成新的初值。由 (3.2)，
+$$
+x((j+1)h)=e^{hA}x(jh)+\left(\int_0^h e^{(h-s)A}B\,ds\right)v_j .
+$$
+换 $s$ 为 $h-s$ 即得 $B_h$。题给 $A$ 的平方为 $-I$，级数给 $e^{tA}B=(\cos t,\sin t)^{\mathsf T}$，且 $[B,AB]=I_2$，故连续系统在任意 $T>0$ 完全可达。$h=2\pi$ 时 $A_h=I_2$、$B_h=0$，离散系统无论给多少常值输入都不能改变采样状态。这里丢掉的是一整圈里常值输入在两个方向上的净效应，不是连续方程自己失去了可达性。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 若 $u_1$ 是 $T_1$ 内从零到 $d$ 的最优输入，在 $T_2$ 内可以先以零输入等待 $T_2-T_1$（此时状态保持零），再完整使用 $u_1$。定常性保证新的终点仍为 $d$，新增区间的输入平方为零，故大时域的最小代价至多为原来的最小代价。另一方面，
+$$
+G_{T_2}-G_{T_1}=\int_{T_1}^{T_2}e^{tA}BB^{\mathsf T}e^{tA^{\mathsf T}}\,dt.
+$$
+任意向量 $z$ 的二次型是 $\int_{T_1}^{T_2}|B^{\mathsf T}e^{tA^{\mathsf T}}z|^2\,dt\ge0$，故矩阵半正定。这一结论不需要 Gram 矩阵满秩。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 因 $A$ 对称对角，(4.1) 的 $(i,j)$ 元是 $(A_{ii}+A_{jj})P_{ij}=-Q_{ij}$。所以 $P=\operatorname{diag}(1,2/3)$。取 $p_{\max}=1,p_{\min}=2/3,q_{\min}=2$，由 (4.3) 得
+$$
+\|e^{tA}\|_2\le\sqrt{3/2}\,e^{-t}.
+$$
+直接取对角指数得精确值 $\max(e^{-t},e^{-3t})=e^{-t}$ 对所有 $t\ge0$。这张 Lyapunov 证书给了正确的衰减指数，但统一换算两种范数时多付了一个常数因子。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 设 $P=\begin{pmatrix}p&r\\r&s\end{pmatrix}$。左边的对角元为 $-2p,2kr-2s$，非对角元为 $kp-2r$。匹配 $-I$ 得
+$$
+p=\tfrac12,\quad r=\tfrac{k}{4},\quad s=\tfrac12+\tfrac{k^2}{4}.
+$$
+$p>0$ 且 $\det P=1/4+k^2/16>0$，所以正定。给定初值的状态为 $e^{-t}(kt,1)^{\mathsf T}$，若 $\sqrt{1+k^2}>e$，则在 $t=1$ 的欧氏长度大于初始的 $1$。另一方面，$\dot V=-|x|^2<0$ 对这条非零解的每个时刻成立。前者看未加权坐标，后者看带有交叉项的二次型，彼此并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 式 (4.1) 给 $Q=\operatorname{diag}(2,0)$。取 $x_0=(0,1)^{\mathsf T}$，它在 $A$ 的零特征空间中，因此 $x(t)=x_0$ 恒定而不衰减。一般地，即使 $Q$ 只半正定，仍有 $V(t)\le V(0)$；由 $P\succ0$ 的上下特征值界，
+$$
+|x(t)|\le \sqrt{\frac{p_{\max}}{p_{\min}}}\,|x_0| .
+$$
+所以有统一有界性，也可直接读出原点的 Lyapunov 稳定性。但没有严格耗散量级，不能把有界性提升为趋零或指数衰减。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 标量的 (4.1) 是 $-4P=-Q$，即 $Q=4$。式 (4.4) 前面的范数因子为 $1$，指数率是 $(4-2\delta)/2=2-\delta$，所以 $|x(t)|\le e^{-(2-\delta)(t-s)}|x(s)|$。直接积分给
+$$
+x(t)=x(s)\exp\left(-2(t-s)+\int_s^t d(\tau)\,d\tau\right),
+$$
+用 $d(\tau)\le\delta$ 即得同一上界，而且常值 $d=\delta$ 时取等。$\delta=2$ 时可取 $d\equiv2$，这时 $\dot x=0$，非零初值不衰减。因此严格小于门槛的条件在这个标量范例里不能改成小于等于。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** $A_h=e^{-h}$，而
+$$
+Q_h=\int_0^h 2e^{-2t}\,dt=1-e^{-2h}.
+$$
+代入 (4.5) 得 $e^{-2h}-1=-(1-e^{-2h})$，恰好相等。$hQ=2h$，在 $h>0$ 时始终大于 $Q_h$（被积函数除起点外都小于 $2$）。展开指数有 $Q_h=2h+O(h^2)$，所以两者只在小步长极限里一阶一致；例如 $h$ 大时 $Q_h$ 趋一，而 $hQ$ 可以继续增大。
+
+</div>

@@ -731,3 +731,125 @@ $$
 由式（10.7），球面热迹等于 $R^2/t+1/3+O(t/R^2)$。短时差的极限因而为 $1/3$，虽然两者的体积首项完全一样。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 在第 $j$ 格 $(j/m,(j+1)/m)$ 上，$k\ne0$ 时逐格积分给
+$$
+(A_mf_k)(x)=e^{2\pi i k(j+1/2)/m}\,\frac{\sin(\pi k/m)}{\pi k/m}.
+$$
+故平方范数是 $\left(\frac{\sin(\pi k/m)}{\pi k/m}\right)^2$；$k=0$ 时按连续极限读为 $1$。逐格平均为到格常值空间的正交投影，因为误差在每格上的积分为零，所以平方误差是 $1-\|A_mf_k\|_2^2$。对固定非零 $k$，用 $\sin t/t=1-t^2/6+O(t^4)$ 得
+$$
+m^2\|f_k-A_mf_k\|_2^2
+=m^2\bigl((\pi k/m)^2/3+O(m^{-4})\bigr)\longrightarrow \pi^2 k^2/3.
+$$
+这显示 (11.2) 的一阶范数逼近，在这种固定光滑输入上已可出现非零的一阶误差常数。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** 对 $a>0$，$a\langle u,v\rangle_2+\mathcal E(u,v)$ 是与原 $H^1$ 范数等价的内积，所以对应方程由 Riesz 定理唯一可解。取本征函数为输入，弱本征方程给 $K_a e_j=(a+\lambda_j)^{-1}e_j$。由于本征基完备，$K_a$ 的范数是乘子的上确界 $1/a$，在非零的常数模态达到。逐项相减，
+$$
+(a+\lambda_j)^{-1}-(b+\lambda_j)^{-1}
+=(b-a)(a+\lambda_j)^{-1}(b+\lambda_j)^{-1}.
+$$
+这在基上即所需算子恒等式，由两个算子有界推广到 $L^2$。差的范数为 $|b-a|/(ab)$：这是全部乘子绝对值的上界，且同样在零模态达到。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 写 $f_j=\langle f,e_j\rangle_2$，假设等价于 $f_j=0$ 对 $j<c$ 成立。按正本征系数定义
+$$
+u=\sum_{j\ge c}\frac{f_j}{\lambda_j}e_j.
+$$
+因为 $(1+\lambda_j)/\lambda_j^2\le\lambda_c^{-2}+\lambda_c^{-1}$，由 (11.4) 此级数收敛于 $H^1$。它的零模态为零，且本征方程给 $\mathcal E(u,v)=\sum_{j\ge c} f_j\langle v,e_j\rangle_2=\langle f,v\rangle_2$；第一等式可先对有限和计算，再使用 $H^1$ 收敛。若有另一归一化解，两解之差取自身测试会得零能量，且所有零模态已清除，故差为零。由 Parseval 和 (11.4)，
+$$
+\|u\|_2\le\lambda_c^{-1}\|f\|_2,\qquad
+\|\nabla u\|_2\le\lambda_c^{-1/2}\|f\|_2.
+$$
+$f$ 取首个正本征函数时，两界均取到。若某分支上平均不为零，以该分支的常值指标函数测试时，左边梯度能量配对为零而右边非零，故不存在弱解。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 写 $\widetilde g=r^2g$。在坐标中行列式乘 $r^{2d}$，故 $\mathrm dV_{\widetilde g}=r^d\mathrm dV_g$，内积 $\langle u,v\rangle_{L^2(\widetilde g)}=r^d\langle u,v\rangle_{L^2(g)}$。另一方面，梯度由 $\widetilde g(\nabla_{\widetilde g}u,W)=\mathrm du(W)$ 定义，故 $\nabla_{\widetilde g}u=r^{-2}\nabla_gu$；二者的梯度内积缩放 $r^{-2}$，配体积后 $\mathcal E_{\widetilde g}=r^{d-2}\mathcal E_g$。弱方程的比值中 $r^d$ 消去，只留下 $r^{-2}$，因此 $\lambda_j(\widetilde g)=r^{-2}\lambda_j(g)$。新的归一振型为 $r^{-d/2}e_j$，仍然完备，因为两个 $L^2$ 范数只差一个固定的正因子。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 用 (11.4) 比较被删模式的平方和，
+$$
+\|u-P_{\le\Lambda}u\|_2^2
+=\sum_{\lambda_j>\Lambda}|u_j|^2
+\le(1+\lambda_*)^{-1}\sum_{\lambda_j>\Lambda}(1+\lambda_j)|u_j|^2.
+$$
+在 $H^1$ 单位球上最佳上界是 $(1+\lambda_*)^{-1/2}$，由一个首个被删的归一 $e_j$ 缩成 $(1+\lambda_*)^{-1/2}e_j$ 取到。若仅知 $L^2$ 范数不超过一，正交投影的余项是收缩，所以上界为一，而任一被删的归一本征函数取到一。只限制无权范数时，不能期待用有限个本征函数在整个单位球上一致逼近。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** 先在光滑函数上比较。两度量的体积密度之比介于 $a^d,b^d$，因为 $g$-正交基下 $\widetilde g$ 的特征值介于 $a^2,b^2$；逆度量让余切向量的平方范数之比介于 $b^{-2},a^{-2}$。所以
+$$
+a^d\|u\|_{2,g}^2\le\|u\|_{2,\widetilde g}^2\le b^d\|u\|_{2,g}^2,\qquad
+a^d b^{-2}\mathcal E_g(u,u)\le\mathcal E_{\widetilde g}(u,u)
+\le b^d a^{-2}\mathcal E_g(u,u).
+$$
+两个 $H^1$ 范数等价，因此这两组界在相同的完备化上成立。对非零 $u$ 将相应上下界相除，得到 Rayleigh 商的不等式。
+
+对一个度量，$\lambda_j=\inf_{\dim V=j+1}\sup_{0\ne u\in V}\mathcal E(u,u)/\|u\|_2^2$：取前 $j+1$ 个本征函数的张成空间给上界，任一同维空间都有一个非零向量与最前 $j$ 个本征函数正交，(11.4) 给其 Rayleigh 商至少 $\lambda_j$。因此变分空间相同，比较每一空间中的上确界再取下确界，即给题设本征值界。若 $a=b=r$，两个系数都是 $r^{-2}$，正好得到精确缩放。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 在正本征空间上，$(I-P_0)H_t$ 的乘子是 $e^{-t\lambda_j}$，零模态被去掉，故算子范数为 $e^{-t\lambda_c}$，由首个正本征函数达到。梯度输出的平方范数由能量 Parseval 给出，等于 $\sum_j\lambda_j e^{-2t\lambda_j}|f_j|^2$。对 $t\ge1/(2\lambda_c)$，函数 $r e^{-2tr}$ 在 $r\ge\lambda_c$ 上不增，所以最大模态读数为 $\lambda_c e^{-2t\lambda_c}$；范数即 $\sqrt{\lambda_c}\,e^{-t\lambda_c}$。
+
+热迹中零值贡献 $c$，首个正值贡献 $m_c e^{-t\lambda_c}$。乘 $e^{t\lambda_c}$ 后，其余正值在 $t\ge1$ 的总和可由
+$$
+e^{-(t-1)(\lambda_{c+m_c}-\lambda_c)}\,e^{\lambda_c} Z_g(1)
+$$
+控制，因为每个剩余特征值至少为 $\lambda_{c+m_c}>\lambda_c$，而在 $t=1$ 的整个热迹有限。故余项趋零，所求极限恰为 $m_c$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 对平方可积核 $A(x,y),B(y,z)$，Fubini 给几乎所有 $x,z$ 上两个切片均平方可积，于是
+$$
+\left|\int A(x,y)B(y,z)\,\mathrm dV(y)\right|^2
+\le \left(\int |A(x,y)|^2\,\mathrm dV(y)\right)
+    \left(\int |B(y,z)|^2\,\mathrm dV(y)\right).
+$$
+再对 $x,z$ 积分，得乘积积分的 $L^2$ 范数至多 $\|A\|_2\|B\|_2$。对于 $K_s,K_t$ 的有限谱截断，按 $y$ 中的正交性，积分只留下匹配的指标，且乘子准确合并为 $e^{-(s+t)\lambda_j}$。令两个截断同时趋于全部本征系，乘积积分由上述有界性及 (12.4) 传极限，所以等式在 $L^2(M\times M)$ 成立。乘积空间中几乎处处的等式不保证在零测集 $\{z=x\}$ 上成立；若要读对角总量，可按定理 12.4 用半时核的切片平方，而不是随意挑代表后代入。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** 在长度 $L$ 的圆上，常数归一函数为 $L^{-1/2}$，对每个 $n\ge1$，一对归一函数为 $\sqrt{2/L}\cos(2\pi nx/L)$ 和 $\sqrt{2/L}\sin(2\pi nx/L)$，共用特征值 $(2\pi n/L)^2$。这一对的平方值之和为 $2/L$，加上常数的平方值为 $1/L$，因此
+$$
+b_t(x)=\frac1L+\sum_{n\ge1}e^{-t(2\pi n/L)^2}\frac2L
+=\frac{Z_g(t)}L .
+$$
+两个不交圆上的本征函数可分别支撑在一个分支上，所以在第 $i$ 个分支，$b_t$ 只是第 $i$ 个圆的读数，长时仅零模态留下常数 $1/L_i$。整个两分支空间的平均极限为 $2/(L_1+L_2)$，除非两圆长度相等，否则两处的局部常数不会和这个平均一致。这对应两个零模态的独立分布。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 对第一张谱表，$N(\Lambda)=\lfloor\Lambda^{d/2}\rfloor$（$\Lambda\ge0$），第二张为 $\lfloor(\Lambda/2)^{d/2}\rfloor$，故两者有相同的计数阶。缩放关系给 $\widetilde Z(t)=Z(2t)$。设 $h=t^{d/2}$、$G(s)=e^{-s^{2/d}}$，则第一张谱表的归一热迹为
+$$
+t^{d/2}Z(t)=h\sum_{n=1}^{\infty}G(nh).
+$$
+因 $G$ 单调不增，这个和被 $\int_h^\infty G(s)\,\mathrm ds$ 与 $\int_0^\infty G(s)\,\mathrm ds$ 夹住，故趋于后者。以 $r=s^{2/d}$ 换元，所得积分为 $\frac d2\Gamma(d/2)=\Gamma(1+d/2)$。第二张的极限是 $2^{-d/2}\Gamma(1+d/2)$。同样的幂次并不能区分这两个常数；弄清真正 Weyl 主系数必须保留尖锐的局部几何信息，而不能只用带未知上下常数的 (12.1)。
+
+</div>

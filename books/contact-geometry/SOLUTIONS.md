@@ -397,3 +397,114 @@ $$
 于是所求为 $\pi^2ab=(\pi a)(\pi b)$，恰好是两条轴圆的最小作用量相乘。这个相等式来自椭球上的积分计算，没有把它当作任意接触流形上的公式。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** 写 $a=\cos z$、$b=\sin z+t\cos z$ 和 $\beta_t=-\sin z\,\mathrm dx+(\cos z-t\sin z)\,\mathrm dy$。$\alpha_t,\beta_t$ 在 $\mathrm dx,\mathrm dy$ 下的系数行列式为 $1$，且 $d\alpha_t=\mathrm dz\wedge\beta_t$，所以 $\alpha_t\wedge d\alpha_t$ 处处不为零。Reeb 条件等价于 $\mathrm dz(R_t)=0,\ \beta_t(R_t)=0,\ \alpha_t(R_t)=1$，从而
+$$
+R_t=(\cos z-t\sin z)\partial_x+\sin z\,\partial_y .
+$$
+取 $W=-b\partial_x+a\partial_y$，则 $\alpha_t(W)=0,\ \beta_t(W)=1$，所以接触平面由 $W,\partial_z$ 张成。因 $\dot\alpha_t=\cos z\,\mathrm dy$，它在 $W$ 上读为 $\cos^2z$，在 $\partial_z$ 上读为零。按 (7.3)，$d\alpha_t(X_t,W)=-\cos^2 z$，$d\alpha_t(X_t,\partial_z)=0$，故 $X_t=-\cos^2 z\,\partial_z$。比例的瞬时读数是 $\dot\alpha_t(R_t)=\sin z\cos z$。
+
+流固定 $x,y$，且 $\dot z_t=-\cos^2z_t$。如果 $\cos z_0\ne0$，由常微分方程唯一性，轨道不能在有限时间穿过 $\cos z=0$ 的不动点。故 $\frac{\mathrm d}{\mathrm dt}\tan z_t=-1$，即 $\tan z_t=\tan z_0-t$。于是 $\sin z_t+t\cos z_t=\tan z_0\cos z_t$，拉回 $\alpha_t$ 的比例正是 $\cos z_t/\cos z_0>0$；也可微分其对数核对沿流的读数 $\sin z_t\cos z_t$。当 $\cos z_0=0$，$X_t$ 始终为零，$z_t=z_0$，接触形式在这个位置的拉回比例为一。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 因 $\phi_t^*(e^{h_t}\alpha_t)=e^{h_t\circ\phi_t+g_t}\alpha_0$，恰在 $h_t\circ\phi_t=-g_t$ 时严格保持。因此唯一的选择是 $h_t=-g_t\circ\phi_t^{-1}$，初值为零。由命题 7.2，更换成这个正倍数代表，不改按 (7.3) 得到的横向生成场。这里严格保持的是**已经重新缩放的**形式，不是原 $\alpha_t$；除非原比例恰是 $1$，原来的 Gray 同痕只对准两个核。同一个平面场本来就允许不同的正函数倍数，选择一个适合流的倍数并未解掉固定原形式的严格拉回问题。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 在 $U$ 上 $\xi_t=\xi_0$，而 $\dot\alpha_t=\dot b_t e^{b_t}\alpha_0$，故限制到 $\xi_t$ 为零。由 (7.3) 的唯一性，$X_t$ 在该开集上为零，每个从 $U$ 出发的点的常值轨道即其唯一轨道。于是 $\phi_t|_U=\operatorname{id}$，并且在开集内其导数也为恒等，故 $\phi_t^*\alpha_t|_U=e^{b_t}\alpha_0|_U$，给 $g_t=b_t$。若 $U=M\setminus K$，$\phi_t$ 逐点固定补集；它是双射，$K$ 的点不可能映入这个已被逐点占据的补集，同理逆映射也固定补集，因此 $\phi_t(K)=K$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 展开
+$$
+\alpha_t\wedge d\alpha_t
+=\alpha\wedge d\alpha+t(\alpha\wedge d\eta+\eta\wedge d\alpha)+t^2\eta\wedge d\eta .
+$$
+在三维正交标架中，一形式与二形式楔积的体积系数可通过 Hodge 星写成两个同次数向量的内积，绝对值至多为两者范数的乘积。因此对 $0\le t\le1$，后面各项的总误差相对于 $\mathrm dV$ 的绝对值至多 $\varepsilon(A+B)+\varepsilon^2$。题设使 $\alpha_t\wedge d\alpha_t$ 处处严格为正，从而整个直线族接触并保有指定的接触定向。由定理 7.1，有与恒等映射同痕的微分同胚将 $\ker\alpha$ 送到 $\ker(\alpha+\eta)$，并保持余定向。这里需要小的是 $C^1$ 意义的扰动，不能只控制 $\|\eta\|_\infty$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 令 $\nu_0=\alpha_0\wedge d\alpha_0$ 并用它定向。缩放后体积为 $c(t)^2 e^{2t\cos y}\nu_0$，所以
+$$
+c(t)=\left(\frac{\int_{T^3}\nu_0}{\int_{T^3}e^{2t\cos y}\nu_0}\right)^{1/2}.
+$$
+$\nu_0$ 在平直环面坐标中是常系数体积形式，$\cos y$ 的积分为零，故 $c(0)=1$ 和 $c'(0)=0$。于是 $\dot\alpha_0=(\cos y)\alpha_0$。在 $z=0$ 上 $R_0=\partial_x$，取 $y=0$ 的轨道，它沿 $x$ 绕一圈的时间为 $2\pi$。沿这条轨道 $\dot\alpha_0(R_0)=1$，故其时间积分为 $2\pi$ 而不为零。由 (7.6) 的必要条件，严格同痕不存在。尽管两个常见的全局检查（核和总体积）均不变，这个局部轨道数据已阻止严格等价。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 记新截面上的原始一形式为 $\beta_\sigma$。由 $\varphi$ 的流性质，从 $B(x)=\varphi_{\sigma(x)}(x)$ 走时间 $\tau(x)+\sigma(Px)-\sigma(x)$，到达
+$$
+\varphi_{\tau(x)+\sigma(Px)}(x)=\varphi_{\sigma(Px)}(P(x))=B(P(x)).
+$$
+因此若 $P_\sigma,\tau_\sigma$ 是对应的新分支，
+$$
+P_\sigma=B P B^{-1},\qquad \tau_\sigma\circ B=\tau+\sigma\circ P-\sigma .
+$$
+$\sigma$ 足够小使这仍是对应的正到达时间。对 $B$ 求导，额外项为 $\mathrm d\sigma(v)R$；由于 Reeb 流保 $\alpha$，得 $B^*\beta_\sigma=\beta+\mathrm d\sigma$。于是
+$$
+B^*(P_\sigma^*\beta_\sigma-\beta_\sigma)
+=P^*(\beta+\mathrm d\sigma)-(\beta+\mathrm d\sigma)
+=\mathrm d(\tau+\sigma\circ P-\sigma)=B^*\mathrm d\tau_\sigma,
+$$
+由 $B$ 是到新截面的微分同胚，得到新截面上的公式。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** (8.1) 表明 $P^*\beta=\beta$ 当且仅当 $\mathrm d\tau=0$；截面连通，这当且仅当 $\tau$ 常值。对迭代，逐项相消得
+$$
+(P^k)^*\beta-\beta
+=\sum_{j=0}^{k-1}(P^j)^*(P^*\beta-\beta)
+=\mathrm d\!\left(\sum_{j=0}^{k-1}\tau\circ P^j\right).
+$$
+从 $x=P^0(x)$ 起，第 $j$ 次截面访问到第 $j+1$ 次访问就是从 $P^j(x)$ 出发的流段，其时长为 $\tau(P^j(x))$。所以 $k$ 次返回的累计时长为同一个和。若 $P^k(x)=x$，串起来才是闭轨道的一次指定绕行；如果在此之前已经返回了 $x$，这次绕行就是重复遍历，累计时间仍按各段相加。不能拿首段时间直接乘 $k$，除非这条轨道在各访问点的返回时间相同。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 圆盘为 $|w|^2<b$，其余坐标 $z_1=\sqrt{a(1-|w|^2/b)}$ 为正实数。因此接触形式中来自 $z_1$ 的 $x_1\,\mathrm dy_1-y_1\,\mathrm dx_1$ 项在截面上为零，只剩 $\beta=\frac12(\operatorname{Re}w\,\mathrm d\operatorname{Im}w-\operatorname{Im}w\,\mathrm d\operatorname{Re}w)$。按 (6.7)，$z_1$ 以角速率 $2/a$ 旋转，首先回到正实轴的时刻为 $\pi a$，且对每个截面点均如此。此时 $w$ 已转过 $2\pi a/b$，故
+$$
+\tau(w)=\pi a,\qquad P(w)=e^{2\pi i a/b}w .
+$$
+旋转严格保持这个圆盘原始形式，恰对应 $\mathrm d\tau=0$。圆心的线性返回是同一旋转，只有当 $a/b$ 为整数时有特征值 $1$，故其首次返回非退化恰当 $a/b\notin\mathbb Z$。某次遍历仍可能在有理比值时退化，不能只检查首次就断言所有遍历非退化。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 由练习 8.3，原第一轴圆在周期 $\pi a$ 非退化；定理 8.3 给光滑的附近周期轨道族。因 $\dot\alpha_0=h\alpha$，沿原轨道的 $\dot\alpha_0(R)$ 就是 $h$。取起点为 $(\sqrt a,0)$，则 $z_1(s)=\sqrt a\,e^{2is/a}$。对于第一个 $h$，沿圆周读数为 $\cos^2(2s/a)$，(8.3) 得
+$$
+T'_0=\int_0^{\pi a}\cos^2(2s/a)\,\mathrm ds=\frac{\pi a}{2}.
+$$
+换成第二个 $h$ 后，被积函数是 $\cos(2s/a)$，一整周期的积分为零，故 $T'_0=0$。零导数只表示该参数处没有一阶周期变化，不断言较大扰动时周期完全不动。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** $P$ 保持 $\mathrm d\beta=\mathrm dI\wedge\mathrm d\theta$，因为 $I$ 仅加一个常数。但
+$$
+P^*\beta-\beta=\ell\,\mathrm d\theta,
+$$
+沿任一固定 $I$ 的角方向闭环积分为 $2\pi\ell\ne0$，故它不是恰当形式。若这是整个截面上的 Reeb 返回，(8.1) 要求它等于 $\mathrm d\tau$，闭环积分必须为零，矛盾。改用 $\widetilde\beta=\beta+\mathrm d\sigma$ 时，差仅额外加上 $\mathrm d(\sigma\circ P-\sigma)$，这项闭环积分为零。所以这种更换原始形式不能消除障碍。这个例子区分了“保辛二形式”与“原始一形式的改变量恰当”两个条件。
+
+</div>

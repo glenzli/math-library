@@ -377,3 +377,105 @@ $$
 最后 $\phi_{u_1\wedge u_2}(u_3)=1$，因为将 $(u_3,u_1,u_2)$ 循环为标准次序需要两次交换；在 $u_1,u_2$ 上取值为零。所以 $\phi_{u_1\wedge u_2}=u_3^*$，给定张量送到 $E_{13}$，全落在伴随因子里。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 题解。** 代入对角矩阵，迹配对矩阵及其逆为
+$$
+\begin{pmatrix}2&-1\\-1&2\end{pmatrix},
+\qquad
+\frac13\begin{pmatrix}2&1\\1&2\end{pmatrix}.
+$$
+故对偶基为 $(2H_1+H_2)/3,(H_1+2H_2)/3$。对角部分在最高向量上的值由逆矩阵给出 $\frac23(a^2+ab+b^2)$。三个正根的对易子分别为 $H_1,H_2,H_1+H_2$，其标量的和为 $2(a+b)$。所以
+$$
+c(\lambda)=\frac23(a^2+ab+b^2)+2(a+b).
+$$
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 题解。** 自然模最高权的零和代表是 $(1,0,\ldots,0)-\frac1n(1,\ldots,1)$，平方和为 $1-1/n$，正根贡献为 $n-1$，故标量 $n-1/n$。也可直接作用于任意自然基向量：所有根项的和是 $\sum_{i<j}(E_{ii}+E_{jj})=(n-1)I$；对角项在第 $i$ 个向量上的值是其权向量 $e_i-\frac1n(1,\ldots,1)$ 的平方和，同样为 $1-1/n$，故再次得到该标量。
+
+伴随模的最高向量是 $E_{1n}$，最高权的零和代表为 $(1,0,\ldots,0,-1)$。平方和为 $2$，正根贡献是 $(n-2)\cdot1+2+(n-2)\cdot1=2(n-1)$。故伴随标量为 $2n$。伴随模由这个最高向量生成，因为它不可约（第四章的单性命题）。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 题解。** 取
+$$
+P=\frac{\Omega-c_W I_V}{c_U-c_W}.
+$$
+它在商模上为零，故像落在 $U$；其在 $U$ 上为恒等，故像就是 $U$，而且 $P^2=P$。Casimir 与所有作用交换，因而 $P$ 是不变投影，$\ker P$ 是补模。不同不可约模未必有不同标量：在 $\mathfrak{sl}_3$，自然模和对偶自然模最高权分别为 $(1,0)$ 和 $(0,1)$，是两个不同的类；练习 6.1 的公式给二者同为 $8/3$。同标量的情况须用定理 6.5 那样的论证，不能用这个除法。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 题解。** 记 $L_d$ 为第 $d$ 条超对角线以下（即 $j-i<d$）均为零的上三角矩阵，严格上三角即 $L_1$。矩阵乘积满足 $L_d L_e\subseteq L_{d+e}$，因为中间指标的两段距离相加。若源完满，其像等于像中交换子所张空间，从 $\operatorname{im}\rho\subseteq L_1$ 逐步推出包含于 $L_2,L_4,\ldots$，最终为零。
+
+反例取一维交换 Lie 代数 $\mathbb C T$，令 $T e_2=e_1,\ T e_1=0$。$\mathbb C e_1$ 与商线均为平凡模，但 $T$ 的作用非零，所以整体不是两个平凡模的直和。事实上任一补线有向量 $e_2+c e_1$，其像 $e_1$ 不在该补线，故补线不可能不变。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 题解。** 可在 $\mathfrak{gl}_n$ 中用 $E_{ij},E_{ji}$ 作迹对偶基求和，因为 $\mathfrak{gl}_n=\mathfrak{sl}_n\oplus\mathbb C I$ 是迹正交分解，额外的 $I,I/n$ 在交换子作用中均给零。于是
+$$
+\Omega A=\sum_{i,j}[E_{ij},[E_{ji},A]]
+=\sum_{i,j}\bigl(E_{ij}E_{ji}A+AE_{ji}E_{ij}-E_{ij}AE_{ji}-E_{ji}AE_{ij}\bigr).
+$$
+头两和各为 $nA$；后两和各为 $\operatorname{tr}(A)I$，例如 $E_{ij}AE_{ji}=A_{jj}E_{ii}$。故 $\Omega A=2n A-2\operatorname{tr}(A)I$，所求投影是 $I_{\operatorname{End}(W)}-\Omega/(2n)$，作用为 $A\mapsto(\operatorname{tr}(A)/n)I$。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 题解。** $D p=4x_1y_1$、$D^2p=4$。另一方面，$D(qh_{1,1})=5h_{1,1}$，$D(q^2)=8q$，$D^2(q^2)=24$。故 $c=1/6$，再解一阶得
+$$
+h_{1,1}=\frac45x_1y_1-\frac4{15}q,\qquad
+h_{2,2}=x_1^2y_1^2-\frac45q x_1y_1+\frac1{10}q^2.
+$$
+检查 $D h_{1,1}=4/5-(4/15)\cdot3=0$；按上面逐阶构造，$D h_{2,2}=D p-(5h_{1,1}+8cq)=0$。因此得到要求的直和分解。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 题解。** 对 $(1,0,0)$，正部分和为 $1$，$L=2-1=1$，所以重数 $2$。例如在 $P_{2,1}$ 中，该权由 $x_1^2y_1,x_1x_2y_2,x_1x_3y_3$ 张成，收缩去掉唯一的一条 $q x_1$ 方向。对 $(1,1,-1)$，$L=2-2=0$，重数 $1$，可取 $x_1 x_2 y_3$。对 $(3,-1,-1)$，$L=2-3=-1$，重数零。由 (7.4)，整个 $H_{2,1}$ 的维数为 $(2+1)(1+1)(2+1+2)/2=15$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 题解。** 按 (7.2)，三个因子及其数据为
+$$
+\begin{array}{c|c|c|c}
+\text{因子}&\text{最高向量}&\dim& c(\lambda)\\ \hline
+H_{3,2}&x_1^3 y_3^2&42&68/3\\
+q H_{2,1}&q x_1^2 y_3&15&32/3\\
+q^2 H_{1,0}&q^2 x_1&3&8/3
+\end{array}
+$$
+最高权标签依次是 $(3,2),(2,1),(1,0)$，乘不变元 $q$ 不改标签。三个维数由 (7.4) 得出且和为 $60$，等于 $\binom52\binom42=10\cdot6$。相应的三个标量分别由练习 6.1 的公式代入得到；例如 $(3,2)$ 给 $\tfrac23(9+6+4)+10=68/3$。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 题解。** 题设配对将每个单项式与交换两组指数的唯一单项式配对，非零值为阶乘的积，所以在 $P_{a,b}\times P_{b,a}$ 上非退化。第一槽的乘 $x_i$ 与第二槽的 $\partial_{y_i}$ 互为伴随；指数匹配时，增加一次所产生的阶乘因子正是相应求导的系数。第一槽的 $\partial_{x_j}$ 同理对应第二槽的乘 $y_j$，交换 $x,y$ 后也成立。因此第一槽的 $x_i\partial_{x_j}-y_j\partial_{y_i}$ 对应第二槽的 $y_j\partial_{y_i}-x_i\partial_{x_j}$，正是 $-E_{ij}$，给出作用相容性。
+
+同一伴随计算说明，第一槽的 $D$ 对应第二槽的乘 $q$。所以 $H_{a,b}$ 与 $qP_{b-1,a-1}$ 正交。若某个 $h\in H_{a,b}$ 还与 $H_{b,a}$ 正交，由 $P_{b,a}=H_{b,a}\oplus qP_{b-1,a-1}$，它就与整个 $P_{b,a}$ 正交，因而为零。交换两个槽可得另一侧也无零化向量。限制配对于是给出所需的对偶模同构，边界 $a=0$ 或 $b=0$ 时 $q$ 那项只是零空间。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 题解。** 零权的代表必须三个坐标都相等，所以若其和为 $a-b$，它只能是 $((a-b)/3,(a-b)/3,(a-b)/3)$。这个三元组为整数当且仅当 $a\equiv b\pmod 3$。整除时，若 $a\ge b$，正部分和为 $a-b$，故 $L=b$；若 $a<b$，正部分和为零，故 $L=a$。因此零权重数是 $\min(a,b)+1$，不整除时为零。三个例子的重数依次为 $3,0,1$。在 $H_{6,0}=P_{6,0}$ 中，最后的一维就由 $x_1^2x_2^2x_3^2$ 给出。
+
+</div>

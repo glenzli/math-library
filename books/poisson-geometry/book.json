@@ -49,6 +49,16 @@
       "title": "第七章　余等向子流形、基本函数与约化"
     },
     {
+      "id": "modular-vector-fields-and-invariant-densities",
+      "file": "08_modular_vector_fields_and_invariant_densities.md",
+      "title": "第八章　模向量场与 Hamilton 流的不变密度"
+    },
+    {
+      "id": "poisson-cohomology-of-degenerate-cylinders",
+      "file": "09_poisson_cohomology_of_degenerate_cylinders.md",
+      "title": "第九章　幂次退化圆柱的 Poisson 上同调"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

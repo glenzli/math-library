@@ -24,6 +24,16 @@
       "title": "第二章　有限维线性模型的输出与可观测性"
     },
     {
+      "id": "continuous-linear-evolution-and-reachability-gramian",
+      "file": "03_continuous_linear_evolution_and_reachability_gramian.md",
+      "title": "第三章　从一步变成一段时间：状态转移与可达 Gram 矩阵"
+    },
+    {
+      "id": "linear-stability-and-lyapunov-equations",
+      "file": "04_linear_stability_and_lyapunov_equations.md",
+      "title": "第四章　怎样为衰减找一把尺：Lyapunov 方程"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -54,6 +54,16 @@
       "title": "第八章　一条轨道的时间平均会到哪里"
     },
     {
+      "id": "measure-mixing-and-correlations",
+      "file": "09_measure_mixing_and_correlations.md",
+      "title": "第九章　时间平均正确，不等于早晚两次观察独立"
+    },
+    {
+      "id": "partition-entropy-and-generators",
+      "file": "10_partition_entropy_and_generators.md",
+      "title": "第十章　看得越来越久，每一步究竟多知道多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

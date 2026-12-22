@@ -731,3 +731,108 @@ $$
 最后用了 $R^2-u^2=1-\|p\|^2$。若 $v$ 是径向的，$(p\cdot v)^2=\|p\|^2\|v\|^2$，极限为 $\|v\|/(1-\|p\|^2)$；若是切向的，$p\cdot v=0$，极限为 $\|v\|/\sqrt{1-\|p\|^2}$。对非零的等长向量、非零内点，前者严格较大。这里的“切向”指与过 $p$ 的同心圆相切。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解。** $k=(3/5,0)$ 给 $\sqrt{1-\|k\|^2}=4/5$，于是 $u=k/(1+4/5)=(1/3,0)$。Klein 坐标下到原点是 $\operatorname{artanh}(3/5)=\tfrac12\log4=\log2$。在 Poincaré 坐标下到原点的双曲余弦为 $1+2(1/9)/(1-1/9)=5/4$，而 $\cosh(\log 2)=(2+1/2)/2=5/4$，距离非负，故也是 $\log2$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解。** 取 $a=(0,1),b=1/2$，定理 12.3 给圆心 $(0,2)$、半径 $\sqrt3$。在单位圆上，等价方程 $2a\cdot u=b(1+\|u\|^2)$ 变成 $u_2=1/2$，所以理想端点为 $(\pm\sqrt3/2,1/2)$。圆与纵轴的两交点高度为 $2\pm\sqrt3$，只有 $2-\sqrt3$ 落在盘内。Klein 弦与纵轴交于 $(0,1/2)$，它换成 Poincaré 坐标后高度为 $(1/2)/(1+\sqrt3/2)=1/(2+\sqrt3)=2-\sqrt3$，和圆方程一致。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解。** 命题 12.4 给
+$$
+\cosh d=1+\frac{(y_2-y_1)^2}{2y_1y_2}
+=\frac12\left(\frac{y_2}{y_1}+\frac{y_1}{y_2}\right)
+=\cosh\log(y_2/y_1).
+$$
+距离故为 $\log(y_2/y_1)$，也就是竖直测地线上积分 $\int_{y_1}^{y_2}\mathrm dy/y$。中点须使两个对数距离相等，即 $\log(y/y_1)=\log(y_2/y)$，解得 $y=\sqrt{y_1y_2}$。当两高度是 $1,9$，双曲中点在高度 $3$，普通欧氏中点在高度 $5$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解。** 设 $c=\tfrac12(\cosh R-1)(1-\|p\|^2)>0$。距离恰为 $R$ 等价于 $\|u-p\|^2=c(1-\|u\|^2)$。把二次项收在一起配方，得到
+$$
+\left\|u-\frac{p}{1+c}\right\|^2
+=\frac{c(1+c-\|p\|^2)}{(1+c)^2}.
+$$
+故圆心为 $p/(1+c)$，半径为右边的平方根。原等式又迫使 $\|u\|\le1$，且等于 $1$ 时左边只能在 $u=p$ 才为零，与 $\|p\|<1$ 矛盾。因此配方后的整条欧氏圆都在盘内。$R>0$ 时 $c>0$，所以欧氏圆心仍为 $p$ 当且仅当 $p=0$。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解。** 写 $\Delta=1-\|k\|^2$。沿 $\xi$ 求导，
+$$
+DP(k)\xi=\frac{(\xi,0)}{\sqrt{\Delta}}+
+ \frac{(k,1)(k\cdot\xi)}{\Delta^{3/2}}.
+$$
+将它代入 $-L$ 的平方长度，三项分别使用 $L((\xi,0),(\xi,0))=-\|\xi\|^2$、$L((\xi,0),(k,1))=-k\cdot\xi$、$L((k,1),(k,1))=\Delta$，得到
+$$
+\|DP(k)\xi\|_{\mathcal H}^{\,2}
+=\frac{\|\xi\|^2}{\Delta}+\frac{(k\cdot\xi)^2}{\Delta^2}.
+$$
+相应内积为 $\xi\cdot\eta/\Delta+(k\cdot\xi)(k\cdot\eta)/\Delta^2$。题给两向量欧氏内积是零，但双曲内积为 $r^2/\Delta^2>0$，且各自长度平方都是 $(2-r^2)/\Delta^2$。故夹角余弦为 $r^2/(2-r^2)$，是锐角而非直角。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解。** 两点的提升为 $(0,0,1)$ 和 $(4/3,0,5/3)$。由推论 13.2，中点是两者之和归一化，归一化不改变 Klein 投影；因此坐标是 $(1/2,0)$。由命题 12.1，其 Poincaré 坐标为 $(1/(2+\sqrt3),0)=(2-\sqrt3,0)$。
+
+用半径距离核对，$d(0,(4/5,0))=\operatorname{artanh}(4/5)=\log 3$，而 $d(0,(1/2,0))=\tfrac12\log3$。该点在连接线段上且离原点恰是总距离的一半，所以是中点。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解。** 双曲正弦分别为 $\sinh b=4/3,\sinh c=3/4$，积为 $1$。直角时 $\cosh a=(5/3)(5/4)=25/12$。若 $\cosh a=19/12$，余弦律变为 $19/12=25/12-\cos\alpha$，故 $\cos\alpha=1/2$、$\alpha=\pi/3$。要构造它们，任选 $P\in\mathcal H$，在正定切平面内选夹角分别为 $\pi/2$ 或 $\pi/3$ 的两个单位方向，沿命题 13.1 的曲线走 $b,c$ 到达 $R,Q$。两方向不共线，得到非退化三角形，实际第三边由余弦律等于所求。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解。** 对直线 $k_1+k_2=1/2$，用 $N=(2,2,1)/\sqrt7$。点 $(1/2,-1/4)$ 的提升是 $P=(2,-1,4)/\sqrt{11}$，故 $\lambda=L(P,N)=2/\sqrt{77}$。未归一化的垂足 $P+\lambda N$ 可写成 $(18,-3,30)/(7\sqrt{11})$，于是 Klein 垂足为 $(3/5,-1/10)$，距离为 $\operatorname{arsinh}(2/\sqrt{77})$。
+
+若点改为原点，则提升为 $(0,0,1)$，此时 $\lambda=1/\sqrt7$，未归一化垂足是 $(2/7,2/7,8/7)$，Klein 投影为 $(1/4,1/4)$，距离为 $\operatorname{arsinh}(1/\sqrt7)$。两个垂足虽在同一条直线上，却不是同一点；后者恰与沿对称轴求得的欧氏垂足相同，前者的欧氏垂足为 $(5/8,-1/8)$，并不相同。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解。** 对横轴可取 $N=(0,1,0)$，使 $L(P,N)=-y/\sqrt{1-x^2-y^2}$，其中 $(x,y)$ 是 Klein 坐标。由定理 13.3，所求条件是 $\bigl|y/\sqrt{1-x^2-y^2}\bigr|=\sinh R$。平方化简得
+$$
+y^2=\tanh^2R\,(1-x^2).
+$$
+当 $R>0$ 时两分支为 $y=\pm\tanh R\,\sqrt{1-x^2}$，$-1<x<1$；各自都在开盘内，分处横轴两侧。它们只接近端点 $(\pm1,0)$ 而不含这些盘外边界点，所以是互不相交的两条弧。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解。** 记 $\epsilon=b+c$，由三角不等式 $0\le a\le\epsilon$。在余弦律中使用 $\cosh z=1+z^2/2+O(z^4)$ 和 $\sinh z=z+O(z^3)$，得
+$$
+1+\tfrac12 a^2+O(\epsilon^4)
+=1+\tfrac12(b^2+c^2)-bc\cos\alpha+O(\epsilon^4).
+$$
+因 $|\cos\alpha|\le1$ 且所有边都不大于 $\epsilon$，这些余项的常数可独立于夹角，移项即得所需式。
+
+在直角情形记 $s=\sqrt{b^2+c^2}$。继续展开双曲余弦到四次，有
+$$
+\tfrac12(a^2-s^2)
+=\frac{b^4+c^4-a^4}{24}+\frac{b^2c^2}{4}+O(\epsilon^6).
+$$
+由前面的近似 $a^2=s^2+O(\epsilon^4)$，故 $a^4=s^4+O(\epsilon^6)$。代入得 $a^2=s^2+\tfrac13 b^2c^2+O(\epsilon^6)$，平方长度的首个修正是正的四次项。对长度本身，因 $s\ge\epsilon/\sqrt2$ 且 $a+s=2s+O(\epsilon^3)$，再除以 $a+s$ 可写成 $a-s=b^2c^2/(6s)+O(\epsilon^5)$。
+
+</div>

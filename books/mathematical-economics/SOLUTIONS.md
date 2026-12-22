@@ -448,3 +448,97 @@ $$
 例如，价格从 $1$ 降到 $1/2$，效用由 $14/3$ 降到 $11/3$。这不与命题 5.6 矛盾：该命题比较的是同一预算下的两个报价，而这里降价也降低了手中禀赋的价值。在 $p=1$ 时买得起的 $(0,14/3)$，降到 $1/2$ 后就买不起了，旧预算集不再包含于新预算集。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 写 $H(p)=\sum_i a_i^2/p_i$。因为 $\sum_i a_i\sqrt{x_i}=\sum_i(a_i/\sqrt{p_i})\sqrt{p_i x_i}$，Cauchy–Schwarz 给 $U(x)^2\le H(p)\,p\cdot x$。等号恰在 $\sqrt{p_i x_i}$ 与 $a_i/\sqrt{p_i}$ 的向量成正比时取得。对预算 $m$ 选择比例使用全部预算，对目标 $u$ 选择比例恰达目标，于是
+$$
+V(p,m)=\sqrt{mH(p)},\quad x_i(p,m)=\frac{m a_i^2}{p_i^2H(p)},\qquad
+E(p,u)=\frac{u^2}{H(p)},\quad h_i(p,u)=\frac{u^2 a_i^2}{p_i^2H(p)^2}.
+$$
+在给定数据下，$H(p)=9/2$、$x=(1/2,8)$、$u_0=9/\sqrt2$。改价后 $H(p')=3$，所以 $E(p',u_0)=27/2$，$h=(9/2,9/2)$。该束按新价格的成本确为 $27/2$，效用为 $\sqrt{9/2}+2\sqrt{9/2}=9/\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 达标束满足 $x_1+x_2\ge u$，所以费用至少是 $u\min(p_1,p_2)$，只买较便宜的一种可以取得此下界。若 $p_1<p_2$，唯一最优是 $(u,0)$；若 $p_2<p_1$，唯一最优是 $(0,u)$；价格相等时，所有 $x\ge0$ 且 $x_1+x_2=u$ 的束都最优。因此 $E=u\min(p_1,p_2)$。在等价点固定 $p_2$、只改 $p_1$，左导数是 $u$、右导数是 $0$，不可能有价格梯度。式（6.3）只比较两个价格下的可行性和最优值，不用唯一性或可微性，所以任取最优束仍成立。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 任令可达目标 $u_k\to u$。对任意 $\epsilon>0$，束 $h(p,u)+\epsilon\boldsymbol 1$ 由严格单调性满足 $U(h(p,u)+\epsilon\boldsymbol 1)>u$，故当 $k$ 足够大也达到 $u_k$。因此
+$$
+\limsup_k p\cdot h(p,u_k)\le E(p,u)+\epsilon\,p\cdot\boldsymbol1 .
+$$
+固定一个 $\epsilon$ 就得到支出有界，由 $p_i>0$ 得需求束有界。任何子列极限 $y$ 由连续性满足 $U(y)\ge u$；上式对每个 $\epsilon>0$ 都成立，所以 $p\cdot y\le E(p,u)$。因此 $y$ 是原目标的最优束；其唯一性推出全序列趋于 $h(p,u)$。在 $u=U(0)$ 时同一证明适用，原目标最便宜的束为原点，故从任意可达目标向下逼近时补偿需求趋于零。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 为使 $U\ge u\ge0$，须有 $x_1\ge u$、$x_2\ge u/2$。由于两价格都正，唯一最低支出束是 $h(p,u)=(u,u/2)$，且 $E(p,u)=(p_1+p_2/2)u$。预算为 $m$ 时最大可达目标是 $V(p,m)=m/(p_1+p_2/2)$，取 $x(p,m)=(V,V/2)$；在这一级效用下，即便一项比要求多，也会使费用超预算，故该束唯一。直接代入可验证式（6.2），并且 $\nabla_p E=(u,u/2)=h$。效用不严格单调，例如 $x_1$ 超过 $2x_2$ 后再增加 $x_1$ 不提高效用；本例仍能对应两种问题，是因为每一目标的最低需求可以按分量直接读出，且最小费用随目标严格增加，没有用到一般定理对于严格单调的充分条件。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 若 $p'_2=p_2$ 且 $p'_1-p_1>0$，式（6.3）化为 $(p'_1-p_1)(h'_1-h_1)\le0$，故 $h'_1\le h_1$。这个推理只使用任取的两个最优束，允许它们来自多值集合。若两项价格都变化，式（6.3）约束的是加权和，而不是每项分别不增。举例取完全替代效用，任取 $u>0$，旧价格为 $(1,1/2)$、新价格为 $(2,3)$。旧的最省束是 $(0,u)$，新的最省束为 $(u,0)$；第一种涨价却比第二种便宜了，所以其补偿需求上升。此时 $(p'-p)\cdot(h'-h)=u-(5/2)u=-(3/2)u<0$，仍符合价格定律。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** $H(p)=2$，所以 $x^0=(1,1)$、$u_0=2$。固定 $u_0$，$h_i(p,u_0)=4/(p_i^2 H(p)^2)$。在 $p=(1,1)$，对自身价格求导得到 $h_i(-2/p_i+2/(H p_i^2))=-1$，对另一项得到 $2h_i/(H p_j^2)=1$，故
+$$
+S=\begin{pmatrix}-1&1\\1&-1\end{pmatrix}.
+$$
+$\partial_m x_1=1/(p_1^2H)=1/2$，由式（7.1）知 $\partial_{p_1}x_1=-1-1/2=-3/2$。在 $q=(2,1)$ 时 $H(q)=3/2$，Hicks 补偿预算 $m_H=4/(3/2)=8/3$，其消费束为 $(4/9,16/9)$。Slutsky 补偿预算 $m_S=q\cdot x^0=3$，此预算下的 Marshall 最优束是 $(1/2,2)$。后者有能力买原束，却选择了给出更高效用的另一束，不需要与 Hicks 补偿束相同。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** $v^{\mathsf T}p=0$，且 $p,v$ 构成 $\mathbb R^2$ 的一组正交基。由 $Sp=0$ 且 $S$ 对称，$p^{\mathsf T}Sv=(Sp)^{\mathsf T}v=0$，故 $Sv$ 是 $v$ 的倍数，写成 $\lambda v$。因 $v^{\mathsf T}Sv\le0$，得 $\lambda\le0$。于是 $S=\lambda vv^{\mathsf T}/\|v\|^2=-a vv^{\mathsf T}$，其中 $a=-\lambda/\|v\|^2\ge0$。非对角元 $S_{12}=S_{21}=a p_1p_2\ge0$，故二者在补偿意义上不表现为交叉需求下降。但普通需求的交叉导数是 $S_{ij}-x_j\partial_m x_i$，收入效应可以改变符号，单凭上述结论不足以判断。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 对 $E(p,V(p,m))=m$ 求预算导数，得到 $E_u V_m=1$；求价格导数，则 $E_{p_j}+E_u V_{p_j}=0$。Shephard 引理给 $E_{p_j}=h_j(p,V(p,m))=x_j$。消去 $E_u$，得到
+$$
+x_j=-V_{p_j}/V_m .
+$$
+这称为 Roy 恒等式。在例题 6.4，$V=\sqrt{mH(p)}$，所以 $V_m=H/(2\sqrt{mH})$，$V_{p_j}=-m/(2p_j^2\sqrt{mH})$。两者之负比为 $m/(p_j^2H)$，与直接求得的需求吻合。这里默认 $m>0$，没有在间接效用的零预算端点贸然使用导数。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 由 $x_2=m-rx_1$，在基准点，
+$$
+\partial_m x_2=1-r\partial_m x_1=\tfrac32,\qquad
+\partial_r x_2=-x_1-r\partial_r x_1=-\tfrac52.
+$$
+故 $S_{21}=-5/2+2\cdot(3/2)=1/2$。由对称性 $S_{12}=1/2$，又因 $p=(1,1)^{\mathsf T}$，$Sp=0$ 迫使两行和为零。因此
+$$
+S=\begin{pmatrix}-1/2&1/2\\1/2&-1/2\end{pmatrix}.
+$$
+对任意 $v=(v_1,v_2)^{\mathsf T}$，$v^{\mathsf T}Sv=-(v_1-v_2)^2/2\le0$，且共同倍乘方向上的二次型为零。这里普通交叉导数 $-5/2$ 与补偿交叉导数 $1/2$ 的符号确实相反。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 取 $v=(1,1,-2)^{\mathsf T}$，令
+$$
+S=-vv^{\mathsf T}=\begin{pmatrix}-1&-1&2\\-1&-1&2\\2&2&-4\end{pmatrix}.
+$$
+$S$ 对称，$z^{\mathsf T}Sz=-(v^{\mathsf T}z)^2\le0$，且 $v^{\mathsf T}p=0$ 保证 $Sp=0$。$S_{12}=-1$ 意味着若该矩阵是一个补偿需求的导数矩阵，则局部提高第二项价格、补足预算以保持效用时，第一项购买量的一阶变化为负。第三项相应导数 $S_{32}=2$，抵消了前两项在原价格下的数量金额变化。与练习 7.2 的两商品限制不同，三维中 $p^\perp$ 的方向可有两个同符号坐标。但矩阵只指定一个点的局部导数，没有给出价格、效用变化时的整个需求场，也没有验证其能全局来自同一个支出函数。
+
+</div>

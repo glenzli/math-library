@@ -705,3 +705,81 @@ $$
 一个指定顶点是叶，当且仅当该字母从未出现，概率为 $(1-1/n)^{n-2}$。用指标变量求和及期望的线性性，得 $\mathbb E L_n=n(1-1/n)^{n-2}$，不需要假定不同点当叶的事件独立。$n=2$ 时字为空，两个度数恒为 $1$，协方差为 $0$，叶数恒为 $2$，均与公式相符。
 
 </div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** 隐式求导得 $(1-ze^{T(z)})T'(z)=e^{T(z)}$。因 $ze^{T(z)}=T(z)$，所以 $T'(z)=e^{T(z)}/(1-T(z))$。实轴上 $T(z)\to1$，且 $1-T(z)\sim \sqrt{2(1-z/\rho)}$，故
+$$
+T'(z)\sim \frac{e}{\sqrt{2(1-z/\rho)}}.
+$$
+这里分母由正值趋零，因此不是一对符号相反的实分支都适用。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** 记 $a=\sqrt2$、$b=-2/3$。等式 $w^2=t^2/2+t^3/3+t^4/8+O(t^5)$ 的 $w^4$ 系数满足 $a c+b^2/2+a^2 b+a^4/8=0$。代入得 $ac+2/9-4/3+1/2=ac-11/18=0$，所以 $c=11/(18\sqrt2)=11\sqrt2/36$。求 $T=1-t$ 的展开时，这项应带负号。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** 令 $u=z^2$，则 $[z^{2m+1}]H(z)=0$、$[z^{2m}]H(z)=[u^m](1-u)^{1/2}$。对 $m\to\infty$，二项式系数及 Stirling 公式给出 $-(2\sqrt\pi)^{-1}m^{-3/2}(1+O(1/m))$。以偶数指标 $n=2m$ 写，就是 $-\sqrt{2/\pi}\,n^{-3/2}(1+O(1/n))$。因为 $1-z^2$ 在 $1,-1$ 都有简单零点，若平方根能在任一点解析延拓，平方之后的零点阶数就应为偶数，矛盾。因此两个点都是真奇点，不能假设只在 $1$ 附近开口就能外推整个轮廓。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** 由广义二项式系数的乘积公式，
+$$
+\binom{3/2}{n}=\frac{3/2}{3/2-n}\binom{1/2}{n}.
+$$
+乘上 $(-1)^n$ 得所求系数为 $[z^n](1-z)^{1/2}$ 的 $-\frac{3}{2n-3}$ 倍。对 $n\ge2$，平方根模型系数严格负，所求系数严格正。由前一模型的首项，所求系数为 $\frac{3}{4\sqrt\pi}n^{-5/2}(1+O(1/n))$。另外 $n=0,1$ 的两项分别是 $1,-3/2$，不在上述同号范围。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** 非负性来自根树计数，且闭盘一致收敛给出 $\sum_n p_n=T(\rho)=1$。定理 10.4 给 $p_n=(2\pi)^{-1/2}n^{-3/2}+O(n^{-5/2})$。积分比较表明 $\sum_{k\ge n} k^{-3/2}\sim 2n^{-1/2}$，而余项和为 $O(n^{-3/2})$，故尾和首项是 $\sqrt{2/\pi}\,n^{-1/2}$。因为 $np_n\sim (2\pi)^{-1/2}n^{-1/2}$，非负项级数 $\sum_n np_n$ 发散，均值无穷。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** Prüfer 字的长度为三，每一位置取指定标签的概率为 $1/5$。度数减一的二项分布依次给出
+$$
+\bigl(\mathbb P(D_i=d)\bigr)_{d=1}^{4}
+=\left(\frac{64}{125},\frac{48}{125},\frac{12}{125},\frac{1}{125}\right).
+$$
+被记下的期望次数由三个位置相加为 $3/5$，所以 $\mathbb E D_i=1+3/5=8/5$，也等于全树总度 $8$ 除以顶点数 $5$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** $4^2=16$ 个字中，两个字母相同的有四个，只有一个标签出现，因而有三个叶；字母相异的有十二个，因而有两个叶。故 $\mathbb P(L_4=3)=1/4$、$\mathbb P(L_4=2)=3/4$。将 $L_4$ 写成 $2$ 加上参数 $1/4$ 的 Bernoulli 变量，均值是 $9/4$，方差为 $(1/4)(3/4)=3/16$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 写 $R_n=n^{-1}\sum_i J_i$，$J_i=\mathbf 1_{\{C_i=1\}}$。由命题 11.1 的一维极限，$\mathbb E R_n=\mathbb P(C_1=1)\to e^{-1}$；二维极限给 $\mathbb E J_1J_2\to e^{-2}$，所以 $\operatorname{Cov}(J_1,J_2)\to0$。交换性把 $\operatorname{Var}(R_n)$ 写成 $n^{-1}\operatorname{Var}(J_1)+(1-1/n)\operatorname{Cov}(J_1,J_2)$，两项趋零。于是均方误差趋零。度数至少为三的占比是 $1-R_n-L_n/n$；这两项都均方收敛到 $e^{-1}$，由 $L^2$ 三角不等式，所求占比均方趋于 $1-2e^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 给定 $C_i=c$，将 $C_j$ 与一列独立的参数 $1/(n-1)$ 的 Bernoulli 试验的前 $n-2-c$ 项的和作同分布实现。这样 $u(c)=\mathbb P(C_j\ge b\mid C_i=c)$ 不增，而 $v(c)=\mathbf 1_{\{c\ge a\}}$ 不减。取 $C_i$ 的两个独立副本，$\bigl(v(c)-v(c')\bigr)\bigl(u(c)-u(c')\bigr)\le0$，取期望即 $2\operatorname{Cov}(v(C_i),u(C_i))\le0$。条件期望把这个协方差写为两超阈值事件联合概率和乘积概率之差，得到不等式。独立性要求所有门槛都取等号。具体如 $n=3$，只有一张纸条，$a=b=1$ 时联合概率为零，乘积是 $1/9$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 由 $\mathbb E C_i=(n-2)/n\le1$，Markov 不等式给 $\mathbb P(C_i\ge k_n)\le 1/k_n\to0$。另一方面 $k_n=o(\sqrt n)$，故按定理 11.4 证明中独立于阈值选取的单盒计算，$\mathbb P(C_i=k_n)\sim e^{-1}/k_n!$。因为 $\log(k_n!)\le k_n\log k_n=o(\log n)$，有 $n/k_n!\to\infty$。令 $Y$ 为达阈值的顶点总数，则 $\mathbb E Y\to\infty$，而练习 11.4 给所有不同指标的协方差非正，所以 $\operatorname{Var}(Y)\le\mathbb E Y$。Chebyshev 不等式给 $\mathbb P(Y=0)\le1/\mathbb E Y\to0$。两个概率的不同极限来自检查顶点数的不同，不是矛盾。
+
+</div>

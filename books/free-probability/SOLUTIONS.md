@@ -609,3 +609,73 @@ $$
 一般地，紧支撑情形若已知 $\mu$ 与 $\mu\boxplus\nu$，形式恒等式给出 $R_\nu=R_{\mu\boxplus\nu}-R_\mu$。命题 8.1 从 $R$ 唯一确定所有矩，而紧支撑概率测度由各阶矩唯一确定。因此存在时至多有一个答案；方差不合格的情况也说明，形式相减不会自动保证存在。
 
 </div>
+
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 解答。** 由定义，$G_\mu(z)=1/(4z)+3/(4(z-2))$。按 (9.2)，对 $[0,2]$ 两处原子都在端点，故极限为 $(1/4+3/4)/2=1/2$；对 $[0,1]$ 只有 $0$ 处原子在左端点，极限是 $(1/4)/2=1/8$。在 $c=2$ 取点质量极限，只有 $3/(4(z-2))$ 贡献 $3/4$，另一个分式在 $2$ 附近解析有界，乘 $\eta$ 后消失。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 解答。** 反函数关系是 $z=1/G+sG$，所以 $sG^2-zG+1=0$。分支 $G=(z-\sqrt{z^2-4s})/(2s)$ 按 $\sqrt{z^2-4s}\sim z$ 取，在 $\mathbb H$ 可用 $\sqrt{z-2\sqrt s}\sqrt{z+2\sqrt s}$ 实现。根在 $(-2\sqrt s,2\sqrt s)$ 从上面趋于 $i\sqrt{4s-x^2}$，在区间外为实，因此由反演得到密度 $\sqrt{4s-x^2}/(2\pi s)$，区间外为零。$G$ 在端点附近有界，点质量公式给零。密度在区间内部严格正，所以支撑是整个闭区间。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 解答。** 当 $\lambda=1$ 时，密度是 $\sqrt{4-x}/(2\pi\sqrt{x})$，没有原子。近零 $\sqrt{4-x}=2+O(x)$，积分得到
+$$
+\mathrm{FP}_1([0,\varepsilon])
+=\frac{2}{\pi}\sqrt{\varepsilon}+O(\varepsilon^{3/2}).
+$$
+当 $0<\lambda<1$ 且 $\varepsilon<\ell_\lambda$，整个区间只有位于 $0$ 的点质量，所以概率恒为 $1-\lambda$。前者虽然密度无界，其小区间质量仍趋零；后者并不趋零。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 解答。** 由 (9.5)，$\lambda>1$ 时支撑与零隔开，$G$ 在零点解析，且 $G(0)=-\int x^{-1}\,d\mathrm{FP}_\lambda(x)$。令 $z\to0$，(9.3) 给 $(\lambda-1)G(0)+1=0$，故所求积分为 $1/(\lambda-1)$。当 $\lambda=1$，正谱延伸到零，密度近零为 $\pi^{-1}x^{-1/2}$，因此乘以 $x^{-1}$ 后积分发散；$G$ 在零点不有限，不能把它当成可直接代入的数。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 解答。** 写 $G=z^{-1}+m_1z^{-2}+m_2z^{-3}+O(z^{-4})$。在 $zG^2-(z+1-\lambda)G+1$ 中，$z^{-1}$ 系数为 $\lambda-m_1$，$z^{-2}$ 系数为 $(1+\lambda)m_1-m_2$。因此 $m_1=\lambda$、$m_2=\lambda+\lambda^2$、方差为 $\lambda$。第六章的第一块递推 $M=1+\lambda uM/(1-uM)$ 在 $u$ 和 $u^2$ 的系数上分别给 $m_1=\lambda$ 和 $m_2=\lambda(m_1+1)$，两边一致。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** 由例 10.3 或固定点，$m(z)=((z-2)-\sqrt{(z-2)^2-16})/8$，其中平方根与 $z-2$ 在无穷远同阶。支撑端点是 $2\pm 2\sqrt4$，即 $-2,6$。由第九章半圆反演公式，中心密度是 $\sqrt{16}/(8\pi)=1/(2\pi)$，正好等于 $1/(\pi\sqrt t)$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** $R$ 变换加上 $tw$，表示原一阶与三阶累积量不变，二阶累积量增 $t$。前三阶的矩分别为 $\kappa_1$、$\kappa_2+\kappa_1^2$、$\kappa_3+3\kappa_1\kappa_2+\kappa_1^3$，因为三个位置只有一块、一个双点块加单点、全单点这三种块型。代入变化得到前三个矩 $b_1,b_2+t,b_3+3b_1t$，故方差为 $b_2-b_1^2+t$。这个加法作用于中心后的二阶量，不意味着第三个原点矩不变。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** 对 $m=G_\mu(z-tm)$ 求导得 $m'=G_\mu'(\omega)(1-tm')$。由积分求导，$|G_\mu'(\omega)|\le\int|\omega-x|^{-2}\,d\mu(x)$；根据定理 10.1 的证明，右边是 $v/(\eta+tv)$，其中 $v=-\Im m>0$。故 $t|G_\mu'(\omega)|<1$，允许解出所给分式。$\eta=0$ 时这个严格不等号可能丢失；例如两点输入在 $t=a^2$、$\omega=0$ 的局部映射中，$1+tG_\mu'(0)=0$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** $a^2=1$ 是临界方差。$t=1/2$ 有谱隙，具体由 $F'(0)=1-t=1/2>0$ 保证零点实解析局部逆；$t=1$ 由 $\eta=y^3/(1+y^2)$ 得 $v\sim\eta^{1/3}$，零点没有开谱隙；$t=2$ 时 $y\to1$，$v\to1/2$，而局部逆导数非退化，故连续密度在零点为 $1/(2\pi)$。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** 证明中的 $v\le(\eta+tv)^{-1}$ 等价于 $tv^2+\eta v-1\le0$。取正根给出细化的上界。等号要求 $|\omega-x|=\eta+tv$ 对 $\mu$ 几乎处处成立，也就是 $x=\Re\omega$ 几乎处处。因此 $\mu$ 必是这个点的点质量；这时 $m=(\omega-x)^{-1}$ 纯虚，故 $\Re\omega=\Re z$。反之，若 $\mu=\delta_{\Re z}$，例 10.3 给平移半圆，由关于 $\Re z$ 的对称，$m(z)$ 纯虚，于是积分核每处取到上述等号。故条件充分必要。
+
+</div>

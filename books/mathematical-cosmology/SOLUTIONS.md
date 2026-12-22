@@ -306,3 +306,103 @@ $$
 一般正参数下，转折在观察时刻之前恰当且仅当 $a_{\mathrm{tr}}<1$，即 $\Omega_{\mathrm m}<2\Omega_\Lambda$。等号对应现在，反向不等式对应未来转折，未来转折不能作为当前收到的某个过去发射事件。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 尘埃 $w=0$、$\gamma=3/2$，故现在 $R_{\mathrm p}=2c/H_0$，事件视界没有有限半径。辐射 $w=1/3$、$\gamma=2$，故 $R_{\mathrm p}=c/H_0$，事件视界也没有有限半径。两个模型的 Hubble 半径都为 $c/H_0$，因其定义只看当前 $H_0$。在纯辐射这个幂律中，Hubble 半径和粒子视界半径数值相同，但一个由当前退行速率定义，一个由整段过去的光路积分定义。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** 沿入射径向零间隔曲线，在到达之前，
+$$
+\chi(t)=3-\int_1^t s^{-2/3}\,ds=3(2-t^{1/3}).
+$$
+所以它在 $t=8$ 到达原点，切片半径为 $R(t)=3(2t^{2/3}-t)$，在 $1\le t\le8$ 的导数为 $4t^{-1/3}-3$。开始时 $R'(1)=1>0$，且 $R(1)=3$ 比 $R_H(1)=c/H(1)=3/2$ 大。导数在 $t=(4/3)^3=64/27$ 由正变负，故最大切片半径是 $32/9$，此时按 (4.2) 正好有 $R=R_H$。共动半径却从头到尾在下降，局部的光速也没有变号。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 这里 $\gamma=\tfrac32(1-5/3)=-1$，所以第三章给
+$$
+a(t)=[1-H_0(t-t_0)]^{-1},\qquad t<t_+=t_0+1/H_0 .
+$$
+由 $\gamma<1$，现在粒子视界没有有限半径，而事件视界实际半径为 $c/[H_0(1-(-1))]=c/(2H_0)$。也可直接将 $1/a=1-H_0(t-t_0)$ 从 $t_0$ 积到 $t_+$ 验证。它是 $R_H(t_0)=c/H_0$ 的一半。这只给出正尺度时域内的未来可达界；积分终点本身不在模型中，不可把到达它当作可观测事件。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 这里 $1/a(t)=t_*/t$，其在 $t=0$ 附近与在无穷远的积分都按对数发散，所以两种视界都没有有限共动界。给定发射时刻 $s$ 和间距 $\chi$，到达时刻 $t$ 满足
+$$
+\chi=c t_*\log(t/s),\qquad t=s\exp\!\left(\frac{\chi}{ct_*}\right).
+$$
+只要 $\chi$ 有限，这个到达时刻就有限；但固定 $s,\chi>0$ 时它严格晚于 $s$，且随 $\chi$ 增大而迅速变晚。没有有限事件视界只说对每个有限间距最终有机会到达，不说在任意给定的较早期限内也能到达。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 在膨胀支上，以 $u$ 作为尺度因子积分，$ds/a(s)=du/[u^2H(u)]$。当 $u\downarrow0$ 时，有 $H(u)\ge H_0\sqrt{\Omega_{\rm m}}\,u^{-3/2}$，故 $1/(u^2H(u))\le u^{-1/2}/(H_0\sqrt{\Omega_{\rm m}})$，保证下端积分收敛。对大 $u$，记 $H_\infty=H_0\sqrt{\Omega_\Lambda}>0$，有 $H(u)\ge H_\infty$，因而上端被 $1/(H_\infty u^2)$ 控制，也收敛。$H(u)$ 随尺度递减至 $H_\infty$，所以对 $u\ge a$，$H_\infty\le H(u)\le H(a)$。由 $\int_a^\infty u^{-2}\,du=1/a$，得
+$$
+\frac{c}{H(a)}\le
+R_{\mathrm e}(a)=ac\int_a^\infty\frac{du}{u^2H(u)}
+\le\frac{c}{H_\infty}.
+$$
+两边趋于同一常数 $c/H_\infty$，给出所求极限。早期与晚期由不同成分控制，故两种视界都有限并不与单成分表相冲突。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 题解。** 此时 $1+z=t_0/s$，所以 $\mathcal H(z)=H_0(1+z)$。令 $d=c/H_0$，得到 $\chi=d\log(1+z)$、$\sqrt{-K}=1/d$。由负曲率分支及 (5.3)，
+$$
+\begin{aligned}
+D_{\mathrm M}&=d\sinh(\log(1+z))=\tfrac d2[(1+z)-(1+z)^{-1}],\\
+D_{\mathrm A}&=\tfrac d2[1-(1+z)^{-2}],\\
+D_{\mathrm L}&=\tfrac d2[(1+z)^2-1]=d(z+z^2/2).
+\end{aligned}
+$$
+若误用平直关系 $D_{\mathrm M}=\chi$，光度距离就成了 $d(1+z)\log(1+z)$。对 $z>0$，因 $\sinh x>x$ 当 $x>0$，真实的横向距离及它换算出的光度距离都严格大于这个误值。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 题解。** 两者有同样的 $\chi(z)$，且由 $\mathcal H(z)=H_0+O(z)$，得 $\chi(z)=(c/H_0)z+O(z^2)$。将 (5.4) 分别用于两个曲率再相减，
+$$
+D_{\mathrm M,1}(z)-D_{\mathrm M,2}(z)
+=-\frac{K_1-K_2}{6}\left(\frac c{H_0}\right)^3 z^3+O(z^4).
+$$
+若仅 $H_0$ 相同，$\mathcal H_i'(0)$ 可以不同。展开倒数再积分得 $\chi_i=(c/H_0)z-[c\mathcal H_i'(0)/(2H_0^2)]z^2+o(z^2)$。因此 $\chi_1-\chi_2$ 本身就可能有非零的二阶项，未必等到纯曲率的三阶项才有差别。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 题解。** 在 $\chi=\pi/(4\sqrt K)$ 与 $\chi=3\pi/(4\sqrt K)$，正弦值同为 $1/\sqrt2$，故 $D_{\mathrm M}$ 都等于 $1/\sqrt{2K}$。但 $\mathcal H D_{\mathrm M}'/c=S_K'(\chi)=\cos(\sqrt K\chi)$，在前一点是 $1/\sqrt2$、后一点是 $-1/\sqrt2$。平方量在两点相同；要分清是过最大横截面之前还是之后，需要知道光路上的位置，或者保留有初值和未平方导数的几何方程。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 题解。** 令 $d=c/H_0$，则 $\mathcal H D'/c=1+z$，且 $D^2=d^2 z^2$。故
+$$
+K_{\mathrm{dist}}(z)=\frac{1-(1+z)^2}{d^2 z^2}
+=-\frac{1}{d^2}\left(1+\frac{2}{z}\right).
+$$
+在任意 $z>0$，导数为 $2/(d^2 z^2)>0$，所以没有一个正长度的红移区间可使它等于常数。即使两份数据各自看起来平滑并满足近端一阶归一，它们也不能在同一个常曲率运动学模型的任何该类区间上同时成立。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 题解。** 在拼接点左侧，$S_K$ 的值为 $1/\sqrt K$、导数为零，右侧常数具有同一值和导数，故拼接函数为 $C^1$。左侧满足正弦的平方恒等式；右侧导数为零，且 $K D^2=1$，因此平方式在全段成立，连拼接点也成立。但左侧二阶导数的极限为 $-K/\sqrt K=-\sqrt K$，右侧二阶导数恒为零，函数不是 $C^2$。正曲率的光球截面到半球后应开始收缩，不会卡在最大值。定理 5.2 要求二阶关系，在 $\chi$ 坐标即 $D_{\chi\chi}=-KD$，这在右侧常数段显然不成立；对真正的二阶方程从原点初值出发又有唯一解，故不会得到这个拼接。
+
+</div>

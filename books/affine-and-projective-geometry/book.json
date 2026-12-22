@@ -69,6 +69,16 @@
       "title": "第十一章　交比与 Klein 圆盘"
     },
     {
+      "id": "poincare-disk-and-half-plane-models",
+      "file": "12_poincare_disk_and_half_plane_models.md",
+      "title": "第十二章　保住角度：Poincaré 圆盘与上半平面"
+    },
+    {
+      "id": "hyperbolic-perpendiculars-and-cosine-rule",
+      "file": "13_hyperbolic_perpendiculars_and_cosine_rule.md",
+      "title": "第十三章　双曲垂足与双曲三角形的余弦律"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

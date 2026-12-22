@@ -17,9 +17,11 @@
 9. [Pascal 直线与 Brianchon 共点](09_pascal_converse_and_brianchon_duality.md)
 10. [保留圆锥曲线的射影变换](10_conic_stabilizers_and_polar_geometry.md)
 11. [交比与 Klein 圆盘](11_cross_ratio_and_the_klein_disk.md)
+12. [保住角度：Poincaré 圆盘与上半平面](12_poincare_disk_and_half_plane_models.md)
+13. [双曲垂足与双曲三角形的余弦律](13_hyperbolic_perpendiculars_and_cosine_rule.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-第 8 章以四点圆锥曲线束证明五点唯一性；第 9 章用六点的 Pascal 判据及其对偶构造直线、切线与共点。第 10 章用参数直线描述圆锥曲线的稳定子，并以极线分辨内外；第 11 章由交比定义 Klein 圆盘的距离，证明其三角不等式及等距变换分类。后续可用同一度量讨论双曲垂线、角和另外两种常用模型。
+第 8 章以四点圆锥曲线束证明五点唯一性；第 9 章用六点的 Pascal 判据及其对偶构造直线、切线与共点。第 10 章用参数直线描述圆锥曲线的稳定子，并以极线分辨内外；第 11 章由交比定义 Klein 圆盘的距离，证明其三角不等式及等距变换分类。第 12 章把同一度量写成保角圆盘和上半平面坐标，第 13 章用双曲面上的投影求垂足，并导出三角形的余弦律。

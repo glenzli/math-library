@@ -39,6 +39,16 @@
       "title": "第五章　何时能把连续核按特征函数一致展开"
     },
     {
+      "id": "first-kind-ranges-and-volterra-singular-system",
+      "file": "06_first_kind_ranges_and_volterra_singular_system.md",
+      "title": "第六章　第一类积分方程：哪些数据有原像"
+    },
+    {
+      "id": "spectral-cutoffs-and-tikhonov-regularization",
+      "file": "07_spectral_cutoffs_and_tikhonov_regularization.md",
+      "title": "第七章　带噪第一类方程：截断与 Tikhonov 正则化"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

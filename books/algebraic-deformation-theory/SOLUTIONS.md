@@ -521,3 +521,96 @@ $$
 等式用到所有正次数的一次单项式两两乘积为零。比较 $v$ 系数，必有 $\gamma=0$。反过来若 $\gamma=0$，取 $\lambda=\alpha,\ \mu=-\beta$ 就满足等式，且两侧缩放确实分别来自两边的自同构。于是给出了从该数据到恒等对齐数据的箭头，说明它正能由原代数拼出。这个必要性不借用定理 7.2 的存在部分，因为两边的底环映射都不是满射。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 在 $k[x,y]$ 中，$x^2k[x,y]$ 包含且仅包含每个单项式的 $x$ 指数至少为 $2$ 的多项式，所以可取补空间 $W=k[y]\oplus xk[y]$。由引理 8.1，$y^j,xy^j$（$j\ge0$）是所需 $R$-基。关系给 $x^2=-txy-t^2y$，于是
+$$
+x^3=-t x^2y-t^2xy=t^2xy^2-t^2xy.
+$$
+再乘 $x$ 得 $x^4=t^2x^2(y^2-y)=0$，因为 $x^2$ 的表达式已经有因子 $t$，而 $t^3=0$。$x^3$ 中出现的两个基向量不同，不能把它们合并为零。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** $(f,\partial_x f,\partial_y f)=(xy,y,x)=(x,y)$，故 $T_f\cong k$，$g$ 的类正是常数 $g(0,0)$。按定理 8.3，平凡当且仅当此常数为零。对于指定方程，取
+$$
+x\mapsto x-\varepsilon(x+y),\qquad y\mapsto y-\varepsilon x.
+$$
+乘积的改变量为 $-\varepsilon(xy+y^2+x^2)$，而原来乘着 $\varepsilon$ 的项在代换下不变；相加只剩 $xy+\varepsilon$。代换与恒等只差双数项，有反向加回同样一阶项的逆，因此确给出带标记同构。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** 偏导为 $-3x^2,2y$。在特征 $2$ 时，偏导理想是 $(x^2)$，把 $f$ 加进去后是 $(x^2,y^2)$，所以 $1,x,y,xy$ 是一组基。在特征 $3$ 时，偏导理想是 $(y)$；把 $f$ 加进去后得到 $(y,x^3)$，故基为 $1,x,x^2$。若只商掉特征 $3$ 的偏导，结果会是 $k[x]$，里面 $x^3$ 并未消失。但 $x^3=y^2-f$ 模 $(y)$ 等于 $-f$；乘方程单位已经能改变这个方向，所以不能把它留在形变空间里。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 偏导为 $2x,3y^2,4z^3$，它们生成 $(x,y^2,z^3)$，也包含 $f$。故剩下的基是
+$$
+1,\ z,\ z^2,\ y,\ yz,\ yz^2.
+$$
+给出的 $g$ 只有最后一项 $yz^2$ 不落在这个理想中。具体代入
+$$
+x\mapsto x-\varepsilon z/2,\qquad y\mapsto y-\varepsilon z/3,\qquad z\mapsto z-\varepsilon/4.
+$$
+它把 $f$ 改变 $-\varepsilon(xz+y^2z+z^3)$；$\varepsilon g$ 不会再发生一次变化，因此新方程是 $f+\varepsilon yz^2$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 若 $h=fv$，则 $\varepsilon h$ 已在理想 $(f)$ 中，故 $B=S_R/(f)$，由引理 8.1 平坦。若 $h\notin(f)$，其类 $\bar h\in B/\varepsilon B=S/(f)$ 非零，但 $\varepsilon h=0$ 在 $B$ 中成立。若 $B$ 平坦，把理想包含 $(\varepsilon)\hookrightarrow R$ 与 $B$ 张量应得到单射；这个箭头等同于 $\bar b\mapsto\varepsilon b$，却杀掉了 $\bar h$，矛盾。所以非零类必破坏平坦性，零类不增加任何关系。若两个 $h$ 相差 $fv$，那么它们的 $\varepsilon$ 倍也相差原关系的倍数，所得商甚至是同一个。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 方程 $F'(p)=2(1+t^2)p+t=0$ 给出
+$$
+p=-\frac{t}{2(1+t^2)}=-\frac t2+\frac{t^3}2,\qquad
+c=F(p)=t^2-\frac{t^2}{4(1+t^2)}=\frac34t^2.
+$$
+前两个分式合法，因为 $2$ 与 $1+t^2$ 都是单位，最后一步用了 $t^4=0$。令 $a=1-\tfrac12t^2$，则 $(1+t^2)a^2=1$。代换 $x\mapsto p+a x$，线性项因 $F'(p)=0$ 消失，二次项恰为 $x^2$，故得到 $x^2+\tfrac34t^2$。代换还原为恒等。$c$ 非零，由定理 9.4，形变不平凡。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 代换 $x\mapsto x-ty^2,\ y\mapsto y-tx^2$ 把 $xy$ 变为
+$$
+(x-ty^2)(y-tx^2)=xy-t(x^3+y^3)
+$$
+（$t^2=0$）。原来乘着 $t$ 的两项在这个代换下不变，因此相消后只剩 $xy$。代换模 $t$ 为恒等，反号代换给出逆。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 取 $u=1+2t$，则 $t^2+2t^3=ut^2$。可取
+$$
+a=1+t-\tfrac12t^2+\tfrac12t^3,\qquad a^2=1+2t.
+$$
+代入 $\mathbf x\mapsto a\mathbf x$，把 $q+t^2+2t^3$ 送到 $u(q+t^2)$，于是前两个商带标记同构。最后一个和前两个的参数都生成理想 $(t^2)$，但乘任何 $1+tR$ 中的单位都不改变参数的 $t^2$ 系数；前两个该系数为 $1$，最后一个为 $2$。故定理 9.4 排除最后一个与前两个的等价。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 这里 $T_f=k[[x]]/(x^2,\partial_x x^2)=k[[x]]/(x^2)$，因为 $2x=0$。$x^2+tx$ 的一次方向为 $[x]$，而 $x^2+c$ 的方向为某个常数；$1,x$ 是基，所以 $[x]$ 不等于任何常数方向，由定理 8.3 无带标记同构。与此同时，$F'(x)=t\ne0$ 是常数，根本没有落在 $(t)$ 内的临界点，而标准形的导数为零。定理 9.2 的消去法需要可逆的 $2Q$；本题它是零，无法把误差写成可由坐标变化消去的那一项。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 由 $F=(x+t)(y+s)-st$，临界点为 $(-t,-s)$，临界值为 $-st$。在 $s=0$ 和 $t=0$ 的底变换中，参数均为零，平移已把方程化为 $xy$。沿对角线，参数为 $-u^2$，在 $k[u]/(u^3)$ 中非零，所以不平凡。原环中的 $st$ 也非零，它是二次补空间中的一个基单项式，故原形变不平凡。这里丢失的是一个混合参数，不是说两轴上的形变无法同时延拓；显式方程 $F$ 已给出一份同时延拓。
+
+</div>

@@ -64,6 +64,16 @@
       "title": "第十章　圆球面怎样给振动排等级"
     },
     {
+      "id": "compact-manifold-resolvent-and-laplace-spectrum",
+      "file": "11_compact_manifold_resolvent_and_laplace_spectrum.md",
+      "title": "第十一章　闭流形上的紧预解算子与 Laplace 谱"
+    },
+    {
+      "id": "counting-bounds-and-hilbert-schmidt-heat-kernels",
+      "file": "12_counting_bounds_and_hilbert_schmidt_heat_kernels.md",
+      "title": "第十二章　闭流形的谱计数粗界与平方可积热核"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

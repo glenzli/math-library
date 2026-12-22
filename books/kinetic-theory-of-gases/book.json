@@ -29,6 +29,16 @@
       "title": "第三章　弹性碰撞守住了什么，又耗散了什么"
     },
     {
+      "id": "local-moments-and-euler-closure",
+      "file": "04_local_moments_and_euler_closure.md",
+      "title": "第四章　分子的速度分布怎样变成流体方程"
+    },
+    {
+      "id": "bgk-relaxation-and-conserved-projection",
+      "file": "05_bgk_relaxation_and_conserved_projection.md",
+      "title": "第五章　一个简化的碰撞项怎样只放松不守恒的部分"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -11,6 +11,8 @@
 3. [解析集：投影、通用集合与对角线](03_analytic_sets_and_universal_projection.md)
 4. [解析分离与 Souslin 定理](04_analytic_separation_and_souslin.md)
 5. [Borel 单射与 Lusin–Souslin 定理](05_borel_injections_and_lusin_souslin.md)
+6. [去掉一层又一层例外，还能剩下哪些点](06_baire_property_and_generic_continuity.md)
+7. [反复剪叶，怎样认出一棵没有无限分支的树](07_well_founded_trees_and_countable_ranks.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,7 +20,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
-
-1. Baire 性质与稠密开集法
-2. 良基树与秩
+第六章用稠密开集区分拓扑意义的大和小，并说明 Borel 映射何时可限制成连续映射；第七章用可数序数剪叶，证明非良基树的解析完全性。

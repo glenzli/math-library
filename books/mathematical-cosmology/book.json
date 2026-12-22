@@ -29,6 +29,16 @@
       "title": "第三章　流体的状态方程与膨胀历史"
     },
     {
+      "id": "conformal-time-and-cosmological-horizons",
+      "file": "04_conformal_time_and_cosmological_horizons.md",
+      "title": "第四章　光从多远来，又能到多远去"
+    },
+    {
+      "id": "curved-distance-and-expansion-consistency",
+      "file": "05_curved_distance_and_expansion_consistency.md",
+      "title": "第五章　空间有曲率时，沿光线走多远不等于横着看多大"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -244,3 +244,80 @@ $$
 单是「每个上锥」有向或全序，不保证过滤前的**整个**框架有这些性质，直接过滤可能引入破坏条件的比较。例如三点反链上，令三处关于 $p,q$ 的记录分别为 $\varnothing,\{p\},\{q\}$。每个旧上锥只是单点，但对 $\Sigma=\{p,q\}$ 过滤后，空记录之上出现不可比且没有共同上界的两个记录。先取反例点的上锥，就可利用整个所取框架的比较或共同上界来保证过滤后的条件。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解答。** 对两点，$a$ 都见证 $\exists xP(x)$。$b$ 在 $v$ 不迫真 $P$，因此 $v\nVdash\forall xP(x)$；同一个 $v,b$ 也否证根的全称检查。在 $v$ 没有严格后续，所以 $v\Vdash\neg P(b)$，得 $v\Vdash\exists x\neg P(x)$。在 $w$ 则只有 $a$，它已经迫真 $P$，不能见证 $\neg P$，故 $w\nVdash\exists x\neg P(x)$。两点上方都没有任何点迫真 $\forall xP(x)$，所以两点都迫真 $\neg\forall x P(x)$；然而 $v$ 迫真 $\exists x\neg P(x)$，阻止两点迫真其否定。于是按题给顺序，两点的迫真结果分别为
+$$
+w:\ (\text{是，否，否，是，否}),\qquad
+v:\ (\text{是，否，是，是，否}).
+$$
+特别地，根的第三项不迫真并不能单凭这个事实推出最后一项的否定式迫真。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解答。** 若 $w\Vdash_\eta\neg\exists x A$，任取 $v\ge w$、$a\in D_v$。若某个 $z\ge v$ 迫真 $A$ 在 $x=a$ 的实例，由 $a\in D_z$ 可知 $z\Vdash_\eta\exists x A$，矛盾。所以 $v\Vdash_{\eta[x\mapsto a]}\neg A$，恰好得 $w\Vdash_\eta\forall x\neg A$。反过来，若 $w$ 迫真后者而有 $v\ge w$ 迫真 $\exists xA$，取其当前见证 $a$，则 $v$ 同时迫真 $A$ 与 $\neg A$ 在该对象上的实例，矛盾。两者逐世界等价。
+
+若 $w\Vdash_\eta\exists x\neg A$，保留其当前见证 $a$ 到任一 $v\ge w$，则 $v$ 不可能迫真 $\forall x A$，因为它至少要在当前世界对 $a$ 迫真 $A$。这给出后一蕴涵。反向取三点分叉 $w<u,w<v$、$u,v$ 无严格后续，固定域 $\{a,b\}$，令 $P_w=\varnothing$、$P_u=\{a\}$、$P_v=\{b\}$。没有世界迫真 $\forall xP(x)$，所以根迫真 $\neg\forall xP(x)$。但 $a$ 可以在 $u$ 迫真 $P$，$b$ 可以在 $v$ 迫真 $P$，在根均不能见证 $\neg P$，故根不迫真 $\exists x\neg P(x)$。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解答。** 两个反例都可用单点 $w$、$D_w=\{a,b\}$、$P_w=\{a\}$。令赋值 $\eta(x)=a$，则假设 $P(x)$ 成立，而 $\forall xP(x)$ 因 $b$ 不满足而不成立。如果让 $x$ 仍自由出现于未解除的假设 $P(x)$ 却作全称引入，语义上就错误地把依赖特定 $a$ 的证明推广给了 $b$。
+
+再令 $\eta(y)=b$。此时 $\exists xP(x)$ 成立，但 $P(y)$ 不成立。若把开子证明的见证暂名为 $y$，子证明从 $P(y)$ 当然可以推出自身；若错误地让 $y$ 自由留在消去后的结论中，就会从 $\exists xP(x)$ 推出 $P(y)$。真正的规则禁止这一点：存在见证是某个对象，不能用这个临时名字替代一个在外部结论中已自由指定的对象。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解答。** 先把束缚变量 $y$ 改成鲜变量 $z$，得 $\forall z\,R(x,z)$，再代换自由 $x$，所以正确结果为 $\forall z\,R(y,z)$；$y$ 在其中自由。取单世界 $D=\{a,b\}$，让 $R$ 为关系 $\{(a,a),(b,b)\}$，即只有对角上的二元组迫真。令 $\eta(y)=a$，则正确结果要求 $R(a,b)$，所以不迫真。而错误文本 $\forall y\,R(y,y)$ 只要求两个对角点，确实迫真。后者把代入的外部对象变量捕获成了遍历对象的量词变量。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解答。** 任取 $w$。在任意 $u\ge w$，若 $u\Vdash_\eta\forall x(A\to B)$，要查 $u$ 迫真 $A\to\forall x B$。任取 $v\ge u$ 使 $v\Vdash_\eta A$，再取 $z\ge v$、$a\in D_z$。全称前件在 $z$ 给 $A\to B$ 的 $x=a$ 实例，而 $A$ 由持久性且不以 $x$ 为自由变量，在 $z$ 仍迫真，故 $z$ 迫真实例 $B$。这对所有 $z,a$ 成立，说明 $v\Vdash_\eta\forall x B$。
+
+反过来，假设在任意 $u\ge w$ 有 $u\Vdash_\eta A\to\forall x B$。对任意 $v\ge u$、$a\in D_v$，要检查 $v\Vdash_{\eta[x\mapsto a]}A\to B$。若 $z\ge v$ 迫真此赋值下的 $A$，由自由变量引理得 $z\Vdash_\eta A$，由在 $u$ 的假设得 $z\Vdash_\eta\forall x B$。因为 $a\in D_z$，全称检查的当前项给 $z\Vdash_{\eta[x\mapsto a]}B$。故 $v$ 迫真所需蕴涵，然后用全称从句得到 $u\Vdash_\eta\forall x(A\to B)$。两项的外层蕴涵都在任意 $w$ 成立。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 在 $w$，当前唯一对象 $a$ 迫真 $P$，而在后续 $v$，$Q$ 已迫真，所以 $w\Vdash\forall x(Q\vee P(x))$。同一个全称句在 $v$ 也迫真。$Q$ 在 $w$ 不迫真、在 $v$ 迫真；$\forall xP(x)$ 在两点均不迫真，由 $v,b$ 即可见。根的固定域模式结论 $Q\vee\forall xP(x)$ 不迫真，故 $\mathrm{CD}$ 在 $w$ 不迫真；在 $v$ 只有自身后续，且 $Q$ 已真，所以 $\mathrm{CD}$ 在 $v$ 迫真。尽管 CD 在根失败，整个有限框架的每个世界都可走到极大点 $v$，所以命题 7.5 的 DNS 有效性仍适用。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 若整个框架满足 CD，任意可比 $u\le v$，由定理 7.2 在 $u$ 的必要条件得 $D_u=D_v$。沿有限多条无向边依次传递等号，故每个连通分量内论域相等。反过来，若分量内部的域相等，因为每个后续与当前世界可比（若不同就有一条边），当前上锥的域不变，故 CD 在每点都有效。两点反链可令各域分别是 $\{a\}$ 与 $\{b,c\}$；每个点的上锥只含自身，所以虽非全局同域，CD 仍有效。若有一个在所有世界之下的根，所有点都与根同分量，且可直接在根应用定理 7.2，于是全框架有效就强制所有点共享根的论域。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 在任意世界 $w$ 假设 $w\Vdash_\eta\exists x\neg\neg A$，取当前见证 $a$。从任意 $v\ge w$ 出发，由 $\neg\neg A$ 的后续条件可找到 $z\ge v$ 在 $x=a$ 处迫真 $A$。$a$ 仍在 $D_z$，故 $z\Vdash_\eta\exists x A$。所以 $w\Vdash_\eta\neg\neg\exists x A$；因 $w$ 可任取，外层蕴涵有效。
+
+反向取 $w<u,w<v$ 的二分叉，固定域 $\{a,b\}$，$P_w=\varnothing$、$P_u=\{a\}$、$P_v=\{b\}$，$u,v$ 为极大点。从根的任何后续都能到达迫真 $\exists xP(x)$ 的点，因此 $w\Vdash\neg\neg\exists xP(x)$。若用 $a$ 见证 $\exists x\neg\neg P(x)$，在极大点 $v$ 无法再让 $P(a)$ 迫真；若用 $b$，极大点 $u$ 也同样阻断。故根没有任何见证，反向蕴涵不成立。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 枚举共同域为 $a_1,\ldots,a_m$。任取 $v_0\ge w$，第一个 $\neg\neg A$ 实例允许找 $v_1\ge v_0$ 迫真 $A(a_1)$，此处 $A(a_j)$ 表示更新赋值后的内式。依次对 $a_j$ 从 $v_{j-1}$ 找 $v_j$，持久性保留已得到的 $a_1,\ldots,a_{j-1}$ 实例，故 $v_m$ 迫真全部实例。这里每次将「有一个后续」应用于已经选定的 $v_{j-1}$，只得到了随起点而变的共同验证点。取二分叉、单元素固定域，令 $P$ 在两个极大后续都迫真而在根不迫真。根迫真 $\forall x\neg\neg P(x)$，从任一极大点出发该点自身足够；但没有一个世界同时位于两个极大点之后，不能将两个分支的等待合并为一个预先选定的再后续。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 对任意固定对象 $a$，从世界 $a+1$ 开始 $a\in P_n$，所以 $P(a)$ 已迫真并一直保留，析取当然也一直迫真。反之，在任意世界 $n$，可选择对象 $a=n$。该处 $a\notin P_n$，而在 $n+1$ 处 $a\in P_{n+1}$，所以在 $n$ 既不迫真 $P(a)$，也不迫真 $\neg P(a)$。故每个世界的全称检查都在当前世界已经失败，整个链上没有任何点迫真 $\forall x(P(x)\vee\neg P(x))$。根据否定从句，每个世界都迫真这个全称句的否定。局部的「各自迟早能定」不等于有一个统一的「全部已定」。
+
+</div>

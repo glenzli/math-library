@@ -39,6 +39,16 @@
       "title": "第五章　没有起点时，先消掉人为缺口"
     },
     {
+      "id": "parametric-values-and-shadow-prices",
+      "file": "06_parametric_values_and_shadow_prices.md",
+      "title": "第六章　改变右端以后，最优价格还能用多久"
+    },
+    {
+      "id": "bounded-integer-models-branching-and-cuts",
+      "file": "07_bounded_integer_models_branching_and_cuts.md",
+      "title": "第七章　有界整数模型的分支与取整割"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

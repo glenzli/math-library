@@ -39,6 +39,16 @@
       "title": "第五章　有界交换率与严格正权重"
     },
     {
+      "id": "chebyshev-scalarization-and-ties",
+      "file": "06_chebyshev_scalarization_and_ties.md",
+      "title": "第六章　非凸前沿上的 Chebyshev 标量化"
+    },
+    {
+      "id": "reference-level-profiles-and-stability",
+      "file": "07_reference_level_profiles_and_stability.md",
+      "title": "第七章　参考点剖面与近似前沿的证书"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

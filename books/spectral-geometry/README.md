@@ -18,14 +18,13 @@
 9. [平直环面的频率与热核](09_flat_torus_spectrum_and_heat_kernel.md)
 10. [圆球面怎样给振动排等级](10_round_sphere_spectrum_and_counting.md)
 
+11. [闭流形上的紧预解算子与 Laplace 谱](11_compact_manifold_resolvent_and_laplace_spectrum.md)
+12. [闭流形的谱计数粗界与平方可积热核](12_counting_bounds_and_hilbert_schmidt_heat_kernels.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-下一批章节依学科主线安排如下。
-
-1. 一般紧流形上的谱定理与紧性
-2. 热核的局部系数与紧流形上的 Weyl 律
-3. 等谱问题
+第十一、十二章在一般闭流形上构造紧预解和完整弱本征系，给出谱计数的双边粗界、平方可积热核及热迹；后续再研究局部热核系数、带精确主系数的 Weyl 律与等谱问题。

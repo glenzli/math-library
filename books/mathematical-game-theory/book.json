@@ -44,6 +44,16 @@
       "title": "第六章　相关均衡与私下建议"
     },
     {
+      "id": "cooperative-games-and-shapley-value",
+      "file": "07_cooperative_games_and_shapley_value.md",
+      "title": "第七章　合作博弈：Shapley 值怎样分配合作所得"
+    },
+    {
+      "id": "cooperative-core-and-balancedness",
+      "file": "08_cooperative_core_and_balancedness.md",
+      "title": "第八章　合作博弈的核心与平衡性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

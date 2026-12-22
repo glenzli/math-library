@@ -54,6 +54,16 @@
       "title": "第八章　把自由求和变成函数相加"
     },
     {
+      "id": "stieltjes-inversion-and-free-poisson-density",
+      "file": "09_stieltjes_inversion_and_free_poisson_density.md",
+      "title": "第九章　柯西反演与自由泊松的密度"
+    },
+    {
+      "id": "semicircular-convolution-subordination",
+      "file": "10_semicircular_convolution_subordination.md",
+      "title": "第十章　半圆自由卷积的次从属与谱隙"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

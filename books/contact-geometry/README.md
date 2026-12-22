@@ -14,11 +14,14 @@
 5. [Legendrian 邻域与一阶喷流](05_legendrian_neighborhoods_and_one_jets.md)
 6. [接触型超曲面与周期 Reeb 轨道](06_contact_type_hypersurfaces_and_periodic_reeb_orbits.md)
 
+7. [Gray 稳定性：移动接触平面而非固定接触形式](07_gray_stability_of_contact_structures.md)
+8. [精确的 Reeb 返回映射与接触悬挂](08_exact_reeb_return_maps_and_suspensions.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-第一、二章从三维平面场、Legendrian 曲线和前投影开读。第三章在一般接触形式上构造 Reeb 场，从横截面整理出 Darboux 坐标；三维用直接的积分构造，更高维只在横截面上调用《辛几何》第六章。第四章用接触 Hamilton 函数恢复保接触平面的速度场，再用辛化把接触流提升成辛 Hamilton 流。第五章用一阶喷流与相对 Moser 方程描述紧 Legendrian 的整个邻域；第六章把接触型能量面上的 Reeb 场写成归一化的辛动力，再比较单位余切球面的测地线和椭球面的周期旋转。后续可研究接触结构的同伦稳定性、周期轨道的横截返回映射，以及整体接触不变量。
+第一、二章从三维平面场、Legendrian 曲线和前投影开读。第三章在一般接触形式上构造 Reeb 场，从横截面整理出 Darboux 坐标；三维用直接的积分构造，更高维只在横截面上调用《辛几何》第六章。第四章用接触 Hamilton 函数恢复保接触平面的速度场，再用辛化把接触流提升成辛 Hamilton 流。第五章用一阶喷流与相对 Moser 方程描述紧 Legendrian 的整个邻域；第六章把接触型能量面上的 Reeb 场写成归一化的辛动力，再比较单位余切球面的测地线和椭球面的周期旋转。第七章给出 Gray 稳定性的横向方程，并用严格拉回的轨道障碍区分平面与形式；第八章证明精确返回、非退化轨道的持续及带返回时间的接触悬挂。后续可研究整体接触不变量。
 
 ## 参考文献
 

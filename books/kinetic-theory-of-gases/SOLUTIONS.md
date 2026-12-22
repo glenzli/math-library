@@ -219,3 +219,120 @@ $$
 这证明方向间的二阶差按显式指数衰减；只跟踪 $\Sigma_t$ 不能据此判定 $f_t$ 已是高斯，或得到整个分布的收敛速度。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解答。** $u=(1,2,0)^{\mathsf T}$，故 $|u|^2=5$。中心协方差迹为 $6$，总能量密度 $E=\rho(5+6)/2=11\rho/2$。中心二阶矩为 $\Pi=\rho\operatorname{diag}(4,1,1)$，中心 Gaussian 关于 $c\mapsto-c$ 对称，故 $q=0$。代入式（4.2），动量通量为
+$$
+\rho u\otimes u+\Pi
+=\rho\begin{pmatrix}5&2&0\\2&5&0\\0&0&1\end{pmatrix},
+$$
+能量通量为
+$$
+Eu+\Pi u
+=\rho\bigl(11/2+4,\ 11+2,\ 0\bigr)^{\mathsf T}
+=\rho(19/2,13,0)^{\mathsf T}.
+$$
+中心二阶矩没有计入共同漂移，而两个通量都需要后者。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解答。** 令 $V$ 为随机速度。第一坐标均值是 $2/3-2/3=0$，二阶矩为 $1+(4/3+2/3)=3$。其他两个坐标独立、中心且方差为 $3$，故 $u=0$、$\Pi=3I$。若 $X$ 条件于均值参数 $\mu$ 是 $N(\mu,1)$，则 $\mathbb E[X^3\mid\mu]=\mu^3+3\mu$，所以 $\mathbb E V_1^3=8/3-2/3+3\mathbb E V_1=2$。又由独立性和中心性，$\mathbb E[V_1(V_2^2+V_3^2)]=0$，其他两个分量关于各自的速度符号为奇函数，故
+$$
+q=\tfrac12\mathbb E[|V|^2 V]=(1,0,0)^{\mathsf T}.
+$$
+匹配 Maxwell 有相同的 $\rho=1,u=0,\theta=3$，因而也有 $\Pi=3I$，但其 $q=0$。即使知道整个二阶压力张量，也不确定第三阶热流。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解答。** 在周期单元上积分式（4.2）。对任何一个坐标，两端的通量相同而外法向相反，故各散度的积分都为零。于是 $\int\rho\,dx$、$\int\rho u\,dx$、$\int E\,dx$ 的时间导数都是零。对一块边界光滑的固定子区域 $D$，动量则满足
+$$
+\frac d{dt}\int_D\rho u\,dx=-\int_{\partial D}(\rho u\otimes u+\Pi)n\,dS,
+$$
+其中 $n$ 是外单位法向。右边的净通量可以非零。碰撞守恒排除了域内的碰撞源，却不能排除分子带着动量穿过 $\partial D$。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解答。** 质量方程给 $D_t\rho=-\rho\nabla_x\cdot u$，压力方程给 $D_t p=-\gamma p\,\nabla_x\cdot u$。两式相除再比较，$D_t(\log p-\gamma\log\rho)=0$，故沿质点运动 $p/\rho^\gamma$ 不变。若以该轨迹进入所给时段的时刻为 $t=0$，散度恒为 $-a$，则沿轨迹有 $\dot\rho=a\rho$、$\dot p=\gamma ap$，从而 $\rho(t)=\rho(0)e^{at}$、$p(t)=p(0)e^{\gamma at}$。这只给定一条轨迹上的变化，不证明存在满足附加要求的全空间压缩流场。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解答。** 由波动方程、初始压力与 $\pi_t(x,0)=-\gamma p_*\partial_x w(x,0)=0$，取
+$$
+\pi(x,t)=P\cos(kx)\cos(c_skt),\qquad
+w(x,t)=\frac{P}{\rho_*c_s}\sin(kx)\sin(c_skt).
+$$
+第二式也可由 $\rho_*w_t=-\partial_x\pi$ 直接积分得到。它给出 $-\gamma p_*\partial_x w=-Pk c_s\cos(kx)\sin(c_skt)=\pi_t$，因为 $\gamma p_*=\rho_*c_s^2$。质量方程与压力方程相减可见 $r-\pi/c_s^2$ 不随时间改变；所给初值使它为零，所以 $r=\pi/c_s^2$，且 $r_t=-\rho_*\partial_x w$。如只把 $r(x,0)$ 改为另一函数，则 $\pi,w$ 不变，而 $r$ 在上述波动解上加上不随时间变化的初始差。三式与相应初值都满足。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解答。** 质量为 $1$、均值零，中心协方差的迹为 $6$，故匹配 Maxwell 是中心方差 $2I$ 的 Gaussian。由齐次式（5.3）中两项都有零均值，协方差就是两者的线性组合：
+$$
+\Sigma(t)=2I+e^{-\nu t}\operatorname{diag}(2,-1,-1).
+$$
+迹恒为 $6$，故总能量恒为 $3$。尽管初态并非各向同性，初态与目标都关于 $v\mapsto-v$ 对称，凸组合仍保持这一性质，所以奇次中心热流始终为零。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解答。** 对三维中心 Gaussian，若坐标方差为 $\theta$，则 $\mathbb E|V|^2=3\theta$、$\mathbb E|V|^4=3(3\theta^2)+6\theta^2=15\theta^2$，因为平方平方展开包含三个单坐标四阶矩和三个两坐标交叉项的两倍。初始二阶矩为 $(3+9)/2=6$，初始四阶矩为 $(15+135)/2=75$。匹配 Maxwell 的方差为 $2$，故二阶矩同为 $6$、四阶矩是 $60$。式（5.3）遂给
+$$
+\int |v|^2 f_t\,dv=6,\qquad
+\int |v|^4 f_t\,dv=60+15e^{-\nu t}.
+$$
+前者由碰撞守恒限制住了，后者只受到所选的松弛动力学约束，仍向目标变化。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解答。** 写标准 Gaussian 均值为 $\mathbb E_*$，令 $R(v)=|v|^2$。对 $\nabla_v\cdot(v R^j M_*)$ 积分，边界项由 Gaussian 衰减消失，得到
+$$
+\mathbb E_* R^{j+1}=(d+2j)\mathbb E_*R^j\qquad(j\ge0).
+$$
+因此 $\mathbb E_*R=d$、$\mathbb E_*R^2=d(d+2)$、$\mathbb E_*R^3=d(d+2)(d+4)$。三道待投影函数的各线性系数都因奇偶性取零。对 $v_1^2$，常数系数为 $1$，由坐标对称性 $\mathbb E_*[v_1^2 R]=\mathbb E_*R^2/d=d+2$，故 $\langle v_1^2,C\rangle_*=2$，从而 $P(v_1^2)=1+C/d=R/d$。对 $v_1^2-v_2^2$，交换两坐标使常数与 $C$ 系数都变号，故投影为零。最后 $R^2$ 的常数系数为 $d(d+2)$，$C$ 内积为 $\mathbb E_* R^3-d\mathbb E_*R^2=4d(d+2)$，所以
+$$
+P(|v|^4)=d(d+2)+2(d+2)(|v|^2-d).
+$$
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解答。** $Pg=0$ 意味着所有三个矩的初始改变都为零，故精确齐次解是 $f_t=M_*(1+\varepsilon e^{-\nu t}g)$。对 $|s|\le1/2$，有 $(1+s)\log(1+s)-s=s^2/2+O(|s|^3)$，余项常数可由这个区间上的三阶导数界保证。代入 $s=\varepsilon e^{-\nu t}g(v)$ 并乘 $M_*$ 积分，得
+$$
+D(f_t\|M_*)=\frac{\varepsilon^2}{2}e^{-2\nu t}\|g\|_*^2
+ +O\!\left(|\varepsilon|^3e^{-3\nu t}\int |g|^3 M_*\,dv\right).
+$$
+一般估计只要求相对熵有限，不要求密度比逐点接近 $1$；此处的二倍速率是小扰动下二次主项的速率，不是整个非线性相对熵对任意初值恒等的速率。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解答。** 初值的速度依赖是 $v_2$，在守恒投影空间内，故 $(I-P)g_0=0$。由线性方程，
+$$
+\partial_tg(0)=-v\cdot\nabla_xg_0=k\sin(kx_1)v_1v_2.
+$$
+$v_1v_2$ 与 $1$、每个线性坐标、$C$ 都正交，可以对两个 Gaussian 坐标取奇偶性；它的加权平方范数为 $\mathbb E_*[v_1^2v_2^2]=1$。因此 $(I-P)\partial_tg(0)$ 就是上述非零项。由范数可微和投影有界，$(I-P)g(t)=t(I-P)\partial_tg(0)+o(t)$ 于时空使用的 $L^2(dx\,M_*dv)$（对空间归一化积分）。取范数平方，并用 $\int\sin^2(kx_1)\,dx=1/2$，得到
+$$
+\int\|(I-P)g(x,\cdot,t)\|_*^2\,dx=\frac{k^2}{2}t^2+o(t^2).
+$$
+这说明初始熵型范数没有碰撞耗散，也不能保证之后仍一直没有。
+
+</div>

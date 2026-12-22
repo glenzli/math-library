@@ -11,6 +11,8 @@
 3. [怎样用有限个点展示一条可行前沿](03_dominance_front_epsilon_net.md)
 4. [凸上像与弱有效点的支撑](04_convex_upper_images_and_supports.md)
 5. [有界交换率与严格正权重](05_proper_efficiency_and_positive_weights.md)
+6. [非凸前沿上的 Chebyshev 标量化](06_chebyshev_scalarization_and_ties.md)
+7. [参考点剖面与近似前沿的证书](07_reference_level_profiles_and_stability.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一步可把权重法与 Chebyshev 标量化并列：目标集不凸时，在哪些假设下能找回加权和漏掉的有效点。
+第四、五章用支撑面解释加权和能选中谁；第六章改用逐项上限盒，在非凸前沿上找回被遗漏的点。第七章把参考点移动、有限候选切换和代表集误差放到同一个剖面里。读过这两章，可以继续研究怎样自适应地加密代表点，以及如何消化求解器给出的上下界。

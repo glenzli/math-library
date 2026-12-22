@@ -15,9 +15,11 @@
 7. [置换的循环与 Poisson 极限](07_permutation_cycles_and_poisson_limits.md)
 8. [Lagrange 反演与带标号树](08_lagrange_inversion_and_labelled_trees.md)
 9. [Prüfer 双射与指定森林](09_prufer_codes_and_prescribed_forests.md)
+10. [根树的奇点与平方根展开](10_rooted_tree_singular_expansion.md)
+11. [随机带标号树的叶与最大度](11_random_labelled_tree_degree_statistics.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-第八、九章分别用 Lagrange 反演和 Prüfer 双射计算带标号树，再按指定的度数、边和根集细分森林计数。后续可从根树的隐函数方程回到奇点分析，研究有余项控制的渐近估计与随机组合结构。
+第八、九章分别用 Lagrange 反演和 Prüfer 双射计算带标号树，再按指定的度数、边和根集细分森林计数。第十章从根树方程推出平方根奇点和带余项的系数估计；第十一章计算随机标号树的叶数、典型点度数和最大度。下一步可考察树的高度与按顶点标记的双变量生成函数。

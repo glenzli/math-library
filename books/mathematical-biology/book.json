@@ -24,6 +24,16 @@
       "title": "第二章　连续种群模型、平衡与比较"
     },
     {
+      "id": "two-plant-competition-and-coexistence",
+      "file": "03_two_plant_competition_and_coexistence.md",
+      "title": "第三章　两种植物一起长：竞争、共存与初值"
+    },
+    {
+      "id": "primitive-stage-matrices-and-stable-composition",
+      "file": "04_primitive_stage_matrices_and_stable_composition.md",
+      "title": "第四章　种群为什么会形成稳定的阶段比例"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

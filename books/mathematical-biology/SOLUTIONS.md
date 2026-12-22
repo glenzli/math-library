@@ -176,3 +176,102 @@ $$
 若 $p\ne b+q$，前面两种初始组成已经给出了同一总量对应两个不同的下一步总量。在同一密度尺度和同一时间步长下，用固定的 $r,K>0$ 代入逻辑斯蒂模型，两种组成会给出同一正初值。由命题 2.3，该初值只有一条解曲线，因而只能给出一个步末总量，不能同时匹配两者。
 
 </div>
+
+## 第三章
+
+<div data-mb-solution="ch03-ex01-answer" data-mb-for="ch03-ex01">
+
+**练习 3.1 题解。** $1-\alpha\beta=5/6$，由 (3.2) 得 $(x_*,y_*)=(4/5,3/5)$。内部 Jacobian 的迹为 $-4/5-2(3/5)=-2$，行列式为 $2(4/5)(3/5)(5/6)=4/5$，所以特征值为 $-1\pm1/\sqrt5$。在 $(1,0)$ 处，两根为 $-1,\rho(1-\beta)=1$；在 $(0,1)$ 处，两根为 $1-\alpha=2/3,-2$。这先说明内部平衡的线性化两方向都衰减。任意严格正初值都趋于它的全局结论，则由定理 3.2 的耗散量证明，因为两个竞争系数都小于 $1$。
+
+</div>
+
+<div data-mb-solution="ch03-ex02-answer" data-mb-for="ch03-ex02">
+
+**练习 3.2 题解。** 两个增长因子此时相同，$\frac{d}{dt}\log x=1-x-y$、$\frac{d}{dt}\log y=\rho(1-x-y)$，相减得不变量，等价于 $y=Kx^\rho$，其中 $K=y(0)/x(0)^\rho>0$。对 $S=x+y$ 有
+$$
+(S-1)'=-(x+\rho y)(S-1).
+$$
+所以 $S-1$ 不变号且其绝对值不增，从而 $S\ge\min\{S(0),1\}>0$。由 $x+\rho y\ge\min\{1,\rho\}S$，上式的积分因子给 $|S-1|$ 指数趋零。极限在 $x+y=1$ 上，并仍满足 $y=Kx^\rho$。$x\mapsto x+Kx^\rho$ 从 $0$ 严格增至无穷，方程 $x+Kx^\rho=1$ 有唯一正根。又 $S=x+Kx^\rho\to1$，其连续反函数保证 $x,y$ 确实趋到这一个点而不是沿平衡线游走。
+
+</div>
+
+<div data-mb-solution="ch03-ex03-answer" data-mb-for="ch03-ex03">
+
+**练习 3.3 题解。** 设 $u=x-x_*,v=y-y_*$，在这个例子 $x_*=y_*=2/3$。直接求导得
+$$
+\dot{\widetilde V}=-u^2-36v^2-\tfrac{37}{2}uv,
+$$
+因为交叉项的系数是 $\alpha+\rho\beta=1/2+18=37/2$。取 $v=1/36,u=-6v$，两个密度仍严格正，但 $\dot{\widetilde V}=39v^2>0$。定理 3.2 控制的是按 $\beta,\alpha/\rho$ 加权后的 $V$ 而非 $\widetilde V$；某个选得不合适的量在一小段时间上升，不否定解最终趋于共存点。
+
+</div>
+
+<div data-mb-solution="ch03-ex04-answer" data-mb-for="ch03-ex04">
+
+**练习 3.4 题解。** 令 $S=x+y$，取 $m=\min\{1,\rho\}>0$、$K=\max\{1,\rho,\alpha+\rho\beta\}>0$。方程给
+$$
+S'\ge mS-KS^2 ,
+$$
+因负的二次项之和 $x^2+\rho y^2+(\alpha+\rho\beta)xy$ 至多为 $K(x+y)^2$。故 $S\ge s_0=\min\{S(0),m/K\}>0$。又令 $b=\min\{\beta-1,1-\alpha\}>0$，则
+$$
+(\rho^{-1}\log y-\log x)'\le-b S\le-bs_0.
+$$
+积分并指数化得 $y(t)\le y(0)x(0)^{-\rho}\,x(t)^\rho e^{-\rho b s_0t}$。$x$ 有界，所以 $y\to0$。对任意足够小 $\epsilon>0$，充分晚时 $\alpha y\le\epsilon$，从而 $x(1-\epsilon-x)\le\dot x\le x(1-x)$。标量比较给 $\liminf x\ge1-\epsilon$、$\limsup x\le1$。令 $\epsilon\downarrow0$，即得到 $(x,y)\to(1,0)$。
+
+</div>
+
+<div data-mb-solution="ch03-ex05-answer" data-mb-for="ch03-ex05">
+
+**练习 3.5 题解。** 以 $p=1/(1+a)$ 记内部平衡坐标，Jacobian 为 $-p\begin{pmatrix}1&a\\a&1\end{pmatrix}$。同向 $(1,1)$ 上的特征值是 $-p(1+a)=-1$，反向 $(1,-1)$ 上是 $-p(1-a)=(a-1)/(a+1)>0$。对角线是非线性模型的精确不变线，在其上正解由单个 logistic 方程趋向共存点；命题 3.3 又表明任何严格正的非对角初值，根据差值符号走向一侧的独占状态。这里能认出整条分界，是因为对称模型的差值方程保持符号，单凭一个局部特征向量不够。
+
+</div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 题解。** 写初始总量 $N_0=x_{0,1}+x_{0,2}>0$ 与差 $\Delta_0=x_{0,1}-x_{0,2}$。两式相加给 $N_{t+1}=3N_t$，相减给 $\Delta_{t+1}=\Delta_t$。所以 $N_t=3^tN_0$、$\Delta_t=\Delta_0$，第一阶段份额为
+$$
+\frac{x_{t,1}}{N_t}=\frac12+\frac{\Delta_0}{2N_0}3^{-t}.
+$$
+取 $v=(1,1)^{\mathsf T}$、$\lambda=3$，有 $S_1=A/3$，本原幂可取 $p=1$；其最小条目为 $1/3$，故 $\theta=1-2/3=1/3$。在这个对称例子，份额误差每轮乘 $1/3$ 的确切结果与一般界的因子一致。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 题解。** $A$ 有一个零项，而 $A^2=\begin{pmatrix}1&1\\1&2\end{pmatrix}>0$，所以最小 $p=2$。正特征值 $\lambda$ 满足 $\lambda^2-\lambda-1=0$，取 $(1+\sqrt5)/2$；$v=(1,\lambda)^{\mathsf T}$，阶段份额趋于 $(1,\lambda)^{\mathsf T}/(1+\lambda)$。以 $D=\operatorname{diag}(1,\lambda)$，
+$$
+S_1^2=\lambda^{-2}D^{-1}A^2D
+=\begin{pmatrix}\lambda^{-2}&\lambda^{-1}\\
+                 \lambda^{-3}&2\lambda^{-2}\end{pmatrix}.
+$$
+$\lambda>1$，最小条目为 $\lambda^{-3}$，故每两轮的证明给出收缩因子 $1-2/\lambda^3$。这是用最小条目得到的统一上界，不必是这个矩阵对每种初值的准确振幅比。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 题解。** 因 $A^2=4I$，对第一种初值，偶轮 $2k$ 为 $(4^k,0)^{\mathsf T}$，奇轮 $2k+1$ 为 $(0,4^k)^{\mathsf T}$，总量先乘 $1$、再乘 $4$，阶段份额不收敛。第二种初值满足 $A(2,1)^{\mathsf T}=2(2,1)^{\mathsf T}$，故偶轮为 $4^k(2,1)^{\mathsf T}$，奇轮为 $2\cdot4^k(2,1)^{\mathsf T}$；总量每轮乘 $2$，份额从开始起就是 $(2/3,1/3)$。存在一个保持比例的正特征向量，并不意味着任意初值都趋向这个比例。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 题解。** 取 $Av_A=\lambda_Av_A$、$w_B^{\mathsf T}B=\lambda_Bw_B^{\mathsf T}$ 的严格正向量。因 $B-A$ 非负，
+$$
+(\lambda_B-\lambda_A)w_B^{\mathsf T}v_A=w_B^{\mathsf T}(B-A)v_A\ge0 .
+$$
+左侧的配对因子为正，故 $\lambda_B\ge\lambda_A$。如果至少一个条目 $B_{ij}-A_{ij}>0$，右侧的和中对应项 $(w_B)_i(B_{ij}-A_{ij})(v_A)_j$ 严格正，其他项不负，故倍率严格增加。这只是固定非负矩阵的比较，不要求两组阶段比例相同。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 题解。** 例题给 $v=(2,1,1)^{\mathsf T}$、$w=(1,2,4)^{\mathsf T}/8$。两初值分别与 $w$ 配对得到 $1/8$ 和 $1/2$。因此由 (4.1)，
+$$
+2^{-t}A^t x_0\to\tfrac18(2,1,1)^{\mathsf T},\qquad
+2^{-t}A^t\widetilde x_0\to\tfrac12(2,1,1)^{\mathsf T}.
+$$
+两组修正后的总量分别趋于 $4/8=1/2$ 和 $4/2=2$，消去共同的 $2^t$，第一组总量除以第二组总量趋于 $1/4$。因此报告长期比例和长期增长倍率之外，若还关心两组的总量比，就要保留初值通过左向量留下来的常数。
+
+</div>

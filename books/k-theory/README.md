@@ -16,6 +16,8 @@
 
 8. [代数 K₀ 的幂零不变性](08_nilpotent_invariance_of_algebraic_k_zero.md)
 9. [有限长度环上的 G₀ 与 Cartan 映射](09_finite_length_rings_and_cartan_map.md)
+10. [代数 K₁ 与稳定初等矩阵](10_algebraic_k_one_and_elementary_matrices.md)
+11. [幂零约化下的 K₁ 与相对行列式](11_nilpotent_reduction_and_k_one_determinant.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,12 +25,11 @@
 
 与抽象代数的模、代数拓扑中的广义同调、同调代数的正合性、微分几何的向量丛接口并读。
 
-第八章由幂等元提升证明代数 K₀ 的幂零不变性；第九章将有限长度环的 Cartan 映射逐局部分量化为乘法。
+第八章由幂等元提升证明代数 K₀ 的幂零不变性；第九章将有限长度环的 Cartan 映射逐局部分量化为乘法。第十章用稳定初等矩阵定义代数 K₁；第十一章比较幂零约化的矩阵提升、相对单位与行列式。
 
 之后可继续学习下列主题。
 
 1. 拉回函子与相对群
 2. 向量丛的分类空间
 3. Bott 周期性
-4. 代数 K₁ 与稳定一般线性群
-5. 高阶 K 群和广义上同调
+4. 高阶 K 群和广义上同调

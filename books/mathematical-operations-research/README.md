@@ -11,6 +11,8 @@
 3. [线性规划对偶与互补松弛](03_linear_programming_duality_small_dimensions.md)
 4. [单纯形法怎样换一列继续走](04_feasible_bases_and_simplex_pivots.md)
 5. [没有起点时，先消掉人为缺口](05_two_phase_simplex_and_certificates.md)
+6. [改变右端以后，最优价格还能用多久](06_parametric_values_and_shadow_prices.md)
+7. [有界整数模型的分支与取整割](07_bounded_integer_models_branching_and_cuts.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,10 +20,4 @@
 
 与优化和变分、组合数学、概率统计及博弈论互补。
 
-下一批章节依学科主线安排如下。
-
-1. 有限维线性规划强对偶
-2. 运输模型与流守恒
-3. 整数规划的基础示例
-4. 排队与随机决策
-5. 多目标优化与研究导读
+第六章在第三章强对偶的基础上分析值函数与价格切换，第七章处理有界整数模型的分支定界及取整割。后续可并读《网络流优化》，再考察排队与随机决策、多目标优化。

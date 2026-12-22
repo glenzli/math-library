@@ -16,6 +16,9 @@
 8. [三角面面积的一阶变分与平均曲率](08_area_variation_and_discrete_mean_curvature.md)
 9. [顶点缩放怎样改变角缺失](09_vertex_scaling_and_curvature_jacobian.md)
 
+10. [离散外微分、Stokes 公式与环路周期](10_discrete_exterior_derivative_and_periods.md)
+11. [网格上的 Hodge 分解与余切权](11_discrete_hodge_decomposition_and_cotangent_weights.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -23,3 +26,5 @@
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
 第八、九章分别用面积变分和顶点缩放导出余切公式，区分嵌入位置的面积梯度与内在角缺失的雅可比。后续可考察内蕴 Delaunay 剖分、调和参数化，以及离散共形变形跨越剖分更新时的性质。
+
+第十、十一章用离散 Stokes 公式识别环路周期，再用正权 Hodge 分解为同一周期选择最小能量代表，并说明余切权何时来自正的外心对偶长度。

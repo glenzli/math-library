@@ -59,6 +59,16 @@
       "title": "第九章　顶点缩放怎样改变角缺失"
     },
     {
+      "id": "discrete-exterior-derivative-and-periods",
+      "file": "10_discrete_exterior_derivative_and_periods.md",
+      "title": "第十章　离散外微分、Stokes 公式与环路周期"
+    },
+    {
+      "id": "discrete-hodge-decomposition-and-cotangent-weights",
+      "file": "11_discrete_hodge_decomposition_and_cotangent_weights.md",
+      "title": "第十一章　网格上的 Hodge 分解与余切权"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -34,6 +34,16 @@
       "title": "第四章　椭圆上走到哪一刻：Kepler 方程"
     },
     {
+      "id": "rotating-three-body-jacobi-and-equilibria",
+      "file": "05_rotating_three_body_jacobi_and_equilibria.md",
+      "title": "第五章　跟着两颗主星旋转：Jacobi 常量与平衡点"
+    },
+    {
+      "id": "lagrange-points-linear-stability",
+      "file": "06_lagrange_points_linear_stability.md",
+      "title": "第六章　平衡点附近会不会走散：线性稳定性的质量门槛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

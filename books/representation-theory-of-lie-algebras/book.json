@@ -39,6 +39,16 @@
       "title": "第五章　迹零矩阵李代数的有限维最高权分类"
     },
     {
+      "id": "quadratic-casimir-and-complete-reducibility",
+      "file": "06_quadratic_casimir_and_complete_reducibility.md",
+      "title": "第六章　二次 Casimir 与有限维表示的完全可约性"
+    },
+    {
+      "id": "sl3-harmonic-tensors-and-weight-multiplicities",
+      "file": "07_sl3_harmonic_tensors_and_weight_multiplicities.md",
+      "title": "第七章　三阶迹零矩阵李代数的谐张量与权重数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

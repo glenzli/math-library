@@ -39,6 +39,16 @@
       "title": "第五章　中间逻辑与 Kripke 框架的形状"
     },
     {
+      "id": "first-order-growing-domains",
+      "file": "06_first_order_growing_domains.md",
+      "title": "第六章　旧的事实不会丢，新的对象还会进入"
+    },
+    {
+      "id": "constant-domains-and-double-negation-shift",
+      "file": "07_constant_domains_and_double_negation_shift.md",
+      "title": "第七章　固定了对象的名单，还能交换哪些逻辑符号"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

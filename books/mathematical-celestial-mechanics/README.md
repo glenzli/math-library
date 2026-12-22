@@ -10,6 +10,8 @@
 2. [中心力运动的平面性与面积率](02_central_force_planar_motion_and_areal_rate.md)
 3. [反平方引力为什么给出圆锥曲线](03_inverse_square_orbits_and_conics.md)
 4. [椭圆上走到哪一刻：Kepler 方程](04_elliptic_time_and_keplers_equation.md)
+5. [跟着两颗主星旋转：Jacobi 常量与平衡点](05_rotating_three_body_jacobi_and_equilibria.md)
+6. [平衡点附近会不会走散：线性稳定性的质量门槛](06_lagrange_points_linear_stability.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,7 +21,7 @@
 
 从质心换元和面积率出发，第三章确定理想 Kepler 轨道的形状，第四章把椭圆上的位置和时刻对应起来。
 
-后续可依次研究：
+第五章把平面圆形限制性三体写到旋转系，第六章区分五个平衡点的线性稳定性。沿下列方向还可进一步展开：
 
 1. 小振动与轨道稳定性的数学
 2. Hamilton 描述与守恒

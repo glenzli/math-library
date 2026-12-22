@@ -14,6 +14,8 @@
 6. [自由泊松矩与非交叉分拆](06_free_poisson_moments.md)
 7. [哪些自由累积量能混在一起](07_mixed_free_cumulants_and_freeness.md)
 8. [把自由求和变成函数相加](08_r_transform_and_free_convolution.md)
+9. [柯西反演与自由泊松的密度](09_stieltjes_inversion_and_free_poisson_density.md)
+10. [半圆自由卷积的次从属与谱隙](10_semicircular_convolution_subordination.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +23,4 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第七章证明自由性等价于混合累积量消失；第八章将这条规则转成 $R$ 变换加法，并构造自由卷积所需的 Hilbert 空间实现。后续可进入解析次从属、乘法自由卷积，以及它们在随机矩阵极限中的应用。
+第七章证明自由性等价于混合累积量消失；第八章将这条规则转成 $R$ 变换加法，并构造自由卷积所需的 Hilbert 空间实现。第九章经柯西反演找出自由泊松的密度和零点原子；第十章证明半圆卷积的解析次从属，并确定对称两点输入的零点谱隙。后续可进入一般解析次从属、乘法自由卷积及随机矩阵极限。

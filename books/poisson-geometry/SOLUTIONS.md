@@ -474,3 +474,102 @@ $\mathcal D$ 在 $x\ne0$ 时秩为一、在 $x=0$ 时秩为零；浸没映射的
 这两个约束的括号矩阵为 $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，可逆，符合第五章的第二类约束。此时环境辛形式的拉回是 $dq_1\wedge dp_1$，在 $C$ 上已经非退化；第五章的诱导结构因此给 $\{q_1,p_1\}_C=1$。等价地，$q_1,p_1$ 与两个约束都作零括号，所以 Dirac 修正式在这对函数上不改答。余等向约化是对原括号的基本函数取商、消去切于约束面的特征方向；本例则是先把偏离约束面的速度修正成切向速度，再在约束面上读取括号，没有要消去的非零特征切向方向。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 题解。** 用均匀密度 $\mu=|dx\,dy|$，式 (8.4) 给 $Z_\mu=-2x\partial_y$。由 $(1+x^2)\rho$ 必为正的常数，全部答案是 $\nu=C(1+x^2)^{-1}|dx\,dy|$，$C>0$。取 $h=-\log(1+x^2)$，则
+$$
+X_h=(1+x^2)h_x\partial_y=-2x\partial_y.
+$$
+所以 $Z_{e^h\mu}=Z_\mu-X_h=0$。若误用加号，两项反而同向，守恒检验也会失败。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 题解。** $Z=-2x\partial_y$，在 $x=0$ 上确实为零。若 $Z=X_h$，在 $x\ne0$ 时比较分量
+$$
+-x^2 h_y=0,\qquad x^2 h_x=-2x.
+$$
+所以 $h_y=0$、$h_x=-2/x$。跨越 $x=0$ 的开圆盘包含趋向零线内部点的序列，后一偏导沿序列无界，不可能是光滑函数的偏导。因此在任何这种圆盘上都无 $h$，尽管 $Z$ 在每个零秩点处的数值没有给出障碍。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 题解。** $\operatorname{ad}_H$ 在给定基中对角系数为 $0,a,b$；$\operatorname{ad}_E$ 只可能把 $H$ 送到 $-aE$，$\operatorname{ad}_F$ 只可能把 $H$ 送到 $-bF$，后二者的迹为零。因此均匀密度有 $Z=(a+b)\partial_h$。也可用 $\{h,e\}=ae$、$\{h,f\}=bf$ 算 $\partial_e(ae)+\partial_f(bf)=a+b$。若 $a+b=0$，Lebesgue 密度已不变；若 $a+b\ne0$，这个场在原点非零而 $\pi(0)=0$，由 (8.2) 无法通过换密度消去。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 题解。** 先选两个因子的参考正密度 $\mu_0,\nu_0$。在局部坐标中，$\pi_M+\pi_N$ 的混合分量为零，且每个块只依赖本因子；密度是两个系数的积。式 (8.1) 因而给乘积参考密度的模向量场为 $Z_{\mu_0}\oplus Z_{\nu_0}$。若因子各有不变密度，取其积便使两块均为零。
+
+反过来，设某不变正密度为 $e^h(\mu_0\otimes\nu_0)$，并不要求 $h$ 分离。由 (8.2)，$X_h=Z_{\mu_0}\oplus Z_{\nu_0}$。固定一个 $n_0\in N$，乘积 Hamilton 场的 $M$ 分量在该切片上恰是 $X_{h(\cdot,n_0)}$。于是 $Z_{\mu_0}$ 由这个函数产生，$e^{h(\cdot,n_0)}\mu_0$ 即为不变密度。同样固定一个 $m_0\in M$，得到 $e^{h(m_0,\cdot)}\nu_0$。两份密度均光滑正值。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 题解。** 直接代入括号，
+$$
+\{f,g\}=x(f_x g_\theta-f_\theta g_x)
+=-x\chi(x)\chi'(x)(\sin^2\theta+\cos^2\theta)
+=-x\chi\chi'.
+$$
+先积 $\theta$ 得 $-2\pi\int_{\mathbb R}x\chi\chi'\,dx$。由 $2\chi\chi'=(\chi^2)'$，再分部积分，边界项因紧支撑为零，答案是 $\pi\int_{\mathbb R}\chi^2\,dx>0$。也可用 $Z=-\partial_\theta$ 代入 (8.3) 检查：$-gZ(f)=\chi^2\cos^2\theta$，对角变量积分也是 $\pi\chi^2$。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**练习 9.1 题解。** 对给出的分量，有 $a-xa_x=x^2\cos\theta=xb_\theta$，所以 (9.3) 成立。$b_0=3$，而 $a_1\equiv2$ 的平均为 $2$；按定理 9.1，类由 $3\partial_\theta+2x\partial_x$ 代表。实际差值为
+$$
+-x^2\cos\theta\,\partial_x+x\sin\theta\,\partial_\theta
+=X_{x\sin\theta},
+$$
+因为 $(x\sin\theta)_\theta=x\cos\theta$、$(x\sin\theta)_x=\sin\theta$。函数本身周期，所以此处没有额外的贴合问题。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**练习 9.2 题解。** 有 $2a-xa_x=x\beta'(\theta)$ 与 $xb_\theta=x\beta'(\theta)$，故场是 Poisson 的。$b_0=\beta$、$b_1=4$、$\langle a_2\rangle=0$。Hamilton 场的 $b$ 分量从 $x^2$ 才起步，因此其加减不会改变 $b_0$；两份不同的 $\beta$ 给出不同的类，哪怕它们有相同圆周平均。这里留下的是整函数，不只是它的平均。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**练习 9.3 题解。** 取 $a=\cos\theta-x^2,\ b=\cos\theta$。代入 (9.1) 得
+$$
+a-xa_x-xb_\theta=\cos\theta+x^2+x\sin\theta=k.
+$$
+所以 $X=a\partial_x+b\partial_\theta$ 便是一个原像。改成 $k+x$ 后，第 $1$ 个 Taylor 系数为 $\sin\theta+1$，其平均为 $1$。定理 9.2 判定这不是 Lie 导数的系数；也可直接看该系数若来自 $a-xa_x-xb_\theta$，只能是 $-b_0'$，积分必为零。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**练习 9.4 题解。** 当 $m=3$ 时，保留 $k_0=1,k_1=\cos\theta$ 与 $\langle k_5\rangle=2$。因此系数 $k_*=1+x\cos\theta+2x^5$ 给出一个代表。余下系数为 $x^2\sin\theta+x^5\cos\theta$。取
+$$
+X=\tfrac13\sin\theta\,\partial_x-x^2\sin\theta\,\partial_\theta.
+$$
+这时 $a_x=0$、$b_\theta=-x^2\cos\theta$，故 $x^2(3a-xa_x-xb_\theta)=x^2\sin\theta+x^5\cos\theta$，正好等于差值。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**练习 9.5 题解。** 式 (9.3) 及横向 Taylor 比较未改变，因此 $H^1$ 仍保留任意光滑的 $b_0,\ldots,b_{m-2}$ 和常数 $b_{m-1}$。它们同样有定理 9.1 给出的代表。减去代表后的场满足 $a=x^m A,\ b=x^m B$ 与 $A_x+B_\theta=0$。现在直接取
+$$
+f(x,\theta)=\int_0^x B(s,\theta)\,ds-\int_0^\theta A(0,u)\,du
+$$
+就有 $f_x=B,f_\theta=-A$；第二项不需要满足周期性。因此没有 $\langle a_m\rangle$ 那项，$H^1\cong (C^\infty(\mathbb R))^{\oplus(m-1)}\oplus\mathbb R$。
+
+对 $H^2$，$k$ 的低次系数 $k_0,\ldots,k_{m-2}$ 仍必须为零，才能是 Lie 导数的系数。满足时写 $k=x^{m-1}G$。对任何 $G_m(\theta)$，在 $\mathbb R$ 上可令 $\alpha(\theta)=\int_0^\theta G_m(u)\,du$；将它放进定理 9.2 的公式，便构造了完整原像，所以没有二阶的平均障碍。于是 $H^2\cong(C^\infty(\mathbb R))^{\oplus(m-1)}$。特别在 $m=1$ 时，直条上的 $H^1=\mathbb R$、$H^2=0$。
+
+</div>

@@ -59,6 +59,16 @@
       "title": "第九章　Prüfer 双射与指定森林"
     },
     {
+      "id": "rooted-tree-singular-expansion",
+      "file": "10_rooted_tree_singular_expansion.md",
+      "title": "第十章　根树的奇点与平方根展开"
+    },
+    {
+      "id": "random-labelled-tree-degree-statistics",
+      "file": "11_random_labelled_tree_degree_statistics.md",
+      "title": "第十一章　随机带标号树的叶与最大度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

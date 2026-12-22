@@ -39,6 +39,16 @@
       "title": "第五章　角点需求与价格变动"
     },
     {
+      "id": "consumer-duality-and-expenditure",
+      "file": "06_consumer_duality_and_expenditure.md",
+      "title": "第六章　给定预算与给定效用，为什么会买到同一束"
+    },
+    {
+      "id": "slutsky-decomposition-and-compensation",
+      "file": "07_slutsky_decomposition_and_compensation.md",
+      "title": "第七章　一次涨价里，替代和购买力各起了什么作用"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
