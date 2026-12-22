@@ -39,6 +39,16 @@
       "title": "第五章　测地流与正向法邻域"
     },
     {
+      "id": "closed-one-forms-and-directional-completeness",
+      "file": "06_closed_one_forms_and_directional_completeness.md",
+      "title": "第六章　闭一形式、测地线与双向完备性"
+    },
+    {
+      "id": "finsler-volume-densities-and-randers-balls",
+      "file": "07_finsler_volume_densities_and_randers_balls.md",
+      "title": "第七章　切球、余切球与 Finsler 体积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

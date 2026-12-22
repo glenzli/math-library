@@ -610,3 +610,124 @@ $$
 第一、第四顶点的连线是 $Y=3Z/2$；第二、第五顶点的连线是 $X=12Z$。二者交于仿射点 $(12,3/2)$，这就是 $[24:3:2]$。第三、第六顶点的连线还可写成 $X+8Y-24Z=0$，在该点也为零。前两条已足以确定共点，第三条也和极性推论一致。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 题解。** 按式 (10.1) 得
+$$
+\mathcal S(M)=\begin{pmatrix}4&4&1\\2&3&1\\1&2&1\end{pmatrix},
+\qquad \det\mathcal S(M)=4(3-2)-4(2-1)+(4-3)=1.
+$$
+分别作用在三个代表 $(1,0,0)$、$(0,0,1)$、$(1,1,1)$，得到像 $[4:2:1]$、$[1:1:1]$、$[9:6:4]$，分别对应参数 $[2:1]$、$[1:1]$、$[3:2]$。记像坐标为 $(X',Y',Z')$，直接展开有
+$$
+\begin{aligned}
+X'Z'&=4X^2+12XY+5XZ+8Y^2+6YZ+Z^2,\\
+(Y')^2&=4X^2+12XY+4XZ+9Y^2+6YZ+Z^2.
+\end{aligned}
+$$
+作差得 $X'Z'-(Y')^2=XZ-Y^2$，与 $\det M=1$ 相符。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 题解。** 参数交换 $[s:t]\mapsto[t:s]$ 满足三项要求，由定理 10.2 唯一。因此平面变换为 $[X:Y:Z]\mapsto[Z:Y:X]$，将 $P$ 送为 $P'=[3:2:1]$。极线分别为
+$$
+3x-4y+z=0,\qquad x-4y+3z=0.
+$$
+交换 $x,z$ 确实把第一条线送到第二条。变换前，点 $P$ 的切点参数由 $3s^2-4st+t^2=(t-s)(t-3s)=0$ 给出：$[s:t]=[1:1],[1:3]$，切点是 $[1:1:1],[1:3:9]$。对像点 $P'$，方程是 $s^2-4st+3t^2=(s-t)(s-3t)=0$，切点是 $[1:1:1],[9:3:1]$。这也正是两个原切点交换首末坐标所得。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 题解。** $I_2$ 是标量，固定整条 $C$。第二个矩阵的特征多项式为 $\lambda^2+1$，没有实特征直线，所以没有曲线固定点。第三个矩阵只有特征值 $1$，特征直线由 $(1,0)^{\mathsf T}$ 张成，给出唯一固定点 $\nu([1:0])=[1:0:0]$。第四个矩阵的两个实特征直线是两个坐标轴，因此固定点恰是 $[1:0:0]$ 和 $[0:0:1]$。这四种答案数的是曲线点，不是平面上所有固定点。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 题解。** 参数变换 $t\mapsto t/(2-t)$ 把 $\infty,0,1$ 送到 $-1,0,1$，可由可逆矩阵 $\begin{pmatrix}1&0\\-1&2\end{pmatrix}$ 表示，因而是唯一可能的参数变换。第四个参数 $2$ 的像是 $\infty$，不是 $3$。原四点的交比是
+$$
+[\infty,0;1,2]=2.
+$$
+候选目标第四点若为 $\infty$，交比 $[-1,0;1,\infty]=(-1-1)/(0-1)=2$；若为 $3$，则 $[-1,0;1,3]=(-2)(-3)/((-4)(-1))=3/2$，不等于原交比。由推论 10.3，前者能实现，后者不能。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 题解。** 切线 $X=0$ 的唯一切点为 $[0:0:1]$，$Z=0$ 的唯一切点为 $[1:0:0]$。若变换分别固定两条线并保留 $C$，就必须分别固定它们与 $C$ 的唯一交点。参数矩阵因而保留两个坐标轴，取代表为 $\operatorname{diag}(\lambda,1)$，其中 $\lambda\in\mathbb R\setminus\{0\}$。式 (10.1) 给出所有解
+$$
+[X:Y:Z]\mapsto[\lambda^2X:\lambda Y:Z].
+$$
+这些变换也确实分别固定所给两条线。第三条线 $X-2Y+Z=0$ 的切点为 $[1:1:1]$，对应参数 $[1:1]$。再要求保留此线，必须有 $[\lambda:1]=[1:1]$，故 $\lambda=1$，只剩恒等。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** 弦端点的横坐标是 $\pm4/5$，所以式 (11.2) 用 $R=4/5$。$p,q,r$ 的有向横坐标分别为 $0,2/5,-2/5$，读数分别为 $0,\frac12\log3,-\frac12\log3$，于是
+$$
+d(p,q)=\tfrac12\log3,\qquad d(r,q)=\log3.
+$$
+另有 $1-p\cdot q=16/25$、$1-\|p\|^2=16/25$、$1-\|q\|^2=12/25$，代入式 (11.3) 得到 $\cosh d(p,q)=2/\sqrt3$。而 $\cosh(\frac12\log3)=(\sqrt3+1/\sqrt3)/2=2/\sqrt3$，两种算法一致。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** $p\cdot q=0$，且 $\|p\|=\|q\|=a$，因此
+$$
+d(p,q)=\operatorname{arcosh}\!\big(1/(1-a^2)\big),
+$$
+其中 $\operatorname{arcosh}$ 取 $\cosh$ 在非负半轴上的逆。经原点的两段距离和是 $2\operatorname{artanh}a$。它的余弦双曲函数值为
+$$
+\cosh(2\operatorname{artanh}a)=2/(1-a^2)-1=(1+a^2)/(1-a^2),
+$$
+比 $\cosh d(p,q)$ 严格大，因为 $a>0$。两段距离均非负，故由 $\cosh$ 的严格单调性得到严格三角不等式。几何上，原点确实不在 $x+y=a$ 这一弦线上。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** 代入式 (11.4) 两次，第一坐标为
+$$
+\frac{(1+\beta\gamma)x+\beta+\gamma}{1+\beta\gamma+(\beta+\gamma)x}
+=\frac{x+\eta}{1+\eta x}.
+$$
+第二坐标为 $\sqrt{(1-\beta^2)(1-\gamma^2)}\,y/\bigl(1+\beta\gamma+(\beta+\gamma)x\bigr)$。因为 $1+\beta\gamma>0$，
+$$
+1-\eta^2=\frac{(1-\beta^2)(1-\gamma^2)}{(1+\beta\gamma)^2}>0,
+$$
+它正是 $\sqrt{1-\eta^2}\,y/(1+\eta x)$。所以复合是 $g_\eta$，取 $\gamma=-\beta$ 知 $g_{-\beta}$ 是逆。若 $y=0$，将轴上的点记为 $x$，则
+$$
+\frac{1+(x+\eta)/(1+\eta x)}{1-(x+\eta)/(1+\eta x)}
+=\frac{1+x}{1-x}\frac{1+\eta}{1-\eta}.
+$$
+取半对数，有向读数改变 $\operatorname{artanh}\eta=\operatorname{artanh}\beta+\operatorname{artanh}\gamma$；最后等式由同一分式恒等式用于 $\beta,\gamma$ 得到。无论读数增加或减少，这个差都与原来的 $x$ 无关。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 若 $(p_n)$ 是 $d$-Cauchy 序列，可取 $N$ 使对 $n\ge N$ 有 $d(p_n,p_N)\le1$。三角不等式给出 $d(0,p_n)\le d(0,p_N)+1$。将有限个前项也计入上界，得对所有 $n$ 成立的有限常数 $K$。径向公式推出 $\|p_n\|\le\tanh K<1$，于是全体点处在一个严格位于开圆盘内的欧氏紧闭圆盘中。
+
+取一条欧氏收敛子列 $p_{n_j}\to p$，其极限仍在内点。把 $p_{n_j},p$ 代入式 (11.3)，分母趋向 $1-\|p\|^2>0$，分子也趋向同一个值，所以 $\cosh d(p_{n_j},p)\to1$，即 $d(p_{n_j},p)\to0$。对任意 $\epsilon>0$，取足够靠后的子列项使它离 $p$ 小于 $\epsilon/2$，且所有充分靠后的 $p_n$ 离该子列项小于 $\epsilon/2$；三角不等式即给 $d(p_n,p)<\epsilon$。故整个序列在此度量下收敛。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** $v=0$ 时极限为 $0$。否则令 $e=v/\|v\|$、$u=p\cdot e$、$m=p-u e$。对所有足够小的 $h$，$p,p+hv$ 在同一条弦内，坐标为 $u$ 与 $u+h\|v\|$，端点在 $\pm R$，其中 $R=\sqrt{1-\|m\|^2}$。由于 $\frac{\mathrm d}{\mathrm d u}\operatorname{artanh}(u/R)=R/(R^2-u^2)>0$，对式 (11.2) 取差商的绝对值，极限为
+$$
+\frac{\|v\|R}{R^2-u^2}
+=\frac{\sqrt{(1-\|p\|^2)\|v\|^2+(p\cdot v)^2}}{1-\|p\|^2}.
+$$
+最后用了 $R^2-u^2=1-\|p\|^2$。若 $v$ 是径向的，$(p\cdot v)^2=\|p\|^2\|v\|^2$，极限为 $\|v\|/(1-\|p\|^2)$；若是切向的，$p\cdot v=0$，极限为 $\|v\|/\sqrt{1-\|p\|^2}$。对非零的等长向量、非零内点，前者严格较大。这里的“切向”指与过 $p$ 的同心圆相切。
+
+</div>

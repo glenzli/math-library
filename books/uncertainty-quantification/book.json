@@ -29,6 +29,16 @@
       "title": "第三章　用 Legendre 展开的系数核算方差"
     },
     {
+      "id": "sampling-orthogonal-coefficients-and-energies",
+      "file": "04_sampling_orthogonal_coefficients_and_energies.md",
+      "title": "第四章　系数本来为零，为什么样本却算出了方差"
+    },
+    {
+      "id": "pick-freeze-effects-and-confidence-bounds",
+      "file": "05_pick_freeze_effects_and_confidence_bounds.md",
+      "title": "第五章　重抽一个坐标，怎样给总效应一个误差范围"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

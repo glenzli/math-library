@@ -24,6 +24,16 @@
       "title": "第二章　没有最后一轮时怎样倒推"
     },
     {
+      "id": "average-cost-poisson-equation",
+      "file": "03_average_cost_poisson_equation.md",
+      "title": "第三章　每轮平均花多少，开局又要多付多少"
+    },
+    {
+      "id": "average-bellman-span-contraction",
+      "file": "04_average_bellman_span_contraction.md",
+      "title": "第四章　没有折扣时，怎样比较两张维护动作表"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

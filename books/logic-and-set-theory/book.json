@@ -74,6 +74,16 @@
       "title": "第十二章　稠密线序与量词消去"
     },
     {
+      "id": "ordinals-and-transfinite-recursion",
+      "file": "13_ordinals_and_transfinite_recursion.md",
+      "title": "第十三章　序数与超限递归"
+    },
+    {
+      "id": "cardinal-comparison-and-choice",
+      "file": "14_cardinal_comparison_and_choice.md",
+      "title": "第十四章　基数比较与选择公理"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

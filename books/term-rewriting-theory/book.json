@@ -39,6 +39,16 @@
       "title": "第五章　用临界对检查局部汇合"
     },
     {
+      "id": "orthogonal-rewriting-and-parallel-reduction",
+      "file": "06_orthogonal_rewriting_and_parallel_reduction.md",
+      "title": "第六章　正交重写与平行归约"
+    },
+    {
+      "id": "dependency-pairs-and-termination",
+      "file": "07_dependency_pairs_and_termination.md",
+      "title": "第七章　依赖对与终止性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

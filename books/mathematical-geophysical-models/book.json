@@ -24,6 +24,16 @@
       "title": "第二章　平流扩散方程与移动坐标"
     },
     {
+      "id": "flow-maps-and-material-conservation",
+      "file": "03_flow_maps_and_material_conservation.md",
+      "title": "第三章　流动坐标怎样改写体积与密度"
+    },
+    {
+      "id": "linear-shear-and-diffusive-decay",
+      "file": "04_linear_shear_and_diffusive_decay.md",
+      "title": "第四章　剪切为什么让热纹消退得更快"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

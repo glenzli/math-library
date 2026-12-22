@@ -10,6 +10,8 @@
 2. [均衡集合、线性不等式与值的敏感性](02_equilibrium_polytopes_and_linear_inequalities.md)
 3. [最优反应循环与势博弈](03_best_response_cycles_and_potential_games.md)
 4. [二乘二双人博弈的混合均衡](04_mixed_equilibria_in_two_by_two_games.md)
+5. [有限博弈与 Nash 均衡的存在](05_finite_games_and_nash_existence.md)
+6. [相关均衡与私下建议](06_correlated_equilibrium_and_obedience.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -17,9 +19,4 @@
 
 与概率的有限分布、优化中的凸性和弱对偶、数学决策问题交叉。
 
-下一批章节依学科主线安排如下。
-
-1. 一般有限博弈与 Nash 均衡
-2. 最佳反应、固定点和均衡存在
-3. 合作博弈与 Shapley 值
-4. 机制与社会选择的数学模型
+第五章从最佳回应推出有限 Nash 存在性，第六章把独立抽样与私下相关建议分开。后续方向包括合作博弈与 Shapley 值、机制与社会选择的数学模型。

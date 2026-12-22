@@ -11,6 +11,8 @@
 3. [怎样给一套不完备的改写规则补上一条规则](03_completion_critical_example.md)
 4. [一阶项的合一与最一般代换](04_first_order_unification_and_mgu.md)
 5. [用临界对检查局部汇合](05_critical_pairs_and_local_confluence.md)
+6. [正交重写与平行归约](06_orthogonal_rewriting_and_parallel_reduction.md)
+7. [依赖对与终止性](07_dependency_pairs_and_termination.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一批章节依学科主线安排如下。
+正交系统不借助终止性即可证明汇合；依赖对则只追踪可能延续的调用来证明终止。下一步可用依赖图的强连通分量分组，并区分一般终止与最内优先的终止。

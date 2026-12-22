@@ -427,3 +427,119 @@ $$
 这和沿可微曲线 $q(t)$ 的链式法则矛盾。指数映射在零处可微只说明改变坐标是 $C^1$ 的；$r=F_{x_0}\circ\exp_{x_0}^{-1}$ 中的规范本身在零点没有一阶线性近似。
 
 </div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 由（6.4），三项中势函数的贡献分别是 $\phi(z)-\phi(x)$、$\phi(y)-\phi(z)$、$-\phi(y)+\phi(x)$，其和为零。故多付额与 $F_0$ 下完全相同。对欧氏平面，$\|d\phi\|_\alpha^*=c|\cos x^1|\le c<1$。记 $P=(0,0)$、$Q=(\pi/2,0)$，欧氏距离为 $\pi/2$，势差为 $c$，因此
+$$
+d_{F_1}(P,Q)=\pi/2+c,\qquad d_{F_1}(Q,P)=\pi/2-c.
+$$
+在任一方向中，途经点 $z$ 不多付当且仅当 $|z-P|+|Q-z|=|Q-P|$。欧氏三角不等式的取等条件表明，$z$ 必须位于闭线段 $[P,Q]$ 上；位于延长线而不在线段上仍会多付。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 在半径为 $r$ 的点，协向量的欧氏范数为 $|\kappa|\sqrt{x^2+y^2}/(x^2+y^2)=|\kappa|/r<1$，所以 Randers 条件成立。任意点附近可选连续光滑的极角 $\theta$，在此邻域 $\beta=\kappa\,d\theta$，故 $d\beta=0$。但是沿一条圆逆时针走一周，$\int\beta=2\pi\kappa\ne0$；若 $\beta$ 是恰当项，这个积分应为零，所以环域上没有一个全局势函数。
+
+该圆的欧氏长度在两个方向都为 $2\pi r$。逆时针的 $F$ 长度为 $2\pi(r+\kappa)$，顺时针的是 $2\pi(r-\kappa)$，都为正。闭性只说明局部测地弧与欧氏测地弧相同。圆上的足够短的一段及其弦位于环域内的一个小坐标盘里，局部有势，故圆弧和弦的长度差在两种度量下相同。圆弧在欧氏度量中严格长于弦，并且圆弧本身不满足欧氏无参数测地线方程，故它不是局部 $F$ 测地线。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 任取底点 $x$ 和非零 $v\in T_xM$。由定理 5.2，取一小段经过 $x$、在那里速度为 $v$ 的 $F_0$ 测地线 $\gamma$，让 $x$ 对应内部参数。它对 $L_{F_0}$ 驻定。按题意它也是 $F_1$ 测地弧，因长度不依赖于保向参数，它用当前参数对 $L_{F_1}$ 也驻定。于是对每个沿曲线、紧支撑在这段内部的变分场 $V$，式（6.3）给出
+$$
+\int d\beta_{\gamma(t)}(V(t),\dot\gamma(t))\,dt=0.
+$$
+在含 $x$ 的坐标段内，这些 $V$ 可取任意坐标方向乘光滑的局部截断函数。若某一分量的 $d\beta(\cdot,\dot\gamma)$ 在某一点不为零，在邻近参数段选同号的非负截断就会使上述积分非零。故这个协向量沿曲线逐点为零，特别有 $d\beta_x(w,v)=0$ 对任意 $w$ 成立。$v$ 任意非零，零向量由双线性性自动包含，故 $d\beta=0$。全程没有用到反向路径是否满足同一个度量的方程。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 对向右的正则曲线，$F$ 长度沿它就是 $(a+b)\,dx$ 的积分；固定端点时小变分保持速度正号，故长度驻定。对向左同理，长度是 $-(a-b)\,dx$ 的积分。两者改用单位速后由定理 5.2 成为相应测地线。具体而言，朝右的函数 $x\mapsto\int_{x_0}^{x}(a+b)\,du$ 严格递增，是时间的正向表达；朝左用严格递减的 $x\mapsto-\int_{x_0}^{x}(a-b)\,du$。求这两个时间函数的像，就得到四个最大时长：
+
+| 初始朝向 | 未来时长 | 过去时长 |
+| --- | --- | --- |
+| 朝右 | $\displaystyle\int_{x_0}^{r}(a+b)\,du$ | $\displaystyle\int_l^{x_0}(a+b)\,du$ |
+| 朝左 | $\displaystyle\int_l^{x_0}(a-b)\,du$ | $\displaystyle\int_{x_0}^{r}(a-b)\,du$ |
+
+若端点时间有限，相应 $x$ 趋向流形所不包含的端点，或发散到无穷，故无法继续延伸。题设的具体例子中，$a+b\ge1$，朝右的两项都是 $+\infty$；$a-b=1/(1+x^2)$，朝左的两项都是 $\pi/2$。因此这个度量既不是正向完备也不是反向完备，虽然向右的那一族测地线在两个方向都可无限延伸。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 记 $u(x)=\sqrt{1+x^2}$、$I_p(U)=\int_1^U t^{-p}\,dt$（$U\ge1$）。因为 $u'(x)=x/u(x)$，直接换元可得
+$$
+\phi_p(x)=u(x)-1-I_p(u(x))
+         =\int_1^{u(x)}(1-t^{-p})\,dt .
+$$
+因此 $\phi_p\ge0$。点态 $|\phi'_p(x)|<1$，而 $|x|\to\infty$ 时该绝对值趋于 $1$。这既保证 Randers 强凸性，也说明不存在推论 6.5 第一条要求的统一上界 $q<1$。由势函数有下界，所有情形都正向完备。
+
+任取欧氏单位速直线 $\gamma(s)=x_0+\epsilon s$，其中 $\epsilon=1$ 或 $-1$。当 $s\to-\infty$，$u(\gamma(s))=-\epsilon x_0-s+o(1)$，故（6.6）的时间为
+$$
+\tau(s)=-\epsilon x_0-1-\phi_p(x_0)-I_p(u(\gamma(s)))+o(1).
+$$
+若 $0<p\le1$，积分 $I_p(U)$ 随 $U\to\infty$ 发散（$p=1$ 是对数），故所有直线都满足 $\tau_-=-\infty$，因此反向完备。若 $p>1$，它趋于 $1/(p-1)$，每条直线对应的过去端都有限；从原点出发时端点为 $-1-1/(p-1)$，向过去可走的最长时长是 $p/(p-1)$。这个族说明，全局范数严格小于 $1$ 的统一界是充分条件，不是双向完备所必要的条件。
+
+</div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解。** 原坐标的黎曼矩阵是 $\operatorname{diag}(4,9)$，所以
+$$
+K_\alpha^\circ=\{p:p_1^2/4+p_2^2/9\le1\},\qquad
+(\|\beta\|_\alpha^*)^2=1/4+1/9=13/36.
+$$
+$\beta$ 的协向量分量为 $(1,1)$。由（7.4），$K_F^\circ$ 的方程为 $(p_1-1)^2/4+(p_2-1)^2/9\le1$。黎曼密度为 $6\,|dx^1dx^2|$，故 HT 密度为 $6\,|dx^1dx^2|$，BH 密度为 $6(23/36)^{3/2}|dx^1dx^2|$。
+
+在 $y$ 坐标下，切向量分量是 $(2v^1,3v^2)$，故 $\alpha$ 为欧氏范数、$\beta$ 的协向量分量变成 $(1/2,1/3)$。新的余切球是同半径的单位圆盘平移到这个向量，因此 HT 为 $|dy^1dy^2|$；切球椭圆公式给 BH 为 $(23/36)^{3/2}|dy^1dy^2|$。由于 $|dy^1dy^2|=6|dx^1dx^2|$，与原坐标的两式均相同；原余切椭圆的两个半轴也恰好各被协向量变换除以 $2$、$3$。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解。** 平移不变度量下，第三章的三角不等式沿路径积分给出 $d_F(x,y)=F(y-x)$（直段取等）。因此正向球是 $d_F(0,y)\le R$，即 $R K$；反向球是 $d_F(y,0)\le R$，即 $-R K$。写 $y=(y^1,y^\perp)$，则（7.5）的证明给出正向球方程
+$$
+(1-t^2)\left(y^1+\frac{Rt}{1-t^2}\right)^2+|y^\perp|^2
+\le \frac{R^2}{1-t^2}.
+$$
+正向球中心的第一坐标是 $-Rt/(1-t^2)$，反向球则是 $Rt/(1-t^2)$，其余坐标全为零。第一轴半长为 $R/(1-t^2)$，垂直的 $n-1$ 个轴各为 $R/\sqrt{1-t^2}$。两球因反射有相同的欧氏体积 $\omega_n R^n(1-t^2)^{-(n+1)/2}$。HT 密度是欧氏密度，所以在 HT 下仍是这个数；BH 还有因子 $(1-t^2)^{(n+1)/2}$，故在 BH 下两者都为 $\omega_nR^n$。把闭球改成开球也不改体积。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解。** 固定 $x$，令 $\lambda=e^{f(x)}>0$。切球的新单位条件是 $F_x(v)\le\lambda^{-1}$，所以 $\widetilde K=\lambda^{-1}K$。按定向配对定义，支持函数在球按 $\lambda^{-1}$ 缩放后也乘 $\lambda^{-1}$，故 $\widetilde K^\circ=\lambda K^\circ$。切球体积变为原来的 $\lambda^{-n}$ 倍，余切球为 $\lambda^n$ 倍。前一个进入分母、后一个进入分子，故两种密度都乘 $\lambda^n=e^{nf(x)}$。若改用反向度量，则切球为 $-K$，余切单位条件 $p(-v)\le F_x(v)$ 等价于 $-p\in K^\circ$，因而余切球为 $-K^\circ$。反射保 Lebesgue 体积，所以两种密度均不变。这只比较体积，不说逐条同向路径的长度不变。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解。** 这里 $s(x)^2=\tanh^2(x^1)$，且 $(n+1)/2=2$，故 BH 密度的欧氏系数为 $\operatorname{sech}^4(x^1)$；HT 系数为 $1$。另外两个坐标方向的正方形截面面积是 $1$，于是 HT 体积为 $2R$。令 $z=\tanh x^1$，则 $dz=\operatorname{sech}^2(x^1)\,dx^1$，所以 BH 体积为
+$$
+\int_{-\tanh R}^{\tanh R}(1-z^2)\,dz
+=2\tanh R-\tfrac23\tanh^3R .
+$$
+令 $R\to\infty$，两种总体积分别为 $+\infty$（HT）和 $4/3$（BH），后者不是第七章一维例子的 $2$。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解。** 写 $s(x)=\|\beta_x\|_\alpha^*$、$m=(n+1)/2$、$B=\sup_U s(x)$。取充分小的 $|\varepsilon|$，使 $|\varepsilon|B\le1/2$。在 $0\le z\le1/4$ 上，$h(z)=(1-z)^m$ 的二阶导数有界，故
+$$
+|1-h(z)-m z|\le C_n z^2,\qquad
+C_n=\tfrac12\sup_{0\le z\le1/4}|h''(z)|.
+$$
+由（7.5）代入 $z=\varepsilon^2 s(x)^2$ 后积分，主项为 $m\varepsilon^2\int_U s(x)^2\,d\mu_\alpha(x)$，余项绝对值至多
+$C_n\varepsilon^4\int_U s(x)^4\,d\mu_\alpha(x)\le C_n B^4\mu_\alpha(U)\varepsilon^4$。
+这给出只依赖于维数、范数上界和黎曼体积的余项常数。二阶系数正当且仅当 $\beta_x\ne0$ 的点集在 $U$ 内具有正的黎曼测度；只在某个零测度子集上非零不足以得到正系数。
+
+</div>

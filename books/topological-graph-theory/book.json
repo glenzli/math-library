@@ -39,6 +39,16 @@
       "title": "第五章　用对偶割辨认曲面上的分离圈"
     },
     {
+      "id": "shortest-nonseparating-cycles-and-parity-lifts",
+      "file": "06_shortest_nonseparating_cycles_and_parity_lifts.md",
+      "title": "第六章　用双层图寻找最短非分离圈"
+    },
+    {
+      "id": "signed-rotation-systems-and-orientation-double-covers",
+      "file": "07_signed_rotation_systems_and_orientation_double_covers.md",
+      "title": "第七章　带符号的旋转系统与定向双覆盖"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

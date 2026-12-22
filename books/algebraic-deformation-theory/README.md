@@ -11,6 +11,8 @@
 3. [逐阶障碍、延伸与形式刚性](03_obstructions_lifts_and_formal_rigidity.md)
 4. [Gerstenhaber 括号与 Maurer–Cartan 方程](04_gerstenhaber_bracket_and_maurer_cartan.md)
 5. [Artin 底环的小扩张与混合障碍](05_small_artin_extensions_and_mixed_obstructions.md)
+6. [截断多项式代数的形变与换生成元](06_truncated_polynomial_deformations_and_coordinate_changes.md)
+7. [底变换与 Artin 纤维积上的拼接](07_base_change_and_artin_fiber_product_gluing.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第四、五章将逐阶结合性改写为括号方程，并通过小扩张处理多参数延伸。后续可继续研究典型代数的形变族、底变化与相容图式。
+第四、五章将逐阶结合性改写为括号方程，并通过小扩张处理多参数延伸。第六章计算截断多项式代数的形变与坐标等价；第七章将相容的底变换拼回同一张表，区分拼接数据与忘掉对齐后的同构类。后续可研究形式底环和相容的逐阶形变族。

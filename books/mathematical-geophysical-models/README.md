@@ -8,6 +8,8 @@
 
 1. [常速输运与被动标量的守恒](01_constant_velocity_passive_advection.md)
 2. [平流扩散方程与移动坐标](02_advection_diffusion_and_moving_frames.md)
+3. [流动坐标怎样改写体积与密度](03_flow_maps_and_material_conservation.md)
+4. [剪切为什么让热纹消退得更快](04_linear_shear_and_diffusive_decay.md)
 
 [习题解答](SOLUTIONS.md)
 

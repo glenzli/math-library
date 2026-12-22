@@ -11,6 +11,8 @@
 3. [树–余树与模二圈的基](03_tree_cotree_and_mod_two_cycles.md)
 4. [从面边界长度压出可定向亏格下界](04_face_lengths_and_orientable_genus_bounds.md)
 5. [用对偶割辨认曲面上的分离圈](05_dual_cuts_and_separating_cycles.md)
+6. [用双层图寻找最短非分离圈](06_shortest_nonseparating_cycles_and_parity_lifts.md)
+7. [带符号的旋转系统与定向双覆盖](07_signed_rotation_systems_and_orientation_double_covers.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,6 @@
 
 各章从所需先修与可检验的例子出发。
 
-第 4 章用面长下界和显式嵌入夹定若干图的可定向亏格；第 5 章用对偶割辨认分离圈。再往下可研究曲面上的最短非分离圈、三角剖分及非定向嵌入。
+第 4 章用面长下界和显式嵌入夹定若干图的可定向亏格；第 5 章用对偶割辨认分离圈。
+
+第 6 章把非分离判据变成双层最短路，第 7 章用曲面定向本身作为双层状态。可接着研究沿非分离圈切开后的边界、曲面嵌入的割图和三角剖分，以及不同的最短圈约束。

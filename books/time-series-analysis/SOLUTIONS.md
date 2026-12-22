@@ -519,3 +519,110 @@ $$
 白噪声 $u_t$ 垂直于截至 $t-1$ 的 $u$ 的闭张成空间，也就是 $M_{t-1}$；同时 $\theta^{-1}u_{t-1}\in M_{t-1}$。故 $e_t=u_t$。由式（6.2）或正交分解，$\psi_0=1,\ \psi_1=\theta^{-1},\ \psi_j=0$（$j\ge2$），且 $D_t=0$。原配方的噪声方差为 $v$，实际一步创新方差却是 $\theta^2v$；这两个量在 $|\theta|>1$ 时不同。
 
 </div>
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**练习 7.1 解答。** 当期单位扰动先给 $\psi_0=1$，下一期同时有直接残留和读数递推，给 $\psi_1=\theta+\phi=-1/4$；再往后的递推每期只乘 $-1/2$。所以 $\psi_2=1/8,\ \psi_3=-1/16,\ \psi_4=1/32$。按式（7.3），
+$$
+\gamma(0)=3\left(1+\frac{1/16}{3/4}\right)=\frac{13}{4},\qquad
+\gamma(1)=3\left(-\frac14-\frac{1/32}{3/4}\right)=-\frac78.
+$$
+再由 $\gamma(k)=\phi\gamma(k-1)$（$k\ge2$），得到 $\gamma(2)=7/16,\ \gamma(3)=-7/32$。读数传递的负系数让影响随时间变小，同时逐期换符号。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**练习 7.2 解答。** 滞后的比值给出 $\phi=(-5/12)/(-5/4)=1/3$。对残留序列 $U_t=X_t-X_{t-1}/3$，展开方差和协方差得
+$$
+a=\frac{10}{9}\frac{33}{4}-\frac23\left(-\frac54\right)=10,\qquad
+b=\frac{10}{9}\left(-\frac54\right)-\frac13\left(\frac{33}{4}-\frac{5}{12}\right)=-4.
+$$
+方差根是 $(10\pm6)/2$，分别为 $8$、$2$。取 $8$ 得 $\theta=-1/2$，取 $2$ 则 $\theta=-2$，违反严格可逆。用 $c=-1/6$ 代回：$\gamma(0)=8(1+1/32)=33/4$，$\gamma(1)=8(-1/6+1/96)=-5/4$，$\gamma(2)=\gamma(1)/3=-5/12$，继而 $\gamma(3)=-5/36$。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**练习 7.3 解答。** 若 $\theta=-\phi$，把 $X=\varepsilon$ 代入递推，两边相同；在 $|\phi|<1$ 的范围内命题 7.1 又保证该解唯一。因此每个 $(\phi,-\phi,2)$（$|\phi|<1$）都生成同一条驱动过程。反过来，即使只要求自协方差相同，也有 $\gamma(1)=0$。式（7.3）中 $v>0$ 且 $1+\phi\theta>0$，所以一定有 $\theta=-\phi$，随之 $\gamma(0)=v$。要求方差相同就必须取 $v=2$。冗余的是一对相消的系数，不是噪声尺度。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**练习 7.4 解答。** 在第 $t+1$ 期解出 $X_t=2^{-1}(X_{t+1}-\varepsilon_{t+1})$，连续代入得到
+$$
+X_t=2^{-n}X_{t+n}-\sum_{j=1}^n2^{-j}\varepsilon_{t+j}.
+$$
+均方有界使第一项趋于零；因为 $\sum_{j\ge1}4^{-j}=1/3$，有限噪声和有 $L^2$ 极限。故唯一可能的解是 $-\sum_{j\ge1}2^{-j}\varepsilon_{t+j}$，反代验证它确实满足递推。系数不随 $t$ 变、噪声正交，使均值零且协方差仅依赖时差，方差是 $v/3$。它与未来的 $\varepsilon_{t+1}$ 有协方差 $-v/2$；由白噪声的正交性，任何当期与过去噪声的均方极限线性组合都和 $\varepsilon_{t+1}$ 正交，因此不是因果解。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**练习 7.5 解答。** 一步预测为 $(1/2)2-(1/4)(-1)=5/4$，误差仅含 $\varepsilon_{t+1}$，方差是 $4$。往后再预测两步时，预测值只按系数 $1/2$ 逐期传递，故三步预测是 $5/16$。写出三步误差，
+$$
+X_{t+3}-P_{M_t}X_{t+3}
+=\varepsilon_{t+3}+\frac14\varepsilon_{t+2}+\frac18\varepsilon_{t+1}.
+$$
+三项互不相关且权重不同，方差是 $4(1+1/16+1/64)=69/16$，而非 $3\cdot4$。两个较早的扰动在到达第 $t+3$ 期前只保留了部分影响。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**练习 8.1 解答。** 样本均值为 $4$，中心化序列为 $(-2,0,-1,3)$。零阶和为 $4+0+1+9=14$，一阶和为 $0+0-3=-3$，二阶和为 $2+0=2$，三阶和为 $-6$。四个和都除以 $4$，得到 $(7/2,-3/4,1/2,-3/2)$。于是
+$$
+\widehat\phi_4=\frac{-3/4}{7/2}=-\frac3{14},\qquad
+\widehat v_4=\frac72-\frac{(-3/4)^2}{7/2}=\frac{187}{56}.
+$$
+最后两期的较大反向偏差拉低了相邻协方差。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**练习 8.2 解答。** 对 $Z_t=Y_tY_{t+1}$，$\mathbb E Z_t=0$，且独立性给出 $\mathbb E Z_t^2=v^2<\infty$。距离至少两期的 $Z_s,Z_t$ 独立。相邻两项虽共享一个读数，但
+$$
+\mathbb E[Z_tZ_{t+1}]=\mathbb E[Y_tY_{t+1}^2Y_{t+2}]
+=\mathbb E Y_t\cdot v\cdot\mathbb E Y_{t+2}=0.
+$$
+因此 $\operatorname{Var}(G_n(1))=(n-1)v^2/n^2$。与此不同，$G_n(0)=n^{-1}\sum Y_t^2$ 有有限均值 $v$，但 $G_n(0)^2\ge n^{-2}Y_1^4$；若四阶矩无限，其第二矩就无限，方差也无限。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**练习 8.3 解答。** 按实际配对数除，三个值依次是 $6/3=2,\ (-4)/2=-2,\ 1/1=1$。写相应矩阵的二次型：对 $a=(1,2,1)^{\mathsf T}$，对角项为 $2(1^2+2^2+1^2)=12$，相邻项为 $2(-2)(1\cdot2+2\cdot1)=-16$，隔一项为 $2\cdot1(1\cdot1)=2$，相加得 $-2$。统一分母则改用 $(2,-4/3,1/3)$，该二次型为 $12-32/3+2/3=2$，与命题 8.1 相符。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**练习 8.4 解答。** 记 $Y_i=X_i-\mu$、$d_n=\overline X_n-\mu$。均有 $\mathbb E[Y_i d_n]=v/n$、$\mathbb E d_n^2=v/n$，所以
+$$
+\mathbb E[(Y_i-d_n)(Y_j-d_n)]=v\mathbf1_{\{i=j\}}-v/n.
+$$
+零阶有 $n$ 个同下标项，故 $\mathbb E\widehat\gamma_n(0)=(1-1/n)v$；滞后 $k\ge1$ 有 $n-k$ 个不同下标项，故 $\mathbb E\widehat\gamma_n(k)=-(n-k)v/n^2$。即使真正互不相关，减去共同估出来的均值也使各对乘积的期望略偏向负值。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**练习 8.5 解答。** 总体均值为零、总体自协方差为 $\tau^2+v\mathbf1_{\{k=0\}}$，因为 $S$ 从每一期共享，而不同时点的噪声独立且均值零。样本中心化恰好抵消了 $S$：
+$$
+X_t-\overline X_n=\varepsilon_t-\overline\varepsilon_n.
+$$
+由定理 8.3，$\widehat\gamma_n(k)$ 的概率极限为 $v\mathbf1_{\{k=0\}}$，漏掉了 $\tau^2$。已知均值的统计量则等于
+$$
+(1-k/n)S^2
+ +\frac{S}{n}\sum_{t=1}^{n-k}(\varepsilon_t+\varepsilon_{t+k})
+ +\frac1n\sum_{t=1}^{n-k}\varepsilon_t\varepsilon_{t+k}.
+$$
+中间项的 $L^2$ 范数至多为 $2\tau\sqrt{v/n}$：用 $S$ 与噪声的独立性，以及两个噪声和各自的均方范数即可。最后一项由定理 8.3 收敛到 $v\mathbf1_{\{k=0\}}$。因此 $G_n(k)$ 的概率极限为 $S^2+v\mathbf1_{\{k=0\}}$，由于 $S^2$ 不为常量，这不是总体协方差。每条路径只取到一个 $S$，加长这一条路径不会生成关于其他 $S$ 的观测。
+
+</div>

@@ -229,3 +229,120 @@ $$
 例如令 $d=1$、$f(x)=x$、$\Lambda=\{0,1\}$。真实的非零系数为 $c_1=1/\sqrt3$，取 $\widehat c_0=0,\widehat c_1=2/\sqrt3$，得到 $\widehat f(x)=2x$。两者方差分别为 $1/3$ 和 $4/3$；没有截断误差，超出的方差完全来自拟合系数取大了。精确截断不会多算总方差，但把这一点用于任意拟合就不成立。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 一行读数是 $(b-a+X)\sqrt3\,X$。$X$ 对称，故减去 $a$ 后系数期望仍为 $\sqrt3\,\mathbb E X^2=1/\sqrt3$。两块随机项 $(b-a)\sqrt3\,X$ 与 $\sqrt3 X^2$ 的协方差为零，因为 $X$ 与 $X^3$ 的期望均为零。故该读数的方差为
+$$
+(b-a)^2+\frac4{15},
+$$
+而 $n$ 行独立后的系数方差为上述数值除以 $n$。选 $a=b$ 时最小，是 $4/(15n)$。若不减中心，则常数 $b$ 虽然不改变任何真实的非恒定系数，却额外添了 $b^2/n$ 的抽样方差，因为有限样本上 $\ell_1$ 的平均不必恰好为零。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 记 $c_\alpha=\mathbb E[Y_iP_i]$。因 $\alpha\ne0$，$\mathbb E P_i=0$。原统计量等于 $n^{-1}\sum_iY_iP_i-\overline Y\overline P$。在 $\mathbb E[\overline Y\overline P]$ 的 $n^2$ 项里，异行的乘积期望均为 $\mathbb E Y_i\,\mathbb E P_j=0$；只有同一行的 $n$ 项贡献 $c_\alpha$。故
+$$
+\mathbb E\left[\frac1n\sum_i(Y_i-\overline Y)P_i\right]
+=\left(1-\frac1n\right)c_\alpha .
+$$
+乘上 $n/(n-1)$ 后无偏。若减去的是固定常数 $a$，扣掉的期望为 $a\,\mathbb E\overline P=0$；同一批样本求出的 $\overline Y$ 与 $\overline P$ 相关，就不能用这种乘积期望的替换。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 为简洁，在此省略下标 $B$。写两批平均为 $c+E_1$ 和 $c+E_2$，其中 $E_1,E_2$ 独立、中心为零，协方差分别为 $\Sigma/m,\Sigma/r$。内积减去 $\|c\|^2$ 后为 $c^{\mathsf T}E_1+c^{\mathsf T}E_2+E_1^{\mathsf T}E_2$。三项都中心为零，任意两项由于独立性和中心化均不相关。对最后一项依次对两批取期望得到 $\mathbb E[(E_1^{\mathsf T}E_2)^2]=\operatorname{tr}(\Sigma^2)/(mr)$，所以
+$$
+\operatorname{Var}(\overline Z^{(1)\mathsf T}\overline Z^{(2)})
+=c^{\mathsf T}\Sigma c\,\left(\frac1m+\frac1r\right)+\frac{\operatorname{tr}(\Sigma^2)}{mr}.
+$$
+$n=m+r$ 固定时，$mr$ 以 $m,r$ 最接近时最大，方差此时最小。由 $mr\le n^2/4$，$1/m+1/r=n/(mr)\ge4/n$，而 $1/(mr)\ge4/n^2\ge2/[n(n-1)]$ 对 $n\ge2$ 成立。因此全部异行乘积的方差不大于分批统计量的方差。$n=2$ 时两者正好是同一个乘积；若 $n>2$ 且 $\Sigma\ne0$，迹项的比较严格。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 每行读数 $W_i=X_iZ_i$ 也是独立的等概率正负号，真系数为零。记 $L=\sum_{i=1}^4 W_i$。由式 $\sum_{i\ne j}W_iW_j=L^2-4$，估计量为 $(L^2-4)/12$。四个正负号中的正号数服从二项分布，因此
+$$
+\begin{array}{c|ccc}
+\widehat v_B&-1/3&0&1\\ \hline
+\Pr&6/16&8/16&2/16
+\end{array}
+$$
+无偏估计的正负两笔期望抵消。裁剪负值之后，期望只剩 $2/16=1/8$，高于真实的零。保证估计量非负与保证无偏是两个不同的要求。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 二次方向的真系数为 $1/2$，仅保留 $\ell_1$ 会遗漏平方范数 $1/4$。采样时新增方向的读数是 $X\ell_2(X)+\ell_2(X)^2/2$。前一项为奇函数，第二项为偶函数，两者不相关。上一例计算了 $\mathbb E[X^2\ell_2(X)^2]=11/21$。另由均匀分布的偶数矩 $\mathbb E X^{2j}=1/(2j+1)$，
+$$
+\mathbb E[\ell_2(X)^4]
+=\frac{25}{16}\left(\frac{81}{9}-\frac{108}{7}+\frac{54}{5}-\frac{12}{3}+1\right)=\frac{15}{7},
+\qquad \mathbb E \ell_2(X)^2=1.
+$$
+故新增读数的方差为 $11/21+(1/4)(15/7-1)=17/21$。由命题 4.1，原一次方向的抽样误差在比较时抵消；多保留二次项的净变化是 $-1/4+17/(21n)$。该数小于零恰当且仅当 $n>68/21$，因此从 $n=4$ 起才严格改善。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 响应 $2X_1,X_2,3X_1X_2$ 三项均值为零、两两正交，故 $V=4+1+9=14$。同一坐标的两个独立符号相减，其平方除以 $2$ 的期望为 $1$：一半机会相同为零，一半机会相反且平方为 $4$。于是
+$$
+\begin{aligned}
+\mathbb E D_1^T&=\tfrac12\mathbb E[(X_1-X'_1)^2(2+3X_2)^2]=13,\\
+\mathbb E D_2^T&=\tfrac12\mathbb E[(X_2-X'_2)^2(1+3X_1)^2]=10,\\
+\mathbb E D_1^S&=\tfrac12\mathbb E[(X'_2-X_2)^2(1+3X'_1)^2]=10,\\
+\mathbb E D_2^S&=\tfrac12\mathbb E[(X'_1-X_1)^2(2+3X'_2)^2]=13 .
+\end{aligned}
+$$
+每行中乘积的两因子涉及不同的坐标，可以拆开取期望。用命题 5.1 得 $(T_1,T_2)=(13/14,5/7)$、$(S_1,S_2)=(2/7,1/14)$。同一个混合点与不同的基础点比较，不是同一种效应。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 令 $\Delta_i=X_i-X_i'$，两者独立，分别以 $1/4,1/2,1/4$ 的概率取 $-2,0,2$。于是 $D_0=(\Delta_1+\Delta_2)^2/2$、$D_1^T=\Delta_1^2/2$。$D_0=0$ 的情况是两者都为零（概率 $1/4$）或两者非零、方向相反（概率 $1/8$），总概率 $3/8$。分母正的情况下，只有两种非零比值：$\Delta_1\ne0,\Delta_2=0$ 时比值为 $1$、无条件概率 $1/4$；两者非零且同向时比值为 $1/4$、概率 $1/8$。因此记零规则下的无条件期望为
+$$
+\frac14+\frac18\cdot\frac14=\frac9{32},
+$$
+给定 $D_0>0$ 的期望为 $(9/32)/(5/8)=9/20$。真实 $T_1=\operatorname{Var}(X_1)/[\operatorname{Var}(X_1)+\operatorname{Var}(X_2)]=1/2$。两种处理都不无偏，且在分母大于零的样本上，裁剪在这里不会改变任何比值。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 原响应 $Y=X_1=X_2$，所以 $V=1$ 且给定 $X_2$ 后的条件方差恒为零。换成独立副本的第一坐标，混合响应是 $X_1'$。$X_1-X_1'$ 以一半概率为零、以一半概率平方为 $4$，平方差除以 $2$ 的期望为 $1$，不同于原条件方差的零。给定 $X_2$ 时，原联合分布要求第一坐标等于 $X_2$，而独立重抽的副本不受此约束，一半的混合点甚至落到了原分布的支撑外。命题 5.1 的独立输入假设因此不可省略。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** $K=(2-0)^2/2=2$，故 $e^2=(\log360)/2048$。用 $e_{\mathrm{Euler}}>5/2$（自然对数的底）可见 $\exp(8)>(5/2)^8>360$，所以 $e^2<8/2048=1/256$。所报分母 $1/2>e$，两中心分别为
+$$
+\widehat T_1=\frac{1/5}{1/2}=\frac25,\qquad
+\widehat S_1=1-\frac{2/5}{1/2}=\frac15 .
+$$
+共同半径 $2e/\widehat V$ 不超过 $1/4$，与 $[0,1]$ 取交后得到
+$$
+T_1\in[3/20,13/20],\qquad S_1\in[0,9/20].
+$$
+这两个区间来自同一个至少 $95\%$ 的置信事件，不另外损失一份失败概率。每行最多 $4+2$ 次模型计算，所以至多需要 $24576$ 次。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 总方差为 $p(1-p)+1$，只重抽 $X$ 时的平均条件方差为 $p(1-p)$，所以真实总效应 $p(1-p)/(1+p(1-p))>0$。$\widehat P_X=0$ 当且仅当所有行的 $X$ 均与各自副本相同，因为每行贡献 $(X-X')^2/2$ 非负。该事件概率为 $(p^2+(1-p)^2)^n$。在该事件上，每行的基础响应差只剩 $Z-Z'$，于是 $\widehat V>0$ 当且仅当至少一行的两个符号不同。后一事件独立于全部 $X$ 行的相等事件，概率为 $1-2^{-n}$。因此
+$$
+\Pr(\widehat P_X=0,\widehat V>0)=\bigl(p^2+(1-p)^2\bigr)^n(1-2^{-n}).
+$$
+即使总方差已经从符号变化中观测到了，有限次配对也可能一次都没遇到 $X$ 的变化。对固定 $n$，令 $p\downarrow0$，这个概率趋于 $1-2^{-n}$，并不会自动很小。
+
+</div>

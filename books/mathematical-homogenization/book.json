@@ -29,6 +29,16 @@
       "title": "第三章　周期电阻网怎样从微观电流算出宏观导率"
     },
     {
+      "id": "continuous-periodic-cell-and-dual-energy",
+      "file": "04_continuous_periodic_cell_and_dual_energy.md",
+      "title": "第四章　连续周期胞中的变分正确子与通量界"
+    },
+    {
+      "id": "periodic-elliptic-limit-and-oscillating-tests",
+      "file": "05_periodic_elliptic_limit_and_oscillating_tests.md",
+      "title": "第五章　从单胞到整块介质：振荡检验函数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

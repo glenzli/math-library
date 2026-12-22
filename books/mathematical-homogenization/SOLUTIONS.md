@@ -270,3 +270,168 @@ $$
 取一列趋于无穷的 $t$。有限维空间中的有界序列有收敛子列，因此可以沿子列令 $u^{(t)}$ 收敛到一个电势 $u^* $。端点条件保留，而横档电势差的估计说明 $u^*$ 在每个内列都等势。故由命题 3.7 的焊合计算，$u^*$ 的纵边功率至少为 $nK_+$。另一方面，纵边功率是电势的连续函数，在子列上每一步都不超过总功率 $nK(t)$，所以极限中的纵边功率至多为 $nL$。因此 $K_+\le L$，结合已有上界，得到 $L=K_+$。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 对 $p=(p_1,p_2)$，将 $v=0$ 代入胞方程候选解。通量为 $(p_1a(y_2),p_2c(y_1))$。对光滑周期测试 $\varphi$，第一项和 $\partial_1\varphi$ 相乘后先积分 $y_1$，积分为零，因为 $a(y_2)$ 此时是常因子且两端值相同。第二项和 $\partial_2\varphi$ 相乘后先积分 $y_2$，亦为零。由于系数有界，通过周期光滑逼近可传到所有 $H^1_{\rm per}$ 测试函数。零修正本身有零均值，由定理 4.2 的唯一性，$\chi_p=0$。于是 $A_{\rm hom}p=\langle A\rangle p$ 对每个 $p$ 成立。
+
+例如 $a(t)=2+\sin(2\pi t)$、$c(t)=3+\cos(2\pi t)$ 同时非恒定，满足正上下界，且有效矩阵为 $\operatorname{diag}(2,3)$。上界的取等要求试探通量守恒，不要求通量大小在横向处处相同。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** 两矩阵对角元正，行列式都是 $2$，所以各自正定且共同满足有限的正上下界。代入例题 4.5：
+$$
+H=(1/9+2/3)^{-1}=\frac97,\qquad
+B=\frac19-\frac23=-\frac59,\qquad
+D=\frac13(1-1/3)+\frac23(3-1)=\frac{14}9 .
+$$
+据此
+$$
+A_{\rm hom}=\begin{pmatrix}9/7&-5/7\\-5/7&41/21\end{pmatrix},
+$$
+其中 $D+HB^2=14/9+25/63=41/21$。取 $p=(1,1)$，法向通量 $J=H(1+B)=4/7$。两层的第二梯度分量都为 $1$；第一梯度分量分别为 $(4/7-1)/3=-1/7$ 与 $(4/7+1)/1=11/7$。乘各层矩阵得
+$$
+\begin{array}{c|c|c}
+ & p+\nabla\chi_p & q_p\\\hline
+\text{前层} & (-1/7,1) & (4/7,6/7)\\
+\text{后层} & (11/7,1) & (4/7,10/7).
+\end{array}
+$$
+梯度的第一分量按厚度平均为 $(-1/7)/3+(11/7)(2/3)=1$，第二分量已恒为 $1$。法向通量在两侧都为 $4/7$；第二分量不同并不破坏弱守恒，其平均值是 $26/21$，与 $A_{\rm hom}p$ 一致。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 若 $A\le\widetilde A$ 在方向二次型的意义下成立，则对每个 $v\in\mathcal V$ 和每个 $p$，$A$ 的试探能量不大于 $\widetilde A$ 的试探能量。取各自的最小值，定理 4.2 即给 $p\cdot A_{\rm hom}p\le p\cdot \widetilde A_{\rm hom}p$。
+
+一般情况下，记 $\chi_p$ 是 $A$ 的正确子，设 $g=p+\nabla\chi_p$。$A$ 的最小能量不超过零修正的能量，所以
+$$
+\lambda\langle |g|^2\rangle\le p\cdot A_{\rm hom}p
+\le p\cdot\langle A\rangle p\le\Lambda|p|^2 .
+$$
+在 $\widetilde A$ 的变分问题中用同一个 $\chi_p$ 作试探，可得
+$$
+p\cdot(\widetilde A_{\rm hom}- A_{\rm hom})p
+\le\langle g\cdot(\widetilde A-A)g\rangle
+\le\delta(\Lambda/\lambda)|p|^2 .
+$$
+交换两种材料，得到相反方向的不等式。差矩阵对称，其算子范数等于单位向量上绝对二次型的最大值，故得到要求的范数界。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** $R$ 正交且将 $\mathbb Z^d$ 映成其自身。它把单位胞变为原胞的一个整数平移（忽略边界），故对周期可积函数，换元 $z=Ry$ 不改胞平均。给定 $p$，对系数 $A$ 先取 $\chi_{Rp}$，令 $\widetilde\chi_p(y)=\chi_{Rp}(Ry)$。光滑周期逼近在这一复合下仍是光滑周期逼近，且取平均得零。因此它属于 $\mathcal V$，并有
+$$
+p+\nabla_y\widetilde\chi_p(y)=R^{\mathsf T}(Rp+\nabla_z\chi_{Rp}(Ry)).
+$$
+乘 $\widetilde A$，得到试探通量 $R^{\mathsf T}q_{Rp}(Ry)$。令原胞中的测试函数为 $\varphi(R^{\mathsf T}z)$，换元后其与原通量的配对为零；转换回来即为新胞方程。故 $\widetilde\chi_p$ 是正确子。对通量取平均给 $R^{\mathsf T}A_{\rm hom}Rp$。
+
+在二维令 $R$ 为逆时针直角旋转。若 $A(y)=a(y)I$ 且 $a(Ry)=a(y)$，则 $\widetilde A=A$。写 $A_{\rm hom}=\begin{pmatrix}u&v\\v&w\end{pmatrix}$，由刚证明的变换式，$A_{\rm hom}=R^{\mathsf T}A_{\rm hom}R=\begin{pmatrix}w&-v\\-v&u\end{pmatrix}$，从而 $u=w,v=0$。这证明了交换两轴且转过直角的材料对称性足以迫使有效响应各向同性。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 例题 4.5 给出 $A_{\rm hom}=\begin{pmatrix}8/3&1/3\\1/3&13/6\end{pmatrix}$，其行列式为 $17/3$，故
+$$
+p=A_{\rm hom}^{-1}(1,0)^{\mathsf T}=(13/34,-1/17)^{\mathsf T}.
+$$
+定理 4.4 的极小通量是 $q_p$，其第一分量为 $J=1$。由例题公式，第二分量在前半层为 $1/2+(3/2)(-1/17)=7/17$，在后半层为 $-1/4+(11/4)(-1/17)=-7/17$。这两个值恰好平均为零，固定的平均通量得以满足。最小值是 $\ell\cdot p=13/34$。
+
+若直接取常通量 $(1,0)$，则各层的能量等于 $A^{-1}$ 的 $(1,1)$ 元。前半层的矩阵行列式为 $3$，该元是 $2/3$；后半层行列式为 $11$，该元是 $3/11$。所以常试探能量是 $(2/3+3/11)/2=31/66>13/34$。最优通量沿层的局部偏转可以正负抵消，因而降低能量而不改变目标平均方向。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 零均值给 $G(0)=G(1)=0$，所以该原函数可作连续的周期延拓，且在每个有限区间绝对连续，导数是 $g$ 几乎处处成立。用一维绝对连续函数的换元与分部积分，
+$$
+\int_0^1 g(x/\varepsilon)\varphi(x)\,\mathrm dx
+=\varepsilon G(1/\varepsilon)\varphi(1)
+-\varepsilon\int_0^1 G(x/\varepsilon)\varphi'(x)\,\mathrm dx.
+$$
+下端的边项因 $G(0)=0$ 消失。取绝对值并用 $\|G\|_\infty$ 控制两项，即得题设上界。若 $1/\varepsilon$ 是整数，上端的边项也消失，因此可以从右端括号里去掉 $|\varphi(1)|$。这个改进依赖切在整胞处，不是简单把上端测试值设为零。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 令 $b(y)=1/a(y)$，它在前半胞、后半胞分别为 $1$、$1/4$，$\bar b=\langle b\rangle=5/8$。微观方程是 $-\sigma_\varepsilon'=1$，故 $\sigma_\varepsilon=C_\varepsilon-x$、$u_\varepsilon'=(C_\varepsilon-x)b(x/\varepsilon)$。两端同为零给 $\int_0^1u_\varepsilon'=0$，所以
+$$
+C_\varepsilon=\frac{\int_0^1 x b(x/\varepsilon)\,\mathrm dx}{\int_0^1 b(x/\varepsilon)\,\mathrm dx}.
+$$
+当 $\varepsilon=1/N$ 时分母是 $\bar b$。将分子按 $x=(j+y)/N$（$j=0,\ldots,N-1$，$0<y<1$）分组，得
+$$
+\int_0^1 xb(x/\varepsilon)\,\mathrm dx
+=\frac{N-1}{2N}\bar b+\frac1N\int_0^1 y b(y)\,\mathrm dy,\qquad
+\int_0^1 y b(y)\,\mathrm dy=\frac18+\frac{3}{32}=\frac7{32}.
+$$
+因此 $C_\varepsilon=1/2-3\varepsilon/20$。有效系数在一维是 $1/\bar b$，可由定理 4.2 的常通量胞方程或定理 1.7 得到。宏观方程的解为 $u_0(x)=\bar b x(1-x)/2=5x(1-x)/16$。
+
+相减得到
+$$
+u_\varepsilon'-u_0'
+=(1/2-x)\bigl(b(x/\varepsilon)-\bar b\bigr)+(C_\varepsilon-1/2)b(x/\varepsilon).
+$$
+最后一项在 $L^2$ 中趋向零；第一项里的 $(b-\bar b)^2$ 在两种材料上均等于 $9/64$。因此第一项的范数平方恒为
+$$
+\frac9{64}\int_0^1(1/2-x)^2\,\mathrm dx=\frac9{64}\cdot\frac1{12}=\frac3{256}.
+$$
+用三角不等式，差的整体范数也趋于这个平方根，故所求极限成立。推论 5.4 比较的是带 $a(x/\varepsilon)$ 的微观总能量与带有效系数的宏观能量，不是两条梯度的无权范数之差；这里不强收敛并不违背它。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 对固定相位 $\theta$，将 $A,\chi_i,q_i$ 同时平移成各自的 $y\mapsto y+\theta$ 版本。全空间周期函数在任意单位胞平移上的积分相同，这是对每个坐标分割平移前后的区间并用周期性所得。故 $\chi_i(y+\theta)$ 仍为零均值，仍在 $H^1_{\rm per}$：可用平移的光滑周期逼近，且 $H^1$ 逼近误差按周期积分不变。将测试函数作反向平移，胞方程也保持，因而这是平移后材料的正确子。平均通量仍为 $A_{\rm hom}e_i$，所以有效矩阵不变。
+
+对随 $\varepsilon$ 变化的相位，在引理 5.1 中把 $w(y)$ 替换成 $w(y+\theta_\varepsilon)$。每个完整小胞的平均仍相同，误差估计里 $\|w(\cdot+\theta_\varepsilon)-\langle w\rangle\|_{L^1(Y)}$ 与未平移时相同，覆盖 $\Omega$ 所用的 $L^2$ 界也因同样原因不依赖相位。因此得到对全部相位一致的配对极限。构造改成
+$$
+w_i^\varepsilon(x)=x_i+\varepsilon\chi_i(x/\varepsilon+\theta_\varepsilon)
+$$
+时，后一项由一致的 $L^2$ 界仍趋于零；对应的快速通量经平移和缩放仍无散，且由一致的周期平均仍弱收敛到 $A_{\rm hom}e_i$。这些正是定理 5.3 比较两种写法时使用的极限。微观方程是同样的正定界，命题 5.2 的紧性不变；故全族收敛结论对任意相位选择都成立，无需抽取相位收敛的子列。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 用 $\widetilde u_\varepsilon$ 测试 $u_\varepsilon$ 的微观弱方程，再用 $A_\varepsilon$ 对称，可把题设左式写成 $\int_\Omega f\widetilde u_\varepsilon$。由定理 5.3，$\widetilde u_\varepsilon$ 在 $L^2$ 强收敛到 $\widetilde u_0$，故该积分趋于 $\int_\Omega f\widetilde u_0$。在 $u_0$ 的宏观弱方程里用 $\widetilde u_0$ 作测试，即为要求的右式。
+
+也可用极化。$u_\varepsilon\pm\widetilde u_\varepsilon$ 是热源 $f\pm\widetilde f$ 的解，宏观解同样线性叠加。由 $A_\varepsilon$ 对称，
+$$
+4\int_\Omega\nabla u_\varepsilon\cdot A_\varepsilon\nabla\widetilde u_\varepsilon
+=\int_\Omega\nabla(u_\varepsilon+\widetilde u_\varepsilon)\cdot A_\varepsilon\nabla(u_\varepsilon+\widetilde u_\varepsilon)
+-\int_\Omega\nabla(u_\varepsilon-\widetilde u_\varepsilon)\cdot A_\varepsilon\nabla(u_\varepsilon-\widetilde u_\varepsilon).
+$$
+对两个平方能量分别用推论 5.4，再用宏观矩阵的对称性反向极化，也得到同一个混合极限。两种做法都没有对微观的两个梯度直接取弱极限后相乘。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 记 $p_i(x)=\partial_i u_0(x)$，设 $H_0^\varphi=\int_\Omega\varphi\,\nabla u_0\cdot A_{\rm hom}\nabla u_0$。展开加权误差能量：
+$$
+\int_\Omega\varphi(\nabla u_\varepsilon-G_\varepsilon)\cdot A_\varepsilon(\nabla u_\varepsilon-G_\varepsilon)
+=L_\varepsilon-2M_\varepsilon+N_\varepsilon,
+$$
+其中 $L_\varepsilon=\int_\Omega\varphi\,\nabla u_\varepsilon\cdot A_\varepsilon\nabla u_\varepsilon$，$M_\varepsilon=\int_\Omega\varphi\,\sigma_\varepsilon\cdot G_\varepsilon$，$N_\varepsilon=\int_\Omega\varphi\,G_\varepsilon\cdot A_\varepsilon G_\varepsilon$。各项在 $\varphi$ 的紧支撑上可积。推论 5.4 给 $L_\varepsilon\to H_0^\varphi$。
+
+对交叉项，用 $\nabla w_i^\varepsilon=e_i+\nabla_y\chi_i(x/\varepsilon)$，得 $M_\varepsilon=\sum_i\int_\Omega (\varphi p_i)\sigma_\varepsilon\cdot\nabla w_i^\varepsilon$。因为 $u_0$ 内部光滑，$\varphi p_i$ 是合法的光滑紧支撑测试函数；定理 5.3 证明中 $I_\varepsilon$ 的极限用于每项，给出
+$$
+M_\varepsilon\to \sum_i\int_\Omega\varphi p_i(A_{\rm hom}\nabla u_0)\cdot e_i=H_0^\varphi .
+$$
+最后，对每个 $i,j$，令
+$$
+g_{ij}(y)=(e_i+\nabla\chi_i(y))\cdot A(y)(e_j+\nabla\chi_j(y)).
+$$
+由 $A$ 有界、两个梯度均在 $L^2$，它是周期 $L^1$ 函数。定理 4.2 给 $\langle g_{ij}\rangle=e_i\cdot A_{\rm hom}e_j$。在 $N_\varepsilon=\sum_{i,j}\int_\Omega\varphi p_i p_j\, g_{ij}(x/\varepsilon)$ 使用引理 5.1 的紧支撑测试结论，得 $N_\varepsilon\to H_0^\varphi$。故加权误差能量趋向 $H_0^\varphi-2H_0^\varphi+H_0^\varphi=0$。因为 $\varphi\ge0$，椭圆下界将所求的积分乘 $\lambda$ 之后界在此加权误差能量之下；所以所求极限为零。这只证明保留胞内振荡后的局部强逼近，无修正梯度并没有这样的结论。
+
+</div>

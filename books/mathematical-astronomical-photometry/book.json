@@ -29,6 +29,16 @@
       "title": "第三章　透镜为什么让背景星暂时变亮"
     },
     {
+      "id": "aperture-counts-and-photometric-noise",
+      "file": "04_aperture_counts_and_photometric_noise.md",
+      "title": "第四章　从星像孔径的计数里扣掉天空"
+    },
+    {
+      "id": "photon-bandpasses-and-magnitude-calibration",
+      "file": "05_photon_bandpasses_and_magnitude_calibration.md",
+      "title": "第五章　从每秒电子数到宽带星等"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -354,3 +354,131 @@ $$
 若 $nh\le c h^{-1}$，第二项至多为 $c C_K h$，这就得到结论。
 
 </div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 两步必须满足 $a+b=1$ 才有正确总时间，又须 $a^3+b^3=0$ 才消掉非零的三次缺陷。但
+$$
+a^3+b^3=(a+b)(a^2-ab+b^2)=a^2-ab+b^2>0,
+$$
+因为后者为 $\bigl((a-b)^2+a^2+b^2\bigr)/2$，且 $a,b$ 不同时为零。故两个实系数办不到。对回文三步，条件成为 $2a+b=1$ 和 $2a^3+b^3=0$。实数立方根唯一，第二式强制 $b=-2^{1/3}a$，随后第一式确定 $a=1/(2-2^{1/3})$，所以系数唯一。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 每段漂移保持 $p=1$，每次把子步时间加到 $q$ 上。三个位置为
+$$
+q_1=\gamma h,\qquad q_2=(\gamma+\beta)h=(1-\gamma)h,\qquad q_3=h .
+$$
+由于 $1<2^{1/3}<2$，$\gamma>1$，所以 $q_1>h$ 而 $q_2<0$。即使终点正好是一步真漂移的终点，这种分段计算也不在受限区间内进行。如果模型只在区间内有定义，不可用最终时间的正确性替代对子步定义域的核对。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 先作一次往前、再往回，得到 $S_{-h}(S_h(x))=x+h^3(e^{-h}-1)$，所以基步不对称。逐段代入可得组合为
+$$
+e^h x+h^3\left[\gamma^3\bigl(e^{(\beta+\gamma)h}+1\bigr)+\beta^3e^{\gamma h}\right] .
+$$
+括号常数项 $2\gamma^3+\beta^3=0$。一次项系数为 $\gamma^3(\beta+\gamma)+\gamma\beta^3=\gamma^3(\beta-\gamma)\ne0$。故首个局部误差是 $\gamma^3(\beta-\gamma)h^4$，不是 $O(h^5)$。这个反例也表明，三个时间系数的排列像一个回文，并不能代替基步自身的时间反演关系。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 定义 $A=\kappa+1/720>0$。一小步的相位差为 $-Ah^5+O(h^7)$。固定步长下同一个线性矩阵迭代，谱相位以 $\theta_h$ 每步相加；真流每步转过 $h$。故未取模的相位差满足
+$$
+N(h)(\theta_h-h)=-A N(h)h^5+O(N(h)h^7)\longrightarrow -\tau A ,
+$$
+因为 $N(h)h^5\to\tau$、$N(h)h^7\to0$。对应物理时间 $N(h)h\sim\tau h^{-4}$，无界增长，超出了推论 5.3 的固定时间假设。该算例的相位累积不是那个定理的反例。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 在真轨道邻域内，计算步与真流的一步差至多 $C h^5+\eta(h)$。令 $e_n$ 为计算点与真点的距离，用真流的 Lipschitz 界，
+$$
+e_{n+1}\le e^{Lh} e_n+C h^5+\eta(h).
+$$
+若 $nh\le T$，迭代得 $e_n\le T e^{LT}(C h^4+\eta(h)/h)$。右端趋零，故对足够小的 $h$ 可用与推论 5.3 相同的首次离开论证，保证计算点都还在假设的邻域。$\eta(h)=O(h^5)$ 是保持四阶的充分条件。对零向量场，真流和精确的 $M_h$ 都是恒等映射。若实际计算每步在直线上加上同一个正误差 $\eta(h)$，则 $n$ 步后恰相差 $n\eta(h)$，可达 $T\eta(h)/h$ 量级。没有额外的消差条件，不能把累计误差当成一次误差。
+
+</div>
+
+## 第六章
+
+<div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
+
+**练习 6.1 解。** 在 $(\omega q,p)$ 中，真系统的矩阵是 $\omega J$，取 $s=\omega h/2$。由命题 6.2，中点步为 $(\operatorname{Id}-sJ)^{-1}(\operatorname{Id}+sJ)$，利用 $J^2=-\operatorname{Id}$ 得矩阵
+$$
+\frac1{1+s^2}\begin{pmatrix}1-s^2&2s\\-2s&1-s^2\end{pmatrix}.
+$$
+它是顺时针旋转，角度 $\theta_h=2\arctan(s)$，在 $h\downarrow0$ 时
+$$
+\theta_h=\omega h-\frac{\omega^3h^3}{12}+O(h^5).
+$$
+故数值角速度 $\theta_h/h$ 小于 $\omega$（$s>0$ 时 $\arctan s<s$），数值周期 $2\pi h/\theta_h$ 大于真周期 $2\pi/\omega$。圆的半径没有变，所以能量不变；在圆上每步走过多大的角，却是独立的误差。
+
+</div>
+
+<div data-mb-solution="ch06-ex02-answer" data-mb-for="ch06-ex02">
+
+**练习 6.2 解。** 由更新式，
+$$
+\ell^{\mathsf T}(y-x)
+=h\int_0^1 \ell^{\mathsf T}J\nabla H((1-s)x+sy)\,ds=0.
+$$
+线段须留在定义域内，这样前提在每个积分点成立。对两粒子，正则变量取 $(q_1,q_2,p_1,p_2)$，选 $\ell=(0,0,1,1)^{\mathsf T}$。于是 $\ell^{\mathsf T}J\nabla H=-(\partial_{q_1}H+\partial_{q_2}H)=0$：两项分别是 $V'(q_1-q_2)$ 与其相反数。故 $p_1+p_2$ 在每个平均向量场步中精确守恒。
+
+</div>
+
+<div data-mb-solution="ch06-ex03-answer" data-mb-for="ch06-ex03">
+
+**练习 6.3 解。** 写 $A(q,Q)=\int_0^1 V'(q+s(Q-q))\,ds$。有 $Q-q=h(p+P)/2$、$P-p=-hA(q,Q)$，微分后与例题 6.3 的矩阵关系相同，因此
+$$
+\det D(Q,P)=\frac{1+(h^2/2)A_q}{1+(h^2/2)A_Q}.
+$$
+只要 $h$ 小，分母非零。若该点的步是辛的，在二维行列式必为 $1$，故 $A_Q=A_q$。令 $\Delta=Q-q$，则
+$$
+A_Q-A_q=\int_0^1(2s-1)V''(q+s\Delta)\,ds
+=\frac{\Delta}{6}V'''(q)+o(|\Delta|),
+$$
+其中常数项积分为零，$\int_0^1(2s-1)s\,ds=1/6$。任取 $q$，令初始 $p=1$，则由定理 6.1 的展开，$\Delta=h+O(h^2)$。若对所有小的正 $h$ 辛，就有 $A_Q-A_q=0$，除以非零的 $\Delta$ 再取极限得 $V'''(q)=0$。任意 $q$ 都成立，故 $V$ 至多二次。反过来，至多二次的势能对应二次或仿射 Hamilton 量，命题 6.2 已给出小步辛性。一个特定状态的行列式偶然为一，并不能推出在整个相平面上辛。
+
+</div>
+
+<div data-mb-solution="ch06-ex04-answer" data-mb-for="ch06-ex04">
+
+**练习 6.4 解。** 从 $P=p-hA(q,Q)$ 消去 $P$，只需解
+$$
+B(Q)=Q-q-hp+\frac{h^2}{2}A(q,Q)=0 .
+$$
+若 $V$ 凸，$A_Q=\int_0^1 s V''(q+s(Q-q))\,ds\ge0$，所以 $B'(Q)\ge1$。$B$ 严格递增，向两端无界且符号相反，故有唯一零点；代回给出唯一 $P$。
+
+对 $V(q)=-q^4/4$、$q=p=0$，有 $A(0,Q)=-Q^3/4$，因而 $Q-h^2Q^3/8=0$。三个解为
+$$
+(Q,P)=(0,0),\qquad
+(Q,P)=\left(\frac{\sqrt8}{h},\frac{2\sqrt8}{h^2}\right),\qquad
+(Q,P)=\left(-\frac{\sqrt8}{h},-\frac{2\sqrt8}{h^2}\right).
+$$
+后一坐标用 $P=2Q/h$ 得到。三者都满足更新式并保持初始零能量，但只有原点解在 $h\downarrow0$ 时仍靠近初值。沿定理 6.1 定义的小步分支应取原点，而不是随意挑另一个也保能量的代数根。
+
+</div>
+
+<div data-mb-solution="ch06-ex05-answer" data-mb-for="ch06-ex05">
+
+**练习 6.5 解。** 写 $\overline G=\overline\nabla H(x,y)$，由沿线段的链式法则有
+$$
+H(y)-H(x)=\overline G\cdot(y-x)
+=h\overline G^{\mathsf T}J(G_{\rm num}-\overline G)+\overline G\cdot r,
+$$
+其中 $\overline G^{\mathsf T}J\overline G=0$ 被精确消去。$\|\overline G\|\le G$，由 Cauchy–Schwarz 得题中的界。若所有实际步长均为 $h>0$、各段的梯度统一由 $G$ 有界、残差均满足 $\|r\|\le r_*$ 且积分误差均不超过 $\varepsilon$，则对 $nh\le T$，
+$$
+|H(z_n)-H(z_0)|\le nG(r_*+h\|J\|\varepsilon)
+\le TG\bigl(r_*/h+\|J\|\varepsilon\bigr).
+$$
+若积分精确而近似迭代没有解出隐式方程，$r$ 仍可能非零，此时实际能量差就是 $\overline G\cdot r$。除非残差为零或与 $\overline G$ 恰好正交，不能仅凭精确积分宣布精确保能量。
+
+</div>

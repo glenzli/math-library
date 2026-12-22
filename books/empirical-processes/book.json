@@ -24,6 +24,16 @@
       "title": "第二章　一条带子能同时罩住整条分布函数吗"
     },
     {
+      "id": "empirical-bridge-functional-limit",
+      "file": "03_empirical_bridge_functional_limit.md",
+      "title": "第三章　为什么整条经验误差曲线也收敛"
+    },
+    {
+      "id": "quantile-linearization",
+      "file": "04_quantile_linearization.md",
+      "title": "第四章　把分布函数的波动换算成分位数的波动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

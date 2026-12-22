@@ -44,6 +44,16 @@
       "title": "第六章　用过去预测，留下新的扰动"
     },
     {
+      "id": "arma11-causality-identification",
+      "file": "07_arma11_causality_identification.md",
+      "title": "第七章　自回归和移动平均混在一起时，怎样认出模型"
+    },
+    {
+      "id": "sample-autocovariance-yule-walker",
+      "file": "08_sample_autocovariance_yule_walker.md",
+      "title": "第八章　从一段记录估出自协方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

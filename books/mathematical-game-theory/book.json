@@ -34,6 +34,16 @@
       "title": "第四章　二乘二双人博弈的混合均衡"
     },
     {
+      "id": "finite-games-and-nash-existence",
+      "file": "05_finite_games_and_nash_existence.md",
+      "title": "第五章　有限博弈与 Nash 均衡的存在"
+    },
+    {
+      "id": "correlated-equilibrium-and-obedience",
+      "file": "06_correlated_equilibrium_and_obedience.md",
+      "title": "第六章　相关均衡与私下建议"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

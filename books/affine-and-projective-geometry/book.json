@@ -59,6 +59,16 @@
       "title": "第九章　Pascal 直线与 Brianchon 共点"
     },
     {
+      "id": "conic-stabilizers-and-polar-geometry",
+      "file": "10_conic_stabilizers_and_polar_geometry.md",
+      "title": "第十章　保留圆锥曲线的射影变换"
+    },
+    {
+      "id": "cross-ratio-and-the-klein-disk",
+      "file": "11_cross_ratio_and_the_klein_disk.md",
+      "title": "第十一章　交比与 Klein 圆盘"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

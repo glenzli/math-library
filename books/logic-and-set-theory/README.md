@@ -18,6 +18,8 @@
 10. [紧致性与可数初等子结构](10_compactness_and_elementary_substructures.md)
 11. [初等图、部分型与初等链](11_elementary_diagrams_and_chains.md)
 12. [稠密线序与量词消去](12_dense_orders_and_quantifier_elimination.md)
+13. [序数与超限递归](13_ordinals_and_transfinite_recursion.md)
+14. [基数比较与选择公理](14_cardinal_comparison_and_choice.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -28,5 +30,5 @@
 后续可沿三条主线阅读：
 
 1. 模型论：类型空间、饱和模型、向上 Löwenheim–Skolem 的一般基数口径。
-2. 集合论：序数、基数、选择公理与公理化集合论。
+2. 集合论：从序数、基数比较与选择继续到累积层级、基数算术和公理化集合论。
 3. 证明论：相继式、构造性推导与类型论。

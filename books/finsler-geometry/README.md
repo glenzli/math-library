@@ -11,6 +11,8 @@
 3. [长度不对称时来回的最短路线还能一样吗](03_finsler_asymmetric_geodesic.md)
 4. [强凸性与 Legendre 对偶](04_strong_convexity_and_legendre_duality.md)
 5. [测地流与正向法邻域](05_geodesic_flow_and_forward_normal_balls.md)
+6. [闭一形式、测地线与双向完备性](06_closed_one_forms_and_directional_completeness.md)
+7. [切球、余切球与 Finsler 体积](07_finsler_volume_densities_and_randers_balls.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -18,4 +20,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-下一步可区分正向与反向完备性，再由测地变分引入 Jacobi 场及旗曲率。
+第 6 章用闭一形式区分未参数化的轨迹、点间距离及正反向完备性；第 7 章比较切球与余切球定义的体积。可再由测地变分引入 Jacobi 场、旗曲率与相应的体积比较。

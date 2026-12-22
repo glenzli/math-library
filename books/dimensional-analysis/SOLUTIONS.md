@@ -292,3 +292,150 @@ $$
 若 $u$ 的初值改为 $M\delta_a$，同一次换元所得的极限是 $M\varphi(\lambda a)$，所以 $v$ 的初值为 $M\delta_{\lambda a}$。当 $a\ne0$ 且 $\lambda\ne1$ 时，两个位置不同。例如 $\varphi(x)=e^{-(x-a)^2}$ 在两处取值不同，且 $M\ne0$，故两种初值的读数不同。此时不能把 $u$ 与 $v$ 当成具有同一初值的两个解来应用唯一性。
 
 </div>
+
+## 第四章
+
+<div data-mb-solution="ch04-ex01-answer" data-mb-for="ch04-ex01">
+
+**练习 4.1 解。** 无量纲剖面只依赖 $m$，所以其半宽与峰值在这次比较中不变。物理半宽与 $R(t)$ 成正比，峰高与 $M/R(t)$ 成正比。由尺度定义，
+$$
+\frac{R_{\mathrm{new}}(\tau t)}{R(t)}
+=(\lambda^{m-1}\tau)^{1/(m+1)},\qquad
+\frac{(\lambda M)/R_{\mathrm{new}}(\tau t)}{M/R(t)}
+=\lambda^{2/(m+1)}\tau^{-1/(m+1)}.
+$$
+要使半宽不变，须取 $\tau=\lambda^{-(m-1)}$，这时峰高正好乘以 $\lambda$。投放总量更大而仍想看到相同的半宽，需要更早观察，因为较高浓度使有效扩散系数更大。
+
+</div>
+
+<div data-mb-solution="ch04-ex02-answer" data-mb-for="ch04-ex02">
+
+**练习 4.2 解。** $m=3$ 时 $q=1/2,k=1/12$，故 $V(y)=(r^2-y^2)_+^{1/2}/\sqrt{12}$。半圆面积给出
+$$
+1=\int_{\mathbb R}V=\frac{\pi r^2}{2\sqrt{12}},\qquad r=\left(\frac{4\sqrt3}{\pi}\right)^{1/2}.
+$$
+当 $y\uparrow r$ 时，$V'(y)=-y/(\sqrt{12}\sqrt{r^2-y^2})$ 趋于 $-\infty$，而 $(V^3)'(y)=-yV(y)/4$ 趋于零，与前沿外的零通量接合。弱方程要求的是 $(u^3)_{xx}$ 的分布作用，并不要求 $u$ 的普通空间导数有界。这里 $(V^3)'$ 在接合处连续，空间分部积分不出现通量跳变带来的附加点源。
+
+</div>
+
+<div data-mb-solution="ch04-ex03-answer" data-mb-for="ch04-ex03">
+
+**练习 4.3 解。** 换元 $y=rs$，利用归一化，二阶矩为
+$$
+r^2\frac{\int_{-1}^1 s^2(1-s^2)^q\,ds}{\int_{-1}^1(1-s^2)^q\,ds}.
+$$
+函数 $s(1-s^2)^{q+1}$ 两端为零，其导数为 $(1-s^2)^q-(2q+3)s^2(1-s^2)^q$。将导数积分，得到上述分数为 $1/(2q+3)$。
+
+令 $M_2=\int y^2V(y)\,dy$。换元得 $\int x^2u(x,t)\,dx=M R(t)^2 M_2$，而 $\int u(x,t)^m\,dx=M^m R(t)^{1-m}\int V^m$。对剖面方程 $(V^m)'=-\alpha yV$ 乘 $y$ 后积分；由于 $V^m$ 紧支撑，分部积分给出 $\int V^m=\alpha M_2$。又有 $R'(t)=\alpha D M^{m-1}/R(t)^m$，故
+$$
+\frac{d}{dt}\int x^2u(x,t)\,dx=2M R(t)R'(t)M_2=2D\int u(x,t)^m\,dx.
+$$
+这里的二阶矩恒等式直接来自紧支撑剖面和尺度关系，没有扩张测试函数的适用范围。
+
+</div>
+
+<div data-mb-solution="ch04-ex04-answer" data-mb-for="ch04-ex04">
+
+**练习 4.4 解。** 在弱式中令 $X=x-x_0,\ T=t+t_0$，测试函数变成 $\phi(T-t_0,X+x_0)$。将它延伸为 $T\le t_0$ 时的零，仍是正时间的光滑紧支撑测试函数，因为原测试函数在 $t=0$ 附近已经为零。由 $u$ 的弱式，$\widetilde u$ 仍满足方程。$t=0$ 的初始浓度是
+$$
+\frac{M}{R(t_0)}V\!\left(\frac{x-x_0}{R(t_0)}\right),
+$$
+由换元后对有界连续测试函数取极限可验证；此时不再是点质量。正浓度区域为 $|x-x_0|<R(t+t_0)\sqrt{C/k}$，包括 $t=0$ 时的非零宽度。
+
+若仍能以 $M V_0((x-x_0)/R(t))/R(t)$ 表示它，代入 $x=x_0$ 得 $V_0(0)=R(t)V(0)/R(t+t_0)$。右端在任意 $t>0$ 时为正，却在 $t\downarrow0$ 时趋于零，不能是同一个常数。所以平移保留方程和质量，不保留以 $t=0$ 为起点的那个相似尺度。
+
+</div>
+
+<div data-mb-solution="ch04-ex05-answer" data-mb-for="ch04-ex05">
+
+**练习 4.5 解。** 令 $A_q=\int_{-1}^1(1-s^2)^q\,ds$。换元 $z=\sqrt q\,s$，在 $[-\sqrt q,\sqrt q]$ 外延伸为零，得到
+$$
+\sqrt q\,A_q=\int_{\mathbb R}(1-z^2/q)_+^q\,dz .
+$$
+被积函数逐点趋于 $e^{-z^2}$，并由不等式 $(1-v)_+\le e^{-v}$（$v\ge0$）可用 $e^{-z^2}$ 支配。故 $\sqrt q\,A_q\to\sqrt\pi$。
+
+由归一化 $C^{q+1/2}=\sqrt k/A_q$，又 $kq=1/(2m(m+1))\to1/4$，得到
+$$
+C^{q+1/2}\longrightarrow \frac1{2\sqrt\pi},\qquad C\longrightarrow 1,\qquad
+C^q\longrightarrow\frac1{2\sqrt\pi}.
+$$
+第二个极限由取对数并除以 $q+1/2$ 得到，第三个由除以 $\sqrt C$ 得到。无量纲半宽 $\sqrt{C/k}$ 因此趋于无穷。对每个固定 $y$，用 $qk/C\to1/4$ 得
+$$
+V_m(y)=C^q(1-ky^2/C)_+^q\longrightarrow\frac{e^{-y^2/4}}{2\sqrt\pi}.
+$$
+对足够接近一的 $m$，前因子 $C^q$ 有统一上界，且 $qk/C\ge1/8$，故 $|V_m(y)|$ 由常数倍的 $e^{-y^2/8}$ 支配。对差应用支配收敛即得 $L^1$ 收敛。这也解释了有限前沿如何在极限中与第三章的非紧支撑高斯一致。
+
+</div>
+
+## 第五章
+
+<div data-mb-solution="ch05-ex01-answer" data-mb-for="ch05-ex01">
+
+**练习 5.1 解。** 除以 $|b-a|$，条件恰为 $H_\varepsilon(x)\ge\theta$。由显式公式等价于
+$$
+x\ge 1+\varepsilon\log\bigl(r_\varepsilon+\theta(1-r_\varepsilon)\bigr).
+$$
+由于括号中介于 $r_\varepsilon$ 与 $1$ 之间，右边位于 $(0,1)$，所以所求区间从该点到出口。乘回物理长度 $L$，区带宽度为
+$$
+\frac DU\left[-\log\bigl(r_\varepsilon+\theta(1-r_\varepsilon)\bigr)\right].
+$$
+除以 $D/U$ 后令 $r_\varepsilon\to0$，得到 $\log(1/\theta)$。再由 $\int_0^1 e^{(x-1)/\varepsilon}\,dx=\varepsilon(1-r_\varepsilon)$，有
+$$
+\int_0^1 H_\varepsilon(x)\,dx=\varepsilon-\frac{r_\varepsilon}{1-r_\varepsilon}.
+$$
+端点值的变化可保持固定，而这份积分随扩散区带缩小而趋于零。
+
+</div>
+
+<div data-mb-solution="ch05-ex02-answer" data-mb-for="ch05-ex02">
+
+**练习 5.2 解。** 除以正的 $|U|C_*/L$ 后，方程是 $-\varepsilon u''-u'=0$，$\varepsilon>0$。令 $v(x)=u(1-x)$，则 $v$ 满足 $-\varepsilon v''+v'=0$，且 $v(0)=b,v(1)=a$。由定理 5.1，
+$$
+u(x)=b+(a-b)H_\varepsilon(1-x).
+$$
+当 $a\ne b$，极限在每个 $[\delta,1]$ 上一致等于 $b$，层在左端，物理厚度是 $D/|U|$；若 $a=b$ 则解为常数、没有层。把原齐次方程的系数形式地换成负值仍可求出同一个精确解，但原极限论证用的是 $e^{-1/\varepsilon}\to0$、从右端往左衰减，不能继续沿用。反射坐标以后，交换了边界数据与流入侧，才是正参数的同一个问题。
+
+</div>
+
+<div data-mb-solution="ch05-ex03-answer" data-mb-for="ch05-ex03">
+
+**练习 5.3 解。** 对 $p\in(0,1]$，由带余项的 Taylor 公式，
+$$
+\frac{e^{px}-1}{p}=x+\tfrac p2x^2+\rho_x,\qquad
+\frac{e^p-1}{p}=1+\tfrac p2+\rho_1,\qquad
+0\le\rho_x\le e p^2/6
+$$
+对所有 $0\le x\le1$ 成立。令 $A=x+\tfrac p2(x^2-x)$，则 $0\le A\le1$，而
+$$
+\left(x+\tfrac p2x^2+\rho_x\right)-A(1+\tfrac p2+\rho_1)
+=\rho_x-\tfrac{p^2}4(x^2-x)-A\rho_1 .
+$$
+由于 $|x^2-x|\le1/4$，余项绝对值不超过 $(e/3+1/16)p^2$。除以正的分母 $1+p/2+\rho_1\ge1$ 不会放大这一界，故可取 $C=e/3+1/16$。特别地，$p\downarrow0$ 时 $H_\varepsilon$ 在全区间趋于一条直线，而不是趋于只在端点跳变的函数。
+
+</div>
+
+<div data-mb-solution="ch05-ex04-answer" data-mb-for="ch05-ex04">
+
+**练习 5.4 解。** 外部解是 $v(x)=x^2$，且 $v(1)=1=b$，因此定理 5.2 的首要层系数 $d$ 为零。由于 $g'=2$ 为常数，精确解为
+$$
+u_\varepsilon(x)=x^2+2\varepsilon(x-H_\varepsilon(x)).
+$$
+所以 $\|u_\varepsilon-v\|_\infty\le2\varepsilon$。但在出口处
+$$
+u_\varepsilon'(1)-v'(1)=2\varepsilon\left(1-\frac1{\varepsilon(1-r_\varepsilon)}\right)
+=2\varepsilon-\frac2{1-r_\varepsilon}\longrightarrow-2.
+$$
+故出口导数甚至不逐点趋于外部导数，当然不可能在全区间一致收敛。其机制是振幅仅为 $O(\varepsilon)$ 的出口修正项在厚度 $O(\varepsilon)$ 内变化，导数仍可保持为一阶量。
+
+</div>
+
+<div data-mb-solution="ch05-ex05-answer" data-mb-for="ch05-ex05">
+
+**练习 5.5 解。** 所求单边差分为
+$$
+\frac{u_\varepsilon(1)-u_\varepsilon(1-h)}h
+=\frac{(b-a)(1-e^{-h/\varepsilon})}{h(1-r_\varepsilon)}.
+$$
+真实出口导数为 $(b-a)/[\varepsilon(1-r_\varepsilon)]$，不为零。因此比值为 $(1-e^{-s})/s$，其中 $s=h/\varepsilon$。当 $s\to0$，此比值趋于 $1$；当 $s$ 趋于固定正数 $s_0$，它趋于 $(1-e^{-s_0})/s_0$，严格介于 $0$ 和 $1$（用 $1-e^{-s_0}=\int_0^{s_0}e^{-t}\,dt$ 即知）；当 $s\to\infty$，比值至多 $1/s$，趋于零。这个差分若不解析层的厚度，即使浓度读数没有舍入误差，也会系统性低估梯度的绝对值。
+
+</div>

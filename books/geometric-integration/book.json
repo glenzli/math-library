@@ -34,6 +34,16 @@
       "title": "第四章　有限阶修正 Hamilton 量与长时能量误差"
     },
     {
+      "id": "fourth-order-symmetric-composition",
+      "file": "05_fourth_order_symmetric_composition.md",
+      "title": "第五章　为什么四阶对称组合要有一段往回走"
+    },
+    {
+      "id": "discrete-gradient-energy-preservation",
+      "file": "06_discrete_gradient_energy_preservation.md",
+      "title": "第六章　每步精确保能量，为什么仍可能不辛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
