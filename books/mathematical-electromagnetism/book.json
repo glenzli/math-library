@@ -59,6 +59,26 @@
       "file": "09_lossy_periodic_maxwell_resolvent.md"
     },
     {
+      "id": "periodic-cell-energy-and-layered-dielectrics",
+      "title": "第十章　每层都各向同性，叠起来为什么有了方向",
+      "file": "10_periodic_cell_energy_and_layered_dielectrics.md"
+    },
+    {
+      "id": "planar-reciprocal-duality-and-checkerboards",
+      "title": "第十一章　把场与通量各转九十度：平面棋盘的精确有效值",
+      "file": "11_planar_reciprocal_duality_and_checkerboards.md"
+    },
+    {
+      "id": "symmetric-dielectric-slab-te-modes-and-cutoff-count",
+      "file": "12_symmetric_dielectric_slab_te_modes_and_cutoff_count.md",
+      "title": "第十二章　高折射率薄层怎样把光留在中间"
+    },
+    {
+      "id": "tm-slab-boundary-weights-and-cutoff-asymptotics",
+      "file": "13_tm_slab_boundary_weights_and_cutoff_asymptotics.md",
+      "title": "第十三章　TM 模：界面权重、交错次序与截止渐近"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

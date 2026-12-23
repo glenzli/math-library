@@ -64,6 +64,36 @@
       "file": "10_bulk_marking_and_adaptive_contraction.md"
     },
     {
+      "id": "mixed-saddle-point-systems-and-discrete-inf-sup",
+      "title": "第十一章　先满足约束，再让误差能量最小：混合方程的鞍点",
+      "file": "11_mixed_saddle_point_systems_and_discrete_inf_sup.md"
+    },
+    {
+      "id": "raviart-thomas-fluxes-and-cell-conservation",
+      "title": "第十二章　一条公共边只记一份通量：最低阶 Raviart–Thomas 元",
+      "file": "12_raviart_thomas_fluxes_and_cell_conservation.md"
+    },
+    {
+      "id": "crouzeix-raviart-and-rt-flux-reconstruction",
+      "file": "13_crouzeix_raviart_and_rt_flux_reconstruction.md",
+      "title": "第十三章　只把势变量放在边中点，也能还原混合通量"
+    },
+    {
+      "id": "equilibrated-flux-and-hypercircle-error-bounds",
+      "file": "14_equilibrated_flux_and_hypercircle_error_bounds.md",
+      "title": "第十四章　一个守恒通量怎样给出真正的误差上界"
+    },
+    {
+      "id": "symmetric-interior-penalty-dg-and-coercivity",
+      "file": "15_symmetric_interior_penalty_dg_and_coercivity.md",
+      "title": "第十五章　允许两个单元在接缝上不一致，怎样让离散能量仍有下界"
+    },
+    {
+      "id": "dg-energy-duality-and-adjoint-consistency",
+      "file": "16_dg_energy_duality_and_adjoint_consistency.md",
+      "title": "第十六章　允许接缝跳动以后，为什么均方误差仍能多好一阶"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

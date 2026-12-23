@@ -523,3 +523,264 @@ $$
 **练习 9.5 解答。** 对每一项作差并除以 $y_j-x_i$，得到 $L=A_x\,\operatorname{diag}(a_\ell) A_y^{\mathsf T}$，其中 $(A_x)_{i\ell}=1/(x_i+\lambda_\ell)$，而 $A_y$ 类似。每组都有至少 $r$ 个互异点，所以第 9.2 节的通分和多项式根数论证给出两矩阵都满列秩。$A_y^{\mathsf T}$ 满射到 $\mathbb R^r$，对角权重可逆，$A_x$ 再单射，故乘积的秩为 $r$。两组点不重叠，所有除数 $y_j-x_i$ 都非零，整个构造未取导数。
 
 </div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** $\rho$ 的较小特征值为 $\lambda_-=(1-\sqrt{(2p-1)^2+4|c|^2})/2$。最低可达能量是 $\Delta\lambda_-$，初始能量是 $\Delta(1-p)$，所以最大的抽功为
+$$
+\frac{\Delta}{2}\big(1-2p+\sqrt{(2p-1)^2+4|c|^2}\big).
+$$
+它为零当且仅当 $c=0$ 且 $2p-1\ge0$：有 $c\ne0$ 时根号严格超过 $|2p-1|$；而 $c=0$ 时直接看绝对值。这也对应能量基上没有相干，且低能级权重不少于高能级。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 两个能隙都是一，权重比分别为 $(1/2)/(1/3)=3/2$ 和 $(1/3)/(1/6)=2$，故斜率为 $\log(3/2),\log2$。有 $3>2$，且 $3\log(3/2)<2\log2$，因为 $(3/2)^3=27/8<4$。因此定理证明中的两个条件同时成立。前一组五份都取能级一，后一组三份取零、两份取二，能差为一，抽出的功为 $1/243-1/288=5/7776$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** $N\le3$ 时，所有正概率乘积向量的能量是 $j\in\{0,\ldots,N\}$，其单个权重为 $(3/4)^{N-j}(1/4)^j$，随 $j$ 下降。任何零概率乘积向量至少有一份取第三态，能量至少为 $3\ge N$。这两组间也没有按能级的严格逆序，所以由推论 10.2，至多三份仍被动。四份时交换能量 $4$、权重 $(1/4)^4$ 的四个第一激发态乘积，以及能量 $3$、权重零的一个第三态加三个基态，得到抽功 $1/256>0$。故最少是四份。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 两个零能级权重 $1/2,3/10$ 都不小于能量一的 $1/5$，所以单份被动。但两个零能级的权重不相同，且有正权重的激发态；这不是完全被动的两种形式中的任何一种。显式地，五份中取三个能量一和两个权重 $1/2$ 的零能态，能量三、权重 $(1/5)^3(1/2)^2=1/500$。另一向量取两个能量一和三个权重 $3/10$ 的零能态，能量二、权重 $(1/5)^2(3/10)^3=27/25000$。因 $1/500=50/25000$ 较大，两者交换抽出功 $23/25000$。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 由 $\log\rho=-\beta H-\log Z$ 及酉共轭保持熵，$D_{\mathrm{rel}}(U\rho U^*\Vert\rho)=\beta W(U;\rho,H)$。$\beta>0$ 时由引理 3.2，零功等价于 $U\rho U^*=\rho$，进而与 $U$ 和 $\log\rho$ 交换等价；这正是与 $H$ 交换。当 $\beta=0$ 时 $\rho=I/d$，每个 $U$ 都保持该态，所以每个 $U$ 都给零功，不能据此推断与 $H$ 交换。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 终点的能量是原能级统一平移 $c$，且酉矩阵不混合原来不同的能级。所以正向功恒等于 $c$，逆向功恒等于 $-c$。$Z_1=e^{-\beta c}Z_0$ 给 $\Delta\mathcal F=c$。由此 $M_{\rm F}(s)=e^{-sc}$、$M_{\rm R}(s)=e^{sc}$，且 $e^{-\beta c}M_{\rm R}(\beta-s)=e^{-sc}$。迹公式中 $U$ 与 $H_0$ 交换，使乘积的迹等于 $e^{-sc}\operatorname{Tr}\rho_0=e^{-sc}$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 初态概率是 $2/3,1/3$，所以功 $+\Delta,0,-\Delta$ 的概率依次为 $1/6,3/4,1/12$。均值 $(1/6-1/12)\Delta=\Delta/12$，二阶原点矩 $(1/6+1/12)\Delta^2=\Delta^2/4$，方差为 $35\Delta^2/144$。指数平均为 $(1/6)/2+3/4+2(1/12)=1$，与循环过程 $\Delta\mathcal F=0$ 相符。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 按坐标分别有交叠 $(E_i,E'_j)=(0,0),(0,1),(2,1)$，每个交叠的 $G_{ij}=1$，剩余的 $(2,0)$ 无交叠。$Z_0=2+1/4=9/4$、$Z_1=1+2(1/2)=2$。所以正向三项概率依次是 $4/9,4/9,1/9$，功依次为 $0,1,-1$。逆向以读数次序 $(0,0),(1,0),(1,2)$ 的概率依次是 $1/2,1/4,1/4$，功为 $0,-1,1$。正向指数平均为 $4/9+(1/2)(4/9)+2(1/9)=8/9=Z_1/Z_0$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 四个跃迁的条件概率都为 $1/2$，初始热权重都严格为正，因此测量功的支撑为 $\{0,-\Delta,+\Delta\}$。另一方面
+$$
+U^*H_1U-H_0=\frac{\Delta}{2}
+ \begin{pmatrix}1&-1\\-1&-1\end{pmatrix},
+$$
+平方等于 $(\Delta^2/2)I$，迹为零，所以谱为 $\{-\Delta/\sqrt2,+\Delta/\sqrt2\}$。对这个差算符作一次投影测量只能得到其谱上的值，无法给出两次能量差的分布。并且 $H_0$ 与 $U^*H_1U$ 在此不交换，不能拥有一份共同投影测量使两个能量都成为其锐利的边缘量：若有，两个能量的谱投影会是同一组投影的若干和，从而必须互相交换。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 命题 11.2 给平均功达到下界当且仅当 $U\rho_0U^*=\rho_1$。两边取矩阵对数，用 $\log(U\rho_0U^*)=U(\log\rho_0)U^*$，得到
+$$
+-\beta UH_0U^*-\log Z_0 I=-\beta H_1-\log Z_1 I,
+$$
+等价于 $H_1=UH_0U^*+\Delta\mathcal F I$。反过来若此关系成立，则 $U$ 将每个初始能级子空间送到能值多出 $\Delta\mathcal F$ 的末态子空间。故只有能差为 $\Delta\mathcal F$ 的两次测量对有非零概率，功恒是此常数。最后，若功恒为常数 $c$，（11.2）要求 $e^{-\beta c}=e^{-\beta\Delta\mathcal F}$，所以 $c=\Delta\mathcal F$，平均同样达到下界。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 对换一定发生，两个标签按 $+\Delta,-\Delta$ 排列时 $P=(2/3,1/3)$、$Q=(1/3,2/3)$，因为逆向也是对换，反号把两个概率交换。相对熵为 $(2/3)\log 2+(1/3)\log(1/2)=\tfrac13\log2$。若只记 $|W|=\Delta$，两边边缘相同，保留的相对熵为零；正负方向的区别全部落在 (12.2) 的条件项。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 正向按 $+\Delta,0,-\Delta$ 排列为 $(1/3,1/2,1/6)$，逆向反号为 $(1/6,1/2,1/3)$。二元边缘分别是 $(1/3,2/3)$、$(1/6,5/6)$，相对熵为 $\tfrac13\log2+\tfrac23\log(4/5)$，小于粗化之前的 $\tfrac16\log2$，因为非正标签合并了两个不同的功。循环的 $\Delta\mathcal F=0$，所以非正标签有效功为 $\beta^{-1}\log(4/5)$，严格介于 $-\Delta$ 与零之间。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 给定标签下，$e^{\beta(W-\Delta\mathcal F)}$ 夹在 $e^{\beta(u-\Delta\mathcal F)}$ 与 $e^{\beta(v-\Delta\mathcal F)}$，故其 $Q$ 条件均值 $r$ 亦然。取自然对数并移项得到
+$$
+u-\beta^{-1}\log r\le\Delta\mathcal F\le v-\beta^{-1}\log r .
+$$
+每个标签都给一个同类区间，真正的自由能差必须落在它们的交中。若用精确概率得到的这些区间没有公共点，便与「同一记录规则加精确正逆关系」的假设不相容。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 指数 $e^{-\beta w}$ 对 $w$ 严格凸，故 $e^{-\beta\overline w(y)}\le\mathbb E_P[e^{-\beta W}\mid y]$。乘以标签概率求和，得到新的指数平均不超过 $e^{-\beta\Delta\mathcal F}$。乘负数 $-\beta^{-1}$ 取对数会反转方向，因此估出的自由能差不小于真值。等号须每个正概率标签在条件分布下的功为常数；只要有一个标签混合不同功，就严格偏大，不是增加样本数能解决的问题。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 概率比依次为 $1/2,1,7/2$，严格递增，符合 (12.1) 的排序。定理 12.2 只需比较两个非平凡阈值。单列最小功的二元相对熵为 $\frac14\log(1/2)+\frac34\log(3/2)\approx0.131$；单列最大功的二元相对熵为 $\frac7{20}\log(7/2)+\frac{13}{20}\log(13/18)\approx0.227$。恒输出的相对熵是零，因此最优规则可取「是否为最大功」，并非每一个非平凡二元合并都同样好。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 令 $\delta=1$，两个逻辑指数为 $-\beta$ 与 $\beta$。逻辑函数满足 $\sigma(-x)+\sigma(x)=1$，所以左边之和恰为一，等于正向样本数。由唯一性 $\widehat\delta_2=1$。交换标签不改正向样本数也不改功值列表，方程不变，因此估计不变。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 设 $L=\log(\pi/(1-\pi))$，两个逻辑指数是 $u_j=L+\beta(w_j-\delta)$。两逻辑值之和等于一，等价于 $\sigma(u_1)=\sigma(-u_2)$，由严格单调性等价于 $u_1=-u_2$。解得
+$$
+\widehat\delta_2=\frac{w_1+w_2}{2}+\frac{1}{\beta}\log\frac{\pi}{1-\pi}.
+$$
+两标签都出现，因此这是唯一解；不对称的方向选择先验会平移条件曲线的截距。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** $P$ 的两个概率为 $2/3,1/3$，$Q$ 刚好反过来，故平衡混合的 $M=(1/2,1/2)$。两点的条件正向概率是 $2/3,1/3$，两处的 $p(1-p)$ 都是 $2/9$，所以 $\mathcal I=2\beta^2/9$，是上界 $\beta^2/4$ 的 $8/9$。有正的重叠所以信息不为零，但方向和功值不独立，所以未达到上界。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 将 $4PQ=(P+Q)^2-(P-Q)^2$ 代入 (13.3)，得到
+$$
+\mathcal I=\frac{\beta^2}{4}
+\left(1-\frac12\sum_w\frac{(P(w)-Q(w))^2}{P(w)+Q(w)}\right).
+$$
+记和为 $S$，由 $|P-Q|\le P+Q$ 得 $S\le\sum|P-Q|=2d_{\rm TV}$；由 Cauchy–Schwarz，
+$$
+\bigl(\sum |P-Q|\bigr)^2\le\bigl(\sum (P+Q)\bigr) S=2S,
+$$
+所以 $S\ge2d_{\rm TV}^2$。代入上面的减法式，即得到所求的两个方向。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 逻辑指数只通过 $w_j-\delta$ 看功值和自由能差，把每个 $w_j$ 加 $h$、同时将 $\delta$ 加 $h$，所有指数不变。既然两方向都出现且解唯一，新估计就是 $\widehat\delta_n+h$。若完全只有正向标签，右侧是 $n$，而任意有限 $\delta$ 都使每个逻辑概率严格小于一，所以左侧严格小于 $n$。无论功值统一平移多少，都无法取得有限解；只有 $\delta\to-\infty$ 才逼近相等。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 由式（14.1），$L_{ii}=x_i/p_i$、其他矩阵元为零，$\mathcal I_\rho(X)=\sum_i x_i^2/p_i$。坐标测量已经取到等号。写坐标分数 $s_i=x_i/p_i$，对一桶 $B$，其概率为 $P_B=\sum_{i\in B}p_i$，桶的导数为 $\sum_{i\in B}x_i$，故桶的分数是 $s_i$ 在该桶的条件平均 $\bar s_B$。原信息减合并后信息等于
+$$
+\sum_B\sum_{i\in B}p_i s_i^2-\sum_B P_B\bar s_B^2
+=\sum_B P_B\operatorname{Var}(s_i\mid i\in B).
+$$
+因为每个坐标概率均为正，无损恰当每桶内所有分数相同。即使概率不等，只要它们在参数点处的相对变化率一样，合并也不丢掉一阶信息。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** $\rho$ 的两个特征值是 $p_\pm=(1\pm r)/2$。对角切向量为 $b/2,-b/2$，两个非对角元为 $a/2$，故
+$$
+L=\begin{pmatrix}b/(1+r)&a\\a&-b/(1-r)\end{pmatrix}
+=a\sigma_x+\frac{b}{1-r^2}\sigma_z-\frac{br}{1-r^2}I.
+$$
+按式（14.1）求和得到 $\mathcal I=a^2+b^2/(1-r^2)$。测 $\sigma_x$ 的两概率都是 $1/2$，导数是 $\pm a/2$，故信息为 $a^2$。测 $\sigma_z$ 的概率是 $p_\pm$、导数 $\pm b/2$，故信息为 $b^2/(1-r^2)$。由 $L$ 的谱投影确定的测量能同时利用两部分；若 $a$ 或 $b$ 为零，相应的单一轴测量本身就已最优。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 由第二章 $X_{ij}=\ell(p_i,p_j)B^\circ_{ij}$。将它代入式（14.1）得到
+$$
+\mathcal I_\rho(X)=\sum_{ij}\frac{\ell(p_i,p_j)^2}{(p_i+p_j)/2}|B^\circ_{ij}|^2,
+\qquad
+D^2F[B,B]=\sum_{ij}\ell(p_i,p_j)|B^\circ_{ij}|^2.
+$$
+后一式的正系数在 $p_i\ne p_j$ 时严格大于前一式的对应系数；在 $p_i=p_j$ 时完全相同。因此恰在 $B$ 不连接不同本征值空间，即 $[B,\rho]=0$ 时相等。只连接同一重复本征值空间的非对角元不造成差距，因为“非对角”依赖所选基，交换性才是不依赖基的条件。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 记 $s_z=\dot p_z/p_z$，则 $\sum_zp_zs_z=0$，$\sum_zp_zs_z^2=\mathcal I$。局部无偏要求 $\sum_zp_zt_z=0$ 和 $\sum_z p_z s_z t_z=1$。加权 Cauchy–Schwarz 的等号在所有正概率结果上都要求 $t_z=c s_z$，由后一条件得 $c=1/\mathcal I$。反过来这样选择，则两条无偏条件成立且方差为 $1/\mathcal I$。若测 $L$，其谱值 $\lambda_z$ 满足 $\dot p_z/p_z=\lambda_z$，故直接报告 $\lambda_z/\mathcal I$ 就是所求形式。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 记 $L^{(j)}$ 为在第 $j$ 个张量因子作用为 $L$、其余为单位的算子。由乘积法则和 $\mathcal S_\rho(L)=X$，
+$$
+\mathcal S_{\rho^{\otimes n}}\left(\sum_{j=1}^n L^{(j)}\right)
+=\sum_{j=1}^n \rho^{\otimes(j-1)}\otimes X\otimes\rho^{\otimes(n-j)},
+$$
+即所需切向量，所以 SLD 是左式括号内的和。平方取态迹时，每个平方项给 $\mathcal I_\rho(X)$，每个跨份项给 $(\operatorname{Tr}\rho L)^2=0$，故总信息为 $n\mathcal I_\rho(X)$。对各份独立测 $L$ 的谱，组合测量的分数等于各独立分数的和。其方差同样由交叉项零而等于 $n\mathcal I_\rho(X)$，所以无须联合的纠缠测量也可取等。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** $\operatorname{artanh} r=r+r^3/3+O(r^5)$，故 $1-r/\operatorname{artanh}r=r^2/3+O(r^4)$。由平方根展开，$1-\sqrt{1-r^2}=r^2/2+O(r^4)$，而旋转信息除以四精确为 $r^2$。当 $r\uparrow1$，$\operatorname{artanh}r$ 趋于无穷，$\sqrt{1-r^2}\to0$，$r^2\to1$，三者都趋向一。与均匀态相近时，两特征值彼此接近，算术、几何、对数平均的微小差别决定二阶系数；接近纯态时，小特征值趋零，对数平均与几何平均都趋零，而算术平均趋向 $1/2$，这些非交换读数便趋向同一极限。这里的极限从正定态内部取，不需要在降秩点定义 SLD。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** $A^\circ=A$，且 $A^2=\operatorname{diag}(0,1,1)$，故方差为 $1/2$。由于 $p_2=p_3$，$[A,\rho]=0$，所以 $Q_{\rm KM},I_{\rm WY},\mathcal F_\rho(A)$ 都是零。现在取 $B_{12}=B_{21}=\sqrt{2/3}$，其余为零。它的方差为 $(p_1+p_2)(2/3)=1/2$，与 $A$ 相同，但式（15.1）给
+$$
+\frac{\mathcal F_\rho(B)}4
+=\frac{(p_1-p_2)^2}{p_1+p_2}\frac23=\frac1{18}.
+$$
+故 $\mathcal F_\rho(B)=2/9$。方差相同并不能说明旋转可辨性相同：此处变化来自 $B$ 连接了两个不等的特征值。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 将 $A,B$ 分别中心化，则总生成元的中心化为 $A^\circ\otimes I+I\otimes B^\circ$。在方差平方的交叉项中，两者各自的态迹都是零，故方差可加。对 Kubo–Mori 配对，在每个积分参数处，
+$$
+(\rho\otimes\sigma)^t(A^\circ\otimes I)(\rho\otimes\sigma)^{1-t}
+=(\rho^t A^\circ\rho^{1-t})\otimes\sigma.
+$$
+与另一因子的中心化项取迹，因 $\operatorname{Tr}(\sigma B^\circ)=0$ 而消失；平方项各自退回本因子的配对，因为另一态迹为一。故配对可加，方差减它的 $Q_{\rm KM}$ 也可加。
+
+偏信息可写为方差减去 $\operatorname{Tr}(\sqrt\rho A^\circ\sqrt\rho A^\circ)$，这由交换子平方展开和迹循环得到。后一个读数正是上述乘积论证在 $t=1/2$ 的固定配对，故偏信息同样可加。最后两项生成元交换，总酉轨道恰为两酉轨道的张量积。它的一阶切向量是两因子切向量在相应位置的加和，SLD 则为 $L_\rho\otimes I+I\otimes L_\sigma$；各 SLD 的基点均值为零，所以平方取迹中的交叉项消失，得到 Fisher 信息可加。除以四不改变加性。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 此处 $A^\circ=A$，$A^2=I$，方差为一。两个非对角元均为一，对数平均为 $(2/3-1/3)/(\ln(2/3)-\ln(1/3))=1/(3\ln2)$，故 Hessian 为 $2/(3\ln2)$，$Q_{\rm KM}=1-2/(3\ln2)$。平方根配对的两个系数之和为 $2\sqrt2/3$，故 $I_{\rm WY}=1-2\sqrt2/3$。由式（15.1），$\mathcal F/4=(1/3)^2=1/9$，即 $\mathcal F=4/9$。相应量约为 $Q_{\rm KM}=0.0382$、$I_{\rm WY}=0.0572$、$\mathcal F/4=0.1111$，而平方根信息的两倍约为 $0.1144$。精确的严格次序也直接由定理 15.2 和不交换性保证，不依赖这些近似数。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 用例 15.3，任意 $0<r<1$ 时态正定且与 $\sigma_x$ 不交换。两种信息均正，且
+$$
+\frac{\mathcal F_\rho(A)/4}{I_{\rm WY}(\rho,A)}
+=\frac{r^2}{1-\sqrt{1-r^2}}=1+\sqrt{1-r^2}.
+$$
+$r\downarrow0$ 时比值趋向二，所以任何统一小于二的上界均会被充分小的正 $r$ 违反，即使 $r=0$ 本身因两信息同时为零而不能取比。$r\uparrow1$ 时比值趋向一，故任何统一的下界系数大于一也会被足够接近一但仍严格小于一的 $r$ 违反。两个极端均由正定、非交换的例子逼近。
+
+</div>

@@ -64,6 +64,46 @@
       "title": "第十章　接触约化：先把对称方向送进接触平面"
     },
     {
+      "id": "liouville-domains-collars-and-exact-cobordisms",
+      "file": "11_liouville_domains_collars_and_exact_cobordisms.md",
+      "title": "第十一章　Liouville 领圈、完备化与精确配边"
+    },
+    {
+      "id": "exact-holomorphic-area-and-lagrangian-actions",
+      "file": "12_exact_holomorphic_area_and_lagrangian_actions.md",
+      "title": "第十二章　精确辛形式的面积与 Lagrange 端点作用量"
+    },
+    {
+      "id": "legendrian-knot-framings-and-lagrangian-projection",
+      "file": "13_legendrian_knot_framings_and_lagrangian_projection.md",
+      "title": "第十三章　从平面浸入读出 Legendrian 结的标架"
+    },
+    {
+      "id": "transverse-knots-and-self-linking",
+      "file": "14_transverse_knots_and_self_linking.md",
+      "title": "第十四章　横截结的自链绕：一次推开怎样合并两个整数"
+    },
+    {
+      "id": "convex-surfaces-and-dividing-curves",
+      "file": "15_convex_surfaces_and_dividing_curves.md",
+      "title": "第十五章　在接触流盒里，哪条曲线把曲面分成两侧"
+    },
+    {
+      "id": "fixed-dividing-curves-and-euler-class",
+      "file": "16_fixed_dividing_curves_and_euler_class.md",
+      "title": "第十六章　沿分割线变换特征叶，哪些数据不会动"
+    },
+    {
+      "id": "front-crossings-cusps-and-classical-invariants",
+      "title": "第十七章　一幅前投影里，交叉与尖点各记了什么账",
+      "file": "17_front_crossings_cusps_and_classical_invariants.md"
+    },
+    {
+      "id": "explicit-legendrian-stabilization-and-transverse-numbers",
+      "title": "第十八章　局部加上一对尖点，哪些结的不变量一定改变",
+      "file": "18_explicit_legendrian_stabilization_and_transverse_numbers.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

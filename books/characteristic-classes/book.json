@@ -64,6 +64,56 @@
       "title": "第十章　用陈特征把直和变成加法、张量积变成乘法"
     },
     {
+      "id": "real-projective-bundle-and-stiefel-whitney-classes",
+      "file": "11_real_projective_bundle_and_stiefel_whitney_classes.md",
+      "title": "第十一章　用实射影丛构造高阶 Stiefel–Whitney 类"
+    },
+    {
+      "id": "sphere-bundles-gysin-and-self-intersection",
+      "file": "12_sphere_bundles_gysin_and_self_intersection.md",
+      "title": "第十二章　球丛的 Gysin 正合列与零截面的自交"
+    },
+    {
+      "id": "spin-lifts-and-the-second-stiefel-whitney-class",
+      "file": "13_spin_lifts_and_the_second_stiefel_whitney_class.md",
+      "title": "第十三章　二重覆盖的提升与第二 Stiefel–Whitney 类"
+    },
+    {
+      "id": "spin-c-lifts-and-integral-bockstein-obstruction",
+      "file": "14_spin_c_lifts_and_integral_bockstein_obstruction.md",
+      "title": "第十四章　加一个圆周相位以后，什么时候还有提升障碍"
+    },
+    {
+      "id": "chern-transgression-and-relative-forms",
+      "file": "15_chern_transgression_and_relative_forms.md",
+      "title": "第十五章　两条联络之间的曲率差，怎样沿边界补回来"
+    },
+    {
+      "id": "su2-chern-simons-and-winding",
+      "file": "16_su2_chern_simons_and_winding.md",
+      "title": "第十六章　换一套全局标架，三维积分为什么会变一个整数"
+    },
+    {
+      "id": "projective-fiber-integration-and-segre-classes",
+      "file": "17_projective_fiber_integration_and_segre_classes.md",
+      "title": "第十七章　沿射影纤维积分，为什么读出陈类的倒数"
+    },
+    {
+      "id": "projective-bundles-over-curves-and-chern-numbers",
+      "file": "18_projective_bundles_over_curves_and_chern_numbers.md",
+      "title": "第十八章　射影丛的扭转写进了关系式，为何又在陈数里相消"
+    },
+    {
+      "id": "thom-steenrod-gysin",
+      "file": "19_thom_steenrod_squares_and_gysin.md",
+      "title": "第十九章　Thom 类的 Steenrod 平方与嵌入的 Gysin 映射"
+    },
+    {
+      "id": "wu-classes-diagonal-pairing",
+      "file": "20_wu_classes_diagonal_and_intersection_parity.md",
+      "title": "第二十章　Wu 公式：从对角线读出切丛与自交奇偶"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

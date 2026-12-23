@@ -59,6 +59,56 @@
       "title": "第九章　一只旁接共振腔为什么能挡住一个音"
     },
     {
+      "id": "rectangular-room-modes-and-counting",
+      "file": "10_rectangular_room_modes_and_counting.md",
+      "title": "第十章　矩形房间里，有多少种驻波低于同一个音高"
+    },
+    {
+      "id": "room-mode-forcing-and-observation",
+      "file": "11_room_mode_forcing_and_observation.md",
+      "title": "第十一章　为什么有的房间模态测不到"
+    },
+    {
+      "id": "collocated-antiresonance-and-pole-zero-interlacing",
+      "file": "12_collocated_antiresonance_and_pole_zero_interlacing.md",
+      "title": "第十二章　两处共振之间，为什么能有一个不响的频率"
+    },
+    {
+      "id": "modal-weights-from-zeros-and-spectral-moments",
+      "file": "13_modal_weights_from_zeros_and_spectral_moments.md",
+      "title": "第十三章　只看极点、反共振或矩，能不能把模态权重找回来"
+    },
+    {
+      "id": "mixed-modal-damping-and-passive-admittance",
+      "file": "14_mixed_modal_damping_and_passive_admittance.md",
+      "title": "第十四章　只在一处加阻尼，为什么不能分别衰减每个振型"
+    },
+    {
+      "id": "undamped-subspaces-and-slow-ringdown",
+      "file": "15_undamped_subspaces_and_slow_ringdown.md",
+      "title": "第十五章　停下激励以后，哪种余振始终不会消失"
+    },
+    {
+      "id": "rectangular-room-image-sources-and-wave-kernel",
+      "file": "16_rectangular_room_image_sources_and_wave_kernel.md",
+      "title": "第十六章　矩形硬壁房间的镜像声源与脉冲波核"
+    },
+    {
+      "id": "echo-arrival-counts-and-weighted-time-averages",
+      "file": "17_echo_arrival_counts_and_weighted_time_averages.md",
+      "title": "第十七章　镜像回声的到达计数与加权长时平均"
+    },
+    {
+      "id": "cosine-wall-flux-and-mean-acoustic-free-paths",
+      "file": "18_cosine_wall_flux_and_mean_acoustic_free_paths.md",
+      "title": "第十八章　从房间里看和从墙边看，平均一程为什么不同"
+    },
+    {
+      "id": "reverberation-decay-models-and-spherical-counterexample",
+      "file": "19_reverberation_decay_models_and_spherical_counterexample.md",
+      "title": "第十九章　同样的平均撞墙次数，为什么混响不一定一样长"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -531,3 +531,298 @@ $$
 根不同，故中间的内积只能为零。普通内积下 $K$ 一般不对称，例如 $H_1\ne rH_2$ 时两条非对角项不同；两个线性无关的特征向量不能仅凭根不同就在普通内积下断言正交。矩阵 $D$ 给的是另一个正的内积。
 
 </div>
+
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**9.1** 从 $gH=16$ 得 $c=4$，而 $f>0$ 使传播速度为 $+4$。振幅尺度 $L=4/0.2=20$，故 $y=20$ 时，振幅为岸上的 $e^{-1}$，而能量密度为岸上的 $e^{-2}$。两个比例不同，因为能量是振幅的平方。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**9.2** 模态方程不变，仍给 $A'/A=-fk/\omega$，$(\omega/k)^2=c^2$。当 $y<0$ 向负无穷走时，指数衰减要求 $A'/A>0$，所以 $fk/\omega<0$，也就是 $\omega/k=-\operatorname{sgn}(f)c$。此时 $A(y)=A(0)e^{y/L}$，$L=c/|f|$。改变的是从岸上往海域去的方向，不是物理旋转参数。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**9.3** 把 $\omega/k=-c$、$f>0$ 代入 $A'=-(fk/\omega)A$，得到 $A'=fA/c$，故 $A(y)=A(0)e^{fy/c}$。除非 $A(0)=0$，它随 $y\to\infty$ 增长而非衰减；因此不属于所找的陷岸模态。证明一直用了 $v=0$ 的特殊形状，既不分类有横岸速度的波，也不是对整个海域所有扰动的传播方向定理。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**9.4** 写 $a=A_0 b$，其中 $b\in L^2(\mathbb R)$ 是固定非零形状。由（9.3）积分得 $E=(gc/(2f))A_0^2\|b\|_2^2$。所以固定 $A_0\ne0$ 时总能量为 $f^{-1}$ 阶：旋转越弱，能量铺展得越广。若总能量固定为正数，正好要求 $|A_0|$ 与 $\sqrt f$ 成正比。不能既保持非零岸上振幅又保持有限不变的总能量。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**9.5** 能量密度是 $gA^2 e^{-2y/L}\cos^2(kx-\omega t)$。沿 $y$ 积分给 $L/2$，沿一个空间周期 $[0,\ell]$ 对余弦平方积分给 $\ell/2$，故 $E=gA^2L\ell/4$。沿岸通量密度等于 $\sigma c$ 倍能量密度；对某个固定 $x$ 沿 $y$ 积分再取时间平均，余弦平方平均为 $1/2$，故截面的平均通量为 $\sigma c\,gA^2L/4$。负号若出现，表示沿 $-x$ 的传输，而非负能量。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**10.1** 当 $H_1=H_2=H$ 时，式（8.4）为 $c_\pm^2=gH(1\pm\sqrt r)$。因此 $c_+^2=3gH/2,\ c_-^2=gH/2$，$L_+/L_-=c_+/c_-=\sqrt3$。厚度比 $h_2/h_1=c_\pm^2/(gH)-1$ 分别为 $+1/2,-1/2$。首层厚度设为 $1$，快波的水面和界面幅值是 $3/2,1/2$，慢波是 $1/2,-1/2$。符号反相发生在不同层，而不是两支沿岸传播方向。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**10.2** 由第八章平方速度的迹和行列式，$c_+^2+c_-^2=g(H_1+H_2)$ 而 $c_+^2c_-^2=g^2H_1H_2(1-r)$。于是
+$$
+s_+s_-=\frac{H_2}{H_1}(1-r)-\frac{H_1+H_2}{H_1}+1
+=-\frac{rH_2}{H_1}.
+$$
+因此 $e_+^{\mathsf T}We_-=\rho_1/H_1+(\rho_2/H_2)s_+s_-=(\rho_1-r\rho_2)/H_1=0$。这是按物理权重的正交，在欧氏点积中不必为零。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**10.3** 在 $W$-归一的坐标中，若岸上的幅值绝对值同为 $A\ne0$，每支截面能量为 $c_\nu^2 L_\nu A^2/2=c_\nu^3A^2/(2|f|)$。快比慢为 $(c_+/c_-)^3$。该支能量密度相对岸上是 $e^{-2y/L_\nu}$，所以到 $e^{-1}$ 的距离是 $L_\nu/2$，不是振幅的指数距离 $L_\nu$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**10.4** 令 $\gamma=1-r\to0^+$，第八章的慢根等于
+$$
+c_-^2=\frac{2g\gamma H_1H_2}{H_1+H_2+\sqrt{(H_1+H_2)^2-4\gamma H_1H_2}}
+\sim \frac{g\gamma H_1H_2}{H_1+H_2}.
+$$
+故 $L_-\sim |f|^{-1}\sqrt{g(1-r)H_1H_2/(H_1+H_2)}$。平方速度的和为 $g(H_1+H_2)$，所以 $L_+\to\sqrt{g(H_1+H_2)}/|f|$。若真的取 $r=1$，慢特征值为零，$WB$ 不再正定，不能把 $c_-=0$ 代入（10.3）来得到一个非零速度的慢 Kelvin 波。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**10.5** 两支的水面系数分别为 $1+1/2=3/2$ 与 $1-1/2=1/2$，所以在所取时空截面上
+$$
+\eta(y)=\tfrac32 e^{-y/L_+}-\tfrac32 e^{-y/L_-}.
+$$
+岸上两项相抵，但 $y>0$ 时由于 $L_+>L_-$，第一项衰减更慢，水面大于零。即使只看岸上，高度合计为零也不使两个模态幅值变零；在正定能量下，它们各自的平方贡献为正，加起来不抵消。题中两份振型未归一化，若使用（10.4）算具体能量，必须先用各自的 $W$ 范数换算模态坐标。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** 在动量方程中 $g\nabla\eta=c\nabla b$，而连续方程乘 $g/c$ 后给 $b_t+(gH/c)(u_x+v_y)=0$；$gH/c=c$，于是三式都是 (11.1) 的系数。把 $y=L_E Y$ 及 $k=K/L_E$ 代入，旋转项系数是 $\beta L_E$，横向重力传播和东向波数项分别有 $c/L_E$、$(c/L_E)K$，而时间项为 $\omega_E\Omega$。由 $L_E^2=c/\beta$ 有 $\beta L_E=c/L_E$，这两量又同为 $\omega_E$，故可同时消掉。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** 比例 $e^{-y^2/(2L_E^2)}=1/2$ 给 $|y|=\sqrt{2\log 2}\,L_E$；全半高宽是它的两倍。若 $\beta$ 变为四倍，$L_E=\sqrt{c/\beta}$ 变为一半，两个宽度也都减半。相位速度是 $\omega/k=c$，不随 $\beta$ 改变。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** 等相位 $kx-\omega t=\mathrm{const}$ 给 $dx/dt=\omega/k=c>0$，不要求 $k$ 或 $\omega$ 各自为正。实信号 $\cos(k(x-ct))$ 可写成 $e^{ik(x-ct)}$ 与 $e^{-ik(x-ct)}$ 的半和；负波数分量的频率也反号，所以两者都是同一向东信号的共轭部分，不是加了一支向西波。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 高斯满足 $-V''+Y^2V=V$，故 (11.3) 给 $\Omega^3-2\Omega-1=(\Omega+1)(\Omega^2-\Omega-1)=0$。在本题非例外范围内，去掉 $-1$，得到 $\Omega=(1\pm\sqrt5)/2$。因为 $V'=-YV$，(11.4) 给
+$$
+U=B=\frac{i(\Omega+1)}{\Omega^2-1}YV=\frac{i}{\Omega-1}YV=i\Omega YV,
+$$
+最后一步用 $\Omega(\Omega-1)=1$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 不论 $\beta$ 正负，$v=0$ 都给 $\omega=\pm ck$。若取 $+ck$，$u=b$，南北平衡要求 $b_y=-(\beta/c)y b$；$\beta<0$ 时这在两侧增长。若取 $-ck$，$u=-b$，方程改为 $b_y=(\beta/c)y b$，所以 $b=A e^{-|\beta|y^2/(2c)}$。于是只有西向速度 $-c$ 留下，按 $e^{-1/2}$ 振幅界定义的一侧宽度为 $\sqrt{c/|\beta|}$。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 记 $G=e^{-Y^2/2}$。$A^*(PG)=(-P'+2YP)G$，故 $\phi_1=2YG$，$\phi_2=(4Y^2-2)G$。直接求二阶导后有 $\mathcal H(PG)=(-P''+2YP'+P)G$。代入 $P=2Y$ 得 $6Y G=3\phi_1$；代入 $P=4Y^2-2$ 得 $(20Y^2-10)G=5\phi_2$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 此时 $F(\Omega)=\Omega^3-4\Omega-1$。$F(-2)=-1,F(-1)=2,F(0)=-1$，故前两根各在 $(-2,-1),(-1,0)$。$F(2)=-1,F(3)=14$，第三根在 $(2,3)$。已经有三个不同实根，这三个区间里各恰一个，不需近似其值。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 当 $K^2=1/2$，$\Omega=-K$ 满足 $\Omega^2-K\Omega-1=2K^2-1=0$；二次式另一根为 $2K$，故三次式是 $(\Omega+K)^2(\Omega-2K)$。实际最低 Hermite 两支频率为 $-K$、$2K$，不是三个模态。在 $-K$ 处，$V=a e^{-Y^2/2}$，两个其余轮廓由 $U=B=-iYV/(2K)$ 唯一决定；无可加的衰减齐次解，所以空间只有一维。独立的 Kelvin 模态在 $+K$，并不出现在这个 $n=0$ 三次式的计数里。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 令 $F(\Omega,K)=\Omega^3-(K^2+2n+1)\Omega-K$。在 $(0,0)$，$F_\Omega=-(2n+1)\ne0,F_K=-1$，所以小根的导数是 $-F_K/F_\Omega=-1/(2n+1)$。$F(-\Omega,-K)=-F(\Omega,K)$，而小根由隐函数定理唯一，故 $\Omega(-K)=-\Omega(K)$，偶次系数消失；于是 $\Omega=-K/(2n+1)+O(K^3)$。有量纲 $\omega/k=\omega_E L_E\Omega/K=c\Omega/K$ 限为 $-c/(2n+1)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 写演化为 $U_t=YV-iK B,\ V_t=-YU-B',\ B_t=-iK U-V'$（这里 $t$ 代表无量纲时间）。求 $\int(|U|^2+|V|^2+|B|^2)$ 的导数，将三式分别乘共轭并取两倍实部。$Y$ 项因 $\operatorname{Re}(V\bar U-U\bar V)=0$ 消失；$-iK$ 乘实的 $B\bar U+U\bar B$ 也没有实部。剩余微分项为 $-2\int\partial_Y\operatorname{Re}(B\bar V)\,dY=0$，由衰减消去端点。因此范数恒定。若非零模态含时间因子 $e^{-i\Omega t}$，其平方范数按 $e^{2\,\operatorname{Im}\Omega t}$ 改变，守恒迫使 $\operatorname{Im}\Omega=0$。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 向量 $(2,-1)$ 的平方长度是 $5$，故 $\psi=-3\cos(2x-y)/7$。令 $\theta=2x-y$，则 $\mathbf v=(3\sin\theta/7,6\sin\theta/7)$，其散度是 $(6/7-6/7)\cos\theta=0$。$q$ 对 $x$ 的周期积分为零，所以空间均值为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 对 $\Delta$ 积分分部得 $\langle\Delta\psi\,\psi_x\rangle=-\langle\nabla\psi\cdot\partial_x\nabla\psi\rangle=-\langle\partial_x|\nabla\psi|^2\rangle/2=0$；零阶项等于 $-\lambda\langle\partial_x\psi^2\rangle/2=0$。所以 $\mathcal Z'=\langle q q_t\rangle$ 中的 $-\beta\langle q\psi_x\rangle$ 恰消失。能量中的 $+\beta\langle\psi\psi_x\rangle$ 则直接是一个总导数，不需位涡反演。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 两个波向量平方长度都是 $5$，故 $q=-6\psi$，非线性正好抵消。把初始场中的 $x$ 换成 $x+t/2$ 得
+$$
+\psi(x,y,t)=\cos(x+2y+t/2)+2\sin(2x-y+t).
+$$
+按相位为 $\mathbf m\cdot(x,y)-\omega t$ 的约定，频率分别为 $-1/2$ 和 $-1$，对应同一平移速度 $-1/2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** $q=-(1+\lambda)\cos x-(4+\lambda)\cos(2y)$，因而
+$J(\psi,q)=-2(4+\lambda)\sin x\sin(2y)+2(1+\lambda)\sin x\sin(2y)=-6\sin x\sin(2y)$。由方程 $q_t=6\sin x\sin(2y)$；该乘积是 Laplace 本征值 $-5$ 的函数，故 $\psi_t=-6\sin x\sin(2y)/(5+\lambda)$。每一支单独有 $q$ 正比于 $\psi$，但叠加后比例不同，横向梯度会相互作用。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 两个余弦正交且平方均值均为 $1/2$，于是
+$$
+\mathcal E=\frac14\left(\frac{a^2}{1+\lambda}+\frac{b^2}{4+\lambda}\right),\qquad
+\mathcal Z=\frac14(a^2+b^2).
+$$
+两边之差 $\mathcal Z-(1+\lambda)\mathcal E=3b^2/[4(4+\lambda)]$，故等号当且仅当 $b=0$，包括零场。两积分都守恒，所以此差不会因模式重新分配而改变。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 对 $\phi_m(y)=\sin(m\pi y/L)$、$m=1,2,\ldots$，有 $\phi_m''-\nu\phi_m=-d_m\phi_m$，其中 $d_m=k^2+\lambda+(m\pi/L)^2>0$。方程因而是 $-(U_b-c)d_m+G_b=0$，即 $c=U_b-G_b/d_m$，全是实数。将任意零壁值形状作正弦展开，每个非零系数都须满足此标量式，所以 $G_b\ne0$ 时已列全。若 $G_b=0$，唯一可能的 $c$ 是 $U_b$，但每个非零的光滑零壁值形状都满足方程，代表纯平移，并非增长。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** $G=\beta+\bigl(\lambda+(\pi/L)^2\bigr)A\cos(\pi y/L)$，取值范围为 $[\beta-h,\beta+h]$，其中 $h=(\lambda+(\pi/L)^2)A>0$。同时存在严格正、负值当且仅当 $|\beta|<h$。等号时只在一端出现零，场在其余处同号，不通过必要条件。通过这一条件不保证真的增长。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 此时 $G=\beta-6y$，在 $y_0=\beta/6$ 由正变负，故第一条件通过。但取 $U_*=1+y_0^3$，有 $(U-U_*)G=-6(y-y_0)^2(y^2+yy_0+y_0^2)\le0$。第二条件不通过，因而存在指数增长模式是不可能的。这不需要解模式方程。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** $G=-b+\lambda y$。当 $\lambda L\le b$ 时，$G$ 不为正，排除增长。若 $\lambda L>b$，$G$ 在 $y_0=b/\lambda$ 左负右正。对任意实 $U_*$，若 $U_*<L$，可取 $y>\max\{y_0,U_*,0\}$ 且 $y<L$ 使两个因子都为正；若 $U_*\ge L$，取 $0<y<y_0$ 使二者都为负。故两道符号必要条件都不排除增长，但不能由此断言有增长。此流还满足 $G=\lambda(U-y_0)$，第 14.3 节的波数限制实际给出 $k^2+\lambda+(\pi/L)^2<\lambda$，因此所有波数仍被排除。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** $-U''=(n\pi/L)^2U$，所以 $G=\gamma U$ 且 $\gamma=\lambda+(n\pi/L)^2$。将它代入 (14.3)，相同的 $\lambda$ 消去，剩 $k^2<(n^2-1)(\pi/L)^2$。在 $n=1$ 时没有正的 $k$ 能满足它；在 $n>1$ 时只有 $0<k<\pi\sqrt{n^2-1}/L$ 的正整数波数仍有可能，等号也排除。该界不给出增长存在性。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 两个背景的 Laplace 算子都为零，但 $F(\psi_j^0-\psi_i^0)=F(U_i-U_j)y$，所以 $Q_1=\beta+F(U_1-U_2)$、$Q_2=\beta-F(U_1-U_2)$。当 $\beta=0$ 且 $U_1>U_2$，它们等量异号。梯度来自两层相对高度变化的耦合，不是同一层速度随 $y$ 改变。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** $U=0,\bar U=U_*$，所以两个相速为 $U_*-\beta/s$ 和 $U_*-\beta/(s+2F)$；各乘 $k$ 即是频率。对 $\beta>0$，相对于基本流二者都向负 $x$ 传播，正压波的逆向速度幅值 $\beta/s$ 更大。相速都实，故在这两个独立通道里没有指数增长；两层没有可供这种模式抽取的纵向速度差。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** $s=1$，色散式给 $C^2=-1/3$，取 $C=i/\sqrt3$。因 $k=1$，增长率为 $1/\sqrt3$。矩阵首行给 $z=Cp/U$，取 $p=1$ 得 $z=i/\sqrt3$，代回第二行也成立。比值纯虚，故两个实物理分量的正弦分量相差四分之一个周期，并非同相或 $180^\circ$ 反相。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 固定 $k$ 时，$s=k^2+\ell^2$ 随 $|\ell|$ 增大，而 $(2F-s)/(s+2F)$ 的导数是 $-4F/(s+2F)^2<0$。故最大值在 $\ell=0$（若 $k^2\ge2F$ 则本来没有增长）。再令 $x=k^2/(2F)$，需最大化 $x(1-x)/(1+x)$；唯一的内部极大在 $x=\sqrt 2-1$，故 $k=\sqrt{2F(\sqrt2-1)}$。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 可用的非零纵向波数最小模为 $2\pi/L_x$，横向波数可取 $\ell=0$，所以可用最小的 $s$ 为 $(2\pi/L_x)^2$。若这个数小于 $2F$，直接选对应模态即可；若它不小于 $2F$，所有容许 $s$ 都在增长带外。$k=0$ 时原线性方程的空间耦合项全部消失，并不是可以代替这个纵向波数的增长模式。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 全波数阈值为 $|\beta|/(2F)=1<5/4$。波段根是 $s^2=2\pm\sqrt{4-64/25}=2\pm6/5$，故 $\sqrt{4/5}<s<\sqrt{16/5}$。$s=1$ 落在开区间内，有增长；$s=2$ 位于其上方，无指数增长。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 判别式在这个精确门槛及最佳 $s$ 上为零。第十五章矩阵按首行除以 $s$、次行除以 $s+2F$，可写为 $(CI-H)(p,z)^\mathsf T=0$，其中
+$$
+H=\begin{pmatrix}-\beta/s & U\\
+-(2F-s)U/(s+2F)&-\beta/(s+2F)
+\end{pmatrix}.
+$$
+它有重根 $C_*$，却因 $U\ne0$ 不是标量矩阵。因此 $J=H-C_*I\ne0$ 且 $J^2=0$。在线性时间方程中，对该空间波矢的演化是
+$$
+e^{-ik(\bar U I+H)t}=e^{-ik(\bar U+C_*)t}(I-ik tJ).
+$$
+对不在 $\ker J$ 的初始振幅便有线性增长项；没有正的指数增长率，不能直接升级成有界性结论。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 归一化积分 $\langle\cos^2(kx)\rangle=1/2$，所以 $\langle\varphi_1\partial_x\varphi_2\rangle=abk/2$，从而 $\mathcal E'=F(U_1-U_2)abk/2$。以 $-b\sin(kx)$ 代替第二层，能量变化率改为相反的符号。单有速度差不能保证每一份初扰动都吸收能量，它还取决于两层的相对相位。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 逐层以 $r_i/Q_i$ 乘运输方程，$U_i r_i\partial_x r_i$ 项是周期导数，故该量的导数为 $-\sum_i\langle r_i\partial_x\varphi_i\rangle$。由 $r_i=\Delta\varphi_i+F(\varphi_j-\varphi_i)$，同层项积为零，跨层项相加为 $F\langle\partial_x(\varphi_1\varphi_2)\rangle=0$，所以守恒。两个 $Q_i$ 同号且非零，整体乘共同符号后，各层 $\langle r_i^2\rangle$ 的系数都是固定的正数，从而两层平方平均分别有界。这不能在两梯度异号时直接推出。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** $L_x=2\pi$ 时可以取 $k=1$、$\ell=0$，其 $s=1$ 落在习题 16.1 的增长区间。$L_x=\pi$ 时，所有非零纵向波数的模都不小于 $2$，所以 $s\ge4$，没有可增长的纵向模态。两种情况下两层位涡梯度都异号，因为 $|\beta|<2F|U|$；可见这个条件保证连续平面里能找到某个波数，但不保证指定周期域里有那个波数。
+
+</div>

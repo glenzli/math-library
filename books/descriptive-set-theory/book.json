@@ -59,6 +59,86 @@
       "title": "第九章　不可数解析集里有一整棵二叉分支"
     },
     {
+      "id": "polish-topology-refinement-and-borel-observables",
+      "file": "10_polish_topology_refinement_and_borel_observables.md",
+      "title": "第十章　不改变 Borel 集的 Polish 拓扑细化"
+    },
+    {
+      "id": "standard-borel-spaces-and-cardinality-classification",
+      "file": "11_standard_borel_spaces_and_cardinality_classification.md",
+      "title": "第十一章　标准 Borel 空间与基数分类"
+    },
+    {
+      "id": "analytic-uniformization-by-prefixes",
+      "file": "12_analytic_uniformization_by_prefixes.md",
+      "title": "第十二章　解析关系中怎样为每个参数选一份见证"
+    },
+    {
+      "id": "closed-valued-measurable-selection",
+      "file": "13_closed_valued_measurable_selection.md",
+      "title": "第十三章　从可测的命中测试，构造一列稠密选择"
+    },
+    {
+      "id": "borel-reducibility-and-tail-nonsmoothness",
+      "file": "14_borel_reducibility_and_tail_nonsmoothness.md",
+      "title": "第十四章　尾部相同的二元序列，为什么没有 Borel 编号"
+    },
+    {
+      "id": "countable-translation-quotients-and-lacunary-reduction",
+      "file": "15_countable_translation_quotients_and_lacunary_reduction.md",
+      "title": "第十五章　用模整数记余数，为什么不能同样处理模有理数"
+    },
+    {
+      "id": "kuratowski-ulam-and-borel-category-quantifiers",
+      "file": "16_kuratowski_ulam_and_borel_category_quantifiers.md",
+      "title": "第十六章　从每条典型截面读出整个乘积空间"
+    },
+    {
+      "id": "mycielski-fusion-and-independent-perfect-sets",
+      "file": "17_mycielski_fusion_and_independent_perfect_sets.md",
+      "title": "第十七章　让每条分支都避开一列坏关系"
+    },
+    {
+      "id": "borel-coloring-and-orbit-markers",
+      "file": "18_borel_coloring_and_orbit_markers.md",
+      "title": "第十八章　不能逐轨道选起点时，怎样用 Borel 标记着色"
+    },
+    {
+      "id": "nested-markers-and-hyperfinite-orbits",
+      "file": "19_nested_markers_and_hyperfinite_orbits.md",
+      "title": "第十九章　让标记逐层退去：整数轨道的超有限性"
+    },
+    {
+      "id": "transfinite-borel-hierarchy-and-universal-diagonalization",
+      "file": "20_transfinite_borel_hierarchy_and_universal_diagonalization.md",
+      "title": "第二十章　可数次并补怎样跨过所有有限层"
+    },
+    {
+      "id": "continuous-reductions-and-complete-borel-tests",
+      "file": "21_continuous_reductions_and_complete_borel_tests.md",
+      "title": "第二十一章　用同一个简单测试，承接整层 Borel 集"
+    },
+    {
+      "id": "analytic-sets-and-universal-measurability",
+      "file": "22_analytic_sets_and_universal_measurability.md",
+      "title": "第二十二章　解析集为何对每个有限 Borel 测度都可测"
+    },
+    {
+      "id": "compact-witnesses-and-lusin-for-analytic-relations",
+      "file": "23_compact_witnesses_and_lusin_for_analytic_relations.md",
+      "title": "第二十三章　把几乎全部见证放进一张紧图"
+    },
+    {
+      "id": "open-games-and-transfinite-winning-ranks",
+      "file": "24_open_games_and_transfinite_winning_ranks.md",
+      "title": "第二十四章　胜负由有限前缀决定，为什么反推仍可能走到超限步"
+    },
+    {
+      "id": "banach-mazur-games-and-baire-category",
+      "file": "25_banach_mazur_games_and_baire_category.md",
+      "title": "第二十五章　把开集越套越小，胜负为何由稀疏集决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

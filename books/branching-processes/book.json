@@ -59,6 +59,76 @@
       "title": "第九章　所有树枝共用同一轮环境，为什么要平均对数"
     },
     {
+      "id": "multitype-perron-martingale",
+      "file": "10_multitype_perron_martingale.md",
+      "title": "第十章　给不同类别合适的权重，才能看清增长"
+    },
+    {
+      "id": "multitype-population-composition",
+      "file": "11_multitype_population_composition.md",
+      "title": "第十一章　分枝越长越大，各颜色会稳定在什么比例"
+    },
+    {
+      "id": "supercritical-spine-and-l-log-l-sufficiency",
+      "file": "12_supercritical_spine_and_l_log_l_sufficiency.md",
+      "title": "第十二章　子代方差无限，归一化增长还能保住均值吗"
+    },
+    {
+      "id": "l-log-l-necessity-and-truncated-growth",
+      "file": "13_l_log_l_necessity_and_truncated_growth.md",
+      "title": "第十三章　归一化比例消失了，家系也一定长不大吗"
+    },
+    {
+      "id": "near-critical-branching-fixed-time-limits",
+      "file": "14_near_critical_branching_fixed_time_limits.md",
+      "title": "第十四章　每代只偏离临界一点，许多代之后会怎样"
+    },
+    {
+      "id": "branching-immigration-gamma-and-stationary-limits",
+      "file": "15_branching_immigration_gamma_and_stationary_limits.md",
+      "title": "第十五章　持续加入的新家族，为什么会形成 Gamma 极限"
+    },
+    {
+      "id": "critical-survival-under-regular-variation",
+      "file": "16_critical_survival_under_regular_variation.md",
+      "title": "第十六章　临界家系的存活率，怎样读出慢变尾部"
+    },
+    {
+      "id": "slack-conditional-scaling-limits",
+      "file": "17_slack_conditional_scaling_limits.md",
+      "title": "第十七章　只看活到这一代的家系，尾部还留下什么"
+    },
+    {
+      "id": "branching-random-walk-many-to-one-and-martingales",
+      "file": "18_branching_random_walk_many_to_one_and_martingales.md",
+      "title": "第十八章　在随机树上走很多条路，怎样只算一条路"
+    },
+    {
+      "id": "extremal-branching-speed-via-good-blocks",
+      "file": "19_extremal_branching_speed_via_good_blocks.md",
+      "title": "第十九章　用可延续的分支块求最右顶点速度"
+    },
+    {
+      "id": "uniform-plane-tree-contours-and-dyck-bridges",
+      "file": "20_uniform_plane_tree_contours_and_dyck_bridges.md",
+      "title": "第二十章　沿着一棵均匀平面树走一圈，高度会停在哪里"
+    },
+    {
+      "id": "cyclic-bridge-to-brownian-excursion",
+      "file": "21_cyclic_bridge_to_brownian_excursion.md",
+      "title": "第二十一章　从桥的最低处切开，怎样得到一棵大树的整段轮廓"
+    },
+    {
+      "id": "many-to-two-and-pair-ancestry",
+      "file": "22_many_to_two_and_pair_ancestry.md",
+      "title": "第二十二章　两条路有同一段祖先，不能各自重走"
+    },
+    {
+      "id": "tilted-pairs-and-cross-martingale-moments",
+      "file": "23_tilted_pairs_and_cross_martingale_moments.md",
+      "title": "第二十三章　两条路径各有偏好，共同行走的一段会被看重多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

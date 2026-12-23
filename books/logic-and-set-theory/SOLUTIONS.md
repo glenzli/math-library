@@ -932,3 +932,426 @@ $$
 **解 16.5。** 在 $V_1=\{\varnothing\}$ 取 $a=\varnothing$。限制到 $V_1$ 后，没有不同于 $a$ 的元素，故否定存在式为真；在全体集合中，$\{\varnothing\}$ 就是一份不同于 $a$ 的见证，所以原公式为假。若只看原始公式的最外形状，它是一个否定，没有任何表面存在式需要检验；于是错误地放过了 $V_1$。对子公式封闭后，$\exists z(z\ne a)$ 被单独列入存在式的见证检查。选层时必须把至少一份不同于 $a$ 的元素保留下来，这样否定步骤才能继承内层真假，从而修复问题。
 
 </div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**练习 17.1 解答。** 记 $a=\varnothing$、$b=\{a\}$。逐层得
+$$
+L_0=a,\qquad L_1=b,\qquad L_2=\{a,b\},\qquad
+L_3=\{a,b,\{b\},\{a,b\}\}.
+$$
+最后一层是在 $L_2$ 上取可定义子集，四个子集分别由 $z\ne z$、$z=a$、$z=b$、$z=z$ 给出。其中 $a,b$ 已是 $L_2$ 的元素，故作参数合法。$L_3$ 不只是把有限序数 $0,1,2$ 放起来：$\{b\}$ 还有一个非序数的形状。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**练习 17.2 解答。** $M$ 只有成员 $b=\{\varnothing\}$，所以仅有两个子集。矛盾式定义 $\varnothing$，恒真式定义 $M$，因此 $\operatorname{Def}(M)=\{\varnothing,M\}$。可是 $b$ 不是这两个集合中的任何一个，所以 $b\in M\setminus\operatorname{Def}(M)$。更直接地，$\varnothing\in b$ 但 $\varnothing\notin M$，故 $b$ 甚至不是 $M$ 的子集。定理 17.1 用过 $a=\{z\in M:z\in a\}$，这里若取 $a=b$，等式右边只得到空集。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**练习 17.3 解答。** 定理 17.1 给出 $L_\alpha\cap\operatorname{Ord}=\alpha$，而 $\alpha\notin\alpha$，故 $\alpha\notin L_\alpha$。同一定理在后继指标上给 $L_{\alpha+1}\cap\operatorname{Ord}=\alpha+1$，其中有 $\alpha$。因各层递增，$\alpha$ 首次出现于 $L_{\alpha+1}$。另一方面，$L_\alpha$ 自身是 $L_\alpha$ 中恒真式所选出的全域，即属 $L_{\alpha+1}$，零层也满足约定。正则公理排除 $L_\alpha\in L_\alpha$，所以它同样不能在更早层出现。这一次用的是全域的定义与正则公理，而不是把 $L_\alpha$ 当成一个序数。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**练习 17.4 解答。** 用正文的有界序数公式要求 $z$ 是序数，再加上一个存在量词要求有集合 $P$ 满足
+$$
+\begin{gathered}
+\forall u\in P\ \exists r\in z\ \exists s\in z\
+(r\ne s\land r\in u\land s\in u
+\land\forall w\in u\, (w=r\lor w=s)),\\
+\forall r\in z\ \exists!u\in P\ (r\in u).
+\end{gathered}
+$$
+这正是一份把 $z$ 分成二元组的划分。$z=0$ 时取 $P=\varnothing$；$z$ 为任意正偶数时可将相邻的两个元素配为一组，所得划分全由遗传有限集组成，本身也在 $L_\omega$ 里。反之，有限集合若被分成二元块，元素数必为偶数。$L_\omega$ 内的序数都有限，且外层存在有效的偶数划分时见证确实在 $L_\omega$ 内，所以这条公式恰好定义偶数有限序数的集合。它属于 $L_{\omega+1}$，却因自身无限而不在遗传有限集的 $L_\omega$ 中。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**练习 17.5 解答。** 对 $n\ge2$，单元素集合 $\{n\}$ 不是序数，因为它含 $n$ 却不含 $n$ 的成员 $0$，不传递。因此这些单点与基底 $\omega$ 不重合。$M_S$ 传递：来自 $\omega$ 的元素的成员仍在 $\omega$，而 $\{n\}$ 的唯一成员 $n$ 已在 $\omega$ 中。且所有这些集合都是遗传有限集，故 $M_S\subseteq L_\omega$。
+
+由命题 17.2，$\operatorname{Def}(L_\omega)$ 有一份可数枚举 $D_0,D_1,\ldots$。令
+$$
+S=\{j+2:j\in\omega,\ \{j+2\}\notin D_j\}.
+$$
+那么在元素 $\{j+2\}$ 的归属上，$M_S$ 与 $D_j$ 必不同，所以 $M_S\notin\operatorname{Def}(L_\omega)$。但 $M_S\in\operatorname{Def}(M_S)$，由恒真式取本结构全域。这样两个传递集合有 $M_S\subseteq L_\omega$，其可定义子集却没有同向包含关系。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**练习 18.1 解答。** 在 $\{0,\ldots,n-1\}$ 上用通常顺序的反序。每层均有限，故其反序仍是良序；加入 $n$ 后，老元素的相对次序不变，但新添的 $n$ 排在所有老元素之前。关系之并就是 $\omega$ 上的反序，没有最小元：$j+1$ 总在 $j$ 之前。正文在极限层从某一相交小层取最小候选，还要保证小层外的元素都排在它后面；仅有相对次序不变并不足以保证这个比较。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**练习 18.2 解答。** 记 $a=\varnothing$、$b=\{a\}$，则 $L_2=\{a,b\}$，两个新成员是 $c=\{b\}$ 和 $d=\{a,b\}$。在 $L_2$ 内，$\exists u\,(u\in z)$ 只选出非空的 $b$，故定义 $c$；$z=z$ 选出全域，故定义 $d$。可将前一公式排为整个编号表的第一项，使 $c$ 有最小可能的编号；也可令后一公式第一，改由 $d$ 有最小可能的编号。两者互换相对次序，但在两份构造里，后继步都先放完 $L_2$，再放 $c,d$，所以初段性质不受影响。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**练习 18.3 解答。** 仍记 $a=\varnothing$、$b=\{a\}$。对 $\{b\}$，树根标签取 $(2,z=y)$，有一个参数 $y$；唯一子节点取 $(1,z=z)$，无参数。先在 $L_1=\{a\}$ 中解释子节点的恒真公式，得到全域 $\{a\}=b$。在 $L_2=\{a,b\}$ 中用 $y=b$ 解释根公式，得 $\{b\}$。对 $\{a,b\}$，一棵只有根的树便够了：标签取 $(2,z=z)$，在 $L_2$ 内解释，直接得全域 $\{a,b\}$。两棵树的根标签第一坐标都是 $2$，所定义的集合则在 $L_3$ 首次出现。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**练习 18.4 解答。** $\omega+\omega$ 由两个自然数序列组成，用第一段的 $n$ 编为 $2n$、第二段的 $n$ 编为 $2n+1$ 即得可数性；额外加入一个元素仍可数。故由 (18.1)，$L_{\omega+\omega}$ 和 $L_{\omega+\omega+1}$ 都是可数无限的。两层仍不同：$\omega+\omega$ 是第二层新收入的序数，在第一层不出现。若 $\gamma$ 不可数，$\gamma\subseteq L_\gamma$。倘若 $L_\gamma$ 有一份自然数枚举，给每个 $\delta<\gamma$ 取它出现的最早编号，就将 $\gamma$ 单射到 $\omega$，与不可数性矛盾。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**练习 18.5 解答。** 对序数 $\delta$，上章已经说明 $b(\delta)=\delta$。若 $\delta<\gamma$，则在 $\gamma$ 首次出现的那一步，$\delta$ 已是旧成员，必排在 $\gamma$ 之前，所以限制到序数的顺序未改变。
+
+$L_\omega$ 中每个元素都在某个有限层，各有限层是较大层的初段，故任一元素只有有限个前驱。这个无限良序的序型恰是 $\omega$：若更长，编号为 $\omega$ 的项会有无限个前驱。另一方面，对每个自然数 $n$，集合 $\{j\in\omega:n\le j\}$ 在 $L_\omega$ 内可用“$z$ 是序数，且 $z=n$ 或 $n\in z$”和参数 $n$ 定义。它们都是无限集合，互不相同，且都不在 $L_\omega$ 中。故 $L_{\omega+1}\setminus L_\omega$ 作为良序的尾段至少有序型 $\omega$，其前方已有序型 $\omega$ 的初段，总序型至少 $\omega+\omega$。这并不与两个基数相同矛盾，基数不记录这些先后约束。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1 题解。** $\omega$ 有自然数共尾集；$\omega^2$ 有 $\omega\cdot n$（$n<\omega$）共尾；$\omega_1+\omega$ 有 $\omega_1+n$ 共尾。三个都是非零极限序数，有限集不能共尾，所以三者共尾性均为 $\omega$。$\omega_1$ 的可数子集均有可数上确界，因此共尾性为 $\omega_1$。$\omega_1+1$ 则由单元素 $\omega_1$ 共尾，故为一。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2 题解。** $C_n$ 是非零极限序数的 club 与尾段 $\{\alpha:\alpha\ge\omega\cdot n\}$ 的交；超越任意下界可加 $\omega$，而极限点仍为不小于该下界的极限序数。普通交由所有不小于 $\sup_n\omega\cdot n=\omega^2$ 的极限序数组成。所有 $T_i$ 的普通交是空，因为对任意 $\alpha$ 可取 $i=\alpha$；而对角交是整个 $\omega_1$，因为当 $i<\alpha$ 时 $\alpha\in T_i$ 已由定义立刻成立。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3 题解。** $\omega\cdot\xi$ 对 $\xi<\omega_1$ 都可数，且 $\omega\cdot\xi\ge\xi$，所以这些值无界。若 $\alpha<\omega_1$ 是取值集合的非零极限点，取在 $\alpha$ 以下共尾的一列这类值，指标 $\xi_j$ 可选严格递增，因 $\alpha$ 可数只须取可数项。其指标上确界 $\eta$ 可数，是极限；右侧极限连续性给 $\omega\cdot\eta=\sup_j(\omega\cdot\xi_j)=\alpha$，故取值集合闭。这一步若没有连续性，只能得到 $\alpha$ 是某个上确界，不能保证还在取值中。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4 题解。** 取偶数编号的 $\{\aleph_{2n}:n<\omega\}$ 和奇数编号的 $\{\aleph_{2n+1}:n<\omega\}$。两者无界于 $\aleph_\omega$，因其唯一可能来自无限项的上确界是 $\aleph_\omega$ 本身，在域外；任一 $\delta<\aleph_\omega$ 下只有有限多这些项，不产生新的非零极限点。因此两者各闭却无交。$\operatorname{cf}(\aleph_\omega)=\omega<\aleph_\omega$，定理所需的正则性不满足。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5 题解。** $\alpha=0$ 无须符合任何 $i<0$ 的条件，所以属于对角交。若 $\alpha=\beta+1$，取 $i=\beta$，则 $i+\omega>\alpha$，故排除。若 $\alpha$ 非零极限，任取 $i<\alpha$，由于 $\alpha$ 不可能等于从 $i$ 起的有限后继，所有 $i+n<\alpha$，所以 $i+\omega=\sup_n(i+n)\le\alpha$。故对角交恰是零与所有非零极限序数。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 题解。** 对任意 club $D$，$C\cap D$ 仍是 club，故有 $\alpha\in S\cap(C\cap D)$；于是 $S\cap C$ 与每个 $D$ 相交而驻。取 $C$ 为任意指定下界以上的尾段，得到任意尾部的结论。这并未要求两个一般驻集的交仍驻，关键在其中一方是 club。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 题解。** $\omega,\omega_1$ 是小于 $\omega_2$ 的无限正则基数，所以命题 20.1 分别给出驻性。任何序数的共尾性唯一，故两个集合没有公共点。由此可见，「两者都与每个 club 相交」不意味着它们在同一 club 里能选到同一个相交点，也不意味着一个驻集可以拿来作另一个的 club 测试。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 题解。** 若压低函数单射，每个非空纤维只有一点，不可能驻（点上面的 club 尾段避开它）。Fodor 却要求有一个驻纤维，所以不存在。反过来，在后继序数的集合上取 $f(\beta+1)=\beta$，它压低且单射。该域虽无界，却被非零极限序数的 club 完全避开，所以没有矛盾。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 题解。** 每个 $S_i$ 都可用某个 $C_i$ club 避开。对角交仍是 club，且任一在其中的 $\alpha$ 对每个 $i<\alpha$ 都在 $C_i$，故不可能同时在任何这样的 $S_i$ 中。于是对角并非驻。取 $S_i=\{i+1\}$，每个单点非驻，对角并却恰包含所有后继序数，从而无界。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 题解。** $S$ 是 club 也驻；把定理 20.3 用在 $\lambda=\omega$、$\kappa=\omega_1$，得 $S=\bigsqcup_{\xi<\omega_1}S_\xi$，每份驻。给任意非零 $\nu\le\omega_1$，选满射 $f:\omega_1\to\nu$，把所有 $f(\xi)=j$ 的 $S_\xi$ 合在一起作为第 $j$ 份。每份至少含一个驻集，故仍驻；满射加上合并全部指标保证不漏点，而不是只拿出 $\nu$ 份后把余下点留在外面。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解答。** 对任意非空有限条件 $p$，取 $n=1+\max\operatorname{dom}(p)$，用 0 填满 $\{0,\ldots,n-1\}$ 中尚未指定的位；空条件本身也在子偏序内。所以子偏序 $Q$ 稠密。若 $H$ 在 $Q$ 泛型，取 $G=\{p\in\mathbb P:\exists t\in H,\ t\le p\}$，有向性与向弱闭合由 $H$ 得到。对任一旧稠密集 $D\subseteq\mathbb P$，集合 $D'=\{t\in Q:\exists p\in D,\ t\le p\}$ 在 $Q$ 稠密，因可先加强到 $D$，再加强成初始片段。$D'\in M$，故 $H$ 遇到它，对应的 $p$ 进入 $G$。不必也不能假定 $D\cap Q$ 本身一定稠密。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解答。** 设 $s$ 长度为 $\ell$。对每个 $N$，令 $D_N$ 由已经在某段位置 $m,m+1,\ldots,m+\ell-1$（$m\ge N$）写好 $s$ 的有限条件组成。这是旧模型中的集合，且给定任意有限条件总能把整段选在它的定义域之后，于是无冲突地延长到 $D_N$。泛型滤子遇到每个 $D_N$，合并得到的序列因此在任意靠后处都能读到一个完整的 $s$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解答。** 令 $D$ 由那些已经包含一个不在 $T$ 中的初始字符串的条件组成。它属于 $M$，且任给条件，先填成为一条初始字符串，再按假设延长到一个不在 $T$ 的字符串，因此 $D$ 稠密。泛型的合并序列延长 $D$ 中被遇到的条件，故至少有一个初始字符串不在 $T$。而无限支要求每个初始字符串都在树中，结论不依赖自然数编码以外的数据。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解答。** 若 $F$ 是乘积滤子，投影在第一坐标向弱闭合：给 $(p,q)\in F$ 与 $p\le p'$，则 $(p',q)$ 更弱，仍在 $F$；有向性从任取两份见证的共同加强得到。若 $D$ 在第一份偏序中稠密，$D\times\mathbb P$ 在乘积中稠密且属于 $M$，所以投影遇到 $D$。第二坐标同理。对重复对 $(c,c)$，在乘积中取旧稠密集：某个共同定义的坐标两份值不同。给定两份有限条件，在两定义域之外取同一新坐标分别填 0、1 即可延长到它；然而同一序列的两份有限片段绝不能满足它。故两个坐标分别泛型并不蕴含这对数据联合泛型。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解答。** 从命题 21.1 的下降链取该初始条件为 $p_0$，合并其泛型滤子即得到延长 $p_0$ 的 Cohen 序列，故它落在指定的柱集。反过来，每个非空柱集 $[p]$ 也含一个旧模型里的序列：保留 $p$ 的位，所有其他位填 0。该序列可由 $p$ 在传递模型中定义，故不是 Cohen 序列。于是泛型集合虽然每个柱集都遇到，却没有任何一个非空柱集完全包含在其中；作为非空集合它不是开集。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**练习 22.1 解答。** 若 $p(n)=1$，则 $(\check n,p)\in\dot c$。任一 $q\le p$ 都迫使 $\check n=\check n$，故它用这一项作 (22.2) 的见证。这里的自等可由定义递归核对：对每个更低的 $\check m$，其自等在所有条件下成立；用 $(\check m,1_{\mathbb P})$ 即验证检验 $\check n\subseteq\check n$ 中的各项成员关系。若 $p(n)=0$，保留该位；若尚未定义该位，则加强到填 0 的 $q\le p$。取含 $q$ 的泛型滤子，它也含 $p$，但 $n\notin\dot c^G$。由原子真值引理的正确性，$p$ 不可能迫使该成员关系。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**练习 22.2 解答。** 对任意 $r_0\le p$，先用题给稠密性取得 $q\le r_0$ 且 $q\Vdash\tau\in\sigma$。再用 $q$ 迫使成员关系的定义，式 (22.2) 相应见证集在 $q$ 以下稠密，取一个 $u\le q$ 和一份见证 $(\rho_0,r)\in\sigma$，使 $u\le r$ 且 $u\Vdash\tau=\rho_0$。这样 $u$ 也属于 $p$ 的见证集并且 $u\le r_0$。由于 $r_0$ 任意，$p$ 的见证集稠密，故 $p\Vdash\tau\in\sigma$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**练习 22.3 解答。** $\check0$ 是空名称，所以任何条件都迫使 $\check0=\check0$（两个包含条件皆为空）。因此任何条件都迫使 $\check0\in\check{\{0\}}$，直接用唯一一项 $(\check0,1_{\mathbb P})$ 即可。检查 $\tau\subseteq\check{\{0\}}$ 时，两个待查子名称都是 $\check0$，故空条件已迫使包含。反方向只要检查 $\check0\in\tau$：从任意条件都可加强到一条决定第 0 位的条件 $u$，它强于 $p_0$ 或 $p_1$，以对应项 $(\check0,p_i)$ 作为 (22.2) 的见证。因此空条件已经迫使此成员关系，也就迫使反向包含。合起来得到所求等号；要求的是见证集稠密，不要求选择某一个固定的 $p_i$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**练习 22.4 解答。** 取 $\dot G=\{(\check p,p):p\in\mathbb P\}$，由旧模型内的名称递归和替代可知 $\dot G\in M$。取值时每个 $\check p$ 给 $p$，它被纳入当且仅当配对条件 $p$ 在滤子里，故 $\dot G^G=G$。这证明 $G$ 在扩展中。若在 Cohen 情形有 $G\in M$，联合公理和传递性就给 $\bigcup G\in M$，与上一章的新序列结论矛盾。旧模型知道名称的清单，却不包含哪份滤子实际被选到了。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**练习 22.5 解答。** 取 $\tau=\{(\check{\{0\}},p_1)\}$。$\check0$ 的名称秩是 0、$\check{\{0\}}$ 的名称秩是 1，因此 $\rho(\tau)=2$。若 $p_1\in G$，唯一子名称被选入，$\tau^G=\{\{0\}\}$，普通集合秩为 2。若 $p_0\in G$，它与 $p_1$ 不相容，所以 $p_1\notin G$，这份名称取值为空集，秩为 0。名称秩不看将来哪些条件被滤子选中，因此两种取值都由同一个秩上界控制。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**练习 23.1 解答。** 若对每份名称 $\tau$ 都有 $p\Vdash\varphi(\tau)$，则其下所有条件都迫使相应实例，故没有 $q\le p$ 能迫使某份实例的否定。这样没有任何 $q\le p$ 能迫使 $\exists x\,\neg\varphi(x)$：若能，至少会在 $q$ 以下找到带否定见证的加强，与前述矛盾。因此 $p$ 迫使全称。反之，若某个 $\tau$ 有 $p\nVdash\varphi(\tau)$，稠密判据给 $q\le p$，其下没有迫使该实例的条件，即 $q\Vdash\neg\varphi(\tau)$。用固定见证 $\tau$，$q$ 已迫使 $\exists x\,\neg\varphi(x)$，故 $p$ 不能迫使全称。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**练习 23.2 解答。** 在每个泛型扩展里，$0$ 或在所取的自然数子集中，或不在其中，故由 (23.3)，空条件迫使所写析取。令 $p_i=\{(0,i)\}$（$i=0,1$）；含 $p_1$ 的泛型中 $0$ 在子集里，含 $p_0$ 的泛型中不在，而两类泛型都可分别从相应初始条件构造。因此 $p_1$ 迫使正项、$p_0$ 迫使否定项，而空条件两项都不迫使。析取是真的，与旧条件尚未决定哪一支，并不冲突。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**练习 23.3 解答。** 所求名称可取 $\tau=\{(\check 0,p_1)\}$。含 $p_0$ 的泛型不含 $p_1$，取值为空集即 0；含 $p_1$ 的泛型取值 $\{0\}$ 即 1。选择的谓词可写为
+$$
+(0\notin\dot c\land x=\check0)\ \lor\ (0\in\dot c\land x=\check1).
+$$
+决定第 0 位的条件稠密，故每个泛型都遇到这两条之一，取 $\tau$ 正好给所要求的值。若固定旧整数 $n$，在第一支为了满足谓词须 $n=0$，第二支须 $n=1$，没有共同选择。最大原则选择的是一个名称，不是同样的旧整数。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**练习 23.4 解答。** 对每个 $n$，能在某个 $k>n$ 处填 1 的条件稠密：在有限定义域之外选新位即可。这个集合在 $M$ 中，任一泛型皆遇到它，因此其扩展中对每个 $n$ 都有这样的 $k$；由 (23.3) 空条件迫使该断言。反过来，任取固定的旧 $k>n$，初始条件 $\{(k,0)\}$ 可延伸到泛型，且使 $k\notin\dot c^G$。所以没有这个固定 $k$ 由空条件保证。最大原则对固定 $n$ 给的是 $k$ 的名称，例如表示在扩展中找到的最小后继 1 位，名字可以依所遇的分支取不同值。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**练习 23.5 解答。** 若 $p$ 迫使析取，任取 $q\le p$，从 $q$ 出发造一个外部泛型。其扩展中至少一支为真，由真值引理在这个滤子中找一条迫使该支的条件，再与 $q$ 共同加强，就在 $q$ 以下找到迫使某支的条件。故这样的条件稠密。反之，若该集合在 $p$ 以下稠密，每个含 $p$ 的泛型都会遇到其中一条，相关分支在扩展中为真。用 (23.3) 即得 $p$ 迫使析取。只知道有一个加强迫使一支时，泛型可能走另一条不相容支，完全不遇到该加强。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**练习 24.1 解答。** 可取名称 $\dot u=\{(\check0,p_0),(\check1,1_{\mathbb P}),(\check2,p_1)\}$。按并集的一般构造，0 的条目只在 $p_0$ 及它的加强下出现，2 只在 $p_1$ 及它的加强下出现，1 在任一支都出现；重写成 $\dot u$ 并不改取值。泛型必决定第 0 位，所以当 $p_0\in G$ 时 $\dot u^G=\{0,1\}$，当 $p_1\in G$ 时 $\dot u^G=\{1,2\}$。用分离公式 $x=\check1$ 保留条目 (24.1) 后，在两种情形均取值为 $\{1\}$，也可用 $\check{\{1\}}$ 作为这个结果的更短名称。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**练习 24.2 解答。** $\check\omega$ 的条目是 $(\check n,1_{\mathbb P})$，所以 $B_{\check\omega}=\{(\check n,q):n\in\omega,\ q\in\mathbb P\}$。用以前的 $\dot c=\{(\check n,q):q(n)=1\}$，它正是属于 $M$ 的一个 $B_{\check\omega}$ 子集。于是幂集名称中包含 $(\dot c,1_{\mathbb P})$，取值的幂集中自然有新的子集 $\dot c^G$。任何旧模型中的 $\omega$ 子集仍在扩展里并仍是它的子集，但 $\dot c^G\notin M$，故 $\mathcal P(\omega)^M\subsetneq\mathcal P(\omega)^{M[G]}$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**练习 24.3 解答。** 任意大的 1 由泛型性保证，所以对每个 $n$，有唯一严格大于 $n$ 的最小见证 $k$。在扩展中对此定义用替代（将结果取为有序对 $(n,k)$），得到图。还可在旧模型中直接取名称
+$$
+\{(\check{\langle n,k\rangle},p):
+ n<k,\ p(k)=1,\ \text{且对所有 }n<i<k\text{ 有 }p(i)=0\}.
+$$
+被选中的有限条件保证 $k$ 的确是最早位置。反过来，若序列的最早位置是 $k$，这些要求只涉及有限个位，合并序列的相应有限片段属于泛型滤子，故该有序对一定被读出。两种构造得到同一个集合。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**练习 24.4 解答。** 索引为 $0,1,2$。若 $p_0\in G$，索引 0 和 1 都给 $7$，索引 2 没有定义；得到从 $\{0,1\}$ 向 $\{7\}$ 的满函数，$7$ 最早出现在 0。若 $p_1\in G$，索引 0 没有定义，1 给 $7$、2 给 $9$；得到从 $\{1,2\}$ 向 $\{7,9\}$ 的满函数，最早索引分别是 1、2。保证良序时，关注的是每个值在已进入的名称索引中的第一次出现，而不是假定原有索引全部进入，也不是假定不存在重复值。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**练习 24.5 解答。** 设扩展中的满函数为 $f:\omega\to\lambda$。对每个 $\alpha<\lambda$ 取最小的 $n$ 满足 $f(n)=\alpha$，这个数存在并唯一。用已经验证的替代形成所得函数 $\lambda\to\omega$；不同的 $\alpha$ 不可能从同一个 $n$ 读出，所以它是单射。$\lambda$ 仍是原来的那份序数，成员和次序均未更动；新的是旧模型里没有的函数，因此它在扩展中可以变为可数。不添新序数并不限制新增函数对序数大小的比较。
+
+</div>
+
+## 第二十五章
+
+[返回章末习题](25_ccc_preservation_and_many_cohen_reals.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**练习 25.1 解答。** 在 $M$ 中固定一个从 $\mathbb P$ 到 $\omega$ 的单射（若 $\mathbb P$ 有限，同样可以取）。将它限制到任意旧反链，仍是单射，所以旧反链至多可数，满足 ccc。若扩展有满射 $\omega\to\omega_1^M$，取其名称和迫使满射的条件。逐坐标限制引理把值域放进一个在 $M$ 中可数的并集：对每个自然数取一份旧可数集，在 $M$ 中作可数并。它不能覆盖旧的 $\omega_1^M$；遗漏的序数在扩展里没有消失，故新满射不可能存在。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**练习 25.2 解答。** 在 $M$ 中固定 $\alpha\in I$，对每条 $b\in(2^\omega)^M$ 取以 $\{\alpha\}\times\omega$ 为定义域的条件 $p_b$，令 $p_b(\alpha,n)=b(n)$。若 $b\ne b'$，至少一个 $n$ 上的值不同，因此 $p_b,p_{b'}$ 没有共同延长。这给出一条旧反链，且在 $M$ 中由康托定理不可数。这里所有支撑都是同一个可数集；「每个固定支撑只有有限种赋值」已经失败，甚至不必等到找出不同支撑的 Δ 系统。即使将共同定义域视为根，根上也可能有不可数种赋值，不能再靠有限分组得到共同赋值。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**练习 25.3 解答。** 取 $f$ 的名称和泛型中一个迫使其定义域为 $\omega$、值取在 $\lambda$ 的条件。引理 25.1 给出 $M$ 内整族可数集 $(B_n)_{n<\omega}$。在 $M$ 中取并集 $B$；选择公理使这个并集可数，式（25.1）给出 $f(n)\in B$。但值域约束不决定顺序：单枚 Cohen 实数对应的二值列从一开始就取值于旧集合 $\{0,1\}$。若整列属于 $M$，在那里用分离抽出取值为 1 的位置，就会得到旧实数，与 Cohen 实数的新性矛盾。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**练习 25.4 解答。** 若有共尾列，先取它的名称与迫使其为 $\lambda$ 中共尾列的条件。以该条件应用逐坐标限制，取旧可数集 $B=\bigcup_{n<\omega}B_n\subseteq\lambda$。在 $M$ 中，任何大小至多 $\aleph_0$ 的子集都不能在共尾性为 $\omega_1^M$ 的序数中无界，所以有旧 $\gamma<\lambda$ 为 $B$ 的上界。无论 $\lambda$ 是不是基数，这个序数比较在扩展中仍成立。列的每项都落在 $B$，也就不可能共尾。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**练习 25.5 解答。** 固定旧实数 $a\subseteq\omega$。所需稠密集是所有已在某个 $(\alpha,n)$ 处取值 $1-\mathbf 1_a(n)$ 的条件。它在 $M$ 中由 $\alpha,a$ 分离定义；任意有限条件总留有未定义的 $(\alpha,n)$，在那里加上相反的值即可。泛型 $G$ 遇到该稠密集，因此对应的 $c_\alpha$ 与 $a$ 不同。这对每个旧 $a$ 分别成立，因为泛型的定义已经要求遇到每个属于 $M$ 的稠密集；证明不依赖先排一个旧实数名单，更不需要这个名单本身属于 $M$。
+
+</div>
+
+## 第二十六章
+
+[返回章末习题](26_countably_closed_forcing_and_ch.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**练习 26.1 解答。** 令 $p_n$ 的定义域为 $\{0,\dots,n-1\}$，每点值均为 $0$，其中 $p_0=\varnothing$。整列由 $n$ 作递归并用替代收集，确实属于 $M$。条件加了新位置，故 $p_{n+1}\le p_n$。若 $q$ 是共同下界，就必须为每个位置 $k$ 包含 $p_{k+1}$ 在该处的赋值，所以 $\operatorname{dom}(q)$ 包含整个 $\omega$，不可能有限。这不只是在外面找到一条反例；下降列已在旧模型里。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**练习 26.2 解答。** 记 $\delta=\omega_1^M$。每个 $\alpha<\delta$ 在 $M$ 中已有单射到 $\omega$，原函数在扩展里仍然单射，所以扩展的 $\omega_1$ 不会小于 $\delta$。若它大于 $\delta$，则 $\delta$ 在扩展里可数且无限，可以取满射 $f:\omega\to\delta$。这是一条 $\omega$ 长的序数列，故属于 $M$；对旧函数「定义域为 $\omega$ 且满到 $\delta$」只量化相关旧集合的成员，在传递模型间绝对。于是 $M$ 已有这样的满射，矛盾。故两者相等。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**练习 26.3 解答。** 从外部取一份无重复枚举 $(\alpha_n)_{n\in\omega}$ 覆盖 $\delta$，并固定 $x_0\in X$。令 $p_n$ 把 $\alpha_0,\ldots,\alpha_{n-1}$ 全填为 $x_0$；虽用外部枚举来描述这个构造，但每个 $p_n$ 是有限个旧有序对的集合，由 $M$ 的配对、公理并集等构成，故是旧条件。任何共同下界都要覆盖整个 $\delta$，不符合「在 $M$ 中定义域至多可数」。这条整列不可能属于 $M$；否则在 $M$ 中把它的定义域作可数并就会证明 $\delta$ 可数。第 26.2 节只对旧模型内的整列断言有下界。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**练习 26.4 解答。** 若 $A=\varnothing$，没有定义域为 $\omega$ 的这样的函数。若 $A$ 非空，在 $M$ 中选择一个从某个旧序数 $\lambda$ 到 $A$ 的双射 $e$，扩展中它仍是同一个双射。给定 $f$，构成序数列 $u(n)=e^{-1}(f(n))$。定理 26.1 说 $u\in M$，并且对每个 $n$，$u(n)<\lambda$。在 $M$ 中用替代组成 $v(n)=e(u(n))$；它与 $f$ 同定义域且逐项相等，因而 $f=v\in M$。依赖的是一个事先固定的旧值域，不是将任意扩展对象未经编码就视为旧序数。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**练习 26.5 解答。** 在 $M$ 中取双射 $e:\kappa\to X=(2^\omega)^M$。扩展中 $e$ 还是双射到同一个 $X$，而 $X$ 仍是全体二值实数。由定理 26.2，$M[G]$ 有来自旧 $\delta=\omega_1^M$ 的满射到 $X$，且 $\delta$ 仍是 $\omega_1^{M[G]}$。故 $\kappa$ 在扩展里与 $X$ 等势，其基数恰为 $\aleph_1$；恰等而非仅给上界，是因为康托定理使 $X$ 不可数。旧模型 $\neg\mathrm{CH}$ 意味着 $\kappa>\delta$，故这次下降确实消掉一个旧基数地位。如 $\mathbb C_X$ 在 $M$ 中满足 ccc，定理 25.2 保证 $\kappa$ 仍为基数，与上述下降矛盾。
+
+</div>
+
+## 第二十七章
+
+[返回章末习题](27_countable_elementary_hulls_and_club_shooting.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 虽然 $p\subset q$，但 $q\cap4=\{1,2,3\}\ne p$，所以 $q$ 不末端延长 $p$；由最大元大小，反向也不可能，因此两者不相容。$\{1,3,5,7\}$ 则同时延长 $p$ 与 $\{1,3,5\}$。后两个截断分别在最大元 $3,5$ 以内保持原样，区别在于只能加末尾的新点，不能在旧末端以下插点。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 取共同种子 $\{\kappa\}\cup\{a_n:n\in\omega\}$，最好也加入 $S$ 与迫使偏序。这个种子在基模型里可数；每个 $N_\alpha$ 都由它连同所有小于 $\alpha$ 的序数取同一套有限元数函数的闭包。因此每一份 $N_\alpha$ 已经包含全部 $a_n$，不是在不同 $\alpha$ 上分批放入。$f(\alpha)=N_\alpha\cap\kappa$ 的固定点仍为 club；与 $S$ 相交获得的 $\delta$ 及 $N_\delta$ 就符合要求。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 若所有条件为空，空集是下界；若最大元最终不再增加，末端延长规则使条件最终固定。否则最大元的上确界 $\delta$ 是 $\kappa$ 下的可数极限。闭性使 $\delta\in S$；将条件的并加上它，得到可数闭有界条件，在任何较低的极限点处可用某个已稳定的初始段验证闭性。反向，若 $\delta\notin S$ 却是极限点，从 $S\cap\delta$ 中选一条严格递增、共尾于 $\delta$ 的序列 $(\alpha_n)_n$。其有限初始段组成可数下降链。任何共同延长都必须包含全部 $\alpha_n$，因闭性也须包含 $\delta$，与条件须包含在 $S$ 中矛盾。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 令一个集合要求末端是非零极限序数，另一个要求末端是后继序数。两类末端在 $\kappa$ 中都无界，从任何条件都能添一个足够大的相应元素，故两集合各自稠密。但没有一个非空条件的末端同时属于两类，交为空；两者也均非向加强封闭，因为一次末端延长便可把末端换成另一类。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 若 $C_G$ 是旧集合，它作为 $\kappa$ 的子集在旧模型里也闭且无界：无界性逐个检验 $\kappa$ 下的序数，闭性逐个检验所有在 $\kappa$ 下的极限点，两条都只用旧集合与序数次序。$\kappa$ 没有改变，所以它将是旧的 club，且包含在 $S$ 里，违反补集的驻性。$C_G$ 无界于不可数的 $\kappa$，不是一个可数序数列，不受定理 27.3 对短序列的限制。
+
+</div>
+
+## 第二十八章
+
+[返回章末习题](28_master_conditions_properness_and_stationary_sets.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 若 $q'\le q$，任何 $r\le q'$ 也满足 $r\le q$，所以对每个 $D\in N$，它与某个 $D\cap N$ 中的条件相容，预稠密性不变。若 $q$ 加强了每个这类 $D$ 中至少一个 $d\in N$，则任意 $r\le q$ 也加强该 $d$，本身就是共同加强，从而直接得到每个 $D\cap N$ 在 $q$ 下预稠密。这是找到主条件的一种充分方法，不是说每个主条件都需要逐个加强见证。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** 给定 $p\in N\cap\mathbb P$，在基模型内将 $N$ 中所有稠密集枚举成一列，从 $p$ 出发；在第 $n$ 步由初等性取一个 $N$ 内的条件，既加强前项又在第 $n$ 个稠密集里。循环得到的每项都在 $N$，但这列整体只需在基模型 $M$ 内。可数闭性在 $M$ 内给共同下界 $q$，它逐个加强这些 $N$ 内见证，故是主条件。没有要求 $q$ 或下降列本身属于 $N$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** $[\omega+1,\kappa)$ 是包含于 $S$ 的 club，故适当。有限初始段 $\{0,1,\ldots,n\}$ 成下降链，而任何共同延长都必须将 $\omega$ 加为极限点，所以整个偏序不闭。另一方面，取非空条件且最大元严格大于 $\omega$ 的子偏序。它稠密，因为可在末端加进足够大的点。对其中任意下降链，若最大元最终固定则取最终条件；否则其上确界仍大于 $\omega$，因此可作为允许的封顶点，给出仍在子偏序内的下界。故该稠密子偏序可数闭。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** $S_0\cap S=S_0$ 在基模型中驻，按推论 28.4 仍驻；$S_1\cap S=\varnothing$，所以新的 $C_G\subseteq S_0$ 使 $S_1$ 不驻。定理 27.3 已给 $\omega_1$ 不变，没有因这一项驻性变化而发生可数塌缩。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 任选 $s\in S$，令 $T=(\kappa\setminus S)\cup\{s\}$。它包含旧驻集 $\kappa\setminus S$，故在基模型中驻；它与 $S$ 恰相交于 $s$，也含不在 $S$ 的元素，满足两项要求。在扩展中取 $C_G\cap[s+1,\kappa)$，这是两条 club 的交，仍为 club。其点全在 $S$ 且都不等于 $s$，故与 $T$ 不交。这也明确说明判定用的是 $T\cap S$ 是否驻，而不只是两个集合是否有公共元素。
+
+</div>

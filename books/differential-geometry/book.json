@@ -89,6 +89,56 @@
       "title": "第十五章　Cartan–Hadamard 定理与距离的凸性"
     },
     {
+      "id": "polar-jacobi-density-and-small-balls",
+      "file": "16_polar_jacobi_density_and_small_balls.md",
+      "title": "第十六章　从 Jacobi 场读出极坐标体积和小球修正"
+    },
+    {
+      "id": "ricci-volume-comparison-and-bonnet-myers",
+      "file": "17_ricci_volume_comparison_and_bonnet_myers.md",
+      "title": "第十七章　Ricci 下界怎样限制体积增长与直径"
+    },
+    {
+      "id": "surface-connection-forms-and-holonomy",
+      "file": "18_surface_connection_forms_and_holonomy.md",
+      "title": "第十八章　沿曲面转一圈，平行搬运的箭头为何没有回正"
+    },
+    {
+      "id": "gauss-bonnet-with-boundary-and-corners",
+      "file": "19_gauss_bonnet_with_boundary_and_corners.md",
+      "title": "第十九章　Gauss–Bonnet：把内部曲率、边缘弯曲和角点放在一张账上"
+    },
+    {
+      "id": "hamiltonian-geodesic-flow-and-liouville",
+      "file": "20_hamiltonian_geodesic_flow_and_liouville.md",
+      "title": "第二十章　让整束测地线一起走，哪种体积不变"
+    },
+    {
+      "id": "santalo-formula-and-boundary-flux",
+      "file": "21_santalo_formula_and_boundary_flux.md",
+      "title": "第二十一章　从边界放出测地线，怎样数遍内部方向"
+    },
+    {
+      "id": "riemannian-submersion-horizontal-connection-and-curvature",
+      "file": "22_riemannian_submersion_horizontal_connection_and_curvature.md",
+      "title": "第二十二章　把每条纤维压成一点，为什么底面的曲率反而会增大"
+    },
+    {
+      "id": "hopf-submersion-and-berger-sphere-curvature",
+      "file": "23_hopf_submersion_and_berger_sphere_curvature.md",
+      "title": "第二十三章　只拉长 Hopf 圆，球面上的哪些截面先变弯"
+    },
+    {
+      "id": "conformal-changes-of-connection-and-curvature",
+      "title": "第二十四章　每一点都按自己的倍率放大，曲率如何记账",
+      "file": "24_conformal_changes_of_connection_and_curvature.md"
+    },
+    {
+      "id": "conformal-laplacian-and-yamabe-variation",
+      "title": "第二十五章　怎样把常标量曲率问题改写成一个函数方程",
+      "file": "25_conformal_laplacian_and_yamabe_variation.md"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

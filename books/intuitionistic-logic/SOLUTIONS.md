@@ -476,3 +476,197 @@ $$
 **解 11.5。** $p$ 的迫真集合 $U$ 是 $\{w_1\}$。每个点都有扩张 $w_1\in U$，故 $\neg U=\varnothing,\ \neg\neg U=W$。蕴涵 $\neg\neg p\to p$ 的迫真集合是 $W\to U=U$：从 $w_0$ 检查蕴涵时，$w_0$ 自己满足前件但不满足后件，而 $w_1$ 满足两者。把这三个原值分别应用 $j$，得到 $W,W,W$；布尔化只看到极大点 $w_1$ 的取值。故即使在布尔化后为真，也不能推出公式在原根世界成立。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解 12.1。** 真滤子只有 $P_0=\{1\},P_1=\{a,1\}$，它们都素，因为链上的并就是两个元素中的较大者。包含序是 $P_0<P_1$，$\widehat a=\{P_1\}$。在原代数中 $a\to0=0$，故 $\widehat{\neg a}=\varnothing$；$\neg\neg a=0\to0=1$，故其像是两个世界全体。世界语义也同样：每个世界都能到含 $a$ 的 $P_1$，所以没有世界强制否定 $a$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解 12.2。** 素滤子是 $P_1=\{\{1\},\{1,2\}\}$ 与 $P_2=\{\{2\},\{1,2\}\}$：顶元素是两原子的并，素性要求选一个原子，真性又不准两个都选。两世界不可比，所以每个世界只有自己作为未来。蕴涵当且仅当当前世界不强制 $\{1\}$ 或强制 $\{2\}$，即仅在 $P_2$ 成立。布尔代数中 $\{1\}\to\{2\}=\{1\}^c\cup\{2\}=\{2\}$，像确为 $\{P_2\}$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解 12.3。** 在 $t$ 的未来只有 $t$ 自己，它不落入 $\{s\}$，所以条件真。在 $s$，它自己落入前件集合而不落入后件集合，故失败。根 $r$ 也因未来 $s$ 是反例而失败。所以结果为 $\{t\}$，根的失效见证为 $s$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解 12.4。** 唯一极大真滤子是 $\{a,1\}$。限制到此世界时，$a$ 与 $1$ 的像都是整个单点空间，尽管 $a\ne1$。较小的素滤子 $\{1\}$ 含 $1$ 而不含 $a$，它正是把这一对分开的见证；删去它就失去了定理 12.3 的单射性。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解 12.5。** 任意素滤子必须在三个单元素集合中选一个，因为它们的并是顶；不能选两个，否则它们的交是空集。故素滤子恰是 $P_j=\{S:j\in S\}$。$F$ 的集合都含 $1,2$，故 $F\subseteq P_1,P_2$；但 $\{1,2\}\in F$ 且不进 $P_3$。$I$ 的集合都没有 $1,2$，所以 $P_1,P_2$ 均不交 $I$，这两种正是答案。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解 13.1。** $U\setminus V=\{s\}$，其下闭包含 $s$ 与 $r$，因为 $r<s$ 而 $t$ 与 $s$ 不可比。因此 $U\to V=X\setminus\{r,s\}=\{t\}$。离散拓扑中这些集合都开闭，符合式 (13.2)。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解 13.2。** $X$ 内只有自比较，所以任一映射都保序。设 $x$ 被送到 $Y$ 的底，$t$ 为 $Y$ 的顶；要提升 $p(x)\le t$，需 $x'\ge x$ 且 $p(x')=t$，但唯一 $x'\ge x$ 是 $x$，故失败。取 $U=\{t\},V=\varnothing$，有 $U\to V=\varnothing$，因为 $Y$ 每个世界都可达 $t$。在 $X$ 上，$p^{-1}(U)$ 仅为送到顶的另一点，它的否定是 $\{x\}$。故 $p^{-1}(U\to V)=\varnothing$ 与两原像的蕴涵不同。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解 13.3。** 第一投影保序。若 $(x,y)$ 的投影 $x$ 小于等于目标 $x'$，取 $(x',y)$ 即可，因为 $(x',y)\ge(x,y)$ 且其投影是 $x'$。因此有提升性质。对第一坐标的任意上集 $U\subseteq X$，逆像是 $U\times Y$，无须限制第二坐标。离散拓扑与有向上提升让这些逆像保住上一节的蕴涵运算。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解 13.4。** 上集为 $\varnothing,S=\{s\},T=\{t\},U=S\cup T,X$。若素滤子含 $U$，它必须含 $S$ 或 $T$；两者不能同含，因为交为空。含 $S$ 得 $\{S,U,X\}$，含 $T$ 得 $\{T,U,X\}$。不含 $U$ 时只剩 $\{X\}$，它也素，因为并出全空间至少有一项含根 $r$，从而该项本身是全空间。包含序让 $\{X\}$ 在下，两份含不同原子的扩张在上且互不可比，恢复叉形。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解 13.5。** 设中间元素为 $a$。把 $a$ 送到 $0$ 的映射不保蕴涵：$a\to0=0$，但 $0\to0=1$。其对偶把单世界送到三元素链素滤子空间的底 $\{1\}$，不能提升到未来 $\{a,1\}$。把 $a$ 送到 $1$ 的映射对应选顶世界 $\{a,1\}$，其未来只有自己，提升条件自动成立。由定理 13.3，它保蕴涵；也可直接利用链上 $u\to v$ 在 $u\le v$ 时为 $1$、否则为 $v$ 验算。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 前两式分别是以 $\bot$ 与 $r\land s$ 为后件的蕴涵，后件都是 Harrop 公式，因此两式都属于该类。在 $p\to(q\lor r)$ 中，后件的主联结词是析取，无法由定义的三条生成规则得到。关键不是公式里出现了几个析取，而是它们所在的位置。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** 新根的原子赋值取交集，所以迫真 $q$ 而不迫真 $p,r$，不迫真 $p\lor r$。对 $p\to q$，只有第一个旧根迫真 $p$，且它迫真 $q$；对 $(p\lor r)\to q$，两个旧根都迫真前件，也都迫真 $q$。新根不迫真这两个蕴涵各自的前件，不会反驳它们，所以两个蕴涵都迫真。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 第三章的过滤和取根给两个大小分别至多为 $2^{s_A},2^{s_B}$ 的反模型：第一个拒绝 $A$，第二个拒绝 $B$，两者均迫真 $\Gamma$。不交并后只加一根，总世界数至多 $1+2^{s_A}+2^{s_B}$。在这个根，假设由引理保留，两个析取支仍由各自的旧根反驳。此为构造上界，不主张最小。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 取 $\Gamma=\{p,p\to(q\lor r)\}$，通过一次蕴涵消去得 $q\lor r$。在只迫真 $p,r$ 的单点模型中假设皆真而 $q$ 不真；只迫真 $p,q$ 的单点模型反驳另一支 $r$。由可靠性两支均不可证。非 Harrop 假设恰是后件含析取的那条蕴涵。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 对析取支数作归纳：一支时结论就是前提；更多时用括号把首支与余下各支的析取分开，定理给出首支或余下的析取，后者由归纳得到一支。不能说恰一支，例如 $\Gamma=\{p,q\}$ 是 Harrop 假设集，$p\lor q$ 可证且两支分别都是假设。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** $\neg A$ 恰在 $u,v$ 真。$\neg A\to B$ 在 $u,w$ 真，在 $v,r$ 不真；$\neg A\to C$ 在 $v,w$ 真，在 $u,r$ 不真。$w$ 处两个蕴涵都因没有迫真 $\neg A$ 的后续而成立。根处左边的 $\neg A\to(B\lor C)$ 成立，右边两个蕴涵的析取不成立。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** 若 $U$ 非空，由向上闭性必包含全框架的最大元，而每个 $x\ge r$ 都在它之下，故 $N_r(U)$ 为空。若 $U$ 为空，则 $N_r(U)=\uparrow r$，以 $r$ 为最小元。两种情形都满足定理 15.2。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** 取 $U=\{v\}$，则 $N_r(U)=\{a,b,u\}$。$a,b$ 在该集合中没有共同下界；它们唯一的共同下界 $r$ 还能到达 $v$，已被排除。故 $K$ 不成立。尽管末端只有两个，$u$ 的祖先不成链，这不是推论 15.3 的树。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 假设两个蕴涵的析取，再暂设 $\neg A$。对析取作分情况：若有 $\neg A\to B$，推出 $B$ 再引入 $B\lor C$；若有 $\neg A\to C$，推出 $C$ 再引入同一析取。用析取消去得到 $B\lor C$；依次解除 $\neg A$ 与外层的析取假设，正好得到逆向蕴涵。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 若反驳 $K$，外层蕴涵的某个见证世界 $r$ 处前件迫真而后件不真。取后件两支的反驳点 $x,y\in N_r(U)$；如定理的正向证明所示，它们没有集合内的共同下界，所以互不相同，且 $r\notin N_r(U)$。因此存在 $w\ge r$ 在 $U$ 中；$w$ 不同于 $x,y$，也不能等于 $r$，否则向上闭会使 $x,y$ 都在 $U$。四点皆不同；§15.1 的一根三叉正好达到下界。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解 16.1。** $d\le a\Leftrightarrow b$ 等价于 $d\wedge a\le b$ 且 $d\wedge b\le a$。两边的左侧都低于 $d$，故等价于 $d\wedge a\le d\wedge b$ 及反向不等式，也就是 $\pi_d(a)=\pi_d(b)$。取 $d=v$，元素 $0,u,v,1$ 的像依次为 $0,u,v,v$。因为第一个输入是区间顶 $v$，$\pi_v(1)\Rightarrow_v\pi_v(u)=v\Rightarrow_v u=u$。特别地，区间中的顶不是原来的 $1$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解 16.2。** $m\Rightarrow 0=0$。若把 $m$ 送到 $0$，这一等式的像左边应为 $0$，但二元代数中 $0\Rightarrow0=1$，所以抄表不成功。把 $m$ 送到 $1$ 则得到保端点的单调映射，因两边都是链，保交、并。对 $x\le y$ 的蕴涵都送到顶；逆序对为 $(1,m),(1,0),(m,0)$，替换后分别是 $1\Rightarrow1=1,\ 1\Rightarrow0=0,\ 1\Rightarrow0=0$，正是原值 $m,0,0$ 的像。因此 $\Delta_A$ 为真，但 $m$ 与 $1$ 都送到 $1$，没有嵌入。此时 $\chi_A$ 的后件也为真，恰好不产生错误反例。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解 16.3。** 取布尔同态 $0\mapsto0,\ a\mapsto0,\ b\mapsto1,\ 1\mapsto1$（这是将两个原子中 $b$ 一侧作为真）。该同态保格、补和端点，故也保蕴涵；因此 $\Delta_A$ 为真，$p_a$ 为假，公式在二元代数中失败。然而二元代数任一同态像至多两个元素，不能嵌入四元代数 $A$。出错的正是引理 16.2 所需的支配关系：$b<1$ 却满足 $b\not\le a$；例如 $b$ 与 $1$ 已被合并，而 $a$ 的像还没有变成真。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解 16.4。** 若等式都成立，它在任一同态像以及其中的 Heyting 子代数中也成立；三元链不满足该等式（其中间元的否定是零），故由定理 16.3 得 $H\models\chi_A$。反向，若某个 $x$ 使 $b=x\vee\neg x<1$，则 $\neg b=\neg x\wedge\neg\neg x=0$（用蕴涵伴随和分配律知对并取否定给取交）；因 $H$ 此时非平凡，若 $b=0$ 将有 $\neg b=1$，矛盾。所以 $0<b<1$。三元素集合 $\{0,b,1\}$ 对格运算封闭。其逆序对的蕴涵为 $b\Rightarrow0=0,\ 1\Rightarrow0=0,\ 1\Rightarrow b=b$，其他蕴涵皆为 $1$，正是三元 Heyting 链。故 $A$ 已嵌入 $H$，$\chi_A$ 失败。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解 16.5。** 属于区间的上集 $V\subseteq U$ 自然是 $U$ 的上集。反之，若 $V$ 在 $U$ 向上闭，遇到 $v\in V,w\ge v$ 在整个 $P$，因 $U$ 向上闭已有 $w\in U$，再由 $V$ 的性质得 $w\in V$；故同一个集合也是 $P$ 的上集。两侧都以并交为格运算，以 $U$ 为顶；任一 $u\in U$ 在 $P$ 的全部未来都属于 $U$，故两侧蕴涵公式也一致。主截断把 $P$ 上的上集 $V$ 送到 $V\cap U$，就是限制到生成子框架 $U$。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解 17.1。** 任意 $\uparrow w$ 都非空，常值映射到单点显然保序且有提升性质：目标未来只有这个点，可用源世界自己见证。由定理 17.2，$\chi_{\mathcal F}$ 可以在 $w$ 被反驳。这里是否有效要对所有赋值量化；若把变量 $p_{\omega_A}=p_0$ 赋成全框架，整个蕴涵的后件处处成立，公式此时处处为真。因此「每点有反赋值」不是「每个赋值都为假」。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解 17.2。** 若 $\uparrow w$ 有另一点，把 $w$ 送到二点链底点，其余点送到顶点。它保序；底点的未来在源中由 $w$ 自己和任一严格后续实现，其余点只需实现顶点，故为满有界态射。若 $\uparrow w=\{w\}$，任何 $u\ge w$ 的锥都不可能满射到二点链，于是特征公式有效。排中也有相同的点态有效范围：在极大点没有严格后续，若 $p$ 不真则 $\neg p$ 真；若有 $v>w$，取 $p$ 的赋值为 $\uparrow v$，则 $w$ 既不迫真 $p$，又因有后续迫真 $p$ 而不迫真 $\neg p$。这是有效范围相同，不意味着在同一任意赋值下逐点取值相同。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解 17.3。** 若有满有界态射，取分别映到两叶的世界，各向上走到一个极大点。保序强制两极大点仍分别映到不同的叶，故它们不同。反向，把锥中极大点分成红、蓝两个非空组。每个点至少有一个极大后续；若其极大后续全红，映到红叶，全蓝映到蓝叶，两种都有就映到根。起点能看到锥的所有极大点，故映到根；两色极大点保证满射。向上走时极大后续集合只会缩小，因此已经映到某叶就不会变成别的颜色，保序成立。一个映到根的点有两色的极大后续，可分别提升两个叶，根自身用该点提升；映到叶时只需提升该叶。故满足提升条件。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解 17.4。** 两叶叉的上集代数有 $0,u,v,s,1$，其中 $u,v$ 是两个叶的单点集，$s=u\vee v$。弱排中在根失败（把 $p$ 只放在一片叶，另一片叶迫真 $\neg p$），所以由定理 17.3，加入弱排中的逻辑包含 $\chi_{\mathcal F}$。
+
+反向，在任意 Heyting 代数中对 $u,v,s$ 依次代入 $n=\neg p,\ m=\neg\neg p,\ w=n\vee m$ 的值。代数恒等式给 $n\wedge m=0$、$\neg n=m$、$\neg m=n$；最后一个来自 $x\le\neg\neg x$ 与否定的反单调性所给的三重否定等于单重否定。于是有界格运算被保留，哪怕 $w=1$ 而发生合并。蕴涵中，顺序对均送顶，$1$ 作前件返回后件，$u,v$ 到底分别送 $m,n$。互相蕴涵的两项为 $n\Rightarrow m=m,\ m\Rightarrow n=n$：例如 $z\wedge n\le m$ 当且仅当 $z\wedge n=0$，因而等价于 $z\le m$。最后用 $(n\vee m)\Rightarrow t=(n\Rightarrow t)\wedge(m\Rightarrow t)$，得到 $w$ 到 $0,n,m$ 的蕴涵分别为 $0,n,m$。这些覆盖原叉形上集的全部剩余箭头，所以抄表在此代入后恒为顶。由第四章，代入后的 $\chi_{\mathcal F}$ 在 IPC 中等价于 $w$，恰是弱排中；加入 $\chi_{\mathcal F}$ 因而也给出弱排中。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解 17.5。** 若 $m<n$，任何生成上锥都至多有 $m$ 点，不可能满射到 $n$ 点，故 $\chi_{\mathcal C_n}$ 有效。若 $m\ge n$，将最先的 $m-n+1$ 个点送到 $\mathcal C_n$ 的底点，此后逐个对应上面各点；映射保序且满。有限链之间的保序满射自动有提升：若目标 $y>p(x)$，它的任一原像都必须严格在 $x$ 后；若 $y=p(x)$ 用 $x$ 即可。因此特征公式失败。逆像沿这个满有界态射保持上集公式的值，故从 $\mathcal C_n$ 的任何反赋值可拉成 $\mathcal C_{n+1}$ 的反赋值，得到 $\operatorname{Log}(\mathcal C_{n+1})\subseteq\operatorname{Log}(\mathcal C_n)$。而 $\chi_{\mathcal C_{n+1}}$ 在 $\mathcal C_{n+1}$ 上失败、在 $\mathcal C_n$ 上有效，故包含严格。
+
+</div>

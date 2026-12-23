@@ -59,6 +59,46 @@
       "file": "09_uniqueness_and_energy_of_periodic_viscous_flow.md"
     },
     {
+      "id": "energy-class-and-positive-time-smoothing",
+      "file": "10_energy_class_and_positive_time_smoothing.md",
+      "title": "第十章　从只有有限动能的初值出发"
+    },
+    {
+      "id": "forced-periodic-flow-and-small-force-stability",
+      "file": "11_forced_periodic_flow_and_small_force_stability.md",
+      "title": "第十一章　持续添力时，流会稳定到什么程度"
+    },
+    {
+      "id": "periodic-inviscid-limit-by-relative-energy",
+      "file": "12_periodic_inviscid_limit_by_relative_energy.md",
+      "title": "第十二章　把黏性关小，什么时候会回到 Euler 流"
+    },
+    {
+      "id": "bounded-vorticity-and-unique-particle-paths",
+      "file": "13_bounded_vorticity_and_unique_particle_paths.md",
+      "title": "第十三章　涡量只要有界，粒子为什么仍不会走岔"
+    },
+    {
+      "id": "periodic-euler-existence-for-bounded-vorticity",
+      "file": "14_periodic_euler_existence_for_bounded_vorticity.md",
+      "title": "第十四章　只给一份有界涡量，怎样造出完整的无黏流"
+    },
+    {
+      "id": "yudovich-uniqueness-via-transport-and-flow-stability",
+      "file": "15_yudovich_uniqueness_via_transport_and_flow_stability.md",
+      "title": "第十五章　两套流都由同一份涡量产生，为什么不能各走各的"
+    },
+    {
+      "id": "planar-point-vortices-and-conserved-quantities",
+      "file": "16_planar_point_vortices_and_conserved_quantities.md",
+      "title": "第十六章　把一团涡量缩成一个点以后，它会怎样移动"
+    },
+    {
+      "id": "single-vortex-blob-concentration",
+      "file": "17_single_vortex_blob_concentration.md",
+      "title": "第十七章　自己转得很快的涡团，为什么仍能跟着一条中心轨道走"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -14,6 +14,14 @@
 6. [旋转随纬度变时：位涡怎样跑成 Rossby 波](06_beta_plane_potential_vorticity_and_rossby_waves.md)
 7. [连续分层的内重力波](07_stratified_internal_gravity_waves.md)
 8. [双层浅水、快慢波与减重力](08_two_layer_shallow_water_modes.md)
+9. [单层沿岸 Kelvin 波](09_coastal_kelvin_modes_in_rotating_shallow_water.md)
+10. [双层沿岸 Kelvin 模态](10_two_layer_coastal_kelvin_modes.md)
+11. [赤道不需要墙，也能把一支 Kelvin 波留在附近](11_equatorial_kelvin_mode_and_meridional_reduction.md)
+12. [赤道波的南北宽度只能选哪些形状](12_hermite_quantization_and_equatorial_wave_branches.md)
+13. [从位涡反推速度，哪些 Rossby 波还能精确传播](13_quasigeostrophic_inversion_energy_and_exact_waves.md)
+14. [剪切流能不能把微扰放大：位涡梯度的三道检验](14_rayleigh_kuo_mode_equation_and_shear_stability_tests.md)
+15. [同一层里没有剪切，两层之间为什么仍会失稳](15_two_layer_qg_baroclinic_normal_modes.md)
+16. [行星位涡梯度多大，才能压住层间的增长](16_beta_threshold_and_baroclinic_energy_transfer.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,7 +29,7 @@
 
 与流体力学的连续性方程、PDE 的热模型和测度积分并读。
 
-第五、六章从旋转浅水走到位涡和 Rossby 波；第七、八章再把竖直密度分层放回模型，分别处理连续内重力波和双层浅水的表面、界面波。
+第五、六章从旋转浅水走到位涡和 Rossby 波；第七、八章再把竖直密度分层放回模型，分别处理连续内重力波和双层浅水的表面、界面波。第九、十章加入直岸，推导单层与双层 Kelvin 波的沿岸速度、跨岸宽度及能量通量。
 
 按以下方向继续扩展；单层线性旋转是其中一个已落实的起点。
 

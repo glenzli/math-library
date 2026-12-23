@@ -544,3 +544,230 @@ $$
 **练习 9.5 解答。** 链式法则给 $\partial_t g^\varepsilon=(\partial_t f^\varepsilon)+\varepsilon^{-1}\bar v\cdot\nabla f^\varepsilon$，各项都在移动后的坐标取值，而速度碰撞 $Q$ 与平移交换。因此新方程的输运速度是 $v_i-\bar v$，均值为零。旧坐标中，第 $k$ 个密度模是移动坐标里的该模乘上 $e^{-ik\cdot\bar v\,t/\varepsilon}$。若 $k\cdot\bar v\ne0$，且该模极限在某固定 $t>0$ 非零，就可沿两列趋零的 $\varepsilon$ 分别使相位为 $1$ 与 $-1$，旧坐标的模态没有极限。先扣除快速平移是这类问题中真实的模型选择，不是记号上的装饰。
 
 </div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 此时 $g=0,\ J=0$，所以 $\operatorname{Re}\langle z,Qz\rangle_\pi=0$，普通能量导数为零。但（10.1）给 $J'=-ir\alpha m$，因此 $\operatorname{Re}(i\overline mJ)$ 的导数为 $r\alpha|m|^2$。故修正能量导数是 $-\eta\chi(r)\alpha|m|^2<0$。修正项记录到此时虽无微观偏差，输运却正在产生它。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 取 $f_i(x)=1+\tfrac12\cos(k_*\cdot x)$ 对所有 $i$ 相同。它非负且非恒定，碰撞项因 $Q\mathbf1=0$ 恒为零；输运项是 $-\tfrac12(v_i\cdot k_*)\sin(k_*\cdot x)$，也为零。谱隙只耗散与 $\mathbf1$ 正交的速度分量，而这个状态对每个位置都恰在常数速度子空间内，故谱隙不能排除它。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 波数为 $2\pi k/L$，$k\in\mathbb Z^d$，最小非零长度是 $r_{\min}=2\pi/L$。$\chi(r)$ 随 $r$ 增加，所以非零模式的统一指数速率可取 $(2/3)c_0(2\pi/L)^2/[1+(2\pi/L)^2]$，前因子 $\sqrt3$ 不变。零波数上的微观部分至少以 $\gamma$ 衰减，不会降低这个速率，因 $c_0\le\gamma/2$。固定速度与碰撞数据，这个保证的速率在 $L\to\infty$ 时与 $L^{-2}$ 同阶；它不是对各个模型实际最慢衰减率的精确刻画。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 输运矩阵是反自伴的，故 $(\|z\|_\pi^2)'=2\operatorname{Re}\langle z,Qz\rangle_\pi\ge-2\|Q\|_{\pi\to\pi}\|z\|_\pi^2$，积分并开平方得到下界。固定 $t>0$，取一个频率为 $k$ 的初值，归一化为 $L^2$ 范数一。演化不产生别的频率，故时刻 $t$ 的 $H^s$ 范数至少为 $(1+|k|^2)^{s/2} e^{-\|Q\|_{\pi\to\pi}t}$。让 $|k|\to\infty$ 就否定了有界性。这不妨碍所有非零模式随时间统一衰减，只是否定额外的空间平滑。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 平均速度为零，协方差 $\Sigma=\operatorname{diag}(v^2/2,w^2/2)$，故最大可用下界 $a_*=\min(v^2,w^2)/2$，在较小速度的坐标方向取到。因为 $P$ 为正交投影，$Q$ 在零均值部分为 $-\gamma I$，范数为 $\gamma$。第八章定义的泊松方程 $-Q u=v_{\mathrm{coord}}$ 在该子空间上给 $u=v_{\mathrm{coord}}/\gamma$，所以扩散张量为 $\Sigma/\gamma$。减小任一坐标方向的速度会使该方向的方差与扩散系数同时变小，统一下界由较弱者决定。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** $D=1,\ell_\varepsilon=\varepsilon$，故斜率是 $-2/(1+2\varepsilon)$，通量 $j_\varepsilon=2/(1+2\varepsilon)$。两群密度为 $f_+(x)=1-x/(1+2\varepsilon)$、$f_-(x)=(1-x)/(1+2\varepsilon)$；在 $[0,1]$ 都非负，且 $f_+(0)=1,f_-(1)=0$。均匀差是 $\|\rho_\varepsilon-\rho_D\|_\infty=2\varepsilon/(1+2\varepsilon)$，由（11.5）或直接相减得到。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 从（11.4），$\rho_\varepsilon(-\ell_\varepsilon)=2a$，由 $m_\varepsilon(L+2\ell_\varepsilon)=2(b-a)$ 得 $\rho_\varepsilon(L+\ell_\varepsilon)=2b$。通量为
+$$
+j_\varepsilon=\frac{2(a-b)}{L/D+2\ell_\varepsilon/D}
+              =\frac{2(a-b)}{L/D+2\varepsilon/v}.
+$$
+于是体内阻力是 $L/D$，两端分别增加 $\ell_\varepsilon/D=\varepsilon/v$。当 $a=b$ 通量为零，公式仍成立，不需把零通量当除数。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 左端由（11.3）得 $j=(v/\varepsilon)(2a-\rho)$，将其及时间导数代入（11.2），得 $(\varepsilon^2\partial_t+\nu)(\rho(t,0)-2a(t))=\varepsilon v\,\rho_x(t,0)$。右端 $j=(v/\varepsilon)(\rho-2b)$，所以 $(\varepsilon^2\partial_t+\nu)(\rho(t,L)-2b(t))=-\varepsilon v\,\rho_x(t,L)$。若数据与解均静态，左端是 $\rho(0)-\ell_\varepsilon\rho_x(0)=2a$，右端是 $\rho(L)+\ell_\varepsilon\rho_x(L)=2b$，和命题符号一致。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 写 $k=\pi/L$。端点导数是 $B k e^{-D k^2t}$ 和 $-B k e^{-D k^2t}$，平方相加为 $2B^2 k^2 e^{-2D k^2t}$。所以边界积分为 $(B^2/D)(1-e^{-2D k^2t})$，在 $t>0,B\ne0$ 时严格为正，且永不超过 $B^2/D$。它看的是端点的梯度，不是两个给定端点值之间的差。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 周期边界上输运分部积分没有边界通量。定理的其余代数不变，故 $E_{\rm err}(t)\le E_{\rm err}(0)+\ell_\varepsilon^2\varepsilon^2\int_0^t\|u_{tx}\|_2^2ds/(4\nu)=O(\varepsilon^4)$。与修正态 $f_{\pm,\mathrm{app}}$ 比较的全状态 $L^2$ 误差因而为 $O(\varepsilon^2)$，总密度误差同样。若改与未修正的 $u/2$ 各分量比较，$\ell_\varepsilon u_x/2$ 自身一般是 $O(\varepsilon)$，不能说该全状态也达到二阶。开端点估计统一留下了 $O(\varepsilon)$ 的边界能量注入，故其平方根口径的保证较弱。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 对充分小的 $\varepsilon$ 反射比例合法，且
+$$
+\kappa_\varepsilon=\frac{vc\,\varepsilon^{\alpha-1}}{2-c\varepsilon^\alpha}
+\sim \frac{vc}{2}\varepsilon^{\alpha-1}.
+$$
+所以 $\alpha<1$ 时趋于无穷，通量有界时强制端点密度贴到储库；$\alpha=1$ 给有限非零 Robin 交换；$\alpha>1$ 时系数趋零，端点密度差有界时通量趋零。这些从系数到读数的推断都按所列条件使用，不是单凭尺度就已证明抛物极限。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 需 $0<\varepsilon\le1/2$，取 $r_0=(1-2\varepsilon)/(1+2\varepsilon)$、$r_L=(1-\varepsilon)/(1+\varepsilon)$。因 $D=1$，稳态 $j=3/(1+1/2+1)=6/5$，$\rho(x)=12/5-6x/5$。左侧 $2(\rho(0)-3)=-6/5$，正好等于 $-j$；右侧 $\rho(1)-0=6/5$，等于 $j$。左侧补入、右侧流出，符号相反但符合同一个向外通量约定。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 左端全反射强制 $j(0)=0$；稳态时处处通量相同，所以 $j=0$、密度常值。右端交换系数正，零通量要求这个常值为 $g_L$。若两端全反射，积分 $\rho_t=-j_x$ 给总质量 $\int_0^L\rho dx$ 恒定，因此与给定初态质量相容的常值稳态只能是其空间平均。没有在此证明从任意初态都会趋于这个稳态。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 相减得 $n_b z=\kappa_{\varepsilon,b}w+(\kappa_{\varepsilon,b}-\kappa_b)(u-g_b)$。在能量式中，主要的边界耗散为 $\kappa_{\varepsilon,b}|w|^2$；其余边界积分绝对值至多
+$$
+\frac12\int_0^T\!\kappa_{\varepsilon,b}|w|^2ds+
+\frac12\int_0^T\!
+\frac{|\kappa_{\varepsilon,b}-\kappa_b|^2}{\kappa_{\varepsilon,b}}|u-g_b|^2ds.
+$$
+小 $\varepsilon$ 时分母有正下界，前项吸收进耗散，后项为 $O(\varepsilon^2)$。于是即使内源和初值都准备到 $O(\varepsilon^4)$，这条能量界也只能直接给 $O(\varepsilon)$ 的密度误差。若参考系数为零，则不能照搬用于分母的正下界。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 由于 $w(0)=0$ 而 $\|z(0)\|_2=O(1)$，$E(0)=O(\varepsilon^2)$。能量式因此给 $\sup_{t\le T}\|w(t)\|_2=O(\varepsilon)$；这个上界本身不是最优性断言。若要让同一能量方法给 $O(\varepsilon^2)$，可准备 $\|w(0)\|_2=O(\varepsilon^2)$ 与 $\|z(0)\|_2=O(\varepsilon)$，它们恰使两项能量都为 $O(\varepsilon^4)$。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 由例 13.3，$M'(x)=(L-2x)/(2D)$。因此 $H_+(x)-H_-(x)=2\ell_\varepsilon M'(x)=(\varepsilon/v)(L-2x)$。起始方向等概率时只剩 $M(x)$；再对均匀位置平均，$\tfrac1L\int_0^L x(L-x)/(2D)\,dx=L^2/(12D)$，故期望为 $L^2/(12D)+L/(2\kappa)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 对时间问题，$D M''=-1$ 与左侧零导数推出 $D M'=-x$。右端 $D M'(L)+\kappa_L M(L)=0$ 给 $M(L)=L/\kappa_L$，所以
+$$
+M(x)=L/\kappa_L+(L^2-x^2)/(2D).
+$$
+对吸收地点问题，左侧零导数与 $M''=0$ 使 $M$ 常值；右侧边界要求 $M-1=0$，故它恒为一，方向修正也为零。左端没有吸收概率，且命题 13.1 已保证最后必被吸收。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 写 $\xi=D/\kappa$，方向平均概率为 $M(x)=(x+\xi)/(L+2\xi)$。在中点 $M=1/2$，斜率为 $1/(L+2\xi)$，故两个答案为
+$$
+H_+(L/2)=\frac12+\frac{\ell_\varepsilon}{L+2\xi},\qquad
+H_-(L/2)=\frac12-\frac{\ell_\varepsilon}{L+2\xi}.
+$$
+空间反射把左右互换并翻转初始速度，所以两概率互补；它不会要求有给定朝向的单条概率都等于 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** $\kappa_b=v/\varepsilon$，所以 $D/\kappa_b=\ell_\varepsilon=O(\varepsilon)$。吸收时间的平均式为 $x(L-x)/(2D)+L\varepsilon/(2v)$，概率的平均式为 $(x+\ell_\varepsilon)/(L+2\ell_\varepsilon)$。两者的空间导数在固定区间一致有界，方向修正 $\pm\ell_\varepsilon M'$ 为 $O(\varepsilon)$。令 $\varepsilon\downarrow0$，即得所列两个极限。这是由精确后向边界值公式推得，不需要先假设某种路径极限。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** $D=1,\ell_\varepsilon=\varepsilon$。对时间问题，写 $M=-x^2/2+c x+d$。左条件给 $c=2d$，右条件给 $-1+c+(-1/2+c+d)=0$，解得 $c=3/5,d=3/10$。故 $M(1/4)=67/160$、$M'(1/4)=7/20$，两个时间为 $67/160\pm7\varepsilon/20$。对右端概率，方向平均是 $(x+1/2)/(1+1/2+1)$，所以在 $x=1/4$ 分别为 $3/10\pm 2\varepsilon/5$。两个正号都对应正速度；它在本位置比负速度更容易去右侧，但不保证更快吸收，因为右墙比左墙反射更强。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 一个换向时刻在 $[0,t]$ 均匀；不论从哪个方向出发，正速时长占比都均匀在 $[0,1]$。位移因此均匀在 $[-vt,vt]$，条件密度是 $1/(2vt)$，而该事件概率为 $e^{-\lambda t}\lambda t$，故无条件贡献为 $e^{-\lambda t}\lambda/(2v)$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** 正速起始的三段方向为正、负、正，所以 $Y$ 密度是 $2y$，其均值为 $2/3$，$X_t$ 均值为 $vt/3$。若负速起始则密度变为 $2(1-y)$，两者等权后恰均匀，位移均值为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 若 $s\le r$，$\epsilon_s\epsilon_r=(-1)^{N_r-N_s}$，由 Poisson 生成函数其期望为 $e^{-2\lambda(r-s)}$。等权初态下速度均值为零，所以
+$$
+\operatorname{Var}X_t=2v^2\int_0^t(t-u)e^{-2\lambda u}\,du
+=v^2\left(\frac{t}{\lambda}-\frac{1-e^{-2\lambda t}}{2\lambda^2}\right).
+$$
+短时间展开为 $v^2 t^2+O(t^3)$；长时间为 $v^2t/\lambda+O(1)$，即扩散常数 $v^2/(2\lambda)$ 的线性方差。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 级数给 $I_0(w)\to1$ 和 $I_1(w)/w\to1/2$。以 $w=\lambda\sqrt{t^2-(x/v)^2}$ 代入，得内部密度趋于 $\lambda e^{-\lambda t}(1+\lambda t/2)/(2v)$。一个有限密度值对单点积分为零；端点的非零原子仍需单独列出。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 末速与初速相同等价于 $N_t$ 为偶数。由偶次 Poisson 级数，其概率为 $e^{-\lambda t}\cosh(\lambda t)$。所以条件在偶次数上，零次概率为 $1/\cosh(\lambda t)$。除概率为零的重合时刻外，有换向即两种速向都持续正时间，故 $\{|X_t|=vt\}$ 等价于没有换向；边缘位置的相应条件概率正是这个值。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** 在 $\theta=0$，$D=\lambda$，故括号等于 $e^{\lambda t}$。近零时 $D=\lambda+(v^2/2\lambda)\theta^2+O(\theta^4)$，且 $\lambda/D=1-(v^2/2\lambda^2)\theta^2+O(\theta^4)$。代回得到二阶系数
+$$
+\frac{v^2t}{2\lambda}-\frac{v^2}{2\lambda^2}e^{-\lambda t}\sinh(\lambda t).
+$$
+乘以二并用对称性给的均值零，方差为 $v^2(t/\lambda-(1-e^{-2\lambda t})/(2\lambda^2))$，和上一章相同。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** 非负区间上 $I$ 递增，闭集 $[v/2,\infty)$ 的上界为 $-I(v/2)$。开集 $(v/2,\infty)$ 是该事件的子集，由右连续性有相同速率下界。故 $t^{-1}\log\mathbb P(X_t/t\ge v/2)\to-\lambda(1-\sqrt3/2)$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** 等于 $v$ 恰好要求从正速出发并保持无换向，概率为 $e^{-\lambda t}/2$；超出 $v$ 因速度上界不可能，概率为零。前者的对数速率是 $-\lambda$，后者为负无穷，分别与 $I(v)=\lambda$、$|w|>v$ 时 $I(w)=+\infty$ 一致。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 要求 $\psi'(\theta)=v/2$。由 $\psi'(\theta)=v^2\theta/\sqrt{\lambda^2+v^2\theta^2}$，可解得 $\theta=\lambda/(v\sqrt3)$。若目标为 $-v/2$ 则取负号。定理证明中的双侧 Chernoff 估计保证各自的倾斜平均速度向所选值集中。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 若把 $\lambda w^2/(2v^2)$ 越界用于 $w=v$，会估计出 $\lambda/2$，而无换向的精确概率指数代价是 $\lambda$。抛物线只在 $w/v$ 接近零时近似真函数；在前缘，更高阶项不能再忽略，且端点质量具体由无需换向的离散事件给出。
+
+</div>

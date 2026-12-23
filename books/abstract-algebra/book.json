@@ -9,22 +9,103 @@
     "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
   },
   "chapters": [
-    { "id": "contents", "file": "README.md" },
-    { "id": "groups-and-homomorphisms", "file": "01_groups_and_homomorphisms.md" },
-    { "id": "cosets-normal-subgroups-and-quotients", "file": "02_cosets_normal_subgroups_and_quotients.md" },
-    { "id": "group-actions-and-sylow", "file": "03_group_actions_and_sylow.md" },
-    { "id": "free-groups-and-presentations", "file": "04_free_groups_and_presentations.md" },
-    { "id": "rings-ideals-and-quotients", "file": "05_rings_ideals_and_quotients.md" },
-    { "id": "polynomials-and-factorization", "file": "06_polynomials_and_factorization.md" },
-    { "id": "field-extensions-and-finite-fields", "file": "07_field_extensions_and_finite_fields.md" },
-    { "id": "finite-galois-theory", "file": "08_finite_galois_theory.md" },
-    { "id": "modules-and-presentations", "file": "09_modules_and_presentations.md" },
-    { "id": "pid-modules-and-smith-normal-form", "file": "10_pid_modules_and_smith_normal_form.md" },
-    { "id": "hom-and-tensor-products", "file": "11_hom_and_tensor_products.md" },
-    { "id": "projective-injective-and-flat-modules", "file": "12_projective_injective_and_flat_modules.md" },
-    { "id": "localization-and-base-change", "file": "13_localization_and_base_change.md" },
-    { "id": "noetherian-rings-and-completion", "file": "14_noetherian_rings_and_completion.md" },
-    { "id": "group-algebras-and-representations", "file": "15_group_algebras_and_representations.md" },
-    { "id": "solutions", "file": "SOLUTIONS.md" }
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "groups-and-homomorphisms",
+      "file": "01_groups_and_homomorphisms.md"
+    },
+    {
+      "id": "cosets-normal-subgroups-and-quotients",
+      "file": "02_cosets_normal_subgroups_and_quotients.md"
+    },
+    {
+      "id": "group-actions-and-sylow",
+      "file": "03_group_actions_and_sylow.md"
+    },
+    {
+      "id": "free-groups-and-presentations",
+      "file": "04_free_groups_and_presentations.md"
+    },
+    {
+      "id": "rings-ideals-and-quotients",
+      "file": "05_rings_ideals_and_quotients.md"
+    },
+    {
+      "id": "polynomials-and-factorization",
+      "file": "06_polynomials_and_factorization.md"
+    },
+    {
+      "id": "field-extensions-and-finite-fields",
+      "file": "07_field_extensions_and_finite_fields.md"
+    },
+    {
+      "id": "finite-galois-theory",
+      "file": "08_finite_galois_theory.md"
+    },
+    {
+      "id": "modules-and-presentations",
+      "file": "09_modules_and_presentations.md"
+    },
+    {
+      "id": "pid-modules-and-smith-normal-form",
+      "file": "10_pid_modules_and_smith_normal_form.md"
+    },
+    {
+      "id": "hom-and-tensor-products",
+      "file": "11_hom_and_tensor_products.md"
+    },
+    {
+      "id": "projective-injective-and-flat-modules",
+      "file": "12_projective_injective_and_flat_modules.md"
+    },
+    {
+      "id": "localization-and-base-change",
+      "file": "13_localization_and_base_change.md"
+    },
+    {
+      "id": "noetherian-rings-and-completion",
+      "file": "14_noetherian_rings_and_completion.md"
+    },
+    {
+      "id": "group-algebras-and-representations",
+      "file": "15_group_algebras_and_representations.md"
+    },
+    {
+      "id": "commutators-derived-series-and-solvable-groups",
+      "file": "16_commutators_derived_series_and_solvable_groups.md",
+      "title": "第十六章　交换子、派生列与可解群"
+    },
+    {
+      "id": "central-series-and-finite-p-groups",
+      "file": "17_central_series_and_finite_p_groups.md",
+      "title": "第十七章　中心列和有限素数幂阶群"
+    },
+    {
+      "id": "abelian-kernel-extensions-and-factor-sets",
+      "file": "18_abelian_kernel_extensions_and_factor_sets.md",
+      "title": "第十八章　核和商相同，群的乘法还可能在哪里不同"
+    },
+    {
+      "id": "cyclic-quotient-extensions-and-norm-maps",
+      "file": "19_cyclic_quotient_extensions_and_norm_maps.md",
+      "title": "第十九章　循环商的全部乘法障碍只是一项幂"
+    },
+    {
+      "id": "frattini-quotient-and-burnside-basis",
+      "file": "20_frattini_quotient_and_burnside_basis.md",
+      "title": "第二十章　哪些元素拿来当生成元也没有用"
+    },
+    {
+      "id": "p-group-automorphisms-and-lifted-bases",
+      "file": "21_p_group_automorphisms_and_lifted_bases.md",
+      "title": "第二十一章　看见所有生成方向，为什么还看不见所有自同构"
+    },
+    {
+      "id": "solutions",
+      "file": "SOLUTIONS.md"
+    }
   ]
 }

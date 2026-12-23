@@ -64,6 +64,36 @@
       "title": "第十章　不用展开整棵词树，也能逐步缩成一段区间"
     },
     {
+      "id": "finite-source-rate-distortion",
+      "file": "11_finite_source_rate_distortion.md",
+      "title": "第十一章　允许压缩后有一点误差，最少还要保留多少信息"
+    },
+    {
+      "id": "lossy-block-coding-theorem",
+      "file": "12_lossy_block_coding_theorem.md",
+      "title": "第十二章　整段一起压，为什么真能省到率失真界"
+    },
+    {
+      "id": "noisy-channel-coding-and-random-codebooks",
+      "file": "13_noisy_channel_coding_and_random_codebooks.md",
+      "title": "第十三章　传输会丢字，怎样仍让接收方读对整条消息"
+    },
+    {
+      "id": "capacity-radius-and-strong-converse",
+      "file": "14_capacity_radius_and_strong_converse.md",
+      "title": "第十四章　跑过容量以后，为什么不只是偶尔读错"
+    },
+    {
+      "id": "scalar-gaussian-rate-distortion-and-backward-channel",
+      "file": "15_scalar_gaussian_rate_distortion_and_backward_channel.md",
+      "title": "第十五章　高斯信源允许一点误差时，为什么要把信道反着想"
+    },
+    {
+      "id": "vector-gaussian-reverse-water-filling-and-operational-coding",
+      "file": "16_vector_gaussian_reverse_water_filling_and_operational_coding.md",
+      "title": "第十六章　多个高斯方向共用一个误差预算，应该让谁先失真"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

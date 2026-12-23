@@ -735,3 +735,215 @@ $$
 **练习 10.5 解答。** $z=-10$ 时，式 (10.4) 给 $(1-5+100/12)/(1+5+100/12)=13/43$，中点给 $(1-5)/(1+5)=-2/3$，精确乘子是 $e^{-10}$。前两个乘子的模都小于 $1$，说明它们没有放大这支衰减模；但两者留的振幅都远大于真解，中点还翻了符号。$A$ 稳定保证的是在规定半平面不放大，而不是每一步能准确再现任意快的衰减。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** 固定 $h$ 时映射是 $(q+hp,p)$。两个固定时长复合给 $(q+(5/2)p,p)$，Jacobian 行列式为一。挑 $\tau=1+q$ 则给 $(q+p(1+q),p)$，行列式 $1+p$；对应有向面积倍率是 $1+p$（无向面积用其绝对值）。在 $p=1$ 两者的倍率分别为一和二。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** 令 $G(u)=u+\kappa u^2/2$，取 $K=G(H)$。有 $X_K=(1+\kappa H)(p,-q)$，半径及 $H$ 沿这条流恒定，所以单位计算时间沿圆周转过的角度大小是 $1+\kappa H$，依半径而变。整个映射是同一个 Hamilton 量 $K$ 的时间一流，因而保持辛形式。用 (11.1) 也可看到 $d\tau\wedge dH=\kappa dH\wedge dH=0$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** $dH=p\,dp$、$d\tau=(1-\tanh^2 p)\,dp$ 都平行于 $dp$，因此楔积为零，映射辛。取 $p=1$ 与 $p=-1$，能量同为 $1/2$，但步长分别为 $2+\tanh1$ 和 $2-\tanh1$。在 $p>0$ 及 $p<0$ 的每一支上均可各自把 $p$ 写成能量的函数，两支的结果无需相同。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** $dH=p_1dp_1+p_2dp_2$、$d\tau=\alpha dq_1$，所以新增项是 $\alpha p_1dq_1\wedge dp_1+\alpha p_2dq_1\wedge dp_2$。给 $p_1=0,p_2=1$，偏差只剩混合项，在第一个坐标平面的两个切向上取值为零，却在 $\partial_{q_1},\partial_{p_2}$ 上取值 $\alpha$。是否辛要比较全部方向的配对，不光各个坐标平面的面积。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 该 Hamilton 流以速度一平移 $q$，不变 $p$。选步后 $Q=q+(1+q)=2q+1$、$P=p$，仍在 $Q>-1$；真逆为 $q=(Q-1)/2,p=P$。若在末点用新步长 $1+Q$ 退回，则得到 $Q-(1+Q)=-1$，不但通常不是原点，而且到达域边界。要撤回的是原来选出的时长，不能假定末点会重新选中它。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** $dt/ds=a$、故 $\tau_s=as$，和初值 $z$ 无关。物理投影是固定时长的 $\varphi_{as}$，所以辛；等价地，(12.3) 中 $d\tau_s=0$，钟的回拉项消失。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 将 (12.2) 除以 $g$ 得 $dq/dt=p,\ dp/dt=-t,\ dp_t/dt=-q$。积分得 $p(t)=p_0-t^2/2$、$q(t)=q_0+p_0t-t^3/6$；并有 $p_t(t)=-p(t)^2/2-tq(t)$。监控函数改变的是 $dt/ds=1+q(t)^2$，即计算时标碰到这些物理时刻的密度，不改变以 $t$ 表示的解。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** $(e^{p_0s}-1)/p_0\to s$，所以时长公式连续。已知 $dH=p_0dp_0$，算楔积时 $d\tau_s$ 的 $dp_0$ 项会消失，只须取其 $dq_0$ 系数 $(e^{p_0s}-1)/p_0$，故
+$$
+d\tau_s\wedge dH=(e^{p_0s}-1)\,dq_0\wedge dp_0.
+$$
+在零速时右边为零，也可直接从 $dH=0$ 看出。另一方面 $F_s^*\omega=e^{p_0s}\,dq_0\wedge dp_0$，两式相减恰为原辛形式。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 初值为 $t=0,p_t=-1/2$，故 $K=0$。辛 Euler 给 $P=p-hq=-1/2$、$Q=q+hP=3/4$，另有新钟 $t+h=1/2$、$p_t$ 不变。新 $K$ 是 $(9/16+1/4)/2-1/2=-3/32$。此法对扩展辛形式确实辛，但能量面已偏离；证书不能把「一步辛」当成「一步保 $K$」。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 原 $H$ 在物理轨道上不变，故 $g=f(H)$ 也是常数，$\tau_s=sf(H(z))$。这使 $d\tau_s\wedge dH=0$，从 (12.3) 得物理投影仍辛。与此同时连续跑同一轨道时，每个等长计算步的物理时距都相同，因而没有针对轨道某个位置做局部细化。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 写 $m=(u,v,z)$，$z=\sqrt{\rho^2-u^2-v^2}>0$。两个偏导为 $(1,0,-u/z)$、$(0,1,-v/z)$，其叉积 $(u/z,v/z,1)$ 与 $m$ 点积为 $\rho^2/z$。因此 $\omega=-du\wedge dv/z$；因 $z$ 随位置变化，坐标的平面面积不是原形式，不能把它的守恒与原来的辛性等同。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 设 $\eta=ta x$，绕第一轴转 $-\eta$ 给 $(x,z\sin\eta,z\cos\eta)$。第二分量在零时刻导数为 $a x z$，等于 $a x(m\times e_1)_2$。用正角度 $\eta$ 则会把这个符号颠倒。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 新旧 $H$ 相差 $\delta |m|^2/2$，其梯度增量 $\delta m$ 在叉积中消失。因此精确方程不变。以第三系数为基准得到的 $a,b$ 是两项差，也完全不变，所以两个子流以及 $S_h$ 本身逐点不变。这不是一般分裂对任意拆法的保证，而是此处使用差值的结果。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 取 $r=1/\sqrt2$。第一小步转角为 $-ha r/2=-\pi/2$，把 $(r,0,r)$ 变成 $(r,r,0)$；第二小步转角为 $-hb r=-\pi/2$，变成 $(0,r,r)$；最后一步因第一分量为零而不转。$H_A+H_B$ 从 $ar^2/2=1/2$ 变为 $br^2/2=1/4$。被减掉的 $\gamma |m|^2/2$ 始终相同，所以原能量也改变。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 若 $A=0$，分裂只剩精确的 $B_h$；若 $B=0$，两个 $A_{h/2}$ 合成 $A_h$。若 $a=b=c\ne0$，减去常数 $c|m|^2/2$ 后剩 $-cm_3^2/2$，故精确运动是绕第三轴转角 $hcm_3$ 的旋转，特别是在赤道上静止。取 $\rho=1,m=(r,r,0)$、$r=1/\sqrt2$，并令 $h=\pi/(|c|r)$。两个第一轴半步角为 $-\operatorname{sgn}(c)\pi/2$（第一分量仍为 $r$），第一半步后第二分量为零，所以中间的第二轴步不转。最后在第一轴上累计转过 $-\operatorname{sgn}(c)\pi$，得到 $(r,-r,0)$，并非精确的静止解。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 有 $x=1/2,y=2,\sigma=1$，所以 $M_h=\bigl(\begin{smallmatrix}1/2&-2\\3/8&1/2\end{smallmatrix}\bigr)$。由 $\cos\theta=1/2$ 得 $\theta=\pi/3$。故离散频率为 $2\pi/3$，真频率为 $\rho\sqrt{ab}=2$，前者略大。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** 写 $M_h=-I+N$，其中 $N(0,1)=(-y,0)$，$N^2=0$。于是 $M_h^k=(-1)^k(I-kN)$，初始向量变为 $(-1)^k(ky,1)$。尽管唯一的特征值 $-1$ 模长恰为一，$y$ 非零，范数线性增长。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 连续生成矩阵的特征值为 $\pm1$，单位时间流的谱半径为 $e$。离散矩阵的 $\sigma=-1$，故特征多项式为 $\lambda^2-3\lambda+1$，谱半径为 $(3+\sqrt5)/2>1$。它小于 $e$，但没有消除增长方向。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 记 $d=1-\sigma/4,c=1-\sigma/2$、$g=|a|d,k=|b|$。因为 $a,b$ 同号，$gy=kxd$，且 $c^2+\sigma d=1$。将 $M_h=\bigl(\begin{smallmatrix}c&-y\\xd&c\end{smallmatrix}\bigr)$ 代入 $M_h^T\operatorname{diag}(g,k)M_h$：交叉项为 $c(kxd-gy)=0$，两个对角项分别为 $g(c^2+\sigma d)$ 与 $k(c^2+\sigma d)$。这正是原对角矩阵。两权均正；$\sigma\uparrow4$ 时 $u$ 方向权重趋于零。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 交换复合后，直接乘得到 $M'_h=\bigl(\begin{smallmatrix}c&-yd\\x&c\end{smallmatrix}\bigr)$，其中 $c=1-\sigma/2,d=1-\sigma/4$。迹、行列式都不变，故谱相同。稳定范围内写 $g=|a|,k=|b|d$，则 $gyd=kx$；和上一题一样，交叉项消失，对角项利用 $c^2+\sigma d=1$ 还原。故新不变量为 $\frac12|a|u^2+\frac12|b|(1-\sigma/4)v^2$，退化方向与原次序不同。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1。** $G$ 的方程是 $\dot q=q,\dot p=-p$，故 $P_h(q,p)=(e^{h^2}q,e^{-h^2}p)$。按括号约定 $\{H,G\}=q^2-p^2$。直接展开
+$$
+H\circ P_h=(e^{2h^2}q^2+e^{-2h^2}p^2)/2=H+h^2(q^2-p^2)+O(h^4),
+$$
+和定理的正号一致。若把共轭次序倒过来，括号符号就也会倒过来。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2。** $\nabla V=q^3$、$D^2V=3q^2$，所以 $L=3q^2p^2,W=q^6$。处理前 $H_2=q^2p^2/4-q^6/24$。处理的附加项为 $-(L-W)/16$，故处理后是 $(3q^2p^2+q^6)/48=q^2p^2/16+q^6/48$。这个函数不是常数，因而不能将“系数变了”说成整个算法已是四阶。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3。** 真流沿圆 $q^2+p^2=2E$ 恒速转一圈，$q^2,p^2$ 的平均均为 $E$，故 $H_2=p^2/12-q^2/24$ 的平均是 $E/24$。任一单值光滑 $G$ 的括号 $\{H,G\}$ 是沿这条圆的 $-dG/dt$，平均为零。因此两条不同能量圆上的处理后修正项平均不相等，不能同为一个常数。定理 15.2 排除四阶。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4。** 先后复合为 $P_{h_2}^{-1}S_{h_2}(P_{h_2}P_{h_1}^{-1})S_{h_1}P_{h_1}$。中间的因子是 $G$ 的时间 $h_2^2-h_1^2$ 流，即 $(q,p)\mapsto(e^{\gamma(h_2^2-h_1^2)}q,e^{-\gamma(h_2^2-h_1^2)}p)$。一般不为恒等，除非平方步长相同或 $\gamma=0$。因此固定 $h$ 时的中间相消不能直接用于变步。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5。** $J_{\rm ang}$ 的 Hamilton 流同时旋转 $q,p$，而 $T=|p|^2/2$ 和径向 $V(q)$ 对这个旋转均不变。故 $\{T,J_{\rm ang}\}=\{V,J_{\rm ang}\}=0$，两个子流各守恒 $J_{\rm ang}$，所以 Verlet 守恒它。由 Jacobi 恒等式，$\{\{T,V\},J_{\rm ang}\}=\{\{T,J_{\rm ang}\},V\}+\{T,\{V,J_{\rm ang}\}\}=0$。于是 $G$ 的正向流与反向流也都守恒同一量，三个映射的共轭仍守恒它。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1。** $V'=q^3,V''=3q^2$，故力梯度项为 $h^3q^5/12$。首推给 $p=-h/6$，第一次漂移到 $q_m=1-h^2/12$。中推后
+$$
+p_m=-h/6-(2h/3)q_m^3+(h^3/12)q_m^5=-5h/6+h^3/4+O(h^5).
+$$
+第二次漂移给 $q=q_m+hp_m/2=1-h^2/2+h^4/8+O(h^6)$；最后一推再减 $h q^3/6$，得到 $p=-h+h^3/2+O(h^5)$。这分别与真解的四次位置项和三次动量项吻合。单步中位置对 $h$ 为偶、动量对 $h$ 为奇，也可从这些多项式更新与初值 $(1,0)$ 直接检验，所以余项能按所写奇偶再高一阶。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2。** 若首个 $\mathsf A$ 来自第一段，其后的两次 $\mathsf B$ 系数合成一，平方项系数为 $1/2$，贡献 $a/2$。若首个 $\mathsf A$ 来自中段，之后只有最后一次 $\mathsf B$ 半步，平方项系数为 $(1/2)^2/2=1/8$，贡献 $(1-2a)/8$。合计 $a/4+1/8$。匹配真流的 $1/6$ 必须有 $a=1/6$。额外的 $\mathsf C=[\mathsf A,[\mathsf A,\mathsf B]]$ 只含两个 $\mathsf A$ 的混合单词，无法修补这个只有一个 $\mathsf A$ 的系数。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3。** 近似误差只通过 $h^3/36$ 的系数进中间动量，故该处状态误差为 $O(h^5)$。余下固定个数的小漂移、小踢步在紧集邻域上一致 Lipschitz，把它传到步末仍为 $O(h^5)$；再叠加精确规则的误差即可。若误差方向取 $h^2(-q_2,q_1)$，它符合大小要求，却不是某个标量势的梯度，因为雅可比反对称。位置固定的动量更新 $(q,p)\mapsto(q,p+F(q))$ 辛当且仅当 $DF$ 对称，这是拉回标准辛形式的直接条件；原精确踢步的雅可比是对称的，附加反对称项使中踢步不辛，和其它辛子映射复合也不能恢复辛性。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4。** 对此振子，$W=q^2$；两端动量推为 $p\mapsto p-aq$（$a=h/6$），中间参数为 $k=2h/3-h^3/36$，两次漂移长度为 $b=h/2$。中间的漂、推、漂矩阵是
+$$
+\begin{pmatrix}1-bk&2b-b^2k\\-k&1-bk\end{pmatrix}.
+$$
+两端各乘一次参数 $a$ 的下三角推矩阵，迹的一半为 $1-bk-a(2b-b^2k)=1-h^2/2+h^4/24-h^6/864$。它与 $\cos h$ 的差的首项是 $h^6/4320$。小 $h>0$ 时有椭圆谱 $e^{\pm i\theta_h}$，且 $\theta_h/h\to1$，由余弦中值定理先得 $\theta_h-h=O(h^5)$，再用介值角的 $\sin$ 为 $h+O(h^3)$，得到 $\theta_h-h=-h^5/4320+O(h^7)$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5。** $\{T,V\}=-p q^3$，故 $G=pq^3/12$。其方程为 $\dot q=q^3/12$、$\dot p=-p q^2/4$。由 $d(q^{-2})/dt=-1/6$（$q=0$ 可单独处理），得到
+$$
+\Phi_G^t(q,p)=\left(\frac{q}{\sqrt{1-tq^2/6}},\ p(1-tq^2/6)^{3/2}\right).
+$$
+第二项可代入验证，也满足 $pq^3$ 沿流恒定；$q=0$ 时公式保持原点的这一条坐标直线不动。对 $t=h^2$，须有 $1-h^2q^2/6>0$，可在任意固定紧集内取足够小的 $h$ 实现。反向 $t=-h^2$ 时对所有实 $q$ 分母为正；在正向定义域上先正向再反向，恰回到原状态。
+
+</div>

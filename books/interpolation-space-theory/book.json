@@ -69,6 +69,46 @@
       "file": "11_general_real_reiteration_and_dyadic_splittings.md"
     },
     {
+      "id": "calderon-strip-interpolation-spaces",
+      "file": "12_calderon_strip_interpolation_spaces.md",
+      "title": "第十二章　用一条解析路径装下两个端点：Calderón 复插值"
+    },
+    {
+      "id": "complex-interpolation-of-weighted-sequences",
+      "file": "13_complex_interpolation_of_weighted_sequences.md",
+      "title": "第十三章　幂指数取倒数，权重取几何平均：加权序列的复插值"
+    },
+    {
+      "id": "complex-interpolation-of-matrix-schatten-norms",
+      "file": "14_complex_interpolation_of_matrix_schatten_norms.md",
+      "title": "第十四章　矩阵插值：为什么走的是奇异值而不是各元素"
+    },
+    {
+      "id": "schatten-operators-and-finite-compression",
+      "file": "15_schatten_operators_and_finite_compression.md",
+      "title": "第十五章　用有限压缩看清无限维算子的紧性"
+    },
+    {
+      "id": "ky-fan-k-functional-and-weak-schatten-density",
+      "file": "16_ky_fan_k_functional_and_weak_schatten_density.md",
+      "title": "第十六章　实插值的最低费用就是头部奇异值之和"
+    },
+    {
+      "id": "holmstedt-real-interpolation-of-schatten-classes",
+      "file": "17_holmstedt_real_interpolation_of_schatten_classes.md",
+      "title": "第十七章　不同端点指数怎样把奇异值分成头尾"
+    },
+    {
+      "id": "schatten-products-and-exterior-power-inequalities",
+      "file": "18_schatten_products_and_exterior_power_inequalities.md",
+      "title": "第十八章　两个算子相乘，为什么要比较一串奇异值的乘积"
+    },
+    {
+      "id": "infinite-schatten-trace-duality-and-endpoints",
+      "file": "19_infinite_schatten_trace_duality_and_endpoints.md",
+      "title": "第十九章　所有有限块都能读出一个矩阵，无限维对偶究竟是哪一类算子"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

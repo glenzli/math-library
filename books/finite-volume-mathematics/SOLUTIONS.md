@@ -511,3 +511,314 @@ $$
 **练习 8.5 解。** 设本格为 $j$，平均 $U_j=-h^2/12$，两邻格均为 $-13h^2/12$，左边再一格为 $-49h^2/12$。因此 $d_j=h^2,\ d_{j+1}=-h^2,\ d_{j-1}=3h^2$，有 $s_j=0$、$s_{j-1}=h^2$。式（8.1）更新为 $-h^2/12-\lambda(1+\lambda)h^2/2$。精确平移是将 $w(x)$ 改为 $-(x-\lambda h)^2$ 再在 $[-h/2,h/2]$ 平均，给 $-h^2/12-\lambda^2h^2$。数值减精确为 $-\lambda(1-\lambda)h^2/2$，在固定 $0<\lambda<1$ 下是二阶大小的一步误差，而不是命题 8.3 对平滑单调区得到的 $O(h^3)$。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解 9.1。** 三个局部系数为 $(1/2,1/4,1/2)$。用周期上一格更新，得 $U^+=(2,3/2,3)$。旧质量为 $0+2\cdot2+4=8$，新质量为 $2+2(3/2)+3=8$。旧总变差按周期为 $|0-4|+|2-0|+|4-2|=8$，新总变差是 $|2-3|+|3/2-2|+|3-3/2|=3$；不乘格宽。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解 9.2。** $V^+=0$，而 $U^+=(0,3/4,1/2)$。不加权距离从 $1$ 变成 $3/4+1/2=5/4$。加权距离则从 $2$ 变到 $2(3/4)+1/2=2$。这里差没有混合正负，故加权距离等于守恒质量，允许刚好取等，不要求严格下降。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解 9.3。** $\nu=(3/2,3/4,3/2)$，更新得到 $(-1/2,3/4,0)$。质量是 $-1/2+2(3/4)=1$，仍等于初始 $1$；但首格变负，加权绝对值之和变成 $1/2+2(3/4)=2$，而原值为 $1$。质量依靠通量抵消保留，正性和收缩还需要系数非负。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解 9.4。** 由
+$$
+((1-s)a+sb)^2=(1-s)a^2+sb^2-s(1-s)(a-b)^2
+$$
+取 $s=\nu_j,a=U_j,b=U_{j-1}$，再乘回 $h_j$。前两项在周期求和等于旧平方熵，因为 $h_j\nu_j=d$ 是每格同一个常数。第三项正是所求差。在 CFL 且 $d>0$ 时，被扣去的各项非负；等号恰在每个 $\nu_j<1$ 的界面都有 $U_j=U_{j-1}$ 时成立，而 $\nu_j=1$ 的项没有附加约束。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解 9.5。** 两格中心相隔 $3h/2$，相邻平均值差 $9h/2$，本格 $\nu_j=1/4$，故数值上减少 $9h/8$。精确减少 $md=3h/2=12h/8$，所以数值减精确为 $3h/8>0$。$\tau=d/a=h/(2a)$，相除得到 $3a/4$，并不随 $h$ 减小而趋零。这是在式 (9.4) 给定的局部仿射情形下的现象。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 一次 Euler 得 $Y=(2,3/2,3)$。再更新，首格用 $1/2$ 的邻值，得 $5/2$；第二格为 $(3/4)(3/2)+(1/4)2=13/8$；末格为 $(3+3/2)/2=9/4$。与初始取平均给出 $S_2(U)=(5/4,29/16,25/8)$。代入加权质量，$5/4+2(29/16)+25/8=8$，也可从每级守恒立即得到。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 记两组初始距离为 $d_0$，第一阶段距离 $d_1\le d_0$。第二级相减后用三角不等式和 Euler 收缩，得 $d_2\le(3/4)d_0+(1/4)d_1\le d_0$。最后同理 $d_3\le(1/3)d_0+(2/3)d_2\le d_0$。每个状态都从凸集中的状态用 Euler 及凸组合生成，因此可以在每一级合法应用 Euler 的两解条件；相同理由也保护非负性。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** $\nu=3/2$ 时式 (10.3) 的系数分别为 $1-3/2+9/8=5/8$、$3/2-9/4=-3/4$、$9/8$。三格里三个移位位置互异，取单位脉冲就有下游一格读到 $-3/4$。三个系数之和 $5/8-6/8+9/8=1$，故它破坏正性但不破坏总质量。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 记 $e=1+z$ 为一次 Euler 的乘子，则 $S_2$ 的乘子为 $(1+e^2)/2=1+z+z^2/2$，首次与指数在三次项不匹配。第三级法的中间乘子为 $3/4+e^2/4$，末式给 $1/3+(2/3)e(3/4+e^2/4)=1+z+z^2/2+z^3/6$，第一个缺项是 $z^4/24$。这项测试能检查线性阶数；一般非线性阶数不能单靠这个测试得到，需验证 (10.2) 的两个三次项。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 对 $\nu=1$，一次 Euler 为 $S$，将任一基向量移到下一个基向量；两次则移到再下一处。二级法给 $\tfrac12U+\tfrac12S^2U$，两个脉冲所在格不同，故产物在两格各有 $1/2$，不是单个单位脉冲。有限个脉冲组成的集合不凸；在包含它们的凸包（非负、和为一的单纯形）内，定理并未失效。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** 两边阻力项为 $1/2$ 和 $1/4$，所以 $\tau_\sigma=2/(3/4)=8/3$，$Q_{K,L}=(8/3)\cdot3=8$。左段给 $U_\sigma=3-(1/2)\cdot8/(2\cdot1)=1$；右段给 $U_\sigma=0+1\cdot8/(2\cdot4)=1$。一个面值确实同时承担两边通量。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** 左格平衡为 $U_1-U_2+2(U_1-1)=0$，右格为 $U_2-U_1+U_2=0$，即 $3U_1-U_2=2$、$2U_2=U_1$。所以 $U_1=4/5,U_2=2/5$，左向右流量 $2/5$。左边界外向通量为 $-2/5$，右边界外向为 $2/5$；入、出及公共面传递均相同，两个格各自收支为零。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** 设 $U_2=0$，第一格给 $2(U_1-U_2)=2$、第三格给 $U_3-U_2=1$，故 $U=(1,0,1)$。第二格两面外向和为 $-2-1=-3$，如所要求。总源为零所以并无矛盾；等体积零均值要求减去均值 $2/3$，得到 $(1/3,-2/3,1/3)$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** $\nabla u=(0,1)$，故真流量 $-a|\sigma|\nabla u\cdot n=0$。但 $(U_L-U_K)=(0,1)\cdot(1,1)=1$，任何正 $\tau_\sigma$ 都给 $Q_{K,L}=-\tau_\sigma\ne0$。格心差包含切向位移造成的浓度差，改用另一正的谐均或距离因子不能把它除掉。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 无解。第一分量的两格源量和为一、第二分量为负一，各自都不为零。加起来虽为零，但两个分量之间没有通量，组内公用面又抵消；所以必须分别满足源量和为零。当两组分别相容时，每组各有一个可加的常数，不只是一个共同自由常数。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 初始两格向量为 $(1,0)$，初始向右流量为三，所以一步得 $(1-3h,3h/2)$。当 $h=1/4$，得 $(1/4,3/8)$，均非负；当 $h=1/2$，得 $(-1/2,3/4)$，第一格为负。两情形的体积加权和都为一，说明质量账通过不能替代保正检查。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 取半步时，方程为 $\begin{pmatrix}5/2&-3/2\\-3/2&7/2\end{pmatrix}U^1=(1,0)^{\mathsf T}$，行列式 $13/2$，得 $U^1=(7/13,3/13)$。加权量 $7/13+2(3/13)=1$。两格连通且无流，最后共同值为 $1/(1+2)=1/3$，不是两个初始格值的普通平均 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 记 $W=U_1-U_2$。两个显式标量式一减，得 $W^{n+1}=W^n-h\tau(1/m_1+1/m_2)W^n$。隐式的扩散项在新步，故相减给 $W^{n+1}=W^n-h\tau(1/m_1+1/m_2)W^{n+1}$，解出所需倒数。零均值时 $U_1=m_2W/(m_1+m_2)$、$U_2=-m_1W/(m_1+m_2)$，故能量比为
+$$
+\frac{\tau W^2}{m_1m_2W^2/(m_1+m_2)}=\tau(1/m_1+1/m_2),
+$$
+正是 $\lambda$。小步例 $h=1/4$ 时 $h\lambda=9/8$，显式差值倍率 $-1/8$，确有变号；变号不意味着任何格子为负，只是两格谁大谁小交换了。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 矩阵与练习 12.2 相同，右端改为 $(1/2,-1/2)^{\mathsf T}$。解得 $(2/13,-1/13)$，加权和确实为零，和 (12.3) 一致。非负保序结论要求非负输入与非负右端，这里第二源量为负，因此出现负值不构成反例。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** $(1+2h)U^{n+1}=U^n+2hg$，故稳态为 $g$，偏差更新 $U^{n+1}-g=(U^n-g)/(1+2h)$。除非已经到稳态，否则一格会与边界交换物质，原始浓度总量并不守恒。无流边界守恒结论不适用于给定边界浓度的情形。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 此时 $\Psi=0$。设两段长度为 $h_1,h_2$、扩散系数为 $D_1,D_2$，则
+$$
+J=\frac{u_L-u_R}{h_1/D_1+h_2/D_2}.
+$$
+两段各贡献长度除以导通率的阻力；等效扩散率为 $(h_1+h_2)/(h_1/D_1+h_2/D_2)$。这是长度加权的调和平均，不是算术平均：例如等长度且 $D_1=1,D_2=3$，等效值为 $3/2$ 而不是 $2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** $B(P)=\log2$、$B(-P)=2\log2$，所以 $J=(\log2)(2u_L-u_R)$，恰在 $u_R=2u_L$ 时为零。中心通量对所给数据为 $(3/2)\log2-1$，并非零（严格为正，可由 $\log2=\int_1^2 dx/x>2/3$，对严格凸函数 $1/x$ 用区间平均得到）。中心通量在这个有限 Péclet 数上未保持真实的零通量剖面。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 取 $u_L=0,u_R=1$。当 $P>2$，$J_{\rm c}=a/2-D/h>0$，于是左格的体积乘导数为 $-J_{\rm c}<0$，左格由零变负。拟合通量却给 $J=-DB(P)/h<0$，右格正好向左格搬运物质；一般正性由两点系数的严格符号和定理 13.3 得到。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 写 $\ell=\log2$，则全段 $P=2\ell$，但分母为
+$$
+\int_0^1 2^{-x}dx+\frac12\int_1^2 2^{-x}dx
+=\frac{1}{2\ell}+\frac{1}{8\ell}=\frac{5}{8\ell}.
+$$
+所以 $J=(8\ell/5)(u_L-u_R/4)$。若仍保持 $a/D=\ell$ 而把第二段扩散系数改为 $1$，$P$ 不变，第二段积分却翻倍，从而通量改变。$P$ 只决定零通量的端值比例，分母还控制传输的速率。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 展开一步，$u_i$ 自身的系数为 $1-\Delta t(\beta_{i-1}+\alpha_i)/m_i$；其他进入这行的系数非负。因此条件充分，若该系数负，取只有这一格为正的初态便使下一步此格为负，给必要性。在质量坐标上，该步矩阵为 $I+\Delta t K$，各列和仍为 $1$；在条件下逐元非负，所以用与定理 13.3 相同的列和估计，即得加权 $\ell^1$ 不放大。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 第十三章给出零通量的比例 $u_{i+1}/u_i=e^{P_i}$，所以绕一周的比值乘积须为 $1$，等价于 $\sum_iP_i=0$。反向从任意正的起始浓度逐边乘比值，就得到正的周期零通量态。匀漂移且网格周期时，若 $a\ne0$，有 $\sum P_i=aL/D\ne0$（$L$ 为总长度且 $D$ 常数）。但常浓度给所有格面相同的通量 $a u$，进入和离开各格的量相减为零。因此它是定常态，但有恒定环流。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 差的导数为 $-c(1/\pi_1+1/\pi_2)(v_1-v_2)$，故衰减率 $\lambda=c(1/\pi_1+1/\pi_2)$。对加权均值为零的 $w$，写差 $\Delta=w_1-w_2$，则 $w_1=\pi_2\Delta/(\pi_1+\pi_2)$、$w_2=-\pi_1\Delta/(\pi_1+\pi_2)$。于是 $\sum_i\pi_i w_i^2=\pi_1\pi_2\Delta^2/(\pi_1+\pi_2)$，边能量为 $c\Delta^2$，Rayleigh 商正是 $\lambda$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 令 $w^j=v^j-\bar v$，在更新式上乘 $w^{n+1}$ 并加和。若 $\|w\|_\pi^2=\sum_i\pi_i w_i^2$，逐边配对得到
+$$
+(w^n,w^{n+1})_\pi
+=\|w^{n+1}\|_\pi^2+h\sum_{\{i,j\}}c_{ij}(w_i^{n+1}-w_j^{n+1})^2
+\ge(1+h\lambda_*)\|w^{n+1}\|_\pi^2 .
+$$
+这里 $w^{n+1}$ 加权均值零，由质量守恒。再用 Cauchy–Schwarz 得 $\|w^{n+1}\|_\pi\le\|w^n\|_\pi/(1+h\lambda_*)$（若新范数为零则自动成立），平方即得。这是平方能量的估计，熵的离散不等式来自另一条凸性论证。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 乘第 $i$ 格方程以 $p v_i^{p-1}$，求和得到
+$$
+\frac{d}{dt}\sum_i\pi_i v_i^p=
+-p\sum_{\{i,j\}}c_{ij}(v_i-v_j)(v_i^{p-1}-v_j^{p-1})\le0,
+$$
+因 $v^{p-1}$ 在非负半轴递增。即便取 $p\to\infty$ 得到的也是 $v_i=u_i/\mu_i$ 的最大值，不是带着空间变化的 $\mu_i$ 的 $u_i$ 最大值。下一题给出后者严格增长的例子。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** $c=(\int_0^{\log2}e^x dx)^{-1}=1$，$\mu=(1,1/2)$，所以 $\pi=(1,1/2)$。初始比值是 $(1,2)$，总量 $S=2$，平衡比值 $\bar v=4/3$。差值由习题 14.2 以速率 $3$ 衰减，从而
+$$
+v_1(t)=\frac43-\frac13e^{-3t},\qquad
+v_2(t)=\frac43+\frac23e^{-3t},
+\qquad
+u_1(t)=v_1(t),\quad u_2(t)=\tfrac12v_2(t).
+$$
+平衡浓度为 $(4/3,2/3)$。对任意正时间，左格浓度已大于初始最大值 $1$，但两格比值始终在 $[1,2]$ 内，质量也一直为 $2$。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**习题 15.1 解。** 展开平方差，$\sum_{i<j}(f_i-f_j)^2=N\sum_i(f_i-\bar f)^2=N^2\operatorname{Var}_\pi(f)$。每条边同系数 $c$，故任意非常向量的 Rayleigh 商均为 $cN^2$。对零均值模，式（15.1）的右侧等于 $c(\sum_jf_j-N f_i)=-cN f_i$；再除以权重 $1/N$ 得 $\dot f_i=-cN^2f_i$，和谱隙完全一致。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**习题 15.2 解。** 三个余弦模可取 $(1,1,1)$、$(1,0,-1)$、$(1,-2,1)$，负生成元是九倍的三点链 Laplacian。依次作用给本征值 $0,9,27$，故谱隙九。在任一条边上，跨过该边的点对只有一对相邻和一对相隔两格，每对权都为 $1/9$，阻力分别 $1/3,2/3$；故 $G=(1/9)(1/3+2/3)=1/9$，此例的路径下界正好取到九。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**习题 15.3 解。** 每个链路径阻力不超过 $2+\varepsilon^{-1}$；每条边跨越的左、右点对权之和是两侧质量的乘积，不超过 $1/4$，故 $G\le(2+\varepsilon^{-1})/4$，下界给 $\lambda\ge4\varepsilon/(1+2\varepsilon)$。取 $U$ 为左两格，$\pi(U)=1/2$、唯一跨边系数 $\varepsilon$，式（15.4）给 $\lambda\le4\varepsilon$。除以 $\varepsilon$ 后夹逼得到四。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**习题 15.4 解。** 方差是关于常数 $b$ 的最小值 $\operatorname{Var}_\pi(f)=\min_b\sum_i\pi_i(f_i-b)^2$。将实现旧方差的 $b$ 代入新方差并用权界，得 $\operatorname{Var}_{\pi'}(f)\le M\operatorname{Var}_{\pi}(f)$，不要求两个最小点相同。新能量至少为 $\beta$ 倍旧能量，故每个非常向量的新商至少是其旧商的 $\beta/M$ 倍，取下确界得到所求。若强行减去同一个平均值，可能就没有得到其中一份真正的方差。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**习题 15.5 解。** 由 Cauchy–Schwarz，
+$$
+d_{\rm TV}(p(t),\pi)=\tfrac12\sum_i\pi_i|r_i(t)-1|
+\le\tfrac12\sqrt{\operatorname{Var}_\pi(r(t))}
+\le\tfrac12 e^{-\lambda t}\sqrt{\operatorname{Var}_\pi(r(0))}.
+$$
+末步用平方起伏按 $e^{-2\lambda t}$ 衰减。若 $U=\sqrt{\operatorname{Var}_\pi(r(0))}\le2d$，不必等待；否则 $t\ge\lambda^{-1}\log(U/(2d))$ 即充分。使用路径得到的谱隙下界替换 $\lambda$ 仍安全，只会让等待时间估计更保守。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**习题 16.1 解。** 两数不等时，Cauchy–Schwarz 的两个因子在正长度区间上不成比例，故严格不等；两数相等时两侧都为零。设 $a=b(1+\varepsilon)$，则左侧 $(a-b)(\log a-\log b)=b\varepsilon\log(1+\varepsilon)=b\varepsilon^2+O(\varepsilon^3)$；右侧 $4b(\sqrt{1+\varepsilon}-1)^2=b\varepsilon^2+O(\varepsilon^3)$。因此沿非零扰动趋于零时，两边的比趋于一。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**习题 16.2 解。** 两格差在式（15.1）中按 $4c$ 衰减，所以谱隙 $4c$，$M=2$，给 $\alpha=8c/(2+\log2)$。对所给状态，
+$$
+H=\tfrac12[(1+\delta)\log(1+\delta)+(1-\delta)\log(1-\delta)]
+ =\delta^2/2+O(\delta^4),
+$$
+而 $\mathcal D=c(2\delta)\log[(1+\delta)/(1-\delta)]=4c\delta^2+O(\delta^4)$。两者比趋于 $8c=2\lambda$，大于式（16.2）给的保守全局速率。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**习题 16.3 解。** 正差只在第一格，所以全变差是 $0.3$。合并成第一格与其余格后，下界为 $0.6\log2+0.4\log(4/7)\approx0.1920$。完整熵是 $0.6\log2+0.1\log(1/3)+0.3\log(3/4)\approx0.2197$。分组 Jensen 保证前者不超过后者；二项下界又不小于 $2(0.3)^2=0.18$。数值只用来核对，两重不等式的方向来自公式。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**习题 16.4 解。** 初始 $r_i=1/\pi_i$，其他密度零，故 $H_0=\log(1/\pi_i)$。任意 $t\ge0$ 有 $d_{\rm TV}\le\sqrt{H_0/2}\,e^{-\alpha t/2}$；取
+$$
+t\ge \max\!\left\{0,\ \alpha^{-1}\log\frac{H_0}{2\varepsilon^2}\right\}
+$$
+即充分。初态可能有许多零格并无问题，因为 $r\log r$ 在零取连续值，正时间的耗散估计延至起点。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**习题 16.5 解。** 逐步代入给 $H_k\le H_0\prod_{j<k}(1+\alpha h_j)^{-1}$。对 $0\le h\le h_{\max}$，凹函数 $\log(1+\alpha h)$ 位于连接零与 $h_{\max}$ 的弦以上，所以
+$$
+\sum_{j<k}\log(1+\alpha h_j)
+\ge \frac{\log(1+\alpha h_{\max})}{h_{\max}}\sum_{j<k}h_j .
+$$
+取负并指数化即给物理时间的指数界，速率是 $\log(1+\alpha h_{\max})/h_{\max}$。若只写步数而步长可以趋零，则步数不能替代已经推进的时间。
+
+</div>

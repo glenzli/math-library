@@ -74,6 +74,46 @@
       "title": "第十二章　环面结群的中心与边界斜率"
     },
     {
+      "id": "uniform-tubular-neighborhoods-of-smooth-knots",
+      "file": "13_uniform_tubular_neighborhoods_of_smooth_knots.md",
+      "title": "第十三章　每处都能套小管，怎样让整条结共用一个半径"
+    },
+    {
+      "id": "framing-twists-self-linking-and-preferred-longitude",
+      "file": "14_framing_twists_self_linking_and_preferred_longitude.md",
+      "title": "第十四章　推离线绕了几次：框架、自链接与首选经线"
+    },
+    {
+      "id": "cyclic-branched-covers-and-filling",
+      "file": "15_cyclic_branched_covers_and_filling.md",
+      "title": "第十五章　沿纽结换层，怎样把外部覆盖封成闭流形"
+    },
+    {
+      "id": "branched-cover-homology-and-alexander-specialization",
+      "file": "16_branched_cover_homology_and_alexander_specialization.md",
+      "title": "第十六章　为什么二层分支覆盖会读到 Alexander 多项式在负一处的值"
+    },
+    {
+      "id": "cyclic-cover-fourier-blocks-and-alexander-products",
+      "file": "17_cyclic_cover_fourier_blocks_and_alexander_products.md",
+      "title": "第十七章　多层分支覆盖在每个单位根处各留下什么"
+    },
+    {
+      "id": "modular-cyclic-cover-homology-and-repeated-roots",
+      "file": "18_modular_cyclic_cover_homology_and_repeated_roots.md",
+      "title": "第十八章　模素数同调：重根时要看整段局部关系"
+    },
+    {
+      "id": "temperley-lieb-diagram-basis-and-closure-trace",
+      "title": "第十九章　不交叉的弧怎样变成可以相乘的代数基",
+      "file": "19_temperley_lieb_diagram_basis_and_closure_trace.md"
+    },
+    {
+      "id": "jones-wenzl-projectors-and-loop-specialization",
+      "title": "第二十章　怎样扣掉所有横弧，留下能重复使用的一块图",
+      "file": "20_jones_wenzl_projectors_and_loop_specialization.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -69,6 +69,26 @@
       "title": "第十一章　调价格时，怎样恢复原问题的方案"
     },
     {
+      "id": "robust-linear-constraints-and-budgeted-uncertainty",
+      "file": "12_robust_linear_constraints_and_budgeted_uncertainty.md",
+      "title": "第十二章　把每个误差都算进去，还是只防最坏的几项"
+    },
+    {
+      "id": "finite-scenario-cvar-and-recourse",
+      "file": "13_finite_scenario_cvar_and_recourse.md",
+      "title": "第十三章　有场景概率以后，怎样控制最坏一段尾巴"
+    },
+    {
+      "id": "deterministic-lot-sizing-and-inventory-intervals",
+      "file": "14_deterministic_lot_sizing_and_inventory_intervals.md",
+      "title": "第十四章　已经知道每天要多少，为什么只需挑哪天开一批"
+    },
+    {
+      "id": "newsvendor-quantiles-and-base-stock-policies",
+      "file": "15_newsvendor_quantiles_and_base_stock_policies.md",
+      "title": "第十五章　需求还没揭晓，应该把库存补到多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

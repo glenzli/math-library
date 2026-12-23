@@ -570,3 +570,347 @@ $$
 **9.5** 在第一种半链里，第一根实际连接弹簧是 $u_0$ 到 $v_0$ 的劲度 $1$，切掉的是格间弹簧 $3$，故补偿劲度为 $3$。取原胞元时体绕数是 $-1$，且补偿端有一个开隙中点模。第二种从 $v_0$ 开始，第一根实际连接弹簧是 $v_0$ 到 $u_1$ 的劲度 $3$，切掉的是 $u_0$ 到 $v_0$ 的劲度 $1$，因此补偿劲度为 $1$。用新胞元 $(v_n,u_{n+1})$，格内劲度为 $3$、格间为 $1$，体绕数为零，且定理 9.2 给出没有开隙局域模。两种半链的无限体频带相同，但实际切口与补偿条件不同。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 在三个点平方频率分别是 $4$、$16$、$20$，所以频率为 $2,4,2\sqrt5$。在 $(\pi/2,0)$，$\omega^2=4\sin^2(\pi/4)=2$，且 $(a\sin q_1,b\sin q_2)=(1,0)$，故群速度为 $(1/\sqrt2,0)$。两个方向的刚度不同，即使角度分量对换，也不一定得到相同频率。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 取轴向 $(k,0)$，平方频率为 $a k^2-a k^4/12+O(k^6)$。对角方向取 $(k/\sqrt2,k/\sqrt2)$，两个二次项合成同一个 $a k^2$，而两个四次幂之和仅为 $k^4/2$，所以为 $a k^2-a k^4/24+O(k^6)$。最先看到方向区别的是四次项。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 第一方向的偶数周期格含 $q_1=\pi$，平方正弦项可取到 $1$。第二方向是奇数周期格，最靠近 $\pi$ 的两个角距它 $\pi/N_2$，所以最大的 $\sin^2(q_2/2)$ 为 $\sin^2((\pi-\pi/N_2)/2)=\cos^2(\pi/(2N_2))$。两个方向的选择彼此独立，可同时取最大，代入 (10.2) 即得所求。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 记 $A=c_1^2\xi_1^2+c_2^2\xi_2^2>0$、$B=(c_1^2\xi_1^4+c_2^2\xi_2^4)/12$。对 (10.5) 的平方根在 $A$ 附近展开，
+$$
+\omega(h\xi)=\sqrt A-\frac{h^2B}{2\sqrt A}+O(h^4).
+$$
+$\xi=0$ 时 $\omega(0)=0$ 对任意 $h$ 已精确成立，但 $A=0$，不能对这里的平方根使用在正数 $A$ 处的一阶 Taylor 公式。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** $\omega^2=2a+2b=10$，两个速度为 $1/\sqrt{10},4/\sqrt{10}$。左边为 $(1/10)/1+(16/10)/4=1/10+4/10=1/2$，没有恰取上界。证明中的 $\cos^2(q_i/2)$ 在此都等于 $1/2$，所以严格下降的来源可以直接看见。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 所求概率是 $(2/\pi)\arcsin(1/2)=(2/\pi)(\pi/6)=1/3$。也可直接数角的长度：在 $[-\pi,\pi]$ 中满足条件的是 $[-\pi/3,\pi/3]$，其长度为总长度的三分之一。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 均匀角 $Q$ 上 $\mathbb E\cos Q=0$、$\mathbb E\cos^2Q=1/2$。由于 $U=(1-\cos Q)/2$，所以 $\mathbb E U=1/2,\ \operatorname{Var}(U)=1/8$。独立两方向相加得 $\mathbb E S=1,\ \operatorname{Var}(S)=1/4$。最后乘 $4\kappa$ 得 $\mathbb E\lambda=4\kappa$、$\operatorname{Var}(\lambda)=4\kappa^2$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 由 $\lambda=4\kappa S$，密度 $\rho_\lambda(\lambda)=(4\kappa)^{-1}g(\lambda/(4\kappa))$，因此 $\lambda\downarrow0$ 时趋于 $1/(4\pi\kappa)$。再令 $\lambda=\omega^2$，对 $\omega>0$ 角频率的密度是 $2\omega\,\rho_\lambda(\omega^2)$，故首项为 $\omega/(2\pi\kappa)$。两种变量的带底密度不一样，差别是换元的 Jacobian。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 用两侧对称及 (11.4)，概率是
+$$
+2\int_0^\epsilon \left(\frac{2}{\pi^2}\log(1/t)+O(1)\right)dt
+=\frac4{\pi^2}\epsilon\log(1/\epsilon)+O(\epsilon).
+$$
+除以带宽 $2\epsilon$ 后比值随 $\epsilon\downarrow0$ 增大，故每单位宽度的模式比例变高。但概率本身趋于零，所以单个点没有质量。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 条件 $\lambda=4\kappa$ 等价于 $\cos q_1+\cos q_2=0$。固定 $q_1$，解为 $q_2\equiv\pi+q_1$ 或 $q_2\equiv\pi-q_1$（模 $2\pi$）。因 $N$ 偶，两个角都在周期格上；只有 $q_1=0$ 或 $\pi$ 时这两个解合并，其余 $N-2$ 个 $q_1$ 各给两解。因此共有 $2(N-2)+2=2N-2$ 个，比例 $(2N-2)/N^2$ 趋零。这与连续密度在该点有可积奇性一致。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 令原点相对质量为 $\beta\ge1$，其余为一。将方程与 $u$ 作 $\ell^2$ 内积，得 $\langle u,Tu\rangle=\lambda[\|u\|^2+(\beta-1)|u(0)|^2]$。由 Fourier 符号 $0\le t\le8$，左端 $\le8\|u\|^2$；若 $u\ne0$ 且 $\lambda>8$，右端至少是 $\lambda\|u\|^2>8\|u\|^2$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 由 (12.2)，减重比例 $\epsilon=1/[\lambda G_{\lambda-8}(0)]$，质量比为
+$$
+1-\frac1{\lambda G_{\lambda-8}(0)} .
+$$
+$\lambda G_{\lambda-8}(0)$ 随 $\lambda$ 严格递减，故较小质量比对应较大 $\epsilon$ 与较大的 $\lambda$。还可以用 $J$ 的值域 $(1,\infty)$ 核对质量比确在零与一之间。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 旋转或反射保持 $T$、原点与 $\delta_0$，故四个相邻点的响应相等。在原点用核方程得 $(4+\delta)G_\delta(0)-4G_\delta(e_1)=1$，所以
+$$
+G_\delta(e_1)=\frac{(4+\delta)G_\delta(0)-1}{4}.
+$$
+路径展开表明该值严格正，但回到物理模态要乘 $(-1)^{x_1+x_2}$，所以最近邻的符号与原点相反。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 第十一章原来的频率平方除以 $\kappa$ 后，对 $t=4S$ 的密度在零处趋于 $(1/4)(1/\pi)=1/(4\pi)$。于是
+$$
+G_\delta(0)=\int_0^8\frac{\rho_T(s)}{\delta+s}\,ds.
+$$
+给定任意 $\eta>0$，取固定小 $b$ 使得 $0<s<b$ 时 $|\rho_T(s)-1/(4\pi)|<\eta$。这段积分以 $\log[(\delta+b)/\delta]$ 为共同因子，被 $1/(4\pi)\pm\eta$ 控制；$s\ge b$ 的积分有界于 $1/b$。除以 $\log(1/\delta)$ 先取极限，再让 $\eta\downarrow0$，得到 $1/(4\pi)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** $\delta=1$ 时 (12.3) 给 $G_1(x)\le(4/5)^{10}\approx0.1074$。推导把每个合法步长 $k\ge10$ 上到达同一格点的路径数，一律用所有 $4^k$ 条长度 $k$ 的方格路径上界。因此未区分路径终止位置、步数奇偶等约束，所得几何尾只是上界，不能由它认定实际核达到这个值或恰好按 $4/5$ 衰减。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 相邻时反号支要求 $\epsilon>1/2$，同号支总存在。质量比 $2/5$ 给减重 $\epsilon=3/5$，因此有两支，各通道一支；质量比 $3/4$ 给 $\epsilon=1/4$，只有同号支。各个频率下的空间维数都是一，因为两个通道的响应矩阵本征值不同。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 此时 $\epsilon=1/2$，所以 $\epsilon C_{e_1}=1$。$J_-$ 严格递减，任何 $\lambda>8$ 时 $\epsilon J_-(\lambda)<1$，故没有带上反号根。若强在带顶使用两点反号源，交错场的 Fourier 变换正比 $(1-e^{-iq_1})/t(q)$。在 $|q_1|\ge |q|/2$ 的小圆锥内其模至少为常数除以 $|q|$，平方在二维径向积分对数发散。标量极限匹配等于一不代表重构的场属于 $\ell^2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 单缺陷条件为 $J(\lambda_0)=1/\epsilon$。在这个 $\lambda_0$ 上，同号响应 $J_+(\lambda_0)$ 增加了严格正的 $\lambda_0G_{\lambda_0-8}(d)$；反号则减去它。两响应都随 $\lambda$ 严格下降，所以同号交点只能移向更大 $\lambda$，反号交点（若存在）只能移向更小 $\lambda$。即 $\lambda_-<\lambda_0<\lambda_+$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 设 $\Omega=\sqrt{\kappa/m}$。由命题 13.3，平方值差 $0<\lambda_+-\lambda_-\le2Cr^{|d|_1}$。角频率差为
+$$
+\omega_+-\omega_-=
+\Omega\frac{\lambda_+-\lambda_-}{\sqrt{\lambda_+}+\sqrt{\lambda_-}}
+\le\frac{\Omega C}{\sqrt8}\,r^{|d|_1},
+$$
+因为两个 $\lambda$ 均大于八。这是上界，并非断言差必按同一个底数渐近。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 原点不改符号，$d$ 点乘 $(-1)^{d_1+d_2}$。若 $d=(1,0)$，此因子为负，故交错同号支的物理位移反号，交错反号支的物理位移同号。若 $d=(2,0)$，因子为正，两个名字分别对应原位移的同号与反号。这里判断的是存在该支时的符号，是否存在仍由 $C_d$ 与 $\epsilon$ 的阈值决定。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 缺陷空间一维，$u^\perp=\{0\}$，因此没有压缩谱，发散通道恒给一支。此时 $B(\lambda)$ 的唯一元素为 $\epsilon_1\lambda G_{\lambda-8}(0)$，故标量匹配式正是 $1=\epsilon_1\lambda G_{\lambda-8}(0)$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 压缩直线的单位向量为 $(\sqrt{\epsilon_2},-\sqrt{\epsilon_1})/\sqrt{\epsilon_1+\epsilon_2}$。$C$ 只有两个相同的非对角项 $-8D(d)\sqrt{\epsilon_1\epsilon_2}$，故在该向量上的二次型是
+$$
+\frac{16\epsilon_1\epsilon_2}{\epsilon_1+\epsilon_2}D(d).
+$$
+相邻时第十三章用坐标对称证明 $D(d)=1/4$；等比例 $\epsilon$ 时得到 $2\epsilon$，所以第二支当且仅当 $\epsilon>1/2$ 出现。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 此时 $u^\perp$ 是和为零的平面。交换两个邻点不变，故该平面上两个相互正交的单位向量 $(0,1,-1)/\sqrt2$ 和 $(-2,1,1)/\sqrt6$ 对角化压缩。非对角条目分别是 $-8\epsilon d_{\rm e}$（原点和两邻点）与 $-8\epsilon d_{\rm diag}$（两邻点之间），代入二次型得到
+$$
+8\epsilon d_{\rm diag},
+\qquad \frac{8\epsilon}{3}(4d_{\rm e}-d_{\rm diag}).
+$$
+两条阈值需分别与 $1$ 比较，不凭缺陷个数预先决定模式数。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** Fourier 一侧要求 $\widehat v=p(q)/t(q)$，其中 $p(q)=\sum_j b_j e^{-iq\cdot d_j}$。如果 $p(0)\ne0$，商在零点邻域量级为 $|q|^{-2}$，平方不可积。若 $p(0)=0$ 但 $\nabla p(0)\ne0$，在线性项远离零的一个开圆锥里，$|p(q)|\ge c|q|$，商的平方至少量级 $|q|^{-2}$，二维积分仍发散。若两项都为零，Taylor 给 $p(q)=O(|q|^2)$，商在原点邻域有界、别处光滑，所以属于 $L^2$，反演得所需惟一 $\ell^2$ 解。因为 $p(0)=\sum b_j$、$\nabla p(0)=-i\sum b_jd_j$，即得结论。真实阈值模态还要求每项 $b_j=8\epsilon_j v(d_j)$；外加源可逆的条件并不能保证这组反馈匹配。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 全部减重同乘 $\sigma$ 时，$B(\lambda)$ 恰变为 $\sigma$ 乘固定权重下的矩阵。对当前存在的每一个排序根，若增大 $\sigma$，原 $\lambda$ 的对应特征值就严格大于一；曲线随 $\lambda$ 严格递减，且高频极限仍小于一，所以新根严格在原根之上，原模式不会消失。其他带边极限也按 $\sigma$ 放大，可能越过一产生新根，但不能降低计数。
+
+</div>
+
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 第十三章给出 $D((1,0))=1/4$。仅两个有序非对角点对贡献，所以 $\mathcal D=2\rho^2/4=\rho^2/2$，$S=2\rho$。代入定理 15.2 得极限 $\exp(-\pi/2)$。这里的参照是总减重 $2\varepsilon\rho$ 的单点，而不是其中一粒减重 $\varepsilon\rho$ 的点。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 非对角点对给 $\mathcal D=\rho_1\rho_2/2$。因此比值极限是 $\exp[-2\pi\rho_1\rho_2/S^2]$。固定 $S$ 时，$\rho_1\rho_2=S^2/4-(\rho_1-\rho_2)^2/4$，在等分时最大，故比值最小为 $e^{-\pi/2}$。先对每个固定权重取 $\varepsilon\downarrow0$，再令一侧权重趋零，所得数值趋于 $1$；这一步不主张两个极限可任意交换。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 共有四对边邻点、两对对角点，各自需数两个顺序。若共同权重为 $\rho$，则 $S^2=16\rho^2$ 且
+$$
+\mathcal D=2\rho^2\bigl[4D((1,0))+2D((1,1))\bigr].
+$$
+代入边位移常数 $1/4$，得到比值极限 $\exp[-\pi/2-\pi D((1,1))]$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** $B$ 是实对称矩阵，弱缺陷下最高通道简单，可以选实本征向量使其与 $e$ 的内积为正。向量 $a$ 趋于逐项正的 $e$，故两点交错坐标 $v$ 最终同号，且比值趋于 $1$。原物理坐标 $u(d)=(-1)^{d_1+d_2}v(d)$ 给两点不同的奇偶符号，故两振幅最终反号、比值趋于 $-1$。这里 $d=(d_1,d_2)$ 是一个格点的两个坐标。全局乘非零常数会在比值里抵消，所以无需先求全格点范数。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 用同一个减重 $\varepsilon S$ 的单点作参照，给两份定理 15.2 的比值，再相除：
+$$
+\frac{\delta_1(\varepsilon)}{\delta_2(\varepsilon)}
+\longrightarrow \exp[-4\pi(\mathcal D_1-\mathcal D_2)/S^2].
+$$
+两份 $\log(1/\delta_i)$ 的 $1/\varepsilon$ 系数相同，都是 $\pi/(2S)$；但对数之差有有限极限，取指数后给出上式，而非自动得到 $1$。因此位置不改变小频隙的指数尺度，却改变它前面的系数。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+写 \(\Delta u_j=u_{j+1}-2u_j+u_{j-1}\)。冲激的奇阶时间导数在零点都为零，而二阶、四阶分别由 \(c^2\Delta\delta_0,c^4\Delta^2\delta_0\) 给出。因为 \((\Delta\delta_0)_0=-2\)、\((\Delta\delta_0)_1=1\)、\((\Delta\delta_0)_2=0\)，且 \((\Delta^2\delta_0)_2=1\)，得到
+\[
+ C_0=1-c^2t^2+O(t^4),\qquad C_1=c^2t^2/2+O(t^4),\qquad
+ C_2=c^4t^4/24+O(t^6).
+\]
+在贝塞尔级数中，\(N=0\) 的 \(q=1\) 项是 \(-(ct)^2\)，而 \(N=2,4\) 的 \(q=0\) 项分别是 \((ct)^2/2!\)、\((ct)^4/4!\)，互相核对。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+由级数取绝对值，有 \(|C_j(t)|\le e^{(ct)^2}(ct)^{2|j|}/(2|j|)!\)。故固定有界时间区间内，可以逐项求和，且乘 \(j^2\) 仍绝对可和。给 \(\widehat C(k)=\cos(2ct\sin(k/2))\) 取 \(k=0\) 得 \(\sum_j C_j(t)=1\)，再对 \(t\) 积分得 \(\sum_j S_j(t)=t\)。对 \(\widehat C\) 在零点求二阶导数：\(\widehat C(k)=1-c^2t^2 k^2/2+O(k^4)\)。另一方面逐项微分给 \(\widehat C''(0)=-\sum_j j^2 C_j(t)\)，于是第二矩为 \(c^2t^2\)。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+记 \(Du_j=u_{j+1}-u_j\)。在平方可和空间，\(\Delta=-D^*D\)，因为移位的伴随为反向移位。解和它的时间导数都在该空间，故可对内积范数求导：
+\[
+ E'(t)=\Re\langle\dot u,\ddot u\rangle+
+           c^2\Re\langle D\dot u,Du\rangle
+      =c^2\Re\langle\dot u,(\Delta+D^*D)u\rangle=0.
+\]
+位移冲激的 \(D\delta_0\) 在两个位置取 \(\pm1\)，故能量为 \(c^2\)。速度冲激的初位移为零，初速度 \(\delta_0\) 的范数为一，能量为 \(1/2\)。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+固定定理选取的 \(y>0\)。对每个 \(0\le s\le t\)，
+\[
+ |C_j(s)|\le e^{-2|j|y+2cs\sinh y}
+       \le e^{-2(c+\delta)ty+2ct\sinh y}=e^{-\eta t}.
+\]
+故 \(\left|\int_0^t C_j(s)\,ds\right|\le t e^{-\eta t}\)。此处控制了整个时间区间的振幅，不要求 \(C_j\) 随时间单调。实际上 \(C_j\) 会振荡、甚至在某些终点时刻为零，而这并不迫使它的过去时间积分为零，不能用终点值直接替代区间内的上界。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+令 \(N=2|j|\)、\(z=ct>0\)。交错级数相邻绝对值之比为 \(z^2/[(q+1)(N+q+1)]\le z^2/(N+1)<1\)。因此首项与首两项分别给上、下界：
+\[
+ \frac{z^N}{N!}\left(1-\frac{z^2}{N+1}\right)
+       \le C_j(t)\le \frac{z^N}{N!}.
+\]
+括号正；固定 \(z\) 而 \(N\to\infty\) 时趋于一，所以 \(C_j(t)\sim z^{2|j|}/(2|j|)!\)。这也直接说明固定正时间并不会出现有限支撑。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+物理坐标为 \(x=dj\)，右前沿中心 \(x=dc\,t\)。由于 \(\alpha=2(j-ct)/L\)，固定范围的 \(\alpha\) 对应物理长度标度 \(dL/2\)，即 \(t^{1/3}\) 阶；这并不改变中心速度。最近整数带来至多 \(1/2\) 格误差，故 \(\alpha=2\beta+O(L^{-1})\)。由定理和 Airy 函数的连续性，\(LC_{j(t)}(t)\to\operatorname{Ai}(2\beta)\)。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+\(H(1)=0\)，且求导后两个含 \(v/\sqrt{v^2-1}\) 的项相消，得 \(H'(v)=\operatorname{arcosh}v\)。由 \(\cosh s=1+s^2/2+O(s^4)\)，有 \(\operatorname{arcosh}(1+\rho)\sim\sqrt{2\rho}\)。积分得到
+\[
+ H(1+\rho)\sim \frac{2\sqrt2}{3}\rho^{3/2}\qquad(\rho\downarrow0).
+\]
+若 \(j-ct=\beta(ct)^{1/3}+o((ct)^{1/3})\) 且 \(\beta>0\)，则 \(\rho=j/(ct)-1\sim\beta(ct)^{-2/3}\)，故锥外指数 \(2ct H(1+\rho)\to 4\sqrt2\,\beta^{3/2}/3\)。这个界不再随时间趋零，且没有给出 Airy 近似里的振幅因子。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+傅里叶乘子给 \(u_j(t)=\sum_{\ell}C_{j-\ell}(t)g_\ell\)，此和绝对收敛。取每项绝对值，用统一核界，得到 \(\sup_j|u_j(t)|\le K_0(1+ct)^{-1/3}\sum_\ell|g_\ell|\)。若能换成更大的幂，取 \(g=\delta_0\)，则它应在前沿最近整数上也成立，但那里 \(L C_j(t)\to\operatorname{Ai}(0)>0\)。乘 \(L\) 后较大幂的假想上界会趋零，矛盾。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+对固定 \(\ell\) 在前沿，\(j-\ell>0\) 当 \(t\) 充分大。其前沿坐标由 \(\alpha\) 改为 \(\alpha-2\ell/L\)。各移位的 Airy 近似在同一个稍大的有界区间一致；又 Airy 函数在紧区间一致连续，故
+\[
+ L u_j(t)=\sum_\ell g_\ell\operatorname{Ai}(\alpha-2\ell/L)+O_g(L^{-1/2})
+         =\operatorname{Ai}(\alpha)\sum_\ell g_\ell+o(1)
+\]
+且对有界 \(\alpha\) 一致。取 \(g=\delta_0-\delta_1\) 即消去主要项。这不是逐格位移恒等于零，只是前沿首项精确抵消。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+设 \(\phi=N\theta-z\sin\theta\)，\(b(\theta)=1-e^{-2i\theta}\)。贝塞尔积分用同一相位写成
+\[
+ C_j-C_{j-1}=\frac1{2\pi}\int_{-\pi}^{\pi} b(\theta)e^{i\phi(\theta)}\,d\theta .
+\]
+固定 \(R\) 并令 \(w=L\theta\)，在 \(|w|\le R\) 上 \(Lb(w/L)\to2iw\)，而相位一致趋近 \(\alpha w+w^3/3\)。故乘 \(L^2\) 后的中段趋近对应的导数积分乘 \(2\)。
+
+还需把尾部一致地去掉。设 \(s=R/L\)，对 \(R\) 充分大及 \(s\le\theta\le\pi\)，有 \(\phi'\ge c_1L^3\theta^2,\ \phi''\ge0\)，其中 \(c_1>0\) 固定；这是主文 \(1-\cos\theta\) 的下界吸收了 \(-AL\) 以后得到的。又 \(|b|\le2\theta,\ |b'|\le2\)。分部积分产生的两个端点项合计为 \(O(1/(L^3s))\)，含 \(b'\) 的一项由 \(\int_s^\pi 2/(c_1 L^3\theta^2)\,d\theta=O(1/(L^3s))\) 控制，剩余项用
+\[
+ \int_s^\pi\frac{\theta\phi''}{(\phi')^2}\,d\theta
+   =[-\theta/\phi']_s^\pi+\int_s^\pi\frac{d\theta}{\phi'}
+   =O(1/(L^3s)).
+\]
+乘 \(L^2\) 后为 \(O(1/R)\)，负端同理。Airy 导数的尾也为 \(O(1/R)\)：在相位 \(\alpha w+w^3/3\) 上用同一分部积分，将 \(\phi'\) 换成 \(\alpha+w^2\)，振幅换成 \(iw\) 即可。截断积分本身及其 \(\alpha\) 导数因此都在紧区间一致收敛，导数积分确是 \(\operatorname{Ai}'\)。先令 \(t\to\infty\) 再令 \(R\to\infty\)，得到所求的一致极限。
+
+</div>

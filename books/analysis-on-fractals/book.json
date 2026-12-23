@@ -59,6 +59,46 @@
       "title": "第九章　垫片上的热流、谱计数与热迹"
     },
     {
+      "id": "gauss-green-and-cell-flux-matching",
+      "file": "10_gauss_green_and_cell_flux_matching.md",
+      "title": "第十章　拼接胞元时，角点的通量到哪里去了"
+    },
+    {
+      "id": "neumann-spectrum-and-boundary-interlacing",
+      "file": "11_neumann_spectrum_and_boundary_interlacing.md",
+      "title": "第十一章　放开三个角，会多出多少低频"
+    },
+    {
+      "id": "graph-spectral-decimation-schur-complement",
+      "file": "12_graph_spectral_decimation_schur_complement.md",
+      "title": "第十二章　消去细网格顶点，特征值也要换算"
+    },
+    {
+      "id": "exceptional-eigenvalues-and-exact-finite-multiplicities",
+      "file": "13_exceptional_eigenvalues_and_exact_finite_multiplicities.md",
+      "title": "第十三章　消元的三个例外，怎样从完整行列式补回来"
+    },
+    {
+      "id": "gasket-spectral-counting-and-log-periodicity",
+      "file": "14_gasket_spectral_counting_and_log_periodicity.md",
+      "title": "第十四章　谱计数的幂次相同，为何前面的系数仍会跳"
+    },
+    {
+      "id": "fractal-heat-trace-and-smoothed-spectral-period",
+      "file": "15_fractal_heat_trace_and_smoothed_spectral_period.md",
+      "title": "第十五章　热迹会把跳跃磨平，却不会把周期抹掉"
+    },
+    {
+      "id": "cell-averages-and-sharp-nash-scaling",
+      "title": "第十六章　只看每块的平均值，能量能找回多少细节",
+      "file": "16_cell_averages_and_sharp_nash_scaling.md"
+    },
+    {
+      "id": "neumann-heat-kernel-pointwise-and-near-diagonal",
+      "title": "第十七章　垫片上的一小团热，在原地会保留多久",
+      "file": "17_neumann_heat_kernel_pointwise_and_near_diagonal.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

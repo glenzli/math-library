@@ -17,6 +17,20 @@
 9. [形式 Morse 引理与普通二重点的参数](09_formal_morse_lemma_and_node_parameters.md)
 10. [仿射完全交的平坦提升与 Jacobian 切空间](10_complete_intersection_lifts_and_jacobian_tangent.md)
 11. [完全交的形式参数族与逐层归一](11_complete_intersection_formal_families_and_normalization.md)
+12. [从覆盖参数到形式光滑提升](12_formal_smoothness_and_compatible_parameter_lifting.md)
+13. [秩二形变的参数与不可代表性](13_quadratic_deformations_and_obstruction_to_representability.md)
+14. [把结合律的方程写在切空间里](14_normalized_hochschild_slices_and_formal_equations.md)
+15. [余下多少障碍方程，才能叫极小参数底](15_bianchi_reduction_and_associative_miniversal_hulls.md)
+16. [光滑概形如何通过交集发生形变](16_smooth_scheme_deformations_and_cech_tangent.md)
+17. [从三重交集读出提升障碍](17_small_extension_obstructions_for_smooth_schemes.md)
+18. [底概形不动时，向量丛怎样改过渡矩阵](18_vector_bundle_deformations_and_transported_cech_cocycles.md)
+19. [两个一阶方向为何会在二阶打架](19_vector_bundle_second_order_obstructions_and_commutators.md)
+20. [任意平方零扩张怎样读出两项余切复形](20_square_zero_extensions_and_naive_cotangent_complex.md)
+21. [两层完全交之间：一个导子为什么过不了方程](21_lci_cotangent_transitivity_and_derivation_obstruction.md)
+22. [普通结点的平滑方向与两支切线](22_nodal_tangent_lines_and_normalization.md)
+23. [结点曲线的整体形变与稳定维数](23_nodal_curve_gluing_and_stable_tangent_dimension.md)
+24. [射影直线的扩张怎样变成一个真正的分裂跳变](24_projective_line_extensions_and_a_splitting_jump.md)
+25. [由连接矩阵的秩读出向量丛的分裂层](25_rank_two_splitting_strata_by_cech_connecting_matrices.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -29,3 +43,15 @@
 第八章转向单方程超曲面，区分平坦提升、一阶换坐标与方程乘单位。第九章用形式 Morse 引理找出普通二重点在 Artin 系数下的临界值，并区分临界值相等与带标记超曲面等价。
 
 第十章证明仿射完全交的任意方程提升平坦，并计算一阶 Jacobian 余核；第十一章沿 Artin 的幂零层归一出覆盖全部带标记形变的形式族。
+
+第十二章把覆盖加强为带指定旧参数的形式光滑性；第十三章用秩二形变的规范化与可直接计算的纤维积说明光滑参数底并不总能代表形变函子。
+
+第十六章把光滑概形的一阶形变化为交集上的导子，算出射影直线与一条光滑双覆盖曲线的不同结果；第十七章计算小扩张下三重交集的误差，并区分存在障碍、提升的同构类和相对自同构。
+
+第十八、十九章固定底概形，只形变向量丛；先用带过渡运输的自同态层来分类，再在两条曲线的积上直接构造一个不能延伸的二阶矩阵障碍。
+
+第二十、二十一章通过两项余切复形分类任意带标记的仿射平方零扩张，再写出两层完全交之间的传递和导子延伸障碍。
+
+第二十二章由结点完成环辨认平滑参数的两支切线张量，再把切层和算术亏格读回正规化；第二十三章在光滑交集上直接黏合结点曲线的形变，计算稳定曲线的总切维数和小扩张提升。
+
+第二十四章将射影直线上的向量丛一阶方向写成实际扩张族，并核对纤维分裂的跳变；第二十五章用 Čech 连接矩阵的秩决定一类秩二丛的分裂型。

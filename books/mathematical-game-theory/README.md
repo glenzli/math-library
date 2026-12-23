@@ -16,6 +16,18 @@
 8. [合作博弈的核心与平衡性](08_cooperative_core_and_balancedness.md)
 9. [单参数机制的单调性与支付公式](09_single_parameter_truthfulness_and_payment_identity.md)
 10. [Groves 规则、枢轴支付与位置分配](10_groves_pivot_and_position_allocations.md)
+11. [两两胜出能排成一列吗：多数循环与单峰偏好](11_majority_cycles_and_single_peaked_preferences.md)
+12. [每对方案各自比较，最后由谁决定：Arrow 定理](12_arrow_independence_and_decisive_coalitions.md)
+13. [轮到最后一个人时，先前的承诺还算不算数](13_backward_induction_and_subgame_perfection.md)
+14. [知道以后还会见面，合作何时撑得住](14_discounted_repeated_games_and_finite_punishment.md)
+15. [看见自己的类型之后，怎样判断偏离](15_bayesian_games_and_interim_best_responses.md)
+16. [看见一条消息之后，接收者为什么相信](16_signaling_games_and_off_path_beliefs.md)
+17. [Blackwell 向量收益的可逼近性](17_blackwell_vector_payoff_approachability.md)
+18. [交换后悔与相关均衡学习](18_swap_regret_and_learning_correlated_equilibria.md)
+19. [个人改道会停下来，但总成本还能差到多少](19_rosenthal_potential_and_affine_pure_equilibrium_cost.md)
+20. [没有一轮恰好均衡，为什么平均成本仍可能受控](20_coarse_correlation_and_no_regret_congestion_cost.md)
+21. [哪种策略此刻更有利，整个人群就会走向哪个状态吗](21_replicator_dynamics_and_symmetric_potentials.md)
+22. [时均策略逼近零和均衡，眼前状态却仍可能转圈](22_zero_sum_replicator_averages_and_cycles.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,4 +35,10 @@
 
 与概率的有限分布、优化中的凸性和弱对偶、数学决策问题交叉。
 
-第五章从最佳回应推出有限 Nash 存在性，第六章把独立抽样与私下相关建议分开。第七章从排列与公理导出 Shapley 值，第八章用平衡权重判断核心是否为空。第九章从单参数如实约束推导阈值与支付公式，第十章从总评价最大化推出 Groves 规则和位置分配。后续可继续研究社会选择的数学公理。
+第五章从最佳回应推出有限 Nash 存在性，第六章把独立抽样与私下相关建议分开。第七章从排列与公理导出 Shapley 值，第八章用平衡权重判断核心是否为空。第九章从单参数如实约束推导阈值与支付公式，第十章从总评价最大化推出 Groves 规则和位置分配。第十一章从多数循环转向单峰域，第十二章用决定集证明 Arrow 不可能性。
+
+第十五章逐类型检验 Bayesian Nash 均衡；第十六章把策略、消息后的信念与接收者回应放在一起检验。
+
+第十七章将标量极小极大推进到向量收益的 Blackwell 可逼近性；第十八章用平稳动作流量控制交换后悔，并获得相关均衡的有限样本误差界。
+
+第二十一章区分复制子静止点、Nash 均衡与对称势，并在切向严格负定时证明全支持收敛。第二十二章对零和双群体给时均间隙、守恒与周期，并展示向内点均衡回拉怎样改变最后状态。

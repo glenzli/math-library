@@ -687,3 +687,586 @@ $$
 **练习 12.5 解答。** $\log$ 严格凹，所以对 $1/\ell_i$ 或 $\ell_i$ 的任一 Jensen 比较，等号当且仅当似然在完整后验下几乎处处为常数。举例令完整后验两点各占一半，似然取值为 $1/5,4/5$。与此相容的留一后验两点权重依次是 $4/5,1/5$，对观测加权后两项确实相等。三个对数分数前的量分别是调和平均 $8/25$、几何平均 $2/5$、算术平均 $1/2$，严格递增，取对数仍严格递增。
 
 </div>
+
+## 第十三章　样本很多时，先验怎样让位给似然的曲率
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解。** 后验为 Beta$(a+K_n,b+n-K_n)$，记总形状 $N=n+a+b$。后验均值为 $(a+K_n)/N$，方差为 $(a+K_n)(b+n-K_n)/(N^2(N+1))$。均值与 $K_n/n$ 的差是 $(a-(a+b)\widehat p_n)/N=O(n^{-1})$，所以 $\sqrt n$ 乘该差趋零。后验方差乘 $n$ 后趋于 $p_0(1-p_0)$，与定理 13.1 的正态矩一致。两阶矩相符本身并不是总变差极限的证明，那个结论仍要用密度。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解。** 后验密度是先验密度乘以非负似然再归一化，所以仍只支撑于 $(0,0.4)$。区间 $(0.5,0.7)$ 与先验支撑不交，质量恒为零。若 $\widehat p_n\to0.6$，足够大时 $\widehat p_n>0.5$，故后验下 $\sqrt n(p-\widehat p_n)<-0.1\sqrt n$ 几乎必然。该缩放变量的质量向负无穷逃逸，不能弱收敛到有限正态，也不能用增大样本量把先验恒等于零的区域重新纳入。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解。** 令 $u=\sqrt n(p-1/2)$。似然相对内部最大值的比为 $(1-4u^2/n)^{n/2}$，而先验贡献 $u^2/n$。忽略不影响归一化的常数及 $1/n$，得到未归一化密度 $u^2(1-4u^2/n)^{n/2}$，在 $|u|<\sqrt n/2$ 之外为零。它逐点趋于 $u^2e^{-2u^2}$ 并被该函数支配，故归一化极限密度为 $(4\sqrt2/\sqrt\pi)\,u^2e^{-2u^2}$。该密度在原点为零，内部点定理的正态密度在原点却为正。先验恰在集中点消失，留下了 $u^2$ 这一因子。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解。** 由定理 13.1，给定几乎所有数据序列，后验 $U_n=\sqrt n(p-\widehat p_n)$ 是紧的。对任意固定 $M$，在 $|U_n|\le M$ 内，$p$ 和 $\widehat p_n$ 最终都落在 $p_0$ 的一个紧内部邻域；用均值定理和 $g'$ 的内部连续性，$\sqrt n(g(p)-g(\widehat p_n))-g'(p_0)U_n$ 在该集合上一致趋零。集合外后验概率可以通过取大 $M$ 变小，从而误差依后验概率趋零。$g'(p_0)=1/[p_0(1-p_0)]$，所以极限为 $N(0,1/[p_0(1-p_0)])$。整个论证没有在接近端点的地方使用导数界。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解。** 覆盖事件等价于 $p_0\le Q_n(\gamma)$，即
+$$
+\sqrt n(\widehat p_n-p_0)\ge-\sqrt n(Q_n(\gamma)-\widehat p_n).
+$$
+右端趋于 $-\sqrt{v_0}z_\gamma$，左端弱收敛到 $N(0,v_0)$。将门槛用左右两个任意接近的常数夹住，依极限正态的连续性，覆盖概率趋于 $\Pr(N(0,1)\ge-z_\gamma)=\Phi(z_\gamma)=\gamma$。这里两个概率，一个用于后验分位数，一个用于重复采样覆盖，不能颠倒。
+
+</div>
+
+## 第十四章　一次成功也没有时，后验为什么不呈钟形
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解。** 后验为 Beta$(1,n+1)$，故在 $0\le u\le n$ 时 $\Pr(U_n>u\mid K_n=0)=(1-u/n)^{n+1}$，在 $u>n$ 时为零。固定 $u\ge0$，极限是 $e^{-u}$，即率为 $1$ 的指数律，也即 Gamma$(1,1)$。精确分位数满足 $(1-q)^{n+1}=0.05$，所以 $q=1-(0.05)^{1/(n+1)}$，首阶为 $-\log(0.05)/n$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解。** 此先验在零处的幂次是 $a-1=-1/2$，取 $k=2$，故 $np$ 趋至 Gamma$(5/2,1)$。其均值与方差均为 $5/2$，矩收敛给两个所求尺度的极限。精确后验为 Beta$(5/2,n-3/2)$，总形状 $n+1$，均值为 $(5/2)/(n+1)$，方差为 $(5/2)(n-3/2)/[(n+1)^2(n+2)]$。分别乘 $n$ 和 $n^2$，均趋于 $5/2$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解。** 形状 $1+k$、率 $1$ 的 Gamma 分布的 Laplace 读数为 $(1+t)^{-(1+k)}$，可将积分中的指数率从 $1$ 改为 $1+t$ 得到。于是重复数据下该读数的弱极限是随机变量 $(1+t)^{-(1+K)}$，其中 $K\sim\mathrm{Poisson}(\lambda)$。利用 Poisson 的概率生成函数，随机极限的期望为
+$$
+\frac1{1+t}\exp\!\left[\lambda\big((1+t)^{-1}-1\big)\right].
+$$
+已观测到具体 $k$ 时的 Gamma 读数是对该数据的条件量；上式才是对随机计数再次取期望。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解。** 全失败时，连续均匀部分的积分 $\int_0^1(1-p)^n\,dp=1/(n+1)$，故点质量的后验概率为 $w/[w+(1-w)/(n+1)]$，趋于 $1$。一旦有成功，零点后验概率恰为零。当 $p_n=\lambda/n$，全失败概率 $(1-\lambda/n)^n\to e^{-\lambda}$。因此比如对任何固定门槛 $0<s<1$，后验零点质量超过 $s$ 的概率趋向 $e^{-\lambda}$；这才是“趋近于一的分支”在重复数据下出现的频率。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解。** 令 $q=1-p$，用“失败”一词代替“成功”。真实值变成 $q_0=0$，在反射后的先验中，零附近幂次是 $b-1$。由定理 14.1，$n(1-p)=nq$ 的后验依总变差趋于 Gamma$(b,1)$。先验和后验都没有在 $1$ 放点质量，任意固定的小于 $1$ 的后验分位水平，都得到严格小于 $1$ 的分位数。因此两端各留正后验尾概率的区间不会覆盖精确右端点。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解。** 三组均值依次为 $1,3,5$，每组内部两个偏差都是 $\pm1$，故 $S_W=2+2+2=6$。总组均值为三，组间平方和 $S_B=(1-3)^2+(3-3)^2+(5-3)^2=8$。用组内自由度 $J(r-1)=3$ 得 $\widehat u_{\rm mom}=2$；用组间自由度 $J-1=2$ 得均值方差估计四，再扣掉 $\widehat u_{\rm mom}/r=1$，所以 $\widehat t_{\rm mom}=3$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解。** 两组均值同为二，故 $S_B=0$。组内平方和分别为 $(-2)^2+2^2=8$ 与 $(-1)^2+1^2=2$，合为十；自由度二，故 $\widehat u_{\rm mom}=5$。组间矩估计为 $0/1-5/2=-5/2$。它表示按当前样本估出来的组均值散布甚至小于估计的组均值测量方差，不表示组间真方差可以为负。无偏矩估计是两笔随机量作差，并没有把结果限制在非负域内。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解。** 例如 $(u,t)=(4,1),(2,3)$ 都使每组单条读数服从 $N(\mu,5)$，且不同组独立，故观测联合分布相同。若同一组多测一次，两条读数共享 $\Theta_j$，总体协方差为 $t$，分别是一与三；这项组内跨读数协方差不再只看总和。（每条读数自身的方差仍是五。）
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解。** 边缘方差依次为 $1+4/1=5$ 与 $1+4/4=2$。独立正态似然对共同均值的极大值为精度加权平均
+$$
+\widehat\mu=\frac{0/5+7/2}{1/5+1/2}=5 .
+$$
+其方差为总精度的倒数 $1/(1/5+1/2)=10/7$；这也能从两个独立均值线性组合的方差直接算出。四条读数组获更大权重，但因为有共同的组间方差，不是无穷大的权重。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解。** 对每个 $r$，$S_B/(J-1)$ 的分布是 $(t+u/r)\chi^2_{J-1}/(J-1)$。当 $r\to\infty$，极限是 $t\chi^2_{J-1}/(J-1)$，方差 $2t^2/(J-1)>0$。若估计一致，应当依概率、从而依分布趋于常数 $t$，与这个非退化极限矛盾。重复读数让每个组水平知道得更准，却没有增加独立组水平的个数。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解。** 第一组的读数残差是 $-1,1$，第二组的读数残差是 $2$，所以 $\sum_{ji}(y_{ji}-\theta_j)^2=6$，总读数为三。于是在逆 Gamma 的形状、率约定下，$U\mid-\sim\operatorname{IG}(a_u+3/2,b_u+3)$。两组水平与 $\mu=0$ 的平方偏差和为 $1^2+2^2=5$，所以 $T\mid-\sim\operatorname{IG}(a_t+1,b_t+5/2)$。两次更新所用的自由计数不同。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解。** 两组均值的方差为五与二；加上先验精度 $1/2$，总精度为 $1/2+1/5+1/2=6/5$，故条件后验方差 $V_p=5/6$。线性项为 $1/2+0/5+7/2=4$，再乘 $V_p$，给 $m_p=10/3$。这里是给定 $u,t$ 后的共同均值不确定性；若它们也需积分，$M$ 的边缘后验一般不是这一条固定正态。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解。** 所有 $v_j$ 都等于 $\Lambda$、所有组内离差项都消失，所以两点 $\Lambda=5$ 处的观测似然相等。对固定的 $\Lambda$，数据不改 $\rho$ 的条件分布；但若先验中不同比值的 $\Lambda$ 对应不同的条件分布，更新后 $\Lambda$ 的混合权重变了，$\rho$ 的边缘图也能跟着改变。这不表示数据能在同一条总方差线上分辨两个分配。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解。** 代入 $u=\rho\Lambda,t=(1-\rho)\Lambda$，并乘 Jacobian $\Lambda$，先验密度正比于
+$$
+\rho^{a-1}(1-\rho)^{c-1}\Lambda^{a+c-1}e^{-\beta\Lambda}.
+$$
+它分解为 $\rho$ 的 Beta 密度核与 $\Lambda$ 的 Gamma 密度核，两个变量先验独立。似然只乘在 $\Lambda$ 那一部分，积分掉更新后的 $\Lambda$ 后 $\rho$ 的边缘后验仍为 $\operatorname{Beta}(a,c)$。这比前题一般情形更强，原因是本题共享率产生了先验独立性。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解。** 单条新读数包括新组的水平波动和这一条读数的测量波动，方差 $t+u$ 在两个分配下都是五。四条平均保持同一个新组水平，方差是 $t+u/4$，分别为 $1+4/4=2$ 与 $4+1/4=17/4$。单条读数相同的预测方差并不能替代对同一组内的依赖作建模。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1** 参数 $a=(5-2)\cdot2=6$，观测平方范数为 $9$，故因子 $1-6/9=1/3$，估计为 $(1,0,0,0,0)$。在真实均值为零时，James–Stein 风险 $2\sigma^2=4$，直接估计风险 $d\sigma^2=10$，差六。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2** 因 $\mathbb E_\theta\|X\|^{-2}$ 有限且严格为正，风险差的符号由 $a(a-2(d-2)\sigma^2)$ 决定。两根之间 $0<a<2(d-2)\sigma^2$ 时严格为负；端点风险相等；区间外严格为正。这个比较对所有固定的 $\theta$ 同时成立。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3** 高斯密度在原点附近有严格正的下界。记 $r=\|x\|$，则 $\|\delta_a(x)-\theta\|\ge |a|/r-\|x-\theta\|$；对充分小的 $r$，右边至少是 $|a|/(2r)$。所以风险从小圆盘得到下界，常数倍于 $\int_0^\epsilon r^{-2}r\,dr$，发散。在二维时，奇点留下的可积条件已失败，不能用三维以上的分部积分公式硬代维数。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4** 令 $X'=X-b$。估计写成 $b+(1-(d-2)\sigma^2/\|X-b\|^2)(X-b)$，在 $X=b$ 处定义为 $b$。真实均值若是 $b$，则 $X'$ 的真实均值为零，平方误差在共同平移下不变，因此风险 $2\sigma^2$。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5** 取 $g(x)=x^2$，高斯分部积分给 $\mathbb E[(X-\theta)X^2]=\sigma^2\mathbb E(2X)=2\sigma^2\theta$。令 $\varepsilon=X-\theta$ 展开，$\mathbb E[\varepsilon(\theta+\varepsilon)^2]=\theta^2\mathbb E\varepsilon+2\theta\mathbb E\varepsilon^2+\mathbb E\varepsilon^3=2\theta\sigma^2$。这次被积函数是多项式，在原点光滑，在无穷远由高斯尾控制，不用切去小球。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1** $a=(5-2)\cdot1=3$，原因子 $1-3/2=-1/2$，正部因子零。给定 $\theta=0$，损失分别为 $(-1/2)^2r^2=1/2$ 与零，所以正部在该半径少付 $1/2$ 的平方损失。本题固定半径的比较不需要知道方向。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2** 用矩法估方差得到 $\hat\tau^2=8/6-1=1/3$，因子为 $(1/3)/(1+1/3)=1/4$，也等于 $1-6/8$。用倒尺度的无偏估计 $(d-2)/\|x\|^2=4/8$，相应因子 $1-4/8=1/2$。两个因子都为正，此次没有触到正部的截断点。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3** 保留 $\bar X\mathbf1$，残差 $u=X-\bar X\mathbf1$ 的空间维数是五，所以原规则为 $\bar X\mathbf1+(1-3/\|u\|^2)u$，当 $u=0$ 直接取 $\bar X\mathbf1$。若真实坐标全相同，真实均值在一维常数子空间内，保留分量的风险为一，残差空间中心为零、风险为二，总风险为三。直接估六个坐标的总风险则为六。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4** 若 $\tau^2=\sigma^2$，后验均值为 $X/2$，后验协方差为 $(\sigma^{-2}+\tau^{-2})^{-1}I=(\sigma^2/2)I$，故先验平均风险为 $d\sigma^2/2$。固定 $\theta$ 时，这个规则的风险却是 $d\sigma^2/4+\|\theta\|^2/4$；足够大的 $\|\theta\|$ 会使它超过直接估计的 $d\sigma^2$。平均最优不是逐点支配。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5** 误差为 $c(X-\theta)-(1-c)(\theta-b)$，交叉项的均值为零，因此风险 $c^2d\sigma^2+(1-c)^2\|\theta-b\|^2$。它超过 $d\sigma^2$ 当且仅当 $(1-c)^2\|\theta-b\|^2>(1-c^2)d\sigma^2$，即 $\|\theta-b\|^2>d\sigma^2(1+c)/(1-c)$。固定因子不随远离中心的程度调整，故不能逐参数支配直接估计。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1 解答。** 先验两格形状是 $(\alpha H(A),\alpha[1-H(A)])=(1,2)$，所以 $G(A)\sim\operatorname{Beta}(1,2)$，均值 $1/3$、方差 $2/(3^2\cdot4)=1/18$。四条落在 $A$、一条落在补集，后验为 $\operatorname{Beta}(5,3)$，均值 $5/8$、方差 $15/(8^2\cdot9)=5/192$。即使知道每条记录的精确位置，只查询这个格子的质量也使用这个后验。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2 解答。** $1-B_j\sim\operatorname{Beta}(\alpha,1)$，其二阶矩为 $\alpha/(\alpha+2)$。由 $R_m=\prod_j(1-B_j)$ 和独立性，$\mathbb ER_m^2=[\alpha/(\alpha+2)]^m$，故 $P(R_m>\varepsilon)\le \varepsilon^{-2}[\alpha/(\alpha+2)]^m$。固定 $m$ 时，平均余量 $[\alpha/(\alpha+1)]^m$ 随 $\alpha$ 增大，二阶矩也增大。事实上可将每个 $1-B_j$ 共同实现为 $U_j^{1/\alpha}$，$U_j$ 均匀于 $(0,1)$，可见较大 $\alpha$ 使对应的余量逐项变大。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3 解答。** 第一格的边际原为 $\operatorname{Beta}(2,3)$。给第一格加一，变成 $\operatorname{Beta}(3,3)$，密度比是 $(5/2)q$；给第二格加一，变成 $\operatorname{Beta}(2,4)$，密度比为 $(5/3)(1-q)$。两种更新分别按 $2/5,3/5$ 混合，总密度比等于 $q+(1-q)=1$，所以混合后又是原来的边际分布。两格质量和恒为一，核对第一格已经核对整向量。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4 解答。** 把空间拆成 $A\cap B$、$A\setminus B$、$B\setminus A$ 和其余四格。若各格基准质量为 $h_i$，归一 Dirichlet 密度的二阶矩为 $\mathbb E q_iq_j=(\alpha h_i h_j+\mathbf1_{\{i=j\}}h_i)/(\alpha+1)$；这是把 $q_iq_j$ 乘进密度、将相应形状各加一后的正规化常数比。逐格相加得 $\mathbb E[G(A)G(B)]=[\alpha H(A)H(B)+H(A\cap B)]/(\alpha+1)$。减去均值乘积，得 $[H(A\cap B)-H(A)H(B)]/(\alpha+1)$。两者互不相交且都非零时，协方差严格为负。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5 解答。** 先更新得三格形状 $(3,2,4)$，再合并得到两格形状 $(5,4)$。先合并则先验两格形状 $(3,3)$，合并格与第三格的观察数分别为 $2,1$，结果也是 $(5,4)$。因此对合并后的质量两种后验没有差别；它不表示精细记录对前两格内部如何分份额没有信息。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解答。** 预测分母为 $\alpha+n=7$。由于基准测度无原子，新增项不会落在已见的那两个固定位置上，位置一、二分别由三次和两次既有记录贡献概率 $3/7,2/7$。基准部分的全部 $2/7$ 都给第三个值；三类相加为一。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解答。** $\alpha=1$ 时 $(\alpha)_4=4!=24$。任一个两双块具体分区的分子是 $(2-1)!^2=1$，概率 $1/24$。四个序号的成对划分有三种，故型别概率 $1/8$。对于 $(3,1)$，每个具体分区的分子 $(3-1)!(1-1)!=2$，可任选哪条序号是单例，有四种，总概率 $8/24=1/3$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解答。** 四条记录的开启新值概率分别 $1,1/2,1/3,1/4$，且指示相互独立。因此 $\mathbb EK_4=1+1/2+1/3+1/4=25/12$，$\operatorname{Var}K_4=0+1/4+2/9+3/16=95/144$。它是不同成功率的 Bernoulli 和，第一项甚至恒为一；独立并不等于同分布。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解答。** 旧记录都为 $x$，复制部分不可能给 $y$。从基准抽取的概率为 $3/(3+n)$，此时 $y$ 的条件概率为 $3/4$，所以新观测值出现概率是 $9/[4(3+n)]$。剩余四分之一的基准抽取仍落在旧值 $x$，解释了「基准抽取」概率比「出现新值」概率大。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解答。** 全部不同对应 $n$ 个单例，(20.2) 给 $\alpha^n/(\alpha)_n$；全部相同对应一个大小 $n$ 的块，给 $\alpha(n-1)!/(\alpha)_n$。前者除以后者是 $\alpha^{n-1}/(n-1)!$。当 $n=1$，两个事件是同一个必然事件，两个概率与比值都为一，符合 $0!=1$ 的约定。
+
+</div>
+
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+后验精度为 $1/4+8=33/4$，方差 $v_n=4/33$；后验的线性系数是 $(1/4)\cdot1+8\cdot2=65/4$，所以均值为 $65/33=2-1/33$。后验标准差 $2/\sqrt{33}$ 略小于工作模型下仅用样本均值的标准差 $1/\sqrt8$，前者在精度上多计了先验的 $1/4$。精度增益与中心向先验均值收缩是同一次更新的两部分。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+真实均值为零、标准差为二。命题 21.1 给出后验集中位置零，定理 21.2 给出极限覆盖 $2\Phi(z_{0.975}/2)-1$，约 $0.673$，不是 $0.95$。真实质量全在 $\{-2,2\}$，而每个工作正态概率给这个集合零质量，所以真实概率不绝对连续于工作概率。相应 KL 散度对每一个工作参数都是无穷，不能靠它在这些参数中挑出唯一值。期望负工作对数密度仍是有限的严格凸二次函数，唯一最小值在零。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+代入先验精度 $n/c$，
+$$
+m_n=\frac{m_0/c+\bar X_n/s^2}{1/c+1/s^2}
+=\frac{s^2m_0+c\bar X_n}{s^2+c}
+\longrightarrow \frac{s^2m_0+c\theta_*}{s^2+c}
+$$
+几乎必然。先验权重 $s^2/(s^2+c)$ 没有消失；若 $m_0\ne\theta_*$，极限中心与目标有严格正的距离。同时方差 $v_n=1/[n(1/c+1/s^2)]$ 趋于零，所以区间最终几乎必然不包含 $\theta_*$，覆盖率趋于零。固定先验的条件不能随意省略。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+把每对合并可见 $\bar X_n=N^{-1}\sum_j Z_j$，所以 $\sqrt n(\bar X_n-\theta_*)$ 的极限方差是 $2\tau^2$，而不是 $\tau^2$。工作后验中心与 $\bar X_n$ 的差仍是 $O(n^{-1})$，原区间半宽乘 $\sqrt n$ 趋于 $z_{1-\alpha/2}\tau$。样本方差也只是把 $N$ 个平方误差各数两次，仍趋于 $\tau^2$，故重标后的半宽有同一极限。两种区间的极限覆盖都是 $2\Phi(z_{1-\alpha/2}/\sqrt2)-1<1-\alpha$。要修复误差条，应使用独立的 $N$ 对（或等效地估出中心的长期抽样方差），而不是提高边际方差的估计精度。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+设 $w=(n/s^2)/(v_0^{-1}+n/s^2)$，则 $m_n=(1-w)m_0+w\bar X_n$。因为 $\bar X_n\sim N(\theta_*,\tau^2/n)$，故 $m_n-\theta_*$ 的重复抽样分布为 $N(\delta,d^2)$，其中 $\delta=(1-w)(m_0-\theta_*)$ 是偏差，$d^2=w^2\tau^2/n$ 是抽样方差。设 $b=z_{1-\alpha/2}\sqrt{v_n}$，所求覆盖为
+$$
+\mathbb P(-b\le m_n-\theta_*\le b)
+=\Phi((b-\delta)/d)-\Phi((-b-\delta)/d).
+$$
+这里方差 $d^2$ 与后验方差 $v_n$ 含义不同；有限样本下甚至在 $s=\tau$ 时，固定的先验收缩也可造成非零偏差。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+解 $H\widehat\theta=(3,0)^\top$ 得 $\widehat\theta=(2,-1)^\top$。后验精度为
+$$
+J+4H=\begin{pmatrix}9&4\\4&9\end{pmatrix},\qquad
+V_n=\frac1{65}\begin{pmatrix}9&-4\\-4&9\end{pmatrix}.
+$$
+线性系数 $4\bar Z=(12,0)^\top$ 给 $m_n=(108/65,-48/65)^\top$。在此坐标下，两分量相对经验最小点分别变化 $-22/65$、$17/65$；由于曲率随方向不同，并非对两坐标都乘同一个收缩比例。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+$B=\operatorname{diag}(1/4,4)$。当 $\eta=1$，工作区间宽度的极限相对于抽样标准差，在第一坐标为一，在第二坐标为 $1/2$。故极限覆盖分别为 $0.95$ 和 $2\Phi(z_{0.975}/2)-1\approx0.673$。改用 $\eta=1/4$，两条宽度都乘二，第二坐标恢复名义覆盖，第一坐标则变为 $2\Phi(2z_{0.975})-1>0.95$。升温能改善一个方向，不表示每个方向都改善。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+乘两边的 $H^{-1}=\operatorname{diag}(1/2,1)$ 得
+$$
+B=\begin{pmatrix}1&1/2\\1/2&2\end{pmatrix}.
+$$
+$a_+^\top Ba_+=4$，$a_-^\top Ba_-=2$，因为同一个交叉项在两个方向分别加一与减一。另一方面 $a_\pm^\top H^{-1}a_\pm/\eta=3/(2\eta)$，两工作宽度相同，不能同时等于两个不同的正确方差。即使只看这两个方向，也足以否定全局标量校准。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+把 $n$ 个中心化向量作为列排成矩阵 $Y$。它们的和为零，故 $Y$ 的列秩至多 $n-1$；而 $S_n=YY^\top/n$ 与 $Y$ 同秩，所以 $S_n$ 不能在 $n\le d$ 时正定。对固定 $d$，当 $n$ 增大最终会超过 $d$，且 $S_n\to S$ 与 $S$ 正定还保证其最小特征值最终严格为正。若改成 $d=n$，例如每个 $n$ 的样本都是 $d$ 维独立标准正态，真协方差是 $I_d$，但样本协方差秩始终不超过 $d-1$。固定维数结论不适用于这个序列。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+将 $\theta=T^{-1}\varphi$ 代入二次损失，得到 $H'=T^{-{\top}}HT^{-1}$、$Z_i'=T^{-{\top}}Z_i$，故 $S'=T^{-{\top}}ST^{-1}$。由 $(H')^{-1}=TH^{-1}T^\top$ 得 $B'=TBT^\top$，样本对应 $B_n'=TB_nT^\top$。后验中心按线性变化为 $Tm_n$。在 (22.4) 中用 $(TB_nT^\top)^{-1}=T^{-{\top}}B_n^{-1}T^{-1}$，即可验证在新旧坐标的两个二次型数值相同。因此椭圆按 $T$ 搬动，校准后的分布也同时变换；各个平方根矩阵不必逐项交换。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**练习 23.1 解答。** 三种形状在 (23.2) 的共同分母为 $2\cdot3\cdot4=24$。只有一块的分子是 $2\cdot(1/2)(3/2)$，概率 $1/16$；有三块时分子是 $2\cdot(5/2)\cdot3$，概率 $5/8$。指定的两块分区分子为 $2\cdot(5/2)\cdot(1/2)$，概率 $5/48$。三种办法可挑出那对同块的指标，所以恰有两块的概率是 $3\cdot5/48=5/16$。三个形状的概率相加为一。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**练习 23.2 解答。** 首条必开新块，所以 $K_2=1$ 加上参数 $(\theta+\alpha)/(\theta+1)$ 的指示，期望 $1+(\theta+\alpha)/(\theta+1)$。当 $\alpha>0$，把 $n=2$ 代入 (23.3)，展开 $(1+\alpha/\theta)(1+\alpha/(\theta+1))-1$ 后得到同一个数；$\alpha=0$ 可直接从预测计算。同样的 $\theta$ 下，增加 $\alpha$ 会在这一步增加开第二块的概率。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**练习 23.3 解答。** 取 $j=1$，平均单例数是 $n\theta(\theta+\alpha)^{\overline{n-1}}/(\theta)^{\overline n}$。单例可能同时出现许多个，因此这是计数期望，不是计数至少为一的概率。取 $j=n$，最多一个块能占满样本，因此 $K_{n,n}$ 是“整个样本只有一块”的指标，其期望就是概率 $\theta(1-\alpha)^{\overline{n-1}}/(\theta)^{\overline n}$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**练习 23.4 解答。** 固定分区与样本量时，$\prod_{r=0}^{k-1}(\theta+r\alpha)\to\theta^k$，而 $(1-\alpha)^{\overline{n_j-1}}\to(n_j-1)!$。于是指定分区的概率趋于 $\theta^k\prod_j(n_j-1)!/(\theta)^{\overline n}$。另一方面，旧块预测概率趋于 $n_j/(\theta+n)$，开块概率趋于 $\theta/(\theta+n)$。按这个无折扣规则逐步相乘，旧块成长给各阶乘、开块给 $\theta^k$，与概率公式一致。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**练习 23.5 解答。** 对 $n\ge1$，可见类别始终只有一个，而 $K_n$ 仍依 (23.1) 从一出发、可以继续增加。若两条记录属于同一潜在块，它们一定有同一个块标签；相同标签却可能来自两个独立新块恰好获得同一个标签。在无原子基准下，后者概率为零；标签完全一样的极端情形说明不满足这个条件就不能用可见类别数直接读出潜在块数。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**练习 24.1 解答。** $q_1=(2+1/2)/3=5/6$，$c_2=(5/2)(7/2)/(2\cdot3)=35/24$，故 $\mathbb E(M_2-M_1)^2=q_1(1-q_1)c_2^{-2}=(5/36)(24/35)^2=16/245$。鞅差之间二阶正交，$M_n$ 又在 $L^2$ 中收敛，所以极限的方差至少包括这个严格为正的数。乘上固定非零因子得到的 $S$ 也不可能恒定。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**练习 24.2 解答。** 比值可写成 $\Gamma(\theta+n-\alpha)\Gamma(\theta+1)/[\Gamma(\theta+1-\alpha)\Gamma(\theta+n)]$，所以乘 $n^\alpha$ 后趋于 $\Gamma(\theta+1)/\Gamma(\theta+1-\alpha)$；再乘 $\alpha/\theta$，极限是 $\alpha\Gamma(\theta)/\Gamma(\theta+1-\alpha)$。几乎必然收敛先结合 Fatou 给出正性和期望上界，不能自动交换期望与极限。命题用某个 $r>1$ 的有界矩给统一可积，才获得等号。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**练习 24.3 解答。** 此时 $\theta/\alpha=2$，所以三个正矩依次为 $2/\Gamma(3/2)=4/\sqrt\pi$、$6/\Gamma(2)=6$、$24/\Gamma(5/2)=32/\sqrt\pi$。逆矩是 $(1/2)/\Gamma(3/2)=1/\sqrt\pi$。这些是极限 $K_n/n^\alpha$ 的矩；实际第一条记录必开块，$K_1=1$ 没有任何抽样波动，不能和随机倍数 $S$ 混为一谈。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**练习 24.4 解答。** 将比值重写为 $(K_n/n^\alpha)/(\mathbb E K_n/n^\alpha)$。分母趋于正数 $\theta\Gamma(\theta)/[\alpha\Gamma(\theta+\alpha)]=\mathbb ES$，分子几乎必然趋于 $S$，故比值的极限是 $S/\mathbb ES$。早期开出不同的块数会改变后续的开块概率，归一化鞅记录了这部分随机性；其极限方差严格为正，不能用确定的平均数取代。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**练习 24.5 解答。** 对 $\varepsilon>0$，$\Pr(S\le\varepsilon)=\Pr(S^{-1}\ge1/\varepsilon)\le\varepsilon\mathbb E S^{-1}=\varepsilon\alpha\Gamma(\theta)/\Gamma(\theta+1-\alpha)$。这是小值事件的概率上界，不是说它在某个正阈值下为零。若要得到确定的正下界，需要额外证明 $S^{-1}$ 几乎处处有一个有限的统一上界。仅有有限一阶矩做不到；例如均匀分布在 $(0,1)$ 的 $U$ 满足 $\mathbb E(1/\sqrt U)=2$，但 $\sqrt U$ 可以任意接近零。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+两点中心为 $(2,1)^\top$，偏差是 $(-1,-1)^\top,(1,1)^\top$，所以 $S=\left(\begin{smallmatrix}2&2\\2&2\end{smallmatrix}\right)$。$\kappa_n=4,\ m_n=(1,1/2)^\top,\ \nu_n=6$，新旧中心的外积系数 $2\cdot2/4=1$，故
+$$
+\Psi_n=I+S+\begin{pmatrix}4&2\\2&1\end{pmatrix}
+=\begin{pmatrix}7&4\\4&4\end{pmatrix},\qquad
+|\Psi_n|=28-16=12.
+$$
+样本散布只有秩一，但后验尺度是正定的。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+$S=0,\bar x=z$。因此 $\Psi_n-\Psi_0=\frac{\kappa_0n}{\kappa_0+n}(z-m_0)(z-m_0)^\top$。若 $z=m_0$，它是零矩阵；若两中心不同，则任意方向 $u$ 的增量二次型正比于 $[u^\top(z-m_0)]^2$，恰在与差向量垂直的方向为零。两种情况自由度仍都增加 $n$，不能把尺度不动理解为后验不动。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+$m'_n=Am_n+d=(3,1/2)^\top$。尺度为 $A\Psi_nA^\top=\left(\begin{smallmatrix}28&24\\24&36\end{smallmatrix}\right)$，因为合同保留交叉项但乘上两个方向的比例。样本点是两个，且 $|\det A|=6$，所以新坐标的密度为原密度乘 $6^{-2}=1/36$。同一因子也可由 (25.3) 的两个行列式幂次相减得到。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+$\kappa_n=2,\nu_n=4,\Psi_n=\Psi_0=I$。$\Gamma_2(2)/\Gamma_2(3/2)=\Gamma(2)\Gamma(3/2)/[\Gamma(3/2)\Gamma(1)]=1$。于是 (25.3) 给 $\pi^{-1}(1/2)^1=1/(2\pi)$，这是密度值，不是观测恰好等于零的概率。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+写原始一阶和 $b=\kappa_0m_0+\sum_i x_i$，则 $m_n=b/\kappa_n$。将中心散布和中心差外积展开可得
+$$
+\Psi_n=\Psi_0+\sum_i x_i x_i^\top+\kappa_0m_0m_0^\top-\kappa_n m_nm_n^\top.
+$$
+每一批增加的原始矩阵和、向量和与样本量都是可加的；逐批展开时，前一次的负中心项恰被下次的正中心项抵消。最终 $\kappa_n,\nu_n$ 都只增总样本数，$m_n,\Psi_n$ 也只用上式的总和，所以后验相同。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+二者自由度同为 $6-2+1=5$。均值后验的尺度为 $\Psi_n/(4\cdot5)=\Psi_n/20$，预测尺度为 $(1+1/4)\Psi_n/5=\Psi_n/4$。从尺度换到协方差都应乘 $5/(5-2)=5/3$，得到 $\Psi_n/12$ 与 $5\Psi_n/12$。两者位置相同，但预测叠加了新观测固有波动。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$d=3$、位置为 $m$、一维尺度参数为 $\sqrt{c\Psi/d}=\sqrt2$。式 (26.2) 为
+$$
+p(z)=\frac{2}{\pi\sqrt6}\left(1+\frac{(z-m)^2}{6}\right)^{-2}.
+$$
+方差为 $c\Psi/(d-2)=6$，不是尺度平方 $2$。给定混合量 $W$ 时方差为 $6/W$，积分要用 $\mathbb E W^{-1}=1$；把随机 $W$ 偷换成其均值 $3$ 才会错得 $2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+第一组三点的均值是 $(1/3,1/3)$，中心散布为 $\left(\begin{smallmatrix}2/3&-1/3\\-1/3&2/3\end{smallmatrix}\right)$，行列式 $1/3>0$，后验可归一。预测自由度 $n-p=1$，虽然有位置参数，却无一阶绝对矩。第二组 $\bar x=(1,0)$、$S=\operatorname{diag}(2,0)$，只有秩一，故 (26.4) 无法归一为后验。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+正定散布保证两种样本量下后验都存在。$n=4$ 的预测自由度为 $2$，一阶矩存在但二阶矩发散；$n=5$ 时自由度为 $3$，均值和协方差都存在。一般需要 $S\succ0$ 及 $n-p>2$，所以至少 $p+3$ 个样本；只有数量而没有满仿射秩仍不够。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+投影到非零向量 $u$，预测相关系数为 $1/(4+1)=1/5$。独立抽样令这项相关消失，忽略两个预测共用的均值不确定性；它也不能保持共用随机协方差引起的联合尾部结构。另一方面，令两次未来观测相减，共同均值在给定 $(\mu,\Sigma)$ 时消去；各自独立新误差的方差相加。差的分布不再依赖 $\mu$，所以仅条件于 $\Sigma$ 时，方向方差仍为 $2u^\top\Sigma u$。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+矩母函数是 $0.1e^{2t^2-100t}+0.9e^{t^2/2+90t}$。除以第一项的指数 $e^{2t^2-100t}$ 后，第二项变成 $0.9e^{-3t^2/2+190t}\to0$，故极限为 $0.1$。尽管第二项均值更高、权重也更大，先比较的仍是控制二次增长的方差。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+第一份混合的均值为零，方差是组内方差一加组间均值方差一，等于二；第二份的均值和方差也是零、二。第一份的矩母函数为 $e^{t^2/2}\cosh t$，第二份为 $e^{t^2}$；其比随 $t\to+\infty$ 趋于零，故不相等。也可算第一份的四阶矩为 $1+6+3=10$，第二份的正态四阶矩为 $3\cdot2^2=12$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+在 $-1$ 处至少有第一个成分给出的 $r/(2\sqrt{2\pi})$；在 $0,1$ 处，至少各有第二个成分给出的 $1/(2\sqrt{2\pi})$ 与 $e^{-1/2}/(2\sqrt{2\pi})$。所以似然至少为 $r e^{-1/2}/[8(2\pi)^{3/2}]$，随 $r$ 线性发散。若所有标准差至少为 $h$，每个成分的密度在任一点都不超过 $1/(h\sqrt{2\pi})$，加权平均仍不超过它，故三点的联合似然不超过 $[1/(h\sqrt{2\pi})]^3$。这个界本身不需要把均值也限制在紧区间；正文的紧区间另用于保证上确界能取到。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+标签交换把 $\mu_1<\mu_2$ 变成 $\mu_2<\mu_1$，其概率不变；并列为零，故两事件各占 $1/2$。对同样的原因，差值的后验律关于零对称，可积时其均值为零。这两个数字不能区分成分靠得很近、还是分得很开。相反，绝对差不因交换而变化，后验期望量的是两个均值的平均间距；假设不并列时它严格大于零，但间距一项仍不能单独告诉我们每个成分的权重和离散程度。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+边际积分是 $(2\pi)^{-1/2}\int_0^1 \sigma^{-1}e^{-x^2/(2\sigma^2)}\,d\sigma$。当 $x=0$，指数恒一，便是发散的 $\int_0^1d\sigma/\sigma$。若 $x\ne0$，令 $u=1/\sigma$，化为在 $u\ge1$ 上积分 $u^{-1}e^{-x^2u^2/2}$，由高斯尾控制而有限。由于每个 $\sigma$ 下关于 $x$ 的正态密度积分为一，Tonelli 给边际对 $x$ 的积分也为一。单点无穷值在 Lebesgue 意义下没有正质量，因而不矛盾；它提醒我们在给定的特殊数据处仍须核查贝叶斯归一常数。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+两个指标组成一块时，可选择 $K$ 个标签中的一个，故 (28.3) 去掉数据项的概率是
+$$
+\frac{K\alpha(\alpha+1)}{(K\alpha)(K\alpha+1)}
+=\frac{\alpha+1}{K\alpha+1}.
+$$
+两个单点块则要用两个不同标签，概率是 $K(K-1)\alpha^2/[(K\alpha)(K\alpha+1)]=(K-1)\alpha/(K\alpha+1)$。两数之和是一；当 $K=1$，分组事件自然概率为零。这里“哪一块是第一个”只是为其挂标签时使用的临时顺序。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+上一题给先验同组与分组的概率为 $2/3,1/3$，先验赔率是二。由 (28.1)，两个零共用均值的边际密度为 $(2\pi)^{-1}/\sqrt3$，分别用两次新均值的密度乘积为 $(2\pi)^{-1}/2$。所以数据的密度比是 $2/\sqrt3$，后验同组赔率为 $4/\sqrt3$，概率
+$$
+\frac{4}{4+\sqrt3}.
+$$
+标签命名的个数已在 (28.3) 的分区先验内算过，不能在看到零读数之后再把同组的后验权重乘一次。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+现有组有 $n_S=2$、记录和为二，均值后验是 $N(2/3,1/3)$，故组内预测为 $N(2/3,4/3)$。新组预测为 $N(0,2)$。在 $x=1$ 时，两预测密度之比为
+$$
+\sqrt{\frac32}\,\exp\!\left(\frac14-\frac1{24}\right)
+=\sqrt{\frac32}\,e^{5/24}.
+$$
+计数权重分别是 $n_S+\alpha=3$ 和 $(K-k)\alpha=2$，所以加入旧组对另开新组的条件赔率为 $(3/2)\sqrt{3/2}\,e^{5/24}$。这里把两个空标签合并为一个新组事件。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+令 $f_S(y)$ 为基于组 $S$ 的单点预测，$f_0(y)$ 为使用新均值的先验预测 $N(0,\sigma^2+\tau^2)$ 密度。给定当前分区，可写
+$$
+p(y\mid \mathcal P,x)=
+\frac{\sum_{S\in\mathcal P}(n_S+\alpha) f_S(y)
+      +(K-k)\alpha f_0(y)}{n+K\alpha}.
+$$
+这是因为标签给定后权重的 Dirichlet 后验浓度为 $n_j+\alpha$，组均值后验又与权重条件独立，每个空组的预测都相同。公式对标签改名不变，故也就是已知无标签分区时的预测。若分区未知，再按 (28.3) 归一所得的分区后验概率，把这些预测密度加权平均；不能先任选一份最常见分区就称为完整后验预测。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+其余分区的 $k,n_S$ 固定。旧组计数因子 $n_S+\gamma/K$ 趋于 $n_S$，新组因子 $(K-k)\gamma/K$ 趋于 $\gamma$，各密度比和 $K$ 无关。故极限权重分别为 $n_S m(S\cup\{i\})/m(S)$ 与 $\gamma\,m(\{i\})$，再对这些量归一。只看先验而没有数据密度因子时，第一条记录占一个组，第二条按 $1:\gamma$ 选择旧组与新组，所以同组概率趋于 $1/(1+\gamma)$。练习 28.1 的精确式 $(1+\gamma/K)/(1+\gamma)$ 也给同一极限。
+
+</div>

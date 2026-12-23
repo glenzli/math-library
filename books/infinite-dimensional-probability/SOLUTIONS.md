@@ -578,3 +578,265 @@ $$
 **练习 10.5 解答。** 原支撑是整个 $\ell^2$，两个平移向量都属于这个空间，所以平移后仍是整个 $\ell^2$。令 $z_j=2^{-j/2}$，则 $z\in\ell^2$，相应连续线性泛函 $\ell(x)=\langle z,x\rangle$ 满足 $(C\ell)_j=2^{-j}z_j=2^{-3j/2}=g_j$。因此平移 $g$ 的律由命题 10.2 等价于原律。对于 $h$，原律与平移律在可测事件 $\{\lim_n n^{-1}\sum_{j=1}^n2^{j/2}x_j=0\}$ 上的概率分别是一与零，因为标准化坐标分别是 $Z_j$ 和 $Z_j+1$。这直接证明奇异，虽不能用支撑来区分。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 分两段积分，
+$$
+(C1)(t)=\int_0^t s\,ds+\int_t^1t\,ds=t-\frac{t^2}{2}.
+$$
+它在 $0$ 的值是零，导数为 $1-t$，在 $1$ 的导数是零，二阶导数等于 $-1=-f$。但在 $1$ 的函数值为 $1/2$，显然不是零。末端约束是导数，而不是值，所以不能直接套两端都为零的正弦基。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** $e_1''=-(\pi/2)^2 e_1$，且 $e_1(0)=0,e_1'(1)=0$。取 $\lambda=4/\pi^2$，令 $D=Ce_1-\lambda e_1$，则 $D''=0$、$D(0)=D'(1)=0$，只能 $D=0$，验证了特征方程。又
+$\int_0^1 e_1(t)^2dt=\int_0^1(1-\cos\pi t)dt=1$，所以是单位范数。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 对 $x>1/2$，函数 $(x-1/2)^{-2}$ 递减，故
+$$
+\int_{N+1}^{\infty}(x-1/2)^{-2}dx
+\le\sum_{k>N}(k-1/2)^{-2}
+\le\int_N^\infty(x-1/2)^{-2}dx.
+$$
+计算两边积分再乘 $\pi^{-2}$ 即得上下界。平方积分误差的期望约为 $1/(\pi^2N)$，其均方根（$\sqrt{\mathbb E\|B-B_N\|_2^2}$）量级为 $N^{-1/2}$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** $e_k(1)=\sqrt2(-1)^{k-1}$，故终点均方误差为 $\sum_{k>N}\lambda_k e_k(1)^2=2\sum_{k>N}\lambda_k$。其中 $2$ 来自每个归一化振型在该点的平方值，平方积分的期望误差则对 $t$ 积分，每个振型的积分为一。这是先求期望后的比较；一条随机路径上若多个谐波在终点抵消，终点误差仍可能很小。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 因 $\operatorname{Cov}(B(1),B(t))=t$，
+$$
+\operatorname{Cov}(B(1),Z_k)
+=\omega_k\sqrt2\int_0^1 t\sin(\omega_k t)\,dt
+=\frac{\sqrt2(-1)^{k-1}}{\omega_k}.
+$$
+分部积分时使用 $\cos\omega_k=0$ 和 $\sin\omega_k=(-1)^{k-1}$。这个协方差不为零，故任意一个 $Z_k$ 都不与终值独立。各系数间的独立只说不同振型系数，不说明它们与另一个路径函数独立；终值也是这条布朗路径的读数。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** $\operatorname{Cov}(B(t),B(1))=t$、$\operatorname{Var}(B(1))=1$，所以
+$\operatorname{Cov}(B(t)-tB(1),B(1))=t-t=0$。二者联合高斯，因此协方差为零推出独立；一般不联合高斯的变量不能使用这一步。给定终点 $b$，$B(t)$ 的条件律是独立的 $G(t)$ 平移 $tb$，所以条件均值为 $tb$，条件方差为 $K_G(t,t)=t-t^2$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 布朗运动的最大特征值为 $4/\pi^2$，布朗桥的最大特征值为 $1/\pi^2$，比值为 $4$。总平方能量期望依次为 $1/2,1/6$，比值为 $3$。总能量把所有谱方向加起来，不只取最大的方向；本例中各阶特征值的比为 $k^2/(k-1/2)^2$，随 $k$ 变化，因此总和的比不等于第一项的比。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 两个中心联合高斯变量 $X,Y$ 有 $\operatorname{Cov}(X^2,Y^2)=2\operatorname{Cov}(X,Y)^2$。例如 $\operatorname{Var}(X)>0$ 时把 $Y$ 写为 $aX$ 加独立中心高斯余项；独立项的交叉协方差为零，再用 $\operatorname{Var}(X^2)=2\operatorname{Var}(X)^2$。这给出核平方前的因子二。将积分按 $s<t$ 和 $t<s$ 拆开，另乘对称因子二，所以
+$$
+\operatorname{Var}\!\left(\int_0^1G(t)^2dt\right)
+=4\int_0^1(1-t)^2\int_0^t s^2\,ds\,dt
+=\frac43\left(\frac14-\frac25+\frac16\right)=\frac1{45}.
+$$
+这些二次型可积，因为在有限区间上高斯四阶矩有统一界。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** 有符号面积是中心高斯过程的一次线性积分，所以仍为中心正态；方差为
+$$
+\int_0^1\int_0^1(\min(s,t)-st)\,ds\,dt
+=\frac13-\frac14=\frac1{12}.
+$$
+第一项由两块三角形加总，第二项分离成两个 $\int_0^1t\,dt$。平方积分 $A$ 是二次而非线性函数，且总为非负、方差 $1/45$ 非零；非退化高斯在整个实轴上都有正密度，所以不可能具有此分布。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 第一特征值 $\gamma_1=\pi^{-2}$，故 $\mathbb E e^{zA}$ 对 $0<z<\pi^2/2$ 有限。到 $z=\pi^2/2$ 时，第一项的 $e^{z\gamma_1\xi_1^2}$ 已恰好抵消正态密度的平方指数衰减，积分发散；更大 $z$ 也发散。仅一阶矩有限不够，例如在 $x\ge1$ 上密度为 $2x^{-3}$ 的随机变量均值有限，但任意正的指数矩都无限。这里的边界来自高斯谱乘积，而不只是 $A$ 具有某个有限均值。
+
+</div>
+
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 记 $p=1/2$、$q_j=p+\varepsilon_j$。亲和度为
+$$
+h_j=\sqrt{pq_j}+\sqrt{(1-p)(1-q_j)}
+=\tfrac12(\sqrt{1+2\varepsilon_j}+\sqrt{1-2\varepsilon_j}).
+$$
+而 $2(1-h_j)=(\sqrt p-\sqrt{q_j})^2+(\sqrt{1-p}-\sqrt{1-q_j})^2$。每个平方差可写成 $\varepsilon_j^2$ 除以两个平方根之和的平方；因有关概率都在 $[1/4,3/4]$，分母有统一正下界和有限上界。所以 $1-h_j$ 与 $\varepsilon_j^2$ 互为常数倍的上下界。定理 13.1 和例题 13.2 给所要充要条件。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 两组各坐标的亲和度是同一个常数 $h<1$，所以 $H_n=h^n\to0$；定理立即给奇异性。也可取「前 $n$ 次成功频率趋于 $1/2$」的事件。强大数律给它在公平模型下概率一，而在另一个模型下，频率几乎必然趋于 $q\ne1/2$，所以该事件的概率为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 对 $n\ge m$，$L_n=L_m=\prod_{j=1}^m\ell_j$。因此全序列的密度就是 $L_m$；可直接在有限柱集上核对它对 $P$ 积分给 $Q$，再用测度唯一性推广。若第 $j$ 个变动坐标的似然比几乎处处位于 $[a_j,b_j]$、$0<a_j\le b_j<\infty$，全密度便位于 $[\prod_{j\le m}a_j,\prod_{j\le m}b_j]$。这里只乘有限项，所以两个界仍为正和有限。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 在 $P^{(n)}$ 下用密度 $L_n$，可取事件 $\{L_n\ge1\}$ 得
+$$
+d_{\rm TV}=\tfrac12\mathbb E_P|L_n-1|
+         =1-\mathbb E_P\min(1,L_n).
+$$
+由 $\min(1,L_n)\le\sqrt{L_n}$ 得下界。对 $|L_n-1|=|\sqrt{L_n}-1|(\sqrt{L_n}+1)$ 用 Cauchy–Schwarz，两个平方积分分别为 $2-2H_n$ 与 $2+2H_n$；除以二得上界。特别地，当有限维的亲和度趋零，整个乘积模型的奇异会在越来越长的观察窗口中表现为总变差距离趋一。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 对每个固定 $m$，偏硬币尾部的频率由大数律几乎必然趋于偏硬币成功率，而公平模型的频率趋于 $1/2$。前 $m$ 位不会影响极限，故两律对每个 $m$ 都奇异。另一方面，在乘积空间取距离 $d(x,y)=\sum_{j\ge1}2^{-j}|x_j-y_j|$。把两份样本的前 $m$ 位耦合为完全相同，则 $d(x,y)\le2^{-m}$。乘积空间在此度量下紧，任意有界连续测试函数一致连续，因而其在两律下的期望之差趋零。故有弱收敛，但总变差距离始终为一。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 两边的方差都可加，且 $r_j-1=j^{-\alpha}$，没有均值差。由（14.2），需要 $\sum_jj^{-2\alpha}<\infty$，故 $\alpha>1/2$ 时等价，$0<\alpha\le1/2$ 时奇异。方差改变量本身的绝对可和不能替代相对平方条件。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 均值向量在 $H$ 中需要 $\sum_jj^{-2\gamma}<\infty$，即 $\gamma>1/2$。在这一范围，方差比恒为一，而第二个判据是 $\sum_j j^{2-2\gamma}<\infty$。所以 $\gamma>3/2$ 时等价，$1/2<\gamma\le3/2$ 时奇异。若 $\gamma\le1/2$，给定均值不在这个 Hilbert 空间中，不属于本题设定下的第二个高斯随机元。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 对 $x\in H$ 写 $x_j=\langle x,e_j\rangle$。取事件
+$$
+A=\left\{x:\lim_{N\to\infty}\frac1N\sum_{j=1}^N\frac{x_j^2}{s_j^2}=1\right\}.
+$$
+它是坐标可测事件。第一律下各项为独立标准正态的平方，平均由强大数律趋于一；第二律下各项是标准正态平方的 $r$ 倍，平均趋于 $r\ne1$。故 $P_H(A)=1,Q_H(A)=0$，直接给出奇异性。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 除第一坐标外，亲和度全为一。因为第一坐标两方差均为一，式（14.1）给全亲和度 $H=e^{-d^2/8}$。全密度只由第一坐标决定，因此总变差距离等于第一坐标的总变差距离，练习 13.4 的界给
+$$
+1-e^{-d^2/8}\le d_{\rm TV}(P_H,Q_H)\le\sqrt{1-e^{-d^2/4}} .
+$$
+$d=0$ 时，两个界和实际距离都为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 写 $\varepsilon_j=j^{-\alpha}$。第 $j$ 对坐标的相对方差比为 $1+\varepsilon_j$ 与 $1/(1+\varepsilon_j)$。它们离一的偏差平方和为
+$$
+\varepsilon_j^2+\frac{\varepsilon_j^2}{(1+\varepsilon_j)^2}.
+$$
+因为 $0<\varepsilon_j\le1$，总和可加当且仅当 $\sum_j j^{-2\alpha}<\infty$。均值不变，故 $\alpha>1/2$ 时等价，$0<\alpha\le1/2$ 时奇异。两个协方差虽由一个正交置换互相共轭，但概率律作用于固定的坐标空间；无序的特征值表并未记录哪一方向承担哪一个方差。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解答 15.1。** 由 $X_1^3=H_3(X_1)+3X_1$、$X_1X_2^2=X_1H_2(X_2)+X_1$，得 $F_1=4X_1$、$F_3=H_3(X_1)+X_1H_2(X_2)$。后三阶两项正交，平方范数分别为 $3!=6$ 和 $1\cdot2!=2$，所以 $\operatorname{Var}(F)=16+8=24$，$\mathcal E(F)=16+3\cdot8=40$。而 $P_tF=e^{-t}F_1+e^{-3t}F_3$。另由普通求导，$\partial_1F=3X_1^2+X_2^2$、$\partial_2F=2X_1X_2$，平方积分分别为 $36,4$，核对能量公式。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解答 15.2。** 每个 $X_j^2-1$ 均在第 $2$ 层，平方范数为 $2$，而不同坐标的项正交。故级数在 $L^2$ 收敛且仍在第 $2$ 层，$\|F\|_2^2=2\sum_{j\ge1}4^{-j}=2/3$，$\mathcal E(F)=4/3$，$LF=-2F$。前 $n$ 项删掉的平方误差为 $2\sum_{j>n}4^{-j}=2\cdot4^{-n}/3$。这些量均由平方和控制，不需要整个原始读数序列属于 $\ell^2$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解答 15.3。** 各项分属不同层，范数平方级数为 $\sum_n n^{-3}<\infty$，能量级数为 $\sum_n n^{-2}<\infty$，但生成元要求的级数为 $\sum_n 1/n=\infty$，所以零时导数在 $L^2$ 不存在。任意 $t>0$ 后，第 $n$ 阶系数多了 $e^{-nt}$；平方加权和变为 $\sum_n e^{-2nt}/n<\infty$，因此 $P_tF$ 已进入 $L$ 的定义域。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解答 15.4。** 条件于 $X$ 的第二观测平均为 $P_tG(X)$，先在有限坐标函数上按定义即得，一般函数由平方积分逼近和 Cauchy–Schwarz 延伸。因此
+$$
+\operatorname{Cov}(F(X),G(Z))=\sum_{k\ge1}e^{-kt}\langle F_k,G_k\rangle
+$$
+（这里取实值统计量）。绝对收敛来自层系数的 Cauchy–Schwarz。若仅可能从 $m\ge1$ 阶开始，则绝对值至多 $e^{-mt}\,\sqrt{\operatorname{Var}(F)\operatorname{Var}(G)}$。当 $F=G=h_m(X_1)$ 时取等，故指数不能统一加大。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解答 15.5。** $Q=\sum_j a_j X_j^2=\sum_ja_j+\sum_j a_j H_2(X_j)$，后一个中心化级数在 $L^2$ 收敛，因为 $\sum a_j^2<\infty$，它也与非负部分和的几乎处处极限相同（用一条 $L^2$ 收敛子列）。均值为 $\sum_j a_j$，方差为 $2\sum_j a_j^2$，能量为 $4\sum_j a_j^2$；$P_tQ=E Q+e^{-2t}(Q-EQ)$。不独立时平方读数的交叉协方差不能删去，乘积坐标的平均也不再由各自边缘分布唯一指定。例如两个各有方差 $1$ 的标准高斯读数完全相同，则平方和的方差是 $8$ 而不是 $4$。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解答 16.1。** 此时 $q-1=4$、$p-1=1/2$，所以 $4\le e^{2t}/2$ 等价于 $t\ge(\log 8)/2$。等 $\log2$ 时，$e^{2t}=4$，故最大指数为 $1+4/2=3$。不能用两段不同的操作规避这个起点：分开的两段对应的是同一半群的总时间，阈值失败时指数试验函数仍然给无界比值。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解答 16.2。** $a=e^{-t}$ 时，独立向量 Gaussian 指数矩给
+$$
+P_tf_\ell(x)=\exp\big(a\,\ell\cdot x+(1-a^2)|\ell|^2/2\big),\qquad
+\frac{\|P_tf_\ell\|_q}{\|f_\ell\|_p}
+=\exp\big(|\ell|^2[(q-1)a^2-(p-1)]/2\big).
+$$
+当 $\ell=0$，两边是同一个常数；当 $\ell\ne0$，取等恰在边界 $(q-1)a^2=p-1$。若 $\ell\ne0$ 且 $t<\infty$，则 $a>0$，$a\,\ell\cdot X$ 的标准差非零，对所有阈值的上尾都有正质量；因此指数函数的本质上确界无穷。而输入的任意有限 $p$ 范数都有限。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解答 16.3。** 由 $E X_1^2=1,E X_1^4=3$ 得 $\|F\|_2=\sqrt2$。再用偶矩 $E X_1^6=15,E X_1^8=105$（可由高斯分部积分递推），得
+$$
+E F^4=105-4\cdot 15+6\cdot 3-4+1=60.
+$$
+所以 $\|F\|_4=60^{1/4}$，小于二阶层的一般界 $3\sqrt2$。直接把 $e^{\theta(x^2-1)}$ 乘高斯密度，指数的二次系数为 $\theta-1/2$，故恰在 $\theta<1/2$ 时可积，值为 $e^{-\theta}(1-2\theta)^{-1/2}$；边界时剩常量密度，积分也发散。有限阶幂被高斯尾压住，指数则可能抵消甚至反转这条尾巴。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解答 16.4。** 每一项都有均值零和方差 $2$，不同坐标正交。因此 $S_N$ 在第 $2$ 层且 $\|S_N\|_2=1$。推论 16.4 对 $u\ge2e$ 给 $\mu(|S_N|\ge u)\le e^{-u/e}$，与 $N$ 无关。固定 $N$ 时，因其余平方非负，有 $S_N\ge(X_1^2-N)/\sqrt{2N}$。令 $R=(N+\sqrt{2N}u)^{1/2}$，则上尾至少为 $\mathbb P(X_1\in[R,R+1])\ge (2\pi)^{-1/2}e^{-(R+1)^2/2}$，它的对数只以 $u$ 的一次量级下降，排除固定正 $c$ 的上尾 $e^{-c u^2}$。这里下界只研究固定 $N$ 的深尾，不否认其他区间的近高斯波动。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解答 16.5。** 令 $G=\sum_{k\ge0} b^kF_k$，由给定的平方和及正交性，$G$ 在 $L^2$ 收敛且 $\|G\|_2^2=\sum_k b^{2k}\|F_k\|_2^2$。取 $t=\log b$，上一章的衰减公式给 $P_tG=F$。定理 16.2 把 $G$ 从 $L^2$ 平均到 $L^{1+b^2}$，于是
+$$
+\|F\|_{1+b^2}\le \left(\sum_k b^{2k}\|F_k\|_2^2\right)^{1/2}.
+$$
+这个证明先把全部层一起放进一个平方范数，不必逐层用三角不等式增加一个绝对求和条件。
+
+</div>

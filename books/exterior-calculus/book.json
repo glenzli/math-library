@@ -59,6 +59,86 @@
       "title": "第九章　从两张开集拼出球面的 de Rham 上同调"
     },
     {
+      "id": "compact-support-homotopy-and-top-de-rham-cohomology",
+      "file": "10_compact_support_homotopy_and_top_de_rham_cohomology.md",
+      "title": "第十章　加上紧支集条件以后，为什么只剩一个顶次积分"
+    },
+    {
+      "id": "proper-maps-and-oriented-degree",
+      "file": "11_proper_maps_and_oriented_degree.md",
+      "title": "第十一章　映射覆盖一个点几次，为什么必须带方向来计数"
+    },
+    {
+      "id": "cech-de-rham-and-good-covers",
+      "file": "12_cech_de_rham_and_good_covers.md",
+      "title": "第十二章　从局部原像的差，读出全域的 de Rham 类"
+    },
+    {
+      "id": "integration-pairing-and-de-rham-duality",
+      "file": "13_integration_pairing_and_de_rham_duality.md",
+      "title": "第十三章　普通形式与紧支集形式怎样配成一对"
+    },
+    {
+      "id": "fiber-integration-and-vertical-stokes",
+      "file": "14_fiber_integration_and_vertical_stokes.md",
+      "title": "第十四章　先沿纤维积分，外微分的边界项从哪里来"
+    },
+    {
+      "id": "thom-isomorphism-and-normal-forms",
+      "file": "15_thom_isomorphism_and_normal_forms.md",
+      "title": "第十五章　每根法纤维都积分成一，怎样用形式代表子流形"
+    },
+    {
+      "id": "euler-forms-and-signed-zeros",
+      "file": "16_euler_forms_and_signed_zeros.md",
+      "title": "第十六章　把丛上的密度拉回零截面，为什么能数出截面的零点"
+    },
+    {
+      "id": "sphere-bundle-gysin-and-angular-forms",
+      "file": "17_sphere_bundle_gysin_and_angular_forms.md",
+      "title": "第十七章　沿每个球面积出一，为什么全局闭形式未必存在"
+    },
+    {
+      "id": "de-rham-kunneth-via-mayer-vietoris",
+      "title": "第十八章　两个流形做成乘积，闭形式能不能按坐标拆开",
+      "file": "18_de_rham_kunneth_via_mayer_vietoris.md"
+    },
+    {
+      "id": "compact-support-kunneth-and-fiber-homotopy",
+      "title": "第十九章　积空间上的紧支集，怎样在沿纤维积分时保留下来",
+      "file": "19_compact_support_kunneth_and_fiber_homotopy.md"
+    },
+    {
+      "id": "hodge-star-codifferential-and-harmonic-forms",
+      "file": "20_hodge_star_codifferential_and_harmonic_forms.md",
+      "title": "第二十章　同一份微分形式怎样既能求变化，也能求能量"
+    },
+    {
+      "id": "flat-torus-hodge-decomposition-and-periods",
+      "file": "21_flat_torus_hodge_decomposition_and_periods.md",
+      "title": "第二十一章　在平直环面上，把每种频率分成两种方向"
+    },
+    {
+      "id": "weitzenbock-curvature-energy-and-bochner-vanishing",
+      "file": "22_weitzenbock_curvature_energy_and_bochner_vanishing.md",
+      "title": "第二十二章　Weitzenböck 公式与曲率的 Bochner 消失论证"
+    },
+    {
+      "id": "compact-hodge-decomposition-via-energy-and-green-operator",
+      "file": "23_compact_hodge_decomposition_via_energy_and_green_operator.md",
+      "title": "第二十三章　一般紧流形上的 Hodge 分解与 Green 算子"
+    },
+    {
+      "id": "kahler-identities-and-hodge-bidegrees",
+      "file": "24_kahler_identities_and_hodge_bidegrees.md",
+      "title": "第二十四章　为什么 Kähler 度量把调和形式分成两种次数"
+    },
+    {
+      "id": "ddc-lemma-potentials-and-formality",
+      "file": "25_ddc_lemma_potentials_and_formality.md",
+      "title": "第二十五章　双微分势与紧 Kähler 流形的形式性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

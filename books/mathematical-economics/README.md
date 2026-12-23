@@ -16,6 +16,17 @@
 8. [有限纯交换经济的一般均衡](08_finite_exchange_equilibrium_existence.md)
 9. [福利定理与禀赋转移](09_welfare_theorems_and_transfers.md)
 
+10. [先算做出一件东西要多少投入，再问做不做](10_production_cost_and_profit_envelopes.md)
+11. [有生产以后，谁拿到利润，资源怎么对账](11_competitive_production_and_welfare.md)
+12. [市场清算的价格，可以从总量问题直接读出来](12_quasilinear_surplus_and_supporting_prices.md)
+13. [开工成本会在哪个地方截断价格清算](13_fixed_start_cost_convexification_and_price_gaps.md)
+14. [延迟接受：暂时保留一个人，为什么最后不会私下换对](14_deferred_acceptance_and_proposer_optimal_stability.md)
+15. [稳定匹配之间可以逐人比较，也可以取交和并](15_stable_matching_unmatched_invariance_and_distributive_lattice.md)
+16. [一件商品给谁，与成交价能否同时说清](16_unit_demand_assignment_dual_prices_and_core.md)
+17. [一个市场的最低价和最高价，可以沿路径读出来](17_assignment_price_lattice_and_difference_constraints.md)
+18. [完备状态商品与风险分担](18_complete_state_goods_and_risk_sharing.md)
+19. [不完备支付空间与状态价格区间](19_incomplete_payoff_spans_and_state_price_intervals.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -25,3 +36,7 @@
 第六章处理需求与支出函数的对偶，第七章区分补偿导数与固定预算的价格效应。
 
 第八章用 Brouwer 定理证明有限纯交换均衡存在，第九章证明两条福利定理并明确收入转移的作用。后续可讨论生产、选择对应和边界配置的准均衡。
+
+第十章分开成本最小化和供给选择；第十一章引入净产出、利润份额与清算，并证明含生产的第一福利定理。
+
+第十八章计算完备状态商品下的风险分担；第十九章从支付空间推出正状态价格，区分可复制交付与非唯一报价。

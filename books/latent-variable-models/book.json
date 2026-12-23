@@ -59,6 +59,36 @@
       "title": "第九章　滤波器什么时候会忘掉自己从哪里开始"
     },
     {
+      "id": "three-observation-hmm-identifiability",
+      "title": "第十章　只看连续三次颜色，怎样认出隐藏的灯光模式",
+      "file": "10_three_observation_hmm_identifiability.md"
+    },
+    {
+      "id": "spectral-moment-perturbations-and-contrast-choice",
+      "title": "第十一章　切片矩阵有误差时，怎样知道还能把模式分开",
+      "file": "11_spectral_moment_perturbations_and_contrast_choice.md"
+    },
+    {
+      "id": "overlapping-hmm-window-counts",
+      "file": "12_overlapping_hmm_window_counts.md",
+      "title": "第十二章　从同一串读数切出的三元组，有多少独立信息"
+    },
+    {
+      "id": "hmm-additive-clt-and-spectral-uncertainty",
+      "file": "13_hmm_additive_clt_and_spectral_uncertainty.md",
+      "title": "第十三章　频数的误差怎样传到估出来的灯光模式"
+    },
+    {
+      "id": "symmetric-mixture-fourth-root-separation",
+      "file": "14_symmetric_mixture_fourth_root_separation.md",
+      "title": "第十四章　两个重合的峰要拉开多少，样本才看得见"
+    },
+    {
+      "id": "symmetric-mixture-boundary-likelihood-ratio",
+      "file": "15_symmetric_mixture_boundary_likelihood_ratio.md",
+      "title": "第十五章　分离度只能非负，似然比为何有一半机会停在零"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

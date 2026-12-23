@@ -79,6 +79,26 @@
       "title": "第十三章　二步法的收缩要把两项历史一起量"
     },
     {
+      "id": "explicit-runge-kutta-order-three-conditions",
+      "file": "14_explicit_runge_kutta_order_three_conditions.md",
+      "title": "第十四章　三次取斜率，哪四个等式才能给三阶"
+    },
+    {
+      "id": "bogacki-shampine-pair-and-local-error-control",
+      "file": "15_bogacki_shampine_pair_and_local_error_control.md",
+      "title": "第十五章　两份答案差一点，能说明下一步走多远吗"
+    },
+    {
+      "id": "maximal-ode-continuation-and-defect-stability",
+      "file": "16_maximal_ode_continuation_and_defect_stability.md",
+      "title": "第十六章　局部解能走多远，计算轨道的误差又怎样保证"
+    },
+    {
+      "id": "lyapunov-sublevels-and-lasalle-invariance",
+      "file": "17_lyapunov_sublevels_and_lasalle_invariance.md",
+      "title": "第十七章　能量一直下降，最后究竟能停在哪里"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

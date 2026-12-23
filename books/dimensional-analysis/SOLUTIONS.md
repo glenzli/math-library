@@ -555,3 +555,327 @@ $$
 左端的同一个表达式改用 $e^{\Psi(0)/\varepsilon}$，多一个指数趋零因子，所以 $\varepsilon H_\varepsilon'(0)\to0$。命题 7.3 又给出内区极限 $0$，与左端值已经相合；整个 $0$ 到 $1$ 的主要变化集中在右端附近，而非左右各一半。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**解 8.1。** 常数外解为 $2$，层幅为 $A=-2,B=1$，所以 $u=2-2\zeta_0+\zeta_1$；它满足两端条件且内部残差为零。指数近似为 $v_*=2-2e^{-x/\varepsilon}+e^{-(1-x)/\varepsilon}$，在左端多出 $e^{-1/\varepsilon}$、右端少去 $2e^{-1/\varepsilon}$。两者内部都满足同一方程，故由 (8.2) 得 $\|u-v_*\|_\infty\le2e^{-1/\varepsilon}$；右端已经达到这个大小，所以等号成立。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**解 8.2。** 中点 $\zeta_0+\zeta_1=2\sinh(1/(2\varepsilon))/\sinh(1/\varepsilon)=1/\cosh(1/(2\varepsilon))$，最后用了双角恒等式。故中点误差为 $2\varepsilon^2[1-1/\cosh(1/(2\varepsilon))]$；对正参数，双曲余弦严格大于 $1$，括号在 $0$ 与 $1$ 之间。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**解 8.3。** 两端与 $f$ 相符，故不加层的近似就是 $f$，且 $\|u-f\|_\infty\le e\varepsilon^2$。改取 $f_2=(1+\varepsilon^2)e^x$ 时，左端比 $1$ 多 $\varepsilon^2$，右端比 $e$ 多 $e\varepsilon^2$，所以
+$$
+v_2=(1+\varepsilon^2)e^x-\varepsilon^2\zeta_0-e\varepsilon^2\zeta_1 .
+$$
+两端精确，残差 $f-\mathcal L_\varepsilon v_2=\varepsilon^4 e^x$，从而误差至多 $e\varepsilon^4$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**解 8.4。** $\sqrt{\kappa/r}=\sqrt{10^{-4}}=0.01$，以物理长度的单位计。$\varepsilon=0.01/2=0.005$。左层指数写作 $e^{-X/0.01}$，它等于 $e^{-3}$ 需要 $X/0.01=3$，即 $X=0.03$。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**解 8.5。** 精确解 $u=\zeta_0$。函数 $w=e^{-x/\varepsilon}-\zeta_0$ 满足齐次方程，边界值为 $0$ 与 $e^{-1/\varepsilon}$；若它有负的内部最小值，则 $w-\varepsilon^2w''<0$，矛盾。所以 $0\le\zeta_0\le e^{-x/\varepsilon}$。在 $[\eta,1]$ 上它至多 $e^{-\eta/\varepsilon}\to0$；全区间的左端值恒为 $1$，故不能全区间一致趋零。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解 9.1。** $\delta=0.002\log32\approx0.00693147<1/4$。两端各八格，格宽 $\delta/8\approx0.00086643$；中间十六格，格宽 $(1-2\delta)/16\approx0.06163357$。在转接点，指数值为 $e^{-\delta/\varepsilon}=e^{-2\log32}=1/1024$。细版网格分配的不是固定物理长度，而是能从振幅降到指定阈值的区间。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解 9.2。** $2\varepsilon\log32=(1/5)\log32>1/4$，故 $\delta=1/4$。左、右各八格占四分之一区间，中间十六格占半区间，故每格都宽 $1/32$。$E''=100e^{-10x}$，最大值是 $100$，所以命题 9.1 中的一般插值误差估计在每格给 $100/(8\cdot32^2)=25/2048$，亦为全区间上界。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解 9.3。** 中点的连线值是两端的平均 $(1+e^{-h/\varepsilon})/2$，真值为 $e^{-h/(2\varepsilon)}$。令 $t=e^{-h/(2\varepsilon)}$，二者的差为 $(1-2t+t^2)/2$。当 $h=4\varepsilon$，它为 $(1-e^{-2})^2/2>0$。保持比例不变，这个无量纲量不随长度单位缩小，因此它本身给全区间最大误差一个固定正下界。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解 9.4。** 左侧细格宽 $4\sigma\varepsilon\log N/N$，故左指数在细区的插值误差至多 $(4\sigma\log N/N)^2/8=2\sigma^2(\log N)^2/N^2$，右指数对称。各自越过转接点后，指数和它的插值在 $[0,N^{-\sigma}]$，故尾部误差至多 $N^{-\sigma}$。固定 $\sigma\ge2$ 时这项至多 $N^{-2}$；固定 $\sigma<2$ 时 $N^{-\sigma}$ 不被 $N^{-2}(\log N)^2$ 一致控制，所以这两条界不再能导出同样的收敛阶。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解 9.5。** 此时 $v_*=e^{-x/\varepsilon}$，并由前章估计得 $\|u-v_*\|_\infty\le e^{-1/\varepsilon}$。把 $f=0,A=1,B=0$ 代入 (9.3)，再用 (9.4)，于是
+$$
+\|u-I_Nu\|_\infty\le 2e^{-1/\varepsilon}+8(\log N)^2/N^2.
+$$
+这个计算的 $I_Nu$ 使用真解节点值。换成用差分算得的节点值，至少还要估计数值节点与真节点的差；网格布点本身没有给出这项估计。
+
+</div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** $\epsilon=\beta A^2/k=1/50$，而 $\sqrt{m/k}=1/2$，所以物理周期的一阶截断值为 $\pi(1-3/400)=397\pi/400$。振幅变为 $2A$ 时，$\epsilon$ 变为原来的四倍（$2/25$）；首项相对周期改变量 $-3\epsilon/8$ 也变为原来的四倍，从 $-3/400$ 变为 $-3/100$。二阶及更高项未必遵循这个四倍关系。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 当 $\epsilon>-1$ 时，对任何 $\theta\in[0,\pi/2]$，括号严格正且随 $\epsilon$ 严格增大，故其负半次幂严格减小；积分也严格减小。当 $\epsilon\downarrow-1$，非负被积函数逐点增加至 $\sqrt2/\cos\theta$（端点允许为无穷），它在 $\pi/2$ 附近的反常积分发散。由单调收敛，周期趋于无穷。恰取 $\epsilon=-1$ 时，$q=1$ 使 $q+ \epsilon q^3=0$，与给定零速度初值组成一个平衡解；由唯一性，解恒为一，并不离开这个端点往返。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 将 $h=\tfrac12(1+\sin^2\theta)$ 写成积分里的系数，有
+$$
+(1+\epsilon h)^{-1/2}=1-\tfrac12\epsilon h+\tfrac38\epsilon^2h^2+O(\epsilon^3)
+$$
+且余项一致。$\sin^4\theta=(3-4\cos2\theta+\cos4\theta)/8$，所以四分之一周期上的平均 $\sin^2\theta$ 为 $1/2$，平均 $\sin^4\theta$ 为 $3/8$。因此平均 $h$ 为 $3/4$，平均 $h^2$ 为 $19/32$。代入给
+$$
+\frac{T_\epsilon}{2\pi}=1-\tfrac38\epsilon+\tfrac{57}{256}\epsilon^2+O(\epsilon^3).
+$$
+取倒数，二阶项为 $(3/8)^2-57/256=-21/256$，故 $\Omega_\epsilon=1+\frac38\epsilon-\frac{21}{256}\epsilon^2+O(\epsilon^3)$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 比较 $\epsilon$ 一阶系数，得 $w_{\rm old}''+w_{\rm old}=-\cos^3s$，修正初值均为零。将右边拆成 $-\tfrac34\cos s-\tfrac14\cos3s$。因为 $(s\sin s)''+s\sin s=2\cos s$，且 $\cos3s$ 在 $d^2/ds^2+1$ 下变成 $-8\cos3s$，所以
+$$
+w_{\rm old}(s)=-\tfrac38 s\sin s+\tfrac1{32}(\cos3s-\cos s).
+$$
+补入 $-\cos s/32$ 使位移修正初值为零，各导数在零点也都为零。第一项的系数随 $s$ 长大：例如在 $s=\pi/2+2j\pi$ 时绝对值正比于 $s$。这是固定旧相位的一阶修正不再一致有界，不能当成真正的振幅增长。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 把误差插入中间量 $Q_{\rm app}(\Omega_\epsilon s)$。与精确解比较的第一段差由定理 10.2 一致不超过 $C_1\epsilon^2$。第二段差由中值定理和 $\|Q_{\rm app}'\|_\infty$ 的统一上界控制，不超过 $C_2|\Omega_\epsilon-1-3\epsilon/8|\,|s|\le C_3\epsilon^2|s|$。相加便得要求的估计。在 $|s|\le L/|\epsilon|$ 内，第二项至多为 $C_3L|\epsilon|$，故总误差为 $O(|\epsilon|)$，常数可依赖固定的 $L$。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 平均向量场是 $1$，故 $z_\epsilon(t)=x_0+\epsilon t$。原式可直接积分，$x_\epsilon(t)=x_0+\epsilon t+\epsilon(1-\cos t)$。差的最大值是 $2\epsilon$，第一次在 $t=\pi$ 取得。给定任意固定 $L>0$，当 $\epsilon$ 足够小，$L/\epsilon$ 大于 $\pi$，所以慢时间窗口上的最大距离也恰为 $2\epsilon$，不是更高阶。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 冻结 $x$ 后，$\sin t$ 的周期均值为零，所以 $z_\epsilon(t)=x_0$。设 $w(t)=\sinh x_\epsilon(t)$，则
+$$
+w'(t)=\cosh(x_\epsilon)\epsilon\sin t\,\tanh(x_\epsilon)
+=\epsilon\sin t\,w(t),
+$$
+因此 $w(t)=\sinh x_0\,e^{\epsilon(1-\cos t)}$，包括 $x_0=0$。对任意实常数 $a$，$v\mapsto \operatorname{arsinh}(ae^v)$ 的导数为 $ae^v/\sqrt{1+a^2e^{2v}}$，绝对值不超过一。从 $v=0$ 到 $v=\epsilon(1-\cos t)$ 应用中值定理，即得位移不超过 $2\epsilon$，这里没有任何终止时刻约束。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 对充分小的 $\epsilon$，$\omega=\sqrt{1-\epsilon^2\gamma^2}>0$。由特征根 $-\epsilon\gamma\pm i\omega$ 与初值，精确解为
+$$
+q(t)=e^{-\epsilon\gamma t}\left(\cos(\omega t)+\frac{\epsilon\gamma}{\omega}\sin(\omega t)\right).
+$$
+第一项与 $e^{-\epsilon\gamma t}\cos t$ 的差至多 $|1-\omega|t$。由于 $1-\omega=\epsilon^2\gamma^2/(1+\omega)\le\epsilon^2\gamma^2$，在窗口内这项至多 $L\gamma^2\epsilon$。第二项至多 $\epsilon\gamma/\omega=O(\epsilon)$，因为 $\omega$ 远离零。这就从另一种计算验证了误差量级。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 状态方程的扰动矩阵为 $-\cos2t\,e_2e_1^{\mathsf T}$，其中 $e_1,e_2$ 是标准坐标向量。乘上 $R(-t)$ 和 $R(t)$，用 $s=\sin t,c=\cos t$，旋转坐标得到
+$$
+u'=\epsilon\cos2t
+\begin{pmatrix}sc&s^2\\-c^2&-sc\end{pmatrix}u.
+$$
+乘 $\cos2t$ 的两条对角项平均为零；另两项分别由 $s^2=(1-\cos2t)/2$ 和 $c^2=(1+\cos2t)/2$ 给平均 $-1/4$。故平均矩阵是 $\begin{pmatrix}0&-1/4\\-1/4&0\end{pmatrix}$，沿初向量 $(1,-1)^{\mathsf T}$ 的特征值为 $1/4$。旋转坐标中乘在 $\epsilon$ 后的系数矩阵范数不超过一（旋转前扰动矩阵的范数就是 $|\cos2t|$），平均矩阵范数为 $1/4$，所以在 $0\le t\le L/\epsilon$ 内两条轨道均落在半径 $e^L\sqrt2$ 的球内。用局部版定理 11.1，得到
+$$
+u(t)=e^{\epsilon t/4}(1,-1)^{\mathsf T}+O(\epsilon)
+$$
+在该窗口一致。原状态是 $R(t)u(t)$；此式对固定 $L$ 有效，而估计常数并不受控于 $L\to\infty$，故还不是对任意长时间的指数增长证明。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 周期是 $2\pi/\epsilon$，平均为零，平均解恒等于零；但原解是 $x(t)=\sin(\epsilon t)$，在 $t=\pi/(2\epsilon)$ 正好为一。在证明中，零均值项的原函数 $H(t)=\epsilon^{-1}\sin(\epsilon t)$ 的上确界已是 $\epsilon^{-1}$，不再有与 $\epsilon$ 无关的界。乘上 $\epsilon$ 只得到常数量级；周期固定的要求正是用来避免这件事。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 置 $p_0(t)=\int_0^t p(s)ds$。则 $P=p_0 a$、$g=p\,p_0(D_ya)a$。但 $p\,p_0=\tfrac12(p_0^2)'$，在一周平均为零。更强地，令 $\Phi_s$ 为自主方程 $\dot y=a(y)$ 的全时流（$a$ 有界 Lipschitz，正负时间均有解）。原方程解为 $x_\epsilon(t)=\Phi_{\epsilon p_0(t)}(x_\epsilon(0))$，由链式法则直接验证；$p_0(kT)=0$，故每个整周期回到原处。这一精确结论用到了只有一个空间方向场。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** $x_\epsilon(t)=x_0+\epsilon\sin t$。对正弦展开得
+$$
+\dot y_\epsilon(t)=\epsilon\sin x_0\sin t+
+\epsilon^2\cos x_0\sin^2 t+O(\epsilon^3),
+$$
+余项对 $t$ 一致。积分后，
+$$
+y_\epsilon(t)=y_0+\epsilon\sin x_0(1-\cos t)
++\epsilon^2\cos x_0\left(\frac t2-\frac{\sin 2t}{4}\right)
++O(\epsilon^3 t).
+$$
+一次快项至多 $O(\epsilon)$，二次有界快项至多 $O(\epsilon^2)$，而余项在指定区间也是 $O_L(\epsilon)$，故留下 $y_0+\epsilon^2t\cos x_0/2$ 作为平均位置。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 两个漂移的差为
+$$
+\overline{D_yf\,c}
+=\left(D_y\frac1T\int_0^T f(t,y)dt\right)c(y)=0
+$$
+（在有限区间内可逐状态求导）。不过 $\widetilde P(0,y)=c(y)$，故原初值与新初值通常不等；它们满足 $x_\epsilon(0)=y_\epsilon(0)+\epsilon c(y_\epsilon(0))$。若 $c,D_yc$ 有界且 $\epsilon$ 足够小，仍可逆，初值差为 $O(\epsilon)$，但不能再写完全相同。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 解为 $x(t)=x(0)+\epsilon t+\epsilon\sin t$。在 $t=L\epsilon^{-2}$，位移为 $L/\epsilon+O(\epsilon)$，其首阶来自非零均值 $1$。一个有界的、速率为 $\epsilon^2$ 的漂移在这段时间只能给 $O(1)$ 位移，漏掉的是 $1/\epsilon$ 的量级。本章的零均值假设不是可以随意删掉的技术条件。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 对 $f(-t,y)$，取零时刻为零的原函数为 $-P(-t,y)$；于是二次项是 $-g(-t,y)$，周期平均为 $-\overline g(y)$。对 $-f(t,y)$，原函数是 $-P(t,y)$，而 $D_y f$ 也改符号，乘积两负相消，所以仍为 $\overline g(y)$。第一种更换改变快周期的顺序，第二种并未改变不同作用发生的次序。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 此时 $\overline B$ 的两个非对角元都是 $-a/4$，增长特征值为 $a/4$，可取特征向量 $(1,-1)^\mathsf T$。用这份初值，命题 13.1 加上 $R(t)$ 给
+$$
+q(t)=e^{\epsilon a t/4}(\cos t-\sin t)+O_L(\epsilon)
+\quad(0\le t\le L/\epsilon).
+$$
+这只保证固定慢时间上的近似，而且真增长方向可以与该向量相差 $O(\epsilon)$。要推出对每个充分小的固定 $\epsilon$ 真有随周期次数指数增长的模态，需要定理 13.2 从一个周期矩阵的模大于 $1$ 的乘子来证。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 写 $s=\theta/2$。系数调制是原调制的 $t\mapsto t+s$，而旋转共轭中的矩阵满足 $R(-t)=R(s)R(-(t+s))$、$R(t)=R(t+s)R(-s)$。故新矩阵为 $B_\theta(t)=R(s)B(t+s)R(-s)$。对任一完整周期积分给 $\overline B_\theta=R(s)\overline B R(-s)$，特征值不变。变化的是增长或衰减的相位方向：平均特征向量被 $R(s)$ 旋转了。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 原方程是常系数简谐振子，准确频率 $\sqrt{1+\epsilon d}=1+\epsilon d/2+O(\epsilon^2)$。平均矩阵为 $(d/2)\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$，所以旋转坐标的慢运动是 $R(\epsilon d t/2)$；乘回 $R(t)$，首阶角速度正是 $1+\epsilon d/2$。若 $d\ne0$ 则 $|a|<2|d|$，属有界区。$d=0$ 恰是无扰振子，虽也有界，但不需要借助严格判别。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 置 $q(t)=e^{-\epsilon\gamma t}v(t)$，直接微分消去一阶导，得到
+$$
+\ddot v+[1+\epsilon(d-\epsilon\gamma^2+a\cos2t)]v=0.
+$$
+新偏置 $d-\epsilon\gamma^2$ 在足够小 $\epsilon$ 时仍留在原严格共振区域。定理 13.2 的矩阵展开和分离的特征根估计在该参数的小闭邻域上一致，故 $v$ 的最大指数率为 $\epsilon\sqrt{a^2-4d^2}/4+O(\epsilon^2)$。回乘衰减因子后，$q$ 的最大率为
+$$
+\epsilon\left(\frac{\sqrt{a^2-4d^2}}4-\gamma\right)+O(\epsilon^2).
+$$
+括号严格正则有增长模态，严格负则两个模态都衰减；恰为零时必须考察更高阶。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 此时 $\overline B=\left(\begin{smallmatrix}0&0\\-d&0\end{smallmatrix}\right)$，平方为零，平均解为 $Y_1(t)=Y_1(0)$、$Y_2(t)=Y_2(0)-\epsilon d t Y_1(0)$。在固定慢时间区间内这解释了线性变化；但 $\overline B$ 的两个根都为零，$N_\epsilon$ 的小扰动可把重根向实轴或非实方向分开。仅凭到 $O(\epsilon)$ 的 $N_\epsilon$ 近似不能区分，且命题 13.1 的近似也没有覆盖任意大的慢时间。因此不能把此线性变化直接当成精确周期谱的长期判据。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**14.1。** $d^2+4\gamma^2=25$，所以 $A_*=6/5$、$B_*=8/5$，振幅为 $2$。$\cos\phi_*=3/5$、$\sin\phi_*=4/5$，相位在第一象限。平均输入功率为 $\epsilon F B_*/2=8\epsilon$，也等于 $\epsilon\gamma r_*^2$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**14.2。** $(\epsilon F/2)t\sin t$ 满足方程和零初值，故是精确解。平均方程从原点给 $\overline A=0,\ \overline B=F\tau/2$，所以旋回的位移为同一函数。但其第二个坐标是 $\overline B\cos t=(\epsilon F/2)t\cos t$，而精确位移求导还有 $(\epsilon F/2)\sin t$；这项正是所述 $O(\epsilon)$ 差别。“旋回包络给出的第二坐标”不等于对近似位移额外作一次包括慢变项的导数。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**14.3。** 原稳态为 $r_*\cos(t-\phi_*)$。方程仅通过外力显式依赖时间，故用 $t-\theta$ 替换 $t$ 即把驱动相位改成题设，新的稳态是 $r_*\cos(t-\theta-\phi_*)$。幅值仍为 $r_*$，相对新外力仍滞后 $\phi_*$，与参考时钟选择无关。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**14.4。** 吸收功率是 $\epsilon\gamma F^2/(d^2+4\gamma^2)$，峰值在 $d=0$，一半意味着分母为峰值分母的两倍，所以 $|d|=2\gamma$。振幅为 $F/\sqrt{d^2+4\gamma^2}$，一半振幅意味着分母的平方为峰值处的四倍，故 $|d|=2\sqrt3\,\gamma$，两种半宽不同。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**14.5。** 精确频率 $\omega_\epsilon=\sqrt{1+\epsilon d}$，平均频率 $\omega_a=1+\epsilon d/2$。由 Taylor 展开（或平方差）可知 $\omega_a-\omega_\epsilon=\epsilon^2d^2/8+O(\epsilon^3)>0$。取 $t_\epsilon=\pi/(\omega_a-\omega_\epsilon)$，两相位相差正好 $\pi$。近似状态是 $(\cos(\omega_at_\epsilon),-\sin(\omega_at_\epsilon))$；精确状态是 $(\cos(\omega_\epsilon t_\epsilon),-\omega_\epsilon\sin(\omega_\epsilon t_\epsilon))$，与和它相同相位的单位向量之差小于 $|\omega_\epsilon-1|$。所以二者距离至少为 $2-|\omega_\epsilon-1|$，趋于 $2$。这里没有正阻尼，且时刻为 $\epsilon^{-2}$ 阶，既不符合命题 14.3 的条件，也超出固定慢时间窗口。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1。** 乘 $\cos t$ 后，奇数个正弦一类的积在整个周期上积分为零；剩下的项是 $A^3\cos^4 t+3AB^2\cos^2t\sin^2t$。其均值为 $3A^3/8+3AB^2/8=3A(A^2+B^2)/8$。乘 $\sin t$ 后对称地得到 $3B(A^2+B^2)/8$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2。** $u=d+cs$ 取反，但 $H(s)=s(u^2+4\gamma^2)$ 不变，所以三支响应与折叠发生的平均振幅相同。相位的 $A$ 取反、$B$ 不变。迹 $-2\gamma$ 不变、行列式 $H'(s)/4$ 也不变，故平均稳定分类相同。原系统主周期响应吻合这些主阶振幅，但每一支还有随参数而异的高阶修正；平均式没有给出两个精确周期解之间的共轭或幅值相同的恒等式，不能作这个断言。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3。** 当 $d=0$，$H'(s)=3c^2 s^2+4\gamma^2>0$，而 $H(0)=0$、$H(s)\to\infty$，所以对每个 $F>0$ 正根唯一并由定理 15.2 线性渐近稳定。若代入纯基频 $r\cos(t-\phi)$，所有线性项和驱动都在基频，立方却贡献 $\epsilon\alpha r^3\cos(3t-3\phi)/4$。只要 $\epsilon>0,\alpha\ne0,r>0$，这个三倍频项无法被任何其它项抵消，所以纯基频不可能是精确解。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4。** $H'(s)=3s^2-16s+17$，临界点为 $s_1=(8-\sqrt{13})/3$ 与 $s_2=(8+\sqrt{13})/3$，都严格正。$H''(s)=6s-16$ 在前者为负、后者为正。$r=\sqrt s$ 与正平方根 $F=\sqrt H$ 保持各自的序，因此前者对应局部最大、后者对应局部最小。真实周期支的折叠外力为 $\sqrt{s_j[(s_j-4)^2+1]}+O(\epsilon)$，$j=1,2$，两处均由定理 15.4 保证。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5。** $H(s)=s[(s-3)^2+3]=(s-2)^3+8$，在正轴上严格递增，仅导数在 $s=2$ 消失。因此每个 $F>0$ 仍只有一个正根，不存在三支区间。当 $F^2=8$ 时，$H'(2)=H''(2)=0$，$H'''(2)=6$；这不是局部极大或极小，且平均平衡的 Jacobian 此时奇异。非退化折叠证明使用了非零的二阶导，不能直接处理此三次退化点；须把失谐等参数一同纳入更高阶展开。
+
+</div>

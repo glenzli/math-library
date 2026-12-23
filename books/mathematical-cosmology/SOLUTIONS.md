@@ -653,3 +653,245 @@ $$
 所以等效半径为 $\sqrt{R_1^2+R_2^2}$。共同的增长因子在每个模态里只是再乘一个标量，与窗倍率的乘法次序可换。若增长因子改为确定的 $D_{\mathbf k}$，它仍不耦合不同波矢，因此和窗依旧逐项交换。但方差中的每项要另乘 $|D_{\mathbf k}|^2$，通常不能提到求和或积分外；不同的窗口会按不同权重平均这些倍率。交换顺序是逐模态对角性的问题，是否有共同方差倍率则另外取决于各模式的增长是否相同。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 直接积分得 $\widehat w_L(s)=\sin(sL/2)/(sL/2)$，在 $s=0$ 按连续延拓取 $1$，也是窗总质量。基准宽度一的窗是单位长度的指示函数，平方积分为一，所以 $LP_{w_L}(k)\to P(k,0)$，前提是该径向截面有界并在零点连续。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 薄窗极限分母中根号的量为 $\sqrt{\sigma^2/2}$；$L=\sigma$ 时分母相应为 $\sqrt{3\sigma^2/2}$。其余因子相同，故功率之比 $1/\sqrt3$。横向波数的因子 $A(k)$ 不改变此比。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** (10.2) 未用 $\int w=1$，仍成立。因为 $\widehat w(0)=0$，对每个固定 $s$ 有 $|\widehat w(Ls)|^2\to0$；仍以 $\|w\|_1^2P(k,s)$ 作为可积控制，故薄窗极限为零。两个很薄且归一的窗口相减，才出现这个零，而不是任一单窗的功率都趋零。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** $w(z-d)$ 的变换是 $e^{-isd}\widehat w(s)$，相位模为一，故 (10.2) 的每项完全不变。这个论断不要求固定横向波数的谱截面为偶函数；径向平移只改相位的事实已经足够。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 两谱在 $s=0$ 都是 $A(k)$，故同一窗的厚窗归一化极限均为 $A(k)\|w\|_2^2$。薄窗极限分别是 $A(k)\sqrt\pi/(2\pi)$ 与 $A(k)\sqrt\pi/(4\pi)$，比为 $2:1$（当 $A(k)>0$）。因此在有功率的横向波数，只留厚窗极限分不开二者，把薄窗极限也保存则可区别这两例。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 比值为 $e^{-d^2/(4B)}$，把指数设为 $-1$ 得 $d=2\sqrt{B}=2\sqrt{L^2+\sigma^2/2}$。在 $\sigma$ 固定时，增加 $L$ 会把该位移推大；这里只对比归一化衰减，未说零位移的功率也变大。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 薄窗中 $|\widehat w_L|^2\to1$，在有限谱区间可交换极限和积分。得 $C(d)=(A/\pi)\sin(Kd)/d$、$C(0)=AK/\pi$，归一比为 $\sin(Kd)/(Kd)$（零处取一）。例如 $d=3\pi/(2K)$ 时比值为 $-2/(3\pi)<0$。原谱非负并不排除相隔两层的互谱为负。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 在 $[-R,R]$ 上可取 $b=e^{-L^2R^2/2}$，故因子为 $\sqrt{2\pi}e^{L^2R^2}$。窗口虽无零频段，远端乘子却迅速趋零，逐步扩展恢复带宽会使这个界的放大因子无界；11.2 节最后的高频谱差也说明不存在一个无带宽限制的统一常数。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 用偶性，逆变换为 $\pi^{-1}\int_0^K(1-s/K)\cos(sz)\,ds$。分部积分得 $(1-\cos Kz)/(\pi K z^2)$，在 $z=0$ 连续取 $K/(2\pi)$。它实、非负，且远处 $O(z^{-2})$，所以可积；由 Fourier 反演，它的变换正是所给连续三角窗。取 $p_1(s)=e^{-s^2}$ 与 $p_2(s)=e^{-s^2}+\mathbf1_{\{K+1<|s|<K+2\}}$。两截面皆非负可积；不同部分在窗为零的区间，故乘窗平方后相同，所有 $C(d)$ 均相同。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 两窗变换为 $e^{-isd_1}\widehat w(s)$ 和 $e^{-isd_2}\widehat w(s)$；(11.1) 中前一个取共轭、后一个原样，因此乘积为 $|\widehat w(s)|^2e^{-is(d_2-d_1)}$，其中只含间距。交换窗口会使间距取反，故互谱取复共轭；当径向谱截面是偶函数时它本来是实数，于是交换不改变数值。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** $P_0=1$ 给 $j_0(t)=\sin t/t$；$P_1(u)=u$ 使 $j_1(t)=-j'_0(t)=\sin t/t^2-\cos t/t$，其中求导可在固定的有限区间内移入积分。由积分在零处直接计算 $j_0(0)=1,j_1(0)=0$，也可由上述式子的极限得到。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 半径零时所有方向看到同一个随机量 $\delta(0)$。因为 $Y_{00}=1/\sqrt{4\pi}$，所以 $a_{00}=\sqrt{4\pi}\delta(0)$，对 $\ell>0$ 的系数全为零。故 $C_0(0,0)=4\pi\,\mathbb E|\delta(0)|^2$。在谱公式中同样看到这一点：$j_\ell(0)$ 由 $P_\ell$ 与常数的正交性给 $\mathbf1_{\{\ell=0\}}$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 任取 $k_*>0$，设 $r=\pi/(2k_*)$、$s=3\pi/(2k_*)$。此时 $j_0(k_*r)>0$ 但 $j_0(k_*s)<0$；连续性保证在 $k_*$ 附近的小正波数区间仍异号。取 $\mathcal P$ 为此区间的指示函数，(12.3) 的被积式在该区间严格负，其余为零，故 $C_0(r,s)<0$。它不违反自谱非负，因为这是两个不同窗的互谱。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 径向核线性，所以差图角谱为
+$$
+C_\ell(W,W)+C_\ell(V,V)-2\operatorname{Re} C_\ell(W,V)
+=\frac2\pi\int_0^\infty k^2\mathcal P(k)\,|J_\ell^W(k)-J_\ell^V(k)|^2\,dk.
+$$
+它恰为零，当且仅当两个核关于测度 $k^2\mathcal P(k)\,dk$ 几乎处处相等。原来的径向窗无须逐点相等：谱中没有的波数对这个角模态无贡献。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 将 $C_\ell(r,r)$ 代入，把非负项的和移入积分。由平面波的 Parseval 公式，$\sum_\ell(2\ell+1)j_\ell(kr)^2=1$，所以结果是
+$$
+\frac1{2\pi^2}\int_0^\infty k^2\mathcal P(k)\,dk .
+$$
+这正是把 (12.1) 设 $x=y$ 并完成球坐标角积分后的点方差。壳半径的改变只重新分配不同角尺度的贡献，不会改变局部同一统计场的方差。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** $P_0=1$，积分给 $i_0(\kappa)=(e^\kappa-e^{-\kappa})/(2\kappa)=\sinh\kappa/\kappa$。故
+$$
+C_0(r,s)=4\pi\sigma^2 e^{-(r^2+s^2)/(2L_c^2)}\frac{\sinh\kappa}{\kappa}.
+$$
+当 $\kappa=0$，商用连续极限一，直接积分也给 $i_0(0)=1$。若一壳在原点，它在角度上恒定，其他角阶的互谱全为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 式 (13.2) 给 $i_0=1+O(\kappa^2)$、$i_1=(\kappa/3)(1+O(\kappa^2))$、$i_2=(\kappa^2/15)(1+O(\kappa^2))$。两比值中的共同指数都消去，所以 $C_1/C_0\sim\kappa/3$、$C_2/C_0\sim\kappa^2/15$。一壳在原点则 $\kappa=0$，$i_\ell(0)=\mathbf1_{\{\ell=0\}}$，只剩单极互谱。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 三个谱的 $\kappa$ 分别为 $rs/L_c^2,r^2/L_c^2,s^2/L_c^2$；第一者是其余两者的几何平均，因此标准化后 (13.5) 的 $1/\kappa$ 因子完全抵消。径向因子只在互谱中出现，等于 $e^{-d^2/2}$。角向指数相除后为
+$$
+\exp\!\left[\frac{\ell(\ell+1)L_c^2}{4}
+                 \left(\frac1r-\frac1s\right)^2\right]\longrightarrow1 .
+$$
+这是因为 $\ell=O(r/L_c)$、$s-r=dL_c$ 且 $s/r\to1$，所以指数为 $O((L_c/r)^2)$。三个余项都趋零，故极限为 $e^{-d^2/2}$。归一化并没有消去两个壳的物理分离。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 同壳的 $\kappa=(r/L_c)^2$，于是 $\ell/\sqrt\kappa\to t$。式 (13.4) 在分子给 $e^{-t^2/2}$、在零阶分母给一，公共因子消去，所以比值趋 $e^{-t^2/2}$。比值一半要求 $t^2/2=\log2$，即 $t=\sqrt{2\log2}$。这给出在角阶约 $\sqrt{2\log2}\,r/L_c$ 处的半功率尺度，是一个随壳持续变大的角阶。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 由 $P_1(u)=u$，$i_1$ 正是 $i_0$ 对 $\kappa$ 的导数，故 $i_1=(\kappa\cosh\kappa-\sinh\kappa)/\kappa^2$。对 $\kappa>0$ 作比，
+$$
+\frac{i_1}{i_0}=\coth\kappa-\frac1\kappa
+=1-\frac1\kappa+\frac{2}{e^{2\kappa}-1}
+=1-\frac1\kappa+O(e^{-2\kappa}).
+$$
+这个固定低阶的修正只是 $1/\kappa$，并不与 $\ell$ 在 $\sqrt\kappa$ 尺度上出现的有限衰减矛盾。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 记 $J=1+\epsilon\partial_3 q$。按可逆换元，
+$$
+\int_{\rm box}\delta_{\rm s,\epsilon}(\mathbf s)\,d^3\mathbf s
+=\int_{\rm box}[(1+\epsilon d_{\rm g})-J]d^3\mathbf x
+=\epsilon\int_{\rm box}(d_{\rm g}-\partial_3 q)\,d^3\mathbf x .
+$$
+周期使导数项积分零，假设又使第一项零。正密度本身的总数守恒与坐标 Jacobian 的积分等于盒体积，两者都在这条等式里。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 只有 $s_3=x_3-(\epsilon f/k)\sin(kx_3)$ 改动，所以 $J=1-\epsilon f\cos(kx_3)$，$|\epsilon f|<1$ 足够保证严格正。精确关系为
+$$
+1+\delta_{\rm s,\epsilon}(\mathbf s)
+=\frac{1+\epsilon b\cos(kx_3)}{1-\epsilon f\cos(kx_3)}.
+$$
+一阶展开并以 $x_3=s_3+O(\epsilon)$ 替换，得到 $\epsilon(b+f)\cos(ks_3)+O(\epsilon^2)$。正的密度波旁，$f>0$ 使 Jacobian 变小而不是变大。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 取 $\mathbf U=(k_3,0,-k_1)\sin(\mathbf k\cdot\mathbf x)$，其散度为 $(k_1 k_3-k_3 k_1)\cos(\mathbf k\cdot\mathbf x)=0$，但 $\partial_3 q=-k_1k_3\cos(\mathbf k\cdot\mathbf x)/(aH)$ 非零。可以将这份场加到任何满足给定散度的场而不改连续性方程，却改变红移的 Jacobian。因此是「速度的非零 Fourier 系数平行于波矢」失效了，坐标数目守恒仍成立。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** $D_+\propto a$ 给 $f=1$。三个倍率 $b+f\mu^2$ 分别是 $2,\ 7/3,\ 3$。功率乘振幅倍率的平方，且假定同一波数的实空间功率与方向无关，故轴向功率与横向功率之比是 $3^2/2^2=9/4$。它不是振幅比 $3/2$。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 坐标是平移 $\mathbf s=\mathbf x+\epsilon q_0\mathbf e_3$，Jacobian 恰为 $1$，因此 $\delta_{\rm s,\epsilon}(\mathbf s)=\delta_{\rm g,\epsilon}(\mathbf s-\epsilon q_0\mathbf e_3)$。Fourier 系数为 $e^{-i\epsilon q_0 k_3}\widehat{\delta_{\rm g,\epsilon}}(\mathbf k)$。共同平移可改变相位，但乘的因子绝对值为 $1$，模平方完全不变。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 代入命题 15.1，$P_0/P_{\rm m}=83/15$、$P_2/P_{\rm m}=68/21$、$P_4/P_{\rm m}=8/35$。在 $\mu=1$ 三个 Legendre 值皆为一，故相加是 $(581+340+24)/105=9$。这正是 $(b+f)^2=9$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 两个谱分别为 $(b+f)^2P_{\rm m}$ 与 $b^2P_{\rm m}$。在 $b>0,f\ge0$ 时，取正平方根得
+$$
+\beta=\sqrt{P_{\rm s}(k,1)/P_{\rm s}(k,0)}-1.
+$$
+已知横向谱只是已知 $b^2P_{\rm m}$ 这一组合；任意缩放 $(b,f,P_{\rm m})\mapsto(cb,cf,c^{-2}P_{\rm m})$ 同时保持两个观测不变，故若无独立归一化就不能分别识别。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 记谱为 $C_0+C_1 u+C_2 u^2$、$u=\mu^2$，给定读数依次为 $Y_0,Y_{1/2},Y_1$。唯一插值给
+$$
+C_0=Y_0,\qquad
+C_2=2(Y_1-2Y_{1/2}+Y_0),\qquad
+C_1=Y_1-Y_0-C_2 .
+$$
+由 15.1 节的展开，三个多极是 $C_0+C_1/3+C_2/5,\ 2C_1/3+4C_2/7,\ 8C_2/35$。若允许更高次项，例如添加 $u(u-\tfrac12)(u-1)$ 的任意倍，在三读数上完全看不出来，却会改变真实角谱的 Legendre 投影，所以该反解不再唯一。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 当 $f=0$，只有 $P_0=b^2P_{\rm m}$，且 $j_0(t)=\sin(t)/t$，得到
+$$
+\xi_{\rm s}(r)=\frac{b^2}{2\pi^2}\int_0^\infty
+k^2P_{\rm m}(k)\frac{\sin kr}{kr}\,dk .
+$$
+一般 $f$ 下，球 Bessel 的积分定义给 $j_0(0)=1$、$j_\ell(0)=0$ 对 $\ell>0$，后者来自 $L_\ell$ 对常数正交。各 $j_\ell$ 由其积分定义一致有界，且谱可积，故可用支配收敛；$r\to0$ 时只剩单极。零间距极限没有方向。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** $L_6(\mu)$ 的最高次项是 $(231/16)\mu^6$，而 $L_0,L_2,L_4$ 的次数更低。故 $\mu^6$ 展开中的第六阶系数恰为 $16/231$，所给额外项对 $P_6$ 的贡献是 $16 A(k)/231$。若可靠观测到非零的 $P_6$，仅靠本章的四次角谱不可能描述它；但测到该项并不能单独确定多出的效应是非线性速度、几何、窗口还是别的建模残差。
+
+</div>

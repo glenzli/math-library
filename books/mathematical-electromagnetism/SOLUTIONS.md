@@ -569,3 +569,137 @@ $$
 **练习 9.5 题解。** 全周期平均时，周期空间中能流的散度积分为零，时间周期首尾能量相同，故平均导电功率等于外加电流给场的平均输入。对复振幅，$|\operatorname{Re}(E e^{-i\omega t})|^2$ 的周期平均为 $|E|^2/2$，而电流与电场点乘的平均为 $\operatorname{Re}(J\cdot\overline E)/2$，于是得到 (9.3)。在练习 9.2 中，每单位体积的损失为 $\sigma|J_0/\sigma|^2/2=|J_0|^2/(2\sigma)$，输入为 $-\operatorname{Re}(J\cdot\overline E)/2=|J_0|^2/(2\sigma)$，二者确实相同。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 题解。** 常数系数使 $\int_Y a_0\xi\cdot\nabla v=0$，因为周期梯度平均为零。取 $v=w_\xi$ 得 $\int_Ya_0|\nabla w_\xi|^2=0$，零均值下 $w_\xi=0$。所以 $A_a=a_0I$，而调和与算术平均均为 $a_0$，上下界都取等。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 题解。** 法向位移恒为 $8/5$，切向场恒为二。故在 $a=1$ 时 $E=(8/5,2)$、$D=(8/5,2)$，在 $a=4$ 时 $E=(2/5,2)$、$D=(8/5,8)$。平均电场恰为 $(1,2)$，平均位移为 $(8/5,5)$，单胞能量 $\xi\cdot A_a\xi=8/5+10=58/5$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 题解。** 沿层为 $4-3\theta$，跨层为 $4/(1+3\theta)$，故比值 $(4-3\theta)(1+3\theta)/4=1+(9/4)\theta(1-\theta)$。在 $\theta=1/2$ 时二次因子最大为 $1/4$，故比值最大为 $25/16$；只剩单一材料时回到一。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 题解。** 取 $Q=2^{-1/2}\begin{pmatrix}1&-1\\1&1\end{pmatrix}$，则 $Q\operatorname{diag}(2,8)Q^{\mathsf T}=\begin{pmatrix}5&-3\\-3&5\end{pmatrix}$。新的坐标观测方向混合了两个不同主值，故在坐标轴方向施加电场时，平均位移可以在另一坐标也有分量。主值仍是二和八，并没有出现新材料参数。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 题解。** 上界对应候选 $w=0$。由定理的能量差公式，它取等恰当且仅当 $w_\xi=0$（周期零均值）；这又恰等价于弱式 $\int_Y a\xi\cdot\nabla v=0$，即 $\operatorname{div}(a\xi)=0$。层状情形右端分布为 $\xi_1\,\partial_1a$。纯沿层有 $\xi_1=0$，故取等；非恒定 $a$ 时 $\partial_1a$ 作为分布非零，非零的纯跨层方向不取等。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** 原行列式为五，故倒数介质矩阵为 $\begin{pmatrix}3/5&1/5\\1/5&2/5\end{pmatrix}$。其行列式为 $(6-1)/25=1/5$，也可由旋转共轭不改行列式、逆阵把行列式取倒数得出。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** 原矩阵为 $\operatorname{diag}(8/5,5/2)$，行列式四。倒数介质的相值为一及 $1/4$，跨层的调和平均为 $2/5$、沿层算术平均为 $5/8$，即 $\operatorname{diag}(8/5,5/2)/4$。原材料有反相平移，保证两个主值相乘是四；但无交换层法向和切向的九十度对称，不能推出两主值相同。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** 令 $b(x)$ 是 $x$（模一）落在后半区间的指示函数。两相由 $b(y_1)$ 与 $b(y_2)$ 是否相等决定。除边界外，$b(1/2-y_2)=b(y_2)$，故换成 $(1/2-y_2,y_1)$ 只交换两个半区标签，不改相位。横移半格则翻转一个标签。于是有效值为 $\sqrt{1\cdot9}=3$；调和界为 $9/5$，算术界为五，确有 $9/5<3<5$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 旋转换坐标给 $A_a=J A_aJ^{\mathsf T}$，对称性与正定性推出 $A_a=kI$、$k>0$；(11.1) 给 $A_{1/a}=k^{-1}I$。没有反相平移或其他把 $A_{1/a}$ 用已知材料参数与 $A_a$ 关联起来的关系，这只是互为倒数，不能确定 $k$。例如任何常数系数 $a=a_0>0$ 都有旋转对称，所得 $k$ 可以是任意 $a_0$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 取 $\xi=A_a^{-1}\eta$，令单胞位移 $D_*=a(\xi+\nabla w_\xi)$，它无散且平均 $\eta$。任意候选写 $D=D_*+V$，则 $V$ 无散、平均零，因而 $\langle(\xi+\nabla w_\xi)\cdot V\rangle=0$：常数项用零均值，梯度项用弱无散与周期 $H^1$ 测试（光滑周期函数稠密）。展开平方给能量差 $\langle a^{-1}|V|^2\rangle\ge0$。故最小值是 $D_*$ 的能量 $\langle a|\xi+\nabla w_\xi|^2\rangle=\xi\cdot A_a\xi=\eta\cdot A_a^{-1}\eta$。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 磁场的旋度仅有 $y$ 分量非零，且
+$$
+(\nabla\times H)_y=\partial_z H_x-\partial_x H_z
+=\frac{i}{\omega\mu}(U''-\beta^2U)e^{i\beta x}.
+$$
+令它等于 $-i\omega\varepsilon U e^{i\beta x}$ 即得 $U''+(\omega^2\mu\varepsilon-\beta^2)U=0$。当 $\mu$ 在两层不同，切向磁场振幅与 $U'/\mu$ 成正比，连续的是 $U'/\mu$ 而非 $U'$；无表面电流也不会把两者自动变成同一个条件。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 用严格不等式 $j\pi/2<V$。在 $V=\pi/2$，只有 $j=0$ 的偶模式；在 $V=\pi$，有 $j=0,1$，一偶一奇；在 $V=3\pi/2$，有 $j=0,1,2$，偶、奇、偶。当 $V=j\pi/2$ 恰碰新分支，$u=V$ 会给 $w=0$，外侧延拓不再指数衰减，非零场不平方可积，因此只数旧分支。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 基模偶对称，$w=u\tan u=(\pi/4)\tan(\pi/4)=\pi/4$。故 $V=\sqrt{u^2+w^2}=\pi/(2\sqrt2)$，小于 $\pi/2$，此时确实只有基模。由 $w=a\sqrt{\beta^2-k_2^2}$ 得 $\beta^2=k_2^2+\pi^2/(16a^2)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 右包层的平方积分是 $\int_0^\infty e^{-2w s/a}\,ds=a/(2w)$。奇或偶都使左包层的模相同，故两侧和 $a/w$。当逼近截止而 $w\downarrow0$，在固定边界振幅的归一化下平方范数发散。如果反过来把全域范数定为一，边界幅度至多为 $\sqrt{w/a}$，因而趋于零；包层的长尾不能忽略。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** $j=0$ 的偶根有 $u_0\in(0,\pi/2)$，$j=1$ 的奇根有 $u_1\in(\pi/2,3\pi/4)$。因此 $u_0<u_1$，而 $\beta^2=k_1^2-u^2/a^2$ 随 $u$ 下降，所以 $\beta_0>\beta_1$。同样 $w=\sqrt{V^2-u^2}$ 随 $u$ 下降，所以 $w_0>w_1$；物理衰减长度 $a/w$ 较短的是偶基模。这是相对同一 $V$ 下的排序，不要求求得两根的数值。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 偶支上 $w=\rho u\tan u$，所以当 $u=\pi/4$ 时 $w=\pi/16$，再由平方和得到 $V=\pi\sqrt{17}/16$。把该 $u$ 代进 TE 方程右边得 $\pi/4>w$，而 TE 左边随 $u$ 减、右边随 $u$ 增，故 TE 的唯一交点在其左侧。于是 TE 的 $u$ 较小，$w$ 和 $\beta$ 都较大，外层衰减长度较短。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 写 $s=V-\pi/2\downarrow0$。基于第 $1$ 支的界面式，两种 $w$ 的首项分别为 $(\pi/2)s$ 和 $(\pi/8)s$，所以 $w_{\rm TM}/w_{\rm TE}\to1/4$。两种偏移都是各自 $w^2/a^2$，故偏移的 TM/TE 比趋向 $1/16$；长度为 $a/w$，其 TM/TE 比趋向 $4$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 由 $w=(u/4)\tan u=u^2/4+O(u^4)$ 及 $u<V$ 得 $w=O(V^2)$，于是 $u^2=V^2+O(V^4)$。故 $w\sim V^2/4$、$a/w\sim4a/V^2$ 和 $\beta^2-k_2^2\sim V^4/(16a^2)$。非零阶的线性项来自 $(c+\delta)\tan\delta$ 的 $c\delta$；基模 $c=0$，这一项消失，且不能用含 $1/(2c)$ 的估计。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 阈值 $j\pi/2<V$ 给 $j=0,1,2$，每支各有一对。按 $\beta$ 递减的次序为 TE$_0$、TM$_0$、TE$_1$、TM$_1$、TE$_2$、TM$_2$。同一支上，$\rho<1$ 使 TM 方程右边降低，根的 $u$ 向右移，所以 $\beta$ 较小；跨支比较只用第 $j$ 支所有 $u$ 都小于第 $j+1$ 支所有 $u$，无需再比较界面系数。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 取 $b=\pi/2$。当 $V$ 大时，$w/V\to1$，且 $u\to b$，所以由 $\tan(b-u)=\gamma u/w$ 得 $V(b-u)\to\gamma b$。对 TE、TM 分别用 $\gamma=1,2/3$，相减得
+$V(u_{\rm TM,0}-u_{\rm TE,0})\to b-(2/3)b=\pi/6$。
+
+</div>

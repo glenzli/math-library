@@ -752,3 +752,404 @@ $$
 **解。** $\widetilde F=cF$ 给 $\widetilde E=c^2E$、$\widetilde g_v=c^2g_v$。在 (10.1) 中 $g^{-1}$ 缩放 $c^{-2}$，括号内两项各缩放 $c^2$，所以 $G$、进而 $N,R_v$ 与原来相同。旗曲率的分子缩放 $c^2$、分母缩放 $c^4$，故整体缩放 $c^{-2}$。由于同一坐标初速度给同一条有参测地线和同一个线性化，沿该固定线路的共轭点位置完全不变。如果换成按新度量读弧长，同一路段的弧长乘 $c$，所以共轭距离乘 $c$。这与常正曲率时首个距离 $\pi/\sqrt{\kappa}$ 的缩放相符。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 直线 $x\to w$ 的斜率为 $1/3$，到右侧 $x_1=1$ 时高度为 $1/2$；$w\to z$ 的斜率为 $-1$，到右侧时高度为 $-1/2$。所以两个前向出口同在右边，前向 Funk 等号成立。反向 $z\to w$ 若继续到左侧，高度会到 $3/2$，故先从上边出域；$w\to x$ 却在左侧高度 $-1/6$ 处离开。反向没有公共支撑面（两处都在各边内部，支撑边唯一），因此反向 Funk 不等式严格，Hilbert 不等式也严格。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 写 $w=(r,s)$。直线 $xz$ 前后出口分别在右、左两条边的内部，因而可且必须在这两边检查公共支撑。除端点外，若同时满足两边要求，必须有 $-a<r<a$。将 $x\to w$ 和 $w\to z$ 延长到右边，出口的高度分别是 $s(1+a)/(r+a)$ 和 $-s(1-a)/(a-r)$；将 $z\to w$、$w\to x$ 延长到左边，分别是 $s(1+a)/(a-r)$ 和 $-s(1-a)/(a+r)$。四个高度的绝对值都要不超过 $1$，而对应的两个较强限制是
+$$
+|s|\le \frac{r+a}{1+a},\qquad
+|s|\le\frac{a-r}{1+a}.
+$$
+于是
+$$
+\mathcal I(x,z)=\{(r,s): -a\le r\le a,\ |s|\le(a-|r|)/(1+a)\}.
+$$
+端点已包含在式中。若某个不等式取等，相关出口到达角点，仍属于所用支撑边；定理 12.1 的条件没有要求在边的相对内部，所以折线仍最短。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** $x,z$ 的坐标和都为 $3/10$，而 $w$ 的坐标和为 $29/100$，故三点不共线。直线 $xw$ 斜率 $-6/5$，在两轴的截距分别为 $4/15$（横轴）和 $8/25$（纵轴）。$wz$ 的斜率为 $-4/5$，截距分别为 $13/40$ 和 $13/50$。所有截距都在相应单位半径内，所以两直线的截段均在单位圆内，出口就是指定的轴上点。$x\to w,w\to z$ 都从横轴离开，反向两段都从纵轴离开。两张支撑面分别是这两轴，定理 12.1 给三角等号，拼接即为经过 $w$ 的测地线。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 沿 $x_1=x_2$ 的弦段出口是两个相对角点。函数 $x_1+x_2$ 在闭正方形上只在 $(1,1)$ 取最大值，也只在 $(-1,-1)$ 取最小值，所以每个出口都有一张只接触该点的支撑直线。定理 12.1 迫使任何度量区间中的点都共线且在端点之间，因此弧长参数唯一。另一条主对角线使用 $x_1-x_2$ 同理。例 8.4 的端点在水平弦上，其两个出口都是各自边的内点，不具备这项单点支撑条件。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 对 $w=(r,s)\in\mathcal I(x,z)$，前向及反向距离分别可用右边间隙 $1-r$ 和左边间隙 $1+r$ 读出弧长位置：
+$$
+d_{\rm H}(x,w)
+ =\tfrac12\log\frac{(1+a)(1+r)}{(1-a)(1-r)},\qquad
+d_{\rm H}(x,z)=\log\frac{1+a}{1-a}.
+$$
+在第一式等于第二式一半时，$(1+r)/(1-r)=1$，即 $r=0$。由练习 12.2，所有中点恰为 $(0,s)$，其中 $|s|\le a/(1+a)$。对每个这样的点，从 $x$ 走到 $w$ 再到 $z$ 的两段拼接是正文证明的等距路径，两段距离相等，所以它确实是该路径的中点。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 逐项比值为 $(2,1/2,1)$，所以距离是 $\tfrac12(\log 2-\log(1/2))=\log 2$。对数坐标线性中点先逐分量取两点对数的平均；指数化后再归一，得到逐项几何平均的归一化。未归一的坐标为 $(1/(2\sqrt2),1/(2\sqrt2),1/4)$，所以原坐标为
+$$
+\frac{(\sqrt2,\sqrt2,1)}{2\sqrt2+1}.
+$$
+从满等距和范数线段知这是两点的一个度量中点，不必是仿射中点。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 单位球是平面与六个半平面之交。球内点如果所有差都严格小于 $2$，就是相对内点；边界上可记最大分量为 $a$、最小为 $c$，有 $a-c=2$，剩下分量 $b$ 在 $[c,a]$ 内。给定最大、最小的位置后，方程 $a-c=2$ 和 $a+b+c=0$ 留一条线段，只有当 $b=c$ 或 $b=a$ 时达到两端。解得 $(a,b,c)=(4/3,-2/3,-2/3)$ 或 $(2/3,2/3,-4/3)$。每组有三个不同排列，合计六个；每个都接触两条不同的边且确为顶点。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 设共同的正数为 $T=e^{u_1}+e^{u_2}=e^{u_3}+e^{u_4}$。将四个指数值同时乘 $2/T$，使第一、第二对的和都是 $2$。令
+$$
+x=\frac{e^{u_1}-e^{u_2}}{T},\qquad
+y=\frac{e^{u_3}-e^{u_4}}{T}.
+$$
+因每个指数值严格正，有 $|x|,|y|<1$，且 $(1+x,1-x,1+y,1-y)=(2/T)(e^{u_1},e^{u_2},e^{u_3},e^{u_4})$。取对数只与 $u$ 差一个常向量，故像类恰为 $[u]$。两个坐标式也不依赖所选的代表。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 取 $a_i=y_i/x_i>0$，则归一化的分母 $\sum_i a_i x_i=\sum_i y_i=1$，故 $P_a(x)=y$。两个变换复合时，两次归一抵消成一次归一，得到 $P_a\circ P_b=P_{(a_i b_i)_i}$，分量乘法交换。全体权同乘一个正常数必不改变变换；反过来，若 $P_a=P_b$，把它们都作用在重心 $x_i=1/(d+1)$，得到 $a_i/\sum_j a_j=b_i/\sum_j b_j$ 对每个 $i$ 成立，故权向量相差同一个正常数。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 两次取倒数复原原坐标，第一次归一化的公共倍数在第二次归一化时消掉，所以 $R^2=\mathrm{id}$。若 $R(x)=x$，则所有 $x_i^2$ 相等；它们正且和为一，故唯一固定点是全等重心。对复合 $R\circ P_a\circ R$，逐项先得到 $1/x_i$，再得到 $a_i/x_i$，最后取倒数为 $x_i/a_i$，每步的公共尺度均由归一化消掉。故
+$$
+R\circ P_a\circ R=P_{(1/a_i)_i}.
+$$
+在零和对数坐标，$R$ 是 $v\mapsto-v$，它把平移 $v\mapsto v+w$ 共轭为 $v\mapsto v-w$，对应的正权恰是原权取倒数。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 平坦联络在标准坐标中原样搬运速度向量，$F$ 不依赖位置，故联络的平行移动保 $F$。定理 14.2 使两类带参数测地线同为 $x(t)=x_0+t v$。$v=(1,1)$ 时 Finsler 速度为 $\sqrt2+\rho$，走一单位坐标时间的长度就是 $\sqrt2+\rho$；用 $-v$ 时长度是 $\sqrt2-\rho$。定理的意思是每条已指定的带参数直线同时满足两种测地方程，不是说两种度量给同一条线分配相同的数值速度，更不要求正反两段的长度一致。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 写正向直线为 $(a+s,0)$，$s\ge0$ 是它的欧氏弧长，$F$ 速度为 $1+\tfrac12\sin(a+s)$。要得到单位速，令
+$$
+\tau=\int_0^s\left(1+\tfrac12\sin(a+u)\right)\,du
+=s+\tfrac12\bigl[\cos a-\cos(a+s)\bigr].
+$$
+$\tau'(s)\ge1/2$，故可用其光滑逆函数 $s(\tau)$ 改参数，所得 $F$ 速度为一。欧氏单位速的 $F$ 速度不是常数，故不能直接当作能量参数。沿正第二坐标方向时 $v^1=0$，读数为 $F(v)=|v|$；欧氏单位速已经是 $F$ 单位速。因加上的一形式闭，第六章的变分判据保证这两条取正确恒速后的直线都是 $F$ 的能量测地线。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 由于平坦联络无挠，
+$$
+\widetilde\nabla_XY-\widetilde\nabla_YX-[X,Y]=2c\,X\times Y.
+$$
+沿曲线 $\gamma$ 的平行向量 $W$ 满足 $\dot W=-c\,\dot\gamma\times W$；右边与 $W$ 正交，所以 $\tfrac d{dt}|W|^2=0$。而 $\widetilde\nabla_{\dot\gamma}\dot\gamma=\ddot\gamma+c\,\dot\gamma\times\dot\gamma=\ddot\gamma$，故两联络的带参数测地线一样，都是匀速仿射直线。这两个联络不同，却都保欧氏范数且给出同一套测地线，说明不能在定理的唯一性里删去「无挠」。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 记 $Y^a_i=\partial y^a/\partial x^i$、$X^j_b=\partial x^j/\partial y^b$。链式法则给
+$$
+\ddot y^a=Y^a_i\ddot x^i+\frac{\partial^2 y^a}{\partial x^j\partial x^k}\dot x^j\dot x^k
+=-\left(Y^a_i\Gamma^i_{jk}-\frac{\partial^2y^a}{\partial x^j\partial x^k}\right)
+X^j_bX^k_c\dot y^b\dot y^c.
+$$
+故括号乘 $X^j_bX^k_c$ 后是新联络的系数 $\widetilde\Gamma^a_{bc}$。它仍只依赖位置，且对 $b,c$ 对称：调换两下标可同时调换旧下标 $j,k$。坐标改变会产生二阶导数项，说明系数不是张量；但产生的项本身仍对速度二次，所以方程有此形式与坐标无关。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 一维联络只有一个系数 $\Gamma(x)$，自动无挠。对正速度，$L=a(x)^2v^2/2$，所以 $D_xL=a^2v^2(a'/a-\Gamma)$；对负速度用 $b$ 替换 $a$ 得 $D_xL=b^2v^2(b'/b-\Gamma)$。平行移动保 $F$ 等价于两式都为零，故需且只需
+$$
+\Gamma=\frac{a'}a=\frac{b'}b.
+$$
+连通区间上该条件等价于 $(\log(a/b))'=0$，即比值为常数。它说明同一个沿切线的线性缩放必须同时适用于左右两个方向，不能独立调节二者。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 新单位球是 $\ell(x)^{-1}B_x$。在（15.1）中作 $v=\ell(x)^{-1}u$，分母乘 $\ell(x)^{-d}$，分子中还多两个线性读数的因子 $\ell(x)^{-2}$，故 $g_{\ell F}^*=\ell(x)^{-2}g_F^*$，对偶后得 $g_{\ell F}=\ell(x)^2g_F$。设沿从 $x$ 到 $y$ 的路径，$P$ 已保 $F$。对 $v\ne0$，保 $\ell F$ 等价于 $\ell(y)F_x(v)=\ell(x)F_x(v)$，即 $\ell(y)=\ell(x)$。连通流形的点可由分段光滑路径连起来，所以条件恰是 $\ell$ 为常数。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 令 $\rho_+=1/a$、$\rho_-=1/b$。单位区间是 $(-\rho_-,\rho_+)$，且 $d=1$，所以
+$$
+g_F^*(dx,dx)=\frac{3}{\rho_++\rho_-}\int_{-\rho_-}^{\rho_+}v^2\,dv
+=\rho_+^2-\rho_+\rho_-+\rho_-^2,
+\qquad
+g_F(\partial_x,\partial_x)=(\rho_+^2-\rho_+\rho_-+\rho_-^2)^{-1}.
+$$
+反向度量在一维只交换 $\rho_+,\rho_-$，答案不变。一般维数中，它的单位球是 $-B_x$；作换元 $v\mapsto-v$，体积不变，$\alpha(v)\beta(v)$ 也不变，故仍有 $g_{F^{\mathrm{rev}}}=g_F$。因此仅凭平均出来的椭球无法读回这类正反不对称性。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 写速度为 $(x,y)$，把 $\sqrt{x^2+y^2}<1-bx$ 平方并配方，得到
+$$
+(1-b^2)\left(x+\frac{b}{1-b^2}\right)^2+y^2<\frac1{1-b^2}.
+$$
+椭圆内确有 $1-bx>0$：当 $b\ge0$，最右端 $x=1/(1+b)$，故 $1-bx\ge1/(1+b)>0$；$b<0$ 时对 $x$ 取反即可。中心为 $(c,0)$，$c=-b/(1-b^2)$，半轴 $A=1/(1-b^2)$、$B=1/\sqrt{1-b^2}$。令 $x=c+A u,\ y=B v$，在欧氏单位盘上均匀平均，$\mathbb E[u^2]=\mathbb E[v^2]=1/4$，$\mathbb E[u]=\mathbb E[v]=\mathbb E[uv]=0$。故 $g_F^*$ 矩阵为
+$$
+4\begin{pmatrix}c^2+A^2/4&0\\0&B^2/4\end{pmatrix}
+=\begin{pmatrix}(1+4b^2)/(1-b^2)^2&0\\0&1/(1-b^2)\end{pmatrix}.
+$$
+对偶后的矩阵虽然一般不是标准欧氏矩阵，但各项与位置无关，故平坦坐标中的 Levi–Civita 系数仍全为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 环面上的全局平行标架由 $\mathbb R^d$ 的常向量场降下，绕任何圈平行移动都把这些向量带回自身，故完整 holonomy 群是平凡群。任何给定的强凸 Minkowski 范数都可复制到各点的同一个平行标架，或者直接从 $\mathbb R^d$ 的平移不变范数降下。平行移动保它，所以是 Berwald 度量。
+式（15.1）给出的矩阵与位置无关，却不必为单位矩阵。例如 $F(v)=2|v|$ 时，命题 15.1 给 $g_F=4g_{\mathrm{eucl}}$。带参数测地线是 $x_0+tv$ 在环面中的投影，因为关联联络仍是原平坦联络；速度的方向、坐标值不变，但按 $F$ 或 $g_F$ 测得的常速数值由所选范数决定。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 在每个至少二维的因子中，特殊正交群在任一给定正半径的球面上传递；零向量单独构成一个轨道。独立使用两组旋转，就能将一对速度送到任意具有相同两个模长的一对速度。因此 $F_0$ 只能是 $(|v_1|,|v_2|)$ 的函数。将两个非零向量分别转到其反向不改变这两个模长，故 $F_0(-v)=F_0(v)$。
+不过这两组旋转不改变两个模长的**比例**，因而并不在积的整个单位球面上传递。取例 15.4 的 $F_\varepsilon$，它的式子只依赖两模长，且足够小的非零 $\varepsilon$ 保证强凸。对两因子中各取单位向量，平行四边形左边为 $4$，右边为 $4+4\varepsilon$，不相等，所以仍可保持非 Riemann 的可逆范数。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** $\lambda=1-w^2$，在两个水平方向上，根号内都是 $\lambda+w^2=1$。故
+$$
+F(1,0)=\frac{1-w}{1-w^2}=\frac1{1+w},
+\qquad
+F(-1,0)=\frac{1+w}{1-w^2}=\frac1{1-w}.
+$$
+在竖直方向 $h(W,(0,1))=0$，故 $F(0,1)=1/\sqrt{1-w^2}$。逆着水流和顺着水流走同样地面距离的时间比为 $(1+w)/(1-w)$，正好等于式（16.6）的上界。竖直运动时间变长的原因则是必须把一部分自身速度用于抵消横向漂移。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 这里 $|\beta|_a=c$，所以 $\lambda=1-c^2$。由（16.4）得
+$$
+h=\lambda^2\,\mathrm dx^2+\lambda\,\mathrm dy^2,
+\qquad W=-\frac c\lambda\partial_x.
+$$
+用新度量计算，$|W|_h^2=\lambda^2(c/\lambda)^2=c^2$，且 $W^\flat=-c\lambda\,\mathrm dx$。代回（16.3），$a$ 的 $\mathrm dx^2$ 系数为 $\lambda+c^2=1$，$\mathrm dy^2$ 系数为 $1$，没有交叉项；$-W^\flat/\lambda=c\,\mathrm dx$。这两项正是原数据。注意 $|W|_h=c$，不等于把坐标分量当作欧氏速度时的 $c/\lambda$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 由（16.5），每个所列协向量的欧氏对偶范数都是一，与 $W$ 配对的值分别是 $w,-w,0$。因此三个支持值为 $1+w,1-w,1$。第三个值可由自身速度 $(0,1)$、岸上速度 $(w,1)$ 达到；后者允许横向漂移。相反，$F(0,1)$ 规定地面位移必须严格竖直，需要以自身速度的横分量消掉 $w$。这只留下 $\sqrt{1-w^2}$ 的最大竖向速度，因此单位竖直位移要耗时 $1/\sqrt{1-w^2}$，并不与支持值 $1$ 冲突。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 对任意路径 $(16.7)$ 逐点给 $|\dot\gamma|_h/(1+\omega_0)\le F(\dot\gamma)\le|\dot\gamma|_h/(1-\omega_0)$。积分并在同一批有向路径上取下确界，得
+$$
+\frac{d_h(p,q)}{1+\omega_0}\le d_F(p,q)\le\frac{d_h(p,q)}{1-\omega_0}.
+$$
+将 $W$ 换成 $-W$ 就把速度球反射，故新范数满足 $F_{-W}(v)=F_W(-v)$。反转路径的参数交换起点终点并将速度改号，因此 $L_{F_{-W}}(\gamma)=L_{F_W}(\gamma^{\mathrm{rev}})$；取下确界得 $d_{F_{-W}}(p,q)=d_{F_W}(q,p)$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 向右的最大速度为 $1+\kappa x$，向左的最大速率为 $1-\kappa x$，均为正。于是单调行程分别耗时
+$$
+d_F(0,a)=\int_0^a\frac{\mathrm dx}{1+\kappa x}
+=\frac{\log(1+\kappa a)}{\kappa},
+\qquad
+d_F(a,0)=\int_0^a\frac{\mathrm dx}{1-\kappa x}
+=-\frac{\log(1-\kappa a)}{\kappa}.
+$$
+为了核对全局最短性，向右问题可用 $F(v)\ge v/(1+\kappa x)$，对 $v<0$ 右侧为负，这个下界仍成立。沿任何路径积分，右侧是一个势函数的端点差，正给单调方案的耗时；向左问题同理用 $F(v)\ge-v/(1-\kappa x)$。只要有一段非平凡反向运动，相应不等式严格，故折返不能改善。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 移动图中的终点是 $\Phi_{-T}(0,a)=(-wT,a)$。到达方程给 $w^2T^2+a^2=T^2$，故 $T=a/\sqrt{1-w^2}$。从原点走到移动终点的背景单位速度是 $(-w,a/T)=(-w,\sqrt{1-w^2})$。将岸边坐标复原时加回 $(wt,0)$，所以岸上轨迹为 $x(t)=(0,t\sqrt{1-w^2})$，$0\le t\le T$。向左的背景分量并非偏离目标，而恰好抵消漂移。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 求导有 $\dot x-W_{x(t)}=d\Phi_t(\dot\gamma)$，等距性给其范数为一。又因为 $\Phi_t$ 是等距流，Killing 条件写成
+$$
+(\mathcal L_W h)(U,V)=h(\nabla_UW,V)+h(U,\nabla_VW)=0.
+$$
+取 $U=V=\dot\gamma$，得 $h(\nabla_{\dot\gamma}W,\dot\gamma)=0$。黎曼测地线满足 $\nabla_{\dot\gamma}\dot\gamma=0$，故 $\frac{\mathrm d}{\mathrm dt}h(W,\dot\gamma)=h(\nabla_{\dot\gamma}W,\dot\gamma)+h(W,\nabla_{\dot\gamma}\dot\gamma)=0$。这和速度对应都是等距性的后果：一条控制向量被推前后范数不变，背景测地线的切向投影也沿路保持。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 代入 $\theta=\pi$，两方案时间为 $\pi/(1+\Omega)$ 与 $\pi/(1-\Omega)$，较小的是顺流的 $\pi/(1+\Omega)$。反向从 $\pi$ 到 $0$ 时，按沿流方向计算相对经度依旧是 $\pi$，故最短时间仍为 $\pi/(1+\Omega)$，只是现在走另一段顺流半圆。这一相等是对径点与旋转不变性的结果，不代表整个导航距离可逆。
+
+从经度 $0$ 出发时，不唯一的目标经度是 $\pi(1+\Omega)>\pi$，对应的时间为 $\pi$；从 $\pi$ 出发时，同一个相对经度加到起点并模 $2\pi$，目标经度为 $\pi\Omega$。原先两次到经度相差 $\pi$ 的目标，和这种最短路分岔点并不相同。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 对 $-W$，背景流为 $\Phi_{-t}$，从 $p$ 到 $y$ 的到达方程是 $d_h(p,\Phi_T y)=T$。对 $W$，从 $y$ 到 $p$ 的方程是 $d_h(y,\Phi_{-T}p)=T$。等距性与黎曼距离的对称性给
+$$
+d_h(p,\Phi_T y)=d_h(\Phi_{-T}p,y)=d_h(y,\Phi_{-T}p).
+$$
+故两方程是同一个方程，唯一的非负根相同。若 $p=y$，这个根均为零，也覆盖了该情形。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 背景流为 $a\mapsto a+wt$ 模 $L$，故到达要求存在整数 $k$ 使 $|a+kL-wt|\le t$。比较最靠近零的非负升起值 $a$ 与负升起值 $a-L$，得
+$$
+d_F(0,a)=\min\left\{\frac{a}{1+w},\frac{L-a}{1-w}\right\}.
+$$
+第一项随 $a$ 增大，第二项随 $a$ 减小；两项相等的位置 $a=L(1+w)/2$ 取得最大值 $L/2$。这时移动图中的目标距原点恰为半周，背景中有两条不同的单位速最短半圆弧，分别沿正向与反向。经同一个可逆的移动变换得到两条不同最短导航弧，除此之外绕行更多圈会增加耗时，不会再给最短弧。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-sol01" data-mb-for="ch18-ex01">
+
+**解。** 在 $x$ 坐标中喷流系数 $G=0$，$\partial_x\log\sigma=c$，所以 $S=-cv$。换到 $u$ 坐标，记速度为 $w$，置 $A(u)=\cosh u>0$，则 $v=A(u)w$、$F=A|w|$、密度系数为 $\sigma_u=e^{c\sinh u}A(u)$。对能量 $A^2w^2/2$ 用 Euler–Lagrange 方程得到 $A^2\dot w+AA'w^2=0$，所以 $G_u=(A'/2A)w^2$。于是
+$$
+S=\partial_wG_u-w\,\partial_u\log\sigma_u
+=\frac{A'}{A}w-\left(c\cosh u+\frac{A'}A\right)w
+=-c\cosh u\,w.
+$$
+这恰等于原来的 $-cv$。坐标改变单独改变了喷流迹和密度导数，合起来不变。
+
+</div>
+
+<div data-mb-solution="ch18-sol02" data-mb-for="ch18-ex02">
+
+**解。** 平直圆坐标中 $G=0$，$S_\mu=-(\log\sigma)'v$。故所求方程等价于 $(\log \sigma)'=-a$。必要条件是把两边在一周积分，得到 $\int_0^{2\pi}a(x)\,dx=0$。若成立，原函数 $A(x)=\int_0^x a(s)\,ds$ 是光滑周期函数；取 $\sigma(x)=C e^{-A(x)}$，$C>0$，就得到一份正周期密度，且符合方程。任何其他解的对数与 $-A(x)$ 只差一个加法常数，所以这些就是全部解。
+
+</div>
+
+<div data-mb-solution="ch18-sol03" data-mb-for="ch18-ex03">
+
+**解。** 对偶单位球只是欧氏对偶单位球平移 $b$，所以 HT 密度系数为一。用第七章在欧氏正交标架得到的 $\det g=(F(v)/|v|)^{n+1}$，
+$$
+\tau_{\mathrm{HT}}(x,v)=\frac{n+1}{2}\log\bigl(1+b(v)/|v|\bigr).
+$$
+由于 $b$ 非零，可取 $v$ 使 $b(v)\ne0$，此时畸变非零；换成 $-v$ 还会改变比值。能量与位置无关，Euler–Lagrange 方程使动量守恒，Legendre 可逆遂使速度守恒。上式不依赖位置且速度不变，故其沿测地线导数为零，也就是 $S_{\mathrm{HT}}=0$。
+
+</div>
+
+<div data-mb-solution="ch18-sol04" data-mb-for="ch18-ex04">
+
+**解。** 能量为 $e^{2\psi}|v|^2/2$。把 Euler–Lagrange 方程两边除以 $e^{2\psi}$，得
+$$
+\dot v+2(\nabla\psi\cdot v)v=|v|^2\nabla\psi,\qquad
+G=(\nabla\psi\cdot v)v-\tfrac12|v|^2\nabla\psi .
+$$
+第一个项的竖直散度是 $(n+1)\nabla\psi\cdot v$，第二项的是 $-\nabla\psi\cdot v$，故相对常系数 Lebesgue 密度 $S=n\,d\psi_x(v)$。乘密度因子 $e^{n\psi}$，按命题 18.4 应减 $d(n\psi)_x(v)$，于是正好消去。另可核对 $g=e^{2\psi}I$，所得密度 $e^{n\psi}|dx|$ 恰是它的黎曼体积。
+
+</div>
+
+<div data-mb-solution="ch18-sol05" data-mb-for="ch18-ex05">
+
+**解。** 写 $a_+=1+b(x)$、$a_-=1-b(x)$。对每一条速度半轴，能量形如 $a_\pm(x)^2v^2/2$，所以 $\sqrt{\det g}=a_\pm(x)$，$\tau=\log(a_\pm/\sigma)$ 在该半轴上不依赖速度大小。非零初速度在短时间内保持同号，因而
+$$
+S_\mu(x,v)=
+\begin{cases}
+v\bigl(b'/(1+b)-\sigma'/\sigma\bigr),&v>0,\\
+v\bigl(-b'/(1-b)-\sigma'/\sigma\bigr),&v<0.
+\end{cases}
+$$
+因此删零纤维上每个点的二阶竖直导数都为零，但是两个纤维分支斜率的差为 $2b'/(1-b^2)$。若 $b'\ne0$，这个差不为零，不能通过减去同一个 $\sigma'/\sigma$ 让两个斜率同时为零。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-sol01" data-mb-for="ch19-ex01">
+
+**解。** 从 $x=r e_1$ 沿 $+e_1$ 走到边界的参数是 $1-r$，沿 $-e_1$ 的参数是 $1+r$，故 $F_{\rm F}(x,e_1)=1/(1-r)$、$F_{\rm F}(x,-e_1)=1/(1+r)$。BH 情形分别乘 $(n+1)/2$，得到 $(n+1)/(2(1-r))$ 和 $(n+1)/(2(1+r))$。由 $\alpha$ 偶而 $\beta$ 奇，$\alpha(x,v)-\beta(x,v)=F_{\rm F}(x,-v)$。所以 HT 依序给 $(n+1)/(2(1+r))$、$(n+1)/(2(1-r))$，正好将前两个值互换。
+
+</div>
+
+<div data-mb-solution="ch19-sol02" data-mb-for="ch19-ex02">
+
+**解。** 加上 $d\psi$ 只给固定端点路径加同一个长度差，所以原来局部有向最短的直线路线不变。对新范数应用直线射影因子公式，
+$$
+2\widetilde F\,\widetilde P=D_x\widetilde F[v]=D_xF_0[v]+D^2\psi(x)[v,v]
+=2F_0P_0+D^2\psi(x)[v,v].
+$$
+两者的 HT 密度相同，因为余切单位球之间只有平移。命题 19.1 因而让密度导数项在相减时消去：
+$$
+S_{\mathrm{HT},\widetilde F}-S_{\mathrm{HT},F_0}
+=(n+1)(\widetilde P-P_0)
+=(n+1)\frac{\tfrac12D^2\psi(x)[v,v]-P_0\,d\psi_x(v)}{\widetilde F(x,v)} .
+$$
+不必假设 $F_0$ 是欧氏范数；用到的是两把尺在这一张图中都沿直线路线。
+
+</div>
+
+<div data-mb-solution="ch19-sol03" data-mb-for="ch19-ex03">
+
+**解。** 原点的 $d\psi$ 为零，$D^2\psi=c I$，故
+$$
+S_{\mathrm{HT},\psi}(0,v)=\frac{(n+1)c|v|^2}{2|v|}=\frac{n+1}{2}c|v| .
+$$
+这对非零 $v$ 与 $-v$ 取同一个非零值。更换正密度只会从这两个值中分别减去 $d\phi_0(v)$ 与 $d\phi_0(-v)=-d\phi_0(v)$，因此两值之和保持 $(n+1)c|v|\ne0$。不可能两者同时变成零。
+
+</div>
+
+<div data-mb-solution="ch19-sol04" data-mb-for="ch19-ex04">
+
+**解。** 令 $u=x/r$。BH 密度系数为一，所以相对一般径向密度，有 $S_\mu(x,u)=(n+1)/(2(1-r))-(\log\sigma)'(r)$。令它为零并积分，得到全部径向解 $\sigma(r)=C(1-r)^{-(n+1)/2}$，$C>0$；它在 $0<r<1$ 光滑。反向速度 $-u$ 把密度导数变号，但 BH 的项变成 $(n+1)/(2(1+r))$，因此
+$$
+S_\mu(x,-u)=\frac{n+1}{2(1+r)}+\frac{n+1}{2(1-r)}
+=\frac{n+1}{1-r^2}>0 .
+$$
+只指定一个方向的消除还做得到，两个方向则被不变的偶部阻止。
+
+</div>
+
+<div data-mb-solution="ch19-sol05" data-mb-for="ch19-ex05">
+
+**解。** 两个相反方向的 $S_\mu$ 都非负，所以它们的偶部非负；该偶部和 HT 密度计算出的相同。用局部欧氏坐标和定理 19.3 证明里的正系数公式，得到 $D^2\psi(x)[v,v]\ge0$ 对所有 $v$ 成立，故 Hessian 半正定，$\Delta\psi\ge0$。在平坦环面上用平坦体积积分，周期边界项抵消（也可直接用散度定理），所以 $\int \Delta\psi=0$。非负连续函数积分为零即恒为零；半正定 Hessian 的迹为零迫使 Hessian 恒为零。于是提升的周期函数是仿射函数，而它的线性部分在全秩周期格上必须为零，所以 $\psi$ 是常数。常数函数确也满足要求，取平坦体积密度即可。
+
+</div>

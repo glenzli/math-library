@@ -14,6 +14,14 @@
 6. [从强度相关读相干：高斯场与有限曝光](06_gaussian_intensity_correlations_and_exposure.md)
 7. [三条基线兜一圈，哪些相位差还能留下](07_closure_phase_and_interferometer_gains.md)
 8. [不直接测相位，三路亮度知道多少](08_third_order_intensity_and_closure_information.md)
+9. [连续相干算子与模态](09_continuous_coherence_operators_and_modes.md)
+10. [Gaussian–Schell 主模与有效模态数](10_gaussian_schell_coherent_fraction.md)
+11. [光斑在传播中变宽，为什么相干模态没有变多](11_gaussian_schell_phase_space_and_free_shear.md)
+12. [透镜的焦平面不一定是光束最窄的地方](12_gaussian_coherence_lens_waist_and_width_inference.md)
+13. [总光强的分布能认出几个相干模态](13_gaussian_mode_energy_law_and_spectral_identification.md)
+14. [从随机曝光到光子计数：几何模与泊松极限](14_photocount_generating_functions_and_split_detectors.md)
+15. [相干位移、总曝光与带符号协方差](15_displaced_gaussian_energy_and_signed_intensity_covariances.md)
+16. [位移光计数的极点与本底歧义](16_displaced_photocount_poles_and_background_aliases.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -21,4 +29,6 @@
 
 各章从所需先修与可检验的例子出发。
 
-先掌握复振幅的平均与可见度，再比较频谱造成的时间相干和光源形状造成的空间相干。第四章用相干矩阵整理多点观测；第五章区分复振幅与强度的成像传递，第六章用高斯四阶矩解释强度相关和曝光平均。第七章用闭环乘积区分光路相位和源相位，第八章从高斯六阶矩读出三路强度中的闭合信息及其符号限制。
+先掌握复振幅的平均与可见度，再比较频谱造成的时间相干和光源形状造成的空间相干。第四章用相干矩阵整理多点观测；第五章区分复振幅与强度的成像传递，第六章用高斯四阶矩解释强度相关和曝光平均。第七章用闭环乘积区分光路相位和源相位，第八章从高斯六阶矩读出三路强度中的闭合信息及其符号限制。第九、十章从有限矩阵转到连续相干算子，计算 Gaussian–Schell 光斑的首模占比及有效模态数。
+
+第十五章加入确定相干振幅并计算各路曝光协方差；第十六章用极点分开随机模态与相干能量，标出未知计数本底的歧义。

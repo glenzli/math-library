@@ -651,3 +651,151 @@ $$
 **10.5** 写 $a=\varepsilon_2/\varepsilon_1\in(0,1)$。由 $\tan^2\theta_{\rm B}=a$ 得 $\sin^2\theta_{\rm B}=a/(1+a)$，由临界条件 $k_1\sin\theta_{\rm c}=k_2$ 得 $\sin^2\theta_{\rm c}=a$。因 $0<a/(1+a)<a$，而 $\sin^2$ 在 $(0,\pi/2)$ 上严格递增，所求严格不等式成立。若 $a=1/4$，两角分别为 $\arctan(1/2)$ 和 $\arcsin(1/2)=\pi/6$。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** $n_1=n_0$ 给 $r_0=\rho=0$，所以 $t_{\mathrm p}=e^{i\delta}$、$r_{\mathrm p}=0$。模平方分别为一和零，但两面间仍有光程，出射场相对于入射面的相位可以改变 $\delta$。若只测能量，不会读出模为一的相因子；用别的光路作参照则可测相差。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** $r_0=-1/2$，$\rho=1/4$，使 $F=4(1/4)/(3/4)^2=16/9$。峰值是一，谷值为 $1/(1+16/9)=9/25$，平均 $(1-\rho)/(1+\rho)=3/5$。因为 $F>1$，半高宽与峰间距的比是 $(2/\pi)\arcsin(3/4)$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** $F\ge1$ 等价于 $4\rho\ge(1-\rho)^2$，也就是 $\rho^2-6\rho+1\le0$。两个根是 $3-2\sqrt2$ 与 $3+2\sqrt2$；只考虑 $0\le\rho<1$，下界为 $3-2\sqrt2$。对 $n_1=3/2$，$r_0=-1/5,\rho=1/25$，于是 $F=(4/25)/(24/25)^2=25/144<1$，不存在绝对半高宽。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 首次脉冲透过两面的功率是 $(1-\rho)^2$，每额外往返两次反射把功率乘 $\rho^2$。脉冲互不重叠，所以积分总功率为 $(1-\rho)^2/(1-\rho^2)=(1-\rho)/(1+\rho)$。只乘两面透过率漏掉了后续全部脉冲，除 $\rho=0$ 外严格偏低。此处不靠每个频率的相消，而是按不重叠的出射脉冲加能量。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 记保留和为 $t_M$。剩余振幅模不超过 $(1-\rho)\sum_{m>M}\rho^m=\rho^{M+1}$，而 $|t_M|\le1-\rho^{M+1}$、$|t_{\mathrm p}|\le1$。于是
+$$
+\bigl||t_{\mathrm p}|^2-|t_M|^2\bigr|
+\le(|t_{\mathrm p}|+|t_M|)|t_{\mathrm p}-t_M|
+\le(2-\rho^{M+1})\rho^{M+1}.
+$$
+在 $\delta$ 为 $\pi$ 的整数倍时各项方向相同，$|t_{\mathrm p}|=1$、$|t_M|=1-\rho^{M+1}$，两个不等式同时取等。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 裸界面振幅为 $(1-9/4)/(1+9/4)=-5/13$，反射率 $25/169$。匹配层要 $n_1=\sqrt{9/4}=3/2$、$L=\lambda_0/(4n_1)=\lambda_0/6$。这给 $a=b=-1/5$，且 $e^{2i\delta}=-1$，所以两项在 (12.1) 的分子中抵消，分母仍为 $1-1/25>0$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 由 (12.3)，振幅为 $(9/4-4)/(9/4+4)=-7/25$，故 $R=49/625$，小于裸界面 $25/169$，但不是零。相位达到相消所需的反向，而两个分量幅度不同，仍有剩余。从裸界面降到这里可以改善成像，不能把这个效果与完全匹配混为一谈。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 最薄匹配层在 $\nu_0$ 有 $\delta=\pi/2$，无色散时在 $2\nu_0$ 则 $\delta=\pi$，所以 $e^{2i\delta}=1$。将 Fresnel 分式代入 $(a+b)/(1+ab)$，分子、分母各有同因子 $2n_1$，商为 $(n_0-n_2)/(n_0+n_2)$，正是裸界面振幅。小频偏给 $\epsilon=(\pi/2)h$，(12.2) 于是给 $R=\pi^2a^2 h^2/(1-a^2)^2+O(h^4)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 此时 $b=-a$，故分子为 $a(1-e^{2i\delta})$。若 $n_1=n_0$，则 $a=0$，任何厚度相位均无反射；若 $n_1\ne n_0$，则须 $e^{2i\delta}=1$，即 $\delta=m\pi$，不是四分之一波。原定理用 $n_0\ne n_2$ 排除了 $a=-b$ 的相消分支，换假设后正是这个分支在起作用。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 反向两界面振幅为 $-b,-a$，同一薄膜的 $\delta$ 不变。分母依然是 $1+ab e^{2i\delta}$；原正、反两个分子的模平方均是 $a^2+b^2+2ab\cos(2\delta)$。所以反射功率相同。取 $n_0\ne n_2$、$\delta=\pi$，正向振幅为 $(a+b)/(1+ab)\ne0$，反向为其相反数；它们功率相同而振幅不同。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 膜料折射率记为 $n_1$。其四分之一波矩阵使 $(1,n_s)^\mathsf T$ 变成 $(-in_s/n_1,-in_1)^\mathsf T$，故入口导纳 $Y=n_1^2/n_s$。令 $Y=n_0$ 才无反射，而这就是 $n_1^2=n_0n_s$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** $\eta^{2N}=(3/2)^8=6561/256$，所以 $r_{\rm HL}=(256-6561)/(256+6561)=-6305/6817$，反序的 $r_{\rm LH}=6305/6817$。两者功率反射率相同，均为 $(6305/6817)^2$。相同的反射功率并不意味着相同的反射相位。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 相同外介质的反射率是 $[(4^N-1)/(4^N+1)]^2$，随非负整数 $N$ 递增。取 $N=2$ 得 $(15/17)^2=225/289<0.9$；取 $N=3$ 得 $(63/65)^2=3969/4225>0.9$，故最少三对。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 有限层数下 $a,b$ 都有限，且 $n_0a+b\ne0$；由 $t=2n_0/(n_0a+b)$ 及 $n_0>0$，$t$ 不为零。等价地，若右侧无入射且无透射，两种切向场都为零；通过有限多个可逆矩阵回传，入口两场也零，不可能有单位入射。多层极限的分母可以无限增长，尽管每个有限堆叠分母均有限；所以与趋零完全不矛盾。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 在无色散模型，每层相位与频率成正比，故此时各层相位为 $\pi$，传输矩阵都是 $-I$。每一对矩阵乘积为 $I$，所以入口看见的导纳就是 $n_s$；反射振幅等于裸界面的 $(n_0-n_s)/(n_0+n_s)$。中心频率的对角乘积以 $\delta=\pi/2$ 为前提，而新的矩阵虽也是对角的，却没有任何导纳倍率。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 令 $\theta=\arcsin(1/3)$，端点频率是 $\nu_\pm=\nu_0(1\pm2\theta/\pi)$，相对频宽为 $4\theta/\pi$。对应波长为 $\lambda_\pm=c/\nu_\pm$，平均值为 $\lambda_0/[1-(2\theta/\pi)^2]$，不等于 $\lambda_0=c/\nu_0$，所以关于波长不对称；频率端点的顺序也在取倒数后颠倒。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 中心频率的矩阵为 $-\operatorname{diag}(\eta^{-1},\eta)$，所以增长根为 $-\eta$，模是 $\eta$。当 $n_0=n_s$，
+$$
+\mathcal T_N=1-R=\frac{4\eta^{2N}}{(1+\eta^{2N})^2}
+\sim4\eta^{-2N}.
+$$
+指数与定理 14.2 相同，这个匹配外介质的特例还给出常数 $4$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** $\det M=1$ 且 $\operatorname{tr}M=0$，所以 $M^2=-I$。因此 $M^{2k}=(-1)^kI$，对应裸界面功率透射；$M^{2k+1}=(-1)^k M$，对应单对的透射，因为共同的符号不改变分母的模。如果这两种值不相等，透射率就随奇偶往复变化，不可能随着层数单调下降。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 直接乘矩阵给
+$$
+\tau=\cos\delta_{\rm H}\cos\delta_{\rm L}
+-\frac{\eta+\eta^{-1}}2\sin\delta_{\rm H}\sin\delta_{\rm L}.
+$$
+若两相位和为 $\pi$，余弦相反而正弦相同，于是 $\tau=-1-(\tfrac12(\eta+\eta^{-1})-1)\sin^2\delta_{\rm H}$。折射率有反差使括号严格正，而给定区间使正弦平方严格正，所以 $\tau<-1$。四分之一波是两相位相等的特例，不是进入禁带的必要条件。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 用命题 14.3 得 $LM^Nw=(-1)^N(Lw-NLDw)$ 且 $LDw\ne0$，故
+$$
+\lim_{N\to\infty} N^2\mathcal T_N=\frac{4 n_0n_s}{|LDw|^2}.
+$$
+若没有折射率反差，设两层同折射率 $n$，两张矩阵相乘等于同一个介质中相位相加的传输矩阵；当总相位为 $\pi$ 时 $M=-I$，所以 $D=0$。这时尽管特征根重合，分母的模不随层数变化，因而没有 $N^{-2}$ 的衰减。这说明带边的非平凡 Jordan 项是必要原因。
+
+</div>

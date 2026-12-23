@@ -1116,3 +1116,285 @@ $$
 $$
 
 </div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**14.1** 先积 $y$ 得 $\int_1^3 xy\,dy=x(9-1)/2=4x$；再积 $x$ 得 $4\int_0^2x\,dx=8$。先积 $x$ 得 $\int_0^2 xy\,dx=2y$，再积 $y$ 得 $2\int_1^3y\,dy=8$。内积分时另一个坐标是固定的，不是在该步替成区间端点。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**14.2** 竖切 $x$ 的范围为 $[0,1]$，截面从 $y=x^2$ 到 $y=x$。面积为 $\int_0^1(x-x^2)\,dx=1/6$。被积函数为 $y$ 时，内积分为 $\tfrac12(x^2-x^4)$，外积分给 $\tfrac12(1/3-1/5)=1/15$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**14.3** 从 $x^2\le y\le x$ 与 $x\ge0$ 推出 $y\le x\le\sqrt y$，而 $0\le y\le1$。面积为 $\int_0^1(\sqrt y-y)\,dy=2/3-1/2=1/6$。被积函数 $y$ 在每条水平切片上恒定，故积分为 $\int_0^1 y(\sqrt y-y)\,dy=2/5-1/3=1/15$。两个积分的上下限不同，但描述的是同一区域。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**14.4** 在 $I_i=[i/n,(i+1)/n]$ 上，单调性给出图像的矩形高 $\sqrt{(i+1)/n}-\sqrt{i/n}$、宽 $1/n$。把 $i=0,\ldots,n-1$ 的面积相加，根号项望远镜相消，总面积是 $1/n$。略微扩大这有限个闭矩形得到开覆盖，可将总面积控制在 $2/n$ 以内。它随 $n$ 趋零，不需要在 $0$ 附近假定有界斜率。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**14.5** 每个正面积的小矩形里都有两个坐标均为有理数的点，也有一个坐标为无理数的点；所以每格的上确界为 $1$、下确界为 $0$。任意划分的上和为 $1$，下和为 $0$，不可积。这里有理点对虽然可数，却在矩形中处处稠密，其补集也稠密，因此边界包含整个矩形。Jordan 零面积要求有限小覆盖，不能从可数性直接推出。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1** 对 $T(s,t)=(2s,s+3t)$ 有面积因子 $6$。将 $f=1$ 代入（15.1），得到面积 $6\int_0^1\int_0^1 1\,dt\,ds=6$。将 $f=y$ 代入得到 $6\int_0^1\int_0^1(s+3t)\,dt\,ds=6(1/2+3/2)=12$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2** 由 $s=1-x$ 和 $0\le t\le1$ 知像区域是 $0\le x\le1,\ 0\le y\le2-x$。有向行列式为 $-(1+s)$，面积因子取 $1+s$。面积为 $\int_0^1\int_0^1 (1+s)\,dt\,ds=3/2$，$x$ 的积分为 $\int_0^1 (1-s)(1+s)\,ds=1-1/3=2/3$。若误用有向行列式而漏掉绝对值，就会把这两个正积分都算成负数。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3** 面积为 $(\pi/3)\int_1^2 r\,dr=(\pi/3)(3/2)=\pi/2$。这里 $x^2+y^2=r^2$，再乘面积因子 $r$，得目标积分 $(\pi/3)\int_1^2 r^3\,dr=(\pi/3)(16-1)/4=5\pi/4$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4** 取 $0\le r\le R,\ 0\le\theta\le2\pi$。被积函数为 $r$，故积分为 $2\pi\int_0^R r^2\,dr=2\pi R^3/3$。按面积均匀时，期望要再除以整个圆盘的面积 $\pi R^2$，得到 $2R/3$。这不是在 $[0,R]$ 上均匀抽半径，因为外圈同宽环带的面积更大。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5** 极坐标下 $xy=r^2\cos\theta\sin\theta$，所以积分为
+$$
+\int_0^1 r^3\,dr\int_0^{\pi/2}\cos\theta\sin\theta\,d\theta
+=\frac14\cdot\frac12=\frac18.
+$$
+从直角坐标竖切，$x\in[0,1]$，$y\in[0,\sqrt{1-x^2}]$。内积分 $\int_0^{\sqrt{1-x^2}}xy\,dy=x(1-x^2)/2$，再积 $x$ 得 $(1/2)(1/2-1/4)=1/8$。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解答 16.1。** 该线性映射的行列式是 $-2$，故可逆，平面面积因子是 $|-2|=2$。对单位正方形积分常数 $2$ 得像面积 $2$。又 $(s+t)^2-(s-t)^2=4st$，所以
+$$
+\iint_{T([0,1]^2)}(u^2-v^2)\,du\,dv
+=\int_0^1\int_0^1 8st\,dt\,ds=2.
+$$
+负号表示坐标定向反转，而被积区域仍按通常的非负面积累加，所以不能保留行列式的符号。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解答 16.2。** 在开正方形 $U=(-1/4,1/4)^2$ 上，$E(s,t)=(t^2,s^2)$ 的导数最大行和范数小于 $1/2$。沿两点间的线段积分给 $\|E(P)-E(Q)\|_\infty\le(1/2)\|P-Q\|_\infty$，从而 $\|T(P)-T(Q)\|_\infty\ge(1/2)\|P-Q\|_\infty$，即 $T$ 单射。另一方面 $\det DT(s,t)=1-4st>3/4$，故换元适用，有
+$$
+|T([0,h]^2)|=\int_0^h\int_0^h(1-4st)\,dt\,ds=h^2-h^4 .
+$$
+在原点线性化得到单位矩阵，预报面积 $h^2$，多估 $h^4$。相对于线性预测的误差比例 $h^2$ 确实趋零，但对固定 $h>0$ 两者并非完全一样。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解答 16.3。** 将 $[0,1]$ 均分为 $N$ 段。由于 $|d(s^2)/ds|\le2$，每段曲线的横宽为 $1/N$、纵高至多 $2/N$，可各用一个边长 $2/N$ 的轴平行方格罩住。$N$ 个方格的总面积至多 $4/N$，趋于零。再取 $E$ 的一个紧邻域，使 $T$ 在其上有统一的导数上界 $M\ge1$。$N$ 足够大时上述方格全在该邻域中。在每个方格内沿线段估计像的直径，像落在边长至多 $2M/N$ 的方格内，总覆盖面积至多 $4M^2/N$。这个覆盖过程只用导数有界，不需要 $T$ 单射或局部可逆。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解答 16.4。** $|z^2|=|z|^2$，角度加倍，所以像是 $1\le|w|\le4$ 的整圆环，面积为 $\pi(4^2-1)=15\pi$。在实坐标中 $T(x,y)=(x^2-y^2,2xy)$，$\det DT=4(x^2+y^2)>0$ 在原圆环处处成立。用极坐标，
+$$
+\iint_{1\le |z|\le2}|\det DT|\,dx\,dy
+=2\pi\int_1^2 4r^3\,dr=30\pi .
+$$
+失效的是单射：每个像点有两个互为相反数的原像，两个原像都在原圆环内。因而不分支地累加局部面积恰把整个像算了两遍；这不是临界点导致的误差。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解答 16.5。** 固定 $u=x+y$，则 $y=u-x$ 且
+$$
+v=x-y+xy=(2+u)x-u-x^2,\qquad
+\frac{dv}{dx}=2+u-2x=2-x+y.
+$$
+在开正方形 $(-1/4,5/4)^2$ 中，固定 $u$ 的允许 $x$ 构成区间，上式大于 $1/2$，从而 $v$ 严格随 $x$ 增加。$u,v$ 确定 $x$ 以后也确定 $y$，故局部邻域上的整个映射单射。Jacobian 行列式为 $x-y-2$，模为 $2-x+y$。在单位正方形上，$\int(2-x+y)=2$，即像面积。$u+v=2x+xy$，因此所求积分等于
+$$
+\int_0^1\int_0^1(4x-2x^2+4xy-x^2y+xy^2)\,dy\,dx
+=2-\frac23+1-\frac16+\frac16=\frac73 .
+$$
+
+</div>
+
+[返回第十六章习题](16_planar_change_of_variables_on_jordan_regions.md#习题)
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解答 17.1。** $g(x)=(x\log x)^{-1}$ 在 $x\ge2$ 为正、递减至零，$\sin x$ 的原函数 $-\cos x$ 模不超过 $1$。故由 (17.2)，积分收敛且从 $A\ge2$ 开始的尾误差至多 $2/(A\log A)$。在 $[2k\pi+\pi/6,2k\pi+5\pi/6]$ 上 $|\sin x|\ge1/2$，而 $g(x)$ 至少是该段右端点的 $g$ 值。因此绝对值积分下界包含一列 $c/(k\log k)$ 的和（从 $k\ge2$ 起，$c>0$ 与 $k$ 无关）。该和由积分比较发散，因为 $\int_2^R dx/(x\log x)=\log\log R-\log\log2$。故是条件收敛。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解答 17.2。** 对 $t>0$，$F_R(t)=1-e^{-tR}$，故 $F(t)=1$；$t=0$ 时被积函数恒为零，所以 $F_R(0)=F(0)=0$。每个有限 $R$ 的公式 $1-e^{-tR}$ 在 $t=0$ 也一致，给出连续函数。误差在 $t=0$ 为零，在 $t>0$ 等于 $e^{-tR}$；固定 $R$ 时对 $t\downarrow0$ 可任意接近 $1$，故上确界为 $1$，不随 $R$ 变小。正是缺少一致收敛，允许 $F$ 在零点不连续。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解答 17.3。** 在任一紧参数区间 $J\subset(0,\infty)$，取 $\eta=\min J>0$。第一和第二个导数的模分别由 $xe^{-\eta x}$ 和 $x^2e^{-\eta x}$ 支配。两者可积，因为 $x^ke^{-\eta x/2}$ 在 $x\ge0$ 有界，余下因子 $e^{-\eta x/2}$ 可积。于是第一次求导给 $-\int_0^\infty xe^{-tx}dx=-1/t^2$；对这次得到的积分再求导，给
+$$
+\int_0^\infty x^2e^{-tx}\,dx=\frac{d^2}{dt^2}\frac1t=\frac2{t^3}.
+$$
+任意给定的 $t>0$ 可放在这样的 $J$ 内部，结论适用于所有 $t>0$，但统一上界不在 $t=0$ 附近使用。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解答 17.4。** 在 $x=0$，分子的 Taylor 首项为 $(b-a)x$，所以商连续延拓为 $b-a$。在 $x\ge1$，商的模不超过 $e^{-ax}+e^{-bx}$，绝对可积。以 $b$ 为参数，其导数为 $e^{-bx}$，在 $b\ge\eta>0$ 的紧区间上由 $e^{-\eta x}$ 支配，故积分 $G(b)$ 满足
+$$
+G'(b)=\int_0^\infty e^{-bx}\,dx=\frac1b.
+$$
+又 $G(a)=0$，所以 $G(b)=\int_a^b ds/s=\log(b/a)$，包括 $b<a$ 时的负值。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解答 17.5。** 在 $x=0$，$\cos(ax)-\cos(bx)=O(x^2)$，故原商连续延拓为 $0$。固定 $t>0$ 时，无穷远由阻尼保证绝对收敛。对任一紧 $b$ 区间，参数导数 $e^{-tx}\sin(bx)$ 的模受可积的 $e^{-tx}$ 支配。记阻尼积分为 $J_t(b)$，则
+$$
+J_t'(b)=\int_0^\infty e^{-tx}\sin(bx)\,dx=\frac{b}{t^2+b^2},\qquad
+J_t(a)=0.
+$$
+直接从 $a$ 积到 $b$，得到 $J_t(b)=\tfrac12\log[(t^2+b^2)/(t^2+a^2)]$。现在固定 $a,b>0$，把振荡部分写成 $h(x)=\cos(ax)-\cos(bx)$；原函数 $H(x)=\sin(ax)/a-\sin(bx)/b$ 的模不超过 $1/a+1/b$。对 $x\ge A>0$、所有 $t\ge0$，$e^{-tx}/x$ 递减至零且在 $A$ 处不超过 $1/A$。由 (17.2) 尾界统一为 $2(1/a+1/b)/A$，所以原积分在 $t=0$ 连续。令 $t\downarrow0$ 得未加阻尼的结果 $\log(b/a)$；无需也不能先断言未加阻尼后的参数导数积分收敛。
+
+</div>
+
+[返回第十七章习题](17_improper_integrals_and_uniform_parameter_limits.md#习题)
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 第一式的系数根值为 $n^{2/n}/3\to1/3$，故 $R=3$。代入 $x=3$、$x=-3$ 后通项分别为 $n^2$、$(-1)^n n^2$，都不趋于零。第二式按每次幂编号，只有 $n=2^k$ 时非零，此时系数的 $n$ 次根为 $2^{k/2^k}\to1$；缺项的根值恒为零，不能把整体上极限从一拉低。因此 $R=1$。$2^k$ 是偶数（$k\ge1$），在 $x=\pm1$ 处两边的非零通项都是 $2^k$，故两端都发散。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 在共同的内区间 $|x|<1$ 上，对 $\sum_{n\ge0}x^n=(1-x)^{-1}$ 求两次导数，可逐项进行。再乘 $x^2$，
+$$
+\sum_{n\ge2}n(n-1)x^n=\frac{2x^2}{(1-x)^3}.
+$$
+所以在 $x=1/2$ 处和为 $(1/2)/(1/8)=4$。在 $x=1$ 处，通项为 $n(n-1)$，不趋于零；内点公式成立依赖与端点的严格距离，不能用它把边界级数视为收敛。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 由几何级数 $\sum_{n\ge0} t^{2n}=1/(1-t^2)$，在 $|t|<1$ 每个内闭区间上都可逐项积分，故
+$$
+\sum_{n\ge0}\frac{x^{2n+1}}{2n+1}=\int_0^x\frac{dt}{1-t^2}
+=\frac12\log\!\frac{1+x}{1-x}.
+$$
+最后一步把被积函数拆成 $\tfrac12((1+t)^{-1}+(1-t)^{-1})$。在 $x=1/3$ 时分式为二，所求为 $\frac12\log2$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 第 $n$ 个 Cauchy 系数是 $\sum_{j=0}^n (-1)^{n-j}=\sum_{j=0}^n(-1)^j$，它在偶数 $n$ 处为一、奇数处为零，所以结果是 $\sum_{m\ge0}x^{2m}$。两原式在 $|x|<1$ 处绝对收敛，按总次数归组正当；其和函数的乘积为 $(1-x)^{-1}(1+x)^{-1}=(1-x^2)^{-1}$，恰是同一个偶次幂级数在该区间的和。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 对 $x\ne0$，相邻项的绝对值之比 $|x|/(n+1)\to0$，因此每个 $x$ 处绝对收敛；$x=0$ 时只剩首项。这说明半径为无穷，由定理 18.3
+$$
+E'(x)=\sum_{n\ge1}\frac{n x^{n-1}}{n!}
+=\sum_{m\ge0}\frac{x^m}{m!}=E(x).
+$$
+首项约定 $0!=1$，故 $E(0)=1$。乘积 $e^{-x}E(x)$ 的导数为 $e^{-x}(E'-E)=0$，所以它恒等于在零点的值一；即 $E(x)=e^x$。这里不需要先假设指数函数已有该级数表示。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 记 $U_N(r)=\sum_{k=1}^N k r^k$。将第二份和式乘 $r$ 后平移一项，每个中间系数变为 $k-(k-1)=1$，最末项只在被减的和中出现，故
+$$
+(1-r)U_N(r)=\sum_{k=1}^N r^k-Nr^{N+1}
+=\frac{r(1-r^N)}{1-r}-Nr^{N+1}.
+$$
+再除以 $1-r$ 得 $U_N(r)=[r-(N+1)r^{N+1}+Nr^{N+2}]/(1-r)^2$。$r=1$ 时直接用原式 $U_N(1)=1+\cdots+N=N(N+1)/2$；它也是前式在一处的连续极限，因为 $U_N$ 本身是多项式。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 恒等式
+$$
+2\sin(\theta/2)\sin(k\theta)
+=\cos((k-\tfrac12)\theta)-\cos((k+\tfrac12)\theta)
+$$
+使正弦部分和相消，其绝对值在该闭区间上不超过 $1/\sin(\delta/2)$。用定理 19.1 乘以 $1/k$ 可得一致收敛。为了否定整个开区间上的一致 Cauchy 性，设 $\theta_N=\pi/(4N)$。对 $N+1\le k\le2N$，有 $k\theta_N\in[\pi/4,\pi/2]$，从而
+$$
+\sum_{k=N+1}^{2N}\frac{\sin(k\theta_N)}k
+\ge N\cdot\frac{\sqrt2/2}{2N}=\frac{\sqrt2}{4}.
+$$
+无论截断多远，都能找到一段仍至少这么大的尾和。因此不一致收敛，尽管开区间中每一点都被某个前述闭区间覆盖。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 对 $|t|<1$ 有 $1/(1+t^2)=\sum_{n\ge0}(-1)^nt^{2n}$，因为这是公比 $-t^2$ 的几何级数。在任何 $|t|\le r<1$ 上一致收敛，所以积分得到
+$$
+\arctan x=\sum_{n\ge0}\frac{(-1)^n x^{2n+1}}{2n+1},\qquad |x|<1.
+$$
+边界 $x=1$ 的数项级数因 $1/(2n+1)$ 单调趋于零而由交错判据收敛。把偶次幂的系数视为零，便可应用 Abel 定理，把其和识别为 $\lim_{x\uparrow1}\arctan x=\pi/4$。内点积分只需要严格内闭区间的一致收敛，端点交换则另需要端点自身的级数收敛。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 将首项的幂取为零。对 $0\le r<1$，
+$$
+\sum_{k\ge1}(-1)^{k-1}k r^{k-1}=\frac{1}{(1+r)^2},\qquad
+\sum_{k\ge1}k r^{k-1}=\frac{1}{(1-r)^2}.
+$$
+前式来自对 $\sum_{k\ge0}(-r)^k=(1+r)^{-1}$ 求导再取负号；后式直接对几何级数求导。使 $r\uparrow1$，第一式趋于 $1/4$，是原交错发散级数的 Abel 和；第二式趋于 $+\infty$，没有有限 Abel 和。普通级数的通项都不趋于零，第一列的部分和依次为 $1,-1,2,-2,\ldots$，第二列为 $N(N+1)/2$；二者都不普通收敛。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 由假设 $S_n$ 有界，(19.4) 成立。用 $\sum_{n\ge0}(1-r)r^n=1$ 消去常数 $S$，
+$$
+\left|\sum_{n\ge0}a_n r^n-S\right|
+\le C(1-r)\sum_{n\ge0}\frac{r^n}{n+1}
+=\frac{C(1-r)}r[-\log(1-r)] .
+$$
+最后一步来自在 $[0,r]$ 逐项积分几何级数再除以 $r$。当 $r\uparrow1$ 时，$(1-r)\log(1/(1-r))\to0$，可令 $u=1/(1-r)$ 后用 $\log u/u\to0$；又 $1/r\to1$，故显示的误差界趋于零。
+
+</div>

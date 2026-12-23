@@ -752,3 +752,428 @@ $$
 记 $c=\cos(\pi t/2),s=\sin(\pi t/2)$，则 $G_t^*G_t=(-cg+sI)(cg+sI)=(c^2+s^2)I=I$，并有 $\det G_t=s^2+sc\operatorname{tr}g+c^2\det g=1$。故同伦全程仍在 $SU(2)$ 中，端点依次为 $g,I$。这直接将对应拼接丛化为平凡丛。
 
 </div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+线丛的赤道拼接映射取值在 $\mathbb C^\times$，极分解后取值在 $S^1$。因为源 $S^3$ 单连通，映射提升到 $\mathbb R\to S^1$ 的覆盖空间；在那里可沿直线把抬升收缩为常值，所以拼接为零伦，线丛平凡。秩二时 (14.2) 给一个将 $S^3$ 参数化到 $SU(2)$ 的映射，它的度数为一，即使加入 $S^1$ 的行列式方向也不会抹去 $\pi_3(SU(2))$ 的这个整数（定理 14.1）。因此相应秩二丛不平凡。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+$g\,g^{-1}$ 是常值恒等。在 $\pi_3(U(2))$ 中，逐点乘积是加法，所以 $\nu(g^{-1})=-\nu(g)=-1$。也可将 $SU(2)$ 识别为单位四元数。取逆在单位球面上就是四元数共轭 $(a,b,c,d)\mapsto(a,-b,-c,-d)$；它来自 $\mathbb R^4$ 行列式为 $-1$ 的线性正交变换，因而在边界定向的 $S^3$ 上度数为 $-1$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+记
+$$
+R_t=\begin{pmatrix}\cos t\,I&-\sin t\,I\\\sin t\,I&\cos t\,I\end{pmatrix},
+\qquad
+G_t=\operatorname{diag}(g,I)\,R_t\,\operatorname{diag}(I,g^{-1})\,R_t^{-1}
+\quad (0\le t\le\pi/2).
+$$
+所有因子均酉并连续依赖于参数。$t=0$ 时中间的两个旋转为恒等，得到 $\operatorname{diag}(g,g^{-1})$。$t=\pi/2$ 时，$R_t$ 交换两个块（附上非影响共轭的符号），于是中间的块对角共轭成 $\operatorname{diag}(g^{-1},I)$，左乘 $\operatorname{diag}(g,I)$ 后就是恒等。故同伦不需要离开可逆矩阵空间。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+取 (14.2) 的三球面生成元 $g$，并令拼接映射在每点取 $g(z)^m$（$m<0$ 用可逆矩阵的负幂，$m=0$ 为恒等）。逐点乘法在同伦群上是相加，所以其整数为 $m$。添一个平凡方向把拼接映射改成 $\operatorname{diag}(g^m,1)$，而 $U(r)\to U(r+1)$ 在 $r\ge2$ 时诱导稳定同构，按生成元约定保留整数。重复此操作都不能改变整数。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+直和秩四，整数 $2+(-2)=0$，由定理 14.1 的固定秩分类判定它平凡。单独添平凡丛时只加秩、整数加零，所以整数仍为 $2$ 或 $-2$，都不能成为平凡丛。前一操作真正加了一个有相反整数的非平凡丛，后一操作没有，故两结果不矛盾。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+用 $u\mathrm j=\mathrm j\bar u$ 与 $\mathrm j v\mathrm j=-\bar v$，有
+$$
+(u+\mathrm j v)(a+\mathrm j b)=(ua-\bar v b)+\mathrm j(va+\bar u b).
+$$
+因此矩阵是 $\begin{pmatrix}u&-\bar v\\v&\bar u\end{pmatrix}$。两列的 Hermite 内积为零，列长平方同为 $|u|^2+|v|^2=1$，行列式也等于该值，故在 $SU(2)$ 内。例如 $u=0,v=1$ 给出非对角矩阵。这族完整覆盖 $SU(2)\cong S^3$，虽然行列式恒为一，却并非仅在一个圆周的标量方向上转动。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+取 $J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$。若 $G=\begin{pmatrix}u&-\bar v\\v&\bar u\end{pmatrix}$，直接相乘给
+$$
+JGJ^{-1}=\begin{pmatrix}\bar u&-v\\\bar v&u\end{pmatrix}=\bar G.
+$$
+故对两侧纤维同时用常值换基 $J$，就把 $H$ 的拼接变成复共轭丛的拼接。它们实际同构，故 $\nu(\bar H)=1$，而非 $-1$。行列式绕数的低维符号规律不能直接移到这一维。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+$H$ 的复秩是二，整数是一。由 (15.1)，$H\otimes H$ 复秩四，整数 $2\cdot1+2\cdot1=4$，其类是 $4+4\alpha$，不平凡。另一方面 $[H]=2+\alpha$，所以 $[H]^2=4+4\alpha+\alpha^2=4+4\alpha$。平方为零的是先减掉平凡秩二后的约化类 $\alpha$，而非实际丛 $H$ 的类，没有矛盾。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+单位四元数取逆是边界球面上由四元数共轭诱导的度数 $-1$ 的映射（第 14.2 题）。悬挂同样为次数 $-1$，所以推论 15.3 给 $f^*\alpha=-\alpha$，并且 $f^*H$ 的秩保持二、整数为 $-1$。$H\oplus f^*H$ 因而是秩四、整数零的丛，由实际固定秩分类而不仅是稳定等价可知它平凡。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+张量后秩为 $rs$，由 (15.1) 整数为 $sa+rb$。因 $rs\ge2$，固定秩分类给充要条件 $sa+rb=0$。取两个秩二的丛，整数分别为 $1,-1$（例如 $H$ 与用它的拼接矩阵逐点取逆得到的丛）。它们都非平凡；张量后的整数 $2-2=0$，故秩四张量积是平凡丛。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解答。** 一般整数 K 类唯一写成 $r+s x+t x^2$，其特征标为 $r+s h+(t-s/2)h^2$。所以充要条件是 $u\in\mathbb Z$、$a\in\mathbb Z$、$b+a/2\in\mathbb Z$。对 $1+h$ 最后一项为 $1/2$，不在像中；$2-3h+\tfrac32h^2$ 的最后一项为零，所以在像中，原像是 $2-3x$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解答。** 因 $x^3=0$，有
+$$
+(1-x)^m=1-mx+\frac{m(m-1)}2x^2 .
+$$
+对非负 $m$ 由有限二项式展开得出；对负整数也成立，因为该右端与对应 $-m$ 的右端相乘模 $x^3$ 等于一。特别 $[\gamma^{\otimes2}]=1-2x+x^2$，$[(\gamma^\vee)^{\otimes2}]=1+2x+3x^2$，相加减 $2$ 得 $4x^2$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解答。** $c_1(f^*\gamma)=-d h=c_1(\gamma^{\otimes d})$，所以由复线丛分类，$f^*x=1-(1-x)^d$。若 $d<0$，幂的意义是取对偶后的正幂，也可用整数截断环中单位 $1-x$ 的负幂计算。展开后最低一次项是 $d x$，所以对 $n\ge1$，在取 $n$ 次幂时任何高于一次的选择都使总次数超出 $n$，从而 $f^*(x^n)=d^n x^n$。若 $n=0$，唯一基类是秩类 $1$，拉回为恒等。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解答。** 在 $\ell$ 处，从 $\operatorname{Hom}(\ell,\mathbb C^{n+1})$ 到 $\operatorname{Hom}(\ell,\mathbb C^{n+1}/\ell)$ 的核为 $\operatorname{Hom}(\ell,\ell)$，由恒等映射给出这部分的全局平凡标架。因此有短正合列 $0\to\underline{\mathbb C}\to(\gamma^\vee)^{\oplus(n+1)}\to T\mathbf{CP}^n\to0$，K 类为 $(n+1)[\gamma^\vee]-1$。在 $n=2$，$[\gamma^\vee]=1+x+x^2$，切丛类为 $2+3x+3x^2$；其特征标是 $3e^h-1=2+3h+\tfrac32 h^2$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解答。** 限制把 $x$ 送到同名的类，故 $1,x,\ldots,x^m$ 已经提升目标的整个整数基，限制满射。核由 $x^{m+1},\ldots,x^n$ 自由张成，正是理想 $(x^{m+1})$。由长正合列，前一项 $K^1(\mathbf{CP}^m)=0$，故相对零次映入绝对零次并同构到该核，描述了一个秩为 $n-m$ 的整数自由群。限制满射且 $K^1(\mathbf{CP}^n)=0$，所以相对一次也是零。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**练习 17.1 解答。** 在 $x^3=0$ 中有 $(1-x)^{-2}=1+2x+3x^2$，故 $e_K=-2x-3x^2$。乘单位 $(1-x)^2=1-2x+x^2$ 后得 $-2x+x^2=(1-x)^2-1$，两者的乘法核相同。后者乘 $a+b x+c x^2$ 时，一次系数为 $-2a$，二次系数为 $a-2b$；在整数系数下同时为零恰当 $a=b=0$，故核为 $\mathbb Z x^2$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**练习 17.2 解答。** 在 $x^2=0$ 中，$(1-x)^m-1=-m x$，所以 $K^0(Y_{1,m})=\mathbb Z[x]/(x^2,mx)$，其约化零次是由 $x$ 的拉回生成的 $\mathbb Z/m\mathbb Z$。用绝对基底 K 环算乘法核：$-m x$ 乘 $a+b x$ 后为 $-ma x$，因为 $m\ge1$，只有 $a=0$ 才为零。因此 $K^1(Y_{1,m})\simeq\mathbb Z$，连接映射将一个生成元送到基底 K 环中的 $x$（选定该符号）。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**练习 17.3 解答。** 约化零次基为 $x,x^2$，两条关系取 $-4x+6x^2$ 和 $4x^2$，整数关系矩阵可写成
+$$
+\begin{pmatrix}-4&0\\6&4\end{pmatrix}.
+$$
+行列式的绝对值为 $16$，各项最大公因数为 $2$。两个 Smith 不变因子是 $2,8$，故约化零次是 $\mathbb Z/2\oplus\mathbb Z/8$。仅看阶不能区分它与 $\mathbb Z/16$ 或 $\mathbb Z/4\oplus\mathbb Z/4$，这就是还要算各项最大公因数的理由。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**练习 17.4 解答。** $m=1$ 时群作用平凡，$Y_{n,1}=S^{2n+1}$。关系 $(1-x)^1-1=-x$ 把所有正幂都杀掉，留下 $K^0=\mathbb Z$，故约化零次为零，无挠元可言。基底环中乘 $-x$ 的核为 $\mathbb Z x^n$，所以 $K^1=\mathbb Z$；在 $n=0$ 时这同样按 $x^0=1$ 解释。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**练习 17.5 解答。** $e_K(L^\vee)=1-[L]=-[L](1-[L^\vee])$，而 $-[L]$ 是单位，其逆为 $-[L^\vee]$。因此换成对偶后，欧拉元生成同一个理想、乘法核也完全相同，(17.3) 的环和一次群不变。取度量在线性变量上按第二项为复线性：单位向量 $v$ 送到协向量 $\langle v,-\rangle$，其对偶范数为一。这个连续映射在每根纤维上是反线性等距同构，有连续的逆，因而给两个圆周丛的同胚（不必保持每个纤维的方向）。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**练习 18.1 解答。** 在三次以下，逆级数为 $1-a_1t+(a_1^2-a_2)t^2+\cdots$，而 $t\lambda_t'=a_1t+2a_2t^2+3a_3t^3+\cdots$。相乘并按 (18.2) 的符号读出
+$$
+\psi^1(y)=a_1,\qquad
+\psi^2(y)=a_1^2-2a_2,\qquad
+\psi^3(y)=a_1^3-3a_1a_2+3a_3 .
+$$
+当 $y=[L]$ 是线丛类时，$a_1=[L]$ 且 $a_2=a_3=0$，恰分别为 $[L],[L]^2,[L]^3$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**练习 18.2 解答。** 虚差的外幂级数是
+$$
+\lambda_t(y)=\frac{1+[L]t}{1+t}=1+\frac{yt}{1+t}
+  =1+\sum_{i\ge1}(-1)^{i-1}y\,t^i .
+$$
+因此只要 $y\ne0$，后面的各项就不因 $L$ 的秩为一而消失；分母来自减去的平凡线，不能只看分子。在 $\mathbf{CP}^1$ 中 $y=-x$，有 $y^2=0$，于是 $\psi^m(y)=[L]^m-1=(1+y)^m-1=my$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**练习 18.3 解答。** 模 $x^3$，有 $\psi^2(x)=2x-x^2$，$\psi^3(x)=3x-3x^2$，平方的像分别为 $4x^2,9x^2$。所以对应矩阵相乘为
+$$
+\begin{pmatrix}2&0\\-1&4\end{pmatrix}
+\begin{pmatrix}3&0\\-3&9\end{pmatrix}
+ =\begin{pmatrix}6&0\\-15&36\end{pmatrix}.
+$$
+直接代入 $m=6$ 也有 $1-(1-x)^6=6x-15x^2\pmod{x^3}$，且该式平方只余 $36x^2$。故两种计算给出的两列逐项相同。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**练习 18.4 解答。** 第十七章将该空间的环写成 $\mathbb Z[x]/(x^2,6x)$，其中 $x=1-[\pi^*\gamma]$ 且 $\pi:Y_{1,6}\to\mathbf{CP}^1$ 是圆周丛投影。其约化部分是阶六的循环群，$\psi^2(x)=2x-x^2=2x$。被杀掉的是 $0,3x$，所以核由 $3x$ 生成，阶二；像由 $2x$ 生成，阶三。整个 $K^0$ 还含秩的一个 $\mathbb Z$，因为 $\psi^2(1)=1$，它完全落在整个环的加法像内，故全像并不只有三项。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**练习 18.5 解答。** 取一个拉回使 $y$ 的两个实际丛代表同时分裂。在其 K 环模 $q$ 后，$q$ 次幂是可加的（中间二项式系数均被 $q$ 整除），并保乘；故分裂后的线丛和差的 $q$ 次幂，等于对每条线取 $q$ 次幂再加减，也就是 $\psi^q$ 的像。由推论 18.2，拉回模 $q$ 有左逆，从而将这个等式读回。只有整数单射通常不够：如 $\mathbb Z\xrightarrow{\cdot q}\mathbb Z$ 单射，模 $q$ 后却是零映射。这里真正额外用到的是拉回有加法左逆。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1 解答。** 第二、第三幂和分别是 $c_1^2-2c_2$ 和 $c_1^3-3c_1c_2+3c_3$。除以 $2!$ 和 $3!$，得到 $\operatorname{ch}_2(E)=(c_1^2-2c_2)/2$，$\operatorname{ch}_3(E)=(c_1^3-3c_1c_2+3c_3)/6$。对给定两条线，形式根为 $a,-a$，所以 $e^a+e^{-a}$ 展开到普通次数六为 $2+a^2$；普通二次和六次的分量一正一负抵消。也可用 $c_1=0,c_2=-a^2,c_3=0$ 直接得到该式。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2 解答。** 由 $u^4=0$ 及乘法性，
+$$
+\operatorname{ch}(x)=u-\tfrac12u^2+\tfrac16u^3,\qquad
+\operatorname{ch}(x^2)=u^2-u^3,\qquad
+\operatorname{ch}(x^3)=u^3 .
+$$
+因此先补 $\tfrac12 x^2$ 去掉二次误差，再补 $\tfrac13 x^3$ 去掉剩下的三次误差。唯一的原像为 $w=x+\tfrac12x^2+\tfrac13x^3$，唯一性由 (19.1) 给出。这一类只有普通二次的非零分量，故 $\psi^m(w)=mw$。该坐标正是将 $-\log(1-x)$ 截至 $x^3$ 的多项式。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3 解答。** 因 $H^{2j}(S^{2r};\mathbb Z)=0$ 对 $0<j<r$ 成立，故前 $r-1$ 个正次 Chern 类都为零。Newton 恒等式给第 $r$ 幂和为 $(-1)^{r-1}r c_r$，即 $\operatorname{ch}_r(E)=(-1)^{r-1}c_r(E)/(r-1)!$。在球面上，Bott 外积生成约化 K 群的整格，且由 (19.2) 其特征标就是整数上同调的生成元，不只是某个有理非零倍数。故 $\operatorname{ch}_r(E)$ 是该生成元的整数倍，得到整除性。反过来取任意整数倍的 Bott 类，令其特征标为预期的带符号整数倍。它原可写为 $[E]-[F]$；给 $F$ 加一个补丛 $F'$ 使 $F\oplus F'$ 平凡，就把它写成 $[E\oplus F']-[\underline{\mathbb C}^N]$。于是实际丛 $E\oplus F'$ 的顶次特征标等于该整数倍，按前式实现想要的 $c_r$。这里只声称某个足够大的秩可行。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4 解答。** 对 $a x+b x^2$，等式 $\psi^2(a x+b x^2)=2(a x+b x^2)$ 的唯一约束是 $-a+4b=2b$，即 $a=2b$；因此特征值二的整子群是 $\mathbb Z(2x+x^2)$。特征值四的条件从 $x$ 的系数给 $2a=4a$，所以是 $\mathbb Z x^2$。这两子群之和恰由 $x$ 系数为偶数的类组成（$x^2$ 系数可任取），指数为二。所有整数特征向量都在该和内，所以不可能组成整个整格的基；在有理格中则可除以二。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5 解答。** 二球面的约化偶次群由 $\beta$ 生成，奇次群为零。次数 $d$ 的自映射在 $\widetilde K^0(S^2)$ 上乘 $d$：它在普通二次上同调上乘 $d$，而球面上的整格经特征标单射。故余纤维长正合列在有关位置是
+$$
+0\longrightarrow\widetilde K^0(M)\longrightarrow
+\mathbb Z\xrightarrow{\cdot d}\mathbb Z
+\longrightarrow\widetilde K^1(M)\longrightarrow0 .
+$$
+于是 $\widetilde K^0(M)=0$，$\widetilde K^1(M)=\mathbb Z/d$。有理普通胞腔上同调在这两胞腔之间的微分也是乘 $d$，此时为同构，故约化有理上同调在两种奇偶次都为零；两个约化特征标都是零群之间的同构。绝对 $K^0(M)$ 另有由单位产生的 $\mathbb Z$（到基点的限制由平凡丛截开），对应 $H^0(M;\mathbb Q)$，因此绝对偶次特征标并不是零映射。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解答。** 从偶部的 $1$ 出发，外乘给 $\overline a e_1^\vee+\overline b e_2^\vee$；从 $e_1^\vee\wedge e_2^\vee$ 出发，内乘给 $a e_2^\vee-b e_1^\vee$。故所求矩阵和它的伴随为
+$$
+A=\begin{pmatrix}\overline a&-b\\ \overline b&a\end{pmatrix},
+\qquad
+A^*=\begin{pmatrix}a&b\\-\overline b&\overline a\end{pmatrix}.
+$$
+矩阵相乘，两条对角元都是 $|a|^2+|b|^2$，非对角项如 $-ab+ba$ 相消。奇到偶就是 $A^*$，单位球面上它恰给出逆。零向量处 $A=0$，所以这里用的是相对类，不是圆盘内部处处有同构。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解答。** 令 $R=\mathbb Z[x]/(x^{m+1})$，其中 $x=1-[\gamma]$。平凡丛的外幂交替和是 $(1-1)^r=0$，且底空间 $K^1=0$。于是 (20.6) 在偶次给投影拉回的环同构 $R\cong K^0(S(E))$；奇次则由连接映射 $\partial_E$ 同构到整个乘法的核 $R$，因为那份乘法是零。后一组同构只陈述加法，故 $K^1(S(E))\cong\mathbb Z^{m+1}$。两个答案不是都由投影拉回得到；底的奇次群甚至是零。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解答。** $e=(1-[\gamma^\vee])^2$，乘以单位 $[\gamma]^2$ 后得到 $([\gamma]-1)^2=x^2$。在 $R=\mathbb Z[x]/(x^3)$ 中，商为 $\mathbb Z[x]/(x^2)$，由投影拉回给出 $K^0$ 的环。乘 $x^2$ 将 $a+bx+cx^2$ 送到 $a x^2$，这是零当且仅当 $a=0$；所以 $\partial_E$ 识别的核是 $(x)=\mathbb Zx\oplus\mathbb Zx^2$，也就是 $K^1$。不能把核说成只由 $x^2$ 生成，因为 $x$ 本身已与 $x^2$ 相乘为零。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解答。** 在 $R=\mathbb Z[x]/(x^4)$ 中，$e$ 乘上单位 $[\gamma]^5$ 后等于
+$$
+\bigl((1-x)^2-1\bigr)\bigl((1-x)^3-1\bigr)=6x^2-9x^3.
+$$
+该元素生成的理想是由 $6x^2-9x^3$ 和 $6x^3$ 张成的整数子群，因为再乘 $x$ 的两次方已为零。对基 $(x^2,x^3)$，两列关系形成矩阵 $\begin{pmatrix}6&0\\-9&6\end{pmatrix}$。把第一行加到第二行，接着交换两行并把新第一行的两倍加到第二行，得到 $\begin{pmatrix}-3&6\\0&12\end{pmatrix}$。再把第一列的两倍加到第二列并调整首行符号，化为 $\operatorname{diag}(3,12)$。所以
+$$
+K^0(S(E))\cong\mathbb Z^2\oplus\mathbb Z/3\oplus\mathbb Z/12
+$$
+作为加法群。两个旧对角的 6 并不单独给出不变因子，非对角的 $-9$ 也参与整数消元。若 $a+bx+cx^2+dx^3$ 被 $6x^2-9x^3$ 杀掉，先比较 $x^2$ 次得 $6a=0$，再比较 $x^3$ 次得 $6b=0$。故核为 $\mathbb Zx^2\oplus\mathbb Zx^3$，给出 $K^1$。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解答。** 底空间的两个群为 $K^0(S^1)=\mathbb Z$、$K^1(S^1)=\mathbb Z$；前者由秩给出，后者悬挂为约化二球面的 K 群。平凡线的 Euler 类为零，故 (20.6) 在每个奇偶次都给
+$$
+0\longrightarrow\mathbb Z\longrightarrow K^i(S(E))
+\longrightarrow\mathbb Z\longrightarrow0 .
+$$
+取右端生成元的一次提升，就给加法分裂，所以两个群各是 $\mathbb Z^2$。底的奇次群不为零；尤其偶次群在投影拉回的那一份 $\mathbb Z$ 之外，还从 $\partial_E$ 到 $K^1(S^1)$ 读出另一个方向。这正是直接套 (20.7) 会漏掉的项。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解答。** $P_E(u)=(u-1)^r$，取 $y=1-t$ 后，(21.2) 给
+$$
+K^*(X\times\mathbf{CP}^{r-1})\simeq K^*(X)[y]/(y^r).
+$$
+这里 $y$ 是偶次，基是 $1,y,\ldots,y^{r-1}$；系数按底空间自己的分次乘法相乘，幂次至少 $r$ 的项舍去。因此奇次为各 $K^1(X)y^j$ 的直和，$0\le j<r$。模基结论没有要求底空间偶次自由或奇次消失。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解答。** 把系数写在总空间上，(21.3) 给
+$$
+u^2-[\pi^*E]u+[\pi^*\det E]
+=(u-t)(u-[Q]).
+$$
+比系数得 $[Q]=[\pi^*E]-t$、$t[Q]=[\pi^*\det E]$。由于行列式线类是单位，
+$$
+t^{-1}=\bigl([\pi^*E]-t\bigr)[\pi^*\det E]^{-1}.
+$$
+所以逆元已在线性基展开内；加入它作独立变量只会引入一个冗余生成元及其关系。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解答。** 在 $\mathbb Z[x]/(x^3)$ 中，两根为
+$$
+1-(1-x)^2=2x-x^2,\qquad 1-(1-x)^5=5x-10x^2 .
+$$
+它们的和是 $7x-11x^2$，积模 $x^3$ 恰是 $10x^2$。故
+$$
+K^0(\mathbf P(E))=\mathbb Z[x,y]/(x^3,\ y^2-(7x-11x^2)y+10x^2).
+$$
+首一关系把任何类唯一约到两行，因此偶次加法基是 $1,x,x^2,y,xy,x^2y$。模基的奇次版本中，所有系数来自 $K^1(\mathbf{CP}^2)=0$，所以 $K^1(\mathbf P(E))=0$。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解答。** 将 $R_3$ 的生成元送到 $R_1$ 中的 $x,y+x$，因 $(y+x)^2=y^2+2xy=3xy$ 而 $x(y+x)=xy$，满足原关系。从 $R_1$ 向 $R_3$ 反送 $x,y-x$，同样满足关系，两代换互为逆。与 $R_0$ 比较时，抽象环本身给出幂零根 $I$ 与子群 $2I^2$，无需固定生成元。$R_0$ 中所有 $I$ 元平方都在 $2I^2$；$R_3$ 中 $y^2=3xy$ 不在这个子群，因为 $I^2$ 是由 $xy$ 生成的无限循环群。因此不存在环同构。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解答。** 每条 $\ell\subset E_x$ 送到 $\ell\otimes L_x\subset E_x\otimes L_x$，沿底保持纤维；在局部平凡化这是同一个射影空间内的恒等映射。张量 $L^\vee$ 给其连续逆。新重言线拉回后就是 $T\otimes\pi^*L$，故新重言线类为 $t\,\pi^*[L]$。外幂满足 $\bigwedge^j(E\otimes L)\simeq(\bigwedge^j E)\otimes L^{\otimes j}$，代入 (21.1) 后，每一项含 $[L]^j[L]^{r-j}=[L]^r$，证毕。由于线丛类是单位，这个变量替换准确地对应同一个射影丛的两份环表示。
+
+</div>
+
+## 第二十二章
+
+[返回章末习题](22_equivariant_bundles_orbits_and_weight_restriction.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 原来的表示类为 $z^2+z^{-1}$。模三时，$2$ 和 $-1$ 都给余数 $2$，所以只出现权 $2$，重数为二；模二时，两者分别给余数 $0,1$，故平凡角色和非平凡角色各一次。实际维数都是二，限制并不会丢掉维数，只会合并不同方向上的角色。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 权 $-1$ 模三为 $2$，而 $4$ 与 $7$ 都模三为 $1$。因此限制为 $z^2+(2-1)z=z^2+z$；以余数 $0,1,2$ 排列的系数是 $0,1,1$。计算前的 $-z^7$ 是虚表示，即在 Grothendieck 环里作形式差；一个单独的实际表示的权重数才要求非负。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 取 $(u,v)\mapsto(u,u v)$，其中第一个 $u$ 为底点，$v$ 为纤维向量。$u$ 在圆上不为零，故逆为乘 $u^{-1}$。若先施加 $t$ 再映射，纤维结果为 $(t^\ell u)t^k v=t^{k+\ell}u v$，这与先映射再对目标施加作用的结果一致。其底点仍为 $t^\ell u$，所以确为等变丛同构。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 在边界上由练习 22.3 取 $k=0$，乘底点 $u$ 给所求同构。到盘心 $u=0$ 时这张映射本身不可逆。并且不存在别的等变延伸同构：盘心是固定点，任何等变丛同构限制到该纤维必为从平凡表示到权 $\ell$ 表示的同构，而 $\ell\ge1$，两个圆周角色不同，无法同构。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 平均一个联络使之 $G$-不变。对给定 $(x,s)$，从 $(x,0)$ 沿竖直线移运到 $(x,s)$，得到该点所在纤维与初始纤维的同构；把所有点的这类移运拼起就得到从零端拉回丛到原丛的光滑等变同构。唯一用到的路径是每点预先指定的竖直线，无须比较在 $X$ 里绕行的路径，因此不要求在 $X$ 方向上平坦。
+
+</div>
+
+## 第二十三章
+
+[返回章末习题](23_equivariant_projective_line_two_fixed_points_and_localization.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 模 $z^2-1$ 时，第一对变成 $(2,2z)$；$1,z$ 是剩余表示环的两个独立权，所以不一致。第二对变成 $(z+1,1+z)$，一致。原两坐标的差为 $1+z^3-z-z^2=(z-1)(z^2-1)$，故该对对应 $z+z^2+(z-1)(L-1)=1+z^2+(z-1)L$。在 $L$ 分别取 $1,z^2$ 处代入可恢复两端。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 固定点对 $(1,0)$ 的差为 $-1$。它不可能属于 $(z^\ell-1)$，例如代入 $z=1$ 前者仍为 $-1$，后者的任何倍数都变成零。倒置 $1-z^\ell$ 后，可取
+$$
+P_0'=\frac{L-z^\ell}{1-z^\ell}.
+$$
+两端代入 $L=1$ 和 $L=z^\ell$，分别得到 $1,0$。定位后限制是环同构，故这个像为幂等元的类也确实幂等。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** $L$ 为线丛类，故负幂也定义良好。$L^m$ 在两端的值是 $(1,z^{m\ell})$，由限制单射得
+$$
+h_m=\frac{z^{m\ell}-1}{z^\ell-1}.
+$$
+当 $m>0$，它为 $1+z^\ell+\cdots+z^{(m-1)\ell}$；当 $m=0$ 时为零；当 $m<0$，为 $-\sum_{j=1}^{-m}z^{-j\ell}$。例如 $h_{-2}=-z^{-\ell}-z^{-2\ell}$。代入 $z=1$ 即为 $m$，故忘却后正好得到 $L^m=1+m(L-1)$，符合 $(L-1)^2=0$ 的普通环关系。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 在赤道，两坐标均非零，一个群元固定该射影点，当且仅当两个坐标同时乘同一标量。因此稳定子是对角 $T\subset T^2$，限制将 $z_0,z_1$ 都送到它的同一个坐标角色。商 $T^2/T$ 仍是赤道圆周，可用两盘和引理 23.1 完全相同的拼接证明，所以两端一致条件为差属于 $(z_1-z_0)$；这也直接由在 Laurent 多项式环里代入 $z_1=z_0$ 得到。重言子线的两端权为 $z_0,z_1$，故关系为 $(L-z_0)(L-z_1)=0$；每个一致对可由常数对和 $L-z_0$ 张成，且差除以 $z_1-z_0$ 后系数唯一，故没有别的关系。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** $L$ 和 $1$ 各在两个固定点有一维纤维，因此秩对都是 $(1,1)$。忘却作用后，它们分别是普通重言子线与普通平凡线。在 $K^0(\mathbf P^1)$ 中，$L-1$ 是非零的约化生成元，亦可用它的行列式（重言子线有非零第一 Chern 类）区分两者。固定点秩忘掉了权与拼接如何配合，而普通底空间的整条线丛仍带有这项几何信息。
+
+</div>

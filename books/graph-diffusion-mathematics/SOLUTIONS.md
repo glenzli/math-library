@@ -849,3 +849,343 @@ $$
 这里分子按谱范数至多为 $(1-\lambda_D)^t\|\mathbf1_D\|_{2,\pi}^2$，所以额外的点初值系数已消失。若尝试数是 $N_s\sim\mathrm{Poisson}(\beta s)$，条件在 $N_s=t$ 下使用这个界，再对时钟平均得到 $\mathbb E(1-\lambda_D)^{N_s}=e^{-\beta\lambda_D s}$（零次乘子取一）。对 $s\in[0,\infty)$ 积分，连续出界时间的均值至多 $1/(\beta\lambda_D)$。
 
 </div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解答。** $L_{II}=(5)$，$L_{BB}=\operatorname{diag}(2,3)$，$L_{BI}=(-2,-3)^\top$。式 (13.1) 给
+$$
+S_B=\frac65\begin{pmatrix}1&-1\\-1&1\end{pmatrix}.
+$$
+单位电位差推动 $6/5$ 的电流，电阻为 $5/6$，恰等于串联的 $1/2+1/3$。若删去中点而不加响应，得到的电导会是零，这不是串联装置的稳态。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解答。** 内部电位为 $(1\cdot1+2\cdot0+3\cdot0)/6=1/6$。在原图，三个边界流量分别为 $1(1-1/6)=5/6$、$2(0-1/6)=-1/3$、$3(0-1/6)=-1/2$。缩减图上，$a$ 连着 $b,c$ 的两条边在单位差下各送出 $1/3,1/2$；$b,c$ 间没有温差，因此对应电流为零。三处流量与原图一致，加起来也为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解答。** 一端子的响应矩阵为 $(0)$。例如从 $S_B\boldsymbol1_B=0$ 就能看出，或者给唯一端子固定读数后，所有内点在稳态等于这个读数，没有维持稳态所需的净电流。原装置的内部仍能在非平衡初态发生热交换；一端子的静态响应并没有声称瞬态交换消失。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解答。** 消掉 $x$ 后，$a,y$ 之间得到串联电导 $1\cdot1/(1+1)=1/2$，而 $y,b$ 为 $1$。再消掉 $y$ 得 $(1/2)\cdot1/(1/2+1)=1/3$。在原链中以 $u(a)=1,u(b)=0$，稳态沿边的温差都相等，故 $u(x)=2/3,u(y)=1/3$，从 $a$ 送出的电流为 $1/3$，给同一电导。两种算法没有额外固定中间点的温度，所以同一个能量最小问题可以拆两次做。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解答。** 若给边 $\{x,y\}$ 增加 $\eta\ge0$ 的电导，每个允许延拓 $v$ 的能量都上升 $\eta(v_x-v_y)^2\ge0$，故最小值也不下降。由式 (13.2)，这个最小值就是 $g^\top S_Bg$。若星图的端子电导原为 $1,2,3$，只将第三条增至 $6$，新图的 $ab$ 电导反而从 $2/6$ 降为 $2/9$；其它边与内部解同时改变，所以二次型半正定序并不逐边比较系数。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** 从任一端点先去 $o$，再以概率 $2/5,3/5$ 去 $a,b$。故 $Q$ 的两行都是 $(2/5,3/5)$，同一向量就是平稳律。每段恰好两步。用 $D_B=\operatorname{diag}(2,3)$，矩阵 $I_B-Q$ 的行分别为 $(3/5,-3/5)$、$(-2/5,2/5)$，左乘 $D_B$ 得 $(6/5)\left(\begin{smallmatrix}1&-1\\-1&1\end{smallmatrix}\right)$，正是第十三章的缩减表。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** 所有端子先到同一个中心，再以概率 $(1/6,1/3,1/2)$ 选下一端。故 $Q$ 的三行都等于这组概率，$\pi^B$ 也等于它。原图总度为 $12$，中心度为 $6$，原边界总度也为 $6$，所以 $\pi(o)=\pi(B)=1/2$。式 (14.2) 用 $f=\mathbf1_{\{o\}}$ 给平均访问数 $1$，与每段恰经过一次中心的路径结构相符。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** 从 $a$ 直接走到 $b$，所以 $\ell(a)=1$。从 $b$ 一半概率下一步到 $a$ 就结束，一半概率去 $c$ 再回 $b$，共两步，故 $\ell(b)=3/2$。平稳律为 $(1/4,1/2,1/4)$，所以 $\pi(B)=3/4$、$\pi^B=(1/3,2/3)$。加权段长为 $1/3+(2/3)(3/2)=4/3=1/\pi(B)$。两个端点的段长各自并不等于这个平稳混合值。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** 不等待时，迹链每步以 $1/4$ 到异端，所以所需步数均值为 $4$，原平均为 $16$。改为惰性后，从当前端子可能第一步原地留下，从而形成一条立即返回同一端的记录。只有概率 $1/2$ 真正出发；条件于真正出发，内部停留不改变先碰哪一个端子。所以一步迹转移到异端的概率降为 $1/8$，平均记录步数增至 $8$。把原游走的每步前插入均值为二的独立几何尝试时间，原平均击中时间变为 $32$。虽然最终会击中异端的概率仍为一，一段旅程内做到的概率和总等待时间已经改变。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** 唯一能记录的顶点就是 $b$，因而 $Q=(1)$，这不代表原图没有内部旅程。起点按 $\pi^B$ 就是固定从 $b$ 出发，用式 (14.2) 分别取 $f\equiv1$ 和 $f=\mathbf1_{\{x\}}$，得到平均原步长 $1/\pi_b$，以及对任意内点 $x$ 的平均访问数 $\pi_x/\pi_b$。这正是没有记在端子序列里、却实际经过的时间和位置。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 可逆平衡 $\pi_0a=\pi_1b$ 及总和一给 $\pi=(b/(a+b),a/(a+b))$，边导通率为 $ab/(a+b)$。生成元在常函数上为零；对零均值 $g$，有 $bg_0+ag_1=0$，故 $Lg=-(a+b)g$。因此谱隙为 $a+b$，且 $P_tg=e^{-(a+b)t}g$。这给出对数 Sobolev 常数的上界 $\alpha\le(a+b)/2$，但不能仅由特征值知道是否取等，因为 $\operatorname{Ent}_\pi(g^2)$ 对远离平衡的 $g$ 并非方差。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 由于 $\pi f=1$，
+$$
+\operatorname{Ent}_\pi(f)
+=\tfrac13[(1+s)\log(1+s)+(1-s)\log(1-s)].
+$$
+每条无向边导通率为 $r/3$，两条边各有密度差 $s$，所以
+$$
+\mathcal E(f,\log f)=\tfrac r3 s[\log(1+s)-\log(1-s)].
+$$
+当 $s\downarrow0$，熵为 $s^2/3+O(s^4)$，耗散为 $2rs^2/3+O(s^4)$，比值趋于 $2r$。三点路径的三个生成元特征值是 $0,-r,-3r$，其中 $(1,0,-1)$ 是 $-r$ 方向。于是这个小偏差正好给 $\rho\le2\lambda=2r$，但极限本身并不证明 $\rho$ 达到上界。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 用正文的 $P_t=e^{-\beta t}\sum_k(\beta t)^kR^k/k!$。若 $k<\ell$，从 $i$ 出发即使每一步都沿边移动，也到不了 $j$，故 $R^k(i,j)=0$。若 $k=\ell$，可行轨道不能原地停（否则真正跳步更少），且都沿最短路径。于是
+$$
+C_{ij}=\frac1{\ell!}\sum_{i=i_0,i_1,\ldots,i_\ell=j\text{ 为最短路径}}
+q_{i_0 i_1}\cdots q_{i_{\ell-1}i_\ell}.
+$$
+这里 $R$ 的每次真跳率因子是 $q/\beta$，与级数中的 $\beta^\ell$ 抵消。更长项的总贡献为 $O(t^{\ell+1})$，乘 $e^{-\beta t}=1+O(t)$ 不改变首项。至少有一条正率最短路径，所以 $C_{ij}>0$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 生成元变成 $cL$，可逆概率 $\pi$ 不变，所有 Dirichlet 形式值乘 $c$。三个比值的分母（方差及两个熵）均不变，所以新常数为 $c\lambda,c\alpha,c\rho$。热核为 $e^{t(cL)}=P_{ct}$。同一张图与同一初值若要求到达给定的混合阈值，把每条边时钟快 $c$ 倍，到达时刻便缩为原来的 $1/c$；边是否存在并未改变。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 非常数方向的衰减为 $e^{-2rt}$，故时刻 $t$ 的熵为 $H(e^{-2rt}s)$。由 $H'(s)=\tfrac12\log((1+s)/(1-s))$ 的幂级数并用 $H(0)=0$，
+$$
+H(s)=\sum_{k\ge1}\frac{s^{2k}}{(2k-1)(2k)}\qquad(0\le s<1).
+$$
+在 $t>0$ 时，第一项恰乘 $e^{-4rt}$，每个 $k\ge2$ 项则乘更小的 $e^{-4krt}$；且 $s>0$，这些项非零，故得到严格不等式。令 $s\downarrow0$ 时第一项占主导，即 $H(e^{-2rt}s)/(e^{-4rt}H(s))\to1$。所以每个固定的非平凡偏差都可以更快下降，但不存在对所有细小偏差都统一更大的指数。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 令 $b\downarrow a>0$。分子 $(b^{p-1}-a^{p-1})(b-a)$ 的主项为 $(p-1)a^{p-2}(b-a)^2$；分母 $(b^{p/2}-a^{p/2})^2$ 的主项为 $(p^2/4)a^{p-2}(b-a)^2$。比值趋于 $4(p-1)/p^2$，故不能统一增大。若 $p=2$，两边都为 $(b-a)^2$，任意两点取等。若 $p\ne2$，原 Cauchy–Schwarz 中 $s^{p/2-1}$ 在任意正长度区间上不恒定，故对于 $0<a<b$ 不取等。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 在 $a,b$ 非零处写 $\log(ab)=\log a+\log b$，结合 $0\log0=0$ 及 $\mathbb E_{\pi\otimes\mu}h=(\pi a)(\mu b)$，得到
+$$
+\operatorname{Ent}_{\pi\otimes\mu}(ab)
+=(\mu b)\operatorname{Ent}_\pi(a)+(\pi a)\operatorname{Ent}_\mu(b).
+$$
+(16.4) 的每个切片用熵的同次性，正好给这两个加项，所以取等。若某个因子恒零也显然成立。一般 $h$ 不必分离：例如两个均匀两点概率与 $h(x,y)=2\mathbf1_{\{x=y\}}$，乘积熵是 $\log 2$，而每行与每列的熵都是 $\log 2$，右侧为 $2\log 2$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 第 $i$ 个两点链的 $\alpha_i=r_i$，故张量化给 $\alpha_\times=\min_i r_i$。对坐标集 $A$，函数 $\chi_A(x)=\prod_{i\in A}x_i$ 是生成元特征函数，特征值 $-2\sum_{i\in A}r_i$：只有翻转 $A$ 内坐标时符号改变。所有这些函数组成均匀乘积下的一组正交基，所以 $\lambda_\times=2\min_i r_i$。由 $4\alpha_\times\le\rho_\times\le2\lambda_\times$，知 $\rho_\times=4\min_i r_i$。只观察一个最慢坐标已能达到三者的上界；其他坐标再快也补偿不了它。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 对均匀符号 $x_1$，$\|1+\varepsilon x_1\|_p=1+\tfrac12(p-1)\varepsilon^2+O(\varepsilon^4)$。在热核下，$\varepsilon x_1$ 变成 $\varepsilon e^{-2rt}x_1$；所以 $\|P_t(1+\varepsilon x_1)\|_q$ 的二阶增量系数为 $\tfrac12(q-1)e^{-4rt}$。若所述范数不等式对所有小 $\varepsilon$ 成立，比较系数就给 $(q-1)e^{-4rt}\le p-1$。因此 (16.1) 的指数曲线在此乘积图上达到了所有函数同时成立时的最大允许目标指数。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 唯一非零点的概率为 $2^{-d}$，故 $\|f\|_2=1$。单个坐标保持起始符号的概率为 $p_t=(1+e^{-2rt})/2$，并且各坐标独立。于均匀起点平均后，
+$$
+\|P_t f\|_4^4
+=2^{2d}\left(\frac{p_t^4+(1-p_t)^4}{2}\right)^d .
+$$
+在所给时刻 $e^{-2rt}=1/\sqrt3$，算得 $p_t^4+(1-p_t)^4=(1+6/3+1/9)/8=7/18$，故四次方为 $(7/9)^d<1$。归一常函数正好取等；上一题的小偏差使不等式在二阶上接近取等并迫使目标指数不能再高。这个非常集中的例子反而有严格改善，不能拿它单独判定通用时间门槛。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**习题 17.1 解。** 均匀分布下 $R^*=R^{-1}$，故 $P^*=(1-\varepsilon)I+\varepsilon R^{-1}$。相乘给
+$$
+ P^*P=((1-\varepsilon)^2+\varepsilon^2)I+
+                  \varepsilon(1-\varepsilon)(R+R^{-1}).
+$$
+在三点环上，$I+R+R^{-1}$ 把每个状态读数换成三点的和；它在 $H_0$ 上为零。于是 $P^*P$ 在这个二维空间上就是 $[1-3\varepsilon(1-\varepsilon)]I$，两个特征值相同，均严格小于一。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**习题 17.2 解。** 在均匀平稳律下，当前 $(x,y)$ 的前一状态为 $(Z,x)$，$Z$ 公平独立。因此 $P^*x=0,\ P^*y=x,\ P^*(xy)=0$。正向是 $Px=y,\ Py=P(xy)=0$；于是 $P^*P$ 在 $H_0$ 上投影到 $x$ 轴，$PP^*$ 投影到 $y$ 轴。两者的非平凡谱都为 $(1,0,0)$，但保存的方向不同。若计入常数方向，两者还各有一个特征值一。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**习题 17.3 解。** $k<m$ 时，函数 $f(x_1,\ldots,x_m)=x_1$ 零均值、范数为一，且 $P^kf=x_{k+1}$ 也范数为一，配合压缩性得 $q_k=1$。当 $k\ge m$，所有当前位都是新给的独立均匀位，故 $P^kf=0$ 对 $H_0$ 成立、$q_k=0$。从固定初态出发，第 $k\le m$ 步只有最后 $k$ 位随机，分布均匀落在 $2^k$ 个指定状态上。它与全体 $2^m$ 个状态的均匀分布的总变差为 $1-2^{k-m}$，超过 $m$ 步后则为零。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**习题 17.4 解。** 对任意测试函数 $f$，令 $g_t=\nu_t/\pi-1$，则 $\langle g_{t+1},f\rangle_\pi=\langle g_t,Pf\rangle_\pi$，因为从 $\nu_t$ 推进一步给 $\nu_{t+1}$，而平稳项 $\pi$ 不变。故 $g_{t+1}=P^*g_t$，并有 $g_t\in H_0$。$H_0$ 上 $(P^*)^k$ 的范数等于 $P^k$ 的范数 $q_k$，所以同样的块分解给 $\|g_t\|_\pi\le q_k^{\lfloor t/k\rfloor}\|g_0\|_\pi$。最后
+$$
+ \|\nu_t-\pi\|_{\rm TV}=\tfrac12\sum_x\pi(x)|g_t(x)|
+ \le\tfrac12 q_k^{\lfloor t/k\rfloor}\|g_0\|_\pi
+$$
+由 Cauchy–Schwarz 得到。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**习题 17.5 解。** $S=a[(R+R^{-1})/2-I]$，由三点环的和算子关系，它在 $H_0$ 上等于 $-3a I/2$。因此每个仍在 $H_0$ 的轨道都满足 $\frac d{dt}\|T_t f\|_\pi^2=-3a\|T_t f\|_\pi^2$，没有不等式松弛。解此一阶方程，得到 $\|T_t f\|_\pi=e^{-3at/2}\|f\|_\pi$，正是命题 17.3 的界。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**习题 18.1 解。** 因 $f=(H-A)u$ 且 $\langle u,Au\rangle_\pi=0$，有 $\langle f,u\rangle_\pi=\langle u,H u\rangle_\pi$。写 $E=\langle u,Hu\rangle_\pi$，则
+$$
+ E=\langle H^{1/2}u,H^{-1/2}f\rangle_\pi
+ \le\sqrt{E}\,\sqrt{\langle f,H^{-1}f\rangle_\pi}.
+$$
+若 $E=0$ 则 $u=f=0$，不等式显然；否则除以 $\sqrt E$ 并平方，乘二即得所求。对非零 $f$，取等需两个向量正比 $H^{1/2}u=tH^{-1/2}f$，其中 $t>0$。代入 $E=\langle f,u\rangle_\pi$ 得 $t^2=t$，故 $t=1$、$u=H^{-1}f$，这与 $AH^{-1}f=0$ 等价。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**习题 18.2 解。** 模态角为 $\pi/2$，$\|f\|_\pi^2=1/2$；正向速率二、反向零给 $\alpha=2,\omega=2$。所以 $C_f(t)=\tfrac12 e^{-2t}\cos(2t)$，其两倍积分为 $2/(2^2+2^2)=1/4$。对应可逆链的两个速率为一，$\alpha=2$ 不变但 $\omega=0$，故相关函数为 $\tfrac12 e^{-2t}$，渐近方差为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**习题 18.3 解。** 在偶数环上，$Rf=R^{-1}f=-f$。因此 $A=(a-b)(R-R^{-1})/2$ 在 $f$ 上为零，且 $Hf=2(a+b)f$，所以 $AH^{-1}f=0$。定理的等号条件给 $\sigma_L^2=\sigma_S^2=1/(a+b)$（$\|f\|_\pi=1$）。正反两个邻点在这项读数下都一样，改变流向不会给它增加旋转相位；若连总跳转率 $a+b$ 也改变，方差则会按所算公式改变。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**习题 18.4 解。** 将 $A$ 换成 $\eta A$ 后，归一化反自伴矩阵是 $\eta K$，故
+$$
+ \sigma_{L_\eta}^2(f)=2\langle g,(I+\eta^2K^*K)^{-1}g\rangle_\pi .
+$$
+若 $K^*K$ 的特征值为 $\kappa_j\ge0$，右边就是 $2\sum_j|g_j|^2/(1+\eta^2\kappa_j)$，显然只看 $\eta^2$，并随 $|\eta|$ 非增。合法的两种反向参数互为平稳倒放，因为 $L_\eta^*=L_{-\eta}$；但将 $|\eta|$ 任意增大可以让非对角条目为负，届时即使矩阵公式尚可计算，也不再有相应的跳转过程。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**习题 18.5 解。** 由两个积分表达式相减，偏差由截去的尾项和有限窗权重损失组成，绝对值至多
+$$
+ 2\|f\|_\pi^2\left[\int_t^\infty e^{-\lambda s}\,ds
+       +\frac1t\int_0^t s e^{-\lambda s}\,ds\right].
+$$
+第一项是 $e^{-\lambda t}/\lambda$；第二项通过一次分部积分为 $[1-(1+\lambda t)e^{-\lambda t}]/(\lambda^2t)$。加起来得到 $(1-e^{-\lambda t})/(\lambda^2t)$，即所求。若相关函数改号，两部分可能相互抵消；此界没有假设相关始终非负。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+写 \(b=e^{-2t}\ge0\)。\(n=1\) 时 \(P(+1)=(1+b)/2\)，相应均匀概率为 \(1/2\)，故距离为 \(b/2\)。\(n=2\) 时 \((+,+)\) 的概率为 \((1+b)^2/4\)，两个不同号状态各为 \((1-b^2)/4\)，\((-,-)\) 为 \((1-b)^2/4\)。后三项均不超过 \(1/4\)，因此距离恰是 \((+,+)\) 上的正差，即 \((2b+b^2)/4\)。这两个小例都不需要取极限或近似。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+\(\chi_S\chi_T=\chi_{S\triangle T}\)，而在 \(\pi_n\) 下非空积中每个符号独立、均值为零，所以其平均为零；空积为一。这给出 \(2^n\) 个正交归一函数。展开 \(\prod_i(1+b x_i)\)，在 \(\chi_S\) 上的系数正是 \(b^{|S|}\)。减去常数项 \(1\) 后，由平方范数的正交和，
+\[
+ \mathbb E_{\pi_n}(R_{n,t}-1)^2=\sum_{S\ne\varnothing}b^{2|S|}
+        =(1+b^2)^n-1.
+\]
+也可以从 \(\mathcal L\chi_S=-2|S|\chi_S\) 直接看出这些系数的指数衰减。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+在 \(t=\tfrac14\log n+s\) 时，每位偏置 \(e^{-2s}/\sqrt n\to0\)。不过坐标和的均值相对其均匀标准差仍有 \(nb/\sqrt n=e^{-2s}\)，是非零的固定量，因此整个分布仍可在常数概率层面被区分。时间再加 \(\Delta\)，这个标准化均值乘 \(e^{-2\Delta}\)，剖面参数也按此变化。给定 \(\delta=2\Phi(1)-1\)，令 \(e^{-2s}/2=1\)，得 \(s=-\tfrac12\log2\)，所以 \(t_\mathrm{mix}^{(n)}(\delta)=\tfrac14\log n-\tfrac12\log2+o(1)\)。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+总速率一的生成元是原生成元除以 \(n\)，等同于每个位以速率 \(1/n\) 独立翻转（泊松时钟按选中的坐标分流也给这个结论）。由 Walsh 基，最小正衰减率为 \(2/n\)。其时刻 \(t\) 的分布对应原模型时刻 \(t/n\)，所以固定阈值下混合时刻为
+\[
+ \frac n4\log n-\frac n2\log\!\left(2\Phi^{-1}\!\left(\tfrac{1+\delta}{2}\right)\right)+o(n).
+\]
+谱隙倒数只是 \(n/2\)；还需知道偏置能在 \(n\) 个方向上累积，才知道多出的 \(\log n\) 以及窗口形状。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+其余 \(n-k\) 位原已独立均匀，之后仍是独立均匀，和前 \(k\) 位保持独立。若 \(Q\) 是这部分的共同分布，则
+\(\|P\otimes Q-\pi\otimes Q\|_{\rm TV}=\tfrac12\sum_{x,y}|P(x)-\pi(x)|Q(y)=\|P-\pi\|_{\rm TV}\)。
+于是距离就是 \(k\) 维坐标链的距离。若 \(k=\lfloor\sqrt n\rfloor\)，中心 \(\tfrac14\log k=\tfrac18\log n+o(1)\)；系数为 \(1/8\)，而不是全固定时的 \(1/4\)。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+有偏与均匀分布在这一位上的全变差等于 \(a/2\)，乘上其余坐标的共同分布不会改变距离。若硬用高斯剖面，则给
+\[
+ 2\Phi(a/2)-1=2\int_0^{a/2}\varphi(u)\,du
+   \le a/\sqrt{2\pi}<a/2 .
+\]
+实际距离更大。这一族满足 \(S_n\to a^2\)，但最大单坐标偏置始终为 \(a\)，没有趋零，故不满足临界定理的小偏置假设。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+第一批中心系数 \(1/(4c_1)=1/8\)，第二批系数 \(\gamma/(4c_2)=1/8\)，所以 \(t=(1/8)\log n+s\) 时 \(S_n(t)\to e^{-8s}+e^{-4s}\)。全变差极限是
+\(2\Phi(\sqrt{e^{-8s}+e^{-4s}}/2)-1\)。若指数换为 \(1/3\)，第二批中心系数变为 \(1/12<1/8\)，全体中心仍为 \((1/8)\log n\)，但窗口中第二批总偏置平方量降为 \(n^{-1/6}e^{-4s}(1+o(1))\)，消失。此时极限为 \(2\Phi(e^{-4s}/2)-1\)。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+把平方根密度按坐标因子相乘，再在 \(\pi_n\) 下独立取期望，得到
+\[
+ \mathcal A(P_n,\pi_n)
+  =\prod_i\frac{\sqrt{1+b_{n,i}}+\sqrt{1-b_{n,i}}}{2}.
+\]
+单因子对小 \(b\) 为 \(1-b^2/8+O(b^4)\)，因为奇次项相消。取对数求和，得
+\(\log\mathcal A=-S_n/8+O(S_n\max_i b_{n,i}^2)\)。因此极限为 \(e^{-\rho^2/8}\)。它与全变差同由总偏置控制，却不是同一个数值曲线。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+单个位相对均匀分布的熵为
+\[
+ d(b)=\frac{1+b}{2}\log(1+b)+\frac{1-b}{2}\log(1-b)
+     =\frac12 b^2+O(b^4).
+\]
+例如 \(d'(b)=\operatorname{artanh}(b)=b+O(b^3)\)，且 \(d(0)=0\)，积分得展开。乘积分布的对数密度是单坐标对数密度之和，期望线性给 \(D(P_n\Vert\pi_n)=\sum_i d(b_{n,i})=\frac12S_n+O(S_n\max_i b_{n,i}^2)\)，故趋于 \(\rho^2/2\)。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+取一个均匀符号 \(Y\)，令 \(x_i=Y\) 对 \(i=1,\ldots,n\)。每个边缘均匀，所以所有偏置为零，但联合分布只把概率各 \(1/2\) 放在全 \(+1\) 与全 \(-1\) 两个点。均匀乘积在这个二点集合上的概率为 \(2^{1-n}\)，其余点在相关分布下权为零。逐点的正差恰在二点集上，所以全变差为 \(1-2^{1-n}\to1\)。这说明独立性不能仅由边缘均匀取代。
+
+</div>

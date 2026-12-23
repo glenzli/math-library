@@ -18,6 +18,12 @@
 10. [从路径中点分解 Hankel 矩阵](10_hankel_moment_factors_and_orthogonal_polynomials.md)
 11. [有理函数的对角线不一定有理](11_rational_diagonals_and_formal_constant_terms.md)
 12. [递推有多项式系数时，生成函数满足什么](12_dfinite_series_and_polynomial_recurrences.md)
+13. [有限 q 二项式与矩形分拆](13_q_binomial_and_rectangular_partitions.md)
+14. [Jacobi 三重积与 Euler 五边形递推](14_jacobi_triple_product_and_pentagonal_recurrence.md)
+15. [不贴标签时，一捆树枝怎样合成一棵树](15_unlabelled_multisets_euler_transform_and_rooted_trees.md)
+16. [把根标在树心，怎样数出无根树](16_tree_dissymmetry_and_unrooted_enumeration.md)
+17. [无标号有根树的平方根从哪里出现](17_unlabelled_rooted_tree_dominant_square_root.md)
+18. [去掉根后，为什么不是把有根树数随手除以顶点数](18_unrooted_tree_cancellation_and_otter_asymptotics.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -26,3 +32,5 @@
 第九章用带权路径将形式连分式和转移矩阵联系起来，第十章在路径的切点分解 Hankel 矩阵，并反过来由非退化的矩恢复三项递推。讨论系数的渐近大小时，可与《解析组合学》并读。
 
 第十一章连接形式常数项、代数简单根和有理对角线；第十二章证明多项式系数递推等价于微分有限，并用三元对角线分辨代数与微分有限。
+
+第十五章从多重集和循环指标导出 Euler 变换及无标号有根树递推；第十六章用树心的去对称双射给出普通无根树公式，并与带标号的指数公式比较。

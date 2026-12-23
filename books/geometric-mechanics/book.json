@@ -69,6 +69,56 @@
       "title": "第十一章　转角只能在局部读出时，什么还能化为全局方程"
     },
     {
+      "id": "compact-regular-liouville-fibers-and-period-lattices",
+      "file": "12_compact_regular_liouville_fibers_and_period_lattices.md",
+      "title": "第十二章　守恒量的共同水平集何时是一张环面"
+    },
+    {
+      "id": "action-angle-coordinates-and-period-integrals",
+      "file": "13_action_angle_coordinates_and_period_integrals.md",
+      "title": "第十三章　绕一圈积出来的作用量怎样拉直运动"
+    },
+    {
+      "id": "adiabatic-action-and-fast-phase",
+      "file": "14_adiabatic_action_and_fast_phase.md",
+      "title": "第十四章　参数缓慢改变时，作用量为什么几乎不变"
+    },
+    {
+      "id": "pendulum-separatrix-period-and-action",
+      "file": "15_pendulum_separatrix_period_and_action.md",
+      "title": "第十五章　单摆接近分界轨道时，为什么周期发散"
+    },
+    {
+      "id": "jacobi-maupertuis-fixed-energy-geodesics",
+      "file": "16_jacobi_maupertuis_fixed_energy_geodesics.md",
+      "title": "第十六章　固定能量后，为什么能把受力轨道看成测地线"
+    },
+    {
+      "id": "jacobi-gaussian-curvature-and-fixed-energy-focusing",
+      "file": "17_jacobi_gaussian_curvature_and_fixed_energy_focusing.md",
+      "title": "第十七章　同一片平面，换能量后为什么有时聚焦、有时不聚焦"
+    },
+    {
+      "id": "magnetic-flows-and-global-twisted-dynamics",
+      "file": "18_magnetic_flows_and_global_twisted_dynamics.md",
+      "title": "第十八章　不改变速率的力，怎样只让轨迹转向"
+    },
+    {
+      "id": "fixed-energy-randers-maupertuis",
+      "file": "19_fixed_energy_randers_maupertuis.md",
+      "title": "第十九章　固定能量以后，为什么前后两程要用不同的尺"
+    },
+    {
+      "id": "surface-magnetic-jacobi-equation-and-focusing",
+      "title": "第二十章　两条附近的磁轨道，为什么不能只看它们的横向间距",
+      "file": "20_surface_magnetic_jacobi_equation_and_focusing.md"
+    },
+    {
+      "id": "constant-curvature-magnetic-circles-and-horocycles",
+      "title": "第二十一章　从球面小圆到双曲极限圆，恒定转向差在哪里",
+      "file": "21_constant_curvature_magnetic_circles_and_horocycles.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

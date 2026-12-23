@@ -94,6 +94,56 @@
       "title": "第十九章　矩阵分解的同伦忘掉哪些模映射"
     },
     {
+      "id": "truncated-polynomial-module-blocks-and-positive-ext-tor",
+      "file": "20_truncated_polynomial_module_blocks_and_positive_ext_tor.md",
+      "title": "第二十章　截断多项式模：从幂零链到正次 Ext 与 Tor"
+    },
+    {
+      "id": "yoneda-products-for-truncated-polynomial-modules",
+      "file": "21_yoneda_products_for_truncated_polynomial_modules.md",
+      "title": "第二十一章　两条扩张接起来：截断多项式模的 Yoneda 乘积"
+    },
+    {
+      "id": "hochschild-bar-resolution-and-yoneda-cup",
+      "file": "22_hochschild_bar_resolution_and_yoneda_cup.md",
+      "title": "第二十二章　Hochschild 上同调：双模分解与杯积"
+    },
+    {
+      "id": "polynomial-hochschild-cohomology-via-koszul",
+      "file": "23_polynomial_hochschild_cohomology_via_koszul.md",
+      "title": "第二十三章　多项式环的 Hochschild 上同调：沿对角线求解"
+    },
+    {
+      "id": "hochschild-homology-and-connes-operator",
+      "file": "24_hochschild_homology_and_connes_operator.md",
+      "title": "第二十四章　从 Hochschild 降边界到 Connes 升边界"
+    },
+    {
+      "id": "negative-periodic-cyclic-and-de-rham",
+      "file": "25_negative_periodic_cyclic_and_de_rham.md",
+      "title": "第二十五章　允许多少个 u：负循环、周期循环与 de Rham 形式"
+    },
+    {
+      "id": "tensor-algebra-hochschild-and-cyclic-words",
+      "file": "26_tensor_algebra_hochschild_and_cyclic_words.md",
+      "title": "第二十六章　自由结合代数的 Hochschild 同调：一条循环单词留下什么"
+    },
+    {
+      "id": "cyclic-norm-and-word-periodicity",
+      "file": "27_cyclic_norm_and_word_periodicity.md",
+      "title": "第二十七章　循环范数何时消失：词的重复次数与域的特征"
+    },
+    {
+      "id": "chevalley-eilenberg-resolution-and-pbw-filtration",
+      "file": "28_chevalley_eilenberg_resolution_and_pbw_filtration.md",
+      "title": "第二十八章　自由分解里的那一项李括号从哪里来"
+    },
+    {
+      "id": "lie-algebra-cohomology-products-and-coefficients",
+      "file": "29_lie_algebra_cohomology_products_and_coefficients.md",
+      "title": "第二十九章　李括号如何改变上同调的乘积和系数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md"
     }

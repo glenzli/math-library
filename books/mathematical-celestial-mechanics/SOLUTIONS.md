@@ -555,3 +555,349 @@ $$
 因此同一有限能量在 $\rho>0$ 内至多遇见一个正转向点。没有一对不同转向点，就没有能反复从一端走到另一端的径向周期。定理 8.1 需要 $h^2+\alpha>0$ 形成一个有最低值的有效势阱；这项前提恰在该边界失效。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解。** 由 $\mathbf r\times\mathbf v=(0,0,1)$，得 $\mathbf h=(0,0,1)$、$h=1$。能量 $E=(1/2)^2/2-1/2=-3/8$。再算 $\mathbf v\times\mathbf h=(1/2,0,0)$、$\mathbf n=(1,0,0)$，因此 $\mathbf e=(-1/2,0,0)$。当前 $\mathbf n$ 与 $\mathbf e$ 反向，对应 $\cos\nu=-1$；所以在远心点。半通径是 $1$，远心距离 $1/(1-1/2)=2$，近心距离 $1/(1+1/2)=2/3$。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解。** 速度圆的半径为 $\kappa/h$，圆心到原点的距离为 $\kappa e/h$，且 $0<e<1$，所以原点在圆内。速度模是圆上点到原点的距离；完整绕行时最大与最小距离分别是 $(\kappa/h)(1+e)$、$(\kappa/h)(1-e)$。两者乘积是 $(\kappa/h)^2(1-e^2)$。由命题 9.1 的 $e^2=1+2Eh^2/\kappa^2$，化为 $-2E>0$。较大的速度发生在 $\mathbf n$ 与 $\mathbf e$ 同向的近心点。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解。** 初始速度为零，守恒量 $h=0,E=-\kappa/r_0<0$。在任一个尚未碰撞的相连时间段上，$\mathbf r\times\mathbf v=0$，给 $\dot{\mathbf n}=0$，所以 $\mathbf n$ 固定；$\mathbf e=-\mathbf n$ 且 $e=1$。此轨道径向，半通径 $h^2/\kappa=0$，无法用 $\rho=h^2/\bigl(\kappa(1+e\cos\nu)\bigr)$ 做圆锥曲线分类。本例由负能量及纯径向加速度可见从初态往内落，而非一次通过后离去的非径向抛物线。命题 9.1 的模长等式在 $h=0$ 时不再用 $e$ 区分能量。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解。** $1+2\cos\nu>0$ 的当前最大角区间可取 $(-2\pi/3,2\pi/3)$，两端半径都趋于无穷。令 $J(x,y)=(-y,x)$。在入射端 $\mathbf n\to(-1/2,-\sqrt3/2)$，速度圆公式给
+$$
+\mathbf v_{\rm in}=(\kappa/h)(\sqrt3/2,3/2).
+$$
+在离去端 $\mathbf n\to(-1/2,\sqrt3/2)$，得 $\mathbf v_{\rm out}=(\kappa/h)(-\sqrt3/2,3/2)$。两模均为 $\sqrt3\,\kappa/h$，点积为 $(3/2)(\kappa/h)^2$，除以模的乘积得夹角余弦 $1/2$。所以夹角为 $\pi/3$。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解。** 在瞬时近心点 $\mathbf n=\mathbf e/e$，当前位置速度与 $\mathbf n$ 垂直（冻结的 Kepler 轨道在此半径取极小，而速度初值相同）。故命题 9.4 给 $\dot E=b\mathbf v\cdot\mathbf n=0$，且 $\dot{\mathbf h}=0$。同时 $\dot{\mathbf e}=-(bh/\kappa)J\mathbf n$，与 $\mathbf e$ 正交，所以 $\dot e=\mathbf e\cdot\dot{\mathbf e}/e=0$，但
+$$
+\frac{d}{dt}\left(\frac{\mathbf e}{e}\right)
+=-\frac{bh}{\kappa e}J\mathbf n.
+$$
+若 $b\ne0$，这个变化非零。能量和偏心率模只记录尺度与形状，不记录长轴的朝向。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 非零 $u$ 处，$\bar z=\bar u^2$、$\dot z=2u'/\bar u$，所以 $\operatorname{Im}(\bar z\dot z)=2\operatorname{Im}(\bar u u')$。后者对 $s$ 求导，结果是 $2\operatorname{Im}(|u'|^2+(E/2)|u|^2)=0$，因此在整个提升解上有定义且守恒。若更换全局平方根符号，则 $u,u'$ 同时变号，$u^2$ 和 $2u'/\bar u$ 均不变；因此不会改变物理解的速度与转向。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** $|z|=R$，故 $t(s)=Rs$。连续平方根得 $u(s)=\sqrt R\,e^{i\Omega R s/2}$，提升角频率 $\omega=\Omega R/2=\sqrt{\kappa/(4R)}$。圆轨道能量是 $E=R^2\Omega^2/2-\kappa/R=-\kappa/(2R)$，所以 $u''=-\omega^2u=(E/2)u$。而 $2|u'|^2-E|u|^2=2R\omega^2-ER=\kappa/2+\kappa/2=\kappa$。从提升角恢复物理角，要先把角度乘二，再把新时间导数除以 $R$，所以物理角频率是 $2\omega/R$，不是简单的两倍。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** $u''=0$ 和初值给 $u(s)=\sqrt{\kappa/2}\,s$，约束显然保持。取 $t(0)=0$，则 $t(s)=\kappa s^3/6$。而 $z(t(s))=(\kappa/2)s^2$，用实立方根消去 $s$ 获得
+$$
+z(t)=\left(\frac{9\kappa}{2}\right)^{1/3}|t|^{2/3}
+$$
+（沿正实轴）。非零时刻的速度模是 $(2/3)(9\kappa/2)^{1/3}|t|^{-1/3}$。进入和离开时速度方向相反，但都在同一射线上，且没有有限的零时刻速度。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** $u''=-u=(E/2)u$；$|u'|^2+|u|^2=(4\sin^2s+\cos^2s)+(4\cos^2s+\sin^2s)=5$，所以 $2|u'|^2-E|u|^2=10=\kappa$。由 $|u|^2=(5+3\cos 2s)/2$，积分得 $t(s)=5s/2+3\sin(2s)/4$。于是
+$$
+(s,t,z)=(0,0,4),\qquad
+(\pi/2,5\pi/4,-1),\qquad
+(\pi,5\pi/2,4).
+$$
+在所列三处中，第二处离力心最近，距离 $1$，另两处距离 $4$。$u(\pi)=-u(0)$ 已给同一物理状态，不用等到 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 令 $\lambda=\sqrt{E/2}>0$，则初值解是 $u(s)=\sqrt{\kappa/E}\sinh(\lambda s)$，其零点只有 $s=0$，且约束由初值 $|u'(0)|^2=\kappa/2$ 保证。因为 $|u(s)|^2$ 随 $s\to+\infty$ 指数增长，$t(s)=\int_0^s |u(r)|^2\,dr\to+\infty$。在正支，$\rho=z=u^2$，故 $d\rho/dt=2u'/u=2\lambda\coth(\lambda s)\to2\lambda=\sqrt{2E}$。这也可由非碰撞能量式检查：当距离趋无穷时，剩下的能量全是平动动能。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** $\Lambda=\sqrt{1\cdot4}=2$，$s=\sqrt{1-9/25}=4/5$，所以 $h=8/5,J_r=2/5$。式 (11.3) 给 $\dot\ell=1/8$、$\dot g=0$。而 $\dot\chi=(1/8)/(1-(3/5)\cos\chi)$，取决于 $\chi$，故偏近点角不是匀速角。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** 此处 $C=0,S=1,W=1,s=4/5$。式 (11.1) 给 $e^{if}=-3/5+(4/5)i$，故余弦为 $-3/5$，正弦为 $4/5$。定理 11.1 的角微分给 $\partial_\chi f=s/W=4/5$，固定 $e$；而 $\partial_e f=S/(sW)=5/4$，固定 $\chi$。这里的 $\partial_e$ 不是沿一条轨道求时间导数，因为轨道上 $e$ 是常量。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** $\chi=0$ 是近心点，$\chi=\pi$ 是远心点；式 (11.1) 给两处分别为 $\rho=a(1-e),a(1+e)$，因 $S=0$ 均有 $p_\rho=0$。近心点时 $2\Lambda e\sin\chi$ 的值为零，但固定 $\Lambda,e$ 的角导数是 $2\Lambda e\cos0=2\Lambda e$，不为零。全微分项可由外微分消掉，不是因为沿轨道每一点的导数都等于零。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 代入 $\Lambda=J_r+h$，原角部分变为 $J_r\,d\ell+h\,d(\ell+g)$，故正则角分别是 $w_r=\ell$ 和 $w_\theta=\ell+g$。$H=-\kappa^2/[2(J_r+h)^2]$，对两个动量的导数都等于 $n=\kappa^2/(J_r+h)^3$，所以两角均以 $n$ 增长。瞬时极角的导数是 $h/\rho^2$，非圆椭圆上不恒定；它与这一个匀速角只共享每圈的总转角，不是同一个量。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 固定三个量意味着沿 Kepler 动力流一圈。$\theta=g+f$ 与 $\ell$ 都增 $2\pi$，而 $g$ 固定；$2\Lambda e\sin\chi$ 回到初值。因此 (11.2) 积分给
+$$
+\oint p_\rho\,d\rho+2\pi h=2\pi\Lambda,\qquad
+\oint p_\rho\,d\rho=2\pi(\Lambda-h).
+$$
+除以 $2\pi$ 正是第七章的径向作用量。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** $\Gamma=5-4=1$，故 $Q=0,P=\sqrt2$。$s=4/5$，$e=3/5$，近心方向沿正虚轴，所以 $(e_x,e_y)=(0,3/5)$；也可从 (12.3) 的因子 $\sqrt{(1+4/5)/10}=3/(5\sqrt2)$ 得到。最后 $\lambda=\ell+\pi/2$，按 $2\pi$ 取模。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** $\eta=0$ 满足方程，严格单调性给唯一的圆周解。对 (12.4) 隐微分得 $\partial_{e_x}\eta=\sin\eta/W$，$\partial_{e_y}\eta=-\cos\eta/W$；代入给 $0$ 与 $-1/(1-e_x)$。圆上 $e_x=e_y=0$ 且 $W=1$，两个偏导为零与负一，没有任何除以偏心率的操作。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 从单调方程先知 $\eta-\lambda=O(|\xi|)$，在右边的正弦余弦代回 $\lambda$，得到
+$$
+\eta=\lambda+e_x\sin\lambda-e_y\cos\lambda+O(|\xi|^2).
+$$
+$s=\sqrt{1-|\xi|^2}=1+O(|\xi|^2)$，所以 $A_0=1+O(|\xi|^2)$、$B_0=O(|\xi|^2)$。因此
+$$
+\frac za=e^{i\lambda}+ie^{i\lambda}(e_x\sin\lambda-e_y\cos\lambda)-\xi+O(|\xi|^2)
+=e^{i\lambda}+\frac{\bar\xi}{2}e^{2i\lambda}-\frac{3\xi}{2}+O(|\xi|^2).
+$$
+最后一步将正弦余弦拆为指数得到。这个展开在两个偏心率分量同时趋零的任何方向成立。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** $dQ=-\sqrt{2\Gamma}\sin g\,dg$，故 $P\,dQ=-2\Gamma\sin^2g\,dg$，一圈积分是 $-2\pi\Gamma$。由 $P\,dQ=-\Gamma\,dg+d(QP/2)$，全微分原函数一圈回到初值，故同样得到负号。此处沿的是 $g$ 增大的圈，不能把正面积未定向地代替一形式的环积分。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** $a=4,s=4/5$，由 (12.4) 得 $\eta=0,W=2/5$。又 $A_0=9/10,B_0=1/10,\xi=3/5$，所以 $z=4(1-3/5)=8/5$。速度为 $(1/8)/(2/5)\cdot 4i(9/10-1/10)=i$。从物理状态重算 $h=\operatorname{Im}(\bar z\dot z)=8/5$；能量是 $|\dot z|^2/2-1/|z|=1/2-5/8=-1/8$，故 $\Lambda=1/\sqrt{-2H}=2$，与输入一致。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** $s=4/5$，所以 $\langle\rho\rangle_t=4(1+9/50)=118/25$，$\langle1/\rho\rangle_t=1/4$。误将 $\chi$ 均匀平均时，后一个数是 $\frac14 I_1(1,3/5)=5/16$，偏大，因为少了近心段的时间权重 $W$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** $\partial_A I_2=\bigl[(A^2-B^2)-3A^2\bigr]/(A^2-B^2)^{5/2}=-(2A^2+B^2)/(A^2-B^2)^{5/2}$。在积分内求导会给 $-2(A-B\cos\chi)^{-3}$，故三次分母的均值为 $(2A^2+B^2)/(2(A^2-B^2)^{5/2})$。取 $A=1,B=e$，由时间权重减去一次幂，最终得 $\langle\rho^{-4}\rangle_t=(2+e^2)/(2a^4s^5)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 对时间平均，积分里有 $W$。于是 $\overline{\cos\chi\,W}=\overline{\cos\chi}-e\,\overline{\cos^2\chi}=-e/2$，这里横线是均匀 $\chi$ 的平均。$\overline{\sin\chi\,W}=0$，因为 $\sin\chi$ 与 $\sin\chi\cos\chi$ 的全周期积分都为零。代回 $\rho=a(1-e\cos\chi)$，得 $a(1+e^2/2)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 由 $E=|\dot q|^2/2-\kappa/\rho=-\kappa/(2a)$，势能平均为 $-\kappa\langle1/\rho\rangle_t=-\kappa/a$。总能量不变，所以动能平均为 $-\kappa/(2a)+\kappa/a=\kappa/(2a)$。无需先知道沿轨道的速度分布。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 固定 $\Lambda$ 与 $\kappa$ 时，两偏导分别为 $-\kappa^2/(\Lambda^3h^2)$ 和 $-3\kappa^3/(\Lambda^3h^4)$。若改固定 $e$，比例 $s=h/\Lambda$ 固定，改变 $h$ 就要同时改变 $\Lambda=h/s$；两个平均于是分别成为 $\kappa^2s^3h^{-4}$ 与 $\kappa^3s^3h^{-6}$，导数不同。这里不能把两种保持不变的曲线混用。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** $\bar R=\alpha\kappa^2/(2\Lambda^3h)$，所以固定 $\Lambda$ 时 $\partial_h\bar R=-\alpha\kappa^2/(2\Lambda^3h^2)$，代入得 $\Delta g=-\pi\varepsilon\alpha/h^2+O(\varepsilon^2)$。第八章的精确公式用的是势中的总系数，将那里的参数换成 $\varepsilon\alpha$，展开 $2\pi[(1+\varepsilon\alpha/h^2)^{-1/2}-1]$ 即是同一首项。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** $\bar R=-c\kappa/\Lambda^2$ 与 $h$ 无关，所以 (14.2) 的一阶项恰为零。整个势是 $-(\kappa+\varepsilon c)/\rho$；当 $\varepsilon$ 小且仍为吸引时，这仍是精确的 Kepler 模型，只更换引力参数。它的实际近心方向严格不动，故不产生高阶进动。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 由平均半径 $a(1+e^2/2)$ 和 $e^2=1-h^2/\Lambda^2$，得到 $\bar R=c(3\Lambda^2-h^2)/(2\kappa)$。固定 $\Lambda$（也就是固定 $a$）与 $\kappa,c$，有 $\partial_h\bar R=-ch/\kappa$，所以 $\Delta g=-2\pi\varepsilon ch\Lambda_*^3/\kappa^3+O(\varepsilon^2)$。若把偏心率保持不变，就走在另一条作用量曲线上。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 固定 $h$ 与初始能量，$\ell_0+2\pi$ 处的能量方程和 $\ell_0$ 的完全相同；$\partial_\Lambda H_\varepsilon>0$ 使根唯一，所以 $\Lambda$ 返回。$\rho,p_\rho$ 由 $(\Lambda,h,\ell)$ 的周期公式恢复，因而这两个径向量也返回。但极角还要加上 $g$；若这一圈的 $\Delta g$ 不是 $2\pi$ 的整数倍，位置方向就没有返回。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 设 $\delta\Lambda=\Lambda(\ell)-\Lambda_*=O(\varepsilon)$。对能量等式作 Taylor 展开，得到 $n_*\delta\Lambda+\varepsilon[R(\Lambda_*,h,\ell)-R(\Lambda_*,h,0)]=O(\varepsilon^2)$。故
+$$
+\Lambda(\ell)=\Lambda_*+\frac{\varepsilon}{n_*}
+ [R(\Lambda_*,h,0)-R(\Lambda_*,h,\ell)]+O(\varepsilon^2).
+$$
+对 $c/\rho$，在参考椭圆的 $\ell=0,\pi$ 处半径为 $a(1-e),a(1+e)$，故所求改变量的一阶项为 $2\varepsilon c e/(n_*a(1-e^2))$。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**习题 15.1 解。** $I(cq)=c^2I(q)$，$U(cq)=c^{-1}U(q)$。由 (15.1)，每项分子乘 $c$、分母乘 $c^3$，故 $\nabla_m U(cq)=c^{-2}\nabla_m U(q)=-c^{-3}\lambda(cq)$。所以新系数是 $\lambda/c^3$，这也与新的比值 $U(cq)/I(cq)$ 一致。缩放保留中心构型条件，但不会保留同一个时间尺度。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**习题 15.2 解。** 等质量使质心在中点。中间点从左右各受同样大小、方向相反的加速度，故为零。右端点由中点贡献 $-Gm/a^2$、由左端点贡献 $-Gm/(4a^2)$，合为 $-5Gm/(4a^2)$。左端点取相反号，故三处均满足加速度为 $-\lambda$ 乘位置，且 $\lambda=5Gm/(4a^3)$。这也表明非共线分类不排除共线中心构型。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**习题 15.3 解。** 将无序对变成有序对之和的一半，再展开平方：
+$$
+ \frac12\sum_{i,j}m_i m_j |q_i-q_j|^2
+ =M\sum_i m_i|q_i|^2-\left|\sum_i m_i q_i\right|^2.
+$$
+质心为零使最后一项消失。写 $B=\sum_{i<j}m_i m_j$，等边构型满足 $\ell^2B=MI$，所以在 $I=1$ 时 $\ell=\sqrt{M/B}$，且由命题 15.3，
+$$
+ \lambda=\frac{GM}{\ell^3}=\frac{G B^{3/2}}{\sqrt M}.
+$$
+边长的归一化依赖各质量的两两乘积，而不是只依赖总质量。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**习题 15.4 解。** 取该顶点为 $(R,0)$，相邻点为 $(0,\pm R)$，距离均为 $\sqrt2 R$。两条相邻力的纵向分量抵消，横向加速度合为 $-Gm/(\sqrt2 R^2)$；对顶点在 $(-R,0)$，再给横向 $-Gm/(4R^2)$。于是
+$$
+ \lambda=\frac{Gm}{R^3}\left(\frac1{\sqrt2}+\frac14\right).
+$$
+旋转 $90^\circ$ 只轮换四个同质量点并旋转各自的加速度向量，所以其他三点得到同一个系数。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**习题 15.5 解。** 非空子水平集要求 $B>0$，因为所有引力项正。对任两个不同的点，
+$$
+ |q_i-q_j|\ge\frac{Gm_im_j}{B}\ge\frac{Gm_{\min}^2}{B}>0 .
+$$
+质心为零的 $I=1$ 球面在有限维空间紧；上述分离限制是这个球面里的闭条件，并让 $U$ 在其上保持连续。于是再加 $U\le B$ 后仍是紧集。关键是每对的单项都不超过总和：只能从一项或几项能够抵消的函数里得到总界时，不应照搬这个论证。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**习题 16.1 解。** 令 $\ddot r=0$，径向条件给 $r_0\dot\theta^2=\lambda/r_0^2$，故 $\dot\theta=\pm\sqrt{\lambda/r_0^3}$，符号指定旋转方向。共同周期为 $T=2\pi\sqrt{r_0^3/\lambda}$；总能量为
+$$
+ I_a e=I_a\left(\frac{r_0^2\dot\theta^2}{2}-\frac{\lambda}{r_0}\right)
+      =-\frac{I_a\lambda}{2r_0}.
+$$
+位于质心的质点虽然固定，也不影响整幅构型的周期。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**习题 16.2 解。** 平面向量的有向面积率为 $\frac12(q_i\wedge\dot q_i)$，楔积指二维行列式。径向速度与位置平行而不贡献行列式，旋转保持行列式，故
+$$
+ \tfrac12(q_i\wedge\dot q_i)=\tfrac12 r^2\dot\theta\,(a_i\wedge Ja_i)
+ =\tfrac12 |a_i|^2 h .
+$$
+每点的有向面积率乘 $2m_i$ 是其角动量；求和为 $h\sum_i m_i|a_i|^2=I_a h$。不同质点的面积率一般不同，但共同的归一化因子是 $h$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**习题 16.3 解。** 式 (16.3) 给 $\dot r(0)=-\sqrt{2\lambda/r_0}$，其负号选择向内解。分离变量得到
+$$
+ t_c=\int_0^{r_0}\sqrt{s/(2\lambda)}\,ds
+ =\frac{2r_0^{3/2}}{3\sqrt{2\lambda}}.
+$$
+由 (16.4) 的精确式 $r=C(t_c-t)^{2/3}$，其中 $C=(9\lambda/2)^{1/3}$，直接求导得 $\dot r=-(2C/3)(t_c-t)^{-1/3}$。位置仍收敛到零，径向速度却按三分之一次反幂增长。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**习题 16.4 解。** 将积分核写为
+$$
+ \frac{\sqrt{s}}{\sqrt{2\lambda}}\left(1+\frac{e}{\lambda}s\right)^{-1/2}
+ =\frac{\sqrt{s}}{\sqrt{2\lambda}}
+  \left(1-\frac{e}{2\lambda}s+O(s^2)\right).
+$$
+从零积至 $r$，得到
+$$
+ t_c-t=\frac{2r^{3/2}}{3\sqrt{2\lambda}}
+          \left(1-\frac{3e}{10\lambda}r+O(r^2)\right).
+$$
+令 $R=(9\lambda/2)^{1/3}(t_c-t)^{2/3}$。取正的 $2/3$ 次方得到 $R=r(1-\frac{e}{5\lambda}r+O(r^2))$，于是
+$$
+ r=R+\frac{e}{5\lambda}R^2+O(R^3).
+$$
+首项不带能量，校正的符号才随 $e$ 改变。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**习题 16.5 解。** 新形状为 $a'=ca$，新尺度 $r'=r/c$，于是 $(r')R_\theta a'=q$ 没有变。运动的有效平面向量变为 $w'=w/c$，而习题 15.1 给 $\lambda'=\lambda/c^3$。因此
+$$
+ -\lambda'\frac{w'}{|w'|^3}
+ =-\frac{\lambda}{c}\frac{w}{|w|^3}=\ddot w/c=\ddot w',
+$$
+正是同一运动的重标。由于 $I_{a'}=c^2I_a$、$h'=h/c^2$、$e'=e/c^2$，两个总量 $I_{a'}h'$ 与 $I_{a'}e'$ 分别等于原值。改变形状的取尺，不会改变物理轨道。
+
+</div>

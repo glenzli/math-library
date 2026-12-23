@@ -99,6 +99,56 @@
       "title": "第十七章　Mittag-Leffler 定理与部分分式"
     },
     {
+      "id": "jensen-formula-and-zero-counting",
+      "file": "18_jensen_formula_and_zero_counting.md",
+      "title": "第十八章　圆周上的对数平均怎样数零点：Jensen 公式"
+    },
+    {
+      "id": "blaschke-products-and-bounded-zero-sets",
+      "file": "19_blaschke_products_and_bounded_zero_sets.md",
+      "title": "第十九章　既放进零点又不让函数长大：Blaschke 积"
+    },
+    {
+      "id": "hardy-space-and-l2-boundary-values",
+      "file": "20_hardy_space_and_l2_boundary_values.md",
+      "title": "第二十章　圆内的全纯函数，怎样在边界留下平方可积影子"
+    },
+    {
+      "id": "bounded-outer-functions-and-fejer-riesz",
+      "file": "21_bounded_outer_functions_and_fejer_riesz.md",
+      "title": "第二十一章　只量到圆周上的幅度，怎样选出没有零点的因子"
+    },
+    {
+      "id": "herglotz-measures-and-singular-inner-functions",
+      "file": "22_herglotz_measures_and_singular_inner_functions.md",
+      "title": "第二十二章　边界的零测集也能在盘内装下一份信息"
+    },
+    {
+      "id": "bounded-hardy-canonical-factorization",
+      "file": "23_bounded_hardy_canonical_factorization.md",
+      "title": "第二十三章　有界 Hardy 函数的三件事：零点、奇异质量与幅度"
+    },
+    {
+      "id": "beurling-invariant-subspaces-and-cyclic-outer-functions",
+      "file": "24_beurling_invariant_subspaces_and_cyclic_outer_functions.md",
+      "title": "第二十四章　Beurling 不变子空间与外函数的循环性"
+    },
+    {
+      "id": "hardy-model-spaces-and-finite-blaschke-compressions",
+      "file": "25_hardy_model_spaces_and_finite_blaschke_compressions.md",
+      "title": "第二十五章　模型空间与有限 Blaschke 压缩移位"
+    },
+    {
+      "id": "pick-interpolation-and-schur-reduction",
+      "file": "26_pick_interpolation_and_schur_reduction.md",
+      "title": "第二十六章　圆盘里指定几处数值，怎样判断它们能由同一个有界函数实现"
+    },
+    {
+      "id": "minimum-norm-interpolation-and-blaschke-degree",
+      "file": "27_minimum_norm_interpolation_and_blaschke_degree.md",
+      "title": "第二十七章　插值的范数压到最低时，为什么剩下唯一一个有限乘积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

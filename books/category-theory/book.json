@@ -89,6 +89,16 @@
       "file": "19_cartesian_fibrations_and_straightening.md"
     },
     {
+      "id": "57-normalized-simplicial-chains-and-degeneracies",
+      "file": "57_normalized_simplicial_chains_and_degeneracies.md",
+      "title": "第五十七章：单纯阿贝尔群的归一化与退化分解"
+    },
+    {
+      "id": "58-dold-kan-by-surjection-summands",
+      "file": "58_dold_kan_by_surjection_summands.md",
+      "title": "第五十八章：从链复形重建单纯群：Dold–Kan 对应"
+    },
+    {
       "id": "15-two-categories-and-bicategories",
       "file": "15_two_categories_and_bicategories.md"
     },
@@ -593,6 +603,14 @@
         "theorem-dependencies": {
           "file": "locales/en/THEOREM_DEPENDENCIES.md",
           "title": "Dependencies on External Theorems"
+        },
+        "57-normalized-simplicial-chains-and-degeneracies": {
+          "file": "locales/en/57_normalized_simplicial_chains_and_degeneracies.md",
+          "title": "Chapter 57 — Normalized Simplicial Chains and Degeneracies"
+        },
+        "58-dold-kan-by-surjection-summands": {
+          "file": "locales/en/58_dold_kan_by_surjection_summands.md",
+          "title": "Chapter 58 — Reconstructing Simplicial Abelian Groups: Dold–Kan"
         }
       }
     }

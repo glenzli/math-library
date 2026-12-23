@@ -64,6 +64,86 @@
       "title": "第十章　看得越来越久，每一步究竟多知道多少"
     },
     {
+      "id": "affine-horseshoe-and-topological-entropy",
+      "title": "第十一章　马蹄中的两条带：任意时间记录都能成为轨道",
+      "file": "11_affine_horseshoe_and_topological_entropy.md"
+    },
+    {
+      "id": "expansivity-and-two-sided-shadowing",
+      "title": "第十二章　膨胀性与双侧影随：把每一步小误差合成一条真轨道",
+      "file": "12_expansivity_and_two_sided_shadowing.md"
+    },
+    {
+      "id": "hyperbolic-torus-and-fourier-mixing",
+      "file": "13_hyperbolic_torus_and_fourier_mixing.md",
+      "title": "第十三章　环面没有扩张，为什么 Fourier 波仍会被推远"
+    },
+    {
+      "id": "toral-bowen-entropy-and-periodic-points",
+      "file": "14_toral_bowen_entropy_and_periodic_points.md",
+      "title": "第十四章　沿轨道看 n 步，能区分多少条初始位置"
+    },
+    {
+      "id": "finite-type-shifts-and-word-entropy",
+      "file": "15_finite_type_shifts_and_word_entropy.md",
+      "title": "第十五章　不许两个一相连，长期轨道少了多少"
+    },
+    {
+      "id": "parry-measure-and-entropy-rigidity",
+      "file": "16_parry_measure_and_entropy_rigidity.md",
+      "title": "第十六章　怎样给合规轨道分配概率，才不会浪费可用的选择"
+    },
+    {
+      "id": "weighted-symbolic-dynamics-pressure-and-equilibrium",
+      "file": "17_weighted_symbolic_dynamics_pressure_and_equilibrium.md",
+      "title": "第十七章　让轨道有权重，测度就不再只追求最大熵"
+    },
+    {
+      "id": "pressure-derivatives-and-edge-coboundary-rigidity",
+      "file": "18_pressure_derivatives_and_edge_coboundary_rigidity.md",
+      "title": "第十八章　压力的弯曲量，测出路径收益还剩多少随机起伏"
+    },
+    {
+      "id": "local-stable-manifolds-via-lyapunov-perron",
+      "file": "19_local_stable_manifolds_via_lyapunov_perron.md",
+      "title": "第十九章　鞍点两边都在拉扯，哪一张曲面上的点能留下来"
+    },
+    {
+      "id": "hartman-grobman-via-bilateral-green-operator",
+      "file": "20_hartman_grobman_via_bilateral_green_operator.md",
+      "title": "第二十章　不改变轨道的走法，能把鞍点附近弯曲的坐标拉直吗"
+    },
+    {
+      "id": "bounded-matrix-cocycles-and-top-lyapunov-exponent",
+      "file": "21_bounded_matrix_cocycles_and_top_lyapunov_exponent.md",
+      "title": "第二十一章　每一步都在放大，长时间相乘为何未必增长"
+    },
+    {
+      "id": "singular-lyapunov-rates-and-triangular-splitting",
+      "file": "22_singular_lyapunov_rates_and_triangular_splitting.md",
+      "title": "第二十二章　除了最快的伸长，还有哪些方向的增长能够读出来"
+    },
+    {
+      "id": "uniform-subadditive-growth-and-maximizing-measures",
+      "file": "23_uniform_subadditive_growth_and_maximizing_measures.md",
+      "title": "第二十三章　每条轨道用不同的起点，能否仍找到同一个收缩速度"
+    },
+    {
+      "id": "adapted-contraction-norms-and-forced-graphs",
+      "file": "24_adapted_contraction_norms_and_forced_graphs.md",
+      "title": "第二十四章　有些步会伸长，怎样改用一把每步都缩短的尺"
+    },
+    {
+      "id": "planar-hopf-bifurcation-from-the-return-map",
+      "file": "25_planar_hopf_bifurcation_from_the_return_map.md",
+      "title": "第二十五章　一对虚特征值穿过虚轴后，周期轨道怎样出现"
+    },
+    {
+      "id": "hopf-return-cubic-by-polar-integration",
+      "file": "26_hopf_return_cubic_by_polar_integration.md",
+      "title": "第二十六章　二次项虽然转一圈抵消，也会改写 Hopf 判据"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

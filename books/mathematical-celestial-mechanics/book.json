@@ -54,6 +54,46 @@
       "title": "第八章　走完一个径向周期，近心点为什么没回原来的方向"
     },
     {
+      "id": "eccentricity-vectors-and-hodographs",
+      "file": "09_eccentricity_vectors_and_hodographs.md",
+      "title": "第九章　近心点藏在初始速度的哪个方向"
+    },
+    {
+      "id": "levi-civita-kepler-regularization",
+      "file": "10_levi_civita_kepler_regularization.md",
+      "title": "第十章　在平方根坐标中穿过 Kepler 奇点"
+    },
+    {
+      "id": "planar-delaunay-one-form-and-angles",
+      "file": "11_planar_delaunay_one_form_and_angles.md",
+      "title": "第十一章　把半长轴和近心方向放进同一组正则坐标"
+    },
+    {
+      "id": "circular-poincare-coordinates-and-smooth-kepler-map",
+      "file": "12_circular_poincare_coordinates_and_smooth_kepler_map.md",
+      "title": "第十二章　圆轨道没有近心点，却可以有光滑的正则坐标"
+    },
+    {
+      "id": "kepler-time-averages-and-inverse-radial-moments",
+      "file": "13_kepler_time_averages_and_inverse_radial_moments.md",
+      "title": "第十三章　在 Kepler 椭圆上平均，为什么不能均匀取偏近点角"
+    },
+    {
+      "id": "first-order-apsidal-shift-from-averaged-central-perturbations",
+      "file": "14_first_order_apsidal_shift_from_averaged_central_perturbations.md",
+      "title": "第十四章　近心点的一阶进动，怎样从平均势读出"
+    },
+    {
+      "id": "central-configurations-and-fixed-inertia-shapes",
+      "file": "15_central_configurations_and_fixed_inertia_shapes.md",
+      "title": "第十五章　几颗天体位置不同，为什么能一起保持同一种形状"
+    },
+    {
+      "id": "kepler-homographic-orbits-and-radial-collapse",
+      "file": "16_kepler_homographic_orbits_and_radial_collapse.md",
+      "title": "第十六章　整队天体只转向和缩放，为什么仍走同一条 Kepler 规律"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

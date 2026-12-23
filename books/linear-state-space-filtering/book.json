@@ -59,6 +59,56 @@
       "title": "第九章　部分观测的稳态，怎样忘记起点"
     },
     {
+      "id": "gaussian-trajectory-block-precision-and-elimination",
+      "title": "第十章　把所有时刻一次写进去，为什么不必解大而密的矩阵",
+      "file": "10_gaussian_trajectory_block_precision_and_elimination.md"
+    },
+    {
+      "id": "selected-covariances-and-marginal-likelihood",
+      "title": "第十一章　只要轨迹的误差条，为什么不用把整个逆矩阵算出来",
+      "file": "11_selected_covariances_and_marginal_likelihood.md"
+    },
+    {
+      "id": "gaussian-em-for-noise-covariances",
+      "file": "12_gaussian_em_for_noise_covariances.md",
+      "title": "第十二章　把整段读数平滑以后，怎样分摊两种噪声"
+    },
+    {
+      "id": "noise-separation-and-weak-identification",
+      "file": "13_noise_separation_and_weak_identification.md",
+      "title": "第十三章　读数里的两种噪声，什么时候根本分不清"
+    },
+    {
+      "id": "qr-square-root-filter-and-innovation-factor",
+      "file": "14_qr_square_root_filter_and_innovation_factor.md",
+      "title": "第十四章　直接传递不确定性的平方根：从 QR 到滤波更新"
+    },
+    {
+      "id": "degenerate-observations-and-nullspace-conditioning",
+      "file": "15_degenerate_observations_and_nullspace_conditioning.md",
+      "title": "第十五章　精确读数不加小噪声：退化高斯的零空间更新"
+    },
+    {
+      "id": "smoothing-covariance-decay-and-local-data-sensitivity",
+      "file": "16_smoothing_covariance_decay_and_local_data_sensitivity.md",
+      "title": "第十六章　更正今天的一条读数，为什么很久以前几乎不变"
+    },
+    {
+      "id": "exact-scalar-smoothing-kernel-and-massless-limit",
+      "file": "17_exact_scalar_smoothing_kernel_and_massless_limit.md",
+      "title": "第十七章　观测变稀或变弱时，局域性怎样消失"
+    },
+    {
+      "id": "irregular-observations-and-gap-riccati",
+      "file": "18_irregular_observations_and_gap_riccati.md",
+      "title": "第十八章　读数隔了几步，要用几步的滤波更新"
+    },
+    {
+      "id": "bernoulli-observations-and-moment-thresholds",
+      "file": "19_bernoulli_observations_and_moment_thresholds.md",
+      "title": "第十九章　偶尔的一段失联，为何能拖高平均方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

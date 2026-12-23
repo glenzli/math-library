@@ -63,6 +63,8 @@
 - [第十七章：单纯集与 quasi-category](17_simplicial_sets_and_quasicategories.md)
 - [第十八章：$\infty$-范畴中的等价、极限和伴随](18_limits_adjunctions_in_infinity_categories.md)
 - [第十九章：Cartesian fibration 与 straightening](19_cartesian_fibrations_and_straightening.md)
+- [第五十七章：单纯阿贝尔群的归一化与退化分解](57_normalized_simplicial_chains_and_degeneracies.md)
+- [第五十八章：从链复形重建单纯群：Dold–Kan 对应](58_dold_kan_by_surjection_summands.md)
 
 #### 二维工具与模型比较
 

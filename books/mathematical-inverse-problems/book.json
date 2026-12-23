@@ -59,6 +59,46 @@
       "title": "第九章　残差够小就停，能否替代事先知道真解的光滑度"
     },
     {
+      "id": "tikhonov-discrepancy-in-hilbert-spaces",
+      "file": "10_tikhonov_discrepancy_in_hilbert_spaces.md",
+      "title": "第十章　用实际残差选 Tikhonov 参数"
+    },
+    {
+      "id": "iterated-tikhonov-and-qualification",
+      "file": "11_iterated_tikhonov_and_qualification.md",
+      "title": "第十一章　反复校正残差，怎样利用更光滑的真解"
+    },
+    {
+      "id": "exact-ambiguity-radius-and-spectral-gaps",
+      "file": "12_exact_ambiguity_radius_and_spectral_gaps.md",
+      "title": "第十二章　奇异值之间有大缝，最坏误差究竟是多少"
+    },
+    {
+      "id": "supporting-line-filters-and-exact-minimax-error",
+      "file": "13_supporting_line_filters_and_exact_minimax_error.md",
+      "title": "第十三章　把折线的斜率变成一个精确最优的重建规则"
+    },
+    {
+      "id": "adaptive-ordered-spectral-cutoff-and-oracle-bound",
+      "file": "14_adaptive_ordered_spectral_cutoff_and_oracle_bound.md",
+      "title": "第十四章　不知道真解的平滑程度，怎样选截断位置"
+    },
+    {
+      "id": "gaussian-noise-simultaneous-spectral-cutoff-bounds",
+      "file": "15_gaussian_noise_simultaneous_spectral_cutoff_bounds.md",
+      "title": "第十五章　噪声没有固定上界，怎样同时为所有截断设门槛"
+    },
+    {
+      "id": "linear-functional-recovery-and-noise-modulus",
+      "file": "16_linear_functional_recovery_and_noise_modulus.md",
+      "title": "第十六章　整幅信号看不清，想知道的那一个平均值有多准"
+    },
+    {
+      "id": "gaussian-functionals-and-linear-minimax-risk",
+      "file": "17_gaussian_functionals_and_linear_minimax_risk.md",
+      "title": "第十七章　噪声是随机的，同一个目标怎样重算最坏均方误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

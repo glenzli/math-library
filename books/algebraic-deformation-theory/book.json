@@ -69,6 +69,76 @@
       "title": "第十一章　完全交的形式参数族与逐层归一"
     },
     {
+      "id": "formal-smoothness-and-compatible-parameter-lifting",
+      "file": "12_formal_smoothness_and_compatible_parameter_lifting.md",
+      "title": "第十二章　从覆盖参数到形式光滑提升"
+    },
+    {
+      "id": "quadratic-deformations-and-obstruction-to-representability",
+      "file": "13_quadratic_deformations_and_obstruction_to_representability.md",
+      "title": "第十三章　秩二形变的参数与不可代表性"
+    },
+    {
+      "id": "normalized-hochschild-slices-and-formal-equations",
+      "file": "14_normalized_hochschild_slices_and_formal_equations.md",
+      "title": "第十四章　把结合律的方程写在切空间里"
+    },
+    {
+      "id": "bianchi-reduction-and-associative-miniversal-hulls",
+      "file": "15_bianchi_reduction_and_associative_miniversal_hulls.md",
+      "title": "第十五章　余下多少障碍方程，才能叫极小参数底"
+    },
+    {
+      "id": "smooth-scheme-deformations-and-cech-tangent",
+      "file": "16_smooth_scheme_deformations_and_cech_tangent.md",
+      "title": "第十六章　光滑概形如何通过交集发生形变"
+    },
+    {
+      "id": "small-extension-obstructions-for-smooth-schemes",
+      "file": "17_small_extension_obstructions_for_smooth_schemes.md",
+      "title": "第十七章　从三重交集读出提升障碍"
+    },
+    {
+      "id": "vector-bundle-deformations-and-transported-cech-cocycles",
+      "file": "18_vector_bundle_deformations_and_transported_cech_cocycles.md",
+      "title": "第十八章　底概形不动时，向量丛怎样改过渡矩阵"
+    },
+    {
+      "id": "vector-bundle-second-order-obstructions-and-commutators",
+      "file": "19_vector_bundle_second_order_obstructions_and_commutators.md",
+      "title": "第十九章　两个一阶方向为何会在二阶打架"
+    },
+    {
+      "id": "square-zero-extensions-and-naive-cotangent-complex",
+      "file": "20_square_zero_extensions_and_naive_cotangent_complex.md",
+      "title": "第二十章　任意平方零扩张怎样读出两项余切复形"
+    },
+    {
+      "id": "lci-cotangent-transitivity-and-derivation-obstruction",
+      "file": "21_lci_cotangent_transitivity_and_derivation_obstruction.md",
+      "title": "第二十一章　两层完全交之间：一个导子为什么过不了方程"
+    },
+    {
+      "id": "nodal-tangent-lines-and-normalization",
+      "file": "22_nodal_tangent_lines_and_normalization.md",
+      "title": "第二十二章　普通结点的平滑方向与两支切线"
+    },
+    {
+      "id": "nodal-curve-gluing-and-stable-tangent-dimension",
+      "file": "23_nodal_curve_gluing_and_stable_tangent_dimension.md",
+      "title": "第二十三章　结点曲线的整体形变与稳定维数"
+    },
+    {
+      "id": "projective-line-extensions-and-a-splitting-jump",
+      "file": "24_projective_line_extensions_and_a_splitting_jump.md",
+      "title": "第二十四章　射影直线的扩张怎样变成一个真正的分裂跳变"
+    },
+    {
+      "id": "rank-two-splitting-strata-by-cech-connecting-matrices",
+      "file": "25_rank_two_splitting_strata_by_cech_connecting_matrices.md",
+      "title": "第二十五章　由连接矩阵的秩读出向量丛的分裂层"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

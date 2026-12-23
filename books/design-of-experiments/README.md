@@ -17,6 +17,17 @@
 9. [分组不够平衡，重新抽一次会怎样](09_rerandomization_balance_and_limit_law.md)
 10. [按班抽签时，实验是要代表学生还是代表班级](10_cluster_randomization_and_estimand_weights.md)
 11. [同组有人接受处理，没有接受的人会怎样](11_two_stage_randomization_and_spillovers.md)
+12. [只做一部分组合，哪些效果会看起来一模一样](12_regular_fractional_factorial_aliasing.md)
+13. [把实验翻一面，能拆开哪一组混淆](13_foldover_and_block_confounding.md)
+14. [不只问哪个因素有用，还要找往哪里调](14_quadratic_response_surfaces_and_local_optimization.md)
+15. [离中心同样远，为什么有些方向估得更准](15_central_composite_design_and_rotatability.md)
+16. [整炉换温度、单片换涂层，哪一层才是重复](16_split_plot_randomization_and_contrasts.md)
+17. [同一张方差分析表里，为什么要除以两个误差均方](17_split_plot_anova_two_error_strata.md)
+
+18. [去哪儿采下一点，才能让整张响应面更清楚](18_information_and_d_g_equivalence.md)
+19. [二次曲线的份额，可以精确分到三个位置](19_quadratic_optimal_design_and_integer_allocation.md)
+20. [如果只估一个对比，信息该往哪里放](20_c_optimal_design_and_elfving_geometry.md)
+21. [在区间内测，怎样把区间外的预测做准](21_chebyshev_extrapolation_and_contrast_allocation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -27,3 +38,13 @@
 尖锐零假设的有限样本检验之后，第六章计算异质效应的设计方差，第七章证明有限总体正态近似和学生化区间的渐近覆盖。第八章用固定调整的设计方差及组别斜率估计区分事后调整，第九章用对称接受事件说明事前重随机，并推导截断高斯极限。不等概率设计可另行展开。
 
 第十章分开整群随机下的个人平均与群平均，并在抽签层计算方差。第十一章加入第二层群内抽签，给出覆盖策略下的溢出目标、正性边界和尖锐检验条件。
+
+第十二章用定义词读出规则部分设计的别名和分辨率，第十三章用补全部分与折叠增补拆分效应，并明确哪些项与批次截距无法区分。
+
+第十四章从连续因素的斜率与曲率确定可行的优化候选，第十五章用中心复合设计区分二次曲率、给出预测方差旋转条件，并用重复读数检验失拟。
+
+第十六章分清裂区设计里整炉和单片两次抽签，分别计算主效应和交互对比的方差；第十七章用两个误差空间建立精确的方差分析，并区分相同分母带来的检验依赖。
+
+第十八章由信息矩阵的点方向导数证明 D-最优与 G-最优的等价，并给非最优配置的效率下界；第十九章为单因素二次回归写出全域证书，比较近似份额、三点整数配额与专门估计曲率的分配。
+
+第二十章用 Elfving 正负凸包证明单对比最优设计，纳入秩不足但对比仍可估与已知成本差异。第二十一章用切比雪夫交替证书给任意次数多项式的外推位置、最高次系数份额与实际整数配额损失。

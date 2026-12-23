@@ -59,6 +59,46 @@
       "title": "第九章　用对偶法得到温度的平方积分误差率"
     },
     {
+      "id": "one-dimensional-nonperiodic-flux-homogenization",
+      "file": "10_one_dimensional_nonperiodic_flux_homogenization.md",
+      "title": "第十章　不再要求周期时，一维热传导还记得什么"
+    },
+    {
+      "id": "random-layer-homogenization-and-fluctuations",
+      "file": "11_random_layer_homogenization_and_fluctuations.md",
+      "title": "第十一章　随机材料层很多时，均值与残余波动要分别算"
+    },
+    {
+      "id": "heat-semigroups-from-elliptic-inverse-operators",
+      "file": "12_heat_semigroups_from_elliptic_inverse_operators.md",
+      "title": "第十二章　稳态温度接近，冷却过程什么时候也接近"
+    },
+    {
+      "id": "quantitative-heat-and-step-source-responses",
+      "file": "13_quantitative_heat_and_step_source_responses.md",
+      "title": "第十三章　过了初始瞬间，热方程的误差怎样按时间衰减"
+    },
+    {
+      "id": "anisotropic-laminate-block-formula-and-coupling",
+      "file": "14_anisotropic_laminate_block_formula_and_coupling.md",
+      "title": "第十四章　各向异性层的有效系数，不能沿每个坐标各取一次平均"
+    },
+    {
+      "id": "planar-flux-duality-and-self-dual-checkerboards",
+      "file": "15_planar_flux_duality_and_self_dual_checkerboards.md",
+      "title": "第十五章　把通量转九十度，棋盘的有效导率就能算出来"
+    },
+    {
+      "id": "two-phase-polarization-and-hashin-shtrikman-bounds",
+      "file": "16_two_phase_polarization_and_hashin_shtrikman_bounds.md",
+      "title": "第十六章　只知道两种材料各占多少，还能把导热率夹得多紧"
+    },
+    {
+      "id": "neutral-coated-balls-and-exact-effective-conductivity",
+      "file": "17_neutral_coated_balls_and_exact_effective_conductivity.md",
+      "title": "第十七章　把一个球包上一层，怎样让外面的温度场毫无察觉"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

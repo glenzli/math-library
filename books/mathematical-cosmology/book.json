@@ -59,6 +59,36 @@
       "title": "第九章　把密度图抹平一点，哪一段波数会变得不重要"
     },
     {
+      "id": "density-projection-and-radial-windows",
+      "title": "第十章　沿视线压成一张图，哪些密度波还看得见",
+      "file": "10_density_projection_and_radial_windows.md"
+    },
+    {
+      "id": "shifted-window-cross-spectra-and-radial-recovery",
+      "title": "第十一章　把两个投影窗沿深度错开，能读回多少信息",
+      "file": "11_shifted_window_cross_spectra_and_radial_recovery.md"
+    },
+    {
+      "id": "all-sky-radial-windows-and-spherical-bessel-spectra",
+      "file": "12_all_sky_radial_windows_and_spherical_bessel_spectra.md",
+      "title": "第十二章　看向整个天球时，一条径向窗会留下哪些角尺度"
+    },
+    {
+      "id": "gaussian-shell-multipoles-and-uniform-angular-scaling",
+      "file": "13_gaussian_shell_multipoles_and_uniform_angular_scaling.md",
+      "title": "第十三章　高斯相关的两层天球，角谱在多大阶数变弱"
+    },
+    {
+      "id": "linear-redshift-space-and-kaiser-mapping",
+      "file": "14_linear_redshift_space_and_kaiser_mapping.md",
+      "title": "第十四章　把红移当距离，为什么密度图只沿视线变形"
+    },
+    {
+      "id": "redshift-power-multipoles-and-correlation",
+      "file": "15_redshift_power_multipoles_and_correlation.md",
+      "title": "第十五章　沿视线的功率变强了，哪些角模态能读出增长"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

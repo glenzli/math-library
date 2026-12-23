@@ -1324,3 +1324,430 @@ $$
 设 $H_0$ 为一个解。任一解 $H$ 都使 $H-H_0$ 在每个 $a$ 至少二阶消失（若它恒为零也满足），因此 $(H-H_0)/P^2$ 可在各零点全纯延拓为整函数。反过来，加上 $P^2$ 乘任意整函数不改变各点的值与一阶导数，故全部解为 $H_0+P^2 E$，其中 $E$ 任意整函数。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解答 18.1。** 用三个因子的对数平均相加，结果为 $2\log r+\log\max(r,1/3)+\log\max(r,1/2)$。代入 $r=1/4$ 得 $\log(1/96)$；代入 $r=1/2$ 得 $\log(1/16)$；代入 $r=3/4$ 得 $\log(81/256)$。只有第二次的圆周恰好含有零点 $-1/2$。单因子的边界均值仍是 $\log(1/2)$，所以无须修改这个公式。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解答 18.2。** 取 (18.3) 中 $r=1,s=1/2$，分子不超过 $\log16$，分母为 $\log2$，故计数至多为四。所给函数唯一零点是 $1/2$，重数为四，原点值为一，分母的零点在单位盘外。在 $|z|=1$ 上有 $|1-2z|^2=5-4\operatorname{Re}z=4|1-z/2|^2$，故比值模恒为 $2$，四次幂在圆周的模恒为 $16$。因此确实取等号。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解答 18.3。** 写 $t=\log r$，每个函数的圆周平均可表示为 $\log|g(0)|+kt+\sum_a(t-\log|a|)_+$，其中和取其非零零点。对任意有限 $t<\log R$，此前只出现有限个非零根；充分负的 $t$ 时还没有出现这些根。故初始斜率就是原点重数 $k$，每个断点的斜率跳跃给出该半径上的总重数。相同的平均曲线强迫这些量逐一相等。取 $f(z)=z-1/2$、$g(z)=z+1/2$，二者的平均始终是 $\log\max\{r,1/2\}$，而零点角度不同，所以角度不可恢复。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解答 18.4。** 第一项提出 $2$，余下是 $\log|e^{i\theta}-1/2|$，由单因子公式其平均为零，所以答案是 $\log2$。第二项按 $u=m\theta$ 换元，在 $0$ 至 $2m\pi$ 上恰为 $m$ 个周期；每周期的平均都是 §18.1 已证明的零。有限个使 $e^{im\theta}=1$ 的角度附近都只有可积的对数奇异，因此换元后的积分和原积分都存在。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解答 18.5。** 令 $r=2s$ 并代入 (18.3)，得
+$$
+n_f(s)\le \frac{\log A-\log|f(0)|+B(2s)^\alpha}{\log2}.
+$$
+例如 $f(z)=e^{z^2}$ 的 $M_f(r)=e^{r^2}$，符合 $A=B=1,\alpha=2$ 的上界，却完全没有零点。这说明增长所给的是零点数的上界，不是下界，也不是精确计数。
+
+</div>
+
+[返回第十八章习题](18_jensen_formula_and_zero_counting.md#习题)
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解答 19.1。** 每个点一重时，(19.1) 是 $\sum_{\nu\ge1}(\nu+1)^{-p}<\infty$，其收敛恰在 $p>1$。若第 $\nu$ 个点重复 $\nu$ 次，则是 $\sum_{\nu\ge1}\nu(\nu+1)^{-p}<\infty$；通过 $1/2\le\nu/(\nu+1)\le1$，这与指数 $p-1$ 的级数等价，恰在 $p>2$ 收敛。各端点取等仍为调和级数型发散，所以两处都是严格不等号。收敛时定理给出显式乘积，发散时没有所求函数。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解答 19.2。** 对 $a=-i/3$，归一化系数 $|a|/a=i$，所以
+$$
+B(z)=z^2 b_{1/2}(z)b_{-i/3}(z)
+=z^2\frac{(1/2-z)(1/3-iz)}{(1-z/2)(1-iz/3)} .
+$$
+两个分母在闭圆盘上不为零，两个分子分别在所给的非零点简单为零，在原点没有额外的零点。因此 $B$ 的零点与重数正合题意。其 $z^2$ 系数为 $b_{1/2}(0)b_{-i/3}(0)=1/6$。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解答 19.3。** 将 (18.1) 用于包含这两个点的半径 $r<1$，其他零点的贡献非负，故 $\log\|f\|_\infty\ge\log(2r)+\log(3r)$。令 $r\uparrow1$，得到下界 $6$。取 $f(z)=6b_{1/2}(z)b_{-1/3}(z)$，则 $f(0)=6\cdot(1/2)(1/3)=1$。其模在盘内不超过 $6$，沿任一半径靠近圆周时模趋于 $6$，所以开盘上的上确界等于 $6$。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解答 19.4。** 若部分积在开盘上一致收敛，则它们在开盘上关于最大模范数 Cauchy。每两个有限积之差连续到闭盘，其闭盘上的上确界与稠密开盘上的上确界相同，故序列实际上在闭盘也一致 Cauchy。极限连续，且边界模仍为一。可是无限零点中每个紧的内盘只有有限项，因此存在沿序列逼近某个圆周点的零点。极限在每个此类零点为零，连续性就使它在该圆周点也为零，矛盾。因此只能保证在圆盘内部的紧集上一致收敛。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解答 19.5。** 因为
+$$
+\operatorname{Re}\frac{1+z}{1-z}=\frac{1-|z|^2}{|1-z|^2}>0\quad(z\in\mathbb D),
+$$
+指数因子全纯、无零且模小于一，所以 $f$ 有界，并且乘法不改变任何零点重数。这一因子在原点的导数为 $-2e^{-1}$，非恒定；若 $f=cB$，则在 $B\ne0$ 的开集上指数因子等于 $c$，由恒等定理将恒等于 $c$，矛盾。故零点列不能单独决定一个有界函数。
+
+</div>
+
+[返回第十九章习题](19_blaschke_products_and_bounded_zero_sets.md#习题)
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解答 20.1。** $\sum_{n\ge0}(n+1)^{-3/2}<\infty$，所以定理 20.1 保证盘内全纯性及 $f\in H^2$。沿正实半径，所有项非负，$r^n$ 随 $r\uparrow1$ 增加到 $1$。故 $f(r)$ 增加到发散的 $\sum_{n\ge0}(n+1)^{-3/4}$；也可先固定任意大的有限部分和，再取足够靠近 $1$ 的 $r$。因此 $f$ 无界。定理 20.2 关心整个圆周的 $L^2$ 距离，不要求在单独的边界点 $\zeta=1$ 取得有限极限，更不要求圆周上的一致上界。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解答 20.2。** $F$ 的非负次部分是 $1+2\zeta^2$，负次部分只有 $\zeta^{-1}$。对任意 $f\in H^2$，$f^*-(1+2\zeta^2)$ 与 $\zeta^{-1}$ 正交，所以
+$$
+\|f^*-F\|_2^2=\|f^*-(1+2\zeta^2)\|_2^2+1.
+$$
+最小平方误差是 $1$，恰在 $f^*=1+2\zeta^2$ 时取到；等距双射说明对应的 $f$ 唯一，即 $1+2z^2$，最小误差为 $1$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解答 20.3。** 核 $K_{1/2}(z)=(1-z/2)^{-1}$ 的平方范数是 $\sum_{n\ge0}4^{-n}=4/3$。于是 $|f(1/2)|=|\langle f,K_{1/2}\rangle|\le2/\sqrt3$。取
+$$
+f(z)=\frac{\sqrt3}{2(1-z/2)}
+$$
+使范数为 $1$，在 $z=1/2$ 的值为 $2/\sqrt3$，确实达到上界。反过来，等号要求范数为 $1$，还要求在 Cauchy–Schwarz 中与 $K_{1/2}$ 成比例，因此所有极值函数只差一个模为一的常数因子。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解答 20.4。** 删除首项并把其他项移一格给 $S^*f=1+2z$；再乘 $z$ 得 $SS^*f=z+2z^2$。先乘 $z$ 再删首项，给 $S^*Sf=f=1+z+2z^2$。对任意 $g\in H^2$，公式 $SS^*g=g-g(0)$ 表明它保留所有非恒定系数，删去常数；常数空间与所有 $g(0)=0$ 的函数正交，故它是投向 $\{g:g(0)=0\}$ 的正交投影。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解答 20.5。** 令 $\delta=1-r$。当 $r\ge1/2$，用 (20.2) 和被积函数关于 $\theta$ 的对称性，所求平均在常数因子内等于
+$$
+\int_{0}^{\pi}\frac{d\theta}{\sqrt{\delta^2+\theta^2}}.
+$$
+在 $[0,\delta]$ 上，被积函数介于 $1/(\sqrt2\,\delta)$ 与 $1/\delta$，贡献介于 $1/\sqrt2$ 与 $1$。在 $[\delta,\pi]$ 上介于 $1/(\sqrt2\,\theta)$ 与 $1/\theta$，贡献介于 $(1/\sqrt2)\log(\pi/\delta)$ 与 $\log(\pi/\delta)$。令 $r$ 充分接近 $1$，相加就得到所要求的双边对数尺度。临界指数不仅使平均发散，还恰好把增长推到对数级。
+
+</div>
+
+[返回第二十章习题](20_hardy_space_and_l2_boundary_values.md#习题)
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解答 21.1。** 在圆周上 $\log w=1+\operatorname{Re}((2+3i)\zeta)$。Poisson 延拓为 $1+\operatorname{Re}((2+3i)z)$，故取虚部在原点为零的全纯原像，得到
+$$
+O_w(z)=\exp(1+(2+3i)z),\qquad O_w(0)=e.
+$$
+其模指数的实部在盘内严格介于 $1-\sqrt{13}$ 和 $1+\sqrt{13}$；沿着使 $(2+3i)z$ 为正实和负实的两个半径靠近边界，分别达到这两个端点的极限。因此最佳模下界和上界为 $e^{1-\sqrt{13}}$ 和 $e^{1+\sqrt{13}}$，但端点不在开盘内取到。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解答 21.2。** 展开 $|3+2\zeta^2|^2$ 得 $9+4+12\cos(2\theta)$。$3+2z^2$ 的根为 $\pm i\sqrt{3/2}$，在闭盘之外，且原点值为正，所以它就是规范因子。把两个系数互换仍得到同一边界模；相除得
+$$
+I(z)=\frac{2+3z^2}{3+2z^2}.
+$$
+分母在闭盘不为零，故 $I$ 有界全纯并连续到圆周；同模说明圆周上的商模恒为一。其盘内零点为 $\pm i\sqrt{2/3}$，都是简单零点。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解答 21.3。** $b_{1/2}$ 连续到圆周且圆上模为一，$S_2$ 在除 $1$ 以外的圆周点也有模一的径向极限。产品在盘内一致有界，支配收敛给出 $|f^*(e^{i\theta})|=e^{\cos\theta}$ 几乎处处。$e^z$ 及其倒数有界全纯，原点取值 $1$，边界模恰为 $e^{\cos\theta}$。由定理 21.1，$O_w=e^z$，所以内函数商为 $b_{1/2}S_2$。$S_2$ 不加零点，却使 $f/b_{1/2}=e^z S_2$ 沿正实半径趋零；其倒数无界，不能是规范外因子。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解答 21.4。** 令 $u=\log w-\log v$。两者指数的差
+$$
+H(z)=G_w(z)-G_v(z)=\int_{\mathbb T}\frac{\zeta+z}{\zeta-z}u(\zeta)\,dm(\zeta)
+$$
+的实部是 $u$ 的 Poisson 平均，故在 $[-\varepsilon,\varepsilon]$ 之内，给出 $O_w/O_v=e^H$ 的模界。若 $|z|\le R<1$，则核的模不超过 $(1+R)/(1-R)$，因此 $|H(z)|\le\varepsilon(1+R)/(1-R)$。将指数的幂级数去掉常数项后逐项取模，得 $|e^H-1|\le e^{|H|}-1$，即所需的复数误差界。这里比较的是原点取正值的因子；若任意乘上不同的相位，仅有 $u=0$ 也不能推出差为零。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解答 21.5。** 乘一个 $\zeta$ 得普通多项式 $A(z)=2z-z^2-1=-(z-1)^2$。根 $1$ 与本身互反共轭，故在 $Q$ 与 $Q^\#$ 中的重数相同，总重数二只能各分一重。取 $F(z)=1-z$，恰有 $|F(e^{i\theta})|^2=2-2\cos\theta$。若 $f$ 与其倒数都有界全纯，则盘内有 $|f(z)|\ge \delta>0$。边界模 $\sqrt p$ 小于 $\delta/2$ 的圆弧有正测度，而在该弧上 $|f_r-f^*|\ge\delta/2$ 对每个 $r<1$ 成立，这与 $L^2$ 径向收敛矛盾。因此这里的边界根不是选错因子造成的，它确实阻止了有界可逆。
+
+</div>
+
+[返回第二十一章习题](21_bounded_outer_functions_and_fejer_riesz.md#习题)
+
+## 第二十二章
+
+[返回章末习题](22_herglotz_measures_and_singular_inner_functions.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 取 $d\mu=(3+2\cos\theta)\,dm$。这个密度最小为 $1$，故正，且余弦积分为零，质量是 $3$。卷积 Poisson 核保留常数，并把 $\cos\theta$ 的两条频率 $\pm1$ 都乘上 $r$，从而 $P[\mu](re^{i\theta})=3+2r\cos\theta$。定理 22.1 保证唯一。全纯积分的实部为 $u$，虚部在零点为零，故恰是 $3+2z$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 原点处 $K=1$，所以 $S_\sigma(0)=e^{-(a+b)}$。在正半径，$-\log|S_\sigma(r)|=a(1+r)/(1-r)+b(1-r)/(1+r)$；乘 $1-r$ 后趋于 $2a$。在负半径，两个 Poisson 因子换位，$-\log|S_\sigma(-r)|=a(1-r)/(1+r)+b(1+r)/(1-r)$，所以极限为 $2b$。只有贴近的那个原子留下非零的一阶爆破系数。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 绝对连续部分的 Poisson 积分为 $2+r\cos\theta$，原子项为 $c(1-r^2)/|1-re^{i\theta}|^2$。若 $e^{i\theta}\ne1$，分母趋于正数，原子项消失，极限为 $2+\cos\theta$；在 $1$ 处原子项为 $c(1+r)/(1-r)$ 而发散。几乎处处边界密度不含 $c$，也不能从那一点的极限 $+\infty$ 判断系数大小；若同时知道总质量 $\mu(\mathbb T)$，减去边界密度平均 $2$ 即得 $c$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 有界全纯内函数的 Poisson 表示来自其 $H^2$ 边界，所以 $|I|\le1$。因无零，$u=-\log|I|\ge0$ 调和；又因倒数有界，$u$ 在盘内有一致上界。$|I^*|=1$ 使 $u(r\zeta)$ 几乎处处趋零，支配收敛给圆周平均趋零。但每个半径的平均都是 $u(0)$，因此 $u(0)=0$。非负调和函数在内点取零便恒为零（或用其 Herglotz 测度质量为零），故 $I$ 全盘模恒一，由最大模原理得常数。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 核满足 $0\le(1-r)P(r\zeta_0,\zeta)\le1+r\le2$，因为 $|\zeta-r\zeta_0|\ge1-r$。在 $\zeta=\zeta_0$ 时取值为 $1+r\to2$；其余点分母趋非零，故极限为零。有限测度上的支配收敛给 $2\mu(\{\zeta_0\})$。若 $\sigma$ 无原子，这个缩放极限在每个点都为零，却不表示 $P[\sigma]$ 本身为零：它在原点就是 $\sigma(\mathbb T)>0$。而 $S_\sigma(0)=e^{-\sigma(\mathbb T)}<1$，边界模几乎处处为一，故它不可能是常数。此缩放只测一点原子，不测连续奇异质量。
+
+</div>
+
+## 第二十三章
+
+[返回章末习题](23_bounded_hardy_canonical_factorization.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** $1-z^2$ 在开盘中无根，原点取值为 $1$。圆周上的 $e^{i\theta}\mapsto e^{2i\theta}$ 保持归一弧长积分，故 $\int\log|1-e^{2i\theta}|\,dm=\int\log|1-e^{i\theta}|\,dm=0$。式（23.4）得 $\sigma(\mathbb T)=0$，所以无奇异因子；也无 Blaschke 因子，且原点为正，因而它就是规范外因子。边界零点为 $1,-1$，虽使对数在那两点为负无穷，附近却只是可积的对数型奇性，两点本身零测。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 只有盘内的 $1/3$ 是零点，所以规范 $B=b_{1/3}$；$S_\sigma$ 无零且内，故边界模为 $|1-\zeta^2|$。由上一题，规范外因子为 $1-z^2$，再由分解唯一性知给定 $a\delta_i$ 正是奇异测度。三个因子原点处分别为 $1/3,e^{-a},1$，所以 $f(0)=e^{-a}/3>0$，常数相位为一。对数边界平均为零，式（23.4）的左侧为 $\log3+a$，其中分别来自零点和原子质量。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 没有零点使 $B=1$，在原点为正使 $c=1$。正文已证明边界模 $|1-\zeta|$ 的外因子是 $1-z$，所以所有这样的函数恰为 $(1-z)S_\sigma(z)$，其中 $\sigma$ 为任意有限正奇异测度，且只有 $\sigma=0$ 的一个是规范外因子。反过来乘积确实有界无零、原点为正，边界模也符合。沿 $z=r\uparrow1$，其模至多 $1-r$，所以不可能有任何一例的倒数有界，包括外因子本身。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 内函数的对数边界模几乎处处为零，故式（23.4）变为 $-\log|f(0)|=-\log|a|+\sigma(\mathbb T)$。移项得 $\sigma(\mathbb T)=\log(|a|/|f(0)|)\ge0$，因此 $|f(0)|\le|a|$。等号等价于 $\sigma$ 的质量为零；正测度质量为零即零测度，所以等号恰发生在 $f=c\,b_a$、$|c|=1$ 时。这里 $a\ne0$ 且唯一零点不是原点，保证 $\log|f(0)|$ 有限。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 两个非负调和函数 $u_i=\log M_i-\log|h|$ 之差是常数 $c_0=\log(M_2/M_1)$，而常数 $c_0$ 的 Herglotz 测度正是 $c_0\,m$。由表示唯一性有 $\mu_2=\mu_1+c_0m$；故密度从 $g_1$ 改为 $g_2=g_1+c_0$，奇异测度保持不动。重建边界对数使用 $\log M_i-g_i$，而 $\log M_2-g_2=\log M_1-g_1$，所以规范外因子的积分和原点归一也完全不变。
+
+</div>
+
+## 第二十四章
+
+[返回章末习题](24_beurling_invariant_subspaces_and_cyclic_outer_functions.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** $SM=z^{d+1}H^2$，恰好是 $M$ 中的 $z^d$ 项也为零的向量组成的子空间。单项式在 $H^2$ 中正交规范，所以 $M=\mathbb Cz^d\oplus z^{d+1}H^2$，游荡空间为 $\mathbb Cz^d$。Beurling 生成元是游荡空间的单位向量，因此形如 $c z^d$ 且 $|c|=1$；要求首个非零系数为正实数，便只能取 $c=1$。当 $d=0$ 时同样适用，生成元为一，游荡空间为常函数。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** $\psi$ 的非零系数是 $1/\sqrt2$ 与 $-1/\sqrt2$，范数平方为 $1/2+1/2=1$。$S\psi$ 的非零系数位于第一和第二阶；因此两者唯一重合的是第一阶，得
+$$
+\langle S\psi,\psi\rangle=(1/\sqrt2)(-1/\sqrt2)=-1/2.
+$$
+若 $\psi$ 是 $M\ominus SM$ 中的向量，则 $S\psi\in SM$，内积必须为零，矛盾。换成边界语言，$|\psi^*(e^{iv})|^2=1-\cos v$，这也直接给出一个非零 Fourier 系数。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 常数项是 $1$；对 $1\le j<N$，$z^j$ 项系数为 $(1-j/N)-(1-(j-1)/N)=-1/N$；$z^N$ 项只来自 $-zp_N$，系数是 $-(1-(N-1)/N)=-1/N$。所以
+$$
+(1-z)p_N-1=-\frac1N\sum_{j=1}^N z^j,\qquad
+\|(1-z)p_N-1\|_2^2=\frac1N.
+$$
+要求 $N^{-1/2}\le1/20$ 等价于 $N\ge400$，故最小的整数是 $400$。这也包括 $N=1$ 的公式，中间系数范围为空而末项仍成立。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** $S_t$ 是指数函数，盘内无零；$1-z$ 的唯一零在边界，故 $f$ 无盘内零点。$S_t$ 的边界模为一几乎处处，且由 $S_t(0)=e^{-t}<1$ 知它不是模一常数。多项式倍数 $(1-z)p_N$ 在 $H^2$ 逼近一，故 $[1-z]=H^2$；乘以等距因子 $S_t$ 并取闭包给 $[f]=S_tH^2$。按 Beurling 生成元只差常数相位的唯一性，非恒定 $S_t$ 不可能生成整个 $H^2$。所求内函数可取 $S_t$ 本身，边界模几乎处处为一。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 例 24.4 说明 $[1-z]=H^2$。乘 $z^2$ 是等距，故 $[f]=z^2H^2$，其正交补由 $1,z$ 张成。写
+$$
+h=h(0)+h'(0)z+\bigl(h-h(0)-h'(0)z\bigr).
+$$
+括号内向量属于 $z^2H^2$，而对任意 $p$，$p f$ 也属于此空间。勾股定理说明 $\|h-pf\|_2^2$ 至少为 $|h(0)|^2+|h'(0)|^2$。反过来，括号内向量可由 $p f$ 逼近，因为 $[f]=z^2H^2$；故误差下确界就是此平方和的平方根。此推理不要求下确界由某个有限阶多项式实现。
+
+</div>
+
+## 第二十五章
+
+[返回章末习题](25_hardy_model_spaces_and_finite_blaschke_compressions.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** $K_B$ 由前三个单项式张成，于是点值核是 $k_w$ 的前三项：
+$$
+k_w^B(z)=1+\bar w z+\bar w^2 z^2,\qquad
+\|k_w^B\|_2^2=1+|w|^2+|w|^4.
+$$
+压缩移位依次把 $1$ 送到 $z$、把 $z$ 送到 $z^2$、把 $z^2$ 送到零（因为 $z^3$ 正交于该空间）。用列记像得
+$$
+[T_B]_{(1,z,z^2)}=
+\begin{pmatrix}0&0&0\\1&0&0\\0&1&0\end{pmatrix}.
+$$
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 利用 $K_{z b_{1/2}}=K_z\oplus z K_{b_{1/2}}$，第一向量是 $1$，第二向量是
+$$
+\frac{\sqrt3}{2}\frac{z}{1-z/2}.
+$$
+因 $\|k_{1/2}\|_2^2=(1-1/4)^{-1}=4/3$ 且乘 $z$ 等距，第二向量的模长为一；它无常数项，故与第一向量正交。两个特征向量可以取 $k_0=1$ 与 $k_{1/2}=(1-z/2)^{-1}$，它们属于 $K_B$ 因为两个核读取的点都是 $B$ 的零点。由后移公式，特征值分别是 $0$ 与 $1/2$。特征向量之间并不正交，因 $\langle k_0,k_{1/2}\rangle=k_0(1/2)=1$；这不与上面的正交规范基矛盾，后者不要求由特征向量组成。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 后移给 $T_B^*u_{a,0}=\bar a u_{a,0}$ 及 $T_B^*u_{a,1}=u_{a,0}+\bar a u_{a,1}$，所以
+$$
+[T_B^*]_{(u_{a,0},u_{a,1})}
+=\begin{pmatrix}\bar a&1\\0&\bar a\end{pmatrix}.
+$$
+$\bar a$ 是唯一特征值，而减去 $\bar a I$ 的矩阵秩为一，故特征空间只有一维。不存在两个线性独立的特征向量，因此不存在把它对角化的基。这在 $a=0$ 时仍成立。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 因为 $S_t(0)=e^{-t}$ 是正实数，命题 25.1 在 $w=0$ 给出
+$$
+k_0^{S_t}(z)=1-e^{-t}S_t(z),\qquad
+\|k_0^{S_t}\|_2^2=1-e^{-2t}>0.
+$$
+这个非零核属于 $K_{S_t}$。另一方面，$S_t$ 的指数表达式意味着它在盘内无零。有限积的「次数零则模型空间为零」依赖内函数是有限 Blaschke 积；单原子的奇异内函数无盘内零点，但不是模一常数。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** $0$ 是单根，$a$ 是二重根，且 $a\ne0$。对于 $T_B^*$，在 $0$ 处取长度一的链 $(1)$，后移把它送到零；在 $\bar a$ 处取长度二的有序链
+$$
+\left(\frac1{1-\bar a z},\ \frac{z}{(1-\bar a z)^2}\right).
+$$
+减去 $\bar a I$ 后第二项送到第一项，第一项送到零；由于每项代表在 $a$ 的点值或一阶导数，而这些泛函在 $BH^2$ 上均为零，所以它们确在 $K_B$。这两条链是不同特征值的广义特征链，合起来独立；其长度之和等于 $\dim K_B=3$，故已是完整的块分解。$T_B$ 取共轭特征值且块大小不变，所以特征多项式是 $\lambda(\lambda-a)^2$。幂零块长度一而 $a$ 块长度二，最小多项式必须被 $\lambda$ 及 $(\lambda-a)^2$ 整除，两因子互素，它们的乘积也确实使算子为零，因此最小多项式同样为 $\lambda(\lambda-a)^2$。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**习题 26.1 解。** 两个点和值的第一个已为零，因此 $P=\begin{pmatrix}1&1\\1&5/4\end{pmatrix}$，消去首主元得到 $5/4-1=1/4>0$。约简读数是 $g(1/2)=(1/4)/(1/2)=1/2$；选 $g\equiv1/2$，还原即 $f(z)=z/2$。两处原始数值都由代入得到，而且盘内模的上确界为 $1/2\le1$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**习题 26.2 解。** 若 $f(0)=0$，Schwarz 引理强制 $|f(1/3)|\le1/3$，不能等于 $1/2$。对应 $P=\begin{pmatrix}1&1\\1&27/32\end{pmatrix}$，二阶行列式 $27/32-1=-5/32<0$，故矩阵也显示不可行。这两个证据其实是同一个约简条件的函数式和矩阵式。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**习题 26.3 解。** 用 $a=1/2,b=1/3$，第二点 $0$ 变为 $u=-1/2$，第二值 $0$ 变为 $v=-1/3$，所以约简读数是 $g(-1/2)=2/3$。选 $g\equiv2/3$，式（26.3）给
+$$
+f(z)=\frac{1/3+(2/3)(z-1/2)/(1-z/2)}
+           {1+(2/9)(z-1/2)/(1-z/2)}
+=\frac{9z}{16-5z}.
+$$
+代入 $z=0$ 得零，代入 $z=1/2$ 得 $(9/2)/(27/2)=1/3$。它合乎 Schur 界，因为还原式把模小于一的函数送回圆盘。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**习题 26.4 解。** 在任一内点取模一会由最大模原理迫使 Schur 函数恒等于这个模一常数，所以第二处无论多近都不能取零。矩阵中也可见，第一对角是零、第二列的第一项却为 $(1-z_1\bar z_2)^{-1}\ne0$，违背半正定要求。若所有目标都改为 $i$，所有分子皆为零，矩阵是零，唯一解为 $f\equiv i$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**习题 26.5 解。** 删首点后，读数为 $(1/2,-1/2)\mapsto(1/4,-1/4)$，所以
+$$
+\widehat P=\begin{pmatrix}5/4&17/20\\17/20&5/4\end{pmatrix}.
+$$
+对角项是 $(1-1/16)/(1-1/4)=5/4$，非对角项是 $(1+1/16)/(1+1/4)=17/20$。两特征值是 $21/10,2/5$，都正，原矩阵按式（26.4）秩三。取 $g(\zeta)=\zeta/2$ 满足新读数，还原 $f(z)=z^2/2$，验证在两个非零节点都给 $1/8$。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**习题 27.1 解。** 设 $\gamma=\|f\|_\infty$，因 $b\ne0$ 有 $\gamma>0$。对 $f/\gamma$ 用 Schwarz 引理，$|b|/\gamma\le a$，故最小可能值不小于 $|b|/a$。$f(z)=bz/a$ 取到下界；取等时 Schwarz 引理的等号情形也迫使它为此函数。临界归一目标是 $0,ae^{i\arg b}$，故 Pick 矩阵的四个元素全是一，秩一，与唯一线性 Blaschke 因子一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**习题 27.2 解。** 此时 $D=cI$，$K^{-1/2}DKD^*K^{-1/2}=|c|^2I$，故 $\gamma_*=|c|$。临界矩阵 $\gamma_*^2K-|c|^2K$ 为零，次数零；唯一最优解就是 $f\equiv c$。节点数给的是矩阵最大可能秩，并不强制彼此无矛盾的同常数数据消耗非平凡因子。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**习题 27.3 解。** 对任一插值 $f$，偶部 $E(z)=(f(z)+f(-z))/2$ 仍插三点且 $\|E\|_\infty\le\|f\|_\infty$。其幂级数只含偶次，故 $E(z)=H(z^2)$，其中 $\|H\|_\infty=\|E\|_\infty$（平方映射覆盖圆盘），$H(0)=0$、$H(a^2)=b$。Schwarz 引理给 $\|f\|_\infty\ge |b|/a^2$。函数 $f(z)=bz^2/a^2$ 取到它。临界归一数据来自常数相位乘 $z^2$，Pick 元素为 $1+z_i\bar z_j$，由独立列向量 $(1,1,1)^\mathsf T$、$(0,a,-a)^\mathsf T$ 生成，其秩二而矩阵大小三。于是定理 27.1 给唯一最优解。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**习题 27.4 解。** 代入第 26 章的圆盘自同构恒等式，消去 $1-z_i\bar z_j$ 后，
+$$
+P_{ij}=\frac{1-|a|^2}{(1-\bar a z_i)(1-a\bar z_j)} .
+$$
+这是一个非零向量与其共轭转置的乘积，所以秩一。$n\ge2$ 使矩阵奇异，已给 $\phi_a$ 正是定理 27.1 保证的唯一插值；不能从各点分别选不同变换。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**习题 27.5 解。** $z/2$ 满足读数，范数 $1/2<1$；$z^2$ 也满足，且是次数二、范数一的有限积。第 26.1 题的矩阵行列式为 $1/4>0$，故秩二，任何有限积解次数至少二；$z^2$ 达到此下界。另一方面，任意有界解的最小范数由练习 27.1 是 $1/2$，其唯一取等者 $z/2$ 不是单位模边界的有限 Blaschke 积。一个优化的是允许的盘内模，一个是在固定单位模内函数类里优化次数。
+
+</div>

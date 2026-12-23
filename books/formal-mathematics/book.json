@@ -64,6 +64,46 @@
       "title": "第十章　可以判定、可以分情况，不是一回事"
     },
     {
+      "id": "well-founded-recursion-and-decreasing-measures",
+      "file": "11_well_founded_recursion_and_decreasing_measures.md",
+      "title": "第十一章　不必沿构造子的原路回退：良基递归"
+    },
+    {
+      "id": "stable-merge-sort-and-a-checkable-specification",
+      "file": "12_stable_merge_sort_and_a_checkable_specification.md",
+      "title": "第十二章　排序以后谁仍在谁前面：稳定归并的可检查规格"
+    },
+    {
+      "id": "binary-search-partition-invariant-and-optimal-queries",
+      "file": "13_binary_search_partition_invariant_and_optimal_queries.md",
+      "title": "第十三章　二分搜索返回的是哪个位置，凭什么不可能漏掉更早的一个"
+    },
+    {
+      "id": "certified-root-brackets-with-inexact-oracles",
+      "file": "14_certified_root_brackets_with_inexact_oracles.md",
+      "title": "第十四章　中点的符号说不准，还能放心缩小实根区间吗"
+    },
+    {
+      "id": "exact-linear-system-consistency-certificates",
+      "file": "15_exact_linear_system_consistency_certificates.md",
+      "title": "第十五章　线性方程组有没有解，能不能只看几行证据"
+    },
+    {
+      "id": "rank-and-affine-solution-space-certificates",
+      "file": "16_rank_and_affine_solution_space_certificates.md",
+      "title": "第十六章　找到几个解以后，怎样证明没有漏掉其他方向"
+    },
+    {
+      "id": "rational-linear-inequalities-and-farkas-certificates",
+      "file": "17_rational_linear_inequalities_and_farkas_certificates.md",
+      "title": "第十七章　一组线性不等式无解，怎样用原来的几行证明"
+    },
+    {
+      "id": "exact-linear-objective-and-optimality-certificates",
+      "file": "18_exact_linear_objective_and_optimality_certificates.md",
+      "title": "第十八章　求解器报了一个最优值，你凭什么能检查它"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

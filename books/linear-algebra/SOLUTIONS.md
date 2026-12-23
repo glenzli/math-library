@@ -1048,3 +1048,379 @@ $$
 因此 $e_1,v_i,v_{-i}$ 是三个不同直和分量中的非零向量，线性无关，构成 $\mathbb C^3$ 的一组 Jordan 基。相应矩阵为 $\operatorname{diag}(2,i,-i)$。
 
 </div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** $e_1,Te_1,T^2e_1$ 就是 $e_1,e_2,e_3$，构成循环基。$T^3e_1=2e_1$，且前三个向量无关，故 $e_1$ 的最小关系为 $t^3-2$，从循环性知 $m_T=\chi_T=t^3-2$。若有有理特征值，则它是 $t^3-2$ 的有理根。若该根写成互素整数 $a/b$（$b>0$），有 $a^3=2b^3$。左侧中因子 $2$ 的指数是 $3$ 的倍数，右侧是 $1$ 模 $3$，矛盾。故没有有理特征值。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 对 $v=(a,b)$，$Tv=(2a,3b)$，两向量作列得行列式 $3ab-2ab=ab$。所以恰在 $a,b$ 都非零时，$v,Tv$ 构成循环基。若有一个坐标为零，整条轨道都在相应坐标轴上，不可能张成全空间。例如 $v=(1,1)$、$Tv=(2,3)$ 就是一个循环基。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 取两个伴随块各自的第一标准向量，组成直和向量 $v=(e_1,e_1)$。多项式要消去 $v$，必须在两块分别被 $p^2$ 与 $q$ 整除。因 $p$ 与 $q$ 互素，等价于被 $p^2q$ 整除。故 $m_v=p^2q$，次数为 $5$，正是空间维数。于是 $v,Tv,\ldots,T^4v$ 是循环基，在这个基中矩阵就是 $C(p^2q)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** $e_-(t)=(t-1)^2/4$ 对模 $(t-1)^2$ 的余数为零，而在 $t=-1$ 的值为一，所以对模 $t+1$ 的余数为一。令 $e_+(t)=1-e_-(t)$，则相反地模 $(t-1)^2$ 为一、模 $t+1$ 为零。故 $(T-I)^2/4$ 是到 $\ker(T+I)$ 的投影，$I-(T-I)^2/4$ 是到 $\ker(T-I)^2$ 的投影。因两个余数条件覆盖 $m_T$ 的互素因子，这两个算子确为幂等、互相乘为零且和为 $I$。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 两块都被 $p^2$ 消去，而大块的第一标准向量没有更短的关系，所以 $m_T=p^2$。其次数 $2\deg p$ 小于空间维数 $3\deg p$，故不存在循环向量。在小块取第一标准向量、大块分量取零，最小关系是 $p$；在大块取第一标准向量、小块分量取零，最小关系是 $p^2$，分别实现两个次数。也可以在大块的多项式模型 $F[t]/(p^2)$ 中用 $p$ 的剩余类实现前一种，因为恰在乘子的多项式被 $p$ 整除时乘积为零。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** $tI-J$ 的项中有 $-1$，故 $\Delta_1=1$。其行列式为 $(t-\lambda)^2$，故 $\Delta_2=(t-\lambda)^2$。两个不变因子为 $1$ 与 $(t-\lambda)^2$，相应的伴随标准形只有一个块
+$$
+C((t-\lambda)^2)=\begin{pmatrix}0&-\lambda^2\\1&2\lambda\end{pmatrix}.
+$$
+公式在特征二仍成立，此时 $2\lambda=0$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** 先把 $C(p^2)$ 与 $C(q^2)$ 合并：两个第一标准向量之和的最小关系是 $\operatorname{lcm}(p^2,q^2)=p^2q^2$，次数等于这两个块的空间维数之和，所以确实合成 $C(p^2q^2)$。此时保留 $C(p)$，因为 $p$ 整除 $p^2q^2$，列表 $(p,p^2q^2)$ 已是有理标准形。若将最后两块再合成一条，最小关系仍是 $p^2q^2$，不能覆盖总维数又多出 $\deg p$ 的空间，故不能再合并。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 在 $R/(f_i)$ 中，$g$ 的剩余类被乘 $p^j$ 消去等价于 $f_i\mid p^j g$，还等价于 $f_i/\gcd(f_i,p^j)\mid g$。令 $d_i=\gcd(f_i,p^j)=p^{\min(j,e_i)}$，乘 $f_i/d_i$ 给从 $R/(d_i)$ 到这个核的同构：它生成所需倍数，并且核恰是 $(d_i)$。所以每块核维数为 $\deg d_i$，求和得所述公式。对 $j\ge1$，将相邻两式相减，有
+$$
+\frac{\dim\ker p(T)^j-\dim\ker p(T)^{j-1}}{\deg p}
+=\#\{i:e_i\ge j\},
+$$
+因为每个 $\min(j,e_i)-\min(j-1,e_i)$ 恰为该条件的指示量。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** $t,t+1$ 的最大公因子为 $1$，故 $\Delta_1=1$；$\det P=t^3$，故 $\Delta_2=t^3$。显式操作也可做到：第二列减第一列，得到 $\begin{pmatrix}t&1\\0&t^2\end{pmatrix}$；交换列得到 $\begin{pmatrix}1&t\\t^2&0\end{pmatrix}$；第二行减第一行的 $t^2$ 倍，再从第二列减第一列的 $t$ 倍，成为 $\operatorname{diag}(1,-t^3)$。最后将第二行乘 $-1$，标成首一的 $\operatorname{diag}(1,t^3)$。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 整除链等价于每个不可约因子的指数各自非降。特征多项式给出两列指数的总和分别为 $5,3$，最小多项式给出末项指数分别为 $3,2$。因此 $p$ 的正指数序列只能是 $(2,3)$ 或 $(1,1,3)$，$q$ 的只能是 $(1,2)$。把各序列的末端对齐，不足处在前面补零（不能有双方都为零的位置，因为只列非单位因子），得到恰两个列表：
+$$
+(p^2 q,\ p^3 q^2),\qquad (p,\ p q,\ p^3 q^2).
+$$
+对每个列表取相应的伴随块直和，它已经满足整除链，特征多项式和最小多项式分别由乘积与末项给出，确实实现要求。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** 取 $q_1=(-1,1)^\top/\sqrt2$，它是 $-1$ 的单位特征向量；补 $q_2=(1,1)^\top/\sqrt2$。由 $Aq_1=-q_1$ 和 $Aq_2=(5,-1)^\top/\sqrt2$，得 $q_1^\top Aq_2=-3$、$q_2^\top Aq_2=2$，所以 $Q^\top A Q=\begin{pmatrix}-1&-3\\0&2\end{pmatrix}$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** 三个非零元素的模都为一，所以 $\|A\|_F^2=3$；两个特征值都是 $1$，模平方之和是 $2$。差等于 $1$，是严格上三角元素 $i$ 的模平方，故 $A$ 不正规，不能酉对角化。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** 写 $\theta=\pi/8$，第一对角元是 $2\cos^2\theta-2\sin\theta\cos\theta=1+\cos2\theta-\sin2\theta=1$，由迹为二第二个也是一。行列式为三，因此若非对角元为 $b,c$，有 $1-bc=3$，得 $bc=-2$。二阶特征方程为 $(z-1)^2+2=0$，谱即 $1\pm i\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 写 $A=(1/2)I+N$，其中 $N^2=0$ 且 $Ne_2=4e_1$。二项式展开给 $A^k e_2=4k2^{1-k}e_1+2^{-k}e_2$。两项最终都趋零，但 $k=1$ 时输出的长度是 $\sqrt{16+1/4}>1$，输入长度是一，所以第一步已经放大，原因是非对角项不受对角特征值单独控制。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 特征多项式 $z^2+1$ 没有实根，而实上三角矩阵的对角线全是实特征值，故实正交上三角化不可能。复向量 $(1,-i)^\top/\sqrt2$ 和 $(1,i)^\top/\sqrt2$ 分别对应 $i$ 与 $-i$，用共轭内积检查它们相互正交且范数各为一。它们组成的酉矩阵将 $A$ 对角化。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 题解。** 令 $w=(1,1)^\top/\sqrt2$、$v=(1,2,0)^\top/\sqrt5$，则 $A=\sqrt{10}\,vw^\top$。因此 $P=\sqrt{10}\,ww^\top$、$U=vw^\top$，后者把 $w$ 映成 $v$ 并杀掉 $w^\perp$。取 $w_\perp=(1,-1)^\top/\sqrt2$，它可映到与 $v$ 正交的 $e_3$；于是 $x\mapsto v(w^\top x)+e_3(w_\perp^\top x)$ 在两条正交方向上保持长度，是一个所求延拓。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 题解。** $A^\top A=\operatorname{diag}(1,4)$，所以 $P=\operatorname{diag}(1,2)$，$Q=\begin{pmatrix}0&1\\1&0\end{pmatrix}$。$Q$ 为可逆情形唯一的最近正交矩阵，平方距离 $0^2+1^2=1$。它翻转取向；在最小奇异值对应的第一坐标反向一次，得 $W=Q\operatorname{diag}(-1,1)=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，其平方距离为 $5=1+4\cdot1$，达到保取向下界。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 题解。** $P=A$，其像是第一坐标线，部分等距在该线上为恒等、在其余坐标上为零。所有最近酉矩阵恰有块形式 $\operatorname{diag}(1,W_0)$，其中 $W_0$ 为二阶酉矩阵；平方距离为 $(3-1)^2+(0-1)^2+(0-1)^2=6$。要求实正交保取向时，$W_0$ 改为任意二阶实旋转，距离仍为六。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 题解。** 在 $(1,1)^\top/\sqrt2$ 与 $(1,-1)^\top/\sqrt2$ 上，$A$ 的特征值分别是 $3,-1$，故 $P$ 的特征值为 $3,1$，$Q$ 的特征值为 $1,-1$。转回标准基，$P=\begin{pmatrix}2&1\\1&2\end{pmatrix}$、$Q=\begin{pmatrix}0&1\\1&0\end{pmatrix}$，直接块乘即得 $QP=\begin{pmatrix}1&2\\2&1\end{pmatrix}=A$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 题解。** 极分解给 $P=\operatorname{diag}(4,2,1/2)$、$Q=\operatorname{diag}(1,1,-1)$。$Q$ 的行列式为负，要保取向就在最小奇异值的第三坐标再反向一次，得到 $W=I$。不要求取向时平方距离为 $9+1+1/4=41/4$；要求后为 $9+1+9/4=49/4$，恰多 $2=4(1/2)$。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**练习 17.1 题解。** 一个简单张量 $u\otimes v$ 的四个坐标组成矩阵 $uv^T$，其列都与 $u$ 成比例，秩至多为一。所给张量的坐标矩阵为二阶恒等，秩二，所以不是简单张量。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**练习 17.2 题解。** 秩为 $2\cdot1=2$，定义域维数为 $3\cdot4=12$，所以核维数为十。两个核项的维数是 $1\cdot4=4$ 与 $3\cdot3=9$；用证明中的四部分分解，两项的交恰为 $\ker A\otimes\ker B$，维数三，故和的维数也是 $4+9-3=10$。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**练习 17.3 题解。** 逐一配对得 $3\cdot4=12,3\cdot2=6,1\cdot4=4,1\cdot2=2$。算子范数是最大的正奇异值 $12$，等于两因子算子范数之积。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**练习 17.4 题解。** $AX=(7,-2,4)$，右乘 $B^T$ 得 $(2,5)$。列展开为 $(1,3,0,-1,2,1)^T$，而 $B\otimes A$ 的两行为 $(0,0,1,2,1,2)$ 和 $(1,2,1,2,0,0)$。乘积为 $(2,5)^T$，正是结果的列展开。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**练习 17.5 题解。** 取 $A=X=1,B=i$，则 $AXB^*=-i$。如果误用 $B\otimes A$，会给 $i$。正确的是将 $B^*=(\bar B)^T$ 代入原转置公式，得到 $(\bar B\otimes A)\operatorname{vec}X=-i$。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**练习 18.1 题解。** 按 $(12),(13),(23)$ 顺序，三个子式为 $2,-1,-2$，故面积为 $\sqrt{4+1+4}=3$。两向量范数平方分别是 $2,5$，内积为 $-1$，Gram 行列式为 $2\cdot5-(-1)^2=9$，开方同样是 $3$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**练习 18.2 题解。** $AB=\bigl(\begin{smallmatrix}2&-2\\1&-1\end{smallmatrix}\bigr)$，行列式为零。对中间索引 $(12),(13),(23)$，$A$ 的子式依次为 $1,1,-1$，$B$ 的为 $1,-2,-1$，三个乘积是 $1,-2,1$，和为零。这里每项都可非零，行列式仍会因为符号抵消而消失。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**练习 18.3 题解。** 前两个奇异值是 $5,3$，最大面积增益为 $15$，由 $e_1,e_2$ 取得。$e_1,e_3$ 的像仍正交，边长为 $5,2$，面积增益为 $10$，低于最大值。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**练习 18.4 题解。** 在行列式的列多线性展开中，选集合 $I$ 的 $k$ 列取自 $tA$，其余列取自恒等矩阵。按这些恒等列展开，留下同一个 $I$ 的行列索引，符号为正，贡献 $t^k\det A_{I,I}$。求和正是外幂矩阵的对角和；$k=0$ 时为一。若 $r=\operatorname{rank}A$，恰有 $r$ 个正奇异方向，非零外幂方向来自它们的所有 $k$ 元组，所以秩为 $\binom rk$（$k>r$ 时为零）。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**练习 18.5 题解。** 由外幂的复合性和算子范数的次乘性，$\|\bigwedge^k(AB)\|_{\rm op}\le\|\bigwedge^k A\|_{\rm op}\|\bigwedge^k B\|_{\rm op}$；用定理 18.3 读三个范数即得。取 $A=\operatorname{diag}(3,1)$、$B=\operatorname{diag}(1,3)$，则 $AB=3I$，$k=1$ 时左为 $3$、右为 $9$；$k=2$ 两侧均为 $9$。满维外幂是一维，恰是行列式取绝对值。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1。** 保留 $7,4$，余下奇异值为 $2,1$。由定理 19.2，算子范数的最小误差是 $2$，Frobenius 范数是 $\sqrt{2^2+1^2}=\sqrt5$，而 $S_1$ 是 $2+1=3$。$A_2=\operatorname{diag}(7,4,0,0)$ 同时达到它们。因第二、第三奇异值间有严格间隔，定理 19.3 给这个 Frobenius 最佳矩阵唯一；这里没有从误差值本身推断其他两种范数的唯一性。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2。** 取任意单位向量 $q\in\operatorname{span}(e_2,e_3)$，并令 $P=e_1e_1^*+qq^*$。定理 19.3 要求保留 $e_1$、舍弃 $e_4$，并在二重特征空间里留一维，故全部最佳矩阵是
+$$
+B=PA=5e_1e_1^*+3qq^* .
+$$
+相位不同而张成同一直线的 $q$ 给同一个投影；例如在实数上 $q$ 与 $-q$ 重复，在复数上乘单位复数也重复。若直线不同，则 $qq^*$ 不同，$B$ 也不同。舍去的奇异值为 $3,1$，最小误差 $\sqrt{10}$。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3。** 对这族候选，误差矩阵为 $\operatorname{diag}(4-b,2)$，故算子范数为 $\max(|4-b|,2)$。定理 19.2 给全局最小值二，于是该族恰在 $|4-b|\le2$，即 $2\le b\le6$ 时最佳。Frobenius 平方误差为 $(4-b)^2+4$，而全局最小平方误差为四，所以只有 $b=4$ 两种范数都最佳。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4。** 若只读算子范数，则最佳下界是 $\sigma_2(A)=4$，只能直接推出至少一条奇异轴不短于四。取 $j=2$ 的式（19.2）则给 $\sigma_2(A-B)\ge\sigma_3(A)=2$，从而确认还有第二条长度不小于二的轴。取 $B=6u_1v_1^*$ 正好删掉原来最长的项，其余谱为 $4,2,0$，故两条下界同时达到。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5。** 算子范数只读尾部的最大值。秩至多一时这仍至少是四；秩二时可做到三，故最低是二。Frobenius 范数把尾部合在一起，秩二的最好误差为 $\sqrt{3^2+2^2+1^2}=\sqrt{14}>3$，而秩三时为 $\sqrt{2^2+1^2}=\sqrt5<3$，故必须至少为三。一个是最坏单方向损失，一个是所有方向的平方损失之和，因此对同一个数值阈值给出不同的预算。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1。** 阈值一与 $5,2,0.3,0.1$ 的距离分别为 $4,1,0.7,0.9$，均严格大于 $0.2$，故命题 20.1 保证数值秩始终为二。在阈值 $0.3$ 处，未扰动时因采用严格大于，只计前两项。取扰动 $\operatorname{diag}(0,0,0.2,0)$，其算子范数刚好为 $0.2$，第三项变为 $0.5$，数值秩变为三。正好贴着阈值的项，没有正的扰动余量。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2。** 以 $e_1,e_2$ 为输出基，$f_1,f_2,f_3$ 为输入基。正负谱分别由 $(e_1,\pm f_1)/\sqrt2$、$(e_2,\pm f_2)/\sqrt2$ 给出，是 $\pm3,\pm1$，另一个特征向量 $(0,f_3)$ 给零。五个向量规范正交，已是全基。因为 $f_3\in\ker A$，与它相配的输出是零，没有正长度可再分成一对非零正负特征值；矩形差额恰表现为零特征方向。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3。** 奇异值按序都为 $1+\delta,1$，没有任何改变量。差矩阵为 $\operatorname{diag}(-\delta,\delta)$，算子范数为 $\delta$；原谱间隔 $g=\delta$，所以不满足式（20.3）的 $\varepsilon<g$。第一左、右方向都从 $e_1$ 换到 $e_2$，夹角为 $\pi/2$。让 $\delta$ 任意小仍有这一换位，说明要把误差和间隔比较，而不是只说绝对误差小。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4。** $\widetilde A$ 的两个特征值为 $(5\pm\sqrt{10})/2$，均为正，所以第一奇异方向就是第一特征方向。令其在第一象限与 $e_1$ 夹角 $\theta$，旋转消去非对角元给 $\tan(2\theta)=2(1/2)/(4-1)=1/3$，其中 $0<2\theta<\pi/2$。因此
+$$
+\sin\theta=\sqrt{\frac{1-3/\sqrt{10}}2}\approx0.1602 .
+$$
+这里 $g=3$、$\varepsilon=1/2$。忽略式（20.4）左侧右空间项，只保留左空间误差，就得上界 $\sqrt2/(5)\approx0.2828$，大于实际值。本例因矩阵正定且对称，左右距离相同，若两项一起用还可将上界除以 $\sqrt2$，得 $1/5$。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5。** 投影 $P$ 与 $H=\mathcal H(A)$ 交换；在 $\operatorname{im}(I-P)$ 上，$H$ 的所有特征值 $\lambda$ 都不超过 $b$，所以 $|\,\lambda-\alpha\,|\ge\alpha-b>0$。在其规范正交特征基中逐坐标平方相加，得到
+$$
+(\alpha-b)\|(I-P)w\|\le
+\|(H-\alpha I)(I-P)w\|
+=\|(I-P)(H-\alpha I)w\|\le\|(H-\alpha I)w\|.
+$$
+对题中例子，$P$ 的像由 $w_1^+$ 张成，$b=2$，故左端脱离长度为 $1/2$。残差为 $(2-5)w_2^+/2$，范数为 $3/2$，除以 $5-2$ 同样给 $1/2$。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 展开 $(A+E)^3$ 的一次项得到 $A^2E+AEA+EA^2$。在 $(\lambda,\mu)$ 谱块上，它的系数为 $\lambda^2+\lambda\mu+\mu^2$；对 $\lambda\ne\mu$，恰等于 $(\lambda^3-\mu^3)/(\lambda-\mu)$，对 $\lambda=\mu$，则等于 $3\lambda^2=f'(\lambda)$。剩下的项至少含两个 $E$，其范数为 $O(\|E\|_{\rm op}^2)$。三个一次项一般不能合成 $3A^2E$，因为 $A$ 与 $E$ 未必对易。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 从 (21.2) 取迹，余量仍为 $o(\|E\|_{\rm op})$，因为固定维数下 $|\operatorname{tr}Z|\le n\|Z\|_{\rm op}$。当 $\lambda\ne\mu$，$\operatorname{tr}(P_\lambda E P_\mu)=\operatorname{tr}(P_\mu P_\lambda E)=0$。当 $\lambda=\mu$，该迹等于 $\operatorname{tr}(P_\lambda E)$。故导数的迹为 $\sum_\lambda f'(\lambda)\operatorname{tr}(P_\lambda E)=\operatorname{tr}(f'(A)E)$。矩阵的非对角块差商仍然存在，只是在取迹时被投影的正交性消去了。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 对角块用 $f'(1)=1,\ f'(4)=1/4$。两个非对角块用 $[f(4)-f(1)]/(4-1)=(\log4)/3$，故
+$$
+L_{\log}(A)[E]=
+\begin{pmatrix}
+E_{11}&(\log4)E_{12}/3\\
+(\log4)E_{21}/3&E_{22}/4
+\end{pmatrix}.
+$$
+若用 $f'(A)E$，上、下非对角元分别乘以 $1$ 与 $1/4$。当 $E_{12}\ne0$ 且 $E$ 是 Hermitian 时，两值不再互为共轭，不可能是这个 Hermitian 矩阵函数的导数。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 标量不等式 $\big||s|-|t|\big|\le|s-t|$ 使 (21.3) 的 $K=1$ 适用。若 $A\mapsto |A|$ 在零处有一个实线性导数 $L$，对非零 Hermitian 方向 $E$，取正数 $t\downarrow0$ 得 $|tE|/t=|E|$，所以 $L(E)=|E|$。换成方向 $-E$，仍得 $L(-E)=|E|$；线性性却要求 $L(-E)=-L(E)$，矛盾。范数 Lipschitz 与零谱处的可微性是两件事。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 记 $E=\begin{pmatrix}U&v\\v^*&e\end{pmatrix}$，其中 $U$ 为 $2\times2$、$e$ 为标量，取 $q=f^{[1]}(\lambda,\mu)$。则
+$$
+L_f(A)[E]=
+\begin{pmatrix}f'(\lambda)U&qv\\ qv^*&f'(\mu)e\end{pmatrix}.
+$$
+若在前两个坐标换酉基 $W$，新表示为 $U'=W^*UW,\ v'=W^*v$、$e'=e$。套入同一公式后所得上方块和交叉块只是原来的 $W^*\,(\cdot)\,W$ 与 $W^*(\cdot)$，即整个导数矩阵按 $\operatorname{diag}(W,1)$ 作酉换基。线性映射本身不依赖那一重谱空间的具体基。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** $S=\operatorname{diag}(2,3)$，因此 Sylvester 映射在对角元上分别乘 $4,6$，在每个非对角元上乘 $5$。故
+$$
+X=\begin{pmatrix}1/4&4/5\\4/5&-1/3\end{pmatrix}.
+$$
+$SX+XS$ 的对应项依次为 $4(1/4)=1$、$5(4/5)=4$、$5(4/5)=4$、$6(-1/3)=-2$，正好得到 $E$。这也显示非对角元的分母必须同时取两边的特征值。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 此处 $s=\sqrt a,t=\sqrt b$，还知道 $\|A-B\|_{\rm op}=|a-b|$，因为第二坐标差为零。第一条的左边为 $|\sqrt a-\sqrt b|$，等于 $|a-b|/(\sqrt a+\sqrt b)$，所以取等。第二条的左边为 $|a^{-1/2}-b^{-1/2}|=|\sqrt a-\sqrt b|/(\sqrt a\sqrt b)=|a-b|/[st(s+t)]$，也取等。所以不必构造非对易例子，两个估计的常数已经由标量差决定。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 代入 $S^{-1}=\operatorname{diag}(1/2,1/3)$ 与前题的 $X$，得到
+$$
+-S^{-1}XS^{-1}=
+\begin{pmatrix}
+-1/16&-2/15\\
+-2/15&1/27
+\end{pmatrix}.
+$$
+对 $f(t)=t^{-1/2}$，有 $f^{[1]}(4,9)=(1/2-1/3)/(4-9)=-1/30$；乘以原方向的对应项 $4$，得 $-2/15$，与 Sylvester 再逆矩阵求导的结果相同。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 由 (22.1)，对任意向量 $v$，
+$$
+v^*Xv=\int_0^\infty (e^{-uS}v)^* E(e^{-uS}v)\,du .
+$$
+若 $E\succeq0$，被积量非负。若 $E\succ0$ 且 $v\ne0$，由于 $e^{-uS}$ 每个有限 $u$ 都可逆，被积量处处严格正；在 $u=0$ 附近连续，所以积分严格正。证明只用了同一矩阵分别从两边做合同变换，不要求它与 $E$ 对易。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 取一维 $A=\delta$、$B=0$，其中 $0<\delta\le1$。平方根差为 $\sqrt\delta$，正好等于 (22.4) 的右边。如果存在固定的 $C$ 使 $\sqrt\delta\le C\delta^\alpha$，就有 $\delta^{1/2-\alpha}\le C$ 对全部这种 $\delta$ 成立；当 $\alpha>1/2$，令 $\delta\downarrow0$ 矛盾。由此精确指出，失去离零的距离后，即使在有界半正定矩阵集内，也不能统一改回较高的误差幂次。
+
+</div>

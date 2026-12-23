@@ -15,6 +15,16 @@
 7. [加法关系为什么还需要正则性](07_cauchy_jensen_and_regularity.md)
 8. [离散 Euler–Lagrange 方程与边界项](08_discrete_euler_lagrange_and_boundary_terms.md)
 9. [一维迭代何时停在固定点，何时来回摆](09_scalar_iterations_fixed_points_and_two_cycles.md)
+10. [正矩阵递推与 Perron 比例极限](10_positive_matrix_recurrences_and_perron_limits.md)
+11. [不可约递推与周期类](11_irreducible_matrix_recurrences_and_cyclic_classes.md)
+12. [系数每隔几步重复，怎样判断递推的长期行为](12_periodic_matrix_recurrences_and_floquet_multipliers.md)
+13. [每轮输入相同，解什么时候也能每轮相同](13_periodic_forcing_and_resonance_for_recurrences.md)
+14. [除以最低模态以后，差分能量为什么只剩相邻落差](14_discrete_ground_state_transform_and_gap.md)
+15. [第几个差分模态，为什么正好变那么多次号](15_jacobi_eigenvector_nodes_and_signed_energies.md)
+16. [只从链的左端测量，能否读回整条差分链](16_jacobi_boundary_resolvent_and_spectral_measure.md)
+17. [只改一个端点，两份频率怎样确定整条链](17_boundary_rank_one_perturbation_and_two_spectra_inverse.md)
+18. [Fréchet 差分与广义多项式](18_frechet_differences_and_generalized_polynomials.md)
+19. [Hyers 稳定性、二进尺度与临界指数](19_hyers_stability_dyadic_scales_and_critical_exponent.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,3 +33,7 @@
 与组合数学的生成函数、动力系统中的迭代及数值分析的离散化互相连接。
 
 第六章完成高阶线性递推的重根、共振与输入卷积，第七章说明加法及中点方程在何种正则条件下只能是直线。第八章从逐段代价导出自然边界和非线性通量平衡；第九章区分局部吸引、中性收敛和单调迭代的二周期。后续可处理高维差分动力系统和更多泛函方程。
+
+第十四章用离散正基态重写路径能量和谱隙；第十五章用带符号的能量分解核查各阶本征向量的节点数。
+
+第十八章从等步高阶差推出混合差与广义多项式；第十九章计算近似加法的二进稳定性，并给出线性误差的反例。

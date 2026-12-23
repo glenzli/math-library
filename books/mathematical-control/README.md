@@ -12,6 +12,14 @@
 4. [怎样为衰减找一把尺：Lyapunov 方程](04_linear_stability_and_lyapunov_equations.md)
 5. [调温时，眼前多花一点是否值得](05_finite_horizon_quadratic_control.md)
 6. [没有最后一轮，能否一直用同一条反馈](06_stationary_riccati_and_infinite_horizon.md)
+7. [Luenberger 观测器与可检测性](07_luenberger_observers_and_detectability.md)
+8. [观测反馈与分离原理](08_observer_feedback_and_separation_principle.md)
+9. [扰动绕过一圈，什么时候越绕越小](09_causal_feedback_and_small_gain.md)
+10. [两边交换的能量，为什么不该算两次](10_passive_coupling_and_energy_balance.md)
+11. [连续可控的系统，为什么采样后可能推不动](11_zero_order_hold_sampling_and_controllability_alias.md)
+12. [怎样给阶梯输入的能量除上正确的步长](12_held_input_gramian_and_energy_convergence.md)
+13. [从过去输入到将来读数：Hankel 奇异值和平衡实现](13_input_output_hankel_and_balanced_realizations.md)
+14. [平衡截断的保持稳定与能量误差界](14_balanced_truncation_stability_and_energy_bound.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -19,4 +27,4 @@
 
 与线性代数、动力系统、微分方程和优化变分中的对应定理交叉阅读。
 
-第三章将有限步的状态递推延伸到连续时间的矩阵指数与 Gram 矩阵，第四章证明 Lyapunov 方程判据。第五章从有限期二次代价配方得到时变反馈，第六章通过单调有界的 Riccati 极限构造固定的最优反馈。后续可在这些基础上讨论输入约束和有限信息。
+第三章将有限步的状态递推延伸到连续时间的矩阵指数与 Gram 矩阵，第四章证明 Lyapunov 方程判据。第五章从有限期二次代价配方得到时变反馈，第六章通过单调有界的 Riccati 极限构造固定的最优反馈。第七、八章把输出估计接回反馈：构造可检测观测器，证明分离原理并量化误差暂态。后续可讨论受限输入和噪声下的估计。

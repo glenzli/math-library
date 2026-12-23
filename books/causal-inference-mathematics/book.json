@@ -74,6 +74,66 @@
       "title": "第十二章　把中间量固定住，还是让它取另一种处理下的值"
     },
     {
+      "id": "continuous-instruments-and-marginal-effects",
+      "file": "13_continuous_instruments_and_marginal_effects.md",
+      "title": "第十三章　每次只放宽一点邀请，可以看见谁的参与效果"
+    },
+    {
+      "id": "threshold-policies-and-ate-bounds",
+      "file": "14_threshold_policies_and_ate_bounds.md",
+      "title": "第十四章　同样多的人参加，两项政策的结果也可能不同"
+    },
+    {
+      "id": "longitudinal-g-formula-and-policy-weights",
+      "file": "15_longitudinal_g_formula_and_policy_weights.md",
+      "title": "第十五章　前一次决策改了状态，后一次决策该怎样比较"
+    },
+    {
+      "id": "stagewise-augmentation-and-double-robustness",
+      "file": "16_stagewise_augmentation_and_double_robustness.md",
+      "title": "第十六章　两个时间点的模型分别错一点，会怎样影响政策估计"
+    },
+    {
+      "id": "interference-exposure-mapping-randomization",
+      "file": "17_interference_exposure_mapping_randomization.md",
+      "title": "第十七章　邻居参与了实验，怎样知道谁实际上受到了影响"
+    },
+    {
+      "id": "two-stage-saturation-and-policy-effects",
+      "file": "18_two_stage_saturation_and_policy_effects.md",
+      "title": "第十八章　先决定每条街装多少，再看给谁装有什么影响"
+    },
+    {
+      "id": "lee-bounds-for-monotone-outcome-observation",
+      "file": "19_lee_bounds_for_monotone_outcome_observation.md",
+      "title": "第十九章　只在有读数的单位里比较，为什么随机也不够"
+    },
+    {
+      "id": "stratified-lee-bounds-and-selection-direction",
+      "file": "20_stratified_lee_bounds_and_selection_direction.md",
+      "title": "第二十章　同样截掉一份读数，为什么不能跨层借份额"
+    },
+    {
+      "id": "proxy-outcome-bridges-and-finite-completeness",
+      "file": "21_proxy_outcome_bridges_and_finite_completeness.md",
+      "title": "第二十一章　没量到的混杂因素，可以用两支不同的代理仪表补上吗"
+    },
+    {
+      "id": "proxy-treatment-bridge-and-double-robustness",
+      "file": "22_proxy_treatment_bridge_and_double_robustness.md",
+      "title": "第二十二章　一边用结果桥，一边用行动桥，错一边会怎样"
+    },
+    {
+      "id": "matched-pair-hidden-assignment-sensitivity",
+      "file": "23_matched_pair_hidden_assignment_sensitivity.md",
+      "title": "第二十三章　配好的两台机器，仍可能有不同的被选机会"
+    },
+    {
+      "id": "design-sensitivity-of-signed-scores",
+      "file": "24_design_sensitivity_of_signed_scores.md",
+      "title": "第二十四章　同样多的配对，为什么一个检验更经得住偏向"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

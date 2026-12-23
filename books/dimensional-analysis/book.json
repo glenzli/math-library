@@ -49,6 +49,46 @@
       "title": "第七章　出口减速到零，薄层会变多厚"
     },
     {
+      "id": "two-boundary-layers-and-uniform-composites",
+      "file": "08_two_boundary_layers_and_uniform_composites.md",
+      "title": "第八章　两端各有一个边界层，怎样把它们拼成一个近似"
+    },
+    {
+      "id": "layer-adapted-meshes-and-interpolation",
+      "file": "09_layer_adapted_meshes_and_interpolation.md",
+      "title": "第九章　把多一点网格放在薄层里，能多看清什么"
+    },
+    {
+      "id": "secular-phase-and-poincare-lindstedt",
+      "file": "10_secular_phase_and_poincare_lindstedt.md",
+      "title": "第十章　振幅只变一点，为什么过几圈后就对不上相位"
+    },
+    {
+      "id": "slow-time-and-first-order-averaging",
+      "file": "11_slow_time_and_first_order_averaging.md",
+      "title": "第十一章　快振动留着不管，能不能先算慢变化"
+    },
+    {
+      "id": "zero-mean-and-second-order-averaging",
+      "file": "12_zero_mean_and_second_order_averaging.md",
+      "title": "第十二章　一阶平均为零，长时间里为什么仍会漂移"
+    },
+    {
+      "id": "parametric-resonance-and-floquet-multipliers",
+      "file": "13_parametric_resonance_and_floquet_multipliers.md",
+      "title": "第十三章　两倍频率调弹簧，什么时候振幅会长大"
+    },
+    {
+      "id": "direct-forcing-near-resonance-and-phase-lag",
+      "file": "14_direct_forcing_near_resonance_and_phase_lag.md",
+      "title": "第十四章　在自然频率附近推一把：直接受迫的慢包络"
+    },
+    {
+      "id": "duffing-amplitude-curve-and-periodic-folds",
+      "file": "15_duffing_amplitude_curve_and_periodic_folds.md",
+      "title": "第十五章　振幅会反过来调频：弱 Duffing 响应的三条支路"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

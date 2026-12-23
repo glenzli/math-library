@@ -592,3 +592,430 @@ $$
 第二步用 Gamma 递推，第三步单取 $n=0$ 再重排其余项。因 $H(0)=1$，将方程乘 $e^{-z^2}$ 后从零积分，得 $e^{-z^2}H(z)=1+(2/\sqrt\pi)\int_0^z e^{-s^2}\,ds$，即所求。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 在 $s\ne0$ 时直接积分，$\int_1^2 x^{s-1}\,dx=(2^s-1)/s$。积分区间不接触 $0$ 或无穷远，所以对任意 $s$ 都绝对收敛。$s=0$ 时积分为 $\int_1^2 dx/x=\log2$，恰是表达式在 $s=0$ 的极限。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** $u=ax$ 给出
+$$
+\int_0^\infty x^{s+k-1}e^{-ax}\,dx
+=a^{-s-k}\int_0^\infty u^{s+k-1}e^{-u}\,du
+=a^{-s-k}\Gamma(s+k).
+$$
+无穷远处指数降得足够快，零附近绝对值和 $x^{\operatorname{Re}s+k-1}$ 同阶，故绝对收敛恰需 $\operatorname{Re}s>-k$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 已知 $f*_M f$ 为 $-\log y$ 乘 $\mathbf 1_{(0,1)}(y)$，所以在 $0<x<1$ 时卷积为
+$$
+\int_x^1(-\log y)\,\frac{dy}{y}=\tfrac12(\log x)^2,
+$$
+在 $x\ge1$ 时为零。变换按卷积规则应是 $s^{-3}$；直接令 $x=e^{-u}$ 也得到 $\frac12\int_0^\infty u^2e^{-su}\,du=s^{-3}$，其中 $\operatorname{Re}s>0$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** $Mf(s)=\Gamma(s)$，$xf'=-xe^{-x}$ 的变换为 $-\Gamma(s+1)$。若 $\operatorname{Re}s>0$，零端 $x^se^{-x}$ 的模趋零，无穷端也因指数衰减趋零；两个积分都绝对收敛。式 (10.6) 给 $-\Gamma(s+1)=-s\Gamma(s)$，即所求关系。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 左边为 $\int_0^1x^{2c-1}\,dx=1/(2c)$。右边把变换读数 $1/(c+i\tau)$ 的模平方代入，得到 $(2\pi)^{-1}\int_{\mathbb R}(c^2+\tau^2)^{-1}\,d\tau=1/(2c)$，积分可由 $\arctan(\tau/c)$ 求。读数本身的绝对值却是 $(c^2+\tau^2)^{-1/2}$，大频率时同阶于 $1/|\tau|$，不绝对可积，因此 (10.2) 的那组充分条件没有满足。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** $z=0$ 时角积分恒为 $1$，故 $J_0(0)=1$。一次导数在零处为 $-i$ 乘余弦平均，等于 $0$。二次导数为 $-\cos^2\theta$ 的平均，等于 $-1/2$。因此 Taylor 式开头是 $1-z^2/4+O(z^4)$，与 (11.2) 在 $m=0,1$ 的系数相同。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 第一次变换给 $(2a)^{-1}e^{-b\rho^2}$，其中 $b=1/(4a)$。第二次给 $(2a)^{-1}(2b)^{-1}e^{-r^2/(4b)}$。由于 $(2a)(2b)=1$ 且 $1/(4b)=a$，恰得 $e^{-ar^2}$，没有额外常数。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 在有限区间 $0\le r\le R$，$J_0(r\rho)=1-r^2\rho^2/4+O(\rho^4)$ 的余项一致。乘 $r$ 积分，常数项为 $R^2/2$，二次项为 $-(\rho^2/4)(R^4/4)=-R^4\rho^2/16$。因此结果是 $R^2/2-R^4\rho^2/16+O(\rho^4)$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 两份径向变换的积再乘 $2\pi$，得
+$$
+\mathcal H_0w(\rho)=\frac{\pi}{2ab}\exp\!\left(-\frac{a+b}{4ab}\rho^2\right).
+$$
+令 $d=(a+b)/(4ab)$，再用一次高斯变换及自逆性，$w(r)=\frac{\pi}{2ab}\frac1{2d}e^{-r^2/(4d)}=\frac{\pi}{a+b}\exp[-ab r^2/(a+b)]$。这是平面上以原点为中心的径向卷积值，不是一维半径上的普通卷积。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 在 (11.4) 取 $a=1/(4\kappa t)$ 再乘热核的前系数，得 $\mathcal H_0g_t(\rho)=(2\pi)^{-1}e^{-\kappa t\rho^2}$。总平面质量是 $2\pi\mathcal H_0g_t(0)=1$。若和径向剖面 $u$ 的平面函数卷积，变换公式还乘 $2\pi$，恰消掉前因子，乘子最终为 $e^{-\kappa t\rho^2}$。
+
+</div>
+
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 变换分别为 $1/s,1/s^2,2/s^3$，求 $n$ 阶导数再乘（12.1）的系数，得到
+$$
+1,\qquad\frac{n+1}{\lambda_n}=t(1+1/n),\qquad
+\frac{(n+1)(n+2)}{\lambda_n^2}=t^2(1+1/n)(1+2/n).
+$$
+第一项是核的总质量，第二项为 $\mathbb E U_n$，第三项为 $\operatorname{Var}(U_n)+(\mathbb E U_n)^2$。常数能精确恢复，一次和二次函数在有限 $n$ 下有偏差，但极限恰为 $t,t^2$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 写 $c=bt$。当 $n$ 足够大时，
+$$
+\log\frac{\mathcal P_n[F](t)}{e^c}
+=-(n+1)\log(1-c/n)-c
+=\frac{c+c^2/2}{n}+O(n^{-2}).
+$$
+取指数后，相对偏差为 $(c+c^2/2)/n+O(n^{-2})$。若该一阶系数为零，只能说偏差降到更高阶，不能据此认定有限阶已精确。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 固定 $\lambda$ 下该核仍是概率密度，但均值 $\mu_n=(n+1)/\lambda$ 趋于无穷，方差为 $(n+1)/\lambda^2$。若函数支撑在 $[0,R]$ 内，当 $\mu_n>R$ 时，
+$$
+|\mathbb E f(U_n)|\le \|f\|_\infty\mathbb P(U_n\le R)
+\le \|f\|_\infty\frac{(n+1)/\lambda^2}{((n+1)/\lambda-R)^2}\longrightarrow0.
+$$
+这用的是 Chebyshev 不等式：落在 $R$ 以下，离均值至少 $\mu_n-R$。所以核归一化并不能把质量留在所选时刻；原算法的 $\lambda_n=n/t$ 正是为抵消高阶导数造成的峰位置右移。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 在 $|U_n-t|<\delta$ 时，积分误差不超过 $B\mathbb E|U_n-t|\le Bt\sqrt{n+2}/n$。在远处用上界 $2M$，再用 Markov 不等式控制 $(U_n-t)^2$，与（12.2）合并得
+$$
+|\mathcal P_n[F](t)-f(t)|
+\le Bt\frac{\sqrt{n+2}}{n}+\frac{2Mt^2(n+2)}{\delta^2 n^2}.
+$$
+固定 $t,\delta$ 后，第一项是 $O(n^{-1/2})$，第二项是 $O(n^{-1})$，所以局部的 Lipschitz 条件已足以给出所求误差阶。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 换元得到
+$$
+0=F(N+j)=\int_0^1 v^j g(v)\,dv,\qquad g(v)=v^{N-1}f(-\log v).
+$$
+$g\in L^1(0,1)$，因 $|g(v)|\le M v^{N-1-a}$ 且 $N>a$。由线性，$g$ 与每个多项式配对为零；用 Weierstrass 定理一致逼近任意连续测试函数 $h$，误差由 $\|g\|_1$ 乘一致误差控制，故 $\int_0^1 gh=0$ 对所有连续的 $h$ 成立。$g$ 在 $(0,1]$ 连续，若在某点非零，乘一个模为一的常数可令其实部在附近为正，再取支撑在该处、非负且不恒零的连续测试函数，就得到非零的实部配对，矛盾。于是 $g=0$ 于 $(0,1]$，换回 $u$ 得 $f\equiv0$。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 令 $x=\eta y$，则 $\int_{\mathbb R}P_\eta(x)dx=\pi^{-1}\int_{\mathbb R}(1+y^2)^{-1}dy=1$；偶性使两半轴各占 $1/2$。对 $|x|\ge\delta$ 用 $P_\eta(x)\le \eta/(\pi x^2)$，两边尾部合计至多 $(2\eta/\pi)\int_\delta^\infty x^{-2}dx=2\eta/(\pi\delta)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 对 $\operatorname{Re}z>0$，$\int_b^\infty e^{-zt}dt=e^{-bz}/z$，正是从 $b$ 开启的常值一信号的变换。零延拓后，$t<b$ 取零，$t>b$ 取一；$t=b$ 的单侧极限是零与一，故（13.4）给 $1/2$，与该孤立点原本的取值无关。竖线数据模为 $e^{-b\sigma}/\sqrt{\sigma^2+\omega^2}$，无穷远处与 $1/|\omega|$ 同阶，故不是 $L^1$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 若 $\alpha\ne\beta$，
+$$
+F(z)=\frac1{\beta-\alpha}\left(\frac1{z+\alpha}-\frac1{z+\beta}\right).
+$$
+由两个正向积分可核对原函数在 $t\ge0$ 是 $(e^{-\alpha t}-e^{-\beta t})/(\beta-\alpha)$。若 $\alpha=\beta$，$1/(z+\alpha)^2$ 是 $t e^{-\alpha t}$ 的变换（分部积分即可验证）。两者都作零延拓，并在零点连续。取 $\sigma>0$ 时，两分母沿竖线都不为零，其乘积的倒数连续且在无穷远处为 $O(|\omega|^{-2})$，故竖线数据绝对可积，可以直接使用（13.5）。令 $\beta\to\alpha$，差商趋于 $t e^{-\alpha t}$，与重根情形一致。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** $h',h''$ 可积，故 $h,h'$ 在无穷远有有限极限；再用 $h,h'$ 本身可积，知两个极限均为零。对 $\omega\ne0$ 分部积分两次：
+$$
+F(\sigma+i\omega)=
+\frac{h(0)}{i\omega}+\frac{h'(0)}{(i\omega)^2}
++\frac{1}{(i\omega)^2}\int_0^\infty e^{-i\omega t}h''(t)\,dt .
+$$
+最后两项合为 $O(|\omega|^{-2})$；零附近则由 $\|h\|_1$ 一致控制。若 $h(0)=0$，由此绝对可积；否则大 $|\omega|$ 时模不小于 $|h(0)|/(2|\omega|)$，故发散。这个第一边界项记录的正是零延拓处的跳跃。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 由（13.3）、核总质量一与 Fubini 的绝对估计，
+$$
+\|P_\eta*g_\sigma-g_\sigma\|_1
+\le\int_{\mathbb R}P_\eta(x)\,\|g_\sigma(\cdot-x)-g_\sigma\|_1\,dx.
+$$
+$L^1$ 平移连续：先对连续紧支撑函数以一致连续性和共同有界支撑验证，再用这类函数在 $L^1$ 中稠密及平移保范数推广。因而当 $|x|<\delta$ 且 $\delta$ 充分小时，内层范数一致小。外部用 $2\|g_\sigma\|_1$ 控制内层范数，再用练习 13.1 的尾质量估计；让 $\eta\downarrow0$，外部贡献趋零。这样得到加权 $L^1$ 恢复，不需要逐点的单侧极限。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 写 $Uc=cx$、$Vf=\int_0^1 yf(y)\,dy$，则 $VU=\int_0^1 y^2\,dy=1/3$，而 $Vg=1/2$。令 $c=Vf$，方程 $(1-1/3)c=1/2$ 给 $c=3/4$，故 $f(x)=1+3x/4$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** 在相邻节点 $z,z+h$ 间，$x^2-I_h(x^2)=(x-z)(x-z-h)$，绝对值最大为 $h^2/4$，在中点取得。积分算子差应用于 $f$ 时，是该乘子乘 $\int_0^1 y f(y)\,dy$；后者的算子范数为 $1/2$，由 $f=1$ 取得。因此两者相乘给精确值 $h^2/8$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 端点插值给 $K_h$ 的核 $xy$，故 $R_hg=g+(3/2)x\int_0^1 yg(y)\,dy$。所以 $\|R_h\|\le1+3/4=7/4$，取 $g=1$ 在 $x=1$ 达到。由上题 $\varepsilon_h=1/8$，故 $q=7/32$，证书有效。近似解为 $1+3x/4$；对原核用 $Uc=cx^2$，矩阵是 $\int_0^1 y^3\,dy=1/4$，得真解 $1+2x^2/3$。差在 $[0,1]$ 非负，最大值在 $x=9/16$，为 $27/128$；(14.2) 的上界为 $(7/25)(7/4)=49/100$，较宽但确实覆盖真误差。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 令 $\lambda=1,K_h=0,K=1$，均看成标量乘法，则 $I-\lambda K_h=1$ 可逆，$M_h=1$，$\varepsilon_h=1$，所以 $q=1$。但 $I-\lambda K=0$ 不可逆，级数不能在等号处据此收敛。此例只是说统一保证在 $q=1$ 失效，不是每个等号例都奇异。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** $B=\begin{pmatrix}1&1\\1/2&1/2\end{pmatrix}$，行相关、迹为 $3/2$，故特征值为 $0,3/2$；只在 $\lambda=2/3$ 时逆不存在。给定 $g=2x$，有 $Vg=(1,2/3)$。令 $c_1+c_2=s$，矩阵方程把两行相加后给 $(1-3\lambda/2)s=5/3$，在 $\lambda=1/2$ 时 $s=20/3$。因此 $f=g+\lambda Uc=2x+10/3$。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** 这里 $u=1,\ell(f)=\int_0^1 f$，$\sigma=1$，$K_Y=0$。第一右端积分为 $3/2\ne0$，所以 $\lambda=1$ 时无解；第二右端积分为零，且在 $Y$ 上方程就是恒等式，故全部解是 $f=x-1/2+c$、$c\in\mathbb C$。任一这样的 $f$ 都满足 $f-\int_0^1f=x-1/2$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** 代入 (15.1)，因为 $\ell(u)=1$，得到 $f(\lambda)=u+(I_Y-\lambda K_Y)^{-1}h$。因此极限为 $u+S_0h$，其中 $S_0=(I_Y-K_Y/2)^{-1}$。共振点的右端是 $h$，所有解形如 $S_0h+cu$；极限只选择了 $c=1$，不是该点的唯一解。特别地，先把右端固定为 $h$ 再取极限会得到 $c=0$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** $Y$ 上的解就是 $h$，二维分量为
+$$
+\frac{au+bv}{1-\lambda}+\frac{\lambda b u}{(1-\lambda)^2}.
+$$
+若 $b\ne0$，把它乘 $(1-\lambda)^2$ 后极限是 $bu\ne0$，所以是二阶极点。若 $b=0$、$a\ne0$，剩一阶极点。若 $a=b=0$，解只有 $h$，没有极点。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 在 $\lambda=1$，$(I-K)u=0$、$(I-K)v=-u$，而 $I-K$ 限制到 $Y$ 为恒等。于是右端 $u$ 的解为 $-v+cu$；右端 $v$ 不在值域，无解；右端 $u+h$ 的解是 $-v+h+cu$，其中 $c$ 任意。每个答案由两块上的方程独立确定。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 在两个参数逆均存在时，
+$$
+f_\varepsilon-f
+ =\left(\frac1{1-(\sigma+\varepsilon)\lambda}-\frac1{1-\sigma\lambda}\right)u
+ =\frac{\lambda\varepsilon}{(1-(\sigma+\varepsilon)\lambda)(1-\sigma\lambda)}u .
+$$
+记 $d=|1-\lambda\sigma|>0$。题给范围使第一个分母的模在 $[d/2,3d/2]$，所以误差范数介于 $2|\lambda\varepsilon|\|u\|/(3d^2)$ 与 $2|\lambda\varepsilon|\|u\|/d^2$。在小扰动仍不到新极点的前提下，这给出随原共振距离平方倒数的放大。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解答 16.1。** 对 $\|f\|_\infty\le1$，逐点 $|Kf(x)|\le(K1)(x)$；用 $f=1$、$x=1/2$ 取得上界。所以 $\|K\|=2^\alpha/\beta$。若 $|\lambda|2^\alpha/\beta<1$，由 Neumann 级数逆存在且
+$$
+\|(I-\lambda K)^{-1}\|\le(1-|\lambda|2^\alpha/\beta)^{-1}.
+$$
+这个条件只是充分条件，条件失败不能据此断定算子奇异。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解答 16.2。** 在 $x=0$ 只舍去 $y\in[0,\varepsilon]$ 上的峰顶差，积分为
+$\int_0^\varepsilon(y^{-\alpha}-\varepsilon^{-\alpha})\,dy=(\alpha/\beta)\varepsilon^\beta$。在 $x=1/2$ 两侧长度都为 $\varepsilon$，相同差再算一次，故得 $2(\alpha/\beta)\varepsilon^\beta$。边界少的是一侧积分，并不是奇点的幂次有所变化。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解答 16.3。** 先把 $y$ 写为 $x+(y-x)$。首项给 $x K1(x)$，后一项对 $y>x$ 是 $(y-x)^{1-\alpha}$，对 $y<x$ 是 $-(x-y)^{1-\alpha}$。因此
+$$
+Kf(x)=x K1(x)+\frac{(1-x)^{\beta+1}-x^{\beta+1}}{\beta+1}.
+$$
+交换 $x$ 与 $1-x$，后项变号，$K1$ 值不变，故两式之和为 $K1(x)$。也可在 $Kf(1-x)$ 的积分中用 $y\mapsto1-y$，平方根等距离因子保持，线性输入改成 $1-y$，得到同一结论。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解答 16.4。** 输出为 $x^\gamma(x^\beta+(1-x)^\beta)/\beta$，在 $x=0$ 为零，且被 $x^\gamma$ 除后的极限为 $1/\beta$。若 $\nu>\gamma$，除以 $x^\nu$ 后趋于无穷，所以无这样的 Hölder 上界。定理证明中的第二项来自首变量系数变化；在本例首变量只有 $\gamma$ 阶，不能把它当成 $O(|x-x'|^\beta)$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解答 16.5。** 将方程写为 $u=g+\lambda Ku$，取 $\delta=\min(\beta,\theta)$。$g$ 的 $\delta$-Hölder 半范数至多 $[g]_{C^\theta}$，因为区间长度为 $1$。定理 16.3 给
+$$
+[u]_{C^\delta}\le [g]_{C^\theta}
++|\lambda|\frac{A\,2^{1+\alpha}+L_x\,2^\alpha}{\beta}\|u\|_\infty.
+$$
+若满足给定 Neumann 条件，则 $\|u\|_\infty\le \|g\|_\infty/(1-|\lambda|A\,2^\alpha/\beta)$，代入即为所求显式界。若只知有解而未证逆范数有限，前一个含 $\|u\|_\infty$ 的平滑性判断仍成立。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解答 17.1。** 当 $x<l$，积分为 $((r-x)^\beta-(l-x)^\beta)/\beta$；当 $l\le x\le r$，从奇点两侧得到 $((x-l)^\beta+(r-x)^\beta)/\beta$；当 $x>r$，积分为 $((x-l)^\beta-(x-r)^\beta)/\beta$。左右端点相邻公式均给 $(r-l)^\beta/\beta$，因此连续。中间段直接积分掉对角处的幂可能无穷，而没有规定任何单点代替这条积分。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解答 17.2。** 对每格 $J_j$，两版使用的代表值 $c_j$ 均满足 $|c_j|\le\|f\|_\infty$。该格贡献之差的模不超过
+$|c_j|\int_{J_j}L_y h |x-y|^{-\alpha}dy$。相加、取最大再用上一章的质量界得到 $L_y h\,2^\alpha/\beta$。若 $\alpha=1/2$，额外项为 $O(h)$，比定理 17.3 的一般 $O(h^{1/2})$ 更小，不改变该阶。只有当考虑更精细的误差率时，是否冻结 $a$ 才可能改变结论。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解答 17.3。** 从例中公式直接得到：节点方案在 $0$ 处为 $1+(1/2)/(1-\sqrt2/2)$，在 $1/2$ 处为 $1/(1-\sqrt2/2)$；格平均方案在 $0$ 处为 $5/2$，在 $1/2$ 处为 $1+3\sqrt2/2$。两种方案都不恒定，因为 $b(0)\ne b(1/2)$。有限矩阵决定的是代表值，而不是把输出截成一个常量；重建仍用依赖于 $x$ 的格权重。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解答 17.4。** 将 $q=|\lambda|M_h\varepsilon_h=3/8$ 代入第十四章的证书。原逆范数至多 $M_h/(1-q)=24/5$，真误差至多 $(q/(1-q))\|u_h\|_\infty=(3/5)\|u_h\|_\infty$。若只能证到 $q=1$，Neumann 证书没有通过；既无法据此保证可逆，也无法据此宣称不可逆。可以细化网格、改进范数上界，或用其他独立稳定性信息判断。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解答 17.5。** 节点与平均都保持常数，故 $KP_h1=KQ_h1=K1$。但方程以 $g=1$ 为输入，未知解 $u=1+\lambda Ku$ 一般并非常数，两个算子在这个未知函数上的差还需另估。若 $K1=c\,1$，且原方程与当前两个近似方程都可逆、$1-\lambda c\ne0$，则 $u=(1-\lambda c)^{-1}1$ 同时满足三条方程，由唯一性它们的解相同。通常的纯奇异核在区间上就有 $K1$ 随位置变化，不能默认此条件。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 只有第 $k$ 个 Fourier 系数为一。若 $k>0$，$C_+f=f,C_-f=0,Hf=-if$；若 $k<0$，$C_+f=0,C_-f=-f,Hf=if$；若 $k=0$，$C_+f=1,C_-f=0,Hf=0$。每种情况 $C_+-C_-=f$。特别是外支是严格负频投影的负值，而不是负频投影本身；零频全分给内支。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** $H(\cos\theta)=\sin\theta$、$H(\sin 2\theta)=-\cos 2\theta$，由正负频分别乘 $-i,i$ 得到。因此 $Hf=2\sin\theta+4\cos 2\theta$。写 $\zeta=e^{i\theta}$，原函数为 $3+\zeta+\zeta^{-1}+2i\zeta^2-2i\zeta^{-2}$。用 (18.1) 得
+$$
+Cf(z)=
+\begin{cases}
+3+z+2iz^2,& |z|<1,\\
+-z^{-1}+2iz^{-2},& |z|>1.
+\end{cases}
+$$
+将这两项在边界相减，恰收回五个 Fourier 模。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 内积取 $\langle f,g\rangle=\int f\overline g\,d\theta/(2\pi)$。乘子 $m_k=-i\,\operatorname{sgn}k$ 为纯虚，故共轭乘子为 $-m_k$，由 Parseval 得 $H^*=-H$。在 $k\ne0$，$m_k^2=-1$，而零模为零，故 $H^2 f=-f+\widehat f(0)$。同样，$\|Hf\|_2^2=\sum_{k\ne0}|\widehat f(k)|^2=\|f\|_2^2-|\widehat f(0)|^2$，所以恰在零均值函数上保持范数。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 因 $f(-t)$ 在 $-\pi<t<0$ 为一而另半圆为零，$P_r$ 偶且归一，所以 $P_r*f(0)=1/2$。$Q_r$ 奇，且 $Q_r(t)=\partial_t\log(1-2r\cos t+r^2)$，故
+$$
+Q_r*f(0)=-\frac1{2\pi}\int_0^\pi Q_r(t)\,dt
+=-\frac1\pi\log\frac{1+r}{1-r}.
+$$
+后者趋于 $-\infty$。两侧 Cauchy 值由 (18.2) 可用同一发散的虚部读出，因此都没有有限径向值。公式 (18.2) 本来对 $L^1$ 也成立，但其在这一点的极限不能用 Hölder 情形的奇核抵消论证。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 令 $\zeta=a+R\eta,z=a+Rw$。则 $d\zeta=R\,d\eta$，分母 $\zeta-z=R(\eta-w)$，两个 $R$ 抵消，Cauchy 变换恰成单位圆上密度 $\widetilde g(\eta)=g(a+R\eta)$ 的同一积分；角变量和方向保持不变。两侧 Plemelj 跳跃在单位圆为 $\widetilde g$，换回就是 $g$，无额外尺度。$z\to\infty$ 当且仅当 $w\to\infty$，故外支归零仍写作 $\widetilde F_-(\infty)=0$。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 由频率切割，$F_+(z)=z^2+2$、$F_-(z)=3/z$。外支在无穷远为零，边界差为 $\zeta^2+2-3\zeta^{-1}$。若不固定外支在无穷远的值，可对两支同时添加任意常数。反过来，两个解之差有共同的边界值；一侧只含非负频，另一侧只含非正频（现在允许零频）。因此共同边界值只能是常数，所增自由度恰为这一常数。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 取绕数零时的实对数 $g=(a/2)(\zeta+\zeta^{-1})$，其 Cauchy 内外支分别为 $az/2$、$-a/(2z)$。所以 $F_+(z)=e^{az/2}$、$F_-(z)=e^{-a/(2z)}$。外支归一为一，在边界取比即为 $e^{a(\zeta+\zeta^{-1})/2}$，即所需 $G$。两支是解析函数的指数且连续边界值也为指数，故在各闭域无零点；由定理 19.2 绕数零时唯一。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 在边界，
+$$
+G(\zeta)=\zeta\exp\!\left[\log(1-\alpha\zeta^{-1})-\log(1-\overline\alpha\zeta)\right].
+$$
+两条对数都由 $\log(1-u)=-\sum_{j\ge1}u^j/j$ 在 $|u|\le|\alpha|<1$ 一致收敛定义，给真正的周期连续对数，因此绕数来自 $\zeta$，为 $1$。Cauchy 内支只留下 $-\log(1-\overline\alpha z)$，外支把负频再取负，得到 $-\log(1-\alpha/z)$。指数因子分别为 $(1-\overline\alpha z)^{-1}$、$(1-\alpha/z)^{-1}$。由定理 19.2，取首一次多项式 $z+c$，所有归一解为
+$$
+F_+(z)=\frac{z+c}{1-\overline\alpha z},\qquad F_-(z)=\frac{z+c}{z-\alpha}.
+$$
+取 $c=-\alpha$ 时外支为一，内支为给定有理函数的圆内延拓。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 归一外支只能含零模一与严格负频。乘 $\zeta^{-2}$ 后，第 $-2$ 模恰是原来的零模一，但任何合法内支的第 $-2$ 模都为零，矛盾。若允许无穷远为二阶极点，取 $F_-=z^2,F_+=1$，在圆周有 $1=\zeta^{-2}\zeta^2$。它的外支在无穷远不是解析且不等于一，违反原先的假设，不反驳原问题无解。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 因 $g$ 实值，$\widehat g(-k)=\overline{\widehat g(k)}$，且 $c_0=\widehat g(0)$ 实。取 $|z|>1$，由 (18.1)，
+$$
+\overline{Cg(1/\overline z)}
+=c_0+\sum_{k\ge1}\widehat g(-k)z^{-k}
+=c_0-Cg(z).
+$$
+这里左边读圆内 Cauchy 支，右边的 $Cg(z)$ 读圆外支。取指数即得 $\Phi_-(z)\overline{\Phi_+(1/\overline z)}=e^{c_0}$。除非 $c_0=0$，这个常数不是一；例如 $G$ 是正的常数 $c$ 时，因子是 $\Phi_+=c$、$\Phi_-=1$，乘积为 $c$。
+
+</div>

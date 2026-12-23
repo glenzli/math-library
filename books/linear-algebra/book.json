@@ -74,6 +74,56 @@
       "title": "第十二章　广义特征空间与 Jordan 分解"
     },
     {
+      "id": "cyclic-vectors-and-companion-matrices",
+      "file": "13_cyclic_vectors_and_companion_matrices.md",
+      "title": "第十三章　没有足够特征值时，怎样用一条轨道做基"
+    },
+    {
+      "id": "polynomial-smith-form-and-rational-canonical-form",
+      "file": "14_polynomial_smith_form_and_rational_canonical_form.md",
+      "title": "第十四章　把多项式消元变成任意域上的相似标准形"
+    },
+    {
+      "id": "unitary-schur-and-real-quasitriangular-forms",
+      "file": "15_unitary_schur_and_real_quasitriangular_forms.md",
+      "title": "第十五章　矩阵都能酉上三角化，哪些还能酉对角化"
+    },
+    {
+      "id": "polar-decomposition-and-nearest-orthogonal-matrices",
+      "file": "16_polar_decomposition_and_nearest_orthogonal_matrices.md",
+      "title": "第十六章　把伸缩与转向分开：极分解与最近的正交矩阵"
+    },
+    {
+      "id": "tensor-products-vectorization-and-singular-values",
+      "file": "17_tensor_products_vectorization_and_singular_values.md",
+      "title": "第十七章　两个独立方向怎样合在一个线性空间里"
+    },
+    {
+      "id": "exterior-powers-cauchy-binet-and-volume",
+      "file": "18_exterior_powers_cauchy_binet_and_volume.md",
+      "title": "第十八章　外幂怎样把子式与体积放进一张矩阵"
+    },
+    {
+      "id": "optimal-low-rank-approximation-and-equality",
+      "file": "19_optimal_low_rank_approximation_and_equality.md",
+      "title": "第十九章　为什么删掉最短的奇异轴已经足够好"
+    },
+    {
+      "id": "singular-value-perturbations-and-spectral-gap-stability",
+      "file": "20_singular_value_perturbations_and_spectral_gap_stability.md",
+      "title": "第二十章　奇异值靠得住，奇异方向要看间隔"
+    },
+    {
+      "id": "matrix-function-derivatives-and-divided-differences",
+      "file": "21_matrix_function_derivatives_and_divided_differences.md",
+      "title": "第二十一章　矩阵的特征值重了，为什么矩阵函数仍能求导"
+    },
+    {
+      "id": "matrix-square-root-sylvester-and-perturbation",
+      "file": "22_matrix_square_root_sylvester_and_perturbation.md",
+      "title": "第二十二章　矩阵平方根怎样随输入变化，接近零时又会怎样"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

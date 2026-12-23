@@ -714,3 +714,620 @@ $$
 **练习 11.5 解答。** 对 $f=(x,y)$，Jacobian 是 $2\times2$ 恒等矩阵，所以 $T^1=0$。定理 11.1 中无需任何形式参数，所有 Artin 形变都与 $R[x,y]/(x,y)=R$ 带标记同构。对显式例子，由第一条得 $x=-\varepsilon y$，代入第二条得 $(1-\varepsilon^3)y+\varepsilon=0$，于是 $y=-\varepsilon$、$x=\varepsilon^2$。这些值也满足原两式，所以评价映射到 $R$ 与常数包含互逆，商确为 $R$。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** 每个形式参数可任意取在 $\mathfrak m_R=(\varepsilon)$，该理想有 $k$-基 $\varepsilon,\ldots,\varepsilon^{d-1}$，故有 $q^{d-1}$ 个值。代入时所有总次数至少 $d$ 的项都消失，因此任意参数组确实给一个局部连续态射，计数为 $q^{\mu(d-1)}$。截断到 $\varepsilon^{d-1}=0$ 后，每个参数的最低 $d-2$ 个系数固定，$\varepsilon^{d-1}$ 的系数仍在 $k$ 中任取，所以有 $q^\mu$ 种提升。这数的是态射，不是形变的同构类。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** $I=(s^2,t^3)$ 在 $R'$ 中由 $s^2,s^3,s^2t,t^3$ 线性张成；所有总次数至少四的单项式消失。因此 $\mathfrak m'I$ 的基是 $s^3,s^2t$，而 $(\mathfrak m')^2I=0$。分解
+$$
+R'\twoheadrightarrow R'/(s^3,s^2t)\twoheadrightarrow R
+$$
+中，第一步的核基为 $s^3,s^2t$，第二步的核基为 $s^2,t^3$ 在中间环里的像。第一步的核被出发环中所有正次数元素杀死；第二步的核乘 $s$ 或 $t$ 也为零，因所得次数三项 $s^3,s^2t$ 已被中间环杀掉，次数四项原先就为零。所以两步均为小扩张。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** Jacobian 在 $A$ 中为 $\operatorname{diag}(2x,2y)$。余核为 $A/(x)\oplus A/(y)$，方向可选 $(1,0),(y,0),(0,1),(0,x)$。给定旧参数依次为 $(\varepsilon,0,0,\varepsilon)$。在新底上代入
+$$
+x\mapsto x-\tfrac12\varepsilon^2,\qquad
+y\mapsto y-\tfrac12\varepsilon^2 .
+$$
+第一条方程的 $x^2$ 贡献 $-\varepsilon^2x$，第二条的 $y^2$ 贡献 $-\varepsilon^2y$，其余代换误差都因 $\varepsilon^3=0$ 而消失。因此所得方程为
+$$
+x^2+\varepsilon+\varepsilon^2y,\qquad y^2+\varepsilon x,
+$$
+新参数为 $(\varepsilon,\varepsilon^2,0,\varepsilon)$，还原正是指定的旧参数。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** 直接平方，
+$$
+((1+\varepsilon)Y)^2
+=(1+2\varepsilon+\varepsilon^2)\varepsilon
+=\varepsilon+2\varepsilon^2 .
+$$
+故取 $b'=\varepsilon+2\varepsilon^2$ 就得到保留旧同构的提升；生成元的线性系数是单位，所以映射确为带标记同构。一般另一种同像的提升仍只能写成 $(1+\varepsilon)Y+\varepsilon^2(a+bY)$，其中 $a,b\in k$。平方后，常数项仍是 $\varepsilon+2\varepsilon^2$；额外项只可能在 $Y$ 的系数上产生 $2a\varepsilon^2Y$，因为 $Y^2=\varepsilon$。这既不能改掉常数中的 $2\varepsilon^2$，也不能由与 $Y$ 无关的参数吸收。故在指定的旧同构下，不能用 $b'=\varepsilon$。若只关心对象在旧底的同构类，不指定旧同构，取 $X'\mapsto Y$ 与 $b'=\varepsilon$ 当然也给出一个提升。这两种问题不同。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 方程的 Jacobian 为 $(2x,0)$，所以余核为 $A/(x)=k[y]$，在 $k$ 上无限维。只有 $\mu$ 个形式参数的族，在双数底上给出的类在线性张成至多 $\mu$ 个一阶方向的子空间中，不能涵盖 $1,y,y^2,\ldots$ 的任意线性组合。另一方面 $x^2$ 是正则序列的一项。每个带标记形变由提升这一方程得到，而沿 Artin 满射可逐系数抬升它，抬升后的方程按第十章定理 10.2 仍平坦。对象可以逐个无障碍抬升，与全部对象能否由有限维参数描述是两件事。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解答。** 由命题 13.1 取零参数及每个 $e=1,2,3$ 下的参数 $c\varepsilon^e$（$c=1,2$），共 $1+3\cdot2=7$ 个类。零参数时缩放群为 $1+\varepsilon R_4$，其自由系数有 $\varepsilon,\varepsilon^2,\varepsilon^3$ 三项，自同构数为 $3^3=27$。$d=\varepsilon^2$ 时 $(u-1)d=0$ 要求 $u-1\in\varepsilon^2R_4$，只剩末两级系数，故自同构数为 $3^2=9$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解答。** 在标准模型 $Y^2=\varepsilon^2$ 里，$(1+\varepsilon)^2Y^2=\varepsilon^2+2\varepsilon^3$，因为 $\varepsilon^4=0$。因此从第一个参数的模型到第二个模型，送生成元 $X\mapsto(1+\varepsilon)Y$ 给带标记同构。第三个参数在 $\varepsilon^2$ 处首系数是 $2$，前两个的首系数均为 $1$。余数为 $1$ 的单位乘法不能改变首个非零系数，故第三个是另一个类。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解答。** 取 $v=(\varepsilon,\varepsilon)$、$z=(0,\varepsilon^3)$，比较 $X^2=v$ 与 $X^2=v+z$。左边都是 $\varepsilon$；右边的第二个为 $\varepsilon+\varepsilon^3$。在 $Y^2=\varepsilon$ 的 $R_4$ 代数里，
+$$
+\bigl((1+\tfrac12\varepsilon^2)Y\bigr)^2
+=(1+\varepsilon^2)\varepsilon=\varepsilon+\varepsilon^3 ,
+$$
+所以送第二个模型的生成元到这个元素即可。若全局有带标记同构，(13.2) 要求通过余数为 $1$ 的单位把 $v$ 与 $v+z$ 相互变换。但任何这种单位乘 $v$ 只产生 $v^2,v^3$ 的额外项，不能产生 $z$；而 $v^2,v^3,z$ 线性无关。所以右边的缩放虽能在限制后完成识别，却不是可以使两个全局参数相等的配对缩放。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解答。** 在 $R_4$ 中 $\varepsilon^2$ 的零化理想为 $\varepsilon^2R_4$，故自同构系数形如 $1+a\varepsilon^2+b\varepsilon^3$。在 $R_3$ 中它的零化理想为 $\varepsilon R_3$，自同构系数为 $1+c\varepsilon+d\varepsilon^2$。还原像恰是 $1+a\varepsilon^2$，核恰是 $1+b\varepsilon^3$。例如 $1+\varepsilon$ 在 $R_3$ 中确给自同构，因为 $(1+\varepsilon-1)\varepsilon^2=0$；但是还原像中所有 $\varepsilon$ 项系数为零，所以它不能从 $R_4$ 上同一关系的自同构还原。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解答。** 在 $R=R_1\times_k R_2$ 中，极大理想就是 $\mathfrak m_{R_1}\times\mathfrak m_{R_2}$：两个分量的剩余都是零，配对条件自动满足。同样，$1+\mathfrak m_R=(1+\mathfrak m_{R_1})\times(1+\mathfrak m_{R_2})$，因为每个分量的余数都是 $1$。任意一对参数可配成一个参数，故限制到两边的映射满射；若两对参数在每边分别由单位乘法等价，可把两个单位直接配成纤维积上的单位，使两对参数全局等价，故也单射。在定理 13.3 中，单位还要在有非零幂零元的 $R_n$ 上相等，两边独立可用的缩放不必能配在一起；这里没有这个额外约束。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**1.** $T^{-1}=1-sg$。先展开
+$$
+\mu(Ta,Tb)=\mu_0(a,b)+s\bigl(\alpha_1(a,b)+\mu_0(ga,b)+\mu_0(a,gb)\bigr).
+$$
+再作用 $1-sg$，一阶多出 $-s g\mu_0(a,b)$，总和即 $s\,dg(a,b)$。因此对本文采用的拉回乘法约定是 $+dg$；若把 $T$ 和 $T^{-1}$ 反过来定义坐标作用，一阶会换号。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**2.** 从 $\ell=-KP((x+\ell)\circ(x+\ell))$ 中按总次数取项，得
+$$
+\ell_2=-KP(x\circ x),\qquad
+\ell_3=-KP(x\circ\ell_2+\ell_2\circ x).
+$$
+二次时只用一次参数 $x$，第一次调用已解出的系数发生在三次；$\ell_2\circ\ell_2$ 要到四次才出现。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**3.** 一条规范化二元上链只由 $f(z,z)=a+bz$ 决定。在三元组 $(z,z,z)$ 上，$df=f(z,z)z-zf(z,z)=0$；含单位的三元组自动为零，故全体 $C^2$ 都闭。若一元上链 $g(z)=c+ez$，则 $dg(z,z)=2cz$，所以 $B^2$ 正是取值为 $kz$ 的方向，可取 $U^2$ 为 $f(z,z)=1$ 的张成空间，且 $L^2=0$。因此切片式为 $z^2=t$，$t\in\mathfrak m_R$；它是 $R[z]/(z^2-t)$ 的乘法，对所有 $t$ 都结合。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**4.** 若 $HH^2(A)=0$，可以取 $U^2=0$。命题 14.1 先把任一形变放进切片，此时 $x=0$。定理 14.2 的递推中 $\ell=0$ 是一个解，因唯一性别无他解。所以切片代表的乘法就是 $\mu_0$ 扩张到 $R$，换基保持单位与原标记，结论成立。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**5.** 从零迭代一次得 $-t^2$，两次得 $-t^2-t^4$，再代入时到四次不变。解二次式 $\ell^2+\ell+t^2=0$，用常数项为一的形式平方根，
+$$
+\ell=\frac{-1+\sqrt{1-4t^2}}2=-t^2-t^4+O(t^6).
+$$
+另一条根 $\frac{-1-\sqrt{1-4t^2}}2$ 常数项为 $-1$，不在 $t k[[t]]$；递推的唯一性是指指定极大理想内的解，不是无条件唯一。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**1.** $|\alpha|=1,|d\alpha|=2$，所以
+$$
+d[\alpha,\alpha]=[d\alpha,\alpha]-[\alpha,d\alpha]=-2[\alpha,d\alpha].
+$$
+由 $d^2=0$ 得 $d\Omega=-[\alpha,d\alpha]$。另一方面 $[\alpha,[\alpha,\alpha]]=0$（分次 Jacobi 恒等式，特征零），于是 $[\alpha,\Omega]=[\alpha,d\alpha]$。相加为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**2.** 二元插入在这里是
+$$
+(f\circ f)(x,x,x)=f(f(x,x),x)-f(x,f(x,x))=f(y,x)-f(x,y)=y.
+$$
+二阶结合条件是 $dg+f\circ f=0$。任何 $g$ 都有 $dg(x,x,x)=g(x,x)x-xg(x,x)=0$，一方面中间有 $x^2$ 的项消失，另一方面旧代数交换。故该输入处的二阶条件会要求 $y=0$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**3.** 此时 $U^3=0$，定理 15.2 证明没有剩余方程，故 $T=k[[t_1,\ldots,t_b]]$。任给 $R$ 上形变，定理 14.2 及切片正规化提供一个参数 $x$；小扩张上回取各参数的任意极大理想提升，就得到形变延伸。不同参数提升可给不同的形变，也可给同构形变，所以没有唯一性。例如 $k[z]/(z^2)$ 的平凡特殊纤维在双数底有 $z^2=t$ 的不同一阶类，已足以说明不应推出唯一延伸。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**4.** 令 $z\mapsto(1-\tfrac c2s)z'$。在 $R$ 中
+$$
+(1-\tfrac c2s)^2(s+cs^2)=s,
+$$
+因为二次修正恰抵消且 $s^3=0$。系数是余数为一的单位，故映射可逆、特殊纤维为恒等且保持单位。若 $c\ne0$，切片参数 $s$ 与 $s+cs^2$ 明显不同，但两乘法带标记同构，说明参数底到同构类的映射在此底上并非双射。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**5.** $I^2=0$ 给 $g^2=0$，所以 $(1+g)(1-g)=1$。拉回新乘法时，含两个 $g$ 的项为零，含一个 $g$ 与一个形变系数的项在 $I\mathfrak m_{R'}=0$ 中也消失，只剩由旧乘法与 $g$ 组成的 $dg$。它属于 $B^2\otimes I$，可用来消掉新底上的边缘分量；还原到 $R$ 时 $I$ 全为零，因此新底的修正不改变下方已经选定的乘法和参数。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解答。** 在 Laurent 环中 $x$ 可逆，而 $x+\varepsilon(x^{-2}+2x)$ 是 $x$ 乘上形如 $1+\varepsilon b$ 的可逆元，故代入确定 Laurent 代数映射。利用 $\varepsilon^2=0$，
+$$
+\sigma(x^{-1})
+=(x+\varepsilon(x^{-2}+2x))^{-1}
+=x^{-1}-\varepsilon(x^{-4}+2x^{-1}).
+$$
+令 $d=(x^{-2}+2x)\partial_x$，它是 Laurent 环的导子。此映射就是 $\mathrm{id}+\varepsilon d$，逆为 $\mathrm{id}-\varepsilon d$，因此 $\sigma^{-1}(x)=x-\varepsilon(x^{-2}+2x)$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解答。** 取 $v_0=-x^5\partial_x$，并在第二张图取 $v_\infty=-(w^5+w)\partial_w$。因为 $\partial_w=-x^2\partial_x$，第二个导子在交集上等于 $(x^{-3}+x)\partial_x$，故 $v_\infty-v_0=d_{0\infty}$。应用两张图的坐标改动 $\mathrm{id}+\varepsilon v_0$ 和 $\mathrm{id}+\varepsilon v_\infty$。新过渡导子是 $d_{0\infty}+v_0-v_\infty=0$，所求同构还原为特殊纤维的恒等。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解答。** 方程是首一二次式，长除法给 $1,x$ 为 $B$ 的 $R_\varepsilon$-基，故 $B$ 平坦。若带标记平凡，就有一个还原为 $x$ 的元素 $X$ 满足 $X^2=0$。任一这样的元素写作 $X=x+\varepsilon(a+bx)$，其中 $a,b\in k$。利用 $x^2=\varepsilon$ 得
+$$
+X^2=\varepsilon+2\varepsilon a x.
+$$
+在自由基 $1,x$ 的表达中，常数系数 $\varepsilon$ 非零，即使特征为二也不消失。故不存在此 $X$。这不是平坦性或标记的失败，而是特殊纤维不光滑：命题 16.1 用到的坐标环形式光滑性在此恰因恒等映射不能抬升为截面而失败。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解答。** 取 $v_0=-x^2D$，$v_\infty=zD$。二者各在要求的仿射图上正则；在交集上 $z=x^{-2}y$。因而 $d_{0\infty}+v_0-v_\infty=(x^{-1}y)D$，这就是缺少的 Laurent 次数。归一后的过渡对 $x$ 作
+$$
+x\longmapsto x+2\varepsilon x^{-1}y^2=x+2\varepsilon(x^2-1).
+$$
+尽管这个 $x$ 的偏差看起来只含普通多项式，过渡还必须作用于 $y$；能否换坐标消去由整个导子在全局生成元 $D$ 下的系数判定，而非仅由它作用于 $x$ 的结果判定。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解答。** 矩阵模 $\varepsilon$ 为单位阵，因此可逆；其在齐次坐标 $[X:Y]$ 的作用给 $x=X/Y$ 的拉回
+$$
+x\longmapsto\frac{(1+\varepsilon a)x+\varepsilon b}{1+\varepsilon d+\varepsilon cx}
+=x+\varepsilon\bigl(b+(a-d)x-cx^2\bigr).
+$$
+任给全局导子 $(\alpha+\beta x+\gamma x^2)\partial_x$，令 $b=\alpha,\ a=\beta,\ d=0,\ c=-\gamma$ 即得对应变换。若作用为恒等，三个系数必须各为零，即 $b=c=0,\ a=d$；反过来这是标量矩阵，作用为恒等。因此局部表达给出的三个自由方向全都来自这类齐次变换。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**练习 17.1 解答。** $x+\varepsilon p(x)+\varepsilon^2r(x)$ 可逆，因为除以 $x$ 后变成 $1$ 加幂零元。因此可代入 Laurent 多项式，得到在特殊纤维上为恒等的自映射。令
+$$
+x_*=x-\varepsilon p(x)+\varepsilon^2\bigl(p'(x)p(x)-r(x)\bigr).
+$$
+把 $x$ 换成 $x_*$ 时 $p(x_*)=p(x)-\varepsilon p'(x)p(x)\bmod\varepsilon^2$，且 $r(x_*)=r(x)\bmod\varepsilon$。这条一次展开对负幂也成立，由 $(x+\varepsilon u)^{-1}=x^{-1}-\varepsilon u x^{-2}\bmod\varepsilon^2$ 以及乘法得到。代入 $x_*+\varepsilon p(x_*)+\varepsilon^2r(x_*)$ 恰得 $x$。原映射由引理 17.1 的幂零线性逆论证可逆，所以 $x_*$ 是其逆在 $x$ 上的值。任一提升的 $x$ 的像必须和旧值相差唯一的 $\varepsilon^2 r(x)$，反过来每个这样的差已证明可行。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**练习 17.2 解答。** 平移复合使增量相加，故误差 $c_{012}=(2+3-1)\varepsilon\partial_x=4\varepsilon\partial_x$，此处把 $\varepsilon$ 看作 $I$ 的基。取 $b_{02}=4\varepsilon\partial_x$，其余为零；在三重交上 $\delta b=b_{12}-b_{02}+b_{01}=-4\varepsilon\partial_x$。于是三个新过渡的平移量分别为 $2\varepsilon,3\varepsilon,5\varepsilon$。在第 $0,1,2$ 张图上再用平移量分别为 $0,2\varepsilon,5\varepsilon$ 的坐标变换，按 $a_i \widetilde g'_{ij} a_j^{-1}$ 计算，三个量都变为零。所有平移都模 $\varepsilon$ 为恒等，因此各已局部化的多项式的像仍可逆，确是各自开上的代数同构。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**练习 17.3 解答。** 将 $V$ 延拓为 $k[\varepsilon]/(\varepsilon^3)$-线性导子，令
+$$
+\widetilde g=\mathrm{id}+\varepsilon V+\tfrac12\varepsilon^2 V^2.
+$$
+由 Leibniz 公式的二次迭代，
+$$
+V^2(fh)=V^2(f)h+2V(f)V(h)+fV^2(h).
+$$
+所以乘积的 $\varepsilon^2$ 项正好等于 $\widetilde g(f)\widetilde g(h)$ 的二次项；一次项由导子公式相等。逆是 $\mathrm{id}-\varepsilon V+\tfrac12\varepsilon^2 V^2$，各次相乘到二阶恰消。这里只有两张图，任取此过渡即可拼出提升。其他提升的过渡可代表为
+$$
+\widetilde g_\lambda=(\mathrm{id}+\lambda\varepsilon^2 V)\widetilde g
+\qquad(\lambda\in k).
+$$
+这是因为 $H^1(E,\mathcal T_E)\otimes_k(\varepsilon^2)$ 由 $[V]\otimes\varepsilon^2$ 生成。两系数之差若来自保持旧坐标的同构，就必须是 Čech 边界；非零倍的 $x^{-1}y$ 无法由各张图的系数相减得到。故 $\lambda\ne\lambda'$ 给不同相对同构类。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**练习 17.4 解答。** 首先 $h_v^{-1}(x)=(1-vt^2)x$，$g_u^{-1}(x)=x-ut$。于是
+$$
+g_u h_v g_u^{-1}h_v^{-1}(x)
+=g_u\bigl((1-vt^2)((1+vt^2)x-ut)\bigr)
+=x+uvt^3.
+$$
+因为 $k$ 为域，这个交换子为恒等恰在 $u=0$ 或 $v=0$ 时成立。原满射经 $k[t]/(t^3)$ 分成两步，第一步的核 $(t^3)$，第二步的核 $(t^2)/(t^3)$，都被各出发环的极大理想杀死。交换子的偏差恰在第一步的核内，在第二步的出发环上已经为零。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**练习 17.5 解答。** 写 $\mathfrak m=(s,t)$，依次看 $R/\mathfrak m^j$，$j=1,2,3,4$；相邻还原的核 $\mathfrak m^{j-1}/\mathfrak m^j$ 都给小扩张。假设已选好 $X_{R/\mathfrak m^{j-1}}$ 到平凡模型的同构。将这个同构的逆作为平凡模型还原后到旧形变的指定同构；给定形变的高一层也自然还原到该旧形变。因为射影直线的 $H^1$ 为零，定理 17.2 说明这两个相对提升同构，且该同构还原正是先前选定的同构。由特殊纤维的标记开始逐步迭代，到 $j=4$ 得结论。
+
+最后一步的核 $I=\mathfrak m^3$ 有基 $s^3,s^2t,st^2,t^3$；射影直线的全局导子有基 $\partial_x,x\partial_x,x^2\partial_x$。所求自同构群是这两个空间的张量积的加法群，即 $k^{12}$ 的加法群，而不是只有恒等。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**练习 18.1 解答。** 用 $g^0_{0\infty}=\operatorname{diag}(1,x^2)$ 共轭，$E_{12}$ 乘 $x^{-2}$，$E_{21}$ 乘 $x^2$；再用 $w=x^{-1}$ 得
+$$
+\operatorname{Ad}_{0\infty}(D_\infty)=x^{-3}E_{12}+x^2E_{21}.
+$$
+两项本来分别来自 $wE_{12}$ 和 $E_{21}$，确实都是 $w$ 图上的正则矩阵。一般 $w$ 图的 $(1,2)$ 元在交集上是 $x^{-2}k[x^{-1}]$ 中的函数，其指数都不超过 $-2$，因此不能给 $x^{-1}E_{12}$；另一个矩阵位置的项不会在对角共轭中混到这个位置。$x$ 图本身在这个位置只能给非负幂，所以两张图合起来仍缺少 $x^{-1}E_{12}$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**练习 18.2 解答。** 自同态层的两个对角位置各是 $\mathcal O$，下三角位置是 $\mathcal O(a)$，上三角位置是 $\mathcal O(-a)$。前面三项没有一阶上同调；最后一项的 Laurent 商是 $k[x,x^{-1}]/(k[x]+x^{-a}k[x^{-1}])$，缺少的指数恰为 $-a+1,-a+2,\ldots,-1$，在 $a\ge2$ 时存在。故 $h^1=\max\{a-1,0\}$，基可取 $[x^{-j}E_{12}]$，$1\le j\le a-1$。全局截面则在每个位置取两个 Laurent 子空间的交；两个对角各一维，$\mathcal O(a)$ 有 $a+1$ 维，$\mathcal O(-a)$ 有 $\max\{1-a,0\}$ 维。因此
+$$
+h^0=2+(a+1)+\max\{1-a,0\}.
+$$
+特别 $a=0$ 时 $h^0=4$，符合常矩阵。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**练习 18.3 解答。** 过渡矩阵及其行列式为
+$$
+\begin{pmatrix}1&\varepsilon x\\ 0&x^2\end{pmatrix},
+\qquad \det=x^2 .
+$$
+因为 $x^{-1}$ 在 $(1,2)$ 元的 Laurent 商中非零，过渡不是一个框架改动的边界，故丛不是其平凡提升。行列式过渡恰是旧过渡 $x^2$ 原样抬升；在指定旧框架下已经等于行列式丛的平凡提升。这也是迹零的一阶修正不改变行列式的例子。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**练习 18.4 解答。** 线丛的自同态局部是标量，而标量的共轭为恒等，所以 $\mathcal E nd(L)=\mathcal O_C$，无论 $L$ 的次数如何。第十六章中函数的 Laurent 计算直接给 $H^0(C,\mathcal O_C)=k$、$H^1(C,\mathcal O_C)=k\,[x^{-1}y]$，后一空间由该余类一维张成。因此一阶形变空间与相对自同构的加法群各是一份 $k$。具体可在两张图上先各自取 $L$ 的平凡底变换，再把交集上的原粘合映射乘以 $1+\varepsilon x^{-1}y$。即便 $L$ 未必在这两个仿射图上各自平凡，这个标量仍可乘原映射；若要写成矩阵，只需对覆盖细化。其自同态层余类非零，故得到非平凡形变。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**练习 18.5 解答。** 取 $P'=\mathbb Z$，并在 $P'/5P'=\mathbb Z/5\mathbb Z$ 指定基 $\bar2$。整数环可作为自由秩一模的基只有 $1,-1$，其剩余类分别为 $\bar1,\bar4$，都不是 $\bar2$。所以这个指定旧基无法抬升为自由基。若任取一个 $5$ 模下为二的整数 $t$，由 $1\mapsto t$ 得的映射模五是同构，却不是整模同构。证明中的余核 $C$ 即使满足 $C=5C$，也不能迭代得到 $C=0$：理想 $(5)$ 并不幂零。这个例子位于使用 Artin 幂零理想的假设之外，恰好说明该步骤不能略过。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1 解答。** 对每个 $n\ge2$，在该截断环中把横向过渡仍取为 $H=1+\varepsilon Ap$，反向用
+$$
+H^{-1}=\sum_{j=0}^{n-1}(-\varepsilon Ap)^j .
+$$
+几何级数相乘只余次数 $n$ 的零项。纵向过渡取恒等；两个指标都改变时，使用相应的横向过渡即可。每条路径的横向部分，往返时由 $HH^{-1}=1$ 抵消，而纵向不改变矩阵，所以过渡满足所有三重交相容条件。得到的丛在降低截断阶数时用同样的过渡，因而这些提升彼此相容。公式不使用任何阶乘倒数。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2 解答。** 令 $H_{01}=1+\varepsilon Ap$，$V_{01}=1+\varepsilon Bq$，反向取逆、不改变指标时取恒等。因 $AB=BA$，这两个矩阵在任一截断阶上严格交换（$p,q$ 是标量函数），所以它们各自的逆也交换。对图 $(i',j')$ 到 $(i,j)$ 定义过渡为 $H_{ii'}V_{jj'}$，在相应交集上限制函数。由于两个方向交换，三重交中的复合可分别计算横向与纵向的复合，每个方向只有两个指标，直接由逆与恒等给出所需过渡。于是构造了每一阶的丛，第一阶的两个方向正是给定的修正。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3 解答。** $A=E_{11}$，横向矩阵的行列式是 $1+\varepsilon p$；$B=E_{12}$，纵向矩阵的行列式是一。对这条行列式丛，可在三次截断底上仍用 $1+\varepsilon p$ 作横向过渡、用一作纵向过渡，反向取有限几何级数给出的逆。两个方向现在是标量，且纵向恒等，故精确满足拼接。原秩二丛的二阶偏差是 $(AB-BA)pq=E_{12}pq$ 这一类，非零但迹为零，行列式忽略了它，所以不存在矛盾。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4 解答。** 对 $i<j<\ell<t$，交错差分是
+$$
+\begin{aligned}
+(\delta d)_{ij\ell t}
+ &=b_{j\ell}b_{\ell t}-b_{i\ell}b_{\ell t}
+      +b_{ij}b_{jt}-b_{ij}b_{j\ell}\\
+ &=(b_{j\ell}-b_{i\ell})b_{\ell t}
+      +b_{ij}(b_{jt}-b_{j\ell}).
+\end{aligned}
+$$
+由三重交的 $b_{ij}+b_{j\ell}=b_{i\ell}$ 与 $b_{j\ell}+b_{\ell t}=b_{jt}$，右式恰为 $-b_{ij}b_{\ell t}+b_{ij}b_{\ell t}=0$。这里只在同一侧提出公因子，没有调换矩阵顺序；因此非交换矩阵代数中同样成立。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5 解答。** $p'=x^{-2}y$ 正是第十六章的无穷远图坐标 $z$，在 $U_1$ 上正则。第 $0$ 列两张图取换框架为恒等，第 $1$ 列两张取 $1+\varepsilon A z$。按 $a_i g_{ij}a_j^{-1}$ 的规则，横向过渡从 $1+\varepsilon A p'$ 变为恒等；纵向两端的换框架相同，且对 $1+\varepsilon Bq$ 的共轭在一阶没有影响，所以纵向过渡不变。新一阶数据只有纵向非平凡，于是将其直接提升到三次截断底，横向保持恒等，即可精确拼接。若要求还原到原框架而不只是同构类，可把上述框架变换本身也抬升到三次截断底再取逆，恢复原来的一阶过渡。由于 $p'$ 已来自一张图，$[p']=0$ 于 $Q_C$，所以原先无法消去的简单张量此时消失。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解答。** 用恒等呈示 $P=A$，$I=0$，所以 $T^1=0$。也可在给定扩张 $E\to A$ 中将每个 $x_j$ 任意抬成 $\widetilde x_j$，由多项式环的泛性质得到 $R$-代数截面；这给 $E\simeq A\ltimes M$。而 $T^0=\operatorname{Hom}_A(\bigoplus_j A\,dx_j,M)=M^n$。一个元 $(m_1,\ldots,m_n)$ 指定导子 $D(x_j)=m_j$，相应自同构将 $\widetilde x_j$ 换成 $\widetilde x_j+m_j$，并固定整个核。复合逐项相加。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解答。** $(x^2)/(x^4)$ 是自由秩一的 $A$-模，基为 $[x^2]$；对偶微分是 $A\xrightarrow{\times2x}A$。若特征不为二，核是 $kx$、余核是 $A/xA\simeq k$；余核类可取常数 $a$ 为代表。若特征为二，微分恒零，$T^0,T^1$ 都是 $A$，余核类可取 $a+bx$。对于所选代表 $c(x)$，扩张由
+$$
+k[\varepsilon,x]/(\varepsilon^2,\ x^2-\varepsilon c(x))
+$$
+给出，$\varepsilon$ 标记核单位。它模 $\varepsilon$ 后是 $A$，关系残值恰为 $c(x)$。改换 $x$ 的提升能改变的残值是 $2x$ 的倍数，故上述代表给出了各自特征下所有不同的类。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解答。** 第一套恒等呈示给 $[0\to A\,dt]$。第二套的核由单个首一关系 $y-x^2$ 生成，它在多项式环中不是零因子；故余法模是自由秩一，以 $[y-x^2]$ 为基。第二套复形是
+$$
+A\cdot[y-x^2]\longrightarrow A\,dx\oplus A\,dy,\qquad
+[y-x^2]\longmapsto dy-2t\,dx,
+$$
+这里左端表示以该余法类张成的自由模。将右端基换成 $dx,dy-2t\,dx$，其行列式为一，所以可逆。微分在第二个分量为恒等，于是消去这一对，保留 $[0\to A\,dx]$，与第一套相同。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解答。** 以 $m$ 为核的生成元，在 (20.3) 中有 $x^2=y^2=0$、$xy=m$。核由原点评价给作用，所以也有 $xm=ym=m^2=0$；不过这些等式从前三式已推出。消去 $m$ 后，扩张等于 $k[x,y]/(x^2,y^2)$，基为 $1,x,y,xy$，核是 $k\,xy$。任何 $x,y$ 的提升只可能各加一个 $m$ 的标量倍数，而 $x,y,m$ 均乘 $m$ 为零，故提升的积始终为非零的 $m$。原代数中 $xy=0$，所以不存在代数截面，扩张不分裂。等价地，非零残值 $[xy]\mapsto1$ 也不在零微分的像中。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解答。** 纤维积 $E_{\lambda_1}\times_A E_{\lambda_2}$ 的核是 $M\oplus M$，乘法诱导的两个分量均由 $A$ 作用。加法的核 $\{(m,-m)\}$ 稳定于这个作用，又是平方零核内的子模，故为整个代数的理想。取商后，核经 $(m_1,m_2)\mapsto m_1+m_2$ 识别为 $M$。在纤维积中用两份多项式提升逐点配对，关系 $f\in I$ 的残值为 $(\lambda_1([f]),\lambda_2([f]))$；再取商，变为它们之和。由定理 20.1，这正对应 $T^1$ 中两类相加。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解答。** $B\simeq k[y]$，所以 $T^1(B/k;B)=0$。对相对关系 $g=y^3-t$，$J_x=-1$、$J_y=3y^2$。故连接映射将 $u$ 送到 $[-u]\in B/(3y^2)$。特征非三时，相对 $T^1=B/(y^2)$，能延伸恰当 $u$ 是 $y^2$ 的倍数，延伸下可取 $\delta(y)=u/(3y^2)$。特征三时，相对 $T^1=B$，连接映射为负恒等，只有 $u=0$ 能延伸；此时 $\delta(y)$ 可以是任意元素，因为方程的 $y$ 导数已为零。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解答。** 在 $B$ 中 $t=y^2$，旧关系导数为 $2y^2$，所以 $T^1(A/k;B)=B/(y^2)$。新相对导数为 $2y$，故 $T^1(B/A;B)=B/(y)$。底导子的取值 $u$ 必在 $\operatorname{ann}_B(2y^2)=(y^2)B$；连接映射给 $[-u]\bmod y=0$，因此相对 $T^1$ 可嵌入绝对 $T^1$。
+
+用旧、新两条方程的对偶基 $e_f,e_g$，绝对余核要模掉 $2y^2e_f-e_g$ 和 $2ye_g$。先消去 $e_g=2y^2e_f$，再由 $2ye_g=0$ 得 $4y^3e_f=0$。故 $T^1(B/k;B)=B/(y^3)$，以 $e_f$ 为系数基。相对类 $[c]$ 先送到 $c e_g$，在此基下就是 $[2y^2c]\bmod y^3$。这个映射在 $B/(y)$ 上单射，像为 $(y^2)/(y^3)$；再往底的映射将系数取模 $y^2$，正好得到 $B/(y^2)$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解答。** 两条旧、新关系取 $f=t^2$、$\widetilde g=y^2-t$。原 $x$ 方向（这里是 $t$ 方向）的微分为 $2t,-1$，相对的 $y$ 微分为 $2y$。替换后在 $B$ 中，第一方程不变，第二方程的 $t$ 导数增加 $(y+1)2t$，其 $y$ 导数增加 $t^2=0$。所以若原输出写成 $(a,b)$，新输出是 $(a,b+(y+1)a)$，可逆且其逆将加号改为减号。连接映射针对的是 $2t u=0$ 的底导子，故该剪切在这些输出上没有影响。相对余核中的连接类保持。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解答。** 在 $k[x]\to A$ 中余法基是 $[x^2]$，微分乘 $2x$；张量到 $B=k$ 后成为 $[k\xrightarrow0 k\,dx]$。用 $k[x]\to B$ 算绝对复形时，余法基是 $[x]$，所以为 $[k\xrightarrow{\mathrm{id}}k\,dx]$。相对 $A\to B$ 直接用零变量呈示；核 $(x)$ 自身平方零，故相对复形为 $[k\to0]$。第一箭头在次数 $-1$ 送 $[x^2]$ 到 $(x)/(x)^2$ 内的 $[x^2]=0$，不是单射。原因是第二层关系 $x$ 在 $A$ 中为零因子而非正则元素；不能把它和第一层的关系基当成两部分独立的余法基。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解答。** 商掉两个绝对关系可识别 $B=k[u,v]$。相对 $A$ 的 Jacobian 是 $\operatorname{diag}(2u,2v)$，所以 $T^1(B/A;B)=B/(u)\oplus B/(v)$。对底坐标 $s,t$ 的导数则给负恒等矩阵；因此连接类为 $(-a\bmod u,-b\bmod v)$。消失恰当 $a\in uB$ 且 $b\in vB$，这时分别指定 $\delta(u)=a/(2u)$、$\delta(v)=b/(2v)$ 可杀掉两条方程。因 $u,v$ 在 $B$ 都不是零因子、$2$ 是单位，两组取值唯一。两个障碍不能以一个商代替：例如 $(a,b)=(u,1)$ 时第一分量已为零，第二分量仍阻止延伸。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**练习 22.1 解答。** 将 $x$、$y$ 依次记为纤维积中的 $(x,0),(0,y)$。给定的两个取值使 $yD(x)+xD(y)$ 为零，因为乘积中的每一项都含 $xy$。因此幂级数环上的导子保持方程理想，给商环导子；两支分别是 $(x+x^2)\partial_x$ 与 $y^2\partial_y$，均在原点消失。若 $D(x)=1$、$D(y)=0$，同一关系的导数变为 $y$，在商环中非零，故不可能下降成导子。这不是正规化上任一局部向量场都能拼好的情形。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**练习 22.2 解答。** 选择新坐标的同一多项式作提升，得
+$$
+\widetilde X\widetilde Y=(2Y+Y^2)(3X+X^2)
+=XY(2+Y)(3+X)=\varepsilon c(2+y)(3+x).
+$$
+常数项为 $6c$，其余属于 $(x,y)$，可由一阶坐标校正移走。现在第一支使用旧 $y$，切向基为 $\partial_{\widetilde x}=\frac12\partial_y$；另一支基为 $\partial_{\widetilde y}=\frac13\partial_x$。所以 $6c\,\partial_{\widetilde x}\otimes\partial_{\widetilde y}=c\,\partial_y\otimes\partial_x$，交换张量因子就回到原 $c\,\partial_x\otimes\partial_y$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**练习 22.3 解答。** 正规化分量数 $m=1$、结点数 $\delta=1$、几何亏格 0，故 $g_a=1$。切层是正规化切线丛在两个前像消失后的下推，等于 $\mathcal O(2)(-p^+-p^-)\simeq\mathcal O(0)$ 的下推。由有限下推保上同调，$H^0$ 一维、$H^1$ 零。将两个前像移到 $0,\infty$，这条 1 维向量场就是 $x\partial_x$ 的倍数；它在无穷远参数 $u=1/x$ 中写成 $-u\partial_u$，确实在两端消失。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**练习 22.4 解答。** $m=2$、$\delta=3$，两个几何亏格均零，由 (22.5) 得 $g_a=2$。每个正规化分量有三个结点前像，所以切线丛要扣去三个点，变成 $\mathcal O(2-3)=\mathcal O(-1)$。射影直线上的 $\mathcal O(-1)$ 没有 $H^0$ 或 $H^1$（次数为负，且 Euler 示性数为零）。故切层的这两个群都为零；在无穷小层面没有自同构方向，不排除个别具体粘合仍有有限自同构。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**练习 22.5 解答。** 令 $x'=x+\varepsilon v$、$y'=y+\varepsilon u$。由于 $\varepsilon^2=0$，$x'y'=xy+\varepsilon(xu+yv)$，代换保留标记且有反代，方程成为 $x'y'=-\varepsilon c$。按 (22.1) 的符号约定，其平滑系数是 $-c$。若 $c=0$，已经得到平凡方程；若 $c\ne0$，任何带标记的坐标改动只在常数以外添 $(x,y)$ 项，不能消掉这份常数，故不与平凡形变同构。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**练习 23.1 解答。** 归一化一个亏格零分量、两个结点，故 $g=0+2-1+1=2$。四个前像使切线丛降为 $\mathcal O(2-4)=\mathcal O(-2)$，其 $h^0=0,h^1=1$。所以 $\ker(\mathrm{loc})$ 一维，局部端是两个切线张量的直和，维数 2，总切空间维数 $1+2=3$。不能仅数两个结点而说总共两个自由度。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**练习 23.2 解答。** 每个正规化分量的 $(g_i,b_i)$ 是 $(1,1)$，稳定不等式左边为 1。分量切线丛的次数为零，扣去一处前像后变为次数 $-1$ 的线，故 $h^0=0$；亏格一的 Riemann–Roch 给 $h^1=1$。两份合计 2，这是保持局部结点类型的核；右边唯一平滑直线一维。总维数 3，也与 $g=1+1+1-2+1=2$ 及 $3g-3=3$ 符合。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**练习 23.3 解答。** 正规化有三个分量、六个结点，几何亏格均为零，所以 $g=0+6-3+1=4$。每个分量四个前像，扣去后成为 $\mathcal O(-2)$，故每份的 $h^1=1$，加起来第一项 $H^1$ 的维数为 3。右端 $\bigoplus_p S_p$ 有六份直线，维数 6；中间的整体切空间由正合性得维数 9。也可直接看每个分量的 $2g_i-2+b_i=2>0$，由稳定公式 $3\cdot4-3=9$ 核对。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**练习 23.4 解答。** 正规化切线丛在两个前像消失后为 $\mathcal O(0)$，所以 $H^0(C,\mathcal T_C)$ 一维、$H^1(C,\mathcal T_C)$ 零，算术亏格 1。无穷小自同构空间是一维，而 (23.2) 把整体切空间同构到唯一的 $S_p$，也为一维。$3g-3$ 在 $g=1$ 等于 0，但本例的 $2g_i-2+b_i=-2+2=0$，不满足稳定性；证明 (23.3) 时用于杀掉 $H^0$ 的负次数恰好失效，因此不能直接套用。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**练习 23.5 解答。** (23.2) 的满射说明任意指定参数对都有原像。若取一个实现，对它加上 $\ker(\mathrm{loc})$ 的任一类仍实现同一参数对；反过来同一原像纤维的两个类之差必在核中。练习 23.1 算出核一维，所以该纤维是仿射直线意义上的主齐性空间，没有由参数对给出的基点。对每个实现，先将双数底识别为 $k[t]/(t^2)$，再对映射 $k[t]/(t^{n+1})\to k[t]/(t^n)$ 逐层应用小扩张提升：核由 $t^n$ 张成并被极大理想杀掉。可从任意一阶类开始得到兼容的各阶提升，但这一步没有宣称提升唯一或已经代数化。
+
+</div>
+
+## 第二十四章
+
+[返回章末习题](24_projective_line_extensions_and_a_splitting_jump.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** $H^1(\mathcal O(-4))$ 的三项基是 $z^{-1},z^{-2},z^{-3}$。$1$ 在零图项 $\mathbb C[z]$ 中，$z^{-4}$ 在无穷图项 $z^{-4}\mathbb C[z^{-1}]$ 中，二者在商中都消失。剩余类为 $[z^{-3}+2z^{-1}]$，其在给出的基上的坐标是 $(2,0,1)$，不为零。因此该带标记的扩张不分裂。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 此时 $p-q=-1$。按正文的换基公式，取 $a_0(z)=z^2$、$a_\infty(w)=-1$ 得
+$$
+\lambda-a_0+z^{-1}a_\infty=z^2+z^{-1}-z^2-z^{-1}=0.
+$$
+故两张图的上三角幺换基将该过渡矩阵化为对角矩阵。对任意 Laurent 代表，非负幂可由零图消去，负幂全属于无穷图项 $z^{-1}\mathbb C[z^{-1}]$，所以 $H^1(\mathcal O(-1))=0$。这种扩张全部分裂，不是因为这一组参数恰好可处理。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 零图的商截面多项式是 $s_0=1$，故连接类为 $[\lambda s_0]=[z^{-1}]$。这是 $H^1(\mathcal O(-2))$ 的非零基元，连接映射从一维的 $H^0(\mathcal O)$ 到一维的 $H^1(\mathcal O(-2))$ 因此为同构。又 $H^0(\mathcal O(-2))=0$，所以 $H^0(E)$ 等于这个连接映射的核，结果为零。这里商丛有全局截面，但没有非零截面可以升入中间丛。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 扭转以后，端点是 $\mathcal O(-2)$ 和 $\mathcal O$，而 Hom 丛及 Laurent 类不变，仍是 $[t z^{-1}]$。相应的长正合列给出
+$$
+0\longrightarrow H^0(E_t(-1))\longrightarrow
+ \mathbb C\xrightarrow{\ t\ }\mathbb C\longrightarrow H^1(E_t(-1))\longrightarrow0.
+$$
+中间箭头把 $1$ 送到 $[t z^{-1}]$，末端为零因 $H^1(\mathcal O)=0$。$t=0$ 时箭头为零，核和余核各一维；$t\ne0$ 时为同构，两者都为零。故 $h^0,h^1$ 都由这一条连接矩阵读出，而无需预先决定中间丛是哪两条线丛的直和。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 令 $c=t'/t$，$D=\operatorname{diag}(c,1)$。逐项相乘得
+$$
+D G_t=\begin{pmatrix}c z^{-1}&ct\\0&z\end{pmatrix}
+=\begin{pmatrix}c z^{-1}&t'\\0&z\end{pmatrix}=G_{t'}D.
+$$
+因此在两图上同样取常数矩阵 $D$，就粘成中间丛的同构。它在商端是恒等，在子丛端却乘 $c$；若 $t\ne t'$，$c\ne1$，故它不是保持标记的同构。也不可能另有保持标记的同构，因为两个类 $[t z^{-1}]$ 与 $[t'z^{-1}]$ 在一维 Čech 商中确实不同。
+
+</div>
+
+## 第二十五章
+
+[返回章末习题](25_rank_two_splitting_strata_by_cech_connecting_matrices.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** $(1,0,1)$ 非零且其 $r=1$ 的矩阵是单位，故 $b=0$、丛为 $\mathcal O^2$。$(1,1,1)$ 非零，$r=2$ 的一列非零，但 $r=1$ 时两列相等且非零，有一维核，故 $b=1$、丛为 $\mathcal O(1)\oplus\mathcal O(-1)$。零参数的 $r=2$ 矩阵是零列，有非零核，且 $b$ 不能超过二，故 $b=2$、丛为 $\mathcal O(2)\oplus\mathcal O(-2)$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 当 $\lambda=z^{-3}$，$r=1$ 的矩阵是
+$$
+C_{\lambda,1}=
+\begin{pmatrix}0&0&1\\0&1&0\\1&0&0\end{pmatrix}.
+$$
+它可逆，故 $b=0$。当 $\lambda=z^{-1}$，在 $r=3$ 时唯一商基 $1$ 的像 $[z^{-1}]$ 非零，所以 $b$ 不可能是三。取 $r=2$ 时，商为 $\mathcal O(1)$，截面 $z$ 的连接类为 $[\lambda z]=[1]=0$ 因常数来自零图。它可提升为 $E_\lambda(-2)$ 的非零截面，故 $b=2$。对应的分裂型分别为平凡秩二丛以及 $\mathcal O(2)\oplus\mathcal O(-2)$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 给定 $0\le r\le a$，把源基 $z^u$（$0\le u\le a-r$）乘以 $z^{-j}$，所得幂为 $z^{u-j}$。若 $u\ge j$，它是非负幂，从零图消掉；若 $j-u\ge a+r$，它从无穷图消掉。其余情况下 $1\le j-u\le a+r-1$，它就是靶空间的一个基元，且不同的 $u$ 给不同指数，故这些非零像线性无关。于是真正有核只可能且恰好在至少一个源基元的像为零时发生。
+
+第一种消失可能当且仅当 $a-r\ge j$，因为源区间最大 $u$ 为 $a-r$；第二种可能当且仅当 $j\ge a+r$，因为最大 $j-u$ 对应 $u=0$。两者合起来等价于 $r\le |a-j|$。这个上界在 $1\le j\le2a-1$ 时属于 $[0,a-1]$，且确能取到，所以最大截面扭转 $b=|a-j|$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 由例 25.2，$b=1$ 是非零参数满足 $c_1c_3-c_2^2=0$ 的情形；整体倍乘不改该方程，得到射影二次曲线。写
+$$
+[u:v]\longmapsto[u^2:uv:v^2].
+$$
+表达式随 $(u,v)$ 整体缩放只倍乘平方，所以给出良好定义的射影写法，且像满足方程。反过来，若 $c_1\ne0$，令 $[u:v]=[1:c_2/c_1]$，其像是 $[1:c_2/c_1:(c_2/c_1)^2]$，由方程恰等于原点。若 $c_1=0$，则 $c_2=0$ 且 $c_3\ne0$，对应 $[u:v]=[0:1]$。这是关于扩张参数的射影描述，不额外区别已经同构的中间丛。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 张量 $\mathcal O(-r)$ 后，分裂型是 $\mathcal O(b-r)\oplus\mathcal O(-b-r)$。由线丛截面公式，
+$$
+h^0(E_\lambda(-r))=\max(b-r+1,0)+\max(1-b-r,0).
+$$
+在 $a=2$、$r=0$ 时，$b=0,1$ 都给维数二，$b=2$ 给维数三。所以只看 $r=0$ 无法辨清均衡型与 $b=1$。再取 $r=1$，两个遗漏层的维数分别是零与一，便可区分；$b=2$ 时该扭转维数二，也与前两种不同。
+
+</div>

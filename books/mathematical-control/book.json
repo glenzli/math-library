@@ -44,6 +44,46 @@
       "title": "第六章　没有最后一轮，能否一直用同一条反馈"
     },
     {
+      "id": "luenberger-observers-and-detectability",
+      "file": "07_luenberger_observers_and_detectability.md",
+      "title": "第七章　只看到一个温度读数，怎样让状态估计追上来"
+    },
+    {
+      "id": "observer-feedback-and-separation-principle",
+      "file": "08_observer_feedback_and_separation_principle.md",
+      "title": "第八章　把反馈的真状态换成估计，稳定性还在吗"
+    },
+    {
+      "id": "causal-feedback-and-small-gain",
+      "file": "09_causal_feedback_and_small_gain.md",
+      "title": "第九章　扰动绕过一圈，什么时候越绕越小"
+    },
+    {
+      "id": "passive-coupling-and-energy-balance",
+      "file": "10_passive_coupling_and_energy_balance.md",
+      "title": "第十章　两边交换的能量，为什么不该算两次"
+    },
+    {
+      "id": "zero-order-hold-sampling-and-controllability-alias",
+      "file": "11_zero_order_hold_sampling_and_controllability_alias.md",
+      "title": "第十一章　连续可控的系统，为什么采样后可能推不动"
+    },
+    {
+      "id": "held-input-gramian-and-energy-convergence",
+      "file": "12_held_input_gramian_and_energy_convergence.md",
+      "title": "第十二章　怎样给阶梯输入的能量除上正确的步长"
+    },
+    {
+      "id": "input-output-hankel-and-balanced-realizations",
+      "file": "13_input_output_hankel_and_balanced_realizations.md",
+      "title": "第十三章　从过去输入到将来读数：Hankel 奇异值和平衡实现"
+    },
+    {
+      "id": "balanced-truncation-stability-and-energy-bound",
+      "file": "14_balanced_truncation_stability_and_energy_bound.md",
+      "title": "第十四章　平衡截断的保持稳定与能量误差界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

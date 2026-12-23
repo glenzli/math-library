@@ -767,3 +767,250 @@ $$
 步即可保证 $E_m\le\tau$。实际可在任一步验证 $C_{\rm rel}\eta_m\le\tau$，满足时即可由可靠性提前停；该判据不需要知道精确解，也未假设保守的理论步数一定用满。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** 约束给 $x_1=5$；两个主方程是 $p=3$、$2x_2=4$，于是 $x=(5,2)^{\mathsf T}$。可行方向为 $(0,z)$，能量差恰为 $z^2$，故是唯一极小点。这里 $A$ 没有逆，但其零特征方向已在约束中被固定。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** 两约束必须满足 $g_2=2g_1$，所以 $(1,3)^{\mathsf T}$ 不可行。对 $(1,2)^{\mathsf T}$，第一约束固定 $x_1=1$，主方程第二项给 $x_2=0$。主方程第一项是 $1+p_1+2p_2=0$，故 $p=(-1-2t,t)^{\mathsf T}$，$t\in\mathbb R$。主向量唯一但乘子相差一个 $B^{\mathsf T}$ 核向量。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** $S=1/2+4/8=1$，故 $\beta=1$。$BA^{-1}f=1$，所以 $p=1-1/2=1/2$。再算 $x=A^{-1}(3/2,-1)^{\mathsf T}=(3/4,-1/8)^{\mathsf T}$，代回 $Bx=3/4-1/4=1/2$。当 $p=1$ 时取 $A^{-1}B^{\mathsf T}p=(1/2,1/4)^{\mathsf T}$，即按 $A$ 内积配对达到 Cauchy–Schwarz 等号。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 约束给 $x_2=0$，主方程第一项给 $x_1=0$，第二项为 $\epsilon p=1$，所以 $p=1/\epsilon$。$S=\epsilon^2$，$\beta=\epsilon$。每个正 $\epsilon$ 都有唯一解，但取固定的单位右端就可令乘子趋于无穷，不能据每个矩阵可逆推出统一的解界。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 第二行给 $x_1=g$；第一行的两个分量给 $x_1+p=f_1$ 和 $-x_2=f_2$，故任意右端都唯一可解。取零右端得 $(x,p)=(0,0)$，但在可行线上 $x=(0,z)$ 有 $J(x)=-z^2/2$，既不是在零处极小，甚至没有有限下界。约束上正定是极小性所需的条件，不能把驻点的代数可逆性当作它。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 参考三角形 $2|K|=1$，直接用 $\sigma=2\phi_0-\phi_1+3\phi_2=(4x_1+1,4x_2-3)$。散度是八，积分为四，等于 $2-1+3$。例如 $e_1$ 是 $x_1=0$，外法线 $(-1,0)$，场在其上的法分量为负一，边长一，积分确为负一。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 两格面积都是 $1/2$，源总量各为一和负一。公共边从第一格流向第二格的量取一，则第一格外向和为一，第二格按自己的外向计为负一，均符合条件；由边通量基函数可以还原局部场。若第二格源也为二，内部通量在总和中相消，外边却无流出，而总源为二，违反区域整体收支，不存在这样的通量。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 两叶把自身源直接送往 $B$，分别是二和四。$B$ 将流入六加自身负一，向外送五；它的外向和是 $5-2-4=-1$。树上的量在非树边为零的规定下唯一，但一旦允许非树边，题目不给它们的值，通常可以绕邻接图中的环加同一循环通量而不改每格外向和，因此不能由散度普遍推出唯一通量。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 用 $\phi_i=x-v_i$ 得每个质量条目为 $1/6-(v_i+v_j)\cdot(1/6,1/6)+v_i\cdot v_j/2$，故
+$$
+A=\begin{pmatrix}1/6&0&0\\0&1/3&-1/6\\0&-1/6&1/3\end{pmatrix}.
+$$
+每个基函数的散度积分是一，源积分 $2|K|=1$。于是边通量列向量 $q$ 满足 $Aq=u_h\mathbf1$、$\mathbf1^{\mathsf T}q=1$。因为 $A\mathbf1=\mathbf1/6$，得 $q=6u_h\mathbf1$，所以 $u_h=1/18$，三通量都为 $1/3$。得到的场是 $(x_1-1/3,x_2-1/3)$，其散度恰为二。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** $\sigma=\phi_0-\phi_1=(1,0)$ 的边通量为 $(1,-1,0)$，散度为零，所以第二行通过。第一行若取 $\tau_h=\sigma$，乘子项因其散度为零而消失，剩 $\int_K|\sigma|^2\,dx=1/2\ne0$，故此场不能是解。零场既守恒又在所有守恒场中能量最小，混合方程选的是它。
+
+</div>
+
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 在 $e_i$ 上 $\lambda_i=0$，而另外两条边的中点各有一端为 $v_i$，其 $\lambda_i$ 为 $1/2$。故所述三处取值成立。每个重心坐标的格平均是 $1/3$（例如从参考三角形积分后作仿射换元），所以 $1-2\lambda_i$ 的格平均也为 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 重心为 $(1/3,1/3)$；在参考三角形上每个坐标的二阶矩平均为 $1/6$，所以 $I_K/|K|=2(1/6-1/9)=1/9$。由 $w_h=0$ 得 $u_h=2/(4\cdot9)=1/18$。沿两条坐标轴的外单位法向分别是 $(-1,0)$ 或 $(0,-1)$，相应的法向分量都为 $1/3$，边长均为一。斜边单位法向为 $(1,1)/\sqrt2$，其上 $\sigma_h\cdot n=(x_1+x_2-2/3)/\sqrt2=1/(3\sqrt2)$，乘边长 $\sqrt2$ 得同样的外向通量 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 唯一的内部边基函数是 $\psi=1-2|x_1-x_2|$，写 $w_h=a\psi$。逐格梯度的模平方为 $8$，整个面积为一；每格上 $\psi$ 的平均值为 $1/3$。所以 $8a=(f_1+f_2)/6$，即 $a=(f_1+f_2)/48$。第一格重心是 $(2/3,1/3)$，共享边的外单位法向为 $(-1,1)/\sqrt2$。由（13.2），$-\nabla_h w_h$ 在此的外向通量积分为 $-4a$；补偿项的外向通量积分为 $f_1/6$，因为 $(x-x_K)\cdot(-1,1)=1/3$。合为 $(f_1-f_2)/12$，正值代表从第一格流向第二格。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 此时 $a=0$，两格的通量分别为 $x-(2/3,1/3)$ 与 $-x+(1/3,2/3)$。在 $x=(s,s)$ 的对角线上，沿同一个单位切向 $(1,1)/\sqrt2$ 分别取内积，得到 $(2s-1)/\sqrt2$ 与 $(1-2s)/\sqrt2$。除 $s=1/2$ 外，两者不同；尽管按相反的外法向记录时两个边通量积分之和为零。法向匹配不能用来推出切向匹配。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 设 $a_i=v_i-x_K$，则 $\sum_i a_i=0$、$x-x_K=\sum_i\lambda_i a_i$。参考三角形积分再仿射换元，给出格平均 $\overline{\lambda_i^2}=1/6$、$\overline{\lambda_i\lambda_j}=1/12$（$i\ne j$）。因此
+$$
+I_K/|K|=\tfrac16\sum_i|a_i|^2+\tfrac1{12}\sum_{i\ne j}a_i\cdot a_j
+=\tfrac1{12}\sum_i|a_i|^2
+=\tfrac1{36}\sum_{i<j}|v_i-v_j|^2 .
+$$
+最后一步用 $\sum_i a_i=0$ 展开。混合势的修正为 $\overline f_K$ 乘以边长平方和再除以 $144$，所以固定源密度下整体尺寸放大 $s$ 倍，修正乘 $s^2$。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 真解 $u=x(1-x)$，其真通量为 $\sigma=2x-1$。能量误差的平方是 $\int_0^1(1-2x)^2dx=1/3$，通量误差平方为 $c^2$。而
+$$
+\|q+v'\|_2^2=\int_0^1(2x-1+c)^2\,dx=\tfrac13+c^2,
+$$
+因 $\int_0^1(2x-1)\,dx=0$，交叉项消去。这验证了恒等式；在 $c=0$ 上界最小且恰等于真实能量误差 $1/\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 若 $\operatorname{div}q=f$，则 $r=q-\sigma$ 无散度，而 $\sigma=-\nabla u$ 且 $u$ 零边值。因此 $(r,\sigma)=0$，所以 $\|q\|_2^2=\|\sigma\|_2^2+\|r\|_2^2$；也可直接用（14.1）令 $v=0$。于是唯一最小者是 $\sigma$，加非零无散度场 $r$ 后平方范数严格增加 $\|r\|_2^2$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 两格的逐格梯度分别为 $(-2,2),(2,-2)$，故 $\|\nabla_h w\|_2^2=8$。通量 $q$ 无散度，$\|q\|_2^2=1/3$。在第一格的 $x_2$ 积分为 $1/6$，第二格为 $1/3$，所以
+$$
+(q,\nabla_h w)=2\cdot\tfrac16-2\cdot\tfrac13=-\tfrac13 .
+$$
+因此 $\|q+\nabla_h w\|_2^2=8+1/3-2/3=23/3<8$。尽管通量平衡（且真解为零），它不能给这个非共形势的逐格梯度误差提供无修正上界。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 此时 $f_h=1/3$，没有内部边自由度，故 $w_h=0$，$q_h=(x-(1/3,1/3))/6$。用第 13.2 题的 $I_K/|K|=1/9$ 得
+$$
+\|q_h+\nabla v\|_2^2=I_K/36=1/648 .
+$$
+而 $h_K=\sqrt2$，$\|f-f_h\|_2^2=|K|(1/6-1/9)=1/36$，第二项是 $\sqrt2/6$。因此（14.2）给出 $\|\nabla(u-v)\|_2\le1/(18\sqrt2)+\sqrt2/6$。第一项来自局部守恒重构，第二项衡量格平均没有保留的载荷。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 由弱式，
+$$
+(f,\phi)-(\nabla v,\nabla\phi)=(\nabla(u-v),\nabla\phi).
+$$
+所以左边的绝对值除以 $\|\nabla\phi\|_2$ 是能量误差的下界。非零零边值测试函数的梯度范数为正。区间帽函数的积分为 $1/2$、导数在前半段为 $2$ 后半段为 $-2$，故当 $f=2,v=0$ 时分子为一、分母为二，得到下界 $1/2$。它低于第 14.1 题的精确误差 $1/\sqrt3$；若测试梯度恰与误差梯度共线，下界就会取等。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 交换标号后 $[w],[v]$ 分别变为其相反数；$\nabla w^++\nabla w^-$ 本身不变，但法向反转，故 $\{\partial_n w\},\{\partial_n v\}$ 也各乘 $-1$。三个边乘积都包含两个反号，所以均不变；单元积分与标号无关。定向通量 $\widehat j_e$ 两项分别反号，但某一物理单元要把通量转换为本单元外法向的符号也同时反号，因此这个单元实际读出的外流不变。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 两个三角形的面积都是 $1/2$，边长平方和为 $1+1+2=4$，所以 $C_{\rm tr}=4/(1/2)=8$。定理要求 $\sigma>16$，例如整数 $\sigma=17$ 足够。这个阈值不是必要的。保留法向上的投影来重算迹和：每个单元两条互相垂直的边界边共贡献 $|\nabla v_h|^2$；内边长为 $\sqrt 2$，平方凸性给到每个单元的贡献不超过 $|\nabla v_h\cdot n_e|^2\le |\nabla v_h|^2$。因此迹和至多为 $4G(v_h)$。在同一 Young 估计中以 $4$ 代替 $8$，即得 $a_h(v_h,v_h)\ge G(v_h)/2+(\sigma-8)J(v_h)$；例如 $\sigma=9$ 已足够。这也没有声称找到了最小的罚参数。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 取每个单元均常为一。单元梯度为零，内边跳量为零，但边界因齐次 Dirichlet 记账有 $[v_h]=1$，所以 $J(v_h)>0$、$\|v_h\|_{\rm DG}>0$。所有平均法导数为零，故当 $\sigma=0$ 时 $a_h(v_h,v_h)=0$，不存在正强制常数。也可令一个单元为一其余为零，让不受控制的跳量出现在内边。带符号的通量项含梯度，在这样的分片常数上消失；真正给跳量正能量的是平方罚项。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 从 $K^+$ 向外读为
+$$
+\widehat j_{K^+,e}=-\tfrac12(\nabla u_h^++\nabla u_h^-)\cdot n_e
++\frac{\sigma}{h_e}(u_h^+-u_h^-).
+$$
+从 $K^-$ 向外，法向为 $-n_e$，高度差为 $u_h^--u_h^+$，整个式子恰取负号。亦可由两份单元指示函数的跳量分别为 $+1$ 与 $-1$ 立即得到。故公共边的两个通量积分在两个局部守恒式中严格抵消，不需要假设数值解的两侧梯度相等。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 记 $v(0)=a,v(h)=b$，斜率为 $(b-a)/h$，左、右外法向分别为 $-1,+1$。单元项为 $(b-a)^2/h$，两份相同边交叉项之和为 $-2(b-a)^2/h$，罚项为 $\sigma(a^2+b^2)/h$。故
+$$
+a_h(v,v)=\frac{\sigma(a^2+b^2)-(b-a)^2}{h}.
+$$
+由 $(b-a)^2\le2(a^2+b^2)$ 知 $\sigma>2$ 即正定。反过来沿 $b=-a\ne0$ 上述不等式取等：$\sigma=2$ 给零、$\sigma<2$ 给负值，所以准确门槛是严格大于 $2$。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 用横线表示单元均值，取 $P_Ku(x)=\overline u+\overline{\nabla u}\cdot(x-\overline x)$。它的梯度和函数均值分别是 $\overline{\nabla u}$ 与 $\overline u$，所以误差的函数与梯度均值均为零。如果 $u$ 是仿射函数，梯度恒为 $\overline{\nabla u}$，且它在重心处取 $\overline u$，故公式还原原函数。令 $e=u-P_Ku$，按梯度各分量的均值零 Poincaré，$\|\nabla e\|_K\le Ch_K\|D^2e\|_K=Ch_K|u|_{H^2(K)}$。再对均值零的 $e$ 用一次 Poincaré，得 $\|e\|_K\le Ch_K\|\nabla e\|_K\le C'h_K^2|u|_{H^2(K)}$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 对顶点为原点，故 $b=(x,y)$；高 $\ell_e=1/\sqrt2$。沿斜边用 $y=1-x$、$ds=\sqrt2\,dx$，得 $\ell_e\int_e w^2=(1/\sqrt2)\int_0^1 x^2\sqrt2\,dx=1/3$。另一边因为 $\nabla w=(1,0)$，有 $w\,b\cdot\nabla w=x^2$，故右侧为 $4\int_0^1 x^2(1-x)\,dx=4(1/3-1/4)=1/3$。这里迹的长度因子与高互相配合，不能把边积分误读为只对横坐标积分。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 以单元中点为原点写局部坐标 $y\in[-h/2,h/2]$，$u$ 为一个仿射项减 $y^2$。因为 $y^2$ 与 $y$ 正交，要找最佳仿射逼近只需用常数 $\overline{y^2}=h^2/12$ 逼近这个二次项。误差平方为
+$$
+\int_{-h/2}^{h/2}(y^2-h^2/12)^2\,dy=h^5/180.
+$$
+共有 $1/h$ 个单元，故最小 $L^2$ 误差为 $h^2/\sqrt{180}$。破碎梯度误差则是以常数逼近局部导数；其变动项为 $-2y$，均值为零，最小平方误差 $4\int y^2\,dy=h^3/3$，全局范数为 $h/\sqrt3$。这些是不同单元可自由选择时的精确最小值，增加连续约束也不能做得更小。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 格式改变是
+$$
+a_h^{\rm ns}(w,v)-a_h(w,v)=2\sum_e\int_e\{\partial_n v\}[w].
+$$
+对原解 $w=u$，所有跳量（也包括齐次边界）都为零，所以原一致性不变。对对偶问题，原来由一致性和对称性得 $a_h(e,z)=a_h(z,e)=\int e^2$，故
+$$
+a_h^{\rm ns}(e,z)-\int_\Omega e^2
+=2\sum_e\int_e\{\partial_n z\}[e].
+$$
+虽然 $[z]=0$，此处是 $[e]$ 而不是 $[z]$，一般不消失。因而无法把对偶平方范数直接换成新形式的一次正交测试，再顺利从 $z-P_hz$ 取到额外阶数；是否能用别的方法得到改进，需要另证。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 令 $\eta=u-P_hu$。每个 $K$ 由 (16.1)–(16.2) 给 $\|\eta_K\|_e^2\le C h_K^3 |u|_{H^2(K)}^2$、$\|\nabla\eta_K\|_e^2\le C h_K |u|_{H^2(K)}^2$。跳量平方和按 $(a-b)^2\le2(a^2+b^2)$ 归到两侧，乘 $h_e^{-1}\simeq h_K^{-1}$ 后每个单元贡献仍是 $C h_K^2 |u|_{H^2(K)}^2$。法向平均按平方凸性分到两侧，乘 $h_e\simeq h_K$ 后也有同一权重。边界按单侧处理，边数固定。形状规则只控制相邻单元与共同边的尺寸比例，不要求远处网格一样大。对偶证明保留两个逼近因子可得
+$$
+\|e\|_{L^2}^2\le C
+\left(\sum_K h_K^2 |u|_{H^2(K)}^2\right)^{1/2}
+\left(\sum_K h_K^2 |z|_{H^2(K)}^2\right)^{1/2}.
+$$
+若只知全局对偶正则性，第二因子可再由 $h C_{\rm reg}\|e\|_{L^2}$ 控制；保留原式则显式记录了两份解在不同单元上的正则性分布。
+
+</div>

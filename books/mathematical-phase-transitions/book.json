@@ -59,6 +59,46 @@
       "title": "第九章　零点能靠近哪里，极限压力才可能在哪里失去解析性"
     },
     {
+      "id": "ising-ring-correlations-and-susceptibility",
+      "file": "10_ising_ring_correlations_and_susceptibility.md",
+      "title": "第十章　一维自旋环的两点关联，怎么同时看见两条路"
+    },
+    {
+      "id": "even-domain-walls-and-finite-size-scaling",
+      "file": "11_even_domain_walls_and_finite_size_scaling.md",
+      "title": "第十一章　环上畴壁必成偶数，有限尺寸极限因此不同"
+    },
+    {
+      "id": "curie-weiss-complex-critical-window-and-uniform-moments",
+      "file": "12_curie_weiss_complex_critical_window_and_uniform_moments.md",
+      "title": "第十二章　把临界窗口的外场转成复数，极限还跟得上吗"
+    },
+    {
+      "id": "quartic-partition-zeros-and-first-critical-scale",
+      "file": "13_quartic_partition_zeros_and_first_critical_scale.md",
+      "title": "第十三章　最靠近原点的 Lee–Yang 零点，离临界点有多远"
+    },
+    {
+      "id": "low-temperature-curie-weiss-two-well-gaussian-limit",
+      "file": "14_low_temperature_curie_weiss_two_well_gaussian_limit.md",
+      "title": "第十四章　低温两相隔得很远，每一相里面却是高斯"
+    },
+    {
+      "id": "two-phase-field-window-and-first-partition-zeros",
+      "file": "15_two_phase_field_window_and_first_partition_zeros.md",
+      "title": "第十五章　极弱外场怎样切换两相，也怎样拉近配分零点"
+    },
+    {
+      "id": "spin-one-mean-field-continuous-and-discontinuous-onset",
+      "file": "16_spin_one_mean_field_continuous_and_discontinuous_onset.md",
+      "title": "第十六章　允许单个自旋取零以后，磁化能够突然跳起来"
+    },
+    {
+      "id": "tricritical-window-and-sextic-magnetization-limits",
+      "file": "17_tricritical_window_and_sextic_magnetization_limits.md",
+      "title": "第十七章　六次涨落窗口里，二次、四次和微弱外场怎样同时留下"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -17,6 +17,10 @@
 9. [局部响应怎样生成两类约束](09_benders_feasibility_and_optimality_cuts.md)
 10. [把共享约束定价，得到的是哪一个上界](10_lagrangian_relaxation_and_convexified_menus.md)
 11. [调价格时，怎样恢复原问题的方案](11_dual_prices_and_averaged_primal_recovery.md)
+12. [把每个误差都算进去，还是只防最坏的几项](12_robust_linear_constraints_and_budgeted_uncertainty.md)
+13. [有场景概率以后，怎样控制最坏一段尾巴](13_finite_scenario_cvar_and_recourse.md)
+14. [确定性批量、零库存订货与区间动态规划](14_deterministic_lot_sizing_and_inventory_intervals.md)
+15. [随机需求的临界分位数与有限期基库存策略](15_newsvendor_quantiles_and_base_stock_policies.md)
 
 [习题解答](SOLUTIONS.md)
 

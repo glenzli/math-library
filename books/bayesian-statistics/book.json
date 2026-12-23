@@ -74,6 +74,86 @@
       "title": "第十二章　删除一条观测后，还能给它多大的预测密度"
     },
     {
+      "id": "bernoulli-posterior-gaussian-interior",
+      "file": "13_bernoulli_posterior_gaussian_interior.md",
+      "title": "第十三章　样本很多时，先验怎样让位给似然的曲率"
+    },
+    {
+      "id": "bernoulli-boundary-gamma-posterior",
+      "file": "14_bernoulli_boundary_gamma_posterior.md",
+      "title": "第十四章　一次成功也没有时，后验为什么不呈钟形"
+    },
+    {
+      "id": "within-and-between-group-variance",
+      "file": "15_within_and_between_group_variance.md",
+      "title": "第十五章　多测几次同一台仪器，究竟在估哪一种方差"
+    },
+    {
+      "id": "joint-variance-posterior-and-prediction",
+      "file": "16_joint_variance_posterior_and_prediction.md",
+      "title": "第十六章　组内组间方差一起未知时，怎样更新并预测下一组"
+    },
+    {
+      "id": "james-stein-identity-and-risk-dominance",
+      "file": "17_james_stein_identity_and_risk_dominance.md",
+      "title": "第十七章　三台仪表各读一次，为什么一起估反而更准"
+    },
+    {
+      "id": "positive-part-and-empirical-bayes-shrinkage",
+      "file": "18_positive_part_and_empirical_bayes_shrinkage.md",
+      "title": "第十八章　收缩不该越过中心，经验贝叶斯又怎样选缩放量"
+    },
+    {
+      "id": "dirichlet-process-stick-breaking-and-conjugacy",
+      "file": "19_dirichlet_process_stick_breaking_and_conjugacy.md",
+      "title": "第十九章　不先规定类别，怎样给一整个分布加先验"
+    },
+    {
+      "id": "polya-prediction-and-exchangeable-partitions",
+      "file": "20_polya_prediction_and_exchangeable_partitions.md",
+      "title": "第二十章　下一条记录会复制旧值，分组为什么仍不依赖顺序"
+    },
+    {
+      "id": "misspecified-normal-and-credible-coverage",
+      "file": "21_misspecified_normal_and_credible_coverage.md",
+      "title": "第二十一章　后验找对了平均值，可信区间为什么还能报错"
+    },
+    {
+      "id": "quadratic-gibbs-temperature-and-sandwich",
+      "file": "22_quadratic_gibbs_temperature_and_sandwich.md",
+      "title": "第二十二章　一个温度能修多宽的误差条，能不能修方向"
+    },
+    {
+      "id": "discounted-partitions-and-expected-occupancies",
+      "file": "23_discounted_partitions_and_expected_occupancies.md",
+      "title": "第二十三章　给老类别打一点折扣，为什么会出现更多新类别"
+    },
+    {
+      "id": "alpha-diversity-martingale-and-moments",
+      "file": "24_alpha_diversity_martingale_and_moments.md",
+      "title": "第二十四章　同样按幂次长，最后为什么还带着一个随机倍数"
+    },
+    {
+      "id": "normal-inverse-wishart-conjugacy",
+      "file": "25_normal_inverse_wishart_conjugacy.md",
+      "title": "第二十五章　均值和协方差都未知，怎样用同一组参数更新"
+    },
+    {
+      "id": "multivariate-t-prediction-and-improper-priors",
+      "file": "26_multivariate_t_prediction_and_improper_priors.md",
+      "title": "第二十六章　预测比均值后验更宽，先验能不能不用正定尺度"
+    },
+    {
+      "id": "finite-gaussian-mixtures-identifiability-and-label-symmetry",
+      "file": "27_finite_gaussian_mixtures_identifiability_and_label_symmetry.md",
+      "title": "第二十七章　混合里有几种成分，和成分该叫几号"
+    },
+    {
+      "id": "finite-mixture-collapsed-allocations-and-partitions",
+      "file": "28_finite_mixture_collapsed_allocations_and_partitions.md",
+      "title": "第二十八章　忘掉组号以后，还能精确算哪些读数在一起"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

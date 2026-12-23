@@ -722,3 +722,665 @@ $H(\bigvee_{j=0}^{n-1}T^{-mj}\mathcal P)\le H(\mathcal P^{(nm)})$。除以 $n$�
 **练习 10.5 题解。** 原符号分布记为 $p$，$\mathcal P=\mathcal Q^{(m)}$ 包含 $m$ 个独立符号，单次观察熵为 $H(\mathcal P)=mH(p)$。但是按 $T$ 每步移动一个位置时，$n$ 个长度 $m$ 的窗口覆盖的是 $n+m-1$ 个原坐标，而不是 $nm$ 个不同坐标；故 $n$ 个窗口联合熵为 $(n+m-1)H(p)$，得到 $h(T,\mathcal P)=H(p)$。若按 $T^m$ 移动，窗口恰首尾相接不相交，$n$ 个窗口联合熵是 $nmH(p)$，于是 $h(T^m,\mathcal P)=mH(p)$。区别是每步真的前进了多少个原坐标，而不是显示窗口的标签有多长。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** 时刻零的数字展开为 $x_0=0.0202\ldots_3=2/(9-1)=1/4$，$y_0=0.2020\ldots_3=6/(9-1)=3/4$。第一点在左带，映到 $(3/4,1/4)$，这点在右带；再映回 $(9/4-2,\,(1/4+2)/3)=(1/4,3/4)$。两点不同，所以最小周期是二。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** 横坐标前缀 $0.202_3$ 给下端 $2/3+2/27=20/27$，剩余位宽度 $1/27$；纵坐标读取顺序是 $s_{-1},s_{-2}$，所以前缀 $0.20_3$ 给下端 $2/3$，宽度 $1/9$。矩形为 $[20/27,7/9]\times[2/3,7/9]$。剩余的全部未来符号可独立取零或一，得到横向两个端点；剩余过去符号还可独立选，配成全部四个角，因此矩形不能再缩。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** 除四本身以外，其正因子是一和二，因此恰四周期的点是 $2^4-2^2=12$，对应三条轨道。周期整除六的点有 $2^6=64$，不满六的点是 $F^2$ 与 $F^3$ 两个不动点集合之并；两者交集恰是不动点（最小周期须同时整除二和三），所以并有 $4+8-2=10$ 个，余 $54$，分成九条轨道。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 读取 $z$ 在 $-m,-m+1,\ldots,m$ 的长度 $2m+1$ 的字，然后在整数轴上周期性重复，使这个字在原来的位置出现。编码定理给其周期点，最小周期不超过 $2m+1$；两个坐标的前 $m$ 位均未改变，故距离至多 $3^{-m}$。每个 $z$ 都能如此被任意逼近。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 令 $s=0,\ldots,m-1$，竖带取 $[2s/b,(2s+1)/b]\times[0,1]$，映射为 $(bx-2s,(y+2s)/b)$；像是相应横带，均留在 $Q$，相邻带相距 $1/b$。用 (11.2) 把三替换为 $b$，从递推仍能读出唯一的双侧编码。增添未指明的位时，尾部宽度不超过 $b^{-L}$，因为最大允许数字不超过 $b-1$。在 $\epsilon<1/b$ 时每个长 $n$ 的字贡献一个相互可分点，若 $b^{-L}\le\epsilon$，同一个长 $n+2L$ 的扩展字内又不能选两点。因此 $m^n\le M(n,\epsilon)\le m^{n+2L}$，熵为 $\log m$。基数只决定几何缩放，并不等于符号的选择个数。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 点一直在左带，应用 $F$ 得 $(3\eta/2,\eta/2)$；下一点减去这个像是 $(-\eta,\eta)$。全零记录的唯一真轨道是不动点 $(0,0)$，实际分量误差为 $\eta/2$ 和 $3\eta/2$，同时取到两个系数的等号。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 取整数 $N\ge1$ 使 $2/3^N<\epsilon$，记录只在 $s_{-N}=1$，其余位置全零。对 $j\ge0$，横坐标恒零，纵坐标恰为 $2/3^{N+j}$，所以总在所需距离内；在 $j=-N$ 时，横坐标为 $2/3$，与 $z$ 的距离至少为 $2/3$。这并未违背双向膨胀性，因为发现不同的观测发生在过去。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 第一种转移的横向缺陷为 $19/25-18/25=1/25$，纵向缺陷为 $6/25-19/75=-1/75$。反向转移给 $6/25-(57/25-2)=-1/25$ 和 $19/25-(6/25+2)/3=1/75$。因此 $a=1/25,b=1/75$。练习 11.1 的交替真轨道在相应相位是 $(1/4,3/4),(3/4,1/4)$，两个分量的真实误差绝对值都是 $1/100$。定理给两分量各 $1/50$，稍宽；逐步交替的符号使部分缺陷相消。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 在 $j=0$，横坐标固定三个首位、纵坐标固定两个首位，宽度为 $1/27,1/9$；在 $j=2$，横坐标只固定 $s_2$ 一位，纵坐标固定 $s_1,s_0,s_{-1},s_{-2}$ 四位，宽度 $1/3,1/81$；在 $j=-2$，横坐标固定五位而纵坐标无已知位，宽度 $1/243,1$。所有未定尾项都可取全零或全一，故这些宽度可达到。时刻零两分量都已缩小，掩盖了时段两端某一分量仍不精确的事实。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 在 (12.2) 取全部 $\alpha_j=0$，直接得 $u_j=0$。横坐标相同意味着每一步必访问同一竖带，故编码唯一。纵向只能另用 $3b/2$（当然也不超过方块的高度一）；例如令伪轨道恒为 $(0,1)$，横向缺陷为零但真轨道恒为 $(0,0)$，纵向差达到一。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 迹为 $3$、行列式为 $1$，故 $\Lambda=(3+\sqrt5)/2$。又 $A^\mathsf T k=(2p+q,p+q)$，所以行列式为 $p(p+q)-q(2p+q)=p^2-pq-q^2$。若 $q=0$，它在 $p\ne0$ 时为正；若 $q\ne0$ 且行列式为零，有理数 $p/q$ 必是 $(1\pm\sqrt5)/2$ 之一，不可能。也可由定理 13.3 中的特征直线论证排除。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 字符均值为零，故相关是 $(e_{B^n k},e_\ell)$，当 $B^n k=\ell$ 时为 $1$，否则为 $0$。若两个不同时间都命中，由可逆性得 $B^m k=k$，其中 $m>0$，则频率在周期 $m$ 的有限集合内循环；这和命题 13.1 的趋远矛盾。于是至多命中一次。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 对这个剪切，第二坐标完全不变，取 $f(x_1,x_2)=e^{2\pi i x_2}$。它具有零均值、范数 $1$，且 $f\circ T^n=f$，从而 $\mathcal C_n(f,f)=1$ 对所有 $n$。所以保面积本身远不够；此例的 $B$ 有一个不变整频率 $(0,1)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 固定非零整数向量 $k$，取 $f=|k|^{-s}e_k$ 与 $g_n=|B^n k|^{-s}e_{B^n k}$。这两个半范数皆为 $1$，相关恰等于 $|k|^{-s}|B^n k|^{-s}$。由于 $k$ 有非零不稳定分量，$|B^n k|\asymp_k\Lambda^n$，所以相关量级为 $\Lambda^{-sn}$。如果统一界把它换成 $o(\Lambda^{-sn})$，这组观测就会违背该界。这个例子不声称对任意固定观测对都达到同样速度。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 保测性给 $\|f\|_2=\|f\circ T\|_2=|\zeta|\|f\|_2$，故 $|\zeta|=1$。若 $\zeta\ne1$，取积分得 $f$ 均值为零。若 $\zeta=1$，先从 $f$ 扣掉其均值而仍满足同一特征方程。只要剩下一个非零零均值特征函数 $g$，就有 $|\mathcal C_n(g,g)|=|\zeta^n|\|g\|_2^2=\|g\|_2^2$，违背定理 13.2。因此只可有非零常数，代回给 $\zeta=1$。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 设 $t_n=\operatorname{tr}(A^n)$，则 $t_0=2,t_1=3$，Cayley–Hamilton 给 $t_{n+2}=3t_{n+1}-t_n$。前四项为 $3,7,18,47$；因 $\det(A^n-I)=2-t_n$，固定点数为 $1,5,16,45$。剔除所有真因数对应的最小周期点：最小周期恰为 $1,2,3,4$ 的点数依次是 $1,5-1=4,16-1=15,45-1-4=40$。每条最小周期为 $n$ 的轨道含 $n$ 个点，轨道条数依次为 $1,2,5,10$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 和命题 14.1 同样，小尺度下相邻的代表点满足 $v_{j+1}=Av_j$，而 $A$ 可逆，故负时刻也由 $A^jv_0$ 给出。在 $j=n$ 时，不稳定坐标受限于 $C\epsilon\Lambda^{-n}$；在 $j=-n$ 时，稳定坐标也受限于相同量级。反过来两坐标若都不超过 $\epsilon\Lambda^{-n}/4$，则在每个 $|j|\le n$ 的时刻总范数都小于 $\epsilon$。这给面积上下界 $\asymp_A\epsilon^2\Lambda^{-2n}$。按 定理 14.2 同样的装填和覆盖论证，分离集点数为 $\asymp_A\epsilon^{-2}\Lambda^{2n}$；对数除以 $2n+1$ 的极限仍为 $\log\Lambda$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** $A^m$ 仍是整数可逆且双曲的，扩张特征值的模为 $\Lambda^m$，所以 $h_{\mathrm{top}}(T^m)=m\log\Lambda$。对逆映射，稳定与不稳定方向交换，扩张模仍为 $|\lambda_s|^{-1}=\Lambda$，故 $h_{\mathrm{top}}(T^{-1})=\log\Lambda$。若 $T^n x=x$，应用 $T^{-n}$ 得 $T^{-n}x=x$；反之应用 $T^n$ 即可，两集合相同。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 由 $\det A=-1$，$\det(A^n-I)=(-1)^n+1-L_n$，取绝对值。Cayley–Hamilton 给 $L_{n+2}=L_{n+1}+L_n$，初始 $L_0=2,L_1=1$，故 $L_1,L_2,L_3,L_4=1,3,4,7$。固定点数是 $1,1,4,5$。扩张特征值为 $(1+\sqrt5)/2$，所以拓扑熵为其自然对数；是否反转定向不影响前述的面积装填论证。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 定理 14.3 的精确因子给 $|\operatorname{Fix}(T^n)|=\Lambda^n+O(1)$：每个因子相对于其主项的误差都是 $O(\Lambda^{-n})$。非恰好周期 $n$ 的点最小周期是 $n$ 的真因数，故
+$$
+0\le|\operatorname{Fix}(T^n)|-P_n
+\le \sum_{\substack{d\mid n\\d<n}}|\operatorname{Fix}(T^d)|
+\le C\sum_{j\le n/2}\Lambda^j=O(\Lambda^{n/2}).
+$$
+相减即得断言。特别地 $P_n>0$ 对充分大的 $n$ 成立，且 $n^{-1}\log P_n\to\log\Lambda$；轨道条数是 $P_n/n$，除去这个线性因子也不影响指数。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解。** 按 $0,1$ 排列，$A=\left(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\right)$。首字是零时，余下可以放任意长度 $n-1$ 的合规词；首字是一时，第二位必须是零，之后可以放任意长度 $n-2$ 的合规词。因此 $W_0=1,W_1=2$，$W_n=W_{n-1}+W_{n-2}$，即 $W_n=F_{n+2}$。矩阵特征方程为 $\lambda^2-\lambda-1=0$，正的最大模根为 $\varphi=(1+\sqrt5)/2$。由定理 15.2，拓扑熵为 $\log_2\varphi$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解。** 长度 $2k$ 的记录无论从中心还是从叶子开始，都有恰好 $k$ 个叶子位置，每个位置可自由选 $a,b$。起点阵营有两种，所以 $W_{2k}=2^{k+1}$。长度 $2k+1$ 时，从中心开始只有 $k$ 个叶子位置，从叶子开始有 $k+1$ 个，因此 $W_{2k+1}=2^k+2^{k+1}=3\cdot 2^k$。前 $2k$ 位的合规词都能首尾闭合，因为两端属不同阵营，而且跨阵营边都存在；故 $|\operatorname{Fix}(T^{2k})|=W_{2k}=2^{k+1}$。若长度为奇数，两端在同一阵营，闭合需要一条不存在的同阵营边；此时固定点集为空。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解。** 每个长 $n$ 词都有延长，挑代表彼此距离至少一，给出下界 $q^n$。取 $L=2$ 满足 $2^{-(L+1)}=1/8<1/4$。若两个代表在从 $-2$ 到 $n+1$ 的 $n+4$ 个位置一致，按窗口证明就不能属于同一个分离集。因此 $q^n\le s_n(1/4)\le q^{n+4}$；取二进对数除以 $n$ 并让 $n$ 增加，两边都趋于 $\log_2 q$。这一步只证明所要求的界，不需要判断恰在距离 $1/4$ 的代表对是否取到全部上界。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解。** 按题给次序，
+$$
+A=\begin{pmatrix}
+1&1&0&0\\
+0&0&0&1\\
+1&1&0&0\\
+0&0&1&1
+\end{pmatrix}.
+$$
+例如 $01$ 只能接 $11$，因为相邻双字要重叠一个字，且 $01$ 接 $10$ 会产生 $010$。有向圈 $00\to01\to11\to10\to00$ 穿过全部顶点，故图强连通。四个原字对应三个状态，个数为 $\mathbf1^\top A^2\mathbf1$；两次乘得 $(2,1,2,2)^\top$ 和 $(3,2,3,4)^\top$，求和得 $12$。另一种算法是从 $16$ 个原始词减掉在前三位或后三位出现 $010$ 的词。每一类有两个词，二者不重叠，因为重叠位置会要求某一字同时为 $0$ 和 $1$，故也得 $16-2-2=12$。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解。** 整段记录不能跨两组件。原二字母图的长 $n$ 词数为 $F_{n+2}$，单顶点多出一个常字词，故 $W_n=F_{n+2}+1$。窗口夹估计仍成立，因为每个出现的词都延得到双向轨道；而加一不改指数，故熵为 $\log_2\varphi$。块对角矩阵的特征值取两块的并，谱半径是 $\varphi>1$。若整个矩阵在该值下有特征向量 $r$，自环所在坐标满足 $r_i=\varphi r_i$，因此 $r_i=0$，不能处处为正。这说明用正向量同时控制所有位置的论证有强连通前提。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解。** 令 $\widetilde\lambda=\sqrt\varphi$，在旧顶点用 $\widetilde r_i=r_i,\widetilde\ell_i=\ell_i$，在新状态 $e_{ij}$ 用 $\widetilde r_{e_{ij}}=r_j/\widetilde\lambda$、$\widetilde\ell_{e_{ij}}=\ell_i/\widetilde\lambda$。新状态只走到 $j$，因此右特征方程在那里成立；旧状态 $i$ 的新右向量邻居之和为 $\sum_jA_{ij}r_j/\widetilde\lambda=\widetilde\lambda r_i$。换方向核对左向量，原来流入 $j$ 的边给 $\sum_i\ell_i A_{ij}/\widetilde\lambda=\widetilde\lambda\ell_j$。所以 $\widetilde\lambda$ 就是新图的 Perron 值。旧状态与新状态逐步交替，而且旧自环经细分成为一条两步回路，故周期恰为二。两相位的平稳质量都为 $1/2$；或可直接核对两个相位中的左右乘积之和都是 $\ell^\top r$。在旧顶点 $i$，到 $e_{ij}$ 的概率为 $r_j/(\varphi r_i)$，原来的选择概率没有改变；进入新顶点后到 $j$ 的下一步则完全确定。故正好一半的时刻使用原转移（其中只有旧顶点 $0$ 允许两种去向）；平均到新时钟，每步熵为 $\log_2\widetilde\lambda=\tfrac12\log_2\varphi$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解。** 两字母全移位的 $A$ 全为一，$\lambda=2$，左右向量可同为 $(1,1)^\top$。因此 $\pi=(1/2,1/2)$，$P$ 每一项为 $1/2$，坐标独立均匀，熵率是一比特。题给矩阵的两行都是 $(a,1-a)$ 的排列，均匀边际确实平稳。由 Markov 性，给定任意长度的非空过去，只剩最后一个状态起作用，所以熵率是 $-a\log_2 a-(1-a)\log_2(1-a)$。它等于一减去 $(a,1-a)$ 相对于均匀分布的相对熵，只在 $a=1/2$ 时等于一。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解。** 三个相位是 $\{0\},\{1\},\{2,3\}$，按这个顺序轮换。存在长三的闭路且所有闭路长度都为三的倍数，故 $d=3$。右特征方程给 $r_1=\lambda r_0$、$r_2=r_3=r_0/\lambda$，以及 $r_2+r_3=\lambda r_1$，于是 $\lambda^3=2$。从 $1$ 到 $2$、$3$ 各以一半概率，其他边是确定的。因此平稳向量为 $(1/3,1/3,1/6,1/6)$：三个相位等质量，最后一个相位分成等重两点。已知相位后，首字只有在第三相位才有一比特不确定性，平均为 $1/3$；故 $H(\pi)=\log_2 3+1/3$。由 (16.5)，长 $n$ 块在已知初始相位后的平均熵为 $1/3+(n-1)/3=n/3$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解。** 按 $c,a,b$ 次序，邻接矩阵是对称的，可取左右向量为 $(\sqrt2,1,1)^\top$，特征值为 $\sqrt2$。于是中心的质量为 $1/2$，两叶子各为 $1/4$；中心平均选两叶，叶子必回中心。每逢中心贡献一比特，叶子贡献零，故熵率为 $1/2$ 比特，与 $\log_2\sqrt2$ 一致。设 $E=\{X_0=c\}$，偶数次总回到原阵营，$E\cap T^{-2m}E=E$ 的概率恒为 $1/2$，而 $\mu(E)^2=1/4$，所以不混合。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解。** 分别只在第一组或第二组中取独立、公平的双字母序列，得到两个不变概率 $\mu_1,\mu_2$。对 $\mu=t\mu_1+(1-t)\mu_2$，观察一位就能辨认组别。令 $H_{\rm b}(t)=-t\log_2t-(1-t)\log_2(1-t)$，在端点按连续性赋值。给定组后，任意长 $n$ 的块都是 $2^n$ 个等概率词之一，因此 $H_\mu(X_0,\ldots,X_{n-1})=H_{\rm b}(t)+n$。熵率恒为一；任一不变律的块熵至多 $\log_2(2\cdot2^n)=n+1$，所以这已经最大。该图不是强连通的，不满足定理 16.2 的唯一性前提。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** $W=\begin{pmatrix}1&e^b\\1&e^b\end{pmatrix}$，右 Perron 向量可取 $(1,1)^{\mathsf T}$，$\lambda=1+e^b$，所以压力为 $\ln(1+e^b)$。$P$ 的两行都是 $(1,e^b)/(1+e^b)$，平衡测度是独立同分布的字母，其中 $1$ 的概率 $q=e^b/(1+e^b)$。平均边势为 $bq$；用 $\ln q=b-\ln(1+e^b)$、$\ln(1-q)=-\ln(1+e^b)$，得到
+$$
+-q\ln q-(1-q)\ln(1-q)=\ln(1+e^b)-bq.
+$$
+二者相加就是压力，吻合式（17.2）。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 在叶子 $j=a,b$，右特征方程给 $\lambda r_j=e^{f_{jc}}r_c$。代入中心方程有 $\lambda^2=e^{F_a}+e^{F_b}$，所以压力为 $\tfrac12\ln(e^{F_a}+e^{F_b})$。从 $c$ 到叶子 $j$ 的概率为 $\alpha_j=e^{F_j}/(e^{F_a}+e^{F_b})$；从叶子必回 $c$。平稳条件给 $\pi_c=1/2$、$\pi_j=\alpha_j/2$。奇数步没有闭路，故闭路权重和在这种步数上为零，不能在每个 $N$ 都取对数并恢复有限压力。若只看偶数步 $2k$，先从 $c$ 出发的闭路总权重为 $(e^{F_a}+e^{F_b})^k$；从叶子出发的闭路总和也是这个值，因为叶子端的 $k$ 次选择里，最后一叶与首叶同名，按首叶求和仍是对这 $k$ 个选择各求一次和。因此偶数子序列的增长率恰为压力，两类取极限的方式确有区别。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 零势的平衡测度就是第十六章的 Parry 测度。三条边的势对自环的步均读数为 $a$，对两步环则为 $(b+c)/2$，所以定理 17.3 要求 $b+c=2a$。反过来，在这个条件下取 $u(0)=0,u(1)=b-a$，则三条边的势恰为 $a+u(j)-u(i)$，因此平衡测度不变，压力增加 $a$。若条件不成立，两个闭路已给不同的平均值，无法由同一个顶点差和常数解释。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 公平独立测度下每个二字词概率为 $1/4$。周期词在四个连续起点所见的二字词依次为 $00,01,11,10$，故另一测度具有同样的一步边际。它们的重复边概率都是 $1/2$，所以平均收益均为 $\beta/2$。但是独立测度的块熵为 $N\ln2$（对 $N$ 个字母），熵率为 $\ln2$；周期测度在任何长度上至多有四个词，块熵不超过 $\ln4$，熵率为零。由带权矩阵
+$$
+W=\begin{pmatrix}e^\beta&1\\1&e^\beta\end{pmatrix}
+$$
+得到 $\lambda=e^\beta+1$，右向量为常数，故压力为 $\ln(e^\beta+1)$、平衡转移为 $W/(e^\beta+1)$，稳态边际均匀。这说明即使边收益和一步边际相同，长程约束也可以改变变分目标中的熵项。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 把右端展开为 $\sum_{ij}\pi_i^fP^f_{ij}\bigl(\ln P^f_{ij}-\ln P^g_{ij}\bigr)$。在允许边上，括号等于
+$$
+\mathcal P(g)-\mathcal P(f)+f_{ij}-g_{ij}
++(\ln r_j^f-\ln r_i^f)-(\ln r_j^g-\ln r_i^g).
+$$
+由于沿 $\mu_f$ 的相邻状态边际相同，每个顶点差的期望为零，留下所求左端。两条转移律在共同支持上严格为正，$\pi_i^f>0$；所以相对熵和为零，当且仅当每一行 $P^f_{i,\cdot}=P^g_{i,\cdot}$。由平稳分布唯一性，这等价于 $\mu_f=\mu_g$，再由定理 17.3 等价于 $g-f$ 在所有有向闭路上的步均读数为同一常数。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** $W(sg)=\begin{pmatrix}1&e^s\\1&0\end{pmatrix}$，因此 $\lambda=(1+\sqrt{1+4e^s})/2$，且 $\lambda^2-\lambda=e^s$。对该等式微分得到 $\lambda'=\lambda(\lambda-1)/(2\lambda-1)$，由 $p=\ln\lambda$ 得
+$$
+p'=\frac{\lambda-1}{2\lambda-1},\qquad
+p''=\frac{\lambda(\lambda-1)}{(2\lambda-1)^3}.
+$$
+可取右向量 $r=(\lambda,1)^{\mathsf T}$，左向量 $\ell^{\mathsf T}=(1,\lambda-1)$，故稳态 $\pi_1=(\lambda-1)/(2\lambda-1)$。平稳性下目的点为 $1$ 的边概率就是 $\pi_1$，与 $p'$ 一致。由于所有有限实 $s$ 下 $\lambda>1$，曲率严格为正，也和自环、两步环的不同平均收益一致。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** $W(sg)=\begin{pmatrix}0&e^{sa}\\e^{sb}&0\end{pmatrix}$，故 $p(s)=s(a+b)/2$。转移必须交替，平稳边际为 $(1/2,1/2)$。置 $c=(a+b)/2$，则 $u_0-u_1=a-c=(a-b)/2$；零均值给 $u_0=(a-b)/4,u_1=(b-a)/4$。两条边上的 $g-c+u_j-u_i$ 都为零，故长期方差为零。直接计数也可见：偶数步的总和恰为步数乘 $c$，奇数步的总和与此只差 $\pm(a-b)/2$。单步方差却等于 $(a-b)^2/4$，如 $a\ne b$ 确为正；这个波动随下一步完全抵消。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 在 $s=0$，$W(f)=P$，右向量可取常数，故平衡链正是题给转移。稳态 $\pi_0=b/(a+b)$、$\pi_1=a/(a+b)$，平均收益 $c=\pi_1$。式（18.1）在顶点 $0$ 处给 $a(u_0-u_1)=-c$，即 $u_1-u_0=1/(a+b)$，再用零均值固定两项。由于 $g_{ij}$ 在给定 $i$ 时是常数，条件中心化残差等于 $u_j-(Pu)_i$，其条件方差为 $P_{i1}(1-P_{i1})(u_1-u_0)^2$，包括某些行完全确定的端点。按 $\pi$ 加权，对 $i=0,1$ 分别代入 $P_{01}=a$、$P_{11}=1-b$，得到
+$$
+p''(0)=\frac{ab(2-a-b)}{(a+b)^3}
+=\pi_0\pi_1\frac{2-a-b}{a+b}.
+$$
+独立 Bernoulli 序列的每步方差为 $\pi_0\pi_1$。因此 $a+b<1$ 时长期方差较大，$a+b>1$ 时较小，$a+b=1$ 时相同（此时两行已相同）。$a=b=1$ 时完全交替，长期方差为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 不重复顶点的有向圈只包括自环和三步环，步均收益分别为 $a$ 和 $(b+c+d)/3$。由定理 18.3，压力仿射当且仅当 $b+c+d=3a$。满足时，定理 17.3 给 $\lambda(s)=e^{sa}\lambda(0)$，这里 $\lambda(0)$ 为 $\lambda^3-\lambda^2-1=0$ 的唯一正根：特征行列式直接给多项式，而 $\lambda^2(\lambda-1)=1$ 在 $\lambda>1$ 严格递增，$\lambda\le1$ 又不可能。若两个闭路的均值不同，则收益不是常数加顶点差。由式（18.2）的正边权平方和，任何 $s$ 都有 $p''(s)>0$，无需解带参三次方程。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 在基势 $f$ 的平衡链上，分别用 $g,h$ 的条件均值求式（18.1）的零均值解 $u^g,u^h$，记平均收益为 $c_g,c_h$。记
+$$
+D^g_{ij}=g_{ij}-c_g+u^g_j-u^g_i,\qquad
+D^h_{ij}=h_{ij}-c_h+u^h_j-u^h_i .
+$$
+均值和零均值的 Poisson 解都随边势线性变化，所以 $g+h$ 对应残差 $D^g+D^h$。将定理 18.2 的方向二阶导数对 $g+h,g,h$ 分别计算，再以 $(H(g+h,g+h)-H(g,g)-H(h,h))/2$ 极化，即得混合导数为
+$$
+\sum_{i,j}\pi_i^fP^f_{ij}D^g_{ij}D^h_{ij}.
+$$
+同一条轨道上 $S_N(g+h)=S_N(g)+S_N(h)$。对这三个收益的方差也用同样的极化恒等式并除以 $N$，再逐个用式（18.3）取极限，便证明极限协方差恰等于上式。这里不需把极限与参数微分直接交换。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 取 $K=4$，则
+$$
+\|A_s(x,y)\|_*
+=|x/2+y|+4|y/2|
+\le |x|/2+3|y|
+\le(3/4)(|x|+4|y|).
+$$
+由于 $A_s(0,1)=(1,1/2)$，在欧氏范数下这一向量的长度从 $1$ 增到 $\sqrt5/2>1$。这不与适配范数的收缩矛盾；两种范数等价，但它们不必给同一个单步长度比例。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 有 $s_n=2^{-n}s_0$。不稳定递推除以 $2^{n+1}$ 后逐步相加，得
+$$
+2^{-n}u_n=u_0+\frac{s_0^2}{2}\sum_{j=0}^{n-1}8^{-j}.
+$$
+若轨道有界，右侧极限必须为零，故 $u_0=-(s_0^2/2)/(1-1/8)=-4s_0^2/7$。反之此时 $u_n=-4s_0^2\,4^{-n}/7$，与 $s_n$ 同趋零，所以这是全部有界前向轨道的初值图。图函数一阶导在零为零，故切于 $u=0$。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 两个几何和的上界分别为 $1/(\gamma-a)=4$ 与 $a/(1-a\gamma)=4/5$，所以 $\kappa=(1/10)\cdot4=2/5$。轨道范数界为 $\|X_n\|\le(5/3)(3/4)^n\|\xi\|$。对 $\xi,\zeta$ 的两轨道，不动点式相减给 $\|X(\xi)-X(\zeta)\|_\gamma\le(5/3)\|\xi-\zeta\|$。在 (19.2) 的 $n=0$ 不稳定和中只保留第二个几何和，遂得
+$$
+\|\psi(\xi)-\psi(\zeta)\|\le \tfrac1{10}\cdot\tfrac45\cdot\tfrac53\,\|\xi-\zeta\|
+=\tfrac{2}{15}\|\xi-\zeta\|.
+$$
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 对负时间，第一坐标满足 $s_{-n}=2^n s_0$，故反向有界必须有 $s_0=0$。此时所有第一坐标均为零，第二坐标反向递推为 $u_{-n}=2^{-n}u_0$，对任意 $u_0$ 都反向有界并趋零。因此不稳定图是 $s=0$，与 $u=-4s^2/7$ 的稳定图只交于原点。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 对足够小的 $\xi$，整条稳定轨道在所给邻域，由定理 19.2，
+$\|g(X_j)\|\le C\gamma^{2j}\|\xi\|^2/(1-\kappa)^2$。将此代入 $n=0$ 的不稳定和，得
+$$
+\|\psi(\xi)\|\le
+\frac{Ca}{(1-\kappa)^2(1-a\gamma^2)}\,\|\xi\|^2 .
+$$
+于是 $\|\psi(\xi)-\psi(0)\|/\|\xi\|\to0$；图参数化 $\xi\mapsto(\xi,\psi(\xi))$ 关于原点的一阶变化是 $(\xi,0)$，即切向没有不稳定分量。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 若每个 $e_n=e$，取恒定 $z_n=(I-A)^{-1}e$；该矩阵可逆，因为 $A$ 无特征值一，且这个解有界，故由唯一性就是答案。若仅 $e_0=e$ 非零，则 (20.1) 给
+$$
+z_n^s=
+\begin{cases}A_s^{n-1}e^s,&n\ge1,\\ 0,&n\le0,\end{cases}
+\qquad
+z_n^u=
+\begin{cases}-A_u^{n-1}e^u,&n\le0,\\0,&n\ge1.\end{cases}
+$$
+因此稳定坐标在误差后的未来才回响，不稳定坐标的有界修正必须预先出现在过去；在 $n=0$ 的递推中两者一起给出所指定的误差。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 令 $p=\log b/\log a$，则 $0<p<1$、$a^p=b$。对 $H(x)=\operatorname{sgn}(x)|x|^p$ 直接代入得 $H(ax)=bH(x)$。斜率差商 $|H(x)|/|x|=|x|^{p-1}$ 在零附近无界，故 $H$ 不 Lipschitz；逆的幂次 $1/p>1$，在有界邻域有有界导数，故是 Lipschitz 的。若另有 $C^1$ 共轭在零导数不为零，把等式在零求导便得 $aH'(0)=bH'(0)$，以 $a\ne b$ 矛盾。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 两条复合的第二坐标依次为 $2u+s^2+c s^2/4$ 和 $2u+2c s^2$。比较得 $1+c/4=2c$，即 $c=4/7$。这份 $H$ 的逆为 $(s,w)\mapsto(s,w-cs^2)$。线性稳定轴 $w=0$ 拉回到 $u=-4s^2/7$，吻合上一章。原二次余项及这份共轭的位移都在全空间无界，不能套用小有界扰动的全局位移估计；但直接的等式已经证明了此例的共轭。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 对固定 $x$，互相比较 $AH_i=H_iF$ 沿轨道迭代，得到 $d_n=H_1(F^n x)-H_2(F^n x)$ 满足 $d_{n+1}=Ad_n$。两份 $H_i$ 各自与恒等映射相差有界，故 $d$ 有界。双侧齐次递推只有零有界解，故 $H_1(x)=H_2(x)$。局部共轭不唯一：即使 $F=A$ 已经线性，$H_1(x)=x$ 与 $H_2(x)=2x$ 都在原点附近把 $A$ 与自身共轭，却不同。$H_2$ 在全空间不满足统一位移界，故不反驳全局唯一断言。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 若两条 $F$ 轨道 $x_n,y_n$ 的距离一致有界，则由有界位移的共轭，线性轨道差 $H(x_n)-H(y_n)$ 也有界。它满足齐次双侧递推，故两个分量都只能为零。$H$ 单射，得到 $x_n=y_n$。只有前向有界性时不能排除稳定方向的差：取 $F(s,u)=(s/2,2u)$，初值分别为 $(0,0)$、$(1,0)$。它们在 $n\ge0$ 的距离 $2^{-n}$ 有界且趋零，却是不同轨道；向后一看距离发散。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 一维乘积的算子范数是乘积的绝对值，从而
+$$
+F_n(x)=\log\left|\prod_{j=0}^{n-1}a(T^jx)\right|
+=\sum_{j=0}^{n-1}\log|a(T^jx)|.
+$$
+乘子和逆乘子的统一界使 $\log|a|$ 有界可积。Birkhoff 定理给出 $F_n(x)/n\to\int\log|a|\,d\mu$ 几乎处处。没有两个不同的方向需要衔接：对任意一维标量，乘积的范数等于范数的乘积，所以这里是等式而非次可加不等式。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** $A_1A_0=A_0A_1=I$，任意起点的每一对邻接步都可抵消。故 $n=2m$ 时 $A^{(n)}=I$；$n=2m+1$ 时等于起步时的 $A_i$，且两个起步矩阵都有范数 $2$。于是
+$$
+F_{2m}=0,\quad F_{2m+1}=\log2,\qquad
+\frac1n\int F_n\,d\mu=
+\begin{cases}
+0,&n\ \text{为偶数},\\
+(\log 2)/n,&n\ \text{为奇数}.
+\end{cases}
+$$
+所有这些积分的归一化读数非负，$n=2$ 已达到零；$n=1$ 给的是 $\log2>0$。这也核对了点态极限为零。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 正的标量和矩阵交换，因此
+$$
+B^{(n)}(x)=\left(\prod_{j<n}c(T^jx)\right)A^{(n)}(x),
+\qquad
+\frac1n\log\|B^{(n)}(x)\|=\frac{F_n(x)}n+\frac1n\sum_{j<n}\log c(T^jx).
+$$
+统一的乘子及逆乘子界使新余循环仍满足定理 21.1，并使 $\log c$ 可积。第一项趋于 $\lambda_{\max}(A)$；对第二项应用 Birkhoff 定理，趋于 $\int_X\log c\,d\mu$。因此新指数正是旧指数加这个积分。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 两点上的乘积互不往来，分别为 $2^n$ 和 $2^{-n}$。所以 $F_n/n$ 分别等于 $\log2$ 和 $-\log2$；整体归一化积分每次都是零，取下确界仍为零。点态极限仍然存在，但不能要求它几乎处处为同一常数、或逐点等于使用整份概率测度所得的下确界。此处整份概率的零值只是两种增长率相消后的平均。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 取 $J=\begin{pmatrix}0&1\\0&0\end{pmatrix}$。它的范数为一，但 $J^2=0$，故对 $n\ge2$ 有 $\log\|J^n\|=-\infty$（若只用实数对数则根本无定义），不可能有有限的实数增长率。另取 $P=\operatorname{diag}(1,0)$，则 $P^n=P$ 且 $\|P\|=1$，所以有限增长率为零。只有范数上界时无法推出乘积范数的指数下界；可逆余循环证明中的 $\|A^{(n)}(x)\|\ge K^{-n}$ 来自逆界，不适用于这两个不可逆矩阵。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** $|\det A|=1$ 使定理 22.1 的积分恰为零。给定常矩阵 $A$ 满足 $A^2=I$，且 $A^*A=\operatorname{diag}(1/4,4)$，所以其单步奇异值为 $2,1/2$。任意偶数步的两个奇异值都是一，奇数步仍为 $2,1/2$；两种情形下对数除以 $n$ 都趋于零。因此两个指数均为零，不能用单步的 $\log2,-\log2$ 替代。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** $r=1/3,c=2/3$，由几何级数得到
+$$
+h=-\frac{2/3}{1-1/3}=-1.
+$$
+直接乘矩阵有 $A(-1,1)^* =(-1,1)^*$，这里把 $(u,v)^*$ 理解为列向量；$A(1,0)^*=3(1,0)^*$。所以慢线是 $\mathbb R(-1,1)$，增长率为 $\log1=0$；快线为第一坐标轴，增长率为 $\log3$。特征向量计算和不变直线方程完全一致。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 记 $b=1$ 处为 $0$、$b=-1$ 处为 $1$。在两点处分别应用 (22.4)，得
+$$
+h_0=h_1/2-1/2,\qquad h_1=h_0/2+1/2,
+$$
+故 $h_0=-1/3,h_1=1/3$。在点 $0$，矩阵把列向量 $(-1/3,1)$ 送到 $(1/3,1)$；在点 $1$，再把后者送回 $(-1/3,1)$。这两条慢线不同，却随轨道被依次送到对方。慢对角乘子每步为一，快乘子每步为二，所以增长率分别为零和 $\log2$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 连乘时中间的 $C(T^jx)$ 与它的逆相邻相消，留下
+$$
+B^{(n)}(x)=C(T^nx)A^{(n)}(x)C(x)^{-1}.
+$$
+若 $C,C^{-1}$ 的算子范数都不超过 $M$，其 $k$ 次外幂范数不超过 $M^k$。把乘积式和反向改写各应用一次，得
+$$
+M^{-2k}\|\wedge^k A^{(n)}(x)\|
+\le \|\wedge^k B^{(n)}(x)\|
+\le M^{2k}\|\wedge^k A^{(n)}(x)\|.
+$$
+两侧对数每步平均之差至多 $(2k\log M)/n\to0$。所以每个累计指数 $\Lambda_k$ 不变，再对相邻 $\Lambda_k$ 相减可知每个 $\lambda_k$ 不变。若只验证最高指数，则只知道 $\Lambda_1$；例如常矩阵 $\operatorname{diag}(2,1)$ 与 $\operatorname{diag}(2,1/2)$ 的最高指数同为 $\log2$，第二指数却分别为 $0,-\log2$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 写 $P_j(x)=\prod_{\ell<j}r(T^\ell x)$，其中 $P_0=1$。从一致收敛的级数直接相减，
+$$
+|h(x)-h_N(x)|\le\sum_{j\ge N}q^j\|c\|_\infty
+=\frac{q^N}{1-q}\|c\|_\infty.
+$$
+因为 $r(x)P_j(Tx)=P_{j+1}(x)$，将 $r h_N\circ T$ 的和式依指标平移可得
+$$
+h_N(x)-r(x)h_N(Tx)+c(x)
+=P_N(x)c(T^Nx).
+$$
+所以残差的统一上界是 $q^N\|c\|_\infty$。前一种量直接控制近似斜率和真实斜率的距离；后一种量只检验不变方程。二者可用压缩性联系起来：若残差记为 $E_N$，将精确与近似方程相减，取上确界得
+$\|h_N-h\|_\infty\le q\|h_N-h\|_\infty+\|E_N\|_\infty$，故距离不超过 $\|E_N\|_\infty/(1-q)$。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**习题 23.1 解。** 任一起点的三步乘积都是 $1/4$。按余数 $r=0,1,2$ 的最坏余块乘积依次为 $1,2,1$，因此当 $n=3q+r$ 时全体乘积最大值为 $(1/4)^q$ 乘这三数中的对应项。令 $\alpha=4^{-1/3}$，则 $\beta=\log\alpha=-(\log4)/3$；取常数 $\max(1,2/\alpha,\alpha^{-2})=2\cdot4^{1/3}$，即有全域上界 $(2\cdot4^{1/3})\alpha^n$。单步最大乘子二大于一，若由此推断长期增长则会判断反向。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**习题 23.2 解。** 圆周转角无理，若转 $n$ 次回到原点，则 $n$ 倍转角为整圈，矛盾。唯一周期点是另一个分支的固定点，其乘积是 $2^{-n}$。圆周分支所有点在任意时长的乘积却始终为一，所以 $b_n=0$、$\beta=0$，不能有上界 $C e^{-\eta n}$（$\eta>0$）。圆周上的归一弧长概率在旋转下不变，并使 $\int F_n\,d\mu=0$，达到最大值。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**习题 23.3 解。** 任何连续两步的乘积都是 $(1/2)I$。故偶数步最大范数为 $2^{-k}$，即 $b_{2k}=-k\log2$；奇数步多乘一次范数为四的原矩阵，故 $b_{2k+1}=-k\log2+\log4$。两类除以步数均趋于 $-(\log2)/2$。单步最大范数为四，两步范数为半，故最短的一致收缩块长度是二。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**习题 23.4 解。** 对 $F_n(x)=\sum_{i<n}f(T^i x)$，式（23.1）以等式成立，且 $\lvert F_n\rvert\le n\|f\|_\infty$。由唯一不变性与定理 23.2，$\lim_n\max_x F_n(x)/n=\lambda(\mu)=\int f\,d\mu$，后一个等式用不变性将每项的积分化为同一值。再将结论用于 $-f$，得到 $\lim_n\min_x F_n(x)/n=\int f\,d\mu$。将每个 $x$ 的平均夹在这两个全局极端之间，即得一致收敛。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**习题 23.5 解。** 零没有前像，所以不变概率在零点的质量必为零；一点唯一前像是零，质量也为零；故只剩 $\delta_2$，指数为 $-\log2$。一步最大乘积为八；当 $n\ge2$，从零出发得 $8\cdot4\cdot(1/2)^{n-2}=128\cdot2^{-n}$，从一、二出发分别得 $8\cdot2^{-n}$、$2^{-n}$。因此最大值确由零起点达到，首个低于一的是 $n=8$，而 $n=7$ 恰等于一。固定短段能保留强的暂时放大；除以长时长度取对数极限后，有限前缀的贡献会消失。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**习题 24.1 解。** 两步范数为 $1/2<(3/4)^2$。故 $p_x(v)=\|v\|+(4/3)\|A(x)v\|$；每一步欧氏范数上确界都是四，因此 $C=1+(4/3)4=19/3$。式（24.3）的收缩因子为 $3/4+(19/3)\delta$，小于一恰要求 $\delta<3/76$。这是由该构造给出的充分上界，并非真实系统失稳最小扰动的断言。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**习题 24.2 解。** 因 $Ae_2=(1,1/2)$ 的模为 $\sqrt5/2>1$，原范数不单步收缩。写 $A=(1/2)I+J$、$J^2=0$、$\|J\|=1$，二项式给 $A^n=2^{-n}I+n2^{-(n-1)}J$。因此 $\|A^5\|\le1/32+5/16=11/32<(5/6)^5$，适配范数条件满足。常强迫的稳态满足 $w=Aw+(0,1)$：第二坐标 $w_2=w_2/2+1$ 给二；第一坐标 $w_1=w_1/2+w_2$ 给四。稳定性使这份常稳态唯一。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**习题 24.3 解。** 记 $z_0=z_*(0),z_1=z_*(1)$，方程是 $z_1=z_0/2+1$、$z_0=z_1/2-1$。代入得到 $z_0=-2/3,z_1=2/3$。用过去求和时，在零点的最近一次过去强迫来自一点，为 $-1$，更早交替符号；权重依次为 $1,1/2,1/4,\ldots$。故 $z_0=-1+1/2-1/4+\cdots=-1/(1+1/2)=-2/3$，在一点整体反号。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**习题 24.4 解。** 固定任意尾部 $x$，令 $y_+$ 由 $n$ 个一接上 $x$，$y_-$ 由 $n$ 个负一接上 $x$；则 $T^ny_\pm=x$。对稳态等式反复代入得 $z(x)=2^{-n}z(y_\pm)\pm2(1-2^{-n})$。若 $z$ 有全局界，第一项对两种前缀均趋零；令 $n\to\infty$ 同时得到 $z(x)=2$、$z(x)=-2$，矛盾。前向有界强迫本身没有问题；矛盾来自同一个尾部允许互不相容的过去。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**习题 24.5 解。** 记 $\Delta=z_B-z_A$，两个响应方程相减给 $\Delta(Tx)=B(x)\Delta(x)+(B(x)-A(x))z_A(x)+(v(x)-u(x))$。原适配范数使第一项的算子界为 $\kappa$；其余两项的 $p_{Tx}$ 范数和至多 $C\delta\|z_A\|_\infty+C\|v-u\|_\infty$，两个无下标的一致范数都用欧氏范数。设 $D_*=\sup_x p_x(\Delta(x))$，它有限，而且 $T$ 满射使左侧上一点的上确界仍为 $D_*$。于是
+$$
+D_*\le\frac{C}{1-\kappa}\left(\delta\|z_A\|_\infty+\|v-u\|_\infty\right).
+$$
+若需要一个不含 $z_A$ 的版本，可由式（24.4）得 $\|z_A\|_\infty\le C\|u\|_\infty/(1-\rho)$。
+
+</div>
+
+## 第二十五章
+
+[返回章末习题](25_planar_hopf_bifurcation_from_the_return_map.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解 25.1。** 非零恒定半径须满足 $r^2=\mu$，因此只在 $\mu>0$ 时有小圆轨道，半径 $\sqrt\mu$，角速度 $2+\mu$，周期 $T=2\pi/(2+\mu)$。在角方程
+$$
+\frac{\mathrm dr}{\mathrm d\theta}=\frac{\mu r-r^3}{2+r^2}
+$$
+中，沿该圆线性化的系数是 $-2\mu/(2+\mu)$：分母导数乘的原分子在该圆上为零。故截面一圈乘子是 $\exp[-4\pi\mu/(2+\mu)]=e^{-2\mu T}\in(0,1)$，圆轨道吸引。$\mu<0$ 时径向没有非零平衡，且非恒定径向解也不能周期，因为自治的一维解不能跨越平衡点而反向。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解 25.2。** $\omega(0)=1$、$\alpha'(0)=2$，故式 (25.1) 给 $a=4\pi$。因 $b=-3\pi<0$，$-a\mu/b=4\mu/3$ 在 $\mu>0$ 一侧为正。于是小周期轨道在这侧唯一且吸引，截面半径为
+$$
+r(\mu)=\frac{2}{\sqrt3}\sqrt{\mu}\,(1+o(1)).
+$$
+这与 $\alpha(\mu)$ 在小的正 $\mu$ 一侧为正相符；平衡点失稳而小圆轨道吸引。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解 25.3。** 对 $-H(r)=-r-u r^2-v r^3+O(r^4)$ 代入 $H$。其平方为 $r^2+2u r^3+O(r^4)$，立方为 $-r^3+O(r^4)$，故
+$$
+H(-H(r))=-r-u r^2-v r^3+u(r^2+2u r^3)-v r^3+O(r^4)
+=-r+(2u^2-2v)r^3+O(r^4).
+$$
+所以整个映射是 $r+2(v-u^2)r^3+O(r^4)$，二次项准确相消。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解 25.4。** 截面上的不同正半径按大小排列，其标量方程解不会相交，所以一圈返回映射 $P$ 严格递增。若 $P(r)>r$，则在轨道所涉及的全部迭代上 $P^{j+1}(r)>P^j(r)$；若 $P(r)<r$，不等号反向，两者都不可能在有限圈后回到 $r$。因此凡有 $P^k(r)=r$ 的半径都已经满足 $P(r)=r$。正角速度保证一圈内不会在相同相位之前再次到达初点；所以闭轨道不可能只在第二圈或更多圈才首次闭合。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解 25.5。** 非零恒半径满足 $r^4=\mu$，所以 $\mu>0$ 时 $r=\mu^{1/4}$；轨道周期 $2\pi$，在半径处的导数 $\mu-5r^4=-4\mu<0$ 使轨道吸引。$\mu\le0$ 时没有正恒半径，也没有非恒定的周期径向解。临界参数时 $\mathrm dr/\mathrm d\theta=-r^5$，对正初值积分得 $P_0(r)=r(1+8\pi r^4)^{-1/4}=r-2\pi r^5+O(r^9)$，故 $b=0$。定理 25.2 的非退化条件失效，五次项而非三次项决定这里的四分之一次尺度。
+
+</div>
+
+## 第二十六章
+
+[返回章末习题](26_hopf_return_cubic_by_polar_integration.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解 26.1。** 二次部分均零，所以式 (26.2) 只含 $A_3=p c^4+q s^4$。两项的全圈积分各含因子 $2\pi(3/8)=3\pi/4$，因此 $b=3\pi(p+q)/(4\omega)$。另一方面，偏导式中 $F_{xxx}=6p$、$G_{yyy}=6q$，其他导数均零，得 $\ell=3(p+q)/8$，乘临界时间 $2\pi/\omega$ 又得同一个 $b$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解 26.2。** 二次耦合给 $b=-\pi p q/(2\omega^2)=\pi/4>0$。线性化的 $\alpha(\mu)=\mu$，所以 $a=2\pi/\omega=\pi$。存在侧是 $-a\mu/b=-4\mu>0$，即 $\mu<0$。这是次临界情形，小轨道排斥，截面半径 $r(\mu)=2\sqrt{-\mu}\,(1+o(1))$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解 26.3。** 在单位圆上，纯切向项的径向投影为 $c(-\eta s)+s(\eta c)=0$，切向投影为 $\eta(c^2+s^2)=\eta$。只改 $B_3$ 而不改 $A_3,A_2,B_2$，所以不改 $b$。纯径向项的径向投影为 $\gamma(c^2+s^2)=\gamma$，切向投影零；式 (26.2) 使 $b$ 增加 $2\pi\gamma/\omega$。前者改角速度，后者直接改一圈的径向漂移。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解 26.4。** 变换后的一圈增量为
+$$
+2P_0(r)+P_0(r)^2-(2r+r^2)=6r^3+O(r^4).
+$$
+因为 $r=\sigma/2+O(\sigma^2)$，这等于 $3\sigma^3/4+O(\sigma^4)$。原来二次以下的项在做差时已经全部消掉，而局部坐标逆具有非零线性项，不会把三次变成二次。故新返回映射的三次系数为 $3/4$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解 26.5。** 在起始角 $\theta_0$ 令 $u(\theta_0)=v(\theta_0)=0$，比较次数仍给 $u'=U$ 与 $v'=(u^2)'+W$。因 $U$ 为 $2\pi$ 周期函数且全圈平均为零，$u(\theta_0+2\pi)=0$，所以 $u^2$ 的边界贡献不论从何处起算都为零。$W$ 也是 $2\pi$ 周期的，故 $\int_{\theta_0}^{\theta_0+2\pi}W=\int_0^{2\pi}W$。这个值就是同一半径坐标下的三次返回系数，结论成立。
+
+</div>

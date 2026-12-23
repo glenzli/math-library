@@ -69,6 +69,46 @@
       "title": "第十一章　峰的动态高度与减高重建"
     },
     {
+      "id": "convex-structuring-elements-and-granulometry",
+      "file": "12_convex_structuring_elements_and_granulometry.md",
+      "title": "第十二章　把模板逐渐放大，物体在哪个尺寸消失"
+    },
+    {
+      "id": "gray-granulometry-and-pattern-spectra",
+      "file": "13_gray_granulometry_and_pattern_spectra.md",
+      "title": "第十三章　灰度图的尺寸谱，是按亮度还是按面积计数"
+    },
+    {
+      "id": "pixel-cubical-complexes-and-local-euler-counts",
+      "file": "14_pixel_cubical_complexes_and_local_euler_counts.md",
+      "title": "第十四章　方格像素的连通、孔洞与局部 Euler 计数"
+    },
+    {
+      "id": "simple-pixel-deletions-and-topology-preserving-thinning",
+      "file": "15_simple_pixel_deletions_and_topology_preserving_thinning.md",
+      "title": "第十五章　简单像素与保拓扑的逐点细化"
+    },
+    {
+      "id": "euclidean-medial-balls-and-distance-derivatives",
+      "file": "16_euclidean_medial_balls_and_distance_derivatives.md",
+      "title": "第十六章　一个圆怎样卡在轮廓里，装不进更大的圆"
+    },
+    {
+      "id": "local-thickness-and-ball-opening-stability",
+      "file": "17_local_thickness_and_ball_opening_stability.md",
+      "title": "第十七章　测一个地方有多厚，为什么圆心可以挪开"
+    },
+    {
+      "id": "signed-distance-and-normal-offset-curvature",
+      "file": "18_signed_distance_and_normal_offset_curvature.md",
+      "title": "第十八章　在轮廓一条窄带里，距离怎样记下曲率"
+    },
+    {
+      "id": "planar-parallel-areas-and-euler-readouts",
+      "file": "19_planar_parallel_areas_and_euler_readouts.md",
+      "title": "第十九章　把边界向里外各挪一点，为什么能从面积认出孔洞"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

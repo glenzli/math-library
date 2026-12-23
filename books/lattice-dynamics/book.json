@@ -59,6 +59,46 @@
       "title": "第九章　把链切开以后，谱隙里的振动能留在端点吗"
     },
     {
+      "id": "square-lattice-dispersion-and-continuum-scaling",
+      "file": "10_square_lattice_dispersion_and_continuum_scaling.md",
+      "title": "第十章　从一条弹簧链到方格，波在两个方向上怎样走"
+    },
+    {
+      "id": "square-lattice-density-and-log-singularity",
+      "file": "11_square_lattice_density_and_log_singularity.md",
+      "title": "第十一章　为什么方格在谱带中间会堆起一个峰"
+    },
+    {
+      "id": "square-lattice-single-light-mass-and-band-edge",
+      "file": "12_square_lattice_single_light_mass_and_band_edge.md",
+      "title": "第十二章　在二维方格里，一颗略轻的质量也能留住振动吗"
+    },
+    {
+      "id": "two-light-masses-and-odd-mode-threshold",
+      "file": "13_two_light_masses_and_odd_mode_threshold.md",
+      "title": "第十三章　两颗轻质量之间，为什么第二支局域波有门槛"
+    },
+    {
+      "id": "finite-light-defects-and-compressed-thresholds",
+      "file": "14_finite_light_defects_and_compressed_thresholds.md",
+      "title": "第十四章　一簇轻质量，怎样数出谱带上方的振动"
+    },
+    {
+      "id": "weak-defect-clusters-and-geometry-in-band-gaps",
+      "file": "15_weak_defect_clusters_and_geometry_in_band_gaps.md",
+      "title": "第十五章　轻缺陷簇的指数小频隙"
+    },
+    {
+      "id": "uniform-harmonic-chain-impulse-and-bessel-cone",
+      "file": "16_uniform_harmonic_chain_impulse_and_bessel_cone.md",
+      "title": "第十六章　均匀弹簧链的冲激：贝塞尔核与传播锥"
+    },
+    {
+      "id": "airy-wavefront-and-sharp-lattice-dispersion",
+      "file": "17_airy_wavefront_and_sharp_lattice_dispersion.md",
+      "title": "第十七章　弹簧链的 Airy 波前与最慢衰减"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

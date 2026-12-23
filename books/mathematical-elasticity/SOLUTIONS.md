@@ -694,3 +694,230 @@ $$
 **解 11.5。** 对 $F_0$，命题 11.5 强制行列式平均为 $\det F_0=2$；若它几乎处处为 $1$，平均应是 $1$，故无解。$F_1$ 的行列式为 $2\cdot(1/2)=1$，因此仿射形变 $(x,y)\mapsto(2x,y/2)$ 本身满足给定边界与保面积约束。取平均得到的是必要条件，在第二个仿射例中又由显式形变证明了可行。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**1.** 矩阵差为 $(2,-1)^{\mathsf T}\otimes e_2$，所以对界面 $x_2=c$ 可拼接；平移差应为 $b^+-b^-=-c(2,-1)^{\mathsf T}$。对 $x_1=c$，切方向是 $e_2$，但矩阵差把它送到非零向量 $(2,-1)^{\mathsf T}$，故任何平移差都不能使整个界面连续。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**2.** $F=\operatorname{diag}(4/3,1)$、$A-B=e_1\otimes e_1$。取一周期内的
+$$
+\psi(t)=
+\begin{cases}
+2t/3,&0\le t\le1/3,\\
+(1-t)/3,&1/3\le t\le1,
+\end{cases}
+$$
+然后周期延拓。加入 $k^{-1}e_1\psi(kx_1)$ 的梯度时，前一段将 $F_{11}$ 增加 $2/3$，故为 $A$；后一段减少 $1/3$，故为 $B$。一整周期的平均新增量是 $(1/3)(2/3)-(2/3)(1/3)=0$；方向为坐标轴且 $k$ 为正整数时，整块方形包含整数个周期。要严格固定四周边界，另乘正文的截断，不改变极限。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**3.** 令 $G_\pm=\pm e_1\otimes e_1$，则 $W(G_\pm)=0$，矩阵差有秩一，且中点为零，$W(0)=1$。违背线段凸性不等式，所以不是秩一凸函数；由推论 12.3，它也不拟凸。直接验证时，取沿此方向的等比例条带和边界截断，平均能量趋于零，最终便小于仿射梯度零的能量一。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**4.** 对零边界扰动，$\int_Q\nabla\phi=0$、$\int_Q\det(F+\nabla\phi)=\det F$。因此
+$$
+\int_Q W(F+\nabla\phi)-W(F)=\int_Q|\nabla\phi|^2\ge0.
+$$
+故拟凸。普通凸性在 $I$ 和 $-I$ 的中点就失效：两端都给 $2-3=-1$，而中点 $W(0)=0>-1$。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**5.** 沿 $n$ 的每条线将交区间参数化为 $x=z+t n$（$z\perp n$），其 $A$ 指示减比例 $\theta$ 的积分为 $\bigl(\psi(kt_{\rm end})-\psi(kt_{\rm start})\bigr)/k$，绝对值至多 $2\|\psi\|_\infty/k$。沿垂直方向的正方形投影长度是 $4/5+3/5=7/5$，故误差至多 $14\|\psi\|_\infty/(5k)$。这不要求条带与正方形的任何边平行。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**1.** $\theta(1-\theta)=1/4$，最小奇异值为一，下界是 $\frac12(\sqrt2-1)^2$。仿射形变 $u(x)=x/2$ 给常梯度 $I/2$，到任一井的距离平方为 $|I|^2/4=1/2$，所以 $\mathcal E_{0,I}(I/2)\le1/2$。第一数是障碍下界，不是已经求出的精确最小能量。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**2.** 由秩一相连，命题 13.1 给下确界零。假设某 $u$ 真取零能量，则 $\nabla u$ 几乎处处为零或 $e_1\otimes e_2$，特别地 $\partial_{x_1}u_1=0$。沿水平线的 Sobolev 切片表明 $u_1$ 对几乎每个固定的 $x_2$ 都在 $x_1$ 上为常数；左边界的迹为 $\theta x_2$，所以 $u_1(x)=\theta x_2$ 几乎处处。这样 $\partial_{x_2}u_1=\theta$，既非零也非一，矛盾。截断条带给的是趋近下确界的序列，未给出达到下确界的形变。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**3.** 差矩阵的奇异值是 $2,3$，故 $s_{\min}=2$。定理给中点能量至少 $2(\sqrt2-1)^2$。中点仿射梯度到任一井的距离平方是 $|B-A|^2/4=(4+9)/4=13/4$，给出上界。$A$ 的共同平移在梯度空间相减后恰消去，并不参与奇异值计算。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**4.** 取平均得 $\int_Q R=(\theta-\int_Q\chi)I$。由 Cauchy–Schwarz 和单位面积，$|\int_Q R|\le(\int_Q|R|^2)^{1/2}=\sqrt E$，除以 $|I|=\sqrt2$ 就得到比例界。仅给平均矩阵时，可以设想把 $I$ 放进比例正好为 $\theta$ 的区域、把零放进其余区域，这会使两边平均吻合且点态离井距离为零。必须进一步使用「这个矩阵场真是给定边界的梯度」，才能借行列式排除这种零成本拼法。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**5.** 由于 $\Pi(B-A)=0$，$\Pi(G-A)=\Pi(G-B)$。正交投影不增范数，所以 $W_{A,B}(G)\ge|\Pi(G-A)|^2$。积分后由 Jensen 不等式与 $\int_Q\nabla u=F$，得 $\int W_{A,B}(\nabla u)\ge|\Pi(F-A)|^2$，对所有允许形变取下确界即可。这个界只用平均矩阵，在线上时为零；定理 13.2 处理的恰是在线上、均值无碍但行列式仍不相容的情形。
+
+</div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 新位置向量是 $x-a$，所以 $M_\gamma^{(a)}=M_\gamma-a_1(F_\gamma)_2+a_2(F_\gamma)_1$。特别地，合力消失时合矩不依赖参考原点。闭路反向使所有一形式积分变号，因此合力与合矩同时变号。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 改变极角分支只加常数 $2\pi k$，所以 $\Phi$ 只加整数，Hessian 和旋转所得应力不变。逆时针继续一圈时 $\Phi$ 增加 $1$，梯度不变，因此 $b=0,c=1$。推论给 $F_\gamma=0,M_\gamma=1$，这正是合力为零仍不能得到单值势的例子。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 逆时针一圈的差是 $b\cdot x+c$，改分支也只加仿射函数，所以应力单值。按推论，$F_\gamma=(b_2,-b_1)$，$M_\gamma=c$。这两个量都消失恰要求 $b=0,c=0$；非零时，任何产生同一应力的全局单值势都会使它们消失，故不存在。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** $\log r$ 的 Hessian 在径向与切向上的特征值分别是 $-1/r^2,1/r^2$。经 $J$ 交换这两个方向，$\Sigma e_r=e_r/r^2$。逆时针圆周的右法向为 $e_r$，故 $df=e_r\,d\vartheta/r$。$e_r=(\cos\vartheta,\sin\vartheta)$ 一周期积分为零，给合力零；而 $x=r e_r$ 与 $df$ 同向，其力矩元逐点为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 先用径向变形把任意闭路压到固定半径，再提升角度为实函数。其首尾差为 $2\pi$ 的整数倍，所对应的圆周路径可同伦为匀速绕行该整数圈。三个积分都是闭一形式的周期，所以分别为测试圈读数乘绕行次数。外边界取逆时针、内边界取顺时针，绕数相反，力和矩读数分别互为相反数；合计为零并不能证明每项单独为零。
+
+</div>
+
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 分别代入 $\Sigma_{rr}=\Phi'/r,\Sigma_{\vartheta\vartheta}=\Phi''$，得 $(0,0)$、$(r^{-2},-r^{-2})$、$(2,2)$、$(2\log r+1,2\log r+3)$。常数项不给应力；最后一项虽非零且全局有单值 Airy 势，却由定理 15.2 不能来自单值位移。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 两边径向分量之差是 $-2\mu B(a^{-2}-b^{-2})$，在两半径不等时为零只能有 $B=0$。于是 $v(r)=Tr/[2(\lambda+\mu)]$，并且两应力分量均为 $T$，即 $\Sigma=T I$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 取 $T_a=-1,T_b=0$，推论给 $A=1/12,B=2/3$，所以
+$$
+v(r)=r/12+2/(3r),\qquad
+\Sigma_{rr}=1/3-4/(3r^2),\qquad \Sigma_{\vartheta\vartheta}=1/3+4/(3r^2).
+$$
+在内边界法向是 $-e_r$，故牵引为 $(-1)(-e_r)=e_r$，正好是 $-p_a n$；外边界径向应力为零，牵引为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 代入材料系数，$k=(1+2)/(1\cdot(1+1))=3/2$；一圈增量为 $3\pi Jx$。全局单值的无穷小刚体位移在一圈之前和之后相同，所以加上任何一个这样的位移，绕路差都不会改变，不能消掉它。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 径向分量为 $2\log r+1+2c+d/r^2$。在 $1$ 和 $2$ 分别令其为零，相减得 $d=\frac83\log2$，再得 $c=-(1+d)/2$。切向牵引本来为零，故两边都满足无牵引；应力不恒为零，因为 $\log r$ 不能和常数及 $r^{-2}$ 在整个区间相消。可是 $r^2\log r$ 的系数仍为一，定理 15.2 排除了全局位移。纯牵引弹性问题的唯一性是对与全局位移相容的应力成立的，这个平衡应力不属于那一类。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解 16.1。** $A=Ebh$，而 $z$ 的对称区间 $[-h/2,h/2]$ 使 $B=0$。$D_*=D=Eb\int_{-h/2}^{h/2}z^2\,dz=Ebh^3/12$。宽度固定而厚度翻倍，轴向刚度倍增，弯曲刚度增至八倍。差别来自距中性轴的距离在弯曲能中需要再平方加权。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解 16.2。** $A=4,B=1,D_*=13/12$，纯弯时 $e_0=(1/4)\cdot2=1/2$。应力在 $-1<z<0$ 为 $1/2-2z$，在 $0<z<1$ 为 $3(1/2-2z)$。直接积分，上下两层的轴力贡献分别为 $3/2$ 与 $-3/2$，合力为零。弯矩 $M=D_*\kappa=13/6$；用本文规定的 $-\int z\sigma\,dz$ 也给相同值。两层中应变随高度是同一条直线，应力则随各自模量改变。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解 16.3。** 写 $e_0-z\kappa=(e_0-c\kappa)-\widetilde z\kappa$，得 $\widetilde e_0=e_0-c\kappa$。截面积分给 $\widetilde B=B-cA$、$\widetilde D=D-2cB+c^2A$，故 $\widetilde z_*=z_*-c$。代入 $\widetilde D-\widetilde B^2/A$，平移项全部消去；也可以直接看 $\widetilde z-\widetilde z_* = z-z_*$。同一应力分布的轴力不变，新的弯矩定义为 $-\int(z-c)\sigma\,dS=M+cN$。在纯弯 $N=0$ 时弯矩数值也与截面零点无关。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解 16.4。** 此时 $\int z_*\kappa=Lz_*\kappa_0$、$\int A^{-1}=L/A$，由（16.3）得 $N=-Az_*\kappa_0$，且 $e_0=z_*\kappa_0+N/A=0$。比轴向自由多出的能量为 $(Lz_*\kappa_0)^2/(2L/A)=ALz_*^2\kappa_0^2/2$。若截面仍恒定而 $\int\kappa=0$，则 $\int z_*\kappa=0$，匹配给定总伸长零，不需额外轴力，也没有这项能量。在后一情形，局部 $e_0=z_*\kappa$ 仍可非零，只是总伸长恰好为零。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解 16.5。** $\int z_*\kappa=0+(1/2)\cdot2=1$，$\int A^{-1}=1/2+1/4=3/4$，所以 $N=-4/3$。两段应变分别为 $0+N/2=-2/3$、$1+N/4=2/3$，长度各一使它们的积分为零。弯曲项是 $\frac12(2\cdot1^2+1\cdot2^2)=3$，轴向修正为 $1/(2\cdot3/4)=2/3$，故总能量 $11/3$。也可逐段用 $\frac12 A(e_0-z_*\kappa)^2$ 相加核对这个修正项。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解 17.1。** 由（17.3），$M(x)=q(L-x)^2/2$。代入（17.4）在 $x=L$ 得 $w(L)=q\int_0^L(L-s)^3\,ds/(2K)=qL^4/(8K)$。左端作为约束反力，使用和（17.2）同一功的号数：$F_0=M'(0)=-qL$，$m_0=-M(0)=-qL^2/2$。它们恰抵消总横载与关于左端的力矩。这里不是在左端同时指定了四项数据，而是已由夹紧解反推出两项反力。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解 17.2。** （17.3）给 $M(x)=m_L$ 恒定，故 $w''=m_L/K$。以夹紧值积分得 $w(x)=m_L x^2/(2K)$，右端斜率 $m_LL/K$。右端弯矩 $M(L)=m_L$ 正确，且 $-M'(L)=0=F_L$，两条自然条件都满足。这也说明只施加端力矩并不等价于把右端斜率指定为零。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解 17.3。** 用（17.5）及对称性，
+$$
+w(x)=\begin{cases}
+Px^2(3t-x)/(6K),&x\le t,\\
+Pt^2(3x-t)/(6K),&x\ge t.
+\end{cases}
+$$
+两侧在 $x=t$ 有相同的位移与斜率。弯矩为左侧 $P(t-x)$ 和右侧零，所以在 $t$ 连续。$M'$ 左值 $-P$、右值零，右减左为 $P$，恰使 $M''=P\delta_t$。集中横载改变的是横向内力 $M'$，不是弯矩的函数值本身。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解 17.4。** 合力为 $qL-qL/2-qL/2=0$；关于左端的力矩为 $qL^2/2+L(-qL/2)=0$。由右端积分，
+$$
+M(x)=-qL(L-x)/2+q(L-x)^2/2=-qx(L-x)/2 .
+$$
+左端条件也满足：$M(0)=0$、$M'(0)=-qL/2=F_0$。在所选规范下，$w(L)=\int_0^L(L-s)M(s)\,ds/K=-qL^4/(24K)$，其中 $\int_0^L s(L-s)^2\,ds=L^4/12$。这两个初值只是选定一个仿射代表；它们不参与施加载荷或端点自由变分，也不会引入额外反力。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解 17.5。** 从（17.3）得 $M(s)=P(2-s)$，故
+$$
+w(2)=P\int_0^2\frac{(2-s)^2}{K(s)}\,ds
+=\frac P3\left(\frac7{K_1}+\frac1{K_2}\right).
+$$
+第一段的积分权重七、第二段一。若 $K_1>K_2$，本排列与交换后的位移之差为 $2P(1/K_1-1/K_2)<0$，所以把较硬的一段放在靠夹紧端的位置，会使右端挠度较小。比较只用同一根线性梁的两个理想刚度分布。
+
+</div>

@@ -74,6 +74,46 @@
       "title": "第十二章　把边界当作出口，离开之前会经过哪些点"
     },
     {
+      "id": "boundary-response-and-kron-reduction",
+      "file": "13_boundary_response_and_kron_reduction.md",
+      "title": "第十三章　只接触边界端子，能把内部网络换成什么"
+    },
+    {
+      "id": "trace-chain-and-excursion-times",
+      "file": "14_trace_chain_and_excursion_times.md",
+      "title": "第十四章　只在端子上记一次，怎么换回原来的时间"
+    },
+    {
+      "id": "finite-graph-entropy-dissipation-and-log-sobolev",
+      "file": "15_finite_graph_entropy_dissipation_and_log_sobolev.md",
+      "title": "第十五章　图上的热越走越匀，熵究竟以什么速度下降"
+    },
+    {
+      "id": "graph-hypercontractivity-and-log-sobolev-tensorization",
+      "file": "16_graph_hypercontractivity_and_log_sobolev_tensorization.md",
+      "title": "第十六章　扩散一段时间以后，为什么可以用更严格的范数来读"
+    },
+    {
+      "id": "nonreversible-chains-and-singular-value-contraction",
+      "file": "17_nonreversible_chains_and_singular_value_contraction.md",
+      "title": "第十七章　游走主要朝一个方向走，混合还能只看特征值吗"
+    },
+    {
+      "id": "skew-drift-and-stationary-asymptotic-variance",
+      "file": "18_skew_drift_and_stationary_asymptotic_variance.md",
+      "title": "第十八章　平稳分布没改，为什么长时间平均反而变准了"
+    },
+    {
+      "id": "hypercube-diffusion-cutoff-and-gaussian-profile",
+      "file": "19_hypercube_diffusion_cutoff_and_gaussian_profile.md",
+      "title": "第十九章　超立方体上的混合突降及高斯剖面"
+    },
+    {
+      "id": "heterogeneous-product-chains-and-likelihood-profiles",
+      "file": "20_heterogeneous_product_chains_and_likelihood_profiles.md",
+      "title": "第二十章　异质乘积扩散：总偏置决定何时能分辨"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

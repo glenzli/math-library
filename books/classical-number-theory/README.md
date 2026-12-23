@@ -16,6 +16,14 @@
 8. [从中央二项式系数估计素数个数](08_elementary_chebyshev_prime_bounds.md)
 9. [素因子数的正常量级](09_normal_order_of_prime_divisor_counts.md)
 10. [截断矩与 Erdős–Kac 定理](10_erdos_kac_by_truncated_moments.md)
+11. [小数部分是不是真的把区间走匀了](11_weyl_criterion_and_torus_rotations.md)
+12. [平方和立方的相位，为什么也能走得均匀](12_polynomial_equidistribution_and_leading_digits.md)
+13. [一次取整与倒数，怎样把无理数夹在相邻分数之间](13_continued_fractions_convergents_and_cylinder_intervals.md)
+14. [为什么三次连续逼近里总有一次特别好](14_best_irrational_approximations_and_hurwitz_constant.md)
+15. [只看两个分母，怎样找回 Farey 的一条间隙](15_farey_neighbors_and_stern_brocot_intervals.md)
+16. [随机挑一条 Farey 间隙，通常究竟有多宽](16_farey_gap_distribution_and_primitive_lattice_points.md)
+17. [从正的微小整数证明无理性](17_irrationality_of_e_and_pi_squared_by_small_integers.md)
+18. [正积分与公共分母：一族对数的无理性](18_logarithm_linear_forms_and_common_denominator_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 

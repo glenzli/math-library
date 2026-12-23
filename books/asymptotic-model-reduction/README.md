@@ -15,6 +15,16 @@
 7. [初始层怎样挪动慢运动的起点](07_initial_layer_shift_and_composite_error.md)
 8. [折叠分支：慢跟踪何时失去统一尺度](08_fold_branches_and_critical_tracking.md)
 9. [动态折叠：平衡消失之后还要等多久](09_dynamic_fold_riccati_delay.md)
+10. [振荡已开始增长，为什么还要很久才看得到](10_delayed_hopf_and_entry_exit_balance.md)
+11. [半径开始长大后，怎样接上新的振荡分支](11_delayed_hopf_cubic_saturation_and_matching.md)
+12. [快速切换的状态，能不能换成一条平均方程](12_fast_markov_switching_and_averaged_dynamics.md)
+13. [平均方程忽略的波动，怎样传到慢轨迹](13_markov_averaging_fluctuations_and_affine_response.md)
+14. [快链加性驱动的路径中心极限定理](14_fast_markov_additive_functional_path_limits.md)
+15. [非线性平均轨道及其加性涨落过程](15_nonlinear_additive_averaging_and_fluctuation_process.md)
+16. [平均为零的周期驱动，也可能在很久以后把状态推走](16_zero_mean_periodic_drives_and_second_order_averaging.md)
+17. [闭合驱动围出的面积，如何变成 Lie 括号漂移](17_signed_areas_lie_brackets_and_stroboscopic_cancellation.md)
+18. [有限时间出发，与在固定阈值离开，分别改动多少延迟](18_dynamic_fold_finite_entry_and_threshold_asymptotics.md)
+19. [扫过折叠时，哪些小余项不会挪走首项延迟](19_fold_delay_under_small_nonautonomous_remainders.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -25,3 +35,5 @@
 第六章用共同正定度量给出多维快变量的跟踪界；第七章把初始层的推动量写进修正慢初值。
 
 第八章在静态折叠找出恢复率与临界尺度，第九章由 Riccati 方程刻画动态离开延迟。后续可研究含高阶项的通用折叠、匹配误差和多快变量的临界情形。
+
+第十章用积分区分稳定性换号与可见振荡的出现；第十一章以三次饱和模型连接延迟区、窄过渡和有限半径。

@@ -865,3 +865,328 @@ $$
 这里的不减少不是因为这两个计数独立，而是这个线性组合的单盒协方差与总占位方向恰好相消。
 
 </div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+一个无根的 $j$ 点标号树有 $j$ 种选根法，且忘根后恰为原树。故根树计数是无根树计数乘 $j$，同乘 $1/j!$ 得 $[z^j]U=[z^j]T/j$。由 Cayley 计数，无根树数为 $1,1,3,16$；所以
+$$
+U(z)=z+\tfrac12z^2+\tfrac12z^3+\tfrac23z^4+O(z^5).
+$$
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+一个分量可任取四点树，计 $16$。两个分量可以是 $1+3$（选四种单点，每棵三点树有三种，共十二），或 $2+2$（三种无序二元切分，各组的边均唯一），合为 $15$。三个分量时只选一条边，共六；四个分量时只有空图。直接在 $\exp(yU(z))$ 中取 $4!$ 倍的 $z^4$ 系数，分别得到
+$$
+4!\cdot\tfrac23\,y,\quad
+\frac{4!}{2}(2\cdot\tfrac12+(\tfrac12)^2)y^2,\quad
+\frac{4!}{6}(3\cdot\tfrac12)y^3,\quad \frac{4!}{24}y^4,
+$$
+即 $16y+15y^2+6y^3+y^4$。在 (14.3) 中取 $x^4$ 时整体多乘 $\rho^4/4!$，相应还原得到同样的计数。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+(14.2) 给 $\mu=1/2$ 且 $\sum j u_j=1$，所以均值是 $1/\mu=2$。而 $j^2 u_j\sim(2\pi)^{-1/2}j^{-1/2}$，其级数发散，故二阶矩无穷。概率总量和一阶矩都可求和并不保证二阶矩亦可求和。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+总权是 $n!\rho^{-n}A_n(\theta)$。由 (14.4) 支配后取极限，$A_n(\theta)/u_n\to\theta e^{\theta\mu}$，故总权渐近为 $\theta e^{\theta/2}n^{n-2}$。在分量数为 $k$ 时，缩放后权等于 $\theta^k(u^{*k})_n/k!$。除以总的 $A_n(\theta)$，极限为
+$$
+\frac{\theta^k k\mu^{k-1}}{k!\,\theta e^{\theta\mu}}
+=e^{-\theta\mu}\frac{(\theta\mu)^{k-1}}{(k-1)!}.
+$$
+概率和为一，故分量数趋于 $1+\operatorname{Poisson}(\theta/2)$。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+对 $n\ge2$，
+$$
+\frac{(u*u)_n}{u_n}=\sum_{j=1}^{n-1}\frac{n}{j(n-j)}
+=\sum_{j=1}^{n-1}\left(\frac1j+\frac1{n-j}\right)=2H_{n-1},
+$$
+其中 $H_{n-1}$ 为调和和。它趋于无穷，所以即使 $k=2$，也没有第一条所需的统一常数上界，第二条的有限极限同样不存在。证明中的被控尾和 $\sum_{j>L}u_j$ 在这里根本不是有限数。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+空集只有空森林，$a_0=1$；一个标签只有一个森林，$a_1=\rho$；两个标签有一条边或无边，故 $a_2=2\rho^2/2!=\rho^2$。因 $n\ge5$，(15.2) 对三种情形均适用，概率分别为 $u_n/a_n,\ \rho u_{n-1}/a_n,\ \rho^2u_{n-2}/a_n$。极限分别为 $e^{-1/2},e^{-3/2},e^{-5/2}$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+由推论 15.2，两个计数独立 Poisson，均值分别是 $u_1=\rho=e^{-1}$ 与 $u_2=\rho^2/2=e^{-2}/2$。单点个数为零的概率为 $e^{-u_1}$，二点个数为一的概率为 $e^{-u_2}u_2$，故要求的联合概率是 $u_2 e^{-u_1-u_2}$，无需限制其他尺度。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+森林分布在任意标签重排下不变，均匀打破并列又不偏向任何标签。因此每个标签留在余下森林的概率相等。将这 $n$ 个指标相加得到 $R_n$，所以固定一个标签的概率等于 $\mathbb E R_n/n$。命题 15.3 证明 $\mathbb E R_n\to1$，于是所求概率渐近为 $1/n$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+(15.1) 与 $a_s\sim e^\mu u_s$ 给 $\mathbb P(R=s)\sim(2\pi)^{-1/2}s^{-5/2}$。用积分比较 $\sum_{s\ge m}s^{-5/2}\sim (2/3)m^{-3/2}$，得到
+$$
+\mathbb P(R\ge m)\sim\frac{2}{3\sqrt{2\pi}}m^{-3/2}.
+$$
+对非负整数变量，逐项求和有 $\mathbb E R=\sum_{m\ge1}\mathbb P(R\ge m)$，故一阶矩收敛；平方恒等式 $s^2=\sum_{m=1}^s(2m-1)$ 给 $\mathbb E R^2=\sum_{m\ge1}(2m-1)\mathbb P(R\ge m)$，后者按 $m^{-1/2}$ 发散。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+记 $a_s^{(\theta)}=A_s(\theta)$，则 $a_n^{(\theta)}\sim\theta e^{\theta\mu}u_n$。选出一棵大树要乘 $\theta$，余下每棵小树也各乘 $\theta$。因此固定尺度向量 $(c_j)$、剩余总尺寸 $s=\sum j c_j$ 的概率（当 $n>2s$）是
+$$
+\frac{\theta u_{n-s}}{a_n^{(\theta)}}\prod_{j\ge1}
+  \frac{(\theta u_j)^{c_j}}{c_j!}
+\ \longrightarrow\ e^{-\theta\mu}\prod_{j\ge1}
+       \frac{(\theta u_j)^{c_j}}{c_j!}.
+$$
+各坐标的极限均值为 $\theta u_j$。若没有大于 $n/2$ 的树，仍可将完整分量切成两组，各组总权的乘积正是拆分前的总权，所以 (15.3) 换成 $a_s^{(\theta)}$ 后仍给 $O(n^{-3/2})$。若有大树，剩余为 $s<n/2$ 的概率是 $\theta u_{n-s}a_s^{(\theta)}/a_n^{(\theta)}\le C a_s^{(\theta)}$，且 $\sum s a_s^{(\theta)}<\infty$。因此可以取一阶矩极限；其值等于 Poisson 向量的带尺度求和的均值 $\sum_j j\theta u_j=\theta$。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 题解。** 对 $\ell=3$，公式是 $4!/(2\cdot4)\cdot4=12$；直接选三角圈顶点有四种，剩余顶点可接到任一圈顶点，共 $4\cdot3=12$。对 $\ell=4$，公式给 $3$；直接把四个标签排在无向圈上，$4!$ 个线性次序中每 $2\cdot4$ 个给同一圈，也得三。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 题解。** 当 $\ell=n$，全图就是圈，公式给 $n!/(2n)=(n-1)!/2$。每一圈的 $n$ 个起点、两个方向给恰好 $2n$ 个不同排列，所以该数也是所有排列在旋转和反向下的类数。对 $\ell=3$，乘积中的首因子是一，余下两个分别为 $1-1/n$ 与 $1-2/n$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 题解。** 求导后 $\ell$ 抵消，每一项在 $v=1$ 留 $T^\ell/2$。因此 $\partial_v U(z,v)|_{v=1}=T^3/(2(1-T))$。其 $n$ 次系数是 $\sum_\ell \ell u_{n,\ell}/n!$，除以 $[z^n]U(z,1)$ 即 $\mathbb E L_n$；两个指数系数内的 $n!$ 同时消去。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 题解。** 对圈长 $3,4,5$，依次计数 $150,60,12$，总计 $222$。故 $M_5$ 在 $2,1,0$ 上的概率分别是 $25/37,10/37,2/37$。用参数五的 Poisson 分布在 $0,1,2$ 截断后，三个位置的相对权重为 $1,5,25/2$，归一后是同一组概率。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 题解。** 标签置换传递地作用于无序标签对，故在给定圈长时，所有 $\binom n2$ 个标签对当圈边的概率相同；这些事件指标的和始终是 $\ell$，取期望即得概率 $\ell/\binom n2$。这里给 $3/10$，乘以 $u_{5,3}=150$ 得 $45$ 个图。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**练习 17.1 题解。** 对 $\ell=\lfloor2\sqrt n\rfloor$，$\ell^2/(2n)\to2$，(17.1) 给 $w_{n,\ell}\to e^{-2}$；而 $D_n/\sqrt n\to\sqrt{\pi/2}$，故所求为 $\sqrt{2/\pi}\,e^{-2}$。固定 $\ell=3$ 的乘积趋于一，因而所求改为 $\sqrt{2/\pi}$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**练习 17.2 题解。** 对每个 $\ell\ge cn$，(17.2) 给 $w_{n,\ell}\le e^{-c^2n/4}$。最多有 $n$ 个这样的长度，于是概率至多 $n e^{-c^2n/4}/D_n=O(\sqrt n\,e^{-c^2n/4})$。这里 $\ell/\sqrt n$ 随 $n$ 无界，不落在任何固定 $M$ 的局部展开窗口内；将 (17.1) 的余项直接用于线性尺度是无根据的。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**练习 17.3 题解。** 对固定区间的每个 $\ell=3,\ldots,b$，有 $w_{n,\ell}\to1$；有限项相加趋于 $b-2$。所以概率为 $(b-2)\sqrt{2/\pi}/\sqrt n+o(n^{-1/2})$。连续极限在零无点质量只断言这一概率趋零；这里还读出了趋零速度及常数。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**练习 17.4 题解。** 比值为 $\tfrac12 n^{n-1}D_n/n^{n-2}=\tfrac12 nD_n\sim\sqrt{\pi/8}\,n^{3/2}$。选树再加非树边当然会得到一个单圈图，但圈长为 $\ell$ 的图有 $\ell$ 棵生成树，每棵来自删掉不同一条圈边。于是这种构造对不同图的重复次数是不同的，不能拿总构造数除以一个固定重复因子。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**练习 17.5 题解。** 定理给矩极限为 $\sqrt{2/\pi}\int_0^\infty x^s e^{-x^2/2}\,dx$。令 $t=x^2/2$，则 $x^s\,dx=2^{(s-1)/2}t^{(s-1)/2}dt$，所以极限为 $2^{s/2}\Gamma((s+1)/2)/\sqrt{\pi}$。特别地 $s=3$ 给 $2\sqrt{2/\pi}$，因为 $\Gamma(2)=1$。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**练习 18.1。** 此时原图盈余为二，含圈，剥叶和压经过度二点的路径都不会改变盈余；留下的内核最小度至少三。令其点数为 $v$、边数为 $e$，则 $e=v+2$，所以 $3v\le2(v+2)$，得 $v\le4$。若 $v=4$，度数和恰为十二，每点至少三，所以每点恰三度。点数和度数并没有记录两点之间有几条边、是否有环；例如四点三正则可以是无环无平行边的 $K_4$，也可以由四边形再重复两条相对的边得到。二者都连通、都有六边，却不是同一个内核。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**练习 18.2。** $\theta$ 型有两个端点，至多一条路径没有内部点，因此另外两条至少各一内部点，共至少四点；达到时三路长度分别为一、二、二。它正是四点完全图去掉两内部点之间的一边，给定四个标签，任选缺失的一边即得 $\binom42=6$ 种。八字型有一个公共顶点和两个至少各含两内部点的环，共至少五点。哑铃型有两个端点，各自的圈至少另含两点，连接边可直接相连，故至少六点。这三个下界都可按上述最短路径实现。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**练习 18.3。** 只数二核点为五且无附树的图，取各组成式的 $t^5$ 系数再乘 $5!$。$\theta$ 型系数是 $1/12+2/4=7/12$，数为七十。八字型系数是 $1/8$，数为十五；哑铃型最低是六次，故没有。直接核对八字型：先选五个标签中的一个作公共顶点，再将剩下四个标签分成两个无序的两点集合，一共 $5\binom42/2=15$ 种；两个两点集合各与公共顶点组成三角圈，且这种分割从图上可以唯一读回。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**练习 18.4。** 五点时可能的二核大小只有四、五，$b_4=1/4$、$b_5=17/24$。Lagrange 反演给 $[z^5]T^4=4$、$[z^5]T^5=1$，故全部计数是
+$$
+5!\left(4\cdot\frac14+\frac{17}{24}\right)=205 .
+$$
+另一方面，在五点上选六条边一共 $\binom{10}{6}=210$ 种。不连通而能容纳六边，分量只能按 $4+1$ 分开且四点分量为完整的 $K_4$；若最多三个点在同一分量，$3+2$ 也最多只有 $3+1=4$ 边。故不连通图恰有五种，删去得到 $210-5=205$。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**练习 18.5。** 反演给 $[z^6]T^4=12$、$[z^6]T^5=5$、$[z^6]T^6=1$。$\theta$ 型各次系数 $[t^k]$（$k=4,5,6$）分别为 $1/4,7/12,1$，择项给 $6!(12/4+35/12+1)=4980$。八字型只有 $t^5,t^6$ 两项有贡献，系数分别为 $1/8,1/4$，故得 $6!(5/8+1/4)=630$。哑铃型首项为 $t^6/8$，故得 $6!/8=90$。三类总计 $5700$；其中系数 $[z^6]T^k$ 在 $k<6$ 时保留的正是以较小二核为根分配附树的方式。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1。** 固定 $x>0$ 时，取 $k_n=\lfloor x\sqrt n\rfloor$，它终将落在 $[4,n]$。定理 19.2 给极限 $x^3 e^{-x^2/2}/2$。若固定 $k\ge4$，则 $w_{n,k}\to1$、$d_k$ 是固定正数，因此
+$$
+n^2\Pr(K_n=k)\longrightarrow \frac{24}{5}d_k
+=\frac{k(k-3)(5k-8)}{10}.
+$$
+在平方根尺度，$d_{k_n}$ 本身是 $n^{3/2}$ 阶，将分母的 $n^2$ 抵去一部分，留下 $n^{-1/2}$ 的概率级别；固定 $k$ 的权不增长，概率是 $n^{-2}$。在 $x=0$ 的局部极限为零，并没有给出这个更小数量级的常数。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2。** 设 $I_j=\int_0^\infty x^j e^{-x^2/2}\,dx$。由分部积分，$I_j=(j-1)I_{j-2}$（$j\ge2$），而 $I_0=\sqrt{\pi/2}$、$I_1=1$。极限一阶矩是 $I_4/2=3\sqrt{2\pi}/4$，二阶矩是 $I_5/2=4$。定理 19.2 的一、二阶矩收敛因而给
+$$
+\mathbb E K_n\sim\frac{3\sqrt{2\pi}}4\sqrt n,\qquad
+\operatorname{Var}(K_n)\sim\left(4-\frac{9\pi}{8}\right)n .
+$$
+第二式用了归一后两阶矩都收敛，常数为正（极限密度非退化）。仅有分布收敛不能自动推出这些矩的极限。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3。** $d_4=1$、$d_5=5(17/24)=85/24$，两项的 $w_{n,k}$ 都趋一，所以式（19.1）的分子趋于 $1+85/24=109/24$。除以 $D_n\sim(5/24)n^2$ 得
+$$
+\Pr(4\le K_n\le5)\sim\frac{109}{5n^2}.
+$$
+这里 $k$ 不随 $n$ 变大，$d_k\sim(5/48)k^3$ 的相对误差并不会变小。若按最高次项直接代 $4,5$，常数将变为 $(4^3+5^3)/2=189/2$，显然不能替代 $109/5$。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4。** 八字型的权 $k[t^k]B_8(t)$ 渐近为 $k^2/8$。由引理 19.1，这一类的权和首项是 $n^{3/2} I_2/8$，而 $I_2=\sqrt{\pi/2}$。除以总权和首项 $(5/24)n^2$ 得
+$$
+\Pr(\text{八字型})\ \sim\ \frac{3\sqrt{2\pi}}{10\sqrt n}.
+$$
+在该类型条件下，概率以该类自己的权和归一，长度缩放后由同一引理得到密度 $x^2e^{-x^2/2}/I_2=\sqrt{2/\pi}\,x^2e^{-x^2/2}$（$x\ge0$）。条件分布只在相对较少的八字图内选样，仍可有完整的极限；它的存在并不改变该类在总体中的比例。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5。** 截到 $k\le y\sqrt n$，$\theta$ 型的格点和按 $n^2$ 归一后趋于 $(1/24)\int_0^y x^3 e^{-x^2/2}\,dx$，哑铃型则是系数 $1/16$ 乘同一个积分。分母用全体的 $(5/24)n^2$，化简得两联合概率分别趋于
+$$
+\frac25 F(y),\qquad \frac35 F(y).
+$$
+再除以相应类型概率的正极限 $2/5$ 或 $3/5$，两种条件分布都趋于 $F$。因此在这两个概率不消失的类型之间，二核的缩放极限与类型选择渐近分离；不能把这一说法不加限制地套到概率趋零的八字型。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**习题 20.1 解。** 在半径 $r$ 下，取值一的权重 $r/(1+r)$ 需等于 $p$，故 $r=p/(1-p)$，$V=p(1-p)$，步幅一。式（20.3）给出
+$$
+\binom nk=\frac{p^{-k}(1-p)^{-(n-k)}}{\sqrt{2\pi n p(1-p)}}\bigl(1+O(n^{-1})\bigr).
+$$
+直接对 $n!/(k!(n-k)!)$ 分别用 Stirling，互相抵消 $e$ 的幂并取 $k=np$，也得到同一式。这里 $p$ 与 $1-p$ 都有正下界，三份相对阶乘余项都可控在 $O(n^{-1})$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**习题 20.2 解。** 奇数 $k$ 不能由多个零和二相加得到，系数为零。偶数 $k=2j$ 时令 $p=j/n$，倾斜分布的值二以概率 $p$ 出现，所以 $r^2=p/(1-p)$、$V=4p(1-p)$。式（20.3）的因子 $h=2$ 抵消 $\sqrt V$ 多出的二，乘数 $(1+r^2)^nr^{-2j}=p^{-j}(1-p)^{-(n-j)}$，于是恰好得到 $\binom nj$ 的一元二项估计。遗漏这个因子会在所有允许次数上少一半。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**习题 20.3 解。** 在 $r=1$ 处，三个尺寸 $0,1,2$ 等概率，均值一，方差 $\frac13[(0-1)^2+(1-1)^2+(2-1)^2]=2/3$。半径由引理 20.1 唯一，$h=1$。因此系数为 $3^n\sqrt3/(2\sqrt{\pi n})$ 乘 $1+O(n^{-1})$，指数底数三来自 $P(1)$，而前因子来自局部质量。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**习题 20.4 解。** $r=1/2$ 时，$P(r)=7/4$，归一的尺寸权重为 $(4/7,2/7,1/7)$，均值 $2/7+2/7=4/7$，正好匹配。二阶矩为 $2/7+4/7=6/7$，故 $V=6/7-(4/7)^2=26/49$。代回式（20.3），系数为
+$$
+\frac{7(7/4)^n\,2^{4n/7}}{\sqrt{52\pi n}}\bigl(1+O(n^{-1})\bigr).
+$$
+如果仍在 $r=1$ 估算，目标已偏离均值达 $3n/7$，不能沿用均值处的局部质量。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**习题 20.5 解。** 真实系数 $\binom n1=n$。匹配给 $p=1/n$、$r=1/(n-1)$、$nV=1-1/n$。若生搬主式，得到 $(1+1/(n-1))^n(n-1)/\sqrt{2\pi(1-1/n)}\sim e n/\sqrt{2\pi}$，常数不是一。这里 $k/n$ 逼近支撑左边缘，$r$ 不在正紧区间内；总方差 $nV$ 不发散，局部 Fourier 质量不能统一以窄高斯取代。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**习题 21.1 解。** 令 $\gamma=1-\alpha-\beta$。三个支撑点 $(0,0),(1,0),(0,1)$ 的所需权重依次为 $\gamma,\alpha,\beta$，所以半径为 $r=\alpha/\gamma$、$s=\beta/\gamma$。两个分量不同时为一，协方差为 $-\alpha\beta$；对角为 $\alpha(1-\alpha),\beta(1-\beta)$，行列式化为 $\alpha\beta\gamma$。差生成整个整数格，因此系数为
+$$
+\frac{\gamma^{-(n-k-l)}\alpha^{-k}\beta^{-l}}{2\pi n\sqrt{\alpha\beta\gamma}}\bigl(1+O(n^{-1})\bigr).
+$$
+负相关来自三种符号只能在同一位置选一个，不是来自参数的值域缩小。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**习题 21.2 解。** 乘积生成函数在任何半径下都给两个独立的 Bernoulli 选择；匹配半径为 $p/(1-p),q/(1-q)$，方差矩阵是 $\operatorname{diag}(p(1-p),q(1-q))$。支持差含两个标准基向量，指标一。式（21.2）的分母为 $2\pi n\sqrt{p(1-p)q(1-q)}$，乘数是 $p^{-k}(1-p)^{-(n-k)}q^{-l}(1-q)^{-(n-l)}$，相对余项 $O(n^{-1})$。分别估 $\binom nk$、$\binom nl$ 再相乘给同一结果，因为精确系数已经按变量分离，两个一元余项相乘仍合成 $1+O(n^{-1})$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**习题 21.3 解。** 允许的格为 $2\mathbb Z\times2\mathbb Z$，指标四；还要满足总选取次数的非负约束 $k,l\ge0$、$k+l\le2n$。在指定中央点，三个支撑点等权，所以 $\theta=0$。以第一维为例，均值 $2/3$、二阶矩 $4/3$，方差 $8/9$；另一维同样，同时两维乘积恒零，协方差为 $-4/9$。行列式为 $16/27$。于是主式为 $3^n\sqrt{27}/(2\pi n)$，相对误差 $O(n^{-1})$；也与精确系数 $n!/((n/3)!)^3$ 的 Stirling 主式一致。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**习题 21.4 解。** 若选 $xy$ 和 $y^2$ 的次数分别为 $j_1,j_2$，则 $(k,l)=(j_1,j_1+2j_2)$。所以格成员要求 $l-k$ 为偶数；实际可取还需 $k\ge0,l\ge k,k+l\le2n$，这些正是 $j_1,j_2\ge0$ 及 $j_1+j_2\le n$。列基 $U=((1,1)^\mathsf T,(0,2)^\mathsf T)$ 行列式为二，将问题化为 $1+w_1+w_2$，目标 $U^{-1}(k,l)=(n/3,n/3)$。变换后等权三点的协方差行列式由练习 21.1 为 $1/27$；故原行列式为 $2^2/27$，以格指标二除以其平方根得到 $\sqrt{27}$。指数乘数 $3^n$，最终系数为 $3^n\sqrt{27}/(2\pi n)$ 乘 $1+O(n^{-1})$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**习题 21.5 解。** $(1+xy)^n=\sum_{j=0}^n\binom nj x^j y^j$，所以仅当 $k=l=j$ 且 $0\le j\le n$ 时非零，值为 $\binom nj$。中央系数 $\binom n{n/2}=2^n\sqrt{2/(\pi n)}(1+O(n^{-1}))$。两坐标始终相同，协方差在方向 $(1,-1)$ 为零，真正波动只有一维；尽管中心属于线段的相对内部，却不是 $\mathbb R^2$ 中的内部点。二维主式要求满秩协方差，不能读成除以零。
+
+</div>

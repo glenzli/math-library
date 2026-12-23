@@ -1,0 +1,142 @@
+{
+  "formatVersion": 1,
+  "id": "geometric-probability",
+  "title": "几何概率与随机截线",
+  "description": "随机直线抽样、Buffon 长针、Bertrand 弦、随机圆周间隔与凸包的概率模型，含证明与习题解答。",
+  "language": "zh-CN",
+  "license": {
+    "name": "CC BY-NC-ND 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "contents",
+      "file": "README.md"
+    },
+    {
+      "id": "random-lines-and-buffon-counts",
+      "title": "第一章　先选直线窗口，再数 Buffon 针的交点",
+      "file": "01_random_lines_and_buffon_counts.md"
+    },
+    {
+      "id": "bertrand-chords-and-length-biased-lines",
+      "title": "第二章　同一个圆，为什么能有四种随机弦",
+      "file": "02_bertrand_chords_and_length_biased_lines.md"
+    },
+    {
+      "id": "projection-width-and-mean-chord",
+      "file": "03_projection_width_and_mean_chord.md",
+      "title": "第三章　同一批随机截线，怎样同时读出宽度和面积"
+    },
+    {
+      "id": "covariogram-and-chord-length-tails",
+      "file": "04_covariogram_and_chord_length_tails.md",
+      "title": "第四章　把凸体平移一段，为什么能量出弦长分布"
+    },
+    {
+      "id": "random-circle-gaps-and-polygon-size",
+      "file": "05_random_circle_gaps_and_polygon_size.md",
+      "title": "第五章　在圆周上随机点几下，得到的多边形有多大"
+    },
+    {
+      "id": "random-hulls-and-wendel-probability",
+      "file": "06_random_hulls_and_wendel_probability.md",
+      "title": "第六章　需要多少随机方向，原点才通常被围在里面"
+    },
+    {
+      "id": "exponential-circle-spacings-and-covering-limits",
+      "file": "07_exponential_circle_spacings_and_covering_limits.md",
+      "title": "第七章　圆周上最大的空弧，为什么多一个对数"
+    },
+    {
+      "id": "random-inscribed-polygon-deficit-fluctuations",
+      "file": "08_random_inscribed_polygon_deficit_fluctuations.md",
+      "title": "第八章　随机内接多边形的面积与周长，为何一起波动"
+    },
+    {
+      "id": "planar-poisson-neighbours-and-radial-arrivals",
+      "file": "09_planar_poisson_neighbours_and_radial_arrivals.md",
+      "title": "第九章　把圆的面积当时钟，最近的随机点何时出现"
+    },
+    {
+      "id": "poisson-disk-coverage-covariance-and-area-clt",
+      "file": "10_poisson_disk_coverage_covariance_and_area_clt.md",
+      "title": "第十章　随机圆盘盖住一块地，比例怎样稳定下来"
+    },
+    {
+      "id": "random-hull-holdout-and-efron-identity",
+      "file": "11_random_hull_holdout_and_efron_identity.md",
+      "title": "第十一章　再扔进一个随机点，为什么只数凸包顶点就够了"
+    },
+    {
+      "id": "disk-hull-missing-area-and-vertex-order",
+      "file": "12_disk_hull_missing_area_and_vertex_order.md",
+      "title": "第十二章　点撒在整个圆盘内，凸包漏掉的面积降得有多快"
+    },
+    {
+      "id": "poisson-voronoi-palm-cells-and-area-bias",
+      "file": "13_poisson_voronoi_palm_cells_and_area_bias.md",
+      "title": "第十三章　随机挑一个地盘，和看脚下的地盘，是同一回事吗"
+    },
+    {
+      "id": "poisson-line-tessellation-and-zero-cell",
+      "file": "14_poisson_line_tessellation_and_zero_cell.md",
+      "title": "第十四章　随机直线把平面切开，脚下的一格有多大"
+    },
+    {
+      "id": "finite-gaussian-zero-counts-from-coarea",
+      "file": "15_finite_gaussian_zero_counts_from_coarea.md",
+      "title": "第十五章　高斯曲线穿过零线多少次，怎样从转向速度读出"
+    },
+    {
+      "id": "kostlan-and-kac-real-zero-scales",
+      "file": "16_kostlan_and_kac_real_zero_scales.md",
+      "title": "第十六章　同样是随机实多项式，实根为何能从对数变成平方根"
+    },
+    {
+      "id": "two-point-rice-from-separated-level-counts",
+      "file": "17_two_point_rice_from_separated_level_counts.md",
+      "title": "第十七章　数成对出现的零点：二点 Rice 公式"
+    },
+    {
+      "id": "stationary-gaussian-zero-pair-repulsion",
+      "file": "18_stationary_gaussian_zero_pair_repulsion.md",
+      "title": "第十八章　两个零点隔得很近时，为什么成对密度是线性的"
+    },
+    {
+      "id": "gaussian-sign-geometry-and-grid-crossings",
+      "title": "第十九章　只看一串正负号，能数准连续曲线的穿零次数吗",
+      "file": "19_gaussian_sign_geometry_and_grid_crossings.md"
+    },
+    {
+      "id": "gaussian-orthant-comparison-and-persistence",
+      "title": "第二十章　相关越强，高斯曲线越可能一直留在零线上方吗",
+      "file": "20_gaussian_orthant_comparison_and_persistence.md"
+    },
+    {
+      "id": "planar-gaussian-critical-points-and-kac-rice",
+      "file": "21_planar_gaussian_critical_points_and_kac_rice.md",
+      "title": "第二十一章　高斯地形上的峰、谷和鞍，各有多少"
+    },
+    {
+      "id": "excursion-euler-characteristic-on-flat-torus",
+      "file": "22_excursion_euler_characteristic_on_flat_torus.md",
+      "title": "第二十二章　水位上升以后，岛屿和孔洞的平均差怎样算"
+    },
+    {
+      "id": "gaussian-level-length-by-conditioned-coarea",
+      "file": "23_gaussian_level_length_by_conditioned_coarea.md",
+      "title": "第二十三章　一条等高线有多长，为什么不能只看高度的概率密度"
+    },
+    {
+      "id": "spherical-harmonic-level-length-and-great-circle-crofton",
+      "file": "24_spherical_harmonic_level_length_and_great_circle_crofton.md",
+      "title": "第二十四章　随机球谐函数的零线，能不能只数大圆上的交点"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
+  ]
+}

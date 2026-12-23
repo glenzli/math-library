@@ -1350,3 +1350,849 @@ $$
 尖点条件使 $\Phi(t)$ 在无穷处指数衰减。因此右边在 $s$ 的任意紧集上一致收敛，并作为有限区间全纯积分的局部一致极限而全纯，给出整函数。将 $s$ 换成 $1-s$ 只交换两项，故有函数方程。第十二章的高斯 theta 平方带有常数项，必须先减掉它；再反演时便出现需要单独积分的 $t^{-1}-1$。这里两个 theta 的常数项已经相消，没有这种附加项。
 
 </div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解 17.1。** 先减去一，得到 $z_1=(-1+i)/4$，其实部已经在中央条带内，但 $|z_1|=\sqrt2/4<1$。接着
+$$
+Sz_1=-\frac4{-1+i}=2+2i.
+$$
+最后减去二，得到 $2i$。其虚部为正、实部的绝对值小于 $1/2$、模长大于一，故为严格内点。如果未经第一次平移便施 $S$，虚部仅为 $2/5$，低于 $mathcal F$ 的最低高度，之后再平移也无济于事。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解 17.2。** 同时反号后令 $c>0$ 或 $(c,d)=(0,1)$。底行 $(0,1)$ 永远满足等式。由 $y\ge\sqrt3/2$，若 $c\ge2$ 则 $|cz+d|>1$，而 $c=1,|d|\ge2$ 时 $|x+d|\ge3/2$。对剩余的 $c=1,d=0,\pm1$：
+- $(1,0)$ 恰在 $|z|=1$ 时满足；
+- $(1,1)$ 要求 $|z|^2+1+2x=1$，即 $|z|=1$ 且 $x=-1/2$，仅在 $\rho$ 成立；
+- $(1,-1)$ 同理仅在 $\rho+1$ 成立。
+
+所以非弧点（即使在垂直边上）只有 $(0,1)$；非角点的弧上另有 $(1,0)$；在两个角按上面的对应各再多一个底行。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解 17.3。** 取
+$$
+S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\quad
+T=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+$$
+则
+$$
+ST=\begin{pmatrix}0&-1\\1&1\end{pmatrix},\qquad
+(ST)^2=\begin{pmatrix}-1&-1\\1&0\end{pmatrix},\qquad
+(ST)^3=\begin{pmatrix}-1&0\\0&-1\end{pmatrix}.
+$$
+固定条件 $-1/(z+1)=z$ 等价于 $z^2+z+1=0$，位于上半平面的根恰是 $\rho$。在 $\mathrm{SL}_2(\mathbb Z)$ 中三次方为 $-I$、六次方为 $I$，且一次和二次都不是 $I$，所以阶为六；在 $\Gamma$ 中 $-I$ 与 $I$ 是同一元，前两个幂也都不是 $\pm I$，故阶恰为三。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解 17.4。** 写 $z=-1/2+2i$。若 $\gamma z$ 仍在基本域，基本域中的高度最大性作用于 $\gamma$ 与逆元，得到 $|cz+d|=1$。若 $c\ne0$，则 $|cz+d|\ge2|c|\ge2$，不可能，故 $\gamma$ 只能为整数平移。使 $-1/2+a\in[-1/2,1/2]$ 的整数 $a$ 只有零和一，两个像都在域内。若一个整数平移固定某点，平移量必为零；同样的高度论证适用于另一个代表。故二者稳定子都平凡。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解 17.5。** 代入 $Sz=-1/z$，
+$$
+w(Sz)=\frac{1+iz}{1-iz}
+=\frac{i(z-i)}{-i(z+i)}=-w(z).
+$$
+若局部全纯标量函数展开成 $\sum_{r\ge0} a_r w^r$，不变性等价于 $a_r=(-1)^r a_r$，所以奇数次项全部消失。反过来，任一收敛级数 $\sum_{j\ge0}a_{2j}(w^2)^j$ 都不变。第 17.2 节排除了不固定 $i$ 的局部识别，因而 $w^2$ 正是这里描述商邻域所需的坐标。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解 18.1。** 矩阵 $S$ 的底行为 $(1,0)$，在固定点 $i$ 对权六形式的乘因子为 $i^6=-1$，所以 $E_6(i)=0$。矩阵 $ST$ 的底行为 $(1,1)$，在固定点 $\rho$ 对权四形式的乘因子为 $(\rho+1)^4=e^{4\pi i/3}\ne1$，所以 $E_4(\rho)=0$。前者贡献至少 $1/2=6/12$，后者至少 $1/3=4/12$。所有项非负，且右边恰为这些值，因此各自的零点重数就是一，尖点与其余轨道都无零点。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解 18.2。** 非零尖点形式的 $v_\infty$ 至少为一，而 $8/12,10/12<1$。按 (18.1) 不可能，故 $S_8=S_{10}=0$。权八的 $E_4^2$ 和权十的 $E_4E_6$ 分别有尖点常数一。对任意相应权的 $f$，减去它的尖点常数乘以该形式，差便是零尖点形式，因而 $f$ 是所选形式的倍数。由常数非零，这两种形式分别张成一维空间。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解 18.3。** 已知 $D$ 的尖点次数为一。给 $f\in S_{12}$，取其 $q$ 项系数与 $D$ 的 $q$ 项系数之比 $\lambda$。则 $f-\lambda D$ 若非零，其尖点次数至少二，与 (18.1) 的上界一矛盾。因此 $S_{12}=\mathbb CD$。若 $aE_4^3+bE_6^2=0$，在 $i$ 取值，利用 $E_4(i)\ne0$ 与 $E_6(i)=0$ 得 $a=0$；看尖点常数又得 $b=0$。给任意 $M_{12}$ 中的形式，减去尖点常数乘 $E_4^3$，就剩 $D=E_4^3-E_6^2$ 的倍数。故所列两项确实是基。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解 18.4。** 非零尖点形式由 (18.1) 的上界 $24/12=2$ 可知尖点次数只能为一或二。乘法保留尖点首项非零，故 $DE_4^3$ 和 $D^2$ 在尖点分别恰为一重、二重，两种情况都出现。若 $f$ 的尖点次数至少二，减去适当倍数的 $D^2$ 消掉 $q^2$ 项，差若非零就至少三重，不可能。所以至少二重的子空间是 $\mathbb CD^2$，包含零函数。任意 $f\in S_{24}$ 先减去 $DE_4^3$ 的倍数消掉 $q$ 项，就落在这个子空间。两项以不同的首个非零幂次独立，故 $\{DE_4^3,D^2\}$ 为一组基。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解 18.5。** 权约束化为 $2a+3b=13$，故 $b$ 为奇数、且 $b\le4$。两种可能为 $(a,b)=(5,1),(2,3)$。因此 $M_{26}$ 二维，基为 $E_4^5E_6$ 和 $E_4^2E_6^3$。在 $i$ 处，$E_4$ 非零而 $E_6$ 恰为一重零，故两项重数分别为一和三；第一项是恰为一重的单项式。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解 19.1。** 若 $j(A,z)=c_Az+d_A$，直接乘矩阵底行得到 $j(AB,z)=j(A,Bz)j(B,z)$。同时 $\det(AB)=\det A\det B$，代入定义即有 $(f\|_k A)\|_k B=f\|_k(AB)$。将 $A$ 换成 $tA$（$t>0$）时，分式线性变换不变，分母的 $j$ 乘 $t$，分子的行列式幂乘 $t^k$，二者抵消。特别对 $A=tI$，有 $f\|_k(tI)=f$；第十三章的 $|_k$ 不含行列式幂，所以 $f|_k(tI)=t^{-k}f$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解 19.2。** 在 $y\ge Y\ge1$，基本域横向宽度为一。两函数之积的模不超过 $C^2e^{-4\pi y}$，乘上 $y^4d\mu$ 后需积 $y^2e^{-4\pi y}$。令 $h=4\pi$，两次分部积分给
+$$
+C^2\int_Y^\infty e^{-hy}y^2\,dy
+=C^2e^{-hY}\left(\frac{Y^2}{h}+\frac{2Y}{h^2}+\frac{2}{h^3}\right).
+$$
+这就是高处部分的绝对值上界，不需要被积函数本身为实或非负。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解 19.3。** 写 $\gamma=\begin{pmatrix}a&b\\c&d\end{pmatrix}$。$H_A$ 要求 $A\gamma A^{-1}=\begin{pmatrix}a&pb\\c/p&d\end{pmatrix}$ 仍为整数矩阵，故条件是 $c\equiv0\pmod p$；$H'_A$ 要求 $A^{-1}\gamma A=\begin{pmatrix}a&b/p\\pc&d\end{pmatrix}$ 为整数，故条件是 $b\equiv0\pmod p$。第一个条件等价于 $\Gamma$ 在剩余域射影直线上稳定 $[1:0]$。矩阵 $\begin{pmatrix}1&0\\m&1\end{pmatrix}$ 可将它送到任意 $[1:m]$，而 $S$ 把它送到 $[0:1]$，所以该轨道覆盖全部 $p+1$ 个点。由轨道与稳定子的陪集对应，指数为 $p+1$。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解 19.4。** $\det A=6$，故
+$$
+A^\ast=6A^{-1}=\begin{pmatrix}3&-1\\0&2\end{pmatrix}.
+$$
+左乘 $\begin{pmatrix}1&1\\0&1\end{pmatrix}\in\Gamma$，得到 $\begin{pmatrix}3&1\\0&2\end{pmatrix}$，其右上元在 $0$ 与 $2$ 之间（含零、不含二），正是第十三章所用代表。这一左乘不改模形式的 $\|_k$ 值，因为 $f$ 对 $\Gamma$ 不变。而 $A^\ast$ 与 $A^{-1}$ 只差正标量六，$\|_k$ 对这类伸缩不变。故用整数代表计算所得函数，正是 $f\|_k A^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解 19.5。** 自伴性与正定性先给 $\lambda,\mu$ 为实数。再比较 $\langle T_nf,g\rangle=\langle f,T_ng\rangle$ 得 $(\lambda-\mu)\langle f,g\rangle=0$，所以相互正交。将范数平方展开，两个交叉项因而消失，所得就是题中的公式。特征形式的归一化是首个 $q$ 系数等于一。若把 $f$ 除以其范数，新的范数是一，但首个系数变成 $1/\|f\|$；这两个归一化一般不相同。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解 20.1。** 写 $v=-u^2/6+u^4/120+O(u^6)$。由 $(1+v)^{-2}=1-2v+3v^2+O(v^3)$，
+$$
+\frac1{\sin^2u}=\frac1{u^2}\left(1+\frac{u^2}{3}
++\left(-\frac1{60}+\frac1{12}\right)u^4+O(u^6)\right).
+$$
+故所求 $u^2$ 项系数为 $1/15$。把 $u=\pi z$ 代入后再乘 $\pi^2$，$z^2$ 项系数是 $\pi^4/15$。另一方面，周期和里 $m=0$ 项只贡献 $z^{-2}$，而 $m\ne0$ 的展开 $m^{-2}(1+z/m)^{-2}$ 的二次系数是 $3m^{-4}$，合为 $6\zeta(4)$。比较得到 $\zeta(4)=\pi^4/90$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解 20.2。** $E_4=1+240q+2160q^2+O(q^3)$，所以 $E_4^3$ 的前两正次系数是 $720$ 与 $3\cdot2160+3\cdot240^2=179280$。将它乘 $\Delta=q-24q^2+252q^3+O(q^4)$，$U$ 的 $q^2,q^3$ 系数依次为 $720-24=696$、$179280-24\cdot720+252=162252$。而 $V=\Delta^2$ 的 $q^4$ 项只来自两份 $q^2$，或 $q$ 与 $q^3$ 的两种顺序，故是 $(-24)^2+2\cdot252=1080$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解 20.3。** 矩阵的迹为 $696+384=1080$，行列式为 $696\cdot384-20736000=-20468736$。所以特征多项式为
+$$
+X^2-1080X-20468736=(X-540)^2-144\cdot144169 .
+$$
+其两根是 $\lambda_\pm$。设归一化形式为 $U+bV$，则特征方程的第一行要求 $696+b=\lambda$，即 $b=\lambda-696$。第二行等价于 $20736000+384(\lambda-696)=\lambda(\lambda-696)$，恰与特征多项式为零等价。所以这确是特征向量，且 $q$ 系数为一；其 $q^2$ 系数为 $696+b=\lambda$。两个特征值各有一条直线，相互不重复。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解 20.4。** 由于 $\Delta$ 在上半平面无零、在尖点恰一级消失，除以 $\Delta$ 将 $S_{20}$ 同构到 $M_8$。后者由 $E_4^2$ 张成，所以 $\Delta E_4^2$ 张成 $S_{20}$，其 $q$ 系数是 $1$。$E_4^2$ 的 $q$ 系数是 $480$，故 $\Delta E_4^2$ 的 $q^2$ 系数是 $480-24=456$，正是 $T_2$ 的特征值。这里对任何 $T_n$，只要它保持一维尖点空间，就必以标量作用；自伴性不负责这个一维情形的共同特征性质。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解 20.5。** 因权为二十四、素数二的特征值为 $\lambda_\pm$，用第十四章的局部因子，写 $X=2^{-s}$：
+$$
+(1-\lambda_\pm X+2^{23}X^2)^{-1}.
+$$
+由同章的递推，$a_4(f_\pm)=\lambda_\pm^2-2^{23}$。域自同构 $\sqrt{144169}\mapsto-\sqrt{144169}$ 不改有整数系数的 $U,V$，只把 $f_+$ 的系数因子 $\lambda_+-696$ 换成 $\lambda_--696$。所以它把 (20.2) 作为整个 Fourier 级数逐项换到另外一条，不只是交换一个特征值；两个 Euler 因子的所有级数系数也同样交换。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解 21.1。** $\begin{pmatrix}2&1\\5&3\end{pmatrix}$ 的行列式为 $6-5=1$，左下元是五，所以属于 $\Gamma_0(5)$，且把 $\infty$ 送到 $2/5$。$\begin{pmatrix}-2&3\\-5&7\end{pmatrix}$ 的行列式为 $-14+15=1$，也属于 $\Gamma_0(5)$，把 $0$ 送到 $3/7$。第一个分母可被五整除，(21.1) 给宽度一；第二个分母不可被五整除，宽度为五。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解 21.2。** 第一矩阵的底行模三是 $(2,0)$，代表 $[1:0]$，所以属于 $\Gamma_0(3)S$。右乘 $S^{-1}$ 得 $\begin{pmatrix}-1&2\\-3&5\end{pmatrix}$，其左下元确可被三整除。第二矩阵底行是 $(1,2)$，所以属于 $\Gamma_0(3)ST^2$。右乘 $(ST^2)^{-1}=\begin{pmatrix}2&1\\-1&0\end{pmatrix}$ 得 $\begin{pmatrix}1&1\\0&1\end{pmatrix}$，同样在小群中。这两次计算都是把所给矩阵写成某个小群元素左乘指定代表。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解 21.3。** 写 $\sigma=\begin{pmatrix}a&b\\c&d\end{pmatrix}$。$T^h=I+hE_{12}$；在 $\sigma E_{12}\sigma^{-1}$ 中，只用到 $\sigma$ 的第一列 $(a,c)^{\mathsf T}$ 和 $\sigma^{-1}$ 的第二行 $(-c,a)$。因此共轭的左下元为 $-hc^2$，与 $\sigma$ 的第二列无关。对于 $5/14$，$c=14$ 已被七整除，最小 $h$ 为一；对于 $4/9$，$c=9$ 在模七下非零，必须且只需 $h$ 是七的倍数，最小为七。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解 21.4。** 由右作用公式 $(f|_k\sigma T^a)(z)=(f|_k\sigma)(z+a)$。原坐标 $q_r$ 因而乘以 $\xi=\exp(2\pi i a/h_r)$，新展开为 $\sum_{n\ge m}b_n\xi^n q_r^n$。每个乘因子都非零，最先出现的次数仍是 $m$；常数项的因子为一，所以常数是否消失也完全不变。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解 21.5。** $I$ 所在陪集因 $T\in\Gamma_0(p)$ 而固定。其余 $p$ 个由 $ST^j\mapsto ST^{j+1}$ 循环，因 $ST^pS^{-1}\in\Gamma_0(p)$，绕 $p$ 步回到 $S$，少于 $p$ 的步数未回到原陪集。对任一代表 $\sigma$，$\Gamma_0(p)\sigma T^h=\Gamma_0(p)\sigma$ 等价于 $\sigma T^h\sigma^{-1}\in\Gamma_0(p)$，故最小回返时间就是 $\sigma\infty$ 的尖点宽度。$I$ 的尖点为 $\infty$、宽一；$S$ 的尖点为零、宽 $p$。两条轨道的长度之和即总指数 $p+1$。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解 22.1。** $\Delta(z)=q-24q^2+O(q^3)$。在 $\infty$，$V_3\Delta(z)=q^3-24q^6+O(q^9)$，故零点三重。在 $0$ 处用原始 $|_{12}S$，由 (22.1) 得
+$$
+((V_3\Delta)|_{12}S)(z)
+=3^{-12}(q_0-24q_0^2+O(q_0^3)),
+$$
+故在对应尖点坐标中是恰好一重。不能把 $q_0$ 的首项混进周期一的展开中。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解 22.2。** 模五下 $a=2,d=3,u=1$，得到 $j\equiv3(1+3b)\equiv 3+4b$。当 $b=0,1,2,3,4$ 时，$j$ 依次是 $3,2,1,0,4$。取 $b=1$，$j=2$，直接算得
+$$
+\begin{pmatrix}1&1\\0&5\end{pmatrix}
+\begin{pmatrix}2&1\\5&3\end{pmatrix}
+\begin{pmatrix}1&-2/5\\0&1/5\end{pmatrix}
+=\begin{pmatrix}7&-2\\25&-7\end{pmatrix}.
+$$
+它的行列式为 $-49+50=1$，且左下元可被五整除，确实在 $\Gamma_0(5)$ 中。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解 22.3。** 在 $(\Delta,V_2\Delta)$ 基中，(22.3) 给出 $\begin{pmatrix}-24&1\\-2048&0\end{pmatrix}$。特征多项式是 $X^2+24X+2048$，判别式 $-7616=-64\cdot119$，两根
+$$
+\alpha_\pm=-12\pm 4i\sqrt{119}.
+$$
+归一化特征形式为 $\Delta-\alpha_\mp V_2\Delta$，因为两根的和为 $-24$、积为 $2048$，代入 (22.3) 即得相应特征方程，而第二项不影响 $q$ 的系数。对任何正定 Hermite 内积，自伴算子的特征值必须实：在非零特征向量上两边配对得到 $(\alpha-\bar\alpha)\|v\|^2=0$。因此这个算子不可能在所述二维空间上对这种内积自伴。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解 22.4。** 含行列式因子的 Fricke 作用在给定基下为
+$$
+\begin{pmatrix}0&p^{-k/2}\\p^{k/2}&0\end{pmatrix}.
+$$
+将它作用在列 $(1,-p^{k/2})^{\mathsf T}$，得到 $(-1,p^{k/2})^{\mathsf T}$，所以 $g=f-p^{k/2}V_pf$ 的特征值为 $-1$。第一项的 $q$ 系数为一，第二项从 $q^p$ 起，故仍归一化。搬到 $0$ 的坐标后，$f|_k S=f(z)$ 从 $q_0^p$ 起，而 $-p^{k/2}(V_pf)|_k S=-p^{-k/2} f(z/p)$ 从 $-p^{-k/2}q_0$ 起。因为 $p>1$，这两项不会在首项抵消，故首项是 $-p^{-k/2}q_0$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解 22.5。** 若重复根为 $\alpha$，则 $a_p=2\alpha$、$p^{k-1}=\alpha^2$。减去标量部分后矩阵变为
+$$
+[U_p]-\alpha I=\begin{pmatrix}\alpha&1\\-\alpha^2&-\alpha\end{pmatrix}.
+$$
+它非零，因为右上元为一；其行列式为零，所以秩恰为一。核是一维，由 $(1,-\alpha)^{\mathsf T}$ 张成，对应唯一特征线 $\mathbb C(f-\alpha V_pf)$。矩阵平方为零，而矩阵不为零，故 $U_p$ 的最小多项式为 $(X-\alpha)^2$，不能对角化。这个结论只用“双根”的假设，并没有断言对真实的一级特征形式一定存在这样的素数。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**练习 23.1 解答。** 矩阵列的最小坐标赋值为二。除去公共因子 $\varpi^2$ 后，得到
+$$
+M=\mathcal O(e_1+\varpi e_2)+\varpi^3\mathcal Oe_2.
+$$
+$e_1+\varpi e_2,e_2$ 是 $L_0$ 的一组整基，故相对指数为三，到根距离也是三。唯一内邻居由 $\mathcal O(e_1+\varpi e_2)+\varpi^2\mathcal Oe_2$ 代表。原矩阵行列式为 $\varpi^{2+5}=\varpi^7$，代入公式 $7-2\cdot2=3$，与标准形一致。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**练习 23.2 解答。** 在 $M/\varpi M$ 中用 $e_1,\varpi^2e_2$ 的像为基。三条线分别是两个坐标方向与它们的和，逆像依次为
+$$
+\mathcal O e_1+\varpi^3\mathcal O e_2,\qquad
+\varpi\mathcal O e_1+\varpi^2\mathcal Oe_2,\qquad
+\mathcal O(e_1+\varpi^2 e_2)+\varpi^3\mathcal Oe_2 .
+$$
+第一、三项在 $L_0$ 中已经归一，且第二指数为三。在第二项乘 $\varpi^{-1}$ 得 $\mathcal Oe_1+\varpi\mathcal Oe_2$，指数为一。因此三个距离依次为 $3,1,3$，仅第二个邻居向根靠近。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**练习 23.3 解答。** 在根发出的唯一路径上，第 $j$ 层祖先分别为 $[L_x^{(j)}]$ 和 $[L_y^{(j)}]$，直到达到各自的 $r,s$；这是反复使用 (23.3)，并将第零层取为根。对于 $j\ge1$，这些代表均已归一。它们相等当且仅当 $x-y\in\varpi^j\mathcal O$：若成立，两生成向量相差在第二项内；反之把 $e_1+xe_2$ 写到另一方的生成元下，比较 $e_1$ 的系数得主生成元的系数为一，因此第二坐标之差必被 $\varpi^j$ 整除。故它们共同的最深层是 $j_*=\min\{r,s,\nu(x-y)\}$。树上的唯一路径先退到该点，再走向另一顶点，距离为
+$$
+r+s-2j_*.
+$$
+例中 $\nu(x-y)=2$，所以距离是 $3+5-4=4$。若 $x=y$，公式则化为 $|r-s|$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**练习 23.4 解答。** 最小元素赋值为 $-2$，而 $\det A=\varpi^{-2}(\varpi+\varpi^3)-\varpi^{-1}=\varpi$，故距离 $1-2(-2)=5$。定义 $\epsilon(g)=\nu(\det A)\bmod2$；乘标量 $a$ 使行列式的赋值加 $2\nu(a)$，故它是 $G$ 上的良定义量，且行列式的乘法使它成为到 $\mathbb Z/2\mathbb Z$ 的群同态。本章的距离公式表明 $go$ 的距离奇偶性就是 $\epsilon(g)$。任意顶点写为 $ho$，经 $g$ 后颜色由 $\epsilon(h)$ 变为 $\epsilon(gh)=\epsilon(g)+\epsilon(h)$。因此当 $\epsilon(g)=1$ 时交换两类，否则分别保持。给定的 $A$ 属于交换两类的情形。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**练习 23.5 解答。** 设射线上的第 $d$ 个顶点的归一格为 $M_d$。由 (23.2)，$M_d$ 包含 $\varpi^d L_0$，而 $M_d/\varpi^d L_0$ 是 $(\mathcal O/\varpi^d\mathcal O)^2$ 中由一个原始向量生成的自由秩一直接因子。由 (23.3) 可知
+$$
+M_{d+1}+\varpi^d L_0=M_d.
+$$
+所以这些秩一直线逐层还原相容。选第一级中非零的一个坐标，此坐标在各级仍是单位。将每级的生成向量唯一归一为该坐标等于一，另一坐标便给出一组相容的剩余类。用完备性 $\mathcal O\simeq\varprojlim_d \mathcal O/\varpi^d\mathcal O$，得到唯一的向量 $u\in L_0$，所选坐标为一。其 $F$-直线不依赖归一坐标的选择，因为两种所得向量的二维行列式在每一级都为零，而 $\bigcap_d\varpi^d\mathcal O=0$。
+
+反过来，给定 $F$-直线，选其中在 $L_0$ 原始的向量 $u$。所有原始生成向量只差单位，故 $M_d=\mathcal O u+\varpi^d L_0$ 不依赖选择。扩充 $u$ 成 $L_0$ 的基后立见 $M_d$ 的指数为 $d$；其内邻居是 $M_{d-1}$。于是得到唯一从根出发的测地射线，且与刚构造的方向互逆。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**练习 24.1 解答。** 连用 (24.2)，
+$$
+A_1^3=A_3+(2q+1)A_1,\qquad
+A_1^4=A_4+(3q+1)A_2+(2q+1)(q+1)I .
+$$
+回根的四步游走分两类。第二步已回根时，头两步是任选一个邻居立刻返回，后两步同样自由选择，因此有 $(q+1)^2$ 条。第二步达距离二时，前两步有 $(q+1)q$ 种选法，最后两步必须沿唯一路径回根，不再有选择。合计 $(q+1)^2+(q+1)q=(q+1)(2q+1)$，核对了常数项。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**练习 24.2 解答。** 归一特征值为零使根处条件给 $\Phi(1)=0$，其余递推化为 $\Phi(n+1)=-\Phi(n-1)/3$。从 $\Phi(0)=1$ 得
+$$
+\Phi(1)=0,\quad \Phi(2)=-1/3,\quad
+\Phi(3)=0,\quad \Phi(4)=1/9.
+$$
+对未归一化的 $A_d$，在根处是对半径 $d$ 的全部 $s_d$ 个点求和，而 $\Phi(0)=1$，故该特征值为 $s_d\Phi(d)$，不是单个顶点值。$s_2=4\cdot3$，$s_4=4\cdot27$，所以两个所求的特征值是 $-4$ 与 $12$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**练习 24.3 解答。** 任一顶点的 $d$ 球面有 $s_d$ 个点（由群的传递性或直接以它作根计数），故 $A_d1=s_d\cdot1$。特别 $B_1$ 的特征值为 $(q+1)/\sqrt q=\sqrt q+1/\sqrt q$，其无序参数为 $\{\sqrt q,1/\sqrt q\}$。树的球面在任意距离都非空，因此顶点无穷；常值函数的模方在每点是一，求和发散。所以它虽是顶点函数上的特征函数，不能据此断言相同数值是平方可和空间上的特征值。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**练习 24.4 解答。** 写 $\lambda=2\eta$，其中 $\eta=1$ 或 $-1$。由 (24.3) 的分母为 $(1-\eta u)^2$，其倒数的第 $d$ 次系数是 $(d+1)\eta^d$。乘上分子即可得
+$$
+b_0=1,\qquad b_d=\eta^d\bigl(d+1-q^{-1}(d-1)\bigr)\quad(d\ge1).
+$$
+对于 $d=1$，分子里的二次项无贡献，公式仍给 $2\eta$。因此 $\Phi(0)=1$，而在 $d\ge1$ 时
+$$
+\Phi(d)=\eta^d q^{-d/2}\frac{q}{q+1}\bigl(d+1-q^{-1}(d-1)\bigr).
+$$
+这是从重根展开直接得到的，不需要除以两根之差。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**练习 24.5 解答。** $A_2=A_1^2-(q+1)I$。平方后以练习 24.1 的 $A_1^4$ 展开并合并得
+$$
+A_2^2=A_4+(q-1)A_2+q(q+1)I .
+$$
+独立计数时，取起点 $v$、终点 $w$，中间点 $z$ 须同时距两端为二。设 $z$ 与两端测地线相接于 $v$ 起算第 $i$ 个顶点，且 $z$ 离它 $j$ 条边；若两端距 $n$，则 $i+j=n-i+j=2$，所以只能有 $n=0,2,4$。$n=0$ 时共有 $s_2=q(q+1)$ 个。$n=4$ 时中点本身是唯一可能。$n=2$ 时需从中点离开原测地线一条边；中点的 $q+1$ 条边中已有两条用于通向两端，只有 $q-1$ 条可用。于是三项系数均与代数计算一致。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**练习 25.1 解答。** 第二行的最小赋值是 $-2$；归一得到 $(1,\varpi)$。取
+$$
+k_0=\begin{pmatrix}\varpi&1\\-1&0\end{pmatrix},\qquad
+Ck_0=\begin{pmatrix}\varpi&1\\0&\varpi^{-2}\end{pmatrix}.
+$$
+前一矩阵行列式为一，后一矩阵对角比值是 $\varpi^3$，故其赋值是三。也可读 $\nu(\det C)-2r(C)=-1-2(-2)=3$。所以球形值是 $f_z^0([C])=q^{-3/2}z^3$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**练习 25.2 解答。** $\ell(y)$ 的行列式为一，第二行的最小赋值是 $\min\{\nu(y),0\}$。当 $y\in\mathcal O$（含零）时指数 $m(C)=0$，故值为一；这也与矩阵在 $K$ 中一致。当 $\nu(y)=-j<0$ 时，$m(C)=2j$，故
+$$
+f_z^0(\ell(y))=q^{-j}z^{2j}.
+$$
+注意第二行的最小赋值要乘上 $-2$ 才给对角比值的指数，不能直接用 $\nu(y)$ 取代它。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**练习 25.3 解答。** $z=\sqrt q$ 时 $q^{-n/2}z^n=1$ 对所有整数 $n$ 成立，故 $f_z^0$ 常为一。反之由单位元的归一值知常值只能是一；在 $\operatorname{diag}(\varpi,1)$ 处的值为 $q^{-1/2}z$，故 $z=\sqrt q$。在该对角点，$f_z^0$ 与 $f_{z^{-1}}^0$ 的值分别为 $q^{-1/2}z$ 与 $q^{-1/2}z^{-1}$，除非 $z^2=1$，二者不相等；若 $z^2=1$，两个参数相同，函数也相同。球形 Hecke 特征记录的是算子在各自的一维直线之上的标量，只依赖 $z+z^{-1}$，而不是直接记录诱导函数在每个矩阵处的值。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**练习 25.4 解答。** 先由 $\lambda=2+1/2=5/2$ 得 $A_1$ 的未归一化标量是 $5\sqrt3/2$。由 $A_2=A_1^2-(q+1)I$，其标量为 $75/4-4=59/4$。在根处 $A_2$ 的求和共有 $s_2=(q+1)q=12$ 项，径向函数每项相同，且在根处是单位值。因此距离二每个点的值为 $(59/4)/12=59/48$。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**练习 25.5 解答。** 倍乘标量 $c$ 时，对角元的两个赋值都加 $\nu(c)$，角色之积因此乘 $(z_1z_2)^{\nu(c)}$。所有整数都可实现为 $\nu(c)$，故良定义恰在 $z_1z_2=1$ 时成立；此时角色可写成 $z_1^{\nu(a/d)}$。再乘半次模长 $|a/d|^{1/2}$ 不改变条件，因为对角比值本身不受标量倍乘影响。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**练习 26.1 解答。** 乘得
+$$
+w n(x)t_2=\begin{pmatrix}0&-1\\\varpi^2&x\end{pmatrix}.
+$$
+行列式赋值二、第二行的最小赋值 $\min\{2,\nu(x)\}$，故球形值由两者给出。对 $\nu(x)\ge2$ 的整球，这个值为 $q z^{-2}$，体积为 $q^{-2}$，得到 $q^{-1}z^{-2}$。当 $\nu(x)=1$，值为一、测度为 $q^{-1}(1-q^{-1})$；当 $\nu(x)=0$，值为 $q^{-1}z^2$、测度为 $1-q^{-1}$。三部分上角色均为一。外一层 $\nu(x)=-1$ 上球形值为 $q^{-2}z^4$，角色积分为 $-1$；更远层的角色积分都为零。合计
+$$
+W_z(t_2)=q^{-1}\bigl(z^{-2}+(1-q^{-1})(1+z^2)-q^{-1}z^4\bigr)
+=(1-q^{-1}z^2)q^{-1}(z^2+1+z^{-2}).
+$$
+除以 $W_z(1)=1-q^{-1}z^2$ 后，正是 (26.1)。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**练习 26.2 解答。** 由有限和 $S_1(2)=2+\tfrac12=\tfrac52$、$S_2(2)=4+1+\tfrac14=\tfrac{21}4$，得
+$$
+\widetilde W_z(t_1)=\frac{5}{2\sqrt2},\qquad
+\widetilde W_z(t_2)=\frac{21}{8}.
+$$
+特征二的剩余加法群上，非平凡角色在 $1$ 处为 $-1$，故 $\psi(\varpi^{-1})=-1$，第三个值是 $-5/(2\sqrt2)$。这里是延续函数的值。球形向量在远处赋值层的绝对积分量含 $|z|^{2r}$；$|z|=2$ 时该因子不衰减，因此不能用第26.1节的绝对收敛论证，事实上在这些对角点上绝对积分发散。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**练习 26.3 解答。** 因 $t_j n(y)=n(\varpi^j y)t_j$，左侧变换乘的正是 $\psi_j(y)$。右 $K$ 不变仍成立，而且 Hecke 算子从右边求和，与左乘 $t_j$ 的预合成交换。因此其 Hecke 特征与原函数相同。在对角上 $W'_j(t_m)=\widetilde W_z(t_{j+m})$，故 $m<-j$ 全为零，而 $m=-j$ 的值恰为一。例取 $j=1,z=i$，则 $W'_1(1)=q^{-1/2}(i+i^{-1})=0$，但在 $t_{-1}$ 处为一，所以函数并未消失。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**练习 26.4 解答。** 写 $\sigma=\operatorname{Re}s$。级数的绝对项为 $2^{-m\sigma}S_m(3)$，因为 $S_m(3)$ 为正实数。由
+$$
+3^m\le S_m(3)\le(m+1)3^m
+$$
+可知 $\sigma>\log_2 3$ 时绝对收敛；若 $\sigma\le\log_2 3$，项的模至少为 $(3\cdot2^{-\sigma})^m$，在边界甚至不小于一，故不收敛。收敛域上的值为
+$$
+Z(s)=\frac{1}{(1-3\cdot 2^{-s})(1-\tfrac13\,2^{-s})}.
+$$
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**练习 26.5 解答。** 写 $\eta=\pm1$。和里的每一项都是 $\eta^m$，故在 $m\ge0$ 时 $\widetilde W_\eta(t_m)=(m+1)\eta^m q^{-m/2}$，负次为零。$Z(s)=(1-\eta q^{-s})^{-2}$，因为和式系数为 $(m+1)\eta^m$。在 $m=1$ 时，归一 Whittaker 值为 $2\eta/\sqrt q$。同一参数的径向球形函数在根邻居处为 $2\eta\sqrt q/(q+1)$。原因是球形函数在根处有 $q+1$ 个等值邻居，而 Whittaker 递推在单位元处有 $q$ 个相同的正向值和一个因 $\psi$ 左变换而为零的负向值，两者的起始方程不同。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**练习 27.1 解答。** 对行 $(x,1)$ 右乘三矩阵，分别得到 $(x+u,1)$、$(ax,1)$、$(1,x)$，所以给出 $x\mapsto x+u$、$x\mapsto ax$ 与 $x\mapsto1/x$。前两者保持 $\infty$；后一者交换 $0$ 与 $\infty$。因此前两种在紧支代表上只是代入，无常数可减；最后一种需用 $f(1/x)-f(0)$，并在 $x=0$ 把 $1/x$ 当成 $\infty$。减项保证新的代表在 $\infty$ 处为零。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**练习 27.2 解答。** $\operatorname{vol}(\varpi\mathcal O)=q^{-1}$，故 $f$ 的积分是 $1-q^{-1}$。其两个支撑球都在 $H$ 内，而 $\operatorname{vol}(H)=q^2$。若 $x\in H$，平移平均按同一个 $H$ 积分，值为 $q^{-2}(1-q^{-1})$；若 $x\notin H$，所扫陪集与 $\mathcal O$ 不交，值为零。再把平均对 $F$ 积分，乘回 $q^2$，得原积分 $1-q^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**练习 27.3 解答。** 原积分是 $q^{-1}-q^{-1}=0$，且 $f(0)=1$。反演后在 $x\notin\mathcal O$ 时 $1/x\in\varpi\mathcal O$，减去 $1$ 得零；在 $x\in\varpi\mathcal O$ 时 $f(1/x)=0$（包含 $x=0$ 的无限点约定），减去 $1$ 得负一。对于单位，$x^{-1}$ 归约为 $1$ 当且仅当 $x$ 归约为 $1$，所以在 $1+\varpi\mathcal O$ 上得负二，其余单位上为负一。因此代表是 $-\mathbf 1_{\mathcal O}-\mathbf 1_{1+\varpi\mathcal O}$，积分为 $-1-q^{-1}$。反演不是加法平移，式 (27.3) 还要减去在新的无穷远点的值，故加法 Haar 测度的平移不变性并不要求这个积分保持。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**练习 27.4 解答。** 令 $K$ 的 Haar 体积为一。$\varpi\mathcal O$ 是射影方向归约为 $[0:1]$ 的完整纤维，$1+\varpi\mathcal O$ 是归约为 $[1:1]$ 的完整纤维。剩余的 $q+1$ 个方向在归约群的作用下传递，每个方向对应的群元素子集为同一个稳定子的陪集，测度相等。因此这两个指示函数分别平均为常值 $1/(q+1)$。它们的商类都非零，但平均后均落入常值子空间而化为零。一般固定商类若存在，对提升作同样的 $K$ 平均仍代表该类，却必是常值，所以商没有非零 $K$ 固定向量。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**练习 27.5 解答。** 将矩阵代表乘标量只给行列式赋值加一个偶整数，故 $\epsilon$ 定义良好。行列式赋值对乘法可加，且在整可逆矩阵上为零，所以它是所述一维表示。上三角 $b$ 的两项指数 $\nu(ad)$ 与 $\nu(a/d)$ 同奇偶，故 $\theta_{-\sqrt q}(b)=\epsilon(b)\theta_{\sqrt q}(b)$。于是 $f\mapsto\epsilon f$ 把 $V_{\sqrt q}$ 的函数变为 $V_{-\sqrt q}$ 的函数；右平移 $\epsilon(g)$ 又多乘 $\epsilon$ 在平移元素上的值。因此这个变换给
+$$
+0\longrightarrow\epsilon
+\longrightarrow V_{-\sqrt q}
+\longrightarrow\mathrm{St}\otimes\epsilon\longrightarrow0.
+$$
+扭两次复原，若新列分裂，原列也分裂，故新列不分裂。因为 $\epsilon|_K=1$，原常值的 $K$ 固定线变成 $\mathbb C\epsilon$，仍在一维子表示中，商的 $K$ 固定空间仍为零。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**练习 28.1 解答。** 两个矩阵的行列式赋值都是 $-1$。第一个矩阵第二行最小赋值为 $-2$，故 $m=-1-2(-2)=3$，归一第二行为 $(1,\varpi)$，用第二轨道的 $B_f$，所得值 $3\alpha^3$。第二个矩阵第二行最小赋值为 $-1$，故 $m=1$，归一第二行为 $(\varpi,1)$，用第一轨道的 $A_f$，所得值 $2\alpha$。最小赋值决定引入的角色倍数；归约后的方向才决定取哪个初值。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**练习 28.2 解答。** 从 (28.2) 求得特征值 $q$ 的线由 $(1,1)$ 张成，特征值 $-1$ 的线由 $(-q,1)$ 张成。投影为 $(1+H)/(q+1)$，即
+$$
+(A_f,B_f)\longmapsto
+ \frac{A_f+qB_f}{q+1}(1,1).
+$$
+当 $q=3$，该投影把 $(5,2)$ 送到 $(11/4,11/4)$，剩余向量为 $(9/4,-3/4)=-(3/4)(-3,1)$，正落在第二条线。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**练习 28.3 解答。** $\alpha=1/\sqrt3$，记 $\lambda=\sqrt3$。$U=\lambda I_2+N$，其中 $N_{21}=2/\sqrt3$ 且其余项为零，$N^2=0$。特征线由 $(0,1)$ 张成；例如 $v=(\sqrt3/2,0)$ 满足 $(U-\lambda)v=(0,1)$，是广义特征向量。二项式展开在一次 $N$ 后截断，得到
+$$
+U^m=
+\begin{pmatrix}
+\lambda^m&0\\
+m\lambda^{m-1}(2/\sqrt3)&\lambda^m
+\end{pmatrix}.
+$$
+可见重特征值不使这个求和的迭代退化成单纯的标量幂。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**练习 28.4 解答。** $rs=\operatorname{diag}(1,-\varpi)$，乘标量 $\varpi^{-1}$ 后与 $t^{-1}=\operatorname{diag}(\varpi^{-1},1)$ 仅差对角单位 $\operatorname{diag}(1,-1)\in I$。左乘 $r$ 把 $IsI/I$ 的代表一一送到 $IrsI/I$，因为 $r$ 正规化 $I$，故 $\overline U=RH$。用两个矩阵相乘得
+$$
+\overline U=\begin{pmatrix}
+\alpha^{-1}&(q-1)\alpha^{-1}\\0&q\alpha
+\end{pmatrix}.
+$$
+它和 $U$ 的行列式都是 $q$，而 $U^{-1}$ 的行列式是 $1/q$；因为 $q>1$，所以不是逆算子。双陪集求和和单个群元素的平移不应混同。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**练习 28.5 解答。** $\alpha$ 分别为 $1,-1$，且一维子表示都取 $K$ 固定线 $(1,1)$。其上 $H,R,U$ 分别取 $q,\alpha,q\alpha$。$H$ 的迹为 $q-1$，$R$ 的迹为零，$U$ 的迹为 $q\alpha+\alpha^{-1}$。各减去子表示上的标量后得到商线上的 $-1,-\alpha,\alpha$，其中 $\alpha^{-1}=\alpha$。若有一条补线同时被 $H,U$ 保持，它必须是 $H$ 的另一特征线 $\mathbb C(-q,1)$。但 $U(-q,1)$ 的首坐标是 $-q^2\alpha$，若它与 $(-q,1)$ 成比例，则末坐标必须是 $q\alpha$；实际末坐标为 $-q(q-1)\alpha+\alpha$，差为 $(1-q^2)\alpha\ne0$。不存在这样的补线。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**练习 29.1 解答。** $w_{\pi/2}=(1,0)$，故 $w_{\pi/2}g=(1,u)$。记 $r=\sqrt{1+u^2}$，则 $r_g=r$、$\sin\theta_g=1/r$、$\cos\theta_g=u/r$。于是
+$$
+(\pi_s(g)e_n)(\pi/2)
+=r^{-(s+1)}\left(\frac{u+i}{r}\right)^n .
+$$
+因为括号中的复数模为 1，此式也适用于负整数 $n$。若 $u=0$，变回 $e^{in\pi/2}$，可以用这个检查角度是从哪条轴来记的。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**练习 29.2 解答。** 若 $e_0$ 被实群固定，微分也必须把它杀掉，(29.3) 中 $X_\pm e_0$ 的系数 $(s+1)/2$ 必须为零，即 $s=-1$。反过来 $s=-1$ 时 (29.2) 的长度幂次为零，代入常值 $e_0$ 便确实固定。若 $s=1$，$X_+e_0=e_2$、$X_-e_0=e_{-2}$，所以该向量并不固定。但两条尾部 $n\ge2$、$n\le-2$ 都是子模，商只剩 $e_0$ 的像；$N$ 与两个升降在商中都是零，故平凡类型位于商，不在常值子表示的位置。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**练习 29.3 解答。** $s=2$ 给 $\ell=3$。两条子模的权集为 $\{3,5,7,\ldots\}$ 与 $\{-3,-5,-7,\ldots\}$，有限商只剩 $-1,1$ 两个权。若有补模，必须含 $e_1$，却有 $X_+e_1=2e_3$，使它与尾子模相交。$s=-2$ 给 $\ell=-1$；此时权 $-1,1$ 自成子模：$X_+e_1=0$、$X_-e_{-1}=0$。另外两条相同的尾权集放到商里才封闭。任何补模须含 $e_3$，但 $X_-e_3=-2e_1$ 会回到中段，矛盾。两个过程虽共享权标签，模结构的方向相反。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**练习 29.4 解答。** 先降后升与先升后降分别给标量
+$$
+X_+X_-:\ \frac{(s+1-n)(s-1+n)}4,\qquad
+X_-X_+:\ \frac{(s+1+n)(s-1-n)}4 .
+$$
+二者的差是 $((1+n)^2-(1-n)^2)/4=n$，所以括号就是 $N$。第二个标量乘四后加 $n^2+2n$ 得 $s^2-1$。把 $s$ 换成负数不会改 Casimir 值，在固定奇偶支里也不改全部 $K$ 权及其各一次，但实际升降系数和不变子模的位置可以变化；练习 29.3 的一对子、商正提供了反例。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**练习 29.5 解答。** $K$ 不变内积中不同权必互相正交；设 $w_n=\|e_n\|^2>0$。因为 $H,S$ 都是实方向，其斜伴随要求 $X_+^*=-X_-$。在 $e_n,e_{n+2}$ 上写出来，条件是
+$$
+(s+1+n)w_{n+2}=(1+n-s)w_n .
+$$
+偶支中 $n+1$ 是绝对值至少为 1 的奇数，故 $n+1+s$ 和 $n+1-s$ 同号，均非零。由 $w_0=1$ 逐步向两个方向递推，得到全体正权重。用这些权重把 $e_n$ 声明为正交，所写的等式保证升降的伴随条件；$J$ 对角作用为 $in$，也形式斜伴随。于是 $H=X_++X_-$ 与 $S=i(X_+-X_-)$ 都满足要求。奇支中取 $n=-1$，若 $s\ne0$，等式强制 $w_1=-w_{-1}$，不可能正定。这只在有限权向量上验证了不变型，不声称其完备化的群作用已构造。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**练习 30.1 解答。** 代入 Cayley 共轭式得到 $\alpha=\cosh t$、$\beta=\sinh t$，两者为实数。因此
+$$
+\phi_{a_t}(z)=\frac{\cosh(t)z+\sinh(t)}{\sinh(t)z+\cosh(t)},\qquad
+j(a_t,z)=\sinh(t)z+\cosh(t).
+$$
+取 $z=0$ 得 $\tanh t$。分式导数为 $1/j(a_t,z)^2$，在零点是 $\cosh(t)^{-2}=1-\tanh(t)^2$，与 (30.1) 的圆盘权变换一致。表示算子本身用的是逆元 $a_{-t}$，不要将此处的正号直接用于无穷小表示。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**练习 30.2 解答。** 当 $\ell=3$，(30.3) 给 $v_j=2/((j+1)(j+2))$，故前三项为 $1,1/3,1/6$。一般地 $v_{j+1}/v_j=(j+1)/(\ell+j)$。把 (30.4) 写成单位基，得到
+$$
+X_+u_j=\sqrt{(j+1)(\ell+j)}\,u_{j+1},\qquad
+X_-u_j=-\sqrt{j(\ell+j-1)}\,u_{j-1},
+$$
+在 $j=0$ 时后式为零。比较 $X_+$ 从 $j$ 到 $j+1$ 与 $X_-$ 从 $j+1$ 回 $j$ 的系数，绝对值相等，符号相反。因此在有限线性组合上 $X_+^*=-X_-$（此处是形式伴随，并未陈述无界闭算子的域）。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**练习 30.3 解答。** $N1=4\cdot1$，$X_+1=4z$、$X_-z=-1$，所以 $X_-X_+1=-4$。于是 $\Omega1=(16+8-16)1=8$，正是 $s=\ell-1=3$ 的 $s^2-1$。在复共轭表示中常数向量的权变成 $-4$，而 $X_+$ 对应原来的 $X_-$，所以此向量是最高权向量且 $X_+$ 杀零。由 $(-4)^2+2(-4)=8$ 再次得到同一 Casimir 值。这同时说明只看 Casimir 并不能区分这两个方向。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**练习 30.4 解答。** 按群商测度先积分极角，平方积分是 $\int_0^1(1-r^2)^\ell 2r(1-r^2)^{-2}\,dr$。令 $r=\tanh t$，因 $dr=\cosh(t)^{-2}dt$，测度变为 $2\sinh t\cosh t\,dt$，被积函数里的系数平方变为 $\cosh(t)^{-2\ell}$。再令 $u=\cosh(t)^2$，得
+$$
+\int_0^\infty \cosh(t)^{-2\ell}\sinh(2t)\,dt
+=\int_1^\infty u^{-\ell}\,du
+=\frac1{\ell-1}.
+$$
+当 $\ell=1$，同一个积分是 $\int_1^\infty du/u$，发散；因此不能把前一行有限的结果延伸到这个端点来得到平方可积嵌入。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**练习 30.5 解答。** 令 $u_j(z)=z^j/\sqrt{v_j}$。在闭子圆盘内，$v_j^{-1}$ 的多项式增长让 $\sum_j u_j(z)\overline{u_j(w)}$ 正常收敛。对固定 $w$，由 $\sum_j|u_j(w)|^2<\infty$，该和作为 $z$ 的函数收敛于 Hilbert 空间。记它为 $K_w$，则内积取在第一变量上线性时，$\langle F,K_w\rangle_\ell=\sum_j\langle F,u_j\rangle_\ell u_j(w)=F(w)$。由 (30.3)，
+$$
+K_w(z)=\sum_{j\ge0}\binom{\ell+j-1}{j}(z\overline w)^j
+=(1-z\overline w)^{-\ell}.
+$$
+点值泛函范数由 Cauchy–Schwarz 至多为 $\|K_w\|$，取 $F=K_w/\|K_w\|$ 达到。其平方是 $\langle K_w,K_w\rangle_\ell=K_w(w)$，故所求范数是 $(1-|w|^2)^{-\ell/2}$。
+
+</div>
+
+## 第三十一章
+
+[返回章末习题](31_fourier_laplace_and_positive_frequency_discrete_series.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解。** 此时面积权是 $y^0=1$。令 $a=1+y$，用 $x=a\tan\theta$ 得
+$$
+ \int_{\mathbb R}\frac{dx}{(x^2+a^2)^2}
+ =a^{-3}\int_{-\pi/2}^{\pi/2}\cos^2\theta\,d\theta
+ =\frac{\pi}{2a^3}.
+$$
+再积 $y$ 从 $0$ 到 $\infty$，结果为 $\pi/4$。圆盘常数 $1$ 的范数为一；式（31.1）说它的范数平方是这里的 $4/\pi$ 倍，确实相符。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解。** 用半平面 Gamma 积分得到
+$a(\xi)=(-2\pi i)^\ell\Gamma(\ell)^{-1}\xi^{\ell-1}e^{-4\pi\xi}$。按式（31.4），范数平方之比是 $\int_0^\infty \xi^{\ell-1}e^{-8\pi\xi}d\xi$ 与 $\int_0^\infty \xi^{\ell-1}e^{-4\pi\xi}d\xi$ 之比，换变量得 $2^{-\ell}$。直接令 $z=2w$，函数模平方带 $2^{-2\ell}$，权重带 $2^{\ell-2}$，面积带 $2^2$，三者相乘仍是 $2^{-\ell}$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解。** 先作用 $g_t$ 再作用 $n(b)$ 得 $e^{-2\pi ib\xi}F_f(t\xi)$，在 $\xi=1$ 是 $-iF_f(3)$。反顺序得 $e^{-2\pi ibt\xi}F_f(t\xi)$，在同一点是 $iF_f(3)$。乘矩阵有 $g_tn(b)=n(tb)g_t$，后一个式子正是将第一个算式中的 $b$ 换成 $tb$。一般 $L^2$ 坐标只在几乎处处意义下定义；说到点 $1$ 的结果时可例如取连续代表。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解。** 直接积分得
+$$
+ f(z)=\frac{e^{4\pi iz}-e^{2\pi iz}}{2\pi iz}.
+$$
+在上半平面 $z\ne0$，公式全纯。式（31.4）给 $\|f\|_{\mathcal B_2}^2=(4\pi)^{-1}\int_1^2\xi^{-1}d\xi=\log 2/(4\pi)$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解。** 积分区间有限且指数在 $z$ 的任何紧集上一致受控，故仍可逐次求导，得到全纯函数。其水平切片的平方积分为 $\int_{-2}^{-1}e^{-4\pi y\xi}d\xi$，它至少为 $e^{4\pi y}$（频率区间长一，且 $-\xi\ge1$）。再积 $y^{\ell-2}dy$ 时，无穷大处发散，故不在 $\mathcal B_\ell$。发散并非来自 Fourier 积分定义不良，而是关于高度的加权平方可积条件排除了这一负频率。
+
+</div>
+
+## 第三十二章
+
+[返回章末习题](32_archimedean_whittaker_and_gamma_integrals.md#习题)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解。** 此时 $S=1/2+(4-1)/2=2$，故 $Z_\infty=(2\pi)^{-2}\Gamma(2)=1/(4\pi^2)$。原来的实对角轮廓在 $t=1$ 等于 $e^{-2\pi}$；若归一成 $W_{f_0}(1)=1$，须把向量及全部函数值乘 $e^{2\pi}$，积分随之乘 $e^{2\pi}$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解。** 在 $\eta$ 读取式（31.5）的相位，得 $e^{-2\pi i\eta b}$；在 $g_t$ 上得到 $F_{f_0}(t\eta)=(\eta t)^{\ell/2}e^{-2\pi\eta t}$。在 Mellin 积分中令 $v=\eta t$，$dt/t=dv/v$，原权 $t^{s-1/2}$ 变成 $\eta^{1/2-s}v^{s-1/2}$。故新积分与原积分之比为 $\eta^{1/2-s}$，所给数值得 $1/2$；收敛半平面并未改变。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解。** 逐项有
+$$
+ P_1(S)=1-\frac{2S}{\ell},\qquad
+ P_2(S)=1-\frac{4S}{\ell}+\frac{4S(S+1)}{\ell(\ell+1)}.
+$$
+中心值分别为 $0$ 和 $1/(\ell+1)$。反演 $S\mapsto\ell-S$ 对 $P_1$ 为反号，所以固定点必须是零；对 $P_2$ 为同号，中心并不必为零。实际代入得到非零，说明不能把奇权阶的消失推广到所有向量。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解。** 半轴公式去掉共同幂 $t^{\ell/2}$，余下的 $e^{-2\pi t}$ 乘多项式在 $t=0$ 的值为 $1$，因为多项式常数项为 $1$。因此在足够小的 $t$ 上，这个乘积的绝对值上下均有正的常数界，绝对收敛和 $\int_0^1 t^{\Re S-1}dt$ 相同。无穷远仍有指数衰减。将原点处的乘积写为 $1+O(t)$，从积分的 $0<t<1$ 部分减去 $t^{S-1}$，余项在 $\Re S>-1$ 的紧子集上一致收敛、全纯；无穷尾全纯。减掉的项的积分是 $1/S$，所以在 $S=0$ 是单极点，留数为 $1$，无须先把 Gamma 延拓到整个复平面。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解。** 在共轭向量空间上把泛函也共轭，其值为旧泛函值的复共轭。故 $e^{-2\pi ib}$ 变为 $e^{2\pi ib}$，右旋转权的相位 $e^{i\ell\theta}$ 变为 $e^{-i\ell\theta}$。而对 $t>0$，原来最低权的 $W_{f_0}(g_t)=t^{\ell/2}e^{-2\pi t}$ 实且为正，共轭后不变。用同一复参数 $s$ 乘相同的 $t^{s-1/2}$ 作 Mellin 积分，就得到同一式（32.2）。共轭的是表示与向量，外加的积分参数未被换成 $\bar s$。
+
+</div>
+
+## 第三十三章
+
+[返回章末习题](33_poincare_series_and_petersson_coefficient_functionals.md#习题)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解。** $m=0$ 时分子是恒等于一的函数，故控制绝对值的分母级数和原先完全一样，在 $k>2$ 时仍局部一致绝对收敛。因分子也在 $\Gamma_\infty$ 下不变，左陪集定义良好；右乘置换和 $j$ 的复合式仍给权 $k$ 变换律。唯一 $c=0$ 的项在 $m=0$ 时是 $1$，余项在 $y\ge1$ 时仍为 $O(y^{1-k})$，故 $q\to0$ 给极限一。在穿孔盘中去掉奇点后，常数项是 $1$ 而不是零，所以这是非尖的模形式。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解。** 写 $P_m=\lambda_m\Delta$。内积对第二变量共轭线性，所以 $\langle\Delta,P_m\rangle=\overline{\lambda_m}\|\Delta\|^2$。由系数代表式，$\overline{\lambda_m}\|\Delta\|^2=C_m a_m(\Delta)$。$a_1=1,a_3=252$ 都是实数，$C_m$ 为正，因此 $\lambda_1,\lambda_3$ 都实且 $\lambda_1\ne0$。代入 $C_3/C_1=3^{-11}$ 得
+$$
+\frac{P_3}{P_1}=\frac{\lambda_3}{\lambda_1}=\frac{252}{3^{11}}=\frac{28}{3^9}.
+$$
+这次共轭最后不改变数值，是因为这两个系数为实数，而不是因为内积换到第二变量时总可以忽略共轭。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解。** 权四满足 $k>2$ 且为偶数，命题 33.1 因而将每个 $P_m$ 放入 $S_4$。因为 $S_4$ 为零空间，所有这样的函数都恒为零。级数的恒等陪集确贡献非零函数 $e(mz)$；但其余项含复数的分母因子和相位，既不构成逐点非负的实数和，也没有能禁止抵消的正性。局部级数的绝对收敛允许重排或积分，不意味着和的模至少等于其中任一项的模。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解。** $U$ 以 $e(z)$ 起始，系数为一；$V$ 以 $e(2z)$ 起始，系数也为一。若 $c_1P_1+c_2P_2=0$，先放在与 $V$ 作内积的第二变量中，得到
+$$
+0=\overline{c_1} C_1 a_1(V)+\overline{c_2}C_2 a_2(V)=\overline{c_2}C_2,
+$$
+故 $c_2=0$。再与 $U$ 作同样计算，得到 $\overline{c_1}C_1 a_1(U)=\overline{c_1}C_1=0$，故 $c_1=0$。由于维数为二，这两个 Poincaré 级数确实成基；不需要知道 $U$ 的二阶系数。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解。** 取 $f=P_m$，定理 33.2 给 $C_m a_m(P_m)=\langle P_m,P_m\rangle=\|P_m\|^2$，而 $C_m>0$。故这个系数是非负实数，且为零等价于 $P_m=0$。对两个指标，
+$$
+C_m a_m(P_n)=\langle P_n,P_m\rangle
+=\overline{\langle P_m,P_n\rangle}
+=\overline{C_n a_n(P_m)}.
+$$
+这里 $C_n$ 是实数；权重 $C_m,C_n$ 取决于探针指向哪一个 Fourier 指标，不是可直接统一删去的常量。
+
+</div>
+
+## 第三十四章
+
+[返回章末习题](34_rankin_selberg_unfolding_and_petersson_norm_residue.md#习题)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解。** 头一项 $e=0$ 是 $\varphi(1)=1$，随后按两条几何级数求和：
+$$
+1+\sum_{e\ge1}(p^e-p^{e-1})p^{-2es}
+=1+(1-p^{-1})\frac{p^{1-2s}}{1-p^{1-2s}}
+=\frac{1-p^{-2s}}{1-p^{1-2s}}.
+$$
+欧拉函数乘法性来自中国剩余定理对单位剩余类的计数。$\operatorname{Re}s>1$ 时，$\varphi(c)\le c$ 使全级数绝对收敛，故可以按唯一素分解将和展开成这些局部因子的乘积。分母的乘积是 $\zeta(2s-1)$，分子的乘积是 $1/\zeta(2s)$，与从除数和算出的结果一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解。** 设网格步长为 $a>0$，用 $u_j=x+ja$。对区间 $[u_j,u_j+a]$，
+$$
+\left|h(u_j)-\frac1a\int_{u_j}^{u_j+a}h(u)\,du\right|
+\le\frac1a\int_{u_j}^{u_j+a}\int_{u_j}^{u}|h'(v)|\,dv\,du
+\le\int_{u_j}^{u_j+a}|h'(v)|\,dv.
+$$
+右侧将被积的 $v$ 至多对应长度 $a$ 的 $u$ 区间，恰抵消了 $1/a$。这些区间覆盖实轴且仅在端点交叠，故误差总和至多 $\int_{\mathbb R}|h'|$，且左边的网格读数级数也绝对收敛（由均值绝对和及误差总和控制）。对 $c=12$，$\mu(\ell)$ 非零的除数是 $1,2,3,6$，相应主项系数 $12-6-4+2=4$，就是 $\varphi(12)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解。** 令 $\sigma=\operatorname{Re}s>1$。将相同的正权 $n^{-\sigma-k+1}$ 分成两个平方根，用 Cauchy–Schwarz 得
+$$
+\sum_n\frac{|a_n(f)\overline{a_n(g)}|}{n^{\sigma+k-1}}
+\le
+\left(\sum_n\frac{|a_n(f)|^2}{n^{\sigma+k-1}}\right)^{1/2}
+\left(\sum_n\frac{|a_n(g)|^2}{n^{\sigma+k-1}}\right)^{1/2}.
+$$
+命题 34.1 的非负平方情形说明两因子都有限，故混合级数绝对收敛。定理 34.3 给 $s=1$ 附近至多简单极点；若 $\langle f,g\rangle=0$，留数为零，该点的唯一可能负幂项消失，所以全纯。这个论证不需要任何逐项的相消，也不声称每个混合系数为零。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解。** 因 $|b_n|^2=|a_n(f)|^2n^{-(k-1)}$，新级数恰等于 $D_{f,f}(s)$。故
+$$
+\operatorname*{Res}_{s=1}\sum_n |b_n|^2n^{-s}
+=\frac{3(4\pi)^k}{\pi\Gamma(k)}\|f\|^2,\qquad
+\|f\|^2=\frac{\pi\Gamma(k)}{3(4\pi)^k}\operatorname*{Res}_{s=1}D_{f,f}(s).
+$$
+展开中竖向积分的被积幂是 $y^{s+k-2}$，所以 Gamma 参数是 $s+k-1$，在 $s=1$ 恰为 $k$。$\Gamma(k-1)$ 是上一章不带 $y^s$ 权重时的另一个积分，不能挪到这里。$f\ne0$ 使范数与留数均严格正。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解。** 在 $\operatorname{Re}s>1$ 直接拆项得
+$$
+\sum_{n\ge1}c_n n^{-s}=\zeta(s)+\sum_{j\ge1}2^{-j(s-3/4)}.
+$$
+附加项是几何级数，在 $\operatorname{Re}s>3/4$ 局部一致收敛，故在 $s=1$ 附近全纯。只有 $\zeta(s)$ 贡献简单极点和留数一。但在 $n=2^j$，$c_n=1+2^{3j/4}$ 可以任意大。因此即使非负系数级数有同样的简单极点和留数，稀疏位置也可承担很大的单项。这个例子并不是说原尖点形式的系数任意，而是说明只用留数这一条读数，不能推出逐点上界。
+
+</div>

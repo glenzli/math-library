@@ -59,6 +59,46 @@
       "title": "第九章　正则逆像与固定余维的 Pontryagin–Thom 对应"
     },
     {
+      "id": "signature-and-middle-intersection-forms",
+      "file": "10_signature_and_middle_intersection_forms.md",
+      "title": "第十章　中间维交形式与边界签名"
+    },
+    {
+      "id": "stiefel-whitney-numbers-and-detecting-boundaries",
+      "file": "11_stiefel_whitney_numbers_and_detecting_boundaries.md",
+      "title": "第十一章　Stiefel–Whitney 数与非定向边界"
+    },
+    {
+      "id": "pontryagin-numbers-and-projective-products",
+      "file": "12_pontryagin_numbers_and_projective_products.md",
+      "title": "第十二章　闭流形是不是边界，切丛的 Pontryagin 数能作证"
+    },
+    {
+      "id": "connected-sums-and-eight-dimensional-bordism-tests",
+      "file": "13_connected_sums_and_eight_dimensional_bordism_tests.md",
+      "title": "第十三章　两种八维流形同签名，为什么还不能说它们等价"
+    },
+    {
+      "id": "dold-manifold-cohomology-and-tangent-classes",
+      "file": "14_dold_manifold_cohomology_and_tangent_classes.md",
+      "title": "第十四章　把复射影空间绕一圈：Dold 流形的切丛读数"
+    },
+    {
+      "id": "newton-characteristic-numbers-and-indecomposables",
+      "file": "15_newton_characteristic_numbers_and_indecomposables.md",
+      "title": "第十五章　从特征数分辨哪些配边类不能乘出来"
+    },
+    {
+      "id": "unoriented-product-bases-and-triangular-stiefel-whitney-pairings",
+      "file": "16_unoriented_product_bases_and_triangular_stiefel_whitney_pairings.md",
+      "title": "第十六章　乘积配边类怎样从一列特征数里拆出来"
+    },
+    {
+      "id": "complex-bordism-milnor-hypersurfaces-and-chern-newton-gcd",
+      "file": "17_complex_bordism_milnor_hypersurfaces_and_chern_newton_gcd.md",
+      "title": "第十七章　复射影超曲面为什么能把 Newton 数的公因子降下来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

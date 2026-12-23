@@ -586,3 +586,351 @@ $$
 **练习 9.5 解答。** 命题 9.2 给 $Z_m^0(t)=3^m\sum_j e^{-t5^m\lambda_j}=3^mZ(5^m t)$。再由 (9.3)，逐 $\Lambda$ 有 $0\le N(\Lambda)-N_m^0(\Lambda)\le |V_m|-3$。应用两份谱的 (9.5) 并相减，积分权重 $t e^{-t\Lambda}$ 在 $[0,\infty)$ 的总质量为 $1$，故得到 $0\le Z(t)-Z_m^0(t)\le|V_m|-3$。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 边值总和为 $1$，故按例 10.2，通量向量为 $3(2,-1,0)-(1,1,1)=(5,-4,-1)$。总和为零，符合无内点源的平衡式。若给每个边值加 $4$，各边差仍一样，所以通量完全不变。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 定理 10.3 证明中精确的逐层公式是「图通量＝边界通量＋$\int\psi_{m,i}\,d\nu$」。调和 $h$ 的 $\nu=0$，所以每一级均相等，根本不需取极限。对边值 $(1,0,0)$，例 10.2 给 $(2,-1,-1)$；从第零层也可直接看出第一个角有两条值差 $1$ 的边，而其余角各只和第一个角有非零值差。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** G 的零边值使 $E(u,h_i)=0$，故 $\partial_n u(p_i)=-h_i(y)$。对 $p_0,p_1$ 的中点，一级调和延拓取两个端点角值各乘 $2/5$，第三角值乘 $1/5$，所以通量为 $(-2/5,-2/5,-1/5)$。总和为 $-1$，正好补偿符号约定下源 $\delta_y$ 的单位质量；不能在有一份单位源时仍要求边界通量和为零。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 对一级分块调和 $u$，任意测试函数 $v$ 的能量配对只用一级顶点读数，等于 $(5/3)\sum_{xy\text{ 一级边}}(u(x)-u(y))(v(x)-v(y))$，每条无向边计一次。重收集顶点 $v(x)$ 的系数，给 $(5/3)\sum_{z\sim_1 x}(u(x)-u(z))$。$q_{01}$ 有四个相邻点 $p_0,p_1,q_{02},q_{12}$，其系数 $20/3$；这四个点各有一条边接到非零点，系数各为 $-5/3$。其余点没有非零邻点，特别是 $p_2$ 的系数为零。故三个内点 $(q_{01},q_{02},q_{12})$ 上的源系数为 $(20/3,-5/3,-5/3)$，三外角通量为 $(-5/3,-5/3,0)$，六项总和为零，和常数测试相符。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** $v\in\mathcal F_0$ 时 $v(p_0)=0$，故弱方程的右端不变。设原系数为 $c_i$，若把新增点质量记入给定的测度，用 $h_i$ 测试余项，新系数成为 $c_i-a h_i(p_0)=c_i-a\mathbf1_{\{i=0\}}$。图通量只由 $u$ 的顶点读数计算，和如何拆分体源或边界项无关。在定理 10.3 证明中，新增的 $\int\psi_{m,i}\,d(a\delta_{p_0})=a\mathbf1_{\{i=0\}}$ 刚好抵消余项中减少的量，于是图极限仍是原 $c_i$。这正是定理只对不含边界原子的内点测度使用同一名称的原因。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 以 $v=1$ 测试，左边为零、单点源质量为 $1$，所以三角通量和必须为 $-1$。若两个角固定零通量，$p_0$ 的通量只能是 $-1$。给定这组通量，兼容条件成立，定理 11.1 给唯一的均值零解；等价地，在 $\mathcal F$ 上的总右端是 $v\mapsto v(x)-v(p_0)$，其能量代表元减去均值即可。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** $g$ 的边值为零，故 $E(g,h_i)=0$。旋转对称使 $\int h_i\,d\mu$ 对三个 $i$ 都相同，而 $\sum h_i=1$，所以通量各为 $-1/3$。所需调和修正的通量向量为 $(-1,0,0)-(-1/3,-1/3,-1/3)=(-2/3,1/3,1/3)$。对零和边值，例 10.2 的映射就是乘 $3$，故可取 $b=(-2/9,1/9,1/9)$。相应调和函数的均值是 $(b_0+b_1+b_2)/3=0$。将 $g+H_0 b$ 减去其均值（这里等于 $\mu g$），便得到指定通量的唯一均值零解。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 三个试探空间满足 $\mathcal F_0\subset\mathcal F_{p_0}\subset\mathcal F$。对相同的子空间维数取下确界，立刻有 $\lambda_j^N\le\lambda_j^P\le\lambda_j^D$。取前 $j+1$ 个 Neumann 模式的张成空间，只施加一条 $p_0$ 处为零的线性约束，保留至少 $j$ 维，得 $\lambda_j^P\le\lambda_{j+1}^N$。对第二个上界，任选 $\mathcal F_{p_0}$ 中一个 $j+2$ 维空间，再施加 $p_1,p_2$ 处为零的两条约束，所得至少 $j$ 维空间的最大能量比值不超过原空间的最大比值。先用 Dirichlet 变分式，再对原空间取下确界，即得 $\lambda_j^D\le\lambda_{j+2}^P$，无需预先证明 $\lambda_j^P$ 的下确界取到。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 对 $\mu u=0$，展开平方并用 $\mu(K)=1$ 得
+$$
+\|u\|_2^2=\frac12\iint (u(x)-u(y))^2\,d\mu(x)\,d\mu(y)
+\le \frac12 D_R E(u).
+$$
+最后一步直接使用了电阻的定义。非零均值零函数的能量比值因而至少 $2/D_R$，包括第一非恒定 Neumann 模式，所以 $\lambda_2^N\ge2/D_R$。若只用一致范数上界，则直接给 $\|u\|_2^2\le \|u\|_\infty^2\le D_R E(u)$，只得到 $1/D_R$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 由三个角置换的对称性，二次型 $E_\mu(b)$ 的矩阵对角项相同、非对角项也相同，所以在零和边值空间上为 $\beta\sum_i b_i^2$。又 $\int H_0 b\,d\mu=(b_0+b_1+b_2)/3=\bar b$，故对任意边值
+$$
+E_\mu(b)=\bar b^2+\beta\sum_i(b_i-\bar b)^2.
+$$
+用 $b=(1,-1,0)$，一级胞元的三个参考边值依次为 $(1,0,1/5)$、$(0,-1,-1/5)$、$(1/5,-1/5,0)$。它们的均值平方依次为 $4/25,4/25,0$，去均值的边值平方和为 $14/25,14/25,2/25$。每个胞元的测度是 $1/3$，且调和函数限制后仍是其边值的调和延拓。因此
+$$
+2\beta=E_\mu(1,-1,0)=8/75+(2/5)\beta ,
+$$
+得 $\beta=1/15$、$\|h_0-h_1\|_2^2=2/15$。其能量等于零层边平方和 $4+1+1=6$，且均值为零。用 $\operatorname{span}\{1,h_0-h_1\}$ 作定理 11.3 的二维试探空间，常数方向不增加能量并与后者 $L^2$ 正交，最大能量比值是 $6/(2/15)=45$，故 $\lambda_2^N\le45$。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 代 $\lambda=0$ 得 $x_a=(a+2b+2c)/5$ 及循环式，这就是对边中点的调和平均。角值 $(1,0,0)$ 给 $(x_a,x_b,x_c)=(1/5,2/5,2/5)$。三个左端 $4x_i-\sum_{j\ne i}x_j$ 分别为 $0,1,1$，恰是右端 $(b+c,a+c,a+b)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** $D_1=(5-1)(2-1)=4$，公式中的公共项 $2(a+b+c)/4=3/2$。三项分别再加 $1/4,2/4,3/4$，得到 $x_a=7/4,x_b=2,x_c=9/4$。例如 $(4-1)x_a-x_b-x_c=21/4-2-9/4=1=b+c$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 外角为零时，第一级矩阵正是 $5I-\mathbf1\mathbf1^\top$，常数方向的特征值为二且重数一，和为零平面的特征值为五且重数二。由 $R(\lambda)=2$ 得 $(5\pm\sqrt{17})/2$，各重一；由 $R(\lambda)=5$ 得 $(5\pm\sqrt5)/2$，各重二。这四个不同值均不等于 $2,5,6$，所以定理 12.2 可用；它们并不是二级的全部谱。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** $R(\lambda)-6=-(\lambda-2)(\lambda-3)$，根是二、三。三不在例外表中，故细层三和粗层六的重数相同。二处新点矩阵的常数方向已经不能求逆，定理 12.2 不授予在这处传递重数的结论。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** $D_6=4$，所以 $x_a=-(b+c)+(a+b+c)/2=(a-b-c)/2$。在旧点 $a$ 的一只父块中，$x_b+x_c=(b-a-c+c-a-b)/2=-a$；两块贡献共 $-2a$，正等于 $(4-6)a$。因此任意旧点值都自动满足细层旧点方程，新点方程又由延拓满足。外角不施加特征方程，所以任意自由旧点向量均可取。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 从一级二继承两个 $(5\pm\sqrt{17})/2$、各重一；从一级五继承两个 $(5\pm\sqrt5)/2$、各重二。二级新生的五重 $(3+3)/2=3$，六重 $n_1=3$；二不再出现。重数合计 $1+1+2+2+3+3=12=(3^3-3)/2=n_2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 第三层的二重数零，五重 $(9+3)/2=6$，六重 $n_2=12$。二级旧谱总重数十二，其中六重三，只给新根三的重数三；其余九个计重模式各给两个根，总重十八。故继承重数是 $3+18=21$，加新生的十八即得 $39=n_3$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 重数之和是 $(b_m+3)/2+n_m=2b_m$，总维数是 $n_{m+1}=(9b_m-3)/2$，所以比例 $4b_m/(9b_m-3)$，极限 $4/9$。这里数的是固定尺度有限图新出现的两个数字。连续谱需要重标且不只由某一节有限图的模式构成，这个比例不能直接当作两个固定连续特征值的计数份额。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 非六旧根各给两个子根，和为五；旧六重 $n_{m-1}$，各只给一个三。所以继承部分的总值为 $5(n_m-n_{m-1})+3n_{m-1}=5n_m-2n_{m-1}$。新生部分为 $5(b_m+3)/2+6n_m$。使用 $n_m=(3b_m-3)/2$、$n_{m-1}=(b_m-3)/2$，和为 $18b_m-6=4n_{m+1}$。没有任何贡献来自第 $m+1$ 层的二，因为 $m\ge1$。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** $R(\lambda)-6=(\lambda-2)(3-\lambda)$，后一因子在二处为一。因二级的六重三，可写 $P_2(\mu)=(\mu-6)^3 T(\mu)$ 且 $T(6)\ne0$。将 $P_2(R(\lambda))$ 与 $(2-\lambda)^{-3}$ 合并，得到 $-(3-\lambda)^3T(R(\lambda))$，在二处有限且非零，其他因子也非零。若只把 $R(2)=6$ 当成谱树中的继承关系，会凭空加上三级的三个二特征向量。
+
+</div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 第 $j$ 项与第 $j-1$ 项之差是 $3^{-j}b(5^{j-1}\Lambda)$，故
+$$
+F(\Lambda)-N(\Lambda)=\sum_{j=1}^{\infty} 3^{-j}b(5^{j-1}\Lambda).
+$$
+舍去第三项以后的误差为非负，且至多 $3\sum_{j=3}^\infty3^{-j}=1/6$。这里的上界同时适用于全部 $\Lambda$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 对固定 $\Lambda>0$，写 $h=\lfloor\log_5\Lambda\rfloor$；当 $m+h\ge0$，频率计数为
+$$
+N_{\mathrm{mod}}(5^m\Lambda)=\sum_{j=0}^{m+h}3^j=\frac{3^{m+h+1}-1}{2}.
+$$
+除以 $3^m$ 后取极限，得到 $F_{\mathrm{mod}}(\Lambda)=3^{h+1}/2$。在 $\Lambda=1$ 恰好纳入一批频率，值为 $3/2$，左极限为 $1/2$，故跳跃大小为一。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** $3^m$ 块胞元内各有 $q$ 条独立形状，重数下界为
+$$
+\max\{0,\ q3^m-(3^{m+1}-3)/2\}
+=\max\{0,\ (q-\tfrac32)3^m+\tfrac32\}.
+$$
+$q=1$ 时，$m=0$ 有下界一，而 $m=1$ 已降到零，后续也只有零下界。它并未排除某些具体匹配形状存在，只说明这套维数计数不能保证。若 $q\ge2$，除以 $3^m$ 后至少有极限下界 $q-\frac32>0$。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** $u+Uu+U^2u=0$，且 $U$ 是实正交算子，$U^2=U^{-1}$，所以 $\langle u,U^2u\rangle=\langle u,Uu\rangle=-\|u\|_2^2/2$。于是 $w=Uu+u/2$ 与 $u$ 正交。其范数平方是 $\|u\|_2^2+\|u\|_2^2/4+\langle u,Uu\rangle=3\|u\|_2^2/4$，故所求单位函数可取 $2w/(\sqrt3\|u\|_2)$。$u,Uu$ 都在同一个特征空间，归一化不改变特征值。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 归一化后的计数与 $P(\log\Lambda)$ 之差的绝对值至多 $(3/2)\Lambda^{-\alpha}$，故它们有相同的上极限和下极限。对任意实 $s$，取 $\Lambda_j=e^s5^j$，后者的值始终为 $P(s)$，且 $\Lambda_j\to\infty$。因此上极限和下极限分别是 $P$ 在一周期内的上、下确界；不必要求轮廓取到它们。定理 14.2 的跳跃保证两确界不同。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 因 $F$ 单调右连续且 $F(0)=0$，有测度 $dF$。对 $e^{-t\Lambda}=\int_\Lambda^\infty t e^{-t y}\,dy$ 用 Tonelli 定理，得到 $Z_F(t)=\int e^{-t\Lambda}\,dF(\Lambda)$。在任一紧的正时间区间内，$\Lambda e^{-t\Lambda}$ 可被一个固定常数倍的较慢指数衰减控制，后者对 $dF$ 可积。因此 $Z_F'(t)=-\int\Lambda e^{-t\Lambda}\,dF(\Lambda)<0$；严格性源自 $dF$ 在正频率有非零质量。微分 $Z_F(5t)=Z_F(t)/3$，给 $Z_F'(5t)=Z_F'(t)/15$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 原热迹是 $\sum_{j\ge0}3^j e^{-t5^j}$。练习 14.2 的轮廓在每个 $5^j$（现取全部整数 $j$）处跳 $3^j$，且在零的右极限为零，因此 $dF_{\mathrm{mod}}$ 由这些原子组成。利用前题的积分表示，领先热迹为 $\sum_{j\in\mathbb Z}3^j e^{-t5^j}$。多出的负指标项之和非负，且不超过 $\sum_{j<0}3^j=1/2$。两端级数绝对收敛，因为负端由几何级数控制，而正端指数衰减盖过 $3^j$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 令 $\omega=2\pi/\ell$。$F$ 的导数等于 $\Lambda^{\alpha-1}[\alpha+\varepsilon(\alpha\cos(\omega\log\Lambda)-\omega\sin(\omega\log\Lambda))]$。故 $|\varepsilon|<\alpha/\sqrt{\alpha^2+\omega^2}$ 足以使它严格为正。由（15.2），
+$$
+Q(s)=\Gamma(1+\alpha)+\varepsilon\operatorname{Re}\!\left(e^{i\omega s}
+      \int_0^\infty e^{-r}r^{\alpha+i\omega}\,dr\right).
+$$
+若非零 $\varepsilon$ 下正弦、余弦项都消失，则 $Q$ 为常数。定理 15.2 证明中的指数矩唯一性论证并不依赖谱的特殊形状，对这个右连续、有幂增长的 $F$ 也适用。它会推出 $F$ 是单一幂函数，和非恒定的 $P$ 矛盾。因此两系数不可能同为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 写 $s=\log(1/t)$。正下界和（15.2）给
+$$
+\frac{Z(ct)}{Z(t)}
+=c^{-\alpha}\frac{Q(s-\log c)}{Q(s)}+o(1).
+$$
+当 $\log c$ 是周期时，极限就是 $c^{-\alpha}$，特别地 $c=5$ 得 $1/3$。反过来，若有极限，右边的周期比值必恒为某个 $k>0$：对任意 $s_0$，沿 $s=s_0+j\ell$ 都得到同一个极限。因此 $Q(s-j\log c)=k^j Q(s)$。由于 $Q$ 在全轴有统一的正下界和有限上界，$j\to\infty$ 迫使 $k=1$。所以 $\log c$ 是周期（$c=1$ 时当然成立）。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 把 $Z_F-Z$ 按计数差写为 $t\int e^{-t\Lambda}(F-N)(\Lambda)\,d\Lambda$。固定正 $t$ 附近可利用有界计数差对积分内求导，得到
+$$
+|Z_F'(t)-Z'(t)|
+\le B\int_0^\infty e^{-t\Lambda}|1-t\Lambda|\,d\Lambda
+=\frac Bt\int_0^\infty e^{-r}|1-r|\,dr=\frac{2B}{et}.
+$$
+最后两段积分在 $r=1$ 处分开，均为 $1/e$。对 $Z_F(t)=t^{-\alpha}Q(\log(1/t))$ 求导，得到
+$$
+-t^{\alpha+1}Z'(t)=\alpha Q(\log(1/t))+Q'(\log(1/t))+O(t^\alpha).
+$$
+领先轮廓的导数项不能省略：它来自对数时间的平移，不是误差。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-sol01" data-mb-for="ch16-ex01">
+
+**解。** 一级胞元各占质量 $1/3$，所以 $A_0 f$ 是常数 $(1-1+2)/3=2/3$，$A_1 f=f$ 几乎处处，且
+$$
+\|A_1 f\|_2^2=(1^2+(-1)^2+2^2)/3=2,\qquad
+\|f-A_0f\|_2^2=2-(2/3)^2=14/9.
+$$
+函数不能有连续代表：测度限制在每只胞元上仍有全支撑，因此若连续函数在该块几乎处处等于指定常数，就必须在整块等于该常数。在两块的公共角，这要求不同常数相等。因此这里的平均与正交恒等式是合法 $L^2$ 运算，但不能将这个 $f$ 代入有限能量不等式。
+
+</div>
+
+<div data-mb-solution="ch16-sol02" data-mb-for="ch16-ex02">
+
+**解。** 两级细分使质量乘 $3^{-2}$、能量乘 $r^{-2}=(5/3)^2$。所以新形状有 $\|h_2\|_2^2=(1/2)/9=1/18$，$E(h_2)=6(5/3)^2=50/3$。能量商为 $(50/3)/(1/18)=300$。原来能量商为 $12$；能量商不仅看分子变大，还看分母缩小，乘数是 $(5/3)^2\cdot 9=5^2$。
+
+</div>
+
+<div data-mb-solution="ch16-sol03" data-mb-for="ch16-ex03">
+
+**解。** 设 $A=\|h\|_2^2>0,B=\|h\|_1^2>0,H=E(h)>0$。在 $h_m$ 上，左边为 $3^{-m(1+1/q)}A^{1+1/q}$。右边不计候选常数时为
+$$
+\bigl((5/3)^mH+3^{-m}A\bigr)3^{-2m/q}B^{1/q}.
+$$
+由 $3^{-m}A\le(5/3)^m A$，二者比至少为固定正数乘 $(3^{1/q}/5)^m$。若 $q=\alpha/2$，有 $3^{1/q}=5^2$，故比值至少按 $5^m$ 增长。若 $q>\alpha$，底数小于 $1$；同一个式子也给比值至多固定常数乘这个幂（在分母只保留 $H$ 项即可）。所以这一族局部形状不能排除较大的 $q$。
+
+</div>
+
+<div data-mb-solution="ch16-sol04" data-mb-for="ch16-ex04">
+
+**解。** 外角全零时尤其有 $f(p_0)=0$。用第六章式（6.1）在整个零级胞元的估计，$|f(x)|\le C_0 E(f)^{1/2}$；积分且 $\mu(K)=1$ 给 $\|f\|_2^2\le C_0^2 E(f)$。于是
+$$
+\|f\|_2^{2+2/\alpha}\le C_N(1+C_0^2) E(f)\|f\|_1^{2/\alpha}.
+$$
+没有零边值时，$f=1$ 的两范数都是 $1$，而能量为 $0$，所以纯能量形式不成立。
+
+</div>
+
+<div data-mb-solution="ch16-sol05" data-mb-for="ch16-ex05">
+
+**解。** 分块常数空间随层数嵌套，因此 $A_jA_\ell=A_\ell A_j=A_{\min(j,\ell)}$。于是 $A_{\ell+1}f-A_\ell f$ 与所有 $\ell$ 级分块常数正交；任何更早层的差都属于这个空间。对 $N>m$ 逐层相加并用勾股恒等式，得到
+$$
+\|A_N f-A_m f\|_2^2=\sum_{j=m}^{N-1}\|A_{j+1}f-A_j f\|_2^2 .
+$$
+连续函数在各块上的最大振幅随直径 $2^{-N}$ 趋于零，故其 $A_N$ 逼近在 $L^2$ 收敛；再由连续函数在 $L^2$ 稠密及投影范数不超过 $1$，可知对全部 $f\in L^2$ 都有 $A_N f\to f$。取极限即得所求尾和。对有限能量函数，正文的逐块误差估计把左边控制在 $C5^{-m}E(f)$，故同一界也控制整个尾和。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-sol01" data-mb-for="ch17-ex01">
+
+**解。** 在 $\psi_j$ 上测试 Riesz 表示，得 $\langle k_{t/2}(x),\psi_j\rangle_2=e^{-(t/2)\lambda_j^N}\psi_j(x)$，所以 Parseval 的内积形式给所求核展开。对截断后的绝对值尾项，
+$$
+\begin{aligned}
+\sum_{j>N} e^{-t\lambda_j^N}|\psi_j(x)\psi_j(y)|
+&\le e^{-(t/2)\lambda_{N+1}^N}
+   \sum_{j>N}e^{-(t/2)\lambda_j^N}|\psi_j(x)\psi_j(y)|\\
+&\le e^{-(t/2)\lambda_{N+1}^N}\sqrt{p_{t/2}(x,x)p_{t/2}(y,y)} .
+\end{aligned}
+$$
+最后一步对两个加权坐标序列用 Cauchy–Schwarz，平方和由 Parseval 等于相应对角值。对于固定 $t/2>0$，核连续且定义在紧空间上，故右边除指数外一致有界。由于 $\lambda_{N+1}^N\to\infty$，这给一致绝对收敛。
+
+</div>
+
+<div data-mb-solution="ch17-sol02" data-mb-for="ch17-ex02">
+
+**解。** 核展开中第一个特征函数是 $1$，特征值为 $0$，其贡献恰为 $1$。对其余项，若 $t\ge1$，
+$$
+|p_t(x,y)-1|
+\le e^{-(t-1)\lambda_2^N}\sum_{j\ge2}e^{-\lambda_j^N}|\psi_j(x)\psi_j(y)|
+\le C e^{-(t-1)\lambda_2^N}.
+$$
+最后一步用 Cauchy–Schwarz 和 $p_1$ 的有界对角值。第一正频率严格正，一致趋于 $1$。另由 $\int k_{t/2}(x)\,d\mu=1$，对角值在所有时刻都大于等于 $1$，不只在极限如此。
+
+</div>
+
+<div data-mb-solution="ch17-sol03" data-mb-for="ch17-ex03">
+
+**解。** 同胞元的任意两点满足 $R(x,y)\le C_R r^m$，这是把式（16.1）用于单位全局能量函数后取上确界。取 $j$ 使 $C_R r^j\le c_1$；存在这样的固定非负整数，因为 $r<1$。对 $m\ge j$ 取 $t=5^{j-m}$，则 $t^{1-\alpha}=r^{m-j}$，于是
+$$
+R(x,y)\le C_R r^j r^{m-j}\le c_1 t^{1-\alpha}.
+$$
+式（17.6）现在给出所求下界。直接令 $j=0$ 需要额外知道 $C_R\le c_1$，目前的估计只给出这些常数为正，并不能保证这个比较。
+
+</div>
+
+<div data-mb-solution="ch17-sol04" data-mb-for="ch17-ex04">
+
+**解。** 对实初值，保正性得 $|P_t^D f|\le P_t^D|f|$。积分后由对称性，
+$$
+\|P_t^D f\|_1\le \langle P_t^D|f|,1\rangle
+=\langle |f|,P_t^D1\rangle\le\|f\|_1.
+$$
+因此同一 Nash 微分不等式对 $e^{-t}P_t^D f$ 适用，谱仍给连续性与 Riesz 求值，故式（17.3）的上界成立。可是在外角 $p_i$，$P_s^D f(p_i)=0$ 对每个初值都成立，Riesz 向量 $k_s^D(p_i)$ 必为零，因而 $p_t^D(p_i,p_i)=0$。式（17.5）的全点正下界不能照搬。上述推理没有排除与外角保持距离时的下界。
+
+</div>
+
+<div data-mb-solution="ch17-sol05" data-mb-for="ch17-ex05">
+
+**解。** 分成 $\|f\|_2^2=\langle f,P_t f\rangle+\langle f,(I-P_t)f\rangle$ 两项。第一项用热核上界得 $\langle f,P_t f\rangle\le C t^{-\alpha}\|f\|_1^2$（即使 $f$ 有正有负，也可先取绝对值）。第二项由谱及 $1-e^{-t\lambda}\le t\lambda$ 得 $\langle f,(I-P_t)f\rangle\le t E(f)$。代入 $t=5^{-m}$ 即为
+$$
+\|f\|_2^2\le 5^{-m}E(f)+C 3^m\|f\|_1^2,
+$$
+恰与分块估计的两项同阶。这个方向没有使用局部下界，只用平滑上界与热演化能量恒等式。
+
+</div>

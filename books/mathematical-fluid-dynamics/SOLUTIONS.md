@@ -633,3 +633,414 @@ $$
 因为 $(1+|k|^2)^2\le2(1+|k|^4)$，用涡量耗散给二阶项积分界。再由 (8.3) 可知指数中的系数有统一时间积分上界。对 $\|w\|_2^2$ 从零初值用 Grönwall 估计，至多为 $|\nu-\mu|^2$ 乘一个只依赖 $T,\nu_*,\|u_0\|_{H^1}$ 的常数；开平方即得结论。这个常数的推导用了正下界 $\nu_*$ 来吸收空间梯度，不能令它为零来得出无黏极限。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 正弦模式在归一化测度下两两正交、平方范数均为 $1/2$，故动能平方范数是 $\tfrac12\sum n^{-2}<\infty$，而梯度平方范数会是 $\tfrac12\sum 1=\infty$。剪切形状 $u=(0,g(x))$ 有 $(u\cdot\nabla)u=g(x)\partial_yu=0$，所以
+$$
+u(t)=\left(0,\sum_{n\ge1}\frac{e^{-\nu n^2t}}{n}\sin(nx)\right).
+$$
+级数在 $L^2$ 中接住初值（由可求和的初始平方系数作支配），而
+$$
+\int_0^T\|\nabla u(t)\|_2^2\,dt
+=\frac{1}{4\nu}\sum_{n\ge1}\frac{1-e^{-2\nu n^2T}}{n^2}<\infty.
+$$
+因此它属于能量解类、逐 Fourier 模式满足弱方程，由唯一性即是所求解。任意固定 $t>0$ 时，指数 $e^{-\nu n^2t}$ 抵消任意多项式权，故所有所列 $H^s$ 范数有限。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 将能量等式写为 $A'(t)=-2\nu\|\nabla u(t)\|_2^2$（几乎处处）。零均值的 Poincaré 不等式给 $A'\le-2\nu A$，积分即得指数界。任意均值 $m$ 是常量，未衰减的零频大小为 $|m|^2$，所以此式不能对一般 $u$ 的全部能量成立。应将它改写成对 $u-m$ 的能量上界。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 非线性仍为零，故 $u^{(n)}(t)=(0,\sqrt2e^{-\nu n^2t}\sin nx)$。于是 $\|\nabla u^{(n)}(t_n)\|_2^2=n^2 e^{-2}$。若在固定 $\nu$ 且单位初始范数下有与 $n$ 无关的上界 $C t^{-\beta}$，则
+$$
+n^2 e^{-2}\le C(\nu n^2)^\beta.
+$$
+当 $n\to\infty$ 且 $\beta<1$，两边之比按 $n^{2-2\beta}$ 发散，所以这种统一改进不可能。这里每个固定模式自身在零时刻的梯度有限，失败来自对整个 $L^2$ 单位球要求同一个常数。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 取初值 $u_0-m$ 的零均值解 $v(t,x)$，令 $u(t,x)=v(t,x-mt)+m$。时变平移的时间导数附带 $-m\cdot\nabla v$，而 $(u\cdot\nabla)u$ 多出的 $m\cdot\nabla v$ 恰好抵消；扩散和平移交换。该计算可在分布意义下通过平移测试函数导出，或先对平滑速度计算再用能量类近似。每个时刻的空间平移保持所有 Sobolev 范数，常量项不影响梯度，因此
+$$
+\|\nabla u(t)\|_2^2=\|\nabla v(t)\|_2^2
+\le\frac{\|u_0-m\|_2^2}{2\nu t}.
+$$
+若反向做平移也能从原解恢复零均值解，故原问题的唯一性随之成立。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 对比较中的 $v$，能量等式给 $\int_0^t\|\nabla v\|_2^2\,dr\le\|v(0)\|_2^2/(2\nu)$，所以
+$$
+\|u(t)-v(t)\|_2
+\le \exp\!\left(\frac{C_L^2\|v(0)\|_2^2}{4\nu^2}\right)\|u(0)-v(0)\|_2,
+$$
+其中开平方后指数也要除以二。以 $v$ 为固定极限初值的解、$u$ 为收敛初值列的各解，这个常数对 $t\ge0$ 和该列均相同，故取所有时刻的上确界后也趋零。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 对 $u(t,x,y)=(0,b(t)\sin kx)$，非线性 $(u\cdot\nabla)u=b(t)\sin(kx)\partial_yu$ 恒为零，且速度和体力都是无散、零均值。方程化为 $b'+\nu k^2 b=a$。因此 $b_*=a/(\nu k^2)$ 给定常流，而
+$$
+b(t)=\frac{a}{\nu k^2}+\left(b_0-\frac{a}{\nu k^2}\right)e^{-\nu k^2t}.
+$$
+它们直接满足完整投影方程，没有丢弃一项小而非零的非线性。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 记 $M=\Phi^2/\nu^2$。由命题 11.1，
+$$
+B(t)\le M+(B(s)-M)e^{-\nu(t-s)}.
+$$
+若 $B(s)\le R^2$，右边是 $M$ 和 $B(s)$ 的凸组合，所有 $t\ge s$ 已满足要求。若 $B(s)>R^2>M$，取
+$$
+t-s\ge\frac1\nu\log\!\left(\frac{B(s)-M}{R^2-M}\right)
+$$
+即可。若 $R^2=M$ 且 $B(s)>M$，该上界在有限时间内始终比 $M$ 大，只能保证逼近，不能由此推断有限时间进入；若初始就在范围内，上界当然维持它。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 对周期方程取空间平均。周期 Laplacian 与梯度积分为零，$\operatorname{div}(u\otimes u)$ 同样积分为零；投影 $P$ 在零频为恒等，所以 $m'(t)=\langle f\rangle$。时间不变的 $f$ 遂给 $m(t)=m(0)+t\langle f\rangle$。定常速度必须有常平均值，故当 $\langle f\rangle\ne0$ 时不存在这样的周期定常解。这不排除通过改用加速坐标消除均值后得到另一个问题。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 令 $R=(\Phi/\nu+\nu/C_L)/2$，则 $\Phi/\nu<R<\nu/C_L$。由习题 11.2，存在 $T_0>0$ 使得 $t\ge T_0$ 时 $\|\nabla v(t)\|_2\le R$。令 $w=u-v$，差方程中的非线性配对只有 $\langle(w\cdot\nabla)v,w\rangle$。此项绝对值不超过 $C_LR\|w\|_2\|\nabla w\|_2\le C_LR\|\nabla w\|_2^2$。因此对 $t\ge T_0$，与定理 11.3 相同地用动能和 Poincaré 得
+$$
+\|u(t)-v(t)\|_2
+\le e^{-(\nu-C_LR)(t-T_0)}\|u(T_0)-v(T_0)\|_2.
+$$
+给出的速率为 $\nu-C_LR=(\nu-C_L\Phi/\nu)/2>0$，并未先构造定常解，也不声称从零时刻就能用同一个收缩率。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 令 $w=U_f-U_g$，把非线性差写成 $(U_f\cdot\nabla)w+(w\cdot\nabla)U_g$。第一项在与 $w$ 配对时消失，第二项按第十章乘积界及 Poincaré 控制为 $C_L\|\nabla U_g\|_2\|\nabla w\|_2^2$。定理 11.2 给 $\|\nabla U_g\|_2\le\|g\|_2/\nu$，而外力差的配对不超过 $\|f-g\|_2\|w\|_2\le\|f-g\|_2\|\nabla w\|_2$。因此
+$$
+(\nu-C_L\|g\|_2/\nu)\|\nabla w\|_2^2
+\le\|f-g\|_2\|\nabla w\|_2 .
+$$
+若梯度范数非零，可约去它并除以正系数；梯度为零时结论显然。小量只用于吸收相对于参考解 $U_g$ 的那项，不需控制 $U_f$ 的涡量大小，此估计对定理 11.2 保证存在的任意 $U_f$ 都成立。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 剪切场始终形如 $(H(y,t),0)$，因此对流项 $H\partial_x(H,0)$ 为零；取压力为零。无黏时 $H=\sqrt2\sin(ky)$ 不变，黏性时 $H=\sqrt2 e^{-\nu k^2t}\sin(ky)$。归一化面积上这时初速度范数为 $1$，所以误差是 $1-e^{-\nu k^2t}$。由 $\lim_{a\downarrow0}(1-e^{-a})/a=1$，所求极限即 $k^2t$。因此固定光滑初值的线性黏度阶一般不能改成 $o(\nu)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 两份速度只有第一分量，依赖 $y$ 但不依赖 $x$，所以非线性的分布散度为零；惟一的可能非零张量项是 $(1,1)$ 分量，取它的 $x$ 导数就是零。无黏解不变；黏性解的第一分量在频率 $j\in\mathbb Z$ 为 $e^{-\nu j^2 t}\widehat h(j)$。按 Parseval，
+$$
+\sup_{0\le t\le T}\|u_\nu(t)-U(t)\|_2^2
+=\sum_j (1-e^{-\nu j^2 T})^2|\widehat h(j)|^2\to0.
+$$
+等号是因为每项随 $t$ 单调，极限用可和的 $|\widehat h(j)|^2$ 支配。反过来在单位球内，取依赖 $\nu$ 的 $h_\nu(y)=\sqrt2\sin(j_\nu y)$，其中 $j_\nu=\lceil\nu^{-1/2}\rceil$，就有 $\nu j_\nu^2\to1$，误差趋向 $1-e^{-T}>0$（$T>0$）。这不是对固定粗初值强收敛的反例，而是对一致速率的反例。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 所有空间导数都为零，两个速度等于各自初值加体力在时间的积分。误差向量为 $w_0+\int_0^t(f_\nu-f)(s)\,ds$；归一化空间范数等于该向量的长度。定理此时给出的正是三角不等式。若有固定单位向量 $e$，使 $w_0=\alpha e$、$(f_\nu-f)(s)=b(s)e$，其中 $\alpha\ge0$、$b\ge0$，则全程同向，界取等号。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** $DU$ 唯一可能非零的项是第 $1$ 行第 $2$ 列 $\cos y$。$S_U$ 的特征值为 $\pm\cos y/2$，所以 $L=1/2$；$\Delta U=-U$，归一化范数为 $1/\sqrt2$。代入定理，界是
+$$
+\|u_\nu(t)-U\|_2\le
+\frac{\nu}{\sqrt2}e^{t/2}\int_0^t e^{-s/2}\,ds
+=\sqrt2\,\nu(e^{t/2}-1).
+$$
+实际误差是 $(1-e^{-\nu t})/\sqrt2$，不超过 $\nu t/\sqrt2$；通用上界时间因子更大，因为它没有利用误差自身仍是剪切场、且恰好不受应变二次型作用。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 命题 12.1 的交叉测试仍合法，只是黏性相关项全为零；同力同初值使右端只剩 $-\int_0^t((w\cdot\nabla)U,w)_2ds$。故 $r(t)^2\le 2\int_0^t L(s)r(s)^2ds$。Grönwall 得几乎处处 $r=0$，再由弱连续性得到处处 $r=0$。这叫弱解对光滑解的唯一性：既没有证明每个粗初值都产生光滑解，也没有证明在光滑比较解不可用时、两个任意弱解也必须相同。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 取流函数 $\psi(x,y)=-B\cos y$，满足 $-\Delta\psi=-B\cos y$，且均值为零。因此 $u=(m_1+B\sin y,m_2)$。沿提升到平面的轨迹，$y(t)-y(0)=m_2t$。若 $m_2=0$，则 $x(t)-x(0)=(m_1+B\sin y(0))t$；若 $m_2\ne0$，则
+$$
+x(t)-x(0)= m_1t+\frac{B}{m_2}
+[\cos y(0)-\cos(y(0)+m_2t)].
+$$
+回到周期区域时对坐标取模。由于 $\sin y$ 的导数有界，这个特定速度的差直接由 $|B|d(x,x')$ 控制，不需要对数；一般有界涡量只保证定理 13.2 的较弱界。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 对任意 $\tau\ge0$，令 $x(t)=0$ 当 $0\le t\le\tau$，而 $t>\tau$ 时设
+$$
+x(t)=((1-\alpha)(t-\tau))^{1/(1-\alpha)}.
+$$
+右支直接求导得 $x^\alpha$。其在 $\tau$ 处右导数为零，故与左支光滑到一阶；恒零函数也是解。原因可从到达正距离所需时间看出：$\int_0^r s^{-\alpha}ds=r^{1-\alpha}/(1-\alpha)$ 有限。对数连续模的倒数在零点不可积，按定理 13.3 的比较无法从零分离。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 与定理相同，$r_\epsilon=r+\epsilon$ 且 $\rho$ 递增，给 $r_\epsilon'\le C H(t)\rho(r_\epsilon)$。令 $q_\epsilon=\log(D/r_\epsilon)$，于是 $q_\epsilon'\ge-CH(t)q_\epsilon$。因 $H$ 可积，乘绝对连续的积分因子 $\exp(C\int_0^t H(s)ds)$ 并积分，得 $q_\epsilon(t)\ge e^{-C\int_0^t H(s)ds}q_\epsilon(0)$。恢复距离后令 $\epsilon\downarrow0$，所需指数就是 $\exp(-C\int_0^t H(s)\,ds)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 取 $q=\log(D/r)$，方程化为 $q'=-cq$，故
+$$
+r(t)=D\left(\frac{r(0)}D\right)^{e^{-ct}}.
+$$
+它对所有正时刻保持在 $(0,D)$。若固定 $t>0$ 后把指数提高为 $\beta>e^{-ct}$，则此等号解与 $r(0)^\beta$ 的比趋向无穷（让 $r(0)\downarrow0$）。所以仅凭这条标量不等式不能改进指数；这不声称有界涡量的所有流都会达到标量最坏情形。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 因流保持面积，
+$$
+\int|h(t,x)|\,dx=\int |h_0(a)|\,da.
+$$
+给定在 $t=T$ 附近消失的光滑时空测试函数 $\varphi$，用同一换元 $x=X(t;a)$ 得
+$$
+\begin{aligned}
+\int_0^T\!\!\int h(\partial_t\varphi+u\cdot\nabla\varphi)\,dx\,dt
+&=\int h_0(a)\int_0^T \frac{d}{dt}\varphi(t,X(t;a))\,dt\,da\\
+&=-\int h_0(a)\varphi(0,a)\,da .
+\end{aligned}
+$$
+链式法则在每条轨迹上成立，而 $u$ 有界、$\varphi$ 导数有界、$h_0$ 可积，给出 Fubini 所需的支配。这是带初值的分布守恒方程，不要求 $h_0$ 有空间导数。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 记 $c=m_1+m_2$。设 $\omega(t,x,y)=-A\cos(x+y-ct)$，则流函数为 $-\tfrac A2\cos(x+y-ct)$，因为 $-\Delta$ 在波向量 $(1,1)$ 上乘 $2$。所以
+$$
+u(t,x,y)=m+\tfrac A2\sin(x+y-ct)(1,-1).
+$$
+沿粒子轨迹，两坐标之和的速度为 $c$，故相位 $x+y-ct$ 保持为 $a_1+a_2$，得到
+$$
+X_t(a)=a+tm+\tfrac{tA}{2}\sin(a_1+a_2)(1,-1)\pmod{2\pi}.
+$$
+其逆可先根据坐标和恢复 $a_1+a_2$，再减去两项位移；两坐标和不受最后一项的影响。Jacobi 矩阵是恒等矩阵加 $\tfrac{tA}{2}\cos(a_1+a_2)(1,-1)^{\mathsf T}(1,1)$，秩一增量的迹为零，故行列式为 $1$。相位守恒给涡量确为初值的拉回。任取 $m$ 都有同样的初始涡量，而常向量的旋度为零，因此平均漂流必须另给。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 对固定 $a,b$，两个核自变量差的长度至多为 $2\|Y_1-Y_2\|_\infty$。乘上全局梯度界再用 $\int|\omega_0|=\|\omega_0\|_1$，即得 Lipschitz 常数 $2\|DK_\epsilon\|_\infty\|\omega_0\|_1$。另一方面，流保持面积后
+$$
+|u_\epsilon(t,x)-m|
+\le H\int |K_\epsilon(x-X^\epsilon_t(b))|\,db
+=H\|K_\epsilon\|_1\le H\|K\|_1 .
+$$
+前一界足以对每份光滑近似用常微分方程存在定理，但其中的核梯度没有统一上界；后一界不用核梯度，故能一致控制近似流在时间上的位移。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 写统一逆连续模为 $d(a,b)\le h(d(X_j(a),X_j(b)))$，其中 $h(r)\to0$ 当 $r\to0$。若 $X(a)=X(b)$，令 $j\to\infty$ 即得 $a=b$。为证满射，对固定 $x$ 取 $a_j=X_j^{-1}(x)$，由紧致取极限点 $a$；一致收敛给 $X(a)=x$。紧致空间到 Hausdorff 空间的连续双射有连续逆。由一致收敛和连续测试函数的有界性，$\int g\circ X=\lim_j\int g\circ X_j=\int g$，故 $X$ 保持原有限测度。
+
+若只要求自同胚，在 $[0,1]$ 令 $F(x)=\max(0,(3x-1)/2)$，并取 $F_j(x)=(1-1/j)F(x)+x/j$。各 $F_j$ 连续严格递增，端点不变，均为自同胚；它们一致趋于 $F$，后者把 $[0,1/3]$ 压为一点。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 先分别用 $J$ 代替 $K_1,K_2$。对第一份误差，绝对值至多 $H\int|K_1-J|(x-X(b))\,db=H\|K_1-J\|_1$；第二份同理为 $H\|K_2-J\|_1$。剩下核相同，且两个自变量距离至多 $\delta$，故 $|\int[J(x-X(b))-J(x-Y(b))]\omega_0(b)\,db|\le\beta_J(\delta)\|\omega_0\|_1$。总界是
+$$
+H(\|K_1-J\|_1+\|K_2-J\|_1)+\beta_J(\delta)\|\omega_0\|_1.
+$$
+它与 $x$ 无关，不需要原核在每个点连续。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 直接求导得 $\omega=b\cos x-a\cos y$，于是
+$$
+u\cdot\nabla\omega=(a\sin y)(-b\sin x)+(b\sin x)(a\sin y)=0 .
+$$
+同时
+$$
+(u\cdot\nabla)u=ab(\sin x\cos y,\cos x\sin y)=-\nabla(ab\cos x\cos y).
+$$
+所以零均值压力为 $p=ab\cos x\cos y$，与动量式中的符号一致。也可核对 $-\Delta p=2ab\cos x\cos y$，等于 $\sum_{i,j}\partial_i\partial_j(u_i u_j)$ 的两项混合导数之和。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 取 $0<\varepsilon<1-\int_0^Tg$，并把尚未发生的扰动计入 $Z(t)=A(t)+\varepsilon+\int_t^Tg(s)\,ds$。有 $Z'\le c(t)\rho(A)\le c(t)\rho(Z)$，且 $Z$ 落在 $\rho$ 递增的区间内。对 $\log(D/Z)$ 积分得
+$$
+Z(t)\le D\left(\frac{A(0)+\varepsilon+\int_0^Tg}{D}\right)^{\exp[-\int_0^t c(s)\,ds]} .
+$$
+令 $\varepsilon\downarrow0$，左侧为 $A(t)+\int_t^Tg$。若初始预算 $A(0)+\int_0^Tg$ 为零，右侧也是零（幂指数严格为正），故 $A$ 恒为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 解为 $f(t,x)=f_0(x-tm)$，空间位置按周期理解。将 $x=a+tm$ 换入弱式，$\partial_t\phi+m\cdot\nabla\phi$ 成为 $\frac{d}{dt}\phi(t,a+tm)$，时间积分只剩 $-\phi(0,a)$，与初值项抵消。对两候选解之差磨平，交换子因 $u(t,x)-u(t,x-y)=m-m=0$ 而严格消失。平滑的差满足同一搬运式及零初值，沿直线求导得它为零；令平滑尺度趋零，原差也为零。这里无须估计一般交换子误差。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 令 $\delta_j=\sup_a d(X_j(a),X(a))$。对给定 $x$，把 $a=X_j^{-1}(x)$ 代入，有 $d(X(a),x)\le\delta_j$，所以 $d(X_j^{-1}(x),X^{-1}(x))$ 不超过 $X^{-1}$ 的连续模在 $\delta_j$ 处的值。因而逆也一致收敛，任何连续 $g$ 的两份搬运结果都一致靠近。任取连续 $g$ 逼近 $f$ 于 $L^p$，保面积给
+$$
+\|f\circ X_j^{-1}-f\circ X^{-1}\|_p
+\le 2\|f-g\|_p+\|g\circ X_j^{-1}-g\circ X^{-1}\|_p .
+$$
+先取 $j\to\infty$ 再改善逼近，得所求。若 $X$ 为恒等而 $X_j$ 在第一坐标平移 $1/j$，取 $f(x,y)=\mathbf1_{(0,\pi)}(x)$。两指示函数在宽度为 $1/j$ 的条带上相差 $1$，故本质上确界距离始终为 $1$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 在同一 $x$ 比较，可把核的主要差写为 $\int[K(x-X_t(b))-K(x-Y_t(b))]\omega_0(b)\,db$。先对 $x$ 积分并用 (15.2)，给 $CH\int\rho(d(X_t(b),Y_t(b)))\,db$；除以 $\mathsf A$ 后用凹性 Jensen，得到 $CH\rho(A(t))$。平均速度差给 $|m-n|$，另一份初值的差通过 $K$ 的 $L^1$ 范数给 $\|K\|_1\|\omega_0-\zeta_0\|_1/\mathsf A$，和为 $\delta$。此处没有观察点从 $X_t(a)$ 移到 $Y_t(a)$ 的误差，因为观察位置一开始就相同。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 取
+$$
+\omega^m(t,x)=\omega^0(t,x-tm),\quad u^m(t,x)=m+u^0(t,x-tm),\quad
+X^m_t(a)=X^0_t(a)+tm\pmod{2\pi}.
+$$
+平移和卷积交换，所以重建式成立，平移也不改变涡量范数且速度平均确为 $m$。给 $\omega^0$ 的弱式使用测试函数 $\psi(t,y)=\phi(t,y+tm)$；其时间导数多出 $m\cdot\nabla\phi$，还原变量 $x=y+tm$ 后正是 $\omega^m$ 的弱式，初值不变。对流求导得 $\dot X^m_t(a)=m+u^0(t,X^0_t(a))=u^m(t,X^m_t(a))$。流是面积保持同胚的复合，推论 15.3 的唯一性使它成为给定平均漂流的唯一解。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**习题 16.1 解。** 加权中心为原点，总涡强为 $4\pi$，相对距离为 $2$。于是角速度为 $4\pi/(2\pi\cdot 4)=1/2$，从 $d(0)=(2,0)$ 开始逆时针转。代回两个位置得
+$$
+ z_1(t)=(\cos(t/2),\sin(t/2)),\qquad z_2(t)=-z_1(t).
+$$
+要让每个有标号的涡同时回到自己的初始位置，相位变动必须是 $2\pi$ 的整数倍，故最小正周期为 $4\pi$；半周期处两者的位置对调而非复原。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**习题 16.2 解。** 总涡强为零，所以 $d=(2,0)$ 恒定。$K(d)=(0,1/(4\pi))$，两个涡的速度均为 $-2\pi K(d)=(0,-1/2)$，因此
+$$
+ z_1(t)=(1,-t/2),\qquad z_2(t)=(-1,-t/2).
+$$
+$P=2\pi(z_1-z_2)=(4\pi,0)$ 依然是有定义的守恒向量，却不能除以零总涡强来得到一个中心；两点的普通中点实际也在向下移动。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**习题 16.3 解。** 初始 $M=3$，故 $|z_i-z_j|^2\le 2(|z_i|^2+|z_j|^2)\le6$。初始三个距离都为 $\sqrt3$，当涡强都是 $1$ 时，$-2\pi H=\log(r_{12}r_{13}r_{23})$，故距离乘积始终为 $3\sqrt3$。任取其中一对，另外两个距离的乘积至多为 $6$；把总乘积除过去，得到所选距离至少是 $(3\sqrt3)/6=\sqrt3/2$。证明只用守恒量和不等式，不用实际跑轨道。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**习题 16.4 解。** 令 $\tilde z_i(t)=\lambda z_i(t/\lambda^2)$，其时间导数为 $\lambda^{-1}\dot z_i(t/\lambda^2)$；而 $K(\lambda x)=\lambda^{-1}K(x)$，故右端也缩为原值的 $\lambda^{-1}$ 倍。变换后
+$$
+ \tilde H=H-\frac{\log\lambda}{2\pi}\sum_{i<j}\Gamma_i\Gamma_j,\qquad
+ \tilde M=\lambda^2 M .
+$$
+位置放大两倍时，若初轨道有正周期，其最小正周期放大四倍。长度更远的同时，诱发速度也更低，因而不是只按长度倍数重标时间。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**习题 16.5 解。** 把 (16.3) 右边重新拆成有序项并移到链式法则的左边，得到
+$$
+ \sum_i\Gamma_i\,\nabla\varphi(z_i)\cdot
+ \left[\dot z_i-\sum_{j\ne i}\Gamma_j K(z_i-z_j)\right]=0 .
+$$
+固定时刻和目标位置 $z_i$，取光滑截断 $\eta$，使它在该点邻域等于一且支撑不含其余位置。对任意向量 $v$，令 $\varphi(x)=\eta(x)v\cdot(x-z_i)$。于是只有目标项留下，系数 $\Gamma_i\ne0$；随 $v$ 任取，方括号只能为零。每个位置、每个时刻都可如此检验，所以得到 (16.1)。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**习题 17.1 解。** 连续性方程给自诱发项 $\Gamma\iint K(x-y)\cdot\nabla\varphi(x)\,d\mu_t(x)d\mu_t(y)$。交换变量，会把核换成它的负值；将两种写法取平均，得
+$$
+ \frac{\Gamma}{2}\iint K(x-y)\cdot[\nabla\varphi(x)-\nabla\varphi(y)]\,d\mu_t(x)d\mu_t(y).
+$$
+有界紧支撑密度确保原式在对角线附近可积；而在平均后的写法里，被积函数绝对值至多是 $\sup\|D^2\varphi\|/(2\pi)$。利用 $\mu_t$ 的质量为一，自诱发总项至多为 $|\Gamma|\sup\|D^2\varphi\|/(4\pi)$，不依赖峰值密度。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**习题 17.2 解。** 外场速度差为 $a(t)J(x-z)$；与 $x-z$ 的内积为零。故定理的微分恒等式给 $\dot I_z=0$，不是仅有上界。同理，在中心矩恒等式里改用 $b$，外场项仍为零，故 $I_b$ 也恒定。外场是仿射场，质心恰满足 $\dot b=c(t)+a(t)Jb$，初始位置由密度的第一矩给定。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**习题 17.3 解。** 取 $r=\sqrt{\epsilon}$，由 (17.1) 得在整个时窗上，球外质量至多为 $e^{2LT}\epsilon$。但这不是支撑界。令 $z_0=0$、$F=0$，取归一化的非负光滑小隆起，中心在原点与 $2e_1$，半径都为 $\epsilon/4$。给第二个隆起质量 $\epsilon^2/16$，其余质量放在第一个。原点中心矩不超过
+$$
+ \frac{\epsilon^2}{16}+\frac{\epsilon^2}{16}(2+\epsilon/4)^2
+ \le\frac{1+(9/4)^2}{16}\epsilon^2
+ <\epsilon^2.
+$$
+远处隆起有正质量，却已经在初始时刻远超 $\sqrt{\epsilon}$。因此相同的矩条件只能控制远区的质量，不能把所有粒子关在对应的球内。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**习题 17.4 解。** 以 $s=r^2/\epsilon^2$ 作径向积分变量，$f_\epsilon(r)\,2\pi r\,dr=3(1-s)^2\,ds$。所以半径 $r\le\epsilon$ 内的质量为 $1-(1-r^2/\epsilon^2)^3$，在 $r=\epsilon$ 正好为一，其后恒为一。对径向分布，质心在原点，平方半径的平均为
+$$
+ \epsilon^2\int_0^1 3s(1-s)^2\,ds=\epsilon^2/4.
+$$
+因此例 17.3 的速度式给 $u_\theta(\epsilon)=\Gamma/(2\pi\epsilon)$；边界角速度为 $\Gamma/(2\pi\epsilon^2)$，中心矩却仍很小。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**习题 17.5 解。** 取半径 $\epsilon$ 的光滑非负单位质量径向隆起 $g_\epsilon$，其第一矩为零，二阶矩 $m_\epsilon\le\epsilon^2$。将它平移到题中各中心，再乘给定质量 $c_j$ 后相加。总质量为 $1+1-4-4+7=1$。二阶矩是 $\sum_j c_j(|x_j|^2+m_\epsilon)=8-8+m_\epsilon\to0$，因为平移产生的交叉项积分为零。可是可取一个固定光滑测试函数，在 $2e_1$ 附近恒为一，在其余四个中心附近恒为零。对充分小的 $\epsilon$，它读到的值恰是 $1$，而对原点的点质量读到 $0$。这说明符号抵消可以使二阶读数很小，却不意味着集中。
+
+</div>

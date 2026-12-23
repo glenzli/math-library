@@ -13,6 +13,11 @@
 5. [哪一个生命阶段最能改变长期倍率](05_stage_matrix_sensitivity_and_elasticity.md)
 6. [季节轮换与随机丰歉如何改变长期倍率](06_seasonal_products_and_random_growth.md)
 
+7. [拥挤怎样影响下一季：单种种群的饱和与交替](07_discrete_density_response_and_flip_thresholds.md)
+8. [只看地面会漏掉种子库：两阶段更新的全局平衡](08_plant_seed_bank_threshold_and_monotone_comparison.md)
+9. [植物与食草动物的闭轨和周期平均](09_plant_grazer_closed_orbits_and_period_averages.md)
+10. [资源受限时的共存阈值与衰减](10_limited_plant_growth_and_grazer_persistence.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -26,3 +31,5 @@
 3. 简单随机种群模型
 4. 空间扩散与生态平衡
 5. 模型识别与近期生态数学研究
+
+第七章比较单种植物离散增长的饱和与交替反馈；第八章用上下轨道证明带种子库的两阶段非线性全局平衡。

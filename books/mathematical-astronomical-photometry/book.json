@@ -59,6 +59,36 @@
       "title": "第九章　差分图消掉了恒星，怎样计算剩下的噪声"
     },
     {
+      "id": "broadband-atmospheric-extinction-and-curvature",
+      "file": "10_broadband_atmospheric_extinction_and_curvature.md",
+      "title": "第十章　宽带消光为什么不一定画成一条直线"
+    },
+    {
+      "id": "color-airmass-calibration-and-cycle-identifiability",
+      "file": "11_color_airmass_calibration_and_cycle_identifiability.md",
+      "title": "第十一章　云和消光都在变时，颜色标定还能量出什么"
+    },
+    {
+      "id": "finite-exposure-transit-integrals",
+      "file": "12_finite_exposure_transit_integrals.md",
+      "title": "第十二章　一张曝光记住了多少凌星的形状"
+    },
+    {
+      "id": "exposure-duration-and-transit-timing-information",
+      "file": "13_exposure_duration_and_transit_timing_information.md",
+      "title": "第十三章　读出噪声和快门拖尾之间，怎样选择计时的曝光长度"
+    },
+    {
+      "id": "limb-darkening-flux-and-interior-small-occultations",
+      "file": "14_limb_darkening_flux_and_interior_small_occultations.md",
+      "title": "第十四章　临边昏暗时，凌星深度不再只是面积"
+    },
+    {
+      "id": "limb-contact-boundary-layer-and-missing-brightness",
+      "file": "15_limb_contact_boundary_layer_and_missing_brightness.md",
+      "title": "第十五章　遮挡盘贴着星边时，减光可以不再按半径平方缩放"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

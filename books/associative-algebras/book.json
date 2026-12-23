@@ -84,6 +84,46 @@
       "title": "第十四章　可分元怎样逐项消掉 Hochschild 上同调"
     },
     {
+      "id": "truncated-cyclic-quivers-and-graded-jordan-chains",
+      "file": "15_truncated_cyclic_quivers_and_graded_jordan_chains.md",
+      "title": "第十五章　截断有向环与分次 Jordan 链"
+    },
+    {
+      "id": "periodic-syzygies-and-ext-on-truncated-cycles",
+      "file": "16_periodic_syzygies_and_ext_on_truncated_cycles.md",
+      "title": "第十六章　截断有向环的周期核与 Ext"
+    },
+    {
+      "id": "frobenius-pairings-nakayama-and-functional-change",
+      "file": "17_frobenius_pairings_nakayama_and_functional_change.md",
+      "title": "第十七章　代数乘法能否提供一张非退化的配对表"
+    },
+    {
+      "id": "truncated-skew-polynomial-and-exterior-frobenius-examples",
+      "file": "18_truncated_skew_polynomial_and_exterior_frobenius_examples.md",
+      "title": "第十八章　反交换的幂零变量怎样改变配对的对称性"
+    },
+    {
+      "id": "interval-ar-sequences-and-irreducibles",
+      "file": "19_interval_ar_sequences_and_irreducibles.md",
+      "title": "第十九章　区间表示的不可约态射与殆分裂序列"
+    },
+    {
+      "id": "type-a-mesh-and-radical-filtration",
+      "file": "20_type_a_mesh_and_radical_filtration.md",
+      "title": "第二十章　线形箭图的网格关系与根基层数"
+    },
+    {
+      "id": "monogenic-bimodule-resolution-and-hochschild-groups",
+      "file": "21_monogenic_bimodule_resolution_and_hochschild_groups.md",
+      "title": "第二十一章　单生成代数的周期双模分解"
+    },
+    {
+      "id": "truncated-polynomial-hochschild-ring-and-first-order-relations",
+      "file": "22_truncated_polynomial_hochschild_ring_and_first_order_relations.md",
+      "title": "第二十二章　截断多项式的 Hochschild 上同调环"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

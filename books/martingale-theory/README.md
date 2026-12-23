@@ -16,6 +16,17 @@
 8. [走得很宽却很少走：用条件方差重算越界](08_predictable_variance_and_freedman.md)
 9. [有界小跳的鞅中心极限定理](09_martingale_clt_for_small_increments.md)
 10. [混合正态极限、实现方差和内生反例](10_mixed_normal_limits_and_observed_variation.md)
+11. [允许偶尔跳得很大，还能不能得到正态](11_conditional_lindeberg_truncation.md)
+12. [不只看终点，整条累积曲线会怎样](12_martingale_functional_clt.md)
+13. [平方增量已经很小，途中还能突然偏得很远吗](13_dyadic_square_functions_and_good_lambda_upper.md)
+14. [路径一直没走远，还能偷偷攒下很大的平方波动吗](14_reverse_good_lambda_and_predictable_transforms.md)
+15. [把信息逐次擦掉，条件平均最终还记得什么](15_reverse_martingales_and_exchangeable_frequencies.md)
+16. [可交换的无限读数，何时能看成先抽比例再独立抽样](16_finite_alphabet_definetti_mixture.md)
+17. [方差预算还会变，怎样画一条随它走的警戒线](17_freedman_predictable_variance.md)
+18. [能不能用实际跳幅，给走过的路径配一根尺度](18_self_normalization_under_conditional_symmetry.md)
+
+19. [每步平均平方不大，大跳还能抬高终点的几阶矩吗](19_martingale_rosenthal_predictable_budget.md)
+20. [把实际踩过的步子平方，能不能反推出终点的尺度](20_optional_square_function_and_transform.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,4 +34,12 @@
 
 各章从所需先修与可检验的例子出发。
 
-第五章从鞅差得到可预测二次变差与平方等距，第六章用 Doob 最大不等式控制整段路径。第七章从条件指数矩推导可预测区间宽度的越界界；第八章再用实际的逐轮条件方差作预算，在稀有增量和单侧步长不对称时辨别该用哪条界。第九章用补偿特征函数建立有界小跳的鞅中心极限定理；第十章讨论开局可见的随机尺度、实现方差和内生反例。更一般的条件 Lindeberg 假设与整条过程的极限留给后续。
+第五章从鞅差得到可预测二次变差与平方等距，第六章用 Doob 最大不等式控制整段路径。第七章从条件指数矩推导可预测区间宽度的越界界；第八章再用实际的逐轮条件方差作预算，在稀有增量和单侧步长不对称时辨别该用哪条界。第九章用补偿特征函数建立有界小跳的鞅中心极限定理；第十章讨论开局可见的随机尺度、实现方差和内生反例。第十一章通过可预测预算与重新居中，将小跳极限推广到条件 Lindeberg 情形；第十二章用分段方差和 Freedman 界，把终点极限扩展为整条连续插值的极限。
+
+第十三章用二叉鞅的平方预算控制途中越界；第十四章证明反向比较和可预测变换的矩界。
+
+第十五章从逐步丢弃信息得到逆向条件均值与可交换经验频率；第十六章用有限无放回概率的极限给出有限字母上的 de Finetti 混合，并区分无限表示与有限标签对称。
+
+第十七章将固定预算 Freedman 界分层，得到任意时刻可用的随机方差警戒线；第十八章在条件对称下直接用实际平方和作高斯混合自归一化，并给出非对称失败与不连通置信集合。
+
+第十九章从 Taylor 余项推出一般有限实鞅的 Rosenthal 型高阶界，并分清随机可预测方差与单步跳幅；第二十章用实际平方函数与终点平方恒等式，在给定高阶矩范围内证明双向控制并推广可预测变换。

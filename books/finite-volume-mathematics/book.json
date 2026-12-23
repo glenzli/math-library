@@ -54,6 +54,46 @@
       "title": "第八章　用限斜率重构，让前缘少糊一点"
     },
     {
+      "id": "nonuniform-upwind-and-weighted-stability",
+      "file": "09_nonuniform_upwind_and_weighted_stability.md",
+      "title": "第九章　单元不等宽时，误差应该怎样加权"
+    },
+    {
+      "id": "ssp-runge-kutta-and-invariant-sets",
+      "file": "10_ssp_runge_kutta_and_invariant_sets.md",
+      "title": "第十章　怎样把单步稳定性带给高阶时间推进"
+    },
+    {
+      "id": "orthogonal-diffusion-fluxes-and-boundary-balance",
+      "title": "第十一章　扩散量也要在两格之间对上：正交网格的两点通量",
+      "file": "11_orthogonal_diffusion_fluxes_and_boundary_balance.md"
+    },
+    {
+      "id": "diffusive-time-steps-positivity-and-energy",
+      "title": "第十二章　扩散是守恒的，浓度却可能算成负的",
+      "file": "12_diffusive_time_steps_positivity_and_energy.md"
+    },
+    {
+      "id": "exponential-fitted-flux-and-upwind-limits",
+      "file": "13_exponential_fitted_flux_and_upwind_limits.md",
+      "title": "第十三章　一个格面上，为什么不能把平流和扩散各算一半"
+    },
+    {
+      "id": "gibbs-equilibrium-and-discrete-relative-entropy",
+      "file": "14_gibbs_equilibrium_and_discrete_relative_entropy.md",
+      "title": "第十四章　浓度未必变得均匀，怎样证明它走向正确平衡"
+    },
+    {
+      "id": "reversible-diffusion-path-bounds-and-bottlenecks",
+      "file": "15_reversible_diffusion_path_bounds_and_bottlenecks.md",
+      "title": "第十五章　不用对整张网格做特征分解，怎样估计平衡有多快到达"
+    },
+    {
+      "id": "sqrt-density-entropy-rates-and-implicit-decay",
+      "file": "16_sqrt_density_entropy_rates_and_implicit_decay.md",
+      "title": "第十六章　很多格子初始为空，熵下降还能不能给出统一的速度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

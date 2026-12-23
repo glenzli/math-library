@@ -524,3 +524,238 @@ $$
 **9.5** 对任一阶数 $|\beta|\le j$ 的偏导，乘积公式把 $\partial^\beta f_N$ 写成固定的包络导数乘振荡项的和；每次落在振荡项上的导数至多给一个 $N$ 因子，故 $\|\partial^\beta f_N\|_2\le C_j N^j$。因此 $N^{-j}f_N$ 的 $H^j$ 范数有统一上界。又由（9.1），$\|u_N\|_2\ge cN^{-j}$ 对充分大的 $N$ 成立，而 $\|Ru_N\|_{\mathrm{data}}\le C_K N^{-j-K}$ 对任意整数 $K\ge1$ 成立（在本题数据域 $I$ 上）。若有题设估计，固定任意 $\eta>0$，选 $K$ 使 $\eta(j+K)>j$，代入后右边衰减严格更快，不能界住 $cN^{-j}$。这证明了这类 Hölder 型误差界的失败，不是否定紧支撑先验下的唯一性。
 
 </div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 设 $u=z\cdot n_\theta$，在投影积分中换元得 $Rf_z(\theta,s)=Rf(\theta,s-u)$。进一步换元，因此新矩依次为 $M_0$、$M_1+uM_0$、$M_2+2uM_1+u^2M_0$。写 $p=(M_1(0),M_1(\pi/2))$，则 $M_1(\theta)=p\cdot n_\theta$。当实图的 $M_0\ne0$ 时取 $z=-p/M_0$，得到新的一阶矩恒为零。该平移唯一，因为一个向量在这两个坐标方向上的投影已决定它。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 记 $m_{ab}=\int x_1^a x_2^b f(x)dx$。由投影二阶矩的表达，$m_{20}=M_2(0)$、$m_{02}=M_2(\pi/2)$，而 $M_2(\pi/4)=(m_{20}+m_{02})/2+m_{11}$，故 $m_{11}=M_2(\pi/4)-(m_{20}+m_{02})/2$。在 $3\pi/4$ 时混合项变号，得到 $M_2(3\pi/4)=M_2(0)+M_2(\pi/2)-M_2(\pi/4)$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 令 $g(\theta,s)=\cos((m+2)\theta)\partial_s^m e^{-s^2}$。两种反转 $\theta\mapsto\theta+\pi$、$s\mapsto-s$ 都乘上 $(-1)^m$，故满足对径对称，各混合偏导也快速衰减。对每个 $j<m$，把 $m$ 次导数全移到 $s^j$ 上，边界项因高斯衰减消失，故 $M_j=0$。而 $j=m$ 时同样的分部积分给 $M_m=(-1)^m m!\sqrt\pi\cos((m+2)\theta)$。其角阶 $m+2$ 超过 $m$，不可能是 $m$ 次齐次多项式的圆周限制。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** $g$ 兼具距离偶性和 $\pi$ 角度周期，满足对径对称。由于两次分部积分，$M_0=M_1=0$；对 $j\ge2$ 得 $M_j=j(j-1)(A+B\cos2\theta)\int s^{j-2}e^{-s^2}ds$。奇数 $j$ 时系数为零；偶数 $j\ge2$ 的角阶 $0,\pm2$ 均允许。令 $q(x)=\pi^{-1/2}e^{-|x|^2}$，则直接作线积分得 $Rq=e^{-s^2}$。对
+$$
+f=(A+B)\partial_{x_1}^2 q+(A-B)\partial_{x_2}^2 q
+$$
+应用切片定理，其投影的 $s$-Fourier 变换等于 $-\sigma^2(A+B\cos2\theta)\widehat{Rq}(\theta,\sigma)$，也就是 $g$ 的变换。从一维 Fourier 唯一性得 $Rf=g$。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 从 $M_j(\theta+\pi)=(-1)^jM_j(\theta)$ 可知，非零角模的阶数必与 $j$ 同奇偶。又因为 $M_j$ 的角模不超过 $L$，当 $j\ge L$ 时，它们的绝对值都不超过 $j$，故恰落在齐次性允许的列表中。这就把剩余条件全并入对径对称和带宽假设。当 $L=0$ 时，每个圆柱 Schwartz 的偶函数 $g(s)$ 作为与角度无关的数据都可以实现；原图由定理唯一，并因其二维 Fourier 变换只依赖 $\rho$ 而具有圆对称性。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 由切片定理，唯一一张投影的正频率是 $e^{-\rho^2}$。在圆对称类中这已经给出每个圆上的全体频谱，命题 11.1 中也只有 $a_0$ 存在。分别对 $\xi_1,\xi_2$ 作高斯逆变换得 $f(x)=(4\pi)^{-1}e^{-|x|^2/4}$。常数亦可用 $\int_{\mathbb R^2} f=1=\widehat f(0)$ 核对。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 写 $A(\rho)=\rho^2 e^{-\rho^2}$。$N=1$ 的样本在 $0,\pi$，角因子都为 $1$，所以 $F_1=A$。$N=2$ 时 $2\equiv-2\pmod4$，原来 $2,-2$ 模的系数各为 $A/2$，混叠到代表 $-2$ 后变成 $A$，故 $F_2=Ae^{-2i\theta}$。它在格点上与 $A\cos2\theta$ 相等，但在 $\theta=\pi/4$ 给 $-iA$ 而不是真值 $0$。$N=3$ 时两个模式都包含在集合中且无混叠，故 $F_3=A\cos2\theta$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 角阶 $2N$ 在网格上等同常数，故 $F_N=A(\rho)$。设 $Q^2=(2\pi)^{-1}\int |A(\rho)|^2\,\rho\,d\rho>0$。角 Parseval 和平面 Plancherel 给 $\|f_N-f\|_2=\sqrt2\,Q$，因为误差恰有两项互相正交的角模；而 $D_\gamma(f)=(2N)^\gamma Q$。所以比值为 $\sqrt2\,(2N)^{-\gamma}$。除以 $(2N)^\gamma Q$ 使半范数为 $1$，仍有该量级的误差。取 $N\to\infty$ 即排除任何统一的更快代数阶。这些频谱在原点邻域恒为零且光滑紧支撑，故逆变换确是 Schwartz 图像。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 仍取上题的 $A,Q$，写 $H_M=\sum_{\ell=1}^M1/\ell$，令
+$$
+\widehat f^{(M)}(\rho n_\theta)=
+ \frac{A(\rho)}{\sqrt{H_M}}\sum_{\ell=1}^M \frac{e^{i2N\ell\theta}}{\ell}.
+$$
+每幅图是 Schwartz，且 $D_{1/2}(f^{(M)})^2=(Q^2/H_M)\sum_{\ell=1}^M(2N\ell)/\ell^2=2NQ^2$。另一边 $\|f^{(M)}\|_2^2=(Q^2/H_M)\sum_{\ell=1}^M1/\ell^2$ 有界。所有角模的离散代表都是 $0$，故插值频谱为 $A\sqrt{H_M}$，其平面逆变换范数为 $Q\sqrt{H_M}\to\infty$。所以把定理中的 $\gamma>1/2$ 换成 $\gamma=1/2$，统一估计不能成立。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 取非零实偶、光滑的 $\widehat e_0$，支撑在 $B-\epsilon<|\sigma|<B$ 内。其逆变换给实 Schwartz 噪声。对 $N=1$ 使用命题的平方范数恒等式，积分支撑上 $\rho\ge B-\epsilon$，由一维 Plancherel 得平方范数至少为 $(B-\epsilon)\|e_0\|_2^2/2$。因 $\delta_1^2=\pi\|e_0\|_2^2$，结论成立。令 $\epsilon\downarrow0$，说明带限噪声算子的范数恰是 $\sqrt{B/(2\pi)}$，不能统一换成更小常数。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 第一条相位是 $e^{-2\pi i(2h_1)}=e^{-2\pi i/4}$，故 $2h_1\equiv1/4\pmod1$，得 $h_1=1/8$ 或 $5/8$。第二条给 $h_2=1/3$（模一）。所以共有 $(1/8,1/3)$ 和 $(5/8,1/3)$ 两个答案，差半个横向周期。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 新相位固定 $h_1+h_2$ 模一，因 $h_2=1/3$，它选出 $h_1=1/8$。从生成群看，$(1,1)-(0,1)=(1,0)$，加上原来的 $(0,1)$ 已生成 $\mathbb Z^2$。因此新频率不仅增加了一条检查，还打破了原先的半周期别名。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 零相位条件是 $2v_1\in\mathbb Z$ 与 $v_1+3v_2\in\mathbb Z$。模一可作 $v_1=0,1/2$ 两选；每一选的 $v_2=(j-v_1)/3$（模一），$j=0,1,2$，共六点。两个频率实线性独立，任取正的权重，$H$ 正定，故每个峰的 Hessian 都负定。局部尖峰与精确的六个全局等价对齐并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** $-\cos(2\pi(x-h))=\cos(2\pi(x-h-1/2))$，所以负增益与额外半周期位移不可区分。代进交叉系数时，除以模只会消掉 $|a|$，若 $a<0$ 仍留下一个 $-1$，相位多转半圈。要直接把相位解释成位移指数，就须规定增益为正或另行校正增益符号。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 频率 $(1,0)$ 给 $H$ 的第一对角项一，$(0,2)$ 给第二项 $(1/4)\cdot4=1$，所以 $H=I_2$、最小特征值一。加权误差和为 $0.01+(1/4)0.04=0.02$，代入 (12.2) 得 $\|v\|_2\le\sqrt{0.02/2}=0.1$ 个周期。这里说的是到选定真峰的距离；纵向加 $1/2$ 仍不改两个相位，所以理想模型里的两个全局等价位置并没有被消除。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 在四个非零点，$\mathbf f=1$，中心点为零；常数列处处为一。这两列在每一对相反点上的值相同，而梯度两列分别由 $(2,-2,0,0,0)$ 与 $(0,0,2,-2,0)$ 给出，和两亮度列均正交。故 $QG=G$，$S=G^{\mathsf T}G=8I_2$。位移两分量方差均为 $\sigma^2/8$，协方差为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** $G$ 的第一列全一、第二列全零。偏置未知时 $\mathbf1\in\operatorname{ran}B$，所以 $QG=0$，线性位移的两个分量均不可辨。若增益和偏置都已知，则不用扣亮度列，第一列非零，横向可辨、竖直仍无信息。真实模型也是 $a f(x-h)+b=a x_1+(b-a h_1)$，只要增益固定且偏置不限制，改变 $h_1$ 并补上相应偏置便能保持所有读数不变。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 局部的第一梯度列为 $c\mathbf f$，已经落在增益列的张成空间内；第二列为零，故去掉增益后的梯度矩阵没有位移信息。原式为 $a e^{c(x_1-h_1)}=(a e^{-c h_1})e^{c x_1}$，只出现增益和横向位移的一个乘积。任取另一个近邻 $h_1'$，把增益改成 $a'=a e^{c(h_1'-h_1)}>0$，所得读数逐点相同。偏置已知不能解决这种增益歧义。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 每一对相反点仍同权，梯度在对点处反号，故仍与亮度列 $W$-正交。横向列的加权平方和为 $1\cdot2^2+1\cdot2^2=8$，竖向为 $2\cdot2^2+2\cdot2^2=16$；两列无交叉，故 $S=\operatorname{diag}(8,16)$、最小特征值八。在 $\operatorname{Cov}\xi=\sigma^2W^{-1}$ 的设定里，位移协方差为 $\operatorname{diag}(\sigma^2/8,\sigma^2/16)$。如果只是数学上重加权而噪声本身并非这种协方差，不能套用同一个方差式。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 精确展开
+$$
+y(x)-f(x)=(a-1)|x|^2-2a\,x\cdot h+(b+a|h|^2).
+$$
+这里 $G$ 的各行是 $2x^{\mathsf T}$，所以恰是设计 $-G u+c\mathbf f+b'\mathbf1$，其参数为 $u=ah,c=a-1,b'=b+a|h|^2$。由练习 13.1 的正交性、$S>0$ 以及两亮度列独立，设计满秩，故精确拟合只能给这组参数。于是先取 $a=1+c>0$，再以 $h=u/(1+c)$ 恢复真正的位移。只有在这个二次图案中，二阶项恰是常数，可完全并入偏置；一般图案不能默认做同一精确校正。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 由 $\widehat f=f$ 并在极坐标积分，$\|f\|_2^2=\int_{\mathbb R^2}e^{-2\pi|x|^2}dx=1/2$，所以
+$$
+M_f(\rho,\varphi)=\sqrt2\,e^\rho e^{-\pi e^{2\rho}} .
+$$
+它只依赖半径，故旋转不改变读数。按式（14.4），$M_g(\rho,\varphi)=M_f(\rho+\ln s,\varphi)$；这个非零的全域 $L^2$ 函数没有非零径向周期，故唯一确定 $s$。平移的 Fourier 相位已经取模去除，正亮度又被能量归一化除掉，它们不能从 $M_g$ 中恢复。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 候选角必须使 $e^{im\theta}=1$ 对每个活跃 $m$ 成立；负频率只给共轭的相同约束。因 $\gcd(6,10,14)=2$，只有 $0,\pi$ 满足。若频率变成 $4,8$，则最大公约数为 $4$，角群为 $0,\pi/2,\pi,3\pi/2$。用最高活跃角频率直接作除数一般会给多余的假候选。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 由 $f\in L^1$，$\widehat f$ 在原点连续，且 $\widehat f(0)=\int f\ne0$。故存在 $c,r_0>0$，使 $|\widehat f(\xi)|\ge c$ 对 $|\xi|<r_0$ 成立。则在 $\rho<\ln r_0$、任意角的无限条带上，不加权幅度至少是 $c$，平方积分发散。对一般权 $e^{\alpha\rho}$，用 $r=e^\rho$ 换元，平方范数为
+$$
+\int_0^{2\pi}\int_0^\infty|\widehat f(r e_\varphi)|^2\, r^{2\alpha-1}\,dr\,d\varphi .
+$$
+二维的面积权是 $r$，要求所有频谱均保持原积分，便要两权在每个半径区间都相同；可用任意小环带上的非零光滑径向频谱检验。故 $2\alpha-1=1$，唯一 $\alpha=1$。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 记 $u=e^\rho|\widehat g(e^\rho e_\varphi)|$、$v=e^\rho|\widehat{g+n}(e^\rho e_\varphi)|$。逐频率有 $||\widehat{g+n}|-|\widehat g||\le|\widehat n|$，由极坐标换元及 Plancherel 得 $\|v-u\|_2\le\|n\|_2$。且 $\|u\|_2=\|g\|_2$、$\|v\|_2>0$。用反三角不等式，
+$$
+\left\|\frac v{\|v\|_2}-\frac u{\|u\|_2}\right\|_2
+\le\left|1-\frac{\|v\|_2}{\|u\|_2}\right|+\frac{\|v-u\|_2}{\|u\|_2}
+\le\frac{2\|n\|_2}{\|g\|_2}.
+$$
+这就是所求。若 $\|n\|_2<\gamma_r\|g\|_2/4$，则幅度误差小于 $\gamma_r/2$，故命题 14.3 将全部最大相关点限制在所需的 $r$ 邻域；角的精度相对于真对称群计算。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 选一个非零非负函数 $\psi\in C_c^\infty((0,1))$，置 $B(\rho)=\psi(\rho)+\psi(\rho-2)$。规定频谱在 $\xi\ne0$ 为 $|\xi|^{-1}B(\ln|\xi|)$，原点为零。它实值偶对称、光滑且有紧支撑，支撑离原点正远；故逆 Fourier 变换 $f$ 为实值 Schwartz 函数，非零且在 $L^1\cap L^2$。它的单位圆柱幅度正比于 $B(\rho)$（与角无关）。由定理 14.2，整个读数没有非零径向对称；但 $0<\rho<1$ 时 $B(\rho+2)=\psi(\rho)=B(\rho)$，故仅观测该条带，两种候选完全一致。这个例子不是采样网格造成的，而是裁去频率范围本身造成的。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 两圆盘面积相等，且 $|f|^2$ 在两个盘上取 $1,4$，故
+$$
+m_f=\frac{p_1+4p_2}{5}=(2/5,0).
+$$
+旋转 $\pi/2$ 后为 $(0,2/5)$，放大两倍为 $(0,4/5)$。由式（15.2），$b=(4,5)-(0,4/5)=(4,21/5)$。若用灰度本身而不是能量平方做权，原点会选在另一个位置；本章的前后图像都需使用同一个质心定义。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** $f=\partial_{x_1}e^{-\pi |x|^2}$ 随 $x\mapsto-x$ 变号，所以 $|f|^2$ 偶对称且矩有限，$m_f=0$。由 Fourier 微分公式，$\widehat f(\xi)=2\pi i \xi_1 e^{-\pi|\xi|^2}$，也随 $\xi\mapsto-\xi$ 变号。因此 $U_{0,\pi}G_f=-G_f$，但取模后 $U_{0,\pi}M_f=M_f$。在正亮度增益下，变号后的复图像和原图不同，足以区别这两个候选。若允许运用亮度乘数 $-1$，则对空间图像先转半周得到 $-f$，再乘 $-1$ 又恢复 $f$；两个操作因子合并后造成确切歧义，所以第十五章将增益限制为正数有实质意义。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 复系数在纯角平移下也逐频率乘 $e^{-im\theta}$。因此同时需要 $e^{2i\theta}=e^{3i\theta}=e^{6i\theta}=1$。由于 $\gcd(2,3,6)=1$（甚至用 $3-2=1$ 即可），得 $e^{i\theta}=1$，稳定子只有恒等。若丢掉相位，实图像的幅度对称性仍至少包括 $\pi$，所以仅凭幅度无法达到相同的唯一方向。此处不必声称幅度只有这一种额外对称；模长有时还会引入更多。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 对整数频率，$e^{-2\pi i k\cdot\xi}=1$ 对任意 $k\in\mathbb Z^2$ 成立，所以这种整数平移不能被整数格频率区分。已知两个单位坐标方向均可测，则任意不可分辨的差 $k$ 的两个坐标必须分别为整数。参考频谱在 $(1,0)$ 处非零且连续，故对足够大的整数 $N$，在
+$$
+\xi_*=(1+\sqrt2/N,\sqrt3/N)
+$$
+处也非零。若该点也给相同相位，则 $k_1\sqrt2+k_2\sqrt3$ 是整数（乘 $N$ 并减去 $Nk_1$）。若两系数均非零，平方会使有理数等于一个有理部分加非零的 $\sqrt6$ 项，不可能；若一个系数为零，另一个有非零整数倍的 $\sqrt2$ 或 $\sqrt3$ 也不能为整数。故两坐标全零。这个结论用于无噪声的精确相位；仅证明唯一性，并不保证一点的测量误差能对无界位移给出统一辨认度。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 由式（15.2），
+$$
+|\widetilde b-b|
+\le |\widetilde m_g-m_g|+s|\widetilde m_f-m_f|,
+$$
+因为旋转保持长度。若各幅图有已知半径和范数，可分别对这两项使用式（15.3）。
+
+不受半径限制时，取一幅能量为一、质心在零的单位圆斑 $u$，另加一个幅度一、面积 $k^{-2}$ 的圆斑 $n_k$，圆心在 $(k^2,0)$，$k\ge2$，两者不交。则 $\|n_k\|_2=1/k\to0$，新总能量为 $1+k^{-2}$；质心却是 $(1,0)/(1+k^{-2})$，并不趋向零。远斑能量与其距离相乘仍为一，这正是仅控制无权 $L^2$ 误差所遗漏的量。
+
+</div>

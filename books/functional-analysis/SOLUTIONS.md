@@ -1344,3 +1344,517 @@ $$
 **练习 16.5 解。** $K_1,K_2$ 互为在 $K$ 中的补集，且各自在 $K$ 中闭，因而都在 $K$ 中开。这保证分段常数 $e$ 连续。$e^2=e$ 且 $\overline e=e$，故 $E=e(A)$ 满足 $E^2=E=E^*$。每个 $x$ 分解为 $Ex+(I-E)x$，前项属于 $\operatorname{ran}E$，后项属于 $\ker E$；由自伴性，$\langle Eu,v\rangle=\langle u,Ev\rangle=0$ 对 $v\in\ker E$ 成立。所以 $E$ 是正交投影。由定理 16.4 的等距性，$\|e(A)\|=\|e\|_K=1$、$\|I-e(A)\|=\|1-e\|_K=1$，所以它既非零也非恒等。最后，$e$ 和恒等函数 $t\mapsto t$ 在点态乘法中交换，故 $E$ 与 $A$ 交换。
 
 </div>
+
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 令 $y\in D(A^*)$，取标准基向量 $e_n$ 作测试，得到 $(A^*y)_n=ny_n$。故 $y$ 必须在题设的最大对角域内；反之若 $(ny_n)\in\ell^2$，用 Cauchy–Schwarz 在伴随定义中即可得到表示。因此 $A^*=A$。$u_n=n^{-s}$ 属于该域恰在 $\sum n^{2-2s}<\infty$，即 $s>3/2$。逆算子逐项乘 $1/(n-i)$，范数是 $\sup_{n\ge1}|n-i|^{-1}=1/\sqrt2$，在第一基向量上取到。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 对任意 $u\in D(A)$，截到第 $N$ 项的 $u^{(N)}$ 与 $Au^{(N)}$ 分别在平方和中趋于 $u,Au$，故最大对角图的每个点都在限制图的闭包内。反过来，若有限支撑序列在图中趋于 $(u,w)$，则每个坐标的极限给 $w_n=nu_n$，所以 $u\in D(A)$、$w=Au$。如 $u_n=n^{-2}$ 就在最大域但不在 $c_{00}$，故限制图不闭。闭图像定理要求算子定义在一个 Banach 空间上并有闭图；在原 $\ell^2$ 口径，限制图不闭且 $c_{00}$ 不完备，最大闭算子也不定义在全部 $\ell^2$ 上。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 在 $H^1$ 内解 $-iv'=\pm iv$。对正号给 $v'=-v$，故 $\ker(A^*-iI)=\operatorname{span}\{e^{-x}\}$；对负号给 $v'=v$，故 $\ker(A^*+iI)=\operatorname{span}\{e^{x}\}$。由（17.1）它们分别是 $\operatorname{ran}(A+iI)$、$\operatorname{ran}(A-iI)$ 的正交补。原算子闭且对称，平方范数下界使这两个值域闭（同定理 17.2 的闭值域论证），故各有余维一。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 紧支撑光滑测试仍给伴随向量在 $H^1$，其作用是 $-iv'$。对一般 $u$ 积分分部，边界项是 $-i u(0)(e^{i\theta}\overline{v(1)}-\overline{v(0)})$。测试函数的 $u(0)$ 可任取，所以它恒消失当且仅当 $v(1)=e^{i\theta}v(0)$，恰与原定义域相同。解 $-iu'=\lambda u$ 得 $u(x)=u(0)e^{i\lambda x}$，端点关系给 $\lambda=\theta+2\pi k$、$k\in\mathbb Z$。相应向量 $e^{i(\theta+2\pi k)x}$ 是标准 Fourier 基乘一个模为一的函数，故为完备正交基。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 若 $\delta=\inf_n|a_n-z|>0$，给定 $f\in\ell^2$，逐项解 $u_n=f_n/(a_n-z)$。它是 $L^2$ 意义下的平方可和序列，且 $|a_n/(a_n-z)|\le1+|z|/\delta$ 保证 $u$ 在算子域；逆有界且唯一。若 $\delta=0$，要么某个 $a_n=z$ 直接给非零核，要么找标准基向量序列使 $\|(A-zI)e_n\|\to0$，与有界逆的下界矛盾。故谱是序列值的闭包。若实聚点 $z$ 不等于任一 $a_n$，逐项本征方程只容许零向量，例如 $a_n=1/n$ 时的 $z=0$。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 型范数平方是 $\sum(1+n)|u_n|^2$，逐项乘 $\sqrt{1+n}$ 把该空间等距送到全部 $\ell^2$，故完备。由（18.1）取各基向量作测试，表示向量的第 $n$ 项必须为 $nu_n$；反过来若这一序列平方可和，Cauchy–Schwarz 给所需表示。故 $D(A)=\{u:\sum n^2|u_n|^2<\infty\}$、$(Au)_n=nu_n$、$(Rf)_n=f_n/(n+1)$。取 $u_n=n^{-5/4}$，则型域所需的级数为 $\sum n^{-3/2}$，而算子域需要发散的 $\sum n^{-1/2}$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 对移位型 $q_c=q+c\langle\cdot,\cdot\rangle_H$ 应用定理，得非负自伴 $B$。令 $A=B-cI$，则自伴、下界为 $-c$，且在同一算子域满足原型的表示。若 $\beta>c$，内积 $q(u,v)+\beta\langle u,v\rangle_H=q_c(u,v)+(\beta-c)\langle u,v\rangle_H$ 与已知闭型内积等价，因此值 $u=(A+\beta I)^{-1}f$ 由
+$$
+q(u,v)+\beta\langle u,v\rangle_H=\langle f,v\rangle_H\quad(v\in V)
+$$
+唯一确定。取 $v=u$，下界给 $(\beta-c)\|u\|_H^2\le\|f\|_H\|u\|_H$，故预解范数至多 $1/(\beta-c)$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 两者的内部方程都是 $-u''+u=1$。Dirichlet 条件下取 $u(x)=1-\cosh(x-1/2)/\cosh(1/2)$，直接代入满足方程与两端零值；由定理 18.1 的唯一性就是结果。Neumann 条件下 $u\equiv1$ 满足方程与两端零导数，也由同一定理唯一。内部同一个方程允许加上齐次解，而不同的型域确定不同的端点要求，因此消去的是不同的齐次自由度。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** $b\ge0$ 给非负性；两端迹由第十七章的 $|u(x)|\le\|u\|_2+\|u'\|_2$ 控制。新型范数在 $H^1$ 范数之上，又被其常数倍控制，故完备。用内部测试函数见 $Au=-u''$、$u\in H^2$。积分分部后附加边界项为
+$$
+(u'(1)+bu(1))\bar v(1)+(-u'(0)+bu(0))\bar v(0).
+$$
+$v\in H^1$ 的两个迹可独立取值，所以要求 $u'(0)=bu(0)$ 且 $u'(1)=-bu(1)$。反过来任何满足这两式的 $H^2$ 函数使边界项消失，故属于算子域。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 定理给 $R:H\to V$ 有界，和紧包含 $V\hookrightarrow H$ 复合后在 $H$ 上为紧算子。它自伴非负且 $\ker R=\{0\}$，故第十三章给一组完备的正交特征向量，对应特征值 $\mu_j>0$；在无限维时这些值按重数计趋于零。对每个 $R e_j=\mu_j e_j$，有 $e_j=R(e_j/\mu_j)\in D(A)$，所以 $Ae_j=(\mu_j^{-1}-1)e_j$。反之 $Ae=\lambda e$ 时 $R e=(\lambda+1)^{-1}e$，故没有额外的特征值；完备性来自 $R$ 的特征基已张成 $H$。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解答 19.1。** 对连续 $f$，$\langle f(A)x,x\rangle$ 是四个对角值按 $|x_j|^2$ 加权的和，$\langle f(A)x,y\rangle$ 则按 $x_j\bar y_j$ 加权。合并两个零坐标得
+$$
+\mu_x=\delta_{-2}+5\delta_0+9\delta_3,\qquad
+\mu_{x,y}=2\delta_{-2}+3\delta_0-3\delta_3.
+$$
+$(-1,3]$ 含 $0$ 与 $3$ 而不含 $-2$，所以 $E((-1,3])x=(0,2,i,3)$。这里两个零坐标的贡献一起落在同一个谱点，单点质量并不代表该谱空间只有一维。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解答 19.2。** $E([1/3,2/3])$ 乘以该区间的指标，故
+$$
+\|E([1/3,2/3])x\|^2
+=\int_{1/3}^{2/3}(1+t)^2dt
+=\left[t+t^2+\frac{t^3}{3}\right]_{1/3}^{2/3}
+=\frac{61}{81}.
+$$
+另外两区间不交，它们的投影和是中区投影的正交补。因此第二个平方范数是 $\|x\|^2-61/81=7/3-61/81=128/81$，不是把两个向量的长度直接相加。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解答 19.3。** 因 $B\subseteq B_n$，有 $E(B_n)-E(B)=E(B_n\setminus B)$。后一个集合列递减到空集，各 $\mu_x$ 有限，故
+$$
+\|(E(B_n)-E(B))x\|^2=\mu_x(B_n\setminus B)\longrightarrow0.
+$$
+这给出强收敛。在 $L^2([0,1])$ 的 $M_t$ 模型中，取 $B_n=(0,1/n)$，则 $B=\varnothing$，但每个 $B_n$ 有正测度，故其投影非零、算子范数为 $1$。对每个固定向量质量趋零，与能按 $n$ 选择不同单位向量取到范数，并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解答 19.4。** 令 $B=\{|t-s|\ge\delta\}$。由 (19.5)，
+$$
+\|(A-sI)x\|^2
+=\int |t-s|^2\,d\mu_x
+\ge\delta^2\mu_x(B)=\delta^2\|E(B)x\|^2.
+$$
+取平方根即得。若 $H=\mathbb C$ 且 $A=(s+\delta)I$，则整个谱恰落在 $B$ 的阈值上，$E(B)=I$，而 $\|(A-sI)x\|=\delta\|x\|$。非零 $x$ 达到等号，所以对全部算子不能统一降低常数 $\delta^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解答 19.5。** 令 $B=K\cap(\lambda-\varepsilon,\lambda+\varepsilon)$，取连续函数 $f(t)=\max(0,1-|t-\lambda|/\varepsilon)$。它在 $K\setminus B$ 为零，在 $\lambda$ 为一。若 $E(B)=0$，由 (19.5) 每个 $x$ 均有 $f(A)x=0$，但连续演算的等距性说 $\|f(A)\|=\|f\|_K=1$，矛盾。故可在 $E(B)$ 的值域取单位向量 $x_\varepsilon$；其谱质量集中于 $B$，于是 $\|(A-\lambda I)x_\varepsilon\|^2=\int |t-\lambda|^2\,d\mu_{x_\varepsilon}\le\varepsilon^2$。这只用了每个邻域都有谱质量，没有要求单点 $\{\lambda\}$ 的投影非零；例如 $M_t$ 没有这样的单点特征向量。
+
+</div>
+
+[返回第十九章习题](19_spectral_measures_and_bounded_borel_calculus.md#习题)
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解答 20.1。** 在乘法模型，$\mu_x(B)=\int_B|x(t)|^2dt$，所以 $\mu_x$ 就是 Lebesgue 测度限制在 $[0,1/2]$。$f(A)x=f\mathbf1_{[0,1/2]}$；连续函数在这一测度的 $L^2$ 中稠密，故 $H_x$ 是所有支撑在 $[0,1/2]$ 内（按几乎处处理解）的函数。取另一个向量 $y=\mathbf1_{(1/2,1]}$，同理生成支撑在另一半的空间。这两个空间彼此正交，分解任意函数成两半相加就得到整个 $L^2([0,1])$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解答 20.2。** $f(A)1=f$，而连续函数在 $L^2(\mu)$ 中稠密，所以 $1$ 循环。$T_g=M_g$：在质量 $1/3$ 的原子上取值 $2$，在其余部分取值单位圆。$2$ 的每个小邻域因原子而有正质量；单位圆每点的任一邻域的逆像包含正长度的弧参数区间，因而也有正质量。反之，离开紧集 $\{2\}\cup\mathbb T$ 就有一个邻域的逆像为空。故
+$$
+\|T_g\|=2,\qquad \sigma(T_g)=\{2\}\cup\mathbb T.
+$$
+乘法的特征向量只能支撑在对应的水平集上；对单位圆上每个值，水平集至多有限个参数点、Lebesgue 测度为零。只有 $\lambda=2$ 持有原子，是唯一的特征值，对应原子方向。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解答 20.3。** 由 (20.3)，$f_\beta$ 属于 $A^{-1}$ 的定义域恰在
+$$
+\int_0^1 t^{2\beta-2}\,dt<\infty,
+$$
+也就是 $2\beta-2>-1$，即 $\beta>1/2$。此条件当然已保证 $f_\beta\in L^2$；等号时仍是对数发散。取 $u_n=\mathbf1_{[1/n,1]}$，它除以 $t$ 后仍平方可积，所以在 $\operatorname{ran}A$。但 $\|u_n-1\|_2^2=1/n\to0$，而 $1/t$ 在 $(0,1)$ 上不平方可积，故 $1$ 不在 $\operatorname{ran}A$。这里的逆有稠密定义域，但该定义域并不闭。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解答 20.4。** $\mu(\{0\})=0$，而每个 $0$ 的邻域都包含某个 $1/n$ 并有正质量；对坐标乘法用 (20.2) 得 $0\in\sigma(A)$。直接地，单位向量 $2^{n/2}\mathbf1_{\{1/n\}}$ 被 $A$ 乘以 $1/n$，也见到 $A$ 不可能有有界逆。但 $t f(t)=0$ 几乎处处迫使 $f$ 支撑在零质量的 $\{0\}$，所以 $0$ 不是特征值。$T_g=M_g$ 只看见原子上的 $(-1)^n$，两个符号都有正质量，故谱为 $\{-1,1\}$。改动 $g(0)$ 不改动任何等价类上的乘法，不会把 $17$ 带进谱。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解答 20.5。** 对非零 $x=(u,v)$，令 $y=(-\bar v,\bar u)$。它仍在同一个 $L^2$ 直和，且 $\|y\|=\|x\|>0$。对任意连续 $f$，
+$$
+\langle (fu,fv),y\rangle
+=\int_0^1\bigl(-fuv+fvu\bigr)\,dt=0.
+$$
+因而 $y$ 垂直于 $x$ 生成的循环子空间，该子空间不可能等于整个空间。零向量当然不循环。另一方面，$(1,0)$ 与 $(0,1)$ 各自循环生成一个标准分量，因为连续函数在各自的 $L^2([0,1])$ 中稠密。这里的障碍是同一段谱有两个独立分量，不是谱集里缺了点。
+
+</div>
+
+[返回第二十章习题](20_cyclic_spectral_representation_and_unbounded_multipliers.md#习题)
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 各坐标的相位模为一，故给出酉群。对任意 $x\in\ell^2$，平方和中的每一项 $|(e^{ita_n}-1)x_n|^2$ 趋于零，并由 $4|x_n|^2$ 支配，所以强连续。若 $(a_nx_n)\in\ell^2$，由 $|(e^{ita_n}-1)/t|\le |a_n|$ 及平方和支配收敛，差商趋于 $(ia_nx_n)$。反过来差商若强收敛，每个坐标的极限都是 $ia_nx_n$，故必须平方可和。因此 $Gx=(ia_nx_n)$，定义域为 $\{x:(a_nx_n)\in\ell^2\}$。选 $|a_{n_j}|\to\infty$ 及 $t_j=\pi/|a_{n_j}|$，则 $U_{t_j}e_{n_j}=-e_{n_j}$，给 $\|U_{t_j}-I\|\ge2$；酉性给反向上界，故等号成立。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 平移平均区间后取差商，得到 $G x_a=(U_a x-x)/a$，故 $\|G x_a\|\le2\|x\|/a$。当 $a_n=n$、$x_n=1/n$ 时，$x$ 平方可和，而 $(n x_n)$ 恒为一，不在 $\ell^2$。直接积分给 $(x_a)_n=(e^{ina}-1)/(i n^2a)$，所以 $n(x_a)_n$ 由 $2/(an)$ 控制且平方可和，即 $x_a$ 确在生成元定义域。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 有 $R_\pm(\lambda)x$ 的第 $n$ 个坐标为 $x_n\int_0^\infty e^{-(\lambda\mp in)t}\,dt=x_n/(\lambda\mp in)$。因此算子范数为 $\sup_{n\ge1}(\lambda^2+n^2)^{-1/2}=(\lambda^2+1)^{-1/2}$，由 $e_1$ 取到。它严格小于一般估计的 $1/\lambda$；后者只使用酉性，没有读出该算子的频谱离零有多远。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 若 $c\ne0$，令 $s=ct$，则 $(U_{ct}x-x)/t=c(U_sx-x)/s$。由于 $s$ 可从两侧趋零，极限存在恰当且仅当 $x\in D(H)$，新差商生成元为 $ciH$、自伴生成元为 $cH$，定义域不变。若 $c=0$，全体算子恒为 $I$，差商在全空间为零，所以自伴生成元为定义在全空间的零算子；不能保留原来的可能较小定义域。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 若 $\|U_t-I\|\to0$，则 $\|J_a-I\|\le\sup_{0\le s\le a}\|U_s-I\|\to0$，且 $\operatorname{ran}J_a\subseteq D(G)$。充分小的 $a$ 使 $J_a$ 由 Neumann 级数可逆，于是 $D(G)=\mathcal H$。$G$ 是闭算子，闭图像定理给它有界，故 $H=-iG$ 有界。反过来若 $H$ 有界且定义在全空间，(21.2) 对每个 $x$ 都成立，因 $\|U_s\|=1$ 得 $\|(U_t-I)x\|\le |t|\|H\|\|x\|$，即算子范数连续。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 有限支撑向量在 $D(A)$ 且稠密；若 $x_j\to x$ 与 $Ax_j\to y$ 于 $\ell^2$，逐坐标极限给 $y_n=-nx_n$，证明闭性。逐坐标求逆得 $(R_\lambda x)_n=x_n/(\lambda+n)$，它确映入定义域，因为 $n/(\lambda+n)\le1$。逆单值且全满对应 $\lambda I-A$ 双射。准确范数 $1/(\lambda+1)$ 由 $e_1$ 取到，并不超过 $1/\lambda$。半群为 $(T(t)x)_n=e^{-nt}x_n$，由平方和支配知强连续与收缩；在最大定义域上用 $(1-e^{-tn})/t\le n$ 支配差商的平方和，得生成元是 $A$；反过来用逐坐标极限排除更多向量。故由定理唯一。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** $J_\lambda$ 的第 $n$ 个对角元为 $\lambda/(\lambda+n)$，所以 $\|J_\lambda-I\|=\sup_{n} n/(\lambda+n)=1$。$A_\lambda$ 的第 $n$ 个对角元为 $-\lambda n/(\lambda+n)$，故 $T_\lambda(t)$ 的对应对角元是 $e^{-t\lambda n/(\lambda+n)}$，真实半群是 $e^{-tn}$。对每个固定 $\lambda,t>0$，令 $n\to\infty$，二者之差趋于 $e^{-t\lambda}$，所以算子范数差至少此数。在时间窗 $[0,T]$ 中取 $t=1/\lambda$（$\lambda$ 足够大时落入其中），下界为 $e^{-1}$，故并非算子范数一致收敛。正文的结论是对**每个固定向量**一致。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 解 $u'+\lambda u=f$、$u(0)=0$ 得
+$$
+u(x)=\int_0^x e^{-\lambda(x-s)}f(s)\,ds .
+$$
+将 $f$ 延零到负半轴，右侧是与 $e^{-\lambda t}\mathbf1_{t>0}$ 的卷积；由卷积 $L^1*L^2$ 界，$\|u\|_2\le\|f\|_2/\lambda$。局部原函数求导给 $u'=f-\lambda u\in L^2$，且 $x\downarrow0$ 时 $\lvert u(x)\rvert\le\sqrt x\,\|f\|_{L^2(0,x)}\to0$。乘 $e^{\lambda x}$ 可知零边界的齐次解只有零，所以所给公式确为逆。
+
+$C_c^\infty(0,\infty)$ 使定义域稠密；图收敛保留弱导数，而对绝对连续的 $w\in H^1(0,\infty)$，取 $R_j\to\infty$ 使 $w(R_j)\to0$，对 $|w|^2$ 积分分部可得 $|w(0)|^2\le2\|w\|_2\|w'\|_2$，所以零迹也保留，$A$ 闭。最后 $S(t)f(x)=\mathbf1_{\{x>t\}}f(x-t)$ 显然是半群且保持范数，由延零后的平移连续性得强连续。其 Laplace 积分即上述逆公式；因此 $S$ 的生成元与 $A$ 有同一个预解，定义域都是预解的值域，算子相同。这验证了右移与左侧补零的结论。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** $e^{tA}=e^{-t}\left(\begin{smallmatrix}1&bt\\0&1\end{smallmatrix}\right)$。对解 $x'=Ax$，
+$$
+\frac{d}{dt}\|x\|_2^2=-2(x_1^2+x_2^2)+2b x_1x_2
+\le (|b|-2)\|x\|_2^2 .
+$$
+所以 $|b|\le2$ 时欧氏范数不增，给收缩半群。若 $|b|>2$，从 $x_1=\operatorname{sgn}(b)x_2\ne0$ 的初值出发，零时刻的平方范数导数为正，故不能收缩。所有这些矩阵的特征值都是 $-1$；谱告诉轨道最终衰减，却不排除非正规耦合造成的短时放大。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 第 $n$ 项为 $(1+t/n)^{-n}I$，准确极限为 $e^{-t}I$。展开指数，
+$$
+-n\log(1+t/n)=-t+\frac{t^2}{2n}+O(n^{-2}),
+\qquad
+(1+t/n)^{-n}-e^{-t}=\frac{e^{-t}t^2}{2n}+O(n^{-2}).
+$$
+因此固定 $t$ 时具体误差为 $O(1/n)$，优于仅由时间波动方差与轨道 Lipschitz 界所得的一般 $O(1/\sqrt n)$。这里的更快速度利用了这一个标量指数的二阶展开，不能只由一般半群假设推出同样误差常数。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 若 $\|g_n\|_\infty\le M$，且 $g_n(k)\to g(k)$，则 $|g(k)|\le M$。对 $x\in\ell^1$，
+$$
+\left|\sum_{k\ge1}(g_n(k)-g(k))x_k\right|
+\le\sum_{k\le K}|(g_n(k)-g(k))x_k|+2M\sum_{k>K}|x_k|.
+$$
+先取 $K$ 使尾项小，再取 $n$ 使有限和小，得到弱星收敛。无共同范数界时，取 $g_n=2^n e_n$，每个固定坐标最终为零。但对 $x=(2^{-k})_{k\ge1}$，有 $g_n(x)=1$，所以不能弱星趋于逐坐标极限 $0$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 对任意 $x\in\ell^1$，$g_n(x)=\sum_{k\ge n}x_k\to0$，所以 $g_n$ 弱星趋零。收敛序列空间 $c$ 中的极限泛函 $L_0(a)=\lim_{k\to\infty}a_k$ 线性且范数为一，按 Hahn–Banach 可延为 $\ell^\infty$ 上的范数一线性泛函 $L$。每个固定 $g_n$ 本身是趋于一的收敛序列，故 $L(g_n)=1$。弱拓扑要求所有这类 $\ell^\infty$ 的连续线性泛函读数均趋零，因此没有弱收敛到零。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 对每个 $n$，定义 $h_n(A)=1$ 若 $n\in A$，否则为 $0$，这里 $A\in I$。它定义范数不超过一的泛函 $x\mapsto\sum_{A\in I}x_A h_n(A)$，该和绝对收敛。给任一子列 $(n_j)$，取 $A=\{n_2,n_4,n_6,\ldots\}$，再用只在坐标 $A$ 为一的 $\ell^1(I)$ 向量测试，所得读数在 $0,1$ 间交替。故子列不弱星收敛。定理 23.1 给一般弱星紧性，而它的序列紧结论另有可分性假设；这里两两距离为二的单位坐标向量有不可数个，空间不可分。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 选 $N$ 使 $\sum_{k>N}|f_i(k)|<\epsilon$ 对每个 $i$ 同时成立；有限多个绝对可和数列各有这样的阈值，取其中最大者。$s_N$ 的范数为一，而 $|f_i(s_N)-\mathbf1(f_i)|\le\sum_{k>N}|f_i(k)|$。若 $s_N$ 在 $c_0$ 弱趋于 $s$，用坐标向量 $e_k\in\ell^1$ 测试，须有 $s_k=1$ 对所有 $k$ 成立；这样的 $s$ 不属于 $c_0$。所以有限读数总能逐步通过，但原空间没有同时实现它们的点。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 若 $\Lambda$ 弱星连续，在零附近存在由 $x_1,\ldots,x_m$ 与某 $\epsilon>0$ 指定的基本邻域，使其中 $|\Lambda(f)|<1$。令 $T(f)=(f(x_1),\ldots,f(x_m))$。当 $Tf=0$，任意实倍数 $tf$ 都在此邻域，故 $|\Lambda(tf)|=|t|\,|\Lambda(f)|<1$ 对所有 $t$ 成立，推出 $\Lambda(f)=0$。因此可在 $\operatorname{im}T$ 上良定义 $\lambda(Tf)=\Lambda(f)$。这是有限维线性泛函，延拓到 $\mathbb R^m$ 可写为 $\lambda(y)=\sum_i\alpha_i y_i$，于是 $\Lambda(f)=f(\sum_i\alpha_i x_i)$。反之，单个向量上的评估按弱星拓扑定义连续。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 若有坐标绝对值小于一，沿这个坐标作相同大小的正负小扰动，得到两个不同的球内点以所选点为中点，因而它不是极点。若每个坐标是 $\pm1$，在任意非平凡凸分解中，该坐标取到区间的端值只能两端都等于它，故所选点是极点。$x_1-x_2$ 最大值为 $2$，达到当且仅当 $x_1=1,x_2=-1$，故这些条件定义一个面，其余坐标任在 $[-1,1]$。同样的逐坐标论证给出该面的极点：前两坐标固定，其余各取 $\pm1$。$r=2$ 时它只剩一个点。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 若有坐标 $|a_k|<1$，只改这一项作正负对称的小扰动，得到非平凡分解；若所有 $|a_k|=1$，任何凸分解的每个坐标都被区间端值强制相同。所以极点正是符号序列。两条符号序列等权平均在第一坐标只能取 $-1,0,1$，无法在单个坐标读数下以误差小于 $1/2$ 近似 $a=\frac12 e_1$。式 (24.1) 则允许任意有限个极点与非负权重；对每份有限读数列表和容差，都能找出一组凸组合同时逼近，并不要求固定只用两个等权项。比如第一坐标的 $1/2$ 已可由 $1,-1$ 按 $3/4,1/4$ 得到。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 由三角不等式 $\|\mu-\nu\|\le2$。令 $A$ 为 $\nu$ 的有限支撑，取 $g_\delta(x)=\min(1,\operatorname{dist}(x,A)/\delta)$，再令 $f_\delta=2g_\delta-1$。它连续且范数至多一，在 $A$ 上为 $-1$，距 $A$ 至少 $\delta$ 处为 $1$。射到 $[0,1]$ 的全部 $\delta$ 邻域长度至多 $2|A|\delta$，所以 $\mu(f_\delta)\ge1-4|A|\delta$，且 $\nu(f_\delta)=-1$。令 $\delta\downarrow0$，得到算子范数至少 $2$。有限矩求积只匹配预先指定的有限个测试函数；这里用于区分的 $f_\delta$ 可以随 $\nu$ 的支撑改变，因此并无矛盾。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 取两点 $s=\pm1/\sqrt3$，各给权重 $1/2$，一阶与三阶矩因对称性为零，二阶矩为 $1/3$，与 $\frac12\int_{-1}^1 s^2\,ds=1/3$ 相符。若仅一个点，一阶矩零迫使它是 $0$，而这给二阶矩零，故不可能。指定的两点给四阶矩 $1/9$，真正的均匀测量四阶矩为 $1/5$，所以这一组不匹配四阶矩。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 对二维点 $(j,j^2)$，$j=0,1,2,3$，取 $\beta=(1,-3,3,-1)$。直接相加有 $\sum\beta_j=\sum j\beta_j=\sum j^2\beta_j=0$。正分量在 $0,2$ 号，故 $t=\min(1/4,1/12)=1/12$。新权重为 $(1/6,1/2,0,1/3)$，确实只用三点且和为一。新一阶矩 $1/2+3(1/3)=3/2$，二阶矩 $1/2+9(1/3)=7/2$；原一阶、二阶矩分别为 $(0+1+2+3)/4$ 和 $(0+1+4+9)/4$，吻合。这一步必须在达到第一个零权时停止；再往同一方向走会给 $j=2$ 负权。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**习题 25.1 解。** 对 $\lambda\ge0$ 写 $r=(1+\lambda)^{-1}$，则 $(\alpha+\lambda)^{-1}=g_\alpha(r)$，其中
+$$
+ g_\alpha(r)=\frac{r}{1+(\alpha-1)r},\qquad g_\alpha(0)=0 .
+$$
+对每个 $\alpha>0$，分母在 $[0,1]$ 上有正下界，故引理 25.1 可用于 $g_\alpha$，得逐参数的强收敛。若 $\alpha,\beta\ge a>0$，则 $|(\alpha+\lambda)^{-1}-(\beta+\lambda)^{-1}|\le a^{-2}|\alpha-\beta|$，和 $\lambda$ 无关。因而在任何正紧区间可以先核对有限参数网格上的强收敛，再用这条统一界控制其余点，得到对固定向量的参数一致性。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**习题 25.2 解。** $P_n$ 在第 $n$ 个轴上本征值为一，其他方向为零。记 $u_n$ 为 $u$ 的第 $n$ 个坐标，则
+$$
+ (T_n(t)-T(t))u=-(1-e^{-t})u_n e_n .
+$$
+在 $0\le t\le T_*$ 上，固定初值的最大范数是 $(1-e^{-T_*})|u_n|\to0$。若还取所有单位初值的上确界，则取 $u=e_n$ 即得 $1-e^{-T_*}$，在 $T_*>0$ 时不趋于零。失败的是允许初值跟着 $n$ 改变的算子范数收敛。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**习题 25.3 解。** 给定一处时间读数 $r=e^{-t_0\lambda}$，则
+$$
+ (1+\lambda)^{-1}=g(r),\qquad g(r)=\frac{1}{1-t_0^{-1}\log r}\quad(0<r\le1).
+$$
+将 $g(0)$ 定为零后，它在 $[0,1]$ 上连续。热算子是正压缩，把引理 25.1 用于 $e^{-t_0A_n}$ 这列算子，得到 $g(e^{-t_0A_n})\to g(e^{-t_0A})$ 强收敛。谱演算把左右两侧识别为 $R_n$ 和 $R$，再用定理 25.2 就得到包括零时刻在内的热半群收敛。中间过程没有对接近零的热特征值取一个无界逆算子。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**习题 25.4 解。** 写 $P_n=\mathbf1_{[\eta,1]}(R_n)$，$P=\mathbf1_{[\eta,1]}(R)$。取连续函数 $g_\varepsilon$，在 $\eta-\varepsilon$ 以下为零，$\eta+\varepsilon$ 以上为一，中间线性连接。再取连续 $0\le h_\varepsilon\le1$，在 $[\eta-\varepsilon,\eta+\varepsilon]$ 上等于一，支撑在 $[\eta-2\varepsilon,\eta+2\varepsilon]$。于是
+$$
+ \|(P_n-g_\varepsilon(R_n))u\|^2\le
+ \langle h_\varepsilon(R_n)u,u\rangle.
+$$
+固定 $\varepsilon$，由连续谱演算的强收敛，右端趋于极限谱测度下的 $\int h_\varepsilon\,d\mu_u$。$R$ 在 $\eta$ 处无本征向量，故 $\mu_u(\{\eta\})=0$，这个积分随 $\varepsilon\downarrow0$ 而趋零。对 $R$ 有同样的 $g_\varepsilon$ 逼近，三角不等式给出 $P_nu\to Pu$。反例取 $R_n=(1-\frac1{n+1})\eta I$、$R=\eta I$，则 $P_n=0$、$P=I$；它们确实可以写成相应非负标量算子的预解算子。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**习题 25.5 解。** $(I+A_n)^{-1}=(n+1)^{-1}I\to0$，甚至按算子范数收敛。零算子不是非零 $\mathcal H$ 上任何非负自伴算子的一处预解算子，因为这样的预解算子必须单射且值域稠密。对 $t>0$，$e^{-nt}I\to0$，而在 $t=0$ 每项仍是 $I$。对非零 $u$，极限在正时刻恒为零，不能在零时刻接成始于 $u$ 的强连续轨道，所以没有定理 25.2 所需的极限生成元。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**习题 26.1 解。** 由定理的证明，$J_n(u_n)\to J_\infty(u_\infty)$，又 $u_n\to u_\infty$ 强成立，所以
+$$
+ a_n[u_n]=J_n(u_n)-\|u_n-f\|^2
+ \longrightarrow J_\infty(u_\infty)-\|u_\infty-f\|^2=a_\infty[u_\infty].
+$$
+(26.2) 的右端是两个非负项之和且趋零，因而 $a_n[u_n-u_\infty]\to0$。但 $u_n$ 不一定在 $D_\infty$；例如例 26.3 若 $f_k=1/k$，则 $f\in\ell^2$ 而每个固定 $n$ 的解在 $k>n$ 时等于 $1/((n+1)k)$，其 $\sum_k k|u_{n,k}|^2$ 发散。因此不能用 $a_\infty[u_n]$ 代替这里的 $a_n[u_n]$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**习题 26.2 解。** 在 $k\le n$ 上两算子相同。在 $k>n$ 上，预解乘子之差为 $(1+n)^{-1}-(1+k)^{-1}$，随 $k$ 增加到上确界 $(1+n)^{-1}$；所以这正是差的算子范数。同理，在固定 $t>0$，热乘子差的上确界为 $e^{-nt}$，也就是热算子之差的算子范数。若 $T>0$，对 $0<t\le T$ 取上确界却得到 $1$，与 $n$ 无关；$t=0$ 时差为零并不修复这个结论。这与定理对每个固定初值都能统一到零时刻不矛盾。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**习题 26.3 解。** 两阶逆矩阵直接给出
+$$
+ (I+A_n)^{-1}=\frac1{3n+8}
+ \begin{pmatrix}n+3&-1\\-1&3\end{pmatrix}
+ \longrightarrow \begin{pmatrix}1/3&0\\0&0\end{pmatrix}.
+$$
+它与极限的差为 $(3n+8)^{-1}\begin{pmatrix}1/3&-1\\-1&3\end{pmatrix}$，是迹为 $10/[3(3n+8)]$ 的非负秩一矩阵，因此范数误差恰为这个量，属于 $O(n^{-1})$。形式是 $2x^2+2xy+(2+n)y^2$，有限极限要求 $y=0$。在保留下来的水平轴上极限算子乘以 $2$，压回原空间后得到 $(x,y)\mapsto(x/3,0)$。这个压回来的算子有非零核，不能是整个二维空间上一只非负自伴算子的真正预解算子。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**习题 26.4 解。** 将 $u_n$ 放入预解方程测试并取实部，记 $r_n=\|u_n\|_{L^2(1/2,1)}$，得到
+$$
+ \|u_n\|_{L^2}^2+\|u_n'\|_{L^2}^2+n r_n^2
+ =\operatorname{Re}\langle f,u_n\rangle
+ \le\|f\|_{L^2}r_n .
+$$
+原因是输入只在右半区有支撑。若 $r_n=0$，原式也使 $u_n=0$；否则除以 $r_n$ 得 $r_n\le\|f\|_{L^2}/n$。代回同式，舍掉非负的梯度项及惩罚项，得到 $\|u_n\|_{L^2}^2\le\|f\|_{L^2}^2/n$。极限在这里必为零，因为源在被强罚的一侧。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**习题 26.5 解。** 令 $P_{\le n}$ 为到前 $n$ 个坐标的正交投影。$A_n=P_{\le n}$、$a_\infty[u]=\|u\|^2$ 在整个 $\ell^2$ 上有限，所以 $A_\infty=I$。预解算子 $I-P_{\le n}/2$ 强趋 $I/2$，其差为 $(I-P_{\le n})/2$，算子范数始终为 $1/2$。热算子 $I+(e^{-t}-1)P_{\le n}$ 与极限 $e^{-t}I$ 的差为 $(1-e^{-t})(I-P_{\le n})$，固定正时刻的范数为 $1-e^{-t}$。所以形式单调是强收敛的来源，却不把收敛提升到算子范数。
+
+</div>
+
+## 第二十七章
+
+[返回章末习题](27_compact_convex_barycenters_and_extreme_probability_measures.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 区间的连续仿射函数只由一次函数和常数生成，因此重心正是一次矩：
+$$
+b(\mu)=\int_0^1 x\,(2x)\,dx=\tfrac23,\qquad
+\int x^2\,d\mu=\int_0^1 2x^3\,dx=\tfrac12.
+$$
+于是 Jensen 差为 $1/2-(2/3)^2=1/18$。概率不是点质量，因此得到严格正差，与严格凸的 Jensen 不等式一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 对有限支撑概率直接逐坐标加权。第一份所给两点相对角，重心为 $(1/2,1/2)$。第二份重心为 $\frac14(0,1)+\frac34(1,0)=(3/4,1/4)$。由重心映射的仿射性，混合概率的重心是
+$$
+\tfrac23(1/2,1/2)+\tfrac13(3/4,1/4)=(7/12,5/12).
+$$
+亦可将混合概率按四个顶点依次读出质量后逐个加权；两种算法相同是因为一次坐标积分本身是线性的。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 重心为 $x=(1/2,1/4)$，其平方读数 $g(x)=1/4+1/16=5/16$。三点上的 $g$ 值分别是 $0,1,1$，故 $\int g\,d\mu=3/4$，差为 $7/16$。若要重心仍为 $x$ 且取得 Jensen 等号，因为 $g$ 在这个三角形上严格凸，必须改用点质量 $\delta_{(1/2,1/4)}$；它的均值确是 $x$，又因为只取这一个点，凸函数读数不会增加。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 取弱连续仿射函数 $u(y)=\langle x,y\rangle$。由 $\|x\|=1$ 与 $\|y\|\le1$，$u(y)\le1$；若 $u(y)=1$，则
+$$
+\|y-x\|^2=\|y\|^2+1-2u(y)\le0,
+$$
+所以等号集只有 $x$。具有重心 $x$ 的概率满足 $\int u\,d\mu=u(x)=1$，故非负函数 $1-u$ 的积分为零，得到 $u(y)=1$ 几乎处处。于是概率全集中在 $\{x\}$，即 $\delta_x$。这里使用的单项测试直接暴露出了该极点。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 命题 27.4 给唯一的极点表示为 $\delta_*\sigma$，也就是先从 $S$ 取 Lebesgue 样本 $s$，再将其送为 $\delta_s$。因为 $\delta:S\to K$ 单射，任意单点 $\{\delta_s\}$ 的质量是 $\sigma(\{s\})=0$。测试 $\eta\mapsto\int t^2\,d\eta(t)$ 在 $\eta=\delta_s$ 时读到 $s^2$，故该测试的平均为 $\int_0^1 s^2\,ds=1/3$。集中在极点并不要求概率在单个极点上有原子。
+
+</div>
+
+## 第二十八章
+
+[返回章末习题](28_metrizable_choquet_representation_and_nonclosed_extreme_points.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 设顶点 $(1,1)$ 质量为 $t$。由第一、第二坐标的重心方程，$(1,0)$ 与 $(0,1)$ 各自质量必须是 $p-t$ 与 $q-t$，剩下 $(0,0)$ 的质量则为 $1-p-q+t$。四份非负等价于
+$$
+\max(0,p+q-1)\le t\le\min(p,q).
+$$
+每个允许的 $t$ 都直接满足总质量和两条重心方程，所以没有别的限制。中心 $p=q=1/2$ 的允许区间为 $[0,1/2]$，有无穷多份表示；两个端点相当于分别使用两条对角线的端点。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** 基本权重是给 $e_1$ 以 $1/2$、给 $-e_2$ 以 $1/4$，总质量 $3/4$，向量平均已是 $x$。余下的 $1/4$ 可分别给 $e_3,-e_3$ 各 $1/8$，得到第一份；也可给 $e_4,-e_4$ 各 $1/8$，得到第二份。这两份总和都是 $1/2+1/4+1/8+1/8=1$，新增两端权重相等，其向量平均互抵，所以仍是 $x$。但第一份给 $e_3$ 正质量，第二份不给，因而确实不同。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 每个坐标在弱拓扑中连续，单位球上 $|y_j|\le1$，故以 $\sum_j2^{-j}$ 控制的级数一致收敛，$\Phi$ 弱连续。逐坐标展开平方有
+$$
+\frac{\Phi(y)+\Phi(z)}2-\Phi\left(\frac{y+z}2\right)
+=\frac14\sum_{j\ge1}2^{-j}(y_j-z_j)^2.
+$$
+当 $y\ne z$ 时至少一项严格为正。类似地，任意 $0<t<1$ 的凸组合的差为 $t(1-t)$ 乘同一个正平方和，故严格凸。另一方面 $e_j$ 对任一 $\ell^2$ 泛函的读数趋零，即 $e_j$ 弱趋零，但 $\|e_j\|_2^2=1$ 不趋 $\|0\|_2^2=0$。因此不能把范数平方当成弱连续函数，来保证概率上的积分读数回到定理 28.2 所用的弱星连续最大化论证。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** 所有 $e_j$ 是极点，而对任意 $a\in c_0$，$\langle e_j,a\rangle=a_j\to0$，故 $e_j$ 弱星趋于非极点零。反过来 $(1-1/n)e_1$（$n\ge2$）的范数小于一，所以是非极点；它范数趋于 $e_1$，也弱星趋于极点 $e_1$，故非极点集也不闭。对给定的 $\mu$，零的每个弱星邻域都含某个 $e_j$，从而有正 $\mu$ 质量，所以零属于闭支撑；但 $\mu(\{0\})=0$，其原因是所有原子都在 $e_j$，没有一个等于零。这展示了闭支撑的定义并不要求支撑上的每个点有正单点质量。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 在正方形上 $a^2+b^2\le a+b$，且等号恰在四个角点。对重心为 $(1/2,1/2)$ 的任意概率，有 $\int(a+b)=1$，故 $\int\Phi\le1$。中心可以由对角两点各一半得到，而它们都取等号，故最大值是一。若某份概率取得它，非负函数 $a+b-\Phi(a,b)$ 的积分为零，因此概率全在四角；反过来任一四角概率只要重心正确，就取到一。由练习 28.1，它们的权重在 $(0,0),(1,0),(0,1),(1,1)$ 顺序下为 $(t,1/2-t,1/2-t,t)$，其中 $0\le t\le1/2$。$\Phi$ 对点是严格凸的，但 $\mu\mapsto\int\Phi\,d\mu$ 对概率是线性的；这两个层面的性质不能混为一谈。
+
+</div>

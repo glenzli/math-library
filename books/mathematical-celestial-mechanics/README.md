@@ -14,6 +14,14 @@
 6. [平衡点附近会不会走散：线性稳定性的质量门槛](06_lagrange_points_linear_stability.md)
 7. [不用追踪整条椭圆，怎样从作用量读出两个频率](07_radial_actions_and_kepler_frequencies.md)
 8. [走完一个径向周期，近心点为什么没回原来的方向](08_apsidal_precession_in_central_potentials.md)
+9. [近心点藏在初始速度的哪个方向](09_eccentricity_vectors_and_hodographs.md)
+10. [在平方根坐标中穿过 Kepler 奇点](10_levi_civita_kepler_regularization.md)
+11. [把半长轴和近心方向放进同一组正则坐标](11_planar_delaunay_one_form_and_angles.md)
+12. [圆轨道没有近心点，却可以有光滑的正则坐标](12_circular_poincare_coordinates_and_smooth_kepler_map.md)
+13. [在 Kepler 椭圆上平均，为什么不能均匀取偏近点角](13_kepler_time_averages_and_inverse_radial_moments.md)
+14. [近心点的一阶进动，怎样从平均势读出](14_first_order_apsidal_shift_from_averaged_central_perturbations.md)
+15. [中心构型与固定惯量的形状极值](15_central_configurations_and_fixed_inertia_shapes.md)
+16. [Kepler 同形运动与径向碰撞尺度](16_kepler_homographic_orbits_and_radial_collapse.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,4 +31,6 @@
 
 从质心换元和面积率出发，第三章确定理想 Kepler 轨道的形状，第四章把椭圆上的位置和时刻对应起来。
 
-第五章把平面圆形限制性三体写到旋转系，第六章区分五个平衡点的线性稳定性。第七、八章回到中心势，用径向作用量读出周期与转角，再比较可解的摄动和一般中心势的近圆极限。
+第五章把平面圆形限制性三体写到旋转系，第六章区分五个平衡点的线性稳定性。第七、八章回到中心势，用径向作用量读出周期与转角，再比较可解的摄动和一般中心势的近圆极限。第九章由偏心率向量确定近心方向、速度矢端圆和瞬时扰动；第十章通过 Levi–Civita 变换建立 Kepler 轨道在径向碰撞时的正则化与物理时间边界。
+
+第十五章证明中心构型的定惯量变分条件与三体非共线分类；第十六章把同形运动化为 Kepler 轨道并算出径向碰撞的幂次。

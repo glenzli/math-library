@@ -671,3 +671,332 @@ $$
 按等积球计算全经度纬带，其面积是 $2\pi R_A^2(1/2-1/4)=\pi R_A^2/2$。除以总面积 $4\pi R_A^2$，比例为 $1/8$。这里使用的是 $\sin\beta$ 的跨度，不是原大地纬差或原大地纬度的正弦跨度。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** $r=Rc$，因此 $k_r=1$。另一尺度 $k_\theta=c/\sin c=(\pi/3)/(\sqrt3/2)=2\pi/(3\sqrt3)$。面积倍数是二者乘积，恰为后一尺度，所以在这个位置的保距只是径向保距。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 球冠面积是 $\int_0^{2\pi}\int_0^cR^2\sin s\,ds\,d\theta=2\pi R^2(1-\cos c)$。要求等于像圆盘的面积 $\pi r(c)^2$，便得 $r(c)=\sqrt{2R^2(1-\cos c)}=2R\sin(c/2)$。当 $c=\pi/3$，半径为 $R$，面积为 $\pi R^2$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 球极半径 $2R\tan(\pi/4)=2R$，两尺度都是 $\sec^2(\pi/4)=2$，所以轴比是 $1$。等积图的对应半径 $2R\sin(\pi/4)=\sqrt2R$，两尺度为 $1/\sqrt2$ 与 $\sqrt2$，轴比为 $2$。前者保小圆的形状而放大其尺度；后者保面积却不保小圆圆形。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 保角微分方程仍是 $r'/r=1/\sin c$，所以 $r=C\tan(c/2)$。约定 $r/(Rc)\to\gamma$ 得 $C=2\gamma R$。共同长度尺度为 $\gamma\sec^2(c/2)$，面积倍数为 $\gamma^2\sec^4(c/2)$；中心处的面积倍数因此是 $\gamma^2$。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 取沿 $\theta=0$ 和 $\theta=\pi/2$ 的两列球点，令 $c\uparrow\pi$，它们在球面都趋于同一个对跖点。由 $r(c)\to2R$，两列像点却分别趋于 $(2R,0)$ 与 $(0,2R)$。连续延拓要求两个极限相同，故不能把那个球面点加成一个平面点。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** $|u|^2=2$，代入逆式得 $P=R(2/3,2/3,-1/3)$。南图坐标由 $v=u/2=(1/2,1/2)$。它的平方范数为 $1/2$，故南图逆式的水平分量为 $R(1,1)/(3/2)=(2R/3,2R/3)$，第三分量为 $-R(1-1/2)/(3/2)=-R/3$，与北图恢复一致。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 在球冠公式中代 $a=2$，面积为 $4\pi R^2\cdot4/5=16\pi R^2/5$。除以总面积 $4\pi R^2$，盘内比例为 $4/5$，盘外为 $1/5$。被图排除的南极只是一个零面积点，不影响比例。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** $n=(1,0,0),b=1/2$，公式给圆心 $(2,0)$、半径 $\sqrt3$。也可从 $2u_1/(1+|u|^2)=1/2$ 直接得 $|u|^2-4u_1+1=0$，即 $(u_1-2)^2+u_2^2=3$，相同。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 由于 $X/R=2u_1/(1+|u|^2)$，$X=0$ 的像为直线 $u_1=0$，其原圆包含南极。赤道由 $Z=0$ 给 $1-|u|^2=0$，所以像是单位圆，南极不在原赤道上。它们都是大圆，说明「是大圆」不是球极图画直线的充分条件。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 北极居中时 $\cos c=Z/R=-1/2$，故 $c=2\pi/3$，尺度 $\sec^2(\pi/3)=4$。南极居中时角距是 $\pi-c=\pi/3$，尺度 $\sec^2(\pi/6)=4/3$。两者局部都保角，但南图只放大 $4/3$ 而非 $4$。按半球分图选择较小角距，所有点都不超过该图的半球边界，因而尺度可以统一控制在 $2$ 以内。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** $\lambda\sin\phi=(\pi/2)(1/2)=\pi/4$，微分矩阵为 $\begin{pmatrix}1&-\pi/4\\0&1\end{pmatrix}$。两主尺度是 $\sqrt{1+\pi^2/64}+\pi/8$ 和 $\sqrt{1+\pi^2/64}-\pi/8$。乘积为 $(1+\pi^2/64)-\pi^2/64=1$，也可直接看微分行列式为一。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 正弦图在该纬度的水平宽度为 $2\pi R\cos\phi$，相邻纬线的竖直距离是 $dy=R\,d\phi$，故总面积是
+$$
+\int_{\phi_1}^{\phi_2}(2\pi R\cos\phi)R\,d\phi
+=2\pi R^2(\sin\phi_2-\sin\phi_1).
+$$
+球面上同一纬向小带，用纬圈真实周长 $2\pi R\cos\phi$ 乘纬向宽度 $R\,d\phi$ 后积分，得到相同值。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 中心时 $\theta=\phi=\lambda=0$。纬线向尺度 $k_\parallel=2\sqrt2/\pi$；从面积方程 $4\cos^2\theta\,\theta'=\pi\cos\phi$ 得 $\theta'(0)=\pi/4$，所以经线向尺度是 $\sqrt2(\pi/4)=\pi/(2\sqrt2)$。两者互逆但不相等，故单位小圆在中心的一阶像也不是圆。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 图上纬线宽度是 $2A\cos\theta$，近极点与 $\delta\sim(3\pi/8)^{1/3}\varepsilon^{2/3}$ 成比例，所以极距减半后宽度约乘 $2^{-2/3}$。球上纬圈的长度 $2\pi R\cos\phi\sim2\pi R\varepsilon$ 则约乘 $1/2$，因此图上相对球上纬圈的尺度约乘 $2^{1/3}$。绝对宽度缩短、相对比例增大，两者同时发生。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 令 $t$ 为椭圆的纬向参数，截面宽度为 $2A\cos t$、竖直微元 $dy=B\cos t\,dt$，所以面积为
+$$
+2AB\int_0^\theta\cos^2 t\,dt
+=AB\left(\theta+\tfrac12\sin2\theta\right)
+=2\pi R^2\sin\phi.
+$$
+最后一步使用 $AB=4R^2$ 和换纬式。这正是球面从赤道到 $\phi$ 的整条纬带面积。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** $\phi=0,\lambda/2=\pi/4$，故 $y=0$、$x=2R/\sqrt{1+\sqrt2/2}$。此时 $x^2/(8R^2)=1-\sqrt2/2\in(0,1)$，点在内部。因为先把经度减半才作方位图，面向图心的余弦 $C=\sqrt2/2$，角距应为 $\pi/4$，并非原坐标中的 $\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** $x=0,y=R$ 时 $Z=\sqrt3/2$，所以 $(C,U,V)=(1/2,0,\sqrt3/2)$，反得 $\lambda=0,\phi=\pi/3$。当 $x=\pm2\sqrt2R,y=0$ 时，$Z=1/\sqrt2$，$(C,U,V)=(0,\pm1,0)$，从内部靠近时经度趋于 $\pm\pi$，纬度为零。这是原球面同一条拼接经线上的同一点，因从两个方向切开而在纸的相反端各出现一次。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 经度减半后得到面积 $2\pi R^2$ 的半球；等积方位图仍给盘面积 $2\pi R^2$（半径 $\sqrt2R$）。水平伸长一倍再乘二，椭圆总面积 $4\pi R^2$。拼接经线在球面是面积零的一维集合，左右副本在椭圆也是面积零的边界；复制这条线并未复制它任何具有正面积的邻域，所以没有额外需要扣减的面积。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 中心附近 $\sin(\lambda/2)=\lambda/2+o(|\lambda|)$，$\sin\phi=\phi+o(|\phi|)$，分母趋于 $\sqrt2$，其乘在已是一阶小量的分子上不改变一阶项。故 $x=R\lambda+o(\sqrt{\lambda^2+\phi^2})$、$y=R\phi+o(\sqrt{\lambda^2+\phi^2})$；球面的中心单位标架恰以 $R\,d\lambda,R\,d\phi$ 测长，微分是单位矩阵。Mollweide 的两尺度从练习 12.3 为 $2\sqrt2/\pi$ 与 $\pi/(2\sqrt2)$，乘积同为一却不相等，所以它在该点不保角。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** $\sin\phi=1/2$、$\cos\phi=\sqrt3/2$。在中央经线，$y=(\sqrt2/2)R/\sqrt{1+\sqrt3/2}=R/\sqrt{2+\sqrt3}$，约为 $0.518R$；靠近左右拼接线时 $\cos(\lambda/2)\to0$，$y\to R/\sqrt2\approx0.707R$。这条北纬线在中间较低、两端向北弯起；南半球的对应纬线则反向弯曲。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**14.1 解。** 将起点经度记成 $175^\circ$，终点任选 $-170^\circ+360^\circ k$，经差是 $-345^\circ+360^\circ k$。最小绝对值在 $k=1$ 得 $15^\circ=\pi/12$；它朝东，而相邻朝西路线 $k=0$ 的经差为 $-23\pi/12$。球面单位半径给 $\Delta m=\pi/6$，且 $\Delta\psi=\operatorname{arctanh}(1/2)=\log\sqrt3$。故朝东的路线长度为
+$$
+\frac{\pi}{6}\sqrt{1+\left(\frac{\pi}{12\log\sqrt3}\right)^2}.
+$$
+相邻朝西路线只把根内的经差绝对值改成 $23\pi/12$，其余量不变，因此严格较长。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**14.2 解。** 设 $\varphi(t)=\varphi_1+t\Delta\varphi$，并写 $w(t)=(M/G)(\varphi(t))>0$。于是 $\overline G=\int_0^1G(\varphi(t))w(t)\,dt/\int_0^1 w(t)\,dt$。用纬度段上的最小、最大值分别替代分子的 $G$ 即得两侧界；即使 $\Delta\varphi<0$，参数 $t$ 积分也保持正权。让 $\varphi_2\to\varphi_1$，连续性令上下界同时趋于 $G(\varphi_1)$；因 $\Delta\psi\to0$，(14.3) 趋于 $G(\varphi_1)|\Delta\lambda_k|$。若展开经差为零而纬度不同，(14.2) 直接给 $L=|\Delta m|$，是子午弧长；纬度也相同则取常值路径。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**14.3 解。** 两个最近经差是 $+\pi,-\pi$，所以东西皆沿纬圈走半周，长度同为 $\pi R\cos(\pi/6)=\pi R\sqrt3/2$。两个单位位置向量的点积为 $\sin^2(\pi/6)-\cos^2(\pi/6)=-1/2$，球面距离为 $2\pi R/3$，严格短于纬线弧。其中的短大圆弧经北极，两端各距北极 $\pi R/3$。对跖点的纬度必互为相反数，这两个点却都在北纬 $30^\circ$，因此只是经差半圈，并非球面上的对跖。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**14.4 解。** 当方向固定且向北，$|\Delta\widetilde\lambda|=|\tan A|\,\Delta\psi$；每绕一整圈便增加 $\Delta\psi=2\pi/|\tan A|$。设 $\psi(\pi/2-h)=\log(2/h)+C_e+\epsilon(h)$，其中 $\epsilon(h)\to0$。代入相邻位置相减得
+$$
+\frac{2\pi}{|\tan A|}=\log(h_n/h_{n+1})+\epsilon(h_{n+1})-\epsilon(h_n).
+$$
+因 $h_n,h_{n+1}\to0$，故 $h_{n+1}/h_n\to\exp(-2\pi/|\tan A|)$。由 (14.4) 剩余长度与 $h$ 之比趋于正的同一常数，连续两次剩余长度之比也趋于这个值。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**14.5 解。** 两端单位向量之和正比于 $(\cos\varphi\cos\theta,0,\sin\varphi)$；它在短弧上且与两端角距相同，所以方向给出中点。因为 $\cos\varphi\cos\theta>0$，中点经度为零且 $\tan\varphi_{\rm mid}=\tan\varphi/\cos\theta>\tan\varphi$。点积是 $\sin^2\varphi+\cos^2\varphi\cos(2\theta)$，因此中央角 $\gamma$ 满足 $\sin(\gamma/2)=\cos\varphi\sin\theta$，$0<\gamma<\pi$。用 $\sin\theta=\theta+O(\theta^3)$ 和 $\arcsin z=z+O(z^3)$ 得
+$$
+R\gamma=2R\cos\varphi\,\theta+O(R\theta^3).
+$$
+首项恰为恒方位的纬圈长度 $G(\varphi)\,2\theta$；短路线和纬圈虽然不重合，端点合拢时长度的一阶项相同。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1 解。** 记 $W=\sqrt{1-e^2\sin^2\varphi}$，则
+$$
+G_\varphi=-\frac{a\sin\varphi}{W}+
+\frac{ae^2\sin\varphi\cos^2\varphi}{W^3}
+=-\frac{a(1-e^2)\sin\varphi}{W^3}=-M\sin\varphi.
+$$
+非极点的纬圈有 $\varphi'=\varphi''=0$、$G>0$；只要它以单位速度行进，$\lambda'\ne0$。代入 (15.1) 第四式强制 $G_\varphi=0$，而 $M>0$，所以 $\varphi=0$。赤道反过来满足定纬和恒经度速度的两条驻值式，确实是测地线。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2 解。** 真北偏西 $30^\circ$ 即 $A=-\pi/6$ 模 $2\pi$，所以 $c=G(0)\sin A=-1$。式 (15.2) 给 $\sin^2\varphi_*=4/5$，北转点满足 $\varphi_*=\arctan2$。利用 $b/a=\sqrt3/2$，得到 $\tan\beta_*=(\sqrt3/2)2=\sqrt3$，故 $\beta_*=\pi/3$。此时 $\sin A=-1$、$\cos A=0$，方位正西。由 $G_\varphi=-M\sin\varphi_*<0$、$\lambda'\ne0$ 和 $\varphi'=0$，得 $\varphi''<0$，仍然是由升转降。方向改成向西没有把北转点变成南转点。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3 解。** 当 $e=0$，$h=1$，长度是 $a\int_0^{\pi/2}du=\pi a/2$。展开经差为
+$$
+\Delta\lambda=\int_0^{\pi/2}\frac{q\,du}{\cos^2u+q^2\sin^2u}
+=\int_0^\infty\frac{q\,dt}{1+q^2t^2}
+=\operatorname{sgn}(q)\frac{\pi}{2}.
+$$
+中间用 $t=\tan u$，最后取 $\arctan(qt)$ 在无穷处的极限。结果表明球面这段距离和绝对经差均与非零初始偏东速度分量的大小无关；若 $q=0$，转点到了极点，不能用非极的经差公式硬作代入。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4 解。** 在整段上 $\sqrt{1-e^2}\le h(\beta(u))\le\sqrt{1-e^2q^2}<1$。第一式 (15.3) 积分给
+$$
+\frac{\pi a}{2}\sqrt{1-e^2}\le L\le\frac{\pi a}{2}\sqrt{1-e^2q^2}<\frac{\pi a}{2}.
+$$
+第二式的分母严格正、分子符号不变，因此
+$$
+\frac\pi2\sqrt{1-e^2}\le|\Delta\lambda|
+\le\frac\pi2\sqrt{1-e^2q^2}<\frac\pi2,
+$$
+其中不乘 $h$ 的正权积分由练习 15.3 正好是 $\pi/2$。两者都比同 $a,q$ 的球面值严格更短或更小；这里比较的是同起始横向分量、各自到转点的路线，不是把同一组终点硬放到两种表面上比较。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5 解。** 令 $u_0=\arcsin(\sin\beta_0/k)\in(0,\pi/2)$。向北通过的是 $u_0$，转点后向南通过的是 $\pi-u_0$。两种积分的被积函数只依赖 $\sin^2u$，在 $u\mapsto\pi-u$ 下相同，故
+$$
+L=2a\int_{u_0}^{\pi/2}h(\beta(u))\,du,\qquad
+\Delta\lambda=2q\int_{u_0}^{\pi/2}\frac{h(\beta(u))}{1-k^2\sin^2u}\,du .
+$$
+$u$ 沿途总是递增，因此转点后的弧长和经差不会抵消转点之前的那半段。若误用升降两段带符号的 $d\varphi$ 直接相加，会得到零，但那计算的只是纬度净变化。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解 16.1。** 对北冠，向东为正向，$\oint\omega_{\mathrm N}=2\pi R^2(1-\sin\varphi_0)$。南边的互补区域用向西边界和 $\omega_{\mathrm S}$，结果为 $2\pi R^2(1+\sin\varphi_0)$。两面积之和为 $4\pi R^2$。若都沿向东的同一条边，$\omega_{\mathrm S}$ 积分是互补面积的负值，所以与 $\omega_{\mathrm N}$ 的差恰为整球面积；这里经度的绕数为一。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解 16.2。** 取展开经度 $170^\circ$ 到 $190^\circ$，宽度 $20^\circ=\pi/9$。区域避开两极，边界经差总和为零；两条经线不贡献积分，纬线边按（16.3）给
+$$
+R^2(\pi/9)[\sin(\pi/6)-\sin(-\pi/6)]=\pi R^2/9.
+$$
+直接用 $-170^\circ-170^\circ=-340^\circ$ 作为向东边的经差，相当于换成向西走三百四十度的另一条弧，围的也不是指定的窄矩形。经差要反映实际走过的边，而不只看两个主值。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解 16.3。** 截去尖端后，经差宽为 $\gamma$，纬度从零到 $\pi/2-\varepsilon$。用纬度原函数算截后面积是 $R^2\gamma\cos\varepsilon$。被截的极尖包含在同纬度以北的整块球冠中，面积至多 $2\pi R^2(1-\cos\varepsilon)\to0$。因此原区域面积为 $R^2\gamma$。用截断补回了经过极点的边界，不必替一个经过极点的位置指定经度。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解 16.4。** 令 $B=\tan\varphi_0/\cos h>0$，在无量纲直角坐标中，过两端点和球心的平面是 $z=Bx$。在 $-h\le\lambda\le h$ 用 $\tan\varphi=B\cos\lambda$ 描述它的北侧弧；整段都在 $x>0$，也就位于该大圆的一个开半圆内，故是较短弧。直接算面积，
+$$
+R^2\int_{-h}^h \frac{B\cos\lambda}{\sqrt{1+B^2\cos^2\lambda}}\,d\lambda
+=2R^2\arcsin\frac{B\sin h}{\sqrt{1+B^2}},
+$$
+其中用 $v=\sin\lambda$。平行圈边给 $2hR^2\sin\varphi_0$；因 $|\lambda|<h$ 时 $\cos\lambda>\cos h$，大圆边纬度严格更高，面积也严格更大。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解 16.5。** 沿边向东时，切向东、北分量正比于 $\cos\varphi$、$d\varphi/d\lambda$。由 $\tan\varphi=B\cos\lambda$，
+$$
+\cot A=\frac{d\varphi/d\lambda}{\cos\varphi}
+=-\frac{B\sin\lambda}{\sqrt{1+B^2\cos^2\lambda}}.
+$$
+选向东的支 $A\in(0,\pi)$，即 $A=\pi/2+\arctan(B\sin\lambda/\sqrt{1+B^2\cos^2\lambda})$。于是向东跨边的 $\Delta A$ 为 $2\arctan(B\sin h/\sqrt{1+B^2\cos^2h})$。区域上边的正向实际是向西；（16.3）还带负号，所以面积为 $R^2$ 乘上这个向东的 $\Delta A$（经线和赤道在（16.3）都无贡献）。由 $\tan(\arcsin x)=x/\sqrt{1-x^2}$，此式与上一题的反正弦值相同。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解 17.1。** 对 $u\in[-1,1]$，一致地有 $(1-e^2)(1-e^2u^2)^{-2}=1+e^2(2u^2-1)+O(e^4)$，故 $S(u)=u+e^2(2u^3/3-u)+O(e^4)$。因此 $S(1)=1-e^2/3+O(e^4)$，$S(1/2)=1/2-5e^2/12+O(e^4)$。用向东的纬圈作边界，面积为
+$$
+2\pi a^2\bigl[S(1)-S(1/2)\bigr]
+=2\pi a^2\bigl(1/2+e^2/12+O(e^4)\bigr).
+$$
+相对面积要再除以整个椭球的 $4\pi a^2S(1)$，不是随意固定为 $4\pi a^2$，所以比例为 $1/4+e^2/8+O(e^4)$。曲面总面积本身也随偏心率改变。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解 17.2。** 此时 $H=1,S(v)=v$、$k=\sqrt{1-q^2}$。式（17.2）除以 $a^2$ 后是 $\int_0^{\pi/2}(1-k\sin u)q/(1-k^2\sin^2u)\,du$。第一项令 $v=\tan u$，积分为 $\int_0^\infty q/(1+q^2v^2)\,dv=\pi/2$。第二项令 $v=\cos u$，积分为 $\int_0^1 qk/(q^2+k^2v^2)\,dv=\arctan(k/q)$。故边贡献是 $a^2(\pi/2-\arctan(k/q))=a^2\arcsin q$。方位法中，展开经差是刚求出的 $\pi/2$，起始方位 $A_0=\arcsin q$（北行），终点 $A_1=\pi/2$。由（16.4）得 $a^2[\pi/2-(A_1-A_0)]=a^2\arcsin q$。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解 17.3。** 取 $0<|q|<1$ 的振荡支。$H(u+\pi)=H(u)$，且 $d\lambda/du$ 也以 $\pi$ 为周期。相反 $\sin\varphi(u+\pi)=-\sin\varphi(u)$，而 $S$ 是奇函数，故 $C(\varphi(u+\pi))=-C(\varphi(u))$。于是两半区间中 $C(\varphi)d\lambda$ 的积分相反，完整积分只剩 $C_*\int d\lambda=C_*\Delta\lambda$。经过一整次纬度振荡后，纬度回原值但经度未必相差整数个 $2\pi$；路径可能不闭合。只有闭合边界且方向、所围区域都确认后，才可把边贡献之和解释为区域面积。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解 17.4。** 由命题 17.2，二者的二阶导数都负，绝对值之比在转点趋近赤道时为 $1/(1-e^2)=4/3$。故对足够小的正转点，等积像的二阶导数严格更负。在共同转点经度 $\lambda_*$，两曲线纬度相同，一阶导数都为零。两条纬度函数的差（像减大圆）于是有负的二阶首项，形如 $-\gamma(\lambda-\lambda_*)^2+o((\lambda-\lambda_*)^2)$，$\gamma>0$。因此在充分小的非零位移上，等积像较低，大圆边较高。这个比较明确固定了同一点与正东的共同切向，没有把两种边误认为同一条边。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解 17.5。** 记有向分段端点 $\lambda_j,\lambda_{j+1}$，步长 $\Delta\lambda_j=\lambda_{j+1}-\lambda_j$。对该段任意点，$|g(\lambda)-g(\lambda_j)|\le L|\lambda-\lambda_j|$。用无向区间积分其绝对值，得到单段误差不超过 $L|\Delta\lambda_j|^2/2$，无论经度递增还是递减。整边误差至多
+$$
+\frac L2\sum_j|\Delta\lambda_j|^2
+\le \frac L2\max_j|\Delta\lambda_j|\sum_j|\Delta\lambda_j|.
+$$
+若多边形各边都这样处理，给每条边分别用自己的 $L$ 和分划，最后把所有误差上界相加，便得到面积积分的总误差界。原函数仍须在闭区域上可用；采样误差界不能纠正选错极点规范或绕数造成的整球偏差。
+
+</div>

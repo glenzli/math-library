@@ -9,23 +9,175 @@
     "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
   },
   "chapters": [
-    { "id": "preface", "title": "代数拓扑与同伦论", "file": "README.md" },
-    { "id": "homotopy-and-deformation-retracts", "title": "同伦与变形收缩", "file": "01_homotopy_and_deformation_retracts.md" },
-    { "id": "fundamental-group-and-van-kampen", "title": "基本群与 van Kampen 定理", "file": "02_fundamental_group_and_van_kampen.md" },
-    { "id": "covering-spaces", "title": "覆盖空间", "file": "03_covering_spaces.md" },
-    { "id": "cw-complexes-and-cofibrations", "title": "CW 复形与余纤维化", "file": "04_cw_complexes_and_cofibrations.md" },
-    { "id": "singular-homology", "title": "奇异同调", "file": "05_singular_homology.md" },
-    { "id": "relative-homology-and-excision", "title": "相对同调与切除", "file": "06_relative_homology_and_excision.md" },
-    { "id": "cellular-homology", "title": "胞腔同调", "file": "07_cellular_homology.md" },
-    { "id": "cohomology-and-products", "title": "上同调、系数与杯积", "file": "08_cohomology_and_products.md" },
-    { "id": "orientation-and-duality", "title": "流形定向与对偶", "file": "09_orientation_and_duality.md" },
-    { "id": "higher-homotopy-and-fibrations", "title": "高阶同伦群与纤维列", "file": "10_higher_homotopy_and_fibrations.md" },
-    { "id": "whitehead-hurewicz-and-postnikov", "title": "Whitehead、Hurewicz 与 Postnikov 塔", "file": "11_whitehead_hurewicz_and_postnikov.md" },
-    { "id": "serre-spectral-sequence", "title": "纤维化的同调计算", "file": "12_serre_spectral_sequence.md" },
-    { "id": "simplicial-sets-and-realization", "title": "单纯集与几何实现", "file": "13_simplicial_sets_and_realization.md" },
-    { "id": "homotopy-limits-and-colimits", "title": "同伦拉回与同伦推出", "file": "14_homotopy_limits_and_colimits.md" },
-    { "id": "suspension-and-spectra", "title": "悬挂、稳定化与谱", "file": "15_suspension_and_spectra.md" },
-    { "id": "generalized-homology-and-ahss", "title": "广义同调与 Atiyah–Hirzebruch 谱序列", "file": "16_generalized_homology_and_ahss.md" },
-    { "id": "solutions", "title": "习题解答", "file": "SOLUTIONS.md" }
+    {
+      "id": "preface",
+      "title": "代数拓扑与同伦论",
+      "file": "README.md"
+    },
+    {
+      "id": "homotopy-and-deformation-retracts",
+      "title": "同伦与变形收缩",
+      "file": "01_homotopy_and_deformation_retracts.md"
+    },
+    {
+      "id": "fundamental-group-and-van-kampen",
+      "title": "基本群与 van Kampen 定理",
+      "file": "02_fundamental_group_and_van_kampen.md"
+    },
+    {
+      "id": "covering-spaces",
+      "title": "覆盖空间",
+      "file": "03_covering_spaces.md"
+    },
+    {
+      "id": "cw-complexes-and-cofibrations",
+      "title": "CW 复形与余纤维化",
+      "file": "04_cw_complexes_and_cofibrations.md"
+    },
+    {
+      "id": "singular-homology",
+      "title": "奇异同调",
+      "file": "05_singular_homology.md"
+    },
+    {
+      "id": "relative-homology-and-excision",
+      "title": "相对同调与切除",
+      "file": "06_relative_homology_and_excision.md"
+    },
+    {
+      "id": "cellular-homology",
+      "title": "胞腔同调",
+      "file": "07_cellular_homology.md"
+    },
+    {
+      "id": "cohomology-and-products",
+      "title": "上同调、系数与杯积",
+      "file": "08_cohomology_and_products.md"
+    },
+    {
+      "id": "orientation-and-duality",
+      "title": "流形定向与对偶",
+      "file": "09_orientation_and_duality.md"
+    },
+    {
+      "id": "higher-homotopy-and-fibrations",
+      "title": "高阶同伦群与纤维列",
+      "file": "10_higher_homotopy_and_fibrations.md"
+    },
+    {
+      "id": "whitehead-hurewicz-and-postnikov",
+      "title": "Whitehead、Hurewicz 与 Postnikov 塔",
+      "file": "11_whitehead_hurewicz_and_postnikov.md"
+    },
+    {
+      "id": "serre-spectral-sequence",
+      "title": "纤维化的同调计算",
+      "file": "12_serre_spectral_sequence.md"
+    },
+    {
+      "id": "simplicial-sets-and-realization",
+      "title": "单纯集与几何实现",
+      "file": "13_simplicial_sets_and_realization.md"
+    },
+    {
+      "id": "homotopy-limits-and-colimits",
+      "title": "同伦拉回与同伦推出",
+      "file": "14_homotopy_limits_and_colimits.md"
+    },
+    {
+      "id": "suspension-and-spectra",
+      "title": "悬挂、稳定化与谱",
+      "file": "15_suspension_and_spectra.md"
+    },
+    {
+      "id": "generalized-homology-and-ahss",
+      "title": "广义同调与 Atiyah–Hirzebruch 谱序列",
+      "file": "16_generalized_homology_and_ahss.md"
+    },
+    {
+      "id": "local-coefficients-and-equivariant-cellular-chains",
+      "file": "17_local_coefficients_and_equivariant_cellular_chains.md",
+      "title": "第十七章　绕一圈再还回去：局部系数与等变胞腔链"
+    },
+    {
+      "id": "projective-space-and-twisted-orientation-homology",
+      "file": "18_projective_space_and_twisted_orientation_homology.md",
+      "title": "第十八章　走一圈会翻面：实射影空间的扭曲同调"
+    },
+    {
+      "id": "finite-covering-transfer-and-homology",
+      "title": "第十九章　一条链在有限覆盖上有几份，怎样把它们一起提上去",
+      "file": "19_finite_covering_transfer_and_homology.md"
+    },
+    {
+      "id": "transfer-projection-formula-and-invariant-cohomology-rings",
+      "title": "第二十章　覆盖的同调可取不变量，上同调的乘法也一样吗",
+      "file": "20_transfer_projection_formula_and_invariant_cohomology_rings.md"
+    },
+    {
+      "id": "triple-massey-products-and-formality-obstructions",
+      "title": "第二十一章　两次杯积都为零，还能从原来的上链读出什么",
+      "file": "21_triple_massey_products_and_formality_obstructions.md"
+    },
+    {
+      "id": "heisenberg-nilmanifold-de-rham-and-nonformality",
+      "title": "第二十二章　一根拧起来的圆纤维，怎样留下一个非零三重积",
+      "file": "22_heisenberg_nilmanifold_de_rham_and_nonformality.md"
+    },
+    {
+      "id": "orientation-local-system-and-equivariant-dual-cells",
+      "file": "23_orientation_local_system_and_equivariant_dual_cells.md",
+      "title": "第二十三章　走过一条翻面的路，对偶胞腔的系数怎么记"
+    },
+    {
+      "id": "bockstein-linking-pairing-and-boundary-intersection",
+      "file": "24_bockstein_linking_pairing_and_boundary_intersection.md",
+      "title": "第二十四章　整数上同调的挠元之间也能配对"
+    },
+    {
+      "id": "mod-two-bockstein-and-projective-cohomology",
+      "title": "第二十五章　模二上能闭合的上链，为什么换成模四就可能露出障碍",
+      "file": "25_mod_two_bockstein_and_projective_cohomology.md"
+    },
+    {
+      "id": "steenrod-squares-and-stable-hopf-obstruction",
+      "title": "第二十六章　悬挂以后杯积已经消失，平方运算还能认出什么",
+      "file": "26_steenrod_squares_and_stable_hopf_obstruction.md"
+    },
+    {
+      "id": "integer-hopf-invariant-and-whitehead-square",
+      "file": "27_integer_hopf_invariant_and_whitehead_square.md",
+      "title": "第二十七章　整数 Hopf 不变量与 Whitehead 平方"
+    },
+    {
+      "id": "adem-hopf-invariant-parity",
+      "file": "28_adem_relation_and_hopf_invariant_parity.md",
+      "title": "第二十八章　Adem 关系怎样逼出 Hopf 不变量的偶性"
+    },
+    {
+      "id": "sullivan-minimal-models-of-spheres-and-projective-spaces",
+      "file": "29_sullivan_minimal_models_of_spheres_and_projective_spaces.md",
+      "title": "第二十九章　Sullivan 极小模型：从球面和射影空间算起"
+    },
+    {
+      "id": "wedge-of-spheres-and-low-rational-homotopy",
+      "file": "30_wedge_of_spheres_and_low_rational_homotopy.md",
+      "title": "第三十章　两个球面的楔和：平方关系之上的关系"
+    },
+    {
+      "id": "thom-class-euler-class-and-integral-gysin-sequence",
+      "file": "31_thom_class_euler_class_and_integral_gysin_sequence.md",
+      "title": "第三十一章　球面束的 Euler 类怎样进入长正合列"
+    },
+    {
+      "id": "lens-spaces-cohomology-and-bockstein-multiplication",
+      "file": "32_lens_spaces_cohomology_and_bockstein_multiplication.md",
+      "title": "第三十二章　透镜空间的整数挠元和模二杯平方"
+    },
+    {
+      "id": "solutions",
+      "title": "习题解答",
+      "file": "SOLUTIONS.md"
+    }
   ]
 }

@@ -64,6 +64,56 @@
       "title": "第十章　随机方差何时能除掉，何时不能"
     },
     {
+      "id": "conditional-lindeberg-truncation",
+      "file": "11_conditional_lindeberg_truncation.md",
+      "title": "第十一章　允许偶尔跳得很大，还能不能得到正态"
+    },
+    {
+      "id": "martingale-functional-clt",
+      "file": "12_martingale_functional_clt.md",
+      "title": "第十二章　不只看终点，整条累积曲线会怎样"
+    },
+    {
+      "id": "dyadic-square-functions-and-good-lambda-upper",
+      "file": "13_dyadic_square_functions_and_good_lambda_upper.md",
+      "title": "第十三章　平方增量已经很小，途中还能突然偏得很远吗"
+    },
+    {
+      "id": "reverse-good-lambda-and-predictable-transforms",
+      "file": "14_reverse_good_lambda_and_predictable_transforms.md",
+      "title": "第十四章　路径一直没走远，还能偷偷攒下很大的平方波动吗"
+    },
+    {
+      "id": "reverse-martingales-and-exchangeable-frequencies",
+      "file": "15_reverse_martingales_and_exchangeable_frequencies.md",
+      "title": "第十五章　把信息逐次擦掉，条件平均最终还记得什么"
+    },
+    {
+      "id": "finite-alphabet-definetti-mixture",
+      "file": "16_finite_alphabet_definetti_mixture.md",
+      "title": "第十六章　可交换的无限读数，何时能看成先抽比例再独立抽样"
+    },
+    {
+      "id": "freedman-predictable-variance",
+      "file": "17_freedman_predictable_variance.md",
+      "title": "第十七章　方差预算还会变，怎样画一条随它走的警戒线"
+    },
+    {
+      "id": "self-normalization-under-conditional-symmetry",
+      "file": "18_self_normalization_under_conditional_symmetry.md",
+      "title": "第十八章　能不能用实际跳幅，给走过的路径配一根尺度"
+    },
+    {
+      "id": "martingale-rosenthal-predictable-budget",
+      "file": "19_martingale_rosenthal_predictable_budget.md",
+      "title": "第十九章　每步平均平方不大，大跳还能抬高终点的几阶矩吗"
+    },
+    {
+      "id": "optional-square-function-and-transform",
+      "file": "20_optional_square_function_and_transform.md",
+      "title": "第二十章　把实际踩过的步子平方，能不能反推出终点的尺度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

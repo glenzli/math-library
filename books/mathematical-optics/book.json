@@ -64,6 +64,26 @@
       "title": "第十章　有时反射恰好消失，有时全反射却仍有场"
     },
     {
+      "id": "coherent-slab-transmission-and-phase-average",
+      "title": "第十一章　一片透明平板，为什么有时几乎不反光",
+      "file": "11_coherent_slab_transmission_and_phase_average.md"
+    },
+    {
+      "id": "quarter-wave-antireflection-and-detuning",
+      "title": "第十二章　用一层薄膜消掉两面反光：四分之一波增透",
+      "file": "12_quarter_wave_antireflection_and_detuning.md"
+    },
+    {
+      "id": "multilayer-transfer-and-quarter-wave-bragg-mirrors",
+      "file": "13_multilayer_transfer_and_quarter_wave_bragg_mirrors.md",
+      "title": "第十三章　把透明薄膜叠起来，怎么反而做成镜子"
+    },
+    {
+      "id": "bloch-stop-bands-and-finite-stack-attenuation",
+      "file": "14_bloch_stop_bands_and_finite_stack_attenuation.md",
+      "title": "第十四章　布拉格镜挡住哪些频率，禁带边缘又怎样衰减"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -771,3 +771,445 @@ $$
 故任意 $L^1$ 收敛输入列的输出都在测度中收敛。若有另一满足要求的延拓，它也必须使任一 $L^1\cap L^2$ 逼近列的输出在测度中趋于它所给出的结果；由唯一性，两者相同。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** $1/q=2/3-1/3=1/3$，所以 $q=3$。从 $I_1 f_s(x)=s^{-1}I_1 f(sx)$ 得 $\|I_1 f_s\|_3=s^{-1-3/3}\|I_1 f\|_3=s^{-2}\|I_1 f\|_3$。另一方面 $\|f_s\|_{3/2}=s^{-3/(3/2)}\|f\|_{3/2}=s^{-2}\|f\|_{3/2}$。两边尺度完全一致。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 球面面积记为 $\sigma_{d-1}=d\omega_d$，则极坐标给
+$$
+I_\alpha f(0)=\sigma_{d-1}\int_0^R r^{\alpha-1}\,dr
+=\frac{d\omega_d}{\alpha}R^\alpha.
+$$
+若 $|x|\ge2R$ 而 $|y|<R$，由三角不等式有 $|x|/2\le|x-y|\le3|x|/2$。由于核随距离减小而变大，积分给出
+$$
+(3/2)^{\alpha-d}\omega_d R^d |x|^{\alpha-d}
+\le I_\alpha f(x)
+\le 2^{d-\alpha}\omega_d R^d |x|^{\alpha-d}.
+$$
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 在 $|x|\ge2$，$I_\alpha f(x)\ge c_{d,\alpha}|x|^{\alpha-d}$。因此 $q$ 次方的全空间积分，至少是正常数乘 $\int_2^\infty r^{d-1-q(d-\alpha)}\,dr$。若 $q=d/(d-\alpha)$，指数恰为 $-1$，积分对数发散；若 $q<d/(d-\alpha)$，指数大于 $-1$，积分按正幂发散。加入内部区域不可能抵消非负的外部积分。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 因 $\alpha p=d$，极坐标给 $\|f_R\|_p^p=d\omega_d\log R$。若 $|x|\le1/2$ 且 $1<|y|<R$，则 $|x-y|\le(3/2)|y|$。故
+$$
+I_\alpha f_R(x)\ge (3/2)^{\alpha-d}\int_{1<|y|<R}|y|^{-d}\,dy
+=(3/2)^{\alpha-d}d\omega_d\log R.
+$$
+下界在有正测度的整个小球上成立，因此 $L^\infty$ 本性上确界与 $L^p$ 输入范数之比至少以 $(\log R)^{1-1/p}$ 发散。这与所设强临界估计矛盾。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 对任意 $x$ 和单位方向 $\theta$，紧支撑使 $f(x+r\theta)$ 在足够远处为零。微积分基本定理给 $f(x)=-\int_0^\infty \nabla f(x+r\theta)\cdot\theta\,dr$。先取绝对值再积分球面方向，得到
+$$
+|f(x)|\le\frac1{d\omega_d}\int_{\mathbb S^{d-1}}\int_0^\infty|\nabla f(x+r\theta)|\,dr\,d\theta
+=\frac1{d\omega_d}I_1(|\nabla f|)(x).
+$$
+右端相等用的是 $dy=r^{d-1}dr\,d\theta$。现按定理 10.3 取 $\alpha=1$，则 $q=dp/(d-p)$，对上式取 $L^q$ 范数即得要求。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** Plancherel 给
+$$
+\sum_j\|R_j f\|_2^2
+=\int_{\mathbb R^d}\sum_j\frac{\xi_j^2}{|\xi|^2}|\widehat f(\xi)|^2\,d\xi
+=\|f\|_2^2.
+$$
+同样，$R_j^2$ 的乘子是 $-\xi_j^2/|\xi|^2$，求和在零频之外恒等于 $-1$。当 $d\ge2$ 时，每个单独乘子的模至多为一，只有频率完全沿该坐标轴时才取一；例如把 Fourier 支撑放到远离该轴的一个小球，就能使单个分量的范数严格变小。总等距是所有分量合起来的事实。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 从 $x=Oy$、$|\det O|=1$ 可得 $\widehat{f_O}(\xi)=\widehat f(O^{-1}\xi)$；先对 Schwartz 函数换元，再以 $L^2$ 稠密性推广。对右端逐分量变换，其乘子表达向量为
+$$
+O\left(-i\,\frac{O^{-1}\xi}{|O^{-1}\xi|}\widehat f(O^{-1}\xi)\right)
+=-i\,\frac{\xi}{|\xi|}\widehat f(O^{-1}\xi).
+$$
+这正是 $Rf_O$ 的变换，故由 Plancherel 得结论。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 对 $j\ne1$，被积核的分子是 $-y_j$，在关于第 $j$ 坐标反射时变号，其余因子与单位球不变，故积分为零。第 $1$ 分量分子 $r-y_1>0$，故积分严格为正。将分子和分母都除以相应的 $r$ 次数，
+$$
+r^d R_1 f(r e_1)=c_d\int_{|y|<1}
+     \frac{1-y_1/r}{|e_1-y/r|^{d+1}}\,dy
+\longrightarrow c_d\omega_d,
+$$
+因为有界 $y$ 上的收敛可在 $r\ge2$ 用统一有界的被积函数控制。$d=3$ 时 $c_3=1/\pi^2$、$\omega_3=4\pi/3$，乘积是 $4/(3\pi)$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 在所给锥中对 $|y|<1$，$x_1-y_1\ge |x|/2-1\ge |x|/4$，以及 $|x-y|\le |x|+1\le 5|x|/4$。故支撑外积分公式给
+$$
+R_1 f(x)\ge c_d\,\omega_d\,\frac{1}{4}(5/4)^{-(d+1)}|x|^{-d}.
+$$
+该锥占一块正球面测度，积分下界是正常数乘 $\int_4^\infty r^{-1}\,dr=\infty$。因此可积的 $f$ 也可能给出不可积的 $R_1f$，这没有超出定理所给弱型保护。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 两次 Riesz 乘子相乘得 $-\xi_i\xi_j/|\xi|^2$，而 $-\Delta u$ 的乘子是 $4\pi^2|\xi|^2$。复合后乘子为 $-4\pi^2\xi_i\xi_j$，与 $\partial_i\partial_j u$ 相同，所以在 $L^2$ 中两者相等。这里 $-\Delta u\in L^p\cap L^2$，且两个 $R$ 都在两个空间中有界并相容；先对 $R_j$ 再对 $R_i$ 用定理 11.2，即得 $\|\partial_i\partial_j u\|_p\le C_{d,p}\|\Delta u\|_p$。在所用 Fourier 归一化下没有遗留 $2\pi$ 因子。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解 12.1。** 记 $K_j(z)=2^{jd}\check\psi(2^jz)$，其中 $\int K_j=0$。故
+$$
+\Delta_jf(x)=\int K_j(z)\bigl(f(x-z)-f(x)\bigr)\,\mathrm dz .
+$$
+被积函数的绝对积分不超过 $A\int |K_j(z)||z|^\alpha\,\mathrm dz$，按 $w=2^jz$ 换元得 $A2^{-j\alpha}\int|\check\psi(w)||w|^\alpha\,\mathrm dw$。后一个常数有限，因为 $\check\psi$ 为 Schwartz 函数。这在所有 $x$ 上有效，关键是零均值允许减去常量值 $f(x)$；若直接用 $A$ 估 $f(x-z)$，就读不出任何变小的频率权重。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解 12.2。** 缩放给出 $\widehat u_j(\xi)=2^{-j(d/2+s)}\widehat a(2^{-j}\xi)$，故换元后
+$$
+\|u_j\|_{H^s}^2
+=\int (2^{-2j}+|\zeta|^2)^s|\widehat a(\zeta)|^2\,\mathrm d\zeta .
+$$
+在 $\widehat a$ 的环带支撑上，括号内的数在固定正区间内，所以不管 $s$ 正负，都得一致有界。另一方面 $\|u_j\|_\infty=2^{j(d/2-s)}\|a\|_\infty$，当 $s<d/2$ 时趋于无穷。若 $s=d/2$，这一组例子的最大范数恰好保持常数，不能用它判定临界阶是否有嵌入。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解 12.3。** 用 Plancherel，
+$$
+\|\nabla\Delta_j f\|_2^2
+=4\pi^2\int |\xi|^2|b_j(\xi)\widehat f(\xi)|^2\,\mathrm d\xi .
+$$
+当 $j\ge1$，被积函数的非零部分满足 $|\xi|\ge2^{j-1}$，立即得到下界。低频块允许频率无限接近零：取 $f$ 的 $L^2$ 范数为一、Fourier 支撑在半径 $\varepsilon<1$ 的球内，此时 $\Delta_0 f=f$，而 $\|\nabla f\|_2\le2\pi\varepsilon$。让 $\varepsilon$ 任意小，就排除了固定的正反向常数。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解 12.4。** $f-S_Jf$ 的乘子为 $1-\chi(2^{-J}\xi)$，绝对值至多一，且在 $|\xi|\le2^J$ 时为零。其余区域有 $(1+|\xi|^2)^{r-s}\le2^{-2J(s-r)}$，乘回 Sobolev 权并积分即得所述界。再取固定小频率包 $\widehat a$（支撑在半径 $1/4$ 的球内）平移到 $4\cdot2^J e_1$ 附近，得到 $f_J$。为这一频包 $S_Jf_J=0$，而 $\|f_J\|_{H^r}/\|f_J\|_{H^s}\asymp 2^{-J(s-r)}$。任何附加正指数的幂衰减都比这个比率更小，不能对全部输入保持相同的常数。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解 12.5。** 由 (12.3) 对零阶导数的界及 Cauchy–Schwarz，
+$$
+\sum_{j\ge0}\|\Delta_j f\|_\infty
+\le C_d\left(\sum_{j\ge0}2^{-2j(s-d/2)}\right)^{1/2}
+       \left(\sum_{j\ge0}2^{2js}\|\Delta_jf\|_2^2\right)^{1/2}
+\le C_{d,s}\|f\|_{H^s}.
+$$
+第一组级数因 $s>d/2$ 有限，第二组由 (12.2) 控制。每个频带的连续代表来自绝对可积的 Fourier 逆积分，所以这些代表的和在全空间上一致收敛到一个连续有界函数。部分和又在 $L^2$ 中趋于 $f$，取一个几乎处处收敛的子列可知一致极限确为 $f$ 的代表。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解 13.1。** 低频因子频率半径为 $2^{k-3}$，高频块的内缘为 $2^{k-1}$，相加后每个和向量的大小至少为 $(3/8)2^k$。$k\ge4$ 时这至少是 $6>2$，所以与 $\Delta_0$ 的支撑完全不交。对 $\ell\ge1$，若 $\ell\le k-3$，输出环带的上缘 $2^{\ell+1}\le 2^{k-2}<(3/8)2^k$，没有重叠；若 $\ell\ge k+3$，输出环带的下缘 $2^{\ell-1}\ge4\cdot2^k>(17/8)2^k$，同样没有重叠。故可能发生的范围可缩到 $k-2\le\ell\le k+2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解 13.2。** $f_N$、$g_N$ 的 Fourier 支撑分别在以 $Ne_1$、$-Ne_1$ 为中心的半径 $1/8$ 球内，都是很高的同阶频率（令 $N$ 增大）。相乘时两个调制因子相消，$f_Ng_N=a^2$。其 Fourier 支撑是两个低频包相加后的子集，包含在半径 $1/4$ 的球内；因此 $\Delta_0(f_Ng_N)=a^2$，而所有高频块为零。输入频率再大也不会改变输出这一低频位置，故同阶组没有像低乘高那样的环带内缘。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解 13.3。** 在 $1\le\ell\le N$ 中，$b_\ell=(N-\ell+1)/\sqrt N$，所以
+$$
+\sum_{\ell=1}^N |b_\ell|^2
+=\frac1N\sum_{i=1}^N i^2=\frac{(N+1)(2N+1)}6 .
+$$
+而 $\|a\|_{\ell^2}^2=1$。可见不带衰减的单侧求和在上述有限段上的算子范数也随 $N$ 增大，不能把 (13.3) 的几何权直接改成全为一。取 $s=0$ 时，真实乘积仍可从逐点 $|fg|\le\|f\|_\infty |g|$ 推出 $\|fg\|_2\le\|f\|_\infty\|g\|_2$；这个例子否定的是特定的频带求和方法，不是乘积结论。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解 13.4。** 记代数乘积界为 $\|uv\|_{H^s}\le C\|u\|_{H^s}\|v\|_{H^s}$，取 $C\ge1$。若 $\|f\|_{H^s},\|g\|_{H^s}\le R$，用分解
+$$
+f^m-g^m=(f-g)\sum_{j=0}^{m-1} f^{m-1-j}g^j .
+$$
+每一项都含 $m$ 个因子，其中一个为 $f-g$，其余至多为 $R$，不出现的因子直接省略（不必将常数函数 $1$ 作为 $H^s$ 因子）。对每项逐次应用 $m-1$ 次代数界，得
+$$
+\|f^m-g^m\|_{H^s}\le m C^{m-1} R^{m-1}\|f-g\|_{H^s}.
+$$
+$m=1$ 时该式即恒等，故也覆盖最低次数。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解 13.5。** 写 $k_j(z)=2^{jd}k(2^jz)$。两个卷积相减得
+$$
+S_j(au)(x)-a(x)S_j u(x)
+=\int k_j(z)\bigl(a(x-z)-a(x)\bigr)u(x-z)\,\mathrm dz .
+$$
+差值绝对值至多 $\operatorname{Lip}(a)|z|$，而平移不改变 $u$ 的 $L^2$ 范数。用积分形式的三角不等式，左端范数至多 $\operatorname{Lip}(a)\|u\|_2 \int |z||k_j(z)|\,\mathrm dz$。缩放将最后的积分化为 $2^{-j}\int|w||k(w)|\,\mathrm dw$，有限性来自固定的 Schwartz 核。发生一次相减后只付出一个距离因子，所以需要第一绝对矩，不需要更高的核矩。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解。** $p=2$ 时 $\sigma=w^{-1}$，所以 $\langle w\rangle_I=(1+9)/2=5$、$\langle\sigma\rangle_I=(1+1/9)/2=5/9$，局部特征为 $25/9$。输入 $f=\sigma\mathbf1_I$ 满足 $\|f\|_{L^2(w)}^2=\int_I \sigma^2w=5/9$。在 $I$ 上 $Mf\ge\langle\sigma\rangle_I=5/9$，故 $\|Mf\|_{L^2(w)}^2\ge (5/9)^2w(I)=125/81$。输出范数与输入范数之比至少是 $\sqrt{(125/81)/(5/9)}=5/3$，即区间特征的平方根。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解。** 若 $A_p$ 特征无穷，不等式自动成立；否则令 $\theta=(p-1)/(q-1)\in(0,1)$。$w^{-1/(q-1)}=\sigma^\theta$，由凹函数的 Jensen 不等式，$\langle\sigma^\theta\rangle_I\le\langle\sigma\rangle_I^\theta$。取 $q-1$ 次幂并乘 $\langle w\rangle_I$，右侧恰是 $p$ 时的区间特征上界，取上确界即得结论。反向包含不成立：取指数 $\beta=(p+q-2)/2$，则 $p-1<\beta<q-1$，且 $\beta>-1$。命题 14.4 给 $|x|^\beta\in A_q$，而其倒数幂在零附近不能满足 $A_p$ 的局部可积要求。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解。** 对 $p=3,w=|x|$，在 $(-r,r)$ 的两个平均分别为 $r/2$ 与 $2/\sqrt r$，因为 $\sigma=|x|^{-1/2}$。乘上倒数平均的平方得到 $2$，不依赖 $r$。换成 $|x|^2$ 后，$\sigma=|x|^{-1}$，任一个含零的对称区间上都不可积；原权平均大于零，因而特征为无穷，不能靠一个更大的有限常数补救。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解。** 在 $E$ 上把 $1$ 分解成 $w^{1/p}\sigma^{1/p'}$，Hölder 给 $|E|^p\le w(E)\sigma(E)^{p-1}\le w(E)\sigma(I)^{p-1}$。由 $A_p$ 条件，$\sigma(I)^{p-1}\le K|I|^p/w(I)$。合并便得到 $w(E)/w(I)\ge K^{-1}(|E|/|I|)^p$。将大区间换成 $2I$，小集合取原区间 $I$，可得 $w(I)/w(2I)\ge K^{-1}2^{-p}$，或等价地 $w(2I)\le2^pK\,w(I)$。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解。** 在标准网格的每一层，零都是边界，所以每个二进区间要么只碰到负半轴，要么只碰到正半轴（零点的赋值无关）。负半轴项恒为一；正半轴的各区间继承整条实线幂权 $|x|^{1/2}\in A_2$ 的统一上界。故二进特征有限。跨零的 $(-r,r)$ 却有 $\langle w\rangle_{(-r,r)}=1/2+\sqrt r/3$、$\langle w^{-1}\rangle_{(-r,r)}=1/2+1/\sqrt r$，乘积至少 $1/(2\sqrt r)$，随 $r\downarrow0$ 无界。单一标准网格没有检验到横跨零的这类区间。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解。** 全区间平均为 $(1\cdot0+1\cdot6+2\cdot1+4\cdot2)/8=2$。左、右两半的平均分别为 $3$ 与 $5/3$。每格取自己的常数、所在半区平均与全区平均的最大值，得 $(3,6,2,2)$。在 $\lambda=2$ 时，严格超阈值的只有前两格，质量合计 $2$，其 $h$ 积分为 $6$；因此 $\lambda\mu(E_\lambda)=4\le6$。后两格的极大值恰等于阈值，不计入严格超水平集。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解。** $p=3$ 时 $\sigma=s^{-1}$，令 $H=M^\mathcal D_\sigma(f/\sigma)$，则 $G=H^2/s^2$。于是
+$$
+\|G\|_{L^{3/2}(w)}^{3/2}
+=\int (H^2/s^2)^{3/2}s^2\,dx
+=\int H^3s^{-1}\,dx
+$$
+给出 $\|G\|_{L^{3/2}(w)}=\|H\|_{L^3(\sigma)}^2$。同样，$\|f/\sigma\|_{L^3(\sigma)}^3=\int |fs|^3s^{-1}\,dx=\|f\|_{L^3(w)}^3$。从 $(M_{\mathcal D}f)^2\le K M^\mathcal D_wG$ 出发，先用 $r=3/2$ 得常数 $3$，消去平方后是 $\sqrt3$；再用 $r=3$ 得常数 $3/2$。二者相乘，得到 (15.2) 中 $K^{1/2}$ 之前的 $3\sqrt3/2$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解。** 标准网格每一层都在零处分开，不能容纳跨零的 $I$。因为 $3|I|=3/4$，满足 $2^k>3|I|$ 的最小尺度是 $2^0=1$。在 $\tau=1/3$ 的网格取 $j=-1$，区间为 $[-2/3,1/3)$；在 $\tau=2/3$ 的网格同取 $j=-1$，区间为 $[-1/3,2/3)$。它们都包含 $I$，长度均为 $1$，与 $I$ 的长度之比为 $4$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解。** 在 $(0,1)$，两个平均分别为 $1/(2-\varepsilon)$ 和 $1/\varepsilon$，所以局部特征为 $1/[(2-\varepsilon)\varepsilon]$。又 $\|f_\varepsilon\|_{L^2(w_\varepsilon)}^2=\int_0^1x^{-1+\varepsilon}\,dx=1/\varepsilon$。前章的全局上界给 $[w_\varepsilon]_{A_2}\le C/\varepsilon$，而由从零到 $x$ 的平均，输出范数与输入范数之比至少为 $1/\varepsilon$。若指数改成 $1/2$，右侧至多为固定常数乘 $\varepsilon^{-1/2}$，比准确的比值下界增长得慢，故对充分小的 $\varepsilon$ 失败。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解。** 居中区间都是含 $x$ 的区间，所以 $M_cf\le Mf$。反过来，给定任意含 $x$ 的区间 $I$，以 $x$ 为中心取一个覆盖它的区间 $J$，半径取 $x$ 到两端较大的距离。则 $|J|\le2|I|$，并且 $\langle|f|\rangle_I\le (|J|/|I|)\langle|f|\rangle_J\le2M_c f(x)$；端点禁入时可把 $J$ 放大后取极限。取上确界得到 $Mf\le2M_cf$。这个比较常数不依赖 $w$，故强型有界的充要条件在两版本之间相同；若居中算子能用严格更小的权指数，则普通算子也能，和反例矛盾。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解答 16.1。** 取 $H(z)=\exp((1-z)\log A+z\log B)$，它在闭带的模为 $A^{1-\operatorname{Re}z}B^{\operatorname{Re}z}$，有界，且同时在两边和每个内点取等。若 $A\ne B$ 则非恒定；若 $A=B$，也可取常数。若左边恒为零，右边由闭带有界性可取某个正上界 $B$。三线引理给 $|H(\theta)|\le\delta^{1-\theta}B^\theta$ 对每个 $\delta>0$ 成立，所以 $H$ 在 $0<\theta<1$ 为零，恒等定理延伸到整条开带，再由连续性延伸到闭带。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解答 16.2。** 高斯的变换仍为该高斯，两边待用的范数都有正的有限值。若 $\|\widehat g\|_q\le A\|g\|_p$ 对所有高斯缩放成立，以 $g=f_\lambda$ 代入后得到
+$$
+\lambda^{-1+1/q+1/p}\le A\|f\|_p/\|\widehat f\|_q.
+$$
+若左端指数为正就令 $\lambda\to\infty$，若为负就令 $\lambda\to0$，都会矛盾。取 $1/\infty=0$，无穷范数的缩放也正好满足相同公式。反之指数和为 $1$ 只避免了一个尺度矛盾；命题 16.4 的分离频带仍在共轭指数下产生无界比值，$p=\infty$ 的反例见练习 16.5。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解答 16.3。** 直接积分得 $\widehat f(\xi)=\sin(2\pi a\xi)/(\pi\xi)$，在零点连续取值 $2a$。它在原点附近有界，远端模至多为 $1/(\pi|\xi|)$，故对每个 $q>1$ 可积到 $q$ 次方，并是有界函数。对 $q=1$，置 $u=2\pi a\xi$；在每个 $[n\pi+\pi/6,n\pi+5\pi/6]$ 上，$|\sin u|\ge1/2$ 且 $u\le(n+1)\pi$，积分从下由固定常数乘 $1/(n+1)$ 控制，和发散。若 $2\le q\le\infty$，取 $p=q'$，于是 $\|\widehat f\|_q\le(2a)^{1-1/q}$。在 $q=2$ 与 $q=\infty$ 处由 Plancherel 与零点取值得等号。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解答 16.4。** 对圆周上的单函数 $f$ 和有限支撑测试序列 $g$，假定两者的 $p$ 范数为 $1$。用原证明的 $p(1-z/2)$ 同时定义 $f_z,g_z$，但把 $H$ 改为有限和 $\sum_n \widehat{f_z}(n)g_z(n)$。依旧全纯且闭带有界。左边用 $|\widehat{f_z}(n)|\le\|f_z\|_1$ 和 $\|g_z\|_{\ell^1}=1$，右边用[第三章](03_l2_parseval_and_projections.md)的 Parseval 恒等式与 $\|g_z\|_{\ell^2}=1$。第三章若用角坐标，代入角度 $2\pi x$ 即得这里的归一化。三线引理后，对任意有限集合上的单位 $\ell^p$ 测试取上确界即给该集合上的 $\ell^{p'}$ 范数界，扩张有限集合得到整个序列的界。圆周测度为 $1$，在 $L^p$ 逼近也在 $L^1$ 逼近，所以每项系数收敛到原积分，界可推广到所有 $f\in L^p$。取 $f(x)=e^{2\pi i n_0x}$，其 $p$ 范数为 $1$ 且系数是单点的 $1$，说明常数不能变小。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解答 16.5。** 归纳中 $P_r,Q_r$ 的幂为 $0,\ldots,2^r-1$，而乘上 $z^{2^r}$ 后的幂位于 $2^r,\ldots,2^{r+1}-1$，没有重叠，因此得到完整的 $\pm1$ 系数。由 $|A+B|^2+|A-B|^2=2(|A|^2+|B|^2)$，在单位圆上 $|P_r|^2+|Q_r|^2=2^{r+1}$，所以 $|P_r|\le2^{(r+1)/2}$。各调制对应整数平移的互不相交频带，故 $\|\widehat f_r\|_1=2^r\|\psi\|_1$；原函数则有 $\|f_r\|_\infty\le2^{(r+1)/2}\|h\|_\infty$。范数之比从下至少为 $2^{(r-1)/2}\|\psi\|_1/\|h\|_\infty$，趋于无穷。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解答 17.1。** 置 $y=\lambda(x-\alpha)$，位置密度是原密度在 $y\mapsto\alpha+y/\lambda$ 下的推前，中心和方差为 $\alpha+a/\lambda$、$\sigma_x^2/\lambda^2$。Fourier 变换为 $\widehat g(\xi)=\lambda^{-1/2}e^{-2\pi i(\xi-\beta)\alpha}\widehat f((\xi-\beta)/\lambda)$，先在光滑类换元，再按 Plancherel 逼近。因此频率中心、方差为 $\beta+\lambda b$、$\lambda^2\sigma_\xi^2$。记 $Sf(x)=\lambda^{1/2}e^{2\pi i\beta x} f(\lambda(x-\alpha))$；这是等距映射。中心化后 $U_g=\lambda^{-1}SU$、$V_g=\lambda SV$（对后者用弱导数或 Fourier 公式），所以 $C_g=C$。位置和频率的标准差乘积、带协方差的行列式均不变。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解答 17.2。** 取 $t=1/(4\pi s^2)$，并在定理的 Gaussian 中置中心为 $a_0,b_0$。由 Gaussian 二阶矩，$\sigma_x^2=1/(4\pi t)=s^2$；由 $(D-b_0)f=(c+it)(x-a_0)f$，$\sigma_\xi^2=(c^2+t^2)s^2$。于是选
+$$
+c=\pm\sqrt{r^2/s^2-t^2}.
+$$
+根号下非负恰是 $sr\ge1/(4\pi)$。严格大于时有两个符号不同的相位参数，等于时只可取零；整体常相位仍自由。构造由定理取等，且已核对两个中心。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解答 17.3。** 归一化因子在方差中抵消。令 $I_k=\int_{\mathbb R}x^{2k}e^{-2\pi x^2}\,dx$。对 $x^{2k-1}$ 和 Gaussian 分部积分得 $I_k=(2k-1)I_{k-1}/(4\pi)$，故 $\sigma_x^2=I_2/I_1=3/(4\pi)$，中心为零。微分高斯的变换给 $\mathcal F(xe^{-\pi x^2})(\xi)=-i\xi e^{-\pi\xi^2}$，所以频率中心为零，方差相同。$f$ 可取实值，$Df=-if'/(2\pi)$ 为纯虚，故 $\operatorname{Re}\langle xf,Df\rangle=0$。标准差乘积为 $3/(4\pi)$，是下界三倍。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解答 17.4。** 位置中心为零，方差为 $(2a)^{-1}\int_{-a}^a x^2dx=a^2/3$。上一章的方波变换给
+$$
+|\widehat f(\xi)|^2=\frac{\sin^2(2\pi a\xi)}{2a\,\pi^2\xi^2}.
+$$
+乘 $\xi^2$ 后的积分是常数乘 $\int\sin^2(2\pi a\xi)d\xi$，每个周期有同样正积分，所以无穷。乘 $|\xi|$ 后，令 $u=2\pi a\xi$，在正半轴的每段 $[n\pi+\pi/6,n\pi+5\pi/6]$ 上 $\sin^2u\ge1/4$，从下累加一条发散的调和级数，一阶绝对矩也无穷。频率密度虽为偶函数，但不能据此声称其通常意义下的均值为零：两边的一阶正负矩分别发散。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解答 17.5。** 配方后
+$$
+\sigma_\xi^2(c)=\sigma_\xi^2-C^2/\sigma_x^2+\sigma_x^2(c-C/\sigma_x^2)^2.
+$$
+故最优参数是 $C/\sigma_x^2$ 到闭区间 $[-L,L]$ 的最近点，即 $\min(L,\max(-L,C/\sigma_x^2))$，包括 $L=0$ 的唯一可选值。最小方差比无限制时多
+$$
+\sigma_x^2\bigl(\max(0,|C|/\sigma_x^2-L)\bigr)^2 ,
+$$
+只有无限制参数本来在区间内才没有损失；该公式也解释了到达限制后为何是平方代价而不是线性代价。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解 18.1。** 在 $|z|=1$ 时，$|2-z|^2=5-2(z+\overline z)=5-4\cos\theta$。$P(z)=2-z$ 的根在 $2$，常数项为正，是归一外因子。$|1-2z|^2$ 在圆上同样等于 $5-4\cos\theta$，而此因子的根为 $1/2$。由（18.3），所求圆周平均 $(2\pi)^{-1}\int\log T$ 为 $2\log P(0)=2\log2$；不能将另一因子的常数项代进这个公式。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解 18.2。** $2-2\cos\theta=|1-z|^2$，$5+4\cos\theta=|2+z|^2$，故 $P(z)=(1-z)^2(2+z)$。其常数项二，两个根 $1,-2$ 都不在开单位圆盘中，故这个因子满足唯一的归一条件。在 $z=1$ 的根重数为二；模平方中的 $(2-2\cos\theta)^2$ 在 $\theta=0$ 首项为 $\theta^4$，另一因子在那里为九，故 $T$ 的零阶为四。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解 18.3。** 圆上 $\operatorname{Re}(c_1z)$ 的最小值是 $-|c_1|$，故条件为 $c_0\ge2|c_1|$。若 $c_1=0$，取 $P=\sqrt{c_0}$，包括全零情形。若 $c_1\ne0$，置
+$$
+A=\sqrt{\frac{c_0+\sqrt{c_0^2-4|c_1|^2}}2},\qquad P(z)=A+\frac{c_1}{A}z.
+$$
+$A^2$ 是 $x^2-c_0x+|c_1|^2=0$ 的较大实根，故 $A^2+|c_1|^2/A^2=c_0$，正频率系数恰是 $c_1$。因 $A^2\ge |c_1|$，其根模 $A^2/|c_1|$ 至少为一。临界 $c_0=2|c_1|$ 时恰落在圆上，仍是允许的归一外因子。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解 18.4。** 展开为 $3/2+2\cos\theta+\frac12\cos(2\theta)$。零次部分和是 $3/2$，一次部分和是 $3/2+2\cos\theta$，在 $\theta=\pi$ 为 $-1/2$，不再非负。两者平均为 $3/2+\cos\theta$，最小值 $1/2>0$。第一种做法直接丢掉高频，第二种还把一次频率减半；后一种在一般情形对应以非负 Fejér 核平均，而非直接截断。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解 18.5。** 在单位圆上 $|z-\alpha|=|1-\overline\alpha z|$。将圆内根 $1/2$ 的因子换成 $1-z/2$；另外两个因子可写为 $z-3=-3(1-z/3)$、$z-i=-i(1+iz)$。取总常数的模，得到
+$$
+P(z)=3(1-z/2)(1-z/3)(1+iz).
+$$
+其根为 $2,3,i$，都不在开圆盘内，圆上模平方仍为 $T$，常数项为三，确为归一外因子。原 $|Q(0)|=(1/2)\cdot3\cdot1=3/2$。圆内根被反射出去而圆上模长保留，常数项绝对值随之增倍。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解 19.1。** $G=\left(\begin{smallmatrix}1&u\\\overline u&1\end{smallmatrix}\right)$ 半正定恰在 $|u|\le1$ 时。写 $u=r\xi$、$0\le r\le1$、$|\xi|=1$（若 $u=0$ 可任取 $\xi$）。测度
+$$
+\frac{1+r}{2}\delta_\xi+\frac{1-r}{2}\delta_{-\xi}
+$$
+总质量一，第一矩为 $r\xi=u$。当 $r=1$，矩阵奇异且表示唯一，即单点 $\delta_\xi$；当 $r<1$，矩阵正定，命题 19.2 给出不同表示。仅展示两点构造不意味着所有表示都必须是这种对径两点形式。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解 19.2。** $G=\left(\begin{smallmatrix}1&0&s\\0&1&0\\s&0&1\end{smallmatrix}\right)$，特征值为 $1,1+s,1-s$。所以 $|s|<1$ 的最少原子数为三，$s=\pm1$ 时为二。设 $|s|<1$，选 $\cos\theta=x=-(1+s)/2\in(-1,0)$，在 $1$ 给权 $-x/(1-x)$，在 $e^{i\theta},e^{-i\theta}$ 各给权 $1/[2(1-x)]$。三权严格正，总和一，第一矩为零。第二矩为
+$$
+\frac{-x+2x^2-1}{1-x}=-2x-1=s.
+$$
+若 $s=1$，取 $\pm1$ 上各半权；若 $s=-1$，取 $\pm i$ 上各半权。两个端点均奇异，由命题 19.2 表示唯一。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解 19.3。** $G=I$，最少原子数 $n+1$。任一恰有这么多原子的表示，在其 $L^2(\mu)$ 中使 $1,z,\ldots,z^n$ 成为正交规范基。乘 $z$ 是酉算子，将前 $n$ 个基向量送到后 $n$ 个，所以最后一个 $z^n$ 的像 $z^{n+1}$ 必是常函数的模一倍数，即 $z^{n+1}=\xi$ 在全部原子上成立。正好有 $n+1$ 个不同原子，因此用尽了这个方程的全部根。等权测度在这些根上的 $k$ 次矩为零（$1\le k\le n$，由单位根求和），且总重一。给定这些点时，前 $n+1$ 个矩由 Vandermonde 可逆性唯一确定权重，因此所有最少原子表示都只能是等权。反过来这类旋转等权测度确实满足全部读数，包括 $n=0$ 的单点情形。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解 19.4。** 此时 $G=\left(\begin{smallmatrix}1&1&0\\1&1&1\\0&1&1\end{smallmatrix}\right)$。对 $a=(1,-2,1)$，计算 $a^*Ga=1+4+1-4-4=-2$，故不半正定。另一个核对是，若有表示，$\int|1-z|^2\,d\mu=2-2\operatorname{Re}m_1=0$，故质量全在 $z=1$，此时必有 $m_2=1$，与所给零矛盾。各矩单独模长受控，没有检查这些矩彼此是否兼容。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解 19.5。** 将 $a=(i,-1-i,1)$ 代入 $G$ 可逐行得 $Ga=0$。它对应 $p(z)=z^2-(1+i)z+i=(z-1)(z-i)$，因此任一表示都只能在 $1,i$ 两点上。写权重 $w_1,w_i$，由 $w_1+w_i=1$ 和 $w_1+iw_i=(2+i)/3$ 得 $w_1=2/3,w_i=1/3$。第二矩为 $2/3-1/3=1/3$，故这两点和权重确为正表示。由不同两点各有正权重，相关 Gram 矩阵秩为二，所以不能再压为单点。
+
+</div>

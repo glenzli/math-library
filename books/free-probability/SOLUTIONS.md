@@ -679,3 +679,412 @@ $$
 **练习 10.5 解答。** 证明中的 $v\le(\eta+tv)^{-1}$ 等价于 $tv^2+\eta v-1\le0$。取正根给出细化的上界。等号要求 $|\omega-x|=\eta+tv$ 对 $\mu$ 几乎处处成立，也就是 $x=\Re\omega$ 几乎处处。因此 $\mu$ 必是这个点的点质量；这时 $m=(\omega-x)^{-1}$ 纯虚，故 $\Re\omega=\Re z$。反之，若 $\mu=\delta_{\Re z}$，例 10.3 给平移半圆，由关于 $\Re z$ 的对称，$m(z)$ 纯虚，于是积分核每处取到上述等号。故条件充分必要。
 
 </div>
+
+## 第十一章　两个自由量相乘，谁能与另一种颜色同桌
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解。** 为简写，用 $12|3$ 表示 $\{1,2\}$、$\{3\}$ 两块。对 $\gamma=(123)$ 逐一用 $\beta=\alpha^{-1}\gamma$ 得
+$$
+K(1|2|3)=123,\quad K(123)=1|2|3,\quad
+K(12|3)=1|23,\quad K(13|2)=12|3,\quad K(1|23)=13|2.
+$$
+例取 $12|3$，弦 $(1,2)$ 把 $\bar1$ 单独围在一侧，$\bar2,\bar3$ 在另一侧，因此正得 $K=1|23$。这也说明用的是先作用 $\gamma$ 再作用 $\alpha^{-1}$ 的右补公式。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解。** 对 $n=1$ 只有一块，$\kappa_1(ab)=f_1g_1$；对 $n=2$，单块和全拆分互补，$\kappa_2(ab)=f_2 g_1^2+f_1^2g_2$。对 $n=3$，单块与三个单点互补；其它三种各有一对与一个单点，其补也同型，所以
+$$
+\kappa_3(ab)=f_3g_1^3+f_1^3g_3+3f_2f_1g_2g_1.
+$$
+三项都由联合分拆给出，不是 $f_3g_3$；黑和白同时各为完整三块的画会交叉。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解。** 直接看 $(ab)^n$，因子是中心化的 $a,b$ 交错词，按自由性定义，期望为零。也可用累积量：$f_1=g_1=0$，若公式的一项非零，则 $\pi$ 和 $K(\pi)$ 均无单点块，于是各自块数至多 $\lfloor n/2\rfloor$，总块数至多 $n$。这和 $|\pi|+|K(\pi)|=n+1$ 矛盾。所以每阶乘积累积量为零，矩累积量关系给出所有正阶矩为零。这个结论不意味着代数元素 $ab$ 必为零。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解。** 投影满足 $a^2=a,b^2=b$，故 $f_1=p,f_2=p-p^2,g_1=q,g_2=q-q^2$。由练习 11.2，
+$$
+m_1=pq,\qquad
+m_2=(pq)^2+(p-p^2)q^2+p^2(q-q^2)=pq(p+q-pq).
+$$
+迹的循环性使这两项也等于 $a^{1/2}ba^{1/2}$ 的矩。当 $p=q=1/2$，$m_1=1/4,m_2=3/16$，方差为 $3/16-(1/4)^2=1/8$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解。** $a$ 的特征值为 $1,2$，$b$ 的特征值为 $1,3$，都正定，而
+$$
+ab=\begin{pmatrix}2&1\\2&4\end{pmatrix},\qquad
+a^{1/2}ba^{1/2}=\begin{pmatrix}2&\sqrt2\\\sqrt2&4\end{pmatrix}.
+$$
+前者非对称，后者是正自伴矩阵。两者迹均为 $6$；平方时两个对角元均分别为 $6,18$，平方的迹同为 $24$。归一化后对应的两个迹矩是 $3,12$。一般的迹矩相等来自循环性，只有从边际律确定这些数值时才需要自由性。
+
+</div>
+
+## 第十二章　把自由乘法的分拆表写成一次函数相乘
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解。** 标量的 $\psi_a(z)=cz/(1-cz)$，所以 $\psi_a^{\langle-1\rangle}(u)=u/(c(1+u))$，从而 $S_a=1/c$。对任意均值非零的量 $b$，其缩放 $cb$ 满足 $\psi_{cb}(z)=\psi_b(cz)$，复合逆于是除以 $c$，正给 $S_{cb}=S_b/c$。这与乘法公式相合；在正实现中也有 $(c1)^{1/2}b(c1)^{1/2}=cb$，即把谱按 $x\mapsto cx$ 推前，不需另作随机混合。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解。** 第 $n$ 阶累积量在缩放后为 $\lambda c^n$，所以 $f(z)=\lambda c z/(1-cz)$。解 $u=f(z)$ 得 $f^{\langle-1\rangle}(u)=u/[c(\lambda+u)]$，故
+$$
+S(u)=\frac{1}{c(\lambda+u)}.
+$$
+常数项为 $1/(c\lambda)$，取倒数得到一阶矩 $c\lambda$，与一阶累积量完全相同。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解。** 每份的 $S(u)=1/(1+u)$，所以三份依次卷积后 $S(u)=1/(1+u)^3$。由式（12.1）得到 $\psi^{\langle-1\rangle}(u)=u/(1+u)^4$，故 $w=\psi(z)$ 满足 $w=z(1+w)^4$。比较一次、二次项得 $m_1=1,m_2=4$。例题 12.3 的形式留数推导同样适用，只需把指数 $3$ 换成 $4$，得到 $m_n=n^{-1}\binom{4n}{n-1}=(3n+1)^{-1}\binom{4n}{n}$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解。** 每个正阶矩都是 $p$，所以 $\psi(z)=pz/(1-z)$、$\psi^{\langle-1\rangle}(u)=u/(p+u)$，$S(u)=(1+u)/(p+u)$。两投影谱的乘法后
+$$
+\psi^{\langle-1\rangle}(u)=\frac{u(1+u)}{(p+u)(q+u)}
+=\frac{u}{pq}+\frac{pq-p-q}{(pq)^2}u^2+O(u^3).
+$$
+将 $u=m_1z+m_2z^2+O(z^3)$ 代入并逐阶系数与 $z$ 比较，得 $m_1=pq$、$m_2=pq(p+q-pq)$，与练习 11.4 一致。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解。** 先反演 $f_a$ 的头两项，有 $f_a^{\langle-1\rangle}(u)=u/\alpha-a_2u^2/\alpha^3+O(u^3)$。于是
+$$
+S_a(u)S_b(u)=\frac1{\alpha\beta}
+-\left(\frac{a_2}{\alpha^3\beta}+\frac{b_2}{\alpha\beta^3}\right)u+O(u^2).
+$$
+乘积的一阶累积量由常数项读出为 $\alpha\beta$，一次系数按同样的逆公式等于 $-\kappa_2(ab)/(\alpha\beta)^3$，故 $\kappa_2(ab)=a_2\beta^2+\alpha^2b_2$。若 $\alpha=0$ 且 $f_a$ 的首项次数至少二，那么与任何零常数项的普通幂级数复合后仍不会产生一次项；因而 $f_a^{\langle-1\rangle}$ 在此类级数中不存在，不能用这一路 $S$ 乘法。上章的分拆公式仍成立。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**13.1 解。** 该对称律在 $-1,1$ 上等权，前四个矩依次为 $0,1,0,1$。中心化消掉单点块，所以 $\kappa_1=0,\kappa_2=1,\kappa_3=0$；四阶由一个四元块和两种非交叉配对组成，故 $\kappa_4=1-2=-1$。应用 (13.1) 后，$S_N$ 的前四矩是 $0,1,0,2-1/N$。前三个都与半圆相同，而有限 $N$ 的第四矩不同。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**13.2 解。** 对任意 $A>2$，用第 $2r$ 阶矩给 $\mu\{|x|\ge A\}\le C_r/A^{2r}\le(4/A^2)^r$。令 $r\to\infty$ 得到这一事件概率为零，再让 $A\downarrow2$，支撑只能在 $[-2,2]$。相反，对 $M>2$，在 $\pm M$ 各放 $1/(2M^2)$ 的质量，剩下放在零，二阶矩恒为一，却在远离该区间处保留正质量。统一方差只控制尾质量，不让每个近似的支撑立刻截断。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**13.3 解。** 所有权重平方和恰为一，方差也是一，且最大权重
+$$
+\frac{N}{\sqrt{N(N+1)(2N+1)/6}}=O(N^{-1/2})\longrightarrow0 .
+$$
+固定的有界谱律给一致的算子范数，因此可以用命题 13.3。三阶累积量是
+$$
+\kappa_3(X_1)\frac{\sum_{j=1}^N j^3}{(\sum_{j=1}^N j^2)^{3/2}}
+=\kappa_3(X_1)\frac{[N(N+1)/2]^2}{[N(N+1)(2N+1)/6]^{3/2}}.
+$$
+分子首项 $N^4/4$、分母首项 $N^{9/2}/3^{3/2}$，故要求的极限为 $(3\sqrt3/4)\kappa_3(X_1)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**13.4 解。** 因单点块权重为零，五个位置只能放成一个五元块或一个二元块加一个三元块。两个块时，二元块若不是圆上相邻的点对，它的弦两侧都会有三元块的点，必与把三元块连起来的边交叉；若是相邻点对则可行。圆上恰有五个相邻点对（含首尾），所以有五种。于是
+$$
+\varphi(S_N^5)=\kappa_5(S_N)+5\kappa_3(S_N)\kappa_2(S_N)
+=N^{-3/2}\kappa_5(X_1)+5N^{-1/2}\kappa_3(X_1).
+$$
+上式的第一项对应单块，第二项对应所有这五个分拆，不得将交叉的点对也算入。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**13.5 解。** 每行取一组自由同分布的 $\{-1,1\}$ 等权型元，权重为 $(1,0,\ldots,0)$。这一组构造可以由第八章的自由实现得到；也可取一列固定的自由元，然后在第 $N$ 行只拿前 $N$ 项。算子范数一、总加权方差一，但求和就是该行第一个元，谱律恒为等权两点，不收敛到半圆。此时 $\max|a_{N,j}|=1$，所以高阶累积量上界中的 $\max|a_{N,j}|^{r-2}$ 不趋零；实际上四阶累积量恒为 $-1$。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**14.1 解。** 写 $Y=pXp$、$b=\tau(X)$。一阶式给 $\tau_p(Y)=b$；二阶给 $\kappa_2^{(p)}(Y)=t(\tau(X^2)-b^2)$。将一阶平方加回去，得
+$$
+\tau_p(Y^2)=t\tau(X^2)+(1-t)b^2 .
+$$
+当 $t=1$ 时两个矩恢复原值；当 $t\downarrow0$ 时，均值不变而二阶矩趋于 $b^2$，未再放大尺度的方差趋于零。只有经过 $\sqrt t$ 的再归一化，才保留非退化的波动。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**14.2 解。** 半圆律除了均值与方差外，高阶自由累积量均为零。因此压缩后仍是半圆，均值 $b$，方差 $t\sigma^2$，支撑为 $[b-2\sigma\sqrt t,b+2\sigma\sqrt t]$。在角代数中减去 $bp$ 只是平移到中心零，支撑变成 $[-2\sigma\sqrt t,2\sigma\sqrt t]$，方差仍为 $t\sigma^2$。再除以 $\sigma\sqrt t$ 才得到支撑 $[-2,2]$、方差一的标准半圆律。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**14.3 解。** 压缩后第 $r$ 阶是 $t^{r-1}\lambda a^r=(\lambda/t)(ta)^r$。因此对应的自由泊松速率是 $\lambda/t$，跳幅是 $ta$。一阶累积量仍为 $\lambda a$；二阶由 $\lambda a^2$ 变为 $t\lambda a^2$。两种律都是紧支撑正谱律，识别累积量后即可由矩唯一性认出分布。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**14.4 解。** 直接计算 $pXp=p^3=p$，它在角代数中是单位，所以均值 $\tau_p(p)=1$。若误用 (14.1) 的一阶式，右边却是 $\tau(X)=t<1$。这里 $p,X$ 并不自由：$\tau(pX)=t$，而两边均值之积是 $t^2$。不能在证明中把相同的投影同时当作两个独立的颜色并删除混合块。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**14.5 解。** 原来的均值为零、方差为一、四阶自由累积量为 $-1$。式 (14.3) 给 $\kappa_2^{(p_t)}(Z_t)=1$、$\kappa_4^{(p_t)}(Z_t)=-t$。加上两个非交叉配对，得到 $\tau_{p_t}(Z_t^4)=2-t$。取 $t=1/N$ 即为上一章的 $2-1/N$，但这只是一个检查。完整证明对每个 $r$ 比较 (14.3) 与 (13.1)，两者的累积量都等于 $N^{1-r/2}\kappa_r(X)$，因此所有矩逐项对应，再由紧支撑的矩唯一性得到同谱；不能由方差与四阶矩两个数便下这个结论。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解答。** 两个分式合并给 $G_\mu(w)=(w-3/2)/[w(w-2)]$。取倒数、用多项式除法，得 $h_\mu(w)=-1/2-(3/4)/(w-3/2)$。均值是 $2/4=1/2$，二阶原点矩是 $4/4=1$，方差为 $3/4$。在 $i$ 点，$h_\mu(i)=(-2+3i)/13$：虚部为正，而且 $|h_\mu(i)+1/2|=(3/4)/|i-3/2|=3/(2\sqrt{13})<3/4$，符合 (15.1)。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解答。** $G_{\delta_a}(w)=(w-a)^{-1}$，故 $h_{\delta_a}(w)=-a$ 恒定。以 $\nu$ 作外层反馈时 $f_z(w)$ 恒等于 $z-a$，一次更新就到固定点 $\omega_\mu(z)=z-a$，不取决于输入或 $\mu$ 的形状。另一边 $\omega_\nu(z)=z+h_\mu(z-a)=a+F_\mu(z-a)$。代回 $F_\nu(\omega_\nu)=\omega_\nu-a$，就得到平移后的变换。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解答。** 半圆反馈为 $h_\nu(w)=-tG_\nu(w)$，故 $\omega_\mu=z-tq$。由 $F_\nu(\omega_\nu)=q^{-1}$ 和 $F_\nu(w)=w-tG_\nu(w)$，得到 $\omega_\nu=q^{-1}+tq$。两式相加减 $z$ 等于 $q^{-1}$，符合定理。例取 $\mu=\delta_0,t>0$，则 $q=G_\nu(z)$、$\omega_\nu=z$，而 $q$ 在上半平面内不为零，故 $\omega_\mu=z-tq$ 与 $\omega_\nu$ 不同。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解答。** 两条互相交换的次从属方程完全相同，交换两个解后仍是一个解；唯一性使其相等。由 $h(w)=-1/w$，共同的 $\omega$ 满足 $\omega=z-1/\omega$，即 $\omega^2-z\omega+1=0$。在无穷远处 $\omega\sim z$，所以 $\omega=(z+\sqrt{z^2-4})/2$，平方根取近于 $z$ 的分支。由 $F=2\omega-z$，得 $F(z)=\sqrt{z^2-4}$。在 $z=i$ 取虚部为正的 $\omega$，给 $\omega=i(1+\sqrt5)/2$、$G=1/(i\sqrt5)=-i/\sqrt5$。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解答。** 写 $A=h_\mu'(\omega_\mu(z))$、$B=h_\nu'(\omega_\nu(z))$，则 $\omega_\nu'=1+A\omega_\mu'$ 且 $\omega_\mu'=1+B\omega_\nu'$。消去 $\omega_\nu'$ 得 $\omega_\mu'=(1+B)/(1-BA)$。链式法则给 $BA=f_z'(\omega_\mu(z))$，第十五章固定点处的严格收缩给 $|BA|<1$，故分母不为零。这个论证只在 $\Im z>0$ 有效，没用到实轴导数。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解答。** 对 $(0,0)$，质量和为 $19/20<1$。对和为 $1$ 的两对，$(0,1)$ 的质量和是 $29/20$，给质量 $9/20$；$(1,0)$ 的质量和为 $11/20$，不给原子。对 $(1,1)$，质量和为 $21/20$，给位置 $2$ 的质量 $1/20$。故自由和在 $1,2$ 有这两个原子，另外 $1/2$ 的质量无原子，本章不判定其密度。经典卷积按概率乘积在 $0,1,2$ 处分别给 $7/40,24/40,9/40$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解答。** $(2+iy)^2-4=4iy-y^2$，其模长是 $y\sqrt{16+y^2}$，故 $|G(2+iy)|\sim1/(2\sqrt y)$。但是 $|iyG(2+iy)|\sim\sqrt y/2\to0$。按 (16.1)，若有质量为 $m>0$ 的原子，$G(2+iy)$ 的模长应像 $m/y$ 一样增长；这里只发散到平方根的级别，不能读成正质量。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解答。** 代入原子变换 $G_\eta(w)=1/(w-a)$。在 $w=a+iy$ 有 $iyG_\eta(w)=1$；在 $w=a+\sqrt y+iy$ 为 $i\sqrt y/(1+i\sqrt y)\to0$。两条路径的 $(w-a)G_\eta(w)$ 则恒为一。差异不在于质量变化，而在于只乘上竖直位移时，舍弃了横向位移，所以 (16.2) 中还要乘 $i\Im w/(w-a)$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解答。** 由例 16.4，对于 $n=1,2,3,4$，$0$ 处质量依次为 $4/5,3/5,2/5,1/5$。位置 $1$ 只在 $n=1$ 时还有 $1/5$ 的原子：当 $n\ge2$，$(1/5)n-(n-1)\le0$。当 $n=5$ 后 $0$ 的阈值也不严格满足，$n=5,6$ 没有原子，更没有由不同输入点混合产生的新原子。独立和始终是 $\operatorname{Binomial}(n,1/5)$，在每个 $k=0,\ldots,n$ 的质量都为 $\binom nk(1/5)^k(4/5)^{n-k}>0$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解答。** 两个原子的和为 $1$，质量相加减一给 $m=7/20>0$。按 (16.3)，$\Im\omega_\mu(1+iy)/y\to(3/4)/(7/20)=15/7$，而 $\Im\omega_\nu(1+iy)/y\to12/7$。两值之和 $27/7$ 正是 $1+1/m$。只有两个原子的质量进入这两个斜率，剩余质量的分布只改变更细的误差等性质，不改此极限。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+置 $s=a+b$。在 $w=m_1/z+m_2/z^2+m_3/z^3+O(z^{-4})$ 代入 (17.1) 后，$z^{-2}$ 系数为 $2m_1m_2-m_1^2+m_3-sm_2$，所以
+$$
+m_3=(s-2m_1)m_2+m_1^2
+=ab\{(a+b-2ab)(a+b-ab)+ab\}.
+$$
+在 $a=b=1/2$ 时得 $m_3=5/32$。独立地，角代数中代入 $x=\sin^2 t$，第三矩为 $(2/\pi)\int_0^{\pi/2}\sin^6 t\,dt=(5/6)(3/4)(1/2)=5/16$；全迹还要乘 $a=1/2$，因为其余只有零点质量，结果一致。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+$x_-=0$ 等价于 $a(1-b)=b(1-a)$，即 $a=b$。又有 $1-x_+=[\sqrt{(1-a)(1-b)}-\sqrt{ab}]^2$，故 $x_+=1$ 等价于 $a+b=1$。当 $x_-=0$ 时，(17.3) 用分子 $\sqrt{x}$ 抵消分母的一半次幂，密度按 $x^{-1/2}$ 发散；另一端仿此是 $(1-x)^{-1/2}$。这些函数在足够小的端点邻域中可积且所占质量趋零，故不产生原子。全迹仍可能在零点另有原子，它独立于连续密度，由 (17.2) 的极限决定。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+两项平方根分别是 $3/4,1/4$，故带为 $[1/4,1]$。原子为 $3\delta_0/4$，在 $1$ 处质量为零，剩下连续质量 $1/4$。$P$ 角中零原子是 $(3/4-1/4)/(3/4)=2/3$，连续质量 $1/3$。交换后全迹带和各质量都不改；新角空间只有全迹的 $1/4$，全迹零点质量恰好都在新角外，故角内零原子消失，连续质量变为一。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+$x_-=0$、$x_+=3/4$；全迹原子是 $\delta_0/4+\delta_1/2$，连续质量 $1/4$。去掉角外的零并乘 $4/3$，角谱是
+$$
+\frac23\delta_1+\mathbf1_{(0,3/4)}(x)
+ \frac{2\sqrt{(3/4-x)x}}{3\pi x(1-x)}\,dx .
+$$
+取一阶矩可直接从算子算：$\tau(PQP)/a=ab/a=b=3/4$。因此连续部分给一阶矩 $3/4-2/3=1/12$，即在连续部分的条件下均值为 $1/4$；这与 $1$ 处原子一起组成 $3/4$。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+此时 $PQP=P$，全迹谱为 $(1-a)\delta_0+a\delta_1$，均值为 $a$；角内 $P$ 是单位，谱为 $\delta_1$，均值为一。如果两投影自由，中心化交替乘积的一阶迹 $\tau[(P-aI)(Q-aI)]$ 应为零；今为 $\tau[(P-aI)^2]=a(1-a)>0$。自由公式反会给全迹均值 $a^2$，与 $a$ 不同。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+$a+b-1=5/12$、$a-b=1/12$，故 $m_{11}=5/12,m_{10}=1/12,m_{01}=m_{00}=0$。从 $a$ 里去掉 $m_{10}+m_{11}=1/2$ 得 $u=1/4$，即两个通用副本各为 $1/4$。和的原子为 $\delta_1/12+5\delta_2/12$；差的为 $5\delta_0/12+\delta_1/12$。每个算子有两支推前，各占 $1/4$，所以连续部分各占一半。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+秩一投影 $Q$ 的对角元是 $9/25,16/25$，非对角元为 $12/25$，故三矩阵为
+$$
+\frac1{25}\begin{pmatrix}34&12\\12&16\end{pmatrix},\qquad
+\frac1{25}\begin{pmatrix}16&-12\\-12&-16\end{pmatrix},\qquad
+\frac1{25}\begin{pmatrix}0&12i\\-12i&0\end{pmatrix}.
+$$
+第一矩阵减单位后迹为零且平方为 $(9/25)I$；第二、第三矩阵的平方依次为 $(16/25)I$、$(144/625)I$，迹也为零。它们的谱依次是 $1\pm3/5$、$\pm4/5$、$\pm12/25$，与 $x=9/25$ 的通用块一致。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+角内未归一化密度为 $1/(2\pi\sqrt{x(1-x)})$，没有额外原子。对差，$y=\pm\sqrt{1-x}$ 在每半轴反解 $x=1-y^2$，Jacobian 为 $2|y|$，得到 $1/[\pi\sqrt{1-y^2}]$，支撑 $(-1,1)$。对交换子正支，$0<y<1/2$ 上反解为 $x_\pm(y)=(1\pm\sqrt{1-4y^2})/2$，每个 Jacobian 大小是 $2y/\sqrt{1-4y^2}$。两个原像处的密度都为 $1/(2\pi y)$，相加得 $2/[\pi\sqrt{1-4y^2}]$。负支关于零对称，所以完整密度在 $(-1/2,1/2)$ 为 $1/[\pi\sqrt{1/4-y^2}]$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+等迹给带为 $[0,4a(1-a)]=[0,15/64]$，其中 $x<1/2$，$x(1-x)$ 严格递增。故范数为 $\sqrt{(15/64)(49/64)}=7\sqrt{15}/64<1/2$。每支的质量 $u=1/16$；没有推前额外给零原子，所以零原子质量是 $1-2/16=7/8$。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+将负的交换子平方展开，利用 $P^2=P,Q^2=Q$ 与迹的循环性：
+$$
+\tau[(i(PQ-QP))^2]
+=\tau(PQP)+\tau(QPQ)-\tau(PQPQ)-\tau(QPQP)
+=2\tau(T)-2\tau(T^2).
+$$
+自由情形代入 $\tau(T)=ab,\tau(T^2)=ab(a+b-ab)$，得 $2ab(1-a)(1-b)$；所给数值是 $2(1/5)(2/5)(4/5)(3/5)=48/625$。这里迹平方会把所有通用方向纳入，和只看最大的一个谱值不同。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解 19.1。** 对称性给 $m_1=m_3=0$，$m_2=m_4=1$，于是 $\kappa_1=\kappa_3=0$、$\kappa_2=1$。在四阶矩中，除单块外只剩两个非交叉配对，故 $\kappa_4=m_4-2\kappa_2^2=-1$。在式（19.1）取多项式 $p(x)=x^2$，条件正性要求 $\kappa_4\ge0$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解 19.2。** 由引理 19.2，$\|e\|^2=\kappa_2$、$\langle e,Te\rangle=\kappa_3$、$\|Te\|^2=\kappa_4$，所以结论是 Cauchy–Schwarz。若取等且 $e\ne0$，则 $Te=a e$，由内积得到 $a=\kappa_3/\kappa_2$（为实数）。因而 $T^j e=a^j e$，给
+$$
+\kappa_m=\kappa_2 a^{m-2},\qquad m\ge2.
+$$
+当 $m=2$ 时，因子 $a^0$ 按一处理，即使 $a=0$。一阶累积量不受这个等号约束。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解 19.3。** 用单位长度基底 $u_0=\Omega,u_1,u_2,\dots$，$X u_0=\sqrt v\,u_1$，而 $Xu_k=\sqrt v\,u_{k+1}+a u_k+\sqrt v\,u_{k-1}$（$k\ge1$）。因此
+$$
+X^2u_0=v u_0+a\sqrt v\,u_1+v u_2.
+$$
+二阶矩即其真空系数 $v$。三阶矩只由 $u_1$ 作用后回到真空，故为 $av$。四阶矩由自伴性等于 $\|X^2u_0\|^2=2v^2+a^2v$。因此也能事后验证 $\kappa_4=a^2v$，而非整个四阶矩。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解 19.4。** 半内积为 $\langle p,q\rangle=\overline{p(-1)}q(-1)+2\overline{p(2)}q(2)$，所以零空间恰是同时在 $-1,2$ 消失的多项式，即 $(x+1)(x-2)$ 的倍数。评估映射 $[p]\mapsto(p(-1),\sqrt2\,p(2))$ 等距到 $\mathbb C^2$，且因一次插值而满。于是 $T=\operatorname{diag}(-1,2)$，$e=(1,\sqrt2)$，$\|T\|=2$。例如 $\langle e,T e\rangle=-1+4=3$，与规定的 $\kappa_3$ 一致。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解 19.5。** 将变量变为 $a+bX$：由第八章的仿射规则，一阶累积量变成 $a+b\kappa_1$，$m\ge2$ 时变为 $b^m\kappa_m$。在式（19.1）中这相当于将 $c_i$ 换为 $b^i c_i$，故保持正性。若 $b\ne0$，逆仿射也可用同一证明；若 $b=0$，得到点质量，矩阵为零而自由无限可分。平移只改均值，故条件正性不应牵涉一阶累积量；点质量的这一阶可为任意实数。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解 20.1。** 代入式（20.2），得 $R_\mu(w)=w/(1+w)+2w/(1-2w)$。二、三、四阶累积量分别为 $\tau$ 的零、一、二阶矩，即 $3,3,9$。因为 $\gamma=0$，四阶矩中只有单个四块和两种非交叉配对有贡献，所以 $m_4=9+2\cdot3^2=27$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解 20.2。** 令 $\lambda=w/a^2$。固定跳幅 $a$ 的自由复合泊松律对应 $\operatorname{FCP}(\lambda,\delta_a)$，其参数为 $(\lambda a,w\delta_a)$。取方差为 $v$、均值为 $\gamma-\lambda a$ 的半圆律，其参数是 $(\gamma-\lambda a,v\delta_0)$。两律的累积量逐阶相加恢复 $(\gamma,v\delta_0+w\delta_a)$，因此其卷积就是所需分布。若 $v=0$ 或 $w=0$，对应部分退化为点质量，等式仍成立。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解 20.3。** 上半平面的点不可能使实数 $s$ 满足 $1-sz=0$。在任何上半平面紧子集与 $\tau$ 支撑的积上，$|1-sz|$ 有正下界，所以可在积分号下作复微分。由
+$$
+\operatorname{Im}\frac{z}{1-sz}=\frac{\operatorname{Im}z}{|1-sz|^2}
+$$
+及 $\gamma$ 为实，积分虚部非负。只要 $\tau$ 有正总质量，每个 $s$ 的被积虚部都严格正，所得也严格正；若 $\tau=0$，$R_\mu$ 是实常数。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解 20.4。** 跳跃律对称，极限累积量为奇阶零、偶阶 $\lambda$，所以 $m_4=\lambda+2\lambda^2$。单份 $\nu_N$ 有 $m_2=m_4=\lambda/N$，前两项非零偶累积量为 $\kappa_2=\lambda/N$、$\kappa_4=\lambda/N-2(\lambda/N)^2$。加 $N$ 份给 $\kappa_2=\lambda$、$\kappa_4=\lambda-2\lambda^2/N$，因此
+$$
+m_4(\nu_N^{\boxplus N})=\lambda+2\lambda^2-2\lambda^2/N.
+$$
+有限 $N$ 的四阶矩比极限小 $2\lambda^2/N$。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解 20.5。** 由一、二阶累积量公式，$Y_t\sim\mu_t$ 有 $\mathbb E Y_t=t\gamma$、$\operatorname{Var}(Y_t)=t\tau(\mathbb R)$，故 $\mathbb E Y_t^2=t\tau(\mathbb R)+t^2\gamma^2\to0$。对任意 $\varepsilon>0$，Markov 不等式给 $\mu_t(|x|\ge\varepsilon)\le\mathbb E Y_t^2/\varepsilon^2\to0$；这就给在零点的弱收敛（可对有界连续测试函数在小邻域和补集分别估计）。对于每个 $t>0$，$t^{-1}$ 倍的方差为 $\tau(\mathbb R)$，即生成测度的总质量，而不是均值参数 $\gamma$。
+
+</div>

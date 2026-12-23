@@ -21,9 +21,17 @@
 13. [双曲垂足与双曲三角形的余弦律](13_hyperbolic_perpendiculars_and_cosine_rule.md)
 14. [同样是二次曲面，为什么有的能容纳直线](14_real_projective_quadrics_and_hyperplane_sections.md)
 15. [马鞍面的两族直线，和它们为何不能混搭](15_split_quadric_rulings_and_segre_model.md)
+16. [Plücker 线坐标与 Klein 二次曲面](16_plucker_line_coordinates_and_klein_quadric.md)
+17. [四条异面直线的共同截线](17_transversals_of_four_skew_lines.md)
+18. [三条连线共点，为什么三对交点共线](18_desargues_and_pappus_incidence.md)
+19. [只把直线送到直线，能否认出一个矩阵](19_real_projective_collineations.md)
+20. [有限射影平面有多少点和线](20_finite_projective_planes_coordinates_and_incidence.md)
+21. [有限平面里不让三点排成一线](21_finite_projective_arcs_conics_and_hyperovals.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 第 8 章以四点圆锥曲线束证明五点唯一性；第 9 章用六点的 Pascal 判据及其对偶构造直线、切线与共点。第 10 章用参数直线描述圆锥曲线的稳定子，并以极线分辨内外；第 11 章由交比定义 Klein 圆盘的距离，证明其三角不等式及等距变换分类。第 12 章把同一度量写成保角圆盘和上半平面坐标，第 13 章用双曲面上的投影求垂足，并导出三角形的余弦律。第 14、15 章从实二次式的正负指数读出超平面截面和线性子空间，再用秩一矩阵解释分裂二次曲面的两族母线。
+
+第十八章由秩一改动证明 Desargues 的中心与透视轴，用差向量给出 Pappus 的另一证明；第十九章用有序标架与斜线重建实数的加乘，证明实射影平面上的共线双射来自矩阵。

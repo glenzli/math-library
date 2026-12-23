@@ -687,3 +687,334 @@ $$
 但对 $j$ 充分大，$\log^2(j+1)\le j^{2\nu}$，故尾项从下方不小于 $j^{2\nu-1}$，其级数发散。定理 9.2 在没有源条件时也适用，因此停止的解仍趋于 $x^\dagger$；式（9.6）却不能代入任何正的源指数为它提供那条幂次上界。一致性与具有固定速度的收敛是不同的承诺。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 数据平方范数 $9+1/4>5/4=(\tau\delta)^2$，所以求活动分支。对任意 $x$，残差平方为 $9(x-1)^2+1/4$，在 $x=1$ 取到最小值 $1/4$，残差下限为 $1/2$。正则化曲线只能在 $\alpha\downarrow0$ 时到该下限。达到预算时第一方向上要保留的残差是 $\sqrt{5/4-1/4}=1$。因此 $3\alpha/(9+\alpha)=1$，给出 $\alpha=9/2$；估计 $x_\alpha^\delta=9/(9+\alpha)=2/3$。代回 $Ax_\alpha^\delta=(2,0)$，残差范数确为 $\sqrt5/2$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 取 $A:\mathbb R\to\mathbb R^2,\ Ax=(x,0)$，$x^\dagger=1$、$y=(1,0)$、$\delta=1/2$，读数 $y^\delta=(1,1/2)$。真实噪声恰为 $\delta$，$\|y^\delta\|=\sqrt5/2>\delta$。但是
+$$
+D_\delta(\alpha)^2=\left(\frac{\alpha}{1+\alpha}\right)^2+\frac14>\frac14
+\qquad(\alpha>0).
+$$
+预算和正则化曲线在 $\alpha=0+$ 的下端点相等，而曲线在正半轴上严格位于它上方。取 $\tau>1$ 正是为了不让预算卡在这个不可达端点。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 两个分支都满足 $\|\widehat x^\delta\|\le\|x^\dagger\|$：活动分支由目标函数比较推出，零估计分支显然。令 $e=\widehat x^\delta-x^\dagger$，则
+$$
+\|e\|^2
+\le -2\operatorname{Re}\langle x^\dagger,e\rangle
+\le 2\|v\|\,\|Ae\|.
+$$
+第二步用了 $x^\dagger=A^*v$ 和 Cauchy–Schwarz。两分支都满足 $\|A\widehat x^\delta-y^\delta\|\le2\delta$，与 $\|y^\delta-y\|\le\delta$ 合并，给出 $\|Ae\|\le3\delta$。所以误差平方不超过 $2\cdot4\cdot3\delta=24\delta$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 当 $(\tau+1)\delta<\|y\|$ 时，$\|y^\delta\|\ge\|y\|-\delta>\tau\delta$，故最终必须求根。反设某列噪声趋零时所选参数仍有 $\alpha\ge\varepsilon>0$。记 $R_\varepsilon$ 为把读数映到 $y^\delta-Ax_\varepsilon^\delta$ 的线性算子；由第 10.1 节的乘子，$\|R_\varepsilon\|\le1$。对精确非零 $y$，至少一个 $v_j$ 系数非零，并且相应残差乘子 $\varepsilon/(t_j+\varepsilon)>0$，故 $\|R_\varepsilon y\|>0$。由单调性和范数界，
+$$
+\tau\delta\ge \|R_\varepsilon y^\delta\|\ge \|R_\varepsilon y\|-\delta,
+$$
+不可能沿该列成立。故 $\alpha\to0$。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 将例 10.5 的两项残差平方和除以 $\delta_j^2$，有
+$$
+\left(\frac{a_j}{1+\delta_j a_j}\right)^2
++\left(\frac{a_j}{1+a_j}\right)^2=\tau^2.
+$$
+由例中参数界，$a_j\le2\tau$ 对充分大 $j$ 成立。任何收敛子列的极限 $a\ge0$ 满足题给方程；左端在非负半轴连续严格递增，从零趋于无穷，所以只有一个这样的 $a$，且为正。故整列收敛。误差的第零方向分量绝对值是 $\alpha/(1+\alpha)\le\tau\delta_j$，第 $j$ 方向分量是 $\sqrt{\delta_j}/(1+a_j)$。正交计算得
+$$
+\lim_{j\to\infty}\frac{\|\widehat x^{\delta_j}-x^\dagger\|}{\sqrt{\delta_j}}
+=\frac1{1+a}.
+$$
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 这里 $T=\operatorname{diag}(4,1/4)$。第一次校正是
+$$
+(T+I)^{-1}A^*y^\delta
+=(8/5,\,2/5).
+$$
+重新读数为 $(16/5,1/5)$，残差 $(4/5,4/5)$。作用同一校正算子得到增量 $(8/25,8/25)$。故 $x_{2,\alpha}^\delta=(48/25,18/25)$，重新读数 $(96/25,9/25)$，数据残差为 $(4/25,16/25)$。用乘子复核，两方向留下的读数比例分别是 $(1/5)^2$ 与 $(4/5)^2$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 同一数据比例要求 $\beta/(t+\beta)=\alpha^2/(t+\alpha)^2$。通分消去 $\beta\alpha^2$ 且约去 $t>0$，得 $\beta(t+2\alpha)=\alpha^2$，唯一解为 $\beta=\alpha^2/(t+2\alpha)$。它在 $t>0$ 上严格递减，所以两个不同正谱值给出不同 $\beta$。在每个奇异方向分别取仅该方向非零的数据即可测试乘子相等，故不会有在所有数据上相同的单次参数。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 把 $v=t/\alpha$ 代入；只需极大化 $v^\nu/(1+v)^m$。对数导数为
+$$
+\frac{\nu}{v}-\frac{m}{1+v}
+=\frac{\nu-(m-\nu)v}{v(1+v)}.
+$$
+当 $0<\nu<m$ 时，导数在 $v=\nu/(m-\nu)$ 之前为正、之后为负，给出唯一最大点 $t=\alpha\nu/(m-\nu)$，最大值
+$$
+\alpha^\nu\frac{\nu^\nu(m-\nu)^{m-\nu}}{m^m}.
+$$
+当 $\nu=m$ 时为 $\alpha^m(v/(1+v))^m$，在整个正半轴严格增，以上确界 $\alpha^m$ 为无穷远端点极限，未在有限 $t$ 取到。若只看一个有界离散谱，须按照实际谱点重新比较。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 固定任一 $t_j>0$，此时 $q_{\alpha,m}(t_j)=(\alpha/(t_j+\alpha))^m\to0$；且每个平方偏差项可被 $|\langle x^\dagger,u_j\rangle|^2$ 控制，后者求和有限。受控收敛给出范数收敛。另一方面，第 $m$ 步数据到参数映射作用在单位向量 $v_j$ 上的输出范数是 $(1-q_{\alpha,m}(t_j))/s_j$，随 $m$ 递增到 $1/s_j$。任取 $M>0$，紧算子无限秩使我们可以先选 $s_j<1/(2M)$，再取足够大的 $m$ 使 $1-q_{\alpha,m}(t_j)>1/2$，从而映射范数大于 $M$。无噪声结论针对来自同一真解的固定读数，而算子范数对所有单位数据取上确界，量词不同。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 大 $j$ 时 $\|y^{\delta_j}\|\ge1>\tau\delta_j$。活动分支的残差总范数为 $\tau\delta_j$，第零方向的残差不超过它，故
+$$
+\left(\frac{\alpha}{1+\alpha}\right)^m\le\tau\delta_j
+=\tau t_j^m.
+$$
+取 $m$ 次方根、解出 $\alpha$，当 $\tau^{1/m}t_j\le1/2$ 时得到 $\alpha\le C t_j$，可取 $C=2\tau^{1/m}$。公式 11.1 给出第 $j$ 方向的误差绝对值
+$$
+\bigl[1-q_{\alpha,m}(t_j)\bigr]\frac{\delta_j}{\sqrt{t_j}}
+\ge
+\left[1-\left(\frac{C}{1+C}\right)^m\right]\delta_j^{1-1/(2m)}.
+$$
+方括号是正常数。这条下界与定理 11.4 在 $\nu=m-1/2$ 的指数 $2\nu/(2\nu+1)=1-1/(2m)$ 一致。真解 $e_0$ 实际满足所有正阶源条件，所以即使真解比端点更光滑，也不能从该规则得到对所有允许噪声的更高幂次。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 设该向量上的真解坐标为 $x_1$。先验要求 $|x_1|\le R s^{2\nu}$，隐藏要求 $s|x_1|\le\delta$，所以
+$$
+M(\delta)=\min\{R s^{2\nu},\delta/s\}.
+$$
+对应折线先以斜率 $s^{4\nu}/s^{4\nu+2}=1/s^2$ 从原点上升，然后水平在 $s^{4\nu}$。在 $\zeta=\delta^2/R^2$ 代入再开方，恰是同一表达式。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 两个横坐标是 $1$ 与 $1/16$。为平均到 $1/4$，强方向权重 $q_1=(1/4-1/16)/(1-1/16)=1/5$，弱方向 $q_2=4/5$。取 $w=(1/\sqrt5,2/\sqrt5)$，则 $T^{1/2}$ 逐项乘以奇异值 $1,1/2$，得到 $x=(1/\sqrt5,1/\sqrt5)$。于是 $\|w\|^2=1$；而 $Ax$ 在左奇异坐标为 $(1/\sqrt5,1/(2\sqrt5))$，平方范数是 $1/5+1/20=1/4$。两预算都取等号，$\|x\|^2=2/5$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 此时 $\zeta=t_j^{2\nu+1}=c_j$，折线恰过 $(c_j,b_j)$，故 $M(\delta)=R\sqrt{b_j}=R t_j^\nu$。取 $w=Ru_j$ 即可达到：实际读数的范数 $R s_j t_j^\nu$ 就等于给定 $\delta$。经过这个节点的任一可用支撑线，仍把所有组合的纵坐标挡在 $b_j$ 以下，所以混入别的方向不能超过它。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 令 $q=c_-/c_+$。因为 $c_-^\gamma\ge c_+^{\gamma-1}c_-$，经过两端的直线斜率
+$$
+\frac{c_+^\gamma-c_-^\gamma}{c_+-c_-}\le c_+^{\gamma-1}.
+$$
+因此 $L(\zeta)\le c_-^\gamma+c_+^{\gamma-1}\zeta$。除以 $\zeta^\gamma$，再用 $\zeta=c_+\sqrt q$，得到
+$$
+\frac{L(\zeta)}{\zeta^\gamma}
+\le q^{\gamma/2}+q^{(1-\gamma)/2}.
+$$
+只要谱具有趋于零的这种相邻比值，便可在相应噪声水平上令这个上界趋零。连续幂律上界在这些空档中不反映最紧的误差。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 最小正横坐标是 $s_{\min}^{4\nu+2}$，对应纵坐标 $s_{\min}^{4\nu}$。当 $0\le\delta\le R s_{\min}^{2\nu+1}$ 时，$\zeta$ 在这一点与原点之间或其端点上，折线斜率 $1/s_{\min}^2$。由 (12.2) 有 $M(\delta)^2=\delta^2/s_{\min}^2$，开方即得。超过这个区间，不能再假定线段仍然是第一条。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 当前两个谱点为 $(1,1),(1/16,1/4)$，支持线给 $r=1/5,\ell=4/5$。按 (13.3) 且 $\nu=1/2$，乘子为 $\ell s^3/(r+\ell s^4)$；代 $s=1,1/2$，分别为 $4/5,2/5$。因此读数 $(1,1)$ 映到 $(4/5,2/5)$。$\zeta=1/4$，最大误差平方 $r+\ell\zeta=2/5$，范数误差为 $\sqrt{2/5}$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** $\zeta$ 位于原点与最小谱点之间，故 $r=0,\ell=1/s_{\min}^2$。式 (13.3) 在所有正方向化为 $1/s_j$。由于最小奇异值严格正，且正谱空间是有限维，伪逆的最大放大倍数就是 $1/s_{\min}$，所以同一噪声预算下的误差上界是 $\delta/s_{\min}$。最弱方向可吸收的真信号仍在先验球中，给出相同的零读数下界。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 全保留没有偏差，但把弱方向的噪声放大两倍，最大误差是 $2\delta=1$。都不保留则输出零，强方向的先验半径为一，因此最大误差也是一。只保留强方向的误差由强向的噪声（最多 $1/2$）与被丢弃的弱信号（最多 $1/2$）正交组成；噪声和先验可以独立使用各自预算，使这两个界同时取等号，所以最大误差为 $\sqrt{1/2}$。三者都大于 $\sqrt{2/5}$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 正点依次是 $(1/256,1/16),(1/16,1/4),(1,1)$。$\zeta=1/16$ 恰为中点的横坐标。左段支撑线给 $(r,\ell)=(1/20,16/5)$，右段为 $(1/5,4/5)$。例如在最强方向 $s_1=1$，式 (13.3) 给 $\ell/(r+\ell)$，前者为 $64/65$、后者为 $4/5$，两估计确实不同。但支撑线在当前节点都给 $1/4$，所以最大误差均为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 因 $AT^\nu w$ 垂直于 $\ker A^*$，写 $y=y_\parallel+y_\perp$ 后，目标函数只额外加常数 $\ell\|y_\perp\|^2$，故极小点不变。真解信号从不进入 $y_\perp$；在整个模型的固定预算下，正交噪声最多占用部分预算，不会使有效方向的噪声超过 $\delta$，上界仍成立。反过来，原来的零读数下界可取 $y_\perp=0$，所以整个模型的精确最小最大值也不能因允许这类冗余噪声而改变。若已固定观测到某个非零 $y_\perp$，是另一个条件化问题，有效预算可更小。
+
+</div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 反解系数为 $(2,1/4,3)$。与 $m=0$ 比较时，最大的扣噪声后差异来自保留三项，等于 $\sqrt{209}/4-1$。若 $m=1$，最大差异仍来自保留三项，等于 $\sqrt{145}/4-1$；加上 $e_1=1/4$，得 $\sqrt{145}/4-3/4$。若 $m=2$，相差只有第三项，得分为 $3-1+1/2=5/2$。若 $m=3$，余量为零，得分为一。这四个得分中最后一个最小，故这次保留三项。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 若 $m<j$，所有 $\widehat x_m$ 都是零；把比较编号推进到 $j$ 时第一次出现系数 $c/\sigma_j$。更后面的估计不变而 $e$ 不减，所以 $m<j$ 的余量统一为 $(|c|/\sigma_j-e_j)_+$，这些候选的最小得分在 $m=0$。而 $m\ge j$ 时余量为零，最小得分在 $m=j$，等于 $e_j$。因此当 $|c|>2\delta$ 时选 $j$，否则选零阶。临界 $|c|=2\delta$ 时两得分相同，按最小编号规则选零阶。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** $B_0=B_1=\delta/\sqrt\epsilon$，$B_2=0$，而 $e_0=0,e_1=\delta,e_2=\delta/\epsilon$。所以第一个交叉编号是二，其噪声上界 $e_2$ 与 $\min_m(B_m+e_m)=\delta/\sqrt\epsilon$ 的比为 $1/\sqrt\epsilon$，可以任意大。但这只比较上界，并不证明对任何实际的噪声都达到它。如果实际噪声为零，第二阶甚至恰好恢复真解。例子说明的是：不能用第一个交叉处的噪声上界，在不加谱间距条件下替代逐实例的比较量。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 逐项用 $j^{2s}\ge(m+1)^{2s}$（$j>m$），得 $B_m\le R(m+1)^{-s}$。另一方面 $e_m=\delta m^p$。在（14.3）中取 $m$ 为 $(R/\delta)^{1/(s+p)}$ 附近的可用整数，二者都不超过 $C_{p,s}R^{p/(s+p)}\delta^{s/(s+p)}$。所以选中的估计满足此阶，不需要实际知道 $s$ 来运行规则。若候选上限 $M$ 不够，还是原来的逐实例界有效，而这个平衡编号给的阶未必可用。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 改取 $e_0=0$ 及 $e_m=(\sum_{j\le m}(d_j/\sigma_j)^2)^{1/2}$。前缀反解噪声范数由逐项界和平方求和不超过 $e_m$；估计之差的噪声只在新增那一段，也不超过包含它的前缀界。因此（14.1）继续成立。当所有 $d_j=\delta$ 且 $\sigma_j=j^{-p}$，由积分或比较末半段，$\sum_{j\le m}j^{2p}$ 与 $m^{2p+1}$ 同阶，故 $e_m$ 与 $\delta m^{p+1/2}$ 同阶，比原 $\ell^2$ 噪声约束下的 $\delta m^p$ 多一个 $\sqrt m$。两种噪声约束本身不是同一个条件。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 这时 $S_m=V_m=m$、$A_m^{\rm w}=1$，所以 $e_m^2=\delta^2(m+2\sqrt{mt}+2t)$。一个固定 $m$ 的噪声平方和期望为 $\delta^2 m$；阈值多出的两项是为同时压住上尾，不是把噪声均值估得更大。当 $m$ 大于 $t$ 时，额外项仍不超过与期望同阶的量。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 条件给 $S_M\le2a_M$，又因为 $a_j\le a_M$，有 $V_M\le a_M S_M\le2a_M^2$，而 $A_M^{\rm w}=a_M$。代入（15.2）就是所给上界。即使有很多坐标，其平方噪声期望也只在 $a_M$ 的固定倍数内；最弱观测方向上的反解放大占主导，不能按每个坐标都有最大权来估计。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 第 $m$ 个前缀失败概率至多 $e^{-t_m}=6\alpha/(\pi^2 m^2)$。这些数加总为 $\alpha$，故可数并集界给联合成功概率至少 $1-\alpha$。取任意有限的候选范围，从零阶到该范围的末端，使用对应的 $e_m$。因为 $t_m$ 和权统计量都不减，门槛仍不减；在联合成功事件上，（14.1）对所有这些前缀及新增段都成立，故可逐范围使用（14.3）。同一联合事件可支撑多个候选范围的比较，不必为每个范围重新分配失败概率。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** $s+p+1/2=7/2$，故比较编号可取 $m_*=\lceil\delta^{-2/7}\rceil$。当 $\delta$ 小到足够时，它不超过 $M$，而 $t=\log(M/\alpha)$ 与 $\log(1/\delta)$ 同阶，增长慢于 $\delta^{-2/7}$，故 $m_*\ge t$。于是由（15.4），在概率至少 $1-\delta$ 下，误差是 $O(\delta^{4/7})$。也可直接看出 $m_*^{-2}$ 和 $\delta m_*^{3/2}$ 都是这个阶。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 固定 $b\ge0$，令 $E$ 以概率 $0.95$ 取零、以概率 $0.05$ 取 $L>b$。给定的概率界成立，但 $\mathbb E[E]=0.05L$，可随 $L$ 任意大。要从高概率界得到期望界，需要对失败事件上的误差大小或整条尾概率作另外估计，进而控制 $\int_0^\infty\Pr(E>u)\,du$ 的尾端。（15.3）本身不包含这一步。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1。** 零数据的兼容信号恰为 $|x|\le\min(R,\delta/|a|)$，故 $e_\delta=\min(R,\delta/|a|)$。若 $\delta/|a|\le R$，取 $\widehat L(y)=y/a$，误差为噪声除以 $a$；若 $\delta/|a|\ge R$，取恒零规则，最大误差为 $R$。在等值时两者都最优。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2。** 由对称性，求 $x_1+x_2$ 的最大值即可。给定 $x_1\in[0,\min(1,\delta)]$，最佳 $x_2=\sqrt{1-x_1^2}$；负的 $x_1$ 改成正的只会增加目标。该函数在 $x_1=1/\sqrt2$ 前递增，之后递减，所以当 $\delta<1/\sqrt2$，$e_\delta=\delta+\sqrt{1-\delta^2}$，否则为 $\sqrt2$。前一种情形取 $g=1-\delta/\sqrt{1-\delta^2}>0$。此时 $\|\ell-A^*g\|=\sqrt{(1-g)^2+1}=1/\sqrt{1-\delta^2}$，代入 (16.1) 正好得到 $\delta+\sqrt{1-\delta^2}$。后一种情形用 $g=0$ 即可。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3。** 每个增益 $1/j$ 均非零，故 $A$ 单射。但 $A^*g=\ell$ 会迫使每个 $g_j=1$，不是 $\ell^2$ 中的向量。用前 $N$ 项均为一、其余为零的 $g$，残差范数 $\le N^{-1/2}$（比较 $\int_N^\infty t^{-2}dt$），而 $\|g\|=\sqrt N$。取 $N=\lceil1/\delta\rceil$，得 $e_\delta=O(\sqrt\delta)$。同一个 $N$ 下，取 $x$ 在 $N,\ldots,2N$ 的 $N+1$ 项均为 $1/\sqrt{N+1}$。它范数为一、$\|Ax\|\le1/N\le\delta$，目标至少为 $\sqrt{N+1}/(2N)\ge1/(2\sqrt N)$，故有同阶下界。对 $0<\delta\le1$，$N\le 2/\delta$，确可用统一正常数写成 $\sqrt\delta$ 下界。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4。** 兼容零读数需 $|x_1|\le\min(2,\delta/2)$，而 $x_2$ 取零便可以达到允许的最大 $|x_1|$。所以 $e_\delta=\min(6,3\delta/2)$。所有无残差表示里 $g_1=3/2$、$g_2$ 任意，增益是 $\sqrt{9/4+g_2^2}$；最小者取 $g_2=0$，给 $3/2$。第二个仪器坐标没有信号，读它不能减小任何目标残差，只会放大最坏噪声。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5。** 恒零的最坏误差为 $R\|\ell\|$。若 $z_*=R\ell/\|\ell\|$ 满足 $\|Az_*\|\le\delta$，则由 $e_\delta\ge L(z_*)=R\|\ell\|$ 知恒零最优；这个条件正是题给不等式。反过来，若恒零最优，则 $e_\delta=R\|\ell\|$。从定义选一列兼容零数据的 $z_n$，必要时改符号，使 $L(z_n)\to R\|\ell\|$。由 $\|z_n\|\le R$，
+$$
+\|z_n-z_*\|^2\le 2R^2-\frac{2R}{\|\ell\|}\langle\ell,z_n\rangle\longrightarrow0 .
+$$
+连续性给 $\|Az_*\|\le\delta$。所以数据是否已经对这个目标无用，要看沿 $\ell$ 方向的观测大小，而不一定要比较整个算子的最大增益。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1。** 对第一坐标，非零权重是 $(1/10)/(1/100+1/25)=2$，故 $g_*=(2,0)^{\mathsf T}$，风险为 $(1/25)/(1/100+1/25)=4/5$。对第二坐标，$g_*=(0,50/101)^{\mathsf T}$，因为 $2/(4+1/25)=50/101$；风险为 $(1/25)/(4+1/25)=1/101$。相同噪声方差下，极小增益的方向读不清，精确最坏风险仍接近该目标不看数据时的一。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2。** 取参数 $\pm b$。两数据律完全相同，记该律下的估计为同一个随机变量 $Z$；两目标分别是 $\pm1$。则
+$$
+\frac12\mathbb E[(Z-1)^2+(Z+1)^2]=1+\mathbb E Z^2\ge1.
+$$
+因此最大风险至少一。恒零规则在全参数球上的最大平方误差为 $\sup_{\|\theta\|\le1}(b^{\mathsf T}\theta)^2=1$，所以这个下界取到。这里不必接受定理 17.3 的较粗常数。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3。** $C=\begin{pmatrix}2&1\\1&2\end{pmatrix}$，$C^{-1}b=(2/3,-1/3)^{\mathsf T}$，故 $R_{\rm lin}=2/3$、$v=(2/3,-1/3)^{\mathsf T}/\sqrt{2/3}$。计算得 $\|v\|^2=5/6$，$|Bv|^2=1/6$。从而可以直接给 $R_*\ge(2/3)\Phi(-1/\sqrt6)$，比 $(2/3)\Phi(-1)$ 强。原因是本例中构造出的参数对，在观测空间里实际上比一个噪声标准差还近。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4。** 线性估计 $gY$ 的最坏风险为 $R^2(1-g)^2+\sigma^2g^2$。求导取零得 $g=R^2/(R^2+\sigma^2)$，代回为 $R^2\sigma^2/(R^2+\sigma^2)$。若 $\sigma\downarrow0$，$g\to1$，风险渐近于 $\sigma^2$，直接读数据几乎足够；若 $\sigma\to\infty$，$g\to0$，风险趋于 $R^2$，接近不看数据的恒零规则。这个计算只在线性类中求精确最优。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5。** 方差项变为 $\sigma^2g^{\mathsf T}\Sigma g$，一阶条件直接给 $g_*=(BB^{\mathsf T}+\sigma^2\Sigma)^{-1}Bb$。等价地，先对观测乘可逆矩阵 $\Sigma^{-1/2}$，得到噪声协方差 $\sigma^2I_m$、新设计矩阵 $\Sigma^{-1/2}B$。所以风险为
+$$
+b^{\mathsf T}(I_n+\sigma^{-2}B^{\mathsf T}\Sigma^{-1}B)^{-1}b.
+$$
+可逆变换不损失数据，每种原规则与一个变换后规则对应，故定理 17.3 的常数也原样适用。在题给数值中，$\Sigma^{-1}B=(1/3,1/3)^{\mathsf T}$，所以风险为 $(1+2/3)^{-1}=3/5$，原坐标的权重为 $(1/5,1/5)^{\mathsf T}$。
+
+</div>

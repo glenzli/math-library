@@ -59,6 +59,36 @@
       "title": "第九章　少照一段角度，还能知道图像是什么吗"
     },
     {
+      "id": "radon-range-and-moment-consistency",
+      "file": "10_radon_range_and_moment_consistency.md",
+      "title": "第十章　怎样判断一叠投影是否来自同一幅图"
+    },
+    {
+      "id": "angular-sampling-and-aliasing",
+      "file": "11_angular_sampling_and_aliasing.md",
+      "title": "第十一章　只拍有限个角度时，角向细节怎样混在一起"
+    },
+    {
+      "id": "fourier-phase-registration-and-periodic-aliases",
+      "file": "12_fourier_phase_registration_and_periodic_aliases.md",
+      "title": "第十二章　从 Fourier 相位读位移，哪种花纹会给出多个答案"
+    },
+    {
+      "id": "local-translation-and-brightness-nuisance-projection",
+      "file": "13_local_translation_and_brightness_nuisance_projection.md",
+      "title": "第十三章　同时允许变亮和偏移，哪些位移还看得见"
+    },
+    {
+      "id": "log-polar-fourier-magnitude-for-rotation-and-scale",
+      "file": "14_log_polar_fourier_magnitude_for_rotation_and_scale.md",
+      "title": "第十四章　先忘记平移：把旋转和缩放变成对数极坐标上的平移"
+    },
+    {
+      "id": "centered-complex-spectra-and-exact-similarity-ambiguities",
+      "file": "15_centered_complex_spectra_and_exact_similarity_ambiguities.md",
+      "title": "第十五章　用复频谱区分正反朝向，再把位移放回来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

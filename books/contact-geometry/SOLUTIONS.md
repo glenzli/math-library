@@ -589,3 +589,364 @@ $$
 目标的尺度一形式拉回为 $(r/\bar f)\bar f\alpha_{\rm red}=r\alpha_{\rm red}$，外微分亦保持。原空间中的同类映射是 $(r,p)\mapsto(r/f(p),p)$，因为 $f$ 不变而与 $G$ 作用交换。它把 $\{r>0,\ J(p)=0\}$ 映到同一集合，所以取商后恰得上式。若不改变尺度，虽然接触分布相同，尺度一形式一般不会保持。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** $\omega=\sum_{j=1}^2 dx_j\wedge dy_j$，直接收缩得 $Y=\tfrac12\sum_j(x_j\partial_{x_j}+y_j\partial_{y_j})$。球面上 $Y$ 指外，故接触定向与外向边界定向一致。辛体积形式 $\omega^2/2$ 是欧氏正体积形式。按第一复坐标的半径 $r$ 切片，另一复坐标的圆盘面积为 $\pi(R^2-r^2)$，所以
+$$
+\operatorname{Vol}_\omega(B_R^4)
+=2\pi^2\int_0^R r(R^2-r^2)\,dr=\frac{\pi^2 R^4}{2}.
+$$
+式 (11.2) 给 $\int_{\partial B_R^4}\alpha\wedge d\alpha=\pi^2R^4$，这也等于对球内的 $\omega^2$ 积分。$Y$ 的时间 $s$ 将半径乘 $e^{s/2}$，相应接触体积乘 $e^{2s}$，与 $R^4$ 的缩放相符。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** $\omega=e^s(ds\wedge\alpha+d\alpha)$，收缩 $\partial_s$ 给 $e^s\alpha$，故 $Y=\partial_s$。$s=b$ 指外为正端，$s=a$ 指内为负端。因为 $(ds\wedge\alpha)^2=0$、$(d\alpha)^n=0$（后者拉回自 $2n-1$ 维的 $M$），有
+$$
+\omega^n=n e^{ns}\,ds\wedge\alpha\wedge(d\alpha)^{n-1}.
+$$
+直接积分除以 $n!$ 得
+$$
+\operatorname{Vol}_\omega=\frac{e^{nb}-e^{na}}{n!}\operatorname{Vol}_\alpha(M).
+$$
+两端形式分别是 $e^b\alpha,e^a\alpha$，接触体积分别乘 $e^{nb},e^{na}$，故式 (11.2) 也给同一结果。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** 将 $W_2$ 上的 $\lambda_2$ 换成 $c^{-1}\lambda_2$，则边界拉回变为 $c^{-1}\psi^*\alpha_{2,-}=\alpha_{1,+}$，可用命题 11.2。因为 $\iota_{Y_2}d(c^{-1}\lambda_2)=c^{-1}\lambda_2$，同一个 $Y_2$ 仍满足唯一性方程，因此出入方向不变。辛形式乘 $c^{-1}$、体积乘 $c^{-n}$；$W_2$ 其他边界接触形式也全部乘 $c^{-1}$，接触超平面不变。若比例是变化的函数，单一常数缩放不能普遍消掉它。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 假设 $\omega=d\lambda$ 是辛形式，按 $\omega^n$ 给 $2n$ 维流形（$n\ge1$）定向，则 $\omega^n$ 是处处正的体积形式，非空紧流形的积分严格为正。但 $\omega^n=d(\lambda\wedge\omega^{n-1})$，Stokes 在无边界情形给积分零，矛盾。若有边界，外面积分可变成非零的边界积分；若流形非紧，也不能直接对全空间调用这个紧流形的 Stokes 结论。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 在余切单位球丛记 $\alpha_1=(p\,dq)|_{|p|=1}$。映射 $(r,q,u)\mapsto(q,ru)$（$|u|=1$）的拉回原始形式为 $r\alpha_1$；在半径 $r_i$ 附近取 $s=\log(r/r_i)$，就是 $e^s(r_i\alpha_1)$。外球面 $r=r_2$ 是正边界，内球面 $r=r_1$ 是负边界，因为 $Y=r\partial_r$ 始终朝半径增加方向。零截面不是这种余切球面：当 $\dim Q>1$ 它余维大于一；即使 $\dim Q=1$，它也不是两侧夹层径向领圈的负端，因为 $Y$ 沿其为零、$\lambda$ 限制为零，失去接触型边界条件。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 标准复结构下 $u$ 全纯，面积密度为 $|u'(z)|^2=m^2|z|^{2m-2}$，所以极坐标积分给 $2\pi m^2\int_0^1 r^{2m-1}dr=m\pi$。边界上 $u(e^{it})=e^{imt}$，$\lambda|_{S^1}=\tfrac12\,d\theta$，拉回为 $(m/2)dt$，所以边界积分也是 $m\pi$。边界虽然在 Lagrange 单位圆上，但单位圆的 $\lambda$ 环量为 $\pi\ne0$，并非精确 Lagrange，因此命题 12.1 的假设不成立。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 两交点为 $p_L=(-1,0)$、$p_R=(1,0)$。$L_0$ 上可取 $F_0=0$；在 $L_1$ 上 $\lambda=(x^2-1)dx$，取 $F_1=x^3/3-x$。因此 $\mathcal A(p_L)=-2/3$，$\mathcal A(p_R)=2/3$。若非常值条带存在，作用量必须增加，所以只能以 $p_L$ 为负端、$p_R$ 为正端，能量为 $4/3$。曲线夹出的区域面积为 $\int_{-1}^1(1-x^2)dx=4/3$，与能量一致。这只是面积核对，不从中推出条带存在。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 用 $F_i'=F_i+H|_{L_i}$，即可使 $(\lambda+dH)|_{L_i}=dF_i'$。在同一交点，两个 $H(p)$ 在 $F_0'-F_1'$ 中抵消，所以作用量本身都不变；若又改选原始函数的常数，则只发生各连通分支的相应平移，同一条带的端点差仍不变。外微分依然是 $\omega$，对相同 $J$，能量密度不变；用 Stokes 表述时，附加的 $dH$ 在矩形闭边界上的积分也为零。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 第 $i$ 段贡献 $E_i=\mathcal A(p_i)-\mathcal A(p_{i-1})$。相加时所有中间作用量抵消，总能量等于 $\mathcal A(p_k)-\mathcal A(p_0)$。若端点相同，总量为零；每个 $E_i$ 非负，所以每个都为零，式 (12.2) 迫使各段常值。这也说明只要其中一段非常值，整个有限首尾相接链便不可能回到原交点。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** $df=-2\sin\theta\,d\theta$，故两图的交点在 $\theta=0,\pi$。相应 $f$ 值为 $2,-2$，作用量为 $-2,2$。从 $\pi$ 到 $0$ 的条带会有能量 $-4$，不可能；从同一点到自身的能量零，只能常值。若从 $0$ 到 $\pi$，恒等式要求能量 $4$，符号允许，但不证明存在，需要另分析所用 $J$ 和方程。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 由 $z'=yx'$，一周的高度增量是
+$$
+\int_0^{2\pi}\sin t\,(-\sin t)\,dt=-\pi .
+$$
+加一个初高只平移全条提升，高度总增量不变。反向走给相反的积分 $+\pi$，仍不是零。因此两种取向都没有闭的 Legendrian 提升。这里平面圆的正则性不是问题，障碍在于一周的积分不为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 从 $z'=ab\sin(2t)\cos t=2ab\sin t\cos^2t$ 得
+$$
+z(t)=\tfrac{2ab}{3}(1-\cos^3t).
+$$
+一周闭合；因为非零的两个缩放因子不改变投影有几个双点，唯一双点仍对应 $0,\pi$，高度差 $z(\pi)-z(0)=4ab/3$ 非零。两支切向依次为 $(a,2b),(-a,2b)$。若 $ab>0$，高支在 $\pi$，高低顺序行列式为 $-4ab<0$；若 $ab<0$，高支换到 $0$，行列式为 $4ab<0$。所以无论哪一侧更高，$\operatorname{tb}=-1$。速度图从 $(\cos t,2\cos 2t)$ 经过一个可逆对角线性变换得到，方向映射的绕数最多变号，而原绕数为零，故 $\operatorname{rot}=0$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 记新坐标为 $(\tilde x,\tilde y,\tilde z)$，则
+$$
+d\tilde z-\tilde y\,d\tilde x
+=dz+cx\,dx-(y+cx)\,dx=dz-y\,dx.
+$$
+投影经行列式为一的线性斜切 $(x,y)\mapsto(x,y+cx)$。因此双点和横截性不变，双点的两支有相同 $x$，所增加的高度 $\tfrac c2x^2$ 也相同，以上下顺序写的行列式保持符号。公式 (13.3) 给相同的 $\operatorname{tb}$。速度经同一斜切，由斜切参数从 $0$ 到 $c$ 的连续族始终保持非零，(13.2) 的绕数也不变；这项不要求投影的双点泛型。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 反转参数时，切向变成原切向沿反向参数读出后再乘 $-1$；反向参数使方向绕数反号，后乘固定的 $-1$ 不改变绕数。链绕数不变：沿反向参数所用 $V$ 也反向，但 $V$ 到 $-V$ 可在法平面的非零方向中相连；反转链绕数的两个分量的定向也不改变数值。
+
+映射 $(x,y,z)\mapsto(x,-y,-z)$ 把 $\alpha$ 拉回为 $-\alpha$，因此保持接触平面而反转平面定向。在 Lagrange 平面它翻转 $y$，故 $\operatorname{rot}$ 同样反号。若用泛型投影来看，$z$ 反向使高低互换，$y$ 反向又使二维行列式反号，两次抵消，$\operatorname{tb}$ 保持不变。不要求泛型时，这个结论也由它保持三维环境定向并将接触推开变成一个合格的接触推开得到。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 高度导数是 $\sin(2t)\cos t+\lambda\sin(4t)\cos t$，它们都是频率非零的正弦项之和，一周积分为零，故有闭提升。若平面速度为零，必有 $\cos t=0$；在这两点 $y'=-2+4\lambda\ne0$，故投影是浸入。两个不同参数有相同的 $x$ 时按 $t$ 与 $\pi-t$ 配对，对应的 $y$ 互为相反数。因此双点要有
+$$
+0=y(t)=\sin(2t)(1+2\lambda\cos(2t)).
+$$
+括号在该参数范围内严格为正，零点只有 $0,\pi/2,\pi,3\pi/2$，其中只有 $0,\pi$ 是两个不同参数的一对。其高度差为
+$$
+\int_0^\pi y(t)\cos t\,dt=\frac43+\frac{8\lambda}{15}>0.
+$$
+提升因此是嵌入，且 $\pi$ 是高支。高、低切向为 $(-1,2+4\lambda)$ 和 $(1,2+4\lambda)$；切向行列式 $-2(2+4\lambda)$ 为负，故 $\operatorname{tb}=-1$。把 $\lambda$ 连到零期间速度不消失，方向绕数不变，因此 $\operatorname{rot}=0$。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 在所给法标架中 $V_k$ 的方向是 $(\cos kt,\sin kt)$，绕数为 $k$。该法标架的第一根 $-e_r$ 推出平面内侧同心圆，链绕数为零，所以引理 14.1 给 $\operatorname{lk}(\gamma,\gamma_{V_k})=k$。原结的自链绕数却按接触平面场 $X$（或一个延伸至跨曲面的无零接触截面）定义，例 14.4 算出它为 $-1$。因此这组任意法场的推开并不必给自链绕数，数值仅在 $k=-1$ 时与它相合。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 由于 $(x,y)$ 仍是圆周参数，空间曲线始终嵌入。由对称接触形式，
+$$
+\alpha(\dot\gamma)=An\cos(nt)+\tfrac12 r^2 .
+$$
+当 $n\ge1$，$\cos(nt)$ 取到 $\pm1$，因此处处严格为正当且仅当 $|A|n<r^2/2$；达到等号会在某些点失去横截性。满足严格条件时，$A$ 连续缩到零的全过程都满足该条件，构成正横截同位，故自链绕数等于平面圆的 $-1$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 在八字例中已算出 $\operatorname{tb}=-1$、$\operatorname{rot}=0$，故两个方向对应的正横截推开都具有 $\operatorname{sl}=-1$。在原参数下，$T=\cos t\,X+2\cos(2t)\,Y$，因此式 (14.2) 的系数为
+$$
+\|T\|_\xi^2=\cos^2t+4\cos^2(2t).
+$$
+若 $\cos t=0$，则 $\cos(2t)=-1$；所以两项不会同时为零。该连续函数在圆上有正的最小值，因此充分小的正推开使整条曲线同时正横截，而不只是解决双点附近的正性。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** $\gamma$ 正横截，使从正向接触平面到法商的投影是保向同构。于是相对于法标架 $([X],[Y])$，$[W_k]$ 的方向绕数就是 $k$。引理 14.1 说明推开链绕数是 $\operatorname{sl}(\gamma)+k$。若 $W_k$ 延伸到一张定向 Seifert 曲面上的无零接触场，其在全局标架 $(X,Y)$ 中的方向就给出曲面到单位圆的映射。曲面边界在自身的一次同调中为零，所以其像的绕数也必须为零，迫使 $k=0$。反过来 $k=0$ 时，$W_0=X$ 本来就定义在整个空间上，无零延伸成立。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 将两条结按顺序记为 $\gamma_1,\gamma_2$。由式 (14.3)，它们的正推开之差是
+$$
+\operatorname{sl}(T_+(\gamma_1))-\operatorname{sl}(T_+(\gamma_2))
+=-\bigl(\operatorname{rot}(\gamma_1)-\operatorname{rot}(\gamma_2)\bigr).
+$$
+按题设不为零，故不可能正横截同位。两条原曲线都反向后，$\operatorname{tb}$ 不变，两个旋转数各反号，所求差也反号，仍不为零。反过来若自链绕数相等，本章只证明了没有这一个数值障碍，并没有从相同数值构造横截同位，所以不能把判据反用。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** $(f\alpha)\wedge d(f\alpha)=f^2\alpha\wedge d\alpha$，藏在 $df$ 中的项因出现两个 $\alpha$ 而消失。$f>0$ 使接触平面和共定向相同，$(f\alpha)(Y)=f\alpha(Y)$，所以同一个 $Y$ 的分割集和两区符号不变。曲面限制的一形式只乘以正函数，故由正面积形式确定的特征方向也不变。
+若 $\mathcal L_{\partial_r}\alpha=g\alpha$，缩放后一阶系数变为 $g+\partial_r\log f$。由命题 15.2 积分，新的归一因子是 $h(x,r)f(x,0)/f(x,r)$；因此归一后的形式等于原归一形式乘以 $f(x,0)$。这是一份从底面拉回的正函数，不再随 $r$ 变。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 因 $d(a(x)\,dx)=0$，且 $a(x)\,dx\wedge du=0$，接触条件仍给 $\mathcal A=k\,dx\wedge dy$。在 $\sigma=dx\wedge dy$ 的约定下，$\iota_{A\partial_x+B\partial_y}\sigma=A\,dy-B\,dx$，所以
+$$
+X=\sin(kx)\partial_x-a(x)\partial_y.
+$$
+它只有在 $\sin(kx)=0$ 与 $a(x)=0$ 同时成立时才消失；没有奇点当且仅当所有 $x=j\pi/k\bmod 2\pi$ 处都有 $a(x)\ne0$。在分割线 $\cos(kx)=0$ 上，$X(u)=-k\sin^2(kx)=-k$，故仍从正区穿到负区。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 取 $r=z$，便有 $u=1$、$\beta=-y\,dx$，分割集为空。$\alpha\wedge d\alpha=dz\wedge dx\wedge dy$，故圆盘的正边界为逆时针方向。由 Stokes 定理，
+$$
+\int_{\partial\Sigma}\frac{\beta}{u}
+=\int_{\Sigma}d(-y\,dx)=\int_\Sigma dx\wedge dy=\pi.
+$$
+也可沿单位圆令 $x=\cos t$、$y=\sin t$，直接积分 $\sin^2t$。闭曲面情形的反证依赖边界积分消失，圆盘的边界非空且这里积分严格为正，所以没有矛盾。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 该流对 $dz$ 和 $y\,dx$ 都乘以 $e^{2r}$，故仍是接触流；球面的横截性与例 15.5 相同。现在 $\alpha(Y)=2z-xy$，分割方程是 $2z=xy$。两极不在其上。沿经度 $\varphi$，代入 $xy=(R^2-z^2)\sin(2\varphi)/2$，写成
+$$
+\frac{z}{R^2-z^2}=\frac{\sin(2\varphi)}4,\qquad -R<z<R .
+$$
+左边严格递增，导数 $(R^2+z^2)/(R^2-z^2)^2$ 恒正，并且值域是全实轴。每条经线半圆的交点因此唯一，而隐函数定理说明其高度是 $\varphi$ 的光滑周期函数。经度投影把分割集微分同胚地送到整圈，所以它是一条光滑圆。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 图像的拉回把 $dr$ 变成 $df$，故 $\beta_f=\beta+u\,df$。展开
+$$
+u\,d\beta_f+\beta_f\wedge du
+=u\,d\beta+\beta\wedge du+u(du\wedge df+df\wedge du)
+=\mathcal A.
+$$
+纵向场 $\partial_r$ 仍横截图像，$\alpha(\partial_r)=u$，因而分割集在底面参数下仍为 $\Gamma$。在分割集上 $\beta_f=\beta$，而且 $\beta\wedge du=\mathcal A\ne0$；所以 $\beta_f$ 不会在那里消失，特征奇点仍避开分割线。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 由习题 15.5，图像的限制一形式是 $\beta_0+u\,df$；若它恰好等于 $\beta_1$，则 $df$ 是所求延伸。反过来，若延伸为某个 $df$，等式 $\beta_1=\beta_0+u\,df$ 在 $u\ne0$ 处成立。正则零集没有内点，连续性使等式在 $\Gamma$ 上也成立，故 $r=f(x)$ 可用。
+当 $\beta_1=\beta_0+u\,dy$ 时，$d(dy)=0$，所以接触正性在式（15.2）中仍由原来的 $\mathcal A$ 给出：增量为 $u(du\wedge dy+dy\wedge du)=0$。但 $dy$ 沿 $y$ 圆周的周期积分是 $2\pi$，不可能等于某个全局函数的微分。因此指定的等式不能用投影恒等的图像实现，定理 16.1 允许的底面再参数化不是多余的。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 记 $u=\cos(kx)$、$v=\sin(kx)$。设 $Z=-v\partial_r+u\partial_y$，则 $Z\in\ker\alpha_\tau$，且
+$$
+d\alpha_\tau=k\,dx\wedge(-v\,dr+u\,dy),\qquad
+\iota_Zd\alpha_\tau=-k\,dx .
+$$
+故 $V_\tau=(c/k)Z$ 满足（16.1），甚至在整个切空间上抵消 $\partial_\tau\alpha_\tau=c\,dx$。由 Cartan 公式得 $\Psi_\tau^*\alpha_\tau=\alpha_0$。积分速度（$x$ 不动）给
+$$
+\Psi_\tau(x,y,r)=\bigl(x,y+\tau c u/k,r-\tau c v/k\bigr),
+\qquad i_1(x,y)=(x,y-c u/k,c v/k).
+$$
+在 $i_1$ 下，$dr$ 变为 $c u\,dx$，$dy$ 变为 $dy+c v\,dx$。于是 $i_1^*\alpha_0=v\,dy+c(u^2+v^2)\,dx=v\,dy+c\,dx=\beta_1$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 各个单边界区域满足 $\chi(R_\pm)=1-2g_\pm$，故评价为 $2(g_--g_+)$。沿一个圆粘回时，被粘合处的 Euler 示性数为零，所以总示性数为 $2-2(g_++g_-)$，总属是 $g_++g_-$。
+将 $Y$ 换成 $-Y$，$\alpha(Y)$ 反号，正、负两区互换；用反向的 $dr$ 后，为维持同一三维取向，底面取向也反向。接触平面的取向没有变化，因为 $\alpha$ 没变；所以基础类 $[\Sigma]$ 反号，Euler 评价跟着反号。这与（16.2）两项交换完全一致。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 增量 $\eta\,dz$ 是闭形式，且与 $du$ 成比例于同一个 $dz$，所以（15.2）的两个增量均为零。$u$ 未变，分割曲线不变。除两极外，$(z,\varphi)$ 是局部坐标，$\beta$ 的 $dz$ 系数非零，故没有奇点。两极处 $dz$ 限制在切平面上为零，$x\,dy-y\,dx$ 也为零。
+令极点高度为 $z_*=\pm1$，写 $F(z)=\sin\Theta(z)/(1-z^2)$，则 $F(z_*)$ 有限且非零。用正交投影坐标 $(x,y)$，$dz$ 的一次项是 $-z_*(x\,dx+y\,dy)$。于是 $\beta$ 两系数的一阶矩阵是
+$$
+\begin{pmatrix}
+-z_*\eta&-F(z_*)\\
+F(z_*)&-z_*\eta
+\end{pmatrix}.
+$$
+其行列式是 $\eta^2+F(z_*)^2>0$；再从 $\iota_X\sigma=\beta$ 求 $X$ 只乘以一个正行列式的线性变换，所以两极的切束指数都是 $+1$。提升到接触平面束时，南极 $u=1$ 保持该指数，北极 $u=(-1)^m$ 使指数乘以 $(-1)^m$。只数这两个零点，得到 $1+(-1)^m$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 因 $R_+$ 是 $d$ 个圆盘，$\chi(R_+)=d$，共同边界是 $d$ 条圆。设 $R_-$ 的属为 $g_-$，它有 $d$ 条边界，故
+$$
+2-2g=\chi(\Sigma)=\chi(R_+)+\chi(R_-)=d+2-2g_--d.
+$$
+所以 $g_-=g$，而 Euler 评价为 $d-(2-2g-d)=2d+2g-2$。一般不论两区是否连通，共同边界皆为圆的并，其 Euler 示性数为零，所以
+$$
+\chi(R_+)-\chi(R_-)=\chi(\Sigma)-2\chi(R_-).
+$$
+闭定向曲面的每个分量具有偶数 Euler 示性数，右边仍为偶数。这个计算只用给定分割的拓扑，不把满足相同数字的分割自动当成任何固定接触结构里可实现的分割。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-sol01" data-mb-for="ch17-ex01">
+
+**解。** $z'=3\sin^2t\cos t$，$x'=-\sin t$，故接触提升取 $y=-3\sin t\cos t$，这个式子在 $t=0,\pi$ 也光滑。除这两点外 $x'\ne0$ 已给空间正则性；两点处 $y'=-3$，故空间速度仍不为零。若两个不同参数有相同余弦，它们的正弦相反（按 $2\pi$ 取模）；此时正弦不能为零，所以 $\sin^3t$ 不同，前投影已是单射，空间提升便嵌入。在 $0$ 处 $x''=-1,y'=-3$，在 $\pi$ 处 $x''=1,y'=-3$；它们的二、三阶前投影行列式均非零。交叉扭数为 $0$、尖点数为 $2$、尖点符号一负一正，所以 $\operatorname{tb}=-1,\operatorname{rot}=0$。
+
+</div>
+
+<div data-mb-solution="ch17-sol02" data-mb-for="ch17-ex02">
+
+**解。** 第一支的 $y$ 为 $2$、第二支为 $-1$，所以第一支始终是从 $+y$ 看见的近支。都沿增加的 $x$ 走时，两个 $x'$ 同号，式（17.1）给正交叉；反向走第二支时，符号变负，但几何斜率与 $y$ 均未改变。交换在题面中的名字只会给两支重新编号，不能改变按真实 $y$ 选出的近远次序，也不能改变速度乘积。
+
+</div>
+
+<div data-mb-solution="ch17-sol03" data-mb-for="ch17-ex03">
+
+**解。** 整条结反向时，每个普通双点的两个横向速度同时乘 $-1$，故 $w(F)$ 不变。尖点的位置和个数没有动，所以 $c(F)$ 及 $\operatorname{tb}=w-c/2$ 都不变。取反向的局部参数后，$x''$ 的符号不变而 $y'$ 反号，同一个尖点的 $\kappa$ 变号。因此 $\operatorname{rot}$ 反号。这与让接触平面中的切向绕数倒着走一致。
+
+</div>
+
+<div data-mb-solution="ch17-sol04" data-mb-for="ch17-ex04">
+
+**解。** 记原参数为 $u$、竖移副本的参数为 $v$。混合交叉要求 $u^2=v^2$ 和 $u^3=v^3+\varepsilon$。不可能 $v=u$，故 $v=-u$，而 $2u^3=\varepsilon$ 唯一给 $u=(\varepsilon/2)^{1/3}>0$。各自的 $y$ 为 $3u/2$ 和 $3v/2$，原支是近支。横向速度 $2u$、$2v$ 相反，交叉符号为负。直接在 $(x,z)$ 平面算近、远速度行列式是 $12u^3>0$；插入 $\partial_y$ 时多一个负号，给同一结果。
+
+</div>
+
+<div data-mb-solution="ch17-sol05" data-mb-for="ch17-ex05">
+
+**解。** $w=3,c=6$，故 $\operatorname{tb}=3-3=0$。尖点符号之和是 $4-2=2$，所以 $\operatorname{rot}=1$。第十四章公式给 $\operatorname{sl}(T_+)=0-1=-1$。只数总数 $c$ 就能确定 $\operatorname{tb}$ 的尖点扣项 $-3$，却不能确定 $\operatorname{rot}$ 的尖点和；后者需要每个尖点沿曲线的过线方向。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-sol01" data-mb-for="ch18-ex01">
+
+**解。** $s=-1$ 时是 $(x,z)=(2,2/5)$，$s=1$ 时是 $(-2,-2/5)$，两处 $y=1$，即共同切线斜率均为 $1$。在这两点 $x''=6s,y'=2s$，所以 $x''y'=12$。而
+$$
+\det(F'',F''')=2y'(x'')^2=144s
+$$
+在两个点分别为 $-144$ 与 $144$。行列式的符号刻画两、三阶前投影图形的相对定向，式（17.3）还包含 $x''$ 的符号；此处 $x''$ 与 $y'$ 同时变号，因此两个旋转符号都为 $-1$。
+
+</div>
+
+<div data-mb-solution="ch18-sol02" data-mb-for="ch18-ex02">
+
+**解。** 由 $z'=s\cdot3(s^2-1)$ 得 $z(s)=\tfrac34 s^4-\tfrac32s^2$（省略加法常数）。若两个不同参数有同一个 $x$，如在正文则 $s^2+st+t^2=3$，且 $st<1$。对高度差，
+$$
+\frac{z(s)-z(t)}{s-t}=\tfrac34(s+t)(1-st).
+$$
+故高度相同当且仅当 $t=-s$，进一步 $s^2=3$。唯一双点的两支是 $s=\pm\sqrt3$，投影在 $(0,9/4)$，斜率 $y=s$ 不同；两处 $x'=6$ 均正，交叉符号为 $+1$。当 $s=\pm1$ 时 $x''=6s,y'=1$，尖点旋转符号异号，净贡献零。和原来的直弧相比，若按同样办法在两端截断并局部替换，扭数加 $1$ 会抵消两尖点的 $-1$，两个不变量的改变量都是 $0$。并不是所有加两个尖点的图都是稳定化。
+
+</div>
+
+<div data-mb-solution="ch18-sol03" data-mb-for="ch18-ex03">
+
+**解。** 目标 $(-6,1)$ 由式（18.5）要求 $k_++k_-=5$、$k_+-k_-=1$，唯一解是 $k_+=3,k_-=2$，因此可由三次正、两次负稳定化得到。正横截推开的自链绕为 $\operatorname{tb}-\operatorname{rot}=-7$，也和从 $-1$ 减 $6$ 一致。目标 $(-5,1)$ 则要求总次数为 $4$、次数差为 $1$；总数和差必须同奇偶，故任何这类操作序列都不能得到它。这个结论只针对从所给起点稳定化的路线。
+
+</div>
+
+<div data-mb-solution="ch18-sol04" data-mb-for="ch18-ex04">
+
+**解。** 在接触缩放下，$d(\epsilon^2 z)-(\epsilon y)\,d(\epsilon x)=\epsilon^2(dz-y\,dx)$。普通等比缩放只给 $\epsilon dz-\epsilon^2 y\,dx$，一般不是同一接触形式的非零倍数，例如 $\epsilon\ne1$ 时取接触切向 $X=\partial_x+y\partial_z$ 且 $y\ne0$，其上的取值不是零。接触缩放使三个坐标同时趋于零，故可把固定大小的局部模型装进任意小的盒内。它把 $x''$ 和 $y'$ 都乘正数 $\epsilon$，乘积符号不变；普通双点的判别也用不变号的 $x'$ 乘积。
+
+</div>
+
+<div data-mb-solution="ch18-sol05" data-mb-for="ch18-ex05">
+
+**解。** 每一步的普通同位由 §18.2 给出，故所有结果都有原来的普通结型。做 $k$ 次负稳定化后，$\operatorname{tb}=\operatorname{tb}(\gamma)-k$、$\operatorname{rot}=\operatorname{rot}(\gamma)-k$。不同 $k$ 的 $\operatorname{tb}$ 不同，排除了 Legendrian 同位。两者之差恰保持为 $\operatorname{tb}(\gamma)-\operatorname{rot}(\gamma)$，就是这些正横截推开的自链绕数。自链绕相等是横截同位的必要条件，本题的这个不变量计算并没有证明它们横截同位。
+
+</div>

@@ -17,6 +17,14 @@
 
 9. [连续对称究竟保存了哪个量](09_point_symmetries_and_noether_charges.md)
 10. [单摆走到顶点为什么要花无限久](10_pendulum_separatrix_and_log_period.md)
+11. [速度被横向限制时，约束力如何出现](11_ideal_velocity_constraints_and_reaction_forces.md)
+12. [无耗散的滑橇为何最终朝固定方向滑行](12_chaplygin_sleigh_and_asymptotic_direction.md)
+13. [自由刚体为什么只有中间主轴不稳](13_euler_top_and_principal_axis_stability.md)
+14. [越贴近中间轴的分界，为什么翻一次越久](14_euler_top_separatrix_and_polhode_period.md)
+15. [重陀螺怎样只剩下一条章动曲线](15_heavy_symmetric_top_and_nutation_quadrature.md)
+16. [稳定的进动和守得住的竖直旋转](16_regular_precession_and_sleeping_top_stability.md)
+17. [变频振子的刻度与 Ermakov 不变量](17_time_dependent_oscillator_and_ermakov_invariant.md)
+18. [慢变振子的绝热作用量](18_adiabatic_action_of_slowly_varying_oscillators.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -27,3 +35,5 @@
 后续可补充完整约束与变分原理，再由离散振子的正则模过渡到连续体；单自由度作用角坐标不覆盖多自由度非可积系统。
 
 第九章从连续点对称与端点项读出 Noether 守恒量；第十章把单摆的闭轨道分支推到临界能量，比较周期与作用量。
+
+第十七章用刻度二次型构造变频振子的精确不变量；第十八章把刻度缺陷转化为长时间绝热作用量的可算误差。

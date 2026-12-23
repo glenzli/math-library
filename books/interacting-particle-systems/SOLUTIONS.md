@@ -591,3 +591,245 @@ $$
 取这个极限与 $1$ 之间的 $r$，充分大 $n$ 时有 $p_n(j)\le r^jp_n(0)\le r^j$；若 $M_n=0$，结论显然也成立。求和给出 $\mathbb P(\eta_0\ge k)\le r^k/(1-r)$。取 $k=\lceil\epsilon n\rceil$，对任意 $\epsilon>0$ 上界趋于零，故 $\eta_0/n\to0$（依概率），亚临界时慢站没有留下数量级为 $n$ 的粒子。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 静态边图样 $10$、$01$ 各有概率 $2\cdot4/(6\cdot5)=4/15$。净流只作差，等于 $(2-1)(4/15)=4/15$。每条边上的总流不抵消，等于 $(2+1)(4/15)=4/5$，沿六条边合为 $24/5$。前者统计一个方向多出的通过次数，后者统计无论方向的一切跳动。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** $1010$ 的 $10$ 边有两条，出发速率为二；$1100$（包括跨首尾的边）只有一条 $10$，出发速率为一。它们仍各有平稳权 $1/\binom42=1/6$。不同状态的流出不用相等，每个状态只要自身的流入和流出相等；这里两个状态分别有两条、一条 $01$ 供流入，所以速率虽异，平稳权仍同。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 粒子位于每站的概率 $1/n$；指定边若粒子在左端就有右流 $p$，在右端就有左流 $q$，故平均净流为 $(p-q)/n$。这等于 (10.1) 取 $k=1$。只向右时每次的等待均值为 $1/p$（此时 $p>0$），完成一圈要 $n$ 次跳，平均时间 $n/p$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** Bernoulli 混合的流量是 $(p-q)\rho(1-\rho)=(p-q)(1/4-(\rho-1/2)^2)$，最大值在 $1/2$。固定粒子数时分母不变，$k(n-k)=n^2/4-(k-n/2)^2$；选离 $n/2$ 最近的整数。偶数 $n$ 时唯一为 $k=n/2$，奇数时两侧最近整数均可。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 平稳链时间反向速率为 $\widehat r(\eta,\zeta)=\pi(\zeta)r(\zeta,\eta)/\pi(\eta)$，来自平稳两时刻联合概率互换。均匀 $\pi$ 使比值为一，故正是反着走原边：右跳速率从 $p$ 换成 $q$，左跳从 $q$ 换成 $p$。原流量取负，得到 $(q-p)k(n-k)/(n(n-1))$；若只有单向跳，反向过程恰为相反的单向跳。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** $W(00)=\langle0|EE|0\rangle=1$、$W(01)=\langle0|ED|0\rangle=1$、$W(10)=\langle0|DE|0\rangle=2$、$W(11)=\langle0|DD|0\rangle=1$；所以概率是 $(1,1,2,1)/5$。状态 $10$ 由 $00$ 注入、或 $11$ 在右边取走后到达，每条单位速率，流入 $2/5$；它只能靠内部右跳去 $01$，出流也是 $2/5$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** $J_3=C_3/C_4=5/14$，所以左端占据均值 $1-5/14=9/14$，右端为 $5/14$。这里无需分别算状态概率，因为注入口、取走口和任一内边已经由同一个矩阵商统一。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** $Z_0=1$；从 (11.2) 得 $Z_1=2$，$Z_2=2Z_1+Z_0^2=5$，$Z_3=2Z_2+2Z_0Z_1=14$。长度二的全水平路径有 $2^2=4$ 条，其余一条是先上再下，第一步不可先下。这与 $Z_2=5$ 相符。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** $J_n-1/4=3/[4(2n+1)]>0$，所以从上方趋近。它不能直接说明每站占据率趋于一半：比如左端均值 $1-J_n$ 反而趋向 $3/4$、右端趋于 $1/4$。内点方面，流量等式只约束 $\mathbb P(\eta_i=1,\eta_{i+1}=0)$，不独立决定各站边缘。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 变换定义为 $(T\eta)_i=1-\eta_{n+1-i}$。内边的 $10\to01$ 在反向换序后变成 $01\to10$，再交换数字又回到 $10\to01$，速率不变。左注入映到右取走、右取走映到左注入，两者速率也相等，故生成元与 $T$ 交换。平稳分布唯一，施加 $T$ 得到的平稳分布只能是自身。奇数长度时中央站映到自己且占据取补，所以其均值等于 $1$ 减自己，即 $1/2$。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 两状态权分别为 $W(0)=\alpha^{-1}=3/2$ 与 $W(1)=\beta^{-1}=5$，所以 $Z_1=13/2$，空与满的概率为 $3/13,10/13$。定理给流量 $J_1=Z_0/Z_1=2/13$。直接算，空态注入为 $(3/13)(2/3)=2/13$，满态移出为 $(10/13)(1/5)=2/13$，两方向平衡。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** $w(EEe_0)=4$、$w(EDe_0)=2$、$w(DEe_0)=w((D+E)e_0)=3$、$w(DDe_0)=1$，分别对应 $00,01,10,11$。故 $Z_2=10$、$Z_1=3$。入口流量 $(4+2)\alpha/10=3/10$，内边只有 $10$ 会跳，流量 $3/10$，出口流量 $(2+1)\beta/10=3/10$，与归一化常数之比相符。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 生成函数写成 $\sum_{k\ge0}s_k x(z)^k$，其中 $s_0=1$，$x(z)=z+z^2+2z^3+O(z^4)$、$x^2=z^2+2z^3+O(z^4)$、$x^3=z^3+O(z^4)$。于是 $Z_2=s_1+s_2$，$Z_3=2s_1+2s_2+s_3$。两速率都为一时 $s_k=k+1$，得到 $Z_2=2+3=5,\ Z_3=4+6+4=14$；这是第十一章的 $C_3,C_4$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 两速率和为一，所以由命题 12.3 得每格独立，满格概率 $1/3$。四格中恰有两格满的概率为 $\binom42(1/3)^2(2/3)^2=8/27$，任何边的流量是 $2/9$。一格链的平稳满格率总是 $\alpha/(\alpha+\beta)$，不论速率之和是多少；一格的分布本来就是伯努利分布，而且没有内边可再提供方程 $J=p(1-p)$，因此不能反推总和。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 展开乘积并用 $DE=D+E$，目标等式等价于 $u-uv=zy$、$v-uv=z$。从 $u=zy+uv,\ v=z+uv$ 逐阶求系数，因常数项为零，任一阶所需的乘积系数只来自低阶，故解唯一。逆乘积再用 $wE=\alpha^{-1}w$、$De_0=\beta^{-1}e_0$，得到
+$$
+\sum_{n\ge0}Z_n(y)z^n=\frac1{(1-v/\alpha)(1-u/\beta)}.
+$$
+到二阶有 $u=zy+z^2y+O(z^3)$、$v=z+z^2y+O(z^3)$。取 $\alpha=1/2,\beta=1$ 后，$z^2$ 系数从一次项贡献 $3y$、平方项贡献 $4+2y+y^2$，总和 $4+5y+y^2$。这正是配置权 $4,2,3,1$ 分别按零格、一格、一格、两格聚合。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 较小速率 $a=1/4$，另一速率 $b=1$，因此 $R=3/16$。式 (13.1) 的常数为
+$$
+\frac{(1/4)(1/2)}{(3/4)(3/16)}=\frac89,
+$$
+故 $Z_n\sim(8/9)(16/3)^n$、$J_n\to3/16$。由 (12.2)，左端满格率趋于 $1-(3/16)/(1/4)=1/4$，右端满格率趋于 $(3/16)/1=3/16$。此处用到的是端点的流量等式，不是整个系统的独立性。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 双极点位于 $R=3/16$，其二阶因子的系数 $A=(1/4)^2(1/2)^2/(3/16)^2=4/9$，所以 $Z_n\sim(4/9)n(16/3)^n$。保留命题 13.1 证明中的一阶极部，存在常数 $C$ 和 $\theta=R/r_0<1$ 使 $R^n Z_n=A(n+1)+C+O(\theta^n)$。因而
+$$
+\frac{J_n}{R}
+=\frac{An+C+O(\theta^{n-1})}{A(n+1)+C+O(\theta^n)}
+=1-\frac1n+O(n^{-2}).
+$$
+只从 $Z_n\sim A nR^{-n}$ 不足以读出这个一阶系数；用到了余项比常数更小的双极部展开。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 此时 $\Phi(u)=(1-u)^{-2}$，所以 $\Phi'(1/2)=2/(1-1/2)^3=16$，式 (13.4) 给常数 $4/\sqrt\pi$。直接用 $Z_n=C_{n+1}=\binom{2n+2}{n+1}/(n+2)$，Stirling 公式给
+$$
+Z_n\sim \frac{4^{n+1}}{\sqrt{\pi(n+1)}(n+2)}
+\sim \frac4{\sqrt\pi}\,4^n n^{-3/2}.
+$$
+两种计算一致。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 记 $s=\sqrt{1-4z}$，则 $x=(1-s)/2$。生成函数为 $2/[s(1+s)]$，用 $1-s^2=4z$ 有
+$$
+\frac{2}{s(1+s)}=\frac{(1-4z)^{-1/2}-1}{2z}.
+$$
+所以 $Z_n=\frac12\binom{2n+2}{n+1}$，而 $J_n=\binom{2n}{n}/\binom{2n+2}{n+1}=(n+1)/(4n+2)$（$n\ge1$）。Stirling 公式给 $Z_n\sim 2\cdot4^n/\sqrt{\pi n}$，即 (13.5) 在 $b=1$ 时的常数。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 固定 $\beta>1/2$ 时，函数在 $\alpha<1/2$ 为 $\alpha(1-\alpha)$，在 $\alpha\ge1/2$ 为常数 $1/4$。在切换点两侧一阶导数均趋于零，而二阶导数左右各为 $-2,0$，故一阶光滑但不二阶可导。若固定 $\beta<1/2$，函数在 $\alpha<\beta$ 为 $\alpha(1-\alpha)$，其后恒为 $\beta(1-\beta)$。在切换点左导数为 $1-2\beta>0$，右导数为零，因而已经有一阶折角。前一种达到内部的流量上限，后一种把限制端从入口切换成出口。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解答 14.1。** $\nabla_{\!N}\phi_j=0$、$\Delta_N\phi=0$，因此漂移和每次噪声跳都为零。$\pi_t^N(1)=\pi_0^N(1)$ 逐条轨道恒成立，极限是 $\int_{\mathbb T}u_0$。同一条轨道的后续时刻返回完全相同的比例，相当于重新抄写同一份读数，而不是新增独立测量；初始比例的随机误差从头到尾共用。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解答 14.2。** 由 $\sin^2 z=z^2-z^4/3+O(z^6)$，有
+$$
+\lambda_{N,k}=4\pi^2k^2-\frac{4\pi^4 k^4}{3N^2}+O_k(N^{-4}).
+$$
+对 $N>k$，$0<\pi k/N<\pi$ 且 $\sin z<z$，所以离散的非负衰减速率较小，$t>0$ 时因子 $e^{-\lambda_{N,k}t}$ 较大。令 $\delta=\lambda_k-\lambda_{N,k}\ge0$，积分公式给
+$$
+0\le e^{-\lambda_{N,k}t}-e^{-\lambda_kt}=\int_{\lambda_{N,k}}^{\lambda_k}t e^{-vt}\,dv\le T\delta.
+$$
+所以全时段偏差为 $O_{k,T}(N^{-2})$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解答 14.3。** $\phi(x)\mathbf1_{\{0\le x<r\}}$ 在环上只可能在 $0,r$ 不连续，且有界，因而 Riemann 和收敛到 $\int_0^r\phi(x)\,dx$。极限初值为 $u_0=\mathbf1_{[0,r)}$。常数模式给均值 $r$；两支第一模式给
+$$
+\int u_t(x)\cos(2\pi x)\,dx=e^{-4\pi^2t}\frac{\sin(2\pi r)}{2\pi},\quad
+\int u_t(x)\sin(2\pi x)\,dx=e^{-4\pi^2t}\frac{1-\cos(2\pi r)}{2\pi}.
+$$
+尽管初始数组确定，其后的局部占据仍随机；证明只在测试尺度上把误差压小。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解答 14.4。** 两种初态都不被交换改变。故任意 $t$ 时 $E\pi_t^N(\phi)=(2N)^{-1}\sum_j\phi(j/N)$，极限是恒定密度 $1/2$ 的读数。但用 $\phi=1$ 时，一次实验的读数始终是 $0$ 或 $1$，距 $1/2$ 恒为 $1/2$，不可能依概率收敛到平均密度的读数。问题出在初始全局随机性从未分散，只有期望收敛不能代替初始经验测度的假设。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解答 14.5。** 时变探针比命题 14.1 多出确定项 $\pi_s^N(\partial_s g_s)ds$，而 $\partial_s g_s=-\Delta_N g_s$，恰抵消交换漂移，所以只剩补偿钟积分。离散热平均 $e^{u\Delta_N}$ 是一个随机游走的转移算子，最大范数收缩，并与平移交换，故 $\max_j|\nabla_{\!N}g_s(j)|\le\max_j|\nabla_{\!N}\psi_j|$。该最大值不超过 $\|\psi'\|_\infty/N$。应用同样的钟平方等距，得到
+$$
+\mathbb E|\pi_T^N(\psi)-\pi_0^N(e^{T\Delta_N}\psi)|^2\le \frac{T\|\psi'\|_\infty^2}{N}.
+$$
+这里只估一个终点，因此无需 Doob 不等式中的因子 $4$。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解答 15.1。** $\phi,\psi$ 都是归一的频率 $k$ 模式，热平均各乘 $e^{-4\pi^2k^2|t-s|}$。同一模式两时刻协方差均为 $\chi e^{-4\pi^2k^2|t-s|}$；两个不同模式任意两时刻协方差为零，因为 $\int\phi\psi=0$。把任意有限组各自读数放入定理，整个极限联合 Gaussian，跨两组的协方差为零，所以两组独立。独立不是来自两个模式衰减有不同速度：这个例子恰好速度一样。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解答 15.2。** 两个读数的方差都是 $\chi$，协方差为 $\chi e^{-\lambda t}$。所以
+$$
+\operatorname{Var}(W_t)=\chi+\chi e^{-2\lambda t}-2\chi e^{-2\lambda t}
+=\chi(1-e^{-2\lambda t}).
+$$
+$\operatorname{Cov}(W_t,G_0)=\chi e^{-\lambda t}-e^{-\lambda t}\chi=0$。它们由联合 Gaussian 线性变换而来，故独立。这给出新噪声的精确方差，并不说 $G_t$ 和原读数独立。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解答 15.3。** $U_j$ 是相邻两占据不同的指示函数，均值 $2\chi$，方差 $2\chi(1-2\chi)$。两条邻边都不同只有 $010$ 与 $101$，其概率为 $\rho(1-\rho)^2+\rho^2(1-\rho)=\chi$，因此协方差为 $\chi-4\chi^2=\chi(1-2\rho)^2$，在 $\rho=1/2$ 为零；更一般的 $\rho$ 下可为正。命题 15.1 用有限的依赖邻居数控制这部分，没有将它强行置零。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解答 15.4。** 对所有时刻，$Y_t^N(1)=(K-N\rho)/\sqrt N$，其中 $K=\sum_j\eta_0(j)$ 服从 $\operatorname{Binomial}(N,\rho)$。由独立和的中心极限定理，极限是一个 $\mathcal N(0,\chi)$ 随机量，各时刻共用它。第十五章公式也给任意时刻间协方差 $\chi$，两者完全相同。若总数固定且按相应密度中心化，则 $Y_t^N(1)$ 恒为零，无论 $k_N$ 怎么变化；这里没有对固定总数情形的其他探针作过程极限断言。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解答 15.5。** 用格点平均内积做循环求和得 $-\langle h,\Delta_N h\rangle_N=N\sum_j|h(j+1)-h(j)|^2$。因 $\partial_s h_s=-\Delta_N h_s$，
+$$
+\frac d{ds}\langle h_s,h_s\rangle_N
+=2N\sum_j|h_s(j+1)-h_s(j)|^2.
+$$
+故 $b_N=2\chi\int_0^T N\sum_j|h_s(j+1)-h_s(j)|^2ds=\chi(\|\phi\|_N^2-\|S_T^N\phi\|_N^2)$。热平均的收敛和 Riemann 和给极限 $\chi(\|\phi\|_{L^2(\mathbb T)}^2-\|S_T\phi\|_{L^2(\mathbb T)}^2)$。对频率为 $\lambda$ 的归一单模式得到 $\chi(1-e^{-2\lambda T})$，与练习 15.2 核对。
+
+</div>

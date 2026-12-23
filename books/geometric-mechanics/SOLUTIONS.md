@@ -608,3 +608,486 @@ $$
 **解 11.5。** 展开 $(\Omega_M-\mu\tau^*F)^d$，其中二形式彼此交换。若某一项取了 $k\ge1$ 份曲率、$d-k$ 份标准辛形式，在局部坐标中每一份曲率有两个基底微分 $dq$，每一份标准项恰有一个。合计 $2k+d-k=d+k>d$ 个基底微分；只有 $d$ 个独立的 $dq^i$，故每个楔乘单项都因重复而为零。只剩 $(\Omega_M)^d$，除以 $d!$ 即得体积形式相同。体积相同不能推出辛形式等价：例 11.3 及 $\mu\ne0$ 时，标准形式恰当、约化形式不恰当；一个微分同胚不可能把二者联系起来。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**1.** 第 $i$ 个水平集是半径 $\sqrt{2H_i}$ 的圆，$X_{H_i}$ 只动这一对坐标，方程是 $\dot q_i=p_i,\ \dot p_i=-q_i$。正半径时回到同一点的充要条件是 $t_i\in 2\pi\mathbb Z$，所有坐标同时回返恰得 $\Gamma=(2\pi\mathbb Z)^n$。若 $H_i=0$，该圆收缩为原点，$dH_i=p_i\,dp_i+q_i\,dq_i$ 在此为零，$dF$ 不满秩；这条流在该水平集上已恒等，稳定子在第 $i$ 个方向不离散。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**2.** 水平集 $p=c$ 是一条直线；$dF=dp$ 处处非零，而 $\iota_{\partial_q}(dq\wedge dp)=dp$，故 $\Phi(t,(q,c))=(q+t,c)$。要固定任一点只能取 $t=0$。这个零子群是离散的，却不是 $\mathbb R$ 中的满秩格；商正是非紧直线，满秩结论所用的紧致性在这里不存在。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**3.** 流在两只振子上经过的时间是 $(t_1,t_1+t_2)$。两圆半径皆非零，所以返还当且仅当 $t_1=2\pi k,\ t_1+t_2=2\pi\ell$，即
+$$
+(t_1,t_2)=k(2\pi,-2\pi)+\ell(0,2\pi),\qquad k,\ell\in\mathbb Z.
+$$
+右边两个向量实独立，格基成立。$(\pi,\pi)$ 虽让第二只走完一圈，却只让第一只走半圈，不是周期；$(2\pi,0)$ 让两只都走一圈，是周期。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**4.** 同一个状态满足 $\Lambda\theta-\Lambda'\theta'\in\Lambda\mathbb Z^n$，等价于 $\theta-C\theta'\in\mathbb Z^n$。由于 $C$ 的逆也整系数，这正给出 $\theta'=C^{-1}\theta\bmod\mathbb Z^n$，且任取代表都不改变结果。如果只要求实可逆，$C$ 可能根本不保持整数格，例如一维 $C=1/2$ 使整格步长缩半，把非周期错当成周期；甚至取整系数 $C=2$ 也只生成指数二的真子格。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**5.** 方程等价于 $p^2+q^2=1\pm\sqrt c$，两半径均正且不等，故有两张圆。令 $H=(p^2+q^2)/2$，由 $F=(2H-1)^2$ 得 $dF=4(2H-1)dH$，所以在两圆上 $X_F=\pm4\sqrt c\,X_H$。二者都不为零；方向相反但都以 $2\pi/(4\sqrt c)$ 为最小正周期。水平集不连通，任何联合流轨道都留在原来的圆上；定理应分支使用，不会把两个分支合成一张环面。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**1.** 令 $A=\sqrt{2E}/\nu,\ B=\sqrt{2E}$，则 $A'=A/(2E),B'=B/(2E)$。把 $q=A\cos u,\ p=-B\sin u$ 对 $(u,E)$ 微分，楔积系数是
+$$
+(-A\sin u)(-B'\sin u)-(A'\cos u)(-B\cos u)
+=\frac{AB}{2E}=\frac1\nu.
+$$
+因此 $dq\wedge dp=\nu^{-1}du\wedge dE=d\theta\wedge dI$。若把顺序写成 $dI\wedge d\theta$，在约定 $\iota_{X_H}\omega=dH$ 下会错得 $\dot\theta=-\nu/(2\pi)$；直接从 $\dot q=p$ 可见实际方向是 $u$ 增大。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**2.** 由于新的一形式列向量是 $(\Lambda C)^{\mathsf T}db=C^{\mathsf T}dI$，可取 $\widetilde I=C^{\mathsf T}I$。从已经正则化的角出发，令 $\widetilde\theta=C^{-1}\theta'\bmod\mathbb Z^n$。把两组微分代入并求和，$C^{-1}$ 的行与 $C$ 的列互消，故 $\sum_j d\widetilde\theta_j\wedge d\widetilde I_j=\sum_j d\theta'_j\wedge dI_j$。角频率变成 $C^{-1}\Omega$，也可对 $H(C^{-\mathsf T}\widetilde I)$ 作链式微分得到。所给矩阵使 $\widetilde I=(I_1,I_1+I_2)$、$\widetilde\theta=(\theta'_1-\theta'_2,\theta'_2)$、$\widetilde\Omega=(\Omega_1-\Omega_2,\Omega_2)$；第二项展开后正好抵消第一项多出的交叉楔积。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**3.** 频率为 $(I_1,1)$，正时间 $T$ 返回必须同时有 $T\in\mathbb Z$ 和 $TI_1\in\mathbb Z$。若 $I_1$ 无理，无此正时间；若 $I_1=a/b$ 且 $\gcd(a,b)=1$，第二条件恰是 $b\mid T$，最小正周期为 $b$。当 $I_1=0$，第一角不动但第二角仍绕圈，最小正周期为 $1$，恰与既约表示 $0/1$ 一致。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**4.** 取 $\theta'_1=\theta_1,\ \theta'_2=\theta_2+\kappa I_1\bmod 1$，则 $d\theta'_2\wedge dI_2=d\theta_2\wedge dI_2+\kappa dI_1\wedge dI_2$，正好补上原来的交叉项。这等价于给基底二形式取原始形式 $\kappa I_1\,dI_2$。若减去修正，展开得到的交叉项反号，除非 $\kappa=0$，否则不是给定的辛形式。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**5.** 差 $\zeta=\vartheta'-\vartheta$ 是闭一形式。取连接 $b_0,b_1$ 的光滑路径，在环面乘积中保持其余角不变，用第 $j$ 个角扫过一整圈，得到圆柱 $S$。于是
+$$
+\oint_{C_j(b_1)}\zeta-\oint_{C_j(b_0)}\zeta=\int_S d\zeta=0.
+$$
+若给原始形式加 $\sum_j a_jd\theta'_j$，其微分不变而第 $j$ 个周期积分增加 $a_j$；$d\theta'_j$ 在圆周上全局存在，尽管 $\theta'_j$ 没有全局实值提升。辛形式和 Hamilton 函数都没变，频率不变；从作用量角度看也不过是平移了 $I$ 的零点。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** $\dot\theta=\nu_0$，$\dot I=\varepsilon a\sin\theta$。取任意连续角提升可写出
+$$
+\theta(t)=\theta(0)+\nu_0 t,\qquad
+I(t)=I(0)+\frac{\varepsilon a}{\nu_0}\bigl[\cos\theta(0)-\cos(\theta(0)+\nu_0t)\bigr].
+$$
+由于 $\langle H_1\rangle=0$，有 $I^\sharp=I+\varepsilon a\cos\theta/\nu_0$，将解代入所得恰是 $I(0)+\varepsilon a\cos\theta(0)/\nu_0$。若 $a\ne0$，取 $\theta(0)=0$、$t=\pi/|\nu_0|$，作用量变化为 $2\varepsilon a/\nu_0$。因此原作用量的误差一般不能从一阶再提高到二阶，尽管本例经过修正的量完全不变。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 两个 Hamilton 分量都与角无关，所以 $I(t)=I(0)$。在实值提升中积分 $\dot\theta=\nu(\varepsilon t)+\varepsilon b(\varepsilon t)$，得到
+$$
+\theta(t)=\theta(0)+\varepsilon^{-1}\int_0^{\varepsilon t}\nu(u)\,du
++\int_0^{\varepsilon t} b(u)\,du.
+$$
+删去 $\varepsilon H_1$ 只删掉最后一项。取 $b=1$，在 $t=1/\varepsilon$，最后一项为 $1$ 弧度。两条轨道的作用量完全一样，角速度差只有 $\varepsilon$，但这并不保证相位差在整个慢变时段也小。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 设 $u=\sqrt{\lambda}\,q$ 与 $v=p/\sqrt{\lambda}$，则 $I=(u^2+v^2)/2$，且 $(u,v)=\sqrt{2I}(\sin\theta,\cos\theta)$。外部参数随 $t$ 变化，故
+$$
+\dot u=\lambda v+\varepsilon\frac{\lambda'}{2\lambda}u,\qquad
+\dot v=-\lambda u-\varepsilon\frac{\lambda'}{2\lambda}v .
+$$
+将它们分别代入 $\dot I=u\dot u+v\dot v$ 及 $\dot\theta=(v\dot u-u\dot v)/(u^2+v^2)$，得
+$$
+\dot I=-\varepsilon\frac{\lambda'}{\lambda}I\cos2\theta,\qquad
+\dot\theta=\lambda+\varepsilon\frac{\lambda'}{2\lambda}\sin2\theta .
+$$
+故（14.4）的正负号与新方程一致。$\lambda(s)=1+s$ 时，
+$$
+I^\sharp=I+\varepsilon\frac{I\sin2\theta}{2(1+s)^2}.
+$$
+对任何固定 $I(0)>0$，选取包含其于内部、远离零的紧区间，由定理 14.1 在 $t=1/\varepsilon$ 有 $I=I(0)+O(\varepsilon)$，$H=2I(0)+O(\varepsilon)$。初始能量是 $I(0)$。若起点 $I(0)=0$，原振子恒在原点，两个量都为零，但极坐标的角没有定义。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 因 $H_0=0$、$\partial_I H_1=0$，角是常数 $\theta_0$；故 $\dot I=\varepsilon a(\varepsilon t)\sin\theta_0$。积分后
+$$
+I(S/\varepsilon)-I(0)=\sin\theta_0\int_0^S a(s)\,ds .
+$$
+对 $a=1$，取 $\theta_0=\pi/2$，漂移为 $S$，与 $\varepsilon$ 无关；取 $\theta_0=0$，漂移为零。前一个可固定一个容下 $[I(0),I(0)+S]$ 的紧区间，排除是轨道离开定义域造成的失败。频率为零时，$\partial_\theta H_1$ 虽有零角平均，真实轨道并不扫过角，不能用这个平均替换时间积分。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 记 $\phi_0=\theta_1(0)-\theta_2(0)$，$\Delta=\nu_1-\nu_2$。角之差为 $\phi_0+\Delta t$，而 $\dot I_1=-\dot I_2=\varepsilon\sin(\phi_0+\Delta t)$，故 $I_1+I_2$ 一直守恒。$\Delta\ne0$ 时
+$$
+I_1(t)-I_1(0)
+=\frac{\varepsilon}{\Delta}\bigl[\cos\phi_0-\cos(\phi_0+\Delta t)\bigr],
+\qquad I_2(t)-I_2(0)=-[I_1(t)-I_1(0)] .
+$$
+固定非零的 $\Delta$ 给出两个漂移至多 $2\varepsilon/|\Delta|$。然而令 $\Delta=\varepsilon$、$\phi_0=0$，则在 $t=1/\varepsilon$ 两个漂移为 $\pm(1-\cos1)$。频率确实不同，但它们的差与扰动同阶，相关相位在整个慢时段里只走了 $1$ 弧度，因而没有多圈抵消。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 当 $k^2\le1/2$ 时，对 $0\le z\le1/2$ 有 $(1-z)^{-1/2}=1+z/2+O(z^2)$，误差常数可取二阶导在该区间的上界的一半。于是把 $z=k^2\sin^2\varphi$ 代入后，误差在每个 $\varphi$ 上都不超过常数乘 $k^4$；积分得到
+$$
+K(k)=\frac\pi2+\frac{k^2}{2}\frac\pi4+O(k^4).
+$$
+代入 $T_{\mathrm{lib}}=4K(k)$、$k^2=E/2$，便得到 $2\pi(1+E/8+O(E^2))$。势阱底部的二次近似是 $H=(p^2+q^2)/2$，对应周期恰为 $2\pi$；精确系统的第一个修正为正，说明摆幅越大，周期越长。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 令 $\tau=\sqrt\gamma\,t$、$\widetilde p=p/\sqrt\gamma$、$\widetilde E=E/\gamma$。原方程变为 $dq/d\tau=\widetilde p$、$d\widetilde p/d\tau=-\sin q$，即正文中的无量纲摆。原周期是无量纲周期除以 $\sqrt\gamma$。由于 $2-\widetilde E=(2\gamma-E)/\gamma$，式（15.3）给出
+$$
+T(E)=\frac2{\sqrt\gamma}\log\frac{\gamma}{2\gamma-E}
++\frac4{\sqrt\gamma}\log(4\sqrt2)+o(1)
+\quad(E\to(2\gamma)^-),
+$$
+其中 $\gamma$ 固定。作用量积分里的 $p\,dq=\sqrt\gamma\,\widetilde p\,dq$，因而临界值为 $8\sqrt\gamma/\pi$。时间和作用量的缩放因子相反，因量纲化而改变的绝不是对数里随便一个常数。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 沿正支，$p=+\sqrt{2(E-V(q))}$，在一个周期内 $q$ 从 $-\pi$ 增至 $\pi$。沿负支，$p=-\sqrt{2(E-V(q))}$，可选实提升让 $q$ 从 $\pi$ 降至 $-\pi$，所以积分方向与动量各反号一次。因此按实际方向积分，两支的作用量同为
+$$
+\frac1{2\pi}\int_{-\pi}^\pi \sqrt{2(E-V(q))}\,dq .
+$$
+若强行都沿 $q$ 增大方向积分，便只有动量的符号在改，负支成为正支的相反数。真实的时间微元 $dt=dq/p$ 在两次实际运动中都为正，两个周期同为 $\int_{-\pi}^\pi dq/\sqrt{2(E-V(q))}$，不随积分环的记号约定改变。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 在（15.1）中，$k^2=E/2$。增大 $E$ 会在 $\varphi\in(0,\pi/2]$ 上严格增大被积函数，故摆动周期严格递增。转动的周期应直接比较 $\bigl[2(E-V(q))\bigr]^{-1/2}$：$E$ 增大时，它对每个 $q$ 严格减小，故转动周期严格递减。转动作用量的被积函数可以在任意紧能量区间 $[E_-,E_+]\subset(2,\infty)$ 内求导，因 $E-V(q)\ge E_--2>0$，偏导有可积的统一上界。求导后得
+$$
+I'_{\mathrm{rot}}(E)=\frac1{2\pi}\int_{-\pi}^{\pi}\frac{dq}{\sqrt{2(E-V(q))}}
+=\frac{T_{\mathrm{rot}}(E)}{2\pi}.
+$$
+连同命题 15.2，作用量分别有严格递增、严格递减的导数，故摆动支严格凸，转动支严格凹。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** $0\le q<\pi$ 时，分界正支满足 $p=2\cos(q/2)$，所以
+$$
+t(q)=\int_0^q\frac{du}{2\cos(u/2)}
+=\log\bigl(\sec(q/2)+\tan(q/2)\bigr)
+=\log\tan\left(\frac\pi4+\frac q4\right).
+$$
+记 $h=\pi-q$。于是 $e^t=\cot(h/4)$；$h$ 下降到零时 $t$ 趋向无穷，而且 $e^t h=h\cot(h/4)\to4$。轨道永远达不到鞍点，也不会返回 $q=0$，不是周期轨道。令 $x=q-\pi$，线性化为 $\dot x=p,\ \dot p=x$，稳定方向是 $p=-x$，特征值 $-1$。正支上 $x=-h$、$p=2\sin(h/2)=h+O(h^3)$，正好贴近这个稳定方向；指数衰减率与精确积分一致。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 要写成定理 16.2 所用的动能 $\tfrac12 g(\dot q,\dot q)$，应取 $g=m\langle\cdot,\cdot\rangle$。因此 $g_J=2m(E-V)\langle\cdot,\cdot\rangle$。由能量约束，原欧氏距离对应的物理速率为 $|\dot q|=\sqrt{2(E-V)/m}$；Jacobi 弧长的速率则还有一个新度量的倍率，
+$$
+\frac{\mathrm ds}{\mathrm dt}=\sqrt{2m(E-V)}\,|\dot q|=2(E-V).
+$$
+二者测的是同一位移在两套尺子下的长度，不应把后式当作欧氏速率；质量也已包含在背景度量 $g$ 中。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 若初值的竖向速度为 $b$，则物理解是 $x=x_0+at,\ y=y_0+bt-kt^2/2$。消去 $t$ 得
+$$
+y=y_0+\frac b a(x-x_0)-\frac{k}{2a^2}(x-x_0)^2,
+\qquad
+E=\tfrac12(a^2+b^2)+k y_0.
+$$
+在它处于 $y<E/k$ 的部分，$ds/dt=\rho=2(E-ky)$。平移横坐标保持 $g_J$；对应的横向动量为 $\rho\,dx/ds$。由于 $dx/dt=a$，直接得到 $\rho\,dx/ds=a$，在新时钟下仍是常数。这也可从 $g_J$ 测地能量的 Euler–Lagrange 方程看出，因为横坐标是循环变量。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 能量给 $A=\sqrt{2E}/\omega$，物理解为 $x(t)=A\sin(\omega t)$，由 $0$ 到第一个到达 $A$ 的时刻差是 $\pi/(2\omega)$。Jacobi 弧长则为
+$$
+\int_0^A\sqrt{2E-\omega^2x^2}\,\mathrm dx
+=\frac1{\omega}\int_0^{\sqrt{2E}}\sqrt{2E-y^2}\,\mathrm dy
+=\frac{\pi E}{2\omega},
+$$
+其中 $y=\omega x$，积分是四分之一圆面积。两者都有限，但在 $A$ 上 $\rho=0$，$g_J$ 不再正定，倒换时钟和（16.4）里都出现 $1/\rho$，不能把物理解的转向点当作一份光滑黎曼测地公式的普通内点。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 记 $\rho_i=2(E_i-V_0)>0$，同一轨迹的 $g$ 弧长为 $\ell>0$。此时 $g_{J,i}=\rho_i g$ 是常数倍，不改变有向测地轨迹；其物理速率是 $\sqrt{\rho_i}$。所以 $T_i=\ell/\sqrt{\rho_i}$，而 $L_{J,i}=\sqrt{\rho_i}\,\ell$。于是
+$$
+\frac{T_2}{T_1}=\sqrt{\rho_1/\rho_2},
+\qquad
+\frac{L_{J,2}}{L_{J,1}}=\sqrt{\rho_2/\rho_1}.
+$$
+若同时给 $V$ 与 $E$ 增加相同常数，梯度的力不变，$\rho$ 也不变，因此 Jacobi 度量、轨道及两种时钟之间的关系均不变，只有能量和势能的数值基准移动。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 由于 $g_J^*=\rho^{-1}g^*$，Hamilton–Jacobi 方程给 $|dS|_{g_J^*}^2=\rho^{-1}|dS|_{g^*}^2=1$，等价于梯度 $X=\operatorname{grad}_{g_J}S$ 是单位向量场。对任何定向曲线 $\gamma$，Cauchy–Schwarz 给
+$$
+\frac{\mathrm d}{\mathrm du}S(\gamma(u))
+=g_J(X,\gamma'(u))\le |\gamma'(u)|_{g_J}.
+$$
+积分得到 $L_{g_J}(\gamma)\ge S(q_1)-S(q_0)$。沿正向梯度曲线 $\gamma'=X$ 时逐点取等，所以只要该曲线连接这两个端点，它在指定区域的全部竞争路径中长度最短。只在该区域得到这个证据，并未证明经过区域外的路径也服从同一个势函数估计。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 欧氏背景 $K_g=0$，而 $\Delta V=0$、$\nabla V=(0,k)$，所以
+$$
+K_J=\frac{2k^2}{\rho^3},\qquad \rho=2(E-ky).
+$$
+令 $\delta=E/k-y>0$，便有 $\rho=2k\delta$ 与 $K_J=1/(4k\delta^3)$，即以到边界的欧氏垂距的倒立方发散。势能虽没有二阶变化，$\log\rho$ 的二阶变化却并非零，正是链式法则的梯度平方项导致曲率为正。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 物理速度大小为 $\omega R$，所以动能和势能都等于 $\omega^2R^2/2$，总能量 $E=\omega^2R^2$。在圆上 $\rho=2(E-V)=E$，$ds/dt=E$。正文公式给该圆上的常曲率
+$$
+K_J=4E\omega^2/E^3=4\omega^2/E^2.
+$$
+因此第一个 Jacobi 共轭弧长为 $\pi E/(2\omega)$，除以 $ds/dt=E$ 后得到物理时间差 $\pi/(2\omega)$。而物理一周时间是 $2\pi/\omega$，所以初次法向聚焦在四分之一周期，并非要走到圆周对侧才发生。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 对径向函数 $f$，$\Delta f=f''+f'/r$。对 $V=-\mu/r$，有 $V'=\mu/r^2$、$V''=-2\mu/r^3$，故 $\Delta V=-\mu/r^3$；梯度平方为 $\mu^2/r^4$。代入（17.1）得到
+$$
+K_J=-\frac{\mu}{\rho^2r^3}+\frac{2\mu^2}{\rho^3r^4}
+=\frac{\mu(2\mu-\rho r)}{\rho^3r^4}
+=-\frac{2\mu E}{\rho^3r^3}.
+$$
+零能量时 $\rho=2\mu/r$，半径 $r_0$ 的圆周长度为 $2\pi r_0\sqrt{\rho(r_0)}=2\pi\sqrt{2\mu r_0}$；沿径向到锥尖的距离为 $\int_0^{r_0}\sqrt{2\mu/r}\,\mathrm dr=2\sqrt{2\mu r_0}$。两者的比为 $\pi$，即所求锥角，而不是 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** $\rho=2(E-V_0)>0$ 为常数，$\Delta V$ 与梯度项均消失，所以 $K_J=1/(\rho R^2)$。测地轨迹仍是大圆；沿其法向由（17.2）得首个共轭弧长
+$$
+s_*=\frac{\pi}{\sqrt{K_J}}=\pi R\sqrt\rho,
+$$
+正是缩放后球面的一条半大圆。由（16.3）换回物理时钟，$t_*=s_*/\rho=\pi R/\sqrt\rho$，也等于原球面半大圆长除以物理速率 $\sqrt\rho$。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 有 $\rho=2E+\omega^2 r^2>0$、$\Delta V=-2\omega^2$、$|\nabla V|^2=\omega^4r^2$。因此
+$$
+K_J=-\frac{2\omega^2}{\rho^2}+\frac{2\omega^4r^2}{\rho^3}
+=-\frac{4E\omega^2}{\rho^3}<0.
+$$
+由（17.2）后的非正曲率论证，非平凡法向 Jacobi 场若从起点取零，不能再取第二个零；而切向部分线性变化，不能在两个不同点均为零而非平凡。所以任意测地段内都不会出现与起点共轭的点。这个判断基于 Jacobi 弧长；物理时间上各轨道的换时因子 $\rho(q(t))$ 不同，比较同一个物理时刻的距离还需确定各自轨道及其时钟，不能从曲率符号直接读出。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 直接相减有
+$$
+A_2-A_1=\tfrac b2(x\,dy+y\,dx)=d(bxy/2).
+$$
+所以两种作用量之差（第二种减第一种）为 $\tfrac b2(x_{\rm end}y_{\rm end}-x_{\rm start}y_{\rm start})$。同一轨迹的机械动量在两种表示中相同；共轭动量是在其上分别加 $A_1,A_2$，所以第二种减第一种恰为点上的余切向量 $\tfrac b2(y\,dx+x\,dy)$。$dA_1=dA_2$，转向方程不会因为共轭动量读数变了而改变。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 方程 $\dot v=-bJv$ 给 $v(t)=(u\cos bt,-u\sin bt)$，从零初值积分得
+$$
+q(t)=\left(\frac ub\sin bt,\frac ub(\cos bt-1)\right).
+$$
+所以圆心为 $(0,-u/b)$，半径为 $u/b$，方向是顺时针。因为向量初速非零，速度原向第一次返回须满足 $bt=2\pi$；此时位移也为零，故位置和速度的最短正周期同为 $2\pi/b$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 标准周期一环面的磁通量为 $\int_{\mathbb T^2}b\,dx\wedge dy=b$。若是全局 $dA$，Stokes 会给通量零，矛盾。将运动提升到 $\mathbb R^2$ 后，既然坐标换片只差整格平移，速度方程完全相同：$v(t)=e^{-btJ}v(0)$。非零速时在 $T=2\pi/|b|$ 速度转回原向；位置积分的正弦与余弦在整周期内都为零，所以提升后位置也真正回到原点位，不只是相差一个整格向量。环面上的相空间轨道于是闭合，所绕出的两个基本方向整数都为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 对 $r>0$ 的所给圆，有 $v=\omega Jq$、$\dot v=-\omega^2q$。磁项 $-bJv=b\omega q$，势力为 $-kq$。消去非零 $q$ 得 $\omega^2+b\omega-k=0$，故
+$$
+\omega_\pm=\frac{-b\pm\sqrt{b^2+4k}}2 .
+$$
+因 $k>0$，两根异号，分别对应逆时针和顺时针。机械能量为 $\tfrac12r^2(\omega_\pm^2+k)$；磁项只改变在给定半径上实现圆周运动所需的速率，不在能量表达式里另加一项。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 有效势为 $U_\ell(x)=\tfrac12(\ell-kx^2/2)^2$，导数为 $-kx(\ell-kx^2/2)$。故平衡点是 $x=0$ 和 $x=\pm\sqrt{2\ell/k}$。在零点，二阶导为 $-k\ell<0$，所以是局部极大；在另外两点，二阶导恰为 $(kx)^2=2k\ell>0$，是极小。若恰在 $x=0,\dot x=0$，则 $\dot y=\ell$，在该竖直轴上匀速运动，磁二形式系数 $a'(0)$ 正好为零。若取两个极小点的位置且 $\dot x=0$，则 $\dot y=\ell-a(x)=0$，原运动为静止。这里是在固定共轭动量后的平衡，不能只看 $x$ 不变便说原轨迹一定静止。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 任一路径向实线提升后，起点可取零，终点为 $\theta+j$，其中 $j\in\mathbb Z$。其长度是 $s$ 乘总变差再加 $c(\theta+j)$，故至少为 $s|\theta+j|+c(\theta+j)$，而单调路达到这个值。$j\ge0$ 中最短取 $j=0$，$j\le-1$ 中最短取 $j=-1$，这是因为 $s+c,s-c$ 都正。于是
+$$
+d_F(0,\theta)=\min\{(s+c)\theta,(s-c)(1-\theta)\}.
+$$
+第一项是正向弧，第二项是负向弧；二者相等恰在 $\theta=(s-c)/(2s)$。除非 $c=0$，这个点不在对称的半圈位置。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 有 $\rho=2E-x^2$、$|A|=|c|$，所以判据为 $2E-x^2>c^2$。开条带上 $x^2<R^2$，故 $2E\ge R^2+c^2$ 即对所有内点成立；若小于此值，接近一侧边界就可以使它失效。若连 $|x|=R$ 也要求严格正，则需 $2E>R^2+c^2$。该一形式为 $d(cy)$，所以磁二形式为零，轨迹仍是保守系统的轨迹；它只改变所用长度的端值与正性要求，不能把 $c$ 当成一个真正的转向强度。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 对称势在任一内点有 $|A_0(q)|=|b|\,|q|/2<|b|R/2=\sqrt{2E}$，故按命题 19.1 逐点正且强凸。若某个在闭盘上光滑的势能使每点都严格正，特别在紧边界圆上应有 $\max |A|<\sqrt{2E}$。于是边界积分绝对值严格小于 $2\pi R\sqrt{2E}=|b|\pi R^2$。但 Stokes 使绝对值恰为 $|\int_{D_R} b\,dx\wedge dy|=|b|\pi R^2$，矛盾。把临界阈值放在开域上无妨，却不能同时要求整个闭盘有正性余量。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 记 $\rho=2E$。圆心在原点时上一章给 $q=Jv/b$，即 $v=-bJq$，并有 $|v|^2=b^2r^2=\rho$。沿圆
+$$
+A_0(v)=\tfrac b2\det(q,v)=-\tfrac12b^2r^2=-\tfrac\rho2,
+\qquad F_E(v)=\rho-\tfrac\rho2=E.
+$$
+因为 $R<2r$，对称势在整盘确满足正性判据；又 $r<R$，圆不碰边界。一圈机械时间 $T=2\pi/|b|$，而所累加的 Randers 弧长是 $ET=2\pi E/|b|$。前者是轨道的物理参数时长，后者用（19.1）的截面读数积分，不能互换。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 将正则轨迹按机械时间写成 $q(t)$，反走后为 $q(T-t)$。速度反号而协变加速度在对应点不变；保守力只看位置，也不变。磁项对速度线性，故反走后要用 $Y_{-\sigma}=-Y_\sigma$ 才会恢复原来加速度。它同时也解原磁方程当且仅当沿整段 $Y_\sigma(v)=0$，因为同一加速度中两个磁项之差为两倍。匀强场中的非零速圆弧有 $Y_\sigma(v)=-bJv\ne0$，所以原来顺时针的弧不能反走成同一个场的轨道，必须反转场的符号。与此一致，反向读尺的公式是 $F_E(q,-u)=\alpha_q(u)-A_q(u)$。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-sol01" data-mb-for="ch20-ex01">
+
+**解。** 由第十八章的约定，$g(Y_\sigma(v),w)=b\,g(Jw,v)=-b\,g(Jv,w)$，故机械时间方程为 $\nabla_t v=-b Jv$，速度 $|v|=c$ 守恒。写 $v=cT$、$ds/dt=c$，于是 $\nabla_t v=c^2\nabla_s T$ 而 $-bJv=-bc\,JT$，所以 $\nabla_s T=-(b/c)N$，即 $k=-b/c$。同一速率的变分使 $c$ 固定，有 $dk(N)=-db(N)/c$。因此
+$$
+Q=K+b^2/c^2+db(N)/c .
+$$
+若磁场恒为零，$b$ 和 $db$ 都为零，回到普通曲面 Jacobi 方程 $w''+Kw=0$，切向系数满足 $u'=0$。
+
+</div>
+
+<div data-mb-solution="ch20-sol02" data-mb-for="ch20-ex02">
+
+**解。** 沿参考轨道 $k=0$，平面曲率 $K=0$，$N$ 为向上单位向量，$dk(N)=a$，故方程为 $w''-aw=0$。若 $a>0$，$w(s)=\sinh(\sqrt a\,s)/\sqrt a$，没有正零点；若 $a<0$，$w(s)=\sin(\sqrt{-a}\,s)/\sqrt{-a}$，最早正零点为 $\pi/\sqrt{-a}$；若 $a=0$，$w(s)=s$，也无正零点。三式都满足 $w(0)=0,\ w'(0)=1$。不同的结果来自沿法向的磁转弯率变化，并不是参考轨道本身的曲率不同。
+
+</div>
+
+<div data-mb-solution="ch20-sol03" data-mb-for="ch20-ex03">
+
+**解。** 这里 $Q=k^2$，所以 $w(s)=\sin(ks)/k$。角变分以 $u(0)=0$ 开始，积分 $u'=k w=\sin(ks)$ 得 $u(s)=(1-\cos(ks))/k$。$w$ 的第一个正零点在 $s=\pi/|k|$，此时 $u=2/k\ne0$。因此它是横向共轭点，却不是固定弧长的整条角导数消失点。两项同时为零等价于 $\sin(ks)=0$ 且 $\cos(ks)=1$，第一个正解为 $2\pi/|k|$。后一数值也正是平面单位速率磁圆的弧长周期。
+
+</div>
+
+<div data-mb-solution="ch20-sol04" data-mb-for="ch20-ex04">
+
+**解。** 反设第一次正零点 $s_0$ 满足 $s_0<\pi/a$。令 $v(s)=\sin(as)/a$，在 $0<s\le s_0$ 它为正，且 $w$ 在 $0<s<s_0$ 为正。于是
+$$
+(w'v-wv')'=(a^2-Q)wv\ge0
+$$
+直到第一个零点，括号从零开始始终非负。但 $w'(s_0)<0$：到达零点时导数不能为正，也不能为零，否则由二阶方程唯一性会有 $w$ 恒零。故括号在 $s_0$ 等于 $w'(s_0)v(s_0)<0$，矛盾。若 $Q$ 恰为 $a^2$，第一次零点正好在 $\pi/a$，端点等号不可排除。
+
+</div>
+
+<div data-mb-solution="ch20-sol05" data-mb-for="ch20-ex05">
+
+**解。** 由方程 $w''(0)=-Q(0)w(0)=0$，再求导得到 $w'''(0)=-Q'(0)w(0)-Q(0)w'(0)=-Q(0)$。所以
+$$
+w(s)=s-\frac{Q(0)}{6}s^3+O(s^4).
+$$
+由 $u'=kw$，$u'(0)=0$ 且 $u''(0)=k'(0)w(0)+k(0)w'(0)=k(0)$，故 $u(s)=k(0)s^2/2+O(s^3)$。横向与直线发散 $s$ 的首个偏差由合成系数 $K+k^2-dk(N)$ 控制；切向转移的二阶项只用参考轨道起点的有符号转弯率。两个量原理不同，不能把一个当成另一个。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-sol01" data-mb-for="ch21-ex01">
+
+**解。** 由命题 21.1，截面离球心距离 $|h|$ 满足 $|h|=|k|R^2/\sqrt{1+k^2R^2}$。平方整理得 $k^2R^2(R^2-h^2)=h^2$，因此
+$$
+|k|=\frac{|h|}{R\sqrt{R^2-h^2}}.
+$$
+两种行进方向给相反的有符号转弯率。截面圆的几何半径为 $\sqrt{R^2-h^2}$，故单位速率的弧长周期是 $2\pi\sqrt{R^2-h^2}$。$h=0$ 给 $k=0$，回到半径 $R$ 的大圆和周期 $2\pi R$。
+
+</div>
+
+<div data-mb-solution="ch21-sol02" data-mb-for="ch21-ex02">
+
+**解。** 写度量为 $(d\ell)^2+A(\ell)^2du^2$，其中 $A(\ell)=\cosh(\ell/R)$。沿 $\ell$ 常数线，单位切向量 $T=\pm A(\ell)^{-1}\partial_u$。因径向 Christoffel 系数是 $\Gamma^\ell_{uu}=-A A'$，且 $\Gamma^u_{uu}=0$，沿这条线有 $\nabla_TT=-(A'/A)\partial_\ell$。所以转弯率的绝对值为 $|k|=|A'/A|=|\tanh(\ell/R)|/R$。到中心测地线的距离为 $|\ell|$，反解即 $R\operatorname{artanh}(|k|R)$。
+
+</div>
+
+<div data-mb-solution="ch21-sol03" data-mb-for="ch21-ex03">
+
+**解。** $k=2/R$ 给 $k^2-R^{-2}=3/R^2$，截圆的空间半径为 $R/\sqrt3$。极坐标的相应双曲距离 $\ell$ 满足 $R\sinh(\ell/R)=R/\sqrt3$，所以 $\ell=R\operatorname{arsinh}(1/\sqrt3)$。这是沿曲面的径向距离，不是空间截圆的半径。沿截圆以单位速度走一圈的弧长为 $2\pi R/\sqrt3$；由 $w(s)=\sin(\sqrt3\,s/R)/(\sqrt3/R)$，第一次横向共轭在 $\pi R/\sqrt3$，为周期的一半。
+
+</div>
+
+<div data-mb-solution="ch21-sol04" data-mb-for="ch21-ex04">
+
+**解。** 按 $(\partial_x,\partial_y)$ 的顺序定向。向右单位切向量为 $T=(y_0/R)\partial_x$，所以 $N=(y_0/R)\partial_y$。度量所给 Christoffel 系数满足 $\Gamma^y_{xx}=1/y$、$\Gamma^x_{xx}=0$；这由 $g_{xx}=g_{yy}=R^2/y^2$ 对 $y$ 的导数直接得出。因此
+$$
+\nabla_s T=(y_0/R)^2(y_0^{-1})\,\partial_y=(1/R)N .
+$$
+故 $k=1/R$，为正；反向则是 $-1/R$。横向系数 $Q=-1/R^2+1/R^2=0$，从归一化初值直接得到 $w(s)=s$，没有正的零点。
+
+</div>
+
+<div data-mb-solution="ch21-sol05" data-mb-for="ch21-ex05">
+
+**解。** 按第十八、二十章约定，$k=-b/c$，所以 $|k|$ 与 $1/R$ 的比较等价于 $c$ 与 $|b|R$ 的反向比较。$0<c<|b|R$ 时为圆，$c=|b|R$ 时为极限圆，$c>|b|R$ 时为等距曲线。只在第一种情况下有闭合轨道，其弧长周期为 $2\pi/\sqrt{b^2/c^2-R^{-2}}$。用 $s=ct$ 除以 $c$，机械时间周期为 $2\pi/\sqrt{b^2-c^2/R^2}$。第一个横向共轭的机械时间则是 $\pi/\sqrt{b^2-c^2/R^2}$；临界及高于临界时没有正的横向共轭时间。
+
+</div>

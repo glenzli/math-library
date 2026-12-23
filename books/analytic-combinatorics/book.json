@@ -79,6 +79,46 @@
       "title": "第十三章　按度数标记与条件高斯极限"
     },
     {
+      "id": "labelled-forest-components-and-power-law-convolution",
+      "file": "14_labelled_forest_components_and_power_law_convolution.md",
+      "title": "第十四章　随机带标号森林，为什么平均只多出半棵树"
+    },
+    {
+      "id": "labelled-forest-giant-tree-and-poisson-remainder",
+      "file": "15_labelled_forest_giant_tree_and_poisson_remainder.md",
+      "title": "第十五章　取走最大的一棵树，留下哪些小树"
+    },
+    {
+      "id": "labelled-unicyclic-graphs-cycle-decomposition-and-counts",
+      "file": "16_labelled_unicyclic_graphs_cycle_decomposition_and_counts.md",
+      "title": "第十六章　给树多一条边以后，唯一的圈怎样计数"
+    },
+    {
+      "id": "unicyclic-cycle-length-half-normal-limits",
+      "file": "17_unicyclic_cycle_length_half_normal_limits.md",
+      "title": "第十七章　随机单圈图的圈长，为什么只到平方根尺度"
+    },
+    {
+      "id": "bicyclic-graphs-and-kernel-decomposition",
+      "file": "18_bicyclic_graphs_and_kernel_decomposition.md",
+      "title": "第十八章　给树多两条边后，只剩三种可以加长的内核"
+    },
+    {
+      "id": "random-bicyclic-cores-and-weighted-square-root-limits",
+      "file": "19_random_bicyclic_cores_and_weighted_square_root_limits.md",
+      "title": "第十九章　随机双圈图的二核：尺度未变，分布已变"
+    },
+    {
+      "id": "large-powers-saddle-points-and-lattice-span",
+      "file": "20_large_powers_saddle_points_and_lattice_span.md",
+      "title": "第二十章　生成函数取大次幂，怎样挑出应该积分的那一圈"
+    },
+    {
+      "id": "multivariate-coefficients-and-lattice-covolumes",
+      "file": "21_multivariate_coefficients_and_lattice_covolumes.md",
+      "title": "第二十一章　同时规定两种数量，前因子由方差还是由面积决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -17,6 +17,14 @@
 9. [标记分水岭：哪块区域归哪个标记](09_marker_watersheds_and_rooted_forests.md)
 10. [灰度连通分量树与属性开运算](10_grayscale_component_trees_and_attribute_openings.md)
 11. [峰的动态高度与减高重建](11_peak_dynamics_and_h_maxima_reconstruction.md)
+12. [凸模板开族与二值尺寸谱](12_convex_structuring_elements_and_granulometry.md)
+13. [灰度粒度族与尺寸谱稳定性](13_gray_granulometry_and_pattern_spectra.md)
+14. [方格像素的连通、孔洞与局部 Euler 计数](14_pixel_cubical_complexes_and_local_euler_counts.md)
+15. [简单像素与保拓扑的逐点细化](15_simple_pixel_deletions_and_topology_preserving_thinning.md)
+16. [连续欧氏内球、中轴与距离的方向导数](16_euclidean_medial_balls_and_distance_derivatives.md)
+17. [局部厚度、球形开运算与扰动下的双尺度保证](17_local_thickness_and_ball_opening_stability.md)
+18. [在轮廓一条窄带里，距离怎样记下曲率](18_signed_distance_and_normal_offset_curvature.md)
+19. [把边界向里外各挪一点，为什么能从面积认出孔洞](19_planar_parallel_areas_and_euler_readouts.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -30,4 +38,4 @@
 
 第八章用带权路径构造合并层次，第九章区分标记分水岭中的无歧义区、并列区和最小根森林补全。后续可沿格值形态学及保拓扑细化继续。
 
-第十章以灰度最大树表示超水平连通分量，并证明一般的连通属性开；第十一章用更高祖先读出峰的动态高度，精确判定减高重建中的平台与扰动门槛。
+第十章以灰度最大树表示超水平连通分量，并证明一般的连通属性开；第十一章用更高祖先读出峰的动态高度，精确判定减高重建中的平台与扰动门槛。第十二、十三章转到凸模板的粒度族及灰度尺寸谱，说明尺度吸收和统一灰度扰动下的稳定性。

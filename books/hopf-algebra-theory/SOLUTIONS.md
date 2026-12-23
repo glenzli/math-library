@@ -986,3 +986,328 @@ $$
 **练习 14.5 解答。** 由定理 14.1，$H\cong U(\mathfrak p)$。若 $\mathfrak p$ 有非零元 $x$，把它编入一组基，PBW 表明 $1,x,x^2,\ldots$ 全线性独立，因此 $H$ 无穷维，矛盾。所以 $\mathfrak p=0$，$H=U(0)=k$。非平凡有限群的群代数含不同于单位的群状元；第十三章已证明普通的连通分次直和中没有这种元。因此该群代数不可能有这里要求的连通非负分次，并不违反结论。
 
 </div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解答。** 对群元素 $y\in G$，(15.2) 的右边为 $y\,\delta_g(y)$，也等于 $\delta_g(y)g$，所以 $\rho(\delta_g)=\delta_g\otimes g$。$S(h)=h^{-1}$，而 $\delta_g(yh^{-1})$ 在且仅在 $y=gh$ 时为 $1$，因此 $\delta_g\cdot h=\delta_{gh}$。余不变条件只允许顶点 $e$ 处的基函数，故积分线为 $k\delta_e$。同构在基上把 $\delta_e\otimes h$ 送到 $\delta_h$，逆把 $\delta_h$ 送回 $\delta_e\otimes h$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解答。** $\operatorname{ev}_g*\operatorname{ev}_h=\operatorname{ev}_{gh}$，因为 $k^G$ 的余乘按群乘法求值。于是任一 $\operatorname{ev}_g$ 卷积左乘于 $\lambda$ 都只重排求和，而 $\varepsilon_{H^*}(\operatorname{ev}_g)=\operatorname{ev}_g(1)=1$，所以 $\lambda$ 满足积分条件。用 $H$ 的点函数基 $\{\delta_x\}$，有 $\lambda(\delta_x\delta_y)=1$ 当 $x=y$，否则为零，配对矩阵为单位矩阵。$\lambda(1_H)=|G|\cdot1_k$ 在所述特征下为零，只是单位元处的一个值，不改变该矩阵可逆性。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解答。** 在 $k[x]$ 中，$\Delta(x)=x\otimes1+1\otimes x$，两项交换。特征为 $p$，故 $\Delta(x^p)=x^p\otimes1+1\otimes x^p$；而 $\varepsilon(x^p)=0$，$S(x^p)=(-x)^p$ 也在 $(x^p)$ 中，所以余乘、余单位及反极下传到商。对 $H$，积分条件只须检查生成元 $x$，即 $x\Lambda=0$，幂基说明其解空间是 $k x^{p-1}$，交换性使左右一致。
+
+令 $\lambda$ 取 $x^{p-1}$ 的系数。对 $0\le n<p$，
+$$
+(\operatorname{id}\otimes\lambda)\Delta(x^n)
+=\sum_{i=0}^{n}\binom ni x^i\lambda(x^{n-i})
+=\begin{cases}1,&n=p-1,\\0,&n<p-1.\end{cases}
+$$
+这恰是 $\lambda(x^n)1$，所以 $\lambda$ 为左积分。配对 $\lambda(x^ix^j)$ 在 $i+j=p-1$ 时为 $1$，其他为零，故其矩阵是反对角线上的置换矩阵。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解答。** 若 $\Lambda_H,\Lambda_K$ 分别是非零左积分，则 $(h\otimes k)(\Lambda_H\otimes\Lambda_K)=\varepsilon_H(h)\varepsilon_K(k)(\Lambda_H\otimes\Lambda_K)$；纯张量张成代数，故乘积张量是非零左积分。由定理 15.3 左积分线只有一维，因此它生成全线。类似地，在同构 $(H\otimes K)^*\simeq H^*\otimes K^*$ 下，卷积乘法分量化，所以 $\lambda\otimes\nu$ 是非零左积分。乘积配对在纯张量上为
+$$
+B(h\otimes k,h'\otimes k')=\lambda(hh')\nu(kk').
+$$
+一方面对 $H\otimes K$ 应用定理 15.3 就知非退化；另一方面在各自的基上，其矩阵是两个可逆配对矩阵的 Kronecker 积，逆为对应逆矩阵的 Kronecker 积，也直接证明非退化。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解答。** 若 $\Lambda=\sum_g a_g g$ 非零且为左积分，则由 $\varepsilon(h)=1$ 得 $h\Lambda=\Lambda$ 对所有 $h\in G$ 成立。因此 $a_{hg}=a_g$。一旦某处系数非零，它的所有左移处也非零；左乘作用可达整个 $G$，故支撑必须是无限集。通常的群代数只允许有限线性组合，矛盾。有限群时支撑全群的和确实是合法元素；无限群时是有限支撑条件不允许同样的求和，而不是左平移不变的等式本身改变了。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解答。** 此时 $\Delta(g)=g\otimes g$，$S(g)=g^{-1}$，归一化积分为 $\Lambda=|G|^{-1}\sum_g g$，故
+$$
+P(v)=|G|^{-1}\sum_{g\in G} g\cdot f(g^{-1}\cdot v).
+$$
+要证 $P(h\cdot v)=h\cdot P(v)$，在左边将 $g=hq$ 换元为 $q\in G$，内侧 $g^{-1}h=q^{-1}$，外侧 $g=hq$，从而恰得到右边。若 $|G|=0$ 于 $k$，未归一化积分和的余单位为零。第十五章由左平移不变性已说明左积分都是这个和的标量倍，所以任何积分的余单位均为零，无法归一化。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解答。** 函数代数的归一化积分是 $\delta_e$。由于 $gh=e$ 当且仅当 $h=g^{-1}$，
+$$
+\Delta(\delta_e)=\sum_{g\in G}\delta_g\otimes\delta_{g^{-1}},\qquad
+S(\delta_{g^{-1}})=\delta_g .
+$$
+所以 $P(v)=\sum_g\delta_g f(\delta_g v)$。若 $v\in V_a$，只有 $g=a$ 的输入分量保留，故 $P(v)=\delta_a f(v)$，即把 $f$ 的输出投回 $V_a$；因 $\delta_a$ 是正交幂等元，这也是逐分量平均的准确解释。该式没有除以群阶，归一化依赖的是 $\varepsilon(\delta_e)=1$，所以特征整除群阶时同样可用。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解答。** 两基向量上皆有 $g^2=I$、$x^2=0$；在 $u$ 上，$gxu=-v=-xgu$，在 $v$ 上两边均为零，故满足定义关系。$kv$ 对 $g,x$ 都稳定。任一线性补空间必须有生成向量 $u+a v$，但 $x(u+a v)=v$ 不在这条线里，所以没有 $H_4$-模补空间。它直接展示了 $H_4$ 不半单，与积分不能归一化的判定一致。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解答。** 从 $S(x)=-gx$ 与反乘法得到
+$$
+S(gx)=S(x)S(g)=-gxg=x .
+$$
+所以 $S(\Lambda_\ell)=S(x+gx)=-gx+x=\Lambda_r$，而 $S(\Lambda_r)=S(x-gx)=-gx-x=-\Lambda_\ell$。此外 $S^2(g)=g$，$S^2(x)=S(-gx)=-x$，故反极互换左右积分线，但 $S^2$ 在整个代数上并非恒等（因特征不为 $2$）。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解答。** 在 $H=k[x]/(x^p)$ 中，左积分由 $x^{p-1}$ 生成，余单位 $\varepsilon(x^{p-1})=0$，故 $H$ 不半单。其对偶的左积分泛函是取 $x^{p-1}$ 系数；对偶 Hopf 代数的余单位为在 $1_H$ 处取值，而该泛函在 $1_H$ 上为零。因此 $H^*$ 同样不能归一化积分，也不半单。相比之下，$k^G$ 的左积分是 $\delta_e$，其余单位值是 $1$，故即便特征整除 $|G|$，$k^G$ 仍半单。关键是各自的积分被各自的余单位测出的值，不是维数在 $k$ 中是否为零。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 标准形的乘法给
+$$
+(g^2x)(gx)=\zeta^{-1}x^2,\qquad
+(gx)(g^2x)=\zeta^{-2}x^2.
+$$
+两项的 $g$ 指数和都为三，故回到零，但移动的次数分别是一遍和两遍，两个系数不同。令 $A=x\otimes1,B=g\otimes x$。平方的混合项为 $AB+BA=(1+\zeta)AB$，而 $AB=xg\otimes x=\zeta^{-1}gx\otimes x$。故标准形是
+$$
+\Delta(x^2)=x^2\otimes1+(1+\zeta^{-1})\,gx\otimes x+g^2\otimes x^2 .
+$$
+这里 $1+\zeta^{-1}$ 非零；混合项在立方展开时才全消失。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** $S^2$ 为代数自同构，在 $g$ 上是恒等，在 $x$ 上乘 $\zeta^{-1}$。所以对任意非负整数 $m$，
+$$
+S^{2m}(g^a x^r)=\zeta^{-mr}g^a x^r.
+$$
+$n=4$ 时 $\zeta^2$ 的阶为二，因而 $\zeta^{-2}=-1$ 且不等于 $1$。取 $m=2,r=1$ 得 $S^4(x)=-x\ne x$。取 $m=4$ 后所有标量都是 $1$，故 $S^8$ 固定整个基，进而是恒等。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** $n=3$ 时
+$$
+\Lambda_{\mathrm L}=x^2+gx^2+g^2x^2,\qquad
+\Lambda_{\mathrm R}=x^2+\zeta gx^2+\zeta^2g^2x^2 .
+$$
+右乘 $g$ 要移过 $x^2$，系数乘 $\zeta^{-2}=\zeta$ 且 $g$ 指数加一，所以 $\Lambda_{\mathrm L}g=\zeta\Lambda_{\mathrm L}$。左乘 $g$ 不需移过 $x^2$，只使右积分的系数循环移位，得到 $g\Lambda_{\mathrm R}=\zeta^{-1}\Lambda_{\mathrm R}$。因此这两个指定的乘法都不让向量保持不变；积分的正确不变方向是相反的，即 $g\Lambda_{\mathrm L}=\Lambda_{\mathrm L}$ 及 $\Lambda_{\mathrm R}g=\Lambda_{\mathrm R}$。余单位把每个带 $x^2$ 的项送零，两条积分线中任何元素都不能归一化成余单位取值 $1$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** $\lambda_{\mathrm R}$ 只在 $x^{n-1}$ 上取值 $1$。对基元 $g^a x^r$，只有 $a=-1$（模 $n$）、$r=n-1$ 时，左乘 $g$ 后才取非零值 $1$；右乘时还多出 $\zeta^{-(n-1)}=\zeta$，所以 $\nu_{\mathrm R}(g)=\zeta^{-1}g$。对 $x$，只有 $a=0,r=n-2$ 时可能非零，移动 $x$ 经过 $g^0$ 不生标量，因而 $\nu_{\mathrm R}(x)=x$。这确是自同构，生成元上的配对等式可如命题 17.3 一样反复应用，故成立于全部元素。配对非退化，因为右基配对把 $(a,r)$ 送到 $(-a,n-1-r)$，且系数从不为零。它仍不对称，例如对 $g,g^{-1}x^{n-1}$ 交换相乘，两个值恰是 $1,\zeta$。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 余乘保持按 $x$ 次数相加得到的总次数。若群状 $h$ 的最高次数份有次数 $d>0$，则 $h\otimes h$ 有非零的双次数 $(d,d)$ 项，总次数 $2d$，而 $\Delta(h)$ 中没有这种项。故 $h=\sum_b c_b g^b$。$\Delta(h)$ 没有两指数不等的张量基项，而 $h\otimes h$ 的这些系数是 $c_b c_c$，故最多一项非零；余单位取值 $1$ 使该系数为 $1$。各 $g^b$ 满足群状定义。
+
+对所求 $y$，等式在每个总次数分别成立。若 $2\le r<n$，对任何 $g^b x^r$，双次数 $(r-1,1)$ 的项为非零标量倍的 $g^{b+1}x^{r-1}\otimes g^b x$，因为展开系数 $[r]_\zeta$ 非零。随着 $b$ 改变这些都是不同的标准基项，所以不能相互抵消；而右边没有双次数两侧都正的项。故 $y$ 只可能含零次、一次两部分。
+
+零次比较对角张量项，除 $1$ 与 $g^a$ 以外的 $g^b$ 均不能有系数，且两者的系数之和必须为零。若 $a=0$，只可能为 $c\,1$，代入得到 $c=2c$，所以 $c=0$。因此零次解是 $k(1-g^a)$。一次用
+$$
+\Delta(g^b x)=g^b x\otimes g^b+g^{b+1}\otimes g^b x.
+$$
+双次数 $(1,0)$ 迫使 $b=0$，再比较 $(0,1)$，仅当 $a=1$ 才允许 $x$ 的系数非零。因此全部解是 $k(1-g^a)$，以及在 $a=1$ 时额外直和的一条 $kx$。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 第 $\ell$ 层的各个权按分次维数相减得到。$F_1/F_2$ 向量为 $(0,1,1,0)$，给权 $1,2$ 的两条长度一串。$F_2/F_3$ 为 $(1,0,0,0)$，给末端权 $0$ 的长度二串，其起点是 $0-1=3$。$F_3/F_4$ 为 $(0,1,0,0)$，给末端权 $1$ 的长度三串，其起点是 $1-2=3$。再无更长串。因此全模为
+$$
+L_1\oplus L_2\oplus U(3,2)\oplus U(3,3),
+$$
+维数为 $1+1+2+3=7$，也等于 $\sum_\ell\dim F_\ell=4+2+1$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 起点 $v_0$ 生成全源模，其像必须为目标权 $a$ 的向量。由于 $m\le n$，目标各位置权都不同，因此至多存在一个 $j$ 满足 $0\le j<m$ 且 $b+j=a$（模 $n$）。若无此 $j$，Hom 为零；若有，$v_0$ 可送到该位置的任意倍数，前提是 $x^\ell$ 杀掉该位置，等价于 $j+\ell\ge m$。这个条件足够，因为后续各位置的像由 $x$ 逐次决定，权关系同时满足。因此 Hom 的维数在条件均满足时为一，否则为零。
+
+$U(4,2)\to U(2,4)$ 中 $j=2$ 且 $j+\ell=4$，所以维数一；非零箭头把源模认作目标的末两位置。反向时目标只有权 $4,0$，未包含源起点权 $2$，所以 Hom 为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** $P_1$ 中三个位置的权为 $1,2,0$。满射保留前两个位置并杀掉最后一个，因而核为 $L_0$。若作为 $H$ 模分裂，则 $P_1$ 是 $L_0\oplus U(1,2)$，这会使 $\ker x$ 至少有两维；但在 $P_1$ 上核恰为最后一条线。因此不分裂。作为向量空间却可以把 $U(1,2)$ 的两基元送到 $P_1$ 的前两位置，给出线性截面。它不与 $x$ 交换，因为第二位置在商中下一步为零，但在 $P_1$ 中下一步正是第三位置。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 起点总权为 $2+4=1$（模五），两步规则给
+$$
+U(2,2)\otimes U(4,3)\cong U(1,4)\oplus U(2,2).
+$$
+用题中所给基，$X^3r_0=\zeta^4[3]_\zeta s_2$，系数非零，$X^4r_0=0$。另一条起点是 $z=s_0-\zeta^4 r_1/(1+\zeta)$，权为 $2$。因为 $X^2s_0=\zeta^6 s_2$ 且 $X^2r_1=\zeta^2[2]_\zeta s_2$，所以 $X^2z=0$。另一方面 $Xz$ 有非零的 $r_2$ 分量，因此它确是长度二串，末端不与第一串末端重合。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 先用长度二尚未达到截断边界，得到 $U(0,2)\otimes U(0,2)\cong P_0\oplus L_1$。由余乘的结合性，把最后两因子先这样结合，再用左边的 $U(0,2)$ 分别张量这两项。右边成为 $P_0=U(0,3)$ 的那一项必须用 (18.3)，得到 $P_0\oplus P_1$；若继续用 (18.2) 会写出不允许的长度四串。另一项 $U(0,2)\otimes L_1\cong U(1,2)$。因此总分解为
+$$
+P_0\oplus P_1\oplus U(1,2).
+$$
+前两项投射，后一项不投射；维数 $3+3+2=8$ 与三个二维因子的张量一致。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1 解答。** 共轭将对换的两个标号同时由 $r$ 置换，故 $rsr^{-1}=t$，$rtr^{-1}=(13)$。第一积非零，是 $P_tU_e=P_t$。反向乘时用 $r^{-1}tr=s$，积为 $P_s$。第三式的左箭头从 $r^{-1}sr=(13)$ 出发，右箭头到达 $t$，两标签不匹配，故和式 (19.1) 一致，积为零。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2 解答。** 对 $P_tU_r$，源为 $r^{-1}tr=s$，中心化群系数为 $t_t^{-1}r t_s=r^{-1}r=e$，所以矩阵元素为 $E_{t,s}\otimes e$。对 $P_tU_{rs}$，源为 $s^{-1}r^{-1}tr s=s$，而 $t_t^{-1}(rs)t_s=s$，所以元素为 $E_{t,s}\otimes s$。两个箭头搬同一个源标签到同一个目标标签，但在源纤维中相差中心化群的一个非平凡作用。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3 解答。** 阿贝尔群的每个共轭类只有一点，且每个元素的中心化群是整个 $G$。由 (19.4)，每块是 $1$ 阶矩阵的 $kG$，正好有 $|G|$ 块；也可以由 (19.1) 中只有 $x=y$ 时才非零直接读出。对 $\mathbb C$，有限阶算子可对角化，阿贝尔群的算子彼此交换，故其表示的简单模只是一维特征。于是双上的一维模由标签 $a\in G$ 和复特征 $\chi:G\to\mathbb C^\times$ 确定；$P_x$ 作用为 $\delta_{x,a}$，$U_g$ 作用为 $\chi(g)$。每个一维模至少有一个 $P_x$ 非零，且正交与和为单位使该标签唯一，所以没有遗漏。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4 解答。** $\operatorname{Mat}_n(R)$ 的中心由同一个中心元素置于每个对角位置的标量矩阵组成：与各对角矩阵单位交换迫使非对角项为零，与非对角矩阵单位交换迫使各对角项一致，再与有 $R$ 系数的矩阵交换迫使这个系数在 $Z(R)$ 内。群代数中 $\sum_{a\in H} c_a a$ 与各群元素交换，当且仅当每次共轭都不改变其系数向量，即 $c_a$ 在每个共轭类上常数；按类求和的元素构成一组基。于是三块的中心维数分别为 $3,2,3$，相加得 $8$。所有判据仅使用基的系数相等，不使用除以群阶。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5 解答。** 增广 $\varepsilon:kG\to k$ 把每个群元素送到 $1$，是到平凡模的满射。若有 $kG$-线性截面， $1$ 的像必须在左正则作用下不变。因为左平移在基 $G$ 上传递，不变向量的所有基系数相同，只能是 $c\sum_g g$。但它的增广是 $c|G|=0$，不可能等于 $1$，故没有截面。半单代数上的满射会分裂，所以 $kG$ 不是半单。若 $D_k(G)$ 半单，其单位共轭类直积块也会半单（该块上的模可经投影视为整个代数的模），矛盾。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解答。** $v$ 的标签为 $s$，故一般半编织是 $v\otimes w\mapsto sw\otimes v$。若 $w$ 在平凡表示中，得到 $w\otimes v$；若在符号表示中，得到 $-w\otimes v$。在左正则表示上，$\gamma_{kG}(v\otimes e)=s\otimes v$，系数读出 $p_s(v)=v$、$p_e(v)=0$，正还原指定的分次。$V$ 自己虽然是平凡表示，通过另一个表示时仍会按它的标签从对方取作用。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解答。** $c_{V,W}$ 中出手的标签是 $r$，在 $W$ 上作用为 $\omega$，故 $v\otimes w\mapsto\omega\,w\otimes v$。$c_{W,V}$ 中标签是 $e$，作用恒等，故 $w\otimes v\mapsto v\otimes w$。连续交换两次得到 $\omega\,v\otimes w$，由于 $\omega\ne1$，这不是恒等。所以即使 $G$ 阿贝尔、两个标签的乘积顺序无关，该编织也不必对称。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解答。** 由于 $L$ 支撑在单位标签上，(20.1) 让 $T\otimes L$ 仍支撑在三个对换所成的共轭类。在代表 $s=(12)$ 的一维分量里，$s$ 的共轭作用固定 $e_s$；但在 $L$ 上乘 $-1$，于是对角作用在 $e_s\otimes L$ 上乘 $-1$。这正是 $Z_G(s)\simeq C_2$ 的非平凡特征。$T$ 在这同一个分量上是平凡特征，两者不同，按第十九章分类不能同构。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解答。** 对 $(s,t)$ 且 $st=r$，(20.2) 给新对 $(sts^{-1},s)=(rs,s)$，其积仍为 $r$。可用第一个对换 $s$ 唯一标记这三组有序对；左乘 $r$ 对这些标记有三阶且无不动点，所以编织在基上是一个三循环。另外 $srs=r^{-1}$，因为一个对换共轭三循环会反转其方向；故 $r^{-1}sr=r^{-2}s=rs$。对两个分量同时作 $r^{-1}$ 的共轭，保持积 $r$，且给同一个新首项 $rs$，第二项由积唯一决定。因此这个编织在该纤维上确实等于所述中心化群作用。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解答。** $x$ 稳定自己的标签，故 $\theta_V$ 保分次，且在 $V_x$ 上逆为作用 $x^{-1}$。与 $g$ 交换是因为 $\theta_V(gv_x)=(gxg^{-1})gv_x=gxv_x$；保持分次的 $G$-线性映射也显然与它交换，故自然。验证等式时，先得到 $xv_x\otimes yw_y$。第一次交换变成 $(xy)w_y\otimes xv_x$，首项标签已经是 $xyx^{-1}$。第二次交换将这个标签作用于 $xv_x$，得到 $(xy)v_x\otimes(xy)w_y$；这正是对张量积齐次标签 $xy$ 的作用。于是两种途径在齐次张量上相同，由线性得结论。
+
+</div>
+
+## 第二十一章
+
+[返回章末习题](21_natural_endomorphisms_and_finite_bialgebra_reconstruction.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** $E_{12}$ 的作用与任意模态射交换，因为模态射按定义保持所有 $A$ 元素的作用，这便是对遗忘函子的自然性。在标准模的基向量 $e_2$ 上，$E_{21}E_{12}e_2=e_2$，却有 $E_{12}E_{21}e_2=0$，故这一分量不保持 $E_{21}$ 的作用。若任意 $a$ 的所有分量都为模态射，特别是左乘 $a$ 在左正则模上与每个左乘 $b$ 交换；作用在 $1$ 上得 $ab=ba$。反之，中心元素的分量处处是模态射。矩阵与 $E_{11}$ 交换便为对角，继而与 $E_{12}$ 交换迫使两个对角元相等，所以这里恰为标量矩阵。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 对两种余乘，$v_1\otimes v_1$ 都送到零，$v_1\otimes v_2$ 和 $v_2\otimes v_1$ 都送到 $v_1\otimes v_1$，因为附加的 $u\otimes u$ 在三者上为零。对 $v_2\otimes v_2$，第一种给 $v_1\otimes v_2+v_2\otimes v_1$，第二种还加 $v_1\otimes v_1$。因此两种像都由 $v_1\otimes v_1$ 及所求最后一个向量张成，这两个向量线性独立，秩都是二。相同秩不意味着在指定底层张量空间上是同一个作用。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 任何余单位是含幺代数同态，故把平方为零的 $u$ 送到域中的零。将 $\Delta(u)$ 在基 $1\otimes1,u\otimes1,1\otimes u,u\otimes u$ 展开，两条余单位等式迫使第一项系数为零、第二和第三项系数为一，只有第四项系数可以变化。无论第四项取什么，平方都是 $2u\otimes u$，因为带该项的其他乘积以及两个线性项各自的平方都含 $u^2$。该平方非零，与 $\Delta(u^2)=0$ 矛盾。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 点函数 $\delta_b$ 作用为 $b$ 次投影。在张量积上，它保留且仅保留满足 $gh=b$ 的分量 $V_g\otimes W_h$。由于两个分量投影张量为 $\delta_g\otimes\delta_h$ 的作用，引理 21.1 确定 $\Delta(\delta_b)=\sum_{gh=b}\delta_g\otimes\delta_h$，其中 $(g,h)$ 是有序对。单位对象放在单位元 $1_G$ 次，所以 $\varepsilon(\delta_b)$ 在 $b=1_G$ 时为一，其他时候为零。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 对任意基元素 $m,n\in M$，有 $\Delta(mn)=mn\otimes mn=\Delta(m)\Delta(n)$，且 $\varepsilon(mn)=1=\varepsilon(m)\varepsilon(n)$，两图也保持单位。每个基元素余乘后再拆分的结果都是 $m\otimes m\otimes m$，两个余单位式各还原 $m$，故双代数公理成立。$e$ 的作用形成自然变换，$\Delta(e)=e\otimes e$ 和 $\varepsilon(e)=1$ 使它与张量及单位相容。但是在一维模 $1$ 作用为恒等而 $e$ 作用为零，这满足 $e^2=e$，在该分量自然变换为零，故不可逆。
+
+</div>
+
+## 第二十二章
+
+[返回章末习题](22_duality_recovers_antipodes_and_tensor_automorphisms.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 取 $S(f)(x)=f(x^{-1})$。双代数的乘法是逐点乘法，所以对任一二元函数 $F(g,h)$，$m(S\otimes\operatorname{id})F$ 在 $x$ 处等于 $F(x^{-1},x)$。当 $F=\Delta(f)$ 时得到 $f(x^{-1}x)=f(1_G)=\varepsilon(f)$，与常值函数 $\varepsilon(f)1$ 相同。另一边 $m(\operatorname{id}\otimes S)\Delta(f)$ 在 $x$ 处取 $f(xx^{-1})$，也相同。左右卷积逆条件共同确定反极。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 例 22.3 给出 $k[C_n]$ 的张量自同构群为 $C_n$。对 $k^{C_n}$，任一特征由生成元像 $z$ 决定，必要且充分条件为 $z\in k^\times$ 且 $z^n=1$，乘法是逐点乘法，对应于根的相乘。若 $\operatorname{char}k=p>0$，写 $n=p^a m$ 且 $p\nmid m$，则 $X^n-1=(X^m-1)^{p^a}$。在代数闭域中，$X^m-1$ 有 $m$ 个不同根，因为导数 $mX^{m-1}$ 在根处非零，所以后一个自同构群有 $m$ 个元素。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 群代数给出 $S_3$，任何特征都是六个元素。函数代数给出 $S_3\to k^\times$ 的群同态；三个对换共轭，在交换群 $k^\times$ 里像必相同，且对换生成 $S_3$，所以一个共同的像确定同态。它平方为一；在特征不为二时共有 $1,-1$ 两种，分别由平凡特征和符号特征实现，得 $C_2$。在特征二时 $(z-1)^2=0$ 只有 $z=1$，故至多一个，平凡特征确实存在。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 对 $\Delta_0$，反极条件在生成元上给 $S(u)=-u=u$；恒等映射在线性基 $1,u$ 上满足两个反极等式。对 $\Delta_1$，$1+u$ 为类群元且平方为一，所以反极固定 $1+u$，也固定 $u$；同样在基 $1,1+u$ 上直接验证。余单位为一的元素恰为 $1+c u$。比较 $u\otimes u$ 的系数，$\Delta_0$ 的类群元条件要求 $c^2=0$，只有 $c=0$；$\Delta_1$ 的要求为 $c^2=c$，有 $c=0,1$。双代数同构保存类群元，因此二者不可能同构。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 若 $z=\sum_{g\in G}a_g g$ 本原，对 $g\ne1_G$ 比较 $g\otimes g$ 的系数：左边 $\Delta(z)$ 为 $a_g$，右边 $z\otimes1+1\otimes z$ 为零。故只可能余下 $a_{1_G}1_G$，比较 $1_G\otimes1_G$ 得 $a_{1_G}=2a_{1_G}$，于是也为零。函数代数中，本原式逐对求值就是 $f(gh)=f(g)+f(h)$，即加法特征；它自动在单位元取零。$C_p$ 的加法特征由生成元像 $c$ 决定，唯一约束为 $pc=0$。在特征零时只有零特征，维数为零；在特征 $p$ 时每个 $c\in k$ 都给一个特征，线性同构于 $k$，维数为一。
+
+</div>

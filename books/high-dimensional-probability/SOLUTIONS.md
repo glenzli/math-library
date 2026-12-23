@@ -576,3 +576,396 @@ $$
 两个点距离恰好为 $r$ 时，闭 $r$-球从一个点便盖住两个点，严格 $r$-分离也只能选一个点。如果改用开球，覆盖要两个中心却仍只能严格分离出一个点；若把分离改成“大于等于”，则对任意两点距离恰好为 $2r$、且 $T$ 中还有它们的中点的情形，中心的闭 $r$-球可盖住三点，两个端点却能组成非严格 $2r$-分离集。因此前一条不等式确实要用严格分离。
 
 </div>
+
+## 第十章　高斯读数平方后，哪几个方向控制尾部
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解。** $Q=2(Z_1^2-1)-(Z_2^2-1)$。由独立性，方差为 $2(2^2+(-1)^2)=10$，指数矩为
+$$
+\mathbb E e^{\theta Q}=\frac{e^{-\theta}}{\sqrt{(1-4\theta)(1+2\theta)}}
+\quad\text{当且仅当 }-1/2<\theta<1/4.
+$$
+在该区间外至少一个正态积分发散。因 $F=\sqrt5,M=2$，双尾界为 $\Pr(|Q|>2\sqrt{5x}+4x)\le2e^{-x}$。$A$ 有负特征值，不能直接套半正定情形的加强下尾。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解。** 正交变化后前 $r$ 个权重为 $1$，其余为零，所以为 $\chi_r^2$，均值为 $r$。上偏的相对阈值是 $2\sqrt{x/r}+2x/r$，下偏的相对阈值是 $2\sqrt{x/r}$；各自超过阈值的概率不超过 $e^{-x}$。对所述坐标投影，符号输入的平方全部为 $1$，二次型恒为 $r$，不是 $\chi_r^2$。因此高斯等价变换和独立高斯平方不能照搬到任意各向同性输入。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解。** 合并向量 $(G,H)$ 的对称矩阵为
+$$
+A=\begin{pmatrix}0&C/2\\ C^{\mathsf T}/2&0\end{pmatrix}.
+$$
+展开二次型时两块各贡献 $G^{\mathsf T}CH/2$。$\operatorname{tr} A=0$，$\|A\|_{\mathrm F}=\|C\|_{\mathrm F}/\sqrt2$；由 $A^2$ 的两对角块为 $CC^{\mathsf T}/4$ 与 $C^{\mathsf T}C/4$，可得 $\|A\|_{\mathrm{op}}=\|C\|_{\mathrm{op}}/2$。所以方差为 $\|C\|_{\mathrm F}^2$，绝对值超过 $\sqrt{2x}\|C\|_{\mathrm F}+x\|C\|_{\mathrm{op}}$ 的概率不超过 $2e^{-x}$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解。** 两矩阵的 Frobenius 范数都为 $1$，所以居中后的方差都是 $2$。但两者的算子范数分别为 $1$ 和 $1/\sqrt r$。取同一个 $x>0$，阈值分别为 $2\sqrt x+2x$ 与 $2\sqrt x+2x/\sqrt r$，对应双尾概率都不超 $2e^{-x}$。对 $A_2$，方程 $\sqrt x=x/\sqrt r$ 的正解是 $x=r$；低于此置信指数时平方根项更大，高于它时线性项更大。相同的方差并未规定线性尾尺度。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解。** $Y^{\mathsf T}AY=Y_1Y_2$，两个坐标独立、零均值，中心为零，方差为 $\mathbb E Y_1^2\mathbb E Y_2^2=4$。白化后，$B=\operatorname{diag}(2,1)A\operatorname{diag}(2,1)$ 的两个非对角项均为 $1$，特征值为 $\pm1$，故 $F=\sqrt2,M=1$，尾界阈值为 $2\sqrt{2x}+2x$，方差公式给出同样的 $4$。
+
+</div>
+
+## 第十一章　一张高斯矩阵把所有方向拉长或缩短多少
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解。** 在两个双线性和相乘后，只有同一个条目的积有非零协方差，所以
+$$
+\operatorname{Cov}(u^{\mathsf T}Gv,u'^{\mathsf T}Gv')=\sum_{i,j} u_i u'_i v_j v'_j=ab.
+$$
+共用 $\gamma$ 再加上 $1$。而 $Y$ 的两个独立向量贡献 $b$ 和 $a$。两组阵列方差均为 $2$，故 $Y$ 的增量方差减去 $X$ 的增量方差等于 $2(K_X-K_Y)=2(1-a)(1-b)\ge0$。若是同一行，则同一个输入 $v$ 给 $a=1$，差为零；异行也保持非负，正是引理 11.1 的比较前提。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解。** 一行向量总有与其正交的单位输入，所以 $s_-=0$。$s_+=\sqrt{G_{11}^2+G_{12}^2}$，求二维标准高斯的极坐标得其密度为 $r e^{-r^2/2}$（$r>0$），平均为 $\sqrt{\pi/2}$。期望上界为 $\sqrt{2/\pi}+\sqrt{\pi/2}$，略大于真实值；下界为 $\sqrt{2/\pi}-\sqrt{\pi/2}<0$，比定义上已有的非负性更弱。此处的下端必须计入输入的零空间。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解。** 取 $t=\sqrt{2\log(2/\alpha)}$，失败界恰为 $\alpha$。令 $\delta=(\sqrt d+1+t)/\sqrt m\ge0$，$2\delta+\delta^2\le\varepsilon$ 等价于 $\delta\le\sqrt{1+\varepsilon}-1$。因而任取整数
+$$
+m\ge
+\left\lceil
+\frac{\big(\sqrt d+1+\sqrt{2\log(2/\alpha)}\big)^2}{(\sqrt{1+\varepsilon}-1)^2}
+\right\rceil
+$$
+就足够。这里是保证，不是对达到该误差的最小样本量的主张。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解。** 逐列暴露 $G$：前 $k<d$ 列生成的子空间维数至多 $k$，是 Lebesgue 零测集；给定前列后，第 $k+1$ 列仍有标准高斯密度，落在该空间里的条件概率为零。有限次归纳得几乎必然满秩。可是当 $m=d$ 时，$\sqrt{m-1}-\sqrt d-t<0$，式（11.3）只给 $s_-\ge0$。满秩陈述只排除精确等于零，不给出固定数值的高概率下界。对任意指定的 $r>0$，所有条目落在足够小的零邻域都有正概率，并使 $\|G\|_{\mathrm F}<r$、从而 $s_-<r$，所以也没有对几乎所有矩阵统一适用的正下界。若允许下界依赖失败概率，对固定维数可从无零点原子的概率连续性得到某个分位数，却没有从式（11.3）得到它的量级。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解。** 令 $w=Av,w'=Av'$、$a=u^{\mathsf T}u'$。第一族的增量方差为 $\|w\|^2+\|w'\|^2-2a\,w^{\mathsf T}w'$，第二族的对应量为 $2M^2(1-a)+\|w-w'\|^2$。相减得到 $2(1-a)(M^2-w^{\mathsf T}w')\ge0$，因 $\|w\|,\|w'\|\le M$。用 Sudakov–Fernique 从有限网过渡到球面，得到第一族最大值的期望不超过 $M\mathbb E\|g_m\|+\mathbb E\|Ag_d\|$。由 Cauchy–Schwarz，第二项不超 $\sqrt{\mathbb E\|Ag_d\|^2}=\sqrt{\operatorname{tr}\Sigma}$，第一项不超 $M\sqrt m$。函数 $G\mapsto\|GA\|_{\mathrm{op}}$ 关于条目是 $M$-Lipschitz，故
+$$
+\Pr(\|GA\|_{\mathrm{op}}>M\sqrt m+\sqrt{\operatorname{tr}\Sigma}+Mt)\le e^{-t^2/2}\quad(t>0).
+$$
+若 $M=0$，事件为空。仅此上尾不能保证最短伸缩为正；例如 $\Sigma$ 奇异就直接留下零方向。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解。** 绝对投影分别落在 $[0,1]$、$(1,2)$、$[2,\infty)$，所以 $\psi_1$ 的值为 $0,1/2,1$，平均为 $1/2$。平方平均是 $(1/4+9/4+25/4)/3=35/12$，确实不小于 $t^2/2=1/2$。这个计算只约束这一个方向的 Rayleigh 商；另一个方向可能与所有样本正交。要控制最小特征值，需要先给一样的下界，再对所有单位方向取下确界。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解。** 变换后的三个向量是 $(0,0),(1,1),(0,0)$。按 $(+,+),(+,-),(-,+),(-,-)$ 枚举，变换后的绝对上确界是 $2,0,0,2$，平均为 $1$。直接用原向量时，同一顺序的绝对上确界为 $2,4,4,2$，平均为 $3$：同号由 $(1,1)$ 达到，异号由 $(2,-2)$ 达到。由于 $L=1$，引理右侧等于 $2\cdot3=6$，大于 $1$；收缩界并未说在这个例子中常数二是最优的。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解。** 符号平方为一，故 $\mathbb E[XX^\top]=d\sum_{j=1}^d(1/d)e_je_j^\top=I_d$。对方向 $e_j$，绝对投影在 $J=j$ 时等于 $\sqrt d$，其它时候为零；所以门槛 $0<2t\le\sqrt d$ 的达标概率是 $1/d$。样本数 $n<d$ 时最多访问 $n$ 个坐标，必有一个未访问方向，其经验平方平均就是零。等价地，$n$ 个秩一矩阵的和的秩至多为 $n$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解。** 记 $\pi=1/(2M^2)$，有 $\pi M^2=1/2$ 且 $(1-\pi)b^2=1/2$，所以总体二阶矩恰为一。由 $1/\sqrt2\le b<M$，取 $t=1/4$ 时每次绝对投影都至少为 $2t=1/2$，可取 $q=1$，并且每份样本的平方平均至少为 $b^2$。相反，$M$ 次中至少有一次尖峰的概率是
+$$
+1-(1-\pi)^M\sim\frac1{2M}.
+$$
+例如用并集上界 $M\pi$ 和下界 $M\pi-\binom M2\pi^2$ 即可验证这个等价式。在这个事件上平方平均至少为 $M^2/M=M$。因此在总体矩和小球常数相同的一族分布中，经验上端仍可能以约 $1/(2M)$ 的机会达到 $M$；小球条件不能提供统一的指数级上尾控制。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解。** 给定样本 $x_i$，独立公平符号满足 $\mathbb E_\epsilon[\epsilon_i\epsilon_j]=0$（$i\ne j$）及 $\mathbb E_\epsilon[\epsilon_i^2]=1$，于是
+$$
+\mathbb E_\epsilon\left\|\frac1n\sum_i\epsilon_ix_i\right\|^2
+ =\frac1{n^2}\sum_i\|x_i\|^2.
+$$
+内层 Cauchy–Schwarz 将范数的期望控制在上式平方根以内。再对原样本用 Jensen 不等式把平方根移到期望外，并用线性期望 $\sum_i\mathbb E\|X_i\|^2=n\mathbb E\|X\|^2$，得到 $\sqrt{\mathbb E\|X\|^2/n}$。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解。** 四次展开中，每种符号出现偶数次的项才不消失。四次都取同一个坐标，贡献 $\sum_i u_i^4$；两对不同坐标，每对有六种排列，贡献 $6\sum_{i<j}u_i^2u_j^2$。故对单位方向
+$$
+\mathbb E(u^\top Z)^4=3\left(\sum_i u_i^2\right)^2-2\sum_i u_i^4\le3 .
+$$
+独立公平符号还给 $\mathbb E ZZ^\top=I$，所以满足定理假设，取 $B=3,\ p=2$ 即得 $q=1/12$（投影门槛 $1/\sqrt2$）与 $c_*=1/192$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解。** 三阶投影矩对应 $2p=3$，所以 $p=3/2$；给定的矩上界是 $B=2$。于是 $p/(p-1)=3$、$1/(p-1)=2$，故
+$$
+\Pr(|u^\top Z|\ge1/\sqrt2)\ge 2^{-3}\cdot 2^{-2}=\frac1{32}.
+$$
+按定理的样本量要求取足样本，就有原坐标的相对下界 $\widehat\Sigma\succeq(1/512)\Sigma$，因为 $c_*=q/16$。这里没有额外假设四阶矩有限。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解。** 练习 12.3 已算得 $\Sigma=I$，无需改变坐标。给定 $J=j$，四次投影是 $d^2u_j^4$，因而总体均值为 $d\sum_j u_j^4\le d(\sum_j u_j^2)^2=d$。坐标向量取得等号，所以最佳统一四阶矩上界为 $B=d$。引理得到 $q=1/(4d)$；在坐标方向，达标实际概率为 $1/d$，因为非零投影等于 $\sqrt d\ge1$。这个比较只说明引理对于所算方向低估了四倍，不能用一次单方向计算替换统一界。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解。** 矩阵反序给 $\widehat\Sigma^{-1}\preceq4\Sigma^{-1}$，因此参数误差条件协方差至多为 $(4\sigma^2/n)\operatorname{diag}(1,1/100)$。取两个坐标的二次型，分别得到 $4\sigma^2/n$ 与 $\sigma^2/(25n)$。预测分解则给第二坐标乘上总体二阶尺度 $100$，于是两坐标对风险的上界都为 $4\sigma^2/n$，合计 $8\sigma^2/n$。原始参数在第二坐标估得更精细与该坐标可产生更大的预测扰动，是相反的两个因素。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解。** 第一坐标由两次相同设计的响应平均估计，第二坐标由第三次响应除以二估计，故参数误差为
+$$
+\left((\xi_1+\xi_2)/2,\ \xi_3/2\right)^\top.
+$$
+其条件均值为零；误差独立使两坐标协方差为零，方差分别为 $\sigma^2/2$ 和 $\sigma^2/4$。新设计的二阶矩为单位矩阵时，预测风险就是该条件协方差的迹，即 $3\sigma^2/4$。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** 写 $S=(M+M^\mathsf T)/2$、$K=(M-M^\mathsf T)/2$。对实向量，标量 $x^\mathsf TKx$ 的转置为 $x^\mathsf TK^\mathsf Tx=-x^\mathsf TKx$，所以为零；二次型等于 $x^\mathsf TSx$。算子和 Frobenius 两种范数都不因转置改变，再用三角不等式，得 $\|S\|_{\rm op}\le\|M\|_{\rm op}$、$\|S\|_F\le\|M\|_F$。因此对称部分的界可放宽为用 $M$ 的两个范数写出的界。若 $S=0$，二次型恒为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** 公平符号的平方恒为一，所以二次型恒为 $\sum_i a_{ii}$，中心化后全为零。独立标准正态情形仍有相同均值，但 $\operatorname{Var}(X_i^2)=\mathbb EX_i^4-(\mathbb EX_i^2)^2=3-1=2$。不同坐标平方独立，故二次型方差为 $2\sum_i a_{ii}^2$。同样的尺度上界不保证平方的实际方差相同。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** 每块贡献 $X_{2j-1}X_{2j}$，这些乘积是 $m$ 个独立公平符号，故二次型均值为零、方差为 $m$。矩阵的算子范数为 $1/2$，Frobenius 范数平方为 $m/2$，(14.2) 给 $2\exp[-\min(t^2/(320m),t/16)]$。直接用独立符号的次高斯和界得到 $2e^{-t^2/(2m)}$，在这例的有意义阈值上更紧；利用成对交叉项恰好独立这一结构，比套用允许任意稠密矩阵的一般界更省常数。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** 记 $\mathbf1$ 为全一向量，令 $A=\mathbf1\mathbf1^\mathsf T/n$。这是秩一正交投影，因此 $\|A\|_{\rm op}=\|A\|_F=1$。但 $X=G\mathbf1$ 导致 $X^\mathsf TAX=nG^2$，所以 $P(|X^\mathsf TAX-n|\ge n/2)=P(|G^2-1|\ge1/2)>0$ 固定不变。若错误地只看每个坐标的标准正态尺度 $K=1$，(14.2) 在 $t=n/2$ 会给一个趋零上界，矛盾；失去的是坐标独立性。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** $\Lambda=\varnothing$ 或 $\{1,2\}$ 时没有跨组项，读数为零。$\Lambda=\{1\}$ 时为 $a_{12}x_1x_2$，$\Lambda=\{2\}$ 时为 $a_{21}x_1x_2=a_{12}x_1x_2$。四种等概率，均值为 $a_{12}x_1x_2/2$，乘四给交叉项 $2a_{12}x_1x_2$。一个坐标不能既在 $\Lambda$ 又在补集，所以 $i=j$ 的边永远不出现；该随机拆分无法复原对角项。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解答。** 第一组平方奇异值都是一，能量为 $4$，两个有效秩均为 $4$。第二组平方奇异值为 $(4,1,1)$，能量为 $6$，稳定秩为 $6/4=3/2$，平方份额有效秩为 $6^2/(16+1+1)=2$。后者的能量虽大却更集中；(15.1) 的相对集中证书对它反而较弱。单凭总能量大小不能比较实际探针方差，分布和坐标结构也可能使一般界不是等号。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解答。** 两种探针各坐标都中心化、方差为一，两种读数均值都是迹。对公平符号，平方等于一，读数恒等于迹，方差为零。对独立标准高斯，方差为 $2\sum_i a_{ii}^2>0$（非零对角矩阵），因各平方方差为二且独立。迹为零时也如此，例如两个不为零的对角元相互抵消时，符号读数恒零，而高斯读数仍在零两边波动。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解答。** 迹为 $8$，二次型为 $8+2\xi_1\xi_2$，故等概率取 $6,10$。方差为 $4$，平均 $16$ 个独立值后方差为 $4/16=1/4$，标准差为 $1/2$。分母 $16$ 来自不同探针之间独立，不能靠重复使用同一支符号向量产生同样的改进。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解答。** 代 $\varepsilon=1/10,\delta=1/20$，充分条件为 $m\ge\lceil640\cdot100\log40\rceil=236089$。这是用统一的指数矩常数和半正定迹控制两个矩阵范数后的通用上界，不是必要次数。比如非零对角半正定矩阵，一支符号向量的读数已经精确；若掌握非对角范数，也能用 (15.3) 得到远小于此的保证。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解答。** 迹为 $2\eta$，单次读数 $2\eta+2\xi_1\xi_2$ 方差为 $4$，平均 $m$ 次的标准差为 $2/\sqrt m$，与 $\eta$ 无关。它相对迹的比为 $1/(\eta\sqrt m)$，固定 $m$ 时在 $\eta\downarrow0$ 发散。两个特征值 $\eta\pm1$ 一正一负，代数和趋零，而交叉波动未随之变小；这正是半正定条件不能无故去掉的原因。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解答。** 对 $\theta>0$，总迹至少是 $e^{\theta\lambda_{\max}(S)}$，即归一化迹至少是 $e^{\theta\lambda_{\max}(S)}/d$。Markov 不等式给 $d e^{-\theta t}\mathbb E\tau(e^{\theta S})$。题中取 $L>0$，则最大指数与归一化迹之比是 $d e^{\theta L}/[e^{\theta L}+d-1]\to d$，因此这个转换的系数不能统一从 $d$ 换成 $1$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解答。** $A^2=B^2=I$，$AB=-BA$，故 $(A+B)^2=2I$ 且 $A+B$ 的特征值为 $\pm\sqrt2$，从而 $\operatorname{tr}e^{A+B}=2\cosh\sqrt2$。写 $e^A=\cosh(1)I+\sinh(1)A$，$e^B$ 同样展开，因 $A,B,AB$ 都迹零，直接积的迹为 $2\cosh^2(1)=1+\cosh2$。比较级数，常数和二次项相同，而对每个 $j\ge2$，后者的系数倍数 $2^{2j}$ 严格大于前者的 $2^{j+1}$（同除以 $(2j)!$）。这里迹不等式严格，不能把标量的指数加法恒等式搬过来。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解答。** 直接相乘给 $BC=\operatorname{diag}(i,-i)=iA$，所以 $BCA=iI$。三者各自平方为 $I$，且单项及不同两项的乘积都迹零。把三个指数分别写为 $\cosh(1)I+\sinh(1)$ 乘相应矩阵，乘积迹只剩 $2\cosh^3(1)+2i\sinh^3(1)$，虚部为 $2\sinh^3(1)\ne0$。但 $A+B+C$ 是 Hermitian，其指数迹为正实数，不能与这个复数作实数大小比较。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解答。** 区间宽度为 $2\rho_k$，所以 $\Pr(\|S\|_{\rm op}\ge t)\le2d\exp[-t^2/(2\sum_k\rho_k^2)]$。若 $0<\delta<1$，取 $t=\sqrt{2\sum_k\rho_k^2\log(2d/\delta)}$，便得到置信度至少 $1-\delta$ 的范数界。全为同一个 $\rho$ 时，对 $\|S/n\|_{\rm op}$ 的界是 $\rho\sqrt{2\log(2d/\delta)/n}$。若全部 $\rho_k=0$，$S$ 恒为零，不必计算概率上界。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解答。** $M_k(\theta)=(e^{\theta A_k}+e^{-\theta A_k})/2=\cosh(\theta A_k)$，其最大特征值是 $\cosh(\theta\|A_k\|_{\rm op})$。由于 $\tanh s\le s$ 对 $s\ge0$，积分得 $\log\cosh s\le s^2/2$，再用偶对称即得所求。用 (16.3) 合并这些标量指数界，得到与宽度取 $2\|A_k\|_{\rm op}$ 的 Hoeffding 界相同的指数，并未保留各 $A_k$ 不同的方差方向。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**练习 17.1 解答。** $S$ 对角元为 $R\varepsilon_j$，故 $\|S\|_{\rm op}=R$、$\mathbb E\operatorname{tr}e^{\theta S}=d\cosh(\theta R)$。每个指数矩 $M_k=I+[\cosh(\theta R)-1]e_ke_k^*$，其对数恰是 $\log\cosh(\theta R)$ 乘同一坐标投影。所有对数加起来是该数乘 $I$，故 (17.1) 在此严格等于真实迹指数矩。相反，(16.3) 先把每个矩阵替换成范数，右边是 $d\cosh(\theta R)^d$；在 $d>1$、$\theta R>0$ 时更大。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**练习 17.2 解答。** 指数 $-\theta t+\sigma^2 b(\theta)$ 的导数为 $-t+(\sigma^2/R)(e^{\theta R}-1)$、二阶导数为正。其最小点是 $\theta=R^{-1}\log(1+Rt/\sigma^2)$。代回得 $-(\sigma^2/R^2)h(Rt/\sigma^2)$。$h(u)=u^2/2+O(u^3)$ 在零点成立；$u\to\infty$ 时 $h(u)\sim u\log u$。故负指数的绝对值小 $t$ 时像 $t^2/(2\sigma^2)$，大 $t$ 时像 $(t/R)\log(Rt/\sigma^2)$；这是上界的指数行为，不是实际尾概率的等价渐近。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**练习 17.3 解答。** $\|x\|^2=d$，可取 $L=d$。$xx^\mathsf T=d\,e_Je_J^\mathsf T$ 的期望为 $I$，而 $(xx^\mathsf T)^2=d\,xx^\mathsf T$，所以 $\mathbb E(xx^\mathsf T-I)^2=(d-1)I$，推论中的方差矩阵界在此恰为等号。若 $N_j$ 是 $J=j$ 的次数，则 $\widehat\Sigma=(d/n)\operatorname{diag}(N_1,\ldots,N_d)$，范数偏差为 $\max_j|dN_j/n-1|$。不同 $N_j$ 并不独立，因为其和固定为 $n$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**练习 17.4 解答。** 第 $j$ 个固定坐标中的中心化标量和，每一项绝对值至多 $R$，总方差 $v_j=\sum_k\mathbb E|X_k(j,j)|^2$。在这个对角情形 $V$ 的对角元正是这些 $v_j$，且 $\max_jv_j=\sigma^2$。对每个标量和使用方差不超过 $\sigma^2$ 的 Bernstein 界，最后合并 $d$ 个上尾（或 $2d$ 个双侧尾），便得 (17.2)。若对角基随项变化，某一项的第 $j$ 个对角方向与另一项的第 $j$ 个方向未必相同，不能把这些标量和当成 $S$ 的特征值。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**练习 17.5 解答。** 需要 $t^2/[2(\sigma^2+Rt/3)]\ge x$，即 $t^2-(2Rx/3)t-2\sigma^2x\ge0$。最小非负阈值是正根 $Rx/3+\sqrt{2\sigma^2 x+(Rx/3)^2}$。用 $\sqrt{a+b}\le\sqrt a+\sqrt b$ 将它上界为 $\sqrt{2\sigma^2 x}+2Rx/3$。平方根项与线性项在 $x$ 的数量级为 $\sigma^2/R^2$ 时同阶；两项恰相等的点为 $x=9\sigma^2/(2R^2)$。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+实际秩是 $1+9=10$，谱范数 $9$，迹 $9+9=18$，故有效秩为二。第十七章在原空间的谱范数界以前置因子 $2d=2000$ 给出；(18.2) 的前置因子是 $4\cdot2=8$，两者指数相同。即使预先把零方差方向去除，只用秩十的空间，上一章的因子仍是 $20$。有效秩的进一步节约来自九个大小为一的特征值没有被当成九个大小为九的特征值。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+左量是 $(e^{2\lambda}-1)+(e^\lambda-1)$，右量是 $\tfrac32(e^{2\lambda}-1)$。以右减左，得
+$$
+\tfrac12(e^{2\lambda}-1)-(e^\lambda-1)=\tfrac12(e^\lambda-1)^2.
+$$
+故 $\lambda>0$ 时严格为正，$\lambda=0$ 时恰等号。零特征值对左量没有贡献；剩下的严格不等式来自特征值一处于用于凸弦的两个端点零、二之间。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+$\Sigma=L\operatorname{diag}(p_j)$，且 $(xx^{\mathsf T})^2=Lxx^{\mathsf T}$，故单项方差矩阵为 $L\Sigma-\Sigma^2=L^2\operatorname{diag}(p_j(1-p_j))$。迹为 $L$、谱范数为 $L\max_jp_j$，所以 $r_{\rm eff}(\Sigma)=1/\max_jp_j$。若第 $j$ 个坐标抽到 $N_j$ 次，经验矩阵为对角矩阵 $L\operatorname{diag}(N_j/n)$，于是偏差谱范数为 $L\max_j|N_j/n-p_j|$。各次数之间并不独立，但这不影响给定次数后这个谱范数计算。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+令 $\varepsilon=\eta s$、$r=r_{\rm eff}(\Sigma)$，则 (18.3) 的右边成为 $4r\exp[-n\eta^2s/(2L(1+\eta/3))]$。所以只需
+$$
+n\ge\frac{2L(1+\eta/3)}{\eta^2s}\log\frac{4r}{\delta}.
+$$
+代数值给 $(112/3)\log320\simeq215.35$，最小满足这个充分条件的整数为 $216$。这个整数来自尾界，不是宣称更少样本在该模型里必定失败。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+实际有效秩为 $3/2$。$\operatorname{diag}(2,2)$ 支配实际方差，有效秩升到二；$\operatorname{diag}(4,1)$ 也支配实际方差，有效秩降到 $5/4$。后者下降是因为分母谱范数由二放大到四。可是 (18.2) 的指数里恰好也有这个分母，代理谱范数变大使指数衰减变慢。应比较完整的尾界（并保证代理确实支配真实方差），不能只按前置因子挑选。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+由于每条向量恰沿一根基向量，$\Sigma e_j=2^{-j}e_j$。所以谱范数为 $1/2$、迹为 $\sum_{j\ge1}2^{-j}=1$，每个特征值都正，秩为无穷，有效秩为二。又 $\|x\|^2=1$，故
+$$
+\Pr\{\|\widehat\Sigma-\Sigma\|_{\rm op}\ge\varepsilon\}
+\le 8\exp\!\left[-\frac{n\varepsilon^2}{1+2\varepsilon/3}\right].
+$$
+这条上界在增加用来近似曲线的基向量个数时没有增加维数因子。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+$P_mAP_m=P_m$ 是非零正交投影，谱范数为一，所以它的谱范数恰等于 $\|A\|_{\rm op}$。$A-P_mAP_m=I-P_m$ 也是非零正交投影，其范数一直是一，并不趋近零。定理证明只需在逐步扩大的观测子空间上求到更接近全空间的二次型上确界，把超阈事件写成递增并；无需让两个算子在范数下相互接近。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+前一类样本贡献 $e_1e_1^{\mathsf T}$、后一类贡献 $9e_2e_2^{\mathsf T}$，再乘各自 $\|x\|^2$ 才是四阶代理的贡献。故
+$$
+\Sigma=\operatorname{diag}(3/4,9/4),\qquad
+V_4=\operatorname{diag}(3/4,81/4),\qquad Q=21.
+$$
+$M=2$ 保留第一类，不保留长度为三的第二类，故 $\Sigma_M=\operatorname{diag}(3/4,0)$，偏差范数为 $9/4$。通用上界 $Q/M^2=21/4$ 更大，因为它不读取被丢方向的具体尾部分布。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+此时 $r_{\rm eff}(V_4)=2$、$\delta=8e^{-3}<1$。配平选择
+$$
+M^2=\sqrt{3\cdot300\cdot2/(2\cdot3)}=10\sqrt3.
+$$
+平方根项是 $\sqrt{2\cdot1\cdot3/300}=\sqrt2/10$。线性项与偏差项各为 $\sqrt3/15$，故置信半径是 $\sqrt2/10+2\sqrt3/15$。前一项用的是方差代理的谱范数；另两项的配平用四阶代理的迹。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+在 $\Sigma$ 的前 $n+1$ 个特征向量所张成的子空间内，要求 $u$ 逐个正交于这 $n$ 条样本至多给出 $n$ 个独立线性约束，因此有非零解。将其归一化，得到 $\widehat\Sigma u=0$、$\langle u,\Sigma u\rangle\ge\lambda_{n+1}(\Sigma)$，所以以这个单位向量取二次型，
+$$
+\|\widehat\Sigma-\Sigma\|_{\rm op}\ge
+|\langle u,(\widehat\Sigma-\Sigma)u\rangle|
+\ge\lambda_{n+1}(\Sigma).
+$$
+在练习 19.1 中下界为 $2^{-(n+1)}$。这不妨碍误差随 $n$ 变小，却说明不能从有限秩样本矩阵精确恢复无限秩的真矩阵。
+
+</div>

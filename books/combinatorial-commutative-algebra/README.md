@@ -20,6 +20,14 @@
 11. [壳化怎样同时控制链接和 $h$ 向量](11_shellings_links_and_h_vectors.md)
 12. [带标签的单纯分解与二变量阶梯](12_labelled_simplicial_resolutions_and_staircases.md)
 13. [强通用单项式理想与 Scarf 分解](13_strongly_generic_monomial_ideals_and_scarf.md)
+14. [森林的边理想怎样用诱导匹配读出正则度](14_edge_ideal_regularity_and_induced_matchings.md)
+15. [补图里没有无弦长圈，为什么边理想的分解全是线性的](15_chordal_complements_and_linear_edge_resolutions.md)
+16. [路径与圈的独立集复形，为什么每三点重来一次](16_path_and_cycle_independence_complex_homology.md)
+17. [圈的边理想：用环上的连续段数出 Betti 表](17_cycle_edge_ideal_betti_numbers_by_run_lengths.md)
+18. [链接的欧拉数，为什么能把面环的分子翻过来](18_eulerian_links_and_dehn_sommerville_reciprocity.md)
+19. [局部链接都没问题，为何整体的 $h$ 向量仍不对称](19_local_eulerian_links_and_global_euler_defect.md)
+20. [把一个面细分以后，下降位置怎样变成 h 系数](20_barycentric_subdivision_and_eulerian_h_polynomials.md)
+21. [Eulerian 多项式的正系数还有什么结构](21_eulerian_gamma_positivity_via_cartesian_trees.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -27,4 +35,4 @@
 
 各章从所需先修与可检验的例子出发。
 
-第六、七章分别从单项式生成元和对偶链接读取多分次 Betti 数。第八、九章由线性商计算多分次 Betti 数，再将移位复形的对偶线性分解与链接消失对应起来。第十章用多分次局部上同调证明 Reisner 判据，第十一章将纯壳化、链接消失与 $h$ 向量联系起来。第十二章用标签截面的约化同调判断单纯分解，第十三章从相同标签的区间证明强通用理想的 Scarf 极小分解。后续可比较不壳化的 Cohen–Macaulay 复形与更强的同调条件。
+第六、七章分别从单项式生成元和对偶链接读取多分次 Betti 数。第八、九章由线性商计算多分次 Betti 数，再将移位复形的对偶线性分解与链接消失对应起来。第十章用多分次局部上同调证明 Reisner 判据，第十一章将纯壳化、链接消失与 $h$ 向量联系起来。第十二章用标签截面的约化同调判断单纯分解，第十三章从相同标签的区间证明强通用理想的 Scarf 极小分解。第十四章用诱导匹配与删邻域计算森林边理想的正则度，第十五章证明补图的弦性如何控制二次边理想的线性分解。后续可比较不壳化的 Cohen–Macaulay 复形与更强的同调条件。

@@ -69,6 +69,56 @@
       "title": "第十一章　网格上的 Hodge 分解与余切权"
     },
     {
+      "id": "mass-matrices-and-generalized-eigenvalues",
+      "file": "12_mass_matrices_and_generalized_eigenvalues.md",
+      "title": "第十二章　质量矩阵、顶点集中与离散谱"
+    },
+    {
+      "id": "planar-mesh-dirichlet-spectral-convergence",
+      "file": "13_planar_mesh_dirichlet_spectral_convergence.md",
+      "title": "第十三章　平面网格细化时特征值与特征函数怎样收敛"
+    },
+    {
+      "id": "whitney-forms-and-commuting-reconstruction",
+      "file": "14_whitney_forms_and_commuting_reconstruction.md",
+      "title": "第十四章　Whitney 形式：把边上的增量重新画成场"
+    },
+    {
+      "id": "whitney-interpolation-and-harmonic-periods",
+      "file": "15_whitney_interpolation_and_harmonic_periods.md",
+      "title": "第十五章　从棱上积分到调和场：绕洞的周期不能在细化时丢掉"
+    },
+    {
+      "id": "oriented-triangles-and-disk-injectivity",
+      "file": "16_oriented_triangles_and_disk_injectivity.md",
+      "title": "第十六章　每个三角面都没有翻，整张圆盘还会折叠吗"
+    },
+    {
+      "id": "positive-harmonic-maps-on-stacked-disks",
+      "file": "17_positive_harmonic_maps_on_stacked_disks.md",
+      "title": "第十七章　逐层插点的圆盘，为什么正权调和映射不会翻面"
+    },
+    {
+      "id": "tangential-circle-packing-curvature-jacobian",
+      "file": "18_tangential_circle_packing_curvature_jacobian.md",
+      "title": "第十八章　放大一只圆，几个圆心之间的角度怎样变"
+    },
+    {
+      "id": "circle-packing-curvature-energy-and-flow",
+      "file": "19_circle_packing_curvature_energy_and_flow.md",
+      "title": "第十九章　想要一组角缺失，怎样从半径里找回来"
+    },
+    {
+      "id": "length-cross-ratios-and-discrete-conformal-classes",
+      "title": "第二十章　哪些边一起伸缩，才算是同一次顶点变形",
+      "file": "20_length_cross_ratios_and_discrete_conformal_classes.md"
+    },
+    {
+      "id": "delaunay-walls-and-ptolemy-flips",
+      "title": "第二十一章　旧对角线走到哪一步，才能无缝换成新对角线",
+      "file": "21_delaunay_walls_and_ptolemy_flips.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

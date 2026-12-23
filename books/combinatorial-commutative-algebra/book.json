@@ -79,6 +79,46 @@
       "title": "第十三章　强通用单项式理想与 Scarf 分解"
     },
     {
+      "id": "edge-ideal-regularity-and-induced-matchings",
+      "file": "14_edge_ideal_regularity_and_induced_matchings.md",
+      "title": "第十四章　森林的边理想怎样用诱导匹配读出正则度"
+    },
+    {
+      "id": "chordal-complements-and-linear-edge-resolutions",
+      "file": "15_chordal_complements_and_linear_edge_resolutions.md",
+      "title": "第十五章　补图里没有无弦长圈，为什么边理想的分解全是线性的"
+    },
+    {
+      "id": "path-and-cycle-independence-complex-homology",
+      "file": "16_path_and_cycle_independence_complex_homology.md",
+      "title": "第十六章　路径与圈的独立集复形，为什么每三点重来一次"
+    },
+    {
+      "id": "cycle-edge-ideal-betti-numbers-by-run-lengths",
+      "file": "17_cycle_edge_ideal_betti_numbers_by_run_lengths.md",
+      "title": "第十七章　圈的边理想：用环上的连续段数出 Betti 表"
+    },
+    {
+      "id": "eulerian-links-and-dehn-sommerville-reciprocity",
+      "file": "18_eulerian_links_and_dehn_sommerville_reciprocity.md",
+      "title": "第十八章　链接的欧拉数，为什么能把面环的分子翻过来"
+    },
+    {
+      "id": "local-eulerian-links-and-global-euler-defect",
+      "file": "19_local_eulerian_links_and_global_euler_defect.md",
+      "title": "第十九章　局部链接都没问题，为何整体的 $h$ 向量仍不对称"
+    },
+    {
+      "id": "barycentric-subdivision-and-eulerian-h-polynomials",
+      "file": "20_barycentric_subdivision_and_eulerian_h_polynomials.md",
+      "title": "第二十章　把一个面细分以后，下降位置怎样变成 h 系数"
+    },
+    {
+      "id": "eulerian-gamma-positivity-via-cartesian-trees",
+      "file": "21_eulerian_gamma_positivity_via_cartesian_trees.md",
+      "title": "第二十一章　Eulerian 多项式的正系数还有什么结构"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -79,6 +79,76 @@
       "title": "第十三章　Crofton 公式：平均每条直线穿过几次"
     },
     {
+      "id": "distributional-variation-and-finite-perimeter",
+      "file": "14_distributional_variation_and_finite_perimeter.md",
+      "title": "第十四章　不用逐点描出边界，也能量出周长"
+    },
+    {
+      "id": "bv-coarea-and-threshold-rounding",
+      "file": "15_bv_coarea_and_threshold_rounding.md",
+      "title": "第十五章　一张灰度图的变差，可以分给所有黑白轮廓"
+    },
+    {
+      "id": "bv-compactness-and-perimeter-minimizers",
+      "file": "16_bv_compactness_and_perimeter_minimizers.md",
+      "title": "第十六章　从平移估计到周长极小解"
+    },
+    {
+      "id": "perimeter-submodularity-and-comparison",
+      "file": "17_perimeter_submodularity_and_comparison.md",
+      "title": "第十七章　并集、交集与周长极小者的比较"
+    },
+    {
+      "id": "normal-currents-boundary-and-cone",
+      "file": "18_normal_currents_boundary_and_cone.md",
+      "title": "第十八章　用微分形式测量一段几何，怎样把它连到一个点"
+    },
+    {
+      "id": "flat-norm-and-current-smoothing",
+      "file": "19_flat_norm_and_current_smoothing.md",
+      "title": "第十九章　两条线很近却不在同一处，怎样测量它们的差"
+    },
+    {
+      "id": "open-set-brunn-minkowski-from-prekopa-leindler",
+      "file": "20_open_set_brunn_minkowski_from_prekopa_leindler.md",
+      "title": "第二十章　两块不一定凸的区域相加，体积至少有多大"
+    },
+    {
+      "id": "sharp-isoperimetry-and-bv-sobolev-endpoint",
+      "file": "21_sharp_isoperimetry_and_bv_sobolev_endpoint.md",
+      "title": "第二十一章　量一层极薄的外壳，怎样得到尖锐周长界"
+    },
+    {
+      "id": "smooth-perimeter-first-variation",
+      "file": "22_smooth_perimeter_first_variation_and_cmc.md",
+      "title": "第二十二章　周长的第一变分与常平均曲率"
+    },
+    {
+      "id": "volume-constrained-second-variation-sphere",
+      "file": "23_volume_constrained_second_variation_and_sphere_gap.md",
+      "title": "第二十三章　定体积第二变分与球面的尖锐谱隙"
+    },
+    {
+      "id": "nearly-spherical-isoperimetry-and-barycenter-modes",
+      "title": "第二十四章　离球面已经很近时，多出的周长够不够量出变形",
+      "file": "24_nearly_spherical_isoperimetry_and_barycenter_modes.md"
+    },
+    {
+      "id": "recentered-radial-graphs-and-fraenkel-asymmetry",
+      "title": "第二十五章　把中心挪对以后，怎样比较真正的近球形程度",
+      "file": "25_recentered_radial_graphs_and_fraenkel_asymmetry.md"
+    },
+    {
+      "id": "stationary-varifolds-and-radial-monotonicity",
+      "file": "26_stationary_varifolds_and_radial_monotonicity.md",
+      "title": "第二十六章　驻定曲面放大时，为什么球内面积比例只能朝一个方向变"
+    },
+    {
+      "id": "tangent-varifolds-and-conical-weight-limits",
+      "file": "27_tangent_varifolds_and_conical_weight_limits.md",
+      "title": "第二十七章　不断放大驻定薄片，什么意义下真的得到一个锥"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

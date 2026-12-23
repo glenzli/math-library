@@ -94,6 +94,66 @@
       "title": "第十六章　检查一批集合论公式，怎样找一个够高的层"
     },
     {
+      "id": "constructible-hierarchy-and-finite-definability",
+      "file": "17_constructible_hierarchy_and_finite_definability.md",
+      "title": "第十七章　只取可定义的子集：从有限集进入可构造层"
+    },
+    {
+      "id": "coherent-well-orders-and-finite-definition-trees",
+      "file": "18_coherent_well_orders_and_finite_definition_trees.md",
+      "title": "第十八章　谁先出现，谁先排序：可构造层的良序和有限定义树"
+    },
+    {
+      "id": "cofinality-and-club-diagonal-intersections",
+      "title": "第十九章　走到序数尽头需要多少步：共尾性与闭无界集",
+      "file": "19_cofinality_and_club_diagonal_intersections.md"
+    },
+    {
+      "id": "stationary-sets-pressing-down-and-successor-splitting",
+      "title": "第二十章　把每一点往下标记，会不会有一个标记一直出现",
+      "file": "20_stationary_sets_pressing_down_and_successor_splitting.md"
+    },
+    {
+      "id": "generic-filters-and-cohen-reals",
+      "file": "21_generic_filters_and_cohen_reals.md",
+      "title": "第二十一章　泛型滤子与 Cohen 实数"
+    },
+    {
+      "id": "forcing-names-and-atomic-truth",
+      "file": "22_forcing_names_and_atomic_truth.md",
+      "title": "第二十二章　迫使名称与原子真值引理"
+    },
+    {
+      "id": "forcing-full-truth-and-maximum-principle",
+      "file": "23_forcing_full_truth_and_maximum_principle.md",
+      "title": "第二十三章　从原子迫使到量词：为何见证可以有许多名字"
+    },
+    {
+      "id": "forcing-extension-zfc-and-cardinal-collapse",
+      "file": "24_forcing_extension_zfc_and_cardinal_collapse.md",
+      "title": "第二十四章　泛型扩展为什么仍是 ZFC 模型"
+    },
+    {
+      "id": "ccc-preservation-and-many-cohen-reals",
+      "file": "25_ccc_preservation_and_many_cohen_reals.md",
+      "title": "第二十五章　可数链条件：加入更多实数，但不压缩基数"
+    },
+    {
+      "id": "countably-closed-forcing-and-ch",
+      "file": "26_countably_closed_forcing_and_ch.md",
+      "title": "第二十六章　可数闭性：不添实数，却能改变连续统的大小"
+    },
+    {
+      "id": "countable-elementary-hulls-and-club-shooting",
+      "file": "27_countable_elementary_hulls_and_club_shooting.md",
+      "title": "第二十七章　不添可数序列，仍能在驻集里穿入闭无界集"
+    },
+    {
+      "id": "master-conditions-properness-and-stationary-sets",
+      "file": "28_master_conditions_properness_and_stationary_sets.md",
+      "title": "第二十八章　主条件保住哪些驻集"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

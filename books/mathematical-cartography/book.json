@@ -59,6 +59,46 @@
       "title": "第九章　从球面到椭球：重算保角与正积圆柱图"
     },
     {
+      "id": "azimuthal-equal-area-and-conformal-scales",
+      "file": "10_azimuthal_equal_area_and_conformal_scales.md",
+      "title": "第十章　把一块球面摊平，半径该怎么长"
+    },
+    {
+      "id": "stereographic-atlas-and-area-integration",
+      "file": "11_stereographic_atlas_and_area_integration.md",
+      "title": "第十一章　两张球极图怎样拼起来读整颗球"
+    },
+    {
+      "id": "sinusoidal-mollweide-and-equal-area-strips",
+      "file": "12_sinusoidal_mollweide_and_equal_area_strips.md",
+      "title": "第十二章　整张世界地图做成等积时，纬线该放在哪儿"
+    },
+    {
+      "id": "hammer-map-composition-inverse-and-seam",
+      "file": "13_hammer_map_composition_inverse_and_seam.md",
+      "title": "第十三章　同一个等积椭圆，可以弯着画经纬网"
+    },
+    {
+      "id": "rhumb-line-lengths-and-winding",
+      "file": "14_rhumb_line_lengths_and_winding.md",
+      "title": "第十四章　墨卡托图上一条直线，对应多长的实地路线"
+    },
+    {
+      "id": "clairaut-turning-points-and-geodesic-quadrature",
+      "file": "15_clairaut_turning_points_and_geodesic_quadrature.md",
+      "title": "第十五章　椭球测地线会在什么纬度折回来"
+    },
+    {
+      "id": "spherical-polygon-area-boundary-primitives-and-poles",
+      "file": "16_spherical_polygon_area_boundary_primitives_and_poles.md",
+      "title": "第十六章　沿球面边界走一圈，怎样把里面的面积读出来"
+    },
+    {
+      "id": "ellipsoidal-area-quadrature-and-authalic-edge-mismatch",
+      "file": "17_ellipsoidal_area_quadrature_and_authalic_edge_mismatch.md",
+      "title": "第十七章　椭球上的边界积分怎样算，等积球为什么不能替边"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

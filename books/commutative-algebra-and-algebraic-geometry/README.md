@@ -23,15 +23,49 @@
 15. [微分正合列与无穷小提升](15_differentials_and_infinitesimal_lifting.md)
 16. [关联素理想、零因子与深度](16_associated_primes_and_depth.md)
 17. [分次完全交与 Hilbert–Samuel 重数](17_graded_complete_intersections_and_hilbert_samuel_multiplicity.md)
+18. [切锥与初始理想](18_tangent_cones_and_initial_ideals.md)
+19. [扩展 Rees 代数与平坦切锥退化](19_extended_rees_algebras_and_flat_tangent_deformations.md)
+20. [为什么粘起来的空间需要检查对角线](20_separated_schemes_and_diagonal.md)
+21. [把无穷处补上以后，闭条件为什么不会丢失](21_projective_spaces_and_universal_closedness.md)
+22. [如何把一份齐次式看成射影空间上的截面](22_graded_modules_and_projective_twists.md)
+23. [沿着一个 Laurent 单项式计算所有上同调](23_cohomology_of_projective_twists.md)
+24. [怎样让射影空间上的局部截面延伸出去](24_coherent_sheaves_and_serre_vanishing.md)
+25. [从够大的次数读出所有次数的 Euler 示性数](25_geometric_hilbert_polynomials_and_arithmetic_genus.md)
+26. [用一个齐次方程把射影空间的迹传给超曲面](26_hypersurface_duality_and_adjunction.md)
+27. [让顶次迹沿多条方程逐次下降](27_complete_intersection_trace_and_duality.md)
+28. [有限覆盖有没有碰在一起：迹配对与对角线](28_finite_etale_trace_and_diagonal.md)
+29. [只看闭纤维：完备局部环上的有限 étale 代数](29_complete_local_finite_etale_algebras.md)
+30. [在原点有支撑：从幂次 Koszul 复形到增广 Čech 复形](30_local_cohomology_cech_and_koszul_powers.md)
+31. [分次局部对偶：用 Laurent 留数换成 Ext](31_graded_local_duality_and_residue.md)
+32. [Artin–Rees 引理与完备化的正合性](32_artin_rees_and_exact_completion.md)
+33. [把完备化认成张量换底](33_completion_and_faithfully_flat_base_change.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
+34. [正则方程的每一阶法向项为什么没有额外关系](34_regular_ideal_graded_ring_and_normal_cone.md)
+35. [吹起的例外除子是怎样从法锥射影化来的](35_blowup_charts_exceptional_divisor_and_normal_line.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 后续与《层论与层上同调》《同调代数》《范畴论》相接，《算术张量几何》仍为独立专题。
+
+第二十、二十一章补上概形态射的整体性质：先由对角线检测分离性，再证明射影空间的结构态射适当。
+
+第二十二、二十三章把分次模变成射影空间上的层，计算扭层截面、Euler 正合列与全部上同调群。
+
+第二十四、二十五章用清分母和有限的维数移位证明 Serre 消没，再从 Hilbert 级数及差分公式计算平面曲线和空间完全交的算术亏格。
+
+第二十六、二十七章沿定义方程逐次传递射影空间的 Laurent 迹，得到超曲面与正维完全交的扭层对偶，并在光滑情形用余法正合列识别典范线丛。
+
+第二十八章用乘法迹检测有限 étale 覆盖的几何纤维，并用迹对偶基切出对角线；第二十九章从简单根逐阶提升证明完备局部底上的闭纤维等价，含未完备时失效的反例。
+
+第三十章用幂次 Koszul 直极限构造增广 Čech 复形，连接局部上同调、去心仿射空间与射影化。第三十一章在顶次 Laurent 单项式上取留数，再用有限分次自由分解证明多项式环上的分次局部对偶。
+
+第三十二章用 Rees 模比较两种过滤，证明 Artin–Rees 引理与有限模完备正合；第三十三章把有限模完备化认作张量换底，说明何时忠实平坦，并计算形式幂级数邻域。
+
+第三十四章从正则序列逐层消去伴随分次的关系，辨认法锥与法向量丛；第三十五章从 Rees 代数的仿射图构造一般吹起、例外概形与其负一次法线丛。
 
 下一批章节依学科主线安排如下。
 

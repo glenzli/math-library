@@ -69,6 +69,56 @@
       "title": "第十一章　同组有人接受处理，没有接受的人会怎样"
     },
     {
+      "id": "regular-fractional-factorial-aliasing",
+      "file": "12_regular_fractional_factorial_aliasing.md",
+      "title": "第十二章　只做一部分组合，哪些效果会看起来一模一样"
+    },
+    {
+      "id": "foldover-and-block-confounding",
+      "file": "13_foldover_and_block_confounding.md",
+      "title": "第十三章　把实验翻一面，能拆开哪一组混淆"
+    },
+    {
+      "id": "quadratic-response-surfaces-and-local-optimization",
+      "file": "14_quadratic_response_surfaces_and_local_optimization.md",
+      "title": "第十四章　不只问哪个因素有用，还要找往哪里调"
+    },
+    {
+      "id": "central-composite-design-and-rotatability",
+      "file": "15_central_composite_design_and_rotatability.md",
+      "title": "第十五章　离中心同样远，为什么有些方向估得更准"
+    },
+    {
+      "id": "split-plot-randomization-and-contrasts",
+      "file": "16_split_plot_randomization_and_contrasts.md",
+      "title": "第十六章　整炉换温度、单片换涂层，哪一层才是重复"
+    },
+    {
+      "id": "split-plot-anova-two-error-strata",
+      "file": "17_split_plot_anova_two_error_strata.md",
+      "title": "第十七章　同一张方差分析表里，为什么要除以两个误差均方"
+    },
+    {
+      "id": "information-and-d-g-equivalence",
+      "file": "18_information_and_d_g_equivalence.md",
+      "title": "第十八章　去哪儿采下一点，才能让整张响应面更清楚"
+    },
+    {
+      "id": "quadratic-optimal-design-and-integer-allocation",
+      "file": "19_quadratic_optimal_design_and_integer_allocation.md",
+      "title": "第十九章　二次曲线的份额，可以精确分到三个位置"
+    },
+    {
+      "id": "c-optimal-design-and-elfving-geometry",
+      "file": "20_c_optimal_design_and_elfving_geometry.md",
+      "title": "第二十章　如果只估一个对比，信息该往哪里放"
+    },
+    {
+      "id": "chebyshev-extrapolation-and-contrast-allocation",
+      "file": "21_chebyshev_extrapolation_and_contrast_allocation.md",
+      "title": "第二十一章　在区间内测，怎样把区间外的预测做准"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

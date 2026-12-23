@@ -59,6 +59,36 @@
       "title": "第九章　知道几处虚频读数，何时能认出有限条谱线"
     },
     {
+      "id": "passivity-and-tensor-power-activation",
+      "file": "10_passivity_and_tensor_power_activation.md",
+      "title": "第十章　从一份态取不到功，多份也取不到吗"
+    },
+    {
+      "id": "two-energy-measurements-and-work-fluctuations",
+      "file": "11_two_energy_measurements_and_work_fluctuations.md",
+      "title": "第十一章　平均做功为正，单次测量为何仍能放出功"
+    },
+    {
+      "id": "coarse-work-records-and-optimal-binary-thresholds",
+      "file": "12_coarse_work_records_and_optimal_binary_thresholds.md",
+      "title": "第十二章　功只记录一位，怎样保留正逆向的区别"
+    },
+    {
+      "id": "crooks-bidirectional-likelihood-and-overlap-information",
+      "file": "13_crooks_bidirectional_likelihood_and_overlap_information.md",
+      "title": "第十三章　用两个方向的功样本估计自由能差"
+    },
+    {
+      "id": "symmetric-logarithmic-derivative-and-optimal-measurement",
+      "file": "14_symmetric_logarithmic_derivative_and_optimal_measurement.md",
+      "title": "第十四章　状态只变一点，什么测量能看得最清楚"
+    },
+    {
+      "id": "unitary-fisher-skew-information-and-quantum-variance",
+      "file": "15_unitary_fisher_skew_information_and_quantum_variance.md",
+      "title": "第十五章　哪些涨落真的能读出一次微小旋转"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

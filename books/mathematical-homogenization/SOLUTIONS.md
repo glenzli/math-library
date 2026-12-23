@@ -663,3 +663,328 @@ $$
 **解 9.5。** 仍写 $k=2\pi n$。完整周期内 $\int_0^1\cos(kx)=\int_0^1x\cos(kx)=0$，所以 $c_\varepsilon=1/2$，并有 $u_\varepsilon'-u_0'=\alpha(1/2-x)\cos(kx)$。平方后用 $\cos^2(kx)=(1+\cos(2kx))/2$，振荡项和固定多项式的积分由分部积分趋零，因此所求极限为 $\tfrac12\alpha^2\int_0^1(1/2-x)^2\,\mathrm dx=\alpha^2/24$。单位通量要求 $1+\chi'=b$，故零均值胞势为 $\chi(y)=\alpha\sin(2\pi y)/(2\pi)$。因为 $\sin(kx)$ 在两端为零，$\Psi_\varepsilon(u_0)$ 在两端也为零。其梯度为 $(1+(\chi')^\varepsilon)u_0'+\varepsilon\chi^\varepsilon u_0''=u_\varepsilon'-\varepsilon\chi^\varepsilon$。梯度差的范数正是 $\varepsilon|\alpha|/(2\pi\sqrt2)$，这和未校正梯度有非零极限形成对照（当 $\alpha\ne0$）。
 
 </div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**10.1** 总热阻 $\int_0^2 b=1+1/4=5/4$，所以无源通量恒为 $5/(5/4)=4$。前段梯度 $bq=4$，后段梯度 $bq=1$。中点温度是 $0+4\cdot1=4$，后段再增加一度得到给定端温 $5$。这两个梯度不同，但材料界面的通量没有跳变。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**10.2** $b=1/2,F=x$，故 $c=(1/4)/(1/2)=1/2$。$q=1/2-x$，$u'=1/4-x/2$，积分给 $u=x(1-x)/4$。这个函数在两端为零，且 $-q'=1=f$。能量为 $\int_0^1 b q^2\,dx=\frac12\int_0^1(x-1/2)^2dx=1/24$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**10.3** 每个完整格上 $b_n-1$ 的积分为零。对任意区间，除了至多两个不完整格外都是完整格，故区间积分偏差绝对值不超过 $2\delta/n$。由有限阶梯函数逼近 $L^1$ 测试函数、且 $b_n$ 一致有界，得到弱星收敛。这里 $\int_0^1 b_n=1$，无源及端温差一给 $q_n=1$，故 $u_n'=b_n$ 且均匀趋于 $x$ 的是其原函数 $u_n$（选左端温为零时）。原函数的偏差甚至不超过 $\delta/(2n)$，但 $|u_n'-1|=\delta$ 几乎处处，因而 $\|u_n'-1\|_2=\delta$ 始终不变。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**10.4** 两个 $\int b$ 都为 $1$，无内源且端温同为零时都给 $c=0$。当 $f=1$ 时 $F=x$，$b^{(1)}$ 给 $c=\int_0^1 x\,dx=1/2$。$b^{(2)}$ 给
+$$
+c=\tfrac12\int_0^{1/2}x\,dx+\tfrac32\int_{1/2}^1x\,dx
+=\tfrac1{16}+\tfrac9{16}=\tfrac58 .
+$$
+因为 $F(0)=0$，这些常数正是边界数学通量。总热阻只读出无源的梯度积分；有源时边界通量还受到热阻在不同位置的分布影响。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**10.5** 令 $\Delta=u_L-u_0\ne0$，则 $c_n=\Delta/\int b_n\to c=\Delta/\int b\ne0$，且 $u_n'=c_n b_n,\ u'=cb$。若 $b_n\to b$ 在 $L^2$ 中强收敛，由常数收敛和统一有界性，$u_n'\to u'$ 在 $L^2$ 强收敛。反过来，如果梯度强收敛，写
+$$
+b_n-b=\frac{u_n'-u'}{c_n}+\frac{c-c_n}{c_n}b.
+$$
+由于 $c_n$ 最终远离零且 $b\in L^2$，两项都趋零。所以倒数系数的强收敛正是充要条件。弱星测试只测积分，不要求 $\|b_n-b\|_2\to0$，习题 10.3 给了明确反例。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**11.1** 热阻率 $B$ 等概率取 $1,1/4$，所以 $\mu=5/8$，$\sigma^2=(3/8)^2=9/64$，有效导热率 $8/5$。式（11.3）的方差是 $(9/64)/(5/8)^4=576/625$，式（11.4）的偏差系数为 $(9/64)/(5/8)^3=72/125$。这些参数都从热阻的矩算出，而非由导热率的算术平均得到。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**11.2** 两层都取 $A=1$ 的概率 $1/4$，表观值 $1$；两层都取 $4$ 同样概率 $1/4$，表观值 $4$；各取一层的总概率 $1/2$，表观值 $8/5$。故期望 $1/4+1+(1/2)(8/5)=41/20$，比 $8/5$ 多 $9/20$。式（11.4）只说在 $n$ 大时怎样逼近极限；在两层时精确枚举更合适。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**11.3** 每份样本中所有层相同，因此任意 $n$ 的表观导热率就是那一次选出的 $A$，以等概率为 $1,4$，并没有趋于确定的 $8/5$。例如单位区间无源且端温差为一时，温度仍是固定直线，通量却等于 $A$，会随样本改变。此时层不独立，$\overline B_n=1/A$ 是同一个随机量，不能用独立同分布的强大数定律把它换为 $\mathbb E(1/A)$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**11.4** 原函数 $\int_0^x(b_{1/n}(s)-\mu)\,ds$ 在每层是线性的，绝对值在闭线段上的最大值必可在端点取到。第 $k$ 个端点的值为 $S_k/n$，故 $U_n=\max_{k\le n}|S_k|/n$。对增量 $Z_j=B_j-\mu$ 用最大不等式得
+$$
+\mathbb P(U_n\ge\delta)\le\min\!\left(1,\frac{\sigma^2}{n\delta^2}\right).
+$$
+具体地，按首次满足 $|S_k|\ge n\delta$ 的时刻划分事件；在每类事件上，未来增量 $S_n-S_k$ 独立于事件与 $S_k$ 且均值为零。因此该事件上的 $S_n^2$ 的期望积分不小于 $S_k^2$ 的期望积分，后者至少为 $n^2\delta^2$ 乘该事件概率。各首次事件求和，左边由 $\mathbb E S_n^2=n\sigma^2$ 控制，即得界。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**11.5** 前 $n$ 层的总长度为 $\sum_j L_j$，总热阻为 $\sum_j L_j/A_j$；将两者的比定义为表观系数。因 $A_j$ 有一致正下界，$L_j/A_j$ 可积；分别用强大数定律，且分母的平均极限为正，得到 $a_n^{\rm app}\to \mathbb E L_0/\mathbb E(L_0/A_0)$。题设两点例中 $\mathbb E L_0=2$，而每层 $L_j/A_j$ 都等于 $1$，故极限 $2$。若不计层宽，则数每层一样多，得到 $1/[(1+1/3)/2]=3/2$。实际通量使用的是按物理长度累计的热阻。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**12.1 解。** 在第 $j$ 个模态上，$S(t)$ 乘以 $e^{-t/\theta_j}$。由于 $\theta_j\le M$，其值不超过 $e^{-t/M}$，平方求和便给范数界。若 $t>0$ 且 $\theta_j=M$ 对某模态成立，取该单位模态得等号；若 $M$ 取为非零紧正算子的范数，其最大特征值就是 $M$。$S'(t)$ 在该模态的绝对倍率是 $\lambda_j e^{-t\lambda_j}$。对 $\lambda>0$ 求导是 $e^{-t\lambda}(1-t\lambda)$，连续变量的最大值在 $\lambda=1/t$ 处为 $1/(\mathrm e t)$。这只是对全部连续速率的上确界；对紧逆算子，它在正时要由某个 $\lambda_j=1/t$ 才能取等，因为较大特征速率的倍率趋于零。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**12.2 解。** 有
+$$
+X^2-Y^2=X(X-Y)+(X-Y)Y,\qquad
+X^3-Y^3=X^2(X-Y)+X(X-Y)Y+(X-Y)Y^2 .
+$$
+按顺序展开中间项消掉，无需换置乘法。两个差范数分别至多 $2M\|X-Y\|$ 和 $3M^2\|X-Y\|$，所以 $\|p(X)-p(Y)\|\le(2M+9M^2)\|X-Y\|$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**12.3 解。** 只有第 $n$ 模态的倍率不同，故差范数等于 $e^{-nt}-e^{-2nt}$。设 $u=e^{-nt}\in(0,1]$，该式是 $u-u^2=1/4-(u-1/2)^2$，最大值为 $1/4$，在 $t=\log2/n$ 处达到。对于 $\tau\le t\le L$，其值至多 $e^{-nt}\le e^{-n\tau}$，随 $n\to\infty$ 一致趋零。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**12.4 解。** 设 $P_0$ 是第一坐标投影，$P_\alpha$ 是对 $(\cos\alpha,\sin\alpha)$ 张成直线的投影。差矩阵为
+$$
+P_\alpha-P_0=\begin{pmatrix}
+-\sin^2\alpha&\sin\alpha\cos\alpha\\
+\sin\alpha\cos\alpha&\sin^2\alpha
+\end{pmatrix}.
+$$
+它的平方是 $\sin^2\alpha$ 乘恒等，故差范数为 $|\sin\alpha|$。由于 $T_\alpha=(I+P_\alpha)/2$，所以 $\|T_\alpha-T_0\|=|\sin\alpha|/2$。短时因子在该二分谱上是 $S_\alpha(t)=e^{-2t}I+(e^{-t}-e^{-2t})P_\alpha$，所以热半群差范数为 $(e^{-t}-e^{-2t})|\sin\alpha|$。这比较的是投影差，不需要两套投影交换。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**12.5 解。** 把解差写成 $S_\varepsilon(t)(f_\varepsilon-f)+(S_\varepsilon(t)-S_0(t))f$。第一项对所有时刻都不超过 $\|f_\varepsilon-f\|$，第二项在有限时域上由 (12.4) 一致趋零，因此整体也如此。弱收敛不足，因为在 $t=0$ 解差就是 $f_\varepsilon-f$。例如取 $f_\varepsilon=e_n$（让 $n\to\infty$）为一组标准正交单位向量、$f=0$。它弱收敛到零，而初始差范数恒为一；即便两种材料的算子完全相同也不能通过包含零时刻的一致范数检验。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**13.1 解。** 分两段积分得 $\int|\widehat{f'}|\le 2RP+2Q/R$，故 $C_f\le(RP+Q/R)/\pi$。取 $R=\sqrt{Q/P}$ 使两项相等，得到 $C_f\le2\sqrt{PQ}/\pi$。在 $\xi=0$，原指数差商的极限是 $X-Y$，这也可将 (13.2) 的右侧令 $\xi\to0$ 看出。它并不会把有界的低频傅里叶因子乘成不可积奇性，因此积分不需要删去零附近。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**13.2 解。** 对 $x>0$ 求导得 $k_t'(x)=1-(1+t/x)e^{-t/x}$。由 $e^z\ge1+z$（$z=t/x\ge0$）可知导数在 $[0,1]$ 内；当 $x\downarrow0$ 时，$0\le k_t(x)\le x$，所以它连续延到零点。将导数界积分即给所问差界。若两算子在同一组基上对角化，设稳态倍数分别为 $x_j,y_j$，则 $\|K_X(t)-K_Y(t)\|=\sup_j|k_t(x_j)-k_t(y_j)|\le\sup_j|x_j-y_j|=\|X-Y\|$，常数一足够。一般不交换的情况不宜把这个标量计算当作证明。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**13.3 解。** 矩阵乘法给 $XY=-YX$，且两者平方都是 $I$。将各自指数幂级数按奇偶拆开，得 $e^{i\xi X}=\cos\xi I+i\sin\xi X$、$e^{i\xi Y}=\cos\xi I+i\sin\xi Y$。因为 $(X-Y)^2=2I$，其范数为 $\sqrt2$，指数差恰为 $\sqrt2|\sin\xi|$。由 (13.2) 的上界是 $\sqrt2|\xi|$，它在 $\xi$ 接近零时正确到一阶，但大频率并不尖锐；例如 $\xi=\pi$ 的指数差为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**13.4 解。** 若 $\delta_\varepsilon=0$，两算子相同。否则对 $T_0$ 的谱作截断，对应正交投影记为 $P_{\le\rho},P_{>\rho}$。低块初态 $\|T_0^\alpha P_{\le\rho}f\|\le\rho^\alpha\|f\|$；热算子差范数至多一，故这一块的差不超过同一个量。高块可以写成 $T_0 g$，其中 $g=T_0^{\alpha-1}P_{>\rho}f$（把谱值不大于 $\rho$ 的部分置零），满足 $\|g\|\le\rho^{\alpha-1}\|f\|$。用命题 13.4 后的共同初态界，高块误差至多 $(2+C_w)\delta_\varepsilon\rho^{\alpha-1}\|f\|$。取 $\rho=\delta_\varepsilon$，两个量同阶，得到 $(3+C_w)\delta_\varepsilon^\alpha\|f\|$，对所有 $t\ge0$ 都成立。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**13.5 解。** 热源可以分解为 $b_0+\sum_{j=1}^N\mathbf 1_{\{t\ge t_j\}}\Delta b_j$。每项阶跃在开启前响应为零，开启后按从零初态开始的恒定源响应延迟相应时间；这是因为热方程线性且材料不随时间变化。故任一材料在 $t$ 的温度为
+$$
+u(t)=K(t)b_0+\sum_{j:\,t_j\le t}K(t-t_j)\Delta b_j .
+$$
+切换时由于 $K(0)=0$ 温度连续，方程在切换之间成立。用 (13.4) 对每项取差并应用三角不等式，得到
+$$
+\sup_{t\ge0}\|u_\varepsilon(t)-u_0(t)\|
+\le C_w\delta_\varepsilon\Big(\|b_0\|+\sum_{j=1}^N\|\Delta b_j\|\Big).
+$$
+源改变越多，右边的总变化预算可能越大；延长保持同一热源的观测时长却不增加该预算。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** $b=0$，$\alpha=(1/4)\cdot1+(3/4)\cdot(1/4)=7/16$，故法向导率 $16/7$。切向直接平均是 $(1/4)\cdot1+(3/4)\cdot4=13/4$。两方向的区别来自法向通量为常数而切向梯度为常数。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** $\alpha=1/2,\beta=0$，两层都有 $C-b^2/a=3-1/2=5/2$。有效矩阵为 $\operatorname{diag}(2,5/2)$。对 $p=(0,p_{\mathrm T})$，$q_{\mathrm n}=0$，但正、负号层中的实际法向梯度由 $p_{\mathrm n}+\chi'=-b p_{\mathrm T}/a$ 给出，依次为 $-p_{\mathrm T}/2$ 与 $p_{\mathrm T}/2$。两层都有法向梯度，却各自没有法向净通量。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 切向分块此处为标量，且 $C-b^2/a=\det A/a=D/a$，故 $\Gamma=D\alpha$。所求行列式为 $\alpha^{-1}(\Gamma+\alpha^{-1}\beta^2)-\alpha^{-2}\beta^2=\Gamma/\alpha=D$。这与 $\beta$ 是否为零无关。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** $\alpha=1/2$、$\beta=(3/4)(1/2)+(1/4)(-1/2)=1/4$，$\Gamma=5/2$ 不变。故有效矩阵为 $\bigl(\begin{smallmatrix}2&1/2\\1/2&21/8\end{smallmatrix}\bigr)$。对 $(0,p_{\mathrm T})$，平均法向通量为 $p_{\mathrm T}/2$，只要切向梯度非零就出现这份耦合。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 在法切方向基中张量为 $\operatorname{diag}(a_{\mathrm h},a_{\mathrm a})$。换回原坐标就是 $a_{\mathrm h}nn^T+a_{\mathrm a}(I-nn^T)$；所给 $n$ 使两个对角项均为 $(a_{\mathrm h}+a_{\mathrm a})/2$、两个非对角项均为 $(a_{\mathrm h}-a_{\mathrm a})/2$。非对角项在这里反映主方向没有与坐标轴对齐。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** $j_1$ 只依赖 $y_2$、$j_2=0$，故散度为零。$Rj=(0,\cos(2\pi y_2))$，对应势为 $\eta(y)=\sin(2\pi y_2)/(2\pi)$，其均值为零。这个例子中没有常项，是因为原通量本身平均为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** $\det A=7$，所以 $A^\#=A/7$。其行列式是 $1/7$，再次对偶得到 $(A/7)/(1/7)=A$。一般从定义也能看出：逆矩阵作两次抵消，旋转作两次为 $-I$，最后的合同变换不改矩阵。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** 若层法向为第一轴，法向调和均值为 $2/(1+1/9)=9/5$，切向算术均值为 $(1+9)/2=5$，所以 $A_{\rm hom}=\operatorname{diag}(9/5,5)$。它的行列式确为 $9$，符合换色对偶；但是四分之一转会把条纹的方向转到另一轴，不能用棋盘的旋转对称将两个主值认作相等。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 棋盘为 $\sqrt{2\cdot8}\,I=4I$。同份额条纹的法向均值 $2/(1/2+1/8)=16/5<4$，切向均值 $(2+8)/2=5>4$。三者的比较来自几何平均位于调和、算术平均之间；几种微结构并不具有相同有效张量。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 记第一种变换的矩阵为 $Q=\operatorname{diag}(-1,1)$。按 $Q$ 变换胞梯度、通量，系数既然不变就有 $Q A_{\rm hom}Q^T=A_{\rm hom}$；非对角元变号而等于自身，故为零。两轴互换同样使有效矩阵与其交换两个对角元的结果相同，所以两元相等。只有第一种镜像时不够，例如练习 15.3 可把条纹平移到关于该镜面对称，两个主导率依然不同。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** $p$ 在频率 $\pm(1,1)$ 上有分量，故把 $e_1$ 在这两处正交投影到 $(1,1)$ 的方向：
+$$
+\Gamma p=\tfrac12(e_1+e_2)\cos(2\pi(y_1+y_2)).
+$$
+$\|(e_1+e_2)/2\|^2=1/2$，而周期胞上的余弦平方平均为 $1/2$，故 $\|\Gamma p\|_2^2=1/4$。又 $\langle p\rangle=0$，所以对 $E=e_2,c=2$，(16.2) 为 $2-1/(2\cdot4)=15/8$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** $\chi_2$ 的非零频率都平行于 $e_1$，所以 $\Gamma(\chi_2 e_1)=(\chi_2-\theta_2)e_1$、$\Gamma(\chi_2e_j)=0$（$j\ne1$）。第一个投影的平方范数为 $\theta_1\theta_2$；优化下界的试探参数给 $a_1+\theta_2/(\Delta^{-1}+\theta_1/a_1)$，是调和平均。其余方向投影为零，下界是 $a_1+\theta_2\Delta$，即算术平均。准确性可直接核对：沿 $e_1$ 取 $\partial_1 u=a_{\mathrm{harm}}/a(y_1)-1$，这有零均值，得到周期正确子，通量恒等于 $a_{\mathrm{harm}}e_1$。沿切向 $e_j$ 取 $u=0$，通量 $a(y_1)e_j$ 的散度为零，平均就是算术材料导热率乘 $e_j$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 这里 $\theta_1=3/4,\Delta=4$，所以新下界是 $1+(1/4)/(1/4+1/4)=3/2$；新上界是 $5-(3/4)/(1/4-1/60)=25/14$。调和平均是 $[(3/4)+(1/4)/5]^{-1}=5/4$，算术平均是 $(3/4)+(1/4)5=2$。因此 $5/4<3/2\le\bar a_*\le25/14<2$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 当 $d=1$，在新下界中通分，
+$$
+a_1+\frac{\theta_2}{\Delta^{-1}+\theta_1/a_1}
+=\frac{a_1a_2}{\theta_1a_2+\theta_2a_1}.
+$$
+在上界中，用 $\Delta^{-1}-\theta_2/a_2=(a_2-\theta_2\Delta)/(a_2\Delta)$ 通分同样得到这个调和平均。若 $d>1$ 且两相都出现，$\theta_1/(d a_1)<\theta_1/a_1$，所以下界分母严格缩小、增加项变大。另一方面 $0<\Delta^{-1}-\theta_2/(d a_2)<\Delta^{-1}$，上界减去的量严格超过 $\theta_1\Delta$，所以比 $a_2-\theta_1\Delta=\theta_1a_1+\theta_2a_2$ 更小。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 层法向为调和平均 $8/5$，沿层方向为算术平均 $5/2$；它们是张量的两个特征值。因此迹平均是 $(8/5+5/2)/2=41/20$，落在 $[13/7,28/13]$ 内。但 $8/5<13/7$、$5/2>28/13$，两者分别越过一条界，所以照搬同一对常数逐方向夹住能量是不成立的。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** $r^2=1/2,\kappa=3/5$，所以
+$$
+A=10/7,\quad B=-3/7,\quad C=4/7,\quad a_0=13/7.
+$$
+内表面有 $A+B/r^2=10/7-6/7=C$，通量对应的系数是壳侧 $1(A-B/r^2)=16/7$、芯侧 $4C=16/7$。外表面有 $A+B=1$，壳侧通量系数 $A-B=13/7=a_0$。因此匹配成立，背景系数恰是上一章二维等分数的下界。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** $\kappa=(1-4)/(1+4)=-3/5$，所以
+$$
+A=10/13,\quad B=3/13,\quad C=16/13,\quad a_0=28/13 .
+$$
+内表面的温度系数为 $A+B/r^2=C$，壳侧通量系数 $4(A-B/r^2)=16/13$，等于芯侧 $C$。外表面有 $A+B=1$、$4(A-B)=28/13$，仍匹配。这个值正是上一章上界；$B$ 变号是因为内外相反转了导热率差的符号，而 $r^d A$ 一直为正。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 核、壳内部通量 $q=a\nabla U_E$ 都无散度，且界面上的温度和法向通量连续。两区分别分部积分，内界面项相消，只留
+$$
+\int_{B_R}a|\nabla U_E|^2\,dx
+=\int_{\partial B_R}U_E(q\cdot n)\,dS
+=a_0\int_{\partial B_R}(E\cdot x)(E\cdot n)\,dS
+=a_0|E|^2|B_R|.
+$$
+最后使用 $\operatorname{div}((E\cdot x)E)=|E|^2$。等式只把球内的总能量还原成边界读数。若核心和壳导热率不同且 $E\ne0$，均匀梯度 $E$ 将不能跨内界面匹配一般法向上的通量，实际梯度由 (17.1) 修正。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 每轮选中的小方块覆盖至少当前剩余面积的一半，每个圆盘占所在方块的比例为 $\pi/16$，所以一轮至少除去当前剩余面积的 $\pi/32$。由初始面积一，第 $j$ 轮结束后剩余不超过 $(1-\pi/32)^j$。后续正确子梯度全支撑在这个剩余集内，而且不同球不相交、每处梯度大小不超过 $C_0|E|$。故梯度之差的 $L^2$ 范数不超过
+$$
+C_0|E|\sqrt{(1-\pi/32)^j}=C_0|E|(1-\pi/32)^{j/2}.
+$$
+这是面积控制梯度误差的平方根规律，不要求已知某一单独球的半径。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 原来的系数 $a$ 在球外为 $a_0$，新的系数 $\tilde a$ 在球外为 $a_+\ge a_0$，球内相同，故由胞能量 (16.1) 对每个试探函数的比较，有 $E\cdot\widetilde A_*E\ge E\cdot A_*E=a_0|E|^2$。上界在新胞能量中使用旧正确子；其梯度在球外为零，故旧的总梯度在那里恰为 $E$。于是
+$$
+E\cdot\widetilde A_*E\le
+a_0|E|^2+(a_+-a_0)\int_{\text{球外}}|E|^2
+=[a_0+(a_+-a_0)\eta]|E|^2 .
+$$
+这对任意 $E$ 都成立，因此是所述的矩阵二次型界。它不用把有限填球近似误认为已经取等。
+
+</div>

@@ -79,6 +79,36 @@
       "title": "第十三章　把对角走法放宽一格之后，败局怎样重排"
     },
     {
+      "id": "take-and-break-kayles-period-certificate",
+      "title": "第十四章　一个动作把长排拆成两截，周期怎样证明",
+      "file": "14_take_and_break_kayles_period_certificate.md"
+    },
+    {
+      "id": "node-kayles-on-graphs-paths-and-cycles",
+      "title": "第十五章　同一串点，删去邻点后为什么会变成另一个游戏",
+      "file": "15_node_kayles_on_graphs_paths_and_cycles.md"
+    },
+    {
+      "id": "green-hackenbush-rooted-trees-and-cycles",
+      "file": "16_green_hackenbush_rooted_trees_and_cycles.md",
+      "title": "第十六章　绿色 Hackenbush：竖起一条边与并接一条枝不是同一运算"
+    },
+    {
+      "id": "blue-red-hackenbush-signed-binary-values",
+      "file": "17_blue_red_hackenbush_signed_binary_values.md",
+      "title": "第十七章　蓝红 Hackenbush 路径怎样写出一个二进数"
+    },
+    {
+      "id": "ordinal-sums-and-complement-mex",
+      "file": "18_ordinal_sums_and_complement_mex.md",
+      "title": "第十八章　下面一层能掀掉上面，标签怎样改变"
+    },
+    {
+      "id": "short-conjunctive-compounds-and-remoteness",
+      "file": "19_short_conjunctive_compounds_and_remoteness.md",
+      "title": "第十九章　必须一起走的几局，为什么由最短的一局决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

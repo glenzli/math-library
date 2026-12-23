@@ -567,3 +567,417 @@ $C$ 是 Sylow $3$ 子群，限制在 $3$-主部分上单射到 $H^2(C_3,\mathbb 
 **练习 19.5 解答。** 用奇偶统一记法，设 $u=d_Qs+sd_P$，而 $v:Q\to W$ 是分解映射，故 $vd_Q=d_Wv$。于是 $vu=d_W(vs)+(vs)d_P$，见证为 $vs$。若在另一侧复合分解映射 $w:V\to P$，由 $d_Pw=wd_V$ 得 $uw=d_Q(sw)+(sw)d_V$，见证为 $sw$。在余核侧，一旦某映射经有限自由模因子分解，无论先复合还是后复合，都经过同一个自由模。因此两边商掉的都是复合下保持的零映射，(19.3) 与复合相容。
 
 </div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解答。** $d_j-d_{j-1}$ 依次为 $4,3,2,1,0$，说明至少长为 $1,2,3,4,5$ 的链分别有这么多条。相邻两项相减，并用至少长为 $6$ 的链数为零，所以长度恰为 $1,2,3,4$ 的链各一条，无长度 $5$ 的链。模为 $M_1\oplus M_2\oplus M_3\oplus M_4$，总维数 $1+2+3+4=10$，与 $d_5$ 一致。其中任何一块都不是投射，因为长度小于 $m=5$。若整个模投射，其直和因子必投射，矛盾。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解答。** $T$ 是乘 $x$，$T^4=0$ 而 $T^3v=(x^3,0)\ne0$。在 $v,Tv,T^2v,T^3v$ 上，给出的 $\lambda$ 的取值为 $0,0,0,1$：特别 $\lambda(Tv)=0+1-1=0$。故公式中 $r=4$。逐项整理 $p$ 的四个系数得
+$$
+p(f,g)=f+x^2(g-\overline f)\quad\text{于 }M_4,
+$$
+其中 $\overline f$ 先模 $x^2$，而 $x^2$ 乘 $M_2$ 中元素时取任一多项式提升，结果与选择无关。$p(v)=1$，因此 $Rv$ 是一个直和因子。若 $p(f,g)=0$，先模 $x^2$ 得 $\overline f=0$，再得 $f=-x^2g$。反过来这样的对均在核中。所以 $\ker p=R(-x^2,1)$，第二坐标给出 $\ker p\simeq M_2$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解答。** 记 $B=M_5$。乘 $x^6$ 在 $B$ 上为零，乘 $x^2$ 的像是 $x^2B$、核是 $x^3B$。所以正奇次 Ext 为 $x^3B/0$，以 $x^3,x^4$ 为基；正偶次 Ext 是 $B/x^2B$，以 $1,x$ 为代表。正奇次 Tor 为 $B/x^2B$，正偶次 Tor 是 $x^3B/0$，代表相反。零次 Ext 是 $\ker(x^6:B\to B)=B$；零次 Tor 是 $B/x^6B=B$。两者的维数都是 $5$，和正次数的 $2$ 不同。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解答。** 第一个变量的有限直和可用各项自由分解的直和来解，因为有限直和逐项保持正合而且保留投射性。对第二变量的有限直和，Hom 和张量也都逐个分量展开。所得复形的微分不串分量，所以各次核、像及其商同样按有限直和拆开。这就把两个函子的计算归结到块对。对给定例子，按来源 $2,5,6$、目标 $1,4$ 排列的正次数维数矩阵为
+$$
+\begin{pmatrix}
+1&2\\
+1&1\\
+0&0
+\end{pmatrix},
+$$
+每项是 $\min(a,b,6-a,6-b)$。求和得到 $\dim_k\operatorname{Ext}^3_R(V,W)=\dim_k\operatorname{Tor}^R_2(V,W)=5$。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解答。** 商映射的核是 $(x^a)R$，乘 $x^a$ 由 $M_{m-a}$ 给出其同构。对下一个关系模重复，块长又换回 $a$。长度不同的两个块作为向量空间就不同构；所以最小正周期为 $1$ 恰当 $2a=m$，其余为 $2$。
+
+为证稳定范畴的结论，将两个不同块长记为 $u<v<m$。对任意 $f:M_u\to M_v$，$f(1)$ 必位于 $x^{v-u}M_v$；对任意 $g:M_v\to M_u$，$gf(1)$ 也被 $x^{v-u}$ 整除，因此常数项为零。若两块在稳定范畴同构，可以选 $f,g$ 使 $gf-\mathrm{id}_{M_u}$ 经有限自由模分解。由第19.3节的直接计算，这类映射在 $1$ 上的值落在 $x^{m-u}M_u$，常数项必须为零。然而 $gf(1)-1$ 的常数项为 $-1$。矛盾说明两块即使在稳定 Hom 中也不能互换。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解答。** 两例都有 $a=\ell=1$，所以零次的 $x$ 已为零，一、二次各剩一个生成元。$m=2$ 时 $s+t=0$，平方关系为 $\eta^2=\zeta$；消去 $\zeta$ 得 $k[\eta]$，其次数是一。$m=3$ 时 $s+t=1$，平方关系为 $\eta^2=x\zeta=0$，故为 $k[\eta,\zeta]/(\eta^2)$。第一个代数各次由 $\eta^n$ 张成，第二个代数的偶次由 $\zeta^j$、奇次由 $\eta\zeta^j$ 张成，因此维数逐次相同。但第一个代数的非零一次元素平方不为零，第二个代数所有一次元素平方均为零，保次数同构不能改变这一点。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解答。** $a=3$ 时 $s=0,t=1$，提升在偶位置乘 $1$、奇位置乘 $x$；$a=4$ 时 $s=1,t=0$，两个乘数交换。两例皆有 $\ell=3$ 和 $\eta^2=x\zeta$，故
+$$
+\eta^4=x^2\zeta^2,\qquad \eta^5=x^2\eta\zeta^2\ne0,\qquad \eta^6=x^3\zeta^3=0 .
+$$
+更低次若为零，乘上适当的 $\eta$ 也会使第五次为零，所以最小零幂次数是 $6$。零次分别为 $k[x]/(x^3)$ 和 $k[x]/(x^4)$，维数不同；但正次数中，以 $x^i\zeta^j$ 或 $x^i\eta\zeta^j$ 的标签识别基，截断都在 $i=3$，乘积都由同一个平方关系决定。因此两种正次部分作为不含单位的分次代数同构，不能由此推出整个含零次代数同构。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解答。** 此处 $s=t=0$、$\ell=a=4$，所以 $\eta^2=\zeta$。将 $\zeta$ 消去后，$x^\ell\eta,x^\ell\zeta$ 两个关系已由 $x^4=0$ 蕴含，得到 $k[x,\eta]/(x^4)$，次数分别为零和一。特别 $\eta^2=\zeta\ne0$，它在 $P_2$ 上的循环值为 $1$，不是任何边界。这个提升只用恒等映射，只要 $1\ne0$ 就产生非零平方，没有除以 $2$，也没有引入奇元素恒反交换的约定，所以所有域的特征均适用。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解答。** $m-a=3$，故 $\ell=3,s=3,t=0$。$E^1$ 是 $x^3M_6$，以 $x^3,x^4,x^5$ 为基，$x^3$ 自身不为零且无边界。这就是 $\eta$。$E^2=M_6/x^3M_6$，以 $1,x,x^2$ 为代表；$\eta^2$ 在第二次由 $x^3$ 表示，在此商却为零。乘 $\zeta$ 的提升是两步恒等，因此把 $E^1$ 的三个基元素逐个送到 $E^3$ 中同指数的基元素，核和余核都为零。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解答。** 在正次数的系数环 $k[x]/(x^\ell)$ 中，写 $p(x)=x^v u(x)$，$u(0)\ne0$，所以 $u$ 为单位。每取两次 $\eta$，便出现一个 $x^{s+t}\zeta$，于是
+$$
+\xi^n=x^{nv+\lfloor n/2\rfloor(s+t)}u(x)^n
+\,\eta^{n\bmod2}\zeta^{\lfloor n/2\rfloor}.
+$$
+在任一正次数，最后那两个生成元的乘积恰是一个 $k[x]/(x^\ell)$-模生成元，系数的唯一关系是 $x^\ell=0$。乘单位不影响最低非零指数，故非零当且仅当 $nv+\lfloor n/2\rfloor(s+t)<\ell$。题中 $\ell=5,s+t=1,v=1$，前四个指数为 $1,3,4,6$。前三次均非零，第四次首次为零。即使特征为 $2$，$1+2x$ 仍是单位，结论不变。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**练习 22.1 解答。** 展开合并得到
+$$
+\begin{aligned}
+d_1(a|b|c)&=(ab|c)-(a|bc),\\
+d_2(a|b|c|d)&=(ab|c|d)-(a|bc|d)+(a|b|cd).
+\end{aligned}
+$$
+先加前端的 $1$ 再作 $d_2$，所得为 $(a|b|c)-(1|ab|c)+(1|a|bc)$；另一项 $s_0d_1$ 恰为 $(1|ab|c)-(1|a|bc)$。相加是原元素。对 $k[t]$，先左乘 $t$ 再作用 $s_0$ 于 $(1|1)$，得到 $(1|t|1)$；交换这两个操作得到 $(t|1|1)$。它们在三个多项式因子的张量积内是两个不同的单项式，所以 $s_0$ 一般不左 $A$-线性。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**练习 22.2 解答。** 代数交换，零次就是 $A$，在任意特征下基为 $1,x$，一次无内导子需要商掉。导子由 $D(x)=a+bx$ 决定，关系 $x^2=0$ 要求 $2xD(x)=2ax=0$。反过来，从 $k[X]$ 到 $A$ 用 $D(f)=f'(x)(a+bx)$ 定义相对于求商映射的导子。若 $2ax=0$，则对任意多项式 $h$ 有 $D(X^2h)=2x h(x)(a+bx)+x^2D(h)=0$，故它下降到商。特征不为 $2$ 时 $a=0$，一次基是 $x\mapsto x$；特征为 $2$ 时 $a,b$ 任意，一次基为两个导子 $x\mapsto1$ 及 $x\mapsto x$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**练习 22.3 解答。** 乘积映射把 $e$ 送到 $\sum_i E_{ii}=1$。对 $a=E_{uv}$，左式只在 $i=v$ 项保留 $E_{u1}\otimes E_{1v}^{\mathrm{op}}$；右式先在反代数相乘，第二因子实际是 $E_{1i}E_{uv}$，只在 $i=u$ 项保留同一张量。由线性性得到所述恒等式。取 $\sigma(a)=(a\otimes1)e$；显然与左作用相容，而
+$$
+(1\otimes b^{\mathrm{op}})\sigma(a)
+=(a\otimes1)(1\otimes b^{\mathrm{op}})e
+=(ab\otimes1)e
+=\sigma(ab),
+$$
+故也与右作用相容。$\mu\sigma(a)=a$，因此 $A$ 是自由 $A^e$-模 $A^e$ 的直和因子，是投射模。任何系数 $M$ 的正次 Ext 随即为零。零次取 $M=A$ 时是中心：与所有 $E_{ii}$ 交换迫使矩阵对角，再与 $E_{ij}$ 交换迫使各个对角项相等，故为 $k\cdot I_r$（$r=1$ 时已经如此）。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**练习 22.4 解答。** 若基三元组中某一项是 $1$，代入 (22.2) 时要么 $b$ 的输入含 $1$，要么有两项同值反号；逐个看第一个、第二个和第三个位置的 $1$，抵消项分别是头两项、中间两项、末两项。剩下 $(x,x,x)$ 上，两个合并项因 $x^2=0$ 为零，外端给 $x\cdot1-1\cdot x=0$。故 $b$ 为循环。若 $c$ 为任何一次上链，写 $c(x)=c_0+c_1x$，则 $(\delta c)(x,x)=xc(x)+c(x)x=2c_0x$，没有常数项，不可能等于 $b(x,x)=1$。特征为 $2$ 时，上一题的导子 $D(1)=0$、$D(x)=1$ 存在。由杯积公式，$D\smile D$ 在 $(x,x)$ 上为 $1$，含单位的位置为零，所以正等于 $b$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**练习 22.5 解答。** Leibniz 公式逐次给
+$$
+D(u^3v^2)=3u^2v^2D(u)+2u^3vD(v)=3u^2v^4+2u^4v.
+$$
+一般在单项式 $u^i v^j$ 上同样先对两块分别求导，所以两个生成元的取值已唯一确定所有多项式上的值。反向，算子 $v^2\,\partial/\partial u+u\,\partial/\partial v$ 是两个导子的 $A$-线性组合，因 $A$ 交换仍满足 Leibniz 法则，且正给指定值。任意另两种取值也可用它们替代这两个系数，故没有约束。特征为 $2$ 时上式的第二项消失，但 $D(v)=u\ne0$，导子仍非零。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**练习 23.1 解答。** $\Phi_2(e_u\wedge e_v)=(1|u|v|1)-(1|v|u|1)$。其微分展开为
+$$
+ (u|v|1)-(1|uv|1)+(1|u|v)
+ -(v|u|1)+(1|vu|1)-(1|v|u).
+$$
+两项中间合并因 $uv=vu$ 相消。记 $u_L$、$u_R$ 为 $S$ 中分别从左、右因子来的 $u$，$v_L$、$v_R$ 同理。剩余四项是
+$$
+(u_L-u_R)(1|v|1)-(v_L-v_R)(1|u|1)
+=\Phi_1\partial(e_u\wedge e_v).
+$$
+例如 $(1|v|u)$ 是 $u_R$ 作用于 $(1|v|1)$，不是 $u_L$。在目标双模 $A$ 里两种作用才取为同一个乘法。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**练习 23.2 解答。** 按 $x,y,z$ 顺序，导子取值排成两行 $(x,0,y)$ 与 $(0,1,z)$。分别在列对 $(x,y)$、$(x,z)$、$(y,z)$ 上取二阶子式，得到 $x,xz,-y$，故所求类是
+$$
+x\,\partial_x\wedge\partial_y+xz\,\partial_x\wedge\partial_z-y\,\partial_y\wedge\partial_z.
+$$
+反向交换两行，所有系数取负。在特征为 $2$ 时取负等于原值，所以这两个一次类的乘积顺序不再影响所得类；其一次平方仍为零，因为相同的两行给零行列式，而不是因为符号的原因。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**练习 23.3 解答。** $f(x+t)$ 的一次项系数是 $D(f)$，这直接从二项式定理得到。计算 $f(x+t)g(x+t)$ 的二次项系数给
+$$
+H(fg)=fH(g)+D(f)D(g)+H(f)g .
+$$
+代 $c=-H$ 进一次微分便得 $(\delta c)(f,g)=D(f)D(g)=(D\smile D)(f,g)$。只取多项式的系数和乘积，没有除以 $2$；故特征为 $2$ 时完全相同，此时 $-H=H$。而 $(D\smile D)(x,x)=1$，确实不是零上链。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**练习 23.4 解答。** 这次 $\ell_u=u_L-u_R$ 在 $M$ 上作用为 $-1$，$\ell_v=v_L-v_R$ 作用为零。用 $e_u,e_v$ 的顺序给一次项取坐标，再用 $e_u\wedge e_v$ 给二次项取坐标，上链复形为
+$$
+k\xrightarrow{\,m\mapsto(-m,0)\,}k^2
+ \xrightarrow{\,(a,b)\mapsto-b\,}k.
+$$
+首箭头单射、末箭头满射，中间的核恰是首箭头的像；大于二次项也全为零。所以所有次数的 Hochschild 上同调都为零。对于 $M=A$，左右都作用为通常乘法，两个坐标差全为零，故得到的是零微分而不是上面的正合复形。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**练习 23.5 解答。** 预复合 $\Phi_2$ 将 $F$ 送到在基 $e_u\wedge e_v$ 上值为 $h=F(u,v)-F(v,u)$ 的 Koszul 上链；短复形微分为零，而且这个预复合在上同调上是同构，因此 $h$ 唯一决定类。上链
+$$
+(g_1,g_2)\longmapsto h\,(\partial_u g_1)(\partial_v g_2)
+$$
+是中心系数乘两个导子的杯积，故为循环；它在 $(u,v)$ 和 $(v,u)$ 的取值差正是 $h$，所以代表同一类。对称循环的 $h=0$，必为边界。反之，仅知对称不保证闭合：记 $f_0(g)=(\partial_u g)(0,0)$，对称上链 $F_0(g_1,g_2)=f_0(g_1)f_0(g_2)\cdot1$ 满足 $(\delta F_0)(v,u,u)=v$，因为其余三项均为零。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**练习 24.1 解答。** 公式 (24.1) 给 $b(1[x|y])=x[y]-1[xy]+y[x]$ 和 $b(1[y|x])=y[x]-1[yx]+x[y]$，两式因 $xy=yx$ 相等，故其差为循环。两条链分别送到 $\tfrac12dx\wedge dy$ 与 $\tfrac12dy\wedge dx$。取差，由外积的交替性得 $dx\wedge dy$，正是两变量所给的二次形式基向量。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**练习 24.2 解答。** $B(y[x])=1[y|x]-1[x|y]$。施加 $J_2$ 得 $\tfrac12dy\wedge dx-\tfrac12dx\wedge dy=dy\wedge dx$，而 $d_{\mathrm{dR}}(y\,dx)=dy\wedge dx$。若不除以阶乘，两项反而都贡献一整份 $dy\wedge dx$，总值是外微分的两倍。归一消去的是循环轮换对系数的重复计数，不是把两个不同的形式强行视为相同。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**练习 24.3 解答。** 由第二十三章的对角线 Koszul 比较，和对角线代数作张量后，二次 Koszul 复形的微分为零，基向量 $e_x\wedge e_y$ 生成一个自由秩一的二次群；其在正规化 bar 中的像正是 $1[x|y]-1[y|x]$。比较是在分解层的同伦等价，故不受特征二影响，这个同调类非零。可是未归一的形式映射给 $dx\wedge dy-dy\wedge dx=2\,dx\wedge dy=0$。外积的交替性仍在，不过这里的标量 $2$ 成了零，因此不能用该映射替代坐标分解。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**练习 24.4 解答。** 定理 24.2 把诱导的 $B$ 识别为 $d_{\mathrm{dR}}:A\to A\,dx$，故 $x^{-1}$ 送到 $-x^{-2}dx$。对任意 Laurent 多项式，可逐项求导；输出中 $x^{-1}$ 的系数只能由 $x^0$ 那一项产生，但常数的导数是零。所以 $x^{-1}dx$ 不在像中，即使形式 $x^{-1}dx$ 本身在一维代数上一定是闭的。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**练习 24.5 解答。** 在二次没有轮换负号，$N_2(a,b,c)=(a,b,c)+(c,a,b)+(b,c,a)$。去掉末合并面的 $b'_2$ 给
+$$
+(ab,c)-(a,bc)+(ca,b)-(c,ab)+(bc,a)-(b,ca).
+$$
+另一边先取 $b_2(a,b,c)=(ab,c)-(a,bc)+(ca,b)$；$N_1=1+t_1$，且 $t_1(d,e)=-(e,d)$。因此再添这三项各自的「交换并反号」，得到 $-(c,ab)+(bc,a)-(b,ca)$。完全一致，没有将 $ca$ 误作 $ac$。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**练习 25.1 解答。** 对 $A=k$，有 $\bar A=0$，故正规化链只有 $C_0=k$，且 $b,B$ 都为零。$CC^-$ 的第 $n$ 次有且仅有在 $n=-2j$、$j\ge0$ 时出现基向量 $1u^j$，故同调正是每个非正偶次数的一份 $k$，其余为零。局部化后可以取任意整数 $j$，所以 $HP_n(k)=k\,u^{-n/2}$ 若 $n$ 是偶数，并在奇数次数为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**练习 25.2 解答。** $\alpha=d_{\mathrm{dR}}(xy)$ 闭，$\omega$ 是二变量中的二形式，外微分也为零；两者作为形式都非零。定理 25.2 的第零层没有边界，所以各为非零负循环类。乘 $u$ 后，
+$$
+u\alpha=D(xy),\qquad
+u\omega=D\bigl((x^4y^2/4)\,dy\bigr).
+$$
+第二式中对 $y$ 求导的项再次外积 $dy$ 时消失，剩余对 $x$ 的导数恰是 $x^3y^2 dx\wedge dy$。原像均在 $u^0$ 层，边界到了 $u^1$ 层；这不意味着原先的两个第零层类已为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**练习 25.3 解答。** 有 $\theta=3\,dx/x+d_{\mathrm{dR}}(-x^{-1}+x^3/3)$，所以在混合复形模型里
+$$
+u\theta=3u\,dx/x+D(-x^{-1}+x^3/3).
+$$
+这在 $HC^-_{-1}$ 保留 $3u[dx/x]$，非零；后项显示无留数部分如何成为边界。局部化后，第零层的 $\theta$ 对应 $HP_1$ 的 de Rham 类 $3[dx/x]$，仍非零。具有非零留数的形式并未被局部化杀掉，只有恰当形式的相应部分被杀掉。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**练习 25.4 解答。** $D(eu^j)=fu^{j+1}$，而 $D(fu^j)=0$。在完成复形的 $j\ge0$ 中，全部 $e$ 层都不是循环，每个正幂 $fu^j$ 都有原像 $eu^{j-1}$，故只剩 $f$ 对应的一份 $HC^-_1(M)=k$，其余次数为零。局部化以后 $u^{-1}e$ 成为合法原像，且 $D(u^{-1}e)=f$，此时连第零层的 $f$ 也成为边界，周期同调全零。虽然 $b=0$，$uB$ 仍然配对并消去了原有的两种基方向。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**练习 25.5 解答。** $d_{\mathrm{dR}}(x^m)=m x^{m-1}dx$；不同的指数给不同的输出项。它在 $p\mid m$ 时为零，其余 $m$ 是单位。所以 $H^0=\ker d_{\mathrm{dR}}=k[x^p]$。在目标中，幂次 $j$ 的 $x^jdx$ 可由 $x^{j+1}$ 积分得到，除非 $p\mid j+1$。因此 $H^1$ 的 $k$-基为 $\{x^{pr-1}dx:r\ge1\}$，也可写作 $k[x^p]\,x^{p-1}dx$。Euler 收缩公式本身没有失效，但当总权重是 $p$ 的倍数时，不能除以该权重。第二十四章的混合比较还用了 $1/n!$；当前未给出正特征下替代它的混合复形比较，因此不能由这些 de Rham 群直接套用定理 25.2。这个限制不妨碍刚才的 de Rham 复形计算。
+
+</div>
+
+## 第二十六章
+
+[返回章末习题](26_tensor_algebra_hochschild_and_cyclic_words.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 四个切口为 $c_0=1\otimes xyx$、$c_1=x\otimes yx$、$c_2=xy\otimes x$、$c_3=xyx\otimes1$。标记第一个 $x$、中间 $y$、最后一个 $x$ 的边界依次为 $c_1-c_0,c_2-c_1,c_3-c_2$。把三条边界各取系数 $1$ 相加即得 $c_3-c_0$；可逐次看最后一个非零切口证明这些系数是唯一的。乘法箭头 $\mu$ 将所有切口都送到 $xyx$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 四个词按旋转分成 $\{xx\},\{xy,yx\},\{yy\}$。零次余核有基 $[xx],[xy],[yy]$，其中 $[yx]=[xy]$。一次核（用右字母接成词识别链）有基 $xx,xy+yx,yy$。三个轨道的支撑互不相交，每个轨道上的余核和不变量都恰是一维，故两者维数都为三。一次中混合轨道的向量并不是随便选其中一个词。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 旋转 $j$ 位在 $m$ 个位置上分解成 $\gcd(m,j)$ 个循环；词若保持不动，同一循环内各位置字母须相同，故该旋转固定 $d^{\gcd(m,j)}$ 个词。将「某旋转固定某词」的成对数据按词的轨道分组：长度 $\ell$ 的轨道有 $\ell$ 个词，每词被 $m/\ell$ 个旋转固定，合计恰为 $m$。所以总数除以 $m$ 就是轨道数。$d=2,m=4$ 时四项固定数分别为 $16,2,4,2$，得 $(16+2+4+2)/4=6$。这不是在 $k$ 中除以 $4$，对特征二也仍是六个轨道。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 三处标记给出 $xyy\otimes x,\ yyx\otimes x,\ yxx\otimes y$；接上被标记字母得到 $xyyx+yyxx+yxxy$。其各项的末位移到首位后，分别得到 $xxyy$、$xyyx$、$yyxx$。相减留下 $yxxy-xxyy$。原正规化链边界为 $y\cdot xxy-xxy\cdot y$，也正是这个交换子。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 在基 $(xy,yx)$ 下，$1-\rho$ 的矩阵为 $\left(\begin{smallmatrix}1&-1\\-1&1\end{smallmatrix}\right)$，在特征二四个系数都是 $1$。它的核和像在这一例都由 $xy+yx$ 张成；核中这个非零向量定义一个非零一次类，因为没有次数二的链。作为零次链，它同时在像内，故给出的零次类是零；也可用 $[yx]=[xy]$ 写成 $2[xy]=0$。
+
+</div>
+
+## 第二十七章
+
+[返回章末习题](27_cyclic_norm_and_word_periodicity.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 四项为 $xyxy,yxyx,xyxy,yxyx$，所以 $B'(xyxy)=2(xyxy+yxyx)$。轨道长 $\ell=2$、重复数 $s=2$。特征零时 $s$ 非零，$HP_0$ 从该轨道得零；特征二时 $s=0$，得一维，由零次轨道余核中的 $[xyxy]$ 表示。两种情形的 $HC^-_1$ 都有一维，由 $xyxy+yxyx$ 代表，因为次数 $1$ 不收到负幂上的边界。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 在基 $(xy,yx)$ 下，$b=1-\rho$、$B'=1+\rho$；在特征二二者都是 $\left(\begin{smallmatrix}1&1\\1&1\end{smallmatrix}\right)$。对每个矩阵，核与像都是 $k(xy+yx)$，故在周期复形的每个次数都有入射像等于出射核。这一轨道的 $\ell=2$ 在域内为零，但 $m/\ell=2/2=1$ 是整数重复次数，取到 $k$ 中不为零；周期同调因此没有留下任何类。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 两个轨道的 $\ell$ 都是 $1$，且 $b=0$。在 $x^3$ 上，$s=3$ 在域中为零，所以 $B'=0$：负循环在所有 $n\le1$ 次非零，周期循环在所有整数次非零，都是一维。对应偶次 $n=-2j$ 用 $u^j x^3$ 在原零次的拷贝，奇次 $n=1-2j$ 用其一次拷贝；负循环限 $j\ge0$，周期循环允许任意整数 $j$。在 $x^4$ 上，$4=1$ 在域中，$B'$ 是同构，故周期同调全为零；负循环只留下 $u^0$ 的一次拷贝 $x^4$，总次数为 $1$。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 令 $E=k[O]$。在普通循环商里，总次数 $0,1$ 分别是 $u^0E_0,u^0E_1$，次数 $-1$ 为零，因为只有 $uE_1$ 会到那里，已被模掉。由次数 $1$ 到 $0$ 的箭头为 $b$，故 $HC_0(O)=E/\operatorname{im}b\cong k$，对应任一单词的余核类。周期复形没有模掉次数 $-1$ 的 $uE_1$；若 $s\ne0$，从次数 $0$ 的出射 $uB'$ 在模掉 $\operatorname{im}b$ 后非零，$\ker B'=\operatorname{im}b$，故没有周期零次类。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 可取代表与大小 $xxxx:1,\ xxxy:4,\ xxyy:4,\ xyxy:2,\ xyyy:4,\ yyyy:1$。这些轨道不同：含一个 $y$ 与含三个 $y$ 分开，两个 $y$ 又可相邻或交替；大小之和 $1+4+4+2+4+1=16$ 确认已覆盖。重复次数为 $4,1,1,2,1,4$，在特征二中恰有三个轨道的重复次数为零，所以任意 $HP_n$ 在长度四为三维。$HC^-_1$ 保留每个轨道的一次和，$HC_0$ 保留每个轨道的一个零次余核类，故二者在长度四都为六维。
+
+</div>
+
+## 第二十八章
+
+[返回章末习题](28_chevalley_eilenberg_resolution_and_pbw_filtration.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 六项为
+$$
+ax\otimes y\wedge z-ay\otimes x\wedge z+az\otimes x\wedge y
+-a\otimes[x,y]\wedge z+a\otimes[x,z]\wedge y-a\otimes[y,z]\wedge x .
+$$
+用平凡右系数张量后，第一行系数中的 $x,y,z$ 经增广全为零。剩下的二次微分用 $d(u\wedge v)=-[u,v]$，结果为 $[[x,y],z]-[[x,z],y]+[[y,z],x]$；由反对称性和 Jacobi 恒等式等于零。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** 微分作用给 $XY-YX=0$。这条闭链的多项式次数为一，外积次数也为一，总度 $m=2$。$h(X\otimes f)=1\otimes e\wedge f$，$h(Y\otimes e)=1\otimes f\wedge e=-1\otimes e\wedge f$。所以 $h/m$ 给 $1\otimes e\wedge f$，再微分就是原链。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 微分为 $x\otimes y-y\otimes x-1\otimes z$。前两项各有一个 PBW 因子和一个外积因子，总度二；第三项只有一个外积因子，总度一。输入的 PBW 次数是零，输出前两项的 PBW 次数却是一，且二者在第一次外积的不同基方向不能相消。因此只用 PBW 次数不保持过滤；加上外积次数以后才两项同层、一项降层。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** 令 $U(F):U(\mathfrak g)\to U(\mathfrak h)$ 为诱导代数映射；次数 $q$ 取 $a\otimes x_1\wedge\cdots\wedge x_q\mapsto U(F)(a)\otimes F(x_1)\wedge\cdots\wedge F(x_q)$。它保持乘法项，因为 $U(F)(a x_i)=U(F)(a)F(x_i)$；也保持括号项，因为 $F([x_i,x_j])=[F(x_i),F(x_j)]$。两边增广都在李代数生成元上为零，故与增广相容。若将目标视作沿 $U(F)$ 限制得到的左 $U(\mathfrak g)$-模，这个映射是模线性的；不用假定 $F$ 可逆。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 用平凡右 $U(\mathfrak g)$-模 $k$ 张量后，所有包络代数的左系数都经增广评价，故乘 $x_i$ 的项消失。一阶链群为 $\mathfrak g$，到零次的微分为零；从二次来的微分为 $x\wedge y\mapsto-[x,y]$，像恰为全部括号的线性张成 $[\mathfrak g,\mathfrak g]$。因此第一 Tor 为 $\mathfrak g/[\mathfrak g,\mathfrak g]$，即令每个括号成为零后的商李代数的底层向量空间。
+
+</div>
+
+## 第二十九章
+
+[返回章末习题](29_lie_algebra_cohomology_products_and_coefficients.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** 由给定括号，$\bigwedge^2\mathfrak{sl}_2\to\mathfrak{sl}_2$ 的括号映射将三个基外积送到 $2e,-2f,h$，是同构。平凡系数的 $d^1$ 是它的负对偶，所以也是同构。微分的复合为零，故从二次到三次的微分在 $d^1$ 的整个像上为零，因此自身为零。$d^0=0$，且 $C^3$ 一维、没有更高的项，于是 $H^q$ 在 $q=0,1,2,3$ 的维数依次为 $1,0,0,1$，之后全零。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 公式 (29.1) 没有括号项，作用项正是 $\lambda\wedge(-)$。取 $v\in\mathfrak g$ 使 $\lambda(v)=1$，按 $v$ 缩并满足 $\iota_v(\lambda\wedge\omega)+\lambda\wedge\iota_v\omega=\omega$，所以 $\iota_v$ 是收缩同伦，每个闭链都为边界。若 $\lambda=0$，则微分为零，所有外幂原样保留；此时不能取 $\lambda(v)=1$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 一次类的每个两两乘积为零：两个平方各自为零，而 $[a][b]=[a\wedge b]=0$。故由一次类生成的代数没有正的二次部分，不能生成非零的 $H^2$。按行取 $[a],[b]$，按列取 $[a\wedge c],[b\wedge c]$，用三次生成元 $[a\wedge b\wedge c]$ 识别值域为 $k$，得到矩阵 $\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$；对角项因重复因子为零，非对角项由外积换序的符号确定。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** 将系数固定为基标量，微分为 $d_0+\lambda a\wedge(-)$，其中 $d_0$ 是平凡系数的微分。于是 $1\mapsto\lambda a$；$a\mapsto0,\ b\mapsto\lambda a\wedge b,\ c\mapsto-a\wedge b+\lambda a\wedge c$；二次的 $a\wedge b,a\wedge c$ 均送到零，而 $b\wedge c\mapsto\lambda a\wedge b\wedge c$。由于 $\lambda\ne0$，三个微分的秩为 $1,2,1$。一次微分的核是 $k a$，正是第一张图的像；二次微分的核由 $a\wedge b,a\wedge c$ 张成，正是一次微分的像；末张图满，第一张图单射，故所有上同调均为零。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 一个平凡系数闭链 $\omega$ 在商模中乘 $\overline m_1$，可提升为 $\omega\otimes m_1$。公式 (29.1) 对它给 $(d_0\omega)\otimes m_1+(a\wedge\omega)\otimes m_0$，前项为零，故连接映射为左乘 $[a]$。在一次，$[a]$ 的像为零，$[b]$ 的像 $[a\wedge b]$ 也因 $dc=-a\wedge b$ 为零。从二次到三次，$[a\wedge c]$ 的像为零，而 $[b\wedge c]$ 的像为非零的 $[a\wedge b\wedge c]$，因此后一个连接映射满且秩一。
+
+</div>

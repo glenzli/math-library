@@ -64,6 +64,66 @@
       "title": "第十章　Groves 规则、枢轴支付与位置分配"
     },
     {
+      "id": "majority-cycles-and-single-peaked-preferences",
+      "file": "11_majority_cycles_and_single_peaked_preferences.md",
+      "title": "第十一章　两两胜出能排成一列吗：多数循环与单峰偏好"
+    },
+    {
+      "id": "arrow-independence-and-decisive-coalitions",
+      "file": "12_arrow_independence_and_decisive_coalitions.md",
+      "title": "第十二章　每对方案各自比较，最后由谁决定：Arrow 定理"
+    },
+    {
+      "id": "backward-induction-and-subgame-perfection",
+      "file": "13_backward_induction_and_subgame_perfection.md",
+      "title": "第十三章　轮到最后一个人时，先前的承诺还算不算数"
+    },
+    {
+      "id": "discounted-repeated-games-and-finite-punishment",
+      "file": "14_discounted_repeated_games_and_finite_punishment.md",
+      "title": "第十四章　知道以后还会见面，合作何时撑得住"
+    },
+    {
+      "id": "bayesian-games-and-interim-best-responses",
+      "file": "15_bayesian_games_and_interim_best_responses.md",
+      "title": "第十五章　看见自己的类型之后，怎样判断偏离"
+    },
+    {
+      "id": "signaling-games-and-off-path-beliefs",
+      "file": "16_signaling_games_and_off_path_beliefs.md",
+      "title": "第十六章　看见一条消息之后，接收者为什么相信"
+    },
+    {
+      "id": "blackwell-vector-payoff-approachability",
+      "file": "17_blackwell_vector_payoff_approachability.md",
+      "title": "第十七章　每轮收到一个向量，怎样让长期平均进入指定区域"
+    },
+    {
+      "id": "swap-regret-and-learning-correlated-equilibria",
+      "file": "18_swap_regret_and_learning_correlated_equilibria.md",
+      "title": "第十八章　如果看到自己的动作再改选，长期还能捞到便宜吗"
+    },
+    {
+      "id": "rosenthal-potential-and-affine-pure-equilibrium-cost",
+      "file": "19_rosenthal_potential_and_affine_pure_equilibrium_cost.md",
+      "title": "第十九章　个人改道会停下来，但总成本还能差到多少"
+    },
+    {
+      "id": "coarse-correlation-and-no-regret-congestion-cost",
+      "file": "20_coarse_correlation_and_no_regret_congestion_cost.md",
+      "title": "第二十章　没有一轮恰好均衡，为什么平均成本仍可能受控"
+    },
+    {
+      "id": "replicator-dynamics-and-symmetric-potentials",
+      "file": "21_replicator_dynamics_and_symmetric_potentials.md",
+      "title": "第二十一章　哪种策略此刻更有利，整个人群就会走向哪个状态吗"
+    },
+    {
+      "id": "zero-sum-replicator-averages-and-cycles",
+      "file": "22_zero_sum_replicator_averages_and_cycles.md",
+      "title": "第二十二章　时均策略逼近零和均衡，眼前状态却仍可能转圈"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -79,6 +79,46 @@
       "title": "第十三章　零截面、局部指标与 Poincaré–Hopf 定理"
     },
     {
+      "id": "whitney-projection-and-weak-embeddings",
+      "file": "14_whitney_projection_and_weak_embeddings.md",
+      "title": "第十四章　把紧流形嵌入欧氏空间：坐标拼接与逐次投影"
+    },
+    {
+      "id": "generic-euclidean-maps-and-stable-embeddings",
+      "file": "15_generic_euclidean_maps_and_stable_embeddings.md",
+      "title": "第十五章　给任意映射一点扰动：一般位置与嵌入的稳定性"
+    },
+    {
+      "id": "lefschetz-fixed-point-trace-and-diagonal",
+      "file": "16_lefschetz_fixed_point_trace_and_diagonal.md",
+      "title": "第十六章　不用解不动点方程，怎样从上同调读出定点的符号和"
+    },
+    {
+      "id": "lefschetz-iterates-and-affine-torus-periods",
+      "file": "17_lefschetz_iterates_and_affine_torus_periods.md",
+      "title": "第十七章　迭代后会回到原处，不等于第一次就在这一轮回来"
+    },
+    {
+      "id": "proper-submersions-and-horizontal-lifting",
+      "file": "18_proper_submersions_and_horizontal_lifting.md",
+      "title": "第十八章　每一点看起来像投影，何时整根纤维也能一起搬过去"
+    },
+    {
+      "id": "circle-monodromy-and-mapping-torus",
+      "file": "19_circle_monodromy_and_mapping_torus.md",
+      "title": "第十九章　沿底圆走一圈，哪一种拧法才会真的改变纤维丛"
+    },
+    {
+      "id": "taylor-jets-and-rank-strata",
+      "title": "第二十章　把导数也画进坐标里，坏映射还占多少维",
+      "file": "20_taylor_jets_and_rank_strata.md"
+    },
+    {
+      "id": "generic-morse-families-and-critical-point-births",
+      "title": "第二十一章　把高度函数逐渐改形，临界点怎样成对出现或消失",
+      "file": "21_generic_morse_families_and_critical_point_births.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -69,6 +69,36 @@
       "title": "第十一章　正则开集和极大世界，怎样算出布尔化"
     },
     {
+      "id": "prime-filter-representation-of-heyting-algebras",
+      "file": "12_prime_filter_representation_of_heyting_algebras.md",
+      "title": "第十二章　怎样用所有素滤子表示一个 Heyting 代数"
+    },
+    {
+      "id": "esakia-spaces-and-lifting-morphisms",
+      "file": "13_esakia_spaces_and_lifting_morphisms.md",
+      "title": "第十三章　给世界加上拓扑，再让映射保住未来"
+    },
+    {
+      "id": "harrop-assumptions-and-relative-disjunction-property",
+      "file": "14_harrop_assumptions_and_relative_disjunction_property.md",
+      "title": "第十四章　有假设时还能选择析取的一支吗"
+    },
+    {
+      "id": "kreisel-putnam-admissibility-and-frame-criterion",
+      "file": "15_kreisel_putnam_admissibility_and_frame_criterion.md",
+      "title": "第十五章　规则可以采纳，为什么不能直接写成蕴涵"
+    },
+    {
+      "id": "jankov-diagrams-and-principal-heyting-quotients",
+      "file": "16_jankov_diagrams_and_principal_heyting_quotients.md",
+      "title": "第十六章　怎样用一张运算表写出一个反模型"
+    },
+    {
+      "id": "jankov-forbidden-frames-and-splitting-logics",
+      "file": "17_jankov_forbidden_frames_and_splitting_logics.md",
+      "title": "第十七章　禁止一个有限框架，为什么会把逻辑分成两边"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

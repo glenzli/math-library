@@ -18,6 +18,14 @@
 10. [从一刀分图到扩散谱隙](10_normalized_spectral_gap_and_cheeger_bounds.md)
 11. [游走何时不再记得起点，样本何时还记得彼此](11_variation_mixing_and_autocorrelation.md)
 12. [把边界当作出口，离开之前会经过哪些点](12_killed_walk_green_and_hitting_times.md)
+13. [只接触边界端子，能把内部网络换成什么](13_boundary_response_and_kron_reduction.md)
+14. [只在端子上记一次，怎么换回原来的时间](14_trace_chain_and_excursion_times.md)
+15. [图热流的熵耗散与对数 Sobolev 常数](15_finite_graph_entropy_dissipation_and_log_sobolev.md)
+16. [Gross 超收缩与乘积张量化](16_graph_hypercontractivity_and_log_sobolev_tensorization.md)
+17. [非可逆游走与时间块奇异值收缩](17_nonreversible_chains_and_singular_value_contraction.md)
+18. [反对称环流与平稳渐近方差](18_skew_drift_and_stationary_asymptotic_variance.md)
+19. [超立方体上的混合突降及高斯剖面](19_hypercube_diffusion_cutoff_and_gaussian_profile.md)
+20. [异质乘积扩散：总偏置决定何时能分辨](20_heterogeneous_product_chains_and_likelihood_profiles.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -28,3 +36,9 @@
 第七、八章把加权生成树、有效电阻和图热核连成一条线。第九章由交叉电压判定生成树的边相关；第十章证明归一化扩散的谱隙与最窄割之间的上下界。
 
 第十一章把归一化谱隙化为总变差混合与平稳读数平均的方差界；第十二章用吸收 Green 核解释访问次数、首次出界时间与 Dirichlet 谱控制。
+
+第十三章用 Schur 补保留边界通量和两端电阻；第十四章解释相应的游走迹链，并从单段占据恢复真实的击中时间与平稳访问比例。
+
+第十五章给出有限可逆图热流的熵耗散及两点锐常数；第十六章证明对数 Sobolev 与 Gross 超收缩等价，并计算乘积游走的最佳常数。
+
+第十七章用乘法可逆化检验非可逆链的时间块收缩；第十八章比较相同对称耗散下的反对称环流与平稳渐近方差。

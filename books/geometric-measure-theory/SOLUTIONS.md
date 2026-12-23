@@ -876,3 +876,614 @@ $$
 **练习 13.5 题解。** 圆有旋转对称性，结果不依赖角度。当 $|t|<r$，截线各交两个圆两点，共四点；当 $r<|t|<R$，只交外圆两点；$|t|>R$ 时为空。$|t|=r$ 给三点，$|t|=R$ 给一个点，四个例外截线对内积分无贡献。因此内积分为 $4(2r)+2(2R-2r)=4(R+r)$。再对角度积分并乘 $1/2$ 得 $2\pi(R+r)$。若只量投影集，永远看到外圆给的区间 $[-R,R]$，而看不到重叠范围内是四个点而不是两个点，因此会漏掉内圆贡献 $2\pi r$。
 
 </div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**1.** 对允许的标量测试函数 $\phi$，积分为 $\int_a^b\phi'(x)\,dx=\phi(b)-\phi(a)\le2$。取两个支撑不交的光滑小鼓包，在 $b$ 处为 $1$、在 $a$ 处为 $-1$，相加后绝对值仍不超过一，且达到差值二。给区间加入端点不改变指示函数的几乎处处值，所以周长仍为二。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**2.** 测试积分是
+$$
+2(\phi(1)-\phi(0))+\phi(3)-\phi(1)
+=-2\phi(0)+\phi(1)+\phi(3).
+$$
+绝对值至多四，并可用三个支撑不交的鼓包取 $\phi(0)=-1,\phi(1)=\phi(3)=1$ 达到。故变差为四；分别相加则为 $2\cdot2+1\cdot2=6$。共享端点 $1$ 不是两次独立跳跃：左右从二变为一，只跳了一个单位。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**3.** 原方形内删去的有理点集与保留集都处处稠密，所以 $E$ 的内部为空，而闭包是闭单位方形，拓扑边界就是整个闭方形。按几乎处处等价类，它与开方形相同，因此周长为四。这个拓扑边界不是 $C^2$ 超曲面，甚至含有开方形，故不满足命题 14.2 的假设；不能把其 $\mathcal H^1$ 当成周长。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**4.** 在 $\Omega$ 中紧支撑的测试场在 $x=0$ 附近为零，左边不能贡献。右边长一，上下两边各长二，所以 $P(E;\Omega)\le5$。在这三边各取略去端点的闭子段，子段都位于 $\Omega$ 内；在互不相交的小管中取模长不超过一、在各子段等于外法向的光滑场，相加即可逼近五。全空间下左边也可用相同构造，故 $P(E)=6$。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**5.** 两区间的重叠长度是 $\max(L-|h|,0)$，所以对称差长度、也就是平移差的 $L^1$ 范数，是 $2\min(|h|,L)$。特别地，$|h|\le L$ 时定理 14.3 的界恰取等。磨光后
+$$
+u_\epsilon'(x)=\rho_\epsilon(x)-\rho_\epsilon(x-L).
+$$
+两项支撑半径至多 $\epsilon$，当 $2\epsilon<L$ 时不相交；每项积分均为一且非负，所以绝对值的积分为二。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**1.** $0<t<1$ 时超水平集是半径 $1-t$ 的开圆盘，周长 $2\pi(1-t)$；$t\ge1$ 时为空。积分得 $\operatorname{Var}(u)=\int_0^12\pi(1-t)\,dt=\pi$。在单位圆盘去掉圆心后，梯度模长为一，盘外为零；圆心和圆周都为零测集，所以这个梯度模长的积分也是 $\pi$。计算变差本身用的是定理 15.1，不需要把 $u$ 假装成 $C^2$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**2.** 在小盘内取值三，小盘外到大盘之间取值一，盘外为零。$0<t<1$ 时为 $B_R$，$1\le t<3$ 时为 $B_r$，$t\ge3$ 时为空。故变差 $2\pi R+4\pi r$。小盘边界只承受从三到一的两级跳跃，而不是从三直接降到零。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**3.** 阈值在 $(0,1)$ 时得到三个格组成的 L 形，周长 $4\cdot3-2\cdot2=8$；在 $(1,2)$ 时是共边的两个格，周长 $6$；在 $(2,3)$ 时是单格，周长 $4$。因此周长积分为 $18$。直接分边时，内部四条边贡献 $|3-1|+|2-0|+|3-2|+|1-0|=6$，外边贡献 $2(3+1+2+0)=12$，同得 $18$。两种算法一致是因为相邻值 $a,b$ 只有在阈值落在二者之间才使该边成为一侧取入、一侧未取入的边界，阈值区间长度恰为 $|a-b|$；单独的格点不计边长。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**4.** 对任意该区间内的阈值，对称差不超过 $0.02/(1/4)=0.08$；区间长 $1/2$，可在其中选一个阈值使周长不超过 $2\operatorname{Var}(u)$。仅有 $L^1$ 误差小不给周长界。例如在实线上取目标 $E=\varnothing$，令 $u$ 是 $N$ 条互相分离、总长 $0.02$ 的区间的指示函数。任意这些阈值都得到同一批区间，周长是 $2N$，能任意大。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**5.** 四个端点的半径 $\epsilon$ 邻域两两不交，邻域外磨光值仍与原指示函数相同。每个端点邻域只看到一个阶跃：从零到一时是磨光核的单调累积分布，从一到零时是其补。函数即使在阈值处有平台，严格超水平集也只在平台一端产生一次跳变；在另一端未发生从入集到出集的变化。因而新集合仍由两段区间组成，周长为四，且每个新端点距原端点至多 $\epsilon$，所以对称差长度至多 $4\epsilon$。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 只有 $[0,\ell)$ 与非零部分正测度相交。积分为 $\ell/4$，除以格长后 $A_\ell u$ 在该格上恒为 $1/4$，其余处为零。因此
+$$
+\|u-A_\ell u\|_1
+=\tfrac34\cdot\tfrac{\ell}{4}
++\tfrac14\cdot\tfrac{3\ell}{4}=\tfrac{3\ell}{8}.
+$$
+两个端点各产生大小为一的跳跃，故 $\operatorname{Var}(u)=2$，(16.1) 给出的上界是 $4\ell$。虽然这里常数不紧，误差确实正比于 $\ell$；当指示函数也随 $\ell$ 选取时，不能指望对整个变差有界函数族得到统一的 $o(\ell)$ 估计。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 两段区间的长度各为一，且四个端点总是互相分离。因此 $|E_j|=2$，四个单位跳跃给 $P(E_j)=4$。任意固定紧集最终碰不到 $(3j,3j+1)$，在该紧集上只剩 $(0,1)$ 的指示函数，故局部收敛到它，但极限体积是一。确切地说，对 $j\ne k$，移动的两段区间不交，共有的一段抵消，故
+$$
+\|\mathbf1_{E_j}-\mathbf1_{E_k}\|_1=|(3j,3j+1)|+|(3k,3k+1)|=2.
+$$
+于是全局不但不收敛，也不存在 Cauchy 子列。只知道每个固定区域的积分收敛，不能控制各个区域外的质量。如果用这种方式处理定体积极小序列，极限会因少了体积而失去可行性。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 第 $j$ 层恰有 $2^{j-1}$ 段分离的取一小区间，各有一上跳、一下跳，故 $\operatorname{Var}(u_j)=2^j$。若 $k>j$，每个第 $j$ 层小区间由 $2^{k-j}$ 个第 $k$ 层小区间组成；这是偶数，细层正好一半为零，一半为一。粗层在整个小区间上恒为零或一，所以不论粗层取什么值，粗细两层都恰在该区间一半长度上不同。对 $[0,1)$ 求和即得 $L^1$ 距离 $1/2$。范数恒为 $1/2$，支撑固定于 $[0,1]$，尾部一致小；缺少的是变差的共同上界。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 记第 $j$ 个分支为 $I_j$。在 $\Omega$ 上测试时，任意 $\phi\in C_c^1(\Omega)$ 限制在 $I_j$，靠近其两端均为零，故 $\int_\Omega u_j\phi'=|I_j|^{-1}\int_{I_j}\phi'=0$，由定义 $\operatorname{Var}_\Omega(u_j)=0$。每个紧子集 $C\subset\Omega$ 都在距 $0$ 正距离处；而 $I_j$ 向 $0\notin\Omega$ 聚集，所以 $u_j$ 最终在 $C$ 上恒为零。这是局部 $L^1$ 收敛到零，正合推论 16.4。但范数等于一，且任意两项支撑不交，距离等于二，因此没有全局收敛子列。若把每项向全实线延拓为零，分支两端会产生两个大小为 $|I_j|^{-1}$ 的跳跃，得到的全空间变差不再有共同上界。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 候选 $(0,m)$ 在 $K$ 中，体积为 $m$，周长为二。反过来，对任一体积 $m$ 的有限周长候选 $E$ 磨光 $u_\epsilon=\rho_\epsilon*\mathbf1_E$。它紧支撑、介于零和一之间，且在 $L^1$ 中趋于 $\mathbf1_E$。若沿某列磨光尺度有 $\max u_\epsilon\le1-\delta$，则在 $E$ 上的 $L^1$ 误差至少为 $\delta m$，矛盾。因此 $\max u_\epsilon\to1$。在一个最大点两侧各选一个支撑外的点，由微积分基本定理，从零升到最大值再回零的总变差至少是两倍最大值。故
+$$
+P(E)\ge\int_{\mathbb R}|u_\epsilon'|\,dx\ge2\max u_\epsilon\longrightarrow2.
+$$
+无限周长者也不可能改进这个值，所以最小值为二。$m=L$ 时同样允许取整个 $K$；这是全空间周长，仍计两个容器端点。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 两种情形下 $E,F$ 均各有一上跳、一下跳，即 $P(E)+P(F)=4$，交集均为空。相邻时，去掉一个单点不改变 $L^1$ 指示函数，故 $E\cup F$ 等同于 $(0,2)$。在 $1$ 的两侧均为一，分开计算时在此产生的一降一升相互抵消；只剩 $0,2$ 的两个跳跃，并的周长是二，(17.2) 严格。相离时，两个成分之间留了正长度的零区间，$0,1,2,3$ 仍各是一个单位跳跃，所以并的周长为四，(17.2) 取等。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 记两个容器为 $K_1,K_2$，令 $E_i=E\cap K_i$。任意测试场积分可拆成两份，故 $P(E)\le P(E_1)+P(E_2)$。反向取分别等于一于 $\overline{K_i}$ 邻域的 $C_c^1$ 截断 $\zeta_i$，要求 $0\le\zeta_i\le1$ 且支撑互不相交，这是由两个闭区间之间的正距离保证的。任给两份测试场 $\phi_i$（模长至多一），$\zeta_1\phi_1+\zeta_2\phi_2$ 仍是全空间允许的测试场。它在 $E_i$ 上的导数与 $\phi_i'$ 相同，故其在 $E$ 上的积分等于两份测试积分之和。各自取上确界，得到反向不等式；若某个分量周长无穷，这也证明整体周长无穷。体积同样相加，两侧可以独立最小化。
+
+短区间长一，阈值是二；长区间长二，阈值是一。按例 17.5，$\lambda<1$ 时仅空集；$\lambda=1$ 时空集或只取 $K_2$；$1<\lambda<2$ 时只取 $K_2$；$\lambda=2$ 时必取 $K_2$，$K_1$ 可取可不取；$\lambda>2$ 时须取整个 $K$。这些都是模零测意义下的完整列表。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 用 $E\cup F$ 作为 $f$ 问题的候选、$E\cap F$ 作为 $g$ 问题的候选。二者可行，所以近似极小性给
+$$
+\mathcal E_f(E\cup F)+\mathcal E_g(E\cap F)
+\ge \mathcal E_f(E)+\mathcal E_g(F)-\eta_f-\eta_g.
+$$
+另一方面，次模性让同一左端不超过 $\mathcal E_f(E)+\mathcal E_g(F)-\int_{F\setminus E}(g-f)$。把两个不等式合在一起，利用成本差至少为 $\delta$，得到
+$$
+|F\setminus E|\le\frac{\eta_f+\eta_g}{\delta}.
+$$
+这个定量结论衡量的是高成本集合跑到低成本集合外的部分，不是整个对称差。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 两个基准候选的能量是 $\mathcal E_t(K)=2+3t$ 和 $\mathcal E_t(A)=4+2t$。为排除别的候选，只考虑有限周长的 $E$，若 $G=(1,2)\setminus E$ 有正测度，磨光 $u_\epsilon=\rho_\epsilon*\mathbf1_E$。当 $\epsilon<1/2$，在 $1/2$ 与 $5/2$ 处值均是一，在 $-1$ 与 $4$ 处值均为零。因为 $u_\epsilon\to\mathbf1_E$ 在 $L^1$ 中，$\int_G u_\epsilon\to0$；可在 $G$ 内取 $p_\epsilon$，使 $u_\epsilon(p_\epsilon)\le 2|G|^{-1}\int_G u_\epsilon\to0$（平均为零时取一个零值点）。按实线顺序经过这五点，光滑函数的总变差至少为 $4-2u_\epsilon(p_\epsilon)$，而磨光不增变差，所以 $P(E)\ge4$。
+
+因此没填满的候选能量至少 $4+2t$；当 $t>0$，要等于这个下界，体积必为二，因覆盖 $A$，只能是 $A$。填满的候选等于 $K$（模零测），成本 $2+3t$。比较两值可知：$0\le t<2$ 时仅 $K$，$t=2$ 时 $A,K$ 恰好并列，$t>2$ 时仅 $A$。$t=0$ 时未填满者的体积不必等于二，但其周长仍严格高于 $K$，不造成新解。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 取 $E=(0,1)$、$F=(2,3)$。两者体积一、周长二，由练习 16.5 均为极小集合。然而并的体积是二，交的体积是零，两个交换候选都不满足体积一。命题 17.3 需要在可行族内作比较，不能仅凭 (17.2) 把结论移过来。包含全部极小集合的候选必须至少包含这两个区间的并，其体积至少二；被全部极小集合包含的候选必须包含于两者的交，其体积是零。因此这两个意义上的最大、最小极小者都不存在。若只说某个极小者不能被另一个真包含，那是较弱的性质：同体积集合相包含时，在模零测意义下本来就相等。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 令 $\gamma(t)=a+t(b-a)$。对任意光滑紧支集零形式 $\eta$，
+$$
+(\partial T)(\eta)=\int_0^1 d\eta_{\gamma(t)}(\dot\gamma(t))\,dt
+=\eta(b)-\eta(a),
+$$
+所以 $\partial T=[b]-[a]$。单位余质量的一形式在 $\dot\gamma$ 上的绝对值至多 $|b-a|$，故 $\mathbf M(T)\le|b-a|$。令 $\xi$ 是沿 $(b-a)/|b-a|$ 的常单位余向量，并乘一个介于零和一、在线段附近为一的紧支集截断。该测试形式的读数为 $|b-a|$，实现上界。反向参数化将 $T$ 换成 $-T$，边界变号，质量因取绝对值不变。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** $DF_\lambda=\lambda\,\mathrm{id}$，质量推前估计先给 $\mathbf M(F_{\lambda\#}T)\le\lambda^k\mathbf M(T)$。在 $F_{\lambda\#}T$ 上再用逆映射 $F_{1/\lambda}$，得 $\mathbf M(T)\le\lambda^{-k}\mathbf M(F_{\lambda\#}T)$，拼起来就是等号。当 $\lambda=0$，拉回所有正次数形式都为零，所以 $k\ge1$ 时推前为零。若 $k=0$，拉回测试函数变成常值 $\eta(0)$，故 $F_{0\#}T=T(1)[0]$；质量只在这一点集中，系数是原流的总读数。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 令圆周参数为 $\theta$ 增大，锥扫掠写成 $H(t,\theta)=(tR\cos\theta,tR\sin\theta)$。按 $(t,\theta)$ 的次序，Jacobian 为 $tR^2\ge0$。因此对 $\omega=f(x,y)\,dx\wedge dy$，
+$$
+C_0(T)(\omega)=\int_0^1\int_0^{2\pi}
+f(tR\cos\theta,tR\sin\theta)tR^2\,d\theta\,dt
+=\int_{B(0,R)}\omega.
+$$
+在 $t=0$ 的退化对积分没有贡献。余质量不超过一时，被积系数绝对值至多一，给质量上界 $\pi R^2$；测试 $dx\wedge dy$ 乘在圆盘邻域等于一的紧支集截断，给同样的下界。原圆周质量是 $2\pi R$（可沿圆截取单位切向余形式，使其测试值等于弧长），所以 $\frac R2\mathbf M(T)=\pi R^2$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 对每个 $p_j$，扫描把它沿直线从 $p$ 运到 $p_j$；故 $C_p(T)=\sum_jc_j[p,p_j]$，其中端点重合时该段流为零。由线段边界计算，
+$$
+\partial C_p(T)=\sum_jc_j([p_j]-[p])=T-\left(\sum_jc_j\right)[p].
+$$
+若系数和为零，此锥就是紧支集填充。反过来若 $\partial S=T$ 且 $S$ 紧支，取一个在 $\operatorname{supp}S$ 邻域等于一的紧支集函数 $\chi$，则 $T(1)=T(\chi)=S(d\chi)=0$，因为 $d\chi$ 在支集附近为零。因此点质量总和为零是充要条件。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 用 $x(s)=a+s(b-a)$ 参数化线段，扫描映射是 $p+t(a-p)+ts(b-a)$。按时间 $t$ 在前的取向，面积向量为 $t(a-p)\wedge(b-a)=t(a-p)\wedge(b-p)$，所以锥是有向三角形 $[p,a,b]$。其质量是 $\frac12|(a-p)\wedge(b-p)|$：测试余质量给面积上界，而与这个平面正向一致的常单位二形式乘紧支截断给等号。边界为
+$$
+[a,b]-[p,b]+[p,a].
+$$
+的确，$H_{0\#}T=0$，而 $P_H(\partial T)=P_H([b]-[a])=[p,b]-[p,a]$，由（18.1）须将这一项从 $[a,b]$ 中减掉。它记录了两个端点也跟着走动，正是三角形另外两条边的来源。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 用 $R=[x],S=0$ 得上界 $1$。取一个在 $x$ 附近等于一、介于零与一的光滑紧支集函数，再把它的过渡区域按大尺度放宽，就可令梯度上确界不超过一。代入（19.2）得下界 $1$。齐次性与（19.3）给
+$$
+\mathcal F(c([x]-[y]))=|c|\min(|x-y|,2).
+$$
+另一方面，对于 $x\ne y$，取两个不同小邻域的测试函数分别给 $x,y$ 值 $1,-1$，且整体绝对值不超过一；这样质量为 $2|c|$，同样由两个点质量的和给上界。故固定 $c\ne0$ 而不同的 $y$ 趋近 $x$ 时，平坦范数趋零，质量仍保持 $2|c|$。允许把相近的两个点之间用一条短线段填掉，是二者的根本不同。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 任意分解 $T=R+\partial S$ 都有 $\partial T=\partial R$。所以对低一次数的流 $\partial T$，可以选残项为零、填充物为 $R$，得到 $\mathcal F(\partial T)\le\mathbf M(R)\le\mathbf M(R)+\mathbf M(S)$。取所有分解的下确界即得结论，零维边界为零则直接成立。若次数为环境维数 $d$，环境中没有非零的 $(d+1)$-流，故（19.1）中 $S$ 只能为零、$R$ 只能为 $T$，因此两个范数相等。这个等式取决于环境，不只取决于原流住在哪条曲线上。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 将任一分解推前，得到 $F_\#T=F_\#R+\partial(F_\#S)$。两个推前的质量由第十八章分别估计为 $L^k\mathbf M(R)$ 与 $L^{k+1}\mathbf M(S)$，所以成本至多为右侧两权的最大值乘原来的分解成本。取下确界得式。
+填充物可以跑到 $T$ 的支集之外。具体地，在直线上取 $T=[1/2]-[0]$，则 $\mathcal F(T)=1/2$。找一个光滑函数 $F$，在 $0$ 附近恒为 $0$、在 $1/2$ 附近恒为 $2$，只在中间过渡。它在两个支点上的导数都为零，却把推前的平坦距离变为 $2$。因此不能仅用两支点附近的微分上界；连接或填充这两个点的区域才决定推前填充物的成本。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 在 $\mathbb R$ 中，一维是顶次数，故 $\mathcal F=\mathbf M$。$\tau_{a\#}T-T$ 的系数是 $\mathbf 1_{[a,a+\ell]}-\mathbf 1_{[0,\ell]}$，共有的区间因方向相同、相减而消失。剩余两块各有长度 $\min\{|a|,\ell\}$，符号相反，故总质量为 $2\min\{|a|,\ell\}$。要由测试形式实现质量的下界，可在这两块除去任意短的端点邻域，分别令测试一形式的系数为正一和负一，并平滑截断，取极限即可。在平面中，环境仍容许二维的填充流；即便原来的线都在一条直线上，也不能只凭顶次数论证判定平坦范数等于质量。对本题的两段若仍共线，可以用到该直线的正交投影以及反向的直线嵌入；二者都为 $1$-Lipschitz，习题 19.3 给两方向的不等式，最终数值依旧相等，但理由已经不同。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** $T_h=0+\partial R_h$ 是一个可用分解，故 $\mathcal F(T_h)\le\mathbf M(R_h)=h$，后一个等号由平面面积上界与测试 $dx\wedge dy$ 的紧支截断得到。另一方面，$T_h$ 由两条长 $1$ 的水平边和两条长 $h$ 的竖边组成，故质量至多 $2+2h$。避开四个角，对每条边的主体取互不相交的细邻域，填入沿该边取向的单位一形式乘紧支截断；各项支集不交，合成形式的余质量仍不超过一。令被避开的角邻段长度趋零，测试读数可趋于 $2+2h$，所以质量恰为 $2+2h\to2$。式（19.2）只控制固定测试形式的读数，或同时约束测试形式及其外微分的上界；追踪越来越近的反向边所用来测质量的形式，其导数不能维持这种统一约束。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 两者总质量都为 $2$；在各自的支撑内标准化后，累计质量分别为 $x$ 和 $(y-2)/2$。因此 $x(u)=u$、$y(u)=2+2u$，而 $z(u)=2t+(1+t)u$ 的像是 $(2t,1+3t)$。正密度的一切点对也恰好给出这个区间，且右边的值恒为 $2^{1-t}$，故最小 $h$ 是该区间的指示函数乘 $2^{1-t}$。它的积分是 $2^{1-t}(1+t)$。由 $(1-t)\cdot1+t\cdot2\ge 1^{1-t}2^t$，积分至少为 $2$，且对于所给非端点权重严格大于 $2$。这个严格性只来自速度不同，无须存在漏掉的像区间。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 一半质量在每个 $f$ 的正区间内，所以 $0<u<1/2$ 时 $x=2u$，$1/2<u<1$ 时 $x=2u+1$。对 $g$，全程 $y=2u$。中点的像分别是 $(0,1)$、$(3/2,5/2)$，长度合计 $2$。全部点对的中点却是 $(0,3/2)\cup(1,5/2)=(0,5/2)$。因此在两支已配对的像之间还多出长 $1/2$ 的区域，除端点细节外就是 $(1,3/2)$；它来自没有按同一个累计质量配对的点。配对像上的导数计算取等，而在积分中忽略了这段正密度，所以最终不等式是严格的。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 两块分别得到 $(0,2)\times(0,2)$、$(3,5)\times(0,2)$。两块面积各为 $4$，横向投影仍隔着长 $1$ 的开缝，故总面积为 $8$。右端平方等于 $(\sqrt 2+1)^2=3+2\sqrt2<8$，所以（20.3）严格。原来的横向投影之间相距 $2$，加上 $B$ 的投影只让每个右端向右多走 $1$；「相加会把缝都填上」并不是严格性的必要条件。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 加权和还是一个轴向开矩形，边长分别为 $(1-t)2+t=2-t$、$(1-t)+2t=1+t$，故面积为 $(2-t)(1+t)=2+t(1-t)$。原来两矩形面积都为 $2$，所以（20.4）对面积给出的下界只是 $2$，而 $0<t<1$ 时严格大于该值。等体积消掉了归一化时的缩放差异，但不能消掉两个坐标方向各自的长宽差异。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 由凸性，$a x+b y=(a+b)(\frac{a}{a+b}x+\frac{b}{a+b}y)\in(a+b)K$；反向包含只需令 $x=y$。于是 $A+B=p+q+(a+b)K$，由体积的齐次性，左端是 $(a+b)|K|^{1/d}$，正等于右端。若 $K=(0,1)\cup(4,5)$，则 $K+K=(0,2)\cup(4,6)\cup(8,10)$，三个区间互不交，总长度 $6$，而右端为 $2+2=4$。中间区间来自跨分支的相加，不能落在 $2K=(0,2)\cup(8,10)$ 内；正是凸性曾确保的那一步变了。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 除了原矩形，四边各向外长一个宽为 $\rho$ 的条带，四个角还各加一个半径 $\rho$ 的四分之一圆。这些部分除边界外无重叠，所以
+$$
+|E+B_\rho|=ab+2(a+b)\rho+\pi\rho^2.
+$$
+由第十四章的盒子计算，$P(E)=2(a+b)$，与外壳一阶系数相同。固定 $A=ab$ 时，$a+b\ge2\sqrt A$，于是矩形中最小周长为 $4\sqrt A$，正方形达到。圆盘周长为 $2\sqrt{\pi A}$，二者之比为 $2/\sqrt\pi>1$。边角弧线只贡献二阶项，不能把角再算一次周长。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 闭包正分离，使并集的光滑边界是各球面的不交并，因此周长为 $C_d\sum_j V_j^\alpha$，其中 $\alpha=(d-1)/d$。同体积的球周长为 $C_d(\sum_j V_j)^\alpha$。写 $\theta_j=V_j/\sum_k V_k$。若 $N>1$，每个 $\theta_j$ 介于零与一，且 $\theta_j^\alpha>\theta_j$，因此并集严格较长。各球等大时，周长比为 $N^{1-\alpha}=N^{1/d}$；$N=1$ 时比为一。这也表明把同一个球分成许多远隔的小球并不能减少表面积。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 当 $0<t<1$，超水平集为 $B_{R(1-t)}$；其余正阈值给空集。故余面积公式给 $\operatorname{Var}(u)=\int_0^1 2\pi R(1-t)\,dt=\pi R$。用极坐标求
+$$
+\|u\|_2^2=2\pi\int_0^R (1-s/R)^2s\,ds
+=2\pi R^2(1/2-2/3+1/4)=\pi R^2/6 .
+$$
+题中（21.3）的右边是 $\pi R/(2\sqrt\pi)=R\sqrt\pi/2$，大于左边 $R\sqrt{\pi/6}$。每一非空层都是圆盘，故各层等周都等号，（21.4）也是等号；严格差距在把所有不同半径的层合成 $L^2$ 范数的一步。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** $u$ 在内圆盘上等于 $2$，在环带上等于 $1$，故 $\|u\|_2^2=4\pi r^2+\pi(R^2-r^2)=\pi(R^2+3r^2)$。$0<t<1$ 时超水平集是 $B_R$，$1<t<2$ 时是 $B_r$，$t>2$ 时为空；单独两个高度不影响积分。因此 $\operatorname{Var}(u)=2\pi(R+r)$，而层面积平方根的积分为 $\sqrt\pi(R+r)$。这一积分正等于变差除以 $C_2$，但其平方比 $\|u\|_2^2$ 大 $2\pi r(R-r)>0$。等周等号可以同时在两层成立；不同支撑上的指示函数并不成比例，合并后不会保持范数等号。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 对 $0<t<1$，超水平集半径为 $R+\epsilon(1-t)$，故
+$$
+\operatorname{Var}(u_\epsilon)
+=\int_0^1 d\,\omega_d(R+\epsilon(1-t))^{d-1}\,dt
+=\omega_d\,\frac{(R+\epsilon)^d-R^d}{\epsilon}
+\ \longrightarrow\ d\omega_d R^{d-1}.
+$$
+同时 $u_\epsilon$ 与 $\mathbf1_{B_R}$ 的差在 $L^p$ 下的 $p$ 次方至多为薄壳体积 $\omega_d((R+\epsilon)^d-R^d)$，故 $L^p$ 范数趋于 $\omega_d^{1/p}R^{d-1}$。相除便是 $C_d^{-1}$。直接分区时，跨半径 $R$ 与 $R+\epsilon$ 的内外迹相等，分区积分的相反法向边界项抵消；无跳跃项，梯度只在开环带上非零且模长为 $1/\epsilon$。其积分也正是薄壳体积除以 $\epsilon$。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**练习 22.1 解答。** 半径变为 $R+t$，体积 $\frac{4\pi}{3}(R+t)^3$ 的导数为 $4\pi R^2$，面积 $4\pi(R+t)^2$ 的导数为 $8\pi R$。在 (22.1) 中 $f=1$，所以体积导数确为面积；$B(v)=v/R$ 对切平面的两个方向各给 $1/R$，故 $H=2/R$，面积导数为 $(2/R)4\pi R^2=8\pi R$。外推时面积增大，说明本书的 $H$ 不是取负号的，也不是只取两条曲率的平均。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**练习 22.2 解答。** 记 $\omega_d$ 为单位球体积。小 $|t|$ 时两半径仍正且两球仍分离，总体积为 $\omega_d(R_1^d-t+R_2^d+t)$，恰为常数。设 $\alpha=(d-1)/d$，周长等于
+$$
+d\omega_d\big((R_1^d-t)^\alpha+(R_2^d+t)^\alpha\big).
+$$
+在零点求导得 $(d-1)\omega_d(-R_1^{-1}+R_2^{-1})<0$。用第一变分也可核对：第一球的体积导数为 $-\omega_d$、第二球的为 $+\omega_d$，曲率分别为 $(d-1)/R_i$，相乘相加仍得同式。因此给曲率较大的小球移走体积会降低周长。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**练习 22.3 解答。** $\nabla\log\rho=-2cx$。球心为 $a$ 时，在边界点 $x=a+R\nu$ 有
+$$
+H+\partial_\nu\log\rho=(d-1)/R-2cR-2c\,a\cdot\nu .
+$$
+若 $a=0$，读数为同一常数，由带权驻点判据可知确为驻点。若 $a\ne0$，法向遍历单位球面，$a\cdot\nu$ 取到 $|a|$ 与 $-|a|$，因 $c>0$ 而不是常数，故不驻定。不能只看欧氏平均曲率；它对所有同半径球确实相同，但权函数中心打破了平移不变性。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**练习 22.4 解答。** 由于 $\overline E$ 紧，可在邻域选截断等于一，取 $X$ 为截断乘坐标场。小时间的流在 $E$ 上是 $x\mapsto e^t x$，体积和面积分别乘 $e^{dt}$ 与 $e^{(d-1)t}$，其导数为 $dV(E),(d-1)P(E)$。代入 (22.1) 得到两条积分式。若 $H$ 是同一常数 $H_0$，第二式左端用第一式改写为 $H_0dV(E)$，所以 $H_0=(d-1)P(E)/(dV(E))$。在球上使用 $P(E)=dV(E)/R$ 则回到 $(d-1)/R$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**练习 22.5 解答。** 设共同半径为 $R$，固定两个分离的中心，取半径 $(R^d+t)^{1/d}$、$(R^d-t)^{1/d}$。小 $|t|$ 时仍分离，总体积恒为 $2\omega_dR^d$。周长为
+$$
+d\omega_d\big((R^d+t)^\alpha+(R^d-t)^\alpha\big),\qquad
+\alpha=(d-1)/d.
+$$
+它是偶函数，所以零点的一阶导数为零；$s\mapsto s^\alpha$ 在正轴严格凹，故 $t\ne0$ 时括号严格小于 $2(R^d)^\alpha$，周长下降。定理 22.1 判定的是一阶驻点；两球都有同一个 $H=(d-1)/R$，正符合判据，下降来自二阶效应。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**练习 23.1 解答。** 记 $\sigma_{d-1}=d\omega_d$。显式公式给
+$$
+P''(0)=\sigma_{d-1}(d-1)(d-2)R^{d-3}f^2,\qquad
+V''(0)=d\omega_d(d-1)R^{d-2}f^2.
+$$
+在 (23.3) 中 $g=0$、$\nabla_\Sigma f=0$，且 $H=(d-1)/R$、$|B|^2=(d-1)/R^2$，于是 $H^2-|B|^2=(d-1)(d-2)/R^2$。乘球面积正得第一式，体积也是同样核对。若 $f\ne0$，则 $V'(0)=fP(E)\ne0$，不满足 (23.4) 的均值条件；用其约束二次型代替此处实际的面积二阶导数没有依据。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**练习 23.2 解答。** 写 $p=R\nu$，则图点 $(R+h_t)\nu$ 满足 $|(R+h_t)\nu-ta|=R$。取接近 $R$ 的正根，
+$$
+R+h_t=t(a\cdot\nu)+\sqrt{R^2-t^2\big(|a|^2-(a\cdot\nu)^2\big)}.
+$$
+故 $f=a\cdot\nu$、$g=(f^2-|a|^2)/R$。对球均匀面积，$\int_\Sigma f^2\,dA=|a|^2P(E)/d$，因为不同坐标的混合矩由反射为零、各坐标平方均值相同且和为一。代入得到
+$$
+V''(0)=\frac{1}{R}\int_\Sigma (d f^2-|a|^2)\,dA=0 .
+$$
+$f$ 属一次球谐，所以 (23.6) 的相应系数为零，$Q_\Sigma(f)=0$。也可直接用 $\nabla_\Sigma f=(a-f\nu)/R$ 作同一个积分核对。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**练习 23.3 解答。** 多项式 $p_1^2-p_2^2$ 的 Laplace 值为 $2-2=0$，次数二，因此球面限制只有二次模式，确在 (23.7) 取等。令 $\nu=p/R$，记 $A$ 为 $\nu_1^4$ 的归一化面积均值、$B$ 为 $\nu_1^2\nu_2^2$ 的均值。将第一坐标沿两坐标平面旋转为 $(\nu_1+\nu_2)/\sqrt 2$，奇交项由于反射消失，得 $A=(2A+6B)/4$，即 $A=3B$。又由 $(\sum_i\nu_i^2)^2=1$ 得 $dA+d(d-1)B=1$，故 $B=1/(d(d+2))$。$f^2$ 的平均为 $2A-2B=4B$，所以
+$$
+Q_\Sigma(f)=\frac{4(d+1)}{d(d+2)R^2}\,P(E).
+$$
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**练习 23.4 解答。** 沿高度 $tf+c(t)$ 的一阶速度为 $f+c'(0)$。体积一阶导数为零，而 $\int f=0$，故 $c'(0)=0$。二阶高度为 $g=c''(0)$，由 (23.3) 的第二式得
+$$
+c''(0)=-\frac{H}{P(E)}\int_\Sigma f^2\,dA,\qquad H=(d-1)/R .
+$$
+未修正的路径有 $g=0$，体积误差的一阶系数零，二阶导数为 $H\int f^2>0$，故误差以 $\tfrac12 Ht^2\int f^2+o(t^2)$ 开始。保持体积需要一个负的二阶常量修正；一阶合格并不会自动完成它。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**练习 23.5 解答。** 圆上 $dA=R\,d\theta$，切向梯度平方是 $(f'(\theta))^2/R^2$，故
+$$
+Q_\Sigma(f)=R^{-1}\int_0^{2\pi}\big((f')^2-f^2\big)\,d\theta .
+$$
+三种 Fourier 方向彼此正交，导数也不在彼此间产生交叉积分。$\cos\theta,\sin\theta$ 的导数平方积分等于原平方积分，两个平移系数不贡献。第三频 $\int(\partial_\theta(c\cos3\theta))^2=9\pi c^2$，原平方积分为 $\pi c^2$，故结果为 $8\pi c^2/R$。没有零次常量项；否则它不满足所需的均值条件。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-sol01" data-mb-for="ch24-ex01">
+
+**解。** 对 $v\in T_\theta S$，切导数是 $r v+(dr)(v)\theta$。两项垂直，故在球面的正交标架中 Gram 矩阵为 $r^2 I+\nabla_Sr\otimes\nabla_Sr$。它在梯度方向上的特征值为 $r^2+|\nabla_Sr|^2$，在其正交补上的特征值为 $r^2$，所以面积倍率为 $r^{d-1}\sqrt{1+|\nabla_Sr|^2/r^2}$。若梯度为零，各方向都给 $r^2$，公式仍成立。体积是沿每条射线把 $t^{d-1}$ 从零积到 $r(\theta)$，质心分子则积分 $t^d\theta$；这两项是在射线内积分，不比较相邻两个边界点，所以不需要高度梯度。
+
+</div>
+
+<div data-mb-solution="ch24-sol02" data-mb-for="ch24-ex02">
+
+**解。** 定义 $F(t,c)=|S|^{-1}\int_S(1+tf+c)^d\,d\sigma-1$，则 $F(0,0)=0$，且 $\partial_c F(0,0)=d>0$。隐函数定理给出唯一的小解 $c(t)$，并保持径向半径为正。第一次求导于零点得到 $0=d\bigl(|S|^{-1}\int_S f+c'(0)\bigr)$，所以 $c'(0)=0$；再求一次，
+$$
+0=d c''(0)+d(d-1)|S|^{-1}\int_S f^2\,d\sigma .
+$$
+因此 $c''(0)=-(d-1)|S|^{-1}\int_S f^2\,d\sigma<0$。常数补偿从二阶才出现，这正是径向高度的均值不能一律设零的原因。
+
+</div>
+
+<div data-mb-solution="ch24-sol03" data-mb-for="ch24-ex03">
+
+**解。** 一次模式由 $\theta_1,\ldots,\theta_d$ 张成。坐标反射使不同指标的横积积分为零，坐标置换及 $\sum_i\theta_i^2=1$ 给 $\|\theta_i\|_2^2=|S|/d$。所以
+$$
+u_1(\theta)=\frac d{|S|}\left(\int_S u(\eta)\eta\,d\sigma(\eta)\right)\cdot\theta .
+$$
+零质心给向量括号的模至多 $C_dL$，从而 $\|u_1\|_2\le C_dL$。一次球谐的特征值为 $d-1$，由分部积分有 $\|\nabla_S u_1\|_2^2=(d-1)\|u_1\|_2^2$，故 $\|u_1\|_{H^1}=\sqrt d\,\|u_1\|_2\le C_d' L$。这个界比仅用原函数的 $L^2$ 范数多了一个小量。
+
+</div>
+
+<div data-mb-solution="ch24-sol04" data-mb-for="ch24-ex04">
+
+**解。** 在归一化球面概率测度下，正的半径函数 $r=1+u$ 的均值等于一。$d\ge2$ 时函数 $s\mapsto s^d$ 在正半轴严格凸；因 $u$ 连续且非常值，严格 Jensen 不等式给 $|S|^{-1}\int_S r^d\,d\sigma>1$。故 $|E_u|=d^{-1}\int_S r^d\,d\sigma>|S|/d=|B|$。同体积禁止的是 $r^d$ 的平均量变化，而不是只禁止 $r$ 的平均量变化。
+
+</div>
+
+<div data-mb-solution="ch24-sol05" data-mb-for="ch24-ex05">
+
+**解。** 由面积公式，$(1/2)\int_0^{2\pi} r_t^2\,d\theta=\pi a_t^2(1+t^2/2)$，故 $a_t=(1+t^2/2)^{-1/2}$。于是 $u_t=t\cos2\theta-t^2/4+O(t^3)$，余项在 $C^1$ 下成立。利用 $\int\cos^22\theta=\int\sin^22\theta=\pi$，得到 $L=\pi t^2+O(|t|^3)$、$G=4\pi t^2+O(|t|^3)$。命题 24.1 因此给 $P(E_{u_t})-2\pi=(3\pi/2)t^2+O(|t|^3)$。对称差是 $\frac12\int |r_t^2-1|\,d\theta$，而 $r_t^2-1=2t\cos2\theta+O(t^2)$ 一致成立，故其首项为 $|t|\int_0^{2\pi}|\cos 2\theta|\,d\theta=4|t|$，余项 $O(t^2)$。半径在 $\theta\mapsto\theta+\pi$ 下不变，区域中心对称，质心为零。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-sol01" data-mb-for="ch25-ex01">
+
+**解。** 从原点沿 $\theta$ 的正射线与球边界相交时，有 $|r\theta-te|^2=1$，即 $r^2-2t(e\cdot\theta)r+t^2-1=0$。因为 $|t|<1$，两个根异号，正根为
+$$
+r(\theta)=t(e\cdot\theta)+\sqrt{1-t^2+t^2(e\cdot\theta)^2}.
+$$
+当 $t\to0$ 时，$r=1+t(e\cdot\theta)+O(t^2)$，首项是一次球谐，正是平移模式。球的质心为 $te$，将坐标中心移到该点后，所有径向半径重新等于一，所以这个图没有真实的形变亏量。
+
+</div>
+
+<div data-mb-solution="ch25-sol02" data-mb-for="ch25-ex02">
+
+**解。** 令 $s=|a|>0$，把横向坐标取在 $a^\perp$。在同一横向位置 $y$（$|y|<1$）两球给出等长区间，长度皆为 $\ell(y)=2\sqrt{1-|y|^2}$，二者中心相距 $s$。差集长度之和为 $2\min(s,\ell(y))$，故所求商等于在横向单位球上积分 $2\min(1,\ell(y)/s)$。被积函数至多二，且在横向球内部逐点趋于二，支配收敛给 $2|B_1^{d-1}|$。虽然平移前后体积严格相同，流出的部分和流入的部分在对称差中都按正数计，不会互相抵消。
+
+</div>
+
+<div data-mb-solution="ch25-sol03" data-mb-for="ch25-ex03">
+
+**解。** 该区域中心对称，因此 $\frac13|E\triangle B|\le\inf_a|E\triangle B_1(a)|\le|E\triangle B|$。由上一章的计算，$|E\triangle B|=4|t|+O(t^2)$ 且 $|E|=\pi$，所以
+$$
+\frac{4}{3\pi}\le
+\liminf_{t\to0}\frac{\mathcal A(E)}{|t|}
+\le
+\limsup_{t\to0}\frac{\mathcal A(E)}{|t|}
+\le\frac4\pi .
+$$
+另一方面 $\delta(E)=(P(E)-2\pi)/(2\pi)=\frac34t^2+O(|t|^3)$。若希望亏量统一下界为正的常数乘 $\mathcal A^\gamma$、$0<\gamma<2$，沿本族 $\delta/\mathcal A^\gamma=O(|t|^{2-\gamma})\to0$，故不可能。
+
+</div>
+
+<div data-mb-solution="ch25-sol04" data-mb-for="ch25-ex04">
+
+**解。** 若 $m=0$ 无需讨论。否则取 $|u(\theta_0)|=m$，置 $s_0=\min(1,m/(2K))$。在球面距离 $s_0$ 内，$|u(\theta)-u(\theta_0)|\le K s_0\le m/2$，故 $|u|\ge m/2$。该球面帽面积至少为 $c_d's_0^{d-1}$，因为极坐标径向密度 $\sin^{d-2}s$ 在 $0\le s\le1$ 上与 $s^{d-2}$ 相差维数常数。积分平方得到 $\|u\|_2^2\ge c_d''m^2s_0^{d-1}$。而 $s_0^{d-1}\ge 2^{-(d-1)}\min\{1,(m/K)^{d-1}\}$，给所需界。若 $K=0$，球面连通使 $u$ 常值；同体积又给 $(1+u)^d=1$，半径正，故 $u=0$。
+
+</div>
+
+<div data-mb-solution="ch25-sol05" data-mb-for="ch25-ex05">
+
+**解。** 记 $R_r=(1-r^d)^{1/d}$，两球相距远、闭包不交。体积加和为 $|B|(R_r^d+r^d)=|B|$，则周长亏量为
+$$
+\delta(E_{r,L})=R_r^{d-1}+r^{d-1}-1\longrightarrow 0 .
+$$
+和原点为中心的单位球比较，第一片少了体积 $|B|r^d$，第二片完全在单位球之外，添了同一体积，所以 $\mathcal A(E_{r,L})\le2r^d$。但闭集的直径至少为 $L+R_r+r$，因为两片中分别可取 $-R_r e_1$ 与 $(L+r)e_1$。若某单位球的闭包与它的 Hausdorff 距离为 $h$，上述两点可各移至该球，误差不超过 $h$，故 $L+R_r+r\le2+2h$。因此任何中心都给 $h\ge(L+R_r+r-2)/2$，对大 $L$ 可任意大。这样体积差和周长亏量都小，并不阻止最远处有明显偏离。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**习题 26.1 解。** 微分作用后的切向基为 $e_i+t DX\,e_i$，故 Gram 矩阵的 $ij$ 元为
+$$
+ \delta_{ij}+t\big(\langle DX\,e_i,e_j\rangle+
+                    \langle e_i,DX\,e_j\rangle\big)+O(t^2).
+$$
+对 $\sqrt{\det}$ 在单位矩阵处微分，相当于取增量迹的一半，面积因子导数就是 $\sum_i\langle DX\,e_i,e_i\rangle$。这等于 $\operatorname{tr}(\pi_{T_xM}DX\pi_{T_xM})$，换任何正交基都不变；积分即得到位置测度的第一变分公式。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**习题 26.2 解。** 每个仿射平面上，切向散度对紧支撑场的积分为零。第一变分对测度线性，故两份相加后仍为零。每张过原点的平面在半径 $s$ 球内可贡献 $\omega_k s^k$ 乘自己的重数，因此总密度为 $m_1+m_2$。改变夹角而保留重数不影响这个公式，所以密度不能恢复夹角；角度只能从保留下来的平面方向或非径向位置测试中读出。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**习题 26.3 解。** 取 $X(x)=\eta(|x|)x$，其中 $\eta$ 在单位圆附近恒为一，在其余位置向外光滑截断并可令它在原点附近也恒为一。于是单位圆上 $DX=I$，对每条切线 $\operatorname{div}_S X=1$，故 $\delta V(X)=2\pi>0$。有限重量只是说明测试积分有意义，不强制这个切向散度积分为零，正如这条圆的径向伸缩能改变长度。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**习题 26.4 解。** 对任意测试场，三条射线的总第一变分为 $-X(0)\cdot[u_1+u_2+w_3u_3]$。由于 $u_1+u_2=(1,1)$，使括号为零须取 $w_3=\sqrt2$。半径 $s$ 球内的重量是 $(2+\sqrt2)s$，归一化的一维球长度是 $2s$，故原点密度为 $(2+\sqrt2)/2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**习题 26.5 解。** $B_s(0)$ 在平面中截出半径 $\sqrt{s^2-d_0^2}$ 的 $k$ 维球。因而对 $s>d_0$，
+$$
+ \frac{d}{ds}\big[s^{-k}\mu(B_s)\big]
+ =\frac{d}{ds}\big[\omega_k(1-d_0^2/s^2)^{k/2}\big]
+ =k\omega_k d_0^2 s^{-3}(1-d_0^2/s^2)^{k/2-1}.
+$$
+以平面内距最近点的距离 $q$ 作极径，则 $r^2=q^2+d_0^2$，且法向投影的平方为 $d_0^2$。右侧积分化为
+$$
+ k\omega_k\int_{\sqrt{a^2-d_0^2}}^{\sqrt{b^2-d_0^2}}
+       d_0^2 q^{k-1}(q^2+d_0^2)^{-(k+2)/2}\,dq .
+$$
+令 $s=\sqrt{q^2+d_0^2}$ 代回，得到对上一导数从 $a$ 到 $b$ 的积分，恰为 (26.1) 左端。若平面经过球心，法向投影处处为零，对应比例常数。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**习题 27.1 解。** 平移后取 $x_0=0$，令原图是 $(y,f(y))$，其中 $f(0)=0,Df(0)=0$。缩放以后在固定紧参数域上的图函数为 $f_r(z)=r^{-1}f(rz)$，有 $f_r\to0$、$D f_r(z)=Df(rz)\to0$ 一致成立。因而切平面方向趋于底平面，面积 Jacobian 趋一。任一紧支撑位置与方向测试中，参数 $z$ 只在一个固定有界集内出现；乘原重数后用支配收敛，便得到底平面 varifold 的积分。这个过程对所有 $r\downarrow0$ 都成立，不需要选取子列。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**习题 27.2 解。** 在 $\mathbb R^2$ 内，第一组取水平、垂直两轴；第二组取水平轴与斜线 $\operatorname{span}(1,1)$。每个配置都对所有放缩不变，因此其切 varifold 就是它自身。两组原点密度都是 $2$，但可用一个非负位置测试，支撑在垂直轴上远离原点的某一点的小邻域，且避开水平轴和斜线。第一组有正读数，第二组为零。故球内归一化重量没有记录整个切几何。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**习题 27.3 解。** 任一固定半径 $R$ 的球中，每张平面贡献最多 $\omega_kR^k$，而权重和为一，所以级数在紧集局部有限，切向散度积分也绝对可加，且每项都为零。任意小球都包含一个权重为正的截面，故原点在重量支撑。另一方面，只有 $2^{-j}<r$ 的平面才在 $B_r(0)$ 有贡献，故
+$$
+ 0\le\frac{\mu(B_r(0))}{\omega_k r^k}
+ \le\sum_{2^{-j}<r}2^{-j}\le 2r\qquad(0<r<1).
+$$
+密度于是为零，所有切 varifold 也由 (27.1) 具有零重量。支撑中的每一点都被附近的重量探测到，但这不保证按 $r^k$ 归一化以后还看得见。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**习题 27.4 解。** 记 $\sigma(A)=\nu\{0<|x|\le1,\ x/|x|\in A\}$。该集合放大到半径 $b$ 不改变方向，故重量成为 $b^k\sigma(A)$。减去半径 $a$ 内的相同集合，得到 $(b^k-a^k)\sigma(A)$。局部有限性及 $k>0$ 还迫使 $\nu(\{0\})=0$：将原点本身代入任意不等于一的放大比例即可。不必有角向均匀性，例如在平面上的一条整直线按长度计重，角向重量只落在两个相反方向上。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**习题 27.5 解。** 对 $r>0$，$\nabla(r^{-1})=-r^{-2}e_r$、$\operatorname{div}e_r=2/r$，且径向行走不改变 $e_r$，所以 $D e_r\,e_r=0$。乘积法则给
+$$
+ \operatorname{div}(r^{-1}e_r\otimes e_r)
+ =-r^{-2}e_r+r^{-1}(2/r)e_r+r^{-1}D e_r\,e_r=r^{-2}e_r .
+$$
+因此 $\operatorname{div}M=0$ 离开原点，内球面通量的 $O(\epsilon)$ 界使这一抵消继续成立于分布意义。沿 $r_j=e^{-(2j+1)}$ 放大时，原半径 $r_j|x|$ 的对数比新半径对数少奇整数，正好把 A、B 在每个环带互换；重量不变，故这列自始就是同一个换类后的 varifold。新旧确实不同：在避开固定轴的一小块 A 区域里，以紧支撑位置截断乘 $\langle \pi_S u(x),u(x)\rangle^2$ 作连续测试，A 类的方向平均是 $(1+0)/2=1/2$，B 类平均却为 $1/4$。因此两条放大尺度列给同一重量、不同方向分布。
+
+</div>

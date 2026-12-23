@@ -64,6 +64,36 @@
       "title": "第十章　高斯曲线究竟能靠近哪些确定函数"
     },
     {
+      "id": "brownian-covariance-kl-expansion",
+      "file": "11_brownian_covariance_kl_expansion.md",
+      "title": "第十一章　布朗路径的随机平方能量分给了哪些振型"
+    },
+    {
+      "id": "brownian-bridge-spectrum-and-norm",
+      "file": "12_brownian_bridge_spectrum_and_norm.md",
+      "title": "第十二章　布朗路径钉住终点，平方波动会减少多少"
+    },
+    {
+      "id": "kakutani-criterion-for-product-measures",
+      "file": "13_kakutani_criterion_for_product_measures.md",
+      "title": "第十三章　每个有限窗口都能换密度，整个序列也能吗"
+    },
+    {
+      "id": "diagonal-gaussian-equivalence-and-covariance-changes",
+      "file": "14_diagonal_gaussian_equivalence_and_covariance_changes.md",
+      "title": "第十四章　高斯方差处处改一点，原来的零测集还能保住吗"
+    },
+    {
+      "id": "infinite-gaussian-chaos-and-mehler-spectrum",
+      "file": "15_infinite_gaussian_chaos_and_mehler_spectrum.md",
+      "title": "第十五章　一串高斯读数，按什么阶数忘掉过去"
+    },
+    {
+      "id": "sharp-hypercontractivity-and-chaos-moments",
+      "file": "16_sharp_hypercontractivity_and_chaos_moments.md",
+      "title": "第十六章　平均多久，平方可积才能变成高阶可积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

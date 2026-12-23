@@ -44,6 +44,26 @@
       "title": "第六章　季节轮换与随机丰歉如何改变长期倍率"
     },
     {
+      "id": "discrete-density-response-and-flip-thresholds",
+      "title": "第七章　拥挤怎样影响下一季：单种种群的饱和与交替",
+      "file": "07_discrete_density_response_and_flip_thresholds.md"
+    },
+    {
+      "id": "plant-seed-bank-threshold-and-monotone-comparison",
+      "title": "第八章　只看地面会漏掉种子库：两阶段更新的全局平衡",
+      "file": "08_plant_seed_bank_threshold_and_monotone_comparison.md"
+    },
+    {
+      "id": "plant-grazer-closed-orbits-and-period-averages",
+      "file": "09_plant_grazer_closed_orbits_and_period_averages.md",
+      "title": "第九章　植物与食草动物的闭轨和周期平均"
+    },
+    {
+      "id": "limited-plant-growth-and-grazer-persistence",
+      "file": "10_limited_plant_growth_and_grazer_persistence.md",
+      "title": "第十章　资源受限时的共存阈值与衰减"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

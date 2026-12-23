@@ -79,6 +79,36 @@
       "title": "第十三章　一元积分换元与方向"
     },
     {
+      "id": "riemann-multiple-integrals-and-jordan-regions",
+      "file": "14_riemann_multiple_integrals_and_jordan_regions.md",
+      "title": "第十四章　把不规则区域切成小方格，边上的误差会消失吗"
+    },
+    {
+      "id": "triangular-substitution-and-polar-integrals",
+      "file": "15_triangular_substitution_and_polar_integrals.md",
+      "title": "第十五章　重积分换元时，面积为什么要带一个因子"
+    },
+    {
+      "id": "planar-change-of-variables-on-jordan-regions",
+      "file": "16_planar_change_of_variables_on_jordan_regions.md",
+      "title": "第十六章　把弯曲的网格压细，为什么只剩 Jacobian"
+    },
+    {
+      "id": "improper-integrals-and-uniform-parameter-limits",
+      "file": "17_improper_integrals_and_uniform_parameter_limits.md",
+      "title": "第十七章　把积分上限推到无穷，参数还能一起动吗"
+    },
+    {
+      "id": "real-power-series-and-interior-calculus",
+      "file": "18_real_power_series_and_interior_calculus.md",
+      "title": "第十八章　一串系数能在多大的区间里当作函数使用"
+    },
+    {
+      "id": "partial-summation-and-abel-endpoint-limits",
+      "file": "19_partial_summation_and_abel_endpoint_limits.md",
+      "title": "第十九章　走到收敛区间边缘，抵消还能不能留下来"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

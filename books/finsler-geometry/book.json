@@ -69,6 +69,46 @@
       "title": "第十一章　旗曲率：同样的直路可以有不同曲率"
     },
     {
+      "id": "hilbert-equality-and-unique-geodesics",
+      "file": "12_hilbert_equality_and_unique_geodesics.md",
+      "title": "第十二章　Hilbert 三角等号：两头是否在同一对支撑面上"
+    },
+    {
+      "id": "polytopal-and-simplex-hilbert-models",
+      "file": "13_polytopal_and_simplex_hilbert_models.md",
+      "title": "第十三章　从多面体的边距到单纯形的对数坐标"
+    },
+    {
+      "id": "berwald-connections-and-affine-geodesics",
+      "file": "14_berwald_connections_and_affine_geodesics.md",
+      "title": "第十四章　Finsler 的测地线什么时候能用一套线性联络描出"
+    },
+    {
+      "id": "binet-legendre-metric-and-holonomy",
+      "file": "15_binet_legendre_metric_and_holonomy.md",
+      "title": "第十五章　把一只不圆的切球平均，怎样得到同一套测地联络"
+    },
+    {
+      "id": "zermelo-navigation-randers-and-dual-support",
+      "file": "16_zermelo_navigation_randers_and_dual_support.md",
+      "title": "第十六章　速度球被水流推开后，走一步要花多久"
+    },
+    {
+      "id": "killing-navigation-exact-reachability-and-cut-times",
+      "file": "17_killing_navigation_exact_reachability_and_cut_times.md",
+      "title": "第十七章　如果水流只把整张地图等距搬动，怎样把最短路搬回来"
+    },
+    {
+      "id": "distortion-s-curvature-and-volume-change",
+      "title": "第十八章　沿同一条测地线，方向体积为何还会改变",
+      "file": "18_distortion_s_curvature_and_volume_change.md"
+    },
+    {
+      "id": "projective-s-curvature-funk-and-exact-randers",
+      "title": "第十九章　测地路线都是直线，体积沿它走也一定不变吗",
+      "file": "19_projective_s_curvature_funk_and_exact_randers.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

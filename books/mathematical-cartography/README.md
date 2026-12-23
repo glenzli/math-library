@@ -17,6 +17,15 @@
 8. [把保角带转到子午线：球面横轴 Mercator](08_transverse_mercator_on_the_sphere.md)
 9. [从球面到椭球：重算保角与正积圆柱图](09_ellipsoid_metric_and_cylindrical_projections.md)
 
+10. [把一块球面摊平，半径该怎么长](10_azimuthal_equal_area_and_conformal_scales.md)
+11. [两张球极图怎样拼起来读整颗球](11_stereographic_atlas_and_area_integration.md)
+12. [整张世界地图做成等积时，纬线该放在哪儿](12_sinusoidal_mollweide_and_equal_area_strips.md)
+13. [同一个等积椭圆，可以弯着画经纬网](13_hammer_map_composition_inverse_and_seam.md)
+14. [墨卡托图上一条直线，对应多长的实地路线](14_rhumb_line_lengths_and_winding.md)
+15. [椭球测地线会在什么纬度折回来](15_clairaut_turning_points_and_geodesic_quadrature.md)
+16. [沿球面边界走一圈，怎样把里面的面积读出来](16_spherical_polygon_area_boundary_primitives_and_poles.md)
+17. [椭球上的边界积分怎样算，等积球为什么不能替边](17_ellipsoidal_area_quadrature_and_authalic_edge_mismatch.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -24,3 +33,7 @@
 各章从所需先修与可检验的例子出发。
 
 第六章用变形椭圆比较任意两个局部方向；第七章把同一套尺度计算用到 Lambert 与 Albers 双标准纬线圆锥图，并接回两种圆柱图。第八章将球面的保角带移到子午线，第九章计算椭球线元，比较椭球上的保角与正积圆柱图及等积球。后续可继续研究椭球的横轴投影与局部误差。
+
+第十章比较球面方位图的保角和等积半径；第十一章从两张球极坐标读出过渡式、面积密度与圆直线的对应。
+
+第十四章计算墨卡托展开中不同绕数的实地弧长；第十五章用旋转对称性求椭球测地线的转点及连续经差。

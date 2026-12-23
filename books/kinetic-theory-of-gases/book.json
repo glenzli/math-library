@@ -59,6 +59,36 @@
       "title": "第九章　多速模型怎样走到扩散方程，初始速度又去了哪里"
     },
     {
+      "id": "periodic-hypocoercivity-and-modified-energy",
+      "file": "10_periodic_hypocoercivity_and_modified_energy.md",
+      "title": "第十章　碰撞不直接消去密度，为何密度波纹终会消失"
+    },
+    {
+      "id": "two-velocity-inflow-and-diffusion-boundaries",
+      "file": "11_two_velocity_inflow_and_diffusion_boundaries.md",
+      "title": "第十一章　进出各测一边，热方程该用什么边界条件"
+    },
+    {
+      "id": "partial-reflection-and-robin-diffusion",
+      "file": "12_partial_reflection_and_robin_diffusion.md",
+      "title": "第十二章　撞墙后反回一部分，热方程的边界条件怎样变"
+    },
+    {
+      "id": "two-velocity-absorption-and-exit-observables",
+      "file": "13_two_velocity_absorption_and_exit_observables.md",
+      "title": "第十三章　一颗粒子反复撞墙，平均要多久才被吸收"
+    },
+    {
+      "id": "two-velocity-random-flight-bessel-green-function",
+      "file": "14_two_velocity_random_flight_bessel_green_function.md",
+      "title": "第十四章　会换向的粒子怎样留下原子和连续密度"
+    },
+    {
+      "id": "ballistic-large-deviations-and-diffusive-limit",
+      "file": "15_ballistic_large_deviations_and_diffusive_limit.md",
+      "title": "第十五章　一条异常快的轨迹，要付出怎样的概率代价"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

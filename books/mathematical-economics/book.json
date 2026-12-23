@@ -59,6 +59,56 @@
       "title": "第九章　福利定理与禀赋转移"
     },
     {
+      "id": "production-cost-and-profit-envelopes",
+      "file": "10_production_cost_and_profit_envelopes.md",
+      "title": "第十章　先算做出一件东西要多少投入，再问做不做"
+    },
+    {
+      "id": "competitive-production-and-welfare",
+      "file": "11_competitive_production_and_welfare.md",
+      "title": "第十一章　有生产以后，谁拿到利润，资源怎么对账"
+    },
+    {
+      "id": "quasilinear-surplus-and-supporting-prices",
+      "file": "12_quasilinear_surplus_and_supporting_prices.md",
+      "title": "第十二章　市场清算的价格，可以从总量问题直接读出来"
+    },
+    {
+      "id": "fixed-start-cost-convexification-and-price-gaps",
+      "file": "13_fixed_start_cost_convexification_and_price_gaps.md",
+      "title": "第十三章　开工成本会在哪个地方截断价格清算"
+    },
+    {
+      "id": "deferred-acceptance-and-proposer-optimal-stability",
+      "file": "14_deferred_acceptance_and_proposer_optimal_stability.md",
+      "title": "第十四章　延迟接受：暂时保留一个人，为什么最后不会私下换对"
+    },
+    {
+      "id": "stable-matching-unmatched-invariance-and-distributive-lattice",
+      "file": "15_stable_matching_unmatched_invariance_and_distributive_lattice.md",
+      "title": "第十五章　稳定匹配之间可以逐人比较，也可以取交和并"
+    },
+    {
+      "id": "unit-demand-assignment-dual-prices-and-core",
+      "file": "16_unit_demand_assignment_dual_prices_and_core.md",
+      "title": "第十六章　一件商品给谁，与成交价能否同时说清"
+    },
+    {
+      "id": "assignment-price-lattice-and-difference-constraints",
+      "file": "17_assignment_price_lattice_and_difference_constraints.md",
+      "title": "第十七章　一个市场的最低价和最高价，可以沿路径读出来"
+    },
+    {
+      "id": "complete-state-goods-and-risk-sharing",
+      "file": "18_complete_state_goods_and_risk_sharing.md",
+      "title": "第十八章　如果能预先交换每种天气下的收成，谁还要独自承受歉收"
+    },
+    {
+      "id": "incomplete-payoff-spans-and-state-price-intervals",
+      "file": "19_incomplete_payoff_spans_and_state_price_intervals.md",
+      "title": "第十九章　现有合同拼不出的交付，可以有不止一个无套利价格"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

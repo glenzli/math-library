@@ -54,6 +54,46 @@
       "title": "第八章　双层浅水里，水面和界面各有一种波"
     },
     {
+      "id": "coastal-kelvin-modes-in-rotating-shallow-water",
+      "file": "09_coastal_kelvin_modes_in_rotating_shallow_water.md",
+      "title": "第九章　笔直海岸旁，为什么一种浅水波只向一边走"
+    },
+    {
+      "id": "two-layer-coastal-kelvin-modes",
+      "file": "10_two_layer_coastal_kelvin_modes.md",
+      "title": "第十章　两层水都贴岸传播时，哪一支更靠近岸线"
+    },
+    {
+      "id": "equatorial-kelvin-mode-and-meridional-reduction",
+      "file": "11_equatorial_kelvin_mode_and_meridional_reduction.md",
+      "title": "第十一章　赤道不需要墙，也能把一支 Kelvin 波留在附近"
+    },
+    {
+      "id": "hermite-quantization-and-equatorial-wave-branches",
+      "file": "12_hermite_quantization_and_equatorial_wave_branches.md",
+      "title": "第十二章　赤道波的南北宽度只能选哪些形状"
+    },
+    {
+      "id": "quasigeostrophic-inversion-energy-and-exact-waves",
+      "file": "13_quasigeostrophic_inversion_energy_and_exact_waves.md",
+      "title": "第十三章　从位涡反推速度，哪些 Rossby 波还能精确传播"
+    },
+    {
+      "id": "rayleigh-kuo-mode-equation-and-shear-stability-tests",
+      "file": "14_rayleigh_kuo_mode_equation_and_shear_stability_tests.md",
+      "title": "第十四章　剪切流能不能把微扰放大：位涡梯度的三道检验"
+    },
+    {
+      "id": "two-layer-qg-baroclinic-normal-modes",
+      "file": "15_two_layer_qg_baroclinic_normal_modes.md",
+      "title": "第十五章　同一层里没有剪切，两层之间为什么仍会失稳"
+    },
+    {
+      "id": "beta-threshold-and-baroclinic-energy-transfer",
+      "file": "16_beta_threshold_and_baroclinic_energy_transfer.md",
+      "title": "第十六章　行星位涡梯度多大，才能压住层间的增长"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

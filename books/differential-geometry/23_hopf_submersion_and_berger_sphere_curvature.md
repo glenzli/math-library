@@ -1,0 +1,112 @@
+# 第二十三章　只拉长 Hopf 圆，球面上的哪些截面先变弯
+
+单位三球面可以看成许多互相缠绕的圆，沿每个圆压成一点，底面是半径一半的普通二球。这个模型允许只改变圆的长度而完全不动水平度量；得到的三球面拓扑没变，底面也没变，但水平和混合截面走向相反。我们先用复向量把「商球的半径为什么是一半」算出来，再用圆丛的连接弯曲解释：拉长到过头时，最先变成负曲率的是哪一类方向。
+
+## 23.1　把复直线投到半径一半的球面
+
+令 $S^3=\{z=(z_1,z_2)\in\mathbb C^2:z^*z=1\}$ 取单位圆度量。这里 $z^*$ 是共轭转置；将 $S^3$ 看成四维实欧氏空间的单位球面。圆周作用 $z\mapsto e^{i\theta}z$ 自由且等距。Hopf 投影可写为
+$$
+p(z)=zz^*-\tfrac12 I .
+\tag{23.1}
+$$
+右边是无迹 Hermitian 二阶矩阵，以实内积 $\frac12\operatorname{tr}(AB)$ 量长度。把矩阵写成 $\begin{pmatrix}t&w\\\overline w&-t\end{pmatrix}$，其模长平方为 $t^2+|w|^2$，因此这三维空间是一份普通欧氏空间。$zz^*$ 是秩一投影，故（23.1）有特征值 $1/2,-1/2$，模长为 $1/2$。反过来任何这个半径的无迹 Hermitian 矩阵有同样的两个特征值，加回 $\frac12 I$ 得一个秩一投影。它的单位像向量只能相差一个相位，所以底面是整个 $S^2_{1/2}$，纤维恰是圆周轨道。
+
+**命题 23.1（Hopf 投影保持水平长度）。** 上述度量下 $p:S^3\to S^2_{1/2}$ 是黎曼下沉；水平空间为 $z^*v=0$ 的复直线。
+
+**证明。** 球面切向有 $\operatorname{Re}(z^*v)=0$，再与竖直向量 $iz$ 正交便有 $\operatorname{Im}(z^*v)=0$，故水平等价于 $z^*v=0$。微分 $dp(v)=vz^*+zv^*$；它杀掉 $iz$。若 $z^*v=0$，则
+$$
+\|dp(v)\|^2=\tfrac12\operatorname{tr}\bigl((vz^*+zv^*)^2\bigr)
+=\tfrac12\operatorname{tr}(vv^*+|v|^2zz^*)=|v|^2 .
+$$
+于是微分在二维实水平空间上等距，像就是底球的切空间，验证所求。$\square$
+
+## 23.2　把垂直长度作为一只独立旋钮
+
+更一般地，设 $p:M\to B$ 是主圆丛，竖直生成元为 $V$，其流的圆参数周期为 $2\pi$。取不变一形式 $\eta$，使 $\eta(V)=1$；水平空间取 $\ker\eta$。Cartan 公式给 $\iota_V d\eta=\mathcal L_V\eta-d(\eta(V))=0$，且 $d\eta$ 不变，故 $d\eta=p^*\Omega$ 对某个底面二形式 $\Omega$。给定底面度量 $h$ 与 $\varepsilon>0$，定义
+$$
+g_\varepsilon=p^*h+\varepsilon^2\eta^2,\qquad Z=V/\varepsilon.
+\tag{23.2}
+$$
+这是正定黎曼度量，使 $Z$ 为竖直单位向量。沿水平向量从未改变长度。用 $J$ 表示底面斜对称端同态，由 $h(Jx,y)=\Omega(x,y)$ 定义；它一般不是复结构。取基本水平提升 $X,Y$，则
+$$
+[X,Y]^\mathcal V=-\varepsilon\Omega(x,y)Z,\qquad [Z,X]=0 .
+$$
+第一式来自 $\eta(X)=\eta(Y)=0$，第二式来自提升场的圆周不变性。
+
+**命题 23.2（圆丛里的水平与混合曲率）。** 若 $X,Y$ 为正交单位水平向量并来自局部基本水平场，$x,y$ 是其底面投影，则
+$$
+K_M(X,Y)=K_B(x,y)-\tfrac34\varepsilon^2\Omega(x,y)^2,\qquad
+K_M(X,Z)=\tfrac14\varepsilon^2|Jx|^2.
+\tag{23.3}
+$$
+如果 $J$ 在底面平行，则 $R^M(X,Y)Z=0$。
+
+**证明。** 第一式由（22.4）。为计算混合项，先用（22.2）并利用与 $Z$ 的度量相容性，得到
+$$
+\nabla_XY=(\nabla^B_x y)^H-\tfrac{\varepsilon}{2}\Omega(x,y)Z,\quad
+\nabla_X Z=\nabla_Z X=\tfrac\varepsilon2(Jx)^H,\quad
+\nabla_Z Z=0 .
+\tag{23.4}
+$$
+中间一式用 $\langle\nabla_X Z,Y\rangle=-\langle Z,\nabla_XY\rangle$ 读出水平分量，垂直分量为零；再由 $[Z,X]=0$ 得两导数相等。最后一式用 Koszul 公式测试基本水平场，所有项因 $Z$ 是单位、与水平场正交且括号为零而消去，沿 $Z$ 测试也为零。于是
+$R^M(X,Z)Z=-\nabla_Z\nabla_X Z=-(\varepsilon^2/4)(J^2x)^H$，与 $X$ 取内积得第二式。
+
+最后将（23.4）代入 $R^M(X,Y)Z$，水平二次求导部分只剩 $\tfrac\varepsilon2((\nabla_x^BJ)y-(\nabla_y^BJ)x)^H$。可能的垂直部分来自 $\Omega(x,Jy)-\Omega(y,Jx)$，两项分别为 $h(Jx,Jy)$ 与 $h(Jy,Jx)$，相消；垂直括号所乘的 $\nabla_Z Z$ 也为零。因此 $J$ 平行时该曲率项为零。$\square$
+
+## 23.3　完整的 Berger 三球面截面读数
+
+对 Hopf 投影取 $\eta=\operatorname{Im}(z^*dz)$，它在 $iz$ 上值为一、在水平上为零，并在圆周作用下不变。对两水平向量 $X,Y$，
+$$
+d\eta(X,Y)=2\operatorname{Im}(X^*Y).
+$$
+水平空间是一个复直线，可选 $X$ 与 $iX$ 为单位配对，故取合适底面取向有 $\Omega=2\,dA_h$，其中 $dA_h$ 是底球面积形式。底面 Levi-Civita 联络保持面积形式，因此 $J$ 平行，且 $|Jx|=2|x|$。在半径 $1/2$ 的底球上 $K_B=4$；代入（23.3）得到
+$$
+K_\varepsilon(X,Y)=4-3\varepsilon^2,\qquad
+K_\varepsilon(X,Z)=\varepsilon^2.
+\tag{23.5}
+$$
+这样的 $g_\varepsilon$ 称为 Berger 度量，通过只改 Hopf 纤维的长度得到。取 $\varepsilon=1$ 时两读数都是一，与单位球面的常曲率一致。
+
+**定理 23.3（任意倾角的截面曲率）。** 设 $\Pi$ 是一张 $g_\varepsilon$ 下的二维切平面，$\nu$ 是其单位法向，$c=|\langle\nu,Z\rangle|$。则
+$$
+K_\varepsilon(\Pi)=c^2(4-3\varepsilon^2)+(1-c^2)\varepsilon^2.
+\tag{23.6}
+$$
+
+**证明。** 在正交标架 $X,Y,Z$ 上，$R(X,Y)Z=0$ 消去纯水平二向量与两个混合二向量之间的交叉项（用曲率的对称性）。两混合二向量之间的交叉项由 $\langle R(X,Z)Z,Y\rangle=-(\varepsilon^2/4)h(J^2x,y)=0$ 消去；这里 $J^2=-4I$，且 $x,y$ 正交。于是曲率二次型在 $X\wedge Y,\,X\wedge Z,\,Y\wedge Z$ 基下是对角的，对角元为（23.5）的三个读数。$\Pi$ 的单位面积二向量在 $X\wedge Y$ 上的系数绝对值等于其法向在 $Z$ 上的投影绝对值，即 $c$；余下两个系数平方和为 $1-c^2$。代入二次型即得结果。$\square$
+
+纤维拉长到 $\varepsilon^2>4/3$ 后，水平截面变负而混合截面仍正；这是同一个三球面的度量变化，不是商球变成了负曲率。圆丛的这种尺度改变还可和 [Besse 的书](https://doi.org/10.1007/978-3-540-74311-8) 中的 canonical variation 对照。
+
+## 23.4　习题
+
+<div data-mb-exercise="ch23-ex01">
+
+**1.** 在单位圆度量下，取两个单位复向量 $z,w$。用最短球面弧证明 $z$ 到 $w$ 的整条 Hopf 纤维的距离为 $\arccos|z^*w|$。再从两个投影矩阵的内积独立核对底球上的距离公式。
+
+</div>
+
+<div data-mb-exercise="ch23-ex02">
+
+**2.** 分别令 $\varepsilon=1/2,1,\sqrt{4/3},2$，求 Berger 球所有截面曲率的最小值、最大值，并指出分别由水平面或含纤维的平面实现。
+
+</div>
+
+<div data-mb-exercise="ch23-ex03">
+
+**3.** 在平凡圆丛 $\mathbb R^2\times S^1$ 上取 $\eta=d\theta+k x\,dy$，其中 $k$ 为实常数，底面欧氏度量。计算 $g_\varepsilon$ 的水平曲率和混合曲率，解释为什么平直底面不能推出总空间平直。
+
+</div>
+
+<div data-mb-exercise="ch23-ex04">
+
+**4.** 用总空间的体积元计算 Berger 球的体积；再从 Hopf 底球的面积和单根纤维长度做第二次计算。两种做法如何反映只有竖直方向被缩放？
+
+</div>
+
+<div data-mb-exercise="ch23-ex05">
+
+**5.** 求 Berger 球的 Ricci 特征值和标量曲率。证明存在一段 $\varepsilon$ 使全部 Ricci 特征值为正，水平截面曲率却为负，写出这一段范围。
+
+</div>
+
+[本章习题解答](SOLUTIONS.md#第二十三章)

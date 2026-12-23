@@ -541,3 +541,286 @@ $$
 可见将三重中心矩换算成余弦必须除以 $2|B|$；当这个乘积模接近零，即使原始矩的误差较小，换算也会放大它。这里没有提供一种消除共轭歧义的估计量。
 
 </div>
+
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**9.1** 在给定两模态基上，相干矩阵为 $\begin{pmatrix}4&1\\1&1\end{pmatrix}$。迹为 $5$，行列式为 $3$，故特征值为 $(5+\sqrt{13})/2,(5-\sqrt{13})/2$。总强度为 $5$，首模占比 $(5+\sqrt{13})/10$。原基中的 $4/5$ 是第一坐标所占份额，不是相干矩阵对角化以后的首模份额。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**9.2** 投影 $P$ 在原基上的矩阵为 $\operatorname{diag}(1,0)$，故输出 $PKP^*=\operatorname{diag}(4,0)$。因此输出总强度为 $4$，首模占比为 $1$。这份占比高于原来的 $(5+\sqrt{13})/10$，但首模绝对强度 $4$ 反而低于原来的 $(5+\sqrt{13})/2$。不能只以归一化占比断定实际留下了更多光。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**9.3** $(UE)(x)=e^{i\phi(x)}E(x)$，所以输出相干核为 $e^{i(\phi(x)-\phi(y))}W(x,y)$。对角处因子为 $1$，从平方模也直接知 $I_{\rm out}=I$。乘 $e^{i\phi}$ 是酉算子，其逆为乘共轭相位，输出相干算子 $UKU^*$ 与原算子酉等价，正特征值与重数不变。模态形状和核的非对角相位可以改变。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**9.4** 若两场独立且各自均值零，则从任意一对测试函数得到的异场系数的二阶交叉项分解为两个零均值的乘积，故相加后的核只剩两份原核之和。对确定性的两个正交单位形状 $u_1,u_2$，场固定为 $u_1+u_2$，原始二阶矩为这个向量的外积；在原基上矩阵全是 $1$，秩为一，特征值 $2,0$。单独两份核的和是单位矩阵，并不等于实际的和场核，因为此处交叉项不会平均为零。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**9.5** 对投影 $P$，取其像空间的正交归一基并用（9.2）逐个计算系数方差，求和后得 $\mathbb E\|PE\|^2=\sum_j\lambda_j\|P\psi_j\|^2$。令 $a_j=\|P\psi_j\|^2$，则 $0\le a_j\le1$，且 $\sum_j a_j\le\operatorname{rank}P\le m$（将 $\psi_j$ 补为完备基后用 Parseval）。按 $\lambda_j$ 非增排列，若 $m\ge1$ 且有至少 $m$ 个正特征值，
+$$
+\sum_j\lambda_j a_j
+\le\sum_{j\le m}\lambda_j a_j+\lambda_m\left(m-\sum_{j\le m}a_j\right)
+\le\sum_{j\le m}\lambda_j .
+$$
+若正特征值不足 $m$，由 $a_j\le1$ 得同样结论；若 $m=0$，投影为零。用最大的模态投影时上界取到。又 $\|E-PE\|^2=\|E\|^2-\|PE\|^2$，减去所捕获的最大能量即得所需的最小残差。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**10.1** 代 $\ell=2s$ 得 $D_\ell=N_{\rm eff}=\sqrt2$。第一模态的强度份额为 $2/(1+\sqrt2)$，其形状中高斯指数系数 $\beta=\sqrt2/(4s^2)$。第一个量是逆平方份额之和，第二个量是一个不超过一的功率比例，第三个量具有长度的平方倒数单位，描述主模的横向宽度；它们的计算虽共享 $D_\ell$，所量对象不同。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**10.2** 将（10.1）的前一个高斯因子与 $\sqrt{I(x)I(y)}$ 抵消，得到 $e^{-(x-y)^2/(2\ell^2)}$。令其为 $1/2$，得 $|x-y|=\ell\sqrt{2\log2}$。在两点有相同间距时，同时远离中心只会降低绝对光强和绝对核值，归一化互相干度不变。这依赖本模型的因子分解，并非任意光场的性质。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**10.3** 令 $\epsilon=s/\ell$。$\epsilon\to0$ 时 $D_\ell=\sqrt{1+4\epsilon^2}=1+2\epsilon^2+O(\epsilon^4)$，因此首模份额 $2/(1+D_\ell)=1-\epsilon^2+O(\epsilon^4)$，有效数趋一。反过来 $\ell/s\to0$ 时 $D_\ell\sim2s/\ell\to\infty$，首模份额 $2/(1+D_\ell)\sim\ell/s$ 趋零。有效数是规模量，能够在每个输入仍然有有限总强度时趋于很大。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**10.4** 输出核相当于把原核乘上 $e^{-(x^2+y^2)/(4t^2)}$，所以 $s_{\rm out}^{-2}=s^{-2}+t^{-2}$，而相干因子中只含差 $x-y$，故 $\ell_{\rm out}=\ell$。峰值 $I_0$ 不变，总强度比是 $s_{\rm out}/s<1$。由于 $s_{\rm out}$ 变小，$D_{\rm out}$ 变小，首模归一化份额 $2/(1+D_{\rm out})$ 增大。若 $\ell=s,t=s$，份额从 $2/(1+\sqrt5)$ 升到 $2/(1+\sqrt3)$，而总强度降为原来的 $1/\sqrt2$。掩模提高的是相对份额，不是透过的总光量。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**10.5** $p_j^2\le p_{\max}p_j$，求和得 $Q\le p_{\max}$。另一方面至少有一项 $p_{\max}^2$ 计入非负和 $Q$，故 $p_{\max}\le\sqrt Q$。取 $D=D_\ell\ge1$，模型中 $Q=1/D,\ p_{\max}=2/(1+D)$。左界等价于 $1+D\le2D$，右界等价于 $2\sqrt D\le1+D$（即 $(\sqrt D-1)^2\ge0$）。只有形式上的完全相干极限 $D=1$ 使这两个界同时等号。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** 入射 $A=1,B=0$，$C=1/4+1/4=1/2$，$\Delta=1/2$。式 (11.4) 给 $A_\tau=1+4(1/2)=3$，$B_\tau=2(1/2)=1$，$C_\tau=1/2$。所以 $s_\tau=\sqrt3$、$\ell_\tau=\sqrt{3/(1/2-1/4)}=2\sqrt3$；还原的相位为 $(B_\tau/A_\tau)uv$，二次相位系数是 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** 入射 $A=1,B=-1/2,C=1/4+1/4=1/2$。在 $\tau=1$，$A_\tau=1-1+1/2=1/2$，$B_\tau=-1/2+1/2=0$。行列式始终为 $1/4$，所以有效模态数 $2\sqrt\Delta=1$，恰为单模态。位置宽度缩小是入射二次相位造成的会聚，不是模态数小于一。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** $\Delta=4\cdot2-2^2=4$，把数字代入 (11.5) 得
+$$
+W(u+v/2,u-v/2)=\frac{T}{\sqrt{8\pi}}\exp[-u^2/8-v^2/2+iuv/2].
+$$
+其中二次相位系数为 $1/2$。强度包络贡献的 $v^2$ 系数是 $1/(8A')=1/32$，其余 $15/32$ 来自遇到两点间距时的相干衰减，故 $\ell'=\sqrt{16/15}$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 直接算 $K_\tau U_\tau\psi_j=U_\tau K_0U_\tau^*U_\tau\psi_j=U_\tau K_0\psi_j=\lambda_j U_\tau\psi_j$，酉性给 $\|U_\tau\psi_j\|=1$。如果反向从 $K_\tau$ 的同特征值模态出发，$U_\tau^*$ 将它送回 $K_0$ 的特征空间，所以 $U_\tau$ 在两特征空间之间给出线性双射，重数也保持。论证中没有用高斯公式。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 核多乘 $e^{ip_0v}$，所以 (11.1) 变成 $\mathcal W_0(u,p-p_0)$，频率均值移到 $p_0$、位置均值仍是零。自由剪切再给 $(\mathbb E u,\mathbb E p)=(\tau p_0,p_0)$。最初的平移不改中心协方差，后续自由剪切也与原实验使用同一个矩阵，故相对未倾斜实验，传播后的中心协方差完全相同。与二次相位不同，这里只整体偏移角度，并未给不同位置添加不同倾斜。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** $B_{\rm L}=0-(1/2)4=-2$，$C_{\rm L}=1+(1/4)4=2$，$\Delta=4$。腰面在 $\tau_*=2/2=1$，位置方差为 $4/2=2$。后焦在 $\tau_f=2$，方差 $C/c^2=4$，不是同一位置。两面都经历无损剪切，首模份额均为 $2/(1+2\sqrt4)=2/5$，有效模态数均为四。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** $B_{\rm L}=1-2c$，非零正向腰面需且仅需 $c>1/2$；等号时最窄处已在透镜面。取 $c=1$，有 $B_{\rm L}=-1$、$C_{\rm L}=1-2+2=1$，所以 $\tau_*=1$ 与 $\tau_f=1$ 重合，也满足 $C=cB$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** $A=2$，$B=(12-6-6)/4=0$，$C=(6-6+2)/2=1$，所以协方差为对角矩阵 $\operatorname{diag}(2,1)$，$\Delta=2$。相干长度 $\ell=\sqrt{2/(2-1/4)}=\sqrt{8/7}$，首模份额 $2/(1+2\sqrt2)$。由这组系数回代 $A(\tau)=2+\tau^2$，三张屏正好得到 $2,3,6$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 两束光的 $C$ 均为一，故后焦位置方差均为四；中心均为零、总强度相同的高斯强度分布只由方差决定，此处不能区分。但行列式分别为一与四，首模份额分别为 $2/3$、$2/5$，有效模态数是二与四。测得同一焦面宽度只说明角频率边缘分布相同，不说明整个相干核相同。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** $A=1$，$4A_1-A_2-3A_0=44/10-14/10-30/10=0$，所以 $B=0$；而 $C=(14/10-22/10+10/10)/2=1/10$。这是正定的对角协方差，但 $\Delta=1/10<1/4$。按 (11.3) 反推会要求 $s^2/\ell^2<0$，没有这种精确的 Gaussian–Schell 相干核，不能只凭协方差正定予以接受。
+
+</div>
+
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** （13.1）给变换 $(1+3s)^{-1}(1+s)^{-1}$，（13.3）给前三个累积量 $4,10,56$。两个独立指数变量分别乘 $3$ 与 $1$ 后密度为 $e^{-x/3}/3$ 与 $e^{-x}$（$x\ge0$）。对 $q>0$，卷积为
+$$
+\frac13\int_0^q e^{-x/3}e^{-(q-x)}\,dx
+=\tfrac12(e^{-q/3}-e^{-q}),
+$$
+负半轴上为零。这与两个等亮模的 Gamma 密度不同。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 一级时的密度为 $\lambda^{-1}e^{-q/\lambda}$，$q>0$。若 $r$ 级的密度为 $q^{r-1}e^{-q/\lambda}/(\lambda^r(r-1)!)$，再和一级卷积，则指数因子可提出为 $e^{-q/\lambda}$，留下 $\int_0^q x^{r-1}\,dx=q^r/r$，于是 $r+1$ 级也满足对应公式。归纳得到 Gamma 分布，形状参数 $r$、尺度参数 $\lambda$，所求密度在 $q\le0$ 可取零。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 第二组谱 $(4,1,1)$ 有 $s_m=4^m+2$。其 $m$ 次根趋于 $4$，再除以 $4^m$，极限是一，故最大值重数为一。扣去 $4^m$ 后，剩下的所有幂和都是 $2$，$m$ 次根趋于一，且除以 $1^m$ 后恒为二。故剩下的特征值为一且重数二；再扣去它们后幂和全为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** $\sum_j\lambda_j^m=L^m/(1-b^m)$，所以 $\kappa_m=(m-1)!L^m/(1-b^m)$。有效模数为 $(1-b^2)/(1-b)^2=(1+b)/(1-b)$。自然耦合同一组指数变量的 $Q_J$、$Q$，对 $s\ge0$ 用 $e^{-sx}$ 在 $x\ge0$ 上的 Lipschitz 常数 $s$，得
+$$
+0\le\mathbb E e^{-sQ_J}-\mathbb E e^{-sQ}
+\le s\,\mathbb E(Q-Q_J)=\frac{sLb^J}{1-b}.
+$$
+这个当前截断的界随 $J$ 指数减小。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 均匀相位给零均值且 $\mathbb E e^{2i\Theta}=0$；其模恒为一。故相干算子为 $\lambda$ 乘向 $\operatorname{span}\{\psi\}$ 的正交投影，与 $E'=\sqrt{\lambda}Z\psi$（$Z$ 标准正则复高斯）的相干算子相同。前者的 $Q$ 恒为 $\lambda$，后者的 $Q$ 为均值 $\lambda$ 的指数变量。相同的二阶信息没有决定前者的高阶统计；指数和的结论需要正则之外的高斯假设。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 计数的几何分布给零计数概率 $(1+\mu)^{-1}$，而（14.3）给均值 $\mu$ 和方差 $\mu+\mu^2$。故 Fano 因子为 $1+\mu$。同均值 Poisson 的 Fano 因子为一，零计数概率为 $e^{-\mu}<(1+\mu)^{-1}$，因为 $e^\mu>1+\mu$ 对 $\mu>0$ 成立。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 每个模态平均为 $m/r$，故零计数概率是 $(1+m/r)^{-r}\to e^{-m}$。条件 Poisson 参数的方差为 $r(m/r)^2=m^2/r$，均值已知就是 $m$。定理 14.2 的耦合界给 $d_{\rm TV}\le m/\sqrt r$（也可与一取较小值）；它同时控制全部计数事件，而非只控制零计数。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 有效模数为 $3\cdot6/9=2$。从 $\eta_1\eta_2\operatorname{Var}Q=9$、$\eta_1\mathbb E Q=3$、$\eta_2\mathbb E Q=6$ 得 $\eta_2=2\eta_1$，所以 $\eta_1^2\operatorname{Var}Q=9/2$、$\eta_2^2\operatorname{Var}Q=18$。各自方差按（14.3）还需加上其计数均值，分别是 $15/2,24$。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 由（14.1）取 $z=0$，零计数概率分别是 $1/(4\cdot4)=1/16$ 与 $1/(5\cdot2\cdot2)=1/20$。阶乘累积量为 $2\sum_j\lambda_j^3$，所以第三阶分别为 $108$ 与 $132$。两种谱的和均为 $6$、平方和均为 $18$，故计数均值都是 $6$，方差都是 $6+18=24$。无论比较零计数概率还是第三阶阶乘累积量，都立即发现完整分布不同。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 记含暗计数的读数为 $Y_j=N_j+D_j$。均值、方差分别变为 $\mathbb E N_j+d_j,\operatorname{Var}N_j+d_j$，因为独立 Poisson 暗计数两者都为 $d_j$。两个通道的协方差仍是 $\eta_1\eta_2\operatorname{Var}Q$，所有额外交叉项由独立性消失。故对正的曝光方差，修正后用
+$$
+n_{\mathrm{eff}}=
+\frac{(\mathbb E Y_1-d_1)(\mathbb E Y_2-d_2)}{\operatorname{Cov}(Y_1,Y_2)}.
+$$
+未知暗计数时，未经扣除的边缘均值不能直接替代分子中的理想均值。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**习题 15.1 解。** 由式（15.2），$\kappa_1=2+3=5$，$\kappa_2=2^2+2\cdot2\cdot3=16$，$\kappa_3=2\cdot2^3+6\cdot2^2\cdot3=88$。其中方差里的十二来自确定振幅与随机场的交叉项，而不是确定强度自身起伏；若 $m=0$，只剩热模的四。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**习题 15.2 解。** 第一种将固定能量四放在零模，变换为 $e^{4t}/(1-t)$，均值五、方差一，曝光恒为 $4+|Z|^2\ge4$。第二种固定能量进入正模，变换是 $\exp[4t/(1-t)]/(1-t)$，均值仍五、方差为 $1+2\cdot4=9$。此时曝光为 $|2+Z|^2$，复高斯密度在 $-2$ 附近为正，故任意小的正曝光阈值都有正概率落低于它，无法有正的确定下界。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**习题 15.3 解。** 两份曝光均值各为 $(2+3)/2=5/2$。公共部分方差 $\lambda^2/4=1$，干涉部分方差 $\lambda |a|^2/2=3$；它们的协方差为零，因为将 $Z$ 换成 $-Z$ 只改变一次项的符号。故两个曝光的方差各为四，而交叉协方差为 $1-3=-2$。计数在给定场时各有等于曝光的条件均值与方差，且条件协方差为零。由全方差与全协方差，均值保留 $5/2$，两方差增为 $4+5/2=13/2$，交叉协方差仍为 $-2$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**习题 15.4 解。** 圆高斯噪声在任何幺正换基下分布不变，若两份相干向量同模，可用幺正矩阵把一份换成另一份，范数读数因此同分布。式（15.1）也明确给 $M_Q(t)=(1-\lambda t)^{-n}\exp[t r/(1-\lambda t)]$，只依赖 $r$。方差均值比为 $(n\lambda^2+2\lambda r)/(n\lambda+r)$；它是连续曝光的比值，不是已经包含散粒计数项的读数。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**习题 15.5 解。** 令 $a=v^*m,\ b=w^*m,\ c=v^*Kw$，在式（15.3）取 $P=vv^*,B=ww^*$，迹项是 $|c|^2$，相干项是 $2\operatorname{Re}(\overline a\,cb)$。若 $c=0$，两投影的中心化复振幅既有普通交叉协方差零，也因圆对称复高斯而有不共轭的配对期望零。展开两项就知各实、虚分量的交叉协方差全零，联合实高斯性使两组独立。加各自常数再取平方模保留独立性。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**习题 16.1 解。** $1-2t$ 的一次系数是二，即 $d_2=2/2=1$；二次系数三给 $r_2=3$。$1-t$ 的一次系数三给 $d_1=3$，无二次项，故 $r_1=0$。常数五给 $r_0=5$。对数导数在零取值为 $5+2+3+3=13$，就是均值；再微分一次在零取值为 $4+12+3=19$，即方差。也可按第十五章写作热方差 $2^2+3\cdot1^2=7$ 加干涉方差 $2\cdot2\cdot3=12$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**习题 16.2 解。** 两模型的有效特征值均为 $\eta\lambda=2$、有效相干能量均为 $\eta r=3$，且重数同为一、无常项，因此计数生成函数相同。不计效率之前，第一份曝光均值为 $2+3=5$，第二份为 $1+3/2=5/2$。第二份效率是第一份的两倍，恰好填平了这段尺度差。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**习题 16.3 解。** $b\ge0$、$r_0\ge0$，所以 $b+2r_0=6$ 给 $0\le r_0\le3$。有零协方差方向时，每个这样的值都可通过选择该方向的相干振幅模 $\sqrt{r_0}$、暗本底 $b=6-2r_0$ 实现，并保持其余模不变。如果 $K$ 正定，则没有零空间分量，$r_0$ 必为零，常项六全来自暗本底。方差不依赖这一常量拆法，但完整分布也只能看到它们的和。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**习题 16.4 解。** 位移单模的均值五、方差十六。对中心双模需 $\lambda_1+\lambda_2=5$、$\lambda_1^2+\lambda_2^2=16$，即 $\lambda_1\lambda_2=9/2$。两个正根为 $(5+\sqrt7)/2$ 和 $(5-\sqrt7)/2$。中心双模的第三阶累积量为 $2(\lambda_1^3+\lambda_2^3)=2[125-3(9/2)5]=115$；位移单模由式（15.2）是 $16+72=88$。它们不可能同分布；完整分布还能按定理 16.1 直接看出一个双极点与两个单极点的差别。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**习题 16.5 解。** 全方差将计数方差减去条件散粒项后剩下 $\eta^2\operatorname{Var}Q$，所以 $M,V$ 正是曝光均值、方差。单正模给 $M=\lambda+r$、$V=\lambda^2+2\lambda r=M^2-r^2$。因 $r\ge0$，必须取 $r=\sqrt{M^2-V}$、$\lambda=M-\sqrt{M^2-V}$；另一根要 $r<0$（当 $r=0$ 两根重合）。模型的可行范围为 $M>0$ 且 $0<V\le M^2$：正方差保证 $\lambda>0$，上界保证根号为实数。边界 $V=M^2$ 恰是无相干位移。
+
+</div>

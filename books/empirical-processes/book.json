@@ -64,6 +64,46 @@
       "title": "第十章　从粗草图到细轮廓，多尺度能省下多少误差"
     },
     {
+      "id": "rank-copula-and-uniform-accuracy",
+      "file": "11_rank_copula_and_uniform_accuracy.md",
+      "title": "第十一章　把两种读数都改成名次，还能看见什么"
+    },
+    {
+      "id": "empirical-copula-asymptotics",
+      "file": "12_empirical_copula_asymptotics.md",
+      "title": "第十二章　用秩估计依赖时，哪两部分波动被抵消了"
+    },
+    {
+      "id": "centered-multiplier-bootstrap-finite-dimensions",
+      "file": "13_centered_multiplier_bootstrap_finite_dimensions.md",
+      "title": "第十三章　不再把样本抽走，用随机权重复制联合误差"
+    },
+    {
+      "id": "gaussian-bridge-multiplier-bands",
+      "file": "14_gaussian_bridge_multiplier_bands.md",
+      "title": "第十四章　把随机权重换成布朗桥的一整条曲线"
+    },
+    {
+      "id": "directional-maximum-and-bootstrap-failure",
+      "file": "15_directional_maximum_and_bootstrap_failure.md",
+      "title": "第十五章　两个平均数并列时，重抽能认出同一处折角吗"
+    },
+    {
+      "id": "active-set-and-numerical-delta-bootstrap",
+      "file": "16_active_set_and_numerical_delta_bootstrap.md",
+      "title": "第十六章　暂时别在样本里选第一名：活动集与数值差分"
+    },
+    {
+      "id": "gaussian-max-comparison-and-anti-concentration",
+      "file": "17_gaussian_max_comparison_and_anti_concentration.md",
+      "title": "第十七章　比较一堆高斯坐标的最大值，为什么还要避开门槛"
+    },
+    {
+      "id": "growing-dimension-maximum-and-multiplier-calibration",
+      "file": "18_growing_dimension_maximum_and_multiplier_calibration.md",
+      "title": "第十八章　坐标数随样本增长时，怎样同时校准最大的误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

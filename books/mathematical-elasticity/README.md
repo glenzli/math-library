@@ -18,6 +18,12 @@
 
 10. [有限变形里，怎样不把转动错认成应变](10_frame_indifference_and_small_strain_limits.md)
 11. [能量不是凸的，为什么仍可能取得最小值](11_planar_polyconvexity_and_direct_method.md)
+12. [两种变形能不能接成一层一层](12_rank_one_interfaces_and_laminate_tests.md)
+13. [两个低能态若接不上，平均以后还能免费吗](13_two_well_compatibility_and_determinant_gap.md)
+14. [有孔区域的 Airy 势：合力、合矩与绕路增量](14_global_airy_potential_force_and_moment_periods.md)
+15. [轴对称圆环：双调和模态与单值位移](15_axisymmetric_annulus_and_compatible_airy_modes.md)
+16. [梁的哪一层不伸不缩，为什么不总在几何中线](16_graded_beam_neutral_axis_and_axial_constraint.md)
+17. [悬臂一端受力时，怎样从边界条件算到任一点挠度](17_beam_boundary_work_and_cantilever_green_kernel.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -503,3 +503,294 @@ $$
 另一因子的归一化对数为 $(1-k_N/N)\log(1+z)$，所以限值为 $\log(1+z)$，在 $1$ 附近实解析。第二个因子的根按重数为 $k_N$ 个，占比 $k_N/N\to0$。这说明从“存在逼近正轴的根”到“平均后的压力失去解析性”，还缺少对根分布的约束。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 分母 $1+t^4=17/16$。距离一的分子 $1/2+1/8=5/8$，故 $C_4(1)=10/17$；距离二的分子 $1/4+1/4=1/2$，故 $C_4(2)=8/17$。由于 $C_4(0)=1$、$C_4(3)=C_4(1)$，方差是 $(1+10/17+8/17+10/17)/4=45/68$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** $C_3(1)=C_3(2)=(1/3+1/9)/(1+1/27)=3/7$。方差为 $(1+6/7)/3=13/21$。此时围绕环的另一段长度仅为 $2$，关联分子额外有 $t^2$，且分母有周期归一化的 $1+t^3$；在无穷链的固定温度极限这两项才消失。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 写 $S=\sum_i\sigma_i$，把 $\mathbb E_h M_n$ 写为 $\sum_\sigma M_n(\sigma)e^{K\sum_i\sigma_i\sigma_{i+1}+hS}/Z(h)$。导数作用在分子上给 $\mathbb E_h(M_n S)$，作用于归一化分母产生减项 $\mathbb E_h M_n\,\mathbb E_h S$。而 $S=nM_n$，所以两项的差为 $n\operatorname{Var}_h(M_n)$。计算在任意实 $h$ 都合法，不要求均值为零；用零场对称性的只是把方差直接写成二阶矩时。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** $\xi=1$ 等价于 $\log(\tanh K)=-1$，故 $K=\operatorname{artanh}(e^{-1})=\tfrac12\log[(1+e^{-1})/(1-e^{-1})]$。$K>0$ 时 $\tanh K$ 严格增加，$\log(\tanh K)$ 从负值持续趋近于 $0$；负倒数便随 $K$ 严格增加。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 固定 $K$，$t<1$，(10.2) 分母有 $n$，另两个因子保持有界，方差趋零；随后 $K\to\infty$ 仍为零。固定 $n$ 先令 $K\to\infty$，把 (10.2) 中的 $(1-t^n)/(1-t)$ 化为 $1+t+\cdots+t^{n-1}$，其极限是 $n$；另因子 $(1+t)/(1+t^n)$ 趋于 $1$，所以方差趋 $1$。再让 $n\to\infty$ 仍是 $1$，两种顺序不交换。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 未条件化的三个偶数项分别为 $81/256,54/256,1/256$，总和 $136/256$。因此条件后的概率为 $81/136,54/136,1/136$，均值为 $2(54/136)+4(1/136)=112/136=14/17$。亦可将 $t=1/2$ 代入 (11.1) 检查。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** $K=0$ 时 $q=1/2,t=0$，由 $n\ge3$，(11.1) 给 $\mathbb EW=n/2$。独立公平边也有这个均值，但其总数为奇的概率是 $1/2$，而自旋环中该事件完全不可能。逐边均值相同不能推出联合独立。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 未条件化参数 $1$ 的 Poisson 变量为零的概率是 $e^{-1}$，偶数概率是 $(1+e^{-2})/2$，所以极限无畴壁概率是 $2e^{-1}/(1+e^{-2})=1/\cosh1$。均值按 (11.3) 为 $\tanh1$，低于未条件化的均值 $1$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** $s=1/2$ 时分子为 $2e^{-\lambda}$，除以 $1+e^{-2\lambda}$ 得 $1/\cosh\lambda$。若 $\lambda$ 较小，$\cosh\lambda=1+\lambda^2/2+O(\lambda^4)$，关联近于 $1$；若 $\lambda$ 较大，$\cosh\lambda$ 像 $\frac12e^\lambda$，对面点的关联随之接近零。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** $e^{-2K_n}=\lambda/n$，故 $q_n=\lambda/(n+\lambda)$，所以 $nq_n\to\lambda$。代入定理 11.3 得磁化方差趋于 $\tanh\lambda/\lambda$，在 $\lambda=1$ 时为 $\tanh1$。这既不同于固定温度后的零极限，也不同于固定环大小先趋零温的 $1$。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 格点权重写作 $2^N\sqrt{2/(\pi N)}\,A_{N,\alpha,z}(y_k)$。除以 $2^N N^{1/4}$ 后，系数为 $\sqrt{2/\pi}\,N^{-3/4}=(1/\sqrt{2\pi})\Delta_N$，所以整体是归一化后的 Riemann 和。每个权重的 $z$ 依赖为 $e^{z y_k}$，第 $r$ 次导数多乘 $y_k^r$。这也解释了 $r$ 次求导不改变整体网格常数。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 由偶性及整函数展开，$F_\alpha(it)=F_\alpha(0)-t^2F_\alpha''(0)/2+O(t^4)$，故归一化值是
+$$
+1-\frac{F_\alpha''(0)}{2F_\alpha(0)}t^2+O(t^4).
+$$
+对实 $t$ 它是实数；连续性和零处取一保证存在一个区间上的值大于 $1/2$，从而不穿零。不需要从二阶近似猜测第一个零点的位置。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** (12.3) 求一次导后在零处得 $M_4=3\alpha M_2+3M_0$。一般求 $r$ 次导并在零处评价，$zF_\alpha(z)$ 的贡献是 $rM_{r-1}$，故 $M_{r+3}=3\alpha M_{r+1}+3rM_{r-1}$。取 $r=3$ 得 $M_6=3\alpha M_4+9M_2$；取 $\alpha=0$ 时前一式给 $M_4/M_0=3$，与第三章在实临界点直接积分相符。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 对实零场，$\Xi_{N,\alpha}(z)/\Xi_{N,\alpha}(0)$ 是 $\mathbb E e^{z S_N/N^{3/4}}$。对数二阶导在零处为
+$$
+\frac{\Xi_{N,\alpha}''(0)}{\Xi_{N,\alpha}(0)}
+-\left(\frac{\Xi_{N,\alpha}'(0)}{\Xi_{N,\alpha}(0)}\right)^2
+=\frac{\operatorname{Var}(S_N)}{N^{3/2}}.
+$$
+有限和也是偶函数，第一阶导为零，所以由 (12.2) 得极限 $F_\alpha''(0)/F_\alpha(0)$。如需复对数，只需围绕零取一个单连通小圆盘，使函数在盘内无零，便可选以零处已知值为起点的解析分支。不要求对数在整个复平面定义。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 序列最终落在某个 $|\alpha_N|\le A,|z_N|\le B$ 内。定理 12.1 保证 $\Xi_{N,\alpha_N}^{(2)}(z_N)-F_{\alpha_N}''(z_N)/\sqrt{2\pi}$ 趋于零，即使两个参数都随 $N$ 走。积分里 $y^2e^{-y^4/12+\alpha_Ny^2/2+z_Ny}$ 逐点趋于目标被积项，并由 $y^2\exp(-y^4/12+A y^2/2+B|y|)$ 控制，故其积分也趋向 $F_\alpha''(z)$。逐点收敛只知在每个固定参数处最终误差小，不能给这一列移动参数统一的门槛。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** $a_N=1-4/\sqrt N$，$N>16$ 时 $a_N/N>0$，即整数 $N\ge17$ 即可。有限零点有 $|e^{-2b}|=1$，而它的模是 $e^{-2\operatorname{Re}b}$，所以 $\operatorname{Re}b=0$。因 $z=N^{3/4}b$ 只是乘正实数，$\operatorname{Re}z$ 同样为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 取不碰其他极限零点的小闭圆盘，并使边界模有正下界。局部一致收敛与 Rouché 定理给最终恰有二个零点，按重数计；有限圆定理又把它们放在盘内的虚轴段上。一个二重根和两个互异简单根都满足这个计数，故仅从当前论证不能断定二者互异。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 留出 $e^{-y^6/2}$ 可积尾，只需估计 $\sup_{r\ge0}(|z|r-r^6/2)$。令 $r=|z|^{1/5}u$，得上界 $C|z|^{6/5}$，故 $|J(z)|\le C'e^{C|z|^{6/5}}$。这是严格小于二次的对数增长界。若只有有限个零点，用同样的偶多项式除掉后取整对数，系数估计给只有可能的一阶项；偶性消掉它。因此 $J$ 必为多项式，但所有偶阶导数在零处均为严格正的积分，矛盾。这一论证没有有限 Lee–Yang 圆定理的输入，只给无穷多复零点，不由此定位它们在哪条轴上。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 下界来自轴上的闭线段 $i[0,t_{\alpha,1}-\varepsilon]$：极限函数模有正的最小值，一致收敛后有限缩放函数也没有零点，故第一个正虚根更高。上界来自以 $it_{\alpha,1}$ 为心、半径小于 $\varepsilon$ 的闭圆盘；选择边界避开零点，Rouché 定理给圆盘内部至少一个有限缩放根，且它在虚轴上，所以最小正根不高于它，严格低于上界。两个论证分别用「整段无零」与「包住一个极限根」。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 对 $n\ge2$，令
+$$
+Q_n(z)=\bigl(z^2+(1-1/n)^2\bigr)\bigl(z^2+(1+1/n)^2\bigr).
+$$
+其四个根 $\pm i(1-1/n),\ \pm i(1+1/n)$ 彼此不同，均在虚轴。系数收敛给局部一致极限 $(z^2+1)^2$，对应两个二重根。远离轴的闭小圆盘一直无根，极限在那里也不能突然多出零点（Rouché 论证）；而同在轴上的不同根可以从两边靠拢，简单性不会由局部一致收敛自动保留。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 写 $g(m)=\int_0^1(1-m^2t^2)^{-1}dt$，则 $g'(m)>0$ 对 $0<m<1$ 成立。在正根 $g(m_*)=a$ 处，由乘积求导得 $\Phi''(m_*)=-m_*g'(m_*)<0$。如果峰在零点，乘积中该项为零，且 $a-g(0)=a-1$ 不能自动删去；特别在临界 $a=1$ 时二次项确实为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** $a=g(m_*)$ 严格递增且在 $m_*\uparrow1$ 时趋向无穷，故 $a\to\infty$ 当且仅当 $m_*\to1$。由反双曲正切的对数式，$a(1-m_*^2)=\frac{1-m_*^2}{2m_*}\log\frac{1+m_*}{1-m_*}\to0$，因为小正数乘其对数趋于零。因此前因子 $2/\sqrt{1-a(1-m_*^2)}$ 趋于 $2$。这是两个极限按所给次序取出的结论。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** $N$ 奇时 $S_N$ 为奇数，不可能零，有限盒中相的两种概率就相等。$N$ 偶时可以零，但 $\Phi(0)<\Phi_*$，熵界和定理的配分前因子给 $\mathbb P(M_N=0)\le C e^{-N(\Phi_*-\Phi(0))}$。所以给零任选标记只改变指数小的质量；把它归正只使正相多出这一点。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 不紧。取例如 $M_N<-m_*/2$，其概率趋于 $1/2$，在此事件上 $\sqrt N(M_N-m_*)\le-3m_*\sqrt N/2$，会离开任意固定有界区间。正相自身的高斯极限不能修补这一整半边的逃逸。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 对任一固定的非空事件 $A$，在对应有限加权和的比值上求导，得 $\partial_b\mathbb E_b[M_N\mid A]=N\operatorname{Var}_b(M_N\mid A)$。全样本方差趋于 $m_*^2$，故响应为 $Nm_*^2+o(N)$。取 $A=\{M_N\ge0\}$ 时，$N$ 倍方差正是 $Y_N$ 的条件方差，收敛到 $1/\kappa_*$，故响应为 $1/\kappa_*+o(1)$。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** 正负相权重比为 $e^{2cm_*}$，要使正相概率为 $0.9$，比值须为 $9$，即 $c=(\log9)/(2m_*)$，所以取 $b=c/N$。$c>0$ 确实偏爱正磁化，负场则交换两相。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** 极限响应是 $m_*^2/\cosh^2(cm_*)$，其峰值 $m_*^2$ 在 $c=0$。半高需 $\cosh(cm_*)=\sqrt2$，故 $c=\pm\operatorname{arcosh}(\sqrt2)/m_*$。相应的两场位置相距 $2\operatorname{arcosh}(\sqrt2)/(N m_*)$；这是极限轮廓给出的场宽尺度。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** 两构型的权为 $e^{Na/2\pm Nb}$，其和是 $2e^{Na/2}\cosh(Nb)$。最近零点为 $b=\pm i\pi/(2N)$。前一章已说明 $a\to\infty$ 时 $m_*\to1$，因此先固定 $a$ 取大盒极限、再令 $a$ 增大，也得到比例常数 $\pm i\pi/2$。在有限 $a$ 下，拿全同向配置代替真实两峰会误用 $m_*=1$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 写 $c_N=Nb_N$。零场下 $M_N\ge m_*/2$ 的概率最终至少 $1/3$，故换权分母 $\mathbb E_0 e^{c_N M_N}\ge e^{c_N m_*/2}/3$。$M_N\le0$ 的换权分子不超过 $1$，所以负半区概率趋零。对任意剔除两个峰小邻域的闭集，零场概率由第二章最多为多项式乘 $e^{-\delta N}$（适当重命名 $\delta>0$）。换权分子至多再乘 $e^{c_N}$；因 $c_N=o(N)$，除以上述分母后仍趋零。仅余正峰附近，令其大小任意缩小即得结论。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 因 $|M_N|\le1$，当 $c_N=Nb_N\to0$ 时，$e^{c_NM_N}\to1$ 对所有磁化一致，期望也趋于一。两个分布的归一密度比便一致趋一，所以任意事件的概率差一致趋零。并不矛盾：此处场消失比 $1/N$ 快，而选相要求它作用在整个系统上的偏向不消失（若要完全选定，偏向还需趋于无穷）。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解 16.1。** 写 $v=p(t^2/2+t^4/24+t^6/720)+O(t^8)$，将 $\ell_p=v-v^2/2+v^3/3+O(t^8)$ 展开。二、四、六次系数分别为 $p/2,\ p/24-p^2/8,\ p/720-p^2/48+p^3/24$，整理即得式（16.2）。在 $p=1/3$，四次系数为零，六次系数为 $(-2/9)/720=-1/3240$，所以补掉二次项后首项确为负六次。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解 16.2。** 此时 $\ell_1(t)=\log\cosh t$，所以非零峰满足 $\tanh t_J=t_J/J$。当 $J\downarrow1$，$t_J\downarrow0$，而 $\tanh t/t=1-t^2/3+O(t^4)$，故 $t_J^2\sim3(1-1/J)\sim3(J-1)$。正峰 $t_J$ 与磁化值 $t_J/J$ 都渐近于 $\sqrt{3(J-1)}$；它们只在这个极限归一化中相同，并非一般参数下相等。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解 16.3。** 两个偶级数的常数项都为一。对 $t^{2k}$（$k\ge1$），左侧系数是 $1/(2k+1)!$，右侧是 $1/[3(2k)!]$。前者不大于后者，且 $k\ge2$ 时严格小。因此 $t>0$ 有 $\sinh t/t<(2+\cosh t)/3$，即 $\ell_{1/3}'(t)/t<1/3$。在 $J=3$，$\Phi'(t)=\ell_{1/3}'(t)-t/3<0$ 对正半轴成立，偶性保证零点为唯一全局峰。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解 16.4。** 代 $p=1/4$，$H_p(t)=1/4+t^2/192+O(t^4)$，故最大值大于 $1/4$，所以 $J_{\rm coex}<4$。共存的非零峰与原点同高，且为内部平稳点，给
+$$
+\ell_p(t_*)=t_*^2/(2J_{\rm coex}),\qquad
+\ell_p'(t_*)=t_*/J_{\rm coex}.
+$$
+两式也可合并为 $t_*\ell_p'(t_*)=2\ell_p(t_*)$。零点二阶导数是 $p-1/J_{\rm coex}<0$，所以仍是严格局部极大点，虽然已经不是唯一全局极大点。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解 16.5。** 若 $J\le1/p$，由命题 16.1，$S_N/N$ 依概率趋零；由于绝对值被一控制，期望也趋零。若 $J>1/p$，$|S_N/N|$ 依概率趋到 $t_J/J$，同样因有界得期望趋 $t_J/J$。对有符号变量，任意弱极限都支撑于 $\{\pm t_J/J\}$；有限 $N$ 的全体自旋同时取反不改概率，故极限保持对称，两点各权重 $1/2$。紧支撑与极限唯一性给全序列弱收敛到这个两点混合。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解 17.1。** 令 $a=9/40$。由代换 $u=ax^6$，
+$$
+\int_{\mathbb R}x^{2k}e^{-ax^6}\,dx=\frac13\,a^{-(2k+1)/6}\Gamma((2k+1)/6).
+$$
+取 $k=1$ 与 $k=0$ 的比得 $a^{-1/3}\Gamma(1/2)/\Gamma(1/6)$。在此参数下有限系统对称，$\mathbb E X_N=0$，而定理 17.1 给二阶矩收敛，所以该数也是 $\operatorname{Var}(S_N)/N^{5/3}$ 的极限。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解 17.2。** 将不含 $\gamma$ 的偶权记为 $w(x)>0$。当 $\gamma>0$，均值的分子为
+$$
+\int_0^\infty xw(x)\bigl(e^{\gamma x}-e^{-\gamma x}\bigr)\,dx>0,
+$$
+分母也正。对于 $\gamma$ 的任一紧区间，负六次项控制 $|x|$ 固定幂乘上线性指数，故可逐次在积分号下求导。归一化常数 $\mathcal Z$ 满足 $\mathbb E_\gamma X=(\log\mathcal Z)'$，再求导得到 $\mathcal Z''/\mathcal Z-(\mathcal Z'/\mathcal Z)^2=\operatorname{Var}_\gamma X$。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解 17.3。** 指数是 $A x^4-Cx^6$，其中 $A=-27\alpha/8>0$、$C=9/40>0$。在 $x>0$ 时其导数为 $x^3(4A-6Cx^2)$，从正变负恰一次，故最高峰是 $x=\pm\sqrt{2A/(3C)}=\pm\sqrt{-10\alpha}$，高度严格高于原点。若 $\alpha=0$，指数为 $-Cx^6$，只有零点为最高峰。双峰在 $\alpha\uparrow0$ 时连续靠合。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解 17.4。** 设 $\varepsilon=N^{-1/3}$，则 $J_N=3(1+3\alpha\varepsilon-3b\varepsilon^2)^{-1}$。用倒数展开，
+$$
+J_N=3-9\alpha\varepsilon+(27\alpha^2+9b)\varepsilon^2+O(\varepsilon^3).
+$$
+若另取 $J_N=3+d\varepsilon^2$，则 $J_N^{-1}=1/3-d\varepsilon^2/9+O(\varepsilon^4)$，故对应的二次参数 $(p_N-J_N^{-1})\varepsilon^{-2}=\alpha/\varepsilon+d/9+O(\varepsilon^2)$。当 $\alpha\ne0$，其绝对值发散，不能直接用式（17.2）的固定 $b$ 极限。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解 17.5。** 辅助变量有精确耦合 $Y_N=J_N X_N+N^{1/6}h_N+\sqrt{J_N}N^{-1/3}G$。独立标准正态 $G$ 与 $X_N$ 的协方差为零，而确定性移项不影响方差。因此
+$$
+\operatorname{Var}(Y_N)=J_N^2\operatorname{Var}(X_N)+J_N N^{-2/3}.
+$$
+均值却会保留移项：$\mathbb E Y_N=J_N\mathbb E X_N+N^{1/6}h_N$。只有 $h_N=0$ 时才是精确的纯比例；本章窗口中这项趋零，但有限 $N$ 时不能将它当成恒等的零。
+
+</div>

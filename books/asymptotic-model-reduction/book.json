@@ -59,6 +59,56 @@
       "title": "第九章　动态折叠：平衡消失之后还要等多久"
     },
     {
+      "id": "delayed-hopf-and-entry-exit-balance",
+      "title": "第十章　振荡已开始增长，为什么还要很久才看得到",
+      "file": "10_delayed_hopf_and_entry_exit_balance.md"
+    },
+    {
+      "id": "delayed-hopf-cubic-saturation-and-matching",
+      "title": "第十一章　半径开始长大后，怎样接上新的振荡分支",
+      "file": "11_delayed_hopf_cubic_saturation_and_matching.md"
+    },
+    {
+      "id": "fast-markov-switching-and-averaged-dynamics",
+      "file": "12_fast_markov_switching_and_averaged_dynamics.md",
+      "title": "第十二章　快速切换的状态，能不能换成一条平均方程"
+    },
+    {
+      "id": "markov-averaging-fluctuations-and-affine-response",
+      "file": "13_markov_averaging_fluctuations_and_affine_response.md",
+      "title": "第十三章　平均方程忽略的波动，怎样传到慢轨迹"
+    },
+    {
+      "id": "fast-markov-additive-functional-path-limits",
+      "file": "14_fast_markov_additive_functional_path_limits.md",
+      "title": "第十四章　快链加性驱动的路径中心极限定理"
+    },
+    {
+      "id": "nonlinear-additive-averaging-and-fluctuation-process",
+      "file": "15_nonlinear_additive_averaging_and_fluctuation_process.md",
+      "title": "第十五章　非线性平均轨道及其加性涨落过程"
+    },
+    {
+      "id": "zero-mean-periodic-drives-and-second-order-averaging",
+      "file": "16_zero_mean_periodic_drives_and_second_order_averaging.md",
+      "title": "第十六章　平均为零的周期驱动，也可能在很久以后把状态推走"
+    },
+    {
+      "id": "signed-areas-lie-brackets-and-stroboscopic-cancellation",
+      "file": "17_signed_areas_lie_brackets_and_stroboscopic_cancellation.md",
+      "title": "第十七章　闭合驱动围出的面积，如何变成 Lie 括号漂移"
+    },
+    {
+      "id": "dynamic-fold-finite-entry-and-threshold-asymptotics",
+      "file": "18_dynamic_fold_finite_entry_and_threshold_asymptotics.md",
+      "title": "第十八章　有限时间出发，与在固定阈值离开，分别改动多少延迟"
+    },
+    {
+      "id": "fold-delay-under-small-nonautonomous-remainders",
+      "file": "19_fold_delay_under_small_nonautonomous_remainders.md",
+      "title": "第十九章　扫过折叠时，哪些小余项不会挪走首项延迟"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

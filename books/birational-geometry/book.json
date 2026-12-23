@@ -79,6 +79,46 @@
       "title": "第十三章　平面曲线的算术亏格与正规化差额"
     },
     {
+      "id": "pencil-resolution-and-fiber-classes",
+      "file": "14_pencil_resolution_and_fiber_classes.md",
+      "title": "第十四章　一个平面曲线束怎样在爆破以后变成纤维"
+    },
+    {
+      "id": "four-point-conic-pencils-and-singular-fibers",
+      "file": "15_four_point_conic_pencils_and_singular_fibers.md",
+      "title": "第十五章　四个平面点怎样排出恰好三个破碎的二次纤维"
+    },
+    {
+      "id": "canonical-rings-and-birational-transport",
+      "file": "16_canonical_rings_and_birational_transport.md",
+      "title": "第十六章　典范环的乘法与曲面之间的双有理搬运"
+    },
+    {
+      "id": "kodaira-dimension-and-computable-models",
+      "file": "17_kodaira_dimension_and_computable_models.md",
+      "title": "第十七章　用截面比值算 Kodaira 维数"
+    },
+    {
+      "id": "zariski-decomposition-and-maximal-nef-parts",
+      "file": "18_zariski_decomposition_and_maximal_nef_parts.md",
+      "title": "第十八章　从交数找出最大的 nef 正部"
+    },
+    {
+      "id": "fixed-parts-rounding-and-infinitely-near-linear-series",
+      "file": "19_fixed_parts_rounding_and_infinitely_near_linear_series.md",
+      "title": "第十九章　半条固定曲线怎样变成整数消失阶"
+    },
+    {
+      "id": "jacobian-and-analytic-log-canonical-threshold",
+      "file": "20_blowup_jacobian_and_log_canonical_threshold.md",
+      "title": "第二十章　爆破的 Jacobian 怎样决定局部可积阈值"
+    },
+    {
+      "id": "cusp-resolution-and-multiplier-ideals",
+      "file": "21_cusp_resolution_and_multiplier_ideals.md",
+      "title": "第二十一章　尖点的阈值与乘子理想怎样跳跃"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

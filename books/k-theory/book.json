@@ -79,6 +79,56 @@
       "title": "第十三章　二、三维球面的复向量丛与 K 环"
     },
     {
+      "id": "four-sphere-clutching-and-stable-unitary-index",
+      "file": "14_four_sphere_clutching_and_stable_unitary_index.md",
+      "title": "第十四章　四维球面的复丛，为什么行列式再也不够"
+    },
+    {
+      "id": "quaternionic-hopf-bundle-and-four-sphere-k-ring",
+      "file": "15_quaternionic_hopf_bundle_and_four_sphere_k_ring.md",
+      "title": "第十五章　四元数 Hopf 丛怎样给出四维球面的 K 环"
+    },
+    {
+      "id": "projective-space-and-integral-k-ring",
+      "file": "16_projective_space_and_integral_k_ring.md",
+      "title": "第十六章　复射影空间的 K 环：一条线丛产生所有次数"
+    },
+    {
+      "id": "line-thom-classes-and-lens-space-k-theory",
+      "file": "17_line_thom_classes_and_lens_space_k_theory.md",
+      "title": "第十七章　复线丛的 Thom 类与透镜空间的整数挠元"
+    },
+    {
+      "id": "splitting-principle-and-integral-adams-operations",
+      "file": "18_splitting_principle_and_integral_adams_operations.md",
+      "title": "第十八章　先把丛拆成线：分裂原理与整数 Adams 运算"
+    },
+    {
+      "id": "rational-chern-character-and-adams-eigenspaces",
+      "file": "19_rational_chern_character_and_adams_eigenspaces.md",
+      "title": "第十九章　把 K 类按次数分开：Chern 特征标与 Adams 特征空间"
+    },
+    {
+      "id": "complex-thom-koszul-and-sphere-gysin",
+      "file": "20_complex_thom_koszul_and_sphere_gysin.md",
+      "title": "第二十章　复向量丛的 Koszul Thom 类与球面丛"
+    },
+    {
+      "id": "projective-bundle-ring-and-hirzebruch-surfaces",
+      "file": "21_projective_bundle_ring_and_hirzebruch_surfaces.md",
+      "title": "第二十一章　射影丛 K 环与 Hirzebruch 曲面的整数区别"
+    },
+    {
+      "id": "equivariant-bundles-orbits-and-weight-restriction",
+      "file": "22_equivariant_bundles_orbits_and_weight_restriction.md",
+      "title": "第二十二章　等变向量丛为何在一个圆盘上仍能记住权"
+    },
+    {
+      "id": "equivariant-projective-line-two-fixed-points-and-localization",
+      "file": "23_equivariant_projective_line_two_fixed_points_and_localization.md",
+      "title": "第二十三章　射影直线的两个固定点如何夹住一个等变 K 类"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

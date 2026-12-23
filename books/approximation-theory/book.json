@@ -64,6 +64,56 @@
       "title": "第十章　把点布在端部附近，能少放大多少误差"
     },
     {
+      "id": "pade-taylor-contact-and-defects",
+      "file": "11_pade_taylor_contact_and_defects.md",
+      "title": "第十一章　给 Taylor 逼近加一个分母，哪些条件还要重新检查"
+    },
+    {
+      "id": "positive-measures-gauss-pade-and-errors",
+      "file": "12_positive_measures_gauss_pade_and_errors.md",
+      "title": "第十二章　高斯求积怎样同时给 Padé 找到正确的分母"
+    },
+    {
+      "id": "rational-minimax-alternation-and-defects",
+      "file": "13_rational_minimax_alternation_and_defects.md",
+      "title": "第十三章　最佳有理逼近到底要交错几次"
+    },
+    {
+      "id": "certified-rational-fits-and-bernstein-positivity",
+      "file": "14_certified_rational_fits_and_bernstein_positivity.md",
+      "title": "第十四章　采样点上拟合通过，怎样证明确实没漏掉整个区间"
+    },
+    {
+      "id": "sparse-power-spaces-and-exact-gram-distances",
+      "file": "15_sparse_power_spaces_and_exact_gram_distances.md",
+      "title": "第十五章　只准用指定的幂，遗漏的一项最少差多远"
+    },
+    {
+      "id": "muntz-uniform-density-and-integrated-approximants",
+      "file": "16_muntz_uniform_density_and_integrated_approximants.md",
+      "title": "第十六章　先逼近导数，再收回整条曲线的一致误差"
+    },
+    {
+      "id": "vallee-poussin-filters-and-near-best-polynomials",
+      "file": "17_vallee_poussin_filters_and_near_best_polynomials.md",
+      "title": "第十七章　不生硬截断高频，怎样得到稳定的近最佳逼近"
+    },
+    {
+      "id": "oversampled-filtered-chebyshev-reconstruction",
+      "file": "18_oversampled_filtered_chebyshev_reconstruction.md",
+      "title": "第十八章　只有带噪样本时，怎样保住低频而不追着每个点跑"
+    },
+    {
+      "id": "cardinal-b-splines-and-centered-lattice-moments",
+      "file": "19_cardinal_b_splines_and_centered_lattice_moments.md",
+      "title": "第十九章　只动一个网格点，为什么只该改一小段曲线"
+    },
+    {
+      "id": "positive-spline-sampling-and-cubic-quasi-interpolation",
+      "file": "20_positive_spline_sampling_and_cubic_quasi_interpolation.md",
+      "title": "第二十章　局部平均会压低噪声，修正曲率为什么得付出一点代价"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

@@ -21,7 +21,15 @@
 13. [局部化与换底](13_localization_and_base_change.md)
 14. [Noether 环、局部代数与完备化](14_noetherian_rings_and_completion.md)
 15. [群代数与表示](15_group_algebras_and_representations.md)
+16. [交换子、派生列与可解群](16_commutators_derived_series_and_solvable_groups.md)
+17. [中心列和有限素数幂阶群](17_central_series_and_finite_p_groups.md)
+18. [核和商相同，群的乘法还可能在哪里不同](18_abelian_kernel_extensions_and_factor_sets.md)
+19. [循环商的全部乘法障碍只是一项幂](19_cyclic_quotient_extensions_and_norm_maps.md)
+20. [哪些元素拿来当生成元也没有用](20_frattini_quotient_and_burnside_basis.md)
+21. [看见所有生成方向，为什么还看不见所有自同构](21_p_group_automorphisms_and_lifted_bases.md)
 
 [习题解答](SOLUTIONS.md)
 
 第 9–15 章从模的呈示进入张量、投射与内射、局部化和完备化，最后计算群代数的表示。
+
+第十六、十七章回到群论：依次计算派生列和中心列，证明有限素数幂阶群的幂零性，并在置换群和上三角矩阵群中对照两种列。

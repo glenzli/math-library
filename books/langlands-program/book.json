@@ -94,6 +94,96 @@
       "title": "第十六章　类群 theta 级数与一个三次式的模形式"
     },
     {
+      "id": "modular-fundamental-domain-and-elliptic-stabilizers",
+      "file": "17_modular_fundamental_domain_and_elliptic_stabilizers.md",
+      "title": "第十七章　把上半平面折到一小块：基本域与稳定子"
+    },
+    {
+      "id": "valence-formula-and-level-one-modular-forms",
+      "file": "18_valence_formula_and_level_one_modular_forms.md",
+      "title": "第十八章　从一段圆弧数零点：一级模形式的分次结构"
+    },
+    {
+      "id": "petersson-inner-product-and-self-adjoint-hecke",
+      "file": "19_petersson_inner_product_and_self_adjoint_hecke.md",
+      "title": "第十九章　把一次 Hecke 求和搬到内积的另一侧"
+    },
+    {
+      "id": "orthogonal-hecke-eigenbasis-and-weight-twenty-four",
+      "file": "20_orthogonal_hecke_eigenbasis_and_weight_twenty_four.md",
+      "title": "第二十章　从一张二阶矩阵求出共同特征形式"
+    },
+    {
+      "id": "prime-level-cusps-and-widths",
+      "file": "21_prime_level_cusps_and_widths.md",
+      "title": "第二十一章　提高到素数级以后，为什么要看两个尖点"
+    },
+    {
+      "id": "prime-level-oldforms-and-up",
+      "file": "22_prime_level_oldforms_and_up.md",
+      "title": "第二十二章　同一条旧形式升到素数级以后，局部二次式还在吗"
+    },
+    {
+      "id": "bruhat-tits-lattice-tree-and-cartan-decomposition",
+      "file": "23_bruhat_tits_lattice_tree_and_cartan_decomposition.md",
+      "title": "第二十三章　从二维格的包含关系长出一棵树"
+    },
+    {
+      "id": "spherical-hecke-and-rank-one-satake-parameters",
+      "file": "24_spherical_hecke_and_rank_one_satake_parameters.md",
+      "title": "第二十四章　把树上的邻居求和变成球形 Hecke 代数"
+    },
+    {
+      "id": "unramified-principal-series-and-spherical-vectors",
+      "file": "25_unramified_principal_series_and_spherical_vectors.md",
+      "title": "第二十五章　把树上的参数实现在一个局部表示中"
+    },
+    {
+      "id": "spherical-whittaker-recursion-and-local-zeta",
+      "file": "26_spherical_whittaker_recursion_and_local_zeta.md",
+      "title": "第二十六章　局部 Whittaker 系数为什么给出完整的 Euler 因子"
+    },
+    {
+      "id": "steinberg-as-projective-line-quotient",
+      "file": "27_steinberg_as_projective_line_quotient.md",
+      "title": "第二十七章　删去常值函数以后：Steinberg 表示"
+    },
+    {
+      "id": "iwahori-invariants-and-two-hecke-matrices",
+      "file": "28_iwahori_invariants_and_two_hecke_matrices.md",
+      "title": "第二十八章　固定一条边以后：两张 Iwahori–Hecke 矩阵"
+    },
+    {
+      "id": "real-principal-series-and-k-type-breaks",
+      "file": "29_real_principal_series_and_k_type_breaks.md",
+      "title": "第二十九章　实主级数：圆周上的升降与断点"
+    },
+    {
+      "id": "holomorphic-discrete-series-and-disk-model",
+      "file": "30_holomorphic_discrete_series_and_disk_model.md",
+      "title": "第三十章　全纯离散级数：单侧权在圆盘里是什么"
+    },
+    {
+      "id": "fourier-laplace-and-positive-frequency-discrete-series",
+      "file": "31_fourier_laplace_and_positive_frequency_discrete_series.md",
+      "title": "第三十一章　全纯离散级数的正频率模型"
+    },
+    {
+      "id": "archimedean-whittaker-and-gamma-integrals",
+      "file": "32_archimedean_whittaker_and_gamma_integrals.md",
+      "title": "第三十二章　实处 Whittaker 函数怎样给出 Gamma 因子"
+    },
+    {
+      "id": "poincare-series-and-petersson-coefficient-functionals",
+      "file": "33_poincare_series_and_petersson_coefficient_functionals.md",
+      "title": "第三十三章　Poincaré 级数怎样表示尖点形式的系数泛函"
+    },
+    {
+      "id": "rankin-selberg-unfolding-and-petersson-norm-residue",
+      "file": "34_rankin_selberg_unfolding_and_petersson_norm_residue.md",
+      "title": "第三十四章　Rankin–Selberg 展开与 Petersson 范数的留数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

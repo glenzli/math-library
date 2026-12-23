@@ -429,3 +429,327 @@ $$
 （使用 $\varphi^2=1+\varphi$），与 $P_L-P$ 一致。
 
 </div>
+
+
+## 第七章
+
+<div data-mb-solution="ch07-ex01-answer" data-mb-for="ch07-ex01">
+
+**7.1** 把 $C$ 与 $CA=(-2,1)$ 叠起来，所得矩阵行列式为 $1$，所以可观测。写 $L=(\ell_1,\ell_2)^{\mathsf T}$，则 $A-LC=\begin{pmatrix}-2-\ell_1&1\\1-\ell_2&-2\end{pmatrix}$。目标迹为 $-7$，给 $\ell_1=3$；目标行列式 $12$，而新矩阵行列式为 $3+2\ell_1+\ell_2$，故 $\ell_2=3$。其特征多项式为 $\lambda^2+7\lambda+12$，两根恰为所求。
+
+</div>
+
+<div data-mb-solution="ch07-ex02-answer" data-mb-for="ch07-ex02">
+
+**7.2** 误差矩阵 $\begin{pmatrix}1-\ell_1&0\\-\ell_2&-3\end{pmatrix}$ 为下三角，特征值是 $1-\ell_1$ 与 $-3$。所以全部增益由 $\ell_1>1,\ \ell_2\in\mathbb R$ 给出。若隐藏对角元改为 $0$，同样的下三角结构始终有一个零特征值；该误差可不增长，但并不对任意初值指数衰减。
+
+</div>
+
+<div data-mb-solution="ch07-ex03-answer" data-mb-for="ch07-ex03">
+
+**7.3** 积分 $P=c^2\int_0^\infty e^{-2(a+\alpha)t}\,dt=c^2/[2(a+\alpha)]>0$。于是 $L=2(a+\alpha)/c$，$A-LC=a-2(a+\alpha)=-a-2\alpha$。由条件 $a+\alpha>0$，衰减指数 $a+2\alpha=\alpha+(a+\alpha)>\alpha$。这也说明定理中 $\alpha>\|A\|$ 是保证积分存在的方便充分条件，具体模型还可直接检查 $-D$ 的谱。
+
+</div>
+
+<div data-mb-solution="ch07-ex04-answer" data-mb-for="ch07-ex04">
+
+**7.4** 最初两行 $C=(1,0,0),CA=(0,1,0)$ 已强制不可观测向量的前两坐标均为零。第三坐标方向被 $A$ 保持，且 $Ce_3=0$，故 $N=\operatorname{span}\{e_3\}$。限制特征值是 $-\gamma$，可检测当且仅当 $\gamma>0$。两个耦合 $a,b$ 只从前两个坐标馈入第三个坐标，没有把第三坐标回送到输出，故不会改动 $N$ 或其限制特征值。
+
+</div>
+
+<div data-mb-solution="ch07-ex05-answer" data-mb-for="ch07-ex05">
+
+**7.5** 两轨迹之差为 $e^{At}v$，其中 $v$ 是初值差。若全部输出一致，则 $Ce^{At}v=0$ 对 $t\ge0$ 成立，在零点作各阶右导数得 $CA^kv=0$，前 $n$ 条即 $v\in N$。反过来 $N$ 对 $A$ 不变，$e^{At}$ 也保持 $N$，而 $C$ 在 $N$ 上为零，所以输出始终相同。若可检测，$A|_N$ 为 Hurwitz，从而状态差 $e^{At}v$ 指数衰减，即使它的初始大小不能从两次输出读数区分。
+
+</div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**8.1** 有 $F_c=1-3=-2,\ F_o=1-4=-3,\ BK=3$，所以两个特征值为 $-2,-3$。先得 $e(t)=e(0)e^{-3t}$，再解 $\dot x+2x=3e(0)e^{-3t}$，得到
+$$
+x(t)=e^{-2t}\bigl(x(0)+3(1-e^{-t})e(0)\bigr).
+$$
+它把反馈自身的衰减与观测误差传给状态的部分分开了。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**8.2** 代给定初值，$x(t)=2t e^{-t}$。若 $|x(t)|\le M e^{-t}$，则要求 $2t\le M$ 对所有 $t$，不可能。给任意 $0<\beta<1$，最大化 $2t e^{-(1-\beta)t}$ 得最大值在 $t=1/(1-\beta)$，值 $2/[e(1-\beta)]$。故可取这个 $M_\beta$，仍有严格的指数衰减，只是不能把无耦合的临界指数直接用作不带多项式因子的界。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**8.3** 标量 Lyapunov 方程为 $-4P_c=-1,\ -6P_o=-1$，故 $P_c=1/4,\ P_o=1/6$。$2(P_c BK)^2=2(3/4)^2=9/8$，可取 $\gamma=2$。于是 $V=x^2/4+e^2/3$，且（8.3）给 $\dot V\le-x^2/2-(2-9/8)e^2=-x^2/2-7e^2/8$。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**8.4** 相减得
+$$
+\dot e=F_o e+B(u-\widehat u)-L d .
+$$
+设 $\|e^{tF_o}\|\le M_o e^{-\alpha_ot}$，变参数公式和有界输入给
+$$
+\|e(t)\|\le M_o e^{-\alpha_ot}\|e(0)\|
++\frac{M_o}{\alpha_o}(1-e^{-\alpha_ot})
+  \big(\|B\|\|u-\widehat u\|_\infty+\|L\|\|d\|_\infty\big).
+$$
+差分里的输入项现在不再完全抵消。界控制的是与起步误差及两个扰动相联系的均匀误差，不保证误差本身趋零。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**8.5** 稳态误差满足 $0=-3e_\infty-4d$，故 $e_\infty=-4d/3$。状态的稳态式是 $0=-2x_\infty+3e_\infty$，所以 $x_\infty=-2d$。由 $u_\infty=-3(x_\infty-e_\infty)$ 得 $u_\infty=2d$，也符合原系统 $x_\infty+u_\infty=0$。两个闭环块仍稳定；常值读数偏移把平衡点移离零，并没有否定无偏移时的稳定性。
+
+</div>
+
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解。** 方程是 $2y_1=d_1+y_2$、$5y_2=2d_2+2y_1$。代入解得
+$$
+y_1=\tfrac58d_1+\tfrac14d_2,\qquad
+y_2=\tfrac14d_1+\tfrac12d_2.
+$$
+这些系数恰为（9.2）的系数，因两增益分别是 $1/2,2/5$。例如取 $d_1=d_2$ 都是恒为一的序列，与全零解作比较，两个输出也分别为正的常值，三角不等式没有损失，两条界同时取等。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解。** 取 $u_k=(-1)^k$，其上确界范数为一。对 $k\ge1$，展开
+$$
+x_k=\frac34\sum_{j=0}^{k-1}(-1/2)^j(-1)^{k-1-j}
+= (-1)^{k-1}\frac32(1-2^{-k}).
+$$
+因此 $\|x\|_\infty=3/2$，恰等于 $|b|/(1-|a|)$。没有一个有限时刻达到 $3/2$；但序列范数是上确界，不要求最大值被取到。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解。** 第二式为 $y_2=Sy_1/5$，所以第一式化成 $y_1=2Sd_1+\tfrac25 S^2y_1$。迭代得到 $y_1=2\sum_{j\ge0}(2/5)^j S^{2j+1}d_1$，这个级数在上确界范数下绝对收敛。于是 $y_1(2j+1)=2(2/5)^j$，偶数时刻为零。再延迟并乘 $1/5$，得 $y_2(2j+2)=(2/5)^{j+1}$，其他时刻为零。所给输入下 $\|y_1\|_\infty=2$；（9.2）用的是 $\gamma_1=2,\gamma_2=1/5$，只给统一上界 $2/(1-2/5)=10/3$。不同轮的脉冲在不同时刻出现，不会在这个输入上向同一坐标叠加。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解。** 先将 $y_2=-d_2-y_1$ 代回第一式，得到 $3y_1=2(d_1-d_2)$，故
+$$
+y_1=\tfrac23(d_1-d_2),\qquad
+y_2=-\tfrac23 d_1-\tfrac13 d_2.
+$$
+对任意有界输入，解唯一且有界；两增益乘积却为二。改成 $G_2(u)=u/2$ 后，代回给 $y_1=2d_1+d_2+y_1$。若 $2d_1+d_2$ 不恒为零就无解，若恒为零则任取有界 $y_1$、令 $y_2=(d_2+y_1)/2$ 都是解，始终不唯一。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解。** 两套方程均由定理 9.2 得唯一有界解。在第一条输出差中，加减 $\widehat G_1(d_1+y_2)$；增量条件界定输入变化造成的差，统一误差界界定固定输入时的映射改变，故 $\delta_1\le\gamma_1\delta_2+\varepsilon$。第二个映射没变，给 $\delta_2\le\gamma_2\delta_1$。由 $\gamma_1\gamma_2<1$ 消元得到
+$$
+\delta_1\le\frac{\varepsilon}{1-\gamma_1\gamma_2},\qquad
+\delta_2\le\frac{\gamma_2\varepsilon}{1-\gamma_1\gamma_2}.
+$$
+即使误差一开始只发生在第一个部件，它也可能沿反馈传到第二个部件；两个估计给出同一个分母由何而来。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** $PB=C^{\mathsf T}$ 强制 $3P=6$，故唯一候选 $P=2$。直接求导给 $\dot V=-4x^2+6ux$，于是（10.1）归结为 $4x^2\ge36\alpha x^2$ 对所有 $x$ 成立。故最大 $\alpha=1/9$；在任一非零状态上取这个最大值时恰好取等。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** $\dot V_i=x_i\dot x_i=x_i u_i$，以 $\alpha_i=0$ 满足（10.1）。互联后 $\dot x_1=-x_2$、$\dot x_2=x_1$。若 $(x_1(0),x_2(0))=(a,b)$，则
+$$
+x_1(t)=a\cos t-b\sin t,\qquad x_2(t)=a\sin t+b\cos t.
+$$
+求导和初值都可直接核验。整个状态等于所见输出，然而非零初值的范数恒为 $\sqrt{a^2+b^2}$，不会趋零。可检测性只能排除看不见的不衰减方向；本例缺少的是耗散。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 功率相加后 $\dot V=d_1y_1-y_1^2-2y_2^2$，第二个输出没有配对的外部供给，所以不必为估计它留出一半耗散。只用 $d_1y_1\le(d_1^2+y_1^2)/2$ 得
+$$
+V(T)+\tfrac12\int_0^T y_1^2\,dt+2\int_0^T y_2^2\,dt
+\le V(0)+\tfrac12\int_0^T d_1^2\,dt .
+$$
+与（10.2）相比右边相同，而第二个输出的平方积分系数由一提高到二。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 取 $V_1=(x_1^2+z^2)/2$、$V_2=x_2^2/2$。新增的 $z^2/2$ 导数为零，故各自仍满足 $\dot V_i=u_i y_i-a_i y_i^2$，从而仍有定理 10.2 的输出界。$x_1,x_2$ 的零外部输入方程没变，二者按例题 10.3 衰减；$z$ 恒等于 $z(0)$。以 $(x_1,z,x_2)$ 排列状态，极限为 $(0,z(0),0)$。向量 $(0,1,0)^{\mathsf T}$ 是特征值零的特征向量，读数恰是零，因而不满足可检测性。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 若总储能取 $c_1V_1+c_2V_2$，内部供给之和为 $(-c_1\sigma+c_2\tau)y_1^{\mathsf T}y_2$，所以可取 $c_1=\tau,c_2=\sigma$，仍均为正。两条连线都是加号时，系数变成 $c_1\sigma+c_2\tau>0$，不能为所有 $y_1,y_2$ 消去这种供给。举例取两个部件 $\dot x_i=-x_i/2+u_i$、$y_i=x_i$，令 $d_i=0$、$\sigma=\tau=1$。若初态 $x_1(0)=x_2(0)=a\ne0$，两者保持相同并满足 $\dot x_i=x_i/2$，于是 $x_i(t)=ae^{t/2}$。这种增长不是部件单独不耗散，而是互联给入了净供给。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** $A_h=e^{-ah}$，$B_h=\int_0^h e^{-as}\,ds=(1-e^{-ah})/a$。当 $h>0$ 时 $B_h>0$，所以用一段任意常值输入便能把当前标量状态送到任意指定的下一采样值，离散系统可控。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** $\theta=\pi/2$ 时，$B_h=\omega^{-1}(1,1)^\top$，旋转后为 $\omega^{-1}(-1,1)^\top$，故维数二。$\theta=\pi$ 时，$B_h=\omega^{-1}(0,2)^\top$，$A_hB_h=-B_h$，两列同一直线，维数一。$\theta=2\pi$ 时，两个分量都为零，故可达维数零。三种情况均是精确采样的结论，不依赖近似误差。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** $AB=(-\alpha,\omega)^\top$ 与 $B=(1,0)^\top$ 独立，故连续可控。指数分开成 $e^{-\alpha h}e^{h\omega J}$，整圈给 $A_h=\rho I$ 且 $0<\rho=e^{-\alpha h}<1$。因 $\det A=\alpha^2+\omega^2>0$，
+$$
+B_h=A^{-1}(A_h-I)B=(\rho-1)A^{-1}B\ne0.
+$$
+所以所有可达列都在 $B_h$ 的直线上，维数一。无阻尼时 $\rho=1$，使 $B_h$ 也为零；阻尼打破同一拍内的精确抵消，但并没有拆开采样后的两个相同特征值。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** $A^2=0$，所以 $A_h=I+hA=\begin{pmatrix}1&h\\0&1\end{pmatrix}$，$B_h=(h^2/2,h)^\top$，$A_hB_h=(3h^2/2,h)^\top$。两列行列式为 $-h^3\ne0$。这里只出现一个不同的特征值零，虽然它的代数重数为二，也没有两个**不同**的连续特征值被混叠。并且 $\Phi_h(0)=h>0$，定理 11.1 同样适用。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 对实数，固定 $h>0$ 时 $e^{h\lambda}$ 严格递增，所以不同实特征值不会合并。积分 $\Phi_h(\lambda)=\int_0^h e^{s\lambda}\,ds$ 对所有实 $\lambda$ 严格正，包括零。两个充分条件总成立。定理 11.1 的证明保留了 Jordan 块中的幂零项，不需要额外要求 $A$ 可对角化。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** $F(s)=B$ 为常矩阵，故 $W=T_0BB^\top$。每拍 $B_h=hB,A_h=I$，普通离散和为 $N h^2 BB^\top=hT_0BB^\top$。按实际能量除以 $h$，得到 $W_h=W$。也可见 $\mathcal K^*z$ 本来就是常值函数，逐段平均不会损失任何贡献。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** $F(s)=(T_0-s,1)^\top$，所以
+$$
+W=\begin{pmatrix}T_0^3/3&T_0^2/2\\T_0^2/2&T_0\end{pmatrix}.
+$$
+每段上第二分量已恒定；第一分量减掉均值相当于减去直线在段中点的值。因此每段只在第一对角元损失 $\int_{-h/2}^{h/2}s^2ds=h^3/12$，总缺失矩阵为 $\operatorname{diag}(T_0h^2/12,0)$。目标为 $(1,0)^\top$ 时，用两个逆的首个对角元，得 $E=12/T_0^3$，且
+$$
+E_h=\frac{12}{T_0(T_0^2-h^2)}
+\quad(N\ge2).
+$$
+若只有一段，终态映射的像是一条 $((T_0^2/2)u,T_0u)$ 的直线，给定目标不在其中；此时 $W_h$ 奇异，不能用其普通逆来算能量。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 原先每段恒值的输入在平分后仍是允许输入，所以原阶梯空间包含于新空间；对子空间的投影平方范数增大，故 $W_h\preceq W_{h/2}$，而到同一目标的可选集合变大，最小能量不增加。非嵌套网格没有这个包含关系。例如 $\omega=3,T_0=2\pi$ 的平面振子，$N=2$ 时每拍旋转角 $3\pi$、可达一维；$N=3$ 虽然间隔较小，每拍却旋转 $2\pi$，输入贡献恰为零，$W_h=0$。因此不存在仅按间隔排序的这种单调性。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** $F(s)=(\cos(T_0-s),\sin(T_0-s))^\top$。两分量平方在整圈各积成 $\pi$，交叉项为零，故 $W=\pi I$ 正定。$N=1$ 时 $h=2\pi$，积分 $B_h$ 两分量均为零，故 $W_h=B_hB_h^\top/h=0$。连续输入可分段利用方向变化，整圈只给一个常值却恰好全部抵消。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 从正交恒等式 $\|u_h-u_*\|_{L^2}^2=E_h(x)-E(x)$ 与 (12.3) 取平方根得到
+$$
+\|u_h-u_*\|_{L^2}\le\frac{\sqrt{2C}}{\alpha}\,h\,|x|.
+$$
+这里差值的**平方**是二阶，因此这一论证保证的才是一阶。要声称输入本身二阶，需给出额外结构或更强的四阶平方误差界，不能只改读能量指数。
+
+</div>
+
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 积分给 $P=b^2/(2a)$、$Q=c^2/(2a)$，所以 $\sigma=\sqrt{PQ}=|bc|/(2a)$。若 $x=S\tilde x$，两项为 $P/S^2$ 与 $S^2Q$。取 $S=(P/Q)^{1/4}=\sqrt{|b/c|}>0$，两项便都等于 $\sigma$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 两个标量通道独立，故 $P=\operatorname{diag}(2,25/8)$、$Q=\operatorname{diag}(1/2,1/200)$。逐项取乘积平方根得到 $(1,1/8)$。上题的缩放给 $S=\operatorname{diag}(\sqrt2,5)$。第二个通道的入口系数虽大，出口系数小且衰减更快，二者合成的过去到将来增益反而较小；不能只凭入口大小排序。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 换基给 $P'=T^{-1}PT^{-\mathsf T}$、$Q'=T^{\mathsf T}QT$，故 $P'Q'=T^{-1}PQT$，与 $PQ$ 相似。又 $PQ$ 与 $P^{1/2}QP^{1/2}$ 也相似，故其正特征值的平方根不变。$P$ 单独按合同而非相似变换；例如 $T=2I$ 就把 $P$ 的每个特征值除以四，虽然系统的输入输出无任何变化。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 输出为 $bc\,e^{-at}\int_{-\infty}^0 e^{as}u(s)\,ds$。这是非零秩一算子，两侧指数函数的 $L^2$ 范数都是 $1/\sqrt{2a}$，相乘给 $\|\mathcal H\|=|bc|/(2a)$。例如 $u(s)=\sqrt{2a}\,e^{as}$ 为单位长度输入，在 Cauchy–Schwarz 中达到等号。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** $P=\operatorname{diag}(1/2,0)$，$Q=\operatorname{diag}(1/2,1/4)$。过去输入只能生成形如 $(z,0)$ 的状态，未来输出的第一分量为 $e^{-t}z$，第二分量为零；标量第一通道非零，故 Hankel 秩一。在起始状态为零的输入输出问题中可只保留第一分量、第二输出补零；若允许独立指定非零的第二初始状态，第二输出会有自由衰减项，不能把此项也宣称无损删除。
+
+</div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 标量积分给 $\Sigma=\operatorname{diag}(1,1/4)$，所以上界为 $1/2$。取 $u_1=0$、$u_2=1$ 在 $[0,T]$ 上，随后关掉。输入能量为 $T$，误差第二分量在 $[0,T]$ 上为 $(1-e^{-3t})/2$。其平方积分除以 $T$ 趋于 $1/4$，故全输出误差与输入的范数之比的上确界至少 $1/2$，结合上界即精确等于 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** $A$ 的特征多项式为 $r^2+r+1$，根在左半平面。$A+A^{\mathsf T}=\operatorname{diag}(0,-2)=-BB^{\mathsf T}=-C^{\mathsf T}C$，所以两张唯一的 Gram 矩阵都是 $I_2$。保留第一状态时 $\dot{\hat x}=0$，自由解不衰减；其输出虽恒为零，内部不为 Hurwitz。两侧的平衡奇异值都是 $1$，定理的谱分离条件不成立。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 整块 $\Sigma_2=\sigma I_2$ 已满足单块定理，不论内有几项，那个交叉项都用同一个因子 $\sigma^2$ 抵消，给 $2\sigma$。对独立标量通道，令单个被删除通道的参数为 $(-a,b,c)$，则其 $\sigma=|bc|/(2a)$。只在这一通道输入越来越长的常值，输出在大部分输入区间趋于常值 $bc/a$，故增益上确界至少 $|bc|/a=2\sigma$；整块上界可达为上确界，不要求存在某个有限能量输入精确饱和。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 仍令 $V=z_-^{\mathsf T}\Sigma z_-+\sigma^2 z_+^{\mathsf T}\Sigma^{-1}z_+$。现在 $z_-(0)=(0,w_0)$、$z_+(0)=(2v_0,w_0)$，故
+$$
+V(0)=2\sigma\|w_0\|^2+4\sigma^2v_0^{\mathsf T}\Sigma_1^{-1}v_0.
+$$
+积分同一不等式，舍去非负的 $V(T)$，得到 $\|y-\hat y\|_{L^2(0,T)}^2\le4\sigma^2\|u\|_{L^2(0,T)}^2+V(0)$。初态贡献必须单列，零输入并不保证误差为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 保留两个状态，整块删去 $0.4$ 和 $0.1$，定理给 $2(0.4+0.1)=1$，满足要求。若只保留一个状态，定理给 $2(2+0.4+0.1)=5$，不能据它保证 $1.01$。因此最小有证书的阶数为二；这不是断定一阶的实际误差必定大于 $1.01$。
+
+</div>

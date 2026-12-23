@@ -69,6 +69,46 @@
       "title": "第十一章　张量双交换子与一般线性群的配对不变量"
     },
     {
+      "id": "noether-degree-bound-and-group-quotients",
+      "file": "12_noether_degree_bound_and_group_quotients.md",
+      "title": "第十二章　有限群的不变量，最多要用多高的次数"
+    },
+    {
+      "id": "invariant-parameters-and-free-module-bases",
+      "file": "13_invariant_parameters_and_free_module_bases.md",
+      "title": "第十三章　选好一组不变量坐标以后，整环怎样排成一张自由基"
+    },
+    {
+      "id": "modular-cyclic-shear-norms-and-transfer",
+      "file": "14_modular_cyclic_shear_norms_and_transfer.md",
+      "title": "第十四章　群的阶在域里等于零时，不变量还怎么找"
+    },
+    {
+      "id": "two-modular-shears-and-localization-saturation",
+      "file": "15_two_modular_shears_and_localization_saturation.md",
+      "title": "第十五章　两组剪切联动后，为什么多出一个混合不变量"
+    },
+    {
+      "id": "binary-quadratic-discriminants-and-closed-orbits",
+      "file": "16_binary_quadratic_discriminants_and_closed_orbits.md",
+      "title": "第十六章　二次型的判别式何时能把轨道认出来"
+    },
+    {
+      "id": "binary-cubic-brackets-discriminant-and-null-fiber",
+      "file": "17_binary_cubic_brackets_discriminant_and_null_fiber.md",
+      "title": "第十七章　三个线性因子怎样写出三次判别式"
+    },
+    {
+      "id": "binary-form-null-cones-and-affine-closed-orbits",
+      "file": "18_binary_form_null_cones_and_affine_closed_orbits.md",
+      "title": "第十八章　一条射影根为什么能把整个型推到零"
+    },
+    {
+      "id": "binary-quartic-invariants-and-cross-ratio-orbits",
+      "file": "19_binary_quartic_invariants_and_cross_ratio_orbits.md",
+      "title": "第十九章　四个射影根留下交比，也留下两个多项式不变量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

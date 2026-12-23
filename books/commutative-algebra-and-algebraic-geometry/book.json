@@ -99,6 +99,86 @@
       "title": "第十七章　分次完全交与 Hilbert–Samuel 重数"
     },
     {
+      "id": "tangent-cones-and-initial-ideals",
+      "file": "18_tangent_cones_and_initial_ideals.md",
+      "title": "第十八章　余切空间相同的两条曲线，为什么切锥不同"
+    },
+    {
+      "id": "extended-rees-algebras-and-flat-tangent-deformations",
+      "file": "19_extended_rees_algebras_and_flat_tangent_deformations.md",
+      "title": "第十九章　让同一条曲线连续走到它的切锥"
+    },
+    {
+      "id": "separated-schemes-and-diagonal",
+      "file": "20_separated_schemes_and_diagonal.md",
+      "title": "第二十章　为什么粘起来的空间需要检查对角线"
+    },
+    {
+      "id": "projective-spaces-and-universal-closedness",
+      "file": "21_projective_spaces_and_universal_closedness.md",
+      "title": "第二十一章　把无穷处补上以后，闭条件为什么不会丢失"
+    },
+    {
+      "id": "graded-modules-and-projective-twists",
+      "file": "22_graded_modules_and_projective_twists.md",
+      "title": "第二十二章　如何把一份齐次式看成射影空间上的截面"
+    },
+    {
+      "id": "cohomology-of-projective-twists",
+      "file": "23_cohomology_of_projective_twists.md",
+      "title": "第二十三章　沿着一个 Laurent 单项式计算所有上同调"
+    },
+    {
+      "id": "coherent-sheaves-and-serre-vanishing",
+      "file": "24_coherent_sheaves_and_serre_vanishing.md",
+      "title": "第二十四章　怎样让射影空间上的局部截面延伸出去"
+    },
+    {
+      "id": "geometric-hilbert-polynomials-and-arithmetic-genus",
+      "file": "25_geometric_hilbert_polynomials_and_arithmetic_genus.md",
+      "title": "第二十五章　从够大的次数读出所有次数的 Euler 示性数"
+    },
+    {
+      "id": "hypersurface-duality-and-adjunction",
+      "file": "26_hypersurface_duality_and_adjunction.md",
+      "title": "第二十六章　用一个齐次方程把射影空间的迹传给超曲面"
+    },
+    {
+      "id": "complete-intersection-trace-and-duality",
+      "file": "27_complete_intersection_trace_and_duality.md",
+      "title": "第二十七章　让顶次迹沿多条方程逐次下降"
+    },
+    {
+      "id": "finite-etale-trace-and-diagonal",
+      "file": "28_finite_etale_trace_and_diagonal.md",
+      "title": "第二十八章　有限覆盖有没有碰在一起：迹配对与对角线"
+    },
+    {
+      "id": "complete-local-finite-etale-algebras",
+      "file": "29_complete_local_finite_etale_algebras.md",
+      "title": "第二十九章　只看闭纤维：完备局部环上的有限 étale 代数"
+    },
+    {
+      "id": "local-cohomology-cech-and-koszul-powers",
+      "file": "30_local_cohomology_cech_and_koszul_powers.md",
+      "title": "第三十章　在原点有支撑：从幂次 Koszul 复形到增广 Čech 复形"
+    },
+    {
+      "id": "graded-local-duality-and-residue",
+      "file": "31_graded_local_duality_and_residue.md",
+      "title": "第三十一章　分次局部对偶：用 Laurent 留数换成 Ext"
+    },
+    {
+      "id": "artin-rees-and-exact-completion",
+      "file": "32_artin_rees_and_exact_completion.md",
+      "title": "第三十二章　Artin–Rees 引理与完备化的正合性"
+    },
+    {
+      "id": "completion-and-faithfully-flat-base-change",
+      "file": "33_completion_and_faithfully_flat_base_change.md",
+      "title": "第三十三章　把完备化认成张量换底"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"
@@ -107,6 +187,16 @@
       "id": "sources",
       "file": "SOURCES.md",
       "title": "研究资料与来源"
+    },
+    {
+      "id": "regular-ideal-graded-ring-and-normal-cone",
+      "file": "34_regular_ideal_graded_ring_and_normal_cone.md",
+      "title": "第三十四章　正则方程的每一阶法向项为什么没有额外关系"
+    },
+    {
+      "id": "blowup-charts-exceptional-divisor-and-normal-line",
+      "file": "35_blowup_charts_exceptional_divisor_and_normal_line.md",
+      "title": "第三十五章　吹起的例外除子是怎样从法锥射影化来的"
     },
     {
       "id": "solutions",

@@ -16,6 +16,14 @@
 7. [双尺度梯度分解与强正确子](07_two_scale_gradient_decomposition_and_strong_correctors.md)
 8. [通量势与 Dirichlet 边界条带](08_flux_corrector_and_dirichlet_boundary_strip.md)
 9. [用对偶法得到温度的平方积分误差率](09_duality_and_l2_homogenization_rate.md)
+10. [一维非周期通量与正确子](10_one_dimensional_nonperiodic_flux_homogenization.md)
+11. [随机分层均匀化与有限层波动](11_random_layer_homogenization_and_fluctuations.md)
+12. [稳态温度接近，冷却过程什么时候也接近](12_heat_semigroups_from_elliptic_inverse_operators.md)
+13. [过了初始瞬间，热方程的误差怎样按时间衰减](13_quantitative_heat_and_step_source_responses.md)
+14. [各向异性层的有效系数，不能沿每个坐标各取一次平均](14_anisotropic_laminate_block_formula_and_coupling.md)
+15. [把通量转九十度，棋盘的有效导率就能算出来](15_planar_flux_duality_and_self_dual_checkerboards.md)
+16. [两相极化与 Hashin–Shtrikman 界](16_two_phase_polarization_and_hashin_shtrikman_bounds.md)
+17. [中性包覆球与准确的有效导热系数](17_neutral_coated_balls_and_exact_effective_conductivity.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,4 +31,8 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第六章展开周期小胞、证明双尺度紧性；第七章由梯度分解得到胞方程与全局强正确子。第八、九章在光滑周期系数和边界下用反对称通量势控制内部残差，用边界条带与对偶法分别得到能量和平方积分误差率。
+第六章展开周期小胞、证明双尺度紧性；第七章由梯度分解得到胞方程与全局强正确子。第八、九章在光滑周期系数和边界下用反对称通量势控制内部残差，用边界条带与对偶法分别得到能量和平方积分误差率。第十、十一章转向一维非周期与随机层，利用显式通量证明弱星均匀化、梯度正确子和有限层表观系数波动。
+
+第十二章从稳态逆算子出发重建瞬态冷却与初层；第十三章进一步估计起始温度及持续热源的误差。
+
+第十六章用极化场和梯度投影求两相导热迹的上下界；第十七章逐球匹配温度与通量，构造取到两个界的周期材料。

@@ -79,6 +79,66 @@
       "title": "第十三章　按法向分账：投影、周长与平面 Wulff 不等式"
     },
     {
+      "id": "mean-width-and-total-curvature",
+      "file": "14_mean_width_and_total_curvature.md",
+      "title": "第十四章　三维外层的二阶系数：棱角、曲率与平均宽度"
+    },
+    {
+      "id": "intrinsic-volume-valuations-and-urysohn",
+      "file": "15_intrinsic_volume_valuations_and_urysohn.md",
+      "title": "第十五章　不靠外层坐标的内在体积，与平均宽度的极值"
+    },
+    {
+      "id": "john-ellipsoid-and-contact-certificates",
+      "file": "16_john_ellipsoid_and_contact_certificates.md",
+      "title": "第十六章　最大的内接椭球，怎样由有限个接触点作证"
+    },
+    {
+      "id": "sharp-ellipsoid-rounding-and-loewner-duality",
+      "file": "17_sharp_ellipsoid_rounding_and_loewner_duality.md",
+      "title": "第十七章　内接椭球能把任意凸体夹得多圆"
+    },
+    {
+      "id": "planar-minkowski-existence-and-balanced-measures",
+      "file": "18_planar_minkowski_existence_and_balanced_measures.md",
+      "title": "第十八章　只给各方向的边长，能把凸图形拼回来吗"
+    },
+    {
+      "id": "planar-minkowski-stability-and-balanced-discretization",
+      "file": "19_planar_minkowski_stability_and_balanced_discretization.md",
+      "title": "第十九章　那些法向稍有测偏，拼回的图形会差多少"
+    },
+    {
+      "id": "fractional-helly-and-weighted-depth",
+      "file": "20_fractional_helly_and_weighted_depth.md",
+      "title": "第二十章　只知道一部分小组相交，能推出多少凸集共用一个点"
+    },
+    {
+      "id": "simplex-selection-and-weak-epsilon-nets",
+      "file": "21_simplex_selection_and_weak_epsilon_nets.md",
+      "title": "第二十一章　不从原样本里挑点，怎样命中所有装得很满的凸集"
+    },
+    {
+      "id": "tverberg-partitions-by-tensor-lifting",
+      "title": "第二十二章　把点分成几组，才能让所有凸包在同一点相遇",
+      "file": "22_tverberg_partitions_by_tensor_lifting.md"
+    },
+    {
+      "id": "tolerant-tverberg-and-line-threshold",
+      "title": "第二十三章　组标签不许变，删掉多少点还能留下公共交集",
+      "file": "23_tolerant_tverberg_and_line_threshold.md"
+    },
+    {
+      "id": "dehn-sommerville-and-spherical-links",
+      "title": "第二十四章　数完顶点和棱，还有哪些面的数目已经被决定",
+      "file": "24_dehn_sommerville_and_spherical_links.md"
+    },
+    {
+      "id": "cyclic-polytopes-and-gale-evenness",
+      "title": "第二十五章　把顶点放在矩曲线上，哪些点会合成一个面",
+      "file": "25_cyclic_polytopes_and_gale_evenness.md"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

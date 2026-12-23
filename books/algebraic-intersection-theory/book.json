@@ -69,6 +69,76 @@
       "title": "第十一章　吹起平面的一点，为什么多出一个负的自交数"
     },
     {
+      "id": "projective-complete-intersections-and-hilbert-lengths",
+      "file": "12_projective_complete_intersections_and_hilbert_lengths.md",
+      "title": "第十二章　有限个射影交点，为什么总重数是次数之积"
+    },
+    {
+      "id": "flat-specialization-of-intersection-length",
+      "file": "13_flat_specialization_of_intersection_length.md",
+      "title": "第十三章　几个交点挤到一起，怎样保证总重数不丢"
+    },
+    {
+      "id": "grassmannian-scheme-charts-and-tangents",
+      "file": "14_grassmannian_scheme_charts_and_tangents.md",
+      "title": "第十四章　先选一组行，给子空间的变化定坐标"
+    },
+    {
+      "id": "schubert-cells-and-an-intersection-cycle",
+      "file": "15_schubert_cells_and_an_intersection_cycle.md",
+      "title": "第十五章　两条位置条件如何分成两个交叉分量"
+    },
+    {
+      "id": "four-skew-lines-and-eigenline-scheme",
+      "file": "16_four_skew_lines_and_eigenline_scheme.md",
+      "title": "第十六章　四条直线的公截线：把交叉化成特征方向"
+    },
+    {
+      "id": "tautological-chern-classes-and-grassmannian-chow-ring",
+      "file": "17_tautological_chern_classes_and_grassmannian_chow_ring.md",
+      "title": "第十七章　两种平面循环与 Grassmann 概形的 Chow 环"
+    },
+    {
+      "id": "rank-two-projective-bundles-and-symmetric-chern-classes",
+      "file": "18_rank_two_projective_bundles_and_symmetric_chern_classes.md",
+      "title": "第十八章　射影丛上的一根直线：由二阶关系计算对称幂"
+    },
+    {
+      "id": "twenty-seven-lines-on-a-smooth-cubic-surface",
+      "file": "19_twenty_seven_lines_on_a_smooth_cubic_surface.md",
+      "title": "第十九章　三次曲面上的二十七条直线"
+    },
+    {
+      "id": "conic-pencil-from-a-line-on-a-cubic-surface",
+      "file": "20_conic_pencil_from_a_line_on_a_cubic_surface.md",
+      "title": "第二十章　沿一条直线翻动平面，为什么恰好有五个碎成两线的截面"
+    },
+    {
+      "id": "cubic-surface-line-incidence-and-tritangent-planes",
+      "file": "21_cubic_surface_line_incidence_and_tritangent_planes.md",
+      "title": "第二十一章　二十七条线怎样两两相交"
+    },
+    {
+      "id": "six-point-blowup-and-cubic-line-classes",
+      "file": "22_six_point_blowup_and_cubic_line_classes.md",
+      "title": "第二十二章　六点吹起与三次曲面的直线类"
+    },
+    {
+      "id": "schlafli-double-sixes-and-e6-reflections",
+      "file": "23_schlafli_double_sixes_and_e6_reflections.md",
+      "title": "第二十三章　Schläfli 双六与 E₆ 反射"
+    },
+    {
+      "id": "euler-characteristic-of-plane-blowups",
+      "file": "24_euler_characteristic_of_plane_blowups.md",
+      "title": "第二十四章　平面吹起后，例外曲线怎样逐阶改变 Euler 特征"
+    },
+    {
+      "id": "fat-point-linear-systems-and-fixed-lines",
+      "file": "25_fat_point_linear_systems_and_fixed_lines.md",
+      "title": "第二十五章　胖点条件何时独立，何时把一条直线变成固定分量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

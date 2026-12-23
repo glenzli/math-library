@@ -64,6 +64,46 @@
       "title": "第十章　单摆走到顶点为什么要花无限久"
     },
     {
+      "id": "ideal-velocity-constraints-and-reaction-forces",
+      "file": "11_ideal_velocity_constraints_and_reaction_forces.md",
+      "title": "第十一章　速度被横向限制时，约束力如何出现"
+    },
+    {
+      "id": "chaplygin-sleigh-and-asymptotic-direction",
+      "file": "12_chaplygin_sleigh_and_asymptotic_direction.md",
+      "title": "第十二章　无耗散的滑橇为何最终朝固定方向滑行"
+    },
+    {
+      "id": "euler-top-and-principal-axis-stability",
+      "file": "13_euler_top_and_principal_axis_stability.md",
+      "title": "第十三章　自由刚体为什么只有中间主轴不稳"
+    },
+    {
+      "id": "euler-top-separatrix-and-polhode-period",
+      "file": "14_euler_top_separatrix_and_polhode_period.md",
+      "title": "第十四章　越贴近中间轴的分界，为什么翻一次越久"
+    },
+    {
+      "id": "heavy-symmetric-top-and-nutation-quadrature",
+      "file": "15_heavy_symmetric_top_and_nutation_quadrature.md",
+      "title": "第十五章　重陀螺怎样只剩下一条章动曲线"
+    },
+    {
+      "id": "regular-precession-and-sleeping-top-stability",
+      "file": "16_regular_precession_and_sleeping_top_stability.md",
+      "title": "第十六章　稳定的进动和守得住的竖直旋转"
+    },
+    {
+      "id": "time-dependent-oscillator-and-ermakov-invariant",
+      "file": "17_time_dependent_oscillator_and_ermakov_invariant.md",
+      "title": "第十七章　频率随时间改了，振子的周期轮廓还能怎样固定下来"
+    },
+    {
+      "id": "adiabatic-action-of-slowly-varying-oscillators",
+      "file": "18_adiabatic_action_of_slowly_varying_oscillators.md",
+      "title": "第十八章　频率慢慢换，什么量能在很长时间里几乎不变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

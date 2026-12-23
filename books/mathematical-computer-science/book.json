@@ -64,6 +64,36 @@
       "title": "第十章　把任意栈运行写成配对括号"
     },
     {
+      "id": "context-free-language-emptiness-finiteness-and-witnesses",
+      "file": "11_context_free_language_emptiness_finiteness_and_witnesses.md",
+      "title": "第十一章　文法有没有产出，产出会不会一直变长"
+    },
+    {
+      "id": "parse-tree-counts-and-algebraic-series",
+      "file": "12_parse_tree_counts_and_algebraic_series.md",
+      "title": "第十二章　数推导树，还是数不同的字：文法如何给出代数级数"
+    },
+    {
+      "id": "residual-languages-and-myhill-nerode",
+      "title": "第十三章　读过的开头能不能忘：剩余语言与最少状态",
+      "file": "13_residual_languages_and_myhill_nerode.md"
+    },
+    {
+      "id": "dfa-partition-refinement-and-equivalence-certificates",
+      "title": "第十四章　两个状态真的不同吗：分割细化与最短反例",
+      "file": "14_dfa_partition_refinement_and_equivalence_certificates.md"
+    },
+    {
+      "id": "visibly-pushdown-nested-summaries-and-determinization",
+      "file": "15_visibly_pushdown_nested_summaries_and_determinization.md",
+      "title": "第十五章　括号告诉机器何时入栈，非确定选择还能留下多少"
+    },
+    {
+      "id": "visibly-pushdown-relative-complement-and-witnesses",
+      "file": "16_visibly_pushdown_relative_complement_and_witnesses.md",
+      "title": "第十六章　两套括号规则不一样，能不能找出一条反例词"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -59,6 +59,56 @@
       "title": "第九章　一维迭代何时停在固定点，何时来回摆"
     },
     {
+      "id": "positive-matrix-recurrences-and-perron-limits",
+      "file": "10_positive_matrix_recurrences_and_perron_limits.md",
+      "title": "第十章　正矩阵递推为何只剩一种长期比例"
+    },
+    {
+      "id": "irreducible-matrix-recurrences-and-cyclic-classes",
+      "file": "11_irreducible_matrix_recurrences_and_cyclic_classes.md",
+      "title": "第十一章　有了零条目，矩阵递推为什么可能周期轮换"
+    },
+    {
+      "id": "periodic-matrix-recurrences-and-floquet-multipliers",
+      "file": "12_periodic_matrix_recurrences_and_floquet_multipliers.md",
+      "title": "第十二章　系数每隔几步重复，怎样判断递推的长期行为"
+    },
+    {
+      "id": "periodic-forcing-and-resonance-for-recurrences",
+      "file": "13_periodic_forcing_and_resonance_for_recurrences.md",
+      "title": "第十三章　每轮输入相同，解什么时候也能每轮相同"
+    },
+    {
+      "id": "discrete-ground-state-transform-and-gap",
+      "file": "14_discrete_ground_state_transform_and_gap.md",
+      "title": "第十四章　除以最低模态以后，差分能量为什么只剩相邻落差"
+    },
+    {
+      "id": "jacobi-eigenvector-nodes-and-signed-energies",
+      "file": "15_jacobi_eigenvector_nodes_and_signed_energies.md",
+      "title": "第十五章　第几个差分模态，为什么正好变那么多次号"
+    },
+    {
+      "id": "jacobi-boundary-resolvent-and-spectral-measure",
+      "file": "16_jacobi_boundary_resolvent_and_spectral_measure.md",
+      "title": "第十六章　只从链的左端测量，能否读回整条差分链"
+    },
+    {
+      "id": "boundary-rank-one-perturbation-and-two-spectra-inverse",
+      "file": "17_boundary_rank_one_perturbation_and_two_spectra_inverse.md",
+      "title": "第十七章　只改一个端点，两份频率怎样确定整条链"
+    },
+    {
+      "id": "frechet-differences-and-generalized-polynomials",
+      "file": "18_frechet_differences_and_generalized_polynomials.md",
+      "title": "第十八章　同一步长的高阶差全是零，为什么会逼出多项式"
+    },
+    {
+      "id": "hyers-stability-dyadic-scales-and-critical-exponent",
+      "file": "19_hyers_stability_dyadic_scales_and_critical_exponent.md",
+      "title": "第十九章　加法只近似成立，能不能找到一条真正加性的函数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

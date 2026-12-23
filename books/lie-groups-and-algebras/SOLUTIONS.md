@@ -865,3 +865,293 @@ $$
 **练习 13.5 题解。** 令 $e_k(z)$ 为所有 $k$ 个不同变量之积的和。逐项展开 $V$，再乘 $e_k$，相当于在每项中选择 $k$ 个不同列；该项中的列通过置换与行一一对应。因此 $e_kV$ 等于把基线指数中的 $k$ 个不同位置各加 $1$，对所有位置选择求行列式之和。若选择了第 $i>1$ 行但没有选第 $i-1$ 行，则被抬高的第 $i$ 行指数与其上行相等，行列式为零。故唯一非零选择恰为前 $k$ 行；其指数仍严格递减，商为 $s_{(1^k,0^{n-k})}$，其中 $1^k$ 表示连续 $k$ 个 $1$。由 $\det(I+tU)=\prod_j(1+tz_j)=\sum_{k=0}^n t^k e_k(z)$，以及这些函数的单位范数与相互正交，平方积分即得 $\sum_{k=0}^n |t|^{2k}$。
 
 </div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** $p=1,q=2$，故 $j=0,1$。当 $j=0$ 时 $h_0=u_1u_2^2$，最高权为 $3$；末项是 $F^3h_0=3!v_1v_2^2$，再下一项为零。当 $j=1$ 时 $h_1=Du_2$，最高权为 $1$；因 $FD=0$，末项为 $Fh_1=Dv_2$，$F^2h_1=0$。两条链分别给 $V_3$ 和 $V_1$，维数和 $4+2=6$，等于原张量积的 $2\cdot3$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** 直接求导得
+$$
+F(u_1u_2)=v_1u_2+u_1v_2,\qquad
+F^2(u_1u_2)=2v_1v_2,\qquad F^3(u_1u_2)=0.
+$$
+这三项都在交换两组变量时不变，可以取 $u_1u_2,v_1u_2+u_1v_2,v_1v_2$ 作对称部分的基。$D=u_1v_2-v_1u_2$ 是反对称部分的基。因为同时作用的矩阵行列式为 $1$，反对称部分上的群作用是平凡的。对称部分是最高权 $2$ 的三维不可约，显然不是平凡作用：仅对角圆周作用就不固定权 $2$ 的 $u_1u_2$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** $V_3\otimes V_3$ 中由 $j=0,1,2,3$ 依次得到 $V_6,V_4,V_2,V_0$。交换标量为 $(-1)^j$，故 $\operatorname{Sym}^2V_3\simeq V_6\oplus V_2$，维数 $7+3=10$；$\bigwedge^2V_3\simeq V_4\oplus V_0$，维数 $5+1=6$。$V_3$ 是四维空间，两个维数分别是 $4\cdot5/2$ 和 $4\cdot3/2$，相加为 $16$。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** (14.3) 从 $|2-1|=1$ 到 $2+1=3$，所以 $U_2\otimes U_1\simeq U_1\oplus U_2\oplus U_3$。三项维数为 $3,5,7$，总和 $15$，等于 $(2\cdot2+1)(2\cdot1+1)$。一个不变向量会张成平凡的 $U_0$ 模，但分解中没有 $U_0$，故不变子空间为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** 不变张量对应等变映射 $V_r^*\to V_p\otimes V_q$。有限维不可约表示的对偶仍不可约：若对偶中有非零真不变子空间，其在原空间中的零化子也是非零真不变子空间。因维数 $r+1$ 在第十一章的不可约列表中只对应 $V_r$，故 $V_r^*\simeq V_r$。Schur 引理与 (14.1) 于是给出：当且仅当 $|p-q|\le r\le p+q$ 且 $p+q-r$ 为偶数，不变空间为一维，其余为零。
+
+在一维情形，令 $D_{ij}=u_i v_j-v_i u_j$，构造
+$$
+D_{12}^{(p+q-r)/2}D_{13}^{(p+r-q)/2}D_{23}^{(q+r-p)/2}.
+$$
+指数由三角不等式与奇偶保证为非负整数；分别把含各组变量的两项指数相加，所得次数为 $p,q,r$。每个行列式独立地在同时群作用下保持，且其乘积在多项式整环中非零。因此这正是一个不变空间生成元。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解答。** $\Delta Z^2=2$、$\Delta r^2=6$，所以
+$$
+Z^2=\bigl(Z^2-r^2/3\bigr)+r^2/3 .
+$$
+括号内为二次调和部分，末项是 $r^2$ 乘常数。又 $\Delta Z^3=6Z$，而 (15.2) 取 $j=d=1$ 得 $\Delta(r^2Z)=10Z$，所以
+$$
+Z^3=\bigl(Z^3-3r^2Z/5\bigr)+3r^2Z/5.
+$$
+括号内为三次调和多项式，$Z$ 自身为一次调和多项式。唯一性由命题 15.1 保证，不是任取一个低次项都可以。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解答。** 可取 $XY,XZ,YZ,X^2-Y^2,2Z^2-X^2-Y^2$。前三式二阶同变量导数全零，两条对角式的 Laplace 导数相消；比较交叉项与后三个平方的系数可知五式线性无关，故已成基。对圆周作用，另一组基为
+$$
+u^2,\quad uZ,\quad 2Z^2-uv,\quad vZ,\quad v^2 .
+$$
+这里 $uv=X^2+Y^2$，所以中间项也调和，其他项直接消去二阶导。五个权依次为 $-2,-1,0,1,2$，各不相同，因此同样线性无关。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解答。** $K_1(\xi,\omega)=1+\xi\cdot\omega$，故 $T_1 1=1$，因为归一化面积下坐标积分为零。若 $f(\omega)=\omega_i$，则
+$$
+T_1f(\xi)=\sum_{j=1}^3 \xi_j\int_{S^2}\omega_j\omega_i\,d\sigma(\omega)=\xi_i/3.
+$$
+积分等于 $\delta_{ij}/3$：面积测度关于坐标镜像对称，异坐标积积分为零；三项同坐标平方由旋转对称相等且和恒一。$\xi_i$ 已经在 $\mathscr Y_1$ 内，真正的正交投影必须保持它不变，而 $T_1$ 把它缩为三分之一，因此不是所问的正交投影。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解答。** 由练习 15.1，直接整理
+$$
+fh=Z^3-r^2Z/3
+=\bigl(Z^3-3r^2Z/5\bigr)+\frac{4}{15}\,r^2Z .
+$$
+限制到球面，前项是三次球谐，后项是 $(4/15)Z$，为一次球谐。一般地，一次和二次齐次代表的乘积是 $P_3$ 的元素，而 $P_3=\mathcal H_3\oplus r^2\mathcal H_1$，限制以后目标只有 $U_3,U_1$ 两种类型。逐点相乘与旋转作用交换，故定义等变映射 $U_1\otimes U_2\to U_3\oplus U_1$。第十四章告诉我们源还含 $U_2$，但目标没有与它同构的不可约分量，由 Schur 引理，其像必为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解答。** 对任意 $f\in L^2(S^2,\sigma)$，
+$$
+\int_{S^2} Q_\ell(\xi,\omega)f(\omega)\,d\sigma(\omega)
+=\sum_j e_j(\xi)\langle f,e_j\rangle,
+$$
+正是投到 $\mathscr Y_\ell$ 的正交投影。换一组正交归一基等于对基向量施加酉矩阵，展开核中的两个求和，酉矩阵与其共轭的内积消为 Kronecker 符号，所以核逐点不变。旋转也送一组正交归一基到另一组，因此 $Q_\ell(g\xi,g\omega)=Q_\ell(\xi,\omega)$。在对角线上，旋转能把任一点送到另一个点，故对角值常数；它的积分是 $\sum_j\int |e_j|^2\,d\sigma=2\ell+1$，由归一化便知常值 $2\ell+1$。当 $\ell=1$，由上一题的面积积分可取 $e_j(\xi)=\sqrt3\,\xi_j$，故 $Q_1(\xi,\omega)=3\,\xi\cdot\omega$。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 指数列为 $\lambda+\delta^{(3)}=(5,2,-1)$，故
+$$
+\dim V_\lambda=(5-2)\frac{5-(-1)}2(2-(-1))=27.
+$$
+对所有特征坐标同时乘 $c$，分子各项的总次数是 $|\lambda+\delta^{(3)}|$，分母为 $|\delta^{(3)}|$，差为 $|\lambda|=3$。因此中心元素 $cI$ 作用为 $c^3$。将 $\lambda$ 每项加一得到 $(4,2,0)$；在交替分子的每列提出相应的坐标一次，便知 $s_{(4,2,0)}=(z_1z_2z_3)s_\lambda$，所以 $V_\lambda\cong V_{(4,2,0)}\otimes(\det)^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 在第 $j$ 列提出 $1+t z_j$，得 $D_{\delta^{(n)}}\prod_j(1+t z_j)$，其中 $t^k$ 的系数是 $D_{\delta^{(n)}} e_k$。另一方面，逐行展开行列式，某一项对应选 $k$ 行并将其指数各升一。如果某行 $i>1$ 被选而上一行没选，那么两行的指数都成了 $n-i+1$，行列式为零。因此非零项只能选择最上面连续的 $k$ 行，得到 $D_{\delta^{(n)}+(1,\ldots,1,0,\ldots,0)}$，且不需要任何行交换。约去分母给出 $e_k=s_{(1,\ldots,1,0,\ldots,0)}$。它是外幂的特征标，故这就是外幂的最高权。
+
+标准表示的对偶特征标是 $\sum_jz_j^{-1}=e_{n-1}/e_n$，即第 $n-1$ 外幂的特征标再乘行列式的逆。将其最高权每项减一，得到 $(0,\ldots,0,-1)$。这也适用于 $n=1$，此时 $e_0=1$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 设 $N=n(n-1)/2$，$a_i=\lambda_i+n-i$，及 $\lambda'_i=-\lambda_{n+1-i}$。将 $z$ 换成 $z^{-1}$ 先使分子指数成为 $-a_i$；反转各行后，指数变为 $-a_{n+1-i}$，并得到一个符号 $(-1)^N$。再把每个指数加 $n-1$，就是 $\lambda'_i+n-i$，这相当于在分子乘 $\prod_j z_j^{n-1}$。分母对应 $\lambda=0$，反转后同样得到符号 $(-1)^N$ 和同一坐标乘积；坐标乘积、符号都相消。因此 $s_\lambda(z^{-1})=s_{\lambda'}(z)$。对角群上的对偶特征标是原特征标把各权取逆，故 $V_\lambda^\ast\cong V_{\lambda'}$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** (16.2) 的每个因子至少为一，且若 $\lambda_i>\lambda_j$，该项严格大于一。因此维数为一当且仅当各坐标相等；同减这个整数即化为平凡表示，所以这些恰是行列式的整数幂。
+
+对 $n=3$，记 $u=\lambda_1-\lambda_2,\ v=\lambda_2-\lambda_3$，均非负整数，则
+$$
+\dim V_\lambda=\frac{(u+1)(v+1)(u+v+2)}2 .
+$$
+若 $u+v=0$，维数为一；若 $u+v=1$，维数为三。若 $u+v\ge2$，则 $(u+1)(v+1)\ge u+v+1\ge3$ 且另一因子至少为 $4$，维数至少六。故没有二维不可约；三维只在差分为 $(1,0)$ 或 $(0,1)$，即标准表示或其二次外幂，分别允许任意行列式扭曲。后者是标准表示的对偶再张量行列式，因此也可说是标准表示及其对偶的全部行列式扭曲。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 令 $\delta=\delta^{(n)}$。先将 $e_1D_\delta$ 按 (13.2) 展开，只有第一行加一不撞到上一行，故得到 $D_{\delta+(1,0,\ldots,0)}$。再乘一次 $e_1$，指数可以在第一行再升一，或在第二行升一；其他行升一都与上一行重合。两个非零结果已严格递减，所以无排序符号，约去分母得到
+$$
+e_1^2=s_{(2,0,\ldots,0)}+s_{(1,1,0,\ldots,0)}.
+$$
+第二项是 $\bigwedge^2 V_0$ 的特征标。交换两个张量因子把 $V_0\otimes V_0$ 分为对称和交替两部分，故 $\operatorname{Sym}^2 V_0$ 的特征标为第一项，其最高权为 $(2,0,\ldots,0)$。维数乘积只剩 $i=1$ 的各对，给
+$$
+\prod_{j=2}^{n}\frac{j+1}{j-1}=\frac{n(n+1)}2,
+$$
+和对称二次单项式的数目一致。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 第一圆周的整数 $\mu$ 必在 $-1\le\mu\le2$，各值一次。因 $|\lambda|=1$，第二圆周指数为 $1-\mu$，所以四个权是
+$$
+z^{-1}t^2,\qquad t,\qquad z,\qquad z^2t^{-1}.
+$$
+不能把 $1-\mu$ 强行看成非负的次数；原表示含负的最高权坐标。事实上这个表示是三次对称幂张量 $(\det)^{-1}$，同时把两个坐标指数各降一，就给出同一组权。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 第二行须有 $1\le\mu_1\le3$ 而 $\mu_2=1$ 固定。故分量依次是
+$$
+V_{(1,1)}\boxtimes\mathbb C_{3},\qquad
+V_{(2,1)}\boxtimes\mathbb C_{2},\qquad
+V_{(3,1)}\boxtimes\mathbb C_{1}.
+$$
+其中圆周指数等于 $5-|\mu|$。三项维数是 $1,2,3$，和为六。由第十六章，原指数列 $(5,2,1)$ 的维数乘积为 $(5-2)(5-1)(2-1)/2=6$，与分支计算一致。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** $\mu$ 可以是 $(1,0),(1,1),(2,0),(2,1),(3,0),(3,1)$，其允许的底行数依次为 $2,1,3,2,4,3$，故交错表总数为 $15$。要求权 $z_1 z_2^2 z_3$ 时，第一个行和必须为 $1$，第二个必须为 $1+2=3$，第三个确为 $4$。因此可用的整行序列只剩
+$$
+(3,1,0)\succ(2,1)\succ(1),\qquad
+(3,1,0)\succ(3,0)\succ(1).
+$$
+其中两条的底行 $1$ 都落在第二行的两端之间，所以权重数为二；这也解释了限制每次无重为什么不妨碍最后的一个环面权出现多次。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 乘 $(\det)^q$ 将顶行改为 $\lambda+q(1,\ldots,1)$，因为交替分子每列提出 $z_j^q$。于是每个交错允许区间整体平移 $q$，新第二行为 $\mu+q(1,\ldots,1)$，圆周指数同时由
+$$
+|\lambda|+nq-\bigl(|\mu|+(n-1)q\bigr)=|\lambda|-|\mu|+q
+$$
+给出，符合行列式在分块对角群上的分解。标准 $\mathrm U(3)$ 表示的对偶对应 $\lambda=(0,0,-1)$。其第二行只能是 $(0,0)$ 或 $(0,-1)$，相应末坐标权为 $-1,0$，故分解为
+$$
+V_{(0,0)}\boxtimes\mathbb C_{-1}
+\ \oplus\ V_{(0,-1)}\boxtimes\mathbb C_{0}.
+$$
+这正是第三坐标的对偶直线以及前两坐标的标准对偶。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** $\mathrm U(n-1)$ 的不变子空间只能来自平凡分量 $\mu=(0,\ldots,0)$。它交错于 $\lambda$ 当且仅当对每个 $i<n$ 有 $\lambda_i\ge0\ge\lambda_{i+1}$，即
+$$
+\lambda_1\ge0,\qquad \lambda_2=\cdots=\lambda_{n-1}=0,\qquad \lambda_n\le0
+$$
+（$n=2$ 时中间没有条件）。若满足，不变子空间维数为一，因分支无重；末坐标圆周的指数是 $|\lambda|=\lambda_1+\lambda_n$。$\lambda=(2,1,0)$ 有非零中间坐标，故无不变向量；$\lambda=(2,0,-1)$ 满足条件，得到一条权为 $1$ 的不变线，即末坐标 $t$ 作用为乘 $t$。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+由矩阵单位轨道计数，\(\dim\mathcal U=\binom{4+3-1}{3}=20\)。若 \(\sum_\sigma a_\sigma P_\sigma=0\)，限制到那三个仅在一个位置放 \(e_2\)、其余放 \(e_1\) 的基张量。把该位置从 \(i\) 送到 \(j\) 的恰有两个置换；若一个是 \(\sigma\)，另一个就是 \(\sigma\tau\)，其中 \(\tau\) 交换除 \(i\) 外的两个位置。相应矩阵元为零给出 \(a_{\sigma\tau}=-a_\sigma\)。当 \(i\) 遍历三个位置，这对任意对换 \(\tau\) 成立，故由所有对换生成 \(S_3\)，必 \(a_\sigma=\operatorname{sgn}(\sigma)a_1\)。而带符号总和确实为零，因为每个三位置基张量必重复一个基向量。关系空间一维，\(\dim\mathcal S=5\)。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+对称块的基由 \(e_i\otimes e_i\) 与 \(e_i\otimes e_j+e_j\otimes e_i\)（\(i<j\)）组成，维数 \(n(n+1)/2\)；交替块用 \(e_i\otimes e_j-e_j\otimes e_i\)（\(i<j\)），维数 \(n(n-1)/2\)。当 \(n=2\)，交替块由 \(e_1\otimes e_2-e_2\otimes e_1\) 张成；施加 \(U^{\otimes2}\) 后，\(e_1\otimes e_2\) 的系数为 \(U_{11}U_{22}-U_{12}U_{21}=\det U\)，而其余系数由交替性定下。因此它是一维行列式表示。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+对任一 \(U\in\mathrm U(n)\)，取模为一的 \(z\) 使 \(z^n=\det U\)，则 \(S=z^{-1}U\in\mathrm{SU}(n)\)，且 \(U^{\otimes r}=z^r S^{\otimes r}\)。乘标量不影响能否交换，而且酉群每个张量算子已在特殊酉群的复线性张成中。两群的张成与交换代数遂相同。可是被一个算子族逐点固定与被其每个元素的任意标量倍固定不同。具体地，在 \(r=n\)，非零全交替张量 \(\sum_{\sigma\in S_n}\operatorname{sgn}(\sigma)e_{\sigma(1)}\otimes\cdots\otimes e_{\sigma(n)}\) 被 \(U^{\otimes n}\) 乘 \(\det U\)，由展开行列式可见。因此它被特殊酉群固定，却不被一般酉矩阵固定。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+两个子空间分别为 \((\bigwedge^2 V)\otimes V\) 和 \(V\otimes(\bigwedge^2 V)\) 在张量空间中的像，均为二维；按第 2 题 \(\bigwedge^2 V\) 带行列式作用，所以两块的表示都是 \(\det\otimes V\)。交集的向量被 \((12),(23)\) 都乘 \(-1\)。这两个对换生成 \(S_3\)，故这样的向量全交替；但在两个基向量的三重张量中，各基张量总有重复，交替张量必为零。于是两块之和为直和，维数 \(4\)。两块分别与全对称空间正交，因为各自和全对称空间属于某次自伴翻转的相反特征值。全对称空间由按 \(e_2\) 出现次数 \(0,1,2,3\) 形成的四个轨道和张成，维数 \(4\)，它的正交补正好就是这一直和。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+固定前 \(r-1\) 个输入基向量，补末位置 \(e_u\) 后作置换，然后取与末位置 \(e_u\) 的内积，对 \(u=1,\ldots,n\) 求和。若 \(r\) 不动，则每个 \(u\) 存活，对前面已实施 \(P_{\widehat\sigma}\)，所以得到 \(nP_{\widehat\sigma}\)。若 \(r\) 非不动点，设 \(\sigma(a)=r,\ \sigma(r)=b\)，其中 \(a,b\le r-1\)。输出末位置是原位置 \(a\) 的基向量，所以只有与它相同的那个 \(u\) 存活。此 \(e_u\) 已被送到位置 \(b\)，恰相当于删去 \(r\) 后把原来的 \(a\) 直接送到 \(b\)，其余移动不变，得到 \(P_{\widehat\sigma}\)。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+对第一式，\(\mathbf i=\mathbf j=(1,1)\)，故两个行置换都保留；\(\mathbf a=\mathbf b=(1,2)\) 使列端只保留恒等。取 \(G^{-1}\) 第一列的两项相加，得 \((1-1/n)/(n^2-1)=1/[n(n+1)]\)。对第二式，行和列都为 \((1,2)\)，两端都只保留恒等，得 \(1/(n^2-1)\)。同理，若同一列而不同行，矩 \(1/[n(n+1)]\) 不变，这时是两个列置换与一个行置换。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+第一、二行正交给 \(\sum_{a=1}^n U_{1a}\overline{U_{2a}}=0\)。乘 \(U_{22}\overline{U_{12}}\) 并取期望，\(a=2\) 的项是 \(1/[n(n+1)]\)。所有 \(a\ne2\) 的项在置换非第 2 列后，均与 \(a=1\) 项同值，因此
+\[
+ 0=\frac{1}{n(n+1)}+(n-1)\mathbb E[U_{11}U_{22}\overline{U_{12}}\overline{U_{21}}],
+\]
+得到所求 \(-1/[n(n^2-1)]\)。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+令 \(N=r!\)，\(G={\bf1}{\bf1}^\mathsf T\)，在全一列方向的唯一非零特征值是 \(N\)。相应正交投影为 \({\bf1}{\bf1}^\mathsf T/N\)，所以 \(G^\dagger={\bf1}{\bf1}^\mathsf T/N^2\)。两个端点都只含索引 \(1\)，所有 \(\delta\) 都为 1，双重和有 \(N^2\) 项，各等于 \(1/N^2\)，得到 1。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+令 \(u\) 为六维全一列，\(v_\sigma=\operatorname{sgn}(\sigma)\)。两列正交，平方范数都为 \(6\)。记相应投影为 \(P=u u^\mathsf T/6\)、\(Q=v v^\mathsf T/6\)。Gram 的对角元为 \(8\)；相对置换是对换时为 \(4\)，是三循环时为 \(2\)。不同位置的相对置换奇偶性由 \(v_\sigma v_\tau\) 给出，于是逐项核对得
+\[
+ G=6I+18P-6Q.
+\]
+在 \(\operatorname{im}P,\operatorname{im}Q,\operatorname{im}(I-P-Q)\) 上分别为 \(24,0,6\)，所以 \(G^\dagger=P/24+(I-P-Q)/6\)。取四组长度为 \(3\) 的全 \(1\) 索引，相应两列都为 \(u\)，故该矩等于 \(u^\mathsf T G^\dagger u=6/24=1/4\)。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+每一行之和为 \(F_r(n)=\sum_{\sigma\in S_r}n^{c(\sigma)}\)。从 \(S_r\) 的置换添入 \(r+1\) 时，可以把它单独写成新循环，多一个因子 \(n\)；也可以插在已有 \(r\) 个字母之一的后面，循环总数不变。这些操作可由删去新字母唯一逆转，所以 \(F_{r+1}(n)=(n+r)F_r(n)\)，而 \(F_1(n)=n\)。全一列是 \(G\) 的特征向量，特征值 \(F_r(n)>0\)，无论其他特征值中有无零，都有 \(G^\dagger{\bf1}={\bf1}/F_r(n)\)。四组全 \(1\) 索引代入积分公式，得到
+\[
+ \mathbb E|U_{11}|^{2r}
+  =\frac{r!}{F_r(n)}
+  =\frac{r!}{n(n+1)\cdots(n+r-1)}.
+\]
+
+</div>

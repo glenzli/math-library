@@ -661,3 +661,660 @@ $$
 以 $S^1$ 的一次上同调 $\mathbb R$、更高次为零作归纳基础，得到 $H^n_{\mathrm{dR}}(S^n)=\mathbb R$，$0<k<n$ 时为零，高于维数时也为零。零次由球面连通给 $\mathbb R$。一次必须单独算，正是因为前一项涉及交叠的 $H^0$ 而两块的 $H^0$ 不为零。
 
 </div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+若 $f\,\mathrm dx=du$ 且 $u$ 紧支集，则 $\int_{\mathbb R}f=u(+\infty)-u(-\infty)=0$。反之，若全积分为零，令 $u(x)=\int_{-\infty}^x f(s)\,\mathrm ds$。它在 $f$ 支集左侧为零，在右侧等于全积分也为零，中间光滑且导数为 $f$，故是所求紧支集原函数。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+闭性给 $\partial_x b-\partial_t a=0$，故
+$$
+\frac{\mathrm d}{\mathrm dx}\Pi\omega
+=\int_{\mathbb R}\partial_x b(x,t)\,\mathrm dt
+=\int_{\mathbb R}\partial_t a(x,t)\,\mathrm dt=0.
+$$
+$\Pi\omega$ 在横向有紧支集，因而这个常数为零。于是 $u(x,t)=\int_{-\infty}^t b(x,s)\,\mathrm ds$ 在足够大的正、负 $t$ 均为零，横向也紧支集。直接求导得 $\partial_t u=b$，$\partial_x u=\int_{-\infty}^t\partial_s a\,\mathrm ds=a$，故 $du=\omega$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+必要性由 Stokes 定理和乘积积分给出：$(\int f)(\int g)=0$。若 $\int f=0$，令 $F(x)=\int_{-\infty}^x f$，则 $F$ 紧支集，且
+$$
+d\bigl(F(x)g(t)\,\mathrm dt\bigr)=f(x)g(t)\,\mathrm dx\wedge\mathrm dt .
+$$
+若 $\int g=0$，令 $G(t)=\int_{-\infty}^t g$，选原像 $-f(x)G(t)\,\mathrm dx$。求导时 $\mathrm dt\wedge\mathrm dx=-\mathrm dx\wedge\mathrm dt$，所以仍给同一二形式。这证明充要条件，且两种原像都实际紧支集。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+设分量 $M_1,\ldots,M_r$，有限不交并上的形式复形是各分量的直和。由定理 10.2，
+$$
+H_c^n(M)\cong\mathbb R^r,\qquad
+[\omega]\longmapsto\bigl(\int_{M_1}\omega,\ldots,\int_{M_r}\omega\bigr).
+$$
+若 $r\ge2$，在第一分量选单位积分形式，第二分量选负单位积分形式，其余取零。这给总积分为零但分量向量为 $(1,-1,0,\ldots,0)$ 的例子，故非恰当。恰当要求所有分量的积分各自为零。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+取 $\mathbb R$ 上在零附近恒为一的紧支集光滑函数 $\rho$。则 $\rho(x)\mathrm dx$ 拉回到 $(0,1)$ 后仍在任意靠近零的正点非零，支集中有趋于零却在 $(0,1)$ 内无极限的点列，所以不紧。反过来，$(0,1)$ 上的紧支集离两个端点有正距离，零延拓在端点附近本来就恒零，故光滑且仍紧支集。这一区别也解释了为何局部形式可以向外拼接，普通开包含的拉回却未必保紧性。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+$|z^m|=|z|^m$，所以紧集的原像有界；又闭，故紧。非零目标 $w$ 有 $m$ 个相异的 $m$ 次根。每个根处的复导数 $m z^{m-1}$ 非零，对实二维切空间是非零复数乘法，其实行列式为 $|mz^{m-1}|^2>0$，故每个原像贡献 $+1$。由 (11.2)，次数为 $m$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+$A$ 可逆，所以适当，任一目标点有唯一原像；该原像贡献 $\operatorname{sgn}\det A$。直接计算时，若 $\omega=h(y)\,\mathrm dy^1\wedge\cdots\wedge\mathrm dy^n$，
+$$
+\int A^*\omega
+=\det A\int h(Ax)\,\mathrm dx
+=\frac{\det A}{|\det A|}\int h(y)\,\mathrm dy.
+$$
+普通变量替换除去了体积伸缩的绝对值，只留下定向的正负，因此次数不是一般的 $\det A$ 数值。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+取环面上一组标准角坐标的常系数形式 $\omega=\mathrm dx^1\wedge\cdots\wedge\mathrm dx^n$，其积分为一。拉回为 $\det A\,\omega$，故次数是 $\det A$。若 $\det A\ne0$，线性微分处处可逆，且实空间上可解 $Ax=y$，故环面上满射；每个值的原像都带同一个定向号，(11.2) 因而给 $|\det A|$ 个原像。若 $\det A=0$，拉回体积元恒为零；还可取非零整数向量 $v$ 使 $A^{\mathsf T}v=0$（先找有理核向量，再清分母），于是像落在非平凡环面特征 $e^{2\pi\mathrm i\,v^{\mathsf T}x}$ 的值为一的集合中，确实不满射。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+$t=0$ 给恒等映射，适当且度数一。固定 $t>0$ 时，两端均有 $x+tx^2\to+\infty$，所以每个紧集逆像有界而闭，仍然适当。它省略所有低于 $-1/(4t)$ 的点，故取一个这样的空原像正则值，由 (11.2) 得次数零。可是 $(x,t)=(-m,1/m)$ 映到同一个紧集 $\{0\}$，其源中的 $x$ 无界。因此整个柱体上的 $H$ 并不适当，(11.2) 的单次计算没有违反命题 11.2。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+若 $f$ 漏掉目标点 $y$，它因原像空而自动是正则值，(11.2) 便给度数零。若源紧、目标非紧，连续像紧而不可能覆盖整个目标，故次数为零。反过来，在圆周上取 $f(e^{\mathrm it})=e^{\mathrm i\pi\sin t}$。角度 $\pi\sin t$ 取得从 $-\pi$ 到 $\pi$ 的全部值，所以满射。但它通过 $e^{\mathrm i s\pi\sin t}$（$0\le s\le1$）同伦到常映射；柱体紧，故同伦适当。常映射在一形式的拉回为零，次数为零，因此这个满射仍为零次。
+
+</div>
+
+## 第十二章
+
+[返回本章习题](12_cech_de_rham_and_good_covers.md#习题)
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 在每个非空的 $U_{ij}$，$d(f_i-f_j)=0$；该交集连通，故 $c_{ij}$ 为常数。在三重交集，$c_{jk}-c_{ik}+c_{ij}=0$，三个局部原函数各消去一次。若换 $f_i$ 为 $f_i+a_i$，差链增加 $a_i-a_j=-(\delta a)_{ij}$，只有同调代表改变。若 $c=\delta b$，给局部原函数加上常数 $b_i$，新差 $f_i+b_i-f_j-b_j=c_{ij}-(\delta b)_{ij}=0$，所以这些函数可拼成全域原函数。反过来，若 $f$ 是全域原函数，则 $f_i-f|_{U_i}=a_i$ 是常数，$c=-\delta a$。这也核对了正文将 $\alpha$ 送到 $-\delta f$ 的符号约定。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 两张图都有非空交集，所以神经为含两个顶点和一条边的一单形。它可缩，二次上同调为零；误用定理会据此断言 $H^2_{\mathrm{dR}}(S^2)=0$。但交集是去掉两个极点的开圆柱，同伦等价于圆周，其 $H^1_{\mathrm{dR}}$ 非零，故覆盖不是好覆盖。定理的全局形式到总复形的比较仍成立；失败的是把交集上的整列换成零次常函数的第二个比较。第 9 章反而正靠该交集的一次类，通过连接映射得到球面的顶次类。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 每个角度到最近中心的角距离至多 $\pi/3$，所以必在其中一条开弧内。中心间短角距为 $2\pi/3<\pi$，每对交集是一条开弧；但任意点的最近一对中心也不可能把另外一个中心同时放到角距小于 $\pi/2$ 的范围内。例如从对 $0,1$ 交集的角区间 $(\pi/6,\pi/2)$ 看，距第三中心 $4\pi/3$ 的角距离大于 $\pi/2$；其余两对用旋转同理。神经是三角形的边界，没有面，所以所有一上链闭。对递增边数据 $(c_{01},c_{02},c_{12})$，若是余边界则 $c_{01}+c_{12}-c_{02}=0$。反过来令顶点数据 $a_0=0,a_1=c_{01},a_2=c_{02}$，此条件恰保证 $a_2-a_1=c_{12}$。故余边界是一个余维一子空间，$H^1_{\mathrm{dR}}(S^1)\cong\mathbb R$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 用 $d f=\delta\beta$，有 $d(\delta f)=\delta(df)=\delta^2\beta=0$，所以 $\delta f$ 在非空三重交集上为常数；且 $\delta^2 f=0$，它是神经的二上闭链。$\beta$ 在 $(p,q)=(0,1)$，因此 $D\beta=\delta\beta+\alpha$；$f$ 在 $(1,0)$，所以 $Df=\delta f-df=\delta f-\delta\beta$。两式相加得到 $D(\beta+f)=\alpha+\delta f$，故对应的代表是 $-\delta f$。若漏了总微分里 $(-1)^p$，这两条局部差形式就不能相互抵消。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 顶点张成 $\mathbb R^{n+1}$。若某 $x\in S^n$ 对所有顶点内积都非正，求和等于 $x\cdot\sum_i v_i=0$，说明每项都零，与这些顶点张成全空间矛盾，所以确为覆盖。对一个非空真子集 $J$、$m=|J|\le n+1$，取 $y=\sum_{i\in J}v_i$。对每个 $j\in J$ 有 $y\cdot v_j=1-(m-1)/(n+1)>0$，故单位向量 $y/|y|$ 落在交集；若取全集，不可能让所有内积严格正而总和为零。每个非空交集可以光滑可缩：固定其中的 $x_0$，将 $(1-t)x+t x_0$ 归一化，其与每个约束顶点的内积始终严格正，因此分母不为零，且归一化后仍在交集。由此神经含所有真子面但不含最大面，正是所述单形边界。
+
+</div>
+
+## 第十三章
+
+[返回本章习题](13_integration_pairing_and_de_rham_duality.md#习题)
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 普通 $H^0_{\mathrm{dR}}(\mathbb R^n)=\mathbb R$，正次数为零；紧支集上同调只有顶次一维，由积分同构到 $\mathbb R$。因此唯一非零的互补次数配对为 $(c,[\beta])\mapsto c\int\beta$，取单位积分的 $\beta$ 后就是两个实数相乘。当 $n>0$，若两侧都用普通上同调，则与非零 $H^0$ 互补的 $H^n$ 已经是零空间，不可能非退化。一个紧支集顶形式在普通上同调中可以恰当，但它的原像未必紧支集，正是这里的区别。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 采用练习 12.3 中的三个圆周开弧，再各乘 $\mathbb R$，非空交集都是开区间乘 $\mathbb R$，微分同胚于 $\mathbb R^2$，故是有限球型好覆盖。圆柱收缩到圆周，普通上同调在次数 $0,1$ 各一维，其余为零。由 (13.4)，紧支集上同调在次数 $2,1$ 各一维，其余为零。取光滑紧支集 $\rho(t)$，使 $\int_\mathbb R\rho(t)dt=1$。则 $1$ 与紧支集二形式 $\eta\wedge\rho(t)dt$ 的配对为一，$[\eta]$ 与紧支集一形式 $\rho(t)dt$ 的配对也为一；两者的积分都是 $\int_{S^1}\eta\cdot\int_\mathbb R\rho(t)dt=1$。这些代表均闭，而且支集位于圆周乘一个有限区间。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 若 $[\alpha]\ne0$，定理 13.3 与引理 13.4 给一个互补次数的 $[\beta]$ 使 $\int_N\alpha\wedge\beta\ne0$。闭流形紧，形式无须另外截断。拉回与外积交换，第 11 章的次数公式给
+$$
+\int_M f^*\alpha\wedge f^*\beta=(\deg f)\int_N\alpha\wedge\beta\ne0 .
+$$
+若 $f^*[\alpha]=0$，则左端按 (13.1) 的良定义性应为零，矛盾。故每个非零类都不会被拉回杀掉。这里无需 $f$ 局部保向或是覆盖，只需次数非零。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 将任一闭一形式 $\alpha$ 提升到 $\mathbb R^2$，由 Poincaré 引理写成 $dF$。因 $dF$ 对整数平移不变，$F(x+1,y)-F(x,y)$ 与 $F(x,y+1)-F(x,y)$ 都是常数，记作 $a,b$。于是 $F-ax-by$ 是周期函数，下降到环面上成为一个全局势，故 $[\alpha]=a[dx]+b[dy]$。两个类线性独立，因为沿两条坐标基本圈的积分分别给两个系数。又 $\int_{T^2}dx\wedge dy=1$，而反序外积给 $-1$，同阶自乘为零。所以在所给基下的配对矩阵为
+$$
+\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+$$
+其非退化性在这一例可直接从矩阵看见。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 定理 10.2 说连通定向的 $U$ 与 $M$ 各自的紧支集顶次上同调由积分同构到 $\mathbb R$；$M$ 紧使 $H_c^n(M)=H^n(M)$。零延拓不改变积分，所以在这两个一维辨认下给的是恒等映射，因而是同构。其配对对偶为零次普通上同调的限制 $H^0(M)\to H^0(U)$。两边连通时这就是将全局常数限制为同一个常数；(13.2) 说明两个恒等映射分别出现在不同方向，而不是把紧支集形式也做了限制。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 直接沿 $t$ 积分，$\pi_!\omega=\frac13\cos(2\pi x)$，故 $d(\pi_!\omega)=-(2\pi/3)\sin(2\pi x)\,dx$。另一方面
+$$
+d\omega=-\bigl(2\pi t^2+1\bigr)\sin(2\pi x)\,dx\wedge dt,
+\qquad
+\pi_!d\omega=-\bigl(2\pi/3+1\bigr)\sin(2\pi x)\,dx .
+$$
+边界端点的取向是 $t=1$ 为正、$t=0$ 为负，故边界项为 $[a(x,1)-a(x,0)]\,dx=\sin(2\pi x)\,dx$。比较两个答案，$\pi_!d\omega$ 是 $d(\pi_!\omega)$ **减去**这项，和（14.3）在 $p=0$ 时一致。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 拉回 $dy$ 得 $dy+\phi'(x)\,dx$，从而
+$$
+G^*\omega
+=a(x,y+\phi(x))\,dy+
+\bigl[b(x,y+\phi(x))+\phi'(x)a(x,y+\phi(x))\bigr]\,dx.
+$$
+每根纤维上 $dx=0$，所以新混出的项在（14.1）中不贡献积分。对固定的 $x$，$y\mapsto y+\phi(x)$ 是保方向的圆周平移，故 $dy$ 项的积分与原来的 $\int_0^1 a(x,y)\,dy$ 相同。这里角确实依赖底面位置；只有检查混入的底面微分，才能解释为何依然保持纤维积分。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 在 $x>0$、$x<0$ 上，$f$ 分别是光滑函数的复合与零函数。任取 $(0,t_0)$，先选一个 $t$ 有界的邻域，再让 $x>0$ 足够小。此时 $t-1/x$ 一直在 $\operatorname{supp}\rho$ 的左侧，故 $f$ 在该点的一整个邻域为零，横跨 $x=0$ 也光滑。固定 $x>0$ 后，支集只是 $\rho$ 的支集平移 $1/x$；固定 $x\le0$ 时支集为空。积分却在 $x>0$ 等于一、$x\le0$ 等于零。
+取 $s\in\operatorname{supp}\rho$ 且 $\rho(s)\ne0$。当 $x_j=1/j$ 时，$(x_j,j+s)$ 全在支集，底面都落在紧区间 $[0,1]$，但纤维坐标发散。因此它不满足竖向紧支集条件。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 先沿 $z$ 积分时，$dz$ 已放在末尾，得到 $(\int f\,dz)\,dx\wedge dy$，再沿 $y$ 积分，结果为 $(\iint f\,dy\,dz)\,dx$。先沿 $y$ 积分时，底面坐标是 $x,z$，必须写成 $-f\,dx\wedge dz\wedge dy$，所以最后是 $-(\iint f\,dy\,dz)\,dx$。紧支集下标量的积分可交换，两个数值一样；负号只来自交换两个一维纤维方向后，复合纤维的定向被翻转。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 两个归一化系数的乘积积分等于一，因此 $\pi_!\omega=h(x)\,dx$。交换坐标后
+$$
+S^*\omega=-h(x)\rho(v)\tau(u)\,dx\wedge du\wedge dv,
+$$
+故 $\pi_!S^*\omega=-h(x)\,dx$。一般地，若丛同胚 $S$ 覆盖底面同胚 $\bar S$，用 $S$ 把底面向量的提升送到目标纤维上，然后在该纤维内换元。它若反转纤维取向，顶次形式的积分比沿目标纤维取正向积分多一个负号，所以 $\pi_!S^*\omega=-\bar S^*(\pi_!\omega)$。例中 $\bar S$ 正是恒等。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 此时 $\alpha=g'(x)\rho(t)\,dx$，$\beta=g(x)\rho'(t)$。因为 $\int_{\mathbb R}\rho'(t)\,dt=0$，有 $I\omega=0$；$k=1$，所以
+$$
+K\omega=\int_{-\infty}^t g(x)\rho'(s)\,ds=g(x)\rho(t).
+$$
+原形式恰当，$d\omega=0$，故 $dK\omega+Kd\omega=\omega$，也等于 $\omega-EI\omega$。$g$ 的支集可以遍布底面，但底面每个紧集 $C$ 的上方，相关形式仍只在 $C\times\operatorname{supp}\rho$ 或 $C\times\operatorname{supp}\rho'$ 内非零，这是该问题要求的紧性。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 令 $\int\rho_1=\int\rho_2=1$，两函数均光滑紧支在实线上，取
+$$
+\tau=\rho_1(u)\rho_2(v)\,du\wedge dv.
+$$
+它与底面无关，纤维求导又会重复 $du$ 或 $dv$，故 $d\tau=0$。纤维积分为 $(\int\rho_1)(\int\rho_2)=1$，因此代表 Thom 类。底面角取周期一，则 $\int_{\mathbb T\times\mathbb R^2}dx\wedge\tau=1$。若颠倒纤维取向，沿新取向积分这同一形式会变成 $-1$；把代表改成 $-\tau$ 才能在新约定下再次得到 $1$。整体积取向若也随之翻转，积分公式仍一致。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 取
+$$
+B(t)=\int_{-\infty}^t\bigl(\rho_1(s)-\rho_2(s)\bigr)\,ds .
+$$
+由于两个函数都紧支，$B$ 在足够靠左时为零；又因总积分是零，足够靠右时也为零。因此 $B$ 在每根直线有一份共同的紧支集，作为乘积空间上的零形式具有竖向紧支集。直接微分得 $dB=(\rho_1-\rho_2)dt$，这就是二者相差一个竖向紧支集恰当项的证据。若两个函数的积分不同，右端的常值就不会消失，说明归一化在此不是多余的。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 对 $Z_x$，正切向在前为 $+\partial_x$，因此正法向是 $+\partial_y$。对 $Z_y$，正切向先放 $+\partial_y$，要让整体仍为 $dx\wedge dy$ 的取向，法向须取 $-\partial_x$。在两圆领中分别取光滑紧支且一维积分为一的 $\rho(y),\sigma(x)$，则可取
+$$
+u_x=\rho(y)\,dy,\qquad u_y=-\sigma(x)\,dx,
+$$
+均在圆领之外延零。于是 $u_x\wedge u_y=\sigma(x)\rho(y)\,dx\wedge dy$，积分为 $1$；交换两份一形式使符号反转，$\int u_y\wedge u_x=-1$。负法向与楔积先后是两个不同的符号来源。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 取 $\rho(t)dt$，其中 $\rho$ 光滑紧支且 $\int\rho=1$。支集为 $\mathbb R_x\times\operatorname{supp}\rho$，整体不紧，但落在任何底面紧区间上方的部分都是紧的，所以它是一个闭的竖向紧支集 Thom 代表。
+若另一个代表 $\tau$ 有整体紧支集，其底面投影紧；在该投影之外 $\pi_!\tau=0$。然而同一个 Thom 类的代表必须满足 $\pi_!\tau=1$ 处处成立，因为它代表常数 $1$ 的零次类，而零次没有恰当项。矛盾。竖向紧性只要求每一块紧底域上有共同的支集控制，允许沿非紧底面无限延伸；逐纤维紧性则甚至容许在有限底面邻域里让支集逃向无穷远，弱于这里的条件。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 用全局平凡化写坐标 $v_1,\ldots,v_r$，取 $\tau=\rho(v)\,dv_1\wedge\cdots\wedge dv_r$，其中 $\rho$ 光滑、紧支且总积分一。它闭并逐纤维积分为一，所以是 Thom 代表。沿零截面每个 $dv_j$ 的拉回为零；因 $r\ge1$，Euler 类为零。另取非零常向量作截面，命题 16.1 也给零。一般丛换图时，纤维坐标 $v'=G(x)v$ 的微分包含 $(dG)v$ 的底面项，而且局部选的密度也未必在换图下相同；因此不能假定各图的纯竖向写法直接粘成一份全局闭形式。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 两个正弦都为零恰在 $x,y\in\{0,\tfrac12\}$。用与底面相同取向的纤维基，导数矩阵是 $\operatorname{diag}(2\pi\cos 2\pi x,2\pi\cos 2\pi y)$。在 $(0,0)$ 和 $(\tfrac12,\tfrac12)$ 两个对角项同号，零点记正号；在 $(0,\tfrac12)$ 和 $(\tfrac12,0)$ 异号，各记负号。四个点都横截，所以 Euler 数为 $1+1-1-1=0$。这也与常向量场 $\partial_x$ 处处非零相容。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 在北极，切平面中 $(\partial_x,\partial_y)$ 是正向基，因为外法向为 $\partial_z$；而在南极外法向为 $-\partial_z$，切平面中同一对环境向量的取向为负。截面的导数将这对向量送到目标平面的标准有序基，故北极记正一、南极记负一，Euler 数为零。例 16.3 的目标纤维却是当地切空间，其取向和底面同步；在北极导数为负恒等，在两维仍保向，南极为正恒等也保向，所以切丛的两点都记正。不同结果来自不同的纤维取向比较，不是零点的位置改变。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 设 $p_1,p_2$ 为两投影、$e_0$ 为 $TS^2$ 的 Euler 形式。自然性和直和公式给直和的代表 $p_1^*e_0\wedge p_2^*e_0$，乘积取向下积分为 $2\cdot2=4$。还可在每一因子使用例 16.3 的两极截面，在直和中拼成二元截面。它恰在两因子都处于各自的一个极点时为零，故一共有四点。导数是两个保向的块对角映射，基顺序与乘积取向相同，因此每点都记正一，再得四。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 由命题 16.1，原定向下 $e(g^*TS^2)=g^*e(TS^2)$。第十一章的度数公式给
+$$
+\int_{S^2}g^*e(TS^2)=d\int_{S^2}e(TS^2)=2d .
+$$
+如果只翻转纤维取向，Thom 类归一化时需反号，所以得到 $-2d$，不是改变底面取向。若 $d\ne0$，两种取向的 Euler 类都因积分非零而非零，由命题 16.1 必没有处处非零截面。仅从这一论证不能在 $d=0$ 时推出任意秩二丛的一般性充分条件。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 取正向纤维区间 $[-1,1]$，右端 $1$ 记正、左端 $-1$ 记负。按右端、左端依次列两份上同调，拉回是 $a\mapsto(a,a)$，纤维积分是 $(b_+,b_-)\mapsto b_+-b_-$。其核恰是对角线，且后者满射（给任意 $b$ 取 $(b,0)$）；前者单射。因平凡直线丛 Euler 类为零，所以对应序列的相邻楔积映射都是零，得到
+$$
+0\longrightarrow H^k(M)\longrightarrow H^k(M)\oplus H^k(M)\longrightarrow H^k(M)\longrightarrow0
+$$
+的正合列。连接同态另乘的符号不影响这个像与核的核对。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 用 $q$ 表示到球面的投影，取积分为一的球面顶形式 $\sigma$。给定底面闭形式 $\eta$，令 $R[\eta]=[\pi_S^*\eta\wedge q^*\sigma]$；若改变 $\eta$ 的代表，差的楔积是恰当的，故定义良好。投影公式给 $(\pi_S)_!R[\eta]=[\eta]$，所以它是右逆。平凡丛 Euler 类为零，Gysin 正合性给 $\pi_S^*$ 单射、其像为纤维积分的核。故 $H^k$ 中任一个类减去右逆所给的同纤维积分的类之后，就唯一来自 $H^k(M)$，给出
+$$
+H^k(M\times S^{r-1})\cong H^k(M)\oplus H^{k-r+1}(M).
+$$
+这只需要归一闭顶形式和序列的正合性。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 底面的实上同调仅零次和二次各一维。秩二时，唯一可能非零的楔 Euler 映射为 $H^0(S^2)\to H^2(S^2)$，选积分一的生成元后即乘 $c$。因此 $b_0=b_3=1$，$b_1$ 是乘 $c$ 的核维数、$b_2$ 是它的余核维数。若 $c=0$，四个次数 $0,1,2,3$ 的实 Betti 数都为一；若 $c\ne0$，它们是 $(1,0,0,1)$。非零实数的乘法都是同构，故 $c=1$ 与 $c=2$ 不由这组实 Betti 数区分。超过三次的次数因总空间维数而为零。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 写 $\alpha=(u\,dv-v\,du)/(2\pi)$，则 $d\alpha=du\wedge dv/\pi$，在单位圆盘的积分是一。因 $\eta$ 的次数是一且闭，$d(\pi_D^*\eta\wedge\alpha)=-\pi_D^*\eta\wedge d\alpha$，故圆盘纤维积分为 $-\eta$。边界按逆时针取向代入 $u=\cos\theta,\ v=\sin\theta$，则 $\alpha=d\theta/(2\pi)$，其积分为一，故球面纤维积分为 $+\eta$。原延拓的竖向次数仅一，$(\pi_D)_!\widetilde\omega=0$，无恰当修正。这里 $k=r=2$，连接符号恰为 $(-1)^{2-2+1}=-1$。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 已有 $\int_{S^2}e(TS^2)=2$，故 Euler 类非零。若任何校正得到闭的归一角形式，它的闭类在 Gysin 序列经纤维积分送到 $1$，接下来的楔 Euler 必将 $1$ 送零，与 $e(TS^2)\ne0$ 矛盾。因此不只是某种选取的校正失败，而是全都不行。对度零的拉回丛，上一章给 Euler 积分为零；第九章的球面顶次积分同构说明 Euler 类为零。取得一个代表的原函数 $\lambda$，用 $\psi+\pi_S^*\lambda$ 校正新球丛上的角形式即可闭合，且纤维积分仍是一。
+
+</div>
+
+
+## 第十八章
+
+<div data-mb-solution="ch18-sol01" data-mb-for="ch18-ex01">
+
+**解。** 式中第一次的右因子次数为一，第二次的左因子次数也为一，所以分次张量积乘法给 $(1\otimes b)(a\otimes1)=-(a\otimes b)$。在积环面上，原顺序为 $dy\wedge dx$，与取向 $dx\wedge dy$ 相反。由于两角周期分别为一，有 $\int_{T^2}dy\wedge dx=-\int_{T^2}dx\wedge dy=-1$，确实核对了乘积符号。
+
+</div>
+
+<div data-mb-solution="ch18-sol02" data-mb-for="ch18-ex02">
+
+**解。** 在两球各取正向顶次形式 $\alpha,\beta$，以积分归一为一。相应生成元 $u=[\alpha]\boxtimes1$、$v=1\boxtimes[\beta]$ 的次数是二与三。由乘积公式，非零各次数是 $0,2,3,5$，每次一维，以 $1,u,v,uv$ 为基。$u^2$、$v^2$ 为零，因为各自在原球面的平方超出维数；$uv=vu$，因为换序符号为 $(-1)^{2\cdot3}=1$。顶次代表 $\pi_1^*\alpha\wedge\pi_2^*\beta$ 在积取向下的积分为两球积分之积，即一。
+
+</div>
+
+<div data-mb-solution="ch18-sol03" data-mb-for="ch18-ex03">
+
+**解。** 取纤维取向 $dy\wedge dz$。$dy$ 的积分对偶取 $dz$，而 $dz$ 的积分对偶取 $-dy$，因为 $dz\wedge(-dy)=dy\wedge dz$；各自与另一基项配对为零。将 $\omega$ 先与 $dz$ 作外积，含两个 $dz$ 的项消失，非恰当部分只剩 $dx\wedge dy\wedge dz$，沿纤维积分给 $dx$。与 $-dy$ 作外积时只剩 $-2\,dz\wedge dx\wedge dy=-2\,dx\wedge dy\wedge dz$，给 $-2dx$。原来的 $d(f\,dx)$ 乘闭对偶形式以后仍恰当，沿无边界纤维积分后仍恰当，故两项系数是 $[dx]$ 与 $-2[dx]$。
+
+</div>
+
+<div data-mb-solution="ch18-sol04" data-mb-for="ch18-ex04">
+
+**解。** 若一个外积基项含有任一未选指标，该坐标在所取子环面上是常数，所以相应微分的拉回为零，整个基项不贡献。若一组递增的 $r$ 个指标全属于所选的 $r$ 个指标，就只能是同一组；该基项拉回到按给定顺序取向的单位坐标子环面，积分为一。原形式代表增加一个恰当项时，限制仍恰当，积分由 Stokes 为零，故沿该子环面所得积分正是所选基系数。
+
+</div>
+
+<div data-mb-solution="ch18-sol05" data-mb-for="ch18-ex05">
+
+**解。** 反设 $f(i,j)=\sum_{\ell=1}^s g_\ell(i)h_\ell(j)$。对首 $m$ 行、列限制后，每一项矩阵的秩至多一，故总矩阵的秩不超过 $s$。但题给的这个首段矩阵是单位对角线的上三角矩阵，其行列式为一，秩为 $m$。选 $m>s$ 即矛盾。因此该类虽是积流形上的普通零次类，却不在代数张量积的外乘积像内。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-sol01" data-mb-for="ch19-ex01">
+
+**解。** 若 $\lambda(t)dt=dF$ 且 $F$ 紧支，则在整个实线上积分得 $F(+\infty)-F(-\infty)=0$，所以 $\int\lambda=0$ 是必要条件。反过来，若积分为零，令 $F(t)=\int_{-\infty}^t\lambda(u)\,du$。它在 $\lambda$ 的支集左侧为零，在右侧因总积分为零也为零，因此紧支，且微分恰为 $\lambda(t)dt$。沿负无穷积分本身不够，整根纤维积分为零正是保证另一端不留下常数的条件。
+
+</div>
+
+<div data-mb-solution="ch19-sol02" data-mb-for="ch19-ex02">
+
+**解。** 展开 $\omega=f'(x)q(t)\,dx+f(x)q'(t)\,dt$。纤维积分取 $dt$ 的系数并积分，得 $f(x)\int q'(t)dt=0$。因此引理中 $\bar\beta=0$；$k=1$ 给前方符号为正，得到
+$$
+H\omega=\int_{-\infty}^t f(x)q'(u)\,du=f(x)q(t).
+$$
+又 $d\omega=0$。故 $dH\omega+Hd\omega=d(fq)=\omega$，等于 $\omega-T\pi_!\omega$。这个具体计算同时核对了底面项和含 $dt$ 项的符号。
+
+</div>
+
+<div data-mb-solution="ch19-sol03" data-mb-for="ch19-ex03">
+
+**解。** 以 $\mathbb R^2$ 为后面的纤维因子，二维的纤维同构给 $H_c^k(S^1\times\mathbb R^2)\cong H_c^{k-2}(S^1)$。圆紧，其紧支集上同调等于普通上同调，只有零次、一次分别一维。因此总空间只有二次、三次各一维。令 $\rho(u),\tau(v)$ 是各积分一的紧支集函数，代表可取 $\rho(u)\tau(v)\,du\wedge dv$ 和 $d\theta\wedge\rho(u)\tau(v)\,du\wedge dv$；沿纤维积分分别给 $1$ 与 $d\theta$。忘掉紧支集后，投影到圆是普通同伦等价，而圆的二次、三次上同调均为零，所以两类都变成零。
+
+</div>
+
+<div data-mb-solution="ch19-sol04" data-mb-for="ch19-ex04">
+
+**解。** 令 $A(t)=\int_{-\infty}^t\rho(u)\,du$。有 $d(A(t)d\theta)=\rho(t)\,dt\wedge d\theta$，故它给普通原像；不过 $A$ 在足够大的正 $t$ 上等于一，这份原像不是紧支集。若另有一份紧支集原像，由紧支集 Stokes 定理，$\int_{\mathbb R\times S^1}\omega$ 必为零。按 $dt\wedge d\theta$ 积取向下，此积分等于 $(\int\rho)(\int_{S^1}d\theta)=1$，矛盾。紧支集原像的不存在不依赖对普通原像的选择。
+
+</div>
+
+<div data-mb-solution="ch19-sol05" data-mb-for="ch19-ex05">
+
+**解。** 两个因子各自的配对都是一：在 $\mathbb R$ 上 $\int\alpha\wedge\eta=\int\rho\,dt=1$，在圆上 $\int\beta\wedge\xi=\int d\theta=1$。但是积空间的未重排外积是 $d\theta\wedge\rho(t)dt$，在标准取向 $dt\wedge d\theta$ 下等于 $-\rho(t)\,dt\wedge d\theta$，所以积分是 $-1$。负号来自左边第二因子的一次形式和右边第一因子的一次形式相互跨越一次，即正文公式的 $(-1)^{1\cdot1}$。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 标准余标架为 $dx,dy,dz$。补指标的规则给 $\star dx=dy\wedge dz$；将 $(x,z,y)$ 改排为 $(x,y,z)$ 要交换一次，所以 $\star(dx\wedge dz)=-dy$。若反转定向，度量内积不变而体积形式改号；由 (20.1) 的唯一性，所有阶的 $\star$ 都改号。余微分的公式含两个星算子，两次改号抵消，因此 $\delta$ 不变。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 正交单位余标架是 $\theta^1=a\,dx,\theta^2=b\,dy$。由 $\star\theta^1=\theta^2$、$\star\theta^2=-\theta^1$、$\star(\theta^1\wedge\theta^2)=1$，
+$$
+\star dx=\frac ba\,dy,\qquad
+\star dy=-\frac ab\,dx,\qquad
+\star(dx\wedge dy)=\frac1{ab}.
+$$
+$n=2,k=1$ 时 (20.2) 的符号为负，故
+$$
+\delta(Pdx+Qdy)=-\star d\left(\frac ba Pdy-\frac ab Qdx\right)
+=-a^{-2}\partial_xP-b^{-2}\partial_yQ .
+$$
+系数的缩放同时来自余标架与体积，不能直接在原坐标用标准欧氏散度。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 在标准直线度量中 $\star(g\,dx)=g$ 且 $\delta(g\,dx)=-g'$。故 (20.3) 给
+$$
+\int_0^1 f'(x)g(x)\,dx
+=-\int_0^1 f(x)g'(x)\,dx+f(1)g(1)-f(0)g(0).
+$$
+边界是两个定向点；右端外法向朝 $+\partial_x$，给正号，左端外法向朝 $-\partial_x$，给负号。这里拉回到边界的是零阶函数 $fg$，并不因为边界是零维就自动消失。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 若 $\Delta f=0$，因零阶 $\delta f=0$，由 (20.4) 得 $\|df\|_{L^2}^2=0$。$df$ 光滑，故处处为零，所以 $f$ 局部常值；连通性使这些局部常值是一份同样的常数。反之，常数的外微分为零且零阶余微分也为零，因此调和。这只用了能量恒等式，不需要比较函数的最大值。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 取 $\omega=dx=d(x)$。它非零而恰当；$d\omega=0$，$\delta\omega=-\partial_x(1)=0$，故也调和。推论 20.3 要求紧且无边界，此处非紧，$\omega$ 甚至不属于 $L^2$。若只在有限区间上尝试用势 $x$ 分部积分，边界项也不消失。因此不能用推论中的无边界能量配对推出 $\omega=0$。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 频率的一阶恰当方向为 $m^\flat=dx+2dy$；$\iota_m dx=1$，$|m|^2=5$。所以 $P_d(m)dx=(dx+2dy)/5$，而
+$$
+P_\delta(m)dx=dx-P_d(m)dx=(4dx-2dy)/5 .
+$$
+取零阶势 $\beta=e^{i(x+2y)}/(5i)$，则 $d\beta=e^{i(x+2y)}(dx+2dy)/5$，正是需要的频率和恰当投影。若要实形式，也可对整个等式取实部。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** $d(\cos(x+y))$ 是恰当形式，其三个平均系数都为零；后面两项是常系数调和形式。因此 $h=dy+2\,dz$。在按坐标增加定向的 $x,y,z$ 三个圆周上，三个周期依次是 $0,2\pi,4\pi$；恰当项沿闭圆周积分为零，只有常系数留下这些数。至少一个周期不为零，所以 $\omega$ 不是恰当形式。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 证明 (21.5) 时唯一的估计是用 $|m|^2\ge1$ 逐项估计非零频率。因此等号成立当且仅当每个 $|m|>1$ 的系数都为零；零频任意，且所有 $|m|=1$ 的系数均可任取。选取任意非零常系数 $k$ 阶形式 $\eta$，令 $\omega=\cos(x_1)\eta$，则 $h=0$，只在 $m=\pm(1,0,\ldots,0)$ 有系数；两边相等且左边为正，故常数一不能减小。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 正交单位余标架为 $\theta^j=a_jdx^j$，对偶向量场为 $a_j^{-1}\partial_j$。这些系数都是常数，故 (20.5) 的逐系数算子在原坐标写成 $-\sum_j a_j^{-2}\partial_j^2$，频率乘子为 $\sum_j m_j^2/a_j^2$。其中的最小非零值为 $1/(\max_j a_j)^2$，所以在该度量下
+$$
+\|\omega-h\|_{L^2(g)}^2\le(\max_j a_j)^2\big(\|d\omega\|_{L^2(g)}^2+\|\delta\omega\|_{L^2(g)}^2\big).
+$$
+取达到最大 $a_j$ 的坐标，用仅有该轴单位频率的 $\cos(x_j)\eta$，其中 $\eta$ 是任意非零常系数 $k$ 阶形式，达到等号。因此平方中的最佳乘数是 $(\max_j a_j)^2$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 零均值使调和项为零，$d\omega=0$ 和 $G$ 与 $d$ 交换使 $dG\omega=0$。在 (21.3) 中于是只剩 $\omega=d\delta G\omega=d\beta$。又 $\delta^2=0$ 给 $\delta\beta=0$，而 $\delta$ 的零频乘子为零，故 $\beta$ 零均值。若另一个 $\widetilde\beta$ 也满足，差 $\gamma=\widetilde\beta-\beta$ 有 $d\gamma=\delta\gamma=0$，故 $\Delta\gamma=0$。在环面上调和形式只能有零频，而差的均值为零，所以 $\gamma=0$。两条附加要求正好排除了可加的无变化部分。
+
+</div>
+
+## 第二十二章
+
+[返回章末习题](22_weitzenbock_curvature_energy_and_bochner_vanishing.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 先作用 $c_2=W_2-\iota_2$，再作用 $c_1$，四个基元依次变为
+$$
+\varepsilon^1\wedge\varepsilon^2,\qquad
+\varepsilon^2,\qquad
+-\varepsilon^1,\qquad
+-1.
+$$
+例如 $c_2(\varepsilon^1\wedge\varepsilon^2)=\varepsilon^1$，因为 $\iota_2(\varepsilon^1\wedge\varepsilon^2)=-\varepsilon^1$，再用 $c_1$ 得 $-1$。另一个算子 $W_1\iota_2-W_2\iota_1$ 对这四个基元的像是 $0,-\varepsilon^2,\varepsilon^1,0$。因此 $c_1c_2(W_1\iota_2-W_2\iota_1)$ 的像依次为 $0,\varepsilon^1,\varepsilon^2,0$，恰在基元含有两个下标中的一个时给原元，在含零个或两个时给零。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 半径二的标准 $S^4$ 具有常截面曲率 $\kappa=1/4$。代入 $\mathcal R_k=\kappa k(4-k)I$，在 $k=1,2,3$ 依次得到 $(3/4)I,I,(3/4)I$。若 $\Delta\alpha=0$，能量恒等式右侧包含相应的严格正倍 $\|\alpha\|_2^2$ 与非负的 $\|\nabla\alpha\|_2^2$，所以 $\alpha$ 必为零。若 $\Delta\alpha=\lambda\alpha$ 且 $\alpha\ne0$，对 $\alpha$ 取积分内积，左侧是 $\lambda\|\alpha\|_2^2$；因此三阶数的特征值下界分别是 $3/4,1,3/4$。这个估计没有证明这些下界会取到。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** $d\alpha=\delta\alpha=0$ 使能量为零。用一阶曲率公式，右侧是 $\|\nabla\alpha\|_2^2+\int_M\operatorname{Ric}(\alpha^\sharp,\alpha^\sharp)$，两项均非负，故 $\alpha$ 平行且后一积分为零。连续非负被积函数积分为零，故在 Ricci 严格正定的点，$\alpha$ 必为零。平行性使模长沿任意曲线保持，而连通的流形可用路径连点，所以 $\alpha$ 全零。平直环面 Ricci 恒零，常系数形式 $dx_1$ 非零、平行、闭且余闭，说明去掉正定点后一般只能推出平行，而不是零。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 乘积联络和曲率按两个因子分开，所以乘积 Ricci 在球面方向正定、环面方向为零，且没有混合项。由 Bochner 消失论证的能量式，调和一形式平行，并且 Ricci 积分中的非负项必须处处为零；于是它没有球面分量。故可写 $\alpha=a\,dx+b\,dy$，其中 $x,y$ 是平直二维环面的角，系数 $a,b$ 开始可依赖两因子。因拉回的 $dx,dy$ 在乘积联络下平行，$\nabla\alpha=0$ 强制 $da=db=0$；乘积连通，两个系数都是常数。反过来这些常系数拉回形式平行，因而 $d,\delta$ 都把它们送到零，确为全部调和一形式。Ricci 的严格正性只在球面方向成立，不能控制完全在零方向的余向量。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 由命题 22.2，$\alpha$ 平行；它的长度恒定且不恒为零，所以处处非零。Levi–Civita 联络保度量，故 $V=\alpha^\sharp$ 也平行。对任意切向量场 $U,W$，
+$$
+(\mathcal L_Vg)(U,W)=\langle\nabla_UV,W\rangle+\langle U,\nabla_WV\rangle=0,
+$$
+因此其流保度量；紧性保证流沿整个实时间存在。沿积分曲线的加速度为 $\nabla_V V=0$，所以它们是测地线。在标准平直二维环面上取 $V=\partial_x+\sqrt2\,\partial_y$，对偶一形式为常系数调和形式。若轨道闭合，两个坐标的位移必须在同一时刻都为周期的整数倍，这会使 $\sqrt2$ 等于两个非零整数的比，矛盾。
+
+</div>
+
+## 第二十三章
+
+[返回章末习题](23_compact_hodge_decomposition_via_energy_and_green_operator.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 零阶形式的 $\delta$ 为零，调和等价于 $d u=0$，也就是每个连通分支上常值，所以 $\dim\mathcal H^0=r$。顶阶形式唯一写成 $u\,\operatorname{vol}_g$；其 $d$ 自动为零，而 $\delta(u\,\operatorname{vol}_g)$ 是 $\star du$ 乘一个固定符号，因而消失恰当 $du=0$。所以 $\mathcal H^n$ 由每个分支上的常数倍体积形式组成，维数同为 $r$。这也可由 Hodge 星将 $\mathcal H^0$ 同构到 $\mathcal H^n$ 得到。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 因 $d\alpha=0$，交换式给 $dG_k\alpha=G_{k+1}d\alpha=0$，故 Hodge 分解化为 $\alpha-P_k\alpha=d\delta G_k\alpha=d\beta$。$\delta^2=0$ 给 $\delta\beta=0$，而 $\beta$ 是余恰当形式，故与调和核正交。若 $\widetilde\beta$ 也满足同一原始势方程和两条件，差 $\zeta=\beta-\widetilde\beta$ 有 $d\zeta=0,\delta\zeta=0$，所以它调和；但它也与调和核正交，故 $\zeta=0$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 由练习 23.1 与连通性，零阶调和核是常函数。若有解，$\langle f,1\rangle_2=\langle\Delta u,1\rangle_2=\langle du,d1\rangle_2=0$，所以必须有 $\int_M f=0$。反之这条件给 $P_0f=0$，可取 $u=G_0f$，它光滑且均值零，是求得的解。两个均值零解之差在调和核及其正交补中，必为零。对这个 $u$ 用能量间隔和 Cauchy–Schwarz，
+$$
+c\|u\|_2^2\le Q(u,u)=\langle f,u\rangle_2\le\|f\|_2\|u\|_2.
+$$
+若 $u=0$ 估计显然；否则除以 $c\|u\|_2$，得到 $\|u\|_2\le c^{-1}\|f\|_2$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 按弧长 $s$，零阶 Laplacian 是 $-d^2/ds^2$。因为 $m\ne0$，余弦在整圈的积分为零，故 $P_0 f=a$。均值零的反解为
+$$
+G_0 f=\left(\frac{L}{2\pi m}\right)^2\cos(2\pi m s/L).
+$$
+取两次导数再加负号，确实得到 $\cos(2\pi m s/L)=f-P_0f$，而不是 $f$。若 $a\ne0$，想直接反解整个 $f$ 会与上一练习的零均值必要条件冲突。若 $a=0$，公式给的本来就是唯一均值零解。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 上一章已证明调和一形式恰由平直因子上的两个角一形式 $dx,dy$ 的拉回张成，故 Hodge 表示给 $b_1=2$。乘积维数为四，Hodge 星把调和一形式双射送到调和三形式，故 $b_3=2$。以标准平直度量及乘积定向为例，取 $h=dx$；可写 $\star h=\operatorname{vol}_{S^2}\wedge dy$。因为 $dx$ 穿过球面的两阶体积形式不改符号，所以
+$$
+\int_{S^2\times\mathbb T^2} h\wedge\star h
+=\int_{S^2\times\mathbb T^2}\operatorname{vol}_{S^2}\wedge dx\wedge dy>0.
+$$
+这里不需要另找某个三周期积分：用星算子给出的明确对偶形式已经产生非零的配对。
+
+</div>
+
+## 第二十四章
+
+[返回章末习题](24_kahler_identities_and_hodge_bidegrees.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 这一对的 $\Lambda=-i\bar\iota\iota$，先缩去 $\vartheta$ 得 $\bar\vartheta$，再缩去 $\bar\vartheta$ 得一，故 $\Lambda(\vartheta\wedge\bar\vartheta)=-i$。单独对一形式施加 $\Lambda$ 为零，所以 $[\Lambda,e](\bar\vartheta)=-i$。反序楔积为 $-\vartheta\wedge\bar\vartheta$，故 $[\Lambda,\bar e](\vartheta)=i$。这与两条公式 $-i\bar\iota$ 和 $i\iota$ 分别一致。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 取 $\Delta_d=-(\partial_x^2+\partial_y^2)$ 的正号约定，直接得 $\Delta_d f=4\pi^2(m^2+n^2)f$。式 (24.2) 给 $\Delta_{\bar\partial}f=2\pi^2(m^2+n^2)f$。在平直常值形式基下 $\Delta_d$ 逐系数作用，因此对 $f\,d\bar z$ 的 $\Delta_d$ 特征值不变；$\Delta_{\bar\partial}=\Delta_d/2$ 在该双次数也成立，所以它的特征值也不变。$m=n=0$ 的情况正是调和项。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 行用 $p=0,1,2$，列用 $q=0,1,2$，表为 $\left(\begin{smallmatrix}1&2&1\\2&4&2\\1&2&1\end{smallmatrix}\right)$，源于两种坐标各自的外积基数 $\binom 2p,\binom 2q$。沿 $p+q=k$ 求和，依次得到 $1,4,6,4,1$；例如总次数二由 $(2,0),(1,1),(0,2)$ 分别贡献 $1,4,1$。高于四次为零。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 实维数二时，Hermitian 度量的 Kähler 形式是顶次形式，故 $d\omega$ 自动为零；或由 Levi–Civita 联络保持度量与定向，可直接看出它保持定向的直角旋转 $J$。由连通性与实二维定向性，$b_0=b_2=1$，所以 $h^{0,0}=h^{1,1}=1$。而 $h^{1,0}+h^{0,1}=2g$，两项由共轭相等，故均为 $g$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** $\omega$ 平行，所以 $d\omega$ 与 $d^*\omega$ 都为零，因而调和。酉标架中 $\omega^n/n!$ 正是正的 Riemann 体积形式，故其积分严格为正；若 $\omega^n$ 为恰当则积分为零，矛盾。只用了 $\omega$ 平行以及酉标架中的体积公式，没有把楔积保调和当成一般规律。（事实上这一个楔幂也平行。）
+
+</div>
+
+## 第二十五章
+
+[返回章末习题](25_ddc_lemma_potentials_and_formality.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 在平直坐标中，
+$$
+d^c f=-f_y\,dx+f_x\,dy,\qquad dd^c f=(f_{xx}+f_{yy})\,dx\wedge dy .
+$$
+因此取 $f=-\sin(2\pi x)/(4\pi^2)-\cos(4\pi y)/(16\pi^2)$，两项的二阶导数分别给题设两种频率，且平均值都为零。任意另一个解的差为调和函数，故常值；平均为零的要求将其消去。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 全纯一形式是 $\bar\partial$-闭的 $(1,0)$ 形式，而 $\bar\partial^*$ 下调第二指标，故在该型上为零。由 $\Delta_d=2\Delta_{\bar\partial}$，它已是调和形式，因而与一切 $d$-边界及 $d^c$-边界正交（后一项用共同的 Laplace 算子）。若它自身是任一类边界，便与自身正交，只能为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 写 $\alpha=\alpha^{2,0}+\alpha^{0,2}$。由 $d\alpha=0$ 可知四个候选类型 $(3,0),(2,1),(1,2),(0,3)$ 的微分分量分别为零，因为没有重叠的双次数。因此两份形式各 $d,d^c$-闭。原形式恰当蕴含 $\Pi\alpha=0$，而 $\Pi$ 保双次数，故两个分量各自的调和投影均为零，虽还不曾假定它们各自恰当。定理 25.1 给双微分势；对 $(2,0)$ 或 $(0,2)$，势有一个负指标，只能为零，从而 $\alpha=0$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 给定 $b\in B^1$ 且 $b=d u$，有 $d b=d^cb=0$，又由恰当性知调和投影为零。式 (25.3) 给 $b=-dd^c\Lambda G b$，可是 $G b$ 仍为一形式，$\Lambda$ 降总次数二，故 $\Lambda G b=0$，所以 $b$ 本身为零。只知道 $[b]=0$ 一般只是存在一个子复形里的原始势；这里更强地证明再没有非零边界落到 $B^1$。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 实维数二时度量为 Kähler，且由练习 25.2 的理由，$\eta$ 调和；共轭与 $\Delta_d$ 交换，所以 $\bar\eta$ 也调和。$\eta\wedge\bar\eta$ 在 $\eta$ 的零点为零，在 $\eta$ 非零的点不为零（局部非零的 $(1,0)$ 方向与其共轭线性独立）。如果它调和，Hodge 星将它变成调和函数，即连通紧曲面上的常数，矛盾。定理 25.3 的两箭头使用的是 $\ker d^c$ 和 $d^c$ 上同调，未使用调和形式作为一个乘法封闭的子空间，所以没有冲突。
+
+</div>

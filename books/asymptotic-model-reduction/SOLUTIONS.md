@@ -600,3 +600,456 @@ $$
 相应的扫动参数为 $-aL(s_*+o(1))=-\varepsilon^{2/3}a^{2/3}b^{-1/3}(s_*+o(1))$。它为负，意思是轨迹越过了静态折叠参数 $y=0$；若报越过的正距离，应取其绝对值。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** $a^2/(2\varepsilon)=4$，因此最小幅度 $e^{-4}$。由对称二次积分，正侧返回在 $s=2$。相位增量 $\omega(2-(-2))/\varepsilon=3\cdot4/(1/2)=24$，与半径是否增长无关。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 置 $R/r_0=2$，式 (10.3) 给 $s_R=\sqrt{\varepsilon}\sqrt{\kappa^2+2\log 2}$。现在进入幅度的衰减因子 $e^{-\kappa^2/2}$ 本身不随 $\varepsilon$ 变，所以正侧距离是 $O(\sqrt\varepsilon)$；固定 $a>0$ 时最小幅度指数小，退出点趋向 $a$ 而非零。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** $\log(1/r_0)=3/(2\varepsilon)$，故 $s_R=\sqrt{1+3}=2$，对每个 $\varepsilon>0$ 都成立。取 $r_0=1$ 时只须补回负侧积分的收缩，$s_R=1$；新增的指数小初值需要再补 $3/2$ 的正增益积分。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 对 $s\ge0$ 有 $J(s)=\int_{-1}^0u\,du+\int_0^s u^2\,du=-1/2+s^3/3$。返回解 $s=(3/2)^{1/3}$；当放大为 $e$ 倍时，要使 $J(s)=\varepsilon$，故 $s=(3/2+3\varepsilon)^{1/3}$。两解都是正侧唯一解，因为 $J$ 严格递增。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 第一种在 $s=a$ 返回阈值。第二种从 $0$ 起满足 $r(s)=\varepsilon e^{s^2/(2\varepsilon)}$，当 $0<\varepsilon<1$ 时求得 $s_R=\sqrt{2\varepsilon\log(1/\varepsilon)}$。令 $x=1/\varepsilon$，有 $\log x/x\to0$，故 $s_R/a\to0$。两种初值在 $s=0$ 的大小分别为 $e^{-a^2/(2\varepsilon)}$ 和 $\varepsilon$，不在同一尺度。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 式 (11.2) 在 $s=-a$ 时指数为零，积分为零，给 $1/q(-a)=1/q_0$。记倒数为 $v$，对右端按 Leibniz 法则求导得 $v'=-(2s/\varepsilon)v+2/\varepsilon$，故 $q'=-v'/v^2$ 在 $s=-a$ 等于 $-2q_0(a+q_0)/\varepsilon<0$，也就是径向方程的右端。若 $q_0=0$，原方程唯一解是 $q\equiv0$，倒数不存在。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 在 $0\le s\le1$，$a^2-s^2\ge3$，故 $0<q(s)\le3e^{-3/\varepsilon}$，特别是 $q(1)\to0$。在 $s=3$ 已离开阈值 $a=2$ 的任意固定小邻域，代入定理 11.2 的第二段（例如 $\gamma=1/2,M=4$）给 $q(3)\to3$。前者的极限并不是冻结正平衡 $1$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** $\xi=0$，初值项的极限为 $1/q_0=1$，左右积分端点各为 $1/a=1/2$。倒数极限为 $2$，故 $q(a)\to1/2$。误删左端后倒数只得 $3/2$，错误地报 $2/3$；虽然中段可忽略，但从初始端出发的窄段不能一并删掉。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 过渡曲线为 $Q(\xi)=1/(1+2e^{-2\xi})$。令 $Q=1/2$ 得 $e^{-2\xi}=1/2$，故 $s_*=1+(\varepsilon/2)\log 2+o(\varepsilon)$。修正项严格为正，充分小时首次达到阈值在 $1$ 之后；这也与 $Q(0)=1/3$ 相符。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 此时 $\varepsilon q'=2sq-2\gamma q^2$。令 $u=\gamma q$，则 $\varepsilon u'=2su-2u^2$ 且 $u(-a)=\gamma q_0$。定理 11.2 给外区 $q(s)\to s/\gamma$，定理 11.3 给过渡极限
+$$
+\frac{a/\gamma}{1+(1+a/(\gamma q_0))e^{-2a\xi}}.
+$$
+$\gamma$ 改变饱和幅度平方，也通过 $a/(\gamma q_0)$ 改变过渡曲线的水平位置；进入与退出的慢参数主阶仍由 $a$ 决定。
+
+</div>
+
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 平稳权为 $\pi_0=b/(a+b)$、$\pi_1=a/(a+b)$，所以 $\overline f=\pi_0 f_0+\pi_1 f_1$。第零行是 $a(h_1-h_0)=f_0-\overline f=a(f_0-f_1)/(a+b)$，故 $\delta:=h_1-h_0=(f_0-f_1)/(a+b)$。再由 $\pi h=0$ 得 $h_0=-\pi_1\delta$、$h_1=\pi_0\delta$；第一行于是也成立。这个差的符号对应本章写的是 $Qh=f-\bar f$，并不是其负号版本。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 向量 $f-\overline f$ 是两状态生成矩阵的特征向量，特征值 $-(a+b)$（若向量为零，等式仍然成立）。所以由快生成矩阵，条件均值 $\mathbb E_i[f_{J_s^\varepsilon}-\overline f]=e^{-(a+b)s/\varepsilon}(f_i-\overline f)$。从 $0$ 积到 $T$，
+$$
+\mathbb E_i(X_T^\varepsilon-x_T)=
+ \frac{\varepsilon}{a+b}(1-e^{-(a+b)T/\varepsilon})(f_i-\overline f).
+$$
+这是一阶 $O(\varepsilon)$ 的偏差；（12.2）给均方根 $O(\sqrt\varepsilon)$，并不因为偏差小就也降到 $O(\varepsilon)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 平稳速度方差是 $\pi_0\pi_1\Delta^2$。按前题的条件期望，自相关的协方差为 $\pi_0\pi_1\Delta^2 e^{-(a+b)|s|/\varepsilon}$。故积分方差除以 $\varepsilon$ 为
+$$
+2\pi_0\pi_1\Delta^2\int_0^{T/\varepsilon}(T-\varepsilon r)e^{-(a+b)r}\,dr
+\ \longrightarrow\ \frac{2T ab\Delta^2}{(a+b)^3}.
+$$
+最后一步可把被积函数在 $r>T/\varepsilon$ 设零，再用控制收敛。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 取 $Q=0$、$f_0=0,f_1=1$，选择平稳律 $\pi=(1/2,1/2)$ 得平均速度 $1/2$。但从状态零出发始终处在它，慢位置恒为 $x_0$，和平均轨迹在时间 $T$ 相差 $T/2$，与 $\varepsilon$ 无关，所以不满足（12.2）。即使改选某一个单状态的平稳律，也只能匹配相应的起始状态，无法覆盖另一状态。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 写 $\overline v=\pi_0v_0+\pi_1v_1$，平均方程是 $\dot x=\overline v\sin x$。在 $(0,\pi)$ 内分离变量，得
+$$
+x_t=2\arctan\bigl(e^{\overline v t}\tan(x_0/2)\bigr).
+$$
+这个式子对任意有限 $t$ 仍在 $(0,\pi)$，且当 $\bar v=0$ 给常值。取练习 12.1 中驱动换成 $v_0,v_1$ 后得到的归一化常量 $h_i^0$，令 $h(x,i)=h_i^0\sin x$，便满足 Poisson 方程。它及导数 $h_i^0\cos x$ 均有界。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** $\pi_0=\pi_1=1/2$，由（12.1）得 $h_1-h_0=-1/\lambda$。两种跳跃在平稳权下的总速率为 $\lambda$，故 $D=\lambda(1/\lambda)^2=1/\lambda$。$A=0$ 时 $C_T=TD=T/\lambda$，和例题 12.2 的精确方差除以 $\varepsilon$ 之极限一致。这里一个结论证明分布收敛，另一个直接核对方差数值。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 由练习 12.1，$h_1-h_0=-\Delta/(a+b)$。两个方向的正确子跳跃平方相同，其平稳速率权的和为 $\pi_0a+\pi_1b=2ab/(a+b)$。所以 $D=2ab\Delta^2/(a+b)^3$。在无反馈的慢方程中，$C_T=TD$，正好是练习 12.3 算出的方差系数。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 在（13.2）中置 $r=T-s$，得到
+$$
+C_T=D\int_0^T e^{-2\gamma r}\,dr
+=D\frac{1-e^{-2\gamma T}}{2\gamma}.
+$$
+$\gamma\downarrow0$ 时，被积因子一致趋于一，给 $C_T\to DT$。对任何正的 $\gamma$，旧扰动在传播到终点的过程中被衰减，故 $D>0$ 时方差严格小于无反馈的 $DT$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 对任意 $\zeta=(\zeta_1,\zeta_2)$，
+$$
+\zeta^{\mathsf T}C_T\zeta
+=d_0\int_0^T(\zeta_1v_1 e^{-\gamma_1r}+\zeta_2v_2 e^{-\gamma_2r})^2\,dr .
+$$
+若为零，连续的括号在全区间为零。看 $r=0$ 的值与导数，因为 $\gamma_1\ne\gamma_2$，必有 $\zeta_1v_1=\zeta_2v_2=0$；又两分量 $v_i$ 均非零，所以 $\zeta=0$。故 $C_T$ 正定且秩二。虽然每一时刻只输入沿 $v$ 的扰动，不同年龄的扰动经过不同衰减后会覆盖两个方向。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 若所有 $b_i$ 相同，则右端 $b-\bar b=0$，归一化的正确子 $h$ 恒零，故 $D=0$。若 $D=0$，其定义中各项非负，而每个 $\pi_i>0$，所以对所有 $q_{ij}>0$ 的边须 $h_j=h_i$。不可约性把这种相等传至所有状态，因此 $h$ 为常数，$Qh=0$，这等价于所有 $b_i=\bar b$。
+
+</div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 平稳律为 $(b,a)/(a+b)$。设 $\delta_b=b_1-b_2$，则 $f_1=a\delta_b/(a+b)$，而第一条 Poisson 方程为 $a(h_2-h_1)=f_1$。所以两方向跳跃增量的外积皆为 $\delta_b\delta_b^{\mathsf T}/(a+b)^2$，平稳跳转权重之和为 $2ab/(a+b)$。故 $D=2ab\,\delta_b\delta_b^{\mathsf T}/(a+b)^3$，秩至多一，非零时恰为一。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** $u^{\mathsf T}Du$ 是以 $\pi_i q_{ij}$ 加权的 $[u^{\mathsf T}(h_j-h_i)]^2$ 之和。若为零，沿每条正率边的 $u^{\mathsf T}h$ 不变，由不可约性全状态常数，故 $u^{\mathsf T}f=Q(u^{\mathsf T}h)=0$。反过来，若该投影为零，则 $u^{\mathsf T}h$ 属于 $Q$ 的核，仍为常数，所有平方项为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 正确子表示中鞅的期望为零，端点之差至多 $2\max_i|h_i|$，得到上界。两态时中心化空间一维，$Qf=-(a+b)f$。从状态 $i$ 开始有 $\mathbb E_i f_{J_u^\varepsilon}=e^{-(a+b)u/\varepsilon}f_i$，故均值为 $\sqrt\varepsilon f_i(1-e^{-(a+b)t/\varepsilon})/(a+b)$。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 由上题的条件均值及平稳性，协方差函数为 $v e^{-s|t-u|/\varepsilon}$。在时间方形上积分并乘 $\varepsilon^{-1}$，对角线零测，利用两半对称得
+$$
+\operatorname{Var}W^\varepsilon(t)
+=\frac{2v}{s}\left[t-\frac{\varepsilon}{s}(1-e^{-st/\varepsilon})\right].
+$$
+极限为 $2vt/s$。因 $v=ab(b_1-b_2)^2/s^2$，这正是习题 14.1 的 $D$ 乘时间。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 新过程为 $\varepsilon^{1/2-\gamma}W^\varepsilon$。若 $\gamma<1/2$，路径范数按紧性有界于概率意义下，乘趋零的常数后在一致范数中依概率趋零。若 $\gamma>1/2$，取 $u$ 使 $u^{\mathsf T}Du>0$ 和固定 $t>0$。投影 $u^{\mathsf T}W^\varepsilon(t)$ 趋于无零点原子的正态律。对任意固定 $R$，其绝对值不超过 $R\varepsilon^{\gamma-1/2}$ 的概率趋零：先用固定正半宽比较，再令该半宽降到零。因此该时刻放大的投影不紧，路径律也不紧。
+
+</div>
+
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 共同的常数项在相减时完全抵消，所以每个 $\varepsilon$ 下 $Z^\varepsilon=W^\varepsilon$。$A(t)=0$，故极限为 $D^{1/2}B_t$，核为 $(t\wedge s)D$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** $\Phi(t,u)=e^{-\lambda(t-u)}$，故 $t\ge s$ 时核为
+$$
+D\int_0^s e^{-\lambda(t+s-2u)}du
+=\frac{D}{2\lambda}\bigl[e^{-\lambda(t-s)}-e^{-\lambda(t+s)}\bigr].
+$$
+取 $t=s\to\infty$ 得 $D/(2\lambda)$。这只在先取极限后描述极限过程，不说明原快慢模型的稳态和尺度极限可交换。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** $\cos(\pi/2)=0$ 且解唯一，故 $x_t\equiv\pi/2$；$A(t)=-\sin(\pi/2)=-1$，因此 $dZ_t=-Z_t\,dt+\sqrt D\,dB_t$。原驱动的非线性在平方根尺度下只通过轨道上的一阶导数保留；Taylor 余项在有限窗消失，确定线性漂移作用于 Brownian 输入，结果仍是高斯。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 积分方程的输入从 $W^\varepsilon$ 改为 $z_0^\varepsilon+W^\varepsilon$，仍在一致范数下依分布收敛并有紧的范数。Gronwall 与 Taylor 界照样给零余项。对极限输入用线性映射 $\mathcal T$，确定的常量初值给出 $\Phi(t,0)z_0$，这是新增均值；加确定路径不改变协方差。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** $A^2=0$，故 $\Phi(t,u)=I+(t-u)A$。将第二列的外积积分，得到
+$$
+C(t)=\begin{pmatrix}
+t^3/3&t^2/2\\
+t^2/2&t
+\end{pmatrix}.
+$$
+其行列式 $t^4/12$ 在 $t>0$ 为正，所以秩二，尽管 $D$ 的秩仅为一。原因是不同注入时刻的同一噪声方向经过传播后指向不同方向。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 写 $A(\theta)=\int_0^\theta a(\sigma)\,d\sigma$，则 $U_\theta=A(\theta)X$，故
+$$
+P B(x)=D X(x)X(x)\int_0^P a(\theta)A(\theta)\,d\theta=0,
+$$
+因为后一个积分为 $(A(P)^2-A(0)^2)/2=0$。设 $\Psi_X^t$ 为 $X$ 的自治流，真实轨道是 $\Psi_X^{\varepsilon A(\theta)}(x_0)$，对 $\theta$ 求导直接验证原方程，允许 $A$ 减小（此时沿自治流倒走）。$A(P)=0$ 便使一圈映射恰好恒等，不仅仅是它的二阶项为零。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 对冻结的 $(u,v)$，$U_\theta=(1-\cos\theta,\sin\theta\,\tanh u)$。由于只有第二场分量随状态变化，
+$$
+D F_\theta\,U_\theta
+=(0,\cos\theta\,\operatorname{sech}^2u(1-\cos\theta)).
+$$
+平均 $\cos\theta$ 为零、$\cos^2\theta$ 为 $1/2$，故 $B=(0,-\tfrac12\operatorname{sech}^2 u)$。直接求原轨道得 $u(\theta)=u_0+\varepsilon(1-\cos\theta)$。代入第二分量的整圈增量，
+$$
+v(2\pi)-v_0
+=\varepsilon\int_0^{2\pi}\cos\theta\,\tanh\bigl(u_0+\varepsilon(1-\cos\theta)\bigr)\,d\theta
+=-\pi\varepsilon^2\operatorname{sech}^2 u_0+O(\varepsilon^3).
+$$
+最后一步按 $u_0$ 展开一次，零阶余弦积分为零，余项统一有界，所得首项正是 $2\pi\varepsilon^2 B$ 的第二分量。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 命题 16.1 的展开不使用零均值，直到把一阶积分设为零的那一步。因此一般情形的真实周期映射为
+$$
+x+\varepsilon P\overline F(x)+\varepsilon^2 P B(x)+O(\varepsilon^3).
+$$
+对自治场 $\varepsilon\overline F+\varepsilon^2 C$，一圈的中途位移先写成 $\varepsilon\theta\overline F(x)+O(\varepsilon^2)$。将它代入状态依赖的 $\overline F$，得到周期映射
+$$
+x+\varepsilon P\overline F(x)+\varepsilon^2
+  \bigl(P C(x)+\tfrac12P^2 D\overline F(x)\,\overline F(x)\bigr)+O(\varepsilon^3).
+$$
+这里 $C$ 只需有界且 Lipschitz，就可把 $C(x(\theta))$ 换成 $C(x)$ 而在总误差中付出 $O(\varepsilon^3)$；下式定义的 $C$ 在原假设下满足它。两式比较给
+$$
+C=B-\tfrac12P D\overline F\,\overline F.
+$$
+直接令 $C=B$ 会重复计入自治平均场在一圈中因状态已移动而产生的二阶效应。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 若 $F_{P-\theta}=F_\theta$，由零均值
+$$
+U_{P-\theta}=-\int_{P-\theta}^P F_\sigma\,d\sigma=-U_\theta.
+$$
+而 $D F_{P-\theta}=D F_\theta$，所以式（16.2）的被积场在时间反射下变号，一圈平均为零。这个论证只给二阶抵消。
+
+若 $F_{P-\theta}=-F_\theta$，令 $z(\theta)$ 为前半圈的轨道。后半圈设 $x(\theta)=z(P-\theta)$，在中点两式连续接上，且 $x'(\theta)=-\varepsilon F_{P-\theta}(x(\theta))=\varepsilon F_\theta(x(\theta))$。由解唯一，这就是后半圈轨道。因此 $x(P)=z(0)$，即整圈精确回到初值。第二种不是仅改变配对时的积分符号，而是确实把前半圈轨道按反方向重走。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 在长度 $P$ 的一个周期内，$F$ 的原函数为 $U_\tau^F=P\,U_{\tau/P}^G$。在式（16.2）用 $\theta=\tau/P$ 换元，得到 $B_F=P B_G$。若仍用 $s=\varepsilon^2\tau$ 作慢时间，则有效方程为 $dy/ds=P B_G(y)$。也可先把快时间改为 $\theta=\tau/P$，得到 $dx/d\theta=(\varepsilon P)G_\theta(x)$，故一周期问题的真正小参数是 $\eta=\varepsilon P$。用 $G$ 应用定理 16.2，在其二阶时间 $s'=\eta^2\theta=\varepsilon^2P\tau$ 上，近似方程为 $dy/ds'=B_G(y)$，对任一固定的 $s'$ 区间，误差为 $O(\eta)$。由此即使 $P$ 随参数变化，只要 $\varepsilon P\le1$ 且趋零，这个改钟表述的界仍只依赖 $G$ 与所取的 $s'$ 区间。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 原函数是 $A_1=\sin\theta,A_2=1-\cos\theta$，故 $\mathcal A_{12}=\int_0^{2\pi}\sin^2\theta\,d\theta=\pi$。由式（17.2），$B=[X_1,X_2]/2$。对所给场，$[X_1,X_2]=\partial_y$。直接求解得 $x(\theta)=x_0+\varepsilon\sin\theta$，$y'=\varepsilon\sin\theta(x_0+\varepsilon\sin\theta)$。一圈的 $x$ 增量为零，而 $y$ 增量为 $\pi\varepsilon^2$，恰是 $2\pi\varepsilon^2 B$ 的纵向分量；此例中的二阶读数正好等于整圈精确变化。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** $M_X^2=M_Y^2=0$，故单阶段矩阵分别为 $I+\varepsilon M_X,I+\varepsilon M_Y,I-\varepsilon M_X,I-\varepsilon M_Y$。作用从左往右依次进行，写成矩阵乘积时较晚的矩阵在左，所以整圈为
+$$
+(I-\varepsilon M_Y)(I-\varepsilon M_X)(I+\varepsilon M_Y)(I+\varepsilon M_X)
+=\begin{pmatrix}
+1-\varepsilon^2&-\varepsilon^3\\
+\varepsilon^3&1+\varepsilon^2+\varepsilon^4
+\end{pmatrix}.
+$$
+二阶项为 $\varepsilon^2\operatorname{diag}(-1,1)$，正是 $\varepsilon^2(M_YM_X-M_XM_Y)$。若把矩阵乘积顺序按时间顺写到另一侧，符号便会写反；这里以 $X$ 先作用于初始列向量固定顺序。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 改起始相位只沿同一闭合原函数路径换起点，并把整个路径平移到新起点坐标为零；线积分中变化的常数乘 $\int a_j=0$，故面积不变。将所有系数同时否定则使每个 $A_i$ 和 $dA_j$ 都变号，两个符号相消，面积也不变。倒放给新的原函数 $-A_i(P-\theta)$，积分 $\int A_i^{\rm new}(\theta)a_j(P-\theta)\,d\theta$ 中只多一个负号，故面积全反号。由式（17.2），二阶场在前两种操作下不变，在第三种下反号。几何上，两个坐标同时取负是在各二维平面转半圈，保留取向；倒放改变的是绕行取向。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** $A_1=\sin\theta,A_2=1-\cos\theta,A_3=\sin\theta+(1-\cos2\theta)/2$。有 $\mathcal A_{12}=\int\sin^2\theta\,d\theta=\pi$；$\mathcal A_{13}=\int\sin\theta(\cos\theta+\sin2\theta)\,d\theta=0$，因为不同整数频率在整周期正交且同频正余弦也正交。对 $\mathcal A_{23}$，展开 $(1-\cos\theta)(\cos\theta+\sin2\theta)$；除 $-\cos^2\theta$ 外各项整圈积分都为零，所以 $\mathcal A_{23}=-\pi$。代入式（17.2）得
+$$
+B=\tfrac12\bigl([X_1,X_2]-[X_2,X_3]\bigr)=\tfrac12[X_1+X_3,X_2].
+$$
+第二个频率这次没有形成任何非零交叉面积项，所以只在原函数图形中可见，二阶漂移不读它。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 记横坐标初值为 $x$。第一小环保持横坐标，给纵向增量 $\varepsilon(f(x+\varepsilon)-f(x))$。沿 $X$ 移到 $x+\varepsilon$ 后，反向小环减去 $\varepsilon(f(x+2\varepsilon)-f(x+\varepsilon))$；最后沿 $-X$ 返回，并不再改变纵坐标。因此精确的合成增量为
+$$
+-\varepsilon\bigl(f(x+2\varepsilon)-2f(x+\varepsilon)+f(x)\bigr)
+=-\varepsilon^3 f''(x)+O(\varepsilon^4).
+$$
+展开用 $f$ 在该初值附近的 $C^3$ 性。三阶系数恰在 $f''(x)=0$ 时为零；在固定正步长下，精确增量为零的条件则是这里的二阶有限差分为零，未必等同于单点的二阶导数为零。若 $f$ 在所经历的区间仿射，两种抵消同时成立；若 $f(x)=x^2$，精确值为 $-2\varepsilon^3$。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 此时 $X_0=-A'(R)/A(R)$，故系数公式分子为零而分母为正，$\lambda=0$。从任何 $s=-R$ 的这一点出发，初值唯一性都把后续轨迹限制在同一个 $X_*(s)$ 上。早期起点对一般初值带只留下指数小的影响，但这个选择是精确位于所选轨迹上，并不是再做一次近似。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** $A'/A+\sqrt R=-1/(4R)+O(R^{-5/2})$，而 $B'/B+\sqrt R\sim2\sqrt R$。代入比例，
+$$
+\lambda\sim\frac{A(R)}{8R^{3/2}B(R)}
+       \sim\frac{e^{-4R^{3/2}/3}}{16\pi R^{3/2}}.
+$$
+它是正的小量。由 $s_\lambda-s_*=-\lambda/A'(-s_*)^2+O(\lambda^2)$，极点略早。指数衰减中的指数没有改变，另有一个由恰从静态平衡进入产生的 $R^{-3/2}$ 前因子。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 对每个阈值，距同一个原时间极点 $t_p=\varepsilon^{2/3}s_\lambda$ 的时间差是 $\varepsilon/D_i+O(\varepsilon^{5/3}/D_i^3)$。故
+$$
+t_{D_2}-t_{D_1}
+=\varepsilon\left(\frac1{D_1}-\frac1{D_2}\right)
++O\!\left(\varepsilon^{5/3}(D_1^{-3}+D_2^{-3})\right).
+$$
+首项确实为正，较深的负阈值更晚到达。两个时间使用同一条轨迹的同一个 $t_p$，相减时把初值移位从原式中完全消掉，并非只把指数误差估得较小。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 对 $X_0$ 微分系数比值，分子用 Wronskian 化简，得
+$$
+\frac{d\lambda}{dX_0}=-\frac1{(B'(R)+X_0 B(R))^2}<0 .
+$$
+设 $W_\lambda(z)=A(z)+\lambda B(z)$，在零点 $z=-s_\lambda$ 有 $W_\lambda B'-W_\lambda' B=1$。因 $W_\lambda=0$，得到 $B/W_\lambda'=-1/(W_\lambda')^2$。隐函数求导给 $ds_\lambda/d\lambda=B/W_\lambda'<0$，两重负号说明 $X_0$ 增大时极点后移。这是对简单零点的小初值变化给的精确方向，不需要比较两个渐近余项。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 写 $t=c_t\varepsilon^{2/3}s$、$x=c_x\varepsilon^{1/3}X$。要得到两个系数均为一的负号方程，需 $c_x=\beta c_t^2$ 且 $\alpha c_t c_x=1$，故
+$$
+c_t=(\alpha\beta)^{-1/3},\qquad c_x=\beta^{1/3}\alpha^{-2/3}.
+$$
+固定过去时刻的正平衡入射尺度在换元下仍为 $X_0$ 与 $\sqrt R$ 同阶。主延迟为 $c_t\varepsilon^{2/3}s_*$。缩放阈值为 $D/(c_x\varepsilon^{1/3})$，所以换回时间后提前量为 $\varepsilon c_t c_x/D=\varepsilon/(\alpha D)$。这是端点读数的首个修正，有限进入的偏差仍指数小。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 将时间换成 $u=t-c\varepsilon^{2/3}$ 后，$-t+c\varepsilon^{2/3}=-u$，仍为无偏原型；初始深度仅改动 $O(\varepsilon^{2/3})$，保有固定正范围及初值倍数条件。无偏的 $u_D/\varepsilon^{2/3}$ 趋于 $s_*$，换回 $t_D/\varepsilon^{2/3}$ 则趋于 $s_*+c$。因此 $O(\varepsilon^{2/3})$ 的加性误差与首项同阶，不能保证无偏的极点常数不变。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 不管振荡多快，一致界是 $b_\varepsilon=\varepsilon$，故
+$$
+\left|t_D-\left(\varepsilon^{2/3}s_*-\varepsilon/D\right)\right|
+\le\varepsilon+O(\varepsilon^{5/3}/D^3+\varepsilon^{2/3}e^{-c_0/\varepsilon})
+$$
+对固定 $D$ 成立。这保证首项不变，只给相对于包含阈值修正的公式有 $O(\varepsilon)$ 误差。定理完全没使用振荡的周期性或平均零，所以不能单靠它声称 $o(\varepsilon)$；进一步抵消需要另外证明。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 由于 $x=\varepsilon^{1/3}X$，余项除以 $\varepsilon^{2/3}$ 后是 $\gamma\varepsilon^{1/3}X^3$，所以 $X'=-s-X^2+\gamma\varepsilon^{1/3}X^3$。在下降条带内 $|x|\le D$，由 $|\gamma x^3|\le|\gamma|D\,x^2$，若 $|\gamma|D\le1/2$ 就满足比较要求（$\gamma=0$ 不用这一限制）。在定理的初值匹配下，固定 $D>0$ 的离开时刻仍满足 $t_D/\varepsilon^{2/3}\to s_*$。这里没得到 cubic 扰动对于次阶阈值读数的公式。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 将 $R$ 固定成 $L$，有 $A'(L)+X_*(-L)A(L)=0$。因此恰从 $X_*(-L)+\eta$ 出发时，
+$$
+\lambda=-\frac{\eta A(L)}
+ {B'(L)+(X_*(-L)+\eta)B(L)}
+$$
+是一个与 $\varepsilon$ 无关的非零小量（分母在 $\eta$ 足够小时为正）。因为 $B(-s_*)\ne0$，混合解在原本的 $s_*$ 不为零；其近处首零点 $s_\lambda$ 不等于 $s_*$。同一极点展开仍说明 $s_D\to s_\lambda$，但固定的小偏差不会因 $\varepsilon\to0$ 自动消失。定理 19.2 明确要求进入时的重标值趋于 $X_*(-L)$，排除了这种反例。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 斜率估计给 $d(1/Y)/dt\le-1/(2\varepsilon)$。对充分小的 $\varepsilon$，$Y$ 从 $M\varepsilon^{1/3}<D$ 增长，到阈值时 $1/Y$ 由 $1/(M\varepsilon^{1/3})$ 降到 $1/D$，所以至多耗时
+$$
+2\varepsilon\left(\frac1{M\varepsilon^{1/3}}-\frac1D\right)
+=\frac{2\varepsilon^{2/3}}M-\frac{2\varepsilon}{D}.
+$$
+这是从一个内层取样点开始、用较松的平方项下界得到的单侧保证，既不是从真实极点回推的时间，也没有匹配的另一侧估计。余项还会改变开始下降的时刻，故不能从这一上界读取精确的 $-\varepsilon/D$ 次阶系数。
+
+</div>

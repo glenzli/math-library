@@ -89,6 +89,46 @@
       "title": "第十五章　对称群分支与边带特征标"
     },
     {
+      "id": "order-polynomials-and-ehrhart-reciprocity",
+      "file": "16_order_polynomials_and_ehrhart_reciprocity.md",
+      "title": "第十六章　把偏序装进整数刻度：序多项式与互反"
+    },
+    {
+      "id": "order-chain-polytope-transfer-and-antichains",
+      "file": "17_order_chain_polytope_transfer_and_antichains.md",
+      "title": "第十七章　把单调坐标换成沿链的增量"
+    },
+    {
+      "id": "tableau-standardization-and-major-comajor-equidistribution",
+      "file": "18_tableau_standardization_and_major_comajor_equidistribution.md",
+      "title": "第十八章　给相同数字编号之后，为什么会数出下降位置"
+    },
+    {
+      "id": "q-hook-major-index-support-and-moments",
+      "file": "19_q_hook_major_index_support_and_moments.md",
+      "title": "第十九章　用钩长读出下降位置和的极值与方差"
+    },
+    {
+      "id": "permutation-growth-diagrams-and-rsk-symmetry",
+      "file": "20_permutation_growth_diagrams_and_rsk_symmetry.md",
+      "title": "第二十章　把排列方格转过来，为什么两张杨表会互换"
+    },
+    {
+      "id": "involutions-and-odd-columns",
+      "file": "21_involutions_and_odd_columns.md",
+      "title": "第二十一章　对合的固定点，为什么正好是杨图的奇长度列"
+    },
+    {
+      "id": "schur-rectangle-quotient-and-gaussian-hilbert-series",
+      "file": "22_schur_rectangle_quotient_and_gaussian_hilbert_series.md",
+      "title": "第二十二章　把杨图限制在一个矩形里，能得到怎样的环"
+    },
+    {
+      "id": "complementary-schubert-pairing-and-grassmannian-degree",
+      "file": "23_complementary_schubert_pairing_and_grassmannian_degree.md",
+      "title": "第二十三章　矩形互补配对与 Grassmann 流形的度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

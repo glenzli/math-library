@@ -54,6 +54,46 @@
       "title": "第八章　不直接测相位，三路亮度知道多少"
     },
     {
+      "id": "continuous-coherence-operators-and-modes",
+      "file": "09_continuous_coherence_operators_and_modes.md",
+      "title": "第九章　把探测点变成一整张面以后，相干模态还在吗"
+    },
+    {
+      "id": "gaussian-schell-coherent-fraction",
+      "file": "10_gaussian_schell_coherent_fraction.md",
+      "title": "第十章　同样宽的光斑，可以由多少个相干模态组成"
+    },
+    {
+      "id": "gaussian-schell-phase-space-and-free-shear",
+      "file": "11_gaussian_schell_phase_space_and_free_shear.md",
+      "title": "第十一章　光斑在传播中变宽，为什么相干模态没有变多"
+    },
+    {
+      "id": "gaussian-coherence-lens-waist-and-width-inference",
+      "file": "12_gaussian_coherence_lens_waist_and_width_inference.md",
+      "title": "第十二章　透镜的焦平面不一定是光束最窄的地方"
+    },
+    {
+      "id": "gaussian-mode-energy-law-and-spectral-identification",
+      "file": "13_gaussian_mode_energy_law_and_spectral_identification.md",
+      "title": "第十三章　总光强的分布能认出几个相干模态"
+    },
+    {
+      "id": "photocount-generating-functions-and-split-detectors",
+      "file": "14_photocount_generating_functions_and_split_detectors.md",
+      "title": "第十四章　从随机曝光到光子计数：几何模与泊松极限"
+    },
+    {
+      "id": "displaced-gaussian-energy-and-signed-intensity-covariances",
+      "file": "15_displaced_gaussian_energy_and_signed_intensity_covariances.md",
+      "title": "第十五章　恒定的相干场加入随机光后，为什么连波动的符号也会变"
+    },
+    {
+      "id": "displaced-photocount-poles-and-background-aliases",
+      "file": "16_displaced_photocount_poles_and_background_aliases.md",
+      "title": "第十六章　只读计数分布，能否分开恒定振幅和随机模态"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

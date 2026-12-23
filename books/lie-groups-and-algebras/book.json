@@ -79,6 +79,36 @@
       "title": "第十三章　用交替 Fourier 基算酉群上的迹矩"
     },
     {
+      "id": "clebsch-gordan-through-binary-polynomials",
+      "file": "14_clebsch_gordan_through_binary_polynomials.md",
+      "title": "第十四章　两组二元多项式如何合成：Clebsch–Gordan 分解"
+    },
+    {
+      "id": "spherical-harmonics-and-the-rotation-representation",
+      "file": "15_spherical_harmonics_and_the_rotation_representation.md",
+      "title": "第十五章　在球面上看见三维旋转的全部不可约表示"
+    },
+    {
+      "id": "unitary-irreducible-characters-and-weyl-dimension",
+      "file": "16_unitary_irreducible_characters_and_weyl_dimension.md",
+      "title": "第十六章　从交替行列式认出酉群的不可约表示"
+    },
+    {
+      "id": "unitary-branching-and-gelfand-tsetlin-weights",
+      "file": "17_unitary_branching_and_gelfand_tsetlin_weights.md",
+      "title": "第十七章　一行谱指数怎样变成一张交错权表"
+    },
+    {
+      "id": "schur-weyl-tensor-power-commutants",
+      "file": "18_schur_weyl_tensor_power_commutants.md",
+      "title": "第十八章　张量幂的双中心化：酉群和位置置换"
+    },
+    {
+      "id": "haar-unitary-entry-moments-by-permutation-gram",
+      "file": "19_haar_unitary_entry_moments_by_permutation_gram.md",
+      "title": "第十九章　酉矩阵元的 Haar 平均：从置换 Gram 矩阵读出矩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

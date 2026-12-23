@@ -89,6 +89,36 @@
       "title": "第十五章　马鞍面的两族直线，和它们为何不能混搭"
     },
     {
+      "id": "plucker-line-coordinates-and-klein-quadric",
+      "file": "16_plucker_line_coordinates_and_klein_quadric.md",
+      "title": "第十六章　在六个坐标里判断空间直线是否相交"
+    },
+    {
+      "id": "transversals-of-four-skew-lines",
+      "file": "17_transversals_of_four_skew_lines.md",
+      "title": "第十七章　四条两两异面的直线有几条共同截线"
+    },
+    {
+      "id": "desargues-and-pappus-incidence",
+      "file": "18_desargues_and_pappus_incidence.md",
+      "title": "第十八章　三条连线共点，为什么三对交点共线"
+    },
+    {
+      "id": "real-projective-collineations",
+      "file": "19_real_projective_collineations.md",
+      "title": "第十九章　只把直线送到直线，能否认出一个矩阵"
+    },
+    {
+      "id": "finite-projective-planes-coordinates-and-incidence",
+      "file": "20_finite_projective_planes_coordinates_and_incidence.md",
+      "title": "第二十章　有限射影平面有多少点和线"
+    },
+    {
+      "id": "finite-projective-arcs-conics-and-hyperovals",
+      "file": "21_finite_projective_arcs_conics_and_hyperovals.md",
+      "title": "第二十一章　有限平面里不让三点排成一线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

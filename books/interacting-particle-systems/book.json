@@ -59,6 +59,36 @@
       "title": "第九章　普通站点装不下额外粒子时，一个慢点能留下多少"
     },
     {
+      "id": "asymmetric-exclusion-ring-and-stationary-current",
+      "title": "第十章　环上的粒子都偏向一边走，为什么平衡仍然均匀",
+      "file": "10_asymmetric_exclusion_ring_and_stationary_current.md"
+    },
+    {
+      "id": "open-exclusion-matrix-product-and-catalan-current",
+      "title": "第十一章　开放的排斥链，为什么可以把概率写成矩阵连乘",
+      "file": "11_open_exclusion_matrix_product_and_catalan_current.md"
+    },
+    {
+      "id": "open-exclusion-rates-and-partition-function",
+      "file": "12_open_exclusion_rates_and_partition_function.md",
+      "title": "第十二章　入口和出口不同快时，排斥链怎样计数"
+    },
+    {
+      "id": "open-exclusion-current-asymptotics",
+      "file": "13_open_exclusion_current_asymptotics.md",
+      "title": "第十三章　开放链变长后，谁限制了平稳电流"
+    },
+    {
+      "id": "ring-hydrodynamics-via-martingale-modes",
+      "file": "14_ring_hydrodynamics_via_martingale_modes.md",
+      "title": "第十四章　很多站都在跳，整条环的密度为何仍服从热方程"
+    },
+    {
+      "id": "equilibrium-gaussian-density-fluctuations",
+      "file": "15_equilibrium_gaussian_density_fluctuations.md",
+      "title": "第十五章　热方程的旁边，剩下怎样的密度波动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

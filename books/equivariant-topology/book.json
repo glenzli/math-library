@@ -69,6 +69,46 @@
       "title": "第十一章　固定集积分：为什么每一项要除以 Euler 类"
     },
     {
+      "id": "smith-inequality-for-simplicial-involutions",
+      "file": "12_smith_inequality_for_simplicial_involutions.md",
+      "title": "第十二章　模二系数下，固定点能比原空间多出多少同调"
+    },
+    {
+      "id": "mod-two-localization-and-antipodal-obstruction",
+      "file": "13_mod_two_localization_and_antipodal_obstruction.md",
+      "title": "第十三章　让一次类可逆以后，模二 Borel 上同调只看固定点"
+    },
+    {
+      "id": "odd-cyclic-classifying-spaces-and-bockstein",
+      "file": "14_odd_cyclic_classifying_spaces_and_bockstein.md",
+      "title": "第十四章　奇素数阶循环群：一次类之外还需要一个二次类"
+    },
+    {
+      "id": "weighted-lens-spaces-and-cyclic-orbit-coincidence",
+      "file": "15_weighted_lens_spaces_and_cyclic_orbit_coincidence.md",
+      "title": "第十五章　加权球面上，一整圈的取值何时必须重合"
+    },
+    {
+      "id": "equivariant-formality-and-borel-filtration",
+      "file": "16_equivariant_formality_and_borel_filtration.md",
+      "title": "第十六章　什么时候每个普通上同调类都能添上对称性"
+    },
+    {
+      "id": "hamiltonian-circle-morse-bott-and-euler",
+      "file": "17_hamiltonian_circle_morse_bott_and_euler.md",
+      "title": "第十七章　扫过哈密顿高度时，固定分支上的类会不会被杀掉"
+    },
+    {
+      "id": "complete-flag-borel-presentation",
+      "file": "18_complete_flags_borel_and_tangent_weights.md",
+      "title": "第十八章　完全旗的等变上同调：把一次择线反复做下去"
+    },
+    {
+      "id": "integral-flag-congruences-alternants",
+      "file": "19_flag_edge_interpolation_and_alternant_integration.md",
+      "title": "第十九章　完全旗的整系数边同余与反对称积分"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

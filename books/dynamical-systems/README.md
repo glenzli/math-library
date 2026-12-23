@@ -17,6 +17,23 @@
 9. [时间平均正确，不等于早晚两次观察独立](09_measure_mixing_and_correlations.md)
 10. [看得越来越久，每一步究竟多知道多少](10_partition_entropy_and_generators.md)
 
+11. [马蹄中的两条带：任意时间记录都能成为轨道](11_affine_horseshoe_and_topological_entropy.md)
+12. [膨胀性与双侧影随：把每一步小误差合成一条真轨道](12_expansivity_and_two_sided_shadowing.md)
+13. [环面没有扩张，为什么 Fourier 波仍会被推远](13_hyperbolic_torus_and_fourier_mixing.md)
+14. [沿轨道看 n 步，能区分多少条初始位置](14_toral_bowen_entropy_and_periodic_points.md)
+15. [不许两个一相连，长期轨道少了多少](15_finite_type_shifts_and_word_entropy.md)
+16. [怎样给合规轨道分配概率，才不会浪费可用的选择](16_parry_measure_and_entropy_rigidity.md)
+17. [让轨道有权重，测度就不再只追求最大熵](17_weighted_symbolic_dynamics_pressure_and_equilibrium.md)
+18. [压力的弯曲量，测出路径收益还剩多少随机起伏](18_pressure_derivatives_and_edge_coboundary_rigidity.md)
+19. [双曲不动点的局部稳定流形](19_local_stable_manifolds_via_lyapunov_perron.md)
+20. [双侧 Green 算子与 Hartman–Grobman 共轭](20_hartman_grobman_via_bilateral_green_operator.md)
+21. [有界矩阵余循环与最高 Lyapunov 指数](21_bounded_matrix_cocycles_and_top_lyapunov_exponent.md)
+22. [奇异增长率与三角余循环的慢线](22_singular_lyapunov_rates_and_triangular_splitting.md)
+23. [最坏次可加增长与不变概率](23_uniform_subadditive_growth_and_maximizing_measures.md)
+24. [适配收缩范数与强迫稳态图](24_adapted_contraction_norms_and_forced_graphs.md)
+25. [一对虚特征值穿过虚轴后，周期轨道怎样出现](25_planar_hopf_bifurcation_from_the_return_map.md)
+26. [二次项虽然转一圈抵消，也会改写 Hopf 判据](26_hopf_return_cubic_by_polar_integration.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -24,3 +41,15 @@
 与数学分析、微分方程、概率和一般拓扑并读，后续学习遍历和几何动力系统。
 
 第七、八章从给定的不变概率出发，建立回返、诱导映射与逐点遍历定理。紧空间中不变测度的构造与唯一遍历见《拓扑动力系统》第八章。第九章区分遍历与混合，并用独立序列和圆周旋转对照；第十章用前向生成分割计算系统熵。后续可分别沿分岔、双曲动力学与更一般的测度分类继续。
+
+第十一章用仿射马蹄把双向轨道与任意符号记录一一对应，再数出拓扑熵；第十二章用这个编码从有缺陷的记录恢复真轨道，分开控制横向与纵向距离。
+
+第十五章用有限型图算长词、周期点和拓扑熵；第十六章从左右正向量构造 Parry 测度，借逐段条件熵的等号证明最大熵唯一性，区分最大熵与混合。
+
+第十九章用稳定和与不稳定和构造双曲不动点的局部稳定流形；第二十章将修正推广到双侧轨道，证明 Hartman–Grobman 局部拓扑共轭。
+
+第二十一章把有界可逆矩阵乘积切成短块，求最高 Lyapunov 指数；第二十二章用外幂分辨各个奇异增长率，并在二维支配三角余循环中构造不变慢直线。
+
+第二十三章从错开短块恢复最坏增长率及不变概率见证；第二十四章用适配范数控制扰动与强迫，并从过去构造稳态图。
+
+第二十五章用有符号截面和半圈映射证明平面 Hopf 分岔的周期轨道存在、唯一和稳定性；第二十六章由极坐标积分直接算返回映射的三次项，分开二次耦合与三次径向贡献。

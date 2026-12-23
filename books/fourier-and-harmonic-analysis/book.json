@@ -59,6 +59,56 @@
       "title": "第九章　Calderón–Zygmund 分解与 Hilbert 变换"
     },
     {
+      "id": "ball-maximal-functions-and-fractional-integrals",
+      "file": "10_ball_maximal_functions_and_fractional_integrals.md",
+      "title": "第十章　球平均如何控制分数积分"
+    },
+    {
+      "id": "higher-dimensional-riesz-transforms",
+      "file": "11_higher_dimensional_riesz_transforms.md",
+      "title": "第十一章　Riesz 变换用方向抵消不可积的核"
+    },
+    {
+      "id": "smooth-dyadic-frequency-blocks-and-sobolev-norms",
+      "file": "12_smooth_dyadic_frequency_blocks_and_sobolev_norms.md",
+      "title": "第十二章　把频率按二的幂拆开"
+    },
+    {
+      "id": "paraproducts-and-tame-sobolev-estimates",
+      "file": "13_paraproducts_and_tame_sobolev_estimates.md",
+      "title": "第十三章　相乘后去哪一条频带"
+    },
+    {
+      "id": "muckenhoupt-weights-and-dyadic-weak-type",
+      "file": "14_muckenhoupt_weights_and_dyadic_weak_type.md",
+      "title": "第十四章　哪些权重允许用区间平均控制局部峰值"
+    },
+    {
+      "id": "sharp-strong-maximal-bounds-and-shifted-grids",
+      "file": "15_sharp_strong_maximal_bounds_and_shifted_grids.md",
+      "title": "第十五章　带权极大算子的损失，最少要付多少"
+    },
+    {
+      "id": "fourier-integrability-via-strip-interpolation",
+      "file": "16_fourier_integrability_via_strip_interpolation.md",
+      "title": "第十六章　谱的积分指数为什么要换成共轭指数"
+    },
+    {
+      "id": "fourier-uncertainty-and-gaussian-equality",
+      "file": "17_fourier_uncertainty_and_gaussian_equality.md",
+      "title": "第十七章　位置和频率的平方宽度能同时缩小吗"
+    },
+    {
+      "id": "fejer-riesz-positive-polynomial-factorization",
+      "file": "18_fejer_riesz_positive_polynomial_factorization.md",
+      "title": "第十八章　非负的三角多项式，为什么能写成一个模平方"
+    },
+    {
+      "id": "truncated-circle-moments-and-toeplitz-gram",
+      "file": "19_truncated_circle_moments_and_toeplitz_gram.md",
+      "title": "第十九章　只有前几个圆周矩，怎么判断它们来自正测度"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

@@ -1114,3 +1114,426 @@ $a=b$ 时，这是 $2a\sin(\theta/2)$。在 $\theta=0$ 时两点在同一径向�
 **练习 15.5 题解。** 设 $r=d_M(p,x)>0$，写 $W=\dot\sigma(0)$。由练习 15.2 的 Jacobi 场形式，任何终点为这样的法向量 $W$ 的径向变分场，长度函数在径向时刻 $r$ 的对数导数是 $\kappa\coth(\kappa r)$。因为 $|W|=1$，正文中 Hessian 与 Jacobi 导数的关系给 $\operatorname{Hess}r(W,W)=\kappa\coth(\kappa r)$。又 $dr(W)=0$ 且 $\sigma$ 是测地线，所求二阶导是 $\kappa r\coth(\kappa r)$。对 $z=\kappa r>0$，令 $h(z)=z\cosh z-\sinh z$，则 $h(0)=0$、$h'(z)=z\sinh z>0$。所以 $z\coth z>1$，与欧氏相比确为严格不等式。
 
 </div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 欧氏曲率为零，平行标架常值，故 $A_u''=0$、$A_u=tI$。因此 $S_u=I/t$、$J_p=t^{n-1}$、$m_u=(n-1)/t$。代入矩阵方程有 $-I/t^2+I/t^2=0$；对数行列式微分为 $(n-1)/t$；迹方程中 $m_u'=-(n-1)/t^2$、$\operatorname{tr}S_u^2=(n-1)/t^2$、Ricci 为零，三项相加为零。外法向在半径 $t$ 的球上是 $n(x)=(x-p)/t$，沿切向的导数为正的 $1/t$ 倍切向量，所以与本章形算子约定相符。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 二维时角密度仅一列，为 $s_\kappa(t)$。积分 $2\pi\int_0^\rho s_\kappa(t)\,dt$，依次为
+$$
+2\pi(1-\cos\rho),\qquad \pi\rho^2,\qquad 2\pi(\cosh\rho-1).
+$$
+首项都是 $\pi\rho^2$，相对的二阶修正依次为 $-\rho^2/12,0,+\rho^2/12$。由于二维 $\operatorname{Scal}=2\kappa$，(16.4) 给相对修正 $-\operatorname{Scal}\rho^2/(6\cdot4)=-\kappa\rho^2/12$，完全一致。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 由 (16.5)，把该方向的二阶系数乘 $-6$ 就得到 $\operatorname{Ric}(u,u)$。先用平方齐次性将此读数扩展到全部向量为 $Q(v)$，再用
+$$
+\operatorname{Ric}(v,w)=\frac{Q(v+w)-Q(v-w)}4
+$$
+恢复双线性形式。球体积的修正只给它的迹。维数至少三时，迹不能决定 Ricci：例如 $S^2(1)\times\mathbb R$ 与 $S^3(\sqrt3)$ 都有标量曲率 $2$，但其 Ricci 特征值分别是 $(1,1,0)$ 和 $(2/3,2/3,2/3)$；更高维可再乘欧氏因子。两者第一个球体积修正相同，而方向数据不同。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 乘积内两点间距离平方是两因子距离平方之和：对任意路径，用分量速率向量在 $\mathbb R^2$ 的三角不等式积分给下界；在两个因子取常速最短段并同步走达到它。故以 $(p,0)$ 为心，在高度 $z$ 处（$|z|<\rho$），截面是半径 $\sqrt{\rho^2-z^2}$ 的球面圆盘。由前题的球面公式，体积为
+$$
+2\pi\int_{-\rho}^{\rho}\bigl(1-\cos\sqrt{\rho^2-z^2}\bigr)\,dz.
+$$
+代入 $1-\cos s=s^2/2-s^4/24+O(s^6)$，两项积分分别用 $\int(\rho^2-z^2)\,dz=4\rho^3/3$ 与 $\int(\rho^2-z^2)^2\,dz=16\rho^5/15$，均取 $[-\rho,\rho]$。得到 $4\pi\rho^3/3-4\pi\rho^5/45+O(\rho^7)$。相对修正为 $-\rho^2/15$，正对应三维 $\operatorname{Scal}=2$ 时的 $-2\rho^2/(6\cdot5)$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 记 $\mathcal R_0=\mathcal R_u(0)$。Taylor 式给 $A_u'=I-t^2\mathcal R_0/2+O(t^3)$，而
+$$
+A_u^{-1}=t^{-1}(I+t^2\mathcal R_0/6+O(t^3)).
+$$
+相乘得 $S_u=t^{-1}I-\tfrac t3\mathcal R_0+O(t^2)$，因此
+$m_u=(n-1)/t-\tfrac t3\operatorname{Ric}_p(u,u)+O(t^2)$。当 $\kappa>0$ 恒定时，精确值为 $S_u=\sqrt\kappa\cot(\sqrt\kappa t)I$。其展开是 $t^{-1}-\kappa t/3+O(t^3)$ 乘单位阵，确认二项的符号。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 取 $\kappa=0$，有 $V_0(r)=\omega_n r^n$。比较 $\lambda r$ 与 $r$ 的体积比，分别乘各自分母即可得所求不等式。它只给增长上界。对紧平坦环面，曲率仍为零，但半径超过直径后球就是全环面，体积不再随 $r$ 变大。事实上在很小的半径下体积精确为 $\omega_n r^n$，变化从切割方向和全局识别开始，并非局部曲率突然改变。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 二维的 Ricci 等于 $K g$，所以可取 $\kappa=-1$。模型面积为 $2\pi\int_0^\rho\sinh t\,dt=2\pi(\cosh\rho-1)$，它上界实际面积。其远距离指数率为 $\lim_{\rho\to\infty}\rho^{-1}\log(2\pi(\cosh\rho-1))=1$。比较式只有一侧；例如欧氏平面满足曲率下界却只有 $\pi\rho^2$ 的面积增长，指数率为零。所以上界的增长方式不一定由实际曲面达到。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 提升到欧氏平面，射线在圆周方向位移是 $ta$，商距离由在所有格点平移 $ta+kL$ 中取绝对值最小者决定；垂直方向不变。给定射线最短当且仅当 $|ta|\le L/2$，故 $a\ne0$ 时 $c_p=L/(2|a|)$，$a=0$ 时是无穷。对大于 $L/2$ 的半径 $r$，用代表区间 $[-L/2,L/2]$ 作横坐标，球面积为 $\int_{-L/2}^{L/2}2\sqrt{r^2-x^2}\,dx$。除以 $r$ 后被积函数统一趋于 $2$，故极限为 $2L$。这张曲面虽处处平坦，大球仍只有线性增长。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 令 $L=\pi/\sqrt\kappa$，用证明中的 $V_j(t)=\sin(\pi t/L)E_j(t)$。最短性给每个指标值非负，而迹估计在此长度给总和不大于零，故每个 $I(V_j,V_j)=0$。指标型半正定，考察 $I(V_j+sW,V_j+sW)\ge0$ 对两种小符号 $s$ 得线性项必为零，所以 $I(V_j,W)=0$ 对任意固定两端的光滑场 $W$ 成立。分部积分推出 $D_t^2V_j+R(V_j,\dot\gamma)\dot\gamma=0$。因为 $\sin(\pi t/L)$ 在内部正且 $E_j$ 平行，除掉该因子得 $R(E_j,\dot\gamma)\dot\gamma=\kappa E_j$。这些 $E_j$ 张成所有径向法向，故任意径向截面曲率都等于 $\kappa$。此处只得到沿此段的结论。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 乘积联络按因子分解，混合曲率项为零，因此 Ricci 的特征值分别是第一因子上的 $1/R_1^2$ 与第二因子上的 $1/R_2^2$，各重复两次。四维的条件是 $\operatorname{Ric}\ge3\kappa g$，所以所求最大值为 $1/(3\max(R_1,R_2)^2)$。乘积距离平方是两因子距离平方之和（先对分量速率积分用三角不等式，再取各因子最短段以常速同走），两边同时取对跖点便达到实际直径 $\pi\sqrt{R_1^2+R_2^2}$。它至多为 $\pi\sqrt2\max(R_1,R_2)$，仍严格小于 Bonnet–Myers 的 $\pi\sqrt3\max(R_1,R_2)$，所以此乘积不取等。
+
+</div>
+
+## 第十八章
+
+[返回本章习题](18_surface_connection_forms_and_holonomy.md#习题)
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 径向、角向标架是将平直笛卡尔标架旋转极角 $\vartheta$ 所得。笛卡尔标架的联络一形式为零，故极坐标标架的 $\omega=d\vartheta$（角度同余局部求导）。沿逆时针圆，积分为 $2\pi$。由 (18.5) 回转的实角代表这一算式给 $-2\pi$，作为旋转却等于零。平行搬运的箭头始终是同一个笛卡尔向量；变化了一周的是用来描述它的极坐标标架。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** $\vartheta=\pi/3$ 时 $\omega(\partial_\lambda)=1/2$，故正向一周的回转类是 $-\pi=\pi\bmod2\pi$。北侧球冠面积为 $2\pi(1-\cos(\pi/3))=\pi$，与之相同。$\vartheta=\pi/2$ 时 $\omega(\partial_\lambda)=0$，计算得回转为零，北半球面积则是 $2\pi$，仍给同一个模整周类。比较的是旋转而不是任意选的实角；这解释了为何半球的曲率总积分非零而沿赤道的向量仍完整回正。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 写 $s=1+x^2+y^2$，则 $u_x=-2x/s,u_y=-2y/s$，相加得到
+$$
+\Delta u=-\frac4s+\frac{4(x^2+y^2)}{s^2}=-\frac4{s^2}.
+$$
+又 $e^{2u}=4/s^2$，所以由 (18.7)，$K=-\frac{s^2}{4}(-4/s^2)=1$。这是直接从度量系数求出的结果；不必先辨认成哪个球面的坐标图。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 旧标架 $\omega=0$，旋转 $m\vartheta$ 后 (18.2) 给 $\omega'-\omega=m\,d\vartheta$。在该圆环里 $d\vartheta=(-y\,dx+x\,dy)/(x^2+y^2)$ 是全域光滑一形式，沿正向绕孔一周的积分为 $2\pi$。故新旧联络形式之差的周期为 $2\pi m$。任何全域实值光滑函数的微分沿闭路积分为零，因此 $m\ne0$ 时不可能为这样的微分；$m=0$ 时可取常值函数。无论 $m$ 是哪个整数，所得平行回转模 $2\pi$ 均不变。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 充分小的盘包含在一张坐标图中，存在由坐标 Gram–Schmidt 得到的正向标架。定理 18.2 给回转类为 $\int_{D_r(p)}K\,dA\bmod2\pi$。小球面积趋于零，且 $K$ 在附近有界，所以这个积分趋于零、绝对值最终小于 $\pi$；它已是所要趋向零的角代表，没有再加非零整数周的余地。由 $K$ 连续，
+$$
+\left|\int_{D_r(p)}K\,dA-K(p)\operatorname{area}(D_r(p))\right|
+\le\sup_{D_r(p)}|K-K(p)|\operatorname{area}(D_r(p)).
+$$
+法坐标的面积密度在中心为一，故 $\operatorname{area}(D_r(p))/(\pi r^2)\to1$。两端除 $\pi r^2$ 得所求极限。
+
+</div>
+
+## 第十九章
+
+[返回本章习题](19_gauss_bonnet_with_boundary_and_corners.md#习题)
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 外圈按逆时针方向，单位切向的加速度朝圆心，与 $JT$ 同向，故 $k_g=1/R_{\mathrm{out}}$，积分为 $2\pi$。内圈须按顺时针，$JT$ 指向圆环区域（远离孔中心），而加速度仍朝中心，故 $k_g=-1/R_{\mathrm{in}}$，积分为 $-2\pi$。欧氏曲率和角项均为零，总和零，确与圆环的 $\chi=0$ 相符。若也把内圈取逆时针，左侧落到孔里而不是所求区域，改错了边界定向，不能把所得同向积分直接代入公式。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 纬线正向切向为 $e_2$，在例 18.3 的标架中切角恒为 $\pi/2$，故 (19.1) 给 $k_g ds=\cos\vartheta_0\,d\lambda$。因为 $ds=\sin\vartheta_0\,d\lambda$，有 $k_g=\cot\vartheta_0$，周界积分为 $2\pi\cos\vartheta_0$。北侧球冠面积为 $2\pi\int_0^{\vartheta_0}\sin\vartheta\,d\vartheta=2\pi(1-\cos\vartheta_0)$；乘 $K=1$ 后和边界积分相加恰为 $2\pi$。当 $\vartheta_0>\pi/2$，$\cos\vartheta_0<0$，有号曲率为负，因为边缘的切向弯曲指向较小的南侧球冠，而正向边界的左侧仍是所选北侧大球冠。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 八分体的三顶点在三条互相垂直的坐标轴上。两条相邻大圆弧在共同轴端的切向分属另外两个正交轴向，故三内角都为 $\pi/2$。总面积占全球八分之一，即 $4\pi R^2/8=\pi R^2/2$。每边为测地弧，$k_g=0$；由 Gauss–Bonnet，曲率积分是角盈 $3\pi/2-\pi=\pi/2$，也可用 $R^{-2}$ 乘面积核对。曲面片在某半球图内，定理 18.2 给正向边界回转 $\pi/2\bmod2\pi$；逆行则取负。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 三角之和是 $\pi/4+\pi/4+\pi/6=2\pi/3$，角亏为 $\pi/3$，故面积 $A=\pi/(3\kappa^2)$。整体度量乘 $\lambda^2$ 不改内角，也不改 Levi–Civita 联络（度量联络系数公式中的常量相消）；截面曲率是曲率分子与 Gram 行列式的商，分子乘 $\lambda^2$、分母乘 $\lambda^4$，故乘以 $\lambda^{-2}$。面积乘 $\lambda^2$，所以 $K\,dA$ 不变，曲率积分和角亏都保持不变。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 正向欧氏单位切向若为 $(\dot x,\dot y)$，其中导数按 $ds_{\mathrm{eucl}}$ 取，则 $n_{\mathrm{out}}=(\dot y,-\dot x)$。共形因子只缩放长度，不改切向相对于共形标架的方向角，所以 $d\phi=k_{\mathrm{eucl}}ds_{\mathrm{eucl}}$。同时由 (18.7)，$\omega|_{\partial D}=(-u_y\dot x+u_x\dot y)ds_{\mathrm{eucl}}=\partial_{n_{\mathrm{out}}}u\,ds_{\mathrm{eucl}}$。代入 (19.1) 即得题中关系；若比较曲率本身，还要除以 $ds_g/ds_{\mathrm{eucl}}=e^u$。内部曲率积分为 $-\int_D\Delta u\,dx\,dy$，与边界的法导数积分按 Green 公式消去，最后只剩欧氏切角一周的积分 $2\pi$，与盘的 Euler 示性数一相符。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 正交与单位长度给 $\gamma(t)$ 始终在球面且速度恒为一；$t=0$ 时的初值正是 $(x,v)$。欧氏加速度为 $\ddot\gamma=-\gamma$，平行于球面的法向，所以它的切向投影为零，诱导 Levi–Civita 联络下的协变加速度也为零。这就是测地线。单位切丛流为
+$$
+\varphi_t(x,v)=(x\cos t+v\sin t,\ -x\sin t+v\cos t).
+$$
+若有向初值回到自己，因 $x,v$ 线性无关，必有 $\cos t=1$ 且 $\sin t=0$。最小正周期为 $2\pi$，不是 $\pi$；半周期时位置和速度都到了对踵。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 在单位余切壳上 $p=(\cos\theta,\sin\theta)$，故
+$$
+\alpha=\cos\theta\,dx+\sin\theta\,dy,\quad
+d\alpha=d\theta\wedge(-\sin\theta\,dx+\cos\theta\,dy),\quad
+\alpha\wedge d\alpha=-dx\wedge dy\wedge d\theta .
+$$
+对 $R=a\partial_x+b\partial_y+c\partial_\theta$，零收缩条件给 $c=0$ 且 $-a\sin\theta+b\cos\theta=0$；再用 $\alpha(R)=1$ 得 $(a,b)=(\cos\theta,\sin\theta)$，与平坦测地线保持方向不变相符。绝对值后的体积密度是基点面积 $|dx\,dy|$ 乘单位方向圆的弧长 $|d\theta|$，与 (20.2) 一致。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 因 $g_c^{-1}=c^{-2}g^{-1}$，余切向量 $cp$ 在 $g_c$ 下的范数与 $p$ 在 $g$ 下相同，故映射 $J_c(x,p)=(x,cp)$ 送原壳到新壳。它不改变基点，所以 $J_c^*\alpha_c=c\alpha$，也有 $J_c^*d\alpha_c=c\,d\alpha$。可检验 $J_{c*}(R/c)$ 与新接触形式的配对为一、与其外微分的收缩为零，故恰是新 Reeb 场。换言之，新流经过时间 $t$ 对应原流经过 $t/c$。从 (20.1) 看密度被拉回为 $c^n d\mu$；从乘积看，基点体积乘以 $c^n$，单位球对应 $v\mapsto v/c$ 是把 $g$ 下的内积等距送到 $g_c$ 下的内积，方向球面积不变。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 在壳上 $|p|_g^2=2(E-V(x))>0$，所以纤维径向场 $Z$ 的 $dH(Z)$ 为正，仍横截能量壳。套用 $\iota_Z((d\lambda)^n)=n\lambda\wedge(d\lambda)^{n-1}$，限制后得到非零接触体积。Hamilton 场切壳且 $\iota_{X_H}d\lambda=-dH$ 在壳上为零；它与 $\lambda$ 的配对是动能部分的二倍，即 $2(E-V)$，因此
+$$
+R=\frac{X_H}{2(E-V(x))}.
+$$
+两场在每点同向且比例正，故走同一批有向相线。但 Reeb 时间每单位对应的 Hamilton 时间为 $1/(2(E-V(x)))$，若势能随轨道位置变动，时钟比例不是常数。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 逆度量矩阵为 $\operatorname{diag}(1,a(x)^{-2})$，所以
+$$
+H=\tfrac12\left(p_x^2+\frac{p_y^2}{a(x)^2}\right).
+$$
+由于 $H$ 不依赖 $y$，Hamilton 方程给 $\dot p_y=0$。若这个守恒分量为 $\ell$，在单位壳上 $p_x^2=1-\ell^2/a(x)^2\ge0$，所以只能到达满足 $a(x)\ge|\ell|$ 的位置。这只是能量允许条件，并不说初值所在连通可达区都一定遍历。当 $\ell=0$，$\dot y=0$，$\dot p_x=-\partial_x H=0$，且 $p_x=\pm1$；轨道以单位速度沿 $y$ 常值的 $x$ 坐标圈走。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 在入射端 $|x|=R$，沿单位 $v$ 解 $|x+tv|^2=R^2$，除去 $t=0$ 的另一个根是 $-2x\cdot v=2R\cos\theta$。按余弦密度取平均，有
+$$
+\mathbb E[\tau]
+=\frac{2R\int_{\rm hem}\cos^2\theta\,dS}{\int_{\rm hem}\cos\theta\,dS}
+=\frac{R|S^{n-1}|}{n\,\omega_{n-1}}.
+$$
+分母为投影球的体积；分子里的平方积分是整球相应坐标平方积分的一半，按旋转对称性和坐标平方和为一，等于 $|S^{n-1}|/(2n)$。因球的面积与体积之比是 $n/R$，这恰是 (21.4)。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 在入口边界取一组正交单位切向量 $e_1,\ldots,e_{n-1}$。它们投到 $v^\perp$ 得到的 $(n-1)$ 维平行多面体体积，等于把未投影的向量与单位 $v$ 一起组成的 $n$ 维平行多面体的体积：将向量中平行于 $v$ 的分量删掉不改行列式。后一体积恰等于 $|\nu\cdot v|$。再用凸性，每条经过内部且方向为 $v$ 的平行线只有一个严格入射端，故用投影截点 $z\in v^\perp$ 参数化（不进入内部的投影边界不贡献）。若 $\ell(z)$ 是弦长，平行线上的 Fubini 公式给
+$$
+\operatorname{vol}(M)=\int_{v^\perp}\ell(z)\,dz
+=\int_{\text{严格入口}}\tau(x,v)|\nu_x\cdot v|\,d\operatorname{area}(x).
+$$
+全程只取一个固定的方向，不需要先平均所有入射角。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 写方向为 $(\cos\theta,\sin\theta)$。$\sin\theta=0$ 时高度恒定，内部轨道不会遇到边界；每个方向圆只有两个这样的方向，所以对乘积密度是零测。其余方向自一个边界走到另一个，所需时间 $\tau=a/|\sin\theta|$。在每个边界上，严格入射占一个开半圆，通量密度是 $|\sin\theta|\,dx\,d\theta$，因而每个分量贡献 $\pi L a$，两个相加为 $2\pi L a$。这正是圆柱面积 $La$ 乘单位方向圆长 $2\pi$。被困的两方向不满足定理 21.2 的逐点假设；此处是另行证明它们零测，并直接积分了其余轨道。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 边界位置固定时，通量在角度上的概率密度为 $\cos\theta/2$，因为 $\int_{-\pi/2}^{\pi/2}\cos\theta\,d\theta=2$，并且它不依赖入口位置。代入 $b=R\sin\theta$，有 $db=R\cos\theta\,d\theta$，所以 $b$ 的密度为 $1/(2R)$。弦长按这个偏移等于 $2\sqrt{R^2-b^2}$，故
+$$
+\mathbb E[\tau]=\frac{1}{2R}\int_{-R}^R 2\sqrt{R^2-b^2}\,db
+=\frac{\pi R}{2}.
+$$
+积分中的 $2\sqrt{R^2-b^2}$ 是圆盘的一条竖截线长，其在整个偏移区间的积分就是圆盘面积 $\pi R^2$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 将 $G(x,v)=|x|^2$ 代入，纤维方向积分给常数 $2\pi$，所以
+$$
+\int_{\partial_-SM}\int_0^\tau |\gamma_w(t)|^2\,dt\,d\eta(w)
+=2\pi\int_0^R r^2(2\pi r)\,dr=\pi^2 R^4.
+$$
+通量总量为 $2\cdot2\pi R=4\pi R$，故平均读数是 $\pi R^3/4$。均匀在盘内抽点的平均值则是 $R^2/2$。第一种抽样的读数先沿弦做有长度量纲的积分，不是每条弦上的单位长度平均；用平均弦长 $\pi R/2$ 去除它，才得到相同的均匀基点平均值。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 第一投影不增加长度，因此到纤维中任何点的距离至少为 $d_B(b,b')$。取底面的最短测地线并全程将第二坐标保持为 $f$，就到达 $(b',f)$，且长度恰为底面距离。水平空间是 $TB\oplus0$，所以任何水平曲线的第二坐标恒定；要水平地到达 $(b',f')$，充要条件为 $f'=f$。一个基本水平场只涉及底面坐标，它与另一基本水平场的括号没有垂直分量，故 $\mathcal A=0$，水平截面在总空间和底面的曲率相等。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 水平条件是 $dz-x\,dy=0$，故两个提升为 $X=\partial_x$、$Y=\partial_y+x\partial_z$。两者正交单位，且 $[X,Y]=\partial_z$，这也是竖直单位场。因此 $\mathcal A_XY=\frac12\partial_z$，而底面平坦，式（22.4）给总空间的水平曲率 $-3/4$。沿矩形提升时必须满足 $dz=x\,dy$。两条横边 $dy=0$；向上竖边 $x=a$，累加 $ab$；向下竖边 $x=0$，累加零。末端比初始多出 $ab$ 的 $z$ 坐标。底面路径闭合而提升不闭合，恰是水平括号有垂直分量的有限尺度表现。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 底面的任一平面都有一个等距的水平提升，式（22.4）的平方项非负，因此总空间若满足 $K_M\ge k$，便有 $K_B\ge k$。反例中的底面 $\mathbb R^2$ 曲率为零；但固定第一坐标的 $\mathbb H^2$ 切片是积空间中的全测地子流形，其垂直切平面曲率仍为 $-1$。也可直接按积联络计算：在这两个方向上第一因子分量恒零，曲率只由 $\mathbb H^2$ 给出。故即使此例的 $\mathcal A$ 全为零，底面也没量到竖直截面的负曲率。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 法向量 $n=(a,b)$ 是单位向量；竖直方向为 $n^\perp$，水平方向为 $\mathbb R n$，在水平上 $p$ 的微分把 $tn$ 送到 $t$，是等距。令 $\delta=s-p(m)$，则纤维中任一点可写成 $m+\delta n+w$，其中 $w\perp n$。距 $m$ 的平方是 $\delta^2+|w|^2$，在 $w=0$ 唯一极小。最近点为 $m+\delta n$，水平路径可取 $m+t\delta n$（$0\le t\le1$），投影是从 $p(m)$ 到 $s$ 的直线。若 $w\ne0$，再加出正的平方项，因此任意纤维点并不能维持这个距离。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 若底面维数至少为二，每对正交单位水平向量的曲率相等使（22.4）中的平方项为零。由（22.1）的双线性与反对称性，这足以使 $\mathcal A_XY=0$ 对所有水平向量成立，等价于括号没有垂直分量。Frobenius 定理于是给水平积分子流形。反向若可积，水平场括号保持水平，故 $\mathcal A=0$，曲率公式给相等。底面维数一时并没有二维平面要比较；秩一的光滑水平分布局部由一个非零场生成，括号公式表明它自动闭合且可积。两面曲率的比较在这里是空命题，不构成反例。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 单位球面两点的距离为实内积的反余弦。从 $z$ 到 $e^{i\theta}w$ 的实内积是 $\operatorname{Re}(e^{i\theta}z^*w)$，在可选相位中最大值为 $|z^*w|$，因此距离下确界为 $\arccos|z^*w|$，并能取到。另一方面，
+$$
+\langle p(z),p(w)\rangle=\tfrac12\bigl(|z^*w|^2-\tfrac12\bigr).
+$$
+底球半径为 $1/2$，两位置的中心角余弦是上式除以 $1/4$，即 $2|z^*w|^2-1$。由于 $|z^*w|\in[0,1]$，中心角正好为 $2\arccos|z^*w|$，乘底球半径即为相同距离。这独立核对了一般距离到纤维公式在圆 Hopf 模型中的具体值。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 式（23.6）是水平读数 $4-3\varepsilon^2$ 与混合读数 $\varepsilon^2$ 的凸组合，两个端点都能由相应平面取到。依序代入：
+$$
+\begin{array}{c|cc}
+\varepsilon & K_{\min}&K_{\max}\\\hline
+1/2&1/4\ \text{混合}&13/4\ \text{水平}\\
+1&1\ \text{任意}&1\ \text{任意}\\
+\sqrt{4/3}&0\ \text{水平}&4/3\ \text{混合}\\
+2&-8\ \text{水平}&4\ \text{混合}
+\end{array}
+$$
+当 $\varepsilon<1$，水平读数较大；越过 $1$ 后次序反转。水平曲率经过零的阈值与这个反转点不同。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** $\Omega=k\,dx\wedge dy$，故欧氏正交坐标下 $J\partial_x=k\partial_y$、$J\partial_y=-k\partial_x$。于是对单位水平向量 $|Jx|=|k|$，水平单位对的 $\Omega$ 值绝对值也为 $|k|$。由（23.3），水平截面为 $-3\varepsilon^2 k^2/4$，任一混合截面为 $\varepsilon^2 k^2/4$。$k\ne0$ 时二者一个负一个正，因此底面的零曲率没有禁止总空间出现曲率；真正引入曲率的是连接限制下的垂直括号。$k=0$ 时度量是平面和半径 $\varepsilon$ 的圆的积，才处处平坦。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 选圆三球度量的一组正交标架，其中两个向量水平，第三个沿纤维。新度量中两条水平长度仍为一，竖直长度变为 $\varepsilon$，所以体积元是圆度量体积元乘 $\varepsilon$，给 $2\pi^2\varepsilon$。也可用黎曼下沉的局部体积换元：水平微分等距，故体积按底球面积元和纤维弧长元相乘后积分。底球半径 $1/2$，面积 $4\pi(1/2)^2=\pi$；每纤维圆参数周期 $2\pi$，速度为 $\varepsilon$，周长 $2\pi\varepsilon$。乘积再给 $2\pi^2\varepsilon$。两种做法的区别只在先量总空间还是先沿纤维积分。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 曲率二次型在水平与两个混合二向量方向对角，故 Ricci 在 $X,Y,Z$ 标架也对角。水平 Ricci 读数为 $K(X,Y)+K(X,Z)=4-2\varepsilon^2$，沿 $Y$ 相同；竖直读数为 $K(Z,X)+K(Z,Y)=2\varepsilon^2$。三者相加得标量曲率 $8-2\varepsilon^2$。因 $\varepsilon>0$，全部 Ricci 特征值正恰需 $\varepsilon^2<2$；水平截面为负要求 $\varepsilon^2>4/3$。所以要求的范围是 $\sqrt{4/3}<\varepsilon<\sqrt2$。Ricci 要求的是若干截面曲率的和，正的混合项足以补偿轻微负的水平项。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-sol01" data-mb-for="ch24-ex01">
+
+**解。** $\omega$ 常值意味着 $W,H,\Delta_g\omega$ 都为零，式（24.1）给两联络完全相同，所以作为 $(1,3)$ 张量的曲率也不变。式（24.2）给 $\widetilde K=e^{-2c}K$。Ricci 双线性型按式（24.3）不变，而 $\widetilde g^{-1}=e^{-2c}g^{-1}$，所以升指标后的 Ricci 算子乘 $e^{-2c}$，其迹即标量曲率也乘 $e^{-2c}$。把双线性型不变和标量曲率变动并列，并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch24-sol02" data-mb-for="ch24-ex02">
+
+**解。** 平面旧曲率为零，$\Delta_g(ax+by)=0$，故式（24.4）给 $\widetilde K=0$。以 $z=x+iy$、$\zeta=a-ib\ne0$，设 $F(z)=e^{\zeta z}/\zeta$。它的复导数为 $e^{\zeta z}$，绝对值为 $e^{ax+by}$，所以把欧氏度量拉回得到 $e^{2(ax+by)}(dx^2+dy^2)$。导数处处非零，从而局部等距。全局则 $F(z+2\pi i/\zeta)=F(z)$，两个点不同；局部平直不提供全局单射。
+
+</div>
+
+<div data-mb-solution="ch24-sol03" data-mb-for="ch24-ex03">
+
+**解。** 旧度量是平度量，$\omega=-\log x_n$ 有 $H=d\omega\otimes d\omega=x_n^{-2}dx_n^2$，并且 $\Delta_g\omega=|W|^2=x_n^{-2}$。式（24.3）给
+$$
+\widetilde{\operatorname{Ric}}=-(n-1)x_n^{-2}g=-(n-1)\widetilde g,\qquad
+\widetilde{\operatorname{Scal}}=-n(n-1).
+$$
+另一种算法是对每个新单位向量，Ricci 值等于包含这个向量的 $n-1$ 个正交截面曲率之和，即 $-(n-1)$；再对整个新单位基取迹，正好给 $-n(n-1)$。二者都说明要以新度量而非旧度量给 Ricci 取迹。
+
+</div>
+
+<div data-mb-solution="ch24-sol04" data-mb-for="ch24-ex04">
+
+**解。** $W=f'e_1$，Hessian 只在 $(e_1,e_1)$ 位置有 $f''$。故
+$$
+\widetilde K_{12}=\widetilde K_{13}=-e^{-2f}f'',
+\qquad \widetilde K_{23}=-e^{-2f}(f')^2.
+$$
+按新度量归一的坐标平面与原坐标平面相同，因此标量曲率是三项之和的两倍，即 $-2e^{-2f}(2f''+(f')^2)$。若 $f''=0$、$f'\ne0$，两个包含梯度方向的坐标截面仍平直，因为方向导数平方正好抵消梯度平方；与梯度垂直的截面为负。
+
+</div>
+
+<div data-mb-solution="ch24-sol05" data-mb-for="ch24-ex05">
+
+**解。** 旧曲率为零，$\Delta_g\omega=4a$。由式（24.4），$\widetilde K\,dA_{\widetilde g}=-4a\,dx\,dy$，所以新总曲率为 $-4\pi a$。沿半径 $1$ 的圆周，旧度量外法向导数 $\partial_\nu\omega=2a$，其积分为 $4\pi a$，再带曲率公式里的负号同样得到 $-4\pi a$。关键是这里散度定理给出了非零边界项（若 $a\ne0$），不能使用“无边界时积分为零”的结论。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-sol01" data-mb-for="ch25-ex01">
+
+**解。** 设旧体积为 $V$。$\Delta_g c=0$，由式（25.1）有 $S_{g_c}=c^{-(p-1)}Sc=S c^{-4/(n-2)}$，总体积为 $c^pV$。分子 $E_g(c)=S c^2 V$，分母为 $(c^p V)^{2/p}=c^2V^{2/p}$，故 $\mathcal Y_g(c)=S V^{1-2/p}=S V^{2/n}$。这消去了同一个整体尺度因子，并没有使标量曲率本身不变。
+
+</div>
+
+<div data-mb-solution="ch25-sol02" data-mb-for="ch25-ex02">
+
+**解。** 约束导数 $I_g'(u)[\varphi]=p\int u^{p-1}\varphi\,dV_g$ 不为零：取 $\varphi=u$ 给 $p$。每个让这个导数为零的方向都可通过曲线
+$$
+\varepsilon\longmapsto I_g(u+\varepsilon\varphi)^{-1/p}(u+\varepsilon\varphi)
+$$
+实现，且曲线在零处的速度为 $\varphi$。于是对这些方向 $E_g'(u)$ 都为零，它作为线性泛函必为 $I_g'(u)$ 的一个倍数 $\eta$；这也可通过从任意 $\varphi$ 中减去适当倍数的 $u$ 验证。取 $\varphi=u$，得到 $2E_g(u)=\eta p$。故 $2L_gu=\eta p\,u^{p-1}$，即式（25.3）在单位体积下的 $\lambda=E_g(u)$，而对 $I_g=1$ 约束选用的乘子为 $\eta=2E_g(u)/p$。
+
+</div>
+
+<div data-mb-solution="ch25-sol03" data-mb-for="ch25-ex03">
+
+**解。** 在平坦环面上 $S_g=0$，方程成为 $-a_n\Delta_g u=\lambda u^{p-1}$。对无边界的环面积分，左边是零，而 $\int u^{p-1}\,dV_g>0$，故 $\lambda=0$。再把 $\Delta_g u=0$ 乘 $u$ 分部积分，得到 $\int|\nabla u|^2\,dV_g=0$。环面连通，故 $u$ 是常数。只对某个局部图求出一个正解，不能绕开这个全局约束。
+
+</div>
+
+<div data-mb-solution="ch25-sol04" data-mb-for="ch25-ex04">
+
+**解。** 因为 $u(x)=O(|x|^{2-n})$、$\nabla u(x)=O(|x|^{1-n})$，这两个积分在 $n\ge3$ 时有限。记 $k=(n-2)/2$。令 $y=\sigma x$，两积分的缩放因子分别为 $\sigma^{kp-n}=1$ 与 $\sigma^{2(k+1)-n}=1$。进一步
+$$
+-a_n\Delta u_\sigma(x)
+=\sigma^{k+2}n(n-1)u(\sigma x)^{p-1}
+=n(n-1)u_\sigma(x)^{p-1},
+$$
+因为 $k(p-1)=k+2$。这也显示同一个临界指数同时配平了方程和两个积分。
+
+</div>
+
+<div data-mb-solution="ch25-sol05" data-mb-for="ch25-ex05">
+
+**解。** 固定 $x\ne0$ 时，$u_\sigma(x)=2^k\sigma^k(1+\sigma^2|x|^2)^{-k}=O(\sigma^{-k})\to0$，因此几乎处处收敛到零。若有强 $L^p$ 收敛子列，再抽子列可使与极限的 $p$ 次方误差和可积，从而得到几乎处处收敛；其强极限只能是零。但第 4 题说明这些函数的 $L^p$ 范数均等于同一个正数，不能强趋于零。固定临界 $L^p$ 积分不足以排除集中，甚至再固定梯度平方积分仍不足。这只是欧氏模型中缺乏紧性的具体证据，不是对任意紧流形上的极小序列作结论。
+
+</div>

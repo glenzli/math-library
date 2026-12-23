@@ -64,6 +64,56 @@
       "title": "第十章　半圆自由卷积的次从属与谱隙"
     },
     {
+      "id": "kreweras-complement-and-product-cumulants",
+      "file": "11_kreweras_complement_and_product_cumulants.md",
+      "title": "第十一章　两个自由量相乘，谁能与另一种颜色同桌"
+    },
+    {
+      "id": "s-transform-and-multiplicative-convolution",
+      "file": "12_s_transform_and_multiplicative_convolution.md",
+      "title": "第十二章　把自由乘法的分拆表写成一次函数相乘"
+    },
+    {
+      "id": "free-central-limit-and-moment-corrections",
+      "file": "13_free_central_limit_and_moment_corrections.md",
+      "title": "第十三章　自由求和以后，为什么极限是半圆而不是高斯"
+    },
+    {
+      "id": "free-compression-and-small-trace-limits",
+      "file": "14_free_compression_and_small_trace_limits.md",
+      "title": "第十四章　只留下一个小的自由角空间，为什么也会出现半圆"
+    },
+    {
+      "id": "additive-subordination-fixed-points",
+      "file": "15_additive_subordination_fixed_points.md",
+      "title": "第十五章　两份谱相加，怎样在整个上半平面认出它"
+    },
+    {
+      "id": "free-convolution-atom-threshold",
+      "file": "16_free_convolution_atom_threshold.md",
+      "title": "第十六章　两份谱各有一个原子，相加后还剩多少"
+    },
+    {
+      "id": "free-jacobi-law-of-two-projections",
+      "file": "17_free_jacobi_law_of_two_projections.md",
+      "title": "第十七章　两个自由投影相乘，谱为什么不只是零和一"
+    },
+    {
+      "id": "two-projection-blocks-and-spectral-pushforwards",
+      "file": "18_two_projection_blocks_and_spectral_pushforwards.md",
+      "title": "第十八章　从同一条谱带读出两个投影的和、差和交换子"
+    },
+    {
+      "id": "free-infinite-divisibility-and-fock-cumulants",
+      "file": "19_free_infinite_divisibility_and_fock_cumulants.md",
+      "title": "第十九章　自由分布能拆成任意多份吗"
+    },
+    {
+      "id": "compact-free-levy-pairs-and-compound-poisson-limits",
+      "file": "20_compact_free_levy_pairs_and_compound_poisson_limits.md",
+      "title": "第二十章　怎样用一份正谱测度记下自由卷积半群"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

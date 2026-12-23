@@ -63,6 +63,8 @@ Each part lists its chapters in the suggested reading order. Chapter numbering i
 - [Chapter 17 — Simplicial Sets and Quasi-Categories](17_simplicial_sets_and_quasicategories.md)
 - [Chapter 18 — Equivalences, Limits, and Adjunctions in $\infty$-Categories](18_limits_adjunctions_in_infinity_categories.md)
 - [Chapter 19 — Cartesian Fibrations and Straightening](19_cartesian_fibrations_and_straightening.md)
+- [Chapter 57 — Normalized Simplicial Chains and Degeneracies](57_normalized_simplicial_chains_and_degeneracies.md)
+- [Chapter 58 — Reconstructing Simplicial Abelian Groups: Dold–Kan](58_dold_kan_by_surjection_summands.md)
 
 #### Two-Dimensional Tools and Model Comparisons
 

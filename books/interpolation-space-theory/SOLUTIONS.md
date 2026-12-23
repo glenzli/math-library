@@ -720,3 +720,339 @@ $$
 $j=m$ 项是 $2^{-2ma}/2$，给下界；将 $j\le m$ 部分用 $2^{-2m}\sum_{j\le m}2^{2j(1-a)}$ 控制，$j>m$ 部分用 $\sum_{j>m}2^{-2ja}$ 控制，两项都不超过常数乘 $2^{-2ma}$。第八章给 $K_2\le K_X\le\sqrt2 K_2$，所以 $2^{ma}K_X(2^{-m},x)$ 对 $m\ge0$ 上下有正有界常数。$t\ge1$ 时 $t^{-a}K_X(t,x)\le\|x\|_{X_0}$。由第四章采样，$x\in(X_0,X_1)_{a,\infty}$，却不属于 $(X_0,X_1)_{a,1}$。记这个弱累加空间为 $A$；因 $K(t,x;A,A)=\min(1,t)\|x\|_A$，任意 $0<\eta<1$ 都有 $(A,A)_{\eta,1}=A$。这明确否定了把等端点也套进 (11.1) 并强行换成外层累加指标一的做法。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解答 12.1。** 记 $\alpha_{\min}=\min(\alpha_0,\alpha_1)$。任意 $a=a_0+a_1$ 都满足 $\alpha_0|a_0|+\alpha_1|a_1|\ge\alpha_{\min}(|a_0|+|a_1|)\ge\alpha_{\min}|a|$。将 $a$ 全部放到权重较小的一端取等，故和范数为 $\alpha_{\min}|a|$。插值范数的权重为 $\alpha_0^{1-\theta}\alpha_1^\theta$；当两权重不同且 $0<\theta<1$ 时，这严格介于两个权重之间。除 $a=0$ 外，它大于和范数。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解答 12.2。** 在共同嵌入下，$A_\Sigma=A$，和范数等于原范数：三角不等式给下界，拆分 $a=a+0$ 给反向。对每个 $a\in A$，常值路径 $F(z)=a$ 的边界代价为 $\|a\|_A$，所以插值空间包含 $A$ 且范数不大于原范数。反过来，由 (12.2)，所有命中 $a$ 的路径的代价都至少是 $\|a\|_\Sigma=\|a\|_A$。因而是同一个空间，且等距。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解答 12.3。** 取 $F(z)=a(1/4)^{z-1/3}$。在左侧边界代价是 $2\cdot4^{1/3}|a|$；右侧是 $8\cdot4^{-2/3}|a|$。二者同为 $2^{5/3}|a|$。若另一条路径代价为 $C$，其标量模在左、右各不超过 $C/2,C/8$；用三线引理得到 $|a|\le C/(2^{2/3}8^{1/3})$，故没有更便宜的路径。所求范数为 $2^{5/3}|a|$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解答 12.4。** 将第一坐标投影 $P_1$ 看成映到相同的两个 $\mathbb C$ 端点。它在源两端点的范数为 $1,0$，所以由 (12.3) 在中间空间上为零。第二坐标投影 $P_2$ 的端点范数为 $0,1$，同样为零。中间空间的每个向量因而两个坐标都为零；零本身可由零路径命中，故中间空间正是 $\{0\}$。和空间则是整个 $\mathbb C^2$，其范数为 $|a_1|+|a_2|$，因为沿两条轴的拆分唯一。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解答 12.5。** 对 $a\ne0$，令 $\alpha_j=\|a\|_{A_j}>0$。取 $F(z)=(\alpha_0/\alpha_1)^{z-\theta}a$。由于 $a$ 同时在两端，路径允许，而且两条边界的范数都等于 $\alpha_0^{1-\theta}\alpha_1^\theta$。它在 $\theta$ 命中 $a$，由下确界定义给出上界。若 $a=0$，直接用零路径，不必定义两个零范数之比。
+
+</div>
+
+[返回第十二章习题](12_calderon_strip_interpolation_spaces.md#习题)
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解答 13.1。** $1/p_\theta=(1/2)(1/2+1/4)=3/8$，所以 $p_\theta=8/3$。坐标乘子权重为 $(\sqrt{2\cdot8},\sqrt{(1/2)\cdot2})=(4,1)$。因此带权后的向量是 $(4,2)$，其精确中间范数为 $(4^{8/3}+2^{8/3})^{3/8}$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解答 13.2。** 中间刻度为 $(3/4)\cdot0+(1/4)\cdot4=1$，且指数仍为 $2$。所给向量的范数平方为 $(1+1^2)|1|^2+(1+2^2)|2|^2=2+20=22$，因此中间范数是 $\sqrt{22}$。不能把两个端点范数直接取平均代替这项逐频率的计算。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解答 13.3。** Hölder 给出左侧的上界 $\|u\|_{p,E}$。若这一范数为 $D>0$，令
+$$
+y_n=\frac{\overline{u_n}}{|u_n|}\frac{|u_n|^{p-1}}{D^{p-1}}
+$$
+于非零坐标，其余取零。因 $(p-1)q=p$，有 $\|y\|_q=1$，且 $\sum u_n y_n=\sum |u_n|^p/D^{p-1}=D$。若 $D=0$，两侧都为零。对任意无限序列，如果同一个常数控制所有有限支撑的测试，则每个有限截断的 $p$ 次方和都不超过该常数的 $p$ 次方。令截断增大即可得全序列的同一范数界，这正是下界证明中的步骤。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解答 13.4。** 中间权重是 $(4^{1-\theta},4^\theta)$。恒等映射在无权与此带权的 $\ell^2$ 之间，范数不超过两个权重的最大值，并在相应坐标的单位向量上取到。因此精确范数为 $4^{\max(1-\theta,\theta)}$。而只用端点范数的 (12.3) 给 $4^{1-\theta}4^\theta=4$。对任何 $0<\theta<1$，最大指数小于一，故两者严格分开；在边界的两个原端点才相同。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解答 13.5。** 正确的中间权重是几何平均 $v_\theta(n)=n$，故 $v_\theta(n)x_n=1/n$，平方和有限。右端点却给 $v_1(n)x_n=1$，平方和发散。若错误地取算术平均 $(1+n^2)/2$ 为乘子，所得坐标为 $(1+n^{-2})/2\ge1/2$，同样不平方可和。这不仅改变数值，还把属于中间空间的序列排除了。
+
+</div>
+
+[返回第十三章习题](13_complex_interpolation_of_weighted_sequences.md#习题)
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** $X$ 只有一个非零奇异值 $\sqrt{3^2+4^2}=5$，故所有 Schatten 范数都是 $5$。令
+$$
+Y=\begin{pmatrix}3/5&4/5\\0&0\end{pmatrix}.
+$$
+该矩阵也只有一个非零奇异值，且等于一；所以 $\|Y\|_q=1$ 对所有 $q$ 成立。直接乘算 $\operatorname{Tr}(XY)=3\cdot3/5+4\cdot4/5=5$，故同一 $Y$ 对所有指数都取等。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** $1/p_\theta=3/4$，所以 $p_\theta=4/3$。奇异值为 $8,1,0$，得到精确范数 $(8^{4/3}+1)^{3/4}=17^{3/4}$。两个端点范数为 $9,8$，几何平均为 $9^{3/4}8^{1/4}=18^{3/4}$，略大于真正的中间范数。那个上界用的是始终承载同一个矩阵的标量路径；允许逐奇异值调整路径，可以降到较小的精确代价。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 所有非零奇异值都为一，共有 $r$ 个。令 $L(z)=(1-z)/p_0+z/p_1$，取 $G(z)=r^{1/p_\theta-L(z)}X$，在 $\theta$ 处的标量为一。第 $j$ 条边界的标量模为 $r^{1/p_\theta-1/p_j}$，乘上 $\|X\|_{p_j}=r^{1/p_j}$ 正好为 $r^{1/p_\theta}$，其中 $p_j=\infty$ 也按 $1/p_j=0$。由定理 14.2，此代价即精确的中间范数。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 令 $D_\varepsilon$ 为对角条目独立取 $\pm1$ 的符号矩阵。项 $(D_\varepsilon XD_\varepsilon)_{ij}=\varepsilon_i\varepsilon_j X_{ij}$ 的平均在 $i=j$ 时等于 $X_{ii}$，其余为零。因此保留对角的操作是 $2^d$ 个酉共轭的平均，每一项都保持奇异值；三角不等式给收缩。$p=2$ 时，舍弃各非对角元素正好在范数平方中减去 $\sum_{i\ne j}|X_{ij}|^2$，所以仅在已是对角矩阵时取等。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 若 $X=U\Sigma V^*$，则 $X^{\mathsf T}=\overline V\Sigma U^{\mathsf T}$，仍是相同奇异值的分解，因为 $\overline V,\overline U$ 均为酉矩阵。又有 $X^*=V\Sigma U^*$，奇异值同样不变。转置满足 $(iX)^{\mathsf T}=iX^{\mathsf T}$，是复线性；而 $(iX)^*=-iX^*$，是共轭线性，直接作用在解析路径上不一定仍解析。所以第十二章的复线性结论只能直接用于前者；后者在此题是靠奇异值分解单独证明的。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 奇异值是 $j^{-1}$，其有限截断在算子范数下逼近 $X$，故 $X$ 紧。$\sum_{j\ge1}j^{-p}$ 由积分比较在且只在 $p>1$ 时有限。因此对 $\theta\in(0,1)$，相应中间指数 $p_\theta=1/(1-\theta)>1$，由定理 15.3 可知 $X$ 在所有这些真正的中间空间里，却不在 $S_1$ 端点。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 在任意 $m$ 维子空间压缩恒等算子，得到 $m$ 阶单位矩阵；它有 $m$ 个奇异值为一。压缩在两端收缩，故若原算子属于插值空间，其插值范数须不小于这个单位矩阵的精确中间范数 $m^{1/p_\theta}=m^{(1-\theta)/2}$，这里用了定理 14.2。右端随 $m$ 发散，矛盾。证明未预先使用恒等算子不是紧算子。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 奇异值按次序是 $2^{-j}$。用（15.1）在 $j=m+1$ 给最佳算子范数误差 $2^{-(m+1)}$，由保留前 $m$ 项取到。该截断的 $S_p$ 误差是
+$$
+\left(\sum_{j=m+1}^\infty2^{-jp}\right)^{1/p}
+=2^{-(m+1)}(1-2^{-p})^{-1/p}.
+$$
+算子范数只看尾部最强的方向，有限 $p$ 还把其余方向计入。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** $XBe_j=(j+1)^{-1}e_{j+1}$，而 $BXe_j=j^{-1}e_{j+1}$。两个算子的像在各标准输入向量间都正交，所以 $(XB)^*(XB)$ 和 $(BX)^*(BX)$ 的对角分别为 $(j+1)^{-2}$、$j^{-2}$；开方给两列奇异值。$\|B\|_\infty=1$，左乘它是把原像按等距搬走，故 $BX$ 的每项都等于夹乘上界；右乘时，$B$ 的值域缺少 $e_1$，最高奇异方向不再被用到，每项都小于上界。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 先取有限秩 $R$ 逼近 $X$，用（15.2）得
+$$
+\|P_mXP_m-X\|_p\le2\|X-R\|_p+\|P_mRP_m-R\|_p .
+$$
+$P_m$ 强收敛到恒等，在任意固定有限维子空间的单位球上一致收敛。应用到 $R$ 的值域和 $R^*$ 的值域，得到 $\|(P_m-I)R\|_\infty$ 和 $\|R(P_m-I)\|_\infty$ 均趋零，故 $P_mRP_m-R$ 按算子范数趋零。它的秩不超过 $2\operatorname{rank}R$，所以 $S_p$ 范数也趋零。最后让 $\|X-R\|_p$ 降到零。
+
+反过来，若 $\|P_mXP_m\|_p\le C$，任取有限维 $E$。$\|(P_mXP_m-X)P_E\|_\infty$ 至多为 $\|X\|_\infty\|(P_m-I)P_E\|_\infty+\|(P_m-I)XP_E\|_\infty$，由 $E$ 和 $X(E)$ 有限维而趋零。再左压到 $E$，便得到在固定有限矩阵空间内的 $X_E$，它的范数仍不超过 $C$（各近似压缩由（15.2）控制）。命题 15.2 适用，故确可从这一组压缩推出相同结论。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 按式（16.1）逐段求和，
+$$
+K(t,X)=
+\begin{cases}
+4t,&0<t\le2,\\
+t+6,&2\le t\le3,\\
+9,&t\ge3.
+\end{cases}
+$$
+在 $0\le c\le4$ 内，削顶费用为 $9+(t-3)c$（$0\le c\le1$）或 $8+(t-2)c$（$1\le c\le4$），因为剩下的最大奇异值恰是 $c$。$t=3/2$ 时两段严格递减，只有 $c=4$ 最优；$t=2$ 时第一段递减、第二段常值，恰好 $c\in[1,4]$ 最优。高于 $4$ 的阈值与 $c=4$ 产生的是同一个拆分，不给出新的选择。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 若输出正交，定义式已经给出两个奇异方向，奇异值是 $a,b$，所以
+$$
+K(t,A+B)=a\min(t,1)+b\min((t-1)_+,1).
+$$
+若 $v_1=v_2=v$，则 $(A+B)w=\langle w,au_1+bu_2\rangle v$，只有一个奇异值 $\|au_1+bu_2\|=(a^2+b^2)^{1/2}$。因而此时的费用是 $(a^2+b^2)^{1/2}\min(t,1)$。当 $t\ge2$ 时，正交输出的费用 $a+b$ 严格大于同一输出的费用。两个加数各自的奇异值没有变化，有变化的是它们叠加后是否继续占据不同方向。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 设 $\theta=1-1/p$。阶梯函数 $s_X(r)=\lceil r\rceil^{-1/p}$ 满足 $s_X(r)\le r^{-1/p}$，所以对每个 $t>0$，$t^{-\theta}K(t,X)\le p'$。反向因 $\lceil r\rceil\le r+1$，
+$$
+t^{-\theta}\int_0^t s_X(r)\,dr
+\ge p't^{-\theta}\big((t+1)^{\theta}-1\big)\longrightarrow p'.
+$$
+因此弱插值范数和式（16.4）的距离都等于 $p'$。若 $r\ge1$，则 $r^{1/p}s_X(r)\ge 2^{-1/p}$，故在 $[1,\infty)$ 上以 $dr/r$ 积分的任何有限 $q$ 范数都发散。由式（16.3），没有任何有限 $q$ 的成员资格。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 设 $U=A+B$，其中 $A\in S_1$。取一列正交单位向量 $e_j$；它弱收敛到零，因为对每个固定向量，Bessel 不等式给出的配对平方和有限。紧算子 $A$ 把这列向量送到范数趋零的列：先以有限秩逼近 $A$，有限秩时所有有限个坐标均趋零。故 $\|B\|_\infty\ge\limsup_j(\|Ue_j\|-\|Ae_j\|)=1$。任何拆分费用至少 $t$，而取 $A=0,B=U$ 达到。归一化费用 $t^{1-\theta}$ 随 $t\to\infty$ 发散，普通的每一个中间插值范数均无限。若只保留 $m$ 个输入方向，则得到秩 $m$ 的算子，费用变成 $\min(t,m)$；归一化量在 $t=m$ 时已有 $m^{1-\theta}$，无法使用一个与 $m$ 无关的上界。这个有限秩截断序列也不在算子范数下逼近 $U$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 在引理 16.1 的证明中，将 $\alpha_j^2,\beta_j^2$ 分别换成 $\sum_i\lambda_i|\langle u_i,r_j\rangle|^2$、$\sum_i\lambda_i|\langle l_j,v_i\rangle|^2$。因 $\lambda_i\le1$，两者仍各不超过 $1$，而总和分别至多 $\sum_i\lambda_i\le t$。展开并用 Cauchy–Schwarz 后，得到权重 $\omega_j\in[0,1]$、$\sum_j\omega_j\le t$。令 $m=\lfloor t\rfloor$、$\tau=t-m$、$c=\sigma_{m+1}(X)$，则
+$$
+\sum_j\sigma_j\omega_j
+\le\sum_{j\le m}\sigma_j\omega_j+c\left(t-\sum_{j\le m}\omega_j\right)
+\le\sum_{j\le m}\sigma_j+\tau c.
+$$
+反向取原左右奇异方向，前 $m$ 个权重置 $1$，第 $m+1$ 个置 $\tau$；缺失的方向只对应零贡献，可不取。两界相同。对抽出的配对数，先对任意有限子集吸收复相位，使其贡献等于配对的绝对值之和，再选相应权重；这种相位调整不破坏正交性。配对值趋零，因为 $X$ 紧且输入单位组弱趋零，因此可按绝对值取最大的有限项和最后一个分数项。上述界使这一序列的 $K(t;\ell^1,\ell^\infty)$ 不超过 $\Phi_t(X)$，上下相同时即可能取等。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 由定理 17.2，可只看前 $m$ 项全为 $\lambda$ 的序列。把任何拆分先投影到这 $m$ 个位置，再在块内取系数平均；投影及取平均在两个端点都不增加范数（后者由 Hölder，$\infty$ 情形直接）。故只需拆 $\lambda=a+b$，费用为 $m^{1/p_0}|a|+tm^{1/p_1}|b|$。它至少为两系数中较小者乘上 $\lambda$，并可把全部系数放入较便宜端取等。令 $t_*=m^\delta$，归一化费用在 $t_*$ 左边按 $t^{1-\theta}$ 增、右边按 $t^{-\theta}$ 降，峰值为 $\lambda m^{1/p}$。因此
+$$
+\|X\|_{\theta,q}=\lambda m^{1/p}
+\left(\frac{1}{q(1-\theta)}+\frac{1}{q\theta}\right)^{1/q}
+\quad(q<\infty),\qquad
+\|X\|_{\theta,\infty}=\lambda m^{1/p}.
+$$
+两项积分来自将 $t/t_*$ 分别在 $(0,1)$ 和 $(1,\infty)$ 上求幂积分。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 用式（17.1）化为两坐标。若右项的最大绝对值是 $c$，则左项的两坐标绝对值分别至少为 $(4-c)_+$、$(1-c)_+$；在高度 $c$ 同时截断得到等号。可以把 $c>4$ 改为 $4$，不增加费用。令 $h(c)=\big((4-c)_+^2+(1-c)_+^2\big)^{1/2}$。它在 $1\le c\le4$ 上为 $4-c$；当 $0\le c\le1$ 时，设 $z=5-2c$，则 $h(c)=\sqrt{(z^2+9)/2}$、$-h'(c)=\sqrt2\,z/\sqrt{z^2+9}$，从 $5/\sqrt{17}$ 递减到 $1$。因此
+$$
+K(t,X)=
+\begin{cases}
+4t,&0<t\le1,\\
+\big(5t+3\sqrt{2-t^2}\big)/2,&1<t<5/\sqrt{17},\\
+\sqrt{17},&t\ge5/\sqrt{17}.
+\end{cases}
+$$
+首尾段由 $c=4$、$c=0$ 取得；中段由 $h'(c)=-t$ 得 $z=3t/\sqrt{2-t^2}$，代入 $h(c)+tc$ 即得。$t=1$ 时 $[1,4]$ 均可，另一个分界处内点退到 $c=0$，公式连续。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 原序列递减，二进重排项为 $(1+j\log2)^{-\beta}$。故对有限 $q$，范数有限等价于级数 $\sum_{j\ge0}(1+j\log2)^{-\beta q}$ 收敛，即 $\beta q>1$；$q=\infty$ 时均有界。所有给出同一中间 $p$ 的端点对，在 $q=\infty$ 的空间上范数等价，故有限秩闭包也一致。用式（16.4）之后的判据，$j^{1/p}\sigma_j(X)=(1+\log j)^{-\beta}$ 恰在 $\beta>0$ 时趋零。这解释了 $\beta=0$ 虽可入弱空间却无法在该范数下舍去尾巴。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 若 $X=A+B$、$A\in S_{p_0}$，则紧性给 $Ae_j\to0$，理由与练习 16.4 相同。故 $\langle Be_j,e_j\rangle=1-\langle Ae_j,e_j\rangle\to1$，由任一对角元素都不超过 $\|B\|_\infty$ 可知 $\|B\|_\infty\ge1$。取下确界即得 $K(t,X)\ge t$，因而任何真正中间指数的归一化费用均发散。若 $\|X\|_\infty=1$，对每个基向量有
+$$
+\|Xe_j-e_j\|^2=\|Xe_j\|^2+1-2\operatorname{Re}\langle Xe_j,e_j\rangle\le0.
+$$
+故 $Xe_j=e_j$ 对所有 $j$ 成立，连续性给 $X=I$。这里最后一步实际上没有用自伴性。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 令 $2^j\le m<2^{j+1}$。由单调性和定理 17.4 的证明，
+$$
+m^{1/p}\sigma_m(X)\le 2^{1/p}2^{j/p}\sigma_{2^j}(X)\le C\|X\|_{\theta,q}.
+$$
+式（15.1）说明左边的奇异值是所求最佳秩误差，并由奇异值截断取得。有限 $q$ 时二进项组成 $\ell^q$ 序列，随 $j\to\infty$ 趋零，便得逐个元素的 $o(m^{-1/p})$。但是取秩 $m$、奇异值均为 $\lambda_m$ 的算子，按练习 17.1 选 $\lambda_m$ 使其插值范数为 $1$，则 $\lambda_m=c\,m^{-1/p}$，常数 $c>0$ 与 $m$ 无关。它的秩小于 $m$ 的最佳误差正是 $\lambda_m$，所以单位球上的任何 $C m^{-(1/p+\varepsilon)}$ 上界都在 $m$ 足够大时失效。甚至单位球上的一致 $o(m^{-1/p})$ 也不成立。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**习题 18.1 解。** 在左右奇异向量各自的外积基中，第二外幂变成对角，条目对应三组下标 $(1,2),(1,3),(2,3)$，所以奇异值为 $12,4,3$，最大者为 $12$。$4+3=7$ 是前两个奇异值的和，它不是二维面积伸长。比如统一把原矩阵放大两倍，两个奇异值的和放大两倍，而二维面积伸长放大四倍。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**习题 18.2 解。** 两个矩阵的奇异值序列都为 $(3,1)$，乘积 $AB=3I$ 的序列为 $(3,3)$。$k=1$ 时 (18.1) 是 $3\le9$，未取等；$k=2$ 时是 $9\le (3\cdot1)^2=9$，正好取等。若试图逐项断言 $s_j(AB)\le s_j(A)s_j(B)$，则 $j=2$ 时会得到假的 $3\le1$。第一批方向没有用满的伸长可以改变后面方向的单项比较。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**习题 18.3 解。** 例如 $A=B=\operatorname{diag}(3,1)$，则 $AB=\operatorname{diag}(9,1)$，$\|AB\|_1=10$，两侧 $S_2$ 范数皆为 $\sqrt{10}$，给出等号。上一题则是 $AB=3I$，故 $\|AB\|_1=6$，而 $\|A\|_2\|B\|_2=10$ 不变。单个算子的奇异值并没有记录其与另一个算子方向对齐的方式，所以相同的单体范数可以给不同的乘积范数。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**习题 18.4 解。** 两个算子的奇异值都是 $j^{-3/4}$，因为对 $B$，各个单位基向量的像仍相互正交，$B^*B$ 在该基上的条目为 $j^{-3/2}$。这列奇异值平方可和，故两者属于 $S_2$，但本身不可和，因而不是迹类。另一方面
+$$
+ AB e_j=j^{-3/4}(j+1)^{-3/4}e_{j+1}.
+$$
+这些权重已经降序，正是 $AB$ 的奇异值；它们逐项不超过 $j^{-3/2}$，所以和收敛。也可直接用 (18.2) 检查 $AB\in S_1$。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**习题 18.5 解。** 因 $P,Q$ 都是收缩，$PQ$ 的奇异值至多为一；其秩至多 $m=\min(k,\ell)$，故 $\|PQ\|_r^r\le m$。当 $m=0$ 时两侧为零且较小像空间自动包含在另一空间中。若 $k\le\ell$ 且 $m>0$，在 $QP=(PQ)^*$ 的 $k$ 维输入 $\operatorname{ran}P$ 上看奇异值。若取等，每个奇异值都为一，故 $Q$ 在这个空间保持所有范数；对正交投影，这只可能发生在 $\operatorname{ran}P\subseteq\operatorname{ran}Q$。该包含也足够，因为此时 $QP=P$。若 $\ell\le k$，交换两者即可。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**习题 19.1 解。** $3/2$ 的共轭指数为 $3$，以上界 $\|B\|_3=(2^3+1^3)^{1/3}=9^{1/3}$。选与 $B$ 对齐的
+$$
+ A=9^{-2/3}\operatorname{diag}(4,1).
+$$
+其 $3/2$ 次奇异值和是 $9^{-1}(4^{3/2}+1)=1$，所以 $A$ 恰为单位范数。迹为 $9^{-2/3}(2\cdot4+1)=9^{1/3}$，于是达到上界。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**习题 19.2 解。** 令 $Be_j=j^{-1}e_j$。配对中的 $B^*$ 仍为 $B$，其有限块迹与题目给出的截断和相同。这个级数在 $S_2$ 上绝对收敛，因为 Cauchy–Schwarz 可以用 $\sum_j |\langle Ae_j,e_j\rangle|^2\le\|A\|_2^2$ 来控制对角。$B\in S_2$，范数为 $(\sum_j j^{-2})^{1/2}=\pi/\sqrt6$。由 (19.2) 它就是读数范数；也可取 $A=B/\|B\|_2$ 达到。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**习题 19.3 解。** 迹泛函就是与 $I$ 的配对，$I$ 的算子范数为一，按 (19.2) 在 $S_1$ 上的范数为一；一维投影已经达到。若有一个在 $\mathcal K(H)$ 上的有界读数与所有有限秩迹吻合，令 $P_n$ 为前 $n$ 维投影，则 $\|P_n\|_\infty=1$ 而读数是 $n$，这不可能被同一常数控制。这就分开了同为熟悉端点的两个对偶问题。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**习题 19.4 解。** 此处 $B=\operatorname{diag}(1/j)$ 是有界算子，算子范数为一，所以透过 (18.2)，对 $A\in S_1$ 的 $B^*A$ 仍迹类，所得读数范数为一。若存在在 $\mathcal K(\ell^2)$ 上的同读数延拓，它在 $\|P_n\|_\infty=1$ 的有限秩投影上必须取 $\sum_{j=1}^n1/j$；该和无界，矛盾。等价地，所需配对算子的所有矩阵元素已经由有限秩读数固定成 $B$ 的元素，而 $B$ 不是迹类。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**习题 19.5 解。** 因 $I$ 不紧，分解 $K+\alpha I$ 唯一，$\ell$ 因而定义无歧义。任取一个正交归一列 $(e_n)$；它弱趋零，紧性使 $Ke_n$ 强趋零。从而 $\|K+\alpha I\|_\infty\ge\lim_n\|(K+\alpha I)e_n\|=|\alpha|$，所以泛函范数至多一，并在 $I$ 处取到一。用复 Hahn–Banach 定理可将它延拓到 $\mathcal B(H)$。若某份延拓等于 $\operatorname{Tr}(B^*\,\cdot\,)$ 且 $B$ 迹类，它在所有秩一矩阵单位上的零值迫使 $B$ 的每个矩阵元素为零，故在 $I$ 处也应取零，与 $\ell(I)=1$ 矛盾。
+
+</div>

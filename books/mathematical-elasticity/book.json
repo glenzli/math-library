@@ -69,6 +69,36 @@
       "title": "第十一章　能量不是凸的，为什么仍可能取得最小值"
     },
     {
+      "id": "rank-one-interfaces-and-laminate-tests",
+      "file": "12_rank_one_interfaces_and_laminate_tests.md",
+      "title": "第十二章　两种变形能不能接成一层一层"
+    },
+    {
+      "id": "two-well-compatibility-and-determinant-gap",
+      "file": "13_two_well_compatibility_and_determinant_gap.md",
+      "title": "第十三章　两个低能态若接不上，平均以后还能免费吗"
+    },
+    {
+      "id": "global-airy-potential-force-and-moment-periods",
+      "file": "14_global_airy_potential_force_and_moment_periods.md",
+      "title": "第十四章　有孔区域的 Airy 势：合力、合矩与绕路增量"
+    },
+    {
+      "id": "axisymmetric-annulus-and-compatible-airy-modes",
+      "file": "15_axisymmetric_annulus_and_compatible_airy_modes.md",
+      "title": "第十五章　轴对称圆环：双调和模态与单值位移"
+    },
+    {
+      "id": "graded-beam-neutral-axis-and-axial-constraint",
+      "file": "16_graded_beam_neutral_axis_and_axial_constraint.md",
+      "title": "第十六章　梁的哪一层不伸不缩，为什么不总在几何中线"
+    },
+    {
+      "id": "beam-boundary-work-and-cantilever-green-kernel",
+      "file": "17_beam_boundary_work_and_cantilever_green_kernel.md",
+      "title": "第十七章　悬臂一端受力时，怎样从边界条件算到任一点挠度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

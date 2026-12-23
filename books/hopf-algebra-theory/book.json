@@ -84,6 +84,46 @@
       "title": "第十四章　连通余交换 Hopf 代数怎样由本原元决定"
     },
     {
+      "id": "finite-hopf-integrals-and-frobenius-pairing",
+      "file": "15_finite_hopf_integrals_and_frobenius_pairing.md",
+      "title": "第十五章　有限 Hopf 代数的积分与 Frobenius 配对"
+    },
+    {
+      "id": "hopf-maschke-averaging-and-sweedler-example",
+      "file": "16_hopf_maschke_averaging_and_sweedler_example.md",
+      "title": "第十六章　用归一化积分平均：Hopf 版 Maschke 定理"
+    },
+    {
+      "id": "taft-algebra-and-frobenius-nakayama",
+      "file": "17_taft_algebra_and_frobenius_nakayama.md",
+      "title": "第十七章　Taft 代数的余乘、反极与 Frobenius 配对"
+    },
+    {
+      "id": "taft-weight-strings-projectives-and-tensor-product",
+      "file": "18_taft_weight_strings_projectives_and_tensor_product.md",
+      "title": "第十八章　Taft 模的带权 Jordan 串与最小张量积"
+    },
+    {
+      "id": "finite-group-drinfeld-double-and-centralizers",
+      "file": "19_finite_group_drinfeld_double_and_centralizers.md",
+      "title": "第十九章　有限群的 Drinfeld 双：共轭标签怎样切出矩阵块"
+    },
+    {
+      "id": "graded-braiding-and-drinfeld-center",
+      "file": "20_graded_braiding_and_drinfeld_center.md",
+      "title": "第二十章　交叉时谁来作用：分次张量与 Drinfeld 中心"
+    },
+    {
+      "id": "natural-endomorphisms-and-finite-bialgebra-reconstruction",
+      "file": "21_natural_endomorphisms_and_finite_bialgebra_reconstruction.md",
+      "title": "第二十一章　为什么看见所有模的张量积就能找回余乘"
+    },
+    {
+      "id": "duality-recovers-antipodes-and-tensor-automorphisms",
+      "file": "22_duality_recovers_antipodes_and_tensor_automorphisms.md",
+      "title": "第二十二章　对偶把反极变成转置，张量自同构把类群元挑出来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

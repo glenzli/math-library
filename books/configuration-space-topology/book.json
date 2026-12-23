@@ -79,6 +79,36 @@
       "title": "第十三章　三点的两层相撞：总体尺度与先缩起来的一对"
     },
     {
+      "id": "configuration-euler-characteristics-and-diagonals",
+      "file": "14_configuration_euler_characteristics_and_diagonals.md",
+      "title": "第十四章　用碰撞对角线算构型空间的 Euler 示性数"
+    },
+    {
+      "id": "surface-configuration-fibrations-and-torus-splitting",
+      "file": "15_surface_configuration_fibrations_and_torus_splitting.md",
+      "title": "第十五章　正亏格曲面的遗忘丛与环面平移分裂"
+    },
+    {
+      "id": "ordered-four-point-collision-pentagon",
+      "file": "16_ordered_four_point_collision_pentagon.md",
+      "title": "第十六章　把直线上四点的三重相撞展开成五边形"
+    },
+    {
+      "id": "nested-interval-collision-trees",
+      "file": "17_nested_interval_collision_trees.md",
+      "title": "第十七章　用相邻区间的树记录每一层相撞"
+    },
+    {
+      "id": "finite-cover-transfer-and-unordered-low-degree-cohomology",
+      "file": "18_finite_cover_transfer_and_unordered_low_degree_cohomology.md",
+      "title": "第十八章　擦去编号后，哪些方向仍然能被整个空间记住"
+    },
+    {
+      "id": "clustered-sphere-probes-and-four-point-invariants",
+      "file": "19_clustered_sphere_probes_and_four_point_invariants.md",
+      "title": "第十九章　用一串逐层变小的球面读完四点上同调"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
