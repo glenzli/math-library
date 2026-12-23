@@ -49,6 +49,36 @@
       "title": "第七章　波数大时，第一笔反射和剩下的误差各有多大"
     },
     {
+      "id": "jost-wronskian-and-bound-state-poles",
+      "file": "08_jost_wronskian_and_bound_state_poles.md",
+      "title": "第八章　两端的外行解何时拼成束缚态"
+    },
+    {
+      "id": "resolvent-boundary-values-and-spectral-density",
+      "file": "09_resolvent_boundary_values_and_spectral_density.md",
+      "title": "第九章　出射波的流量怎样读出连续谱密度"
+    },
+    {
+      "id": "darboux-factorization-and-one-reflectionless-well",
+      "file": "10_darboux_factorization_and_one_reflectionless_well.md",
+      "title": "第十章　势阱明明不为零，为什么可以完全没有反射"
+    },
+    {
+      "id": "reflectionless-pt-hierarchy-and-threshold-states",
+      "file": "11_reflectionless_pt_hierarchy_and_threshold_states.md",
+      "title": "第十一章　能否每次添一个束缚态，仍让正能量全部透过"
+    },
+    {
+      "id": "dirichlet-jost-phase-and-levinson-count",
+      "file": "12_dirichlet_jost_phase_and_levinson_count.md",
+      "title": "第十二章　沿着散射相位走，怎样数出束缚态"
+    },
+    {
+      "id": "neumann-phase-and-full-line-levinson",
+      "file": "13_neumann_phase_and_full_line_levinson.md",
+      "title": "第十三章　偶通道如何修正阈值，整条线又怎样合账"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -563,3 +563,712 @@ $$
 因为 $r-\ell\ne0$，角向内积为零。固定 $t$ 时 (9.4) 的两个其他因子与 $\omega$ 无关，乘上它们也不改变这个零值。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 解答。** 依次代入 $j=1,\ldots,6$，$e v_j$ 相对于 $v_{j-1}$ 的系数是 $3,4,3,0,-5,-12$，而 $h$ 的权是 $1,-1,-3,-5,-7,-9$。故子模起点为 $v_4$，权 $-5$。嵌入把 $M(-5)$ 的第 $j$ 个基向量送到 $v_{4+j}$；这些像线性无关，并由普适性知它与三个算子相容。商的基是 $\bar v_0,\bar v_1,\bar v_2,\bar v_3$，其中 $f\bar v_3=0$。$ev_4=0$ 只标明升算子无法跨出尾链，并没有规定 $v_4$ 或 $v_5$ 消失：例如 $ev_5=-5v_4$ 仍留在子模中。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 解答。** 由普适性，维数就是 $M(\lambda)$ 中被 $e$ 杀死的权 $\mu$ 空间的维数。每个权空间至多一维。$\mu=\lambda$ 时由目标最高向量给出一维；若 $\mu\ne\lambda$，仅当 $\lambda=m\in\mathbb Z_{\ge0}$ 且 $\mu=-m-2$ 时由 $v_{m+1}$ 给出一维；其他情形为零。因此以 $(\mu,\lambda)$ 表示格子，非零格为 $(0,0),(-2,-2),(-1,-1),(-2,0)$。前三个由恒等同态生成，最后一个由把 $M(-2)$ 的第 $j$ 个向量送到 $M(0)$ 的 $v_{j+1}$ 生成。特别是同一 Casimir 不保证两个方向都有非零映射。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 解答。** 在 $V_a$ 的降链上，$j(a-j+1)$ 对 $1\le j\le a$ 都非零，所以只有最高权 $a$ 的基线被 $e$ 杀死。这也覆盖 $a=0$ 时的一维情形。命题 10.1 给出 $\operatorname{Hom}(M(\lambda),V_a)$ 在 $\lambda=a$ 时是一维，否则为零；非零图是定理 10.2 的商映射的标量倍。对于 $V_b\to M(\lambda)$，最高生成向量的像必须被 $f^{b+1}$ 杀死，但 $f$ 是向右移的单射，故该像及整个映射都为零。即使 $a=b=\lambda$，商映射方向非零，也没有反向嵌入。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 解答。** 从 $D_0=1$ 连乘 $D_{j+1}/D_j=(j+1)(\lambda-j)$ 直到出现零值，更一般地在所有阶段用递推 $D_{j+1}=(j+1)(\lambda-j)D_j$。$\lambda=2$ 时前五个值为 $1,2,4,0,0$，所有 $j\ge3$ 的对角值均为零，根基是 $\operatorname{span}\{v_j:j\ge3\}$。$\lambda=\tfrac12$ 时得到
+$$
+1,\quad \tfrac12,\quad -\tfrac12,\quad \tfrac94,\quad -\tfrac{45}{2}.
+$$
+由于再乘的系数都不为零，整个形式没有根基。即使把系数空间限制到有实系数的多项式，$v_2$ 的平方值仍为负，因此非退化不意味着正定。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 解答。** 降链每后移一格权减 $2$，故
+$$
+\operatorname{ch} M(m)=\frac{t^m}{1-t^{-2}},\quad
+\operatorname{ch} M(-m-2)=\frac{t^{-m-2}}{1-t^{-2}},\quad
+\operatorname{ch}V_m=\sum_{j=0}^{m} t^{m-2j}.
+$$
+分式按 $t^{-1}$ 的形式级数理解。前两式相减，第二式正好删去第一式中从 $t^{-m-2}$ 起的尾链，所以差为第三式；直和与 $M(m)$ 特征标相等。然而 $f$ 在 $M(m)$ 上是单射，在直和的 $V_m$ 末端有非零核，模同构会保持这一性质，故两者不同构。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 解答。** 三层最高权为 $\tfrac32,-\tfrac12,-\tfrac52$，相应标量为 $\tfrac{21}4,-\tfrac34,\tfrac54$，彼此不同，所以三层分裂。中间分支是 $M(-\tfrac12)$，投影为
+$$
+\frac{(\Omega_T-\tfrac{21}4 I)(\Omega_T-\tfrac54 I)}{12},
+$$
+因为代入 $-\tfrac34$ 时分子标量为 $(-6)(-2)=12$。按总降阶，基的数目为 $\min(2,d)+1$，所问四处依次是 $1,2,3,3$；它们对应的权依次为 $\tfrac32,-\tfrac12,-\tfrac52,-\tfrac92$。也可按分支核对：前三个降阶每次多一条刚从自身最高权开始的链，之后三条不断。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 解答。** $E z_1=z_0$ 且 $E F z_0=(\lambda+1)z_0$；因此
+$$
+w=z_1-\frac{1}{\lambda+1}F z_0
+$$
+有权 $\lambda-1$，被 $E$ 杀死，且在商里像是 $\bar z_1$。对于 $d=0$，权空间只有 $z_0$；对每个 $d\ge1$，定理 11.1 已知 $F^dz_0,F^{d-1}z_1$ 是基。换成 $F^dz_0,F^{d-1}w$ 只把第二个向量减去第一个的倍数，仍是基。因此两条降链都无截断，合起来在每一权处直和且张满。两链各是子模，并按 (10.1) 同构于 $M(\lambda+1)$ 与 $M(\lambda-1)$。这一步没有借助中央算子。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 解答。** 碰撞条件为 $i+j=\lambda+3$。当 $\lambda=-2,-1,0$ 时，成对指标分别为 $(0,1),(0,2),(1,2)$，其余参数不碰撞。取 $\lambda=-1$，三层最高权 $1,-1,-3$ 对应标量 $3,-1,3$。整个张量积被 $(\Omega_T-3I)^2(\Omega_T+I)$ 消去，因此
+$$
+P=\frac{(\Omega_T-3I)^2}{16}
+$$
+是投影：标量多项式 $P(X)$ 在 $X=-1$ 为 $1$ 且被 $(X-3)^2$ 整除，故 $P(X)^2-P(X)$ 被这两个互素因子的积整除。$(\Omega_T+I)P=0$，投影也在 Casimir 为 $-1$ 的向量上为恒等；所以像正是 $-1$ 特征子模。它在 $W_0$ 上为零，在 $W_1/W_0$ 上为恒等。像中的任意非零向量所在最小滤过层必须有标量 $-1$，因此恰为第一层 $W_1$，不会落到第三层或 $W_0$。这样商映射把投影像同构到 $W_1/W_0\simeq M(-1)$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 解答。** 设 $A$ 是模自同态。它保持 $H$ 权，$A z_0=a z_0$，$A z_1=d z_1+u Fz_0$，因为权 $0$ 与权 $-2$ 的基分别为 $z_0$ 与 $\{z_1,Fz_0\}$。由 $E z_1=z_0$、$E Fz_0=0$ 和 $A E=E A$ 得 $d=a$。$z_0,z_1$ 的所有降步构成基，所以 $A$ 由这两个像唯一决定。$\Omega_T z_0=0$、$\Omega_T z_1=4Fz_0$，故 $A=aI+(u/4)\Omega_T$；两算子线性无关，且都确实是模自同态。
+
+如果 $T$ 是非平凡直和，投影到其中一项给出非零且非恒等的幂等模自同态。由于 $\Omega_T^2=0$，$aI+b\Omega_T$ 为幂等当且仅当 $a^2=a$、$2ab=b$。这要求 $a\in\{0,1\}$、$b=0$，只有零与恒等两个投影，矛盾。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 解答。** 当 $\lambda=-2,m=2$ 时，$\tau_0=0,\tau_1=-2,\tau_2=-4$，Casimir 标量为 $0,0,8$。若 $W_1$ 的前两层分裂，$M(-2)$ 的生成元可在权 $-2$ 处抬为 $z_1+aFz_0$。但 $E z_1=2z_0$，$E Fz_0=H z_0=0$，所以不存在被 $E$ 杀死的这样的抬升。
+
+整个 $T$ 被 $\Omega_T^2(\Omega_T-8I)$ 消去；$P=\Omega_T^2/64$ 是投影，因为 $X^2/64$ 在 $X=8$ 为 $1$ 并被 $X^2$ 整除。前两层被 $\Omega_T^2$ 消去，所以 $W_1\subseteq\ker P$；在 $T/W_1$ 上 $P$ 恒等，所以 $\ker P\subseteq W_1$，故相等。投影像与 $T/W_1\simeq M(-4)$ 同构，得到 $T\simeq W_1\oplus M(-4)$。因此同一个张量积可以有一个分离出来的 Verma 分支，同时前两层仍是不可分裂的扩张。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解 12.1。** 先有 $yx^2=(xy+z)x=x^2y+2xz$。再右乘 $x$ 并整理，得到
+$$
+yx^3=x^3y+3x^2z.
+$$
+另外
+$$
+y^2x^2=y(x^2y+2xz)
+=(x^2y+2xz)y+2(xy+z)z
+=x^2y^2+4xzy+2z^2.
+$$
+最后一步用了 $zy=yz$，所得各项已是指定的 PBW 顺序。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解 12.2。** 令基元为 $x^a z^b y^c v_\lambda$。由 $a+b=2$、$b+c=3$，$b=0,1,2$ 覆盖全部可能，得到
+$$
+x^2y^3v_\lambda,\qquad xzy^2v_\lambda,\qquad z^2yv_\lambda .
+$$
+在混合层，$yxv_\lambda-xyv_\lambda=zv_\lambda$，右边是一个非零 PBW 基元。故前两项不是同一个向量，而且它们相对于 $xyv_\lambda,zv_\lambda$ 作了一次可逆换基。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解 12.3。** 第一根的标签为二，秩一公式在 $k=3$ 时给 $e_1x^3v_\lambda=0$；$e_2$ 与 $x$ 交换也杀死它。由 PBW 它非零。其权 $\mu=\lambda-3\alpha_1$，用 $\alpha_1(h_1)=2$、$\alpha_1(h_2)=-1$ 得
+$$
+(\mu(h_1),\mu(h_2))=(2,-5/2)-3(2,-1)=(-4,1/2).
+$$
+由命题 12.2，$M(\mu)\hookrightarrow M(\lambda)$，像由 $x^3v_\lambda$ 生成。第二根标签为 $-5/2$，不等于任何非负整数，所以对应的秩一链没有奇异向量。这里没有据此排除其他混合层的奇异向量。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解 12.4。** 标签和为 $-1$，所以 (12.1) 给 $(-2xy+yx)v_\lambda$，权为 $\lambda-\alpha_1-\alpha_2$。第二根标签为一，给单根奇异向量 $y^2v_\lambda$，权为 $\lambda-2\alpha_2$。它所生成的 Verma 子模只含从该权再减去简单根非负整数线性组合所得的权。因此在相对 $\lambda$ 的下降双次数中，第二项至少是二；混合奇异向量的第二项只有一，必不属于此子模。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解 12.5。** (12.1) 退化成 $-yxv_\lambda$，所以混合奇异向量可取 $yxv_\lambda$。因为第一根标签为零，$xv_\lambda$ 本身已是奇异向量，其权 $\mu=\lambda-\alpha_1$ 的第二标签是 $\mu(h_2)=-1-(-1)=0$。在它所生成的 $M(\mu)$ 中，第二根秩一链第一次下降 $y(xv_\lambda)$ 就成为奇异向量。它不为零，并且正是混合层的向量。它生成的是这个 Verma 子模内部的子模，不是并列的新分量。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解 13.1。** 两简单根标签分别为 $(2,-1)$、$(-1,2)$。于是 $E_0$ 的标签为 $(0,0)$，$E_1$ 依次为 $(-2,1),(1,-2)$，$E_2$ 依次为 $(-3,0),(0,-3)$，$E_3$ 为 $(-2,-2)$。对 $E_2$ 的第一项，第二标签零，故在第二根链第一次降权的 $yv_{-2\alpha_1-\alpha_2}$ 是奇异向量；对第二项则因第一标签零，$xv_{-\alpha_1-2\alpha_2}$ 是奇异向量。它们都有 $E_3$ 所需的权，给出 $d_3$ 的两个分量。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解 13.2。** 由 $z=yx-xy$，
+$$
+x^2z^2=(x^2zy)x-(x^2zx)y.
+$$
+所以可取 $A=x^2zy$、$B=-x^2zx$，它们的双次数分别是 $(3,2)$ 与 $(4,1)$。右乘 $x,y$ 后均变为 $(4,2)$，与左边一致。作为 $U_-v_0$ 中的向量，它在 $\varepsilon$ 下为零：平凡模上 $x,y,z$ 都作用为零；也可直接用已写出的像 $d_1(A,B)$ 验证。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解 13.3。** 题设等价于 $Ax^2=B(yx+z)$。把 $B$ 写作 $Cx$，其中 $C=yz$，并用 $x(yx+z)=yx^2$，得到 $Ax^2=Cyx^2$。$U_-$ 无零因子，故 $A=Cy=y^2z$。代入第一分量：
+$$
+A(yx-2xy)+By^2
+=C\bigl(y^2x-2yxy+xy^2\bigr)=0 .
+$$
+所以这一组 $(A,B)$ 确实落在 $\ker d_2$，且正是 $d_3(yz)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解 13.4。** 在双次数 $(2,2)$，用 $\min(p,q)+1$ 计算，并从各分量减去最高权平移：
+$$
+\dim E_0=3,\qquad
+\dim E_1=2+2=4,\qquad
+\dim E_2=1+1=2,\qquad
+\dim E_3=1.
+$$
+平凡模在这个次数为零。由正合性，$d_1$ 在此层满射，秩三；所以 $d_2$ 的像等于四维空间中这一维核，秩一；$d_3$ 注入，秩一。$E_2$ 该层的两个单生成位置分别是乘 $y$ 和乘 $x$，故一条非零核关系是 $(y,x)=d_3(1)$。代入 (13.1)，零结果正由 (13.3) 的两条关系给出。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解 13.5。** 若 $w=Ax=By$，则 $(A,-B)\in\ker d_1$。由 $\ker d_1=\operatorname{im}d_2$，存在 $P,Q\in U_-$ 使其为 $d_2(P,Q)$。取第一分量再右乘 $x$，得到
+$$
+w=P(yx-2xy)x+Qy^2x=-P x^2y+Qy^2x .
+$$
+反之 $x^2y$ 显然在 $U_-y$，且按 (13.3) 等于 $-(yx-2xy)x$，也在 $U_-x$。第二个生成元同理，因为 $y^2x$ 显然在 $U_-x$，且等于 $-(xy-2yx)y$。故二者生成所求交。双次数 $(2,2)$ 只允许第一生成元左乘 $y$、第二生成元左乘 $x$，各乘一标量。换序得到
+$$
+yx^2y=x^2y^2+2xzy=xy^2x .
+$$
+同一个非零元素张成这一层；非零性也可以由这两个 PBW 项独立直接读出。因此该层恰为一维。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** 在定理 14.1 的递推里依次取 $a=1,2$，得到
+$$
+f^2e^2=\frac{(\Omega-(h+2)^2-2(h+2))(\Omega-h^2-2h)}{16}.
+$$
+因为 $f^2e^2$ 的 $h$ 权是零，它与 $h$ 交换。右式作为关于 $h$ 的多项式有非零四次项 $h^4/16$，不能属于 $\mathbb C[\Omega]$：定理中已用 PBW 最高配对次数证明 $h,\Omega$ 代数无关。因此它不在中心；也可用 $h\mapsto h-2$ 的差分非零直接检测到不与 $e$ 交换。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** 三个标量依次为 $5\cdot7=35$、$(-7)(-5)=35$、$1\cdot3=3$。$M(5)$ 有由 $f^6$ 作用于最高向量生成的子模 $M(-7)=L(-7)$，商是六维 $L(5)$，故两个简单因子分别为 $L(-7),L(5)$。$M(-7)$ 本身简单，只有 $L(-7)$ 一个因子。第一项在权 $5$ 处维数为一，第二项的最高权已是 $-7$，故权 $5$ 处是零，不可能同构。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** 取 $p_3(t)=t^2/9$ 及 $p_0(t)=1-t^2/9$。前者模 $t^2$ 为零、模 $t-3$ 为一；后者恰好反过来。它们相加为一，且
+$$
+p_3(t)^2-p_3(t)=\frac{t^2(t-3)(t+3)}{81}.
+$$
+所以代入 $\Omega$ 后为零；$p_0^2-p_0$ 是同一差值，$p_0p_3$ 是其负值。因此两个投影幂等、互斥，并从同余看出其像分别是指定的广义特征子空间。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** 前两项指定的中心值是 $8$，根为 $2,-4$；第三项的中心值是 $-1$，只有重根 $-1$。在中心值 $8$ 的块，权 $2$ 只在 $M(2)$ 出现一次，权 $-4$ 在两项中各出现一次，故长度为 $1+2=3$。在中心值 $-1$ 的块，权 $-1$ 恰出现一次，故长度为一。直接看简单因子，$M(2)$ 含 $L(-4)$ 且商为 $L(2)$，$M(-4)$ 已简单；另一块中 $M(-1)=L(-1)$ 也简单。因此逐块分别得到三个与一个因子，同权计数相合。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** 方程 $\nu(\nu+2)=-5/9$ 的根为 $-1/3,-5/3$，两者相差 $4/3$，不在同一 $2\mathbb Z$ 陪集中；二者都不是非负整数。由第十四章的半单性，结合两个最高权空间的维数，
+$$
+V\simeq M(-1/3)^{\oplus2}\oplus M(-5/3).
+$$
+权 $-7/3=-1/3-2$ 只在第一类模出现，重数二；$-11/3=-5/3-2$ 只在第二类出现，重数一；$-1$ 不在这两个陪集中，重数零。中心标量只给出可用的两个最高权，不能确定各取多少份；这里的重数依赖另给的两个维数。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解答。** 此时 $\mu=-2$，两条链为 $f^jz_0$ 与 $f^jz_1$（$j\ge0$），其中 $z_0,z_1$ 的权分别为 $-2,0$，且 $ez_0=z_1,\ ez_1=0$。$z_1$ 生成 $M(0)$，余下的一条链在商中给 $M(-2)$；两个中心值均为零，故 $\Omega^2$ 消去整个 $Q$，只有中心块 $0$，投影是恒等。直接算
+$$
+\Omega z_0=(h^2+2h)z_0+4fez_0=4fz_1\ne0 .
+$$
+若列分裂，两个 Verma 直和项上中心算子都为零，这和上式矛盾。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解答。** 从最高的子模向商列出四个 Verma 模为 $M(2),M(0),M(-2),M(-4)$，中心值是 $8,0,0,8$。各对应因子能把当前滤过项压入此前一项，且因子可交换，所以 $t^2(t-8)^2$ 代入 $\Omega$ 后为零。取
+$$
+p(t)=3(t/8)^2-2(t/8)^3 .
+$$
+它模 $t^2$ 为零。若写 $t/8=1+w$，则 $p(t)=1-3w^2-2w^3$，故模 $(t-8)^2$ 为一。因此 $p^2-p$ 被两个互素因子的积整除，代入得到的就是 $Q^{[8]}=P(-4)$ 的投影。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解答。** 由代表性质 $\operatorname{End}_U(P(\mu))\cong P(\mu)_\mu$ 作为向量空间。式 (15.1) 的子模 $M(m)$ 在权 $\mu$ 恰有降到 $f^{m+1}v$ 的一维，商 $L(\mu)$ 在其最高权也为一维，所以总维数为二。中心算子 $N=\Omega-c$ 在其中非零且 $N^2=0$（见 (15.2)），不可能是恒等的非零标量倍。于是 $1,N$ 为基，且乘法就是 $\mathbb C[t]/(t^2)$，其中 $t$ 送到 $N$。另一方面 $\operatorname{End}_U(M(m))\cong M(m)_m$ 一维，因此其代数是由恒等算子生成的标量代数。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解答。** $\operatorname{Hom}_U(M(m),P(\mu))\cong P(\mu)_m$，其中商 $L(\mu)$ 无权 $m$，故空间一维，由非零的 $j$ 生成。反向有 $\operatorname{Hom}_U(P(\mu),M(m))\cong M(m)_\mu$，也是一维，非零复合 $iq$ 给一个基向量。由于 $qj=0$，先 $j$ 后 $iq$ 的复合为零；而 $jiq$ 先满射到 $L(\mu)$ 再经两个单射，所以非零。后者的像正是 $P(\mu)$ 最内层的 $L(\mu)$，其平方为零，因为中间会出现 $qj$。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解答。** 设原注入把 $L(-3)$ 的最高向量 $w$ 送到 $f^2v$，其中 $v$ 是 $M(1)$ 的最高向量。推送后在中间模的商构造中，令 $\bar v$ 表示由 $(0,v)$ 得到的权 $1$ 向量，$\bar w$ 是注入的 $w$，则关系是 $f^2\bar v=a\bar w$。$L(-3)$ 没有权 $1$，故 $\bar v$ 是指定商最高向量的唯一权 $1$ 提升。若有分裂，该提升必须满足 $L(1)$ 的关系 $f^2\bar v=0$，于是 $a=0$；反过来 $a=0$ 时，$\bar v,f\bar v$ 构成一个映到 $L(1)$ 同构的子模，给出分裂。一个固定两端的等价必保持 $\bar v,\bar w$，因此必须保持 $a$。
+
+若 $a,b\ne0$，把推送的第一分量 $L(-3)$ 乘 $b/a$，第二分量 $M(1)$ 保持恒等；关系 $(-az,i(z))$ 就被送到 $(-bz,i(z))$。所得商模同构，但通常不在左端保持标记。因此非零 $a$ 的中间模作为无标记模都同构。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解答。** 这两个双次数都有一个指标为零，没有入射方程的倍数可商去。所以前者是 $X_i$ 张成的 $V^\vee$，后者是 $Y_i$ 张成的 $V$。由逆代入公式微分得 $E_{12}\cdot X_1=-X_2$、$E_{12}\cdot X_2=E_{12}\cdot X_3=0$，而 $E_{12}\cdot Y_2=Y_1$、$E_{12}\cdot Y_1=E_{12}\cdot Y_3=0$。再由 $E_{23}$、两条简单对角线的作用，$X_3$ 是最高权 $(0,1)$ 的向量，$Y_1$ 是最高权 $(1,0)$ 的向量。最高权不同，因此这两个不可约模虽然同为三维，不能相互替换。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解答。** 分别缩放两个射影代表使 $X_1=Y_3=1$，方程变为 $Y_1+X_2Y_2+X_3=0$。于是 $X_2,X_3,Y_2$ 自由，而 $Y_1=-X_2Y_2-X_3$；图为仿射三维空间。取 $X_2=Y_2=0,X_3=1$，则 $Y_1=-1$，所以 $X_3Y_1$ 在该点取 $-1$。任何入射方程的倍数在旗标上恒零；因此这一截面在商中不为零。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解答。** 双线性多项式 $f_T(v,\phi)=\phi(Tv)$ 唯一对应一个 $T\in\operatorname{End}(V)$。$Q=f_{I_3}$，所以取商就是模标量矩阵。从每个等价类取唯一迹零代表 $T-\frac{\operatorname{tr}T}{3} I_3$，同构到 $\mathfrak{sl}_3$。逆代入给 $(g\cdot f_T)(v,\phi)=\phi(gTg^{-1}v)$，故群作用是共轭；在单位元微分给 $A$ 作用成 $[A,T]$，即伴随作用。变形关系只有 $\sum_i X_iY_i=0$。单独一个 $X_iY_i$ 对应对角矩阵单位而不是标量，迹零代表非零；删去它会额外杀掉一个真实的截面。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解答。** 最高权按 $(b,a)$ 读为 $(1,2)$，维数为 $3\cdot2\cdot5/2=15$。令 $P=X_1^2Y_1$。有 $D P=2X_1$。对 $Q X_1$，由 $D Q=3$ 和乘积法则另得 $X_1$，故 $D(QX_1)=4X_1$。所以
+$$
+P_{\mathrm{harm}}=X_1^2Y_1-\tfrac12 QX_1
+$$
+是谐的，并与 $P$ 相差入射方程倍数。第七章中谐空间与这些倍数直和，因此没有另一个谐代表。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解答。** 三个指数都负、总和为 $-4$，只能是一个 $-2$ 配两个 $-1$。令 $\gamma_i$ 为第 $i$ 个指数取 $-2$ 的 Laurent 类，令 $\omega=[u_1^{-1}u_2^{-1}u_3^{-1}]$ 张成 $H^2(\mathcal O(-3))$。乘 $u_j$ 时，$j=i$ 给 $\omega$；若 $j\ne i$，有一个原指数 $-1$ 变为零，所以乘积可在只倒置另外两个坐标的交集写出，其二次类为零。故 $u_j\gamma_i=\delta_{ji}\omega$，以 $(u_1,u_2,u_3)$ 与 $(\gamma_1,\gamma_2,\gamma_3)$ 为基时矩阵是 $I_3$。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**练习 17.1 解答。** 取两个一次基 $\gamma_u=[u^{-2}v^{-1}]$、$\gamma_v=[u^{-1}v^{-2}]$，其与零次基 $u,v$ 相乘只在同名指标上得到 $\omega=[u^{-1}v^{-1}]$；另外两个交叉项各有一个变量指数为零，给边界。故配对矩阵是 $I_2$。若基变换在 $E$ 上为 $\operatorname{diag}(\lambda,\mu)$，坐标 $u,v$ 的因子为 $\lambda^{-1},\mu^{-1}$，故 $\gamma_u,\gamma_v$ 的因子分别为 $\lambda^2\mu,\lambda\mu^2$。这正是 $E\otimes\det E$ 的两条对角因子，与 $m=1$ 的 (17.1) 一致。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**练习 17.2 解答。** 对 $(-2,1)$ 在第一指数用 (17.3)，到 $(0,0)$ 并将上同调次数减一。故只有原来的 $H^1$ 非零，且是平凡的一维表示。对 $(-3,1)$，同样一步到 $(1,-1)$，后者沿保留 $\ell$ 的投影相对次数为 $-1$，全部直接像为零，因此原来所有上同调为零。第二例说明先前不显眼的消失条件可以在换元后才显现在某个指数上，起始两指数都不等于 $-1$ 并不足够。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**练习 17.3 解答。** 依次在第一、第二、第一指数应用换元，
+$$
+(-2,-2)\longmapsto(0,-3)\longmapsto(-2,1)
+\longmapsto(0,0).
+$$
+每一步都满足被换掉的指数至多为 $-2$，并把上同调次数减一。终点只有零次，即平凡表示，故原来只在 $H^3$ 出现一个平凡表示。Euler 特征为 $(-1)(-1)(-2)/2=-1$，与这个奇数次的一维空间相符。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**练习 17.4 解答。** $A=4,B=-3$ 给三元组 $(1,-3,0)$，只有后两个位置产生倒序。排成 $(1,0,-3)$ 后，差为 $1,3$，减一得 $(a',b')=(0,2)$，故只在一次出现最高权 $(2,0)$ 的模，维数为 $1\cdot3\cdot4/2=6$。直接在原来的第二指数应用 (17.4)，也一步到 $(0,2)$ 并把一次变为零次。终点的第二坐标次数作用在自然模变量 $Y_i$ 上，第一坐标次数作用在对偶模变量 $X_i$ 上，故最高权读成 $(b',a')$ 而不是双次数本身。这里对应 $\operatorname{Sym}^2 V$，不是其对偶。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**练习 17.5 解答。** 从第一指数开始是
+$$
+(-3,-4)\longmapsto(1,-6)\longmapsto(-4,4)\longmapsto(2,1).
+$$
+从第二指数开始是
+$$
+(-3,-4)\longmapsto(-6,2)\longmapsto(4,-3)\longmapsto(2,1).
+$$
+每一步被替换的指数都不大于 $-2$；两条路径各使上同调次数减三，所以原来唯一的非零次是 $H^3$。终点的零次表示最高权为 $(1,2)$，维数为 $3\cdot2\cdot5/2=15$。两条等变识别均将原上同调同构到这一不可约模；这只给出相同的表示类型，并不声称路径产生的具体同构映射相等。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**练习 18.1 解答。** 三阶左侧明确为
+$$
+(A_1+A_2+A_3)^{\otimes3}
+-\sum_{1\le i<j\le3}(A_i+A_j)^{\otimes3}
++\sum_{i=1}^3 A_i^{\otimes3}.
+$$
+例如带标签项 $A_1\otimes A_1\otimes A_2$ 在全和中出现一次，在二元和 $(A_1+A_2)^{\otimes3}$ 中再出现一次但取负，因此抵消。带标签项 $A_1\otimes A_2\otimes A_3$ 只在全和中出现，系数一；任一排列同理。这个展开只用张量积对每个槽的线性性，不在一个槽中相乘，所以无需对 $A_i A_j$ 与 $A_j A_i$ 作任何假设。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**练习 18.2 解答。** 令 $P(t)=(A+tI_2)^{\otimes2}$。三点在 $t=0$ 处的 Lagrange 基值分别为
+$$
+\frac{(-2)(-3)}{(1-2)(1-3)}=3,\qquad
+\frac{(-1)(-3)}{(2-1)(2-3)}=-3,\qquad
+\frac{(-1)(-2)}{(3-1)(3-2)}=1.
+$$
+故 $A^{\otimes2}=3P(1)-3P(2)+P(3)$。$A+jI_2$ 的对角项是 $j,2+j$，$j=1,2,3$ 时都可逆。对 $e_2\otimes e_2$，右侧系数为 $3\cdot9-3\cdot16+25=4$，正是 $A^{\otimes2}$ 在该向量上的系数。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**练习 18.3 解答。** 交替求和给出关系
+$$
+\sum_{\sigma\in\mathfrak S_3}\operatorname{sgn}(\sigma)P_\sigma=0.
+$$
+确实，它将纯张量送到三次交替张量，而三向量在二维空间线性相关，这样的交替多线性表达必为零。另一面，$P_{(12)}$ 将 $e_1\otimes e_2\otimes e_1$ 送到不同的基向量 $e_2\otimes e_1\otimes e_1$，因此并非恒等。双中心化定理谈的是群代数在 $\operatorname{End}(W)$ 中的像及其中心化子，并不要求群代数到这个像的映射单射；上述关系恰位于核中。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**练习 18.4 解答。** 令 $P=P_{(12)}$，则 $(I+P)/2$、$(I-P)/2$ 分别投影到对称及交替部分，维数为 $d(d+1)/2$、$d(d-1)/2$。因为两个特征值 $1,-1$ 不同，一个算子与 $P$ 交换恰当它保持这两个部分，故中心化子的维数为
+$$
+\left(\frac{d(d+1)}2\right)^2+\left(\frac{d(d-1)}2\right)^2.
+$$
+由定理 18.2，这个中心化子就是 $\operatorname{GL}(V)$ 张量作用矩阵的线性包。每部分上的线性包是全矩阵代数，若有非零不变子空间，它必须对所有这样的矩阵不变，只能是整个部分。因此二者分别不可约。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**练习 18.5 解答。** 在张量基上，取对角位置 $(i_1,\ldots,i_r)$ 的系数为 $\prod_{j=1}^r g_{i_j,i_{\sigma^{-1}(j)}}$。取迹就是对所有 $i_j$ 求和。不同循环涉及互不交叠的指标，因此可分别求和；一个长度 $\ell$ 的循环给
+$$
+\sum_{i_1,\ldots,i_\ell}g_{i_1i_\ell}g_{i_2i_1}\cdots g_{i_\ell i_{\ell-1}}
+=\operatorname{tr}(g^\ell).
+$$
+对 $\sigma=(12)$ 是一条二循环和一个固定点，故所求迹为 $(2^2+3^2)(2+3)=65$。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1 解答。** 因 $\Lambda^3V=0$，(19.2) 的核是全部 $\Lambda^2V\otimes V=\det(V)\otimes V$。限制到 $\operatorname{SL}_2$ 后行列式线平凡，故 $M$ 的每一份成为自然二维模。标准排列模的维数为二，因此忘掉排列作用后
+$$
+V^{\otimes3}\simeq\operatorname{Sym}^3V\oplus V\oplus V
+$$
+作为 $\operatorname{SL}_2$-模。这两份在 $\mathfrak S_3$ 方向上共同组成标准模的乘积，并不在 $\operatorname{SL}_2$ 方向上粘成一个四维不可约模；选排列重数空间的一组基即可逐份读出它们。维数核对为 $4+2+2=8$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2 解答。** 不先选体积形式时，$\Lambda^2V\to V^\vee\otimes\det V$ 的自然映射把 $u\wedge v$ 送到 $w\mapsto u\wedge v\wedge w$；在一组基上其三个生成元给出对偶基乘体积元，故是同构。再张量 $V$ 得 $\operatorname{End}(V)\otimes\det V$。对秩一算子 $w\otimes\phi$，迹等于 $\phi(w)$，所以楔积正是此恒等式张上行列式线。限制到 $\operatorname{SL}_3$，体积线平凡，核是 $\mathfrak{sl}_3$；作为 $\operatorname{GL}_3$-模，核是共轭作用下的 $\mathfrak{sl}_3$ 张上 $\det V$，而非未扭曲的伴随作用。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3 解答。** $\operatorname{tr}g=6$，$\operatorname{tr}(g^3)=1+8+27=36$，所以 $\chi_m(g)=(216-36)/3=60$。外三次的迹是 $1\cdot2\cdot3=6$，全张量幂的迹是 $216$，故完全对称部分的迹是 $216-6-2\cdot60=90$。直接数三次单项式：三次都是同一变量的项给 $36$，次数型 $(2,1)$ 的各项给 $(1^2+2^2+3^2)(1+2+3)-36=48$，三个变量各一次给 $6$，总和为 $90$。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4 解答。** 记 $C=P_{(123)}$。对称和交替投影相加时，三个奇置换的系数相消，三个偶置换的系数都变成 $1/3$。故混合等型投影为
+$$
+I_W-\tfrac13(I_W+C+C^2)=\tfrac13(2I_W-C-C^2).
+$$
+用 $v=e_1\otimes e_1\otimes e_2$，$Cv=e_2\otimes e_1\otimes e_1$、$C^2v=e_1\otimes e_2\otimes e_1$。投影的值是 $\tfrac13(2v-Cv-C^2v)$，非零，并且把三个位置依次循环时这组系数之和为零。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5 解答。** 令 $a=(e_1\wedge e_2)\otimes e_3$、$b=(e_2\wedge e_3)\otimes e_1$、$c=(e_3\wedge e_1)\otimes e_2$。三个向量楔积后都是 $e_1\wedge e_2\wedge e_3$，因为三循环为偶置换。纯交替截面将该体积向量送到 $(a+b+c)/3$，所以 $a$ 的混合分量是
+$$
+a-\tfrac13(a+b+c)=\tfrac13(2a-b-c).
+$$
+三个向量属于不同的张量基位置（$c$ 只差一个外积基符号），因此这个线性组合非零。它的楔积为 $(2-1-1)/3$ 乘体积向量，恰为零。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解答。** 按中间那一列的幂次为 1、末列为常数展开，得
+$$
+\Delta(x)=x_1^2x_2+x_2^2x_3+x_3^2x_1-x_1^2x_3-x_2^2x_1-x_3^2x_2 .
+$$
+令 $x_j=e^{i\theta_j}$。将 $|\Delta|^2$ 展开时，每对不同单项式必在至少一个坐标上给出非零整数频率，其圆周平均为零；相同单项式的乘积贡献 1。留下六个对角项，范数平方就是 6。把各坐标设为 1 只是在重复特征值处取点值，$\Delta(1,1,1)=0$，不是在正则特征值点集上积分。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解答。** 把 $\lambda$ 换成 $\lambda+(q,\ldots,q)$，分子行列式第 $i$ 行每项都多出 $x_i^q$。逐行提出后除以不变的分母，得到新特征标 $(x_1\cdots x_d)^q s_\lambda(x)$。这是 $\det^q\otimes L_\lambda$ 的特征标；也可从一维扭转保持不可约、且最高权各坐标加 $q$ 直接辨认表示。展开维数积时分子只用到坐标差，故维数不变。对 $(3,3,3)$，扭转来自零分拆，特征标就是 $(x_1x_2x_3)^3$，仅一维。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解答。** 只有 $i=1$ 的因子不一定是 1，故
+$$
+\dim L_{(m,0,\ldots,0)}
+=\prod_{j=2}^d\frac{m+j-1}{j-1}
+=\frac{(m+d-1)!}{m!(d-1)!}.
+$$
+这个整数也数齐次 $m$ 次的对称单项式，把 $m$ 个重复指标的数量分给 $d$ 个基向量等价于取 $d$ 元非负整数解。$e_1^m$ 为最高向量，权 $(m,0,\ldots,0)$；完全可约时，至少一份不可约分量含这条最高权。它由刚才的维数已经占满整个空间，因此是全部。$m=0$ 或 $d=1$ 时也成立，空积按 1 计算。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解答。** 分子是 $x^{a+1}y^b-x^by^{a+1}$，分母是 $x-y$。令 $k=a-b$，先提出 $(xy)^b$，再用差幂的有限和，得
+$$
+s_{(a,b)}(x,y)
+=(xy)^b\frac{x^{k+1}-y^{k+1}}{x-y}
+=\sum_{j=0}^{k}x^{a-j}y^{b+j}.
+$$
+其 $k+1$ 个不同对角权为 $(a-j,b+j)$，各一次，维数 $k+1$。特别当 $a=b$ 时只剩行列式的 $b$ 次幂；当 $a>b$ 时，它也就是 $\det^b$ 扭转第 $a-b$ 对称幂。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解答。** 作用写为 $gB\operatorname{adj}(g)$，所以是多项式表示，并且原来的共轭式表明保持迹零条件。对角矩阵作用在 $E_{ij}$（$i\ne j$）上时，权单项式是 $(x_1\cdots x_d)x_i/x_j$；迹零的对角子空间权单项式是 $(x_1\cdots x_d)$。最大权由 $E_{1d}$ 给出，记为 $\lambda=(2,1,\ldots,1,0)$。严格上三角的每个 $E_{ij}$ 都与 $E_{1d}$ 交换，行列式一维因子的导数在这些矩阵单位上又为零，故这确是最高向量。
+
+式 (20.7) 中，两坐标都在中间的因子全为 1；第一坐标对中间、以及中间对最后的两批乘积，各为 $d-1$，例如前一批是 $\prod_{j=2}^{d-1} j/(j-1)$。首尾这对给出 $(d+1)/(d-1)$。所以 $\dim L_\lambda=d^2-1$，连 $d=2$ 的空积情形也涵盖。一个这样的不可约分量已占满迹零矩阵空间，因而限制不是仅仅含有它，而正是它。目标权 $(1,\ldots,1)$ 恰来自迹零对角子空间，重数 $d-1$。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解答。** 交错迫使 $\mu_1=3$，而 $\mu_2$ 可取 $1,2,3$。顶行总和为 7，故三条
+$$
+L_{(3,1)}\boxtimes\mathbb C_3,\qquad
+L_{(3,2)}\boxtimes\mathbb C_2,\qquad
+L_{(3,3)}\boxtimes\mathbb C_1
+$$
+的维数依次是 $3,2,1$，合计 6。直接计算原模，坐标对 $(1,2),(1,3),(2,3)$ 的维数因子依次为 $1,2,3$，乘积也为 6；次数没有取反，因为最右对角元在字符中是 $z$，不是其倒数。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解答。** 记第二行为 $\mu$，底行为 $(u)$。由顶行有 $2\le\mu_1\le3$、$0\le\mu_2\le2$。权 $(2,2,1)$ 迫使 $u=2$ 且 $|\mu|=4$，故只有 $\mu=(2,2)$ 或 $\mu=(3,1)$；两者均夹住 $u=2$。因此两条图样是 $(3,2,0)\succ(2,2)\succ(2)$ 和 $(3,2,0)\succ(3,1)\succ(2)$，重数 2。权 $(3,0,2)$ 迫使 $u=3$ 且 $|\mu|=3$，从和看可取 $(2,1)$ 或 $(3,0)$，但前者不夹住 3。唯一的图样是 $(3,2,0)\succ(3,0)\succ(3)$，重数 1。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解答。** 若上行相邻两项全相等为 $m$，交错把下行每一项夹为 $m$，所以每行都唯一；长 $k$ 的行总和为 $km$。权因此为 $(m,\ldots,m)$。总维数一，且特征标在对角矩阵上为 $(x_1\cdots x_d)^m$；这是行列式的 $m$ 次幂。也可以直接按每一行提出 $x_i^m$，从行列式商验证。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解答。** 除 $\mu_r$ 可取 $0$ 或 $1$ 外，每个夹逼区间端点相同。选择 1 得下行 $r$ 个 1，末次数为 0；选择 0 得下行 $r-1$ 个 1，末次数为 1。写 $U=\mathbb C^{d-1}$，以 $e_d$ 张成最后坐标。外积基或不含 $e_d$，或恰含一次，所以
+$$
+\bigwedge\nolimits^r(U\oplus\mathbb Ce_d)
+=\bigwedge\nolimits^r U
+\ \oplus\ (\bigwedge\nolimits^{r-1}U)\wedge e_d .
+$$
+第一项末坐标作用平凡；第二项因 $e_d$ 得一次幂。第五章的外幂最高权正好给出这两个标签，满外幂或零次外幂都按各自的一维表示处理。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解答。** 两个候选都令末权为 0，故第三行总和为 6。第三行逐坐标至多 $(4,1,1)$，而上界之和正好是 6，只能取到这一行。再看 $(3,3,0,0)$，第三坐标也为零，要求第二行总和仍是 6；但第二行至多 $(4,1)$，总和至多 5，矛盾。对 $(3,2,1,0)$，第二行和应为 5，因而正好取 $(4,1)$，它与 $(4,1,1)$ 交错。底行取 $(3)$，在 1 与 4 之间，完全可行。整条链被唯一锁定，故第二个候选的重数是一。
+
+</div>
+
+## 第二十二章
+
+[返回章末习题](22_symplectic_contraction_and_lefschetz_strings.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** $\mathsf C e_1=0$，而 $Le_1=\Omega_2\wedge e_1$，删除第二对便是 $e_1$，因此 $[\mathsf C,L]e_1=e_1$。另一方面 $L\Omega_1=\Omega_1\wedge\Omega_2$，删除任一对得到另一对，所以 $\mathsf C L\Omega_1=\Omega_1+\Omega_2$；$\mathsf C\Omega_1=1$ 又给 $L\mathsf C\Omega_1=\Omega_1+\Omega_2$，故第二个交换子是零，分别对应 $2-1$ 和 $2-2$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 不同 $\Omega_i$ 交换，同一对平方为零，故 $\Omega^2=2(\Omega_1\Omega_2+\Omega_1\Omega_3+\Omega_2\Omega_3)$，$\Omega^3=6\Omega_1\Omega_2\Omega_3$，省略楔号。每个 $\Omega_i\Omega_j$ 被缩成 $\Omega_i+\Omega_j$，故 $\mathsf C\Omega^2=4\Omega$；三对乘积被缩成三项二对乘积，故 $\mathsf C\Omega^3=3\Omega^2$。对 $p=0,r=3$，式（22.5）给出的系数分别为 $2(3-0-2+1)=4$ 与 $3(3-0-3+1)=3$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 此时 $\bigwedge^4V=LP^2\oplus L^2P^0$，两项维数分别为 $\binom 62-1=14$ 和 $1$，相加为 $\binom 64=15$。因 $\mathsf C v=\Omega_1+\Omega_2$，取 $w=\Omega_1+\Omega_2-\tfrac23\Omega$，则 $\mathsf Cw=2-\tfrac23\cdot3=0$。由式（22.5），$\mathsf C Lw=w$，而 $\mathsf C\Omega^2=4\Omega$，故令 $c=1/6$ 就有 $\mathsf C(Lw+c\Omega^2)=\Omega_1+\Omega_2$。$\mathsf C$ 在次数 $4>r$ 单射，故 $v=Lw+\tfrac16\Omega^2$，并非只有缩并结果相同。也可直接展开：$Lw$ 的三对系数是 $\tfrac23,-\tfrac13,-\tfrac13$（排列为 $12,13,23$），加上 $\tfrac16\Omega^2$ 恰好得到 $1,0,0$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 从 $1$ 出发，非零串为 $1,\Omega,\Omega^2,\Omega^3$，次数依次为 $0,2,4,6$，末项为 $6\Omega_1\Omega_2\Omega_3$。从 $e_1$ 出发，非零串为 $e_1,(\Omega_2+\Omega_3)\wedge e_1,2\Omega_2\wedge\Omega_3\wedge e_1$，次数为 $1,3,5$，末项后任加一对都重复。因为末项是系数为 $2$ 的一个单位外积（至多差符号），$\|L^2e_1\|^2=4$。也能从式（22.5）的范数递推得到系数 $2$ 和 $2$，乘上初始范数平方 $1$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 展开 $\Omega^r$ 时只要同一对用两次就有重复向量而归零。非零项必须每对恰好用一次，因每项次数为二，重新排序这些对不改符号，所以共有 $r!$ 份同一个 $\Omega_1\wedge\cdots\wedge\Omega_r$。辛变换固定 $\Omega$，也固定其非零最高外幂 $\Omega^r$；而任意线性变换在最高外幂的作用标量就是行列式，故辛变换的行列式为 $1$。
+
+</div>
+
+## 第二十三章
+
+[返回章末习题](23_type_c_fundamental_representations_and_weight_counts.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 外幂作用逐项施加，
+$$
+ E_{12}(f_1\wedge e_2)
+ =-f_2\wedge e_2+f_1\wedge e_1=\Omega_2-\Omega_1.
+$$
+又有 $S_{12}\Omega_1=e_1\wedge e_2$、$S_{12}\Omega_2=e_2\wedge e_1=-e_1\wedge e_2$，所以 $S_{12}(\Omega_1-\Omega_2)=2e_1\wedge e_2\ne0$。$\mathsf C(\Omega_1-\Omega_2)=1-1=0$ 给原始性，但被一个正根送到非零向量，不是最高。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 四个非零权向量为 $e_1\wedge e_2,e_1\wedge f_2,f_1\wedge e_2,f_1\wedge f_2$；各没有完整坐标对，缩并为零。权零的 $\Omega_1-\Omega_2$ 也缩并为零，且与上述四个向量独立。$\binom42-\binom40=5$，故已取到一基。特征标为 $(x_1+x_1^{-1})(x_2+x_2^{-1})+1$。其中 $x_1x_2$ 只来自 $e_1\wedge e_2$，故最高权重数为一。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 三个单取时，每个坐标都贡献 $\pm1$，共有八个权 $\pm\epsilon_1\pm\epsilon_2\pm\epsilon_3$，每个权有一个基项；没有配对，各在 $\ker\mathsf C$。一个单取时，先选第 $i$ 对中的 $v_i=e_i$ 或 $f_i$，权相应为 $\pm\epsilon_i$。余下两对记作 $j,\ell$，这一个权在三次外幂里由 $v_i\wedge\Omega_j,v_i\wedge\Omega_\ell$ 张成。缩并把两项都送到 $v_i$，故核为一维并由 $v_i\wedge(\Omega_j-\Omega_\ell)$ 张成。尤其 $f_1\wedge(\Omega_2-\Omega_3)$ 是所求向量。六个单取权各贡献一维，合计 $8+6=14$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** $\ker E=\mathbb C v_1$，它是唯一被 $E$ 消去的权线。与此同时这条线本身对 $E,H$ 都稳定，是一个非零真子模，所以整体可约。事实上与它互补的 $H$ 权线只能是 $\mathbb C v_2$，而这条线在 $E$ 下不稳定。定理 23.2 还用到了子模的 Hermitian 正交补仍是子模，来自对称的伴随根矩阵也属于辛李代数。一旦真子模能拆出稳定补，两边应各有一条最高线，唯一性才推出不可约。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 总维数为 $\binom84-\binom82=70-28=42$。权零要求每个坐标要么取成对，要么不取。四次外幂里因此有 $\binom42=6$ 个权零外积；低两次的权零由四个 $\Omega_i$ 张成，等变单射 $L$ 恰好去掉四维，故原始权零维数为二。取
+$$
+ (\Omega_1-\Omega_2)\wedge(\Omega_3-\Omega_4),
+ \qquad
+ (\Omega_1-\Omega_3)\wedge(\Omega_2-\Omega_4).
+$$
+对每个 $\Omega_i\wedge\Omega_j$，$\mathsf C$ 给 $\Omega_i+\Omega_j$，将两式展开可见每个线性项都抵消。第一式的 $13$ 系数是 1，第二式的 $13$ 系数是 0 而 $12$ 系数是 1；两式独立。由于维数为二，它们构成基。
+
+</div>
+
+## 第二十四章
+
+[返回章末习题](24_clifford_operators_and_even_half_spin_weights.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 先左楔乘 $u_1$ 后缩并 $\xi_2$，被删项在第二位，结果为 $-u_1\wedge u_3$。先缩并再楔乘，删除位置是第一位，结果为 $u_1\wedge u_3$，故相消。对 $u_1\wedge u_2\wedge u_3$，缩并 $\xi_2$ 给 $-u_1\wedge u_3$；左楔乘 $u_2$ 后重排，额外得一个负号，故复合恢复原向量。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 设 $T=T_{u_1,u_2}$，则 $T\xi_2=u_1,\ T\xi_1=-u_2$，所以括号为 $T_{u_1,\xi_1}+T_{\xi_2,-u_2}=H_1+H_2$。在外积上令 $A=\varepsilon(u_1)\varepsilon(u_2)$，$B=\iota(\xi_2)\iota(\xi_1)$。$A$ 将 $1$ 送到 $u_1\wedge u_2$，在其余三个基向量上为零；$B$ 将 $u_1\wedge u_2$ 送到 $1$，在其余基向量上为零。故 $[A,B]=AB-BA$ 在 $1$ 上特征值为 $-1$，在 $u_1,u_2$ 上为零，在 $u_1\wedge u_2$ 上为 $1$；与 (24.4) 中两项占用数减一相同。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 下面的符号均代表相应符号的 $\tfrac12$。偶次权为 $(---),(++-),(+-+),(-++)$；奇次权为 $(+--),(-+-),(--+),(+++)$，分别由大小为偶数和奇数的指标集产生。正根约定下，$u_1\wedge u_2$ 的 $(++-)$ 是偶次的最高权，$u_1\wedge u_2\wedge u_3$ 的 $(+++)$ 是奇次的最高权；两个外积均被所有提升算子消去。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 若 $A u_j=\sum_i a_{ij}u_i$，则 $\widetilde A=\sum_{i,j}a_{ij}T_{u_i,\xi_j}$：在 $U$ 上读出 $A$，在对偶上读出负转置。$\sum_{i,j}a_{ij}\varepsilon(u_i)\iota(\xi_j)$ 在每一个被删位置把相应基向量改成其 $A$ 像；把新因子从最左侧搬回该位置，搬动符号与缩并符号相消。这正是逐槽施加 $A$ 的外代数推导作用。式 (24.2) 的标量修正合起来为 $-\tfrac12\sum_i a_{ii}$。若 $A=I_U$，推导作用在第 $j$ 次外幂为 $jI$，故所求特征值为 $j-n/2$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 一个指标未占用贡献 $x_i^{-1/2}$，占用贡献 $x_i^{1/2}$。不分奇偶把指标选项相乘，得 $\chi_{\rm even}+\chi_{\rm odd}=\prod_i(x_i^{-1/2}+x_i^{1/2})$。若占用选项额外取负号，展开式里基向量的符号是 $(-1)^{|J|}$，故 $\chi_{\rm even}-\chi_{\rm odd}=\prod_i(x_i^{-1/2}-x_i^{1/2})$。令各 $x_i^{1/2}=1$，和变成 $2^n$、差变成零，得两个维数都是 $2^{n-1}$。
+
+</div>
+
+## 第二十五章
+
+[返回章末习题](25_odd_spinors_and_exterior_endomorphism_decomposition.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** $\rho(T_{u_1,z})=\varepsilon(u_1)P$ 将 $1$ 送到 $u_1$、将 $u_1$ 送到零，矩阵为 $\left(\begin{smallmatrix}0&0\\1&0\end{smallmatrix}\right)$。$\rho(T_{z,\xi_1})=P\iota(\xi_1)$ 将 $u_1$ 送到 $1$、将 $1$ 送到零，矩阵为 $\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$。先矩阵乘法再相减，得对角 $(-1,1)$，即 $2\rho(H_1)$。在 $W$ 上，$T_{u_1,z}z=2u_1$、$T_{u_1,z}\xi_1=-z$；代入括号公式得同一李代数关系。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 三份子空间分别是 $\mathbb C I_S$、$\gamma(W)$、$\operatorname{span}\{[\gamma(v),\gamma(w)]:v,w\in W\}$。按定理 25.3，从 $\Lambda^0 W,\Lambda^1 W,\Lambda^2 W$ 到它们的映射都是单射，且三份为直和，维数依次为 $1,5,10$。最后一个空间是 $\rho(\mathfrak{so}(W,b))$，因为自旋作用就是二次反对称化，且 $T_{v,w}$ 张成正交李代数。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 取 $\varepsilon(u_2)\iota(\xi_2)\iota(\xi_1)N_1N_2$，从右向左施加。$N_1N_2$ 使得只有 $u_1\wedge u_2$ 被保留；对它先缩并 $\xi_1$ 得 $u_2$，再缩并 $\xi_2$ 得 $1$，最后左楔乘 $u_2$ 得题设向量，且没有额外符号。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 取 $z\otimes P\gamma(u_1)1-u_1\otimes1=-z\otimes u_1-u_1\otimes1$。由 $\gamma(z)=P$ 和 $P^2=I_S$，它经 $m$ 的两个分量相消。它非零，因为 $z,u_1$ 线性独立而系数向量均非零。由于 $d=5$、$\dim S=4$ 且 $m$ 满，核的维数为 $5\cdot4-4=16$。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 把第二份乘积逆过来与第一份相邻配对，需要 $d(d-1)/2$ 次不同因子的交换。每一对归成 $\gamma(w_i)^2=I_S/2$，故
+$$
+\Omega^2=(-1)^{d(d-1)/2}\,2^{-d} I_S .
+$$
+因此 $\Omega$ 可逆。它与所有 $\gamma(w_i)$ 交换且它们生成 $\operatorname{End}(S)$，所以只能是某个非零标量乘恒等；标量性来自交换关系，不是从平方等式额外选一个根。对给定有序基，乘积本身已规定具体的标量。
+
+</div>

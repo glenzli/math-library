@@ -753,3 +753,166 @@ $$
 两系数对 $t\ge0$ 非负且和为一，故正性、保迹性成立。设 $z=(|01\rangle-|10\rangle)/\sqrt2$，它在 $\Omega$ 的正交补且因子交换矩阵 $F$ 在其上为 $-1$。Choi 二次型为 $-\tfrac12(1-e^{-2t})<0$，因此并不完全正。直接检验生成元时，$C_{\mathcal L}=F-|\Omega\rangle\langle\Omega|$，故 $z^\dagger Q C_{\mathcal L}Q z=-1$，违反必要的压缩正性条件。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 题解。** $I/2$ 不变。它满秩，所以由 (10.3)，与具有两个不同对角元的 $J$ 交换的矩阵都必须对角；对角矩阵又自动与 $H,J,J^\dagger$ 都交换。因此固定空间是全部对角矩阵，不止标量。$\operatorname{diag}(1,0)$ 与 $\operatorname{diag}(0,1)$ 分别代入 (9.1) 都不变，是不同的终态候选，不能由命题 10.3 得统一终态。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 题解。** 同样有满秩不变态 $I/3$。和 $J$ 交换等价于保持其特征值一的二维子空间和特征值零的一维子空间。因 $H=0,J^\dagger=J$，固定代数就是 $\operatorname{diag}(A,c)$，其中 $A\in M_2(\mathbb C),\ c\in\mathbb C$，复维数五。比如 $E_{12}$ 仍固定，故结合其自伴实部和虚部可以保留第一级与第二级之间的相干读数。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 题解。** $\mathcal G(E_{12})=i[H,E_{12}]=-iE_{12}$，所以 $T_t(E_{12})=e^{-it}E_{12}$ 不收敛。其 $[0,T]$ 平均为 $(1-e^{-iT})E_{12}/(iT)$，趋零。$I/2$ 满秩且不变，但固定空间还含非标量的两个能级投影；持久旋转并没有违背标量固定空间下的定理。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 题解。** $I/2$ 与 $H$ 交换，且 $J$ 自伴，使原耗散作用于 $I/2$ 为零。与 $Z$ 交换的矩阵只能是 $\operatorname{diag}(a,b)$；与交换两个坐标的 $H$ 再交换，要求 $a=b$。所以固定空间只有标量，由命题 10.3 得收敛到 $I/2$。删 $H$ 后停在对角矩阵这一层，两个占据得以保留，标量条件不再成立。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 题解。** 对 $Y=\operatorname{diag}(a,b,c)$，由 (10.1) 得 $\mathcal G(Y)=\operatorname{diag}(0,0,a+b-2c)$。因此 $X=\operatorname{diag}(1,-1,0)$ 固定，但 $X^2=\operatorname{diag}(1,1,0)$ 的第三分量导数是二。态的第三层占据由 (9.1) 满足 $\dot\rho_{33}=-2\rho_{33}$，所以任何不变态都须 $\rho_{33}=0$，不能满秩。定理所需的满秩假设恰在此处不成立。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** 平衡方程 $p_1=3p_2$ 与归一化给 $\pi=(3/4,1/4)$。用 $p_2=1-p_1$ 得 $\dot p_1=3-4p_1$，故占据偏差乘 $e^{-4t}$。两个总流出率为一和三，(11.2) 的相干模乘 $e^{-2t}$。速率四和二不同。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** 起始对角元均为 $1/3$，已经是平衡值。起始非对角元也均为 $1/3$，而各 $d_i=2$、$H=0$，所以所有非对角元为 $e^{-2t}/3$。选 $E_{12}+E_{21}$ 测得期望 $2e^{-2t}/3$ 逐渐消失，但每个能级投影的期望一直是 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** 用边权分别除以出发点的 $\pi_i$ 得 $k_{12}=k_{32}=1$、$k_{21}=k_{23}=1/2$，故每级 $d_i=1$。比例坐标中的 $L$ 为
+$$
+\begin{pmatrix}
+-1&1&0\\ 1/2&-1&1/2\\ 0&1&-1
+\end{pmatrix}.
+$$
+常数向量的特征值为零，$(1,0,-1)^{\mathsf T}$ 给 $-1$，$(1,-1,1)^{\mathsf T}$ 给 $-2$，三者独立，故占据谱间隙为一。所有相干的模速率为 $(1+1)/2=1$，包含没有直接相邻跳跃的第一级和第三级。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 原来三种相干速率都为一。$a=(0,1,2)$ 使 $12$ 和 $23$ 的附加率为 $1/2$，$13$ 的附加率为二；所以现在为 $3/2,3/2,3$。对角方程完全不变，占据谱间隙仍为一，没有哪种占据速度改变。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 附加对角项对任意对角元的导数为零，且对角方程只依赖对角元本身，所以相同初态给相同的占据历史。取 $|\psi\rangle=(|1\rangle+|2\rangle)/\sqrt2$，测 $E_{12}+E_{21}$，无附加噪声的模型期望为 $e^{-t}$。有附加噪声时，差值 $a_1-a_2=2$，额外速率二，所以期望为 $e^{-3t}$。两条曲线在 $t>0$ 不同，证明占据观测不足以识别这两个模型。
+
+</div>
+
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 记 $y(t)=N_t\xi$。矩阵指数在有限时间可逆，所以 $y(t)\ne0$。用 $K+K^\dagger=-\sum_jJ_j^\dagger J_j$ 算得
+$$
+\frac{d}{dt}\log\|y(t)\|=\frac{\langle y,(K+K^\dagger)y\rangle}{2\|y\|^2}
+=-\tfrac12\sum_j\|J_j\psi\|^2.
+$$
+对 $\psi=y/\|y\|$ 求导即得 $\dot\psi=K\psi+\tfrac12\sum_j\|J_j\psi\|^2\psi$。从单位向量出发，解保持单位范数：把右边代入范数平方的导数，在单位球面上两个项恰好相消；上面的归一化表示已经给出球面上的全程解。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 此时 $N_t=\operatorname{diag}(1,e^{-\gamma t/2})$。令 $S=\rho_{00}+e^{-\gamma t}\rho_{11}$；无事件的概率就是 $S$，条件状态为
+$$
+S^{-1}\begin{pmatrix}
+\rho_{00}&e^{-\gamma t/2}\rho_{01}\\
+e^{-\gamma t/2}\rho_{10}&e^{-\gamma t}\rho_{11}
+\end{pmatrix}.
+$$
+从这个演化取一次事件的迹，时间 $\tau$ 的密度是 $\gamma e^{-\gamma\tau}\rho_{11}$。事件后只余基态，而 $J|0\rangle=0$，其后再无事件。故恰一次的概率为 $(1-e^{-\gamma t})\rho_{11}$，若它非零，条件末态为 $|0\rangle\langle0|$。这些概率不依赖非对角元；无事件的条件矩阵仍可能含有相干。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** $N_t=e^{-\gamma t/2}e^{-itH}$，由交换性，任意有序的 $m$ 个时刻对应同一记录算子 $e^{-\gamma t/2}\gamma^{m/2}e^{-itH}U^m$。所以记录密度是常数 $e^{-\gamma t}\gamma^m$，乘单纯形体积得 $e^{-\gamma t}(\gamma t)^m/m!$。只在所条件化的事件概率非零时谈条件律。若 $t>0$ 且这个概率非零，$m\ge1$ 的条件时间密度是 $m!/t^m$；$m=0$ 时是空记录。条件末态为 $e^{-itH}U^m\rho_0(U^\dagger)^m e^{itH}$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 因 $\sum_jJ_j^\dagger J_j=\gamma I$，两套标签的 $N_t=e^{-\gamma t/2}I$。原本 $J_1|0\rangle=0$、$\|J_2|0\rangle\|^2=\gamma$，首次标签密度分别为 $0,\gamma e^{-\gamma t}$。换基后两向量的范数平方都是 $\gamma/2$，所以两密度都是 $\tfrac\gamma2 e^{-\gamma t}$。取标签和，两套首次时间密度都是 $\gamma e^{-\gamma t}$；$\gamma>0$ 时均无永不发生的概率质量。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 若 $m=0$，结论就是 $1\le1$。若 $m\ge1$，固定最早的时刻 $0<t_1<\cdots<t_m<t$ 与标签，写 $A=J_{j_m}N_{t_m-t_{m-1}}\cdots J_{j_1}N_{t_1}$。对 $t_m$ 后所有可能记录积分并取迹，所得是 $\operatorname{tr}(\Phi_{t-t_m}(A\rho_0A^\dagger))=\operatorname{tr}(A\rho_0A^\dagger)$。这里用的是保迹性，不要求前缀本身已经归一化。无事件传播为收缩，故末迹不超过 $\|A\|^2\le\prod_\ell\|J_{j_\ell}\|^2$。标签求和得 $\Lambda^m$，时间积分体积为 $t^m/m!$。每个至少发生 $m$ 次的记录恰对应一个这样的前缀，积分即为所求概率。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 令 $X(t)=e^{t\mathcal L_s}\rho_0$。交换子迹为零，而 $J^\dagger J=\gamma I$，故 $\operatorname{tr}(\mathcal AX)=-\gamma\operatorname{tr}X$；由酉性 $\operatorname{tr}(\mathcal JX)=\gamma\operatorname{tr}X$。于是
+$$
+\partial_t M_t(s)=\gamma(e^s-1)M_t(s),\qquad M_0(s)=1.
+$$
+解为 $\exp(\gamma t(e^s-1))$，是 Poisson 矩生成函数；其对数的一、二阶 $s$ 导数在零点都等于 $\gamma t$。证明没有使用 $UH=HU$；该交换性只令第十二章的条件末态计算简化。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 记 $r=\alpha+\beta$。平衡占据为 $(\alpha/r,\beta/r)$，单向计数给 $b_2=b=\alpha\beta/r$。一次计入的向下事件留下总迹为 $b$ 的基态，经过时间 $u$，激发占据为 $b\,(\beta/r)(1-e^{-ru})$；再乘向下速率，得 $c(u)=b^2(1-e^{-ru})$。代入（13.3）得到方差率
+$$
+b-\frac{2b^2}{r}=\frac{\alpha\beta(\alpha^2+\beta^2)}{r^3}.
+$$
+因两速率皆正，它严格介于零和均值率 $b$ 之间。每次计入的事件把系统留在暂不能立即再次计数的状态，对应这里的负关联。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 写非归一化的带参数占据为 $p_0(t),p_1(t)$，则 $p_1'=-\gamma p_1$，$p_0'=e^s\gamma p_1$，初值 $(0,1)$。先得到 $p_1=e^{-\gamma t}$，积分得 $p_0=e^s(1-e^{-\gamma t})$。矩生成函数
+$$
+M_t(s)=e^{-\gamma t}+e^s(1-e^{-\gamma t})
+$$
+对应成功参数 $1-e^{-\gamma t}$ 的 Bernoulli 分布，只有零与一次。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 额外增益为 $\kappa X$，相应反交换子损失为 $-\kappa X$，故 $\mathcal L$ 不变。但新带参数生成元是 $\mathcal L_s+\kappa(e^s-1)\operatorname{id}$；标量乘恒等超算子与 $\mathcal L_s$ 交换。取指数和迹便得
+$$
+M_t^{\mathrm{new}}(s)=M_t^{\mathrm{old}}(s)\exp\bigl(\kappa t(e^s-1)\bigr).
+$$
+计数的边缘分布因此是原分布与独立 Poisson$(\kappa t)$ 的卷积。新计数均值比旧均值大 $\kappa t$；对 $t>0$ 两者不能共用同一个均值。这个例子并不把额外标签定义成仅由无条件演化决定的观测。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 对任意 $X$，迹的循环性给 $\operatorname{tr}(\mathcal B_1 X)=\operatorname{tr}(RX)$，故 $c(u)=\operatorname{tr}(R\,\Phi_u(\mathcal B_1\rho_*))$。向下单计数时 $R=\alpha|1\rangle\langle1|$，而 $\mathcal B_1\rho_*=(\alpha\beta/r)|0\rangle\langle0|$。两投影正交，得 $c(0)=0$；另一方面 $\operatorname{tr}(\rho_*R^2)=\alpha^2\beta/r>0$。$R$ 读出瞬时速率，$\mathcal B_1$ 还将状态更新为事件后的状态；把后者换成 $R$ 的算符乘法就丢掉了更新。
+
+</div>

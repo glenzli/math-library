@@ -16,6 +16,14 @@
 8. [调一个音是在调一张音程网](08_interval_graphs_and_weighted_tuning.md)
 9. [同样多的音程，为什么不是同一个和弦](09_pitch_class_intervals_and_autocorrelation.md)
 10. [沿音级圆移动声部：前缀和的中位数](10_cyclic_voice_leading_and_prefix_medians.md)
+11. [把八度切成几格，怎样给纯五度找最接近的一格](11_equal_octave_divisions_and_farey_fifths.md)
+12. [音差被抹掉以后，五度与大三度怎样分担误差](12_syntonic_comma_and_weighted_meantone.md)
+13. [同一句旋律弹得快慢不同，怎样把时间重新对齐](13_dynamic_time_warping_for_performances.md)
+14. [漏音和装饰音，为什么不能都交给时间拉伸](14_sparse_score_alignment_with_affine_gaps.md)
+15. [短时 Fourier 分帧与重叠相加重建](15_short_time_fourier_windows_and_overlap_synthesis.md)
+16. [从相邻帧的相位差估计局部音高](16_phase_differences_and_local_pitch_frequency.md)
+17. [基频谱线缺了，自相关还能认出多长的周期](17_missing_fundamental_and_autocorrelation_period.md)
+18. [倒谱怎样把重复间隔同平滑包络分开](18_real_cepstrum_and_harmonic_envelopes.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -26,3 +34,5 @@
 前六章从音律、拍和频谱走到房间模态与节奏。第七章在简支刚弦模型中比较非谐分音和不同八度匹配；第八章把多个相互牵制的目标音程放入一张加权图，分辨精确相容与最小二乘折衷。
 
 第九章用循环自相关说明音程向量保留及丢失的信息；第十章将音级配对变成圆边上的净流，从中位数读出最小代价。
+
+第十三章把同一旋律的两次录音按时间重排；第十四章区别重复配帧与真实漏音、加音，并把演奏速度限制放进对齐。

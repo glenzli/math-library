@@ -814,3 +814,518 @@ $$
 固定的 $f(t)=(1-zt)^{-a}$ 在 $[0,1]$ 上连续有界。在 $1-\delta\le t\le1$ 上它与 $f(1)$ 相差至多其连续模量，在其余部分的平均误差不超过 $2\|f\|_\infty\eta/((b+\eta)\delta)$。先令 $\eta\downarrow0$ 再令 $\delta\downarrow0$，即得积分极限 $f(1)=(1-z)^{-a}$。当 $c=b>0$，圆盘内级数中的 $(b)_n/(c)_n$ 可直接消掉，余下的二项级数在 $-1<z<1$ 正是同一个函数。
 
 </div>
+
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+在 (12.3) 中保留两项，得
+$$
+P_1^{(\alpha,\beta)}(x)
+=\tfrac12\bigl[(1+\alpha)(x+1)+(1+\beta)(x-1)\bigr]
+=\tfrac12\bigl[(\alpha-\beta)+(\alpha+\beta+2)x\bigr].
+$$
+因 $\alpha+\beta+2>0$，它只有一个零点 $(\beta-\alpha)/(\alpha+\beta+2)$。对常数 $1$ 的正交性说明 $\int wP_1=0$；将上面的表达式代入，除以 $\int w>0$，可得 $\int xw/\int w$ 就是该零点。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+在 (12.1) 中先把求导变量写作 $y$，再令 $y=-x$。分母 $w(-x)$ 交换 $\alpha,\beta$；$w_n(-x)=(1-x)^{n+\beta}(1+x)^{n+\alpha}$ 也交换两者。因 $\left.\mathrm d^n/\mathrm dy^n\right|_{y=-x}$ 作用在 $w_n$ 上相当于对 $w_n(-x)$ 作 $(-1)^n\mathrm d^n/\mathrm dx^n$，得到
+$$
+P_n^{(\alpha,\beta)}(-x)=(-1)^nP_n^{(\beta,\alpha)}(x).
+$$
+$\alpha=\beta$ 时，偶数 $n$ 给偶多项式，奇数 $n$ 给奇多项式。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+(12.3) 的三项为
+$$
+P_2(x)=\tfrac14\bigl[3(x+1)^2+6(x-1)(x+1)+(x-1)^2\bigr]
+      =\tfrac12(5x^2+2x-1).
+$$
+由 (12.4)，$h_2=2^2\binom 52 B(4,3)=4\cdot10/60=2/3$。不借正交性而直接展开，有
+$$
+(1-x)P_2(x)=\tfrac12(-5x^3+3x^2+3x-1),
+$$
+其中奇次项积分为零，偶次项给 $\frac12(3\cdot 2/3-2)=0$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+比较有限级数的系数有
+$$
+\frac{\mathrm d}{\mathrm dz} {}_2F_1(a,b;c;z)
+=\frac{ab}{c}{}_2F_1(a+1,b+1;c+1;z)
+$$
+（这里 $a=-n$，且分母参数均为正）。在 (12.6) 中用 $\mathrm dz/\mathrm dx=-1/2$，可得
+$$
+\frac{\mathrm d}{\mathrm dx}P_n^{(\alpha,\beta)}
+=\binom{n+\alpha}{n}
+  \frac{n(n+\alpha+\beta+1)}{2(\alpha+1)}
+  {}_2F_1(1-n,n+\alpha+\beta+2;\alpha+2;z).
+$$
+右端的有限级数正是 $P_{n-1}^{(\alpha+1,\beta+1)}$ 所用的级数，其端点因子为 $\binom{n+\alpha}{n-1}$。代入
+$\binom{n+\alpha}{n}/\binom{n+\alpha}{n-1}=(\alpha+1)/n$，即得题设公式。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+$P_0=1$，(12.4) 直接给 $h_0=B(1/2,1/2)$。另一方面，$x=\cos\theta$ 把积分变成
+$$
+\int_{-1}^1\frac{\mathrm dx}{\sqrt{1-x^2}}
+=\int_0^\pi\mathrm d\theta=\pi .
+$$
+若把下降积改写为 Gamma 比值并化简，常见分母含 $(2n+\alpha+\beta+1)\Gamma(n+\alpha+\beta+1)$。此处它形式上是 $0\cdot\Gamma(0)$，并非一个可代数值；直接代入失去意义。先约成 $\Gamma(n+\alpha+\beta+2)$ 才找回这个值；Beta 与有限下降积的式 (12.4) 在这里可直接使用。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+均匀权下 $p_2=x^2-1/3$，因为它与 $1,x$ 的两个内积均为零。节点为 $\pm1/\sqrt3$，因精确积分 $x$，两权相同；再积分 $1$，得两权均为 $1$。取 $f=x^4$，实际误差为 $2/5-2/9=8/45$。由于 $f^{(4)}=4!$，(13.2) 给
+$$
+\int_{-1}^1(x^2-1/3)^2\,\mathrm dx=2/5-4/9+2/9=8/45 .
+$$
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+$\ell_i$ 次数小于 $n$，故可写 $\ell_i=\sum_{j=0}^{n-1}c_jP_j$。正交性给
+$$
+c_jh_j=\int w\ell_iP_j=W_iP_j(x_i),
+$$
+其中第二步用 $\ell_iP_j$ 次数至多 $2n-2$ 和 $\ell_i(x_k)=0$（$k\ne i$）。在 $x_i$ 处代入 $\ell_i(x_i)=1$ 得 $1=W_i\sum_{j<n}P_j(x_i)^2/h_j$。因 $W_i>0$，可除以它。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+节点是 $P_1$ 的零点 $(\beta-\alpha)/(\alpha+\beta+2)$，权等于 $\int w=2^{\alpha+\beta+1}B(\alpha+1,\beta+1)$（在积分中令 $x=1-2t$）。当 $\alpha=1,\beta=0$，节点为 $-1/3$，权为 $2$，所以公式对 $1,x$ 分别给 $2,-2/3$。直接比较，
+$$
+\int_{-1}^1(1-x)\,\mathrm dx=2,\qquad
+\int_{-1}^1x(1-x)\,\mathrm dx=-2/3,
+$$
+与公式一致。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+由 Rodrigues 式（或 (12.3) 展开）得 $P_3=(5x^3-3x)/2$，节点为 $0,\pm\sqrt{3/5}$。权和节点反射后仍是同一个 Gauss 公式（定理 13.2 的唯一性），故两侧权相同，记为 $W$，中心权记为 $W_0$。对 $x^2$ 精确给 $2W(3/5)=2/3$，故 $W=5/9$；对 $1$ 精确给 $W_0=2-2W=8/9$。对 $x^4$，求积给 $2(5/9)(3/5)^2=2/5$，正是积分。任意奇次幂的积分为零；节点的两侧值相反且权相同，中心为零，故求积也为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+由于 $p_n$ 首一，$R=x^{2n}-p_n^2$ 的次数至多 $2n-1$，故它被公式精确积分；也因 $p_n(x_i)=0$，$p_n^2$ 的求积和为零。因此 $x^{2n}$ 的误差等于 $p_n^2$ 的误差，即 $\int p_n^2w$。若首项为 $ax^{2n}$，其与 $ax^{2n}$ 的差是低次多项式，故误差乘以 $a$；当 $a<0$ 时误差相应变号。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解 14.1。** 确定内点时用新权 $(1-x^2)(1+x)$。它的零阶矩是 $4/3$；一阶矩等于 $\int_{-1}^1 (x^2-x^4)\,\mathrm dx=4/15$，故内点为 $1/5$。设左、中、右权分别为 $u,v,z$。按实际权 $w=1+x$，前三个矩依次为 $2,2/3,2/3$，所以
+$$
+u+v+z=2,\qquad -u+\tfrac15v+z=\tfrac23,\qquad u+\tfrac1{25}v+z=\tfrac23.
+$$
+第一式减第三式得 $v=25/18$，由第二式得 $z-u=7/18$，故 $u=1/9,\ z=1/2$。三次项给 $Q(x^3)=7/18+(25/18)\cdot1/125=2/5=I(x^3)$。四次项则给 $Q(x^4)=11/18+(25/18)\cdot1/625=46/75$，而 $I(x^4)=2/5$，故误差是 $-16/75$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解 14.2。** 用新权 $(1+x)(1-x)=1-x^2$ 选点，均值坐标是 $0$，故节点为 $-1,0$。实际权 $w=1-x$ 的零阶和一阶矩为 $2,-2/3$，所以两个权分别为 $2/3,4/3$。容易核对 $Q(x^2)=2/3=I(x^2)$。现在 $Q(x^3)=-2/3$，而 $I(x^3)=-2/5$，故 $I(x^3)-Q(x^3)=4/15$。用 (14.2) 核对：$M=3$，左端的 $\varepsilon_B=1$，$f^{(3)}/3!=1$ 且 $p_1=x$，于是误差为 $\int_{-1}^1 (1-x^2)x^2\,\mathrm dx=2/3-2/5=4/15$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解 14.3。** 均匀权的三点 Gauss 节点为 $0,\pm\sqrt{3/5}$，权重分别为 $8/9,5/9,5/9$；三点 Lobatto 节点为 $0,\pm1$，权重分别为 $4/3,1/3,1/3$。Gauss 误差由 $f^{(6)}>0$ 乘一个正系数，Lobatto 的误差由 $f^{(4)}>0$ 乘一个负系数。因此
+$$
+\frac89+\frac{10}{9}\cosh\sqrt{\frac35}
+\;<\; e-e^{-1}\;<\; \frac43+\frac23\cosh(1).
+$$
+正权重仅说明各个节点值增大时求积值也增大；它没有比较离开节点后真实函数与插值余项的符号。事实上换成 $-e^x$，权重不变，但上述两种方法作为下、上界的方向对换。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解 14.4。** 设 $c=(A+B)/2,\ J=(B-A)/2$，取 $g(t)=f(c+Jt)$。有 $\int_A^Bf=J\int_{-1}^1g$，相应求积为 $(B-A)(f(A)+4f(c)+f(B))/6$。在 (14.2) 中取 $M=4,p_1(t)=t$，则 $\int (1-t^2)t^2\,\mathrm dt=4/15$、$\varepsilon_B=-1$，故真实积分减求积为
+$$
+-J\frac{g^{(4)}(\xi)}{4!}\frac4{15}
+=-\frac{(B-A)^5}{2880} f^{(4)}(c+J\xi).
+$$
+在 $[0,2]$ 上用 $f(x)=x^4$，精确积分为 $32/5$，求积为 $20/3$，差为 $-4/15$；误差式给 $-2^5\cdot24/2880=-4/15$。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解 14.5。** 设权为 $u,v,z$。按 $1,x,x^2$ 的积分，
+$$
+u+v+z=2,\quad z-u=-rv,\quad u+r^2v+z=2/3 .
+$$
+消去 $u+z$ 得 $v=4/[3(1-r^2)]$；其余两个权为
+$$
+u=1-\tfrac12(1-r)v=\frac{1+3r}{3(1+r)},\qquad
+z=1-\tfrac12(1+r)v=\frac{1-3r}{3(1-r)} .
+$$
+中间权始终正，两个端点权都严格正恰当且仅当 $-1/3<r<1/3$，等号会令一个端点的权为零。三次项的求积为 $z-u+r^3v=(r^3-r)v=-4r/3$，而积分为零，故误差 $4r/3$。所有二次及以下已精确，能再准确一阶当且仅当 $r=0$。这也给出了“权重全正，却错过最佳次数”的例子，如 $r=1/4$。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解 15.1。** $P_3=(5x^3-3x)/2$，内点为 $\pm1/\sqrt5$，在内点 $P_3(x)=-x$，在两端的平方为 $1$。按 (15.2)，两内点各权 $5/6$，两个端点各权 $1/6$。因此
+$$
+Q(x^{2j})=\tfrac13+\tfrac53\cdot5^{-j}.
+$$
+取 $j=1,2,3$ 得 $2/3,2/5,26/75$。前两项等于精确值；第三项的精确值为 $2/7$，误差 $2/7-26/75=-32/525$，说明这个公式不做到第六次。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解 15.2。** 节点基为 $\ell_0=x(x-1)/2,\ \ell_1=1-x^2,\ \ell_2=x(x+1)/2$。求导后在 $-1,0,1$ 处依次取值，并将基函数的乘积积分，得到
+$$
+D=
+\begin{pmatrix}
+-3/2&2&-1/2\\
+-1/2&0&1/2\\
+1/2&-2&3/2
+\end{pmatrix},
+\qquad
+M=\frac1{15}
+\begin{pmatrix}
+4&2&-1\\
+2&16&2\\
+-1&2&4
+\end{pmatrix}.
+$$
+例如 $M_{01}=\tfrac12\int_{-1}^1(x^2-x)(1-x^2)\,\mathrm dx=2/15$，$M_{02}=\tfrac14\int_{-1}^1(x^4-x^2)\,\mathrm dx=-1/15$；对称与同样的幂积分给出其余项。刚度的条目用 $\ell_i'\ell_j'$ 计算，例如 $K_{00}=\int(x-1/2)^2=7/6$，$K_{01}=\int(x-1/2)(-2x)=-4/3$，$K_{02}=\int(x^2-1/4)=1/6$，$K_{11}=\int4x^2=8/3$。最后
+$$
+K=\frac16
+\begin{pmatrix}
+7&-8&1\\
+-8&16&-8\\
+1&-8&7
+\end{pmatrix}
+=D^\mathsf T\operatorname{diag}(1/3,4/3,1/3)D .
+$$
+末式也可不靠逐项乘法：每个 $\ell_i'\ell_j'$ 至多二次，节点求积逐项给出同一个积分。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解 15.3。** 由 (15.3)，两种内积的差是 $(h_N-\gamma_N)a_Nb_N$，前因子非零。因此两种内积相等恰当且仅当 $a_N b_N=0$，也就是至少一个多项式次数低于 $N$（零多项式也满足）。对 $u=v\ne0$，上界取等恰当且仅当 $a_N=0$。若比较下界，把精确平方范数减去 $r=N/(2N+1)$ 倍节点平方范数，所得是 $(1-r)\sum_{k<N} h_k a_k^2$，因为最高模态的差已经抵消。故下界取等恰当且仅当其余模态全为零，即 $u$ 是 $P_N$ 的一个非零倍数。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解 15.4。** 此时 $a u v'=2x^3+x^4$，奇次项在精确积分与对称节点求积下都消失；剩下 $x^4$ 给出精确积分 $2/5$、求积 $2/3$。另一个乘积是 $a u'v'=4x^2+2x^3$，两种算法都得到 $8/3$。区分它们的是次数：前者到了四次而规则只保证精确到三次；后者没有超过三次。对一般 $N\ge1$，当 $u,v$ 至多 $N$ 次、$a$ 至多一次时，$a u'v'$ 至多 $1+(N-1)+(N-1)=2N-1$ 次，必定精确。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解 15.5。** 置 $\alpha=(h_N-\gamma_N)/\gamma_N^2$。因为 $z=Wp$、$z^\mathsf T p=\gamma_N$，有
+$$
+MW^{-1}=I+\alpha zp^\mathsf T,\qquad Mp=(1+\alpha\gamma_N)z.
+$$
+故 $M(W^{-1}+c pp^\mathsf T)=I$ 的系数条件是 $\alpha+c(1+\alpha\gamma_N)=0$。而 $1+\alpha\gamma_N=h_N/\gamma_N>0$，从而 $c=1/h_N-1/\gamma_N=(N+1)/2$。在 $N=1$ 时 $p=(-1,1)^\mathsf T$、$W=I$，代入得
+$$
+M=\frac13\begin{pmatrix}2&1\\1&2\end{pmatrix},\qquad
+M^{-1}=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}.
+$$
+直接相乘，两条对角线条目都是 $(4-1)/3=1$，其余均为 $0$。
+
+</div>
+
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 分别对 $x^\alpha e^{-x}$ 不求导、对 $x^{\alpha+1}e^{-x}$ 求一次导、对 $x^{\alpha+2}e^{-x}$ 求两次导，再乘前置因子，得
+$$
+L_0^\alpha=1,\qquad L_1^\alpha=\alpha+1-x,\qquad
+L_2^\alpha=\tfrac12[x^2-2(\alpha+2)x+(\alpha+2)(\alpha+1)] .
+$$
+由 Gamma 递推，最后的常数正是 $\Gamma(\alpha+3)/(2\Gamma(\alpha+1))$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 对 $\deg p\le n-2$，用 $w_{\alpha+1}=xw_\alpha$ 分部一次，得
+$$
+\int (L_n^\alpha)'p w_{\alpha+1}
+=-\int L_n^\alpha[x p'+(\alpha+1-x)p]w_\alpha=0 .
+$$
+边界项因 $x w_\alpha$ 消失；括号次数小于 $n$。因此导数是参数 $\alpha+1$ 的 $n-1$ 次正交多项式的倍数。比较最高项 $(-1)^n/(n-1)!$ 和 $(-1)^{n-1}/(n-1)!$ 得倍数 $-1$；$n=1$ 时只需比较常数。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 将 $n$ 次导数在积分内移到 $e^{-s x}$ 上，分部符号与 $(-s)^n$ 相消；和正文相同的端点估计保证无边界项。再令 $y=(1+s)x$，得到
+$$
+\frac{\Gamma(n+\alpha+1)}{n!}\frac{s^n}{(1+s)^{n+\alpha+1}}.
+$$
+$s=0$ 时，$n=0$ 给 $\Gamma(\alpha+1)$；$n>0$ 给零，亦可由与常数正交得到。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 除以范数平方后，级数 $e^{-sx}=\sum_{n\ge0}c_nL_n^\alpha(x)$ 在加权 $L^2$ 意义下的系数为 $c_n=s^n/(1+s)^{n+\alpha+1}$。记 $q=s^2/(1+s)^2<1$，由广义二项式级数，
+$$
+\sum_{n\ge0}|c_n|^2\frac{\Gamma(n+\alpha+1)}{n!}
+=\frac{\Gamma(\alpha+1)}{(1+s)^{2\alpha+2}}(1-q)^{-\alpha-1}
+=\frac{\Gamma(\alpha+1)}{(1+2s)^{\alpha+1}} .
+$$
+这等于换元 $(1+2s)x=y$ 算得的 $\int_0^\infty e^{-2sx}w_\alpha(x)\,dx$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 与 $L_j^\alpha$（$j\le n-2$）的内积为零，因为可把 $x$ 移到 $L_j^\alpha$ 一侧。于是只可能出现阶数 $n+1,n,n-1$。最高项比较给 $L_{n+1}^\alpha$ 的系数 $-(n+1)$；再用 Leibniz 展开中 $L_n^\alpha$ 的次高系数 $(-1)^{n-1}(n+\alpha)/(n-1)!$，得到本阶系数 $2n+\alpha+1$。最后用 $\langle xL_n,L_{n-1}\rangle=\langle L_n,xL_{n-1}\rangle=-n\|L_n\|^2$，除以 $\|L_{n-1}\|^2$ 得系数 $-(n+\alpha)$。$n=0$ 时由 $L_1^\alpha=\alpha+1-x$ 直接核对（无 $L_{-1}$ 项）。因此所求积分为 $(2n+\alpha+1)\Gamma(n+\alpha+1)/n!$。
+
+</div>
+
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** $h_0'=-xh_0$，故 $h_1=a^*h_0=\sqrt2 xh_0$。作用第二次再除以 $\sqrt2$，得 $h_2=(2x^2-1)h_0/\sqrt2$。直接算 $(x+\partial_x)h_2/\sqrt2=2x h_0=\sqrt2\,h_1$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** $L_2^{-1/2}(y)=\tfrac12(y^2-3y+3/4)$，定理 17.2 给 $H_4(x)=32L_2^{-1/2}(x^2)=16x^4-48x^2+12$。用 $y=x^2$ 将全线平方积分变成 $32^2$ 倍 Laguerre 范数平方，即
+$$
+32^2\frac{\Gamma(5/2)}{2!}=384\sqrt\pi=2^4\,4!\sqrt\pi .
+$$
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 各阶系数一次乘 $(-i)^n$，得 $\mathcal Ff=h_0-2i h_1+h_2$。再乘一次得 $\mathcal F^2 f=h_0-2h_1-h_2$，这正是按 $h_n(-x)=(-1)^n h_n(x)$ 代入的结果。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** $x=(a+a^*)/\sqrt2$，所以 $x h_n=(\sqrt n\,h_{n-1}+\sqrt{n+1}\,h_{n+1})/\sqrt2$，在零阶忽略第一项。两项正交，故 $\|x h_n\|_2^2=[n+(n+1)]/2=n+1/2$，正是所求积分。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 分部积分给积分等于 $\langle\mathcal A f,f\rangle$，再以 $\mathcal A=2a^*a+I$ 写成 $2\|af\|_2^2+\|f\|_2^2$。等号当且仅当 $af=0$，即 $f'+xf=0$。此方程全部解是 $f(x)=c e^{-x^2/2}$，含 $c=0$，它们都在 Schwartz 类，故等号条件完备。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解答 18.1。** 将 $x^{-\nu}$ 乘入 Poisson 公式，由可积权控制指数，令 $x\downarrow0$。积分值趋于 $B(1/2,\lambda)=\sqrt\pi\Gamma(\lambda)/\Gamma(\nu+1)$，所以所求极限为 $2^{-\nu}/\Gamma(\nu+1)>0$。当 $\nu<0$，$x^\nu$ 随 $x\downarrow0$ 发散，因此 $J_\nu(x)$ 本身也发散；归一化的量有限不能代替原函数有限。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解答 18.2。** 由 Gamma 积分，精确值为 $\Gamma(\lambda)(1+ix)^{-\lambda}+c\Gamma(\lambda+1)(1+ix)^{-\lambda-1}$。按 $(ix)^{-1}$ 展开得
+$$
+\Gamma(\lambda)(ix)^{-\lambda}
++(c-1)\Gamma(\lambda+1)(ix)^{-\lambda-1}+O(x^{-\lambda-2}).
+$$
+$(1+cs)e^{-s}$ 的首两项为 $1+(c-1)s$，且 $(ix)^{-a}=e^{-i\pi a/2}x^{-a}$，与引理相同。引理虽对紧支撑写作，而这个模型指数衰减，其分部积分的远端估计同样成立，或者可直接用精确值完成核验。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解答 18.3。** 将 $\nu=1/2$ 和 $J_{1/2}=\sqrt{2/(\pi x)}\sin x$ 代入 $J_{\nu+1}=\nu J_\nu/x-J_\nu'$，得到
+$$
+J_{3/2}(x)=\sqrt{\frac2{\pi x}}\left(\frac{\sin x}{x}-\cos x\right).
+$$
+此阶的 $\omega=x-\pi$，余弦为 $-\cos x$，正弦为 $-\sin x$；$A_1=1$、$A_2=0$，故完全相同。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解答 18.4。** 记 $H_{3/2}=\sin x/x-\cos x$，取 $H_{5/2}=(2/x)H_{3/2}-H_{3/2}'$，从而
+$$
+H_{5/2}(x)=\left(3/x^2-1\right)\sin x-\frac3x\cos x.
+$$
+在 $\omega=x-3\pi/2$ 时，$\cos\omega=-\sin x$、$\sin\omega=\cos x$。且 $A_1=A_2=3$，正好重现三个项。这个等式对所有正 $x$ 精确成立，故余项不是只比 $x^{-3}$ 小，而是该阶的这组项覆盖了全部函数。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解答 18.5。** 定理给 $H_\nu=\cos\omega_\nu+O(x^{-1})$ 和 $H_\nu'=-\sin\omega_\nu+O(x^{-1})$，平方后各交叉余项为 $O(x^{-1})$，两主项平方和为 $1$。这个绝对误差不能均匀除以接近零的余弦。举 $\nu=3/2$：$H_{3/2}/\cos(x-\pi)=1-\tan x/x$，在 $x_k=\pi/2+k\pi+(\pi/2+k\pi)^{-2}$ 处，$\tan x_k$ 的模按 $x_k^2$ 长，比例不趋于 $1$。这不与绝对误差结论冲突。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解答 19.1。** $m=0$ 有 $b_{0,k}=(k-1/4)\pi$、$A_1(0)=-1/8$，所以 $j_{0,k}=b_{0,k}+1/(8b_{0,k})+O(k^{-3})$，对充分大 $k$ 位于右侧。$m=1$ 有 $b_{1,k}=(k+1/4)\pi$、$A_1(1)=3/8$，所以 $j_{1,k}=b_{1,k}-3/(8b_{1,k})+O(k^{-3})$，对充分大 $k$ 位于左侧。余项比第一修正小两阶，故这些偏移方向最终明确。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解答 19.2。** $\cos x=0$ 时 $H_{3/2}$ 不为零，其他正根满足 $\tan x=x$。在 $(0,\pi/2)$ 中 $\tan x-x$ 自零严格增大，因导数为 $\tan^2x$，所以没有正根。$\tan x$ 为负的半格也没有正根。对每个整数 $k\ge1$，在 $(k\pi,k\pi+\pi/2)$ 上左端 $\tan x-x$ 为负、右侧趋无穷且严格增大，故恰一根，第 $k$ 根就在此格。设 $b=k\pi+\pi/2$，$d=b-j>0$，方程为 $\cot d=b-d$。当 $k$ 大，$\cot d$ 必大而 $d=O(1/b)$；代入 $\cot d=d^{-1}+O(d)$ 得 $bd=1+O(b^{-2})$，故 $j=b-1/b+O(b^{-3})$。和定理的 $A_1(3/2)=1$ 一致。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解答 19.3。** 定理给 $j_{\nu,k}=k\pi+O_\nu(1)$，所以 $j_{\nu,k}\le X<j_{\nu,k+1}$ 时，$k=X/\pi+O_\nu(1)$。若 $X$ 总离各个 $b_{\nu,k}$ 至少 $\eta_0>0$，则足够大后随 $X$ 比较的远处各根偏移都小于 $\eta_0$，不可能跨过 $X$；较低的有限根和其中心也都已小于 $X$。因此这时真根数等于正下标中心中不超过 $X$ 的数目，即 $\lfloor X/\pi-\nu/2+1/4\rfloor$。贴着中心取值时不能不核对根的偏侧。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解答 19.4。** 常数校正为 $-2A_1(m)/R^2$。在 $m=0$ 时是 $1/(4R^2)$，在 $m=1$ 时是 $-3/(4R^2)$，各有 $O(k^{-2})/R^2$ 的后续误差。因为首项 $b_{m,k}^2/R^2$ 按 $k^2/R^2$ 增长，拿它作分母，所问相对误差是 $O(k^{-2})$。这和绝对误差的常数校正并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解答 19.5。** $j=b+O(b^{-1})$ 蕴含 $j/b=1+O(b^{-2})$，所以 $j^{-1}=b^{-1}(1+O(b^{-2}))$。乘上原范数中的 $1+O(k^{-2})$ 不改变相对误差阶，因此所述替换成立。令归一倍数为平方范数的逆平方根，就得到
+$$
+\frac{\sqrt{\pi b_{m,k}}}{R}\bigl(1+O(k^{-2})\bigr).
+$$
+这只归一了径向积分，若还给二维模态乘角向函数，完整归一需再纳入角积分。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解答 20.1。** 比较 $x^n$ 的系数，得到 $(n+2)(n+1)a_{n+2}=a_{n-1}$（定义 $a_{-1}=0$）。所以 $a_2=0$，相距三阶的递推又使 $a_5,a_8,\ldots$ 都为零。逐项得到
+$$
+\operatorname{Ai}(x)=a_0+a_1x+\frac{a_0}{6}x^3
+   +\frac{a_1}{12}x^4+\frac{a_0}{180}x^6+O(x^7).
+$$
+另外两条次数链分别从 $a_0,a_1$ 开始，说明仅求递推不能选择哪一个解在右端衰减。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解答 20.2。** 对 $t^p$、$p=0,1$，上下两条射线相反的方向使积分的系数差为 $2i\sin((p+1)\pi/3)$，实径向积分为
+$$
+\int_0^\infty r^p e^{-r^3/3}dr
+=3^{(p-2)/3}\Gamma((p+1)/3)
+$$
+（令 $s=r^3/3$）。求一阶导数另有符号 $-$。因此
+$$
+\operatorname{Ai}(0)=\frac{\sqrt3\,3^{-2/3}}{2\pi}\Gamma(1/3)>0,\qquad
+\operatorname{Ai}'(0)=-\frac{\sqrt3\,3^{-1/3}}{2\pi}\Gamma(2/3)<0 .
+$$
+两个 Gamma 值由正实积分定义均为正。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解答 20.3。** 以 $D(x)=x^{-1/4}e^{-2x^{3/2}/3}/(2\sqrt\pi)>0$ 表示正鞍点的首项。上界 $\cos v\le1$ 直接给 $\operatorname{Ai}(x)\le D(x)$。在下界中将 $v=x^{-3/4}u^3/3$ 代入，二次项的高斯平均是 $5/(48x^{3/2})$，所以
+$$
+ D(x)\left(1-\frac5{48x^{3/2}}\right)\le\operatorname{Ai}(x)\le D(x),
+ \qquad x>0 .
+$$
+左侧界在 $x>(5/48)^{2/3}$ 时严格为正，不能仅靠这一正下界覆盖更靠近零的范围；整个半轴的正性要用推论 20.3 的能量积分。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解答 20.4。** 令 $h=x^{-3/4}$，把积分除以 $\sqrt\pi$ 后看成高斯加权平均。余弦余项的模由 $h^4|u|^{12}/(24\cdot3^4)$ 控制；$hu\sin(hu^3/3)$ 减主项后的模由 $h^4|u|^{10}/(6\cdot3^3)$ 控制。利用递推平均 $\mathbb E u^{2j}=(2j-1)\mathbb E u^{2j-2}/2$，两条件的积分常数分别是
+$$
+\frac{10395}{64\cdot1944}=\frac{385}{4608},\qquad
+\frac{945}{32\cdot162}=\frac{35}{192}.
+$$
+故一个绝对误差上界为 $(1225/4608)x^{-3}$；由全轴的 Taylor 界推出，对 $x>0$ 都有效，只是在小 $x$ 不紧。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解答 20.5。** 首项之比是 $-\sqrt x$。设 $h=x^{-3/2}$，括号之比为
+$$
+\frac{1+7h/48+O(h^2)}{1-5h/48+O(h^2)}
+=1+h/4+O(h^2),
+$$
+因为分母趋一，可按倒数展开，乘回得到 $-\sqrt x-1/(4x)+O(x^{-5/2})$。一个函数的大小余项不控制其导数，例如 $x^{-3}\sin(x^5)=O(x^{-3})$，但导数中有 $5x\cos(x^5)$。因此此处导数的界来自对原积分求导后重新估计，而非对第一式的误差猜测。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解答 21.1。** 展开 $(u-1)^2(u+2)=u^3-3u+2$ 与 $(u+1)^2(u-2)=u^3-3u-2$，即对 $\phi(1)=-2/3$ 与 $\phi(-1)=2/3$ 的二次化。令 $v$ 为正文相应的带符号平方根，两处都有 $dv/du=1$ 在驻点取到，因此 $du/dv=1$。振幅 $1$ 给两处均为一，振幅 $u$ 给两处分别为 $+1,-1$。两边的相位互为共轭，所以前者相加给余弦，后者相减给 $2i$ 倍正弦；乘导数的 $-i$ 后才成为实量。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解答 21.2。** 由于 $d\theta/dX=\sqrt X$ 且 $d\,\operatorname{Ai}(-X)/dX=-\operatorname{Ai}'(-X)$，
+$$
+\frac{dF}{d\theta}=\frac{F}{4X^{3/2}}
+ -\sqrt\pi X^{-1/4}\operatorname{Ai}'(-X)
+=\cos\theta+O(X^{-3/2}).
+$$
+另有 $F=\sin\theta+O(X^{-3/2})$。在两个边端 $k\pi\pm\pi/4$，正弦符号相反且绝对值为 $1/\sqrt2$，所以充分大时有零点。整个窗口的余弦具有固定符号且模至少 $1/\sqrt2$，导数同号，故零点唯一。在该点 $|\sin\theta|=O(X^{-3/2})$，而窗口内 $|\sin\theta|\ge 2|\theta-k\pi|/\pi$，从而相位误差为 $O(X^{-3/2})$。令 $\widehat X_k=(3\pi(k-1/4)/2)^{2/3}$，它满足 $\theta(\widehat X_k)=k\pi$ 且与零点 $X$ 可比；由 $d\theta/dX=\sqrt X$ 和中值定理得 $|X-\widehat X_k|=O(\widehat X_k^{-2})$。这只按充分远处的相位窗标号，不声称从第一个零点开始全局编号。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解答 21.3。** 置 $s=\alpha^{1/3}(x-x_*)/\varepsilon^{2/3}$，消去两侧共同尺度后得 Airy 方程，所以选 $y=\operatorname{Ai}(s)$。右侧首个振幅因子是 $\varepsilon^{1/6}\alpha^{-1/12}(x-x_*)^{-1/4}/(2\sqrt\pi)$，乘指数 $\exp(-2\sqrt\alpha(x-x_*)^{3/2}/(3\varepsilon))$；左侧振幅因子为 $\varepsilon^{1/6}\alpha^{-1/12}|x-x_*|^{-1/4}/\sqrt\pi$，乘正弦，其相位为 $2\sqrt\alpha|x-x_*|^{3/2}/(3\varepsilon)+\pi/4$。适用尺度是 $|x-x_*|\gg\varepsilon^{2/3}\alpha^{-1/3}$，不要在转折点把发散的 $|x-x_*|^{-1/4}$ 当作真实解的大小。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解答 21.4。** 归一后 $y(x)=\operatorname{Ai}(x/\varepsilon^{2/3})/\operatorname{Ai}(0)$。由练习 20.2 的 Gamma 值，链式法则给
+$$
+y'(0)=\varepsilon^{-2/3}\frac{\operatorname{Ai}'(0)}{\operatorname{Ai}(0)}
+=-3^{1/3}\frac{\Gamma(2/3)}{\Gamma(1/3)}\,\varepsilon^{-2/3}.
+$$
+比例常数独立于 $\varepsilon$，所以斜率为负，绝对值按 $\varepsilon^{-2/3}$ 增大，而解值在原点一直为一。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解答 21.5。** 相邻零点之间 $u$ 不为零且符号固定。方程 $u''(X)=-Xu(X)$ 在该开区间内处处严格同号（与 $u$ 反号），故 $u'$ 严格单调。端点的值都为零，Rolle 定理保证至少一个临界点，单调性保证至多一个。充分远时，练习 21.2 给相邻相位窗各一个零点，而窗外 $|\sin\theta|\ge1/\sqrt2$、误差趋零，故没有其它夹在中间的零点。临界点处由导数式有 $\cos\theta=O(X^{-3/2})$；在两相邻零点间只能靠近中间的余弦零点，故 $\theta=(k+1/2)\pi+O(X^{-3/2})$，其中两零点分别靠近 $k\pi,(k+1)\pi$。
+
+</div>

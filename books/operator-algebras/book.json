@@ -64,6 +64,86 @@
       "title": "第十章　Schwarz 缺陷、乘法域与固定代数"
     },
     {
+      "id": "peripheral-spectrum-and-ergodic-expectation",
+      "file": "11_peripheral_spectrum_and_ergodic_expectation.md",
+      "title": "第十一章　反复作用后，什么时候收敛，什么时候只在平均后收敛"
+    },
+    {
+      "id": "finite-lindblad-generators-and-choi-condition",
+      "file": "12_finite_lindblad_generators_and_choi_condition.md",
+      "title": "第十二章　什么线性微分方程能产生完全正半群"
+    },
+    {
+      "id": "kaplansky-density-and-bounded-strong-approximation",
+      "file": "13_kaplansky_density_and_bounded_strong_approximation.md",
+      "title": "第十三章　强逼近能不能始终待在单位球内"
+    },
+    {
+      "id": "trace-class-predual-and-ultraweak-continuity",
+      "file": "14_trace_class_predual_and_ultraweak_continuity.md",
+      "title": "第十四章　迹类泛函为何是弱闭代数的自然读数"
+    },
+    {
+      "id": "infinite-matrix-tensors-and-trace-expectations",
+      "file": "15_infinite_matrix_tensors_and_trace_expectations.md",
+      "title": "第十五章　把有限矩阵接成一个带迹的弱闭代数"
+    },
+    {
+      "id": "hyperfinite-factor-and-continuous-projection-dimension",
+      "file": "16_hyperfinite_factor_and_continuous_projection_dimension.md",
+      "title": "第十六章　没有最小投影，但投影的大小可连续变化"
+    },
+    {
+      "id": "norm-closed-matrix-unions-and-dyadic-projection-k0",
+      "file": "17_norm_closed_matrix_unions_and_dyadic_projection_k0.md",
+      "title": "第十七章　范数闭包里的投影，为什么仍保持有限层的秩"
+    },
+    {
+      "id": "af-rank-direct-limits-traces-and-infinitesimals",
+      "file": "18_af_rank_direct_limits_traces_and_infinitesimals.md",
+      "title": "第十八章　有多个矩阵块时，相同的迹可能藏住不同的秩"
+    },
+    {
+      "id": "toeplitz-symbol-extension",
+      "file": "19_toeplitz_extension_and_hardy_compression.md",
+      "title": "第十九章　Toeplitz 代数：单边位移怎样留下圆周符号"
+    },
+    {
+      "id": "toeplitz-winding-index",
+      "file": "20_toeplitz_fredholm_index_and_winding.md",
+      "title": "第二十章　从 Toeplitz 符号的绕数计算 Fredholm 指数"
+    },
+    {
+      "id": "fock-row-isometries-and-cuntz-toeplitz-quotient",
+      "file": "21_fock_row_isometries_and_cuntz_toeplitz_quotient.md",
+      "title": "第二十一章　把单边位移换成一棵词树，真空缺口留下什么商"
+    },
+    {
+      "id": "cuntz-gauge-core-and-equivariant-uniqueness",
+      "file": "22_cuntz_gauge_core_and_equivariant_uniqueness.md",
+      "title": "第二十二章　平均掉词长差以后，为什么还剩整层矩阵"
+    },
+    {
+      "id": "cuntz-word-compression-simplicity-and-pure-infiniteness",
+      "file": "23_cuntz_word_compression_simplicity_and_pure_infiniteness.md",
+      "title": "第二十三章　词压缩怎样证明 Cuntz 代数简单且纯无限"
+    },
+    {
+      "id": "cuntz-toeplitz-kms-and-gibbs-critical-temperature",
+      "file": "24_cuntz_toeplitz_kms_and_gibbs_critical_temperature.md",
+      "title": "第二十四章　词空间的 Gibbs 态与 Cuntz 的临界逆温"
+    },
+    {
+      "id": "integer-crossed-products-and-fejer-coefficients",
+      "file": "25_integer_crossed_products_and_fejer_coefficients.md",
+      "title": "第二十五章　整数交叉积：看见常数项，怎样找回整个算子"
+    },
+    {
+      "id": "rotation-algebras-simplicity-traces-and-matrix-images",
+      "file": "26_rotation_algebras_simplicity_traces_and_matrix_images.md",
+      "title": "第二十六章　无理旋转为何只容许一份迹，有理旋转为何留下矩阵商"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

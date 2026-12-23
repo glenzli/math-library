@@ -634,3 +634,514 @@ $$
 **解 9.5。** 两例都没有一次项，故 $s_1=0$。$P_1$ 的积为 $-z$，故 $s_2=s_1^2-2(-z)=2z$；$P_2$ 类似得 $s_2=2z^2$。重根必须同时满足 $P=\partial_wP=0$，由于 $\partial_wP=2w$，两例只能在 $z=0,w=0$，且都是二重根。对 $P_1$，若一个根能作为全纯函数通过 $z=0$，其平方要等于 $z$，与零阶数为整数矛盾；非零参数附近则可用隐函数定理。$P_2$ 的根却可以全纯选为 $w=z$ 及 $w=-z$，在零处值相同而导数不同。幂和不区分根的顺序，两例中都可全纯通过重根层，但这不约束单根是否全纯可选。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 在 $z=0$ 时，被积函数为 $-g(\zeta)/\zeta$。在每条以原点为心的圆周上，$g$ 恒定，角度因子 $e^{-i\theta}$ 的积分为零；原点奇性可积，故 $Tg(0)=0$。当 $|z|>R$，展开 $(z-\zeta)^{-1}=\sum_{\ell\ge0}\zeta^\ell/z^{\ell+1}$，在支撑上一致绝对收敛，可逐项积分。径向性使每个 $\ell\ge1$ 的项角积分为零，仅常数矩留下。因此 $(Tg)(z)=c/(\pi z)$ 在 $|z|>R$ 精确成立；因 $c\ne0$，它不可能有紧支撑。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 两个交叉导数 $\partial_{\bar z_2}\bar z_2$ 与 $\partial_{\bar z_1}\bar z_1$ 都为 $1$，故满足闭条件。对 $u_0=\bar z_1\bar z_2$ 计算得到 $\partial_{\bar z_1}u_0=\bar z_2$ 与 $\partial_{\bar z_2}u_0=\bar z_1$。若 $u$ 是同一个开集上的任意解，则 $\bar\partial(u-u_0)=0$，所以 $h=u-u_0$ 全纯；反过来加上任意全纯 $h$ 不改变两条方程。因此解恰为 $u_0+h$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 固定 $z_2$ 时，$\bar z_1\bar z_2$ 对 $\bar z_1$ 的导数确为 $\bar z_2$，因此可以解那一条方程。但完整方程还要求 $\partial_{\bar z_2}u=0$。若 $u$ 光滑，对第一条再沿 $\bar z_2$ 求导得 $1$，对第二条再沿 $\bar z_1$ 求导得 $0$，和混合偏导可换次序矛盾。等价地，$\bar\partial\alpha=-d\bar z_1\wedge d\bar z_2$ 在每一点都非零。故并非缺少恰当积分常数，而是方向处方本身矛盾。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 第一个系数只有 $\partial_{\bar z_3}$ 可能贡献新的外积因子，导数为 $1$；第二个的对应方向是 $\partial_{\bar z_2}$，导数也为 $1$。重排后 $d\bar z_3\wedge d\bar z_1\wedge d\bar z_2$ 是正号，而 $d\bar z_2\wedge d\bar z_1\wedge d\bar z_3$ 是负号，两项抵消。取
+$$
+u=-(z_2\bar z_1\bar z_2+\bar z_2\bar z_3)\,d\bar z_1.
+$$
+对系数沿 $\bar z_2$ 求导为 $-(z_2\bar z_1+\bar z_3)$，沿 $\bar z_3$ 求导为 $-\bar z_2$。按定义新因子先放左边；再把 $d\bar z_1$ 移到最前，两个负号都抵消，恰得给定 $\alpha$。沿 $\bar z_1$ 的导数项因重复外积而为零。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 两个截断仅依赖第二坐标，均不改变输入关于 $z_1$ 的全纯性。沿第二变量积分时，支持一致包含在某一小于原圆盘的紧集上，第十章的求导理由允许把 $\partial_{\bar z_1}$ 带入积分；因它对被积系数给零，故 $\partial_{\bar z_1}U=\partial_{\bar z_1}V=0$。在小圆盘处两截断都是一，因此 (10.2) 给 $\partial_{\bar z_2}U=g=\partial_{\bar z_2}V$。于是 $U-V$ 的两个反全纯导数都为零，由多圆盘 Cauchy 公式所给的光滑判据，它是双变量全纯函数。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 由 $\bar\partial^2=0$，$\alpha$ 闭，且 $\psi$ 本身是一份紧支撑解。定理 11.1 的唯一性迫使 (11.1) 算得的解就是 $\psi$。因为 $\alpha$ 在 $\psi$ 恒为一的原点邻域为零，原点在 $\operatorname{supp}\psi$ 内却不在 $\operatorname{supp}\alpha$ 内。另外，在 $\psi$ 的支撑之外的一切邻域上它及各导数为零，所以 $\operatorname{supp}\alpha\subseteq\operatorname{supp}\psi$。合起来是真包含。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 若 $u$ 紧支撑且 $\partial_{\bar\zeta}u=g$，则 $\zeta^\ell g=\partial_{\bar\zeta}(\zeta^\ell u)$。对两实导数用紧支撑分部积分，得到每个矩均为零。反过来取 $R$ 使 $g$ 支撑于 $|\zeta|\le R$。对 $|z|>R$，(10.1) 的核展开为一致绝对收敛的几何级数，因此
+$$
+(Tg)(z)=\frac1\pi\sum_{\ell=0}^\infty z^{-\ell-1}
+\int_{\mathbb C}\zeta^\ell g(\zeta)\,dA(\zeta)=0 .
+$$
+于是 $Tg$ 不仅由引理 10.1 解方程，还是所需紧支撑函数。只检验 $\ell=0$ 并不足以排除其他 Laurent 尾项。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 固定 $\ell\ge0$，令 $M_\ell(z')=\int\zeta^\ell a_1(\zeta,z')\,dA(\zeta)$。被积函数在 $\zeta$ 中支撑一致有界，故可带入参数导数。对于 $j\ge2$，闭性给出
+$$
+\partial_{\bar z_j}M_\ell
+=\int \zeta^\ell\,\partial_{\bar\zeta}a_j(\zeta,z')\,dA(\zeta)
+=\int\partial_{\bar\zeta}\bigl(\zeta^\ell a_j(\zeta,z')\bigr)\,dA(\zeta)=0.
+$$
+最后一步是平面紧支撑分部积分。因此 $M_\ell$ 关于 $z'$ 全纯，同时其支撑包含在 $\alpha$ 支撑集的有界投影中。因为 $n-1\ge1$，这个投影的外部含非空开集，恒等原理使 $M_\ell$ 恒为零。这独立解释了一维尾项为何被兼容条件消掉。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 去掉闭壳后，剩下 $\{\|z\|<1\}$ 和 $\{2<\|z\|<3\}$，这两个非空开集相互分离。各部分上的常函数均全纯，故在不连通补集上拼成的 $f$ 是全纯函数。若它延拓到连通的半径三开球，则由内侧开球上的值为零和恒等原理，延拓必须处处为零；但它在外侧环形区域应为一，矛盾。缺失的前提正是 $\Omega\setminus K$ 连通，并非 $K$ 不够小或不光滑。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 若 $p$ 为某个全纯函数 $f$ 的孤立零点，取充分小的开球 $B$ 绕 $p$，使 $f$ 在 $B\setminus\{p\}$ 无零点。$1/f$ 在穿孔球内全纯，穿孔球连通，故定理 11.2 给其在 $B$ 上的全纯延拓 $G$。在非空开集 $B\setminus\{p\}$ 有 $fG=1$，于是按恒等原理在整个 $B$ 成立；然而 $f(p)G(p)=0$，矛盾。多个函数时，一个函数可能在不属于公共零集的点上单独为零，没有可逐分量应用的倒数。例如坐标函数 $z_1,\ldots,z_n$ 的公共零集恰为原点，但各自的零集是一张超平面。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 取 $\alpha=(2,1)$，在多圆盘的平方范数为 $\pi^2/((2+1)(1+1))=\pi^2/6$；在球上的平方范数为 $\pi^2\,(2!1!)/(2+3)!=\pi^2/60$。相应的归一化是 $(\sqrt6/\pi)z_1^2z_2$ 和 $(\sqrt{60}/\pi)z_1^2z_2$。球的积分域更小，同一个单项式的平方范数也更小。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 用 (12.3) 和 $K_{\mathbb D}(z,w)=\pi^{-1}(1-z\bar w)^{-2}$，最大值为 $\sqrt{K(1/2,1/2)}=4/(3\sqrt\pi)$。取 $f(z)=K(z,1/2)/\sqrt{K(1/2,1/2)}=\frac{3}{4\sqrt\pi}(1-z/2)^{-2}$。其平方范数为一（因核的平方范数等于对角值），在 $z=1/2$ 的取值便是上述上界。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 核的展开为 $\pi^{-2}\sum_{j,k\ge0}(j+1)(k+1)z_1^j z_2^k\bar w_1^j\bar w_2^k$。固定 $z\in\mathbb D^2$ 后，在全部 $w\in\mathbb D^2$ 这个级数一致绝对收敛，可乘 $w_1^2w_2$ 并逐项积分。角度积分迫使 $(j,k)=(2,1)$，留下系数 $(3\cdot2)/\pi^2$ 乘 $\|w_1^2w_2\|_2^2=\pi^2/6$，结果恰是 $z_1^2z_2$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 多圆盘的对角值在原点为 $1/\pi^2$，球的是 $2/\pi^2$。它们恰各等于体积的倒数：取 $\alpha=0$ 的积分分别给 $\pi^2,\pi^2/2$，只有常数基函数在零点非零。但体积和核值都取决于坐标缩放。例如圆盘 $\mathbb D$ 与 $2\mathbb D$ 由倍乘双全纯等价；通过常数项范数，它们的原点核值分别为 $1/\pi$、$1/(4\pi)$。所以原点的数值差不单独排除等价。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 大域中任取 $\|f\|_{L^2(\Omega_2)}\le1$ 的全纯函数。限制到小域不改 $f(w)$，并使平方积分不增，因而它在 (12.3) 的小域上确界的可选范围中。对大域的 $f$ 取上确界便得所需不等式。取 $\Omega_1=\mathbb D,\Omega_2=2\mathbb D,w=0$，原点核值分别是 $1/\pi$ 与 $1/(4\pi)$，严格大于。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 映射 $F(z)=(z_1/2,z_2/3)$ 把 $P$ 变成单位多圆盘，$J_F=1/6$。由 (13.1)，$K_P(0,0)=1/(36\pi^2)$；由 (13.2)，$G_P(0)=\operatorname{diag}(2/4,2/9)$，行列式为 $1/9$。两者相除为 $4\pi^2$，与单位多圆盘相同。核值、各个度量元都变了，但行列式和核各乘了 $1/36$，在商里消掉。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 从 (13.1) 在 $z=w=0$ 处得到 $K_{\mathbb B^n}(0,0)=|J_F(0)|^2 K_{\mathbb B^n}(a,a)$。两个核值分别为 $n!/\pi^n$ 和 $(n!/\pi^n)(1-\|a\|^2)^{-(n+1)}$，故 $|J_F(0)|^2=(1-\|a\|^2)^{n+1}$，即 $|J_F(0)|=(1-\|a\|^2)^{(n+1)/2}$。这只确定行列式的模，不确定它的复相位或整个导数矩阵。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 设放大倍数 $c$。实维数为四，球体积变为 $c^4\pi^2/2$；令它等于 $\pi^2$，得 $c=2^{1/4}$。映射 $z\mapsto z/c$ 的复行列式是 $c^{-2}$，原点核值变为 $c^{-4}(2/\pi^2)=1/\pi^2$，与多圆盘相同。放大球和单位球双全纯等价，所以其 $\mathcal B=9\pi^2/2$ 仍与多圆盘的 $4\pi^2$ 不同；不可能存在所求等价。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 半径上令 $z=s e_1$，用 $s$ 作参数，式 (13.3) 给 $g_z(e_1)=(n+1)/(1-s^2)^2$，故长度为 $\sqrt{n+1}\int_0^r(1-s^2)^{-1}ds=\sqrt{n+1}\operatorname{artanh}r$。若任意曲线为 $z(t)$，设 $u(t)=\|z(t)\|$，则几乎处处有 $\|z'\|\ge|u'|$；在 $u>0$ 时还有 $|\sum_j\bar z_j z_j'|\ge u|u'|$，这在 $u=0$ 时右侧为零也成立。代入 (13.3)，速度至少是 $\sqrt{n+1}|u'|/(1-u^2)$。积分并将绝对值移至积分外，得到不小于 $\sqrt{n+1}|\operatorname{artanh}u_{\rm end}-\operatorname{artanh}u_{\rm start}|$，恰是半径的长度。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 对积域 $\Omega\times\Gamma$，候选核
+$K_\Omega(z,w)K_\Gamma(\zeta,\eta)$ 在 $(w,\eta)$ 的共轭函数是两个 $L^2$ 表示元的积，故在积域平方可积。给定 $f\in A^2(\Omega\times\Gamma)$，与这个核相乘后的积分因 Cauchy–Schwarz 绝对可积，可用 Fubini。先对 $w$ 积分，几乎每个 $\eta$ 的切片都属于 $A^2(\Omega)$，故得 $f(z,\eta)$；对固定 $z$，用 $\Omega$ 内一个小多圆盘的取值平方界并再对 $\eta$ 积分，可知这一切片属于 $A^2(\Gamma)$，再用它的重现公式便得 $f(z,\zeta)$。所以候选核就是积域核。它的对角值相乘、对数相加，复 Hessian 为两个矩阵的块对角直和，故 $\mathcal B$ 也相乘。于是 $\mathbb B^2\times\mathbb D$ 的常数为 $(9\pi^2/2)(2\pi)=9\pi^3$，$\mathbb B^3$ 则为 $(4^3/3!)\pi^3=(32/3)\pi^3$，不相等，排除双全纯等价。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 取 $0<r<1$，在 $|\zeta|\le r$ 上令 $z=\zeta$、$w=e^{-\epsilon}$，其中 $0<\epsilon\le1/4$。这是解析圆盘，且 $e^{-\epsilon}<e^{|\zeta|^2}$，故整盘在域内。在 $|\zeta|=r$ 的边缘，允许的半径是 $e^{r^2}>1$，所以连同 $\epsilon=0$ 的极限边缘也落在固定的域内紧集。中心却趋近 $(0,1)$，是侧面边界点。若有 psh 穷竭，边缘取值一致有上界，次平均不等式使中心值也有上界，中心就不得离开所有紧次水平集，矛盾。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** 记 $a=\partial\phi(z)v$。将 $\partial\bar\partial$ 逐项作用于 $e^{2\phi}w\bar w$，除去公共因子 $e^{2\phi}$，得到
+$$
+|u|^2+2w a\bar u+2\bar w\bar a u
+  +|w|^2(4|a|^2+2L_\phi(z;v)).
+$$
+前四个不含 $L_\phi$ 的项配成 $|u+2wa|^2$，给 (14.4)。沿复切空间，$u=-2wa$，故这一平方为零；在边界 $|w|^2e^{2\phi}=1$，剩下 $2L_\phi(z;v)$。而 $\phi(z)+\log|w|$ 的 Levi 形式只贡献 $L_\phi$，所以两个定义函数在复切上的比例恰为二。法向方向不必满足同一比例，因为那里平方项未必为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 写方向为 $(v,u)$。Levi 形式为 $|v|^2+m^2|w|^{2m-2}|u|^2$，复切条件是 $\bar z v+m|w|^{2m-2}\bar w u=0$。在 $w\ne0$ 时两个系数皆正，故在所有非零复切向量上严格正。在 $w=0$ 的边界点，$|z|=1$，复切条件迫使 $v=0$。若 $m>1$，余下的 $w$ 方向系数为零，故这里仅弱拟凸；若 $m=1$，$\partial_w\partial_{\bar w}|w|^2=1$ 即使在零处也成立，于是仍严格正。这对应了单位球没有弱拟凸点。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 在底空间取 $\zeta\mapsto(\zeta,\epsilon,0,\ldots,0)$，其中 $|\zeta|\le1/2$、$0<\epsilon\le1/4$。圆盘避开原点，且整盘模长不超过 $\sqrt{(1/2)^2+(1/4)^2}<1$。边缘的模长至少为 $1/2$，所以留在去心球内固定的紧环带，而中心 $(0,\epsilon,0,\ldots)$ 趋向被去掉的原点。由次平均不等式，这个底域没有连续 psh 穷竭。若 $\Omega_\phi=D\times\mathbb D$ 拟凸，将穷竭限制到闭截面 $w=0$ 就会给出底域的穷竭，同样矛盾。纤维几何不能补上底域自己的缺口。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 直接计算
+$$
+L_\phi(z;v)=\frac{a}{(1+|z|^2)^2}
+          \big((1+|z|^2)|v|^2-|\bar z\cdot v|^2\big).
+$$
+由 Cauchy–Schwarz，括号在 $v\ne0$ 时至少为 $|v|^2>0$，故 $\phi$ 多重次调和恰在 $a\ge0$。底域 $\mathbb C^n$ 的 $|z|^2$ 是 psh 穷竭，代入 (14.3) 得
+$$
+|z|^2-\log\big(1-|w|^2(1+|z|^2)^{2a}\big).
+$$
+当 $a\ge0$ 时这是所需穷竭；当 $a<0$ 时，底域虽拟凸，负 Levi 方向仍由定理 14.1 排除总域的拟凸性。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** 令 $s=|z|^2$，范数平方为 $\pi\int_0^1 s^j(1-s)\,ds=\pi/((j+1)(j+2))$。于是核是
+$$
+\frac1\pi\sum_{j\ge0}(j+1)(j+2)(z\bar\zeta)^j
+=\frac2\pi(1-z\bar\zeta)^{-3}.
+$$
+原点处只剩常量基元，$K(0,0)=2/\pi$，正是 $\|1\|^2=\pi/2$ 的倒数。这一步检验了权没有被除去一个整体常数（从而换了测度的归一化）。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** 对 $(0,w)$，$s=1$、$q=|w|^2$，所以
+$$
+K((0,w),(0,w))=\frac{3-|w|^2}{2\pi^2(1-|w|^2)^3}.
+$$
+当 $|w|\to1$ 时分子趋于二，主幂次是 $-3$。对 $(z,0)$，$q=0$、$s=1-|z|^2$，故
+$$
+K((z,0),(z,0))=\frac{3}{2\pi^2}(1-|z|^2)^{-5/2}.
+$$
+当 $|z|\to1$，主幂次是 $-5/2$。第一个极限点 $w\ne0$，是严格拟凸点；第二个极限点在 $w=0$，是弱点；用了对应的两个不同边界参数，不把两个位置视为拥有同样的切 Levi 形式。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** 先在纤维内积 $|w|^{2k}$，得 $\pi(1-|z|^2)^{(k+1)/m}/(k+1)$，再沿底圆盘令 $s=|z|^2$，得到
+$$
+\|z^j w^k\|^2=\frac{\pi^2}{k+1}\int_0^1s^j(1-s)^{(k+1)/m}\,ds .
+$$
+对于 $m=2,j=1,k=1$，指数是 $1$，后一个积分为 $\int_0^1 s(1-s)ds=1/6$，故结果为 $\pi^2/12$。如果把权指数误用成 $k/m$，这里就会得到不同的 Beta 积分，不能与直接纤维面积核对。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 权指数记为 $\alpha_k=2(k+1)$。对平面的高斯权 $e^{-\alpha_k|z|^2}$，极坐标与 $s=\alpha_k|z|^2$ 给
+$$
+\int_{\mathbb C}|z|^{2j}e^{-\alpha_k|z|^2}\,dA
+=\frac{\pi j!}{\alpha_k^{j+1}}.
+$$
+因此由角向正交与 Taylor 展开，底域核为 $K_k(z,\zeta)=\frac{\alpha_k}{\pi}e^{\alpha_k z\bar\zeta}$。置 $q=e^{2z\bar\zeta}w\bar\eta$，由于两点是内点，
+$$
+|q|< e^{2\Re(z\bar\zeta)-|z|^2-|\zeta|^2}=e^{-|z-\zeta|^2}\le1.
+$$
+故整域核为
+$$
+\frac{2}{\pi^2}e^{2z\bar\zeta}\sum_{k\ge0}(k+1)^2q^k
+=\frac{2}{\pi^2}e^{2z\bar\zeta}\frac{1+q}{(1-q)^3}.
+$$
+无界底域不妨碍这个分解；高斯权正是纤维体积在底变量中附带的因子。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 令纤维坐标均为零时，(15.2) 仅留下 $k=0$，故核为 $K_0(z,\zeta)/\pi$，底域权是 $R^2$。在两纤维坐标处各求一次所给导数，然后置零，恰好留下 $k=1$，所以混合导数为 $2K_1(z,\zeta)/\pi$，底域权是 $R^4$。局部一致收敛保证这里的幂级数可按变量提系数。比如单位二维球的底圆盘，$R^2=1-|z|^2$，两个加权核由 (15.3) 分别给 $2/(\pi(1-z\bar\zeta)^3)$ 与 $3/(\pi(1-z\bar\zeta)^4)$，它们并不相同。把整域核误当积域核，会漏掉权随纤维次数改变这一点。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 三个系数为 $1,2,-1$，所以 Hardy 范数平方是 $1+4+1=6$。边界值是 $1+2\zeta_1-\zeta_1\zeta_2$；常数项没有径向误差，另两项的次数分别为一和二。正交性给
+$$
+\|f(r\cdot)-f^\partial\|_2^2=4(1-r)^2+(1-r^2)^2.
+$$
+取 $r=1/2$，得到 $1+9/16=25/16$。也可直接写出误差为 $-\zeta_1+(3/4)\zeta_1\zeta_2$，两项平方和给同一结果。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 系数是 $a^m b^n$（$m,n\ge0$），所以
+$$
+\|f\|_{H^2}^2=\left(\sum_{m\ge0}|a|^{2m}\right)
+              \left(\sum_{n\ge0}|b|^{2n}\right)
+=\frac1{(1-|a|^2)(1-|b|^2)}
+$$
+在两参数绝对值都小于一时成立。若 $|a|=1$，但 $|z_1|<1$，仍有 $|az_1|<1$，所以该因子没有盘内极点。可是系数在 $n=0$ 的一列的绝对值全是一，使其平方不可和，故不在 $H^2$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** $f(0)=0$ 就是常数系数为零。在这个闭子空间中，$f(w)=\langle f,S_w-1\rangle$，因为从原核 $S_w$ 去掉常数项不会改变与 $f$ 的内积。这里 $S_w(w)=(3/4)^{-1}(8/9)^{-1}=3/2$，故
+$$
+\|S_w-1\|^2=S_w(w)-1=1/2 .
+$$
+Cauchy–Schwarz 得所求最大值为 $1/\sqrt2$。取 $f=\sqrt2(S_w-1)$，其范数是一、常数项为零，并在 $w$ 给出 $\sqrt2(3/2-1)=1/\sqrt2$，所以达到界。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** $\zeta_1^{-1}$ 与 $\zeta_1\zeta_2^{-1}$ 分别含负的一号和二号指数；对任一非负多重指标环面单项式作内积，至少在那个坐标留下非零指数，积分为零。这两项因指数向量不同彼此也正交，各自范数是一。剩余 $1+3\zeta_1^2$ 已在闭子空间中，故由平方范数的正交分解，它是唯一最佳近似，平方误差为二。对应全纯函数是 $1+3z_1^2$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 在归一化多圆盘面积下，单项式彼此正交，平方范数权重为 $\prod_j(\alpha_j+1)^{-1}\le1$。对 Taylor 部分和先积分，再按系数求和，得到 $\|f\|_{A^2}^2\le\|f\|_{H^2}^2$；对于一般全纯函数，等式中的面积权重也可由逐个内圆盘相位积分再把半径推到一得到，允许和为无穷。题给函数在域内局部绝对收敛，而
+$$
+\|f\|_{H^2}^2=\sum_{n\ge1}\frac1n=\infty,\qquad
+\|f\|_{A^2}^2=\sum_{n\ge1}\frac1{n(n+1)}=1 .
+$$
+最后一式将通项拆为 $1/n-1/(n+1)$ 后相消。因此包含是严格的。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** $d=3,\alpha=(1,2,1),|\alpha|=4$，所以 $m_\alpha=(2!)(1!2!1!)/6!=1/180$。体积归一化的 Bergman 权重为 $3m_\alpha/(3+4)=1/420$。逐个乘坐标后，公式 (17.3) 给三个平方范数比例 $2/7,3/7,2/7$。它们的和为一，与球面上三坐标模平方之和为一相符。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 若 $a_j$ 是 $z_j$ 的系数，则 $\partial_j f(0)=a_j$，而球的范数包含一项 $\sum_j|a_j|^2/d$，其他幂的贡献非负。故
+$$
+\left|\sum_j b_j a_j\right|
+\le\left(d\sum_j|b_j|^2\right)^{1/2}\|f\|_{H^2}.
+$$
+记 $\|b\|=(\sum_j|b_j|^2)^{1/2}$；当 $b\ne0$ 时，$f(z)=\sqrt d\sum_j\bar b_jz_j/\|b\|$ 范数为一且给出 $\sqrt d\,\|b\|$，故这是准确范数。若 $b=0$，泛函为零。多圆盘的每个 $z_j$ 权重都是一，同一证明给范数 $\|b\|$，把该极值函数里的 $\sqrt d$ 改为一即可。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 对任意多重指标，(17.3) 的比例 $(\alpha_j+1)/(d+|\alpha|)$ 不超过一，各单项式经坐标乘法后仍互相正交，所以对任意函数的算子范数至多一。取 $\alpha=n e_j$（$e_j$ 为第 $j$ 个坐标指标），比例 $(n+1)/(d+n)\to1$，故范数正好一。取常数时比例只有 $1/d<1$，所以不是等距映射。再取另一个坐标 $\ell\ne j$ 的 $\alpha=n e_\ell$，比例变成 $1/(d+n)\to0$，故不可能给所有函数一个正的统一范数下界比例。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 系数只在 $\alpha=(n,0,\ldots,0)$ 非零且等于一。若 $d=1$，Hardy 权重恒为一，Bergman 权重为 $1/(n+1)$，所以两种范数平方都发散。对 $d\ge2$，给定积分式与 (17.1) 给
+$$
+m_{n e_1}=(d-1)\int_0^1 t^n(1-t)^{d-2}\,dt .
+$$
+和与非负积分可交换。使用 $\sum_{n\ge0} t^n=(1-t)^{-1}$，得到 Hardy 范数平方 $(d-1)\int_0^1(1-t)^{d-3}\,dt$：$d=2$ 发散，$d\ge3$ 等于 $(d-1)/(d-2)$。Bergman 权重为
+$$
+\frac{d\,n!(d-1)!}{(n+d)!}
+=d\int_0^1 t^n(1-t)^{d-1}\,dt .
+$$
+同样交换求和和积分得到 $d\int_0^1(1-t)^{d-2}\,dt$，在 $d\ge2$ 有限且等于 $d/(d-1)$。这些计算使用的是球内的体积概率测度，不额外带面积常数。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 路径上 $\|w\|^2=r^2$，每个坐标的模平方是 $r^2/d$。因此球的 Hardy 取值范数平方是 $(1-r^2)^{-d}$，在 $r\uparrow1$ 时发散；多圆盘的相应读数是 $(1-r^2/d)^{-d}$，趋于有限的 $(1-1/d)^{-d}$。路径终点虽到达球面，对 $d>1$ 仍在多圆盘内部。更重要的是，两个取值泛函是对不同 Hardy 单位球取上确界：一个用球面测度，另一个用环面测度。域的包含并不意味着这两个单位球相同，所以两个结果不矛盾。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解 18.1。** 对任意 $z,w$ 与 $0<t<1$，全纯圆盘 $g(\zeta)=z+\frac{\zeta}{t}(w-z)$ 将 $0,t$ 分别送到 $z,w$。其像无需落在某个固定有界域，因为目标是 $\mathbb C^n$。于是 $0\le k_{\mathbb C^n}(z,w)\le\rho(0,t)=\operatorname{artanh}t$，令 $t\downarrow0$ 得零。由 $0\le c\le k$，$c_{\mathbb C^n}$ 也恒为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解 18.2。** 记 $s=\sqrt{1-r^2}$。因为 $\langle b,a\rangle=0$，有 $\Phi_a(b)=(r,-sr)$，其范数为 $\eta=r\sqrt{2-r^2}$，满足 $\eta<1$（因 $1-\eta^2=(1-r^2)^2>0$）。所以 $k_{\mathbb B^2}(a,b)=\operatorname{artanh}\eta$。取单位向量 $e=(r,-sr)/\eta$，圆盘 $\zeta\mapsto\Phi_a(\zeta e)$ 在 $0,\eta$ 分别到达 $a,b$；这段的长恰是所求距离。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解 18.3。** 标量函数 $\langle g(\zeta),e\rangle$ 由 Cauchy–Schwarz 取值在圆盘，固定零并把 $r$ 送到 $r$，故 Schwarz 引理的取等情形迫使它等于 $\zeta$。令 $h(\zeta)=g(\zeta)-\zeta e$，则正交性给 $\|h(\zeta)\|_2^2\le 1-|\zeta|^2$。对任一固定圆盘内点和充分大的 $R<1$，每个分量在 $|\zeta|=R$ 上的模不超过 $\sqrt{1-R^2}$，最大模原理把这个界推到圆内。令 $R\uparrow1$ 得各分量皆零，故 $g(\zeta)=\zeta e$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解 18.4。** 定义 $P(z)=\langle\Phi_a(z),e\rangle$。它是球到圆盘的全纯映射，且 $P(j(\zeta))=\langle\zeta e,e\rangle=\zeta$，因为 $\Phi_a$ 为对合。对任意 $\alpha,\beta$，$j$ 的收缩给 $k_{\mathbb B^n}(j(\alpha),j(\beta))\le\rho(\alpha,\beta)$；用 $P$ 的收缩及左逆等式得反向不等式，所以为等距。因球上两种距离相同，对 Carathéodory 距离结论也成立。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解 18.5。** 将 $0,z$ 放入 $F$ 的收缩不等式，得 $\operatorname{artanh}\|F(z)\|_2\le\operatorname{artanh}\|z\|_2$，故模长收缩。例 $F(z_1,z_2)=(z_1,z_2^2)$ 非线性，但 $\|F(z)\|_2^2=|z_1|^2+|z_2|^4\le\|z\|_2^2<1$，在 $z_2=0$ 时处处取等。沿一条直线取等不迫使球到自身的映射处处线性。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解 19.1。** 同一个点 $(t,t)$ 的欧氏范数是 $\sqrt2\,t$、最大范数是 $t$，所以两域中的距离依次为 $\operatorname{artanh}(\sqrt2\,t)$ 与 $\operatorname{artanh}t$。前者严格较大。全纯包含映射的方向是 $\mathbb B^2\hookrightarrow\mathbb D^2$，故应当从球的较大读数缩到多圆盘的较小读数，所得恰与收缩方向一致。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解 19.2。** 在球中，$e_1$ 平行于 $a$，而 $e_2$ 正交，式（19.2）给出 $1/(1-r^2)$ 与 $1/\sqrt{1-r^2}$。在多圆盘中，两个数则是 $1/(1-r^2)$ 与 $1$。若有比例，第一对强制比例为一；但第二对因 $r\ne0$ 而不等。所以在同一坐标下不是常数倍。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解 19.3。** 可取 $g_1(\zeta)=(\zeta,\zeta/4)$ 与 $g_2(\zeta)=(\zeta,\zeta^2/2)$。二者均取值多圆盘，满足给定的两个端点，又显然不同。第一坐标投影是二者的左逆，故各自的距离收缩和第一投影的收缩合起来迫使所有点对等距。单位球中，若 $g(0)=0$ 且 $g(r)=r e$（$r=\|g(r)\|_2>0$），在相同归一化下练习 18.3 却强制 $g(\zeta)=\zeta e$。多圆盘的第二坐标可独立变化，球的欧氏平方和则会在圆周上把剩余分量压到零。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解 19.4。** 迭代 $N$ 次得到 $(z_1,z_2+Nc z_1^2)$，因为第一分量从不改变。若整个映射将多圆盘送入自身，则所有迭代均应如此。取任一固定 $0<|z_1|<1$、$z_2=0$，第二分量的模随 $N$ 无界，矛盾。这正是引理 19.3 的首个非线性项累计机制在本例的精确形式；一般情形不能固定其他分量不动，故改用同次系数的 Cauchy 上界。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解 19.5。** $T=DH(0)$ 是复线性等距，故单射；定义域与值域同维，所以满射。由定理 19.4 证明中的对偶极点论证，$T$ 只有逐坐标相位与置换，因而 $T^{-1}$ 也把多圆盘送到它自身。$T^{-1}\circ H$ 是全纯自映射，固定零且导数为 $I$。Cartan 唯一性没有要求这个复合预先满射，因此它必是恒等，得 $H=T$ 并顺带推出满射。
+
+</div>
+
+## 第二十章
+
+[返回章末习题](20_global_laurent_series_and_logarithmic_convex_extension.md#习题)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解 20.1。** 若两点 $x,y$ 的和有限，记 $A_\alpha=|c_\alpha|e^{\langle\alpha,x\rangle}$、$B_\alpha=|c_\alpha|e^{\langle\alpha,y\rangle}$。在 $(1-t)x+ty$ 的每项为 $A_\alpha^{1-t}B_\alpha^t$。当 $0<t<1$，Hölder 不等式给
+$$
+\sum_\alpha A_\alpha^{1-t}B_\alpha^t
+\le\Big(\sum_\alpha A_\alpha\Big)^{1-t}\Big(\sum_\alpha B_\alpha\Big)^t<\infty .
+$$
+端点已假定有限，故该集合凸。若在二变量中仅取 $c_{(k,k)}=2^{-k}/k^2$、$k\ge1$，则和在 $x+y\le\log2$ 时有限，超过直线后通项不再趋零。确实可包含一整条边界，因而未必开。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解 20.2。** 把第二对数坐标除以 $2$，恰得到例中的两臂，所以凸包为 $x<1$、$y<2$、$2x+y<2$。最后一个不等式等价于 $|z_1^2z_2|<e^2$。函数
+$$
+f(z_1,z_2)=\frac1{1-e^{-2}z_1^2z_2}
+$$
+在凸包内全纯。对数边界点 $(1/2,1)$ 对应正半径点 $(e^{1/2},e)$。固定第一坐标，从第二坐标的较小实值趋近这个点，分母趋零而分子不变，所以不能在那里全纯延拓。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解 20.3。** 记 $w=z_1z_2$。在 $|w|<1$，
+$$
+(1-w)^{-1}=\sum_{k\ge0}w^k=\sum_{k\ge0}z_1^kz_2^k .
+$$
+故只有 $(k,k)$、$k\ge0$ 的系数为 $1$。在 $|w|>1$，
+$$
+(1-w)^{-1}=-w^{-1}(1-w^{-1})^{-1}=-\sum_{k\ge1}z_1^{-k}z_2^{-k}.
+$$
+故只有 $(-k,-k)$、$k\ge1$ 的系数为 $-1$。给半径取对数，两个允许区域位于 $x+y=0$ 的两侧，中间没有共同开盒可将 Laurent 系数粘在同一个连通域内。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解 20.4。** 对指数 $(-2,3)$ 应选角 $(-1,2)$，式 (20.1) 给 $|c_{(-2,3)}|\le A e^{-8}$。一般指数 $(u,v)$ 选第一坐标与 $u$ 同号、第二坐标与 $v$ 同号的角，得 $|c_{(u,v)}|\le A e^{-|u|-2|v|}$。在题给小盒中，单项式的模至多 $e^{|u|/2+|v|}$，所以统一总和上界为
+$$
+A\sum_{u,v\in\mathbb Z} e^{-|u|/2-|v|}
+=A\frac{1+e^{-1/2}}{1-e^{-1/2}}\,\frac{1+e^{-1}}{1-e^{-1}} .
+$$
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解 20.5。** 在 $z=1$，绝对值和是收敛的 $\sum 1/k^2$。在 $0<r<1$ 可逐项求导，
+$$
+F'(r)=\sum_{k\ge1} r^{k-1}/k .
+$$
+任取有限项和，它随 $r\uparrow1$ 趋到对应调和部分和；这些部分和无上界且所有项非负，所以 $F'(r)$ 趋正无穷。若 $F$ 延拓全纯，导数在 $1$ 附近连续并局部有界，矛盾。单位圆盘去掉零点的对数区域 $x<0$ 已凸，绝对收敛边界点 $x=0$ 不在开凸包内，故定理未许诺延拓到那里。
+
+</div>
+
+## 第二十一章
+
+[返回章末习题](21_reinhardt_holomorphic_hulls_and_boundary_obstructions.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解 21.1。** 由定理 21.2，凸包是 $0\le x\le1,\ y=2x$ 的整条对数线段上所有相位的并。单项式 $z_2/z_1^2$ 在 $K$ 上模为 $1$，故凸包上 $y-2x\le0$；其逆 $z_1^2/z_2$ 同样给 $2x-y\le0$。用 $z_1$ 与 $z_1^{-1}$ 又可从两侧限制 $0\le x\le1$，而环面最大模的对数凸性已保证所有中间环面确实填入。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解 21.2。** 三个对数点的实凸包是闭三角形 $x\ge0,\ y\ge0,\ x+2y\le2$，其整个相位逆像就是全纯凸包。单项式 $z_1z_2^2$ 在任一环面上的模为 $e^{x+2y}$，在 $K$ 上最大为 $e^2$。题给点的指数为 $1+2(3/4)=5/2>2$，故所有对应相位都被这个单项式排除。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解 21.3。** 取 $m_k=(-\lfloor\sqrt2\,k^2\rfloor,k^2)$，定义
+$$
+F(z_1,z_2)=\sum_{k\ge1}z_1^{-\lfloor\sqrt2\,k^2\rfloor}z_2^{k^2}.
+$$
+各项的模的对数是 $k^2(y-\sqrt2 x)+(\sqrt2 k^2-\lfloor\sqrt2 k^2\rfloor)x$。在域内任一紧集上，第一项至多 $-\delta k^2$，第二项绝对值至多 $\sup|x|$，所以级数正规收敛。在题给路径上，各项是 $e^{-tk^2}$，均正，且对每个固定 $k$ 趋于 $1$。任意长的有限部分和提供发散下界，故 $F$ 不能延拓过 $q$。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解 21.4。** 在 $(\mathbb C^*)^2$ 中，正一次幂 $z_j$ 强制 $|z_j|\le r_j$，负一次幂 $z_j^{-1}$ 强制 $|z_j|\ge r_j$，故凸包恰是 $K$。在 $\mathbb C^2$，负幂已不是允许测试。坐标函数只把凸包限制在闭多圆盘 $|z_j|\le r_j$；对任一整函数逐坐标用最大模原理，先把一维的内点推到边界，再把另一维推到边界，得闭多圆盘内的值均不超过在 $K$ 上的最大模。故 $\mathbb C^2$ 中凸包是整个闭多圆盘。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解 21.5。** 写 $\omega=q_1q_2$，取 $F_q(z)=1/(1-z_1z_2/\omega)$。因为域内 $|z_1z_2/\omega|<1$，分母不为零；在路径 $(r q_1,q_2)$ 上，$r\uparrow1$ 时值为 $1/(1-r)$，故不能延拓过 $q$。同一边界上的点 $(-q_1,q_2)$ 使分母成为 $2$，因此原分式在此点邻域已全纯。逐点障碍依赖边界点的相位，不能用这个单个几何级数挡住整条边界；推论 21.4 用可数个稠密条件另造一个函数才做到这一点。
+
+</div>

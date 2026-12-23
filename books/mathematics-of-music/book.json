@@ -64,6 +64,46 @@
       "title": "第十章　沿音级圆移动声部：前缀和的中位数"
     },
     {
+      "id": "equal-octave-divisions-and-farey-fifths",
+      "file": "11_equal_octave_divisions_and_farey_fifths.md",
+      "title": "第十一章　把八度切成几格，怎样给纯五度找最接近的一格"
+    },
+    {
+      "id": "syntonic-comma-and-weighted-meantone",
+      "file": "12_syntonic_comma_and_weighted_meantone.md",
+      "title": "第十二章　音差被抹掉以后，五度与大三度怎样分担误差"
+    },
+    {
+      "id": "dynamic-time-warping-for-performances",
+      "file": "13_dynamic_time_warping_for_performances.md",
+      "title": "第十三章　同一句旋律弹得快慢不同，怎样把时间重新对齐"
+    },
+    {
+      "id": "sparse-score-alignment-with-affine-gaps",
+      "file": "14_sparse_score_alignment_with_affine_gaps.md",
+      "title": "第十四章　漏音和装饰音，为什么不能都交给时间拉伸"
+    },
+    {
+      "id": "short-time-fourier-windows-and-overlap-synthesis",
+      "file": "15_short_time_fourier_windows_and_overlap_synthesis.md",
+      "title": "第十五章　短时 Fourier 分帧与重叠相加重建"
+    },
+    {
+      "id": "phase-differences-and-local-pitch-frequency",
+      "file": "16_phase_differences_and_local_pitch_frequency.md",
+      "title": "第十六章　从相邻帧的相位差估计局部音高"
+    },
+    {
+      "id": "missing-fundamental-and-autocorrelation-period",
+      "file": "17_missing_fundamental_and_autocorrelation_period.md",
+      "title": "第十七章　基频谱线缺了，自相关还能认出多长的周期"
+    },
+    {
+      "id": "real-cepstrum-and-harmonic-envelopes",
+      "file": "18_real_cepstrum_and_harmonic_envelopes.md",
+      "title": "第十八章　倒谱怎样把重复间隔同平滑包络分开"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

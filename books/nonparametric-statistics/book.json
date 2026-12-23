@@ -64,6 +64,86 @@
       "title": "第十章　光滑到什么程度，让独立的读数来检验"
     },
     {
+      "id": "boundary-kernel-density-and-reflection",
+      "file": "11_boundary_kernel_density_and_reflection.md",
+      "title": "第十一章　密度估计到了边界，核的一半去了哪里"
+    },
+    {
+      "id": "lepski-pointwise-bandwidth-selection",
+      "file": "12_lepski_pointwise_bandwidth_selection.md",
+      "title": "第十二章　不知道真实偏差时，怎样比较不同带宽"
+    },
+    {
+      "id": "two-point-lower-bounds-and-pointwise-density",
+      "file": "13_two_point_lower_bounds_and_pointwise_density.md",
+      "title": "第十三章　不是带宽选坏了：有些密度差异本来就难看见"
+    },
+    {
+      "id": "assouad-and-integrated-density-rates",
+      "file": "14_assouad_and_integrated_density_rates.md",
+      "title": "第十四章　每个小格都难猜一点，整条曲线就不可能猜得太准"
+    },
+    {
+      "id": "weighted-isotonic-regression-and-pava",
+      "file": "15_weighted_isotonic_regression_and_pava.md",
+      "title": "第十五章　读数上下抖动时，怎样拟合一条不会下降的曲线"
+    },
+    {
+      "id": "isotonic-adaptation-to-constant-blocks",
+      "file": "16_isotonic_adaptation_to_constant_blocks.md",
+      "title": "第十六章　平台的位置不必预先知道，误差也能跟着平台变小"
+    },
+    {
+      "id": "natural-cubic-smoothing-splines",
+      "file": "17_natural_cubic_smoothing_splines.md",
+      "title": "第十七章　曲线不必穿过每次读数，怎样准确地惩罚弯曲"
+    },
+    {
+      "id": "smoothing-spline-risk-gcv",
+      "file": "18_smoothing_spline_risk_gcv.md",
+      "title": "第十八章　怎么选平滑程度，而不是只看哪条曲线贴得紧"
+    },
+    {
+      "id": "gaussian-sequence-sobolev-minimax",
+      "file": "19_gaussian_sequence_sobolev_minimax.md",
+      "title": "第十九章　频率一项项加进去，为什么整体误差反而会变大"
+    },
+    {
+      "id": "pinsker-linear-shrinkage-and-constants",
+      "file": "20_pinsker_linear_shrinkage_and_constants.md",
+      "title": "第二十章　不是留或删两种选择，怎样把每个系数缩到合适大小"
+    },
+    {
+      "id": "density-deconvolution-identifiability",
+      "file": "21_density_deconvolution_identifiability.md",
+      "title": "第二十一章　把仪器噪声从分布里拿掉，哪部分原本就看不见"
+    },
+    {
+      "id": "fourier-cutoffs-and-deconvolution-rates",
+      "file": "22_fourier_cutoffs_and_deconvolution_rates.md",
+      "title": "第二十二章　反卷积时，最高的频率该留下多少"
+    },
+    {
+      "id": "empirical-cdf-bands-and-exact-ks",
+      "file": "23_empirical_cdf_bands_and_exact_ks.md",
+      "title": "第二十三章　给整条经验分布一根误差带，而不是只保一个刻度"
+    },
+    {
+      "id": "quantile-inversion-and-order-statistic-intervals",
+      "file": "24_quantile_inversion_and_order_statistic_intervals.md",
+      "title": "第二十四章　从分布误差带反读分位数，何时还能得到一根短区间"
+    },
+    {
+      "id": "honest-density-intervals-and-adaptation-limits",
+      "file": "25_honest_density_intervals_and_adaptation_limits.md",
+      "title": "第二十五章　估计能适应粗细，区间为什么不能总跟着缩短"
+    },
+    {
+      "id": "adaptive-density-intervals-with-detectable-bias",
+      "file": "26_adaptive_density_intervals_with_detectable_bias.md",
+      "title": "第二十六章　偏差如果能在相邻尺度上看见，就可以给它留位置"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

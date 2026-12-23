@@ -19,6 +19,17 @@
 11. [硬核点图：贴得太近不行，稍远却更常见](11_matern_hard_core_priority_thinning.md)
 12. [按预计到达率走钟，等候时间还能比较吗](12_conditional_clock_and_time_rescaling.md)
 13. [每个到达都可能带来新一串到达](13_subcritical_hawkes_clusters.md)
+14. [一串跟随的到达怎样改写波动频谱](14_hawkes_covariance_spectrum.md)
+15. [读数窗口拉长后，计数还能按平方根计算吗](15_hawkes_count_fluctuations.md)
+16. [把随机斑块叠起来，空白和覆盖如何分布](16_poisson_boolean_coverage_and_contact.md)
+17. [地图越大，测到的覆盖率能精确到多少](17_boolean_covered_volume_fluctuations.md)
+18. [有限 DPP 的包含、排除与混合条件核](18_finite_dpp_conditioning_and_schur_complements.md)
+19. [投影 DPP 的逐点抽样与一般核的谱混合](19_projection_dpp_sampling_and_spectral_mixture.md)
+
+20. [反复稀释再补点，怎样从加一个点的影响读出方差](20_poisson_thinning_semigroup_and_poincare.md)
+21. [同一张泊松点图，哪些波动会比另一些忘得更快](21_poisson_chaos_and_add_one_energy.md)
+22. [原有点会排斥新点，怎样写出加点强度](22_finite_gibbs_papangelou_and_gnz_identity.md)
+23. [不算整张点图的归一常数，也能估局部排斥](23_point_process_pseudolikelihood_and_dummy_score.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -30,4 +41,10 @@
 
 第十章在有限候选集用行列式构造负点对关联，区分子集权重、包含概率与点数分布。第十一章用标记泊松过程构造 Matérn II 型硬核点图，算出禁止近邻但在更远一圈增强点对的规律。
 
-第十二章用条件速率重标等待时间，说明永久等待和标记的处理。第十三章用亚临界泊松簇构造平稳线性自激过程，区分背景、直接后继和整簇强度，并计算指数核的启动过程。
+第十二章用条件速率重标等待时间，说明永久等待和标记的处理。第十三章用亚临界泊松簇构造平稳线性自激过程，区分背景、直接后继和整簇强度，并计算指数核的启动过程。第十四章通过整簇复振幅推导平稳协方差谱，第十五章用窗口交叠得到长窗方差、正态波动与多个窗口的联合极限。
+
+第十六章用标记泊松点过程处理随机集合覆盖，计算空隙、两点协方差与接触距离；第十七章用窗口重叠和有限程独立推导覆盖率方差与中心极限，并区分平均覆盖和形状相关性。
+
+第二十章用可逆的泊松稀释补点半群和 Mecke 对称能量式证明 Poincaré 界；第二十一章在有限强度下以指数生成函数构造全部正交混沌，计算半群衰减及添点能量的阶数权重。
+
+第二十二章以 Poisson 参考构造有限斥性 Gibbs 点图，用加点相容性和 GNZ 公式控制阶乘矩。第二十三章从同一等式推出伪似然与独立虚拟点得分的无偏性、凹性和密集虚拟点的条件均方极限。

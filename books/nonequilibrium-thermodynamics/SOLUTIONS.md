@@ -585,3 +585,381 @@ $$
 **练习 8.5 解答。** 由凸性、$g(0)=0$ 与 (8.4)，切线给出 $g(\theta)\ge -J\theta$。于是 $-\theta J-g(\theta)\le0$ 对所有 $\theta$ 成立，$\theta=0$ 达到零，故 $I(J)=0$。由 (8.6)，$I(-J)=I(J)+J=J$。这两个恒等式是凸变换的代数结论；要把 $I$ 识别为一般事件的实际指数，还须建立与上界相配的概率下界，不是只验证两个点的代数值就够了。
 
 </div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解。** $I_g(T)=X_T-X_0$ 恒成立，因而稳态期望是零。设初态为 $0$，令 $p(t)=\mathbb P(X_t=1\mid X_0=0)$，则 $p'=k(1-p)-kp=k-2kp$，$p(0)=0$，所以 $p(T)=(1-e^{-2kT})/2$。从 $1$ 出发变到 $0$ 的概率一样。于是 $I_g(T)^2$ 的期望就是异态概率 $(1-e^{-2kT})/2$，这也是方差。它有界，除以 $T$ 趋于零；这和 $g$ 为顶点函数 $f(i)=i$ 的差一致。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解。** 局部漂移改为 $j_{g'}=j_g+Qf$，稳态均值不变，因为 $\pi Q=0$。令 $\pi f=\sum_i\pi_i f(i)$，则 $h_{g'}=h_g-f+\pi f$ 既满足所需泊松方程又有零均值，故为唯一解。于是
+$$
+g'_{ij}+h_{g'}(j)-h_{g'}(i)
+=g_{ij}+h_g(j)-h_g(i),
+$$
+即校正后完全相同。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解。** 环的每点总流入率与流出率均为 $3$，故 $\pi$ 均匀。三个局部率分别为 $j_g(A)=2,j_g(B)=-1,j_g(C)=0$，故 $\overline j_g=1/3$。给 $h_g$ 取 $h_g(A)=1/3,h_g(B)=-1/3,h_g(C)=0$。每条顺向边校正后均为 $1/3$，逆向均为 $-1/3$，于是每点校正后的漂移是 $2/3-1/3=1/3$。该函数也有零均值，故确是命题 9.1 的解。每点局部平方率为 $2(1/3)^2+(1/3)^2=1/3$，对三个均匀稳态权重求和仍为 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解。** 稳态概率均为 $1/3$，故边电导是 $1/3,2/3,4/3$，电导倒数之和为 $3+3/2+3/4=21/4$。若只计第一条边，绕行增量为 $1$，公式 9.4 给方差率 $2/(21/4)=8/21$。若每条顺向通过都计 $1$，绕行增量变为 $3$，方差率乘上 $3^2$，得到 $24/7$。二者不能按「多算三条边就乘三」来换算，因为长时各净边流之间有关联。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解。** 若路径总流只依赖端点，闭走法与同一端点的零步走法有一样的总流，故闭走法之和为零。反过来，从固定根 $i_0$ 出发，定义 $f(i)$ 为到 $i$ 的一条走法之和。两条到同一终点的走法可以将第二条逆放后拼成闭走法，故结果不依赖走法，此处用上了增量反对称。把一条边 $i\to j$ 接在到 $i$ 的走法末尾，得 $f(j)=f(i)+g_{ij}$，所以所有路径之和皆为端点函数差。最后由定理 9.2，顶点函数差恰是长时方差率为零的条件。
+
+</div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 每点只有一条顺向和一条逆向边，每点的总流出率与总流入率相同，故均匀分布对所有 $F$ 是稳态。平均净流是 $k(e^{F/2}-e^{-F/2})$，在零点的导数为 $k$。基准时两个方向都可由相互独立的率 $k$ 的 Poisson 时钟构造，净跳数是两计数之差，方差为 $2kT$，所以长时方差率为 $2k=2L$。这里把整个环上的一切顺、逆跳都计入了同一个总流。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 令 $Z(F)=\sum_i\pi_i e^{F f(i)}$，取 $\pi_i(F)=\pi_i e^{F f(i)}/Z(F)$。对允许边，
+$$
+\pi_i(F)k_{ij}(F)
+=c_{ij}a_{ij}(F)e^{F(f(i)+f(j))/2}/Z(F)
+=\pi_j(F)k_{ji}(F),
+$$
+其中用到基准详细平衡和 $a_{ij}=a_{ji}$。于是它满足详细平衡，且由连通性是唯一稳态；每条边净流对所有允许的 $F$ 都是零。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 只有一条无向边，$c_{01}=\pi_0 k=k/2$。取 $g_{01}=1$，跳跃项是 $k/2$。局部漂移 $j_g=(k,-k)^\mathsf T$ 是 $Q$ 的特征向量，特征值 $-2k$，故
+$$
+\int_0^\infty\langle j_g,P_t j_g\rangle_\pi\,dt
+=\int_0^\infty k^2e^{-2kt}\,dt=k/2.
+$$
+二者抵消，$L=0$。这与两状态下所有反对称边增量都只是端点函数差吻合。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 在固定边序 $(AB,BC,CA,BD,DA)$ 下，两个环流向量是 $z^1=(1,1,1,0,0)^\mathsf T$、$z^2=(1,0,0,1,1)^\mathsf T$。设 $Z$ 以它们为列；它们张成零散度边空间：在 $C,D$ 各自两条边的流必须相等，$A,B$ 的守恒再决定共用边流等于二者之和。由于电导皆为 $1$，校正场是原始增量在零散度空间的普通正交投影，原始增量与校正量之差是顶点函数差。并且 $Z^\mathsf T g^a$ 是 $\mathbb R^2$ 中的第 $a$ 个单位向量 $e_a$，所以 $\widehat g^a=Z(Z^\mathsf T Z)^{-1}e_a$。由此得
+$$
+L=(Z^\mathsf T Z)^{-1}
+=\begin{pmatrix}3&1\\1&3\end{pmatrix}^{-1}
+=\frac18\begin{pmatrix}3&-1\\-1&3\end{pmatrix}.
+$$
+负的非对角项只说明一股力可令另一条计数方向上的流减小；耗散是总二次型。其两个特征值 $1/4,1/2$ 均正，故没有矛盾。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 未扰动时计数差由两个独立 Poisson 时钟给出，长时方差率 $a+b$。扰动后依然是均匀稳态，平均流为 $a e^{(\gamma+1/2)F}-b e^{(\gamma-1/2)F}$，在零点的导数为 $(a+b)/2+\gamma(a-b)$，并非 $(a+b)/2$。虽然乘上的对称因子是 $e^{\gamma F}$，正反率比也按 $e^F$ 改变，但基准已经有环流 $a-b\ne0$，不满足详细平衡，对称扰动可以在一阶直接改变既有净流。
+
+</div>
+
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 定义
+$$
+j(x,t)=e^{-t/\tau}j_0(x)-\frac{\kappa}{\tau}\int_0^t e^{-(t-s)/\tau}u_x(x,s)\,ds .
+$$
+它满足第二式与初值。令 $R=c u_t+j_x$，则
+$$
+\tau R_t+R=c(\tau u_{tt}+u_t)+(\tau j_t+j)_x
+=cD u_{xx}-\kappa u_{xx}=0 .
+$$
+由 $R(\cdot,0)=0$ 得 $R=0$，即第一式也成立。若没有初始兼容条件，这个同一计算只能给 $R(t)=e^{-t/\tau}R(0)$，并不保证准确的能量守恒。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** $D=\kappa/c=4$，$v=\sqrt{D/\tau}=4$。由（11.4），$\lambda_\pm=-2\pm 2\sqrt{1-4\xi^2}$。故 $\xi=1$ 时为 $-2\pm2i\sqrt3$，$\xi=2$ 时为 $-2\pm2i\sqrt{15}$。零波数给空间平均温度恒定，而平均热流以 $e^{-4t}$ 乘其初值；后一结论需从原通量方程取平均。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 取任一非零 $u$，令 $j=\pm\sqrt{c\kappa/\tau}\,u$，则 $\sqrt{\tau/\kappa}|j|=\sqrt c\,|u|$，使推导中的平方差恰为零。此时 $e=c u^2$，$|u j|=\sqrt{c\kappa/\tau}u^2=v e$。所以若要对所有实数点值统一控制同一个 $|p|/e$，常数不能小于 $v$；这个代数取等检验本身不是关于某一特定初始脉冲达到何处的结论。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 将给定解与零解比较。任取 $x_*>R+vt$，选 $\delta>0$ 足够小使 $x_*-vt-\delta>R$，于是比较定理的整个初始区间上都一致，结论给 $u,j$ 在时刻 $t$ 的 $x_*$ 处均为零。左边用对称的不等式 $x_*<-R-vt$，得到所求支撑界。若只给初始温度为零而初始通量有非零梯度，第一式随即给 $u_t(x,0)=-j_x(x,0)/c$，该处可以立即从零开始改变。控制温度的传播锥需要完整初值，而不能只看初始温度。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 此时重根为 $-1/(2\tau)$，所以振幅形如 $(A+Bt)e^{-t/(2\tau)}$。由给定的振幅和时间导数初值解得 $A=0,B=1$，故振幅为 $t e^{-t/(2\tau)}$。可选 $j_0(x)=-(c/\xi)\sin(\xi x)$；其导数为 $-c\cos(\xi x)$，所以 $-j_0'/c$ 正是振幅一的初始余弦温度速度。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 若 $u_0=U$、$j_0=J$ 为常数，空间梯度恒零。于是 $u_\tau=u_F=U$，$j_F=0$，$q=j_\tau=J e^{-t/\tau}$。设周期长为 $L$，则
+$$
+\|q\|_{L^2(0,\infty;L^2)}^2=LJ^2\int_0^\infty e^{-2t/\tau}dt=LJ^2\tau/2 .
+$$
+温度误差恒零，因为这个初始通量没有散度，不改变局部守恒；热流却保留了一份 $\sqrt{\tau/2}\|J\|_2$ 的时空初层。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** $u_F=e^{-Dk^2 t}\sin(kx)$，所以 $j_F=-\kappa k e^{-Dk^2t}\cos(kx)$，$(j_F)_t=\kappa D k^3 e^{-Dk^2t}\cos(kx)$。利用 $\|\cos(k\,\cdot)\|_2^2=\pi$ 得
+$$
+L_t=\frac1\kappa\int_0^t \kappa^2 D^2 k^6\pi e^{-2Dk^2s}\,ds
+=\frac{\kappa D\pi k^4}{2}(1-e^{-2Dk^2t}).
+$$
+而 $\|(u_0)_{xx}\|_2^2=\pi k^4$，故随 $t\to\infty$ 正好达到定理给的上界。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 写 $d=D\xi^2$。对固定 $d$，$\sqrt{1-4\tau d}=1-2\tau d-2\tau^2d^2+O(\tau^3)$，故
+$$
+\lambda_{\mathrm{slow}}=-d-\tau d^2+O(\tau^2),\qquad
+\lambda_{\mathrm{fast}}=-1/\tau+d+O(\tau).
+$$
+若快根系数为 $B$，由初始条件有 $B=(-d A-\lambda_{\mathrm{slow}} A)/(\lambda_{\mathrm{fast}}-\lambda_{\mathrm{slow}})$，分子是 $O(\tau)$、分母的模为 $O(\tau^{-1})$ 且有同阶下界，故 $B=O(\tau^2)$。这里 Taylor 展开的无量纲量是 $\tau D\xi^2$。若波数随 $\tau$ 增大，甚至可进入判别式为负的区间，不能把固定波数的展开用作全频率一致估计。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 令 $C_*=L_\infty$，$K_*=(B+\sqrt{B^2+cC_*})/c$，则（12.4）给 $N_T\le\tau K_*$。在命题证明的积分不等式中去掉两个非负末态项，再令 $T\to\infty$，得
+$$
+\|\widetilde q\|_{L^2(0,\infty;L^2)}\le
+\tau\sqrt{\kappa(2B K_*+C_*)}.
+$$
+用（12.3）加回指数初层，$q$ 的时空范数至多为这个界加上 $\sqrt{\tau/2}\|q_0\|_2$。准备好初值即 $q_0=0$ 时，没有指数初层且 $B=0$，得到 $O(\tau)$；未准备但初值及其导数一致有界时，虽仍有修正量的 $O(\tau)$ 界，总通量误差通常只能保证 $O(\sqrt\tau)$。练习 12.1 表明后一阶确可取到。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 这个比较轨道是零，真实温度只有一个余弦模，设为 $u_\tau=a(t)\cos x$。因为 $j_0'=\cos x$，有 $a(0)=0,a'(0)=-1$。对充分小的 $\tau$，令 $\lambda_{\mathrm{slow}},\lambda_{\mathrm{fast}}$ 为（11.4）在 $D=\xi=1$ 的两根，解得
+$$
+a(t)=\frac{e^{\lambda_{\mathrm{fast}} t}-e^{\lambda_{\mathrm{slow}}t}}
+{\lambda_{\mathrm{slow}}-\lambda_{\mathrm{fast}}}.
+$$
+$\tau\lambda_{\mathrm{fast}}\to-1$、$\tau\lambda_{\mathrm{slow}}\to0$，且 $\tau(\lambda_{\mathrm{slow}}-\lambda_{\mathrm{fast}})\to1$。故 $a(\tau)/\tau\to e^{-1}-1\ne0$。因 $\|\cos\|_2=\sqrt\pi$，即使这里初始通量和它的导数都有界，温度误差在 $t=\tau$ 仍有非零的一阶项，统一的 $O(\tau)$ 幂次不能一般提高。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解答 13.1。** 非零计数为 $N_{12}=N_{23}=N_{32}=N_{21}=N_{13}=1$。分别用出边次数减入边次数，得到 $(1,0,-1)$，即起点加一、终点减一。若再增加 $3\to1$，新增散度为 $(-1,0,1)$，故总散度归零。经验流还要各除以 $T$，所以端点误差量级为 $1/T$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解答 13.2。** 新率取 $c/p$ 和 $c/(1-p)$，因为平稳时各自乘以相应停留率都为 $c$，净流为零。总指数代价为
+$$
+\Phi(c,pa)+\Phi(c,(1-p)b).
+$$
+仅在 $c=pa=(1-p)b$ 时两项同时为零，也即 $p=b/(a+b)$、$c=ab/(a+b)$。这恰是原链的平稳比例及其两向流量。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解答 13.3。** 要最大化 $cR-K_0(e^c-1)$，其导数为 $R-K_0 e^c$、二阶导数严格负。因 $R>K_0$，最优 $c=\log(R/K_0)>0$。代入得上界
+$$
+\exp[-T(R\log(R/K_0)-R+K_0)].
+$$
+即使某些时刻的实际总跳率远小于 $K_0$，也仍可使用这一个统一界；它不是对特定链计数分布的精确等式。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解答 13.4。** $\mu$ 为零的起点不能有正流，否则对应的 $\Phi(a,0)=+\infty$；故正流只能从 $i$ 发出。其他状态现在没有出流，平衡又不允许有入流，所以从 $i$ 发出的流也全为零。代价只剩 $\sum_j\Phi(0,k_{ij})=\sum_j k_{ij}$。初态为 $i$ 时，等到 $T$ 仍没有任何跳跃的概率恰为 $e^{-T\sum_j k_{ij}}$，该事件的占用和流正好就是目标值，指数一致。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解答 13.5。** 两状态都吸收意味着边集为空，且 $q=0$ 自动平衡，逐边和为空和，形式上对所有 $\mu$ 都给零代价。但从状态 $1$ 出发永远停在那里，所以除了 $\mu=\delta_1$ 外，远离该点的邻域的概率始终为零，对应无限代价。公式的下界证明需要能将目标引入同一强连通改率模型；断图中改变已有正边的率不能产生不存在的通路。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解答 14.1。** 令 $G(z)=\sqrt{az}-\sqrt{b(1-z)}$，则 $G(z_*)=0$。在 $z_*$，两项的根值都是 $\sqrt{ab/(a+b)}$，所以 $G'(z_*)=(a+b)/(2\sqrt{ab/(a+b)})$。由 Taylor 展开，
+$$
+J(z)=\frac{(a+b)^3}{4ab}(z-z_*)^2+O(|z-z_*|^3).
+$$
+两侧都从这个平方项起步，是因为先有差值 $G$ 在平稳点为零，再取平方。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解答 14.2。** $\pi=(1/3,1/3,1/3)$、每条无序边的电导为 $1/3$，故 $J(\mu)=(\sqrt{\mu_1}-\sqrt{\mu_2})^2+(\sqrt{\mu_2}-\sqrt{\mu_3})^2$。指定 $\mu$ 时，两条边都接一个零占用站点，故 $q^\circ$ 全为零；能量为 $1/2+1/2=1$。这并不强迫原始有限时间轨道完全没有换站，只是在给定占用极限下，最省代价的单位时间流量极限为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解答 14.3。** 对同一个 $\mu$，两条链使用同一个 $u_i=\sqrt{\mu(i)/\pi(i)}$。按无序边求差，
+$$
+J_2(\mu)-J_1(\mu)=\sum_{\{i,j\}}(c^{(2)}_{ij}-c^{(1)}_{ij})(u_i-u_j)^2\ge0.
+$$
+取等充要条件是在每一条电导严格增加的边上 $u_i=u_j$；电导未变的边没有额外要求。提高边速度压制了端点比率不同的异常占用，并不是所有指定占用都会严格变稀有。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解答 14.4。** 流平衡使各边的目标流只能都等于同一个 $c\ge0$。记 $d_i=\mu(i)k_i>0$，最小化 $\sum_i\Phi(c,d_i)$。对 $c>0$ 导数为 $\sum_i\log(c/d_i)$，从负无穷严格升到正无穷，所以唯一最小在 $c=(\prod_i d_i)^{1/m}$。代入后对数项的和为零，得 $J(\mu)=\sum_i d_i-mc$。此时的几何平均用整条环上的所有基准流，而没有成对反向边可局部平均。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解答 14.5。** 对每对邻态，两方向的基准依次为 $a/3,b/3$，交换后的流为 $b/3,a/3$。一对的代价为
+$$
+\Phi(b/3,a/3)+\Phi(a/3,b/3)=\frac{a-b}{3}\log(a/b).
+$$
+共有三对，总代价 $(a-b)\log(a/b)$。均匀占用本来就是平稳占用，可以选择原方向流得到代价零，所以单看占用的速率是零。若 $a=b$，互换没有改变流，联合代价也为零。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+取 \(r_i=e^{-\theta u_i}\)。对每条正边，\(e^{\theta(u_j-u_i)}r_j=r_i\)，故
+\[
+ (L_\theta r)(i)=(\lambda_i-\lambda_i+\theta c)r_i=\theta c\,r_i .
+\]
+这个向量严格正，所以 \(\psi=\theta c\) 是主特征值。新的速率乘子 \(e^{\theta(u_j-u_i)}r_j/r_i\) 等于 1；变化只来自路径的端点和确定项 \(cT\)，不需要改动动力学。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+\(L_\theta\) 每一行的和都等于
+\(\psi=a(e^\theta-1)+b(e^{-\theta}-1)\)，故 \({\bf1}\) 是主右特征向量。Doob 速率是 \(a_\theta=ae^\theta\) 和 \(b_\theta=be^{-\theta}\)。每点的总入率和总出率相等，因而平稳分布仍为均匀分布。总顺跳率为 \(a_\theta\)，逆跳率为 \(b_\theta\)，电流的均值除以 \(T\) 得 \(a_\theta-b_\theta=\psi'(\theta)\)。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+按 \(0,1\) 排列，
+\[
+ L_\theta=\begin{pmatrix}-1&1\\1&-1+\theta\end{pmatrix},
+ \qquad\psi(\theta)=\frac{-2+\theta+\sqrt{\theta^2+4}}{2}.
+\]
+最大根给出 \(r=(1,1+\psi)^\mathsf T>0\)，矩阵对称使归一化左向量为 \(r^\mathsf T/(r^\mathsf T r)\)，故 \(\pi^{\rm dr}_1=(1+\psi)^2/(1+(1+\psi)^2)\)。令 \(A=1+\psi\) 与 \(\Delta=\sqrt{\theta^2+4}\)，则 \(A+A^{-1}=\Delta\) 和 \(A-A^{-1}=\theta\)。于是
+\[
+ \pi^{\rm dr}_1=\frac{A}{A+A^{-1}}
+           =\frac12\left(1+\frac{\theta}{\Delta}\right)=\psi'(\theta).
+\]
+当 \(\theta>0\) 时，驱动链确实会提高在状态 1 的停留比例。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+均匀替代链的 \(\tilde\pi\) 仍均匀，目标为
+\[
+ \theta(\alpha-\beta)
+  -\alpha\log(\alpha/a)+\alpha-a
+  -\beta\log(\beta/b)+\beta-b .
+\]
+两偏导分别是 \(\theta-\log(\alpha/a)\) 和 \(-\theta-\log(\beta/b)\)，所以驻点为 \((ae^\theta,be^{-\theta})\)。Hessian 对角元为 \(-1/\alpha,-1/\beta\) 且非对角元为零，整个正象限上严格凹；驻点正，故它是唯一全局极大点。代入得 \(a(e^\theta-1)+b(e^{-\theta}-1)\)。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+令 \(P_T^{\rm dr}=e^{TQ^{\rm dr}}\)；端点联合质量与 \(\nu_i P_T^{\rm dr}(i,j)r_i/r_j\) 成正比。有限不可约连续时间链的 \(P_T^{\rm dr}(i,j)\) 收敛到 \(\pi^{\rm dr}_j\)：例如任一固定正时间的转移矩阵严格为正（沿有限正边路径且停留适当时间的概率为正），其 Perron–Frobenius 分解给出整数倍时间的收敛，剩余有界时段由平稳性和随机矩阵的最大范数收缩控制。归一化后极限为
+\[
+ \frac{\nu_i r_i}{\sum_h \nu_h r_h}\,
+ \frac{\pi^{\rm dr}_j/r_j}{\sum_h\pi^{\rm dr}_h/r_h}
+ =\frac{\nu_i r_i}{\sum_h\nu_h r_h}\,\frac{\ell_j}{\sum_h\ell_h}.
+\]
+驱动链的端点极限是 \(\nu_i\pi_j^{\rm dr}\)。第 3 题非零 \(\theta\) 时 \(r_0\ne r_1\)，两个状态都有正的驱动质量；将其按 \(1/r_j\) 重加权确会改变终点边际，所以两种端点极限不同，即使 \(\nu\) 是点质量也是如此。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+用向量 \((\sqrt{q^+},-\sqrt{q^-})\) 和 \((\sqrt{q^+}b_+,\sqrt{q^-}b_-)\) 的 Cauchy–Schwarz 不等式：
+\[
+ j^2\le(q^++q^-)(q^+b_+^2+q^-b_-^2).
+\]
+第一个向量非零，所以取等要求第二个向量是其倍数，即 \(b_+=-b_-\)。约束把这个倍数唯一固定为 \(j/(q^++q^-)=j/s\)（\(j=0\) 时两者皆零）。故最小值为 \(j^2/s\)。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+对 \(|x|<1\) 积分几何级数 \(1/(1-x^2)\)，得 \(\operatorname{artanh}x=\sum_{n\ge0}x^{2n+1}/(2n+1)\)。取 \(x=j/s\)，乘 \(2sx\) 得
+\[
+ j\log(q^+/q^-)=\frac{2j^2}{s}+\frac{2j^4}{3s^3}
+               +2s\sum_{n\ge2}\frac{(j/s)^{2n+2}}{2n+1}.
+\]
+各个附加项非负，若 \(j\ne0\)，四次项严格为正。于是 \(\sigma=2C\) 当且仅当每条边 \(j_e=0\)，也就是 \(\pi_i k_{ij}=\pi_j k_{ji}\) 对每条边都成立。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+用两个独立泊松时钟，速率分别为 \(a,b\)，顺钟鸣响走一步顺时针，逆钟鸣响走一步逆时针。它实现题给链；\(m\ge3\) 保证两向邻点不重合。故
+\[
+ J_T=N_a(T)-N_b(T),\qquad
+ \operatorname{Var}(J_T)=T(a+b),\qquad j_d=a-b.
+\]
+均匀 \(\pi\) 下每边净流和活动度为 \((a-b)/m,(a+b)/m\)，所以 \(C=(a-b)^2/(a+b)\)。当 \(a\ne b\)，更强的活动度界恰为真实方差，熵版本严格较小，因为 \(\sigma>2C\)。当 \(a=b\) 时，两个带分母的表达式不适用；取近相等的非平衡速率，熵界与真实方差之比 \(2C/\sigma\) 趋于 1。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+将各跳的状态差首尾相加，\(J_T=u(X_T)-u(X_0)\)，所以 \(|J_T|\le\max u-\min u\)。平稳性使两项同分布，因此均值为零。例取两态互跳速率均为 1，\(u(0)=0,u(1)=1\)，平稳分布各半。跃迁数是明确速率 1 的泊松计数；奇数次时端点不同，否则相同。由泊松生成函数，奇数概率为 \((1-e^{-2T})/2\)。于是 \(J_T^2\) 的期望即此概率，且均值为零，方差对 \(T>0\) 严格为正。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+各边的环向净流均为 \(2\)，每点的流出与流入差为零。选 \(\pi_i=1/3\)，令对应的跃迁率等于流量乘 \(3\)，该链不可约，且这个 \(\pi\) 满足平衡方程。只记第一条边时 \(j_d=2\)。其余各边虽不直接记录，仍贡献维持扰动的路径信息，具体为
+\[
+ C=\frac{4}{4}+\frac{4}{8}+\frac{4}{12}=\frac{11}{6},
+ \qquad \sigma=2\bigl[\log 3+\log(5/3)+\log(7/5)\bigr]=2\log7 .
+\]
+故两下界依次为 \(24T/11\) 和 \(4T/\log7\)。第一条较大，对应记录同一电流时可用更精细的活动度和净流量信息。
+
+</div>

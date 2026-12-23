@@ -847,3 +847,254 @@ $$
 例如 $u=3\pi/(2R)$ 时正弦为 $-1$，因而值为负。定理 11.1 要求真实谱有 $H^s$ 密度；单位点质量不满足该前提。即便满足前提，定理也只界定 $L^2$ 误差，没有给出逐点非负性，所以形式算例与定理并不矛盾。
 
 </div>
+
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 对 $w_{1/2,\lambda}(a)=\lambda a^{-1/2}/[\pi(a+\lambda^2)]$ 作 $a=x^2$，得到
+$$
+\int_0^\infty w_{1/2,\lambda}(a)\,da
+ =\frac{2\lambda}{\pi}\int_0^\infty \frac{dx}{x^2+\lambda^2}
+ =\frac2\pi [\arctan(x/\lambda)]_0^\infty=1.
+$$
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 同样换元得到
+$Y(t)=\frac{2\lambda}{\pi}\int_0^\infty e^{-tx^2}/(x^2+\lambda^2)\,dx$。
+对 $t>0$ 求导后减去 $\lambda^2Y(t)$，分母抵消，结果是 $-(2\lambda/\pi)\int_0^\infty e^{-tx^2}dx=-\lambda/\sqrt{\pi t}$。故 $(e^{-\lambda^2t}Y(t))'=-\lambda e^{-\lambda^2t}/\sqrt{\pi t}$。积分从零到 $t$，用 $Y(0)=1$，再作 $u=\lambda\sqrt{t'}$ 替换积分变量 $t'$，得 $e^{-\lambda^2t}Y(t)=1-(2/\sqrt\pi)\int_0^{\lambda\sqrt t} e^{-u^2}du=\operatorname{erfc}(\lambda\sqrt t)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 令 $B=G_0-G_\infty$、$\vartheta=\pi\alpha/2$、$q=\omega^\alpha$。低频时分母趋于 $\lambda^2$，故 $E''(\omega)\sim B\sin\vartheta\,\omega^\alpha/\lambda$；高频时分母同阶于 $q^2$，故 $E''(\omega)\sim B\lambda\sin\vartheta\,\omega^{-\alpha}$。对 $q/(q^2+2\lambda q\cos\vartheta+\lambda^2)$ 求导，分子是 $\lambda^2-q^2$、分母是原分母的平方。故只在 $q=\lambda$ 处从增转减，唯一峰频是 $\omega=\lambda^{1/\alpha}$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 令 $a=\lambda^{1/\alpha}b$。分母的三项各含共同因子 $\lambda^2$，而 $\lambda a^{\alpha-1}da$ 变成 $\lambda^2 b^{\alpha-1}db$，故 $w_{\alpha,\lambda}(a)\,da=w_{\alpha,1}(b)\,db$。指数变为 $e^{-t\lambda^{1/\alpha}b}$，给所求比例关系。于是 $t^\alpha Y_{\alpha,\lambda}(t)=\lambda^{-1}(\lambda^{1/\alpha}t)^\alpha Y_{\alpha,1}(\lambda^{1/\alpha}t)$，长尾系数就是 $\lambda=1$ 时的 $1/\lambda$ 倍。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 第五章给 $s\widetilde J(s)=1/[s\widetilde G(s)]=1/M(s)$。直接分解
+$$
+\frac1{M(s)}=\frac1{G_\infty}-
+ \left(\frac1{G_\infty}-\frac1{G_0}\right)
+ \frac{s^\alpha}{s^\alpha+\tilde\lambda},\qquad
+ \tilde\lambda=\lambda G_\infty/G_0 .
+$$
+因此 $J(t)=1/G_\infty-(1/G_\infty-1/G_0)Y_{\alpha,\tilde\lambda}(t)$。由 $Y(0)=1$、$Y(t)\to0$ 得 $J(0)=1/G_0$、$J(\infty)=1/G_\infty$，且 $J$ 单调增加。柔量的松弛参数一般不再是模量原先的 $\lambda$。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 在 $s\in[0,1]$ 上把指数一致地展开，逐项积分得 $\Phi(x)=1-x/2+x^2/6+O(x^3)$、$\Theta(x)=1/2-x/6+x^2/24+O(x^3)$。当 $a\downarrow0$，固定步长和应变增量，有 $z_{j+1}\to z_j+\Delta u$、$W_j(a)\to z_j\Delta u+(\Delta u)^2/2=\tfrac12[(z_j+\Delta u)^2-z_j^2]$。这与纯弹簧的应力更新及只储能不耗散的功完全一致。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 从（13.2）得 $z_{j+1}=1-e^{-1}$、$W_j=e^{-1}$。剩余储能是 $(1-e^{-1})^2/2$。令 $s=a(t-t_j)$，步内 $z=1-e^{-s}$，故已耗散量是
+$$
+\int_0^1(1-e^{-s})^2ds= -\tfrac12+2e^{-1}-\tfrac12e^{-2}.
+$$
+它非负（积分被积函数非负），且加上剩余储能确为 $e^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 当 $u'=0$，外功恒为零。设段长 $T$，$z(a,t)=e^{-at}z(a,0)$ 以段起点作零时刻。逐支计算 $\int_0^T a e^{-2at}z(a,0)^2dt=\tfrac12(1-e^{-2aT})z(a,0)^2$。对谱积分就是总耗散，恰是该段支路储能的减少。若保持应变直到 $T\to\infty$，所有 $a>0$，由单调收敛，原支路储能全转化为耗散；平衡弹簧的储能不变。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 记 $g=g_1+g_2$、$\bar a=(g_1a_1+g_2a_2)/g$。由 $e^{-ta}$ 对 $a$ 凸，误差 $g_1e^{-ta_1}+g_2e^{-ta_2}-g e^{-t\bar a}\ge0$；若 $t>0$ 且两速率不同，则严格为正。用平均速率作 Taylor 展开，线性项抵消，区间上的二阶导数至多为 $t^2e^{-ta_1}$。加权的平方偏差和为 $g_1g_2(a_2-a_1)^2/g$，故误差至多
+$$
+\tfrac12 t^2e^{-ta_1}\frac{g_1g_2}{g}(a_2-a_1)^2.
+$$
+当其中一份权重接近零，这个界自然减小。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 在每格 $r=u_h-u=(t-t_j)(t_{j+1}-t)\ge0$，故 $\|r\|_\infty\le h_{\max}^2/4$，且 $r$ 在每个节点为零。在节点 $t_n$ 处，平衡弹簧项差与 $K(0)r(t_n)$ 都消失；由（13.5）证明中的积分分部，离散加载的应力减准确应力为 $\int_0^{t_n}K'(t_n-s)r(s)ds\le0$。其绝对值至多为 $[M_\mu-K(t_n)]h_{\max}^2/4\le M_\mu h_{\max}^2/4$，既有符号也有二阶上界。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 此时 $F(t,s)=Q(t)Q(s)^T$，所以 $F(t,s)F(t,s)^T=I$。代入变分式得 $A(t)=Q(t)[I+e^{-t/\tau}(A(0)-I)]Q(t)^T$。初态为 $I$ 时始终是 $I$，聚合物应力为零。初态不平衡时原有构象会同时旋转和松弛。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** $A(t)=I+e^{-t/\tau}(A(0)-I)$，同一组正交特征向量给出 $a_i(t)=1+e^{-t/\tau}(a_i(0)-1)$。自由能的零仅对应所有特征值为一；若初态不平衡，任何有限 $t$ 有未消失的特征值偏差，所以只能渐近到零。无输入时，由定理 14.2 在每个有限时刻严格下降。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 线性流反向的算子范数按 Grönwall 有 $\|F(t,s)^{-1}\|_{\mathrm op}\le e^{M(t-s)}$，故最小奇异值至少为 $e^{-M(t-s)}$。令 $\delta=2M+1/\tau$，变分式两项对单位向量取二次型，给
+$$
+\lambda_{\min}(A(t))\ge e^{-\delta t}\lambda_{\min}(A(0))
++\frac{1-e^{-\delta t}}{1+2M\tau}.
+$$
+积分贡献不能忽略：它来自各时刻注入的平衡构象。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 此时 $\log\det A=0$，而 $\operatorname{tr}A=5/2$，故 $\Psi=\eta_{\mathrm p}/(4\tau)$。逆矩阵只交换两个对角项，所以 $\operatorname{tr}(A+A^{-1}-2I)=1$，耗散为 $\eta_{\mathrm p}/(2\tau^2)$。行列式记录两特征值的乘积，并不说明每个方向都已恢复平衡。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 记 $D_1=(L_1+L_1^T)/2$。对参数微分得 $A=I+\varepsilon B+O(\varepsilon^2)$，其中 $\dot B=2D_1-B/\tau,\ B(0)=0$。这也可由把 $I+\varepsilon B$ 代入原方程得到：剩余源项为 $O(\varepsilon^2)$，有限时间的线性演化保持该估计。故
+$$
+\sigma_{\mathrm p}(t)=\varepsilon\,\frac{2\eta_{\mathrm p}}\tau
+ \int_0^t e^{-(t-s)/\tau}D_1(s)\,ds+O(\varepsilon^2).
+$$
+这是指数松弛核记忆；它是小梯度的一阶响应，不是有限形变的完整张量方程。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** $s=2$ 给 $A_\infty=\bigl(\begin{smallmatrix}9&2\\2&1\end{smallmatrix}\bigr)$，行列式为 $9-4=5$。剪切应力为 $2\eta_{\mathrm p}/\tau$，第一法向应力差为 $(9-1)\eta_{\mathrm p}/\tau=8\eta_{\mathrm p}/\tau$。非零法向差与剪切黏度为常数并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** $1-e^{-u}=u+O(u^2)$，而 $1-(1+u)e^{-u}=u^2/2+O(u^3)$。因此 $A_{12}=g t+O(t^2)$，$A_{11}-1=g^2t^2+O(t^3)$。若 $g\ne0$，剪切分量先在一阶出现，法向分量差从二阶开始。若 $g=0$，二者均恒为平衡值。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** $\xi=1/4$ 时两对角主值为 $2,2/3$，且 $r=1/(4\tau)$，故聚合物平面伸长黏度为 $(\eta_{\mathrm p}/\tau)(2-2/3)\cdot4\tau=16\eta_{\mathrm p}/3$。在 $\xi=1/2$，两个对角分量从 $1$ 出发分别为 $1+u$ 与 $1/2+(1/2)e^{-2u}$；没有有限稳态也不妨碍任意有限时刻求出解。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 逆矩阵为 $\frac15\bigl(\begin{smallmatrix}1&-2\\-2&9\end{smallmatrix}\bigr)$，所以 $\operatorname{tr}(A+A^{-1}-2I)=10+2-4=8$，耗散为 $4\eta_{\mathrm p}/\tau^2$。由 $D_{12}=D_{21}=g/2$，输入功为 $\sigma_{\mathrm p}:D=\eta_{\mathrm p}g^2=4\eta_{\mathrm p}/\tau^2$，恰抵消，符合稳态自由能不变。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 令 $s=\tau g>0$，仍以 $u=t/\tau$ 记时间。$A_{22}=1$，反向后的剪切分量解为 $A_{12}=-s+2s e^{-u}$，在 $u=\log2$ 唯一变号。对 $A_{11}-1-2s^2$ 写方程，初值为零，右边常数项约去后为 $-4s^2e^{-u}$，积分因子给 $A_{11}=1+2s^2-4s^2ue^{-u}$。因此 $t=\tau\log2$ 时 $N_1=2(\eta_{\mathrm p}/\tau)s^2(1-\log2)>0$；法向应力差未随剪切应力一起清零。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解答 16.1。** $\operatorname{tr}(QAQ^T)=\operatorname{tr} A$，故乘子保持。又 $\sigma_{\mathrm p}'=Q\sigma_{\mathrm p}Q^T$，$D'=QDQ^T$（坐标梯度附加项反对称），所以迹内积 $\sigma_{\mathrm p}:D$ 保持。若 $L$ 反对称，则 $A=I$ 给 $LA+AL^T=0$、$f_b(d)I-I=0$，因唯一性一直是解，所以没有聚合物应力。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解答 16.2。** $D=0$，故
+$$
+r'=-\frac{f_b(r)r-d}{\tau}=-\frac{b(r-d)}{\tau(b-r)}.
+$$
+若 $r>d$ 则下降，若 $r<d$ 则上升；初始恰为 $d$ 时保持，其他初值不能穿过常值解，因标量初值唯一。若单调极限不是 $d$，右端在其邻域有严格非零固定符号与正模下界，与有限极限矛盾。这样即使各特征方向仍在转，迹也只有这一条标量松弛。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解答 16.3。** 由 $\delta\le(b-r(0))/2$，$r_*=b-\delta>r(0)$；由 $\delta\le(b-d)/2$，$r_*\ge b/2$。于是
+$$
+f_b(r_*)r_*=\frac{(b-d)r_*}{\delta}\ge
+\frac{b(b-d)}{2\delta}\ge2(2\tau B b+d).
+$$
+因此 $2Br_*+d/\tau-f_b(r_*)r_*/\tau<0$，迹的首次接触论证保证不越过 $r_*$。该余量只用速度梯度界、参数和初值的迹，不用初始最小特征值；正定性本身仍需单独的合同变换证明。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解答 16.4。** 当 $L=0$、$A$ 为标量乘 $I$ 时右端仍为标量乘 $I$，所以按唯一性一直如此。迹满足练习 16.2 的式子。分离变量，积分 $(b-r)/(r-d)=(b-d)/(r-d)-1$ 得
+$$
+(b-d)\log\frac{|r(t)-d|}{|r_0-d|}-(r(t)-r_0)=-\frac b\tau t .
+$$
+轨迹未在有限时间到达 $d$（否则可从该点反向唯一为常值），故对数合法。在 $r=d$ 附近，$r'=-(b/(\tau(b-d)))(r-d)+O((r-d)^2)$，线性松弛率为 $b/(\tau(b-d))$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解答 16.5。** 固定 $r=\operatorname{tr}A$ 时，$f_b(r)=(b-d)/(b-r)\to1$。因此松弛项与聚合物应力回到第十四章。又
+$$
+-(b-d)\log\frac{b-r}{b-d}=-(b-d)\log\left(1-\frac{r-d}{b-d}\right)\longrightarrow r-d.
+$$
+所以自由能回到相应的迹减对数行列式。耗散的迹也趋于 $\operatorname{tr}(A+A^{-1}-2I)$。若 $r$ 随 $b$ 走并与 $b$ 只差固定量，$f_b(r)$ 可以变得任意大；上述展开只用于固定构象或保持在有限构象范围内，不能统一过伸长边界。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解答 17.1。** 写 $f=1+\epsilon$，则 $(1+\epsilon)^2\epsilon=2w^2/b$。从 $0\le\epsilon\le 2w^2/b$ 得 $\epsilon=2w^2/b+O(w^4)$。因此有效黏度为 $\eta_{\mathrm p}(1-2w^2/b+O(w^4))$，$N_1=(2\eta_{\mathrm p}/\tau)w^2+O(w^4)$。线性剪切应力的系数在零速率处仍对应 $\eta_{\mathrm p}$，首个黏度下降才在平方阶出现。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解答 17.2。** $f$ 由 $w^2$ 决定不变，所以迹、两个对角分量和 $N_1$ 均不变。$A_{12}=w/f^2$、$\sigma_{12}=\eta_{\mathrm p}g/f$ 随 $g$ 反号。这是在两个固定速率上分别达到的稳态；如果在有限时刻换向，构象是由时间方程生成的连续状态，不会因为 $L$ 切换就瞬时跳成另一稳态，应力也不能由稳态式直接替换。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解答 17.3。** 此时 $2w=\sqrt2<3/2$，且
+$$
+b(3/2-1)\big((3/2)^2-4w^2\big)=32(1/2)(9/4-2)=4=8w^2.
+$$
+由唯一性 $f=3/2$。两个主值为 $(3/2-\sqrt2)^{-1}$ 与 $(3/2+\sqrt2)^{-1}$，其和为 $3/(9/4-2)=12<32$。同样大小的加载，在两个方向上的分母一减一加，导致长轴上的构象远大于短轴。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解答 17.4。** 从拉伸标量式可知 $w\downarrow0$ 时 $f\to1$；例如 $w<1/4$ 时 $f\ge1$ 使 $f-1\le8w^2/[b(1-4w^2)]$。应力差除以 $e$ 为
+$$
+\eta_{\mathrm p}\,\frac f w\left(\frac1{f-2w}-\frac1{f+2w}\right)
+=\frac{4\eta_{\mathrm p} f}{f^2-4w^2},
+$$
+所以小 $w$ 极限是 $4\eta_{\mathrm p}$，与 Oldroyd-B 的低速极限一致。大 $w$ 时 $f$ 不再接近 $1$，而是 $2w+1/b+o(1)$，所以该比值趋于 $2b\eta_{\mathrm p}$。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解答 17.5。** 固定 $w=1$，推论给 $A_{11}/b\to(2w-1)/(2w)=1/2$，$f\to2w=2$，故 $A_{22}\to1/(f+2w)=1/4$。固定有限 $b$ 而让 $w$ 增大，定理 17.2 给 $A_{11}\to b$，所以 $A_{11}/b\to1$。前者撤走材料伸长上限、加载率保持；后者材料不变而加载率升高，不能把两条结论当成相同极限。
+
+</div>

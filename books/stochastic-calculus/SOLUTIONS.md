@@ -796,3 +796,494 @@ $$
 **练习 11.5 解。** 对坐标 $\omega$，事件 $A=\{\lim_{n\to\infty}\omega(n)/n=0\}$ 可测，因为只用可数个时刻。标准布朗运动的单位时间增量独立同分布、均值 $0$；强大数定律给 $A$ 的概率为 $1$。带漂移 $\nu$ 时，单位增量仍独立同分布但均值为 $\nu\ne0$，因此 $A$ 的概率为 $0$。一个测度集中在 $A$ 而另一个集中在其补集，故互相奇异。$A$ 依赖无界未来，不是任一固定有限 $T$ 内的判定事件；定理 11.2 的有限时域等价并不延伸到整个路径空间。
 
 </div>
+
+## 第十二章　从极短时间的平均读出扩散生成元
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解。** 由 $\mathbb E e^{ik\eta B_t}=e^{-k^2\eta^2 t/2}$，取虚部得
+$$
+P_t f(x)=e^{-k^2\eta^2t/2}\sin(kx+kct).
+$$
+右导数在 $t=0$ 为 $ck\cos(kx)-\tfrac12\eta^2k^2\sin(kx)$。这等于 $cf'(x)+\frac12\eta^2f''(x)$。当 $\eta=0$ 或 $k=0$ 时相应项消失，公式仍成立。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解。** 若 $0\le s<t$，$B_t-B_s$ 独立于 $\mathcal F_s$ 且服从 $N(0,t-s)$，所以
+$$
+\mathbb E[\cos(kB_t)\mid\mathcal F_s]=e^{-k^2(t-s)/2}\cos(kB_s).
+$$
+乘以 $e^{k^2t/2}$ 即得条件鞅等式。这一路径用的是**独立的平稳增量**，不仅是每个时刻 $B_t$ 的边际正态。另一方面，应用伊藤公式，时间因子产生 $+\frac{k^2}{2}e^{k^2t/2}\cos(kB_t)dt$，空间的二阶导数产生其相反数，剩下 $-ke^{k^2t/2}\sin(kB_t)dB_t$。在任一有限区间内被积函数有界，所以得到真鞅而非仅局部鞅。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解。** 令 $Z\sim N(0,1)$。布朗缩放给
+$$
+\frac{P_t f(0)}{\sqrt t}
+=\mathbb E\min(|Z|,1/\sqrt t)\longrightarrow\mathbb E|Z|
+=\sqrt{2/\pi}.
+$$
+可用 $|Z|$ 作可积支配，也可用单调收敛。由于 $f(0)=0$，在 $0$ 点的生成元差商等于 $t^{-1/2}$ 乘以上式，趋于正无穷，故不可能在一致范数下收敛到有界函数。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解。** 取 $x_n=\sqrt{\pi/2+2\pi n}$、$y_n=\sqrt{3\pi/2+2\pi n}$，则 $\sin(x_n^2)=1$、$\sin(y_n^2)=-1$。令 $t_n=y_n-x_n=\pi/(y_n+x_n)$，便有 $t_n\downarrow0$。然而 $|P_{t_n}f(x_n)-f(x_n)|=2$，并且 $2$ 已是这两个函数差的最大可能绝对值。因此 $\|P_{t_n}f-f\|_\infty=2$，尽管对每个固定的 $x$ 有逐点连续性。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解。** $u''=-2$。在 $t\wedge\tau$ 前，路径在闭区间 $[-a,b]$ 内，$u'$ 有界，故停止后的随机积分有零期望。伊藤公式给出
+$$
+\mathbb E_x (t\wedge\tau)=u(x)-\mathbb E_xu(X_{t\wedge\tau})\le u(x),
+$$
+因为 $u$ 在闭区间非负。单调收敛得 $\mathbb E_x\tau\le u(x)<\infty$，进而 $\tau<\infty$ 几乎必然。连续路径到达端点时 $u(X_\tau)=0$，最后一项由闭区间上的有界性可使用支配收敛，得到 $\mathbb E_x\tau=(x+a)(b-x)$。
+
+</div>
+
+## 第十三章　路径中途扣掉的权重如何进入微分方程
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解。** 设 $\Delta=T-t$。当 $\lambda>0$，
+$$
+u(t,x)=e^{-\lambda\Delta}f_0+
+c\int_0^\Delta e^{-\lambda r}\,dr
+=e^{-\lambda\Delta}f_0+\frac{c}{\lambda}(1-e^{-\lambda\Delta}).
+$$
+它与 $x$ 无关，$u_t=\lambda u-c$，终点为 $f_0$；这就是 $u_t-\lambda u+c=0$。当 $\lambda=0$，$u=f_0+c\Delta$，有 $u_t=-c$，是上一式令 $\lambda\downarrow0$ 的极限。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解。** 写 $q=k^2/2>0$。对每个 $s\ge t$，$\mathbb E_{t,x}\cos(kX_s)=e^{-q(s-t)}\cos(kx)$。因此
+$$
+u(t,x)=\frac{1-e^{-q(T-t)}}q\,\cos(kx).
+$$
+时间导数是 $-e^{-q(T-t)}\cos(kx)$；生成元项 $\frac12u_{xx}$ 是 $-(1-e^{-q(T-t)})\cos(kx)$。两者相加恰为 $-g(t,x)$（这里 $g$ 与时间无关），并且 $u(T,x)=0$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解。** 设 $\kappa=\sqrt{2\lambda}$，取
+$$
+u(x)=\frac{\sinh(\kappa(x+a))}{\sinh(2\kappa a)}.
+$$
+它满足 $\frac12u''-\lambda u=0$，左端值 $0$、右端值 $1$。由练习 12.5 有有限平均退出时间，定理 13.2 给出所求。令 $\lambda$ 降到零，随机端由有界收敛趋向 $\Pr_x(X_\tau=a)$，解析端由 $\sinh z/z\to1$ 趋向 $(x+a)/(2a)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解。** 记 $D_1,D_2$ 为相应的路径权重。逐条路径有 $D_{2,t,s}\le e^{-\eta(s-t)}D_{1,t,s}$，所以非负的收益项变小或不变。终点部分的减少至少为
+$$
+c_0\bigl(1-e^{-\eta(T-t)}\bigr)\mathbb E_{t,x}D_{1,t,T}>0
+$$
+（$V_1$ 有界、$T-t>0$）。故两个值严格有序。取 $g=0$、$f=-1$ 和两个相差 $\eta$ 的常数势，值为负的指数；势更高反而使值更接近零，显示非负数据在方向判断中确实有用。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解。** 路径上 $\int_0^\tau e^{-\lambda s}\,ds=(1-e^{-\lambda\tau})/\lambda$。利用本章的折扣退出值，答案为
+$$
+u(x)=\frac1\lambda\!\left(1-\frac{\cosh(\sqrt{2\lambda}\,x)}{\cosh(\sqrt{2\lambda}\,a)}\right).
+$$
+端点处括号为零。记双曲余弦比为 $C(x)$，有 $\frac12C''=\lambda C$，所以 $\frac12u''-\lambda u+1=-C-(1-C)+1=0$，与非齐次边值问题完全一致。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**14.1** Tanaka 公式中的随机积分是均值为零的平方可积鞅，故 $\mathbb E L_t^0=\mathbb E|W_t|=\sqrt{2t/\pi}$。实际零点占据时间的期望为 $\int_0^t P(W_s=0)\,ds=0$，因为每个 $s>0$ 的正态分布无原子。局部时从越来越窄的带中取近似，再除以带宽；带内时间趋零不妨碍这个比值趋于正量。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**14.2** 令 $Z=W_1$。$\mathbb E L_1^1=\mathbb E|Z-1|-1$，因为随机积分期望为零。使用 $|Z-1|=(1-Z)+2(Z-1)^+$，所求为 $2\int_1^\infty(z-1)\phi(z)\,dz$。由 $\phi'=-z\phi$，第一项积分是 $\phi(1)$；第二项是 $1-\Phi(1)$，故答案 $2\phi(1)-2[1-\Phi(1)]$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**14.3** 用 $u^+=(|u|+u)/2$，加上 $B_t-a=x-a+W_t$，可得
+$(B_t-a)^+=(x-a)^++\int_0^t\frac12(1+\operatorname{sgn}(B_s-a))\,dW_s+\frac12L_t^a$。
+这个被积函数与 $\mathbf1_{\{B_s>a\}}$ 只在 $B_s=a$ 处不同。其差的随机积分二阶矩按伊藤等距为 $\frac14\mathbb E\int_0^t\mathbf1_{\{B_s=a\}}ds=0$，连续性使两个积分过程可取相同版本。故所列正部公式成立。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**14.4** 有 $d\langle X\rangle_s=\sigma^2ds$ 且 $\rho_\epsilon(\sigma u)=\sigma^{-1}\rho_{\epsilon/\sigma}(u)$。代入近似得 $\int_0^t\rho_\epsilon(X_s-\sigma a)d\langle X\rangle_s=\sigma\int_0^t\rho_{\epsilon/\sigma}(W_s-a)ds$，极限是 $\sigma L_t^a(W)$。若改用普通时间 $ds$，就少了 $\sigma^2$，极限为 $L_t^a(W)/\sigma$，这是关于空间的普通占据时间密度。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**14.5** 取 $f_m(y)=\min\{1,m(y-a)_+,m(b-y)_+\}$。它连续、支撑在 $[a,b]$，并从下方递增到 $\mathbf1_{(a,b)}$。对可数列各应用占据公式，在共同概率一事件上，用单调收敛令 $m\to\infty$，得到区间式；左边端点对 Lebesgue 积分没有影响。再取 $a=-n,b=n$，两边都单调递增，左边趋于全空间积分，右边趋于 $\int_0^t1\,ds=t$。证明对每个固定区间成立，并可使用连续时间版本使恒等在同一事件上对全部时间成立。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1** 前四个顶点的运行负部最大值为 $0,2,2,4$，所以反射位置依次为 $1,0,2,0$。第一段有 $z(t)=1-3t$，在 $t=1/3$ 到底线，此后到 $1$ 正在创造负的运行最小值；第二段输入上升，推力恒为二。第三段是 $z(t)=-4(t-2)$，到 $t=5/2$ 才触及旧最小值 $-2$，此后到 $3$ 推力继续增加。因此推力的增量支撑是 $[1/3,1]\cup[5/2,3]$，没有端点原子。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2** 推力为零等价于反向布朗的运行最大值未超过 $1$。最大值在正数处无原子，故概率为 $1-2[1-\Phi(1)]=2\Phi(1)-1$。推力至少二等价于运行最大值至少为 $x+2=3$，概率为 $2[1-\Phi(3)]$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3** 从零起步时推力等于驱动 $\beta$ 的负运行最小值。反射原理表明它与 $|W_t|$ 同分布，二阶矩为 $t$、均值为 $\sqrt{2t/\pi}$，故方差 $t(1-2/\pi)$。这是分布意义的比较；同一原始路径上，$L^0$ 连续不减，而 $|W|$ 随时间可升可降，不能是同一个过程。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4** 对平方用伊藤公式，有限变差项是 $\int_0^t2Y_s\,dK_s=0$，因 $K$ 只在 $Y=0$ 时增加。故 $Y_t^2=x^2+t+2\int_0^tY_s\,d\beta_s$。虽然导数 $2Y_s$ 不有界，折叠正态律给 $\mathbb E Y_s^2=\mathbb E(x+W_s)^2=x^2+s$，所以 $\mathbb E\int_0^t4Y_s^2ds<\infty$，随机积分是平方可积鞅。于是 $Y_t^2-x^2-t$ 是鞅，其期望为零，等式也给出了所求二阶矩。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5** 记 $c=x/\sqrt t$。从折叠正态分布，
+$\mathbb E Y_t=\mathbb E|x+W_t|=x+2\mathbb E(-x-W_t)^+$。
+把正态变量标准化并积分，$\mathbb E(-x-W_t)^+=\sqrt t\,\phi(c)-x[1-\Phi(c)]$。所以 $\mathbb E Y_t=2\sqrt t\,\phi(c)+x(2\Phi(c)-1)$；进一步 $\mathbb E K_t=\mathbb E Y_t-x=2\sqrt t\,\phi(c)-2x[1-\Phi(c)]$。令 $x=0$，得到 $2\sqrt t\,\phi(0)=\sqrt{2t/\pi}$，吻合局部时期望。
+
+</div>
+
+## 第十六章　警报是一跳一跳来的，怎样扣掉它的平均节拍
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1** $N_3$ 服从 $\operatorname{Pois}(3/2)$，$M_3=2N_3-3$。每次实际跳幅为二，故 $[M]_3=4N_3$；可预测括号为 $4\cdot(1/2)\cdot3=6$，由等距式也是 $\operatorname{Var}(M_3)=6$。实际平方和不是常数，虽然它的期望是六。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2** 记 $N_+(t),N_-(t)$ 为两类计数。原加权和为 $N_+(t)-N_-(t)$，平均漂移速率 $2-1=1$，所以 $M_t=N_+(t)-N_-(t)-t$。每跳的平方幅度不论正负都是一，故 $[M]_t=N_+(t)+N_-(t)$；可预测括号为 $(2+1)t=3t$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3** 写法为 $M=\mathbf1_{\{N_1=0\}}(N_2-N_1-\lambda)$。第一段事件在时刻一已知，第二段增量独立，中心化后均值为零、方差为 $\lambda$。因此 $\mathbb EM=0$，$\mathbb EM^2=\Pr(N_1=0)\lambda=\lambda e^{-\lambda}$，也等于 (16.1) 中该段平方预算的期望。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4** 时间积分 $\int_0^t H(s)\,ds$ 为零，因为有限窗口内的跳跃时刻组成有限集；而 $\int_{(0,t]}H(s)\,dN_s=N_t$，因为每个真跳都记一。若 $H$ 真可预测，非负补偿公式会推出 $\mathbb EN_t=\lambda\mathbb E\int_0^tH(s)\,ds=0$，与 $t>0$ 时 $\mathbb EN_t=\lambda t$ 矛盾。错误就是使用了本时刻的跳来决定其自身的权重。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5** 在首次跳前 $N_{s-}=0$，首次跳也被记一，后续跳都不计。故 $M_t=\mathbf1_{\{T_1\le t\}}-\lambda(t\wedge T_1)$，实际括号为 $\mathbf1_{\{T_1\le t\}}$，可预测括号为 $\lambda(t\wedge T_1)$。由等距及 $T_1\sim\operatorname{Exp}(\lambda)$，
+$$
+\mathbb E M_t^2=\lambda\int_0^t\Pr(T_1>s)\,ds
+=1-e^{-\lambda t}.
+$$
+它也等于实际括号的期望。
+
+</div>
+
+## 第十七章　路径一跳跨过一段，伊藤公式还能只算导数吗
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1** 对平方函数，跳差是 $(X_{s-}+a)^2-X_{s-}^2=2aX_{s-}+a^2$。补偿形式的漂移系数为零，所以漂移只剩 $\lambda[(2aX_{s-}+a^2)-2aX_{s-}]=\lambda a^2$。在任一有限窗口，Poisson 计数的二阶矩有限，故跳差被积函数平方可积，补偿随机项期望零。于是 $\mathbb E X_t^2=x^2+\lambda a^2t$。直接用 $N_t-\lambda t$ 的均值零及方差 $\lambda t$ 展开，得到同一结果。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2** 原跳写法的生成元为 $\mu f'+\tfrac12\sigma^2 f''+\lambda[f(x+a)-f(x)]$，补偿写法（其漂移仍写作 $\mu$）则为 $\mu f'+\tfrac12\sigma^2 f''+\lambda[f(x+a)-f(x)-a f'(x)]$。对 $f(x)=x$，前者是 $\mu+\lambda a$，后者是 $\mu$；直接取期望也分别得到 $x+(\mu+\lambda a)t$ 与 $x+\mu t$。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3** 对 $f(w)=e^{iuw}$，实部虚部分别满足正文假设。生成元为 $\mathcal Af=\kappa f$，其中
+$$
+\kappa=-\tfrac12\sigma^2u^2+\lambda(e^{iua}-1-iua).
+$$
+因此 $G(t)=\mathbb E[e^{iu(X_t-x)}]$ 满足 $G(t)=1+\kappa\int_0^tG(s)\,ds$，唯一解 $e^{t\kappa}$。若 Brownian 与时钟独立，Brownian 部分的变换为 $\exp(-\sigma^2u^2t/2)$，Poisson 部分为 $\exp[\lambda t(e^{iua}-1)-iua\lambda t]$；乘起恰好相同。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4** 正负跳的线性补偿抵消，生成元是 $\tfrac\lambda2[f(x+a)+f(x-a)-2f(x)]$。代入余弦得 $\lambda(\cos(ua)-1)\cos(ux)$。单位时间方差为 $\lambda a^2$ 的 Brownian 替代则给 $-\lambda a^2u^2\cos(ux)/2$。二者一般不同，例如 $ua=\pi$ 时前式的系数为 $-2\lambda$，后式为 $-\pi^2\lambda/2$；只有作小幅度展开时两者的领先二阶项一致。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5** 写成原跳过程，生成元为
+$$
+(\mathcal Af)(x)=-cx f'(x)+\lambda[f(0)-f(x)] .
+$$
+最后一项比较起点和重置点的函数值，不含局部导数。第一次重置前 $X_t=xe^{-ct}$，之后为零，所以 $\mathbb E_x X_t=xe^{-ct}\Pr(N_t=0)=xe^{-(c+\lambda)t}$。也可用 $f(x)=x$，生成元为 $-(c+\lambda)x$，得到相同的一阶矩方程。
+
+</div>
+
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+条件 (18.1) 的小跳积分是 $\int_0^1 z^{1-\gamma}\,dz=1/(2-\gamma)$，大跳积分为零。截断漂移中
+$$
+\int_\epsilon^1 z\,\nu(dz)=
+\begin{cases}
+\log(1/\epsilon),&\gamma=1,\\
+(\epsilon^{1-\gamma}-1)/(\gamma-1),&1<\gamma<2.
+\end{cases}
+$$
+它在两种情形都发散；但每次截断先扣去其确定漂移，剩余的独立增量平方和以 $\int_0^1 z^2\nu(dz)$ 为尺度。由 (18.3)，$\operatorname{Var}(M_t)=t/(2-\gamma)$，有限。无限小跳的线性均值不能分别求和与中心化后可求平方均值，是两个不同的积分条件。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+平方尾部预算为 $2c\int_0^\epsilon z^{-1/2}dz=4c\sqrt\epsilon$；乘 Doob 因子 $4T$ 得 $\mathbb E\sup_{t\le T}|M_t-M_t^\epsilon|^2\le16cT\sqrt\epsilon$。若 $T>0$，可以取 $\epsilon=\min\{1/2,(r^2/(32cT))^2\}$，使该界至多 $r^2/2<r^2$。当 $T=0$ 两者都为零，无需选截断。注意这控制的是路径上确界的均方，不是路径逐点的确定误差界。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+令
+$$
+b_R=b+\int_E z\big(\mathbf1_{\{|z|\le R\}}-\mathbf1_{\{|z|\le1\}}\big)\nu(dz).
+$$
+该积分只在离开零的有界环带上，绝对有限。代回新指数时，漂移增加的相位与补偿范围变化的相位完全抵消。若 $R>1$，$b_R=b+\int_{1<|z|\le R}z\,\nu(dz)$，因为更多原始跳改成了补偿跳；若 $R<1$，$b_R=b-\int_{R<|z|\le1}z\,\nu(dz)$，对应把这一层改回原始跳。这里各积分可带符号，不能简单地把“漂移增加”理解为一定向正方向移。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+大跳率为 $\int_1^\infty z^{-2}dz=1$，所以在 $[0,t]$ 内其计数是 $\operatorname{Pois}(t)$，几乎必然有限；每个标记是有限实数，故 $X_t$ 几乎必然有限。在 $t>0$ 时，恰一次大跳的概率 $te^{-t}$ 为正，而该次条件标记的期望 $\int_1^\infty z\cdot z^{-2}dz$ 为无穷。由于所有跳均为正，$\mathbb E X_t=\infty$。$t=0$ 时没有跳，过程及其期望均为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+若 $s\le t$，由鞅性质 $\mathbb E[M_s(M_t-M_s)]=0$，且两个均值都为零。于是
+$$
+\operatorname{Cov}(M_s,M_t)=\mathbb E M_s^2
+=(s\wedge t)\int_{0<|z|\le1}z^2\,\nu(dz).
+$$
+大跳区域与小跳独立，但独立不意味着第二矩存在。若大跳的平方积分无穷，强度必正；对 $t>0$，恰一次大跳的事件有正概率。条件于该事件与同一时刻的其余有限项，一跳标记仍有无限二阶矩；加一个固定有限数也保不住二阶矩（在标记绝对值超过该固定数两倍时，平方仍至少原来的四分之一）。所以 $X_t$ 本身没有有限方差，不能直接沿用小跳协方差式。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+$q>0$，特征函数可积，故 Fourier 反演给
+$$
+p_t(x)=\frac1{\pi}\int_0^\infty e^{-q u}\cos(ux)\,du
+=\frac{q}{\pi(q^2+x^2)}.
+$$
+最后一步取 $\int_0^\infty e^{-(q-ix)u}\,du=1/(q-ix)$ 的实部。它是尺度为 $q$ 的 Cauchy 密度，因 $|x|p_t(x)$ 在尾部与 $q/(\pi|x|)$ 同阶，所以其绝对一阶矩发散。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+当 $\alpha=3/4$，只有三个候选中的 $1/2$ 阶矩小于 $\alpha$，所以一阶与 $7/4$ 阶绝对矩发散；当 $\alpha=3/2$，前两个矩有限，$7/4$ 阶矩仍发散。按定理 19.4，$\alpha=3/4$ 的路径在 $[0,1]$ 上几乎必然有限变差，而 $\alpha=3/2$ 的路径几乎必然无穷变差。后者虽有终点有限的一阶绝对矩，却有无穷的路径变差；这里分别衡量的是终点与累积位移。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+把 (19.3) 的右边设为 $1/2$，解得中位数 $(2ct/(\alpha\log2))^{1/\alpha}$，时间变成 $2t$ 时乘 $2^{1/\alpha}$。不能拿它直接代替终点绝对值的中位数。例如 $\alpha=1$ 时，用 $u^{-2}=\int_0^\infty s e^{-su}ds$ 与 Tonelli 定理，可算
+$$
+\int_0^\infty\frac{1-\cos u}{u^2}du
+=\int_0^\infty s\left(\frac1s-\frac{s}{s^2+1}\right)ds=\frac\pi2 .
+$$
+所以 $K_1=\pi c$，而练习 19.1 的 Cauchy 分布给 $\mathbb P(|X_t|\le q)=(2/\pi)\arctan(q/(tK_1))$，终点绝对值的中位数是 $\pi ct$。它与最大跳的中位数 $2ct/\log2$ 不同。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+相乘独立随机变量的特征函数，$\sum_iY_i$ 的特征函数是 $\exp(-mK_\alpha|\xi|^\alpha)$，因此缩放 $m^{-1/\alpha}$ 得与 $X_1$ 同一特征函数。若改用 $m^{-1/2}$，律变为 $m^{1/\alpha-1/2}X_1$，因 $\alpha<2$，系数趋于无穷。$e^{-K_\alpha|\xi|^\alpha}$ 在整条实线上可积，所以 $X_1$ 有连续密度（由 Fourier 反演），尤其在零没有原子。因此 $\mathbb P(|X_1|\le Rm^{1/2-1/\alpha})\to\mathbb P(X_1=0)=0$，即得结果。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+小跳绝对和期望为 $2ct\int_0^1 z^{-1/2}dz=4ct$。大跳率是 $2c\int_1^\infty z^{-3/2}dz=4c$，有限时段内大跳数几乎必然有限，所有标记都有限，故大跳绝对和几乎必然有限。其期望为 $2ct\int_1^\infty z^{-1/2}dz=\infty$；这可以先对 $1<|z|\le L$ 算有限标记和，再让 $L\to\infty$。几乎每条记录的总和都有限，允许不同记录中极少出现的极大跳让总体平均发散，两者并不矛盾。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+小跳平方预算为 $2c\int_0^\epsilon z^{1-\alpha}\,dz=2c\epsilon^{2-\alpha}/(2-\alpha)$。等距加 Doob 界给 $\mathbb E\sup_{t\le T}|X_t-X_t^{(\epsilon)}|^2\le8cT\epsilon^{2-\alpha}/(2-\alpha)$，若开平方则是 $O(\epsilon^{1-\alpha/2})$ 的均方根界。Taylor 二阶余项最多 $\|f''\|_\infty z^2/2$，所以漂移算子的截断误差上界为 $c\|f''\|_\infty\epsilon^{2-\alpha}/(2-\alpha)$；再积分一个时段才额外乘 $T$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+环带 $(1,2]$ 上只有幅度 $2$、强度 $\lambda$ 的跳，故 $b_2=b+2\lambda$。原来这部分生成项为 $\lambda[f(x+2)-f(x)]$，改写后为 $\lambda[f(x+2)-f(x)-2f'(x)]$。后者少掉的 $2\lambda f'(x)$ 由新漂移中同一项补上，所有其余积分项不改，算子完全一致。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+$f(0)=0,f'(0)=u$。在零附近 $\sin(uz)\ge uz/2$，所以未补偿积分至少含一个正的常数乘 $\int_0^\eta z^{-\alpha}dz$，发散。补偿核变为 $\sin(uz)-uz$，其绝对值可界成 $C_u z^3$，乘 $cz^{-1-\alpha}$ 后按 $z^{2-\alpha}$ 可积；因此 (20.1) 中的这一项有限。此处不能靠正负跳抵消，因为没有负跳。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+大跳总强度是 $\lambda\sum_{m\ge2} m^{-2}<\infty$，但幅度的一阶积分是 $\lambda\sum_{m\ge2}m^{-1}=\infty$。改看函数差，不论跳有多大，它绝对值都至多二；故补偿积分的终时二阶矩由等距界为 $4T\lambda\sum_{m\ge2}m^{-2}=4T\lambda(\pi^2/6-1)$。每个有限时段上都可用这个界建立真鞅，而不需要原幅度有均值。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+三角函数的实虚部分都适用定理，将它们合在一起有 $Lf=\psi(u)f$，其中
+$$
+\psi(u)=ibu-\sigma^2u^2/2+
+\int \bigl(e^{iuz}-1-iuz\mathbf1_{\{|z|\le1\}}\bigr)\,\nu(dz).
+$$
+对 $P_t f$ 用 (20.3) 的积分式，在 $X_0=x$ 时给 $\varphi(t)=1+\psi(u)\int_0^t\varphi(s)ds$，其中 $\varphi(t)=\mathbb E_x e^{iu(X_t-x)}$。解得 $\varphi(t)=e^{t\psi(u)}$。减掉的线性项只含 $|z|\le1$；大跳积分仍仅是 $e^{iuz}-1$，无需 $\int_{|z|>1}|z|\nu(dz)$ 有限。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+$\cos(u(x+z))+\cos(u(x-z))=2\cos(ux)\cos(uz)$，所以对称差的积分是 $-K_\alpha |u|^\alpha\cos(ux)$。布朗扩散系数为 $\sigma$ 时，相应项是 $-(\sigma^2/2)u^2\cos(ux)$。在一个 $u\ne0$ 处可取 $\sigma^2/2=K_\alpha|u|^{\alpha-2}$；因 $\alpha<2$，该值随 $|u|$ 变化，不可能一次匹配所有频率。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+对称 Cauchy 密度的积分给 $P(|X_t|>R)=1-\frac2\pi\arctan(R/(K_1t))=\frac2\pi\arctan(K_1t/R)$。因此它等价于 $2K_1t/(\pi R)$。对 $R$ 积分得 $\mathbb E|X_t|$；无穷远的 $1/R$ 尾积分发散，所以绝对一阶矩不有限。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+此处 $f(0)=f(-z)=0$ 对 $z>0$，故 $Lf(0)=c\int_1^2 f(z)z^{-1-\alpha}dz>0$。强生成元极限 (20.3) 给 $[P_t f(0)-f(0)]/t\to Lf(0)$，就是所求右导数。布朗生成元值为 $\sigma^2 f''(0)/2=0$，因为 $f$ 在零附近恒为零。两者差异在于一次跳跃就可跨出该邻域。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+由缩放，$\lambda X_t$ 与 $X_{\lambda^\alpha t}$ 同分布，故 $P_t[f(\lambda\,\cdot)](x)=\mathbb E f(\lambda x+\lambda X_t)=u(\lambda^\alpha t,\lambda x)$。在频率域中，空间缩放 $x\mapsto\lambda x$ 把 $\widehat u$ 变成 $\lambda^{-1}\widehat u(\xi/\lambda)$；同时将时间变成 $\lambda^\alpha t$ 使因子 $e^{-K_\alpha\lambda^\alpha t|\xi/\lambda|^\alpha}$ 化为 $e^{-K_\alpha t|\xi|^\alpha}$，初值也正好变成 $\lambda^{-1}\widehat f(\xi/\lambda)$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+对称差的 $L^1$ 范数分别受 $z^2\|f''\|_1$ 与 $4\|f\|_1$ 约束，可以先对 $x$ 积分；两个平移各自积分仍为 $\int f$，与减掉的 $2f$ 相消，故 $\int Lf=0$。若 $P_t f=f$，则 $(1-e^{-tK_\alpha|\xi|^\alpha})\widehat f(\xi)=0$，所以 $\widehat f$ 在每个非零频率为零；$f\in L^1$ 使 $\widehat f$ 连续，零频率也为零，遂 $f=0$。保持总质量不表示原形状保持，整条实轴上可以一直扩散而不停止。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+二次变差是 $A_t=\int_0^t4s^2\,ds=4t^3/3$，无平段且无界，故 $\tau_u=(3u/4)^{1/3}$。表示 (22.2) 给 $M_t\sim N(0,4t^3/3)$。于不同原时段取增量，对应布朗路径在由 $A_t$ 决定的互不重叠确定区间上取增量，因而独立。关键是本题的时钟确定；一般的随机积分不能仅凭二次变差公式推断原时间的增量独立。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+在 $t\le1$ 时 $A_t=t$，在 $1\le t\le2$ 时 $A_t=1$，在 $t\ge2$ 时 $A_t=t-1$。严格超出一的时间下确界为 $2$，所以 $\tau_1=2$。但在原时间 $[1,2]$ 的被积函数几乎处处为零，随机积分保持常值，故 $M_1=M_2$。如果用第一次等于一的原时刻一来读同一个值，结果不会不同；这是因为鞅沿时钟平段不动，而不是两个广义逆在原时间上相同。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+$C_t=t$ 当且仅当旧布朗运动的首达一时刻 $T\ge t$。由反射原理，$T$ 的分布在 $t>0$ 无原子，$\Pr(C_t=t)=1-2\Pr(B_t>1)=2\Phi(1/\sqrt t)-1>0$。在该事件上 $M_t=B_t\le1$，所以 $(1,\infty)$ 的条件概率为零；而声明的 $N(0,t)$ 对 $(1,\infty)$ 给正概率。条件时钟的取值泄露了旧路径此前是否触及一，不能与那条布朗路径独立。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+乘常数后 $\widetilde A_t=\langle cM\rangle_t=c^2 A_t$，其右反时间为 $\widetilde\tau_u=\tau_{u/c^2}$。故 $\widetilde\beta_u=c\beta_{u/c^2}$。对 $v>u$，它的增量为原增量的 $c$ 倍，方差是 $c^2(v-u)/c^2=v-u$，中心正态且不同时间增量仍独立；连续性也不变。$c<0$ 只翻转符号，不改变标准布朗律。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+二次变差是 $A_t=t\wedge1$。当 $0\le u<1$，时钟在 $u$ 处仍继续严格增加，故 $\tau_u=u$；当 $u\ge1$，集合 $\{t:A_t>u\}$ 为空，故 $\tau_u=+\infty$。反时钟公式只直接给出 $\beta_u=B_u$ 对 $u<1$，在 $u=1$ 可取左极限 $B_1$ 作为连续端点。$u>1$ 的部分没有任何额外鞅波动可读，不能靠 (22.1) 得到；若要延长，必须另有后续的布朗增量。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+由 (23.3)，密度为 $2e^{-2/t}/(\sqrt{2\pi}\,t^{3/2})$（$t>0$）。分布函数 $2\Phi(-2/\sqrt t)$ 随 $t$ 增大趋于一，因此等待几乎处处有限。但在大 $t$ 时 $t f_2(t)$ 与一个正数乘 $t^{-1/2}$ 渐近相等，后者在无穷端不可积，故 $\mathbb E T_2=+\infty$。长平段非常少见，但它们对平均时间所占的权重极大。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+$T_3-T_1$ 独立于截至 $T_1$ 的过去，其律是 $T_{3-1}=T_2$。所以分离两个 Laplace 变换，得到
+$$
+\mathbb E\exp[-aT_1-b(T_3-T_1)]
+=e^{-\sqrt{2a}}\,e^{-2\sqrt{2b}}.
+$$
+第二段从局部时一开始、到三结束，长度为二；应用强 Markov 性以后，局部时本身也从停止时刻重新以零计增量，不能对第二段仍用最后的绝对编号三。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+积分在 $t\downarrow0$ 时由 $e^{-\ell^2/(2t)}$ 控制，而在无穷端的幂次是 $t^{p-3/2}$，所以恰在 $p<1/2$ 时有限。此时令 $u=\ell^2/(2t)$，得到
+$$
+\mathbb E T_\ell^p
+=\frac{(\ell^2/2)^p}{\sqrt{\pi}}
+\int_0^\infty u^{-p-1/2}e^{-u}\,du
+=\frac{(\ell^2/2)^p}{\sqrt{\pi}}\Gamma(1/2-p).
+$$
+等号 $p=1/2$ 时在无穷端留下 $t^{-1}$，因此不属于有限矩范围。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+计数区域为 $(0,\ell]\times(b,\infty)$，其 Poisson 参数是
+$$
+\ell\int_b^\infty\frac{ds}{\sqrt{2\pi}s^{3/2}}
+=\ell\sqrt{\frac{2}{\pi b}}.
+$$
+因此没有这种跳的概率为 $\exp[-\ell\sqrt{2/(\pi b)}]$。第一坐标 $\ell$ 是累计的局部时，不是实际经过的布朗时间；把前 $\ell$ 单位局部时换成原时钟，要用同一个随机量 $T_\ell$。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+由反射原理 (23.1) 给 $\Pr(L_t\ge\ell)=2\Pr(B_t\ge\ell)=2\Phi(-\ell/\sqrt t)$ 对 $\ell>0$ 成立。因此 $L_t\overset d=|N(0,t)|$，积分折半正态密度得 $\mathbb EL_t=\sqrt{2t/\pi}$。然而 $L_t$ 的整条路径非减，而 $|B_t|$ 有严格正概率在某两个确定时刻之间下降，例如 $B_1\in(1,2)$ 且 $B_2\in(0,1/2)$ 的事件有正概率。固定时刻的分布相同并未确定这些跨时刻的联合分布。
+
+</div>

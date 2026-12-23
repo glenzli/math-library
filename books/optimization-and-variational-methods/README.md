@@ -16,6 +16,16 @@
 8. [强凸性与二次增长](08_strong_convexity_and_quadratic_growth.md)
 9. [近端映射与牢固非扩张性](09_proximal_maps_and_firm_nonexpansiveness.md)
 10. [投影梯度下降的收敛界](10_projected_gradient_convergence.md)
+11. [光滑拟合与不光滑规则怎样分两步做](11_proximal_gradient_and_composite_objectives.md)
+12. [一份额外的动量怎样换来平方速度](12_accelerated_proximal_gradient_and_restarts.md)
+13. [把不等式稍微放宽，为什么能找到正确的乘子](13_slater_separation_and_convex_kkt_certificates.md)
+14. [增广 Lagrange 法为什么是在对偶上走近端步](14_augmented_lagrangian_as_dual_proximal_iteration.md)
+15. [用紧性与下半连续证明极小曲线存在](15_one_dimensional_direct_method_for_gradient_energies.md)
+16. [双阱能量的斜率混合与精确弛豫](16_double_well_relaxation_via_slope_mixing.md)
+17. [能量的图会移动，极小值应该跟哪种极限走](17_gamma_convergence_and_equi_coercive_minima.md)
+18. [快慢材料轮流排开，为什么取倒数再平均](18_one_dimensional_periodic_homogenization.md)
+19. [一个球怎样给非凸二次式提供全局证书](19_quadratic_trust_region_global_certificate.md)
+20. [乘子降到谱的端点时，还差多少半径](20_trust_region_secular_equation_and_hard_case.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
@@ -26,10 +36,14 @@
 
 与《数学分析》《线性代数》《微分方程与科学计算》配合，后续推进控制和数学物理。
 
-下一批章节依学科主线安排如下。
+第十一章将投影梯度推广到光滑与非光滑的复合目标；第十二章给出加速的平方势函数、非单调反例和二次增长下的固定重启。其后的章节依学科主线安排如下。
 
 1. 凸对偶与约束最优性
 2. 变分问题和 Euler–Lagrange 方程
 3. Hilbert 空间能量方法
 4. 最优控制与反问题
 5. 数学物理中的耗散、守恒与变分模型
+
+第十五章用位置紧性和凸斜率能量的弱下半连续性证明直接法；第十六章通过可核实的斜率混合，找到一维双阱能量的精确弱弛豫。
+
+第十七章用下界、恢复序列与共同紧性刻画变分极限；第十八章用可核验的周期通量和微观斜率算出一维有效导热系数。

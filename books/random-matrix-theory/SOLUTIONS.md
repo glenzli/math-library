@@ -587,3 +587,204 @@ $$
 若固定第一个排列并重新标号，第二个排列的带符号乘积之和恰为 $\det\Gamma$；有 $n!$ 个第一个排列，抵消联合密度的因子，故得到所需行列式。取其 $z$ 的常数项就是 $\mathbb P(N_A=0)=\det(I-M_A)$。用练习 11.2 的半轴矩阵，两对角元为 $1/2$、两非对角元为 $1/\sqrt{2\pi}$，所以该概率为 $1/4-1/(2\pi)$。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** 第一项恒为 $0$，最后一项恒为 $1$；中间两个投币都失败的概率是 $(3/4)(1/4)=3/16$，都成功的概率也是 $3/16$。因此只能取 $1,2,3$，概率依次为 $3/16,5/8,3/16$。均值为 $1+1/4+3/4=2$，方差为两次非退化投币方差之和 $2(1/4)(3/4)=3/8$，空窗口概率为零。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 积分在 $A$ 与 $A^c$ 分割全空间，而全空间上的内积矩阵为 $I$，故 $M_{A^c}=I-M_A$。补窗的压缩特征值为 $1-\lambda_j$，生成函数为 $\prod_j(\lambda_j+z(1-\lambda_j))$；直接用 $N_{A^c}=n-N_A$，得到 $z^n\mathbb E[z^{-N_A}]$，化简为同一多项式，$z=0$ 时按多项式解释。从两方差表达式相同，或者直接从 $n-N_A$ 与 $N_A$ 相差确定的平移和符号，就知道两者方差一样。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 三种点对各以 $1/3$ 出现，$a$ 或 $b$ 各占两种，因此 $\mathbb EN_A=\mathbb EN_B=2/3$。两者同被选中只有一种点对，故 $\mathbb E N_A N_B=1/3$，而协方差为 $1/3-4/9=-1/9$。核在这两个不同位置上的元素是 $-1/3$，计数测度下跨窗积分就是它的模方 $1/9$，取负得到相同结果。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** 由独立拆分，指数矩等于 $\prod_j(1+(e^t-1)\lambda_j)$。因 $1+s\le e^s$，它不超过 $\exp((e^t-1)\sum_j\lambda_j)=\exp((e^t-1)\mu)$。对 $\Pr(N_A\ge k)$ 用指数 Markov 界后取所述 $t$，有
+$$
+\Pr(N_A\ge k)\le\exp(k-\mu-k\log(k/\mu)).
+$$
+这个上尾界使用同分布的总数，不要求原空间里不同位置的占据事件独立。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 第一种计数是 $\mathrm{Bin}(n,1/n)$，均值为 $1$，方差为 $1-1/n$，生成函数 $(1+(z-1)/n)^n$ 趋于 $e^{z-1}$，即 Poisson$(1)$。第二种计数是 $\mathrm{Bin}(n,1/\sqrt n)$，均值为 $\sqrt n$，方差是 $\sqrt n-1$，这次满足方差发散，减均值除以标准差以后由推论 12.3 趋于标准高斯。两个例子均是独立投币表示，却不必得到同一种极限。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解答。** $N=1$ 时只有一个均匀点，落入长度 $L$ 的窗口概率为 $L$，方差为 $L(1-L)$。核恰为常量 $1$。代入式 (13.1)，第一项为 $2\int_0^L r\,dr=L^2$，第二项为 $2L(1/2-L)=L-2L^2$，相加恰得 $L-L^2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解答。** 在标准模式 $3^{-1/2}e^{2\pi ijt/3}$ 下，对角元是 $L/3=1/2$。若频率差为非零整数 $d$，积分的模为 $|\sin(\pi d L/3)|/(\pi|d|)$；对 $|d|=1$ 是 $1/\pi$，对 $|d|=2$ 是零。共有四个差为 $\pm1$ 的非对角元，故 $\operatorname{tr}(M_A^2)=3/4+4/\pi^2$，计数方差 $3/2-(3/4+4/\pi^2)=3/4-4/\pi^2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解答。** $K_\infty(r)=1-\pi^2r^2/6+O(r^4)$，故其平方为 $1-\pi^2r^2/3+O(r^4)$。用权重 $(L-|r|)_+$ 积分，常数项为 $L^2$，$r^2$ 项积分为 $2\int_0^L(L-r)r^2\,dr=L^4/6$，四阶余量积分为 $O(L^6)$。从 $L$ 减去这些项就得 $L-L^2+\pi^2L^4/18+O(L^6)$。在很短的窗口内，方差的一阶量级和均值为 $L$ 的 Poisson 计数相同；二阶已有负的差别，不能因此把计数律认成 Poisson。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解答。** 补区间计数的均值为它的长度 $\ell_N$。由独立表示，补区间的方差是 $\sum_j\lambda_j(1-\lambda_j)\le\sum_j\lambda_j=\ell_N$，于是趋于零。大窗口计数等于 $N$ 减去补区间计数，方差相同；但均值为 $N-\ell_N\to\infty$。窗口吸收了几乎全部已知总数，而不是累积了越来越多的独立噪声。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解答。** 充分大的奇数 $N$ 下 $N^{1/3}\le N/2$。定理 13.2 给方差 $(\log N)/(3\pi^2)+O(1)$，中心 $N^{1/3}$、标准化尺度 $\sqrt{\log N/(3\pi^2)}$。若 $L$ 固定，平均计数永远是 $L$，并且方差至多 $L$（投币表示中 $\lambda(1-\lambda)\le\lambda$），归一后单项的界 $1/s_N$ 不会因此趋零。这个论证只得到固定窗口的整数值计数极限，而不是高斯极限。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** 对 $e_1$，整个方向权重在原来的特征值 $2$，故 $\nu=\delta_2$；扰动只是将矩阵换成 $\operatorname{diag}(3,0)$，方程 $1/(z-2)=1$ 在 $z>2$ 的根确为 $3$。对 $e_2$，$\nu=\delta_0$，扰动后是 $\operatorname{diag}(2,1)$，顶点仍为 $2$。此时 $1/z=1$ 的代数解 $z=1$ 不在原谱边右侧，不能当成谱外顶点。这两个模型的原始经验谱完全相同。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** 在 (14.1) 令前 $k$ 个 $a_i=1$，其余为零，得到均值 $k/n$、方差 $\frac2{n+2}(k/n)(1-k/n)$。方差至多 $1/[2(n+2)]$；Chebyshev 给 $\sum_{i=1}^k V_i^2-k/n\to0$ 依概率，因此极限为 $p$。若各维球面向量已定义在一个概率空间上，(14.2) 的概率可和，不必假设不同维独立；Borel–Cantelli 还给出几乎必然收敛。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** 前两种强度不超过 $1$，故极限均为 $2$；后两种为 $5/2$ 和 $10/3$。把 $\theta+\theta^{-1}$ 无条件用于 $1/2$ 会得到 $5/2$，恰好与实际超临界的 $\theta=2$ 同一个数字，却违反这里 $m(z)\in(0,1)$ 的根条件：$\theta m(z)=1$ 要求 $m(z)=2$，在 $z>2$ 不可能。$\theta=1$ 时两个公式给出同一个边界值 $2$，并无正的谱间隙。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** $\ker P$ 的维数为 $n-r$，在这个子空间上任意单位向量 $x$ 都有 $x^\mathsf T(H+P)x=x^\mathsf THx\le\lambda_{\max}(H)$。Courant–Fischer 把 $\lambda_{r+1}(H+P)$ 写成全体 $n-r$ 维子空间的最大 Rayleigh 商的最小值。选 $\ker P$ 就得上界。取 $H=0$、$P=\operatorname{diag}(1,\ldots,1,0,\ldots,0)$，恰有 $r$ 个 $1$，它们均严格超过原谱边 $0$，所以不能把 $r$ 再减一。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** 从 $3$ 到 $3.05$，与谱的距离至少 $0.9$。在该区间对方向谱积分的核 $(z-t)^{-j}$ 求导，导数绝对值至多 $j/0.9^{j+1}$。单位方向使方向谱质量为 $1$，故取 $j=1,2$ 两次得到 $0.05/0.9^2=5/81$ 和 $0.1/0.9^3=100/729$。只用了区间到谱的距离，不必知道实际权重。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解答。** 矩阵的迹为 $2+\theta$，两条对角线的差为 $2$，非对角元为 $\theta/2$。二阶对称特征值公式给 $z(\theta)=(2+\theta+\sqrt{4+\theta^2})/2$，从 (15.3) 得 $s(1)=(1+1/\sqrt5)/2$。也可取 $z=(3+\sqrt5)/2$，对原来两谱点各赋权 $1/2$，得 $q(z)=[(z-2)^{-2}+z^{-2}]/2=(5-\sqrt5)/2$。因 $\theta=1$，再由 (15.1) 取其倒数，恰是同一数值。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解答。** $-m'(2+\varepsilon)=\frac12[(2+\varepsilon)/\sqrt{4\varepsilon+\varepsilon^2}-1]=1/(2\sqrt\varepsilon)-1/2+O(\sqrt\varepsilon)$。这里展开的是极限测度的变换，不是有限样本变换。若令 $\varepsilon$ 随 $n$ 缩小，(14.3) 的紧区间会碰到谱边，原来控制分母的正常数就可能消失，甚至 $z_n$ 可能小于 $2$。正确的重叠证明对固定外部点先取 $n$ 极限，再使该点靠近边缘。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解答。** 顶点极限为 $10/3$，平方重叠极限为 $8/9$，所以最优系数极限为 $3(8/9)=8/3$，最小损失趋于 $9-(8/3)^2=17/9$。直接使用顶点，额外损失为 $(10/3-8/3)^2=4/9$，总损失趋于 $7/3$。直接用真实强度 $3$，额外损失趋于 $(3-8/3)^2=1/9$，总损失趋于 $2$。用 (15.4)，系数趋于 $\sqrt{100/9-4}=8/3$，额外损失趋零，总损失趋于 $17/9$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解答。** 将矩阵取负成为 $-H_n+2u_nu_n^\mathsf T$，其中 $-H_n$ 仍是 GOE。它的顶点趋于 $2+1/2=5/2$，对应的平方重叠趋于 $1-1/4=3/4$。取回原矩阵，最小特征值趋于 $-5/2$，平方重叠不变；沿该向量以实标量重建原信号 $-2u_nu_n^\mathsf T$，平方损失配方给最优系数 $-2s_n$，极限 $-3/2$。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解答。** 在 $1$ 的左侧 $L=2$，一阶和二阶导数都为零；右侧 $L'=1-\theta^{-2}$、$L''=2\theta^{-3}$，在 $1$ 的右极限分别为 $0,2$。所以 $L$ 在 $1$ 可微但二阶导数在这里不存在。顺序取极限得到 $L(1+\varepsilon)-2=\varepsilon^2/(1+\varepsilon)\sim\varepsilon^2$，且 $s(1+\varepsilon)=(2\varepsilon+\varepsilon^2)/(1+\varepsilon)^2\sim2\varepsilon$。这是固定参数的大维极限在阈值附近的展开，不控制让 $\varepsilon=\varepsilon_n$ 随维度一起趋零时的随机波动。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解答。** $w=W^{1/2}u=e_1$，故 $\widetilde S=\operatorname{diag}(4,0,0)$。记 $f=(1,-1,0)^\mathsf T/\sqrt2$，则 $e_1=(u+f)/\sqrt2$，所以 $x=\Sigma^{1/2}e_1=(\sqrt3u+f)/\sqrt2$。$S=2xx^\mathsf T$ 的唯一非零特征值是 $2\|x\|^2=4$。两个矩阵的核分别是 $e_1^\perp$ 与 $x^\perp$；这里 $x$ 有不为零的第二坐标，所以核不同。交换乘积给出核的维数相同，不给出同样的零特征向量。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解答。** $b=(1+1/2)^2=9/4$，阈值为 $1/2$。前两种尖峰都不超过阈值，顶点趋于 $9/4$；最后一种由定理给 $2(1+1/4)=5/2$，谱隙为 $1/4$。在 $\theta=1/2$ 时，两个分段公式虽给同一个数，$g(b+)$ 却只是边缘右极限，并不存在严格在边缘外的极限根。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解答。** 用 $g(z)=1/\theta$ 得 $\theta^2-(z-1-\gamma)\theta+\gamma=0$。对 $z>b$ 有 $z-1-\gamma>2\sqrt\gamma$，两个根正且乘积为 $\gamma$，故恰一根大于 $\sqrt\gamma$；应取 $\bigl[z-1-\gamma+\sqrt{(z-1-\gamma)^2-4\gamma}\bigr]/2$。给定数值时二次式是 $\theta^2-\tfrac54\theta+\tfrac14$，两个根为 $1$ 和 $1/4$，后者要求 $g(z)=4$ 而实际值域为 $(0,2)$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解答。** 零点质量为 $1-1/4=3/4$，上边缘为 $(1+2)^2=9$，总体超额方差的阈值是 $2$（总体方向方差的阈值是 $3$）。零点原子给 $G_\gamma(z)$ 加上 $3/(4z)$，给 $g(z)$ 的原子贡献则恰为零，因为其核在 $x=0$ 取零。不能先删去 $G_\gamma$ 中的零原子再按全概率测度的恒等式 $zG_\gamma-1$ 计算；删去之后连续部分的总质量只剩 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解答。** 由旋转不变性，$\|PV\|^2$ 与 $\sum_{i=1}^k V_i^2$ 同分布。球面矩给均值 $k/p$，以及二阶矩 $[3k+k(k-1)]/[p(p+2)]$。减去均值的平方得方差 $2k(p-k)/[p^2(p+2)]$，至多 $1/[2(p+2)]$。由 Chebyshev 不等式，读数与 $k/p$ 的差趋零，故极限为 $\eta$。如果 $P$ 是随机谱投影且 $V$ 独立于生成 $P$ 的矩阵，可对 $P$ 条件化用同一上界；若从矩阵中专挑一条向量，独立性消失，结论不能照搬。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**练习 17.1 解答。** $\theta=2>\sqrt\gamma=1$，所以顶点趋于 $(1+2)(1+1/2)=9/2$，平方重叠趋于 $(1-1/4)/(1+1/2)=1/2$，投影平方误差趋于 $2(1-1/2)=1$。换符号只改变内积的符号，不改变平方、投影或顶点。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**练习 17.2 解答。** $\theta=3>2$，所以 $z_*=4(1+4/3)=28/3$，白噪声边缘是 $9$，差为 $1/3$。平方重叠趋于 $(1-4/9)/(1+4/3)=5/21$。谱的零部分不进入两个加权核 $x/(z-x)$ 和 $x/(z-x)^2$；从 $\widetilde S$ 到 $S$ 的向量变换也只除以顶点的平方根，不会除以零特征值。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**练习 17.3 解答。** 写 $r=\sqrt\gamma$。左段的顶点极限恒为 $b$，其一、二阶导数均为零。右段是 $1+\gamma+\theta+\gamma/\theta$，一阶导数 $1-\gamma/\theta^2$ 在 $r$ 处的右极限为零，二阶导数 $2\gamma/\theta^3$ 的右极限为 $2/r$。因而整个曲线一阶可微，二阶不连续拼接（在 $r$ 处二阶导数不存在）。重叠曲线的左导数为零，由 (17.3) 右导数为 $2/[r(1+r)]$。这些导数都是先固定参数取 $n$ 极限之后的运算；若 $\theta$ 随 $n$ 靠近阈值，证明中使用的固定谱隙和夹逼端点不再给出统一误差。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**练习 17.4 解答。** 根据练习 16.1，$\widetilde S$ 的顶端向量是 $e_1$，平方重叠 $1/2$；$S$ 的是 $(\sqrt3u+f)/2$，平方重叠 $3/4$。直接核算得 $\lambda_n=4$、$g_n(4)=(1/2)\cdot 2/(4-2)=1/2$、$H_n(4)=(1/2)\cdot2/(4-2)^2=1/4$。于是 (17.1) 给 $(1+2)/(4\cdot2^2\cdot1/4)=3/4$，和 $S$ 的结果一致。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**练习 17.5 解答。** 固定 $\theta>0$ 时，充分小的 $\gamma$ 保证超临界。$z_*=(1+\theta)(1+\gamma/\theta)\to1+\theta$，而
+$$
+1-c_\gamma(\theta)=\frac{\gamma/\theta+\gamma/\theta^2}{1+\gamma/\theta}
+=\gamma(\theta^{-1}+\theta^{-2})+O(\gamma^2).
+$$
+因此平方重叠极限再趋于一。这是在每个固定正宽高比上先用定理，再令宽高比趋零；定理不带关于宽高比的统一速率，且其假设明确要求极限宽高比为正，不能直接替代联合极限中的新证明。
+
+</div>

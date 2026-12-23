@@ -84,6 +84,46 @@
       "title": "第十四章　可以只用合取与存在量词定义哪些关系"
     },
     {
+      "id": "quasi-identities-and-quasivarieties",
+      "file": "15_quasi_identities_and_quasivarieties.md",
+      "title": "第十五章　拟恒等式、消去律与超积表示"
+    },
+    {
+      "id": "relative-congruences-and-horn-presentations",
+      "file": "16_relative_congruences_and_horn_presentations.md",
+      "title": "第十六章　相对同余与带条件的呈示"
+    },
+    {
+      "id": "malcev-goursat-and-common-quotients",
+      "file": "17_malcev_goursat_and_common_quotients.md",
+      "title": "第十七章　两个因子都投得满，怎样找出它们共享的商"
+    },
+    {
+      "id": "pairwise-subdirect-groups-and-nilpotent-obstructions",
+      "file": "18_pairwise_subdirect_groups_and_nilpotent_obstructions.md",
+      "title": "第十八章　任意两列都能自由搭配，第三列还能跟着受限吗"
+    },
+    {
+      "id": "term-condition-centrality-and-group-commutators",
+      "file": "19_term_condition_centrality_and_group_commutators.md",
+      "title": "第十九章　只用等式矩形，能认出群里的交换子吗"
+    },
+    {
+      "id": "term-condition-commutators-for-rings-and-modules",
+      "file": "20_term_condition_commutators_for_rings_and_modules.md",
+      "title": "第二十章　为什么环中的混合项不会像模中的那样消失"
+    },
+    {
+      "id": "pixley-terms-and-arithmetical-congruences",
+      "file": "21_pixley_terms_and_arithmetical_congruences.md",
+      "title": "第二十一章　一条三元项怎样同时管住同余分配和置换"
+    },
+    {
+      "id": "discriminator-algebras-and-finite-free-products",
+      "file": "22_discriminator_algebras_and_finite_free_products.md",
+      "title": "第二十二章　判别子怎样把有限代数拆成独立的简单坐标"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

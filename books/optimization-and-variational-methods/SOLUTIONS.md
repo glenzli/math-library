@@ -978,3 +978,391 @@ $$
 如果对所有这些问题都有同一个误差上界 $b_k=o(1/k)$，那么对每个 $N$ 用相应的 $f_N$，就会得到 $N b_N\ge 1/4$，与 $N b_N\to 0$ 矛盾。这里随 $N$ 改变的是问题实例；这个结论不排除某个固定实例收敛得更快。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 写 $S_\tau(z)=\operatorname{sign}(z)\max(|z|-\tau,0)$，由近端问题按坐标分开，
+$$
+(T_\eta(y))_i=S_{\eta\lambda}\bigl((1-\eta a_i)y_i+\eta a_i b_i\bigr).
+$$
+最优性条件是 $0\in a_i(x_i-b_i)+\lambda\partial|x_i|$，分别检查正、零、负三种情形，得 $(x_*)_i=S_{\lambda/a_i}(b_i)$。当 $a_i=\max_j a_j$ 且 $\eta=1/a_i$，更新不再依赖 $y_i$，直接等于 $S_{\lambda/a_i}(b_i)$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 可以。梯度在整个空间定义，而指标函数的近端在所有输入上都是到 $C$ 的投影，故 $p=P_C(y-\eta\nabla f(y))\in C$。比较点 $x$ 必须在 $C$，使 $F(x)$ 有限。若 $y\notin C$，用 $x=y$ 会令 $F(x)=+\infty$，不满足引理的比较条件；不能把这种式子当成可行迭代的下降证据。加速法会用另一个已知可行的比较点。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 将 $F(x_j)-F(x_{j+1})\ge (\eta/2)\|G_\eta(x_j)\|^2$ 从 $j=0$ 加到 $k-1$，得
+$$
+\frac\eta2\sum_{j=0}^{k-1}\|G_\eta(x_j)\|^2\le F(x_0)-F(x_k)\le F(x_0)-F_* .
+$$
+最小平方范数不超过平均值，开平方得到要求。若最小值在 $j$ 达到，则 $x_{j+1}=T_\eta(x_j)$ 有一个次梯度，范数至多是右端乘 $1+\eta L\le2$，由命题 11.2 直接构造。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 此时 $T_\eta(y)$ 是 $p\mapsto\mu p^2/2+(p-y)^2/(2\eta)$ 的极小点，正规条件给 $p=(1+\eta\mu)^{-1}y$。最优点为零，距离恰按 $(1+\eta\mu)^{-1}$ 倍收缩（非零输入时）。推论 11.5 保证的是 $(1+\eta\mu)^{-1/2}$ 倍，较接近 $1$，所以对本例保守，也并不与真实收缩矛盾。常梯度零确实满足任意正的 Lipschitz 上界。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 引理的推导只需要 $\eta>0$ 才能定义近端问题；令 $x=y$ 时，即使 $1/\eta-L<0$，两项合并后仍得到
+$$
+F(T_\eta(y))-F(y)\le -(1/\eta-L/2)\|T_\eta(y)-y\|^2
+$$
+（$F(y)$ 必须有限）。在 $0<\eta<2/L$ 时系数为正，非固定点严格下降。取 $f(x)=Lx^2/2,g=0$，步长 $2/L$ 时 $T_\eta(x)=x-2x=-x$。非零初值在两点间来回运动，函数值不变，迭代点不收敛。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** $t_2=(1+\sqrt5)/2$，且 $t_3=(1+\sqrt{1+4t_2^2})/2=(1+\sqrt{7+2\sqrt5})/2$。算法令 $y_1=x_0$、$y_2=x_1$（因 $t_1-1=0$），故 $x_1=T_\eta(x_0),x_2=T_\eta(x_1)$。第三步 $y_3=x_2+\frac{t_2-1}{t_3}(x_2-x_1)$，若差向量为非零，则试探点与普通法不同（两个近端输出未必不同）。若 $x_2=x_1$，惯性项为零，第三步与普通法相同，且 $x_1$ 已是近端固定点，因此之后也不会变化。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 设 $t_k=(k+1)/2$，仍有 $t_1=1$。外推定义足以保证 $t_k y_k-(t_k-1)x_{k-1}=z_{k-1}$，与具体的 $t_k$ 递推无关。对 $k\ge2$，
+$$
+t_k^2-t_k=(k^2-1)/4\le k^2/4=t_{k-1}^2.
+$$
+因 $\delta_{k-1}\ge0$，定理 12.1 证明中上一轮的目标权重可以改用这个更大的上界，势函数同样不增。首步的权重 $t_1^2-t_1=0$ 仍消去初始误差项，所以 $2\eta t_k^2\delta_k\le\|x_0-x_*\|^2$，代入 $t_k=(k+1)/2$ 得所述界。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 对可行点 $x_k$ 做一次普通近端步，从定理 11.4 证明中的下降式得
+$$
+\frac\eta2\|G_\eta(x_k)\|^2\le F(x_k)-F(T_\eta(x_k))\le F(x_k)-F_*.
+$$
+用定理 12.1 代入右边，再开平方得到给定的残差界。它说的是在可行输出 $x_k$ 上额外评估的残差。标准加速法在 $y_k$ 处评估，$y_k$ 甚至可能不在有效域内，不能把上述下降式直接改用 $y_k$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 命题 12.3 要求 $m+1\ge\sqrt{8/(\eta\mu)}=\sqrt{128}$。最小的整数 $m+1$ 为 $12$，故 $m=11$。段末误差按至多 $2^{-r}$ 控制；因 $1/256=2^{-8}$，跑八段足够，步数为 $8\cdot11=88$。这是按逐段减半的保证计算的步数，不排除实际提前达到更小误差。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 设 $\beta_2=(t_2-1)/t_3>0,\ \beta_3=(t_3-1)/t_4>0$，取 $f(x)=(1-q)x^2/2$，则 $g=0,\eta=1$ 时 $T_\eta(y)=qy$，且 $L=1$ 是合法的光滑上界。由初值可得 $x_1=q,x_2=q^2$，所以
+$$
+x_3=q\bigl(q^2+\beta_2(q^2-q)\bigr)
+=q^2\bigl((1+\beta_2)q-\beta_2\bigr).
+$$
+令 $q=\beta_2/(1+\beta_2)\in(0,1)$，就有 $x_3=0$。但是 $x_4=q(0+\beta_3(0-q^2))=-\beta_3q^3\ne0$。故 $F(x_4)>F(x_3)=0$，加速迭代的函数值不单调，势函数的单调性并未对此作出承诺。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** $(0,1/2)$ 严格满足两条不等式。取候选 $(1,0)$，两条约束都取等，梯度为 $(-1,-1)$；取 $g_1=x+y-1,\ g_2=-y$，向量方程是 $-1+\lambda_1=0$、$-1+\lambda_1-\lambda_2=0$。故 $\lambda_1=1,\lambda_2=0$，满足全部 KKT 条件。由严格凸性原最优点唯一，且第二条紧约束没有正乘子。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** $x_*=\min(2,b)$，因为无约束极小在 $2$，而目标在 $x<2$ 上严格下降。若 $b<2$，则 $v(b)=(2-b)^2/2$，驻点条件给 $\lambda_*=2-b$；若 $b\ge2$，则 $v(b)=0,\lambda_*=0$。在 $b=2$，左右导数都为零，故对全部 $b$ 都有 $v'(b)=-\lambda_*$。放宽上限不能提高最优值。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 原可行点仍仅有 $x=0$，故原最优值为一。$\lambda>0$ 时，$2x+1+\lambda x^2=\lambda(x+1/\lambda)^2+1-1/\lambda$，对偶值为 $1-1/\lambda$；$\lambda=0$ 时无下界。因此对偶上确界是一，但不取到。原点处 $\nabla(x^2)=0$ 而目标导数为 $2$，所以无论有限 $\lambda$ 多大，都不能满足驻点式。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 代 $y=2-x$ 后，目标导数为 $2x-4$，在 $x\le1/2$ 上严格为负，最优点为 $(1/2,3/2)$，值 $[(5/2)^2+(1/2)^2]/2=13/4$。写 $\eta(x+y-2)+\lambda(x-1/2)$，驻点式为 $-5/2+\eta+\lambda=0$ 与 $1/2+\eta=0$，解为 $\eta=-1/2,\lambda=3$。不等式取等，且点 $(0,2)$ 严格可行，和定理相符。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 对新可行 $x$，$f(x)+\langle\lambda_*,u\rangle\ge f(x)+\langle\lambda_*,g(x)\rangle\ge p_*$，对 $x$ 取下确界即得。例中原点最优，乘子为一，原最优值为一。扰动后约束为 $x\ge-u$，因此实际值为 $e^{-u}$，凸性切线不等式 $e^{-u}\ge1-u$ 正好给出证书的下界。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 由 $x_*=b$、$x_*-a+y_*=0$ 得 $y_*=a-b$。原一阶式给 $x^{k+1}=(a+\rho b-y^k)/(1+\rho)$，故 $r^{k+1}=(y_*-y^k)/(1+\rho)$。代入乘子更新后，$y^{k+1}-y_*=(y^k-y_*)/(1+\rho)$。因此第 $j$ 个残差为 $(y_*-y^0)/(1+\rho)^j$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** 乘子每次只沿 $(1,2)$ 移动，因为两个残差总是 $(x-1,2(x-1))$；所以 $2y_1^k-y_2^k=0$ 保持不变。$x_*=1$ 的驻点式为 $-2+y_1+2y_2=0$。与不变量联立得到极限 $(2/5,4/5)$。这里 $S=(1,2)^\top(1,2)$，其唯一正特征值为 $5$，故该方向确以因子 $(1+5\rho)^{-1}$ 收缩；零方向由初值固定。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** $Q=\operatorname{diag}(2,5)$，$S=1/2+1/5=7/10$。因此 $(1+2S)y^1=-4$，有 $y^1=-5/3$，$x^1=-Q^{-1}A^\top y^1=(5/6,1/3)$。此时残差为 $-5/6$，也核对了 $y^1=2r^1$。原最优点要求 $Sy_*=-2$，所以 $y_*=-20/7$、$x_*=(10/7,4/7)$，乘子的缩差因子是 $(1+2S)^{-1}=5/12$。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 对两个近端输入 $u,v$ 及相应输出 $P(u),P(v)$，一阶条件写成 $u-P(u)=\rho\nabla\Theta(P(u))$。两式作差，再和 $P(u)-P(v)$ 点乘，由凸梯度单调性得
+$\|P(u)-P(v)\|^2\le\langle u-v,P(u)-P(v)\rangle$。故 $P$ 非扩张。取相邻输入 $y^j,y^{j-1}$，得到 $\|y^{j+1}-y^j\|\le\|y^j-y^{j-1}\|$。除以 $\rho$，即残差范数非增，(14.2) 的最小值在 $j=K$ 取得。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 只最小化 $\tfrac12(x-1)^2+\rho x^2/2$ 时，唯一极小点是 $x=1/(1+\rho)$，固定有限 $\rho$ 不可行，多次求解也一直如此。增广迭代从 $y^0=0$ 出发时，目标乘子是 $y_*=1$；按第 14.1 题的公式，残差即 $x^j=(1+\rho)^{-j}\to0$，所以固定 $\rho$ 也得到正确的可行极限。区别在于是否把残差累进乘子，并非是否使用了同一个平方项。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 所有候选都满足 $\int_0^1u'=b-a$。Jensen 给 $\int_0^1|u'|^p/p\ge |b-a|^p/p$，而 $u(x)=a+(b-a)x$ 的常斜率可以使它取等。$|s|^p$ 在 $p>1$ 时严格凸，因此取等迫使 $u'$ 几乎处处为常数；结合左端点，只有这条仿射曲线。这里已有显示候选，不需要抽取极小序列。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 记 $c=b-a-\int_0^1 g(x)\,dx$。所有 $r=u'-g$ 的平均值都是 $c$，所以 $\int r^2\ge c^2$，且差恰等于 $\int(r-c)^2$。因此唯一最优为 $u'(x)=g(x)+c$，即 $u(x)=a+\int_0^x g(t)\,dt+cx$，极小值为 $c^2/2$。可以完整照抄 $g$ 的零平均部分；只能把整体平均替换为端点规定的 $b-a$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 方程为 $w''=\kappa^2w$，由 $w(0)=0,w(1)=1$ 得 $w(x)=\sinh(\kappa x)/\sinh\kappa$。对任意合法曲线，写 $u=w+h$，其中 $h$ 两端为零。分部积分给
+$$
+\int_0^1(w'h'+\kappa^2wh)\,dx
+=\int_0^1(-w''+\kappa^2w)h\,dx=0 .
+$$
+因此 $E(u)-E(w)=\tfrac12\int_0^1((h')^2+\kappa^2h^2)\,dx$，非负且只在 $h=0$ 时为零。再由 $(ww')'=(w')^2+\kappa^2w^2$，极小值为 $\tfrac12 w(1)w'(1)=\tfrac{\kappa}{2}\coth\kappa$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 取 $u_j(x)=(1-j(1-x))_+$，在右端前长 $1/j$ 的小区间才从零爬到一。它有指定端点，$u_j'=j\mathbf1_{(1-1/j,1)}$，故 $\|u_j'\|_1=1$，但 $\|u_j\|_1=1/(2j)\to0$。零函数的绝对连续代表不具有右端点值一。若某个斜率子列弱趋于 $v$ 于 $L^1$，用支撑在 $[0,1-\delta]$ 的任意有界测试函数，其极限积分均为零，故 $v=0$ 几乎处处于该段。令 $\delta\downarrow0$ 得 $v=0$ 几乎处处；但常数测试函数 $1$ 给 $\int v=1$，矛盾。失效的两步分别是 (15.1) 不再给正的 Hölder 指数，以及有界的 $L^1$ 序列不必有弱收敛子列。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 令 $t=\|u'\|_p$，则
+$$
+\int_0^1 f(u')-\int_0^1hu\ge
+ct^p-C-\|h\|_1(|a|+t).
+$$
+因 $p>1$，右端在 $t\to\infty$ 时趋向正无穷并有有限下界。仿射曲线给有限竞争能量，所以任何极小序列的斜率仍一致有界。用引理 15.1 抽取一致收敛的位置与弱收敛的斜率；线性势能的差由 $\|h\|_1\|u_j-u\|_\infty$ 控制并趋零，斜率部分由引理 15.2 取下极限。合法极限达到最小值。若 $f$ 严格凸，两条不同曲线的斜率在正测集上不同，平均会严格减少斜率能量，却保持线性势能为算术平均，故极小者唯一。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 对任意候选，由 $f\ge F$ 与 Jensen，
+$$
+\int_0^1 f(u')\ge \int_0^1 F(u')\ge F\!\left(\int_0^1u'\right)=F(d).
+$$
+若 $|d|\le1$，在前 $(1+d)/2$ 长度取斜率 $+1$，在后段取 $-1$，从零出发恰好抵达 $d$；每处斜率均在阱底，能量为 $0=F(d)$。若 $|d|>1$，直线 $u=dx$ 的能量为 $(d^2-1)^2=F(d)$。此时 $F$ 在 $d$ 的邻域严格凸，其在 $d$ 的切线只在 $d$ 处取等：若另有 $s$ 取等，凸性会迫使两点间整段仿射，与 $d$ 邻域的严格凸性冲突。达到下界必须使切线比较几乎处处取等，故 $u'=d$ 几乎处处，极小曲线唯一。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 每段的真实斜率能量为零。记每段长度为 $h=1/n$，该段的两半是 $u=s$ 和 $u=h-s$（$s$ 自段首起计），故每段的位置能量为 $2\int_0^{h/2}s^2\,ds=h^3/12$。总能量是 $nh^3/12=1/(12n^2)$。然而 $|u_n'|=1$ 几乎处处，$\|u_n'\|_4=1$，所以斜率不会强趋于零，即使曲线轮廓一致趋零。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 因 $f_\alpha(s)=\alpha^4 f(s/\alpha)$，把 (16.1) 同样缩放即可得凸包络 $F_\alpha(s)=0$（$|s|\le\alpha$）、$F_\alpha(s)=f_\alpha(s)$（$|s|\ge\alpha$）：缩放保持凸性和点态大小次序，故也保持最大性。取 $\theta=(1+s/\alpha)/2$，在段长 $L$ 的前 $\theta L$ 取斜率 $\alpha$，其余长处取 $-\alpha$。总增量为 $\alpha L(2\theta-1)=sL$，因此若从同一端点出发，终点也不变，且整段代价为零。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 左半段 $u'=2$，原密度和凸包络密度均为 $9$；右半段 $u'=0$，两密度分别为 $1$ 与 $0$。所以 $E(u)=5$、$\overline E(u)=9/2$。保持左半段不变，将右半段等分为 $n$ 段，各段从高度 $1$ 开始，前半以斜率 $+1$ 上升，后半以 $-1$ 返回 $1$。斜率仍一致有界，右半段逐段均值为零，故导数在 $L^4$ 弱趋于 $u'$；轮廓与 $u$ 的一致距离不超过 $1/(4n)$。恢复曲线的能量每个 $n$ 都等于 $9/2$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 因式分解给
+$$
+|f(s)-f(t)|=|s-t|\,|s+t|\,|s^2+t^2-2|
+\le C|s-t|(1+|s|^3+|t|^3).
+$$
+Hölder 给积分误差上界 $C\|v_j-v\|_4(1+\|v_j\|_4^3+\|v\|_4^3)$，由强收敛趋零。如果一列恢复曲线的导数强趋于零，则原斜率能量必趋向 $\int_0^1 f(0)=1$；弛豫要求的是 $\int_0^1 F(0)=0$，二者矛盾。这里的微结构必须保留在弱而非强的梯度极限里。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 任意 $x_n\to x$ 都有 $x_n$ 有界，所以 $(x_n-n)^2-1\to+\infty$，最终 $G_n(x_n)=x_n^2\to x^2$。这同时给下界与取常值的恢复序列，故极限为 $G(x)=x^2$，最小值为零。另一方面，$G_n(n)=-1$，且两个候选式均不低于 $-1$，所以所有尺度的最小值为 $-1$。次水平集 $\bigcup_n\{G_n\le-1\}$ 包含所有正整数 $n$，不相对紧，故失败的假设是等度强制。逃向无穷的极小序列没有参与在有限点处取极限的两条不等式。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 若 $x_n\to x\ne0$，最终 $|x_n-1/n|\ge |x|/2$，所以 $H_n(x_n)\to+\infty$。在零点附近任意试探的下界是 $0$，取 $x_n=1/n$ 可精确达到 $0$。故 $\Gamma$ 极限只在 $x=0$ 取 $0$，其余为 $+\infty$；各尺度唯一极小点为 $1/n$。对 $M<0$ 次水平集为空；对 $M\ge0$，$H_n(x)\le M$ 蕴含 $|x|\le 1/n+\sqrt{M/n}\le1+\sqrt M$。共同闭包在实线上紧，证明等度强制。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 取连续 $\Psi(x)=-x^2$，则 $F_n+\Psi$ 恒为零，$\Gamma$ 极限也是零，却有整个实线作为零次水平集。对于不连续扰动反例，取上一题 $H_n$ 与 $\widetilde\Psi(0)=1$、$\widetilde\Psi(x)=0$（$x\ne0$）。在非零点的任何趋近序列上能量仍趋于 $+\infty$；在原点下界仍为零，恢复序列 $x_n=1/n$ 的能量又仍为零。所以 $\Gamma$ 极限仍是上一题的 $H$，但 $H+\widetilde\Psi$ 在原点取值 $1$。不连续时不能把沿恢复序列的扰动值替换为极限点的扰动值。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 若 $x_n\to x$ 于范数，$\langle x_n,e_n\rangle=\langle x,e_n\rangle+O(\|x_n-x\|)\to0$，所以 $F_n(x_n)=\|x_n\|^2+1-2\langle x_n,e_n\rangle\to\|x\|^2+1$。强拓扑下的两条条件成立，恢复序列可取 $x_n=x$。若 $x_n\rightharpoonup x$，因 $e_n\rightharpoonup0$，有 $x_n-e_n\rightharpoonup x$；弱下半连续性给 $\liminf\|x_n-e_n\|^2\ge\|x\|^2$。取 $x_n=x+e_n$ 得同一弱极限且能量恰为 $\|x\|^2$，所以弱序列版本的极限为 $\|x\|^2$。所有极小点 $e_n$ 都落在强拓扑的共同零次水平集，彼此距离 $\sqrt2$，没有范数收敛子列；故强等度强制失败，各尺度最小值零而强 $\Gamma$ 极限最小值为一。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** $|x|\ge2$ 时 $(x^2-1)^2\ge x^4/4$，所以 $G_n(x)\ge x^4/4-|x|$，其右端趋于 $+\infty$，给共同次水平集有界；在 $|x|\le2$ 的区间还有共同实数下界 $-2$。对每个 $x_n\to x$，$(x_n^2-1)^2+x_n/n\to (x^2-1)^2$，给出下界和取常值的恢复序列。极限的两个极小点为 $\pm1$。按定理 17.4，$\inf G_n\to0$；两条常值序列 $x_n=1$、$z_n=-1$ 各给能量 $\pm1/n$，相对 $\inf G_n$ 的差都趋零，却趋于两个不同极小点。这不冲突：定理不要求不同的近似极小序列选择同一个点，除非极限极小点唯一。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 因为整个区间包含 $n$ 个完整周期，$\int b_n=(1+1/4)/2=5/8$。由命题 18.3，通量为 $8/5$，两层斜率分别为 $8/5$ 和 $2/5$；每个周期增量恰为 $1/n$。极小能量等于 $8/5$。直接代入斜率恒为一的仿射输入得到 $\int a_n=(1+4)/2=5/2$，它没有允许斜率向低导热层集中，故结果偏高。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 用 Cauchy–Schwarz 得 $1=(\int_0^1\sqrt a\sqrt{1/a})^2\le(\int_0^1 a)(\int_0^1 1/a)$。所以 $a_{\rm h}\le\bar a$。等号当且仅当两因子成比例，等价于 $a$ 几乎处处为同一个正常数。设两种材料的导热系数分别为 $a_1,a_2>0$，则
+$$
+a_{\rm h}=\big(\theta/a_1+(1-\theta)/a_2\big)^{-1}.
+$$
+固定的是总温差以及稳态中任意截面的同一通量；局部斜率可以不同，而且必须按导热系数的倒数分配，才能同时满足这两个限制。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** $\varepsilon_n Q(x/\varepsilon_n)$ 的弱导数恰为 $q(x/\varepsilon_n)-\bar q$。两者有一维绝对连续代表，所以分部积分给
+$$
+\int_0^1 g(x)(q(x/\varepsilon_n)-\bar q)\,dx
+=\varepsilon_n[g(x)Q(x/\varepsilon_n)]_{0}^{1}
+-\varepsilon_n\int_0^1 g'(x)Q(x/\varepsilon_n)\,dx .
+$$
+故可取 $C=\|Q\|_\infty(|g(0)|+|g(1)|+\|g'\|_1)$。由于这里保留了端点项，不必假设正好铺完整数个周期。若正好铺完且使用从零起积分的 $Q$，端点项还会消失，但并非得到 $O(\varepsilon_n)$ 的必要条件。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 每个周期开始与结束时，$u_n$ 都与 $x$ 重合。在半个周期内差的斜率为 $3/5$，后半为 $-3/5$，所以 $\|u_n-x\|_\infty=3/(10n)\to0$。导数总是 $a_{\rm h}b_n$ 且在整周期的平均为一；引理 18.1 对任意 $L^2$ 测试也成立，因为有限区间上 $L^2\subset L^1$，故导数弱趋于一。不过导数与一的差始终有绝对值 $3/5$（层间点可忽略），所以 $\|u_n'-1\|_2=3/5$。宏观曲线收敛与微观斜率抖动并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 有效能量为 $a_{\rm h}\int|u'|^2-2f_0\int u$，零端值下的驻点满足 $-a_{\rm h}u''=f_0$，解为 $u_*(x)=f_0 x(1-x)/(2a_{\rm h})$。按驻点方程将 $u=u_*+v$ 展开，交叉项相消，能量差仅为 $a_{\rm h}\int|v'|^2$，故极小点唯一。用 $u_*$ 测试方程得到 $a_{\rm h}\int|u_*'|^2=f_0\int u_*$，最小能量是 $-f_0\int u_*=-f_0^2/(12a_{\rm h})$。由定理 18.2 和定理 17.4，有限尺度的最小能量趋于此值，任意误差趋零的近似极小曲线都在 $L^2$ 中趋于 $u_*$；未由此断言其导数强收敛。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1。** 记最小特征值为 $h_1$。若 $h_1>0$，目标为正定齐次二次式，只在 $x=0$ 取最小值零。若 $h_1=0$，目标半正定，恰在 $\ker H$ 上取零，因此全体最小点为 $\{x\in\ker H:\|x\|\le\Delta\}$。若 $h_1<0$，任意可行点有
+$$
+q(x)\ge \tfrac{h_1}{2}\|x\|^2\ge\tfrac{h_1}{2}\Delta^2 .
+$$
+第一个等号要求 $x$ 在最低特征空间，第二个要求在球面。该特征空间非零，故最小值确为 $h_1\Delta^2/2$，条件同时给出了全部最小点。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2。** $H+2I=\operatorname{diag}(4,10)$ 正定，解 $(H+2I)x=-g$ 得 $x=(1/2,4/5)^{\mathsf T}$。它的范数平方为 $1/4+16/25=89/100$，与 $\Delta^2$ 一致，故三个证书条件均成立；正定性还给唯一性。无约束最小点是 $-H^{-1}g=(1,1)^{\mathsf T}$，范数为 $\sqrt2>\Delta$，越过球面，不能当作可行答案。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3。** 对 $x=(0,1)$，梯度为 $(0,-1)$，故 $\lambda=1$ 满足驻点式且非负，也有 $\|x\|=1$。但移位矩阵为 $\operatorname{diag}(-1,2)$，不是半正定。实际取 $y=(\sqrt3/2,1/2)$，范数一，且 $q(y)=-13/8<-3/2=q(x)$。另取 $\lambda=2$，移位矩阵变成 $\operatorname{diag}(0,3)$，驻点式要求第二坐标为 $2/3$；因乘子为正，第一坐标必须为 $\pm\sqrt5/3$ 才在球面。两点均满足证书。由推论 19.2，任一最小点只能沿第一坐标方向改变且仍在球面，所以这两点已是全部。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4。** $\lambda=0$ 的移位仍有负特征值，故 $D(0)=-\infty$。在 $\lambda=1$，移位矩阵为 $\operatorname{diag}(0,3)$，$g$ 在其像中；式（19.5）给 $D(1)=-\tfrac12(4/3)-1/2=-7/6$。在 $\lambda=2$，移位矩阵为 $\operatorname{diag}(1,4)$，给 $D(2)=-\tfrac12(4/4)-1=-3/2$。取 $x=(\sqrt5/3,2/3)$，在原球面，且解 $\operatorname{diag}(0,3)x=-g$，因此在 $\lambda=1$ 具备全证书。它的目标值就是 $-7/6$，所以这一下界真正取等；$-3/2$ 虽有效却偏低。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5。** 目标为 $q(x)=\frac32(x_2-1)^2-\frac32$，没有 $x_1$ 项。两种半径下都可取 $\lambda=0$，移位矩阵仍是 $\operatorname{diag}(0,3)$。要取最小值必须 $x_2=1$。在 $\Delta=2$，可取全部 $(t,1)$，$|t|\le\sqrt3$；在 $\Delta=1$，可行性把 $t$ 钉为零。后一情形的仿射解线与球只有一个交点，即使矩阵有一维核，球约束仍使最优点唯一。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1。** $\ell=2$，通常分支 $x(\lambda)=(0,1/(3+\lambda))$，左极限 $L=1/5$。当 $\Delta=1/10$，$L>\Delta$，求根得 $\lambda=7$、唯一解 $(0,1/10)$。当 $\Delta=1/5$，乘子取端点二，$x_0=(0,1/5)$ 已在球面，零空间中不能再补任何非零向量，所以这是唯一解。$\Delta=1/2$ 时仍取乘子二，此时必须沿第一坐标补长 $\sqrt{1/4-1/25}=\sqrt{21}/10$，全部最优点为 $(\pm\sqrt{21}/10,1/5)$。同一份矩阵与线性项只因给定半径变化就出现了三类行为。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2。** $\ell=1$，移位为 $\operatorname{diag}(0,0,4)$，最短解 $x_0=(0,0,1/2)$，零空间是前两坐标张成的平面。需补的长度为 $\sqrt{1-1/4}=\sqrt3/2$，故全部解为
+$$
+\{(a,b,1/2):a^2+b^2=3/4\}.
+$$
+这是平移后的圆而非一对点，因为最低特征值的重数是二。用端点对偶值公式得最小值 $-\tfrac12(4/4)-1/2=-1$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3。** $\ell=1$。若 $\gamma\ne0$，$g$ 在移位矩阵的核上有非零分量，故左极限无穷，存在唯一常规根 $\lambda_\gamma>1$，相应解
+$$
+x_\gamma=\left(-\frac{\gamma}{\lambda_\gamma-1},
+\ \frac{3}{2(\lambda_\gamma+2)}\right),\qquad \|x_\gamma\|=1 .
+$$
+固定任意 $\eta>0$，在乘子 $1+\eta$ 处，步长当 $\gamma\to0$ 时趋于 $3/[2(3+\eta)]<1$，故对于充分小的非零 $\gamma$，根在 $(1,1+\eta)$。于是 $\lambda_\gamma\to1$，第二坐标趋 $1/2$，第一坐标绝对值趋 $\sqrt3/2$。第一坐标符号与 $\gamma$ 相反，故两侧极限分别为 $(-\sqrt3/2,1/2)$ 与 $(\sqrt3/2,1/2)$。由第一坐标公式还有 $\lambda_\gamma-1=|\gamma|/|x_{\gamma,1}|\sim2|\gamma|/\sqrt3$。这两个极限正是 $\gamma=0$ 硬情形的两个解，微小的线性扰动选择了其中一个。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4。** 无约束最小点是 $x=2$。当 $0<\Delta<2$，最优点取 $x=\Delta$，驻点式给 $\lambda=6/\Delta-3>0$，值为 $v(\Delta)=-6\Delta+3\Delta^2/2$。当 $\Delta\ge2$，仍能用 $x=2$ 和 $\lambda=0$，最优值固定为 $-6$。直接微分，在第一段有 $v'=-6+3\Delta=-(6/\Delta-3)\Delta$，在第二段为零，满足式（20.5）；第一段导数在 $\Delta\uparrow2$ 时也趋零，故一阶导数接上。第一段的乘子导数为 $-6/\Delta^2$，代入式（20.5）的第一式，因 $3+\lambda=6/\Delta$，得 $-\Delta/(36/(6/\Delta)^3)=-6/\Delta^2$，同样吻合。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5。** $\ell=4$。若 $g=(1,0)$，核投影非零，$\phi(\lambda)=1/(\lambda-4)$，求根得 $\lambda=7$、$x=(-1/3,0)$。式（20.2）所给的上端 $4+1/(1/3)=7$ 恰好就是根。若 $g=(0,1)$，核投影变成零，左极限 $\phi(4+)=1/6<1/3$，且 $\phi$ 往右递减，因此根不在 $(4,7]$，甚至不存在常规根。应取端点乘子四，最短解为 $(0,-1/6)$，再沿第一特征方向补长 $\sqrt{1/9-1/36}=\sqrt3/6$，得两解 $(\pm\sqrt3/6,-1/6)$。相同的 $\|g\|$ 保证相同的右端估计，却不保证左端高于目标半径。
+
+</div>

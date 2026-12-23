@@ -59,6 +59,46 @@
       "title": "第九章　最内优先终止与正规参数"
     },
     {
+      "id": "equational-congruence-and-word-normal-forms",
+      "file": "10_equational_congruence_and_word_normal_forms.md",
+      "title": "第十章　把括号挪到右边，能不能用来判相等"
+    },
+    {
+      "id": "commutativity-multisets-and-quotient-matching",
+      "file": "11_commutativity_multisets_and_quotient_matching.md",
+      "title": "第十一章　交换顺序之后，哪里还能分辨两个词"
+    },
+    {
+      "id": "linear-word-reductions-and-diamond-criterion",
+      "file": "12_linear_word_reductions_and_diamond_criterion.md",
+      "title": "第十二章　改写右边变成一串线性组合，还能查菱形吗"
+    },
+    {
+      "id": "weyl-normal-ordering-and-polynomial-representation",
+      "file": "13_weyl_normal_ordering_and_polynomial_representation.md",
+      "title": "第十三章　把微分挪过乘法时，为什么会多出低阶项"
+    },
+    {
+      "id": "finite-ground-congruence-closure-and-quotient-models",
+      "file": "14_finite_ground_congruence_closure_and_quotient_models.md",
+      "title": "第十四章　没有变量的等式，可以只在有限个子项里合并"
+    },
+    {
+      "id": "ground-euf-conflict-explanations-and-boolean-satisfiability",
+      "file": "15_ground_euf_conflict_explanations_and_boolean_satisfiability.md",
+      "title": "第十五章　等号与不等号冲突时，怎样找出真正的理由"
+    },
+    {
+      "id": "recognizable-tree-languages-and-linear-redexes",
+      "file": "16_recognizable_tree_languages_and_linear_redexes.md",
+      "title": "第十六章　哪些可重写的树能用有限状态认出来"
+    },
+    {
+      "id": "ground-rewriting-saturation-and-exact-reachability",
+      "file": "17_ground_rewriting_saturation_and_exact_reachability.md",
+      "title": "第十七章　有限饱和怎样读出无变量重写的全部后代"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

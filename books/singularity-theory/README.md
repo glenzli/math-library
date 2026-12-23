@@ -16,6 +16,14 @@
 7. [一元有限阶函数芽与局部代数](07_finite_order_germs_and_local_algebra.md)
 8. [多元光滑芽的有限决定性](08_smooth_finite_determinacy.md)
 9. [四次势的极小值交换与 Maxwell 集](09_quartic_potential_and_maxwell_set.md)
+10. [从偏导数的商，读出一个临界点留下多少方向](10_formal_jacobian_algebras_and_milnor_numbers.md)
+11. [除掉定义方程以后，临界点的长度少了多少](11_tjurina_numbers_and_coprime_initial_forms.md)
+12. [用一条 Newton 边认出一支平面曲线](12_single_newton_edge_and_formal_plane_branches.md)
+13. [沿参数轴量出一支曲线缺了哪些次数](13_plane_branch_value_semigroup_and_conductor.md)
+14. [把平面尖点吹起后，Euclid 算法怎样记下每一步](14_formal_point_blowups_and_euclidean_branch_resolution.md)
+15. [吹起多少缺口，又在例外曲线上留下多少重数](15_delta_drop_and_exceptional_multiplicity_invariants.md)
+16. [两支曲线不断追着同一个点，交数怎样逐步扣掉](16_branch_contact_and_noether_intersection.md)
+17. [把多支曲线全拆开，缺口如何在分叉处结账](17_reduced_curve_delta_and_separation_accounting.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -29,3 +37,5 @@
 
 - George Raptis，[Catastrophe Theory](https://www.graptismath.net/catastrophe-theory.html)，对照分裂引理、光滑函数芽、有限 Taylor 数据和余维的定义。
 - A. González-Enríquez、A. Haro、R. de la Llave，[Singularity theory for non-twist KAM tori](https://web.ma.utexas.edu/mp_arc/c/11/11-83.pdf#page=107)，附录 B.13 讨论带参数的莫尔斯引理。这里只用它所对应的局部微积分，不依赖该文的动力系统背景。
+
+第十六章从正规的参数代入得到 Noether 交数公式。第十七章计算多分支的正规化长度及每次点吹起的三角数损失，并区分严格变换分离与完整的嵌入消解。

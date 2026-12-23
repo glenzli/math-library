@@ -79,6 +79,46 @@
       "title": "第十三章　边界能挑选两个相，压力却仍是同一个函数"
     },
     {
+      "id": "curie-weiss-pressure-and-phases",
+      "file": "14_curie_weiss_pressure_and_phases.md",
+      "title": "第十四章　每个自旋都听到全体时，什么时候会自己选一边"
+    },
+    {
+      "id": "curie-weiss-critical-window",
+      "file": "15_curie_weiss_critical_window.md",
+      "title": "第十五章　二次项消失以后，磁化还服从正态吗"
+    },
+    {
+      "id": "positive-transfer-matrices-and-gibbs-chains",
+      "file": "16_positive_transfer_matrices_and_gibbs_chains.md",
+      "title": "第十六章　正转移矩阵怎样长成唯一的一维 Gibbs 链"
+    },
+    {
+      "id": "markov-types-and-transfer-entropy-variation",
+      "file": "17_markov_types_and_transfer_entropy_variation.md",
+      "title": "第十七章　把相邻配对计数后，压力与涨落怎样一起算"
+    },
+    {
+      "id": "ising-ring-chebyshev-partition-zeros",
+      "file": "18_ising_ring_chebyshev_partition_zeros.md",
+      "title": "第十八章　环上的 Ising 配分函数为何有一串精确的零点"
+    },
+    {
+      "id": "ising-zero-density-and-finite-wall-scaling",
+      "file": "19_ising_zero_density_and_finite_wall_scaling.md",
+      "title": "第十九章　零点在边缘挤成什么样，温度下降又会改变什么"
+    },
+    {
+      "id": "potts-random-clusters-and-edwards-sokal",
+      "file": "20_potts_random_clusters_and_edwards_sokal.md",
+      "title": "第二十章　先连边，再给每个连通块涂一种颜色"
+    },
+    {
+      "id": "random-cluster-heatbath-and-positive-association",
+      "file": "21_random_cluster_heatbath_and_positive_association.md",
+      "title": "第二十一章　只重抽一条边，怎样比较整张图的连通"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

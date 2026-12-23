@@ -17,6 +17,14 @@
 9. [把全部特征值加起来，波动有多大](09_goe_linear_spectral_statistics.md)
 10. [GUE 的谱坐标与 Hermite 归一化](10_gue_eigenvalue_jacobian_and_hermite_norms.md)
 11. [Hermite 核、特征值计数与谱方差](11_gue_hermite_kernel_and_spectral_counts.md)
+12. [一个窗口里的粒子数，怎样拆成独立的投币](12_spectral_count_bernoulli_decomposition.md)
+13. [窗口越来越长，特征值计数为什么只抖动一点](13_circular_kernel_and_logarithmic_counts.md)
+
+14. [GOE 的一个方向，为什么也看见半圆](14_goe_directional_spectral_concentration.md)
+15. [顶端特征向量里，还剩多少原来的信号](15_spike_alignment_and_spectral_shrinkage.md)
+
+16. [总体协方差里的尖峰，何时把样本谱顶推开](16_spiked_sample_covariance_outlier.md)
+17. [样本协方差的主方向，到底和尖峰有多近](17_spiked_covariance_eigenvector_overlap.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -29,3 +37,9 @@
 第八章从 GOE 的高斯比较与集中得到极端特征值的半圆谱边；第九章精确计算两个低阶谱迹，证明一般 Lipschitz 谱平均的集中。更细的谱边涨落和一般谱统计的中心极限定理不在这两章的结论内。
 
 第十、十一章改用复 Hermitian 的 GUE，由谱坐标的 Jacobian 求精确有限维密度，再用 Hermite 投影核计算相关、计数和谱方差。
+
+第十二章给有限投影的独立 Bernoulli 计数表示和方差发散判据；第十三章用圆上的正交模式严格算出正弦核计数的对数方差及高斯极限。固定窗口、随尺度增长的计数和最大特征值的波动仍须分别讨论。
+
+第十四章用 GOE 正交不变性和球面加权平均验证第三章的确定性外点前提；第十五章补全临界与亚临界方向重叠，把有限阶顶点灵敏度接到单方向 Frobenius 重建。固定参数的极限不等于临界尺度的波动结论。
+
+第十六、十七章转向高斯样本协方差中的总体秩一尖峰：从矩阵乘积换序与 Marchenko–Pastur 变换证明谱顶阈值，再换回样本坐标，定量比较顶端特征向量和总体方向。两个极限均适用于固定正尖峰，不是临界尺度的涨落定理。

@@ -612,3 +612,223 @@ $$
 特取 $\ell=1$，仅剩一处的伯努利方差 $a(1-a)$，亦可直接核对。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** $|j|^2=4$，$c_j=1/4$；几何尾为 $\exp(-4m/L^2)$。中心化后除以 $L^2$ 的极限为 $(E_j-1)/4$，均值零、方差 $1/16$。直接从 $\operatorname{Var}K=e^{-4/L^2}/(1-e^{-4/L^2})^2$ 除以 $L^4$ 并令 $L$ 增大，也得 $1/16$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 壳层 $r$ 有 $24r^2+2$ 个点，且各 $c_j^2\le\gamma^{-2}r^{-4}$，故尾不超过常数乘 $\sum_{r>R}r^{-2}\le C/R$。在四维壳层，点数是 $(2r+1)^4-(2r-1)^4=64r^3+16r$，并有 $|j|\le2r$，所以平方和每层至少为正数常数乘 $r^{-1}$。因而四维平方和发散，不能用相同的方法得到这个尺度的均方极限。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 三维整格的单位向量共有 $6$ 个（一个坐标为 $\pm1$，其余为零），彼此独立，各 $c_j=1/\gamma$。总方差 $6/\gamma^2$，中心三阶矩为 $6\cdot2/\gamma^3=12/\gamma^3>0$。高斯的中心三阶矩为零，故这个有限部分已经不是高斯。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 写 $A_L=\{Y_L\le(n_L-a_L)/L^2\}$，则 $\mathbb P(A_L)\to1$，且无条件 $\mathbb E Y_L=0$。于是
+$$
+|\mathbb E(Y_L\mid A_L)|=\frac{|\mathbb E(Y_L\mathbf1_{A_L^{\rm c}})|}{\mathbb P(A_L)}
+\le\frac{\|Y_L\|_2\sqrt{\mathbb P(A_L^{\rm c})}}{\mathbb P(A_L)}\to0.
+$$
+正则下缩放的凝聚中心差等于负的这个期望，所以趋零。由 Slutsky 定理，两种中心化的分布极限都是 $-Z$。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 例如数列 $a_L=\rho_{\rm c}L^3+L^{5/2}$ 满足密度极限，却有 $(a_L-\rho_{\rm c}L^3)/L^2=L^{1/2}$ 发散。若该差实际收敛至 $\kappa_0$，把 $n_L-a_L$ 换成 $n_L-\rho_{\rm c}L^3$ 作中心，要从原变量再减去该差。因此 (10.4) 的极限变为 $-Z-\kappa_0$ 而不是同一个中心律。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** $a_L/L^3\to\rho_{\rm c}>0$，故 $a_L+\lambda L^2$ 最终为正且趋无穷；取整误差绝对值小于一，除以 $L^2$ 后消失，故 $\lambda_L\to\lambda$。在参考乘积分布下，即使所有激发模式都空也有正概率：几何零占据概率的乘积为 $\prod_{j\ne0}(1-e^{-\gamma|j|^2/L^2})>0$。对固定 $L$，指数级数之和有限，有限个较大项乘积为正，而其余项的负对数由常数乘指数项控制，故整个积不为零。这个空配置满足 $S_L=0\le n_L$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** $W_\lambda-\lambda$ 的规律为 $-Z$ 条件在 $Z\le\lambda$ 上。随着 $\lambda\to+\infty$，这个条件事件的概率趋一，因此对有界连续测试函数，条件期望与无条件期望的差趋零，得极限 $-Z$。固定有限 $\lambda$ 时事件概率严格小于一；这说明两种不同的参数极限，而不是否定有限窗口内的截断。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 若 $t<0$，分布函数为零；若 $t\ge0$，用 (11.2) 得 $1-F_Z(\lambda-t)/F_Z(\lambda)$。在 $t=0$ 右式也为零，且无阈值原子，故没有跳跃。由定理 11.2，$N_0/L^2$ 的分布收敛，因而这组归一随机变量紧；再除以 $L$，便有 $N_0/L^3$ 依概率趋零。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 公式是 $\mathbb EW_0=\mathbb E[-Z\mathbf1_{\{Z\le0\}}]/F_Z(0)$。命题 11.1 给 $\mathbb P(Z<-1)>0$，因此分子大于零；$Z$ 有有限二阶矩，故绝对一阶矩有限，再除以正的分母仍有限。未截断前，$Z$ 的两侧期望抵消；去掉正半轴以后没有这一抵消。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 截断事件等于 $E\le1$，输出 $W=1-E$。于是当 $0\le t<1$，
+$$
+\mathbb P(W>t)=\frac{1-e^{-(1-t)}}{1-e^{-1}},
+$$
+$t\ge1$ 时为零。条件均值 $\mathbb E(E\mid E\le1)=(1-2/e)/(1-1/e)=(e-2)/(e-1)$，所以 $\mathbb EW=1/(e-1)$。替身只有一个指数成分，支持的左端是 $-1$；真实 $Z$ 是平方可和但系数和发散的中心化级数，左尾没有有限端点，不能以这条显式的短支持存活函数代替真实答案。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 常数占据函数的 Fourier 系数只有 $K_0(0)=1/2$ 非零，所以窗口核是 $(1/2)I_\ell$。第八章的生成多项式是 $(1+(t-1)/2)^\ell=((1+t)/2)^\ell$，故 $N_\ell$ 服从二项分布 $\operatorname{Bin}(\ell,1/2)$，方差为 $\ell/4$，没有边界项。进一步，核对角使第八章多点生成式的行列式因子逐位置分解，说明这些位置占据联合独立。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 色散满足 $\varepsilon(k+\pi)=-\varepsilon(k)$，而 $f(u)+f(-u)=1$，所以两处占据概率相加为一。均匀积分给 $\rho_\beta=1/2$。用 $k\mapsto k+\pi$ 在 Fourier 积分中换元并用周期性，
+$$
+K_\beta(r)=(-1)^r(\mathbf 1_{\{r=0\}}-K_\beta(r)).
+$$
+故任何非零偶数 $r$ 都有 $K_\beta(r)=0$。奇数指标的关系只是恒等式，不能从这条对称性断言它为零。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 占据函数偶对称，故 $K_\beta(1)$ 等于 $p_\beta(k)\cos k$ 的平均。把 $\cos k>0$ 的半圈与其平移 $\pi$ 的半圈配对，成对项等于 $[p_\beta(k)-p_\beta(k+\pi)]\cos k$，其中括号严格正（$\mu=0,\beta>0$ 时此处 $p_\beta(k)>1/2$），故 $K_\beta(1)>0$。两格方差等于两个单点方差之和加两倍协方差，即 $1/2-2|K_\beta(1)|^2$。由高温展开 $K_\beta(1)=\beta/4+O(\beta^3)$，它变成 $1/2-\beta^2/8+O(\beta^4)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 从 $\ell$ 到 $\ell+1$，函数 $\min(r,\ell)$ 只有在 $r\ge\ell+1$ 时增加一，故
+$$
+V_\beta(\ell+1)-V_\beta(\ell)
+=\chi_\beta+2\sum_{r\ge\ell+1}|K_\beta(r)|^2 .
+$$
+每增加一格，尾和删掉一项非负数，因此增量不增。由于核的平方尾和趋零（可用定理 12.1 或 Parseval），极限是 $\chi_\beta$。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 由 (12.3)，大窗口每格方差的极限为 $\chi_\beta$，边界截距为 $b_\beta$。代入 $\mu=1$ 得前者 $1/4-3\beta^2/16+O(\beta^4)$、后者 $\beta^2/8+O(\beta^4)$。无限链上非最近邻系数 $K_\beta(r)$（$|r|\ge2$）只能来自 $O_{C^1}(\beta^3)$ 的误差；其平方加上跨界权重 $r$ 的和仍不超过乘 $r^2$ 的加权平方和，后者是 $O(\beta^6)$。因此 $\beta^2$ 阶边界项全来自两侧的最近邻对。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 半填充的 $v_F=2$，所以 $\chi_\beta\sim1/(2\pi\beta)$。当 $0<\gamma\le1$，体积项 $\ell\chi_\beta=O(1)$，而 $\log\min(\ell,\beta)=\gamma\log\beta+o(1)$，故 $V_\beta(\ell)\sim(\gamma/\pi^2)\log\beta$。当 $\gamma>1$，体积项等价于 $\beta^{\gamma-1}/(2\pi)$，比边界的 $O(\log\beta)$ 大，所以方差等价于该幂次项。这两个结论均保留了精确热体积项再比较，不需对任意窗口声称它的绝对截断误差有界。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 随 $\beta$ 增大，$\ell>\beta$，边界项除以 $\log\beta$ 趋 $1/\pi^2$。而 $\ell\chi_\beta/\log\beta\to c/(\pi v_F)$，因 $\ell/(\beta\log\beta)\to c$ 和 $\beta\chi_\beta\to1/(\pi v_F)$。所以极限为 $c/(\pi v_F)+1/\pi^2$。第一份来自未全占据的模式，第二份来自跨区间边界的负相关。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 色散在带底的距离为 $2(1-\cos k)$。用偶性只积 $k\in[0,\pi]$，令 $u=k\sqrt\beta$，得
+$$
+\sqrt\beta\,\chi_\beta
+=\frac1\pi\int_0^{\pi\sqrt\beta}
+ f(2\beta(1-\cos(u/\sqrt\beta)))\,[1-f(2\beta(1-\cos(u/\sqrt\beta)))]\,du .
+$$
+对固定 $u$，括号中的能量变量趋 $u^2$。又 $2(1-\cos k)=4\sin^2(k/2)\ge4k^2/\pi^2$，故把被积函数在积分上端之外延为零，整体由可积的 $e^{-4u^2/\pi^2}$ 控制。控制收敛给极限 $\pi^{-1}\int_0^\infty f(u^2)(1-f(u^2))\,du$，有限且严格正。这处的 $\chi_\beta$ 按 $\beta^{-1/2}$ 缩小，不是带内的 $\beta^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 半填充的 $\sin^2(\pi r/2)$ 在奇数为一、偶数为零，和为 $H_m-\tfrac12 H_{\lfloor m/2\rfloor}$。用 $H_m=\log m+\gamma_{\rm E}+o(1)$，得到 $\tfrac12\log m+\tfrac12(\gamma_{\rm E}+\log2)+o(1)$。这是零温核在人工截断处的和；定理 13.2 以它近似真正热核时，把近热长度的替换误差和更远的尾部只估成 $O(1)$。这些正可能改变常数项，所以不能用这个计算宣称已得到 $b_\beta$ 的精确常数。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 由第八章，窗口数的分布等同于相互独立的伯努利变量之和，参数是该窗口核的特征值。对每对 $\beta,\ell$ 重新构成一行。由 (13.2) 与 $\chi_\beta\ge0$，行总方差至少为 $\pi^{-2}\log\min(\ell,\beta)-C_\mu$，趋于无穷。每项中心化的绝对值至多一；给定任意 Lindeberg 阈值 $\delta>0$，充分长的行中，$\delta\sqrt{V_\beta(\ell)}>1$，所以超阈项的贡献完全为零。由三角阵中心极限定理，
+$$
+\frac{N_\ell-\ell\rho_\beta}{\sqrt{V_\beta(\ell)}}\ \Longrightarrow\ \mathcal N(0,1).
+$$
+这里中心与方差都用该行的真实值，并未把双极限的取法偷偷固定成某一种尺度。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 把每项写成 $R^{-4}|j/R|^{-4}$。这是对固定壳 $1<|x|\le2$ 的普通 Riemann 和，被积函数远离零，两个壳边界的 Lebesgue 测度皆为零。因此极限为 $\int_{1<|x|\le2}|x|^{-4}dx=|S^3|\log 2=2\pi^2\log 2$。若只相减两个未知的有界余项，并不能确定差的极限。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** 这个壳有八个模式，每个方差为 $L^4/\gamma^2+O(1)$。除以定理给出的 $B_L^2$ 得比值 $4/(\pi^2\log L)+O((\log L)^{-2})$。即使这些模式分别具有最大的方差，合起来的占比仍趋零。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 对截断 $\delta L$ 用引理，得方差为 $(2\pi^2/\gamma^2)L^4\log(\delta L)+O(L^4)$，除以全方差后趋于一。若 $R$ 固定，和只有有限项，每项为 $O(L^4)$，总量也是 $O(L^4)$，除以含对数的全方差则趋零。两种截断不能交换：前者的模式数仍随体积增长。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 对每个有限 $M>0$，事件 $|(S_L-a_L)/L^2|\le M$ 等于 $|(S_L-a_L)/B_L|\le M L^2/B_L$。右侧阈值趋零。先用任一固定 $\varepsilon>0$ 的闭区间 $[-\varepsilon,\varepsilon]$ 控制其概率上极限，再使 $\varepsilon$ 趋零，标准正态在零点无原子，给出概率极限为零。因此不是紧序列。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 设 $q=e^{-u}$，生成函数为 $(1-q)/(1-qz)$。在 $z=1$ 处取一、二、三阶导数得前三级下降阶乘矩 $q/(1-q),2q^2/(1-q)^2,6q^3/(1-q)^3$。由 $K^3=K(K-1)(K-2)+3K(K-1)+K$ 得 $\mathbb EK^3=q(1+4q+q^2)/(1-q)^3$。当 $u>\gamma$，分母有正下界；再用 $\|K-\mathbb EK\|_3\le2\|K\|_3$，中心三阶绝对矩 $\le C_\gamma e^{-u}$。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** 对 $z<1$ 的幂级数逐项求导，得 $\rho'(z)=(\pi/\gamma)^{d/2}\sum_{\ell\ge1}z^{\ell-1}\ell^{1-d/2}$。各项随 $z$ 增大，可取单调极限。$d\ge5$ 时它恰等于有限的 $\sigma_d^2$；$d=3,4$ 时该幂和发散。密度的饱和值是否有限，只需原级数收敛；其斜率对应额外一阶涨落权重，是更强的要求。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** 四维粒子数窗口的尺度为 $B_L\sim(\sqrt{2\pi^2}/\gamma)L^2\sqrt{\log L}$，除以体积 $L^4$ 后为同一系数乘 $L^{-2}\sqrt{\log L}$。五维相应为 $\sigma_5 L^{5/2}$ 和 $\sigma_5 L^{-5/2}$。固定同样的 $L$ 变大，后者除以前者的比值趋零，故五维密度窗口更窄。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** $W_0=-G\mid G\le0$，对 $t>0$ 密度为 $2\phi(t)$，负半轴密度为零，零点无原子。由 $\Phi(0)=1/2,\phi(0)=1/\sqrt{2\pi}$ 得均值 $\sqrt{2/\pi}$、方差 $1-2/\pi$。虽然原来的 $G$ 对称，保留负侧后再翻转已成为非负的半正态，均值不再为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 有 $n_L-a_L=(\rho-\rho_{\rm c}+o(1))L^d$，而两个维数范围都满足 $B_L=o(L^d)$，故 $\lambda_L\to+\infty$。被拒掉的参考概率消失，得到 $(N_0-(n_L-a_L))/B_L\Rightarrow\mathcal N(0,1)$。中心是 $n_L-a_L$；把其中的 $a_L$ 换成其体积主阶仍须另作误差证明。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 减去两个已给的收敛式得到 $\lambda_L\to c-b$。所以 $t\ge0$ 时的极限尾为 $\Phi(c-b-t)/\Phi(c-b)$。用 $c$ 当成窗口参数会错过有限盒中心的平移；只有在进一步知道 $b=0$ 时才可以直接填 $c$。
+
+</div>

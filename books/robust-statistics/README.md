@@ -18,6 +18,20 @@
 10. [最小截尾二乘能承受多少整条记录被替换](10_least_trimmed_squares_breakdown.md)
 11. [先在小组内取均值，再让多数小组投票](11_block_median_of_means.md)
 12. [用稳健的方向方差拼回一张协方差矩阵](12_robust_covariance_from_directional_blocks.md)
+13. [污染邻域与尖锐均值模量](13_contamination_neighborhoods_and_sharp_mean_modulus.md)
+14. [高斯位置污染半径和样本中位数](14_gaussian_location_under_huber_contamination.md)
+15. [截平拉力以后，中心估计还有多大波动](15_huber_asymptotic_linearity_and_influence.md)
+16. [坏读数越来越少时，怎样选截平阈值](16_huber_shrinking_contamination_risk.md)
+17. [把读数两两平均再取中位数，精度会升到哪里](17_pairwise_location_and_u_quantiles.md)
+18. [配对中位数能扛住一个坏读数，却能扛住多少个](18_hodges_lehmann_influence_and_breakdown.md)
+
+19. [只比较两条记录的先后，还能得到相关系数吗](19_kendall_signs_and_gaussian_copula_bridge.md)
+20. [两两都估得像样，拼起来却不是一张相关矩阵](20_kendall_matrix_concentration_and_repair.md)
+
+21. [丢掉每条读数的长短，还能估出椭圆形状吗](21_tyler_shape_geodesics_and_iteration.md)
+22. [半径没有方差，也能给形状画误差条吗](22_angular_likelihood_and_tyler_limits.md)
+23. [少数读数特别大，为什么对数得分仍能找均值](23_catoni_log_score_and_mean_deviations.md)
+24. [方差没有报出来时，怎样得到看得见的均值区间](24_paired_kurtosis_pilot_and_unknown_scale.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -27,4 +41,14 @@
 
 位置估计之后，第七、八章分别处理尺度与固定设计回归；第九章区分响应残差与设计高杠杆，给有限污染下的局部曲率控制；第十章建立一般位置条件下最小截尾二乘的精确替换阈值。
 
-第十一章用分块均值中位数区分抽样波动与任意替换，并在混合污染模型举出不可识别的均值。第十二章用稳健方向平方均值恢复协方差，区分统计保证、优化代价及未正确居中带来的偏差。
+第十一章用分块均值中位数区分抽样波动与任意替换，并在混合污染模型举出不可识别的均值。第十二章用稳健方向平方均值恢复协方差，区分统计保证、优化代价及未正确居中带来的偏差。第十三、十四章精确刻画混合污染邻域的相交，比较方差类与固定宽度高斯位置的最坏总体误差，并给样本中位数概率界。
+
+第十五章用有界得分展开 Huber 中心的抽样波动，计算单点影响并检查截断点的边界；第十六章把逐渐缩小的污染和抽样波动放在同一尺度，求正态位置下的截平阈值并区分极限风险与实际二阶矩。
+
+第十七章用 U 统计量投影与移动阈值反演，证明不同索引配对中位数的位置极限；第十八章推导污染影响函数和两侧有限替换崩溃点，区分局部稳健与全局排序抗性。
+
+第十九章用象限几何推出 Kendall 秩与高斯 copula 潜在相关的正弦桥，区分 Pearson 尺度和并列；第二十章从不相交配对证明全矩阵浓缩，并控制整行替换、最近相关矩阵修正与稀疏阈值。
+
+第二十一章把椭圆形状与半径分开，证明 Tyler 估计的严格子空间条件与迭代收敛；第二十二章从球角似然及球面四阶矩推出固定维度的渐近分布和局部影响。
+
+第二十三章用对数得分的两条指数包络证明有限方差下的均值偏差界。第二十四章先证明未知且不受控方差下诚实区间的不可能性，再用已知峰度、配对方差先导和独立分样本得到可报告的区间。

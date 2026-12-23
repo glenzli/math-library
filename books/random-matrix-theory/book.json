@@ -69,6 +69,36 @@
       "title": "第十一章　Hermite 核、特征值计数与谱方差"
     },
     {
+      "id": "spectral-count-bernoulli-decomposition",
+      "file": "12_spectral_count_bernoulli_decomposition.md",
+      "title": "第十二章　一个窗口里的粒子数，怎样拆成独立的投币"
+    },
+    {
+      "id": "circular-kernel-and-logarithmic-counts",
+      "file": "13_circular_kernel_and_logarithmic_counts.md",
+      "title": "第十三章　窗口越来越长，特征值计数为什么只抖动一点"
+    },
+    {
+      "id": "goe-directional-spectral-concentration",
+      "file": "14_goe_directional_spectral_concentration.md",
+      "title": "第十四章　GOE 的一个方向，为什么也看见半圆"
+    },
+    {
+      "id": "spike-alignment-and-spectral-shrinkage",
+      "file": "15_spike_alignment_and_spectral_shrinkage.md",
+      "title": "第十五章　顶端特征向量里，还剩多少原来的信号"
+    },
+    {
+      "id": "spiked-sample-covariance-outlier",
+      "file": "16_spiked_sample_covariance_outlier.md",
+      "title": "第十六章　总体协方差里的尖峰，何时把样本谱顶推开"
+    },
+    {
+      "id": "spiked-covariance-eigenvector-overlap",
+      "file": "17_spiked_covariance_eigenvector_overlap.md",
+      "title": "第十七章　样本协方差的主方向，到底和尖峰有多近"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

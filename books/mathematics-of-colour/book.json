@@ -59,6 +59,36 @@
       "title": "第九章　一点代码的舍入，会变成多大的色差"
     },
     {
+      "id": "diffuse-two-flux-layer-and-substrate",
+      "title": "第十章　纸面之下的光：双通量如何形成反射率",
+      "file": "10_diffuse_two_flux_layer_and_substrate.md"
+    },
+    {
+      "id": "two-flux-parameter-identification-and-conditioning",
+      "title": "第十一章　用反射和透射分开估计吸收与散射",
+      "file": "11_two_flux_parameter_identification_and_conditioning.md"
+    },
+    {
+      "id": "two-flux-layer-order-and-pairwise-swap",
+      "file": "12_two_flux_layer_order_and_pairwise_swap.md",
+      "title": "第十二章　两层纸交换上下，哪一种排法更亮"
+    },
+    {
+      "id": "periodic-diffuse-stacks-and-backing-memory",
+      "file": "13_periodic_diffuse_stacks_and_backing_memory.md",
+      "title": "第十三章　周期叠层要多厚，才能忘掉最下面的底色"
+    },
+    {
+      "id": "halftone-spectral-area-and-overprint-overlap",
+      "file": "14_halftone_spectral_area_and_overprint_overlap.md",
+      "title": "第十四章　两种油墨各印多少，不等于知道它们怎样重叠"
+    },
+    {
+      "id": "yule-nielsen-power-means-and-identifiability",
+      "file": "15_yule_nielsen_power_means_and_identifiability.md",
+      "title": "第十五章　为什么先取幂再平均，可能更接近实际印样"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

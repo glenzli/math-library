@@ -64,6 +64,46 @@
       "title": "第十章　用两层网格消去同一项误差"
     },
     {
+      "id": "analytic-periodic-trapezoidal-rule",
+      "file": "11_analytic_periodic_trapezoidal_rule.md",
+      "title": "第十一章　周期梯形法何时比任何幂次都快"
+    },
+    {
+      "id": "bernstein-ellipses-and-gaussian-quadrature",
+      "file": "12_bernstein_ellipses_and_gaussian_quadrature.md",
+      "title": "第十二章　非周期的高斯求积，为何由一个椭圆决定速度"
+    },
+    {
+      "id": "endpoint-singular-quadrature-and-subtraction",
+      "file": "13_endpoint_singular_quadrature_and_subtraction.md",
+      "title": "第十三章　端点值发散，先改变量还是先减去奇项"
+    },
+    {
+      "id": "tanh-sinh-and-infinite-trapezoidal-rule",
+      "file": "14_tanh_sinh_and_infinite_trapezoidal_rule.md",
+      "title": "第十四章　把奇异端点送到无穷远，梯形公式还能有多快"
+    },
+    {
+      "id": "filon-quadrature-for-linear-oscillations",
+      "file": "15_filon_quadrature_for_linear_oscillations.md",
+      "title": "第十五章　振荡太快时，不必追着积分曲线的每一峰取样"
+    },
+    {
+      "id": "stationary-phase-and-fresnel-fitted-quadrature",
+      "file": "16_stationary_phase_and_fresnel_fitted_quadrature.md",
+      "title": "第十六章　相位转身的地方，为什么不能按普通波峰处理"
+    },
+    {
+      "id": "smolyak-sparse-grids-and-mixed-error",
+      "file": "17_smolyak_sparse_grids_and_mixed_error.md",
+      "title": "第十七章　每个方向都能细分，为什么不必把所有方向同时细分"
+    },
+    {
+      "id": "anisotropic-sparse-grids-and-budget-rates",
+      "file": "18_anisotropic_sparse_grids_and_budget_rates.md",
+      "title": "第十八章　只有某几条轴难算，怎样把采样预算留给它们"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

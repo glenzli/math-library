@@ -16,6 +16,22 @@
 8. [弱、强算子闭包与双交换子](08_operator_topologies_and_the_bicommutant.md)
 9. [一般矩阵条件期望与交换方](09_general_matrix_expectations_and_commuting_squares.md)
 10. [Schwarz 缺陷、乘法域与固定代数](10_schwarz_defect_multiplicative_domain_and_fixed_algebra.md)
+11. [外围谱、遍历平均与条件期望](11_peripheral_spectrum_and_ergodic_expectation.md)
+12. [有限维 Lindblad 生成元与 Choi 压缩](12_finite_lindblad_generators_and_choi_condition.md)
+13. [强逼近能不能始终待在单位球内](13_kaplansky_density_and_bounded_strong_approximation.md)
+14. [迹类泛函为何是弱闭代数的自然读数](14_trace_class_predual_and_ultraweak_continuity.md)
+15. [把有限矩阵接成一个带迹的弱闭代数](15_infinite_matrix_tensors_and_trace_expectations.md)
+16. [没有最小投影，但投影的大小可连续变化](16_hyperfinite_factor_and_continuous_projection_dimension.md)
+17. [范数闭包里的投影，为什么仍保持有限层的秩](17_norm_closed_matrix_unions_and_dyadic_projection_k0.md)
+18. [有多个矩阵块时，相同的迹可能藏住不同的秩](18_af_rank_direct_limits_traces_and_infinitesimals.md)
+19. [Toeplitz 代数：单边位移怎样留下圆周符号](19_toeplitz_extension_and_hardy_compression.md)
+20. [从 Toeplitz 符号的绕数计算 Fredholm 指数](20_toeplitz_fredholm_index_and_winding.md)
+21. [把单边位移换成一棵词树，真空缺口留下什么商](21_fock_row_isometries_and_cuntz_toeplitz_quotient.md)
+22. [平均掉词长差以后，为什么还剩整层矩阵](22_cuntz_gauge_core_and_equivariant_uniqueness.md)
+23. [词压缩怎样证明 Cuntz 代数简单且纯无限](23_cuntz_word_compression_simplicity_and_pure_infiniteness.md)
+24. [词空间的 Gibbs 态与 Cuntz 的临界逆温](24_cuntz_toeplitz_kms_and_gibbs_critical_temperature.md)
+25. [整数交叉积：看见常数项，怎样找回整个算子](25_integer_crossed_products_and_fejer_coefficients.md)
+26. [无理旋转为何只容许一份迹，有理旋转为何留下矩阵商](26_rotation_algebras_simplicity_traces_and_matrix_images.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -26,3 +42,11 @@
 第五章把有限维计算推广到具体含幺 $C^*$ 代数，第六章用正泛函构造表示，并以交换子刻画纯态。第七章延拓态、恢复范数并拼成通用 GNS 表示；第八章比较强弱算子拓扑，用双交换子描述含幺星子代数的闭包。后续可读抽象 $C^*$ 代数的具体表示与有界强闭包。
 
 第九章从块压缩推广到任意矩阵星子代数的保迹条件期望，并量化交替投影。第十章把完全正映射的两个 Schwarz 等号合为乘法域判据，再求保迹映射的固定代数。
+
+第十五章从无限矩阵张量建立忠实正规迹及逐层条件期望；第十六章计算超有限因子的中心、证明投影迹比较，并在每个非零角中构造连续的投影迹刻度。
+
+第十九章证明单边位移生成的 Toeplitz 代数以紧算子为核、圆周连续函数为商，精确计算本质范数。第二十章用可逆的模紧逆判定 Fredholm 性，由符号绕数计算指数，并区分纯 Toeplitz 算子与任意紧扰动的核与余核。
+
+第二十三章用标记词压缩消去不同词长度的项，证明 Cuntz 代数简单且纯无限；第二十四章分类规范动力学的 KMS 态，算出词空间 Gibbs 态及其降到 Cuntz 商的临界温度。
+
+第二十五章由协变表示构造整数交叉积，用圆周平均与 Fejér 和恢复元素；第二十六章对比无理旋转的简单性与唯一迹、有理旋转的有限矩阵商。

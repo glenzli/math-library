@@ -59,6 +59,46 @@
       "file": "09_wavefront_pullback_and_transport_propagation.md"
     },
     {
+      "id": "wavefront-products-and-opposite-directions",
+      "file": "10_wavefront_products_and_opposite_directions.md",
+      "title": "第十章　两个奇性相遇，什么时候仍能相乘"
+    },
+    {
+      "id": "fiber-integration-and-wavefront-pushforward",
+      "file": "11_fiber_integration_and_wavefront_pushforward.md",
+      "title": "第十一章　沿一条方向积分，会留下哪些奇性"
+    },
+    {
+      "id": "one-dimensional-stationary-phase-and-fresnel-factor",
+      "file": "12_one_dimensional_stationary_phase_and_fresnel_factor.md",
+      "title": "第十二章　振荡最剧烈时，为什么反而只剩几个点"
+    },
+    {
+      "id": "cubic-stationary-points-and-airy-scaling",
+      "file": "13_cubic_stationary_points_and_airy_scaling.md",
+      "title": "第十三章　两个驻点合并时，Airy 尺度从哪里来"
+    },
+    {
+      "id": "symbol-composition-with-localized-coefficients",
+      "file": "14_symbol_composition_with_localized_coefficients.md",
+      "title": "第十四章　先乘局部系数，再滤波，会多出什么"
+    },
+    {
+      "id": "finite-elliptic-parametrices-and-local-regularity",
+      "file": "15_finite_elliptic_parametrices_and_local_regularity.md",
+      "title": "第十五章　把椭圆方程倒过来，剩下的误差能压到多低"
+    },
+    {
+      "id": "multidimensional-stationary-phase",
+      "file": "16_multidimensional_stationary_phase.md",
+      "title": "第十六章　一个鞍点同时向上和向下弯，振荡留下什么"
+    },
+    {
+      "id": "morse-bott-clean-stationary-phase",
+      "file": "17_morse_bott_clean_stationary_phase.md",
+      "title": "第十七章　驻点连成一片，为什么只按法向维数衰减"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

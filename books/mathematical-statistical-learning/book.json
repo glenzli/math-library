@@ -69,6 +69,56 @@
       "title": "第十一章　岭回归压掉了哪些方向，偏差又留在哪里"
     },
     {
+      "id": "pac-bayes-change-of-measure",
+      "file": "12_pac_bayes_change_of_measure.md",
+      "title": "第十二章　训练后挑出一批模型，要为偏离先验付多少代价"
+    },
+    {
+      "id": "pac-bayes-kl-and-fast-zero-loss",
+      "file": "13_pac_bayes_kl_and_fast_zero_loss.md",
+      "title": "第十三章　零训练误差时，误差界为何可以缩得更快"
+    },
+    {
+      "id": "stability-and-generalization-by-replacement",
+      "file": "14_stability_and_generalization_by_replacement.md",
+      "title": "第十四章　模型记住一条训练记录，会让误差看低多少"
+    },
+    {
+      "id": "projected-sgd-stability-and-early-stopping",
+      "file": "15_projected_sgd_stability_and_early_stopping.md",
+      "title": "第十五章　随机梯度反复重看样本，会记住多少旧记录"
+    },
+    {
+      "id": "split-conformal-ranks-and-group-coverage",
+      "file": "16_split_conformal_ranks_and_group_coverage.md",
+      "title": "第十六章　预测区间为什么要给尚未看到的那一个样本留位置"
+    },
+    {
+      "id": "weighted-conformal-under-covariate-shift",
+      "file": "17_weighted_conformal_under_covariate_shift.md",
+      "title": "第十七章　同一个模型换到另一批输入，校准误差该怎样重新加权"
+    },
+    {
+      "id": "full-conformal-symmetry-and-ranks",
+      "file": "18_full_conformal_symmetry_and_ranks.md",
+      "title": "第十八章　不专门留出校准集，怎样还给新样本一个公平名次"
+    },
+    {
+      "id": "jackknife-plus-and-pairwise-coverage",
+      "file": "19_jackknife_plus_and_pairwise_coverage.md",
+      "title": "第十九章　每次少拟合一条记录，为什么还要重算新点的预测"
+    },
+    {
+      "id": "sequential-quantile-feedback-and-coverage",
+      "file": "20_sequential_quantile_feedback_and_coverage.md",
+      "title": "第二十章　环境每天都在变，怎样把长期漏报率调准"
+    },
+    {
+      "id": "overlapping-groups-and-online-calibration",
+      "file": "21_overlapping_groups_and_online_calibration.md",
+      "title": "第二十一章　同一条记录属于好几组，怎样让各组覆盖都校准"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

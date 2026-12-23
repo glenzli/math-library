@@ -79,6 +79,36 @@
       "title": "第十三章　怎样把热带线性权重提升成实际坐标"
     },
     {
+      "id": "valuated-matroid-exchange-from-minors",
+      "file": "14_valuated_matroid_exchange_from_minors.md",
+      "title": "第十四章　给每个基一个代价：从子式估值到赋值拟阵"
+    },
+    {
+      "id": "tropical-linear-initial-matroids-and-valued-lifting",
+      "file": "15_tropical_linear_initial_matroids_and_valued_lifting.md",
+      "title": "第十五章　初始拟阵没有环元，何时能把权重提升成实际坐标"
+    },
+    {
+      "id": "metric-graph-divisors-and-abel-jacobi-theorem",
+      "file": "16_metric_graph_divisors_and_abel_jacobi_theorem.md",
+      "title": "第十六章　把筹码放进边的内部，闭路怎样记录它的位置"
+    },
+    {
+      "id": "jacobian-distance-effective-resistance-and-bridges",
+      "file": "17_jacobian_distance_effective_resistance_and_bridges.md",
+      "title": "第十七章　两点在 Jacobian 中隔多远，为什么要减掉有效电阻"
+    },
+    {
+      "id": "finite-harmonic-metric-graph-morphisms-and-jacobian-maps",
+      "file": "18_finite_harmonic_metric_graph_morphisms_and_jacobian_maps.md",
+      "title": "第十八章　度量图的有限调和态射与 Jacobian 推拉"
+    },
+    {
+      "id": "metric-graph-riemann-hurwitz-and-stabilizer-quotients",
+      "file": "19_metric_graph_riemann_hurwitz_and_stabilizer_quotients.md",
+      "title": "第十九章　度量图的 Riemann–Hurwitz 公式与稳定子商"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

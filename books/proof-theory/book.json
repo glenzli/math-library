@@ -69,6 +69,66 @@
       "title": "第十一章　有限子公式表怎样产出无切树或反模型"
     },
     {
+      "id": "classical-multiple-succedent-proof-search",
+      "file": "12_classical_multiple_succedent_proof_search.md",
+      "title": "第十二章　经典多后件相继式：每次拆开都不必回头"
+    },
+    {
+      "id": "classical-propositional-forgetting-and-uniform-interpolation",
+      "file": "13_classical_propositional_forgetting_and_uniform_interpolation.md",
+      "title": "第十三章　不再提到一个变量：经典命题逻辑的一致插值"
+    },
+    {
+      "id": "herbrand-term-models-and-finite-witnesses",
+      "file": "14_herbrand_term_models_and_finite_witnesses.md",
+      "title": "第十四章　Herbrand 项模型：什么时候只要列出有限多个实例"
+    },
+    {
+      "id": "resolution-unification-and-lifting",
+      "file": "15_resolution_unification_and_lifting.md",
+      "title": "第十五章　从闭项反驳回到变量：合一、因子化与归结"
+    },
+    {
+      "id": "robinson-joint-consistency",
+      "file": "16_robinson_joint_consistency.md",
+      "title": "第十六章　怎样拼合两份理论：Robinson 联合一致性"
+    },
+    {
+      "id": "craig-interpolation-and-beth-definability",
+      "file": "17_craig_interpolation_and_beth_definability.md",
+      "title": "第十七章　矛盾中留下哪句话：Craig 插值与 Beth 可定义性"
+    },
+    {
+      "id": "parallel-beta-confluence-and-complete-developments",
+      "file": "18_parallel_beta_confluence_and_complete_developments.md",
+      "title": "第十八章　两条规约路径先后不同，为什么仍能碰头"
+    },
+    {
+      "id": "eta-commutation-and-canonical-typed-forms",
+      "file": "19_eta_commutation_and_canonical_typed_forms.md",
+      "title": "第十九章　把单纯转发的抽象删掉以后，怎样比较有类型的式"
+    },
+    {
+      "id": "simple-type-constraint-inference-and-principal-pairs",
+      "file": "20_simple_type_constraint_inference_and_principal_pairs.md",
+      "title": "第二十章　擦去推导上的类型，能不能把它们全找回来"
+    },
+    {
+      "id": "closed-let-instances-and-typed-expansion",
+      "file": "21_closed_let_instances_and_typed_expansion.md",
+      "title": "第二十一章　同一个本地定义，为什么能在两处填不同的类型"
+    },
+    {
+      "id": "multiplicative-linear-sequents-and-cut-elimination",
+      "file": "22_multiplicative_linear_sequents_and_cut_elimination.md",
+      "title": "第二十二章　不许凭空丢掉或复制前提，还能不能消去切"
+    },
+    {
+      "id": "linear-lambda-terms-and-size-decreasing-reduction",
+      "file": "23_linear_lambda_terms_and_size_decreasing_reduction.md",
+      "title": "第二十三章　变量恰好用一次，为什么代入只会让式子变短"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

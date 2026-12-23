@@ -64,6 +64,56 @@
       "title": "第十章　同一风险集分给不同出口，误差也会彼此牵连"
     },
     {
+      "id": "sequential-right-censoring-weights",
+      "file": "11_sequential_right_censoring_weights.md",
+      "title": "第十一章　追踪途中变化的读数怎样改写删失权重"
+    },
+    {
+      "id": "augmented-survival-weights-and-double-robustness",
+      "file": "12_augmented_survival_weights_and_double_robustness.md",
+      "title": "第十二章　预测与保留权重怎样共同修正失访"
+    },
+    {
+      "id": "current-status-isotonic-likelihood",
+      "file": "13_current_status_isotonic_likelihood.md",
+      "title": "第十三章　每台设备只检查一次，如何拼出故障时间分布"
+    },
+    {
+      "id": "grouped-interval-censoring-and-em",
+      "file": "14_grouped_interval_censoring_and_em.md",
+      "title": "第十四章　只知道故障发生在哪一段，概率质量应该放在哪里"
+    },
+    {
+      "id": "cox-likelihood-existence-and-separation",
+      "file": "15_cox_likelihood_existence_and_separation.md",
+      "title": "第十五章　风险比的拟合值为什么会一直长上去"
+    },
+    {
+      "id": "cox-ties-and-conditional-subset-likelihood",
+      "file": "16_cox_ties_and_conditional_subset_likelihood.md",
+      "title": "第十六章　同一天坏了几台设备，还能只比较风险集吗"
+    },
+    {
+      "id": "multistate-product-integrals-and-covariance",
+      "file": "17_multistate_product_integrals_and_covariance.md",
+      "title": "第十七章　状态还能转回来，怎样把多轮的观测接成转移表"
+    },
+    {
+      "id": "nonmarkov-occupancy-and-landmark-transitions",
+      "file": "18_nonmarkov_occupancy_and_landmark_transitions.md",
+      "title": "第十八章　同在一间检修室，为什么还要按来路分别算"
+    },
+    {
+      "id": "subdistribution-hazards-and-cif",
+      "file": "19_subdistribution_hazards_and_cif.md",
+      "title": "第十九章　已经因别的原因离队，为什么还留在分母里"
+    },
+    {
+      "id": "censoring-weights-for-subdistribution-risk",
+      "file": "20_censoring_weights_for_subdistribution_risk.md",
+      "title": "第二十章　竞争事件已经看见，为什么后来还要打折计数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

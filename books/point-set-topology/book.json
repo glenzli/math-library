@@ -90,6 +90,56 @@
       "title": "第十八章　单位分解与向量值延拓：用局部权重拼成一份全局函数"
     },
     {
+      "id": "odometers-and-uniform-cylindrical-frequencies",
+      "file": "19_odometers_and_uniform_cylindrical_frequencies.md",
+      "title": "第十九章　有限循环同一拍走：里程表空间与柱集频率"
+    },
+    {
+      "id": "equicontinuous-minimal-systems-and-odometer-classification",
+      "file": "20_equicontinuous_minimal_systems_and_odometer_classification.md",
+      "title": "第二十章　看不散的轨道怎样变成周期钟：等度连续与里程表分类"
+    },
+    {
+      "id": "vietoris-hyperspaces-and-hausdorff-completeness",
+      "file": "21_vietoris_hyperspaces_and_hausdorff_completeness.md",
+      "title": "第二十一章　把一个紧集当作一个点，怎样定义它的邻域"
+    },
+    {
+      "id": "hutchinson-contractions-and-symbolic-coding",
+      "file": "22_hutchinson_contractions_and_symbolic_coding.md",
+      "title": "第二十二章　让几个收缩一起迭代，最后留下怎样的集合"
+    },
+    {
+      "id": "stone-cech-compactification-by-continuous-functions",
+      "title": "第二十三章　把所有有界连续读数保留下来，得到什么紧空间",
+      "file": "23_stone_cech_compactification_by_continuous_functions.md"
+    },
+    {
+      "id": "ultrafilter-addition-and-hindman-theorem",
+      "title": "第二十四章　怎样用同一个超滤子，持续选出同色的有限和",
+      "file": "24_ultrafilter_addition_and_hindman_theorem.md"
+    },
+    {
+      "id": "polish-subspaces-and-complete-metrics",
+      "title": "第二十五章　子空间漏掉了极限点，换一把尺能不能把它补回来",
+      "file": "25_polish_subspaces_and_complete_metrics.md"
+    },
+    {
+      "id": "baire-property-residual-continuity-and-pettis",
+      "title": "第二十六章　删掉一批拓扑上很薄的点，哪里还能读出连续性",
+      "file": "26_baire_property_residual_continuity_and_pettis.md"
+    },
+    {
+      "id": "left-invariant-metrization-of-topological-groups",
+      "file": "27_left_invariant_metrization_of_topological_groups.md",
+      "title": "第二十七章　群里的一小步，怎样拼成对所有平移都一样的距离"
+    },
+    {
+      "id": "two-sided-group-completion-and-permutation-limits",
+      "file": "28_two_sided_group_completion_and_permutation_limits.md",
+      "title": "第二十八章　给群补极限，为什么不能只要求左边的距离变小"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md"
     }

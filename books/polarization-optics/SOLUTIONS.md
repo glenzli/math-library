@@ -578,3 +578,146 @@ $$
 **10.5** 对 $1\to2\to3\to1$，样品复振幅 $A=(1-i)/4$；反向 $A'=(1+i)/4$。两者都有 $|A|^2=1/8$，但用同一个参照 $e^{i\pi/2}u_1$ 时，交叉项是 $2\operatorname{Re}(-iA)$，对两个方向分别是 $-1/2,+1/2$。故总强度分别是 $5/8,13/8$。不合束时，样品自己的相干矩阵在两种情形都为 $(1/8)u_1u_1^\dagger$，其强度和偏振读数均相同，不能据此分辨路径方向。
 
 </div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**1.** 恒等作用由 $K=I_2$ 实现，所以 $C=v(I_2)v(I_2)^\dagger$，秩一。完全去偏振作用对 $E_{ij}$ 的输出为 $\delta_{ij}I_2/2$，因此 $C=I_4/2$，秩四。由最小秩公式，分别需一个和四个非零 Jones 分支。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**2.** $v(K)=e_0\otimes e_0$，所以 $C=(e_0\otimes e_0)(e_0\otimes e_0)^\dagger$，输出偏迹为 $e_0e_0^\dagger=\operatorname{diag}(1,0)$。它小于等于而不等于单位矩阵，故整体强度不增但不是对所有入射都守恒。取 $J=e_0e_0^\dagger$，有 $\Phi(J)=J$；改用 $e_1e_1^\dagger$，则输出为零。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**3.** $v(I_2)=e_0\otimes e_0+e_1\otimes e_1$、$v(Z)=e_0\otimes e_0-e_1\otimes e_1$，两向量正交且平方范数都是二。所以在这两个单位方向上的特征值是 $2p,2(1-p)$，另外两个方向为零。当 $0<p<1$ 时最少需两个；任一个端点只需一个。两分支的 $K^\dagger K$ 分别是 $pI_2$ 与 $(1-p)I_2$，故都用同一个总强度守恒公式。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**4.** 对称子空间的基可取 $e_0\otimes e_0$、$e_1\otimes e_1$、$e_0\otimes e_1+e_1\otimes e_0$，皆有特征值一。其余反对称方向 $e_0\otimes e_1-e_1\otimes e_0$ 有特征值负一。偏迹 $\sum_{ij}E_{ij}\operatorname{tr}(E_{ji})=I_2$，但负特征值排除了半正定性；即使守强度，这也不是 Jones 混合。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**5.** $C=I_2\otimes\rho$，故最少分支数是 $2\operatorname{rank}\rho$。若 $\rho=\sum_\ell p_\ell v_\ell v_\ell^\dagger$，只保留 $p_\ell>0$，取
+$$
+K_{\ell i}=\sqrt{p_\ell}\,v_\ell e_i^\dagger,\qquad i=0,1.
+$$
+则对 $i$ 求和得到 $p_\ell v_\ell v_\ell^\dagger\,\operatorname{tr}(X)$，对 $\ell$ 求和给所需作用。这组矩阵恰用最少分支数；总强度也由 $\operatorname{tr}\rho=1$ 保持。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**1.** 基 $B_0,B_1,B_2$ 都是实对称，$B_3^{\mathsf T}=-B_3$，所以第一张表就是转置作用。定理式给 $C=\tfrac12\sum_\nu B_\nu\otimes B_\nu$，直接按矩阵单位也得交换矩阵。第二张表满足 $\Phi(B_1)=B_3$，其余基送零，所以 $\Phi(E_{00})=B_3/2$、$\Phi(E_{11})=-B_3/2$、两非对角矩阵单位送零。因此 $C=B_1^{\mathsf T}\otimes B_3/2$；若把转置错误放在输出侧，就会得到相反符号。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**2.** 两张 Mueller 表是 $I_4$ 与 $\operatorname{diag}(1,0,0,0)$，平方差为 $3$。协方差分别为 $v(I_2)v(I_2)^\dagger=2P$（$P$ 为该向量方向的正交投影）与 $I_4/2$；差的特征值是 $3/2,-1/2,-1/2,-1/2$，平方和也为 $3$。两个距离都是 $\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**3.** 在交换矩阵本征基中，去掉候选 $C$ 的非对角不改变迹、保留半正定性并减少误差。令反对称方向的对角值为 $y\ge0$，则三个对称方向的非负对角量之和是 $2-y$；最小二乘使它们都等于 $(2-y)/3$。于是平方误差为 $(1+y)^2/3+(1+y)^2$，在 $y=0$ 取最小值 $4/3$。所以 $C=(2/3)P_{\mathrm{sym}}$；因其输出偏迹为 $(2/3)(3I_2/2)=I_2$，在更强的强度条件下仍是最近矩阵。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**4.** 同样可只看非负对角向量 $x$ 且和为二；候选 $x_*=(1.4,0.6,0,0)$。对任意可行 $x$，
+$$
+(x_*-h)\cdot(x-x_*)=0.6x_3+0.2x_4\ge0,
+$$
+此式用前两项合计为 $2-x_3-x_4$ 得到。将 $\|x-h\|^2$ 以 $x_*$ 展开就证明 $x_*$ 唯一最近。先裁零给 $(1.6,0.8,0,0)$，再统一乘 $2/2.4$ 给 $(4/3,2/3,0,0)$，并不相同。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**5.** 原输出偏迹为 $\operatorname{diag}(2,0)$，仿射投影给 $\operatorname{diag}(1.5,-0.5,0.5,0.5)$，并非半正定。对联合投影，删掉矩阵的全部非对角项保持半正定性、仍满足偏迹等式，且不增误差。因此只需两组非负对角元各和为一。第一组距 $(2,0)$ 最近的是 $(1,0)$，第二组距 $(0,0)$ 最近的是 $(1/2,1/2)$。故联合最近矩阵是 $\operatorname{diag}(1,0,1/2,1/2)$。严格凸性保证唯一。
+
+</div>
+
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 此时 $p_0=(1+3\lambda)/4$，另外三个均为 $(1-\lambda)/4$。所以区间为 $[-1/3,1]$；左端只有三个后者为正，最少三支；右端只有恒等分支，最少一支；$\lambda=0$ 时四个权重均为 $1/4$，最少四支。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 四个系数依次是 $3/8,3/8,1/4,0$，需要前三种分支且最少三支。若加固定无损器件后能只用两支，把两端逆器件乘回两支亦能实现原对角段，与其协方差秩三矛盾。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 欧氏算子范数等于 $9/10$，所以它压缩球，不会给出球外输出。然而 $p_3=(1-9/10-9/10+0)/4=-1/5$，向量 $v(\sigma_3)/\sqrt2$ 上的协方差特征值为 $2p_3=-2/5$。逐个输入检查只要求每个结果是相干矩阵，不能给出同一组 Jones 分支的正性。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** $p_0,p_3\ge0$ 等价于 $1+\lambda_3$ 同时不小于 $\lambda_1+\lambda_2$ 和其相反数。$p_1,p_2\ge0$ 同理给第二条。若前两项同为 $a$，两条件便是 $\lambda_3\ge2a-1$ 和 $\lambda_3\le1$；当 $0\le a\le1$ 时允许区间正是 $[2a-1,1]$，当 $a>1$ 时没有解。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 一支时对角段恰有一个 $p_j=1$，所以它是恒等或绕某轴半转，都是旋转；加两端旋转后仍保向。反过来，任意三维保向旋转都由一个幺正 Jones 矩阵提升。三条奇异值都为一只说明正交，尚可能是行列式负一的反射；反射不满足一支条件，实际上也不可能是本章意义的无损混合：若是混合，其三个轴长都为一，该点只能是四面体的某个顶点，从而本来就保向。
+
+</div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 三个 $\nu_j$ 都是 $\gamma/4$。记 $q=e^{-\gamma t}$，由第十三章代入三项皆为 $q$，得 $p_0=(1+3q)/4$、$p_1=p_2=p_3=(1-q)/4$。在零厚度只有恒等分支，任何有限正厚度四种权重都为正。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** $\gamma_1=0$ 时，三角不等式给 $\gamma_2\le\gamma_3$ 及 $\gamma_3\le\gamma_2$，故同为某个 $g\ge0$。给 $\nu_1=g/2,\nu_2=\nu_3=0$ 即可。若 $g=0$ 无需半转；若 $g>0$，不用任何半转只会是恒等，而第一轴的单种半转已足够。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 将三项写为 $(5,11,12)/20$，公式给四个分子为 $48,2,14,16$，公母 $80$，即 $3/5,1/40,7/40,1/5$。四面体测试只约束这一端点的四个数。若沿固定轴连续叠层，第一种非恒等分支的初始厚度导数是
+$$
+\nu_1=\frac1{4t_0}\log\frac{\ell_1}{\ell_2\ell_3}
+     =\frac1{4t_0}\log\frac{25}{33}<0,
+$$
+导致足够薄的层需要负权重。端点三项不同，推论保证其他轴选择亦无法给所要求的均匀半群。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 三个乘积分别是 $21/50,12/25,14/25$，分别不超过 $4/5,7/10,3/5$，所以可实现。半厚度对角值为 $(\sqrt{4/5},\sqrt{7/10},\sqrt{3/5})$。例如 $\nu_1=\frac14\log[(4/5)/(21/50)]=\frac14\log(40/21)$，其余两项按循环置换得到。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 全为零时是恒等，分支数一。恰有一个 $\nu_j>0$ 时，其因子的两个系数均严格正，故分支数二。若至少有两个正速率，各选相应的两种轴 $j,k$，其因子乘积分别以正权重包含 $\mathrm{Id},\mathcal C_j,\mathcal C_k,\mathcal C_j\mathcal C_k$；最后一项等于第三轴的半转共轭，矩阵公共相位不影响共轭。若再乘第三因子，其恒等项权重严格正，四种分支仍全有正权重。第十三章的秩判据说明此时最少四支。
+
+</div>

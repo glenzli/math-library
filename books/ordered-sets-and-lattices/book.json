@@ -89,6 +89,36 @@
       "title": "第十五章　最小不动点怎样随参数和有限规则变化"
     },
     {
+      "id": "dedekind-macneille-completion-and-density",
+      "file": "16_dedekind_macneille_completion_and_density.md",
+      "title": "第十六章　用上下界补齐偏序"
+    },
+    {
+      "id": "concept-lattices-from-incidence-tables",
+      "file": "17_concept_lattices_from_incidence_tables.md",
+      "title": "第十七章　关系表的概念格与完备格表示"
+    },
+    {
+      "id": "finite-distributive-congruences-and-convex-deletion",
+      "file": "18_finite_distributive_congruences_and_convex_deletion.md",
+      "title": "第十八章　有限分配格的商，究竟删去了哪些判断"
+    },
+    {
+      "id": "priestley-closed-subspaces-and-principal-congruences",
+      "file": "19_priestley_closed_subspaces_and_principal_congruences.md",
+      "title": "第十九章　无限多个判断可以删，为什么不能漏掉一个极限点"
+    },
+    {
+      "id": "finite-poset-mobius-inversion-and-chain-counts",
+      "file": "20_finite_poset_mobius_inversion_and_chain_counts.md",
+      "title": "第二十章　知道所有下方总和，怎样取回每一点的值"
+    },
+    {
+      "id": "lattice-crosscuts-weisner-and-subspace-mobius",
+      "file": "21_lattice_crosscuts_weisner_and_subspace_mobius.md",
+      "title": "第二十一章　从格的最小零件读出 Möbius 数"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

@@ -59,6 +59,26 @@
       "file": "09_finite_quantum_semigroups_and_lindblad_generators.md"
     },
     {
+      "id": "faithful-stationarity-and-fixed-observable-algebras",
+      "title": "第十章　开放系统留下什么：满秩不变态与可观测量代数",
+      "file": "10_faithful_stationarity_and_fixed_observable_algebras.md"
+    },
+    {
+      "id": "population-chains-and-coherence-decay",
+      "title": "第十一章　占据数跟着跳跃走，相干项另有衰减速度",
+      "file": "11_population_chains_and_coherence_decay.md"
+    },
+    {
+      "id": "quantum-jump-trajectory-expansion",
+      "file": "12_quantum_jump_trajectory_expansion.md",
+      "title": "第十二章　同一条主方程怎样拆成带时间的跳跃记录"
+    },
+    {
+      "id": "tilted-generators-and-counting-correlations",
+      "file": "13_tilted_generators_and_counting_correlations.md",
+      "title": "第十三章　给每次事件设一个计数器，怎样读出均值与方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

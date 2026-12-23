@@ -84,6 +84,76 @@
       "title": "第十四章　知道它能活到很久以后，眼前的跳转会怎样变"
     },
     {
+      "id": "kemeny-constant-and-fundamental-matrix",
+      "file": "15_kemeny_constant_and_fundamental_matrix.md",
+      "title": "第十五章　随机选一个目的地，等待竟然与起点无关"
+    },
+    {
+      "id": "matthews-cover-time",
+      "file": "16_matthews_cover_time.md",
+      "title": "第十六章　走遍一张有限路线图，平均要多少步"
+    },
+    {
+      "id": "electrical-energy-and-effective-resistance",
+      "file": "17_electrical_energy_and_effective_resistance.md",
+      "title": "第十七章　随机游走的分岔，可以用一张电路图计算"
+    },
+    {
+      "id": "commute-time-and-weighted-tree-walks",
+      "file": "18_commute_time_and_weighted_tree_walks.md",
+      "title": "第十八章　来回走的总时间，等于有效电阻乘上全图的权重"
+    },
+    {
+      "id": "hidden-markov-forward-backward-smoothing",
+      "file": "19_hidden_markov_forward_backward_smoothing.md",
+      "title": "第十九章　后一次读数怎样修正前一次的工况判断"
+    },
+    {
+      "id": "hidden-markov-baum-welch-likelihood",
+      "file": "20_hidden_markov_baum_welch_likelihood.md",
+      "title": "第二十章　看不见实际工况，怎样估计它的切换概率"
+    },
+    {
+      "id": "hypercube-total-variation-cutoff",
+      "file": "21_hypercube_total_variation_cutoff.md",
+      "title": "第二十一章　许多只开关一起忘记初值，为什么会突然变快"
+    },
+    {
+      "id": "product-refresh-separation-and-multirate",
+      "file": "22_product_refresh_separation_and_multirate.md",
+      "title": "第二十二章　最后一只开关没刷新，哪种距离还看得见"
+    },
+    {
+      "id": "fractional-brownian-covariance-and-memory",
+      "file": "23_fractional_brownian_covariance_and_memory.md",
+      "title": "第二十三章　布朗式的缩放还在，增量为什么记得上一段"
+    },
+    {
+      "id": "fractional-brownian-variation-and-semimartingales",
+      "file": "24_fractional_brownian_variation_and_semimartingales.md",
+      "title": "第二十四章　网格越细，平方增量和是变小还是变大"
+    },
+    {
+      "id": "gaussian-observations-and-finite-state-zakai",
+      "file": "25_gaussian_observations_and_finite_state_zakai.md",
+      "title": "第二十五章　状态在跳，读数是连续的，怎样随时更新概率"
+    },
+    {
+      "id": "wonham-innovations-and-backward-smoothing",
+      "file": "26_wonham_innovations_and_backward_smoothing.md",
+      "title": "第二十六章　知道后来发生什么，能怎样修正先前的判断"
+    },
+    {
+      "id": "set-capacity-and-equilibrium-occupation",
+      "file": "27_set_capacity_and_equilibrium_occupation.md",
+      "title": "第二十七章　离开一个区域前，该从哪一扇门开始计时"
+    },
+    {
+      "id": "trace-chains-schur-complements-and-clocks",
+      "file": "28_trace_chains_schur_complements_and_clocks.md",
+      "title": "第二十八章　只记回到几座站的时刻，距离不变，走的时间却变了"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

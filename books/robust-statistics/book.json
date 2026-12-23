@@ -74,6 +74,66 @@
       "title": "第十二章　用稳健的方向方差拼回一张协方差矩阵"
     },
     {
+      "id": "contamination-neighborhoods-and-sharp-mean-modulus",
+      "file": "13_contamination_neighborhoods_and_sharp_mean_modulus.md",
+      "title": "第十三章　就算知道全部观察分布，还能把干净均值定到多准"
+    },
+    {
+      "id": "gaussian-location-under-huber-contamination",
+      "file": "14_gaussian_location_under_huber_contamination.md",
+      "title": "第十四章　知道干净分布是高斯，为什么中位数能更准"
+    },
+    {
+      "id": "huber-asymptotic-linearity-and-influence",
+      "file": "15_huber_asymptotic_linearity_and_influence.md",
+      "title": "第十五章　截平拉力以后，中心估计还有多大波动"
+    },
+    {
+      "id": "huber-shrinking-contamination-risk",
+      "file": "16_huber_shrinking_contamination_risk.md",
+      "title": "第十六章　坏读数越来越少时，怎样选截平阈值"
+    },
+    {
+      "id": "pairwise-location-and-u-quantiles",
+      "file": "17_pairwise_location_and_u_quantiles.md",
+      "title": "第十七章　把读数两两平均再取中位数，精度会升到哪里"
+    },
+    {
+      "id": "hodges-lehmann-influence-and-breakdown",
+      "file": "18_hodges_lehmann_influence_and_breakdown.md",
+      "title": "第十八章　配对中位数能扛住一个坏读数，却能扛住多少个"
+    },
+    {
+      "id": "kendall-signs-and-gaussian-copula-bridge",
+      "file": "19_kendall_signs_and_gaussian_copula_bridge.md",
+      "title": "第十九章　只比较两条记录的先后，还能得到相关系数吗"
+    },
+    {
+      "id": "kendall-matrix-concentration-and-repair",
+      "file": "20_kendall_matrix_concentration_and_repair.md",
+      "title": "第二十章　两两都估得像样，拼起来却不是一张相关矩阵"
+    },
+    {
+      "id": "tyler-shape-geodesics-and-iteration",
+      "file": "21_tyler_shape_geodesics_and_iteration.md",
+      "title": "第二十一章　丢掉每条读数的长短，还能估出椭圆形状吗"
+    },
+    {
+      "id": "angular-likelihood-and-tyler-limits",
+      "file": "22_angular_likelihood_and_tyler_limits.md",
+      "title": "第二十二章　半径没有方差，也能给形状画误差条吗"
+    },
+    {
+      "id": "catoni-log-score-and-mean-deviations",
+      "file": "23_catoni_log_score_and_mean_deviations.md",
+      "title": "第二十三章　少数读数特别大，为什么对数得分仍能找均值"
+    },
+    {
+      "id": "paired-kurtosis-pilot-and-unknown-scale",
+      "file": "24_paired_kurtosis_pilot_and_unknown_scale.md",
+      "title": "第二十四章　方差没有报出来时，怎样得到看得见的均值区间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

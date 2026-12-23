@@ -704,3 +704,530 @@ $$
 由于左边系数为正，得到统一先验界，再用定理 9.1 即得存在性。所给正弦例子有 $M_K=1,b_0=1,b_1=0$，符合增长假设。但常值函数 $u(t)=c$ 由 $T$ 映到常值 $\sin(10c)$，而 $T0=0$。它们的最大范数距离比 $|\sin(10c)|/|c|$ 在 $c\to0$ 时趋于 $10$，所以这个 $T$ 不是最大范数下的收缩映射。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** $A=F'(0)=1$、$S=1$，闭球上 $|1-SF'(x)|=2|x|\le1/2$，取 $q=1/2$。目标条件是 $|y|<(1-1/2)/4=1/8$。实际在闭区间上 $F'(x)=1+2x\ge1/2>0$，像为 $[F(-1/4),F(1/4)]=[-3/16,5/16]$，确实大于保证区间。这是球内估计保守所致，不是公式失效。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** $A=2,S=1/2$，于是 $|1-SF'(x)|=|x|\le1/4$，可取 $q=1/4$。条件 $|y|/2<(3/4)(1/4)=3/16$ 即 $|y|<3/8$。逆的 Lipschitz 常数可取 $(1/2)/(3/4)=2/3$。这是对该保证区间内任何两组目标均成立的界。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 基点导数为 $I$，所以 $S=I$。$DF=\begin{pmatrix}1&2x_2\\0&1\end{pmatrix}$，在无穷范数下 $I-DF$ 的算子范数是 $2|x_2|\le1/4$。目标保证域 $\|y\|_\infty<(3/4)(1/8)=3/32$。实际逆式是 $(y_1-y_2^2,y_2)$，其导数为 $\begin{pmatrix}1&-2y_2\\0&1\end{pmatrix}$，正是相应 $x_2=y_2$ 处 $DF$ 的矩阵逆。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** $F$ 在实线上严格递增且满射，故逆为实立方根。但对 $h\ne0$，在原点的逆差商 $\sqrt[3]{h}/h=|h|^{-2/3}$ 趋于无穷，故没有有限线性导数，也不局部 Lipschitz。前章的基点可逆导数是充分条件，不能把无导数逆排除在存在逆的情况之外。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** $y=1/10$ 在 $(-1/8,1/8)$ 内，试探值也在闭球内。$F(1/8)=1/8+1/64=9/64$，故残量为 $|9/64-1/10|=13/320$。由 $S=1,q=1/2$，坐标误差至多 $(13/320)/(1/2)=13/160$。无需先算 $y$ 的真实原像。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 取 $S=1$，有 $|1-SF'(x)|=|\cos x|/2\le1/2$，故逆 Lipschitz 常数可取 $2$。$y=0$ 的原像是 $0$，$F'(0)=3/2$，所以逆的导数为 $2/3$。一个点的导数可以严格小于整个实线上适用的统一界。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 有 $x-2\le F(x)\le x+2$，所以在两端分别趋于负、正无穷；连续性和介值定理给满射。$F'(0)=3>0$、$F'(\pi)=-1<0$，说明它既不是递增也不是递减。连续实函数若单射必严格单调（否则由介值定理出现重复值），所以此函数不单射。在原点导数不为零，因而仍有一个局部 $C^1$ 逆。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 对差向量 $d$，有 $\langle d+2Jd,d\rangle=\|d\|^2$，且 $\|d+2Jd\|=\sqrt5\|d\|$，故 $m=1,L=\sqrt5$。取 $\gamma=m/L^2=1/5$，更新差为 $(4/5)d-(2/5)Jd$，实际因子为 $\sqrt{16/25+4/25}=2/\sqrt5$，达到证明给的界。定理对逆给 $1/m=1$，而确切的 $\|Ad\|=\sqrt5\|d\|$ 说明真实逆范数是 $1/\sqrt5$，所以逆界在此并不尖锐。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 若 $F(s,t)=(1,0)$，范数给 $e^s=1$、$s=0$，方向给 $t=2k\pi$，$k\in\mathbb Z$。任一非零平面点可选其长度的对数为 $s$、任一极角为 $t$，故像恰是去掉原点的平面。正行列式只是在每个具体点附近给可逆的线性近似，不能禁止走过完整一圈后回到同一个像点。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** $F'(x)=1+3x^2$ 无界，所以由可微函数的差商可知它不可能全局 Lipschitz。但对 $x>x'$，$F(x)-F(x')\ge x-x'$（因为三次方递增），故严格递增且反向距离不超过正向差。并且 $F(x)\to\pm\infty$ 当 $x\to\pm\infty$，连续性与介值定理给满射；这一步替代了全局收缩证明。既已满射，距离比较立即给全局逆是 $1$-Lipschitz。
+
+</div>
+
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 当 $\lambda=1/4$，距离界要求 $x_*$ 与 $c$ 距离不超过 $1/4$，只能取 $c$。这时 $\varepsilon/\lambda=3$，任何其他点的值都大于 $f(c)-3=-9/4$，故 $c$ 合格。当 $\lambda=2$，距离限制不再排除其他点，而斜率界为 $3/8$。$a$ 合格；若取 $b$，用 $y=a$ 得所需的 $0>1/2-3/8$ 不成立；取 $c$ 时同样有 $0>3/4-3/8$ 不成立。故两种情形分别只有 $c$ 与 $a$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 函数连续且有限，下确界为零，$f(x_0)=1/4=\inf f+\varepsilon$。但 $1/j$（$j\ge2$）在该空间内是没有空间内极限的 Cauchy 序列，故不完备。这里 $\delta=\varepsilon/\lambda=1/2$。给任意 $x_*\in(0,1)$，选 $0<y<x_*$，则
+$$
+f(y)+\delta d(x_*,y)=x_*-(1-\delta)(x_*-y)< f(x_*).
+$$
+所以任意候选点都违背第三条，说明完备性在这个定理中确实不可删。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 若 $x_*\ne0$，取 $y=0$，第三条要求 $0>|x_*|-(\varepsilon/\lambda)|x_*|>0$，矛盾。故只能取零；零显然满足该不等式。这里直接使用的是距离版变分原理，只要求下半连续，不要求导数存在。在零点不可微并不妨碍不等式成立，只是不能套用可微情形的梯度结论。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 写 $\delta=1/\lambda$。对于 $y>x_*$，指数函数严格增加，不等式自动成立；对于 $y=x_*-h$、$h>0$，它等价于
+$$
+e^{x_*}\frac{1-e^{-h}}{h}<\delta\qquad(h>0).
+$$
+分式对每个 $h>0$ 都小于一，且在 $h\downarrow0$ 时趋于一，所以此条件恰等价于 $e^{x_*}\le1/\lambda$。再结合 $f(x_*)\le1$ 和距离界，候选点恰为 $[-\lambda,-\log\lambda]$（$\lambda>1$ 时非空）。定理只控制距离不超过 $\lambda$，不是统一不超过一；当 $\lambda>e$，所有候选点都比一更远。令 $\lambda\to\infty$ 压斜率时，候选点必须逃向负无穷。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 闭子集在继承度量下完备。给定 $y\in C$，由凸性 $x_*+t(y-x_*)\in C$（$0<t\le1$）。把这一点代入（12.1），除以 $t$ 后令 $t\downarrow0$，便有 $Df(x_*)[y-x_*]\ge-\delta\|y-x_*\|$。当 $y=x_*$ 时两边均为零。这个论证不能任意反转方向：例如 $C=[0,\infty)$、$f(x)=x$ 时，$x_*=0$ 是真正的最小点且所有可行方向的导数非负，而它在全空间的导数恒为一，范数不能压小。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 任一连接 $-1$ 与 $1$ 的连续路线都经过零，故 $\Phi\ge F(0)=1$；沿区间 $[-1,1]$ 的路线最大值就是一，故 $c=1$。若 $F(x_j)\to1$，由 $F(x)\to\infty$ 当 $|x|\to\infty$，序列有界，从而有收敛子列；故 Palais–Smale 条件成立。$F'(x)=4x(x^2-1)$，临界值为一的只有 $x=0$，它是严格局部极大而非局部极小。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 任一路线的标量坐标 $s$ 从 $-1$ 到 $1$，故必经 $s=0$，那里 $F=1+\|w\|^2\ge1$。沿 $w=0$ 的线段恰达到最大值一，故 $c=1$。计算
+$$
+\nabla F(x)=4s(s^2-1)e+2w.
+$$
+设 $F(x_j)\to1$ 且梯度范数趋零，则由能量有界，标量 $s_j$ 有界；由梯度的垂直分量，$\|w_j\|\to0$。取标量的收敛子列，便得到整个状态的强收敛子列。这里使用的是能量与梯度共同限制后的紧性，不是整个 Hilbert 球的紧性。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 任一路线都在某个有限高度经过 $x=0$，那里的函数值为 $1+e^{-y}>1$，故 $c\ge1$。取折线路径 $(-1,1)\to(-1,Y)\to(1,Y)\to(1,1)$，$Y\ge1$，两条竖段的值至多 $e^{-1}$、横段的最大为 $1+e^{-Y}$，让 $Y\to\infty$ 得 $c=1$。但 $\partial_yF=-e^{-y}$ 在任何有限点都非零，所以不存在临界点。序列 $(0,j)$ 的函数值趋一、梯度范数趋零，却无收敛子列，正好是该水平 Palais–Smale 条件失败的见证。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 旧最高时刻是 $1/4,3/4$，值均为二。$\nabla F=(1,1)$，而 $v$ 在这两点的第二分量分别为 $1,-1$，故（13.1）右端为一。置 $z=\sin(2\pi t)$，它遍历 $[-1,1]$，变形后的评分是 $2z^2+sz$。这个凸二次函数在端点取最大，所以 $\Phi(\gamma+s v)=2+s$（$s>0$）。虽说旧最高点之一的值降到了 $2-s$，另一个却升到了 $2+s$；控制一个最高点不等于控制最大值。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 梯度为 $4(\|x\|^2-1)x$。在水平零上，取一个正交归一序列 $u_j$；它的函数值与梯度都恒为零，而不同向量之间距离为 $\sqrt2$，没有强收敛子列。对水平一，若 $F(x_j)\to1$ 且梯度趋零，记 $r_j=\|x_j\|$。前者说明 $|r_j^2-1|\to1$，后者说明 $4r_j|r_j^2-1|\to0$，所以 $r_j\to0$，整个序列强收敛到零。紧性可以在一个水平成立而在另一个水平失败。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解。** 由平行四边形等式，可比较的中点范数至多 $\sqrt{1-\varepsilon^2/4}$。取 $x=(\sqrt{1-\varepsilon^2/4},\varepsilon/2)$、$y=(\sqrt{1-\varepsilon^2/4},-\varepsilon/2)$，两点都为单位点、距离恰为 $\varepsilon$，中点达到该上界。所以
+$$
+\delta_{\ell^2_2}(\varepsilon)=1-\sqrt{1-\varepsilon^2/4}
+=\varepsilon^2/8+O(\varepsilon^4).
+$$
+对 $\varepsilon=2$，两个点互为反点，中点范数确实为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解。** 展开并合并奇数次交叉项，左侧为 $(a^4+6a^2b^2+b^4)/8$，右侧为 $(a^4+b^4)/2$，差为 $3(a^2-b^2)^2/8$。因此标量取等恰为 $|a|=|b|$。对函数，积分后的余项是非负函数 $3(f^2-g^2)^2/8$ 的积分，取等当且仅当 $|f|=|g|$ 几乎处处；不要求处处取同一个符号。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解。** $p=3/2$ 时 $p(p-1)=3/4$、$2-p=1/2$。在两个单位球点距离至少一时，(14.3) 的右侧至少是 $3/(32\sqrt2)$。故中点范数的 $3/2$ 次幂至多 $1-3/(32\sqrt2)$；从 $(1-t)^{2/3}\le1-(2/3)t$ 得中点范数至多 $1-1/(16\sqrt2)$。所以内缩下界为 $1/(16\sqrt2)$，这是由本章估计保证的常数，不必等于该空间的精确凸性模。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解。** 在 $\ell^1_2$ 取 $(1,0)$ 与 $(0,1)$，距离二，中点 $(1/2,1/2)$ 的一范数仍为一。在 $\ell^\infty_2$ 取 $(1,1)$ 与 $(1,-1)$，距离亦为二，中点 $(1,0)$ 的最大范数为一。两端空间都连严格凸性也不满足，而一致凸蕴含严格凸。因此尽管 $1<p<\infty$ 的每个内部指数都有正的模下界，这些界不能保住一个足够延伸到端点的正亏量。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解。** 在 $t=0$ 附近对称展开给
+$$
+R_t^p=(1+t)^p+(1-t)^p
+=2+p(p-1)t^2+O(t^4).
+$$
+所以 $R_t=2^{1/p}(1+(p-1)t^2/2+O(t^4))$。归一化后中点是 $(1,1)/R_t$，亏量为 $(p-1)t^2/2+O(t^4)$。两点距离是 $2^{1+1/p}|t|/R_t=2|t|+O(|t|^3)$，记为 $\varepsilon_t$ 后亏量为 $(p-1)\varepsilon_t^2/8+O(\varepsilon_t^4)$。若存在统一的正数 $C$ 使亏量总不小于 $C\varepsilon_t^\gamma$，其中 $\gamma<2$，则用 $t\to0$ 得左右比值趋于零，矛盾。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解。** 写投影为 $t(1,3)$。沿直线的一阶条件为 $(x_1-t)^3+3(x_2-3t)^3=0$。令 $c=3^{1/3}$，由实立方根得 $t=(x_1+c x_2)/(1+3c)$。取 $x=(1,c^{1/3})$，这个方向实现对偶向量 $(1,c)$ 在 $\ell^4$ 归一化下的范数，所以
+$$
+\|P_Cx\|_4/\|x\|_4
+=\frac{\|(1,3)\|_4\,\|(1,c)\|_{4/3}}{1+3c}>1.
+$$
+因为使 Hölder 在 $(1,3)$ 处取等的正对偶方向应与 $(1,27)$ 同向，而 $(1,c)$ 不满足。投影保持原点，因此这个范数比就是题目所问的距离放大。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解。** 任意 $y\in C$ 满足 $\|x-y\|\ge\|x\|-\|y\|\ge\|x\|-r$。取 $z=(r/\|x\|)x$，则 $\|z\|=r$，并且 $\|x-z\|=(1-r/\|x\|)\|x\|=\|x\|-r$，恰到下界。这个球是非空闭凸集，定理 15.1 保证距离最小点唯一，故 $P_Cx=z$。得到公式无需空间具有内积；这里对称性来自范数的伸缩性质。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解。** 写 $z=P_Cx$。对任意 $y\in C$，点 $z+t(y-z)$（$0\le t\le1$）仍在 $C$；将平方距离在 $t=0$ 处取右导数，给 $-2\langle x-z,y-z\rangle\ge0$。因此
+$$
+\|x-y\|^2=\|x-z\|^2+\|y-z\|^2
+                 -2\langle x-z,y-z\rangle
+\ge d^2+\|y-z\|^2.
+$$
+若 $\|x-y\|\le R$，即可得 $\|y-z\|\le\sqrt{R^2-d^2}$。相比 (15.1) 在 $p=2$ 的估计，利用内积夹角条件正好省掉了前面的因子二。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解。** 写 $q=p/(p-1)<\infty$。由 $\ell^p$ 的对偶表示，每个连续线性泛函都由某个 $a\in\ell^q$ 给出，且它在 $e_n$ 上的值是 $a_n$。由于 $\sum_n|a_n|^q<\infty$，有 $a_n\to0$，故 $e_n\rightharpoonup0$。但每个 $\|e_n\|_p=1$，不趋于弱极限的范数零，故没有强收敛。缺的正是定理 15.2 的范数收敛前提，而不是空间的一致凸性。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解。** 到常数 $t$ 的距离四次幂是 $(3t^4+(1-t)^4)/4$，在 $t=0$ 的导数为负、在 $t=1$ 的导数为正。由严格凸性，唯一的最小点在 $(0,1)$，且导数为零，即 $3t^3=(1-t)^3$。解得 $t=1/(1+\sqrt[3]3)$，约为 $0.409$，而 $f$ 的平均值是 $1/4$。这个例子把 (15.2) 的幂权区别落实到一个标量拟合上：$p=4$ 时，距离较大的少数取值在导数中有三次幂权重。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1。** 两点输出差为 $a(x-y)$，故单调恰为 $a\ge0$。这时解 $z=x+\lambda(ax+b)$ 得 $J_\lambda z=(z-\lambda b)/(1+\lambda a)$。分母严格正，每个实数 $z$ 都能解出，因此由 Minty 满射判定极大。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2。** 原图只含 $(x,0)$，$x\in[0,1]$，故单调。预解式只在 $z\in[0,1]$ 时有 $x=z$，其余无解，所以不是极大单调。一个扩张是全实轴的零关系，预解式为恒等映射；另一个是区间的法锥关系，在内点输出零、左端输出非正数、右端输出非负数，预解式为截断投影 $z\mapsto\min(1,\max(0,z))$，由练习 16.4 可知极大。两扩张都含原图，但彼此不同。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3。** $A$ 是九十度旋转，$\langle h,Ah\rangle=0$ 对任意 $h$ 成立，故单调且不可能强单调（强单调需该内积有严格正倍数的 $\|h\|^2$ 下界）。因 $A^2=-I$，$J_\lambda=(I-\lambda A)/(1+\lambda^2)$。分子作用后范数平方恰乘 $1+\lambda^2$，故 Lipschitz 常数是 $1/\sqrt{1+\lambda^2}<1$。这就是预解式严格压缩而原关系不强单调的反例。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4。** 当 $u\in N_C(x),v\in N_C(y)$，把 $y$、$x$ 分别代入两条法向不等式并相加，可得 $\langle x-y,u-v\rangle\ge0$。对任意 $z$，令 $x=P_Cz$；投影的变分不等式 $\langle z-x,y-x\rangle\le0$ 对 $y\in C$ 成立，故 $(z-x)/\lambda\in N_C(x)$。这给每个 $z$ 的解，且由单调性知唯一；于是 $J_\lambda=P_C$，Minty 判定 $N_C$ 极大。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5。** 两边分别为 $\theta^2\|z-w\|^2$ 和 $\theta\|z-w\|^2$，不等式由 $\theta^2\le\theta$ 得到。图参数化为 $(\theta z,(1-\theta)z/\lambda)$。若 $\theta>0$，消去 $z$ 就有 $A(x)=((1-\theta)/(\lambda\theta))x$；若 $\theta=0$，所有第一坐标为零，第二坐标遍历 $H$，故 $A(0)=H$ 而其它点不在域内。两种情况的极大性均来自定理的全域表示。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1。** 预解式保持非零点的符号并将绝对值减去 $\lambda$，若绝对值不足 $\lambda$ 则直接变零。归纳得 $|x_n|=(|x_0|-n\lambda)_+$，故最少步数为 $\lceil |x_0|/\lambda\rceil$（$x_0=0$ 时为零）。该例达到有限步并不意味着一般只能证明弱收敛的近端法必然有限步。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2。** 预解式为 $qx$，$q=1/(1+\lambda\alpha)\in(0,1)$。实际迭代 $x_{j+1}=qx_j+e_j$ 确满足误差约束，且 $\sum_j e_j<\infty$。由命题 17.5，解为误差和 $\sum_{j=0}^{n-1}q^{n-1-j}e_j$ 并趋零。每项非负，故 $x_n\ge e_{n-1}=n^{-2}$ 对 $n\ge1$；这不能被任何 $C r^n$（固定 $C<\infty,\ 0<r<1$）从上控制。因此精确步的几何收缩不会自动把慢误差变成几何小量。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3。** $J_{\lambda_n}x=x/(1+\lambda_n)$，故 $x_n=x_0\prod_{j=0}^{n-1}(1+\lambda_j)^{-1}$。由 $\log(1+\lambda_j)\le\lambda_j$ 及 $\sum_j\lambda_j=1$，绝对值至少为 $|x_0|e^{-1}>0$。乘积随 $n$ 单调且有正下界，因此趋于一个非零缩放。这里违背了统一的正步长下界；步长缩小得太快时，累计的前进力量可能有限。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4。** 在原点法锥是非正半轴，所以 $u=-7/8\in A(0)$。隐式残差为 $|0-7/8+1|=1/8$，于是给出 $1/8$ 的误差上界。实际预解式是投影且 $J_1(-1)=0$，所以候选的点误差为零。若候选位置改成 $1/8$，它在半轴内部，法锥只能取零；所选 $u$ 不是合法的图值。此时形式上的隐式残差甚至为零，而点误差为 $1/8$；残差上界公式必须以伴随值确属图为前提。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5。** 在实轴上令 $A(x)=\{0\}$，它的预解式恒等，因此全域、极大单调。令 $x_0=0$、$x_{n+1}=x_n+1/(n+1)$，则实际近端误差是 $e_n=1/(n+1)$，它趋零且误差平方可和。但 $x_n$ 是调和级数的部分和，趋向正无穷而不收敛。这里逐步误差没有被原映射抵消，可以同向累积；可和性正是定理用来保证整条轨迹有界并使尾部漂移消失的条件。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** $\langle Jh,h\rangle=0$，所以 $\langle Au-Av,u-v\rangle=\|u-v\|^2$，为严格单调。又 $\langle Au,u\rangle/\|u\|=\|u\|\to\infty$，满足强制性；线性矩阵有界且连续，满足其余条件。因 $J^2=-I$，有 $(I+J)(I-J)=2I$，所以 $u=(I-J)f/2$。单调配对只读矩阵的对称部分，反对称部分在 $h$ 与自身的配对中消失，因此严格单调并不要求 $A$ 对称。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** $\operatorname{sgn}$ 是非降函数，故 $(A(x)-A(y))(x-y)\ge(x-y)^2$，严格单调。非零 $x$ 有 $A(x)x/|x|=|x|+1\to\infty$，也显然将有界集送到有界集。但是它的值域为 $(-\infty,-1)\cup\{0\}\cup(1,\infty)$，不含 $1/2$。失败的是半连续于直线：取基点 $0$，以 $1$ 作变化和配对方向，$A(t)$ 单侧极限为 $\pm1$，并不都趋于 $A(0)=0$。这个跳跃正是值域里空档的来源。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** $\tanh x$ 连续且严格递增，所以单调、半连续，并将有界集送到有界集，甚至全轴上有界。但 $A(x)x/|x|=\tanh|x|\to1$，不是 $+\infty$，强制性不成立。值域是 $(-1,1)$，例如 $Au=2$ 没有解。有限维证明中，对这个负载找不到一个足够大的共同球面，使残差在两端都指向外侧。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 令 $A(x)=x+1$ 若 $x<-1$，$A(x)=0$ 若 $-1\le x\le1$，$A(x)=x-1$ 若 $x>1$。三段连续接合且非降，故单调，值域在有界集上有界。远处 $A(x)x/|x|=|x|-1\to\infty$，所以强制。恰 $[-1,1]$ 内为零；定理只保证存在，唯一性所需的严格单调在这里失败，因为任意两个不同的区间内点的配对仍为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 取 $v=(z+u_*)/2$，则 $z-v=v-u_*=(z-u_*)/2$。由所给下界，
+$$
+-\epsilon\le\langle f-Av,z-v\rangle
+=-\langle Av-Au_*,v-u_*\rangle
+\le -m\|v-u_*\|^2=-\tfrac m4\|z-u_*\|^2.
+$$
+整理得 $\|z-u_*\|\le2\sqrt{\epsilon/m}$。关键是用中点让未知解差和单调配对的方向完全一致，而不是对任意测试点套用同一个估计。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 弱方程要求 $w'=-x$，故通量 $w(x)=C-x^2/2$。反解导数为 $u'(x)=\operatorname{sgn}(C-x^2/2)|C-x^2/2|^{1/(p-1)}$，由 $u(0)=0$ 积分；另一端为零等价于 $\int_0^1u'(x)\,dx=0$。左端积分作为 $C$ 的函数严格递增，因为点点的反解函数都严格递增；在有限 $C$ 区间用有界支配可证连续。$C=0$ 时积分严格负，$C=1/2$ 时严格正，所以恰有一个 $C$。$p=2$ 时 $u'=C-x^2/2$，零总增量给 $C=1/6$，于是 $u(x)=(x-x^3)/6$。把通量对测试函数分部积分即可核对负载确为 $x$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** $G_p(c\xi)=\operatorname{sgn}(c)|c|^{p-1}G_p(\xi)$（在零也成立），所以唯一解是 $u_\lambda=\operatorname{sgn}(\lambda)|\lambda|^{1/(p-1)}u$。由于 $f\ne0$，$u$ 不为零。比较负载 $\lambda f$ 与零负载，解差范数为 $|\lambda|^{1/(p-1)}\|u\|_X$，负载差范数为 $|\lambda|\|f\|_{X^*}$。若有指数 $\alpha>1/(p-1)$ 的统一零负载邻域界，把两者的相应幂次相除会得到常数乘 $|\lambda|^{1/(p-1)-\alpha}\to\infty$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 对 $\varphi\in C_c^\infty(\Omega)$ 向盒内零延拓，记横截面坐标为 $x'$、第一轴区间为 $[a,a+D]$。有
+$$
+|\varphi(x_1,x')|\le\int_a^{a+D}|\partial_1\varphi(t,x')|\,dt
+\le D^{1-1/p}\left(\int_a^{a+D}|\partial_1\varphi(t,x')|^p\,dt\right)^{1/p}.
+$$
+取 $p$ 次幂再对 $x_1$ 积分，增加因子 $D$；再对 $x'$ 积分给 $\|\varphi\|_p^p\le D^p\|\partial_1\varphi\|_p^p$。对 $u\in W_0^{1,p}$ 取这样的光滑函数序列在 $W^{1,p}$ 中收敛，得到所求。这里用的是空间作为紧支撑光滑函数闭包的定义，不需要用光滑边界上的迹来定义零端值。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** $\phi'$ 为两段斜率 $2,-2$，所以 $\int|\phi'|^p=2^p$，而 $\int\phi=1/2$。测试 $\phi$ 得 $2^p|t|^{p-2}t=1/2$，故 $t=2^{-(p+1)/(p-1)}$，正是 $u_h(1/2)$。真解中点为 $(p-1)2^{-p/(p-1)}/p$。$p=2$ 时两者全是 $1/8$；$p=3$ 时离散值是 $1/4$，真值是 $1/(3\sqrt2)<1/4$。单个离散点恰好正确不是 Galerkin 定义所保证的；它保证的是有限维测试条件。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 对 $T>0$，算子沿同一射线满足 $A(Tu_0)=T^{p-1}Au_0$，而 $u-v=u_0$。所以
+$$
+\langle Au-Av,u-v\rangle
+=\big[(T+1)^{p-1}-T^{p-1}\big]\|u_0\|_X^p .
+$$
+中间差等于 $(p-1)\tau^{p-2}$（$\tau\in(T,T+1)$），当 $T\to\infty$ 趋零；但 $\|u-v\|_X^2=\|u_0\|_X^2>0$ 不变。故不存在这样的共同正 $c$；(19.4) 中对解大小的依赖不是可直接删掉的记号。
+
+</div>
+
+## 第二十章
+
+[返回章末习题](20_brouwer_degree_by_signed_regular_zeros.md#习题)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 可逆性说明 $Ax=0$ 当且仅当 $x=0$，且在此处的导数就是 $A$。它没有边界零点，而且唯一零点正则，所以 $\deg(A,U,0)=\operatorname{sgn}\det A$。只反转一个坐标时，矩阵在该方向的对角元为 $-1$，别的为 $+1$，行列式为 $-1$，度为 $-1$。若有至少两个坐标并反转两个，负号成对出现，行列式为 $+1$，度为 $1$。两个例子的零点个数相同，但局部定向不同。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 选 $0<|y|<1$，则 $z^m=y$ 有 $m$ 个不同的复根，它们都在开盘中。对每个根，复导数为 $m z^{m-1}\ne0$；乘非零复数 $c$ 的实线性行列式为 $|c|^2>0$，故每根贡献一。考虑 $f_t(z)=z^m-ty$，当 $|z|=1$ 时有 $|z^m|=1>|ty|$，所以整个同伦没有边界零点，$f$ 的度等于 $f_1$ 的正则计数，即 $m$。并不是在原点把零行列式误记成一个符号，而是利用目标值的小移动取得合法的正则计算。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 方程有三个零点 $-1,0,1$，导数 $3x^2-1$ 在这些点为 $2,-1,2$。故 $\deg(f,U,0)=1-1+1=1$，而 $V$ 只剩正则零点 $0$，所以 $\deg(f,V,0)=-1$。在 $-1,1$ 附近分别取两个很小、与 $V$ 不交且闭包在 $U$ 中的区间，每个度都是一。切除和可加性给原大区间的度正等于这个 $-1$ 加上两个小区间各自的 $+1$。因此域变动后差值是两个被移出的零点的局部正贡献，不是同伦定理失效。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 对 $t\in[0,1]$ 和 $|x|=R$，有 $|x-tC(x)|\ge R-t|C(x)|>0$，故 $I-tC$ 的度不变。起点是恒等且原点在球内，度为一；所以末端 $I-C$ 有一个开球内零点，即固定点。若边界只要求 $|C(x)|\le R$，取 $C$ 恒等于某个固定向量 $p$，其中 $|p|=R$。它唯一的固定点是 $p$，落在边界而不在开球内。此时 $I-C$ 在边界取零，不满足所用度的定义。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 复平方在开盘的度按练习 20.2 为二。对 $t^3$，取足够小的非零实目标 $y$，其原像是唯一的实立方根 $t=y^{1/3}$，其导数 $3t^2$ 为正；将目标从零移动到 $y$ 不会超过端点的绝对函数值一，因此该一维度为一。两者乘积的度为 $2\cdot1=2$。原来的唯一零点 $(0,0)$ 是退化的；对目标进行小的正则移动后，复坐标上出现两个正向原像，和一条实坐标的原像组成两个局部正贡献。因此退化零点的度不必等于其作为点的数目。
+
+</div>
+
+## 第二十一章
+
+[返回章末习题](21_leray_schauder_degree_by_finite_dimensional_reduction.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 凡 $\lambda\ne1$，开球闭包中唯一的固定点是零，不触及边界；将有限维值域取为 $\mathbb R e$，算子限制为 $s\mapsto(1-\lambda)s$。所以 $\lambda=2$ 时度为 $-1$，而 $\lambda=1/2$ 时度为 $1$。当 $\lambda=1$，直线 $\mathbb R e$ 上的点全固定，该直线与开球边界相交，故边界条件失败，度没有定义。它不是一个可用连续延拓任意指定的临界值。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** $K$ 的像在 $\mathbb R e_1$ 上，且在每个有界球上有界，故紧。固定点必须形如 $s e_1$，方程是 $s=2s-s^3$，即 $s^3-s=0$。所以固定点正是 $-e_1,0,e_1$，在半径二的球内全有，在半径半的球中只有零；两种球的边界均无固定点。用 $K$ 自身作有限维近似，直接落到练习 20.3 的一维度，所以结果分别是 $1$ 与 $-1$。如果在任何包含 $e_1$ 的更高有限维子空间中计算，补方向的方程只是恒等约束，乘积度为一；正是降维引理保证无限空间的计算不需要给额外坐标臆造符号。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 设 $K_N$ 只保留前 $N$ 个对角坐标，则 $\|K-K_N\|=\sup_{j>N}|\lambda_j|\to0$。因此 $K$ 紧：对单位球的像，任意给定尺度上可先用足够接近的有限秩像的有限覆盖来覆盖。由于 $\lambda_j\to0$ 且每个 $\lambda_j\ne1$，有 $a:=\inf_j|1-\lambda_j|>0$；进而 $\|(I-K)x\|\ge a\|x\|$，故边界间隔至少为 $a$。取 $N$ 足够大使误差小于 $a/3$ 且所有 $\lambda_j>1$ 的下标都已包含。有限维度为
+$$
+\operatorname{sgn}\prod_{j=1}^N(1-\lambda_j)=(-1)^{\#\{j:\lambda_j>1\}}.
+$$
+对所给序列，只有前两个值大于一，负的 $\lambda_3$ 只使第三因子更大且仍为正，故度为 $+1$。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 在 $t>0$，用 $\ell_t(x)=\langle x,u(t)\rangle$，有 $\ell_t(u(t))=1$；一维限制的因子为 $1-c$。当 $c<1$，每个 $t>0$ 的度是 $+1$，与 $t=0$ 的恒等度相同。当 $c>1$，每个 $t>0$ 的度为 $-1$，而 $t=0$ 为 $+1$，因此确有跳变。当 $c=1$，$u(t)$ 本身落在球面且为固定点，$t>0$ 的度没有定义。若 $c=0$，总像只有一个点，当然紧；若 $c\ne0$，总像含 $K_{1/n}e_n=c e_n$，其任意两项距离为 $\sqrt2|c|$，故不相对紧。$c<1$ 且非零时虽然度恰好没变，仍然没有联合紧性，不能仅凭每一片紧来调用同伦定理。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** $\tanh$ 的绝对值不超过一，导数绝对值也不超过一，因此 $K$ 对上确界范数连续，且每个像的范数不超过三。两个自变量 $r,s\in[0,1]$ 之间，$K(x)$ 的增量满足 $|K(x)(s)-K(x)(r)|\le3|s-r|$，所以像等度连续；Arzelà–Ascoli 定理给相对紧性。对半径四的球，$x=tK(x)$ 在边界不可能，因为右端范数至多三。联合紧同伦把 $I-K$ 的度连到恒等的度一，因而有固定点。该点满足 $x(s)=s+2\int_0^s\tanh(x(t))\,dt$，微积分基本定理给
+$$
+x'(s)=1+2\tanh(x(s)),\qquad x(0)=0.
+$$
+反过来对这个初值问题的连续可微解积分即得同一个固定点方程。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**习题 22.1 解。** 线性化为零，值域为零，核为整个一维空间，可取 $\phi=1,\psi(y)=y$。没有补空间变量，所以 $g(\lambda,s)=\lambda s-s^2$，$h(\lambda,s)=\lambda-s$。横截量 $h_\lambda(0,0)=1$，且 $F_{uu}(0,0)=-2$，由 (22.2) 分支斜率为一。直接因式分解 $s(\lambda-s)=0$，也恰给零解和 $\lambda=s$ 两条解线。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**习题 22.2 解。** $L(s,w)=(0,w)$，核由 $(1,0)$ 张成，值域为第二坐标轴。取 $\psi$ 为第一坐标、$P(y_1,y_2)=(0,y_2)$；值域方程给 $W(\lambda,s)=s^2$。代回第一坐标得
+$$
+ g(\lambda,s)=s(\lambda+s+s^2),\qquad \Lambda(s)=-s-s^2.
+$$
+$\beta=1$，而 $D^2_{uu}F[(1,0),(1,0)]$ 的第一坐标为 $2$，故 (22.2) 预测 $-1$，与精确分支相同。项 $sw$ 在消去 $w$ 后实际成为三次项，影响曲线弯折，但不影响初始斜率。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**习题 22.3 解。** 对所有小 $\lambda$，$w=0$ 已解 $P F(\lambda,0+w)=0$。值域解在补空间里局部唯一，所以 $W(\lambda,0)=0$，沿 $\lambda$ 微分给 $W_\lambda(0,0)=0$。在原点沿 $s$ 微分，得到 $0=PL(\phi+W_s)=L W_s$，因为 $L\phi=0$、$L W_s\in\operatorname{ran}L$。而 $L|_{X_1}$ 是单射，所以 $W_s(0,0)=0$。最后，若 $s=0$ 的一个小解满足整个方程，也必须解值域方程，故其 $w$ 只能等于已知的 $W(\lambda,0)=0$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**习题 22.4 解。** 加号时，实数上 $\lambda^2+u^2=0$ 当且仅当两者皆零；因而零集只是 $u=0$。减号时 $u(\lambda-u)(\lambda+u)=0$，零集是 $u=0$ 及 $u=\pm\lambda$ 三条直线的并；在 $\lambda\ne0$ 时后两条提供两个非零解。两个方程都满足 $L=0$，且 $\partial_\lambda\partial_uF_\pm(0,0)=0$，故 $\beta=0$。零的横截量不能提供定理中的局部唯一标量图，必须继续看更高项。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**习题 22.5 解。** 横截条件等价于 $D_{\lambda u}F(0,0)[\phi]$ 在商空间 $Y/\operatorname{ran}L$ 中的类不为零，因为 $\ker\psi=\operatorname{ran}L$。将核基底换成 $\tilde\phi=a\phi$，其中 $a\ne0$，只把这个类乘上 $a$。任何两个以同一闭余维一空间作核的非零线性泛函都差一个非零标量因子，因此它们判断同一个元素是否在值域内的结果一致。$y_*$ 只用来选择投影的补方向，不改商类，也不出现在这个条件里。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**习题 23.1 解。** 取 $\phi=1$ 和恒等泛函。$D_{\lambda u}F(0,0)=1,\ D^3_{uuu}F(0,0)=6$，故 $\beta=\gamma=1$，分支 $\lambda=-u^2$ 开向负侧。这也从 $u(\lambda+u^2)=0$ 直接看出：当 $\lambda<0$，两个非零小解为 $\pm\sqrt{-\lambda}$；$\lambda\ge0$ 时没有非零解。两方向对称出现，却不是参数两侧各出现一个。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**习题 23.2 解。** 仍以第一坐标为核，第二坐标为值域，取 $\psi(y_1,y_2)=y_1$。第二式给 $W=-s^2$，所以 $g(\lambda,s)=\lambda s-s^3$，开口 $\lambda=s^2$。另一方面 $W_{ss}(0,0)=(0,-2)$（把补分量嵌入整个二维空间），而第一坐标的混合二阶导数来自 $sw$，故
+$$
+ \tfrac12\psi D^2_{uu}F[(1,0),(0,-2)]=-1 .
+$$
+这个数正是 $g$ 的三次系数；原式的三阶导数虽然为零，值域中的二次修正在代回耦合项后还是产生了三次项。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**习题 23.3 解。** 因式分解给 $g_\pm=u(\lambda\pm u^4)$；两式的横截量均为一、三次投影均为零。加号给 $\lambda=-u^4$，只开向负侧；减号给 $\lambda=u^4$，只开向正侧。在允许侧内振幅都是 $|\lambda|^{1/4}$，不是非零三次投影时的平方根尺度。两式长向相反也证明了 $\gamma=0$ 时不能单凭 $\beta$ 判断开口。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**习题 23.4 解。** 写 $\phi=\sin x$、$w=W(\Lambda(s),s)$，投影值域方程给
+$$
+ Lw=-\Lambda(s)w+P(s\phi+w)^3 .
+$$
+用补空间的有界逆、$X$ 到 $L^\infty$ 的连续嵌入以及 $X$ 到 $L^2$ 的连续嵌入，得到 $\|w\|_X\le C(|\Lambda(s)|\|w\|_X+(|s|+\|w\|_X)^3)$。在小邻域，利用 $(a+b)^3\le4(a^3+b^3)$ 将右端的线性小系数项及 $\|w\|_X^3$ 吸收，得 $\|w\|_X=O(|s|^3)$。再将方程除以 $s^3$，$\Lambda(s)w/s^3\to0$，乘积项趋于 $P\phi^3$，故 $w/s^3\to (L|_{X_1})^{-1}P\phi^3$ 在 $X$ 中。展开 $\sin^3x=(3\sin x-\sin3x)/4$，投影后只留 $-\sin3x/4$，而 $L\sin3x=-8\sin3x$，所以极限为 $\sin3x/32$。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**习题 23.5 解。** 加入 $\eta u^2$ 不改变线性化，也不改变参数混合导数，所以核仍由 $\phi=\sin x$ 张成而 $\beta=1$。新的二阶项为 $D^2_{uu}F(0,0)[\phi,\phi]=2\eta\phi^2$，故 (22.2) 给
+$$
+ \Lambda'(0)=-\eta\frac{\int_0^\pi\sin^3x\,dx}{\int_0^\pi\sin^2x\,dx}
+ =-\frac{8\eta}{3\pi}.
+$$
+这里 $\int\sin^3x\,dx=4/3$（积分限为 $0,\pi$），而 $\int\sin^2x\,dx=\pi/2$。斜率不为零，小正振幅和小负振幅给出相反符号的 $\lambda$；它们不再同处参数一侧，也不会一般在同一参数值配成正负两个解。
+
+</div>

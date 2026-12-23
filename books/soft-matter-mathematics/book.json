@@ -59,6 +59,46 @@
       "title": "第九章　保持总量时，哪一种小起伏会先长大"
     },
     {
+      "id": "sharp-interface-compactness-and-lower-bound",
+      "title": "第十章　过渡层越来越薄，还剩下几道分界线",
+      "file": "10_sharp_interface_compactness_and_lower_bound.md"
+    },
+    {
+      "id": "fixed-mass-recovery-and-minimum-interfaces",
+      "title": "第十一章　保持两相总量不变，怎样让界面真的只花这么多",
+      "file": "11_fixed_mass_recovery_and_minimum_interfaces.md"
+    },
+    {
+      "id": "planar-wulff-shape-from-support-functions",
+      "file": "12_planar_wulff_shape_from_support_functions.md",
+      "title": "第十二章　边界偏爱某些方向，液滴还会是圆的吗"
+    },
+    {
+      "id": "anisotropic-curvature-and-area-preserving-flow",
+      "file": "13_anisotropic_curvature_and_area_preserving_flow.md",
+      "title": "第十三章　界面一边放松一边守住面积，会往哪边走"
+    },
+    {
+      "id": "spherical-diffusion-and-critical-droplet-radius",
+      "file": "14_spherical_diffusion_and_critical_droplet_radius.md",
+      "title": "第十四章　一个液滴会长大还是消失，取决于哪一个半径"
+    },
+    {
+      "id": "volume-constrained-ripening-and-finite-extinction",
+      "file": "15_volume_constrained_ripening_and_finite_extinction.md",
+      "title": "第十五章　总体积守住以后，大液滴为什么吃掉小液滴"
+    },
+    {
+      "id": "bending-membrane-spectrum-and-roughness-crossover",
+      "file": "16_bending_membrane_spectrum_and_roughness_crossover.md",
+      "title": "第十六章　可以弯却不容易拉长的薄膜，哪一些起伏最明显"
+    },
+    {
+      "id": "thermal-membrane-relaxation-and-exposure-windows",
+      "file": "17_thermal_membrane_relaxation_and_exposure_windows.md",
+      "title": "第十七章　两张静态谱一样的膜，长曝光下为什么看起来不一样"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

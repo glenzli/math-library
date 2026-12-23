@@ -16,6 +16,15 @@
 8. [接触区的反力可以逐点算出来](08_contact_density_and_pointwise_reaction.md)
 9. [刚离开障碍，为什么上升是二次的](09_quadratic_growth_and_nondegeneracy.md)
 
+10. [哪些离散节点碰到了障碍，怎么凭数值判断](10_discrete_obstacle_active_sets_and_stability.md)
+11. [不知道精确接触名单，也可以证明误差不大](11_obstacle_primal_dual_gap_and_certificates.md)
+12. [刚好贴住又没有反力的节点，会朝哪边走](12_critical_cones_and_directional_obstacle_response.md)
+13. [互补方程有折角，为什么 Newton 仍能一步到位](13_minimum_residual_and_safeguarded_newton.md)
+14. [为什么第二次投影只需落到一个半空间](14_halfspace_extragradient_and_weak_convergence.md)
+15. [不知道 Lipschitz 常数时，怎样让试探自己决定步长](15_backtracking_extragradient_for_continuous_maps.md)
+16. [把外梯度的尺换成 Bregman 距离，哪一步仍能相消](16_bregman_mirror_prox_and_entropy_game_gaps.md)
+17. [两次带噪查询，为什么还要给最坏对手另记一本账](17_stochastic_mirror_prox_and_uniform_gap_certificates.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -23,3 +32,5 @@
 各章从所需先修与可检验的例子出发。
 
 第二章从闭凸投影建立强单调问题的存在性与误差估计；第三章通过外梯度处理无强单调性的情形。第四、五章处理一维障碍与节点离散。第六、七章引入多维弱障碍解、反力和惩罚误差；第八、九章给出接触区的反力密度和自由边界的二次增长与非退化。离散残量和主动集是后续主题。
+
+第十章从离散互补式检查主动集并给出扰动半径；第十一章把可行位移与反力组成平方间隙和误差证书。

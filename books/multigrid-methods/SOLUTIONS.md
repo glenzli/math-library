@@ -611,3 +611,179 @@ $$
 **练习 9.5 题解。** 这里 $D=1$、$S=\delta^2$，理想延拓细分量为零，故普通误差就是 $\sqrt\delta\to0$。能量归一却得到 $\epsilon=\sqrt\delta/\delta=\delta^{-1/2}\to\infty$。由 (9.4)，$\lambda_+(\epsilon)\ge1+\epsilon^2$；它和倒数分别为预条件矩阵的两端特征值，故条件数至少为 $(1+\delta^{-1})^2\to\infty$。粗块中这个方向的原始能量很小，绝对值很小的细误差仍会压过它。
 
 </div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 三内点的第一横向模态特征值为 $2-\sqrt2$，第二纵向模态特征值是 $2$。所以（10.2）中的归一化分数为 $(2-\sqrt2+1/4)/(9/4)$。代入 $\omega=2/3$，得到每步因子 $1/3+8\sqrt2/27$。由于粗校正恒等，该模态在前后各一次时被乘 $(1/3+8\sqrt2/27)^2$。而整行松弛的分数为 $1$，同样两步后乘 $1/9$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 绝对值是关于 $t$ 的凸函数，最大值在区间端点。因为 $1-\omega\ge0$，当 $\omega\le1/2$，最大端点值是 $1-\omega$；当 $1/2\le\omega\le1$，比较递减的 $1-\omega$ 与递增的 $2\omega-1$。它们在 $\omega=2/3$ 处相等，给最小值 $1/3$。这只是给定的纯高频区间上的松弛最坏因子。完整两网格还包含其他模态及粗校正，不由这个极小化决定最优权重。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 插值后每条粗边由两条细边组成，两条细边的势差各为粗边的一半，故同样的能量内积变成半倍，得到 $P_x^{\mathsf T}T_{n_x}P_x=T_{m_x-1}/2$。每个插值基的自内积是 $1^2+2(1/2)^2=3/2$，相邻两个基的公共奇点贡献 $1/4$，其余互不重叠。因此 $M_x=\operatorname{tridiag}(1/4,3/2,1/4)=2I-T_{m_x-1}/4$。纵向两式同理。代入积矩阵得
+$$
+A_{\mathrm c}=\tfrac12 T_{m_x-1}\otimes M_y+\tfrac{\varepsilon}{2}M_x\otimes T_{m_y-1}.
+$$
+一条斜对角对应横、纵索引都相邻，每项各取一个非对角元，故其系数为 $-1/8-\varepsilon/8$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 将单步因子写为 $1-\delta_m$，其中
+$$
+\delta_m=\omega\,\frac{4\sin^2(\pi/(4m))+2m^{-2}}{2(1+m^{-2})}.
+$$
+由 $2x/\pi\le\sin x\le x$ 在 $0\le x\le\pi/2$ 上成立，正数 $\delta_m$ 与 $m^{-2}$ 同阶，且趋于零。能量范数乘的是 $(1-\delta_m)^k$，所以最少步数为 $\left\lceil\log2/[-\log(1-\delta_m)]\right\rceil$。积分 $\int_0^{\delta_m}(1-t)^{-1}dt$ 表明 $-\log(1-\delta_m)$ 与 $\delta_m$ 同阶，故最少步数为 $\Theta(m^2)$。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 写 $\vartheta=k\pi/(2m_x)$。在粗内点 $i$，转置限制给
+$$
+\sin(2i\vartheta)+\tfrac12\sin((2i-1)\vartheta)+\tfrac12\sin((2i+1)\vartheta)
+ =(1+\cos\vartheta)\sin(2i\vartheta).
+$$
+故 $k=1$ 时非零，$k=m_x$ 时为零。半粗化之后纵向不作限制，且两个积模态都是 $A$ 的非零特征值的特征向量，所以粗残差是否为零由刚才的横向限制决定。后一模态有 $\lambda_{n_x,m_x}=2$，归一化特征值 $(2+\varepsilon\lambda_{n_y,1})/[2(1+\varepsilon)]$ 在 $[1/2,1]$ 内，对 $0<\omega\le1$ 单步逐点松弛因子至多 $1-\omega/2$，不会随各向异性趋于一。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 第一次得 $a_{L-1}=1/2-1=-1/2$、$b_{L-1}=8$；第二次得 $a_{L-2}=-1/4-2=-9/4$、$b_{L-2}=16$。若 $b_L>0$，各层 $b_\ell$ 都正，记 $r_p=a_{L-p}/b_{L-p}$，则 $r_{p+1}=r_p/4-1/8$。其不动点为 $-1/6$，且 $r_{p+1}+1/6=(r_p+1/6)/4$。因此
+$$
+r_p=4^{-p}(a_L/b_L+1/6)-1/6 .
+$$
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 这里 $d=2b/3$。若 $T$ 在某模态的特征值是 $t$，则平滑乘子为 $1-(b-bt/6)/(2d)=1/4+t/8$，在 $(1/4,3/4)$ 内。最高一维特征值 $4\sin^2(n\pi/[2(n+1)])$ 随内点数 $n\to\infty$ 趋于 $4$，使该模态的乘子趋于 $3/4$。由于正弦模态在 $A$ 能量内积里正交，能量算子范数就是这些正乘子的最大值。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 纵向只有一个特征值 $2$，所以 $A=T_3+2I$，对角为 $4$、邻对角为 $-1$，而 $S=I-A/8$。前平滑给 $Su=(1/8,1/2,1/8)^{\mathsf T}$。粗延拓列 $P=(1/2,1,1/2)^{\mathsf T}$，有 $AP=(1,3,1)^{\mathsf T}$、$P^{\mathsf T}AP=4$。粗误差坐标为 $QSu=(AP)^{\mathsf T}Su/4=7/16$。故 $CSu=(-3/32,1/16,-3/32)^{\mathsf T}$，再平滑得
+$$
+E_1u=(-5,1,-5)^{\mathsf T}/128 .
+$$
+由 $z^{\mathsf T}Az=4\sum_i z_i^2-2(z_1z_2+z_2z_3)$，末能量平方为 $224/128^2=7/512$，而初能量平方为 $4$，比值为 $7/2048$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 一次 V 循环每层各访问一次，计工为
+$$
+n_y\sum_{\ell=0}^L(2^{\ell+1}-1)
+ =n_y(2^{L+2}-L-3)=n_y(2n_L-L-1).
+$$
+所以虽保留了整个纵向维度，横向每层约减半已经足以控制总和。这里 $n_L$ 是最细横向长度；底层横向只有一个点，纵向的余下方程是一个三对角系统，和假定的线性工作量一致。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 为简记省略 $\ell$。因 $E^{\mathsf T}A=AE$，有 $A^{-1}(I-E^{\mathsf T})=(I-E)A^{-1}$，于是 $B=B^{\mathsf T}$。令 $v=A^{-1}r$ 对非零 $r$，则 $r^{\mathsf T}Br=\langle v,(I-E)v\rangle_A\ge\|v\|_A^2/9>0$。故 $B$ 正定。$BA=I-E$ 的特征值在 $[1/9,1]$，与 $B^{1/2}AB^{1/2}$ 相似；后者对称正定，谱条件数至多 $9$。迭代的残差向量遵循 $r_{\rm new}=AEA^{-1}r$。能量误差的 $8/9$ 界等价于残差在 $A^{-1}$ 范数中的界，而没有给出 $AEA^{-1}$ 的普通欧氏算子范数界；条件数 $9$ 则是对称预条件后的谱端点比，不是任何残差的直接收缩比。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**习题 12.1 解。** 两个局部矩阵都是标量 $2$，故 $B=I/2$，特征值都是 $1/2$。$A$ 的同向、反向坐标模态有特征值 $1,3$，故 $BA$ 的特征值为 $1/2,3/2$。在 (12.2) 中，能量代价为 $2(u_1^2+u_2^2)$（这里 $u_1,u_2$ 是标量坐标）。对比整体能量在这两个模态上的商，最佳分解常数是 $C=2$，最佳合并常数是 $M=3/2$。区间端点都取到，令两个端点的更新乘子等幅反号，得 $\tau=2/(1/2+3/2)=1$，收缩因子 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**习题 12.2 解。** 对向量 $(x,y)$，垂直份为 $(0,y)$，两份水平相加应为 $(x,0)$。令第一份水平为 $(s,0)$，第三份为 $(x-s,0)$，代价为
+$$
+ s^2+(x-s)^2+y^2=2(s-x/2)^2+x^2/2+y^2 .
+$$
+最小值为 $x^2/2+y^2$，且两个水平分量平分 $x$。因此 $B^{-1}=\operatorname{diag}(1/2,1)$、$BA=\operatorname{diag}(2,1)$。未加重复空间前 $BA=I$；重复方向把最大特征值抬高，却没有改善最小特征值。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**习题 12.3 解。** 用分块矩阵 $D_w=\operatorname{diag}(w_1^{-1}A_1,\ldots,w_m^{-1}A_m)$ 代替原来的 $D$，则 $RD_w^{-1}R^{\mathsf T}=B_w$。约束仍是 $Rw=u$，最小者是 $D_w^{-1}R^{\mathsf T}B_w^{-1}u$；与 $\ker R$ 在 $D_w$ 能量中正交，因此最小能量如所求。对上一题选 $w_1=w_3=1/2,\ w_2=1$，两个水平投影的权重合为一，垂直方向也正好为一，所以 $B_wA=I$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**习题 12.4 解。** 若一条边不接触第 $i$ 个局部集合，该边上局部差 $\Delta_e u_i=u_i(x_e)-u_i(y_e)$ 为零，接地端也按固定的零值计。故每条边上只有至多 $k$ 项参与求和，Cauchy–Schwarz 给
+$$
+ \left|\Delta_e\sum_i u_i\right|^2\le k\sum_i|\Delta_e u_i|^2.
+$$
+乘上 $c_e$ 并对边求和，即得 $a(\sum_i u_i,\sum_i u_i)\le k\sum_i a(u_i,u_i)$，所以可用 $M=k$。这是上界；其中没有证出与边权无关的分解常数 $C$，而且要想叫作全空间预条件器，仍需局部空间张成全空间。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**习题 12.5 解。** 内部点按 $j=1,\ldots,n$ 编号，左右端为 $0,n+1$。单点局部矩阵是 $2$，故 $B=I/2$。令 $\theta=\pi/(n+1)$，正弦向量第 $j$ 个分量取 $\sin(kj\theta)$；由邻点和公式，$BA$ 的特征值为 $1-\cos(k\theta)$，其中 $k=1,\ldots,n$。它们互异，所以正弦向量确实给出全组模态。最小值是 $1-\cos\theta\to0$。加入第一模态上的 $A$-正交投影只把第一特征值移成 $2-\cos\theta$；第二方向 $1-\cos(2\theta)$ 保持不变，且在 $n$ 足够大时它就是最小值，仍趋零。只增加这一个粗方向，并没有处理越来越多的低频误差。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**习题 13.1 解。** 记 $c=\cos\theta,s=\sin\theta>0$。去掉水平向后，误差 $(x,y)$ 只剩 $(0,y)$；再投影到斜线的正交补（单位方向 $(-s,c)$），便得到 $cy(-s,c)$，故 $\|E\|_2=c$。另一方面，$(x,y)$ 的唯一分解中，斜线分量为 $(y/s)(c,s)$，其水平投影长为 $|cy/s|$。$c_*$ 的被优化项为 $c^2y^2/s^2$，在单位圆上最大为 $c^2/s^2$。代回 (13.2)，$1-(1+c^2/s^2)^{-1}=1-s^2=c^2$，与直接计算相合。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**习题 13.2 解。** 对 $X,Y,D$，前两步已经归零，故误差矩阵为零。对 $X,D,Y$，$(x,y)\mapsto(0,y)\mapsto(-y/2,y/2)\mapsto(-y/2,0)$。对 $Y,D,X$，$(x,y)\mapsto(x,0)\mapsto(x/2,-x/2)\mapsto(0,-x/2)$。因此三个误差矩阵依次是
+$$
+ 0,\qquad \begin{pmatrix}0&-1/2\\0&0\end{pmatrix},\qquad
+ \begin{pmatrix}0&0\\-1/2&0\end{pmatrix}.
+$$
+后二者互为转置，范数均为 $1/2$；这印证了反序的范数不变，但映射本身不必相同。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**习题 13.3 解。** 任意向量的正交分量正好是各 $Q_i u$，相加为 $u$。依次去掉各分量，不会恢复已去掉的正交分量，所以 $E=0$。同一个分解也使每个 $Q_i\sum_{j>i}v_j=0$，故 $c_*=0$。至于连续重复某个空间，误差因子满足 $(I-Q_i)^2=I-Q_i$，可以直接消去一个因子；加性求和却多放了一个 $Q_i$。例如 $A=I$ 时两坐标轴原来给 $BA=I$，重复水平轴后变为 $\operatorname{diag}(2,1)$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**习题 13.4 解。** 每个因子 $I-Q_i$ 自伴，故反序一轮是 $E^*$。先顺再逆得到 $E^*E$，它是非负自伴，且 $\|E^*E\|_A=\|E\|_A^2$；两遍都顺序则为 $E^2$，一般不相同。由上一题，顺序 $X,D,Y$ 得
+$$
+ E^*E=\operatorname{diag}(0,1/4),\qquad E^2=0 .
+$$
+特别地，$E$ 的两个普通特征值均为零，其最大奇异值却为 $1/2$；一轮能量范数由奇异值度量，不能从谱半径零判断这一轮就已消灭所有误差。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**习题 13.5 解。** 令 $N_i^+=\{j>i:V_i\not\perp_A V_j\}$。其余的 $v_j$ 会被 $Q_i$ 消掉。由于投影不放大能量，Cauchy–Schwarz 给
+$$
+ \left\|Q_i\sum_{j>i}v_j\right\|_A^2
+ \le d_+\sum_{j\in N_i^+}\|v_j\|_A^2.
+$$
+对 $i$ 求和时，每个 $j$ 至多计入 $d_-$ 次，总和不超过 $d_+d_-\sum_j\|v_j\|_A^2$。对单位 $u$ 选一份代价至多 $C$ 的分解，取最小再取上确界便得 $c_*\le Cd_+d_-$。用 (13.2) 得 $\|E\|_A\le\sqrt{Cd_+d_-/(1+Cd_+d_-)}$；若两个计数中有一个是零，界正确退化为零。
+
+</div>

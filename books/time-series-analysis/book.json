@@ -74,6 +74,76 @@
       "title": "第十二章　把回拉系数放在离一只有一格的地方"
     },
     {
+      "id": "bartlett-spectra-without-gaussianity",
+      "file": "13_bartlett_spectra_without_gaussianity.md",
+      "title": "第十三章　原始扰动不服从正态，平滑的谱还能估准吗"
+    },
+    {
+      "id": "fourier-limits-for-short-memory",
+      "file": "14_fourier_limits_for_short_memory.md",
+      "title": "第十四章　几条临近的频线，究竟给了几次独立观测"
+    },
+    {
+      "id": "second-order-lag-windows-and-bias",
+      "file": "15_second_order_lag_windows_and_bias.md",
+      "title": "第十五章　换一个窗，为什么频谱的偏差可以少一阶"
+    },
+    {
+      "id": "gaussian-pointwise-spectral-limits",
+      "file": "16_gaussian_pointwise_spectral_limits.md",
+      "title": "第十六章　不断加宽滞后窗以后，怎样给单个频点配误差条"
+    },
+    {
+      "id": "gaussian-spectral-concentration",
+      "file": "17_gaussian_spectral_concentration.md",
+      "title": "第十七章　频谱点很多，怎样给每个峰同一张误差账"
+    },
+    {
+      "id": "simultaneous-spectral-bands",
+      "file": "18_simultaneous_spectral_bands.md",
+      "title": "第十八章　从一排网点到整条谱曲线，误差怎样跨过网眼"
+    },
+    {
+      "id": "fractional-differencing-and-exact-long-memory",
+      "file": "19_fractional_differencing_and_exact_long_memory.md",
+      "title": "第十九章　旧扰动到很久以后，还有多大影响"
+    },
+    {
+      "id": "long-memory-mean-limits-and-lag-truncation",
+      "file": "20_long_memory_mean_limits_and_lag_truncation.md",
+      "title": "第二十章　读数多了，平均值为什么没按平方根稳定"
+    },
+    {
+      "id": "levinson-durbin-and-partial-autocorrelations",
+      "file": "21_levinson_durbin_and_partial_autocorrelations.md",
+      "title": "第二十一章　再多看一期，究竟有多少旧信息是新的"
+    },
+    {
+      "id": "stable-ar-maximum-entropy-extension",
+      "file": "22_stable_ar_maximum_entropy_extension.md",
+      "title": "第二十二章　只有有限张相关数据，怎样接出一条不乱加细节的频谱"
+    },
+    {
+      "id": "kolmogorov-szego-prediction-error",
+      "file": "23_kolmogorov_szego_prediction_error.md",
+      "title": "第二十三章　整条谱取几何平均，为什么就是下一步剩下的误差"
+    },
+    {
+      "id": "causal-spectral-factors-and-prediction-determinants",
+      "file": "24_causal_spectral_factors_and_prediction_determinants.md",
+      "title": "第二十四章　知道预测误差以后，怎样把具体预测系数算出来"
+    },
+    {
+      "id": "finite-innovations-and-banded-covariance",
+      "file": "25_finite_innovations_and_banded_covariance.md",
+      "title": "第二十五章　逐条剥掉旧信息：有限创新算法"
+    },
+    {
+      "id": "exact-gaussian-arma-likelihood-and-profiling",
+      "file": "26_exact_gaussian_arma_likelihood_and_profiling.md",
+      "title": "第二十六章　把整段高斯 ARMA 读数写成精确似然"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

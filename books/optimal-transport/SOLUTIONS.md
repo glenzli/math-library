@@ -748,3 +748,240 @@ $$
 **11.5** 三个常数分位数的均值是 $4$，故二次重心 $\delta_4$，目标 $(16+1+25)/3=14$。一次距离的点态目标是 $(|x|+|x-3|+|x-9|)/3$，只有中间位置 $x=3$ 是加权中位数，因为其他位置的一侧累计质量严格大于 $1/2$。最小值 $(3+0+6)/3=3$。任意最小化的律由命题 11.4 须在几乎每个百分位都取这个唯一的点态最小值位置，故只有 $\delta_3$。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** 令 $K$ 是四次中取 $0$ 的次数，其律为 $\mathrm{Bin}(4,1/2)$。搬运误差是 $2|K/4-1/2|$。当 $K=0,4$，误差为 $1$，事件总概率 $2/16$；当 $K=1,3$，误差为 $1/2$，事件总概率 $8/16$。两部分相加得 $3/8$。一般 $n$ 时，由二项中心极限定理，$\sqrt n(K/n-1/2)$ 收敛到标准差 $1/2$ 的中心正态；取绝对值再乘 $2$，故 $\sqrt n W_1\xrightarrow{d}|Z|$，$Z\sim\mathcal N(0,1)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 对 $x\ge1$，$\sqrt{F(x)(1-F(x))}=x^{-\beta/2}\sqrt{1-x^{-\beta}}$，尾部与 $x^{-\beta/2}$ 比值趋于一。故 $J(F)<\infty$ 当且仅当 $\beta>2$。由于 $\beta>1$ 已保证一阶矩有限，第九章的经验分布一致性仍给 $W_1(\mu_n,\mu)\to0$ 几乎处处。若 $1<\beta\le2$，不过根号尺度上的期望 $\sqrt n\,\mathbb EW_1$ 趋于无穷；这一结论并不等于原距离不一致。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 中间长度 $2R$，被积量至多为 $1/2$，贡献不超过 $R$。每边尾部由 Markov 界估为 $\sqrt{m_q}\int_R^\infty x^{-q/2}\,dx$，两边相加为 $2\sqrt{m_q}R^{1-q/2}/(q/2-1)$。取 $R=m_q^{1/q}$，把两项都写在同一尺度上，就得 $J(F)\le (1+2/(q/2-1))m_q^{1/q}$。$m_q=0$ 时总体只在零点，原式左边也为零，不过本题不需要代入 $R=0$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** 记 $D=b-a>0$，将区间线性缩放到单位区间，所有绝对值搬运距离都乘以 $D$。由例 12.4，归一均值的极限为 $D\sqrt{2\pi}/8$，有限样本平均不超过 $D\pi/(8\sqrt n)$。命题 12.3 取 $t=D\sqrt{\log(1/\eta)/(2n)}$，故所求误差上界可取
+$$
+D\left(\frac{\pi}{8\sqrt n}+\sqrt{\frac{\log(1/\eta)}{2n}}\right).
+$$
+$D=0$ 时律退化，所有误差恒为零。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 设两点距离 $D>0$，第一个点概率 $p\in(0,1)$，样本次数为 $K$。匹配相同位置后剩余 $|K/n-p|$ 质量必须跨过距离 $D$，因此 $W_1=D|K/n-p|$；由二项中心极限定理，归一极限为 $D\sqrt{p(1-p)}|Z|$。从桥面积也可得到同一结论：两点间 $F$ 恒为 $p$，其余位置的 $F$ 为 $0$ 或 $1$（少数端点不影响积分），所以极限为 $D|B(p)|$。分位数耦合照样有效，不需要把 $F$ 的跳跃消掉。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解答。** 此时 $J=\lfloor8/2\rfloor=4$。式 (13.1) 的残项为 $\sqrt2/16$，和式里每层的期望差不超过 $2^j/16$，乘权重 $\sqrt2\,2^{-j}/2$ 得每层 $\sqrt2/32$。四项合为 $\sqrt2/8$，给总上界 $3\sqrt2/16$。临界维度 $d=2$ 时格子数平方根正好增长为 $2^j$，与移动距离的 $2^{-j}$ 抵消，所以每个所选尺度的这项上界相同。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解答。** $J=\lfloor9/3\rfloor=3$，残项是 $\sqrt3/8$。三层分别给 $(\sqrt3/(2\sqrt{512}))2^{j/2}$（$j=1,2,3$），所以总上界为
+$$
+\frac{\sqrt3}{8}+\frac{\sqrt3}{2\sqrt{512}}\big(\sqrt2+2+2\sqrt2\big).
+$$
+一般 $d=3$ 时，最后一层的 $2^{J/2}/\sqrt n$ 约等于 $n^{1/6}/\sqrt n=n^{-1/3}$，前面所有层之和不超过最后一层的一个维数常数倍，残项也是同阶。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解答。** 两点的对角线距离正好为 $\sqrt d\,|u-v|$，单位区间到对角线是一一对应；所以任意实线耦合都推成一个对角线耦合，反过来也能通过第一坐标取回，并且每笔成本都乘 $\sqrt d$。故经验误差正好是实线均匀样本误差的 $\sqrt d$ 倍，由例 12.4 得所给上界。命题 13.3 用的是单位立方体的均匀体积，不能把包围球的体积控制换成对角线概率质量的同样控制：这个总体只在一条线上。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解答。** 半径 $r$ 的球的体积是 $v_d r^d$，取 $r=(2nv_d)^{-1/d}$，$n$ 球覆盖体积仍至多 $1/2$。所以距离平均至少 $r/2=(1/2)(2v_d)^{-1/d}n^{-1/d}$。二维 $v_2=\pi$，新常数为 $1/(2\sqrt{2\pi})$，原常数为 $2^{-5/2}=1/(4\sqrt2)$；前者较大，因为 $\sqrt\pi<2$。若有球一部分在立方体外，所用体积上界仍然成立。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解答。** 两角距离是 $\sqrt d$，若 $K$ 是落在第一个角点的次数，$K\sim\mathrm{Bin}(n,1/2)$，则 $W_1=\sqrt d\,|K/n-1/2|$。标准化后二项中心极限定理给 $\sqrt n W_1\xrightarrow{d}(\sqrt d/2)|Z|$；其归一均值也由二阶矩有界导出的绝对值一致可积，趋于 $\sqrt d/\sqrt{2\pi}$。高维只把两个点之间的距离扩大了，没有制造更多需要覆盖的样本位置。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**14.1 解。** $r=\exp(-\log3)=1/3$。最优表为 $\dfrac1{2(1+r)}\begin{pmatrix}1&r\\r&1\end{pmatrix}=\begin{pmatrix}3/8&1/8\\1/8&3/8\end{pmatrix}$。跨城质量是 $1/4$，所以原费用为 $\Delta/4=(\varepsilon\log3)/4$。它是将 $K$ 全体乘以 $3/2$ 得到的，可以取所有 $u_i=\varepsilon\log(3/2)$、所有 $v_j=0$。此时 $Q=P_\varepsilon$，(14.4) 右边为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**14.2 解。** 对任何可行表，$\langle C,P\rangle=\sum_i a_i p_i+\sum_j b_j q_j$，是同一个常数。相对熵在 $P=M$ 时为零，且只有这个表取零，所以最优表就是 $M$。若原费用为任意 $C$，添上 $a_i+b_j$ 后也只给所有可行表加同一个常数，最优表保持不变。给定原最优势 $u_i,v_j$，改成 $u_i+a_i,v_j+b_j$，在 (14.3) 的指数中新增的两项刚好与新增费用抵消，生成原来的最优表；加法费用的特例可直接取势 $a_i,b_j$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**14.3 解。** $H(p)=\log4-\tfrac34\log3\approx0.5623$，$H(q)=\log2\approx0.6931$，故原费用偏差不超过 $\varepsilon(\log4-\tfrac34\log3)$。若一侧只有一个有效点，它的质量律是确定的，熵为零。(14.5) 便给零偏差；也可直接看出可行表已经由另一侧边际完全决定，不存在熵使路线分配改变的自由度。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**14.4 解。** 每个 $Q_{ij}$ 中都有 $p_iq_j$、行势、列势和成本因子。做四项交叉比，前面三种乘子都按行列成对消掉，故
+$$
+\frac{Q_{11}Q_{22}}{Q_{12}Q_{21}}
+=\exp\!\left(-\frac{C_{11}+C_{22}-C_{12}-C_{21}}{\varepsilon}\right).
+$$
+本题交叉差为 $1+3-4-2=-2$，比值是 $e^{2/\varepsilon}>1$。在同一 $\varepsilon>0$ 与费用下，不管行缩放和列缩放做多少次，它们都在这个比值中消掉，因而不能靠缩放改成一。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**14.5 解。** 现在 $K=M$，选定的势给 $Q=e^sM$，总质量是 $e^s$。行势按 $p$ 加权后为 $\varepsilon s$，列势项为零，故 $D_\varepsilon=\varepsilon(s+1-e^s)$。可行表 $M$ 的目标为零，差额是 $\varepsilon(e^s-1-s)\ge0$，也等于 $\varepsilon\mathcal D(M\|e^sM)$。若在固定的 $u_i=\varepsilon s$ 上再取 $v_j=-\varepsilon s$，两个势在指数中抵消，$Q=M$、两势的边际加权和为零，于是对偶值也为零。这是从全零势出发同时作相反方向的标定，而先前只有一边抬高，不是这种标定。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1 解。** $K$ 的行和为 $3,2$，故
+$$
+R(K)=\begin{pmatrix}1/3&1/6\\1/4&1/4\end{pmatrix}
+$$
+列和为 $7/12,5/12$。列校准分别乘 $6/7,6/5$，得到
+$$
+S(R(K))=\begin{pmatrix}2/7&1/5\\3/14&3/10\end{pmatrix}.
+$$
+两列已经都为 $1/2$，但两行分别为 $17/35,18/35$，不是指定的 $1/2,1/2$，所以一轮还不够。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2 解。** 记 $H_{ij}=X_{ij}/K_{ij}$。交叉比相同意味着 $H_{ij}H_{i_0j_0}=H_{ij_0}H_{i_0j}$ 对任意基准 $(i_0,j_0)$ 成立。取 $a_i=H_{ij_0}/H_{i_0j_0}$、$b_j=H_{i_0j}$，即可得到 $H_{ij}=a_i b_j$。若另有 $a'_i b'_j=H_{ij}$，则对任一固定列，由正性 $a'_i/a_i=b_j/b'_j$，所以左侧对全体 $i$ 都是同一个正比例 $c$；随后每列比值必为 $1/c$。因子分别只在固定一个标定以后才唯一。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3 解。** 第一列超出目标 $1/12$，第二列不足 $1/12$，故 $\eta=1/12$。只将第一列乘 $6/7$，得到
+$$
+B=\begin{pmatrix}2/7&1/6\\3/14&1/4\end{pmatrix},\qquad
+d=(1/21,1/28),\qquad e=(0,1/12).
+$$
+因此乘积补表只在第二列分别加 $1/21,1/28$，得到 $P^{\rm fix}=\begin{pmatrix}2/7&3/14\\3/14&2/7\end{pmatrix}$。从 $A$ 到修复表的第一列只减少、第二列只增加，移动总量两边皆为 $1/12$，绝对值和恰为 $1/6=2\eta$，所以界在这里取等。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4 解。** 从任意正对角格开始，行校准得到 $\operatorname{diag}(1/2,1/2)$，列校准得到 $\operatorname{diag}(1/3,2/3)$，再校准行就回到前一张。缩放不可能把原本为零的非对角格变为正，所以始终只有对角格可用；任何只用对角格的表必有行边际等于列边际。在本例 $p\ne q$，可行表根本不存在。这不反驳定理 15.2，它需要初始核全正，使所有这些运输边确实可用。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5 解。** 两表总质量自 $k=1$ 起都是一，故由 (15.3) 与 (15.2) 得
+$$
+\sum_{k=1}^{L}\|X_{k+1}-X_k\|_1^2
+\le4\sum_{k=1}^{L}\mathcal D(X_{k+1}\|X_k)
+\le4\mathcal D(P_\varepsilon\|X_1).
+$$
+因此至少有一个 $1\le k\le L$，步差不超过 $2\sqrt{\mathcal D(P_\varepsilon\|X_1)/L}$。$X_k$ 已有一边精确，$X_{k+1}$ 将另一边修至精确；该边的误差不超过两表步差，于是找到一张满足所述预算的表。这个求和论证并不说明最大的一步在哪，也不推出恰好第 $L$ 步有如此上界；最后一步的收敛需用定理 15.2 的证明，或者另作定量收敛分析。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1。** 三条路线都由同一个逆时针九十度旋转 $R$ 给出，故两条路线之差满足 $\langle x-x',y-y'\rangle=\langle x-x',R(x-x')\rangle=0$。取出发点顺序 $0,e_1,e_2,0$，三段在 (16.1) 中的值依次为 $0,1,0$，和为正。三条路线各有正质量，这个循环换配严格提高相关积分，因此原计划不是二次最优。遍历二循环也发现不了这个改进。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2。** $T$ 的推前恰为 $[1,3]$ 的均匀律。取 $\varphi(x)=x^2+x$，梯度为 $T(x)$，故由推论 16.3 最优，再由绝对连续源和定理 16.4 唯一。沿最优计划的平方成本为
+$$
+W_2^2=\int_0^1|x-(2x+1)|^2\,dx=\int_0^1(x+1)^2\,dx=7/3.
+$$
+$\tfrac12|x-y|^2$ 的最优值是 $7/6$，但 $W_2^2$ 的定义不带这一半。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3。** 负半区送到 $-1$，正半区送到 $1$，各得一半质量。二者分别等于 $|x|$ 在对应半区的导数，故最优且唯一。成本由对称性化为 $\int_0^1(1-x)^2\,dx=1/3$。$x=0$ 没有源质量，可在那里选任意可测补值而不改变计划；若坚持补值仍在次梯度图内，可取 $[-1,1]$ 中任一点。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4。** 一切质量从 $0$ 出发且边缘指定，唯一耦合是 $(\delta_{(0,-1)}+\delta_{(0,1)})/2$，所以它必最优，平方成本是一。确定映射只会把 $\delta_0$ 送到一个点，不能得到两点各半。取 $\varphi(x)=|x|$，在零点的次梯度为 $[-1,1]$，包含两个终点。这正是绝对连续性在映射结论里排除的分流。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5。** $A,B$ 都是对称正定矩阵，各自为凸二次函数 $x\mapsto x^{\mathsf T}A x/2$、$x\mapsto x^{\mathsf T}B x/2$ 的梯度。由推论 16.3，两段映射各自最优。直接复合的矩阵是 $M=BA=\begin{pmatrix}4&1\\2&2\end{pmatrix}$。在圆内取边长 $\ell>0$ 的正方形，逆时针环绕。对线性场 $Mx$，四条边的积分相加为 $(M_{21}-M_{12})\ell^2=\ell^2>0$。将每边细分，和 $\sum_i\langle Mx_i,x_{i+1}-x_i\rangle$ 是该线积分的左端 Riemann 和，细分充分后仍为正。每条 $(x_i,Mx_i)$ 都在复合计划的支集上，因为 $x_i$ 是圆内点且线性映射连续。由命题 16.1，该计划不可能最优。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1。** 搬运斜率为标准差之比 $5/2$，故 $T(x)=2+\tfrac52(x+1)$。距离平方为 $(2-(-1))^2+(5-2)^2=18$。中点的均值是 $1/2$，标准差是 $(2+5)/2=7/2$，方差为 $49/4$；这里不能把两个方差直接平均。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2。** $A$ 的特征值为 $1/2,3/2$，且直接矩阵乘法给 $A\Sigma_0A=\Sigma_1$，所以由定理 17.1 它就是最优搬运矩阵。$\operatorname{tr}(\Sigma_0)=5$、$\operatorname{tr}(\Sigma_1)=25/4$、$\operatorname{tr}(A\Sigma_0)=5$，故平方距离 $5+25/4-10=5/4$。中点用 $A_{1/2}=(I+A)/2$，所得协方差是
+$$
+A_{1/2}\Sigma_0A_{1/2}
+=\begin{pmatrix}65/16&5/4\\5/4&5/4\end{pmatrix}.
+$$
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3。** 因 $RR^{\mathsf T}=I$，直接代入给 $L\Sigma_0 L^{\mathsf T}=A\Sigma_0 A=\Sigma_1$，故仍推到同一个高斯律。矩阵乘法给
+$$
+L=\begin{pmatrix}1/4&-2\\1/2&-1\end{pmatrix},\qquad
+\operatorname{tr}(L\Sigma_0)=0.
+$$
+配对 $(X,LX)$ 的平方成本是 $\operatorname{tr}(\Sigma_0+\Sigma_1)-2\operatorname{tr}(L\Sigma_0)=45/4$，大于 $5/4$。旋转圆云没有倒错终点的分布，但显著改变了出发点与终点的相关性。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4。** 设 $Z$ 为标准正态，取 $X=(Z,0)$，分别令 $Y=(0,2Z)$ 与 $Y=(0,-2Z)$。二者都是目标律，两个耦合不同。对任意耦合，$X$ 与 $Y$ 落在互相垂直的坐标轴上，内积恒为零，所以平方成本总是 $\mathbb E|X|^2+\mathbb E|Y|^2=5$，每个耦合都最优。这也符合半正定的迹公式，因为 $\Sigma_0^{1/2}\Sigma_1\Sigma_0^{1/2}=0$。源律在二维 Lebesgue 测度下奇异，且正定平方证书中的逆矩阵不再由构造保证，故不能沿用定理 17.1 的唯一性。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5。** 展开 $A_t=(1-t)I+tA$，并以 $\Sigma_1=A\Sigma_0 A$ 替换，差值为 $t(1-t)(\Sigma_0+A\Sigma_0 A-\Sigma_0 A-A\Sigma_0)$，即题式。对每个 $v$，此差值的二次型是 $t(1-t)((I-A)v)^{\mathsf T}\Sigma_0((I-A)v)\ge0$。由于 $\Sigma_0$ 正定且 $t(1-t)>0$，差值恒零当且仅当 $A=I$，也就是 $\Sigma_0=\Sigma_1$。把两份律作混合时，如果均值不同，混合协方差还包含 $t(1-t)(m_1-m_0)(m_1-m_0)^{\mathsf T}$。混合是随机从两端之一抽样，位移插值是把配好的两端点沿同一条路线移动，不能用一个协方差平均来代替。
+
+</div>

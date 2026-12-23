@@ -64,6 +64,46 @@
       "title": "第十章　逐层细节能量，怎样量出半阶以下的光滑"
     },
     {
+      "id": "best-n-term-approximation-and-weak-sequences",
+      "file": "11_best_n_term_approximation_and_weak_sequences.md",
+      "title": "第十一章　允许只留 N 项时，系数要衰减多快"
+    },
+    {
+      "id": "piecewise-smooth-signals-and-tensor-edges",
+      "file": "12_piecewise_smooth_signals_and_tensor_edges.md",
+      "title": "第十二章　分片光滑能压缩多少，边缘何时成瓶颈"
+    },
+    {
+      "id": "wavelet-lifting-predict-update-and-moments",
+      "file": "13_wavelet_lifting_predict_update_and_moments.md",
+      "title": "第十三章　先预测奇数点，再用差值校正粗尺度"
+    },
+    {
+      "id": "polyphase-laurent-matrices-and-lifting-factorization",
+      "file": "14_polyphase_laurent_matrices_and_lifting_factorization.md",
+      "title": "第十四章　何时能把一个有限滤波器拆成一串提升步"
+    },
+    {
+      "id": "continuous-wavelets-and-calderon-reconstruction",
+      "file": "15_continuous_wavelets_and_calderon_reconstruction.md",
+      "title": "第十五章　当平移和尺度都连续时，小波怎样把信号合回去"
+    },
+    {
+      "id": "continuous-wavelet-sobolev-energy-and-local-cusps",
+      "file": "16_continuous_wavelet_sobolev_energy_and_local_cusps.md",
+      "title": "第十六章　给细尺度加权，能测全局光滑，也能看见一个尖点"
+    },
+    {
+      "id": "wavelet-packet-trees-and-orthogonal-prunings",
+      "file": "17_wavelet_packet_trees_and_orthogonal_prunings.md",
+      "title": "第十七章　粗带与细带都可再分，怎样剪树才仍是一组基"
+    },
+    {
+      "id": "best-basis-dynamic-programs-and-hard-budgets",
+      "file": "18_best_basis_dynamic_programs_and_hard_budgets.md",
+      "title": "第十八章　怎样在一棵小波包树里挑出最省的一组基"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

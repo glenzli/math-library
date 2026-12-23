@@ -59,6 +59,26 @@
       "file": "09_schur_preconditioning_and_coarse_edge_certificates.md"
     },
     {
+      "id": "anisotropic-smoothing-and-invisible-modes",
+      "file": "10_anisotropic_smoothing_and_invisible_modes.md",
+      "title": "第十章　粗网格看不到、逐点平滑又不动的误差"
+    },
+    {
+      "id": "semicoarsening-and-uniform-block-vcycles",
+      "file": "11_semicoarsening_and_uniform_block_vcycles.md",
+      "title": "第十一章　只在一个方向变粗，能否得到统一的 V 循环"
+    },
+    {
+      "id": "additive-subspace-correction-and-stable-decomposition",
+      "file": "12_additive_subspace_correction_and_stable_decomposition.md",
+      "title": "第十二章　许多局部修正同时做，怎样知道它们能合成一个好解"
+    },
+    {
+      "id": "multiplicative-subspace-correction-and-exact-contraction",
+      "file": "13_multiplicative_subspace_correction_and_exact_contraction.md",
+      "title": "第十三章　修正一个空间以后，再去看下一个空间，收缩怎样计算"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

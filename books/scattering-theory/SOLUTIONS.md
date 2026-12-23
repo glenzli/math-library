@@ -391,3 +391,258 @@ $$
 当 $k\to\infty$，右端是 $O(k^{-2})$，故 $1-|t|^2=|r_{\mathrm L}|^2=O(k^{-4})$。只从 $t=1+O(k^{-1})$ 展开模平方只能推出 $1-|t|^2=O(k^{-1})$；若再用首阶纯虚，可以改善到 $O(k^{-2})$，但还不足以直接得到这里的四次衰减。这里的强结论是由小反射和流量守恒一起给出的。
 
 </div>
+
+## 第八章
+
+<div data-mb-solution="ch08-ex01-answer" data-mb-for="ch08-ex01">
+
+**解。** 自由方程给 $f_+(x,k)=e^{ikx}$、$f_-(x,k)=e^{-ikx}$，所以 $W=ik-(-ik)=2ik$，$t(k)=1$。代入预解核，
+$$
+-\frac{e^{-ikx_<}e^{ikx_>}}{2ik}=\frac{i}{2k}e^{ik|x-y|}.
+$$
+系数及符号都与第七章一致。核的右导数减左导数等于 $-1$，正是 $-d^2/dx^2$ 所需的单位源。
+
+</div>
+
+<div data-mb-solution="ch08-ex02-answer" data-mb-for="ch08-ex02">
+
+**解。** 对任意 $u\in H^2$，$\langle Hu,u\rangle=\|u'\|_2^2+\int V|u|^2\ge0$。若有负本征值 $E$ 与非零本征向量，左边又等于 $E\|u\|_2^2<0$，矛盾。由命题 8.1，上半平面没有 Wronskian 零点。这只说明没有两端衰减的负能量束缚态；在正能量处仍然可以发生反射，例如正矩形势垒。流量守恒给的是透射与反射的合计，不是其中一项必须为零。
+
+</div>
+
+<div data-mb-solution="ch08-ex03-answer" data-mb-for="ch08-ex03">
+
+**解。** 令负能量为 $-\kappa^2$，则 $0<\kappa<\sqrt{V_0}$：严格下界 $E>-V_0$ 由 $\langle(H+V_0)u,u\rangle\ge\|u'\|_2^2>0$ 对非零本征函数成立。势为偶且一维束缚特征空间简单，反射变换在该空间的特征值只能是 $+1$ 或 $-1$，故可分偶、奇两种。令 $q=\sqrt{V_0-\kappa^2}$，势阱内分别为 $\cos(qx)$ 和 $\sin(qx)$ 的常数倍。右外侧的衰减指数在 $R$ 处满足 $u'(R)=-\kappa u(R)$，匹配给
+$$
+q\tan(qR)=\kappa\quad\text{（偶）},\qquad
+-q\cot(qR)=\kappa\quad\text{（奇）}.
+$$
+这里 $0<qR<\pi/2$，所用的除法没有零分母，奇式左边为负，没有解。偶式左边随 $\kappa$ 严格递减（$q$ 下降，而 $q\tan(qR)$ 对正 $q$ 严格上升），起初为正，末端趋于零；右边严格从零上升。两者恰交一次，接上右侧衰减指数并作偶延拓便得唯一束缚态。
+
+</div>
+
+<div data-mb-solution="ch08-ex04-answer" data-mb-for="ch08-ex04">
+
+**解。** 平移后的规定外行值要求
+$$
+f_+^a(x,k)=e^{ika}f_+(x-a,k),\qquad
+f_-^a(x,k)=e^{-ika}f_-(x-a,k).
+$$
+例如在右外侧，第一式还原 $e^{ikx}$，第二式在左外侧还原 $e^{-ikx}$。Wronskian 是两因子的双线性式，两个常数相消，且原 Wronskian 与位置无关，所以 $W_a(k)=W(k)$。代核得到 $\mathcal R_a(x,y;k)=\mathcal R(x-a,y-a;k)$。束缚态零点及透射分母因此不变，这也符合平移是 $L^2$ 上幺正变换的事实。
+
+</div>
+
+<div data-mb-solution="ch08-ex05-answer" data-mb-for="ch08-ex05">
+
+**解。** 对 $z$ 在预解集，有 $(H-z)\psi=(E_0-z)\psi$，故 $R_H(z)\psi=(E_0-z)^{-1}\psi$。既然 $\|\psi\|_2=1$，就有 $\|R_H(z)\|\ge1/|E_0-z|$。以 $z-E_0$ 乘束缚态方向的预解值，得到 $-\psi$，所以对该归一化本征方向的留数是负的单位投影。这是 $H-z$ 的符号约定，而不是谱质量本身为负。
+
+</div>
+
+## 第九章
+
+<div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
+
+**解。** Fourier 空间中 $H_0$ 是乘 $\xi^2$，故对 Borel 集 $B$，谱投影乘 $\mathbf1_{\{\xi^2\in B\}}$，而 $\mu_f(B)=\int_{\{\xi^2\in B\}}|\widehat f(\xi)|^2\,d\xi$。将 $\xi\ge0$ 与 $\xi\le0$ 分别代入 $\lambda=\xi^2$，得到
+$$
+\mu_f(B)=\int_{B\cap(0,\infty)}
+\frac{|\widehat f(\sqrt\lambda)|^2+|\widehat f(-\sqrt\lambda)|^2}{2\sqrt\lambda}\,d\lambda .
+$$
+单点 $\xi=0$ Lebesgue 测度零，没有额外原子。两个分支各贡献 Jacobian $1/(2\sqrt\lambda)$，正好和出射核公式一致。
+
+</div>
+
+<div data-mb-solution="ch09-ex02-answer" data-mb-for="ch09-ex02">
+
+**解。** 取 $\chi\in C_c^\infty((-1,1))$ 且 $\|\chi\|_2=1$，令 $a_n=R+2n$、
+$$
+g_n(x)=n^{-1/2}\chi((x-a_n)/n)e^{ikx}.
+$$
+支持在 $x>R$，故 $Vg_n=0$，变量替换给 $\|g_n\|_2=1$。直接求导，未被 $-k^2$ 抵消的两项的 $L^2$ 范数至多为 $n^{-2}\|\chi''\|_2+2k n^{-1}\|\chi'\|_2$，趋于零。若 $k^2$ 在预解集，作用于这份残差的有界逆 $R_H(k^2)$ 会迫使 $\|g_n\|_2\to0$，矛盾。因此所有 $k^2\ge0$ 都在谱中；处在谱中不等于存在平方可积本征向量。
+
+</div>
+
+<div data-mb-solution="ch09-ex03-answer" data-mb-for="ch09-ex03">
+
+**解。** 把 $f=-g''+(V-k_0^2)g$ 代入 $\int f_\pm f$，将 $-g''$ 两次分部积分搬到 Jost 解上；$g$ 紧支撑所以没有端点项，Jost 解的一阶导数局部绝对连续使积分合法。得到
+$$
+\int [-\partial_y^2f_\pm(y,k_0)+(V(y)-k_0^2)f_\pm(y,k_0)]g(y)\,dy=0.
+$$
+因此针对这一个输入，两份读数都为零，密度的连续代表在 $\lambda_0$ 也为零。谱密度是输入相关的；甚至改变一个能量点上的密度值也不改变谱测度。因此不能推断全算子在该能量无谱，习题 9.2 已给出相反的结果。
+
+</div>
+
+<div data-mb-solution="ch09-ex04-answer" data-mb-for="ch09-ex04">
+
+**解。** $E_H(B)\psi=\mathbf1_{\{E_0\in B\}}\psi$，且 $\langle E_H(B)g,\psi\rangle=0$（投影自伴并保持 $\psi$ 的张成空间）。因此交叉项都为零，得到 $\mu_f=|c|^2\delta_{E_0}+\mu_g$。在束缚态方向，预解贡献记成 $|c|^2/(E_0-z)$，它作为 $z$ 的函数留数为 $-|c|^2$。但取 $z=\lambda+i\eta$ 的虚部除以 $\pi$ 得的是正的 $|c|^2 P_\eta(\lambda-E_0)$，测度极限是正原子。这正是负留数与正谱质量可以同时成立的原因。
+
+</div>
+
+<div data-mb-solution="ch09-ex05-answer" data-mb-for="ch09-ex05">
+
+**解。** $f_+(-x,k)$ 因势偶而满足同一个齐次方程；在 $x\le-R$ 它是 $e^{-ikx}$，与 $f_-$ 的初值条件一致，由唯一性得等式。令输入为 $f$，则 $F_-(k;f)=\int f_+(s,k)f(-s)\,ds$。若 $f$ 偶，这等于 $F_+$；若 $f$ 奇，这等于 $-F_+$。两种情形的密度均化为 $2k|F_+(k;f)|^2/(\pi|W(k)|^2)$。符号只区别左右通道的相位关系，平方和会消去这个符号。
+
+</div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 用 $T=\tanh(ax)$ 代换，$\int_{\mathbb R}\operatorname{sech}^2(ax)\,dx=2/a$，故取 $\phi(x)=\sqrt{a/2}\operatorname{sech}(ax)$。又
+$$
+\int_{\mathbb R}\operatorname{sech}^4(ax)\,dx
+=\frac1a\int_{-1}^1(1-T^2)\,dT=\frac4{3a}.
+$$
+所以势能期望为 $-2a^2(a/2)4/(3a)=-4a^2/3$。动能期望由分部积分等于 $\|\phi'\|_2^2$；导数平方含 $\operatorname{sech}^2(ax)\tanh^2(ax)$，其全线积分是 $a^{-1}\int_{-1}^1T^2\,dT=2/(3a)$。再乘导数系数平方 $a^3/2$，得动能 $a^2/3$。两者相加是 $-a^2$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 将朝右的解除以右端系数，将朝左的解除以左端系数，得到
+$$
+f_+(x,k)=\frac{a\tanh(ax)-ik}{a-ik}e^{ikx},\qquad
+f_-(x,k)=\frac{a\tanh(ax)+ik}{-a+ik}e^{-ikx}.
+$$
+对实 $k>0$ 在右端代入指数的渐近式，按 $W(f_-,f_+)=f_- f_+'-f_-' f_+$ 算得 $W(k)=2ik(k-ia)/(k+ia)$；两边关于 $k$ 都是有理与整函数表达式的组合，故同一个恒等式继续适用于这些分母不为零的复 $k$。对它求导，$W'(ia)=2i(ia)/(2ia)=i$。另一方面，在 $k=ia$ 时，借助 $1\pm\tanh(ax)=e^{\pm ax}\operatorname{sech}(ax)$，两个 $f_\pm$ 都化为 $\operatorname{sech}(ax)/2$，所以
+$2ia\int f_-(x,ia)f_+(x,ia)\,dx=2ia\,(1/4)(2/a)=i$。这直接检查了极点附近的两个归一化计算。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** $A^\dagger x=-1+ax\tanh(ax)$，因 $H_0x=0$ 它满足 $H_1(A^\dagger x)=0$。它在零点的值为 $-1$，而 $A^\dagger1=a\tanh(ax)$ 在零点为零、导数为 $a^2\ne0$，故两者独立。第一个有界，第二个在两端按 $a|x|-1+o(1)$ 增长；任何含第二个解非零系数的线性组合都无界。因此有界零能量解恰是 $a\tanh(ax)$ 的倍数。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 平移后的解可取 $e^{ikx_0}\psi_k(x-x_0)$，额外的常因子保证左端 $e^{ikx}$ 的系数仍为一。右端渐近式立刻变回 $t(k)e^{ikx}$，故透射不变、反射仍为零。若原解在左端是 $e^{ikx}+r(k)e^{-ikx}+o(1)$，同一操作给 $e^{ikx}+e^{2ikx_0}r(k)e^{-ikx}+o(1)$。位移只给反射振幅乘一个模为一的因子。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 由于 $k>0$，$k+ia$ 的主幅角是 $\arctan(a/k)$，$k-ia$ 的则为其相反数。因此连续相位可取 $2\arctan(a/k)$，导数为 $-2a/(k^2+a^2)$。在高波数端相位趋零，在 $k\downarrow0$ 时趋于 $\pi$。它记录的是透射复振幅的转角；因分子、分母模相同，转角不改变模平方。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** $p_1=aT-ik$。递推给
+$$
+p_2(T,k)=(2aT-ik)(aT-ik)-a^2(1-T^2)
+        =3a^2T^2-3iakT-k^2-a^2 .
+$$
+在 $T=\pm1$ 时，第一个表达式中的导数项为零，所以 $p_2(\pm1,k)=(\pm2a-ik)(\pm a-ik)$。相除得 $t_2=(k+ia)(k+2ia)/((k-ia)(k-2ia))$。将 $k$ 置零，$p_2(1,0)=2a^2$，故右端归一化后是 $(3\tanh^2(ax)-1)/2$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 能量 $-4a^2$ 的基态为 $\sqrt{3a/4}\operatorname{sech}^2(ax)$，归一化用 $\int\operatorname{sech}^4(ax)\,dx=4/(3a)$。能量 $-a^2$ 的一阶提升为
+$$
+A_2^\dagger\operatorname{sech}(ax)=3a\tanh(ax)\operatorname{sech}(ax).
+$$
+由于 $\int\tanh^2(ax)\operatorname{sech}^2(ax)\,dx=2/(3a)$，归一化函数可取 $\sqrt{3a/2}\tanh(ax)\operatorname{sech}(ax)$。前者为偶，后者为奇，积在全线积分为零；也可从自伴算子的不同特征值推出正交。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 令 $\phi_j=\operatorname{sech}^j(ax)$，递推 $\phi_h=A_h^\dagger\phi_{h-1}$（$h=j+1,\ldots,m$）。能量在每次升阶中保持 $E=-j^2a^2$。由 $A_hA_h^\dagger=H_{h-1}+h^2a^2$，每一步的范数满足
+$$
+\|\phi_h\|_2^2
+=\langle(H_{h-1}+h^2a^2)\phi_{h-1},\phi_{h-1}\rangle
+=a^2(h^2-j^2)\|\phi_{h-1}\|_2^2.
+$$
+相乘就是所求。所有因子为正，说明升阶没有把这个态消掉；若 $m=j$，没有作用任何算子，空乘积是一。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 取连续实值相位 $\Theta_m(k)=2\sum_{j=1}^m\arctan(ja/k)$，无穷远趋零，$k\downarrow0$ 时它趋于 $m\pi$。这里是未折回到主值区间的连续相位。对固定 $m,a$，用 $\arctan u=u+O(u^3)$ 得
+$$
+\Theta_m(k)=\frac{am(m+1)}{k}+O(k^{-3}).
+$$
+而 $\int_{\mathbb R}[-m(m+1)a^2\operatorname{sech}^2(ax)]\,dx=-2am(m+1)$，所以首项等于 $-(2k)^{-1}\int_{\mathbb R}V_m(x)\,dx$。这条首项关系在此由精确乘积直接核对。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 写 $P(T)=p_m(T,0)/(a^m m!)$。两次链式法则给
+$$
+\frac{d^2}{dx^2}P(T)=a^2(1-T^2)\bigl((1-T^2)P''(T)-2T P'(T)\bigr).
+$$
+在零能量方程里消去非零因子 $a^2(1-T^2)$（有限 $x$ 时 $|T|<1$），得到
+$(1-T^2)P''-2T P'+m(m+1)P=0$。设非零多项式解的次数为 $d$，比较最高次系数给 $m(m+1)=d(d+1)$，故 $d=m$。若有两个非零多项式解，用一个标量倍数将最高次项相减，得到零或次数小于 $m$ 的解，后者不可能。所以多项式解空间只有一维（本章已经构造了一个非零解），再用 $P(1)=1$ 固定其比例。这正是 Legendre 多项式 $P_m$ 的归一化微分方程刻画。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** $f(x,k)=e^{ikx}$，故 $F(k)=1$、$G(k)=ik$。于是 $s_{\rm D}=-1$，连续归零的 $\delta_{\rm D}=0$；在零能，Jost 解是常数 $1$。它虽有界，却不满足原点 Dirichlet 条件。该常数反而满足下一章的 Neumann 阈值条件，所以不能只看零能解有界就把它算给任意一个通道。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 写 $q=\sqrt{V_0}$。零能 Jost 解在内部为 $\cosh(q(x-R_0))$，故 $F(0)=\cosh(qR_0)>0$。若有能量 $E<0$ 的 Dirichlet 束缚态，积分分部给 $E\|f\|_2^2=\int(|f'|^2+V|f|^2)\ge0$，矛盾。故没有负态或阈值态，定理 12.3 给 $\delta_{\rm D}(0+)=0$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 设 $q_0=\sqrt{V_0}$。零能内解为 $\cos(q_0(x-R_0))$，故 $F(0)=\cos(q_0R_0)=0$，$G(0)=q_0\sin(q_0R_0)=q_0$，由（12.1）得 $F'(0)=-i/q_0$。对负能 $-\kappa^2$，任何束缚态都有 $\kappa^2<V_0$：若 $\kappa^2\ge V_0$，能量式连同 $\int|f'|^2>0$ 矛盾。写 $q=\sqrt{V_0-\kappa^2}$，在势区 $u(x)$ 为 $\sin(qx)$ 的非零倍数，外侧是衰减指数。匹配给 $q\cot(qR_0)=-\kappa$，但 $0<qR_0<\pi/2$，左端为正，故无解。因此 $N_{\rm D}=0$、$\chi_{\rm D}=1$，相位趋于 $\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 匹配方程仍是 $-q\cot(qR_0)=\sqrt{V_0-q^2}$，只有 $qR_0\in(\pi/2,R_0\sqrt{V_0})$ 可能。左端在此从零严格增加（导数为 $-\cot(qR_0)+qR_0\csc^2(qR_0)>0$），右端从正值严格减到零。因此恰一交点。又 $F(0)=\cos(R_0\sqrt{V_0})\ne0$，无阈值修正，所以 $\delta_{\rm D}(0+)=\pi$。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 对正实 $k$，高频归零的辐角为 $-\arctan(a/k)-\arctan(b/k)$，故相位极限为 $\pi$。而引理中 $N=1$（零点 $ia$），上半平面不含极点 $-ib$，原点阶 $m=0$，实轴满足共轭对称，故同样得到 $\delta(0+)=\pi$。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 自由解 $f=e^{ikx}$，$G=ik$、$J_{\rm N}=1$，所以 $s_{\rm N}=1$、$\delta_{\rm N}=0$。归一化函数的原点阶数为零，因为 $G$ 的零与分母抵消；自由常数 $1$ 是 Neumann 阈值态而非负束缚态。$N_{\rm N}=0,\chi_{\rm N}=1$ 代入定理正好给零。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 写 $q=\sqrt{V_0}$，零能内解是 $\cosh(q(x-R_0))$，故 $F(0)=\cosh(qR_0)>0$、$G(0)=-q\sinh(qR_0)<0$。两通道都没有阈值态，且 $V\ge0$ 的能量形式排除负态。于是 $\delta_{\rm e}(0+)=-\pi/2$、$\delta_{\rm o}(0+)=0$；故 $r(0+)=-1,t(0+)=0$。偶相位的负半项来自归一化极点，不意味着负的束缚态个数。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 负能 $-\kappa^2$ 的内部波数 $q=\sqrt{V_0-\kappa^2}$（如第十二章，必有 $0<\kappa<\sqrt{V_0}$）。Neumann 内解为 $\cos(qx)$ 的倍数，匹配给 $q\tan(qR_0)=\kappa$。当 $q$ 从零增到 $\sqrt{V_0}$ 时，$qR_0$ 从零趋向 $\pi/2$，左端严格从零增至无穷，右端严格减至零，恰一交点。零能时 $G(0)=\sqrt{V_0}\ne0$。第十二章给奇通道无负态、但有阈值态，故 $\delta_{\rm e}(0+)=\pi-\pi/2=\pi/2$、$\delta_{\rm o}(0+)=\pi/2$。两指数都为 $-1$，从而 $t(0+)=-1$。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 令 $q_0=\sqrt{V_0}$，零能内解为 $\cos(q_0(x-R_0))$，使 $F(0)=\cos\pi=-1$、$G(0)=q_0\sin\pi=0$，故有偶阈值态、无奇阈值态。负能时 $0<qR_0<\pi$；偶方程 $q\tan(qR_0)=\kappa$ 只能在 $(0,\pi/2)$ 解，左端从零严格升至无穷、右端下降，故一根。奇方程 $-q\cot(qR_0)=\kappa$ 只能在 $(\pi/2,\pi)$ 解，左端从零严格升至无穷、右端下降，故亦一根。阈值不计入其中，遂有 $\delta_{\rm e}(0+)=\pi$、$\delta_{\rm o}(0+)=\pi$，总和为 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 奇相位是半整数倍 $\pi$，故 $\chi_{\rm D}=1$，$\pi N_{\rm D}+\pi/2=3\pi/2$ 给 $N_{\rm D}=1$。于是无偶阈值态，$\pi N_{\rm N}-\pi/2=3\pi/2$ 给 $N_{\rm N}=2$。两指数都为 $-1$，$t(0+)=-1$。只知道透射率为 $1$ 既看不出 $t$ 的正负，也看不出相位走了多少整圈；带归一化的连续相位才保留这部分信息。
+
+</div>

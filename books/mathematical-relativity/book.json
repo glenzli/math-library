@@ -59,6 +59,46 @@
       "title": "第九章　两件东西合在一起，静质量还是直接相加吗"
     },
     {
+      "id": "noncollinear-boosts-and-spatial-rotation",
+      "title": "第十章　两次不共线的换系为什么会留下旋转",
+      "file": "10_noncollinear_boosts_and_spatial_rotation.md"
+    },
+    {
+      "id": "rotating-clocks-and-synchronization-gap",
+      "title": "第十一章　绕一圈无法同步：旋转圆周上的双向光信号",
+      "file": "11_rotating_clocks_and_synchronization_gap.md"
+    },
+    {
+      "id": "static-clocks-redshift-and-rindler-metric",
+      "file": "12_static_clocks_redshift_and_rindler_metric.md",
+      "title": "第十二章　坐标不动的两只钟，为什么走得不一样快"
+    },
+    {
+      "id": "schwarzschild-radial-light-and-regular-horizon-coordinates",
+      "file": "13_schwarzschild_radial_light_and_regular_horizon_coordinates.md",
+      "title": "第十三章　外部坐标时间发散，为什么地平线处仍可通过"
+    },
+    {
+      "id": "schwarzschild-geodesic-potential-and-photon-sphere",
+      "file": "14_schwarzschild_geodesic_potential_and_photon_sphere.md",
+      "title": "第十四章　非径向 Schwarzschild 测地线与光子圆轨"
+    },
+    {
+      "id": "schwarzschild-timelike-circles-isco-and-apsidal-shift",
+      "file": "15_schwarzschild_timelike_circles_isco_and_apsidal_shift.md",
+      "title": "第十五章　类时圆轨、稳定内缘与近圆轨道进动"
+    },
+    {
+      "id": "schwarzschild-weak-light-deflection-and-impact-parameter",
+      "file": "16_schwarzschild_weak_light_deflection_and_impact_parameter.md",
+      "title": "第十六章　让光掠过天体，偏折角该用哪一个距离来写"
+    },
+    {
+      "id": "near-photon-sphere-logarithmic-deflection",
+      "file": "17_near_photon_sphere_logarithmic_deflection.md",
+      "title": "第十七章　光线擦得再近一点，为什么会多绕好几圈"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

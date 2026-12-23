@@ -59,6 +59,36 @@
       "title": "第九章　对称模态的分块与选择规则"
     },
     {
+      "id": "patterson-maps-and-isolated-reference",
+      "title": "第十章　差矢图上都是距离，怎样从一个参照点找回位置",
+      "file": "10_patterson_maps_and_isolated_reference.md"
+    },
+    {
+      "id": "friedel-asymmetry-and-inversion-domains",
+      "title": "第十一章　反过来的晶格图案，为什么有时强度也能区分",
+      "file": "11_friedel_asymmetry_and_inversion_domains.md"
+    },
+    {
+      "id": "same-translation-wyckoff-orbit-splitting",
+      "file": "12_same_translation_wyckoff_orbit_splitting.md",
+      "title": "第十二章　平移不变时的位点轨道分裂"
+    },
+    {
+      "id": "supercell-site-splitting-under-translation-loss",
+      "file": "13_supercell_site_splitting_under_translation_loss.md",
+      "title": "第十三章　平移周期也变大时的共同胞与位点计数"
+    },
+    {
+      "id": "bloch-little-groups-and-affine-translation-phases",
+      "file": "14_bloch_little_groups_and_affine_translation_phases.md",
+      "title": "第十四章　平移在 Bloch 模态里没有消失，而是成了一项相位"
+    },
+    {
+      "id": "projective-commutation-and-glide-band-pairing",
+      "file": "15_projective_commutation_and_glide_band_pairing.md",
+      "title": "第十五章　两次对称操作只差一个负号，谱为什么不得不成对"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -858,3 +858,313 @@ $$
 **13.5** $K=0$ 时，即使指定外部朝向也没有跨边界的权重，每个格独立，$Z_\Lambda(h)=(2\cosh h)^{|\Lambda|}$，故 $p_\Lambda(h)=\log(2\cosh h)$、单点磁化 $\tanh h$。在 $h=0$ 零磁化，极限压力的导数也是零；这给出平滑零场的具体模型。另一例 $r_n'(0)=0$，但点态极限为 $|h|$，零点左右导数是 $-1,+1$。有限函数可微、其导数在指定点收敛，并不能保证极限函数在该点可微；更不能把零点求导与取极限自动交换。
 
 </div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** 全正、全负各只有一项，磁化分别为 $1,-1$，未归一权重均为 $e^\beta/4$；磁化零有两项，总权重 $1/2$。故 $\Pr(M_2=\pm1)=e^\beta/[2(1+e^\beta)]$（两端各自），$\Pr(M_2=0)=1/(1+e^\beta)$。均值为零，方差为 $e^\beta/(1+e^\beta)$；这是光滑函数，在 $\beta=1$ 不跳跃。这里的临界尺度说的是系统大小趋于无穷时的行为。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** $\beta=0$ 时各自旋的权重分开，$Z_n(0,h)=[(e^h+e^{-h})/2]^n=(\cosh h)^n$。函数 $\Phi_{0,h}$ 在内部的导数是 $h-\operatorname{arctanh}m$，严格递减，从正无穷变为负无穷；所以唯一最大点为 $m=\tanh h$。压力是 $\log\cosh h$，场导数也是 $\tanh h$，与磁化的大样本集中点吻合。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** 由 $\operatorname{arctanh}(m_\beta)/m_\beta=\beta$ 及该比值严格递增，$\beta\downarrow1$ 迫使 $m_\beta\to0$。展开得到 $\beta=1+m_\beta^2/3+O(m_\beta^4)$；所以 $(\beta-1)/m_\beta^2\to1/3$，即 $m_\beta^2\sim3(\beta-1)$。正根发出是平方根量级，并非 $\beta-1$ 的线性量级。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** 由命题 14.2，极限律在 $\pm m_\beta$ 各有一半质量。两个测试函数 $m^2,|m|$ 在 $[-1,1]$ 上有界连续，期望极限分别是 $m_\beta^2$ 和 $m_\beta$。有符号的 $m$ 在两分支上互相抵消，所以均值零只说明没有偏向某一支，不表示每份样本的磁化都接近零。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** 写 $F_\varepsilon=\{m\in[-1,1]:\min(|m-m_\beta|,|m+m_\beta|)\ge\varepsilon\}$。它是紧集且避开全部最大点，故 $c=P(\beta,0)-\max_{m\in F_\varepsilon}\Phi_{\beta,0}(m)>0$。定理 14.1 给 $\liminf_n[-n^{-1}\log\Pr(M_n\in F_\varepsilon)]\ge c$。因此例如 $c/2$ 是一个在所有足够大 $n$ 上可用的正衰减指数；这一步不需要两支附近具体的局部波动公式。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解答。** 用偶对称及换元 $y=x^4/12$，$\int_{\mathbb R}e^{-x^4/12}dx=12^{1/4}\Gamma(1/4)/2$，故密度的乘法常数是 $2/[12^{1/4}\Gamma(1/4)]$。第二矩的未归一积分为 $12^{3/4}\Gamma(3/4)/2$，除去归一积分即得 $\sqrt{12}\Gamma(3/4)/\Gamma(1/4)$。由于密度偶对称，这也是方差。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解答。** 取 $m=xn^{-1/4}$，外场送进指数的是 $n h_n m=b\,x n^{-1/4}$，在每个固定 $x$ 处趋零。四次项和温度的二次项却保持为 $-x^4/12+\lambda x^2/2$。同一尾部论证可用 $|b||x|$ 作外场的上界，所以极限与 $b=0$ 相同，仍是对称律。$b>0$ 并不自动使临界放大的分布在极限中偏正；比较场强时必须把它放进整个指数的相应尺度。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解答。** 指数导数为 $\lambda x-x^3/3=x(\lambda-x^2/3)$。当 $\lambda\le0$，指数在正半轴严格递减，偶对称给唯一众数 $0$；当 $\lambda>0$，在正半轴先升后降，于 $x=\sqrt{3\lambda}$ 取极大，另一支为 $-\sqrt{3\lambda}$，零点反而是局部极小。密度在每个有限 $x$ 仍严格为正且连续，两峰不意味着只在两个点有概率质量。上一章低温固定参数下的未放大磁化极限才是两点混合。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解答。** 每个配分函数项对 $h$ 求导添因子 $n M_n$，故 $\partial_h\log Z_n=n\mathbb E M_n$。再求导，分子中新添 $nM_n$，分母导数减去均值的乘积，得 $\partial_h\mathbb E M_n=n(\mathbb E M_n^2-(\mathbb E M_n)^2)$。因此两个场导数分别为所述量。在零场，高温二阶量趋于 $(1-\beta)^{-1}$；恰临界时以 $\sqrt n$ 为量级，除以它趋于 $\sqrt{12}\Gamma(3/4)/\Gamma(1/4)$；低温二阶量除以 $n$ 趋于 $m_\beta^2$。低温量的是对称有限体积的总响应，而非相内响应。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解答。** 此时 $\sqrt n M_n=(\sum_i\sigma_i)/\sqrt n$，各自旋独立且对称，展开四次方只留下四次同一自旋或两个自旋各出现两次。第一类有 $n$ 项，第二类有 $6\binom n2$ 项，每项均值为一。因此四阶矩为 $(n+6\binom n2)/n^2=3-2/n$，趋于 $3$，是标准正态的四阶矩，和 $\beta=0$ 的高温极限吻合。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解答 16.1。** $T$ 的两个特征值为 $5,1$，故 $Z_N=5^N+1$，压力 $\log5$。直接除行和会得转移两行 $(2/3,1/3)$ 与 $(3/7,4/7)$，平稳第一坐标为 $(3/7)/(1/3+3/7)=9/16$，与正确的 $1/4$ 不同。除行和让每条路径乘上依赖中间状态访问次数的因子，这正是差别所在。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解答 16.2。** 记 $A=(P^m)_{a i_0}$、$B=(P^n)_{i_\ell b}$、$C=(P^{m+\ell+n})_{ab}$。路径中间连乘不超过 $1$，所以误差不超过 $|AB/C-\pi_{i_0}|$。分子差可写为 $(A-\pi_{i_0})B+\pi_{i_0}(B-\pi_b)-\pi_{i_0}(C-\pi_b)$，其模至多 $\theta^m+\theta^n+\theta^{m+\ell+n}$。分母 $C\ge\pi_b/2$，所以误差不超过 $2(\theta^m+\theta^n+\theta^{m+\ell+n})/\min_i\pi_i$，对两端一致。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解答 16.3。** 沿边连乘的 $u_{i_{j+1}}/u_{i_j}$ 在闭环上望远镜成为 $1$，每个构型权都不变，配分函数和环律相同。若 $Tr=\lambda r$，则 $\widetilde T$ 的正右向量为 $\widetilde r_i=r_i/u_i$，代回归一公式后所有 $u$ 项消去，得原来的 $P$。固定区间的左、右端点分别为 $a,b$ 时，沿路权乘共同的 $u_b/u_a$，条件律在归一后也不变。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解答 16.4。** 取 $r=a$，有 $Tr=(\sum_i b_i a_i)r$，所以 $\lambda=\sum_i a_i b_i$（归一化 $r$ 不改变 $P$）。$P_{ij}=a_j b_j/\lambda$ 不依赖 $i$，故 $\pi_j=a_jb_j/\lambda$。在环的未归一化乘积中，每个位置 $i$ 出现一份 $a_i$ 与一份 $b_i$，所以单独乘上各位置的 $a_i b_i$。归一后是独立的同分布序列。也可由于 $P$ 各行同为 $\pi$，直接使用窗口公式。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解答 16.5。** $T^2=I$，因此偶数 $N$ 时 $Z_N=2$，奇数 $N$ 时 $Z_N=0$，后一情况下环律不存在。即使只看偶环，固定一个状态也会强迫全链逐格交替；远处的端点根据位置奇偶仍可决定窗口状态。严格正时的混合余量 $\varepsilon$ 在此为零，不能支持本章的收缩逻辑。双侧至少有两个条件一致的确定交替链，单纯有平稳分布并不等于边界影响已消失。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解答 17.1。** 记循环边集为 $E_{\mathrm{cyc}}$。每个正质量行的后继确定，所以 $\mathcal H(q)=0$，而 $I(q)=-(1/m)\sum_{(i,j)\in E_{\mathrm{cyc}}}\log P_{ij}$。$N$ 为 $m$ 的倍数时，从循环涉及的任一字母作首标号，得 $m$ 条带位置序列。它们各有权 $\bigl(\prod_{(i,j)\in E_{\mathrm{cyc}}}T_{ij}\bigr)^{N/m}$，除以 $Z_N$ 后的指数率为 $(1/m)\sum_{(i,j)\in E_{\mathrm{cyc}}}\log T_{ij}-\log\lambda$；归一式中 $\log r$ 沿闭循环消掉，确为 $-I(q)$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解答 17.2。** 两边缘都为 $(1/2,1/2)$，条件转移两行为 $(3/4,1/4)$ 和 $(1/4,3/4)$，所以
+$$
+\mathcal H(q)=-\tfrac34\log(3/4)-\tfrac14\log(1/4),\qquad I(q)=\log2-\mathcal H(q)>0.
+$$
+严格性来自条件转移并非均匀。独立配对各项 $1/4$，条件熵为 $\log2$、速率为零。两者虽然具有完全相同的单字母频率，却有不同的同字母连跳比例。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解答 17.3。** 四条序列为 $0011,0110,1100,1001$，也就是 $0011$ 的四个循环移位。确实，要求一条 $00$ 和一条 $11$，在四位环上使两个零相邻、两个一也相邻，于是只有这四种位置安排；两条跨字母边因此各出现一次。列表计数上界为 $2\cdot2!\cdot2!=8$。例如，可令起点 $0$、两份表都先 $0$ 后 $1$：走 $0\to0\to1\to0$ 时，$0$ 的表已经用尽而尚有 $1$ 的自回边未使用，因此无法完成。列表注入存在，但不是满射。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解答 17.4。** 唯一非零行的条件后继确定，故 $I(q)=-\log P_{ii}$。全为 $i$ 的环只有一个，其概率 $T_{ii}^N/Z_N$；由 $T_{ii}=\lambda P_{ii}$ 和压力式，它的对数除以 $N$ 趋于 $\log P_{ii}=-I(q)$。这里虽是配对空间的边界，也有显式构型见证这个指数。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解答 17.5。** 只在根为 $0$ 的行计算，条件后继确定为 $1$，形式的有限值为 $-\log P_{01}$。但矩阵的 $0$ 行和为 $1$，$0$ 列和为零，所以不平衡；任何环的实测表都满足 $q(0,1)=q(1,0)$。因此开集 $\{q:q(0,1)-q(1,0)>1/2\}$ 包含所给矩阵、却不交任何实测表，其概率始终零，正确速率应为无穷。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解 18.1。** 零个或四个负自旋时无畴壁；一个或三个负自旋时各有四种放置，每种两条畴壁。两个负自旋相邻有四种放置、两条畴壁，相对有两种放置、四条畴壁。因此
+$$
+P_4(z)=1+4a^2z+(4a^2+2a^4)z^2+4a^2z^3+z^4 .
+$$
+因 $z=0$ 不是根，除以 $z^2$，利用 $z^2+z^{-2}=u^2-2$，得到 $u^2+4a^2u+4a^2+2a^4-2=0$，故 $u=-2a^2\pm\sqrt2(1-a^2)$。这两个值在 $(-2,2)$，因为是 $-2$ 与 $\pm\sqrt2$ 按权 $a^2,1-a^2$ 作的严格凸组合。每个实值 $u$ 产生 $z^2-uz+1=0$ 的两个共轭根；根积一，因而都在单位圆上。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解 18.2。** 在 $0<t<\pi$，$e^{-2it}=-1$ 等价于 $t=\pi/2$。由（18.4），这要求 $\cos\theta_{j,N}=0$，等价于 $2j-1=N$，即 $N$ 为奇数；此时根由定理 18.2 为单根。独立地由 $P_N(z)=z^NP_N(1/z)$ 在 $z=-1$ 代入，得 $P_N(-1)=(-1)^NP_N(-1)$，奇数时必为零。这条对称性不能单独排除偶数时的根，偶数时无根来自精确角度式。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解 18.3。** 若 $a\to1$，畴壁权重趋于一，每个顶点可独立选择负自旋或不选，故 $P_N\to(1+z)^N$。同一极限中 $\kappa\to0$，所有 $t_{j,N}\to\pi/2$，根合到 $-1$。若 $a\to0$，有至少一条畴壁的构型权重趋零；环上无畴壁恰是全正或全负，所以 $P_N\to1+z^N$。此时 $\kappa\to1$，$t_{j,N}\to\theta_{j,N}$，而 $e^{-2iN\theta_{j,N}}=e^{-i(2j-1)\pi}=-1$；所得角度恰对应 $1+z^N$ 的全部 $N$ 个根。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解 18.4。** 对 $1\le j\le N$，
+$$
+\frac{j-\tfrac12}{N+1}
+<\frac{j-\tfrac12}{N}
+<\frac{j+\tfrac12}{N+1}.
+$$
+左边因分母较大而成立；右边交叉相乘后等价于 $j-\tfrac12<N$。乘 $\pi$ 得辅助角的严格交错。固定 $K$ 时，$\theta\mapsto\arccos(\kappa\cos\theta)$ 在 $(0,\pi)$ 上严格递增，故交错原样传到 $t$。固定 $K$ 正是使两套角度采用同一个递增变换的条件。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解 18.5。** 记 $\gamma_j=(j-\tfrac12)\pi$。由余弦式，$t_{j,N}\to t_*$。由中值定理存在介于二者之间的 $\xi_N$，使
+$$
+(t_{j,N}-t_*)\sin\xi_N
+=\cos t_*-\cos t_{j,N}
+=\kappa(1-\cos(\gamma_j/N)).
+$$
+此处 $\sin\xi_N\to a>0$，而 $N^2(1-\cos(\gamma_j/N))\to\gamma_j^2/2$，故所求为 $\kappa\gamma_j^2/(2a)$。这个二次速率衡量的是到 $i t_*$ 的距离；到实轴的距离是 $t_{j,N}$，趋向正的 $t_*$，并不衰减到零。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解 19.1。** 由均匀辅助角 $\theta$ 与 $t$ 的递增关系，$F(t)=0$ 当 $t<t_*$，$F(t)=\pi^{-1}\arccos(\cos t/\kappa)$ 当 $t_*\le t\le\pi-t_*$，再往上 $F(t)=1$。第一个四分位令 $\theta=\pi/4$，得到 $\arccos(\kappa/\sqrt2)$。令 $t=\pi/2$，$F=1/2$，故它是中位角；由（19.1）得该点密度 $1/(\pi\kappa)$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解 19.2。** 比值意义下 $f_a(t_*+h)\sim\pi^{-1}\sqrt{a/(2\kappa)}\,h^{-1/2}$，且端点无原子。用首项的 $(1\pm\varepsilon)$ 倍夹住充分小的 $h>0$ 的密度并积分，得
+$$
+\nu([t_*,t_*+\delta])\sim \frac1\pi\sqrt{\frac{2a}{\kappa}}\sqrt\delta .
+$$
+（19.3）中压力减去边缘压力的首项系数为 $\sqrt{2a/\kappa}$，正好是此质量系数的 $\pi$ 倍。密度本身的首项是负二分之一次幂；要比较平方根系数必须先将密度积分成质量。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解 19.3。** 令 $\lambda_\pm(b)=\cosh b\pm\sqrt{\sinh^2 b+a^2}$。它们在零场的一阶导数为零，二阶导数为 $1\pm a^{-1}$，故 $\lambda_\pm''(0)/\lambda_\pm(0)=\pm a^{-1}$。由 $Z_N=e^{KN}(\lambda_+^N+\lambda_-^N)$ 及零场翻转对称性 $\mathbb E S_N=0$，
+$$
+\operatorname{Var}(S_N/N)
+=\frac{Z_N''(0)}{N^2 Z_N(0)}
+=\frac1{Na}\frac{(1+a)^N-(1-a)^N}{(1+a)^N+(1-a)^N}
+=\frac{\tanh(N\operatorname{arctanh}a)}{Na}.
+$$
+若 $N a_N\to\lambda>0$，则 $a_N\to0$ 且 $\operatorname{arctanh}a_N/a_N\to1$，所以极限为 $\tanh\lambda/\lambda$。若 $\lambda=0$，利用 $\tanh u/u\to1$，并写成该比值乘 $\operatorname{arctanh}a_N/a_N$，得极限一。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解 19.4。** 写 $\gamma_j=(j-\tfrac12)\pi$。由 $\sin^2 t_{j,N}=a_N^2+(1-a_N^2)\sin^2(\gamma_j/N)$，第二项相对 $a_N^2$ 趋零。因此 $\sin t_{j,N}/a_N\to1$，而 $t_{j,N},t_{*,N}\to0$，两角都渐近于 $a_N$。再把平方差除成一次差：
+$$
+\sin t_{j,N}-a_N
+=\frac{(1-a_N^2)\sin^2(\gamma_j/N)}{\sin t_{j,N}+a_N}.
+$$
+乘 $N^2 a_N$ 后右端趋于 $\gamma_j^2/2$。左端是 $(t_{j,N}-t_{*,N})\cos\xi_N$，其中 $\xi_N$ 在两角之间，故 $\cos\xi_N\to1$。所求极限即 $\gamma_j^2/2$；两角不只同阶，它们的比也趋于一。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解 19.5。** 给定一组墙键，从任一顶点任选自旋方向，沿环逐键传播：遇到墙翻转，没墙不翻转。回到原顶点必须与初值一致，因此墙数必须偶数；每个偶数墙集合恰给两种构型。于是
+$$
+\Pr(W=2r)=\frac{2\binom N{2r}a_N^{2r}}{(1+a_N)^N+(1-a_N)^N}
+\longrightarrow
+\frac{\lambda^{2r}}{(2r)!\cosh\lambda}.
+$$
+式中分母用二项式展开剔除奇数项，亦可直接由零场转移矩阵得到。极限概率在偶数上求和为一，所以逐点极限就是一个完整的极限分布：先用有限前缀涵盖任意接近一的极限质量，再对该前缀取极限即可控制尾部。$\lambda>0$ 时这是参数 $\lambda$ 的 Poisson 分布条件于偶数；$\lambda=0$ 时全质量在零。普通的正参数 Poisson 分布会给奇数非零概率，而周期边界严格禁止奇数道墙。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+$q=2$、$p=1-e^{-2K}$。只有一条边时空图有两个连通块、开边图有一个，故开边概率为
+$$
+\frac{2p}{4(1-p)+2p}=\frac{1-e^{-2K}}{1+e^{-2K}}=\tanh K.
+$$
+按 (20.3) 这就是两个自旋的相关。直接枚举时，两种同号配置各重 $e^K$、两种异号各重 $e^{-K}$，所以自旋乘积的平均为 $(e^K-e^{-K})/(e^K+e^{-K})$，同样得到 $\tanh K$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+树上 $k(A)=|V|-|A|$，因此权重可写成公共因子 $q^{|V|}$ 乘各边的独立因子，开边的因子是 $p_e/q$、关边的因子是 $1-p_e$。归一化给每条边的开概率 $\widetilde p_e=p_e/[p_e+q(1-p_e)]$。若 $\mathcal P(u,v)$ 是两点间唯一的路径，连通事件恰是其中所有边都开，故同色概率为
+$$
+1/q+(1-1/q)\prod_{e\in\mathcal P(u,v)}\widetilde p_e.
+$$
+其余边既不能提供另一条路径，又与这条路径上的边独立，所以被求和归一化掉。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+各边 $p=1/2$，所以所有配置共有因子 $1/8$，只需列 $2^{k(A)}$。空图权重 $8$；恰一条边的三种配置各重 $4$；恰两条边的三种配置各重 $2$；全开权重 $2$。总和为 $28$。点一与二连通的配置是只开直接边（重 $4$）以及任意开至少两条边（重 $6+2$），故概率 $12/28=3/7$。直接边开的配置是只开它、开包含它的两条边、全开，总权重 $4+4+2=10$，故概率 $5/14$。差额正是直接边没有打开但绕另外两条仍能通的概率。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+将两个端点预先接成一个边界顶点，留下中点与边界间两条平行边。此时舍去共同的边因子，空图权重 $2^2=4$；三个非空边集都连通，各重 $2$。故中点连到边界的概率为 $(3\cdot2)/(4+3\cdot2)=3/5$，这就是正边界下的中点自旋期望。仅固定左端点时没有额外合并，开边分布仍是自由树的边分布，中点连到这个端点只需打开左边，概率为 $\widetilde p=(1/2)/[(1/2)+2(1/2)]=1/3$。第二个固定端点确实加强了正的影响。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+随机簇的关边权重为 $3^2(1/3)=3$、开边权重为 $3(2/3)=2$，故 $Z_{\rm RC}=5$。由 $1-p=e^{-J}=1/3$ 得 $e^J=3$，所以 $Z_{\rm P}=3\cdot5=15$。开边概率 $2/5$，式 (20.3) 给同色概率 $1/3+(2/3)(2/5)=3/5$。按原色配置枚举，三个同色配置各重三，六个异色配置各重一，合计 $15$，同色概率 $9/15$，与连通计算相同。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+另两条边全开才使被更新边的两端绕路相通，此时开概率为 $p=1/2$。恰开一条或全关时两端仍不连通，开概率都为 $(1/2)/[(1/2)+2(1/2)]=1/3$。当 $q=1$，后一种公式也给 $p$，连通与否不再改变权重；实际上这时 $q^{k(A)}\equiv1$，整个分布就是独立开边。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+对同一份其它边配置，已连通时开概率 $p_e$ 与 $q$ 无关；未连通时分母 $p_e+q(1-p_e)$ 随 $q$ 增大，所以开概率不增。由于 $q\ge1$ 时概率也随其它边增加不减，用同一批均匀数、让较大的 $q_2$ 那张图处在下方，从空图开始即可逐步保持包含关系。完整轮的两条有限链均趋于各自的随机簇律，比较保留到极限。只有通过条件染色解释自旋时才要求整数 $q$；边的权重 $q^{k(A)}$ 和条件概率公式对实数 $q\ge1$ 都有意义。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+令 $a=\Pr(e\in A)$。式 (21.3) 给的是同一个指示量的方差 $a(1-a)$。因为所有边的 $p\in(0,1)$、$q\ge1$ 有限，任一配置权重均正，故 $0<a<1$，导数严格为正。反过来，在自由树上取两个点，其唯一路径不经过 $e$，则连通事件只依赖路径边；根据上一章的树边独立性，它和 $e$ 的开关独立，协方差及导数都为零。正关联只保证非负，不保证所有响应都严格。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+两顶点连通恰当且仅当至少有一条边打开。用 $\widetilde p=1/3$ 的独立下界，概率为 $1-(2/3)^2=5/9$；用 $p=1/2$ 的独立上界，概率为 $1-(1/2)^2=3/4$。直接枚举时空图两块、权重 $4$，三个非空边集一块、各重 $2$，公共边权因子相同可约掉。因此精确连通概率为 $6/10=3/5$，确实落在 $5/9$ 与 $3/4$ 之间。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+按练习 20.3 两条边各自打开的概率是 $5/14$。两条同时开只有刚好这两条和全开的两种配置，总权重 $2+2=4$，所以共同开概率 $4/28=1/7$。协方差为
+$$
+1/7-(5/14)^2=(28-25)/196=3/196>0 .
+$$
+树中不同边独立，协方差为零。两条边开通的指示函数都随边集增加不减；(21.2) 只要求协方差非负，树上的等号与三角形上的严格正值都符合该结论。
+
+</div>

@@ -80,6 +80,86 @@
       "title": "第十三章　几何态射与空间值下降"
     },
     {
+      "id": "alexandrov-sheaves-as-diagrams",
+      "file": "14_alexandrov_sheaves_as_diagrams.md",
+      "title": "第十四章　有限偏序上的层可以画成一张线性图"
+    },
+    {
+      "id": "poset-chain-resolution-and-sheaf-cohomology",
+      "file": "15_poset_chain_resolution_and_sheaf_cohomology.md",
+      "title": "第十五章　沿偏序的严格链把全局截面算到底"
+    },
+    {
+      "id": "faithful-flatness-and-amitsur-exactness",
+      "file": "16_faithful_flatness_and_amitsur_exactness.md",
+      "title": "第十六章　忠实平坦换底为什么不会遮住正合性的缺口"
+    },
+    {
+      "id": "effective-descent-of-modules",
+      "file": "17_effective_descent_of_modules.md",
+      "title": "第十七章　有了重叠上的同构，原来的模能不能造出来"
+    },
+    {
+      "id": "flat-base-change-and-principal-fiber-sequence",
+      "file": "18_flat_base_change_and_principal_fiber_sequence.md",
+      "title": "第十八章　换底以后，上同调何时仍是原来的张量"
+    },
+    {
+      "id": "cech-double-complex-and-kunneth-over-fields",
+      "file": "19_cech_double_complex_and_kunneth_over_fields.md",
+      "title": "第十九章　对两套覆盖分别取差分，怎样得到乘积上同调"
+    },
+    {
+      "id": "constructible-graph-sheaves-and-cellular-resolution",
+      "file": "20_constructible_graph_sheaves_and_cellular_resolution.md",
+      "title": "第二十章　图上的构造层：每条边的两端各有一张映射"
+    },
+    {
+      "id": "graph-local-systems-and-monodromy",
+      "file": "21_graph_local_systems_and_monodromy.md",
+      "title": "第二十一章　绕一圈回来：生成树、单值群与扭曲上同调"
+    },
+    {
+      "id": "line-torsors-and-quotient-stack-points",
+      "file": "22_line_torsors_and_quotient_stack_points.md",
+      "title": "第二十二章　把线丛留下来：乘法群作用的商栈"
+    },
+    {
+      "id": "weighted-projective-stack-charts-and-stabilizers",
+      "file": "23_weighted_projective_stack_charts_and_stabilizers.md",
+      "title": "第二十三章　加权射影栈：坐标可以归一，标架却未必唯一"
+    },
+    {
+      "id": "root-stacks-along-divisors-and-inertia",
+      "file": "24_root_stacks_along_divisors_and_inertia.md",
+      "title": "第二十四章　沿除子取根：归一覆盖与稳定子"
+    },
+    {
+      "id": "root-stack-picard-and-weight-zero-descent",
+      "file": "25_root_stack_picard_and_weight_zero_descent.md",
+      "title": "第二十五章　根栈上的线丛：稳定子权何时看得见"
+    },
+    {
+      "id": "quotient-stack-invariants-and-reynolds-projection",
+      "file": "26_quotient_stack_invariants_and_reynolds_projection.md",
+      "title": "第二十六章　商栈的直像为什么是取不变量"
+    },
+    {
+      "id": "diagonalizable-stabilizers-and-modular-classifying-cohomology",
+      "file": "27_diagonalizable_stabilizers_and_modular_classifying_cohomology.md",
+      "title": "第二十七章　同样是秩 p，为什么 μₚ 与常值循环群的上同调不同"
+    },
+    {
+      "id": "projective-line-diagonal-and-two-line-bundle-resolution",
+      "file": "28_projective_line_diagonal_and_two_line_bundle_resolution.md",
+      "title": "第二十八章　射影直线的对角线为何只需要两个线丛"
+    },
+    {
+      "id": "kronecker-modules-and-projective-line-derived-equivalence",
+      "file": "29_kronecker_modules_and_projective_line_derived_equivalence.md",
+      "title": "第二十九章　两条箭头怎样编码射影直线的相干层"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

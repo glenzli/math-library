@@ -747,3 +747,473 @@ $$
 因此乘积形式的拉回也乘 $c$。把 (11.1) 对两个约化分别写出再拉回，得到 $\pi^*(\bar\varphi^*\omega'_0)=\pi^*(c\omega_0)$，借局部截面消去 $\pi^*$，即 $\bar\varphi^*\omega'_0=c\omega_0$。所以在二维四边形空间里辛面积正好乘 $c$；从折叠坐标也可看出，角的周期没变，对角线长度区间却伸长了 $c$ 倍。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 柱面映射为 $F(t,s)=(s,p_0+ct)$，所以 $F^*dq=ds$、$F^*dp=c\,dt$，从而 $F^*\omega=c\,ds\wedge dt=-c\,dt\wedge ds$。按约定定向，积分为 $-c$。端点公式用 $\lambda=-p\,dq$，拉回差为 $-(p+c)dq+p\,dq=-c\,dq$，沿圆的周期同样是 $-c$。若将柱面参数的排列反转，读数符号会反过来，这正是需要先指定定向的原因。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 速度场为 $X_t=2\pi\cos(2\pi t)\,\partial_p$，收缩得 $\alpha_t=-2\pi\cos(2\pi t)dq$。只有 $t=1/4,3/4$ 时圆周期为零，此时场是零场、因而是哈密顿的。全路径的实通量等于该系数在 $[0,1]$ 的积分乘 $[dq]$，为零；但路径在其余时刻并不哈密顿。其终点为恒等，可用恒等的哈密顿同位到达。于是瞬时、路径积分和终点三个说法不同。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** $dK$ 的贡献是 $\phi_1^*dK-dK=d(K\circ\phi_1-K)$，所以其类为零。若改加闭一形式 $\eta$，贡献的类为 $[\phi_1^*\eta-\eta]$。因 $\phi_1$ 通过同位与恒等同伦，这一差的周期对每个回路都为零：用同伦柱面与 $d\eta=0$ 直接看出。故该类也是零。两种改法都不改 $\omega$ 与通量；前一种有写得出的全局原函数，后一种的原函数需要借助同伦或周期判据。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 式 (12.3) 立即给通量 $\operatorname{Flux}(f_t)+\operatorname{Flux}(g_t)-\operatorname{Flux}(f_t)-\operatorname{Flux}(g_t)=0$。单看这个总和不能推出瞬时正合；练习 12.2 就展示了时间抵消。不过本题可以进一步检验命题 12.3 的速度公式，在每一刻上，复合的收缩形式的类等于两个类之和（拉回闭形式的各映射都与恒等同伦），逆映射路径的类逐时变号。因此交换子路径的瞬时类逐时抵消为零。由第 12.1 节的光滑原函数选择，它事实上是一条哈密顿同位。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 拉回 $\omega$ 得 $dq\wedge(dp+t f'(q)dq)=dq\wedge dp$，故保辛。速度为 $f(q)\partial_p$，收缩是 $-f(q)dq$。记 $\bar f=\int_0^1 f(q)dq$，该形式的类为 $-\bar f[dq]$，因为 $-(f-\bar f)dq$ 有周期原函数。它与时间无关，故通量也是 $-\bar f[dq]$。若 $\bar f=0$，取 $H(q)=-\int_0^q f(s)ds$，它是光滑周期函数，生成这条路径。若 $\bar f\ne0$，端点公式的类非零，由推论 12.4，不存在另一条到该终点的哈密顿路径；这比只检验给定路径更强。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 速度收缩为 $(3/2)\,dp+(2/3)\,dq$，两系数分别就是相应坐标圆上的周期。一单位时间实通量为 $\tfrac23[dq]+\tfrac32[dp]$；模整格可写为 $\tfrac23[dq]+\tfrac12[dp]$，仍非零。由定理 13.3，该平移的终点不是哈密顿同位的终点。对应的终点位移是 $(1/2,1/3)$ 模格，而不是两个通量系数本身；二者由式 (13.1) 的收缩对应。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 末态位移之差为 $(1,-1)\in\mathbb Z^2$，因此两末态相同。第一条通量为 $\tfrac13[dp]$，第二条为 $\tfrac43[dp]+[dq]$；第二减第一为 $[dp]+[dq]$。逐时用第二条复合第一条的逆，就得到速度 $(1,-1)$ 的平移回路，这份整数类正是它的通量。故实读数不同，是因为连接同一终点的两条路径之间多了一条整圈回路。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 拉回 $dq\wedge dp$ 得 $(dq+t b'(p)dp)\wedge dp=dq\wedge dp$。生成场为 $b(p)\partial_q$，收缩是 $b(p)dp$，通量为 $\bar b[dp]$，其中 $\bar b=\int_0^1 b(p)dp$。若 $\bar b\in\mathbb Z\setminus\{0\}$，这条路径瞬时并不哈密顿；但取
+$$
+H(p)=\int_0^p(b(s)-\bar b)\,ds
+$$
+有光滑周期性，且生成 $(b(p)-\bar b)\partial_q$。其时间一映射与原剪切只差整数 $q$ 平移，故完全相同。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 直接拉回是
+$$
+(2\,ds+3\,dt)\wedge(4\,ds-5\,dt)=(-10-12)\,ds\wedge dt.
+$$
+源的单位环面积为一，故积分 $-22$。按周期计算，$Q_a=2,Q_b=3,P_a=4,P_b=-5$，行列式 $Q_aP_b-Q_bP_a=-22$，同样。此外符号是按源的正向 $ds\wedge dt$ 读出的有向面积，映射在这个例子中反转定向；若改求无符号面积，就不会读成这个积分。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 终点同态取值在阿贝尔群 $H^1_{\rm dR}/\Lambda$。所以交换子的读数是两项先相加再减回，等于零。由定理 13.3，交换子属于 $\operatorname{Ham}$。对于纯平移，式 (13.1) 表明零模格通量等价于位移向量的每个坐标都是整数；这样的平移在环面上就是恒等。这也表明标准环面的平移群与哈密顿群的交只有恒等。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 写 $q_i,p_i$ 为环面方向的余切坐标、$x_j,\xi_j$ 为欧氏方向的余切坐标。$\omega=\sum_i dq_i\wedge dp_i+\sum_j dx_j\wedge d\xi_j$，在 $p_i=0$ 上第一项拉回为零，第二项在 $(x,\xi)$ 方向非退化。故特征分布由 $\partial_{q_i}$ 张成，商映射正是删除 $q_i$，保留 $(x,\xi)$，其纤维为连通的 $\mathbb T^k$。所求约化空间为 $T^*\mathbb R^m$，约化二形式为 $\sum_j dx_j\wedge d\xi_j$。也可从 $\{p_i,p_j\}=0$ 先验确认余各向同性。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** $TC_1$ 由两位置方向张成，在里面的向量互相辛配对为零；维数恰为一半，所以 $(TC_1)^\omega=TC_1$，是 Lagrange，亦余各向同性。约束括号为 $\{p_1,p_2\}=0$ 一致。第二个约束面切向由 $\partial_{q_2},\partial_{p_2}$ 张成，其辛正交由 $\partial_{q_1},\partial_{p_1}$ 张成，显然不包含于它；$C_2$ 自身的限制形式是辛的，不是余各向同性。对应约束括号 $\{q_1,p_1\}=1$，也直接违反命题 14.1。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 正则性给 $d\mu\ne0$ 及 $TC=\ker d\mu$，故 $(TC)^\omega$ 由 $X_\mu$ 张成。而 $d\mu(X_\mu)=\omega(X_\mu,X_\mu)=0$，所以该线含在 $TC$，即为特征分布。其积分叶恰是生成场的轨道。圆为紧群，自由作用又适当，故轨道空间成为光滑流形，商投影是满下沉且其纤维为连通的圆轨道。定理 14.2 因而给唯一约化二形式，判据为其拉回到 $C$ 等于 $i^*\omega$，并保证它非退化与闭。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 令 $u=bx+ay$ 模一，定义 $q(x,y,z)=(u,z)$。因 $a,b$ 互质，可选整数 $c,d$ 使 $bd-ac=1$；于是 $(x,y)\mapsto(bx+ay,cx+dy)$ 是二维环面的整矩阵换坐标。$q$ 的纤维就是固定新第一坐标和 $z$ 后的整条圆，连通；$dq$ 的核正是 $\alpha\partial_x-\partial_y$ 所张成的线，所以纤维是特征叶。限制形式 $(dx+(a/b)dy)\wedge dz$ 等于 $q^*((1/b)du\wedge dz)$，故后者即约化辛形式。虽然两边坐标周期都为一，形式的 $1/b$ 归一化不能丢。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 对 $v\in K$，$dH(v)=dh(dq(v))=0$，故 $\omega(X_H,v)=0$。由 $K=(TC)^\omega$ 以及非退化线性配对的双正交等于原子空间，得 $X_H\in TC$。任取 $w\in TC$，有
+$$
+\omega_B(dq(X_H),dq(w))=\eta(X_H,w)=dH(w)=dh(dq(w)).
+$$
+因 $dq$ 满射，约化形式非退化，得到 $dq(X_H)=X_h$，所以环境场确能投影且投影只依赖商点。当 $h$ 恒为零，$X_h=0$，环境场沿 $C$ 只可能在特征方向移动，商上看不到它。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 核 $K$ 是环面因子的平凡切丛，选其标准基 $\partial_{\vartheta_i}$ 和纤维对偶坐标 $p_i$。于是 $K^*\cong Q\times T^*\mathbb T^k$，且 $\theta=\sum_i p_i\,d\vartheta_i$。式 (15.1) 成为 $\omega_Q+\sum_i d\vartheta_i\wedge dp_i$。两部分分别在两个因子上非退化，且无交叉项；所以它在整个直积上都辛。这是特征叶层及补丛都作产品时的例子，通常的邻域定理只保证零截面附近。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 零截面切向量写作 $(v,0)$。式 (15.2) 中，与所有这种向量配对为零的条件是 $\eta(u,v)-\alpha(P_Kv)=0$。先令 $v\in K$ 得 $\alpha=0$，再令 $v$ 任意得 $u\in K$。所以辛正交恰为 $K\oplus0$，维数 $k$。若 $\eta=0$，$K=TC$ 且 $P_K=I$，模型是 $(T^*C,-d\theta)$ 的标准形式。若 $\eta$ 本身为辛，$K=0$，对偶丛仅有零截面，模型就是原 $(C,\eta)$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 取 $K^*$ 中以 $X$ 为基的对偶坐标 $s$，则两份一形式分别为 $s\alpha$ 和 $s(\alpha+q^*\gamma)$，故模型之差是
+$$
+-d(s\,q^*\gamma)=-ds\wedge q^*\gamma-sq^*(d\gamma).
+$$
+在零截面上仅看切向时，$s=0$ 且 $ds$ 在切向为零，所以二者都限制为 $\eta$。但若看环境的整个切空间，在零截面处以 $(\partial_s,v)$ 测试，差是 $-q^*\gamma(v)$。因此全张量在一点相同恰在该底点的 $\gamma=0$。这并不妨碍邻域辛同胚；证明中先调整的是零截面上的全张量匹配，再用相对流。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 两个原方向分别与 $K$ 的对偶基配对，$B(e_1,e_2)=\omega(v_1,v_2)=a-b$。定义的修正为 $Ae_1=-(a-b)\partial_{q_2}/2$、$Ae_2=(a-b)\partial_{q_1}/2$，因为正好满足各对偶坐标对 $A$ 的测试。故修正后
+$$
+\widetilde v_1=\partial_{p_1}+\tfrac{a+b}{2}\partial_{q_2},\qquad
+\widetilde v_2=\partial_{p_2}+\tfrac{a+b}{2}\partial_{q_1}.
+$$
+前者的位置二分量与后者的动量二分量给 $(a+b)/2$；前者的动量一分量与后者的位置一分量给反号的同一数。相加得零，而且与 $K$ 的配对未变。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 模型为
+$$
+\Omega_0=q^*\omega_B-d(s\alpha)
+=q^*(\omega_B-s\kappa)+\alpha\wedge ds.
+$$
+将圆生成场提升为保持 $s$ 不变的 $X$，底空间拉回形式与 $X$ 收缩都为零，$\iota_X(\alpha\wedge ds)=ds$，故在本书符号下 $X=X_s$。对固定小值 $s=c$ 的超曲面，$ds$ 拉回为零，限制形式就是 $q^*(\omega_B-c\kappa)$。其特征叶为原圆轨道，约化二形式唯一为 $\omega_B-c\kappa$。取 $c$ 足够小保证模型非退化；在该区间约化形式也是辛的，不需要它对所有 $c$ 都保持非退化。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**1.** 取 $q=\sqrt{2/3}\,Q,\ p=\sqrt{3/2}\,P$，两个尺度乘积为一，故保辛；两项的能量系数都变成六，频率为六、周期 $2\pi/6=\pi/3$。原坐标方程为 $\dot q=4p,\dot p=-9q$，消去 $p$ 得 $\ddot q=-36q$，同样核对频率为六。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**2.** 本矩阵正定且 $\det G=9$，取 $S=\sqrt3\,G^{-1/2}$，则 $S^{\mathsf T}GS=3I_2$，且 $\det S=3/3=1$。对任意二维实矩阵 $S$，直接计算 $S^{\mathsf T}J_2S=(\det S)J_2$，所以它保辛。标准频率就是三。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**3.** 变换给新的辛形式
+$$
+dq_1\wedge(dp_1+dq_2)+dq_2\wedge(dp_2+dq_1)=dq_1\wedge dp_1+dq_2\wedge dp_2,
+$$
+因为两个交叉楔积抵消。二次型 $z^{\mathsf T}Gz$ 中有 $2(p_1+q_2)^2$ 与 $3(p_2+q_1)^2$，所以确有位置和动量的交叉项。以 $S=T^{-1}$ 变换，立即得到 $S^{\mathsf T}GS=D$；$T^{-1}$ 仍保辛，所以辛频率为二与三。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**4.** 保辛矩阵满足 $(\det S)^2=1$，对 $S^{\mathsf T}GS=D$ 取行列式，得 $\det G=\det D=\prod_j\nu_j^2$。两个例子的行列式都是十六，频率无序对却分别为 $\{1,4\}$ 和 $\{2,2\}$，所以不可能保辛等价。这也说明只验行列式不足以验辛标准形是否正确。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**5.** 要全轨道回返，两个非零块都要分别转整圈，即 $2T,3T\in2\pi\mathbb Z$。相减得 $T\in2\pi\mathbb Z$，最小正值 $2\pi$ 确实符合两条件。若后者频率改为 $\sqrt2$，要同时有 $2T=2\pi m,\sqrt2T=2\pi k$，正时间将迫使 $\sqrt2/2=k/m$ 有理，矛盾。若有一个振幅为零，则只有剩下那一块的整圈条件，这也是题目不允许省掉的假设。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**1.** 两行向量是 $u=e_{q_1}$ 和 $v=e_{p_1}+b e_{q_2}$，彼此垂直，长度分别为 $1$ 与 $\sqrt{1+b^2}$，故 Gram 行列式开方为 $\sqrt{1+b^2}$。影子面积是 $\pi R^2\sqrt{1+b^2}$，恰在 $b=0$ 时达到下界。之所以该剪切保辛，是两项额外楔积 $b\,dq_1\wedge dq_2$ 和 $b\,dq_2\wedge dq_1$ 恰好抵消。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**2.** 两个半轴为 $sR,R/s$（较大者为长半轴），椭圆面积是 $\pi(sR)(R/s)=\pi R^2$。一个方向可以任意缩短，但共轭方向必同时拉长，因此它不能放入圆盘半径小于 $R$ 的正则圆柱。面积正好达到线性下界。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**3.** 两个最大辛频率分别为四与二，所以 $c_{\rm lin}$ 分别是 $\pi/4,\pi/2$。同时 $\mathcal E_{G_j}=G_j^{-1/2}B_1$，体积为 $(\det G_j)^{-1/2}|B_1|$。两行列式皆为十六，故体积都是 $|B_1|/4$，尽管前一个的最小正则影子只有后一个的一半。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**4.** 依交错坐标顺序取
+$$
+L=\operatorname{diag}(\epsilon,\epsilon,\epsilon^{-1},\epsilon^{-1}).
+$$
+它的行列式是一，且前两坐标的长度至多 $\epsilon R$，满足所述圆柱包含。可是第一对正则变量的面积形式被乘 $\epsilon^2\ne1$（第二对被乘 $\epsilon^{-2}$），所以 $L$ 不保辛。仅保总体积允许这样的压缩。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**5.** 由定义及定理的证明，影子面积的比值为 $|u|\,|v_\perp|$，而 $1=|u^{\mathsf T}Jv_\perp|$。恰等于一相当于 Cauchy–Schwarz 取等，即 $v_\perp$ 与 $Ju$ 平行。此时两行张成 $\operatorname{span}\{u,Ju\}$，显然由 $J^2=-I$ 保持。反向，若两行张成的二维平面在 $J$ 下不变，则 $Ju$ 在其中且垂直于 $u$；$v_\perp$ 也在其中且垂直于 $u$，二者必平行，故恰取等。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-sol01" data-mb-for="ch18-ex01">
+
+**解。** 在原点，取等的是 $x_j=0$ 的 $n$ 个面，法向是标准整数基。在另一个顶点 $ce_i$，取等的是除 $i$ 外各坐标零面及 $\sum x_j=c$ 的面。其法向把标准基的 $e_i$ 换成 $-\sum_j e_j$，该新列在第 $i$ 坐标的系数为 $-1$，故行列式仍为 $\pm1$。矩阵 $\beta$ 将角度送到 $(\theta_1-\theta_{n+1},\ldots,\theta_n-\theta_{n+1})$，核就是对角共同相位。取 $\lambda=(0,\ldots,0,-c)$，其动量层为 $\sum_{j=1}^{n+1}|z_j|^2/2=c$。第十八章的轨道描述给一个顶点对应恰一个固定点，所以有 $n+1$ 个固定点。
+
+</div>
+
+<div data-mb-solution="ch18-sol02" data-mb-for="ch18-ex02">
+
+**解。** 三个法向为 $(1,0),(0,1),(-2,-1)$，在 $(1/2,0)$ 处取等的后两个法向的行列式绝对值为 $2$，不是整数基。$\beta$ 的整数核由 $(2,1,1)$ 生成，故动量层方程为 $2I_1+I_2+I_3=1$。该顶点上方只有 $z_1$ 非零；设 $K$ 的参数为 $t$ 模 $2\pi$，则 $K$ 对 $z_1$ 乘 $e^{-2it}$，固定它的元素为 $t=0,\pi$。这是二阶有限稳定子。但是 $dI_1$ 在 $z_1\ne0$ 时非零、$dI_2=dI_3=0$，故层的动量微分仍有满秩 $1$。正则微分只看无穷小方向，没看见半圈才返回的有限元素。
+
+</div>
+
+<div data-mb-solution="ch18-sol03" data-mb-for="ch18-ex03">
+
+**解。** 按左、右、下、上编号，法向为 $(1,0),(-1,0),(0,1),(0,-1)$，常数为 $0,-a,0,-b$。$\bar\beta$ 将角度送到 $(\theta_1-\theta_2,\theta_3-\theta_4)$，故核由对第一对坐标和第二对坐标各取一次共同相位组成。约化条件为 $I_1+I_2=a$、$I_3+I_4=b$。水平集是两个正半径球面的积，两个共同相位作用独立，所以商为 $\mathbb{CP}^1\times\mathbb{CP}^1$；由于原辛形式按两对坐标相加，约化形式也是参数分别为 $a,b$ 的两个约化形式的外和。
+
+</div>
+
+<div data-mb-solution="ch18-sol04" data-mb-for="ch18-ex04">
+
+**解。** 取 $I_1,I_2,I_3$ 分别对应 $x_1,x_2,x_3$，$I_4=c-\sum x_i$。在所给点上 $I_3=I_4=0$、$I_1,I_2>0$，对应的法向为 $e_3$ 与 $-(1,1,1)$。剩余环面稳定子是
+$$
+\{\,(-\tau,-\tau,\sigma-\tau)\bmod 2\pi:\sigma,\tau\in\mathbb R/(2\pi\mathbb Z)\,\}.
+$$
+这里 $\sigma,\tau$ 是两个零坐标的角度参数。两法向属于一个顶点整数基，故该子环面确为二维；剩余环面维数三，轨道维数为一。它对应的是单纯形的一条边。
+
+</div>
+
+<div data-mb-solution="ch18-sol05" data-mb-for="ch18-ex05">
+
+**解。** 平移后对 $x'=x+v$ 的第 $j$ 条不等式写成 $\langle x',u_j\rangle\ge\lambda_j+\langle v,u_j\rangle$，所以 $\lambda'=\lambda+\beta^*v$。因 $i^*\beta^*=0$，式（18.2）的动量层不变，商群与原辛形式也不变，所以约化辛形式相同。但新动量坐标满足 $\beta^*x'=I+\lambda'= \beta^*x+\beta^*v$；因 $\beta^*$ 单射，$x'=x+v$。这改变的是动量函数的加法常数，不是哈密顿生成方向。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-sol01" data-mb-for="ch19-ex01">
+
+**解。** 动量单纯形以零点和 $ce_1,\ldots,ce_n$ 为顶点，其格标准体积为 $c^n/n!$。由式（19.2），辛体积为 $(2\pi)^n c^n/n!$。在 $n=1$ 时，动量像是长度 $c$ 的区间，总辛面积为 $2\pi c$。这也可由第七章的图坐标上直接作极坐标积分：
+$$
+\int_0^{2\pi}\int_0^\infty \frac{2c\,r}{(1+r^2)^2}\,dr\,d\theta=2\pi c.
+$$
+
+</div>
+
+<div data-mb-solution="ch19-sol02" data-mb-for="ch19-ex02">
+
+**解。** 动量像的面积为 $ab+ka^2/2=6+4=10$，所以商的辛体积为 $(2\pi)^2\cdot10=40\pi^2$。左端竖边长 $b=3$，面积 $6\pi$；右端动量范围长 $b+ka=7$，面积 $14\pi$。整体体积需要把所有 $x$ 处的竖截段长度 $b+kx$ 对 $x$ 积分，然后乘两个独立的 $2\pi$ 角周期；某个竖边的面积则只取该端的单个竖截段，且只乘一次角周期。
+
+</div>
+
+<div data-mb-solution="ch19-sol03" data-mb-for="ch19-ex03">
+
+**解。** 令 $A=ab+ka^2/2$ 为梯形面积。归一化后，动量推前就是梯形上密度 $1/A$ 的均匀测度；对 $y$ 积分得到 $x$ 的密度 $(b+kx)/A$（$0\le x\le a$，外部为零）。故
+$$
+\mathbb E[x]=\frac{ba^2/2+ka^3/3}{ab+ka^2/2}.
+$$
+当 $k=0$，密度为 $1/a$，期望为 $a/2$，与矩形均匀动量一致。
+
+</div>
+
+<div data-mb-solution="ch19-sol04" data-mb-for="ch19-ex04">
+
+**解。** 从 $y=b+2x$ 有 $dy=2\,dx$，故式（19.1）的限为 $d(\Theta_1+2\Theta_2)\wedge dx$。函数 $\psi=\Theta_1+2\Theta_2\bmod2\pi$ 在稳定子 $(2,-1)$ 方向不变；反过来 $\psi=0$ 模 $2\pi$ 时，角度对必形如 $(-2t,t)$，所以它在剩余圆上是满射同构而不是多层覆叠，周期恰为 $2\pi$。令 $s=\sqrt5\,x$，则面积形式为 $d\psi\wedge ds/\sqrt5$。在 $0\le s\le\sqrt5 a$ 上积分，$\sqrt5$ 抵消，面积仍为 $2\pi a$。
+
+</div>
+
+<div data-mb-solution="ch19-sol05" data-mb-for="ch19-ex05">
+
+**解。** 在 $b=0,x=y=0$ 时，$I_1=I_3=I_4=0,I_2=a$。核的第二个方向 $(-k,0,1,1)$ 只转动已经为零的三个坐标，整个相应圆群都固定这些点，故 $K$ 不自由。另一方面，两个约束的微分此时分别为 $dI_2$ 与零：第一项非零，因为 $I_2=a>0$，第二项的所有分量都在零坐标上消失。因此秩仅为 $1$，不足 $2$。辛体积表达式的极限 $(2\pi)^2ka^2/2>0$ 是对 $b>0$ 的光滑约化空间取极限所得到的一个数；它不保证 $b=0$ 的原方程仍给出正则自由约化。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解答。** 一份单位复标架是 $e^{i(\theta_0+k\pi t)}$，其平方行列式为 $e^{2i\theta_0}e^{2ik\pi t}$。故按逆时针为正的绕数是 $k$，即便 $k<0$ 也保持该符号。原标架在终点与起点之比是 $e^{ik\pi}=(-1)^k$。若 $k$ 为奇数，直线已经闭合，沿路径选定的单位方向却翻转，正说明平方不能省略。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解答。** 对两因子的局部酉标架 $U_1,U_2$，直和标架可取 $\operatorname{diag}(U_1,U_2)$，故相位平方是 $(\det U_1)^2(\det U_2)^2$。给两个相位各取连续辐角，积的辐角净增是两者之和，绕数可加。两个转角分别为 $\pi$、$-2\pi$，相应指数是 1 与 $-2$，所以总为 $-1$。不能用相对于起点的转角绝对值计算，因为两个方向的穿越符号相反。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解答。** 除 $t=0$ 外，图上非零向量都有非零虚部，因此只有 $t=0$ 穿越，交空间为 $\mathbb R$。对 $u,v\in\mathbb R$，取 $v(t)=v(1+it)$，有 $\dot v(0)=iv$，故 $\omega(u,\dot v(0))=uv$。它是一维正定型，端点横截，所以相对指标为 1。若在相位上核对，开放路径的连续辐角为 $2\arctan t$，不是整圈；补上位于横截区的封口才得到净增 $2\pi$ 的闭曲线。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解答。** 交空间由 $v+iA(t_0)v$ 落在实平面刻画，即 $A(t_0)v=0$。取交空间向量 $w$ 的延拓 $w+iA(t)w$，导数是 $iA'(t_0)w$；与实 $v$ 辛配得到 $\langle v,A'(t_0)w\rangle$。例中只有 $t=0$ 的交空间非零，而且是三维全实平面；限制型矩阵 $\operatorname{diag}(1,-2,3)$ 有两个正方向和一个负方向，符号差 $2-1=1$，所以相对指标为 1。直接数交空间维数 3 会给错值。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解答。** 唯一穿越为 $t=0$，其导数 $3t^2$ 在零处为零，故穿越型退化。取同伦 $A_s(t)=(1-s)t^3+st$，$0\le s\le1$。对应路径的两端一直为 $A_s(-1)=-1,A_s(1)=1$，故固定两端并在相对指标的定义域内。$s=1$ 恢复练习 20.3，指数为 1。因此原路径也为 1；穿越型为零只说明不能使用正则公式，不说明绕数为零。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解答。** 以 $u'(0)=a$ 参数化解，得到 $u(t)=a\sin(\kappa t)/\kappa$。若时刻正且 $a$ 可非零，须且只须 $\kappa t=j\pi$，其中 $j$ 是正整数；标量初速度只有一维，所以每次重数 1。当 $\kappa T/\pi$ 不是整数时，严格落在 $(0,T)$ 的点有 $\lfloor\kappa T/\pi\rfloor$ 个，由 (21.5) 这就是负指数。若 $T$ 是共轭时刻，便要去掉最后那次，从零度另记一维。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解答。** 两个标量方程的频率为 $1,2$。第一个在 $(0,5\pi/4)$ 只有 $\pi$；第二个有 $\pi/2,\pi$，下一次 $3\pi/2$ 已超出。故 $\pi/2$ 的重数为 1，$\pi$ 的重数为 2（两个不同分量的解互相独立），终点无核。Dirichlet 指数是 $1+2=3$。在以竖直平面作参考的共轭路径上，两次穿越型都负定，给 $-1$ 与 $-2$，小正起点到终点的相对 Maslov 指数是 $-3$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解答。** 若有 Dirichlet 解 $u$，将 $-u''+Qu=0$ 与 $u$ 作内积后积分，用零边界条件得
+$$
+0=\int_0^\tau\bigl(|u'|^2+\langle Q(t)u,u\rangle\bigr)\,dt .
+$$
+两项均非负，所以 $u'=0$，又 $u(0)=0$，故 $u$ 为零，矛盾。对于每个非零 $H^1_0$ 向量，同样有 $\int|u'|^2>0$，所以二次型一直正定，任何区间负指数均为零。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解答。** Dirichlet 的一维 Wirtinger 不等式逐分量给 $\int_0^\tau|u'|^2\ge(\pi/\tau)^2\int_0^\tau|u|^2$；例如在正弦基中每个频率的导数平方权至少是 $(\pi/\tau)^2$。因此
+$$
+I_\tau(u)\ge\left((\pi/\tau)^2-M\right)\int_0^\tau |u|^2 .
+$$
+若 $\tau<\pi/\sqrt M$，下界对非零 $u$ 为正，特别不可能有核。取常矩阵 $Q=-MI$，约束恰在 $\tau=\pi/\sqrt M$ 达到等号，且 $u(t)=\sin(\sqrt M\,t)v$ 对任一常向量 $v\ne0$ 都是零端值方程的非零解。所以一般界不能再推迟。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解答。** 两分量的频率都是 1，最早共轭点在 $\pi$，其解空间由 $\sin(t)v$、$v\in\mathbb R^2$ 给出。在 $T=\pi$ 的严格内部没有共轭点，负指数 0，末端零度 2；从二次型本身也可用 Wirtinger 得 $I_\pi\ge0$。若 $\pi<T<2\pi$，第一穿越已落在内部，第二尚未到来，故指数为 2。两方向在 $T=\pi$ 时取值为零而不是负；引理 21.1 的负导数说明它们只在穿越**以后**成为负方向。
+
+</div>
+
+## 第二十二章
+
+[返回章末习题](22_liouville_arnold_action_angle_from_period_lattices.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 将 $\partial_{\theta_j}$ 放到 $\omega$ 的第一输入，得 $dp_j$，所以 $X_{p_j}=\partial_{\theta_j}$。各场合成的时间向量 $v$ 作用为 $(\theta,p)\mapsto(\theta+v,p)$，其中角按 $\mathbb Z^n$ 取模，周期格恰为 $\mathbb Z^n$。用坐标标准基给出的周期一形式是 $dp_j$，可取 $I_j=p_j$。任何单坐标的时间 $1/2$ 平移不是整数角，因而未返回；满一个单位时间才按这个方向返回。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** $X_{F_1}=\partial_{\theta_1}$、$X_{F_2}=\partial_{\theta_1}+2\partial_{\theta_2}$。时间向量 $(s,t)$ 产生角位移 $(s+t,2t)$，故成为周期的条件是 $s+t,2t$ 都为整数。若这两个整数分别是 $a,b$，则 $(s,t)=(a-b/2,b/2)$，所以一组整数基是 $(1,0)$ 与 $(-1/2,1/2)$。它们对应的周期一形式依次为
+$$
+dF_1=dJ_1,\qquad -\tfrac12\,dF_1+\tfrac12\,dF_2=dJ_2.
+$$
+原先的两个 $F_j$ 都是积分，但只有在按完整周期格换基以后，才恢复各角圈的原始单位。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 用顺时针实角的局部提升 $\varphi_j$，第 $j$ 个流在该平面上以速度 $\nu_j$ 转动，而不动另一个平面。故周期格由 $(2\pi/\nu_1,0)$ 与 $(0,2\pi/\nu_2)$ 生成。相应的闭一形式是 $(2\pi/\nu_j)dF_j=2\pi dE_j$，因此可取 $I_j=2\pi E_j$，$\theta_j=\varphi_j/(2\pi)$，均用周期一。总哈密顿函数为
+$$
+F_1+F_2=\frac{\nu_1}{2\pi}I_1+\frac{\nu_2}{2\pi}I_2.
+$$
+由 $\iota_{X_h}\sum_jd\theta_j\wedge dI_j=dh$，得到两个角速度 $\nu_1/(2\pi)$ 与 $\nu_2/(2\pi)$，也和直接把实角速度按一圈 $2\pi$ 换算吻合。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 令 $\theta'_1=\theta_1-cI_2$、$\theta'_2=\theta_2$，均按模一理解。则
+$$
+d\theta'_1\wedge dI_1+d\theta'_2\wedge dI_2
+=d\theta_1\wedge dI_1+d\theta_2\wedge dI_2+c\,dI_1\wedge dI_2
+=\omega.
+$$
+角的新旧差只依赖作用坐标，固定 $I$ 求竖直导数时 $\partial_{\theta_j}=\partial_{\theta'_j}$。原辛形式中额外的底项对这两个场取收缩为零，故新旧都给 $X_{I_j}=\partial_{\theta_j}=\partial_{\theta'_j}$。这一步改掉的是辛形式的水平误差，而不是沿纤维的流速。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 对 $b>0$，纤维由 $p=+\sqrt b$ 与 $p=-\sqrt b$ 两个圆组成，故紧但不连通。因 $dF=2p\,dp$，哈密顿场为 $2p\,\partial_\theta$，两分支速度分别为 $2\sqrt b$ 与 $-2\sqrt b$，其各自正最小周期均为 $1/(2\sqrt b)$。任意时间的流都保持 $p$，所以从正分支出发永远不能到达负分支，而在各自圆上速度非零使轨道遍历整个圆。虽然这里两分支的周期子群恰好相同，整个纤维仍不是一个传递轨道。
+
+</div>
+
+## 第二十三章
+
+[返回章末习题](23_integral_affine_transitions_and_torus_monodromy.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** $A=\begin{pmatrix}1&2\\0&1\end{pmatrix}$，所以 $A^{-\mathsf T}=\begin{pmatrix}1&0\\-2&1\end{pmatrix}$。取 $\theta'_1=\theta_1$、$\theta'_2=\theta_2-2\theta_1$，这两式对角模一都良定义。直接计算
+$$
+d\theta'_1\wedge dI'_1+d\theta'_2\wedge dI'_2
+=d\theta_1\wedge(dI_1+2dI_2)+(d\theta_2-2d\theta_1)\wedge dI_2
+=d\theta_1\wedge dI_1+d\theta_2\wedge dI_2.
+$$
+两个涉及 $2d\theta_1\wedge dI_2$ 的项抵消，验证了所需的不变性。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 只平移角时，拉回的新形式比原来多出的项是 $d\gamma_1\wedge dI_1+d\gamma_2\wedge dI_2$。对于 $\gamma=(I_2,I_1)$，这等于 $dI_2\wedge dI_1+dI_1\wedge dI_2=0$，所以是辛变换。对于 $\gamma=(I_2,0)$，它只有 $dI_2\wedge dI_1=-dI_1\wedge dI_2$，不为零，故并非辛变换。两者都保作用坐标、也都能平移每条环面，但保纤维并不保证保辛。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 此时底变换是 $x\mapsto x+ky$，对 $u=x/(ky)$ 正好加一。绕 $m$ 圈把底的提升送到 $A^m b$，而沿提升在乘积中使用的纤维角圈不变。要回到初始纤维，施加提升变换的 $m$ 次逆，其角矩阵是 $(A^{\mathsf T})^m$。剪切矩阵有
+$$
+(A^{\mathsf T})^m=\begin{pmatrix}1&0\\km&1\end{pmatrix},\qquad
+\binom{a}{b}\longmapsto\binom{a}{b+kma}.
+$$
+一次正绕行固定向量要求 $ka=0$；因 $k\ne0$，只能 $a=0$，所以固定整格为 $\mathbb Z(0,1)^{\mathsf T}$。当 $m<0$ 时，公式正是相反方向的逆作用。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** $\iota_{\partial_\theta}\omega=dq$，其流绕角一单位时间返回，所以周期协向量格的基可取 $dq$。局部作用 $I=q$ 沿底圈的实值提升增加 $L$，亦即 $\int_{\mathbb R/L\mathbb Z}dq=L$，非零，故没有全局实值 $I$。$dq/L$ 的一圈积分仍为一，并不正合；此外正规化是按纤维角周期而非底圈周长规定的，$\iota_{(1/L)\partial_\theta}\omega=dq/L$，该场未必是周期一的原始生成场。因而直接除以 $L$ 两个问题都不能一般解决。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 在标准形式中 $\dot I=0$、$\dot\theta_j=\partial h/\partial I_j$，故流为
+$$
+(I,\theta_1,\theta_2)\longmapsto(I,\theta_1+tI_1,\theta_2+2t)\pmod{\mathbb Z^2}.
+$$
+当 $I_1=3$，返回等价于 $3t$、$2t$ 都为整数。由于它们相减是 $t$，须有 $t\in\mathbb Z$；反过来 $t=1$ 可返回，故最小正周期为一。当 $I_1=\sqrt2$，若有正周期，则 $2t=k$ 是正整数且 $\sqrt2\,t=k/\sqrt2$ 也是整数，这与 $\sqrt2$ 无理矛盾。故这条环面上的该平移流没有闭轨；作用角坐标把流变成线性的，并没有把任何频率比变成有理数。
+
+</div>

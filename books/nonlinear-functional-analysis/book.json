@@ -59,6 +59,76 @@
       "title": "第九章　先挡住可能跑远的解，再解积分方程"
     },
     {
+      "id": "quantitative-banach-local-inverse",
+      "file": "10_quantitative_banach_local_inverse.md",
+      "title": "第十章　局部逆到底能保证多大一块目标区域"
+    },
+    {
+      "id": "global-inverse-from-uniform-contraction",
+      "file": "11_global_inverse_from_uniform_contraction.md",
+      "title": "第十一章　每一点都能局部倒推，为什么全局仍会绕回去"
+    },
+    {
+      "id": "ekeland-variational-principle-and-approximate-critical-points",
+      "file": "12_ekeland_variational_principle_and_approximate_critical_points.md",
+      "title": "第十二章　最小值没有取到，还能找到近似静止的点吗"
+    },
+    {
+      "id": "mountain-pass-and-palais-smale-compactness",
+      "file": "13_mountain_pass_and_palais_smale_compactness.md",
+      "title": "第十三章　最低的一条过山路线，为什么会给出另一个驻点"
+    },
+    {
+      "id": "uniform-convexity-and-lp-power-bounds",
+      "file": "14_uniform_convexity_and_lp_power_bounds.md",
+      "title": "第十四章　两点同在单位球里，中点能离边界多远"
+    },
+    {
+      "id": "metric-projections-and-weak-to-strong-geometry",
+      "file": "15_metric_projections_and_weak_to_strong_geometry.md",
+      "title": "第十五章　距离快到最小值时，点为什么也必须靠近"
+    },
+    {
+      "id": "maximal-monotonicity-and-minty-resolvents",
+      "file": "16_maximal_monotonicity_and_minty_resolvents.md",
+      "title": "第十六章　从多值单调关系取出一条可迭代的规则"
+    },
+    {
+      "id": "proximal-point-weak-convergence-and-inexact-steps",
+      "file": "17_proximal_point_weak_convergence_and_inexact_steps.md",
+      "title": "第十七章　每一步只是一次预解，为什么最终能找到零点"
+    },
+    {
+      "id": "browder-minty-and-monotone-galerkin",
+      "file": "18_browder_minty_and_monotone_galerkin.md",
+      "title": "第十八章　只知道非线性算子不逆向，怎样解任意给定的方程"
+    },
+    {
+      "id": "p-laplacian-stability-and-strong-galerkin",
+      "file": "19_p_laplacian_stability_and_strong_galerkin.md",
+      "title": "第十九章　弱解存在以后，怎样知道近似解的斜率也会靠近"
+    },
+    {
+      "id": "brouwer-degree-by-signed-regular-zeros",
+      "file": "20_brouwer_degree_by_signed_regular_zeros.md",
+      "title": "第二十章　从正则零点的符号构造 Brouwer 度"
+    },
+    {
+      "id": "leray-schauder-degree-by-finite-dimensional-reduction",
+      "file": "21_leray_schauder_degree_by_finite_dimensional_reduction.md",
+      "title": "第二十一章　有限维逼近怎样定义 Leray–Schauder 度"
+    },
+    {
+      "id": "simple-kernel-reduction-and-local-bifurcation",
+      "file": "22_simple_kernel_reduction_and_local_bifurcation.md",
+      "title": "第二十二章　逆算子只漏掉一个方向时，能不能从这里长出新解"
+    },
+    {
+      "id": "odd-symmetry-pitchfork-and-dirichlet-modes",
+      "file": "23_odd_symmetry_pitchfork_and_dirichlet_modes.md",
+      "title": "第二十三章　正与负两条解同时出现，三次项决定它们长在哪一侧"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

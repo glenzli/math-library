@@ -69,6 +69,56 @@
       "title": "第十一章　翻边时下降的高度，和外接圆的内外"
     },
     {
+      "id": "ribbon-subgraphs-medial-states-and-complements",
+      "file": "12_ribbon_subgraphs_medial_states_and_complements.md",
+      "title": "第十二章　带状子图的边界圈、中间图与对偶补集"
+    },
+    {
+      "id": "surface-state-polynomials-and-duality",
+      "file": "13_surface_state_polynomials_and_duality.md",
+      "title": "第十三章　曲面的状态多项式怎样保留对偶"
+    },
+    {
+      "id": "chord-interlacement-and-boundary-rank",
+      "file": "14_chord_interlacement_and_boundary_rank.md",
+      "title": "第十四章　两条带交错一次，会让边界圈少几个"
+    },
+    {
+      "id": "quasi-tree-determinants-and-genus-counts",
+      "file": "15_quasi_tree_determinants_and_genus_counts.md",
+      "title": "第十五章　一个行列式怎样数出带状花束的生成拟树"
+    },
+    {
+      "id": "weighted-matrix-tree-and-rooted-forests",
+      "file": "16_weighted_matrix_tree_and_rooted_forests.md",
+      "title": "第十六章　删去哪几行，行列式就数出以哪些点为根的森林"
+    },
+    {
+      "id": "integer-cycle-cut-lattices-and-planar-dual-groups",
+      "file": "17_integer_cycle_cut_lattices_and_planar_dual_groups.md",
+      "title": "第十七章　对偶不只保留生成树的数目，还保留哪一个有限群"
+    },
+    {
+      "id": "chip-firing-stabilization-and-least-action",
+      "file": "18_chip_firing_stabilization_and_least_action.md",
+      "title": "第十八章　筹码一堆一堆发下去，为什么顺序无关"
+    },
+    {
+      "id": "burning-test-and-recurrent-sandpile-group",
+      "file": "19_burning_test_and_recurrent_sandpile_group.md",
+      "title": "第十九章　怎样从稳定筹码中留下真正的群"
+    },
+    {
+      "id": "graph-parking-functions-and-burning-tree-bijection",
+      "file": "20_graph_parking_functions_and_burning_tree_bijection.md",
+      "title": "第二十章　把再现筹码换成停车数，怎样一边燃烧一边长出树"
+    },
+    {
+      "id": "sandpile-levels-and-tutte-activity",
+      "file": "21_sandpile_levels_and_tutte_activity.md",
+      "title": "第二十一章　筹码层数为什么能用 Tutte 多项式整张数出来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -513,3 +513,214 @@ $$
 两个顺序中，先到的解释全部、后到的不增加，故分配均为 $2/45$。两个协方差对角项为正，矩阵本身并未退化；真正失效的是联合高斯假设：零相关不能推出预测残差与旧读数独立。这里旧读数 $X_1$ 已经决定结果，但它与结果的线性协方差仍为零。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 共享时差为 $(2^{-\ell}-2^{-(\ell-1)})W=-2^{-\ell}W$，故方差 $4^{-\ell}$。完全独立重抽时两输出方差直接相加，等于 $(1+4^{-\ell})+(1+4^{-(\ell-1)})=2+5\cdot4^{-\ell}$。期望相同并不使这两个方差同量级。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** $S=\sqrt{4\cdot1}+\sqrt{1\cdot4}=4$，$S/\eta^2=16$。两层配置 $N_0=32,N_1=8$，都是整数，成本 $32+4\cdot8=64$；方差 $4/32+1/8=1/4$，正好用满。式 (10.2) 下界 $16/(1/4)=64$，说明此时整数配置也最优。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 为使 $b2^{-L}\le\epsilon/\sqrt2$，可以取 $L=\max(0,\lceil\log_2(\sqrt2 b/\epsilon)\rceil)$，所以 $L=O(\log(1/\epsilon))$。进位附加成本为 $O(2^L)=O(\epsilon^{-1})$。因为 $\beta=\gamma$，每一层对 $S_L$ 的上界是常数量级，故总成本上界 $O(\epsilon^{-2}\log^2(1/\epsilon))$，进位不是主项。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 用同一个 $Z$ 时，$\Delta_0=Z$、$\Delta_1=2Z-Z=Z$，因此 $\widehat\mu_1=2Z$，方差为 $4$。直接相加两个方差只得 $2$，漏了 $2\operatorname{Cov}(Z,Z)=2$；层内配对允许共享，本题另外在两个抽样池之间共享，违背了 (10.1) 的层独立条件。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 取第一套 $Q_\ell\equiv0$，第二套在 $\ell\le L$ 时也为零，之后恒为任意指定实数 $A$。两套给前 $L+1$ 个确定性读数相同，第一套目标为零，第二套为 $A$。让 $A$ 任意大，说明有限层读数不能推出关于极限的统一有限误差界；需要例如定量偏差条件或可核验的后续变化限制。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 平均成本为 $(1-r)\sum(2r)^\ell$，须 $r<1/2$；二阶矩为 $(1-r)^{-1}\sum(1/(8r))^\ell$，须 $r>1/8$。取 $r=1/4$ 时两几何比率均为 $1/2$，所以 $\mathbb EZ^2=8/3$、平均成本 $3/2$，乘积 $4$。此时 $\sqrt{a_\ell/c_\ell}=4^{-\ell}$，恰是 (11.4)。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 每个 $\sqrt{a_\ell c_\ell}=1$，所以平方根和发散。若二阶矩和成本都有限，则它们的乘积应支配每个 $n$ 的前 $n$ 项和平方 $n^2$，矛盾。这个论证排除了所有正概率选择，不只排除几何概率。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** $a_\ell=9^{-\ell}$，故 (11.4) 给 $p_\ell=(1-u)u^\ell$，其中 $u=1/(3\sqrt2)$，确是可求和的概率。输出为 $3^{-\ell}/p_\ell=(\sqrt2)^\ell/(1-u)$，至少两层的输出不同且两层概率都正，所以方差严格正。平方根条件成立是因为 $\sqrt{a_\ell c_\ell}=(\sqrt2/3)^\ell$ 可和；最小乘积为 $(1-\sqrt2/3)^{-2}$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 概率 $p_\ell=2^{-\ell}/2=2^{-\ell-1}$，故输出 $Z=2(-1)^K$。带符号的几何和给 $\mathbb EZ=\sum(-1/2)^\ell=2/3$；平方恒为四，$\operatorname{Var}Z=4-(2/3)^2=32/9$。可见差项各自完全无波动，也不能推出随机取一层后无方差。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 层一的差恒零，对目标不贡献；层二则贡献 $1/4$，不抽它时只抽到层零、期望为 $1$，不是目标 $5/4$。例如取 $p_0=4/5,p_2=1/5$，输出在层零为 $1/(4/5)=5/4$，在层二为 $(1/4)/(1/5)=5/4$，所以恰好无偏且没有方差。此例的两项均为正且确定，按大小比例抽才出现这一特殊抵消。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 三点对积分的权重 $hp$ 为 $(0,1/4,3/4)$，和为一。由 (12.1)，最优提议恰为 $g_*=(0,1/4,3/4)$。抽到第二点时 $h\,p/g_*=1$，第三点也为 $3\cdot(1/4)/(3/4)=1$。第一个点本来贡献零，所以不给它提议概率并不破坏这个积分的无偏性；若要估计另一个函数，仍需另查支撑。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 三点带符号的贡献为 $(-1/2,0,3/2)$，均值 $\mu=1$，绝对贡献和为二。最优提议为 $(1/4,0,3/4)$；所得加权值在第一点为 $-2$、第三点为 $+2$，因此二阶矩恰为四，方差为 $4-1^2=3$。大小可被调到恒定，但正负符号仍取到不同值，不能消掉这部分方差。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 相对均方根误差为 $\sqrt{(M_2/\mu_a^2-1)/n}$，故最少正整数样本数是 $\max(1,\lceil(M_2/\mu_a^2-1)/\epsilon^2\rceil)$。对原抽样，分子用 $1/\mu_a-1$，样本数随大 $a$ 约为 $\epsilon^{-2}\sqrt{2\pi}a e^{a^2/2}$。对 $\theta=a$，分子用 $e^{a^2}\overline\Phi(2a)/\mu_a^2-1$，约需 $\epsilon^{-2}\sqrt{\pi/2}a$。这仍随阈值增长，只是从指数变为线性。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 若 $c>-1$，由 (12.2) 和尾渐近，对数相对二阶矩的 $a^2$ 系数为
+$$
+c^2-\tfrac12(1+c)^2+1=\tfrac12(c-1)^2.
+$$
+若 $c\le-1$，$\overline\Phi((1+c)a)\in[1/2,1]$，其对数除以 $a^2$ 趋零，所以系数为 $c^2+1$。两式在 $c=-1$ 接成二。由于 $\log\mu_a^2/a^2\to-1$，对数有效恰要求相对二阶矩的这一系数为零，故只有 $c=1$。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 命题 12.3 的严格凸性证明不需要 $a>0$，仍可用。$a=0$ 时一阶导在 $\theta=0$ 为 $-H(0)=-\sqrt{2/\pi}<0$，在 $\theta=1$ 为 $2-H(1)>0$，最后一步用严格尾下界给 $H(1)<2$。所以唯一根在 $(0,1)$，也就是最优提议均值。(12.4) 的上界含 $1/(2a)$，且其推导把 $H(2a)$ 用正参数的尾界估计；不能把 $a=0$ 直接代入。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 二阶矩的平方根为二与三，所以最优分配为 $2/5,3/5$，使上界 $4/(2/5)+9/(3/5)=10+15=25$。平均分配给上界 $4/(1/2)+9/(1/2)=26$。这是由 (13.1) 保证的上界比较；如果实际分量覆盖重叠，二阶矩可能更小。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 条件在抽到右分量时，若用 $\phi/g_+$ 作权重，因该提议只支撑在右尾，其期望是单个右尾概率 $\overline\Phi(a)$；左分量的条件期望也只是单个尾概率。混合后的无条件期望仍为 $\overline\Phi(a)$，是目标 $2\overline\Phi(a)$ 的一半。正确的边缘密度在对应支撑是 $g_\pm/2$，因此必须用 $2\phi/g_\pm$。两侧若各自独立估计后相加，那是另一个估计量，不要求对样本作同样的混合平均。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 由正态比值，左尾二阶矩为
+$$
+\int_{-\infty}^{-a}\phi(x)e^{-a x+a^2/2}\,dx
+=e^{a^2}\int_{-\infty}^{-a}\phi(x+a)\,dx=e^{a^2}/2.
+$$
+右尾二阶矩为 $e^{a^2}\overline\Phi(2a)$，渐近比左尾小。由 Mills 渐近，总二阶矩除以 $(2\overline\Phi(a))^2$ 得 $(\pi/4)a^2e^{2a^2}$ 的等价式；直接按原分布抽样的相对二阶矩则为 $1/(2\overline\Phi(a))\sim\sqrt{2\pi}a e^{a^2/2}/2$。单边挪均值去估计双尾，指数代价反而更高。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 写 $B_a=e^{-U^2/(2a^2)}$，$U\sim\operatorname{Exp}(1)$。利用 $1-e^{-y}\le y$（$y\ge0$）与 $\mathbb E U^4=24$，可得
+$$
+\operatorname{Var}(B_a)\le \mathbb E(1-B_a)^2
+\le \frac{\mathbb E U^4}{4a^4}=\frac6{a^4}.
+$$
+另一方面 $e^{-y}\ge1-y$，故 $\mathbb E B_a\ge1-\mathbb E U^2/(2a^2)=1-1/a^2\ge1/2$。两式相除得到相对方差上界 $24/a^4$。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 若单边二阶矩记作 $M_2^+$，由于两支撑不交，混合密度的二阶矩正好为 $M_2^+/w+M_2^+/(1-w)=M_2^+/[w(1-w)]$。双尾概率平方是 $4\overline\Phi(a)^2$。由 (13.3)，$M_2^+/\overline\Phi(a)^2\to1$，故双尾相对方差趋于 $1/[4w(1-w)]-1$。此数非负，只有 $w=1/2$ 时为零；不均衡配额留下的随机侧别可以在越阈长度几乎无噪时仍制造方差。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**14.1。** 调整后的变量是 $(3-\beta_1-2\beta_2)Z+E$。由于交叉协方差为零，方差等于 $\operatorname{Var}E+(3-\beta_1-2\beta_2)^2$。所以恰有 $\beta_1+2\beta_2=3$ 的系数最优。第二列与第一列严格共线，任何两列调整都等价于取第一列的某个倍数，不能提供第二个减少波动的方向。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**14.2。** $\beta_*=1$，而 $\mathbb E(\widehat\beta-\beta_*)^2=1$。由于 $\Sigma=1/3$、$\sigma_*^2=4/45$，方差为 $(4/45+1/3)/m=19/(45m)$，恰是未调整的方差。尽管 $\mathbb E\widehat\beta=\beta_*$，方差账使用系数差的平方，而不是用其均值；随机误差不会相互抵消。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**14.3。** 连续极小点是 $\sqrt{4^2+4\cdot100}-4=\sqrt{416}-4\in(16,17)$，故只需比较两个整数。$n=16$ 时上界为 $(1+4/16)/84=5/336$；$n=17$ 时为 $(1+4/17)/83=21/1411$。交叉相乘 $5\cdot1411=7055<7056=21\cdot336$，所以选择 $n=16,m=84$。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**14.4。** 已知控制均值时 $\beta_*=1$，故辅助样本方案的最优系数为 $n/(m+n)$。将它代入 $(1+4(1-\beta)^2)/m+4\beta^2/n$，得到 $1/m+4/(m+n)$。当 $n\to\infty$ 时，系数趋于一，附加方差趋于零，极限为已知均值情形的 $1/m$。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**14.5。** 使用错误中心时，一项变为 $Y-\beta^\top(W-\nu-\delta)$，较正确调整量多了常数 $\beta^\top\delta$，所以均值偏差恰是 $\beta^\top\delta$，方差则不受这项常数影响。对 $m$ 份独立配对求平均，均方误差为 $\operatorname{Var}(Y-\beta^\top W)/m+(\beta^\top\delta)^2$，增加 $m$ 只会减少第一项。除非误差方向刚好与 $\beta$ 正交，偏差仍然保留。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1。** 由公式得 $(9/10)(1+2/6)=6/5$。系数已知时调整后只剩 $\mu+\varepsilon_i$，十份均值方差为 $9/10$。复用拟合后的方差为其 $4/3$ 倍；增加部分来自需要估计斜率，而非改变了输出残差的真实方差。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2。** 斜率误差是 $(\varepsilon_1-\varepsilon_2)/(C_1-C_2)$，截距误差是
+$$
+\frac{\varepsilon_1+\varepsilon_2}{2}
+-\frac{(C_1+C_2)(\varepsilon_1-\varepsilon_2)}{2(C_1-C_2)}.
+$$
+在第二项中，$C_1+C_2$ 与 $C_1-C_2$ 因联合高斯且协方差零而独立，噪声也与设计独立，故第二项绝对值的期望含正的有限因子乘 $\mathbb E|C_1-C_2|^{-1}=\infty$（正态密度在零处为正）。第一项有有限绝对值期望，所以由三角不等式知总误差也不绝对可积。对固定设计，噪声对称且中心为零；但缺少绝对可积性，不能把这个逐设计结论提升为通常意义的无条件无偏。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3。** 用中心化变量 $\widetilde C=C-\nu$ 作回归时，截距代表在真均值处的预测值。若改成 $D\widetilde C$，则令原斜率 $\beta$ 替换为 $D^{-\top}\beta$ 即得到每个点相同的拟合值与同一个截距，最小二乘问题完全等价。若以样本均值代替未知 $\nu$，所有样本中心化控制恰好平均为零，回归截距必等于 $\bar Y$，不再有 $\bar Y-\widehat\beta^\top(\bar C_{\rm original}-\nu)$ 的方差调整。这个操作改变了我们选择用哪一点作参考，不能从可逆线性坐标不变性推出。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4。** 拆分方差为 $(2/30)(1+4/14)=3/35$。全样本一次回归方差为 $(2/50)(1+4/44)=12/275$。全样本回归在本模型下较小；计算用了真均值已知、独立高斯控制、正确线性条件均值以及独立同方差噪声。若真实均值关系非线性，拆分的无偏性仍可由第十四章保证，而复用不一定无偏。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5。** 所求比值为 $1+d/(n-d-2)$。若 $d/n\to a<1$，分子分母同除以 $n$ 得极限 $1+a/(1-a)=1/(1-a)$。若 $n-d=k>2$ 固定，则方差为 $\sigma^2/n+\sigma^2(n-k)/(n(k-2))\to\sigma^2/(k-2)$。此时虽然样本数无界，但保留给估斜率以外的自由度恒定，所以均值估计不会因增加总样本数而达到零方差。
+
+</div>

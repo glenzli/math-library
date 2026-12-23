@@ -661,3 +661,452 @@ $$
 **解 11.5。** 给 $\Gamma\Rightarrow C$ 增加前提 $r$ 用引理 10.2 即可。反过来，用推论 10.4 把 $\Gamma,r\Rightarrow C$ 的证明写成无切树。沿树从根向上，除单独的前提 $r$ 外，所有公式都不含 $r$；更具体地，所有后件都不含 $r$：右规则只分解已有后件，左规则的主式必为蕴涵，不可能是原子 $r$，因而取出的两个分量也不含 $r$。所以没有一片叶子用 $r$ 来证明后件，也没有左规则选 $r$ 为主式。删除每个前件集合中的 $r$ 后，初始式的归属关系仍真，两种规则也都能原样接上，得到 $\Gamma\Rightarrow C$ 的树。此论证假设 $r$ 在端序列的其余公式中完全不出现，而不只是它没有单独列为另一个前提。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** 一棵树为
+$$
+\frac{\displaystyle\frac{p\Rightarrow p}{\Rightarrow p,\neg p}}
+     {\Rightarrow p\lor\neg p}.
+$$
+最上是共有原子 $p$ 而闭合；从第一行到第二行用右否定，将左侧的 $p$ 变成后件的 $\neg p$，右边原有的 $p$ 保留；最后用右析取配成一个公式。中间的后件同时有 $p,\neg p$，正是单后件系统不允许的步。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 第一步的前提是 $p,p\to q,q\to r\Rightarrow r$。拆左侧 $p\to q$ 得 $p,q\to r\Rightarrow r,p$ 与 $p,q,q\to r\Rightarrow r$。前者两边都有 $p$，闭合；后者拆 $q\to r$，得 $p,q\Rightarrow r,q$ 与 $p,q,r\Rightarrow r$，又分别由共同的 $q$ 和 $r$ 闭合。将这些叶子按原规则向下合并，即得到所问的无切树。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 拆开右蕴涵得 $q,p\to q\Rightarrow p$，再拆左蕴涵得 $q\Rightarrow p,p$ 与 $q,q\Rightarrow p$。任选一片叶子，都可取 $q$ 真、$p$ 假使左全真、右全假。在这个赋值下，$p\to q$ 为真而 $q\to p$ 为假，所以原相继式确实无效。两个分支都给同一赋值是本题的特例，判定不要求每片叶子都能反驳。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** $w_0$ 不强迫 $p$，因为给模型的原子强迫只在 $w_1$。直觉主义下 $w_0$ 强迫 $p\to\bot$ 要求每个 $w\ge w_0$ 一旦强迫 $p$ 就强迫 $\bot$，但 $w_1$ 强迫 $p$ 而不强迫 $\bot$，所以这一蕴涵也不在 $w_0$ 强迫。只有已经强迫某一个分支时，状态才强迫析取，所以 $w_0$ 不强迫 $p\lor\neg p$。无矛盾：练习 12.1 的系统是经典二值多后件，模型和推理规则均不要求支持直觉主义的单后件强迫语义。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 前一个相继式由叶子 $p,q\Rightarrow p$ 经左合取得出，后一个由叶子 $p\Rightarrow p,r$ 经右析取得出。将 $p$ 当作切公式，前式后件的 $p$ 与后式前件的 $p$ 一起消去，得 $p\land q\Rightarrow p\lor r$。直接的无切树可写为
+$$
+\frac{\displaystyle\frac{p,q\Rightarrow p,r}{p\land q\Rightarrow p,r}}
+     {p\land q\Rightarrow p\lor r}.
+$$
+叶子由共有的 $p$ 闭合；两步依次是左合取和右析取。出现的公式只有 $p,q,r,p\land q,p\lor r$，全部是结论的子公式，不需要任何表外公式。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解答。** 代 $p=0$ 时第一析取支为假，第二支等价于 $r$；代 $p=1$ 时第二支为假，第一支等价于 $q$。故存在补全对应 $D_{\{p\}}A\equiv q\lor r$，全体补全对应 $U_{\{p\}}A\equiv q\land r$。取 $I=q\lor r$。使 $A$ 为真便有 $q$ 或 $r$ 为真，故 $A\models I$；使 $I$ 为真也自动使 $q\lor r\lor s$ 为真。$q,r$ 恰是两边的共同字母，$I$ 只用它们。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解答。** 先作 $D_J$ 后，内部公式不含 $J$ 中任何字母，故外层 $D_H$ 实际只可能改变 $H\setminus J$ 中的值。对 $H\cup J$ 外的任意赋值，先存在一种在 $H\setminus J$ 的补全，再存在一种在 $J$ 的补全，与存在一种在它们的并 $H\cup J$ 的补全等价。因此 $D_H D_J A$ 与 $D_{H\cup J}A$ 等价。对两个 $U$ 用相同的拼接，但把“存在一种”全换成“所有”，结论同样成立。
+
+取所给的 $A$ 时，$A$ 为真恰当 $p,q$ 真值相等。任给固定的 $p$，都有 $q$ 使它们不等，所以 $U_{\{q\}}A$ 恒假，再作 $D_{\{p\}}$ 仍恒假。反过来，对任意 $q$，都可选 $p=q$ 使 $A$ 为真，所以 $D_{\{p\}}A$ 恒真，再作 $U_{\{q\}}$ 仍恒真。这说明两个同向的存在操作可合并，却不能随意交换存在和全称的次序。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解答。** 固定 $H$ 外的赋值。存在一份补全使 $A\lor C$ 为真，恰是存在补全使 $A$ 真或者存在补全使 $C$ 真，因此 $D_H(A\lor C)\equiv D_H A\lor D_H C$。所有补全使 $A\land C$ 真，恰是所有补全使 $A$ 真且所有补全使 $C$ 真，所以 $U_H(A\land C)\equiv U_H A\land U_H C$。
+
+反例取 $H=\{p\}$，$A=p,C=\neg p$。两支各自都有某份真补全，故 $D_H A\land D_H C$ 为真；但同一补全不能使 $p\land\neg p$ 为真，故 $D_H(A\land C)$ 为假。另一方面每份补全都使 $p\lor\neg p$ 为真，故 $U_H(A\lor C)$ 为真；但 $U_H A,U_H C$ 分别为假，其析取仍为假。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解答。** 若 $A$ 可满足且 $B$ 不是重言，先选一份在 $A$ 的字母上使 $A$ 为真的赋值，再选一份在 $B$ 的字母上使 $B$ 为假的赋值。两份分配的字母集合不交，所以可拼成一个使 $A$ 真而 $B$ 假的赋值，矛盾。故两种情形至少发生一种。若 $A$ 不可满足，取 $I=\bot$，两步蕴涵都成立；若 $B$ 重言，取 $I=\top$，两步也成立。若二者都发生，则这两个常量及与其中某个常量等价的无字母公式都可以作插值式；按经典等价恰有真、假两类。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解答。** 所有字母 $p,q$ 都是共同字母。链 $p\land q\models p\models p\lor q$ 成立，因而链中的左端、中间和右端都满足两边蕴涵。取 $p=1,q=0$ 可区分 $p\land q$ 与 $p$；取 $p=0,q=1$ 可区分 $p$ 与 $p\lor q$；后一个赋值也区分 $p\land q$ 与 $p\lor q$。没有矛盾：Craig 插值式只需夹在这一对已给定的 $A,B$ 之间，而定理 13.1 说的是对所有 $H$-自由后果都具有同一种强度的公式，当中最强的后果在等价意义下唯一。本题 $H$ 为空，那个最强后果就是 $A$；另两个 Craig 插值式并未承诺保留 $A$ 的所有后果。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** 深度零只有 $c$，所以 $N_0=1$。深度至多 $d+1$ 的项按最外符号分成互不相交的三类：一个常量、$N_d$ 个一元函数项和 $N_d^2$ 个有序二元函数项。故 $N_{d+1}=1+N_d+N_d^2$，得 $N_1=3,N_2=13$。二元函数的两个输入位置有序；交换位置会改变语法树，语言里也未假设 $g$ 交换，所以所列两项不同，不能合并。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** 取四条地公式
+$$
+P(c),\quad P(c)\to P(f(c)),\quad
+P(f(c))\to P(f(f(c))),\quad \neg P(f(f(c))).
+$$
+前两条迫使 $P(f(c))$ 真，再传到 $P(f(f(c)))$ 真，和末条矛盾。若删第一条过渡式，令 $P(c)$ 真而 $P(f(c)),P(f(f(c)))$ 假，剩下都真；若删第二条过渡式，令 $P(c),P(f(c))$ 真、$P(f(f(c)))$ 假，也满足剩余各式。其余未出现原子可任取真值。这里的可满足性只针对删减后的有限地实例，不是声称原全称句也在这些局部赋值下成立。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** 对任意闭项 $t$，$t$ 与 $f(t)$ 的语法树不同，因为后者多一个根节点。所以赋 $P(t)$ 真、$P(f(t))$ 假，可反驳该项的唯一见证式；任何一项都不可能永真。正文已用 $c,f(c)$ 给了两份的永真析取，所以两份是最小数目。在每一个结构里，两份中的至少一份为真，但哪一份为真可随结构变化。存在有效性只需要每个结构有某一见证，不需要同一个闭项在所有结构里作见证。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** 论域用 $c,f(c),f^2(c),\ldots$，函数 $f$ 使指数加一。令 $P,Q$ 都恰在指数至少为一的项上为真。对 $x=c$，第一句由 $Q(f(c))$ 为真而成立；对所有其他项则 $P(x)$ 已为真。第二句在 $c$ 处成立，第三句因 $Q$ 与 $P$ 同真同假而成立。再加 $\neg P(f(c))$ 后，只需取
+$$
+P(c)\lor Q(f(c)),\quad \neg P(c),\quad
+Q(f(c))\to P(f(c)),\quad \neg P(f(c)).
+$$
+第一二式迫使 $Q(f(c))$ 真，第三式迫使 $P(f(c))$ 真，与第四式冲突。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** 若把三个原子 $c=d,P(c),P(d)$ 当独立字母，可分别赋真、真、假，于是三个公式一起真。但在标准等号的结构里，$c=d$ 要求两个名词解释为同一个个体；一元关系 $P$ 对同一个个体不能既真又假。被忽略的是相等个体可互相替换而不改变关系真值，即关系必须尊重等号同余。这一例子恰说明无等号的项模型不能直接照搬。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解答。** 按外层 $f$ 拆成 $x=g(z)$ 和 $g(y)=g(a)$，再由后一式得 $y=a$。两次消元不改 $z$，所以最一般合一器可取 $[x\mapsto g(z),y\mapsto a]$；任何合一器还可对 $z$ 作代换，但前两式已决定 $x,y$ 在该代换下的值。加上 $z=x$ 后，用第一项消元将它变成 $z=g(z)$，发生自身出现在真子项中的冲突，所以没有有限项合一器。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解答。** 第一步用 $p\lor q$ 与 $\neg p\lor r$ 对 $p$ 归结，得到 $q\lor r$。第二步用 $q\lor r$ 和 $\neg q$ 对 $q$ 归结，得到单位子句 $r$。末步用 $r$ 与 $\neg r$ 对 $r$ 归结，得到 $\Box$。每一步都是上一结果与一条原始子句组成的新根，按这个顺序连接即得到所需有限归结树。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解答。** 第一步对 $Q(f(x))$ 与 $\neg Q(f(y))$ 归结。对应的原子方程经拆解成为 $x=y$，可取合一器 $[y\mapsto x]$，余部为 $\neg P(x)$。第二步拿它与 $P(c)$ 归结，用 $[x\mapsto c]$ 得 $\Box$。第一步只是一个关于变量的关系，无须指定某个项深；第二步才由原事实 $P(c)$ 固定代换。若回头写地版本，只需要 $c$ 与 $f(c)$，没有从更深项中选见证的步骤。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解答。** 在非空论域任选一个元素 $a$，把第一条的两变量都赋成 $a$，得 $P(a)$；第二条的两变量同样赋成 $a$，得 $\neg P(a)$。所以不可满足。因子化分别用 $[y\mapsto x]$ 和 $[v\mapsto u]$，得到单位式 $P(x)$ 和 $\neg P(u)$，再用 $[u\mapsto x]$ 归结出 $\Box$。
+
+若不用因子化或独立代换，归纳证明每个得出的子句仍由两个以不同变量为参数的一元文字组成。开始两式如此。两父式的变量先重命名为不交，消掉的两个枢轴变量合一而从式中删除；两个剩余变量均没出现在合一方程里，不会被该规则改动，仍互异，所以仍有两个不同文字。即使极性相反，也不能合成一个字面相同的文字。归纳便排除了空子句。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解答。** 地父式分别是 $P(c)\lor A(d)$ 和 $\neg P(c)\lor B(c)$，对 $P(c)$ 归结得 $A(d)\lor B(c)$。在变量层先以 $[x\mapsto y]$ 因子化第一式为 $P(y)\lor A(z)$，再以 $[u\mapsto y]$ 与第二式归结，得母子句 $A(z)\lor B(y)$。用 $z=d,y=c$ 得到指定的地归结式。若不因子化而直接以 $[u\mapsto x]$ 归结，结果为 $P(y)\lor A(z)\lor B(x)$，用给定的地代换仍留着 $P(c)$。这恰是地层原先合并了两份正枢轴所造成的差别。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解答。** 整数平移 $n\mapsto n-5$ 把右侧的 $2,5$ 分别送到左侧的 $-3,0$，并保序，逆平移也保序，所以它是约化之间的同构。这一步只比较共同语言加两个共用名字，未给右边加左侧私有的 $c$。经重标号可把共用元素记为 $A=\{-3,0\}$。在右图中，$u=3,v=4$ 见证所要求的有限次序条件；平移后可在左边解释这两个新名字为 $-2,-1$，确有 $-3<-2<-1<0$。左图里私有常量 $c=0$ 和全部旧名字无需改变。这也表明共用名字要逐项固定，不能只说两份无参数理论一样。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解答。** 两个两点集合在纯等号语言下同构，因而初等等价。取其中一个作联合结构，两个双射都是初等嵌入。另一方面，任何接受任一初等嵌入的结构都满足原集合中的句子 $\exists x\exists y\,(x\ne y\land\forall z\,(z=x\lor z=y))$，因而仍只有两点。两个嵌入都是单射，各自的像已占满论域，所以不仅不能互不相交，而且像必相同。定理没有把「各自保真」加强成「各自使用不同的新点」。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解答。** 对每个 $a\in A$ 加一个全新的公共常量 $d_a$，在第 $i$ 侧解释为 $f_i(a)$。对扩展公共语言的任意句子，只会用到有限多个这样的名字。把名字换回参数位置后，它在该侧的真值等于原公式在 $\mathcal A$ 的相应参数处的真值，因为 $f_i$ 初等。因此两侧的扩展公共约化初等等价。用定理 16.4 得到联合结构与两侧初等嵌入 $h_i$，并保持每个 $d_a$ 的解释，故 $h_1(f_1(a))=d_a^{\mathcal C}=h_2(f_2(a))$。最后忘掉新名字，两侧对原语言的初等性仍成立，且等式仍保持。这里名字不是要求先从集合上把两个像硬视为同一部分，而是将接合后要成立的相等写进语言。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解答。** 左侧引入常量 $a,b$，要求 $a\ne b$ 和 $\forall x\,(x=a\lor x=b)$；两式合起来恰好规定论域为两点。右侧另引入常量 $u,v,w$，要求 $u\ne v\land u\ne w\land v\ne w$，因而至少要三点。分别取两点、三点模型即可验证各自与「至少两点」相容；合在一起则三枚右侧名字在两点中两两不同，不可能。共同理论没有决定「至少三点」这个共同语言句子的真值，不完备；也不可能补成与两侧均相容的完备理论。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解答。** 每个阶段上的次序和偶数谓词正是下一阶段解释的限制，所以旧元组的原子真值（包括等式）到并中完全相同。考虑 $\exists x\,(P(x)\land\forall y\,(P(y)\to(y=x\lor y<x)))$。在第 $n$ 阶段取 $x=2\lfloor n/2\rfloor$，它是最大偶数，因而满足。并的论域为 $\mathbb N$；每个偶数 $x$ 都还有更大的偶数 $x+2$，所以原句为假。并的解释确实相容，缺失的是引理 16.3 中将量词范围变化产生的新信息传回前面阶段的初等性。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**练习 17.1 解答。** 左式要求 $a$ 的值属于 $P$ 而 $b$ 的值不属于 $P$，故两值不同。取 $\theta=\exists x\exists y\,(x\ne y)$，左式蕴含它。若 $\theta$ 成立，那么无论 $U$ 的解释如何，右边蕴含式的后件都成立。所用非逻辑词汇为空。若改成非空，在一个单元素结构里令 $U$ 含唯一元素，前件真、后件假，故非空不能推出右式。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**练习 17.2 解答。** 有理数次序满足 $\forall x\forall y\,(x<y\to\exists z\,(x<z\land z<y))$，整数因 $0<1$ 且无中间整数而不满足它；相应否定属于整数的完备理论，故二者合起来不一致。任一全称句在一边失败时，取一组反例元组。元组的不同分量按严格次序排成有限链，在另一边任选相同长度的递增链（两边都含任意长的有限链），再按原来的重复位置赋值。原子比较与等号都相同，整个无量词矩阵仍假，给另一边的反例；换边同理。因此两者有相同的全称真句。它们各自的共同语言全称后果也就是这些句子。只取左方全称后果时，右方原模型已经满足全部这些后果，不可能像定理的证明那样找到有限矛盾。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**练习 17.3 解答。** 右式自己是插值句：$c$ 的值可直接作为存在见证，且右式只有两边共有的 $R$。公共语言没有常量或函数，故它的项只能是变量。无量词闭句不能包含自由变量，因而既无 $R$ 原子也无等式原子可用；若允许原始 $\top,\bot$，仅由它们造出的无量词句也只可能恒真或恒假。恒假不能由可满足的左句推出，比如取单点且 $R$ 为全体；恒真不能推出右式，比如取单点且 $R$ 为空。故不存在无量词插值句。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**练习 17.4 解答。** 在通常的自然数上，$P(0)$ 固定起点，递推式迫使 $P(n)$ 当且仅当 $n$ 为偶数，归纳确定全部值。另取两个带标签的分量，论域为 $(\{0\}\times\mathbb N)\cup(\{1\}\times\mathbb Z)$，常量 $0$ 解释为 $(0,0)$，$S$ 在各分量中只把第二分量加 $1$。两个扩张在自然数分量上都取偶数；在整数分量上，第一个取偶数，第二个取奇数。每个分量下一点正好切换真假，两扩张都满足公理且在 $(1,0)$ 不同。原理论没有要求每个元素都在从 $0$ 出发的有限后继链上，因而仅在一个约化上观察到唯一性，不等于隐式定义。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**练习 17.5 解答。** 引入新的二元谓词 $G$，加图公理 $\forall x\exists y\,G(x,y)$ 和 $\forall x\forall y\forall z\,((G(x,y)\land G(x,z))\to y=z)$。在满足这两条的结构中，$G$ 是某个全定义一元函数的图。递归将每个原语言的项 $t$ 翻成「$t$ 的值为 $z$」的公式 $V_t(z)$。变量和常量直接写 $z=t$；若 $t=f(s)$，则写 $\exists w\,(V_s(w)\land G(w,z))$；若 $t=g(s_1,\ldots,s_m)$ 且 $g$ 在 $L$ 中，则先用互异新变元 $w_1,\ldots,w_m$ 分别表达各子项的值，再合取 $z=g(w_1,\ldots,w_m)$ 并对这些见证量化。变量都避开原参数。对项归纳，图公理使每个 $V_t$ 在任一赋值下恰挑出原项的值。
+
+每个原子公式先存在量化出相应的项值，然后在这些值上用原关系或等号；联结词与量词保持，只进行必要的改名。对公式归纳，译后真值与原公式在图所对应函数下的真值一致。因此将 $T$ 全部翻译并加入图公理，得到的 $T^G$ 的 $G$-扩张恰对应原来的 $f$-扩张。由假设，每个 $L$-约化至多有一个这样的图。Beth 定理给出 $L$-公式 $\gamma(x,y)$ 显式定义 $G$；给任一原 $T$-模型配上其函数图便有 $y=f(x)\leftrightarrow\gamma(x,y)$。这个论证只产出定义值的公式，不产出代表 $f$ 的旧语言项。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解答 18.1。** 原式的外层是应用，但其函数位置 $(\lambda x.x)(\lambda y.y)$ 自己是应用而非抽象。因此外层用 (18.2) 最后一行，函数位置在发展时化成 $\lambda y.y$，得到
+$$
+M^\star=(\lambda y.y)a,\qquad (M^\star)^\star=a .
+$$
+第一步发展前，最外层不是红式；当函数位置刚化成抽象时，才在最外层新生成了红式 $(\lambda y.y)a$，所以它要留到下一次发展才处理。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解答 18.2。** 因 $y$ 在 $N,N'$ 内自由出现，须先把 $M$ 与 $M'$ 的外层 $\lambda y$ 一并改名为新标记 $b$。于是
+$$
+M[N/x]=\lambda b.(\lambda z.z)((\lambda u.u)y),\qquad
+M'[N'/x]=\lambda b.y .
+$$
+在体中使用平行 β 规则：$(\lambda u.u)y\Rightarrow y$，同时缩掉应用 $(\lambda z.z)((\lambda u.u)y)$ 的根，得 $y$；在外层接回抽象规则得 $\lambda b.y$。若不起新名，把这个实参直接放进 $\lambda y$ 的体中，就会捕获原来自由的 $y$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解答 18.3。** 先用应用的平行规则保留外层，但在体中把 $(\lambda z.z)x$ 缩成 $x$，在实参中把 $(\lambda w.w)a$ 缩成 $a$，给 $B=(\lambda x.x)a$。另一条路径用平行 β 的根部规则，却让体、实参自反，得到 $C=(\lambda z.z)((\lambda w.w)a)$。由于完全发展的体为 $x$、实参为 $a$，所以 $M^\star=a$。$B\Rightarrow a$ 仅缩根，$C\Rightarrow a$ 则在缩根时也把实参红式缩成 $a$。最初通向 $B$ 的边也同时做了两个内部红式；这里的平行一步不等于普通一步。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解答 18.4。** 第一式先缩最外层的恒等函数应用得 $f((\lambda y.y)b)$，再缩实参得 $fb$。第二式缩实参中的 $(\lambda y.b)c$ 也得 $fb$，因而二者确实 β 等价。若第二式中的自由 $b$ 换成 $a$，相同计算给正规式 $fa$。$f,b,a$ 都是自由标记，且 $b\ne a$，故 $fb$ 与 $fa$ 不能靠绑定改名变成同一式。由 Church–Rosser 的正规式唯一性，改字后的两式不 β 等价。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解答 18.5。** 直接缩根，$(\lambda z.a)\Omega\to_\beta a$，实参被丢去。另一条路只缩实参内部 $(\lambda x.xx)(\lambda x.xx)$ 的根；缩约后的实参又是 $\Omega$，所以可以重复同一个合法的子式缩约无穷多次。Church–Rosser 比较的是有限路径的终点，不保证某个无限过程自行停下。第二条路径上任一有限前缀的终点仍是 $(\lambda z.a)\Omega$（至多差绑定改名），从那里缩外层一步就得到原来的正规式 $a$。
+
+</div>
+
+[返回第十八章习题](18_parallel_beta_confluence_and_complete_developments.md#习题)
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解答 19.1。** 先做整式的 β，得到 $(\lambda y.y)z$，再做一次 β 得 $z$。先缩函数位置中的 $\lambda x.(\lambda y.y)x$，其中 $x$ 不在 $\lambda y.y$ 中自由出现，所以可做 η，也立即得到 $(\lambda y.y)z$，再一次 β 得 $z$。若 $z$ 的类型为 $A$，取 $x,y:A$，两个函数位置都有类型 $A\to A$，两条规约边都保类型，因而仍是同一个峰。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解答 19.2。** 先缩根部 β 时，实参被放入两处：
+$$
+(g(\lambda y.h\,y))(\lambda y.h\,y).
+$$
+两个 η 红式分别缩掉，得到 $(g h)h$。先缩实参的 η 时，得到 $(\lambda x.(g x)x)h$，再做一次 β 也得到 $(g h)h$。所以在 (19.2) 中从 β 结果一边要走两次 η，从 η 结果一边只走一次 β；不是把原来的一步 η 不加区别地恰好搬到某一个位置。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解答 19.3。** 体内的 β 红式给 $\lambda x:P.f\,x$。它的头变量 $f$ 不是抽象，故这里已经没有 β 红式。外层符合 η 条件（$x$ 不在 $f$ 中自由出现），缩后得 $f$；$f$ 已无两种红式，所以是短正规式。$\lambda x:P.f\,x$ 与 $f$ 的 β 正规式分别是抽象和变量，不相同，故不 β 等价；但它们之间恰有一次 η，故 βη 等价。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解答 19.4。** $f\,g$ 的剩余类型是 $P\to Q$，故补一个新参数 $x:P$；已有实参 $g:P\to Q$ 自己也展开为 $\lambda y:P.g\,y$。因此长式是
+$$
+\lambda x:P.\,f(\lambda y:P.g\,y)\,x .
+$$
+先收缩实参中的 η 红式得 $\lambda x:P.(f\,g)x$，再缩外层便得 $f\,g$；也可以反过来。头变量是 $f$，实参 $g$ 是变量，结果本来就没有 β 或 η 红式，是所求短式。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解答 19.5。** $U$ 没有 β 红式；内层 $\lambda x.g(gx)$ 的体的最后一个实参是 $gx$，不是 $x$ 本身，所以也不是 η 红式。外层体是抽象，同样不是 η 红式，故 $U$ 就是其短正规式。$V$ 缩其体中的 β 红式得到 $U$，无须再缩。$W$ 的体只是变量，没有任何红式，因此它的短正规式就是 $W$。三者中只有 $U,V$ 可转换；它们的短正规式与 $W$ 在绑定改名下仍不同。
+
+</div>
+
+[返回第十九章习题](19_eta_commutation_and_canonical_typed_forms.md#习题)
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 令 $x$ 的类型为 $\alpha$、$g x$ 的类型为 $\beta$、$f(g x)$ 的类型为 $\gamma$。两个应用依次要求 $g:\alpha\to\beta$、$f:\beta\to\gamma$。除这两条形状约束，没有任何等式要求 $\alpha,\beta,\gamma$ 相同或固定到某个刚性原子。因此按抽象顺序，主类型是
+$$
+(\beta\to\gamma)\to(\alpha\to\beta)\to\alpha\to\gamma.
+$$
+任意独立选取这三个简单类型，均可按两个应用再三个抽象构造推导。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 设 $x:\alpha$，内层应用 $f x$ 的类型为 $\beta$，外层为 $\gamma$。同一个自由名字 $f$ 必须同时满足 $f:\alpha\to\beta$ 与 $f:\beta\to\gamma$，由箭头分解得到 $\alpha=\beta=\gamma$。主对的上下文为 $x:\alpha,f:\alpha\to\alpha$，结果为 $\alpha$。若固定上下文 $x:p,f:p\to q$，内层给 $q$，外层却需要实参为 $p$，从而必须合一 $q=p$。两者是互异刚性原子，该等式无法满足。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 两个 $x$ 的出现位置尽管各有节点变量，却都从同一绑定位置取类型 $\alpha$。设最终应用结果为 $\beta$，则第一处应用 $f x$ 必须还接收一个 $\alpha$，所以其类型是 $\alpha\to\beta$。因此 $f:\alpha\to(\alpha\to\beta)$，两个抽象后得到
+$$
+(\alpha\to(\alpha\to\beta))\to\alpha\to\beta .
+$$
+节点位置的编号不要求相等；相等来自变量规则 $\tau_s=\beta_x$ 作用在两个位置上共享同一个 $\beta_x$。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 第一式的应用要求 $\beta_x=\beta_x\to\gamma$，无论如何填 $\gamma$，右侧都真包含左侧元变量，出现检查拒绝这个有限类型等式。第二式中，左边 $\lambda f.\lambda x.f x$ 有类型 $(\alpha\to\beta)\to(\alpha\to\beta)$，右边恒等式有类型 $\delta\to\delta$。最外层应用只要求 $\alpha\to\beta=\delta\to\delta$，拆开后是 $\alpha=\delta,\beta=\delta$，没有变量被强制与含它的真复合类型相等。最终类型为 $\delta\to\delta$，$\delta$ 可任填。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 把式写为 $(\lambda u.y)x$，使 $u$ 与根应用右边的自由 $x$ 不同。初取 $x:\alpha,y:\beta,u:\gamma$，抽象类型为 $\gamma\to\beta$，根应用要求 $\gamma=\alpha$，所以主对为 $x:\alpha,y:\beta\vdash (\lambda u.y)x:\beta$。若只保留 $\lambda u.y$，不再有应用约束，主对是 $y:\beta\vdash\lambda u.y:\gamma\to\beta$，$\gamma$ 自由。额外给上下文 $x:p$ 只作弱化；$x$ 已不在式中自由，不会重新制造 $\gamma=p$ 的等式。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 展开是 $(\lambda x.x)(\lambda y.y)$，两个绑定位置互异。左恒等式可以取类型 $\alpha\to\alpha$，右恒等式取 $\beta\to\beta$，应用要求 $\alpha=\beta\to\beta$，结果即 $\beta\to\beta$，这就是主模板。相反在 $(\lambda i.i\,i)(\lambda x.x)$ 中，内部 $i\,i$ 的两个位置共享同一绑定类型 $T$，要求 $T=T\to U$，出现检查立即失败。后一未规约的纯式无类型，并不妨碍它规约后得到第一式；给定类型下的归约保型不能倒过来推。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 第一处 $i$ 用实例 $p\to p$，使 $i x:p$；第二处 $i$ 用 $q\to q$，使 $i y:q$。因此 $k(i x):q\to r$，全式结果为 $r$。如果给这两处一个同一固定类型，两处各自必须接受 $p$ 与 $q$ 的实参，因此这个类型的输入部分必须既是 $p$ 又是 $q$；这与它们是互异刚性原子矛盾。区别不在于变量对位置的重命名，而在于用共享单型表还是在每处实例化主模板。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** $j$ 没有在主体出现，故展开仍是 $\lambda y.y$，有主类型 $\alpha\to\alpha$，单查这一项会错误放行整个定义块。该语言规定先检查所有定义；$j$ 的右端中 $x$ 同时是函数和实参且共享绑定类型，要求 $T=T\to U$，没有有限类型解。因此块被拒绝。定理 21.2 中“每个右端先有类型”的前提正排除了这个例子。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** $M$ 的函数体就是自由的 $x:p$，因此虽然 $y$ 的类型可以任意选，结果恒为 $p$。应用到 $z:q$ 时必须令输入为 $q$，所以 $M z:p$，不能把结果改成 $q$。定理 21.2 逆向使用的加强步骤依赖副本闭合：它能从每份注解删去普通外部上下文。这里 $x$ 在副本里确实自由，删去 $x:p$ 会让变量规则无法查表，故把结果类型拿出来任填的做法没有根据。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 从左到右第一个 $x$ 是 $i x$ 的自由实参，给定为 $p$；$\lambda x.x$ 的 $x$ 则由它自己的抽象绑定，可先改名为 $w$。第一处恒等式用 $p\to p$，第二处用 $(q\to q)\to(q\to q)$（$q$ 任取），$k$ 用 $p\to(q\to q)\to p$，结果为 $p$。$N$ 有四个应用节点、五个变量叶子和一个抽象节点，共十个。$i$ 的定义有两个节点，被复制两次；$k$ 的定义有三个节点，被复制一次，因此多 $2(2-1)+(3-1)=4$ 个节点。展开可写为
+$$
+((\lambda u.\lambda v.u)((\lambda a.a)x))((\lambda b.b)(\lambda w.w)).
+$$
+左边第一个参数组合大小为四，右边组合大小为五，$k$ 的副本大小为三，再加最外两层应用是十四，与节点公式相符。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**习题 22.1 解。** 用初始式 $r\vdash r$ 与 $q\vdash q$ 作第一次 $\otimes R$，得 $r,q\vdash r\otimes q$，该步分割为 $\{r\},\{q\}$。再与 $p\vdash p$ 作第二次 $\otimes R$，分割为 $\{p\},\{r,q\}$，得到 $p,r,q\vdash p\otimes(r\otimes q)$。上下文是多重集，先将左侧的 $p,q$ 用 $\otimes L$ 合成 $p\otimes q$，留下 $r$ 再用一次 $\otimes L$，便得到所求，没有出现任何切。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**习题 22.2 解。** 第一条的前件权为 $e_p$，后件权为 $2e_p$，不等；若从 $p$ 得两份 $p$ 交给两个张量子证明，所做的正是把一次出现复制成两次。第二条前件权为 $e_p+e_q$，后件权为 $e_p$，同样不等；若只用 $p\vdash p$ 却宣称还有可随意丢掉的 $q$，用的是前件一般弱化。这两种操作都不是本章规则。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**习题 22.3 解。** $w(p\multimap p)=0=w(1)$，并且 $w(p\otimes(p\multimap1))=e_p+(0-e_p)=0$，所以两条都权值相等。若第一条可证，由切消去有无切证明。目标为单位与前件类型不同，不能是初始式，非空前件不能做 $1R$；唯一可能末规则是 $\multimap L$。此规则第一个前提须为 $\vdash p$（去掉主公式后剩空前件），但空前件的原子后件无任何末规则。第二条也是无切时只能以 $\otimes R$ 结束，两边都分到空前件，其中第一边又须是 $\vdash p$，同样不可能。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**习题 22.4 解。** 第一份证明的结尾由 $p\vdash p$、$q\vdash q$ 合张量，第二份结尾在前件拆张量，立于 $p,q\vdash q\otimes p$；它是由 $q\vdash q$ 和 $p\vdash p$ 合张量得到的。对两个主规则做降阶，先把第一份证明中的 $q\vdash q$ 按 $q$ 切进第二份的前提，再按 $p$ 切入 $p\vdash p$。被切入的两份都是初始式，对应的资源出现原样留下，两切都可删除，直接保留 $\otimes R$ 得到的 $p,q\vdash q\otimes p$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**习题 22.5 解。** $\vdash p\multimap p$ 来自对 $p\vdash p$ 的 $\multimap R$。另一树用 $\multimap L$，其第一个前提是来自额外的 $p$ 的 $p\vdash p$，第二个前提是接收函数输出的 $p\vdash p$。主切先把第二份证明的第一个前提按原子 $p$ 切入第一份证明的 $p\vdash p$，得到 $p\vdash p$；再按输出原子 $p$ 切进第二份的第二个前提。两切均比原蕴涵简单，且初始式切立即消失，最后只有一份 $p\vdash p$。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**习题 23.1 解。** 由 $y:B\vdash y:B$ 和 $x:A\vdash x:A$，组对得 $x:A,y:B\vdash\langle y,x\rangle:B\otimes A$。拆 $z:A\otimes B$ 后抽象，得到类型 $(A\otimes B)\multimap(B\otimes A)$。应用于 $\langle u,v\rangle$ 后，先做 β 步成 $\mathsf{let}\ (x,y)=\langle u,v\rangle\ \mathsf{in}\langle y,x\rangle$，再拆成 $\langle v,u\rangle$。初始抽象有六个节点，加应用与三节点的输入，共十；β 后七，张量拆包后剩三，减少数各为三与四。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**习题 23.2 解。** 抽象前的体必须具有一个 $x:A$ 的自由声明，并且按引理 23.1 恰使用一次。第一份体出现 $x$ 两次，第二份体一次也没用，故无论选什么类型都不能合法抽象。第三份体用 $x:1$ 作被拆者，拆包体的 $*$ 从空上下文获得，所以整项类型是 $1\multimap1$，并且在单位项上的计算是 $(\lambda x.\mathsf{let}\ *=x\ \mathsf{in}\ *)\,*\longrightarrow\mathsf{let}\ *=*\ \mathsf{in}\ *\longrightarrow *$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**习题 23.3 解。** 给 $f:B\multimap C$、$g:A\multimap B$、$x:A$，先将后两份不交上下文组合成 $g\,x:B$，再与 $f$ 的上下文组合成 $f\,(g\,x):C$。依次解除 $x,g,f$ 得 $(B\multimap C)\multimap((A\multimap B)\multimap(A\multimap C))$。给定三份输入，依次规约最外层可用的 β，体分别变为带参数 $g,x$ 的 $F\,(g\,x)$、带参数 $x$ 的 $F\,(G\,x)$、以及 $F\,(G\,u)$。每次只替换该名字的一个出现，因而从这三个输入各复制的是零份额外副本，只插入一份。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**习题 23.4 解。** 可取
+$$
+t=\lambda z.\mathsf{let}\ (x,w)=z\ \mathsf{in}\bigl(\mathsf{let}\ *=w\ \mathsf{in}\ x\bigr).
+$$
+拆出 $x:A,w:1$ 后，单位拆包用 $w$ 作生产者，体只用 $x$，所以外抽象确有指定类型。应用于 $\langle u,*\rangle$，β 后为 $\mathsf{let}\ (x,w)=\langle u,*\rangle\ \mathsf{in}(\mathsf{let}\ *=w\ \mathsf{in}\ x)$；张量步给 $\mathsf{let}\ *=*\ \mathsf{in}\ u$；单位步给 $u$。中间没有任意抛掉 $w$，只有按其单位类型作合法消去。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**习题 23.5 解。** 可令 $x:A,z:A$，则 $\langle x,z\rangle:A\otimes A$。若用一个新的 $w:A$ 代入 $x$，两个分支分别使用 $w$、$z$，上下文 $w:A,z:A$ 合法。若改用 $z$ 自己代入，得到 $\langle z,z\rangle$；自由名字 $z$ 变成两次，不能由同一个只含一次声明的上下文来类型化。这里不是代入的捕获问题（没有绑定），而是两份上下文有共同名字，违背线性应用或组对分割的必要条件。
+
+</div>

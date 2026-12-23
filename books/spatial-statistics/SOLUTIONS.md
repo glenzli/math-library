@@ -826,3 +826,317 @@ $$
 **练习 12.5 解。** 三种情形都要求对角为 $(1,1/2)$，且非对角项分别为 $-\beta_{12}$ 和 $-\beta_{21}/2$。第一种对称且行列式为 $1/4>0$，所以正定，协方差为 $\bigl(\begin{smallmatrix}2&2\\2&4\end{smallmatrix}\bigr)$。第二种非对角项分别为 $-1/2$ 与 $-3/4$，根本不对称，不存在所求精度矩阵。第三种虽然对称，但行列式为 $1/2-1=-1/2<0$，故也不可能来自非退化联合高斯。
 
 </div>
+
+## 第十三章　在同一条线上加密观测，究竟多知道了什么
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解。** $\rho=e^{-\kappa\Delta}=1/2$，创新方差为 $3(1-1/4)=9/4$，局部尺度为 $\theta=3\cdot2=6$。相邻差为 $(\rho-1)X_{t_i}+\xi_i$，两项不相关，其未条件化方差为 $(1/2-1)^2\cdot3+9/4=3$。也可直接算为 $2a(1-\rho)=3$。创新是减去条件预测 $\rho X_{t_i}$ 的误差，相邻差却减去 $X_{t_i}$ 本身，所以还有前一点乘系数所引入的波动。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解。** 各段布朗增量独立且为 $N(0,\Delta_i)$，平方的期望和方差分别为 $\Delta_i,2\Delta_i^2$。因此总期望是 $\sum_i\Delta_i=T$，总方差为 $2\sum_i\Delta_i^2\le2|\mathcal P|\sum_i\Delta_i=2T|\mathcal P|$。只要分割序列满足 $\sum_n|\mathcal P_n|<\infty$，对每个正门槛，Chebyshev 概率可求和；对门槛 $1/j$ 依次使用 Borel–Cantelli，即得几乎必然收敛。二进等分满足此条件。网格最长间隔单凭趋零已足以给依概率收敛。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解。** $\theta>0$，$\widehat\theta_n/\theta\to1$ 依概率；由式（13.4）与 Slutsky 定理，
+$$
+\frac{\sqrt n(\widehat\theta_n-\theta)}{\sqrt2\,\widehat\theta_n}\Rightarrow N(0,1).
+$$
+令 $z=z_{1-\alpha/2}$，将标准化量绝对值不超过 $z$ 的事件整理为
+$$
+\left[\widehat\theta_n(1-z\sqrt{2/n}),\
+      \widehat\theta_n(1+z\sqrt{2/n})\right]\ni\theta .
+$$
+标准正态分布在 $\pm z$ 处连续，所以覆盖率趋于 $1-\alpha$，而非对每个 $n$ 都等于它。下端若为负，可以与正参数域相交，不改变对正真值的包含事件。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解。** 对上一章的协方差积分分部积分，得到
+$$
+\operatorname{Var}\!\left(\frac1T\int_0^T X_t^2dt\right)
+=\frac{4a^2}{T^2}
+\left[\frac{T}{2\kappa}-\frac{1-e^{-2\kappa T}}{4\kappa^2}\right].
+$$
+乘上 $T/a^2$ 后，第一项给 $2/\kappa$，第二项趋于零。因此延长 $T$ 时，平均平方的方差缩小为 $T^{-1}$ 量级；对任何固定的 $T>0$，原积分有严格正的方差，在同一条有限路径上无限加密并不能让它消失。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解。** 写 $E_i=\eta_{i+1}-\eta_i$。$\mathbb E E_i^2=2\tau^2$；相隔至少两步的 $E_i^2$ 使用互不相交的噪声变量而独立。因四阶矩有限，$\operatorname{Var}(n^{-1}\sum_i E_i^2)=O(1/n)$，故该平均依 $L^2$ 趋于 $2\tau^2$。而 $n^{-1}\sum_i(\Delta X_i)^2\to0$ 依概率，由定理 13.2 可知原平方和依概率有界。交叉平均 $n^{-1}\sum_i E_i\Delta X_i$ 的绝对值至多是两份平方平均的几何平均，从而依概率趋零。最后，
+$$
+\frac1n\left(\frac1{2T}\sum_i(\Delta Y_i)^2\right)\longrightarrow\frac{\tau^2}T
+$$
+依概率成立。因此未经调整的估计量按线性量级发散，测点越密也无法自行除去固定测量噪声。
+
+</div>
+
+## 第十四章　两种协方差在同一段连续记录上能否分辨
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解。** 三组乘积分别为 $2,2,3$。前两组等价；第三组分别与前两组奇异。可测读数是在 $[0,T]$ 的二进网格上，平方增量和除以 $2T$ 的极限（在极限不存在的路径上任意指定一个额外值）。上述三种模型下，依次几乎必然读出 $2,2,3$，所以不能用这个读数区分前两组，却可以区分第三组与另外任一组。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解。** 对 $M>0$ 拆分积分，$Q(A_n)=\mathbb E_P[L\mathbf1_{A_n}]\le M P(A_n)+\mathbb E_P[L\mathbf1_{\{L>M\}}]$。固定 $M$ 取上极限，前项为零；然后令 $M\to\infty$，后项因 $L$ 可积而趋零。对估计量 $U_n$，可取 $A_n=\{|U_n-c|>\varepsilon\}$，便得到从 $P$ 依概率收敛到 $Q$ 依概率收敛的传递。证明只用了这些事件在同一路径空间上可测，不需要它们独立，也不需要各轮网格嵌套。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解。** 记 $\nu=\sqrt{2\theta}$。取 $h_t=(X_t/\nu)\mathbf1_{\{t\le\tau_R\}}$，权重是
+$$
+\exp\!\left(
+\int_0^{T\wedge\tau_R}\frac{X_t}{\nu}\,dB_t-
+\frac12\int_0^{T\wedge\tau_R}\frac{X_t^2}{\nu^2}\,dt\right).
+$$
+新噪声 $B'=B-\int h\,dt$，故把 $dB=dB'+h\,dt$ 代回，会给原漂移加上 $+X_t\,dt$，把 $-2X_t$ 改成 $-X_t$。截停后 $h$ 有确定的界 $R/\nu$；若去掉截停，$X$ 没有统一确定界，不能直接使用有界版本。另一个定理若能控制无界倾斜，是额外工作，不是这项代数替换已经证明的结论。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解。** 四阶配对消掉均值乘积后，留下 $a^2(\rho^{2k}+\rho^{|k-1|+|k+1|})$。$k=0,1,2$ 时分别为 $a^2(1+\rho^2),2a^2\rho^2,2a^2\rho^4$。对所有 $k\ge1$，第二个指数都是 $2k$，所以
+$$
+\gamma_0+2\sum_{k\ge1}\gamma_k=
+a^2\!\left(1+\rho^2+\frac{4\rho^2}{1-\rho^2}\right).
+$$
+均值方差为 $(\gamma_0+2\sum_{k=1}^{n-1}(1-k/n)\gamma_k)/n$；因这些 $\gamma_k$ 都非负，略去有限权重并延长求和给上界，常数就是上述表达式。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解。** 设 $A$ 是判为 $Q$ 的集合。两种犯错概率分别是 $P(A)$ 与 $Q(A^c)$，平均为 $\frac12\mathbb E_P[\mathbf1_A+L\mathbf1_{A^c}]$。对每条路径，两项择一取出的值至少是 $\min(1,L)$，所以它不小于 $\frac12\mathbb E_P\min(1,L)>0$。等价性保证 $L>0$ 几乎必然，故下界严格正；取 $A=\{L>1\}$ 还可以达到下界。由此可见，即使看整条连续路径，也不能在同一乘积的两个参数点之间都做到零错误。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1** 两个轴因子的特征值分别是 $(3,1)$、$(3/2,1/2)$。逐对相乘再加一，得到 $11/2,5/2,5/2,3/2$，行列式为 $825/16$。最大特征值来自两个轴都选常数方向，即整张表同向变化的外积；规范化后它是每格都为 $1/2$ 的单位阵列方向，不是说每格自己的边际方差都等于 $11/2$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2** $AY=\begin{pmatrix}5&8\\10&14\end{pmatrix}$，再乘右边的 $B^\top=B$ 得 $\begin{pmatrix}5&16\\10&28\end{pmatrix}$，所以目标向量是 $(5,10,16,28)^\top$。如果仍使用同一个按列展开的 $y=(1,3,2,4)^\top$，却左乘 $A\otimes B$，其块是 $2B,B,B,3B$，给 $(4,20,7,30)^\top$，并不相同。乘积交换只有配上相应的索引重新排列才是等价写法。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3** 无噪声且目标就是第 $j$ 个观测时，$c=Ke_j$、$s_0^2=K_{jj}$。求权重 $K^{-1}c=e_j$，于是预测为 $y_j$、方差为 $K_{jj}-e_j^\top K e_j=0$。加入训练测量噪声后，潜在目标与训练读数间的协方差仍是潜在场协方差的第 $j$ 列，不是含噪 $K$ 的第 $j$ 列。故不能再直接消成 $e_j$，仅知道一条噪声读数也没有精确知道潜在值。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4** 无噪声的 $mn$ 个特征值为 $\alpha_i\beta_j$，因此其全乘积为 $(\prod_j\beta_j)^m(\prod_i\alpha_i)^n=\det(B)^m\det(A)^n$，有零特征值也成立。有噪声时改成 $\prod_{i,j}(\alpha_i\beta_j+\sigma^2)$，不能只把两个因子的行列式单独相乘。正缩放使两个轴因子的特征值分别乘 $c$ 和除以 $c$，所以相乘再加同一个 $\sigma^2$ 后全部不变。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5** $c=b_0\otimes a_0=(1,1,1,1)^\top$ 恰在两个轴都取常数的外积方向，$Kc=(11/2)c$。所以 $\widehat Z_0=c^\top y/(11/2)=20/11$，方差 $2-\|c\|^2/(11/2)=2-8/11=14/11$。与 $c$ 正交的三种谱分量不贡献这个目标的预测，即便观测本身在那些方向上不为零。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1** 只看第一项的边际协方差是 $2$，正确边缘精度为 $1/2$。完整逆为 $\tfrac13\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$，截取左上是 $2/3$，对应条件协方差 $3/2$，也等于 $2-1\cdot(1/2)\cdot1$。条件协方差回答的是给定第二项值后剩下多少变化，而第二项在此实际未观测。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2** $K_o w=(.8,1.6)^\top$，故 $r=(.2,.4)^\top$，$\|r\|^2=.2$。计算 $v(w)=2-2(1.2)+.96=.56$，取 $\mu=2,L=4$，两侧证书为 $[.56-.2/2,\ .56-.2/4]=[.46,.51]$。精确权重为 $(.5,.5)^\top$，方差 $2-(.5+1)=.5$，确在区间内。精确差 $.56-.5=.06$ 也等于 $.04/2+.16/4$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3** 精确预测 $w_*^\top y_o=.5$，试算预测 $w^\top y_o=.4$，绝对差 $.1$。残差边界为 $\sqrt{.2}\sqrt5/2=1/2$，比实际差保守。若允许的误差不小于 $1/2$，这个证书已足够停止；若允许误差更小，证书没有通过，但并没有证明实际误差一定超标，可继续迭代或改用更紧的方向性界。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4** $E=(1/(2\sqrt2),1/(2\sqrt3))^\top$，所以 $e^2=\|E\|^2=1/8+1/12=5/24$。矩阵 $EE^\top$ 秩一，特征值为 $5/24$ 和零；预条件后的特征值为 $(1-5/24)^{-1}=24/19$ 和一。这正好同时达到命题上下界，因为不与交叉耦合对齐的一个方向的特征值等于一。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5** 两观测格点的方差都为 $2\cdot2+1=5$，交叉协方差为 $1\cdot1=1$，故 $K_o=\begin{pmatrix}5&1\\1&5\end{pmatrix}$。目标与两已观察点的协方差各为 $2$，潜在目标方差为 $4$。解 $K_o w=(2,2)^\top$ 得 $w=(1/3,1/3)^\top$。因此条件均值为 $4/3$、方差 $4-4/3=8/3$。预测新的一次独立带噪读数，条件均值仍是 $4/3$，且方差加一变为 $11/3$。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1** $\nu=\alpha-d/2=1$。代入得 $C(0)=\Gamma(1)/[(4\pi)\Gamma(2)\cdot1\cdot2^2]=1/(16\pi)$。一次均方导数要求 $\nu>1$，这里等于一，高频径向积分为 $\int^\infty r^{-1}\,dr$ 的阶，故不存在一次均方导数。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2** 按约定将积分分正负两半，$\widehat{e^{-\kappa|\cdot|}}(\xi)=(\kappa+i\xi)^{-1}+(\kappa-i\xi)^{-1}=2\kappa/(\kappa^2+\xi^2)$。与协方差谱比较可得 $C(h)=(2\kappa\tau^2)^{-1}e^{-\kappa|h|}$。相关长度按 $1/\kappa$ 变化；若固定 $\tau$，同时方差也按 $1/\kappa$ 变化。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3** 此时高频谱约为 $r^{-3}$，三维球层的体积权重为 $r^2\,dr$，故方差的高频部分像 $\int_1^R dr/r=\log R$ 一样发散。测试函数不同：$A^{-\alpha/2}f$ 的谱是 $\hat f(\xi)(\kappa^2+\|\xi\|^2)^{-\alpha/2}$，后者乘子有界而 $\hat f\in L^2$，所以它仍在 $L^2$，白噪声积分可以定义。有限的是平滑后的测试量，不是原场的点值。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4** $\nu=5/2-1=3/2$，故一次均方导数存在，而二次不存在。直接看积分，一阶导数谱权乘 $r^2$，高频径向幂次是 $1+2-5=-2$；二阶乘 $r^4$，幂次变成 $1+4-5=0$。沿坐标轴的必要性可在 $|\xi_j|$ 与 $r$ 同阶的一块球面方向区域上检查，而不是要求所有方向都给同样下界。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5** 在谱积分里令 $\xi=\kappa z$，体积元乘 $\kappa^d$，谱因子乘 $\kappa^{-2\alpha}$，相位的位移变为 $\kappa h$。因此 $C_\kappa(h)=\kappa^{d-2\alpha}C_1(\kappa h)=\kappa^{-2\nu}C_1(\kappa h)$（两者用同一 $\tau$）。把可变化的 $\tau$ 也考虑进去，方差比例取决于 $\tau^{-2}\kappa^{-2\nu}$，所以要让 $\tau\kappa^\nu$ 为常数，即 $\tau\propto\kappa^{-\nu}$。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1** 有 $N^d$ 格，正确噪声积分的方差为 $\ell^{2d}N^d\ell^{-d}=L^d$。若误设每格方差为一，同一固定网格上的场协方差会乘 $\ell^d$。当 $\alpha>d/2$ 时，原正确尺度下的方差趋于有限正值，所以误设的协方差使点方差趋于零。提高格点密度不能补回错误的噪声单位。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2** 在给定的单位下，$A_\ell u_i=3u_i-u_{i-1}-u_{i+1}$，且 $Q=A_\ell$，所以对角元 $3$、两个邻居各为 $-1$、其余为零。对高斯密度中所有含 $u_i$ 的项配平方，给出条件均值 $(u_{i-1}+u_{i+1})/3$，条件方差为 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3** 这时 $Q=A_\ell^2$。重复作用时停在原点的系数为 $3^2+1+1=11$；走一步左右邻居各得 $3(-1)+(-1)3=-6$；走两步同向的系数为 $(-1)^2=1$。故仅距离零、一、二有非零元，行中最多五个非零位置，与总格点数无关。条件均值虽可含第二邻居的负系数，但判别独立性只需要看它是否为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4** 此时 $\ell=1$，$k=0$ 的特征值恒为 $\kappa^2$，$k=1$ 给 $\kappa^2+4\sin^2(\pi/4)=\kappa^2+2$。若保持 $L=4$ 加密，第二项为 $4(N/4)^2\sin^2(\pi/N)$，趋于 $\pi^2/4$，所以极限特征值是 $\kappa^2+\pi^2/4$。常数模态无差分能量，因此其特征值不受网格间距影响。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5** 在 $d=2$ 时，高频协方差级数可求和的条件为 $\alpha>1$。故 $\alpha=2$ 的点方差有有限周期极限，$\alpha=1$ 在边界发散；后者的高频频率壳贡献为调和级数的阶。另一方面，两者的 $\alpha$ 都是正整数，精度是局部椭圆矩阵的一次或二次幂，分别只连一步或两步图邻域。有限网格的稀疏性和细网格点方差的存在是两件事。
+
+</div>
+
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+条件于 $L$，不同点的二阶积分系数是 $L^2$，去掉条件得到系数 $\mathbb E L^2=\lambda^2+v$，所以 $g(h)=1+v/\lambda^2$。代入 (19.2) 得
+$$
+\operatorname{Cov}(N(A),N(B))
+=\lambda|A\cap B|+v|A||B|.
+$$
+也可对条件协方差与条件均值应用全协方差公式，得到同样两项。两窗远到不重叠时，第一项消失，但第二项不随间距衰减；它来自两窗共享同一个随机强度，并非一边的点直接引起另一边的点。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+两个点的位移为 $(2,1)$（反向为 $(-2,-1)$），恰落在闭圆盘边界。两个方向的交面积同为 $(4-2)(3-1)=4$，两项各贡献 $1/4$，所以校正值为 $1/(2\lambda^2)$。直接归一时，两点仍有两个有序对，但分母为 $\lambda^2|W|=12\lambda^2$，结果是 $1/(6\lambda^2)$。这个样本里权重变成三倍，恰是总面积与该位移的重叠面积之比。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+长边方向的最大圆盘位移只有 $\sqrt2<3$，不被裁掉；短边方向要求 $|h_2|<1$。因此按定理 19.3 与 $g=1$，期望为
+$$
+\int_{-1}^1 2\sqrt{2-y^2}\,dy
+=2\big[y\sqrt{2-y^2}/2+\arcsin(y/\sqrt2)\big]_{-1}^{1}
+=2+\pi .
+$$
+它比目标 $2\pi$ 少 $\pi-2$；短边方向上圆盘被 $h_2=1$ 与 $h_2=-1$ 切去两块圆帽，且这些位移的交面积为零，无法用观察到的点对补偿。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+代入 $n/|W|$ 的权重系数是 $|W|^2/n^2$；它等于推论 19.4 的因子乘 $(n-1)/n$。因此 $n=4$ 时两个条件均值分别为 $(3/4)\pi r^2$ 与 $\pi r^2$。若后者在 $n=0,1$ 强行定义为零，给定任何 $n\ge2$ 的均值仍是 $\pi r^2$，用全期望得到无条件均值为
+$$
+[1-e^{-\lambda|W|}(1+\lambda|W|)]\pi r^2 .
+$$
+小窗内很可能连两个点都没有，报告这种信息缺失与声称无偏是两件事。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+平移 $a$ 等于把 $U$ 改成逐坐标取小数部分的 $U+a$，该变量仍在单位方格均匀。对有界集 $A$，用平移后的方格覆盖全平面，
+$$
+\mathbb E N(A)=\sum_{k\in\mathbb Z^2}\int_{[0,1)^2}\mathbf1_A(u+k)\,du=|A| .
+$$
+取 $F(x,y)=\mathbf1_{[0,1)^2}(x)\mathbf1_{\{(1,0)\}}(y-x)$。每个配置的首项窗口恰一格点；该点右边一单位必有另一格点，故左边恒为一。右边若存在 Lebesgue 密度，单一点位移集合面积为零，积分必为零，矛盾。这个过程有二阶点对测度，但不具备本章所用的连续位移密度。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+由 $\lambda=\kappa m$ 得 $\lambda=2$。由 (20.2)，$g(h)$ 在零附近的极限为 $1+1/(2\pi)$；代入 $r=2,\sigma=1$ 得 $K(2)=4\pi+2(1-e^{-1})$。只把 Poisson 簇均值 $m$ 加倍，会把强度变成 $4$，但归一化点对相关和 $K$ 不变。此时同簇点对原始密度变为四倍，基准 $\lambda^2$ 也变为四倍。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+固定簇大小的 $b_2=m(m-1)$，Poisson 簇大小的 $b_2=m^2$，所以在相同 $\kappa,f$ 下，前者的二阶超额相关是后者的 $1-1/m$ 倍。再设每簇恰一个子点。对不相交窗口 $A_1,\ldots,A_k$，记 $w_i(z)$ 为从亲点 $z$ 落入 $A_i$ 的概率；该亲点对子点计数的概率生成因子是 $u(z)=1+\sum_i(s_i-1)w_i(z)$，其中 $s_i\in[0,1]$。只让有限窗 $W$ 的亲点参与，条件于其点数 $n$ 时因子积的期望为 $(|W|^{-1}\int_W u(z)\,dz)^n$。对 Poisson 点数求和得到 $\exp(\kappa\int_W(u(z)-1)\,dz)$。令 $W$ 增大全平面，子点数几乎必然有限的窗口中，概率生成函数用有界收敛取极限；由 $\int w_i=|A_i|$，结果是
+$$
+\prod_i\exp\big(\kappa|A_i|(s_i-1)\big).
+$$
+所以这些计数相互独立，且各自为强度 $\kappa$ 乘面积的 Poisson 分布。这里用的是每个亲点有且只有一次独立归属，而不只用了 $g=1$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+条件于 $M$，保留数服从 $\operatorname{Bin}(M,q)$。一个指定子点保留的概率为 $q$，一对指定异点都保留的概率为 $q^2$，所以新簇大小满足 $m'=qm,\ b_2'=q^2 b_2$，且保留的偏移仍为密度 $f$ 的独立样本。新强度为 $q\lambda$，而 $b_2'/(\kappa(m')^2)=b_2/(\kappa m^2)$，故 $g,K$ 不变。保留过程的原始有序点对并没有不变，它们的期望变为 $q^2$ 倍；不变的是除过平方强度的相对密度。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+一维重叠长度为 $\ell(z)=(1-|z|)_+$，于是 $w_A(z)=\ell(z_1)\ell(z_2)$。一维三次幂积分是 $2\int_0^1(1-u)^3du=1/2$，故 $\int w_A(z)^3dz=1/4$。两模型的 $\Lambda$ 和 $b_2$ 一致，(20.3) 的前两项严格相消，第三项只留下 $\kappa(1-0)/4=\kappa/4$，Poisson$(1)$ 簇计数的三阶下降阶乘均值更大。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+(20.2) 的超额部分在无穷大趋于 $1/\kappa$；在零附近，$1-e^{-r^2/(4\sigma^2)}=r^2/(4\sigma^2)+O(r^4)$。因此
+$$
+\kappa=1/L,\qquad \sigma^2=L/(4a),\qquad m=\lambda L .
+$$
+若视野只覆盖很小半径，二阶展开主要给出 $a=1/(4\kappa\sigma^2)$，不能从这个主项分开两个参数；大半径还可能方向缺失、重叠权重很大，而且窗中点对彼此依赖。理论上由整条无误差曲线恢复参数，不是有限样本精度保证。
+
+</div>

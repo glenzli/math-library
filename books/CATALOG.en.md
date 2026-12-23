@@ -1,0 +1,280 @@
+# Math Library Catalog
+
+[Project overview](../README.en.md) · [中文书目](CATALOG.md)
+
+This catalog lists 187 textbooks in 16 subject groups. Volumes within a series are linked from its own contents page. Inclusion does not indicate completion or formalization. Most books are in Chinese; translated index titles do not imply the existence of English editions.
+
+[Guides, History, and Education](#education) · [Logic and Formalization](#logic) · [Discrete Mathematics](#discrete-mathematics) · [Algebra and Representation Theory](#algebra-and-representation)
+
+[Modern Algebra and Geometry](#modern-algebra-and-geometry) · [Number Theory and the Langlands Program](#number-theory-and-langlands) · [Linear Algebra and Numerical Methods](#linear-and-numerical-mathematics) · [Real Analysis, Complex Analysis, and Approximation](#analysis-foundations)
+
+[Harmonic Analysis, Functional Analysis, and Operators](#analysis-and-operators) · [Equations and Evolution](#equations-and-evolution) · [Geometry and Topology](#geometry-and-topology) · [Probability, Statistics, and Information](#probability-statistics-and-information)
+
+[Mathematical Computing](#mathematical-computing) · [Optimization and Decision Theory](#optimization-and-decisions) · [Mathematical Physics](#mathematical-physics) · [Applied Mathematical Modeling](#applied-modeling)
+
+<a name="education"></a>
+
+## Guides, History, and Education
+
+- [Teaching, Learning, and Proof in Mathematics](mathematics-teaching-and-proof/README.md)
+
+<a name="logic"></a>
+
+## Logic and Formalization
+
+- [Mathematical Logic and Set Theory](logic-and-set-theory/README.md)
+- [Constructive Mathematics](constructive-mathematics/README.md)
+- [Descriptive Set Theory](descriptive-set-theory/README.md)
+- [Formal Mathematics and Checkable Proofs](formal-mathematics/README.md)
+- [Intuitionistic Logic](intuitionistic-logic/README.md)
+- [Model Theory](model-theory/README.md)
+- [Proof Theory](proof-theory/README.md)
+
+<a name="discrete-mathematics"></a>
+
+## Discrete Mathematics
+
+- [Combinatorics and Graph Theory](combinatorics-and-graph-theory/README.md)
+- [Analytic Combinatorics](analytic-combinatorics/README.md)
+- [Combinatorial Commutative Algebra](combinatorial-commutative-algebra/README.md)
+- [Combinatorial Game Theory](combinatorial-game-theory/README.md)
+- [Algebraic Combinatorics](enumerative-algebraic-combinatorics/README.md)
+- [Generating Functions and Enumeration](generating-functions/README.md)
+- [Matroid Theory](matroid-theory/README.md)
+- [Topological Graph Theory](topological-graph-theory/README.md)
+
+<a name="algebra-and-representation"></a>
+
+## Algebra and Representation Theory
+
+- [Abstract Algebra](abstract-algebra/README.md)
+- [Associative Algebras](associative-algebras/README.md)
+- [Hopf Algebras](hopf-algebra-theory/README.md)
+- [Invariant Theory](invariant-theory/README.md)
+- [Lie Groups and Lie Algebras](lie-groups-and-algebras/README.md)
+- [Order Theory and Lattices](ordered-sets-and-lattices/README.md)
+- [Representation Theory of Lie Algebras](representation-theory-of-lie-algebras/README.md)
+- [Universal Algebra](universal-algebra/README.md)
+
+<a name="modern-algebra-and-geometry"></a>
+
+## Modern Algebra and Geometry
+
+- [Commutative Algebra and Algebraic Geometry](commutative-algebra-and-algebraic-geometry/README.md)
+- [Category Theory: From Ordinary Categories to ∞-Categories](category-theory/locales/en/README.md) · [Chinese edition](category-theory/README.md)
+- [Homological Algebra](homological-algebra/README.md)
+- [Sheaf Theory and Sheaf Cohomology](sheaf-theory/README.md)
+- [Algebraic Deformation Theory](algebraic-deformation-theory/README.md)
+- [Algebraic Intersection Theory](algebraic-intersection-theory/README.md)
+- [Arithmetic Tensor Geometry](arithmetic-tensor-geometry/README.md)
+- [Birational Geometry](birational-geometry/README.md)
+- [Lectures on Condensed Mathematics](condensed-mathematics/locales/en/README.md) · [Chinese edition](condensed-mathematics/README.md)
+- [K-Theory](k-theory/README.md)
+- [Operads and Multivariable Composition](operad-theory/README.md)
+- [Singularity Theory](singularity-theory/README.md)
+- [Tropical Geometry](tropical-geometry/README.md)
+
+<a name="number-theory-and-langlands"></a>
+
+## Number Theory and the Langlands Program
+
+- [Classical Number Theory](classical-number-theory/README.md)
+- [Introduction to the Langlands Program](langlands-program/README.md)
+
+<a name="linear-and-numerical-mathematics"></a>
+
+## Linear Algebra and Numerical Methods
+
+- [Linear Algebra](linear-algebra/README.md)
+- [Numerical Analysis and Error Theory](numerical-analysis/README.md)
+- [Numerical Linear Algebra](numerical-linear-algebra/README.md)
+- [Asymptotic Model Reduction](asymptotic-model-reduction/README.md)
+- [Mathematics of Finite Elements](finite-element-mathematics/README.md)
+- [Mathematics of Finite Volume Methods](finite-volume-mathematics/README.md)
+- [Geometric Numerical Integration](geometric-integration/README.md)
+- [Monte Carlo Methods](monte-carlo-methods/README.md)
+- [Multigrid Methods](multigrid-methods/README.md)
+- [Numerical Continuation and Bifurcation](numerical-continuation-and-bifurcation/README.md)
+- [Spectral Numerical Methods](spectral-numerical-methods/)
+- [Uncertainty Quantification](uncertainty-quantification/README.md)
+- [Verified Numerical Computation](verified-numerics/README.md)
+
+<a name="analysis-foundations"></a>
+
+## Real Analysis, Complex Analysis, and Approximation
+
+- [Mathematical Analysis](mathematical-analysis/README.md)
+- [Measure and Integration](measure-and-integration/README.md)
+- [Complex Analysis](complex-analysis/README.md)
+- [Approximation Theory](approximation-theory/README.md)
+- [Introduction to Several Complex Variables and Complex Geometry](several-complex-variables/README.md)
+- [Special Functions](special-functions/README.md)
+- [Spline Theory](spline-theory/README.md)
+
+<a name="analysis-and-operators"></a>
+
+## Harmonic Analysis, Functional Analysis, and Operators
+
+- [Fourier and Harmonic Analysis](fourier-and-harmonic-analysis/README.md)
+- [Functional Analysis](functional-analysis/README.md)
+- [Analysis on Fractals](analysis-on-fractals/README.md)
+- [Linear Response for Finite-Dimensional Operators](finite-operator-linear-response/README.md)
+- [Integral Transforms and Integral Equations](integral-transforms-and-equations/README.md)
+- [Interpolation Spaces](interpolation-space-theory/README.md)
+- [Microlocal Analysis](microlocal-analysis/README.md)
+- [Nonlinear Functional Analysis](nonlinear-functional-analysis/README.md)
+- [Operator Algebras](operator-algebras/README.md)
+- [Wavelet Analysis](wavelet-analysis/README.md)
+
+<a name="equations-and-evolution"></a>
+
+## Equations and Evolution
+
+- [Differential Equations and Scientific Computing](differential-equations-and-computation/README.md)
+- [Partial Differential Equations](partial-differential-equations/README.md)
+- [Dynamical Systems and Ergodic Theory](dynamical-systems/README.md)
+- [Difference and Functional Equations](difference-and-functional-equations/README.md)
+- [Mathematical Homogenization](mathematical-homogenization/README.md)
+- [Topological Dynamics](topological-dynamics/README.md)
+
+<a name="geometry-and-topology"></a>
+
+## Geometry and Topology
+
+- [Point-Set Topology](point-set-topology/README.md)
+- [Smooth Manifolds and Riemannian Geometry](differential-geometry/README.md)
+- [Algebraic Topology and Homotopy Theory](algebraic-topology/README.md)
+- [Affine and Projective Geometry](affine-and-projective-geometry/README.md)
+- [Characteristic Classes](characteristic-classes/README.md)
+- [Cobordism Theory](cobordism-theory/README.md)
+- [Topology of Configuration Spaces](configuration-space-topology/README.md)
+- [Contact Geometry](contact-geometry/README.md)
+- [Convex and Discrete Geometry](convex-and-discrete-geometry/README.md)
+- [Differential Topology](differential-topology/README.md)
+- [Discrete Differential Geometry](discrete-differential-geometry/README.md)
+- [Equivariant Topology](equivariant-topology/README.md)
+- [Exterior Calculus and Integration](exterior-calculus/README.md)
+- [Finsler Geometry](finsler-geometry/README.md)
+- [Geometric Measure Theory](geometric-measure-theory/README.md)
+- [Knot Theory](knot-theory/README.md)
+- [Metric Comparison Geometry](metric-comparison-geometry/README.md)
+- [Metric Geometry](metric-geometry/README.md)
+- [Minimal Surface Theory](minimal-surface-theory/README.md)
+- [Morse Theory](morse-theory/README.md)
+- [Poisson Geometry](poisson-geometry/README.md)
+- [Riemann Surfaces](riemann-surfaces/README.md)
+- [Spectral Geometry](spectral-geometry/README.md)
+- [Symplectic Geometry](symplectic-geometry/README.md)
+- [Three-Manifold Topology](three-manifold-topology/README.md)
+
+<a name="probability-statistics-and-information"></a>
+
+## Probability, Statistics, and Information
+
+- [Probability and Mathematical Statistics](probability-and-statistics/README.md)
+- [Stochastic Processes](stochastic-processes/README.md)
+- [Stochastic Calculus](stochastic-calculus/README.md)
+- [Bayesian Statistics](bayesian-statistics/README.md)
+- [Branching Processes](branching-processes/README.md)
+- [Mathematics of Causal Inference](causal-inference-mathematics/README.md)
+- [Design of Experiments](design-of-experiments/README.md)
+- [Empirical Processes](empirical-processes/README.md)
+- [Extreme Value Theory](extreme-value-theory/README.md)
+- [Free Probability](free-probability/README.md)
+- [Geometric Probability and Random Cross Sections](geometric-probability/README.md)
+- [High-Dimensional Probability](high-dimensional-probability/README.md)
+- [Infinite-Dimensional Probability](infinite-dimensional-probability/README.md)
+- [Mathematical Foundations of Information Theory](information-theory/README.md)
+- [Interacting Particle Systems](interacting-particle-systems/README.md)
+- [Latent Variable Models](latent-variable-models/README.md)
+- [Martingale Theory](martingale-theory/README.md)
+- [Statistical Learning Theory](mathematical-statistical-learning/README.md)
+- [Multivariate Statistics](multivariate-statistics/README.md)
+- [Nonparametric Statistics](nonparametric-statistics/README.md)
+- [Percolation Theory](percolation-theory/README.md)
+- [Point Processes](point-processes/README.md)
+- [Scoring Probabilistic Forecasts](probabilistic-forecast-evaluation/README.md)
+- [Random Matrix Theory](random-matrix-theory/README.md)
+- [Renewal Processes and Renewal Theory](renewal-theory/README.md)
+- [Robust Statistics](robust-statistics/README.md)
+- [Spatial Statistics](spatial-statistics/README.md)
+- [Statistical Hypothesis Testing](statistical-hypothesis-testing/README.md)
+- [Topological Data Analysis](statistical-topology/README.md)
+- [Survey Sampling](survey-sampling/README.md)
+- [Survival Analysis](survival-analysis/README.md)
+- [Time Series Analysis](time-series-analysis/README.md)
+
+<a name="mathematical-computing"></a>
+
+## Mathematical Computing
+
+- [Mathematical Foundations of Computer Science](mathematical-computer-science/README.md)
+- [Mathematics of Diffusion on Graphs](graph-diffusion-mathematics/README.md)
+- [Term Rewriting Theory](term-rewriting-theory/README.md)
+
+<a name="optimization-and-decisions"></a>
+
+## Optimization and Decision Theory
+
+- [Optimization and Variational Methods](optimization-and-variational-methods/README.md)
+- [Linear State-Space Models and Filtering](linear-state-space-filtering/README.md)
+- [Mathematical Foundations of Control Theory](mathematical-control/README.md)
+- [Mathematical Economics](mathematical-economics/README.md)
+- [Mathematical Foundations of Game Theory](mathematical-game-theory/README.md)
+- [Inverse Problems and Regularization](mathematical-inverse-problems/README.md)
+- [Mathematical Foundations of Operations Research](mathematical-operations-research/README.md)
+- [Monotone Operators and Splitting Methods](monotone-operator-methods/README.md)
+- [Multiobjective Optimization](multiobjective-optimization/README.md)
+- [Network Flow Optimization](network-flow-optimization/README.md)
+- [Online Convex Optimization](online-convex-optimization/README.md)
+- [Optimal Stopping](optimal-stopping/README.md)
+- [Optimal Transport](optimal-transport/README.md)
+- [Queueing Theory](queueing-theory/README.md)
+- [Robust Optimization](robust-optimization/README.md)
+- [Shape Optimization](shape-optimization/README.md)
+- [Stochastic Control](stochastic-control/README.md)
+- [Variational Inequalities](variational-inequalities/README.md)
+
+<a name="mathematical-physics"></a>
+
+## Mathematical Physics
+
+- [Mathematical Foundations of Classical Mechanics](classical-mechanics/README.md)
+- [Geometric Mechanics](geometric-mechanics/README.md)
+- [Kinetic Theory of Gases](kinetic-theory-of-gases/README.md)
+- [Mathematics of Lattice Vibrations](lattice-dynamics/README.md)
+- [Mathematical Acoustics](mathematical-acoustics/README.md)
+- [Mathematical Foundations of Celestial Mechanics](mathematical-celestial-mechanics/README.md)
+- [Mathematical Cosmology](mathematical-cosmology/README.md)
+- [Mathematical Foundations of Elasticity and Continuum Solid Mechanics](mathematical-elasticity/README.md)
+- [Mathematical Electromagnetism](mathematical-electromagnetism/README.md)
+- [Mathematical Foundations of Fluid Dynamics](mathematical-fluid-dynamics/README.md)
+- [Mathematics of Optical Coherence](mathematical-optical-coherence/README.md)
+- [Mathematical Optics and Waves](mathematical-optics/README.md)
+- [Mathematics of Phase Transitions](mathematical-phase-transitions/README.md)
+- [Geometric Foundations of Relativity](mathematical-relativity/README.md)
+- [Mathematical Rheology](mathematical-rheology/README.md)
+- [Mathematical Foundations of Statistical Mechanics](mathematical-statistical-mechanics/README.md)
+- [Mathematical Foundations of Thermodynamics](mathematical-thermodynamics/README.md)
+- [Mathematics of Quantum Statistics](mathematics-of-quantum-statistics/README.md)
+- [Mathematical Foundations of Quantum Theory](mathematics-of-quantum-theory/README.md)
+- [Nonequilibrium Thermodynamics](nonequilibrium-thermodynamics/README.md)
+- [Polarization Optics](polarization-optics/README.md)
+- [Scattering Theory](scattering-theory/README.md)
+- [Mathematics of Soft Matter](soft-matter-mathematics/README.md)
+
+<a name="applied-modeling"></a>
+
+## Applied Mathematical Modeling
+
+- [Dimensional Analysis](dimensional-analysis/README.md)
+- [Mathematics of Astronomical Photometry](mathematical-astronomical-photometry/README.md)
+- [Mathematical Models in the Life Sciences](mathematical-biology/README.md)
+- [Mathematics of Map Projections](mathematical-cartography/README.md)
+- [Mathematical Models of the Earth System](mathematical-geophysical-models/README.md)
+- [Mathematical Imaging](mathematical-imaging/README.md)
+- [Mathematical Morphology](mathematical-morphology/README.md)
+- [Mathematics of Color Representation](mathematics-of-colour/README.md)
+- [Mathematics of Crystal Symmetry](mathematics-of-crystal-symmetry/README.md)
+- [Mathematics of Music](mathematics-of-music/README.md)
+- [Mathematics of Tides](mathematics-of-tides/README.md)

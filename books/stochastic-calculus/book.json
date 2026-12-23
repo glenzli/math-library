@@ -69,6 +69,66 @@
       "title": "第十一章　给路径重新称重，漂移为什么会改变"
     },
     {
+      "id": "diffusion-semigroup-and-generator",
+      "file": "12_diffusion_semigroup_and_generator.md",
+      "title": "第十二章　从极短时间的平均读出扩散生成元"
+    },
+    {
+      "id": "feynman-kac-and-exit-value",
+      "file": "13_feynman_kac_and_exit_value.md",
+      "title": "第十三章　路径中途扣掉的权重如何进入微分方程"
+    },
+    {
+      "id": "brownian-local-time-and-tanaka",
+      "file": "14_brownian_local_time_and_tanaka.md",
+      "title": "第十四章　布朗路径在一个点不逗留，局部时又在数什么"
+    },
+    {
+      "id": "skorokhod-reflection-and-neumann-boundary",
+      "file": "15_skorokhod_reflection_and_neumann_boundary.md",
+      "title": "第十五章　布朗路径遇到边界，最小的推动是多少"
+    },
+    {
+      "id": "compensated-poisson-stochastic-integrals",
+      "file": "16_compensated_poisson_stochastic_integrals.md",
+      "title": "第十六章　警报是一跳一跳来的，怎样扣掉它的平均节拍"
+    },
+    {
+      "id": "finite-jump-ito-formula-and-generators",
+      "file": "17_finite_jump_ito_formula_and_generators.md",
+      "title": "第十七章　路径一跳跨过一段，伊藤公式还能只算导数吗"
+    },
+    {
+      "id": "infinite-activity-levy-ito-construction",
+      "file": "18_infinite_activity_levy_ito_construction.md",
+      "title": "第十八章　把小跳累积到无穷多次，路径为何仍然存在"
+    },
+    {
+      "id": "symmetric-stable-scaling-and-jump-variation",
+      "file": "19_symmetric_stable_scaling_and_jump_variation.md",
+      "title": "第十九章　幂律小跳叠起来，时间和大小如何一起缩放"
+    },
+    {
+      "id": "levy-ito-formula-and-compensated-generator",
+      "file": "20_levy_ito_formula_and_compensated_generator.md",
+      "title": "第二十章　跳跃多到无法逐个列出，怎样给伊藤公式结账"
+    },
+    {
+      "id": "stable-generator-and-fractional-heat",
+      "file": "21_stable_generator_and_fractional_heat.md",
+      "title": "第二十一章　幂律跳跃怎样变成分数阶的热方程"
+    },
+    {
+      "id": "continuous-martingale-quadratic-variation-clock",
+      "file": "22_continuous_martingale_quadratic_variation_clock.md",
+      "title": "第二十二章　按累计波动而不是秒数，给连续鞅换一只钟"
+    },
+    {
+      "id": "inverse-brownian-local-time-and-stable-subordinator",
+      "file": "23_inverse_brownian_local_time_and_stable_subordinator.md",
+      "title": "第二十三章　局部时走一格，现实中要等多久"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

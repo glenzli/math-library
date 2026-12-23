@@ -79,6 +79,36 @@
       "title": "第十三章　Bernstein 定理：整个极小图像为什么只能是平面"
     },
     {
+      "id": "euclidean-area-monotonicity-and-density",
+      "file": "14_euclidean_area_monotonicity_and_density.md",
+      "title": "第十四章　把极小曲面的球内面积除以半径平方"
+    },
+    {
+      "id": "free-boundary-catenoid-and-steklov-modes",
+      "file": "15_free_boundary_catenoid_and_steklov_modes.md",
+      "title": "第十五章　自由边界悬链面上的第一个 Steklov 模态"
+    },
+    {
+      "id": "hopf-differential-and-free-boundary-disks",
+      "file": "16_hopf_differential_and_free_boundary_disks.md",
+      "title": "第十六章　自由边界圆盘为什么只能是赤道盘"
+    },
+    {
+      "id": "free-boundary-sharp-area-bound",
+      "file": "17_free_boundary_sharp_area_bound.md",
+      "title": "第十七章　从边界一点算出球内极小曲面的面积下界"
+    },
+    {
+      "id": "spherical-links-and-minimal-cones",
+      "file": "18_spherical_links_and_minimal_cones.md",
+      "title": "第十八章　一只锥是否极小，为什么只要看它截到的那张单位球面"
+    },
+    {
+      "id": "hardy-threshold-and-cone-stability",
+      "file": "19_hardy_threshold_and_cone_stability.md",
+      "title": "第十九章　同一种乘积锥，为什么要到七维才挡得住负扰动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

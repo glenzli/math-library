@@ -24,15 +24,31 @@
 16. [列联表中，分清边际比例与相互关联](16_contingency_table_independence.md)
 17. [秩和、并列与精确置换检验](17_rank_sum_and_exact_permutation.md)
 18. [配对随机化、翻号与抽样尾秩](18_paired_randomization_and_monte_carlo_p_values.md)
+19. [只有几次测量，均值的误差条怎样算得准](19_exact_normal_confidence_and_prediction.md)
+20. [比较两组均值，要不要合并它们的噪声](20_two_sample_normal_pivots_and_welch.md)
+21. [均值偏得很远，正态误差条还够用吗](21_exponential_tilting_for_sample_means.md)
+22. [频数表整体偏了，最常见的偏法是哪一种](22_finite_alphabet_sanov_and_typical_rare_compositions.md)
+23. [原始样本只有一份，怎样重抽出均值的误差](23_empirical_bootstrap_for_the_mean.md)
+24. [用重抽估计最大值，为什么反而要少抽一些](24_endpoint_bootstrap_failure_and_small_resamples.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
+25. [很多种罕见事件加起来，Poisson 近似有多准](25_poisson_binomial_and_coupling_bounds.md)
+26. [只共享几个邻居的稀有事件，还能不能用 Poisson 数](26_local_dependence_poisson_stein_bounds.md)
+27. [不能对似然求导时，两个模型也能限制估计方差](27_finite_difference_variance_lower_bounds.md)
+28. [把所有小组合都平均，为什么首阶误差可能突然消失](28_hoeffding_decomposition_and_degenerate_u_statistics.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 第十五章用多项频数的投影解释拟合优度检验的自由度，并区分近似与精确尾概率；第十六章扣除估计边际造成的变化，再讨论小型表格的条件精确检验。第十七、十八章分别从标签可交换性与配对实验设计推导有限样本检验，并解释有并列和只抽部分分配时怎样计算尾概率。
+
+第十九章区分单样本的均值、方差和预测区间；第二十章比较正态两组的精确枢轴、Welch 近似和保守差值区间。
+
+第二十一章用指数倾斜分清固定偏差和中偏差；第二十二章用有限字母型概率求整张频数表的罕见事件及其条件典型组成。
+
+第二十三章用有限方差证明经验重抽下均值的条件极限和标准化；第二十四章算出普通重抽估计端点的零原子，再用较小重抽规模恢复极限与区间。
 
 概率的测度化将与数学分析续册并读。
 
@@ -43,3 +59,7 @@
 3. 大数定律与中心极限定理
 4. 参数估计、区间估计和假设检验
 5. 续册：测度概率、随机过程、高维统计
+
+第二十五章用最紧的逐项配对证明独立稀有事件的 Poisson 全分布逼近。第二十六章以进出链证明 Stein 离散方程的差分控制，再处理邻域重叠与仅两两独立的反例。
+
+第二十七章从两点似然比与多点正交投影给无偏方差下界，并处理移动端点。第二十八章给出 U 统计的 Hoeffding 正交分解、精确方差及有限秩二阶退化极限。

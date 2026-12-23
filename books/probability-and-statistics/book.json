@@ -104,6 +104,36 @@
       "title": "第十八章　有配对的实验，只能在对内重排"
     },
     {
+      "id": "exact-normal-confidence-and-prediction",
+      "file": "19_exact_normal_confidence_and_prediction.md",
+      "title": "第十九章　只有几次测量，均值的误差条怎样算得准"
+    },
+    {
+      "id": "two-sample-normal-pivots-and-welch",
+      "file": "20_two_sample_normal_pivots_and_welch.md",
+      "title": "第二十章　比较两组均值，要不要合并它们的噪声"
+    },
+    {
+      "id": "exponential-tilting-for-sample-means",
+      "file": "21_exponential_tilting_for_sample_means.md",
+      "title": "第二十一章　均值偏得很远，正态误差条还够用吗"
+    },
+    {
+      "id": "finite-alphabet-sanov-and-typical-rare-compositions",
+      "file": "22_finite_alphabet_sanov_and_typical_rare_compositions.md",
+      "title": "第二十二章　频数表整体偏了，最常见的偏法是哪一种"
+    },
+    {
+      "id": "empirical-bootstrap-for-the-mean",
+      "file": "23_empirical_bootstrap_for_the_mean.md",
+      "title": "第二十三章　原始样本只有一份，怎样重抽出均值的误差"
+    },
+    {
+      "id": "endpoint-bootstrap-failure-and-small-resamples",
+      "file": "24_endpoint_bootstrap_failure_and_small_resamples.md",
+      "title": "第二十四章　用重抽估计最大值，为什么反而要少抽一些"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"
@@ -112,6 +142,26 @@
       "id": "sources",
       "file": "SOURCES.md",
       "title": "研究资料与来源"
+    },
+    {
+      "id": "poisson-binomial-and-coupling-bounds",
+      "file": "25_poisson_binomial_and_coupling_bounds.md",
+      "title": "第二十五章　很多种罕见事件加起来，Poisson 近似有多准"
+    },
+    {
+      "id": "local-dependence-poisson-stein-bounds",
+      "file": "26_local_dependence_poisson_stein_bounds.md",
+      "title": "第二十六章　只共享几个邻居的稀有事件，还能不能用 Poisson 数"
+    },
+    {
+      "id": "finite-difference-variance-lower-bounds",
+      "file": "27_finite_difference_variance_lower_bounds.md",
+      "title": "第二十七章　不能对似然求导时，两个模型也能限制估计方差"
+    },
+    {
+      "id": "hoeffding-decomposition-and-degenerate-u-statistics",
+      "file": "28_hoeffding_decomposition_and_degenerate_u_statistics.md",
+      "title": "第二十八章　把所有小组合都平均，为什么首阶误差可能突然消失"
     },
     {
       "id": "solutions",

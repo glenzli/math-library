@@ -74,6 +74,46 @@
       "title": "第十二章　邻点才进条件式：高斯马尔可夫随机场"
     },
     {
+      "id": "spatial-infill-exponential-variation",
+      "file": "13_spatial_infill_exponential_variation.md",
+      "title": "第十三章　在同一条线上加密观测，究竟多知道了什么"
+    },
+    {
+      "id": "spatial-path-equivalence-and-increasing-domain",
+      "file": "14_spatial_path_equivalence_and_increasing_domain.md",
+      "title": "第十四章　两种协方差在同一段连续记录上能否分辨"
+    },
+    {
+      "id": "separable-grid-covariance-and-kronecker-spectrum",
+      "file": "15_separable_grid_covariance_and_kronecker_spectrum.md",
+      "title": "第十五章　一整张网格的协方差，为什么可以拆成两张小表"
+    },
+    {
+      "id": "masked-grid-prediction-and-residual-certificates",
+      "file": "16_masked_grid_prediction_and_residual_certificates.md",
+      "title": "第十六章　地图上缺了一块，不能把缺测当成零"
+    },
+    {
+      "id": "matern-spectrum-and-white-noise-equation",
+      "file": "17_matern_spectrum_and_white_noise_equation.md",
+      "title": "第十七章　用白噪声驱动空间方程，平滑度从哪里出来"
+    },
+    {
+      "id": "periodic-spde-grid-and-sparse-precision",
+      "file": "18_periodic_spde_grid_and_sparse_precision.md",
+      "title": "第十八章　把空间方程放上网格，为什么精度只连附近的点"
+    },
+    {
+      "id": "pair-correlation-k-and-translation-edges",
+      "file": "19_pair_correlation_k_and_translation_edges.md",
+      "title": "第十九章　地图上的点是扎堆，还是窗口把邻居切掉了"
+    },
+    {
+      "id": "neyman-scott-clusters-beyond-pair-statistics",
+      "file": "20_neyman_scott_clusters_beyond_pair_statistics.md",
+      "title": "第二十章　相同的点对曲线，能不能来自不同的成簇方式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

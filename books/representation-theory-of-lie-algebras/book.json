@@ -59,6 +59,86 @@
       "title": "第九章　固定一根轴后的正交分支"
     },
     {
+      "id": "rank-one-verma-modules-and-singular-vectors",
+      "file": "10_rank_one_verma_modules_and_singular_vectors.md",
+      "title": "第十章　秩一 Verma 模与奇异向量"
+    },
+    {
+      "id": "verma-tensor-filtrations-and-casimir-collisions",
+      "file": "11_verma_tensor_filtrations_and_casimir_collisions.md",
+      "title": "第十一章　Verma 模张量积的滤过与 Casimir 碰撞"
+    },
+    {
+      "id": "rank-two-verma-modules-and-pbw",
+      "file": "12_rank_two_verma_modules_and_pbw.md",
+      "title": "第十二章　两个降根算子为何会产生新的奇异向量"
+    },
+    {
+      "id": "explicit-sl3-bgg-resolution",
+      "file": "13_explicit_sl3_bgg_resolution.md",
+      "title": "第十三章　把六个 Verma 模接成一条正合列"
+    },
+    {
+      "id": "rank-one-enveloping-center-and-category-o",
+      "file": "14_rank_one_enveloping_center_and_category_o.md",
+      "title": "第十四章　一个 Casimir 怎样控制秩一的整个中心"
+    },
+    {
+      "id": "rank-one-projective-covers-and-extensions",
+      "file": "15_rank_one_projective_covers_and_extensions.md",
+      "title": "第十五章　为两个简单最高权模构造投射盖"
+    },
+    {
+      "id": "flag-incidence-and-borel-weil-for-sl3",
+      "file": "16_flag_incidence_and_borel_weil_for_sl3.md",
+      "title": "第十六章　一条入射方程怎样实现最高权模"
+    },
+    {
+      "id": "fiber-reflections-and-borel-weil-bott-for-sl3",
+      "file": "17_fiber_reflections_and_borel_weil_bott_for_sl3.md",
+      "title": "第十七章　沿射影直线换一次次数：秩二 Borel–Weil–Bott"
+    },
+    {
+      "id": "schur-weyl-double-centralizer-by-polarization",
+      "file": "18_schur_weyl_double_centralizer_by_polarization.md",
+      "title": "第十八章　用极化算出张量幂的双中心化子"
+    },
+    {
+      "id": "tensor-cube-mixed-symmetry-and-character",
+      "file": "19_tensor_cube_mixed_symmetry_and_character.md",
+      "title": "第十九章　三次张量中既不全对称也不全交替的部分"
+    },
+    {
+      "id": "type-a-weyl-character-and-dimension",
+      "file": "20_type_a_weyl_character_and_dimension.md",
+      "title": "第二十章　用酉群积分读出 A 型 Weyl 特征标"
+    },
+    {
+      "id": "interlacing-branching-and-gelfand-tsetlin-patterns",
+      "file": "21_interlacing_branching_and_gelfand_tsetlin_patterns.md",
+      "title": "第二十一章　交错分支与 Gelfand–Tsetlin 图样"
+    },
+    {
+      "id": "symplectic-contraction-and-lefschetz-strings",
+      "file": "22_symplectic_contraction_and_lefschetz_strings.md",
+      "title": "第二十二章　从一对辛坐标算出全部 Lefschetz 串"
+    },
+    {
+      "id": "type-c-fundamental-representations-and-weight-counts",
+      "file": "23_type_c_fundamental_representations_and_weight_counts.md",
+      "title": "第二十三章　原始外幂怎么成为 C 型基本表示"
+    },
+    {
+      "id": "clifford-operators-and-even-half-spin-weights",
+      "file": "24_clifford_operators_and_even_half_spin_weights.md",
+      "title": "第二十四章　添一个因子、删一个因子，为什么会得到半自旋权"
+    },
+    {
+      "id": "odd-spinors-and-exterior-endomorphism-decomposition",
+      "file": "25_odd_spinors_and_exterior_endomorphism_decomposition.md",
+      "title": "第二十五章　奇数维自旋模的端同态为什么只需要半数外幂"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

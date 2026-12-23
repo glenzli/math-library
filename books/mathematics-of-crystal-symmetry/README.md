@@ -16,6 +16,12 @@
 7. [位点对称性怎样约束局部张量](07_site_symmetry_and_tensor_averaging.md)
 8. [位点轨道与诱导表示](08_site_orbits_and_induced_representations.md)
 9. [对称模态的分块与选择规则](09_symmetry_blocks_and_mode_selection_rules.md)
+10. [差矢图上都是距离，怎样从一个参照点找回位置](10_patterson_maps_and_isolated_reference.md)
+11. [反过来的晶格图案，为什么有时强度也能区分](11_friedel_asymmetry_and_inversion_domains.md)
+12. [平移不变时的位点轨道分裂](12_same_translation_wyckoff_orbit_splitting.md)
+13. [平移周期也变大时的共同胞与位点计数](13_supercell_site_splitting_under_translation_loss.md)
+14. [平移在 Bloch 模态里没有消失，而是成了一项相位](14_bloch_little_groups_and_affine_translation_phases.md)
+15. [两次对称操作只差一个负号，谱为什么不得不成对](15_projective_commutation_and_glide_band_pairing.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -32,3 +38,5 @@
 - IUCr，[Wyckoff position](https://dictionary.iucr.org/Wyckoff_position) 与 [Crystallographic orbit](https://dictionary.iucr.org/Crystallographic_orbit)，区分单条轨道、全空间群的稳定子共轭，以及查表时的 Wyckoff 位置。
 - IUCr，[The International Tables Symmetry Database](https://journals.iucr.org/j/issues/2023/06/00/dv5006/index.html)，比较标准表格里的位点对称和常规胞重数。
 - IUCr，[Atomic displacement parameters](https://xrpp.iucr.org/cgi-bin/itr?rft_dat=what%3Dchapter%26volid%3DDa%26chnumo%3D1o9%26chvers%3Dv0001&url_ver=Z39.88-2003)，了解位点对称在实际二阶位移参数中的含义；[An introduction to crystal physics](https://www.iucr.org/what-we-do/education/pamphlets/introduction-crystal-physics) 提供张量对称约束的物理背景。
+
+第十章用隔离参照从 Patterson 差矢图读出实际位置，并区分有限频带的平滑；第十一章研究复权散射的成对差、整体反演与区域混合。

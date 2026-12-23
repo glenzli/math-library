@@ -69,6 +69,46 @@
       "title": "第十一章　沿环面粘接：哪些回路没有被杀掉"
     },
     {
+      "id": "torus-bundle-classification-by-monodromy",
+      "file": "12_torus_bundle_classification_by_monodromy.md",
+      "title": "第十二章　不指定纤维，也能从基本群认出环面丛吗"
+    },
+    {
+      "id": "flat-nil-and-sol-torus-bundle-metrics",
+      "file": "13_flat_nil_and_sol_torus_bundle_metrics.md",
+      "title": "第十三章　底圆转完一周，哪一种三维度量会完整返回"
+    },
+    {
+      "id": "open-books-and-relative-monodromy",
+      "file": "14_open_books_and_relative_monodromy.md",
+      "title": "第十四章　开书分解：把映射环面的边沿封成书脊"
+    },
+    {
+      "id": "annular-open-books-and-twist-variation",
+      "file": "15_annular_open_books_and_twist_variation.md",
+      "title": "第十五章　圆环扭转怎样从一条弧变成填充斜率"
+    },
+    {
+      "id": "normal-disks-matching-and-embedded-realization",
+      "file": "16_normal_disks_matching_and_embedded_realization.md",
+      "title": "第十六章　数完四面体里的七种圆片，怎样把它们粘成曲面"
+    },
+    {
+      "id": "normal-surface-euler-characteristic-and-fundamental-vectors",
+      "file": "17_normal_surface_euler_characteristic_and_fundamental_vectors.md",
+      "title": "第十七章　只凭正规曲面的整数向量，能读出多少拓扑"
+    },
+    {
+      "id": "hyperbolic-triangle-area-and-surface-degree",
+      "title": "第十八章　一张曲面要覆盖另一张曲面几次，得有多少个柄",
+      "file": "18_hyperbolic_triangle_area_and_surface_degree.md"
+    },
+    {
+      "id": "product-thurston-norm-and-fibered-classes",
+      "title": "第十九章　三维积流形里，哪几类曲面能成为圆周上的纤维",
+      "file": "19_product_thurston_norm_and_fibered_classes.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

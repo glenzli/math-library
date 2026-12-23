@@ -69,6 +69,66 @@
       "title": "第十一章　把样本协方差往一张简单矩阵拉，能少犯多少错"
     },
     {
+      "id": "principal-subspace-perturbation",
+      "file": "12_principal_subspace_perturbation.md",
+      "title": "第十二章　数据变一点，主成分会转多远"
+    },
+    {
+      "id": "fixed-dimension-pca-uncertainty",
+      "file": "13_fixed_dimension_pca_uncertainty.md",
+      "title": "第十三章　怎样给估出来的主轴画一圈误差范围"
+    },
+    {
+      "id": "gaussian-precision-and-partial-correlation",
+      "file": "14_gaussian_precision_and_partial_correlation.md",
+      "title": "第十四章　精度矩阵里的零，表示哪些变量不再相连"
+    },
+    {
+      "id": "tree-gaussian-covariance-and-likelihood",
+      "file": "15_tree_gaussian_covariance_and_likelihood.md",
+      "title": "第十五章　给定一棵相关树，怎样补齐协方差并拟合数据"
+    },
+    {
+      "id": "gaussian-factor-identifiability-and-tetrads",
+      "file": "16_gaussian_factor_identifiability_and_tetrads.md",
+      "title": "第十六章　几台仪表一起波动，能否找出同一个看不见的原因"
+    },
+    {
+      "id": "gaussian-factor-posterior-and-em",
+      "file": "17_gaussian_factor_posterior_and_em.md",
+      "title": "第十七章　因子没有测到，怎样在拟合中把它的波动算进去"
+    },
+    {
+      "id": "manova-projection-and-exact-wilks-lambda",
+      "file": "18_manova_projection_and_exact_wilks_lambda.md",
+      "title": "第十八章　几组读数一起比，为什么要用两个散布矩阵"
+    },
+    {
+      "id": "canonical-manova-roots-and-rank-one-hotelling",
+      "file": "19_canonical_manova_roots_and_rank_one_hotelling.md",
+      "title": "第十九章　组别造成的差异，最强方向与总体差异一样吗"
+    },
+    {
+      "id": "null-cca-projection-and-exact-wilks",
+      "file": "20_null_cca_projection_and_exact_wilks.md",
+      "title": "第二十章　两组读数本来独立，样本却会凑出多大的典型相关"
+    },
+    {
+      "id": "real-jacobi-roots-and-largest-root-test",
+      "file": "21_real_jacobi_roots_and_largest_root_test.md",
+      "title": "第二十一章　最大的典型相关多大才算异常：实 Jacobi 根"
+    },
+    {
+      "id": "gaussian-missing-coordinates-and-em",
+      "file": "22_gaussian_missing_coordinates_and_em.md",
+      "title": "第二十二章　高斯数据缺了几列，怎样不把猜中的补值当真"
+    },
+    {
+      "id": "coobservation-graph-and-missing-information",
+      "file": "23_coobservation_graph_and_missing_information.md",
+      "title": "第二十三章　两列从不同时出现，相关性真的可以从算法里补出来吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

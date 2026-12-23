@@ -69,6 +69,36 @@
       "title": "第十一章　给一组分布找中心，为什么要平均分位数"
     },
     {
+      "id": "empirical-w1-on-the-real-line",
+      "file": "12_empirical_w1_on_the_real_line.md",
+      "title": "第十二章　用样本搬运分布，实线上的误差缩得有多快"
+    },
+    {
+      "id": "dyadic-empirical-transport-rates",
+      "file": "13_dyadic_empirical_transport_rates.md",
+      "title": "第十三章　高维样本点很稀，分层搬运能补到什么程度"
+    },
+    {
+      "id": "entropic-transport-dual-and-regularization-bias",
+      "file": "14_entropic_transport_dual_and_regularization_bias.md",
+      "title": "第十四章　最便宜的搬运有很多种，为什么加一点熵便只剩一张表"
+    },
+    {
+      "id": "sinkhorn-scaling-and-feasible-rounding",
+      "file": "15_sinkhorn_scaling_and_feasible_rounding.md",
+      "title": "第十五章　反复校准两边重量，什么时候才真的得到一张运输表"
+    },
+    {
+      "id": "cyclically-monotone-support-and-brenier-maps",
+      "file": "16_cyclically_monotone_support_and_brenier_maps.md",
+      "title": "第十六章　最低代价的二次搬运，为什么是一张凸函数的梯度图"
+    },
+    {
+      "id": "gaussian-quadratic-transport-and-bures-geodesics",
+      "file": "17_gaussian_quadratic_transport_and_bures_geodesics.md",
+      "title": "第十七章　两片高斯云之间，怎样既搬对形状又少走路"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

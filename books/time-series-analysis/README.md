@@ -18,6 +18,21 @@
 10. [Bartlett 滞后窗与谱估计的一致性](10_bartlett_spectral_estimation_and_consistency.md)
 11. [没有回拉时，普通回归为什么不再给正态表](11_unit_root_and_nonstandard_ols.md)
 12. [把回拉系数放在离一只有一格的地方](12_local_to_unity_autoregression.md)
+13. [原始扰动不服从正态，平滑的谱还能估准吗](13_bartlett_spectra_without_gaussianity.md)
+14. [几条临近的频线，究竟给了几次独立观测](14_fourier_limits_for_short_memory.md)
+15. [换一个窗，为什么频谱的偏差可以少一阶](15_second_order_lag_windows_and_bias.md)
+16. [不断加宽滞后窗以后，怎样给单个频点配误差条](16_gaussian_pointwise_spectral_limits.md)
+17. [频谱点很多，怎样给每个峰同一张误差账](17_gaussian_spectral_concentration.md)
+18. [从一排网点到整条谱曲线，误差怎样跨过网眼](18_simultaneous_spectral_bands.md)
+19. [分数差分、精确协方差与零频长记忆](19_fractional_differencing_and_exact_long_memory.md)
+20. [长记忆均值的精确方差、正态极限与截断代价](20_long_memory_mean_limits_and_lag_truncation.md)
+21. [再多看一期，究竟有多少旧信息是新的](21_levinson_durbin_and_partial_autocorrelations.md)
+22. [只有有限张相关数据，怎样接出一条不乱加细节的频谱](22_stable_ar_maximum_entropy_extension.md)
+
+23. [整条谱取几何平均，为什么就是下一步剩下的误差](23_kolmogorov_szego_prediction_error.md)
+24. [知道预测误差以后，怎样把具体预测系数算出来](24_causal_spectral_factors_and_prediction_determinants.md)
+25. [逐条剥掉旧信息：有限创新算法](25_finite_innovations_and_banded_covariance.md)
+26. [把整段高斯 ARMA 读数写成精确似然](26_exact_gaussian_arma_likelihood_and_profiling.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -27,6 +42,18 @@
 
 第五、六章把有限滤波和 AR(1)、MA(1) 接到谱测度与线性预测：先区分频带密度和频率原子，再用闭空间投影识别真正的创新。第七章分开 ARMA(1,1) 的递推记忆和移动平均残留，并在无抵消时识别参数。第八章处理有限记录的协方差误差和 AR(1) 参数估计；继续阅读时可把这些估计送回频率域，考察谱估计中的分辨率与平滑。
 
-第九章由有限记录推出 Fejér 核，精确解释谱线泄漏以及白噪声周期图的随机起伏；第十章用 Bartlett 滞后窗证明高斯情形的一致均方误差界。接下来可进一步研究更高阶平滑、非高斯条件或整条谱曲线的置信带。
+第九章由有限记录推出 Fejér 核，精确解释谱线泄漏以及白噪声周期图的随机起伏；第十章用 Bartlett 滞后窗证明高斯情形的一致均方误差界。
 
 第十一、十二章回到时域，用布朗耦合处理无截距的单位根和局部单位根回归。两种情形都用到端点平方恒等式，但局部备择还要追踪整条路径如何改变。
+
+第十三章用独立扰动的四阶矩推广 Bartlett 窗的一致性；第十四章由滤波端点和三角阵中心极限定理给出固定个数的傅里叶格点极限与局部区间。更高阶的平滑和整条谱曲线的同时置信带仍需另行研究。
+
+第十五章补上二阶滞后窗，比较偏差阶、带宽与非负性；第十六章在高斯短记忆条件下推导固定频点的方差常数、偏差位移与置信区间。整条谱曲线的同时置信带并非这些逐点结论。
+
+第十七章从高斯二次型的有限样本尾界得到整组频点的概率误差控制；第十八章加上网格之间的三角多项式界及谱偏差，构造全频段同时置信带，并用同分布的长度有限记录解释为什么需要限制谱的粗糙度。
+
+第二十一章从双向残差推出 Levinson–Durbin 递推及有限相关表的精确正定边界。第二十二章证明稳定 AR 延拓精确匹配已知谱矩，并在可行密度里唯一最大化平均对数谱。
+
+第二十三章证明含奇异谱时无限过去预测误差仍是密度的几何平均；第二十四章用对数谱构造实际创新滤波，区分截断与有限最优，并从偏自相关得到归一化 Toeplitz 行列式的精确乘积。
+
+第二十五章从任意有限观测的正交创新得到带状递推与跳过零方向的预测。第二十六章保留平稳 ARMA 的开头不确定性，先把协方差变带状，再由高斯创新得到整段似然与均值、尺度的解析剖面。

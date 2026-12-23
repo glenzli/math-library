@@ -657,3 +657,361 @@ $$
 两能量相加确为 $2mc^2$，且有质量粒子满足 $(5/4)^2-(3/4)^2=1$，光子满足 $E_{\gamma*}=cp_*$。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**练习 10.1 题解。** $\beta\cdot u=0$，$\gamma_\beta=5/4$，所以 $u'=(-3/5,16/25)$。其模平方为 $9/25+256/625=481/625$，一减之为 $144/625$；右边同为 $(9/25)/(25/16)=144/625$。纵向位置坐标不变，而该对象的时间增量在此例中增大为原来的 $5/4$，所以纵向速度乘 $4/5$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**练习 10.2 题解。** $\beta=0$ 时明显成立。否则用同一个沿 $\beta$ 的基底。正交分量经两次都不动；若 $\beta=se$ 且 $|e|=1$，两次时间与平行坐标运算为 $(T,x_\parallel)\mapsto\gamma_s(T-sx_\parallel,x_\parallel-sT)$ 再套相同公式但速度改为 $-s$。相加后两个交叉项各自抵消，两分量均乘 $\gamma_s^2(1-s^2)=1$。两次不同方向的换系不共享这组平行分量，不能做这种抵消；(10.5) 给出两个非零垂直速度的反例。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**练习 10.3 题解。** 两次倍率都是 $\gamma=5/4$。先横后纵得 $w=(3/5,12/25)$；交换顺序得 $w'=(12/25,3/5)$。前一种的 $\tan\theta=\gamma(3/5)^2/2=9/40$，正余弦为 $9/41,40/41$。交换后整个矩阵是前一个的转置，因为两个因子各自对称。空间块的迹不变，$D_{21}-D_{12}$ 反号，故后者转角为 $-\theta$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**练习 10.4 题解。** 解 $L(a,x,y)^{\mathsf T}=e_0$，第三行给 $x=0$，第二行给 $y=3a/5$，代入第一行得到 $a=5/4,y=3/4$。故 $w=(0,3/5)$。对应 $B(w)$ 的第一行和 $L$ 相同，空间两行分别是 $(0,1,0)$ 与 $(-3/4,0,5/4)$。在作用过 $B(w)$ 后，把空间坐标作 $(X,Y)\mapsto(-Y,X)$，所得正是 $L$。这先确定时间轴，再对齐空间轴；不能把非正交的空间块 $D$ 本身当成旋转矩阵。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**练习 10.5 题解。** $B(v)$ 的第一行是 $(\gamma_v,-\gamma_v v^{\mathsf T})$，$B(u)$ 的第一列是 $(\gamma_u,-\gamma_u u)^{\mathsf T}$，故乘积的左上量是 $\gamma_v\gamma_u(1+v\cdot u)$。式 (10.4) 中旋转不改变时间分量，该量又等于 $\gamma_w$。取任意 $u\ne0$ 且 $|u|<1$、$v=-u$，上述值为 $\gamma_u^2(1-|u|^2)=1$，从而 $w=0$；练习 10.2 证明乘积是 $I$，这里剩下的旋转恰为恒等。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**练习 11.1 题解。** $c/R=2$、$\beta=1/2$，所以 $t_+=2\pi,t_-=2\pi/3$。固有时差为 $(\sqrt3/2)(4\pi/3)=2\pi\sqrt3/3$。同步缺口是实验室时差的一半，即 $2\pi/3$；转成固有时再乘 $\sqrt3/2$，不是把同一个时间单位下的两个量直接混用。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**练习 11.2 题解。** 替换 $\Omega\mapsto-\Omega$ 交换 $t_+,t_-$，固有时倍率 $\sqrt{1-\beta^2}$ 不变，因此 $\Delta\tau$ 反号。式 (11.3) 的分母不变、分子反号，所以正向环路的同步缺口也反号。若 $\Omega=0$，两到达共同为 $2\pi R/c$，两种差都为零。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**练习 11.3 题解。** 因转动为正，正向信号较晚；两时长之比为 $(1+\beta)/(1-\beta)=3$，解得 $\beta=1/2$。分别化简
+$$
+\tau_+=\frac{2\pi R}{c}\sqrt{\frac{1+\beta}{1-\beta}},\qquad
+\tau_-=\frac{2\pi R}{c}\sqrt{\frac{1-\beta}{1+\beta}},
+$$
+故 $\tau_+$ 趋向无穷，$\tau_-$ 趋向零。$\beta=1$ 本身不是类时观察者，不能真的代入另作例子。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**练习 11.4 题解。** 局部同时条件让 $dt-k\,d\theta=0$，所以 (11.4) 给长度元 $R\gamma|d\theta|$；沿正向积分得 $L_{\mathrm{loc}}=2\pi R\gamma$。代入 $2L_{\mathrm{loc}}v/c^2=4\pi R^2\Omega\gamma/c^2$，等于 (11.1)。实验室同一时刻用的是 $dt=0$，长度元是 $R|d\theta|$，得到 $2\pi R$；局部同时的圆周连线还存在 (11.3) 的时间缺口，不能把两种相加的「同时」当成同一件事。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**练习 11.5 题解。** 局部有符号速度为 $R\gamma^2u_\pm/(1-ku_\pm)$。因为 $Ru_+=c-v,\,Ru_-=-(c+v)$、$k=Rv/(c^2-v^2)$，分别算得 $1-ku_+=c/(c+v)$、$1-ku_-=c/(c-v)$，均为正。于是正向速度是 $\gamma^2(c-v)(c+v)/c=c$，负向速度是其相反数。这里使用的是局部时间增量，不是整段环行的实验室时间。
+
+</div>
+
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** $dt=dt'/\kappa$，所以 $N'=N/\kappa$，而 $\partial_{t'}=\partial_t/\kappa$，故 $\mathcal E'=g(k,\partial_{t'})=\mathcal E/\kappa$。钟读数满足 $N'dt'=Ndt$，频率读数 $\mathcal E'/N'=\mathcal E/N$，因此两频率及其比均不变。固定位置的加速度也不变，因为 $\nabla_h\log N'=\nabla_h\log N$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 内、外两只钟的加速度计读数分别是 $c^2/R$ 与 $c^2/(2R)$。内向外发光时，接收频率除以发射频率为 $R/(2R)=1/2$。径向零间隔给 $dt=(R/c)(d\rho/\rho)$，所以飞行的坐标时差为 $(R/c)\log2$。这也是 $\rho=R$ 的钟在这同一个坐标时间区间里走过的时间；在外端同一个坐标区间，钟走过其两倍。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** （12.3）给固定位置的加速度向正 $z$，大小为
+$$
+c^2\frac{d}{dz}\log(1+az/c^2)=\frac{a}{1+az/c^2}.
+$$
+令 $R=c^2/a$、$\rho=z+R$。则 $N=\rho/R$、$dz=d\rho$，且区域 $z>-R$ 恰好化为 $\rho>0$，所以度量与例题 12.2 逐项相同。$z=0$ 是参考钟所在的位置，读数为 $a$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 固定位置时 $dx^i=0$，故钟的四速度仍是 $\partial_t/N$。度量系数仍与 $t$ 无关，沿仿射测地线 $g(k,\partial_t)$ 仍守恒，因此同一条光线的频率比仍为 $N(x_{\mathrm e})/N(x_{\mathrm r})$。但与钟的四速度正交的位移现在须满足
+$$
+c^2 N^2dt+\sum_i\beta_i\,dx^i=0.
+$$
+旋转圆周的（11.2）有 $c^2N^2=c^2-v^2$、角向 $\beta_\theta=-R^2\Omega$，故这正是上一章绕圈同步时求到的方程，而非 $dt=0$。时间平移的守恒与坐标时切片是否局部同时是两个条件。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 置 $p_{\mathrm e}=\Phi(x_{\mathrm e})/c^2$、$p_{\mathrm r}=\Phi(x_{\mathrm r})/c^2$。精确比值是
+$$
+\frac{1+p_{\mathrm e}}{1+p_{\mathrm r}}
+=1+(p_{\mathrm e}-p_{\mathrm r})-\frac{p_{\mathrm r}(p_{\mathrm e}-p_{\mathrm r})}{1+p_{\mathrm r}}.
+$$
+因此余项绝对值至多 $2\varepsilon^2/(1-\varepsilon)$。固定位置的加速度空间向量为 $\nabla_h\Phi/(1+\Phi/c^2)$。这个向量是让观察者保持固定位置所需的固有加速度，不是把同一物体释放后的自由落体四加速度。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 向外光保持 $t-r_*/c$ 不变，所以
+$$
+\Delta t=\frac{r_*(3r_s)-r_*(2r_s)}{c}
+=\frac{r_s}{c}(1+\log2).
+$$
+若内端改为 $r_{\mathrm e}>r_s$，该时差为
+$$
+\frac{3r_s-r_{\mathrm e}}{c}
++\frac{r_s}{c}\log\!\frac{2r_s}{r_{\mathrm e}-r_s}.
+$$
+当 $r_{\mathrm e}\downarrow r_s$ 时，先前发射点对应的固定外部标尺产生对数发散。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 对 $e=1$，积分 $d\tau=-\sqrt{r/r_s}\,dr/c$ 得 $(2/(3c\sqrt{r_s}))[(4r_s)^{3/2}-r_s^{3/2}]=14r_s/(3c)$。对一般 $e>0$，靠近 $r_s$ 且向内时 $\dot r=-c\sqrt{e^2-F}$，故
+$$
+\dot v=\frac{e-\sqrt{e^2-F}}{F}
+=\frac{1}{e+\sqrt{e^2-F}}\longrightarrow \frac1{2e}.
+$$
+有理化表明分子和分母在外部坐标中同时趋零时，新的坐标速度仍有限。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** $F(2r_s)=1/2$、$F(4r_s)=3/4$，向外频率比为 $\sqrt{2/3}$。由于 $h^{rr}=F$，所以
+$$
+a_{\rm stat}=c^2\sqrt F\,\partial_r\log\sqrt F
+=\frac{c^2r_s}{2r^2\sqrt F}.
+$$
+在 $2r_s$ 与 $4r_s$ 处的大小之比为 $(4r_s/(2r_s))^2\sqrt{(3/4)/(1/2)}=4\sqrt{3/2}$。两个比值检验不同量：前者只取决于端点 lapse，后者还含它的空间变化率。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 记所给切向量为 $Y$。若 $dv(Y)=0$，由命题 13.1 的证明，$Y$ 是 $-\partial_r$ 的正倍数，故 $dr(Y)<0$。若 $dv(Y)>0$，在 $F=0$ 的点，因果条件是 $-2c\,dv(Y)\,dr(Y)-r_s^2|d\Omega(Y)|^2\ge0$，其中 $|d\Omega(Y)|$ 为单位球面度量下的角速度大小。因此 $dr(Y)\le0$。当 $dr(Y)=0$，角速度也必须为零，且 $g(Y,Y)=0$，所以这个方向为沿地平线的零方向，不可能类时。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 置 $\delta=r-r_s$，则 $F=\delta/(r_s+\delta)$。径向长度为
+$$
+\rho(r)=\int_0^\delta \sqrt{\frac{r_s+s}{s}}\,ds
+=2\sqrt{r_s\delta}\,[1+O(\delta/r_s)].
+$$
+这里把 $\sqrt{1+s/r_s}$ 估计为 $1+O(\delta/r_s)$ 后再积分。另一方面 $N=\sqrt{\delta/r_s}[1+O(\delta/r_s)]$，故 $N/\rho\to 1/(2r_s)$。前题的加速度式给
+$$
+\rho\,a_{\rm stat}=\frac{\rho}{N}\frac{c^2r_s}{2r^2}\longrightarrow c^2.
+$$
+这反映的是保持不下落所需的加速度，和（13.3）中下落的测地线保持零固有加速度并不冲突。
+
+</div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 此时 $V_0=0$，故 $\dot r=\pm e$，半径是仿射参数的线性函数。与 $\dot t=e/F$ 相除得 $dr/dt=\pm F$，即第十三章在 $c=1$ 时的结果。两种速度使用了不同参数。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 在 $r=3M$，$F=1/3$ 且 $|\ell|/e=3\sqrt3M$，所以 $|d\varphi/dt|=F|\ell|/(er^2)=1/(3\sqrt3M)$。一周用时 $6\pi\sqrt3M$，这里时间仍以长度计。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 转折时 $b=r/\sqrt F$，故 $r=6M$ 给 $b=3\sqrt6M$。外侧势严格下降，$6M$ 正是外根。两根之间 $V_0>e^2$，会要求 $\dot r^2<0$，从远处来的入射支不能跨过这个禁区到达内根。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 左边乘 $r^3$ 得 $r^3-27M^2r+54M^3$，等于题给的乘积。在 $r>3M$ 的入射支上，
+$$
+\frac1{|\dot r|}=\frac1{e(r-3M)}\sqrt{\frac{r^3}{r+6M}}.
+$$
+根号因子趋于严格正数，故积分与 $\int dr/(r-3M)$ 同型，在 $3M$ 处发散。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** $\dot v=(e+\dot r)/F$ 且 $e^2-\dot r^2=F\ell^2/r^2$。入射时 $e-\dot r>0$，所以 $\dot v=\ell^2/[r^2(e-\dot r)]\to\ell^2/(8eM^2)$，其中用了 $\dot r\to-e$。若 $\ell=0$，则 $\dot v=0$，即入射零线的 $v$ 恒定。
+
+</div>
+
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 圆轨公式给 $|\ell|=\sqrt{12}M=2\sqrt3M$，$e^2=16/18=8/9$，未来方向取 $e=2\sqrt2/3$。此时 $V''=0$，径向线性化频率为零；势本身并非在邻域内恒定，只是没有正的二次势阱。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 将 $\ell^2(r_0-3M)=Mr_0^2$ 视为半径的二次方程，得
+$$
+r_\pm=\frac{\ell^2\pm\sqrt{\ell^4-12M^2\ell^2}}{2M}.
+$$
+求导可知 $Mr^2/(r-3M)$ 在 $(3M,6M)$ 从无穷降至 $12M^2$，在 $(6M,\infty)$ 又升到无穷。故内根不稳定、外根稳定；等号时两根合在临界半径 $6M$，更小时无外部类时圆轨。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 根号 $\sqrt{1-6/8}=1/2$，所以一个径向周期的方位增量趋于 $4\pi$，扣去一圈后的进动趋于 $2\pi$。若只按模一圈记录近心点方向，这个极限恰好和原方向一样；但粒子在这期间转了两圈，方位频率是径向频率的两倍。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 圆轨公式减一得 $e^2-1=M(4M-r)/[r(r-3M)]$。分母为正，故 $r>4M$ 时 $e^2<1$。这个能量不能从任意远处来、也不能进入任意大的半径，因为远处的势趋于 $1$；$4M$ 到了远处的能量边界。$6M$ 则由固定 $\ell$ 的二阶导变号决定。特别在 $4M<r<6M$，能量低于远处门槛，圆轨却仍不稳定。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 把积分中 $\dot\varphi=\ell/r^2$ 换成 $\dot t=e/F(r)$，即新分子为 $e/F(r(\zeta))$。代入 $\zeta=\sqrt\epsilon\sin\theta$ 后，被积函数一致趋于 $e_0/[F(r_0)\omega_r]$，其中 $e_0=\sqrt{V(r_0)}$。因此往返坐标时间趋于 $2\pi e_0/[F(r_0)\omega_r]=2\pi/\Omega_r$。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 按 $b=r_0/\sqrt{1-2M/r_0}$，在 $r_0=4M$ 时 $b=4\sqrt2\,M$，在 $r_0=6M$ 时 $b=3\sqrt6\,M$。两者的平方分别为 $32M^2,54M^2$，都大于 $b_c^2=27M^2$，故允许从远处入射并由外根转回。前者有更小的 $b$、更大的 $h$，由命题 16.1，它的 $\Phi$ 和偏折角 $\alpha=\Phi-\pi$ 均较大。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** $W(0)=1,\ W(1)=3/2$，并且 $W'(z)=1-(1+z)^{-2}>0$ 对 $0<z<1$ 成立。对固定 $h\in(0,2/3)$，函数 $(1-hW)^{-1/2}$ 随 $W$ 严格增大，所以在内部积分点严格介于 $(1-h)^{-1/2}$ 与 $(1-3h/2)^{-1/2}$ 之间。乘正的 $2/\sqrt{1-z^2}$ 后积分，该权重的积分为 $\pi$，从而题两界均成立且是严格的。只有 $h=0$ 的平直极限使两端一起取等。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 记有限端点之间的方位增量为 $\Phi_{\mathrm{fin}}$。少量的是两段尾积分；对 $R$ 足够大，$0\le b^2 F(r)/r^2\le b^2/R^2\le1/2$。由 $(1-u)^{-1/2}=1+O(u)$ 在此区间有统一常数，
+$$
+\int_R^\infty\frac{b\,dr}{r^2\sqrt{1-b^2F(r)/r^2}}
+=\int_R^\infty \left(\frac b{r^2}+O(b^3/r^4)\right)dr
+=\frac bR+O(b^3/R^3).
+$$
+因此 $\Phi-\Phi_{\mathrm{fin}}=b(R_1^{-1}+R_2^{-1})+O(b^3(R_1^{-3}+R_2^{-3}))$。这比较的是坐标方位积分，不声明它是有限半径观察者量到的局部夹角。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 把 $1/\sqrt{1-2M/r_0}$ 作二阶展开并乘 $r_0$，得
+$$
+b=r_0+M+\frac{3M^2}{2r_0}+O(M^3/r_0^2).
+$$
+在弱场下 $r_0\sim b$，该式先给 $r_0=b-M+O(M^2/b)$，故在二阶项的分母里把 $r_0$ 改成 $b$ 只增添 $O(M^3/b^2)$。所以 $r_0=b-M-\frac{3M^2}{2b}+O(M^3/b^2)$。只重写 $4M/r_0$ 会得到 $4M/b+4(M/b)^2+O((M/b)^3)$；还必须加上原先以 $r_0$ 计的 $(15\pi/4-4)(M/r_0)^2$，完整二阶系数才变成 $15\pi/4$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 在 $0\le h\le1/3$，$1-hW\ge1/2$ 且 $W\le3/2$，所以对 $h$ 的一阶、二阶导数都由常数乘 $(1-z^2)^{-1/2}$ 统一控制。积分式还能延拓到零的一小段两侧，故可移动导数。由
+$$
+\frac{\partial}{\partial h}(1-hW)^{-1/2}
+=\frac W2(1-hW)^{-3/2},\qquad
+\frac{\partial^2}{\partial h^2}(1-hW)^{-1/2}
+=\frac{3W^2}{4}(1-hW)^{-5/2}
+$$
+和积分外的因子二，$\alpha'(0)=I_1=2$，$\alpha''(0)=\tfrac32 I_2=15\pi/8-2$。二阶 Taylor 系数是此二阶导数再除以二，与定理一致。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 先直接平方得到 $(b_c/b)^2=(1-\delta/2)^2(1+\delta)=1-3\delta^2/4+\delta^3/4$。写 $q=3\delta^2/4-\delta^3/4$，则 $b/b_c=(1-q)^{-1/2}$。有理化给
+$$
+\epsilon=\frac{q}{\sqrt{1-q}\,[1+\sqrt{1-q}]} .
+$$
+分母等于 $2+O(q)$，所以 $\epsilon=q/2+O(q^2)=3\delta^2/8+O(\delta^3)$。线性项的消失已在第一条精确代数等式里可见，无需借助对数展开。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 令 $s=\delta\sinh^2 v$，有 $ds=2\delta\sinh v\cosh v\,dv$，而分母为 $\delta\sinh v\cosh v$；取 $v>0$ 后相消，边界按积分极限处理。故积分为
+$$
+2\operatorname{arsinh}\sqrt{a/\delta}
+=2\log\!\left(\frac{\sqrt a+\sqrt{a+\delta}}{\sqrt\delta}\right)
+=\log(4a/\delta)+o(1).
+$$
+最后一步用固定 $a>0$ 时分子趋于 $2\sqrt a$。$a$ 改变常数项 $\log(4a)$，不改变 $-\log\delta$ 的系数。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 令 $v=\sqrt{1-2s/3}$，则 $(1/v-1)\,ds/s=-2\,dv/(1+v)$；积分从 $v=1$ 到 $\sqrt{1-2a/3}$，所以
+$$
+J(a)=2\log\frac{2}{1+\sqrt{1-2a/3}} .
+$$
+其在 $a\downarrow0$ 时趋于零，符合小区间的可积性。将命题 17.1 的拆分限制到 $[0,a]$，同一个常数上界仍控制减项后的被积函数，故余项趋于 $J(a)$。模型积分由上一题给 $\log(4a/\delta)+o(1)$，两项相加即是 $\Phi_a/2$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 因 $\Phi=\alpha+\pi$，公式 (17.3) 给
+$$
+\frac{\Phi}{2\pi}
+=\frac{\log(1/\epsilon)}{2\pi}
++\frac{\log(216(7-4\sqrt3))}{2\pi}+o(1).
+$$
+向下取整只减去在 $[0,1)$ 内的数，故 $N(\epsilon)=\log(1/\epsilon)/(2\pi)+O(1)$。在两个未取整的公式相减，常数抵消，得到把 $\epsilon$ 换成 $\lambda\epsilon$ 的圈数差趋于 $-\log\lambda/(2\pi)$。但例如 $\lambda=e^{-\pi}$，这个差趋于 $1/2$。用 $\Phi$ 的连续严格单调性，选一列使原未取整读数为 $n+1/4$，另一列使它为 $n+3/4$，两列的 $\epsilon$ 都趋零。加上接近半圈后，取整差在第一列最终为零，第二列最终为一；所以一般没有取整后的极限。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 在 $b=b_c$ 的外部入射支上，记 $\rho=r-3M>0$。使用
+$1-b_c^2F/r^2=(r-3M)^2(r+6M)/r^3$，并取 $dr/d\varphi$ 的负号，得
+$$
+\frac{d\rho}{d\varphi}=
+-\frac{r^2}{b_c}\sqrt{1-b_c^2F/r^2}
+=-\kappa(r)\rho,\qquad \kappa(r)=\frac{\sqrt{r(r+6M)}}{b_c}.
+$$
+由已知临界渐近行为，$r\to3M$；其间 $\dot\varphi=\ell/r^2$ 最终有正下界，所以 $\varphi\to+\infty$。$\kappa(3M)=1$，光滑性给 $|\kappa(r)-1|\le C\rho$，且靠近时 $\kappa(r)\ge1/2$。微分不等式先给 $\rho(\varphi)\le C_1 e^{-\varphi/2}$，于是 $1-\kappa(r(\varphi))$ 对 $\varphi$ 绝对可积。再用 $(\log\rho+\varphi)'=1-\kappa(r(\varphi))$，知 $\log\rho+\varphi$ 有有限实数极限。取指数就得 $\rho e^\varphi$ 趋向严格正的有限常数；该常数与方位角零点的选择有关。
+
+</div>

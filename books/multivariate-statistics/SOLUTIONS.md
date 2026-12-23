@@ -714,3 +714,405 @@ $$
 **练习 11.5 解答。** 两个验证分数之差为 $(3-v)^2-(1-v)^2=8-4v$。所以 $v<2$ 时选 $1$，$v>2$ 时选 $3$，$v=2$ 时相同。验证样本独立且 $\mathbb E_{\rm v}v=1.5$，差的条件期望为 $8-4(1.5)=2$，对照真实平方误差也有 $(3-1.5)^2-(1-1.5)^2=2$。但对有限个高斯验证样本，其平方平均仍可能超过 $2$，单次验证会排出相反名次；这一事实不影响分数差的期望等式。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解答。** 扰动后的对角元素为 $4-e,2+e$。当 $e=0.9$，它们为 $3.1,2.9$，首轴仍是 $e_1$，投影距离为零。当 $e=1.1$，它们为 $2.9,3.1$，首轴是 $e_2$，距离为 $1$。两种误差都小于总体间隔 $\delta=2$，中间 $e=1$ 时却恰好并列，任一方向都能取为首轴。这是估计前后两个特征值分别移动，总间隔可能缩小到原间隔减去两倍误差的例子。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解答。** 第一个方向不变，第二个方向在补空间中的长度是 $\sin\theta$。故算子距离为 $\sin\theta$、Frobenius 距离平方为 $2\sin^2\theta$。原保留方差为 $5+4$，新保留方差为 $5+4\cos^2\theta+\sin^2\theta$，重构损失为 $3\sin^2\theta$。由于 $\delta=4-1=3$ 且 $c=\sin^2\theta$，下界总取等。上界为 $4c$，只有 $\theta=0$ 时也取等。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解答。** 估计最优性给 $L\le\operatorname{tr}(E(\widehat P-P))$，于是 $L\le\|E\|_F\sqrt{2c}$。又 $L\ge\delta c$，若 $c>0$，除去 $\sqrt c$ 得 $\sqrt c\le\sqrt2\|E\|_F/\delta$；带回即得 $2\|E\|_F^2/\delta$。若 $c=0$，$L=0$，无须相除。秩一时 $\|E\|_F=\|E\|_{\rm op}$，本题常数 $2$ 比章中的 $4k$ 更小。一般满秩误差会贡献许多 Frobenius 项，因此不能单凭系数 $2$ 和 $4k$ 决定哪个界好。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解答。** 在 $E_+$ 下首轴为 $e_1$，在 $E_-$ 下为 $e_2$，夹角 $\pi/2$，算子投影距离 $1$。但两种情形的前两轴空间都恰是 $\operatorname{span}(e_1,e_2)$，距离 $0$。$k=1$ 时原间隔是 $9-9=0$，原来就不存在唯一的首轴；$k=2$ 时截断间隔为 $9-3=6$，并列只在保留空间内部，不会造成空间不唯一。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解答。** 取 $s=\log40$，令 $u=(2\log9+\log40)/n$。第十章的定理给失败概率至多 $2e^{-s}=0.05$，并在好事件上给 $\epsilon\le16(\sqrt u+u)$。要让 $\epsilon/(2-\epsilon)\le1/4$，只需 $\epsilon\le2/5$。若 $u\le 1/6400$，则 $16(\sqrt u+u)\le32\sqrt u\le2/5$，并满足定理 12.2 的小间隔条件。因而 $n\ge\lceil6400(2\log9+\log40)\rceil$ 足够，例如 $52000$ 次。这里给的是用粗网界认证的充分样本量，不是任何算法估计主轴所必需的样本量。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解答。** 若 $k=1$，两项分别为 $9\cdot4/(9-4)^2=36/25$ 和 $9\cdot1/(9-1)^2=9/64$。第一条轴往第二条轴倾斜的坐标比往第三条轴倾斜的坐标波动大。若 $k=2$，跨块项为第一条对第三条的 $9/64$ 和第二条对第三条的 $4/(4-1)^2=4/9$。两种截断中保留块内部的误差坐标并不完全一样，不能用同一张方差表。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解答。** 两个特征值为 $\lambda_\pm=(5\pm\sqrt{9+4e^2})/2$，最大特征值的投影为 $(\widehat A-\lambda_-I)/(\lambda_+-\lambda_-)$，这个式子在两条特征轴上分别取 $1$ 和 $0$。因此 $(\widehat P-P)_{21}=e/\sqrt{9+4e^2}=e/3+O(e^3)$，引理给的一阶项正是 $e/3$。对角差为 $\pm(1-3/\sqrt{9+4e^2})/2$，第一项取负，第二项取正。这两项都是 $O(e^2)$，并且除以 $e^2$ 后分别趋向 $-1/9$ 和 $1/9$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解答。** 两坐标均值为零，平方期望分别为 $8/2=4$ 和 $2/2=1$，同次观测的坐标积恒为零，故 $\Sigma=\operatorname{diag}(4,1)$。样本协方差的跨块元素是 $-n\bar X_1\bar X_2/(n-1)$，两样本均值都为 $O_{\Pr}(n^{-1/2})$，乘积为 $O_{\Pr}(n^{-1})$。其他样本元素的整体误差为 $O_{\Pr}(n^{-1/2})$，所以引理 13.1 的余项也为 $O_{\Pr}(n^{-1})$，两项同时乘 $\sqrt n$ 都趋于零。若照抄高斯公式，则误报 $4/(4-1)^2=4/9$。这两种总体协方差一样，但单次外积的方差不同。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解答。** 第三坐标与前两个坐标分别给 $3\cdot1/(3-1)^2=3/4$；第四坐标为零方差，高斯样本投影到该方向恒等于均值，中心化后就恒为零，因而相应两个跨块项都没有随机误差。定理 13.2 给极限 $2(3/4)(G_1^2+G_2^2)=(3/2)\chi^2_2$。在前两根轴组成的平面内换基，只会旋转两个独立同方差的正态坐标，不改平方和。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解答。** 第一次 $\widehat v=4/9$，代入得半径 $\arcsin(1.96\cdot2/30)\approx7.51^\circ$。第二次 $\widehat v=4\cdot3.5/0.5^2=56$，正弦尺度的半径 $1.96\sqrt{56/100}$ 大于 $1$，截断后为 $\pi/2$，即报告所有无向直线。小间隔放大了方向不确定性；这个例子还说明，置信区域公式即使给得出来，也可能对眼前样本没有约束。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**14.1** 直接求 $\det K=8$，余子式给 $\Sigma_{13}=1/8$，所以两端站点边际相关不为零。给定站点 $2$ 后，端点的条件精度是对角矩阵 $\operatorname{diag}(2,2)$，条件协方差也是对角的，非对角元为零。另给定站点 $3$ 时，前两站的偏相关为 $-K_{12}/\sqrt{K_{11}K_{22}}=1/\sqrt 6$。这是与端点条件相关不同的一对。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**14.2** 前两个顺序主子式是 $1,1$，全行列式为 $1-1/4-1/4=1/2$，故严格正定。边际协方差为零且方差都为一，故边际相关为零。给定 $X_3$ 后，减去列向量 $(1/2,1/2)^\top$ 和其转置的外积，条件协方差矩阵变为 $\bigl(\begin{smallmatrix}3/4&-1/4\\-1/4&3/4\end{smallmatrix}\bigr)$。条件相关是 $-1/3$，可见从同一读数扣除预测后，原本零相关的误差反而相关。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**14.3** $K$ 实对称且正对角严格占优，因而正定。只留 $X_1$ 未知时，条件方差 $1/K_{11}=1/4$，条件平均为 $-(K_{12}x_2+K_{13}x_3)/K_{11}=-x_2/2+x_3/4$，条件分布是具有这些参数的一元正态。$K_{23}=0$，所以给定 $X_1$ 的二维条件高斯密度可因式分解，$X_2,X_3$ 条件独立。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**14.4** 设 $D=\operatorname{diag}(a_i)$，则 $\Sigma_Y=D\Sigma_XD$，$K_Y=D^{-1}K_XD^{-1}$；平移不改变协方差。每个元素变为 $K_{ij}/(a_i a_j)$，零的位置不变。全偏相关的分母变为原来的 $1/|a_i a_j|$，故带上因子 $\operatorname{sgn}(a_i a_j)$：正比例换单位没有影响，两变量中只有一个反号时相关反号，两者都反号时不变。其他坐标的非零单位变换也不影响这对相关。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**14.5** 完整矩阵正对角严格占优，故可定义严格非退化高斯。给定中心值 $x_1$ 后，三叶条件精度为 $2I_3$，条件均值向量是 $(x_1/2,x_1/2,x_1/2)$；三片叶条件独立。求中心的边际方差时，以叶块做 Schur 补，得到边际精度 $4-3/2=5/2$，所以 $\operatorname{Var}(X_1)=2/5$。两片叶的条件协方差为零，边际协方差却为 $\operatorname{Cov}(X_1/2,X_1/2)=(2/5)/4=1/10$。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1** 沿路径依次乘，$\rho_{13}=(1/2)(-2/5)=-1/5$，$\rho_{24}=(-2/5)(3/4)=-3/10$，$\rho_{14}=(1/2)(-2/5)(3/4)=-3/20$。各边因子为 $1-1/4=3/4$、$1-4/25=21/25$、$1-9/16=7/16$，各节点方差的积为一，所以 $\det\Sigma=(3/4)(21/25)(7/16)=441/1600$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2** 两条边从节点 $2$ 指向 $1,3$，斜率为 $b_1=3/9=1/3,b_3=(-3/2)/9=-1/6$。条件方差 $\tau_1^2=4-3^2/9=3$、$\tau_3^2=1-(3/2)^2/9=3/4$。两个误差独立，所以 $\Sigma_{13}=b_1b_3v_2=-1/2$。在精度二次型中，$(x_1-b_1x_2)^2/\tau_1^2$ 贡献 $K_{12}=-b_1/\tau_1^2=-1/9$；另一平方贡献 $K_{23}=-b_3/\tau_3^2=2/9$；没有 $x_1x_3$ 项，故 $K_{13}=0$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3** 每份观测的第一、三坐标相等，样本二阶矩阵有零方向 $(1,0,-1)$，不可逆。节点的样本方差都为 $1/2$，而两条边的样本协方差都为零，故各边二元块为 $(1/2)I_2$，严格正定。两条拟合回归的斜率均为零，路径乘积补出的非边协方差也为零，故唯一拟合为 $\widehat\Sigma=(1/2)I_3$。它并没有强制拟合非边样本协方差 $s_{13}=1/2$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4** 已知均值零时，对数似然除常数外是 $\frac n2(\log\det K-\operatorname{tr}(KS))$。两个样本的差只在 $S_{13},S_{31}$，而模型内的 $K_{13}=K_{31}=0$，因此所有候选 $K$ 的对数似然完全相同。两条拟合边的相关都为 $1/2$，各节点方差为 $1$，所以 $\widehat\Sigma_{13}=1/4$，不是任一个输入非边值。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5** 取根方差 $\tau_1^2=1$，边斜率 $b_2=2$，条件方差 $t=\tau_2^2>0$。对应协方差为 $\bigl(\begin{smallmatrix}1&2\\2&4+t\end{smallmatrix}\bigr)$，行列式 $t>0$。两份观测的边回归残差都为零，边似然是 $(2\pi t)^{-1}$，根的似然是正常的固定正数，故 $t\downarrow0$ 时似然趋于无穷。失败条件是边的样本二元块奇异，回归残差均方 $q=0$，不能使用正的极大似然方差 $t=q$。
+
+</div>
+
+## 第十六章　几台仪表一起波动，能否找出同一个看不见的原因
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1** $\ell_1^2=(1\cdot2)/2=1$，取正根得 $\ell_1=1$。用锚行得 $\ell_2=1,\ell_3=2$，剩余非对角元也满足 $\ell_2\ell_3=2$。扣掉对角上的载荷平方，特有方差为 $(4-1,3-1,5-4)=(3,2,1)$，全为正。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2** 对任意 $0.4<t<1$，取载荷 $(t,0.4/t,0)$ 与特有方差 $(1-t^2,1-(0.4/t)^2,2)$。这些方差都严格为正，非对角项只有第一个和第二个载荷的乘积 $0.4$，故产生同一张协方差表。改变正的 $t$ 会改变第一项的绝对大小，不是同时换号能够做到的。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3** 矩阵可写成 $1.1 I-0.1\mathbf1\mathbf1^{\mathsf T}$，在 $\mathbf1$ 方向特征值为 $0.7$，在正交补为 $1.1$，所以正定。任意四点乘积都是 $0.01$；但任意非零三点组的公式 (16.1) 会给 $\ell_i^2=(-0.1)(-0.1)/(-0.1)=-0.1$，没有实数解。正定性与四点等式都不足以取代平方的符号检查。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4** 顺序主子式分别为 $1$、$1-0.6^2=0.64$、$1+2(0.6)^2(0.1)-2(0.6)^2-(0.1)^2=0.342$，全正，故矩阵正定。公式给 $\ell_1^2=0.6^2/0.1=18/5$，取正根 $\ell_1=3\sqrt{10}/5$，其余两项均为 $1/\sqrt{10}$。载荷乘积虽然重现了非对角元，但 $\psi_1=1-18/5=-13/5<0$ 是不合法的误差方差；换全体载荷的符号也不会改变这个问题。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5** 每行右乘 $O$ 把 $(a,b)$ 变为 $(b,-a)$，所以新行是 $(0,-1),(2,0),(1,-1)$。各行内积在正交变换下不变，共同协方差同为
+$$
+\begin{pmatrix}1&0&1\\0&4&2\\1&2&2\end{pmatrix}.
+$$
+写成矩阵即 $(\Lambda O)(\Lambda O)^{\mathsf T}=\Lambda OO^{\mathsf T}\Lambda^{\mathsf T}=\Lambda\Lambda^{\mathsf T}$。
+
+</div>
+
+## 第十七章　因子没有测到，怎样在拟合中把它的波动算进去
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1** $1+\Lambda^{\mathsf T}\Psi^{-1}\Lambda=1+1+4/2=4$，所以条件方差 $V=1/4$。$\Lambda^{\mathsf T}\Psi^{-1}y=1\cdot2+(2/2)(-1)=1$，得到 $m=1/4$，条件二阶矩为 $V+m^2=1/4+1/16=5/16$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2** 只保留首行时，$V_o=(1+1^2/1)^{-1}=1/2$，$m_o=(1/2)\cdot2=1$。遗漏的第二个读数等于 $2F$ 加独立的方差二误差，所以条件均值为二，条件方差为 $4V_o+2=4$。若只代入因子均值，则会误把第二个读数的条件方差当成二。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3** E 步得 $V=1/2$，两个因子条件均值为 $1/2,-1/2$，二阶矩均为 $3/4$。所以 $\sum_i y_i m_i=1$、$\sum_i S_i=3/2$，新载荷 $2/3$。每个观测的期望平方剩余为 $1-2(2/3)(1/2)+(2/3)^2(3/4)=2/3$，故新误差方差 $2/3$。观测方差由二变成 $4/9+2/3=10/9$。这两条观测的平均平方是一，而方差为 $s$ 的零均值高斯对数似然（略常数）为 $-\log s-1/s$，在 $s>1$ 时严格随 $s$ 下降。因此从二走到 $10/9$ 使似然严格提高。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4** 该行读数全零，故 $\sum_i y_{ij}m_i=0$，剩余平方和变为 $\lambda_j^{\mathsf T}(\sum_i S_i)\lambda_j$。正定性使零向量是唯一最优载荷，且 $R_j=0$。再优化 $\psi_j$ 时只剩 $-\tfrac n2\log\psi_j$，当 $\psi_j\downarrow0$ 时无界增大；所以在严格正的参数区域没有取得极大的误差方差。把 $\psi_j$ 改成零也不是原模型中的一步可行更新。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5** 新精度矩阵是 $I+O^{\mathsf T}\Lambda^{\mathsf T}\Psi^{-1}\Lambda O=O^{\mathsf T}V^{-1}O$，所以 $V'=O^{\mathsf T}VO$。由条件均值公式，$m'=V'O^{\mathsf T}\Lambda^{\mathsf T}\Psi^{-1}y=O^{\mathsf T}m$。于是 $(\Lambda O)m'=\Lambda OO^{\mathsf T}m=\Lambda m$。变化的是因子坐标表，不是观测尺度上所预测的共同信号。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**练习 18.1 解答。** 总数 $N=14$，组数 $g=3$，所以 $\nu=11,q=2$。由 (18.2)，三个独立因子参数分别为 $(11/2,1),(5,1),(9/2,1)$。$H$ 是秩至多二的三阶矩阵，在原假设下几乎必为秩二，故不正定；然而 $\nu\ge p$ 使 $E$ 正定，$E+H$ 也正定，行列式比和 Beta 推导都有效。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**练习 18.2 解答。** $p=1$ 时只有一个因子，$\Lambda\sim\operatorname{Beta}(\nu/2,q/2)$。由独立卡方比写成 $\Lambda=U/(U+V)$，$U\sim\chi^2_\nu,V\sim\chi^2_q$，可见 $\frac{\nu}{q}(1/\Lambda-1)= (V/q)/(U/\nu)\sim F_{q,\nu}$，就是组间均方除以组内均方。该变换随 $\Lambda$ 减小而增大，所以用 $\Lambda$ 的低尾或 $F$ 的高尾拒绝，结果一致。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**练习 18.3 解答。** 三组均值为 $(0,0),(1,1),(2,0)$，总体样本均值为 $(1,1/3)$。第一组残差沿第一坐标给平方和 $2$，其余两个组残差沿第二坐标各给 $2$，故 $E=\operatorname{diag}(2,4)$。三组均值偏移是 $(-1,-1/3),(0,2/3),(1,-1/3)$，分别乘组大小二计算外积和，交叉项相消，$H=\operatorname{diag}(4,4/3)$。$E+H=\operatorname{diag}(6,16/3)$，故 $\Lambda=8/32=1/4$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**练习 18.4 解答。** 共同平移既不改变组内残差，也不改变组均值相对总均值的偏移。若响应按行右乘可逆矩阵 $B$，散布改为 $B^\mathsf T E B$、$B^\mathsf T H B$。分子和分母的行列式各乘 $(\det B)^2$，故比值不变。这也说明白化是计算分布的方便坐标，而非给检验偷偷选了另一把量尺。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**练习 18.5 解答。** $\nu=7-3=4$，所以五响应的 $E$ 只有四个独立的高斯残差方向，几乎必为秩四。总中心化投影有 $N-1=6$ 个行方向，其对应的 $6\times5$ 高斯矩阵即使有均值漂移也对全体矩阵空间有密度，因此几乎必列满秩，$E+H$ 秩五。形式上行列式分子为零、分母正，给恒为零的退化比值，不是 (18.2) 的分布；后者要求每一 Beta 第一参数为正，等价于 $\nu\ge p$。似然比较中自由组均值模型的满维正定协方差也不能按本章公式拟合。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1 解答。** $E^{-1/2}HE^{-1/2}=\left(\begin{smallmatrix}1&1\\1&1\end{smallmatrix}\right)$，根为 $2,0$。取白化方向 $(1,1)^\mathsf T/\sqrt2$，原 $E$ 量尺的方向是 $v=(1/2,1/4)^\mathsf T$，并有 $v^\mathsf TEv=1$。四种摘要依次为 $\Lambda=1/3$、Pillai $2/3$、Hotelling–Lawley $2$、Roy $2$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2 解答。** 第一试验的 Wilks 比为 $1/16$、Pillai 为 $3/2$，第二试验相应为 $1/7,6/7$；因 Wilks 小和 Pillai 大分别意味着摘要更极端，这两种摘要都将第一份排前。Hotelling–Lawley 都是 $6$，打平。Roy 分别为 $3,6$，偏向第二份。这里只是观测摘要的排序；若样本量、组数和响应维数不同，零分布也变化，即使这些量都固定也要对所选统计量在其自身的零分布上求尾概率。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3 解答。** 此时 $\nu-p+1=9$，由 (19.3)，$\Lambda\sim\operatorname{Beta}(9/2,3/2)$，且 $\frac93(1-\Lambda)/\Lambda\sim F_{3,9}$。观测 $\Lambda=1/4$ 时 $(1-\Lambda)/\Lambda=3$，换到 $F$ 刻度为 $9$；求显著性时比较 $F_{3,9}$ 的上尾。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4 解答。** 特征根由 $\det(H-\lambda E)=0$ 给出（因 $E$ 正定，等价于白化矩阵的特征方程）。换坐标后 $\det(H'-\lambda E')=(\det B)^2\det(H-\lambda E)$，故根与重数不变。若旧方向满足 $Hv=\lambda Ev$，令 $v'=B^{-1}v$，则 $H'v'=B^\mathsf T Hv=\lambda B^\mathsf T Ev=\lambda E'v'$，且 $v'^\mathsf T E'v'=v^\mathsf T Ev$，保留方向归一化。对每条变换后的记录，$Y'v'=YBv'=Yv$，故实际投影同一个数。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5 解答。** 响应一维时，$E,H$ 都只是非负数（$E>0$），唯一根为 $\lambda=H/E$。Wilks 等于 $(1+\lambda)^{-1}$ 严格递减，Pillai 等于 $\lambda/(1+\lambda)$ 递增，Hotelling–Lawley 与 Roy 都等于 $\lambda$，所以向拒绝端排序完全相同。与第十八章的一维方差分析一致，$F=(H/q)/(E/\nu)=(\nu/q)\lambda$，在原假设下服从 $F_{q,\nu}$。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解答。** 估计均值后 $m=10$，$\lambda_1(C)\sim\operatorname{Beta}(3/2,7/2)$，而 $(7/3)\lambda_1/(1-\lambda_1)\sim F_{3,7}$。已知均值为零、数据不再扣样本均值时有 $m=11$，于是分别是 $\operatorname{Beta}(3/2,4)$ 和 $(8/3)\lambda_1/(1-\lambda_1)\sim F_{3,8}$。预测的三个方向不变，只多一个残差自由度。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解答。** $m=7$，$p+q-m=2$，所以有两个根等于一，另有 $q-p=1$ 个根等于零；剩余两个根在 $(0,1)$。因此 $\Lambda_{\mathrm{CCA}}=0$。这里 $m-p=3<q=5$，$B$ 奇异，低尾统计量没有 (20.3) 的非退化零分布，不能用该式得出显著相关。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解答。** $m-p=9$，参数依次为 $(9/2,3/2)$ 和 $(4,3/2)$，均值乘积 $(9/12)(8/11)=6/11$。交换后 $p=2,q=3,m-p=10$，三个因子参数为 $(5,1),(9/2,1),(4,1)$，均值乘积 $(10/12)(9/11)(8/10)=6/11$。两个矩阵表达的非零典型相关根相同，多写的零根给 (20.2) 乘一，故整个分布也相同。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解答。** 给 $X$ 右乘可逆矩阵不改变其列空间，因此 $P_X$ 不变。若给 $Y$ 右乘可逆矩阵 $L$，则 $B,S$ 分别变成 $L^\mathsf TBL,L^\mathsf TSL$，行列式比中的共同因子 $\det(L)^2$ 消去。这个不变性只允许改变坐标；条件在 $X$ 的列空间后，非高斯的 $Y$ 不一定左正交不变，投影和残差也不一定独立，不能凭坐标不变性直接推出精确零分布。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解答。** 固定维数时 $\operatorname{tr}(mC)\Rightarrow\chi^2_{pq}$，所以该极限本身的均值为 $pq$、方差为 $2pq$。若 $p+q>m$，有确定的一根，$-\log(1-\lambda_j)$ 在该根上发散，原展开失去基础。若维数与样本同比增长，即使没有根为一，也不能从固定维数的大数律推出 $S/m$ 在算子范数下趋于单位阵，或 $C$ 的范数为 $O_{\mathbb P}(m^{-1})$，因而必须重新分析整个谱和对数的累积误差。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解答。** $W_{11}=r_{11}^2,\ W_{12}=r_{11}r_{12},\ W_{22}=r_{12}^2+r_{22}^2$。用顺序 $(r_{11},r_{12},r_{22})$ 求导，Jacobian 矩阵下三角、对角元 $2r_{11},r_{11},2r_{22}$，故绝对行列式 $4r_{11}^2r_{22}$，等于 $2^q\prod_jr_{jj}^{q-j+1}$ 在 $q=2$ 时的值。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解答。** $q=1$ 时两个密度指数是 $a=p/2-1,\ b=\nu/2-1$，所以 $\lambda_1\sim\operatorname{Beta}(p/2,\nu/2)$。一维下 $A\sim\chi^2_p,B\sim\chi^2_\nu$ 独立，同尺度的两个 Gamma 之比 $A/(A+B)$ 也给这个 Beta 分布。由变量变换 $u\mapsto1-u$，$\Lambda_{\mathrm{CCA}}$ 的参数交换为 $(\nu/2,p/2)$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解答。** 令 $v=\lambda_2$、$g=\lambda_1-\lambda_2$，Jacobian 为一，支撑为 $0<g<1,\ 0<v<1-g$。所以间隙密度是 $\int_0^{1-g}6g\,dv=6g(1-g)$，积分给 $\Pr(G\le\varepsilon)=3\varepsilon^2-2\varepsilon^3$。小间隙概率是 $\varepsilon^2$ 级，不是 $\varepsilon$ 级；额外的一幂来自有序密度里的根差因子。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解答。** $p=\nu$ 时，$A,B$ 独立同分布，交换它们不改变 $S$，并把 $S^{-1/2}AS^{-1/2}$ 变成 $S^{-1/2}BS^{-1/2}=I-C$。因此降序根 $(\lambda_1,\ldots,\lambda_q)$ 与 $(1-\lambda_q,\ldots,1-\lambda_1)$ 同分布。对迹取期望，$\mathbb E\operatorname{tr}(C)=q-\mathbb E\operatorname{tr}(C)$，所以等于 $q/2$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解答。** 指数为 $a=(4-2-1)/2=1/2$、$b=(2-2-1)/2=-1/2$。较大根固定在内部时，根差与其余因子都有正的有限极限，较小根靠近零的幂次是 $\lambda_2^{1/2}$。较小根固定时，靠近一的主要奇性是 $(1-\lambda_1)^{-1/2}$，在该端点可积。对应残差的 $B$ 只有 $\nu=2=q$ 个自由度，刚好能几乎必然正定；$A$ 还有更多行。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+条件第二均值是 $-1+(2/4)(5-1)=1$，条件第二方差是 $3-2^2/4=2$。整行条件均值为 $(5,1)^\top$，条件二阶矩为
+$$
+\begin{pmatrix}25&5\\5&1\end{pmatrix}
++\begin{pmatrix}0&0\\0&2\end{pmatrix}
+=\begin{pmatrix}25&5\\5&3\end{pmatrix}.
+$$
+用补后的一行 $(5,1)$ 直接算外积，只会给右下元一，漏掉二的条件方差。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+旧模型两坐标独立，补后的条件均值为 $(2,0)^\top,(0,4)^\top$，条件协方差分别为 $\operatorname{diag}(0,1)$ 与 $\operatorname{diag}(1,0)$。新均值为 $(1,2)^\top$，两个中心偏差正负相反，给同一个外积 $\left(\begin{smallmatrix}1&-2\\-2&4\end{smallmatrix}\right)$。加平均条件协方差 $I/2$，得到
+$$
+\Sigma_{\rm new}=\begin{pmatrix}3/2&-2\\-2&9/2\end{pmatrix}.
+$$
+首对角元正、行列式 $11/4>0$，所以正定。但观察似然只见两个单列边际，更新中负的非对角元来自填补后的中心差，不能证明原总体的非对角为负或非零。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+均值是 $(1,1)^\top$，$S=(2/3)\left(\begin{smallmatrix}1&1\\1&1\end{smallmatrix}\right)$，秩一；对 $(1,1)^\top$ 的单位方向特征值 $4/3$，垂直方向为零。保留均值，在这两个正交方向分别设协方差特征值 $4/3$ 与 $\epsilon>0$。则 $\operatorname{tr}(\Sigma_\epsilon^{-1}S)=1$ 不变，$|\Sigma_\epsilon|=(4/3)\epsilon\to0$，所以观测对数似然里的 $-(3/2)\log|\Sigma_\epsilon|$ 无界增大。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+两个模式都看见第一坐标，其概率分别是 $a(X_1)$ 与 $1-a(X_1)$，都只依赖本模式实际读取的坐标，所以能从各自的积分中提出。基准正态第一坐标正、负各占一半；完整且为正的概率是 $(1/2)(3/4)=3/8$，完整的总概率是 $(1/2)(3/4)+(1/2)(1/4)=1/2$，故完整行中为正的概率是 $3/4$。可忽略似然中的模式因子不等于完整行没有筛选偏差。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+设第二均值从 $m$ 改为 $m+d$。旧条件下每个缺失的第二坐标为 $N(m,1)$，因此 $Q$ 的变化为 $-nd^2/2$，因为条件平方残差均值从一增到 $1+d^2$。每一行新旧条件正态的 KL 为 $d^2/2$，总和正好抵消，观测似然不变。但 EM 极大化的是 $Q$，最优取 $d=0$；观察不到该方向并不意味着迭代能替它选择一个数据支持的值。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+$ab=3/10$，$(1-a^2)(1-b^2)=(16/25)(3/4)=12/25$，故
+$$
+3/10-2\sqrt3/5<r_{13}<3/10+2\sqrt3/5.
+$$
+端点的 Schur 补行列式为零，所以不能算入正定范围。这个区间里的 $r_{13}$ 不出现在任何被观察的二维边际协方差中，因此变化不改观测似然。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+完整行的对数密度含 $-\frac12\log(1-\rho^2)-(x_1^2-2\rho x_1x_2+x_2^2)/[2(1-\rho^2)]$，在零处的导数是 $x_1x_2$。在 $\rho=0$ 两独立标准正态使该得分均值为零、方差为一。只观察第一坐标时，边际 $N(0,1)$ 不依赖 $\rho$，得分为零。因模式与数据独立，每行的期望观测信息（得分平方均值）是 $r\cdot1+(1-r)\cdot0=r$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+迭代为 $\mu_{\rm new}=(9+7\mu_{\rm old})/10$。初值零得到 $\mu_1=0.9,\mu_2=1.53$；固定点方程给 $\mu_*=3$。减去固定点得到 $\mu_{\rm new}-3=0.7(\mu_{\rm old}-3)$，故每轮的误差比例是 $7/10$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+若 $I_{\rm obs}v=0$，(23.1) 给 $I_{\rm mis}v=I_{\rm com}v$，于是 $I_{\rm com}^{-1}I_{\rm mis}v=v$，这条方向的导数特征值为一。上一章第五题在第二均值方向的完整负 Hessian 为 $n$，旧参数下缺失的条件得分是 $X_2-m$，方差为一，总缺失信息也为 $n$；故观察信息为零，迭代对这个参数直接是恒等映射。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+此时中心为 $ab=0.81$、半宽为 $\sqrt{0.19^2}=0.19$，正定区间是 $(0.62,1)$。填零不正定，可以填 $0.81$，也可以填如 $0.75$ 的其他区间内部值。所有这些不同的正定矩阵给出一模一样的两种可见二元边际；求解精度提高也无法凭空获得第三成对相关的资料。
+
+</div>

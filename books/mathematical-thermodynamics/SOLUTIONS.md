@@ -620,3 +620,278 @@ $$
 第一项已给 $m^2\le3\delta/8$，所以 $m\to0$。除以 $2m>0$ 后可在固定的近零邻域截断为 $\delta=\frac83m^2+O(m^4)$，推出 $m_{\rm b}^2\sim3\delta/8$。另由（10.2）精确有 $m_{\rm s}^2=\tfrac14(1-2/(2+\delta))=\delta/[4(2+\delta)]$，故 $m_{\rm s}^2\sim\delta/8$。两者取正平方根，得到所求。
 
 </div>
+
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 进度 $\xi$ 时，$N_A=a-\xi$、$N_B=b+\xi$，反应商 $Q=p_B/p_A=(b+\xi)/(a-\xi)$。令 $Q=K(T)>0$，得到 $\xi_{\rm eq}=(Ka-b)/(1+K)\in(-b,a)$。两者平衡量为 $(a+b)/(1+K)$、$K(a+b)/(1+K)$，故摩尔分数为 $1/(1+K)$、$K/(1+K)$。$\Delta\nu=0$ 使两个分压的共同总压因子相除，进度和组成均不含 $p$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 初始两单位 $A$，消耗一半即 $2\xi_{\rm eq}=1$。由 $(1-\xi_{\rm eq})^{-2}=1+4Kp/p^\circ$，得 $p=3p^\circ/(4K)$。任意正压下从显式式子求导，
+$$
+\frac{d\xi_{\rm eq}}{d\log(p/p^\circ)}
+ =\frac{2Kp}{p^\circ}(1+4Kp/p^\circ)^{-3/2}>0 .
+$$
+这里 $\Delta\nu=-1$ 且 $G''>0$，正是命题 11.2 预测的符号。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** $\nu_{\rm in}=0$，加惰性量时固定进度，参与反应的各 $N_i$ 不变，总量 $N$ 增加。故 $\partial_{N_{\rm in}}\log Q=-\Delta\nu/N$。对 $G'(\xi_{\rm eq})=0$ 隐式求导得
+$$
+\frac{d\xi_{\rm eq}}{dN_{\rm in}}
+ =\frac{RT\,\Delta\nu}{N(\xi_{\rm eq})G''(\xi_{\rm eq})}.
+$$
+恒温定容时，参与反应的分压为 $N_iRT/V$，在固定进度下不受惰性组分影响；因此反应商及由它等于同一 $K(T)$ 所确定的平衡进度也不变。两种操作分别固定总压与体积，不能混用其结论。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 积分 $d\log K/dT=\vartheta/T^2$ 得 $K(T_2)=K_1\exp[\vartheta(1/T_1-1/T_2)]$。若 $T_2>T_1$，指数为正，故 $K$ 严格增大。乘积 $\vartheta(1/T_1-1/T_2)$ 无量纲。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** Helmholtz 自由能 $F=G-pV$ 满足 $dF=-S\,dT-p\,dV+\sum_i\mu_i\,dN_i$。在给定组成上 $pV=NRT$，故定压与定容的分压 $pN_i/N$ 和 $N_iRT/V$ 相同；两种一阶导数都是 $\sum_i\nu_i\mu_i$。沿定容路径继续改变进度，$\partial_\xi\log p_i=\nu_i/N_i$，所以 $F''=RT\sum_i\nu_i^2/N_i$。而定压路径还有 $-\Delta\nu/N$ 的稀释项，故 $G''=F''-RT(\Delta\nu)^2/N$。一阶比较同一状态的化学势，二阶比较沿各自约束路径的变化率，两路径不必相同。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 令 $b=c_B$，则 $c_A=M-b$。从 $\dot b=k_+(M-b)-k_-b$ 得正平衡 $b_*=Mk_+/(k_++k_-)$，并有
+$$
+b(t)=b_*+(b(0)-b_*)e^{-(k_++k_-)t}.
+$$
+参考态满足 $k_+c_A^*=k_-c_B^*$，故 $\partial_{c_B}\mathscr H-\partial_{c_A}\mathscr H=\log[k_-b/(k_+(M-b))]$。沿轨迹的导数是 $(u-v)\log(v/u)\le0$，其中 $u=k_+(M-b),v=k_-b$，等号仅在正平衡。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 变化向量为 $(-2,1)$，故 $(1,2)$ 是一个正守恒向量。设 $M=c_A+2c_B>0$、$K=k_+/k_-$，由详细平衡得 $c_B=Kc_A^2$。二次方程的正根
+$$
+c_A=\frac{\sqrt{1+8KM}-1}{4K},\qquad c_B=Kc_A^2
+$$
+给唯一可行的正平衡，另一根为负。这里 $Kc_A^2$ 的单位仍为浓度，且 $KM$ 无量纲。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 逐边详细平衡等价于 $c_B/c_A=K_{AB}$、$c_C/c_B=K_{BC}$、$c_A/c_C=K_{CA}$。相乘给必要条件；反之，任选正的 $c_A$，按前两式定出另两项，乘积条件恰使第三式成立。在给定例中三个比的乘积为 $8\ne1$，但若浓度全等于 $c>0$，则每条边沿环净流为 $c$，每个节点的净流入与净流出等大，因而浓度恒定。这是平衡而非详细平衡，不能用作（12.2）的逐边参考态。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 取变化向量 $(-1,1,0)$、$(0,-1,1)$，于是
+$$
+\sum_r s_rs_r^{\mathsf T}=\begin{pmatrix}1&-1&0\\-1&2&-1\\0&-1&1\end{pmatrix}.
+$$
+在 $S=\{x:x_1+x_2+x_3=0\}$ 上，$(1,0,-1)$、$(1,-2,1)$ 分别是特征值 $1,3$ 的特征向量，故 $\lambda_S=1$。所有正、逆一阶速率均不小于 $k_{\min}\delta$，各浓度至多为 $M$。所以 $L_{\min}=k_{\min}\delta$ 合法，式（12.4）可用 $\kappa=2k_{\min}\delta/M$。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 设 $b=c_B$，$c_A=M-b$，则
+$$
+\dot b=k_+(M-b)b-k_-b^2=b[k_+M-(k_++k_-)b].
+$$
+$b=0$ 与 $b_*=k_+M/(k_++k_-)\in(0,M)$ 都是平衡。若 $0<b(0)<b_*$，导数为正，解不能穿过平衡点（由唯一性），于是单调上升并有极限；若极限严格小于 $b_*$，导数最终有严格正下界，矛盾。若 $b_*<b(0)<M$，同理单调下降到 $b_*$；初值等于 $b_*$ 则恒定。初值 $b(0)=0$ 则一直在边界，说明非负相容类中的全部初值未必都趋于同一个平衡。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** $1/C_1+1/C_2=-1/8+1/3=5/24$，所以二阶导数是 $-(5/24)/200^2=-1/192000$。它严格为负，故在总能量固定时这是严格局部熵极大，不只是等温驻点。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 倒热容和是 $-1/4+1/5=-1/20$。由 (13.2)，$\mathcal S(e)-\mathcal S(0)=e^2/(40T^2)+o(e^2)$，任一足够小的非零交换都会提高总熵。温度 $T$ 仍正；负的是系统一的 $dE/dT$，不会把它的 $1/T$ 变成负数。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 零点的两熵一阶导数都是 $2$，公共温度为 $1/2$；两二阶导数是 $1,-1$，故热容为 $-4,4$。沿 $z=-e$，常数取零时总熵精确等于 $ae^4$。所以 $a=-1$ 给严格局部极大，$a=0$ 给平坦的非严格极值，$a=1$ 给严格局部极小。这三种状态的二阶数据完全相同。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 原来的总正热容是 $11<12$，所以等温局部稳定。新增后为 $13>12$，取方向 $(v_0,v_1,v_2,v_3,v_4)=(-13,2,3,6,2)$，总能量变化之和为零，并有 $T^2Q(v)=13^2/12-13=13/12>0$。因此添加了一个正热容热浴仍可能使原等温失稳。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 沿交换方向，$T_1'(0)=1/C_1$，$T_2'(0)=-1/C_2$，故 $\dot e=-\kappa(1/C_1+1/C_2)e+o(e)$。倒热容和为正时线性化衰减，同时总熵 Hessian 为负；为负时线性化增长，同时总熵 Hessian 为正。临界等号时，线性化与二阶熵条件都不能决定；这里的速率来自题给热流模型，不是仅靠熵极大原则算出的。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 目标对能量的导数是 $1/(E+2)-\beta$，严格递减。若 $0<\beta\le1/3$，它在右端仍非负，故唯一最大点是 $1$；若 $\beta\ge1$，在左端已经非正，最大点为 $-1$。在 $1/3<\beta<1$ 时，唯一内点为 $1/\beta-2$，扫过整个 $(-1,1)$，所以没有跳过的内点。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** $E=1/2$ 在中心区间，$S_{\rm env}(1/2)=\beta_c/2$。原熵为 $\beta_c/2-\gamma(1/4-1)^2$，所以缺口 $9\gamma/16$。用权重 $3/4$ 给 $E=1$、$1/4$ 给 $E=-1$，平均能量为 $1/2$，它们的熵的同权平均是 $\beta_c/2$，恰为弦的读数。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 令 $\epsilon=1$ 当 $\delta<0$，$\epsilon=-1$ 当 $\delta>0$。在 $E=\epsilon$ 邻域展开驻点式 $4\gamma E(E^2-1)=-\delta$，左边首项为 $8\gamma(E-\epsilon)$，导数不为零。故 $E=\epsilon-\delta/(8\gamma)+O(\delta^2)$。代入 $\Phi=-\delta E-\gamma(E^2-1)^2$，得到 $\Phi=-\epsilon\delta+O(\delta^2)$；左导数是 $-1$，右导数是 $1$。这与凸函数斜率向上跳的方向一致。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 激发态概率为 $p=(1+e^{\Delta/T})^{-1}$，故 $\bar E=\Delta p$、方差为 $\Delta^2p(1-p)$。直接微分得 $dp/dT=(\Delta/T^2)p(1-p)$，所以 $d\bar E/dT=\Delta^2p(1-p)/T^2$，正好等于方差除以 $T^2$。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 目标就是 $(\beta_0-\beta)E$。$\beta<\beta_0$ 时最大点唯一为 $1$，$\beta>\beta_0$ 时唯一为 $-1$；在 $\beta=\beta_0$，所有能量都给同一最大值。于是虽有侧极限跳变，任意内点仍能在该斜率被选出。四次模型不可选内点的原因是熵在弦下方，本题是熵本身等于整条弦。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**习题 15.1 解。** 对总热容 $3C_0$，热体的权重为 $2/3$。加权几何均值给 $T_*=(8\Theta)^{2/3}\Theta^{1/3}=4\Theta$，而直接接触的能量平衡给 $T_{\mathrm{eq}}=(2\cdot8+1)\Theta/3=17\Theta/3$。因此 $W_{\max}=3C_0(17\Theta/3-4\Theta)=5C_0\Theta$。可逆终态更凉，是因为这笔能量以功传到了两块物体之外。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**习题 15.2 解。** 定总熵给
+$$
+ C_h\log(T_h/T_{h0})+C_c\log(T_c/T_{c0})=0,\qquad
+ T_c(T_h)=T_{c0}(T_{h0}/T_h)^{C_h/C_c}.
+$$
+瞬时吸热是 $-C_h\,dT_h$，而可逆效率为 $1-T_c(T_h)/T_h$。故
+$$
+ W=C_h\int_{T_*}^{T_{h0}}\left(1-\frac{T_c(x)}{x}\right)dx
+ =C_h(T_{h0}-T_*)-C_c(T_*-T_{c0}),
+$$
+其中用了 $T_c'(x)=-(C_h/C_c)T_c(x)/x$。这正是初末总内能差。随着热体降温、冷体升温，$T_c/T_h$ 增加直至一，效率降到零；用初始效率乘整段正吸热，会多算输出功。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**习题 15.3 解。** 由 $S_i'(T)=\kappa_i$、$U_i'(T)=\kappa_i T$，可分别取 $S_i(T)=\kappa_i T$、$U_i(T)=\kappa_i T^2/2$，常数项不影响比较。因而
+$$
+ T_*=\frac{\kappa_h T_{h0}+\kappa_c T_{c0}}{\kappa_h+\kappa_c},\qquad
+ W_{\max}=\frac{\kappa_h\kappa_c}{2(\kappa_h+\kappa_c)}
+                (T_{h0}-T_{c0})^2 .
+$$
+末式由带权平方和减去总权乘均值的平方得到。这次熵是温度的线性函数，并非对数；几何平均并不是所有热容模型共用的等熵终温。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**习题 15.4 解。** 等温可逆点为 $\sqrt{T^2-d^2}$，直接接触停在 $T$。因此
+$$
+ W_{\max}=2C_0(T-\sqrt{T^2-d^2})
+          =\frac{2C_0d^2}{T+\sqrt{T^2-d^2}}
+          =\frac{C_0}{T}d^2+O(d^4)
+$$
+（固定 $T$）。直接接触的总熵增是
+$$
+ S_{\mathrm{gen}}=C_0\log\frac{T}{T+d}+C_0\log\frac{T}{T-d}
+ =C_0\log\frac{T^2}{T^2-d^2}>0.
+$$
+这里第一块降温时熵减，第二块升温时熵增，合起来才是不可逆损失的读数。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**习题 15.5 解。** 令 $C=C_h+C_c$；总熵比初态高 $s$ 的同温终点是 $T_s=T_*e^{s/C}$，因为两个同温终态间的总熵差是 $C\log(T_s/T_*)$。在 $T_s$ 处用每块的能量对熵的切线，因其他终态熵和与此相同，得到最小总能量 $U_h(T_s)+U_c(T_s)$；均温终态在这些允许状态上取得下界。因此
+$$
+ W\le W_{\max}-C T_*(e^{s/C}-1).
+$$
+若只用 $T_*$ 处的切线，则为 $W\le W_{\max}-T_*s$。由于 $s>0$ 时 $e^{s/C}-1>s/C$，前一结果严格更紧。能量下界说明在固定终态熵内无法再改进；并不保证任意给定装置能实现这个终态。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**习题 16.1 解。** 将 $x=2$ 与 $x=1/2$ 分别代入 (16.2) 的常热容形式，最大功为
+$$
+ W_{\max,h}=CT_0(1-\log 2),\qquad
+ W_{\max,c}=CT_0(\log 2-1/2).
+$$
+两笔都正。若直接接触，则 $W=0$；末态可用功也为零，由 (16.1) 得两种总熵产分别为 $C(1-\log 2)$、$C(\log 2-1/2)$。也可由物体熵变 $C\log(T_0/T)$ 与热库熵变 $C(T-T_0)/T_0$ 相加复核。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**习题 16.2 解。** 直接阶段没有输出功，把物体熵变与热库熵变相加得到
+$$
+ S_{\mathrm{gen}}=[S(T_1)-S(T_i)]-[U(T_1)-U(T_i)]/T_0
+ =[\mathcal B(T_i)-\mathcal B(T_1)]/T_0.
+$$
+这里 $S_{\mathrm{gen}}$ 是物体、热库和辅助装置的总熵账，并非只指物体自身熵变。第二阶段可逆，不增加总熵，交出 $\mathcal B(T_1)$ 的功。所以总功就是 $\mathcal B(T_1)$，比全程可逆的 $\mathcal B(T_i)$ 小 $T_0 S_{\mathrm{gen}}$；因为 $T_i>T_1>T_0$，损失严格为正。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**习题 16.3 解。** 分别记两块相对于 $T_0$ 的可用功为 $\mathcal B_i$。接环境时可分别可逆地到 $T_0$，最大总功是 $\mathcal B_h(T_{h0})+\mathcal B_c(T_{c0})$。而只靠两块相互交换时，可逆路径初末总熵一样，故
+$$
+ W_{\max}^{\mathrm{pair}}
+ =\mathcal B_h(T_{h0})+\mathcal B_c(T_{c0})
+    -\mathcal B_h(T_*)-\mathcal B_c(T_*).
+$$
+因此有环境时的最大功不小于无环境时，在 $T_0=T_*$ 才相等；其余情形两块相互换功后仍共同高于或低于环境，仍可再接环境利用剩下的温差。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**习题 16.4 解。** 把 (16.2) 的积分方向调整到从较低温到较高温，并同时将有符号的 $s-T_0$ 写成 $|s-T_0|$，得到沿两温点之间 $\mathcal B(T)=\int_{\min(T,T_0)}^{\max(T,T_0)}C(s)|s-T_0|\,ds/s$。用 $C_-/ (T_0+\delta)\le C(s)/s\le C_+/(T_0-\delta)$，以及 $\int |s-T_0|\,ds=(T-T_0)^2/2$，即得
+$$
+ \frac{C_-}{2(T_0+\delta)}(T-T_0)^2\le \mathcal B(T)
+ \le \frac{C_+}{2(T_0-\delta)}(T-T_0)^2 .
+$$
+两个方向的温差都服从同样的二次界。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**习题 16.5 解。** 沿可逆路径气体的压强为 $p=nRT_0/V$，因此 $W_{\mathrm{tot}}=nRT_0\log(V_f/V_i)$；排开环境的参考功是 $p_0(V_f-V_i)$，在压缩时允许为负。用 $nRT_0=p_0V_f$、$x=V_i/V_f>0$，相减得
+$$
+ W_{\mathrm{use}}=p_0V_f(x-1-\log x)\ge0.
+$$
+等号仅在 $x=1$。对膨胀和压缩都一样：压缩时总功为负，但环境压强为压缩实际提供的那份参考功更大，留下的有用份额仍非负。这与 (16.3) 在 $\Delta U=0,\ S_{\mathrm{gen}}=0$ 且 $\Delta S=nR\log(V_f/V_i)$ 时完全一致。
+
+</div>

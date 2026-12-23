@@ -64,6 +64,46 @@
       "title": "第十章　资源改变时，最小割怎样换边"
     },
     {
+      "id": "bipartite-matching-hall-and-konig-witnesses",
+      "file": "11_bipartite_matching_hall_and_konig_witnesses.md",
+      "title": "第十一章　左边为什么一定有人落空：二部匹配的缺额与覆盖"
+    },
+    {
+      "id": "poset-chain-decompositions-by-matching",
+      "file": "12_poset_chain_decompositions_by_matching.md",
+      "title": "第十二章　把偏序拆成最少的链：用左右副本做匹配"
+    },
+    {
+      "id": "capacitated-hall-deficits-and-transportation",
+      "file": "13_capacitated_hall_deficits_and_transportation.md",
+      "title": "第十三章　运输线路也有限时，怎样算准一组需求的缺口"
+    },
+    {
+      "id": "fractional-matching-vertices-and-odd-cycle-rounding",
+      "file": "14_fractional_matching_vertices_and_odd_cycle_rounding.md",
+      "title": "第十四章　非二部图的分数匹配，为什么总剩下一串半边"
+    },
+    {
+      "id": "tutte-odd-components-and-maximum-matching-deficiency",
+      "file": "15_tutte_odd_components_and_maximum_matching_deficiency.md",
+      "title": "第十五章　删去一些顶点，就能看见一般图的配对缺口"
+    },
+    {
+      "id": "odd-cut-perfect-matching-and-matching-polytopes",
+      "file": "16_odd_cut_perfect_matching_and_matching_polytopes.md",
+      "title": "第十六章　把奇割补进去，分数匹配就能拆成真匹配"
+    },
+    {
+      "id": "maximal-barriers-and-factor-critical-components",
+      "file": "17_maximal_barriers_and_factor_critical_components.md",
+      "title": "第十七章　把最大匹配拆成一张二部图和若干奇数组"
+    },
+    {
+      "id": "gallai-edmonds-from-alternating-component-paths",
+      "file": "18_gallai_edmonds_from_alternating_component_paths.md",
+      "title": "第十八章　谁可能在某个最大匹配里被留下"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

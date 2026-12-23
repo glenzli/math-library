@@ -64,6 +64,96 @@
       "title": "第十章　随机图的量词消去与零一律"
     },
     {
+      "id": "henson-graphs-forbidden-cliques-and-quantifier-elimination",
+      "file": "11_henson_graphs_forbidden_cliques_and_quantifier_elimination.md",
+      "title": "第十一章　禁团齐次图与量词消去"
+    },
+    {
+      "id": "finite-parameter-types-and-trivial-algebraic-closure",
+      "file": "12_finite_parameter_types_and_trivial_algebraic_closure.md",
+      "title": "第十二章　有限参数类型与平凡代数闭包"
+    },
+    {
+      "id": "dense-linear-orders-and-order-type-elimination",
+      "file": "13_dense_linear_orders_and_order_type_elimination.md",
+      "title": "第十三章　在稠密线序里，存在量词只是在找一个位置"
+    },
+    {
+      "id": "definable-cells-functions-and-choice-in-dense-orders",
+      "file": "14_definable_cells_functions_and_choice_in_dense_orders.md",
+      "title": "第十四章　只知道先后顺序，能选出一个中点吗"
+    },
+    {
+      "id": "independence-property-and-vc-traces",
+      "file": "15_independence_property_and_vc_traces.md",
+      "title": "第十五章　一个公式能否在有限参数上任意打标签"
+    },
+    {
+      "id": "indiscernible-alternation-and-average-types",
+      "file": "16_indiscernible_alternation_and_average_types.md",
+      "title": "第十六章　不可辨序列上一次次翻转意味着什么"
+    },
+    {
+      "id": "algebraically-closed-fields-quantifier-elimination",
+      "file": "17_algebraically_closed_fields_quantifier_elimination.md",
+      "title": "第十七章　代数闭域的量词消去：多项式见证如何搬家"
+    },
+    {
+      "id": "algebraic-field-types-and-constructible-geometry",
+      "file": "18_algebraic_field_types_and_constructible_geometry.md",
+      "title": "第十八章　由公式读出构造集、素理想和两种闭包"
+    },
+    {
+      "id": "simultaneous-type-omission-and-prime-models",
+      "file": "19_simultaneous_type_omission_and_prime_models.md",
+      "title": "第十九章　同时避开一列有限元组的类型，能留下最小的模型吗"
+    },
+    {
+      "id": "ryll-nardzewski-and-oligomorphic-countable-models",
+      "file": "20_ryll_nardzewski_and_oligomorphic_countable_models.md",
+      "title": "第二十章　只数有限元组的类型，为什么能判定可数模型唯一"
+    },
+    {
+      "id": "infinitary-logic-and-transfinite-back-and-forth",
+      "file": "21_infinitary_logic_and_transfinite_back_and_forth.md",
+      "title": "第二十一章　每个有限层都能应付，为什么还可能少一个见证"
+    },
+    {
+      "id": "scott-sentences-and-countable-orbits",
+      "file": "22_scott_sentences_and_countable_orbits.md",
+      "title": "第二十二章　能否用一句话认出任意一个给定的可数结构"
+    },
+    {
+      "id": "los-tarski-preservation-and-diagrams",
+      "file": "23_los_tarski_preservation_and_diagrams.md",
+      "title": "第二十三章　扩张时保真的公式，究竟能写成什么样"
+    },
+    {
+      "id": "robinson-model-completeness-and-model-companions",
+      "file": "24_robinson_model_completeness_and_model_companions.md",
+      "title": "第二十四章　何时补齐有限见证，就补齐了一阶真值"
+    },
+    {
+      "id": "real-closed-fields-and-ordered-witness-transfer",
+      "file": "25_real_closed_fields_and_ordered_witness_transfer.md",
+      "title": "第二十五章　为什么有序域里的有限见证能在实闭包找到"
+    },
+    {
+      "id": "semialgebraic-line-fibers-and-definable-choice",
+      "file": "26_semialgebraic_line_fibers_and_definable_choice.md",
+      "title": "第二十六章　半代数直线的有限纤维、选择和闭包"
+    },
+    {
+      "id": "simple-root-continuation-and-planar-cells",
+      "file": "27_simple_root_continuation_and_planar_cells.md",
+      "title": "第二十七章　简单根怎样把整个平面切成有限张图"
+    },
+    {
+      "id": "definable-continuity-derivatives-and-monotonicity",
+      "file": "28_definable_continuity_derivatives_and_monotonicity.md",
+      "title": "第二十八章　可定义函数为什么只能有限次折返"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

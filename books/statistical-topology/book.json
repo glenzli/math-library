@@ -64,6 +64,46 @@
       "title": "第十章　二维持久模：相同的秩可以有不同的汇合"
     },
     {
+      "id": "bigraded-persistence-betti-and-local-koszul-squares",
+      "file": "11_bigraded_persistence_betti_and_local_koszul_squares.md",
+      "title": "第十一章　每个相邻方格，怎样直接读出二维持久模的生成与关系"
+    },
+    {
+      "id": "signed-rectangle-inversion-of-persistence-rank",
+      "file": "12_signed_rectangle_inversion_of_persistence_rank.md",
+      "title": "第十二章　秩表总能拆成带正负号的矩形，但这还不是条形码"
+    },
+    {
+      "id": "distance-to-measure-and-wasserstein-stability",
+      "file": "13_distance_to_measure_and_wasserstein_stability.md",
+      "title": "第十三章　一粒离群点，能不能不把整张距离图拉出一个新坑"
+    },
+    {
+      "id": "dtm-filtrations-and-finite-sample-barcodes",
+      "file": "14_dtm_filtrations_and_finite_sample_barcodes.md",
+      "title": "第十四章　样本条形码里，哪些长杆能在总体里找到伙伴"
+    },
+    {
+      "id": "zigzag-interval-decomposition-by-reflections",
+      "file": "15_zigzag_interval_decomposition_by_reflections.md",
+      "title": "第十五章　有时加一块，有时删一块，还能画持久条形码吗"
+    },
+    {
+      "id": "zigzag-generalized-rank-and-barcode-recovery",
+      "file": "16_zigzag_generalized_rank_and_barcode_recovery.md",
+      "title": "第十六章　遇到反向箭头，怎样检验一根杆穿过了整段"
+    },
+    {
+      "id": "bottleneck-completion-and-countable-diagrams",
+      "title": "第十七章　短条形越来越多，瓶颈距离的极限还算一张图吗",
+      "file": "17_bottleneck_completion_and_countable_diagrams.md"
+    },
+    {
+      "id": "wasserstein-diagram-completion-and-total-persistence",
+      "title": "第十八章　每根短杆都很便宜，加起来为什么仍可能很贵",
+      "file": "18_wasserstein_diagram_completion_and_total_persistence.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

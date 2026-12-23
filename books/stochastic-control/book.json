@@ -64,6 +64,56 @@
       "title": "第十章　折扣快到一时，哪张策略表终于不再变"
     },
     {
+      "id": "finite-horizon-exponential-risk",
+      "file": "11_finite_horizon_exponential_risk.md",
+      "title": "第十一章　同样的期望成本，为什么愿意多花一点"
+    },
+    {
+      "id": "risk-sensitive-average-and-positive-bellman",
+      "file": "12_risk_sensitive_average_and_positive_bellman.md",
+      "title": "第十二章　长期风险怎样变成偏差与一个增长率"
+    },
+    {
+      "id": "positive-belief-filter-and-memory-loss",
+      "file": "13_positive_belief_filter_and_memory_loss.md",
+      "title": "第十三章　两张不同的起始概率表，为什么会逐步看成同一个样子"
+    },
+    {
+      "id": "belief-average-cost-under-contraction",
+      "file": "14_belief_average_cost_under_contraction.md",
+      "title": "第十四章　只记最近几次读数，长期多花多少成本"
+    },
+    {
+      "id": "finite-ctmdp-discounted-uniformization",
+      "file": "15_finite_ctmdp_discounted_uniformization.md",
+      "title": "第十五章　把连续时间的维护决策放上同一个随机时钟"
+    },
+    {
+      "id": "finite-ctmdp-average-bias-and-abel-limit",
+      "file": "16_finite_ctmdp_average_bias_and_abel_limit.md",
+      "title": "第十六章　不打折以后，怎样同时得到平均成本和状态偏差"
+    },
+    {
+      "id": "partial-observation-and-risk-weighted-information-states",
+      "file": "17_partial_observation_and_risk_weighted_information_states.md",
+      "title": "第十七章　看不见状态，又把高成本算得更重，该记哪张表"
+    },
+    {
+      "id": "risk-filter-forgetting-and-finite-memory-certificates",
+      "file": "18_risk_filter_forgetting_and_finite_memory_certificates.md",
+      "title": "第十八章　过去的高成本权重，能不能只从最近几轮重算"
+    },
+    {
+      "id": "constrained-discounted-occupations-and-prices",
+      "file": "19_constrained_discounted_occupations_and_prices.md",
+      "title": "第十九章　资源有限时，怎样给最优策略开一张价格证书"
+    },
+    {
+      "id": "sparse-randomization-and-policy-mixtures",
+      "file": "20_sparse_randomization_and_policy_mixtures.md",
+      "title": "第二十章　有几条资源限制，才需要在哪几个状态投硬币"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

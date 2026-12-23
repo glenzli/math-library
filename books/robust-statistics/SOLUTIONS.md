@@ -792,3 +792,413 @@ $u^{\mathsf T}\widehat\Sigma u\ge u^{\mathsf T}\Sigma u-\|\widehat\Sigma-\Sigma\
 $8[\kappa(u^{\mathsf T}\Sigma u)^2+b^4]$。若对手在看过第二份后修改第一份，使 $\widehat\mu$ 取决于第二份，条件在修改后的第一份就未必保持 $a$ 的原分布。例如一维 $X$ 是等概率的 $-1,1$，若第一份只有一个读数并被改成恰好等于第二份首个 $X$，此时中心化的第二份首项恒为零，而独立推导却会给二阶矩 $1+\widehat\mu^2=2$。两份干净资料的独立性不能直接移到被跨份改写的资料上。
 
 </div>
+
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**13.1** 全变差为 $d=1/2$，所以（13.1）等价于 $\epsilon\ge d/(1+d)=1/3$。在最小污染量，逐点较大的质量都是 $3/4$，乘 $1-\epsilon=2/3$ 得共同观察律 $(1/2,1/2)$。具体地，$Q_0=\delta_1,\ Q_1=\delta_0$，代入两份混合都给相同的公平二点律。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**13.2** 取 $d=\epsilon/(1-\epsilon)=1/5$，$a=2/\sqrt{(1/5)(4/5)}=5$。则 $P_\pm=(4/5)\delta_0+(1/5)\delta_{\pm5}$，均值为 $\pm1$，方差都是 $4$。对 $P_+$ 取 $Q_+=\delta_{-5}$，对 $P_-$ 取 $Q_-=\delta_{+5}$，共同观察律为 $(2/3)\delta_0+(1/6)\delta_{-5}+(1/6)\delta_{+5}$。均值差为二，半距为一；代（13.3）也给 $2\sqrt{(1/6)/(2/3)}=1$。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**13.3** 若 $H=(1-\epsilon)P_i+\epsilon Q_i$，则 $\operatorname{TV}(P_i,H)=\epsilon\operatorname{TV}(P_i,Q_i)\le\epsilon$，三角界给 $d\le2\epsilon$。但当 $0<\epsilon<1/2$，$\epsilon/(1-\epsilon)<2\epsilon$。例如 $\epsilon=1/5$，取二点律质量 $(4/5,1/5)$ 和 $(1/2,1/2)$，全变差为 $3/10$。它小于 $2/5$，故三角界未排除；却大于精确阈值 $1/4$，所以两污染邻域不相交。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**13.4** 因观察数据具有相同的律，若估计还用独立随机性，则在两个模型下输出仍有同一分布。对任意输出 $z$，不可能同时有 $|z-\mu_0|<D/2$ 且 $|z-\mu_1|<D/2$：两个开区间不相交。因此到两个均值的误差至少为 $D/2$ 的指示函数之和逐点至少为一。对共同输出律取期望，两坏事件概率之和至少为一，其中至少一个不小于一半。恰在两均值中点时，两个误差都等于 $D/2$，所以不能把结论擅自改成严格大于 $D/2$。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**13.5** $d=0$ 时同律。若 $0<d<1$，共同成分 $R$ 的均值仍可作参照；定理 13.2 的方差计算分别给 $|\mu_i-\mu_R|\le\sigma_i\sqrt{d/(1-d)}$，相加得上界 $(\sigma_0+\sigma_1)\sqrt{d/(1-d)}$。令 $a_i=\sigma_i/\sqrt{d(1-d)}$，取 $P_0=(1-d)\delta_0+d\delta_{-a_0}$、$P_1=(1-d)\delta_0+d\delta_{a_1}$。方差恰为对应上界，两个尾原子符号相反，所以全变差为 $d$，均值差恰是所给上界。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**14.1** 两个密度在 $x=1$ 交会，左边 $P_0$ 密度大、右边 $P_1$ 密度大，因此 $d=P_0((-\infty,1])-P_1((-\infty,1])=2\Phi(1)-1$。由（13.1），最小污染比例为 $d/(1+d)=[2\Phi(1)-1]/[2\Phi(1)]$。这不是仅从均值距离直接除以一个样本尺度，而是由在密度较大的一侧累加概率质量得到。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**14.2** 在 $x<M$ 时，污染点对累计概率没有贡献，所以 $H(x)=(1-\epsilon)\Phi((x-\mu)/\sigma)$。由于 $m_\star=\mu+\sigma z_\epsilon<M$，在该点累计概率恰为 $(1-\epsilon)/(2(1-\epsilon))=1/2$。它之前严格小于半数；在任何比它大的点，其左极限都严格大于半数（高斯密度处处正）。故唯一中位数为 $m_\star$，实际偏移正是 $\sigma z_\epsilon$。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**14.3** 高斯模型半径为 $\sigma\Phi^{-1}(5/9)$；只知方差类的半径是 $\sigma\sqrt{(1/10)/(4/5)}=\sigma/\sqrt8$。当 $\epsilon\downarrow0$，前者为 $\sigma\sqrt{\pi/2}\,\epsilon+O(\sigma\epsilon^2)$，后一类为 $\sigma\sqrt\epsilon(1+O(\epsilon))$。给定高斯形状时只能改中心平移整条密度，不再能把很小的干净质量移到很远的点上，同时只改变很小的全变差。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**14.4** $b_n=\sqrt{\log40/800}\approx0.06791$，故 $\epsilon+b_n\approx0.16791<1/2$。分位点参数为 $(1/2+\sqrt{\log40/800})/0.90\approx0.63101<1$。于是界是 $z_{\epsilon,n}=\Phi^{-1}(0.63101\ldots)\approx0.335$，或绝对误差半径约 $0.335\,\sigma$，以至少 $0.95$ 的概率对所有样本中位数成立。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**14.5** 设 $a=(1-\epsilon)\Phi(z)-1/2$。若 $a>0$，取
+$$
+n\ge \frac{\log(2/\delta)}{2a^2}
+$$
+（向上取为整数），就有 $b_n\le a$，分位点参数不大于 $\Phi(z)<1$。故（14.2）的半径不大于 $z\sigma$。若 $z\le z_\epsilon$，则 $a\le0$，而任一有限 $n$ 给 $b_n>0$，故这个条件无法满足。特别地，$z<z_\epsilon$ 已低于同污染模型的总体误差半径，而 $z=z_\epsilon$ 也不能通过这份有限样本界消除波动余量。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1** 对称性给总体根 $0$；阈值内只有零点，故 $A=1/2$。两个外侧点的得分平方为 $1$，总权重 $1/2$，所以 $B=1/2$，渐近方差为 $(1/2)/(1/2)^2=2$。在 $x\ge1$、$x\le-1$ 处，影响函数分别达到 $2$、$-2$，再远也不会改变数值。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2** 对称性给 $\theta=0$，$A=2/4=1/2$；$B=\frac14(\int_{-1}^1x^2\,dx+2)=2/3$，故 $B/A^2=8/3$。向 $x=1/2$ 加入点质量时，影响函数等于 $(1/2)/(1/2)=1$；向 $x=3$ 加入时，得分在 $1$ 截平，影响函数等于 $1/(1/2)=2$，并没有随点增大成 $6$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3** 在零点的得分分别是 $1,-1/2$，按权重平均为零、方差为 $1/2$。在 $0$ 左侧足够近处，两点的残差都在线性段，总体得分为 $t$；在右侧近处只有第二点还在线性段，总体得分为 $2t/3$。大数定律和异号夹逼给样本根趋于 $0$。若 $G_n(0)\ge0$ 则近处的根为 $-G_n(0)$；若 $G_n(0)<0$，除以第二点的样本比例得到 $\hat\theta_n=-G_n(0)/(1-\hat p)$，其中 $\hat p$ 是第一点比例，$\hat p\to1/3$。由中心极限定理，令 $Z\sim N(0,1/2)$，极限为 $-Z$（$Z\ge0$）与 $-3Z/2$（$Z<0$）的分段变换。两侧刻度不同，不是一个对称正态。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4** 对 $|t|\le1$，干净总体在线性段的概率恒为 $1/2$，故 $G_F(t)=t/2$。对 $x=10$ 的污染点，在这段内的得分恒为 $-1$；混合方程 $(1-\epsilon)t/2-\epsilon=0$ 的根为 $t=2\epsilon/(1-\epsilon)$。当 $\epsilon<1/3$，其值在 $(0,1)$，局部斜率正，结合单调性可知这是整条实轴上的唯一根。除以 $\epsilon$ 后趋于 $2$，与影响函数相同。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5** $|X|$ 服从均值为一的指数分布，故 $A=1-e^{-c}$。由尾积分 $B=\mathbb E\min(|X|,c)^2=\int_0^c2t e^{-t}dt=2(1-(c+1)e^{-c})$。小 $c$ 时 $A/c\to1$，而代换 $t=cu$ 后 $B/c^2=\int_0^12u e^{-cu}du\to1$，故渐近方差趋于 $1$；大 $c$ 时 $A\to1,B\to2$，方差趋于 $2$。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1** 上章给出 $A=1/2,B=2/3$，而 $\psi_1(3)=1,\psi_1(-3)=-1$。因此两种极限分别为 $N(1,8/3)$ 和 $N(-1,8/3)$。两种污染都达到 $rc/A=1$ 的极限绝对偏移，故最坏极限平方误差为 $8/3+1^2=11/3$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2** 函数 $\psi_c(x-\theta)$ 关于 $\theta$ 为奇函数；对称分布下积分为零，所以无一级偏移。积分存在仅需要 $\psi_c$ 有界，不需要 $H$ 有均值；其方差也有界。混合中 $H$ 的权重趋于零，得分方差极限仍是干净部分的 $B$，最后极限仍为 $N(0,B/A^2)$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3** 令 $g(c)=c(2-A(c))-2\phi(c)$。算得 $g(0.436)\approx-0.000543$、$g(0.437)\approx 0.001119$，由单调性，可二分得 $c_1\approx0.4363266$，取两位小数是 $0.44$。在根处 $B+c^2=A+cg=A$，所以最小风险为 $1/A(c_1)\approx2.96384$，取两位小数是 $2.96$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4** 对固定 $c>0$，增加 $r$ 使 $g(c;r)$ 严格变大，而每个 $g$ 都随 $c$ 严格递增穿越零，故根随半径严格下降。方程给 $0<c_r\le2\phi(0)/r^2$，所以 $r\to\infty$ 时 $c_r\to0$，且 $r^2c_r=2\phi(c_r)-c_r(1-A(c_r))\to2\phi(0)=\sqrt{2/\pi}$。反之 $r\downarrow0$ 时，任取有限 $L>0$，无污染的 $g(L;0)$ 严格为负，故 $g(L;r)<0$ 对充分小 $r$ 仍成立，迫使 $c_r>L$。因此没有有限极限，而是趋于无穷。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5** 每条观测大于 $t$ 的概率至少是 $\epsilon_n/\log(e+t)$，其中 $\epsilon_n=r/\sqrt n>0$。独立性使整行都大于 $t$ 的概率至少为 $(\epsilon_n/\log(e+t))^n$。该事件上 $G_n(t)<0$，所有样本根均大于 $t$，故 $\mathbb E\hat\theta_n^2\ge t^2(\epsilon_n/\log(e+t))^n$ 对每个 $t\ge0$ 成立。固定有限的 $n$，右侧在 $t\to\infty$ 时无界，所以实际二阶矩为无穷。定理 16.1 只给分布收敛，不能交换成二阶矩收敛；对任何有限污染半径，这里的极限正态二阶矩仍有限。
+
+</div>
+
+## 第十七章　把读数两两平均再取中位数，精度会升到哪里
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1** 六个配对平均依次为 $(0+1)/2=0.5$、$(0+3)/2=1.5$、$(0+10)/2=5$、$(1+3)/2=2$、$(1+10)/2=5.5$、$(3+10)/2=6.5$。排序后取第 $\lceil6/2\rceil=3$ 项，得到 $2$；并非将第 $3$ 和第 $4$ 项再取平均。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2** 只有两个读数都为零时平均不超过 $1/4$，故 $H(t)=4/9$。若一个读数为零，另一条也为零的概率是 $2/3$，所以 $\psi_t(0)=2/3-4/9=2/9$；若一个读数为一则必不合格，$\psi_t(1)=-4/9$。它们按概率 $2/3,1/3$ 加权的均值为零，方差为 $8/81$。式 (17.1) 的条件投影和余项正交只用独立读数，故在固定阈值处仍给中心极限定理，极限方差为 $4\cdot8/81=32/81$。把阈值统计再反演成连续中位数的步骤还需要导数，不能照搬。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3** 正态密度平方后积分为
+$$
+\int f^2=\frac{1}{2\pi\sigma^2}\int_{\mathbb R}
+                 e^{-(x-\theta)^2/\sigma^2}\,dx
+       =\frac{1}{2\sqrt\pi\,\sigma}.
+$$
+所以配对中位数的极限方差为 $\pi\sigma^2/3$。对原样本中位数，阈值 $\theta+x/\sqrt n$ 处的原样本经验比例以 $F(\theta+x/\sqrt n)=1/2+f(\theta)x/\sqrt n+o(n^{-1/2})$ 为中心，二项中心极限给平方根尺度上的比例方差 $1/4$；反演中位数阈值，从而得到 $1/[4f(\theta)^2]=\pi\sigma^2/2$。样本均值的方差为 $\sigma^2$（在同一尺度上）。故均值最小，配对中位数的方差是均值的 $\pi/3$ 倍。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4** 平移中心不影响平方积分，且
+$\int f^2=2(4b^2)^{-1}\int_0^\infty e^{-2x/b}dx=1/(4b)$。因此配对中位数的极限方差是 $4b^2/3$。原样本中位数的方差由同样的比例反演得 $1/[4 f(\theta)^2]=b^2$，样本均值的方差是 $\int (x-\theta)^2 f(x)\,dx=2b^2$。这里中位数的极限方差小于配对估计，再小于均值；它与正态例子的排序不同。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5** 配对均值为零，一阶投影是 $\mathbb E[xX_2]=0$，所以统计量只有二阶余项。不同配对的协方差仍为零：有共享索引时，给定共享读数后另外两条独立且条件均值为零。单个配对的方差是 $\mathbb E X_1^2X_2^2=\sigma^4$，故平均 $N$ 个配对的精确方差是 $\sigma^4/\binom n2$。乘 $\sqrt n$ 后方差趋零，平方均值极限为零，而不是有正方差的正态极限。
+
+</div>
+
+## 第十八章　配对中位数能扛住一个坏读数，却能扛住多少个
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1** 正态例子中 $h(\theta)=2\int f^2=1/(\sqrt\pi\,\sigma)$，且 $F(z)=\Phi((z-\theta)/\sigma)$。所以
+$$
+\operatorname{IF}(z)=\sqrt\pi\,\sigma
+\left[2\Phi((z-\theta)/\sigma)-1\right].
+$$
+当污染点向两端走时，影响分别趋于 $\pm\sqrt\pi\,\sigma$，最大绝对影响（上确界）是 $\sqrt\pi\,\sigma$。异常值继续变远不会使影响无界增长。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2** $F(\theta+b\log2)=1-\tfrac12e^{-\log2}=3/4$，而 $h(\theta)=2/(4b)=1/(2b)$。于是 $\operatorname{IF}(z)=(2\cdot3/4-1)/(1/(2b))=b$，是最大绝对影响 $2b$ 的一半。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3** $n=4$ 时 $N=6,k=3$。替换一条还剩 $\binom32=3$ 个干净配对，因而有三个受污染配对。若替换值趋负，前三条可全被污染配对占据，所以最少一条能击穿负侧。若替换值趋正，仍至少有三个有界的干净配对，第三小值不可能趋向正无穷。换两条时只剩一个干净配对，可让其他五个都趋正，击穿正侧的最小数是二。差别来自偶数个配对时取较低的中位数。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4** $N=\binom{40}{2}=780$，击穿任一方向的最小条件是 $\binom{40-r}{2}\le390$。$r=11$ 时是 $\binom{29}2=406>390$；$r=12$ 时是 $\binom{28}2=378\le390$。所以崩溃点恰为 $12/40=0.3$；若最多十一条可改变，估计仍有界，不能被推到任意远。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5** 污染总体关于 $\theta$ 对称，两个独立观测的平均也对称，所以配对分布函数在 $\theta$ 处不小于 $1/2$，左极限不大于 $1/2$。干净–干净配对仍有正概率 $(1-\epsilon)^2$，且其分布在 $\theta$ 附近严格增长；故对每个 $t<\theta$，配对分布在 $t$ 处的值严格小于其在 $\theta$ 的左极限，尤其小于 $1/2$。较低中位数因此正是 $\theta$，即使中心出现原子也不变。单点影响中 $F(\theta+a)+F(\theta-a)=1$，两端影响大小相同、符号相反。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1 解答。** 第一坐标已按从小到大排列，第二坐标序列 $1,4,2,3$ 只在 $4$ 与其后的 $2,3$ 间颠倒顺序，所以六对中同向四对、异向两对，$\widehat\tau=(4-2)/6=1/3$。用高斯 copula 桥估计潜在相关，得 $\sin(\pi/6)=1/2$。这是从这一小份样本得到的估计，不等于已经从数据验证了高斯 copula 假设。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2 解答。** 严格递减使所有非零差改变符号，且等值仍然等值。因此改变一个坐标时，(19.1) 的逐对符号乘积是原来的负数；改变两坐标时，两次负号抵消。只要原本有一个差为零，变换前后符号乘积均是零，不影响论证。若变换不严格，可能把原来不同的数压成并列，不能如此计算。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3 解答。** $\rho=1/2$ 时两个投影方向夹角为 $\arccos(1/2)=\pi/3$，异向概率 $1/3$、同向概率 $2/3$，$\tau=1/3$。改成 $-1/2$ 时夹角变成 $2\pi/3$，异向概率 $2/3$、同向概率 $1/3$，故 $\tau=-1/3$。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4 解答。** 在 $b=1$ 时，秩桥反推的是 $\rho$，观察 Pearson 相关为 $\rho/\sqrt{e-1}$，比为 $\sqrt{e-1}$。一般 $b>0$ 时，$\mathbb E(Ve^{bV})=b e^{b^2/2}$，使用 $\mathbb E(U\mid V)=\rho V$，得协方差 $\rho b e^{b^2/2}$。观察的第二坐标方差是 $e^{2b^2}-e^{b^2}$，故 Pearson 相关为 $\rho b/\sqrt{e^{b^2}-1}$。由于变换一直严格递增，秩桥不受 $b$ 改变，所问比值为 $\sqrt{e^{b^2}-1}/b$。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5 解答。** 一对独立记录中的两个观察值相异的概率为 $2(1/2)(1/2)=1/2$，此时两个坐标的差符号相同；其余概率的一半是并列，贡献为零。故 $\tau_{XY}=1/2$，生套正弦给 $\sin(\pi/4)=1/\sqrt2$。本例潜在的两个坐标实际上就是同一个 $G$，相关为一；二元指示不是严格递增的变换，丢失的顺序使 (19.2) 不适用。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解答。** $m=100$、$d(d-1)/\delta=49000$，故 $u_\delta=\sqrt{(2/100)\log49000}\approx0.465$。原相关表的逐项误差保证为 $(\pi/2)u_\delta\approx0.730$，不能保证 $0.1$。这个保守的保证控制的是所有 $1225$ 个不同坐标对同时成立，而不是只看某一个选定的相关。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解答。** 总配对数为 $\binom82=28$；剩余六条未替换记录之间的 $\binom62=15$ 对不受影响，最多触及 $13$ 对。每个核最多改变 $2$，所以界是 $26/28=13/14$。粗界 $4b/n=1$ 较宽，原因是分别数两条被替换的记录所触及的对时，把这两条记录组成的那一对数了两次。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解答。** 对 $v=(-\sqrt3,1,1,-1)^\mathsf T$，对角贡献 $6$，$12,13$ 两项各贡献 $-3$，$23$ 贡献 $1$，$24,34$ 各贡献 $-1$，$14$ 为零；合计 $-1$。但换算以前，每个记录对产生向量 $s$，其第 $j$ 维是该对的第 $j$ 个坐标差的符号。原 Kendall 矩阵是这些 $ss^\mathsf T$ 的平均；无并列时对角也正好为一，所以是半正定。逐项正弦变换不是保持半正定性的通用操作。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解答。** 阈值为 $2q=0.10$，算子误差上界为 $3sq=0.45$。真相关 $0.07$ 的原估计在 $[0.02,0.12]$ 内，可能超过阈值，也可能被归零；真相关 $0.18$ 的原估计在 $[0.13,0.23]$ 内，严格大于阈值，所以一定保留。误差界并没有保证区间内的小非零相关的支撑被完全恢复。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解答。** 若次数必须整数，可取 $b=\lfloor n/100\rfloor$，有 $b/n\to0.01$。原表的替换项 $(\pi/2)(4b/n)$ 趋于 $0.02\pi$；固定维数和置信水平时，干净抽样项 $(\pi/2)u_\delta\to0$。最近相关矩阵的统一界是 $2q$，所以其上界中的替换部分趋于 $0.04\pi$。这是最坏方向的上界，不表示实际误差必达到该值；也不能因收集更多记录或做半正定投影，就宣称固定比例的任意替换已经无影响。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解答。** 换成 $\gamma_i x_i$，第 $i$ 个对数增加 $\log \gamma_i^2=2\log|\gamma_i|$，故总目标增加 $(2p/n)\sum_i\log|\gamma_i|$。当 $B=\operatorname{diag}(3,1)$，未归一形状为 $\operatorname{diag}(9,1)$，归一时除以 $\sqrt9=3$，得 $\operatorname{diag}(3,1/3)$。椭圆半轴长是特征值的平方根，故轴长比为 $\sqrt3/(1/\sqrt3)=3$，不是 $9$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解答。** 第一方向的外积为 $\operatorname{diag}(1,0)$，其余两个的对角各为 $(1/4,3/4)$，非对角分别为 $-\sqrt3/4,\sqrt3/4$。总和为 $(3/2)I_2$，平均是 $I_2/2$。因此 $M(I_2)=I_2$，每步仍为 $I_2$。三条直线不同，每条直线承载的比例至多 $1/3<1/2$，故 (21.4) 成立；紧下水平集和严格迭代下降使任意正定归一的起点最终收敛到同一解，而不是只有从这个固定点出发才不动。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解答。** 取 $Q_t=\operatorname{diag}(e^{-t},e^t)$。两条基向量的二次型对数恰相消，目标在这条曲线上恒为零。实际上对一般 $\det Q=1$，$Q_{11}Q_{22}=1+Q_{12}^2\ge1$，故这条曲线确为最优。改为五条样本后，目标沿曲线为 $(2/5)[-3t+2\log(e^{-t}+e^t)]=(2/5)[-t+2\log(1+e^{-2t})]$，于 $t\to+\infty$ 趋于负无穷。等号和超标都损害唯一解，但等号不一定让下界消失。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解答。** 一条单位方向的对数二次型为 $\log(ae^t+be^{-t})$，其中 $a+b=1$。在零点的一、二阶导数分别是 $a-b$ 和 $1-(a-b)^2=4ab$。三条方向的 $(a,b)$ 分别是 $(1,0),(1/4,3/4),(1/4,3/4)$。合计再乘 $2/3$，一阶导数为 $(2/3)(1-1/2-1/2)=0$，二阶为 $(2/3)(0+3/4+3/4)=1$。第一条方向完全落在这次形变的一根特征轴上，其对数随 $t$ 线性变化，本身不提供弯曲。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解答。** 初始任一 $d$ 维空间里不超过 $d$ 条。替换 $m$ 条以后至多 $d+m$ 条，若 $m<n/p-1$，就有 $d+m<dn/p$ 对每个 $1\le d<p$ 成立，因此全部严格不等式保留。令 $m=\lceil n/p\rceil-1$，留下一条未改记录，选 $m$ 条其他记录替换到它所张成的直线。该直线承载至少 $\lceil n/p\rceil$ 条，故 (21.4) 失败。两边给出精确的最小数 $\lceil n/p\rceil-1$；当 $n/p$ 为整数时，构造只需达到临界比例，就已无法保留唯一性。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**练习 22.1 解答。** 四个象限贡献相同，且 $V_1^2=a^2/(a^2+\tan^2\theta)$，于是
+$$
+\mathbb EV_1^2=\frac2\pi\int_0^\infty \frac{a^2}{(t^2+a^2)(1+t^2)}\,dt.
+$$
+当 $a\ne1$，被积式为 $a^2/(a^2-1)$ 乘 $1/(1+t^2)-1/(a^2+t^2)$；两项积分分别为 $\pi/2$ 与 $\pi/(2a)$，得 $a/(1+a)$。当 $a=1$，由对称性恰为 $1/2$。另一对角元为 $1/(1+a)$，非对角元因反射为零，所以方向矩等于 $\operatorname{diag}(a,1)/(1+a)$，并不和 $S$ 成正比例，除非 $a=1$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**练习 22.2 解答。** 四阶矩分别为 $3/(3\cdot5)=1/5$ 和 $1/(3\cdot5)=1/15$。第一读数的对比矩阵是 $H=\operatorname{diag}(1,-1,0)$；第二个是 $K=(E_{12}+E_{21})/2$，此处 $E_{ij}$ 是仅第 $(i,j)$ 项为一的矩阵。$\operatorname{tr}H^2=2$，$\operatorname{tr}K^2=1/2$，$\operatorname{tr}(HK)=0$。因此两个方差为 $20/3,5/3$，协方差为零；在联合正态极限中这也意味着独立。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**练习 22.3 解答。** 尾积分 $\int_1^\infty 2r\mathbb P(R>r)\,dr=\int_1^\infty 2r^{-1/2}\,dr$ 发散。由独立性和 $\mathbb E U_j^2=1/2$，$\mathbb E(RU_j)^2$ 对两坐标都无穷。对 $\log(\widehat S_{11}/\widehat S_{22})$ 在单位矩阵的一阶线性化是 $\widehat S_{11}-\widehat S_{22}$。其根号样本量极限方差由 (22.5) 为 $(2\cdot4/2)2=8$，故渐近标准误是 $\sqrt{8/n}$。换为其他处处正且有限的半径，方向未动；若对同一组方向逐样本改变半径，连有限样本估计也完全不变。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**练习 22.4 解答。** 对角形状写为 $S=\operatorname{diag}(s,1/s)$。用它白化均匀部分后，归一方向的一坐标平方期望为 $1/(1+s)$（练习 22.1 取 $a=1/s$）。点质量部分白化后仍是 $e_1$，而反射让整个二阶方向矩的非对角元为零。故平衡方程只剩 $(1-\epsilon)/(1+s)+\epsilon=1/2$，得 $s=(1-2\epsilon)^{-1}$。因为均匀成分保证严格的测地凸性，有解即是唯一全局最小。当 $\epsilon=1/2$，任一正定白化矩阵都会把原子留在某条直线上；该线已有一半投影能量来自原子，均匀成分经白化后在这条线方向上仍贡献正能量。所以不存在平衡解，也不存在正定最小元。当 $\epsilon\downarrow0$，导数为 $\operatorname{diag}(2,-2)$，恰是 $4(e_1e_1^\mathsf T-I_2/2)$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**练习 22.5 解答。** 极限的形状误差矩阵无迹，写作 $\left(\begin{smallmatrix}Z&W\\ W&-Z\end{smallmatrix}\right)$。使用对比矩阵 $\operatorname{diag}(1,-1)/2$ 和 $(E_{12}+E_{21})/2$，由 (22.5) 得 $Z,W$ 独立且同为 $N(0,2)$。排序特征值之差是连续映射，极限为 $2\sqrt{Z^2+W^2}$；由于两个原始特征值趋于一，取对数比仍有相同一阶极限。所求分布为 $2\sqrt2\,\chi_2$（分布函数在 $x\ge0$ 是 $1-e^{-x^2/16}$）。固定轴差带正负号，能线性展开；重复特征值处排序后取的是两个方向误差的长度，并非线性对比。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+按两段定义，$\psi(-u)=-\psi(u)$。$u\ge0$ 时导数为 $(1+u)/(1+u+u^2/2)>0$；另一侧由奇性得到相同的正性，在零两段接合。两观测在 $t=3$ 的残差恰相反，得分和为零，唯一性给 $\widehat\mu_\lambda=3$。若把 $6$ 改成任意极大的 $M$，同样的理由给 $M/2$，可随 $M$ 无界增长；独立有限方差模型下的统计保证不是允许任意替换的保证。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+$q=\log200\simeq5.2983$，$4q\simeq21.19<100$。$\lambda=\sqrt{\log200/900}\simeq0.0767$，半径 $2\sqrt{9\log200/100}\simeq1.381$。普通平均的方差上界为 $9/100$；Chebyshev 以失误率 $0.01$ 给半径 $\sqrt{(9/100)/0.01}=3$。这比较的是两份普适保证，而不是每种分布上实际覆盖率都恰为同一个数。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+$\lambda^2v=0.04$、$2q/n=0.04$，判别式中的根号是 $\sqrt{0.92}$，可取最小半径 $5(1-\sqrt{0.92})\simeq0.2042$。对应覆盖至少 $1-2e^{-4}\simeq0.9634$。二次式开口向上，小于等于零正好在两个根之间；其中较小的正根已经能保证两个得分符号，所以长度最短，较大的根没有给更高保证。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+两条 (23.2) 同时给 $|r_\lambda(t)-d|\le\lambda(v+d^2)/2+q/(n\lambda)$，其中 $d=\mu-t$，同时概率至少为 $1-2e^{-q}$。内部先用的是精确恒等式 $\mathbb E(X-t)^2=\operatorname{Var}(X)+d^2$，只有报告的 $v\ge\operatorname{Var}(X)$ 才能以 $v+d^2$ 作上界。如果把实际方差的一半当上界，指数矩那一处的控制已不成立，之后的得分符号也就没有这一证明的保证。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+恰有一次非零读数的概率为 $n\epsilon(1-\epsilon)^{n-1}$，由 $(1-\epsilon)^{n-1}\ge1-(n-1)\epsilon\ge1-2\delta>1/2$ 可知概率超过 $\delta$。此时均值绝对值是 $\sqrt{v/\epsilon}/n=\sqrt{v/(2n\delta)}$。该尺度随失误率按 $\delta^{-1/2}$ 放大，而 (23.3) 的放大因子是 $\sqrt{\log(2/\delta)}$（只在其样本量条件成立时比较）。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+两正态之差服从 $N(0,2\sigma^2)$，故 $D_j\stackrel{\rm d}=\sigma^2\chi^2_1$，其方差是 $2\sigma^4$。正态中心矩给 $K=3$，引理 24.2 中的方差上界 $(K+1)\sigma^4/2$ 也是 $2\sigma^4$，所以该步取等；这并不表示随后的 Chebyshev 与多数表决概率界也取等。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+$b=8(3+1)=32$；$8\log40\simeq29.51$，所以最小奇数 $r=31$。先导用 $2\cdot32\cdot31=1984$ 份，剩 $m=516$，大于 $4\log80$。代 $\widehat v=9$ 得半径 $2\sqrt{9\log80/516}\simeq0.553$。最终区间还需要用剩余数据求其中心，但半径已由这些数确定。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+如果条件为「记录到第一个读数是 $+1$」，条件下第一个就以概率一取 $+1$，第二个仍是公平 $\pm1$。它们便不再来自同一个边际分布。更一般地，用同一批数据估出的函数作条件变量会限制这批数据的可能取值，不能只因调节量此时是常数，就把原样本的独立同分布定理照搬。分样本保证后一批与先导无关，避免了这一步偷换。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+均值为 $M$，方差为 $M^2(1-\epsilon)/\epsilon$。中心四阶矩为 $M^4[(1-\epsilon)+(1-\epsilon)^4/\epsilon^3]$，除以方差平方给
+$$
+\frac{\mathbb E(X-\mu)^4}{\sigma^4}
+=\frac{(1-\epsilon)^2}{\epsilon}+\frac{\epsilon^2}{1-\epsilon}.
+$$
+令 $\epsilon\downarrow0$ 时这一比值无界，故整族不满足同一个已知有限 $K$ 的约束。用该稀有污染构造无法反驳定理 24.3，因为构造正是以违反它的先验结构为代价。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+$\operatorname{Var}(X)\le\mathbb E[(X-(a+b)/2)^2]\le(b-a)^2/4$。若 $a<b$，可把这个正的已知数直接用作定理 23.2 的 $v$；没有先导成本。命题 24.1 的总体类允许把质量放到任意远的位置，而这个类有已知共同支撑，不含那种污染替代分布。若 $a=b$，均值就是这个共同数，点区间总是正确。
+
+</div>

@@ -59,6 +59,46 @@
       "title": "第九章　树上可以同时有无穷多个无限簇"
     },
     {
+      "id": "tree-cluster-susceptibility-and-moments",
+      "file": "10_tree_cluster_susceptibility_and_moments.md",
+      "title": "第十章　树上没有无限簇，平均簇大小仍可能发散"
+    },
+    {
+      "id": "marked-tree-clusters-and-critical-response",
+      "file": "11_marked_tree_clusters_and_critical_response.md",
+      "title": "第十一章　给树上的簇撒一点标记，临界响应是平方根"
+    },
+    {
+      "id": "planar-duality-and-finite-crossings",
+      "file": "12_planar_duality_and_finite_crossings.md",
+      "title": "第十二章　知道近方形能跨过去，怎样控制长方形"
+    },
+    {
+      "id": "rsw-annuli-and-critical-nonpercolation",
+      "file": "13_rsw_annuli_and_critical_nonpercolation.md",
+      "title": "第十三章　层层对偶环如何挡住临界开簇"
+    },
+    {
+      "id": "bk-disjoint-connections-and-susceptibility",
+      "file": "14_bk_disjoint_connections_and_susceptibility.md",
+      "title": "第十四章　两条开路各有证据，为什么不能当成普通的同时发生"
+    },
+    {
+      "id": "tree-diagrams-and-exponential-cluster-volume",
+      "file": "15_tree_diagrams_and_exponential_cluster_volume.md",
+      "title": "第十五章　把一个大簇拆成树图，为什么能压住体积的长尾"
+    },
+    {
+      "id": "random-cluster-fkg-and-monotone-boundary-comparison",
+      "file": "16_random_cluster_fkg_and_monotone_boundary_comparison.md",
+      "title": "第十六章　边不再独立时，连通事件为什么仍会互相促进"
+    },
+    {
+      "id": "planar-random-cluster-duality-and-self-dual-parameters",
+      "file": "17_planar_random_cluster_duality_and_self_dual_parameters.md",
+      "title": "第十七章　开边换成对偶闭边以后，簇的权重怎样一起换"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

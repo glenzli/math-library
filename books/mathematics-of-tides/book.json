@@ -59,6 +59,46 @@
       "file": "09_helmholtz_basin_and_radiation_damping.md"
     },
     {
+      "id": "nearby-tidal-frequencies-and-finite-windows",
+      "title": "第十章　两股半日潮都能辨认，为什么一换观测就分不开",
+      "file": "10_nearby_tidal_frequencies_and_finite_windows.md"
+    },
+    {
+      "id": "weighted-sampling-and-harmonic-uncertainty",
+      "title": "第十一章　观测只能做几次，放在哪些时刻更有用",
+      "file": "11_weighted_sampling_and_harmonic_uncertainty.md"
+    },
+    {
+      "id": "nonlinear-simple-tide-and-overtide-generation",
+      "file": "12_nonlinear_simple_tide_and_overtide_generation.md",
+      "title": "第十二章　一条单向的潮波，怎样自己长出二倍频"
+    },
+    {
+      "id": "compound-tidal-frequencies-and-exact-temporal-moments",
+      "file": "13_compound_tidal_frequencies_and_exact_temporal_moments.md",
+      "title": "第十三章　两个分潮产生和频差频，却不凭空抬高平均水位"
+    },
+    {
+      "id": "two-layer-free-surface-and-internal-wave-modes",
+      "file": "14_two_layer_free_surface_and_internal_wave_modes.md",
+      "title": "第十四章　双层自由面浅水的外模态与内模态"
+    },
+    {
+      "id": "rotating-two-layer-internal-tide-and-propagation-threshold",
+      "file": "15_rotating_two_layer_internal_tide_and_propagation_threshold.md",
+      "title": "第十五章　旋转双层潮波、惯性门槛与能量传播"
+    },
+    {
+      "id": "internal-tide-conversion-over-small-topography",
+      "file": "16_internal_tide_conversion_over_small_topography.md",
+      "title": "第十六章　起伏海底怎样把水平潮流变成向上的内潮"
+    },
+    {
+      "id": "plane-slope-reflection-and-criticality",
+      "file": "17_plane_slope_reflection_and_criticality.md",
+      "title": "第十七章　内波照到斜坡时，为什么不能像镜面一样反射"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

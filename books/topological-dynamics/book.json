@@ -84,6 +84,46 @@
       "title": "第十四章　小扰动下的轨道对应与周期影随"
     },
     {
+      "id": "periodic-orbit-counts-and-dynamical-zeta",
+      "file": "15_periodic_orbit_counts_and_dynamical_zeta.md",
+      "title": "第十五章　从闭路的迹数出真正不同的周期轨道"
+    },
+    {
+      "id": "suspensions-and-roof-arithmetic",
+      "file": "16_suspensions_and_roof_arithmetic.md",
+      "title": "第十六章　每一步走不同久，离散移位能否变成混合流"
+    },
+    {
+      "id": "bounded-cocycles-and-continuous-transfer",
+      "file": "17_bounded_cocycles_and_continuous_transfer.md",
+      "title": "第十七章　一路累加不漂走，能不能把增量消掉"
+    },
+    {
+      "id": "rotation-coboundaries-and-small-divisors",
+      "file": "18_rotation_coboundaries_and_small_divisors.md",
+      "title": "第十八章　旋转的同调方程，为什么会碰见小除数"
+    },
+    {
+      "id": "primitive-substitutions-and-linear-recurrence",
+      "file": "19_primitive_substitutions_and_linear_recurrence.md",
+      "title": "第十九章　反复替换字母，为什么旧片段总能再见"
+    },
+    {
+      "id": "uniform-substitution-word-frequencies",
+      "file": "20_uniform_substitution_word_frequencies.md",
+      "title": "第二十章　从任意位置截一段，词频为什么还是同一个数"
+    },
+    {
+      "id": "sturmian-rotation-factor-and-split-fibers",
+      "file": "21_sturmian_rotation_factor_and_split_fibers.md",
+      "title": "第二十一章　从双侧字块恢复旋转相位"
+    },
+    {
+      "id": "sturmian-eigenvalues-conjugacy-and-endomorphisms",
+      "file": "22_sturmian_eigenvalues_conjugacy_and_endomorphisms.md",
+      "title": "第二十二章　旋转参数怎样约束移位上的全部自映射"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

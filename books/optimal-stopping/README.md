@@ -14,6 +14,14 @@
 6. [布朗运动的首达与最优停止阈值](06_brownian_first_passage_and_threshold_verification.md)
 7. [有界布朗观测的最小凹上包络](07_bounded_brownian_concave_envelope.md)
 8. [观察有成本：凹包络与双侧停止阈值](08_brownian_running_cost_and_two_sided_thresholds.md)
+9. [独立观测的先知一半界](09_prophet_half_bound_for_independent_observations.md)
+10. [全信息择优与纪录阈值](10_full_information_best_choice_thresholds.md)
+11. [可以选不止一次时，每个名额值多少](11_multiple_stopping_and_marginal_rights.md)
+12. [多次选择的鞅上界：罚在还没看到的那一步](12_martingale_duality_for_multiple_stopping.md)
+13. [折扣占用量与线性规划对偶](13_discounted_occupation_and_linear_duality.md)
+14. [有限链的消失折扣与首达时间展开](14_irreducible_chains_and_vanishing_discount.md)
+15. [后验状态的最优停止与线性上包络](15_belief_state_stopping_and_piecewise_linear_values.md)
+16. [贝叶斯二元序贯判断与停止阈值](16_bayesian_binary_sequential_tests_and_thresholds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,3 +30,7 @@
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
 第五章由网格推出有界可选停止和停止值的量化近似；第六章计算布朗首达的折扣变换，并用上鞅验证一类连续时间的最优阈值。第七章构造有界布朗观测的凹包络和接触停时；第八章吸收线性时间成本，推出双侧阈值及外边界截断。
+
+第十一章把剩余名额加入停止状态，第十二章把鞅上界推广到按名额计的多次选择。
+
+第十五章把部分观测停止问题写成后验状态递推与有限线性上包络；第十六章在正采样成本下证明二元贝叶斯判断的双阈值及无限视野最优停时。

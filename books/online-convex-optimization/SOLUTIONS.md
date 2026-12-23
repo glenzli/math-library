@@ -599,3 +599,260 @@ $$
 $M=0$ 时为 $D\sqrt E$。$E$ 只约束学习者的预报：例如轮前就能知道即将使用的每一个线性斜率时，预报误差为零，但事后比较者仍可在斜率突然反号时切换到另一端。$E$ 小并不意味着比较对象少动。
 
 </div>
+
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+乘步幅后，未归一的两个权为 $1/8,1/4$，所以混合系数是 $1/3,2/3$。损失是 $2/3$，两个相对损失是 $2/3,-1/3$。更新得到
+$$
+w_{2,1}=\tfrac12(1+\tfrac14\cdot\tfrac23)=\tfrac7{12},
+\qquad
+w_{2,2}=\tfrac12(1-\tfrac12\cdot\tfrac13)=\tfrac5{12}.
+$$
+若随后只有第二个发言，算法采用它的意见，第二个相对损失为零。第一个不更新，所以两个权都保持原值。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+设 $h(u)=\log(1+u)-u+u^2$，则 $h(0)=0$，且
+$$
+h'(u)=\frac1{1+u}-1+2u=\frac{u(1+2u)}{1+u}.
+$$
+分母在所需区间严格为正。导数在 $(-1/2,0)$ 为负、在 $(0,1/2]$ 为正，因此 $h$ 的唯一最小点为零，等号只在 $u=0$ 时成立。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+设发言次数为 $L=\lceil T/2\rceil$，初始代价 $C=\log(1/w_{1,i})$。每个发言相对损失绝对值至多一，因此 (10.4) 的界不超过 $C/\eta+\eta L$。当 $C>0$ 且 $L\ge4C$，取 $\eta=\sqrt{C/L}$ 即给 $2\sqrt{CL}$；若 $L<4C$，将步幅截为 $1/2$，并用损失差本身至多 $L\le2\sqrt{CL}$ 即可。若 $C=0$，只有这个正初始权为一的对象，比较没有损失差。偶数轮对象不发言，(10.3) 的权不变，定义与界都不计这些轮的损失。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+取 $\eta_1=1/4,\eta_2=1/2$，两损失分别是 $1,0$。若只按初始的两个 $1/2$ 加权，算法损失为 $1/2$。于是更新后总权为
+$$
+\tfrac12(1-\tfrac14\cdot\tfrac12)
++\tfrac12(1+\tfrac12\cdot\tfrac12)=1+\tfrac1{16}>1 .
+$$
+原因是算法损失等于未乘步幅时的平均，却大于按 $\eta_iw_i$ 加权的平均；引理 10.1 的总权变化项就从非正变成了正。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+二者的初始代价为 $C_1=\log 2$ 和 $C_2=\log16=4\log2$。最小化 $C_i/\eta_i+\eta_i L$，不截断时的步幅为 $\eta_i=\sqrt{C_i/L}$，所得界为 $2\sqrt{C_iL}$。故第二个对象的步幅是第一个的两倍，界也为两倍，虽其初始权重只有第一个的八分之一。代价依赖的是初始权重的对数，而不是其倒数。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+极大分解为 $[6,6],[7,8],[9,12],[13,13]$。例如 $[7,8]$ 的父块是 $[5,8]$，不含于 $I$；$[9,12]$ 的父块 $[9,16]$ 同样不含于 $I$。两单轮各自的同长兄弟都不在 $I$ 中。平方根和为 $1+\sqrt2+2+1=4+\sqrt2$，只有长度一用了两块。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+所有长度是 $2^j$，其中 $0\le j\le\lfloor\log_2T\rfloor$。给定一层，块已对齐并彼此不交，所以指定时刻最多一个该层块活跃。总层数给所述界。在第 $1$ 轮，每一层都有首块 $[1,2^j]$ 活跃，且它们都没有超出 $T$，因此第 $1$ 轮达到上界。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+两个意见的损失同为零，它们的凸组合是 $0$，损失却为 $1$。所以 $f(\frac12(-1)+\frac12(1))=1>0=\frac12 f(-1)+\frac12 f(1)$，违反 (10.2)。在外层更新中，此时每个相对损失都是正的一，总权变化 $\sum_i\eta_iw_i$ 为正而不是非正。于是不能使用引理 10.1 控制最后的权重，也就不能照搬 (10.4) 的证明。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+将比较路径按改变位置切成 $k\le S+1$ 个非空区间，长度为 $L_1,\ldots,L_k$，总和为 $T$。在每段内用它自己的固定比较点应用 (11.3)，于是总后悔至多
+$$
+C_{\mathrm d}\bigl(DG+2\sqrt{\log(2T)}\bigr)\sum_{i=1}^k\sqrt{L_i}
+\le C_{\mathrm d}\bigl(DG+2\sqrt{\log(2T)}\bigr)\sqrt{(S+1)T},
+$$
+末步是 Cauchy–Schwarz。全程只运行同一个多尺度算法，不需预知改变时刻。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+取 $K=[-1,1]$、两个基础决策 $-1,1$、两者混合点 $0$。令 $f_+(x)=(1+x)/2$ 和 $f_-(x)=(1-x)/2$，皆为取值在 $[0,1]$ 的凸损失。它们在算法所选点 $0$ 都报出 $1/2$；但两意见的损失在第一种是 $0,1$、在第二种是 $1,0$。因而 (10.3) 对第一个意见应当分别增加、减少权重，对第二个意见则相反。在只读到 $1/2$ 的反馈下，两种情况无法区分，这套逐意见更新不能直接执行。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**12.1 解。** 内缩因子是 $1-\delta/r=3/4$，所以 $K_\delta=[-3/2,3/2]\times[-3/4,3/4]$。设 $v=(v_1,v_2)$ 且 $\|v\|=1$，则 $|v_i|\le1$。两个试探点第一坐标都在 $[5/4,7/4]\subseteq[-2,2]$，第二坐标都在 $[1/2,1]\subseteq[-1,1]$。不内缩而从 $(2,1)$ 向 $(0,1)$ 试探，会到达 $(2,5/4)$，已出界。比较点 $(2,-1)$ 到其代表点 $(3/2,-3/4)$ 的位移是 $(-1/2,1/4)$，长度为 $\sqrt5/4$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**12.2 解。** 令 $q=x-a$。若 $|q|\ge\delta$，函数在试探区间上没有换符号，两个平均都等于 $|q|$。若 $|q|\le\delta$，球平均是
+$$
+\frac{1}{2\delta}\left(\int_{q-\delta}^0 (-s)\,ds+\int_0^{q+\delta}s\,ds\right)
+=\frac{\delta^2+q^2}{2\delta}.
+$$
+球面平均等于 $\big((\delta+q)+(\delta-q)\big)/2=\delta$。二者之差在这段为 $S_\delta-F_\delta=(\delta^2-q^2)/(2\delta)$，非负且在 $q=0$ 取最大值 $\delta/2$，其余 $q$ 严格较小；若只在可行子集上比较，最大值 $\delta/2$ 需要 $x=a$ 本身允许两端试探。这在可行时恰好达到 (12.3) 第一式的一维上界。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**12.3 解。** 反射对称性给 $\mathbb E U=0$，以及 $\mathbb E[U_iU_j]=0$（$i\ne j$）；坐标置换对称性和 $\sum_iU_i^2=1$ 给 $\mathbb E U_i^2=1/d$。代入
+$$
+G_1=(dc/\delta)U+d\langle a,U\rangle U,\qquad G_2=d\langle a,U\rangle U,
+$$
+二者的期望都等于 $a$。用 $\|U\|=1$，再展开方差为 $\mathbb E\|G_i\|^2-\|a\|^2$，得到
+$$
+\mathbb E\|G_1-a\|^2=\frac{d^2c^2}{\delta^2}+(d-1)\|a\|^2,\qquad
+\mathbb E\|G_2-a\|^2=(d-1)\|a\|^2.
+$$
+其中 $c=b+\langle a,x\rangle$，故改变 $b$ 可能放大或减小第一式，却不会改变第二式。即便 $a=0$，单点也可能给出大而方向随机的估计，双点则恒为零。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**12.4 解。** $G_1$ 在 $U=1$ 时等于 $(x+\delta)^2/\delta$，在 $U=-1$ 时等于 $-(x-\delta)^2/\delta$，两者概率均为 $1/2$，平均等于 $2x$。$G_2$ 对任何一个方向都给出 $( (x+\delta)^2-(x-\delta)^2)/(2\delta)=2x$：方向反号时，差分分子与外面的 $U$ 同时反号。$V$ 在 $[-1,1]$ 上均匀，$\mathbb EV=0,\ \mathbb EV^2=1/3$；$U^2=1$。所以 $F_\delta=x^2+\delta^2/3$、$S_\delta=x^2+\delta^2$，后一式多 $2\delta^2/3$。双点恰好给出 $F_\delta'=2x$，在一维的这个例子里没有方向引起的随机误差。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**12.5 解。** $G_1=(U+U^2)/(2\delta)$，所以 $\mathbb E G_1=1/(2\delta)>0$。但无论抽到了哪个方向，被选函数都在 $z$ 上恒定，任一球平均的梯度都是零。问题是随机方向改变了被抽样的函数，不能在固定该函数以后再按均匀球面作平均。若两处查询用同一份常数损失，差恰好为零，所以 $G_2=0$；这个特例的抵消不能恢复任意后见损失下的公式。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**13.1 解。** 三个投影前的位置依次是 $-1/2,-3/2,-1/4$，所以 $x_2=-1/2,x_3=-3/4,x_4=-1/4$。内积和为
+$$
+1(0+1/2)+2(-1/2+1/2)-1(-3/4+1/2)=3/4.
+$$
+初始与最终距离平方分别是 $1/4,1/16$，估计平方和为 $1+4+1=6$。把逐轮投影不等式相加，右边是 $(1/4-1/16)/(2\eta)+(\eta/2)6=27/16$，的确大于等于 $3/4$；若扔掉末端项就变成 $7/4$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**13.2 解。** 对 $\delta$ 求导是 $-A\sqrt T/\delta^2+HT$，而二阶导数为 $2A\sqrt T/\delta^3>0$。唯一无约束极小点是 $\delta_0=\sqrt{A/H}\,T^{-1/4}$。若 $T\ge(4A/(Hr^2))^2$，则 $\delta_0\le r/2$，两项相同，最小值为 $2\sqrt{AH}\,T^{3/4}$；若 $T$ 为正整数，门槛可向上取整再与 $1$ 取最大。低于门槛时目标在整个允许区间上递减，取 $\delta=r/2$，最小值为 $2A\sqrt T/r+HrT/2$。门槛处两种写法相同。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**13.3 解。** 若 $x_t=0$，则两处试探都取值 $\delta$，差为零，故 $g_t=0$、$x_{t+1}=\Pi_{K_\delta}0=0$。归纳得每个中心都是零，但每轮真正记账的平均成本为 $\delta$。固定比较点 $0$ 的成本是零，因此后悔量恰为 $\delta T$。中心早已最优并不能消除试探本身的成本；固定正半径会在这个例子造成线性代价。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**13.4 解。** 条件于轮前信息，$b_t$ 是已确定的数。因为 $\mathbb E[U_t\mid\mathcal F_{t-1}]=0$，减去这个基线不改变估计期望。再用
+$$
+|f_t(x_t+\delta U_t)-b_t|
+\le |f_t(x_t+\delta U_t)-f_t(x_t)|+e_t\le L\delta+e_t.
+$$
+若 $e_t$ 为给定的确定上界，可取 $Q=d^2\sum_t(L+e_t/\delta)^2$；若用随机轮前上界，则在求和内再取期望。若所有 $e_t\le b\delta$，设 $G=d(L+b)$，取 $\eta=R/(G\sqrt T)$、$\delta=r/(2\sqrt T)$，(13.2) 给 $(RG+L(r+R)/2)\sqrt T$。直接读出 $f_t(x_t)$ 通常需要额外的一次查询，与单点协议不符。这个改进是用一个已知精度的预测值换来的，不是从每轮一次查询自动获得的。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**13.5 解。** 第一轮损失是常数，球平均导数为零；因此 $\xi_1=U_1/\delta$。序列的累计损失为 $1+U_1 z$，在 $[-1,1]$ 上最小点确是 $z_*=-U_1$。于是
+$$
+\mathbb E(\xi_1z_*)=-1/\delta,\qquad
+\mathbb E(\xi_1z)=z\,\mathbb E U_1/\delta=0
+$$
+对每个确定的 $z$ 成立。定理把估计误差与 $x_t-u$ 的内积条件平均为零，因为 $x_t$ 和固定代表点 $u$ 都是轮前可确定的；$z_*$ 的代表点 $(1-\delta)z_*$ 不满足这一点，第一轮就留下非零项。这里只说明原证明不能照搬，不是一个对自适应环境所有算法的下界。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解答 14.1。** 按概率 $1/2,1/3,1/6$，估计分别是 $(0.4,0,0)$、$(0,2.4,0)$、$(0,0,6)$，其均值逐项为 $(0.2,0.8,1)$。第三项二阶矩为 $6^2/6=6$，均值为 $1$，所以方差 $5$。加权平方的期望等于 $0.2^2+0.8^2+1^2=1.68$；也可分别把三种估计的加权平方乘各自概率再求和得到同一数值。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解答 14.2。** 第一坐标的比值为 $1$，第二为 $2$，第三不计，故 $D(v\Vert\pi)=(\log2)/2$。记 $D=(\log2)/2$，定理给 $D/\eta+\eta B/2$。取两项相等的 $\eta=\sqrt{2D/B}$，得上界 $\sqrt{2DB}=\sqrt{B\log2}$。这是对同一个固定混合在每轮的平均损失，不是事后任选它的两个支撑点。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解答 14.3。** 当损失在 $[0,1]$ 时，每轮平方和不超过 $s$，从而 $\eta=\sqrt{2\log K/(sT)}$ 给 $\sqrt{2sT\log K}$。在 $[0,L]$ 时可以先把所有损失除以 $L$，运行同一算法，再把后悔界乘回 $L$。等价地，直接用原估计与 $\eta=L^{-1}\sqrt{2\log K/(sT)}$，得到 $L\sqrt{2sT\log K}$。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解答 14.4。** 长度计划为 $m$ 的阶段用 $\eta_m=\sqrt{2\log K/(Km)}$。即使最后一个阶段未跑满，平方项实际轮数仍不超过 $m$，故对同一个固定方案的阶段界总是 $\sqrt{2Km\log K}$。若阶段编号到 $J$（首段编号零），已有至少 $2^J-1$ 轮在前面，而末段至少走一轮，所以 $2^J\le T$。将各阶段上界相加得
+$$
+\sqrt{2K\log K}\sum_{j=0}^J2^{j/2}
+\le\frac{\sqrt{2KT\log K}}{1-1/\sqrt2}.
+$$
+每段可与同一方案比较，再在预先固定的整表中选最好者即可。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解答 14.5。** 每次 $J$ 都未被选，因而 $\widehat\ell_J=0$；但两个真实损失都为 $1$，所以 $\ell_J=1$。固定坐标的条件均值等式仍然成立，错误是把一个依赖本次抽签的随机下标放到那个等式中。这例只指出原证明中新比较对象不合法，并不声称所有自适应环境都没有相应的高概率后悔算法。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解答 15.1。** 正向熵是
+$$
+\frac12\log\frac{1/2}{1/2-\Delta}+\frac12\log\frac{1/2}{1/2+\Delta}
+=-\frac12\log(1-4\Delta^2).
+$$
+由 $-\log(1-x)=\int_0^x(1-u)^{-1}du\le x/(1-x)$，得 $d\le2\Delta^2/(1-4\Delta^2)\le(8/3)\Delta^2$。反向熵是 $(1/2-\Delta)\log(1-2\Delta)+(1/2+\Delta)\log(1+2\Delta)$。比较历史概率比时核仍相消，但现在取期望的分布是 $P_i$，所以 $D(P_i\Vert P_0)=\mathbb E_iN_i\,d(1/2-\Delta\Vert1/2)$，不能再把所有备选的计数按同一个基线相加。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解答 15.2。** 在基线，第一损失为零的概率 $1/2$，故 $\mathbb E_0N_1=1+1/2=3/2$、$\mathbb E_0N_2=1/2$。当第 $1$ 项更好时，第一损失为零的概率 $1/2+\Delta$，所以 $\mathbb E_1N_1=3/2+\Delta$。当第 $2$ 项更好时，第一轮仍选 $1$，其损失分布未变，故 $\mathbb E_2N_2=1/2$。若写 $d=d(1/2\Vert1/2-\Delta)$，两个正向历史相对熵依次是 $3d/2$ 和 $d/2$。不同次数来自看了第一损失后才选择，但概率比相消不要求两个选择在时间上独立。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解答 15.3。** 记录现在包含每轮的整向量和所选下标。算法的选择核仍相消；竞争环境只有向量的第 $i$ 坐标改变，因此每轮贡献相同的熵 $d(1/2\Vert1/2-\Delta)$，无论是否选了 $i$。于是整段熵为 $T$ 乘该值。之前控制 $\sum_i \mathbb E_0N_i=T$ 是因为一轮只能收到一个坐标，现在每个环境中的变化位置都能看到，不能再把每个备选的预算压到平均 $T/K$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解答 15.4。** 用同一链式分解：只有 $I_t\in A$ 时有信息增加，故 $D(P_0\Vert P_A)=d\sum_{i\in A}n_i$，其中 $n_i=\mathbb E_0N_i$、$d=d(1/2\Vert1/2-\Delta)$。均匀的 $m$ 元子集各坐标入选概率均为 $m/K$，因此平均熵为 $d(m/K)\sum_i n_i=(mT/K)d$。与单个较好项相比，维持平均信息量有界的典型选择需要把 $\Delta$ 缩小约 $m^{-1/2}$（当 $mT/K$ 较大时）。这只说明相对熵的尺度，不能直接宣称有同一后悔下界，因为现在选中任一好项都不后悔。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解答 15.5。** 任给分布 $p$，找一个概率最小的 $i$；设其损失为零、其他全为一，得到期望后悔 $1-p_i\ge1-1/K$。均匀选择时，对任意损失向量令 $j$ 为最小项，下式给匹配上界：
+$$
+\frac1K\sum_i\ell_i-\ell_j
+=\frac1K\sum_{i\ne j}(\ell_i-\ell_j)
+\le 1-1/K.
+$$
+故一轮的精确最坏值是 $1-1/K$。这个例子解释了为何普遍下界需要 $\min(T,\sqrt{KT})$ 中的 $T$ 分支，而非无条件把 $\sqrt{KT}$ 放到底。
+
+</div>

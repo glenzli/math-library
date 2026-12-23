@@ -79,6 +79,46 @@
       "title": "第十三章　椭圆方程的模态为什么排成一个序列"
     },
     {
+      "id": "difference-quotients-and-local-energy-estimates",
+      "file": "14_difference_quotients_and_local_energy_estimates.md",
+      "title": "第十四章　可以先平移，不能先求两次导：差商与局部能量"
+    },
+    {
+      "id": "interior-elliptic-h2-and-poisson-bootstrapping",
+      "file": "15_interior_elliptic_h2_and_poisson_bootstrapping.md",
+      "title": "第十五章　弱解真的多了一阶导：椭圆内点的二阶正则性"
+    },
+    {
+      "id": "flat-dirichlet-boundary-tangential-differences",
+      "file": "16_flat_dirichlet_boundary_tangential_differences.md",
+      "title": "第十六章　在平边上先做切向差商，再由方程找回法向导数"
+    },
+    {
+      "id": "curved-boundary-h2-and-reentrant-corner",
+      "file": "17_curved_boundary_h2_and_reentrant_corner.md",
+      "title": "第十七章　把曲边拉平以后，为什么一个凹角仍会漏掉二阶正则性"
+    },
+    {
+      "id": "burgers-characteristics-and-weak-jumps",
+      "file": "18_burgers_characteristics_and_weak_jumps.md",
+      "title": "第十八章　特征线相撞以后，守恒律怎样继续记账"
+    },
+    {
+      "id": "burgers-entropy-shocks-and-local-l1-contraction",
+      "file": "19_burgers_entropy_shocks_and_local_l1_contraction.md",
+      "title": "第十九章　两份弱解都守恒，怎样选出会彼此靠近的那一份"
+    },
+    {
+      "id": "laplace-fundamental-solution-and-newton-potential",
+      "file": "20_laplace_fundamental_solution_and_newton_potential.md",
+      "title": "第二十章　一个点源的总量，怎样由小球上的外流决定"
+    },
+    {
+      "id": "ball-green-function-poisson-kernel-and-harnack",
+      "file": "21_ball_green_function_poisson_kernel_and_harnack.md",
+      "title": "第二十一章　把源放进球里，怎样让边界恰好归零"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -59,6 +59,46 @@
       "title": "第九章　把边界挪一点，扭转刚度会怎样变"
     },
     {
+      "id": "nodal-domains-and-krahn-szego",
+      "file": "10_nodal_domains_and_krahn_szego.md",
+      "title": "第十章　第二 Dirichlet 特征值为何偏爱两只圆盘"
+    },
+    {
+      "id": "neumann-disk-and-szego-weinberger",
+      "file": "11_neumann_disk_and_szego_weinberger.md",
+      "title": "第十一章　自由边界下，圆盘怎样把首个非零频率推到最大"
+    },
+    {
+      "id": "steklov-spectrum-and-annular-modes",
+      "file": "12_steklov_spectrum_and_annular_modes.md",
+      "title": "第十二章　频率写在边界上：圆盘与圆环的 Steklov 模态"
+    },
+    {
+      "id": "weinstock-inequality-and-conformal-centering",
+      "file": "13_weinstock_inequality_and_conformal_centering.md",
+      "title": "第十三章　同周长的单连通区域，圆盘为何把第一个 Steklov 值推到最大"
+    },
+    {
+      "id": "dirichlet-coordinate-commutators-and-spectral-gaps",
+      "file": "14_dirichlet_coordinate_commutators_and_spectral_gaps.md",
+      "title": "第十四章　只知道低频表，怎样限制下一个谱隙"
+    },
+    {
+      "id": "yang-inequality-and-universal-riesz-growth",
+      "file": "15_yang_inequality_and_universal_riesz_growth.md",
+      "title": "第十五章　不用知道鼓面形状，怎样约束累计谱表"
+    },
+    {
+      "id": "hadamard-matrix-for-dirichlet-clusters",
+      "file": "16_hadamard_matrix_for_dirichlet_clusters.md",
+      "title": "第十六章　边界一动，重频率怎样分开：Hadamard 矩阵"
+    },
+    {
+      "id": "constrained-spectral-clusters-and-disk-modes",
+      "file": "17_constrained_spectral_clusters_and_disk_modes.md",
+      "title": "第十七章　保持面积，怎样让两种频率一升一降"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

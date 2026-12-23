@@ -69,6 +69,36 @@
       "title": "第十一章　二次树关系什么时候迫使我们保留切口"
     },
     {
+      "id": "colored-edge-planar-bar-cobar-model",
+      "file": "12_colored_edge_planar_bar_cobar_model.md",
+      "title": "第十二章　给 bar 树换两种边色，怎样同时记住切开和收缩"
+    },
+    {
+      "id": "bar-cobar-augmentation-and-filtered-contraction",
+      "file": "13_bar_cobar_augmentation_and_filtered_contraction.md",
+      "title": "第十三章　先忘掉收边，再证明整个复形只留下原来的运算"
+    },
+    {
+      "id": "associative-bar-and-noncrossing-diagonals",
+      "file": "14_associative_bar_and_noncrossing_diagonals.md",
+      "title": "第十四章　把括号画成对角线：结合 Operad 的 bar 上同调"
+    },
+    {
+      "id": "minimal-a-infinity-model-from-colored-trees",
+      "file": "15_minimal_a_infinity_model_from_colored_trees.md",
+      "title": "第十五章　只保留每个元数的顶循环：结合性的最小分解"
+    },
+    {
+      "id": "tensor-coalgebra-homotopy-transfer-and-minimal-models",
+      "file": "16_tensor_coalgebra_homotopy_transfer_and_minimal_models.md",
+      "title": "第十六章　把乘法搬到上同调以后，链级的结合信息去了哪里"
+    },
+    {
+      "id": "triple-massey-products-and-nonformality",
+      "file": "17_triple_massey_products_and_nonformality.md",
+      "title": "第十七章　两边乘积都是零，三项组合还能留下什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

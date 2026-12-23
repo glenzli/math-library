@@ -866,3 +866,283 @@ $$
 向上法向使 $N_3>0$，所以 $g$ 若有限则 $|g|>1$；它若为 $\infty$，则 $1/g$ 延拓为零。故 $G$ 是反全纯的全局复函数，且 $|G|^2=(1-N_3)/(1+N_3)<1$。其两个实分量在任一共形坐标都调和；曲面 Laplace 与平面 Laplace 在共形图中只差正的因子。因此推论 12.3 使两个分量都常数，$G$ 常数；这个立体投影在上半球单射，故 $N$ 常定。由图像的正常量或定理 13.3 的末尾，$f$ 于是仿射。面积增长和截断回收的是调和函数的一侧有界性，未假设全曲面的共形型已知。
 
 </div>
+
+## 第十四章
+
+[返回本章习题](14_euclidean_area_monotonicity_and_density.md#习题)
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 以球心在平面上的正射影为极坐标中心，令平面内半径为 $s$，则 $r^2=h^2+s^2$、$|Z^\perp|^2=h^2$。两球截出的圆环半径为 $s_0=\sqrt{\rho^2-h^2}$、$s_1=\sqrt{R^2-h^2}$，故
+$$
+\int_{s_0}^{s_1}\frac{2\pi h^2 s}{(h^2+s^2)^2}\,ds
+=\pi h^2\left(\frac1{\rho^2}-\frac1{R^2}\right).
+$$
+另一方面，$A_a(R)/R^2=\pi(1-h^2/R^2)$，所以面积比的差恰是同一个值。面积比本身不是常数，因为球心偏离平面时径向向量总有法向分量。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 在原点处两张平面各截出面积 $\pi R^2$ 的圆盘，所以原点密度是 $2$。若中心 $b$ 只在第一张平面上，它到第二张的距离 $h>0$，小于 $h$ 的球不碰第二张，密度为 $1$。当 $R>h$ 时，第二张贡献 $\pi(R^2-h^2)$，所以以 $b$ 为心的归一化总面积 $2-h^2/R^2$ 也趋于 $2$。两张平面交在一条线，其二维面积为零；从参数域计数时，每张面按各自的诱导面积计算，交线上的双原像也不因此造成额外二维面积。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 在 $u=\pm L$ 处，$|X|^2=a^2(\cosh^2L+L^2)$，且右边随 $L\ge0$ 严格增加。若 $R>a$，小于 $R$ 的部分对应 $|u|<L$，由面积元 $a^2\cosh^2u\,du\,d\theta$ 得
+$$
+A_0(R)=2\pi a^2\int_{-L}^{L}\cosh^2 u\,du
+=2\pi a^2\bigl(L+\sinh L\cosh L\bigr).
+$$
+故 $A_0(R)/(\pi R^2)=2(L+\sinh L\cosh L)/(\cosh^2L+L^2)$。除以 $\cosh^2L$，由 $L^2/\cosh^2 L\to0$ 与 $\tanh L\to1$ 得无穷远密度 $2$。小于腰半径 $a$ 的球完全不碰曲面，所以原点小球密度为零；换成曲面上的中心，小球密度是 $1$，仍与大球不同。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 任取像内一点 $b$，令 $d=|b-a|$。对 $R>d$，半径为 $R-d$ 的 $b$ 中心球包含于半径为 $R$ 的 $a$ 中心球，所以
+$$
+A_a(R)\ge A_b(R-d)\ge\pi(R-d)^2 .
+$$
+第二个不等式由命题 14.3 与单调性得到，无边界使该下界适用于任意有限半径。两端除以 $R^2$，下界趋于 $\pi$，而给定上界趋于零，矛盾。故对非空固有极小曲面，任何中心都不可能有严格次二次的全局增长。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 令 $a'=\lambda Qa+b$。环境变换把以 $a$ 为心半径 $r$ 的球送到以 $a'$ 为心半径 $\lambda r$ 的球，并把诱导面积乘 $\lambda^2$。所以
+$$
+A_{a'}^{Y}(R)=\lambda^2 A_a^X(R/\lambda),
+\qquad
+\frac{A_{a'}^{Y}(R)}{\pi R^2}=\frac{A_a^X(R/\lambda)}{\pi(R/\lambda)^2}.
+$$
+小尺度与大尺度密度都在相应中心保持。若已知某个不在像内的中心有无穷远密度 $1$，先用半径加减两中心距离的比较，将中心换到像上而不改大尺度密度，再用推论 14.4 得到一张单片平面。不在像内只会改小球密度，不影响这里的大尺度论证。
+
+</div>
+
+## 第十五章
+
+[返回本章习题](15_free_boundary_catenoid_and_steklov_modes.md#习题)
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 在单位圆盘极坐标 $(r,\theta)$ 上，零角频率的调和径向部分形为 $A+B\log r$，原点光滑故只能留常数。在模式 $k\ge1$，径向方程 $r^2f''+rf'-k^2f=0$ 给 $r^k,r^{-k}$ 两解，原点光滑只留下 $r^k$。边缘 $r=1$ 的外导数是 $\partial_r$，故该模式本征值是 $k$，可配正弦与余弦各一个。Fourier 完备性给全体，零本征值为单重，所有正整数本征值为二重。圆盘的两个非零坐标 $r\cos\theta,r\sin\theta$ 对应最低正本征值 $1$，第三坐标为零；面积为 $\pi$，周长 $2\pi$，两个非零坐标在边界圆上均值都为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 圆盘半径 $s=\sqrt{1-h^2}<1$。边界在 $(s\cos\theta,s\sin\theta,h)$，曲面外余法向是 $(\cos\theta,\sin\theta,0)$。它与球面径向并不一致，因为径向有非零第三分量，故不满足 (15.1)。面积与边界长分别为 $\pi s^2$ 和 $2\pi s$，其比为 $s/2<1/2$。此处径向函数 $|X|^2/2$ 的外余法向导数为 $s$ 而不是 $1$，所以散度定理实际给 $2\,\operatorname{area}=s\,\operatorname{length}$，与两个直接公式一致，未反驳自由边界情形。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 由 (15.4)，
+$$
+\operatorname{area}
+=2\pi a^2\int_{-L}^{L}\cosh^2 u\,du
+=2\pi a^2(L+\sinh L\cosh L).
+$$
+由 (15.5) 有 $L\sinh L=\cosh L$，所以 $L+\sinh L\cosh L=L\cosh^2 L$，再由 $a\cosh L=1/L$ 得面积为 $2\pi/L$。两个边界圆的半径都是 $a\cosh L=1/L$，周长总和为 $4\pi/L$，恰为面积的二倍。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** $\tanh L<1$ 给 $L>1$。而 $e^3>5$ 使 $\tanh(3/2)>2/3$，于是 $(3/2)\tanh(3/2)>1$；按 $s\tanh s$ 严格递增，$L<3/2$。由 (15.7)，一次奇模式为 $L\coth L=L^2$。对 $k\ge2$，奇模式大于 $kL\ge2L>L^2$。偶模式在 $k\ge2$ 的最小值为 $2L\tanh(2L)$，利用 $\tanh L=1/L$，
+$$
+2L\tanh(2L)=\frac{4L^2}{L^2+1}>L^2 ,
+$$
+因为 $L^2<9/4<3$。零频与一次偶模式不产生大于 $1$ 的值，故 $L^2$ 是下一本征值且只来自一次奇模式 $\sinh(u)\cos\theta,\sinh(u)\sin\theta$，重数为二。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 球半径为 $R$ 时 (15.1) 改为 $dX(\nu)=X/R$。对 $f=|X|^2/2$，仍有 $\Delta_\Sigma f=2$，但 $\partial_\nu f=\langle X,X/R\rangle=R$，所以 $2\,\operatorname{area}=R\,\operatorname{length}$。坐标仍调和且 $\partial_\nu X=X/R$；积分调和方程得 $(1/R)\int_{\partial\Sigma}X=0$，故边界均值仍为零。缩放临界悬链面使度量乘 $R^2$，Laplace 算子乘 $R^{-2}$，外单位余法向微分乘 $R^{-1}$，因此所有 Steklov 本征值同乘 $R^{-1}$，最低正值为 $1/R$。面积长度公式中的 $R$ 来自平方距离沿单位余法向的导数，不是额外给长度带的归一化因子。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 写 $A=b_{ss}=-b_{tt}$、$B=b_{st}$，则 $Q_z=(A-iB)/2$。代入第二基本形式，方向 $V_\varphi$ 上的法曲率为
+$$
+\frac{A\cos(2\varphi)+B\sin(2\varphi)}{\lambda^2}
+=\frac{2}{\lambda^2}\operatorname{Re}\bigl(e^{2i\varphi}Q_z\bigr).
+$$
+若 $Q_z\ne0$，模长的极限是 $2|Q_z|/\lambda^2$，当 $2\varphi+\arg Q_z\equiv0\pmod{2\pi}$ 时取正主曲率，等于 $\pi$ 模 $2\pi$ 时取负主曲率。两个无向主方向相差 $\pi/2$，对应第二基本形式相对于第一基本形式的两个特征方向。若 $Q_z=0$，整个第二基本形式为零，两条主曲率都为零，每个方向都可作主方向，辐角本身也不再有定义。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 对 $|w|=1$，有 $w-a=w(1-a\bar w)$，故 $|z|=1$。链式法则给
+$$
+w^2Q_w=\left(\frac{w\psi'(w)}{\psi(w)}\right)^2 z^2Q_z,\qquad
+\frac{w\psi'(w)}{\psi(w)}
+=\frac{1-|a|^2}{|1-\bar a w|^2}>0 .
+$$
+第二式使用 $\psi'(w)=(1-|a|^2)/(1-\bar a w)^2$ 和 $1-a\bar w=\overline{1-\bar a w}$。因此边界上只乘了正实数，保留实值性。这个比值写法不应在 $\psi(w)=0$ 处使用；原函数 $w^2Q_w$ 在整个参数盘内全纯。特别地 $\psi$ 与 $\psi'$ 在 $w=0$ 正则，$Q_w(0)$ 有限，无论旧坐标 $z=\psi(0)$ 是什么，因子 $w^2$ 都使新函数在中心为零。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 取
+$$
+N=(-\cos\theta/\cosh u,-\sin\theta/\cosh u,\tanh u),
+$$
+即 $X_u\times X_\theta$ 的单位化。由
+$X_{uu}=a(\cosh u\cos\theta,\cosh u\sin\theta,0)$、
+$X_{\theta\theta}=-X_{uu}$、
+$X_{u\theta}=a(-\sinh u\sin\theta,\sinh u\cos\theta,0)$，
+得到 $b_{uu}=-a$、$b_{\theta\theta}=a$、$b_{u\theta}=0$，所以 $Q_w=-a/2$。在环域坐标 $z=e^w$，对每个局部对数有 $dw/dz=1/z$，故 $Q_z=-a/(2z^2)$；不同对数支路相差固定的 $2\pi i$，并不改变答案。两条边上的 $z^2Q_z$ 都等于同一个非零实数。在这种参数域里没有要求它在原点延拓，便不会与第十六章圆盘的零点论证冲突。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 约定 $b(T,V)=-\langle D_TN,V\rangle$，与正文从二阶导数取法向的符号相同。沿边界 $n$ 是曲面余法向，因而 $\langle N,n\rangle=0$。对该等式沿 $T$ 微分，得到 $b(T,n)=\langle N,D_Tn\rangle$。在单位圆柱上以 $e_\theta,e_z$ 表示周向、轴向的单位向量；圆柱径向单位法向满足 $D_{e_\theta}n=e_\theta$、$D_{e_z}n=0$。在某边界点取 $T=(e_\theta+e_z)/\sqrt2$，$N=(-e_\theta+e_z)/\sqrt2$，使曲面切平面由 $T,n$ 张成，则
+$$
+\langle N,D_Tn\rangle=\left\langle N,\frac{e_\theta}{\sqrt2}\right\rangle=-\tfrac12 .
+$$
+这只是一个正交切平面和方向的局部计算，不宣称已构造出有这种边界的全局极小曲面。它说明球面证明中用的是球面的 $D_Tn=T$，不能只保留“正交”两个字。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 复导数 $m z^{m-1}$ 只在 $0$ 消失，故除圆心外都是共形浸入，三个坐标调和。边界上 $X_r=mX$、$|X_r|=m$，所以外单位余法向的像为 $X$，确实满足自由边界。参数面积元是 $|m z^{m-1}|^2$ 乘平面面积元，故面积为 $2\pi m^2\int_0^1r^{2m-1}\,dr=m\pi$；边界角速度模长为 $m$，参数边界长为 $2m\pi$。像集的面积只计算一张圆盘，为 $\pi$；非零像点有 $m$ 个原像，参数面积于是按 $m$ 层累计。此映射在中心失去浸入性，定理 16.3 的假设不允许把它当成无分支的参数例子。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 在单位球面上 $\langle x-y,x\rangle/|x-y|^2=1/2$，故径向分量是 $a-b/2$，恰在 $b=2a$ 时为零。记 $v=x-y$、$\rho=|v|$，将导数沿 $m$ 条正交切向量取迹，得到
+$$
+m a-b\left(\frac{m}{\rho^2}-2\frac{|v^\top|^2}{\rho^4}\right)
+=m a-b\frac{m-2}{\rho^2}-2b\frac{|v^\perp|^2}{\rho^4}.
+$$
+若保持二次分母，在距离约 $\epsilon$ 的坐标小半球上场为 $O(\epsilon^{-1})$，而这条新边界的 $(m-1)$ 维面积为 $O(\epsilon^{m-1})$。因此总通量只有 $O(\epsilon^{m-2})$，当 $m>2$ 趋于零；无从像二维那样留下正的下界常数。简单地改成 $m$ 次分母则球面上的第二项径向分量正比于 $\rho^{2-m}$，不能再由一个固定的 $a$ 抵消。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 写 $x=y+\epsilon w$，其中 $w$ 是赤道平面内的单位向量。以 $-y$ 为零角，记 $y\cdot w=-\cos\alpha$；条件 $|x|\le1$ 等价于 $\cos\alpha\ge\epsilon/2$。所以新弧的参数区间为 $[-\beta,\beta]$，$\beta=\arccos(\epsilon/2)$，且外余法向为 $-w$。代入 (17.1) 得
+$$
+\langle W_y,-w\rangle=\epsilon^{-1}+\tfrac12(\cos\alpha-\epsilon),
+\qquad
+d\ell=\epsilon\,d\alpha.
+$$
+因此内弧通量为 $2\beta(1-\epsilon^2/2)+\epsilon\sin\beta$，令 $\epsilon\downarrow0$ 即得 $\pi$。弧不是精确的半圆，但它的方向角长度趋于 $\pi$；两种截去小块的方式有同一个极限。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 取 $W_y^{(R)}(x)=x/2-R^2(x-y)/|x-y|^2$。在 $|x|=R$ 的球面上仍有 $\langle x-y,x\rangle=|x-y|^2/2$，故该场和外余法向 $x/R$ 正交。把 $x,y$ 都除以 $R$，切平面方向不变，面积元缩为 $dA/R^2$；(17.3) 由此变成
+$$
+\operatorname{area}(\Sigma)-\pi R^2
+=2 R^2\int_\Sigma\frac{|(x-y)^{\perp_x}|^2}{|x-y|^4}\,dA(x).
+$$
+右边非负给面积下界 $\pi R^2$。对场 $x/2$，切向迹为一，边界通量密度为 $\langle x/2,x/R\rangle=R/2$，故 $\operatorname{area}(\Sigma)=R\operatorname{length}(\partial\Sigma)/2$，下界为 $2\pi R$。等号缩放回单位球就是定理 17.2 的赤道盘情形。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 记 $A=\operatorname{area}(\Sigma)$，令 $d\mu(y)=d\ell(y)/\operatorname{length}(\partial\Sigma)$ 为边界上的概率测度。用非负性和 Tonelli 定理交换两个积分，且 $|x-y|^4\le16$，得到
+$$
+\frac{A-\pi}{2}
+\ge\frac1{16}\int_\Sigma\int_{\partial\Sigma}|(x-y)^{\perp_x}|^2\,d\mu(y)\,dA(x).
+$$
+对每个固定内部 $x$，法向投影是固定的线性算子。将平方展开后，交叉项因 $\int y\,d\mu(y)=0$ 而消失；内层变成 $|x^{\perp_x}|^2+\int |y^{\perp_x}|^2\,d\mu(y)$，不小于第一项。移项即得所求系数八。这个结论控制的是径向向量的法向分量的积分，而不是不加条件的逐点距离估计。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 在紧的参数曲面上，浸入在每个点附近局部嵌入，故同一像点的原像离散；它又是紧空间中的闭集，所以必有限。内部在开球内意味着 $y$ 的全部原像都在参数边界。分别从这 $k$ 个点取互不相交的边界半圆坐标图，各挖掉一个半圆。对剩余的参数曲面按诱导度量用散度定理，原边界零通量，每条新弧的极限通量均为 $\pi$。正交投影取各参数点对应的切平面，于是
+$$
+\operatorname{area}(\Sigma)-k\pi
+=2\int_\Sigma\frac{|(X(p)-y)^{\perp_p}|^2}{|X(p)-y|^4}\,dA(p)\ge0 .
+$$
+这里右端及面积都在参数域上积分。多个原像的小邻域即使映到同一块曲面，仍有各自的边界项。例如把临界悬链面的角参数换成 $k\theta$ 构成无分支的 $k$ 层覆盖，像集没有变大，但参数面积与边界原像数都乘以 $k$；若只取像集面积就不会保留这样的计数。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 赤道是穿原点的一个 $n$ 维线性子空间与单位球面的交，因此沿正半径展开恰给这个子空间。截口在球面内全测地，所有 $\kappa_i=0$，加上径向零曲率，锥的第二基本形式为零。半径 $R$ 内面积为 $\omega_n R^n$，密度为一。当 $n=2$ 时，任意闭光滑极小截口都是球面测地线，其每支在某一条大圆上；紧且无边界使它沿该圆完整绕合。嵌入性不容许两支大圆相交，故必是一个赤道。非平面的曲面锥若想在三维空间中驻定，不能满足这里的光滑嵌入截口假设。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 极小条件给 $a=1/\sqrt3,\ b=\sqrt{2/3}$。截口的第一因子是一维，给主曲率 $-\sqrt2$ 一份；第二因子二维，给 $1/\sqrt2$ 两份。锥在距顶点 $r$ 处加一个径向零曲率，其余除以 $r$，所以曲率表为 $0,-\sqrt2/r,1/(\sqrt2r),1/(\sqrt2r)$。它们的和为零，平方和是 $2/r^2+2\cdot(1/(2r^2))=3/r^2$，与四维锥的一般乘积结果 $(n-1)/r^2$ 一致。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 两个圆的半径均为 $1/\sqrt2$，每个周长为 $\sqrt2\pi$，乘积诱导度量是直积，所以截口面积为 $2\pi^2$。锥的维数为三、环境是四维；（18.2）给球内三维面积 $2\pi^2R^3/3$。用同维数单位球的体积 $\omega_3=4\pi/3$ 归一化，得到顶点密度 $\pi/2$。也可直接拿截口面积除以 $S^2$ 面积 $4\pi$；分母不是四维环境球的体积。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 所给 $N$ 的长度为一，且与 $\theta$ 和 $\theta'$ 都正交。直接微分有 $N'=(b/a)\theta'$，所以按形算子 $-dN$ 的约定，球面曲率为 $-b/a$。去心锥的两主曲率为 $0$ 与 $-b/(ar)$，按取二者平均的定义，平均曲率为 $-b/(2ar)$。因 $a<1$，有 $b\ne0$，所以非零。沿母线为直线只贡献其中一个零主曲率，不能让余下的弯曲相消。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 令 $P$ 为所假设光滑锥在原点的切平面。每个 $\theta\in\Gamma$ 都是曲线 $r\mapsto r\theta$ 在 $r=0^+$ 的速度，故 $\theta\in P$。于是 $\Gamma$ 作为紧嵌入的 $(n-1)$ 维子流形包含于单位球 $P\cap S^n$ 内。二者维数相同，包含映射局部可逆，故 $\Gamma$ 在该球中既开又闭；既非空且 $n\ge2$ 时该球连通，所以就是整个 $P\cap S^n$。沿正半径取锥得到整个 $P$。因此任何非平面锥在顶点都不具普通的光滑嵌入结构，而不仅是用坐标 $r=0$ 写得不好。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** $n=4$ 时 $\beta_n=1$，令 $u(r)=r^{-1}v(\log r)$，则
+$$
+\int |u'|^2r^3\,dr=\int_{\mathbb R}|v'|^2\,ds+\int_{\mathbb R}|v|^2\,ds,\quad
+\int|u|^2r\,dr=\int_{\mathbb R}|v|^2\,ds .
+$$
+固定非零紧支撑 $\chi$，置 $v_T(s)=\chi(s/T)$，则两个径向积分之比为 $1+T^{-2}\int|\chi'|^2/\int|\chi|^2$，趋向一。$u(r)=r^{-1}$ 对应 $v$ 常数一，它不是紧支撑，且 $\int |u|^2r\,dr=\int_0^\infty dr/r$ 发散，因而没有在所用测试空间取到等号。任意非零紧支撑 $v$ 的导数平方积分严格为正。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 赤道的球面第二基本形式为零，角向比值不小于零，并由常函数取零，故 $\lambda_\Gamma=0$。于是（19.4）成立。$n=2$ 时锐阈值确为等号，但平面锥的原二阶型就是 $\int|\nabla f|^2$。若其为零，光滑函数 $f$ 在连通的去心平面为常数，而紧支撑使此常数只能为零。故「锐阈值恰等号」是说存在比值趋于该值的测试序列，不承诺在测试空间有非零的等号函数。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 对 $S^2\times S^3$ 极小截口，$n=2+3+1=6$，有 $\lambda_\Gamma=-5$；而 $(n-2)^2/4=4$，和为 $-1$，去心锥不稳定并由定理有无穷多个独立负方向。对 $S^3\times S^3$，$n=7$，$\lambda_\Gamma=-6$、Hardy 常数为 $25/4$，和为 $1/4$，故稳定。区别既不是「是否沿每根母线弯曲」也不是截口是否极小，而是径向梯度的最小代价能否抵住角向负项。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 作 $f=r^{-\beta_n}v(s,\theta)$，$s=\log r$。式（19.3）给径向部分在 $\int|\partial_s v|^2$ 外多 $\beta_n^2\int|v|^2$，角向部分在 $s$ 中权恰为一。区间长度为 $L$，Dirichlet Poincaré 不等式给 $\int|\partial_s v|^2\ge\pi^2/L^2\int|v|^2$；再每个 $s$ 使用 $\lambda_\Gamma$ 界，所以所给和非负时 $Q_C\ge0$。若和为负，先取角函数使其比值逼近 $\lambda_\Gamma$；在径向取首个正弦模态 $\sin(\pi(s-\log R_0)/L)$，其比值等于 $\pi^2/L^2$。它在端点消失但不在端点邻域恒零，可以乘光滑截断逼近：在长度 $\epsilon$ 的端点层内，正弦为 $O(\epsilon)$，截断导数为 $O(1/\epsilon)$，所添导数误差的平方积分为 $O(\epsilon)$。因此可以用光滑内支撑径向函数将该比值逼近到仍使总二阶型为负，给出必要性。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 截口维数二，锥维数 $n=3$，角向下界为 $-2$，Hardy 常数为 $1/4$，相加是 $-7/4$。局部环带再加正项 $\pi^2/L^2$，恰当且仅当 $L\le2\pi/\sqrt7$ 时非负。所以最大比例是 $\exp(2\pi/\sqrt7)$，等号也满足非负。完整去心锥可让 $L$ 无限大；此时径向的额外 Dirichlet 项可以趋零，而原来的和仍负。因此环带足够短时的稳定，与整体存在长尺度负扰动没有矛盾。
+
+</div>

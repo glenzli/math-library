@@ -84,6 +84,46 @@
       "title": "第十四章　Bochner 与 Li–Yau：沿时空路径比较温度"
     },
     {
+      "id": "heat-trace-and-tauberian-weyl-law",
+      "file": "15_heat_trace_and_tauberian_weyl_law.md",
+      "title": "第十五章　只有短时热迹，怎样找回高频计数"
+    },
+    {
+      "id": "spectral-riesz-means-and-second-terms",
+      "file": "16_spectral_riesz_means_and_second_terms.md",
+      "title": "第十六章　给谱计数做一次平均，能保留多少信息"
+    },
+    {
+      "id": "cheeger-constant-and-coarea-bound",
+      "file": "17_cheeger_constant_and_coarea_bound.md",
+      "title": "第十七章　一条细腰怎样限制最低振动频率"
+    },
+    {
+      "id": "heat-semigroup-and-buser-upper-bound",
+      "file": "18_heat_semigroup_and_buser_upper_bound.md",
+      "title": "第十八章　一段热扩散怎样把切口变成谱上界"
+    },
+    {
+      "id": "finite-quotients-and-character-heat-traces",
+      "file": "19_finite_quotients_and_character_heat_traces.md",
+      "title": "第十九章　把对称的位置认成一点，哪些振型还能留下"
+    },
+    {
+      "id": "spherical-rotation-quotients-and-cone-heat-term",
+      "file": "20_spherical_rotation_quotients_and_cone_heat_term.md",
+      "title": "第二十章　旋转商的两个极点，在短时热迹里留下多少"
+    },
+    {
+      "id": "flat-holonomy-and-twisted-torus-heat-traces",
+      "file": "21_flat_holonomy_and_twisted_torus_heat_traces.md",
+      "title": "第二十一章　局部相位都能消去，振动为何仍能辨认绕行"
+    },
+    {
+      "id": "magnetic-ground-state-and-diamagnetic-heat-comparison",
+      "file": "22_magnetic_ground_state_and_diamagnetic_heat_comparison.md",
+      "title": "第二十二章　模长怎样看见扩散，却看不见绕行的相位"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

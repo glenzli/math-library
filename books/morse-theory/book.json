@@ -59,6 +59,46 @@
       "title": "第九章　整条曲线都是临界点，还能不能用平方项描述"
     },
     {
+      "id": "morse-smale-flow-lines-and-broken-limits",
+      "file": "10_morse_smale_flow_lines_and_broken_limits.md",
+      "title": "第十章　从一个临界点走向另一个：流线何时会断成几段"
+    },
+    {
+      "id": "morse-boundary-and-surface-homology",
+      "file": "11_morse_boundary_and_surface_homology.md",
+      "title": "第十一章　曲面上的 Morse 边界：给流线计数加上符号"
+    },
+    {
+      "id": "product-morse-flows-and-tensor-differentials",
+      "file": "12_product_morse_flows_and_tensor_differentials.md",
+      "title": "第十二章　积流线与 Morse 边界里的次数符号"
+    },
+    {
+      "id": "algebraic-cancellation-and-filtration-limits",
+      "file": "13_algebraic_cancellation_and_filtration_limits.md",
+      "title": "第十三章　链复形中可逆的一项怎样消去一对生成元"
+    },
+    {
+      "id": "reeb-graphs-and-surface-genus",
+      "file": "14_reeb_graphs_and_surface_genus.md",
+      "title": "第十四章　等高线压成一张图，为什么还能看见所有把手"
+    },
+    {
+      "id": "merge-trees-and-zero-persistence",
+      "file": "15_merge_trees_and_zero_persistence.md",
+      "title": "第十五章　两片低地连起来时，哪条出生记录留下"
+    },
+    {
+      "id": "acyclic-matchings-and-simplicial-collapses",
+      "file": "16_acyclic_matchings_and_simplicial_collapses.md",
+      "title": "第十六章　给单形两两配对，什么时候真的能把它们折掉"
+    },
+    {
+      "id": "surface-tree-cotree-discrete-morse-models",
+      "file": "17_surface_tree_cotree_discrete_morse_models.md",
+      "title": "第十七章　两棵互不抢边的树，怎样把曲面网格压到最少几张胞腔"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

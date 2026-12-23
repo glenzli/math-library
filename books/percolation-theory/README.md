@@ -16,12 +16,28 @@
 8. [格点上的无限簇为什么至多只有一个](08_infinite_cluster_uniqueness_in_lattices.md)
 9. [树上可以同时有无穷多个无限簇](09_many_infinite_clusters_on_regular_trees.md)
 
+10. [树上没有无限簇，平均簇大小仍可能发散](10_tree_cluster_susceptibility_and_moments.md)
+11. [给树上的簇撒一点标记，临界响应是平方根](11_marked_tree_clusters_and_critical_response.md)
+12. [知道近方形能跨过去，怎样控制长方形](12_planar_duality_and_finite_crossings.md)
+13. [层层对偶环如何挡住临界开簇](13_rsw_annuli_and_critical_nonpercolation.md)
+
+14. [两条开路各有证据，为什么不能当成普通的同时发生](14_bk_disjoint_connections_and_susceptibility.md)
+15. [把一个大簇拆成树图，为什么能压住体积的长尾](15_tree_diagrams_and_exponential_cluster_volume.md)
+16. [边不再独立时，连通事件为什么仍会互相促进](16_random_cluster_fkg_and_monotone_boundary_comparison.md)
+17. [开边换成对偶闭边以后，簇的权重怎样一起换](17_planar_random_cluster_duality_and_self_dual_parameters.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第六章用有限集合内部开簇探索建立指数判据，第七章用外部簇和 Russo 公式证明这个判据恰好识别亚临界区。这个锐性结果不直接给出二维精确临界值；临界附近的矩形跨越与平面对偶仍是后续主题。
+第六章用有限集合内部开簇探索建立指数判据，第七章用外部簇和 Russo 公式证明这个判据恰好识别亚临界区。这个锐性结果不直接给出二维精确临界值，后续第十二、十三章再完成平面情形。
 
 第八章通过有限改边与边界计数证明格点上无限簇至多一个。第九章给出正则树上无限簇共存的显式见证，区分存在阈值与唯一阈值，并说明体积与边界的差异。
+
+第十章计算正则树簇大小的期望和方差；第十一章用独立顶点标记把簇大小变成有界读数，并求临界平方根响应。
+
+第十二章从有限对偶和接头概率拼接不同比例的矩形；第十三章在独立尺度上构造闭对偶环，给单臂概率的粗幂界、临界无穷簇判定，并与第七章合得方格阈值恰为二分之一。
+
+第十四章证明递增事件的 BK 不交见证界，拆分关键边并用有限盒判据证明临界易感性发散及逆线性下界；第十五章由无根三度树图控制簇体积的所有矩，并导出亚临界体积指数尾。

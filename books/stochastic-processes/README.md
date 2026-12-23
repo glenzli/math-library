@@ -20,6 +20,23 @@
 12. [跳跃过程扣掉局部漂移之后，剩下什么鞅](12_dynkin_martingale_and_stopping.md)
 13. [只看没停机的设备，分布会不会稳定](13_quasi_stationarity_in_finite_ctmc.md)
 14. [知道它能活到很久以后，眼前的跳转会怎样变](14_doob_transform_and_q_process.md)
+15. [随机选一个目的地，等待竟然与起点无关](15_kemeny_constant_and_fundamental_matrix.md)
+16. [走遍一张有限路线图，平均要多少步](16_matthews_cover_time.md)
+17. [随机游走的分岔，可以用一张电路图计算](17_electrical_energy_and_effective_resistance.md)
+18. [来回走的总时间，等于有效电阻乘上全图的权重](18_commute_time_and_weighted_tree_walks.md)
+19. [后一次读数怎样修正前一次的工况判断](19_hidden_markov_forward_backward_smoothing.md)
+20. [看不见实际工况，怎样估计它的切换概率](20_hidden_markov_baum_welch_likelihood.md)
+
+21. [许多只开关一起忘记初值，为什么会突然变快](21_hypercube_total_variation_cutoff.md)
+22. [最后一只开关没刷新，哪种距离还看得见](22_product_refresh_separation_and_multirate.md)
+
+23. [布朗式的缩放还在，增量为什么记得上一段](23_fractional_brownian_covariance_and_memory.md)
+24. [网格越细，平方增量和是变小还是变大](24_fractional_brownian_variation_and_semimartingales.md)
+
+25. [状态在跳，读数是连续的，怎样随时更新概率](25_gaussian_observations_and_finite_state_zakai.md)
+26. [知道后来发生什么，能怎样修正先前的判断](26_wonham_innovations_and_backward_smoothing.md)
+27. [离开一个区域前，该从哪一扇门开始计时](27_set_capacity_and_equilibrium_occupation.md)
+28. [只记回到几座站的时刻，距离不变，走的时间却变了](28_trace_chains_schur_complements_and_clocks.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -29,4 +46,16 @@
 
 第九、十章把离散转移接到连续时间的跳跃过程，处理等待时间、转移概率、可控的数值误差与平稳收敛。第十一章从杀死生成元得到首次到达、占用时间及折现出口核；第十二章推导 Dynkin 鞅、停止恒等式和平方补偿。
 
-第十三章用有限杀死半群的主特征向量区分生存速率与条件状态比例，第十四章从远期生存条件推导 Doob 变换，并比较截止处与长轨迹内部的分布。
+第十三章用有限杀死半群的主特征向量区分生存速率与条件状态比例，第十四章从远期生存条件推导 Doob 变换，并比较截止处与长轨迹内部的分布。第十五章回到离散链，以基本矩阵统一首次到达并证明 Kemeny 常数恒等式；第十六章用随机排列控制全部站的覆盖时间。
+
+第十七章通过电势与单位流的两种极小值计算命中概率和有效电阻；第十八章相减两份到达方程，得到通勤时间恒等式、树上的方向分解和覆盖时间估计。
+
+第十九章将隐马尔可夫记录拆成缩放前向、后向与相邻状态后验；第二十章用后验分数计数拟合模型，同时检查空行、初始零值和标签不可识别性。
+
+第二十一章从独立连续时间开关的乘积律推出超立方体总变差的有限界与截断轮廓；第二十二章通过最晚刷新时刻计算分离，比较多速率平方偏差与一次偏差的不同尺度，并给单慢坐标失去窄窗的例子。
+
+第二十三章用实 Fourier 特征构造分数布朗运动，验证路径连续、缩放和平稳增量，再计算记忆符号与可和性；第二十四章证明二进网格二次及绝对变差极限，说明半鞅失败的两种原因与加性观测误差的影响。
+
+第二十五章在连续布朗观测下用参考漂移似然、Zakai 方程与逐路径正权重递推；第二十六章用 Wonham 创新区分实时滤波、后向平滑和没有后续读数时的预测。
+
+第二十七章用集合电势和杀死 Green 矩阵求容量、平衡起点与停止前占用。第二十八章给出迹链的 Schur 补、归一容量换算和状态依赖时钟，区分顺序保持与耗时保持。

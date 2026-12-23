@@ -79,6 +79,66 @@
       "title": "第十三章　允许少量误拒时，怎样控制错误发现比例"
     },
     {
+      "id": "anytime-evidence-and-confidence-sequences",
+      "file": "14_anytime_evidence_and_confidence_sequences.md",
+      "title": "第十四章　一边看一边决定何时停止，还能控制误拒吗"
+    },
+    {
+      "id": "e-values-and-dependence-robust-fdr",
+      "file": "15_e_values_and_dependence_robust_fdr.md",
+      "title": "第十五章　多个实验互相牵连时，怎样控制错误发现"
+    },
+    {
+      "id": "selective-inference-for-gaussian-winners",
+      "file": "16_selective_inference_for_gaussian_winners.md",
+      "title": "第十六章　先挑成绩最高的，再问这个成绩有多可信"
+    },
+    {
+      "id": "polyhedral-gaussian-pivots-after-selection",
+      "file": "17_polyhedral_gaussian_pivots_after_selection.md",
+      "title": "第十七章　许多选中条件叠在一起，怎样给被选系数做检验"
+    },
+    {
+      "id": "sequential-likelihood-ratio-and-overshoot",
+      "file": "18_sequential_likelihood_ratio_and_overshoot.md",
+      "title": "第十八章　一条一条收读数，证据够了能不能提前停"
+    },
+    {
+      "id": "sequential-information-lower-bounds",
+      "file": "19_sequential_information_lower_bounds.md",
+      "title": "第十九章　只看“通过或不通过”，一共花了多少信息"
+    },
+    {
+      "id": "equivalence-noninferiority-and-tost",
+      "file": "20_equivalence_noninferiority_and_tost.md",
+      "title": "第二十章　没有发现差异，和已经足够接近，是两个问题"
+    },
+    {
+      "id": "partial-conjunction-and-replication-counts",
+      "file": "21_partial_conjunction_and_replication_counts.md",
+      "title": "第二十一章　一项研究做出了结果，离“至少复现两次”还有多远"
+    },
+    {
+      "id": "online-fdr-lond-and-harmonic-reshaping",
+      "file": "22_online_fdr_lond_and_harmonic_reshaping.md",
+      "title": "第二十二章　检验一条一条到来，错误发现这本账怎样记"
+    },
+    {
+      "id": "e-lond-optional-reporting-and-async-tests",
+      "file": "23_e_lond_optional_reporting_and_async_tests.md",
+      "title": "第二十三章　检验互相依赖，为什么换一种证据仍能按时报告"
+    },
+    {
+      "id": "stratified-conditional-exact-odds-tests",
+      "file": "24_stratified_conditional_exact_odds_tests.md",
+      "title": "第二十四章　保留组内比较，再合并多个精确检验"
+    },
+    {
+      "id": "stratified-conditional-likelihood-e-processes",
+      "file": "25_stratified_conditional_likelihood_e_processes.md",
+      "title": "第二十五章　逐层收数据，证据什么时候可以上报"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -59,6 +59,36 @@
       "file": "09_fermi_sea_sine_kernel_and_number_fluctuations.md"
     },
     {
+      "id": "canonical-bose-fluctuations-in-three-dimensions",
+      "title": "第十章　三维盒里的凝聚密度已稳定，为何涨落仍不是高斯",
+      "file": "10_canonical_bose_fluctuations_in_three_dimensions.md"
+    },
+    {
+      "id": "bose-critical-window-and-conditioned-fluctuations",
+      "title": "第十一章　余量和涨落差不多大时，截断怎样改写凝聚分布",
+      "file": "11_bose_critical_window_and_conditioned_fluctuations.md"
+    },
+    {
+      "id": "thermal-fermi-kernel-and-finite-temperature-boundary-variance",
+      "file": "12_thermal_fermi_kernel_and_finite_temperature_boundary_variance.md",
+      "title": "第十二章　温度大于零时，区间粒子数留下多少边界涨落"
+    },
+    {
+      "id": "low-temperature-fermi-number-variance-crossover",
+      "file": "13_low_temperature_fermi_number_variance_crossover.md",
+      "title": "第十三章　温度趋零而窗口变长，哪一种方差先占上风"
+    },
+    {
+      "id": "four-dimensional-bose-logarithmic-gaussian-fluctuations",
+      "file": "14_four_dimensional_bose_logarithmic_gaussian_fluctuations.md",
+      "title": "第十四章　四维盒为什么多出一个对数，却回到高斯涨落"
+    },
+    {
+      "id": "high-dimensional-bose-gaussian-condensate-windows",
+      "file": "15_high_dimensional_bose_gaussian_condensate_windows.md",
+      "title": "第十五章　五维以上的方差密度与正则凝聚窗口"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

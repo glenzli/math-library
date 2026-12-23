@@ -59,6 +59,66 @@
       "title": "第九章　把局部零集变成首一多项式"
     },
     {
+      "id": "cauchy-green-and-local-dolbeault-exactness",
+      "file": "10_cauchy_green_and_local_dolbeault_exactness.md",
+      "title": "第十章　Cauchy–Green 算子与局部 Dolbeault 正合性"
+    },
+    {
+      "id": "compact-dbar-solutions-and-hartogs-extension",
+      "file": "11_compact_dbar_solutions_and_hartogs_extension.md",
+      "title": "第十一章　紧支撑方程与 Hartogs 延拓"
+    },
+    {
+      "id": "bergman-spaces-and-explicit-reproducing-kernels",
+      "file": "12_bergman_spaces_and_explicit_reproducing_kernels.md",
+      "title": "第十二章　用全域的平方积分重现一个点的函数值"
+    },
+    {
+      "id": "bergman-invariant-ball-and-polydisk",
+      "file": "13_bergman_invariant_ball_and_polydisk.md",
+      "title": "第十三章　一个核的行列式，为什么能分辨球和多圆盘"
+    },
+    {
+      "id": "complete-hartogs-pseudoconvexity",
+      "file": "14_complete_hartogs_domains_and_psh_exhaustion.md",
+      "title": "第十四章　完全 Hartogs 域：圆盘纤维的半径能怎样变化"
+    },
+    {
+      "id": "weighted-hartogs-bergman-kernel",
+      "file": "15_weighted_hartogs_kernels_and_ellipsoids.md",
+      "title": "第十五章　纤维圆盘的 Bergman 核怎样化成带权核"
+    },
+    {
+      "id": "hardy-spaces-polydisk-and-torus-boundary",
+      "file": "16_hardy_spaces_polydisk_and_torus_boundary.md",
+      "title": "第十六章　不进圆盘里积分，只量边界，能看住一个全纯函数吗"
+    },
+    {
+      "id": "spherical-monomials-and-ball-szego-kernel",
+      "file": "17_spherical_monomials_and_ball_szego_kernel.md",
+      "title": "第十七章　从环面换成单位球面，为什么重现核不再逐坐标相乘"
+    },
+    {
+      "id": "caratheodory-kobayashi-ball-distances-and-discs",
+      "file": "18_caratheodory_kobayashi_ball_distances_and_discs.md",
+      "title": "第十八章　全纯映射不拉长距离，球里怎样把这个距离量出来"
+    },
+    {
+      "id": "polydisk-metrics-and-origin-fixing-automorphisms",
+      "file": "19_polydisk_metrics_and_origin_fixing_automorphisms.md",
+      "title": "第十九章　多圆盘的最大值尺怎样限制全纯自同构"
+    },
+    {
+      "id": "global-laurent-series-and-logarithmic-convex-extension",
+      "file": "20_global_laurent_series_and_logarithmic_convex_extension.md",
+      "title": "第二十章　Laurent 系数为何会把多圆环的缺口填上"
+    },
+    {
+      "id": "reinhardt-holomorphic-hulls-and-boundary-obstructions",
+      "file": "21_reinhardt_holomorphic_hulls_and_boundary_obstructions.md",
+      "title": "第二十一章　对数凸的圆环域，边界为什么不能再填"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

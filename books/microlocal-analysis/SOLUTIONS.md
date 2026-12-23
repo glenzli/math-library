@@ -603,3 +603,375 @@ $$
 **练习 9.5 题解。** 直接时间积分给 $u(t,x)=t\delta_0(x)$。在 $t=0$ 固定时刻，它是零空间分布，空间波前为空；在 $t\ne0$ 时则有空间点质量的全部方向。作为时空分布，$\operatorname{WF}(1\otimes\delta_0)$ 由乘积窗计算，等于 $\{(t,0;0,\xi):\xi\ne0\}$。乘以 $t$ 不会扩大波前，且在 $t\ne0$ 不改变它；波前集是闭集，所以这些点的 $t\to0$ 极限仍在波前内。故时空波前在 $(0,0)$ 仍有 $(0,\xi)$，而空间初值并没有这些奇性。这里是奇异源把奇性输入了方程。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 令 $L$ 为以两法向作行的 $2\times2$ 矩阵，$Lx=(\ell_1(x),\ell_2(x))$。两线不同使 $L$ 可逆，交点处不能有一对相反的平行法向，所以判据成立。选一维逼近核 $\rho_1,\rho_2$，在原坐标中用二维核 $|\det L|\rho_1(\ell_1(x))\rho_2(\ell_2(x))$ 及其缩放；它积分为一。以 $z=Lx$ 作变量变换后，这是 $z$ 坐标中的分离变量平滑，两个分布变成 $\delta(z_1)$、$\delta(z_2)$ 的函数逼近，即 $(\rho_1)_\epsilon(z_1),(\rho_2)_\epsilon(z_2)$。故两者乘积对测试函数 $\phi$ 的配对极限为
+$$
+\lim_{\epsilon\downarrow0}|\det L|^{-1}\int
+  (\rho_1)_\epsilon(z_1)(\rho_2)_\epsilon(z_2)\phi(L^{-1}z)\,dz
+=|\det L|^{-1}\phi(0).
+$$
+所以分布等于 $|\det L|^{-1}\delta_{(0,0)}$，缩放任一法向会改变该系数；若使用单位法向，绝对行列式是两法向夹角的正弦绝对值。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 对任意测试函数，$\langle f\delta_0,\phi\rangle=f(0)\phi(0)$，所以 $f\delta_0=f(0)\delta_0$。非零系数时，在零点的每扇局部窗下变换为同一个非零常数，正负两个方向均为波前；零系数时分布为零，波前为空。$f$ 光滑意味着唯一可进入锥和的 $f$ 频率是 $0$，所以定理的上界仍是 $\operatorname{WF}(\delta_0)$；例如取 $f(x)=x$ 就有严格包含。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 积分表示给出 $\langle (\epsilon-ix)^{-1},\phi\rangle=\int_0^\infty e^{-\epsilon r}\widehat\phi(-r)\,dr$。固定 $\epsilon>0$ 可由绝对可积交换积分；然后用 $\widehat\phi$ 的快降取极限，且所得配对受有限阶半范数控制，故定义了分布 $u$。在远离原点的紧集，光滑函数及其导数收敛到 $i/x$ 的对应项，所以这些位置无波前。在任一原点附近恒一的紧窗 $\chi$ 下，
+$$
+\widehat{\chi u}(\eta)
+=\int_0^\infty\widehat\chi(\eta-r)\,dr
+=\int_{-\infty}^{\eta}\widehat\chi(s)\,ds .
+$$
+当 $\eta\to-\infty$，该尾积分任意阶快降；当 $\eta\to+\infty$，由 Fourier 反演，它趋于 $2\pi\chi(0)=2\pi$，不快降。故 $\operatorname{WF}(u)=\{(0;\xi):\xi>0\}$。自己与自己的坏方向同向，不会出现对向抵消，因此 $u^2$ 满足判据。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 记 $u_\epsilon=(\epsilon-ix)^{-1}$。对一扇紧窗 $\chi$，
+$$
+\widehat{\chi u_\epsilon}(\eta)
+=\int_0^\infty e^{-\epsilon r}\widehat\chi(\eta-r)\,dr .
+$$
+这族函数在全轴一致由 $\|\widehat\chi\|_{L^1}$ 控制，在负半轴一致由快降尾积分 $\int_{-\infty}^\eta|\widehat\chi(s)|ds$ 控制，而且逐点收敛到 $\widehat{\chi u}$。可取两个坏锥均为非负半轴，引理 10.1 的支配估计对所有 $\epsilon$ 统一成立。故 $(\chi u_\epsilon)^2$ 的测试配对以双 Fourier 积分表示，受控收敛到定理 10.2 对 $\chi u$ 与自身定义的乘积。在 $\chi=1$ 的测试区域，其极限就是 $u^2$。另一方面光滑恒等式 $u_\epsilon'=i u_\epsilon^2$ 和分布求导连续性给 $u_\epsilon^2\to -i u'$。局部覆盖即得全局恒等式。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 命题 5.5 给出 $\operatorname{WF}(\partial_\ell u)\subset\operatorname{WF}(u)$ 和 $v$ 的相应包含，所以右侧仍满足判据。在紧测试支撑附近用相同截断和紧支撑光滑核平滑 $u,v$；对充分小的平滑尺度，截断在测试支撑的邻域是 $1$。在那里求导和平滑交换（截断导数项离开测试区域，被紧核隔开）。对两个平滑函数应用通常的 Leibniz 公式；两项右侧各按定理 10.2 收敛到相应的分布乘积，左侧的导数也按分布求导的连续性收敛。最后对小窗拼合，得结论。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 乘上 $\beta$ 后，测试配对就是 $\int a(x)\beta(x,h(x))\phi(x,h(x))\,dx$。对紧 $K\subset X$，图像 $\{(x,h(x)):x\in K\}$ 是紧集；乘法后支撑是原支撑的闭子集，所以与 $K\times Y$ 的交仍是紧集。用对该图像恒一的纤维窗定义投影，得到 $p_*(\beta u)(x)=a(x)\beta(x,h(x))$。光滑性也直接可见。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 导数的支撑不超出 $\operatorname{supp}u$，仍正合。给定测试函数 $\phi(x)$，选对其紧支撑上方的纤维支撑恒一的 $\theta(y)$。对 $x_\ell$ 求导的配对为 $-\langle u,(\partial_{x_\ell}\phi)\theta\rangle=-\langle p_*u,\partial_{x_\ell}\phi\rangle$，因为 $\partial_{x_\ell}\phi$ 的支撑仍含在原支撑中；对 $y_k$ 求导则为 $-\langle u,\phi\,\partial_{y_k}\theta\rangle=0$，因测试函数恰在 $\operatorname{supp}u$ 附近为零。现在取 $w=\partial_y(\delta(x)\rho(y))=\delta(x)\rho'(y)$；投影为零。而只要 $\rho'(y_0)\ne0$，就是支撑在 $x=0$ 上的非零平面密度，在 $(0,y_0)$ 的波前有 $(\xi,0)$、$\xi\ne0$（第五章例 5.6）。故投影波前的右端非空，包含严格。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 对每个测试函数，$\langle p_*u,\phi\rangle=\int y\rho(y)\phi(y^2)\,dy=0$，因为被积函数是奇函数且积分绝对收敛。对足够小的 $y>0$，源密度 $y\rho(y)=y\ne0$，因此源波前含 $(y^2,y;1,-2y)$。取 $y\downarrow0$ 并用波前的闭性，得到 $(0,0;1,0)$ 也在源波前中。系数在折叠点恰好为零，不会自动让那里变成波前的开空缺。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** $y\mapsto y^3$ 严格单调且每个非零 $x$ 只有一个逆像。分别在两个半轴替换得到
+$$
+p_*u(x)=\frac{a(\sqrt[3]x)}{3|x|^{2/3}}\qquad (x\ne0).
+$$
+该式局部可积，原积分在单点 $y=0$ 无质量，故无额外点质量。它在零点两侧均以指数 $-2/3$ 发散，因此在零点不光滑；由于它是实分布，按实截断的共轭对称，正负两个非零方向都属于原点的波前。相比之下，平方折叠在 $x>0$ 有两个逆像、在 $x<0$ 没有逆像，且尖峰指数为 $-1/2$。几何上三次曲线法向 $(1,-3y^2)$ 也只在 $y=0$ 成为水平方向。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 取非负 $\rho\in C_c^\infty(\mathbb R)$ 积分为一，令 $u(x,y)=\rho(y-1/(1-x))$ 对 $x<1$，而对 $x\ge1$ 令其为零。任取有限 $y_*$，当 $x\to1-$ 时纤维中心趋于 $+\infty$，故 $u$ 在 $(1,y_*)$ 的某邻域内恒零，拼接光滑。平移不改积分，故 $x<1$ 时积分为一，否则为零。任选 $\rho(y_0)>0$，则点 $(1-1/j,j+y_0)$ 在支撑中，而第一坐标留在紧区间 $[0,1]$，第二坐标无界。这违背正合性；命题 11.1 的假设不成立，所以光滑函数出现非光滑纤维积分并非反例于该命题。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 写 $d(x)=1+2\alpha x$，在 $[-1,1]$ 上 $d\ge 1-2\alpha_*>0$。分部积分两次，绝对值至多为 $\lambda^{-2}\|T^2 a\|_1$，其中 $Tf=(f/d)'$，商及导数延零，不产生端点项。直接计算
+$$
+T^2 a=\frac{a''}{d^2}-\frac{3(2\alpha)a'}{d^3}+\frac{3(2\alpha)^2 a}{d^4}.
+$$
+把分母分别用下界的二、三、四次方控制，分子中的 $|\alpha|$ 用 $\alpha_*$ 控制，给出与 $\alpha$ 无关的 $L^1$ 界。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 在命题 12.2 取 $\sigma=1$。常数项为零，下一项为
+$$
+\int e^{i\lambda y^2/2}b(y)\,dy
+=\frac{i\sqrt{2\pi}\,e^{i\pi/4}\,b''(0)}{2\lambda^{3/2}}
++O(\lambda^{-5/2}).
+$$
+所给非零条件保证此项不消失。比如仅有 $b'(0)\ne0$ 还不能得到次项：二次相位核是偶函数，会消去振幅的奇部。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 完成平方后取 $y=x+\mu/2$，振幅成为 $b_\mu(y)=a(y-\mu/2)$，并有
+$$
+I(\lambda)=e^{-i\lambda\mu^2/4}
+\int e^{i\lambda y^2} b_\mu(y)\,dy.
+$$
+写成命题 12.2 的形式（将其中频率取为 $2\lambda$），得到首项 $\sqrt{\pi/\lambda}\,e^{i\pi/4-i\lambda\mu^2/4}a(-\mu/2)$。在精确 Fourier 恒等式中，以 $|e^{-it}-1|\le |t|$ 估计取首项的误差；因 $|\widehat b_\mu|=|\widehat a|$，余项至多为 $\sqrt{\pi/\lambda}(8\pi\lambda)^{-1}\int \xi^2|\widehat a(\xi)|\,d\xi$。这与 $\mu$ 无关，即使驻点落在支撑之外也成立。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** $\phi'(x)=x(x^2-1)$，$\phi''(x)=3x^2-1$。原点的相位为 $0$、二阶导数为 $-1$，贡献 $\sqrt{2\pi/\lambda}e^{-i\pi/4}$。两个非零点的相位均为 $-1/4$、二阶导数均为 $2$，各贡献 $\sqrt{\pi/\lambda}e^{-i\lambda/4+i\pi/4}$。所以
+$$
+I(\lambda)=\sqrt{\frac{2\pi}{\lambda}}\,e^{-i\pi/4}
++2\sqrt{\frac{\pi}{\lambda}}\,e^{-i\lambda/4+i\pi/4}
++O(\lambda^{-3/2}).
+$$
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 直接积分得 $(e^{i\lambda}-1)/(i\lambda)$。取 $\lambda=(2j+1)\pi$，绝对值就是 $2/\lambda$，所以连 $O(\lambda^{-2})$ 都不成立。反例不是相位出现驻点：$\phi'$ 恒为 $1$；而是矩形窗的两处跳跃带来端点贡献。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 替换 $r=u^3/3$ 给 $du=3^{-2/3}r^{-2/3}\,dr$，所以
+$$
+\operatorname{Ai}(0)=\frac{3^{-2/3}}{\pi}
+\int_0^\infty r^{-2/3}\cos r\,dr .
+$$
+实部计算可用 $e^{-\epsilon r}$ 阻尼。Gamma 积分对实 $w>0$ 给 $\int_0^\infty r^{-2/3}e^{-wr}\,dr=\Gamma(1/3)w^{-1/3}$，两端在 $\operatorname{Re}w>0$ 全纯，故可取 $w=\epsilon-i$，其中幂分支在实正轴取正。去掉阻尼时，在有限区间用局部可积的 $r^{-2/3}$ 支配；在 $r\ge R$ 用分部积分，因为 $r^{-2/3}e^{-\epsilon r}$ 正且单调递减，尾部一致至多 $2R^{-2/3}$。于是
+$$
+\operatorname{Ai}(0)=\frac{\Gamma(1/3)\cos(\pi/6)}{3^{2/3}\pi}>0.
+$$
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** $a(-\sqrt{s})=a(\sqrt{s})$，括号中的指数互为共轭，因此
+$$
+I(\lambda,s)= 2\sqrt{\frac{\pi}{\lambda\sqrt{s}}}\,a(\sqrt{s})
+\cos\left(\frac{2}{3}\lambda s^{3/2}-\frac{\pi}{4}\right)
++O_s(\lambda^{-3/2}).
+$$
+在正驻点 $\sqrt{s}$，相位值为负而二阶导数为正，所以相位值的项是 $-i(2/3)\lambda s^{3/2}$，Fresnel 因子却是 $e^{+i\pi/4}$，合并后余弦里的偏移是 $-\pi/4$（余弦为偶函数）。负驻点给相反角度。若 $a$ 复值，是这两个指数互为共轭，不要求两个完整贡献互为共轭。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 因 $\partial_u(e^{iu^3/3})=iu^2e^{iu^3/3}$，对称截尾积分为
+$$
+\frac{e^{iR^3/3}-e^{-iR^3/3}}{i}=2\sin(R^3/3).
+$$
+可令 $R^3/3=2\pi n+\pi/2$ 或 $2\pi n+3\pi/2$ 取得不同的子列极限，所以连对称极限都不存在。振幅和导数满足增长指数 $d=2$ 的估计，但分部积分的远端项绝对值不再衰减；这正是开边界的原因。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 驻点附近位移 $h$ 的二次项绝对值是 $\lambda\sqrt{s}\,h^2$，所以宽度为 $(\lambda\sqrt{s})^{-1/2}=\lambda^{-1/2}s^{-1/4}$。间距与宽度之比为 $2\lambda^{1/2}s^{3/4}$；同阶意味着 $s\asymp\lambda^{-2/3}$。当比值很小或只有数量级一，不能把两个二次邻域当成彼此隔开的局部对象。这个比较本身不给出任何积分的余项界，仍需定理 13.2 的统一尾估计来证明过渡区公式。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 写 $\delta=\lambda^{-1/3}$，则 $\lambda^{2/3}I$ 是振幅 $\delta^{-1}a(\delta u)$ 的三次振荡积分。由 $a(0)=0$，此振幅的绝对值至多是 $\|a'\|_\infty|u|$，其导数绝对值至多 $\|a'\|_\infty$。因此对有界 $z$，引理 13.1 用 $d=1$ 给 $O(1/R)$ 的一致尾上界；极限振幅 $a'(0)u$ 也如此。在任一固定 $[-R,R]$ 上，$\delta^{-1}a(\delta u)$ 一致收敛到 $a'(0)u$。先取 $R$ 控尾再取 $\delta\downarrow0$，便统一收敛到 $a'(0)\int_\mathbb R u e^{i\psi_z(u)}\,du$。
+
+另一方面，令 $A_R(z)=\int_{-R}^R e^{i\psi_z(u)}du$。它的导数是 $-i$ 乘带振幅 $u$ 的截尾积分。引理 13.1 对 $B=1$ 和 $B=u$ 分别给出 $A_R$ 和 $A_R'$ 的局部一致收敛，由微积分基本定理可对极限求导。因 $\lim_R A_R(z)=2\pi\operatorname{Ai}(-z)$，得到
+$$
+\int_\mathbb R u e^{i\psi_z(u)}\,du
+=i\,\frac{d}{dz}\big(2\pi\operatorname{Ai}(-z)\big)=-2\pi i\,\operatorname{Ai}'(-z).
+$$
+这证明所给极限；此处的负号来自 $-z$，并非任选符号。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解。** 记 $Db=(1/i)b'$。乘积法则给 $D(bu)=bDu+(Db)u$，再求一次得 $D^2(bu)=bD^2u+2(Db)Du+(D^2b)u$。$d(x)$ 本身放在微分算子的左边，故 $[dD,M_b]u=d(Db)u$，合计
+$$
+[A,M_b]u=2(Db)Du+\bigl(D^2b+d\,Db\bigr)u.
+$$
+左符号为 $a(x,\xi)=\xi^2+d(x)\xi$。从 (14.3) 减掉 $ba$ 后，只余一阶项 $(2\xi+d)Db$ 和二阶项 $\tfrac12(2)D^2b$，更高频率导数全为零。按左量子化解释 $\xi$，恰得同样的表达。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解。** 直接有 $\widehat{bu}(\zeta)=\widehat u(\zeta-\eta_0)$。在 $\operatorname{Op}(a)(bu)$ 的积分中令 $\zeta=\xi+\eta_0$，其左符号为 $e^{ix\cdot\eta_0}a(x,\xi+\eta_0)$。减掉 $b\operatorname{Op}(a)$，得到
+$$
+e^{ix\cdot\eta_0}\int_0^1\eta_0\cdot\partial_\xi a(x,\xi+t\eta_0)\,dt .
+$$
+沿固定偏移，$\langle\xi+t\eta_0\rangle/\langle\xi\rangle$ 夹在只依赖 $\eta_0$ 的正数之间。每次 $\xi$ 导数仍降一阶；$x$ 导数打到指数只带固定常数。所以该符号满足通常的统一 $m-1$ 阶估计，尽管这个振荡乘子没有定理 14.2 要求的空间无穷远结构。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解。** $a(\xi)=(1+\xi^2)^{-1}$ 是 $-2$ 阶乘子，$\partial_\xi a=-2\xi/(1+\xi^2)^2$。首个交换项是 $(\partial_\xi a)Db=2i\xi b'(x)/(1+\xi^2)^2$，阶数为 $-3$；(14.4) 的余项属 $\mathcal A^{-4}$。因此整个交换子为至多 $-3$ 阶，由引理 14.1 把 $H^{-1}$ 有界地映到 $H^{(-1)-(-3)}=H^2$。这比仅有一个 $-2$ 阶滤波器的输出多一阶。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解。** 在 (14.2) 中，积分项空间快降，非快降部分只有 $b_\infty a_\infty$。左乘符号 $ba$ 的非快降部分也是它，因而交换子的无穷远乘子部分为零。若两个无穷远值均为一，$AM_b-I$ 即只剩空间快降部分。空间快降并不等于高频平滑：取 $a=1$、$b=1+b_0$ 且 $b_0$ 非零光滑紧支撑。此时 $AM_b-I=M_{b_0}$，符号只是 $b_0(x)$；在任一 $b_0(x)\ne0$ 的点，它不会随 $|\xi|$ 增大而变小，甚至不属于负阶符号类。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解。** $\xi=0$ 时，(14.2) 是 $(1+\eta^2)^{-1}\widehat b(\eta)$ 的逆变换。根据第八章所用的变换对，它等于
+$$
+c(x,0)=\frac12\int_{\mathbb R}e^{-|x-y|}b(y)\,dy .
+$$
+指数核在每个有限距离都严格为正，而非负、非零且连续的 $b$ 在正测集上为正，故 $c(x,0)>0$ 对所有 $x$ 成立。即使输入是局部窗，滤波仍可把平滑的影响送到窗外；这个例子说明为什么选取支持合成的符号类时保留快降而不强行要求紧支撑。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解。** $p=1+|\xi|^2$，左右两项都是 Fourier 乘子，它们的合成没有位置导数，故
+$$
+g_0\#p-1=\chi-1+\chi|\xi|^{-2}.
+$$
+第一项在有界频率上，属任意负阶；第二项在零附近为零，高频按 $|\xi|^{-2}$ 衰减，属于 $-2$ 阶。这里不是一般的 $-1$ 阶粗估计：遗漏的最低项是常数，而且没有系数变化带来的 $-1$ 阶项。由于 $p$ 在所有实频上都正，精确逆的符号可取 $(1+|\xi|^2)^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解。** 高频处 $g_0=1/(b\xi^2)$、$p_m=b\xi^2$。逐项相乘得到 $g_0p-1=a/(b\xi)+c/(b\xi^2)$。第一复合项中，$\partial_\xi g_0=-2/(b\xi^3)$ 乘 $D_x p_m=(Db)\xi^2$，给 $-2Db/(b\xi)$；和低阶符号位置导数的积只有 $-2$ 阶或更低。因此 $-1$ 阶项是 $(a-2Db)/(b\xi)$。取 $d_1=-\chi(\xi)(a-2Db)/(b^2\xi^3)$，并在零附近定义为零。它属于 $\mathcal A^{-3}$，其最高乘积 $d_1p_m$ 正好抵消该项，而合成的附加项至多 $-2$ 阶。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解。** $s+m=1+2=3$。窗每缩一次，$Q_1$ 将交换子造成的 $m-1$ 阶损失补回 $m$ 阶，净赚一阶；同时 $Q_1$ 作用在已知右端所给的最高阶就是 $3$。因此从 $t=-3$ 依次得到 $-2,-1,0,1,2,3$，共需缩六次。每次都在新的、仍有原点邻域的窗上，不能声称一次截断就消去前一窗未知的全部低阶项。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解。** 取值在 $[0,1]$ 的 $\psi\in C_c^\infty(\mathbb R^2)$，在原点的小邻域恒为一，支撑留在 $|x_1|<1$ 的带内。把两个二阶系数延拓为 $1+\psi x_1^2$ 与 $2+\psi x_1$，一阶系数保持为一；这正是以原点系数为外部常数。主符号为 $(1+\psi x_1^2)\xi_1^2+(2+\psi x_1)\xi_2^2$，两系数都不小于一，因此在全空间不小于 $|\xi|^2$，满足 (15.2)。原方程在 $\psi=1$ 区域不变，应用定理 15.2，在那里从局部 $H^{-1}$ 的右端得到 $u\in H^1_{\mathrm{loc}}$。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解。** 在一个跨过 $x_1=0$ 的矩形上取 $u(x)=\mathbf1_{\{x_1>0\}}$。它与 $x_2$ 无关，故作为分布有 $D_2^2u=0$，但它在 $x_1=0$ 跳跃。主符号为 $\xi_2^2$，在所有 $\xi_2=0,\xi_1\ne0$ 的频率方向为零；这些方向正包括跳跃面的法线。构造 $g_0=\chi/p_m$ 时，径向截断只去掉低频，不能去掉这些方向上的高频零点，因此全方向倒数和 (15.2) 的下界在第一步就不存在。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 先对 $x$ 积分，得到 $(2\pi/a)^{1/2}e^{-t^2y^2/(2a)}$，再乘 $e^{-b_0y^2/2}$ 对 $y$ 积分，得 $2\pi/\sqrt{t^2+ab_0}$。原点振幅为一。旋转到正、负二次坐标后，微分算子在原坐标是 $D_J=2\partial_x\partial_y$，所以 $D_J b(0)=0$，$D_J^2 b(0)=4\partial_{xx}\partial_{yy}b(0)=4ab_0$。式 (16.2) 的归一化系数依次为 $1,0,-ab_0/2$；精确式除以 $2\pi/t$ 后是 $(1+ab_0/t^2)^{-1/2}$，其相同系数来自普通二项展开。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** $x^2+4xy+3y^2=(x+2y)^2-y^2$。取 $u=x+2y,v=y$，坐标变换的绝对行列式为一；形状一正一负，故 Fresnel 相位为 $1$。新振幅在原点仍为 $7$，得 $14\pi/t+O(t^{-2})$。直接在原坐标取 Hessian 的绝对行列式也得 $1$，但仅有行列式数值不能代替核对相位。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** $\partial_{x_1}e^{it\phi}=it(1+x_2)e^{it\phi}$。分母不依赖 $x_1$，且在支撑上 $|1+x_2|\ge2/3$，所以逐次分部积分给
+$$
+I(t)=\frac{(-1)^N}{(it)^N}\int e^{it\phi}(1+x_2)^{-N}\,\partial_{x_1}^Na\,dx,
+\qquad |I(t)|\le \left(\frac{3}{2t}\right)^N\|\partial_{x_1}^Na\|_1.
+$$
+光滑紧支撑让端点项消失；若沿 $x_1$ 使用区间指示函数，第一次分部积分就会读到两端取值。此时不能把普通分片导数等于零理解成积分等于零。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 驻点为 $(-1,0),(1,0)$，相位依次为 $2/3,-2/3$，Hessian 是 $\operatorname{diag}(2x,-1)$，故符号数为 $-2,0$，绝对行列式均为 $2$。因此
+$$
+I(t)=\frac{2\pi}{t\sqrt2}\left[-i e^{2it/3}+e^{-2it/3}\right]+O(t^{-2}).
+$$
+首项抵消当且仅当 $e^{4it/3}=-i$，也就是 $4t/3\equiv-\pi/2\pmod{2\pi}$；只取 $t>0$ 的解。这里相消的是首项，不是断言完整积分在那些频率必为零。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 取 $u=x+x^2,v=y$。在选定的小邻域 $x=(-1+\sqrt{1+4u})/2$，故 $dx/du=(1+4u)^{-1/2}$。新振幅在原点附近就是这个 Jacobian；其 $u$ 二阶导数在原点为 $12$，$v$ 二阶导数为零。二次型符号数为零，故
+$$
+I(t)=\frac{2\pi}{t}\left[1+\frac{6i}{t}+O(t^{-2})\right].
+$$
+原振幅在驻点附近为常数并不使变换后的振幅为常数；相位的非二次项通过 Jacobian 进入高阶系数，不能简单在原坐标对振幅取 Hessian。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** $C=\{(u,2u)\}$，$F=2x-y$，$|\nabla F|=\sqrt5$，而 $d\mu_C=\sqrt5\,du$。公式给
+$$
+I(t)=\sqrt{2\pi/t}\,e^{i\pi/4}\int_\mathbb R a(u,2u)\,du+O(t^{-3/2}).
+$$
+直接令 $u=x,v=2x-y$，则 $(x,y)=(u,2u-v)$ 的绝对 Jacobian 为一。相位是 $v^2/2$；先对 $v$ 用一维二次驻相，首项的振幅恰为 $a(u,2u)$，再对 $u$ 积分。几何做法的 $\sqrt5$ 长度和法向缩放相消，与直接 Jacobian 一致。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 圆上 $|\nabla F|=r/R=1$，振幅为 $R^2$，周长 $2\pi R$。所以首项为 $2\pi R^3(2\pi/t)^{1/2}e^{i\pi/4}$。用极坐标时置 $v=(r^2-R^2)/(2R)$，有 $r\,dr=R\,dv$，得到
+$$
+I(t)=2\pi R\int e^{itv^2/2}(R^2+2Rv)\chi\!\left(\sqrt{R^2+2Rv}\right)\,dv,
+$$
+振幅只在环对应的开区间内写这条式并向外延零。它在 $v=0$ 附近是线性的，二阶导数为零。因此 $t^{-3/2}$ 项为零，式 (16.2) 取 $N=2$ 至少给余量 $O(t^{-5/2})$。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 临界直线为 $(s,s,s)$。写 $p=(1,0,-1)^\top,q=(0,1,-1)^\top$，$H=pp^\top-qq^\top$。法平面由 $p,q$ 张成；在法平面的一个正交基上，取以这两向量为列的 $2\times2$ 矩阵 $P$，有 $H_N=P\operatorname{diag}(1,-1)P^\top$。其行列式为 $-(\det P)^2=-\det\begin{pmatrix}2&1\\1&2\end{pmatrix}=-3$，故符号数为零。曲线体积 $d\mu_C=\sqrt3\,ds$ 抵消 $\sqrt{|\det H_N|}$，所以
+$$
+I(t)=\frac{2\pi}{t}\int_\mathbb R a(s,s,s)\,ds+O(t^{-2}).
+$$
+也可设 $u=x-z,v=y-z,s=z$，逆变换的绝对 Jacobian 为一，$u,v$ 正好是两个相反方向的二次坐标。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 记 $B_j=\int b_j(x)\,dx>0$。两条直线的相位为 $1,-1$，法向二阶导数分别为 $-1,1$。其首项之和为
+$$
+\left(\frac{2\pi}{t}\right)^{1/2}
+\big[B_1e^{i(t-\pi/4)}+B_2e^{-i(t-\pi/4)}\big].
+$$
+若和为零，两项模必须相同，即 $B_1=B_2$。相等时首项正比于 $\cos(t-\pi/4)$，在且仅在 $t=3\pi/4+m\pi>0$ 时抵消。两条临界线互不相连，不能把它们的常值相位提前合成一份。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** $C=\{y=0\}$，但整个 Hessian 在该直线上为零，核还含法向，违反 (17.1)。先将 $\chi$ 替换为 $1$：新增的振幅 $(1-\chi)e^{-y^4}$ 远离驻点并快速衰减，逐次用 $\partial_y/(4y^3 it)$ 作用在指数上，分部积分后各导数可积、无端点项，故这部分为任意阶衰减。对 $\operatorname{Re}w>0$，
+$$
+\int_\mathbb R e^{-wy^4}\,dy=\frac{\Gamma(1/4)}{2}w^{-1/4}.
+$$
+实数 $w>0$ 时由 $u=wy^4$ 得，双方在右半平面全纯，故同式延拓，分支在正实轴取正。取 $w=1-it$，有 $w^{-1/4}=e^{i\pi/8}t^{-1/4}(1+O(t^{-1}))$。乘 $\int b(x)\,dx$ 后首项系数为 $\Gamma(1/4)e^{i\pi/8}\int b/2$，非零。余维仍是一，但真正平衡的法向距离现在是 $t^{-1/4}$ 而不是 $t^{-1/2}$。
+
+</div>

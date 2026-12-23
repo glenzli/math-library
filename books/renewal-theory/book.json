@@ -69,6 +69,46 @@
       "title": "第十一章　随时去看，为什么容易撞见一段长停留"
     },
     {
+      "id": "fixed-time-semi-markov-limit",
+      "file": "12_fixed_time_semi_markov_limit.md",
+      "title": "第十二章　等到指定时刻，能否看到同一份巡检分布"
+    },
+    {
+      "id": "stationary-semi-markov-clock-and-reversal",
+      "file": "13_stationary_semi_markov_clock_and_reversal.md",
+      "title": "第十三章　怎样从平稳时钟启动，怎样判定倒放"
+    },
+    {
+      "id": "markov-reward-poisson-equation-and-clt",
+      "file": "14_markov_reward_poisson_equation_and_clt.md",
+      "title": "第十四章　每走一站领一份报酬，怎样算出长期波动"
+    },
+    {
+      "id": "semi-markov-occupation-clt-and-random-clock",
+      "file": "15_semi_markov_occupation_clt_and_random_clock.md",
+      "title": "第十五章　把跳转次数换成真实时间后，状态占用怎样波动"
+    },
+    {
+      "id": "finite-support-renewal-exponential-rate",
+      "file": "16_finite_support_renewal_exponential_rate.md",
+      "title": "第十六章　更新概率离稳定值还有多远，看哪一个根最先出现"
+    },
+    {
+      "id": "renewal-exponential-moments-and-abel-bias",
+      "file": "17_renewal_exponential_moments_and_abel_bias.md",
+      "title": "第十七章　间隔有长尾，更新概率还可能指数回稳吗"
+    },
+    {
+      "id": "pareto-renewal-counts-and-stable-fluctuations",
+      "file": "18_pareto_renewal_counts_and_stable_fluctuations.md",
+      "title": "第十八章　平均等待时间还有限，为什么更新计数已经不是正态波动"
+    },
+    {
+      "id": "infinite-mean-renewals-and-inverse-stable-limits",
+      "file": "19_infinite_mean_renewals_and_inverse_stable_limits.md",
+      "title": "第十九章　平均等待时间无穷以后，一段时间里还能更新几次"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

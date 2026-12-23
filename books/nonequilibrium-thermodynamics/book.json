@@ -54,6 +54,46 @@
       "title": "第八章　倾斜生成元与长期涨落对称"
     },
     {
+      "id": "poisson-correctors-and-current-variance",
+      "file": "09_poisson_correctors_and_current_variance.md",
+      "title": "第九章　哪些路径涨落会随观测时间积累"
+    },
+    {
+      "id": "equilibrium-response-and-green-kubo",
+      "file": "10_equilibrium_response_and_green_kubo.md",
+      "title": "第十章　用平衡涨落预测小外力下的净流"
+    },
+    {
+      "id": "cattaneo-heat-flux-and-finite-propagation",
+      "file": "11_cattaneo_heat_flux_and_finite_propagation.md",
+      "title": "第十一章　热流不立刻跟上温差时，热信号走多快"
+    },
+    {
+      "id": "diffusion-limit-and-initial-flux-layer",
+      "file": "12_diffusion_limit_and_initial_flux_layer.md",
+      "title": "第十二章　松弛时间变短时，热方程从哪里出来"
+    },
+    {
+      "id": "joint-occupation-and-flow-large-deviations",
+      "file": "13_joint_occupation_and_flow_large_deviations.md",
+      "title": "第十三章　轨道既要待够时间，也要交够跳跃次数"
+    },
+    {
+      "id": "occupation-contraction-and-reversible-dirichlet-cost",
+      "file": "14_occupation_contraction_and_reversible_dirichlet_cost.md",
+      "title": "第十四章　不记录跳跃以后，停留分布还要付多少代价"
+    },
+    {
+      "id": "doob-driven-jump-process-and-uniform-path-tilts",
+      "file": "15_doob_driven_jump_process_and_uniform_path_tilts.md",
+      "title": "第十五章　Doob 驱动过程与路径倾斜"
+    },
+    {
+      "id": "finite-time-thermodynamic-uncertainty-by-path-information",
+      "file": "16_finite_time_thermodynamic_uncertainty_by_path_information.md",
+      "title": "第十六章　路径信息与有限时间热力学不确定性界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

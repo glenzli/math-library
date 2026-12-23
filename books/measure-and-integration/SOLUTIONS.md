@@ -1094,3 +1094,310 @@ $$
 取 $\boldsymbol1$ 给出等号，所以范数为 $1$。实 Hahn–Banach 定理给出到实 $\ell^\infty$ 的一个保范数延拓 $\Lambda$。若有 $h\in\ell^1$ 表示 $\Lambda$，逐个单位向量 $e_j$ 测试，因 $e_j\in c_0$，得到 $h_j=\Lambda_0(e_j)=0$。于是该权重对 $\boldsymbol1$ 的读数为零，与 $\Lambda(\boldsymbol1)=\Lambda_0(\boldsymbol1)=1$ 矛盾。
 
 </div>
+
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1** 事件 $Y=1$ 的概率为 $1/3$，条件下 $X$ 在 $(0,1/3)$ 均匀，条件均值 $1/6$。$Y=0$ 的概率为 $2/3$，此时 $X$ 在 $(1/3,1)$ 均匀，条件均值 $2/3$；区间是否含端点不改变均匀分布。按概率加权得 $(1/3)(1/6)+(2/3)(2/3)=1/2$，与原变量均值一致。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2** 对 Borel 集 $A$，$\delta_y(A)=\mathbf1_A(y)$ 可测，而且对每个 $y$ 是概率。又 $X=Y$，故 $\int_B\delta_y(A)\,\lambda(dy)=\lambda(A\cap B)=\mathbb P(X\in A,Y\in B)$。因此核满足定义。单点事件的概率为零只说明不能用单点的概率比去定义它；条件分布由对全部可测观测集合 $B$ 的积分等式刻画。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3** 对 $0<y<1$，内层积分 $\int_0^y2\,dx=2y$，故 $Y$ 的密度为 $2y\mathbf1_{(0,1)}(y)$。由密度公式，给定 $Y=y$ 时 $X$ 的密度为 $y^{-1}\mathbf1_{(0,y)}(x)$。其均值是 $y/2$，二阶矩 $y^2/3$，所以方差是 $y^2/3-y^2/4=y^2/12$。在 $y=0$ 等零边缘概率处不使用除法。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4** 新核逐个 $y$ 仍是点质量；对固定 $A$ 它是 $\mathbf1_A(y)$ 在可测单点 $1/2$ 处改成 $\mathbf1_A(100)$，因此可测。该单点的 $\lambda$-质量为零，故任意 $B$ 上的积分与原核相同，验证（15.1）。新旧两个版本确实在这个点的概率测度不同；唯一性要求的是在某个共同零集外作为测度一致，不是逐点一致。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5** 若独立，$\mathbb P(X\in A,Y\in B)=\mathbb P_X(A)\lambda(B)$，故常值核 $\kappa(y,A)=\mathbb P_X(A)$ 满足定义。若有某个常值条件核 $\kappa(y,A)=\mu(A)$，取 $B=S$ 先知 $\mu=\mathbb P_X$，再取任意 $B$ 得边缘乘积式，即独立。对任意另一版本，定理 15.2 给一个共同 $\lambda$-零集，在其外所有 Borel 集上的核值均与常值版本一致。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1** 两条件均值均为 $Y$，所以 $\mathbb E X=\mathbb E Z=\mathbb E Y=1/2$。条件独立给 $\mathbb E[XZ\mid Y]=Y^2$，故 $\mathbb E XZ=1/3$ 而协方差为 $1/3-1/4=1/12$。另抽一个与 $Y$ 独立的均匀变量 $U$，取 $X=Z=\mathbf1_{\{U\le Y\}}$。给定 $Y=y$ 的两个边缘都正确，但联合为一的概率为 $y$，不等于 $y^2$ 对 $0<y<1$ 成立，故不是条件独立拼接。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2** 给定 $Y$，两个独立变号分别以概率 $a,b$ 发生；$X,Z$ 不同恰好在只有一个变号时，所以不一致概率 $a(1-b)+(1-a)b$，与 $Y$ 的取值无关。代入 $a=b=1/4$ 得 $3/8$。两端边缘同为公平 Bernoulli；因为可取同值配对，其一阶搬运距离为零，而黏合方案的期望搬运代价是 $3/8$。黏合保住两段原配对，不替第三段做优化。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3** $T$ 在 $(0,1)$ 上均匀。把 $Y$ 密度在两个半轴分别换元 $y=t$ 和 $y=-t$，得到对 $B\subseteq(0,1)$
+$$
+\mathbb P(Y\in A,T\in B)=\frac12\int_B\big(\mathbf1_A(t)+\mathbf1_A(-t)\big)\,dt.
+$$
+所以 $Y\mid T=t$ 等权取 $t,-t$。因为 $X\mid Y=y$ 的核为 $\delta_{1+y}$，复合得到等权的 $\delta_{1+t},\delta_{1-t}$，其均值为 $1$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4** 给定 $Y=y$ 时，$X,Z$ 都已固定为 $y$，联合核 $\delta_{(y,y)}=\delta_y\otimes\delta_y$，故条件独立。去掉条件后，$\mathbb P(X=1,Z=1)=\mathbb P(Y=1)=1/2$，而 $\mathbb P(X=1)\mathbb P(Z=1)=1/4$。共享的 $Y$ 在未观测时使两者同走，即便观测到它后两端已无剩余依赖。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5** 对 $\rho$ 的定义取 $Y$ 的事件 $N$，并取 $T$ 的全空间，得 $\int \rho(t,N)\,\mathbb P_T(dt)=\mathbb P_Y(N)=0$。被积函数非负，故 $M=\{t:\rho(t,N)>0\}$ 是同一个 $\mathbb P_T$-零集。对 $t\notin M$，两个被积核在 $N^c$ 对所有 $A$ 同时相同，且 $N$ 不承受 $\rho(t,\cdot)$ 质量。故复合积分对所有 $A$ 同时相等，不需要再按 $A$ 作不可数的例外集合并。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 对 $0<u<1/2$，第一次达到高度 $u$ 的点在斜段上，故 $Q(u)=2u$。在 $1/2\le u<1$ 时，斜段从未达到高度 $1/2$，而 $F(1)=1$，所以 $Q(u)=1$。斜段对应 $Q$ 推前的一份密度 $1/2$，剩余半单位质量都压到 $1$；即 $\mu_F=\tfrac12\lambda|_{[0,1]}+\tfrac12\delta_1$。所以 $(1/2,1]$ 有斜段质量 $1/4$ 与原子 $1/2$，共 $3/4$；$[0,1)$ 不含原子，质量为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 若有这样的测度，随着 $n$ 增大，$(-\infty,1/n]$ 递减到 $(-\infty,0]$。前者每个质量均为 $1$，有限测度的从上连续要求后者质量也是 $1$，与 $F(0)=0$ 矛盾。这一矛盾源自 $0$ 处的右极限，改动 $0$ 以外的单个点无法同时改掉整个右极限和函数值。将 $F(0)$ 改为 $1$ 后，所得正是点质量 $\delta_0$ 的累计函数。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 连续斜段的每段增量为区间长度；当且仅当 $1$ 落在该半开区间里时，再减去 $3$。因此由增量公式与唯一性，$\mu_G=\lambda|_{[0,2]}-3\delta_1$。其中 Lebesgue 部分在 $\{1\}$ 上为零，两部分互相奇异，给出 Jordan 正负分解，所以 $|\mu_G|=\lambda|_{[0,2]}+3\delta_1$。总变差为 $2+3=5$，而 $G(2)=-1$、$G(0)=0$，净增量的绝对值仅为 $1$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 表示式给 $\int h\,d\mu_G=\int_0^2 t^2\,dt-3h(1)=8/3-3=-1/3$。另一项为
+$$
+\int_0^2 2tG(t)\,dt=\int_0^2 2t^2\,dt-\int_1^2 6t\,dt=16/3-9=-11/3.
+$$
+相加是 $-4$，等于 $h(2)G(2)-h(0)G(0)=4(-1)-0$。普通导数 $G'$ 几乎处处为 $1$，所以 $\int hG'=8/3$，它漏掉的是跳跃在积分里给出的 $-3h(1)=-3$。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 只取端点 $s,t$ 这一分割即得 $|G(t)-G(s)|\le\operatorname{Var}_{[s,t]}G=|\mu_G|((s,t])$。若 $G$ 在这段单调，那么每个分割的增量都同号（可为零），绝对值之和等于净增量的绝对值。反过来，先设 $G(t)-G(s)\ge0$；若存在 $s\le u<v\le t$ 使 $G(v)<G(u)$，则将 $u,v$ 插入分割并去掉重复端点，绝对增量之和等于净增量加两倍所有负增量的绝对值之和，因而严格更大。故等号排除任意下降，$G$ 非降。若净增量非正，对 $-G$ 作同一判断；零净增量时单调只可能是常数。正负增量抵消，正是绝对总量与净量不相等的原因。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** $[G(x)-G(0)]/x=1/\sqrt{x}$ 随 $x\downarrow0$ 无界，所以 $G$ 不是 Lipschitz 函数。但 $f(t)=1/(2\sqrt t)$（$t>0$，在 $0$ 可任意定值）在 $[0,1]$ 可积，且对每个 $x$ 都有 $\int_0^x f(t)dt=\sqrt{x}=G(x)-G(0)$。于是 $f\lambda$ 与 $\mu_G$ 有完全相同的半开区间增量，由唯一性相等。定理 18.4 给出绝对连续性；上述积分就是重建式。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 记 $\sigma_C$ 为 Cantor 分布。三部分的累计增量相加，给 $\mu_G=\lambda|_{[0,1]}+2\sigma_C-3\delta_{3/4}$。后两项分别集中在 Cantor 零集和单点，故它们的和对 $\lambda$ 奇异；两者也互相奇异，因为 $\sigma_C$ 无原子。由定理 18.3，只有第一项影响普通导数：$G'=1$ 几乎处处，故 $\int_0^1G'=1$。但 $G(1)-G(0)=1+2-3=0$；少掉的不是零，而是奇异部分的净质量 $-1$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 绝对连续时重建式给 $G(x)-G(a)=\int_a^x 0\,dt=0$，对包括端点的每个 $x$ 都成立。反例是正文的 $C$：它非降、无原子因而连续，却从 $0$ 走到 $1$。在 Cantor 集的补集上它局部常数，故普通导数为零，而 Cantor 集本身长度为零。被漏掉的是整个奇异无原子的分布 $\sigma_C$，不可能靠在若干点补跳跃找回。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 对 $x\ne0$，原子进入开区间恰当且仅当 $r>|x|$，这时读数为 $1/(2r)$。上确界由 $r$ 从右趋向 $|x|$ 得 $1/(2|x|)$，因为开区间该值不被取到。在 $x=0$，任何 $r>0$ 都包含原子，读数当 $r\downarrow0$ 发散，故 $\mathcal M\sigma(0)=\infty$。对 $\ell>0$，超水平集为 $(-1/(2\ell),1/(2\ell))$，长度为 $1/\ell$。点态极限 (18.2) 对 $x\ne0$ 成立，因为充分小的区间完全避开原子；对 $x=0$ 却不成立。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 积分直接给 $G_n(x)=\min(nx,1)$，所以极限在 $0$ 等于 $0$、在 $(0,1]$ 等于 $1$。每个 $G_n$ 有可积密度，故绝对连续。取 $\varepsilon=1/2$；无论提出什么 $\delta>0$，择 $1/n<\delta$，仅一条 $[0,1/n]$ 上的增量就等于 $1$，反驳共同预算。用代表元 $f_n(t)=n\mathbf1_{(0,1/n)}(t)$，它对每个固定 $t>0$ 终于为零，在 $0$ 也定为零；故积分极限函数得 $0$，而每份原积分都等于 $1$。丢失的质量集中在左端点附近，不能交换极限与积分。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 枚举 $q_j\in[0,1]\cap\mathbb Q$，选开区间 $I_j\ni q_j$，使 $|I_j|<\varepsilon 2^{-j-1}$。取 $K=[0,1]\setminus\bigcup_{j\ge1}I_j$，它在实线中闭且有界，故紧；被删集合长至多 $\sum_j |I_j|<\varepsilon$。$K$ 上全是无理数，所以限制为连续的零函数。在原区间中，有理数和无理数在任一相对邻域中都出现，取值零与一不可能给同一个连续极限。限制到 $K$ 改变了允许的趋近点，并不改写原来区间上的连续性。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 从 $E_n$ 中取紧集 $F_n$，从 $[0,1]\setminus E_n$ 中取紧集 $G_n$，使 $[0,1]\setminus(F_n\cup G_n)$ 的长度小于 $\varepsilon 2^{-n-1}$。这可用内正则性分别做到。令 $K=\bigcap_{n\ge1}(F_n\cup G_n)$，它是紧集，且余量小于 $\varepsilon$。在每个 $F_n\cup G_n$ 中两块都既开又闭，所以每个 $\mathbf1_{E_n}|_K$ 连续。部分和的统一尾误差至多 $\sum_{n>N}2^{-n}=2^{-N}$，故 $f|_K$ 也是连续函数的一致极限。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 取 $g=1$ 在 $[0,1]$ 上；在 $[-\delta,0]$ 上令 $g=1+x/\delta$，在 $[1,1+\delta]$ 上令 $g=1-(x-1)/\delta$，其余取零。误差只在两条坡道上，每条的 $p$ 次幂积分都是 $\int_0^\delta(t/\delta)^p\,dt=\delta/(p+1)$。因此准确的误差为 $(2\delta/(p+1))^{1/p}$。按 (19.1) 只量两条坡道长度，则给出误差 $p$ 次幂至多 $2\delta$；准确积分更小，因为坡道上实际误差不一直等于一。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 对 $0<\delta<1$，有 $\int_0^\delta x^{-2/3}\,dx=3\delta^{1/3}$，所求范数为 $\sqrt3\,\delta^{1/6}$。如取 $0<\delta<1/2$，选择一个连续截断 $\psi_\delta$，在 $[\delta,1-\delta]$ 上为一，在 $[\delta/2,\delta]$ 与 $[1-\delta,1]$ 线性升降，其他地方为零。令 $g_\delta=\psi_\delta f$，它是紧支撑连续函数；误差平方至多 $3\delta^{1/3}+\delta(1-\delta)^{-2/3}\to0$。另一方面，若 $|g|\le M$ 几乎处处，给任意 $B>0$ 都能在一段正长度的近零区间上使 $f>M+B$，从而 $|f-g|>B$ 几乎处处于该区间。故任何本质有界函数都不能给出有限的本质最大误差。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 逐次选 $n_j$ 使 $|\{|f_{n_j}-f|>2^{-j}\}|<2^{-j}$，其中绝对值外的竖线表示长度。坏事件的尾并长度趋零，所以该子列几乎处处收敛。由 Egorov 定理找可测集 $A$，长度损失小于 $\varepsilon/3$，子列在 $A$ 上一致收敛。再选紧集 $K_*\subseteq A$，损失小于 $\varepsilon/3$。把 $f,f_{n_1},f_{n_2},\ldots$ 统一编号为 $g_j$、$j\ge0$，分别用 Lusin 定理找到紧集 $K_j$，使 $g_j|_{K_j}$ 连续且长度损失小于 $\varepsilon 2^{-j-3}$。最后取 $K=K_*\cap\bigcap_{j\ge0}K_j$；长度损失小于 $2\varepsilon/3+\varepsilon/4<\varepsilon$。各函数的限制连续，而一致收敛从 $A$ 保留到它的子集 $K$。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 取 $A=\bigcup_{m\ge1}\bigcap_{j\ge m}A_j$，即最终一直属于 $A_j$ 的点。若 $x$ 不在 $\bigcup_{k\ge n}(A_k\triangle A_{k+1})$ 中，那么它从第 $n$ 项起不再改变成员关系，故 $x\in A$ 当且仅当 $x\in A_n$。因此
+$$
+\mu(A_n\triangle A)\le\sum_{k\ge n}\mu(A_k\triangle A_{k+1})\le\sum_{k\ge n}2^{-k}=2^{1-n}.
+$$
+构造无需把最终成员关系未稳定的点另外指定，因为这些点已被每个尾并覆盖，其测度为零。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 对连续 $g$，
+$$
+\left|n\int_0^{1/n}g(t)\,dt-g(0)\right|
+\le\sup_{0\le t\le1/n}|g(t)-g(0)|\longrightarrow0 .
+$$
+取 $E=\bigcup_{k\ge1}(a_{2k+1},a_{2k}]$ 和 $n_j=1/a_j=2^{2^j}$。当 $j$ 偶且足够大，$(a_{j+1},a_j]$ 整段属于 $E$，故 $\nu_{n_j}(E)\ge1-a_{j+1}/a_j$，而上界为一。若 $j$ 奇，该段完全不属于 $E$（端点不影响积分），于是 $\nu_{n_j}(E)\le a_{j+1}/a_j$。比值 $a_{j+1}/a_j\to0$，两条子列分别趋于一与零。只对连续函数收敛，并不能替换定理里的逐可测集收敛。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 对任意区间 $[a,b]\subseteq[0,1]$，积分为 $[\cos(2\pi na)-\cos(2\pi nb)]/(2\pi n)$，趋于零，所以有限个区间指标的线性组合测试也收敛到零。对任意 $g\in L^\infty([0,1])$，将它视为可积函数，先用上一章的连续函数逼近到任意小 $L^1$ 误差；连续函数在紧区间上一致连续，再用有限区间阶梯函数 $h$ 近似。因此可令 $\|g-h\|_1$ 任意小。由于 $|f_n|\le1$，用 $h$ 替代测试函数的积分误差至多 $\|g-h\|_1$，得到 $\int f_n g\to0$。可是 $|f_n|$ 的 $n$ 个完整周期的积分总和为 $2/\pi$，不趋于零，故不强收敛。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 推论证明中先得 $C=\sup_n\|f_n\|_1<\infty$，并把 (20.2) 应用于 $\nu_n=f_n\mu$。给定 $\varepsilon>0$，取相应的统一 $\delta$。Markov 不等式给 $\mu\{|f_n|>R\}\le C/R$，一旦 $R>C/\delta$，这些集合上的绝对值积分就同时小于 $\varepsilon$。而习题 20.2 中每项 $L^1$ 范数都是一；当 $n>R$，尾集包含整段 $(0,1/n)$，相应的绝对值积分仍为一。仅仅限制总范数没有排除小集合上的集中。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 弱收敛允许对每个可测 $A$ 用 $\mathbf1_A$ 测试，所以 $\nu_n=f_n\mu$ 满足定理 20.2。给定 $\varepsilon>0$，取 $\eta>0$ 足够小，使 $\eta\mu(X)<\varepsilon/3$。再为 (20.2) 以及 $f$ 的积分绝对连续性选同一个 $\delta>0$，使小于 $\delta$ 的集合上的 $\int|f_n|$ 和 $\int|f|$ 分别小于 $\varepsilon/3$。依测度收敛保证充分大的 $n$ 有 $\mu(E_n)<\delta$，其中 $E_n=\{|f_n-f|>\eta\}$。于是
+$$
+\|f_n-f\|_1
+\le\int_{E_n}|f_n|\,d\mu+\int_{E_n}|f|\,d\mu+
+    \eta\mu(X)<\varepsilon .
+$$
+两种收敛各管一件事：依测度让大误差集缩小，弱收敛经 (20.2) 排除了质量集中到这些小集上的情况。
+
+</div>
+
+## 第二十一章
+
+[返回章末习题](21_pettis_measurability_bochner_integral_and_variation.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 两个半区间的积分分别是 $(1/2,0)$ 和 $(-1/2,0)$，其和为零。每点的向量范数为一，因此定理 21.3 给全区间总变差一。将区间按前半、后半分成两块（公共端点任归一边），分割和为两次 $1/2$ 的和，即一，达到这个总变差。若只用整个区间一块，得到的是 $\|0\|=0$，所以确实需要让两个相反方向先分开。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 取 $s_N=\sum_{n=1}^N e_n\mathbf1_{I_n}$。这些简单函数逐点趋近 $f$（端点零集除外），并且 $\int\|f-s_N\|=\sum_{n>N}2^{-n}=2^{-N}$，所以 Bochner 可积。积分是
+$$
+\lim_{N\to\infty}\sum_{n=1}^N2^{-n}e_n=(2^{-1},2^{-2},\ldots).
+$$
+其平方范数为 $\sum_{n=1}^\infty4^{-n}=1/3$；另一方面 $\|f\|=1$ 几乎处处，所以 $\int\|f\|=1$。这给了积分范数严格小于范数积分的另一种方式：向量不是反向相消，而是分散在正交方向。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 系数列 $(1/n)$ 属于 $\ell^2$；由 Cauchy–Schwarz，$\sum_{n\ge1}|x_n|/n\le \|x\|_2(\sum_{n\ge1}1/n^2)^{1/2}$，故 $T$ 确有定义且有界线性。先积分得到 $(2^{-n})$，再用 $T$ 得 $\sum_{n\ge1}2^{-n}/n$。反过来，先用 $T$ 则在 $I_n$ 取值 $1/n$，再积分得到同一个级数。将 $\sum_{k\ge0}x^k=(1-x)^{-1}$ 在 $[0,1/2]$ 上逐项积分可知，这个和等于 $-\log(1-1/2)=\log2$。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 对任意连续线性泛函，由 Hilbert 空间表示定理，可写为与某个 $a\in\ell^2([0,1])$ 的内积。$a$ 非零的坐标至多可数：对每个正整数 $n$，绝对值至少 $1/n$ 的坐标只有有限个，否则平方和无界。因此 $t\mapsto\langle e_t,a\rangle$ 在可数集以外为零，是可测的，故 $f$ 弱可测。同时每个 $e_t$ 的范数为一。若 $f$ 强可测，Pettis 判据说几乎处处的 $e_t$ 都落在同一个可分子空间。然而互异 $e_t$ 的距离是 $\sqrt2$，而可分空间中的固定正距离分离集必可数（用可数个小于半个分离距离的球覆盖，每球至多含一个点）。删零集后 Lebesgue 区间依然不可数，因为可数集的测度为零。故 $f$ 不强可测，不是 Bochner 可积函数。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 只在前 $N$ 个区间保留原值并在其余点取零，得到逐点趋近 $f$ 的简单函数列；因此强可测。写 $\ell(x)=\sum_{n\ge1} a_n x_n$，其中 $(a_n)\in\ell^2$。则
+$$
+\int|\ell(f(t))|\,dt
+=\sum_{n=1}^\infty\frac{|a_n|}{n+1}
+\le\|(a_n)\|_2\left(\sum_{n=1}^\infty\frac1{(n+1)^2}\right)^{1/2}<\infty.
+$$
+但 $\|f\|$ 在 $J_n$ 上等于 $n$，故其积分为 $\sum_{n\ge1}1/(n+1)=\infty$。因此每个标量测试都可积不等于向量函数的范数可积。
+
+</div>
+
+## 第二十二章
+
+[返回章末习题](22_hilbert_vector_radon_nikodym_and_l1_counterexample.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 令 $v=(2^{-j})_{j\ge1}\in\ell^2$，则 $h(s)=sv$ 是连续且范数可积的密度，逐坐标积分正给 $m(E)$。$\|v\|=1/\sqrt3$，由变差公式，总变差的密度为 $s/\sqrt3$。全区间上 $\int_0^1s\,ds=1/2$，所以 $m([0,1])=v/2$，其范数为 $1/(2\sqrt3)$。在这个特例中方向恒定且 $s\ge0$，故全区间变差与积分的范数相同。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** $\sum_j j^{-2}<\infty$，所以对每个 $E$ 所定义的坐标列属于 $\ell^2$。对不交的 $E_k$，有限和与并集向量之差的平方范数等于剩余下标上的 $j^{-2}$ 之和；随着剩余集合递减到空，此和趋零，因此范数可数可加。每个单点的 $\mu$ 质量严格正，故唯一的零测集是空集，绝对连续成立。按前 $N$ 个单点与剩余集分割时，变差下界为 $\sum_{j=1}^N1/j$，所以总变差无穷。若 Bochner 密度存在，单点积分强制 $h(j)=2^j e_j/j$，从而范数积分是 $\sum_j 1/j=\infty$，矛盾。这里失败的是有限总变差，不是值域的 Hilbert 结构。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 令 $h(\omega)=m(A_j)/\mu(A_j)$ 当 $\omega\in A_j$，在剩余零集令其为零。以有限多个原子截断得到简单函数，故 $h$ 强可测。其范数积分为
+$$
+\sum_j\mu(A_j)\left\|\frac{m(A_j)}{\mu(A_j)}\right\|
+=\sum_j\|m(A_j)\|\le|m|(\Omega)<\infty.
+$$
+对可测 $E$，原子的定义说明 $E\cap A_j$ 要么为零测集，要么其补集在原子中为零测集。由绝对连续性，相应的 $m(E\cap A_j)$ 要么为零，要么等于 $m(A_j)$；这恰等于在 $E\cap A_j$ 上积分 $h$ 的值。将它们在范数中加和（余下零集无贡献），得 $m(E)=\int_E h\,d\mu$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 记起初的 $N$ 个区间为 $I_j$，令 $j(s)$ 为含 $s$ 的区间指标。取
+$$
+f_N(s)(t)=N\,\mathbf1_{I_{j(s)}}(t).
+$$
+这是以 $L^1$ 为值的简单函数，范数为一。其在集合 $E$ 上积分的值，在 $t\in I_j$ 上恰为 $N\lambda(E\cap I_j)$，这正是 $P_N\mathbf1_E$。将分割加倍，对非分点 $s$，含它的半区间 $J$ 是 $I_{j(s)}$ 的一半。差 $f_{2N}(s)-f_N(s)$ 在 $J$ 上取 $N$、在另一半取 $-N$，故 $L^1$ 范数等于 $N\lambda(I_{j(s)})=1$。对 $s$ 积分仍得一，故这些密度在 $L^1(ds;L^1(dt))$ 不为 Cauchy 列。另一方面，对每个固定连续函数，区间平均随网格细分一致趋于原函数；由连续函数的 $L^1$ 稠密性及 $\|P_N\|\le1$，对每个固定 $L^1$ 向量仍有强收敛。这说明逐个向量上的平滑收敛没有带来所求的 Bochner 密度收敛。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 由有界线性算子与积分交换，$T\circ m$ 的 Bochner 密度是 $Tf$。用变差公式逐集得
+$$
+|T\circ m|(E)=\int_E\|Tf\|\,d\mu\le\|T\|\int_E\|f\|\,d\mu=\|T\|\,|m|(E).
+$$
+具体取 $X=\mathbb R^2$ 为欧氏空间、$Y=\mathbb R$、$T(x_1,x_2)=x_1$，取 $f\equiv(0,1)$ 于 Lebesgue 区间。此时 $\|T\|=1$，左侧为零，而右侧对任意正测度 $E$ 等于 $\lambda(E)>0$。这是非零算子消去了密度方向，不是范数估计误差。
+
+</div>

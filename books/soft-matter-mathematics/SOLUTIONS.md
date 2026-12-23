@@ -705,3 +705,321 @@ $$
 若增大周期盒，使最小非零波数趋于零，则沿这些非零波数 $\lambda_A\to M_A\kappa/\varepsilon>0$，$\lambda_C\to0$。在任一固定盒上，投影规则对平均的导数严格为零，因为 $\int_0^L(\mu-\bar\mu)\,dx=0$。$k=0$ 并不服从这里的非零波数公式：它被投影掉了，不能用一系列非零模态的增长率极限替代。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** $\Phi(r)=(r-r^3/3+2/3)/\sqrt2$，故 $\Phi(0)=2/(3\sqrt2)=\sigma_0/2$。连续严格单调函数从紧区间双射到闭区间，其反函数连续。近 $r=1$ 有
+$\Phi(1)-\Phi(r)\le\sqrt2\int_r^1(1-t)\,dt=(1-r)^2/\sqrt2$，所以 $\frac{|1-r|}{|\Phi(1)-\Phi(r)|}$ 无界；由对称性另一端也是如此，反函数不可能统一 Lipschitz。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** $|u-b|=||u|-1|$，且 $W(u)=(|u|-1)^2(|u|+1)^2/4\ge |u-b|^2/4$。积分再用 Cauchy–Schwarz，得到 $\|u-b\|_1\le\sqrt L\|u-b\|_2\le2\sqrt{L\varepsilon E_\varepsilon(u)}$。舍入在 $u=0$ 附近不连续；若 $u$ 在很短的小区间中以极小振幅反复穿过零，舍入会把每次穿越都变成完整跳跃。严谨地，固定 $\varepsilon>0$，在宽 $O(\varepsilon)$ 的一段连接 $1$ 到小振幅波列，在内部长度 $\varepsilon$ 上接 $M^{-1}\sin(2\pi Mx/\varepsilon)$（将 $x$ 平移为小段的局部坐标），再连回 $1$。波列的势能有界、梯度能也因振幅 $M^{-1}$ 抵掉频率 $M$ 而有界，但舍入跳跃数随 $M$ 增长；取 $\varepsilon<L/4$ 可把这些小段放进圆中。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 截断后的 $f=\Phi(T(u))$ 在高点至少为 $\Phi(1-\eta)$，在低点至多为 $\Phi(-1+\eta)$。每两相邻点之间的绝对导数积分至少为两值之差，最后一点到第一点也要走一段。故 $E_\varepsilon(u)\ge4[\Phi(1-\eta)-\Phi(-1+\eta)]$。随 $\eta\downarrow0$，单个括号趋于 $\sigma_0$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 正相总长度为 $1+(4-2)=3$，故平均为 $(3-3)/6=0$。在 $0,1,2,4$ 处都换相：$0$ 左侧要从靠近 $6$ 的负相读，右侧是正相。因而 $N=4$，命题 10.3 给出下界 $4\sigma_0=8\sqrt2/3$。第十一章的恢复构造还能使这个下界达到。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 令 $\Phi_\lambda(r)=\int_{-1}^r\sqrt{2\lambda W(t)}\,dt=\sqrt\lambda\Phi(r)$，则配方的首项就是 $|(\Phi_\lambda\circ T(u))'|$。截断估计仍成立，只把势能控制常数乘以 $1/\lambda$；严格单调与两纯相也不变。故每道极限界面的能量下界为 $\sqrt\lambda\sigma_0$，总下界 $\sqrt\lambda\sigma_0N(u)$。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 对共同中心作坐标零点，奇过渡和符号阶梯在 $[-w,w]$ 上积分都为零，故替换保持积分。上跳右移 $\delta$ 时，相比原上跳，原位置与新位置间长度 $\delta$ 的正相变为负相，总积分减少 $2\delta$；替换奇剖面前后结果完全相同。下跳向右则会增加 $2\delta$。平均值的改变还要除以 $L$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 梯度项积分为 $\varepsilon/d$；以 $r=x/d$ 换元，势能项为 $(d/\varepsilon)\int_{-1}^1(1-r^2)^2/4\,dr=4d/(15\varepsilon)$。两项相等时达最小，即 $d=\sqrt{15}\varepsilon/2$，能量为 $4/\sqrt{15}>\sigma_0$。线性斜率为常数，却不是第八章的取等方程 $\varepsilon u'=(1-u^2)/\sqrt2$，故不能达到精确界面能。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 正相长 $8(1+1/4)/2=5$，负相长 $3$。若两块正相是圆上分离的两个连通分量（两个间隔都具有正长度），每块正相贡献一次进入和一次离开，至少四跳。因此下极限至少 $4\sigma_0$，比全局最小的极限 $2\sigma_0$ 多至少 $2\sigma_0$。若一块的长度趋零，使极限只剩一块，此额外下界不再从极限形状推出。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 取常值 $u=m=\pm1$，梯度与势能均为零，故最小值为零。若另一个场也达零，则 $\int|u'|^2=0$，在连通圆上是常数，再由平均值必等于 $m$。式 (11.3) 明确要求两个相都占正长度，此处只有单相，无界面。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 第八章的一阶公式在常值场给常数化学势 $W'(m)/\varepsilon$，因而对所有零平均扰动的一阶变分为零。这个常值的能量为 $LW(m)/\varepsilon$，因 $|m|<1$ 而趋向无穷。任选正相长度 $L(1+m)/2$ 的两相弧，取定理 11.2 的精确保平均恢复序列，其能量趋向 $2\sigma_0$ 并保持有界。两者比较，充分小时常值场必不是全局最小元。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 若平移向量是 $p$，则 $\max_{x\in K+p} x\cdot n=\max_{x\in K}x\cdot n+p\cdot n$，且 $p\cdot n=p_1\cos\theta+p_2\sin\theta$。记这一项为 $\ell$；因 $\ell+\ell''=0$，对任意光滑周期 $k$ 有 $Q(\ell,k)=\tfrac12\int(\ell+\ell'')k=0$。面积 $Q(h,h)$ 和能量 $2Q(h,\gamma)$ 都不变。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** $\gamma+\gamma''=1-(k^2-1)\epsilon\cos(k\theta)$，故条件为 $|\epsilon|<(k^2-1)^{-1}$，并自动保证 $\gamma>0$。余弦在全周积分为零，所以普通周长为 $2\pi$。面积和各向异能量分别为
+$$
+|W_\gamma|=\pi\left(1-\frac{k^2-1}{2}\epsilon^2\right),\qquad
+P_\gamma(W_\gamma)=2\pi\left(1-\frac{k^2-1}{2}\epsilon^2\right).
+$$
+第一式来自 $\tfrac12\int\gamma(\gamma+\gamma'')$，第二式是同一积分的两倍。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 令 $H=\gamma^2=c+d\cos 2\theta$，其中 $c=(a^2+b^2)/2$、$d=(a^2-b^2)/2$。求导得
+$$
+\gamma+\gamma''=\frac{H^2+HH''/2-(H')^2/4}{H^{3/2}}
+=\frac{c^2-d^2}{\gamma^3}
+=\frac{a^2b^2}{\gamma^3}>0 .
+$$
+椭圆是单位圆盘经 $(x,y)\mapsto(ax,by)$ 的像，所以面积 $|W_\gamma|=\pi ab$。由定理 12.2，缩放因子取 $\sqrt{S/(\pi ab)}$，最小界面能为 $2\sqrt{\pi ab S}$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 周长为 $2\pi m$，面积为 $\pi m^2+\tfrac12\int (g^2-(g')^2)$。因此所求等于 $2\pi\int((g')^2-g^2)$。由于 $g$ 无零频，Parseval 下每个第 $j$ 次谐波的权是 $j^2-1\ge0$；只有 $j=1$ 的权为零。所以亏量为零恰当 $h$ 为常数加一次谐波，这正是平移后的圆。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 旋转后的支撑函数为 $\gamma(\theta-\phi)$，故曲率半径为 $1-3\epsilon\cos(2(\theta-\phi))$。乘上仍固定的权 $\gamma(\theta)$ 积分，交叉余弦的积积分为 $\pi\cos2\phi$，得到
+$$
+P_\gamma(W_\gamma\text{ 旋转 }\phi)=2\pi-3\pi\epsilon^2\cos2\phi .
+$$
+面积保持不变，只有 $\cos2\phi=1$ 时等于未转动的最优能量；也就是 $\phi$ 为 $\pi$ 的整数倍。这说明旋转不总是自由度：只有保存能量权的旋转才能在本例给最优形状。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 写 $A_\gamma=Q(\gamma,\gamma)>0$。由 $Q(p,\gamma)=0$，路径的面积为 $s(\epsilon)^2A_\gamma+\epsilon^2Q(p,p)$。取
+$$
+s(\epsilon)=\sqrt{\sigma^2-\epsilon^2 Q(p,p)/A_\gamma}
+$$
+即可精确恢复面积 $\sigma^2 A_\gamma$；足够小的 $\epsilon$ 下仍有 $h_\epsilon+h_\epsilon''>0$。因 $s'(0)=0$，一阶方向确是 $p$，且能量为
+$$
+2s(\epsilon)A_\gamma=2\sigma A_\gamma-\frac{\epsilon^2}{\sigma}Q(p,p)+O(\epsilon^4).
+$$
+二阶导为 $-2Q(p,p)/\sigma$，与一般公式一致。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** $\Gamma=1-3\epsilon\cos 2\theta$，曲率半径为 $\rho=\sigma\Gamma$，故普通曲率 $\kappa=[\sigma(1-3\epsilon\cos2\theta)]^{-1}$。各向异曲率 $\Gamma\kappa$ 则恒等于 $1/\sigma$（即便 $\epsilon\ne0$），所以减去平均值后处处零速度。能量的局部代价是 $\Gamma$ 与普通曲率的乘积，不要求普通曲率恒定。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 两项都为零均值，分别为第 $2$ 与第 $1$ 次模式，线性解是
+$$
+p(t,\theta)=a e^{-3t/R^2}\cos2\theta+b\sin\theta .
+$$
+首项是一阶椭圆偏离，随时间衰退；次项恰是竖直平移对支撑函数的贡献，面积与形状不变，因此不受衰退。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 写 $G=\int_0^{2\pi}\Gamma\,d\theta>0$。在 $h_*=\sigma\gamma$ 处，$\kappa_\gamma=\Gamma/\rho$ 的变分为 $-(p+p'')/(\sigma^2\Gamma)$；而 $\overline\kappa_\gamma=G/\int\rho\,d\theta$ 的变分为 $-(\int p\,d\theta)/(\sigma^2 G)$。因此
+$$
+p_t=\frac{1}{\sigma^2}\left[
+\frac{p+p''}{\Gamma}-\frac{\int p\,d\theta}{G}\right].
+$$
+乘 $\Gamma$ 后全周积分为零，所以保持面积切向条件。若右端为零，则 $p+p''=c\Gamma$，其中 $c=\int p/G$；故 $p=c\gamma+$ 一次谐波。再以 $Q(p,\gamma)=0$ 得 $cQ(\gamma,\gamma)=0$，所以 $c=0$。反过来一次谐波的均值和 $p+p''$ 都为零，因此确为零模。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 命题 13.1 给 $\dot{|K|}=-\int\kappa_\gamma\,ds=-\int_0^{2\pi}\Gamma\,d\theta=-\int_0^{2\pi}\gamma\,d\theta$，而 $\dot P_\gamma=-\int\kappa_\gamma^2\,ds$。取 $\gamma=1$、圆支撑 $h(t,\theta)=R(t)$，有 $\dot R=-1/R$，所以
+$$
+R(t)=\sqrt{R(0)^2-2t},\qquad 0\le t<R(0)^2/2.
+$$
+在消失时刻之后此式不再描述正曲率的光滑闭界面。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** 解仍为 $c(r)=A+B/r$，两个端点给 $B=(c_{\rm surf}-c_L)/(1/R-1/L)=(c_{\rm surf}-c_L)RL/(L-R)$。因 $c_r(R)=-B/R^2$，总流入率为 $4\pi D RL(c_L-c_{\rm surf})/(L-R)$。$L\to\infty$ 时恢复 $4\pi DR(c_L-c_{\rm surf})$，与远场取 $c_\infty=c_L$ 一致。外壁只乘了正的有限距离因子 $L/(L-R)$，临界符号仍由 $c_L-c_{\rm surf}$ 决定。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** 方程给 $R(t)^3=8-3t$，所以在 $t_*=8/3$ 达到零；半径到一时方程成 $1=8-3t$，故 $t=7/3$。体积与半径的三次方成正比，因此这时体积分数为 $1/8$，不能把半径减半理解为只失去一半体积。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** $R_c=2$，增长率 $F(R)=(R-2)/R^2$，在 $R=1,2,3$ 分别为 $-1,0,1/9$。第一颗有限时消失，第二颗保持半径二，第三颗增长且 $R(t)\sim\sqrt{2t}$。由 $F'(R)=R^{-2}-2(R-2)R^{-3}$，在 $R=2$ 的线性化系数是 $1/4$，所以略高于二会继续远离、略低于二也会向下远离。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 缩小过程中 $0<R\le R_0$，所以
+$$
+-3K\Gamma\le (R^3)'\le-3K(\Gamma-SR_0)<0.
+$$
+从零时间积分到消失即有
+$$
+\frac{R_0^3}{3K\Gamma}\le t_*\le\frac{R_0^3}{3K(\Gamma-SR_0)}.
+$$
+$S>0$ 时只要滴还存在，项 $3KSR$ 严格正，缩小比 $S=0$ 慢，因此下界不能当作精确消失时间。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 从增长律得时间为 $K^{-1}\int_{R_0}^{R_1}R^2/(SR-\Gamma)\,dR$。除法分解成 $R/S+\Gamma/S^2+\Gamma^2/[S^2(SR-\Gamma)]$。两端 $SR-\Gamma$ 均为正，故所求时间是
+$$
+\frac1K\left[
+ \frac{R_1^2-R_0^2}{2S}+\frac{\Gamma(R_1-R_0)}{S^2}
+ +\frac{\Gamma^2}{S^3}
+       \log\frac{SR_1-\Gamma}{SR_0-\Gamma}
+\right].
+$$
+其中大半径的主项与定理 14.2 的 $R(t)\sim\sqrt{2KSt}$ 一致。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** 平均半径 $\bar R=3/2$，所以临界半径 $\Gamma/S=\bar R=3/2$。式 (15.1) 给 $\dot R_1=-K\Gamma/3$、$\dot R_2=K\Gamma/12$。验证 $V'=3[(1)^2(-K\Gamma/3)+(2)^2(K\Gamma/12)]=0$，而 $A'=2[-K\Gamma/3+2K\Gamma/12]=-K\Gamma/3$。较小滴流失的体积转移到大滴，面积和同时下降。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** 第二滴的半径为 $R_*(1-\varepsilon+O(\varepsilon^2))$，所以两滴一阶扰动是 $+R_*\varepsilon,-R_*\varepsilon$，平均的一阶变化为零。由 (15.3)，两项各乘同一个正增长率 $K\Gamma/R_*^3$，故大小差 $\delta_1-\delta_2$ 满足 $\frac{d}{dt}(\delta_1-\delta_2)=(K\Gamma/R_*^3)(\delta_1-\delta_2)$。这是一阶结论，非线性下的总体积却由所选初值和模型精确守恒。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** $N=2,V=1^3+2^3=9$，$m_0=1,M_0-m_0=1$，所以 (15.4) 给 $t_*\le2\cdot9^{1/3}/(3K\Gamma)$。大滴一直增大，首先消失的只能是小滴；随后只剩一滴，体积有守恒，所以最终半径 $9^{1/3}$，面积量为 $9^{2/3}$。只剩一滴时该滴半径等于当前平均，式 (15.1) 再给增长率零。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 记 $m_i=R_i^3/V$，则 $m_i\ge0,\sum m_i=1$，而 $A/V^{2/3}=\sum m_i^{2/3}$。对 $m_i\in[0,1]$，$m_i^{2/3}\ge m_i$，只有零或一取等，故下界为一且只有单滴拥有全部体积时取等。由严格凹性与 Jensen，$\sum m_i^{2/3}\le N(1/N)^{2/3}=N^{1/3}$，当且仅当各体积相等时取等。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 最小滴最终消失，两个最大滴一直同大（交换标号不改解）且不会先消失，因为最大半径不减。删掉小滴，剩下两滴已经等大，按 (15.1) 立即驻定。总体积量为 $1+8+8=17$，每滴体积量为 $17/2$，半径都是 $(17/2)^{1/3}$。定理只在初始半径两两不同时保证最终只剩一滴；这里并列的较大滴正是排除该结论的原因。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**习题 16.1 解。** 写 $h=b\cos(q\cdot x)+c\sin(q\cdot x)$，则 $h_q=(b-ic)/2$、$p_q=p_0/2$。实振幅下能量为 $A D(q)(b^2+c^2)/4-Ap_0 b/2$，所以配方后 $b$ 的中心为 $p_0/D(q)$、$c$ 的中心为零；两部独立且方差均为 $2\Theta/[AD(q)]$。将二者方差相加再除以四，得 $\mathbb E|h_q-\mathbb Eh_q|^2=\Theta/[AD(q)]$，与复系数公式相同。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**习题 16.2 解。** 相交波数 $|q|=\sqrt{\sigma/B}$ 处，$B|q|^4=\sigma|q|^2$，真实刚度 $D=2\sigma|q|^2$。去掉弯曲会把分母减半；在同一非零外压系数下，响应模和热高度方差都预测为真实值的两倍。热高度的标准差则仅放大 $\sqrt2$，不要与方差的倍数混用。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**习题 16.3 解。** 四个最低波数是指标 $(1,0),(-1,0),(0,1),(0,-1)$，各向高度方差贡献 $\Theta L^2/[B(2\pi)^4]$，总为四倍此数。记无零格和为 $S=\sum_{n\ne0}|n|^{-4}$；定理 16.2 给它们在大盒子总均方高度中的占比趋于 $4/S$，严格小于一，因为还有许多正贡献。两个相反波数是同一个复幅及其共轭，故这里实际只有两个独立复幅，四份模式贡献来自把相关的共轭项配对进空间方差。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**习题 16.4 解。** 以 $u=k^2$ 代换，
+$$
+\frac{\Theta}{2\pi}\int_0^\Lambda\frac{k\,dk}{Bk^4+\gamma}
+=\frac{\Theta}{4\pi\sqrt{B\gamma}}\arctan(\Lambda^2\sqrt{B/\gamma}).
+$$
+无限截止值由反正切的 $\pi/2$ 给出，等于 $\Theta/(8\sqrt{B\gamma})$。要得到它的一半，需反正切为 $\pi/4$，故 $\Lambda^2\sqrt{B/\gamma}=1$，即 $\Lambda=(\gamma/B)^{1/4}$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**习题 16.5 解。** 固定 $L$，对大 $|q|$ 有 $|q|^2/D(q)=1/(B|q|^2)+O(|q|^{-4})$。在新增的环 $R<|n|\le2R$ 上，$|n|^{-4}$ 误差和为 $O(R^{-2})$；而 $|n|^{-2}$ 格和为 $2\pi\log2+O(R^{-1})$。后一估计可在环内以单位格替换积分：梯度误差每点 $O(|n|^{-3})$、共 $O(R^2)$ 点；内外各一格厚的边界带也仅添 $O(R^{-1})$。乘上 $\Theta/[B(2\pi)^2]$，新增斜率方差趋于 $\Theta\log2/(2\pi B)$。高度项只为 $O(|q|^{-4})$，在同一新增环的总增量趋零。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**习题 17.1 解。** 纯弯曲 $D(q)=B|q|^4$，波数倍增使刚度乘十六，静态方差变成 $1/16$。时间相关尺度定义为 $1/r$；局部 $\mu_0$ 使 $r$ 同乘十六，故时间尺度为原来的 $1/16$。守恒迁移时 $\mu_0|q|^2$ 还乘四，时间尺度变原来的 $1/64$。后一种不是又改了一遍静态方差，而只改变到达平衡所需时间。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**习题 17.2 解。** 先由式（17.2）在零时差的值，用 $D(q)=\Theta/[A S(q)]$ 得刚度。阶跃的均值比例为 $1-e^{-rt}$，在半时为 $1/2$，故 $r=(\log2)/t_{1/2}$，再取 $\mu(q)=r/D(q)$。单独看 $S(q)$ 时，只知道刚度而不知道任何回复速率，不能将 $\mu$ 从方差里读出。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**习题 17.3 解。** 原曝光无量纲时间 $x=1$，所以 $\mathcal A(1)=2/e$；加倍后 $x=2$，所以 $\mathcal A(2)=(1+e^{-2})/2$。后者与前者比为 $(e+e^{-1})/4$，小于一。两份测量用的瞬时方差同为 $S(q)$，这个比只由窗口造成。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**习题 17.4 解。** 令 $t_1\in[0,\tau]$、$t_2\in[\tau+s,2\tau+s]$，所有配对都满足 $t_2\ge t_1$。因此复协方差是 $S\tau^{-2}\int_0^\tau e^{rt_1}dt_1\int_{\tau+s}^{2\tau+s}e^{-rt_2}dt_2$。分别积分，得到
+$$
+S\,e^{-rs}\left(\frac{1-e^{-r\tau}}{r\tau}\right)^2.
+$$
+窗口不交叠仍一般相关；当窗口很短时，括号趋一，剩下两窗口之间的普通指数相关。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**习题 17.5 解。** 瞬时谱 $S(q)=\Theta/(AB|q|^4)$。在给定曝光处若 $r\tau\gg1$，再乘的时间因子等价于 $2/(r\tau)$。局部回复的 $r=\mu_0 B|q|^4$，故已曝光谱按 $|q|^{-8}$；守恒迁移的 $r=\mu_0 B|q|^6$，故按 $|q|^{-10}$。两种情况静态能量相同，但已曝光斜率相差两个幂次，这部分来自迁移率，所以未知时间响应时不能把已曝光谱的高频幂直接当成刚度的幂。
+
+</div>

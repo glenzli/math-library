@@ -15,6 +15,14 @@
 7. [平液面为什么仍然粗糙](07_thermal_capillary_fluctuations.md)
 8. [相界不画成一条线，过渡层有多厚](08_double_well_diffuse_interfaces.md)
 9. [保持总量时，哪一种小起伏会先长大](09_conserved_phase_field_and_spinodal_modes.md)
+10. [过渡层越来越薄，还剩下几道分界线](10_sharp_interface_compactness_and_lower_bound.md)
+11. [保持两相总量不变，怎样让界面真的只花这么多](11_fixed_mass_recovery_and_minimum_interfaces.md)
+12. [边界偏爱某些方向，液滴还会是圆的吗](12_planar_wulff_shape_from_support_functions.md)
+13. [界面一边放松一边守住面积，会往哪边走](13_anisotropic_curvature_and_area_preserving_flow.md)
+14. [一个液滴会长大还是消失，取决于哪一个半径](14_spherical_diffusion_and_critical_droplet_radius.md)
+15. [总体积守住以后，大液滴为什么吃掉小液滴](15_volume_constrained_ripening_and_finite_extinction.md)
+16. [弯曲膜的静态谱与粗糙度转折](16_bending_membrane_spectrum_and_roughness_crossover.md)
+17. [热膜回复、迁移机制和曝光窗口](17_thermal_membrane_relaxation_and_exposure_windows.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -25,3 +33,7 @@
 第六章用两侧流体的惯性和界面能算毛细重力波；第七章从同一界面能得到有限温度下的高度谱，并区分长波和短波截止。
 
 第八章用双阱能量求弥散界面的剖面和界面能；第九章比较局部守恒与直接下降，计算相场线性不稳定的波数。
+
+第十章证明周期相场的紧性和界面计数下界；第十一章构造精确保平均值的恢复序列，比较单相、单段相域与多段相域。
+
+第十六章加入弯曲刚度并比较大盒子粗糙度；第十七章分开平衡谱、回复时间与曝光窗口的方差压低。

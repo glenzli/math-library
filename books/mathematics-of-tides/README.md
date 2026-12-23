@@ -15,6 +15,14 @@
 7. [海盆的水位怎样偏离平衡潮](07_forced_basin_modes_and_phase_lag.md)
 8. [潮波过了深浅交界，水位和能量各剩多少](08_long_wave_matching_and_flux.md)
 9. [通过窄口接海，整片海盆怎样一同起落](09_helmholtz_basin_and_radiation_damping.md)
+10. [两股半日潮都能辨认，为什么一换观测就分不开](10_nearby_tidal_frequencies_and_finite_windows.md)
+11. [观测只能做几次，放在哪些时刻更有用](11_weighted_sampling_and_harmonic_uncertainty.md)
+12. [一条单向的潮波，怎样自己长出二倍频](12_nonlinear_simple_tide_and_overtide_generation.md)
+13. [两个分潮产生和频差频，却不凭空抬高平均水位](13_compound_tidal_frequencies_and_exact_temporal_moments.md)
+14. [双层自由面浅水的外模态与内模态](14_two_layer_free_surface_and_internal_wave_modes.md)
+15. [旋转双层潮波、惯性门槛与能量传播](15_rotating_two_layer_internal_tide_and_propagation_threshold.md)
+16. [起伏海底怎样把水平潮流变成向上的内潮](16_internal_tide_conversion_over_small_topography.md)
+17. [内波照到斜坡时，为什么不能像镜面一样反射](17_plane_slope_reflection_and_criticality.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -25,3 +33,5 @@
 前五章从潮汐梯度和水位谐波进入河口响应及旋转浅水。第六章推导球面平衡潮的有界二阶近似和时角项；第七章在封闭盆地作空间模态分解，分开静力水位、惯性放大和相位滞后。
 
 第八章区分变截面处的水位与能流，第九章让口门水位由外海入射和反射共同决定，并分清水道损失与辐射阻尼。
+
+第十章把可辨识与有限窗口中的分辨能力拆开；第十一章比较观测时刻的精度分配，并检查拟合背景后哪些信息仍在。

@@ -631,3 +631,310 @@ $$
 只用到了各段比例之和为 $1$，答案不依赖具体怎样分段。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 不动点条件为 $\mu+2u^2=0$。在 $\mu<0$ 处有 $u_\pm=\pm\sqrt{-\mu/2}$，在 $\mu>0$ 处无实根。乘子 $P_\mu'(u_\pm)=1+4u_\pm$；当负参数充分接近零，负支的乘子在 $(-1,1)$ 内，故吸引，正支乘子超过 $1$，故排斥。折点 $(0,0)$ 的乘子是 $1$，不能用严格收缩条件给它分类。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 角速度常数使两条圆轨道的周期都为 $T=2\pi/\omega$，径向平衡仍是 $u_\pm=\pm\sqrt{-\mu}$。径向线性变分率为 $2u_\pm$，所以一圈乘子 $e^{2T u_\pm}$。在参考位置 $u=0,\mu=0$，对参数求变分得 $\dot z=1,z(0)=0$，故返回偏差对参数的导数为 $T$。对 $\mu=0$ 用 $P_0(u)=u/(1-Tu)=u+Tu^2+O(u^3)$，得 $R_{uu}(0,0)=2T$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 这里 $R(u,\mu)=\mu u+u^2=u(\mu+u)$，所以 $R_\mu(0,0)=0$，缺失参数非退化性。两支是 $u=0$ 和 $u=-\mu$，在原点相交，且对原点两侧的非零参数都有两支；并没有「经过参数后两根同时消失」。乘子分别为 $1+\mu$ 和 $1-\mu$，小参数过零时交换吸引与排斥。仅知乘子等于 $1$ 和 $R_{uu}\ne0$ 并不足以判定折叠。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 新映射为 $Q_\mu(v)=h(P_\mu(h^{-1}(v)))$，剩余为 $S(v,\mu)=Q_\mu(v)-v$。在原点，$S_\mu=c R_\mu$。为看二阶状态导数，先写成 $S(h(u),\mu)=h(u+R(u,\mu))-h(u)$。在 $\mu=0$ 附近，$R(u,0)=b u^2+o(u^2)$，故 $S(h(u),0)=cb u^2+o(u^2)$。因 $u=v/c+o(v)$，得到 $S_{vv}(0,0)=R_{uu}(0,0)/c$。两项保持非零；新比值 $-S_{vv}/(2S_\mu)$ 是原比值乘 $c^{-2}$，所以折叠在参数的同一侧，坐标翻转只是交换左右臂。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** $R_\mu(0,0)=1,R_{uu}(0,0)=2,R_{u\mu}(0,0)=1$，增广系统 $(R,R_u)=0$ 的 Jacobian 为
+$$
+\begin{pmatrix}0&1\\2&1\end{pmatrix},
+$$
+行列式 $-2$。在校正条件 $u=s$ 下，$R=s^2+\mu(1+s)=0$，所以 $(u,\mu)=(s,-s^2/(1+s))$。$|s|<1$ 时公式光滑，过零时 $u$ 仍能连续地从负变正，虽 $\mu$ 的一阶导数恰为零且参数方向反转。这是固定参数不宜过折点、而可沿 $u$ 继续的直接例子。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 令 $F(x,\mu)=P_\mu(x)-x$。$F(0,0)=0$ 且 $F_x(0,0)=-2\ne0$，隐函数定理给局部唯一光滑固定支 $x_*(\mu)$。从 $F(x_*(\mu),\mu)=0$ 求导得 $-2x_*'(0)+d=0$，所以 $x_*'(0)=d/2$。以偏差 $u=x-x_*(\mu)$ 作坐标，新映射 $u\mapsto P_\mu(u+x_*(\mu))-x_*(\mu)$ 的零点对每个 $\mu$ 都为固定点。其乘子沿原固定支读取。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** $a(\mu)=-(1+\mu)$，所以 $\alpha=-1$；二次系数为零，三次为 $-1$，故 $\chi=-1$。条件 $-\alpha\mu/\chi>0$ 就是 $\mu<0$。令 $x=\sqrt{-\mu}$，则 $P_\mu(x)=-(1+\mu)x-x(-\mu)=-x$，奇对称性给另一步返回。两点处单步导数为 $-1-\mu-3(-\mu)=-1+2\mu$，故两步乘子 $(-1+2\mu)^2>1$，真两周期排斥。另一方面，对充分小的负 $\mu$，零点乘子 $-1-\mu$ 在 $(-1,1)$，所以该固定点吸引。这正是排斥的两周期出现在原固定支仍吸引的一侧。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 在 $x_*(r)=(r-1)/r$ 附近令 $u=x-x_*(r)$。代入并减去固定值后精确得到
+$$
+\widetilde P_\mu(u)=(2-r)u-r u^2=(-1-\mu)u-(3+\mu)u^2.
+$$
+所以 $\alpha=-1,b=-3,c=0,\chi=9$。定理 11.1 给出新的真两周期在 $\mu>0$ 一侧，且因 $\chi>0$ 是吸引的。两点离各自参数处原固定点的有符号偏差分别为 $\pm\sqrt\mu/3+o(\sqrt\mu)$，这里距离的参考点是 $x_*(3+\mu)$，不是固定的 $x_*(3)$。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 在零参数，
+$$
+d^{-1}P_0(dy)=-y+(bd)y^2+(cd^2)y^3+O(y^4).
+$$
+故 $\widetilde b=bd,\widetilde c=cd^2,\widetilde\chi=d^2(b^2+c)=d^2\chi$。固定支乘子仍是 $a(\mu)$，因此 $\widetilde\alpha=\alpha$。由于 $d^2>0$，$-\alpha\mu/\widetilde\chi$ 和原来同号；$d<0$ 只是交换两个周期点的正负坐标，不改变出现一侧和吸引或排斥。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 假设 $x,y$ 是区间内不同的两点且互相返回。不妨 $x<y$。递增性（即使只要求非减）就给 $P_\mu(x)\le P_\mu(y)$，于是 $y\le x$，矛盾。对平面自治周期轨道，第十章得出其局部标量返回的导数为正，因此在该点的足够小邻域返回图保持递增。这样的标量截面不可能在近邻产生本章的翻转，入手应怀疑离散模型、时变模型或高维有效截面的区别，而不是仅据采样中一次乘子估计的负号作结论。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** $b=0$ 时根是 $-\sqrt3,0,\sqrt3$，都是简单根；$G_x=3x^2-3$ 在两端根为六、在零为负三，所以两端不稳定而中间稳定。$b=2$ 时 $G=(x-1)^2(x+2)$，实根有两个，$1$ 二重、$-2$ 简单。$b=3$ 时极值位置是 $\pm1$，函数值为五与一，都为正；只有最左的递增支穿零，实根唯一且简单。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** $f_{uu}=6u+2a$，所以中心是 $u=-a/3$，取 $u=x-a/3$。展开后
+$$
+f=x^3+(a-a^2/3)x+b-a^2/3+2a^3/27.
+$$
+新的一次系数为 $a-a^2/3$，新常数为 $b-a^2/3+2a^3/27$。它们按这个次序对 $(a,b)$ 的 Jacobian 在原点是单位阵，因而局部可逆。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 在原点 $f_a=0,f_b=1$，$f_{ua}=0,f_{ub}=0$，故参数矩阵第二行全零。对任意实参数，$f_u=3u^2+a^2\ge0$；若 $a\ne0$ 则严格正，若 $a=0$ 仍是严格递增的立方加常数，只有在零处斜率为零。且函数从负无穷到正无穷，所以总有且只有一个不同的实根，不会出现三个。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 列按 $u,a,b$，矩阵为
+$$
+\begin{pmatrix}0&2&1\\0&1&2\\6&0&0\end{pmatrix},
+$$
+行列式为 $6(4-1)=18$。修正使此矩阵乘 $(\Delta u,\Delta a,\Delta b)^\top$ 等于 $-(r_1,r_2,r_3)^\top$。第三行得 $\Delta u=-r_3/6$；解前两行的 $2\times2$ 系统，得 $\Delta a=(-2r_1+r_2)/3$、$\Delta b=(r_1-2r_2)/3$，所以三条残差能在一阶上分别纠偏。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 令 $x=\epsilon v$，方程除以 $\epsilon^3$ 后为 $v^3-v+\ell=0$。极大在 $-1/\sqrt3$，值为 $\ell+2/(3\sqrt3)$；极小在 $1/\sqrt3$，值为 $\ell-2/(3\sqrt3)$。恰在 $|\ell|<2/(3\sqrt3)$ 时二者异号，得到三个不同实根。固定 $a$ 对原式求导，得 $\partial x/\partial b=-1/(3x^2+a)=-\epsilon^{-2}/(3v^2-1)$，简单根时分母非零；接近折点时该量可以很大，这正是不能只靠反解参数来跟踪根的原因。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** $P(s)=-2+3s-s^2=-(s-1)(s-2)$，两根为一、二，半径分别是 $1,\sqrt2$。角速度为三、四，周期 $2\pi/3,\pi/2$。径向指数 $2sP'(s)=2s(3-2s)$ 在两根分别为 $2,-4$，故乘子分别为 $e^{4\pi/3}$ 与 $e^{-2\pi}$。小圈排斥、大圈吸引。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** $s_f=\nu/(2c)=1$，半径一；$\mu=-\nu^2/(4c)=-2$。此时 $P=-2(s-1)^2$，所以所有足够靠近一、但不等于一的半径都向内变小。从半径略大于一开始，解单调下降且不能越过平衡半径，遂趋向一；从略小于一开始则继续减小，远离一。两侧行为不同，尽管在折叠点线性乘子为一。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 写 $\nu=-k$，$k>0$。正根满足 $\mu=ks+cs^2$，所以 $s\le\mu/k\to0$，且 $\mu/s=k+cs\to k$，故半径 $\sqrt s\sim\sqrt{\mu/k}$。若 $\nu=0$，平衡方程变成 $\mu=cs^2$，$s=(\mu/c)^{1/2}$，半径则为 $(\mu/c)^{1/4}$。在后者，通常主导的 $s$ 项已为零，所以平衡需由 $s^2$ 项承担。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** $P_s=\nu-2cs+3\gamma s^2=0$ 给 $\nu=2cs-3\gamma s^2$，代回 $P=0$ 给 $\mu=-cs^2+2\gamma s^3$。从第一式反解
+$$
+s=\frac{\nu}{2c}+\frac{3\gamma\nu^2}{8c^3}+O(\nu^3).
+$$
+代入第二式，$-cs^2$ 贡献 $-\nu^2/(4c)-3\gamma\nu^3/(8c^3)$，而 $2\gamma s^3$ 贡献 $\gamma\nu^3/(4c^3)$，二者相加得到
+$$
+\mu_f(\nu)=-\frac{\nu^2}{4c}-\frac{\gamma\nu^3}{8c^3}+O(\nu^4).
+$$
+更高项不改折叠的二次主项，却改了下一阶位置。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 在折叠处 $P=P_s=0$，$(P,P_s)$ 的 Jacobian 对 $(s,\mu)$ 为 $\begin{pmatrix}0&1\\-2c&0\end{pmatrix}$，行列式 $2c$。另一方面 $G_r=P+2r^2P_s$，$G_{rr}=6rP_s+4r^3P_{ss}$，所以折叠时另一个 Jacobian 为
+$$
+\begin{pmatrix}0&r_*\\ -8cr_*^3&1\end{pmatrix}.
+$$
+行列式是 $8c r_*^4=2\nu^2/c$，随 $\nu\downarrow0$ 消失，而第一个行列式一直是 $2c$。这具体展示了半径方程里小因子造成的局部尺度问题。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 近零处 $1+\mu-2u>0$，圆周方程就是 $1+\mu-2u=1$，故 $u=1/100$、$r_*=1/10$。径向乘子为 $1-4u=24/25$，所以径向吸引。复倍率的额外辐角为零，圆上一步转 $\omega$。原点线性倍率 $1+\mu=51/50>1$，在小邻域排斥。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 正分支给 $u=-\mu/2=3/200$、$r_*=\sqrt{3/200}$；径向乘子 $1+4u=53/50>1$，所以小圆排斥。原点线性倍率为 $97/100<1$，故吸引。这是亚临界情形，两者的法向稳定性相反。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 近零有 $u=-\mu/a+O(\mu^2)$，且倍率的实部 $1+\mu+au=1+O(\mu^2)$，虚部 $bu=-b\mu/a+O(\mu^2)$。附近辐角取连续实值，则转角是 $\omega-b\mu/a+O(\mu^2)$。若 $b\ne0$，转角在零附近有非零导数，因而每个足够小的单边分支区间里，其值都扫过一段非平凡角区间；有理和无理的整圈比例都稠密，不能保证所有非零参数都无理。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 坐标轴的 $\cos4\theta=1$，半径为 $r_{\rm ax}=\sqrt{\mu/(a-b)}$，可取初点 $z_0=r_{\rm ax}$。对角线的 $\cos4\theta=-1$，半径为 $r_{\rm dg}=\sqrt{\mu/(a+b)}$，可取初点 $z_0=e^{i\pi/4}r_{\rm dg}$。乘 $i$ 后仍保持原类别及同一半径，因此每条轨道依次为 $z_0,iz_0,-z_0,-iz_0,z_0$，周期四。半径不同，所以二者共享不了任何点，不是同一条轨道。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 圆周条件为 $(1+\mu)^2+b^2 u^2=1$。对小的非零 $\mu$，正解只在 $\mu<0$ 有，
+$$
+u=\frac{\sqrt{-2\mu-\mu^2}}{|b|},\qquad
+r=\frac{(-2\mu-\mu^2)^{1/4}}{\sqrt{|b|}} .
+$$
+半径是 $|\mu|^{1/4}$ 阶，不再是 $|\mu|^{1/2}$。径向乘子 $1+2b^2u^2>1$，故排斥。这是退化模型中下一阶径向作用改变标度的一个特例。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 每一步的净增量 $F(F^j(x))-F^j(x)$ 都在 $[a,b]$ 内，故 $na\le F^n(x)-x\le nb$。除以 $n$，再取极限即可。对刚性提升 $F(x)=x+\alpha$，第 $n$ 步净位移恰为 $n\alpha$，所以 $\rho=\alpha$，圆上取其模一。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** $H G^n(x)=F^n H(x)$。利用 $\sup_y|H(y)-y|<\infty$，得
+$$
+\big|(G^n(x)-x)-(F^n H(x)-H(x))\big|\le 2\sup_y|H(y)-y|.
+$$
+除以 $n$ 后右端趋零，两个极限分别是 $\rho(G),\rho(F)$。这里比较的是固定的提升；若再把某个提升改一个整数，真实值会相应偏移，但模一仍相同。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 固定点满足 $\sin(2\pi x)=0$，故两个类是 $x=0,1/2$。导数在两点分别为 $1-K=2/5$、$1+K=8/5$；前点吸引，后点排斥。吸引点一侧的足够近但不相等的点只能趋向它，不会在有限步里变成固定点（映射可逆），也不可能形成周期轨道后仍趋向这个不同的点。因此旋转数为零只保证存在固定点，并不让所有点固定或周期。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 边界时 $\sin(2\pi x)=1$，所以固定类为 $x=1/4$，导数 $1-K\cos(\pi/2)=1$。若 $\omega$ 再增大 $\delta>0$，则全线上
+$$
+F_{\omega,K}(x)-x-m
+=\delta+\frac{K}{2\pi}(1-\sin(2\pi x))\ge\delta .
+$$
+沿迭代累积得 $\rho(F_{\omega,K})\ge m+\delta>m$。不仅没有固定类，而且平均每步走的圈数严格超过原锁频值。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 因角速度严格正，一圈所用时间为 $\int_0^{2\pi}d\theta/(\Delta-K\sin\theta)$。移相把正弦换成余弦，用 $t=\tan(\theta/2)$ 在两半圆分别换元，加起来得
+$$
+T=2\int_{-\infty}^{\infty}\frac{dt}{(\Delta-K)+(\Delta+K)t^2}
+=\frac{2\pi}{\sqrt{\Delta^2-K^2}}.
+$$
+连续流的长期圈数除以时间为 $1/T$（最后不足一整圈只差一个有界量），所以每单位时间取样一次的提升具有旋转数 $\sqrt{\Delta^2-K^2}/(2\pi)$。这不是把离散模型的 $\omega$ 或 $K$ 代进去得到的结论。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1。** 此时 $F(x)=x+(\omega+\varepsilon c)$，其旋转数恰为 $\omega+\varepsilon c$。所以 $W_\varepsilon(x)=p/q-\varepsilon c$ 与相位无关，锁频集合是一个点。这里常数平移描述了映射的全部效果，不是只看一阶近似，因此没有任何高阶宽度。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2。** $q=3$ 只保留整数频率 $0,\pm3,\pm6$ 一类项，所以 $A_q(x)=4+2\cos(6\pi x)-3\sin(12\pi x)$。取 $x=0$，值为 $6$；取 $x=1/6$，值为 $2$，因为两点的第二个正弦项都为零。故 $\max A_q-\min A_q\ge4$，即至少有这么大的宽度一次项。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3。** 此时 $f(x+p/q)=f(x)$。设 $\omega=p/q-\varepsilon f(x)$，则第一步为 $x+p/q$，继而在每个 $x+jp/q$ 处取同样的 $f$ 值，归纳得第 $q$ 步为 $x+p$。根的唯一性说明这就是 $W_\varepsilon(x)$。只用到 $1/q$ 周期性，可以同时含有任意多个 $q$ 的整数倍谐波。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4。** 对目标整数 $p$，方程是 $\cos(2\pi x)=(p-\omega)/\varepsilon$。在开区间 $|\omega-p|<\varepsilon$，令 $\theta=\arccos((p-\omega)/\varepsilon)\in(0,\pi)$，两相位为 $\theta/(2\pi)$ 与 $1-\theta/(2\pi)$。导数为 $1-2\pi\varepsilon\sin(2\pi x)$，第一点取 $(0,1)$ 中的值所以吸引，第二点大于 $1$ 所以排斥。上端点 $\omega=p+\varepsilon$ 给相位 $1/2$，导数为一，而 $F''(1/2)=4\pi^2\varepsilon>0$。故这里是非退化切触。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5。** 半周期反对称给 $A_2=0$。像例 16.4 一样展开两步返回方程得到 $W_\varepsilon(x)=1/2+(\varepsilon^2/2)f(x)f'(x)+O(\varepsilon^3)$，余项因 $C^2$ 与相位紧而一致。取其极值，端点分别为 $1/2+(\varepsilon^2/2)\min(ff')+O(\varepsilon^3)$ 与 $1/2+(\varepsilon^2/2)\max(ff')+O(\varepsilon^3)$。若 $ff'$ 恒定，因为它是一周期函数 $f^2/2$ 的导数，常值必为零；于是 $f^2$ 恒定。非零常模的连续实函数不会过零，因而符号固定，这和半周期反对称矛盾。所以 $f$ 非零时 $ff'$ 不恒定，宽度系数严格正。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1。** 导数下界是 $1-2\pi r c>0$。一周期内有 $r$ 个瓶颈 $x=j/r$，每个点的 $a=1$，而 $b=(2\pi r)^2c/2=2\pi^2r^2c$。代入得等待系数 $\pi r/\sqrt{2\pi^2r^2c}=1/\sqrt{2c}$，故旋转数比 $\sqrt\delta$ 的极限为 $\sqrt{2c}$。瓶颈变多的同时每个因曲率较大而等待较短，两个比例精确抵消。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2。** 第一乘子的导数绝对值至多 $4\pi$，第二乘子至多 $3$；第一乘子绝对值至多 $2$，第二乘子的导数绝对值至多 $2\pi$，所以 $|\partial_x\Delta_\delta|\le16\pi c<1$，映射严格递增。零点在 $0,1/2$，$a$ 都是 $1$。第一乘子的二次系数为 $8\pi^2$，第二乘子在两点的值为 $3,1$，故 $b$ 依次是 $24\pi^2 c,8\pi^2 c$。等待系数相加为 $(1+1/\sqrt3)/\sqrt{8c}$，因此 $\rho(G_\delta)=\sqrt{8c}\,(1+1/\sqrt3)^{-1}\sqrt\delta+o(\sqrt\delta)$。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3。** 去掉整数平移后，$F_\omega-m$ 的位移是 $-A-\delta-A\sin(2\pi x)$。用 $x\mapsto-x$ 共轭得到提升 $G_\delta(x)=-(F_\omega(-x)-m)$，位移为 $\delta+A(1-\sin(2\pi x))$，即例题中的向右瓶颈。反射使实值旋转数取反，由 $G_\delta^n(x)=-(F_\omega-m)^n(-x)$ 直接可见，故 $\rho(F_\omega)-m=-\sqrt{2A}\sqrt\delta+o(\sqrt\delta)$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4。** 写 $F_\delta=T_{p/q}H_\delta$，其中 $H_\delta(x)=x+\delta+c(1-\cos(2\pi qx))$。两者交换，故 $F_\delta^n(x)=H_\delta^n(x)+np/q$。由 17.1 的同型计算，$\rho(H_\delta)=\sqrt{2c}\sqrt\delta+o(\sqrt\delta)$。再从返回映射检查：$F_\delta^q-p=H_\delta^q$，其零参数时的接触点与 $H_0$ 相同，共 $q$ 个，因为一直正向运动的点不能回到相同实位置。每个接触点上 $H'_0=1$，故用链式法则迭代 $q$ 次，将参数导数 $1$ 与相位二次系数 $2\pi^2q^2c$ 各乘 $q$。给定理 17.2 代入 $q$ 个等项，$\rho(H_\delta^q)$ 的首项为 $q\sqrt{2c}\sqrt\delta$；折回原步长除以 $q$，吻合前述答案。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5。** 位移的相位导数绝对值不超过 $8\pi c<1$，所以仍是保向提升。唯一零点在 $0$ 模一，邻域中 $(1-\cos(2\pi x))^2=4\pi^4x^4+O(x^6)$，故二次系数为零。此时局部位移与 $\delta+x^4$ 可比。取固定小 $r$，端点超越量在小 $\delta$ 下为 $O(r^4)$；边缘积分误差仍有界，且用小半径内的导数上界进行单步比较，瓶颈步数与 $\int_{-r}^r(\delta+x^4)^{-1}dx$ 有相同阶数。令 $x=\delta^{1/4}y$，得到该积分等于 $\delta^{-3/4}\int_{-r/\delta^{1/4}}^{r/\delta^{1/4}}(1+y^4)^{-1}dy$，后一个积分趋向有限正数。瓶颈外每圈只需有界步数，故平均一圈步数是 $\delta^{-3/4}$ 阶；取倒数得题述结论。
+
+</div>

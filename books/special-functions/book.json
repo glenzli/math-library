@@ -69,6 +69,56 @@
       "title": "第十一章　用 Beta 积分判断超几何函数在端点的去向"
     },
     {
+      "id": "jacobi-polynomials-and-rodrigues-orthogonality",
+      "file": "12_jacobi_polynomials_and_rodrigues_orthogonality.md",
+      "title": "第十二章　换掉区间两端的权，正交多项式会怎样变"
+    },
+    {
+      "id": "gaussian-quadrature-nodes-weights-and-error",
+      "file": "13_gaussian_quadrature_nodes_weights_and_error.md",
+      "title": "第十三章　只在若干点上采样，怎样多积分一倍次数的多项式"
+    },
+    {
+      "id": "endpoint-constrained-gauss-radau-and-lobatto",
+      "file": "14_endpoint_constrained_gauss_radau_and_lobatto.md",
+      "title": "第十四章　必须保留端点时，求积还能有多准"
+    },
+    {
+      "id": "legendre-lobatto-weights-and-discrete-inner-products",
+      "file": "15_legendre_lobatto_weights_and_discrete_inner_products.md",
+      "title": "第十五章　Lobatto 网格的权重与最高阶模态"
+    },
+    {
+      "id": "laguerre-weighted-polynomials-and-completeness",
+      "file": "16_laguerre_weighted_polynomials_and_completeness.md",
+      "title": "第十六章　Laguerre 多项式：半直线权重与完备性"
+    },
+    {
+      "id": "hermite-functions-and-the-fourier-transform",
+      "file": "17_hermite_functions_and_the_fourier_transform.md",
+      "title": "第十七章　Hermite 函数：振子本征基与 Fourier 对角化"
+    },
+    {
+      "id": "bessel-endpoint-integrals-and-large-arguments",
+      "file": "18_bessel_endpoint_integrals_and_large_arguments.md",
+      "title": "第十八章　大自变量下，Bessel 的振幅与相位从哪来"
+    },
+    {
+      "id": "indexed-bessel-zeros-and-large-radial-modes",
+      "file": "19_indexed_bessel_zeros_and_large_radial_modes.md",
+      "title": "第十九章　给远处的 Bessel 零点对上真正的编号"
+    },
+    {
+      "id": "airy-contour-and-positive-axis-asymptotics",
+      "file": "20_airy_contour_and_positive_axis_asymptotics.md",
+      "title": "第二十章　在 Airy 围道上，正轴的指数衰减怎样算出来"
+    },
+    {
+      "id": "airy-stationary-phase-and-linear-turning-points",
+      "file": "21_airy_stationary_phase_and_linear_turning_points.md",
+      "title": "第二十一章　到了线性转折点另一侧，指数量如何变成振荡"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

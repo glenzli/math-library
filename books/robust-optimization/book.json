@@ -59,6 +59,46 @@
       "title": "第九章　分布鲁棒性里的距离，怎样变成一张价目表"
     },
     {
+      "id": "moment-ambiguity-and-sharp-one-sided-tails",
+      "title": "第十章　只知道均值与方差，最多能有多少次超过阈值",
+      "file": "10_moment_ambiguity_and_sharp_one_sided_tails.md"
+    },
+    {
+      "id": "bounded-moment-ambiguity-and-excess-load",
+      "title": "第十一章　不只问超没超过，还想知道最多能超出多少",
+      "file": "11_bounded_moment_ambiguity_and_excess_load.md"
+    },
+    {
+      "id": "relative-entropy-balls-and-exponential-tilts",
+      "file": "12_relative_entropy_balls_and_exponential_tilts.md",
+      "title": "第十二章　相对熵预算下，最坏分布为什么是指数倾斜"
+    },
+    {
+      "id": "small-entropy-budgets-and-independent-risks",
+      "file": "13_small_entropy_budgets_and_independent_risks.md",
+      "title": "第十三章　很小的熵预算先量到方差，两份独立风险又怎样分预算"
+    },
+    {
+      "id": "tail-average-envelopes-and-robust-thresholds",
+      "file": "14_tail_average_envelopes_and_robust_thresholds.md",
+      "title": "第十四章　只看最差的一小部分：尾部平均与稳健门槛"
+    },
+    {
+      "id": "chi-square-ambiguity-threshold-and-saturation",
+      "file": "15_chi_square_ambiguity_threshold_and_saturation.md",
+      "title": "第十五章　平方偏差预算怎样删掉低损失情景"
+    },
+    {
+      "id": "indefinite-trust-region-duals-and-hard-cases",
+      "file": "16_indefinite_trust_region_duals_and_hard_cases.md",
+      "title": "第十六章　球内的不定二次式，什么时候不能照着逆矩阵算"
+    },
+    {
+      "id": "ellipsoidal-quadratic-robustness-and-exact-s-lemma",
+      "file": "17_ellipsoidal_quadratic_robustness_and_exact_s_lemma.md",
+      "title": "第十七章　如何用一个半正定块保证椭球里的所有扰动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

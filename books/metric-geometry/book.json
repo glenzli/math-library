@@ -74,6 +74,46 @@
       "title": "第十二章　球面的小范围里还能投影和求重心吗"
     },
     {
+      "id": "asymptotic-rays-and-busemann-functions",
+      "file": "13_asymptotic_rays_and_busemann_functions.md",
+      "title": "第十三章　渐近射线与 Busemann 函数"
+    },
+    {
+      "id": "flat-strips-and-parallel-geodesics",
+      "file": "14_flat_strips_and_parallel_geodesics.md",
+      "title": "第十四章　两条平行测地线之间为何是平带"
+    },
+    {
+      "id": "pointed-ultralimits-and-completeness",
+      "file": "15_pointed_ultralimits_and_completeness.md",
+      "title": "第十五章　没有收敛子列，也能为一列空间读出距离吗"
+    },
+    {
+      "id": "asymptotic-cones-and-real-trees",
+      "file": "16_asymptotic_cones_and_real_trees.md",
+      "title": "第十六章　把距离尺越拉越长，哪些空间最终像树"
+    },
+    {
+      "id": "finite-injective-hulls-and-tight-spans",
+      "file": "17_finite_injective_hulls_and_tight_spans.md",
+      "title": "第十七章　只给出有限点之间的距离，怎样补进必要的新点"
+    },
+    {
+      "id": "tight-span-rectangle-for-four-points",
+      "file": "18_tight_span_rectangle_for_four_points.md",
+      "title": "第十八章　四点的距离表中，什么时候藏着一块矩形"
+    },
+    {
+      "id": "optimal-correspondences-and-gh-geodesics",
+      "title": "第十九章　把配对的距离线性混合，怎样在形状空间里走最短路",
+      "file": "19_optimal_correspondences_and_gh_geodesics.md"
+    },
+    {
+      "id": "gh-stability-of-products-hyperspaces-and-wedges",
+      "title": "第二十章　坐标合在一起、点换成集合、再把空间拼起来，极限会变吗",
+      "file": "20_gh_stability_of_products_hyperspaces_and_wedges.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

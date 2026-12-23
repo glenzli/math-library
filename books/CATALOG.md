@@ -1,0 +1,280 @@
+# Math Library 书目
+
+[项目介绍](../README.md) · [English catalog](CATALOG.en.md)
+
+当前目录列出 187 册教材，按 16 个卷群导航。多卷书从各册入口进入子卷；书目不表示全册已完成或已经形式化。
+
+[导读、历史与教育](#education) · [逻辑与形式化](#logic) · [离散数学](#discrete-mathematics) · [基础代数与表示](#algebra-and-representation)
+
+[现代代数与几何](#modern-algebra-and-geometry) · [数论与 Langlands](#number-theory-and-langlands) · [线性代数与数值方法](#linear-and-numerical-mathematics) · [实分析、复分析与逼近](#analysis-foundations)
+
+[调和分析、泛函分析与算子](#analysis-and-operators) · [方程与演化](#equations-and-evolution) · [几何与拓扑](#geometry-and-topology) · [概率、统计与信息](#probability-statistics-and-information)
+
+[数学计算](#mathematical-computing) · [优化与决策](#optimization-and-decisions) · [数理物理](#mathematical-physics) · [应用建模](#applied-modeling)
+
+<a name="education"></a>
+
+## 导读、历史与教育
+
+- [数学教学、学习与证明](mathematics-teaching-and-proof/README.md)
+
+<a name="logic"></a>
+
+## 逻辑与形式化
+
+- [数学逻辑与集合论](logic-and-set-theory/README.md)
+- [构造数学](constructive-mathematics/README.md)
+- [描述集合论](descriptive-set-theory/README.md)
+- [形式化数学与可检查证明](formal-mathematics/README.md)
+- [直觉主义逻辑](intuitionistic-logic/README.md)
+- [模型论](model-theory/README.md)
+- [证明论](proof-theory/README.md)
+
+<a name="discrete-mathematics"></a>
+
+## 离散数学
+
+- [组合数学与图论](combinatorics-and-graph-theory/README.md)
+- [解析组合学](analytic-combinatorics/README.md)
+- [组合交换代数](combinatorial-commutative-algebra/README.md)
+- [组合博弈论](combinatorial-game-theory/README.md)
+- [代数组合学](enumerative-algebraic-combinatorics/README.md)
+- [生成函数与枚举](generating-functions/README.md)
+- [拟阵论](matroid-theory/README.md)
+- [拓扑图论](topological-graph-theory/README.md)
+
+<a name="algebra-and-representation"></a>
+
+## 基础代数与表示
+
+- [抽象代数](abstract-algebra/README.md)
+- [结合代数](associative-algebras/README.md)
+- [Hopf 代数](hopf-algebra-theory/README.md)
+- [不变量论](invariant-theory/README.md)
+- [李群与李代数](lie-groups-and-algebras/README.md)
+- [序理论与格](ordered-sets-and-lattices/README.md)
+- [李代数表示论](representation-theory-of-lie-algebras/README.md)
+- [通用代数](universal-algebra/README.md)
+
+<a name="modern-algebra-and-geometry"></a>
+
+## 现代代数与几何
+
+- [交换代数与代数几何](commutative-algebra-and-algebraic-geometry/README.md)
+- [范畴论：从普通范畴到 ∞-范畴](category-theory/README.md) · [英文版](category-theory/locales/en/README.md)
+- [同调代数](homological-algebra/README.md)
+- [层论与层上同调](sheaf-theory/README.md)
+- [代数形变理论](algebraic-deformation-theory/README.md)
+- [代数交叉理论](algebraic-intersection-theory/README.md)
+- [算术张量几何](arithmetic-tensor-geometry/README.md)
+- [双有理几何](birational-geometry/README.md)
+- [凝聚数学讲义](condensed-mathematics/README.md) · [英文版](condensed-mathematics/locales/en/README.md)
+- [K 理论](k-theory/README.md)
+- [Operad 与多元复合](operad-theory/README.md)
+- [奇点理论](singularity-theory/README.md)
+- [热带几何](tropical-geometry/README.md)
+
+<a name="number-theory-and-langlands"></a>
+
+## 数论与 Langlands
+
+- [经典数论](classical-number-theory/README.md)
+- [Langlands 纲领入门](langlands-program/README.md)
+
+<a name="linear-and-numerical-mathematics"></a>
+
+## 线性代数与数值方法
+
+- [线性代数](linear-algebra/README.md)
+- [数值分析与误差理论](numerical-analysis/README.md)
+- [数值线性代数](numerical-linear-algebra/README.md)
+- [渐近模型降阶](asymptotic-model-reduction/README.md)
+- [有限元数学](finite-element-mathematics/README.md)
+- [有限体积法的数学](finite-volume-mathematics/README.md)
+- [几何数值积分](geometric-integration/README.md)
+- [蒙特卡洛数值方法](monte-carlo-methods/README.md)
+- [多重网格方法](multigrid-methods/README.md)
+- [数值延拓与分岔](numerical-continuation-and-bifurcation/README.md)
+- [谱数值方法](spectral-numerical-methods/)
+- [不确定性量化](uncertainty-quantification/README.md)
+- [验证数值计算](verified-numerics/README.md)
+
+<a name="analysis-foundations"></a>
+
+## 实分析、复分析与逼近
+
+- [数学分析](mathematical-analysis/README.md)
+- [测度与积分](measure-and-integration/README.md)
+- [复分析](complex-analysis/README.md)
+- [逼近论](approximation-theory/README.md)
+- [多复变函数与复几何入门](several-complex-variables/README.md)
+- [特殊函数](special-functions/README.md)
+- [样条理论](spline-theory/README.md)
+
+<a name="analysis-and-operators"></a>
+
+## 调和分析、泛函分析与算子
+
+- [Fourier 分析与调和分析](fourier-and-harmonic-analysis/README.md)
+- [泛函分析](functional-analysis/README.md)
+- [分形分析](analysis-on-fractals/README.md)
+- [有限算子的线性响应](finite-operator-linear-response/README.md)
+- [积分变换与积分方程](integral-transforms-and-equations/README.md)
+- [插值空间理论](interpolation-space-theory/README.md)
+- [微局部分析](microlocal-analysis/README.md)
+- [非线性泛函分析](nonlinear-functional-analysis/README.md)
+- [算子代数](operator-algebras/README.md)
+- [小波分析](wavelet-analysis/README.md)
+
+<a name="equations-and-evolution"></a>
+
+## 方程与演化
+
+- [微分方程与科学计算](differential-equations-and-computation/README.md)
+- [偏微分方程](partial-differential-equations/README.md)
+- [动力系统与遍历理论](dynamical-systems/README.md)
+- [差分方程与泛函方程](difference-and-functional-equations/README.md)
+- [数学均匀化](mathematical-homogenization/README.md)
+- [拓扑动力系统](topological-dynamics/README.md)
+
+<a name="geometry-and-topology"></a>
+
+## 几何与拓扑
+
+- [点集拓扑](point-set-topology/README.md)
+- [微分流形与黎曼几何](differential-geometry/README.md)
+- [代数拓扑与同伦论](algebraic-topology/README.md)
+- [仿射与射影几何](affine-and-projective-geometry/README.md)
+- [特征类](characteristic-classes/README.md)
+- [配边理论](cobordism-theory/README.md)
+- [构型空间拓扑](configuration-space-topology/README.md)
+- [接触几何](contact-geometry/README.md)
+- [凸几何与离散几何](convex-and-discrete-geometry/README.md)
+- [微分拓扑](differential-topology/README.md)
+- [离散微分几何](discrete-differential-geometry/README.md)
+- [等变拓扑](equivariant-topology/README.md)
+- [外微分与积分](exterior-calculus/README.md)
+- [Finsler 几何](finsler-geometry/README.md)
+- [几何测度论](geometric-measure-theory/README.md)
+- [纽结理论](knot-theory/README.md)
+- [度量比较几何](metric-comparison-geometry/README.md)
+- [度量几何](metric-geometry/README.md)
+- [极小曲面理论](minimal-surface-theory/README.md)
+- [Morse 理论](morse-theory/README.md)
+- [Poisson 几何](poisson-geometry/README.md)
+- [黎曼曲面](riemann-surfaces/README.md)
+- [谱几何](spectral-geometry/README.md)
+- [辛几何](symplectic-geometry/README.md)
+- [三维流形拓扑](three-manifold-topology/README.md)
+
+<a name="probability-statistics-and-information"></a>
+
+## 概率、统计与信息
+
+- [概率论与数理统计](probability-and-statistics/README.md)
+- [随机过程](stochastic-processes/README.md)
+- [随机微积分](stochastic-calculus/README.md)
+- [贝叶斯统计](bayesian-statistics/README.md)
+- [分支过程](branching-processes/README.md)
+- [因果推断的数学](causal-inference-mathematics/README.md)
+- [试验设计](design-of-experiments/README.md)
+- [经验过程](empirical-processes/README.md)
+- [极值统计理论](extreme-value-theory/README.md)
+- [自由概率](free-probability/README.md)
+- [几何概率与随机截线](geometric-probability/README.md)
+- [高维概率](high-dimensional-probability/README.md)
+- [无限维概率](infinite-dimensional-probability/README.md)
+- [信息论的数学基础](information-theory/README.md)
+- [相互作用粒子系统](interacting-particle-systems/README.md)
+- [潜变量统计](latent-variable-models/README.md)
+- [鞅论](martingale-theory/README.md)
+- [统计学习理论](mathematical-statistical-learning/README.md)
+- [多元统计](multivariate-statistics/README.md)
+- [非参数统计](nonparametric-statistics/README.md)
+- [渗流理论](percolation-theory/README.md)
+- [点过程](point-processes/README.md)
+- [概率预测的评分](probabilistic-forecast-evaluation/README.md)
+- [随机矩阵](random-matrix-theory/README.md)
+- [更新过程与更新理论](renewal-theory/README.md)
+- [稳健统计](robust-statistics/README.md)
+- [空间统计](spatial-statistics/README.md)
+- [统计假设检验](statistical-hypothesis-testing/README.md)
+- [拓扑数据分析](statistical-topology/README.md)
+- [调查抽样](survey-sampling/README.md)
+- [生存分析](survival-analysis/README.md)
+- [时间序列分析](time-series-analysis/README.md)
+
+<a name="mathematical-computing"></a>
+
+## 数学计算
+
+- [计算机科学的数学基础](mathematical-computer-science/README.md)
+- [图上扩散的数学](graph-diffusion-mathematics/README.md)
+- [项重写理论](term-rewriting-theory/README.md)
+
+<a name="optimization-and-decisions"></a>
+
+## 优化与决策
+
+- [优化与变分方法](optimization-and-variational-methods/README.md)
+- [线性状态空间与滤波](linear-state-space-filtering/README.md)
+- [控制理论的数学基础](mathematical-control/README.md)
+- [数理经济学](mathematical-economics/README.md)
+- [博弈论的数学基础](mathematical-game-theory/README.md)
+- [反问题与正则化](mathematical-inverse-problems/README.md)
+- [运筹学的数学基础](mathematical-operations-research/README.md)
+- [单调算子与分裂方法](monotone-operator-methods/README.md)
+- [多目标优化](multiobjective-optimization/README.md)
+- [网络流优化](network-flow-optimization/README.md)
+- [在线凸优化](online-convex-optimization/README.md)
+- [最优停止](optimal-stopping/README.md)
+- [最优传输](optimal-transport/README.md)
+- [排队论](queueing-theory/README.md)
+- [稳健优化](robust-optimization/README.md)
+- [形状优化](shape-optimization/README.md)
+- [随机控制](stochastic-control/README.md)
+- [变分不等式](variational-inequalities/README.md)
+
+<a name="mathematical-physics"></a>
+
+## 数理物理
+
+- [经典力学的数学基础](classical-mechanics/README.md)
+- [几何力学](geometric-mechanics/README.md)
+- [气体动理学](kinetic-theory-of-gases/README.md)
+- [晶格振动的数学](lattice-dynamics/README.md)
+- [数学声学](mathematical-acoustics/README.md)
+- [天体力学的数学基础](mathematical-celestial-mechanics/README.md)
+- [数学宇宙学](mathematical-cosmology/README.md)
+- [弹性与连续固体力学的数学基础](mathematical-elasticity/README.md)
+- [数学电磁学](mathematical-electromagnetism/README.md)
+- [流体力学的数学基础](mathematical-fluid-dynamics/README.md)
+- [光学相干性的数学](mathematical-optical-coherence/README.md)
+- [数学光学与波动](mathematical-optics/README.md)
+- [相变的数学](mathematical-phase-transitions/README.md)
+- [相对论的几何基础](mathematical-relativity/README.md)
+- [数学流变学](mathematical-rheology/README.md)
+- [统计力学的数学基础](mathematical-statistical-mechanics/README.md)
+- [热力学的数学基础](mathematical-thermodynamics/README.md)
+- [量子统计的数学](mathematics-of-quantum-statistics/README.md)
+- [量子理论的数学基础](mathematics-of-quantum-theory/README.md)
+- [非平衡热力学](nonequilibrium-thermodynamics/README.md)
+- [偏振光学](polarization-optics/README.md)
+- [散射理论](scattering-theory/README.md)
+- [软物质数学](soft-matter-mathematics/README.md)
+
+<a name="applied-modeling"></a>
+
+## 应用建模
+
+- [量纲分析](dimensional-analysis/README.md)
+- [天体测光的数学](mathematical-astronomical-photometry/README.md)
+- [生命科学的数学模型](mathematical-biology/README.md)
+- [地图投影的数学](mathematical-cartography/README.md)
+- [地球系统的数学模型](mathematical-geophysical-models/README.md)
+- [数学成像](mathematical-imaging/README.md)
+- [数学形态学](mathematical-morphology/README.md)
+- [色彩表征的数学](mathematics-of-colour/README.md)
+- [晶体对称性的数学](mathematics-of-crystal-symmetry/README.md)
+- [音乐的数学](mathematics-of-music/README.md)
+- [潮汐的数学](mathematics-of-tides/README.md)

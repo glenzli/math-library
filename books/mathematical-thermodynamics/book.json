@@ -64,6 +64,36 @@
       "title": "第十章　平均组成一定时，为什么有时会分成两相"
     },
     {
+      "id": "ideal-reaction-equilibrium-and-van-t-hoff",
+      "file": "11_ideal_reaction_equilibrium_and_van_t_hoff.md",
+      "title": "第十一章　反应能走多远，温度和压强怎样改变平衡"
+    },
+    {
+      "id": "stoichiometric-classes-and-detailed-balance",
+      "file": "12_stoichiometric_classes_and_detailed_balance.md",
+      "title": "第十二章　多条反应怎样共用一个自由能"
+    },
+    {
+      "id": "finite-heat-baths-and-negative-capacity-stability",
+      "file": "13_finite_heat_baths_and_negative_capacity_stability.md",
+      "title": "第十三章　负热容分支接上有限热浴，平衡还能稳定吗"
+    },
+    {
+      "id": "massieu-duality-and-missing-canonical-energies",
+      "file": "14_massieu_duality_and_missing_canonical_energies.md",
+      "title": "第十四章　固定温度为什么会跳过一段能量"
+    },
+    {
+      "id": "finite-thermal-reservoirs-and-maximum-work",
+      "file": "15_finite_thermal_reservoirs_and_maximum_work.md",
+      "title": "第十五章　两块有限的物体之间，温差最多能换出多少功"
+    },
+    {
+      "id": "exergy-and-lost-work-against-an-environment",
+      "file": "16_exergy_and_lost_work_against_an_environment.md",
+      "title": "第十六章　冷物体也能帮忙做功，环境定下了可用功的零点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

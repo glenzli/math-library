@@ -16,6 +16,10 @@
 8. [把带噪读数重建为合法的 Stokes 向量](08_stokes_cone_constrained_least_squares.md)
 9. [偏振球转一整圈，振幅为什么可能变号](09_su2_sphere_rotations_and_synthesis.md)
 10. [偏振回到了原点，干涉条纹为什么没有回去](10_pancharatnam_geometric_phase.md)
+11. [怎样判断一张 Mueller 表真能由 Jones 分支平均出来](11_jones_mixture_covariance_and_branch_rank.md)
+12. [测出来的 Mueller 表不合法，怎样改动最少](12_noisy_mueller_fits_and_intensity_constraints.md)
+13. [无损 Jones 混合的带符号四面体](13_lossless_jones_mixtures_and_signed_tetrahedron.md)
+14. [均匀介质中的退偏速率和连续叠层](14_homogeneous_depolarization_rates_and_embedding.md)
 
 [习题解答](SOLUTIONS.md)
 

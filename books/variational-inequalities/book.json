@@ -59,6 +59,46 @@
       "title": "第九章　刚离开障碍，为什么上升是二次的"
     },
     {
+      "id": "discrete-obstacle-active-sets-and-stability",
+      "file": "10_discrete_obstacle_active_sets_and_stability.md",
+      "title": "第十章　哪些离散节点碰到了障碍，怎么凭数值判断"
+    },
+    {
+      "id": "obstacle-primal-dual-gap-and-certificates",
+      "file": "11_obstacle_primal_dual_gap_and_certificates.md",
+      "title": "第十一章　不知道精确接触名单，也可以证明误差不大"
+    },
+    {
+      "id": "critical-cones-and-directional-obstacle-response",
+      "file": "12_critical_cones_and_directional_obstacle_response.md",
+      "title": "第十二章　刚好贴住又没有反力的节点，会朝哪边走"
+    },
+    {
+      "id": "minimum-residual-and-safeguarded-newton",
+      "file": "13_minimum_residual_and_safeguarded_newton.md",
+      "title": "第十三章　互补方程有折角，为什么 Newton 仍能一步到位"
+    },
+    {
+      "id": "halfspace-extragradient-and-weak-convergence",
+      "file": "14_halfspace_extragradient_and_weak_convergence.md",
+      "title": "第十四章　为什么第二次投影只需落到一个半空间"
+    },
+    {
+      "id": "backtracking-extragradient-for-continuous-maps",
+      "file": "15_backtracking_extragradient_for_continuous_maps.md",
+      "title": "第十五章　不知道 Lipschitz 常数时，怎样让试探自己决定步长"
+    },
+    {
+      "id": "bregman-mirror-prox-and-entropy-game-gaps",
+      "file": "16_bregman_mirror_prox_and_entropy_game_gaps.md",
+      "title": "第十六章　把外梯度的尺换成 Bregman 距离，哪一步仍能相消"
+    },
+    {
+      "id": "stochastic-mirror-prox-and-uniform-gap-certificates",
+      "file": "17_stochastic_mirror_prox_and_uniform_gap_certificates.md",
+      "title": "第十七章　两次带噪查询，为什么还要给最坏对手另记一本账"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

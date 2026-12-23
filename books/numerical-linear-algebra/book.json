@@ -59,6 +59,46 @@
       "title": "第九章　Arnoldi 正交化与 GMRES"
     },
     {
+      "id": "preconditioned-cg-and-spectral-clusters",
+      "file": "10_preconditioned_cg_and_spectral_clusters.md",
+      "title": "第十章　给共轭梯度换尺度，而不丢掉对称性"
+    },
+    {
+      "id": "lanczos-ritz-and-spectral-quadrature",
+      "file": "11_lanczos_ritz_and_spectral_quadrature.md",
+      "title": "第十一章　三项递推怎样给出可校验的近似特征值"
+    },
+    {
+      "id": "minres-for-symmetric-indefinite-and-singular-systems",
+      "file": "12_minres_for_symmetric_indefinite_and_singular_systems.md",
+      "title": "第十二章　矩阵对称但不定，还能逐步减小残差吗"
+    },
+    {
+      "id": "minres-spectral-gaps-and-absolute-value-preconditioning",
+      "file": "13_minres_spectral_gaps_and_absolute_value_preconditioning.md",
+      "title": "第十三章　正负两团谱，怎样一起控制 MINRES 的收敛"
+    },
+    {
+      "id": "block-subspace-iteration-and-quadratic-ritz-error",
+      "file": "14_block_subspace_iteration_and_quadratic_ritz_error.md",
+      "title": "第十四章　用一整块向量迭代：子空间误差和 Ritz 值误差差一阶"
+    },
+    {
+      "id": "residual-gap-subspace-certificates-and-perturbation",
+      "file": "15_residual_gap_subspace_certificates_and_perturbation.md",
+      "title": "第十五章　残差很小，它到底靠近哪一块谱"
+    },
+    {
+      "id": "golub-kahan-bidiagonalization-and-lsqr",
+      "file": "16_golub_kahan_bidiagonalization_and_lsqr.md",
+      "title": "第十六章　长方阵不组成正规矩阵，也能逐步解最小二乘吗"
+    },
+    {
+      "id": "lsqr-filter-polynomials-and-hybrid-regularization",
+      "file": "17_lsqr_filter_polynomials_and_hybrid_regularization.md",
+      "title": "第十七章　残差一路变小，为什么含噪最小二乘反而会越算越坏"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

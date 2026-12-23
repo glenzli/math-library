@@ -522,3 +522,311 @@ $$
 **解 9.5。** 令 $s=x-1/2$，悬空部分为 $0<s<r$，在那里 $b=4-6x=1-6s$，故本性下确界是 $1-6r>0$。$w=\tfrac12s^2-s^3$，其导数 $s(1-3s)>0$ 在此区间成立，左半球间隙为零。故上确界的精确值是 $(1/2-r)r^2$。因 $d=1$，(9.3) 的保证值为 $(1-6r)r^2/2$，与精确值的比是 $(1-6r)/(1-2r)$，随 $r\downarrow0$ 趋于一。这里界能渐近达到，是因为一侧的曲率趋于同一个正数，且一维半线模型与球形屏障的系数一致。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 若第二点接触，$w_2=0$，自由的第一点满足 $2w_1=1$，故 $w=(1/2,0)$。乘矩阵并减去 $b$ 得 $r=(0,3/2)$，符号与互补全满足。若两点都自由，就需 $Aw=b$，解为 $(0,-1)$，第二点间隙为负，故这个候选不可行。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** $Ag=(1,1)$，故 $b=f-Ag=(1,-2)$，与例 10.3 相同。于是 $u=g+w=(3/2,1)$；反力可在平移坐标中算 $Aw-b=(0,3/2)$，等于 $Au-f$。原坐标只有第二点位移等于障碍值。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** $F=\{1\},S=\{2\}$，$a=1/2,c=3/2,M=1/2,L=1$。所以 $a/M=1$、$c/(1+LM)=(3/2)/(3/2)=1$，定理保证 $\|\Delta b\|_\infty<1$ 内名单不变。指定扰动给 $b'=(5/4,-9/4)$，仍用 $w_2'=0$，求 $w_1'=5/8$，$r_2'=-5/8+9/4=13/8$，$r_1'=0$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** $w=0$ 时 $r=-b=(0,1)$，满足互补；退化的是第一点，$w_1=r_1=0$。把 $b_1$ 改为 $\delta\in(0,1/2)$ 时，试第一点自由得 $w_1=\delta/2>0$、$w_2=0,r_2=1-\delta/2>0$，从而仅第二点接触。若 $\delta\in(-1/2,0)$，保留 $w=0$ 给 $r=(-\delta,1)>0$，两点都接触。任意小的载荷改动就能改变严格状态。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 方程 $r_i=a_iw_i-b_i$ 配上符号与互补，逐坐标给 $w_i=\max(b_i,0)/a_i$、$r_i=\max(-b_i,0)$。$b_i>0$ 时有正间隙零反力，$b_i<0$ 时有零间隙正反力；$b_i=0$ 时二者都零，正好是退化情形。代入三种取值都满足 (10.2)，故由唯一性确为解。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** $J(1,0)=\frac12(2)-1=0$。$b+r=(1,-1)$，解出 $v=(1/3,-1/3)$，所以 $D(r)=-\frac12(1,-1)\cdot(1/3,-1/3)=-1/3$，间隙为 $1/3$。用 (11.2) 时 $w-v=(2/3,1/3)$，经 $A$ 加权的范数平方为 $2/3$，而 $r^{\mathsf T}w=0$，也得 $1/3$。因此真实能量范数误差至多 $\sqrt{2/3}$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** $Aw-b=(-1,2)$，故 $r=(0,2)$，残量 $e=(-1,0)$，互补项为零。由 $\alpha=1$，(11.4) 给上界 $1/2$。精确地，$b+r=(1,0)$，$v=(2/3,1/3)$，于是 $D=-1/3$，$J(0)=0$，实际配对间隙为 $1/3$。只用矩阵下谱界免去一次求逆，但证书相应宽松。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** $A(1,1)=(1,1)$，再减 $b=(1,-2)$ 恰得 $(0,3)=r$，所以平衡残量为零。因 $v=A^{-1}(b+r)=w$，(11.2) 的平方项为零，但 $r^{\mathsf T}w=3$，故配对间隙为 $3$。精确的互补要求 $w_2r_2=0$，而这里 $1\cdot3>0$，所以不能是精确解。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** $Aw-b=(0,6)$ 已非负，取正部即 $r=(0,6)$。平衡残量零，故间隙恰等于 $r^{\mathsf T}w=6$，给误差界 $\sqrt{12}$。对角系统的精确解是 $w_*=(1,0)$，故误差向量为 $(0,1)$，真实能量范数是 $\sqrt3$。近似反力合法但较松，间隙证书不必等于真实误差。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 真反力满足 $A^{-1}(b+r_*)=w_*$。把它代入 (11.2)，得到 $2(J(w)-D(r_*))=\|w-w_*\|_A^2+2r_*^{\mathsf T}w$，左边就是证书右端的平方。因为 $r_*,w$ 都非负，额外项为零恰当且仅当每个真反力为正的节点上候选间隙仍是零；此时证书精确。候选并不必须在其余节点上已经等于真实解。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** $w_0=(2,0,0)$，$r_0=(0,0,1)$；第一坐标自由，第三固定，第二弱接触。故 $C=\mathbb R\times[0,\infty)\times\{0\}$，$v(h)=(h_1,(h_2)_+,0)$。直接看 $w(b)$ 是逐坐标正部；若 $\|h\|_\infty<1$，第一坐标所受的载荷仍正，第三仍负，所以这时精确增量就是 $v(h)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 直接验算 $w_0=(1,0)$、$r_0=(0,0)$。因此 $v_1$ 自由、$v_2\ge0$，首行平衡给 $v_1=(p+v_2)/2$。第二行的增量反力是 $(3/2)v_2-(q+p/2)$，故
+$$
+v_2=\frac23(q+p/2)_+,\qquad v_1=\frac{p+v_2}{2}.
+$$
+第二节点沿该方向离开障碍当且仅当 $q+p/2>0$。这说明只看载荷的第二坐标是不够的：矩阵的非对角元会传递第一坐标的变化。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 对 $f(t)=f+t g,\ \psi(t)=\psi+t\eta$，有效载荷变为 $b_0+t(g-A\eta)$。按定理 12.2，$w$ 的方向响应为 $v(g-A\eta)$，因此 $z$ 的响应为 $\eta+v(g-A\eta)$。本例 $g-A\eta=(1,-2)$；习题 12.2 给 $v_2=0,\ v_1=1/2$，于是 $z$ 的响应为 $(1/2,1)$。第二个间隙不变，不等于第二个物理位置不变：它跟着升起的障碍一起走。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 记 $F=J_{\mathrm{free}}$、$S=J_{\mathrm{fixed}}$。条件是 $v_S=0$ 与 $A_{FF}v_F=h_F$，故矩阵为
+$$
+\begin{pmatrix} A_{FF}^{-1}&0\\0&0\end{pmatrix}.
+$$
+若 $F$ 非空，由 $A$ 正定知其主子块 $A_{FF}$ 对称正定，逆亦如此；因此整体矩阵对称半正定且秩为 $|F|$。若 $F$ 为空，不需解空线性系统，$v=0$，秩为零。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 对增量 $h=(2t,-t\pm t^2)$，有 $q+p/2=\pm t^2$。由习题 12.2 的公式和局部精确性，
+$$
+w_+(t)=(1+t+t^2/3,\ 2t^2/3),\qquad
+w_-(t)=(1+t,\ 0).
+$$
+第二坐标反力在正支为零，在负支为 $t^2$。两支的一阶响应都为 $(1,0)$；对弱节点，一阶间隙与一阶反力都为零，二阶方向才决定该节点是离开，还是压住障碍。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 各行按 $D$ 重组后，
+$$
+J_D=\begin{pmatrix}1+d_1&-d_1\\-d_2&1+d_2\end{pmatrix},
+\qquad \det J_D=1+d_1+d_2.
+$$
+由于两个权重都非负，行列式至少是 $1$。这也展示了为什么非对称的选行矩阵仍可能完全可逆；不用硬把它称为对称正定矩阵。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 算得 $b+(I-A)c=(0,1)$。在该载荷下无约束解为 $(1/3,2/3)$，两坐标非负，所以也是约束解。故 $F^{-1}(c)=(4/3,-1/3)$。回代得 $Ay-b=(1,-1)$，与 $y$ 逐坐标取 min 正好为 $c$，即使 $y$ 本身并不全可行。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 基准解 $w^*=(1,0)$。对 $y=(1+s,s)$，反力向量为 $(s,s)$，因此首行严格选反力，次行完全打平。故 $D=\operatorname{diag}(1,d_2)$，$d_2$ 可为任意 $[0,1]$ 中的数；$F(y)=(s,s)$。利用习题 13.1 的矩阵，
+$$
+J_D\binom{s}{s}=\binom{s}{s}=F(y).
+$$
+所以校正量就是 $(s,s)$，更新后恰为 $(1,0)$。这个特例沿所给直线甚至不需要 $s$ 小。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 第一分量的反力是 $y_1+1$，互补只容许 $y_1=0$。第二分量反力是 $1-y_2$，互补给 $y_2=0$ 或 $y_2=1$。在 $y=(0,1/2)$，第二行的间隙与反力都是 $1/2$，可选 $d_2=1/2$；该行系数为 $1-d_2-d_2=0$，所以 $J_D$ 奇异，且第二行残量仍为 $1/2$。引理 13.2 最后由 $v^\mathsf TAv\le0$ 推出 $v=0$ 的步骤，在此失效；这个例子也没有严格凸性保障唯一解。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 绝对值函数在特征值区间凸，且两端真是特征值，所以 $q(\tau)=\max\{|1-\tau\alpha|,|1-\tau\beta|\}$。若 $\tau<2/(\alpha+\beta)$，有 $q(\tau)\ge1-\tau\alpha>(\beta-\alpha)/(\beta+\alpha)$；若 $\tau$ 大于该值，则 $q(\tau)\ge\tau\beta-1>(\beta-\alpha)/(\beta+\alpha)$。故最优步长与常数为
+$$
+\tau_*=\frac{2}{\alpha+\beta},\qquad q_*=\frac{\beta-\alpha}{\beta+\alpha}.
+$$
+若 $q_*>0$，任何满足 $q_*^N R<r$ 的非负整数 $N$ 都足够：至多做 $N$ 次后备步，下一次试步必命中。若 $q_*=0$，至多一次后备步就已抵达真解。若 $R<r$，不需要后备步。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解 14.1。** $\|a\|^2=5$，$\langle a,w-y\rangle=8$，故（14.2）给 $p=w-(8/5)a=(4/5,13/5)$，且 $\langle a,p-y\rangle=0$。对任意 $z\in D$，$\langle w-p,z-p\rangle=(8/5)\langle a,z-y\rangle\le0$，验证了投影条件。对于 $w'$，内积是 $-2$，它已在半空间内，投影即 $w'$；位移为零，满足全部投影不等式。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解 14.2。** 正象限上的变分不等式等价于 $u_i\ge0$、$F_i(u)\ge0$、$u_iF_i(u)=0$（逐坐标比较 $u$ 向正向的一步、以及把该坐标设零，反向代入不等式）。因 $F_1(u)=u_2+2>0$，必须有 $u_1=0$，继而 $F_2(u)=5/2>0$，故 $u_2=0$。原点确实满足这组式子。第一次投影得 $y=(0,1/4)$，第二次投影输入为 $(-1/8,-1/4)$。投到正象限得到 $(0,0)$，而投到半空间 $\{z_1\ge0\}$ 得到 $(0,-1/4)$，两者到解的距离分别为零与 $1/4$。这一轮的便宜投影并不比双投影更贴近解，但比初值到解的距离 $\sqrt2$ 小。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解 14.3。** 强单调性用于同在 $K$ 的 $y,u$：$\langle F(y),y-u\rangle\ge\mu\|y-u\|^2$。由（14.3）估计交叉项，再丢掉 $a\|x^+-y\|^2$，可得
+$$
+\|x^+-u\|^2\le\|x-u\|^2-a\|x-y\|^2-b\|y-u\|^2.
+$$
+对两个长度 $s=\|x-y\|$、$t=\|y-u\|$，加权 Cauchy–Schwarz 给 $(s+t)^2\le(1/a+1/b)(as^2+bt^2)$，且 $s+t\ge\|x-u\|$。故得所求系数。因 $0<a<1$、$b>0$，$0<ab/(a+b)<a<1$。整个过程不需要在不可行的 $x$ 处使用强单调性。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解 14.4。** $L=1$ 可取，$\tau=1$ 时 $y_k=x_k-F(x_k)=0$；约束是全空间，故 $D=H$，$x_{k+1}=x_k-F(0)=x_k$。非零初值永远保持非零，不能收敛到唯一解零。但每个可行输出 $y_k$ 已是解；对任何非空比较集 $E$，$g_E(0)=\sup_{v\in E}(-v^2)\le0$，所以（14.5）的非负上界仍然成立。推导均值估计时只需 $\tau L\le1$，而在（14.4）中要让位移趋零，系数必须严格为正。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解 14.5。** $\langle F(x)-F(y),x-y\rangle=\sum_{j\ge1}(x_j-y_j)^2/j\ge0$，同时 $\|F(x)-F(y)\|\le\|x-y\|$。只有零使 $F(x)=0$，在全空间它就是唯一解。两次投影都是恒等映射，故第 $j$ 坐标每轮乘以 $q_j=1-\tau/j+\tau^2/j^2$。$0<q_j<1$，且 $q_j\to1$。任取有限坐标，$q_j^k x_{0,j}\to0$；剩余坐标的平方和不超过初值相应尾和，可先取有限截断让尾和任意小。这证明范数收敛。若有共同 $q<1$，取标准单位向量 $e_j$ 初值便要求 $q_j\le q$ 对所有 $j$ 成立，与 $q_j\to1$ 矛盾。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解 15.1。** $y_\tau=1-\tau$；这里 $\tau>0$，将（15.1）除以 $\tau$ 得 $1-(1-\tau)^3\le1/2$（所有候选不超过一）。$\tau=1,1/2,1/4$ 时左侧分别为 $1,7/8,37/64$，均不通过。$\tau=1/8$ 时为 $169/512<1/2$，故首次接受，得到 $y=7/8$。半空间为整个实线，故 $x^+=1-(1/8)(7/8)^3=3753/4096$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解 15.2。** $y_\tau=x-\tau\sqrt{x}$，所以（15.1）等价于 $|\sqrt{x}-F(y_\tau)|\le\eta\sqrt{x}$。$y_\tau\le x$ 而 $F$ 非减，故左侧为 $\sqrt{x}-F(y_\tau)$。通过时 $F(y_\tau)\ge(1-\eta)\sqrt{x}>0$，所以 $y_\tau>0$，且平方得到 $y_\tau\ge(1-\eta)^2x$。代入 $y_\tau$ 即 $\tau\le(2\eta-\eta^2)\sqrt{x}$。反过来这个阈值保证 $y_\tau\ge(1-\eta)^2x>0$，逐步反推就得通过。当 $x\downarrow0$，通过阈值趋零，确实没有统一的正下界；定理 15.2 在步长趋零时用被拒档位证明极限仍为解，不要求（15.4）。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解 15.3。** 第一档 $\tau=1/2$ 给 $y=(1/2,0)$。方向差和位移范数都为 $1/2$，故（15.1）是 $1/4\le7/20$，通过。$D=\mathbb R^2$，输出为 $x-(1/2)F(y)=(3/4,0)$。算子的最小全域 Lipschitz 常数为 $10$，用它保证（15.1）会要求 $\tau\le7/100$；本轮两点都在横轴上，方向差只见到该方向的斜率一，因此允许更大步长。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解 15.4。** 第 $k$ 轮选的 $\tau_k=\bar\tau\beta^{k+1}$ 在候选网格上。$y_k=(1-\tau_k)x_k$，故（15.1）只要求 $\tau_k\le 1/2$（位移为零时也通过）。输出为 $x_{k+1}=(1-\tau_k+\tau_k^2)x_k$。设 $v_k=\tau_k-\tau_k^2$，则 $0<v_k\le\tau_k\le1/4$，$\sum v_k\le\sum\tau_k=1/2$。由 $-\log(1-v_k)\le2v_k$，部分积 $\prod_{k<N}(1-v_k)$ 单调下降而始终不小于 $e^{-1}$。因此极限至少为 $x_0e^{-1}>0$，不是唯一解零。首档 $\tau=1/2$ 原本每次都通过；故这个选择故意违背了接受首档的规则，不与定理冲突。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解 15.5。** 旋转保长，所以在位移不为零的情况下，（15.1）化为 $\tau\le3/4$，首次接受 $1/2$。若某个候选使位移为零，投影条件已给出一个解，可停止。第一轮 $y_0=(1,-1/2)$ 且投影法向量为零，于是 $x_1=x_0-(1/2)F(y_0)=(3/4,-1/2)$。对任意 $z\in K$，$\langle F(v),z-v\rangle=-v_2z_1+v_1z_2$，在方盒上的上确界为 $|z_1|+|z_2|$，所以 $g_K(y_0)=3/2$。初值到比较点的平方距离最大为 $5$，在例如 $(-1,1)$ 取到；前 $N$ 个完成且未停止的轮次各取 $\tau_k=1/2$，故（15.5）给可行点均值的 $g_K$ 不超过 $5/N$。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解 16.1。** 此时 $D_\psi(u,z)=\tfrac12\|u-z\|_2^2$，目标配方后只差一个与 $u$ 无关的常数，故 $P_z(g)=\Pi_K(z-g)$。在一维 $F(z)=z$ 且两步未触及边界时，$w=(1-\eta)z$，正确校正为 $z^+=z-\eta w=(1-\eta+\eta^2)z$。若锚到 $w$，校正变成 $w-\eta w=(1-\eta)^2z$，不是同一更新。式（16.3）来自相同锚点产生的距离相消，不能沿用到后一算法。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解 16.2。** $w=z-\eta Jz$，故 $z^+=z-\eta Jw=(1-\eta^2)z-\eta Jz$，用到 $J^2=-I$。$z\perp Jz$ 且范数相同，因此非零初值的平方范数比为 $(1-\eta^2)^2+\eta^2=1-\eta^2+\eta^4$。当且仅当 $0<\eta<1$ 时（在所问区间中）严格小于一；$\eta=1$ 恰好只旋转初值，不缩短。这不与平均点缺口界矛盾。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解 16.3。** 未归一的权重为 $(1/2,1/6)$，总和 $2/3$，所以 $P_z(g)=(3/4,1/4)$。对 $u=(1,0)$，$D_\psi(u,z)=\log2$，且 $\|u-z\|_1=1$，强凸界要求 $\log2\ge1/2$；例如 $\log2=\int_1^2 dt/t>1/2$，确实成立。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解 16.4。** 对 $A=I_2$，$\max_{y'}x^{\mathsf T}Ay'=\max_i x_i=3/4$，$\min_{x'}{x'}^{\mathsf T}Ay=\min_j y_j=1/3$，因为单纯形上的线性最大、最小在某个顶点实现。故缺口为 $3/4-1/3=5/12$。若双方均为 $(1/2,1/2)$，最大与最小都为 $1/2$，缺口为零。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解 16.5。** 每次一阶下界从 $0$ 降至 $-\varepsilon$，使式（16.1）的右侧多加 $+\varepsilon$。对两步分别取 $u$ 和 $z^+$ 仍合法，因为误差界对所有试探点都成立。式（16.3）中来自共用锚点的同一个距离依旧相消，只多出 $\varepsilon_t^{(1)}+\varepsilon_t^{(2)}$。原步长条件仍吸收算子变化项，故对时间求和、除 $S_N$ 后，式（16.4）的新上界为
+$$
+\frac{\Omega_0+\sum_{t<N}(\varepsilon_t^{(1)}+\varepsilon_t^{(2)})}{S_N}.
+$$
+这里没有把「近端目标值误差」自动当成这个一阶不等式误差；前者需要另行推导。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解 17.1。** 每固定一个 $u$，$\mathbb E[\zeta u]=u\mathbb E[\zeta]=0$，故第一量为零。看见 $\zeta$ 后取 $u=\zeta$，第二量为 $\mathbb E|\zeta|=1$，也是每次可取的最大值。它说明对固定试探点可消掉的项，在缺口允许取随机化后的最坏试探点时不会自动消掉；先拿期望再取上确界只控制了另一个量。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解 17.2。** 写共享误差为 $\xi_0=\zeta_0=\varepsilon\in\{-1,1\}$。第一步 $w_0=-\eta\varepsilon$，未触及边界，所以知道第一步查询或知道 $w_0$ 就知道 $\zeta_0$：$\mathbb E[\zeta_0\mid\mathcal G_0]=\varepsilon$，不是零。并且
+$$
+\mathbb E[\zeta_0(0-w_0)]=\mathbb E[\eta\varepsilon^2]=\eta>0 .
+$$
+两次误差各自的无条件均值虽都为零，仍不能用于主证明的第二个条件期望。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解 17.3。** 配方给 $v^+=v+\eta\zeta$。直接展开，
+$$
+\tfrac12\|u-v\|^2-\tfrac12\|u-v^+\|^2
+=\eta\langle\zeta,u-v\rangle-\tfrac12\eta^2\|\zeta\|^2 .
+$$
+移项即表明（17.4）取等。若参数写成 $+\eta\zeta$，则更新为 $v-\eta\zeta$；相同距离差的线性项变成 $-\eta\langle\zeta,u-v\rangle$，不能拿来抵消原待控制的正号项。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解 17.4。** 写对偶内积为 $(\cdot,\cdot)_*$。因为 $\xi_t$ 在 $\mathcal G_t$ 已知，
+$$
+\mathbb E[(\zeta_t,\xi_t)_*]
+=\mathbb E[(\mathbb E[\zeta_t\mid\mathcal G_t],\xi_t)_*]=0.
+$$
+所以 $\mathbb E\|\zeta_t-\xi_t\|_*^2=\mathbb E\|\zeta_t\|_*^2+\mathbb E\|\xi_t\|_*^2$。式（17.5）的方差常数于是可由 $2\sigma_1^2+\tfrac52\sigma_2^2$ 降为 $\sigma_1^2+\tfrac32\sigma_2^2$。用到的是条件均值零，不是无条件独立。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解 17.5。** 两份平均的条件二阶矩分别至多 $\sigma^2/b_1,\sigma^2/b_2$，因为在内积展开时不同样本的条件交叉项为零。按上一题，方差常数为
+$$
+\sigma^2\left(\frac1{b_1}+\frac{3/2}{b_2}\right).
+$$
+令 $b_2=B-b_1$，对括号求导得 $-1/b_1^2+(3/2)/(B-b_1)^2$。二阶导为正且导数在两端一负一正，唯一极小处 $b_2/b_1=\sqrt{3/2}$，最小值为 $\sigma^2(1+\sqrt{3/2})^2/B$。若 $\sigma=0$，任何分配的方差项都为零。若 $\sigma>0$ 且 $B$ 是至少为二的整数，令 $b_1$ 在 $1$ 与 $B-1$ 之间，比较连续极小点相邻的两个可行整数（越界则取最近边界），选方差常数较小的一对；离开两侧相邻整数后目标只会增大。
+
+</div>

@@ -20,6 +20,14 @@
 
 10. [沿球面切开：连通和与回绕的一圈](10_sphere_cuts_and_connected_sums.md)
 11. [沿环面粘接：哪些回路没有被杀掉](11_incompressible_torus_gluings.md)
+12. [不指定纤维，也能从基本群认出环面丛吗](12_torus_bundle_classification_by_monodromy.md)
+13. [底圆转完一周，哪一种三维度量会完整返回](13_flat_nil_and_sol_torus_bundle_metrics.md)
+14. [开书分解：把映射环面的边沿封成书脊](14_open_books_and_relative_monodromy.md)
+15. [圆环扭转怎样从一条弧变成填充斜率](15_annular_open_books_and_twist_variation.md)
+16. [数完四面体里的七种圆片，怎样把它们粘成曲面](16_normal_disks_matching_and_embedded_realization.md)
+17. [只凭正规曲面的整数向量，能读出多少拓扑](17_normal_surface_euler_characteristic_and_fundamental_vectors.md)
+18. [一张曲面要覆盖另一张曲面几次，得有多少个柄](18_hyperbolic_triangle_area_and_surface_degree.md)
+19. [三维积流形里，哪几类曲面能成为圆周上的纤维](19_product_thurston_norm_and_fibered_classes.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -38,3 +46,9 @@
 - Danny Calegari，[3-Manifolds, Chapter 0](https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf#page=6)，§1.3，查 Heegaard 分解、横盘图和由附着曲线读出的群表示。
 - Allen Hatcher，[Algebraic Topology, Chapter 2](https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html)，例 2.48，比较映射环面的同调正合列；[Notes on Basic 3-Manifold Topology, §2.2](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=47) 讨论环面丛和更细的分类。
 - Allen Hatcher，[Vector Bundles and K-Theory, §1.2](https://pi.math.cornell.edu/~Hatcher/VBKT/VB.pdf#page=24)，定理 1.6；[Notes on Basic 3-Manifold Topology, §2.1](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=33)，查 Seifert 实心环面的模型和纤维化分类。第六、七章使用自己的有向圈与斜率约定。
+
+第十四、十五章由映射环面与实心环面构造开书，证明相对回位差给出的一阶同调和双页 Heegaard 分解，并从圆环扭转算出两端填充斜率及具体的属一流形。
+
+第十六章由正规圆片的匹配和四边形互斥构造嵌入曲面；第十七章给出坐标线性的 Euler 示性数，以及逐套四边形选择的有限基本向量。
+
+第十八章用双曲三角形面积和覆盖技巧推出精确的曲面映射度数界；第十九章据此计算曲面乘圆周的 Thurston 半范数、显式水平纤维及其连通条件。

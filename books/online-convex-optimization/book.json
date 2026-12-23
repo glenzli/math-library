@@ -59,6 +59,36 @@
       "title": "第九章　如果提前猜到了下一步梯度，怎样只为猜错的部分付费"
     },
     {
+      "id": "sleeping-specialists-and-interval-regret",
+      "file": "10_sleeping_specialists_and_interval_regret.md",
+      "title": "第十章　只在某些轮发言，也能与算法作公平比较"
+    },
+    {
+      "id": "dyadic-restarts-and-strongly-adaptive-regret",
+      "file": "11_dyadic_restarts_and_strongly_adaptive_regret.md",
+      "title": "第十一章　用少量重新起跑的算法，照顾每一个连续区间"
+    },
+    {
+      "id": "ball-smoothing-and-value-feedback",
+      "file": "12_ball_smoothing_and_value_feedback.md",
+      "title": "第十二章　只看损失值，怎样从球面抽样得到方向"
+    },
+    {
+      "id": "one-and-two-query-regret",
+      "file": "13_one_and_two_query_regret.md",
+      "title": "第十三章　一次查询和两次查询，各要付多少后悔量"
+    },
+    {
+      "id": "finite-bandit-exponential-weights-and-importance",
+      "file": "14_finite_bandit_exponential_weights_and_importance.md",
+      "title": "第十四章　只看见所选方案的损失，怎样给其他方案更新权重"
+    },
+    {
+      "id": "bandit-information-lower-bound",
+      "file": "15_bandit_information_lower_bound.md",
+      "title": "第十五章　不知道哪一项略好，为什么要付探索代价"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

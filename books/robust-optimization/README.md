@@ -15,6 +15,14 @@
 7. [情景树、非前视与多阶段递推](07_scenario_trees_and_nonanticipative_recursion.md)
 8. [概率可以搬动时，怎样求最坏期望](08_total_variation_ambiguity_and_mass_transfer.md)
 9. [分布鲁棒性里的距离，怎样变成一张价目表](09_wasserstein_ambiguity_and_transport_pricing.md)
+10. [只知道均值与方差，最多能有多少次超过阈值](10_moment_ambiguity_and_sharp_one_sided_tails.md)
+11. [不只问超没超过，还想知道最多能超出多少](11_bounded_moment_ambiguity_and_excess_load.md)
+12. [相对熵预算下，最坏分布为什么是指数倾斜](12_relative_entropy_balls_and_exponential_tilts.md)
+13. [很小的熵预算先量到方差，两份独立风险又怎样分预算](13_small_entropy_budgets_and_independent_risks.md)
+14. [只看最差的一小部分：尾部平均与稳健门槛](14_tail_average_envelopes_and_robust_thresholds.md)
+15. [平方偏差预算怎样删掉低损失情景](15_chi_square_ambiguity_threshold_and_saturation.md)
+16. [球内的不定二次式，什么时候不能照着逆矩阵算](16_indefinite_trust_region_duals_and_hard_cases.md)
+17. [如何用一个半正定块保证椭球里的所有扰动](17_ellipsoidal_quadratic_robustness_and_exact_s_lemma.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -23,3 +31,5 @@
 各章从所需先修与可检验的例子出发。
 
 第四章区分先期决策、观测信息和第二阶段补救，并比较有限场景、单纯形顶点与仿射规则的关系。第五章用对偶区分补救不可行和预算不足。第六、七章处理分段仿射补救和多阶段非前视递推；第八、九章转到分布的变化，分别用总变差搬移与 Wasserstein 距离给最坏期望定价。
+
+第十章从给定矩构造可达到的单侧尾界；第十一章加入有界支撑，给出最坏平均超出量的分支公式和两点达到者。

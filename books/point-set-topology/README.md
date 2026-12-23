@@ -26,6 +26,16 @@
 
 17. [仿紧性：不能只留有限块，就让每点只遇上有限块](17_paracompactness_and_locally_finite_refinements.md)
 18. [单位分解与向量值延拓：用局部权重拼成一份全局函数](18_partitions_of_unity_and_dugundji_extension.md)
+19. [有限循环同一拍走：里程表空间与柱集频率](19_odometers_and_uniform_cylindrical_frequencies.md)
+20. [看不散的轨道怎样变成周期钟：等度连续与里程表分类](20_equicontinuous_minimal_systems_and_odometer_classification.md)
+21. [把一个紧集当作一个点，怎样定义它的邻域](21_vietoris_hyperspaces_and_hausdorff_completeness.md)
+22. [让几个收缩一起迭代，最后留下怎样的集合](22_hutchinson_contractions_and_symbolic_coding.md)
+23. [把所有有界连续读数保留下来，得到什么紧空间](23_stone_cech_compactification_by_continuous_functions.md)
+24. [怎样用同一个超滤子，持续选出同色的有限和](24_ultrafilter_addition_and_hindman_theorem.md)
+25. [子空间漏掉了极限点，换一把尺能不能把它补回来](25_polish_subspaces_and_complete_metrics.md)
+26. [删掉一批拓扑上很薄的点，哪里还能读出连续性](26_baire_property_residual_continuity_and_pettis.md)
+27. [拓扑群的左不变度量化](27_left_invariant_metrization_of_topological_groups.md)
+28. [双边群完备化与置换的极限](28_two_sided_group_completion_and_permutation_limits.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -34,3 +44,13 @@
 第 15–16 章将度量的小球推广为一致关系，以伪度量链生成原一致结构，并用 Cauchy 滤子构造任意分离一致空间的完备化，说明何时完备化紧致。
 
 第 17–18 章从逐尺度细化证明度量仿紧性，再用严格从属的单位分解构造向量丛度量与 Dugundji 向量值延拓。
+
+第 19–20 章用有限循环商研究零维紧空间的同胚：从里程表的柱频率，走到极小等度连续系统的共轭分类。
+
+第 21–22 章建立非空紧集的 Vietoris 拓扑与 Hausdorff 完备性，再从有限收缩构造不变紧集、符号编码及精确的扰动估计。
+
+第 23–24 章从有界连续函数构造一般 Stone–Čech 紧化，再以超滤子加法和紧性证明 Hindman 有限和定理。
+
+第二十五章用开集补集的距离倒数证明 Polish 子空间的 $G_\delta$ 判据；第二十六章证明 Baire 性质、余贫限制上的连续性与 Pettis 自动连续性。
+
+第二十七章将拓扑群的局部邻域写成左不变度量；第二十八章同时控制左右两种接近关系，完成群运算并解析置换的一侧极限。

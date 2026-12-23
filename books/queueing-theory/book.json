@@ -89,6 +89,76 @@
       "title": "第十五章　忙期下方的面积，怎样给出长期平均工作量"
     },
     {
+      "id": "gigi1-kingman-and-idle-residual",
+      "file": "16_gigi1_kingman_and_idle_residual.md",
+      "title": "第十六章　少一点空闲或多一点波动，要多等多久"
+    },
+    {
+      "id": "exponential-tilting-and-waiting-overshoot",
+      "file": "17_exponential_tilting_and_waiting_overshoot.md",
+      "title": "第十七章　极长等待的罕见程度由哪一段越界决定"
+    },
+    {
+      "id": "regular-variation-and-heavy-waiting-tails",
+      "file": "18_regular_variation_and_heavy_waiting_tails.md",
+      "title": "第十八章　极长等待有时来自一件很慢的事"
+    },
+    {
+      "id": "marked-service-mixture-and-rare-wait-attribution",
+      "file": "19_marked_service_mixture_and_rare_wait_attribution.md",
+      "title": "第十九章　少数到达的任务，何时会占据大部分漫长等待"
+    },
+    {
+      "id": "closed-gordon-newell-product-form",
+      "file": "20_closed_gordon_newell_product_form.md",
+      "title": "第二十章　有限箱子不断循环，各工位还能写成乘积形式吗"
+    },
+    {
+      "id": "closed-network-arrivals-mean-value-and-bottleneck",
+      "file": "21_closed_network_arrivals_mean_value_and_bottleneck.md",
+      "title": "第二十一章　到达者看到少一个任务的网络，怎样迭代求等待"
+    },
+    {
+      "id": "infinite-server-poisson-geometry",
+      "file": "22_infinite_server_poisson_geometry.md",
+      "title": "第二十二章　不用排队时，占用数为什么还有记忆"
+    },
+    {
+      "id": "erlang-loss-and-service-insensitivity",
+      "file": "23_erlang_loss_and_service_insensitivity.md",
+      "title": "第二十三章　没有等待区的服务台，挡回比例取决于什么"
+    },
+    {
+      "id": "burke-output-and-time-direction",
+      "file": "24_burke_output_and_time_direction.md",
+      "title": "第二十四章　把排队录像倒放，为什么离开时刻成了 Poisson 流"
+    },
+    {
+      "id": "jackson-reversal-and-external-departures",
+      "file": "25_jackson_reversal_and_external_departures.md",
+      "title": "第二十五章　开放网络的出口为什么还能各自随机"
+    },
+    {
+      "id": "processor-sharing-and-residual-work",
+      "file": "26_processor_sharing_and_residual_work.md",
+      "title": "第二十六章　所有人平分处理器，为什么人数只看平均工时"
+    },
+    {
+      "id": "preemptive-and-nonpreemptive-priorities",
+      "file": "27_preemptive_and_nonpreemptive_priorities.md",
+      "title": "第二十七章　可以暂停再做时，谁真正挡在前面"
+    },
+    {
+      "id": "many-server-qed-staffing-and-stationary-delay",
+      "file": "28_many_server_qed_staffing_and_stationary_delay.md",
+      "title": "第二十八章　服务台多起来，留多少备用才不浪费"
+    },
+    {
+      "id": "halfin-whitt-diffusion-and-invariant-law",
+      "file": "29_halfin_whitt_diffusion_and_invariant_law.md",
+      "title": "第二十九章　忙时像一段平路，空闲时才有拉回的漂移"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

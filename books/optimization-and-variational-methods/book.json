@@ -64,6 +64,56 @@
       "title": "第十章　投影梯度下降的收敛界"
     },
     {
+      "id": "proximal-gradient-and-composite-objectives",
+      "file": "11_proximal_gradient_and_composite_objectives.md",
+      "title": "第十一章　光滑拟合与不光滑规则怎样分两步做"
+    },
+    {
+      "id": "accelerated-proximal-gradient-and-restarts",
+      "file": "12_accelerated_proximal_gradient_and_restarts.md",
+      "title": "第十二章　一份额外的动量怎样换来平方速度"
+    },
+    {
+      "id": "slater-separation-and-convex-kkt-certificates",
+      "file": "13_slater_separation_and_convex_kkt_certificates.md",
+      "title": "第十三章　把不等式稍微放宽，为什么能找到正确的乘子"
+    },
+    {
+      "id": "augmented-lagrangian-as-dual-proximal-iteration",
+      "file": "14_augmented_lagrangian_as_dual_proximal_iteration.md",
+      "title": "第十四章　增广 Lagrange 法为什么是在对偶上走近端步"
+    },
+    {
+      "id": "one-dimensional-direct-method-for-gradient-energies",
+      "file": "15_one_dimensional_direct_method_for_gradient_energies.md",
+      "title": "第十五章　列出变分方程之前，怎样先证明最省能的曲线存在"
+    },
+    {
+      "id": "double-well-relaxation-via-slope-mixing",
+      "file": "16_double_well_relaxation_via_slope_mixing.md",
+      "title": "第十六章　一条水平线很贵，为什么细折线却能省掉全部斜率能量"
+    },
+    {
+      "id": "gamma-convergence-and-equi-coercive-minima",
+      "file": "17_gamma_convergence_and_equi_coercive_minima.md",
+      "title": "第十七章　能量的图会移动，极小值应该跟哪种极限走"
+    },
+    {
+      "id": "one-dimensional-periodic-homogenization",
+      "file": "18_one_dimensional_periodic_homogenization.md",
+      "title": "第十八章　快慢材料轮流排开，为什么取倒数再平均"
+    },
+    {
+      "id": "quadratic-trust-region-global-certificate",
+      "file": "19_quadratic_trust_region_global_certificate.md",
+      "title": "第十九章　一个球怎样给非凸二次式提供全局证书"
+    },
+    {
+      "id": "trust-region-secular-equation-and-hard-case",
+      "file": "20_trust_region_secular_equation_and_hard_case.md",
+      "title": "第二十章　乘子降到谱的端点时，还差多少半径"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

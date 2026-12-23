@@ -69,6 +69,66 @@
       "title": "第十一章　非交换约化：从固定动量到多边形空间"
     },
     {
+      "id": "symplectic-isotopies-and-flux",
+      "file": "12_symplectic_isotopies_and_flux.md",
+      "title": "第十二章　保辛同位与通量：一条回路扫过的有向面积"
+    },
+    {
+      "id": "flat-torus-flux-lattice-and-hamiltonian-endpoints",
+      "file": "13_flat_torus_flux_lattice_and_hamiltonian_endpoints.md",
+      "title": "第十三章　平坦环面的通量格与哈密顿终点"
+    },
+    {
+      "id": "coisotropic-constraints-and-characteristic-reduction",
+      "file": "14_coisotropic_constraints_and_characteristic_reduction.md",
+      "title": "第十四章　余各向同性约束与特征叶约化"
+    },
+    {
+      "id": "coisotropic-neighborhoods-and-gotay-model",
+      "file": "15_coisotropic_neighborhoods_and_gotay_model.md",
+      "title": "第十五章　余各向同性邻域：把缺失的辛方向补回去"
+    },
+    {
+      "id": "williamson-normal-form-and-quadratic-frequencies",
+      "file": "16_williamson_normal_form_and_quadratic_frequencies.md",
+      "title": "第十六章　正定二次型如何分成一组互不干扰的振子"
+    },
+    {
+      "id": "linear-symplectic-projection-and-ellipsoid-capacity",
+      "file": "17_linear_symplectic_projection_and_ellipsoid_capacity.md",
+      "title": "第十七章　体积不变，还不能把球塞进一根任意细的圆柱"
+    },
+    {
+      "id": "delzant-polytopes-by-torus-reduction",
+      "title": "第十八章　从多面体的几条边，拼出一个光滑辛空间",
+      "file": "18_delzant_polytopes_by_torus_reduction.md"
+    },
+    {
+      "id": "toric-moment-volume-and-trapezoid-examples",
+      "title": "第十九章　沿动量多面体量体积，边长为什么不能用欧氏尺子",
+      "file": "19_toric_moment_volume_and_trapezoid_examples.md"
+    },
+    {
+      "id": "lagrangian-grassmannian-and-maslov-crossing",
+      "file": "20_lagrangian_grassmannian_and_maslov_crossing.md",
+      "title": "第二十章　Lagrange 子空间的 Maslov 绕数与穿越型"
+    },
+    {
+      "id": "dirichlet-conjugate-points-and-morse-index",
+      "file": "21_dirichlet_conjugate_points_and_morse_index.md",
+      "title": "第二十一章　Dirichlet 共轭点与 Morse 指数"
+    },
+    {
+      "id": "liouville-arnold-action-angle-from-period-lattices",
+      "file": "22_liouville_arnold_action_angle_from_period_lattices.md",
+      "title": "第二十二章　从周期格得到 Liouville–Arnold 作用角坐标"
+    },
+    {
+      "id": "integral-affine-transitions-and-torus-monodromy",
+      "file": "23_integral_affine_transitions_and_torus_monodromy.md",
+      "title": "第二十三章　整仿射坐标的转换与环面 monodromy"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

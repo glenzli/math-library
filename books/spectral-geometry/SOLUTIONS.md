@@ -949,3 +949,347 @@ $$
 **解。** 由命题 14.5，$k(t,x,y)>0$ 对固定的任意 $t>0$、$x,y$ 成立。连续非负 $f$ 不恒零，故在某个非空开集上严格正；该开集有正体积。积分 $H_tf(x)=\int k(t,x,y)f(y)\,\mathrm dV_g(y)$ 中这一部分正，其余非负，所以对每个 $x$ 都正。若去掉连通性，跨分支的核为零，例如在一分支给正温度、在另一分支给零温度，则第二分支仍为零。逐个应用同一论证可得：初值不恒零的每个分支在正时间处处正；任何初值恒零的分支在所有时间保持零。
 
 </div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**1.** $Z(t)=\sum_{k\ge1}e^{-tk}=1/(e^t-1)$，所以 $tZ(t)\to1$。定理取 $\alpha=1,A=1$，得 $N(R)\sim R$，与精确值 $\lfloor R\rfloor$ 一致。添上零谱点的七重质量后，$Z(t)$ 和 $N(R)$ 各增加七（后者对 $R\ge0$）；两个主项均不变。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**2.** $N(R)=\lfloor\sqrt R\rfloor$，取 $C=1,\alpha=1/2$，得 $Z(t)\sim\Gamma(3/2)t^{-1/2}=(\sqrt\pi/2)t^{-1/2}$。直接令 $h=\sqrt t$，$hZ(t)=h\sum_{k\ge1}e^{-(kh)^2}$。被求和函数正且单调递减，这个右端点和与 $\int_0^\infty e^{-x^2}\,dx$ 的差不超过 $h$，于是给回同一常数。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**3.** 合并时正测度和其热迹直接相加。若 $\alpha_1>\alpha_2$，第二个热迹是第一个的低阶量，合谱主项为 $A_1t^{-\alpha_1}$，故计数主项 $A_1R^{\alpha_1}/\Gamma(\alpha_1+1)$。若 $\alpha_1=\alpha_2=\alpha$，则热迹主项系数相加，计数主项为 $(A_1+A_2)R^\alpha/\Gamma(\alpha+1)$。同一个特征值在两个系统都有时按重数相加，不只算一次。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**4.** 同谱给相同热迹；二维平直环面已知 $\lim_{t\downarrow0}tZ(t)=\operatorname{Area}/(4\pi)$，所以面积相同。题给极限意味着面积 $3$。由 $\alpha=1$、$\Gamma(2)=1$，计数的 $N(R)/R$ 也趋于 $3/(4\pi)$。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**5.** 直接积分给
+$$
+N(R)=R^2-R\cos R+\sin R\sim R^2.
+$$
+振荡部分大小至多 $R+1$，相对二次主项趋于零。由定理，$Z(t)\sim\Gamma(3)t^{-2}=2t^{-2}$。也可直接核对：$\int_0^\infty e^{-tx}\sin x\,dx=1/(1+t^2)$，对 $t>0$ 求负导数得 $x\sin x$ 项的变换 $2t/(1+t^2)^2$，只贡献 $O(t)$。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**1.** 令 $m=\lfloor R\rfloor$、$\eta=R-m$。有
+$$
+\mathcal R_1(R)=\sum_{k=1}^m(R-k)=mR-\frac{m(m+1)}2
+=\frac12R^2-\frac12R+\frac12\eta(1-\eta).
+$$
+当 $R$ 本身是整数，$k=R$ 的因子为零；包括或不包括这一项都不改变 Riesz 平均。但原来的 $N(R)$ 按约定确实包含它。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**2.** 平方数谱有 $C=1,\alpha=1/2$，定理 16.1 令 $\sigma=2$ 得常数
+$$
+\frac{\Gamma(3/2)\Gamma(3)}{\Gamma(7/2)}=\frac8{15},
+$$
+故主项 $(8/15)R^{5/2}$。直接除以 $R^{5/2}$ 得 $\frac1{\sqrt R}\sum_{1\le k\le \sqrt R}(1-(k/\sqrt R)^2)^2$，趋于 $\int_0^1(1-x^2)^2\,dx=1-2/3+1/5=8/15$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**3.** 热迹是 $e^{-bt}/(e^t-1)=t^{-1}-(b+1/2)+O(t)$。对充分大的 $R$，一阶 Riesz 平均是整数谱在阈值 $R-b$ 的平均，所以
+$$
+\mathcal R_1(R)=\tfrac12(R-b)^2-\tfrac12(R-b)+O(1)
+=\tfrac12R^2-(b+1/2)R+O(1).
+$$
+此时 $N(R)=\lfloor R-b\rfloor$，故 $N(R)-R=-b-\{R-b\}$，沿 $R=b+m$ 和 $R=b+m+1/2$ 取到不同极限，依旧没有常数第二项。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**4.** 对充分大的 $R$，增量为 $\sum_j(R-a_j)^\sigma$。用固定 $a_j$ 下的 Taylor 式 $(1-a_j/R)^\sigma=1-\sigma a_j/R+O(R^{-2})$，得
+$$
+mR^\sigma-\sigma\left(\sum_j a_j\right)R^{\sigma-1}+O(R^{\sigma-2}).
+$$
+因为 $\alpha>0$，这最多是 $O(R^\sigma)=o(R^{\alpha+\sigma})$；相应的未平均计数只增加有限常数 $m$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**5.** 两套谱分别贡献 $\lfloor R^2\rfloor,\lfloor3R\rfloor$，所以 $N(R)=R^2+3R+O(1)$；重合的谱点在两项中各计一次。由 $\mathcal R_1(R)=\int_0^R N(s)\,ds$，
+$$
+\mathcal R_1(R)=\tfrac13R^3+\tfrac32R^2+O(R).
+$$
+余项界可直接取 $2R$，因为两个向下取整的误差绝对值各不超过一。
+
+</div>
+
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** $d$ 维体积乘 $c^d$，$(d-1)$ 维边界面积乘 $c^{d-1}$。半体积的限制不变，所以每个比值变为原来的 $1/c$，即 $\tilde h=h/c$。另一方面 $\Delta_{\tilde g}=c^{-2}\Delta_g$，或直接从 Rayleigh 商的梯度与体积量纲得到 $\tilde\lambda_1=c^{-2}\lambda_1$。因此下界两侧都乘 $c^{-2}$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 一个周期正负各占半段，故零是中位数。换元 $\theta=2\pi x/L$，有 $\int_0^L|u|dx=(L/(2\pi))\int_0^{2\pi}|\sin\theta|d\theta=2L/\pi$。导数的因子 $2\pi/L$ 和换元抵消，故 $\int_0^L|u'|dx=4$。两者相除为 $2\pi/L>4/L=h$。最佳系数是对全部测试函数比值取下确界，不能由一个未取等的光滑函数得出；近似半圆弧的指标函数才可使比值趋于 $h$。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 取非零 $u\in C_c^\infty(\Omega)$，令 $g=|u|$。它的每个正超水平集都紧含于 $\Omega$，且对几乎每个阈值有光滑边界（同时用 $u$ 的正、负正则值）。以 $h_\Omega$ 代入（17.2）并对 $g^2$ 使用，得到 $h_\Omega\|u\|_2^2\le2\|u\|_2\|\nabla u\|_2$。除以非零范数并平方，再取 Dirichlet Rayleigh 下确界即得；用 $H_0^1(\Omega)$ 的定义也可由稠密性得到同一结论。每个紧含的测试开集体积至多 $\operatorname{vol}\Omega\le V/2$，也允许进入 $h(M)$ 的下确界，所以 $h_\Omega\ge h(M)$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 取较小体积的整个分支作为 $\Omega$，它开且闭、边界空，属于（17.1），故 $h(M)=0$。每个分支上分别取常数，并使两份常数按体积加权的和为零，可得到非零的全空间零均值函数。它的梯度为零，故平均零的 Rayleigh 下确界是零。第一正特征值则是两个分支正谱中的最小值，仍严格为正。失效的是“平均零已经剔除整个零本征空间”这一等同关系。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 给 $g_+=(u-m)_+$、$g_-=(m-u)_+$ 的 $p$ 次方应用（17.1）和（17.2)，得到 $h\int g_\pm^p\le p\int g_\pm^{p-1}|\nabla g_\pm|$。在各自正的区域，$|\nabla g_\pm|=|\nabla u|$，这些区域互不相交。相加后由 Hölder，
+$$
+h\int |u-m|^p\le p\int |u-m|^{p-1}|\nabla u|
+  \le p\|u-m\|_p^{p-1}\|\nabla u\|_p .
+$$
+若 $\|u-m\|_p=0$ 结论平凡，否则除掉共同因子即得。体积条件只依赖中位数，未使用 $\int u=0$。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 由 $A_K(t)=2\int_0^t e^{-2Ks}ds$，$A_K(t)/(2t)\to1$ 在 $t\downarrow0$ 成立。对小正 $s$ 将 $A_K(s)^{-1/2}$ 夹在任意接近 $(2s)^{-1/2}$ 的常数倍之间，积分得 $B_K(t)/\sqrt t\to\sqrt2$。当 $K>0$，$A_K(s)^{-1/2}\to\sqrt K$ 随 $s\to\infty$。先去掉任意固定的初始区间，再对剩余积分按上下界取平均，得 $B_K(t)/t\to\sqrt K$。短时的第一比值记录平方根扩散尺度；长时是这条曲率平滑估计所给的上界口径。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 令 $g=\mathbf1_\Omega-v/V$，把它展开到正特征值空间中。由于 $1-e^{-\lambda t}$ 在 $t>0$ 时关于 $\lambda$ 严格递增，$\langle g,(I-H_t)g\rangle\ge(1-e^{-\lambda_1t})\|g\|^2$ 取等当且仅当 $g$ 完全在 $\lambda_1$ 的特征空间里。该空间中的函数光滑；若这样的非零 $g$ 等于区域指标减均值，连续性会令它处处只取两个值（原等式几乎处处，且任意开球有正体积）。闭流形连通，连续函数不能只取两个不同值且两值都出现，矛盾。因此非平凡区域的第一条谱下界严格，后面用 $v\le V/2$ 的那次估计是另一条不等式。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** $h=4/L$、Ricci 为零、$\lambda_1=4\pi^2/L^2$。Cheeger 下界为 $4/L^2$，相当于真实值的 $1/\pi^2$ 倍。令 $a_0=1-e^{-1}$，上界为 $32/(a_0^2 L^2)$，比真实值大一个 $8/(\pi^2 a_0^2)$ 的因子。两种估计都给 $L^{-2}$ 的缩放，系数不相等。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 对本征函数 $H_t f=e^{-\lambda t}f$，且 $\int|\nabla f|^2=\lambda\|f\|_2^2$，由无边界分部积分。式（18.1）的左侧积分为 $2t\lambda e^{-2\lambda t}\|f\|_2^2$，右侧由保积分为 $(1-e^{-2\lambda t})\|f\|_2^2$。除去非零因子 $e^{-2\lambda t}\|f\|_2^2$ 即得到所陈不等式。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 用空间周期平均的 Fourier 系数，对 $n\ne0$ 有 $\widehat f_n=(1-e^{-i\pi n})/(2\pi i n)$，故只在奇数 $n$ 非零，其模方为 $1/(\pi^2n^2)$。$v=L/2$、$V=L$，且 $\|f-v/V\|_2^2=L/4$。利用温差的谱恒等式并按正负频率配对，
+$$
+1-\Xi(t)=\frac{8}{\pi^2}\sum_{j=0}^\infty
+       \frac{e^{-\lambda_1(2j+1)^2t}}{(2j+1)^2},
+\qquad \lambda_1=(2\pi/L)^2 .
+$$
+将 $e^{-\lambda_1t}$ 提出，括号趋于 $8/\pi^2>0$，因为剩余部分的指数不大于 $e^{-8\lambda_1t}$，系数和有限。所以 $-t^{-1}\log(1-\Xi(t))\to\lambda_1$。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 模态 $e^{2\pi i kx/L}$ 在 $U_g f(x)=f(x-L/m)$ 下乘 $e^{-2\pi i k/m}$，故与特征标一致正好要求 $k\equiv-r\pmod m$。写 $k=mj-r$（$j\in\mathbb Z$），则通道谱按这样的波数列出：
+$$
+\left(\frac{2\pi}{L}\right)^2(mj-r)^2.
+$$
+相同非零平方只能来自波数 $k,-k$。既然 $k$ 在该剩余类，$-k$ 也在的充要条件是 $2r\equiv0\pmod m$。在这个条件下，每个非零值都有两个波数；否则每个值只由一个贡献。零波数只有在 $r=0$ 时存在，且只贡献一次。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 对径变换 $x\mapsto-x$ 无固定点；任一次数 $\ell$ 的齐次调和多项式在这变换下乘 $(-1)^\ell$。所以普通商 $\mathbb{RP}^2$ 只留下偶数级，$\ell=0$ 的常数属于它；第一个正级为 $\ell=2$，给值 $2\cdot3=6$，重数 $2\ell+1=5$。反变通道只留奇数级，没有常数；第一级 $\ell=1$ 给值 $2$、重数 $3$。两个通道将原来中各级振型完整分开，而不是将每级重数平均。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 偶函数的导数在 $0$ 为零，在 $L/2$ 也为零，因为反射固定该点模 $L$ 且反转局部坐标。奇函数在这两点的值为零。于是限制后的谱分别是长 $L/2$ 区间上的 Neumann 谱与 Dirichlet 谱：正值均为 $(2\pi k/L)^2$（$k\ge1$），重数一；Neumann 还多一个零值。所以两热迹之差为一。
+
+独立看原圆的热迹，非零层由 $k,-k$ 两个模态组成，反射矩阵为 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$，迹为零；常数层矩阵为 $(1)$。加热权后仍只有常数贡献一，因而 $T_g=1$。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 对任意可积函数 $h$，商测度满足 $\int_{M/G}h\,\mathrm d\operatorname{vol}_{M/G}=|G|^{-1}\int_M h\circ q\,\mathrm d\operatorname{vol}_M$。用此式积分（19.4），得
+$$
+\frac1{|G|}\sum_{g\in G}\int_M K(t;x,gy)\,\mathrm d\operatorname{vol}_M(y).
+$$
+每项以 $u=gy$ 换元，都等于 $\int_M K(t;x,u)\,\mathrm d\operatorname{vol}_M(u)=1$，因为原热半群保留常数。相加并只除一次 $|G|$ 后仍为一。若将（19.4）的右边额外除以 $|G|$，积分核将常数初值 $1$ 送成 $1/|G|$，除非群平凡才不出错。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 模态波数为 $(k_1,k_2)\in\mathbb Z^2$ 时，两平移的特征值分别为 $(-1)^{k_1}$、$(-1)^{k_2}$，故所求通道要求 $k_1$ 奇、$k_2$ 偶。相应 Laplace 值为 $(2\pi/L)^2(k_1^2+k_2^2)$。最小平方和为 $1$，只有 $(1,0),(-1,0)$ 两种，最低值重数二。再往上，若 $k_2=0$，下一可能是 $k_1^2=9$；若 $k_2\ne0$，其平方至少为 $4$，故次低平方和是 $5$，由 $(\pm1,\pm2)$ 独立选符号给四个波数，重数四。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 前三个正级是 $\ell=1,2,3$，特征值依次为 $2,6,12$。对 $C_3$，只有当 $\ell=3$ 时方位波数中才首次出现 $k=\pm3$，此前只有 $k=0$，故三个重数为 $1,1,3$。对 $C_4$，三层都还没有 $k=\pm4$，三个重数皆为一。两商在列出的特征值位置相同，却可由第三个正值的重数区分。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** $C_4$ 的生成元转 $\pi/2$，本书所选方位权重 $k$ 上的作用为 $e^{ik\pi/2}$。它等于 $i$ 当且仅当 $k\equiv1\pmod4$。每级 $\ell$ 仅允许 $-\ell\le k\le\ell$，而各个允许权重恰有一维。因此在 $\ell=0$ 没有贡献；在 $\ell=1,2$ 只有 $k=1$；在 $\ell=3,4$ 则有 $k=-3,1$ 各一份。重数依次为 $0,1,1,2,2$，第一个特征值来自 $\ell=1$，为 $2$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** $S$ 的坐标作用为 $(x_1,x_2,x_3)\mapsto(x_1,-x_2,-x_3)$，所以在多项式上交换 $w_+,w_-$ 并把 $z$ 变成 $-z$。先限制在 $C_m$ 的不变空间，再看半转：每对 $k,-k$（$k$ 是正的 $m$ 倍数）由 $S$ 互换，而 $S^2=1$，合起来恰有一个不变方向。权重零的单项式都是 $(w_+w_-)^a z^{\ell-2a}$，均乘 $(-1)^\ell$，故调和部分的零权重那一维也乘此号。合计得 $\lfloor\ell/m\rfloor+{\bf1}_{\{\ell\in2\mathbb Z\}}$。
+
+因为 $S R_\alpha S=R_{-\alpha}$，所有群元分成 $m$ 个原轴旋转，与 $m$ 个 $R_{2\pi j/m}S$；后者既将第三轴反向，又在水平面作反射，因而是绕水平轴的半转，均有短时极限 $1/2$。非单位的原轴旋转迹的极限和在定理 20.3 中已算为 $(m^2-1)/6$。所以热迹减去 $Z_{S^2}(t)/(2m)$ 后的极限为
+$$
+\frac{(m^2-1)/6+m/2}{2m}
+=\frac{m^2+3m-1}{12m}.
+$$
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 对半转，每个权重贡献 $(-1)^k$，而从 $-\ell$ 到 $\ell$ 的交替和等于 $(-1)^\ell$。因此
+$$
+T_{R_\pi}(t)=\sum_{\ell\ge0}(-1)^\ell e^{-t\ell(\ell+1)}.
+$$
+取（20.3）中的 $w=-1$，短时极限为 $1/(1+1)=1/2$。如果直接放弃热权，所得部分和依次为 $1,0,1,0,\ldots$，不收敛。极限是平滑加权后的极限，并不是无权级数的普通和值。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 球的半径缩成 $1/\sqrt m$ 后，特征值乘 $m$，故其热迹是原球热迹在 $mt$ 的值。由第十章，它等于 $1/(mt)+1/3+O_m(t)$。商的热迹由（20.4）知道同样以 $1/(mt)$ 起首，但常数是 $(m^2+1)/(6m)$。商减同面积圆球面的常数差为
+$$
+\frac{m^2+1}{6m}-\frac13=\frac{(m-1)^2}{6m}>0\qquad(m\ge2).
+$$
+等谱必给完全相同的热迹，既然常数项不同，两者不等谱。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 由（21.2）取关于 $m\in\mathbb Z$ 的最小值，得到
+$$
+\lambda_0=\frac{\operatorname{dist}(\theta,2\pi\mathbb Z)^2}{L^2}.
+$$
+最近的两个整数倍同时取最小值，恰当 $\theta$ 处于相邻整数倍的正中，即 $\theta\in\pi+2\pi\mathbb Z$；这时有两个独立的 Fourier 振型，重数二。其他情形最近点唯一，重数一。$\lambda_0=0$ 当且仅当 $\theta$ 是 $2\pi$ 的整数倍，也就是整个圆的绕行相位为一；这一条件不要求给出的 $\alpha$ 本身为零。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 两坐标各自独立贡献 $(2\pi m_i-\theta_i)^2/L_i^2$，其中 $m_i\in\mathbb Z$。第一项在 $m_1=0,1$ 两个指标处同取 $\pi^2/L_1^2$，第二项只在 $m_2=0$ 取 $\pi^2/(4L_2^2)$。故最低值为二者之和，重数为二。改为 $\theta_2-2\pi$ 后，同一个新指标 $m_2$ 对应原指标 $m_2+1$，因为 $2\pi m_2-(\theta_2-2\pi)=2\pi(m_2+1)-\theta_2$。这是所有整数指标上的双射，保留每一个本征值及重数，而不只是最低本征值。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 设 $\mu\cdot(1,0)=m$、$\mu\cdot(1/2,1)=n$。解得 $\mu=(m,n-m/2)$，对偶基为 $(1,-1/2),(0,1)$。谱值除以 $\pi^2$ 后是
+$$
+(2m-1)^2+(2n-m+1/2)^2.
+$$
+$m=0$ 或 $1$ 时第一项为 $1$，第二项均在 $n=0$ 取唯一最小值 $1/4$；其他 $m$ 的第一项已至少为 $9$。故最低值 $5\pi^2/4$，重数二。第二直角坐标的可选值带上了 $-m/2$，和第一坐标选择相耦合；分别把两个直角坐标四舍五入不一定得到一个可用的对偶格点。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 记 $\bar f=L^{-1}\int_0^L f(s)\,ds$，并令 $\phi(x)=\int_0^x(f(s)-\bar f)\,ds$。被积函数是周期零平均，故 $\phi(x+L)=\phi(x)$，给全局光滑实相位。由于 $A=\bar f\,dx+d\phi$，式（21.1）说明乘 $e^{i\phi}$ 将常系数问题送到原问题；本征函数可取
+$$
+L^{-1/2}e^{i\phi(x)}e^{2\pi i m x/L},\qquad m\in\mathbb Z ,
+$$
+值为 $(2\pi m/L-\bar f)^2$。乘单位模相位是酉映射，所以这组函数仍归一且完备。异于均值的部分只改本征函数的局部相位，并不改频谱。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 环面公式中的格为 $L\mathbb Z$，对正负 $m$ 合并，得
+$$
+H_0(t)-H_A(t)=\frac{2L}{\sqrt{4\pi t}}
+\sum_{m\ge1}e^{-m^2L^2/(4t)}(1-\cos m\theta).
+$$
+第一项 $m=1$ 非零，所以首项是 $\frac{2L}{\sqrt{4\pi t}}(1-\cos\theta)e^{-L^2/(4t)}$。对 $m\ge2$，抽出 $e^{-L^2/t}$，余下指数不超过 $e^{-(m^2-4)L^2/4}$（$t\le1$），且 $|1-\cos m\theta|\le2$。余和一致有界，故余项 $O(t^{-1/2} e^{-L^2/t})$。即使某个较高绕行的相位恰为一，也不能抵消第一项的正贡献。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** $A$ 在单位圆上的周期为 $2\pi\ne0$，而实恰当形式沿闭路积分为零，所以它不是实恰当形式。但 $g(x)=e^{2\pi i x}$ 全局单值，且 $-ig^{-1}dg=2\pi\,dx$，故它与零联络等价。$\Delta_A$ 的归一零基态为 $g$（圆周长度为一）；磁热算子是普通热算子经乘 $g$ 的酉共轭，所以 $K_A(t;x,y)=g(x)\overline{g(y)}K_0(t;x,y)$。在对角上两相位抵消，热核相同，积分后热迹完全相同。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 外微分和拉回交换，而 $d(x\,dy-y\,dx)=2dx\wedge dy$。在北极，两个坐标方向 $\partial_x,\partial_y$ 都是球面的切向量，限制后的二形式在这对向量上取 $2$，所以 $dA\ne0$。由零本征值判据，$\lambda_0(A)$ 不能为零；又它非负且达到最小值，故严格为正。单连通性可令闭一形式的实原函数在全局粘起来，却不会使一个并不闭的形式忽然变闭。局部曲率已经非零，不必检查较大的绕行周期。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 用归一常数 $\operatorname{Vol}(M)^{-1/2}$ 试验，得 $\lambda_0(A)\le \operatorname{Vol}(M)^{-1}\int_M|A|^2\,dV$。若 $d^*A=0$，积分分部给 $\int_M\langle A,d\phi\rangle\,dV=0$，所以
+$$
+\int_M|A+d\phi|^2\,dV=\int_M|A|^2\,dV+\int_M|d\phi|^2\,dV.
+$$
+因此在只用实光滑 $\phi$ 换规范时，该上界不能变小。圆值乘子却能给非实恰当的闭一形式。例如单位圆 $A=2\pi\,dx$ 是余闭的，而取 $g=e^{-2\pi i x}$ 有 $\eta_g=-2\pi\,dx$，故新联络 $A+\eta_g=0$，用常数即给精确上界零。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** $u$ 不为零时，$\rho,g$ 都光滑，式（22.2）可直接积分。两个能量之差是连续非负函数 $\rho^2|\eta_g-A|^2$ 的积分；它为零当且仅当处处为零。由于 $\rho>0$，这正等价于 $\eta_g=A$。若 $u$ 是非常数的正实函数、$A=0$，则 $g=1$，条件成立，故能量比较取等。但此时 $d\rho=du$ 不恒为零，能量严格为正；零基态在普通闭连通流形上只能是常数。抗磁比较取等只去掉了相位额外贡献，不表示振幅没有变。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 普通热核非负、每个 $x$ 的总质量为一，故 $|e^{-t\Delta}f|^p\le e^{-t\Delta}|f|^p$（$p$ 有限）由 Jensen 得到。对 $x$ 积分，用热核对称性使另一个变量积分同样为一，故普通算子不放大 $L^p$ 范数。$p=\infty$ 时直接用总质量一即可。结合模长比较得结论；一般 $L^p$ 输入也可直接用热核模长界。对 $t\ge1$，
+$$
+H_A(t)=\sum_j e^{-(t-1)\lambda_j(A)}e^{-\lambda_j(A)}
+\le e^{-(t-1)\lambda_0(A)} H_A(1).
+$$
+若 $\lambda_0(A)>0$，右端趋零。普通热迹总含常数模给的一项 $1$，所以取 $t$ 足够大时，磁热迹严格更小。
+
+</div>

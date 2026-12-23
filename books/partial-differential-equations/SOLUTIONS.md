@@ -1020,3 +1020,374 @@ $$
 **13.5** $\lambda=0$ 时以特征函数自身测试，得梯度平方积分为零，因此它在连通立方体上为常数；反之各常数都是零特征函数。若 $\lambda>0$，用 $v=1$ 测试得 $0=\lambda\int_Q\phi$，故均值为零。对 $\phi(x)=\cos(\pi x_1)$，$-\Delta\phi=\pi^2\phi$，在 $x_1=0,1$ 的法向导数因正弦为零而消失，在其余面因为与有关坐标无关也为零，故这是弱特征函数。它表明第一正特征值至多为 $\pi^2$；要断言恰好等于 $\pi^2$，还需证明对应零均值 Poincaré 界或完整刻画比它更小的候选模态。
 
 </div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解答 14.1。** 令 $y=x+he_i$，则 $\int u(x+he_i)\phi(x)\,dx=\int u(y)\phi(y-he_i)\,dy$。与未平移项相减再除以 $h$，因 $\delta_{-h}^i\phi(y)=(\phi(y-he_i)-\phi(y))/(-h)$，便得到 (14.1)。一维例中 $\delta_h(x^2)=2x+h$，而错误地不平移只会给 $x+x=2x$。用 $a_h=x+h$ 后所得 $(x+h)\cdot1+1\cdot x$ 恰补上了漏掉的 $h$。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解答 14.2。** 对 $0<h<1$，在 $x\le-h$ 差商为 $-1$，在 $-h<x<0$ 为 $1+2x/h$，在 $x\ge0$ 为 $1$。因此与 $\operatorname{sgn}x$ 不同只在 $(-h,0)$ 上，误差平方积分是 $\int_{-h}^0(2+2x/h)^2\,dx=4h/3$，趋于零。另一方面，$\delta_h(\operatorname{sgn}x)$ 在 $(-h,0)$ 等于 $2/h$、其它处几乎处处为零，所以平方范数为 $4/h$。若 $\operatorname{sgn}x$ 在零附近属于 $H^1$，(14.3) 会对足够小步长给一致界，矛盾。因而 $u'= \operatorname{sgn}x$ 不是局部 $H^1$，$u$ 也不是零附近的 $H^2$ 函数。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解答 14.3。** 已经足够。对每个紧支撑光滑 $\phi$，将 $\int\delta_{h_j}^i u\,\phi$ 按 (14.1) 转移，右侧极限是 $-\int u\,\partial_i\phi$。一致范数界将这个泛函限制在 $M\|\phi\|_2$ 内，由 Riesz 表示得到 $L^2$ 弱导数。单个固定步长则不够：以含零的内区上的 $\operatorname{sgn}x$ 为例，对每个固定 $h\ne0$，差商绝对值至多 $2/|h|$，故在有界内区平方可积，但练习 14.2 说明它在零附近不属于 $H^1$。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解答 14.4。** 令 $\eta(x)=1$ 于小球，外圈取 $(R-|x-x_0|)/(R-r)$，其外为零，$x_0$ 是共同球心。这个 $\eta$ 是紧支撑的 Lipschitz 函数，$\nabla\eta$ 几乎处处存在且范数至多 $(R-r)^{-1}$。$\eta^2u$ 仍是紧支撑 $H^1$ 函数，可用局部光滑逼近代入弱式。由 $f=0$ 时的能量不等式 $\lambda X^2\le2\Lambda XY$，若 $X=0$ 无须再证，否则除以 $\lambda X$ 得 $X\le 2\Lambda Y/\lambda$。结合 $\eta=1$ 于小球和 $Y\le\|u\|_{L^2(B_R)}/(R-r)$ 即得题式。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解答 14.5。** $\nabla(u-c)=\nabla u$，所以 $v=u-c$ 仍满足同一弱方程、同一右端 $f$。将 (14.4) 用于 $v$，左边完全不变，右侧的两处 $u$ 均可换成 $v$。若 $f=0$，只需最小化 $\int |u-c|^2|\nabla\eta|^2$。当分母非零，完成平方给出最小值点
+$$
+c_*=\frac{\int u|\nabla\eta|^2}{\int|\nabla\eta|^2}.
+$$
+若 $|\nabla\eta|^2$ 几乎处处为零，右端的这项对所有 $c$ 都为零，无须选择平均值。
+
+</div>
+
+[返回第十四章习题](14_difference_quotients_and_local_energy_estimates.md#习题)
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解答 15.1。** $u'=-x_+$ 连续，且其弱导数为 $-\mathbf 1_{(0,1)}$。可在零点两侧分部积分检验：第一导数在零点连续，所以第二导数没有附加点质量。于是 $-u''=f$，且 $u,u',u''$ 都在区间的 $L^2$ 中，所以 $u\in H^2$。再求一次弱导，$u'''=-\delta_0$，不能用 $L^2$ 函数表示，因此不在任何含零小区间的 $H^3$ 中。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解答 15.2。** 取任意 $c$，令 $u(x)=c+bx/a_-$ 于 $x\le0$、$u(x)=c+bx/a_+$ 于 $x\ge0$。函数连续有界且分段斜率有界，为 $H^1$，而 $au'=b$ 几乎处处，所以确有恒定通量。$u'$ 的跳跃是 $b(1/a_+-1/a_-)$，故 $u''=b(1/a_+-1/a_-)\delta_0$。当且仅当 $b=0$ 或 $a_+=a_-$，跳跃系数为零，此时 $u''=0$ 属于 $L^2$。其余情况该点质量不能由 $L^2$ 函数表示。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解答 15.3。** 常矩阵满足 $\delta_h A=0$，所以试验式的两项系数差商贡献 $KU X,2KUY$ 全都消失。右边仍保留 $-\int f\,\delta_{-h}w$，并不把差商分给 $f$。将 $w=\eta^2\delta_h u$ 延零后，由 (14.3) 的全空间同一估计以及乘积求导，$\|\delta_{-h}w\|_2\le\|\partial_i w\|_2\le X+2Y$。于是 $|\int f\,\delta_{-h}w|\le\|f\|_2(X+2Y)$，只要求 $f$ 可平方积分。这样得到的界对步长一致。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解答 15.4。** 先对 $u$ 用定理 15.1，得 $u\in H^2_{\mathrm{loc}}$，于是 $\partial_i u$ 已是 $H^1_{\mathrm{loc}}$。分布中对方程求导，常系数保证 $-\Delta(\partial_i u)=\partial_i f$。后一右端由假设属于 $L^2_{\mathrm{loc}}$，故再次用定理得到 $\partial_i u\in H^2_{\mathrm{loc}}$；对每个 $i$ 得 $u\in H^3_{\mathrm{loc}}$。变量系数时乘积求导还产生 $-\operatorname{div}((\partial_i A)\nabla u)$，移到右边是 $+\operatorname{div}((\partial_i A)\nabla u)$。这个项不能省略，在只有一阶系数控制时也不能无条件当作 $L^2$ 数据。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解答 15.5。** 对 $\phi\in C_c^\infty(-1,1)$，由 $\phi(0)=\int_{-1}^0\phi'(x)\,dx$ 得 $|\phi(0)|\le\|\phi'\|_2$。故 $\delta_0$ 通过稠密性延拓为 $H^1_0$ 上连续泛函。取 $u(x)=|x|-1$；它在区间端点为零、属于 $H^1_0$，而 $\int u'\phi'=-2\phi(0)$，故为 $-u''=-2\delta_0$ 的弱解。由于 $u'$ 在零点跳跃，它的导数是 $2\delta_0$，不是 $L^2$ 函数，故 $u$ 不属于零附近的 $H^2$。这并不反驳定理：定理要右端局部属于 $L^2$，不能只换成对 $H^1_0$ 连续的泛函。
+
+</div>
+
+[返回第十五章习题](15_interior_elliptic_h2_and_poisson_bootstrapping.md#习题)
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解答 16.1。** $u$ 在 $x_d=0$ 上为零，这里函数光滑，所以迹就是限制。沿第一个坐标平移，
+$$
+\delta_h^{(1)}u=x_d,\qquad
+\delta_h^{(d)}u=1+x_1.
+$$
+第一个差商在底面仍为零，第二个对于指向域内的 $h>0$ 虽然在那里可以计算，却一般不为零。因而“平移没有跑出区域”还不足以让法向差商构成零迹试验函数，切向平移则保持平底方向上的零迹。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解答 16.2。** $u|_{x_d=0}=0$，且 $\partial_d u=1/(1+x_d)$，其余方向导数为零。故 $A\nabla u=e_d$ 为常向量，右端 $f=-\operatorname{div}(A\nabla u)=0$。通量 $z=(1+x_d)u_d=1$ 的法向导数为零，由 (16.4) 后的恢复公式，
+$$
+u_{dd}=\frac1{1+x_d}\partial_d z-\frac1{1+x_d}\partial_d(1+x_d)\,u_d
+=-\frac1{(1+x_d)^2}.
+$$
+通量未变化不表示梯度未变化；变化来自除去系数时产生的第二项。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解答 16.3。** $u_{xx}=2y$、$u_{xy}=2x+2y$，从 $u_y=x^2+2xy$ 可核对 $u_{yy}=2x$，所以实际右端为
+$$
+f=-2u_{xx}-2u_{xy}-3u_{yy}=-(10x+8y).
+$$
+反过来，若只知道切向和混合导数，把这两项从方程隔开，
+$$
+\partial_y(3u_y)=-f-2u_{xx}-2u_{xy}
+=(10x+8y)-4y-(4x+4y)=6x.
+$$
+由于 $A_{22}$ 此处为常数，除以 $3$ 直接得到 $u_{yy}=2x$，与核对结果相符。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解答 16.4。** 取 $g(x)=x_1^2$，它在有界盒中属于 $H^2$，底面迹与原数据相同。$v=u-g$ 有零底面迹，并满足 $-\Delta v=-\Delta u+\Delta g=f+2$，所以新右端是 $f+2$，不是 $f-2$。对 $u=x_1^2+x_d^2$，原右端为 $-4$；去掉 $g$ 后 $v=x_d^2$，其右端正是 $-2=-4+2$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解答 16.5。** $z=au'$ 在 $L^2$，由方程 $z'=-f\in L^2$，故 $z\in H^1(0,R)$。$a^{-1}$ 有界、Lipschitz，弱乘积公式作用于 $u'=a^{-1}z$ 得
+$$
+u''=\frac{z'}a-\frac{a'}a u' .
+$$
+因此 $u''$ 属于 $L^2$ 且 $\|u''\|_2\le\lambda^{-1}(\|f\|_2+K\|u'\|_2)$。推导只在区间内部做分布等式，并把已知通量直接反解，不用分部积分到两个端点；是否给零 Dirichlet 迹与这个估计无关。
+
+</div>
+
+[返回第十六章习题](16_flat_dirichlet_boundary_tangential_differences.md#习题)
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解答 17.1。** 记 $q=2\kappa y_1$。有
+$$
+J=\begin{pmatrix}1&0\\q&1\end{pmatrix},\qquad
+J^{-1}=\begin{pmatrix}1&0\\-q&1\end{pmatrix},\qquad
+\widetilde A=\begin{pmatrix}1&-q\\-q&1+q^2\end{pmatrix}.
+$$
+这些分量在 $|y_1|\le R$ 上都是 Lipschitz 的，且 $\|J\|_{\mathrm{op}}^2\le\|J\|_{\mathrm{F}}^2=2+q^2\le2+4\kappa^2R^2$。所以
+$$
+\xi\cdot\widetilde A\xi=|J^{-T}\xi|^2\ge (2+4\kappa^2R^2)^{-1}|\xi|^2 .
+$$
+几何的弯曲改变了矩阵条目，但在固定小片上没有损失一致椭圆性。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解答 17.2。** 将 $u$ 零延拓到一个包住有界区域的立方体：$u\in H_0^1(\Omega)$ 可由区域内紧支撑光滑函数逼近，其零延拓也在这个立方体的 $H_0^1$ 中并保持相应范数。故零边界 Poincaré 不等式给 $\|u\|_2\le C\|\nabla u\|_2$。弱式中取 $\phi=u$，得 $\lambda\|\nabla u\|_2^2\le C\|f\|_2\|\nabla u\|_2$；零梯度时结论当然成立，否则除以 $\|\nabla u\|_2$，再合并 Poincaré 界即可。没有一步需要边界可微。二阶估计才使用 $C^{1,1}$ 图形，使 $J$ 与 $J^{-1}$ Lipschitz；这是把原系数变成平边定理允许的 $\widetilde A$，并把二阶导数换回实际坐标的关键。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解答 17.3。** $\alpha=2/3$，且极坐标下
+$$
+|\nabla u|^2=(\partial_ru)^2+r^{-2}(\partial_\theta u)^2
+=\alpha^2r^{2\alpha-2}(\sin^2(\alpha\theta)+\cos^2(\alpha\theta))
+=\alpha^2r^{2\alpha-2}.
+$$
+所以能量是 $\alpha^2\omega\int_0^\varepsilon r^{2\alpha-1}dr
+=(\alpha\omega/2)\varepsilon^{2\alpha}=(\pi/2)\varepsilon^{4/3}$。Hessian 的上界是 $Cr^{-4/3}$，且径向二阶导数在一段正角宽内的模有同阶下界。因此正好在 $\int_0^\varepsilon r^{1-4p/3}dr$ 有限时，即 $1\le p<3/2$ 时二阶导数属于 $L^p$；$p=3/2$ 是对数发散。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解答 17.4。** $\omega=\pi/3$ 时指数为 $3$，利用三倍角公式，
+$$
+r^3\sin(3\theta)=3r^2 y-4y^3=3x^2y-y^3 .
+$$
+它的二阶导数是一次多项式，在角尖附近有界且平方可积。$\omega=\pi$ 时指数为 $1$，模态就是 $r\sin\theta=y$，在角尖附近二阶导数恒为零。后一例特别提醒：不能只按 $r^{\alpha-2}$ 的形式把所有 $\alpha=1$ 的情形判为对数发散；该模态的二阶系数正好消失。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解答 17.5。** 以 $\Phi(y_1,y_2)=(y_1,y_2-|y_1|)$ 拉平。几乎处处 $\gamma'=-\operatorname{sgn}(y_1)$，所以将第 17.1 题的计算代入得到
+$$
+\widetilde A=
+\begin{pmatrix}
+1&\operatorname{sgn}(y_1)\\
+\operatorname{sgn}(y_1)&2
+\end{pmatrix}
+\qquad(y_1\ne0).
+$$
+两侧都对称正定，迹为 $3$、行列式为 $1$，最小特征值均为 $(3-\sqrt5)/2>0$，因此仍一致椭圆。但跨越 $y_1=0$ 时非对角条目跳变，不能择取任何 Lipschitz 代表；定理 16.1 中控制 $\delta_h A$ 的那条假设失效。拉平后凹角的代价移进了系数，不能只因平面和椭圆性尚在就套用边界二阶估计。
+
+</div>
+
+[返回第十七章习题](17_curved_boundary_h2_and_reentrant_corner.md#习题)
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** $X_t(\xi)=\xi-t\tanh\xi$，其导数为 $1-t/\cosh^2\xi$。初始最小斜率 $-1$ 在 $\xi=0$ 取得，所以首次梯度发散时刻为 $t=1$。原点特征保持在原点，(18.2) 给 $u_x(t,0)=-1/(1-t)$。但沿每条特征 $u$ 始终是初始取值，故 $|u|\le1$；坏掉的是梯度，不是状态的有界性。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** $X_t(\xi)=\xi+t\tanh\xi$，且 $X_t'\ge1$，因此全程可逆。令 $a=u_0'(\xi)=1/\cosh^2\xi\in(0,1]$，则 $u_x(t,X_t(\xi))=a/(1+ta)$。这个函数对 $a$ 的导数为 $1/(1+ta)^2>0$，故最大值在 $a=1$，即 $\xi=0$、$x=X_t(0)=0$ 的特征线上达到，等于 $1/(1+t)$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 跳速为 $(3-1)/2=1$，故对 $0\le t<2$，
+$$
+\int_{-2}^2 u(t,x)\,dx=3(2+t)-(2-t)=4+4t .
+$$
+其变化率为 $4$。左流入为 $f(3)=9/2$，右流出为 $f(-1)=1/2$，二者差也是 $4$。右态虽然为负，其流量仍为正，因为 Burgers 流量是状态的平方的一半。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 将积分分在 $[-R,-t],[-t,2t],[2t,R]$，得到
+$$
+-(R-t)+\int_{-t}^{2t}x/t\,dx+2(R-2t)
+=-(R-t)+\tfrac32t+2(R-2t)=R-\tfrac32t.
+$$
+初值总量为 $R$，变化为 $-3t/2$。外侧仍保持原边界值，故左右流量差为 $f(-1)-f(2)=1/2-2=-3/2$，与直接积分相符。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 记 $s=(a+b)/2$。两解只在 $[at,bt]$ 内可能不同；其 $L^1$ 差为
+$$
+\int_{at}^{st}(x/t-a)\,dx+\int_{st}^{bt}(b-x/t)\,dx
+=\tfrac t2(s-a)^2+\tfrac t2(b-s)^2=\frac{t(b-a)^2}{4}.
+$$
+每个正时刻的距离都非零，显示普通弱式不唯一；但这个距离当 $t\downarrow0$ 线性趋零，因此与两份解具有同一局部 $L^1$ 初始迹完全相容。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 两者速度均为 $1$。若 $(a,b)=(3,-1)$，(19.1) 给 $(b-a)^3/12=-64/12=-16/3$，是负熵贡献；若左右交换则为 $16/3$，是正熵贡献。分布熵不等式要求系数非正，因此只允许第一份向下跳跃。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 当 $k\le a$ 或 $k\ge b$，两侧的号相同，熵集中系数仅为同号因子乘 Rankine–Hugoniot 系数，故为零（端点也由连续性成立）。当 $a<k<b$，$[q_k]=f(a)+f(b)-2f(k)$、$[\eta_k]=a+b-2k$。代入 $s=(a+b)/2$ 得系数 $(k-a)(b-k)>0$。换成反向跳跃后，速度相同而两个跳跃量都变号，所以外段仍为零，中段变为 $-(k-a)(b-k)<0$。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 对固定的 $t$ 用 (19.4)，把其中终时刻的半径取为 $R-Mt>0$。对应的初始扩大区间恰为 $[-R,R]$。右端的初始差为零，故左端终时刻积分也为零，得到在 $[-R+Mt,R-Mt]$ 上几乎处处相同。外侧差异没有被假设消失；结果只说明它不能穿过以速率 $M$ 向内收缩的锥边到达这个区间。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 写 $\xi=x-st$、$\kappa=d/(2\nu)$。两个目标水平分别满足 $\tanh(\kappa\xi)=-1/2,1/2$，故距离为 $2\operatorname{arctanh}(1/2)/\kappa=(2\nu/d)\log 3$。在 $\xi>0$ 一侧，理想右态是 $s-d$，故绝对差为 $d(1-\tanh(\kappa\xi))$；左侧由奇对称给同样积分。于是全空间距离为
+$$
+2d\int_0^\infty(1-\tanh(\kappa\xi))\,d\xi
+=\frac{2d}{\kappa}\lim_{z\to\infty}(z-\log\cosh z)=4\nu\log2 .
+$$
+这里量化了过渡层的消失，而两端固定状态并不用缩小。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 两跳的速度均为 $s=(a+b)/2$，故位置分别为 $st$ 和 $h+st$，距离恒为 $|h|$。两解只在这些位置之间不同，且差的绝对值恒为 $a-b$，从而全空间 $L^1$ 距离恒为 $(a-b)|h|$。这是正距离时仍保持等号的例子，所以收缩不保证严格下降。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 函数 $v=c/r$ 在原点外调和，且 $-\partial_r v=c/r^2$，乘球面面积 $4\pi r^2$ 给总量 $4\pi c$。在挖孔积分中，孔边界的外法向指向原点，故 $\partial_\nu v=c/r^2$；对测试函数 $\psi$，相应边界项是 $4\pi c$ 乘 $\psi$ 的小球面平均。另一个边界项 $-\int_{|x|=r}v\partial_\nu\psi$ 的大小为 $O(r)$。令 $r\downarrow0$，得到 $-\Delta(c/r)=4\pi c\,\delta_0$，所以 $c=1/(4\pi)$ 给单位点源。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 在 $0<r<1$，$-(r^2u')'=r^2$，解为 $u'= -r/3+C/r^2$，球心有界迫使 $C=0$。在 $r>1$，调和且远处趋零，故 $u=D/r$。在 $r=1$ 连续匹配导数得 $D=1/3$；匹配函数值得内区常数 $1/2$。所以
+$$
+u(r)=
+\begin{cases}
+1/2-r^2/6,&r\le1,\\[2pt]
+1/(3r),&r\ge1.
+\end{cases}
+$$
+分片分部积分时两个球面法向相反，函数和法向导数从连续匹配转成同一几何方向后的相等值，因而两侧边界项抵消。球心附近为光滑二次式，也没有点源。于是分布源正是指定的球内密度，不多一个壳层。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 对 $r\ge3$，由总通量 $-2\pi r m'(r)=6\pi$ 得 $m'(r)=-3/r$，因此
+$$
+m(3e^2)=5-3\log((3e^2)/3)=-1.
+$$
+全空间调和函数在每个圆上的净法向通量为零，故它的圆平均对 $r$ 的导数为零，改加它至多改平均中的常数，不改变对数项。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 平移公式 (20.2) 给 $-\Delta u=\delta_p-\delta_{-p}$，总质量为零。对固定 $p$ 与 $|x|>2|p|$，分别在 $x$ 展开 $\Phi(x\pm p)$ 到二阶。零阶和二阶项相消，得到
+$$
+u(x)=-2p\cdot\nabla\Phi(x)+O(|p|^3|x|^{-n-1})
+=\frac{2p\cdot x}{\omega_{n-1}|x|^n}+O(|p|^3|x|^{-n-1}).
+$$
+余项界来自线段上 $D^3\Phi$ 的上界：高维径向幂函数三阶导齐次度为 $-n-1$；二维对数的一阶导已齐次，另求两阶同样为 $-3=-n-1$。沿 $x$ 与 $p$ 同方向时，主项非零且为 $|x|^{1-n}$ 阶；相反方向变号，所以总质量为零只消去了更大的径向项。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 设紧集 $K$ 到原点距离为 $d>0$，$\epsilon<d/2$。对 $x\in K$ 和 $|y|\le\epsilon$，连接 $x$ 和 $x-y$ 的线段距原点至少 $d/2$，故 $|\Phi(x-y)-\Phi(x)|\le C_d\epsilon$。把此界按非负且质量一的 $\rho_\epsilon$ 积分，得到一致误差至多 $C_d\epsilon$。由定理 20.2，源等于 $\rho_\epsilon$。对任意紧支撑光滑 $\psi$，换元给 $\int\rho(z)\psi(\epsilon z)\,dz\to\psi(0)\int\rho=\psi(0)$，即源在分布意义趋于单位点源。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** $|y|^2=1/4$，故 $y^*=(2,0)$。当 $x=(-1/2,0)$ 时，$|x-y|=1$，$D=|y||x-y^*|=(1/2)(5/2)=5/4$。二维 $\Phi(r)=-\log(r)/(2\pi)$，于是 $G(x,y)=\log(5/4)/(2\pi)$。在边界两点，距 $y$ 分别为 $1/2,3/2$。Poisson 核的分子相同，分母含距离平方，所以近点与远点权重之比是 $(3/2)^2/(1/2)^2=9$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 在三维 $\Delta |x|^2=6$，故 $u(r)=(1-r^2)/6$ 满足 $-\Delta u=1$ 与零边界，最大值原理给唯一性。由 (21.1)，$G(x,0)=\frac1{4\pi}(1/r-1)$；按 (21.3) 在中心积分，
+$$
+u(0)=\int_0^1 \frac{1/r-1}{4\pi}\,4\pi r^2\,dr
+=\int_0^1 (r-r^2)\,dr=\frac16 .
+$$
+这里球心处的核虽发散但体积加权后可积，和直接解一致。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 坐标函数 $x_i$ 调和，(21.3) 给一阶矩 $\int\omega_i P\,dS=y_i$。令 $h(x)=x_i x_j-\delta_{ij}|x|^2/n$，用 $\Delta(x_i x_j)=2\delta_{ij}$、$\Delta|x|^2=2n$ 知它也调和。将 $h$ 代入 (21.3)，连同 $\int P\,dS=1$ 与球面上 $|\omega|=1$，得
+$$
+\int_{\partial B}\omega_i\omega_j P(y,\omega)\,dS
+=y_i y_j+\frac{\delta_{ij}}n(1-|y|^2).
+$$
+求和取 $i=j$ 给 $1$，符合球面单位长度的约束。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 对任意连续非零非负 $g$，$u(y)/u(0)$ 正好是 $P(y,\omega)/P(0,\omega)$ 按 $g(\omega)P(0,\omega)dS$ 归一化后的平均。该连续比值在 $\omega=e_1$ 达到最大值 $(1+r)/(1-r)^{n-1}$，在 $\omega=-e_1$ 达到最小值 $(1-r)/(1+r)^{n-1}$。分别取非负连续函数 $g_\epsilon$，支撑在对应点的半径 $\epsilon$ 球帽内，且积分为正。平均值夹在这个小帽内比值的最小和最大之间，故 $\epsilon\downarrow0$ 时趋于相应极端值。定理 21.3 给每个 $g_\epsilon$ 的合法解，所以不能降低上界常数，也不能提高下界常数。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 若 $L=0$，两端相同。否则令 $N=\lceil 2L/\delta\rceil$，按路程把折线均分并得到节点 $x=x_0,x_1,\ldots,x_N=z$。每步欧氏距离至多 $L/N\le\delta/2$，而 $B_\delta(x_j)\subset\Omega$。把 (21.4) 的上界缩放到该球、以 $x_j$ 为中心、$x_{j+1}$ 为比较点，得到 $u(x_{j+1})\le C_n u(x_j)$，其中 $C_n=(1+1/2)/(1-1/2)^{n-1}=3\cdot2^{n-2}$。反向以 $x_{j+1}$ 作中心得 $u(x_j)\le C_n u(x_{j+1})$。逐步相乘，得
+$$
+C_n^{-N}u(x)\le u(z)\le C_n^N u(x).
+$$
+推理对有零值的非负解也成立，并没有除以可能为零的 $u(x)$。
+
+</div>

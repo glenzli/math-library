@@ -69,6 +69,76 @@
       "title": "第十一章　Riemann–Roch：把极点预算变成维数"
     },
     {
+      "id": "divisor-linear-systems-and-projective-maps",
+      "file": "12_divisor_linear_systems_and_projective_maps.md",
+      "title": "第十二章　除子怎样把曲面送进射影空间"
+    },
+    {
+      "id": "canonical-maps-and-riemann-roch-embedding",
+      "file": "13_canonical_maps_and_riemann_roch_embedding.md",
+      "title": "第十三章　Riemann–Roch 的嵌入界与典范映射"
+    },
+    {
+      "id": "hyperelliptic-models-and-infinity-charts",
+      "file": "14_hyperelliptic_models_and_infinity_charts.md",
+      "title": "第十四章　把平方根的两张纸接成紧黎曼曲面"
+    },
+    {
+      "id": "weierstrass-gaps-and-wronskian-weights",
+      "file": "15_weierstrass_gaps_and_wronskian_weights.md",
+      "title": "第十五章　从极点缺口到 Wronskian 的零点总数"
+    },
+    {
+      "id": "annulus-modulus-and-neck-energy",
+      "file": "16_annulus_modulus_and_neck_energy.md",
+      "title": "第十六章　圆环的脖子有多长，从穿过它的能量读出"
+    },
+    {
+      "id": "nodal-plumbing-and-dehn-monodromy",
+      "file": "17_nodal_plumbing_and_dehn_monodromy.md",
+      "title": "第十七章　把结点接开，再绕参数一圈会拧动哪条曲线"
+    },
+    {
+      "id": "regular-differentials-and-node-residue-cycles",
+      "file": "18_regular_differentials_and_node_residue_cycles.md",
+      "title": "第十八章　颈部缩成结点，两侧的微分还要对上什么"
+    },
+    {
+      "id": "plumbing-period-logs-and-neck-energy",
+      "file": "19_plumbing_period_logs_and_neck_energy.md",
+      "title": "第十九章　穿过长颈，周期和能量为什么一起出现对数"
+    },
+    {
+      "id": "abel-theorem-and-third-kind-periods",
+      "file": "20_abel_theorem_and_third_kind_periods.md",
+      "title": "第二十章　两堆零与极点，为什么能用全纯微分的积分来比较"
+    },
+    {
+      "id": "jacobi-inversion-and-fibers-of-divisors",
+      "file": "21_jacobi_inversion_and_fibers_of_divisors.md",
+      "title": "第二十一章　周期环面里的任一点，为什么能由恰好亏格那么多个点拼出"
+    },
+    {
+      "id": "branch-cycles-and-riemann-existence",
+      "title": "第二十二章　只指定绕分支值时怎样换页，能造出一张黎曼曲面吗",
+      "file": "22_branch_cycles_and_riemann_existence.md"
+    },
+    {
+      "id": "deck-groups-and-regular-branched-covers",
+      "title": "第二十三章　哪些换页是整张覆盖的对称性",
+      "file": "23_deck_groups_and_regular_branched_covers.md"
+    },
+    {
+      "id": "cyclic-covers-and-holomorphic-eigenforms",
+      "file": "24_cyclic_covers_and_holomorphic_eigenforms.md",
+      "title": "第二十四章　循环分支覆盖上的全纯微分"
+    },
+    {
+      "id": "cyclic-cover-eigensheaves-and-trace-duality",
+      "file": "25_cyclic_cover_eigensheaves_and_trace_duality.md",
+      "title": "第二十五章　循环覆盖的本征线丛与迹配对"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

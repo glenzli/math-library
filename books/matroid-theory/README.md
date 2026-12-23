@@ -22,6 +22,12 @@
 13. [最大权基的面与单元素交换](13_base_polytope_faces_and_exchange.md)
 14. [拟阵交、最短增广路与极小极大证书](14_matroid_intersection_and_exchange_paths.md)
 15. [拟阵并、边集分配与生成树打包](15_matroid_union_and_spanning_tree_packing.md)
+16. [行列式基分布与负相关](16_determinantal_basis_weights_and_negative_dependence.md)
+17. [生成树投影核与条件包含](17_spanning_tree_projection_kernel_and_conditioning.md)
+18. [共同可选元素有不同权重，怎样给最优解定价](18_weighted_matroid_intersection_and_dual_uncrossing.md)
+19. [两组层叠约束为什么不需要分数解](19_two_laminar_families_and_integral_intersection.md)
+20. [赋值拟阵：让基交换也比较代价](20_valuated_bases_and_tropical_plucker_exchange.md)
+21. [热带线性空间：找到不会被排除的元素](21_tropical_linear_spaces_as_loop_free_initial_matroids.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -862,3 +862,376 @@ $$
 **练习 13.5 解答。** 设平稳平均强度为有限数 $r$，则平稳性给 $\mathbb EN(ds)=r\,ds$。对强度方程取期望并用非负换序，得到 $r=\nu+mr$，其中 $m=\int_0^\infty g$。因 $\nu>0$，$r$ 必正；若有限的 $m\ge1$，右侧严格大于 $r$。若 $m=\infty$，右侧也发散。因此所假定的有限强度平稳模型不存在。这个等式用到了两侧整条时间轴上的平稳性；从空历史启动的初始值问题没有这个平衡式，不能由此排除非平稳模型。
 
 </div>
+
+## 第十四章　一串跟随的到达怎样改写波动频谱
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解。** 无直接后继时 $\mathcal C=\{0\}$，故 $F_{\mathcal C}=f,H_{\mathcal C}=h$。式（14.1）变为 $\mathbb E X_f X_h=\nu\int f(s)h(s)\,ds$；其 Fourier 表示对应常数谱 $S(\omega)=\nu$。若 $f,h$ 为不相交窗口的指示函数，乘积为零，协方差亦为零。在本例中计数本就是泊松过程，还可由不交集合的独立计数得到更强的独立性。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解。** $\int_0^\infty m\beta e^{-\beta t}dt=m$，所以 $\bar\lambda=\nu/(1-m)$、$S(0)=\nu/(1-m)^3$，二者都不随 $\beta$ 变。指数核在式（14.3）中的 $a=m\beta$，故衰减参数 $c=(1-m)\beta$，衰减时间为 $1/[(1-m)\beta]$。增大 $\beta$ 使连续部分在较短的差值上就衰减；其零差值附近的幅度相应增加，连续部分的总质量却由零频值固定。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解。** 振幅为 $Z(\omega)=1+e^{i\omega D}$，故谱为 $\nu|Z|^2=2\nu(1+\cos(\omega D))$。平方将两个同点差值、一个 $D$ 和一个 $-D$ 计入，所以协方差差值测度为
+$$
+\nu(2\delta_0+\delta_D+\delta_{-D}).
+$$
+例如展开式（14.1）的 $(f(s)+f(s+D))(\overline{h(s)}+\overline{h(s+D)})$，改换积分变量即得到这四项。虽然在 $\omega=(2j+1)\pi/D$ 处谱可正好为零，零频仍为 $4\nu$，即该测度的总质量。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解。** $m=1/2$，所以 $\bar\lambda=6$，$S(0)=3/(1/2)^3=24$；从分式 $S(\omega)=6(4+\omega^2)/(1+\omega^2)$ 读出高频趋于 $6$。$c=1$，$A=6\cdot1\cdot(4-1)/(2\cdot1)=9$。于是差值测度是 $6\delta_0+9e^{-|u|}du$，总质量 $6+18=24$，正与零频相等。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解。** 写 $\mu_Y=\mathbb EY_1$、$v_Y=\mathbb E|Y_1-\mu_Y|^2$。给定 $K$ 后，和的条件均值为 $K\mu_Y$，条件方差为 $Kv_Y$（独立的中心化标记间交叉内积期望为零）。复变量也有总方差分解，因为“减去条件均值”的余项与条件均值在 $L^2$ 中正交。因此总方差为 $mv_Y+\operatorname{Var}(K)|\mu_Y|^2=m(v_Y+|\mu_Y|^2)=m\mathbb E|Y_1|^2$。只写 $mv_Y$ 会漏掉泊松个数本身波动对非零均值标记的贡献。
+
+</div>
+
+## 第十五章　读数窗口拉长后，计数还能按平方根计算吗
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解。** $\bar\lambda=2/(1-1/2)=4$，故平均是 $4T$。式（15.1）给方差除以 $T$ 的极限 $2/(1/2)^3=16$。等均值 Poisson 计数方差为 $4T$，所以长窗方差膨胀因子为 $16/4=4$；相对标准差则只放大到 $2$ 倍。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解。** 式（14.3）的同点项贡献 $\bar\lambda T$；差值为 $u$ 的两个窗口的交叠长度为 $(T-|u|)_+$，所以连续项贡献 $2A\int_0^T(T-u)e^{-cu}du$。积分得
+$$
+\operatorname{Var}(N_T)=
+\left(\bar\lambda+\frac{2A}{c}\right)T-\frac{2A}{c^2}(1-e^{-cT}).
+$$
+由于 $c=\beta-a$ 且 $2A/c=\bar\lambda(\beta^2-c^2)/c^2$，线性主项系数为 $\bar\lambda\beta^2/c^2=\nu/(1-m)^3$。从实际方差减去这个线性主项，极限为 $-2A/c^2$；有限窗截去了部分跨窗口的同簇点对。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解。** $\int_0^\infty\alpha(1+t)^{-1-\alpha}\,dt=1$，所以直接后继的期望数为 $m$。条件于直接后继个数为正，任取一位直接后继的无序延迟，其密度为 $g(t)/m$，尾概率为 $(1+t)^{-\alpha}$。尾积分发散，因为 $0<\alpha<1$。不过分枝的总人数二阶矩仍为 $(1-m)^{-3}$，因此中心是 $\bar\lambda T=\nu T/(1-m)$，式（15.2）中的方差为 $\nu/(1-m)^3$。方差证明使用 $(T-|u-v|)_+/T\le1$ 后以 $J^2$ 做支配，中心极限定理的余项也只用到 $J^2$ 可积；两处均不需要延迟的平均值。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解。** $\mathbb E N_T/T=\bar\lambda$，而式（15.1）给 $\operatorname{Var}(N_T/T)\le\nu\mathbb E J^2/T$，故有 $L^2$ 收敛。固定 $r>1$，在 $T=r^n$ 上方差界对 $n$ 可求和，由 Chebyshev 和 Borel–Cantelli 得几乎必然收敛。若 $r^n\le T<r^{n+1}$，则
+$$
+\frac{N_{r^n}}{r^{n+1}}\le \frac{N_T}{T}\le\frac{N_{r^{n+1}}}{r^n}.
+$$
+于是全体实数时刻的下、上极限在 $\bar\lambda/r,\bar\lambda r$ 之间。对一列可数的 $r>1$ 降到 $1$，在共同全测事件上夹住，就得任意 $T\to\infty$ 的几乎必然极限。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解。** 每个窗口的均值都是 $\bar\lambda T$，相减后取消。推论 15.3 给出两个中心化并按 $\sqrt T$ 缩放的量联合趋于独立的 $N(0,\sigma^2)$，故差趋于 $N(0,2\sigma^2)$。有限 $T$ 时，协方差是 $\nu\,\mathbb E\sum_{u,v\in\mathcal C}|((0,T]-u)\cap((T,2T]-v)|$，为非负。若 $g$ 在 $(0,2T)$ 有正质量，即使只取根和一位直接后继，也以正概率产生正交叠长度，因此两个数的协方差严格正，不能独立；在任意核下也不应为了得到渐近独立而预先假设有限窗独立。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解。** 一张贴纸的长度为二，故起点覆盖概率是 $1-e^{-2}$。长度三的窗口与反射标记做 Minkowski 和，长度为 $3+2=5$，所以整段没有任何覆盖的概率是 $e^{-5}$。一维闭球 $[-s,s]$ 与标记做和后长 $2(s+1)$；除去起点未覆盖的概率 $e^{-2}$，得到 $\Pr(D>s\mid D>0)=e^{-2s}$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解。** 半径 $s$ 的测试圆盘与标记相加后半径为 $r+s$，所以
+$$
+\Pr(D>s\mid D>0)=e^{-\lambda\pi((r+s)^2-r^2)} .
+$$
+若 $T$ 是最近中心的距离，起点未覆盖等价于 $T>r$。在此条件下，$T$ 的右尾在 $s\le r$ 时为一，在 $s>r$ 时为 $e^{-\lambda\pi(s^2-r^2)}$。两种距离以 $D=T-r$ 连接，而不是同一个变量。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解。** 两种标记的平均长度都是四，所以单点覆盖概率同为 $1-e^{-4\lambda}$。固定半长二的区间长度为四，移动五后不相交，故第一种 $c(5)=0$，协方差为零。第二种只有半长三时会相交，交叠长 $6-5=1$，发生概率一半，故 $c(5)=1/2$，协方差为 $e^{-8\lambda}(e^{\lambda/2}-1)$。两份地图可以有同样的覆盖比例，却有不同的空间成团程度。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解。** $h=0$ 时标记和自己相交，$c(0)=m$，所以
+$$
+C(0)=e^{-2\lambda m}(e^{\lambda m}-1)
+=e^{-\lambda m}(1-e^{-\lambda m}).
+$$
+因为 $p=1-e^{-\lambda m}$，这正是 $p(1-p)$，与单个覆盖指示的 Bernoulli 方差一致。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解。** 任一点的覆盖只依赖其半径 $R_0$ 球里的中心和标记；两组分别取这些球的并集，跨组距离条件使两个并集不相交。标记泊松过程在这两个空间区域的限制相互独立，因此两组覆盖向量独立。只看跨组的成对协方差通常不够：例如公平独立符号 $U,V$ 与乘积 $UV$，$UV$ 分别与 $U$、$V$ 独立，但绝不与整对 $(U,V)$ 独立。此处真正用的是可分开的泊松信息，而不是两点协方差恰好为零。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**练习 17.1 解。** 标记全长二，$m=2$，交叠函数是 $(2-|h|)_+$。因此
+$$
+\Gamma=2e^{-4}\int_0^2(e^{2-h}-1)\,dh=2e^{-4}(e^2-3).
+$$
+单点方差等于 $C(0)=e^{-2}(1-e^{-2})$。前一个量把所有分离距离的协方差积分，后一个只对应零距离，它们不是同一种方差。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**练习 17.2 解。** 各坐标方向的重叠长度是 $(L-|h_j|)_+$，故相交体积是它们的乘积。$C(h)$ 非负且只在 $\|h\|\le2R_0$ 内可能非零。在这个支撑内令 $a_j=|h_j|/L\in[0,1)$，则
+$$
+0\le1-\prod_j(1-a_j)\le\sum_j a_j .
+$$
+可逐个乘入因子归纳上界。把两边乘 $C(h)$ 并积分，利用命题 17.1 的归一化方差公式，正好得到所求的有限窗口误差。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**练习 17.3 解。** 记 $b=\lfloor L^{1/4}\rfloor$，每方向排 $k=\lfloor L/(b+g)\rfloor$ 块，保留体积比例 $(kb/L)^d$。一维未保留比例满足 $1-kb/L\le g/(b+g)+b/L$；乘到 $d$ 维后，遗漏比例最多是这个量的 $d$ 倍，随 $L$ 趋零。单块中心化积分绝对值至多为 $b^d$，乘 $L^{-d/2}$ 后至多为 $L^{-d/4}$，故每个独立块在极限中都没有支配地位。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**练习 17.4 解。** 解得 $\lambda=g(p)=-\log(1-p)/m$，在 $p<1$ 处 $g'(p)=1/[m(1-p)]$。所以 $L^{d/2}(\widehat\lambda-\lambda)$ 的极限方差是 $\Gamma[g'(p)]^2=\Gamma/[m^2(1-p)^2]$。若 $m$ 未知，公式只能由单点覆盖概率恢复 $\lambda m=-\log(1-p)$，比如让 $\lambda$ 加倍、$m$ 减半，仅在这个单点概率上仍不可区分。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**练习 17.5 解。** 互为平移的窗口由平稳性给相同方差；距离条件使影响它们的中心邻域不相交，两窗覆盖率独立。于是两者平均的方差等于单窗方差的 $1/2$。若共边，边界两侧位置可能被相同标记覆盖，影响中心邻域重叠，平均的方差还含两个窗口覆盖率的协方差项，不能先验删掉。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1。** 已知点 $1$ 出现时，更新给 $1/2-(1/4)^2/(1/2)=3/8$。已知它未出现时给 $1/2+(1/4)^2/(1/2)=5/8$。两点同时出现的概率是 $\det K=1/4-1/16=3/16$，除以点 $1$ 的出现率 $1/2$，确得 $3/8$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2。** 混合观测的坐标集 $S$ 完全位于 $E_1$，所以 $K_{E_2,S}=0=K_{S,E_2}$。定理 18.4 中对剩余核所作的修正在 $E_2$ 主子块上为零，故该块仍是 $K_{E_2}$。通过命题 18.1 把条件子集限制到 $E_2$ 后，仍有原来所有包含概率；容斥说明完整分布也不改变。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3。** 由于 $K_{13}=0$，先排除 $3$ 后，点 $1$ 的对角元仍为 $1/2$，$1,2$ 的耦合仍为 $1/4$；点 $2$ 对角元升为 $1/2+1/32=17/32$。再包含点 $1$ 时，减 $(1/4)^2/(1/2)=1/8$，得到 $13/32$。未改变第二步除数的正是耦合 $K_{13}=0$；一般不能直接沿用原核的除数。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4。** 代入单点更新，负修正乘 $p$ 后为 $-kk^\top$，正修正乘 $1-p$ 后为 $kk^\top$，两者抵消。但任意混合没有这个结论：令一个过程总取 $\{1,2\}$（核 $I$），另一个总取空集（核 $0$），各以概率一半选择。平均核 $I/2$ 的两个点独立且同时出现率为 $1/4$，而实际混合的同时出现率为 $1/2$。这例中甚至不存在实对称 DPP 核来表示混合，因为两个对角元为 $1/2$ 时，二阶主子式至多 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5。** 两点均出现的概率是 $\det K=0$，不能以此作条件。只看点 $1$，$p=k=1/2$，故条件于它留下，点 $2$ 概率为 $1/2-(1/2)^2/(1/2)=0$；条件于它未留下，点 $2$ 概率为 $1/2+(1/2)^2/(1/2)=1$。也可以用 $K$ 是秩一投影，因而总点数恰为一来核对。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1。** 初始秩为一，因此位置概率为 $u(e)^2$，即 $4/9,4/9,1/9$。选中任一位置后，$P\mathbf e=u(e)u$，秩一修正为 $u(e)^2uu^\top/u(e)^2=P$，剩余投影为零，算法停止。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2。** 总点数为二，任取同一块内两个位置时，其二阶主子式都是零，故两块各出一个。跨两块的二阶子式是两个单点对角元之积，所以联合概率因子化。将第一块的位置记为 $1,2$，第二块记为 $3,4$，则四个结果 $\{1,3\},\{1,4\},\{2,3\},\{2,4\}$ 的概率依次为 $1/10,2/5,1/10,2/5$。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3。** 补集为秩一核 $vv^\top$，漏掉的每个位置概率均为 $1/4$；故指定三个不同位置的无序结果概率为 $1/4$。每种次序等可能，所以 $(2,4,1)$ 概率为 $1/(4\cdot3!)=1/24$。首两步选择 $2,4$ 时，第三步可为 $1$ 或 $3$，概率相加为 $1/12$。也可由两点包含概率 $\det P_{\{2,4\}}=1/2$ 再除以 $3\cdot2$ 核对。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4。** 第一个方向必取，第二个以概率 $1/2$ 取。若二者都取，核变为 $I$，必取 $\{1,2\}$；若只取第一个，投影秩一，在两个位置均匀抽一个。故空集概率为零，$\{1\}$、$\{2\}$ 各为 $1/4$，$\{1,2\}$ 为 $1/2$。单点概率为 $3/4$，协方差为 $1/2-(3/4)^2=-1/16$，也就是 $-K_{12}^2$，因为 $K_{12}=1/4$。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5。** 令 $w_j=\kappa_j/(1-\kappa_j)$。未条件的方向概率为 $\prod_{j\in J}\kappa_j\prod_{j\notin J}(1-\kappa_j)=\bigl(\prod_j(1-\kappa_j)\bigr)\prod_{j\in J}w_j$。点数恒等于 $|J|$，故给定点数 $r$ 后只有 $|J|=r$ 的集合可能，其概率为
+$$
+\frac{\prod_{j\in J}w_j}{\displaystyle\sum_{|L|=r}\prod_{j\in L}w_j}.
+$$
+当 $0<r<n$ 时，每个方向的条件保留概率严格在零和一之间；若还独立，总数的方差就等于若干严格正的 Bernoulli 方差之和，不会恒为零。这和已固定总数矛盾。在 $r=0,n$ 时则都已确定，不需要随机数。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解答。** 用 $(\eta,\eta_t)=(U+V,U+W)$ 的联合表示。$V$ 和 $W$ 分别独立于对方读数，故协方差等于 $\operatorname{Cov}(U(A),U(B))$。将 $A,B$ 各剔除交集，三个剩下的计数彼此独立，协方差就是交集的方差 $p\mu(A\cap B)$。这同时说明无交集时协方差为零，且在同一区域里相关的贡献随保存率衰减。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解答。** 给定原有 $n$ 点，保留点数为 $\operatorname{Binomial}(n,p)$，新增点数独立且为 $\operatorname{Poisson}((1-p)\lambda)$。两者的概率生成函数相乘得 $P_tF(n)=(1-p+pu)^n\exp[(1-p)\lambda(u-1)]$。在 $t=0$ 有 $p=1,p'=-1$，求导得 $u^n[n(1-u)/u+\lambda(u-1)]$。把 $F(n+1)-F(n)$、$F(n-1)-F(n)$ 代入 (20.3) 也是这个结果，$n=0$ 时删点项为零。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解答。** $F^2=1$，而 $\mathbb EF=\exp(\lambda(-1-1))=e^{-2\lambda}$。故方差是 $1-e^{-4\lambda}$。在任意位置添一个点都会反转符号，$D_xF=-2F$，能量是 $4\lambda$。对 $\lambda>0$，$1-e^{-4\lambda}<4\lambda$，严格小于上界。若 $\lambda=0$，图恒空，两边归零。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解答。** 更新后为空当且仅当老点全部未保留、补进的背景也为空。因此 $P_tF(\zeta)=(1-p)^{\zeta(E)}e^{-(1-p)\lambda}$，$n=0$ 时约定零次幂为一。添一个点相当于多乘 $1-p$，故 $D_xP_tF=-pP_tF$；而 $D_xF=-F$，所以等于 $pP_tD_xF$。影响的绝对值至多 $p$，因为这一额外点只有被保留时才会改变输出，而 $p=e^{-t}$ 逐渐变小。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解答。** 在一个位置只有添点选择 $\lambda$，有 $n$ 份旧点可分别删去，所以 $LF(n)=\lambda[F(n+1)-F(n)]+n[F(n-1)-F(n)]$，$n=0$ 时省略末项。于是 $L(n)=\lambda-n$，而 $L[n(n-1)]=2\lambda n-2n(n-1)$。即便这 $n$ 份点重叠在同一位置，它们也是稀释时的 $n$ 次独立选择；短时间内发生一次删点的概率首项为 $nh$，不是 $h$。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解答。** 三阶是 $6[z^3]e^{-\lambda z}(1+z)^N=(N)_3-3\lambda(N)_2+3\lambda^2N-\lambda^3$，其中 $(N)_j$ 为下降阶乘。由 $(N+1)_j-(N)_j=j(N)_{j-1}$，添点差为 $3[(N)_2-2\lambda N+\lambda^2]$，正好是二阶项的三倍。方差为 $3!\lambda^3=6\lambda^3$，能量由 (21.4) 为 $18\lambda^3$；也可用添点差的平方期望 $9\cdot 2\lambda^2$ 再乘 $\lambda$ 得到。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解答。** 令 $f=\mathbf1_A,g=\mathbf1_B$。区域不交，$\mathcal E_{zf+wg}=\mathcal E_{zf}\mathcal E_{wg}$，取 $zw$ 的系数得 $I_2((f\otimes g+g\otimes f)/2)=(N_A-\alpha)(N_B-\beta)$。两项张量内积为零，故核平方范数是 $\alpha\beta/2$，方差 $\alpha\beta$，能量 $2\alpha\beta$。若有正强度的重叠，两计数共享一份泊松成分，乘积期望是 $\mu(A\cap B)>0$，已不可能只有二阶。更细看，$\mathcal E_{zf}\mathcal E_{wg}=\exp(zw\langle f,g\rangle)\mathcal E_{zf+wg+zwfg}$；提取同一系数可见还多出常数和 $I_1(fg)$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解答。** $\mathbb EF=\lambda^2$，故 $F-\lambda^2=[N(N-1)-2\lambda N+\lambda^2]+2\lambda(N-\lambda)$。二者的方差依次为 $2\lambda^2,4\lambda^3$，相加给总方差 $2\lambda^2+4\lambda^3$；能量为 $4\lambda^2+4\lambda^3$，因为只给二阶贡献乘二。直接看，添点使 $F$ 增加 $2N$，能量是 $\lambda\,4\mathbb E N^2=4\lambda(\lambda+\lambda^2)$，相符。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解答。** 只剩 $n\ge2$ 的项。(21.3) 给 $\|P_tF\|_2^2=\sum_{n\ge2}e^{-2nt}n!\|f_n\|_2^2\le e^{-4t}\|F\|_2^2$，开根即得 $e^{-2t}$。在 $t>0$ 且 $F\ne0$ 时，等号恰要求高于二阶的核皆为零。若 $\lambda>0$，例 21.4 的纯二阶统计量便非零且取等；若 $t=0$ 无阶数限制。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解答。** 设两阶方差贡献为 $v_1,v_2$。正交性给 $\operatorname{Var}F=v_1+v_2$、$\operatorname{Var}P_tF=e^{-2t}v_1+e^{-4t}v_2$；添点能量是 $D=v_1+2v_2$。由两条线性等式解得 $v_1=2v-D,\ v_2=D-v$；其非负性要求 $v\le D\le2v$。如果未先排除更高阶，只有两个读数一般不能唯一确定全部贡献。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+记 $L=|W|$。Poisson 参考计数的概率为 $e^{-L}L^n/n!$，乘 $z^n$ 后求和给 $Z=e^{(z-1)L}$。除以 $Z$ 后，计数概率化成 $e^{-zL}(zL)^n/n!$，即 $\operatorname{Poisson}(zL)$。给定点数时权重不看位置，位置仍是窗内独立均匀的样本（把顺序去掉作为点图）。加一点时仅多一个 $z$，故 $\gamma=z$ 几乎处处，和普通的强度都相同。这正是强度为 $z$ 的 Poisson 图。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+允许的未归一配置计数权重比为空图 $1$ 对一个点 $z|W|=6$。所以点数的期望就是有一点的概率 $6/7$。这一个点给定存在时在体积二的窗口内均匀，普通强度为 $(6/7)/2=3/7$。已有一个点时再加任何异址点会违规，故此时的加点强度为零；普通强度非零是因为空图仍有 $1/7$ 的概率。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+单点插入时每个近邻给代价 $b$，三个近邻时强度为 $z e^{-3b}$。设 $x,y$ 在原有图上的近邻数为 $k_x,k_y$，并写 $a=\mathbf1_{\{\|x-y\|\le h\}}$。先加 $x$ 再加 $y$ 的乘积是
+$$
+(z e^{-b k_x})(z e^{-b(k_y+a)})=z^2 e^{-b(k_x+k_y+a)}.
+$$
+顺序反过来，$a$ 改在 $x$ 的第二步近邻中出现，和不变。新点两者之间的点对只应计一次，不应先在两步骤都预先算进去。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+当 $N\ge m$ 时，$N(N-1)\cdots(N-m+1)\ge m!$；不在该事件时乘积为零。取期望，应用 (22.5) 的阶乘矩上界后除以 $m!$ 得所求不等式。在 $z|W|=1/2,m=3$ 时是 $(1/2)^3/3!=1/48$。这是用一项非负统计量上界事件指示，若窗口最多容一个点，真实的三点尾概率其实为零；上界不反推一种具体计数分布。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+从空图起两处的第一步强度都为一。先加 $A$ 中的 $x$，再加 $B$ 中的 $y$，第二步强度仍是一，乘积一；先加 $y$ 再加 $x$，第二步得到 $2^1=2$，乘积二。若强度来自密度比，两次累计比值都必须是最后同一张点图的密度除以空图密度，违反 (22.3)。即使只要求几乎处处使用这些比值，两区域都有正体积，冲突也发生在正测度的 $A\times B$ 上，不能靠改一个孤立的例外点消除。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+(23.1) 是 $N\theta-Le^\theta$。当 $N>0$，导数 $N-Le^\theta$ 唯一变号于 $\theta=\log(N/L)$，二阶导数严格为负，因此 $\widehat\lambda=N/L$。当 $N=0$，目标 $-Le^\theta$ 随 $\theta$ 严格递减，在 $\theta\to-\infty$ 时趋向上确界零，没有有限最大点。若允许强度在闭区间边界取零，该边界强度正好解释空图；在对数参数中它不由有限实数表示。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+第一坐标每条实测给一，和为 $N$。第二坐标对每条实测先去掉自身再数近邻；每个无序近邻点对各以两个端点贡献一次，和为 $2A_h$。所以
+$$
+U_{\rm P}=
+\begin{pmatrix}
+N-\int_W\gamma_\theta(u,\eta)\,du\\
+2A_h(\eta)-\int_W\gamma_\theta(u,\eta)n_h(u,\eta)\,du
+\end{pmatrix}.
+$$
+虚拟插入的近邻数是对完整的原图计算的；实际端点求和与空位积分使用不同的配置正是 GNZ 两侧的约定。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+若在允许插入的窗内，至少两个不同的近邻数 $k_1,k_2$ 分别在正 $\gamma_\theta\,du$ 测度的区域出现，则同时令 $v_1+k_1v_2=0$、$v_1+k_2v_2=0$ 只能得到零向量。由定理 23.2，Hessian 严格负定。若近邻数几乎处处恒为 $k$，向量 $v=(-k,1)^{\mathsf T}$ 非零但 $v^{\mathsf T}(1,k)=0$，故其二次型为零。这表示这张图的窗口积分只看到截距与相互作用的某个组合，不表示另一张图上也必然失去相同方向。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+把 $p=\lambda/(\lambda+\rho)$ 当参数，目标是 $N\log p+D\log(1-p)$。两计数均正使唯一最大点在 $p=N/(N+D)$；回到强度得 $\widehat\lambda=\rho N/D$。伪似然结果是 $N/|W|$，二者在 $D=\rho|W|$ 时相同，即虚拟点数恰好等于其名义期望。在通常的 Poisson 虚拟样本中，实际的 $D$ 会波动；这正是用虚拟点近似固定积分多出来的一层随机性。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+设 $D\sim\operatorname{Poisson}(m)$ 为虚拟点数。由 (23.4) 得
+$$
+U_{\rm L}=\frac{2m-3D}{m+3},\qquad
+\mathbb E(U_{\rm L}\mid\eta)=-\frac{m}{m+3},
+\qquad
+\operatorname{Var}(U_{\rm L}\mid\eta)=\frac{9m}{(m+3)^2}.
+$$
+固定图上的伪得分是 $2-\int_W3\,du=-1$。均值与它相差 $3/(m+3)$，方差也趋于零，故本例直接给出条件均方收敛。固定 $m$ 时对虚拟点而言仍有一个近似误差；说真参数处联合得分无偏，是对实际图也取平均的另一条结论。
+
+</div>

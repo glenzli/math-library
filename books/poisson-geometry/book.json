@@ -69,6 +69,46 @@
       "title": "第十一章　Lie 群的余切丛怎样积分线性 Poisson 括号"
     },
     {
+      "id": "leafwise-area-variation-and-cotangent-curvature",
+      "file": "12_leafwise_area_variation_and_cotangent_curvature.md",
+      "title": "第十二章　从一族叶的面积变化读出余切代数丛的曲率"
+    },
+    {
+      "id": "spherical-periods-and-nonintegrable-poisson-example",
+      "file": "13_spherical_periods_and_nonintegrable_poisson_example.md",
+      "title": "第十三章　球面周期与一个不能积分的正则泊松流形"
+    },
+    {
+      "id": "dirac-graphs-and-leafwise-forms",
+      "file": "14_dirac_graphs_and_leafwise_forms.md",
+      "title": "第十四章　把一个速度和一张一形式放在一起"
+    },
+    {
+      "id": "poisson-gauge-by-two-forms",
+      "file": "15_poisson_gauge_by_two_forms.md",
+      "title": "第十五章　给叶上的辛形式加一项，什么时候还能取逆"
+    },
+    {
+      "id": "log-symplectic-form-and-b-darboux-coordinates",
+      "file": "16_log_symplectic_form_and_b_darboux_coordinates.md",
+      "title": "第十六章　Poisson 张量在一层上失去一对方向，怎样写成标准形"
+    },
+    {
+      "id": "log-residue-cohomology-and-cosymplectic-mapping-torus",
+      "file": "17_log_residue_cohomology_and_cosymplectic_mapping_torus.md",
+      "title": "第十七章　奇异层的余留如何记录周期与返回映射"
+    },
+    {
+      "id": "log-poisson-cohomology-and-normal-quotient",
+      "title": "第十八章　允许多向量穿过奇异层，为什么不会多出上同调",
+      "file": "18_log_poisson_cohomology_and_normal_quotient.md"
+    },
+    {
+      "id": "log-symplectic-surface-moser-and-deformations",
+      "title": "第十九章　奇异圈的位置固定后，曲面上的对数辛形式还剩哪些差别",
+      "file": "19_log_symplectic_surface_moser_and_deformations.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

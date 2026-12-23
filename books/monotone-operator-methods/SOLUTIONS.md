@@ -628,3 +628,383 @@ $$
 **9.5** 当 $q<0$ 时，$qz$ 在 $z=1$ 取最大；当 $q\ge0$ 时可在 $z=2$ 取最大。所以 $\sigma_K(q)=q$（$q<0$）或 $2q$（$q\ge0$）。由（9.4），近端点是 $x-P_Kx$，即在 $x<1$ 时为 $x-1$，在 $1\le x\le2$ 时为 $0$，在 $x>2$ 时为 $x-2$。例如 $x=0$ 给 $P_Kx=1$、$\operatorname{prox}_{\sigma_K}(x)=-1$，其内积是 $-1$ 而非零。于是近端分解普遍存在，正交性依赖于本章的锥结构。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** $A=0$，故 $y=x-\gamma Jx$。因 $J^2=-I$，$Jx-Jy=\gamma J^2x=-\gamma x$，所以 $x^+=x-\gamma Jx-\gamma^2x$。向量 $x,Jx$ 正交且长度相同，因此范数因数为 $\sqrt{(1-\gamma^2)^2+\gamma^2}=\sqrt{1-\gamma^2+\gamma^4}$。取 $\gamma=1/2$ 得 $\sqrt{13}/4$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 在定理 10.1 交叉项估计中，强单调给 $\langle y-z,By-Bz\rangle\ge\mu\|y-z\|^2$，故交叉项多出 $-2\gamma\mu\|y-z\|^2$。令 $s=\min\{1-\gamma^2L^2,2\gamma\mu\}>0$，两项总下降至少 $s(\|x-y\|^2+\|y-z\|^2)\ge(s/2)\|x-z\|^2$。于是 $\|x_n-z\|^2\le(1-s/2)^n\|x_0-z\|^2$。强单调还使零点唯一：用两个零点在 $A+B$ 的图上的单调性即可。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** $Bx=(1,0)$，所以隐式点是 $y=P_C(x-\gamma Bx)=(-1/2,0)$；这个试探点本来已在 $C$ 内。计算 $By=(1,-1/2)$，故 $x^+=y+(1/2)(Bx-By)=(-1/2,1/4)$，不在 $C$。此问题仍有零点，例如 $(-1,0)$：$-(1,-1)=(-1,1)$ 属于该点的外法锥。阶段离开 $C$ 不妨碍试探点的残量定义。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 加总 (10.2) 给 $\sum_{n=0}^{N-1}\|x_n-y_n\|^2\le\|x_0-z\|^2/(1-\gamma^2 L^2)$。其中最小的平方项至多是平均值，再由 (10.3) 乘 $(\gamma^{-1}+L)$ 并对 $z$ 取下确界，得 (10.4)。数值上 $1-\gamma^2L^2=3/4$、$\gamma^{-1}+L=6$，上界为 $4\sqrt3/\sqrt N$。要它不超过 $1/10$，需 $N\ge4800$；这是证书所需步数，不声称实际必须这么多。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 写 $c=1+\gamma\alpha>0$，方程为 $(cI+\gamma J)x=w$。乘 $cI-\gamma J$，由 $J^2=-I$ 得 $(c^2+\gamma^2)x=(cI-\gamma J)w$，所以
+$$
+x=\frac{(cI-\gamma J)w}{c^2+\gamma^2}.
+$$
+分母严格为正，对任意正步长都有唯一解。这个算子和的预解可在大步长下存在，不表示 (10.1) 的显式校正也可无条件取大步长。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 第一种 $P=\begin{pmatrix}4&-2\\-2&2\end{pmatrix}$，首主元 $4>0$，行列式 $8-4=4>0$，故正定。第二种 $P=\begin{pmatrix}2&-2\\-2&2\end{pmatrix}$，行列式为零且二次型 $2(x-p)^2\ge0$，零方向为 $(1,1)$。这样只能给半范数，不能用来控制每个方向的距离。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 对 $H(s)=s^2/2$，$\operatorname{prox}_{\lambda H}(v)=v/(1+\lambda)$，这是由一阶导数解线性方程得到。先有 $x^+=(2-0)/(3/2)=4/3$，外推值 $2x^+-x=2/3$；然后 $p^+=(0+(1/2)(2/3))/(3/2)=2/9$。如果忘了外推值，会得到别的对偶步。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 无外推时会验出 $\sigma^{-1}(p-p^+)+Kx^+\in\partial G^*(p^+)$，而原预解步要求 $\sigma^{-1}(p-p^+)+Kx^++K(x^+-x)\in\partial G^*(p^+)$。两个量相差 $K(x^+-x)$，它为零时关系完全一致；若次梯度是单值，差为零也是必要的。一般多值时原关系仍可能碰巧成立，但必须验证加上这个差之后也在同一次梯度集中，不能直接套用原证明。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 此时 $P=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$。因此初始差的平方为 $2\cdot2^2-2\cdot2\cdot1+2\cdot1^2=6$。代入 (11.5) 得 $\mathcal L(\bar x_N,0)-\mathcal L(0,\bar p_N)\le3/N$；它只针对这个比较对。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 指示函数的共轭为 $G^*(p)=\langle b,p\rangle$，故其近端把输入减去 $\sigma b$，而 $\operatorname{prox}_{\tau F}$ 为恒等。两步为
+$$
+x^+=x-\tau K^*p,\qquad
+p^+=p+\sigma(K(2x^+-x)-b).
+$$
+令 $p=0$ 且 $Kx=b$，则 $x^+=x$、$2x^+-x=x$，第二步亦给 $p^+=0$，所以这是不动点。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**12.1 解。** $x_0=x_1=1$ 给出 $k=0$ 的基例。若 $x_{2k+1}=1/(2k+1)$，按更新式
+$$
+x_{2k+2}=\frac{2}{2k+3}-\frac{2k+1}{2k+3}\frac1{2k+1}=\frac1{2k+3}.
+$$
+下一步则为 $x_{2k+3}=2/(2k+4)-(2k+2)/((2k+4)(2k+3))=1/(2k+3)$。由此两项成对的形式成立。因为 $Tx=-x$，在 $n=2k$ 或 $2k+1$ 的残差同为 $2/(2k+1)$，故 $n\|x_n-Tx_n\|\to2$。这个算法在该例中的残差不是 $o(1/n)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**12.2 解。** 对 $z\in C$ 有 $\langle u-p,z-p\rangle\le0$。若 $w=p+s(u-p)$、$0\le s\le1$，则 $\langle w-p,z-p\rangle=s\langle u-p,z-p\rangle\le0$，是 $p=P_Cw$ 的投影判据。初始从 $u$ 出发，假定 $x_n$ 在这条线段上，便有 $Tx_n=p$，所以 $x_{n+1}=p+\alpha_n(u-p)$ 仍在线段上。由归纳，对每个 $n\ge0$ 此式成立，且 $\|x_{n+1}-p\|=\alpha_n\|u-p\|$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**12.3 解。** 没有任何 $x$ 能使 $x+a=x$，因此不存在固定点。$x_1=u$，而
+$$
+x_{n+1}-u=\frac{n}{n+2}(x_n-u+a).
+$$
+若 $x_n-u=(n-1)a/3$（$n\ge1$），则右边等于 $na/3$；归纳得到 $x_n=u+(n-1)a/3$ 对所有 $n\ge1$ 成立。故迭代范数向外增长，残差 $\|x_n-Tx_n\|=\|a\|$ 恒定。没有固定点时，原证明用于控制整条轨道的半径 $R=\|u-P_Cu\|$ 就不存在。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**12.4 解。** 更新成为 $x_{n+1}=\alpha-(1-\alpha)x_n$。这个仿射映射的斜率绝对值为 $1-\alpha<1$，故收敛到其唯一固定点 $x_*=\alpha/(2-\alpha)$。也可直接用 $x_{n+1}-x_* =-(1-\alpha)(x_n-x_*)$ 检验。因为 $\alpha>0$，$x_*>0$；原反射只有零是固定点，所以没有消失的锚定权重留下了偏差。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**12.5 解。** 对任何有限支撑的测试向量 $w$，$\langle z_n,w\rangle$ 是其固定有限坐标和（在 $n$ 足够大以后）乘 $n^{-1/2}$，趋于零。有限支撑向量在 $\ell^2$ 稠密，且 $\|z_n\|=1$，所以同样对任何 $w\in\ell^2$ 都趋于零，即弱收敛。两向量相减只剩 $n^{-1/2}(e_1-e_{n+1})$，残差是 $\sqrt{2/n}\to0$。但范数始终为一，不能强收敛到零。该序列并不按 (12.1) 由一个固定锚点递推，因此不违反定理；它说明了“弱极限是固定点”和“按范数接近该点”是两个结论。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**13.1 解。** 若 $y>0$，$A(y)=\{1\}$，故 $y=x-\lambda$，一致条件是 $x>\lambda$。若 $y<0$，$A(y)=\{-1\}$，故 $y=x+\lambda$，一致条件是 $x<-\lambda$。最后 $y=0$ 时 $A(y)=[-1,1]$，所以当且仅当 $|x|\le\lambda$ 可取这一支。于是
+$$
+y=\operatorname{sgn}(x)(|x|-\lambda)_+,\qquad
+v=\begin{cases}x/\lambda,& |x|\le\lambda,\\ \operatorname{sgn}(x),&|x|>\lambda.\end{cases}
+$$
+$\|x-y\|=\min(|x|,\lambda)$。只有 $y=0$ 的次梯度集合含零，故精确锚定迭代无论锚点为何都收敛到零。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**13.2 解。** 精确更新 $y=P_{[0,\infty)}(-1)=0$，所以报告点满足 $|\widetilde y-y|=\epsilon$。然而 $\widetilde y<0$，其正规锥 $A(\widetilde y)$ 为空，无法提供任何 $v\in A(\widetilde y)$。真实的配对证书可以报告点 $y=0$ 和数 $v=-1/\lambda$，并核对 $v\in(-\infty,0]$ 以及 $x-y=\lambda v$。在这个例子中范数误差小不是存在算子值的依据。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**13.3 解。** $\nabla f(x)=x+1$，故梯度步给 $2-\frac12\cdot3=1/2$。它已在可行域内，投影后 $y=1/2$。单独的近端梯度映射值 $(x-y)/\lambda=3$；补上梯度变化 $\nabla f(y)-\nabla f(x)=3/2-3=-3/2$ 后，证书 $v=3/2=\nabla f(y)$，确为 $\partial\Phi(1/2)$ 的元素。最优点是 $0$，由次梯度不等式得目标差不超过 $v(y-0)=3/4$；实际值为 $\frac12((3/2)^2-1)=5/8$，符合其上界。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**13.4 解。** 理想迭代全为零；近似序列的每一步都在 $v$ 的方向上。把更新式乘 $(n+1)(n+2)$，可以精确累加
+$$
+(n+1)(n+2)\widetilde x_{n+1}
+=C_0\sum_{j=0}^n jv=C_0\frac{n(n+1)}2v .
+$$
+故 $\widetilde x_{n+1}=C_0 n v/(2(n+2))\to(C_0/2)v$。只要 $C_0>0$，极限便不是 $P_{\operatorname{Fix}T}u=u=0$，虽然这里所有点都是固定点、残差恒为零。所以足以让误差趋零的逐轮保证，不自动保证最接近参考点这一选择性质。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**13.5 解。** 分子至多 $C_0\sum_{j=1}^n j/(j+1)^\beta$。与求和 $\sum_{j=1}^n j^{1-\beta}$ 比较（或用积分界），当 $0<\beta<2$ 时得到 $O(n^{2-\beta})$，$\beta=2$ 时是 $O(\log(n+1))$，$\beta>2$ 时是 $O(1)$。除以 $(n+1)(n+2)$，依次有 $b_n=O(n^{-\beta})$、$O(\log(n+1)/n^2)$、$O(n^{-2})$。当 $\beta\ge1$ 时这些都不慢于 $1/n$，代入真实残差界 $2b_n+\|x_n-Tx_n\|$ 保住 $O(1/n)$。小于一时这一证明只给较弱的逐点残差界，不能据此断言所有实例就一定慢。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** $\bar z=(2+18)/4=5$，故 $Dz=(5,5)$、$R_Dz=(8,4)$。两偏差为 $-3,1$，平方按权相加得 $9/4+3/4=3$。反射把这两偏差同时变号而不动平均。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** 和函数导数为 $x+2(x-3)$，故最优点等于 $2$，证书为 $s_1=2,s_2=-2$。固定点候选 $z_i=2-2s_i$ 即 $(-2,6)$。反射输入是 $(6,-2)$，两个近端参数都是 $2$；相应公式为 $u/3$ 和 $(u+12)/5$，恰到 $(2,2)$。更新量皆为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 从 $-2$ 出发，独立投影给 $0,1$，等权平均为 $1/2$，不在第二集合。若取 $x=1$，两个投影都固定它，故 $z=(1,1)$ 是乘积映射的固定点；事实上任意 $x\in[1,2]$ 都可这样取。单次独立投影和整个迭代不是同一件事。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 两圆盘只在原点相切，故和函数仅在那里有限。每个 $s_i\in \partial f_i(0)$ 可写成 $-p/2+n_i$，其中 $n_i$ 是该圆盘在原点的法向：次梯度不等式沿从零到任一盘内点的线段取单侧导数，等价于让 $s_i+p/2$ 与所有这些方向的内积非正；反向则由平方函数的切平面不等式得到。两个法锥都在第一坐标轴上，方向相反。因此 $s_1+s_2=-p+n_1+n_2$ 的第二分量为 $-1$，不可能等于零。按定理没有固定点，即使原问题确有最小点。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 将 Fejér 不等式从 $k=0$ 加到 $N-1$，得到 $\sum_{k=0}^{N-1}\|z_{k+1}-z_k\|_w^2\le\|z_0-z^\star\|_w^2$。因此至少一项不超过右端除以 $N$。该项等于 $\sum_i w_i\|q_i-\bar z_k\|^2$，对最大的一项使用 $w_i\ge\min_j w_j$ 并开方即得所需界。这是一次一致性残差的保证，不是最小点距离界。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** 普通投影先到 $(0,3)$，再到 $(-3/2,3/2)$，此后点已可行便不动。Dykstra 第一轮的点相同，乘子为 $(1,3/2)$。第二轮访问第一约束，加回 $(1,0)$ 后得 $(-1/2,3/2)$，该点已满足第一约束，故新乘子为零。再加回 $(3/2,3/2)$ 得到 $p$，投影到第二半空间为 $(-1,1)$，新乘子为 $2$。此点满足第一约束，又是到第二半空间本身的最近点，因此也是到交集的最近点，区别于普通投影的极限。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** 缩放后对应坐标的乘子变为 $\widetilde\lambda_i=\lambda_i/c$，其他乘子不变。初值满足该关系。坐标修正项的分子乘 $c$、分母乘 $c^2$，故新坐标的整个取最大值表达式是旧表达式除以 $c$。因此 $\widetilde\lambda_i\,\widetilde a_i=\lambda_i a_i$，每步的 $x$ 都相同。可见算法记录的物理修正是向量 $\lambda_i a_i$，而非某一规范所用的乘子数字。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** 第一约束已满足，第一次访问不动；第二次访问得到 $\lambda_2=3,x=0$。第二轮第一约束仍不动，第二约束加回修正 $-3$ 再投影，仍得 $\lambda_2=3,x=0$。对任意非负乘子，$d(\lambda)=\tfrac92-\tfrac12(\lambda_1-\lambda_2+3)^2$，故所有最优乘子为 $(t,3+t)$，$t\ge0$。它们给相同的 $x(\lambda)=0$，但乘子不唯一。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 第一轮 $\lambda=(1,3/2)$，且 $v(\lambda)=(5/2,3/2)$。代入得 $d=1+(3/2)\cdot4-\tfrac12((5/2)^2+(3/2)^2)=11/4$。所选可行点 $u=x=(-3/2,3/2)$ 给 $f(u)=17/4$，所以 $\|x-x^\star\|\le\sqrt3$。实际距离为 $1/\sqrt2$，保证允许留有余量。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 因 $a_i\ne0$，该坐标未改动 $x$ 当且仅当未改乘子。一轮全部不动，意味着同一个 $x$ 满足每个投影的可行性和互补性，并有 $p-x=\sum_i\lambda_i a_i$。因此 $(p-x)\cdot(u-x)\le0$ 对任一 $u\in C$ 成立，刻画了最近点。只看一次访问则不够，例如第 15.3 题开头，第一约束访问时不动，但 $x=-3$ 尚违反第二约束。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 方程 $x=u+\gamma(cu-b)$ 给
+$$
+J_Ax=\frac{x+\gamma b}{1+\gamma c},\qquad
+R_Ax=\frac{1-\gamma c}{1+\gamma c}x+\frac{2\gamma b}{1+\gamma c}.
+$$
+准确的 Lipschitz 常数是斜率的绝对值。若 $\gamma=1/c$，这一斜率为零，常数项变为 $b/c$，任何输入都送到 $A$ 的唯一零点。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 写 $A=3I+4\mathcal J$，其中 $\mathcal J(s,t)=(-t,s)$。对任意 $d\ne0$，
+$$
+\langle Ad,d\rangle=3\|d\|^2,\qquad
+\|Ad\|^2=9\|d\|^2+16\|d\|^2=25\|d\|^2.
+$$
+在任意不同的预解点之差 $d$ 上，这两式同时取等，故 $\|R_Ax-R_Ay\|^2/\|x-y\|^2=(1-6\gamma+25\gamma^2)/(1+6\gamma+25\gamma^2)$。它恰为 (16.2) 的平方。最优 $\gamma=1/5$，因子 $\sqrt{(5-3)/(5+3)}=1/2$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 反射在斜率为 $\lambda$ 的坐标上乘 $(1-\gamma\lambda)/(1+\gamma\lambda)$，所以
+$$
+R_A\big|_{\gamma=1/9}=\operatorname{diag}(4/5,0),\qquad
+R_A\big|_{\gamma=1/3}=\operatorname{diag}(1/2,-1/2).
+$$
+其算子范数分别为 $4/5,1/2$。$1/9$ 是一般类 (16.2) 的最优保证所选步长，但其通用保证 $\sqrt{4/5}$ 并不等于本对角模型在 $1/9$ 时的实际 $4/5$。已知本模型有对称谱信息后，(16.3) 直接给最优步长 $1/\sqrt{1\cdot9}=1/3$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** $A'(u)=1+3u^2\ge1$，由中值定理 $A$ 是一强单调，却没有统一的 Lipschitz 常数。$u\mapsto u+\gamma Au$ 严格递增且两端趋于相应的无穷大，所以预解全域存在。在 $u=t>0$ 处，相应的输入是 $x=t[1+\gamma(1+t^2)]$；零点对应输入零。反射在这两个输入上的差与原输入差的范数比为
+$$
+\frac{|1-\gamma(1+t^2)|}{1+\gamma(1+t^2)}\ \longrightarrow\ 1\qquad(t\to\infty).
+$$
+因此任取 $q<1$ 都不能同时压住所有两点比值。全域严格收缩不能只由强单调性推出。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** $A'(u)=f''(u)=5/2+(3/2)\cos u$，下界一在 $u=\pi$ 取到，上界四在 $u=0$ 取到。(16.3) 选 $\gamma=1/2$，上界 $q=1/3$。对两个预解点 $u,w$，相应输入差为 $(u-w)+\gamma(Au-Aw)$，反射差为 $(u-w)-\gamma(Au-Aw)$。固定 $u$ 后令 $w\to u$，两差的比值趋于
+$$
+\frac{1-\gamma A'(u)}{1+\gamma A'(u)}.
+$$
+分母不小于 $1+\gamma$。用 $u=0,\pi$ 两处得到两个符号相反且绝对值均为 $1/3$ 的极限。因此任何全域 Lipschitz 上界都至少是 $1/3$，而 (16.3) 提供这个值；同样的差商说明，对任意其他 $\gamma$，这个具体函数的最佳上界也是两端点绝对值的最大者。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** $J_Ax=(x+1)/3$、$R_Ax=(2-x)/3$；$J_By=(y+2)/2$、$R_By=2$。因此 $Sx=2$ 与输入无关，固定输入 $x_\star=2$，有 $u_\star=J_A2=1$。原方程 $A(u)+B(u)=3u-3=0$ 也确有这个解。$\theta=1$ 的实际因子是零，任意初值一步到达；$\theta=1/2$ 的更新 $x\mapsto(x+2)/2$ 有准确因子 $1/2$。该例只用 $q_A$ 估计通常偏大，因为第二次反射本身就是常值映射。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 此处 $J_A=3I/4$，故 $R_A=I/2$、$q=1/2$。$B=0$ 时得 $T_\theta=(1-\theta/2)I$，在 $0<\theta\le1$ 时的绝对因子是 $1-\theta/2=|1-\theta|+\theta/2$。$B=N_{\{0\}}$ 时得 $T_\theta=(1-3\theta/2)I$，在 $\theta\ge1$ 时的绝对因子是 $3\theta/2-1=|1-\theta|+\theta/2$。临界值为 $2/(1+1/2)=4/3$；后者在此时为 $-I$，非零初值来回交替，超过该值后斜率小于 $-1$，绝对值每步放大。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** $J_A=2I/3$、$R_A=I/3$、$J_B=I$，故 $S=I/3$、可取 $q=1/3$，$x_\star=u_\star=0$。两次预解给 $u=2x/3$、$v=x/3$，所以 $\|u-v\|=|x|/3$。第一上界为 $2(|x|/3)/(1-1/3)=|x|$；第二上界再乘 $(1+1/2)^{-1}=2/3$，得 $2|x|/3$。两个上界分别等于实际输入误差和实际输出误差，对每个 $x$ 都取等。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 写 $c=c_\theta$。若 $\eta\ne c$，将和式相乘并错位相减，得
+$$
+\sum_{j=0}^{n-1} c^{n-1-j}\|e_j\|\le
+E\frac{c^n-\eta^n}{c-\eta}.
+$$
+若 $\eta=c$，每一项的上界都为 $E c^{n-1}$，故和不超过 $E n c^{n-1}$。不相等时，上界为 $O(\max(c,\eta)^n)$，由衰减较慢的因子决定；相等时仍有几何衰减，但出现 $n$ 的额外因子。这些是上界，具体误差若相互抵消可以更小。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 梯度的最小、最大斜率为一和四，选 $\gamma=1/2$、$q=1/3$。在 $u_\star=(2,0)^{\mathsf T}$，$A u_\star=(0,4)^{\mathsf T}$，其负向量 $(0,-4)^{\mathsf T}$ 属于半平面下边界的外法锥，所以这是原零点。固定输入为 $x_\star=u_\star+\gamma A u_\star=(2,2)^{\mathsf T}$；第一次反射到 $(2,-2)^{\mathsf T}$，第二次投影后反射回 $(2,2)^{\mathsf T}$，验证了固定性。对 $x_0=0$，解 $(I+\gamma A)u=0$ 得 $u=(2/3,-2/3)^{\mathsf T}$（这里表示 $u+\gamma Au=0$）。第一次反射到 $(4/3,-4/3)^{\mathsf T}$，它在 $C$ 外，关于边界反射后得 $x_1=(4/3,4/3)^{\mathsf T}$。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**习题 18.1 解。** 图上 $v=ay$，上确界被积项为 $\langle y,u+a x\rangle-a\|y\|^2$，其最大在 $y=(u+a x)/(2a)$，值为 $\|u+a x\|^2/(4a)$。减去配对 $\langle x,u\rangle$ 后得到 $\|u-a x\|^2/(4a)$，与 $S=aI$、$S^\dagger=I/a$ 的式（18.5）一致。于是 $A^\varepsilon(x)$ 为以 $a x$ 为中心、半径 $2\sqrt{a\varepsilon}$ 的闭球。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**习题 18.2 解。** 令 $h=y-x$、$e=u-Ax$，则 $\langle x-y,u-Ay\rangle=-\langle h,e\rangle+\langle h,Ah\rangle=-\langle h,e\rangle$，因为该旋转反对称。如果 $e\ne0$，取 $h=te$、$t>0$，检验值为 $-t\|e\|^2$，趋于负无穷，必超出任何有限误差。若 $e=0$，检验值处处为零，所以扩大算子仍恰是 $A$。由于每个方向的 $\langle h,Ah\rangle$ 都为零，强单调常数不能取正，这与扩大图的精确性并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**习题 18.3 解。** $Ax=(0,1)$，$S=\operatorname{diag}(2,0)$。第一种残差为 $(2,0)$，在 $S$ 的像内，按式（18.5）最小额度为 $\frac14\cdot\frac{2^2}{2}=1/2$。第二种残差为 $(0,1)$，在核方向非零且不在像内，故没有有限额度。具体取 $y_n=x+(0,n)$、$v_n=Ay_n$，则 $\langle x-y_n,u-v_n\rangle=-n$；任给有限额度，某个 $n$ 即为违反见证。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**习题 18.4 解。** 对 $f$ 的 Fenchel 共轭，$\sup_y(uy-y^2/2)=u^2/2$。次梯度算子是 $I$，练习 18.1 给 $F_{\partial f}(x,u)=(u+x)^2/4$。所以前者的凸代表减去后者恰为 $(x-u)^2/4$，例如 $(1,0)$ 时前者为 $1/2$、后者为 $1/4$。减去同一个 $\langle x,u\rangle=xu$ 不改差；Fenchel 差可提供合法额度，但在本例任何图外点都严格大于最小额度。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**习题 18.5 解。** 上确界只有 $(y,v)=(0,0)$ 一项，故函数恒零。对 $(x,u)=(1,1)$，配对为一，所求函数零小于一，破坏式（18.2）的下界；与唯一图点的检验值却是 $(1-0)(1-0)=1\ge0$，所以它过零额度检验而不在原单点图。恰是由于原图可添上 $(1,1)$ 仍单调，这种故障并不与定理矛盾。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**习题 19.1 解。** 由 $\|u-x\|^2/4$ 可知两份近似点的最小额度都为一。等权平均是 $(1,1)$，各项相对均值的配对是 $(-1)(1)$ 和 $(1)(-1)$，均为负一，故 $\bar\varepsilon=1-1=0$；直接看 $1=A(1)$，确属真图。真图点 $(0,0),(2,2)$ 的平均仍是 $(1,1)$，但两个偏差配对均为一，输运公式给额度一。可见公式永远给一个有效额度，但不一定给最小值。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**习题 19.2 解。** 对 $A=I$，最小额度为 $(u-y)^2/4$，此处等于 $s^2=\varepsilon$，故满足扩大条件。闭合残差 $y+\lambda u-x=s-s=0$。精确点 $(I+A)^{-1}(0)=0$，距离恰为 $|s|=\sqrt{\lambda\varepsilon}$，因此即使完全闭合，尺度 $\sqrt{\lambda\varepsilon}$ 也不能普遍改小。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**习题 19.3 解。** 取 $u=y$ 即真图，最有利的额度为零，且如果该额度不能通过则更大的额度也不能。残差 $u+y-x=\theta x$，计划位移 $y-x=(\theta-1)x/2$。相对误差条件为 $16\theta^2\le(\theta-1)^2$，即 $15\theta^2+2\theta-1\le0$。两根是 $-1/3$、$1/5$，所以容许闭区间 $[-1/3,1/5]$。更新比 $x^+/x=1-y/x=(1-\theta)/2$ 落在 $[2/5,2/3]$，不是把 $y/x$ 当成迭代比。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**习题 19.4 解。** 精确预解为 $x_{k+1}=x_k/(1+\lambda_k)$。利用 $\log(1+t)\le t$（$t\ge0$）与 $\sum_{k\ge0}\lambda_k=1$，有限乘积 $\prod_{k<N}(1+\lambda_k)^{-1}\ge e^{-1}$。因此所有 $N$ 都有 $|x_N|\ge e^{-1}|x_0|>0$。精确步以零残差、零扩大额度满足相对误差式，但 $\lambda_k\downarrow0$ 没有正下界，无法从 $\lambda_k u_k\to0$ 推出 $u_k\to0$。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**习题 19.5 解。** 将式（19.4）在 $k=0,\ldots,N-1$ 求和，$\sum_{k<N}\|y_k-x_k\|^2\le D^2/(1-\sigma^2)$。取一个使该位移最小的指标 $k$，就有 $\|y_k-x_k\|\le D/\sqrt{(1-\sigma^2)N}$。在这一指标，由式（19.3）的残差界和三角不等式，
+$$
+\|u_k\|\le\frac{(1+\sigma)D}{\lambda_{\min}\sqrt{(1-\sigma^2)N}},\qquad
+\varepsilon_k\le\frac{\sigma^2D^2}{2\lambda_{\min}(1-\sigma^2)N}.
+$$
+两个界都来自同一个最小位移指标：没有分开挑两步，因此是可同时读出的证书。
+
+</div>

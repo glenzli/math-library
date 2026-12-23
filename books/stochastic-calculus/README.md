@@ -17,6 +17,18 @@
 9. [给定同一团噪声，随机微分方程有几个解](09_lipschitz_stochastic_differential_equations.md)
 10. [局部解、爆炸与 Lyapunov 界](10_local_sde_and_lyapunov_nonexplosion.md)
 11. [有界 Girsanov 换测度](11_bounded_girsanov_change_of_measure.md)
+12. [从极短时间的平均读出扩散生成元](12_diffusion_semigroup_and_generator.md)
+13. [路径中途扣掉的权重如何进入微分方程](13_feynman_kac_and_exit_value.md)
+14. [布朗路径在一个点不逗留，局部时又在数什么](14_brownian_local_time_and_tanaka.md)
+15. [布朗路径遇到边界，最小的推动是多少](15_skorokhod_reflection_and_neumann_boundary.md)
+16. [警报是一跳一跳来的，怎样扣掉它的平均节拍](16_compensated_poisson_stochastic_integrals.md)
+17. [路径一跳跨过一段，伊藤公式还能只算导数吗](17_finite_jump_ito_formula_and_generators.md)
+18. [把小跳累积到无穷多次，路径为何仍然存在](18_infinite_activity_levy_ito_construction.md)
+19. [幂律小跳叠起来，时间和大小如何一起缩放](19_symmetric_stable_scaling_and_jump_variation.md)
+20. [跳跃多到无法逐个列出，怎样给伊藤公式结账](20_levy_ito_formula_and_compensated_generator.md)
+21. [幂律跳跃怎样变成分数阶的热方程](21_stable_generator_and_fractional_heat.md)
+22. [按累计波动而不是秒数，给连续鞅换一只钟](22_continuous_martingale_quadratic_variation_clock.md)
+23. [局部时走一格，现实中要等多久](23_inverse_brownian_local_time_and_stable_subordinator.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -24,4 +36,14 @@
 
 各章从所需先修与可检验的例子出发。
 
-第八章把确定时域上的 Itô 积分推广到停时局部化，并区分局部鞅与真鞅。第九章用 Picard 迭代构造全局 Lipschitz 的随机微分方程，通过 OU 模型连到离散时间序列。第十章把有界区间内的解拼成最大局部解，再用 Lyapunov 界排除爆炸。第十一章在固定时域内用指数鞅换测度，并验证改写后的噪声仍是布朗运动。后续可研究无界倾斜的真鞅条件，以及随机微分方程与扩散半群的生成元。
+第八章把确定时域上的 Itô 积分推广到停时局部化，并区分局部鞅与真鞅。第九章用 Picard 迭代构造全局 Lipschitz 的随机微分方程，通过 OU 模型连到离散时间序列。第十章把有界区间内的解拼成最大局部解，再用 Lyapunov 界排除爆炸。第十一章在固定时域内用指数鞅换测度，并验证改写后的噪声仍是布朗运动。第十二章在有界一致连续函数上构造转移半群，再由伊藤公式读出扩散生成元。第十三章用路径折扣与首次出界验证终值、边值问题。后续可研究无界倾斜的真鞅条件和扩散生成元的完整定义域。
+
+第十四章对布朗折角使用平滑伊藤公式，给出局部时、Tanaka 公式与占据密度；第十五章构造半轴反射、辨别原驱动和反射推力，并从路径解释 Neumann 边界。
+
+第十六章建立有限活动的补偿 Poisson 随机积分、等距与两种括号；第十七章由停时之间的连续 Itô 公式推出有限跳跃公式，比较原跳与补偿漂移并给出非局部生成元。
+
+第十八章以平方预算控制补偿小跳截断，构造给定 Lévy 数据的路径并求特征指数。第十九章算出对称稳定过程的时间尺度、终点矩门槛和有限变差分界。
+
+第二十章从有限跳跃截断严证无限活动 Lévy 的 Itô 公式、强生成元及补偿阈值换算。第二十一章从对称跳型读出分数 Laplace 符号、稳定密度和分数热方程的指定类唯一性。
+
+第二十二章以二次变差的右反时间和有界指数鞅证明连续鞅的布朗表示，区分随机时钟与独立时钟。第二十三章将布朗逆局部时化成首达时，证明独立增量并从 Poisson 跳和读出稳定指数及矩阈值。

@@ -69,6 +69,56 @@
       "title": "第十一章　两份分布的平均，有两种不同的意思"
     },
     {
+      "id": "multiclass-scores-and-information",
+      "file": "12_multiclass_scores_and_information.md",
+      "title": "第十二章　一次预报不只选一个结果：怎样拆开多分类分数"
+    },
+    {
+      "id": "pit-and-ensemble-rank-calibration",
+      "file": "13_pit_and_ensemble_rank_calibration.md",
+      "title": "第十三章　预报分位值看起来均匀，是否就说明预报正确"
+    },
+    {
+      "id": "energy-score-and-fair-ensembles",
+      "file": "14_energy_score_and_fair_ensembles.md",
+      "title": "第十四章　多个地点的联合预报，怎样用一个分数比较"
+    },
+    {
+      "id": "variogram-scores-and-joint-dependence",
+      "file": "15_variogram_scores_and_joint_dependence.md",
+      "title": "第十五章　边际预报都对，两个地点一起变化还对不对"
+    },
+    {
+      "id": "sequential-binary-calibration-tests",
+      "file": "16_sequential_binary_calibration_tests.md",
+      "title": "第十六章　每天都看预报误差，也能控制误报吗"
+    },
+    {
+      "id": "mixture-evidence-and-confidence-sequences",
+      "file": "17_mixture_evidence_and_confidence_sequences.md",
+      "title": "第十七章　不知道预报偏高还是偏低，怎样合并证据"
+    },
+    {
+      "id": "multiclass-dirichlet-prequential-evidence",
+      "file": "18_multiclass_dirichlet_prequential_evidence.md",
+      "title": "第十八章　预报不只一个类别，怎样在每天核对时仍守住误报率"
+    },
+    {
+      "id": "exponential-tilts-and-honest-evidence-mixtures",
+      "file": "19_exponential_tilts_and_honest_evidence_mixtures.md",
+      "title": "第十九章　不抹掉每天的预报，怎样检验某个类别是不是总报低了"
+    },
+    {
+      "id": "gaussian-kernel-scores-and-forecast-discrepancy",
+      "file": "20_gaussian_kernel_scores_and_forecast_discrepancy.md",
+      "title": "第二十章　用一组频率给联合预报评分"
+    },
+    {
+      "id": "kernel-conditional-calibration-and-simulation",
+      "file": "21_kernel_conditional_calibration_and_simulation.md",
+      "title": "第二十一章　整体分布看着没错，分情景就错了怎么办"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

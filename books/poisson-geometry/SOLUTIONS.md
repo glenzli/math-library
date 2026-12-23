@@ -652,3 +652,324 @@ $$
 若 $X_{s^*\ell_c}=(a,\alpha)$，收缩方程的右边对 $(b,\beta)$ 是 $-\langle\beta,c\rangle$。先让 $b=0$，得 $a=-c$；再让 $\beta=0$，得 $\alpha(b)=-\mu([c,b])$。所以 $X_{s^*\ell_c}(s^*\ell_d)=\alpha(d)=-\ell_{[c,d]}(\mu)$，准确给出源的反 Lie–Poisson 符号。
 
 </div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 由第二章符号，$\pi=A^{-1}\partial_x\wedge\partial_y$，故 $[dx,dy]_\pi=d(A^{-1})=-A'/A^2\,dt$，由反对称性 $[dy,dx]_\pi=A'/A^2\,dt$。另 $s(\partial_x)=-A\,dy$、$s(\partial_y)=A\,dx$。由于 $A$ 只与横向 $t$ 有关，所有锚作用到 $A$ 都为零，所以 Leibniz 法则给
+$$
+[-A\,dy,A\,dx]_\pi=-A^2[dy,dx]_\pi=-A'\,dt.
+$$
+底上的两个坐标向量场交换，故这个结果正是式 (12.3) 的曲率项。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 由 $\rho(dt)=0$ 且 $\mathcal L_Xdt=0$，式 (6.1) 给 $[s(X),b\,dt]_\pi=X(b)\,dt$。两个核截面锚都为零，双向量在两者上也为零，故 $[a\,dt,b\,dt]_\pi=0$。若 $b=b(t)$，所有叶切向导数都为零，所以它与任意截面的括号为零；若 $b$ 在某张连通叶上不恒定，则有一点某个叶切向导数非零，延拓出相应 $X$ 便得到非零括号。逐点核 Lie 代数交换与核截面都是中心元素不是同一件事。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 原劈分曲率在 $L_{t_0}$ 上的积分为 $-A'(t_0)$，非零。任何新劈分的曲率只差一个 $d_L\nu$，其整张闭球面的积分为零，故新曲率不可能处处为零。局部若 $\omega_t=A(t)dx\wedge dy$，可取 $\nu_t=A'(t)x\,dy$，则 $d_L\nu_t=A'(t)dx\wedge dy$，恰好抵消 $-A'(t)dx\wedge dy$。局部坐标上的修正没有凭空给出全局一形式。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 旧余法基 $dt$ 与 $d\tau$ 的关系是 $dt=(h'(t))^{-1}d\tau$。因此同一个曲率余法量从 $-\partial_t\omega_t\,dt$ 变成
+$$
+-\frac{\partial_t\omega_t}{h'(t)}\,d\tau
+=-\partial_\tau(\omega_{h^{-1}(\tau)})\,d\tau .
+$$
+给球面上积分，其标量在新基下等于 $-A'(t)/h'(t)$，作为一形式则仍为 $-A'(t)dt$。$h'$ 若为负，标量随基变号，但这一形式本身不变。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 原曲率为 $-\cos(2\pi x)dx\wedge dy$。在整个环面上，余弦在一个周期上的积分为零，所以周期为零。取全局周期一形式
+$$
+\nu=\frac{\sin(2\pi x)}{2\pi}\,dy .
+$$
+它的 $d_L\nu=\cos(2\pi x)dx\wedge dy$，故曲率在新劈分下为零。原来的 $\omega_t$ 确实在每个 $\cos(2\pi x)\ne0$ 的点随 $t$ 改变，只是这个导数作为二形式在叶上是正合的，故没有此项周期障碍。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 对 $A=2+t^4$，导数是 $4t^3$。取 $t_j=1/(j+2)$，其导数非零却趋到零，定理 13.3 排除光滑积分。对 $A=t$，开区间 $(1,2)$ 上导数恒为 $1$，无法取到这样的序列；故此定理不排除它，也没有直接证明它可积。该定理给的是由趋零非零周期导致的障碍，而不是其全体例子上的充分判据。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** $h$ 在区间上的实提升可取 $k\theta$，所以 $\int_{S^1}h^*\vartheta_H=k$。按 $q_S=q_Nh$，北半球边界的定向给总曲率积分 $\int(q_N^*\Theta-q_S^*\Theta)=-k$。若写 $q_N=q_Sh^{-1}$，则 $q_N^*\Theta-q_S^*\Theta=(h^{-1})^*\vartheta_H$，其积分仍是 $-k$。不能只把跃迁函数改为逆函数而仍沿用原来“北减南”的等号右侧符号。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 零属于任何指数核，因此单凭零周期不能区分 $\mathbb R$ 与圆群。事实上取箭头 $(y,x,h,t)$，源为 $(x,t)$、靶为 $(y,t)$，复合 $(z,y,k,t)(y,x,h,t)=(z,x,k+h,t)$，得到球面配对群胚与 $H$ 的逐叶乘积。单位取 $h=0,y=x$，逆交换 $x,y$ 并取 $-h$，所有结构光滑。源纤维的右不变场在靶坐标和 $H$ 坐标中由 $(X(y,t),a(y,t))$ 给出，$H$ 中的场按群平移。因 $H$ 交换，括号是 $([X,Y],Xb-Ya)$，锚是 $X$。这与 $A'=0$ 的式 (12.3) 相同，故无论 $H=\mathbb R$ 或某个圆群，都是该余切 Lie 代数丛的积分。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 令 $Z=\{t\in J:A'(t)=0\}$，它因连续性而相对闭。假设使 $Z$ 非空且不等于 $J$；由 $J$ 连通，$Z$ 不能也是开集。取 $t_*\in Z$ 的相对边界点，从补集选 $t_j\to t_*$。于是 $A'(t_j)\ne0$，又由连续性趋到 $A'(t_*)=0$。这就是定理 13.3 的序列，不要求 $t_*$ 是零点集的孤立点。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 赤道跃迁函数的实提升头尾差等于 $\int h^*\vartheta_H$。由式 (13.2)，此数为 $-2\ell$，除以圆群周长 $\ell$ 得绕数 $-2$。若稳定群为 $\mathbb R$，指数核为 $\{0\}$，闭回路的实提升头尾同点，所以积分只能是零；命题 13.2 排除这个非零周期。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 两个切分量在相加时抵消。Cartan 公式给 $\mathcal L_X\beta-\iota_Xd\beta=d(\beta(X))$，另一项同理为 $d(\alpha(Y))$，故对称部分的和是 $(0,d\langle a,b\rangle)$。在实线的例子里，$\mathcal L_{\partial_x}(x\,dx)=dx$，而 $d(x\,dx)=dx\wedge dx=0$，所以 $[a,b]_{\rm D}=(0,dx)$、$[b,a]_{\rm D}=(0,0)$，的确不反对称。但这两截面没有共处于同一各向同性子丛：它们的配对是 $x$。若两截面属于各向同性子丛，其配对恒为零，微分也就为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** $F$ 秩二，$F^\circ$ 由 $dz-x\,dy$ 张成，所以直和纤维秩三；其中的纯余切分量均消去所有切分量，图内配对为零，故极大各向同性。取 $X=\partial_x$、$Y=\partial_y+x\partial_z$，两者都在 $F$ 内，所以 $(X,0),(Y,0)$ 都是合法截面。但
+$$
+[(X,0),(Y,0)]_{\rm D}=(\partial_z,0),
+\qquad
+(dz-x\,dy)(\partial_z)=1.
+$$
+括号的切分量已经离开 $F$，因此不封闭。叶向二形式取零并不能替代分布的可积性；此处连供它“逐叶闭”的叶都还没有。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 对 $\alpha=u\,dx+v\,dy+w\,dz$，令 $X=A\partial_x+C\partial_y$。方程 $\iota_X(e^z dx\wedge dy)=-\alpha|_F$ 化为 $e^z(A\,dy-C\,dx)=-u\,dx-v\,dy$，故
+$$
+\rho\alpha=e^{-z}(u\partial_y-v\partial_x),\qquad
+\{x,y\}=e^{-z},\qquad \{x,z\}=\{y,z\}=0.
+$$
+纯余切部分是 $F^\circ=\operatorname{span}(dz)$。因为每张叶为 $z$ 固定的平面，叶向二形式自动闭，(14.5) 给的是 Dirac 结构且能从余切输入写成图。环境外微分等于 $e^z dz\wedge dx\wedge dy$，在存在横向参数 $z$ 的三维空间不为零；它限制到所有叶均为零，命题 14.2 本来就没有要求环境二形式闭。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 两个图截面分别是 $(\partial_x,0)$ 和 $(\partial_y,-x\,dz)$。由 (14.2) 得切分量为零、一形式分量是 $\mathcal L_{\partial_x}(-x\,dz)-\iota_{\partial_y}d0=-dz$。图内切分量为零时一形式也必须为零，所以 $(0,-dz)$ 不在该图中。另一方面 $d\omega=dx\wedge dy\wedge dz$，故 $\iota_{\partial_y}\iota_{\partial_x}d\omega=dz$；(14.4) 中减去这一项，与直接计算的符号一致。坏的是封闭条件，图的各向同性仍成立。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 三个图截面是 $(z\partial_y,dx),(-z\partial_x,dy),(0,dz)$。两个有速度的截面之间，向量场括号为零，因为两者都不对系数 $z$ 求出非零导数；一形式分量是 $\mathcal L_{z\partial_y}dy=d(z)=dz$，故结果是第三个截面。各坐标 Jacobiator 为零（所有内括号非零时是 $\pm z$，而 $z$ 与每个坐标的括号均为零），按第一章的坐标检验，双导子的 Jacobiator 在每个输入上都是导子，因此坐标检查足以说明它是 Poisson 双向量。$z\ne0$ 时切投影秩二，纯余切部分是 $\operatorname{span}(dz)$；$z=0$ 时切投影为零，纯余切部分是整个余切空间。图在两种情况下均是三维，因为余切投影始终可逆。在 $z=0$，余切括号 $[dx,dy]_\pi$ 仍等于 $d\{x,y\}=dz$，保存了括号在横向的一阶变化。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** $\rho(dq)=\partial_p$、$\rho(dp)=-\partial_q$；与 $B=b\,dq\wedge dp$ 收缩后分别是 $-b\,dq$ 和 $-b\,dp$，故 $G_B=(1+b)I$。变换子空间为 $\{(\rho\alpha,(1+b)\alpha)\}$，也可写作 $\{(X,-(1+b)\iota_X(dq\wedge dp))\}$。当 $b\ne-1$，用第二分量重新参数化，得到 $\{q,p\}_B=1/(1+b)$；形式是闭的，确为 Poisson 括号。$b=-1$ 时第二分量恒为零，但第一分量仍可任取，是纯切空间。零 Poisson 括号则每个余切输入都给零速度，图是纯余切空间，两者完全不同。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 原锚送 $dx,dy,dz$ 分别到 $z\partial_y,-z\partial_x,0$。因此 $B^\flat\rho$ 在前两个方向乘 $-z h(z)$，在 $dz$ 方向为零；$G_B$ 在前两个方向乘 $1+z h(z)$，在 $dz$ 方向为恒等。可逆区域为 $\{1+z h(z)\ne0\}$，其上
+$$
+\pi_B=\frac{z}{1+z h(z)}\,\partial_x\wedge\partial_y .
+$$
+当 $h(z)=z$，分母 $1+z^2>0$，所以新括号全局存在；$dB=dz\wedge dx\wedge dy$ 不为零，但切投影的维数至多二，故 (15.3) 成立。当 $h(z)=1$，恰在 $z=-1$ 失去余切图表示；那一片上两维叶向形式相互抵消，纯切核出现。$B$ 此时是闭的，变换子空间全局仍是 Dirac 结构。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 对 $\alpha=u\,dx+v\,dy+w\,dz$，原锚给 $\rho\alpha=u\partial_y-v\partial_x$，所以 $B^\flat\rho\alpha=-v\,dz$，这不是零算子。但 $dz$ 在原锚的核内，故 $(B^\flat\rho)^2=0$，于是
+$$
+G_B^{-1}=I+B^\flat\rho,\qquad
+G_B^{-1}\alpha=u\,dx+v\,dy+(w-v)\,dz.
+$$
+再次作用 $\rho$，$dz$ 的改变被完全消去，得到 $\rho_B=\rho$。从叶向看也是如此：$B=dx\wedge dz$ 限制到每个 $z$ 常值平面为零，虽改变了图的参数写法，却没有加到任何叶的辛形式上。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 变化后的二形式为 $dq_1\wedge dp_1+(1+q_1)dq_2\wedge dp_2$，在指定开集确实非退化，$G_B$ 可逆。双向量图给坐标括号 $\{q_1,p_1\}_B=1$、$\{q_2,p_2\}_B=(1+q_1)^{-1}$，混合括号为零。取三元组 $(p_1,q_2,p_2)$，只有第一项可能非零，Jacobiator 为
+$$
+\{p_1,\{q_2,p_2\}_B\}_B
+=-\partial_{q_1}(1+q_1)^{-1}
+=(1+q_1)^{-2}.
+$$
+故失败的是 Jacobi，即 (15.3) 的 $dB|_F=0$；这里 $F$ 是全切空间，而 $dB=dq_1\wedge dq_2\wedge dp_2\ne0$。可逆只决定它是不是一个双向量的图，不保证这个双向量是 Poisson 的。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 可取 $\eta=(\varepsilon/2\pi)\sin(2\pi x)\,dy$；系数周期为一，所以在环面上整体有定义，且 $d\eta=B$。路径上的系数 $1+\tau\varepsilon\cos(2\pi x)>0$，故一直非退化。定义
+$$
+\psi(x,y)=\left(x+\frac{\varepsilon}{2\pi}\sin(2\pi x),\ y\right)\pmod{\mathbb Z^2}.
+$$
+第一个分量在 $x$ 增加一时也增加一，且导数严格正，所以作为圆周映射是微分同胚。直接求导有 $\psi^*\omega=(1+\varepsilon\cos(2\pi x))\,dx\wedge dy=\omega+B$。这张图从带变换后形式的环面映往原来的环面，与命题里要求 $\varphi_1^*(\omega+B)=\omega$ 的方向相反；其逆正好完成命题的拉回任务（不必认定它等于某个给定的含时流）。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 在 $b$ 基底内，第一对坐标的双向量系数是 $a(\theta)$，所以 $\omega=(dx/x)\wedge d\theta/a(\theta)$，其余留为 $d\theta/a(\theta)$。取局部实函数 $\Theta(\theta)=\int_{\theta_0}^\theta a(s)^{-1}\,ds$；它导数非零，是局部坐标，且 $\omega=(dx/x)\wedge d\Theta$。若 $\theta$ 是模 $1$ 坐标且 $a$ 是周期非零函数，$1/a$ 连续而同号，故其周期积分 $\int_0^1 ds/a(s)$ 非零。于是 $\Theta(\theta+1)$ 与 $\Theta(\theta)$ 相差这个非零值，不能下降为一个全局实函数，尽管其微分已经是全局的一形式。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 普通秩在 $x\ne0$ 时为四，在 $x=0$ 时为二。普通顶外幂为 $2x^2\partial_x\wedge\partial_\theta\wedge\partial_q\wedge\partial_p$，沿法向是二阶零。提升到 $b$ 基底后，第一块变成 $x(x\partial_x)\wedge\partial_\theta$，在 $b$ 纤维的零层上仍为零，故 $b$ 秩仍为二。一个光滑坐标变换会将定义函数乘非零因子，并将外幂的坐标体积框架乘非零 Jacobian，均不改横向消失阶数。由于（16.4）的顶外幂是一阶零，本题结构不能用那种局部坐标表达。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 水平方向有 $d_Z\alpha=x\,dq\wedge dp=x\partial_x\beta$ 和 $d_Z\beta=0$，所以闭。顶外幂系数相对于 $2(dx/x)\wedge d\theta\wedge dq\wedge dp$ 是 $1+x$，在给定范围内不为零。积分原始形式是 $\gamma=xq\,dp$。令 $\Phi(x,\theta,q,p)=(x,\theta,(1+x)q,p)$，有光滑逆，且在 $x=0$ 是恒等。对冻结的 $\omega_0=(dx/x)\wedge d\theta+dq\wedge dp$，
+$$
+\Phi^*\omega_0=\frac{dx}{x}\wedge d\theta+(1+x)dq\wedge dp+q\,dx\wedge dp=\omega .
+$$
+这给出的是将冻结形式拉回原形式的方向；若要像正文那样将 $\omega$ 拉回 $\omega_0$，应改用 $\Phi^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 原数据是 $\alpha_0=d\theta$、$\beta_0=dq\wedge dp$，归一场 $R=\partial_\theta$。由于 $dx/x=dx'/x'-dq$，新数据为 $\alpha'_0=d\theta$、$\beta'_0=dq\wedge(dp-d\theta)$。若一个向量满足 $d\theta(R')=1$ 且落在 $\beta'_0$ 的核，就必须有 $dq(R')=0$ 及 $dp(R')=1$，故 $R'=\partial_\theta+\partial_p$。在叶内 $d\theta=0$，所以那项 $-dq\wedge d\theta$ 始终读不出来；叶内形式相同并不能规定如何沿法坐标延拓数据，也不能选定此归一场。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** $b$ 顶外幂系数依旧是 $1+x$，所以在 $|x|<1/2$ 仍非退化。但 $d_b\omega=dx\wedge dq\wedge dp$ 不为零。倒数括号有 $\{x,\theta\}=x$、$\{q,p\}=(1+x)^{-1}$，交叉括号为零。因此
+$$
+\{\theta,\{q,p\}\}+\{q,\{p,\theta\}\}+\{p,\{\theta,q\}\}
+=-x\partial_x (1+x)^{-1}=\frac{x}{(1+x)^2}.
+$$
+缺掉的是由 $xq\,dp$ 提供的 $d_Z\alpha=x\,dq\wedge dp$；没有它，式（16.2）中 $x\partial_x\beta$ 无法抵消。这个例子里的反演在两侧都做得出来，失败发生在 Jacobi 条件，而不是矩阵可逆性。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 零集由 $x_0=0,x_1=1/2$ 两个圆组成，系数在两处的导数分别是 $2\pi$ 与 $-2\pi$，所以零都横截。以各自的局部实法坐标 $s=x-x_j$ 写逆为 $(ds/s)\wedge (s\,dy/\sin(2\pi(x_j+s)))$。取 $s\to0$ 得余留分别为 $dy/(2\pi),-dy/(2\pi)$。$H_{\rm dR}^2(T^2)$ 一维，两圈的 $H_{\rm dR}^1$ 一共两维，故 $H_b^2$ 三维。余留在两个圈上的周期分别为 $1/(2\pi)$ 与 $-1/(2\pi)$，虽然相加为零，但作为两个独立圈上的测试均不为零。由（17.1）它们不可能是一个 $b$ 恰当形式的余留。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 两者的余留均为 $d\theta$，因为两只截断在零附近都是一。差 $S_1(d\theta)-S_0(d\theta)=(\chi_1-\chi_0)(dx/x)\wedge d\theta$ 支撑在领圈的正侧并远离赤道，是光滑普通二形式。把 $S^2$ 定向为在此领圈上同 $dx\wedge d\theta$，它的积分是
+$$
+\int_0^\epsilon\frac{\chi_1(x)-\chi_0(x)}{x}\,dx\cdot\int_{\mathbb R/\mathbb Z}d\theta>0.
+$$
+若此差恰当，封闭球面上的 Stokes 定理将使积分为零。所以换截断可以改变一个有固定余留的代表的普通上同调分量；余留映射本身并未改变。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 可取 $\vartheta=m\theta_1\bmod1$，归一场是 $R=m^{-1}\partial_{\theta_1}$。纤维由 $\theta_1=j/m$ 的 $m$ 个环面组成，分别以 $j=0,\ldots,m-1$ 标号；返回映射把分支 $j$ 送到 $j+1\bmod m$，且保持 $\theta_2,\theta_3$。沿底圆绕行把所有分支串成一个循环，故总空间可以连通，不需要单张纤维连通。这里的实际周期群是 $m\mathbb Z$，将一形式除以 $m$ 后得到另一个圆周投影，其纤维才是单个环面。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 若 $\lambda=p/q$，两个坐标圈要求 $c,c p/q$ 均为整数，因此正的 $c$ 恰是 $q$ 的正整数倍。取 $c=q$，投影为 $\vartheta=q\theta_1+p\theta_2\bmod1$。互素使整数行向量 $(q,p)$ 可补成行列式一的二维整数矩阵（用 Bézout 恒等式造第二行），这就是二维环面的可逆坐标变换。投影在新坐标下是第一坐标，因此纤维是连通的二维环面，也就是闭叶。若 $\lambda=\sqrt2$，由两坐标周期，非零整数 $c$ 若满足 $c\sqrt2\in\mathbb Z$ 就会使 $\sqrt2$ 成为有理数，矛盾。叶在此情形按正文的无理斜率计算稠密，并且不是闭的纤维。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 若它是奇异层分支，余留 $\alpha$ 是处处非零的闭一形式。给定 $H_{\rm dR}^1(Z)=0$ 就有 $\alpha=df$。紧性保证 $f$ 在某处达到最大值；由于 $Z$ 没有边界，在该点 $df=0$。这是矛盾。圆周的 $H_{\rm dR}^1$ 不为零，因此论证不排除圆周。事实上，$(-1,1)\times S^1$ 上 $(dx/x)\wedge d\theta$ 是一个直接存在的 $b$ 辛模型，余留 $d\theta$ 的周期非零。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-sol01" data-mb-for="ch18-ex01">
+
+**解。** 换成 $\widetilde X=\partial_x+W$ 后，$U=\widetilde X\wedge A+(B-W\wedge A)$，第二项仍纯切向。因二者在 $\nu_Z$ 中代表同一个法向 $\overline{\partial_x}$，商像都是 $\overline{\partial_x}\otimes A(0)$，不受提升影响。若商为零，局部法线生成元非零，遂有 $A(0)=0$，故存在光滑切向多向量 $\widehat A$ 使 $A=x\widehat A$；例如逐个系数用 $A(x)-A(0)=x\int_0^1(\partial_xA)(tx)\,dt$。此时 $U=(x\partial_x)\wedge\widehat A+B$，正是 $b$ 基底表达。
+
+</div>
+
+<div data-mb-solution="ch18-sol02" data-mb-for="ch18-ex02">
+
+**解。** 利用第九章的坐标公式，或逐项对 $\pi=x\partial_x\wedge\partial_\theta$ 取 Lie 导数，可得 $D(f(\theta)\partial_x)=f(\theta)\partial_x\wedge\partial_\theta$；另可能出现的 $[\ f(\theta)\partial_x,\partial_\theta\ ]=-f'(\theta)\partial_x$ 与法向重复作外积，贡献为零。对一般 $X=a\partial_x+b\partial_\theta$，有 $DX=(a-xa_x-xb_\theta)\partial_x\wedge\partial_\theta$。如果 $X$ 是 Poisson 场，$DX=0$，限制到 $x=0$ 就给 $a(0,\theta)=0$，所以场在奇异层上切向。
+
+</div>
+
+<div data-mb-solution="ch18-sol03" data-mb-for="ch18-ex03">
+
+**解。** 由局部模型，$D\partial_x=\partial_x\wedge\partial_\theta$，且 $D\partial_q=\mathcal L_{\partial_q}\pi=0$。因此 $D(\partial_x\wedge\partial_q)=\partial_x\wedge\partial_\theta\wedge\partial_q=U$，所以 $D^2=0$ 自动给 $DU=0$。$U$ 的法向系数在 $Z$ 不为零，故 $U$ 本身不属于 $C_b^3$；但它在普通 Poisson 上同调中为零。这个例子说明“不是用 $b$ 基底写出的张量”并不等于“不能将它的类写进 $b$ 复形”。
+
+</div>
+
+<div data-mb-solution="ch18-sol04" data-mb-for="ch18-ex04">
+
+**解。** 用 $\pi^\sharp$ 的定义，在 $x\ne0$ 算得 $\mathcal P(dx/x)=\partial_\theta$、$\mathcal P(d\theta)=-x\partial_x$，两式光滑延到零层。外积映成 $\partial_\theta\wedge(-x\partial_x)=x\partial_x\wedge\partial_\theta$。对第一条一形式，余留是常数 $1$，在 $H^0(Z)$ 非零；第二条是一份普通闭形式，沿圆周积分非零，在 $H^1_{\rm dR}(I\times S^1)$ 非零。它们的外积的余留为 $d\theta$，在 $H^1(Z)$ 非零，所以在 $H_b^2$ 非零。上一章的余留分裂以及本章 $\mathcal P$ 的同构遂给出三项所述的 Poisson 类。
+
+</div>
+
+<div data-mb-solution="ch18-sol05" data-mb-for="ch18-ex05">
+
+**解。** 任一双向量在二维都是闭的，而对 $\pi=x^2\partial_x\wedge\partial_\theta$，每个 $D(a\partial_x+b\partial_\theta)$ 的双向量系数都是 $x(2a-xa_x-xb_\theta)$。它在零层消失；任一 $b$ 双向量换成普通基底也含因子 $x$。所以令 $U=\partial_x\wedge\partial_\theta$，其在零层的系数是一，不可能与 $b$ 双向量相差恰当项。商微分计算中，$D\partial_x=2x\partial_x\wedge\partial_\theta$ 在商里为零，不再产生 $T\wedge$ 那一项。用第十八章的收缩就不能得到恒等的反交换式。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-sol01" data-mb-for="ch19-ex01">
+
+**解。** 这里 $g=2,m=3$，第十八章的分裂与曲面的普通 Betti 数给 $\dim H_\pi^0=1$、$\dim H_\pi^1=2\cdot2+3=7$、$\dim H_\pi^2=1+3=4$。再高次数没有多向量，所以为零。二阶空间中除了普通曲面二阶类的一维，其余三维由三条圈上的 $H^1(Z_i)$ 余留给出。普通二形式看成 $b$ 二形式时余留为零；再加上任意 $b$ 恰当形式只使余留变动一个恰当的一形式，所以不能代表具有任一非零余留周期的二阶类。
+
+</div>
+
+<div data-mb-solution="ch19-sol02" data-mb-for="ch19-ex02">
+
+**解。** 在 $x=0$ 取抬起的局部法坐标 $x$。$\sin(2\pi x)=2\pi x+O(x^3)$，故余留为 $(2\pi)^{-1}dy$，周期 $1/(2\pi)$。在 $x=1/2$ 取 $u=x-1/2$，$\sin(2\pi x)=-2\pi u+O(u^3)$，故余留为 $-(2\pi)^{-1}dy$，周期 $-1/(2\pi)$。参数项 $a\,dx\wedge dy$ 是普通形式，不改余留。但是 $\omega_a-\omega_b=(a-b)dx\wedge dy$ 的普通积分为 $a-b$；其余留为零，按分裂该普通积分也是所比较的面积差。若 $a\ne b$，两个 $b$ 类不同，定理 19.1 排除了所述同位。
+
+</div>
+
+<div data-mb-solution="ch19-sol03" data-mb-for="ch19-ex03">
+
+**解。** $d_b\eta=f'(\theta)d\theta\wedge(dx/x)$，所以
+$$
+\omega_t=(1-t f'(\theta))(dx/x)\wedge d\theta,\qquad
+V_t=\frac{f(\theta)}{1-t f'(\theta)}\partial_\theta .
+$$
+后式收缩给 $-f(\theta)dx/x$，符合 Moser 方程。对角坐标选实提升，以 $\theta(0)=\theta_0$ 记初值，流由
+$$
+\theta(t)-t f(\theta(t))=\theta_0
+$$
+给出：对该式求导，得 $(1-tf'(\theta))\dot\theta=f(\theta)$。映射 $\theta\mapsto\theta-t f(\theta)$ 的导数严格正，且它与平移一交换，故在实线上可逆，模一后也给微分同胚。所有时刻 $x$ 都不动，角坐标按这一全局式变化，故不会逼到开区间的边界，非紧性无碍。
+
+</div>
+
+<div data-mb-solution="ch19-sol04" data-mb-for="ch19-ex04">
+
+**解。** 在共同的小坐标区取 $\Phi_t(x,\theta)=(x-t,\theta)$；其微分恒等，所以把 $\pi_t$ 拉回后，系数是 $(x-t)+t=x$，得到 $\Phi_t^*\pi_t=\pi$。一阶导数 $U=\partial_x\wedge\partial_\theta$ 恰等于 $D\partial_x=\mathcal L_{\partial_x}\pi$，所以是一阶坐标变化的恰当类。实际拉回的生成场是 $-\partial_x$，其 Lie 导数正好抵消 $U$。对 $t\ne0$，$\Phi_t$ 把原来的 $Z=\{x=0\}$ 送到 $\{x=-t\}$，而不是自身，因此这不是固定奇异集类型的同位。它说明普通 Poisson 复形允许先改变奇异集位置再校正。
+
+</div>
+
+<div data-mb-solution="ch19-sol05" data-mb-for="ch19-ex05">
+
+**解。** $\sin(2\pi(x+1/2))=-\sin(2\pi x)$，而 $dx,dy$ 不变，故 $\psi^*\omega_0=-\omega_0$。$\psi$ 交换两个圈，仍把 $Z$ 送到自身。对原来的圈分别以 $y$ 递增做同一标号定向，$-\omega_0$ 上的两个余留周期各变号，从 $(1/(2\pi),-1/(2\pi))$ 变成 $(-1/(2\pi),1/(2\pi))$。故两者 $b$ 类不同，不能通过自恒等起且全程固定 $Z$ 集合的同位实现拉回。直接沿平移从恒等走到 $\psi$，虽是曲面的普通同位，却会在中间时刻把圈移走，不符合条件。
+
+</div>

@@ -705,3 +705,342 @@ $$
 因此所见平均年龄为 $\mathbb EH^2/(2\mathbb EH)=\infty$，平均余寿也相同。每一段都有限，正常的总体分布仍可以有无限的均值。
 
 </div>
+
+## 第十二章　等到指定时刻，能否看到同一份巡检分布
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 解。** 由左闭右开约定，$5k$ 是进入 $0$ 的起点，概率为 $1$；$5k+2$ 是进入 $1$ 的起点，概率为 $0$。若 $T=5k+s$，其中 $0\le s<5$，则 $\int_0^T\mathbf1_{\{X(t)=0\}}dt=2k+\min(s,2)$。除以 $T$，极限为 $2/5$。分母变大可消去最后一段的相位，但在指定时刻不能消去。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 解。** 返回 $0$ 的周期长是两个独立指数变量之和，有密度，故非格点。嵌入链的两状态各占一半，$\mu=(1+1/2)/2=3/4$。若 $E$ 为率 $1$ 的指数变量，由尾积分
+$$
+\mathbb E(E-b-r)_+=\int_{b+r}^{\infty}e^{-h}\,dh=e^{-(b+r)}.
+$$
+乘以 $\pi_0/\mu=2/3$，答案为 $(2/3)e^{-(b+r)}$。始于 $1$ 只需先等待第一段，几乎必然在有限时间内到达 $0$ 并重新启动。二周期限制访问发生在第几步，不限制其在时钟上的位置。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 解。** 按路径 $0\to0$ 与 $0\to1\to0$，首次返回长度分别以正概率取到 $1$ 与 $5+\sqrt2$。两数之比无理，不能同时为某个 $d$ 的整数倍，因此非格点。这里 $m_0=(1+5)/2=3$、$m_1=\sqrt2$，$\pi=(1/2,1/2)$，故 $\mu=(3+\sqrt2)/2$。要在 $0\to1$ 的段内观察且余寿超过 $2$，段内可用偏移长度恰为 $5-2=3$。由式（12.2）（去掉完整段长上限与年龄正门槛；平稳极限框中年龄为零无质量），所求为
+$$
+\frac{\pi_0}{\mu}\,P_{01}(5-2)=\frac{3}{2(3+\sqrt2)}.
+$$
+亦可在局部读数论证中直接删除这两个门槛，边界集合只会变小。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 解。** 第一条路径给 $\frac34\delta_2$；第二条将均匀段长平移 $1$，故给 $\frac18\mathbf1_{(2,4)}(h)\,dh$。均值是 $(3/4)2+(1/4)3=9/4$，整轮为正且有限均值。它的绝对连续分量有质量 $1/4$，在任一 $d\mathbb Z$ 上都不贡献质量，所以不会被任何时钟格点承载。关键更新定理无须整轮有密度，因而路径中的确定回路不妨碍指定时刻极限。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 解。** 对每个固定 $t$，圆周平移保持 $[0,5)$ 上的均匀分布。事件要求相位在状态 $0$ 的段内，且有 $1/2<V_t<2-1=1$，区间长 $1/2$，所以概率为 $(1/2)/5=1/10$。该模型的返回周期是恒定的 $5$，从固定入口启动确实不收敛；这里改成已经平稳的随机相位起步，给出一种无需非格点条件却一直具有目标边际的初值。
+
+</div>
+
+## 第十三章　怎样从平稳时钟启动，怎样判定倒放
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解。** 在入口律下 $(J_0,J_1,H_0)$ 的测度是 $\pi_iK_i(dh,j)$。式（13.1）在 $u$ 上积分会乘以 $h/\mu$，故中央段的边际为 $\pi_i hK_i(dh,j)/\mu$。给定中央段后，$u$ 的密度在 $[0,h)$ 上为 $1/h$。若固定某一时刻 $t$，给定入口记录之后，它处于边界的条件是 $u\in\{S_k-t:k\in\mathbb Z\}$。该集合可数，与 $[0,H_0)$ 的交集长度为零，故条件概率与无条件概率都为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解。** 取入口链两相位各半，其循环段长为 $2,3$，所以中央段的时钟概率为 $(2/5,3/5)$，然后在相应段内均匀取偏移。等价地，在周期 $5$ 上取均匀相位。入口链满足 $\pi_0P_{01}=\pi_1P_{10}=1/2$，每个状态只有一个去向，段长自然不依赖去向；定理 13.2 给出可逆性。周期性妨碍某些非平稳入口的单时刻收敛，不妨碍直接取平稳相位，更不妨碍取这种平稳记录后倒放。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解。** $\pi$ 均匀，$m_0=3/2$，其余为 $1$，所以 $\mu=7/6$。在入口律下，$1\to0\to2$ 的连续三站概率为 $(1/3)(1/2)(1/2)=1/12$，中央段必长 $2$。经时钟加权，概率为 $(2/\mu)(1/12)=1/7$。倒放后要求当前 $0$ 的后继为 $1$，但 $0\to1$ 的段长必为 $1$，对应概率为零。故入口链虽是对称转移，整条时钟记录却不可逆。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解。** 由于无自环，首次离开 $i$ 的时长就是给定的指数等待。指数律无记忆，生成矩阵为 $q_{ij}=c_iP_{ij}$（$j\ne i$）及 $q_{ii}=-c_i$。时钟概率为 $w_i=\pi_i/(c_i\mu)$，其中 $\mu=\sum_i\pi_i/c_i$。直接相乘，$w_iq_{ij}=\pi_iP_{ij}/\mu$，在 $\pi$ 对 $P$ 详细平衡时与 $w_jq_{ji}$ 相等；即使没有详细平衡，按列求和仍有 $\sum_iw_iq_{ij}=(\sum_i\pi_iP_{ij}-\pi_j)/\mu=0$，确认 $w$ 平稳。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解。** 入口律下的段长独立同分布且均值为 $2$。时钟权数只乘中央段的长度，所以中央段在 $1,3$ 处分别有概率 $1/4,3/4$；相邻右段仍有概率 $1/2,1/2$，并与中央段长独立，左段也一样。倒放保留覆盖原点的中央段长度，把段内偏移 $u$ 换为 $H_0-u$，再交换两侧记录的方向。两侧都是同一份入口段长律独立生成，且中央段内均匀分布在反射后不变，因此整条记录可逆。不能把倒放理解成互换中央段和右邻段，否则会错误地要求两个边际分布相同。
+
+</div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** $\pi=(1/2,1/2)$，一步中心化报酬向量为 $(1,-1)$。取 $u=(1/2,-1/2)$，则 $Pu=-u$，故 $(I-P)u=(1,-1)$ 且 $\pi u=0$。每一步 $u(J_{k+1})-u(J_k)$ 与报酬恰相反，所以 $D_{k+1}=0$，渐近方差为零。原序列的部分和亦直接有界；不论剩下一步还是成对抵消，除以 $\sqrt n$ 后都趋零。周期性并未破坏长时间平均或定理中的退化极限。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 条件均值向量是 $Pw-w$，其平稳均值为 $\pi Pw-\pi w=0$。取 $u=-w+\pi w$（常数按各坐标同值理解），便解出中心化 Poisson 方程。报酬与补偿项逐步相消，所有 $D_{k+1}$ 为零，故 $\sigma^2=0$。直接求和，也得到 $\sum_{k<n}Y_k=w(J_n)-w(J_0)$，这是有限状态上的有界首尾差。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** $\pi_0=b/(a+b)$、$\pi_1=a/(a+b)$。令 $g(i)=\mathbf1_{\{i=0\}}-\pi_0$。它满足 $Pg=\gamma g$，其中 $\gamma=1-a-b$，故 $u=g/(a+b)$。由 $(I-P)u=g$ 得 $D_{k+1}=u(J_{k+1})-(Pu)(J_k)$。在 $\pi$ 下平均其条件方差，得到
+$$
+\sigma^2=\sum_i\pi_i[u(i)^2-(Pu)(i)^2]
+=\pi_0\pi_1\frac{1-\gamma^2}{(a+b)^2}
+=\pi_0\pi_1\frac{2-a-b}{a+b}.
+$$
+$a=b=1$ 时为零。这个计算用 $\pi$ 是为了平均条件方差，不要求实际链以平稳分布启动。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 先给定当前和下一状态再取期望，加入的随机项没有改变从当前状态出发的条件均值，所以 $b,u$ 均不变。新鞅差是原由两端状态确定的 $D^{(g)}_{k+1}$ 加 $\xi_k$；交叉项给定两端后的期望为零。因此新增 $\sum_i\pi_i\mathbb E_i\xi_k^2$，并非在原边报酬上另外加一个取自非平稳起点的方差。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 用第 14.3 题取 $a=b=1/4$，得到第一个指示变量的渐近方差为 $\frac14(2-1/2)/(1/2)=3/4$。两个指示变量之和每步恒为一，因此中心化以后第二个是第一个的相反数。协方差矩阵为
+$$
+\frac34\begin{pmatrix}1&-1\\-1&1\end{pmatrix},
+$$
+秩为一，和方向上方差为零。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 令 $r$ 为 $t$ 对周期 $5$ 取余。每个完整周期的报酬恰为 $2$，故余差仅来自 $r$。当 $0\le r\le2$，余差为 $r-(2/5)r=3r/5$；当 $2\le r<5$，余差为 $2-2r/5$。它始终介于 $0$ 和 $6/5$，在 $\sqrt t$ 下消失。例题 15.2 中两个段长方差均为零，也给同一结论。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** $\rho=2/(2+3)=2/5$。钟面方差系数是
+$$
+\frac{(3/5)^2\cdot1+(2/5)^2\cdot4}{2+3}
+=\frac15.
+$$
+虽然第二种状态不直接贡献占用时间，其停留时长的波动仍会改变固定总时间内经过的周期数，所以它的方差出现在结果中。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 若每段时长为 $h$，则 $\rho=\sum_i\pi_i g(i)$，而入口报酬是 $Z_k=h(g(J_k)-\rho)$。Poisson 方程及鞅差对报酬线性，因此它的入口方差为 $h^2\sigma_g^2$。按（15.1）要再除以平均段长 $\mu=h$，得到 $h\sigma_g^2$。实际每单位时间约走 $1/h$ 步，但每步报酬本身乘了 $h$，方差上要平方。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 每个完整段记一分，所以中心速率为 $1/\mu$；完整段的中心化入口报酬是 $1-H_k/\mu$。它已经均值为零，单状态的 Poisson 解可取零，入口方差为 $s^2/\mu^2$。额外残差为 $-(t-S_{N(t)})/\mu$，绝对值不超过 $H_{N(t)}/\mu$，由定理 15.1 同一估计在 $\sqrt t$ 下可忽略。随机步数比较后除以平均段长，得
+$$
+\frac{N(t)-t/\mu}{\sqrt t}\xrightarrow{d}\mathcal N(0,s^2/\mu^3).
+$$
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 记 $s_i=s(J_k),s_j=s(J_{k+1})$。两模型的条件段长都是 $1,3$ 各半，故 $\mu=2$，且跨状态平均后 $\rho=0$。入口报酬在甲为 $(2+s_i s_j)s_i=2s_i+s_j$，在乙为 $(2+\xi_k)s_i=2s_i+s_i\xi_k$。条件均值同为 $2s_i$，可取 $u(i)=2s_i$，此时 $Pu=0$。加上末端补偿后，甲的鞅差是 $3s_j$，入口方差为 $9$；乙的是 $s_i\xi_k+2s_j$，两项的交叉期望为零，故方差为 $1+4=5$。再除以 $\mu=2$，得到钟面方差 $9/2$ 与 $5/2$。它们不同，是因为甲的段长与下一站并不独立；分别记住每个状态的段长分布和入口转移矩阵仍不够。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1** 从 $u_0=1$ 起，用递推得 $u_1=3/4$，$u_2=(3/4)^2+1/4=13/16$，$u_3=(3/4)(13/16)+(1/4)(3/4)=51/64$。极点公式给 $u_n=4/5+(1/5)(-1/4)^n$，头四项代回吻合；偶数时偏差为正，奇数时为负，绝对值逐日乘 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2** 格距为二，奇数日的概率为零。把间隔除以二得到取 $1,2$ 各半的更新过程，于是 $u_{2k}=2/3+(1/3)(-1/2)^k$。可达相位稳定值 $2/3=d/\mu$，而不是 $1/\mu=1/3$。每过两个原单位日，误差绝对值乘 $1/2$；只在偶数日按原日期计，等效的每日指数因子为 $1/\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3** $Q(z)=1+z/2+z^2/2$，而 $\mu=Q(1)=2$。解 $z^2+z+2=0$ 可得 $(-1+i\sqrt7)/2$ 与 $(-1-i\sqrt7)/2$，两者模都是 $\sqrt2$。分子在这两个零点处都等于非零的 $\mu$；两个共轭极点都留下。故 $\limsup|u_n-1/2|^{1/n}=1/\sqrt2$，这不保证每个下标都有这一大小的偏差。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4** 若间隔为 $1$，则 $F(z)=z,U(z)=(1-z)^{-1}$，各日 $u_n=1=1/\mu$，偏差恒为零。若间隔为 $4$，则 $F(z)=z^4,U(z)=(1-z^4)^{-1}$，仅 $4$ 的倍数有 $u_n=1$，其余下标为 $0$。此时 $\mu=4$，在可达相位的稳定值是 $4/\mu=1$，并不是逐日趋于 $1/4$；周期内平均才是 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5** $Q(z)=1+(q+r)z+rz^2$，$\mu=1+q+2r$。分子 $\mu-Q(z)=(1-z)(q+2r+rz)$，所以 $V(z)=(q+2r+rz)/(\mu Q(z))$。由于 $p>0$，支撑格距一；定理 16.1 证明 $Q$ 在闭单位圆盘无零，有限个零点全在外面。因此可以选一个稍大于一的圆，用指数上界使 $\sum_n|u_n-1/\mu|$ 与收敛的几何级数比较，不必实际求根。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1** 记 $q=2/3$，则 $F(z)=(z/3)/(1-qz)$。所以 $U(z)=(1-qz)/(1-z)=q+(1/3)/(1-z)$，给 $u_0=1$、$u_n=1/3$（$n\ge1$），且 $\mu=3$。偏差级数只剩常数项 $q$，收敛半径无穷；$F$ 在 $1/q=3/2$ 有极点，所以间隔级数的收敛半径只有 $3/2$。存在性等价不要求这两个半径相等。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2** $q_0=1$、各 $q_k$ 严格递减到零，因此 $p_j=q_{j-1}-q_j=4/[j(j+1)(j+2)]$ 都为正且和为一，格距一。尾概率 $q_k=2[(k+1)^{-1}-(k+2)^{-1}]$，故 $\mu=2$。$p_j$ 仅多项式衰减，任意 $s>1$ 下 $p_js^j$ 不趋零，因此无指数矩，也无指数回稳。$kq_k$ 与 $2/k$ 渐近等价，和发散，Abel 极限为正无穷。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3** 写 $a_k=1/[(k+1)(k+2)]$，则 $q_k=3(a_k-a_{k+1})$。由此 $\mu=3a_0=3/2$。对截断加权和整理得 $\sum_{k=1}^N kq_k=3(\sum_{k=1}^N a_k-Na_{N+1})$，而 $\sum_{k\ge1}a_k=1/2$，$Na_{N+1}\to0$，故所求加权和为 $3/2$。Abel 常数 $(3/2)/(3/2)^2=2/3$。但若存在 $s>1$ 的指数矩，Markov 不等式给 $q_k\le s^{-k}\mathbb E s^{X_1}$，与此多项式尾矛盾，因此没有指数矩，也没有指数回稳。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4** 显式偏差为 $(1/3)(-1/2)^n$；带符号和是 $(1/3)/(1+1/2)=2/9$，绝对和是 $(1/3)/(1-1/2)=2/3$。二阶矩法给 $\mu=3/2$，$\mathbb E X_1(X_1-1)=1$，故 Abel 极限 $1/[2(3/2)^2]=2/9$，与带符号和一致，不等于绝对和。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5** 设 $a_n=u_n-1/\mu$、$S_m=\sum_{n=0}^m a_n$。若 $S_m$ 收敛到有限的 $L$，它有界，且由幂级数求和
+$V(t)=(1-t)\sum_{m\ge0} S_m t^m$。减去 $L$ 后，有限前缀乘 $1-t$ 渐趋零；选足够晚的起点，剩余 $|S_m-L|$ 都小于任意给定的 $\epsilon$，而对应非负权重之和不超过一。于是 $V(t)\to L$，与二阶矩无限时的 $V(t)\to+\infty$ 矛盾。故连条件收敛到有限值也不可能。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**习题 18.1 解。** 由密度，
+$$
+ \mathbb E X_1=\alpha\int_1^\infty x^{-\alpha}\,dx
+              =\frac{\alpha}{\alpha-1},\qquad
+ \mathbb E X_1^2=\alpha\int_1^\infty x^{1-\alpha}\,dx=\infty .
+$$
+第一积分有限使大数定律适用；将 $S_n/n\to\mu$ 代入 $S_{N(t)}\le t<S_{N(t)+1}$，且 $N(t)\to\infty$，便得 $N(t)/t\to1/\mu$。第二积分发散，所以有限方差的正态更新波动定理不适用于这一族间隔，不能将它的方差常数直接代成某个有限值。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**习题 18.2 解。** 在 $0<x\le1$，Taylor 余项的绝对值不超过 $u^2x^2/2$，乘上密度核后是常数乘 $x^{1-\alpha}$，要求 $\alpha<2$；在 $x>1$，用 $2+|u|x$，得到 $x^{-\alpha-1}$ 与 $x^{-\alpha}$ 的和，需要 $\alpha>1$。实部只剩 $\cos(ux)-1$。当 $u\ne0$，令 $v=|u|x$，利用余弦偶性得到
+$$
+ \operatorname{Re}\psi(u)=
+ -|u|^\alpha \alpha\int_0^\infty (1-\cos v)v^{-\alpha-1}\,dv.
+$$
+积分为正且有限；$u=0$ 时两边为零，故得所述实部。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**习题 18.3 解。** 有 $a_{m_t}/\mu=(\lfloor t/\mu\rfloor)^{1/\alpha}/\mu\sim t^{1/\alpha}\mu^{-1-1/\alpha}$。因此
+$$
+ \frac{N(t)-t/\mu}{t^{1/\alpha}}
+ \xrightarrow{\mathrm d} -\mu^{-1-1/\alpha}Z_\alpha .
+$$
+在 $\alpha=3/2$ 时，$\mu=3$，波动尺度为 $t^{2/3}$，极限为 $-3^{-5/3}Z_{3/2}$。负号来自和与计数的时间反演，不能并进任意给定的正缩放常数中。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**习题 18.4 解。** 延迟计数的第 $n\ge1$ 次更新时刻为 $D+S'_{n-1}$，其中 $S'_k$ 是后续 Pareto 间隔的和。仍取证明 (18.2) 的 $n_t$。此时 $n_t-1\to\infty$、$a_{n_t-1}/a_{m_t}\to1$，且 $D/a_{n_t-1}\to0$ 几乎处处。于是由 Slutsky，
+$$
+ \frac{D+S'_{n_t-1}-\mu(n_t-1)}{a_{n_t-1}}
+ \xrightarrow{\mathrm d} Z_\alpha.
+$$
+同样有 $(t-\mu(n_t-1))/a_{n_t-1}\to-z$，所以事件 $D+S'_{n_t-1}>t$ 的概率趋于 $\mathbb P(Z_\alpha>-z)$。这就是延迟计数的分布函数极限。一个固定的几乎必然有限初段在本尺度上消失，不需要它有有限均值。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**习题 18.5 解。** 若 $\log\mathbb E e^{iu Z_\alpha}=\psi(u)$，对 $v>0$ 由换变量得 $\psi(vu)=v^\alpha\psi(u)$。故独立和除以 $m^{1/\alpha}$ 的特征函数为 $\exp(m\psi(u/m^{1/\alpha}))=\exp(\psi(u))$，从而同分布。非退化高斯特征函数的对数模是 $-\sigma^2u^2/2$；这里是 $-C_\alpha|u|^\alpha$，其中 $C_\alpha>0$ 且 $1<\alpha<2$，所以两种分布不同。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**习题 19.1 解。** 由于 $\mathbb P(X>x)=1$ 在 $0\le x<1$，而在 $x\ge1$ 为 $x^{-\alpha}$，该积分拆为
+$$
+ s\int_0^1 e^{-sx}\,dx+s^\alpha\int_s^\infty e^{-v}v^{-\alpha}\,dv .
+$$
+第一项除以 $s^\alpha$ 后至多 $s^{1-\alpha}\to0$，第二项除以 $s^\alpha$ 后趋于 $\Gamma(1-\alpha)$，因为 $0<\alpha<1$ 使零附近可积而指数保证尾部可积。这也核对了稳定极限中的尺度常数，不只是波动幂次。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**习题 19.2 解。** 取 $n=\lceil y t^\alpha\rceil$，$t\ge1$。在 $S_n\le t$ 时 $e^{-S_n/t}\ge e^{-1}$，所以
+$$
+ \mathbb P(N(t)/t^\alpha\ge y)\le e\,(\mathbb E e^{-X/t})^n.
+$$
+而 $X\ge t$ 时 $1-e^{-X/t}\ge1-e^{-1}$，故 $\mathbb E e^{-X/t}\le1-c t^{-\alpha}$，$c=1-e^{-1}$。从 $1-u\le e^{-u}$ 得上界 $e e^{-cy}$。若记 $Y_t=N(t)/t^\alpha$，对任意 $p>0$，
+$$
+ \mathbb E[Y_t^p\mathbf1_{\{Y_t>L\}}]
+ \le L^pe e^{-cL}+\int_L^\infty p\,y^{p-1}e e^{-cy}\,dy .
+$$
+右端随 $L\to\infty$ 一致趋零，故这些幂一致可积。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**习题 19.3 解。** 对 $a>0$，局部改变 $a$ 时，零附近有 $e^{-c/x^2}$ 的可积支配，可合法微分：
+$$
+ J'(a)=-2a\int_0^\infty x^{-2}e^{-x^2-a^2/x^2}dx=-2J(a).
+$$
+末等号令 $x=a/y$，此时 $a x^{-2}|dx|=dy$，两指数项交换。从 $a\downarrow0$ 用支配收敛得 $J(0)=\sqrt\pi/2$，故求得所述表达式。$g$ 的积分为一（直接缩放高斯积分）。若正随机变量 $\widetilde Y$ 取该密度，
+$$
+ \mathbb E e^{-\lambda \widetilde Y^{-2}}
+ =\int_0^\infty e^{-\pi y^2/4-\lambda/y^2}\,dy
+ =\frac{2}{\sqrt\pi}J\bigl(\sqrt{\pi\lambda}/2\bigr)
+ =e^{-\sqrt\pi\sqrt\lambda}.
+$$
+由非负变量 Laplace 变换的唯一性，$\widetilde Y^{-2}$ 与 (19.1) 的 $Z$ 同分布，因此 $\widetilde Y$ 与 $Z^{-1/2}$ 同分布。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**习题 19.4 解。** 对每个正整数 $K$，截断间隔可用大数定律，因此在可数交的概率一事件上，
+$$
+ \liminf_{n\to\infty} S_n/n\ge\mathbb E\min(X,K).
+$$
+令 $K\to\infty$，右边趋于无穷，故 $S_n/n\to\infty$。另一方面每个有限 $n$ 的 $S_n$ 都几乎处处有限，因此 $t$ 越过任何给定 $S_n$ 后必有 $N(t)\ge n$，所以计数趋无穷。对充分大的 $t$ 再用 $S_{N(t)}\le t$，得到 $0\le N(t)/t\le N(t)/S_{N(t)}\to0$。增长次数无穷与单位时间频率趋零并不冲突。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**习题 19.5 解。** 由 (19.2)，去掉分子与分母的 $t^{2\alpha}$ 后，
+$$
+ \lim_{t\to\infty}\frac{\operatorname{Var}(N(t))}{(\mathbb EN(t))^2}
+ =\frac{\mathbb E Y^2}{(\mathbb E Y)^2}-1
+ =\frac{2\Gamma(1+\alpha)^2}{\Gamma(1+2\alpha)}-1.
+$$
+$\mathbb EY>0$ 且 $Y$ 非常数（$Z$ 连续、正且非退化），因此比值严格为正。若每段乘同一个尺度 $d>0$，新计数等于旧计数在时刻 $t/d$ 的值，故上述比值的长期极限不变。计数归一后的均值尺度确实变化，但这种相对波动不依赖整体时间单位。
+
+</div>

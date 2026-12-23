@@ -18,6 +18,14 @@
 9. [幂次退化圆柱的 Poisson 上同调](09_poisson_cohomology_of_degenerate_cylinders.md)
 10. [箭头复合时，辛形式怎样传到底空间](10_symplectic_groupoids_and_base_poisson.md)
 11. [Lie 群的余切丛怎样积分线性 Poisson 括号](11_cotangent_groupoids_and_lie_poisson_integration.md)
+12. [从一族叶的面积变化读出余切代数丛的曲率](12_leafwise_area_variation_and_cotangent_curvature.md)
+13. [球面周期与一个不能积分的正则泊松流形](13_spherical_periods_and_nonintegrable_poisson_example.md)
+14. [把一个速度和一张一形式放在一起](14_dirac_graphs_and_leafwise_forms.md)
+15. [给叶上的辛形式加一项，什么时候还能取逆](15_poisson_gauge_by_two_forms.md)
+16. [Poisson 张量在一层上失去一对方向，怎样写成标准形](16_log_symplectic_form_and_b_darboux_coordinates.md)
+17. [奇异层的余留如何记录周期与返回映射](17_log_residue_cohomology_and_cosymplectic_mapping_torus.md)
+18. [允许多向量穿过奇异层，为什么不会多出上同调](18_log_poisson_cohomology_and_normal_quotient.md)
+19. [奇异圈的位置固定后，曲面上的对数辛形式还剩哪些差别](19_log_symplectic_surface_moser_and_deformations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -32,3 +40,11 @@
 - Eckhard Meinrenken，[Introduction to Poisson Geometry](https://www.math.utoronto.ca/mein/teaching/MAT1341_PoissonGeometry/Poisson8.pdf)（2017 年讲义），§1.4、§3.2 可对照线性 Poisson 结构与辛叶，§8.6 为一般分裂定理的另一种证明，§3.6 可对照第五章的横截子流形。本书沿用第一章 $X_f(g)=\{f,g\}$ 的约定。
 
 - Alan Weinstein，[The local structure of Poisson manifolds](https://doi.org/10.4310/jdg/1214437787)，*Journal of Differential Geometry* 18（1983），第 2、4 节分别讨论分裂与线性近似。
+
+第十二、十三章用叶辛形式的横向导数计算余切代数丛的曲率，再从源纤维主丛与球面跃迁函数证明处处正则的不可积例子。
+
+第十四章用 Dorfman 括号比较 Poisson 图、闭二形式图与常秩叶向数据；第十五章分离二形式变换的可逆性与 Jacobi 条件，并比较全局规范等价与 Poisson 微分同胚。
+
+第十六章以法向换基及相对 Moser 构造证明对数辛标准形；第十七章分离余留上同调，并用余留的周期区分辛返回映射和稠密叶。
+
+第十八章以余留收缩消去普通复形的法向商；第十九章用闭曲面的余留周期、剩余面积和固定奇异集 Moser 流分类。

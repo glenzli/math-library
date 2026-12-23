@@ -89,6 +89,36 @@
       "title": "第十五章　拟阵并、边集分配与生成树打包"
     },
     {
+      "id": "determinantal-basis-weights-and-negative-dependence",
+      "file": "16_determinantal_basis_weights_and_negative_dependence.md",
+      "title": "第十六章　随机选取一个基时，两列为什么相互排斥"
+    },
+    {
+      "id": "spanning-tree-projection-kernel-and-conditioning",
+      "file": "17_spanning_tree_projection_kernel_and_conditioning.md",
+      "title": "第十七章　生成树的包含概率怎样由一个投影读出"
+    },
+    {
+      "id": "weighted-matroid-intersection-and-dual-uncrossing",
+      "file": "18_weighted_matroid_intersection_and_dual_uncrossing.md",
+      "title": "第十八章　共同可选元素有不同权重，怎样给最优解定价"
+    },
+    {
+      "id": "two-laminar-families-and-integral-intersection",
+      "file": "19_two_laminar_families_and_integral_intersection.md",
+      "title": "第十九章　两组层叠约束为什么不需要分数解"
+    },
+    {
+      "id": "valuated-bases-and-tropical-plucker-exchange",
+      "file": "20_valuated_bases_and_tropical_plucker_exchange.md",
+      "title": "第二十章　赋值拟阵：让基交换也比较代价"
+    },
+    {
+      "id": "tropical-linear-spaces-as-loop-free-initial-matroids",
+      "file": "21_tropical_linear_spaces_as_loop_free_initial_matroids.md",
+      "title": "第二十一章　热带线性空间：找到不会被排除的元素"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

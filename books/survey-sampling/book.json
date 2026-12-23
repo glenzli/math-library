@@ -59,6 +59,66 @@
       "title": "第九章　同层漏答时，什么时候可以用留下的人代表这一层"
     },
     {
+      "id": "unequal-probability-with-replacement",
+      "file": "10_unequal_probability_with_replacement.md",
+      "title": "第十章　大单位多抽几次，怎么算才不让它代表整个总体"
+    },
+    {
+      "id": "conditional-bernoulli-and-pair-variance",
+      "file": "11_conditional_bernoulli_and_pair_variance.md",
+      "title": "第十一章　样本个数必须固定时，不等概率怎样实现"
+    },
+    {
+      "id": "generalized-difference-and-ratio-linearization",
+      "file": "12_generalized_difference_and_ratio_linearization.md",
+      "title": "第十二章　抽样比率的误差里，哪一项真的有偏"
+    },
+    {
+      "id": "chi-square-calibration-and-greg",
+      "file": "13_chi_square_calibration_and_greg.md",
+      "title": "第十三章　边际已经对齐，回归的斜率还会带来多少误差"
+    },
+    {
+      "id": "two-phase-difference-estimation",
+      "file": "14_two_phase_difference_estimation.md",
+      "title": "第十四章　先测一大批便宜指标，再用小样本估昂贵指标"
+    },
+    {
+      "id": "two-phase-allocation-and-pilot-coefficients",
+      "file": "15_two_phase_allocation_and_pilot_coefficients.md",
+      "title": "第十五章　预算固定时，便宜测量和昂贵测量各做多少"
+    },
+    {
+      "id": "stratified-delete-one-replication-variance",
+      "file": "16_stratified_delete_one_replication_variance.md",
+      "title": "第十六章　删一份样本重算总量，怎样保留原抽样设计"
+    },
+    {
+      "id": "rescaled-bootstrap-and-ratio-replicates",
+      "file": "17_rescaled_bootstrap_and_ratio_replicates.md",
+      "title": "第十七章　有放回地重抽，却要模仿不放回的调查"
+    },
+    {
+      "id": "pivotal-sampling-and-pairing-variance",
+      "file": "18_pivotal_sampling_and_pairing_variance.md",
+      "title": "第十八章　样本个数必须固定，怎样两两挪动而保住每个入样概率"
+    },
+    {
+      "id": "cube-balancing-flight-and-landing",
+      "file": "19_cube_balancing_flight_and_landing.md",
+      "title": "第十九章　既要固定名额，又要让样本的已知总量尽量对齐"
+    },
+    {
+      "id": "rejective-maximum-entropy-and-marginal-calibration",
+      "file": "20_rejective_maximum_entropy_and_marginal_calibration.md",
+      "title": "第二十章　已经选定每个单位的入样率，怎样不偏爱某种搭配"
+    },
+    {
+      "id": "rejective-local-limit-and-hajek-variance",
+      "file": "21_rejective_local_limit_and_hajek_variance.md",
+      "title": "第二十一章　每一对只少一点同抽机会，为什么总方差还是变了"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

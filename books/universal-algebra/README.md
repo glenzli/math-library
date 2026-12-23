@@ -20,6 +20,14 @@
 12. [近一致项与有限积上的局部插值](12_near_unanimity_and_finite_product_interpolation.md)
 13. [有限克隆能用它保持的关系刻画吗](13_finite_clones_and_pol_inv_separation.md)
 14. [可以只用合取与存在量词定义哪些关系](14_primitive_positive_definability_and_invariants.md)
+15. [拟恒等式、消去律与超积表示](15_quasi_identities_and_quasivarieties.md)
+16. [相对同余与带条件的呈示](16_relative_congruences_and_horn_presentations.md)
+17. [两个因子都投得满，怎样找出它们共享的商](17_malcev_goursat_and_common_quotients.md)
+18. [任意两列都能自由搭配，第三列还能跟着受限吗](18_pairwise_subdirect_groups_and_nilpotent_obstructions.md)
+19. [只用等式矩形，能认出群里的交换子吗](19_term_condition_centrality_and_group_commutators.md)
+20. [为什么环中的混合项不会像模中的那样消失](20_term_condition_commutators_for_rings_and_modules.md)
+21. [一条三元项怎样同时管住同余分配和置换](21_pixley_terms_and_arithmetical_congruences.md)
+22. [判别子怎样把有限代数拆成独立的简单坐标](22_discriminator_algebras_and_finite_free_products.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -30,3 +38,5 @@
 第七、八章讨论怎样选出能区分元素的最粗商，以及何时可以拼接有限个商中的数据。第九、十章处理多排序代数的自由构造与项单子。第十一、十二章用 Jónsson 项刻画同余分配，再用近一致项解释小投影何时能确定子积、并把局部项合成一个。
 
 第十三章从有限求值表建立运算侧的 Pol–Inv 刻画；第十四章把关系侧的共同不变量用合取和存在量词精确定义。
+
+第十五章用有限正图和超积证明拟簇的表示定理；第十六章用相对同余描述 Horn 前提何时使商折叠，并构造拟簇中的自由与呈示代数。

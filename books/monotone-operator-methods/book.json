@@ -59,6 +59,56 @@
       "title": "第九章　走完近端一步，剩下的那一段去了哪里"
     },
     {
+      "id": "forward-backward-forward-monotone-lipschitz",
+      "file": "10_forward_backward_forward_monotone_lipschitz.md",
+      "title": "第十章　显式映射会把点转开，如何加一次校正"
+    },
+    {
+      "id": "preconditioned-primal-dual-splitting",
+      "file": "11_preconditioned_primal_dual_splitting.md",
+      "title": "第十一章　两个近端更新，为什么可以合成一次隐式步"
+    },
+    {
+      "id": "halpern-anchors-and-strong-fixed-point-selection",
+      "file": "12_halpern_anchors_and_strong_fixed_point_selection.md",
+      "title": "第十二章　反复修正可能来回摆，怎样收敛到离起点最近的解"
+    },
+    {
+      "id": "anchored-resolvent-certificates-and-inexact-steps",
+      "file": "13_anchored_resolvent_certificates_and_inexact_steps.md",
+      "title": "第十三章　近端更新只算到近似值，哪一项还能当成解的证书"
+    },
+    {
+      "id": "product-space-consensus-and-parallel-proximal-steps",
+      "file": "14_product_space_consensus_and_parallel_proximal_steps.md",
+      "title": "第十四章　多项损失共享一个决定：在乘积空间并行做近端步"
+    },
+    {
+      "id": "dykstra-halfspaces-dual-coordinate-projection",
+      "file": "15_dykstra_halfspaces_dual_coordinate_projection.md",
+      "title": "第十五章　从一个点到最近的公共可行点：半空间的 Dykstra 修正"
+    },
+    {
+      "id": "reflected-resolvent-contractions-and-optimal-steps",
+      "file": "16_reflected_resolvent_contractions_and_optimal_steps.md",
+      "title": "第十六章　取完两次反射，为什么这一次可以真正缩短距离"
+    },
+    {
+      "id": "contracting-reflection-splittings-and-residual-certificates",
+      "file": "17_contracting_reflection_splittings_and_residual_certificates.md",
+      "title": "第十七章　两次反射有了收缩，是否还要和旧点取中点"
+    },
+    {
+      "id": "fitzpatrick-functions-and-monotone-enlargements",
+      "file": "18_fitzpatrick_functions_and_monotone_enlargements.md",
+      "title": "第十八章　算子图未必是凸集，为什么能用一个凸函数识别"
+    },
+    {
+      "id": "enlargement-transport-and-relative-error-proximal-steps",
+      "file": "19_enlargement_transport_and_relative_error_proximal_steps.md",
+      "title": "第十九章　没有把近端步算到全精度，怎样仍能保证每次推进"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -59,6 +59,56 @@
       "title": "第九章　均匀周期网格上的插值误差与频率平滑"
     },
     {
+      "id": "monotone-hermite-and-slope-limiting",
+      "file": "10_monotone_hermite_and_slope_limiting.md",
+      "title": "第十章　数据一直往上，三次样条为什么还可能向下"
+    },
+    {
+      "id": "tensor-product-splines-and-interpolation",
+      "file": "11_tensor_product_splines_and_interpolation.md",
+      "title": "第十一章　从一排样条到一张曲面，需要解多大的方程"
+    },
+    {
+      "id": "spline-boundary-conditions-and-nonuniform-error",
+      "file": "12_spline_boundary_conditions_and_nonuniform_error.md",
+      "title": "第十二章　两端条件选不同，为什么三次样条会少两阶精度"
+    },
+    {
+      "id": "spline-boundary-error-localization-and-estimated-slopes",
+      "file": "13_spline_boundary_error_localization_and_estimated_slopes.md",
+      "title": "第十三章　端点条件错了，误差能传到第几个网格点"
+    },
+    {
+      "id": "bezier-subdivision-and-chord-error",
+      "file": "14_bezier_subdivision_and_chord_error.md",
+      "title": "第十四章　贝塞尔曲线切成两段，为什么形状一点不变"
+    },
+    {
+      "id": "bernstein-sign-variation-and-line-crossings",
+      "file": "15_bernstein_sign_variation_and_line_crossings.md",
+      "title": "第十五章　只看控制点在直线哪一侧，能判断几次相交"
+    },
+    {
+      "id": "rational-bezier-weights-and-exact-arcs",
+      "file": "16_rational_bezier_weights_and_exact_arcs.md",
+      "title": "第十六章　多给控制点一个权重，贝塞尔曲线就能画准圆弧吗"
+    },
+    {
+      "id": "nurbs-homogeneous-insertion-and-circle-joins",
+      "file": "17_nurbs_homogeneous_insertion_and_circle_joins.md",
+      "title": "第十七章　同一个圆分成几段，为什么结点能改、接缝的速度却要算"
+    },
+    {
+      "id": "bezier-degree-elevation-and-endpoint-jets",
+      "file": "18_bezier_degree_elevation_and_endpoint_jets.md",
+      "title": "第十八章　升阶不改贝塞尔曲线，两端的高阶导数又能各自指定吗"
+    },
+    {
+      "id": "bezier-patch-seams-and-geometric-continuity",
+      "file": "19_bezier_patch_seams_and_geometric_continuity.md",
+      "title": "第十九章　两片贝塞尔曲面共用一条边，什么时候不会留下折痕"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -79,6 +79,56 @@
       "title": "第十三章　每个到达都可能带来新一串到达"
     },
     {
+      "id": "hawkes-covariance-spectrum",
+      "file": "14_hawkes_covariance_spectrum.md",
+      "title": "第十四章　一串跟随的到达怎样改写波动频谱"
+    },
+    {
+      "id": "hawkes-count-fluctuations",
+      "file": "15_hawkes_count_fluctuations.md",
+      "title": "第十五章　读数窗口拉长后，计数还能按平方根计算吗"
+    },
+    {
+      "id": "poisson-boolean-coverage-and-contact",
+      "file": "16_poisson_boolean_coverage_and_contact.md",
+      "title": "第十六章　把随机斑块叠起来，空白和覆盖如何分布"
+    },
+    {
+      "id": "boolean-covered-volume-fluctuations",
+      "file": "17_boolean_covered_volume_fluctuations.md",
+      "title": "第十七章　地图越大，测到的覆盖率能精确到多少"
+    },
+    {
+      "id": "finite-dpp-conditioning-and-schur-complements",
+      "file": "18_finite_dpp_conditioning_and_schur_complements.md",
+      "title": "第十八章　看见一个点留下或离开，剩下的点怎样重算"
+    },
+    {
+      "id": "projection-dpp-sampling-and-spectral-mixture",
+      "file": "19_projection_dpp_sampling_and_spectral_mixture.md",
+      "title": "第十九章　不枚举所有子集，怎样精确抽到一组分散的点"
+    },
+    {
+      "id": "poisson-thinning-semigroup-and-poincare",
+      "file": "20_poisson_thinning_semigroup_and_poincare.md",
+      "title": "第二十章　反复稀释再补点，怎样从加一个点的影响读出方差"
+    },
+    {
+      "id": "poisson-chaos-and-add-one-energy",
+      "file": "21_poisson_chaos_and_add_one_energy.md",
+      "title": "第二十一章　同一张泊松点图，哪些波动会比另一些忘得更快"
+    },
+    {
+      "id": "finite-gibbs-papangelou-and-gnz-identity",
+      "file": "22_finite_gibbs_papangelou_and_gnz_identity.md",
+      "title": "第二十二章　原有点会排斥新点，怎样写出加点强度"
+    },
+    {
+      "id": "point-process-pseudolikelihood-and-dummy-score",
+      "file": "23_point_process_pseudolikelihood_and_dummy_score.md",
+      "title": "第二十三章　不算整张点图的归一常数，也能估局部排斥"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -69,6 +69,36 @@
       "title": "第十一章　能唯一辨认的松弛谱，为什么仍会被小噪声淹没"
     },
     {
+      "id": "fractional-zener-and-positive-relaxation-spectra",
+      "file": "12_fractional_zener_and_positive_relaxation_spectra.md",
+      "title": "第十二章　从有限的初始模量，怎样得到幂律的松弛尾部"
+    },
+    {
+      "id": "passive-exponential-time-stepping-and-quadrature",
+      "file": "13_passive_exponential_time_stepping_and_quadrature.md",
+      "title": "第十三章　把连续谱换成有限支路，离散计算还能守能量账吗"
+    },
+    {
+      "id": "oldroyd-b-objectivity-positive-conformation-and-energy",
+      "file": "14_oldroyd_b_objectivity_positive_conformation_and_energy.md",
+      "title": "第十四章　换个转动观察者，材料不应凭空多一份应力"
+    },
+    {
+      "id": "oldroyd-b-shear-and-planar-extension-threshold",
+      "file": "15_oldroyd_b_shear_and_planar_extension_threshold.md",
+      "title": "第十五章　同一材料在剪切中有稳态，在持续拉伸中却不一定"
+    },
+    {
+      "id": "fene-p-trace-barrier-and-free-energy",
+      "file": "16_fene_p_trace_barrier_and_free_energy.md",
+      "title": "第十六章　伸长有上限时，构象为何既不塌陷也不越界"
+    },
+    {
+      "id": "fene-p-steady-shear-extension-and-limit",
+      "file": "17_fene_p_steady_shear_extension_and_limit.md",
+      "title": "第十七章　有限伸长怎样改变剪切、持续拉伸和旧模型的极限"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -59,6 +59,36 @@
       "title": "第九章　支配超体积能衡量什么"
     },
     {
+      "id": "anchored-hypervolume-and-finite-point-placement",
+      "title": "第十章　前沿上只能留几个点，应该把它们放在哪里",
+      "file": "10_anchored_hypervolume_and_finite_point_placement.md"
+    },
+    {
+      "id": "asymptotic-hypervolume-loss-and-slope-density",
+      "title": "第十一章　点多起来以后，哪里应该排得更密",
+      "file": "11_asymptotic_hypervolume_loss_and_slope_density.md"
+    },
+    {
+      "id": "gradient-hulls-and-pareto-stationarity",
+      "file": "12_gradient_hulls_and_pareto_stationarity.md",
+      "title": "第十二章　梯度意见不一致时，怎样找到共同下降方向"
+    },
+    {
+      "id": "common-armijo-descent-and-stationarity-certificates",
+      "file": "13_common_armijo_descent_and_stationarity_certificates.md",
+      "title": "第十三章　每步都下降，离 Pareto 临界点还有多远"
+    },
+    {
+      "id": "convex-common-descent-and-full-sequence-convergence",
+      "file": "14_convex_common_descent_and_full_sequence_convergence.md",
+      "title": "第十四章　凸目标的共同下降与全列收敛"
+    },
+    {
+      "id": "multiobjective-merit-gap-and-convergence-rates",
+      "file": "15_multiobjective_merit_gap_and_convergence_rates.md",
+      "title": "第十五章　共同改善缺口与凸问题的迭代速率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

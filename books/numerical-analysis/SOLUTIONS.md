@@ -850,3 +850,334 @@ $$
 式（10.6）除了特定的嵌套网格，还用到一个已知的 $2j+2$ 阶导数上界。如果 $X$ 包含某个可计算的 $R_{r,j}$ 的全部节点，那么 $|X|\ge n_r+1\ge 2^r+1\ge j+2$，所以 $P$ 的次数至少 $2j+4$，$P^{(2j+2)}$ 不恒为零，$\|f_L^{(2j+2)}\|_\infty$ 随 $L$ 无界。此族因此不能共用式（10.6）中的一个固定 $M$；仅靠取样也无法验证这样的共同上界。
 
 </div>
+
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** $\operatorname{Re}\cos(x+iy)=\cos x\cosh y$，所以 $M_a=e^{\cosh a}$，在 $x=0$ 取到。选择 $a=\log N$ 后，式（11.2）给
+$$
+|Q_N-\mathcal I f|\le \frac{2e^{(N+1/N)/2}}{N^N-1}
+ \le 4e^{1/4}(e^{1/2}/N)^N .
+$$
+最后用了 $N\ge2$，因此 $N^N-1\ge N^N/2$ 且 $1/(2N)\le1/4$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 积分平均为零。写 $f(x)=\operatorname{Im}(e^{i\varphi}e^{ikx})$，有限等比和说明 $N\nmid k$ 时 $Q_N=0$，对每个 $\theta$ 都精确；$N\mid k$ 时 $Q_N=\sin(k\theta+\varphi)$，只在 $k\theta+\varphi$ 是 $\pi$ 的整数倍时精确。对三角多项式，由线性性，阶数小于 $N$ 时每个非零模式都不是 $N$ 的倍数，其贡献全部正确消掉了。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 合并式（11.1）中的正负频率，误差为 $2\sum_{\ell\ge1} r^{\ell N}\cos(\ell\pi/2)$。奇数 $\ell$ 都消失，偶数 $\ell=2j$ 给符号 $(-1)^j$，故
+$$
+Q_N(f_r;\pi/(2N))-1=2\sum_{j\ge1}(-r^{2N})^j
+                     =-\frac{2r^{2N}}{1+r^{2N}}<0 .
+$$
+零偏移误差为正且同阶于 $r^N$，这里则同阶于 $r^{2N}$，是第一组混叠频率消失后的结果。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 命题 11.4 的均方是 $2\sum_{\ell\ge1}r^{2\ell N}=2r^{2N}/(1-r^{2N})$，且每次误差期望为零。$m$ 次独立误差相加取均值时，所有不同次之间的乘积期望都为零，所以均方为单次值除以 $m$，即 $2r^{2N}/[m(1-r^{2N})]$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 对给定的 $N$ 取 $f(x)=\cos(2Nx)$。积分平均为零，两个无偏移网格上的每个读数却均为一，所以它们给出相同的错误答案。式（11.1）解释为 $2N$ 次频率同时是 $N$ 与 $2N$ 的倍数。式（11.2）是针对固定被积函数与它的解析界 $M_a$ 的；这里 $M_a=\cosh(2Na)$，随所选函数的频率变大。若固定此 $f$，用超过 $2N$ 个点立刻精确，并未违反收敛结论。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 换元得 $I(C_k)=\int_0^\pi\cos(k\theta)\sin\theta\,d\theta$。奇数 $k$ 时依 $\theta\mapsto\pi-\theta$ 变号，积分是零；偶数 $k$ 时，用积化和差得
+$$
+I(C_k)=\tfrac12\int_0^\pi
+ [\sin((1+k)\theta)+\sin((1-k)\theta)]d\theta
+ =\frac1{1+k}+\frac1{1-k}=\frac2{1-k^2}.
+$$
+该式包括 $k=0$。Chebyshev 正交性使用权 $(1-x^2)^{-1/2}$，换元后恰消去 $\sin\theta$；这里是等权积分，所以正交关系不能直接套用。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** 椭圆必须在实极点左侧，即 $(\rho+\rho^{-1})/2<5/4$，解得 $1<\rho<2$；等号时极点已在边界而不满足假设。$\rho=3/2$ 的最右位置是 $(3/2+2/3)/2=13/12$，所以整个边界 $|5/4-z|\ge 5/4-13/12=1/6$，可取 $M=6$。式（12.2）给误差不超过 $144(2/3)^{2n}$。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 一个高斯点在零，权重为二，故直接积分给误差 $\log((a+1)/(a-1))-2/a$。用（12.3）时 $\pi_1(x)=x$，且
+$$
+\frac{x^2}{a-x}=\frac{a^2}{a-x}-a-x .
+$$
+将右侧等式在 $[-1,1]$ 积分除以 $a^2$，结果恰为直接所得。因为（12.3）的分母正且非负的分子并非恒零，误差严格为正。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 写 $E_n(a)=\pi_n(a)^{-2}\int_{-1}^1\pi_n(x)^2/(a-x)\,dx$。在 $a>1$，$\pi_n(a)$ 是 $n$ 个正且严格增加的因子 $a-x_i$ 的乘积，故其倒数平方的导数严格为负。积分中的因子 $1/(a-x)$ 的导数也严格为负；对任一点 $a>1$ 可在有正距离的紧邻域内作积分微分，得到 $E'_n(a)<0$。另一方面 $\pi_n(a)/a^n\to1$，且 $a/(a-x)\to1$ 在区间上一致成立，故 $a^{2n+1}E_n(a)\to\int_{-1}^1\pi_n(x)^2 dx$。最后求积是有限带权和，微分可逐项进行，所以 $I((a-x)^{-2})-Q_n^{\mathrm G}((a-x)^{-2})=-E'_n(a)>0$。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 左半区间写 $x=(t-1)/2$，新极点在 $2a+1$；右半区间写 $x=(t+1)/2$，新极点在 $2a-1$。若记 $R(v)=v+\sqrt{v^2-1}$（$v>1$），两段的上限分别为 $R(2a+1),R(2a-1)$。因为 $2a-1>a$ 且 $R$ 递增，两段的上限都大于原 $R(a)$。但分段使用的是 $2n$ 个点；单段使用同样点数时多项式精确次数提升为 $4n-1$，解析因子也从 $\rho^{-2n}$ 变为 $\rho^{-4n}$。实际界还含所选椭圆上的 $M$ 及半区间尺度，不能只凭椭圆参数上限比较两种误差。
+
+</div>
+
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** $x=t^2$ 给 $dx=2t\,dt$，所以当 $t>0$ 时变换后的被积函数为 $2(1+t^2)$，端点按连续性取值。积分是 $2+2/3=8/3$。$2(1+t^2)$ 的四次导数为零，或者直接用 Simpson 对三次及以下多项式的精确性，知任何偶数分段的复合 Simpson 网格在精确算术下都给出这个值。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** $\nu=p/4-1$。要它为非负整数，当且仅当 $p$ 为四的正倍数，最小 $p=4$，其 $\nu=0$。若只用 $\nu\ge4$ 的条件，则需 $p/4-1\ge4$，最小 $p=20$。前者利用指数恰好成了整数，零次幂已光滑；后者即使指数不是整数，也要求它足够大以便求完四次导数。两者是不同的充分条件。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 把积函数分成 $x^{-1/3}\log x$ 与 $x^{2/3}\log x$，按对参数求导的积分式，分别得到 $-1/(2/3)^2=-9/4$ 与 $-1/(5/3)^2=-9/25$。相加得 $-261/100$。对一般 $v$，减去 $m$ 项后，余项因子是 $x^{m-1/3}\log x$，其余因子在 $v$ 足够光滑时属于 $C^4$。充分条件 $m-1/3>4$ 给最小整数 $m=5$。这个数是对一般余项的保证；给定多项式若余项提前为零，不需要减那么多。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 左侧取 $x=t^2/2$，$dx=t\,dt$，得到 $\sqrt2(1-t^2/2)^{-2/3}$，在两个端点分别为 $\sqrt2,2^{7/6}$。右侧反向取 $1-x=t^3/2$，使 $|dx|=3t^2dt/2$，得到 $3\cdot2^{-1/3}(1-t^3/2)^{-1/2}$，在两个端点分别为 $3\cdot2^{-1/3},3\cdot2^{1/6}$。右半段积分反向后仍为从零到一；两个新被积函数的分母底数都不小于 $1/2$，所以均没有端点奇异。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 将展开逐项积分，
+$$
+\int_0^h x^{-2/3}(2-3x+O(x^2))\,dx
+=6h^{1/3}-\tfrac94h^{4/3}+O(h^{7/3}).
+$$
+若另一段完全精确，这就是原积分减近似值的误差。将它除以 $h$，首项是 $6h^{-2/3}$，趋于无穷，因此不能把这个截断误差界成 $O(h)$。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** $\alpha=\beta=-1/2$、$w=1$，故 $g(t)=(\pi/2)\cosh t/\cosh((\pi/2)\sinh t)$。另取 $x=\sin\theta$，其中 $-\pi/2<\theta<\pi/2$，则 $dx=\cos\theta\,d\theta$ 且 $\sqrt{1-x^2}=\cos\theta$，所以原积分为 $\pi$。在实轴上 $\cosh y\ge e^{|y|}/2$，且 $|y|=(\pi/2)|\sinh t|$ 在两端是 $e^{|t|}$ 的同阶量，故 $g(t)$ 被常数乘 $e^{|t|}\exp(-B_0 e^{|t|})$ 控制；稍微减小正数 $B_0$ 即可吸收第一个因子，得到双指数衰减。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 在 $z=\pm i\pi/2$ 时，$\sinh z=\pm i$，故 $\cosh((\pi/2)\sinh z)=\cosh(\pm i\pi/2)=0$；分子中的 $\cosh z$ 也为零。然而内层 $y(z)=(\pi/2)\sinh z$ 在该点满足 $y'=0,y''\ne0$，而 $\cosh y$ 在 $y=\pm i\pi/2$ 处是简单零，所以复合分母在 $z$ 中有二阶零，分子 $\cosh z$ 只是简单零。譬如练习 14.1 的被积函数就有边界极点。即使某些参数恰使奇点可消，直接取 $d=\pi/2$ 仍失去一般的无零与统一尾估计（因为 $\cos d=0$），故本章证明只用严格内缩的条带。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 对实 $t$，记 $y=(\pi/2)\sinh t$，则 $\log g(t)=\log(\pi/2)+\log\cosh t-\log\cosh y$。对任意实数 $s$，
+$$
+\log\cosh s=|s|+\log(1+e^{-2|s|})-\log2 .
+$$
+将这两个 $\log\cosh$ 都按右式求值，指数里的参数都是非正的；若需要原值，最后再对 $\log g(t)$ 取指数。极端尾部小到表示不了时直接舍为零，也不会出现一个端点奇异值与一个零 Jacobian 相乘。这里的改写先在解析式里合并了那两个因子，始终不必形成舍入成 $\pm1$ 的新节点。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 若 $2\pi d/h\ge\log(1+4M_d/\varepsilon)$，则第一项不超过 $\varepsilon/2$；$M_d=0$ 时第一项直接为零。记 $U=\max(1,\log(4A/\varepsilon))$。选
+$$
+N\ge\max\left(1,\left\lceil h^{-1}\log(U/B)\right\rceil\right)
+$$
+便有 $B e^{Nh}\ge U\ge1$。因此第二项至多是 $2A e^{-U}\le\varepsilon/2$。这对条件并不是最优选取，但分别控制了有限步长和删去尾项的两个误差来源。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 若 $\alpha=\beta$，原权重 $(1-x)^\alpha(1+x)^\alpha$ 是偶函数，乘 $x$ 后为奇函数，所以积分为零。在（14.1）中，$y(t)$ 与 $\tanh y(t)$ 都奇，$\cosh t$、$\cosh y(t)$ 都偶，指数项 $e^{(\beta-\alpha)y(t)}=1$，故 $g$ 是奇函数。所有 $j,-j$ 项成对抵消，零点项也为零，任意对称截断均得到精确值零。若 $\alpha\ne\beta$，指数项通常不为偶函数，原权重也不再偶，奇性与成对抵消都没有保证。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1。** 线性振幅已被再现，故公式值就是实际积分。这里 $m=0,\ell=2,f_-=-1,f_+=3,z=\omega$，所以 $I_\omega(f)=2\operatorname{sinc}(\omega)-4i\operatorname{sinc}'(\omega)$。代入 $\operatorname{sinc}(\pi)=0$、$\operatorname{sinc}'(\pi)=-1/\pi$，得 $4i/\pi$。零频时表达式按连续延拓为二，与直接积分一致。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2。** 网格为 $x_j=j/8$。若 $\omega=16\pi$，所有样点都是 $e^{2\pi i j}=1$，直接梯形值为一；而真实积分 $(e^{16\pi i}-1)/(16\pi i)=0$。Filon 型规则积分的是精确的常振幅乘已知相位，所以也为零。换到 $32\pi$ 后样点改为 $e^{4\pi i j}=1$，真实积分仍有整数个周期而为零，三者的对比不变。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3。** $M=2$、区间长为一，$n$ 等分时第一条界是 $1/(6n^2)$。要它不超过 $10^{-4}$，需 $n\ge\sqrt{10000/6}$，取最小整数四十一。若 $|\omega|\ge200$，第二条界给 $4/\omega^2\le10^{-4}$，不再限制分段数，连一段也有这个绝对误差保证。这不是说低频时一段也够。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4。** 插值线为 $p(x)=x$。因 $e^{i\omega}=1$，分部积分给 $\int_0^1e^{i\omega x}dx=0$，再得
+$$
+Q_\omega=\int_0^1 x e^{i\omega x}dx=\frac1{i\omega},\qquad
+I_\omega(f)=\frac1{i\omega}-\frac{2}{(i\omega)^2}.
+$$
+因此实际误差为正实数 $2/\omega^2$，而定理的通用高频上界是 $4/\omega^2$。上界多出一倍并不矛盾，它没有利用振幅二阶导数为常数且此频率下整周期平均为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5。** 取 $s=\log(1+x)$，则 $ds=dx/(1+x)$，积分区间变成 $[0,1]$。振幅变为常数一，任意一个线性插值段都精确再现它。因此答案为 $(e^{i\omega}-1)/(i\omega)$ 当 $\omega\ne0$，而 $\omega=0$ 时为一。无需另对原来 $x$ 网格上的快速振荡取样。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1。** $A=1,B=2,\kappa=1$，整线主项为 $e^{i\pi/4}\sqrt{2\pi/\omega}$，余项的绝对值不超过 $(2/\omega)(1+1/2)=3/\omega$。相位反号是把整个积分取复共轭，所以主项变为 $e^{-i\pi/4}\sqrt{2\pi/\omega}$，绝对误差界不变。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2。** $\phi'(x)=-4(x-1)$，所以驻点为一，$\phi(1)=3$、$\phi''(1)=-4$，是向下弯的非退化极大。$f(1)=2$，在定理中代入得到
+$$
+e^{3i\omega-i\pi/4}\sqrt{2\pi/\omega}.
+$$
+放大因子中的 $2$ 来自振幅，而 $\sqrt{|\phi''(1)|}=2$ 由变量缩放产生，二者恰抵消。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3。** 仿射振幅被完全再现，所以实际积分正是
+$$
+3F_{1,\omega}(1,2)+2\frac{e^{2i\omega}-e^{i\omega/2}}{i\omega}.
+$$
+在对称区间内，二次相位的指数对 $u$ 为偶，乘上 $2u$ 变奇，积分为零。同样，公式中线性项的两个端点指数会恰好相等。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4。** 在零处函数值和一阶导数都为零，拟合规则输出零。由 $M=2,A=B=1$，误差界是 $\min(2/3,4/\omega)$。实际积分把一个 $u$ 吸入相位导数后成为
+$$
+J_\omega=\frac{2e^{i\omega/2}-F_{1,\omega}(1,1)}{i\omega}.
+$$
+命题 16.1 给 $F_{1,\omega}(1,1)=O(\omega^{-1/2})$，所以这里首个非零项是 $2e^{i\omega/2}/(i\omega)$，余项为 $O(\omega^{-3/2})$。驻点振幅为零，原来的 $\omega^{-1/2}$ 主项确实消失；本题剩下的是端点项。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5。** 被积函数为偶，令 $v=\omega x^4$，有
+$$
+\int_{-1}^1e^{i\omega x^4}\,dx
+=\tfrac12\omega^{-1/4}\int_0^\omega v^{-3/4}e^{iv}\,dv .
+$$
+对任意 $\eta>0$，带衰减积分 $\int_0^\infty v^{-3/4}e^{-(\eta-i)v}\,dv=\Gamma(1/4)(\eta-i)^{-1/4}$，由正实参数的 Gamma 积分解析延拓得到。在 $[R,\infty)$ 上分部积分，尾部绝对值不超过 $2R^{-3/4}$，这个界对 $\eta\ge0$ 一致，因为 $|\eta-i|\ge1$；零附近的 $v^{-3/4}$ 可积。故可令 $\eta\downarrow0$，并以误差 $O(\omega^{-3/4})$ 将上限 $\omega$ 送到无穷。主项是 $\Gamma(1/4)e^{i\pi/8}\omega^{-1/4}/2$，原积分的余项为 $O(\omega^{-1})$。这里相位二阶导数在驻点为零，缩放应为 $x$ 乘 $\omega^{1/4}$，与二次驻点的 $\sqrt\omega$ 缩放不同。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 对 $x^2$，一个宽度 $h$ 的梯形值比该区间真积分多出 $h^3/6$（平移后常数和一次项精确，二次项在 $[0,h]$ 上是 $h^3/2-h^3/3$）。合计 $1/h$ 个区间，得 $Q_\ell g=1/3+4^{-\ell}/6$，包括 $\ell=0$ 的 $1/2$。于是 $\Delta_\ell g=-4^{-\ell}/2$ 对 $\ell\ge1$ 成立。因为 $\|g''\|_\infty=2$，(17.2) 的上界恰为 $4^{-\ell}/2$，等号成立。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 由前题，一维 $\Delta_0,\Delta_1,\Delta_2$ 作用于 $x^2$ 分别得 $1/2,-1/8,-1/32$。于是 $S_0=1/4$，$S_1=1/4+2(1/2)(-1/8)=1/8$，而
+$$
+S_2=\frac18+2(1/2)(-1/32)+(-1/8)^2=\frac7{64}.
+$$
+真值为 $1/9$；$S_0,S_1$ 大于它，$S_2$ 小于它。这说明即便每个一维梯形公式都从上方逼近，按层组合的二维公式也不必从同一侧逼近。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 逐项展开六个 $\Delta_i\otimes\Delta_j$（$i+j\le2$），合并后得
+$$
+S_2=Q_2\otimes Q_0+Q_1\otimes Q_1+Q_0\otimes Q_2
+-Q_1\otimes Q_0-Q_0\otimes Q_1.
+$$
+三档一维端点权重为 $1/2,1/4,1/8$，所以二维角点系数为 $1/16+1/16+1/16-1/8-1/8=-1/16$。取 $f(x,y)=\max(0,1-8(x+y))$，在角点取 $1$，在其余候选节点取 $0$，因为任一非原点候选点至少有一坐标不小于 $1/4$。故 $f$ 连续非负而 $S_2f=-1/16$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 出生层 $0,1,2,3$ 的一维节点数分别为 $2,1,2,4$。二维总层数恰为 $0,1,2,3$ 的新增块总大小依次为 $4$、$2\cdot2\cdot1=4$、$2\cdot2\cdot2+1=9$、$2\cdot2\cdot4+2\cdot1\cdot2=20$。故 $N_1=8,N_2=17,N_3=37$。在 $L=1$，四个角的权重相消，四条边的中点各权重 $1/4$，由式 $S_1=Q_1\otimes Q_0+Q_0\otimes Q_1-Q_0\otimes Q_0$ 可逐点核对，故只有四个非零权节点。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 令 $f_\epsilon(x,y)=\epsilon^2\cos((x-y)/\epsilon)$，$0<\epsilon\le1$。任取总阶 $k\le2$ 的偏导，每次微分只带一个 $\pm1/\epsilon$，绝对值至多 $\epsilon^{2-k}\le1$。但混合四阶导为 $\epsilon^{-2}\cos((x-y)/\epsilon)$，在 $x=y$ 上模为 $\epsilon^{-2}$。因此普通 $C^2$ 的范数不能统一控制定理 17.1 用到的 $M$；不能以它直接替换混合导数假设并保留同一证明与误差界。这不等于断言这些具体函数每次实际误差都达到该上界。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 截断条件为 $2\ell_1+3\ell_2\le6$。当 $\ell_2=0$，第一轴为 $0,1,2,3$；当 $\ell_2=1$，第一轴为 $0,1$；当 $\ell_2=2$，第一轴只有 $0$。按出生块计数，
+$$
+N_L=2(2+1+2+4)+1(2+1)+2\cdot2=25.
+$$
+同样允许第一轴到三层的等总层数网格使用 $\ell_1+\ell_2\le3$，由习题 17.4 有 $37$ 个候选节点。这里少了十二个候选节点；比较的是同一最细第一轴，并非保证两种输出在任意给定函数上的实际误差相同。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 这里 $w=(3,3,6)$，$s_*=2$、$w_*=3$、$\beta=2/3$、$m=2$。式 (18.3) 给成本 $O(2^{L/3}(1+L))$，误差上界为 $O(A2^{-2L/3}(1+L))$。按节点预算得到 $O(A N^{-2}(1+\log N)^3)$，因为 $(s_*+1)(m-1)=3$。第三轴在误差快组中带 $s_3-\beta w_3=5-(2/3)6=1$，其求和因子为 $\sum_{\ell_3\ge0}2^{-\ell_3}=2$，不再额外产生一个增长的层数因子。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 在横向零层，$Q_0|x-1/3|=(1/3+2/3)/2=1/2$；正层因函数 Lipschitz 常数为一，(17.1) 给 $|\Delta_{\ell_1}| \le (1/2)2^{-\ell_1}$（此处算子作用在 $|x-1/3|$ 上）。纵向零层 $Q_0 y^2=1/2$，正层由习题 17.1 有 $|\Delta_{\ell_2}(y^2)|=(1/2)4^{-\ell_2}$。因 $f$ 是两方向函数的乘积，两个线性求值算子的结果相乘，故 $|\Delta_{\boldsymbol\ell} f|\le \frac14\,2^{-\ell_1-2\ell_2}$ 对全部层号成立。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 取这些固定层使用的节点之并 $P$，它是有限集。在立方体内选一点不属于 $P$，再取一颗完全位于内部且不交 $P$ 的小球。选择支撑在该球内、非负非零的光滑隆起 $g$。所有用到的采样值均为零，故所有计算出的层差为零，而 $\int g>0$。对任意尺度 $c>0$，$cg$ 的全部观测仍为零，积分却可以任意大或任意接近零；因此这些记录既不能给统一有限的绝对误差上界，也不能给一个固定因子的正积分范围。使用已知混合界会限制允许缩放和漏采的大小，信息来源并不相同。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 写 $j=\ell_2$。当 $0\le j\le K$，条件为 $\ell_1>2K-2j$，一维的尾和是 $\sum_{\ell_1>2K-2j}2^{-\ell_1}=2^{-2K+2j}$。再乘 $2^{-3j}$ 加总，得到 $2^{-2K}\sum_{j=0}^K2^{-j}=2^{-2K}(2-2^{-K})$。当 $j>K$，所有 $\ell_1$ 都被排除，贡献
+$$
+\left(\sum_{\ell_1\ge0}2^{-\ell_1}\right)
+\sum_{j>K}2^{-3j}=\frac27\,2^{-3K}.
+$$
+总和为 $2^{1-2K}-\frac57\,2^{-3K}$。主衰减因子 $2^{-2K}=2^{-L/2}$ 与 (18.3) 的 $\beta=1/2$、$m=1$ 一致；所求是误差包络的和，并不意味着实际层差同号或取得这些上界。
+
+</div>

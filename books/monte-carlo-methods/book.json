@@ -64,6 +64,46 @@
       "title": "第十章　比较两个模拟，哪些随机数该共用"
     },
     {
+      "id": "random-single-level-debiasing",
+      "file": "11_random_single_level_debiasing.md",
+      "title": "第十一章　只做随机选中的一层，怎样估计无限层的总和"
+    },
+    {
+      "id": "coupled-random-truncation",
+      "file": "12_coupled_random_truncation.md",
+      "title": "第十二章　算过的粗层不丢掉：随机在哪里停"
+    },
+    {
+      "id": "reversible-chain-variance-and-poisson-control",
+      "file": "13_reversible_chain_variance_and_poisson_control.md",
+      "title": "第十三章　沿同一条链取平均，哪些波动会被放大"
+    },
+    {
+      "id": "regenerative-monte-carlo-errors",
+      "file": "14_regenerative_monte_carlo_errors.md",
+      "title": "第十四章　每次回到同一个状态，能否重新计算抽样误差"
+    },
+    {
+      "id": "bootstrap-particle-filter-and-unbiased-normalizer",
+      "file": "15_bootstrap_particle_filter_and_unbiased_normalizer.md",
+      "title": "第十五章　用会复制的粒子跟踪看不见的状态"
+    },
+    {
+      "id": "particle-error-propagation-and-relative-variance",
+      "file": "16_particle_error_propagation_and_relative_variance.md",
+      "title": "第十六章　粒子滤波每天都不太错，累计似然为什么还会不准"
+    },
+    {
+      "id": "particle-backward-smoothing-and-genealogy",
+      "file": "17_particle_backward_smoothing_and_genealogy.md",
+      "title": "第十七章　粒子滤波看着很稳，为什么回头一查祖先只剩几条"
+    },
+    {
+      "id": "conditional-smc-and-particle-gibbs",
+      "file": "18_conditional_smc_and_particle_gibbs.md",
+      "title": "第十八章　保留一条旧轨迹，怎样用粒子做出精确的 Gibbs 更新"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

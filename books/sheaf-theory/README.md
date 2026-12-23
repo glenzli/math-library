@@ -17,8 +17,38 @@
 11. [Grothendieck 站点](11_grothendieck_sites.md)把覆盖改用筛描述，证明覆盖族判据与两次 plus 的层化。
 12. [下降与站点比较](12_descent_and_comparison.md)用连续满射计算可表层的粘合，证明稠密全子范畴上的比较定理。
 13. [几何态射与空间值下降](13_geometric_morphisms_and_space_valued_descent.md)证明层化保持有限极限，检验基变换比较，利用线丛的同构数据进入空间值下降。
+14. [有限偏序的层与逐点图](14_alexandrov_sheaves_as_diagrams.md)用上闭拓扑识别茎与系数图，构造基本投射与内射。
+15. [严格链分解与有限层上同调](15_poset_chain_resolution_and_sheaf_cohomology.md)用链的末点收缩证明投射分解，显式计算非恒定系数。
+16. [忠实平坦换底为什么不会遮住正合性的缺口](16_faithful_flatness_and_amitsur_exactness.md)
+17. [有了重叠上的同构，原来的模能不能造出来](17_effective_descent_of_modules.md)
+18. [换底以后，上同调何时仍是原来的张量](18_flat_base_change_and_principal_fiber_sequence.md)
+19. [对两套覆盖分别取差分，怎样得到乘积上同调](19_cech_double_complex_and_kunneth_over_fields.md)
+20. [图上的构造层：每条边的两端各有一张映射](20_constructible_graph_sheaves_and_cellular_resolution.md)
+21. [绕一圈回来：生成树、单值群与扭曲上同调](21_graph_local_systems_and_monodromy.md)
+22. [把线丛留下来：乘法群作用的商栈](22_line_torsors_and_quotient_stack_points.md)
+23. [加权射影栈：坐标可以归一，标架却未必唯一](23_weighted_projective_stack_charts_and_stabilizers.md)
+24. [沿除子取根：归一覆盖与稳定子](24_root_stacks_along_divisors_and_inertia.md)
+25. [根栈上的线丛：稳定子权何时看得见](25_root_stack_picard_and_weight_zero_descent.md)
+26. [商栈的直像为什么是取不变量](26_quotient_stack_invariants_and_reynolds_projection.md)
+27. [同样是秩 p，为什么 μₚ 与常值循环群的上同调不同](27_diagonalizable_stabilizers_and_modular_classifying_cohomology.md)
+28. [射影直线的对角线为何只需要两个线丛](28_projective_line_diagonal_and_two_line_bundle_resolution.md)
+29. [两条箭头怎样编码射影直线的相干层](29_kronecker_modules_and_projective_line_derived_equivalence.md)
 
 [习题解答](SOLUTIONS.md)逐题给出计算与论证。用 [阅读清单](book.json) 打开本册，可在题面与解答之间往返。
+
+忠实平坦的仿射覆盖留到第十六、十七章：用 Amitsur 复形恢复原模，并把带余循环的模真正下降。
+
+第十八、十九章保留计算上同调的 Čech 复形来做换底与乘积：先定位非平坦纤维新出现的截面，再由两套覆盖的双复形证明域上的 Künneth 公式。
+
+第二十、二十一章在真实拓扑图上用双端点图表分类构造层，并用闭区间无环分解及生成树消元计算局部系统的扭曲上同调。
+
+第二十二章把忠实平坦模下降用于线丛标架与加权坐标并恢复普通射影空间；第二十三章由 fppf 取根覆盖证明加权射影栈的开图，算出其稳定子和普通坐标所遗失的对称。
+
+第二十四章把取根搬到带截面的线丛，构造除子根栈并辨认无穷小稳定子；第二十五章用分次模证明零权线丛正好能下降，并算出根栈的整 Picard 群。
+
+第二十六章用 Reynolds 平均计算有限仿射商栈的直像、投影公式与下降边界；第二十七章在正特征并排比较对角化稳定子与常值循环群，计算两者分类栈的导出不变量。
+
+第二十八章分解射影直线的对角线，用两条线丛恢复任意相干层；第二十九章把这两个生成对象变成有两条箭头的有限模，并逐步证明导出等价。
 
 ## 阅读入口
 

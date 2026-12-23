@@ -59,6 +59,46 @@
       "title": "第九章　把长周期分段：多段打靶的线性系统"
     },
     {
+      "id": "fold-of-cycles-and-augmented-return-equations",
+      "file": "10_fold_of_cycles_and_augmented_return_equations.md",
+      "title": "第十章　两条周期轨道怎样在一个折点相遇"
+    },
+    {
+      "id": "scalar-flip-and-period-doubling",
+      "file": "11_scalar_flip_and_period_doubling.md",
+      "title": "第十一章　第一次返回不复原，第二次为什么会复原"
+    },
+    {
+      "id": "two-parameter-scalar-cusp-and-augmented-solver",
+      "file": "12_two_parameter_scalar_cusp_and_augmented_solver.md",
+      "title": "第十二章　两个折点在参数平面相见：标量尖点"
+    },
+    {
+      "id": "generalized-hopf-radial-model-and-cycle-fold",
+      "file": "13_generalized_hopf_radial_model_and_cycle_fold.md",
+      "title": "第十三章　三次项失效时，新生的两条周期轨道怎样折叠"
+    },
+    {
+      "id": "cubic-map-invariant-circle-and-resonance",
+      "file": "14_cubic_map_invariant_circle_and_resonance.md",
+      "title": "第十四章　一对乘子穿过单位圆，固定点旁能长出什么"
+    },
+    {
+      "id": "circle-rotation-numbers-and-frequency-locking",
+      "file": "15_circle_rotation_numbers_and_frequency_locking.md",
+      "title": "第十五章　圆上每步转得不一样，平均转速为何仍存在"
+    },
+    {
+      "id": "rational-resonance-tongues-and-fourier-averages",
+      "file": "16_rational_resonance_tongues_and_fourier_averages.md",
+      "title": "第十六章　为什么有的锁频区间只在二阶才看得见"
+    },
+    {
+      "id": "locking-edge-bottlenecks-and-rotation-scaling",
+      "file": "17_locking_edge_bottlenecks_and_rotation_scaling.md",
+      "title": "第十七章　走出锁频区间，为什么转速只按平方根抬升"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

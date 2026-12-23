@@ -54,6 +54,46 @@
       "title": "第八章　观察有成本：凹包络与双侧停止阈值"
     },
     {
+      "id": "prophet-half-bound-for-independent-observations",
+      "file": "09_prophet_half_bound_for_independent_observations.md",
+      "title": "第九章　顺序看数据，只用一个阈值也能得到先知的一半"
+    },
+    {
+      "id": "full-information-best-choice-thresholds",
+      "file": "10_full_information_best_choice_thresholds.md",
+      "title": "第十章　当目标不是平均大，而是选中最大值"
+    },
+    {
+      "id": "multiple-stopping-and-marginal-rights",
+      "file": "11_multiple_stopping_and_marginal_rights.md",
+      "title": "第十一章　可以选不止一次时，每个名额值多少"
+    },
+    {
+      "id": "martingale-duality-for-multiple-stopping",
+      "file": "12_martingale_duality_for_multiple_stopping.md",
+      "title": "第十二章　多次选择的鞅上界：罚在还没看到的那一步"
+    },
+    {
+      "id": "discounted-occupation-and-linear-duality",
+      "file": "13_discounted_occupation_and_linear_duality.md",
+      "title": "第十三章　从停止规则到流量平衡：折扣占用量与线性规划对偶"
+    },
+    {
+      "id": "irreducible-chains-and-vanishing-discount",
+      "file": "14_irreducible_chains_and_vanishing_discount.md",
+      "title": "第十四章　几乎不折扣时，该等到哪一刻：有限链的首达时间展开"
+    },
+    {
+      "id": "belief-state-stopping-and-piecewise-linear-values",
+      "file": "15_belief_state_stopping_and_piecewise_linear_values.md",
+      "title": "第十五章　真实状态看不见，什么时候还值得再测一次"
+    },
+    {
+      "id": "bayesian-binary-sequential-tests-and-thresholds",
+      "file": "16_bayesian_binary_sequential_tests_and_thresholds.md",
+      "title": "第十六章　多看一条信号要付费，后验走到哪里就该下结论"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

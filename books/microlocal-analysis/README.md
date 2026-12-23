@@ -15,6 +15,14 @@
 7. [微分方程能在哪些方向排除奇性](07_constant_coefficient_microlocal_ellipticity.md)
 8. [算子可以看得很远，奇性为什么仍留在原处](08_pseudodifferential_symbols_and_pseudolocality.md)
 9. [一个断面随流移动时，原来的奇性朝哪里去](09_wavefront_pullback_and_transport_propagation.md)
+10. [两个奇性相遇，什么时候仍能相乘](10_wavefront_products_and_opposite_directions.md)
+11. [沿一条方向积分，会留下哪些奇性](11_fiber_integration_and_wavefront_pushforward.md)
+12. [振荡最剧烈时，为什么反而只剩几个点](12_one_dimensional_stationary_phase_and_fresnel_factor.md)
+13. [两个驻点合并时，Airy 尺度从哪里来](13_cubic_stationary_points_and_airy_scaling.md)
+14. [先乘局部系数，再滤波，会多出什么](14_symbol_composition_with_localized_coefficients.md)
+15. [把椭圆方程倒过来，剩下的误差能压到多低](15_finite_elliptic_parametrices_and_local_regularity.md)
+16. [一个鞍点同时向上和向下弯，振荡留下什么](16_multidimensional_stationary_phase.md)
+17. [驻点连成一片，为什么只按法向维数衰减](17_morse_bott_clean_stationary_phase.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -22,4 +30,8 @@
 
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
-第六章直接从 Fourier 变换核对曲面密度与跨面的跳跃为何只带法向奇性；第七章证明常系数微分算子的逐方向椭圆正则性。第八章把次序估计推广到有位置依赖的符号，第九章证明波前的换坐标法则，并沿输运流追踪奇性。一般符号合成、椭圆参数子和非输运主型的传播可接着阅读。
+第六章直接从 Fourier 变换核对曲面密度与跨面的跳跃为何只带法向奇性；第七章证明常系数微分算子的逐方向椭圆正则性。第八章把次序估计推广到有位置依赖的符号，第九章证明波前的换坐标法则，并沿输运流追踪奇性。第十章用频率卷积证明分布乘积的反向波前判据；第十一章从 Fourier 切片证明正合投影的波前包含，并计算曲线投影的尖峰。一般符号合成、椭圆参数子和非输运主型的传播可接着阅读。
+
+第十四章用右乘系数的 Fourier 卷积给出有限符号合成和交换子余项；第十五章逐阶构造左椭圆参数子，并用嵌套窗证明光滑变系数方程的内部 Sobolev 正则性。
+
+第十六章从带符号的二次相位推到多维驻相；第十七章沿临界集积分，把衰减幂次与相位系数归给非退化的法向方向。

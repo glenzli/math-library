@@ -64,6 +64,36 @@
       "file": "10_definite_pencils_and_inertia_certificates.md"
     },
     {
+      "id": "componentwise-linear-enclosures-and-weighted-bounds",
+      "title": "第十一章　逐分量线性围界：一行放大，整个系统仍可收缩",
+      "file": "11_componentwise_linear_enclosures_and_weighted_bounds.md"
+    },
+    {
+      "id": "inexact-refinement-and-fresh-residual-certificates",
+      "title": "第十二章　非精确迭代修正：误差如何积累，最后怎样验收",
+      "file": "12_inexact_refinement_and_fresh_residual_certificates.md"
+    },
+    {
+      "id": "certified-exponential-and-scaling-squaring",
+      "file": "13_certified_exponential_and_scaling_squaring.md",
+      "title": "第十三章　矩阵指数算出来之后，怎样给每次平方留误差预算"
+    },
+    {
+      "id": "lyapunov-residuals-and-uniform-decay-certificates",
+      "file": "14_lyapunov_residuals_and_uniform_decay_certificates.md",
+      "title": "第十四章　一个能量矩阵，怎样认证所有时刻的衰减"
+    },
+    {
+      "id": "bernstein-convex-hull-and-subdivision-bounds",
+      "file": "15_bernstein_convex_hull_and_subdivision_bounds.md",
+      "title": "第十五章　不漏掉采样点之间：用 Bernstein 系数围住多项式"
+    },
+    {
+      "id": "bernstein-descartes-and-rational-root-isolation",
+      "file": "16_bernstein_descartes_and_rational_root_isolation.md",
+      "title": "第十六章　从系数变号数出真根：Bernstein 实根隔离"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

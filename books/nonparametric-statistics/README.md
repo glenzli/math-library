@@ -16,6 +16,23 @@
 8. [最近邻密度、覆盖概率与边界](08_nearest_neighbor_density_and_coverage.md)
 9. [正交级数密度、整体风险和非负投影](09_orthogonal_series_density_and_projection.md)
 10. [最小二乘密度选型与独立验证](10_least_squares_density_selection_and_holdout.md)
+11. [密度边界核与反射修正](11_boundary_kernel_density_and_reflection.md)
+12. [Lepski 点态带宽选择](12_lepski_pointwise_bandwidth_selection.md)
+13. [不是带宽选坏了：有些密度差异本来就难看见](13_two_point_lower_bounds_and_pointwise_density.md)
+14. [每个小格都难猜一点，整条曲线就不可能猜得太准](14_assouad_and_integrated_density_rates.md)
+15. [读数上下抖动时，怎样拟合一条不会下降的曲线](15_weighted_isotonic_regression_and_pava.md)
+16. [平台的位置不必预先知道，误差也能跟着平台变小](16_isotonic_adaptation_to_constant_blocks.md)
+17. [曲线不必穿过每次读数，怎样准确地惩罚弯曲](17_natural_cubic_smoothing_splines.md)
+18. [怎么选平滑程度，而不是只看哪条曲线贴得紧](18_smoothing_spline_risk_gcv.md)
+19. [频率一项项加进去，为什么整体误差反而会变大](19_gaussian_sequence_sobolev_minimax.md)
+20. [不是留或删两种选择，怎样把每个系数缩到合适大小](20_pinsker_linear_shrinkage_and_constants.md)
+
+21. [把仪器噪声从分布里拿掉，哪部分原本就看不见](21_density_deconvolution_identifiability.md)
+22. [反卷积时，最高的频率该留下多少](22_fourier_cutoffs_and_deconvolution_rates.md)
+23. [给整条经验分布一根误差带，而不是只保一个刻度](23_empirical_cdf_bands_and_exact_ks.md)
+24. [从分布误差带反读分位数，何时还能得到一根短区间](24_quantile_inversion_and_order_statistic_intervals.md)
+25. [估计能适应粗细，区间为什么不能总跟着缩短](25_honest_density_intervals_and_adaptation_limits.md)
+26. [偏差如果能在相邻尺度上看见，就可以给它留位置](26_adaptive_density_intervals_with_detectable_bias.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -26,3 +43,19 @@
 第三至六章处理从核回归到随机设计和带宽选择；第七、八章令窗口随样本位置自动开合，分别控制最近邻回归的偏差和密度估计中随机体积的误差。
 
 第九章为正交投影密度给出精确整体风险和非负修正，第十章从无偏留一评分走到独立验证的有限样本选择保证。
+
+第十一章比较核密度在边界的反射修正和单侧零矩；第十二章给出内点的 Lepski 带宽选择及有限网格点态误差界。
+
+第十三章用 Hellinger 两点方法给内点密度估计下界；第十四章用多个局部符号同时给下界，并与直方图对照，得到同一 Hölder 密度类的整体最优风险量级。
+
+第十五章从前缀残差推导加权保序最小二乘、相邻块合并和极大极小公式；第十六章用两侧部分和证明平台风险，并通过阶梯比较说明形状适应。
+
+第十七章把自然三次平滑样条从函数优化化为有限维粗糙度矩阵；第十八章用该矩阵比较固定设计风险、有效自由度、精确留一及广义交叉验证。
+
+第十九章由高斯序列的截断与多位符号先验证明 Sobolev 椭球上的极小极大风险阶；第二十章证明最优线性估计可对角化，求软截断权重、有限噪声的精确方程及渐近常数。
+
+第二十一章把已知独立测量误差下的总体识别与反演稳定性分开，比较孤立零点和整段零频带；第二十二章由截断 Fourier 反卷积的精确积分平方风险，得到常见噪声的风险上界，并给孤立零点下的频带裁切。
+
+第二十三章用逆变换把经验分布的统一偏差化成均匀样本，比较有限网格、DKW 与连续零假设的精确 KS 排序积分。第二十四章反演同时分位带，并从秩的二项规律给固定分位的精确区间及原子/平台边界。
+
+第二十五章把两点总变差方法用于统一覆盖的点值区间，表明即使在平坦密度上也无法无条件缩到较光滑类的长度。第二十六章在相邻尺度能显示偏差时构造有限样本自适应的点态区间，并直接控制平均长度。

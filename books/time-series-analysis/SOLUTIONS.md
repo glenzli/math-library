@@ -820,3 +820,553 @@ $$
 它与练习 12.2 在 $t=1$ 的值一致；一条链的终点波动在 $\sqrt n$ 尺度上消失，而另一条不消失。
 
 </div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 解答。** 对称性给均值和三阶矩均为零。二阶矩为 $2(1/6)3=1$，四阶矩为 $2(1/6)9=3$，所以 $\kappa=3-3=0$。二次型的期望与方差因此与标准高斯一致，但在一维取矩阵 $(1)$ 即见分布不同：$\xi^2$ 在零点有质量 $2/3$、在 $3$ 有质量 $1/3$，标准高斯的平方为连续的 $\chi^2_1$。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 解答。** 权重为 $w_1(0)=1$、$w_1(1)=1/2$，即 $A$ 对角为 $1/2$，两个跨项为 $1/4$。等概率符号下，$\widehat f_{2,1}(0)=1+\xi_0\xi_1/2$，取 $1/2,3/2$ 各一半，方差 $1/4$。改为正态后，$\kappa=0$，方差 $2\|A\|_F^2=2(2/4+2/16)=5/4$。差恰为对角平方的波动贡献：符号扰动的平方恒为 $1$，而正态扰动的平方不恒定。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 解答。** $J=1+1/2=3/2$，$J_1=1/2$。由一次系数重叠得 $\gamma(\pm1)=1/2$，其余非零滞后无重叠，所以 $\sum_h|h||\gamma(h)|=1$。平方偏差和方差上界分别为 $O(M^{-2})$ 与 $O(M/n)$。若 $M=\lfloor n^{1/4}\rfloor$，两项为 $O(n^{-1/2})$ 和 $O(n^{-3/4})$，取较慢的 $O(n^{-1/2})$。若阶为 $n^{1/3}$，两项均为 $O(n^{-2/3})$。这是上界的比较，不是两组实测误差的精确等式。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 解答。** 化开 $\operatorname{Var}(\xi^\top (B+C)\xi)$ 后减去两个单独方差再除以 $2$，所得就是协方差。Frobenius 平方的交叉项为 $2\operatorname{tr}(BC)$（$B,C$ 对称），对角平方的交叉项为 $2\sum_sB_{ss}C_{ss}$，故结果为 $2\sigma^4\operatorname{tr}(BC)+\kappa\sum_sB_{ss}C_{ss}$。即使两个二次型使用互相正交的投影，第一项为零时，第二项也未必为零。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 解答。** 标准白噪声下，协方差项除零滞后外的期望均为零，而零滞后平均期望为 $1$，所以 $\mathbb E\widehat f_X(\omega)=\mathbb ER^2=5/2$，在每个频点无偏。$s\ne t$ 时，$\mathbb E X_s^2X_t^2=\mathbb ER^4=(1+16)/2=17/2$，减去 $(5/2)^2$ 得 $9/4$。这两次观测虽然在线性意义上不相关，平方却共享同一个振幅；长记录可以消去 $Z_t$ 自己的平方波动，但不能使一个已抽中的 $R^2$ 再平均成总体期望。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解答。** $\Psi(\omega)=1+e^{-i\omega}/2$。对于有滞后的那项，换下标后窗口少 $n-1$、多 $-1$，故余项为
+$$
+\frac{e^{-i\omega}}{2\sqrt n}
+\left(\xi_{-1}e^{i\omega}-\xi_{n-1}e^{-i(n-1)\omega}\right).
+$$
+两个扰动独立且均值零，模平方的期望为 $(1+1)/(4n)=1/(2n)$。$\omega$ 趋近 $\pi/2$ 时 $|\Psi|^2\to |1-i/2|^2=5/4$，读数的极限为 $(5/4)E$，其中 $E$ 为均值一的指数变量。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解答。** $9=10-1$ 与 $1$ 重复，$6=10-4$ 与 $4$ 重复，因此四项平均等于两个不同读数的平均。若白噪声方差为 $\sigma^2$，这两个读数独立、各自方差 $\sigma^4$，故平均方差 $\sigma^4/2$，而不是 $\sigma^4/4$。格点 $0,5$ 分别是 $0,\pi$，它们只有实方向；读数除以 $\sigma^2$ 后各服从 $\chi_1^2$，而非均值一的指数分布。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解答。** 当 $q=1$，Gamma 分布是率一的指数，分位数为 $a_1=-\log(0.975)$、$b_1=-\log(0.025)$。区间为 $[I_n/(-\log 0.025),\, I_n/(-\log 0.975)]$。对 $q=4$，极限相对读数 $\overline I_n/f(\omega_0)$ 是四个独立单位指数的平均，均值为 $1$、标准差为 $1/2$。这一极限本身不是常量，所以只增加 $n$ 而保持 $q=4$ 不会让相对读数渐近集中在 $1$；本题说的是极限分布的标准差，并未从分布收敛直接推出有限样本二阶矩收敛。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解答。** 对格点 $k$ 写 $A_k(i,j)=\cos((i-j)\omega_k)/8$，则 $I_k=\xi^\top A_k\xi$。由内部格点的正余弦正交性，$A_1A_2=0$；每个对角元却都为 $1/8$。练习 13.4 用 $\kappa=-2$ 给协方差 $0-2\cdot 8/8^2=-1/4$，有限样本并不独立。对一般 $n$ 的不同内部格点，同样计算给 $-2/n$，会趋于零；定理 14.1 是分布上的渐近独立，不声称固定 $n$ 独立。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解答。** 令 $\omega=2\pi/n$、$\Psi=1-e^{-i\omega}$。由练习 14.1 的换下标，利用 $e^{-in\omega}=1$ 得
+$$
+\sqrt n\,D_{X,n}=\sqrt n(1-e^{-i\omega})D_{\xi,n}-(\xi_{-1}-\xi_{n-1}).
+$$
+第一项的 $L^2$ 范数不超过 $\sqrt n\,|\omega|\sigma=2\pi\sigma/\sqrt n$，趋于零。第二项每个 $n$ 都与两份独立扰动之差同分布，故 $n I_n\to_d (\xi'-\xi'')^2$，其中 $\xi',\xi''$ 独立同分布且方差正，极限并非恒为零。另一方面 $nf(2\pi/n)=n\sigma^2|1-e^{-2\pi i/n}|^2\to0$。若 $I_n/f(2\pi/n)$ 收敛到单位指数，它必紧，乘趋零常数就会使 $nI_n$ 趋零，矛盾。这里极限是滤波边缘留下的扰动，不是内部正谱的指数尺度。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解。** $\gamma(0)=5/4$，$\gamma(1)=\gamma(-1)=1/2$，其它项为零，故 $f(\omega)=5/4+\cos\omega$。窗估计的精确期望是 $5/4+(1-1/n)w(1/M)\cos\omega$，因此偏差是 $\bigl[(1-1/n)w(1/M)-1\bigr]\cos\omega$。因为 $M^2(w(1/M)-1)\to-\pi^2/4$ 且 $M^2/n\to0$，缩放偏差趋向 $-(\pi^2/4)\cos\omega$，等于 $(\pi^2/4)f''(\omega)$。在 $\omega=\pi/2$，这一模型的精确偏差就为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解。** Bartlett 窗中央的权重差按 $|h|/M$ 增长，一阶绝对协方差矩可和便给偏差 $O(M^{-1}+n^{-1})$，平方后与 $M/n$ 配平得到 $M\asymp n^{1/3}$、均方上界 $O(n^{-2/3})$。Hann 窗中央的权重差按 $(h/M)^2$ 增长，二阶绝对协方差矩可和给偏差 $O(M^{-2}+n^{-1})$。此时配平 $M^{-4}$ 与 $M/n$，得 $M\asymp n^{1/5}$、上界 $O(n^{-4/5})$。两式都是在对应正则条件下的上界，不能仅由窗名推断任一序列实际达到这个阶。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解。** $\widehat\gamma_n(h)=(-1)^h(1-|h|/n)$。窗权重 $w(1/3)=3/4,w(2/3)=1/4,w(1)=0$，而 $\cos(2\omega)=1/8$。因此估计是
+$$
+1-2(3/4)(1-1/n)(3/4)+2(1/4)(1-2/n)(1/8)
+=-\frac1{16}+\frac1n.
+$$
+$n=16$ 时恰为零，第一个严格为负的整数样本长度是 $17$。这里原始数据为实值，故不是由复样本才出现的例外。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解。** 当原估计 $a\ge0$，截断不改变它；当 $a<0$ 而真值 $f\ge0$，有 $|0-f|=f\le f-a=|a-f|$，逐点平方误差不增加。按 $d\omega/(2\pi)$ 积分，原窗估计只有零滞后项留下，平均是 $\widehat\gamma_n(0)$。截断后增加了原来负部绝对值的积分；如果原估计在某点严格为负，它作为有限三角多项式连续，在一个邻域内仍为负，所以积分严格增加。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解。** 导数为 $-4a/M^5+b/n$，从负变正于 $M=(4an/b)^{1/5}$，是全局最小点。代入得最小上界 $5\cdot4^{-4/5}a^{1/5}b^{4/5}n^{-4/5}$。当 $a=0$ 时这个近似只剩随 $M$ 增长的方差项，找不到原来的内部平衡；实际最优要看剩下的偏差项和允许的带宽范围，不能把公式中的零带宽当作可用解。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**练习 16.1 解。** 对 Hann 窗，平方为 $(1+2\cos(\pi u)+\cos^2(\pi u))/4$；三项在 $[-1,1]$ 的积分分别为 $2,0,1$，故 $V_w=3/4$。三角窗的积分为 $2\int_0^1(1-u)^2\,du=2/3$。在同一窗口半宽 $M$ 下，Hann 窗的平方权重总量更大，故其内部频点的领先方差常数是 $3f(\omega)^2/4$ 而非 $2f(\omega)^2/3$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**练习 16.2 解。** 白噪声有 $\Gamma_n=\sigma^2 I$，所以 $\operatorname{Var}(\widehat f)=2\sigma^4\|A_n\|_F^2$。$M=2$ 时，Hann 的一阶权重是 $1/2$、二阶权重为零，且 $\cos(\pi/3)=1/2$。于是
+$$
+n\operatorname{Var}(\widehat f_{n,2})
+ =2\sigma^4\left[1+2(1-1/n)(1/2)^2(1/2)^2\right]
+ =2\sigma^4\left[1+\frac{1-1/n}{8}\right].
+$$
+这是有限带宽的精确矩阵平方和，不要求令 $M$ 趋向无穷。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**练习 16.3 解。** 在零频，余弦平方恒为一，所以 $(n/M)\|A_n\|_F^2$ 的 Riemann 和直接趋向 $V_w$，没有内点频率的 $1/2$。协方差近似乘 $f(0)$ 的论证仍然适用，故方差常数为 $2f(0)^2V_w$。若 $f(0)>0$，光谱二次型在独立高斯平方项中的最大缩放系数仍趋零，因此同一 Lyapunov 论证给这个方差的正态极限，不须知道单个零频周期图的分布；若 $f(0)=0$，该尺度退化。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**练习 16.4 解。** 该模型 $f(\omega)=5/4+\cos\omega$，在 $\omega=\pi/3$ 有 $f=7/4$、$f''=-1/2$。Hann 的 $\kappa=\pi^2/4,V_w=3/4$，于是以真谱居中的极限均值是 $\kappa f''/c^{5/2}=-\pi^2/(8c^{5/2})$，方差是 $(7/4)^2(3/4)=147/64$。均方误差平衡带宽下，标准化后仍不能忽略这点负偏差。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**练习 16.5 解。** $\sqrt{n/M}$ 为 $n^{3/8}$ 量级，而偏差上界是 $O(M^{-2}+n^{-1})=O(n^{-1/2})$，相乘为 $O(n^{-1/8})\to0$。因为 $f(\omega)>0$ 且估计一致，渐近标准误中的真谱可换为估计（若有限样本为负，可用绝对值当尺度）。写 $\widehat f=\widehat f_{n,M}(\omega)$，名义 $95\%$ 的逐点区间是
+$$
+\widehat f\ \pm\ z_{0.975}|\widehat f|\sqrt{\tfrac34 M/n},
+$$
+其中 $z_{0.975}$ 是标准正态的 $0.975$ 分位数。逐点是指固定这一个 $\omega$，没有同时覆盖其余频率的结论。
+
+</div>
+
+## 第十七章　频谱点很多，怎样给每个峰同一张误差账
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1** $G_3(0)=5/3,G_3(1)=-2/3$，且 $w_1(1)=1/2$，故估计为 $(5-2\cos\omega)/3$，在给出的三处依次为 $1,5/3,7/3$。二次型的对角项给 $5/3$，相邻两对的贡献合为 $2(\cos\omega/6)(2\cdot(-1)+(-1)\cdot0)=-2\cos\omega/3$，与直接计算一致。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2** 在 $0$，对角都是 $1/3$，四个邻对角项都是 $1/6$，故 Frobenius 范数平方为 $3/9+4/36=4/9$。三阶链的邻接矩阵特征值为 $\sqrt 2,0,-\sqrt 2$，由行列式 $\lambda(\lambda^2-2)$ 可得，所以 $A_0$ 的谱范数是 $1/3+\sqrt 2/6$。在 $\pi/2$ 矩阵只剩对角 $I/3$，两种量分别为 $1/3,1/3$。统一上界为 $(2M+1)/n=1$（平方 Frobenius 项）及 $(M+1)/n=2/3$；它们在两处都不必取等。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3** 估计量是 $n^{-1}\sum_t X_t^2$，所以 $n\widehat f_{n,0}/\sigma^2$ 恰服从自由度为 $n$ 的 $\chi^2$ 分布。此时 $B=\sigma^2 I/n$，$V=\sigma^4/n,H=\sigma^2/n$，(17.1) 的双尾阈值为 $2\sigma^2(\sqrt{x/n}+x/n)$，中心是 $\sigma^2$。估计量在各频率完全相同且非退化，谈不上独立。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4** 中心化量是 $Y=2Z_1^2-Z_2^2-1$。两项独立；由正态密度积分，
+$$
+\mathbb E e^{tY}=e^{-t}(1-4t)^{-1/2}(1+2t)^{-1/2},
+\qquad -\tfrac12<t<\tfrac14.
+$$
+过任一端点时，至少一项的正态积分不再收敛。这里 $V=5,H=2$，所以阈值为 $2\sqrt{5x}+4x$，失败概率上界为 $2e^{-x}$。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5** $2K/\alpha=800$，代得
+$$
+2G\left(\sqrt{\frac{9\log800}{120}}+\frac{5\log800}{120}\right).
+$$
+把单点的 $x=\log(2/.05)=\log40$ 使每点的失败概率仅有限制在 $.05$；给 $20$ 点直接作并集，上界会放大到 $1$，不能承诺总体失败率不超过 $.05$。取 $\log800$ 相当于给每点预留 $.05/20$。
+
+</div>
+
+## 第十八章　从一排网点到整条谱曲线，误差怎样跨过网眼
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1** $\sum_h|\gamma(h)|=\gamma(0)(1+2\sum_{h\ge1}2^{-h})=3\gamma(0)$，所以可取 $G=3\gamma(0)$。由 $\sum_{h\ge1}h x^h=x/(1-x)^2$，$L=2\gamma(0)\sum_{h\ge1}h2^{-h}=4\gamma(0)$。偏差上界为 $4\gamma(0)(1/10+1/100)=0.44\gamma(0)$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2** 用 $p(\omega)=1-\cos(K\omega)$。在 $2\pi j/K$ 上是零，在两点中间的 $\pi/K$ 处是二（$K=1$ 时沿整圈把唯一网点视为首尾）。它的次数 $M=K$，因此 $a_{K,M}=\pi(K+1)>1$，不满足移项时要求的正分母条件。只保证计算了网点，不保证网足够密。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3** $a_{K,M}=6\pi/64=3\pi/32<1$。所以圆周最大值不超过 $2/(1-3\pi/32)\approx2.835$，比直接乘二所得的 $4$ 更紧。用具体分母可以保留加密网格已经带来的收益。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4** $x=\log(10240)\approx9.2341$，$U\approx 0.08090$。因为 $a_{K,M}=72\pi/512\approx0.44179$，随机项扩到整圈后为 $U/(1-a_{K,M})\approx0.14493$。偏差为 $0.1(1/9+1/100000)\approx0.01111$，故半宽约 $0.15604$。估计值 $0.1$ 处，下端截到零，上端约 $0.25604$。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5** 两个谱都非负且至多为二；第二个可以由 $aZ_t+bZ_{t-n-1}$ 产生，其中 $Z$ 为标准正态白噪声，取 $a=(\sqrt{1+\delta}+\sqrt{1-\delta})/2$、$b=(\sqrt{1+\delta}-\sqrt{1-\delta})/2$，则 $a^2+b^2=1$、$2ab=\delta$。这两种模型只在滞后 $\pm(n+1)$ 的协方差上有差别。长度 $n$ 的记录只用到绝对值至多 $n-1$ 的滞后，所以高斯样本的协方差矩阵同为单位阵，整个分布相同。设 $C_j$ 是置信带完整覆盖 $f_j$ 的事件，在公共分布下各有至少 $1-\alpha$ 的概率，故 $C_0\cap C_1$ 至少有 $1-2\alpha$ 的概率。在交事件上，带在 $\omega=0$ 处必须同时容纳 $1$ 与 $1+\delta$，最大宽度至少 $\delta$。这个例子的 $\sum_h|h|\,|\gamma(h)|=(n+1)\delta$，不会被一个固定的 $L$ 包住。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1。** 依递推，前三个 $a$ 为 $(1/4,5/32,15/128)$，前三个 $b$ 为 $(-1/4,-3/32,-7/128)$。卷积的一阶为 $1/4-1/4=0$；二阶为 $5/32-1/16-3/32=0$；三阶为 $(15-5-3-7)/128=0$。计算的前提是 $a_0=b_0=1$，不应省掉每阶中乘第零项的两份。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2。** 由 Gamma 递推，$\rho(k+1)/\rho(k)=(k+d)/(k+1-d)$。用 $\rho(0)=1$、$d=1/4$，得 $\rho(1)=1/3$、$\rho(2)=(1/3)(5/7)=5/21$。AR(1) 的相关函数按固定比率递减，首阶匹配的是参数 $1/3$，其二阶为 $1/9$，小于 $5/21$。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3。** 对每个预给相对误差，$\delta$ 足够小后，$f(\omega)$ 可在 $0<|\omega|\le\delta$ 上由相应常数倍的 $\sigma^2|\omega|^{-2d}$ 上下夹住。对偶函数积分，用 $m(d\omega)=d\omega/(2\pi)$，得
+$$
+\nu([-\delta,\delta])\sim\frac{\sigma^2}{\pi(1-2d)}\delta^{1-2d}.
+$$
+因为 $1-2d>0$，面积会趋零。无界的是单位频宽的密度，不是越来越小区间内的概率质量。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4。** 由同一 Gamma 比渐近，$a_j^2\sim 1/(\Gamma(1/2)^2 j)=1/(\pi j)$。有限截断的方差是 $\sigma^2\sum_{j=0}^{M-1}a_j^2$。对大 $j$ 用 $(1\pm\eta)/(\pi j)$ 夹住尾和，再令 $\eta\downarrow0$，得 $\operatorname{Var}(X_t^{(M)})\sim(\sigma^2/\pi)\log M$。据此这一配方不可能在 $L^2$ 中有极限，不能沿用本章的有限方差构造。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5。** 谱乘上 $|1-e^{-i\omega}|^2$，所以密度是 $\sigma^2|1-e^{-i\omega}|^{2-2d}$。展开差分的乘积得到 $\gamma_Y(k)=2\gamma(k)-\gamma(k-1)-\gamma(k+1)$。对 $k\ge1$，利用相邻的 Gamma 比，
+$$
+\frac{\gamma_Y(k)}{\gamma(k)}
+=2-\frac{k-d}{k-1+d}-\frac{k+d}{k+1-d}
+=-\frac{(1-2d)(2-2d)}{(k-1+d)(k+1-d)}<0.
+$$
+因而滞后尾为 $O(k^{2d-3})$，足以绝对可和。把 $\gamma_Y(k)$ 从 $-N$ 到 $N$ 相加，内部项抵消，只留 $2(\gamma(N)-\gamma(N+1))$，它趋于零。差分后的方差仍为正；和为零是所有滞后的合计，不是每一期都没有扰动。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1。** 第十九章给 $\gamma(1)/\gamma(0)=1/3$、$\gamma(2)/\gamma(0)=5/21$。故 $\operatorname{Var}(U_2)/\gamma(0)=2+2/3=8/3$，而 $\operatorname{Var}(U_3)/\gamma(0)=3+4/3+10/21=101/21$。误作独立分别只给 $2,3$，漏掉的是所有不同时间读数的正协方差，不是单个读数的方差。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2。** 对 $d=1/4$ 和 $\lambda=1/4$，命题 20.3 给 $(3/2)(1/4)^{1/2}-(1/2)(1/4)^{3/2}=3/4-1/16=11/16$。若保留 $\lfloor\sqrt n\rfloor$ 个滞后，则 $L_n/n\to0$，保留比例趋零；尽管保留了越来越多的项，遗漏部分在正确的尺度上仍占几乎全部。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3。** 改用 $\widehat d$ 后，原标准化量多乘了 $\exp(-(\widehat d-d)\log n)$，它按概率趋于 $e^{-c}$。所以均值极限是 $\mathcal N(0,e^{-2c}V_d)$。再除以一致估得的 $\sqrt{V_d}$，极限方差为 $e^{-2c}$。若用标准正态的 $z=z_{1-\alpha/2}$ 把这个标准化量截在 $[-z,z]$ 内作区间，覆盖率趋于 $2\Phi(ze^c)-1$；只有 $c=0$ 才给所用的标称覆盖率 $1-\alpha$。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4。** $\mathbb E H^2=1$，所以每个 $\varepsilon_t$ 均值零、方差一，不同时刻的协方差为 $\mathbb E H^2\mathbb E[\eta_t\eta_s]=0$。因而第十九章的 $L^2$ 构造和所有二阶计算不变。记标准正态驱动下的分数过程为 $X_t^\eta$，原过程是 $H X_t^\eta$。给定 $H=0$，缩放后的均值总是零；给定 $H=\sqrt2$，它趋于方差 $2V_d$ 的正态。无条件极限是两者各半的混合，在零处有原子，尽管方差仍是 $V_d$，并非正态。共同的 $H$ 让扰动只是不相关，不能用独立三角阵的证明。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5。** 在零频，相位因子全为一，所以 $I_n(0)=U_n^2/n$，其期望为 $\operatorname{Var}(U_n)/n\sim V_d n^{2d}$。高斯情形 $U_n$ 是均值零的正态且方差正，因此上述比例精确服从 $\chi^2_1$。若改用去样本均值的数据，则全部读数之和恰为零，周期图零频点按定义是零。这个零只来自去均值的操作，不能用来推断产生记录的过程在零频附近没有长记忆。
+
+</div>
+
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+由 $\kappa_1=\gamma(1)/\gamma(0)$ 得 $\kappa_1=1/3$、$\phi_{1,1}=1/3$，且 $v_1=3(1-1/9)=8/3$。第二步的两端残差协方差是 $0-(1/3)\cdot1=-1/3$，故 $\kappa_2=(-1/3)/(8/3)=-1/8$。系数为 $\phi_{2,1}=(1/3)(1+1/8)=3/8$、$\phi_{2,2}=-1/8$，方差 $v_2=(8/3)(1-1/64)=21/8$。最后 $\det G_3=v_0v_1v_2=21$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+若前 $p$ 阶 $\kappa$ 都为零，按 (21.1) 归纳各阶预测系数全为零，而逆向公式给每个 $\gamma(j)=0$（$1\le j\le p$）。反过来，若各阶 $\gamma(j)$ 都为零，每一步 $C_j$ 的两项都为零，故 $\kappa_j=0$。若只知最后一步为零，则 $\gamma(p)$ 可由更低滞后项解释而不必本身为零。例如因果 AR$(1)$ 的总体 $\kappa_2=0$，但当系数 $r\ne0$ 时 $\gamma(2)=r^2\gamma(0)>0$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+$v_1=\gamma(0)(1-\rho_1^2)$，且 $C_2=\gamma(0)(\rho_2-\rho_1^2)$，所以第二个偏自相关为 $(\rho_2-\rho_1^2)/(1-\rho_1^2)$。$G_3$ 正定等价于该数绝对值小于一，即
+$$
+2\rho_1^2-1<\rho_2<1.
+$$
+达到任一端点时两端残差在去掉中间观测后完全正相关或完全负相关，$F-\kappa_2 B$ 的方差 $v_2$ 等于零。它不是说 $v_1$ 也一定为零，因为已要求 $|\rho_1|<1$。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+$G_p$ 的对角元为 $a=v(1+\theta^2)$，邻对角元为 $b=v\theta$，其余为零。设 $D_p=\det G_p$，首行展开给 $D_p=aD_{p-1}-b^2D_{p-2}$，$D_0=1,D_1=a$；代入递推可验 $D_p=v^p\sum_{j=0}^{p}\theta^{2j}$。正规方程右边是 $(b,0,\ldots,0)^\top$，因此最末系数是 $b(G_p^{-1})_{p1}$。删除第一行与最后一列所得余子式矩阵是对角为 $b$ 的上三角，给 $(G_p^{-1})_{p1}=(-1)^{p-1}b^{p-1}/D_p$。于是
+$$
+\kappa_p=(-1)^{p-1}\frac{\theta^p}{\sum_{j=0}^p\theta^{2j}}.
+$$
+在 $\theta\ne0$ 时每个有限阶都非零。MA$(1)$ 的普通自协方差在一阶后截断，但偏自相关不是同一量。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+因果性使 $e_t$ 与任意过去读数不相关，因此二阶预测系数恰为 $(0.4,0.2)$，误差方差 $v_2=1$。由 (21.1)，$\kappa_2=0.2$，而 $\phi_{2,1}=\kappa_1(1-\kappa_2)$，所以 $\kappa_1=0.4/0.8=1/2$。由误差递推倒解，
+$$
+v_1=1/(1-0.2^2)=25/24,\qquad
+v_0=v_1/(1-1/4)=25/18.
+$$
+更老的变量不会改变预测，因为剩余误差 $e_t$ 已经垂直于全部过去；因此 $\kappa_p=0,\ v_p=1$ 对 $p>2$ 成立。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+$\kappa_1=(1/2)/2=1/4$，$v_1=2(1-1/16)=15/8$。代入 (22.2)，最优谱为
+$$
+f_*(\omega)=\frac{15/8}{1-(1/2)\cos\omega+1/16},
+$$
+最大值为 $\log(15/8)$。对应 AR$(1)$ 的滞后递推给 $\gamma_*(2)=\kappa_1\gamma(1)=1/8$。最初只知道原表的 $\gamma(0)$ 和 $\gamma(1)$；第二阶协方差 $1/8$ 是这个准则选的补全，未必是原来的真协方差。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+$\phi_{2,1}=(1/2)(1+1/4)=5/8$，$\phi_{2,2}=-1/4$，故 $A_2(z)=1-(5/8)z+(1/4)z^2$。$v_2=(1-(1/2)^2)(1-(1/4)^2)=45/64$。判别式为 $(5/8)^2-1=-39/64<0$，两个根共轭、乘积为 $4$，所以各自模长为 $2>1$。一般不必显式求根：两个反射系数都严格位于 $(-1,1)$，引理 22.1 就保证稳定。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+由于 $\min f_*>|\delta|$，扰动谱仍处处正。归一化圆周测度下 $\cos(k\omega)$ 仅有 $\pm k$ 两个频率的 Fourier 系数，所以对所有 $0\le j\le p$，它与 $e^{ij\omega}$ 相乘的积分为零。这证明两者满足完全一样的已知矩约束。另一方面，$\delta\ne0$ 使两谱在正测度集上不同，定理 22.3 的唯一性给 $\mathcal H(f_\delta)<\mathcal H(f_*)$。这些高于 $p$ 的谱变化（等价于未知高阶自协方差）并没有被原数据排除。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+知道到第 $p$ 阶时，最优值为 $\log v_p$；加一阶后为 $\log v_{p+1}$。由方差递推，后者减前者为
+$$
+\log(v_{p+1}/v_p)=\log(1-\kappa_{p+1}^2)\le0.
+$$
+只有新观测端点在剔除中间记录后与当前端点没有相关，即 $\kappa_{p+1}=0$ 时，这个谱约束才不再降低目标值；该步新增的系数为零，已有系数与误差方差不变。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+若存在非负密度 $f$，则 $\int(1-\cos\omega)f(\omega)\,dm=\gamma(0)-\gamma(1)=0$。非负函数 $1-\cos\omega$ 除零频之外严格为正，因此 $f=0$ 几乎处处，矛盾于 $\int f\,dm=1$。若允许谱原子，取所有时刻读数都为同一个均值零、方差一的随机变量 $Y_t=U$，其所有自协方差均为一，谱为零频的单位原子。此时 $G_2$ 奇异、$v_1=0$，且 $1-z$ 在单位圆上有根，所以式 (22.2) 的正连续密度和整个最大化论证都不能直接套用。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**练习 23.1 解答。** 由 (23.3)，$\int\log|1-ae^{-i\omega}|^2\,dm=0$，故 $\int\log f\,dm=\log s$，$v_\infty=s$。取残差 $X_0-aX_{-1}$，其谱侧能量为 $\int |1-ae^{-i\omega}|^2 f\,dm=s$，已经达到所有次数的下确界。因而一期的预测系数就是 $a$；不需要先假设原读数来自某个指定的独立噪声构造。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**练习 23.2 解答。** 频带 $[-\pi/2,\pi/2]$ 占 $m$ 的一半，故 $v_0=\int f\,dm=1$。另一半频带上 $f=0$，所以 $\int\log f\,dm=-\infty$，$v_\infty=0$。对任一归一残差多项式，除有限多个圆周根外，$|P|^2$ 在正频带上为正，因此积分不可能为零；有限阶最优残差由有限维投影达到，所以 $v_p>0$。可预测性来自过去窗口趋于无穷，不表示有一个有限阶线性递推可以无误差预测。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**练习 23.3 解答。** 密度 $f=v$，故 $v_\infty=v$。有限阶时，过去的协方差矩阵为 $v I_p+t\,\mathbf1\mathbf1^\mathsf T$，右侧协方差向量为 $t\mathbf1$。所以每个预测系数为 $t/(v+pt)$，误差方差是 $v+t-pt^2/(v+pt)=v+vt/(v+pt)$；$p=0$ 同样给 $v+t$。奇异谱只给有限过去留下一笔估计偏移的误差；足够长的过去将它消除，白噪声本身的误差不变。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**练习 23.4 解答。** 谱的零点只有 $\omega=0$，邻近 $f(\omega)\asymp s\omega^2$，故 $\log f$ 只有可积的对数奇性。由 (23.3)，$\int\log f\,dm=\log s$、$v_\infty=s$。展开 $|1-e^{-i\omega}|^2$ 得 $\gamma(0)=2s,\gamma(1)=-s$，所以 $v_1=2s-s^2/(2s)=3s/2$。一段正测度的零频带把平均对数降到负无穷；一个对数可积的点零没有这一效果。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**练习 23.5 解答。** 两个多项式的系数逐项互为共轭，所以乘积的系数为实且常数项仍为一。在 $z=e^{-i\omega_0}$ 时 $P_{+,N}(z)=0$，而 $z=e^{i\omega_0}$ 时 $P_{-,N}(z)=0$，故没有奇异能量。按 Parseval，$\|P_{\pm,N}-1\|_{L^2(m)}=1/\sqrt N$，同时圆上 $|P_{\pm,N}|\le2$。因此
+$$
+\|P_{+,N}P_{-,N}-1\|_2
+\le 2\|P_{-,N}-1\|_2+\|P_{+,N}-1\|_2\le3/\sqrt N.
+$$
+其连续部分能量 $v\|P_{+,N}P_{-,N}\|_2^2$ 遂趋于 $v$；有限次数只要足够大，就可把两条谱线上贡献的能量一并去掉而几乎不改变白噪声的能量。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**练习 24.1 解答。** $A(z)=e^{az+bz^2}$，$g(z)=e^{-az-bz^2}=1-az+(\tfrac12a^2-b)z^2+\cdots$，所以 $g_1=-a,\ g_2=a^2/2-b$。$\sigma^2=e^\mu$，且 $a_0=1,a_1=a$，两步误差只含系数分别为 $1,a$ 的两个尚未观测到的创新，其方差为 $e^\mu(1+a^2)$。只有在 $a^2=1$ 时，数值才恰好等于两次一步误差相加。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**练习 24.2 解答。** 有 $g(z)=(1-\phi z)/(1+\theta z)=1-(\theta+\phi)z/(1+\theta z)$，所以 $g_j=-(\theta+\phi)(-\theta)^{j-1}$。于是
+$$
+0\le v_p-\sigma^2
+\le \|f\|_\infty\,(\theta+\phi)^2\frac{|\theta|^{2p}}{1-\theta^2},
+\qquad \|f\|_\infty\le\sigma^2\frac{(1+|\theta|)^2}{(1-|\phi|)^2}.
+$$
+$p\ge1$ 时 $\theta=0$ 也正确，尾和直接为零。若 $\theta+\phi=0$，分子与分母相消，谱是常数、序列为二阶意义的白噪声，所有有限阶误差也等于 $\sigma^2$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**练习 24.3 解答。** $v_0=\gamma(0)=\sigma^2/(1-\phi^2)$，而 $v_p=\sigma^2$ 对每个 $p\ge1$ 成立，因为一期已达到全部过去误差。因此对 $n\ge1$，$D_n/(\sigma^2)^n=(1-\phi^2)^{-1}$。另一方面 $\kappa_1=\gamma(1)/\gamma(0)=\phi$，以后每期误差都不下降，故由误差递推有 $\kappa_j=0$ 对 $j\ge2$。代进乘积式只余同一个因子。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**练习 24.4 解答。** 令 $E_n=D_n/(\sigma^2)^n$。归一化 Toeplitz 主对角是 $1+\theta^2$、两侧第一对角是 $\theta$。沿最末行展开，子式给 $E_n=(1+\theta^2)E_{n-1}-\theta^2E_{n-2}$，$E_0=1,E_1=1+\theta^2$。归纳得 $E_n=\sum_{k=0}^n\theta^{2k}$；$|\theta|<1$ 时趋于 $1/(1-\theta^2)$，而 $|\theta|=1$ 时就是 $n+1$。两种情况下 $v_p=\sigma^2 E_{p+1}/E_p\to\sigma^2$，后者虽然能达到同一最终误差，累积的误差却没有可归一化到有限常数。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**练习 24.5 解答。** Toeplitz 阵为 $vI_n+t\,\mathbf1\mathbf1^\mathsf T$，沿常向量特征值为 $v+nt$，其余为 $v$，故 $D_n=v^n(1+nt/v)$（$n=0$ 的约定也相同）。比值给 $v_p=v+vt/(v+pt)$。第 23 章给 $v_\infty=v$，但这里谱仍含原子，因此不能按 (24.2) 用 $f=v$ 推断整个序列是白噪声：那是只把连续成分留下了。虽然密度因子的逆系数尾为零，当前有限窗口还没有完全识别随机偏移，(24.4) 的无奇异谱假设不可省略。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+第一条留下 $A$，第二条扣去 $A$ 留下 $B$，第三条已等于 $B$，第四条扣去 $B$ 留下 $C$。故 $e=(A,B,0,C)$、$d=(1,1,0,1)$，按零列约定
+$$
+L=\begin{pmatrix}1&0&0&0\\1&1&0&0\\0&1&1&0\\0&1&0&1\end{pmatrix}.
+$$
+单位下三角因子不改变秩，故秩是三。目标对这三个非零创新的投影系数分别为 $2,-1,3$，即
+$$
+2e_1-e_2+3e_4=2Z_1-Z_3+3(Z_4-Z_3).
+$$
+误差正好是与三者均正交的 $D$，方差为二。虽然 $\widehat Y$ 可改写为多套原读数系数，随机变量本身是唯一投影。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+第二创新为 $e_2=Z_2-Z_1$，方差是 $1+1-2=0$，故 $Z_2=Z_1$ 几乎处处。于是 $r=\mathbb E(Z_3Z_2)-\mathbb E(Z_3Z_1)=\mathbb E(Z_3e_2)=0$。若 $r=0$，取独立的中心化方差一变量 $A,B$，令 $(Z_1,Z_2,Z_3)=(A,A,B)$ 就得到给定的表；所以可行值恰为 $0$。此时 $d=(1,0,1)$，不能把中间为零解释为第三条也必须为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+从共同驱动得到 $\gamma(0)=6,\gamma(1)=3,\gamma(2)=2$，超过两期为零。$d_1=6$，$l_{21}=1/2$，$d_2=6-6/4=9/2$。第三行 $l_{31}=1/3$；扣去共同的第一创新以后，$l_{32}=(3-1)/(9/2)=4/9$，所以
+$$
+d_3=6-6/9-(4/9)^2(9/2)=40/9.
+$$
+第四行 $l_{41}=0$，$l_{42}=2/(9/2)=4/9$，$l_{43}=(3-8/9)/(40/9)=19/40$，故
+$$
+d_4=6-(4/9)^2(9/2)-(19/40)^2(40/9)=493/120 .
+$$
+三条实测创新依次是 $2,0,-2/3$，所以预测为 $(4/9)0+(19/40)(-2/3)=-19/60$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+实际的 $1$ 与 $3$ 相差两期，故 $Z_1=X_1$ 和 $Z_2=X_3$ 不相关，虽然它们在观测列表中相邻。记 $Z_3=X_4$，三条创新为 $Z_1,Z_2,Z_3-Z_2/2$，方差依次为 $2,2,3/2$。目标 $X_5$ 只与 $Z_3$ 有协方差一；它与创新的协方差依次为 $0,0,1$。故预测为 $(2/3)(X_4-X_3/2)$，误差方差 $2-1/(3/2)=4/3$。虽然 $X_3$ 原本不直接与 $X_5$ 相关，减去它可以从 $X_4$ 中扣除对目标无用的成分。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+$\mathbb E A=0$，$\mathbb EA^2=\mathbb EA^4=2/3$，$\mathbb EA^3=0$。故共同矩为 $\mathbb E[A(A^2-2/3)]=0$，第二条最优线性预报为零，创新就是原来的两条；方差依次为 $2/3$ 和 $2/3-(2/3)^2=2/9$。然而 $Z_2$ 是 $Z_1$ 的平方减常数，给定 $Z_1$ 的条件期望就是 $Z_1^2-2/3$，非线性预测误差为零。正交没有从记录中抹掉这种非线性依赖。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+标准尺度协方差的对角为 $5/4$、非对角为 $1/2$。所以 $l_{21}=(1/2)/(5/4)=2/5$，$w_1=5/4$，$w_2=5/4-(2/5)^2(5/4)=21/20$。两个创新是 $2$ 与 $1-(2/5)2=1/5$，从而
+$$
+S(0)=\frac4{5/4}+\frac{1/25}{21/20}=\frac{68}{21},\qquad
+w_1w_2=\frac{21}{16},\qquad
+\widehat v=\frac{34}{21}.
+$$
+若假定开头的 $\epsilon_0=0$，两条按模型反算的输入是 $2,1-(1/2)2=0$，因为方差均为 $v$，标准尺度平方和成为 $4$。这种初始化同时使标准尺度行列式变为一，不能只把两种方法的平方和代换而保留相同的归一化项。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$L=I$，$r=Fx=(0,2,0)^{\mathsf T}$、$d=F\mathbf1=(1,1/2,1/2)^{\mathsf T}$，$w=(4/3,1,1)$。均值公式的分子为 $1$，分母为 $3/4+1/4+1/4=5/4$，所以 $\widehat\mu=4/5$，不是普通平均 $1$。中心化平方和为 $4-1^2/(5/4)=16/5$，尺度估计为 $16/15$。给定第一条时，$Y_1$ 的平方项（这里为 $(3/4)\mu^2$）及其密度归一化均不计入；第一条的实际数值依然在第二条的条件均值里，不能把 $X_1$ 从差分中删掉。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$Y_1=U_1$，$Y_2=U_2-\varphi_1U_1=\epsilon_2+\theta\epsilon_1+\varphi_2U_0$，$Y_3=\epsilon_3+\theta\epsilon_2$，$Y_4=\epsilon_4+\theta\epsilon_3$。因此第一项协方差直接由平稳性得到 $\gamma(1)-\varphi_1\gamma(0)$。第二项为零，因为 $U_1$ 只由不晚于时点一的扰动生成。第三项只共享 $\epsilon_2$，其协方差为 $\theta v$；$\varphi_2U_0$ 对这一项无贡献，但对第一项及第二条方差通常有贡献。尤其在 $\varphi_2\ne0$ 时未读的 $U_0$ 有正方差，不能把带有它的 $Y_2$ 当成后面各条的同一种移动平均变量。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+两套参数的零阶协方差分别是 $1(1+2^2)=5$ 与 $4(1+(1/2)^2)=5$；一阶都为 $2$，更远都为零。由于每个有限观测向量均为中心高斯且协方差相同，其分布相同。在互异有限时点上协方差正定：非零线性组合中最后一条的当前扰动不可能出现在较早的条目里。故两套精确密度相同。如果把 $\epsilon_0$ 固定为零，第一条改成 $\epsilon_1$，两者方差变为 $1$ 与 $4$。在零点的密度分别是 $1/\sqrt{2\pi}$ 与 $1/(2\sqrt{2\pi})$，不同反映的是另一个初始模型，并非平稳观测中的辨识。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+令 $g=t_2-t_1\ge1$、$a=\varphi_1$。重复代入 AR(1) 得
+$$
+U_{t_2}=a^gU_{t_1}+\sum_{j=0}^{g-1}a^j\epsilon_{t_2-j},
+$$
+和项与首条读数独立，方差为 $v(1-a^{2g})/(1-a^2)$。条件均值是 $\mu+a^g(X_{t_1}-\mu)$，条件方差就是上面的和项方差。第一条方差 $v/(1-a^2)$；与第二条创新方差相乘得行列式 $v^2(1-a^{2g})/(1-a^2)^2$。将两条误当相邻就会使用 $a$ 和 $v$，而不是 $a^g$ 和上述方差；$g>1$ 且 $a\ne0$ 时至少条件方差必错。
+
+</div>

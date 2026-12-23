@@ -16,6 +16,12 @@
 8. [两个相合成一个时，四次项接管了尺度](08_critical_quartic_modes_and_scaling.md)
 9. [化学势与理想混合](09_chemical_potential_and_ideal_mixing.md)
 10. [正规溶液与分相](10_regular_solutions_and_demixing.md)
+11. [反应能走多远，温度和压强怎样改变平衡](11_ideal_reaction_equilibrium_and_van_t_hoff.md)
+12. [多条反应怎样共用一个自由能](12_stoichiometric_classes_and_detailed_balance.md)
+13. [负热容分支接上有限热浴，平衡还能稳定吗](13_finite_heat_baths_and_negative_capacity_stability.md)
+14. [固定温度为什么会跳过一段能量](14_massieu_duality_and_missing_canonical_energies.md)
+15. [有限热体的可逆最大功](15_finite_thermal_reservoirs_and_maximum_work.md)
+16. [相对环境的可用功与熵产](16_exergy_and_lost_work_against_an_environment.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -27,4 +33,6 @@
 
 第七章把同一等温线的两相比较延伸成温压共存曲线，第八章用四次自由能区分共存、局部失稳与临界响应的三种尺度。
 
-第九、十章转向组成可变的体相，从化学势和理想混合出发，推导正规溶液的公切共存、局部失稳和亚稳区。
+第九、十章转向组成可变的体相，从化学势和理想混合出发，推导正规溶液的公切共存、局部失稳和亚稳区。第十一章建立单一反应方向的理想混合物平衡，分析温压效应；第十二章以详细平衡为条件证明多个反应的自由能耗散和正平衡唯一性。
+
+第十五章以定总熵的能量极小给出有限热体最大功；第十六章引入固定环境，计算可用功、熵产损失及排量功。

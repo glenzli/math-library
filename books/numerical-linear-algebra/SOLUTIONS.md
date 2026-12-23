@@ -832,3 +832,321 @@ $$
 比较平方可见 $1/13<37/400$，而 $10/400<25/676$。因此右侧给出的原残差较小，左侧给出的加权残差较小。两者各自都优化了自己的目标。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** $r_0=(1,2)^\mathsf T$，$p_0=z_0=(1/4,2/3)^\mathsf T$，$Ap_0=(5/3,9/4)^\mathsf T$。分子 $r_0^\mathsf Tz_0=19/12$，分母 $p_0^\mathsf TAp_0=23/12$，故 $\alpha_0=19/23$。于是
+$$
+x_1=(19/92,38/69)^\mathsf T,\qquad
+r_1=(-26/69,13/92)^\mathsf T.
+$$
+内积为 $(1/4)(-26/69)+(2/3)(13/92)=-26/276+26/276=0$，与能量最优性的残差正交一致。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 若 $P=A$，$z_0=A^{-1}(b-Ax_0)=x_*-x_0$。非零时 $p_0=z_0$、$Ap_0=r_0$，故 $\alpha_0=1$ 且 $x_1=x_*$。这只是代数 sanity check；若已经准确求出 $A^{-1}r_0$，原系统的主要计算其实已做完。若 $P=cI$，则 $P^{-1}A=A/c,P^{-1}r_0=r_0/c$，Krylov 生成向量只是逐阶乘非零常数，生成的空间与普通 CG 相同。两种算法在同一个仿射空间都取唯一的 $A$ 能量最小者，故每一步的 $x_k$ 都相同。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 预条件残差长度为 $10^{-4}$。由命题 10.2，
+$$
+\frac{10^{-4}}{\sqrt8}\le\|x_*-x\|_A\le\frac{10^{-4}}{\sqrt2}.
+$$
+下界约为 $3.54\times10^{-5}$，已经大于所需容差 $10^{-5}$，所以这一步确定还不能停止（不是证书太松、尚不知道能否停止）。若想由上界认证精度，则需要 $\sqrt{r^\mathsf TP^{-1}r}\le\sqrt2\,10^{-5}$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 在 $t=\ell$，因子 $|1-t/\theta|=|1-3|=2$。所以即便 $q_{k-1}$ 的主谱团上界仍然成立，在它上面乘这个消去因子以后，已不能说主谱团上的界不变；在 $t=u$ 时这一因子甚至为 $3u/\ell-1$。原证明要求每个附加因子在主谱团模长不超过一，这是对上侧离群点才有的直接保证。可以另外估计放大的常数，但那是不同的上界。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** $P^{-1}=\begin{pmatrix}1&-3\\0&1\end{pmatrix}$，$z_0=P^{-1}r_0=(-2,1)^\mathsf T$，所以 $r_0^\mathsf Tz_0=-1<0$。在合法的 PCG 中它应是变换后残差的平方范数，却在这里为负；即使 $p_0^\mathsf T A p_0=5$ 保持正，给出的步长也为负，而接下来的比值也没有所需正性。不可用这个非对称 $P$ 做定理 10.1 中的对称正定坐标变换。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** $\alpha_1=v_1^\mathsf TAv_1=(1+2+4)/3=7/3$。因为 $w_1=Av_1-\alpha_1 v_1$ 与 $v_1$ 正交，$\beta_1^2=v_1^\mathsf T A^2v_1-\alpha_1^2=(1+4+16)/3-49/9=14/9$。第一步 $T_1$ 的唯一值为 $7/3$，距离 $2$ 是 $1/3$，比距其他特征值都小，且确有 $1/3\le\sqrt{14}/3=\beta_1$。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** $Av_1=2v_1$，故 $\alpha_1=2,\beta_1=0$，算法停在一维空间 $\operatorname{span}\{e_2\}$，唯一可见值为 $2$。残差零只证明发现了一对真正的本征数据。另两个不变方向 $e_1,e_3$ 与起始向量正交，从未进入 Krylov 空间，所以没有找到整个矩阵的最小值 $1$ 或最大值 $3$。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 一定有某个特征值在 $\theta$ 的 $0.01$ 邻域内，其他值都至少距 $0.5$，所以只能是 $\lambda_*$，即 $|\theta-\lambda_*|\le0.01$。记对应单位特征向量 $u_*$，将 $q$ 的正交余量在其他正交特征向量上展开。残差平方中这些分量的权重各至少是 $0.5^2$，所以
+$$
+\|q-(u_*^\mathsf Tq)u_*\|_2
+\le\frac{0.01}{0.5}=0.02.
+$$
+这个结论比较的是到特征方向的距离，不规定 $u_*$ 的正负号。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 由 $Av_1=\alpha_1v_1+w_1$ 与正交性，原矩二阶为
+$$
+v_1^\mathsf T A^2v_1=\|Av_1\|_2^2=\alpha_1^2+\beta_1^2.
+$$
+小矩阵 $T_1=[\alpha_1]$，其二阶矩仅为 $\alpha_1^2$，差 $\beta_1^2$。除非首步已经进入不变子空间，此差通常为正；例如习题 11.1 的差是 $14/9$。所以通用结论不包含 $k=1$ 时的二阶矩，不能把次数范围笼统延长至 $2k$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 令 $a=(u+\ell)/2$、$\rho=(u-\ell)/(u+\ell)<1$，在区间上 $|1-t/a|\le\rho$。取 $p(t)=a^{-1}\sum_{j=0}^{2k-1}(1-t/a)^j$，其与 $1/t$ 的误差至多 $a^{-1}\rho^{2k}/(1-\rho)=\rho^{2k}/\ell$。定理 11.4 给所求差的绝对值不超过 $2\rho^{2k}/\ell$。
+
+再设 $x_*=A^{-1}v_1$、$x_k=V_kT_k^{-1}e_1$。因 $V_k^\mathsf T A V_k=T_k$、$V_k^\mathsf T v_1=e_1$，$x_k$ 是子空间中的 Galerkin 解，满足 $V_k^\mathsf T A(x_*-x_k)=0$。记 $e=x_*-x_k$，则
+$$
+v_1^\mathsf T A^{-1}v_1-e_1^\mathsf T T_k^{-1}e_1
+=v_1^\mathsf T e=(e+x_k)^\mathsf T A e=e^\mathsf T A e\ge0.
+$$
+这里的非负性专门用了正定矩阵的能量投影，不能从任意连续函数的谱求积误差式推得。
+
+</div>
+
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 首步校正为 $\zeta b$，应最小化 $\|b-\zeta Ab\|_2$。故
+$$
+\zeta=\frac{b^{\mathsf T}Ab}{\|Ab\|_2^2}=\frac15,\qquad
+r_1=(3/5,6/5)^{\mathsf T},\qquad \|r_1\|_2=3\sqrt5/5.
+$$
+$b$ 与 $Ab$ 不共线，所以第二步在全平面上选校正，得到精确解 $(1/2,-1)^{\mathsf T}$。若把 CG 的首步系数形式套用为 $\|b\|_2^2/(b^{\mathsf T}Ab)=2$，得到残差 $(-3,3)^{\mathsf T}$，其范数为 $3\sqrt2$，甚至比 $\|b\|_2$ 大。正定性在 CG 推导中不能省略。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** $\ker A$ 为第三坐标轴，所以任何 $x$ 的残差在第三坐标上都等于五；令前两残差为零，得 $x_1=1,x_2=-2$，从而最小残差范数为五。所有最小二乘解为 $(1,-2,z)^{\mathsf T}$，范数平方是 $5+z^2$，故唯一最小范数解为 $(1,-2,0)^{\mathsf T}$。此例 Lanczos 最后看到三个不同特征方向，但就算把整个空间都纳入，也无法消去右端在核上的分量。停止意味着不再增添有用方向，不意味着原方程相容。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 任意第 $k$ 步的残差可以写为 $q(A)r_0$，其中 $\deg q\le k$、$q(0)=1$。若非零特征值 $\lambda_j$ 上的 $r_0$ 投影非零，要使该分量消去，就必须 $q(\lambda_j)=0$。$q(0)=1$ 保证它不是零多项式；非零多项式若有 $d$ 个不同根，次数至少为 $d$。所以 $k<d$ 不可能。若另有零特征分量，$q(0)=1$ 只是使它保持不变，上述根数约束仍成立。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** $r_0=(2,0)^{\mathsf T}$，第一个 Krylov 空间只含第一坐标方向，故校正只改第一坐标。取校正 $(1,0)^{\mathsf T}$ 便解到零残差，得 $x_1=(2,6)^{\mathsf T}$。所有精确解都为 $(2,z)^{\mathsf T}$，最小范数解是 $(2,0)^{\mathsf T}$。这里初值自带的核分量没有出现在残差里，从残差生成的空间无法主动消去它。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** 小残差坐标为 $(1-y_2,-y_1,-2y_2)^{\mathsf T}$。范数平方为 $y_1^2+(1-y_2)^2+4y_2^2$，驻点给 $y_1=0,y_2=1/5$；这是严格凸二次式，驻点即唯一极小。剩余向量 $(4/5,0,-2/5)^{\mathsf T}$ 与第一列 $(0,1,0)^{\mathsf T}$ 点积零，与第二列 $(1,0,2)^{\mathsf T}$ 点积也为零。因 Lanczos 扩充基正交归一，真实残差范数就是该向量的长度 $2\sqrt5/5$。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 两区间可以取 $\alpha=1,\beta=9$，于是（13.1）给 $2(4/5)^{\lfloor k/2\rfloor}$。要求它不超过 $10^{-3}$，需 $\lfloor k/2\rfloor\ge\lceil\log(2000)/\log(5/4)\rceil=35$，所以该统一界给出七十步。实际谱只有四个点，对 $p(s)=\prod_{\lambda\in\{-9,-1,2,8\}}(1-s/\lambda)$，$p(0)=1$ 且 $p(A)=0$，故精确算术下至多四步。前者只使用区间位置，并未利用谱点的有限个数，所以更保守。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 欧氏相对残差为一。变换后的向量为 $M^{-1/2}r=(0,1/10)^{\mathsf T}$、$M^{-1/2}b=(1,0)^{\mathsf T}$，相对残差为 $1/10$。对任意非零 $b$，用
+$\|r\|_2\le\sqrt{\lambda_{\max}(M)}\|M^{-1/2}r\|_2$ 与
+$\|b\|_2\ge\sqrt{\lambda_{\min}(M)}\|M^{-1/2}b\|_2$，
+得到 $\|r\|_2/\|b\|_2\le\sqrt{\lambda_{\max}(M)/\lambda_{\min}(M)}\|M^{-1/2}r\|_2/\|M^{-1/2}b\|_2$。本例中两个向量分别位于对应的极端特征方向，两条不等式均取等。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** $|A|=\operatorname{diag}(2,1)$，故
+$$
+|A|^{-1/2}M|A|^{-1/2}=\begin{pmatrix}1&1/(2\sqrt2)\\1/(2\sqrt2)&1\end{pmatrix}.
+$$
+其最小、最大特征值恰给最紧 $c=1-1/(2\sqrt2)$、$C=1+1/(2\sqrt2)$。直接计算
+$$
+\det(A-\lambda M)=(2-2\lambda)(-1-\lambda)-\lambda^2/4
+=-2+\tfrac74\lambda^2.
+$$
+所以变换后的特征值为 $\pm\sqrt{8/7}$。这两个模均在 $[1/C,1/c]$ 内；例如 $1<\sqrt{8/7}<4/3$，而 $1/C<1$、$1/c>4/3$。计算只用了合同与二阶行列式，不曾假定可交换。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 两矩阵皆对角，变换后是 $\operatorname{diag}(-1,\epsilon^{1-p},1)$。包住该谱的最紧正负对称区间的比例为 $\max(1,\epsilon^{1-p})/\min(1,\epsilon^{1-p})$，当 $\epsilon\downarrow0$ 只有 $p=1$ 才保持有界。此时 $M_\epsilon=|A_\epsilon|$，变换后的谱恰为 $\{-1,1\}$，所以 $1-s^2$ 消去所有分量，至多两步。其他 $p$ 在这个三维例子仍最多三步，但不能给只依赖这类谱区间的无参数退化界。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 以 $(p(s)+p(-s))/2$ 代替 $p$，对称集合上的最大模不会增加，且零点取值仍为一。于是只需考虑 $p(s)=q(s^2)$、$\deg q\le j$。当 $j=0$，只能取 $q=1$。当 $j\ge1$，设 $q_*$ 为（13.2）的候选；它在区间上有 $j+1$ 个依次排列的交替极值点（仿射拉回 $T_j(\cos\theta)$ 的极值点），极值的绝对值均为同一个最大值。若另一 $q$ 的最大模严格较小，则 $q_*-q$ 在这些点的符号也交替，因而在相邻点之间有至少 $j$ 个不同的根。而 $q_*(0)-q(0)=0$ 在区间外再给一个根。这个非零差多项式次数至多为 $j$，不可能有 $j+1$ 个不同根，矛盾。故 $q_*$ 达到最优。这个论证比较的是全区间上的统一界，不是说对每个具体的有限谱它都是最优候选。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 题解。** $A^j$ 把第一列送成 $5^j e_1+e_3$，第二列仍沿 $e_2$。投影到前两个坐标并重新用单位上块表示，得 $T_j=(5^{-j},0)$。最大角的正弦为 $5^{-j}/\sqrt{1+5^{-2j}}$。通用率为 $1/3$，较宽；初值的误差只耦合到优势块中较强的特征值五，故实际是 $1/5$ 的速率。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 题解。** 原初值与 $e_1$ 正交，而这个正交补被对角矩阵保持。因此 $A^j(e_2+e_3)=2^j e_2+e_3$，归一化后趋向 $e_2$，没有任何 $e_1$ 分量。假设中的 $U^\top Q_0$ 在这里等于零，不可逆。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 题解。** 列向量的第二坐标与第一坐标之比为 $t_j=(4/3)4^{-j}$，所以角误差的正弦是 $t_j/\sqrt{1+t_j^2}$。归一后的 Rayleigh 商为 $(4+t_j^2)/(1+t_j^2)$，距四的差恰为 $3t_j^2/(1+t_j^2)$：前一种误差是一阶小量，后一种是二阶。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 题解。** 模最大特征值是 $-5$，目标直线为 $\mathbb R e_1$。$A^j(e_1+e_2)=(-5)^j e_1+3^j e_2$，图坐标为 $((-3/5)^j,0)^\top$。符号隔步改变，距离只依赖 $|(-3/5)^j|$；即使归一化向量可能在 $\pm e_1$ 两端交替，直线仍收敛。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 题解。** 两条初始列经过 $A^j$ 后为 $5^j e_1+2^j e_3$ 与 $5^j e_2+e_4$，故 $T_j=\operatorname{diag}((2/5)^j,(1/5)^j)$，范数是 $(2/5)^j$。目标空间内部任意正交基都是特征向量组，不能要求选出指定的某一条方向；整个优势空间和外块仍有严格的模间隔，空间收敛证明不受重根影响。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 题解。** 记 $c=\cos\theta,s=\sin\theta$。$B=4c^2+s^2$，外谱是 $1$，故间隔 $B-1=3c^2>0$。残差为 $(3cs^2,-3c^2s)^\top$，范数 $3cs$。于是证书给 $\|(I-e_1e_1^\top)q\|_2\le s/c$，而实际是 $s$。当 $\theta$ 小时两者首阶相同；靠近直角时证书变得很宽。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 题解。** $Aq=q$，所以残差确为零。但若目标为 $e_1$，外谱是 $3,1$，内部模型 $B=1$ 就与外谱重合，故 $\delta=0$，两条间隔证书都不能用。这个向量准确地找到了另一块谱；它到 $e_1$ 直线的距离是一。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 题解。** $B=-27/25$，外谱为 $-3,4$，与 $B$ 的距离分别是 $48/25,127/25$，故 $\delta=48/25$。残差为 $(-144/125,108/125,0)^\top$，范数 $36/25$。按 (15.2)，最大角正弦不超过 $(36/25)/(48/25)=3/4$。实际离 $e_2$ 的正交分量范数是 $3/5$。两个外值在两侧，不能套用单侧判据。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 题解。** 截断处间隔 $\gamma=5-1=4$，而 $\epsilon\le1/2<\gamma/2$。扰动后间隔至少为 $4-2(1/2)=3$，故前两维仍唯一从剩余谱分出。最大角正弦的上界是 $(1/2)/(4-1/2)=1/7$。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 题解。** 设 $B_0=Q^\top AQ$。$R_0=AQ-QB_0$ 满足 $Q^\top R_0=0$，故 $R_0$ 与 $Q(B_0-B)$ 在 Frobenius 内积下正交。于是
+$$
+\|AQ-QB\|_F^2=\|R_0\|_F^2+\|Q(B_0-B)\|_F^2
+=\|R_0\|_F^2+\|B_0-B\|_F^2 ,
+$$
+唯一极小点是 $B_0$。这只在固定的候选空间里选择了最佳内部模型，没有提供它的谱块归属；若 $Q$ 本来张成另一块不变空间，极小残差依然可以是零。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 初始化给 $\beta_1=\sqrt2$、$u_1=(1,1)^\mathsf T/\sqrt2$、$\alpha_1=\sqrt{5/2}$、$v_1=(2,1)^\mathsf T/\sqrt5$。然后
+$$
+Av_1-\alpha_1u_1=\frac{3}{2\sqrt5}(1,-1)^\mathsf T,\qquad
+A^\mathsf T u_2-\beta_2 v_1=\frac{4}{5\sqrt2}(1,-2)^\mathsf T.
+$$
+所以 $\beta_2=3/\sqrt{10}$、$u_2=(1,-1)^\mathsf T/\sqrt2$、$\alpha_2=4/\sqrt{10}$、$v_2=(1,-2)^\mathsf T/\sqrt5$。小问题的列为 $(\alpha_1,\beta_2)^\mathsf T$，故 $y_1=\alpha_1\beta_1/(\alpha_1^2+\beta_2^2)=5\sqrt5/17$，得 $x_1=(10,5)^\mathsf T/17$。直接算 $b-Ax_1=(-3,12)^\mathsf T/17$，长度 $3/\sqrt{17}$；乘 $A^\mathsf T$ 后是 $(-6,12)^\mathsf T/17$，长度 $6\sqrt5/17$。未旋转的小残差第二坐标为 $-\beta_2y_1=-15/(17\sqrt2)$，乘 $\alpha_2$ 的绝对值正是后一长度。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** $\beta_1=\sqrt2$、$u_1=(1,1,0)^\mathsf T/\sqrt2$、$\alpha_1=\sqrt2$、$v_1=(1,0)^\mathsf T$。第一步求出 $p_1=(1,-1,0)^\mathsf T$，因此 $\beta_2=\sqrt2$、$u_2=(1,-1,0)^\mathsf T/\sqrt2$。接下来 $A^\mathsf T u_2=\sqrt2\,v_1$，所以 $\alpha_2=0$。小列为 $(\sqrt2,\sqrt2)^\mathsf T$，拟合 $(\sqrt2,0)^\mathsf T$ 得 $y_1=1/2$。解为 $(1/2,0)^\mathsf T$，数据残差为 $(0,1,0)^\mathsf T$，正规残差为零；最小二乘解的第二个坐标任意，置零才取最小范数。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** $u_1=b/\|b\|$，正特征值假设给 $\|A^\mathsf T u_1\|^2=\sigma^2$，所以 $\alpha_1=\sigma$、$v_1=A^\mathsf T u_1/\sigma$。于是 $Av_1=AA^\mathsf Tu_1/\sigma=\sigma u_1$，故 $\beta_2=0$。小方程给 $y_1=\|b\|/\sigma$，从而 $x_1=A^\mathsf T b/\sigma^2$；它解出 $Ax=b$，且在 $\operatorname{range}(A^\mathsf T)$，所以范数最小。若特征值为零，则 $\|A^\mathsf Tu_1\|^2=0$，在初始化的 $\alpha_1=0$ 停止；最小范数解是零，剩余数据残差为 $b$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 小问题的正规矩阵为 $\left(\begin{smallmatrix}5&3\\3&13\end{smallmatrix}\right)$，右端 $(8,0)^\mathsf T$，解得 $y_2=(13,-3)^\mathsf T/7$。压缩前的残差为 $(2,-4,6)^\mathsf T/7$，长度 $2\sqrt{14}/7$。向量 $w=(1,-2,3)^\mathsf T$ 与两列都正交，单位方向为 $w/\sqrt{14}$，它与右端 $4e_1$ 的内积绝对值为 $4/\sqrt{14}=2\sqrt{14}/7$。正交旋转后的最后一行必平行于该方向（只会差一个符号），故核对了最后一个坐标的读数。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 对修正量的初始从零开始，因此每一步修正均在 $\operatorname{range}(A^\mathsf T)=(\ker A)^\perp$，看不见也改不动 $x_0$ 的 $\ker A$ 分量。若正规残差为零，最终解已是全空间最小二乘解；设其中最小范数解为 $x^\dagger$，写 $x_0=x_{\parallel}+x_{\perp}$，其中 $x_{\perp}\in\ker A$。最终解只能为 $x^\dagger+x_{\perp}$。正交分解给范数平方 $\|x^\dagger\|^2+\|x_{\perp}\|^2$，所以恰在 $x_{\perp}=0$ 时是原问题的最小范数解。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 第一个空间由 $A^\mathsf Tb=(3,1)^\mathsf T$ 张成，令 $x=t(3,1)^\mathsf T$。拟合问题是用 $(9,1)t$ 逼近 $(1,1)$，故 $t=10/82=5/41$，得 $x_1=(15,5)^\mathsf T/41$，数据残差 $(-4,36)^\mathsf T/41$。归一的首列 $w_1=(3,1)^\mathsf T/\sqrt{10}$，所以 $J_1=w_1^\mathsf T\operatorname{diag}(9,1)w_1=41/5$。从 $q_1(z)=1-5z/41$ 读出 $(q_1(9),q_1(1))=(-4,36)/41$，与直接计算相同。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 阈值为 $2\delta=1/5$，零步残差为 $\sqrt{1+\delta^2}>1/5$。第一步空间的候选 $t=1$ 已有残差 $\delta(1-\varepsilon^2)<1/10$，所以真正的第一步也过阈值。由 (17.3)，$0\le t-1\le\varepsilon^2\delta^2=10^{-6}$，$t\varepsilon\delta\le (1+10^{-6})10^{-3}$，故第一步参数误差长度小于 $0.00101$。第二步的参数误差长度为 $\delta/\varepsilon=10$，尽管第二步的数据残差严格更小（为零）。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 固定 $V$ 后，噪声经 $AV$ 的每个左奇异向量方向的倍率为 $s/(s^2+\gamma)$。当且仅当 $s=\sqrt\gamma$，分母的不等式 $s^2+\gamma\ge2s\sqrt\gamma$ 取等；对非零噪声，要让整个向量范数也取等，它应完全落在这些奇异值对应的左奇异子空间中。当 $AV=(1/2)$、$\gamma=1/4$，倍率为 $(1/2)/(1/4+1/4)=1$，恰等于 $1/(2\sqrt\gamma)$。这个验算不要求重新选择方向。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 写 $x=t(2,1)^\mathsf T$，则投影目标为 $2-10t+22t^2$，极小在 $t=5/22$，故 $x_{1,\gamma}=(5/11,5/22)^\mathsf T$、目标值为 $19/22$。全空间正规方程为 $\operatorname{diag}(5,2)x=(2,1)^\mathsf T$，所以 $x_\gamma=(2/5,1/2)^\mathsf T$、目标值 $7/10$。正则化误差平方（即目标值差）为 $19/22-7/10=9/55$。另一方面误差向量为 $(3/55,-3/11)^\mathsf T$，按 (17.5) 计算得 $5(3/55)^2+2(3/11)^2=9/55$，吻合。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 第一步方向为 $a_h=A^\mathsf T b_h=(h,1/2)^\mathsf T$。令 $x=t a_h$，则由二次目标的一阶条件
+$$
+t(h)=\frac{a_h^\mathsf Ta_h}{a_h^\mathsf T(A^\mathsf TA+I)a_h}
+=\frac{h^2+1/4}{2h^2+5/16},\qquad t(0)=4/5.
+$$
+在 $h=0$ 时解的第一个坐标是零；在 $h\ne0$ 时它是 $h t(h)$，所以
+$$
+\frac{\|x_{1,\gamma}(b_h)-x_{1,\gamma}(b_0)\|_2}{\|b_h-b_0\|_2}\ge |t(h)|\longrightarrow4/5>1/2 .
+$$
+这是因方向随数据变化产生的差，和固定子空间的证明并不矛盾。
+
+</div>

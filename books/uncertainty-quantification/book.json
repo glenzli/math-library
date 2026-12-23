@@ -59,6 +59,36 @@
       "title": "第九章　相关的线性读数，怎样算出每一步新增的信息"
     },
     {
+      "id": "multilevel-monte-carlo-and-coupled-corrections",
+      "title": "第十章　大部分样本做得粗，为什么仍能得到精细的平均",
+      "file": "10_multilevel_monte_carlo_and_coupled_corrections.md"
+    },
+    {
+      "id": "randomized-levels-and-unbiased-telescoping",
+      "title": "第十一章　不用预先截断，随机抽一层能不能保持无偏",
+      "file": "11_randomized_levels_and_unbiased_telescoping.md"
+    },
+    {
+      "id": "importance-sampling-gaussian-tails-and-second-moments",
+      "file": "12_importance_sampling_gaussian_tails_and_second_moments.md",
+      "title": "第十二章　罕见事件抽得到，还要问权重会不会爆"
+    },
+    {
+      "id": "mixed-tail-proposals-and-vanishing-relative-error",
+      "file": "13_mixed_tail_proposals_and_vanishing_relative_error.md",
+      "title": "第十三章　罕见事件有两头时，不能只搬一次均值"
+    },
+    {
+      "id": "control-variate-projection-and-training-budget",
+      "file": "14_control_variate_projection_and_training_budget.md",
+      "title": "第十四章　减去一个均值已知的量，怎样真正省下采样"
+    },
+    {
+      "id": "reused-gaussian-controls-and-exact-intercept-risk",
+      "file": "15_reused_gaussian_controls_and_exact_intercept_risk.md",
+      "title": "第十五章　同一批样本能不能既拟合控制系数，又估计均值"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

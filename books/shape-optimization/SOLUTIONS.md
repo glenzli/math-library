@@ -639,3 +639,344 @@ $$
 圆盘上 $(\partial_nu)^2=R^2/4$，又 $2\mathcal T/A=2(\pi R^4/8)/(\pi R^2)=R^2/4$，括号处处为零。对任意区域整体伸缩，式 (9.4) 使第一项积分等于 $4\mathcal T$；又 $\int_{\partial\Omega} x\cdot n\,ds=2A$，一减也为零。这与 $\mathcal T$ 乘 $r^4$、面积平方同样乘 $r^4$ 的尺度不变性相吻合。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解。** 两圆盘的首值分别是 $\alpha/R^2$、$\alpha/r^2$，其中大盘首值不大于小盘首值；大盘的下一值是 $\beta/R^2$。因此并域的第二值是 $\min\{\beta/R^2,\alpha/r^2\}$，高于这两候选值的模态无需参与比较。若 $r/R<\sqrt{\alpha/\beta}$，小盘首值较大，第二值来自大盘第二模态；若 $r/R>\sqrt{\alpha/\beta}$，则来自小盘第一模态。等于该比值时两者重合。特别地，$r=R$ 时二域首值相同，合起来已把前两个序号填满。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解。** 用截断 $u_+$ 和 $-u_-$ 分别测试弱方程，得到 $a(u_\pm,u_\pm)=\lambda m(u_\pm,u_\pm)$。两部分支撑不交（梯度也分别在不同的符号区域几乎处处非零），故 $a(u_+,u_-)=m(u_+,u_-)=0$。对任意 $v=\xi u_++\eta u_-$，分子分母分别是其两个单独贡献乘以 $\xi^2,\eta^2$ 后相加，所以只要 $v\ne0$，比值就是 $\lambda$。变号使该空间确为二维，代入第二特征值的极小极大式得到 $\lambda_2(\Omega)\le\lambda$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解。** 模态 $(i,j)$（$i,j\ge1$）的特征值是 $\pi^2(i^2/a^2+j^2/b^2)$，首个是 $(1,1)$。第二值应从 $(2,1)$ 和 $(1,2)$ 取较小者，因为继续增大任一指标都增加数值；由 $a\ge b$ 选 $(2,1)$。写 $\rho=a/b\ge1$，则第二值为 $\pi^2(4/\rho+\rho)/A$。由均值不等式，$\rho=2$ 取最小的 $4\pi^2/A$。两盘最优值是 $2\pi j_{0,1}^2/A<12\pi/A$，而 $\pi>3$ 给 $4\pi^2/A>12\pi/A$，所以矩形的最优也严格落后。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解。** 由引理 10.1，$A_\pm\ge\gamma/\lambda_2\ge A/[2(1+\epsilon)]$。另一方面 $A_++A_-\le A$，故较大者至多 $A-A/[2(1+\epsilon)]$。因此
+$$
+\frac{|A_+-A_-|}{A}\le 1-\frac{1}{1+\epsilon}=\frac{\epsilon}{1+\epsilon}.
+$$
+这是两个符号区域体量接近平分的说明，单靠此计算不能推出区域边界或形状接近圆盘。后者需要控制各层等周亏量或调用定量 Faber–Krahn 型稳定性，而不是把面积近似相等当作形状证据。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解。** 第 $n$ 次把两闭圆盘（各面积 $A/2$）的圆心取在相距至少 $n+2\sqrt{A/(2\pi)}$ 的两点，用线段相接为紧集 $C_n$。对每个固定的 $n$，它的外邻域面积在半径趋于零时趋于 $A$，所以可分别挑足够薄的光滑连通邻域 $U_n$，使其面积介于 $A$ 与 $A+1/n$。两盘首模态的零延拓给 $\lambda_2(U_n)\le2\gamma/A$。把 $U_n$ 按面积缩放到恰为 $A$，比例趋于一，故由 (10.3) 与缩放后的上界得到第二值趋于 $2\gamma/A$。缩放前直径至少是圆心距离，缩放后仍趋于无穷。这里无需统一指定所有细管半径；每次只须把长线段的邻域做得足够薄。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解。** 对固定可容许振幅 $f$，频率 $m$ 与 $1$ 的 Rayleigh 商之差是
+$$
+(m^2-1)\frac{\int_0^R |f|^2/r\,dr}{\int_0^R r|f|^2\,dr}
+\ge \frac{m^2-1}{R^2}.
+$$
+因为 $r^{-1}\ge r/R^2$，且两种正角频率的有限能量振幅类相同，所以取下确界仍保留该差距。径向均值零问题有另一套约束，并没有相同的 $r^{-1}|f|^2$ 项；不能从正频率的这一逐振幅比较直接得出。正文对径向极小振幅取导数，才把它变成可比较的频率一振幅。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解。** 先直接求导：
+$$
+N_d'=2g'g''+(d-1)\left(\frac{2gg'}{r^2}-\frac{2g^2}{r^3}\right).
+$$
+代入 $g''=-(d-1)g'/r-\mu g+(d-1)g/r^2$ 并合并平方，得
+$$
+N_d'=-2\mu gg'-\frac{2(d-1)}r\left(g'-\frac gr\right)^2.
+$$
+因 $d\ge2,r>0$，后一项必非正。前一项在 $\mu>0,g>0$ 时非正恰需 $g'\ge0$，且 $g'>0$ 能给严格下降。只知道方程或 $g$ 为正而不了解单调性，不能直接以这份分解把两项都判成非正。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解。** 矩形关于原点中心对称，$G(|x|)x/|x|$ 在 $x\mapsto-x$ 下变号，所以其向量积分为零。Neumann 余弦模态的特征值为 $\pi^2(i^2/a^2+j^2/b^2)$，$i,j$ 为非负整数，常量对应 $(0,0)$。排除常量后，最小就是 $\pi^2/\max(a,b)^2$。固定面积 $A=ab$ 时，$\max(a,b)\ge\sqrt A$，且恰在正方形时取等，因此该族内最大为 $\pi^2/A$。这是矩形族内的比较，并不改变圆盘在一般光滑域中的最优性。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解。** 几何重心使两个坐标函数均值零。将两个 Rayleigh 不等式相加，分子为两个常梯度的平方积分之和 $2|\Omega|$，分母为 $\int_\Omega |x-c|^2\,dx$，得到所求界。对半径 $R$ 圆盘，分母是 $2\pi\int_0^R r^3\,dr=\pi R^4/2$，粗界为 $4/R^2$。若等于准确值，两个独立且 Rayleigh 商相同的坐标试探函数都必须是极小元；然而在圆边上，$\partial_\nu(x_i-c_i)=(x_i-c_i)/R$ 不恒为零，违反极小元的 Neumann 边界条件。因此准确圆盘值严格更小，亦即 $\kappa^2<4$。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解。** 记 $B=B_R(c)$，并令 $D_B=\int_B D>0$。定理证明给 $\int_\Omega D\ge D_B$，故
+$$
+\mu_1(B)-\mu_1(\Omega)\ge
+\frac{\int_{B\setminus\Omega}N-\int_{\Omega\setminus B}N}{D_B}.
+$$
+两个差集面积相同，可在它们各自的积分中减去常数 $N(R)$。外侧的 $N(R)-N$ 全非负，内侧的 $N-N(R)$ 也全非负。内侧至少有面积 $q$ 的部分处在半径 $R-\delta$ 以内，故得到
+$$
+\mu_1(B)-\mu_1(\Omega)\ge
+\frac{q\bigl(N(R-\delta)-N(R)\bigr)}{D_B}>0 .
+$$
+它给的是选定中心后的深层缺失量估计，不假定外侧增出的面积分布在某个固定半径。
+
+</div>
+
+## 第十二章
+
+[返回本章习题](12_steklov_spectrum_and_annular_modes.md#习题)
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解。** 取放大后域上的函数 $u_\lambda(x)=u(x/\lambda)$。梯度多出因子 $\lambda^{-1}$，面元乘 $\lambda^2$，故在二维域内能量不变。边界弧长乘 $\lambda$，因此 $\int_{\partial(\lambda\Omega)}u_\lambda^2=\lambda\int_{\partial\Omega}u^2$，而边界均值分子也乘 $\lambda$，仍为零时才符合约束。沿相应的外单位法向 $\partial_\nu u_\lambda=\lambda^{-1}(\partial_\nu u)(x/\lambda)$，调和性保持，所以所有 Steklov 值都乘 $\lambda^{-1}$（反向缩放给回原值）。周长乘 $\lambda$，与本征值的乘积因此保持不变。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解。** $|\nabla x|=1$，故圆盘内能量为 $\pi R^2$；边界上 $x=R\cos\theta$，平方积分为 $R^3\int_0^{2\pi}\cos^2\theta\,d\theta=\pi R^3$，而均值为零。因此商为 $1/R$，恰是最低正值。$x,y$ 分别对应独立的余弦与正弦一次模式，并满足 $\partial_\nu u=u/R$，故都属于该本征空间。若错误地以域内平方积分作分母，$\int_{\Omega}x^2\,dA=\pi R^4/4$，商变成 $4/R^2$；这是二次逆长度的变化，不是 Steklov 谱的尺度。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解。** 写 $\xi=f(0)=A$、$\eta=f(\ell)=A+B\ell$。两端条件是 $-B/a=\sigma\xi$、$B/b=\sigma\eta$。若取非恒定模态 $B\ne0$，相减振幅得
+$$
+B\ell=\eta-\xi=\frac{B}{\sigma}\left(\frac1a+\frac1b\right),
+\qquad \sigma=\frac{a+b}{ab\ell}.
+$$
+同时 $a\xi+b\eta=0$。边界均值分子等于 $2\pi(a\xi+b\eta)$，故为零；但两条边的振幅 $\xi=-B/(a\sigma)$、$\eta=B/(b\sigma)$ 各自非零且异号，所以各自的单边均值都不是零。这是一条在两边之间交换边界量的径向模式。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解。** 在一次角频率选 $f(0)=f(\ell)=1$。对应整个曲面试验函数可取 $f(t)\cos\theta$，在边界的总均值为零。由 (12.5) 其 Rayleigh 商为 $2(\coth\ell-\operatorname{csch}\ell)/(a+b)=2\tanh(\ell/2)/(a+b)$。乘边界长 $2\pi(a+b)$，得到
+$$
+0<\sigma_1|\partial\Omega_{a,b}|\le4\pi\tanh(\ell/2)\longrightarrow0.
+$$
+这里固定的是形状参数 $\ell$ 的极限，无论整体尺度怎样同时改变都成立；单凭尺度不变性不能把厚度小这一条件转成上界。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解。** $\ell=\log2$，$\coth\ell=5/3$，$ab=1/2$，$a+b=3/2$。$k=1$ 的二次式化为 $\sigma^2-5\sigma+2=0$，两根是 $(5\pm\sqrt{17})/2$。总边界长为 $2\pi(1+1/2)=3\pi$。由定理 12.2，第一正值取减号，其归一化值是 $3\pi(5-\sqrt{17})/2$。要使它小于 $2\pi$ 等价于 $\sqrt{17}>11/3$，而 $17>121/9$，所以确实小于。
+
+</div>
+
+## 第十三章
+
+[返回本章习题](13_weinstock_inequality_and_conformal_centering.md#习题)
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解。** 当 $|z|=1$ 时，$|z-a|^2=1-2\operatorname{Re}(\bar a z)+|a|^2=|1-\bar a z|^2$，故模长为一。若 $a\to\zeta\in S^1$ 且 $z\ne\zeta$，分母的极限是 $1-\bar\zeta z=-\bar\zeta(z-\zeta)$，所以分式趋于 $-\zeta$。若 $\mu$ 是单位点质量 $\delta_\zeta$，则 $\int B_a\,d\mu=B_a(\zeta)$ 对所有内点参数都具有模长一，不会为零。此例说明边界的单点例外不能在有原子的测度下一概从积分中去掉。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解。** 把 $\theta$ 平移 $\pi$，密度不变而两坐标取负，故二者加权均值都为零。分别用 $\cos^2\theta=(1+\cos2\theta)/2$、$\sin^2\theta=(1-\cos2\theta)/2$，分母为
+$$
+\int_0^{2\pi}\cos^2\theta(1+\varepsilon\cos2\theta)\,d\theta
+=\pi(1+\varepsilon/2),\qquad
+\int_0^{2\pi}\sin^2\theta(1+\varepsilon\cos2\theta)\,d\theta
+=\pi(1-\varepsilon/2).
+$$
+这给商 $1/(1+\varepsilon/2)$ 和 $1/(1-\varepsilon/2)$。当 $\varepsilon\ne0$ 时不相等，其中较小的那个已小于一；但两分母仍相加为测度的总质量 $2\pi$。因此两条坐标共用的估计不要求各自单独取得同样的商。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解。** 设该转角为 $\varpi=e^{2\pi i/m}$。由测度不变性，$\int z\,d\mu=\int\varpi z\,d\mu=\varpi\int z\,d\mu$，而 $\varpi\ne1$，所以该一次矩为零。因 $B_0(z)=z$，已经居中。若 $m\ge3$，则 $\varpi^2\ne1$，相同论证给 $\int z^2\,d\mu=0$。令 $z=x+iy$，分别取实部、虚部，得到 $\int x^2\,d\mu=\int y^2\,d\mu$ 与 $\int xy\,d\mu=0$。只有二阶旋转时，$\varpi^2=1$，所以不能直接推出后两条。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解。** 若归一化上界取等，两项各自的 Rayleigh 差均非负，所以都必须为零。实际上只要一个试验坐标达到最小商就够：例如 $u_1$ 满足边界条件，在圆周反推得 $(|G'|^{-1}-\sigma_1)\operatorname{Re}z=0$。$\operatorname{Re}z$ 只在两点为零，故 $|G'|$ 在其余圆周恒为 $\sigma_1^{-1}$，由连续性在那两点也相同。随后 $\log|G'|$ 用调和最大原理在盘内也为常数，开映射定理迫使 $G'$ 恒定，故 $G$ 仿射。因此若 $G$ 不仿射，连这两个试验函数中的任意一个都不能单独达到最小商，更不可能整体取等。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解。** 令 $P(s)=ab s^2-(a+b)\coth\ell\,s+1$，其较小根为 $\sigma_1$。欲使归一化值大于 $2\pi$，恰要求 $\sigma_1>s_0=1/(a+b)$。二次式的顶点处 $s_{\mathrm{v}}=(a+b)\coth\ell/(2ab)>s_0$，因为 $(a+b)^2\ge4ab$ 且 $\coth\ell>1$。所以 $s_0$ 在较小根左侧恰当且仅当 $P(s_0)>0$。由 $\coth\ell=(1+q^2)/(1-q^2)$，
+$$
+P(s_0)
+=\frac{q}{(1+q)^2}+1-\frac{1+q^2}{1-q^2}
+=\frac{q(1-3q-2q^2)}{(1+q)^2(1-q)} .
+$$
+分母正，故超过 $2\pi$ 的精确范围是 $0<q<(\sqrt{17}-3)/4$，在临界半径比恰好相等，高于临界比则小于。$a/b=1/4$ 与 $1/2$ 分居临界值两侧，所以前面的两个单例并不矛盾。
+
+</div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**练习 14.1 解。** $g=x$ 有 $g'=1,g''=0$，故第一和式为 $\int_0^L u_1^2\,dx=1$。第二和式为 $4\|u_1'\|_2^2=4(\pi/L)^2$，既可由求导积分，也可由 $u_1$ 的归一化能量求得。将 $g$ 减掉 $L/2$ 时，$a_{1j}$ 只在 $j=1$ 处减少 $L/2$，因为 $\langle u_1,u_j\rangle=\delta_{1j}$；而此处的谱差为零，故两条和式都不变。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**练习 14.2 解。** 特征值为 $m^2+n^2$，$m,n$ 从一开始，因此前四项为 $2,5,5,8$，中间的两个五来自 $(1,2),(2,1)$。$k=2$ 时实际谱隙 $0$，(14.2) 的右侧为 $4(2+5)/(2\cdot2)=7$。$k=3$ 时谱隙 $3$，上界为 $4(2+5+5)/(2\cdot3)=8$。重复特征值跨过截断时，结论只是对零谱隙给出一个非负界，不需要对其中两个振型人为排序。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**练习 14.3 解。** $g=v\cdot x$ 有 $\nabla g=v,\Delta g=0$，且 $|v|=1$，故两条和式右侧分别为 $1$ 与 $4\|\partial_vu_i\|_2^2$。同样让低频方块相消，得到 $\lambda_{k+1}-\lambda_k\le(4/k)\sum_{i\le k}\|\partial_vu_i\|_2^2$。令长边为 $L$、短边为 $L/3$，记 $b=(\pi/L)^2$。谱为 $b(m^2+9n^2)$，首两项是 $10b,13b$（仅把长边方向的 $m$ 从一改到二）。第一振型沿长边的导数能量为 $b$，故方向界是 $4b$；(14.2) 给 $4\lambda_1/2=20b$，实际谱隙为 $3b$。保留方向信息在长薄矩形上更有用。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**练习 14.4 解。** 不相交分量的谱合并后保持重数。令 $b=(\pi/L)^2$，前四项为 $b,b,4b,4b$。$k=1$ 时左侧为零，右侧为 $4b$；$k=2$ 时左侧为 $3b$，右侧仍为 $4(b+b)/2=4b$。若恰在重根中间切开，谱差可能为零，而证明只要求 $j>k$ 时 $\lambda_j-\lambda_i\ge\lambda_{k+1}-\lambda_k\ge0$。这个要求不受重数影响；基可以选在各分量上单独支承，也可以在等谱空间中作正交变换。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**练习 14.5 解。** 用 $\sin^2\theta=(1-\cos2\theta)/2$ 与给定积分，得到 $\int x^2u_1^2\,dx=L^2(1/3-1/(2\pi^2))$。第一条和式因此是 $4L^2(1/3-1/(2\pi^2))$。第二条和式为 $\|4x u_1'+2u_1\|_2^2$，其中 $2u_1$ 来自 $\Delta g=g''=2$。由分部积分 $\int x u_1'u_1=-1/2$，而 $\cos^2$ 的积分给 $\int x^2(u_1')^2=\pi^2/3+1/2$。平方展开并合并便得 $16(\pi^2/3+1/2)+16(-1/2)+4=16\pi^2/3+4$。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**练习 15.1 解。** $\mu=7/2$、$v=(3/2)^2=9/4$。$d=2$ 时 (15.3) 给 $t^2-7t+27/4\le0$，较大的根为 $7/2+\sqrt{11/2}$。因此 $z=\mu+t\le7+\sqrt{11/2}$，约为 $9.35$。舍去方差后只得 $z\le(1+4/2)\mu=21/2=10.5$，确实较宽。两种界都能约束真实的 $5$；保留方差提升的是根据已给信息能得到的上界，并非保证任何具体形状取等。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**练习 15.2 解。** 阈值处两个等于五的特征值都没有正的距离，只有二这一项。所以 $R_1(5)=3,R_2(5)=9$，且 $R_2'(5)=2R_1(5)=6$。新进的两项都是 $(z-5)_+^2$，在五的左右导数都是零，故平方和可微。对一次和而言，新进的是两项 $(z-5)_+$，每项从右增加斜率一；令 $z$ 停在五附近且没有别的特征值，则斜率从左侧的一变成右侧的三。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**练习 15.3 解。** 区间谱此时为 $j^2$，在 $1<z<4$ 仅有第一项贡献，故比值是 $(z-1)^2z^{-5/2}$（$d=1$）。导数为
+$$
+(z-1)z^{-7/2}\frac{5-z}{2}>0
+\qquad(1<z<4).
+$$
+这与定理的单调方向一致。跨过四以后应纳入新项，所以不能把这个单项导数外推到整个半轴。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**练习 15.4 解。** 令 $G(z_0)=(z_0-\lambda_1)^2/z_0^{2+d/2}$。它在 $z_0\downarrow\lambda_1$ 和 $z_0\to\infty$ 都趋零。正区间内对数导数是 $2/(z_0-\lambda_1)-(2+d/2)/z_0$，于是唯一最大点为 $z_0=(1+4/d)\lambda_1$。代回 (15.5)，得到
+$$
+N(z)\ge
+\frac{(4/d)^2}{(1+4/d)^{2+d/2}}
+\left(\frac{z}{\lambda_1}\right)^{d/2}
+\qquad \bigl(z\ge(1+4/d)\lambda_1\bigr).
+$$
+最佳是指仅用第一项构造的这个下界；若还知道更多低频，直接使用 $R_2(z_0)$ 可以给出另一条较强的比较。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**练习 15.5 解。** 拉伸后各特征值为 $L^{-2}\lambda_i$，故 $\widetilde R_2(z)=\sum_i(z-L^{-2}\lambda_i)_+^2=L^{-4}R_2(L^2z)$。于是
+$$
+\frac{\widetilde R_2(z)}{z^{2+d/2}}
+=L^d\frac{R_2(L^2z)}{(L^2z)^{2+d/2}} .
+$$
+右侧把阈值换成与原区域对应的值后，剩下的是 $L^d$；这和区域的 $d$ 维体积缩放相同。单调性本身不会告诉我们比值高频极限的具体常数，只说明这种归一化在尺度上与体积相容。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1。** 取
+$$
+K_t=\begin{pmatrix}3&0&0\\0&3&0\\0&0&1\end{pmatrix}
++t\begin{pmatrix}1&2&1\\2&1&-2\\1&-2&0\end{pmatrix}.
+$$
+对小 $|t|$ 仍正定。压缩的正交特征方向为 $(1,1)$ 与 $(1,-1)$，对应斜率 $3,-1$；耦合到第三坐标的一阶项不会进入压缩。两条按升序排列的簇特征值在 $t>0$ 分别为 $3-t+O(t^2),3+3t+O(t^2)$；在 $t<0$ 分别为 $3+3t+O(t^2),3-t+O(t^2)$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2。** 对每个簇成员，精确谱值为 $(1+t)^{-2}\lambda$，所以所有一阶斜率都为 $-2\lambda$。实对称矩阵的全部特征值相等，则矩阵恰为这一标量乘单位阵。代入 $v(x)=x\cdot n(x)$ 得
+$$
+\int_{\partial\Omega}(x\cdot n)\,\partial_n u_i\,\partial_n u_j\,ds
+=2\lambda\,\delta_{ij}.
+$$
+这个结论包括 $i\ne j$ 时积分为零。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3。** 对系数向量 $a\in\mathbb R^m$ 对应的 $u=\sum_i a_i u_i$，有 $-a^\top M(v)a=\int_{\partial\Omega}v(\partial_n u)^2\,ds\ge0$，故 $M(v)$ 负半定。谱定理把 $-a^\top M(v)a$ 写成非负特征值乘坐标平方的和；该量为零当且仅当 $a\in\ker M(v)$。等价地，$\partial_n u$ 在边界测度 $v\,ds$ 下几乎处处为零。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4。** 未排序的两项为 $(1+pt)^{-2}+4(1+qt)^{-2}$ 和 $4(1+pt)^{-2}+(1+qt)^{-2}$，故斜率依次为 $-2p-8q$ 与 $-8p-2q$。它们相差 $6(p-q)$，一阶分裂当且仅当 $p\ne q$。面积的一阶变化为 $\pi^2(p+q)$；若保持到一阶，则 $q=-p$，斜率为 $6p,-6p$，任何 $p\ne0$ 的此类拉伸都会一阶分裂。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5。** 参数每一侧，簇位移的多重集合都可逐项写为 $t\mu_j+O(t^2)$，只是有序编号不同。平方再求和得到 $G(t)=t^2\sum_j\mu_j^2+O(|t|^3)$，而 $\sum_j\mu_j^2=\operatorname{tr}(M(v)^2)$。若 $G(t)=o(t^2)$，非负的平方和为零，所有 $\mu_j=0$，即 $M(v)=0$，并不能推出重数不变：如普通对称矩阵 $\lambda I+\operatorname{diag}(t^2,-t^2)$，一阶全为零，但非零 $t$ 已分裂。这里反例说明的是一阶谱信息的局限；不需要把它实现成某个边界变形。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1。** 常数积分总为零。若 $k\ne2\nu$，正交性给 $I_c=I_s=0$，两条一阶斜率同为零。若 $k=2\nu$，余弦速度给 $I_c=\pi R,I_s=0$，斜率为 $-\lambda,+\lambda$。正弦速度交换了两个积分的作用：命中时 $I_c=0,I_s=\pi R$，得到同一间隔；未命中则仍不分裂。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2。** 有 $I_0=2\pi Ra,\ I_c=\pi Rb,\ I_s=0$。面积导数为 $RI_0=2\pi R^2a$，两条斜率为 $-2\lambda a-\lambda|b|$ 与 $-2\lambda a+\lambda|b|$，迹导数为 $-4\lambda a$。去掉共同的均值 $-2\lambda a$ 后，只剩 $\pm\lambda|b|$，不依赖 $a$。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3。** 取 $v=G-\overline G$，它零平均而不恒零。先延拓成边界附近的光滑法向场，得到一条面积变化只是 $O(t^2)$ 的形变，再乘 $(|\Omega|/|\Omega_t|)^{1/2}$ 真正修正面积。因修正没有一次项，命题 17.1 给
+$$
+S'(0)=-\int_{\partial\Omega}(G-\overline G)G\,ds
+=-\int_{\partial\Omega}(G-\overline G)^2\,ds<0.
+$$
+取小正参数使总和严格下降。将初始方向取反，沿同样的构造则使导数严格正，总和严格上升。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4。** 两个圆盘的第一特征值分别为 $\lambda/(1+t)$ 和 $\lambda/(1-t)$，由 $R^{-2}$ 缩放得到。对小 $|t|$ 两盘仍分离，各自后续特征值在初始点与这个簇有正间隙，所以排序后的前两项是 $\lambda/(1+|t|)$、$\lambda/(1-|t|)$。总和为 $2\lambda/(1-t^2)$，导数在零处为 $0$，二阶导数为 $4\lambda$。两个未排序支的斜率是 $\pm\lambda$，都不为零；因此从迹一阶消失不能推出单项一阶静止。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5。** 在 $L^2([0,2\pi],d\theta)$ 中，$\cos(2\nu\theta)$ 与 $\sin(2\nu\theta)$ 正交，平方范数都为 $\pi$。所以 $v$ 在它们的张成空间上的投影平方范数为 $(I_c^2+I_s^2)/\pi$，不超过 $\int v^2=\pi R^2$，等号恰为 $v$ 本来就在这个空间中。由命题 17.3，最大的斜率间隔为 $2\lambda$。取等的速度正是 $R\cos(2\nu\theta-\varphi)$（任意相位 $\varphi$），其平均确实为零。
+
+</div>

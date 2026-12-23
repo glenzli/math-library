@@ -84,6 +84,46 @@
       "title": "第十四章　Lᵖ 对偶：积分权重能表示哪些泛函"
     },
     {
+      "id": "regular-conditional-distributions-on-real-line",
+      "file": "15_regular_conditional_distributions_on_real_line.md",
+      "title": "第十五章　条件事件概率为零时，怎样谈一整份分布"
+    },
+    {
+      "id": "conditionally-independent-gluing-and-kernel-composition",
+      "file": "16_conditionally_independent_gluing_and_kernel_composition.md",
+      "title": "第十六章　只知道两对联合分布，怎样拼成三元联合分布"
+    },
+    {
+      "id": "stieltjes-measures-and-bounded-variation",
+      "file": "17_stieltjes_measures_and_bounded_variation.md",
+      "title": "第十七章　给定一条右连续的累计曲线，怎样找回那份测度"
+    },
+    {
+      "id": "singular-measure-derivatives-and-absolute-continuity",
+      "file": "18_singular_measure_derivatives_and_absolute_continuity.md",
+      "title": "第十八章　导数几乎处处可读，为什么还可能少算整段增量"
+    },
+    {
+      "id": "lusin-continuous-approximation-and-lp-density",
+      "file": "19_lusin_continuous_approximation_and_lp_density.md",
+      "title": "第十九章　不连续处可以到处都是，为什么仍能留下大片连续的地方"
+    },
+    {
+      "id": "measure-algebra-and-vitali-hahn-saks",
+      "file": "20_measure_algebra_and_vitali_hahn_saks.md",
+      "title": "第二十章　每个集合都能等到极限，为什么小集合还得到同一份误差预算"
+    },
+    {
+      "id": "pettis-measurability-bochner-integral-and-variation",
+      "file": "21_pettis_measurability_bochner_integral_and_variation.md",
+      "title": "第二十一章　Pettis 可测性、Bochner 积分与总变差"
+    },
+    {
+      "id": "hilbert-vector-radon-nikodym-and-l1-counterexample",
+      "file": "22_hilbert_vector_radon_nikodym_and_l1_counterexample.md",
+      "title": "第二十二章　Hilbert 值 Radon–Nikodym 导数与 L¹ 反例"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

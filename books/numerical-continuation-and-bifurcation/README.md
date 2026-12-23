@@ -15,6 +15,14 @@
 7. [反射对称从哪里长出叉形](07_reflection_symmetry_and_pitchfork.md)
 8. [求一圈回到原点：打靶、相位与周期导数](08_periodic_shooting_phase_and_period_sensitivity.md)
 9. [把长周期分段：多段打靶的线性系统](09_multiple_shooting_and_monodromy_elimination.md)
+10. [两条周期轨道怎样在一个折点相遇](10_fold_of_cycles_and_augmented_return_equations.md)
+11. [第一次返回不复原，第二次为什么会复原](11_scalar_flip_and_period_doubling.md)
+12. [两个折点在参数平面相见：标量尖点](12_two_parameter_scalar_cusp_and_augmented_solver.md)
+13. [三次项失效时，新生的两条周期轨道怎样折叠](13_generalized_hopf_radial_model_and_cycle_fold.md)
+14. [一对乘子穿过单位圆，固定点旁能长出什么](14_cubic_map_invariant_circle_and_resonance.md)
+15. [圆上每步转得不一样，平均转速为何仍存在](15_circle_rotation_numbers_and_frequency_locking.md)
+16. [有理锁频舌的相位曲线与共振平均](16_rational_resonance_tongues_and_fourier_averages.md)
+17. [锁频边缘的离散瓶颈与平方根律](17_locking_edge_bottlenecks_and_rotation_scaling.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -24,4 +32,4 @@
 
 先用第五章认识折点处沿支延拓，再用第六章区分真正的分支切换；第七章加入反射对称和线性谱条件。
 
-第八章把轨道的相位条件与横向回归乘子分开，并给出周期灵敏度；第九章推导多段匹配的精确消元，区分缩短局部传播和改善整个数值系统。
+第八章把轨道的相位条件与横向回归乘子分开，并给出周期灵敏度；第九章推导多段匹配的精确消元，区分缩短局部传播和改善整个数值系统。第十章通过截面返回增广方程定位周期轨道折叠；第十一章从两次复合证明标量翻转，并区分平面自治流和可发生倍周期的映射。

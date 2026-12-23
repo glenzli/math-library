@@ -487,3 +487,220 @@ $$
 **练习 9.5 解。** 若 $y$ 未被 $\varepsilon$ 覆盖，则每个 $s\in S$ 至少有一个坐标 $i(s)$ 满足 $s_{i(s)}>y_{i(s)}+\varepsilon$。令 $d=\min(\varepsilon,\delta)$。小盒 $\prod_i[y_i,y_i+d]$ 在全体参考盒内，由 $y$ 生成，并在各 $i(s)$ 上够不到相应的 $s$，故与 $S$ 的盒并不交。差额至少为 $d^m$。若已知差额 $\Delta<\delta^m$，对任意 $\Delta^{1/m}<\varepsilon\le\delta$ 都能排除遗漏；更大的 $\varepsilon$ 使覆盖条件更宽，当然也成立。证明不要求误差阈值恰等 $\Delta^{1/m}$ 时仍能由两个非严格不等式直接排除遗漏。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 斜率的绝对值为 $2$，所以每段漏损等于该段宽度平方。均匀的三段宽各一，漏面积为 $3$。给定的非均匀分割有宽度 $(1/2,2,1/2)$，故漏面积 $1/4+4+1/4=9/2$，比均匀多 $3/2$。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 由 (10.2)，新增点 $t$ 改善 $(2-t)[f(0)-f(t)]=(2-t)t$。取 $t=1/2$ 得 $3/4$，取 $t=1$ 得 $1$。原漏面积为 $2$，故两种新布置的漏面积分别为 $5/4,1$。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** $s(x)=2-x$，式 (10.3) 是 $2x-x^2/2=(2-x)(1-x)$，等价于 $3x^2-10x+4=0$。唯一落在 $(0,1)$ 的根为 $(5-\sqrt{13})/3$。漏损导数为 $5x-(3/2)x^2-2$，其导数是 $5-3x>0$，因此导数在该根从负变正，唯一全局最小成立。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 在每个间隙 $[u,v]$，将 $m\le s\le M$ 乘上非负权 $v-t$ 后积分，得 $m(v-u)^2/2\le e(u,v)\le M(v-u)^2/2$，求和即得第一问。任意分割的宽度平方和至少为 $(b-a)^2/n$，下界保持；取均匀分割得到上界 $M(b-a)^2/(2n)$，所以最优漏损落在这些数之间。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 仅有内点 $1/4$、$3/4$ 两种候选，宽度分别是 $(1/4,3/4)$ 与其反序。故 $D_{2,3}=(1/16+9/16)/2=5/16$，两种分割都达到。不限网格的唯一均匀切点是 $1/2$，漏面积 $(1/4+1/4)/2=1/4$，网格加了 $1/16$ 的损失。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** $A=(b-a)\sqrt{s_0}$，$F(x)=(x-a)/(b-a)$，所以等 $F$ 就是从 $a$ 到 $b$ 的均匀 $n$ 等分。损失为 $\frac{s_0}2n[(b-a)/n]^2=A^2/(2n)$，不仅渐近成立，而且是每个 $n$ 的精确最优值。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** $\int_0^x\sqrt{1+2t}\,dt=((1+2x)^{3/2}-1)/3$，故
+$$
+F(x)=\frac{(1+2x)^{3/2}-1}{3^{3/2}-1},\qquad
+x_i=\frac{[1+(3^{3/2}-1)i/n]^{2/3}-1}{2}.
+$$
+按 $F'(x)=\sqrt{1+2x}/A$，右端密度是左端的 $\sqrt3$ 倍，而非斜率的三倍。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 普通均匀宽度 $h=(b-a)/n$。每段用左端斜率代替实际斜率，因 $e_i=\int_{x_i}^{x_{i+1}}(x_{i+1}-t)s(t)\,dt$，误差至多 $\omega(h)h^2/2$。因此 $nE_n^{\rm uniform}=\frac{b-a}{2}\sum_i h s(x_i)+o(1)$，由黎曼和得到所给极限。Cauchy–Schwarz 给 $(\int\sqrt s)^2\le(b-a)\int s$，只有 $\sqrt s$ 几乎处处常量才等；连续性使等同于 $s$ 恒常。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** $s(x)=2x$，$\int_0^x\sqrt{2t}\,dt=(2\sqrt2/3)x^{3/2}$，所以形式上 $F(x)=x^{3/2}$，节点 $x_i=(i/n)^{2/3}$。第一间距 $n^{-2/3}$ 比 $1/n$ 大。正下界所给 $l_i\ge\sqrt m h_i$ 的估计在零附近不存在，这正是定理的等质量网格 $O(1/n)$ 估计不能直接套用的原因；这里只计算该网格，不用它推断所有退化前沿的最优阶。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 若 Lipschitz 常数为 $K$，式 (11.1) 的右侧至多 $Kh_i^3/2$。等 $F$ 网格满足 $\max h_i\le A/(n\sqrt m)$，且 $\sum h_i=b-a$，所以 $\sum h_i^3\le(\max h_i)^2(b-a)=O(n^{-2})$。主项 $\frac12\sum l_i^2=A^2/(2n)$，故得到所求。对未知最优网格，这只给上界；定理对其最大间距仅推得 $O(n^{-1/2})$，不能用同一代入就给 $O(n^{-2})$ 的下误差，需额外估计。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**解 12.1。** 线段上的向量可写为 $g_1+t(g_2-g_1)=(1+2t,2-3t)$，$0\le t\le1$。对平方范数求导，令 $(-4+13t)=0$，得 $t=4/13$，处在线段内部，因此权重是 $9/13,4/13$，而 $p=(21/13,14/13)$。其平方范数为 $49/13$，所以 (12.2) 最小值为 $-49/26$，最小方向为 $-p$。直接代入两个内积得到 $\langle g_1,-p\rangle=(-21-28)/13=-49/13$、$\langle g_2,-p\rangle=(-63+14)/13=-49/13$；两权都正，两个投影不等式都取等。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**解 12.2。** 解 $a\lambda_1-b\lambda_2=0$、$\lambda_1+\lambda_2=1$，得 $\lambda_1=b/(a+b),\ \lambda_2=a/(a+b)$。对线性目标，两权从未为零，加权和处处为零；任何除了当前点的候选若降低一项便抬高另一项，所以所有点都是 Pareto 有效点。在负平方例中，原点的两个梯度都是零，每个方向的一阶导数都是零。但 $t\ne0$ 时两项真实值分别为 $-t^2$ 与 $-2t^2$，均低于原点的零。起作用的是二阶变化，不是被一阶比较漏算的某个梯度。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**解 12.3。** 梯度凸包总包含第一个梯度 $0$，所以每个 $t$ 都临界。由于第一项恒为零，没有任何比较能让第一项严格减小，故每一点都弱 Pareto 有效。若 $t\ne0$，取 $y=0$ 使第一项不变、第二项严格变小，此时 $t$ 不是 Pareto 有效；反之零点已使两项同时最小，故 Pareto 有效集为 $\{0\}$。零组合满足 $2t\lambda_2=0$，故当 $t\ne0$ 必须取 $\lambda_2=0$，只有在 $t=0$ 时才可取全正权重，例如 $(1/2,1/2)$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**解 12.4。** 取前两个梯度的中点 $p=(1,1)$，则 $p$ 在凸包里，而且与前三个梯度的内积是 $2,2,6$，皆不小于 $\|p\|^2=2$。对任意凸组合 $z$，有 $\langle z-p,p\rangle\ge0$，把 $\|z\|^2=\|p\|^2+2\langle z-p,p\rangle+\|z-p\|^2$ 展开即可知 $p$ 是唯一最近点。删去第三个梯度后，以上候选和证书都不变，因此得到同一个 $p$。加入 $(-1,-1)$ 后，其与 $p=(1,1)$ 的中点为原点。由于原来的 $p$ 仍由前两个梯度平均得到，整个新凸包含原点，最短向量变为 $0$。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**解 12.5。** 取一组实现 $p(x)=\sum_i\lambda_i g_i$ 的非负权。凸性支撑不等式结合所有目标都至少减少 $\eta$，给出
+$$
+\langle p(x),y-x\rangle
+\le\sum_i\lambda_i\bigl(f_i(y)-f_i(x)\bigr)
+\le-\eta .
+$$
+另一方面 Cauchy–Schwarz 给左端不小于 $-\mu(x)\|y-x\|\ge-\mu(x)R$，合起来就是上界。若所有目标在一维上都等于 $x\mapsto ax$（$a>0$），取 $y=x-R$，此时 $\mu(x)=a$，各目标都准确减少 $aR$，故可取等。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**解 13.1。** 在 $(0,2)$ 处两梯度为 $(-2,4),(2,4)$，凸包最近点 $(0,4)$，故 $d=(0,-4)$、$\mu^2=16$。两目标此时均为 $5$。试 $\alpha=1$，新点 $(0,-2)$ 仍两项同为 $5$，却需两项均不超过 $5-(1/4)16=1$，故拒绝。缩到 $\alpha=1/2$，得到 $(0,0)$、两目标都为 $1$，而允许的上界是 $5-(1/4)(1/2)16=3$，所以接受。新点的最短凸组合为零，下一轮已达到一阶停止条件。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**解 13.2。** 这里 $L=6$、$p=6x$、新点 $x^+=(1-6\alpha)x$。将目标代入 (13.1)，再除以 $3x^2>0$，得到
+$$
+(1-6\alpha)^2\le 1-3\alpha
+\quad\Longleftrightarrow\quad
+36\alpha^2-9\alpha\le0.
+$$
+所以合法正步长恰为 $0<\alpha\le1/4$。试 $1$、$1/2$ 均失败，$1/4$ 正好取等并被接受。命题 13.1 统一保证的下界是 $\min(1,2(1/2)(3/4)/6)=1/8$，小于本次实际步长。它没有使用试探序列正好落在阈值上的额外信息。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**解 13.3。** $\sigma\underline\alpha=1/32$，(13.3) 给前 $N$ 步最小平方残差至多 $256/N$。要使此上界不大于 $1/100$，取 $N\ge25600$。只对 $f_r$ 的下降不等式望远镜相加就已限制了所有步的共同残差，所以仅它一个下界足够。其他目标仍要通过每步的检查，以保证真正是共同下降，但无须另行求它们的下界。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**解 13.4。** 两个近似梯度的凸包是从 $(2,0)$ 到 $(0,2)$ 的线段，最短点是 $(1,1)$，$\widetilde\mu=\sqrt2$。于是 $d=(-1,-1)$ 的每个真实目标一阶导数都不超过 $-\sqrt2(\sqrt2-1/2)=-2+\sqrt2/2$。若允许误差为 $2$，可取真实梯度 $g_1=(2-\sqrt2,-\sqrt2),\, g_2=(0,2)$。第一个梯度与近似值的距离恰为 $2$，而 $\langle g_1,d\rangle=-2+2\sqrt2>0$。该方向这时甚至会在一阶把第一项目标抬高，不再是共同下降方向。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**解 13.5。** 无约束时在 $0$ 的梯度凸包是 $[1,2]$，得 $p=1$、$d=-1$，任意正步长都离开 $[0,\infty)$。在约束下只能取 $d\ge0$，因此目标 $2d+d^2/2$ 在零取最小。
+
+一般闭凸 $S$ 下，$x+d\in S$ 是含零的闭凸条件，而 (12.2) 连续且严格凸，并由 $\|d\|^2/2-(\max_i\|g_i\|)\|d\|$ 从下方控制，故存在唯一最小点。若 $d_*\ne0$，对 $0\le t\le1$，$x+td_*$ 仍可行，且 (12.2) 沿该线段为 $tB+t^2\|d_*\|^2/2$，其中 $B=\max_i\langle g_i,d_*\rangle$。此函数在 $t=1$ 取最小，左导数 $B+\|d_*\|^2$ 不大于零，于是得到所需上界。若 $d_*=0$，假设存在 $x+d\in S$ 且 $\max_i\langle g_i,d\rangle<0$，则把 $d$ 乘足够小的 $t>0$，线性项压过平方项，目标变为负，矛盾。故没有任何朝可行域内的线段方向能使全部目标的一阶导数严格为负。
+
+</div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 两梯度组成线段，第二坐标恒为 $2y$，第一坐标在 $[x-1,x+1]$，故最近点为 $(x-\operatorname{clip}_{[-1,1]}x,2y)$。若 $x_0$ 在区间内，横坐标不动；若在外，距最近端点每步乘 $1-\alpha$ 且不跨过该端点。$y_j=(1-2\alpha)^j y_0\to0$。所以极限为 $(\operatorname{clip}_{[-1,1]}x_0,0)$，随初值可落在整个前沿线段上。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 最近梯度为 $(x,0)$，于是 $x_j=2^{1-j}$、$y_j=3$。极限 $(0,3)$ 的第一项已取得全局最小值，没有点可严格降低两项；但 $(0,0)$ 保持第一项为零，第二项由 $9/2$ 降至零，故不是 Pareto 有效点。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 剖面不包含任何关于 $y$ 的约束，因此随便移动纵坐标都留在初始下水平集。两梯度都是水平向量，最近点为 $(x-\operatorname{clip}_{[0,1]}x,0)$。取 $0<\alpha\le1$，横坐标趋于最近区间点且不会越过它，纵坐标不变。$z=(\operatorname{clip}_{[0,1]}x_0,y_0)$ 在两项上都不超过任何一步；对区间外的初值，迭代一直向两个平方损失共同的下降侧移动。该 $z$ 给定理的第二个条件。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 对 $z=0$，由正弦的 Lipschitz 界和 $|\log(j+2)-\log(j+1)|\le1/(j+1)$，有 $|x_{j+1}^2-x_j^2|\le2/(j+1)$。于是可取趋零、但不可求和的误差 $e_j=2/(j+1)$。取 $j+1$ 为最接近 $e^{2\pi k}$ 或 $e^{2\pi k+\pi/2}$ 的整数，分别得到趋于 $0$ 和 $1$ 的子列，平方距离不趋同值。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 对任意两个不同点，那个获正权的严格凸项使加权凸性不等式严格，其余项的非严格凸性不破坏严格性。因此加权和仍严格凸。零梯度使极限是它的唯一全局极小点；任何另一点若各项均不增就会使加权和不增，这与唯一性矛盾，故得到 Pareto 有效性。
+
+</div>
+
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 区间内弱有效，所以缺口为零。$x>1$ 时，任何 $z$ 的最小改善不超过第一项的改善，至多 $(x-1)^2/2$。取 $z=1$，第二项的改善比第一项多 $2(x-1)>0$，故正好达到上界。$x<-1$ 对称。即 $\mathcal G(x)=\tfrac12\operatorname{dist}(x,[-1,1])^2$。每步距最近端点乘 $1-\alpha$，缺口实际乘 $(1-\alpha)^2$。此处 $\kappa=L=1$，定理给 $1-\alpha$，是安全但不是精确的下降因子。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 取 $f_1(x)=x,\ f_2(x)=2x$。对任意固定 $x$，让 $z\to-\infty$，两项改善都趋于正无穷，故 $\mathcal G(x)=+\infty$。取 $z=x$ 仅说明上确界不小于零；该例的梯度为常数，满足任意选取的正 Lipschitz 上界，但初始共同下水平集不有界。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** $\sum_{j<k}\alpha_j=A\sum_{r=1}^k 1/r\ge A\log(k+1)$，故界为 $O(1/\log(k+1))$。若步长有统一正下界，则分母至少 $2k\alpha_*$，得到 $R^2/(2k\alpha_*)$。此处说的是定理所保证的速率，不是每个例子必然只有这么快。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** $2\kappa=1$，由上界见 $\mu(x)\le10^{-2}$ 足够。反方向，$\mu(x)^2\le2L\mathcal G(x)\le10^{-3}$，所以 $\mu(x)\le\sqrt{10^{-3}}\approx0.03162$。两个方向控制的常数不同。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 记 $q=1-\kappa\alpha\in(0,1)$。由定理，$\mathcal G(x_j)\le q^j\mathcal G(x_0)$，且 $\mu(x_j)\le\sqrt{2L\mathcal G(x_j)}$。故步长向量范数至多 $\alpha\sqrt{2L\mathcal G(x_0)}q^{j/2}$，可求和。$\mathbb R^n$ 完备，序列收敛到 $x_\infty$；从第 $k$ 步起求尾和得
+$$
+\|x_\infty-x_k\|\le
+\frac{\alpha\sqrt{2L\mathcal G(x_0)}}{1-\sqrt q}\,q^{k/2}.
+$$
+
+</div>

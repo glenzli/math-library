@@ -565,3 +565,317 @@ $$
 若水道没有损失，这份能量全部以离开口门的波流出。
 
 </div>
+
+## 第十章
+
+<div data-mb-solution="ch10-ex01-answer" data-mb-for="ch10-ex01">
+
+**解 10.1。** 模平方为 $5+4\cos(\pi t/6+\pi)$。在 $t=0$ 已取到最小，之后最早的极大是相位到 $2\pi$ 时，即 $t=6$；若只数严格正时刻，第一次极小是 $t=12$。相邻峰差 $2\pi/(\pi/6)=12$。模的最小值为 $|2-1|=1$，两分量在反相时也不能完全抵消。
+
+</div>
+
+<div data-mb-solution="ch10-ex02-answer" data-mb-for="ch10-ex02">
+
+**解 10.2。** 相位角依次为 $-3\pi/4,-\pi/4,\pi/4,3\pi/4$。第一与第三、第二与第四的方向各相差 $\pi$，故四项相消，$c=0$。两列正交且单位，$G=I$，故最优扰动常数与条件数都为 $1$。任取观测扰动在列空间内，即达到范数不增的等号。
+
+</div>
+
+<div data-mb-solution="ch10-ex03-answer" data-mb-for="ch10-ex03">
+
+**解 10.3。** 两相位为 $\pm\pi/6$，$c=(e^{-i\pi/6}+e^{i\pi/6})/2=\sqrt3/2$。故 $\|Xv_+\|^2=1+\sqrt3/2$、$\|Xv_-\|^2=1-\sqrt3/2$。条件数是 $\sqrt{(2+\sqrt3)/(2-\sqrt3)}=2+\sqrt3$，其中用了 $(2+\sqrt3)(2-\sqrt3)=1$。
+
+</div>
+
+<div data-mb-solution="ch10-ex04-answer" data-mb-for="ch10-ex04">
+
+**解 10.4。** 三相位为 $-\delta,0,\delta$，故 $c=(1+2\cos\delta)/3$，在零附近正。于是 $1-\rho=(2/3)(1-\cos\delta)=\delta^2/3+O(\delta^4)$。代入 (10.3) 得 $|\delta|^{-1}\sqrt3(1+O(\delta^2))$，这里取非零的 $\delta$ 趋向零。
+
+</div>
+
+<div data-mb-solution="ch10-ex05-answer" data-mb-for="ch10-ex05">
+
+**解 10.5。** 前一个跨度给 $\rho_\infty=2/\pi$，极限条件数 $\sqrt{(\pi+2)/(\pi-2)}$；后一个跨度给 $\rho_\infty=0$，极限条件数为 $1$。两个采样方案都令 $n\to\infty$，却在两个区间上分别平均半圈和一圈的相位；夹角的区别由跨度而不是样本数决定。
+
+</div>
+
+## 第十一章
+
+<div data-mb-solution="ch11-ex01-answer" data-mb-for="ch11-ex01">
+
+**解 11.1。** 居中后两相位为 $\pm\pi/4$，故 $\rho=1/\sqrt2$。最大方差 $\sigma^2/(1-1/\sqrt2)$，最小方差 $\sigma^2/(1+1/\sqrt2)$，二者之比 $(\sqrt2+1)/(\sqrt2-1)=3+2\sqrt2$。全给同一端只有一个相位，$\rho=1$；信息矩阵秩一，不能把两系数分别估计。
+
+</div>
+
+<div data-mb-solution="ch11-ex02-answer" data-mb-for="ch11-ex02">
+
+**解 11.2。** 忽略全局旋转和可能的共轭，$c=p+(1-p)e^{i\theta}$。平方展开是 $p^2+(1-p)^2+2p(1-p)\cos\theta$，从一减去它即得到题中公式。因 $\sin^2(\theta/2)>0$，$p(1-p)$ 的唯一最大值在 $p=1/2$，故 $\rho$ 唯一最小、最大系数方差也最小。端点 $p=0,1$ 令设计不满秩。
+
+</div>
+
+<div data-mb-solution="ch11-ex03-answer" data-mb-for="ch11-ex03">
+
+**解 11.3。** 均值是 $T/2$，方差为 $(1/4+1/4)(T/2)^2=T^2/8$。居中后平均相位为 $(1+\cos(\theta/2))/2$，非负故等于 $\rho$。于是 $1-\rho=(1-\cos(\theta/2))/2=\theta^2/16+O(\theta^4)$。两端各半时 $1-\rho=1-\cos(\theta/2)=\theta^2/8+O(\theta^4)$，恰是前者两倍。
+
+</div>
+
+<div data-mb-solution="ch11-ex04-answer" data-mb-for="ch11-ex04">
+
+**解 11.4。** 令 $q=e^{2\pi i/3}$。两列是 $(1,q,q^2)$ 和 $(1,q^2,q)$，它们的平均都为 $(1+q+q^2)/3=0$。两列加权内积也等于该和除以三，两加权范数都为一。故 $W^{1/2}X$ 已与常数背景正交，投影不改变它，$G_{\rm res}=I$，两振幅都唯一。
+
+</div>
+
+<div data-mb-solution="ch11-ex05-answer" data-mb-for="ch11-ex05">
+
+**解 11.5。** 不同时刻使背景的常数列和时间列独立，$W$ 正权不改变其秩。有 $n$ 个复读数时，投影后空间最多为 $n-2$ 维；$n=3$ 时秩至多一。要保住两个独立振幅须 $n-2\ge2$，即至少四个点。四个点不是充分条件，例如在 $0,1,2,3$ 取角频率 $1$ 和 $1+2\pi$，两指数列完全重合，投影也不能把它们变成独立列。
+
+</div>
+
+## 第十二章
+
+<div data-mb-solution="ch12-ex01-answer" data-mb-for="ch12-ex01">
+
+**练习 12.1 题解。** 静止波速为 $c_0=2$，水深九处有 $c=3$。简单波关系给 $u=2(c-c_0)=2$。两条特征速度为 $u+c=5$ 和 $u-c=-1$；$R_+=u+2c=8$，$R_-=u-2c=-4$，后者仍为全域指定的 $-2c_0$。虽然计算得左特征速度为负，该支不带独立的左行扰动，因为 $R_-$ 恒定。
+
+</div>
+
+<div data-mb-solution="ch12-ex02-answer" data-mb-for="ch12-ex02">
+
+**练习 12.2 题解。** 在 $X=1$ 时二倍频首项为 $-\tfrac34\epsilon^2\sin(2(T-1))$，在 $X=2$ 时为 $-\tfrac32\epsilon^2\sin(2(T-2))$。基频振幅首项皆为 $\epsilon$，故二倍频与基频的振幅比首项分别为 $3\epsilon/4$ 与 $3\epsilon/2$。用 $\tau=T-X$ 比较，相对基频两倍的相位，$-\sin2\tau=\cos(2\tau+\pi/2)$。频率翻倍意味着传播时间相位也翻倍，不应比较两个不同频率的原始钟面角。
+
+</div>
+
+<div data-mb-solution="ch12-ex03-answer" data-mb-for="ch12-ex03">
+
+**练习 12.3 题解。** 当 $s=3\pi/2$，$F=0,F'=1$，$\Lambda(0)=1,\Lambda'(0)=3/2$，所以该相位的距离是 $2/(3\epsilon)$，给 $X_*$ 上界。另一方面对所有 $F'>0$，有 $F'\le1$，而 $\Lambda(\epsilon F)^2/\Lambda'(\epsilon F)=2/3+O(\epsilon)$ 一致成立，因此每个正斜率的候选距离都至少为 $(2/3-C\epsilon)/\epsilon$。夹逼给 $X_*=\frac{2}{3\epsilon}(1+O(\epsilon))$；首项确定，不意味着最早相位精确等于 $3\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch12-ex04-answer" data-mb-for="ch12-ex04">
+
+**练习 12.4 题解。** 由简单波条件 $c=c_0+u/2$，代 $h=c^2/g$ 得
+$$
+h(0,t)-h_0=\frac{c_0A}{g}\cos(\omega_0t)
+ +\frac{A^2}{8g}\bigl(1+\cos(2\omega_0t)\bigr).
+$$
+第二项来自把指定的流速换成水深的平方关系，在入口就有常数与二倍频。式 (12.5) 所讨论的入口输入直接指定了单频水深，因此入口没有这项；二者的差别是边界量不同。
+
+</div>
+
+<div data-mb-solution="ch12-ex05-answer" data-mb-for="ch12-ex05">
+
+**练习 12.5 题解。** 对 $F=\sin$，$FF'=\tfrac12\sin2\tau$，故二倍频项为 $+\tfrac34 X\epsilon^2\sin(2(T-X))$。余弦变成正弦等价于把入口时钟平移 $\pi/2$；把余弦解式中的 $\tau$ 改为 $\tau-\pi/2$，基频变成正弦，二倍频的 $\sin(2\tau-\pi)$ 正好变号，同样得这个结果。模型的非线性系数和传播机制都没变。
+
+</div>
+
+## 第十三章
+
+<div data-mb-solution="ch13-ex01-answer" data-mb-for="ch13-ex01">
+
+**练习 13.1 题解。** 注意这里应在传播时钟 $\tau=T-X$ 上运算。先平方：
+$$
+F(\tau)^2=\tfrac58+\tfrac12\cos2\tau
+           +\tfrac12(\cos\tau+\cos3\tau)+\tfrac18\cos4\tau .
+$$
+所以二阶修正为 $(3X\epsilon^2/4)$ 乘
+$-\tfrac12\sin\tau-\sin2\tau-\tfrac32\sin3\tau-\tfrac12\sin4\tau$。相对于入口，频率一是差频、与第一个基频重合；频率二是频率一的倍频、与第二个基频重合；频率三、四则是新出现的和频与第二个倍频。重合项需要与原项作为同一个频率的两个相位分量来相加。
+
+</div>
+
+<div data-mb-solution="ch13-ex02-answer" data-mb-for="ch13-ex02">
+
+**练习 13.2 题解。** 差频为 $2\delta$，和频为二，由 (13.2) 振幅之比为 $\delta$（假定 $X>0$，入口点两个二阶传播修正都为零）。当 $\delta\to0$，差频项的前因子也趋零。若直接令两频率相等，平方中的差频余弦会变成常数；但修正取的是平方的导数，常数项恰被消去。因此没有可由该差频极限留下的常数水位偏移。
+
+</div>
+
+<div data-mb-solution="ch13-ex03-answer" data-mb-for="ch13-ex03">
+
+**练习 13.3 题解。** 由 (13.3) 先取 $\Psi(v)=v$ 再取 $\Psi(v)=v^2$，得平均为零、均方为 $\epsilon^2/2$，故均方根为 $\epsilon/\sqrt2$，都与位置无关。将截断式 $\epsilon\cos\tau-(3/4)X\epsilon^2\sin2\tau$ 平方再取平均，两频率的交叉项零，但第二项平方给 $9X^2\epsilon^4/32$。这是假如用截断式所得到的四阶项；实际三阶波形与一阶波形的乘积也在四阶，不能从只准到二阶的截断推断该四阶项代表真实增长。
+
+</div>
+
+<div data-mb-solution="ch13-ex04-answer" data-mb-for="ch13-ex04">
+
+**练习 13.4 题解。** 时间分布由 (13.3) 不变。对入口，只需在一周期上数 $\cos s>a/\epsilon$ 的长度，两个区间合长 $2\arccos(a/\epsilon)$。除以 $2\pi$ 得所求比例 $\pi^{-1}\arccos(a/\epsilon)$。阈值严格在峰谷之间，达到等号的时刻集合在入口为零测集，传播后的时间分布同样在此值无原子，所以用严格或非严格不等号都给同一比例。
+
+</div>
+
+<div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
+
+**练习 13.5 题解。** 每项余弦的长期平均为零，因为其积分原函数有界。平方时，两项各自的均方分别是 $\epsilon^2 A^2/2$ 与 $\epsilon^2 B^2/2$；交叉余弦积拆成和、差频，二者频率均非零，所以长期平均也为零。因此入口长期平均为零、均方为 $\epsilon^2(A^2+B^2)/2$。用 (13.4) 的长期结论，两数在传播后完全保留，不需假设两个分潮的周期可公度。
+
+</div>
+
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** 速度公式化成 $c_\pm^2=gH(1\pm\sqrt r)$。在第一行应用 $h_2/h_1=c_\pm^2/(gH)-1$，得一组向量 $(1,\sqrt r)$ 和 $(1,-\sqrt r)$，代入第二行也满足特征方程。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 两厚度同乘 $s$ 时 $A$ 整体乘 $s$，故特征向量保持，平方速度乘 $s$、速度乘 $\sqrt{s}$。比例式的分子分母同时乘 $s$，所以 $\eta/\zeta$ 保持不变。这和只改变一层厚度不同，后者也可能改变振型。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** 极限为 $g(H_1+H_2)$ 和零。能量中的势项 $g(\rho_2-\rho_1)\zeta^2/2$ 此时消失；在自由面不动时，界面变形没有来自密度差的回复力。零速并不是一个仍由该回复力产生、但传播慢到看不出的波。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** 行进波 $h=q\,P(x-c_\pm t)$ 代入 $h_t+v_x=0$ 得 $\partial_x(v-c_\pm h)=0$，去掉常值流量便有 $v=c_\pm h$。又 $A h=c_\pm^2 h$，故 $\mathcal E=c_\pm^2 h^{\mathsf T}Wh$，$\mathcal F=c_\pm^3 h^{\mathsf T}Wh=c_\pm\mathcal E$。符号为向右，向左波的相应通量换号。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** $\sqrt r=9/10$，故 $c_-^2=gH/10,\ c_+^2=19gH/10$，速度比 $c_-/c_+=1/\sqrt{19}$。振幅式给慢支 $\eta/\zeta=-1/9$，快支为 $19/9$。故慢支海面与界面反相且海面信号更弱，快支则同相。
+
+</div>
+
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 零频时 $fJq=-c^2\nabla z$，故 $q=(c^2/f)J\nabla z$，自动无散。平面 Fourier 分量上 $\xi=(c^2/f)\Delta z=-(c^2/f)|\boldsymbol k|^2z$，所以 $Q=-(f^2+c^2|\boldsymbol k|^2)z/f$。因前系数非零，唯有 $z=0$ 才有 $Q=0$，此时流量也为零。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 令正交方向为 $e=\boldsymbol k/|\boldsymbol k|$ 与 $Je$。质量式给 $q_\parallel=\omega z/|\boldsymbol k|$，横向动量式 $-i\omega q_\perp+f q_\parallel=0$ 给 $q_\perp/q_\parallel=-if/\omega$。当 $f\to0$，横向分量消失，频率绝对值趋于 $c_\pm|\boldsymbol k|$，恢复第十四章的外波和内波相速。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** $k_\pm=\sqrt3 |f|/c_\pm$，所以波长 $2\pi c_\pm/(\sqrt3 |f|)$，内外之比为 $c_-/c_+<1$。群速为 $(\sqrt3/2)c_\pm$，内外比同样为 $c_-/c_+$；相对于各自的非旋转波速都乘了 $\sqrt3/2$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** $\kappa_\pm=(\sqrt3/2)|f|/c_\pm$，下降到 $1/e$ 的距离为 $1/\kappa_\pm=2c_\pm/(\sqrt3|f|)$。由于 $c_-<c_+$，内模态的振幅衰减长度更短。此结论针对同一频率的体波受迫模式，并非某个摩擦系数的比较。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 令 $Z$ 为厚度振幅，$k>0$。$Q_x=\omega Z/k$，$Q_y=-ifQ_x/\omega$。对实场时平均，$\overline{\mathcal F_x}=c^2\omega |Z|^2/(2k)$，而
+$$
+\overline{\mathcal E}=\frac{|Z|^2}{4}\left[c^2+\frac{\omega^2+f^2}{k^2}\right]
+=\frac{\omega^2}{2k^2}|Z|^2
+$$
+由色散式得到。二者之比 $c^2 k/\omega$ 正是 $d\omega/dk$；若忽略 $Q_y$，在 $f\ne0$ 时便得不到正确结果。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** $N^2-\omega^2=\omega^2-f^2=4$，故两个水平波数都取 $m=-2$。压力振幅等于 $(2/\sqrt5)W$，竖直平均通量为正。对色散式在固定 $m$ 时求偏导可见
+$$
+\partial_k\omega=\frac{(N^2-f^2)km^2}{\omega(k^2+m^2)^2},
+$$
+其符号等于 $k$ 的符号。竖直群速式的符号是 $-m$ 的符号，两个波都向上。两项分别把能量送往右上和左上，不会因为 $k$ 变号而换成向下。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 定义 $\Gamma=\sqrt{(\omega^2-f^2)(N^2-\omega^2)}/\omega$。按正负成对，$\pm k$ 各贡献 $a^2/4$，$\pm2k$ 各贡献 $b^2/4$，故
+$$
+\mathcal C=\frac{\Gamma |U|^2 k}{4}(a^2+2b^2).
+$$
+相位改变 $\pm2k$ 的复系数方向而不改模长，其与 $\pm k$ 的交叉乘积只在空间平均后消去。比如在 $x=0$，竖速与压力的复振幅分别为 $-2kUb\sin\phi$、$-\Gamma Ub\sin\phi$，所以本处时间平均通量是 $\Gamma k |U|^2 b^2\sin^2\phi$。当 $bU\ne0$ 时，这一点的通量的确随 $\phi$ 变化。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 两个波数 $\pm k$ 的有界根相同，为 $i\kappa$，其中
+$$
+\kappa=\frac{k\sqrt{4N^2-f^2}}{\sqrt3 f},
+\qquad
+\frac1\kappa=\frac{\sqrt3f}{k\sqrt{4N^2-f^2}} .
+$$
+两支压力与竖速共享同一纯虚比例 $-i(\omega^2-f^2)\kappa/(\omega k^2)$，故叠加后的压力和竖速复振幅逐点仍满足该比例。其乘积取共轭后是纯虚数，周期平均的实竖向压力功为零。若地形包含不同的 $|k|$，这一逐点推导不再直接适用，因为纯虚比例的数值可能不同；第十六章的双平均通量结论仍成立。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 由正交性 $S=\sum_{k\ne0}k^2|h_k|^2$。去掉通量的正常数 $C_0=|U|^2\sqrt{(\omega^2-f^2)(N^2-\omega^2)}/(2\omega)$ 后，要优化的是 $\sum_{k\ne0}|k|^{-1}(k^2|h_k|^2)$。每个非负斜率份额的系数在 $1/k_M$ 与 $1/k_1$ 之间，所以最小和最大通量依次是 $C_0S/k_M$ 与 $C_0S/k_1$，分别只在 $\pm k_M$ 与 $\pm k_1$ 有非零份额时取到（$M=1$ 时两种条件相同）。用单频余弦、调高度至 $S=a^2k_j^2/2$，两端都能实现；均值和平移相位不影响结果。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 令 $\tau=m/k$。由 $U_x=-\tau W$、$U_y=-ifU_x/\omega$、$B=-iN^2W/\omega$，
+$$
+\overline E=\frac{|W|^2}{4}
+  \left(1+\tau^2+\frac{f^2\tau^2+N^2}{\omega^2}\right)
+=\frac{|W|^2}{2}(1+\tau^2),
+$$
+其中第二个等号使用 $\omega^2(1+\tau^2)=N^2+f^2\tau^2$。通量除以此式得 $-(\omega^2-f^2)m/[\omega(k^2+m^2)]$；再用 $\omega^2-f^2=(N^2-f^2)k^2/(k^2+m^2)$，即
+$$
+\frac{\overline F_z}{\overline E}
+=-\frac{(N^2-f^2)k^2m}{\omega(k^2+m^2)^2}
+=\partial_m\omega.
+$$
+遗漏横向速度会在 $f\ne0$ 时将能量计少，故不能给出这个群速。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 两支的 $k$ 都为 $\ell$，$m_{\rm in}=r\ell$、$m_{\rm out}=-r\ell$。条件 $w=0$ 给 $W_{\rm out}=-W_{\rm in}$。又 $P=-a_\omega\tau W/\ell$，换支时 $\tau,W$ 同时反号，所以 $P_{\rm out}=P_{\rm in}$。水平振幅 $-\tau W$ 也换了两个符号，故在坡面同相相加，等于入射水平振幅的两倍。只有此处 $s=0$，非归一法向速度才正好等于竖直速度。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** $\ell>0$，故进、出支分别取 $\tau=2,-2$。当 $s=1/4$，有 $1+sr=3/2,\ 1-sr=1/2$，进、出波数为 $(2,4)$、$(6,-12)$，竖速比为 $-3$。出射的 $k>0,m<0$，群速向右上。当 $s=3/4$，有 $1+sr=5/2,\ 1-sr=-1/2$，对应 $(6/5,12/5)$、$(-6,12)$，竖速比为 $5$。出射群速转为左下，但法向分量仍向内。两例都有 $(1-sr)W_{\rm out}=-(1+sr)W_{\rm in}$；连同 $\tau_{\rm out}=-\tau_{\rm in}$ 代入 $-a_\omega\tau |D|^2/(2\ell)$，出射通量与入射通量之比都为 $-1$（这里比较非零入射波）。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 习题 16.5 的计算给单支平均能量 $\overline E=(1+\tau^2)|W|^2/2$。两支的 $\tau^2$ 相同，所以能量比就是竖速振幅模长比的平方，即 $[(1+sr)/(1-sr)]^2$。按坡面投影计的群速大小为
+$$
+|c_z-sc_x|=\frac{(N^2-f^2)r}{\omega(1+r^2)^2|\ell|}
+     (1+s\tau)^2.
+$$
+出射与入射的比为 $[(1-sr)/(1+sr)]^2$；若改成单位法向，两项同时除同一个 $\sqrt{1+s^2}$，比值不变。因此能量密度变大正好由法向传播变慢补偿，不意味着边界放大了能流。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 此时入射为 $\tau=-r$，出射为 $\tau=r$。入射的 $k=\ell/(1-sr)$ 的模趋于无穷，入射 $m=-rk$ 同样；反射波数趋于 $(\ell/2,r\ell/2)$。固定非零 $W_{\rm in}$ 时，$W_{\rm out}=-(1-sr)W_{\rm in}/(1+sr)$ 趋零，$D_{\rm in}=(1-sr)W_{\rm in}$ 也趋零，双方法向能流按 $|1-sr|^2$ 归零。若固定的是坡面上非零入射压力系数 $P_{\rm in}$，由 $P_{\rm in}=(a_\omega r/\ell)D_{\rm in}$ 知固定的是非零 $D_{\rm in}$；于是入射竖速模随 $|1-sr|^{-1}$ 增长，反射竖速趋于 $-D_{\rm in}/2$，两边能流保持非零而等量相反。在临界点本身，固定 $\ell<0$ 的入射根已不存在，两个极限都不提供该入射根。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 令 $J=\sqrt{1+s^2}$。逆变换是 $x=(\sigma-s\nu)/J,\ z=(s\sigma+\nu)/J$，故两支的弧长波数同是 $\ell/J$，法向波数是
+$$
+q_\tau=\frac{m-sk}{J}
+=\frac{\ell(\tau-s)}{J(1+s\tau)},\qquad \tau\in\{r,-r\}.
+$$
+把两式相加得
+$$
+q_r+q_{-r}=-\frac{2s(1+r^2)\ell}{J(1-s^2r^2)}.
+$$
+$\ell\ne0,\ sr\ne1$，分母非零，故和为零当且仅当 $s=0$。只保持切向波数并不保证镜面反射；内波色散不是只依赖波数长度的圆对称色散。
+
+</div>
