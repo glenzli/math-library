@@ -41,7 +41,7 @@ $$
 **定义 8.4（边界积）。** 对 $\xi,\eta\in\partial_\infty X$，取
 $$
 P_o(\xi,\eta)=
-\inf_{\substack{x\in\xi\\y\in\eta}}\ 
+\inf_{\substack{x\in\xi\\y\in\eta}}\ {}
 \liminf_{n,m\to\infty}(x_n\mid y_m)_o.
 \tag{8.3}
 $$

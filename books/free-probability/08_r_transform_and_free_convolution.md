@@ -56,7 +56,7 @@ $h$ 的 Taylor 级数必是命题 8.1 中的形式逆，由形式唯一性，右
 **证明。** 令 $H_i=L^2(\mu_i)$，$\Omega_i=1$，$H_i^\circ=H_i\ominus\mathbb C\Omega_i$。取 Hilbert 直和
 $$
 \mathcal F=\mathbb C\Omega\ \oplus\
- \bigoplus_{n\ge1}\ 
+ \bigoplus_{n\ge1}\ {}
  \bigoplus_{\substack{i_1,\ldots,i_n\\ i_j\ne i_{j+1}\ (1\le j<n)}}
  H_{i_1}^\circ\otimes\cdots\otimes H_{i_n}^\circ.
 $$

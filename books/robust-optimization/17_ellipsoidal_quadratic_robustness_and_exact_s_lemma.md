@@ -15,7 +15,7 @@ $$
 $$
 q(x)\ge0\quad\text{对所有 }\|x\|_2\le r
 \quad\Longleftrightarrow\quad
-\text{存在 }\lambda\ge0:\ 
+\text{存在 }\lambda\ge0:\ {}
 \begin{pmatrix}
 A+\lambda I & b\\
 b^{\mathsf T} & c-\lambda r^2
@@ -40,7 +40,7 @@ $$
 $$
 \sup_{\|x\|_2\le r}f(x)\le t
 \quad\Longleftrightarrow\quad
-\exists\lambda\ge0:\ 
+\exists\lambda\ge0:\ {}
 \begin{pmatrix}
 \lambda I-H & -d\\
 -d^{\mathsf T} & t-e-\lambda r^2

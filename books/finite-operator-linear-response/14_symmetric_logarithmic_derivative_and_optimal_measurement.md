@@ -12,7 +12,7 @@ $$
 
 **命题 14.1（存在与矩阵元）。** 在 $\rho$ 的正交特征基中，若特征值为 $p_i>0$，则
 $$
-L_{ij}=\frac{2X_{ij}}{p_i+p_j},\qquad 
+L_{ij}=\frac{2X_{ij}}{p_i+p_j},\qquad
 \operatorname{Tr}(\rho L)=0,\qquad
 \mathcal I_\rho(X):=\operatorname{Tr}(\rho L^2)
 =\sum_{i,j}\frac{2|X_{ij}|^2}{p_i+p_j}.

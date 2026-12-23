@@ -36,7 +36,7 @@ $$
 $$
 \sqrt n(\widehat q_n-q)
 =-\frac{\sqrt n(F_n(q)-p)}{f}+o_{\mathbb P}(1)
-\ \Rightarrow\ 
+\ \Rightarrow\ {}
 \mathcal N\left(0,\frac{p(1-p)}{f^2}\right).
 \tag{4.3}
 $$

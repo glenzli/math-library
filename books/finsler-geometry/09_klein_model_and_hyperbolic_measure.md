@@ -77,7 +77,7 @@ $$
 再将任意起点移到原点。若起点 $x\ne0$，置 $u=x/|x|$、$s=\operatorname{artanh}|x|$，把双曲面坐标分成 $X_0$、$X_\parallel=X'\cdot u$ 与 $X_\perp$。用线性变换
 $$
 (X_0,X_\parallel,X_\perp)\longmapsto
-(\cosh s\,X_0-\sinh s\,X_\parallel,\ 
+(\cosh s\,X_0-\sinh s\,X_\parallel,\ {}
 -\sinh s\,X_0+\cosh s\,X_\parallel,\ X_\perp).
 \tag{9.5}
 $$

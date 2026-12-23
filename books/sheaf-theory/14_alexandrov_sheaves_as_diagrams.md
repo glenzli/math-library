@@ -12,7 +12,7 @@ $$
 
 **定理 14.1（有限上闭拓扑上的层）。** 在 $P$ 上的 $k$ 向量空间值层与上述协变图等价。对图 $(F_x,\rho_{xy})$，层在开集 $U$ 上的截面为
 $$
-\mathcal F(U)=\{(s_x)_{x\in U}:\ s_x\in F_x,\ 
+\mathcal F(U)=\{(s_x)_{x\in U}:\ s_x\in F_x,\ {}
                       \rho_{xy}s_x=s_y\text{ 对所有 }x\le y\text{ 且 }x,y\in U\}.
 \tag{14.1}
 $$

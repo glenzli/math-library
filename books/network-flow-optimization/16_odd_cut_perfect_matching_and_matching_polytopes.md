@@ -6,7 +6,7 @@
 
 本章允许有限无向多重图：不许自环，允许平行边并按不同坐标记账。令 $\delta(S)$ 表示连接 $S$ 与其补集的边集，令 $E(S)$ 表示两端都在 $S$ 的边集；写 $\delta(v)=\delta(\{v\})$。对向量 $x$ 和边集 $F$，记 $x(F)=\sum_{e\in F}x_e$。匹配 $M$ 的指示向量是 $\mathbf1_M$。偶阶图的完美匹配松弛为
 $$
-P_{\rm perf}(G)=\bigl\{x\ge0:\ 
+P_{\rm perf}(G)=\bigl\{x\ge0:\ {}
 x(\delta(v))=1\ (v\in V),\quad
 x(\delta(S))\ge1\ (|S|\text{ 为奇数})\bigr\}.
 \tag{16.1}
@@ -41,7 +41,7 @@ $$
 
 普通匹配不要求度等式。对每个奇集 $S$，其内部匹配边数不超过 $(|S|-1)/2$。令
 $$
-P_{\rm match}(G)=\bigl\{x\ge0:\ 
+P_{\rm match}(G)=\bigl\{x\ge0:\ {}
 x(\delta(v))\le1\ (v\in V),\quad
 x(E(S))\le(|S|-1)/2\ (|S|\text{ 为奇数})\bigr\}.
 \tag{16.3}

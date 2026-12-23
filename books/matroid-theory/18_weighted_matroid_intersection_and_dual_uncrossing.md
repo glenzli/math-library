@@ -6,7 +6,7 @@
 
 设有限集合 $E$ 上有两个拟阵 $M_1,M_2$，秩函数分别为 $r_1,r_2$。对坐标向量 $x$ 记 $x(S)=\sum_{e\in S}x_e$。第十二章给出了单个拟阵独立集多面体，现在先求两者交集上的**分数最优值**：
 $$
-\max\Big\{\sum_{e\in E}w_e x_e:\ x\ge0,\ 
+\max\Big\{\sum_{e\in E}w_e x_e:\ x\ge0,\ {}
                   x(S)\le r_i(S)\ (i=1,2,\ S\subseteq E)\Big\}.
 \tag{18.1}
 $$

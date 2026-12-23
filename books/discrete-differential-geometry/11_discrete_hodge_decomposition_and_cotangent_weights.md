@@ -30,7 +30,7 @@ $$
 
 **定理 11.3（有限网格的 Hodge 分解）。** 在每个次数，
 $$
-C^k=\operatorname{im}d_{k-1}\ \mathbin{\oplus^\perp}\ 
+C^k=\operatorname{im}d_{k-1}\ \mathbin{\oplus^\perp}\ {}
 \ker\Delta_k\ \mathbin{\oplus^\perp}\ \operatorname{im}\delta_{k+1}.
 \tag{11.2}
 $$
