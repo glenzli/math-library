@@ -364,6 +364,36 @@
       "file": "70_cyclotomic_subfield_conductor_discriminant_formula.md"
     },
     {
+      "id": "number-field-unit-logarithmic-lattices-torsion",
+      "title": "第七十一章　数域单位的对数格：整数环的离散性怎样限制单位的自由度",
+      "file": "71_number_field_unit_logarithmic_lattices_torsion.md"
+    },
+    {
+      "id": "dirichlet-unit-theorem-minkowski-and-regulators",
+      "title": "第七十二章　Dirichlet 单位定理与调节子：用凸体逼近填满对数超平面",
+      "file": "72_dirichlet_unit_theorem_minkowski_and_regulators.md"
+    },
+    {
+      "id": "minkowski-class-group-bound-general-number-fields",
+      "title": "第七十三章　一般数域的 Minkowski 类数界：从加权凸体体积到有限理想类",
+      "file": "73_minkowski_class_group_bound_general_number_fields.md"
+    },
+    {
+      "id": "ideal-counting-logarithmic-domains-analytic-class-number-formula",
+      "title": "第七十四章　理想计数与解析类数公式：单位调节子如何进入 zeta 的主项",
+      "file": "74_ideal_counting_logarithmic_domains_analytic_class_number_formula.md"
+    },
+    {
+      "id": "prime-cyclotomic-real-units-log-fourier-determinants",
+      "title": "第七十五章　素数实圆分单位的对数行列式：有限群 Fourier 变换刻画调节子",
+      "file": "75_prime_cyclotomic_real_units_log_fourier_determinants.md"
+    },
+    {
+      "id": "prime-real-cyclotomic-unit-index-class-number",
+      "title": "第七十六章　素数实圆分单位的指数公式：解析类数怎样衡量显式单位的缺失",
+      "file": "76_prime_real_cyclotomic_unit_index_class_number.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

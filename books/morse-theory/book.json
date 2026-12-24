@@ -219,6 +219,16 @@
       "title": "第四十一章　把四元数空间依次拆成有序直线，Morse 指标和整数杯积怎样互相核对"
     },
     {
+      "id": "real-full-flags-mod-two-morse-perfection-and-quaternion-cover",
+      "file": "42_real_full_flags_mod_two_morse_perfection_and_quaternion_cover.md",
+      "title": "第四十二章　实完整旗的下降方向只有一维，为什么模二 Morse 复形仍然完美"
+    },
+    {
+      "id": "real-partial-flags-mod-two-ring-and-orientability",
+      "file": "43_real_partial_flags_mod_two_ring_and_orientability.md",
+      "title": "第四十三章　把许多连续的旗层合并成大块，怎样算出实部分旗的杯积与可定向性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

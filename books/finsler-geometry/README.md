@@ -51,6 +51,9 @@
 40. [把经过内部的每条测地线改从入射边界计数，体积怎样守恒](40_finsler_santalo_formula_and_boundary_covector_flux.md)
 41. [只知道边界两点的距离，怎样用混合 Hessian 算出整体体积](41_boundary_distance_mixed_hessian_and_holmes_thompson_volume.md)
 
+42. [非对称范数的余切球可以平移，怎样选原点才使极体体积最小](42_polar_volume_santalo_center_and_gauge_densities.md)
+43. [当余切球是一个单纯形，极体体积积怎样由重心坐标的乘积决定](43_simplex_polar_volume_barycentric_product_and_affine_bounds.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -78,3 +81,5 @@
 第三十四章把允许不对称的平面 Minkowski 周长转成法向权并识别 Wulff 驻点；第三十五章从混合面积的 Fourier 二次型得到全局亏量与支撑函数稳定性。
 
 第四十章由正则接触体积、入射流盒及切向协向量通量证明 Finsler Santaló 公式与平均穿越时间；第四十一章通过有序边界距离的混合 Hessian 恢复 HT 体积，区分度量刚性与边界势差不变性。
+
+第四十二章由球面极体积分证明 Santaló 中心唯一和极体重心判据，刻画线性范数平移下BH最大与HT不变；第四十三章以单纯形重心坐标求精确极体积和体积积，区分中心化后的密度比较及一般凸体界。

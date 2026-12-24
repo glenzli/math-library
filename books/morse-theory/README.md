@@ -51,6 +51,9 @@
 40. [从复子空间换到四元数子空间，为什么核心盘的维数每次跳四格](40_quaternionic_grassmannian_morse_and_projective_bundle.md)
 41. [把四元数空间依次拆成有序直线，Morse 指标和整数杯积怎样互相核对](41_quaternionic_flags_coinvariant_ring_and_morse_inversions.md)
 
+42. [实完整旗的下降方向只有一维，为什么模二 Morse 复形仍然完美](42_real_full_flags_mod_two_morse_perfection_and_quaternion_cover.md)
+43. [把许多连续的旗层合并成大块，怎样算出实部分旗的杯积与可定向性](43_real_partial_flags_mod_two_ring_and_orientability.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -80,3 +83,5 @@
 第三十八章计算复 Stiefel 矩形迹高度的奇数指数权，以无 Euler 类球丛及 Leray–Hirsch 独立得到整系数外代数；第三十九章分类重复谱与亏秩 Morse–Bott 临界族，逐块多项式恒等式证明模二完美计数。
 
 第四十、四十一章以实迹计算四元数 Grassmann 和完整旗流形的四倍 Morse 指标，由球面丛与逐次选线得到整射影丛公式、旗流形余不变式环和 Vandermonde 顶维积分。
+
+第四十二章计算完整实旗的实Morse逆序指标、射影塔模二环及三维四元数覆盖挠同调；第四十三章证明部分实旗的模二完美性、块特征类环呈示和可定向奇偶判据。

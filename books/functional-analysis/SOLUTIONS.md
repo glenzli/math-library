@@ -1858,3 +1858,4589 @@ $$
 **解。** 在正方形上 $a^2+b^2\le a+b$，且等号恰在四个角点。对重心为 $(1/2,1/2)$ 的任意概率，有 $\int(a+b)=1$，故 $\int\Phi\le1$。中心可以由对角两点各一半得到，而它们都取等号，故最大值是一。若某份概率取得它，非负函数 $a+b-\Phi(a,b)$ 的积分为零，因此概率全在四角；反过来任一四角概率只要重心正确，就取到一。由练习 28.1，它们的权重在 $(0,0),(1,0),(0,1),(1,1)$ 顺序下为 $(t,1/2-t,1/2-t,t)$，其中 $0\le t\le1/2$。$\Phi$ 对点是严格凸的，但 $\mu\mapsto\int\Phi\,d\mu$ 对概率是线性的；这两个层面的性质不能混为一谈。
 
 </div>
+
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**练习 29.1 解。** 由 Hilbert 空间的 Riesz 表示，每个连续线性泛函来自与某个 $\ell^2$ 向量取内积。该向量的第 $j$ 项趋于零，所以泛函在 $e_j$ 上的值趋于零。对 $y=\sum_{\ell=1}^m a_\ell e_{j_\ell}$，互异下标给 $\|y\|^2=\sum_\ell a_\ell^2$，而 Cauchy–Schwarz 给 $1=(\sum_\ell a_\ell)^2\le m\sum_\ell a_\ell^2$。等权 $a_\ell=1/m$ 达到这一界，故所求最小范数为 $m^{-1/2}$；它不超过 $\epsilon$ 当且仅当 $m\ge \epsilon^{-2}$（同时 $m$ 为正整数）。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**练习 29.2 解。** 由定理 29.1，范数闭的单位球弱闭，所以球面的弱闭包包含于闭球。若 $\|x\|<1$，在 $x^\perp$ 中选一个正交规范序列 $u_j$。由 Bessel 不等式，任意固定向量与 $u_j$ 的内积趋于零，故 $u_j\rightharpoonup0$。于是 $x+\sqrt{1-\|x\|^2}\,u_j$ 的范数恒为一，且弱收敛到 $x$。加上原来的边界点，得弱闭包恰为整个闭球。函数 $F(x)=-\|x\|$ 范数连续，但在单位弱零序列处 $\liminf F(u_j)=-1<F(0)=0$，所以不弱下半连续。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**练习 29.3 解。** 任一连续泛函在第 $j$ 块取同一个值 $f(e_j)$，这个值随块序号趋零；随着总序列下标趋无穷，块序号也趋无穷，所以原序列弱收敛到零。令 $N_j=\sum_{i=1}^j 2^i=2^{j+1}-2$，在恰好结束第 $j$ 块时，平均向量的 $e_j$ 坐标是 $2^j/N_j>1/2$，所以其范数大于 $1/2$，不能范数趋零。不过对每个连续泛函标量算术平均仍趋零，所以这些平均向量也弱收敛到零。这里失败的是固定平均权，并非 Mazur 的可选凸权。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**练习 29.4 解。** 范数的平方是凸函数：先对范数用三角不等式，再对非负实数平方用凸性。$Ax-b$ 为仿射连续映射，所以 $F$ 连续且凸。又有 $F(x)\ge\lambda\|x\|^2$，从而所有有限次水平集有界；定理 29.4 取 $C=X$ 给出极小点。若 $X$ 的范数严格凸，对 $x\ne y$，当两者范数不同，平方对两个不同非负数的凸性给严格不等式；当范数相同并且正，则单位化后严格凸性给严格的范数不等式，平方仍严格。因此 $\|\cdot\|^2$ 严格凸，乘正系数与另一凸项相加后仍严格凸，极小点唯一。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**练习 29.5 解。** 线性泛函 $\ell(x)=\sum_j2^{-j}x_j$ 绝对收敛且 $|\ell(x)|\le\|x\|_\infty$，故其水平集 $C$ 闭且凸。取前 $N$ 项都为 $(1-2^{-N})^{-1}$、其余为零的向量 $x^{(N)}$，便有 $\ell(x^{(N)})=1$，所以非空。对任意 $x\in C$ 有 $\|x\|_\infty\ge1$，而 $\|x^{(N)}\|_\infty=(1-2^{-N})^{-1}\to1$，故下确界为一。若有 $x\in C$ 取到一，则每个 $x_j\le1$，且 $\sum_j2^{-j}(1-x_j)=0$。各项非负、权均正，只能每个 $x_j=1$，这不是 $c_0$ 中的向量。范数本身连续且凸，所有有限次水平集有界；定理 29.4 缺的是 $c_0$ 的反身性，此例也反过来显示这一假设不能省掉。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**练习 30.1 解。** 若 $0\le u\le1$，凹函数 $t^{1/p}$ 在 $t=1$ 的切线给 $(1-u)^{1/p}\le1-u/p$。用 (30.2) 取 $u=(\epsilon/2)^p$ 得所求模量下界。令 $h=\|x-y\|$，由 (30.5) 取 $c=1/(p2^p)$、$s=p$，得到
+$$
+\|P_Cx-P_Cy\|_p\le (2^{p+1}p)^{1/p}R_0^{1-1/p}h^{1/p}.
+$$
+另一方面，$(d+2h)^p-d^p\le2pR_0^{p-1}h$，代入 (30.6) 得上界 $2p^{1/p}R_0^{1-1/p}h^{1/p}$，较前一个常数小了因子 $2^{1/p}$。后者保留了一个残差已确知等于 $d$ 而不是 $R_0$ 的信息。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**练习 30.2 解。** 对 $x=(x_1,x_2)$，最小化 $\|(x_1-t,x_2)\|_4$ 时 $t=x_1$，而将 $x_2$ 换为 $x_2-b$ 仍给同一个 $t$。所以 $P_Cx=(x_1,0)$、$P_Dx=(x_1,b)$，位置差恒为 $b$。在任一条直线上，每个点到另一条直线的距离恰为 $b$，故 Hausdorff 距离是 $b$。一般地，$c\in C$ 可与 $c+v\in D$ 配对，反向亦然，故 $d_H(C,D)\le\|v\|$。最小化 $c\mapsto\|x-(c+v)\|$ 同最小化 $c\mapsto\|(x-v)-c\|$ 完全相同，唯一最近点关系即 $P_Dx=P_C(x-v)+v$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**练习 30.3 解。** $\ell^p$ 距离的 $p$ 次幂是各坐标代价的和，固定零坐标的代价不能改变，其余坐标应选为 $x$ 的对应坐标。所以 $P_Cx=(0,x_2,x_3,\ldots)$、$P_{C_N}x=(0,x_2,\ldots,x_N,0,\ldots)$。于是
+$$
+d(x,C_N)^p-d(x,C)^p=\sum_{j>N}|x_j|^p
+=\|P_{C_N}x-P_Cx\|_p^p .
+$$
+式（30.8）给出同一尾和的 $1/p$ 次幂乘 $2^{1-1/p}$，在这个可逐坐标解的特例中常数可以直接改为一。若 $j>N$ 且 $j\ge2$，$t e_j\in C$ 到 $C_N$ 的距离是 $|t|$，令 $|t|\to\infty$ 即得无限 Hausdorff 距离。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**练习 30.4 解。** 记近似点为 $y$，先取 $c=P_Cy$，所以 $\|c-y\|_4\le\eta$，且 $\|x-c\|_4\le d+\epsilon+\eta$，其中 $d=d(x,C)$。令 $p=P_Cx$。式（30.2）作用于 $x-c,x-p$，由中点仍可行可知
+$$
+d^4+2^{-4}\|c-p\|_4^4
+\le\tfrac12\big((d+\epsilon+\eta)^4+d^4\big).
+$$
+从而 $\|y-p\|_4\le \eta+2^{3/4}\big((d+\epsilon+\eta)^4-d^4\big)^{1/4}$。第一个 $\eta$ 是为了修复不可行性移动的距离；第二项里的 $\eta$ 则反映修复后到目标点的距离可能变大。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**练习 30.5 解。** 非负函数的凸组合仍非负；若 $g_j\ge0$ 且 $g_j\to g$ 于 $L^p$，则 $g_-=\max(-g,0)\le|g_j-g|$ 几乎处处，故 $g_-=0$，所以集合闭凸。对实数 $a$，在 $b\ge0$ 中最小化 $|a-b|$ 的唯一解是 $a_+=\max(a,0)$。对函数逐点应用并积分得 $P_C f=f_+$，它在 $L^p$ 中，因为 $|f_+|\le|f|$。标量不等式 $|a_+-b_+|\le|a-b|$ 直接给非扩张。它来自这个约束的逐点结构，比只利用一致凸性的普遍 Hölder 界更强。
+
+</div>
+
+## 第三十一章
+
+[返回章末习题](31_order_units_states_and_kadison_representation.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 逐点序下的 $p(v)$ 是函数在 $[0,1]$ 上的最大值。配方 $t-t^2=\tfrac14-(t-\tfrac12)^2$ 得最大值 $1/4$ 在 $t=1/2$ 取得，最小值 $0$ 在任一端点取得。故 $p(v)=1/4,\ p(-v)=0,\ \|v\|_e=1/4$。在 $1/2$ 上求值是给 $v$ 读到最大值的态；在 $0$ 或 $1$ 上求值给 $-v$ 读到其最大值。每个点求值都是正的且将常值 $1$ 送到 $1$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 以标准坐标基 $e_j$ 记 $p_j=s(e_j)$。正性等价于每个 $p_j\ge0$：必要性由 $e_j\ge0$，充分性来自正向量是这些基的非负线性组合。全一序单位的归一化要求 $\sum_jp_j=1$。所以态恰对应标准概率单纯形，读数为 $s(v)=\sum_j p_jv_j$。对偶弱星收敛在有限维中恰等价于所有 $p_j$ 逐坐标收敛，也就是这个单纯形的通常拓扑。因为读数为坐标值的凸组合，$|s(v)|\le\max_j|v_j|$，而集中在绝对值最大坐标的态达到等号，所以序单位范数为 $\max_j|v_j|$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 实对称矩阵上的迹配对非退化（若 $D\ne0$，则 $\operatorname{tr}(D^2)>0$），故每个实线性泛函恰有一个对称矩阵代表 $D$。用半正定矩阵 $uu^{\mathsf T}$ 测试正性，得 $u^{\mathsf T}Du=s(uu^{\mathsf T})\ge0$，故 $D$ 必为半正定。反过来若 $D$ 半正定，把它写成非负权重的正交秩一投影之和，则当 $A$ 半正定时 $\operatorname{tr}(DA)\ge0$。归一化正好是 $\operatorname{tr}D=1$。
+
+给定矩阵的单位特征向量 $(1,1)/\sqrt2$ 和 $(1,-1)/\sqrt2$ 分别有特征值 $3,-1$。条件 $-RI\le A\le RI$ 恰是两特征值均落在 $[-R,R]$，故 $\|A\|_e=3$。取 $D$ 为第一条特征线的秩一投影，得 $s(A)=3$，达到等号。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 若拉回满射，按态的范数公式，
+$$
+\|Jv\|_e=\sup_{s\in S(W)}|s(Jv)|
+=\sup_{r\in S(V)}|r(v)|=\|v\|_e.
+$$
+反过来，若 $J$ 等距，则单射，且任一态 $r$ 转移到 $J(V)$ 上成为范数一、在 $J(e_V)=e_W$ 上取一的线性泛函。Hahn–Banach 把它保范数地延拓到 $W$；这个延拓仍在 $e_W$ 上取一，依第三十一章的范数一归一化判据为正，故是 $W$ 的态。其拉回等于 $r$，所以满射。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 写 $v(t)=|t-\tfrac12|$，取实多项式 $p_j$ 一致逼近 $v$（例如 Bernstein 多项式）。逐点序给多项式的序单位范数就是一致范数；由定理 31.1，态上的 $\widehat p_j$ 是一致 Cauchy 序列，故一致收敛到某个连续仿射函数 $F$。若 $F=\widehat p$ 来自一个多项式 $p$，则对每个点求值态 $s_t$，有
+$$
+p(t)=\widehat p(s_t)=F(s_t)=\lim_j p_j(t)=|t-\tfrac12|.
+$$
+但右边在 $1/2$ 不可微而多项式可微，矛盾。因此像是严格子空间；它在整个 $A(K)$ 中的一致稠密性正是定理 31.2。
+
+</div>
+
+## 第三十二章
+
+[返回章末习题](32_bauer_simplices_and_affine_vector_lattices.md#习题)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 两函数在端点 $0,1$ 的值分别为 $(-1,1)$ 与 $(1,0)$。仿射上确界由逐点端点最大值 $(1,1)$ 延回，故为常值 $1$；下确界由端点最小值 $(-1,0)$ 延回，故为 $x-1$。在中点 $x=1/2$，两原函数值为 $0,1/2$，逐点最大为 $1/2$、最小为 $0$。仿射上、下确界值则分别为 $1,-1/2$，因此两个格运算在内部都不同于逐点运算。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** $1$ 是两个坐标函数的上界；而 $x+y+1-x=y+1\ge0$、$x+y+1-y=x+1\ge0$，故后者也是上界。若存在最小仿射上界 $h$，则 $\max(x,y)\le h\le\min(1,x+y+1)$。在顺序为 $(-1,-1),(-1,1),(1,-1),(1,1)$ 的四个角点上，左右边都取序列 $(-1,1,1,1)$，所以 $h$ 必取这些值。然而两条对角线有同一个中点，任一仿射函数在一条对角线两端的和等于在另一条两端的和，所求值却给 $-1+1=0$ 与 $1+1=2$。矛盾，故不存在最小仿射上界。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 极点恰为 Dirac 概率 $\delta_t$，而 $\mu$ 在这一极点边界上的代表测度是 $t\mapsto\delta_t$ 对 $\mu$ 的推前。这可由第二十七章关于概率空间的重心计算得到。两函数的边界值分别为 $t,1-t$，故由定理 32.2 其仿射下确界为
+$$
+(f\wedge g)(\mu)=\int\min(t,1-t)\,d\mu .
+$$
+在 $\mu=(\delta_0+\delta_1)/2$ 处，两端都使 $\min(t,1-t)$ 为零，故下确界值为零；但 $f(\mu)=g(\mu)=1/2$，逐点最小值是 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 凸集乘积中的 $(x,y)$ 是极点恰当 $x,y$ 分别是因子的极点：若某个分量可非平凡拆分，保持另一分量不变即可拆分该点；若两分量都是极点，则任何严格凸组合在两坐标上分别都必须平凡。于是乘积极点集为闭集 $\operatorname{ext}K_1\times\operatorname{ext}K_2$。由极点生成，两个非平凡因子各有至少两个不同极点，分别取 $x_1,x_2$ 与 $y_1,y_2$。各给一半权重的两份概率
+$$
+\tfrac12(\delta_{(x_1,y_1)}+\delta_{(x_2,y_2)}),\qquad
+\tfrac12(\delta_{(x_1,y_2)}+\delta_{(x_2,y_1)})
+$$
+都放在乘积极点集上，且是不同概率。它们的重心却同为 $((x_1+x_2)/2,(y_1+y_2)/2)$，所以边界代表不唯一，乘积不是 Bauer 单纯形。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 由定理 32.2，$A(K)\cong C(E,\mathbb R)$，其中 $E$ 是紧极点集。若 $E$ 有 $m$ 个互异点，可在任意两点之间用仿射分点函数配出分别取 $1$ 和 $0$ 的函数。对每个选定点，把它与其他点配出的函数在 $E$ 上相乘，得到在它取 $1$ 而在其余各点取 $0$ 的连续函数。这样 $m$ 个函数线性独立，故 $m\le n$。因此 $E$ 有限；若有 $k$ 个点，则 $C(E,\mathbb R)\simeq\mathbb R^k$，给 $k=n$。
+
+若这 $n$ 个极点仿射相关，其关系系数和为零且不全零，把正、负部分分别归一得到两份不同的极点概率，重心相同；这与定理 32.2 的唯一性相矛盾，所以它们仿射独立。由极点生成，$K$ 是这些点的凸包。反过来，对有限单纯形，每份顶点取值可凭重心坐标唯一延成连续仿射函数，且正性由各顶点判定，得到到 $\mathbb R^n$ 逐坐标序的同构，故是向量格。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 令 $Tx=(\sum_j x_j)e_1$，其中 $e_1\in\ell^2$。这是秩一且范数一；对 $e_{N+1}$，有 $TQ_Ne_{N+1}=e_1$，故 $\|TQ_N\|=1$。而 $P_NT=T$ 对 $N\ge1$ 成立。失效点在输入尾部的弱零收敛论证：$(\ell^1)^*=\ell^\infty$，无穷常数泛函的尾部范数始终为一，且单位向量列在此泛函上的值恒为一。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 这里 $1/r=1/2-1/4=1/4$，故有界当且仅当 $\sum j^{-4\beta}<\infty$，即 $\beta>1/4$。由积分比较，
+$$
+ \int_{N+1}^\infty x^{-4\beta}\,\mathrm dx
+ \le\sum_{j>N}j^{-4\beta}
+ \le\int_N^\infty x^{-4\beta}\,\mathrm dx .
+$$
+两端具有同一首项 $N^{1-4\beta}/(4\beta-1)$，取四次方根得到
+$$
+ \|D_w-P_ND_w\|\sim(4\beta-1)^{-1/4}N^{1/4-\beta}.
+$$
+边界 $\beta=1/4$ 时不能应用一个“随 $N$ 衰减很慢”的有界误差公式，因为整个乘子已无有界延拓。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 由输入、输出块各自的支撑不交，
+$$
+ a m^{1/q}-E\le \left\|T\sum_{j=1}^m x_j\right\|_q
+          \le M m^{1/p}.
+$$
+若 $E\le a m^{1/q}/2$，则 $(a/2)m^{1/q}\le M m^{1/p}$。由于 $q<p$，得到 $m\le(2M/a)^{1/(1/q-1/p)}$。可见切块误差只要小于输出主块量级的一半，就不会改变这条维数上界的增长指数。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 由 Pitt，$T$ 紧。输出截断判据给 $\|T-P_NT\|\to0$。对每个 $N$，$(P_NT)^*=T^*P_N^*$ 是有限秩，并且 $\|T^*-(P_NT)^*\|=\|T-P_NT\|$。故 $T^*$ 是有限秩算子的范数极限，从而紧。即使 $q=1$ 使伴随的定义域成为 $\ell^\infty$，论证也只用外侧截断给出的有限秩逼近，不要求在 $\ell^\infty$ 中逐一截坐标。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 取 $\ell^q$ 的恒等算子。对任何固定 $x$，由序列范数的定义， $\|Q_Nx\|_q\to0$；而取 $e_{N+1}$ 就见 $\|Q_N\|=1$，恒等不紧。第二个假设正表示 $\|Q_NT\|^q\to0$，于是 $P_NT$ 有限秩且按范数逼近 $T$。不同之处只在极限是否对整个输入单位球一致。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 由 (34.2)，$b_n(I_{2,4})=n^{-1/4}$。每个有限维 $E$ 的单位球面紧，定义中的最小值达到。因此当 $n^{-1/4}\le\delta$ 时，对每个 $E$ 都能选到所求单位向量；最小维数为 $\lceil\delta^{-4}\rceil$。若维数再低，前 $n$ 个坐标的子空间上，$\|x\|_4/\|x\|_2$ 的最小值恰为 $n^{-1/4}>\delta$，由等幅坐标达到。这个子空间表明维数保证是锐的。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 对任意 $n$ 维候选子空间 $E$，若 $A|_E$ 有非零核就有 $BTA$ 在 $E$ 上的最小值为零。若 $A|_E$ 单射，$AE$ 是 $n$ 维。取其中单位向量 $y$，使 $\|Ty\|\le b_n(T)$（固定有限维空间的最小值达到）。令 $x\in E$ 满足 $Ax=y$，则 $\|x\|\ge1/\|A\|$。将 $x$ 归一后，$\|BTA(x/\|x\|)\|\le\|B\|\|A\|\|Ty\|$。取各 $E$ 的上确界即得，包括算子为零的显然情形。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 令 $1/r=1/p-1/q$。精确式为 $b_n=(\sum_{j=1}^n j^{\beta r})^{-1/r}$。将和乘 $n^{-(\beta r+1)}$ 得到对 $x^{\beta r}$ 在 $[0,1]$ 上的 Riemann 和，极限 $1/(\beta r+1)$，故
+$$
+ b_n\sim (\beta r+1)^{1/r} n^{-\beta-1/r}.
+$$
+若 $\beta>0$，对角截除误差等于或至多为 $\sup_{j>N} w_j$，趋于零；有限秩逼近给紧性。若 $\beta=0$ 是恒权包含，单位向量的像不构成相对紧集。改变的是紧性，不仅仅是 $b_n$ 的衰减率；这对 $q=\infty$ 同样成立。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** (34.2) 给 $b_n=1/n$。秩小于一只允许零算子，故 $a_1=1$。取题中秩一 $F$，$I-F$ 的每个列向量只有 $\pm1/2$ 两种坐标。从 $\ell^1$ 到 $\ell^\infty$ 的算子范数等于列范数的上确界：上界由绝对收敛求和，下界逐个试基向量。因此 $\|I-F\|=1/2$，给 $n\ge2$ 的上界。对任意有限秩 $G$，$(Ge_j)$ 有 Cauchy 子序列，故可取 $j\ne k$ 使 $\|Ge_j-Ge_k\|_\infty<\varepsilon$。于是
+$$
+ \|I-G\|\ge\frac{\|(I-G)(e_j-e_k)\|_\infty}{\|e_j-e_k\|_1}
+            \ge\frac{1-\varepsilon}{2}.
+$$
+令 $\varepsilon\downarrow0$，得 $a_n=1/2$ 对所有 $n\ge2$ 成立。允许目标值域中出现非衰减的常数输出，正是这个秩一修正不同于有限 $q$ 的地方。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 当 $n\le m$，在 $P_m$ 的值域内取一个 $n$ 维空间，每个单位向量的投影仍为自己，所以 $b_n(P_m)=1$。当 $n>m$，任意 $n$ 维空间都有非零投影核，故 $b_n(P_m)=0$。固定 $n$ 总能取 $m\ge n$，所以 $\lim_n\sup_m b_n(P_m)=1$；但每个固定 $m$ 最终为零，故 $\sup_m\lim_n b_n(P_m)=0$。没有对整个家族统一的维数门槛，不能把逐个有限严格奇异的结论直接交换量词。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1** 八个向量依次为 $(+,+,+),(+,+,-),(+,-,+),(+,-,-),(-,+,+),(-,+,-),(-,-,+),(-,-,-)$。$r_2=-1$ 筛出第三、四、七、八格，只有第四格的另两位等于 $(1,-1)$，条件概率为 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2** 三者的方差都为 $1$。由 (35.3)，四阶矩依次为 $1,2,3-2/N$。对任意方差为一的和，$\sum a_j^4\le(\sum a_j^2)^2=1$，故四阶矩至少为 $1$，一个非零系数时达到。均匀分给越来越多的系数，则四阶矩趋于 $3$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3** 在 $\sigma=1$ 的条件下上界为 $5!!=15$。三个符号的未归一化和的模以概率 $1/4$ 等于 $3$，其余概率时等于 $1$。归一化后六阶矩为 $(3^6/4+3/4)/3^3=61/9$，小于 $15$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4** $S=r_1-r_2$ 取 $2$、$-2$ 的概率各为 $1/4$，取零的概率为 $1/2$。因此三种范数为 $1,\sqrt2,2$；$p=1$ 的下界只是 $\sqrt{2/3}$。使绝对值达到 $2$ 的是符号向量 $(+,-)$ 与 $(-,+)$ 对应的第二、第三个四分之一格子。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5** $\sum_jj^{-2}<\infty$，由 (35.4) 得到每个有限指数的收敛。各指数下的收敛都推出依测度收敛，而依测度极限几乎处处唯一，故可用同一个 $f$ 表示。对前 $N$ 位的分格作条件平均会保留前 $N$ 项、消去之后各项；用它在 $L^1$ 上的收缩性把这个结论传到极限。因此在第一格（所有前 $N$ 位都为正）上，$f$ 的格内平均等于 $\sum_{j=1}^N1/j$。这个量无界，反证 $f$ 不本质有界。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**36.1** 常数与所有 $r_j$ 正交；对二次项，$r_1r_2r_j$ 至少有一个独立的奇次符号，所以积分也为零。线性项的系数由正交性得 $b_1=2,b_2=-1$，其余为零，故 $P f=2r_1-r_2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**36.2** $N=1$ 的模恒为一；$N=2$ 的模以各一半的概率为零或二，均值还是一。$N=3$ 的模在 $1,3$ 取值，概率分别 $3/4,1/4$，均值 $3/2$。$N=4$ 的模在 $0,2,4$ 取值，概率依次为 $6/16,8/16,2/16$，均值也是 $3/2$。对 $N=3$，令 $f(y)=\operatorname{sgn}(y_1+y_2+y_3)$，在 $x=(1,1,1)$ 处求积正好是绝对值均值 $3/2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**36.3** 变换 $x\mapsto-x$ 保持测度，偶 $f$ 乘 $x_j$ 变成奇函数，积分为零；(36.2) 因此给出零。反例取 $f=x_1x_2x_3$：它为奇函数，却与每个 $x_j$ 正交（乘后总有某个奇次坐标），故也投成零。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**36.4** 均匀测度下该点的质量为 $2^{-N}$，所以 $\|f_N\|_1=1$，且每个 $\mathbb E(f_N x_j)=1$。因而 $\|Q_Nf_N\|_1=\mathbb E|\sum_{j=1}^N x_j|=M_N$。分析系数的欧氏范数已经是 $\sqrt N$，不存在一个与 $N$ 无关的 $L^1$ 到 $\ell^2$ 界；到输出的算子范数也已随 $N$ 发散。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**36.5** 对每个 $p$，$U_\eta$ 都是等距，故平均投影的范数不超过原投影。基 $w_J$ 的特征性质不依赖范数，仍迫使平均投影等于 $Q_N$，所以 $Q_N$ 取最小值。用 (36.1) 的有限维证明，这个最小值在内部指数时至多 $C_p C_{p'}$。平均只确认哪一个投影最优，不会给出该投影范数的具体最小上界；两次矩估计也未必在同一个输入达到等号。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**37.1** 由 (37.1)，$T_\rho f=2+\rho x_1-3\rho x_2+5\rho^2x_1x_2$。不同 Walsh 字符正交，所以二阶矩为 $4+10\rho^2+25\rho^4$（即 $L^2$ 范数的平方）。常数项不受影响，交叉项需要两位同时保留相关性，故带的是 $\rho^2$，与两个单坐标项的 $\rho$ 不同。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**37.2** 六次矩展开为 $a^6+15\rho^2a^4b^2+15\rho^4a^2b^4+\rho^6b^6$。代入 $\rho=1/\sqrt5$，四个系数为 $1,3,3/5,1/125$，不大于 $(a^2+b^2)^3$ 的 $1,3,3,1$。首项及 $a^4b^2$ 的系数恰好相等，余两项被严格压低（若相应的单项式非零）。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**37.3** 对非负标量变量 $\|S\|_X$ 用 Hölder，有 $\mathcal M_2\le \mathcal M_1^{1/3}\mathcal M_4^{2/3}$。带入给定的四阶界，化为 $\mathcal M_2^{1/3}\le3^{1/3}\mathcal M_1^{1/3}$（零和可直接核对），即 $\mathcal M_1\ge\mathcal M_2/3$。此处 Hölder 对标量范数值使用，而四阶界来自原空间的三角不等式和正算子，不要求内积。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**37.4** 取 $\rho=(2m-1)^{-1/2}$，定义 $h=\sum_{|J|\le k}\rho^{-|J|}c_J w_J$。那么 $T_\rho h=f$，且按 Walsh 标量正交，
+$$
+ \|h\|_2^2=\sum_{|J|\le k}\rho^{-2|J|}|c_J|^2
+          \le \rho^{-2k}\sum_{|J|\le k}|c_J|^2
+          =\rho^{-2k}\|f\|_2^2.
+$$
+结合 (37.3) 得结论。关键的标量正交平方和不能无条件替换成任意 Banach 值系数的范数平方和。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**37.5** 对每个 $\eta$，对应的和是 $\sum_j\varepsilon_j\eta_j$，模至多 $N$；在 $\eta=\varepsilon$ 这一坐标恰为 $N$。因此范数是常量，所有有限矩都等于 $N$。每个 $x_j$ 的范数为一，个体范数的欧氏和便只有 $\sqrt N$。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**38.1** 这时随机和是 $(\sum_j\varepsilon_j)x$，独立性给符号和的方差 $N$，所以 $R_X=\sqrt N\|x\|$。型估计右边是 $T_r N^{1/r}\|x\|$，若 $r>2$ 则幂次较低，不能压住左边。余型若 $s<2$，左边的 $N^{1/s}$ 又比 $\sqrt N$ 增长快，故也不能统一成立。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**38.2** 单个范数都为一，个体的平方和根恒为 $\sqrt N$。随机和的模沿所有这 $N$ 个坐标均为一，因此 $p=1,2,4$ 时依次得 $N,\sqrt N,N^{1/4}$。$p=1$ 的这个例子排除型二，但不排除余型二；$p=4$ 排除余型二，但不排除型二；$p=2$ 两个方向都取等号。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**38.3** 将 $(|a_{j,k}|^p)_j$ 当成一个 $\ell^{2/p}$ 向量，对 $k$ 求和并用三角不等式：
+$$
+ \left(\sum_j(\sum_k|a_{j,k}|^p)^{2/p}\right)^{p/2}
+ \le \sum_k\left(\sum_j|a_{j,k}|^2\right)^{p/2}.
+$$
+两边取 $1/p$ 次幂，便得个体范数的平方和根不超过 $B_p$。当 $p=2$，所用的 $\ell^{2/p}$ 就是 $\ell^1$，而各项都非负，三角不等式为等式。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**38.4** Hilbert 空间的 $T_2=C_2=1$，因而 (38.4)、(38.5) 分别都给 $D\ge\sqrt N$。对恒等映射 $\ell^1_N\to\ell^2_N$，$\|J\|=1$（由单位坐标达到）、$\|J^{-1}\|=\sqrt N$（各坐标相等达到）。对恒等映射 $\ell^\infty_N\to\ell^2_N$ 正好反过来，$\|J\|=\sqrt N,\|J^{-1}\|=1$。两者都达到下界。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**38.5** 每个 $\|x_j\|_p=1$。由于支撑不交，任意符号和的 $p$ 次范数是 $\sum_j\int_{I_j}|I_j|^{-1}=N$，所以随机和范数恒为 $N^{1/p}$。型于是不能有指数大于 $p$，余型不能有指数小于 $p$；再配合一般的二界。单点测度空间等价于一维标量空间，无法选任意多个不相交的正测度支撑，因此不能使用这个反证。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**39.1** 由 Hahn–Banach 定理，
+$$
+ \sup_{\|c\|_{p'}\le1}\left\|\sum_i c_i x_i\right\|
+ =\sup_{\|a\|\le1}\sup_{\|c\|_{p'}\le1}
+                   \left|\sum_i c_i a(x_i)\right|.
+$$
+交换两个上确界不改变对全部 $(a,c)$ 的上确界。固定 $a$，写 $z_i=a(x_i)$。Hölder 给内层上界 $\|z\|_p$。对 $p>1$ 且 $z\ne0$，令非零坐标上的 $c_i=\overline{z_i}|z_i|^{p-2}/\|z\|_p^{p-1}$，零坐标取零，则 $\|c\|_{p'}=1$ 且和为 $\|z\|_p$。对 $p=1$，选 $c_i=\overline{z_i}/|z_i|$ 于非零坐标，零坐标仍取零，同样取等号。全零列时两边都为零。外层上确界正是 (39.1)。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**39.2** $x\mapsto x_j e_j$ 是两个范数均为一的因子所组成的秩一算子，故其 $\pi_p$ 为一。由三角不等式，$M>N$ 时 $\pi_p(S_M-S_N)\le\sum_{j=N+1}^M 2^{-j}\le2^{-N}$。所以 $(S_N)$ 在 $\pi_p$ 下收敛，且极限 $S$ 满足 $\pi_p(S-S_N)\le2^{-N}$。由于 $\|\cdot\|\le\pi_p(\cdot)$，该极限必与算子范数极限一致。按坐标读出 $Sx=(2^{-j}x_j)_j$；这个坐标式本身给出有界线性算子，并且其截断误差的算子范数至多 $2^{-N-1}$，故的确是所求极限。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**39.3** 正交分解 $x=Px+(I-P)x$ 给 $\|Px\|\le\|x\|$，在非零像中的单位向量取等，所以 $\|P\|=1$。取像和核各自的正交标准基，并以两者的并集作为 $H$ 的基。像中每个基向量被保持，核中每个被送成零，故 (39.4) 的平方和正是 $r$，(39.5) 给结论。如像为无限维，可直接取其中任意长的正交单位向量列；其弱二范数为一，输出平方和根为 $\sqrt m$，因而不存在有限常数。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**39.4** 列向量平方范数分别是 $5$ 和 $4$，故 $\pi_2(T)=\sqrt{5+4}=3$，输入列恰取这两个列对应的标准基 $(e_1,e_2)$ 即可达到。矩阵实对称，其特征多项式为 $\lambda^2-\lambda-4$，两根是 $(1\pm\sqrt{17})/2$；欧氏算子范数为根的绝对值最大者，故 $\|T\|=(1+\sqrt{17})/2<3$。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**39.5** 令 $P_N$ 截取前 $N$ 个坐标。对单位向量 $x$，
+$$
+ \|D(I-P_N)x\|^2\le (N+1)^{-2\alpha}\|x\|^2.
+$$
+有限秩截断于是趋近于 $D$，故 $D$ 紧。由 (39.5)，$\pi_2(D)^2=\sum_{j=1}^\infty j^{-2\alpha}$，这仅在 $2\alpha>1$ 时有限。该范围内对截断误差再用同一公式，并利用被积函数递减，得到
+$$
+ \pi_2(D-DP_N)
+ =\left(\sum_{j>N}j^{-2\alpha}\right)^{1/2}
+ \le\frac{N^{1/2-\alpha}}{\sqrt{\,2\alpha-1\,}}
+ \qquad(N\ge1).
+$$
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**40.1** 当 $a_0\ne0$，令 $\mu=\delta_{a_0/\|a_0\|}$，那么 $\bigl(\int|a(x)|^p\,d\mu(a)\bigr)^{1/p}=|a_0(x)|/\|a_0\|$。取 $C=\|a_0\|\|y\|$，(40.1) 对每个 $x$ 取等号。单向量测试给出最优常数不能小于 $\|T\|=\|a_0\|\|y\|$。若 $a_0=0$ 或 $y=0$，$T=0$，零探针上的点质量配合 $C=0$ 即可。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**40.2** 记 $a_j(x)=x_j$、$\mu=n^{-1}\sum_j\delta_{a_j}$。$p=2$ 时右边的积分平方根恰为 $\|x\|_2/\sqrt n$，故 $\sqrt n$ 是最优支配常数。对 $p=4$，概率测度上的 $L^4$ 范数不小于 $L^2$ 范数，所以仍可取 $\sqrt n$。另一方面，取所有坐标相等且非零的 $x$，在这份测度下函数 $|a(x)|$ 是常数，两个范数相等，故对这一份测度不能把常数再减小。这一测试不排除另一份概率测度为 $p=4$ 给出更好的常数。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**40.3** 由一致有界原理，$M=\sup_m\|x_m-x\|<\infty$。弱收敛使每个 $a\in K$ 的 $a(x_m-x)$ 趋于零，且其 $p$ 次绝对值不超过 $M^p$。概率测度有限，支配收敛给 $\int_K|a(x_m-x)|^p\,d\mu(a)\to0$。由 (40.1) 得 $\|T x_m-Tx\|\to0$。若输入是任意 Hilbert 空间，任给一个有界序列，先限制在其生成的可分闭子空间。对该子空间的正交基逐坐标取对角子列，坐标极限的平方和由原有界性控制，因而确定一个 Hilbert 向量。有限基展开给收敛，逼近任意测试向量时由序列的统一界控制尾项，故子列弱收敛；正交分解又把此结论提升到全空间。它在 $T$ 下于是范数收敛；这正是 $T$ 紧。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**40.4** 写 $S=\sum_j |d_j|^2>0$，取 $\mu=S^{-1}\sum_j |d_j|^2\delta_{a_j}$，其中 $a_j(x)=x_j$。于是
+$$
+ \int|a(x)|^2\,d\mu(a)=S^{-1}\sum_j|d_j x_j|^2
+                    = S^{-1}\|Dx\|^2.
+$$
+取 $C=\sqrt S$ 命中 (39.5) 的最优值。$L^2(\mu)$ 是对指标 $J_0=\{j:d_j\ne0\}$ 按质量 $|d_j|^2/S$ 赋权的 $\ell^2$。每个在 $J_0$ 上有限支撑的序列可由 $\ell^2$ 中相同的有限支撑序列经 $J$ 得到，并且这些序列在该加权空间中稠密，故 $Z=L^2(\mu)$。这是这个例子的特征，并非一般的满稠密结论。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**40.5** 把 $2^n$ 个符号向量 $\varepsilon$ 都作为输入，每个 $\|\varepsilon\|_1=n$，故输出范数之和为 $2^n n$。任意对偶探针 $a=(a_j)$ 若 $\|a\|_\infty\le1$，则
+$$
+ \sum_\varepsilon\left|\sum_j\varepsilon_j a_j\right|
+ \le 2^n\left(\mathbb E_\varepsilon
+                       \left|\sum_j\varepsilon_j a_j\right|^2\right)^{1/2}
+ = 2^n\left(\sum_j|a_j|^2\right)^{1/2}
+ \le 2^n\sqrt n.
+$$
+故输出和与弱一范数的比至少为 $\sqrt n$。反过来，把均匀符号向量看作单位对偶探针，以其均匀分布为 $\mu$。给定实 $x$，第三十五章的不等式及 Cauchy–Schwarz 给
+$$
+ \int |a(x)|\,d\mu(a)\ \ge\ \frac{\|x\|_2}{\sqrt3}
+                            \ \ge\ \frac{\|x\|_1}{\sqrt{3n}} .
+$$
+这是 $p=1$ 的支配式，故 $\pi_1(I)\le\sqrt{3n}$。
+
+为得到精确值，令 $F(x)=\mathbb E_\varepsilon|\sum_j\varepsilon_j x_j|$，并记 $m_n=F(1,\dots,1)$。$F$ 对逐坐标变号和坐标置换不变，且为凸函数。用 $|x|$ 的所有坐标置换的平均向量 $(\|x\|_1/n,\dots,\|x\|_1/n)$ 测试 Jensen 不等式，得 $F(x)\ge m_n\|x\|_1/n$。因此同一均匀符号测度给出支配常数 $n/m_n$。对前面全体符号向量的测试，$F(a)$ 在对偶立方体的最大值可在某一顶点取得（每个点均为顶点的凸组合），而每个顶点的值都为 $m_n$。于是该测试的弱一范数恰为 $2^n m_n$，给出精确的反向界，故 $\pi_1(I)=n/m_n$。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**41.1** 取全为正的符号，得到原级数收敛。对任何子集 $G\subset\mathbb N$，令 $\epsilon_j=1$ 于 $G$、$-1$ 于其余下标，则 $\mathbf 1_G(j)x_j=(x_j+\epsilon_j x_j)/2$，故在原下标次序下，每个子集的子级数都收敛。若尾条件 (41.1) 失败，可递归找有限块 $F_k$，使下一块的最小下标大于上一块的最大下标，且各块向量和范数至少为固定的 $\delta>0$。取 $G=\bigcup_k F_k$，则这条子级数相应的部分和差正好含各不消失的块和，与 Cauchy 性矛盾。所以 (41.1) 成立。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**41.2** 对任一探针 $a=(a_j)\in\ell^1$，$\sum_j|a_jd_j|\le\|d\|_\infty\|a\|_1$，故一定弱无条件 Cauchy。综合算子是对角乘子 $Sc=(d_jc_j)_j$，其尾范数为 $\sup_{j>N}|d_j|$：这是逐坐标的上界，用单坐标系数可逼近。由上一章的条件，它无条件收敛恰在 $d_j\to0$。而 $\|x_j\|_\infty=|d_j|$，故绝对收敛须且只须 $d\in\ell^1$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**41.3** 无条件收敛使所有有限的单位系数和有统一界 $M$。对前 $n$ 项取独立均匀正负符号，由内积与符号正交性，
+$$
+ \sum_{j=1}^n\|x_j\|^2
+   =\mathbb E_\epsilon\left\|\sum_{j=1}^n\epsilon_j x_j\right\|^2
+   \le M^2.
+$$
+令 $n$ 增大得平方和有限。反过来取一个固定单位向量 $v$ 并令 $x_j=v/j$。虽有 $\sum j^{-2}<\infty$，原部分和还是 $\bigl(\sum_{j\le n}j^{-1}\bigr)v$，在范数中发散，故更谈不上无条件收敛。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**41.4** 取 $X$ 的一组基 $v_1,\dots,v_d$ 及连续对偶坐标 $a_1,\dots,a_d$，$x_j=\sum_{i=1}^d a_i(x_j)v_i$。故
+$$
+ \sum_j \|x_j\|
+  \le\sum_{i=1}^d\|v_i\|\sum_j|a_i(x_j)|
+  <\infty .
+$$
+只有有限个坐标，所以每个坐标的绝对收敛就足以让右端可和。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**41.5** 在有限支撑系数上，$\|Sc\|_2^2=\sum_j |a_j|^2|c_j|^2$。若 $a\in\ell^2$，此式给 $\|S\|\le\|a\|_2$，而对越来越长的首段都取系数一，可逼近相反的下界。若 $a\notin\ell^2$，后者还直接证明有限支撑上的映射无界。因此弱无条件 Cauchy 恰等价于 $a\in\ell^2$。同样测试尾部的首段，得 $\|S(I-P_N)\|=(\sum_{j>N}|a_j|^2)^{1/2}$；当存在 $S$ 时，这个量必趋于零。所以该族向量级数的两个较弱条件在这里相同；绝对收敛则恰等价于 $a\in\ell^1$。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**42.1** 对标准基列，$w_1((e_j))=\sup_{\|a\|_1\le1}\sum_j|a_j|=1$，而 $\sum_j\|I e_j\|_\infty=d$，故 $\pi_1(I)\ge d$。反过来，$x\mapsto x_je_j$ 为秩一算子，其输入坐标泛函和输出向量的范数均为一，所以 $\pi_1(x\mapsto x_j e_j)=1$。将这 $d$ 项相加得到 $I$，三角不等式给 $\pi_1(I)\le d$，所以精确值为 $d$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**42.2** 由 $\Gamma(1)=1$、$\Gamma(1/2)=\sqrt\pi$、递推 $\Gamma(s+1)=s\Gamma(s)$，(42.2) 在 $d=1,2,3$ 分别为 $1,\pi/2,2$。比较维数 $d+2$ 与 $d$ 时的表达式，分子乘 $(d+1)/2$，分母乘 $d/2$，所以精确比例为 $(d+1)/d$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**42.3** 在第 $k$ 维数为 $d_k$ 的空间上取接触块，乘以 $t_k$ 后，每个块的任意子集和的范数至多 $t_k$。整个远尾的有限子集和由 $\sum_{k\ge K}t_k$ 控制，这个上界趋零，所以级数无条件收敛。每块的绝对长度恰为 $t_k\sqrt{d_k}$，因此绝对和发散恰在 $\sum_k t_k\sqrt{d_k}=+\infty$。例如取 $d_k=k^2$，绝对和为 $\sum_{k\ge1}1/k$，而弱块预算 $\sum k^{-2}$ 有限。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**42.4** 对每个初段，弱 $p$ 范数不超过弱一范数，而后者至多综合算子的 $\|S\|$。用 (39.2) 并放大初段，便有
+$$
+       \left(\sum_j\|Tx_j\|^p\right)^{1/p}\le \pi_p(T)\|S\|.
+$$
+当 $p>1$，令 $r=(1+1/p)/2$，于是 $1/p<r<1$。在 $c_0$ 上令 $(Tx)_j=d_jx_j$，$d_j=j^{-r}\in\ell^p$。若 $(z_i)$ 为 $c_0$ 中任意有限输入列，
+$$
+ \sum_i\|Tz_i\|_\infty^p
+ \le\sum_j |d_j|^p\sum_i|z_{i,j}|^p
+ \le\|d\|_p^p w_p((z_i))^p,
+$$
+因为每个坐标探针都是单位探针。故 $T$ 为绝对 $p$-求和。现在令 $x_j=j^{-(1-r)}e_j$；由习题 41.2 的对角尾判据，$\sum_j x_j$ 无条件收敛，但 $\|Tx_j\|_\infty=1/j$，所以输出不绝对收敛。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**42.5** 取 $E$ 中一个无条件收敛而不绝对收敛的级数 $\sum_j x_j$，由定理 42.2 保证存在。$E$ 的范数由 $X$ 继承，故在 $X$ 中重排也收敛。可是 $\sum_j\|Tx_j\|\ge c\sum_j\|x_j\|=+\infty$。这违反命题 42.3 的条件 3，故 $T$ 非绝对一求和。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**43.1** 取 $E$ 的单位生成向量 $e$。在 $E$ 上令 $a(te)=t$，它的范数为一。用 Hahn–Banach 延拓为 $X$ 上的 $\varphi$，仍有 $\|\varphi\|=1$。于是 $Px=\varphi(x)e$ 有范数一，并且 $P(te)=te$，所以是所求投影。任何非零投影又都至少为一，故最优。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**43.2** 任意从 $X$ 到 $E$ 的投影限制到 $Y$ 仍是投影，且范数不增；取下确界即给第一条。若给定 $Q:X\to Y$，取范数任意逼近 $\lambda(E,Y)$ 的 $P:Y\to E$。$PQ$ 在 $E$ 上就是恒等，因为 $Q$ 固定 $Y$，$P$ 固定 $E$。所以 $\lambda(E,X)\le\|PQ\|\le c\|P\|$。令 $\|P\|$ 逼近相对下确界，得到第二条。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**43.3** 写 $J$ 为等距嵌入。映在 $E=J(\ell_d^\infty)$ 上的坐标泛函 $a_j(Jx)=x_j$ 范数一，用 Hahn–Banach 延拓成 $\varphi_j$ 后取 $Px=J((\varphi_j(x))_{j=1}^d)$。它在 $E$ 上不改变坐标，并且 $\|Px\|=\max_j|\varphi_j(x)|\le\|x\|$，故范数一。若 $E=J(\ell_d^2)$，每个坐标仍能分别守住同一个上界，但合成后的范数为 $\bigl(\sum_j|\varphi_j(x)|^2\bigr)^{1/2}$；若只知道每项不超过 $\|x\|$，便只能给 $\sqrt d\,\|x\|$ 上界，不能推出不扩张。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**43.4** 对两个最小范数投影 $P_i:X_i\to E_i$ 做坐标直积，得到投影 $(x_1,x_2)\mapsto(P_1x_1,P_2x_2)$，在最大范数下其范数是两者最大，给上界。反过来，任给直积上的投影 $P$，先将 $x_1$ 等距送成 $(x_1,0)$，再作用 $P$ 并取第一坐标。所得是从 $X_1$ 到 $E_1$ 的投影，因为 $(e_1,0)$ 是目标子空间中的点，故其范数不超过 $\|P\|$。对第二坐标同理。对 $P$ 取下确界即得下界。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**43.5** 单位球紧，行列式连续，故绝对值能达到最大；由于有一组基可先缩放后放入单位球，最大值为正。记极大组为 $(e_1,\dots,e_d)$。若某个 $\|e_j\|<1$，可将该列除以它的范数，放大行列式，矛盾。若对偶坐标 $a_j$ 的范数大于一，可在单位球中取 $x$ 使 $|a_j(x)|>1$；以 $x$ 替换第 $j$ 列，按该列用原基展开，行列式只保留 $a_j(x)$ 那一项，亦矛盾。又因 $a_j(e_j)=1$，其范数恰为一。把这些 $a_j$ 各自保持范数地延拓为 $\varphi_j$，再取 $Px=\sum_j\varphi_j(x)e_j$，由三角不等式得 $\|P\|\le d$。Kadets–Snobar 使用一份平方和结构，把这个线性维数损失压成 $\sqrt d$。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**44.1** 将各维代入 (44.3)，由 $\Gamma(1/2)=\sqrt\pi$、$\Gamma(1)=1$ 与 $\Gamma(t+1)=t\Gamma(t)$ 得 $d=1,2,3$ 时分别为 $1,4/\pi,3/2$。大维数时令 $t=d/2$；取 Stirling 公式的比值得 $\Gamma(t)/\Gamma(t+1/2)\sim t^{-1/2}$，所以 $d a_d\sim d/(\sqrt\pi\sqrt{d/2})=\sqrt{2d/\pi}$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**44.2** 对给定投影 $P$，将其按所有坐标排列作等距共轭再平均；仍得到投影到 $E$，且范数不超过 $\|P\|$。平均算子与一切排列交换，所以矩阵对角项都是同一个 $a$，非对角项都是同一个 $b$。它在零和向量上等于恒等，故 $a-b=1$；其像属于 $E$，故每列和 $a+(d-1)b=0$。解得平均矩阵为 $I-\mathbf 1\mathbf 1^\top/d$。它按行的绝对值和都是 $(d-1)/d+(d-1)/d=2-2/d$，而 $\ell^\infty$ 上矩阵范数恰是这个最大的行绝对值和（测试相应一行的符号可达）。因此任何原投影的范数不低于该数，此平均投影本身又达到。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**44.3** 二面体群对六个坐标作置换，在 $\ell^\infty_6$ 上等距，并保 $F$。将任意投影按这些等距共轭平均，得到范数不增的等变投影。将它写成 $JT$，其中 $J$ 是到 $F$ 的线性同构、$TJ=I$；这个 $T$ 对输入坐标置换和输出平面正交作用等变。反射若固定方向 $u_i$，也固定第 $i$ 个坐标向量 $e_i$，故 $Te_i$ 在反射的不动直线 $\mathbb R u_i$ 上。旋转在六方向上传递，所以 $Te_i=c u_i$ 的系数 $c$ 与 $i$ 无关。由 $\sum_i u_i u_i^\top=3I_2$，$TJ=I$ 迫使 $c=1/3$。
+
+因此唯一的平均候选就是矩阵 $Q_{ji}=(u_j\cdot u_i)/3$。每行绝对值和为 $(1+1/2+1/2+1+1/2+1/2)/3=4/3$，故平均投影范数为 $4/3$，它本身又是 $F$ 上的投影。整个计算都直接在 $\ell^\infty_6$ 中做，未将 $J$ 误认为欧氏等距嵌入。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**44.4** 任取等距实现 $F\subset X$。设 $B=B_{E^*}$、$J:E\to\ell^\infty(B)$ 为典范嵌入。对每个 $a\in B$，将 $a\circ A^{-1}$ 从 $F$ 延拓到 $X$，范数保留且不超过 $\|A^{-1}\|$。这些泛函组成 $L:X\to\ell^\infty(B)$，$\|L\|\le\|A^{-1}\|$，$L|_F=JA^{-1}$。由 43.1 和 43.2，有从 $\ell^\infty(B)$ 投到 $J(E)$ 的投影 $Q$，$\|Q\|=\lambda(E)$。于是 $A J^{-1}QL$ 是 $X$ 到 $F$ 的投影，范数至多 $\|A\|\|A^{-1}\|\lambda(E)$。对 $F$ 的全部等距实现取上确界即得。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**44.5** 若 $\|g\|_\infty=1$ 且 $\|T_0g\|=d a_d>0$，以 $v=T_0g/\|T_0g\|$ 测试，便有
+$$
+  \int_S \bigl(|v\cdot u|-g(u)(v\cdot u)\bigr)\,d\sigma(u)=0.
+$$
+括号连续非负，且 $\sigma$ 在每个非空球面开集上都为正，所以括号必须处处零。于是 $g$ 在开正半球恒为一，在开负半球恒为负一。$d\ge2$ 时赤道非空，每个赤道点都可从这两侧逼近，连续性矛盾。$d=1$ 时球面只有离散的两点，令 $g(1)=1,g(-1)=-1$ 完全连续，并且直接算得 $T_0g=1$，范数可以取到。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1** 各读数 $f(y_i)$ 落在 $[-M,M]$。把每一轴分成宽度不超过 $\eta$ 的小区间，至多 $1+\lceil2M/\eta\rceil$ 个。只保留被真实读数占据的格子，对每格取一个 $f$ 作为代表。于是网点数至多 $(1+\lceil2M/\eta\rceil)^m$；同格两个泛函的读数最大差不超过 $\eta$，故由 (45.1) 得到半径 $2\varepsilon+\eta$ 的网。复情形同时分实、虚两轴，每轴宽度不超过 $\eta/\sqrt2$，可用 $(1+\lceil2\sqrt2 M/\eta\rceil)^{2m}$ 个网点。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2** 用线性泛函配对 $f(x)=\sum_j f_j x_j$，$c_0^*=\ell^1$，所以 $(T^*f)_j=a_j f_j$。对 $T$ 和 $T^*$，删除前 $N$ 坐标以外的部分，算子范数误差恰为 $\sup_{j>N}|a_j|$，上界由对应空间的范数定义、下界由单位坐标向量得到。若 $a_j\to0$，两算子都被有限秩算子逼近而紧。若某个子列 $|a_{j_k}|\ge c>0$，对应输出 $a_{j_k}e_{j_k}$ 在 $c_0$ 的两两距离至少为 $c$、在 $\ell^1$ 至少为 $2c$，因此两边都不是紧算子。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3** 给定范数紧的函数族 $\mathcal F$ 和误差 $\varepsilon$。先取 $\varepsilon/4$ 有限网，有限个网点函数有共同的 $\delta>0$，当 $d(x,x')<\delta$ 时其差低于 $\varepsilon/2$。三角不等式给全族在这些点对的差都低于 $\varepsilon$。覆盖 $K$ 的有限多个半径 $\delta/2$ 球，中心为 $x_i$，设 $w_i(x)=(\delta-d(x,x_i))_+$。至少一个 $w_i(x)>0$，故
+$$
+           P f(x)=\sum_i \frac{w_i(x)}{\sum_jw_j(x)}f(x_i)
+$$
+有定义且连续。有限多个连续权函数张成像，非负权重和为一给 $\|P\|\le1$。有正权的点距离小于 $\delta$，故对全族 $\|Pf-f\|_\infty<\varepsilon$，证明了所求性质。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4** $T^*(B_{Y^*})$ 有范数紧闭包。对它取有限网，用 $\|P_j-I\|\le C+1$ 控制读数在网点附近的误差，再用逐点收敛控制有限几个网点，得到 $\|P_jT^*-T^*\|\to0$。按定理 45.3，从复合中的 $T^{**}$ 将坐标系数落回 $Y$，构造 $S_j$ 使 $S_j^*=P_jT^*$。则
+$$
+    \|S_j\|=\|P_jT^*\|\le C\|T\|,\qquad
+    \|S_j-T\|=\|P_jT^*-T^*\|\longrightarrow0 .
+$$
+关键不是证明 $P_j$ 是伴随，而是证明它和 $T^*$ 的复合能如此回到原空间。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5** $J_{c_0}$ 就是把零收敛数列看成有界数列的包含。恒等算子的二次伴随是 $\ell^\infty$ 的恒等，因此把全一数列送给自身，而它不在 $J_{c_0}(c_0)$。此时 $J_{c_0}(\overline{I(B_{c_0})})$ 只是 $c_0$ 的自然单位球，远小于 $\ell^\infty$ 单位球。对 $a_j\to0$ 的对角乘子，二次伴随仍按 $(D^{**}z)_j=a_j z_j$ 作乘法；每个有界 $z$ 都被送进 $c_0$。若 $\|z\|_\infty\le1$，截断 $z$ 的有限支持部分再乘 $D$，误差不超过 $\sup_{j>N}|a_j|$，趋于零；反过来命题 45.2 给另一包含。落在何处由算子决定，而不是同一个自然嵌入变了。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1** $A(B_X)$ 落在 $Z$ 的一个有界闭球中，而 $Z$ 反射使该球弱紧。$B$ 是弱到弱的连续映射：对每个 $y^*\in Y^*$，读出的是 $B^*y^*$ 在 $Z$ 上的弱读数。故 $BA(B_X)$ 包含在弱紧集内，$T$ 弱紧，进而 $T^*$ 弱紧。无限维 Hilbert 空间上取 $A=B=I$，满足全部分解条件但恒等非紧，故分解本身不足以保证范数紧。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2** 自然配对下，$I^*:\ell^1\to\ell^\infty$ 也是原数列的包含。对 $\Lambda=x^{**}\in(\ell^\infty)^*$，取任意有限指标集 $F$，并选单位模相位 $\alpha_j$，使 $\alpha_j\Lambda(e_j)=|\Lambda(e_j)|$。由于 $\|\sum_{j\in F}\alpha_j e_j\|_\infty\le1$，
+$$
+                \sum_{j\in F}|\Lambda(e_j)|\le\|\Lambda\|.
+$$
+因此 $b=(\Lambda(e_j))_j\in\ell^1\subset c_0$。对 $a\in\ell^1$，以有限支持截断并利用范数收敛，$(I^{**}\Lambda)(a)=\Lambda(I^*a)=\sum_j a_j b_j$。所以 $I^{**}\Lambda=J_{c_0}b$，用 (46.2) 即证弱紧。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3** $D^{**}$ 在 $\ell^\infty$ 上仍按 $a_j$ 逐坐标乘。若 $a_j\to0$，全部有界输入都被送到 $c_0$，故弱紧；若不趋零，取全一数列，输出就是 $(a_j)$，不在 $c_0$，故不弱紧。由第 45 章的尾截断和坐标向量测试，范数紧性也是同一条件。算子类别的这两个性质在这一对角例中碰巧等价，不是一般的 Banach 空间结论。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4** 每个 $P_n$ 有限秩，因而紧且弱紧。对固定 $x\in c_0$，$\|x-P_nx\|_\infty=\sup_{j>n}|x_j|\to0$，证得强算子收敛。但 $I^{**}=I_{\ell^\infty}$，有输出越出 $J_{c_0}(c_0)$，故 $I$ 不弱紧。对任何 $n$，$\|I-P_n\|\le1$，而在 $e_{n+1}$ 上达到一，所以距离恒为一。这不是范数收敛，因而并不冲突。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5** 任取有界输入列，缩放后使它位于单位球。其输出位于一个弱紧闭包，Eberlein–Šmulian 定理保证能从中抽取弱收敛子列。$\ell^1$ 的 Schur 性（第十二章的例子）把这条子列的弱收敛提升为范数收敛，因此满足紧算子的序列判据。$\ell^2$ 仍可使用 Eberlein–Šmulian，却没有 Schur 性：$e_j\rightharpoonup0$ 而范数等于一；$\ell^2$ 恒等算子也正是反例。
+
+</div>
+
+## 第四十七章
+
+[返回本章](47_chernoff_core_and_contraction_product_limits.md)
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**47.1** $V^nx=(-1)^n$ 而 $e^{n(V-I)}x=e^{-2n}$，所以差为偶数步的 $1-e^{-2n}$ 或奇数步的 $1+e^{-2n}$，都趋于一。右边是 $2\sqrt n$，并不趋零。乘积极限中真正用到的是步算子依赖小参数，且在核心上 $\|(F(t/n)-I)y\|=O(t/n)$，不能把这个量换成与 $n$ 无关的固定差。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**47.2** 记 $q=at$。在 $y$ 上的误差是 $\bigl((1+q/m)^{-m}-e^{-q}\bigr)\|y\|$，差的符号由 $\log(1+q/m)\le q/m$ 确定。展开 $-m\log(1+q/m)=-q+q^2/(2m)+O_q(m^{-2})$，故误差为
+$$
+           e^{-q}\frac{q^2}{2m}\|y\|+O_q(m^{-2})\|y\|.
+$$
+引理的通用界是 $q\|y\|/\sqrt m$，只利用随机时间的绝对偏差；这例可继续使用其均值抵消，所以阶更高。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**47.3** 生成元是 $Gf=-s f$，定义域为 $sf\in L^p$ 的函数：正向由差商被 $s|f(s)|$ 控制，反向由强收敛差商可抽取几乎处处收敛子列，极限必为 $-sf$。定义域上的截断 $f\,1_{\{s\le M\}}$ 同时逼近 $f$ 与 $Gf$，所以有限区间支撑向量组成核心。对这些向量，$(F(h)-I)f/h=-sf/(1+hs)\to-sf$，且 $F(h)$ 是收缩。也可以直接核对：
+$$
+            (F(t/n)^nf)(s)=(1+ts/n)^{-n}f(s)\longrightarrow e^{-ts}f(s).
+$$
+对固定 $s$，标量极限对 $0\le t\le T$ 一致；将差关于 $t$ 取上确界后仍由 $2|f(s)|$ 控制，所以支配收敛也给出时间一致的强收敛。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**47.4** 直接代入得 $R_hL_hf=1_{\{x\ge h\}}f$，但 $L_hR_hf=f$。前一个乘积是乘子投影，所以 $(R_hL_h)^n=R_hL_h$；当 $h=t/n$ 时，其与恒等算子在 $f$ 上的差范数为 $(\int_0^{t/n}|f|^2)^{1/2}\to0$。可对整个时间窗口将积分上限换成 $T/n$。然而对每个 $h>0$，有单位范数向量支撑于 $(0,h)$，乘子投影杀掉它，所以范数差恰为一。另一种排列自始就是恒等。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**47.5** 对紧支光滑 $f$，初始小步看不到端点，两个差商均趋于 $-f'$；这样的 $f$ 在 $L^2$ 中稠密。但周期右移到时间一为恒等，补零右移到时间一为零算子。若取 $F(h)$ 为补零右移而 $G$ 为周期右移生成元，单有上述稠密集上的切向，连时间一的乘积极限都会认错。它不是周期生成元的核心：常数一在周期定义域且生成元值为零，如果由紧支光滑 $f_j$ 图范数逼近常数，就有 $\|f_j'\|_2\to0$；可是从左端积分并用 Cauchy–Schwarz 得 $\|f_j\|_2\le\|f_j'\|_2$，与 $f_j\to1$ 矛盾。
+
+</div>
+
+## 第四十八章
+
+[返回本章](48_lie_strang_commutators_and_unbounded_frequency.md)
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**48.1** 若 $K=0$，定理的两种误差上界均为零，故一步和全程都精确。加上标量衰减后，各步分别多出指数标量；因标量交换，完成总时间 $t$ 后，不论 Lie 或 Strang，近似及精确演化都同乘 $e^{-(\alpha+\beta)t}$。因此真实误差也乘同一个因子。交换子及双交换子没有改变，原定理的未衰减上界仍成立，但可以从这项因子得到更小的上界。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**48.2** 写 $J_vx=v\times x$。向量三重积公式给 $[J_v,J_w]=J_{v\times w}$。于是
+$$
+              K_0=J_{e_3},\qquad [A_0,K_0]=-B_0,\qquad [B_0,K_0]=A_0.
+$$
+每一个范数为一：方向轴本身被杀掉，在垂直平面则是单位四分之一圈的旋转。故 Lie 第一块全程界是 $t^2/(2n)$，Strang 第一块全程界是 $t^3/(8n^2)$。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**48.3** 记 $K=[A,B]$。展开首个余项中的 $K e^{sA}-e^{sA}K=-s[A,K]+O(s^2)$，并将其余指数换成 $I+O(t)$，积分主项为 $-t^2[A,K]/8$。第二个余项中 $e^{(t-r)B}K-Ke^{(t-r)B}=(t-r)[B,K]+O((t-r)^2)$；外有系数 $-1/2$，故又有 $-t^2[B,K]/4$。因此
+$$
+ D_J(t)=-t^2\left(\frac{[A,K]}8+\frac{[B,K]}4\right)+O(t^3).
+$$
+Duhamel 积分时 $e^{(h-t)(A+B)}=I+O(h)$，故
+$$
+         J(h)-e^{h(A+B)}=-\frac{h^3}{24}\bigl([A,K]+2[B,K]\bigr)+O(h^4).
+$$
+符号与先后安排相关，这里用的是 $A$ 的半步在外侧。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**48.4** 第 $k$ 块的两个双交换子范数都是 $k^3$，所以在 $0\le t\le T$ 时其误差算子范数不超过 $T^3 k^3/(8n^2)$。如果仅有 $k\le K$，平方求和后得到
+$$
+           \|\text{误差作用于 }x\|\le \frac{T^3K^3}{8n^2}\|x\|.
+$$
+常数随截断频率的三次方增长，不能对所有 $K$ 使用同一个常数；尤其本章的检测块 $k=n$ 会跟着步数向上移动。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**48.5** 由
+$|e^{2\pi i\sqrt2}-1|\le |e^{2\pi i(n+1)\sqrt2}-1|+|e^{2\pi i n\sqrt2}-1|$
+知存在 $c>0$，使得无穷多个 $n$ 的旋转误差至少是 $c$。沿这些整数选择严格递增的 $n_j\ge2^{j^2}$。固定单位向量 $v$ 垂直于合旋转轴，定义 $x_{n_j}=v/j$，其余块为零，则 $x\in H$。当步数为 $n_j$，该块的分裂演化为恒等，真演化的该块误差至少 $c/j$，从而整体误差也至少 $c/j$。对任意 $r>0$，$n_j^r c/j\to\infty$，所以没有所求正幂次上界。命题 48.2 仍保证每个这样的固定向量有强收敛。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+对应矩阵是 $\operatorname{diag}(3,-2)$，奇异值为 $3,2$，故 $\varepsilon=3$、$\pi=5$。直接取 $b(x,y)=x_1y_1-x_2y_2$。它等于先把 $y$ 的第二坐标变号再与 $x$ 取内积，因而范数不超过一。其读数为 $3\cdot1+(-2)\cdot(-1)=5$，与原分解的代价相等。两项在此证书上同号，因而不相消。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+两个输出向量都长 $\sqrt5$，由 (49.5) 有 $\pi(u)=2\sqrt5$。$X^*=\ell^\infty_2$；设其坐标为 $(a,b)$，则 $T_u(a,b)=a(1,2)+b(-2,1)$。两个输出正交且等长，平方范数就是 $5(a^2+b^2)$。在 $|a|,|b|\le1$ 上的最大值为 $10$，所以 $\varepsilon(u)=\sqrt{10}$。若误用欧氏圆盘 $a^2+b^2\le1$，会得到 $\sqrt5$，漏掉合法的方形角点。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+对任意分解 $u=\sum_j x_j\otimes y_j$，其像写为 $\sum_j Ax_j\otimes By_j$，因而
+$$
+ \pi((A\otimes B)u)\le
+       \|A\|\|B\|\sum_j\|x_j\|\|y_j\|.
+$$
+取分解的下确界。内射情形下，让 $f',g'$ 分别在两输出空间的对偶单位球中变化。读数等于用 $f'\circ A,g'\circ B$ 读原张量，后两泛函的范数各自不超过 $\|A\|,\|B\|$；缩放后给内射范数的同一界。若某个算子为零则像直接为零。两个有界映射都由稠密代数张量积唯一连续延拓。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+记子空间包含为 $i:U\to X$、$j:V\to Y$。任一对 $X^*,Y^*$ 的单位泛函限制后仍落在 $U^*,V^*$ 单位球，故 $\varepsilon((i\otimes j)u)\le\varepsilon(u)$。反过来，对任一对 $U^*,V^*$ 的单位泛函分别用 Hahn–Banach 作保范数延拓，得到在大空间里读数完全相同的一对泛函。这才给反向不等式，所以两个上确界相等，且子空间张量的零范数不会在包含后出现。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+当 $M>N$ 时，$\varepsilon(u_M-u_N)=1/(N+1)$，而 $\pi(u_M-u_N)=\sum_{j=N+1}^M1/j$，所以分别得到 Cauchy 与非 Cauchy 的结论。内射极限对应的算子是对角 $D e_j=j^{-1}e_j$。若存在射影完备化中的 $u$ 也给出 $D$，对两张量因子同时施加前 $N$ 坐标的正交投影 $P_N$。所得是有限维张量，其算子为 $P_N D P_N$，因此由有限张量的单射性就是 $u_N$。两投影的范数为一，由习题 49.3 有 $\pi(u_N)\le\pi(u)$。但 $u_N$ 的射影范数为 $\sum_{j=1}^N1/j$：双线性形式 $b(x,y)=\sum_{j=1}^N x_j y_j$ 的范数至多一，连无限维空间中的其它写法都不能把这条下界压低。这与调和级数发散矛盾。
+
+</div>
+
+[返回第四十九章习题](49_projective_and_injective_banach_tensor_norms.md#习题)
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+射影范数由所给级数上界为 $\sum_{j=1}^\infty2^{-j}=1$，所以级数确有射影极限。$\Gamma u$ 是坐标乘子 $x_j\mapsto2^{-j}x_j$，而
+$$
+ \tau(u)=\sum_{j=1}^\infty2^{-j}e_j^*(e_j)=1 .
+$$
+因 $\|\tau\|\le1$，它同时给 $\pi(u)\ge1$，故 $\pi(u)=1$。相比之下算子范数仅为 $1/2$：它只看最大的对角倍数。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+每个有限部分和的约束给闭集，故 $K$ 闭；尾部平方范数统一至多 $4^{-(N+1)}$，因为前 $N$ 项之外的权至少为 $4^{N+1}$。前 $N$ 个坐标处于有限维的有界集，可取有限小网，再由统一尾界推出 $K$ 全有界。$\ell^2$ 完备，故 $K$ 紧。令 $z_j=2^{-j/2}e_j$，有 $z_j\to0$。对 $x\in K$，以 $a_j=2^{j/2}x_j$ 作为系数，由 Cauchy–Schwarz 得
+$$
+ \sum_j |a_j|=\sum_j (2^j|x_j|)2^{-j/2}
+       \le\left(\sum_j4^j|x_j|^2\right)^{1/2}
+          \left(\sum_j2^{-j}\right)^{1/2}\le1.
+$$
+故 $\sum_j a_j z_j$ 的部分和全在绝对凸包内，极限为 $x$。这给出了所求显式外壳。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+利用 $P$ 的表示，$\tau((I\otimes P)u)=\sum_j f_j(Px_j)=\sum_{j,i}f_j(y_i)g_i(x_j)$。有限 $i$ 与绝对收敛的 $j$ 求和可以交换，所以等于 $\sum_i g_i(\sum_j f_j(y_i)x_j)=\sum_i g_i((\Gamma u)y_i)$。更强地，把新张量写为 $\sum_i(\sum_jg_i(x_j)f_j)\otimes y_i$。若 $\Gamma u=0$，每个括号对任意 $v$ 的读数为 $g_i((\Gamma u)v)=0$，故括号本身是零泛函。因此新张量为零，而不只是它的迹为零。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+令 $P_N f$ 在每个长 $2^{-N}$ 的二进区间 $I$ 上等于均值 $|I|^{-1}\int_I f$。其像有限维；由凸性，
+$$
+ \int_I|P_N f|^p\le\int_I|f|^p,\qquad \|P_N\|_{p\to p}\le1 .
+$$
+连续函数的一致连续性使每段上的平均与原值之差至多其在 $2^{-N}$ 尺度的连续模，故在 $L^p$ 范数下趋于零。连续函数在此 $L^p$ 中稠密：先用简单函数近似；对其中每个集合用 Lebesgue 正则性夹在闭集和开集间，差集测度任意小，再插入一个在闭集上为一、开集外为零、取值在 $[0,1]$ 的连续函数（例如用到两闭集的距离作比例）。这把指示函数近似变成连续近似。对一般 $f$，三角不等式和 $\|P_N\|\le1$ 将该结论转移过去。
+
+最后，对紧集选半径 $r$ 的有限网。一致选择足够大的 $N$ 控制各网点的误差；离网点的误差增量由 $\|P_N-I\|\le2$ 控在 $2r$。令 $r$ 任意小，得到任何紧集上的一致收敛，这些 $P_N$ 因而给出逼近性质。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+记 $P_N$ 为 $\ell^2$ 上前 $N$ 个坐标的正交投影。它的算子范数为 $1$，迹为 $N$。若线性泛函关于算子范数有界、界为 $C$，在 $P_N$ 上的绝对值至多 $C$，不可能等于所有 $N$。定理 50.3 给的是射影张量上的有界迹，以及有逼近性质时对同一所表示算子的不歧义。它并不控制迹与算子范数的比值：$P_N$ 对应的射影范数本来就是 $N$，所有这些迹值在射影范数下都合法。
+
+</div>
+
+[返回第五十章习题](50_approximation_property_and_the_nuclear_tensor_kernel.md#习题)
+
+## 第五十一章
+
+[返回本章](51_trace_class_singular_values_and_trace_duality.md)
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1** 若 $x,y$ 都非零，$R_{x,y}$ 将单位向量 $y/\|y\|$ 送到 $\|y\|x$，并把其正交补映为零，故唯一非零奇异值为 $\|x\|\|y\|$。有任一向量为零时算子为零，因此统一有 $\|R_{x,y}\|_1=\|x\|\|y\|$。用任一正交归一基 $(e_i)$，
+$$
+ \operatorname{Tr}R_{x,y}
+ =\sum_i\langle e_i,y\rangle\langle x,e_i\rangle
+ =\langle x,y\rangle .
+$$
+若二者非零且正交，迹恰为零，但迹范数仍严格为正。迹能抵消，迹范数记录的是所有奇异作用的无符号总量。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2** 对角元取模给奇异值 $s_n=1/n$。有限对角截断的算子范数误差为 $1/(N+1)$，说明 $T$ 紧。平方和 $\sum n^{-2}$ 收敛，所以 $T\in\mathcal S_2$；但是 $\sum n^{-1}$ 发散，所以 $T\notin\mathcal S_1$。原基的对角和 $\sum(-1)^n/n$ 只是条件收敛的数项级数，不能进行本章迹理论所需的绝对求和与换序。比如重新排列该原基就会引入相应级数的换序问题。不能用某一个固定排列的数值代替这里定义的、对所有正交基都绝对收敛且不依赖基的迹。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3** $A,B$ 的奇异值均为 $1/n$，故它们属于 $\mathcal S_2$ 且 $\|A\|_2\|B\|_2=\sum n^{-2}$。积 $AB$ 的对角元为 $(-1)^n/n^2$，奇异值为 $1/n^2$，因此
+$$
+ \|AB\|_1=\sum_{n\ge1}n^{-2}=\|A\|_2\|B\|_2 .
+$$
+它的迹为 $\sum_{n\ge1}(-1)^n/n^2$，绝对收敛，若记其无符号和为 $C=\sum_{n\ge1}1/n^2$，则偶项和为 $C/4$、奇项和为 $3C/4$，所以该迹等于 $-C/2$。这个例子同时说明积的迹范数上界可精确达到，而迹本身可以因符号抵消而更小。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4** 单边移位是等距算子，故 $S^*S=I$。其像为 $e_1^\perp$，所以 $SS^*=I-P_{\mathbb C e_1}$，其中 $P_{\mathbb C e_1}$ 是投影到首个基向量的秩一投影。因此
+$$
+ S^*S-SS^*=P_{\mathbb C e_1},\qquad
+ \operatorname{Tr}(S^*S-SS^*)=1 .
+$$
+但在无限维空间中，$I$ 和 $I-P_{\mathbb C e_1}$ 都不是紧算子，更不属于迹类，所以不能分别计算它们在本章意义的迹后再交换。$S,S^*$ 自身也不是迹类；循环迹的定理没有适用的假设。一个交换子最终属于迹类并不自动保证其迹为零。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5** 先对秩一算子使用 $P_N R_{x,y}P_N=R_{P_Nx,P_Ny}$。把二者的差拆为两个秩一项，可估计
+$$
+ \|R_{x,y}-P_N R_{x,y}P_N\|_1
+ \le\|x-P_Nx\|\,\|y\|+\|P_Nx\|\,\|y-P_Ny\|\ \longrightarrow 0
+$$
+（完整基上的投影强收敛于恒等）。对有限秩算子求有限和，同样收敛。任取迹类 $T$，给定 $\varepsilon>0$，选择有限秩 $F$ 使 $\|T-F\|_1<\varepsilon$。由投影范数不超过一与理想估计，
+$$
+ \|T-P_NTP_N\|_1
+ \le 2\varepsilon+\|F-P_NFP_N\|_1 .
+$$
+先令 $N\to\infty$ 再令 $\varepsilon\downarrow0$，得所求收敛。迹的绝对值由迹范数控制，因此 $|\operatorname{Tr}(P_NTP_N)-\operatorname{Tr}(T)|\to0$。这比只在某个奇异向量基上作截断更普遍，任意完整正交归一基均可。
+
+</div>
+
+## 第五十二章
+
+[返回本章](52_fredholm_determinants_and_exterior_power_series.md)
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1** 秩至多一使所有二阶及更高的外幂都为零，故
+$$
+ D(zT)=1+z\operatorname{Tr}T=1+z\langle x,y\rangle .
+$$
+根据非零判据，若 $\langle x,y\rangle\ne0$，唯一的不可逆参数为 $z=-1/\langle x,y\rangle$。若内积为零，则行列式恒为一，所有参数均可逆。事实上这时 $T^2=\langle x,y\rangle T=0$，直接乘法也给 $(I+zT)^{-1}=I-zT$；所以秩一非零扰动完全可能没有任何不可逆参数。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2** 在 $P$ 的像空间上，$I+zP$ 是 $(1+z)I$；在核上是恒等。故 $d(z)=(1+z)^r$。对 $z\ne-1$，$(I+zP)^{-1}P=(1+z)^{-1}P$，且 $\operatorname{Tr}P=r$。代入公式，得到
+$$
+ d(z)\operatorname{Tr}((I+zP)^{-1}P)
+   =(1+z)^r\frac{r}{1+z}=r(1+z)^{r-1}=d'(z).
+$$
+若 $r=0$，行列式恒为一、导数为零；若 $r>0$，$z=-1$ 正是不可逆参数，原导数公式里的逆算子在那里不能使用。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3** 迹范数为 $\|T\|_1=\sum_{j\ge1}2^{-j}=1$。截断 $T_N$ 到前 $N$ 项并用有限维行列式，得到 $D(zT_N)=\prod_{j=1}^N(1+z2^{-j})$。对 $|z|\le R$，尾部满足 $\sum |z|2^{-j}<\infty$ 且因子小到可用解析对数，其对数尾部绝对一致收敛；所以乘积在紧集上一致收敛。由迹范数连续性，它的极限正是 $D(zT)$。零点在 $-2^j$（$j\ge1$），每个处仅恰好一个因子为零，另一些因子的乘积在附近仍全纯且非零（因为远端对数绝对一致收敛，前端有限项也非零）。其他点所有因子非零，故乘积非零。因此这些零点都是简单零点。最后 $d'(0)=\operatorname{Tr}T=\sum_j 2^{-j}=1$。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4** 对角截断误差是尾部对角元 $1/j$，故 $\|T-T_N\|=1/(N+1)\to0$，$\|T-T_N\|_2^2=\sum_{j>N}j^{-2}\to0$。然而
+$$
+ D(T_N)=\prod_{j=1}^N(1+1/j)=\prod_{j=1}^N\frac{j+1}{j}=N+1 .
+$$
+该数列趋于无穷，故在算子范数或 Hilbert–Schmidt 范数下向 $T$ 收敛，不能保证相应的普通 Fredholm 行列式有有限连续延拓。这不是否定对平方类算子可以定义其他经正规化的行列式，只说明此处与有限维普通行列式一致的定义无法只依靠这两个较弱的范数连续延拓到该 $T$。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5** 先在共同有限维空间内计算
+$$
+ \begin{pmatrix}I&A\\-B&I\end{pmatrix}.
+$$
+左乘 $\begin{pmatrix}I&0\\B&I\end{pmatrix}$，得到块上三角矩阵，其对角块为 $I,I+BA$；另一种左乘 $\begin{pmatrix}I&-A\\0&I\end{pmatrix}$，得到块下三角矩阵，其对角块为 $I+AB,I$。两个左乘矩阵的行列式均为一，因此 $\det(I+AB)=\det(I+BA)$。
+
+对一般 $A,B\in\mathcal S_2$，取有限秩奇异值截断 $A_n,B_n$，在 $\mathcal S_2$ 范数下分别收敛。每对 $A_n,B_n$ 可选择共同有限维子空间容纳其左右奇异方向，故上述有限维结论成立。从上一章的平方类乘积界，
+$$
+ \|A_n B_n-AB\|_1
+ \le \|A_n-A\|_2\|B_n\|_2+\|A\|_2\|B_n-B\|_2\ \longrightarrow0 .
+$$
+相同的推理给 $B_n A_n\to BA$ 在迹范数收敛。再用行列式连续性，得到所求 $D(AB)=D(BA)$。这里虽不能分别对任意两个平方类算子求普通行列式，但它们的积已经属于迹类，两个式子均有定义。
+
+</div>
+
+## 第五十三章
+
+[返回本章](53_schatten_norms_von_neumann_and_holder.md)
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1** 对非负奇异值列 $s_j$，总有 $s_j\le \|T\|_p$。若 $\|T\|_p=0$ 则 $T=0$，结论平凡；否则
+$$
+ \sum_j s_j^q\le \|T\|_p^{q-p}\sum_j s_j^p
+            =\|T\|_p^q .
+$$
+从而 $\|T\|_q\le\|T\|_p$。在 $\ell^2(\mathbb N)$ 上取对角算子 $T e_j=j^{-1/p}e_j$，其对角元趋零，故为紧算子；这些正对角元就是其奇异值。由于 $q/p>1$，$\sum j^{-q/p}$ 收敛，而 $\sum j^{-1}$ 发散。因此 $T\in\mathcal S_q\setminus\mathcal S_p$，说明严格包含。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2** 正交投影 $P$ 的正奇异值全部是一，共有 $n$ 个，所以对有限 $p$ 有 $\|P\|_p=n^{1/p}$；算子范数为一，这也符合 $n^{1/\infty}=1$。若 $1/r=1/p+1/q$，由 $P^2=P$，
+$$
+ \|P^2\|_r=n^{1/r}
+ =n^{1/p}n^{1/q}=\|P\|_p\|P\|_q .
+$$
+因此常数一不能改小。即便其中一个指数为 $\infty$，相同幂次关系仍成立。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3** 直接对任意 $z$ 作用，
+$$
+ ABz=\langle z,v\rangle\langle u,y\rangle x,\qquad
+ AB=\langle u,y\rangle R_{x,v}.
+$$
+秩一算子的唯一可能非零奇异值为两向量范数的乘积，因此对任意 $r\in[1,\infty]$，
+$$
+ \|AB\|_r=|\langle u,y\rangle|\|x\|\|v\|.
+$$
+而 $\|A\|_p\|B\|_q=\|x\|\|y\|\|u\|\|v\|$。比较两式正是 Cauchy–Schwarz 不等式。四向量非零时，等号恰当且仅当 $u,y$ 线性相关；若它们正交，则乘积为零，尽管原两算子的范数严格为正。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4** $T$ 把标准基 $e_2$ 映到 $2e_1$，把 $e_1$ 映到 $e_2$，故奇异值是 $2,1$。于是 $\|T\|_3=(2^3+1^3)^{1/3}=9^{1/3}$。按定理 53.2 选同一组奇异方向，并取权重为奇异值平方除以 $9^{2/3}$，即
+$$
+ F=9^{-2/3}\begin{pmatrix}0&4\\1&0\end{pmatrix}.
+$$
+它的奇异值为 $4/9^{2/3}$ 和 $1/9^{2/3}$，故 $\|F\|_{3/2}=((4^{3/2}+1)/9)^{2/3}=1$。直接矩阵计算给 $\operatorname{Tr}(F^*T)=(8+1)/9^{2/3}=9^{1/3}$，确为最优测试。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5** 原奇异值是 $j^{-1/3}$：其四次幂之和 $\sum j^{-4/3}$ 收敛，而平方和 $\sum j^{-2/3}$ 发散。$A^2$ 的正对角元是 $j^{-2/3}$，所以其平方和收敛而绝对和发散。取 Hölder 指数 $p=q=4$、$r=2$，可得到 $\|A^2\|_2\le\|A\|_4^2$，在本例中甚至恰有
+$$
+ \|A^2\|_2=\left(\sum_{j\ge1}j^{-4/3}\right)^{1/2}=\|A\|_4^2 .
+$$
+但结论只是保证乘积属于 $\mathcal S_2$，无法保证其进入 $\mathcal S_1$，后者的断言在这个例子中恰好为假。
+
+</div>
+
+## 第五十四章
+
+[返回本章](54_hilbert_schmidt_regularized_determinant_and_anomaly.md)
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**54.1** 设 $\lambda=\langle x,y\rangle$。该算子有限秩，故兼容式及普通秩一行列式给
+$$
+ D_2(zT)=(1+z\lambda)e^{-z\lambda}.
+$$
+若 $\lambda=0$，此式恒为一；此时即使 $T$ 非零，也有 $T^2=0$，所以 $I+zT$ 对所有 $z$ 可逆。若 $\lambda\ne0$，则指数因子永不为零，唯一零点仍是 $z=-1/\lambda$，与普通行列式相同。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**54.2** 这个对角算子属于 $\mathcal S_2$，因为 $\sum j^{-2}<\infty$，有限对角截断 $T_N$ 在平方类范数下收敛。由普通有限秩行列式与正规化，
+$$
+ D_2(T_N)=\left(\prod_{j=1}^N(1+1/j)\right)
+                         e^{-\sum_{j=1}^N j^{-1}}
+         =(N+1)e^{-H_N},
+ \qquad H_N=\sum_{j=1}^N j^{-1}.
+$$
+$H_N-\log N$ 的极限存在：它由积分比较保持非负，且相邻差 $1/(N+1)-\log(1+1/N)<0$，故单调收敛。于是
+$$
+ \log D_2(T_N)=\log(N+1)-H_N
+  =\log(1+1/N)-(H_N-\log N)\longrightarrow-\gamma .
+$$
+用 $D_2$ 的平方范数连续性得 $D_2(T)=e^{-\gamma}>0$。普通行列式的截断却为 $D(T_N)=N+1\to\infty$；这个例子里的原算子并非迹类，不能为它直接使用普通行列式的定义。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**54.3** 当 $|z|\|T\|<1$ 时，迹幂表达给
+$$
+ d_2(z)=\exp\left(-\tfrac12z^2\operatorname{Tr}(T^2)
+                                      +O(|z|^3)\right)
+        =1-\tfrac12z^2\operatorname{Tr}(T^2)+O(|z|^3).
+$$
+余项估计来自 $\|T^m\|_1\le\|T\|_2^2\|T\|^{m-2}$ 对 $m\ge3$ 的求和；当 $T=0$ 时结论直接成立。故 $d_2(0)=1$、$d_2'(0)=0$、$d_2''(0)=-\operatorname{Tr}(T^2)$。这与普通行列式的一阶导数为 $\operatorname{Tr}T$ 形成对照；$T$ 的迹即使没有定义，$T^2$ 的迹仍绝对可计算。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**54.4** 因 $P^2=P$、$\operatorname{Tr}P=1$，有 $T+S+TS=(t+s+ts)P$，且 $\operatorname{Tr}(TS)=ts$。用秩一正规化式，
+$$
+ D_2(T+S+TS)=(1+t+s+ts)e^{-(t+s+ts)} .
+$$
+另一方面
+$$
+ D_2(T)D_2(S)e^{-\operatorname{Tr}(TS)}
+ =(1+t)(1+s)e^{-t-s-ts},
+$$
+二者完全相等。当 $t=s=1$，左边为 $4e^{-3}$，而不含修正因子的普通乘积是 $4e^{-2}$，相差 $e^{-1}$。所以正规化行列式不能无条件沿用普通行列式的乘法性。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**54.5** 自伴紧算子的所有非零本征值均实，且除零外不可能有聚点。因此小于 $-1$ 的本征值只有有限个（按重数计）。取谱截断 $T_N$，在平方类范数下收敛于 $T$，则
+$$
+ D_2(T_N)=\prod_{j\le N}(1+\lambda_j)e^{-\lambda_j},
+$$
+每个指数因子是正实数。充分大的截断已经包含所有 $\lambda_j<-1$，且没有 $\lambda_j=-1$，所以每个这样的有限积符号恰为 $(-1)^m$。又由紧算子的 Fredholm 择一定理，$-1$ 非本征值使 $I+T$ 可逆；故由定理 54.2 知 $D_2(T)\ne0$。连续性给有限积以非零实数为极限，其符号不能改变，遂得到所求。若 $I+T$ 正定可逆，就没有小于 $-1$ 的本征值，$m=0$，所以正规化行列式为正。
+
+</div>
+
+## 第五十五章
+
+[返回本章](55_hilbert_fredholm_atkinson_and_index.md)
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+**55.1** 每个对角元 $1/n$ 都非零，所以 $\ker T=0$。该算子自伴，故 $\ker T^*=\ker T=0$。它的值域包含全部有限序列，因而稠密；但 $(1/n)_{n\ge1}$ 在 $\ell^2$ 中而不在值域中，因为所需原像的各坐标均为一。故值域是非全部空间的稠密子空间，不闭。
+
+利用命题 55.1 也可直接证明：这里 $(\ker T)^\perp=\ell^2$，而 $\|e_n\|_2=1$、$\|Te_n\|_2=1/n\to0$，不存在正的闭值域下界。因此虽然核与伴随核均为零，却因为值域不闭而不是 Fredholm 算子；此处不能定义 Fredholm 指数为零。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+**55.2** $V^p e_j=e_{j+p}$，它是等距单射，值域正交补由 $e_0,\ldots,e_{p-1}$ 张成。于是
+$$
+ \dim\ker V^p=0,\qquad \dim\operatorname{coker}V^p=p,\qquad
+ \operatorname{ind}V^p=-p.
+$$
+模紧近似逆取 $(V^*)^p$。计算得到
+$$
+ (V^*)^pV^p=I,\qquad V^p(V^*)^p=I-P_p,
+$$
+其中 $P_p$ 投影到前 $p$ 个基向量的空间，秩为 $p$。两个复合的误差分别为零与 $-P_p$，都是有限秩，故由 Atkinson 判别也知 $V^p$ Fredholm。指数复合公式给 $\operatorname{ind}V^p=p\operatorname{ind}V=-p$，与直接数维数一致。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+**55.3** $T$ 在 $\operatorname{span}(e_0)$ 上为零，而在其正交补中是等距移位，所以 $\ker T=\operatorname{span}(e_0)$、$\operatorname{ran}T=\overline{\operatorname{span}}\{e_2,e_3,\ldots\}$。值域闭且余核由 $e_0,e_1$ 张成。故
+$$
+ \operatorname{ind}T=1-2=-1.
+$$
+另一方面 $T-V$ 的全部非零作用只是 $(T-V)e_0=-e_1$，因而是秩一算子。定理 55.3 保证 $T$ 与 $V$ 的 Fredholm 指数相同；直接计算正好与其指数 $-1$ 一致。这个例子中核、余核的维数都增加了一，但差保持不变。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+**55.4** 因为 $J$ 把标准正交基映到所有偶数编号的基向量，$J$ 是等距嵌入，所以 $J^*J=I$。$JJ^*$ 为到偶数编号坐标子空间的正交投影，因而 $JJ^*-I$ 是到整个奇数编号坐标子空间的负投影。它在无限多个标准正交单位向量 $e_{2n+1}$ 上的像为 $-e_{2n+1}$，无任何范数收敛子列，所以不紧。$J$ 虽然单射且值域闭，其余核却是无限维的奇坐标空间，故不 Fredholm。这个例子有精确的单侧左逆，但没有能同时实现模紧右逆的有界近似逆；Atkinson 定理必须对两个方向提出要求。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+**55.5** 对 $\epsilon=0$，核就是 $\mathbb C\oplus0$、值域为 $0\oplus\ell^2$，余核维数也为一，因此 $\operatorname{ind}T_0=1-1=0$。若 $\epsilon\ne0$，$T_\epsilon$ 的逆为 $\epsilon^{-1}I_{\mathbb C}\oplus I$，于是核及余核均为零，指数还是零。扰动 $T_\epsilon-T_0$ 是秩至多一的算子，其范数为 $|\epsilon|$。所以即使扰动任意小，也能够同时消去一个核方向和一个余核方向。但定理 55.3 保证的是 Fredholm 性与指数的稳定，不是核维数和余核维数各自不变，这恰说明二者的区别。
+
+</div>
+
+## 第五十六章
+
+[返回本章](56_essential_spectrum_weyl_sequences_and_essential_norm.md)
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+**56.1** 普通对角算子的谱为全部对角元集合的闭包：若 $\lambda$ 在闭包外，则所有 $|a_n-\lambda|$ 有统一正下界，可以逐坐标定义有界逆；若 $\lambda$ 在闭包内，则存在对角元等于或趋近 $\lambda$，用相应单位基向量即证明算子不具有有界逆。因此
+$$
+ \sigma(A)=\{5,1,0\}\cup\{1/3,1/5,1/7,\ldots\}.
+$$
+尾部聚点为零和一，所以 $\sigma_{\mathrm{ess}}(A)=\{0,1\}$，由定理 56.4，本质范数为一。
+
+这里零不是特征值（所有对角元皆正），但它是普通谱的聚点，是本质谱点；一是孤立的特征值，却有无限重，因为所有偶数坐标都对应它；五是仅由第一基向量产生的有限重（重数一）的孤立特征值，所以不在本质谱中。三者的区分正说明孤立性与有限重性必须同时满足，才能成为普通谱与本质谱之间的差集。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+**56.2** 函数 $x$ 的本质值域为 $[0,1]$：任一该区间中的点的任意邻域都与 $(0,1)$ 的某个正长度子区间相交，而区间外的点有邻域与 $(0,1)$ 不相交。命题 56.3 给 $\sigma_{\mathrm{ess}}(M_x)=[0,1]$。
+
+直接构造零谱点的 Weyl 序列：取 $I_j=(2^{-(j+1)},2^{-j})$（$j\ge1$），令 $u_j=|I_j|^{-1/2}\mathbf1_{I_j}$。这些区间两两不交，所以 $(u_j)$ 为标准正交向量列，特别弱收敛为零。又在其支撑上 $x\le2^{-j}$，故
+$$
+ \|M_xu_j\|_2\le2^{-j}\|u_j\|_2=2^{-j}\longrightarrow0.
+$$
+从而由定理 56.1 直接验证零为本质谱点，不需要先知道该乘法算子的全部谱。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+**56.3** $A|_M=I_M$、$A|_{M^\perp}=0$，且两个空间均非零，故普通谱为 $\{0,1\}$。谱点零为重数一的孤立特征值，谱点一为无限重的孤立特征值。由本质谱的有限重孤立点刻画，$\sigma_{\mathrm{ess}}(A)=\{1\}$。定理 56.4 给 $\|A\|_{\mathrm{ess}}=1$。也可以直接看出在 $M$ 中任选一组标准正交向量都满足 $(A-I)x_j=0$ 且弱零，所以一属于本质谱；而靠近零的足够小谱邻域仅包含 $M^\perp$，只有一维，故零不属于本质谱。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+**56.4** $J$ 的余核为无限维的奇数坐标子空间，故不是 Fredholm 算子。因此根据本质谱定义，$0\in\sigma_{\mathrm{ess}}(J)$。可另一方面 $J$ 是等距嵌入，对任何单位向量 $x$ 都有 $\|Jx\|_2=1$，所以绝不存在单位向量列使该范数趋于零。定理 56.1 明确限定自伴算子，而 $J$ 不自伴（例如 $Je_1=e_2$，但 $J^*e_1=0$）。单侧近似零向量只能检测一侧的失稳，而无限余核可以在另一侧产生 Fredholm 失效，因而不能将自伴的 Weyl 序列判据无条件迁移。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+**56.5** 普通范数为 $\sup_{n\ge1}|a_n|=3$，尾部聚点只有二，因此 $\sigma_{\mathrm{ess}}(A)=\{2\}$，本质范数为二。取 $Ke_n=e_n/n$，它非零且紧，因为其截断到前 $N$ 个对角元的有限秩算子与它的范数差为 $1/(N+1)\to0$。此时 $A-K=2I$，确实取得本质范数值。
+
+若改用任意有限秩 $F$，令其秩为 $r$。在 $\operatorname{span}(e_1,\ldots,e_{r+1})$ 中存在单位向量 $x$ 满足 $Fx=0$（这一空间的维数比 $F$ 的秩更大）。于是
+$$
+ \|(A-F)x\|=\|Ax\|
+ \ge\left(2+\frac1{r+1}\right)\|x\|>2.
+$$
+故任何有限秩修正都不能恰好达到二，但可以用上述紧算子的有限对角截断使范数任意接近二。这个例子说明本质范数的下确界可以在紧算子中取得，却未必在有限秩算子中取得。
+
+</div>
+
+## 第五十七章
+
+[返回本章](57_analytic_fredholm_and_meromorphic_inverse.md)
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+**57.1** 由 $P^2=aP$，在 $1-za\ne0$ 时直接乘算子因子得到
+$$
+ (I-zP)^{-1}=I+\frac{z}{1-za}P.
+$$
+若 $a=0$，$P^2=0$，上述公式成为 $I+zP$，对所有复参数都是逆；没有极点。若 $a\ne0$，唯一坏点为 $z_0=1/a$，因为 $(I-z_0P)u=0$ 且 $u\ne0$。在该点附近，
+$$
+ \frac{z}{1-za}=-\frac{1}{a^2(z-z_0)}-\frac1a.
+$$
+因此逆算子的极点为一阶，留数为 $-P/a^2$。$a\ne0$ 保证 $P$ 非零，故留数的秩为一，极点不可去。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+**57.2** 在 $z\ne0$ 时算子可逆，因此为 Fredholm 指数零；在 $z=0$ 时，核为 $\mathbb C\oplus0$、值域为 $0\oplus H$，值域闭且余核一维，故指数仍为零。唯一不可逆点是零，逆为
+$$
+ A(z)^{-1}=z^{-3}I_{\mathbb C}\oplus I_H.
+$$
+其 Laurent 主部为 $z^{-3}P_{\mathbb C}$，其中 $P_{\mathbb C}$ 为到第一坐标的秩一投影，所以极点阶数为三，负二次与负一次系数均为零。虽然核和余核均为一维，但 $A'(0)=0$，命题 57.4 的导数非零条件失败，因此不能据此断言一阶极点。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+**57.3** 该分块对应 $L=1$、$B=C=z$、$D_0=z^2+z^3$，故
+$$
+ F(z)=z^2+z^3-z\cdot1^{-1}\cdot z=z^3,
+ \qquad \det A(z)=z^3.
+$$
+当 $z\ne0$ 时用直接求逆，
+$$
+ A(z)^{-1}=\frac1{z^3}
+       \begin{pmatrix}z^2+z^3&-z\\-z&1\end{pmatrix}
+ =\begin{pmatrix}1+z^{-1}&-z^{-2}\\-z^{-2}&z^{-3}\end{pmatrix}.
+$$
+负一、二、三次项系数分别为
+$$
+ \begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad
+ \begin{pmatrix}0&-1\\-1&0\end{pmatrix},\qquad
+ \begin{pmatrix}0&0\\0&1\end{pmatrix}.
+$$
+原右下块在零点的零点阶数为二，Schur 补却由于耦合项抵消了二次项而成为三阶。这说明仅看原缺陷块的行列式可能漏掉其他块对坏点性质的影响；有限维规约后的 Schur 补才决定局部可逆性。
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+**57.4** 第一个圆盘上的恒等算子全纯且可逆，指数为零。在第二个圆盘上，$I-P$ 为到 $\ker P$ 的正交投影，核与余核均为 $\operatorname{ran}P$（同为非零有限维空间），值域闭，指数为零，但处处不可逆。该族在非连通开集上局部常值，所以是全纯 Fredholm 指数零族。然而全域既有可逆参数，也有不可逆参数的整块开集，故不满足定理 57.2 的全域二择一。定理的正确应用是分连通分支：第一圆盘适用逆处处全纯的情形，第二圆盘适用全域不可逆的情形。连接两部分的路径并不位于参数域内，所以不能利用同一连通域的解析延拓原理。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+**57.5** 算子在标准基上的对角元为 $1-z/n$，对某个正整数 $n$ 为零恰当 $z=n$，故这些参数不可逆。若 $z$ 不是正整数，那么每个非零对角元的倒数存在，而当 $n\to\infty$ 时 $1-z/n\to1$，故倒数列有界，从而
+$$
+ A(z)^{-1}e_n=\frac{n}{n-z}e_n.
+$$
+在固定整数 $m$ 附近，除第 $m$ 项之外的对角算子全纯且有界：有限小指标的分母在足够小的圆盘内都远离零，而足够大的 $n$ 满足 $|z/n|<1/2$，可用一致收敛的 Neumann 级数描述尾部。因此唯一极点项是 $-m/(z-m)$ 作用在 $\operatorname{span}(e_m)$ 上，故极点一阶、留数为 $-mP_m$（投影秩一）。不可逆参数正好为所有正整数，没有有限聚点，只在无穷远处无界增长，符合解析 Fredholm 定理的结论。
+
+</div>
+
+## 第五十八章
+
+[返回本章](58_riesz_projections_and_algebraic_spectral_multiplicity.md)
+
+<div data-mb-solution="ch58-ex01-answer" data-mb-for="ch58-ex01">
+
+**58.1** 写 $J=2I+N$，其中 $N=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ 满足 $N^2=0$、$N\ne0$。在 Jordan 块上，
+$$
+ (zI-J)^{-1}=\frac{I}{z-2}+\frac{N}{(z-2)^2}.
+$$
+在额外的零算子空间上，预解为 $z^{-1}I$，它在二附近全纯，所以 Laurent 主部仅是上面这块（外部空间补零）。Riesz 投影为 $I_{\mathbb C^2}\oplus0$，秩为二。普通特征向量满足 $Nx=0$，其在 Jordan 块上是一维；而广义特征向量满足 $N^2x=0$，整个块为二维，额外空间中不能产生对应于谱点二的根向量。故几何重数为一、代数重数为二，预解极点阶数也是二。
+
+</div>
+
+<div data-mb-solution="ch58-ex02-answer" data-mb-for="ch58-ex02">
+
+**58.2** 预解为
+$$
+ R_T(z)=\begin{pmatrix}
+ (z-1)^{-1}&b/((z-1)(z-2))\\
+ 0&(z-2)^{-1}
+ \end{pmatrix}.
+$$
+在只包围一点的围道上积分，留数给
+$$
+ P=\begin{pmatrix}1&-b\\0&0\end{pmatrix}.
+$$
+因为 $P(x,y)^T=(x-by,0)^T$，故其值域为 $\operatorname{span}(1,0)^T$、核为 $\operatorname{span}(b,1)^T$。它们分别就是对应谱点一和二的特征空间。由于 $b\ne0$，这两个空间并不正交，且 $P\ne P^*$，所以它虽满足 $P^2=P$、与 $T$ 交换，却不是正交投影。这是非正规算子的围道投影和自伴谱投影的一个基本区别。
+
+</div>
+
+<div data-mb-solution="ch58-ex03-answer" data-mb-for="ch58-ex03">
+
+**58.3** 圆周内部包含谱点一、二，外部是谱点四。根据对角预解的围道积分，各对角分量只在谱点被包围时给一，否则为零。所以
+$$
+ P_\Gamma=\operatorname{diag}(1,1,1,0),
+$$
+其秩为三。谱点一代数重数一、二代数重数二，两者相加恰为三。若半径变成一，谱点一落在圆周上，$zI-T$ 在积分路径经过该点时不可逆，预解算子不再在整条围道上有定义；所以不满足定理 58.2 的假设。若要改变簇所包含的谱点，应先找到新的、整条落在预解集内的围道。
+
+</div>
+
+<div data-mb-solution="ch58-ex04-answer" data-mb-for="ch58-ex04">
+
+**58.4** 扰动满足 $M\|E\|\le4/100=0.04<1$。又 $\operatorname{length}(\Gamma)/(2\pi)=1/2$，所以定理 58.3 给
+$$
+ \|P_\Gamma(T+E)-P_\Gamma(T)\|
+ \le \frac12\frac{16/100}{1-4/100}=\frac1{12}.
+$$
+该上界严格小于一，所以新投影的秩也为三。若原投影的秩来自簇内各特征值的总重数，那么三这一总重数已经在扰动下得到保持；但不能据此断言每个单独谱值的代数重数都保持原样。
+
+</div>
+
+<div data-mb-solution="ch58-ex05-answer" data-mb-for="ch58-ex05">
+
+**58.5** 原矩阵是二阶幂零 Jordan 块，唯一谱点为零，代数重数二、几何重数一。扰动后矩阵的特征多项式是
+$$
+ \det(zI-(T+E))=z^2-\epsilon.
+$$
+两根为 $+\sqrt\epsilon,-\sqrt\epsilon$，各为简单谱点。若圆周的固定半径为 $r>0$，当 $0<\epsilon<r^2$ 时两根都在圆周内，原矩阵和扰动后的矩阵在圆周内的总代数重数均为二，因此两者的围道投影均为整个二维空间上的恒等投影。扰动的算子范数为 $\epsilon$，而两个谱点与原零点的距离都是 $\sqrt\epsilon$。所以非正规算子的小范数扰动可引起比扰动本身大得多的逐点谱移动，但这并不妨碍在合适围道内追踪整个谱簇的代数重数，只要不发生谱点穿越围道这一事件。
+
+</div>
+
+## 第五十九章
+
+[返回本章](59_holomorphic_functional_calculus_and_spectral_mapping.md)
+
+<div data-mb-solution="ch59-ex01-answer" data-mb-for="ch59-ex01">
+
+**59.1** 写 $A=2I+N$，$N=\begin{pmatrix}0&1\\0&0\end{pmatrix}$，$N^2=0$。因此对任何在二附近全纯的 $f$，$f(A)=f(2)I+f'(2)N$。指数给
+$$
+ e^A=e^2\begin{pmatrix}1&1\\0&1\end{pmatrix},
+$$
+而在二处取正值的平方根分支给
+$$
+ A^{1/2}=\sqrt2\,I+\frac1{2\sqrt2}N.
+$$
+平方后常数项为 $2I$，一次交叉项为 $2\sqrt2/(2\sqrt2)N=N$，二次项因 $N^2=0$ 消失。故平方为 $A$。
+
+</div>
+
+<div data-mb-solution="ch59-ex02-answer" data-mb-for="ch59-ex02">
+
+**59.2** 在由两个不相交邻域组成的定义域上，$f$ 全纯且 $f^2=f$，故 $P=f(A)$ 满足 $P^2=P$。全纯函数演算的乘法性与坐标函数的对应给 $AP=(zf)(A)=(fz)(A)=PA$。将围道取成分别围住两簇的两组边界，第二组上 $f=0$，第一组上 $f=1$，所以
+$$
+ P=\frac1{2\pi i}\int_{\Gamma_1}R_A(z)\,dz.
+$$
+这正是第五十八章定义的 Riesz 谱簇投影；结果不依赖该簇是否由有限个特征值组成。
+
+</div>
+
+<div data-mb-solution="ch59-ex03-answer" data-mb-for="ch59-ex03">
+
+**59.3** 圆盘 $D(2,1)$ 完全位于右半平面且不含零，可选在正实轴取实值的主对数分支。$L=(\log)(A)$ 由全纯演算定义。取整函数 $g(w)=e^w$，复合定理给
+$$
+ e^L=(e^{\log z})(A)=(z)(A)=A.
+$$
+全纯谱映射定理又给
+$$
+ \sigma(L)=\{\log\lambda:\lambda\in\sigma(A)\},
+$$
+其中每个标量对数均用同一个选定分支。此谱集不是将原谱的模单独取实对数，还保留了所选连续辐角。
+
+</div>
+
+<div data-mb-solution="ch59-ex04-answer" data-mb-for="ch59-ex04">
+
+**59.4** $f(1)=1,f'(1)=-1,f''(1)=2$，故公式 (59.3) 给 $A^{-1}=I-N+N^2$。直接相乘，
+$$
+ (I+N)(I-N+N^2)=I+N^3=I.
+$$
+若只用 $f(1)$，则会错误地得到 $I$，它并非 $A$ 的逆，因为 $N^2\ne0$ 推出 $N\ne0$。同一个谱点背后的幂零修正由函数导数读取。
+
+</div>
+
+<div data-mb-solution="ch59-ex05-answer" data-mb-for="ch59-ex05">
+
+**59.5** $\varepsilon\le1/20$ 给 $M\varepsilon\le1/10<1$。代入共同围道扰动界，并利用其右侧随 $\varepsilon$ 单调增加，得到
+$$
+ \|f(B)-f(A)\|\le 3\cdot\frac{4/20}{1-1/10}=\frac23.
+$$
+这里共同围道及谱包含已知，故可直接使用该估计；否则必须另行验证扰动后的谱仍被围道包住。
+
+</div>
+
+## 第六十章
+
+[返回本章](60_gelfand_characters_and_wiener_inverse_closedness.md)
+
+<div data-mb-solution="ch60-ex01-answer" data-mb-for="ch60-ex01">
+
+**60.1** 令 $e_1=(1,0),e_2=(0,1)$，则 $e_1^2=e_1,e_2^2=e_2,e_1+e_2=1$。所以任何字符 $\chi(e_i)$ 均为零或一，且和为一。两个可能分别对应 $\chi_1(a,b)=a$、$\chi_2(a,b)=b$，它们都保持乘法。因此
+$$
+ \sigma_{\mathfrak A}((a,b))=\{a,b\}.
+$$
+元素可逆当且仅当 $a,b$ 均非零，此时逆为 $(1/a,1/b)$。也可直接从 $\lambda1-(a,b)=(\lambda-a,\lambda-b)$ 的可逆性核对谱等式。
+
+</div>
+
+<div data-mb-solution="ch60-ex02-answer" data-mb-for="ch60-ex02">
+
+**60.2** 当 $a\ne0$，利用 $\varepsilon^2=0$ 得
+$$
+ (a+b\varepsilon)^{-1}=\frac1a-\frac{b}{a^2}\varepsilon.
+$$
+当 $a=0$，元素平方为零、不可逆。任意字符满足 $\chi(\varepsilon)^2=0$，故只能是 $\chi(a+b\varepsilon)=a$；此映射本身是字符。因此 $\sigma(a+b\varepsilon)=\{a\}$。给定范数下 $\|\varepsilon\|=1$，但 $\widehat\varepsilon=0$，Gelfand 变换并不保范数或单射，即使其谱描述完全正确。
+
+</div>
+
+<div data-mb-solution="ch60-ex03-answer" data-mb-for="ch60-ex03">
+
+**60.3** 令 $u=\delta_1$，则 $\|\alpha u\|_1=|\alpha|<1$。Neumann 级数给
+$$
+ b=(\delta_0-\alpha u)^{-1}=\sum_{n=0}^\infty\alpha^n\delta_n,
+ \qquad\|b\|_1=\frac1{1-|\alpha|}.
+$$
+由字符在 $u$ 处取遍单位圆，
+$$
+ \sigma(a)=\{1-\alpha\zeta:|\zeta|=1\}.
+$$
+所以谱是中心为一、半径 $|\alpha|$ 的圆周（当 $\alpha=0$ 时退化为单点），不是该圆周所围的整个圆盘。由 $|\alpha|<1$ 它确实避开原点。
+
+</div>
+
+<div data-mb-solution="ch60-ex04-answer" data-mb-for="ch60-ex04">
+
+**60.4** 加权环域为 $1/2\le|z|\le2$。三个函数的零点分别为 $3,2,4/3$。第一个零点在环域外，所以可逆；其逆系数为 $3^{-n}$（$n\ge0$），加权范数为
+$$
+ \sum_{n=0}^\infty (2/3)^n=3.
+$$
+第二与第三个零点分别处在环域外边界上及内部。以 $2$、$4/3$ 为参数的字符分别读取到零，故对应元素不可逆。虽然它们在单位圆上无零点，在指定加权代数中却无法取逆。
+
+</div>
+
+<div data-mb-solution="ch60-ex05-answer" data-mb-for="ch60-ex05">
+
+**60.5** 在单位圆上，$F(e^{it})=3-2\cos t\ge1$，因而普通卷积代数中可逆。对候选 $b_n=Cq^{|n|}$，当 $n>0$ 时
+$$
+ (a*b)_n=Cq^{n-1}(3q-q^2-1)=0.
+$$
+当 $n<0$ 时由对称性相同。取二次方程的小根 $q=(3-\sqrt5)/2\in(0,1)$。在零点，
+$$
+ (a*b)_0=C(3-2q)=C\sqrt5.
+$$
+令 $C=1/\sqrt5$ 即得单位 $\delta_0$，且逆系数绝对可和。加权范数为
+$$
+ \|b\|_\rho=\frac1{\sqrt5}\left(1+2\sum_{k=1}^\infty(\rho q)^k\right),
+$$
+它有限当且仅当 $\rho q<1$，即 $1<\rho<(3+\sqrt5)/2$。这也可由 $F(z)=3-z-z^{-1}$ 的两个零点 $q,q^{-1}$ 及闭环域无零判据直接核对；等号临界时级数发散。
+
+</div>
+
+## 第六十一章
+
+[返回本章](61_normal_operators_commutative_cstar_and_continuous_calculus.md)
+
+<div data-mb-solution="ch61-ex01-answer" data-mb-for="ch61-ex01">
+
+**61.1** 谱为 $\{1+i,2-i\}$，连续演算对对角矩阵按各元素直接取值。因此
+$$
+ |N|=\operatorname{diag}(\sqrt2,\sqrt5),\qquad
+ \operatorname{Re}N=\frac{N+N^*}{2}=\operatorname{diag}(1,2).
+$$
+等距性给 $\||N|\|=\sqrt5$ 与 $\|\operatorname{Re}N\|=2$，前者也等于 $\|N\|$。这里取模是对连续复谱坐标函数 $|z|$ 的演算，而不需要为非实谱点选择平方根的复分支。
+
+</div>
+
+<div data-mb-solution="ch61-ex02-answer" data-mb-for="ch61-ex02">
+
+**61.2** 由谱上的函数恒等式 $|z|^2=9$ 以及连续演算的伴随保持性，
+$$
+ N^*N=(\overline z z)(N)=9I.
+$$
+又 $N$ 正规，所以 $NN^*=N^*N=9I$。令 $U=N/3$ 则 $U^*U=UU^*=I$，正是酉算子。正规性在这里保证了两个乘积同时成立，而不仅仅是保范数的等距映射性质。
+
+</div>
+
+<div data-mb-solution="ch61-ex03-answer" data-mb-for="ch61-ex03">
+
+**61.3** 因谱紧且不含零，$g(z)=1/z$ 在谱上连续有界。由乘法保持性 $Ng(N)=g(N)N=I$，故 $g(N)=N^{-1}$。再由等距公式，
+$$
+ \|N^{-1}\|=\|g\|_{\infty,K}=\frac1{\min_{\lambda\in K}|\lambda|}.
+$$
+该等式比仅凭谱半径推导的单侧界更强，它依赖正规算子的连续演算等距性。
+
+</div>
+
+<div data-mb-solution="ch61-ex04-answer" data-mb-for="ch61-ex04">
+
+**61.4** 两个不相交紧集在谱的相对拓扑中既开又闭，所以 $f=1_{K_1}$ 为实值连续函数且 $f^2=f$。由连续演算，$P=f(N)$ 自伴且幂等，是正交投影。因 $K_1,K_2$ 均非空，$f$ 与 $1-f$ 的范数都为一，等距性给 $P\ne0,I-P\ne0$。取两个互不相交的开邻域包住 $K_1,K_2$，在其中分别令函数为一和零，便得到一个在谱邻域内全纯的延拓。命题 61.4 表明
+$$
+ P=\frac1{2\pi i}\int_{\Gamma_1}(wI-N)^{-1}\,dw,
+$$
+其中围道仅包住第一簇。这与 Riesz 谱投影相同且在正规情形是正交投影。
+
+</div>
+
+<div data-mb-solution="ch61-ex05-answer" data-mb-for="ch61-ex05">
+
+**61.5** 谱中每个 $z$ 都为纯虚数，故 $\overline z=-z$ 在谱上成立。演算得到 $N^*=-N$。对于实 $t$，$e^{tz}$ 在虚轴上的模为一，所以由全纯与连续演算的一致性，
+$$
+ (e^{tN})^*e^{tN}=(|e^{tz}|^2)(N)=I,
+ \quad e^{tN}(e^{tN})^*=I.
+$$
+因此 $e^{tN}$ 为酉算子。也可由幂级数 $e^{tN^*}=e^{-tN}$ 及指数互逆验证。
+
+</div>
+
+## 第六十二章
+
+[返回本章](62_normal_spectral_measures_and_borel_functional_calculus.md)
+
+<div data-mb-solution="ch62-ex01-answer" data-mb-for="ch62-ex01">
+
+**62.1** 谱为 $\{1,i\}$。对连续函数 $f$，在向量 $v$ 上的二次型为
+$$
+ \langle f(N)v,v\rangle=|1|^2 f(1)+|2|^2 f(i)+|3|^2 f(1)
+ =10 f(1)+4 f(i).
+$$
+故 $\mu_v=10\delta_1+4\delta_i$（总质量十四等于 $\|v\|^2$）。$E(\{1\})$ 选出特征值一的第一、第三坐标，故 $E(\{1\})=\operatorname{diag}(1,0,1)$。
+
+</div>
+
+<div data-mb-solution="ch62-ex02-answer" data-mb-for="ch62-ex02">
+
+**62.2** 此模型直接是乘法谱表示；可核对对连续 $f$，演算为 $M_f$，因此对应 $E(B)=M_{1_B}$。圆周角度均匀测度无原子，每个单点指示函数几乎处处为零，故相应乘法算子为零。任意非空开弧 $O$ 的测度为正，$1_O$ 是非零平方可积向量且 $E(O)1_O=1_O$，所以投影非零。坐标乘法算子的谱为整个圆周：在非圆周点可由有界分式函数构造逆，圆周点则在任意邻域内有非零投影，不能有有界逆。
+
+</div>
+
+<div data-mb-solution="ch62-ex03-answer" data-mb-for="ch62-ex03">
+
+**62.3** 函数 $f$ 与常数一在圆周均匀测度下几乎处处相等，故乘法算子 $f(N)=I$，于是 $\sigma(f(N))=\{1\}$。可是普通点态像 $f(K)=\{1,2\}$。值二只出现在谱投影为零的一个单点上，因此被本质值域剔除。连续谱映射公式不能不加区别地用于所有 Borel 函数的点态像。
+
+</div>
+
+<div data-mb-solution="ch62-ex04-answer" data-mb-for="ch62-ex04">
+
+**62.4** 每个指标函数 $1_{B_n}$ 逐点趋于零，且一致有界于一，所以定理 62.3 给强收敛。也可直接对 $v\in L^2$ 算
+$$
+ \|E(B_n)v\|^2=\int_{B_n}|v(z)|^2\,d\mu(z)\longrightarrow0.
+$$
+但是 $B_n$ 对每个 $n$ 均有正测度，$E(B_n)$ 为非零正交投影，其范数为一（将单位向量取在其像内即可达到），故算子范数不趋零。这里强收敛对固定向量成立，而最坏单位向量可以随 $n$ 不断集中到缩小的弧。
+
+</div>
+
+<div data-mb-solution="ch62-ex05-answer" data-mb-for="ch62-ex05">
+
+**62.5** 记 $P_i=E(\{\lambda_i\})$，由不相交性得到 $P_iP_j=0$（$i\ne j$），且 $\sum_iP_i=E(K)=I$。由 (62.5) 知 $P_iH=\ker(N-\lambda_i I)$，因此每个向量可以正交分解到这些特征空间。任意 Borel 函数在有限谱集均有界，积分在此成为有限和：
+$$
+ N=\sum_{i=1}^m\lambda_iP_i,\qquad f(N)=\sum_{i=1}^m f(\lambda_i)P_i.
+$$
+全支撑性保证每个谱点投影都非零。因此此时普通点态像与谱测度本质值域又一致。
+
+</div>
+
+## 第六十三章
+
+[返回本章](63_numerical_range_convexity_and_resolvent_bounds.md)
+
+<div data-mb-solution="ch63-ex01-answer" data-mb-for="ch63-ex01">
+
+**63.1** 对单位向量 $x=(x_1,x_2)$，
+$$
+ \langle Ax,x\rangle=|x_1|^2(1+i)+|x_2|^2(3-i),\qquad |x_1|^2+|x_2|^2=1.
+$$
+两个权重可在所有非负、和为一的数值间变化，因此 $W(A)$ 是连接 $1+i$ 与 $3-i$ 的闭线段，而 $\sigma(A)$ 只含这两个端点。由模的凸性，最大值在端点之一达到，故 $w(A)=\max(\sqrt2,\sqrt{10})=\sqrt{10}$。数值域与谱不相同，但闭数值域正是正规矩阵谱的凸包。
+
+</div>
+
+<div data-mb-solution="ch63-ex02-answer" data-mb-for="ch63-ex02">
+
+**63.2** $\langle Ax,x\rangle=4x_2\overline{x_1}$，单位向量的两坐标模乘积至多 $1/2$。通过独立改变相对相位及模，乘积可取整个半径 $1/2$ 的圆盘，所以 $W(A)=\{z:|z|\le2\}$，$w(A)=2$。另一方面 $A^2=0$，谱为单点零，其凸包仍为零。这说明一般非正规算子的数值域可显著大于谱的凸包。
+
+</div>
+
+<div data-mb-solution="ch63-ex03-answer" data-mb-for="ch63-ex03">
+
+**63.3** 若 $\operatorname{Re}z<2$ 而 $w\in\overline{W(A)}$，则 $\operatorname{Re}w\ge2$，因此 $|z-w|\ge\operatorname{Re}w-\operatorname{Re}z\ge2-\operatorname{Re}z>0$。取下确界得 $d_z\ge2-\operatorname{Re}z$。应用定理 63.4，$zI-A$ 可逆且
+$$
+ \|(zI-A)^{-1}\|\le d_z^{-1}\le(2-\operatorname{Re}z)^{-1}.
+$$
+该论证依赖数值域的半平面界，并不要求 $A$ 自伴。
+
+</div>
+
+<div data-mb-solution="ch63-ex04-answer" data-mb-for="ch63-ex04">
+
+**63.4** 自伴性给 $\langle Ax,x\rangle=\overline{\langle Ax,x\rangle}$，即数值域为实值。自伴算子正规，且谱为实紧集，所以推论 63.5 给
+$$
+ \overline{W(A)}=[\min\sigma(A),\max\sigma(A)].
+$$
+端点不必有单位向量达到。例如下一题的乘法算子，其谱端点为零与一，却没有取到端点二次型的非零向量；只能用集中在靠近端点的小区间中的单位向量逼近。
+
+</div>
+
+<div data-mb-solution="ch63-ex05-answer" data-mb-for="ch63-ex05">
+
+**63.5** 对单位向量 $f$，$\langle Af,f\rangle=\int_0^1t|f(t)|^2dt$。由于 $t>0$ 且 $1-t>0$ 几乎处处，积分严格介于零与一之间。反之对任意 $a\in(0,1)$，取充分小的 $\delta>0$ 使 $(a-\delta,a+\delta)\subset(0,1)$，并令 $f=1_{(a-\delta,a+\delta)}/\sqrt{2\delta}$。则该积分等于区间内 $t$ 的平均，恰为 $a$。所以 $W(A)=(0,1)$。谱为 $[0,1]$，因为区间外可以乘以 $1/(t-z)$ 构造有界逆；区间内任何点都有任意小且正测度的邻域，给出归一化向量使 $\|(A-zI)f\|$ 任意小，故不可能有有界逆。谱和闭数值域相同，但数值域不闭。
+
+</div>
+
+## 第六十四章
+
+[返回本章](64_pseudospectra_and_rank_one_perturbation_equivalence.md)
+
+<div data-mb-solution="ch64-ex01-answer" data-mb-for="ch64-ex01">
+
+**64.1** 对角矩阵正规且谱为 $\{1,3i\}$。由定理 64.2，
+$$
+ \sigma_{1/2}(A)=\{z:|z-1|<1/2\}\cup\{z:|z-3i|<1/2\}.
+$$
+两个圆盘都不包括各自边界；两中心的距离为 $\sqrt{10}>1$，故也不存在一个边界点被另一个开圆盘包含的情况。这直接体现了定义中的严格阈值。
+
+</div>
+
+<div data-mb-solution="ch64-ex02-answer" data-mb-for="ch64-ex02">
+
+**64.2** 由 (64.4) 半径为
+$$
+ \sqrt{\frac14(4+\frac14)}=\frac{\sqrt{17}}4.
+$$
+零算子在同样误差尺度下的半径为 $1/4$。因此前者半径是后者的 $\sqrt{17}$ 倍，虽两算子原谱都只有零，但非正规幂零结构使预解与允许扰动的谱范围明显不同。
+
+</div>
+
+<div data-mb-solution="ch64-ex03-answer" data-mb-for="ch64-ex03">
+
+**64.3** 由扰动等价，$\sigma(A+E)\subset\sigma_{1/5}(A)$；正规性再给 $\operatorname{dist}(z,\sigma(A))<1/5$ 对所有 $z\in\sigma(A+E)$ 成立。但这只是从扰动后的谱指向原谱的距离界，不给反向。反例可取 $c=4/25$，
+$$
+ A=\begin{pmatrix}0&c&0\\c&0&c\\0&c&0\end{pmatrix},\quad
+ E=\begin{pmatrix}0&0&0\\-c&0&0\\0&-c&0\end{pmatrix}.
+$$
+$A$ 自伴，故正规；$\|E\|=c<1/5$，而 $A+E$ 为严格上三角幂零矩阵，谱只有零。$A$ 的谱为 $\{0,\pm\sqrt2c\}$（直接计算特征多项式为 $\lambda(\lambda^2-2c^2)$）。因此原谱的非零点到新谱距离 $\sqrt2c>1/5$，Hausdorff 距离并不小于 $1/5$。
+
+</div>
+
+<div data-mb-solution="ch64-ex04-answer" data-mb-for="ch64-ex04">
+
+**64.4** 由推论 64.3，任何伪谱点都距闭数值域严格小于 $1/3$。若闭数值域位于半径二的闭圆盘，则
+$$
+ \sigma_{1/3}(A)\subset\{z:|z|<2+1/3=7/3\}.
+$$
+这是上界，不必等号。例如零算子满足同一个数值域上界，却只有半径 $1/3$ 的伪谱开圆盘。即使已知更精确的闭数值域，普遍上界仍不代表恰等于整个对应邻域。
+
+</div>
+
+<div data-mb-solution="ch64-ex05-answer" data-mb-for="ch64-ex05">
+
+**64.5** 记 $R=(zI-A)^{-1}$，谱非空。对任意 $w$ 满足 $|w-z|<\|R\|^{-1}$，
+$$
+ wI-A=[I+(w-z)R](zI-A)
+$$
+由 Neumann 级数得可逆，因而以 $z$ 为心、半径 $\|R\|^{-1}$ 的开圆盘不与谱相交。于是 $\operatorname{dist}(z,\sigma(A))\ge\|R\|^{-1}$，即所需预解下界。若算子正规，连续演算直接给逆算子的范数等于谱上分式 $1/(z-\lambda)$ 的最大模，这恰等于距离的倒数，所以达到等号。非正规算子只能从这一论证取得下界，实际范数可能更大。
+
+</div>
+
+## 第六十五章
+
+<div data-mb-solution="ch65-ex01-answer" data-mb-for="ch65-ex01">
+
+**65.1** 由于 $T^k=(-1)^kI$，若 $N$ 为偶数，正负项两两抵消，$A_N=0$；若 $N$ 为奇数，则多出一个正项，$A_N=I/N$。因此非零空间上的算子范数为
+$$
+ \|A_N\|=\begin{cases}0,&N\text{ 为偶数},\\1/N,&N\text{ 为奇数}.\end{cases}
+$$
+虽原幂序列不收敛，平均在算子范数中趋于零。
+
+</div>
+
+<div data-mb-solution="ch65-ex02-answer" data-mb-for="ch65-ex02">
+
+**65.2** 此算子满足 $T^2=T$，不动点空间为 $E=\{(s,0):s\in\mathbb R\}$。又 $(I-T)(x_1,x_2)=(-x_2,x_2)$，所以 $Y$ 为 $(-1,1)$ 张成的一维空间，它已经闭合。$A_N=(I+(N-1)T)/N$，故极限为 $T$。但 $T(0,1)=(1,0)$，而 $(0,1)$ 与 $E$ 正交；若为正交投影，应将该向量映到零。因此它是斜投影，而非正交投影。
+
+</div>
+
+<div data-mb-solution="ch65-ex03-answer" data-mb-for="ch65-ex03">
+
+**65.3** 若 $Sx=x$，比较第一坐标得 $x_1=0$，继续比较第 $j$ 个坐标得 $x_j=x_{j-1}=0$，所以不动点空间为零。在 $\ell^1$ 上定义连续线性泛函 $\sigma(x)=\sum_jx_j$，它满足 $\sigma(Sx)=\sigma(x)$。因此 $\sigma((I-S)x)=0$，连续性使它在闭差分值域上同样为零。但 $\sigma(e_1)=1$，故 $e_1$ 不在该闭值域。定理 65.2 的分解条件不能满足。
+
+</div>
+
+<div data-mb-solution="ch65-ex04-answer" data-mb-for="ch65-ex04">
+
+**65.4** 由引理 65.1，
+$$
+ \|A_Ny\|=\frac1N\|x-T^Nx\|
+ \le\frac{(1+3)2}{N}=\frac8N.
+$$
+若要求该上界不超过 $0.01$，需 $N\ge800$。这是一份由幂界和原差分表示范数导出的认证步数；实际误差可能更早达到要求。
+
+</div>
+
+<div data-mb-solution="ch65-ex05-answer" data-mb-for="ch65-ex05">
+
+**65.5** 若 $T$ 压缩且 $Te=e$，有 $\|T^*e\|\le\|e\|$ 和 $\langle T^*e,e\rangle=\|e\|^2$（若采用另一内积约定则取共轭）。展开 $\|T^*e-e\|^2$ 得它不超过零，所以 $T^*e=e$。于是
+$$
+ \langle(I-T)x,e\rangle
+ =\langle x,(I-T^*)e\rangle=0 .
+$$
+取实际差分的范数闭包也仍正交。任意幂有界算子未必压缩，例如习题 65.2 的斜投影，其不动方向 $(1,0)$ 与差分方向 $(-1,1)$ 并不正交。
+
+</div>
+
+## 第六十六章
+
+<div data-mb-solution="ch66-ex01-answer" data-mb-for="ch66-ex01">
+
+**66.1** 用几何级数或预解公式，
+$$
+ S_r=(1-r)\sum_{k=0}^\infty(-r)^k I
+     =\frac{1-r}{1+r}I .
+$$
+当 $r\uparrow1$，标量系数趋于零，故在算子范数中趋于零，与 Cesàro 平均的极限一致。
+
+</div>
+
+<div data-mb-solution="ch66-ex02-answer" data-mb-for="ch66-ex02">
+
+**66.2** 因 $P^k=P$ 对 $k\ge1$，由级数立即得到
+$$
+ S_r=(1-r)I+(1-r)\sum_{k=1}^\infty r^kP
+ =(1-r)I+rP=P+(1-r)(I-P).
+$$
+因此误差算子是 $(1-r)(I-P)$，其范数精确为 $(1-r)\|I-P\|$，趋于零；没有用到正交性。
+
+</div>
+
+<div data-mb-solution="ch66-ex03-answer" data-mb-for="ch66-ex03">
+
+**66.3** 代入 $\lambda_j=1-1/(j+1)$，
+$$
+ A_2 e_j=\frac{1+\lambda_j}{2}e_j
+        =\left(1-\frac1{2(j+1)}\right)e_j,
+ \qquad
+ S_{1/2}e_j=\frac1{2-\lambda_j}e_j
+            =\frac{j+1}{j+2}e_j.
+$$
+两类对角系数均小于一且随着 $j$ 增大趋于一。$\ell^2$ 对角算子的范数等于系数绝对值的上确界，故二者范数均恰为一。虽然对任何固定 $j$ 系数小于一，却无法对所有 $j$ 给出严格小于一的共同上界。
+
+</div>
+
+<div data-mb-solution="ch66-ex04-answer" data-mb-for="ch66-ex04">
+
+**66.4** 在 $Y$ 内，定理 66.4 的两个误差上界分别为 $4/N$ 和 $4(1-r)$。因此要求 $4/N\le0.01$，即 $N\ge400$；要求 $4(1-r)\le0.01$，即 $r\ge0.9975$。这些条件是限制于 $Y$ 的保证；若要给出全空间的界，还需考虑投影补项 $I-P$ 的范数。
+
+</div>
+
+<div data-mb-solution="ch66-ex05-answer" data-mb-for="ch66-ex05">
+
+**66.5** 从有限几何级数求导，
+$$
+ \sum_{N=1}^K N r^{N-1}
+ =\frac{1-(K+1)r^K+K r^{K+1}}{(1-r)^2}.
+$$
+因此前 $K$ 个权重的总和为 $1-(K+1)r^K+K r^{K+1}$，当 $K$ 固定、$r\uparrow1$ 时趋于 $1-(K+1)+K=0$。若 Cesàro 平均的误差序列收敛至零，先选 $K$ 使尾部误差都小；再令 $r\uparrow1$ 压低有限头部的总权重。因各权重非负且总和为一，尾部加权误差仍小，有限头部则消失，于是加权 Abel 平均也趋于同一极限。
+
+</div>
+
+## 第六十七章
+
+<div data-mb-solution="ch67-ex01-answer" data-mb-for="ch67-ex01">
+
+**67.1** 对任意固定的 $z\in H$，Bessel 不等式给 $\sum_j|\langle h_j,z\rangle|^2\le\|z\|^2$，所以每个这类内积趋于零。由 Hilbert 空间的表示定理，所有连续线性泛函均由这类内积给出，因此 $h_j\rightharpoonup0$。任意选出的 $m$ 个不同向量仍正交，每个范数为 $1$；故
+$$
+ \left\|\frac1m\sum_{k=1}^m h_{j_k}\right\|^2
+ =\frac1{m^2}\sum_{k=1}^m \|h_{j_k}\|^2=\frac1m.
+$$
+因此不能对所有弱零列保证抽出一列，其平均范数是 $o(m^{-1/2})$。
+
+</div>
+
+<div data-mb-solution="ch67-ex02-answer" data-mb-for="ch67-ex02">
+
+**67.2** 第 $J$ 块末尾，平均为 $N_J^{-1}\sum_{j=1}^J2^j e_j$，$N_J=2^{J+1}-2$。各坐标正交，其范数是
+$$
+ \frac{\sqrt{\sum_{j=1}^J 4^j}}{2^{J+1}-2}
+ =\frac{\sqrt{(4^{J+1}-4)/3}}{2^{J+1}-2}
+ \longrightarrow \frac1{\sqrt3}.
+$$
+若每块只选第一个向量，就得到标准正交列，前 $m$ 项平均范数为 $m^{-1/2}$。
+
+</div>
+
+<div data-mb-solution="ch67-ex03-answer" data-mb-for="ch67-ex03">
+
+**67.3** 写 $u_k=x_{n_{j_k}}-x$。任意 $\ell<k$ 有 $|\langle u_\ell,u_k\rangle|\le2^{-k}$，且 $\|u_k\|\le M$。展开范数平方，令 $w_*=\max_k w_k$，得到
+$$
+ \begin{aligned}
+ \left\|\sum_{k=1}^m w_k u_k\right\|^2
+ &\le M^2\sum_{k=1}^m w_k^2
+       +2\sum_{k=1}^m 2^{-k}w_k\sum_{\ell<k}w_\ell \\
+ &\le M^2 w_*+2 w_*\sum_{k=1}^m2^{-k}
+ \le (M^2+2)w_*.
+ \end{aligned}
+$$
+第二行利用了 $\sum_k w_k=1$ 以及每个部分和不超过 $1$。因此对于一系列这样的正权平均，只要其中最大权重趋于零，结果就按范数趋于 $x$；权重不必相等，也允许所选指标随平均改变。
+
+</div>
+
+<div data-mb-solution="ch67-ex04-answer" data-mb-for="ch67-ex04">
+
+**67.4** 将 $p=4$、$M=2$、$m=16$ 代入式（67.2），得到
+$$
+ 2\cdot16^{-3/4}+\frac1{16}=\frac5{16}.
+$$
+对标准坐标向量，$m$ 个不同坐标各为 $1/m$，故实际误差为 $(m(1/m)^4)^{1/4}=m^{-3/4}$，在 $m=16$ 时是 $1/8$。这例子不必取到一般上界的常数，但它恰有相同的主幂次，而且换子列也不会改善该幂次。
+
+</div>
+
+<div data-mb-solution="ch67-ex05-answer" data-mb-for="ch67-ex05">
+
+**67.5** 若范数不趋于零，就有 $\delta>0$ 和一条子列始终满足 $\|u_n\|_1\ge\delta$。坐标泛函连续，所以这条子列也逐坐标趋零。像定理 67.2 的证明一样抽取：先定当前向量使此前有限坐标的 $\ell^1$ 范数不超过 $\delta/8$，再截去范数不超过 $\delta/8$ 的尾部。这样得到不同坐标块上的截断 $z_j$，满足 $\|z_j-u_{n_j}\|_1\le\delta/4$、$\|z_j\|_1\ge3\delta/4$。
+
+在每个块内令 $b_k$ 为 $z_j$ 的对应坐标的符号，其余位置取 $0$。块不相交，所以这些指定可拼成一个固定的有界数列 $b$，且 $\|b\|_\infty\le1$。由配对估计，
+$$
+ \sum_k b_k u_{n_j,k}\ge \sum_k b_k z_{j,k}-\|z_j-u_{n_j}\|_1
+   \ge 3\delta/4-\delta/4=\delta/2.
+$$
+左边是同一个连续线性泛函作用在弱零列上，本应趋于零，矛盾。于是弱零列的范数必趋于零。
+
+</div>
+
+## 第六十八章
+
+<div data-mb-solution="ch68-ex01-answer" data-mb-for="ch68-ex01">
+
+**68.1** 一周期的平均为 $5/3$。从任一起点取 $m$ 个连续项，完整的三项组在减掉 $5/3$ 后和都是零。若余下一项，它的偏差是 $1/3,-8/3,7/3$ 之一；若余下两项，它们的偏差和等于漏掉的那一项偏差的相反数。因此
+$$
+ \|P_m a-(5/3)\mathbf1\|_\infty\le\frac{8}{3m},
+$$
+且 $3$ 整除 $m$ 时误差为零。由滑动平均判据，所有 Banach 极限都读出 $5/3$。
+
+</div>
+
+<div data-mb-solution="ch68-ex02-answer" data-mb-for="ch68-ex02">
+
+**68.2** 交替项在任何相邻两项处消去，因此任意长 $m$ 的块和绝对值至多为 $1$。另一个分量为正且随索引递减，最大长块和从第一项开始，故
+$$
+ \|P_m a\|_\infty
+ \le \frac{1+\sum_{j=1}^{m}(j+1)^{-1}}{m}
+ \le \frac{1+\log(m+1)}{m}.
+$$
+最后一步由 $1/x$ 的单调性作积分比较。该界趋于零，所有 Banach 极限都为零。
+
+</div>
+
+<div data-mb-solution="ch68-ex03-answer" data-mb-for="ch68-ex03">
+
+**68.3** 若长为 $m$ 的整数块包含 $h\ge1$ 个平方数，设最小的平方数为 $s^2$。最大的至少为 $(s+h-1)^2$，两者差至少是 $(h-1)^2$，而块的首尾相差 $m-1$。因此 $h\le1+\sqrt{m-1}$；若 $h=0$ 同样满足上界。故
+$$
+ 0\le(P_m a)_k\le\frac{1+\sqrt{m-1}}m
+$$
+对所有起点 $k$ 成立，滑动平均一致趋零，所以所有 Banach 极限均为零。平方数和非平方数都无限多，原数列并不普通收敛。
+
+</div>
+
+<div data-mb-solution="ch68-ex04-answer" data-mb-for="ch68-ex04">
+
+**68.4** 令 $b_n^{(N)}=\sum_{j=n}^{N}1/j$，当 $n>N$ 时取空和 $0$。对固定 $N$，这是有界数列，且 $(I-S)b^{(N)}$ 是 $a$ 的前 $N$ 项截断，与 $a$ 的范数距离为 $1/(N+1)$。所以 $a$ 在值域闭包中。若 $a=(I-S)b$ 且 $b$ 有界，则 $\sum_{j=1}^m1/j=b_1-b_{m+1}$ 将有界，与调和级数发散矛盾。
+
+</div>
+
+<div data-mb-solution="ch68-ex05-answer" data-mb-for="ch68-ex05">
+
+**68.5** $a$ 的全 $1$ 块长度为 $4^j$，相邻这类块之间的全 $0$ 块长度为 $2\cdot4^j$。所以它与 $b$ 都有任意长的全 $1$ 块，得到 $p(a)=p(b)=1$。但 $a+b=\mathbf1$，所以 $p(a+b)=1$ 而不是 $2$。若有同一个 Banach 极限在 $a,b$ 上都达到 $1$，则线性性给 $B(\mathbf1)=B(a)+B(b)=2$，与归一化矛盾。各自的上端点可达，并不表示一份泛函可以同时达到两个端点。
+
+</div>
+
+## 第六十九章
+
+<div data-mb-solution="ch69-ex01-answer" data-mb-for="ch69-ex01">
+
+**69.1** 两个行和均为 $5$，两个列和为 $6,4$，所以不加权的界是 $\sqrt{30}$。而
+$$
+ M^{\mathsf T}M=\begin{pmatrix}20&10\\10&10\end{pmatrix}
+$$
+的最大特征值为 $15+5\sqrt5$。设 $s=\sqrt{15+5\sqrt5}$、$\varphi=(1+\sqrt5)/2$，令 $v=(\varphi,1)^{\mathsf T}$，则 $M^{\mathsf T}Mv=s^2v$。取 $u=Mv/s$ 便有 $Mv=su$、$M^{\mathsf T}u=sv$，且 $u,v$ 均逐坐标严格正。用这组权可证精确范数为 $s<\sqrt{30}$。
+
+</div>
+
+<div data-mb-solution="ch69-ex02-answer" data-mb-for="ch69-ex02">
+
+**69.2** 取 $u=a,v=b$。两条 Schur 检验的左边分别为 $a(x)\int b^2$、$b(y)\int a^2$，故可取 $A=\|b\|_2^2,B=\|a\|_2^2$。因此范数不超过 $\|a\|_2\|b\|_2$。单位输入 $f=b/\|b\|_2$ 的输出为 $a\|b\|_2$，其范数就是上界，故范数精确等于乘积。
+
+</div>
+
+<div data-mb-solution="ch69-ex03-answer" data-mb-for="ch69-ex03">
+
+**69.3** 核为 $\mathbf1_{\{0<y<x<1\}}$，且 $u,v$ 在区间内部严格为正。直接积分得
+$$
+ \int_0^x\cos(\pi y/2)\,dy=\frac2\pi\sin(\pi x/2),\qquad
+ \int_y^1\sin(\pi x/2)\,dx=\frac2\pi\cos(\pi y/2).
+$$
+所以 $A=B=2/\pi$ 给上界。又 $\|u\|_2=\|v\|_2$（由 $x\mapsto1-x$ 的对称性），输入 $v/\|v\|_2$ 得到范数 $2/\pi$ 的输出，所以这是精确范数。
+
+</div>
+
+<div data-mb-solution="ch69-ex04-answer" data-mb-for="ch69-ex04">
+
+**69.4** $\rho=1/2$ 时全行列和上界为 $3$。用 $m=3$ 作例 69.3 的测试，得到
+$$
+ \langle Tf_3,f_3\rangle
+ =1+2\left(\frac23\frac12+\frac13\frac14\right)
+ =\frac{11}{6}.
+$$
+一般 $m$ 与 $3$ 的差为
+$$
+ 2\sum_{d=m}^\infty 2^{-d}+\frac2m\sum_{d=1}^{m-1} d\,2^{-d}.
+$$
+第一项是有限块完全不含的远距离作用，第二项是相距 $d<m$ 的位置对在块的两个边界被截掉的部分。两项均趋于零，因此下界趋于 $3$，等于精确范数。
+
+</div>
+
+<div data-mb-solution="ch69-ex05-answer" data-mb-for="ch69-ex05">
+
+**69.5** 改用 $u'=cu$、$v'=dv$ 后，两条条件分别可用 $A'=(d/c)A$、$B'=(c/d)B$。选 $d/c=\sqrt{B/A}$，就有 $A'=B'=\sqrt{AB}$。但 $A'B'=AB$ 不变，所以仅把两套权各乘一个常数不能降低最终范数界；它只会把两条估计调得平衡。
+
+</div>
+
+## 第七十章
+
+<div data-mb-solution="ch70-ex01-answer" data-mb-for="ch70-ex01">
+
+**70.1** 因 $T_j^*x=\langle x,e_1\rangle e_j$，有
+$$
+ T_i^*T_jx=\langle x,e_j\rangle e_i,\qquad
+ T_iT_j^*x=\mathbf1_{\{i=j\}}\langle x,e_1\rangle e_1 .
+$$
+所以表 $a$ 各项全为 $1$，表 $b$ 为单位矩阵，给 $A=N,B=1$。又 $\sum_jT_jx=(\sum_j\langle x,e_j\rangle)e_1$，Cauchy–Schwarz 给范数至多 $\sqrt N$，并由等坐标单位向量取到。换成 $\{T_j^*\}$ 后，表 $a,b$ 互换，整体和取伴随，范数仍为 $\sqrt N$。
+
+</div>
+
+<div data-mb-solution="ch70-ex02-answer" data-mb-for="ch70-ex02">
+
+**70.2** 因 $T_j=T_j^*$ 且不同坐标的投影乘积为零，两张表均为单位矩阵，行和为 $1$。有限子集和 $S_Fx$ 恰保留在 $F$ 中的坐标；只要 $F$ 包含足够多的首坐标，$\|x-S_Fx\|^2=\sum_{j\notin F}|x_j|^2$ 就任意小，故强和是 $I$。但对每个有限 $F$ 都有 $j\notin F$，此时 $(I-S_F)e_j=e_j$。再用 $I-S_F$ 是正交投影，得 $\|I-S_F\|=1$。
+
+</div>
+
+<div data-mb-solution="ch70-ex03-answer" data-mb-for="ch70-ex03">
+
+**70.3** 对角项因 $\|v_j\|=1$ 都为 $1$。当 $i\ne j$，$\|T_i^*T_j\|=|\langle v_i,v_j\rangle|$，仅在 $|i-j|=1$ 时为 $\eta/(1+\eta^2)$，否则为零。另一方面 $\|T_iT_j^*\|=|\langle e_i,e_j\rangle|=0$。故 $A\le1+2\sqrt{\eta/(1+\eta^2)}$、$B=1$。若令 $Ue_j=e_{j+1}$，则强和在每个坐标向量上的作用与 $(I+\eta U)/\sqrt{1+\eta^2}$ 相同，由稠密性二者相等。其范数上界为 $(1+\eta)/\sqrt{1+\eta^2}$。对 $h_m=m^{-1/2}\sum_{j=1}^m e_j$，有 $\|Uh_m-h_m\|=\sqrt{2/m}$，故 $(I+\eta U)h_m$ 与 $(1+\eta)h_m$ 的范数差至多为 $\eta\sqrt{2/m}$。令 $m\to\infty$ 得同一个下界，证明实际范数为 $(1+\eta)/\sqrt{1+\eta^2}$。
+
+</div>
+
+<div data-mb-solution="ch70-ex04-answer" data-mb-for="ch70-ex04">
+
+**70.4** 两张表的每个元素都不超过 $2\cdot3^{-|i-j|}$。对每个固定 $i$，所有整数 $j$ 上的行和上界为
+$$
+ 2\left(1+2\sum_{d=1}^\infty 3^{-d}\right)=4 .
+$$
+因此任何有限和的范数至多为 $\sqrt{4\cdot4}=4$。直接由 $\|T_i\|^2=\|T_i^*T_i\|\le4$ 只知 $\|T_i\|\le2$，对 $N$ 项应用三角不等式给 $2N$，没有使用不同项之间的近正交，所以得不到独立于 $N$ 的界。
+
+</div>
+
+<div data-mb-solution="ch70-ex05-answer" data-mb-for="ch70-ex05">
+
+**70.5** 两张表都是对角的，最大行和等于 $M=\max_i\|T_i\|$。定理 70.1 给上界 $M$。对任意 $x$，不同的输出 $T_ix,T_jx$ 正交，因为 $T_i^*T_j=0$，故
+$$
+ \left\|\sum_iT_ix\right\|^2=\sum_i\|T_ix\|^2\ge\|T_jx\|^2
+$$
+对每个 $j$ 都成立。对单位向量取上确界得到下界 $\|\sum_iT_i\|\ge\|T_j\|$，再对 $j$ 取最大就是 $M$。
+
+</div>
+
+## 第七十一章
+
+<div data-mb-solution="ch71-ex01-answer" data-mb-for="ch71-ex01">
+
+由 Riesz 表示，每个连续线性泛函的读数为和某个 $b\in\ell^2$ 作内积；在 $e_j$ 上读出的坐标趋零。前缀只丢掉平方和的部分项，故 $K=1$ 即可。反过来令前 $n$ 个系数均为 $1$，则最大系数为 $1$，组合范数为 $\sqrt n$，所以不存在独立于 $n$ 的上界常数 $C$。
+
+</div>
+
+<div data-mb-solution="ch71-ex02-answer" data-mb-for="ch71-ex02">
+
+任一固定泛函在 $e_j$ 上的读数趋零，每个读数重复两遍仍趋零，且每项范数为一。但是 $x_{2j-1}-x_{2j}=0$ 给出了一组非零有限系数，已破坏表示的唯一性。只保留奇下标（或只保留偶下标），就得到标准正交单位向量列，适用第 1 题的结论。
+
+</div>
+
+<div data-mb-solution="ch71-ex03-answer" data-mb-for="ch71-ex03">
+
+坐标读数的最大模是 $\|x\|_\infty$。由 $\|x\|_2^2\le k\|x\|_\infty^2$，可取的下界因子至少是 $1/\sqrt k$；每个坐标都等于 $1$ 时取等，故不能更大。若要求 $1-\rho>1/\sqrt k$，只读这些坐标就不够。用一批接近所有单位方向的泛函，才能把下界推到任意接近 $1$。
+
+</div>
+
+<div data-mb-solution="ch71-ex04-answer" data-mb-for="ch71-ex04">
+
+$\sum_{j\ge1}2\rho_j=1/8$。因而 $\prod_j(1-2\rho_j)\ge7/8$，故 $K\le8/7$。代入式（71.4），得到可统一保证的下界
+$$
+                \left\|\sum_j a_jy_j\right\|
+                     \ge\frac{7d}{16}\max_j|a_j|.
+$$
+受控的是把有限前缀取出来的算子；这个计算不假设空间有正交投影。
+
+</div>
+
+<div data-mb-solution="ch71-ex05-answer" data-mb-for="ch71-ex05">
+
+由 $c_0^*=\ell^1$，任一固定泛函在 $u_j$ 的读数是相邻的两个趋零系数之和，故弱零。偶下标对应的不交支撑是 $\{2j,2j+1\}$，每块范数为一，因此最大范数恰由最大系数实现。对全列，取 $a_j=(-1)^j b_j$，其中
+$$
+ b_j=\frac{\min(j,2m-j)}{m}\quad (0\le j\le2m),
+$$
+其余为零。最大系数模为一，有限组合在第 $j$ 个坐标的值为 $a_j+a_{j-1}=(-1)^j(b_j-b_{j-1})$，端点规定为零。该组合的最大范数为 $1/m$，让 $m\to\infty$ 就排除了任何共同的正下界。
+
+</div>
+
+## 第七十二章
+
+<div data-mb-solution="ch72-ex01-answer" data-mb-for="ch72-ex01">
+
+对单位尾球，每个 $|a_jx_j|$ 不超过 $\sup_{k>N}|a_k|$。反过来在任一单位向量 $e_j$、$j>N$ 上输出范数是 $|a_j|$，所以
+$$
+ \|S_a Q_N\|=\sup_{j>N}|a_j|,\qquad
+ \operatorname{dist}(S_a,\mathcal K(c_0,c_0))=\limsup_j|a_j|.
+$$
+这正是式（72.1）。因此它紧当且仅当 $a_j\to0$，不是要求其只有有限个非零项。
+
+</div>
+
+<div data-mb-solution="ch72-ex02-answer" data-mb-for="ch72-ex02">
+
+若 $a\in\ell^2$，则 $\sum_j|a_jx_j|^2\le\|x\|_\infty^2\sum_j|a_j|^2$，故有界。若算子有界，对前 $m$ 项全为一、其余为零的单位向量求范数，得 $\sum_{j=1}^m|a_j|^2\le\|S_a\|^2$ 对任意 $m$ 成立，所以 $a\in\ell^2$。完全相同的上界用在尾部，并用尾部有限一块的阶梯向量逼近下界，得到
+$$
+                         d_N=\left(\sum_{j>N}|a_j|^2\right)^{1/2}.
+$$
+因此这族从 $c_0$ 到 $\ell^2$ 的有界对角算子全部紧。
+
+</div>
+
+<div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
+
+取 $x_j=e_j/j$。任一 $\ell^2$ 对偶泛函由 $b\in\ell^2$ 给出，且 $\sum_j|\langle x_j,b\rangle|\le(\sum_j j^{-2})^{1/2}\|b\|_2$，所以弱无条件 Cauchy。任一有限尾部子集的向量和范数平方至多为对应整段尾和 $\sum_{j>N}j^{-2}$，它趋零，所以范数无条件收敛。但各项范数为 $1/j$，其和发散，并不绝对收敛。
+
+</div>
+
+<div data-mb-solution="ch72-ex04-answer" data-mb-for="ch72-ex04">
+
+若一个因子含 $c_0$ 副本，按另一个坐标取零把该副本送入 $X$，因此 $X$ 也含副本。反过来若两因子均不含，给任何有界的 $S:c_0\to X$，它的两个坐标算子 $S_Y,S_Z$ 都紧。对像中的任意有界输入列，先从 $S_Y$ 的像取范数收敛子列，再从这条子列的 $S_Z$ 的像取范数收敛子列。此时两坐标同时收敛，在最大范数中即为 $S$ 的像收敛。因此 $S$ 紧，再用推论 72.3 可知 $X$ 不含 $c_0$ 副本。
+
+</div>
+
+<div data-mb-solution="ch72-ex05-answer" data-mb-for="ch72-ex05">
+
+对任意单位输入，$|(Sx)_j|\le2$。对任意 $N$，选 $j>N$ 并取输入 $e_j+e_{j+1}$，它在单位尾球里且输出第 $j$ 个坐标为 $2$。故 $\|S\|=\|SQ_N\|=2$，到紧算子的距离也是 $2$。让输入只在偶坐标取非零值：$S e_{2j}=e_{2j-1}+e_{2j}$，这些像的支撑两两不交且范数一。因此该限制在有限线性组合上保最大范数，延拓到所有仅偶坐标非零的闭子空间后仍为等距嵌入。
+
+</div>
+
+## 第七十三章
+
+<div data-mb-solution="ch73-ex01-answer" data-mb-for="ch73-ex01">
+
+若一列数列对所有 $p_j$ 都 Cauchy，则每个固定坐标都为 Cauchy 实数列，取其极限定义新数列。在任意固定前 $j$ 个坐标上，有限多个坐标同时收敛，故 $p_j$ 收敛，从而度量完备。任一零点邻域包含某个半范数球，它也包含所有 $t e_{j+1}$（$t\in\mathbb R$）。若拓扑由范数给出，其范数单位球应是这样的邻域，却不能含同一非零向量的任意大倍数，矛盾。
+
+</div>
+
+<div data-mb-solution="ch73-ex02-answer" data-mb-for="ch73-ex02">
+
+$|f_n|\le n^{-2}$、$|f_n'|\le n^{-1}$，所以函数自身和一阶导数都一致趋零。可是 $f_n''(x)=-\sin(nx)$，例如在 $x=\pi/(2n)$ 取模一，充分大的 $n$ 时该点在 $[-2,2]$ 内，故 $p_2(f_n)\ge1$。若在 Fréchet 拓扑收敛，函数值极限迫使极限函数恒零，和 $p_2$ 不趋零矛盾。
+
+</div>
+
+<div data-mb-solution="ch73-ex03-answer" data-mb-for="ch73-ex03">
+
+若 $(x_n)$ 有界，取整数 $j$ 使每个 $x_n$ 都在 $[-j,j]$，则 $|T_n f|\le p_j(f)$ 对所有 $n$ 成立。反过来，用一个光滑测试 $f(x)=x$，读数是 $x_n$；若位置序列无界，则不能逐点有界。这里统一性要求的是一整族在每个固定输入上有界。
+
+</div>
+
+<div data-mb-solution="ch73-ex04-answer" data-mb-for="ch73-ex04">
+
+点态收敛先给逐点有界。定理 73.2 产生同一个 $j,C$，使对所有 $n$ 有 $|T_n f|\le C p_j(f)$。取极限得到 $|Tf|\le C p_j(f)$，所以极限连续。若 $f$ 在 $[-j,j]$ 的一个邻域内为零，则 $p_j(f)=0$，每个 $T_n f$ 与 $Tf$ 都为零。因此无需按每个算子单独扩大测试区间。
+
+</div>
+
+<div data-mb-solution="ch73-ex05-answer" data-mb-for="ch73-ex05">
+
+$p_j(Df)=\max_{1\le k\le j+1}\sup_{|x|\le j}|f^{(k)}(x)|\le p_{j+1}(f)$，故 $D$ 对 Fréchet 拓扑连续。若固定 $j$，取 $f_n(x)=n^{-j}\sin(nx)$，其到第 $j$ 阶的导数都由 $1$ 控制，所以 $p_j(f_n)\le1$；但第 $j+1$ 阶导数的振幅为 $n$，且充分大的 $n$ 会在 $[-j,j]$ 内达到这一振幅，故 $p_j(Df_n)=n$。因此同一个有限阶半范数不足以控制求导后的相同阶数。
+
+</div>
+
+## 第七十四章
+
+<div data-mb-solution="ch74-ex01-answer" data-mb-for="ch74-ex01">
+
+积拓扑的基本开集形如 $U\times V$，其中 $U,V$ 分别开。若 $V$ 非空，其投影恰为 $U$；若 $V$ 为空，投影也为空。一般开集是这类集合的并，因此投影开。给定 $U\times V$ 且选中一个固定的 $v\in V$，每个 $u\in U$ 已经有原像 $(u,v)$，无需先求近似原像再修正。
+
+</div>
+
+<div data-mb-solution="ch74-ex02-answer" data-mb-for="ch74-ex02">
+
+定义 $Af(x)=\int_0^x f(t)\,dt$。它光滑且 $D(Af)=f$，所以 $D$ 满射、$A$ 是线性右逆。对整数 $j\ge1$，零阶读数满足 $\sup_{|x|\le j}|Af(x)|\le j p_j(f)$，其第 $1$ 至 $j$ 阶导数就是 $f$ 的第 $0$ 至 $j-1$ 阶导数。因此 $p_j(Af)\le j p_j(f)$，给出连续性。$D$ 的核包含且恰为常数函数，故不是单射。开映射只保证附近的输出都有附近的某个原像，并不保证原像唯一。
+
+</div>
+
+<div data-mb-solution="ch74-ex03-answer" data-mb-for="ch74-ex03">
+
+每个紧区间上的函数值最大范数都被式（73.2）中某个半范数控制，因此该恒等映射连续且为双射。但 $f_n(x)=n^{-1}\sin(nx)$ 在较弱拓扑趋零，$f_n'(0)=1$，所以在较强拓扑不趋零。若原映射开，逆恒等映射就会连续，矛盾。弱拓扑不完备，例如 $\sqrt{x^2+1/n}$ 在每个紧区间都一致趋于 $|x|$，因此 Cauchy，却没有光滑函数作为极限。
+
+</div>
+
+<div data-mb-solution="ch74-ex04-answer" data-mb-for="ch74-ex04">
+
+若 $f_n\to f$ 于 $E$ 的最大范数而 $f_n'\to g$ 于 $F$ 的最大范数，取
+$$
+               f_n(x)-f_n(0)=\int_0^x f_n'(t)\,dt
+$$
+的极限，得 $f(x)-f(0)=\int_0^xg(t)\,dt$，因此 $f'=g$。这证明图像闭。但 $f_n(x)=\sin(nx)/n$ 的函数值范数趋零、导数范数恒为一，故 $T$ 不连续。这里输入范数不完备：光滑函数 $\sqrt{x^2+1/n}$ 在最大范数下 Cauchy，其极限 $|x|$ 不是 $C^1$。
+
+</div>
+
+<div data-mb-solution="ch74-ex05-answer" data-mb-for="ch74-ex05">
+
+由开映射，$T(\{p_j<1\})$ 包含某个输出半范数球 $\{q_k<\delta\}$。给定 $y$ 与 $\eta>0$，令 $\lambda=q_k(y)/\delta+\eta>0$；即使 $q_k(y)=0$ 也有 $q_k(y/\lambda)<\delta$。所以存在 $u$，$Tu=y/\lambda$、$p_j(u)<1$。取 $x=\lambda u$，则
+$$
+                          Tx=y,\qquad p_j(x)<\delta^{-1}q_k(y)+\eta.
+$$
+因此可取 $C=1/\delta$。在 $q_k(y)=0$ 时，缩放后的输出仍一直在该半范数球内，让 $\eta$ 任意小就得到所说的原像控制；未断言原像可以按 $y$ 线性选择。
+
+</div>
+
+## 第七十五章
+
+<div data-mb-solution="ch75-ex01-answer" data-mb-for="ch75-ex01">
+
+由定义，
+$$
+ (DT_H)(\varphi)=-\int_0^\infty\varphi'(x)\,dx=\varphi(0),
+$$
+因为测试函数在充分远处为零。因此分布导数为 $\delta_0$。改变 $H$ 在一个点的值不改变 Lebesgue 积分，也就不改变这一分布及其导数。
+
+</div>
+
+<div data-mb-solution="ch75-ex02-answer" data-mb-for="ch75-ex02">
+
+$|x|$ 在零点连续，故跳跃系数是零；两侧的经典导数分别为 $-1,1$。因此 $DT_f=T_{\operatorname{sgn}}$。再求导时，$\operatorname{sgn}$ 在两侧的经典导数为零，却在零点有从 $-1$ 到 $1$ 的跳跃，故 $D^2T_f=2\delta_0$。
+
+</div>
+
+<div data-mb-solution="ch75-ex03-answer" data-mb-for="ch75-ex03">
+
+第一个跳点 $0$ 从零跳到一，第二个跳点 $1$ 从一跳到零，故 $DT_f=\delta_0-\delta_1$，$D^2T_f=\delta'_0-\delta'_1$。后一分布对 $\varphi$ 的读数是 $-\varphi'(0)+\varphi'(1)$。也可直接算 $\int_0^1\varphi''(x)\,dx$，两种方法给同一符号。
+
+</div>
+
+<div data-mb-solution="ch75-ex04-answer" data-mb-for="ch75-ex04">
+
+由定义，
+$$
+ (g\delta_a')(\varphi)=-(g\varphi)'(a)
+             =-g(a)\varphi'(a)-g'(a)\varphi(a).
+$$
+第一项来自 $g(a)\delta_a'$，第二项来自 $-g'(a)\delta_a$。所以 $x\delta'_0=-\delta_0$，因为导数型点分布读到了乘子在零点的导数 $1$，而不只读它在零点的函数值 $0$。
+
+</div>
+
+<div data-mb-solution="ch75-ex05-answer" data-mb-for="ch75-ex05">
+
+令 $x=a+\varepsilon t$，差化为 $\int\rho(t)(\varphi(a+\varepsilon t)-\varphi(a))dt$。由中值定理，其绝对值不超过
+$$
+              \varepsilon\|\varphi'\|_\infty\int |t|\rho(t)\,dt .
+$$
+若 $\rho$ 偶，$\int t\rho(t)dt=0$，故展开测试函数时的一阶项消失。用 Taylor 二阶余项，所得上界是 $\varepsilon^2\|\varphi''\|_\infty\int t^2\rho(t)dt/2$。
+
+</div>
+
+## 第七十六章
+
+<div data-mb-solution="ch76-ex01-answer" data-mb-for="ch76-ex01">
+
+上界 $|\delta_0^{(m)}(\varphi)|\le\|\varphi^{(m)}\|_\infty$ 直接来自定义。对 $m\ge1$，选紧支撑光滑 $\psi$ 使 $\psi^{(m)}(0)=1$，并取 $\varphi_\varepsilon(x)=\varepsilon^m\psi(x/\varepsilon)$。充分小 $\varepsilon$ 时支撑在给定区间内。对 $j<m$，$\|\varphi_\varepsilon^{(j)}\|_\infty=\varepsilon^{m-j}\|\psi^{(j)}\|_\infty\to0$；但 $\varphi_\varepsilon^{(m)}(0)$ 恒为一。因此不能只用第 $0$ 到第 $m-1$ 阶范数控制。$m=0$ 时本来已是最小非负阶。
+
+</div>
+
+<div data-mb-solution="ch76-ex02-answer" data-mb-for="ch76-ex02">
+
+取 $\chi_-$ 在 $-1$ 附近等于一且支撑避开 $1$，取 $\chi_+$ 在 $1$ 附近等于一且支撑避开 $-1$，并让两支撑不交。则 $\chi_-T$ 只可能支撑在 $-1$，$\chi_+T$ 只可能支撑在 $1$。对任意测试函数，$(1-\chi_--\chi_+)\varphi$ 在两点附近都为零，所以
+$$
+                         T=\chi_-T+\chi_+T .
+$$
+分别对两个加数使用定理 76.2（在相应坐标平移后），便得到两处各自有限的点质量导数之和。
+
+</div>
+
+<div data-mb-solution="ch76-ex03-answer" data-mb-for="ch76-ex03">
+
+$\delta_0^{(m)}*\rho_\varepsilon$ 在 $x$ 的值是 $(-1)^m$ 乘上测试函数 $y\mapsto\rho_\varepsilon(x-y)$ 在 $y=0$ 的 $m$ 阶导数。后一个导数是 $(-1)^m\rho_\varepsilon^{(m)}(x)$，其负号来自 $x-y$ 对 $y$ 的微分。两次因子相消，故结果为 $\rho_\varepsilon^{(m)}(x)$。
+
+</div>
+
+<div data-mb-solution="ch76-ex04-answer" data-mb-for="ch76-ex04">
+
+作代换 $t=x-y$，
+$$
+     (H*\rho_\varepsilon)(x)=\int_0^\infty\rho_\varepsilon(x-y)\,dy
+                       =\int_{-\infty}^x\rho_\varepsilon(t)\,dt.
+$$
+所以导数为 $\rho_\varepsilon(x)\ge0$，函数光滑且非减。偶性给零点恰积到一半质量。因为每个正则化函数连续，它们若在任何包含零点的邻域上一致收敛，极限就必连续；阶跃在零点不连续，不论给单点填什么值，都不可能是这样的一致极限。
+
+</div>
+
+<div data-mb-solution="ch76-ex05-answer" data-mb-for="ch76-ex05">
+
+对 $k\ge1$，乘积法则给 $(x\varphi)^{(k)}(0)=k\varphi^{(k-1)}(0)$。故 $x\delta_0^{(k)}=-k\delta_0^{(k-1)}$，而 $x\delta_0=0$。写 $T=\sum_{k=0}^m c_k\delta_0^{(k)}$，则 $xT=-\sum_{k=1}^m k c_k\delta_0^{(k-1)}$。这些分布线性独立，所以 $xT=0$ 迫使所有 $k\ge1$ 的 $c_k$ 为零，剩下 $c_0\delta_0$。
+
+</div>
+
+## 第七十七章
+
+<div data-mb-solution="ch77-ex01-answer" data-mb-for="ch77-ex01">
+
+高斯的任意阶导数都是多项式乘高斯，乘上任何固定多项式仍然有界，所以 $\varphi\in\mathcal S$。由 $\varphi'=-x\varphi$，
+$$
+          i\xi\widehat\varphi=\widehat{\varphi'}
+              =-\widehat{x\varphi}=-i(\widehat\varphi)'.
+$$
+即 $(\widehat\varphi)'=-\xi\widehat\varphi$，故 $\widehat\varphi(\xi)=C e^{-\xi^2/2}$。普通高斯积分给 $C=\widehat\varphi(0)=\sqrt{2\pi}$。
+
+</div>
+
+<div data-mb-solution="ch77-ex02-answer" data-mb-for="ch77-ex02">
+
+由点质量与微分公式，
+$$
+                 \widehat{\delta_a^{(k)}}(\xi)=(i\xi)^k e^{-ia\xi}.
+$$
+若直接用配对，它读取 $(-1)^k(\widehat\varphi)^{(k)}(a)$，而对核求导得到 $(-i\xi)^k$，相乘也是 $(i\xi)^k$。另一方面，
+$$
+ \widehat{e^{iax}}(\varphi)=\int e^{iax}\widehat\varphi(x)\,dx
+                          =2\pi\varphi(a),
+$$
+最后一步是测试函数的反演。因此 $\widehat{e^{iax}}=2\pi\delta_a$。
+
+</div>
+
+<div data-mb-solution="ch77-ex03-answer" data-mb-for="ch77-ex03">
+
+对 $H_\varepsilon$ 直接积分得 $(\varepsilon+i\xi)^{-1}=(\varepsilon-i\xi)/(\varepsilon^2+\xi^2)$，且 $H_\varepsilon\to H$ 按 Schwartz 测试成立，这是由 $|H_\varepsilon|\le1$ 与测试可积跟出的支配收敛。实部为 $\pi$ 倍的单位质量 Poisson 核，趋于 $\pi\delta_0$。对于 $\xi/(\xi^2+\varepsilon^2)$ 的配对，在对称小区间减去测试值 $\varphi(0)$，所减部分因核为奇函数而积为零。剩余测试值在零附近为 $O(|\xi|)$，所得核乘积有可积的统一界；远离零可直接取极限。故这一项趋于 $\operatorname{pv}(1/\xi)$，乘上原来的 $-i$ 得结论。
+
+</div>
+
+<div data-mb-solution="ch77-ex04-answer" data-mb-for="ch77-ex04">
+
+由 $\widehat{1}=2\pi\delta_0$，每乘一次 $x$ 就将变换乘算子 $iD_\xi$。因此
+$$
+                    \widehat{x^m}=2\pi i^m\delta_0^{(m)}.
+$$
+求频率导数得到 $2\pi i^m\delta_0^{(m+1)}$，再乘 $i$ 恰为 $2\pi i^{m+1}\delta_0^{(m+1)}$，与 $\widehat{x^{m+1}}$ 的公式吻合。
+
+</div>
+
+<div data-mb-solution="ch77-ex05-answer" data-mb-for="ch77-ex05">
+
+对任何固定 $j,k$，$\varphi_n(x)=e^{-bn}\psi(x-n)$ 的支撑移到 $n$ 附近，而 $p_{j,k}(\varphi_n)$ 至多按常数倍的 $e^{-bn}(1+n)^j$ 增减，故趋零。可是
+$$
+                  \int e^{bx}\varphi_n(x)\,dx
+                      =\int e^{bt}\psi(t)\,dt>0
+$$
+与 $n$ 无关。若存在缓增延拓，因这些 $\varphi_n$ 都紧支撑，它必须给出上述不趋零的读数，这与 Schwartz 拓扑下的连续性矛盾。
+
+</div>
+
+## 第七十八章
+
+<div data-mb-solution="ch78-ex01-answer" data-mb-for="ch78-ex01">
+
+$K_2=H e^{-2x}$ 在零点的跳跃为一，分段导数为 $-2K_2$，故 $(D+2)K_2=\delta_0$。普通积分给 $\|K_2\|_1=\int_0^\infty e^{-2x}dx=1/2$，以及
+$$
+              \widehat K_2(\xi)=\int_0^\infty e^{-(2+i\xi)x}\,dx
+                              =\frac1{2+i\xi}.
+$$
+这与分布等式变换后的 $(2+i\xi)\widehat K_2=1$ 一致。
+
+</div>
+
+<div data-mb-solution="ch78-ex02-answer" data-mb-for="ch78-ex02">
+
+将基本解平移得到 $u(x)=G_m(x-a)$，因常系数算子与平移交换，$(m^2-D^2)u=\delta_a$。变换时用 $y=x-a$，核产生因子 $e^{-ia\xi}$，所以
+$$
+                \widehat u(\xi)=\frac{e^{-ia\xi}}{m^2+\xi^2}.
+$$
+由乘子的可除性，齐次缓增解为零，故此解唯一。
+
+</div>
+
+<div data-mb-solution="ch78-ex03-answer" data-mb-for="ch78-ex03">
+
+固定 $A>0$。若 $|x|\le R-A$，当 $|t|\le A$ 时有 $|x-t|\le R$，所以 $f_R(x-t)=1$。由核非负，
+$$
+              (G_m*f_R)(x)\ge\int_{-A}^A G_m(t)\,dt.
+$$
+对 $p<\infty$，据此将输出范数下界除以输入范数上界 $(2R+2)^{1/p}$，得到至少
+$$
+       \left(\frac{2(R-A)}{2R+2}\right)^{1/p}
+                     \int_{-A}^A G_m(t)\,dt.
+$$
+先令 $R\to\infty$，再令 $A\to\infty$，比值可任意接近 $m^{-2}$。对 $p=\infty$，$\|f_R\|_\infty=1$，同一逐点下界直接给相同结论。因此式（78.5）虽由一般的不等式得到，但其算子范数常数恰为最优。
+
+</div>
+
+<div data-mb-solution="ch78-ex04-answer" data-mb-for="ch78-ex04">
+
+$DH=\delta_0$，故第一式的全体解是 $u=H+c$，因为齐次解只能为常数。在负半轴取零要求 $c=0$。第二式可先取 $u=-|x|/2$，全体解为
+$$
+                   u=-|x|/2+a x+b .
+$$
+在 $x<0$，这个函数为 $(1/2+a)x+b$，故负半轴取零要求 $a=-1/2$、$b=0$；此时 $u=-\max(x,0)$。齐次项是否可留由所加的条件决定，不由同一个点源等式自行决定。
+
+</div>
+
+<div data-mb-solution="ch78-ex05-answer" data-mb-for="ch78-ex05">
+
+常系数微分与 $D$ 交换，故 $u=DG_m$ 求得所需的源导数。$G_m$ 连续，所以它的一阶分布导数仅由分段函数
+$$
+                    u(x)=-\tfrac12\operatorname{sgn}(x)e^{-m|x|}
+$$
+给出；其 Fourier 变换为 $i\xi/(m^2+\xi^2)$。左、右极限是 $1/2,-1/2$，因此 $u$ 已经有大小为 $-1$ 的跳跃，不像基本解 $G_m$ 本身连续。唯一性仍由相同的非零乘子给出。
+
+</div>
+
+## 第七十九章
+
+<div data-mb-solution="ch79-ex01-answer" data-mb-for="ch79-ex01">
+
+残差递推给 $\|y_k\|\le3^{-k}\|y\|$，并且 $y-A S_m(y)=y_m$。所以输出误差至多 $3^{-m}\|y\|$。未加进去的右逆尾和满足
+
+$$
+\|S(y)-S_m(y)\|
+\le 2\|y\|\sum_{k=m}^\infty3^{-k}
+=3^{1-m}\|y\|.
+$$
+
+这里区别了两个空间：尾和是定义域中所选原像的改变量，残差是值域中尚未命中的量。
+
+</div>
+
+<div data-mb-solution="ch79-ex02-answer" data-mb-for="ch79-ex02">
+
+实空间取 $\widetilde S(y)=(S(y)-S(-y))/2$。线性 $A$ 作用后返回 $y$，正齐次加上奇性给出所有实标量的齐次性。复空间可取
+
+$$
+\widetilde S(y)=\frac1{2\pi}\int_0^{2\pi}e^{-it}S(e^{it}y)\,dt .
+$$
+
+被积函数在 $t$ 上连续，所以 Banach 空间值 Riemann 积分存在。$A$ 可移入积分且每个被积向量的像为 $y$。代换 $t\mapsto t+\varphi$ 给 $\widetilde S(e^{i\varphi}y)=e^{i\varphi}\widetilde S(y)$，再加正齐次即得到所有复标量的齐次性。原常数范数界在取平均后仍成立。对 $y_j\to y$，所有旋转点落在一个紧集内，$S$ 在该集上一致连续，故平均后的函数仍连续。
+
+</div>
+
+<div data-mb-solution="ch79-ex03-answer" data-mb-for="ch79-ex03">
+
+有限覆盖可令权直接为 $(\delta-\|u-u_j\|)_+$。任一 $u$ 至少有一项大于或等于 $\delta/2$，故分母可一致压离零。分子与分母是有限个 Lipschitz 函数的和，分子有界，因此其商在球面上 Lipschitz。设其常数为 $L$，范数界为 $C$。对非零 $y=ru,z=sv$，先假定 $r\le s$，则
+
+$$
+\|rV(u)-sV(v)\|\le rL\|u-v\|+C(s-r)
+\le (2L+C)\|y-z\|.
+$$
+
+用到 $s-r\le\|y-z\|$ 与 $r\|u-v\|\le\|y-z\|+(s-r)$。若其中一点为零，原范数界已经够用。这得到的是近似提举的 Lipschitz 性，没有用或暗含残差映射在任意两点间也收缩。
+
+</div>
+
+<div data-mb-solution="ch79-ex04-answer" data-mb-for="ch79-ex04">
+
+由 $A S=I_Y$ 与 $A$ 的有界线性性，对复合求导得 $A DS(y)=I_Y$，所以 $DS(y)$ 是所需的有界线性右逆。若 $S$ 正齐次且在零点可微，则 $S(0)=0$，对固定 $v$ 与 $t\downarrow0$，
+
+$$
+S(v)=S(tv)/t=DS(0)v+o(1).
+$$
+
+取极限便得到 $S(v)=DS(0)v$。此时在零点可微不只是为方程找到了一个线性化，而是迫使原右逆本身就是那个线性映射。
+
+</div>
+
+<div data-mb-solution="ch79-ex05-answer" data-mb-for="ch79-ex05">
+
+取 $y\ne0$ 的任意原像 $x_0$。在 $\ker A$ 中选 $z$ 使 $\|x_0-z\|\le\operatorname{dist}(x_0,\ker A)+\epsilon\|y\|$，这由下确界定义保证。则 $x=x_0-z$ 仍为原像且 $\|x\|\le(c+\epsilon)\|y\|$。反向若对每个 $y$ 已有一个原像 $S(y)$ 并满足 $\|S(y)\|\le c\|y\|$，则 $x-S(Ax)\in\ker A$，所以 $\operatorname{dist}(x,\ker A)\le\|x-(x-S(Ax))\|=\|S(Ax)\|\le c\|Ax\|$。这一方向不需要 $S$ 连续或线性。
+
+</div>
+
+## 第八十章
+
+<div data-mb-solution="ch80-ex01-answer" data-mb-for="ch80-ex01">
+
+核 $K$ 是闭子空间，正交分解 $X=K\oplus K^\perp$。在纤维 $x_0+K$ 中，垂直分量 $x_\perp$ 不变，且 $\|x_\perp+z\|^2=\|x_\perp\|^2+\|z\|^2$，所以唯一最小值出现在 $z=0$。因此最小范数选择是 $A|_{K^\perp}$ 的逆；这个限制在两个 Banach 空间之间是有界线性双射，由开映射定理可知逆也是有界线性的。
+
+</div>
+
+<div data-mb-solution="ch80-ex02-answer" data-mb-for="ch80-ex02">
+
+在非零的有限维 $Y$ 中选基 $v_1,\ldots,v_d$，分别选 $x_i$ 使 $Ax_i=v_i$，令 $S(\sum c_i v_i)=\sum c_i x_i$。这是线性右逆；有限维坐标函子的连续性给 $\sum |c_i|\le C\|\sum c_i v_i\|$，故它有界。$Y=\{0\}$ 时零映射即可。对无限 Schauder 基，坐标可逐个连续，但不意味着系数绝对可和；任意选原像后，把基展开直接搬过去可能不收敛，也未必得到统一算子范数界。
+
+</div>
+
+<div data-mb-solution="ch80-ex03-answer" data-mb-for="ch80-ex03">
+
+因 $\|A\|=1$，任何提举都有 $\|a\|_1\ge\|y\|_2$。另一方面，在贪心过程中可以把 $1/2$ 换成任何 $\delta\in(0,1)$，得到 $\|a\|_1\le\|y\|_2/(1-\delta)$；令 $\delta\downarrow0$ 得到相等的下确界。若非零 $y$ 的单位方向 $v$ 不等于任一 $\pm u_j$，则对每个非零 $a_j$ 都有 $a_j\langle u_j,v\rangle<|a_j|$。把这些项相加（绝对收敛，且至少一个项严格）得到 $\|Aa\|_2=\langle y,v\rangle<\|a\|_1$。所以该纤维没有达到下确界的向量。
+
+</div>
+
+<div data-mb-solution="ch80-ex04-answer" data-mb-for="ch80-ex04">
+
+对 $z\in K$，$A(x+z)=Ax$，故 $R(x+z)=x+z-S(Ax)=R(x)+z$。若 $S$ 线性，$R=I-SA$ 自然线性。反过来，若 $R$ 线性，则 $S(Ax)=(I-R)x$ 线性地依赖 $x$；给任意两个 $y$ 选原像，用 $A$ 的满射性验证加法和标量乘法，即可知 $S$ 线性。$S$ 的连续性此时使它是有界线性右逆。
+
+</div>
+
+<div data-mb-solution="ch80-ex05-answer" data-mb-for="ch80-ex05">
+
+若 $S$ 在某点 $y$ Fréchet 可微，对 $AS=I$ 求导便有 $A DS(y)=I$。于是得到一个有界线性右逆，这与 Schur 性质给出的反例矛盾。因此每个连续右逆都处处不能 Fréchet 微分。上一章的构造只依赖连续近似提举和逐步变小的残差，不使用导数，故无需放弃其连续右逆的存在性结论。
+
+</div>
+
+## 第八十一章
+
+<div data-mb-solution="ch81-ex01-answer" data-mb-for="ch81-ex01">
+
+$M$ 是前两个坐标的平面，$R$ 是 $\mathbb R^4$ 中前两个坐标的平面。在 $M$ 上，两方向分别伸长二和一，故 $\gamma(T)=1$。最小范数提举为
+
+$$
+T^\dagger(y_1,y_2,y_3,y_4)=(y_1/2,y_2,0).
+$$
+
+于是 $TT^\dagger(y)=(y_1,y_2,0,0)$，$T^\dagger T(x)=(x_1,x_2,0)$，恰是两个正交投影。最小残差为 $\sqrt{y_3^2+y_4^2}$。
+
+</div>
+
+<div data-mb-solution="ch81-ex02-answer" data-mb-for="ch81-ex02">
+
+$N$ 是由 $(1,-1)$ 张成的直线，$M$ 是由 $(1,1)$ 张成的直线。$M$ 的单位向量可取 $(1,1)/\sqrt2$，其像范数为 $\sqrt2$，故 $\gamma(T)=\sqrt2$。将 $y$ 先投影为 $(y_1,0)$；在 $x_1+x_2=y_1$ 中，唯一与核垂直的解为 $(y_1/2,y_1/2)$。直接最小化也一样，因为 $x_1^2+x_2^2=\frac12[(x_1+x_2)^2+(x_1-x_2)^2]$，后一个平方在两坐标相等时为零。
+
+</div>
+
+<div data-mb-solution="ch81-ex03-answer" data-mb-for="ch81-ex03">
+
+计算内积得 $(T^*y)_j=y_{j+1}$，所以伴随是左移。右移是等距映射，$\gamma(T)=1$；左移去掉由 $e_1$ 张成的核以后也是等距，$\gamma(T^*)=1$。右移的值域是首坐标为零的闭超平面，并不满射。先消掉目标的首坐标，再左移就是 $T^\dagger$；由于左移本来就忽略首坐标，这里 $T^\dagger=T^*$。
+
+</div>
+
+<div data-mb-solution="ch81-ex04-answer" data-mb-for="ch81-ex04">
+
+若存在精确解，坐标只能是 $x_n=n^{\alpha-p}$。它属于 $\ell^2$ 当且仅当 $2(p-\alpha)>1$，即 $p>\alpha+1/2$。有限支撑向量都在值域里，所以值域稠密；对给定 $y$，$y$ 的截断可以由有限支撑原像精确实现，故残差下确界恒为零。当 $p\le\alpha+1/2$，精确解并不存在，零残差不能达到；取等号时对应的是发散的调和级数。
+
+</div>
+
+<div data-mb-solution="ch81-ex05-answer" data-mb-for="ch81-ex05">
+
+在单射情形，$M=H$，于是对任意 $x$，
+
+$$
+\|(T+E)x\|\ge(\gamma(T)-\|E\|)\|x\|.
+$$
+
+右侧系数为正，故单射且值域闭。反例取投影 $T(x_1,x_2,\ldots)=(x_1,0,\ldots)$；它的值域是一维闭空间。给定 $\epsilon>0$，令 $E e_1=0$、$E e_n=(\epsilon/n)e_n$（$n\ge2$），则 $\|E\|=\epsilon/2$。$T+E$ 单射，但 $\|(T+E)e_n\|=\epsilon/n\to0$，故没有正的缩减下界，值域不闭。核允许微小扰动在原来完全消失的方向上产生一串越来越小的非零像。
+
+</div>
+
+## 第八十二章
+
+<div data-mb-solution="ch82-ex01-answer" data-mb-for="ch82-ex01">
+
+右移是等距的，满足第一条且最佳 $\beta=1$。但 $e_1$ 与所有右移的像正交，测试核非零，因而不满射。左移的伴随是右移且单射，所以第二条成立；左移本身把 $e_1$ 送到零，第一条失败，故没有唯一解。左移可实际满射，说明稠密性的检验并未规定输入端的稳定下界。
+
+</div>
+
+<div data-mb-solution="ch82-ex02-answer" data-mb-for="ch82-ex02">
+
+展开平方得 $\|Lx\|^2=(1+q^2)\|x\|^2$，所以第一条的最佳常数是 $\sqrt{1+q^2}$。行列式为 $1+q^2>0$，因此 $L$ 可逆，也没有非零测试向量与全部像正交。即使 $q\ne0$ 时矩阵不对称，两个检验仍同时成立；解的范数实际上恰等于 $\|f\|/\sqrt{1+q^2}$。
+
+</div>
+
+<div data-mb-solution="ch82-ex03-answer" data-mb-for="ch82-ex03">
+
+约束直接给 $x_1=g$。因为 $B^*\lambda=(\lambda,0)$，第一式给 $\lambda=f_1$、$a x_2=f_2$，所以
+
+$$
+x=(g,f_2/a),\qquad \lambda=f_1 .
+$$
+
+核 $Z$ 为第二坐标轴，在其中强制性常数取 $\alpha=a$；由 $\|B^*y\|=|y|$ 得 $\beta=1$。第一坐标方向不在核里，$A$ 在那里为零，这并不影响核上的修正或约束求解。
+
+</div>
+
+<div data-mb-solution="ch82-ex04-answer" data-mb-for="ch82-ex04">
+
+$B^*=B$，各个对角元非零故无核；但 $\|B^*e_n\|=1/n\to0$，没有 $\beta>0$。取 $g=(1/n)_{n\ge1}\in\ell^2$，若 $Bx=g$ 则所有 $x_n=1$，不可能在 $\ell^2$。所以无论 $f$ 是什么，混合方程无解。这里的问题已经发生在约束能否实现，不是 $A$ 的强制性不足。
+
+</div>
+
+<div data-mb-solution="ch82-ex05-answer" data-mb-for="ch82-ex05">
+
+全空间强制性同时给 $A$ 与 $A^*$ 的下界，故 $A$ 可逆。将 $x=A^{-1}(f-B^*\lambda)$ 代入约束，得到
+
+$$
+BA^{-1}B^*\lambda=BA^{-1}f-g .
+$$
+
+给任意 $y$ 令 $v=A^{-1}B^*y$，则 $\|A\|\|v\|\ge\|B^*y\|\ge\beta\|y\|$。因此
+
+$$
+\operatorname{Re}\langle BA^{-1}B^*y,y\rangle
+=\operatorname{Re}\langle v,B^*y\rangle
+=\operatorname{Re}\langle Av,v\rangle
+\ge\frac{\alpha\beta^2}{\|A\|^2}\|y\|^2 .
+$$
+
+只在 $Z$ 上强制时不能保证 $A^{-1}$ 存在，因而需要正文中先提举约束、再压缩到 $Z$ 的做法。
+
+</div>
+
+## 第八十三章
+
+<div data-mb-solution="ch83-ex01-answer" data-mb-for="ch83-ex01">
+
+当 $\delta\le1$ 时，若 $x_*<1$，选 $y=1$ 就有 $F(y)-F(x_*)=d(y,x_*)\ge\delta d(y,x_*)$，违反严格不等式。$x_*=1$ 则对每个 $y<1$ 有 $F(y)-F(1)<0$，故满足。若 $\delta>1$，任意 $x_*,y$ 且 $y\ne x_*$ 都有 $F(y)-F(x_*)\le|y-x_*|<\delta|y-x_*|$，所以全区间可取。
+
+</div>
+
+<div data-mb-solution="ch83-ex02-answer" data-mb-for="ch83-ex02">
+
+对任何 $x_*\in[0,1)$，取 $y=(1+x_*)/2$，则 $y>x_*$ 且 $F(y)-F(x_*)=d(y,x_*)$，因此不可能小于 $\delta d(y,x_*)$。此处不是上半连续性失败，$F$ 是连续的；失败是闭集套中的近似最大序列可能收敛到度量空间外。例如可取 $x_{n+1}=1-2^{-(n+2)}$，其每一步满足资格条件，又足够接近上确界，但极限 $1$ 不在 $M$。
+
+</div>
+
+<div data-mb-solution="ch83-ex03-answer" data-mb-for="ch83-ex03">
+
+条件为 $at\le\delta t$ 对所有 $t\ge0$，等价于 $a\le\delta$。取 $h(u,v)=\max(a,0)u$，则 $h\ge f$ 在 $D$ 上成立，且 $\|h\|=\max(a,0)\le\delta$。若 $a\le0$ 则零范数已是最小；若 $a>0$，任何合格的 $h$ 在 $(1,0)$ 的值至少是 $a$，范数因而至少是 $a$。$b$ 不出现，因为锥不测试纵坐标。
+
+</div>
+
+<div data-mb-solution="ch83-ex04-answer" data-mb-for="ch83-ex04">
+
+令 $g_n(x)=f(x)+2^{-n}x_n$。不等式 $|x_n|\le\|x\|_1$ 与在 $e_n$ 取等给出所求距离；各系数都在 $(0,1]$，所以 $\|g_n\|\le1$ 且 $g_n(e_n)=1$。若 $g_n(x)=1=\|x\|_1$，则
+
+$$
+g_n(x)\le\sum_j c_j|x_j|\le\sum_j |x_j|,\qquad
+c_n=1,\ c_j=1-2^{-j}\ (j\ne n)
+$$
+
+两步都需取等。第二步意味着所有 $j\ne n$ 都有 $x_j=0$；第一步要求 $x_n\ge0$，故 $x=e_n$。若问的是绝对值达到范数，$-e_n$ 也是取等点。
+
+</div>
+
+<div data-mb-solution="ch83-ex05-answer" data-mb-for="ch83-ex05">
+
+指数函数 $e^{-u}$ 连续且凸，其上图集 $C$ 闭且凸。因为 $v\ge e^{-u}>0$，$f<0$；沿 $(u,e^{-u})$ 且 $u\to+\infty$，值趋于 $0$，故上确界为零且不达到。固定 $u$ 后，$g$ 在 $v=e^{-u}$ 最大，剩余函数的导数为 $e^{-u}-\lambda$，在 $u=-\log\lambda$ 左正右负。唯一最大点是 $(-\log\lambda,\lambda)$，最大值为 $\lambda\log\lambda-\lambda$。差泛函是 $-\lambda u$，其欧氏范数为 $\lambda$。
+
+</div>
+
+## 第八十四章
+
+<div data-mb-solution="ch84-ex01-answer" data-mb-for="ch84-ex01">
+
+令 $\delta=r/2$。它在 $(0,1)$，所以支撑泛函可归一化；84.1 的估计给出 $\|g-f\|\le2\delta=r$ 和 $\|y-x\|\le s/\delta=2s/r$。一般的加权上界为 $As/\delta$ 和 $2B\delta$。若 $s>0$ 且 $\delta=\sqrt{As/(2B)}<1$，等化两数得到共同上界 $\sqrt{2ABs}$。若平衡参数不小于一，这一步不能保证扰动泛函非零，仍可用任意 $0<\delta<1$ 的不对称估计。若 $s=0$，原来的 $x,f$ 已经取等，不必平衡。
+
+</div>
+
+<div data-mb-solution="ch84-ex02-answer" data-mb-for="ch84-ex02">
+
+对单位 $y$，两段距离平方的最大值是 $2-2\min(\langle y,x\rangle,\langle y,v\rangle)$。两个实数的较小者不超过平均，且
+
+$$
+\min(\langle y,x\rangle,\langle y,v\rangle)
+\le\langle y,(x+v)/2\rangle\le\|(x+v)/2\|.
+$$
+
+对 $y=u$，后一个等号由共线给出；因 $\langle x+v,x\rangle=\langle x+v,v\rangle$，前一个也取等。最小距离为 $\sqrt{2-2\sqrt{(1+\langle x,v\rangle)/2}}$。如果允许 $x=-v$，分母为零，不能使用这个公式来选点，即便某些维数下距离的数值仍可由另一个方向实现。
+
+</div>
+
+<div data-mb-solution="ch84-ex03-answer" data-mb-for="ch84-ex03">
+
+$g_1>0$ 时，取等要求 $y_1=1$。$g_1<0$ 则要求 $y_1=-1$，导致 $\|y-x\|_\infty\ge 2-2a>2a$，排除。只剩 $g_1=0$，此时 $g_2=\pm1$。若 $g_2=-1$，对偶距离为 $a+(2-a)=2>2a$，也排除。因此 $g=(0,1)$，取等要求 $y_2=1$。
+
+</div>
+
+<div data-mb-solution="ch84-ex04-answer" data-mb-for="ch84-ex04">
+
+由于 $f(iz)=if(z)$，有 $H(iz)=-\operatorname{Im}f(z)$。代入给出 $H_{\mathbb C}(z)=\operatorname{Re}f(z)+i\operatorname{Im}f(z)=f(z)$。例如在 $X=\mathbb C$ 中令 $f(z)=z$ 与 $x=i$，则 $|f(x)|=1$，却有 $f(x)=i$。若两个距离都为零，必有 $g=f$、$y=x$，此时 $g(y)$ 不能等于 $1$。
+
+</div>
+
+<div data-mb-solution="ch84-ex05-answer" data-mb-for="ch84-ex05">
+
+上界 $\|f\|\le1$ 来自积分的绝对值估计；对 $w_n$ 有 $\|w_n\|_1=1$ 且
+
+$$
+f(w_n)=n\int_0^{1/n}(1-t)\,dt=1-\frac1{2n},
+$$
+
+故 $\|f\|=1$，缺口为 $1/(2n)$。另一方面，非零 $w$ 满足 $\int_0^1 t|w(t)|\,dt>0$，因为 $t>0$ 几乎处处，故 $|f(w)|<\|w\|_1$。把乘子 $1-t$ 在 $[0,1/n]$ 上改为 $1$，其余不改，即得 $g_n$，显然 $\|g_n\|=g_n(w_n)=1$。差乘子为 $t\mathbf1_{[0,1/n]}$，给出 $\|g_n-f\|\le1/n$；用在端点 $1/n$ 左方任意窄小区间上的归一化指示函数测试，得到反向不等式。
+
+</div>
+
+## 第八十五章
+
+<div data-mb-solution="ch85-ex01-answer" data-mb-for="ch85-ex01">
+
+两个权为 $b_0(y)=(2/3-y)_+$、$b_1(y)=(2/3-(1-y))_+$，故 $P_\varepsilon(y)=b_1(y)/(b_0(y)+b_1(y))$。在 $y=1/2$ 时二权相等，结果是 $1/2$；在 $y=1/6$ 时 $b_1=0$、$b_0=1/2$，结果为 $0$。因此并非恒等映射，只是在所有点上与恒等映射距离小于 $\varepsilon$。
+
+</div>
+
+<div data-mb-solution="ch85-ex02-answer" data-mb-for="ch85-ex02">
+
+当 $\|f\|_\infty\le2$ 时，$|\int_0^1f|\le2$，因此 $\|Tf\|_\infty\le2$。该闭球非空、闭且凸，$T$ 连续且像落在由函数 $t\mapsto t$ 张成的一维有界集中，所以相对紧。若 $Tf=f$，便有 $f(t)=a t$，其中 $a=1+\frac12\int_0^1a s\,ds=1+a/4$。解得 $a=4/3$，对应的函数在球内，代入可验证它确为唯一不动点。
+
+</div>
+
+<div data-mb-solution="ch85-ex03-answer" data-mb-for="ch85-ex03">
+
+坐标右移是等距线性算子，新增首坐标 $\sqrt{1-\|x\|_2^2}$ 在闭球上连续，故 $T$ 连续。像的范数平方为 $1-\|x\|_2^2+\|x\|_2^2=1$。若是固定点，则 $x_{j+1}=x_j$ 对每个 $j$，而平方可和迫使常数为零，与范数一矛盾。$Te_n=e_{n+1}$，因此 $n\ne m$ 时 $\|Te_n-Te_m\|_2=\sqrt2$；像中的这列没有 Cauchy 子列，故像不相对紧。
+
+</div>
+
+<div data-mb-solution="ch85-ex04-answer" data-mb-for="ch85-ex04">
+
+给 $\varepsilon>0$，取 $K$ 的有限 $\varepsilon$ 网 $y_1,\ldots,y_m$。若 $x=\sum_i a_ix_i$ 是任意有限凸组合（$x_i\in K$，$a_i\ge0$、$\sum_i a_i=1$），逐个以距 $x_i$ 小于 $\varepsilon$ 的网点 $\tilde x_i$ 替换。则
+
+$$
+\left\|x-\sum_i a_i\tilde x_i\right\|
+\le\sum_i a_i\|x_i-\tilde x_i\|<\varepsilon.
+$$
+
+有限维紧凸包 $\operatorname{conv}\{y_j\}$ 还可用有限个 $\varepsilon$ 球覆盖。于是原凸包有有限 $2\varepsilon$ 网，其闭包也全有界（例如略放宽半径）。闭包是 Banach 空间的闭子集，完备，故紧。若 $K$ 为空，结论平凡。
+
+</div>
+
+<div data-mb-solution="ch85-ex05-answer" data-mb-for="ch85-ex05">
+
+单位圆非空且闭，甚至是紧的，映射线性连续，并把圆周映到自身，所以像也紧。少的条件是凸性；相对的两个单位向量中点为原点，不在圆上。不动点等式为 $x_1=-x_2$ 与 $x_2=x_1$，只可能有原点，但原点不属于单位圆。
+
+</div>
+
+## 第八十六章
+
+<div data-mb-solution="ch86-ex01-answer" data-mb-for="ch86-ex01">
+
+若 $x=\lambda Tx$ 且 $0\le\lambda\le1$，就有 $\|x\|=\lambda\|Tx\|\le M$，所以中间解集有界。不用延拓也可以：$T$ 把闭球 $B_M$ 映回 $B_M$，而像相对紧，直接用 Schauder 即可。若 $M=0$，$T$ 恒为零，结论同样成立。
+
+</div>
+
+<div data-mb-solution="ch86-ex02-answer" data-mb-for="ch86-ex02">
+
+方程 $x=\lambda(2x)$ 化为 $(1-2\lambda)x=0$。当 $\lambda=1/2$ 时所有实数都满足，所以 $\mathcal S=\mathbb R$。原方程 $x=Tx$ 则只有 $x=0$。这说明 Schaefer 的有界条件是一个充分条件，不是存在不动点的必要条件；不能由条件失败直接断言没有解。
+
+</div>
+
+<div data-mb-solution="ch86-ex03-answer" data-mb-for="ch86-ex03">
+
+$-u''=H$、零端点给 $u(t)=H t(1-t)/2$。最大值在 $t=1/2$，恰为 $H/8$，因此在包含 $g=0$ 与正恒定源项的这一问题族中，普遍上界的系数 $1/8$ 已不能缩小。
+
+</div>
+
+<div data-mb-solution="ch86-ex04-answer" data-mb-for="ch86-ex04">
+
+对 $t,s\in[a,b]$，
+
+$$
+G_{a,b}(t,s)=\frac{(\min(t,s)-a)(b-\max(t,s))}{b-a}.
+$$
+
+这由 $[0,1]$ 的核伸缩得出；也可验证关于 $t$ 连续、在 $t=s$ 的导数向下跳一、在两端为零。核的 $s$ 积分是 $(t-a)(b-t)/2$，而核非负，故 $\|Bq\|_\infty\le L^2\|q\|_\infty/8$。在最大值证明中改用 $w_\varepsilon=(H+\varepsilon)(t-a)(b-t)/2$，二阶导数仍为 $-(H+\varepsilon)$，得到 $|u(t)|\le H(t-a)(b-t)/2$ 以及先验范数界 $HL^2/8$。
+
+</div>
+
+<div data-mb-solution="ch86-ex05-answer" data-mb-for="ch86-ex05">
+
+$g$ 连续，$u g(u)=u^2+u^4\ge0$，因此 86.2–86.3 得到经典解。又 $g'(u)=1+3u^2>0$，故按 86.4 唯一。若 $u$ 有负值，则因端点为零而在内点 $t_*$ 取负最小值，且 $u''(t_*)\ge0$。但 $g(u(t_*))<0$，所以 $h(t_*)=-u''(t_*)+g(u(t_*))<0$，与 $h\ge0$ 矛盾。证明只保证解存在、唯一和非负，没有用 $T$ 的任何收缩条件，不能据此声称其逐步迭代收敛。
+
+</div>
+
+## 第八十七章
+
+<div data-mb-solution="ch87-ex01-answer" data-mb-for="ch87-ex01">
+
+矩阵分别为
+
+$$
+P=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad
+Q=\begin{pmatrix}9/25&12/25\\12/25&16/25\end{pmatrix},\qquad
+PQ=\begin{pmatrix}9/25&12/25\\0&0\end{pmatrix}.
+$$
+
+交集为零，$c=3/5$。也可直接计算 $(PQ)^n=(9/25)^{n-1}PQ$，故其范数为 $(9/25)^{n-1}\sqrt{(9/25)^2+(12/25)^2}=(3/5)^{2n-1}$。
+
+</div>
+
+<div data-mb-solution="ch87-ex02-answer" data-mb-for="ch87-ex02">
+
+若 $M\subset N$，则 $K=M$、$R=P$，且 $QP=P$，取伴随有 $PQ=P$。因为 $M_0=0$，按约定 $c=0$，第一个循环就已给交集投影。若 $M\ne0$，使用原子空间单位向量可在两边选同一向量，使原始内积模为一；这个一来自不需要改变的交集，不能读出收敛速度。
+
+</div>
+
+<div data-mb-solution="ch87-ex03-answer" data-mb-for="ch87-ex03">
+
+若 $PQx=x$，则 $\|x\|=\|PQx\|\le\|Qx\|\le\|x\|$。正交投影取等意味着被投影的向量已在其像内，所以从第二次取等得 $Qx=x$，再用 $PQx=x$ 得 $Px=x$。故 $x\in M\cap N$；反过来任意交集向量被两个投影保持，当然固定。整个证明只用正交投影的 Pythagoras 恒等式。
+
+</div>
+
+<div data-mb-solution="ch87-ex04-answer" data-mb-for="ch87-ex04">
+
+因为 $P,Q,R$ 自伴，有 $(QP)^n-R=((PQ)^n-R)^*$，算子与伴随的范数相同，所以误差范数仍为 $c^{2n-1}$。强收敛可交换 $M,N$ 后重复 87.2：正自伴算子 $QPQ$ 的固定点仍是交集，其幂强收敛到 $R$，且 $(QP)^n=(QPQ)^{n-1}QP$，故 $(QP)^n x\to Rx$。这里只是使用了对称的证明，不能仅由一个算子的强收敛就不加条件推断伴随也强收敛。
+
+</div>
+
+<div data-mb-solution="ch87-ex05-answer" data-mb-for="ch87-ex05">
+
+初值若为 $x=a e_1$，则 $\langle x,v\rangle=a\cos\theta$，而 87.4 给 $(PQ)^n x=a\cos^{2n}\theta\,e_1$。范数缩小因子就是 $\cos^{2n}\theta$；一般最坏初值是 $v\in N$，它与 $M$ 不一定重合。限制初值属于 $M$ 是更小的搜索范围，所以最坏因子略小，与全空间算子范数不矛盾。
+
+</div>
+
+## 第八十八章
+
+<div data-mb-solution="ch88-ex01-answer" data-mb-for="ch88-ex01">
+
+88.1 给 $\|u\|^2=\|m+n\|^2\ge(1-c)(\|m\|^2+\|n\|^2)$，从而
+
+$$
+\|m\|^2+\|n\|^2\le\frac{\|u\|^2}{1-c}.
+$$
+
+交集零使分解唯一；对两个分解相减，仍可应用同一不等式，于是它们的分量直和范数距离不超过 $(1-c)^{-1/2}$ 倍和向量距离。这给出分解对输入的统一 Lipschitz 依赖。
+
+</div>
+
+<div data-mb-solution="ch88-ex02-answer" data-mb-for="ch88-ex02">
+
+第 $j$ 块的竖直向量 $(0,1/j)$ 可以写为 $a_j e_1+b_j v_j$，其中 $b_j=1/(j\sin(1/j))$、$a_j=-b_j\cos(1/j)$。有限个块的这些系数可组成有限支序列，故每个截断属于 $M+N$。全向量若也在和空间，则按逐块分解的唯一性，所有 $b_j$ 必须组成平方可和序列；但 $\sin(1/j)\le1/j$ 使 $b_j\ge1$ 对所有 $j$，矛盾。截断误差的范数平方为 $\sum_{j>J}1/j^2\to0$，所以这正是一个非闭性的见证。
+
+</div>
+
+<div data-mb-solution="ch88-ex03-answer" data-mb-for="ch88-ex03">
+
+因 $RP=R$，有
+
+$$
+\|(I-Q)Px\|\le \|(I-Q)x\|+\|(I-Q)(Px-x)\|\le d_N+d_M.
+$$
+
+对已在 $M$ 内的 $Px$，应用 88.2 得 $\|Px-Rx\|\le(d_N+d_M)/\sqrt{1-c^2}$。现在 $x-Px\perp M$，而 $Px-Rx\in M$，故
+
+$$
+\|x-Rx\|^2=\|x-Px\|^2+\|Px-Rx\|^2
+\le d_M^2+\frac{(d_M+d_N)^2}{1-c^2}.
+$$
+
+左边就是原点 $x$ 到交集的距离平方，即所求。
+
+</div>
+
+<div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
+
+设 $u_j$ 只在第 $j$ 块为单位水平向量，故 $\|u_j\|=1$，并且 $K=0$，得到 $d(u_j,K)=1$。投向斜线的投影长度为 $\cos(1/j)$，所以 $d(u_j,N)=\sqrt{1-\cos^2(1/j)}=\sin(1/j)\to0$。若存在有限常数 $C$ 使 $d(x,K)\le C d(x,N)$ 对 $x\in M$ 成立，代入这些向量会要求 $1\le C\sin(1/j)$ 对任意 $j$ 成立，取极限矛盾。
+
+</div>
+
+<div data-mb-solution="ch88-ex05-answer" data-mb-for="ch88-ex05">
+
+若 $0<\theta\le\pi/2$，两线交集为零，$c=\cos\theta$。对水平单位向量，$d(e_1,K)=1$，$d(e_1,N)=\sin\theta$，所以 $d(e_1,N)/\sqrt{1-c^2}=\sin\theta/\sin\theta=1$，精确取等。夹角可以趋零时，这些仍与交集相距一的向量却能有任意小的另一条约束残差，因此仅凭一个固定的残差阈值，不能得到对所有这类问题统一有效的距离阈值。
+
+</div>
+
+## 第八十九章
+
+<div data-mb-solution="ch89-ex01-answer" data-mb-for="ch89-ex01">
+
+**解答。** 若 $x\ne0$，令 $u=x/\|x\|$，便有
+
+$$
+x=\frac{1+\|x\|}{2}u+\frac{1-\|x\|}{2}(-u).
+$$
+
+若 $x=0$，可用任意单位向量及其相反向量各占一半。因光滑模量的目标对 $x$ 和 $y$ 分别凸，先应用此分解于 $x$、再应用于 $y$，最大上界不超过仅取单位向量时的上确界。反向由球面包含于球显然成立。取单位向量 $x$ 与 $y=0$ 给目标值零，故 $\rho_X(t)\ge0$；对任意球内的 $x,y$，$\|x\pm ty\|\le1+t$，得 $\rho_X(t)\le t$。
+
+</div>
+
+<div data-mb-solution="ch89-ex02-answer" data-mb-for="ch89-ex02">
+
+**解答。** Hahn–Banach 表示给
+
+$$
+1+\rho_X(t)=\sup_{\substack{x,y\in B_X\\ f,g\in B_{X^*}}}
+\operatorname{Re}\left(\frac{f+g}{2}(x)+t\frac{f-g}{2}(y)\right).
+$$
+
+改换独立上确界顺序，先对 $x,y$ 取上确界，得到 $\sup_{f,g\in B_{X^*}}(\|(f+g)/2\|+t\|(f-g)/2\|)$。这里仅使用对偶范数由在原空间单位球上取上确界来定义的事实，并不要求所有双对偶向量来自原空间。因此固定 $\varepsilon=\|f-g\|$ 可得上界 $1+\sup_\varepsilon(t\varepsilon/2-\delta_{X^*}(\varepsilon))$；反方向对每个固定 $\varepsilon$ 取距离至少 $\varepsilon$ 的逼近凸模量下确界的泛函对即可。减一得所求公式。
+
+</div>
+
+<div data-mb-solution="ch89-ex03-answer" data-mb-for="ch89-ex03">
+
+**解答。** 平行四边形恒等式说明若 $x,y$ 在单位球内且距离至少 $\varepsilon$，则 $\|(x+y)/2\|^2+\|(x-y)/2\|^2\le1$，故中点范数至多 $\sqrt{1-\varepsilon^2/4}$。取两个单位向量 $u,v$ 满足实内积正交，令
+
+$$
+x=\sqrt{1-\varepsilon^2/4}\,u+(\varepsilon/2)v,\qquad
+y=\sqrt{1-\varepsilon^2/4}\,u-(\varepsilon/2)v.
+$$
+
+两者单位、距离恰为 $\varepsilon$，中点范数达到上述界，便得到凸模量精确公式。对于光滑模量，再由 Cauchy–Schwarz 和平行四边形恒等式，
+
+$$
+\frac{\|x+ty\|+\|x-ty\|}{2}
+\le\sqrt{\frac{\|x+ty\|^2+\|x-ty\|^2}{2}}
+\le\sqrt{1+t^2}.
+$$
+
+取实内积正交的单位向量 $x=u,y=v$，两范数均为 $\sqrt{1+t^2}$，所以光滑模量等于该值减一。
+
+</div>
+
+<div data-mb-solution="ch89-ex04-answer" data-mb-for="ch89-ex04">
+
+**解答。** 由对偶公式及扩大取值范围，
+
+$$
+\rho_{X^*}(t)\le\sup_{\varepsilon\ge0}(t\varepsilon/2-c\varepsilon^2)=\frac{t^2}{16c}.
+$$
+
+最大点为 $\varepsilon=t/(4c)$，扩大范围保证所得上界总合法。反向若 $\rho_X(t)\le Ct^2$，根据另一条公式 $\delta_{X^*}(\varepsilon)\ge t\varepsilon/2-Ct^2$ 对每个 $t\ge0$ 成立。取 $t=\varepsilon/(4C)$ 得 $\delta_{X^*}(\varepsilon)\ge\varepsilon^2/(16C)$。
+
+</div>
+
+<div data-mb-solution="ch89-ex05-answer" data-mb-for="ch89-ex05">
+
+**解答。** 在 $\ell^1_2$ 取 $x=(1,0),y=(0,1)$，两点的距离为二，中点的范数为一；在 $\ell^\infty_2$ 取 $x=(1,1),y=(1,-1)$，同样得到距离二与中点范数一。因此两者的凸模量在 $0\le\varepsilon\le2$ 恒为零。这两个实空间彼此对偶，故对任意 $t\ge0$，两个光滑模量都等于 $\sup_{0\le\varepsilon\le2}t\varepsilon/2=t$。它们既不一致凸也不一致光滑。
+
+</div>
+
+## 第九十章
+
+<div data-mb-solution="ch90-ex01-answer" data-mb-for="ch90-ex01">
+
+**解答。** 若 $\|x\|=1$，$\|j_x\|=j_x(x)=1$，则 $\|x+h\|\ge1+\operatorname{Re}j_x(h)$，$\|x-h\|\ge1-\operatorname{Re}j_x(h)$。对称和由定义不超过 $2+2\rho_X(\|h\|)$，减去后一条下界就得
+
+$$
+0\le\|x+h\|-1-\operatorname{Re}j_x(h)\le2\rho_X(\|h\|).
+$$
+
+若 $z=rx,\ r=\|z\|>0$，以 $h/r$ 代入单位点的不等式，再乘 $r$，得到
+
+$$
+0\le \|z+h\|-\|z\|-\operatorname{Re}j_x(h)
+\le2r\rho_X(\|h\|/r).
+$$
+
+一致光滑时该上界除以 $\|h\|$ 后趋于零，故是所需 Fréchet 余项。
+
+</div>
+
+<div data-mb-solution="ch90-ex02-answer" data-mb-for="ch90-ex02">
+
+**解答。** 若 $\operatorname{Re}j_1(h)=\operatorname{Re}j_2(h)$ 对所有 $h$ 成立，对 $ih$ 也成立。因复线性，$\operatorname{Re}j_k(ih)=-\operatorname{Im}j_k(h)$，所以虚部也相等，得到 $j_1=j_2$。单位向量处 90.1 的余项界使每个候选支持泛函都给同一个实 Fréchet 导数，因而满足此条件。若范数在零点有实线性导数 $D$，对任一非零 $v$，由 $t\downarrow0$ 的单向差商得 $D(v)=\|v\|$ 及 $D(-v)=\|v\|$。线性性要求 $D(-v)=-D(v)$，矛盾。因此零点不可微。
+
+</div>
+
+<div data-mb-solution="ch90-ex03-answer" data-mb-for="ch90-ex03">
+
+**解答。** 对单位向量 $v$，90.1 给
+
+$$
+\frac{\|x+tv\|-1-2\rho_X(t)}{t}\le\operatorname{Re}j_x(v)
+\le\frac{\|x+tv\|-1}{t}.
+$$
+
+对 $y$ 也有同样的区间。将 $x$ 的上界减去 $y$ 的下界，并用反三角不等式控制两个范数的差，便有 $\operatorname{Re}(j_x-j_y)(v)\le(d+2\rho_X(t))/t$。对所有单位 $v$ 取上确界等于泛函范数。若 $d>0$ 并取 $t=d^{1/q}$，则
+
+$$
+\|j_x-j_y\|\le(1+2C)d^{1-1/q}.
+$$
+
+$d=0$ 时两个支持泛函相同。这是一条直接的连续性界；利用对偶凸模量还可改善幂次。
+
+</div>
+
+<div data-mb-solution="ch90-ex04-answer" data-mb-for="ch90-ex04">
+
+**解答。** 上章给 $\delta_{X^*}(e)\ge e^2/(16C)$，所以
+
+$$
+\frac{e^2}{4C}\le ed,\qquad e=\|j_x-j_y\|,\quad d=\|x-y\|.
+$$
+
+若 $e>0$，得 $e\le4Cd$，$e=0$ 的情形亦成立。Hilbert 空间中 $\rho_H(t)=\sqrt{1+t^2}-1\le t^2/2$（实维数至少二时等式公式成立；任意 Hilbert 空间也有此上界），取 $C=1/2$ 得一般保证 $e\le2d$。而 Hilbert 的 Riesz 同构直接给精确值 $e=d$，说明这里的通用常数有损失。
+
+</div>
+
+<div data-mb-solution="ch90-ex05-answer" data-mb-for="ch90-ex05">
+
+**解答。** 对 $t>0$，$x+tv=(1+t,1-t)$，因此范数为 $1+t$；$x-tv$ 交换两坐标，范数相同。所以所求对称增量为 $t$。因 $x,v$ 均是单位向量，$\rho_X(t)\ge t$，与一般上界合用得等于 $t$。该值除以 $t$ 恒为一，故空间不一致光滑。沿实参数 $s$，$\|x+sv\|=1+|s|$，在零点没有双侧的一维导数，更不可能存在 $X$ 上的 Fréchet 导数。
+
+</div>
+
+## 第九十一章
+
+<div data-mb-solution="ch91-ex01-answer" data-mb-for="ch91-ex01">
+
+**解答。** 对任意 $x$，$\|T(x)\|=|\varphi(x)|\|y\|\le\|\varphi\|\|y\|\|x\|$，因此 $\|T\|\le\|\varphi\|\|y\|$。反向由泛函范数是单位球上的上确界，对任意 $\epsilon>0$ 存在 $\|x_\epsilon\|\le1$ 使 $|\varphi(x_\epsilon)|>\|\varphi\|-\epsilon$（若 $\varphi=0$ 结论显然）。因此 $\|T\|\ge(\|\varphi\|-\epsilon)\|y\|$，令 $\epsilon\downarrow0$ 得精确等式。这个证明没有要求泛函范数实际达到。
+
+</div>
+
+<div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
+
+**解答。** 对每个非零的 $\varphi(d_j)$，选择模为一的标量 $\lambda_j$ 使 $\lambda_j\varphi(d_j)=|\varphi(d_j)|$；若该值为零，随意选 $\lambda_j=1$。支撑两两不交，所以任意一点至多一个 $d_j$ 非零，从而
+
+$$
+\left\|\sum_j\lambda_j d_j\right\|_\infty\le\max_j\|d_j\|_\infty\le2.
+$$
+
+因此 $\sum_j|\varphi(d_j)|=|\varphi(\sum_j\lambda_j d_j)|\le2\|\varphi\|$。这个界不随扰动个数增长，是选择那些对全局泛函影响很小的局部修改的关键。
+
+</div>
+
+<div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
+
+**解答。** 取 $0<\epsilon<\min(\|\varphi\|,\|y\|)$。由上一题，存在 $j$ 使 $|\varphi(d_j)|\le2\|\varphi\|/N$。因 $x_j(t_j)=y(t_j)/|y(t_j)|$，写出
+
+$$
+\begin{aligned}
+\|x_j+T x_j\|_\infty
+&\ge\left|1+\varphi(x_j)|y(t_j)|\right|\\
+&\ge1+\varphi(x)|y(t_j)|-|\varphi(d_j)|\,|y(t_j)|\\
+&\ge 1+(\|\varphi\|-\epsilon)(\|y\|-\epsilon)
+-\frac{2\|\varphi\|\|y\|}{N}.
+\end{aligned}
+$$
+
+其中 $\varphi(x)$ 已经是非负实数。先把 $N$ 选得充分大以控制最后一项，再把 $\epsilon$ 选小以控制中间乘积与 $\|\varphi\|\|y\|$ 的差，得到 $\|I+T\|\ge1+\|\varphi\|\|y\|$。结合范数三角不等式即得等式。
+
+</div>
+
+<div data-mb-solution="ch91-ex04-answer" data-mb-for="ch91-ex04">
+
+**解答。** 对正测度集 $A$，无原子性意味着存在可测子集 $B$，使 $0<\mu(B)<\mu(A)$。于是 $B$ 与 $A\setminus B$ 都有正测度，挑测度较小的一份，其测度不超过 $\mu(A)/2$。反复在所选集合内做同样的选择，经 $n$ 轮得到正测度集 $E_n$，其测度至多 $2^{-n}\mu(A)$。有限测度保证这些值趋零。$L^1$ 函数的积分对测度绝对连续，给任意 $\epsilon>0$ 的某个 $\delta>0$ 使 $\mu(E)<\delta$ 蕴含 $\int_E|y|<\epsilon$。在 91.3 中对正测度高值集 $U$ 作上述选择，即找到同时满足两项要求的 $E$。
+
+</div>
+
+<div data-mb-solution="ch91-ex05-answer" data-mb-for="ch91-ex05">
+
+**解答。** $C(\{1,2\})$ 按坐标识别为 $\ell^\infty_2$，选择第一个点作孤立点，得到
+
+$$
+T=\begin{pmatrix}-1&0\\0&0\end{pmatrix},\qquad
+I+T=\begin{pmatrix}0&0\\0&1\end{pmatrix}.
+$$
+
+在最大范数下，它们的算子范数都为一，所以 $\|I+T\|=1\ne2=1+\|T\|$。若 $A$ 是有限测度空间的正测度原子，$L^1$ 函数在其上几乎处处为某个常数，因而 $f\mapsto-1_Af$ 的值域恰为 $\operatorname{span}\{1_A\}$，是秩一。作用在归一化 $1_A$ 上得范数至少一，普遍的积分界给范数至多一；$I+T$ 只保留补集，范数至多一。这同样破坏 Daugavet 等式。
+
+</div>
+
+## 第九十二章
+
+<div data-mb-solution="ch92-ex01-answer" data-mb-for="ch92-ex01">
+
+**解答。** 给定单位 $x$、单位泛函 $\varphi$ 及切片厚度 $\delta>0$，取 $T(y)=\varphi(y)x$，它范数为一。对 $\eta<\min(\delta,\epsilon/2)$，等式 $\|I+T\|=2$ 使我们可选 $y\in B_X$ 满足 $\|y+\varphi(y)x\|>2-\eta$，从而 $|\varphi(y)|>1-\eta>0$。若在复空间中，令 $\lambda=\overline{\varphi(y)}/|\varphi(y)|$，以 $\lambda y$ 替换 $y$。线性性使 $\lambda(y+\varphi(y)x)$ 的范数不变，而新的 $\varphi(y)=|\varphi(y)|$ 为正实数。因此 $y$ 在指定切片里，并且 $\|y+x\|\ge\|y+\varphi(y)x\|-(1-\varphi(y))>2-2\eta>2-\epsilon$。实空间可用符号承担同一作用。
+
+</div>
+
+<div data-mb-solution="ch92-ex02-answer" data-mb-for="ch92-ex02">
+
+**解答。** 因 $|\varphi(y)|\le1$ 且 $\operatorname{Re}\varphi(y)>1-\delta$，
+
+$$
+|\varphi(y)-1|^2=|\varphi(y)|^2+1-2\operatorname{Re}\varphi(y)<2\delta.
+$$
+
+由 Hahn–Banach 选择 $\|\psi\|=1$ 且 $\operatorname{Re}\psi(x+y)=\|x+y\|>2-\eta$。而两项分别不超过一，所以各项必须大于 $1-\eta$。对 $\tau\ge0$ 得 $\|y+\tau x\|\ge\operatorname{Re}\psi(y+\tau x)>(1+\tau)(1-\eta)$，再由三角不等式
+
+$$
+\|y+\tau\varphi(y)x\|\ge\|y+\tau x\|-\tau|\varphi(y)-1|
+>(1+\tau)(1-\eta)-\tau\sqrt{2\delta}.
+$$
+
+令两个参数趋零，就可推出秩一算子的范数等式。
+
+</div>
+
+<div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
+
+**解答。** 对 $\|u\|=1$ 与 $y\in B_H$，若 $\operatorname{Re}\langle y,u\rangle>1-\delta$，则
+
+$$
+\|y-u\|^2=\|y\|^2+1-2\operatorname{Re}\langle y,u\rangle<2\delta.
+$$
+
+同一切片中的任意 $y,z$ 均距 $u$ 不超过 $\sqrt{2\delta}$，故 $\|y-z\|\le2\sqrt{2\delta}$。取上确界得所需直径界。它随 $\delta\downarrow0$ 趋零，和 Daugavet 空间的每个切片直径恒等于二相反。
+
+</div>
+
+<div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
+
+**解答。** 设支撑两两不交且 $\|d_j\|_\infty\le M$。与 91.5 第二题相同，对任意连续泛函 $\varphi$，所有有限前缀的和 $\sum_{j=1}^N|\varphi(d_j)|\le M\|\varphi\|$，所以 $\varphi(d_j)\to0$。这正是 $d_j$ 弱收敛到零。若 $T$ 紧但 $\|Td_j\|$ 不趋零，则存在范数至少某个固定正数的子列。因 $d_j$ 有界，紧性给这一子列的范数收敛子列，极限记为 $v$。对任意泛函 $\psi$，$\psi(Td_j)=(T^*\psi)(d_j)\to0$，故子列范数极限满足 $\psi(v)=0$ 对所有 $\psi$ 成立，由 Hahn–Banach 得 $v=0$，与子列范数有正下界矛盾。
+
+</div>
+
+<div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
+
+**解答。** 对给定 $\eta>0$，紧性保证 $T(B_X)$ 存在有限的 $\eta/2$ 网 $g_1,\ldots,g_k\in L^1$。对每个 $g_j$ 的积分绝对连续性，选择 $\delta_j>0$ 使 $\mu(E)<\delta_j$ 时 $\int_E|g_j|<\eta/2$。取 $\delta_0=\min_j\delta_j>0$。对任意单位球中的 $f$，可取某个网点满足 $\|Tf-g_j\|_1<\eta/2$，从而 $\int_E|Tf|\le\|Tf-g_j\|_1+\int_E|g_j|<\eta$。若再选择单位 $L^1$ 函数 $f$ 支撑于这样的 $E$ 且使 $\|Tf\|_1$ 接近 $\|T\|$，则按集合内外分开估计，
+
+$$
+\|f+Tf\|_1\ge1+\|Tf\|_1-2\int_E|Tf|
+>1+\|Tf\|_1-2\eta.
+$$
+
+这使集中在 $E$ 上的单位输入不会与紧算子的输出发生大量重叠抵消。无原子性与对偶泛函提供了这样的 $f$ 的具体选择。
+
+</div>
+
+## 第九十三章
+
+<div data-mb-solution="ch93-ex01-answer" data-mb-for="ch93-ex01">
+
+**解答。** 在该构造中 $\theta=\varphi+\psi$ 满足 $2-\gamma/2<\|\theta\|\le2$，其中 $0<\gamma<1/2$。故
+
+$$
+0<1-\frac{2-\gamma}{\|\theta\|}<1.
+$$
+
+并且 $\operatorname{Re}(\theta/\|\theta\|)(y)> (2-\gamma)/\|\theta\|$ 等价于 $\operatorname{Re}\theta(y)>2-\gamma$。因此确是定义中的切片。$u$ 的实部值超过 $2-\gamma/2$，故新切片非空。对其中 $y$，$\operatorname{Re}\varphi(y)$ 与 $\operatorname{Re}\psi(y)$ 各至多一，所以各自均大于 $1-\gamma$；前一个保证在原切片中，后一个与 $\operatorname{Re}\psi(x)>1-\gamma/4$ 相加，给出 $\|x+y\|>2-5\gamma/4>2-\varepsilon$。
+
+</div>
+
+<div data-mb-solution="ch93-ex02-answer" data-mb-for="ch93-ex02">
+
+**解答。** 最终切片可写成 $S(\omega,\delta')$，其中 $\|\omega\|=1$、$0<\delta'<1$。任取其中 $v$，则 $\operatorname{Re}\omega(v)>1-\delta'>0$，从而 $v\ne0$。又 $\|v\|\le1$，故
+
+$$
+\operatorname{Re}\omega(v/\|v\|)=\frac{\operatorname{Re}\omega(v)}{\|v\|}\ge\operatorname{Re}\omega(v)>1-\delta'.
+$$
+
+归一化后仍在最终切片中，所有先前建立的全体点性质均继承。若只分别选点，得到的逻辑陈述是对每个 $j$ 存在一个 $v_j$ 满足第 $j$ 条性质，不能推出存在同一个 $v$ 对全部 $j$ 成立。逐次取非空子切片并使其全体点满足性质，正是避免交换这两个量词的办法。
+
+</div>
+
+<div data-mb-solution="ch93-ex03-answer" data-mb-for="ch93-ex03">
+
+**解答。** 对固定 $u\in S_E$，选单位支持泛函 $\xi$ 使 $\operatorname{Re}\xi(u+y)=\|u+y\|>2-\varepsilon$，则两项各超过 $1-\varepsilon$。因此对 $t\ge0$，
+
+$$
+\|tu+y\|\ge t\operatorname{Re}\xi(u)+\operatorname{Re}\xi(y)
+>(1-\varepsilon)(t+1).
+$$
+
+对 $x\ne0$、$\lambda\ne0$，置 $t=\|x\|/|\lambda|$ 与 $u=x/(\lambda t)$，则 $u\in S_E$，无论标量域实或复，恒有 $x+\lambda y=\lambda(tu+y)$。于是 $\|x+\lambda y\|\ge(1-\varepsilon)(\|x\|+|\lambda|)$。若 $x=0$ 或 $\lambda=0$，利用 $\|y\|=1$ 即得同一结论。
+
+</div>
+
+<div data-mb-solution="ch93-ex04-answer" data-mb-for="ch93-ex04">
+
+**解答。** 写 $q=1-\eta\in(0,1)$。第一步取单位 $v_1$，第二步以 $\operatorname{span}\{v_1\}$ 为旧空间，给 $\|c_1v_1+c_2v_2\|\ge q(|c_1|+|c_2|)$。第三步以 $\operatorname{span}\{v_1,v_2\}$ 为旧空间，得到
+
+$$
+\left\|\sum_{j=1}^3c_jv_j\right\|\ge q(q(|c_1|+|c_2|)+|c_3|)
+\ge q^2\sum_{j=1}^3|c_j|.
+$$
+
+归纳假设前 $N-1$ 个向量的下界为 $q^{N-2}\sum_{j=1}^{N-1}|c_j|$，则下一步给 $q^{N-1}\sum_{j=1}^{N-1}|c_j|+q|c_N|$，因 $q\ge q^{N-1}$（$N\ge2$），所需一般下界成立。所有上界则由三角不等式不超过 $\sum_j|c_j|$，所以在较小 $\eta$ 下有限向量组接近 $\ell^1$ 几何。
+
+</div>
+
+<div data-mb-solution="ch93-ex05-answer" data-mb-for="ch93-ex05">
+
+**解答。** 依次从原三切片再重复一次，共取六个向量。以三个权重和其相反数作为系数，系数绝对值的和为二，因此构造的组合点之差满足
+
+$$
+\|\varphi-\psi\|\ge2(99/100)^5
+=\frac{2\cdot99^5}{100^5}=1.9019800998.
+$$
+
+为避免把这一个具体下界误认为直径恰等于它，可对任意越来越小的正 $\eta$ 重复构造。距离下界 $2(1-\eta)^5$ 趋于二，而凸组合包含在单位球中，其直径至多二，故上确界为二。这个结论不需要同一对点适用于所有 $\eta$。
+
+</div>
+
+## 第九十四章
+
+<div data-mb-solution="ch94-ex01-answer" data-mb-for="ch94-ex01">
+
+**解答。** 对切片 $S^*(x_1,\delta_1)$、$S^*(x_2,\delta_2)$，取 $0<\eta<\min\{\delta_1,\delta_2\}$，在 $E=\operatorname{span}\{x_1,x_2\}$ 上应用八面体条件以误差 $\eta/2$ 选单位 $y$。于是 $\|x_i\pm y\|\ge2-\eta$。取单位泛函 $\varphi_i$、$\psi_i$ 分别支持 $x_i+y$、$x_i-y$，得到 $\operatorname{Re}\varphi_i(x_i),\operatorname{Re}\psi_i(x_i)\ge1-\eta$，且 $\operatorname{Re}\varphi_i(y)\ge1-\eta$、$\operatorname{Re}\psi_i(y)\le-1+\eta$。所以
+
+$$
+\varphi=s\varphi_1+(1-s)\varphi_2,\qquad
+\psi=s\psi_1+(1-s)\psi_2
+$$
+
+均在给定凸组合中，并且 $\|\varphi-\psi\|\ge\operatorname{Re}(\varphi-\psi)(y)\ge s(2-2\eta)+(1-s)(2-2\eta)=2-2\eta$。任取 $\eta\downarrow0$，结合所有点都在对偶单位球，直径即为二。
+
+</div>
+
+<div data-mb-solution="ch94-ex02-answer" data-mb-for="ch94-ex02">
+
+**解答。** 写 $\varphi=\sum_i\beta_i\varphi_i$、$\psi=\sum_i\beta_i\psi_i$，各分量位于相应切片。由题设与 $\sum_i\beta_i=1$，
+
+$$
+\sum_i\beta_i\bigl(2-\operatorname{Re}(\varphi_i-\psi_i)(y)\bigr)<\tau.
+$$
+
+因 $y$ 单位且分量泛函均在单位球内，每个括号都非负。故逐个有 $2-\operatorname{Re}(\varphi_i-\psi_i)(y)<\tau/\beta_i$，得所求。要使全部方向的损失不超过某个小数，应该选整体误差 $\tau$ 正比于最小权重，而不能忽略权重大小。若某权重为零，则这一项无法从总体差值控制，这就是题设要求正权重的理由。
+
+</div>
+
+<div data-mb-solution="ch94-ex03-answer" data-mb-for="ch94-ex03">
+
+**解答。** 对非零有限维 $E$，给定 $\varepsilon\in(0,1)$，取 $S_E$ 中有限 $\varepsilon/4$ 网 $u_1,\ldots,u_m$。对每个 $u_k\in\ell^1$，坐标趋于零，故可取共同的 $J$，使 $j\ge J$ 时所有 $|(u_k)_j|<\varepsilon/4$。对任意 $x\in S_E$，选满足 $\|x-u_k\|_1\le\varepsilon/4$ 的网点，得
+
+$$
+|x_j|\le|x_j-(u_k)_j|+|(u_k)_j|
+\le\|x-u_k\|_1+|(u_k)_j|\le\varepsilon/2.
+$$
+
+由齐次性，对一般 $x\in E$，$|x_j|\le(\varepsilon/2)\|x\|_1$。取 $y=e_j$，则
+
+$$
+\|x+\lambda y\|_1=\|x\|_1-|x_j|+|x_j+\lambda|
+\ge(1-\varepsilon)\|x\|_1+|\lambda|
+\ge(1-\varepsilon)(\|x\|_1+|\lambda|).
+$$
+
+对零子空间任取单位坐标向量就足够。于是八面体范数的所有量词都得到验证。
+
+</div>
+
+<div data-mb-solution="ch94-ex04-answer" data-mb-for="ch94-ex04">
+
+**解答。** 在 $c_0^*=\ell^1$ 中，切片由 $\operatorname{Re}\varphi_1>31/32$ 定义。因 $\|\varphi\|_1\le1$，有 $|\varphi_1|\le1$ 和
+
+$$
+|\varphi_1-1|^2\le2-2\operatorname{Re}\varphi_1<1/16,\qquad
+\sum_{j\ne1}|\varphi_j|\le1-|\varphi_1|<1/32.
+$$
+
+于是到 $e_1$ 的 $\ell^1$ 距离小于 $1/4+1/32=9/32$。任意两切片点的距离小于 $9/16$，直径上确界至多 $9/16<2$。弱星强直径二性质包含单个切片的情形，故它在这里失败。由 94.1 的对偶定理，原空间 $c_0$ 不具有八面体范数。
+
+</div>
+
+<div data-mb-solution="ch94-ex05-answer" data-mb-for="ch94-ex05">
+
+**解答。** 设 $u$ 为 Hilbert 空间中的一个单位向量，取 $E=\operatorname{span}\{u\}$。对任一个单位向量 $y$，平行四边形恒等式给
+
+$$
+\|u+y\|^2+\|u-y\|^2=2\|u\|^2+2\|y\|^2=4.
+$$
+
+所以两项范数中至少一个不超过 $\sqrt2$。若八面体性质成立，选 $0<\varepsilon<1-\sqrt2/2$，则应存在某个 $y$ 使两者均不小于 $2(1-\varepsilon)>\sqrt2$，矛盾。因此范数不是八面体的；由对偶定理，对偶球的弱星强直径二性质也失败。这里不需要假设维数大于一，任何非零 Hilbert 空间均成立。
+
+</div>
+
+## 第九十五章
+
+<div data-mb-solution="ch95-ex01-answer" data-mb-for="ch95-ex01">
+
+**解答。** 设 $J(x)=\{\varphi\}$，对固定 $h$、充分小 $t>0$，选 $x+th$ 的单位支持泛函 $\varphi_t$。用 $\|x+th\|\ge1-t\|h\|$ 得 $\operatorname{Re}\varphi_t(x)\ge1-2t\|h\|$，并有
+
+$$
+\operatorname{Re}\varphi(h)\le\frac{\|x+th\|-1}{t}\le\operatorname{Re}\varphi_t(h).
+$$
+
+若右侧不趋于 $\operatorname{Re}\varphi(h)$，取一条沿 $t_j\downarrow0$ 的反例序列。在 $\operatorname{span}_{\mathbb K}\{x,h\}$ 的对偶单位球内取限制泛函的收敛子列，极限在 $x$ 的实值为一且范数至多一，用 Hahn–Banach 延拓成 $J(x)$ 的元素。由于唯一性，这个延拓就是 $\varphi$，导致限制在 $h$ 的实值趋于 $\operatorname{Re}\varphi(h)$，矛盾。因而正向差商极限成立，再用方向 $-h$ 得负向极限。复情形的 Banach 范数是实值函数，所以 $D(h)=\operatorname{Re}\varphi(h)$ 是底层实空间上的连续实线性泛函，完全满足定义；它并不是一个非零复线性实值导数。
+
+</div>
+
+<div data-mb-solution="ch95-ex02-answer" data-mb-for="ch95-ex02">
+
+**解答。** 若 Fréchet 可微，按 95.1 其导数为唯一支持泛函 $\varphi$ 的实部。给定 $\eta>0$，先选固定的小步长 $t>0$，由统一余项得到 $\|x+tv\|\le1+t\operatorname{Re}\varphi(v)+\eta t$ 对任意单位 $v$ 成立。任取 $\psi\in U_\delta(x)$，利用
+
+$$
+1-\delta+t\operatorname{Re}\psi(v)<\operatorname{Re}\psi(x+tv)\le\|x+tv\|,
+$$
+
+可得 $\|\psi-\varphi\|\le\eta+\delta/t$（通过改变单位测试向量的相位使其差泛函取值实且非负）。故切片直径不超过 $2(\eta+\delta/t)$。对已选的 $t$ 再取 $0<\delta<\eta t$，便得直径小于 $4\eta$。$\eta$ 可任意小，所以成立。关键在于步长 $t$ 对球面方向统一且先固定，随后切片厚度才趋零。
+
+</div>
+
+<div data-mb-solution="ch95-ex03-answer" data-mb-for="ch95-ex03">
+
+**解答。** 若切片直径趋零，则对任意满足近似取等的两序列及任意固定薄切片，两序列的尾部同时落入该切片，范数差便由该切片直径控制。反之，若直径不能趋零，则存在 $\delta_n\downarrow0$、$\epsilon>0$ 及 $\varphi_n,\psi_n\in U_{\delta_n}(x)$ 满足 $\|\varphi_n-\psi_n\|>\epsilon$，两列却均近似取等，违反序列条件。
+
+由于支持泛函全在任何切片内，直径趋零意味着唯一的 $\varphi$。对小的非零 $h$，取 $\psi_h$ 支持 $x+h$，有 $\operatorname{Re}\psi_h(x)\ge1-2\|h\|$，因此 $\psi_h,\varphi\in U_{3\|h\|}(x)$。支持泛函的下界及 $\|\psi_h\|=1$ 给
+
+$$
+0\le\|x+h\|-1-\operatorname{Re}\varphi(h)
+=\operatorname{Re}\psi_h(x)-1+\operatorname{Re}(\psi_h-\varphi)(h)
+\le\|h\|\operatorname{diam}U_{3\|h\|}(x).
+$$
+
+右侧是 $o(\|h\|)$，因此得到 Fréchet 可微。
+
+</div>
+
+<div data-mb-solution="ch95-ex04-answer" data-mb-for="ch95-ex04">
+
+**解答。** 取 $x=e_1$。若 $\|h\|_\infty<1/2$，其余坐标的模不超过 $\|h\|_\infty$，而 $|1+h_1|\ge1-\|h\|_\infty>\|h\|_\infty$，所以 $\|e_1+h\|_\infty=|1+h_1|$。它在实情形局部为 $1+h_1$，在复情形为 $1+\operatorname{Re}h_1+O(|h_1|^2)$，因此导数均可写作 $D(h)=\operatorname{Re}h_1$。反例取 $x=e_1+e_2$，其无穷范数为一。两个坐标泛函 $h\mapsto h_1$、$h\mapsto h_2$ 都以单位范数在 $x$ 取值一，且彼此不同。由唯一性判据，它不 Gâteaux 可微。
+
+</div>
+
+<div data-mb-solution="ch95-ex05-answer" data-mb-for="ch95-ex05">
+
+**解答。** 所给实向量在 $\ell^1$ 中，范数一，且各坐标严格正。若 $\varphi\in B_{\ell^\infty}$ 取等，则
+
+$$
+1=\sum_{j\ge1}2^{-j}\varphi_j\le\sum_{j\ge1}2^{-j}=1.
+$$
+
+每项的差 $2^{-j}(1-\varphi_j)$ 非负，所以每个 $\varphi_j=1$，支持泛函唯一。由 Gâteaux 判据，导数为 $D(h)=\sum_{j\ge1}h_j$。然而取 $h^{(j)}=-2^{1-j}e_j$，则 $\|h^{(j)}\|_1=2^{1-j}\to0$，$\|x+h^{(j)}\|_1=1$（仅改变该正坐标的符号），且 $D(h^{(j)})=-2^{1-j}$。故
+
+$$
+\frac{\|x+h^{(j)}\|_1-\|x\|_1-D(h^{(j)})}{\|h^{(j)}\|_1}=1
+$$
+
+对所有 $j$ 成立。余项不满足 Fréchet 条件，这说明每个方向的极限存在不足以控制变化的方向序列。
+
+</div>
+
+## 第九十六章
+
+<div data-mb-solution="ch96-ex01-answer" data-mb-for="ch96-ex01">
+
+**解答。** 对每个 $n\ge2$，取 $y_n\in S(\varphi,1/n)$，因为 $\|\varphi\|=1$，切片非空。任给 $\varepsilon>0$，取 $m$ 使 $\operatorname{diam}S(\varphi,1/m)<\varepsilon$。当 $n,k\ge m$，两个点都在该切片内，故 $\|y_n-y_k\|<\varepsilon$，于是序列 Cauchy。由完备性和闭单位球得极限 $x\in B_X$，且连续性给 $\operatorname{Re}\varphi(x)=1$。任意另一近似取等序列 $z_n$ 最终也在上述切片内，而 $x$ 在所有切片内，故 $z_n\to x$，即强暴露。若 $x=(v+w)/2$、$v,w\in B_X$，两者的泛函实部均不超过一且平均为一，故均取值一；由强暴露应用于常值序列得 $v=w=x$。因此 $x$ 是极点。
+
+</div>
+
+<div data-mb-solution="ch96-ex02-answer" data-mb-for="ch96-ex02">
+
+**解答。** 在 $X^*$ 上应用 Šmulian 引理，对偶球 $B_{X^{**}}$ 的切片 $V_\delta(\varphi)$ 的直径趋零。标准嵌入 $J$ 是等距的，且 $\operatorname{Re}J(y)(\varphi)=\operatorname{Re}\varphi(y)$，故
+
+$$
+\operatorname{diam}_{X}S(\varphi,\delta)
+=\operatorname{diam}_{X^{**}}J(S(\varphi,\delta))
+\le\operatorname{diam}_{X^{**}}V_\delta(\varphi)\to0.
+$$
+
+如前题在越来越薄的原球切片中选点，由 $X$ 本身完备得到单位向量 $x$ 并证强暴露。这里不需要整个双对偶都由 $X$ 表示，只需要等距嵌入让近似支持切片的直径估计传回原空间，再以原空间完备性保证取到极限。$J(x)$ 是 $\varphi$ 的唯一支持泛函，故对偶范数导数为 $h\mapsto\operatorname{Re}h(x)$。
+
+</div>
+
+<div data-mb-solution="ch96-ex03-answer" data-mb-for="ch96-ex03">
+
+**解答。** 设 $\varphi$ 强暴露 $x$。对任意小 $h\ne0$，选择 $y_h\in B_X$ 使 $\operatorname{Re}(\varphi+h)(y_h)>\|\varphi+h\|-\|h\|^2$；这是对偶单位范数的上确界定义所保证的近似取等，而非假设取到最大值。这样
+
+$$
+\operatorname{Re}\varphi(y_h)>\|\varphi+h\|-\|h\|^2-\|h\|
+\ge1-2\|h\|-\|h\|^2.
+$$
+
+由强暴露，$\|y_h-x\|\to0$；若不统一成立，可取一列 $h_n\to0$ 使距离不趋零，与近似取等序列条件矛盾。又下界 $\|\varphi+h\|\ge1+\operatorname{Re}h(x)$ 来自测试 $x$。上界由近似取等及 $\operatorname{Re}\varphi(y_h)\le1$ 得
+
+$$
+0\le\|\varphi+h\|-1-\operatorname{Re}h(x)
+\le\operatorname{Re}h(y_h-x)+\|h\|^2
+\le\|h\|\|y_h-x\|+\|h\|^2.
+$$
+
+最后除以 $\|h\|$，得 Fréchet 可微。
+
+</div>
+
+<div data-mb-solution="ch96-ex04-answer" data-mb-for="ch96-ex04">
+
+**解答。** 在 Hilbert 空间，若 $\|x\|=\|y_n\|=1$ 且 $\|x+y_n\|\to2$，平行四边形恒等式给
+
+$$
+\|x-y_n\|^2=4-\|x+y_n\|^2\to0,
+$$
+
+故具有 LUR。在 $\ell^1$，$e_1$ 被坐标泛函 $\varphi(y)=y_1$ 强暴露：当 $\operatorname{Re}y_1>1-\delta$，有 $|y_1-1|\le\sqrt{2\delta}$、$\sum_{j>1}|y_j|<\delta$，因而 $\|y-e_1\|_1\to0$。但是取固定序列 $y_n=e_2$，有 $\|e_1+y_n\|_1=2$，而 $\|e_1-y_n\|_1=2$ 不趋零，说明范数在 $e_1$ 处没有 LUR。强暴露一个点只约束给定泛函的近似取等序列，LUR 则约束所有与该点相加后几乎无抵消的单位向量，后者更强。
+
+</div>
+
+<div data-mb-solution="ch96-ex05-answer" data-mb-for="ch96-ex05">
+
+**解答。** 泛函 $\varphi$ 的 $\ell^1$ 范数为一。对给定 $\delta>0$，选 $N$ 使 $2^{-N}+2^{-(N+1)}<\delta$。令 $y^+,y^-$ 的头 $N$ 个坐标均为一，第 $N+1$ 个坐标分别取一和负一，其余为零。两者都在 $c_0$ 单位球中，
+
+$$
+\varphi(y^+)=1-2^{-N}+2^{-(N+1)},\qquad
+\varphi(y^-)=1-2^{-N}-2^{-(N+1)}>1-\delta.
+$$
+
+而 $\|y^+-y^-\|_\infty=2$，故每个此类切片直径为二，不能强暴露一点。由 96.2，对偶空间 $\ell^1$ 的范数在 $\varphi$ 处不是 Fréchet 可微。但把 $\varphi$ 看成 $\ell^1$ 元素 $(2^{-j})_{j\ge1}$，所有坐标非零，上一章判据证明其 Gâteaux 可微，导数是 $h\mapsto\operatorname{Re}\sum_{j\ge1}h_j$ 对 $h\in\ell^1$。两种可微性确实不同。
+
+</div>
+
+## 第九十七章
+
+<div data-mb-solution="ch97-ex01-answer" data-mb-for="ch97-ex01">
+
+**解答。** 由格三角不等式，$|x|\le|x-y|+|y|$，交换 $x,y$ 后同样有 $|y|\le|x-y|+|x|$。所以 $-|x-y|\le|x|-|y|\le|x-y|$，取格模即得 $\big||x|-|y|\big|\le|x-y|$。用范数的序相容性得到 $\||x|-|y|\|\le\|x-y\|$，即格模是 Lipschitz 常数为一的映射。若 $x_n\ge0$ 且 $x_n\to x$，则 $|x|=\lim_n|x_n|=\lim_nx_n=x$，故 $x\ge0$，证明正锥闭。
+
+</div>
+
+<div data-mb-solution="ch97-ex02-answer" data-mb-for="ch97-ex02">
+
+**解答。** 所给 $|y|\le u+v$ 等价于 $-u-v\le y\le u+v$。因为 $-u\le u$，故 $y_1=(y\wedge u)\vee(-u)$ 满足 $-u\le y_1\le u$。另一方面，$y-v\le u$ 且 $y-v\le y$，所以 $y-v\le y\wedge u\le y_1$；$y+v\ge-u$ 且 $y+v\ge y\wedge u$，故 $y+v\ge y_1$。令 $y_2=y-y_1$，得到 $-v\le y_2\le v$。反过来任意 $-u\le y_1\le u$、$-v\le y_2\le v$ 都满足 $-u-v\le y_1+y_2\le u+v$。两包含关系合起来即为所求。若进一步 $y\ge0$，则 $y\wedge u\ge0$，上述截断可简化为 $y_1=y\wedge u$，从而 $0\le y_2\le v$。
+
+</div>
+
+<div data-mb-solution="ch97-ex03-answer" data-mb-for="ch97-ex03">
+
+**解答。** 正性意味着保持序，故 $-|x|\le x\le|x|$ 推出 $-T|x|\le Tx\le T|x|$，进而 $|Tx|\le T|x|$ 与 $\|Tx\|\le\|T|x|\|$。由于 $\||x|\|=\|x\|$，全单位球上与正单位球上的范数上确界相等，哪怕暂允许它们为无穷。若该上确界无穷，取 $x_n\ge0$、$\|x_n\|\le 2^{-n}$ 而 $\|Tx_n\|\ge n$。$\sum_n x_n$ 绝对收敛于 $x$，且对每个固定 $n$，$x-x_n$ 是有限正和的范数极限，故为正。于是 $Tx\ge Tx_n\ge0$，所以 $\|Tx\|\ge n$ 对每个 $n$ 成立，这与 $Tx\in Y$ 有有限范数矛盾。可见算子有界。整个论证只对已存在的向量使用线性与正性，没有假设 $T(\sum x_n)=\sum Tx_n$，因此线性及保序性已经推出有界性，论证未预设 $T$ 连续。
+
+</div>
+
+<div data-mb-solution="ch97-ex04-answer" data-mb-for="ch97-ex04">
+
+**解答。** 记正锥上的 $F(x)=\sup_{|y|\le x} f(y)$。序区间中心对称，所以 $F(x)=\sup_{|y|\le x}|f(y)|$ 且 $0\le F(x)\le\|f\|\|x\|$。题二的区间恒等式把 $u+v$ 的约束变为两个独立约束；取上确界得 $F(u+v)\le F(u)+F(v)$。反向分别取两个泛函值距离各自上确界小于 $\varepsilon$ 的元素，相加再令 $\varepsilon\downarrow0$，即得等号。正齐次性由序区间缩放得到。对 $x=u-v$ 定义 $F(x)=F(u)-F(v)$：若还有 $x=u'-v'$，则 $u+v'=u'+v$，故定义与选取无关。把不同向量的正分解相加得到可加性，正缩放与交换 $u,v$ 分别处理非负与负标量，因而是线性泛函。它为正，从 $-|x|\le x\le|x|$ 得 $|F(x)|\le F(|x|)\le\|f\|\|x\|$，所以连续。
+
+对于 $x\ge0$，$F(x)\ge\pm f(x)$。若 $g\in X^*$ 是 $\pm f$ 的公共上界，则在正锥上 $g\ge0$；若 $|y|\le x$，有 $f(y)\le g(y^+)+g(y^-)=g(|y|)\le g(x)$。取上确界即 $F(x)\le g(x)$。故延拓的泛函恰为 $\pm f$ 的最小上界，即对偶格模 $|f|$。
+
+</div>
+
+<div data-mb-solution="ch97-ex05-answer" data-mb-for="ch97-ex05">
+
+**解答。** 令 $1/p+1/q=1$，在 $p=1$ 时取 $q=\infty$。按照 $\ell^p$ 的对偶表示，$f(y)=\sum_i a_i y_i$，$a\in\ell^q$。对 $x\ge0$、$|y|\le x$，由 Hölder 不等式级数绝对收敛，且 $\sum_i a_i y_i\le\sum_i |a_i|x_i$。反向取 $y_i=\operatorname{sgn}(a_i)x_i$，它属于 $\ell^p$ 并满足限制，且等号成立。故
+
+$$
+|f|(x)=\sum_i |a_i|x_i.
+$$
+
+延拓后 $|f|$ 的对偶数列恰为 $(|a_i|)_i$，其 $\ell^q$ 范数与 $a$ 相同，从而 $\||f|\|=\|a\|_q=\|f\|$，包括 $q=\infty$ 的情形。
+
+</div>
+
+## 第九十八章
+
+<div data-mb-solution="ch98-ex01-answer" data-mb-for="ch98-ex01">
+
+**解答。** 设 $x_n\downarrow0$ 是 $L^p$ 格序中的下降序列。非负性和相邻项的序不等式都是几乎处处成立的；去掉它们的可数个异常零集后，所有条目同时非负、下降。令 $u=\lim_n x_n$（在该零集上任定为零）。$0\le u\le x_1$ 给出 $u\in L^p$，且它为每项的下界。若 $v$ 是任意公共下界，再去掉依赖于 $v$ 的可数个零集，即有 $v\le x_n$ 对所有 $n$ 成立，取极限得 $v\le u$ 几乎处处成立。所以 $u$ 的等价类是格下确界，只能等于零。因 $0\le x_n^p\le x_1^p$，支配收敛定理给出 $\|x_n\|_p^p\to0$。因此 $\|x_n\|_p\to0$。
+
+</div>
+
+<div data-mb-solution="ch98-ex02-answer" data-mb-for="ch98-ex02">
+
+**解答。** 对每个 $t>0$，当 $n>1/t$ 时 $u_n(t)=0$；对 $t=0$ 恒有 $u_n(0)=1$。因此在全体实函数的逐点格中，下确界是 $\mathbf{1}_{\{0\}}$ 而非零函数。该函数在 $0$ 不连续，不属于 $C[0,1]$。若连续 $g$ 满足 $g\le u_n$ 对每个 $n$ 成立，则每个 $t>0$ 都有 $g(t)\le0$，由连续性 $g(0)\le0$。这证明任何连续下界不超过零，而零是连续下界，所以 $C[0,1]$ 中的格下确界为零。由于 $\|u_n\|_\infty=u_n(0)=1$，该范数并非序列序连续。
+
+</div>
+
+<div data-mb-solution="ch98-ex03-answer" data-mb-for="ch98-ex03">
+
+**解答。** 两个不交正元素 $u,v$ 满足 $u\wedge v=0$，从 $u+v=u\vee v+u\wedge v$ 得 $u+v=u\vee v$。若 $u,v$ 都与正元素 $w$ 不交，对于 $0\le z\le u+v,w$，可由题九十七章第二题的正分解写成 $z=z_1+z_2$、$0\le z_1\le u$、$0\le z_2\le v$。又因 $z_i\le z\le w$，分别推出 $z_i=0$，故 $(u+v)\wedge w=0$。归纳即得有限不交正元素的和等于格上确界。设 $|x_n|\le u$、$|x_n|\wedge|x_m|=0$（$n\ne m$），则每个有限和 $\sum_{n=1}^N|x_n|$ 都不超过 $u$。任取 $f\in X^*$，对偶格模给出
+
+$$
+\sum_{n=1}^N |f(x_n)|\le\sum_{n=1}^N |f|(|x_n|)
+=|f|\left(\sum_{n=1}^N|x_n|\right)\le |f|(u).
+$$
+
+左端单调不减且有界，故标量级数 $\sum |f(x_n)|$ 收敛，尤其 $f(x_n)\to0$。这对所有连续泛函成立，即为弱收敛于零。
+
+</div>
+
+<div data-mb-solution="ch98-ex04-answer" data-mb-for="ch98-ex04">
+
+**解答。** 令 $s_0=0$，$s_N=\sum_{n=1}^N|x_n|$。由上题 $s_N\le u$ 且 $s_N$ 递增，因此序列 Dedekind 完备性给出 $s=\sup_Ns_N$。令 $v_n=s-s_{n-1}\ge0$，显然 $v_{n+1}\le v_n$。任何公共下界 $v$ 使得 $s-v\ge s_{n-1}$ 对所有 $n$ 成立，从最小上界性质得到 $s-v\ge s$，所以 $v\le0$。因此 $v_n\downarrow0$，序列序连续性推出 $\|v_n\|\to0$。另一方面 $s\ge s_n$ 给出 $v_n\ge s_n-s_{n-1}=|x_n|$，故 $0\le\|x_n\|\le\|v_n\|\to0$。
+
+</div>
+
+<div data-mb-solution="ch98-ex05-answer" data-mb-for="ch98-ex05">
+
+**解答。** 标准基 $e_n$ 为非负数列，逐项有 $e_n\le\mathbf 1$，且不同行列的非零坐标不同，所以两两不交。题三即证明 $e_n\rightharpoonup0$（对整个 $\ell^\infty$ 对偶成立，而不是仅对 $\ell^1$ 所表示的泛函）。然而 $\|e_n\|_\infty=1$ 恒成立。若紧算子 $T$ 的 $\|Te_n\|$ 不趋零，则存在 $\varepsilon>0$ 和子列 $e_{n_k}$，使 $\|Te_{n_k}\|\ge\varepsilon$。由于 $e_n$ 有界，紧性给出进一步子列使 $Te_{n_{k_j}}\to y$ 于范数。对任意 $g\in Y^*$，$g\circ T$ 是连续线性泛函，故 $g(Te_{n_{k_j}})\to0$，从而 $g(y)=0$。由 Hahn–Banach 分离得 $y=0$，与该子列范数均至少为 $\varepsilon$ 矛盾。故 $\|Te_n\|\to0$。
+
+</div>
+
+## 第九十九章
+
+<div data-mb-solution="ch99-ex01-answer" data-mb-for="ch99-ex01">
+
+**解答。** 若 $a,b,c\ge0$ 且 $a\wedge c=b\wedge c=0$，令 $z=(a+b)\wedge c\ge0$。由正序区间分解可写 $z=z_1+z_2$，其中 $0\le z_1\le a$、$0\le z_2\le b$。又因 $z_i\le z\le c$，所以 $z_1\le a\wedge c=0$，$z_2\le b\wedge c=0$，从而 $z=0$。这证明正和保持不交；由归纳，整数倍保持不交，再由序支配知非负实倍也保持不交。
+
+如果 $x,y\in S^\perp$，则对每个 $s\in S$，$|x|+|y|$ 与 $|s|$ 不交，而 $|x+y|\le|x|+|y|$，所以 $x+y\in S^\perp$。标量乘法由倍数性质得到，故为线性子空间。若 $|z|\le|x|$ 且 $x\in S^\perp$，则 $|z|\wedge|s|\le |x|\wedge|s|=0$，得序理想性质。最后，若 $x_n\to x$ 于范数，$x_n\in S^\perp$，则格模及格运算连续给出 $|x|\wedge|s|=\lim_n |x_n|\wedge|s|=0$ 对每个 $s$ 成立，故不交补是范数闭的。
+
+</div>
+
+<div data-mb-solution="ch99-ex02-answer" data-mb-for="ch99-ex02">
+
+**解答。** 对 $z=(x+y)\wedge nu$ 使用正序区间分解写 $z=z_1+z_2$、$0\le z_1\le x$、$0\le z_2\le y$，且 $z_i\le z\le nu$，所以 $z_1\le x\wedge nu,z_2\le y\wedge nu$，得左边不等式。右边由两个截断的和同时不超过 $x+y$ 和 $2nu$ 得到。若两个递增序列各有上确界 $p,q$，则和序列的上确界为 $p+q$：任一上界 $v$ 控制所有同指标和，也就控制任意不同指标和（取较大指标），先对第一个指标再对第二个取上确界得到 $v\ge p+q$。对此处不等式取上确界，且偶数截断与全部正整数截断共尾，得 $P_u(x+y)=P_ux+P_uy$。正数 $\lambda$ 乘法保格下确界，故 $(\lambda x)\wedge nu=\lambda(x\wedge(n/\lambda)u)$，而正整数和 $n/\lambda$ 两种参数彼此共尾，故 $P_u(\lambda x)=\lambda P_ux$。零倍也显然成立。
+
+</div>
+
+<div data-mb-solution="ch99-ex03-answer" data-mb-for="ch99-ex03">
+
+**解答。** 令 $p_n=x\wedge nu$、$p=\sup_n p_n$、$q=x-p$。由于 $0\le p\le x$，$q\ge0$。若 $h=q\wedge u$，则 $p_n+h\le p+q=x$ 以及 $p_n+h\le(n+1)u$，所以 $p_n+h\le p_{n+1}\le p$。取上确界 $p+h\le p$，故 $h=0$，即 $q\perp u$。
+
+若 $y\in D_u$，则 $|y|\perp u$，从而 $|y|\perp p_n$ 对每个 $n$ 成立。令 $z=|y|\wedge p$，则 $z\perp p_n$，且二者均不超过 $p$，因此 $z+p_n=z\vee p_n\le p$。这给出 $z\le p-p_n$ 对所有 $n$ 成立；因为 $p_n$ 的上确界为 $p$，$p-p_n$ 的下确界是零，故 $z=0$。所以 $p$ 与所有 $y\in D_u$ 不交，即 $p\in D_u^\perp=B_u$。
+
+</div>
+
+<div data-mb-solution="ch99-ex04-answer" data-mb-for="ch99-ex04">
+
+**解答。** 对正向量已由上题证明 $x=P_ux+(I-P_u)x$，其中第一份属于 $B_u$、第二份属于 $D_u$。对一般向量，利用正负部分解与两个序理想线性性也有同样的拆分。由于任意 $z\in B_u\cap D_u$ 既与所有 $D_u$ 中的元素不交又属于 $D_u$，故 $|z|\wedge|z|=0$，即交为零。于是分解唯一。对 $x\in B_u$，$x+0$ 就是唯一分解，故 $P_ux=x$；对 $x\in D_u$，$0+x$ 是唯一分解，故 $P_ux=0$。由此得像为 $B_u$，核为 $D_u$，且 $P_u^2=P_u$。
+
+在正锥上 $0\le P_ux\le x$，所以 $P_u,I-P_u$ 均为正，且都不超过恒等算子。对一般 $x$，从 $-|x|\le x\le|x|$ 施加 $P_u$ 得 $|P_ux|\le P_u|x|\le |x|$，故 $\|P_ux\|\le\|x\|$。对 $I-P_u$ 的同样论证也成立，所以两个投影范数均不超过一。
+
+</div>
+
+<div data-mb-solution="ch99-ex05-answer" data-mb-for="ch99-ex05">
+
+**解答。** $u$ 在 $(0,1/2)$ 为正、在 $(1/2,1)$ 为零，所以主带投影就是乘上 $\mathbf1_{(0,1/2)}$。因此
+
+$$
+P_ux=(1-t)\mathbf1_{(0,1/2)},\qquad
+(I-P_u)x=(1-t)\mathbf1_{(1/2,1)}.
+$$
+
+它们的范数平方分别是
+
+$$
+\|P_ux\|_2^2=\int_0^{1/2}(1-t)^2dt=\frac7{24},
+\qquad
+\|(I-P_u)x\|_2^2=\int_{1/2}^1(1-t)^2dt=\frac1{24}.
+$$
+
+两者之和为 $8/24=1/3$，确实等于 $\int_0^1(1-t)^2dt=\|x\|_2^2$。这个等式在 $L^2$ 中来自两个函数支撑相离，不是一般 Banach 格都具有的平方范数恒等式。
+
+</div>
+
+## 第一百章
+
+<div data-mb-solution="ch100-ex01-answer" data-mb-for="ch100-ex01">
+
+**解答。** 若 $|x|\le au,|y|\le bu$，则 $|x+y|\le|x|+|y|\le(a+b)u$，标量乘法也保持有限倍控制。因此 $I_u$ 为线性子空间；由 $|z|\le|x|$ 直接推出 $|z|\le au$，故为序理想。对 $x\in I_u$，令 $\alpha=\inf\{c:|x|\le cu\}$，取控制常数 $c_n\to\alpha$。原 Banach 格中 $c_nu-|x|\to \alpha u-|x|$，正锥闭性给出 $\alpha u-|x|\ge0$，所以控制常数下确界能取得。$\alpha=0$ 则 $|x|=0$，即 $x=0$。正数乘法保序及格模齐次给出 $\|\lambda x\|_u=|\lambda|\|x\|_u$；对加法，$|x+y|\le(\|x\|_u+\|y\|_u)u$，故有三角不等式。以上即为范数公理。最后 $|x|\le\|x\|_u u$，用原范数的格单调性及齐次性即得 $\|x\|_X\le\|u\|_X\|x\|_u$。
+
+</div>
+
+<div data-mb-solution="ch100-ex02-answer" data-mb-for="ch100-ex02">
+
+**解答。** 设 $(x_n)$ 在 $\|\cdot\|_u$ 下 Cauchy，由 $\|x_n-x_m\|_X\le\|u\|_X\|x_n-x_m\|_u$ 得它在原空间 Cauchy，于 $X$ 中存在极限 $x$。任给 $\varepsilon>0$，取 $N$ 使得 $n,m\ge N$ 时 $|x_n-x_m|\le\varepsilon u$。固定 $n\ge N$ 后令 $m\to\infty$，利用格模连续和正锥闭，得 $|x_n-x|\le\varepsilon u$。于是 $x-x_n\in I_u$，从而 $x\in I_u$，且 $\|x_n-x\|_u\le\varepsilon$。这证明完备。对正 $x,y$，设 $\alpha=\max(\|x\|_u,\|y\|_u)$，则 $x,y\le\alpha u$，所以 $x\vee y\le\alpha u$，从而 $\|x\vee y\|_u\le\alpha$。另一方面 $x,y\le x\vee y$，由序单位范数单调性，得到反向不等式，合并为 AM 等式。
+
+</div>
+
+<div data-mb-solution="ch100-ex03-answer" data-mb-for="ch100-ex03">
+
+**解答。** 对 $u=(1/n)$，逐坐标的控制条件 $|x_n|\le c/n$ 等价于 $\sup_n n|x_n|<\infty$。所以
+
+$$
+I_u=\{x\in c_0:\sup_{n\ge1}n|x_n|<\infty\},\qquad
+\|x\|_u=\sup_{n\ge1}n|x_n|.
+$$
+
+每个有限支撑数列都满足该条件；而对任意 $x\in c_0$，取其前 $N$ 个坐标、将其余坐标置零的序列 $x^{(N)}$，有 $\|x-x^{(N)}\|_\infty=\sup_{n>N}|x_n|\to0$。所以理想在原范数中稠密。但 $x_n=n^{-1/2}$ 属于 $c_0$ 而 $\sup n|x_n|=\infty$，不属于 $I_u$。最后若 $y\perp u$，则每个坐标 $\min(|y_n|,1/n)=0$；因 $1/n>0$，故所有 $y_n=0$，说明 $u$ 是弱序单位。
+
+</div>
+
+<div data-mb-solution="ch100-ex04-answer" data-mb-for="ch100-ex04">
+
+**解答。** 若 $u$ 为弱序单位，则 $D_u=\{0\}$，由上一章的分解 $P_u=I$。对 $x\ge0$，因此 $x\wedge nu\uparrow x$，从而 $x-(x\wedge nu)\downarrow0$。序列序连续性给出 $\|x-x\wedge nu\|_X\to0$，并且每个截断属于 $I_u$。对一般向量，用 $(x^+\wedge nu)-(x^-\wedge nu)$ 逼近，所得向量也属于 $I_u$，范数收敛由两正部分的收敛及三角不等式得到。故理想稠密。反过来，不假定序列 Dedekind 完备性或序连续性，若 $I_u$ 稠密，则对任意 $y\perp u$，由倍数不交及 $|x|\le cu$ 的定义知 $y\perp x$ 对每个 $x\in I_u$ 成立。取 $x_n\in I_u$ 趋于 $y$，格运算连续性给 $|y|\wedge|y|=\lim_n(|y|\wedge|x_n|)=0$，故 $y=0$，即 $u$ 是弱序单位。
+
+</div>
+
+<div data-mb-solution="ch100-ex05-answer" data-mb-for="ch100-ex05">
+
+**解答。** 若 $y\perp u$，则 $\min(|y(t)|,t)=0$ 几乎处处；由于 $t>0$ 几乎处处，必有 $y=0$，所以 $u$ 是弱序单位。任取 $f\in I_u$ 有 $|f(t)|\le ct$ 几乎处处。若 $c>0$，任给 $0<\varepsilon<1$，在 $0<t<\min(1,\varepsilon/c)$ 的正测度区间上，$|1-f(t)|\ge1-|f(t)|\ge1-\varepsilon$。所以 $\|1-f\|_\infty\ge1-\varepsilon$ 对所有正 $\varepsilon$ 成立，即至少为一。$c=0$ 时 $f=0$，也恰为一；总体距离由 $f=0$ 达到。因此常量一到理想的距离正好是一。对截断，
+
+$$
+1-1\wedge nu=\max(1-nt,0).
+$$
+
+其本质上确界为一（对任意 $0<\varepsilon<1$，$0<t<\varepsilon/n$ 给函数值大于 $1-\varepsilon$）。故 $\|1-1\wedge nu\|_\infty=1$。尽管误差函数几乎处处单调下降到零，原范数全然不趋零，原因就在于 $L^\infty$ 的范数不具有序列序连续性。
+
+</div>
+
+## 第一百零一章
+
+<div data-mb-solution="ch101-ex01-answer" data-mb-for="ch101-ex01">
+
+**解答。** 对正泛函 $g$，由于 $-|x|\le x\le|x|\le\|x\|e$，有 $|g(x)|\le g(|x|)\le\|x\|g(e)$，故 $g$ 连续且 $\|g\|\le g(e)$。而 $\|e\|=1$，在 $e$ 处取等得到 $\|g\|=g(e)$。若 $x\ge0$ 非零，Hahn–Banach 给出范数为一的 $h$ 使 $h(x)=\|x\|$。取第97章构造的对偶模 $|h|$，它为正，满足 $\||h|\|=\|h\|=1$，因而 $|h|(e)=1$，是态。又 $|h|(x)\ge h(x)=\|x\|$ 且由范数至多 $\|x\|$，所以恰取得 $\|x\|$。任意态 $f$ 都满足 $f(x)\le\|x\|$，故 $\|x\|=\max_{f\in S(X)}f(x)$。零向量情形显然，态空间的非空性可由 $x=e$ 的论证得到。
+
+</div>
+
+<div data-mb-solution="ch101-ex02-answer" data-mb-for="ch101-ex02">
+
+**解答。** 对正 $z$，$z\wedge nu$ 随 $n$ 递增且被 $z$ 控制，由 $f$ 正性知 $f(z\wedge nu)$ 单调递增、有界于 $f(z)$，故 $0\le g(z)\le f(z)$。对正 $z,w$，使用正分解不等式
+
+$$
+(z+w)\wedge nu\le z\wedge nu+w\wedge nu\le(z+w)\wedge 2nu.
+$$
+
+施加 $f$ 并取极限，由偶数序列同原序列共尾，得 $g(z+w)=g(z)+g(w)$。对 $\lambda>0$，$(\lambda z)\wedge nu=\lambda(z\wedge(n/\lambda)u)$；参数列与正整数共尾，得到 $g(\lambda z)=\lambda g(z)$，零标量也成立。对一般 $x=x_1-x_2$（$x_i\ge0$），定义 $g(x)=g(x_1)-g(x_2)$。如果 $x=y_1-y_2$，则 $x_1+y_2=y_1+x_2$，由可加性知定义独立于选择。正锥上的可加齐次推出线性延拓；且 $g,f-g$ 均正，因为正锥上 $0\le g\le f$。对任意 $x$，$|g(x)|\le g(|x|)\le f(|x|)\le\|x\|$，故连续。
+
+</div>
+
+<div data-mb-solution="ch101-ex03-answer" data-mb-for="ch101-ex03">
+
+**解答。** 反设不交正向量 $u,v$ 均满足 $f(u),f(v)>0$。以前题的 $u$ 构造 $g$，则 $g(u)=f(u)$，而 $v\wedge nu=0$ 对所有 $n$ 成立，所以 $g(v)=0$。因此两个正泛函 $g$ 和 $f-g$ 都非零，后者在 $v$ 上取 $f(v)>0$。由第一题，取 $\alpha=g(e)$，可知 $0<\alpha<1$。令 $f_1=g/\alpha$、$f_2=(f-g)/(1-\alpha)$，二者均为态，且在 $v$ 上评价不同。于是 $f=\alpha f_1+(1-\alpha)f_2$ 为严格凸组合，这与 $f$ 为极端态矛盾。故极端态不可能在一对不交正元素上同时为正。对任意 $x$ 的正负部分解 $x=x^+-x^-$，二者不交，所以 $f(x^+),f(x^-)$ 至少一个为零，得到 $f(|x|)=f(x^+)+f(x^-)=|f(x^+)-f(x^-)|=|f(x)|$，即保持格模。
+
+</div>
+
+<div data-mb-solution="ch101-ex04-answer" data-mb-for="ch101-ex04">
+
+**解答。** 假设态 $f$ 保持格模且 $f=\alpha g+(1-\alpha)h$，其中 $0<\alpha<1$，$g,h$ 也为态。若 $f(y)=0$，则 $f(|y|)=0$，由正性及严格正组合系数，$g(|y|)=h(|y|)=0$，从而 $g(y)=h(y)=0$。任取 $x$，令 $y=x-f(x)e$，它满足 $f(y)=0$，故 $g(x)=g(y)+f(x)g(e)=f(x)$，同理 $h(x)=f(x)$。因此 $f$ 是极端态。对于范数确定，第一题给出 $A_x=\{f\in S(X):f(|x|)=\|x\|\}$ 非空，它是紧凸态空间的弱星闭凸子集；若严格凸组合属于 $A_x$，两个态都必须在 $|x|$ 处取最大值，因此 $A_x$ 是面。由 Krein–Milman 定理 $A_x$ 有极点，面性质使该极点也是整个态空间的极点。按第三题，它保持格模，于是 $|f(x)|=f(|x|)=\|x\|$。故任意向量的范数可由某个极端态绝对评价取得。
+
+</div>
+
+<div data-mb-solution="ch101-ex05-answer" data-mb-for="ch101-ex05">
+
+**解答。** 对逐坐标格，线性泛函写作 $f(x)=a_1x_1+a_2x_2+a_3x_3$，正性要求 $a_i\ge0$；归一化要求 $a_1+2a_2+3a_3=1$。因此令 $\lambda_i=e_i a_i$（这里 $e_i$ 为序单位 $e$ 的第 $i$ 坐标），则全部态恰为
+
+$$
+f(x)=\lambda_1x_1+\lambda_2x_2/2+\lambda_3x_3/3,
+\qquad \lambda_i\ge0,\quad\sum_i\lambda_i=1.
+$$
+
+这对应标准概率单纯形，极点是三组集中在唯一坐标的权重，即 $f_1(x)=x_1,f_2(x)=x_2/2,f_3(x)=x_3/3$。对题设向量，$\|x\|_e=\max(1,3/2,5/3)=5/3$；第三个极端态评价为 $-5/3$，其绝对值取得此范数，另外两个绝对值较小。
+
+</div>
+
+## 第一百零二章
+
+<div data-mb-solution="ch102-ex01-answer" data-mb-for="ch102-ex01">
+
+**解答。** 上一章证明 $K$ 是所有保持格模的态的集合。对固定 $x$，约束 $f(|x|)=|f(x)|$ 是弱星闭条件，因为两边均为弱星连续的实值函数。故这些闭约束的交 $K$ 为紧态空间 $S(X)$ 的闭子集，因此非空紧 Hausdorff（非空性由极端态存在性得到）。对任意 $x$，$Jx(f)=f(x)$ 为弱星连续的函数，所以属于 $C(K)$。$J$ 线性且 $Je=1$；由极端态确定范数，$\|Jx\|_\infty=\sup_{f\in K}|f(x)|=\|x\|$，故它等距单射。又 $J|x|(f)=f(|x|)=|f(x)|=|Jx(f)|$，所以保持格模，进而保持最大值、最小值。最后若 $Jx_n$ 在一致范数内趋于 $g$，等距性给 $(x_n)$ 为 $X$ 中的 Cauchy 列，完备性给极限 $x$。由连续性 $Jx_n\to Jx$，所以 $g=Jx$，像闭。
+
+</div>
+
+<div data-mb-solution="ch102-ex02-answer" data-mb-for="ch102-ex02">
+
+**解答。** 设 $V$ 含常数，为实向量子格，并且分离点。给定 $h\in C(K)$、$\varepsilon>0$，对任意 $a,b$，当 $a\ne b$ 时选 $v\in V$ 且 $v(a)\ne v(b)$，对 $v$ 作仿射调整得到 $v_{a,b}\in V$ 在两点分别等于 $h(a),h(b)$；相同点则可直接取常数。固定 $a$，每个 $b$ 的一个邻域内 $v_{a,b}>h-\varepsilon$，这些邻域覆盖紧空间，取有限子覆盖并令 $g_a$ 为所选函数的逐点最大值。它在 $V$ 内，处处 $g_a>h-\varepsilon$，且 $g_a(a)=h(a)$。因连续性，在 $a$ 的邻域内 $g_a<h+\varepsilon$。让 $a$ 变化，再取有限邻域子覆盖，令 $g$ 为对应有限个 $g_a$ 的最小值。它仍在 $V$，并在每个点满足 $h-\varepsilon<g<h+\varepsilon$，所以 $\|h-g\|_\infty\le\varepsilon$，得到所需稠密性。
+
+在第一题的 $JX$ 中，常数由 $e$ 的实倍生成；不同泛函 $f_1,f_2$ 必在某 $x$ 上不同，所以相应的 $Jx$ 分离它们；且 $JX$ 是向量子格。因此上述引理说明 $JX$ 稠密。而第一题已经证明它闭，故 $JX=C(K)$，完成表示定理。
+
+</div>
+
+<div data-mb-solution="ch102-ex03-answer" data-mb-for="ch102-ex03">
+
+**解答。** $u=(1/n)$ 的主理想由条件 $\sup_n n|x_n|<\infty$ 刻画，序单位范数正是 $\|x\|_u=\sup_n n|x_n|$。定义 $J:I_u\to\ell^\infty$ 为 $(Jx)_n=nx_n$；它线性、保持格模，且 $\|Jx\|_\infty=\|x\|_u$。给定任意有界数列 $y$，令 $x_n=y_n/n$，则 $x_n\to0$，并满足 $|x_n|\le\|y\|_\infty/n$，故 $x\in I_u$ 且 $Jx=y$。所以是等距格同构。$c_0$ 的原范数却是 $\sup_n |x_n|$，而非 $\sup_n n|x_n|$，因此新范数下的完备性和同构并不表示理想在原范数下是整个 $c_0$。例如 $x_n=n^{-1/2}$ 属于 $c_0$ 而不满足 $\sup n|x_n|<\infty$，故不属于 $I_u$。
+
+</div>
+
+<div data-mb-solution="ch102-ex04-answer" data-mb-for="ch102-ex04">
+
+**解答。** 每个点评价 $\delta_a$ 都为正、在常数一取一，并且 $\delta_a(|h|)=|\delta_a(h)|$，故由上一章为极端态。反向令 $f$ 为极端态，已知它保持格模。任取有限多个连续函数 $h_1,\ldots,h_m$，令 $g=\sum_i |h_i-f(h_i)\mathbf1|$。由格模保持与线性性，$f(g)=0$。若 $g$ 在紧空间处处严格正，则有 $g\ge\varepsilon\mathbf1$ 对某个 $\varepsilon>0$，推出 $f(g)\ge\varepsilon$，矛盾。因此至少某点 $a$ 使 $g(a)=0$，即同时有 $h_i(a)=f(h_i)$。所以由所有连续函数 $h$ 确定的闭集 $\{a:h(a)=f(h)\}$ 具有有限交性质，紧性保证存在同一个点 $a$ 属于全部这些闭集。于是 $f(h)=h(a)$ 对所有 $h$ 成立，即为点评价。点的唯一性由连续函数能分离紧 Hausdorff 空间的不同点得到。映射 $a\mapsto\delta_a$ 连续（每个 $h$ 的评价函数即 $h(a)$，且弱星拓扑由这些评价确定），并为从紧空间到 Hausdorff 空间的双射，故是同胚。
+
+</div>
+
+<div data-mb-solution="ch102-ex05-answer" data-mb-for="ch102-ex05">
+
+**解答。** 对任意 $h\in C(K)$，$-\|h\|_\infty\mathbf1\le h\le\|h\|_\infty\mathbf1$，施加正且保单位的 $T$ 得 $-\|h\|_\infty\mathbf1\le Th\le\|h\|_\infty\mathbf1$。于是 $\|T\|\le1$，取常函数一达到等号。若还保持格模，任给 $b\in L$，$f_b(h)=(Th)(b)$ 为正线性、归一化、保持格模的态，所以是极端态。由上一题唯一存在 $\phi(b)\in K$ 使 $(Th)(b)=h(\phi(b))$ 对每个 $h$ 成立，亦即 $Th=h\circ\phi$。$b\mapsto f_b$ 弱星连续（所有评价 $Th(b)$ 连续），再利用 $K$ 与其点评价空间的同胚，$\phi$ 连续。
+
+对题设平均算子 $Th(t)=(h(t)+h(1-t))/2$，显然正、线性且保单位。取 $h(t)=t-1/2$，得到 $Th=0$，但 $T|h|(t)=|t-1/2|$，并非零函数。所以 $T|h|\ne|Th|$，不保持格模，不是格同态。
+
+</div>
+
+## 第一百零三章
+
+<div data-mb-solution="ch103-ex01-answer" data-mb-for="ch103-ex01">
+
+对于任意正分解 $x=u-v$，定义 $\phi(x)=\|u\|-\|v\|$。另有正分解 $x=u'-v'$ 时，$u+v'=u'+v$，由 AL 正锥范数可加得 $\|u\|+\|v'\|=\|u'\|+\|v\|$，故定义与分解无关。对两向量取正分解并分别相加，得到 $\phi$ 可加；对于非负实数的齐次性由范数齐次性得到，负实数则交换两个正分解项。故 $\phi$ 为线性泛函。取 $x=x^+-x^-$，得到所述公式。因为 $|x|=x^++x^-$ 且两项非负，
+
+$$
+|\phi(x)|\le\|x^+\|+\|x^-\|=\||x|\|=\|x\|.
+$$
+
+对正向量 $v$，$\phi(v)=\|v\|\ge0$，所以 $\phi$ 正、连续且 $\phi(|x|)=\|x\|$。若空间非零，取非零正向量（例如非零向量的格模）并归一化到范数一，泛函取值一，从而范数恰为一。
+
+</div>
+
+<div data-mb-solution="ch103-ex02-answer" data-mb-for="ch103-ex02">
+
+对于递增正列 $(x_n)$，当 $m\ge n$，$x_m=x_n+(x_m-x_n)$ 为正和，故 $\|x_m-x_n\|=\|x_m\|-\|x_n\|$。范数序列递增且有界，因而右边趋零，由完备性得到范数极限 $x$。对固定 $n$，所有 $m\ge n$ 都有 $x_m-x_n\ge0$；让 $m\to\infty$，由正锥闭性得 $x-x_n\ge0$。另一方面若 $y$ 是该列的共同序上界，则 $y-x_n\ge0$，令 $n\to\infty$ 得 $y-x\ge0$。故 $x=\sup_n x_n$。对于有序上界 $y$ 的可数非空集合 $\{a_1,a_2,\ldots\}$，令 $z_n=(a_1\vee\cdots\vee a_n)-a_1$，它递增且满足 $0\le z_n\le y-a_1$。由前面结论 $z_n$ 有序上确界和范数极限 $z$，那么 $a_1+z$ 是给定集合的最小上界，因为有限格上确界列有相同的共同上界。故序列 Dedekind 完备性成立。
+
+</div>
+
+<div data-mb-solution="ch103-ex03-answer" data-mb-for="ch103-ex03">
+
+令 $x_n=x\wedge ne$，则 $0\le x_n\le x$ 且递增，故第二题给出范数极限 $p=\sup_n x_n$。设 $h=(x-p)\wedge e$。因 $x_n+h\le p+(x-p)=x$，且 $x_n+h\le ne+e=(n+1)e$，所以 $x_n+h\le x_{n+1}\le p$。令 $n\to\infty$，由正锥闭性得到 $p+h\le p$，故 $h=0$，由弱单位性质 $x-p=0$。所以 $x_n\to x$（原范数），并且每个 $x_n\in I_e$。对任意实向量 $x$，分别对 $x^+,x^-$ 作上述截断再相减；两个截断都在主理想中，差也在主理想中，并在范数下趋于 $x$。因此主理想稠密。
+
+</div>
+
+<div data-mb-solution="ch103-ex04-answer" data-mb-for="ch103-ex04">
+
+给 $I_e$ 赋序单位范数，由第102章得到等距格同构 $J:I_e\to C(K)$、$Je=1$。第一题的泛函 $\phi$ 在 $I_e$ 对该范数仍连续，因为 $|x|\le\|x\|_e e$ 导出 $|\phi(x)|\le\|x\|_e\phi(e)$。于是 $\phi\circ J^{-1}$ 是正连续泛函，由 Riesz–Markov 表示为有限正正则测度 $\mu$，并且 $\mu(K)=\phi(e)=\|e\|$。利用格模保持性，
+
+$$
+\|x\|=\phi(|x|)=\int J|x|\,d\mu=\int|Jx|\,d\mu.
+$$
+
+因此视 $Jx$ 为 $L^1$ 等价类，映射对原范数等距。第三题说明 $I_e$ 在原空间稠密，所以此映射唯一延拓为等距线性映射 $\widehat J:X\to L^1(\mu)$，且像闭。正则有限测度下连续函数在 $L^1$ 中稠密：用紧内近似和开外近似 Borel 集，再以 Urysohn 连续函数逼近其指标函数，并对简单函数线性组合。像已包含全部连续函数的等价类，故像既稠密又闭，得满射。最后格模连续性使延拓保持格模，满射及单射性又使逆保持格模。这就是原 AL 空间的等距格同构。
+
+</div>
+
+<div data-mb-solution="ch103-ex05-answer" data-mb-for="ch103-ex05">
+
+$e(t)=t$ 在 $(0,1)$ 几乎处处严格正，若非负 $x$ 与之格交为零，即 $\min(x(t),t)=0$ 几乎处处，则 $x=0$，所以它是弱单位。若 $e$ 为序单位，则常数函数 $1$ 必满足 $1\le ce(t)=ct$ 几乎处处，对某个有限 $c\ge0$；但任意有限正 $c$ 下，在某个靠近零的正测度区间这不等式不成立，故 $e$ 不是序单位。对正整数 $n$，
+
+$$
+\|1-(1\wedge nt)\|_1=\int_0^{1/n}(1-nt)dt=\frac{1}{2n}.
+$$
+
+截断 $1\wedge nt$ 在 $I_e$ 中并趋于原范数下的常数一，但常数一自身不属于 $I_e$。第三题给出全空间的稠密性，这个例子说明稠密不意味着主理想等于全空间。
+
+</div>
+
+## 第一百零四章
+
+<div data-mb-solution="ch104-ex01-answer" data-mb-for="ch104-ex01">
+
+由主带定义 $B_u=D_u^\perp$，$D_u=\{u\}^\perp$，若 $x\in (B_u)_+$ 且 $x\wedge u=0$，则 $x\in B_u\cap D_u=\{0\}$，因此 $u$ 为主带弱单位。由第99章，$x=P_ux+(I-P_u)x$，两项分别在 $B_u,D_u$，故互相不交。对不交的两个向量有格模相加，
+
+$$
+|x|=|P_ux|+|(I-P_u)x|.
+$$
+
+前一个格模仍属于序理想 $B_u$，后一个仍属于 $D_u$，施加 $P_u$ 即得 $P_u|x|=|P_ux|$。同理补投影也保持格模。由 AL 范数对正和可加，再用 Banach 格范数的模不变性，得到 $\|x\|=\|P_ux\|+\|(I-P_u)x\|$。
+
+</div>
+
+<div data-mb-solution="ch104-ex02-answer" data-mb-for="ch104-ex02">
+
+若 $i\ne j$，$u_j\perp u_i$ 表示 $u_j\in D_{u_i}$。所以任意 $x\in B_i=D_{u_i}^\perp$ 都与 $u_j$ 不交，因而 $x\in D_{u_j}$。既然 $B_j=D_{u_j}^\perp$，可知任何 $x\in B_i$ 和 $y\in B_j$ 都不交。同时 $B_i\subseteq D_{u_j}=\ker P_j$，因此 $P_jP_i=0$；交换指标也有 $P_iP_j=0$。对 $x\ge0$，$0\le P_ix\le x$，且这些项两两不交。有限项中两两不交的正向量之和等于其格上确界（利用不交正向量的 $a+b=a\vee b$，再归纳），故任意有限集合 $E\subset I$ 有 $0\le\sum_{i\in E}P_ix\le x$。由 AL 范数可加和单调性，$\sum_{i\in E}\|P_ix\|\le\|x\|$。
+
+</div>
+
+<div data-mb-solution="ch104-ex03-answer" data-mb-for="ch104-ex03">
+
+先设 $x\ge0$。由第二题，非负族 $(\|P_ix\|)$ 的有限部分和统一被 $\|x\|$ 控制，故对每个整数 $k\ge1$，至少 $1/k$ 的项只可能有限个；所有正项为这些有限集合的可数并。于是只有可数多个非零投影，其范数和有限。利用完备性，任意枚举后的级数 $\sum_iP_ix$ 绝对范数收敛到 $p$，并由有限和的序界及正锥闭性知 $0\le p\le x$。对任意固定 $j$，$P_j$ 连续且 $P_jP_i=0$ 若 $i\ne j$、$P_j^2=P_j$，故 $P_jp=P_jx$。差 $r=x-p\ge0$ 因而在每个 $P_j$ 的核内，即 $r\perp u_j$ 对全部 $j$ 成立。如果 $r\ne0$，就能加入原极大不交族，矛盾。所以 $p=x$。范数可加性及范数连续性进一步给 $\|x\|=\sum_i\|P_ix\|$。对任意实向量 $x$，分别应用于 $x^+,x^-$，两者的投影支撑的并仍可数且级数绝对可和，相减得投影分解。由第一题 $P_i$ 保持格模，对 $|x|$ 使用范数和公式，得到 $\|x\|=\sum_i\|P_i|x|\|=\sum_i\|P_ix\|$。
+
+</div>
+
+<div data-mb-solution="ch104-ex04-answer" data-mb-for="ch104-ex04">
+
+定义 $\mathcal X=\{(x_i):x_i\in B_i,\sum_i\|x_i\|<\infty\}$，逐坐标格运算、范数为上述和。映射 $Tx=(P_ix)_i$ 由第一题保持格模且线性，由第三题等距。对给定 $(x_i)\in\mathcal X$，非零坐标只可能可数多，级数 $\sum_i x_i$ 绝对范数收敛，设和为 $x$，投影连续和相互湮灭给 $P_ix=x_i$，所以 $T$ 满射。对每个带弱单位的主带，第一百零三章得到 $B_i\cong L^1(\mu_i)$ 的等距格同构。
+
+在不交并 $K=\bigsqcup_iK_i$ 定义逐分量可测集合的 $\sigma$-代数，并令 $\mu(E)=\sum_i\mu_i(E\cap K_i)$。对于不交可数族 $E_n$，
+
+$$
+\sum_i\mu_i((\bigcup_nE_n)\cap K_i)=\sum_i\sum_n\mu_i(E_n\cap K_i)=\sum_n\sum_i\mu_i(E_n\cap K_i).
+$$
+
+非负项的两个迭代和都等于有限子矩形和的上确界，故换序成立，不要求 $I$ 可数。指标函数积分即为各分量积分之和，简单函数由线性性成立，再由递增简单函数逼近、单调收敛，以及非负和和极限的同类换序，得任意非负可测函数的积分公式。将每个可和分量函数族拼接成 $K$ 上函数，则可测性按分量成立，且 $L^1(\mu)$ 范数正好等于分量范数和。反向限制映射也保持范数和格运算，零集恰好在每个分量内都是零集，所以对等价类定义良好。这建立 $X\cong L^1(\mu)$。
+
+</div>
+
+<div data-mb-solution="ch104-ex05-answer" data-mb-for="ch104-ex05">
+
+标准基的各向量在不同坐标唯一非零，因此两两不交。任意非零正向量 $x$ 有至少一个正坐标 $x_i>0$，其与 $e_i$ 的格交在该坐标为 $\min(x_i,1)>0$，不可能与所有基向量不交。所以该族极大。任意候选弱单位 $u\in\ell^1(I)_+$ 的非零支撑只可能可数：每个集合 $\{i:u_i\ge1/k\}$ 都有限，且它们的并包含全部正支撑。因为 $I$ 不可数，选取支撑外的 $j$，则 $e_j\ne0$ 且 $e_j\wedge u=0$，故 $u$ 不是弱单位。计数测度的有限测度集合必须为有限集合；可数个有限集合的并至多可数，不能覆盖不可数集 $I$，故计数测度不是 $\sigma$ 有限。
+
+</div>
+
+## 第一百零五章
+
+<div data-mb-solution="ch105-ex01-answer" data-mb-for="ch105-ex01">
+
+对 $x,y\ge0$，$x\vee y\le c e$ 等价于 $x\le ce$ 且 $y\le ce$。若范数为序单位范数，定义为满足该序界的正数 $c$ 的下确界，由此
+
+$$
+\|x\vee y\|_e=\max(\|x\|_e,\|y\|_e).
+$$
+
+故为 AM 空间。对 $c_0$，非负序列逐项取最大，$\sup_j\max(x_j,y_j)=\max(\sup_jx_j,\sup_j y_j)$，故其范数满足 AM 条件。若一个候选序单位 $e\in(c_0)_+$ 某项为零，则该坐标标准基无法被任何倍数 $ce$ 序控制；若所有项严格正，则 $e_j\to0$，而 $x_j=\sqrt{e_j}$ 仍属于 $c_0$，比值 $x_j/e_j=1/\sqrt{e_j}\to\infty$，没有有限统一序界。因此 $c_0$ 无序单位。
+
+</div>
+
+<div data-mb-solution="ch105-ex02-answer" data-mb-for="ch105-ex02">
+
+在非零 AL 空间，$\phi(x)=\|x^+\|-\|x^-\|$ 是正泛函且 $\|\phi\|=1$，$\phi(u)=\|u\|$ 对 $u\ge0$ 成立。故对 $f\in X^*,u\ge0$，$|f(u)|\le\|f\|\phi(u)$，即序关系 $-\|f\|\phi\le f\le\|f\|\phi$。这等价于 $|f|\le\|f\|\phi$，所以 $\phi$ 是序单位。反过来若 $|f|\le c\phi$，则对偶格的范数单调性给 $\|f\|=\||f|\|\le c\|\phi\|=c$。因此
+
+$$
+\inf\{c\ge0:|f|\le c\phi\}=\|f\|,
+$$
+
+对偶范数正是序单位范数，第一题推出 $X^*$ 具有 AM 条件。
+
+</div>
+
+<div data-mb-solution="ch105-ex03-answer" data-mb-for="ch105-ex03">
+
+若 $f$ 正，则对任意 $x$，由 $-|x|\le x\le|x|$ 得 $|f(x)|\le f(|x|)$，故其范数等于正单位球上取值的上确界。给定两个正泛函 $f,g$，对任意 $\varepsilon>0$，选择正单位球内向量 $x,y$ 满足 $f(x)>\|f\|-\varepsilon$、$g(y)>\|g\|-\varepsilon$。AM 条件给 $z=x\vee y$ 的范数至多一，且 $z\ge x,y$。因此
+
+$$
+\|f+g\|\ge(f+g)(z)\ge f(x)+g(y)>\|f\|+\|g\|-2\varepsilon.
+$$
+
+令 $\varepsilon\to0$，再使用三角不等式，得到 $\|f+g\|=\|f\|+\|g\|$ 对所有正泛函成立。这就是对偶格 $X^*$ 的 AL 条件，不需要先假设原 AM 空间有序单位。
+
+</div>
+
+<div data-mb-solution="ch105-ex04-answer" data-mb-for="ch105-ex04">
+
+对任意 $f\in X_+^*$，双对偶格模定义给
+
+$$
+|Jx|(f)=\sup\{|g(x)|:g\in X^*, |g|\le f\}\le f(|x|).
+$$
+
+设 $x\ne0$，$p(y)=f(|y|)$ 为连续半范数（次可加性由格三角不等式及 $f$ 正推出）。在 $\mathbb Rx$ 上定义线性泛函 $g_0(tx)=t f(|x|)$，有 $|g_0(tx)|=p(tx)$。Hahn–Banach 定理给延拓 $g$ 满足 $g(y)\le p(y)$ 对所有 $y$ 成立；应用于 $-y$ 得 $|g(y)|\le p(y)\le\|f\|\|y\|$，因此它是 $X^*$ 的连续泛函。若 $u\ge0$，对于所有 $|y|\le u$，$|g(y)|\le f(|y|)\le f(u)$，取上确界得 $|g|(u)\le f(u)$，从而 $|g|\le f$。此 $g$ 满足 $|g(x)|=f(|x|)$，所以上确界恰等于 $f(|x|)=J|x|(f)$。对于 $x=0$ 直接成立。由正泛函生成对偶格的线性空间，这证明作为双对偶泛函 $|Jx|=J|x|$，且格上、下确界由格模表达，故规范嵌入保持格运算。
+
+</div>
+
+<div data-mb-solution="ch105-ex05-answer" data-mb-for="ch105-ex05">
+
+第二题已经证明 $X$ 为 AL 则 $X^*$ 为 AM，第三题证明 $X$ 为 AM 则 $X^*$ 为 AL。若 $X^*$ 为 AM，第三题应用于 $X^*$ 得 $X^{**}$ 为 AL；第四题的规范嵌入使 $X$ 等距格同构于 $X^{**}$ 的向量子格，正锥范数可加性限制到这个子格仍成立，所以 $X$ 为 AL。同样若 $X^*$ 为 AL，第二题给 $X^{**}$ 为 AM，其等距格子空间 $X$ 也满足 AM 条件。对经典实序列空间 $\ell^1$，正范数泛函为 $\phi(x)=\sum_j x_j$，在对偶 $\ell^\infty$ 中由常数一序列表示。对任意对偶系数序列 $a$，其格模逐坐标为 $|a_j|$，满足 $|a|\le c\mathbf1$ 的最小 $c$ 恰为 $\sup_j|a_j|$，核对了对偶的序单位范数。这里使用的是 $(\ell^1)^*=\ell^\infty$，不意味着 $(\ell^\infty)^*$ 恰为 $\ell^1$。
+
+</div>
+
+## 第一百零六章
+
+<div data-mb-solution="ch106-ex01-answer" data-mb-for="ch106-ex01">
+
+由第103章得到主理想 $I_e$ 与 $C(K)$ 的格同构，且原空间同构于有限正正则测度的 $L^1(K,\mu)$。若 $K$ 有限，$C(K)$ 有限维，而有限维向量子空间在原 AL 范数中闭；因 $I_e$ 在原空间稠密，则原空间也有限维，矛盾。若 $O\subset K$ 非空开，取 $q\in O$。紧 Hausdorff 空间正规，利用连续函数分离 $q$ 与闭补集，再截去足够小的值，得到非零连续非负 $h$ 且支撑在 $O$ 内。其 $L^1$ 范数等于对应非零主理想元素范数，严格正，故 $\mu(O)>0$。
+
+无限紧 Hausdorff 空间有聚点 $p$；否则每个点有单点开邻域，空间离散且紧，必有限。令 $V_1=K$，递归在 $V_n$ 内选另一点，再取分别包含 $p$ 和另一点的互不交开邻域 $V_{n+1},O_n$，均限制在 $V_n$ 内。各 $O_n$ 两两不交且非空，因此 $\mu(O_n)>0$。令 $e_n=\mathbf1_{O_n}/\mu(O_n)$，在 $L^1$ 中均为非负范数一向量且两两不交。原空间通过等距格同构的逆取得同样序列。
+
+</div>
+
+<div data-mb-solution="ch106-ex02-answer" data-mb-for="ch106-ex02">
+
+第104章给出非零 AL 空间关于极大两两不交正族 $(u_i)_{i\in I}$ 的主带直和表示 $X\cong(\bigoplus_i B_i)_{\ell^1}$。若 $I$ 无限，任选不同的可数无穷指标，将对应非零正向量依原范数归一，即得所求不交序列。若 $I$ 有限，则因为 $X$ 无限维，至少一个 $B_i$ 无限维，否则有限个有限维向量空间的直和有限维。在主带 $B_i$ 中，$u_i$ 是弱单位，由第一题可构造两两不交的范数一正向量序列。主带为原空间的向量子格，故这些向量在 $X$ 中也是不交正向量。
+
+</div>
+
+<div data-mb-solution="ch106-ex03-answer" data-mb-for="ch106-ex03">
+
+设 $(e_j)$ 为两两不交非负向量并且各 $\|e_j\|=1$。对任意有限实系数族，格模相加公式给 $|\sum_j a_je_j|=\sum_j|a_j|e_j$，由 AL 范数可加得
+
+$$
+\left\|\sum_j a_j e_j\right\|=\sum_j|a_j|.
+$$
+
+对 $a\in\ell^1$，由 Banach 完备性级数 $\sum_j a_je_j$ 绝对范数收敛，定义 $Sa$ 为其和。从有限和公式及范数连续性得到 $\|Sa\|=\|a\|_1$，因此它线性、等距、单射。格模连续性也允许在有限和的模恒等式中取范数极限，得到 $|Sa|=S|a|$，所以它保持格模。$\ell^1$ 完备且 $S$ 等距，故像在 $X$ 中闭，形成等距向量子格。
+
+</div>
+
+<div data-mb-solution="ch106-ex04-answer" data-mb-for="ch106-ex04">
+
+由正范数泛函 $\phi$ 与主带投影 $P_j$ 的格模保持性，$|\phi(P_jx)|\le\phi(P_j|x|)=\|P_j|x|\|$。对于正向量 $|x|$，投影部分两两不交且各自不超过 $|x|$，有限和等于格上确界并不超过 $|x|$；对有限和用 AL 范数可加性，再取上确界，得 $\sum_j|\phi(P_jx)|\le\|x\|$。所以 $Rx=(\phi(P_jx))_j$ 定义一个正的范数不超过一的算子 $X\to\ell^1$。因 $P_i e_j=0$ 若 $i\ne j$、$P_j e_j=e_j$，且 $\phi(e_j)=1$，故 $RS=I$（先在有限支撑向量上验证，再连续延拓）。令 $Q=SR$，则 $Q^2=Q$、像为 $S(\ell^1)$、正性由两算子正性得出，$\|Q\|\le1$，而 $Qe_1=e_1$ 给 $\|Q\|=1$。例子：在 $\ell^1(\{1,2\})$ 只取单个非负范数一向量 $e=(1/2,1/2)$。其主带为整个空间，$P_e=I$，$\phi(x)=x_1+x_2$。故 $Qx=(x_1+x_2)e$。当 $x=(1,-1)$，$Qx=0$ 而 $Q|x|=(1,1)$，故该投影不保持格模。
+
+</div>
+
+<div data-mb-solution="ch106-ex05-answer" data-mb-for="ch106-ex05">
+
+在 $\ell^\infty$ 中，$c_0$ 为闭线性子空间，而常数一序列到 $c_0$ 的一致距离为一。故在 $c_0+\mathbb R\mathbf1$ 上定义 $f_0(y+t\mathbf1)=t$ 是良定义的有界线性泛函：$y_j+t\to t$ 说明 $|t|\le\|y+t\mathbf1\|_\infty$。Hahn–Banach 延拓得到 $f\in(\ell^\infty)^*$，满足 $f|_{c_0}=0$ 且 $f(\mathbf1)=1$。若它是 $\ell^1$ 的规范双对偶像，则存在 $a\in\ell^1$ 使对任意 $y\in\ell^\infty$，$f(y)=\sum_j a_jy_j$。取每个标准坐标向量（都在 $c_0$）得到 $a_j=0$ 对所有 $j$，与 $f(\mathbf1)=1$ 矛盾。因此 $\ell^1$ 不自反。由第三题任意无限维 AL 空间含闭等距 $\ell^1$ 子空间，而自反空间的闭子空间自反，故它不自反。反向有限维 Banach 空间均自反，所以恰好有限维 AL 空间自反。
+
+</div>
+
+## 第一百零七章
+
+<div data-mb-solution="ch107-ex01-answer" data-mb-for="ch107-ex01">
+
+无限紧 Hausdorff 空间 $K$ 存在非孤立点 $p$，否则全空间离散，离散紧空间只能有限。取 $V_1=K$，在含 $p$ 的开邻域 $V_n$ 内选另一个点 $p_n$，然后利用 Hausdorff 性取两个互不相交、均在 $V_n$ 内的开邻域 $O_n$（含 $p_n$）和 $V_{n+1}$（含 $p$）。所有后续 $O_j$ 都在 $V_{n+1}$ 内，故 $O_n$ 两两不交。由紧 Hausdorff 空间的正规性，取开集 $W_n$ 使 $p_n\in W_n\subset\overline W_n\subset O_n$，再使用 Urysohn 引理分离闭点 $\{p_n\}$ 和闭集 $K\setminus W_n$，得到 $0\le e_n\le1$、$e_n(p_n)=1$、在 $K\setminus W_n$ 为零的连续函数。支撑包含于 $\overline W_n$，从而包含于 $O_n$。
+
+任意有限实系数组合 $\sum_n a_ne_n$ 在每个点至多一个项非零，所以绝对值不超过 $\max_n|a_n|$。在取得最大系数的 $p_n$ 处函数值恰为 $a_n$，因此范数等于 $\max_n|a_n|$。
+
+</div>
+
+<div data-mb-solution="ch107-ex02-answer" data-mb-for="ch107-ex02">
+
+对 $a=(a_n)\in c_0$，由第一题，任意有限尾和的范数为该段系数绝对值的最大值。因 $a_n\to0$，有限部分和为一致 Cauchy 列，于是 $\sum_n a_ne_n$ 一致收敛到连续函数 $J(a)$。线性性由极限保持。有限部分和的范数趋于 $\|a\|_\infty$，又因范数连续，故 $\|J(a)\|_\infty=\|a\|_\infty$。每个点至多一个 $e_n$ 非零且 $e_n\ge0$，故 $|J(a)|=J(|a|)$，它是格同态。$c_0$ 完备，等距像必闭。
+
+根据第102章，带序单位的无限维 AM 空间等距格同构为某无限 $K$ 的 $C(K)$，因而含有上述闭 $c_0$ 子空间。$c_0^*$ 为 $\ell^1$，其对偶为 $\ell^\infty$，而 $c_0$ 的规范嵌入在此识别下不是满射（比如恒一序列不趋零），所以 $c_0$ 不自反。自反 Banach 空间的闭子空间自反，故原 AM 空间不能自反。有限维则自然自反。
+
+</div>
+
+<div data-mb-solution="ch107-ex03-answer" data-mb-for="ch107-ex03">
+
+设原点列为 $r_n\to p$ 且 $r_n$ 彼此不同、均不等于 $p$。令 $V_1=K$。在每一步，$V_n$ 是含 $p$ 的开邻域，包含点列充分靠后的所有点，故可选新峰点 $p_n=r_{j_n}\in V_n$（$j_n$ 严格递增）。将 $p_n$ 与 $p$ 分入 $V_n$ 内的两个不交开集 $O_n,V_{n+1}$。由归纳，$O_n$ 两两不交且不含 $p$；保留的子列仍趋于 $p$。第一题构造的峰函数满足 $e_n(p_n)=1$、$e_n(p)=0$、$e_n(p_m)=0$ 对 $m\ne n$。
+
+令 $(Af)_n=f(p_n)-f(p)$。连续性保证其趋于零，故 $A:C(K)\to c_0$ 良定义；它显然线性且 $\|Af\|_\infty\le2\|f\|_\infty$。对 $a\in c_0$，$J(a)(p_n)=a_n$、$J(a)(p)=0$，因此 $AJ=I$。所以 $P=JA$ 满足 $P^2=J(AJ)A=JA=P$，像包含于 $Y$ 且在 $Y$ 上恒等；像恰为 $Y$。因为 $J$ 等距，$\|P\|\le2$。这得到所要求的投影。
+
+</div>
+
+<div data-mb-solution="ch107-ex04-answer" data-mb-for="ch107-ex04">
+
+给定有界投影 $Q:C(K)\to Y$，定义 $\lambda_n(f)=(J^{-1}Qf)_n$。由于 $J^{-1}$ 是等距、坐标函数范数一，故 $\|\lambda_n\|\le\|Q\|$。$Qe_n=e_n$，因此 $\lambda_n(e_n)=1$。而 $J^{-1}Q\mathbf1$ 属于 $c_0$，意味着 $\lambda_n(\mathbf1)\to0$。由 $0\le e_n\le1$ 知 $\|\mathbf1-2e_n\|_\infty\le1$，故
+
+$$
+2=\lim_{n\to\infty}|\lambda_n(\mathbf1)-2|
+=\lim_{n\to\infty}|\lambda_n(\mathbf1-2e_n)|
+\le\|Q\|.
+$$
+
+若另有正性，$e_n\le\mathbf1$ 会给 $Qe_n=e_n\le Q\mathbf1$。在峰值点 $p_n$ 取值即 $1\le(J^{-1}Q\mathbf1)_n$，每个坐标皆如此，违反该序列趋零。因此正投影不可能存在。
+
+</div>
+
+<div data-mb-solution="ch107-ex05-answer" data-mb-for="ch107-ex05">
+
+集合 $K$ 中所有 $1/n$ 都为孤立点，唯一聚点零。函数在这些孤立点任意取值，只需 $f(1/n)\to f(0)$ 即保证在零点连续。因此 $C(K)$ 等距识别为实收敛序列空间 $c$，以 $a_n=f(1/n)$ 表示，$f(0)=\lim a_n$。函数范数等于 $\sup_n|a_n|$（极限绝对值不超过此上确界）。
+
+峰函数 $e_n$ 的闭线性张成空间就是 $f(0)=0$ 的子空间，亦即 $c_0$。显式投影为 $(Pa)_n=a_n-\lim_j a_j$，对应 $(Pf)(0)=0$、$(Pf)(1/n)=f(1/n)-f(0)$。它在 $c_0$ 上恒等，值总趋于零，且 $\|Pa\|_\infty\le2\|a\|_\infty$。
+
+取收敛序列 $a=(1,-1,-1,\ldots)$，范数为一、极限为负一。则 $Pa=(2,0,0,\ldots)$，范数二，说明 $\|P\|=2$。这同时给出了显式的范数取等函数：$f(1)=1$，其余所有点函数值为负一。
+
+</div>
+
+## 第一百零八章
+
+<div data-mb-solution="ch108-ex01-answer" data-mb-for="ch108-ex01">
+
+若 $a\in\ell^1(I)$，有限部分和的绝对值之和有统一上界。因而对每个正整数 $m$，满足 $|a_i|\ge1/m$ 的指标只有有限个，否则有限和可以任意大。取这些有限集的并得到至多可数的非零支持。对弱零序列 $(a^{(n)})$，全部支持的并仍可数；若有限，弱零的逐坐标收敛立即给范数趋零，否则枚举为自然数坐标。
+
+假定存在 $\epsilon>0$ 与无穷多 $n$ 满足 $\|a^{(n)}\|_1\ge\epsilon$。设 $N_0=0$，递归先选 $n_j>n_{j-1}$ 在该无限子序列中并使 $\sum_{i\le N_{j-1}} |a_i^{(n_j)}|\le\epsilon/8$（每个固定坐标趋零），再用绝对可和性取 $N_j>N_{j-1}$ 使 $\sum_{i>N_j}|a_i^{(n_j)}|\le\epsilon/8$。故对应区块的绝对质量至少为 $3\epsilon/4$。定义 $g_i=\operatorname{sgn}(a_i^{(n_j)})$ 在第 $j$ 个区块，其他坐标置零。该固定序列有界，故 $a\mapsto\sum_i g_i a_i$ 为连续泛函。它在第 $j$ 个已选向量上的值至少区块质量减去两边余量，即 $\epsilon/2$，不可能趋零，矛盾。所以弱零列范数趋零，减去弱极限即得 Schur 性质。
+
+</div>
+
+<div data-mb-solution="ch108-ex02-answer" data-mb-for="ch108-ex02">
+
+若原子 $A_1,A_2$ 的交有正质量，交作为两个原子的可测子集必须分别具有两原子的全部质量，故它们仅相差零测集合。否则两原子几乎处处不交。按零集等价选原子代表，对于每个 $k\ge1$，质量至少 $1/k$ 的代表个数有限（任意有限个的质量和不能超过总质量）。所有原子质量为正，因此它们的等价类至多为这些有限族的可数并。按序从每个代表删去以前的交集，不改变其质量，故可取真正不交的代表。它们的可测并的补集无原子，否则产生一个未包含的原子等价类。
+
+对任意原子 $A$ 和可积实函数 $f$，令 $G(t)=\mu(A\cap\{f\le t\})/\mu(A)$。因原子性，$G(t)$ 只取零或一；因 $f$ 几乎处处有限，$G(-\infty)=0,G(+\infty)=1$，且 $G$ 非减、右连续。因此设 $c=\inf\{t:G(t)=1\}$（有限），有 $G(t)=0$ 当 $t<c$，$G(t)=1$ 当 $t\ge c$。由分布函数可知 $f=c$ 在 $A$ 上几乎处处成立。
+
+若剩余空间为零测集，则 $f$ 在每个原子 $A_j$ 分别取常数 $c_j$，且 $\|f\|_1=\sum_j\mu(A_j)|c_j|$。映射 $f\mapsto(\mu(A_j)c_j)_j$ 保持范数、线性及格模。任意绝对可和序列 $a_j$ 给出可测可积函数在 $A_j$ 上取 $a_j/\mu(A_j)$，所以映射满射，证毕。
+
+</div>
+
+<div data-mb-solution="ch108-ex03-answer" data-mb-for="ch108-ex03">
+
+无原子的有限测度集 $D$ 若有正质量，则不是原子，可分解成两个均正测度的可测子集；取较小的一半保留，质量至多原质量的 $1/2$。保留部分仍无原子，重复即可在有限步后找到正质量不超过任意给定 $\delta>0$ 的子集。
+
+取 $0<t<\mu(D)$，设 $E_0=\varnothing$。在已有 $E_j$ 后，若其质量等于 $t$，立即完成；否则在余集 $D\setminus E_j$ 上令 $M_j$ 为不超过尚欠质量 $t-\mu(E_j)$ 的可测子集质量的上确界。余集正质量且无原子，前述小集性质保证 $M_j>0$。按上确界定义选其中一个可测子集 $C_j$ 使 $M_j/2\le\mu(C_j)\le t-\mu(E_j)$，并置 $E_{j+1}=E_j\cup C_j$。
+
+递增并 $E$ 的质量 $v\le t$。若 $v<t$，最终余集正质量且无原子，故含一个小集 $D'\subset D\setminus E$ 满足 $0<\mu(D')\le t-v$。它与每一个 $E_j$ 不交且质量不大于每一步的尚欠量，所以 $M_j\ge\mu(D')$。这迫使每个增量 $\mu(C_j)\ge\mu(D')/2>0$，无穷步后违背总质量不超过 $t$。因此 $v=t$，取 $E$ 即得所求。端点 $t=0,\mu(D)$ 则分别选择空集、整个 $D$。
+
+</div>
+
+<div data-mb-solution="ch108-ex04-answer" data-mb-for="ch108-ex04">
+
+设 $B$ 是无原子、质量 $b\in(0,\infty)$ 的可测集。由上一题可以按一半质量递归划分每个单元。第 $n$ 层有 $2^n$ 个可测单元、各质量 $b/2^n$。在第 $n$ 次划分中，把每对兄弟单元的值分别赋 $+1$ 与 $-1$ 得函数 $r_n$，在 $B$ 外为零。因此 $\int_Br_n^2=b$。若 $m<n$，$r_m$ 在每个第 $n-1$ 层单元上常值，$r_n$ 在此单元积分为零，故 $\int_Br_mr_n=0$。
+
+令 $f_n=r_n/b$，则 $\|f_n\|_1=b/b=1$。任给 $L^1(B)$ 的有界线性泛函，可写为与某个 $g\in L^\infty(B)$ 配对。因 $b<\infty$，有 $g\in L^2(B)$。以标准正交列 $r_n/\sqrt b$ 应用 Bessel 不等式，平方内积之和有限，因而 $\int_B gr_n/\sqrt b\to0$，进而 $\int_B gf_n\to0$；即 $f_n\rightharpoonup0$。扩展到任何包含该有限部分的更大空间时，限制一个全局连续泛函到这个部分即可应用同一结论。
+
+在 $[0,1]$ 的 Lebesgue 测度上，可取第 $n$ 层半开 dyadic 区间 $[k2^{-n},(k+1)2^{-n})$，$0\le k<2^n$。令 $r_n(x)=(-1)^k$ 于该区间内，端点一可任意指定。每一父区间分成一正一负的等长度兄弟区间，因此上述正交与弱零论证直接适用，且 $b=1$，归一化不再需要改变这些函数的大小。
+
+</div>
+
+<div data-mb-solution="ch108-ex05-answer" data-mb-for="ch108-ex05">
+
+第104章给 AL 空间的等距格同构为 $(\bigoplus_i L^1(\Omega_i,\mu_i))_{\ell^1}$，各 $\mu_i$ 有限。若每个有限部分纯原子，第二题给出各自对应的 $\ell^1(J_i)$；汇合成所有原子指标的不交并 $J=\coprod_i J_i$，由非负绝对和可按分组求和知整个直和等距格同构于 $\ell^1(J)$。第一题证明此空间具有 Schur 性质（不要求 $J$ 可数）。
+
+若存在部分有正质量无原子剩余集，第四题在该有限部分中构造范数一弱零序列。将其嵌入整个直和后仍有范数一，而且整个空间的任何连续泛函限制到该部分仍连续，故仍弱零，违反 Schur 性质。有限测度原子分解保证上述两种情形尽其可能；零空间包含在空指标集情形中。这证明充要判据。
+
+具体而言，$\ell^1(\mathbb N)\oplus_1 L^1([0,1])$ 含有无原子的第二部分，所以不具有 Schur 性质；而即便 $I$ 不可数，$\ell^1(I)$ 中每个弱零序列的支持并仍至多可数，第一题的论证照样成立，所以具有 Schur 性质。两者在无限维情形均可不自反，可见 Schur 性质与自反性不同。
+
+</div>
+
+## 第一百零九章
+
+<div data-mb-solution="ch109-ex01-answer" data-mb-for="ch109-ex01">
+
+紧算子是使定义域单位球的像在范数拓扑下相对紧的有界线性算子；弱紧算子只要求该像的弱相对紧；完全连续则指任意弱收敛的输入序列的像在范数下趋于相应的像。因为范数收敛蕴含弱收敛，范数紧集也是弱紧集，故紧算子弱紧。
+
+若 $T$ 紧且 $x_n\rightharpoonup x$，一致有界原理给序列有界。假设 $\|Tx_n-Tx\|$ 不趋零，可取整个误差至少 $\epsilon>0$ 的子序列。紧性给该像序列的范数收敛子列 $Tx_{n_j}\to y$，所以它也弱收敛到 $y$。然而 $T$ 连续线性，原弱收敛给 $Tx_{n_j}\rightharpoonup Tx$，弱极限唯一使 $y=Tx$，与选取的距离下界矛盾。因此紧算子完全连续。
+
+这个证明的关键是取像的范数收敛子列。弱紧只提供弱紧性，不能照搬范数收敛这一环节。是否对某个定义域的全部弱紧算子仍成立，正是定义 DP 性质的内容，而不是弱紧性本身的直接定义。
+
+</div>
+
+<div data-mb-solution="ch109-ex02-answer" data-mb-for="ch109-ex02">
+
+设 $x_n\rightharpoonup0$ 于 $X$，$T:X\to Y$ 弱紧。若 $\|Tx_n\|$ 不趋零，取子序列重新编号，使每项至少 $\epsilon>0$。由 Hahn–Banach，选 $\|y_n^*\|\le1$ 且 $y_n^*(Tx_n)=\|Tx_n\|\ge\epsilon$。第46章伴随弱紧定理使 $(T^*y_n^*)$ 相对弱紧；用 Eberlein–Šmulian 定理取弱收敛子列至 $\varphi\in X^*$。于是 $\psi_j=T^*y_{n_j}^*-\varphi\rightharpoonup0$ 在 $X^*$ 中。双弱配对假设给 $\psi_j(x_{n_j})\to0$，而 $x_{n_j}\rightharpoonup0$ 给 $\varphi(x_{n_j})\to0$，所以
+
+$$
+y_{n_j}^*(Tx_{n_j})=\psi_j(x_{n_j})+\varphi(x_{n_j})\to0.
+$$
+
+矛盾于统一正下界。这样证明弱零列的像范数趋零；对一般弱收敛序列减去极限即可得到完全连续性。
+
+</div>
+
+<div data-mb-solution="ch109-ex03-answer" data-mb-for="ch109-ex03">
+
+给定 $\varphi_n\rightharpoonup0$ 在 $X^*$，令 $Tx=(\varphi_n(x))_n$。因为固定 $x$ 的评价对应 $X^{**}$ 的一个元素，弱收敛保证序列值趋零，即 $Tx\in c_0$。一致有界原理给 $\sup_n\|\varphi_n\|<\infty$，所以 $T$ 有界线性。
+
+$c_0$ 的对偶为 $\ell^1$，其标准坐标向量 $e_n$ 满足 $(T^*e_n)(x)=(Tx)_n=\varphi_n(x)$。故对任意 $x^{**}\in X^{**}$，其双伴随像作为 $\ell^\infty$ 序列的第 $n$ 个坐标为
+
+$$
+(T^{**}x^{**})_n=x^{**}(T^*e_n)=x^{**}(\varphi_n).
+$$
+
+$\varphi_n$ 是弱零而非仅弱星零，故对任意 $x^{**}$ 上式皆趋零，即 $T^{**}x^{**}\in c_0$。第46章的 Gantmacher 弱紧判据给 $T$ 弱紧。若 $X$ 有 DP 性质，且 $x_n\rightharpoonup0$，则 $\|Tx_n\|_\infty\to0$。第 $n$ 个坐标绝对值 $|\varphi_n(x_n)|$ 不超过该范数，于是趋零，反方向完成。
+
+</div>
+
+<div data-mb-solution="ch109-ex04-answer" data-mb-for="ch109-ex04">
+
+令
+
+$$
+\lambda=\sum_{n\ge1}\frac{2^{-n}}{1+\|\mu_n\|}|\mu_n|.
+$$
+
+每项正测度，且其总质量不超过 $2^{-n}$，所以 $\lambda$ 有限。有限部分和正则，尾部的统一质量趋零，故 $\lambda$ 正则。若 $\lambda(E)=0$，每个非负项都为零，所以 $|\mu_n|(E)=0$，即 $\mu_n\ll\lambda$。由 Radon–Nikodym 定理，$\mu_n=g_n\lambda$、$g_n\in L^1(\lambda)$。
+
+映射 $J:g\mapsto g\lambda$ 将可积实函数映为有限正则符号测度，正则性可由 $g$ 的积分截断和 $\lambda$ 的正则性获得；总变差为 $|g|\lambda$，故 $\|Jg\|_{M(K)}=\|g\|_1$，是线性等距嵌入、像闭。对任意 $\psi\in(L^1(\lambda))^*$，$\psi\circ J^{-1}$ 是像上的有界泛函，Hahn–Banach 可将它延拓为 $\widetilde\psi\in M(K)^*$。因 $\mu_n$ 弱零，
+
+$$
+\psi(g_n)=\widetilde\psi(Jg_n)=\widetilde\psi(\mu_n)\to0.
+$$
+
+这对任意 $\psi$ 成立，故 $g_n\rightharpoonup0$ 在 $L^1(\lambda)$。
+
+</div>
+
+<div data-mb-solution="ch109-ex05-answer" data-mb-for="ch109-ex05">
+
+设 $f_n$ 在 $C(K)$ 弱零，$\mu_n$ 在 $M(K)$ 弱零。第四题给共同有限支配测度 $\lambda$ 及弱零密度 $g_n$。弱收敛序列的一致可积性（有限测度的 Dunford–Pettis 紧性定理）使 $\sup_n\int_{|g_n|>R}|g_n|d\lambda\to0$。因 $f_n$ 弱零，点评价得 $f_n(x)\to0$，一致有界定理给 $\sup_n\|f_n\|_\infty=M<\infty$，故 $\int|f_n|d\lambda\to0$。分割积分，
+
+$$
+\left|\int f_n\,d\mu_n\right|\le
+R\int|f_n|d\lambda+M\int_{|g_n|>R}|g_n|d\lambda.
+$$
+
+固定 $R$ 后第一项趋零，随后增大 $R$ 使第二项统一趋零。由定理 109.1，$C(K)$ 具有 DP 性质。
+
+然而在 $[0,1]$ 中，取 $e_n$ 为支撑在 $[2^{-n-1},2^{-n}]$ 上的连续三角峰函数，在区间中心达到一、端点为零、其余位置零。区间内部两两不交且只可能在零累积，所以对每个点 $t$，$e_n(t)\to0$，且 $\|e_n\|_\infty=1$。任意连续函数空间的对偶泛函由有限正则符号测度表示，对其全变差应用支配收敛，得 $\int e_n\,d\nu\to0$。故此序列弱零但范数不趋零，表明 $C([0,1])$ 没有 Schur 性质，虽然已知其具有 DP 性质。
+
+</div>
+
+## 第一百一十章
+
+<div data-mb-solution="ch110-ex01-answer" data-mb-for="ch110-ex01">
+
+有限正测度上的实 $L^\infty$ 具有序单位 $\mathbf1$，序单位范数就是本质上确界范数，并满足 AM 性质。由第102章，有等距格同构 $J:L^\infty(\mu)\to C(K)$、$J\mathbf1=\mathbf1$。积分泛函 $\Lambda(g)=\int g\,d\mu$ 正且有界，故 $\Lambda J^{-1}$ 由有限正则正测度 $\sigma$ 表示，$\sigma(K)=\mu(\Omega)$。保持格模给
+
+$$
+\int|g|d\mu=\int_K J(|g|)d\sigma=\int_K|Jg|d\sigma.
+$$
+
+若 $g_n\rightharpoonup0$ 在 $L^\infty$，连续线性格同构将其送为 $C(K)$ 的弱零序列。因此所有固定点的评价趋零，一致有界性给范数统一界。对有限测度 $\sigma$ 使用支配收敛，得到 $\|g_n\|_1=\int_K|Jg_n|d\sigma\to0$。
+
+这里 $K$ 的点评价是 $C(K)$ 的连续泛函，其拉回是 $(L^\infty)^*$ 中的泛函，未必来自 $L^1(\mu)$ 的积分测试。若只知道弱星收敛（仅由 $L^1(\mu)$ 测试），上述逐点评价趋零并不跟随；第三题将给反例。
+
+</div>
+
+<div data-mb-solution="ch110-ex02-answer" data-mb-for="ch110-ex02">
+
+给定两个弱零序列 $f_n\in L^1(\mu),g_n\in L^\infty(\mu)$。有限测度上的 Dunford–Pettis 定理保证弱零 $f_n$ 一致可积，故 $\sup_n\int_{|f_n|>R}|f_n|d\mu\to0$。$g_n$ 的一致有界性给 $M=\sup_n\|g_n\|_\infty<\infty$，而第一题给 $\int|g_n|d\mu\to0$。所以
+
+$$
+\left|\int f_ng_n\,d\mu\right|\le
+R\int |g_n|d\mu+M\int_{|f_n|>R}|f_n|d\mu.
+$$
+
+固定 $R$，第一项令 $n\to\infty$ 消失；第二项随后通过 $R\to\infty$ 统一变小，故配对趋零。由第109章的充要判据，这意味着有限测度 $L^1$ 的 DP 性质。若测度总质量为零，结论直接成立。
+
+</div>
+
+<div data-mb-solution="ch110-ex03-answer" data-mb-for="ch110-ex03">
+
+取 $r_n(t)=(-1)^k$ 于 dyadic 区间 $[k2^{-n},(k+1)2^{-n})$（端点一任意赋值）。每个第 $n-1$ 层区间内，$r_n$ 在两半分别为正一、负一，积分为零。若 $m<n$，$r_m$ 在第 $n-1$ 层区间上恒定，所以 $\int r_nr_m=0$。又 $\int r_n^2=1$，故 $(r_n)$ 是 $L^2$ 标准正交列。
+
+对任意 $g\in L^\infty([0,1])$，它也在 $L^2$ 中，Bessel 不等式使 $\int gr_n\to0$，即 $r_n$ 在 $L^1$ 中弱零。对任意 $h\in L^1$，取其截断 $h_R=\max(-R,\min(h,R))\in L^\infty$，则
+
+$$
+\left|\int hr_n\right|\le
+\left|\int h_Rr_n\right|+\|h-h_R\|_1
+$$
+
+因为 $\|r_n\|_\infty=1$。先令 $n\to\infty$，再令 $R\to\infty$，得任意 $L^1$ 测试的积分趋零，即 $r_n$ 在 $L^\infty$ 中弱星零。
+
+然而 $\int r_n r_n=1$，不趋零。特别由第二题这组 $L^\infty$ 序列不可能弱零。故弱星零不能替换双弱零配对条件中的对偶弱零假设。
+
+</div>
+
+<div data-mb-solution="ch110-ex04-answer" data-mb-for="ch110-ex04">
+
+由第104章，$X$ 等距格同构为 $(\bigoplus_{i\in I}L^1(\mu_i))_{\ell^1}$，每个 $\mu_i$ 有限。给定 $x_n\rightharpoonup0$ 在 $X$、$\varphi_n\rightharpoonup0$ 在 $X^*$，每一向量的非零分量指标至多可数，因而整个序列的分量支持并 $J$ 至多可数。把所有分量在 $J$ 外为零的闭子空间记作 $Y$，则 $x_n$ 在 $Y$ 中弱零（Hahn–Banach 延拓 $Y$ 上的泛函）；另一方面限制映射 $X^*\to Y^*$ 有界线性，故 $\psi_n=\varphi_n|_Y\rightharpoonup0$ 在 $Y^*$。
+
+对可数 $J=\{j_k\}$ 的有限测度部分，不交并上分别设 $\lambda_k=c_k\mu_{j_k}$，其中 $c_k=2^{-k}/(1+\mu_{j_k}(\Omega_{j_k}))>0$。再取不交并的测度 $\lambda$，总质量不超过一。映射 $x\mapsto g$ 在第 $k$ 个部分定义为 $g=x_{j_k}/c_k$，其范数
+
+$$
+\int |g|d\lambda=\sum_k c_k\int |x_{j_k}/c_k|d\mu_{j_k}
+=\sum_k\|x_{j_k}\|_1.
+$$
+
+线性及格性质显然，逆映射是各部分乘以 $c_k$，因此 $Y$ 等距格同构到有限测度的 $L^1(\lambda)$。第二题给 $Y$ 有 DP 性质，再用第109章的双弱配对判据，得 $\psi_n(x_n)\to0$。这等于 $\varphi_n(x_n)$，所以原空间 $X$ 也满足配对判据、具有 DP 性质。有限个分量可用同样有限求和；若支持为空则所有 $x_n$ 为零，亦成立。
+
+</div>
+
+<div data-mb-solution="ch110-ex05-answer" data-mb-for="ch110-ex05">
+
+自然嵌入 $Tf=f$ 满足 $\|Tf\|_1\le\|f\|_\infty$，所以有界。单位球像中所有函数绝对值不超过一，因而在有限 Lebesgue 测度上是一致可积族。由有限测度的 Dunford–Pettis 紧性定理，这个像相对弱紧，故 $T$ 弱紧。
+
+第109章表明 $C([0,1])$ 有 DP 性质，所以 $T$ 完全连续。也可直接证明：若 $f_n\rightharpoonup f$，则 $f_n-f$ 逐点趋零且一致有界，支配收敛给 $\|Tf_n-Tf\|_1\to0$。
+
+然而取 $f_n(t)=\sin(2\pi nt)$，$n\ge1$，各函数上确界范数一。对 $m\ne n$，由三角函数正交，
+
+$$
+\int_0^1|f_n-f_m|^2dt=\int_0^1f_n^2+\int_0^1f_m^2-2\int_0^1f_nf_m=1.
+$$
+
+又 $|f_n-f_m|\le2$，故 $1\le2\int_0^1|f_n-f_m|dt$，即 $\|Tf_n-Tf_m\|_1\ge1/2$。这组单位球中函数的像无范数 Cauchy 子列，故 $T$ 不紧。由此明确地区分了弱紧、完全连续与紧算子的条件。
+
+</div>
+
+## 第一百一十一章
+
+<div data-mb-solution="ch111-ex01-answer" data-mb-for="ch111-ex01">
+
+设 $J:Y\to X$ 为有补空间的包含映射、$P:X\to Y$ 为有界投影，$PJ=I_Y$。对 $Y$ 中弱零列 $y_n$、$Y^*$ 中弱零列 $\psi_n$，有界线性映射保持弱零，故 $Jy_n$ 于 $X$ 弱零、$P^*\psi_n$ 于 $X^*$ 弱零。由 $X$ 的 DP 判据，
+
+$$
+\psi_n(y_n)=(P^*\psi_n)(Jy_n)\to0,
+$$
+
+从而 $Y$ 有 DP。若 $U:Y\to X$ 为 Banach 空间同构，取 $J=U$、$P=U^{-1}$，同样的配对证明可用；对逆同构再使用一次即证明性质双向不变。
+
+</div>
+
+<div data-mb-solution="ch111-ex02-answer" data-mb-for="ch111-ex02">
+
+对 $E=(\bigoplus X_j)_{\ell^1}$ 的泛函 $\varphi$，限制到坐标得 $\varphi_j\in X_j^*$、$\|\varphi_j\|\le\|\varphi\|$。有限支撑向量在 $E$ 中稠密，故由限制唯一确定 $\varphi(x)=\sum_j\varphi_j(x_j)$。任何 $\sup_j\|\varphi_j\|<\infty$ 的族均使此级数绝对收敛，泛函范数不超过该上确界，单坐标测试给反向，故得到等距对应。
+
+设弱零序列 $x^n$ 不具有一致范数尾，存在 $\epsilon>0$，对所有 $N$ 可找 $n$ 使 $\sum_{j>N}\|x_j^n\|>\epsilon$。递归处理：已有前面块上的总泛函 $a^{(k-1)}$，支撑至 $Q_{k-1}$，范数不超过一。由弱零可取 $N_k>n_{k-1}$，对 $n\ge N_k$ 有 $|a^{(k-1)}(x^n)|<\epsilon/8$。有限多个 $n<N_k$ 各自尾趋零，选 $P_k\ge Q_{k-1}$ 令这些尾全小于 $\epsilon$。由反设取得尾大于 $\epsilon$ 的 $x^{n_k}$，故必须 $n_k\ge N_k$。选择 $Q_k>P_k$ 使 $x^{n_k}$ 在 $Q_k$ 后尾小于 $\epsilon/8$，则本块范数和超过 $7\epsilon/8$。在本块各坐标用 Hahn–Banach 选范数至多一的泛函取到对应向量的正实范数；其他未分配空隙置零。拼接所有块得到范数至多一的单个泛函 $\varphi$。它在每个 $x^{n_k}$ 上，前块绝对贡献小于 $\epsilon/8$，本块正贡献超过 $7\epsilon/8$，未来块绝对贡献小于 $\epsilon/8$，故实部超过 $5\epsilon/8$。与弱零矛盾，即证一致尾。
+
+</div>
+
+<div data-mb-solution="ch111-ex03-answer" data-mb-for="ch111-ex03">
+
+若各坐标空间有 DP，给定 $\ell^1$ 直和中弱零列 $x^n$ 与其对偶中的弱零列 $\varphi^n$。固定坐标的原、对偶限制映射有界，所以各坐标均弱零，由 DP 性质得 $\varphi_j^n(x_j^n)\to0$。令 $M=\sup_n\|\varphi^n\|<\infty$，有
+
+$$
+|\varphi^n(x^n)|\le\sum_{j\le N}|\varphi_j^n(x_j^n)|+M\sum_{j>N}\|x_j^n\|.
+$$
+
+第二题引理使尾范数一致小，有限和趋零，故全配对趋零。不可数情形下，每个绝对可和向量的非零支持至多可数（它为阈值 $\|x_i\|\ge1/k$ 的有限集合之并），全序列支持并仍可数。通过坐标投影把向量及对偶泛函限制到这个可数子直和，限制映射有界，各弱零条件保持，且实际配对不变，因此同样成立。反过来，每个坐标空间在全直和中皆有补，由第一题继承 DP 性质。
+
+</div>
+
+<div data-mb-solution="ch111-ex04-answer" data-mb-for="ch111-ex04">
+
+设 $D=(\bigoplus X_j)_{c_0}$。对 $\varphi\in D^*$，坐标限制为 $\varphi_j$。给定任意有限指标集合，取每个坐标范数至多一的向量，使配对为任意接近 $\|\varphi_j\|$ 的非负实数，合并成有限支撑向量，范数仍至多一；将误差趋零得 $\sum_{j\in J}\|\varphi_j\|\le\|\varphi\|$。所以坐标泛函绝对可和。从有限支撑向量的稠密性和绝对和估计，整个泛函恰为 $\sum_j\varphi_j(x_j)$，范数等于该绝对范数和。反过来任一 $\ell^1$ 泛函族都定义这种有界泛函。给定原、对偶的弱零列 $x^n,\varphi^n$，固定坐标上由 DP 性质得配对趋零。由于对偶为 $\ell^1$ 直和，引理 111.1 给其弱零列的一致范数尾；原序列的一致范数界 $M$ 于是控制
+
+$$
+|\varphi^n(x^n)|\le\sum_{j\le N}|\varphi_j^n(x_j^n)|+M\sum_{j>N}\|\varphi_j^n\|\to0
+$$
+
+（先令尾小，再使有限和小）。不可数时 $c_0$ 向量的有限支撑近似及有限集合测试同样成立，对偶的支持并可数，将原序列限制到其上即可。逆向由各坐标的有补性得到。关键尾部是对偶 $\varphi^n$ 的绝对范数尾，而非 $x^n$ 的上确界范数尾。
+
+</div>
+
+<div data-mb-solution="ch111-ex05-answer" data-mb-for="ch111-ex05">
+
+$c_0$ 的对偶是 $\ell^1$，而每个 $\varphi=(\varphi_j)\in\ell^1$ 满足 $\varphi(e_n)=\varphi_n\to0$，故标准单位向量列弱零。但对每个 $N$，取 $n>N$ 就有 $\sup_{j>N}|(e_n)_j|=1$，因此 $\sup_n\sup_{j>N}|(e_n)_j|=1$，没有统一 $c_0$ 尾。在 $\ell^1$ 上，标准单位向量列被常值泛函 $(1,1,\ldots)\in\ell^\infty$ 测得恒为一，所以并不弱零。这和引理并不冲突：引理针对的是 $\ell^1$ 直和中的弱零序列，$c_0$ 直和中的应用对象则是其 $\ell^1$ 对偶的弱零序列，而非原序列。
+
+</div>
+
+## 第一百一十二章
+
+<div data-mb-solution="ch112-ex01-answer" data-mb-for="ch112-ex01">
+
+任给有界序列 $x_n$，第一段弱紧性使 $(Ax_n)$ 包含于弱紧集，Eberlein–Šmulian 定理给子列 $Ax_{n_k}\rightharpoonup y$。中间空间 $Y$ 有 DP 性质且第二段 $B$ 弱紧，故 $B$ 完全连续，于是 $\|BAx_{n_k}-By\|\to0$。由紧算子的序列判据，$BA$ 紧。综上，只需要 $A$ 弱紧、$B$ 完全连续即可；DP 性质用于把第二段弱紧升级为完全连续。
+
+</div>
+
+<div data-mb-solution="ch112-ex02-answer" data-mb-for="ch112-ex02">
+
+若 $y_n\rightharpoonup0$ 于 $Y$，一致有界给 $M=\sup_n\|y_n\|<\infty$。定义 $A(a)=\sum_na_ny_n$，对 $a\in\ell^1$ 绝对范数收敛，$\|A(a)\|\le M\|a\|_1$，且 $Ae_n=y_n$。由对偶定义 $A^*\varphi=(\varphi(y_n))_n\in c_0\subset\ell^\infty$。任意 $\Lambda\in(\ell^\infty)^*$，其到 $c_0$ 的限制为某 $\ell^1$ 系数 $b=(b_n)$。于是
+
+$$
+(A^{**}\Lambda)(\varphi)=\Lambda(A^*\varphi)=\sum_n b_n\varphi(y_n)=\varphi(\sum_nb_ny_n).
+$$
+
+最后的范数收敛级数定义 $y\in Y$，故 $A^{**}\Lambda$ 等于 $Y$ 的规范嵌入在 $y$ 的值。对所有双对偶元素皆成立，故 Gantmacher 判据说明 $A$ 弱紧。
+
+</div>
+
+<div data-mb-solution="ch112-ex03-answer" data-mb-for="ch112-ex03">
+
+假设对任意弱紧 $A:\ell^1\to Y$ 和弱紧 $B:Y\to Z$（$Z$ 任意），$BA$ 均紧。若 $Y$ 没有 DP，则某弱紧 $B$ 不完全连续，故存在弱收敛序列，其像不范数收敛至相应的像极限。减去该弱极限并取子列，得到 $y_n\rightharpoonup0$、$\|By_n\|\ge\epsilon>0$。第二题构造弱紧 $A$ 使 $Ae_n=y_n$。假设使 $BA$ 紧，故有界列 $e_n$ 的像 $BAe_n=By_n$ 含范数收敛子列。由于 $By_n$ 弱零，范数子列的极限只能为零，但范数下界 $\epsilon$ 排除它。矛盾说明所有弱紧 $B$ 均完全连续，即 $Y$ 有 DP 性质。第一题给从 DP 到任意第一段定义域的复合紧性，而限制为 $\ell^1$ 明显只是该复合条件的特例，故三者等价。
+
+</div>
+
+<div data-mb-solution="ch112-ex04-answer" data-mb-for="ch112-ex04">
+
+令 $Y=C([0,1])\oplus_{\ell^1}L^1([0,1])$。由第109、110章，两分量均 DP；第111章保证 $Y$ 也具有 DP 性质。记自然嵌入为 $J$，取 $T(f,g)=(0,Jf)$，这是由第一分量投影、弱紧 $J$、第二分量包含复合而成的弱紧算子。弱紧性保持于左右复合有界算子的原因是左复合有界线性映射弱连续，右复合有界则只改变输入球的固定倍数。取 $\|(\sin(2\pi nt),0)\|=1$ 的输入，对不同正整数 $n,m$，正交性给差的 $L^2$ 范数平方为一，且其上确界范数不超过二，所以
+
+$$
+\|J(\sin(2\pi n\cdot))-J(\sin(2\pi m\cdot))\|_1\ge\frac12.
+$$
+
+故 $T$ 非紧。由于输出的第一分量总为零，再作用一次得到 $T^2=0$，当然紧。这显示复合紧不蕴含单个算子紧。
+
+</div>
+
+<div data-mb-solution="ch112-ex05-answer" data-mb-for="ch112-ex05">
+
+反身 $Y$ 的闭单位球弱紧，故恒等算子弱紧。若它有 DP 性质，恒等算子完全连续，弱收敛遂推出范数收敛；结合 Eberlein–Šmulian，单位球中每个序列有范数收敛子列，故单位球范数紧，只能是有限维（Riesz 引理）。反向有限维的弱、范数拓扑相同，因此有 DP。取实无限维 Hilbert 空间 $H$，令 $K$ 为赋予弱拓扑的闭单位球，反身性给 $K$ 紧而 Hausdorff。$Jh(k)=\langle h,k\rangle$ 在 $K$ 上连续，且 $\|Jh\|_\infty=\|h\|$，因为 Cauchy–Schwarz 给上界，$h\ne0$ 时取 $k=h/\|h\|$ 得等号。故 $J(H)$ 为 $C(K)$ 闭子空间；$C(K)$ 有 DP，而 $J(H)$ 与无限维反身 $H$ 同构没有 DP。因此像不可能有补，否则第111章的传递性给矛盾。另取所有 $X_j=\mathbb R$，各自均有 DP，但当 $1<p<\infty$ 时，$\ell^p$ 直和为无限维反身 $\ell^p$，没有 DP，故中间指数的直和不保 DP。
+
+</div>
+
+## 第一百一十三章
+
+<div data-mb-solution="ch113-ex01-answer" data-mb-for="ch113-ex01">
+
+若 $A$ 范数相对紧，给定弱星零序列 $\varphi_n$，一致有界原理给 $M=\sup_n\|\varphi_n\|<\infty$。对任意 $\epsilon>0$ 取有限 $\epsilon$ 网 $x_1,\ldots,x_N$，则 $\sup_A|\varphi_n(x)|\le M\epsilon+\max_j|\varphi_n(x_j)|$；第二项趋零，再令 $\epsilon\downarrow0$，得有限制性。弱零对偶序列亦弱星零，故有限制集合当然为 DP 集合。在 $c_0$ 中，$e_n\rightharpoonup0$ 因任何 $\ell^1$ 读数序列的第 $n$ 项趋零。集合 $\{0\}\cup\{e_n\}$ 弱紧，而第111章知 $c_0$ 有 DP 性质，因此定理 113.1 给 $\{e_n\}$ 为 DP 集合。另一方面 $\varphi_n=e_n^*$ 在 $c_0^*=\ell^1$ 中弱星零（$\varphi_n(x)=x_n\to0$ 对任意 $x\in c_0$），却有 $\sup_j|\varphi_n(e_j)|=1$，所以该集合不是有限制集合。
+
+</div>
+
+<div data-mb-solution="ch113-ex02-answer" data-mb-for="ch113-ex02">
+
+设 $X$ 有 DP，反设相对弱紧集合 $A$ 不是 DP 集合。可找到弱零对偶序列 $\varphi_n$、$x_n\in A$ 及 $\epsilon>0$，使 $|\varphi_n(x_n)|\ge\epsilon$（先取违反上确界收敛的子列，再选用较小的正阈值）。由相对弱紧性和 Eberlein–Šmulian 定理，抽出 $x_{n_k}\rightharpoonup x$。双弱零配对判据给 $\varphi_{n_k}(x_{n_k}-x)\to0$，而 $\varphi_{n_k}(x)\to0$，矛盾。反过来若每个相对弱紧集合都 DP，取任意弱零原序列 $x_n$、弱零对偶序列 $\varphi_n$，集合 $A=\{0,x_1,x_2,\ldots\}$ 弱紧：开覆盖中的一个零邻域包含所有充分晚的项，剩余有限项有限覆盖。故 $\sup_{x\in A}|\varphi_n(x)|\to0$，特别 $|\varphi_n(x_n)|\to0$，由配对判据 $X$ 有 DP 性质。
+
+</div>
+
+<div data-mb-solution="ch113-ex03-answer" data-mb-for="ch113-ex03">
+
+假设有界 $A$ 非相对紧。若对每个 $\epsilon>0$ 都有有限维 $E$ 使 $\sup_A\operatorname{dist}(x,E)\le\epsilon$，则取 $2\epsilon$ 误差的近似向量于 $E$；它们范数统一有界，由有限维全有界性存在有限 $\epsilon$ 网。于是 $A$ 有有限 $3\epsilon$ 网，对任意 $\epsilon$ 都如此，因此是全有界集；由完备性相对紧，矛盾。故存在统一 $\epsilon>0$，使每个有限维 $E$ 都有 $x\in A$ 距离超过 $\epsilon$。
+
+递归选 $x_n\in A$，令 $E_{n-1}=\operatorname{span}(x_1,\ldots,x_{n-1})$，且 $\operatorname{dist}(x_n,E_{n-1})>\epsilon$。在商空间上为 $x_n+E_{n-1}$ 选范数一的支撑泛函，与商映射复合得 $\varphi_n\in B_{X^*}$，消去 $E_{n-1}$，在 $x_n$ 上取正实值严格大于 $\epsilon$。若 $B_{X^*}$ 弱星序列紧，取子列 $\varphi_{n_k}\rightharpoonup^*\varphi$；每个固定 $x_j$ 被所有足够晚的泛函消去，所以 $\varphi(x_j)=0$。于是 $\psi_k=\varphi_{n_k}-\varphi$ 弱星零，但 $\sup_{x\in A}|\psi_k(x)|\ge|\psi_k(x_{n_k})|>\epsilon$。若 $A$ 有限制便产生矛盾，所以所有有限制有界集合相对紧，即 $X$ 有 GP 性质。
+
+</div>
+
+<div data-mb-solution="ch113-ex04-answer" data-mb-for="ch113-ex04">
+
+$X$ 可分时，选范数稠密的可数点集 $(v_j)$。对任何单位球中的对偶序列，由标量有界性逐个抽取在 $v_j$ 上收敛的子列，再对角化得到在所有这些点上均收敛的子列 $\varphi_{n_k}$。对任意 $x$ 及逼近它的 $v_j$，
+
+$$
+|\varphi_{n_k}(x)-\varphi_{n_\ell}(x)|
+\le 2\|x-v_j\|+|\varphi_{n_k}(v_j)-\varphi_{n_\ell}(v_j)|.
+$$
+
+先使距离小，再使最后差小，故全空间点态 Cauchy，极限为范数至多一的线性泛函。于是单位球弱星序列紧，应用定理 113.2。若 $X$ 反身，则 $X^*$ 反身，其单位球弱紧，Eberlein–Šmulian 给弱序列紧性；在 $X^*$ 上由 $X$ 与 $X^{**}$ 定义的拓扑相同（规范映射满射），所以也弱星序列紧。再次应用定理得 GP。
+
+</div>
+
+<div data-mb-solution="ch113-ex05-answer" data-mb-for="ch113-ex05">
+
+令 $T:E\to X$ 有界。由伴随范数定义，
+
+$$
+\|T^*\varphi_n\|=\sup_{\|u\|\le1}|\varphi_n(Tu)|,
+$$
+
+所以对每个弱星零对偶列要求左侧趋零，恰是 $T(B_E)$ 有限制的要求。紧算子的单位球像相对紧，故一定有限制；若 $X$ 有 GP 性质，有限制算子的像必相对紧，故紧。对于闭子空间 $Y\subset X$ 和在 $Y$ 中有限制的 $A\subset Y$，任意 $\varphi_n$ 在 $X^*$ 中弱星零，其限制在 $Y^*$ 中弱星零，故 $\sup_A|\varphi_n(x)|\to0$，证明在 $X$ 中有限制。若 $P:X\to Y$ 为有界投影且 $A$ 在 $X$ 中有限制，对任意弱星零 $\psi_n\in Y^*$，$P^*\psi_n$ 在 $X^*$ 中弱星零（读数为 $\psi_n(Px)$），且在 $A$ 上等于原 $\psi_n$，故 $A$ 在 $Y$ 中有限制。没有有界投影时，后一证明不能靠随意逐个延拓完成。
+
+</div>
+
+## 第一百一十四章
+
+<div data-mb-solution="ch114-ex01-answer" data-mb-for="ch114-ex01">
+
+给 $\varphi\in(\ell^\infty)^*$，令 $\mu(A)=\varphi(\mathbf1_A)$，因有限个不交集的指标和是并集指标，$\mu$ 有限可加。对 $E$ 的有限分割 $(E_j)$，选择模不超过一的相位 $\alpha_j$ 使 $\alpha_j\mu(E_j)=|\mu(E_j)|$（零项任意），则 $\|\sum_j\alpha_j\mathbf1_{E_j}\|_\infty\le1$，所以 $\sum_j|\mu(E_j)|=|\varphi(\sum_j\alpha_j\mathbf1_{E_j})|\le\|\varphi\|$。取上确界得 $|\mu|(E)\le\|\varphi\|$，显然也有 $|\mu(E)|\le|\mu|(E)$。若 $E\subset F$，把 $E$ 的任意有限分割补上 $F\setminus E$ 便得 $F$ 的分割，绝对值和不减少，故变差非减。若 $E_1,\ldots,E_k$ 不交，对每个 $E_i$ 选接近其变差的分割，合并所有分割，得到统一上界 $\|\varphi\|$；再令逼近误差零便有 $\sum_{i=1}^k|\mu|(E_i)\le\|\varphi\|$。因 $k$ 任意，可知无限个不交集里仅有限个能发生某固定正变差以上的读数。
+
+</div>
+
+<div data-mb-solution="ch114-ex02-answer" data-mb-for="ch114-ex02">
+
+若结论失败，存在 $\epsilon>0$，无限多个 $n$ 满足单点绝对值和超过 $\epsilon$。对前一坐标终点 $M_{j-1}$，利用 $\mu_n(\{k\})\to0$ 对每个固定 $k$ 成立，取严格增大的相应反例索引 $n_j$，使前 $M_{j-1}$ 个单点绝对值和小于 $\epsilon/4$。剩余绝对尾超过 $3\epsilon/4$；因绝对和有限且由有限部分和逼近，选 $M_j>M_{j-1}$ 使块 $F_j=(M_{j-1},M_j]$ 中的和超过 $\epsilon/2$。这样得到不交有限块。对复数 $z_k=\mu_{n_j}(\{k\})$，因 $|z_k|\le|\operatorname{Re}z_k|+|\operatorname{Im}z_k|$，四个符号分组的投影绝对和的最大者超过 $\epsilon/8$。选择这一组指标构成 $A_j$，由有限可加性，其集合读数的对应方向投影绝对值超过 $\epsilon/8$，故 $|\mu_{n_j}(A_j)|>\epsilon/8$。实数只需正、负符号两组，统一下界仍满足。
+
+</div>
+
+<div data-mb-solution="ch114-ex03-answer" data-mb-for="ch114-ex03">
+
+令 $\delta=\epsilon/8$，由第二题已得不交有限集合 $A_j$，且 $|\mu_{n_j}(A_j)|>\delta$。递归时保有无限指标储备集 $R_{k-1}$。此前已选集合的并为 $B_{k-1}$；因为它是固定集合，$\mu_n(B_{k-1})\to0$，故从 $R_{k-1}$ 选足够大 $j_k>j_{k-1}$ 使该读数在 $n_{j_k}$ 处绝对值小于 $\delta/4$。从储备中删除不大于 $j_k$ 的指标后，将剩余无限集分为可数个不交无限组。各组的集合并 $U_i$ 不交。对固定 $\mu_{n_{j_k}}$，其总变差有限，由有限分割估计 $\sum_{i=1}^k|\mu_{n_{j_k}}|(U_i)$ 对任何有限和均有同一上界，所以只有有限组的变差至少 $\delta/4$。取某无限组作为新储备 $R_k$，使其整个集合并的变差小于 $\delta/4$。未来所选集合均在该并中，由变差非减性，其未来并 $C_k$ 的变差仍小于 $\delta/4$。
+
+取最终 $A=\bigcup_k A_{j_k}$。对任意 $k$，它是三块不交集合 $B_{k-1},A_{j_k},C_k$ 的有限并；有限可加性给 $\mu_{n_{j_k}}(A)$ 为这三份集合值之和。因此由反三角不等式，
+
+$$
+|\mu_{n_{j_k}}(A)|>\delta-\delta/4-\delta/4=\delta/2.
+$$
+
+与固定集合 $A$ 的读数趋零矛盾，Phillips 引理得证。整个证明需要的只是有限可加性（选取块和三部分并集）及有限分割变差上界、非减性（控制未来并集）；从未使用可数可加性把最终读数化为无限系列。
+
+</div>
+
+<div data-mb-solution="ch114-ex04-answer" data-mb-for="ch114-ex04">
+
+令任意 $\varphi_n\rightharpoonup^*0$ 于 $(\ell^\infty)^*$，定义 $\mu_n(A)=\varphi_n(\mathbf1_A)$，则其对所有集合 $A$ 的读数趋零。一致有界原理给 $\sup_n\|\varphi_n\|<\infty$，所以第一题给它们的总变差一致有界。由 Phillips 引理，$\sum_j|\varphi_n(e_j)|=\sum_j|\mu_n(\{j\})|\to0$。特别 $\sup_j|\varphi_n(e_j)|\to0$；由于弱星零序列任意，集合 $E=\{e_j\}$ 在 $\ell^\infty$ 中有限制。但不同基向量间距离恒为一，故其非全有界、非相对紧。因此 $\ell^\infty$ 没有 GP 性质。
+
+</div>
+
+<div data-mb-solution="ch114-ex05-answer" data-mb-for="ch114-ex05">
+
+在 $c_0$ 中，取对偶坐标泛函 $e_n^*\in\ell^1$，对每个固定 $x\in c_0$，$e_n^*(x)=x_n\to0$，故它弱星零。但 $\sup_{e_j\in E}|e_n^*(e_j)|=1$，所以同一个 $E$ 在 $c_0$ 中不是有限制集合。若有有界投影 $P:\ell^\infty\to c_0$，则 $P^*e_n^*$ 在 $(\ell^\infty)^*$ 中弱星零，因为对任意固定 $x\in\ell^\infty$，$e_n^*(Px)\to0$（$Px\in c_0$）。但 $Pe_j=e_j$，特别 $(P^*e_n^*)(e_n)=1$，与第四题的母空间有限制结论矛盾。因此 $c_0$ 在 $\ell^\infty$ 中无补。这里使用的反证不要求投影保序或范数为一，只要求有界且限制到子空间时为恒等。
+
+</div>
+
+## 第一百一十五章
+
+<div data-mb-solution="ch115-ex01-answer" data-mb-for="ch115-ex01">
+
+由弱星零性，$Tx=(\varphi_n(x))_n$ 属于 $c_0$，且由一致有界原理 $C=\sup_n\|\varphi_n\|<\infty$。故 $\|Tx\|_\infty\le C\|x\|$ 给 $\|T\|\le C$。反向每个 $n$ 有 $|\varphi_n(x)|\le\|Tx\|_\infty$，对单位球取上确界得 $\|\varphi_n\|\le\|T\|$，再对 $n$ 取上确界即等号。
+
+令 $e_n\in\ell^1=c_0^*$ 为坐标泛函，则 $T^*e_n(x)=e_n(Tx)=\varphi_n(x)$，故 $T^*e_n=\varphi_n$。根据双伴随的定义，
+
+$$
+(T^{**}x^{**})_n=(T^{**}x^{**})(e_n)=x^{**}(T^*e_n)=x^{**}(\varphi_n).
+$$
+
+</div>
+
+<div data-mb-solution="ch115-ex02-answer" data-mb-for="ch115-ex02">
+
+令 $u_n=(\mathbf1_{\{j\ge n\}})_{j\ge1}\in\ell^\infty=(\ell^1)^*$。对于任意 $a\in\ell^1$，
+
+$$
+\left|\sum_j a_ju_n(j)\right|\le\sum_{j\ge n}|a_j|\to0,
+$$
+
+所以 $u_n$ 弱星零。但是在闭子空间 $c\subset\ell^\infty$ 上，通常的极限泛函 $L(v)=\lim_jv_j$ 是范数一的线性泛函。由 Hahn–Banach 将其延拓至整个 $\ell^\infty$ 上，记为 $\widetilde L\in(\ell^\infty)^*$。每个 $u_n$ 在坐标方向趋于一，即 $\widetilde L(u_n)=1$，不趋零，故 $(u_n)$ 非弱零。这直接否定了 $\ell^1$ 的 Grothendieck 性质。
+
+</div>
+
+<div data-mb-solution="ch115-ex03-answer" data-mb-for="ch115-ex03">
+
+由开映射定理，存在 $c>0$ 使 $c B_Y^\circ\subset Q(B_X^\circ)$，这里上标圆圈表示开单位球。故任意 $\psi\in Y^*$，
+
+$$
+\|Q^*\psi\|=\sup_{\|x\|<1}|\psi(Qx)|\ge
+\sup_{\|y\|<c}|\psi(y)|=c\|\psi\|.
+$$
+
+于是 $Q^*$ 单射。如果 $Q^*\psi_n\to u$ 在 $X^*$ 范数成立，由下界 $(\psi_n)$ 是范数 Cauchy 序列，完备性给 $\psi_n\to\psi\in Y^*$，连续性给 $Q^*\psi=u$。所以其像是闭子空间，并且逆到 $Y^*$ 的范数至多 $1/c$。
+
+</div>
+
+<div data-mb-solution="ch115-ex04-answer" data-mb-for="ch115-ex04">
+
+$\ell^1$ 可分，故前章定理给 $T:X\to\ell^1$ 弱紧。给定 $X$ 单位球中任意序列 $x_n$，$(Tx_n)$ 相对弱紧，Eberlein–Šmulian 给弱收敛子列。$\ell^1$ 的 Schur 性说明该子列范数收敛。因此 $T(B_X)$ 中每个序列包含范数收敛子列，由度量空间的相对紧判据，$T$ 紧。若目标为 $\ell^2$ 则无法照搬最后一步，其弱零标准基范数不趋于零。
+
+</div>
+
+<div data-mb-solution="ch115-ex05-answer" data-mb-for="ch115-ex05">
+
+在 Grothendieck 空间，弱星零与弱零的对偶序列是同一类，故 DP 集合与有限制集相同。Gelfand–Phillips 性质给每个有限制集相对范数紧，结论得证。
+
+若再有 Dunford–Pettis 性质，则相对弱紧集均为 DP 集，故皆相对范数紧。任意弱零序列连同零是弱紧集（收敛序列及极限在任意拓扑空间中紧），于是每个弱零序列范数趋零：若否，可抽取范数远离零的子列，并从相对范数紧性再抽取范数收敛子列，其弱极限必须为零，矛盾。因此 $X$ 有 Schur 性质。现设 $(x_n)$ 弱 Cauchy 而非范数 Cauchy，则存在 $\eta>0$、递增趋于无穷的指标 $n_j,m_j$，使 $\|x_{n_j}-x_{m_j}\|\ge\eta$。但对于每个 $x^*$，$x^*(x_n)$ Cauchy，故 $x_{n_j}-x_{m_j}$ 弱零，Schur 性使其范数趋零，矛盾。于是 $(x_n)$ 范数 Cauchy，完备性给范数收敛。
+
+</div>
+
+## 第一百一十六章
+
+<div data-mb-solution="ch116-ex01-answer" data-mb-for="ch116-ex01">
+
+若结论不成立，取一子列的不交 Borel 集，仍记 $A_n$，及 $\mu_n\in\mathcal H$，使 $|\mu_n|(A_n)\ge\eta>0$。根据实数正负分解或复相位四扇区，选 Borel 子集 $B_n\subset A_n$ 使 $|\mu_n(B_n)|\ge\eta/8$。由于不交性，算子 $T\mu=(\mu(B_n))_n$ 从 $M(K)$ 到 $\ell^1$ 有界，且范数至多一。由 $\mathcal H$ 相对弱紧，$T\mathcal H$ 相对弱紧；Eberlein–Šmulian 与 Schur 性给相对范数紧。
+
+给定 $\varepsilon>0$，取有限 $\varepsilon/2$ 范数网覆盖此像；有限个网中心的坐标都趋零，故充分大 $n$ 时各中心的第 $n$ 坐标模不超过 $\varepsilon/2$，全像的坐标模不超过 $\varepsilon$。与 $|\mu_n(B_n)|\ge\eta/8$ 矛盾。此方向不要求 $A_n$ 开，也不调用经典判据的充分性。
+
+</div>
+
+<div data-mb-solution="ch116-ex02-answer" data-mb-for="ch116-ex02">
+
+令 $\rho=|\mu|$，它是有限正则正测度。取紧集 $L\subset B$ 使 $\rho(B\setminus L)<\delta/2$，取开集 $O\supset B$ 使 $\rho(O\setminus B)<\delta/2$；可将 $O$ 与 $U$ 相交，仍满足要求。在开闭集拓扑基中对每个 $x\in L$ 选择开闭集 $C_x$ 含 $x$ 且含于 $O$。紧性给有限子覆盖，它们的并 $C$ 为开闭集并满足 $L\subset C\subset O\subset U$。由于 $B\setminus C\subset B\setminus L$、$C\setminus B\subset O\setminus B$，得到 $\rho(B\triangle C)<\delta$。若 $L$ 为空，可取 $C=\emptyset$，同样成立。
+
+在 $[0,1]$ 中，因空间连通，只有空集和全空间是开闭集。取 Lebesgue 测度、$B=[0,1/2]$、$U=[0,1]$，与任一开闭集的对称差测度都是 $1/2$，不可能任意小。在这里缺失的正是开闭集拓扑基。
+
+</div>
+
+<div data-mb-solution="ch116-ex03-answer" data-mb-for="ch116-ex03">
+
+定义 $(Va)(i)=a_j$ 当 $i\in A_j$，其余坐标为零。两两不交保证定义唯一，逐坐标计算给线性，且 $\|Va\|_\infty\le\|a\|_\infty$。因每个 $A_j$ 非空，选 $i_j\in A_j$，则 $(Va)(i_j)=a_j$，得到反向不等式，故 $V$ 等距。令 $(Wb)_j=b_{i_j}$，明显线性且范数至多一，常一序列证明范数正好为一。又 $(WVa)_j=(Va)(i_j)=a_j$，故 $WV=I$。于是 $V(\ell^\infty)$ 还是一个范数一投影 $VW$ 的闭像。
+
+</div>
+
+<div data-mb-solution="ch116-ex04-answer" data-mb-for="ch116-ex04">
+
+不要求每个 $A_j$ 非空，仍可照前题定义范数不超过一的 $V$，且 $Ve_j=\mathbf1_{A_j}$。对于固定 $a\in\ell^\infty$，$(V^*\varphi_n)(a)=\varphi_n(Va)\to0$，故 $(V^*\varphi_n)$ 是 $(\ell^\infty)^*$ 中弱星零列。Phillips 引理直接给
+
+$$
+\sum_j|\varphi_n(\mathbf1_{A_j})|
+=\sum_j|(V^*\varphi_n)(e_j)|\longrightarrow0.
+$$
+
+每个这样的和本身也由 $\|\varphi_n\|$ 控制，可通过有限符号选择和单调极限验证。间断的并集无需读成测度无限可加性；证明使用的是有界序列到有界序列的线性算子和 Phillips 引理。
+
+</div>
+
+<div data-mb-solution="ch116-ex05-answer" data-mb-for="ch116-ex05">
+
+假设存在有界满射 $Q:\ell^\infty\to c_0$。由于母空间 Grothendieck，商空间 $c_0$ 也 Grothendieck；它可分，故必反身。但 $c_0^{**}=\ell^\infty$ 而自然嵌入非满射，故矛盾。无限维 $\ell^1$ 同样可分且非反身，例如其标准基序列无弱收敛子列（Schur 性），所以也不可能是该有界满射的目标。
+
+若存在 $\ell^\infty$ 到 $c_0$ 的有界投影，当然给出到 $c_0$ 的有界满射。因此上述结论比第114章的无投影推论更强，它甚至禁止不要求在 $c_0$ 上为恒等的满射；前章仅用 Phillips 引理的证明则不需要本章引入的测度弱紧判据。
+
+</div>
+
+## 第一百一十七章
+
+<div data-mb-solution="ch117-ex01-answer" data-mb-for="ch117-ex01">
+
+设 $U_j=\{x:f_j(x)\ne0\}$，取连续非负函数 $g_j(x)=\min(1,|f_j(x)|)$。其余零集仍为 $U_j$，而
+
+$$
+g=\sum_{j\ge1}2^{-j}g_j
+$$
+
+由 Weierstrass 判别法一致收敛，故 $g$ 连续非负。由于所有项非负，$g(x)>0$ 当且仅当至少有一项 $g_j(x)>0$，所以 $\{g>0\}=\bigcup_jU_j$，为余零集。如果 $K$ 基本不连通，则按定义其闭包开，而闭包当然是闭集，故为开闭集。
+
+</div>
+
+<div data-mb-solution="ch117-ex02-answer" data-mb-for="ch117-ex02">
+
+若 $U\cap V=\emptyset$ 且 $V$ 开，则 $V\cap\overline U=\emptyset$：否则 $V$ 是与 $U$ 不交的开邻域，却包含 $U$ 闭包中的点，矛盾。若 $\overline U$ 也是开集，则 $K\setminus\overline U$ 为闭集，且包含 $V$，故包含 $\overline V$。于是 $\overline U\cap\overline V=\emptyset$。对不交开闭集族 $C_j$，有限值序列的不同坐标值对应不交下标集合 $A_i$；对应的并 $\bigcup_{j\in A_i}C_j$ 是不交开集。它们的闭包由基本不连通性质为开闭集，再由本题结论，闭包也两两不交。
+
+</div>
+
+<div data-mb-solution="ch117-ex03-answer" data-mb-for="ch117-ex03">
+
+对有限值序列 $a$，拼接函数在 $C_j$ 上为 $a_j$，在 $\overline{\bigcup_j C_j}$ 的补集为零；稠密性说明至多有一个满足这些条件的连续函数。若 $a,b$ 为有限值序列，$a+b$ 和任意标量乘积仍为有限值序列，$V(a)+V(b)$ 及标量倍显然满足对应取值条件，故由唯一性 $V$ 线性。各个有限值块的开闭支撑不交，故 $\|Va\|_\infty\le\|a\|_\infty$。由有限值序列在 $\ell^\infty$ 范数中稠密且 $C(K)$ 完备，$V$ 唯一等范数有界延拓。若每个 $C_j$ 非空，选 $x_j\in C_j$，定义
+
+$$
+Wf=(f(x_j))_{j\ge1}\in\ell^\infty.
+$$
+
+该算子范数不超过一且对常值函数一达到一。由指定取值 $WVa=a$，先对有限值序列成立再由连续性对全部成立。因此 $W$ 是范数一的左逆，$V$ 等距。
+
+</div>
+
+<div data-mb-solution="ch117-ex04-answer" data-mb-for="ch117-ex04">
+
+每个 $1/n$ 是孤立点，其单点开闭。零点的邻域基可取 $K_N=\{0\}\cup\{1/n:n\ge N\}$，这些集合开闭（补集是有限个孤立单点）。故存在开闭基。取 $U=\{1/(2n):n\ge1\}$，它是可数个开闭集的并，因而为余零集。其闭包是 $U\cup\{0\}$，它没有包含任意一个完整的零点尾部邻域，因而不开放。所以空间不基本不连通。
+
+若指定序列 $a_n=(-1)^n$，希望连续函数满足 $f(1/n)=a_n$，则 $1/n\to0$ 要求 $a_n\to f(0)$，但该序列不收敛，故不存在这样的连续函数。这正是缺失拼接性质的具体表现。
+
+</div>
+
+<div data-mb-solution="ch117-ex05-answer" data-mb-for="ch117-ex05">
+
+利用离散集合 $I$ 在 $\beta I$ 中稠密：对于开集 $U$，每个 $x\in U$ 的任意邻域与 $U\cap I$ 相交，故 $U\subset\overline{U\cap I}$；反向 $\overline{U\cap I}\subset\overline U$。因此 $\overline U=\overline{U\cap I}$。任何 $A\subset I$ 的指标函数在离散空间连续有界，延拓至紧化后只取零、一（由稠密性），其取一集恰为 $\overline A$，于是开闭。故 $\overline U$ 开，即极端不连通。由 $\ell^\infty(I)\cong C(\beta I)$，章中定理给 Grothendieck 性质。
+
+若 $I$ 无限，在通常选择公理下取可数不同指标 $i_j$。仅在这些指标上取值且沿 $j$ 趋零的序列形成等距于 $c_0$ 的闭子空间。若 $\ell^\infty(I)$ 反身，则其闭子空间反身，而 $c_0$ 非反身，矛盾。因此这是非反身 Grothendieck 空间。
+
+</div>
+
+## 第一百一十八章
+
+<div data-mb-solution="ch118-ex01-answer" data-mb-for="ch118-ex01">
+
+若每个非空可数有序上界的集合都有最小上界，则递增有序上界的序列是特殊情形。反向，设 $\{x_1,x_2,\ldots\}$ 有一个序上界 $y$，令 $z_n=x_1\vee\cdots\vee x_n$。$z_n$ 递增且 $z_n\le y$，故存在 $z=\sup_nz_n$。每个 $x_i\le z$，且任意 $x_i$ 的共同上界也是所有 $z_n$ 的共同上界，故不小于 $z$。这说明 $z$ 恰是原集合上确界，有限集更直接取有限格并即可。
+
+不能简单把范数有界代替序有界。例如 $c_0$ 的标准单位向量 $e_n$ 的范数全为一，但若存在序上界 $y\in c_0$，则每个 $y_n\ge1$，与 $y_n\to0$ 矛盾。范数有界不保证可应用可数 Dedekind 完备性定义。
+
+</div>
+
+<div data-mb-solution="ch118-ex02-answer" data-mb-for="ch118-ex02">
+
+令 $f(x)=\max(0,x-1/2)$，$f_n(x)=\min(nf(x),1)$。它们连续、非负、递增且以一为上界。若存在序上确界 $F\in C([0,1])$，则 $0\le F\le1$，且在 $(1/2,1]$ 上逐点极限为一，故在 $[1/2,1]$ 上 $F=1$。另一方面，对任意 $x<1/2$，可取连续函数 $\eta:[0,1]\to[0,1]$，$\eta(x)=1$ 且在 $[1/2,1]$ 上为零。于是 $(1-\eta)F$ 仍为全部 $f_n$ 的上界，最小上界性强迫 $F(x)=0$。因此 $F=0$ 于 $[0,1/2)$、$F=1$ 于 $[1/2,1]$，不连续，矛盾。这证明该空间不具可数 Dedekind 完备性。
+
+</div>
+
+<div data-mb-solution="ch118-ex03-answer" data-mb-for="ch118-ex03">
+
+对 $F(x)=\sup\{r\in\mathbb Q:x\in C_r\}$，若 $F(x)>t$，存在 $r>t$ 且 $x\in C_r$，反向也成立；故 $\{F>t\}=\bigcup_{r>t}C_r$ 开。若 $F(x)<t$，选 $r$ 介于两者之间，必有 $x\notin C_r$。反向若某 $r<t$ 使 $x\notin C_r$，由于 $C_r$ 按 $r$ 非增，$F(x)\le r<t$。故 $\{F<t\}=\bigcup_{r<t}(K\setminus C_r)$ 亦开。因此 $F$ 连续。
+
+对任意 $n$，$r<f_n(x)$ 则 $x\in U_r\subset C_r$，令 $r\uparrow f_n(x)$ 得 $F(x)\ge f_n(x)$。任意连续共同上界 $g$ 在 $U_r$ 上严格大于 $r$，在闭包 $C_r$ 上至少为 $r$；故 $g(x)\ge F(x)$。这便证明最小上界。逐点上确界可能在某些边界点不连续，例如在基本不连通空间中对非闭余零集 $U=\{f>0\}$ 的 $f_n=\min(nf,1)$，逐点上确界为 $\mathbf1_U$，但连续格上的序上确界为 $\mathbf1_{\overline U}$；因此不可直接替代。
+
+</div>
+
+<div data-mb-solution="ch118-ex04-answer" data-mb-for="ch118-ex04">
+
+由第一题，只需处理递增且有序上界的序列 $f_n\in L^\infty$。取各自的可测代表和上界 $g$ 的代表。序关系给每条 $f_n\le f_{n+1}$、$f_n\le g$ 各有一个可测零集作为例外；有限本质范数的下上界也各有零集。把这些可数例外并成一个零集 $N$。在补集上定义 $F(\omega)=\sup_n f_n(\omega)$，在 $N$ 上置零，因可数上确界而 $\mathcal F$ 可测（不要求底空间有拓扑）。在 $N$ 外 $f_1\le F\le g$，故 $F\in L^\infty$。对任何其他序上界 $h$，将 $f_n\le h$ 的可数例外零集也并起来，在满测集上 $F\le h$，于是 $F$ 是序上确界。
+
+对于不可数多个零集，其并未必为零，甚至未必可测。比如 Lebesgue 空间中的每个单点为零测集，却不可数并成正测度的整个区间。因此不能简单沿用此逐点构造证明不可数 Dedekind 完备性；若需更一般命题，必须使用额外测度代数结构或证明。
+
+</div>
+
+<div data-mb-solution="ch118-ex05-answer" data-mb-for="ch118-ex05">
+
+Rademacher 函数 $r_j$ 在 $L^2[0,1]$ 中正交归一。Bessel 不等式给
+
+$$
+\sum_j\left|\int_0^1 f(t)r_j(t)dt\right|^2\le\|f\|_{L^2}^2
+\le\|f\|_{L^\infty}^2.
+$$
+
+因此 $T$ 有界线性且范数至多一。因为 $Tr_j=e_j$，同时 $\|r_j\|_\infty=1$，其单位球像包含一个没有范数收敛子列的序列，故 $T$ 非紧（事实上范数等于一）。$\ell^2$ 反身，所以该有界算子弱紧，亦符合 Grothendieck 结论。若目标为 $\ell^1$，其可分，由 Grothendieck 性质和第115章得任意有界算子弱紧；再用 $\ell^1$ 的 Schur 性与 Eberlein–Šmulian 定理，弱紧算子单位球像相对范数紧，故紧。
+
+</div>
+
+## 第一百一十九章
+
+<div data-mb-solution="ch119-ex01-answer" data-mb-for="ch119-ex01">
+
+由于 $-r_3$ 与 $r_3$ 同分布并独立于其他两项，和的分布与 $r_1+2r_2+r_3$ 相同。八个符号配置中 $-4,4$ 各出现一次，$-2,2$ 各出现两次，零出现两次。因此
+
+$$
+\mathbb E|S|=2,\quad \mathbb E S^2=(2\cdot16+4\cdot4)/8=6,\quad
+\mathbb E S^4=(2\cdot256+4\cdot16)/8=72.
+$$
+
+四阶公式也给 $3\cdot6^2-2(1+16+1)=72$。L1 下界为 $\sqrt6/\sqrt3=\sqrt2$、上界为 $\sqrt6$，实际绝对值期望2介于两界之间。
+
+</div>
+<div data-mb-solution="ch119-ex02-answer" data-mb-for="ch119-ex02">
+
+设 $Ja_m$ 在 $L^1$ 中收敛到 $f$。由 $\|a_m-a_n\|_2\le\sqrt3\|Ja_m-Ja_n\|_1$，系数序列在完备空间 $\ell^2$ 中 Cauchy，收敛至某 $a$。再由 $\|J(a_m-a)\|_1\le\|a_m-a\|_2$，得 $Ja_m\to Ja$；极限唯一说明 $f=Ja$，所以像闭。对于任意 $f=Ja$，$\|J^{-1}f\|_2=\|a\|_2\le\sqrt3\|f\|_1$，即 $\|J^{-1}\|\le\sqrt3$。
+
+</div>
+<div data-mb-solution="ch119-ex03-answer" data-mb-for="ch119-ex03">
+
+任何原像 $f$ 都满足 $|c|=\|Tf\|_2\le\|f\|_\infty$。取 $f=cr_j$，由正交归一性 $Tf=ce_j$，且 $\|f\|_\infty=|c|$。因此下确界等于 $|c|$ 并达到。零坐标的情形同样由 $f=0$ 得出。
+
+</div>
+<div data-mb-solution="ch119-ex04-answer" data-mb-for="ch119-ex04">
+
+第115章的算子刻画说明从 Grothendieck 空间到可分 Banach 空间的所有有界算子均弱紧。第119.3节又证明 DP 空间上的弱紧算子严格奇异，故结论成立。它们未必紧：$L^\infty[0,1]$ 兼有两性质，目标 $\ell^2$ 可分；系数算子 $T$ 满足 $Tr_j=e_j$，而 $(r_j)$ 范数有界、$(e_j)$ 不能取范数收敛子列，所以 $T$ 非紧。
+
+</div>
+<div data-mb-solution="ch119-ex05-answer" data-mb-for="ch119-ex05">
+
+若存在有界线性 $R:Y\to X$ 使 $AR=I$，则 $P=I-RA$ 满足 $AP=0$，在 $\ker A$ 上 $P$ 是恒等，故是到该核的有界投影。反过来若 $P$ 是到 $\ker A$ 的有界投影，则闭子空间 $M=\ker P$ 上的 $A|_M$ 单射：若 $Ax=0$ 且 $Px=0$，则 $Px=x=0$；满射：任意原像减去 $P$ 部分即落入 $M$。由有界逆定理得 $R=(A|_M)^{-1}$。若 $Y$ 无限维，$M$ 也无限维，$A|_M$ 有下界 $1/\|R\|$，违反严格奇异假设。
+
+</div>
+
+## 第一百二十章
+
+<div data-mb-solution="ch120-ex01-answer" data-mb-for="ch120-ex01">
+
+令 $u=|s|/M$。当 $u>1$，比较两个非负量可得 $\frac{u-1}{u^2}\le1/4$ 等价于 $4u-4\le u^2$，即 $(u-2)^2\ge0$。平方并乘 $s^4/M^2$ 得
+
+$$
+(|s|-M)^2\le s^4/(16M^2).
+$$
+
+在 $s=\pm2M$ 时等号成立且左侧为 $M^2>0$，故任何更小常数都不成立。$|s|\le M$ 时原不等式因误差为零成立，零点也给平凡等号。
+
+</div>
+<div data-mb-solution="ch120-ex02-answer" data-mb-for="ch120-ex02">
+
+此选择有 $q=1/2$，$c/(1-q)=\sqrt3$。需要 $2^{-N}\le10^{-6}$，即 $N\ge\log_2 10^6$，最小整数20（$2^{19}=524288<10^6<1048576=2^{20}$）。所以20轮后系数残差至多 $2^{-20}\|b\|_2$，原像剩余级数范数至多 $\sqrt3\,2^{-20}\|b\|_2$。
+
+</div>
+<div data-mb-solution="ch120-ex03-answer" data-mb-for="ch120-ex03">
+
+令 $b=he_j$，$h\ne0$。此时 $Jb=hr_j$ 恒有绝对值 $|h|$，而 $M=c|h|$ 且 $c=\sqrt3/2<1$。故 $L_c(b)=chr_j$，$TL_c(b)=cb$，残差为 $(1-c)b$。由实齐次性，第 $k$ 轮输出 $f_k=c(1-c)^khr_j$，所以
+
+$$
+R_c(b)=\sum_{k=0}^\infty c(1-c)^khr_j=hr_j .
+$$
+
+$h=0$ 时原像显然为零。
+
+</div>
+<div data-mb-solution="ch120-ex04-answer" data-mb-for="ch120-ex04">
+
+设 $u_j=Ae_j$。对固定 $a$，$|(Aa)(t)|=|\sum_j a_ju_j(t)|\le\|a\|_2\|u(t)\|_2$ 几乎处处，故 $\|A\|\le\operatorname{ess\,sup}\|u(t)\|_2$。反向对可数稠密单位向量 $a$ 同时在一个满测集合上有 $|\langle a,u(t)\rangle|\le\|A\|$，连续性扩张至所有单位向量并取上确界，便得相反不等式。若 $n=4$ 且为右逆，有 $4=\mathbb E\sum_{j=1}^4u_jr_j\le2\|A\|$，所以范数至少2。标准 Rademacher 和给上界2，而且当四个正号同时出现时用单位向量 $(1,1,1,1)/2$ 得值2，故最小范数恰为2。
+
+</div>
+<div data-mb-solution="ch120-ex05-answer" data-mb-for="ch120-ex05">
+
+有限支撑保持性使同一构造对 $T_n$ 给右逆，且取 $c=\sqrt3/2$ 后 $\|R_c(b)\|_\infty\le\sqrt3\|b\|_2$，不依赖 $n$。若该映射线性，就构成范数不超过 $\sqrt3$ 的线性右逆，而第120.4节证明任何线性右逆范数至少 $\sqrt n$；当 $n\ge4$，$\sqrt n\ge2>\sqrt3$，矛盾。有限维满射确有线性右逆，本例标准 Rademacher 和就是一个；不可能的是它们具有这里非线性构造所达到的统一小范数界。
+
+</div>
+
+## 第一百二十一章
+
+<div data-mb-solution="ch121-ex01-answer" data-mb-for="ch121-ex01">
+
+开放映射保证存在 $c>0$，使所有满足 $\|y\|<c$ 的向量均有某个范数小于一的原像。给定 $y\ne0$，令 $u=cy/(2\|y\|)$，则 $\|u\|=c/2<c$，存在 $Tx'=u$ 且 $\|x'\|<1$。取 $x=(2\|y\|/c)x'$，由线性性 $Tx=y$ 且 $\|x\|\le(2/c)\|y\|$，所以可取 $K=2/c$。$y=0$ 时直接取 $x=0$ 即满足全部要求。
+
+</div>
+<div data-mb-solution="ch121-ex02-answer" data-mb-for="ch121-ex02">
+
+每个 $w_j(y)=2^{-j}(\theta-\|y-y_j\|)_+$ 都连续，且 $0\le w_j(y)\le2^{-j}\theta$。由于 $\sum_j2^{-j}=1$，Weierstrass 主控给标量级数一致收敛，所以 $W$ 连续。对于每个 $y$，因 $(y_j)$ 稠密，存在 $j$ 使 $\|y-y_j\|<\theta$，该项严格正，故 $W(y)>0$。又
+
+$$
+\sup_{y\in S_Y}\|w_j(y)x_j\|\le 2^{-j}\theta K,
+$$
+
+因此向量级数一致绝对范数收敛到连续映射（利用 $X$ 完备）。在每个固定 $y$ 附近，$W(y)>0$ 及连续性给局部正下界，所以分式连续；不需整个球面上的统一正下界。但没有统一下界时不能据此估计全局 Lipschitz 常数。
+
+</div>
+<div data-mb-solution="ch121-ex03-answer" data-mb-for="ch121-ex03">
+
+令 $S_1(y)=(S_0(y)-S_0(-y))/2$，则 $S_1(-y)=-S_1(y)$，且 $\|S_1(y)\|\le(\|S_0(y)\|+\|S_0(-y)\|)/2\le K$。同样
+
+$$
+TS_1(y)-y=\tfrac12[(TS_0(y)-y)-(TS_0(-y)+y)],
+$$
+
+故模不超过 $\theta$。径向扩张 $S(y)=\|y\|S_1(y/\|y\|)$ 对正标量齐次，再由奇性得到负标量齐次，零标量由定义成立。$y\ne0$ 时它连续；当 $y\to0$，$\|S(y)-S(0)\|\le K\|y\|\to0$，故在零连续。径向扩张同时给 $\|S(y)\|\le K\|y\|$ 与 $\|TS(y)-y\|\le\theta\|y\|$。
+
+</div>
+<div data-mb-solution="ch121-ex04-answer" data-mb-for="ch121-ex04">
+
+例如取 $\theta=1/10$，则截面范数界为 $K/(1-\theta)=10\sqrt3/9<2$（平方比较 $300/81<4$）。前 $M$ 轮输出 $R_M(y)$ 的系数误差等于 $e_M(y)$，故 $\|T R_M(y)-y\|\le10^{-M}\|y\|$。由该保证取 $M=4$ 即达 $10^{-4}\|y\|$，同时原像剩余误差界为 $(10\sqrt3/9)10^{-4}\|y\|$。
+
+</div>
+<div data-mb-solution="ch121-ex05-answer" data-mb-for="ch121-ex05">
+
+若 $R(y)=R(z)$，应用 $T$ 立即得 $y=z$，因此 $R:Y\to R(Y)$ 是连续双射。对任意 $x=R(y)$，$T(x)=y$，故其逆映射恰为 $T|_{R(Y)}$，为连续映射。因此是同胚。这里 $R(Y)$ 仅作为拓扑子空间；它不一定为线性子空间，且 $R$ 本身不一定可加。故不能将这种拓扑同胚直接视为 Banach 空间线性同构，亦不能推出有界线性右逆。
+
+</div>
+
+## 第一百二十二章
+
+<div data-mb-solution="ch122-ex01-answer" data-mb-for="ch122-ex01">
+
+若 $e,e+h$ 落在较小球内，则对核支撑上的每个 $u$，$e-u,e+h-u$ 都落在 $S$ 原来的定义球内。因此
+
+$$
+\begin{aligned}
+\|S_\phi(e+h)-S_\phi(e)\|
+&\le\int_E \phi(u)\|S(e+h-u)-S(e-u)\|du\\
+&\le L\|h\|\int_E\phi(u)du=L\|h\|.
+\end{aligned}
+$$
+
+这里非负核及其积分一均是关键。若在原球的边缘直接作同样卷积，则某些 $e-u$ 可能超出 $S$ 定义域；限制到较小球避免了使用未知的延拓。
+
+</div>
+<div data-mb-solution="ch122-ex02-answer" data-mb-for="ch122-ex02">
+
+在固定紧球 $K$ 上写 $S_\phi(e)=\int_K\phi(e-v)S(v)dv$。$S(v)$ 连续有界，标量 $\phi$ 在包含 $e-K$ 的紧集上可微且一阶余项均匀。因此
+
+$$
+D S_\phi(e)[h]=\int_K D\phi(e-v)[h]\,S(v)dv.
+$$
+
+证明是把 $\phi(e+h-v)-\phi(e-v)-D\phi(e-v)[h]$ 除以 $\|h\|$，其在 $v\in K$ 一致趋零，乘上 $\|S(v)\|$ 的可积上界即可得到 Fréchet 微分。高阶同理。对任意方向 $h$，较小球内差商 $\|[S_\phi(e+th)-S_\phi(e)]/t\|\le L\|h\|$。令 $t\to0$ 得 $\|D S_\phi(e)[h]\|\le L\|h\|$，故导数算子范数至多 $L$。
+
+</div>
+<div data-mb-solution="ch122-ex03-answer" data-mb-for="ch122-ex03">
+
+若存在局部 Lipschitz 截面，应用第122.1节定理于 $E=Y$，得到同一范数界的有界线性右逆。反之若有界线性 $A:Y\to X$ 满足 $TA=I$，其在全空间的 Lipschitz 常数等于 $\|A\|$，自然限制为任意开球上的 Lipschitz 截面。因此所有局部 Lipschitz 截面常数的下确界与所有线性右逆范数的下确界相等：前一集合的每个常数都是后一集合某个元素的上界，反向由线性右逆本身作为截面给出。若最小值之一达到，则相应另一最小值也能达到，但不需声称一般最小值总存在。
+
+</div>
+<div data-mb-solution="ch122-ex04-answer" data-mb-for="ch122-ex04">
+
+第120章证明 $n$ 坐标的线性右逆最小范数为 $\sqrt n$。第122.1节线性化给任意局部 Lipschitz 截面常数至少 $\sqrt{25}=5$。另一方面
+
+$$
+A(a_1,\ldots,a_{25})=\sum_{j=1}^{25}a_jr_j
+$$
+
+由 Rademacher 正交性为线性右逆，范数至多 $\sqrt{25}=5$（Cauchy–Schwarz），取全系数 $1/5$ 及所有正号事件的正测度可达等号。因此其限制到任意非空开球是 Lipschitz 截面且常数5；线性映射的范数也等于其限制在非空开球上的最优 Lipschitz 常数（每个方向都可作足够短的线段）。
+
+</div>
+<div data-mb-solution="ch122-ex05-answer" data-mb-for="ch122-ex05">
+
+设 $R$ 在全空间一致连续，取 $a>0$，保证 $\|u-v\|\le a$ 时 $\|R(u)-R(v)\|\le1$。给定 $y\ne z$，设 $\lambda=a/\|y-z\|$，则 $\|\lambda y-\lambda z\|=a$，由正齐次性
+
+$$
+\|R(y)-R(z)\|=\lambda^{-1}\|R(\lambda y)-R(\lambda z)\|
+\le a^{-1}\|y-z\|.
+$$
+
+故全局 Lipschitz。第122.3节已证明 Rademacher 系数算子不存在局部 Lipschitz 截面，所以第121章的实齐次连续截面不可能全空间一致连续。另一方面第121.3节有 $R(0)=0,\|R(y)\|\le K/(1-\theta)\|y\|$，因而在原点满足一点线性增长界；这并未给出离开原点后任意两点的同一控制。
+
+</div>

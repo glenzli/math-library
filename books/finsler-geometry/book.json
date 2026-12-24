@@ -219,6 +219,16 @@
       "title": "第四十一章　只知道边界两点的距离，怎样用混合 Hessian 算出整体体积"
     },
     {
+      "id": "polar-volume-santalo-center-and-gauge-densities",
+      "file": "42_polar_volume_santalo_center_and_gauge_densities.md",
+      "title": "第四十二章　非对称范数的余切球可以平移，怎样选原点才使极体体积最小"
+    },
+    {
+      "id": "simplex-polar-volume-barycentric-product-and-affine-bounds",
+      "file": "43_simplex_polar_volume_barycentric_product_and_affine_bounds.md",
+      "title": "第四十三章　当余切球是一个单纯形，极体体积积怎样由重心坐标的乘积决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

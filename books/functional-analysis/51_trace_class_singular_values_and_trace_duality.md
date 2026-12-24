@@ -1,0 +1,137 @@
+# 第五十一章　无限矩阵怎样保住迹：奇异值之和
+
+有限矩阵的迹等于对角元之和，与选择哪组正交坐标无关。到了无限维，即使一个算子能被有限秩算子在算子范数下任意逼近，这些逼近的迹也可能持续增长。要保住迹，必须额外控制累积的作用强度，而不是只看其中最大的作用。奇异值之和就给出了这样的量。本章先证明它确实定义一个完备的理想范数，再说明为什么迹能由任意正交基计算、如何允许因子循环交换，以及两个仅平方可和的算子相乘之后为什么就够资格计算迹。
+
+## 51.1 奇异值之和是一个范数
+
+设 $\mathcal H$ 是无限维可分复 Hilbert 空间，内积对第一项线性。对紧算子 $T$，令 $s_j(T)$ 为 $|T|=(T^*T)^{1/2}$ 的非零本征值从大到小排列（按重数计，有限秩时补零）。由紧自伴算子的谱定理，有奇异值展开
+$$
+ T=\sum_j s_j\, R_{u_j,v_j},\qquad
+ R_{x,y}z=\langle z,y\rangle x ,
+$$
+其中对应正奇异值的 $(u_j)$ 与 $(v_j)$ 分别正交归一。具体地，取 $v_j$ 为 $T^*T$ 在正谱上的单位本征向量，令 $u_j=T v_j/s_j$，即可核对 $\langle u_i,u_j\rangle=\delta_{ij}$。剩余空间上 $T$ 为零，级数以算子范数收敛。
+
+称紧算子 $T$ 为迹类，若 $\|T\|_1=\sum_j s_j(T)<\infty$；全体迹类记作 $\mathcal S_1$。本章的下标 $1$ 特指奇异值的绝对可和范数，不是通常从 $L^1$ 到 $L^1$ 的算子范数。
+
+**引理 51.1（前若干奇异值的变分读数）。** 对每个正整数 $n$，
+$$
+ \sum_{j=1}^n s_j(T)=\sup\left|\sum_{i=1}^n\langle T e_i,f_i\rangle\right|,
+$$
+上确界取遍所有两组长度为 $n$ 的正交归一向量 $(e_i)$、$(f_i)$。
+
+**证明。** 在奇异值展开中，把某个 $s_j$ 的系数记作 $\alpha_j=\sum_i\langle e_i,v_j\rangle\langle u_j,f_i\rangle$。Cauchy–Schwarz 及算术几何平均不等式给
+$$
+ |\alpha_j|\le \frac12\left(\sum_i|\langle e_i,v_j\rangle|^2+
+                                  \sum_i|\langle u_j,f_i\rangle|^2\right)\le1.
+$$
+对 $j$ 求和，Bessel 不等式又给 $\sum_j|\alpha_j|\le n$。令 $b_j=|\alpha_j|$，则把最多 $n$ 个单位份额分配给递减非负权 $s_j$，其加权和至多前 $n$ 项之和。形式上，
+$$
+ \sum_j s_j b_j\le
+ \sum_{j\le n}s_j b_j+s_n\sum_{j>n}b_j
+ \le\sum_{j\le n}s_j .
+$$
+这给所求上界。反向选 $e_i=v_i,f_i=u_i$ 即取等；有限秩不足 $n$ 时将两组补成长度 $n$，在输入侧补入核中的向量，新增贡献为零。
+
+**定理 51.2（迹类 Banach 理想）。** $\mathcal S_1$ 在 $\|\cdot\|_1$ 下为 Banach 空间，有限秩算子在其中稠密，并且对任意有界算子 $A,B$，
+$$
+ \|ATB\|_1\le\|A\|\,\|T\|_1\,\|B\|,\qquad T\in\mathcal S_1.
+$$
+
+**证明。** 令引理 51.1 中的 $n$ 遍取所有有限整数，得到迹范数为相应有限测试族的共同上确界。因此齐次性与三角不等式立即成立，$\|T\|\le\|T\|_1$ 还保证非退化性。对迹范数的 Cauchy 列 $T_m$，它也在算子范数下 Cauchy，极限 $T$ 仍紧。对固定的一组有限测试向量，$\sum\langle (T_m-T_k)e_i,f_i\rangle$ 随 $k\to\infty$ 收敛到对 $T_m-T$ 的测试。原来的迹范数 Cauchy 界因此传递给一切有限测试。再由引理的上确界形式，得到 $T_m-T\in\mathcal S_1$ 且 $\|T_m-T\|_1\to0$；进而 $T$ 属于同一空间。
+
+对 $T\in\mathcal S_1$，奇异值展开截断为第 $N$ 项时，差的迹范数恰为 $\sum_{j>N}s_j\to0$，故有限秩稠密。秩一算子 $R_{x,y}$ 的唯一可能非零奇异值为 $\|x\|\|y\|$。因而在已证完备性的迹类里，级数
+$$
+ \sum_j s_j R_{Au_j,B^*v_j}
+$$
+绝对收敛，迹范数和至多 $\|A\|\|B\|\sum_j s_j$。另一方面，算子范数收敛的极限正好是 $ATB$，因为秩一项满足 $A R_{u,v}B=R_{Au,B^*v}$。这就证明理想估计。
+
+这使迹范数的近似不仅可截断，还可在操作前后乘其他有界算子。后面的定义均使用这种更强的收敛，而不是任意的算子范数收敛。
+
+## 51.2 迹的独立性、循环与对偶
+
+**定理 51.3（迹与循环）。** 对任意迹类 $T$ 和任意正交归一基 $(e_i)$，级数 $\sum_i\langle T e_i,e_i\rangle$ 绝对收敛，其和 $\operatorname{Tr}T$ 与基无关。且
+$$
+ |\operatorname{Tr}T|\le\|T\|_1,\qquad
+ \operatorname{Tr}(AT)=\operatorname{Tr}(TA)\quad(A\in\mathcal B(\mathcal H)).
+$$
+
+**证明。** 从奇异值展开和 Bessel 不等式，
+$$
+ \sum_i|\langle T e_i,e_i\rangle|
+ \le \sum_j s_j \sum_i
+       |\langle e_i,v_j\rangle\langle u_j,e_i\rangle|
+ \le\sum_j s_j .
+$$
+最后一步是对 $i$ 用 Cauchy–Schwarz，两平方和都为一。因此绝对收敛允许交换求和。由正交基展开恒等式给出 $\sum_i\langle e_i,v_j\rangle\langle u_j,e_i\rangle=\langle u_j,v_j\rangle$，从而
+$$
+ \operatorname{Tr}T=\sum_j s_j\langle u_j,v_j\rangle .
+$$
+这在固定的奇异值展开下不再依赖于对角计算的基，且给出迹的绝对值界。线性性也由任一固定基上的绝对收敛求和得到。
+
+对秩一算子有 $\operatorname{Tr}R_{x,y}=\langle x,y\rangle$。因此 $\operatorname{Tr}(A R_{x,y})=\langle Ax,y\rangle=\operatorname{Tr}(R_{x,y}A)$。对有限秩求和，再由迹范数稠密性、理想估计及迹的连续性取极限，循环恒等式得证。循环性只在两种积均属于迹类的这套假设下由此保证；不能对任意有界算子的交换子无条件使用。
+
+**定理 51.4（迹配对的精确范数）。** 对迹类 $T$，
+$$
+ \|T\|_1=\sup_{\|A\|\le1}|\operatorname{Tr}(AT)|.
+$$
+而且 $\mathcal S_1$ 的每个连续复线性泛函都能唯一写成 $T\mapsto\operatorname{Tr}(AT)$，其中 $A$ 有界；泛函范数为 $\|A\|$。
+
+**证明。** 第一式的上界由理想估计和迹界得到。为得反向，选一个有界算子 $A$ 把每个 $u_j$ 映成 $v_j$，在这组 $u_j$ 张成的闭空间的正交补上为零。它是收缩算子，且从秩一表达和迹的连续性可见 $\operatorname{Tr}(AT)=\sum_j s_j$。
+
+对给定连续线性泛函 $\Lambda$，将其作用于秩一算子。由 $\|R_{x,y}\|_1=\|x\|\|y\|$，表达 $b(x,y)=\Lambda(R_{x,y})$ 是有界的半双线性形式，对 $x$ 线性、对 $y$ 共轭线性。Hilbert 空间 Riesz 表示定理给唯一有界 $A$ 使 $b(x,y)=\langle Ax,y\rangle$，且 $\|A\|\le\|\Lambda\|$。于是 $\Lambda(R_{x,y})=\operatorname{Tr}(A R_{x,y})$；由有限秩稠密性即延拓到全部迹类。理想和迹界给 $\|\Lambda\|\le\|A\|$，故两范数相等，唯一性已由所有秩一测试保证。
+
+## 51.3 两个平方可和的算子相乘
+
+沿用 Hilbert–Schmidt 类 $\mathcal S_2$，即奇异值平方可和的紧算子；其范数 $\|B\|_2^2=\sum_j s_j(B)^2$。对任一正交归一基 $(e_j)$，解析 $\sum_j\|B e_j\|^2$ 中的奇异值展开，用 Tonelli 和 Parseval 得 $\sum_j\|B e_j\|^2=\|B\|_2^2$，同样有 $\|B^*\|_2=\|B\|_2$。
+
+**推论 51.5（平方与绝对可和的接口）。** 若 $A,B\in\mathcal S_2$，则 $AB\in\mathcal S_1$ 且
+$$
+ \|AB\|_1\le \|A\|_2\|B\|_2.
+$$
+
+**证明。** 用任意正交归一基展开中间向量，
+$$
+ AB=\sum_j R_{A e_j,B^*e_j}.
+$$
+有限部分和是 $AP_NB$，其中 $P_N$ 为前 $N$ 个基向量的投影；它在强算子意义下趋于 $AB$。另一方面秩一算子的迹范数和满足
+$$
+ \sum_j\|Ae_j\|\|B^*e_j\|
+ \le\left(\sum_j\|Ae_j\|^2\right)^{1/2}
+     \left(\sum_j\|B^*e_j\|^2\right)^{1/2}
+ =\|A\|_2\|B\|_2 .
+$$
+故该秩一级数还在迹范数下收敛。两个极限必相同，且后一个收敛范数的上界给所求结论。
+
+## 习题
+
+<div data-mb-exercise="ch51-ex01">
+
+**51.1　一个秩一算子的全部读数。** 求 $R_{x,y}$ 的迹范数与迹；在 $x,y$ 非零且正交时，比较两种读数。
+
+</div>
+
+<div data-mb-exercise="ch51-ex02">
+
+**51.2　对角和收敛不一定够。** 在 $\ell^2(\mathbb N)$ 中取 $Te_n=(-1)^n e_n/n$，说明它为何是 Hilbert–Schmidt 算子而不是迹类。原基上的普通数项和条件收敛，为什么仍不能用本章的迹定义？
+
+</div>
+
+<div data-mb-exercise="ch51-ex03">
+
+**51.3　平方类乘积可以达到范数上界。** 取对角算子 $Ae_n=e_n/n$、$Be_n=(-1)^n e_n/n$，证明 $\|AB\|_1=\|A\|_2\|B\|_2$。写出其迹的绝对收敛级数。
+
+</div>
+
+<div data-mb-exercise="ch51-ex04">
+
+**51.4　循环不能脱离可加总性。** 令单边移位 $Se_n=e_{n+1}$，求 $S^*S-SS^*$，以及它的迹。解释这为什么不与定理 51.3 的循环性矛盾。
+
+</div>
+
+<div data-mb-exercise="ch51-ex05">
+
+**51.5　换基截断仍可收敛。** 若 $P_N$ 是任何正交归一基的前 $N$ 项投影、$T\in\mathcal S_1$，证明 $\|T-P_NTP_N\|_1\to0$，并推出这些有限截断的迹收敛到 $\operatorname{Tr}T$。
+
+</div>
+
+[本章习题解答](SOLUTIONS.md#第五十一章)

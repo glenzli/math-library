@@ -119,6 +119,386 @@
       "title": "研究资料与来源"
     },
     {
+      "id": "riemann-stieltjes-sums-and-integration-by-parts",
+      "file": "20_riemann_stieltjes_sums_and_integration_by_parts.md",
+      "title": "第二十章　Riemann–Stieltjes 和：用累计增量代替区间长度"
+    },
+    {
+      "id": "helly-selection-and-stieltjes-convergence",
+      "file": "21_helly_selection_and_stieltjes_convergence.md",
+      "title": "第二十一章　有界变差的累计曲线怎样取极限"
+    },
+    {
+      "id": "borel-smooth-jets-and-flat-cutoffs",
+      "file": "22_borel_smooth_jets_and_flat_cutoffs.md",
+      "title": "第二十二章　任意写下的一串导数，光滑函数真的都能照单全收吗"
+    },
+    {
+      "id": "whitney-c1-extension-on-closed-sets-of-the-line",
+      "file": "23_whitney_c1_extension_on_closed_sets_of_the_line.md",
+      "title": "第二十三章　只在闭集上给出函数值和斜率，怎样补齐中间空隙"
+    },
+    {
+      "id": "rademacher-differentiability-and-directional-uniformity",
+      "file": "24_rademacher_differentiability_and_directional_uniformity.md",
+      "title": "第二十四章　只沿直线量变化，怎样证明多元函数真的可微"
+    },
+    {
+      "id": "whitney-cubes-and-large-set-c1-agreement",
+      "file": "25_whitney_cubes_and_large_set_c1_agreement.md",
+      "title": "第二十五章　怎样在一块大集合上同时保住函数和斜率"
+    },
+    {
+      "id": "mcshane-whitney-extremal-lipschitz-extensions",
+      "file": "26_mcshane_whitney_extremal_lipschitz_extensions.md",
+      "title": "第二十六章　只给出一部分函数值，怎样补全所有点而不增加斜率"
+    },
+    {
+      "id": "kirszbraun-hilbert-ball-intersections",
+      "file": "27_kirszbraun_hilbert_ball_intersections.md",
+      "title": "第二十七章　值不是一个数，能不能仍不增加斜率地把它补出来"
+    },
+    {
+      "id": "metric-derivatives-length-and-arclength",
+      "file": "28_metric_derivatives_length_and_arclength.md",
+      "title": "第二十八章　没有向量相减，曲线还能有速度吗"
+    },
+    {
+      "id": "banach-crossing-counts-and-weighted-area",
+      "file": "29_banach_crossing_counts_and_weighted_area.md",
+      "title": "第二十九章　来回经过同一高度，换元时为什么每次都要算进去"
+    },
+    {
+      "id": "lipschitz-area-formula-and-rank-loss",
+      "file": "30_lipschitz_area_formula_and_rank_loss.md",
+      "title": "第三十章　一个面被折起来，面积该怎样数重数"
+    },
+    {
+      "id": "scalar-coarea-and-critical-slices",
+      "file": "31_scalar_coarea_and_critical_slices.md",
+      "title": "第三十一章　一层层量山坡：标量余面积与临界切片"
+    },
+    {
+      "id": "gevrey-classes-and-sharp-flat-cutoffs",
+      "file": "32_gevrey_classes_and_sharp_flat_cutoffs.md",
+      "title": "第三十二章　光滑不等于解析，怎样按全阶导数的增长速度再作区分"
+    },
+    {
+      "id": "gevrey-fourier-decay-and-stretched-exponential-approximation",
+      "file": "33_gevrey_fourier_decay_and_stretched_exponential_approximation.md",
+      "title": "第三十三章　全阶导数的阶乘限制，怎样变成频域上的拉伸指数衰减"
+    },
+    {
+      "id": "one-dimensional-whitney-jets-and-gap-gluing",
+      "file": "34_one_dimensional_whitney_jets_and_gap_gluing.md",
+      "title": "第三十四章　在一条直线的闭集上给出高阶导数，怎样把它们真正接成函数"
+    },
+    {
+      "id": "sharp-c11-jet-extension-and-endpoint-envelopes",
+      "file": "35_sharp_c11_jet_extension_and_endpoint_envelopes.md",
+      "title": "第三十五章　导数变化的最小上界，可以直接从端点数据读出来"
+    },
+    {
+      "id": "smooth-sard-rank-strata-and-taylor-cover",
+      "file": "36_smooth_sard_rank_strata_and_taylor_cover.md",
+      "title": "第三十六章　光滑映射的临界值为什么只占一个零测集"
+    },
+    {
+      "id": "parametric-regular-values-and-generic-distance-critical-points",
+      "file": "37_parametric_regular_values_and_generic_distance_critical_points.md",
+      "title": "第三十七章　参数如何消去退化：正则截面和一般距离函数"
+    },
+    {
+      "id": "monotone-inverses-absolute-continuity-and-null-images",
+      "file": "38_monotone_inverses_absolute_continuity_and_null_images.md",
+      "title": "第三十八章　零集怎样被拉长：单调逆函数的绝对连续性"
+    },
+    {
+      "id": "monotone-substitution-and-absolutely-continuous-composition",
+      "file": "39_monotone_substitution_and_absolutely_continuous_composition.md",
+      "title": "第三十九章　换元不需要逆函数绝对连续，复合则要看谁在里面"
+    },
+    {
+      "id": "faber-schauder-dyadic-interpolation-and-holder-regularity",
+      "file": "40_faber_schauder_dyadic_interpolation_and_holder_regularity.md",
+      "title": "第四十章　逐层补中点：Faber–Schauder 展开与 Hölder 连续性"
+    },
+    {
+      "id": "takagi-critical-modulus-and-nowhere-differentiability",
+      "file": "41_takagi_critical_modulus_and_nowhere_differentiability.md",
+      "title": "第四十一章　Takagi 函数：几乎 Lipschitz，却处处没有有限导数"
+    },
+    {
+      "id": "dini-monotone-convergence-and-quantile-stability",
+      "file": "42_dini_monotone_convergence_and_quantile_stability.md",
+      "title": "第四十二章　单调性怎样让逐点收敛变成一致收敛"
+    },
+    {
+      "id": "darboux-derivatives-and-dense-discontinuities",
+      "file": "43_darboux_derivatives_and_dense_discontinuities.md",
+      "title": "第四十三章　导数的振荡可以密布，却不能跳过中间值"
+    },
+    {
+      "id": "midpoint-convexity-and-supporting-slopes",
+      "file": "44_midpoint_convexity_and_supporting_slopes.md",
+      "title": "第四十四章　只检验中点够不够：凸性与支撑斜率"
+    },
+    {
+      "id": "centered-second-differences-and-curvature-bounds",
+      "file": "45_centered_second_differences_and_curvature_bounds.md",
+      "title": "第四十五章　从中心二阶差分读出曲率上下界"
+    },
+    {
+      "id": "bihari-integral-comparison-and-nonlinear-gronwall",
+      "file": "46_bihari_integral_comparison_and_nonlinear_gronwall.md",
+      "title": "第四十六章　非线性积分比较：变化率越小，等到同样误差要多久"
+    },
+    {
+      "id": "osgood-uniqueness-and-delayed-scalar-solutions",
+      "file": "47_osgood_uniqueness_and_delayed_scalar_solutions.md",
+      "title": "第四十七章　Osgood 阈值：同一个初值，为什么有时能等一会儿再出发"
+    },
+    {
+      "id": "regular-variation-dyadic-bounds-and-karamata-integrals",
+      "file": "48_regular_variation_dyadic_bounds_and_karamata_integrals.md",
+      "title": "第四十八章　正则变动：比幂函数多一点慢变化，积分还能认出幂次吗"
+    },
+    {
+      "id": "laplace-stieltjes-abelian-and-karamata-tauberian",
+      "file": "49_laplace_stieltjes_abelian_and_karamata_tauberian.md",
+      "title": "第四十九章　Laplace 尾部与累积质量：什么时候能从变换反推原来的增长"
+    },
+    {
+      "id": "fenchel-conjugates-and-strong-convexity",
+      "file": "50_fenchel_conjugates_and_strong_convexity.md",
+      "title": "第五十章　Fenchel 共轭：不用横坐标，怎样用支撑直线重建凸函数"
+    },
+    {
+      "id": "moreau-envelopes-and-proximal-splitting",
+      "file": "51_moreau_envelopes_and_proximal_splitting.md",
+      "title": "第五十一章　Moreau 包络：把一个角点磨平，同时记住原函数的斜率"
+    },
+    {
+      "id": "p-variation-and-continuous-oscillation",
+      "file": "52_p_variation_and_continuous_oscillation.md",
+      "title": "第五十二章　$p$-变差：怎样量连续函数的总振荡"
+    },
+    {
+      "id": "young-integration-and-critical-counterexample",
+      "file": "53_young_integration_and_critical_counterexample.md",
+      "title": "第五十三章　Young 积分：粗糙增量何时仍能相乘"
+    },
+    {
+      "id": "cauchy-additive-equation-and-hyers-stability",
+      "file": "54_cauchy_additive_equation_and_hyers_stability.md",
+      "title": "第五十四章　Cauchy 加法方程与 Hyers 稳定性"
+    },
+    {
+      "id": "power-error-stability-and-logarithmic-obstruction",
+      "file": "55_power_error_stability_and_logarithmic_obstruction.md",
+      "title": "第五十五章　幂次误差的稳定性与临界的对数反例"
+    },
+    {
+      "id": "borel-lemma-and-smooth-taylor-jets",
+      "file": "56_borel_lemma_and_smooth_taylor_jets.md",
+      "title": "第五十六章　Borel 引理：任意一列导数都能来自光滑函数"
+    },
+    {
+      "id": "almost-analytic-extensions-and-cauchy-green",
+      "file": "57_almost_analytic_extensions_and_cauchy_green.md",
+      "title": "第五十七章　几乎解析延拓：让 Cauchy 核能够处理光滑实函数"
+    },
+    {
+      "id": "baire-one-limits-and-continuity-points",
+      "file": "58_baire_one_limits_and_continuity_points.md",
+      "title": "第五十八章　Baire 一类函数与连续点"
+    },
+    {
+      "id": "separate-continuity-and-compact-vertical-sections",
+      "file": "59_separate_continuity_and_compact_vertical_sections.md",
+      "title": "第五十九章　分开连续与紧参数上的一致连续点"
+    },
+    {
+      "id": "silverman-toeplitz-regular-matrix-summation",
+      "file": "60_silverman_toeplitz_regular_matrix_summation.md",
+      "title": "第六十章　正则矩阵求和与 Silverman–Toeplitz 判据"
+    },
+    {
+      "id": "cesaro-abel-and-elementary-tauberian-return",
+      "file": "61_cesaro_abel_and_elementary_tauberian_return.md",
+      "title": "第六十一章　Cesàro 和、Abel 和与 Tauber 型返回"
+    },
+    {
+      "id": "riemann-rearrangement-and-prescribed-partial-sum-limits",
+      "file": "62_riemann_rearrangement_and_prescribed_partial_sum_limits.md",
+      "title": "第六十二章　Riemann 重排与部分和极限的控制"
+    },
+    {
+      "id": "unconditional-convergence-and-orthogonal-series",
+      "file": "63_unconditional_convergence_and_orthogonal_series.md",
+      "title": "第六十三章　无条件收敛的有限尾判据与正交级数"
+    },
+    {
+      "id": "formal-lagrange-inversion-and-composite-coefficients",
+      "file": "64_formal_lagrange_inversion_and_composite_coefficients.md",
+      "title": "第六十四章　Lagrange 反演与复合幂级数的系数"
+    },
+    {
+      "id": "analytic-inverse-series-and-critical-singularities",
+      "file": "65_analytic_inverse_series_and_critical_singularities.md",
+      "title": "第六十五章　解析反函数的收敛半径与临界点奇性"
+    },
+    {
+      "id": "euler-transform-and-alternating-moment-series",
+      "file": "66_euler_transform_and_alternating_moment_series.md",
+      "title": "第六十六章　Euler 变换与交错矩级数的加速"
+    },
+    {
+      "id": "hausdorff-moments-and-complete-difference-positivity",
+      "file": "67_hausdorff_moments_and_complete_difference_positivity.md",
+      "title": "第六十七章　Hausdorff 矩问题与完全差分正性"
+    },
+    {
+      "id": "bernstein-widder-complete-monotonicity-and-laplace",
+      "file": "68_bernstein_widder_complete_monotonicity_and_laplace.md",
+      "title": "第六十八章　Bernstein–Widder 定理与完全单调函数的 Laplace 表示"
+    },
+    {
+      "id": "bernstein-functions-and-levy-integral-representation",
+      "file": "69_bernstein_functions_and_levy_integral_representation.md",
+      "title": "第六十九章　Bernstein 函数与 Lévy 型积分表示"
+    },
+    {
+      "id": "bernstein-exponential-and-convolution-semigroups",
+      "file": "70_bernstein_exponential_and_convolution_semigroups.md",
+      "title": "第七十章　Bernstein 指数函数与卷积测度半群"
+    },
+    {
+      "id": "complete-monotone-composition-and-bernstein-subordination",
+      "file": "71_complete_monotone_composition_and_bernstein_subordination.md",
+      "title": "第七十一章　完全单调函数的复合与 Bernstein 半群的积分从属"
+    },
+    {
+      "id": "stieltjes-functions-and-completely-monotone-laplace-densities",
+      "file": "72_stieltjes_functions_and_completely_monotone_laplace_densities.md",
+      "title": "第七十二章　Stieltjes 函数与完全单调的 Laplace 密度"
+    },
+    {
+      "id": "complete-bernstein-representation-and-levy-densities",
+      "file": "73_complete_bernstein_representation_and_levy_densities.md",
+      "title": "第七十三章　完全 Bernstein 函数与 Lévy 密度的积分表示"
+    },
+    {
+      "id": "compactified-stieltjes-representation-and-rational-approximation",
+      "file": "74_compactified_stieltjes_representation_and_rational_approximation.md",
+      "title": "第七十四章　Stieltjes 表示的紧化、点态闭性与有理逼近"
+    },
+    {
+      "id": "stieltjes-complete-bernstein-reciprocal-duality",
+      "file": "75_stieltjes_complete_bernstein_reciprocal_duality.md",
+      "title": "第七十五章　Stieltjes 与完全 Bernstein 函数的倒数对偶"
+    },
+    {
+      "id": "complete-bernstein-composition-powers-and-operator-means",
+      "file": "76_complete_bernstein_composition_powers_and_operator_means.md",
+      "title": "第七十六章　完全 Bernstein 函数的复合、幂与加权均值"
+    },
+    {
+      "id": "complete-bernstein-pick-representation-and-boundary-support",
+      "file": "77_complete_bernstein_pick_representation_and_boundary_support.md",
+      "title": "第七十七章　完全 Bernstein 函数的 Pick 刻画与解析边界测度"
+    },
+    {
+      "id": "complete-bernstein-exponential-representation-and-phase-density",
+      "file": "78_complete_bernstein_exponential_representation_and_phase_density.md",
+      "title": "第七十八章　完全 Bernstein 函数的指数表示与相位密度"
+    },
+    {
+      "id": "complete-bernstein-sector-bounds-log-slopes-and-phase-operations",
+      "file": "79_complete_bernstein_sector_bounds_log_slopes_and_phase_operations.md",
+      "title": "第七十九章　完全 Bernstein 的扇区界、对数斜率与相位运算"
+    },
+    {
+      "id": "complete-bernstein-regular-variation-and-logistic-phase",
+      "file": "80_complete_bernstein_regular_variation_and_logistic_phase.md",
+      "title": "第八十章　完全 Bernstein 的正则变化与对数尺度相位平均"
+    },
+    {
+      "id": "complete-bernstein-power-constants-and-log-corrections",
+      "file": "81_complete_bernstein_power_constants_and_log_corrections.md",
+      "title": "第八十一章　完全 Bernstein 的精确幂渐近与对数修正"
+    },
+    {
+      "id": "complete-bernstein-stieltjes-measure-abelian-asymptotics",
+      "file": "82_complete_bernstein_stieltjes_measure_abelian_asymptotics.md",
+      "title": "第八十二章　完全 Bernstein 的 Stieltjes 表示与正则变化 Abel 方向"
+    },
+    {
+      "id": "stieltjes-regular-variation-tauberian-converse",
+      "file": "83_stieltjes_regular_variation_tauberian_converse.md",
+      "title": "第八十三章　Stieltjes 变换的正则变化 Tauber 反演"
+    },
+    {
+      "id": "stieltjes-slow-variation-endpoint-zero",
+      "file": "84_stieltjes_slow_variation_endpoint_zero.md",
+      "title": "第八十四章　Stieltjes 正则变化的零指数边界"
+    },
+    {
+      "id": "stieltjes-index-one-reciprocal-tail-variation",
+      "file": "85_stieltjes_index_one_reciprocal_tail_variation.md",
+      "title": "第八十五章　Stieltjes 的单位指数边界与倒数尺度尾部"
+    },
+    {
+      "id": "monotone-derivative-regular-variation-bernstein-asymptotics",
+      "file": "86_monotone_derivative_regular_variation_bernstein_asymptotics.md",
+      "title": "第八十六章　单调导数的正则变化与 Bernstein 函数高阶导数"
+    },
+    {
+      "id": "bernstein-levy-tail-regular-variation-tauberian",
+      "file": "87_bernstein_levy_tail_regular_variation_tauberian.md",
+      "title": "第八十七章　Bernstein 的 Lévy 尾部正则变化与双端 Tauber 反演"
+    },
+    {
+      "id": "bernstein-laplace-semigroup-and-stable-scaling",
+      "file": "88_bernstein_laplace_semigroup_and_stable_scaling.md",
+      "title": "第八十八章 Bernstein 卷积半群的正则变化稳定尺度极限"
+    },
+    {
+      "id": "positive-stable-laws-fractional-moments-and-tail",
+      "file": "89_positive_stable_laws_fractional_moments_and_tail.md",
+      "title": "第八十九章 正稳定分布的分数阶矩、精确尾与矩收敛"
+    },
+    {
+      "id": "positive-stable-smooth-density-and-half-stable-formula",
+      "file": "90_positive_stable_smooth_density_and_half_stable_formula.md",
+      "title": "第九十章 正稳定分布的光滑密度与半稳定显式公式"
+    },
+    {
+      "id": "bernstein-exponential-tauberian-small-deviation-tilt",
+      "file": "91_bernstein_exponential_tauberian_small_deviation_tilt.md",
+      "title": "第九十一章 Bernstein 指数的指数 Tauber 小偏差反演"
+    },
+    {
+      "id": "positive-stable-tilted-fourier-local-limit-and-density-asymptotic",
+      "file": "92_positive_stable_tilted_fourier_local_limit_and_density_asymptotic.md",
+      "title": "第九十二章 正稳定指数倾斜的局部极限定理与密度鞍点渐近"
+    },
+    {
+      "id": "positive-stable-small-deviation-prefactor-and-conditional-overshoot",
+      "file": "93_positive_stable_small_deviation_prefactor_and_conditional_overshoot.md",
+      "title": "第九十三章 正稳定小偏差的精确乘子与条件短缺量"
+    },
+    {
+      "id": "positive-stable-tilted-edgeworth-and-saddle-correction",
+      "file": "94_positive_stable_tilted_edgeworth_and_saddle_correction.md",
+      "title": "第九十四章 正稳定倾斜分布的 Edgeworth 型展开与鞍点密度修正"
+    },
+    {
+      "id": "positive-stable-cdf-and-conditional-deficit-corrections",
+      "file": "95_positive_stable_cdf_and_conditional_deficit_corrections.md",
+      "title": "第九十五章 正稳定小偏差分布函数与条件短缺量的下一阶修正"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

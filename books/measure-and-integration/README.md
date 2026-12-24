@@ -28,6 +28,84 @@
 20. [完备测度代数与 Vitali–Hahn–Saks 定理](20_measure_algebra_and_vitali_hahn_saks.md)
 21. [Pettis 可测性、Bochner 积分与总变差](21_pettis_measurability_bochner_integral_and_variation.md)
 22. [Hilbert 值 Radon–Nikodym 导数与 L¹ 反例](22_hilbert_vector_radon_nikodym_and_l1_counterexample.md)
+23. [积分质量不集中，为什么就能取到弱极限](23_dunford_pettis_weak_compactness_and_uniform_integrability.md)
+24. [一个凸积分怎样发现弱极限遗漏的振荡](24_superlinear_gauges_and_strict_convex_strong_convergence.md)
+
+25. [Kolmogorov–Riesz 及空间格子平均](25_kolmogorov_riesz_and_finite_cell_averages.md)
+26. [Aubin–Lions 与时间平均紧性](26_aubin_lions_and_time_translation_compactness.md)
+
+27. [Young 概率核与 Dirac 判据](27_young_measure_compactness_and_dirac_detection.md)
+28. [次临界读数与能量缺陷测度](28_subcritical_tests_and_concentration_defect_measures.md)
+29. [Orlicz 模量、Luxemburg 范数与截断核心](29_orlicz_modular_and_luxemburg_norm.md)
+30. [Orlicz 核心的积分对偶和奇异泛函](30_orlicz_heart_integral_duals_and_singular_parts.md)
+
+31. [递减重排、Hardy–Littlewood 与 Lorentz 空间](31_decreasing_rearrangement_and_lorentz_spaces.md)
+32. [K 泛函及 Lorentz 实插值](32_k_functional_and_real_interpolation_of_lorentz_spaces.md)
+
+33. [Lorentz 乘积、局部弱积分和端点配对](33_lorentz_holder_products_and_endpoint_pairings.md)
+34. [Marcinkiewicz 弱型到强型实插值](34_marcinkiewicz_weak_type_interpolation_and_endpoint.md)
+
+35. [一维对称递减重排、收缩性与 Pólya–Szegő](35_symmetric_decreasing_rearrangement_and_polya_szego.md)
+36. [一维非线性通量方程与 Talenti 比较](36_one_dimensional_talenti_comparison_for_dirichlet_problems.md)
+
+37. [卷积之后最大的那些值，怎样由两个原函数控制](37_convolution_rearrangement_and_oneil_inequality.md)
+38. [分数积分提高多少可积性，两个临界指数又为何特殊](38_riesz_potentials_and_sharp_lorentz_endpoints.md)
+
+39. [二进分割怎样读出一份测度相对于另一份的密度](39_dyadic_relative_measure_differentiation.md)
+40. [比值的质量不在极限中消失：一致可积与分割相对熵](40_dyadic_uniform_integrability_and_partition_entropy.md)
+
+41. [Hardy 区间平均：幂权何时允许平均，以及最优常数](41_weighted_hardy_averages_sharp_norms_and_endpoints.md)
+42. [换到对数坐标：尺度平均的精确范数](42_dilation_averages_logarithmic_convolution_and_sharp_norms.md)
+43. [测度弱收敛时，哪些集合的质量能直接取极限](43_weak_convergence_portmanteau_and_distribution_functions.md)
+44. [不让质量逃到无穷远，怎样抽出分布的弱极限](44_tightness_helly_selection_and_bounded_lipschitz_metric.md)
+45. [用同一个均匀变量耦合分布：分位函数与实线搬运](45_quantile_coupling_and_one_dimensional_transport.md)
+46. [弱收敛何时保得住矩：分位函数的 $L^p$ 收敛](46_quantile_lp_convergence_and_moment_tails.md)
+47. [全变差、Scheffé 引理与最大耦合](47_total_variation_scheffe_and_maximal_coupling.md)
+48. [Hellinger 距离、相对熵与 Pinsker 不等式](48_hellinger_relative_entropy_and_pinsker_comparisons.md)
+49. [Banach 层数公式：数穿过的高度就能求总变差](49_banach_indicatrix_and_level_crossing_variation.md)
+50. [一维带权面积公式与 Banach–Zarecki 判据](50_weighted_area_formula_and_banach_zarecki.md)
+51. [Stieltjes 乘积法则：两个跳跃同时发生时怎样记账](51_stieltjes_product_rules_and_common_jumps.md)
+52. [BV 链式法则：连续变化乘导数，跳跃取真实差值](52_bounded_variation_chain_rule_and_diffuse_parts.md)
+53. [第五十三章　Henstock–Kurzweil 积分与逐点网径](53_henstock_kurzweil_gauges_and_tagged_partitions.md)
+54. [第五十四章　逐点导数的积分与 Lebesgue 比较](54_gauge_fundamental_theorem_and_lebesgue_comparison.md)
+55. [第五十五章　区间的 Vitali 选择与精细覆盖](55_vitali_interval_selection_and_fine_covering.md)
+56. [第五十六章　非中心区间极大函数与 Lebesgue 点](56_uncentered_interval_maximal_and_lebesgue_points.md)
+57. [第五十七章　集合代数上的前测度与扩张唯一性](57_caratheodory_extension_from_algebra_premeasures.md)
+58. [第五十八章　一致有限柱集与无穷有限字母乘积测度](58_consistent_finite_cylinders_and_infinite_product_measures.md)
+59. [第五十九章　测度完备化与完备因子的乘积](59_measure_completion_and_products_of_complete_spaces.md)
+60. [第六十章　完备乘积的截面与 Fubini 可测版本](60_completed_product_sections_and_fubini_versions.md)
+61. [第六十一章　σ 有限空间的 Vitali 定理与积分紧性](61_sigma_finite_vitali_and_integral_tightness.md)
+62. [第六十二章　σ 有限空间的 Dunford–Pettis 子列判据](62_sigma_finite_dunford_pettis_sequential_criterion.md)
+63. [第六十三章　Chacon 咬截引理与集中质量的截断](63_chacon_biting_lemma_and_concentration_truncation.md)
+64. [第六十四章　Brezis–Lieb 积分分裂与范数缺陷](64_brezis_lieb_integral_splitting_and_norm_defects.md)
+65. [第六十五章　无原子测度的精确分割与二进均匀变量](65_nonatomic_measure_divisibility_and_dyadic_uniform_variable.md)
+66. [第六十六章　Lyapunov 凸值域与有限混合的纯化](66_lyapunov_convex_range_and_finite_purification.md)
+67. [第六十七章　阈值最优选取与向量测度的支撑函数](67_bathtub_selection_and_vector_measure_support_functions.md)
+68. [第六十八章　上尾积分、止损变换与凸序](68_integrated_upper_tails_stop_loss_and_convex_order.md)
+69. [第六十九章　有限凸序与鞅耦合的分离证明](69_finite_convex_order_and_martingale_coupling.md)
+70. [第七十章　有界实分布的 Strassen 鞅耦合：从有限网格到弱极限](70_bounded_strassen_martingale_coupling_by_discretization.md)
+71. [第七十一章　有限源与可积目标的鞅分配](71_finite_source_integrable_target_martingale_allocation.md)
+72. [第七十二章　可积实分布的 Strassen 定理与一阶矩尾控制](72_integrable_strassen_martingale_coupling_and_moment_tails.md)
+73. [第七十三章　有限偏序集上的随机序与最大流单调耦合](73_finite_stochastic_order_and_monotone_coupling_via_flow.md)
+74. [第七十四章　多维随机序的单调网格与弱极限耦合](74_multivariate_stochastic_order_monotone_grid_and_weak_limits.md)
+75. [第七十五章　有限最优运输的 Kantorovich 对偶](75_finite_kantorovich_transport_duality.md)
+76. [第七十六章　紧度量空间的 Wasserstein 距离与 Lipschitz 对偶](76_compact_metric_wasserstein_lipschitz_duality.md)
+77. [第七十七章　Polish 空间的可积离散化与 Wasserstein 对偶](77_polish_wasserstein_duality_via_integrable_quantization.md)
+78. [第七十八章　Wasserstein 收敛、一阶矩尾与一致 Lipschitz 测试](78_wasserstein_convergence_moment_tightness_and_lipschitz_tests.md)
+79. [第七十九章　Polish 空间的 Wasserstein-p 距离与划分黏合](79_polish_wasserstein_p_and_gluing_by_partitions.md)
+80. [第八十章　Wasserstein-p 的矩收敛判据与完备性](80_wasserstein_p_moment_convergence_and_completeness.md)
+81. [第八十一章　实线上的 Wasserstein 距离与单调分位数耦合](81_real_line_wasserstein_quantile_optimal_transport.md)
+82. [第八十二章　实线 Wasserstein 空间的分位数几何与重心](82_real_line_wasserstein_geodesics_and_quantile_barycenters.md)
+83. [第八十三章 紧空间 Kantorovich 对偶与最优传输势](83_compact_continuous_kantorovich_duality_and_potentials.md)
+84. [第八十四章 循环单调性与紧支撑 Brenier 传输](84_cyclic_monotonicity_compact_brenier_transport.md)
+85. [第八十五章 经验测度的 Wasserstein 相合性与有限量化](85_empirical_wasserstein_consistency_finite_quantization.md)
+86. [第八十六章 经验 Wasserstein 距离的多尺度配对与维数速率](86_empirical_wasserstein_multiscale_matching_and_dimension_rates.md)
+87. [第八十七章 无界空间经验 Wasserstein 距离的环带多尺度矩界](87_unbounded_empirical_wasserstein_annular_multiscale_moment_rates.md)
+88. [第八十八章 经验运输成本的有界差分与尾部截断证书](88_empirical_wasserstein_cost_bounded_differences_and_tail_certificates.md)
+89. [第八十九章 实线上经验 Wasserstein-1 距离的 Gaussian 桥极限](89_real_empirical_wasserstein_one_bridge_limit_via_grid.md)
+90. [第九十章 经验 Wasserstein-1 的尾部紧性判据与矩渐近](90_empirical_wasserstein_one_tail_tightness_and_moment_limits.md)
+91. [第九十一章 对固定目标的经验 Wasserstein-1 方向极限](91_empirical_w1_directional_limit_against_fixed_target.md)
+92. [第九十二章 双样本 Wasserstein-1 的桥方向极限及矩渐近](92_two_sample_w1_bridge_directional_limits_and_moments.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -42,3 +120,77 @@
 第十九章从紧集正则性建立 Lusin 连续近似与实空间的积分稠密性；第二十章用完备测度代数证明 Vitali–Hahn–Saks，并从集合测试恢复弱 L1 收敛。
 
 第二十一章证明 Pettis 可测性判据、构造 Bochner 积分并计算向量测度的变差；第二十二章从标量坐标拼出 Hilbert 值 Radon–Nikodym 导数，对照无原子的 L¹ 反例。
+
+第二十三章把一致可积与相对弱紧性连起来，精确区分集中和振荡；第二十四章用折线构造超线性积分控制，并从严格凸的 Jensen 差证明弱收敛升级为强收敛。
+
+第二十五章把尾部与平移界变成统一的空间格子近似；第二十六章由 Ehrling 跨接较弱的时间控制，借有限段平均证明 Aubin–Lions 时空强紧性。
+
+第二十七章以可数连续读数提取 Young 概率核，并用 Dirac 区分强收敛与振荡；第二十八章紧化无界取值，分离次临界读数、临界能量缺陷和一致可积。
+
+第二十九章建立 Orlicz 范数的完备性、互补 Hölder 界和截断核心；第三十章用指标函数与互补模量恢复积分对偶，并构造指数空间的非积分泛函。
+
+第三十一章从分布水平集建立递减重排、Hardy–Littlewood 与带权累积最大质量，区分 Lorentz 弱与强可积性；第三十二章用平均重排得到完备范数，精确求 L¹–L∞ 的 K 泛函并推导两端算子范数的实插值界。
+
+第三十三章由重排推导局部弱积分锐界、Lorentz 共轭配对及乘积估计，构造普通共轭指数的端点反例；第三十四章以逐水平截断证明 Marcinkiewicz 两个有限弱端点及无穷强端点插值，并将之应用于有限层嵌套分割极大平均。
+
+第三十五章以水平穿越斜率计算证明一维 Pólya–Szegő，不增大梯度范数，并用积分距离收缩传给 Sobolev 函数。
+
+第三十六章从通量常数显式构造非线性 Dirichlet 解，以超水平积分导出 Talenti 逐水平比较及总载荷下的锐峰值界。
+
+第三十七章从层蛋糕表示及三集合交叠界证明 O’Neil 卷积重排不等式和弱核卷积平均界。
+
+第三十八章将幂律核转为尺度积分，证明 Riesz 位势 Lorentz 改善、低端弱型与高端累加指数锐性。
+
+第三十九章以二进树首次越界证相对弱型极大不等式，并微分任意有限 Borel 测度的绝对连续部分；第四十章给出一致可积、总质量保持的完整等价以及分割相对熵的极限与链式分解。
+
+第四十一章求加权 Hardy 平均的锐范数、非达到与无权弱端点；第四十二章在对数坐标中把正尺度平均化成平移卷积，并比较正质量界与有符号核的 Fourier 乘子范数。
+
+第四十三章建立 Portmanteau 与实线分布函数判据；第四十四章从一致紧性抽取概率弱极限，并用有界 Lipschitz 函数度量收敛。
+
+第四十五章将弱收敛写成共同分位上的点态耦合，并计算实线绝对搬运成本；第四十六章以矩尾判据把该耦合升级为分位函数的 Lᵖ 收敛。
+
+第四十七章用密度的共同部分说明全变差、Scheffé 引理与最大耦合；第四十八章比较全变差、Hellinger 距离和相对熵，并给出独立重复下的估计。
+
+第四十九章用二等分网格证明 Banach 层数公式；第五十章构造一维带权面积公式，给出有向层数及 Banach–Zarecki 绝对连续判据。
+
+第五十一章将 Stieltjes 乘积公式与共同跳点、分割左右端点联系起来；第五十二章用多项式逼近证明 BV 链式法则，并分清非原子项和跳跃割线。
+
+第五十三章从逐点网径与 Cousin 引理建立 Henstock–Kurzweil 积分；第五十四章证明逐点导数公式和 Lebesgue 比较，解释非绝对可积的例子。
+
+第五十五章用有限选择与精细覆盖证明 Vitali 区间定理；第五十六章从非中心极大函数推导 Lebesgue 点与密度定理。
+
+第五十七章证明集合代数前测度扩张及有限与 σ 有限唯一性；第五十八章从一致有限柱集表构造无穷有限字母乘积测度。
+
+第五十九章构造测度完备化并区分因子与整体乘积的完备次序；第六十章以原域可测版本证明完备乘积上的截面及 Fubini 结论。
+
+第六十一章以高度一致可积和空间积分紧性建立 σ 有限 Vitali 判据；第六十二章用逐区域极限与移动区块证明 σ 有限 Dunford–Pettis 子列判据。
+
+第六十三章用递增截断和可求和高值支撑证明 Chacon 咬截引理；第六十四章从幂次增量估计建立 Brezis–Lieb 分裂和范数缺陷判据。
+
+第六十五章以正测度小集和贪心上确界证明无原子测度精确可分割并构造均匀变量；第六十六章通过弱星紧性和极点建立 Lyapunov 凸值域与有限混合纯化。
+
+第六十七章构造固定质量的最优阈值选取及向量值域支撑函数；第六十八章建立上尾积分、止损变换与凸序判据。
+
+第六十九章用有限凸分离建立鞅耦合的凸序充要判据；第七十章用保序离散化和紧性证明有界实分布的 Strassen 鞅耦合。
+
+第七十一章用弱星紧性证明有限源的可积目标鞅分配及纯化；第七十二章用条件均值和统一矩尾证明实直线可积情形的 Strassen 定理。
+
+第七十三章由最大流最小割证明有限偏序的随机序单调耦合；第七十四章用保序网格和联合弱极限建立多维坐标随机序的耦合定理。
+
+第七十五章由闭凸锥分离证明有限 Kantorovich 对偶和度量单势形式；第七十六章以共同网格误差建立紧空间 Wasserstein 距离及 Lipschitz 对偶与弱收敛等价。
+
+第七十七章以可积量化与稠密集抽取推广 Polish 空间的 Wasserstein 对偶及最优势；第七十八章建立弱收敛加一阶矩尾的等价收敛判据。
+
+第七十九章以可数划分和弱极限建立 Polish 空间上的黏合引理及 Wasserstein-p 距离；第八十章证明高阶矩收敛判据以及运输空间本身的完备可分性。
+
+第八十一章由交叉交换及量化极限证明实线分位数最优耦合与严格凸唯一性；第八十二章建立分位数闭凸几何、常速测地线及 p 次 Wasserstein 重心。
+
+第八十三章建立紧度量空间连续成本的 Kantorovich 对偶与最优势；第八十四章以循环单调性和凸势证明紧支撑的 Brenier 定理。
+
+第八十五章以有限值量化证明一般 Polish 空间上的经验 Wasserstein 相合性；第八十六章建立多尺度配对、维数速率及两类下界。
+
+第八十七章建立无界经验 Wasserstein 的环带多尺度矩速率；第八十八章推导运输成本的有界差分集中、几乎处处速率和截断概率证书。
+
+第八十九章由有限维中心极限定理与网格误差建立实线经验 Wasserstein-1 桥积分极限；第九十章证明尾积分紧性充要判据和精确一二阶矩渐近。
+
+第九十一章建立经验 W1 对固定目标的中心化方向极限；第九十二章建立双样本有效尺度桥方向极限与前两阶矩渐近。

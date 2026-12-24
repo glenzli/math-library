@@ -149,6 +149,486 @@
       "title": "第二十七章　插值的范数压到最低时，为什么剩下唯一一个有限乘积"
     },
     {
+      "id": "finite-clark-measures-and-boundary-fibers",
+      "file": "28_finite_clark_measures_and_boundary_fibers.md",
+      "title": "第二十八章　圆周纤维与有限 Clark 测度"
+    },
+    {
+      "id": "clark-bases-quadrature-and-unitary-perturbations",
+      "file": "29_clark_bases_quadrature_and_unitary_perturbations.md",
+      "title": "第二十九章　Clark 基、边界求积与压缩移位的酉补全"
+    },
+    {
+      "id": "hardy-carleson-embedding-and-kernel-testing",
+      "file": "30_hardy_carleson_embedding_and_kernel_testing.md",
+      "title": "第三十章　圆内的测量能否受边界控制，为什么只需检查一层层小窗"
+    },
+    {
+      "id": "vanishing-carleson-measures-and-essential-norm",
+      "file": "31_vanishing_carleson_measures_and_essential_norm.md",
+      "title": "第三十一章　测量虽然有界，为什么还可能存在甩不掉的边界峰"
+    },
+    {
+      "id": "bergman-projection-weighted-schur-and-lp-duality",
+      "file": "32_bergman_projection_weighted_schur_and_lp_duality.md",
+      "title": "第三十二章　投到全纯函数，为什么平方以外也能控制范数"
+    },
+    {
+      "id": "bergman-endpoint-bloch-and-abel-duality",
+      "file": "33_bergman_endpoint_bloch_and_abel_duality.md",
+      "title": "第三十三章　投影不能保住端点范数，还能保住怎样的导数"
+    },
+    {
+      "id": "analytic-dirichlet-energy-and-douglas-boundary-formula",
+      "file": "34_analytic_dirichlet_energy_and_douglas_boundary_formula.md",
+      "title": "第三十四章　圆盘里积累的导数能量，为什么等于圆周上两两相减"
+    },
+    {
+      "id": "dirichlet-composition-and-bergman-counting-measures",
+      "file": "35_dirichlet_composition_and_bergman_counting_measures.md",
+      "title": "第三十五章　把一个解析函数塞进另一个，面积会被读过多少次"
+    },
+    {
+      "id": "univalent-area-and-koebe-quarter",
+      "file": "36_univalent_area_and_koebe_quarter.md",
+      "title": "第三十六章　单叶函数怎样从面积得到四分之一圆盘"
+    },
+    {
+      "id": "koebe-distortion-growth-and-normality",
+      "file": "37_koebe_distortion_growth_and_normality.md",
+      "title": "第三十七章　把圆盘内任意一点移到中心，再量它的伸缩"
+    },
+    {
+      "id": "subharmonic-means-and-positive-distributions",
+      "file": "38_subharmonic_means_and_positive_distributions.md",
+      "title": "第三十八章　圆周的平均值大一些，中心藏着什么"
+    },
+    {
+      "id": "logarithmic-riesz-decomposition-and-jensen-mass",
+      "file": "39_logarithmic_riesz_decomposition_and_jensen_mass.md",
+      "title": "第三十九章　圆平均升高的那一截，能从盘内的质量逐层算出"
+    },
+    {
+      "id": "hardy-lp-boundary-representation-and-point-norms",
+      "file": "40_hardy_lp_boundary_representation_and_point_norms.md",
+      "title": "第四十章　圆周的平均不必平方，边界仍能把圆盘重建出来"
+    },
+    {
+      "id": "nontangential-fatou-limits-and-boundary-uniqueness",
+      "file": "41_nontangential_fatou_limits_and_boundary_uniqueness.md",
+      "title": "第四十一章　从圆盘斜着走向圆周，还能读到同一个边界值吗"
+    },
+    {
+      "id": "schwarzian-ode-and-kraus-bound",
+      "file": "42_schwarzian_ode_and_kraus_bound.md",
+      "title": "第四十二章　换了分式坐标，哪一种导数还能辨认变形"
+    },
+    {
+      "id": "nehari-univalence-and-sharp-hille-examples",
+      "file": "43_nehari_univalence_and_sharp_hille_examples.md",
+      "title": "第四十三章　什么时候局部不折叠，就足以保证整张图不重叠"
+    },
+    {
+      "id": "julia-caratheodory-and-angular-derivatives",
+      "file": "44_julia_caratheodory_and_angular_derivatives.md",
+      "title": "第四十四章　一个圆盘自映射靠近边界多快，为什么能确定角导数"
+    },
+    {
+      "id": "denjoy-wolff-points-and-disk-orbits",
+      "file": "45_denjoy_wolff_points_and_disk_orbits.md",
+      "title": "第四十五章　圆盘里没有固定点，反复套用同一个全纯函数会去哪里"
+    },
+    {
+      "id": "ahlfors-schwarz-curvature-and-little-picard",
+      "file": "46_ahlfors_schwarz_curvature_and_little_picard.md",
+      "title": "第四十六章　给两个缺口的复平面配一把尺，为什么整函数就不敢避开它们"
+    },
+    {
+      "id": "montel-omitted-values-and-great-picard",
+      "file": "47_montel_omitted_values_and_great_picard.md",
+      "title": "第四十七章　两个漏掉的值，怎样把本性奇点逼成可去点或极点"
+    },
+    {
+      "id": "caratheodory-fejer-and-toeplitz-defects",
+      "file": "48_caratheodory_fejer_and_toeplitz_defects.md",
+      "title": "第四十八章　只给 Taylor 级数的开头，怎样判断函数能不能装进圆盘"
+    },
+    {
+      "id": "confluent-pick-interpolation-and-jet-kernels",
+      "file": "49_confluent_pick_interpolation_and_jet_kernels.md",
+      "title": "第四十九章　多个点上同时指定导数，Pick 矩阵怎样记录"
+    },
+    {
+      "id": "runge-approximation-and-moving-rational-poles",
+      "file": "50_runge_approximation_and_moving_rational_poles.md",
+      "title": "第五十章　把极点搬到哪里，取决于紧集的外面怎样连通"
+    },
+    {
+      "id": "cauchy-transform-and-zero-area-rational-density",
+      "file": "51_cauchy_transform_and_zero_area_rational_density.md",
+      "title": "第五十一章　没有面积的紧集上，为什么连共轭函数也能用有理式逼近"
+    },
+    {
+      "id": "analytic-capacity-and-bounded-removability",
+      "file": "52_analytic_capacity_and_bounded_removability.md",
+      "title": "第五十二章　从无穷远读一个系数，就能判断一整块奇点能否擦去"
+    },
+    {
+      "id": "exact-analytic-capacity-on-a-line",
+      "file": "53_exact_analytic_capacity_on_a_line.md",
+      "title": "第五十三章　在一条直线上，长度恰好是解析容量的四倍"
+    },
+    {
+      "id": "entire-function-order-and-canonical-product-growth",
+      "file": "54_entire_function_order_and_canonical_product_growth.md",
+      "title": "第五十四章　整函数长得有多快，零点还能排得有多密"
+    },
+    {
+      "id": "hadamard-factorization-and-avoiding-zero-circles",
+      "file": "55_hadamard_factorization_and_avoiding_zero_circles.md",
+      "title": "第五十五章　避开零点挑一圈，整函数剩下的因子为何只有多项式指数"
+    },
+    {
+      "id": "phragmen-lindelof-sectors-and-vertical-growth",
+      "file": "56_phragmen_lindelof_sectors_and_vertical_growth.md",
+      "title": "第五十六章　只有两条边界，怎样约束延伸到无穷远的全纯函数"
+    },
+    {
+      "id": "paley-wiener-fourier-support-and-sampling",
+      "file": "57_paley_wiener_fourier_support_and_sampling.md",
+      "title": "第五十七章　频谱被关在有限区间，为什么整条实轴能从离散点恢复"
+    },
+    {
+      "id": "elliptic-lattices-and-weierstrass-differential-equation",
+      "file": "58_elliptic_lattices_and_weierstrass_differential_equation.md",
+      "title": "第五十八章　具有两个复周期的亚纯函数怎样构造"
+    },
+    {
+      "id": "weierstrass-zeta-sigma-and-elliptic-function-field",
+      "file": "59_weierstrass_zeta_sigma_and_elliptic_function_field.md",
+      "title": "第五十九章　用两种非周期函数整理零极点，再恢复全部椭圆函数"
+    },
+    {
+      "id": "jacobi-theta-quasiperiodicity-zeros-and-poisson",
+      "file": "60_jacobi_theta_quasiperiodicity_zeros_and_poisson.md",
+      "title": "第六十章　一维高斯和怎样记住二维周期格"
+    },
+    {
+      "id": "theta-products-sigma-and-elliptic-fourier-expansions",
+      "file": "61_theta_products_sigma_and_elliptic_fourier_expansions.md",
+      "title": "第六十一章　同一个椭圆函数怎样在格点和 Fourier 表示之间切换"
+    },
+    {
+      "id": "modular-lattice-equivalence-and-fundamental-domain",
+      "file": "62_modular_lattice_equivalence_and_fundamental_domain.md",
+      "title": "第六十二章　同一个复格为什么有无穷多个参数表示"
+    },
+    {
+      "id": "eisenstein-fourier-series-and-complete-j-invariant",
+      "file": "63_eisenstein_fourier_series_and_complete_j_invariant.md",
+      "title": "第六十三章　用一个复数给所有复格相似类编号"
+    },
+    {
+      "id": "holomorphic-modular-forms-and-eisenstein-generators",
+      "file": "64_holomorphic_modular_forms_and_eisenstein_generators.md",
+      "title": "第六十四章　为什么两个 Eisenstein 级数就能生成全部全纯模形式"
+    },
+    {
+      "id": "meromorphic-modular-functions-and-j-differential",
+      "file": "65_meromorphic_modular_functions_and_j_differential.md",
+      "title": "第六十五章　一个函数生成全部模函数，它的临界点还能说明什么"
+    },
+    {
+      "id": "conformal-radius-and-green-regular-parts",
+      "file": "66_conformal_radius_and_green_regular_parts.md",
+      "title": "第六十六章　从一个域的内部看边界：共形半径、Green 函数和局部尺度"
+    },
+    {
+      "id": "caratheodory-kernel-convergence-and-normalized-maps",
+      "file": "67_caratheodory_kernel_convergence_and_normalized_maps.md",
+      "title": "第六十七章　域的极限如何被标准化 Riemann 映射看见"
+    },
+    {
+      "id": "extremal-length-and-conformal-rectangle-moduli",
+      "file": "68_extremal_length_and_conformal_rectangle_moduli.md",
+      "title": "第六十八章　极值长度：不测原来的长度，而测一族曲线的共形形状"
+    },
+    {
+      "id": "annular-moduli-dirichlet-capacity-and-distortion",
+      "file": "69_annular_moduli_dirichlet_capacity_and_distortion.md",
+      "title": "第六十九章　环域的两种曲线族、Dirichlet 容量与共形畸变"
+    },
+    {
+      "id": "schwarz-reflection-and-boundary-corner-power",
+      "file": "70_schwarz_reflection_and_boundary_corner_power.md",
+      "title": "第七十章　Schwarz 反射与边界角点的精确幂律"
+    },
+    {
+      "id": "schwarz-christoffel-and-polygon-moduli",
+      "file": "71_schwarz_christoffel_and_polygon_moduli.md",
+      "title": "第七十一章　Schwarz–Christoffel 积分与多边形的共形模"
+    },
+    {
+      "id": "jordan-boundary-extension-and-crosscut-area-estimates",
+      "file": "72_jordan_boundary_extension_and_crosscut_area_estimates.md",
+      "title": "第七十二章　Jordan 域的边界怎样被 Riemann 映射准确读取"
+    },
+    {
+      "id": "harmonic-measure-boundary-density-and-corner-scaling",
+      "file": "73_harmonic_measure_boundary_density_and_corner_scaling.md",
+      "title": "第七十三章　调和测度怎样把边界值变成一个概率平均"
+    },
+    {
+      "id": "elementary-bloch-disks-and-relatively-dense-omissions",
+      "file": "74_elementary_bloch_disks_and_relatively_dense_omissions.md",
+      "title": "第七十四章　Bloch 圆盘：任意全纯函数也有可定量读取的单叶局部"
+    },
+    {
+      "id": "bloch-metric-little-space-and-nonseparability",
+      "file": "75_bloch_metric_little_space_and_nonseparability.md",
+      "title": "第七十五章　Bloch 空间的双曲尺度、小 Bloch 闭包与不可分性"
+    },
+    {
+      "id": "radial-loewner-evolution-and-straight-slit-flows",
+      "file": "76_radial_loewner_evolution_and_straight_slit_flows.md",
+      "title": "第七十六章　径向 Loewner 演化：先做圆盘内的运动，再读出裂缝"
+    },
+    {
+      "id": "loewner-chain-limits-and-sharp-second-coefficients",
+      "file": "77_loewner_chain_limits_and_sharp_second_coefficients.md",
+      "title": "第七十七章　从演化到归一化映射链：二阶系数怎样记住整个驱动"
+    },
+    {
+      "id": "cauchy-boundary-values-and-plemelj-jumps",
+      "file": "78_cauchy_boundary_values_and_plemelj_jumps.md",
+      "title": "第七十八章　Cauchy 积分从两侧靠近实轴时，哪一项会跳变"
+    },
+    {
+      "id": "stieltjes-inversion-and-atomic-boundary-mass",
+      "file": "79_stieltjes_inversion_and_atomic_boundary_mass.md",
+      "title": "第七十九章　Stieltjes 反演：复平面上的读数，怎样还原实轴上的质量"
+    },
+    {
+      "id": "scalar-line-jump-problems-and-cauchy-factorization",
+      "file": "80_scalar_line_jump_problems_and_cauchy_factorization.md",
+      "title": "第八十章　标量跳跃问题：从 Cauchy 积分到乘法因子"
+    },
+    {
+      "id": "circle-jump-factorization-and-winding-index",
+      "file": "81_circle_jump_factorization_and_winding_index.md",
+      "title": "第八十一章　圆周的跳跃分解：绕数决定解和障碍"
+    },
+    {
+      "id": "quadrature-domains-and-schwarz-functions",
+      "file": "82_quadrature_domains_and_schwarz_functions.md",
+      "title": "第八十二章　面积求积域与 Schwarz 函数：用几个点读出整块区域"
+    },
+    {
+      "id": "polynomial-disk-images-and-exact-area-quadrature",
+      "file": "83_polynomial_disk_images_and_exact_area_quadrature.md",
+      "title": "第八十三章　圆盘的多项式像：一个弯边区域为何只需要一个求积点"
+    },
+    {
+      "id": "gaussian-fock-space-and-coherent-kernels",
+      "file": "84_gaussian_fock_space_and_coherent_kernels.md",
+      "title": "第八十四章　Gauss 权下的 Fock 空间与相干核"
+    },
+    {
+      "id": "bargmann-transform-and-time-frequency-translations",
+      "file": "85_bargmann_transform_and_time_frequency_translations.md",
+      "title": "第八十五章　Bargmann 变换与时频平移"
+    },
+    {
+      "id": "regular-singular-frobenius-series-and-indicial-roots",
+      "file": "86_regular_singular_frobenius_series_and_indicial_roots.md",
+      "title": "第八十六章　复常微分方程的正则奇点与 Frobenius 级数"
+    },
+    {
+      "id": "resonant-regular-singular-logarithms-and-monodromy",
+      "file": "87_resonant_regular_singular_logarithms_and_monodromy.md",
+      "title": "第八十七章　正则奇点共振时的对数与绕行"
+    },
+    {
+      "id": "koenigs-local-linearization-and-attracting-iterates",
+      "file": "88_koenigs_local_linearization_and_attracting_iterates.md",
+      "title": "第八十八章　吸引不动点的 Koenigs 局部坐标"
+    },
+    {
+      "id": "bottcher-coordinates-and-superattracting-iterates",
+      "file": "89_bottcher_coordinates_and_superattracting_iterates.md",
+      "title": "第八十九章　超吸引点的 Böttcher 坐标与幂迭代"
+    },
+    {
+      "id": "parabolic-petals-and-polynomial-orbit-decay",
+      "file": "90_parabolic_petals_and_polynomial_orbit_decay.md",
+      "title": "第九十章　抛物不动点的吸引花瓣与幂次衰减"
+    },
+    {
+      "id": "simple-parabolic-fatou-coordinates-and-log-corrections",
+      "file": "91_simple_parabolic_fatou_coordinates_and_log_corrections.md",
+      "title": "第九十一章　简单抛物点的 Fatou 坐标与对数修正"
+    },
+    {
+      "id": "indifferent-fixed-points-formal-linearization-and-resonances",
+      "file": "92_indifferent_fixed_points_formal_linearization_and_resonances.md",
+      "title": "第九十二章　中性不动点的形式线性化与共振"
+    },
+    {
+      "id": "small-divisors-and-divergent-linearization-examples",
+      "file": "93_small_divisors_and_divergent_linearization_examples.md",
+      "title": "第九十三章　小分母与发散的形式线性化"
+    },
+    {
+      "id": "filled-julia-sets-and-polynomial-escape",
+      "file": "94_filled_julia_sets_and_polynomial_escape.md",
+      "title": "第九十四章　多项式逃逸半径与填充 Julia 集"
+    },
+    {
+      "id": "polynomial-escape-green-functions-and-bottcher-infinity",
+      "file": "95_polynomial_escape_green_functions_and_bottcher_infinity.md",
+      "title": "第九十五章　多项式逃逸 Green 函数与无穷远 Böttcher 坐标"
+    },
+    {
+      "id": "mandelbrot-parameter-sets-and-escape-potential",
+      "file": "96_mandelbrot_parameter_sets_and_escape_potential.md",
+      "title": "第九十六章　Mandelbrot 参数集与参数逃逸势"
+    },
+    {
+      "id": "attracting-cycles-critical-orbits-and-quadratic-bulbs",
+      "file": "97_attracting_cycles_critical_orbits_and_quadratic_bulbs.md",
+      "title": "第九十七章　吸引周期、临界轨道与二次参数主心形"
+    },
+    {
+      "id": "polynomial-lemniscates-and-filled-julia-connectivity",
+      "file": "98_polynomial_lemniscates_and_filled_julia_connectivity.md",
+      "title": "第九十八章　多项式等模线与填充 Julia 集的连通判据"
+    },
+    {
+      "id": "quadratic-inverse-branches-and-cantor-coding",
+      "file": "99_quadratic_inverse_branches_and_cantor_coding.md",
+      "title": "第九十九章　大参数二次多项式的逆分支与 Cantor 编码"
+    },
+    {
+      "id": "polynomial-exceptional-points-and-julia-backward-orbits",
+      "file": "100_polynomial_exceptional_points_and_julia_backward_orbits.md",
+      "title": "第一百章　多项式的例外点与 Julia 集的逆轨道稠密性"
+    },
+    {
+      "id": "chebyshev-quadratic-julia-and-angle-doubling",
+      "file": "101_chebyshev_quadratic_julia_and_angle_doubling.md",
+      "title": "第一百零一章　Chebyshev 二次多项式的角度倍增与周期结构"
+    },
+    {
+      "id": "chebyshev-arcsine-invariant-measure-and-mixing",
+      "file": "102_chebyshev_arcsine_invariant_measure_and_mixing.md",
+      "title": "第一百零二章　Chebyshev Julia 区间上的弧正弦测度与混合性"
+    },
+    {
+      "id": "explicit-julia-periodic-point-equidistribution",
+      "file": "103_explicit_julia_periodic_point_equidistribution.md",
+      "title": "第一百零三章　三个显式 Julia 模型中的周期点等分布"
+    },
+    {
+      "id": "global-bottcher-conjugacy-for-connected-filled-julia-sets",
+      "file": "104_global_bottcher_conjugacy_for_connected_filled_julia_sets.md",
+      "title": "第一百零四章　连通填充 Julia 集的全局 Böttcher 共轭"
+    },
+    {
+      "id": "external-radial-limits-harmonic-measure-and-log-potentials",
+      "file": "105_external_radial_limits_harmonic_measure_and_log_potentials.md",
+      "title": "第一百零五章　外径向极限、不变调和测度与对数位势"
+    },
+    {
+      "id": "hardy-radial-grids-and-uniform-discrete-l2-bounds",
+      "file": "106_hardy_radial_grids_and_uniform_discrete_l2_bounds.md",
+      "title": "第一百零六章　Hardy 解析函数的径向网格与一致离散 L² 界"
+    },
+    {
+      "id": "connected-julia-exterior-backward-orbit-equidistribution",
+      "file": "107_connected_julia_exterior_backward_orbit_equidistribution.md",
+      "title": "第一百零七章　连通 Julia 集的外域前像等分布"
+    },
+    {
+      "id": "julia-global-log-potential-and-distributional-green-measure",
+      "file": "108_julia_global_log_potential_and_distributional_green_measure.md",
+      "title": "第一百零八章　Julia 集边界上的全局对数位势与 Green 测度"
+    },
+    {
+      "id": "julia-equilibrium-log-energy-and-capacity",
+      "file": "109_julia_equilibrium_log_energy_and_capacity.md",
+      "title": "第一百零九章　Julia 集的对数能量、平衡测度与容量"
+    },
+    {
+      "id": "general-polynomial-julia-green-measure-and-capacity",
+      "file": "110_general_polynomial_julia_green_measure_and_capacity.md",
+      "title": "第一百一十章　一般多项式的 Green 测度与对数容量"
+    },
+    {
+      "id": "general-polynomial-balanced-measure-and-escaping-preimage-limits",
+      "file": "111_general_polynomial_balanced_measure_and_escaping_preimage_limits.md",
+      "title": "第一百一十一章　一般多项式的平衡测度回拉与逃逸前像等分布"
+    },
+    {
+      "id": "polynomial-local-degrees-uniform-disk-image-bounds",
+      "file": "112_polynomial_local_degrees_uniform_disk_image_bounds.md",
+      "title": "第一百一十二章　多项式的局部次数与一致圆盘像下界"
+    },
+    {
+      "id": "brolin-preimage-equidistribution-nonexceptional-targets",
+      "file": "113_brolin_preimage_equidistribution_nonexceptional_targets.md",
+      "title": "第一百一十三章　多项式非例外目标的 Brolin 前像等分布定理"
+    },
+    {
+      "id": "polynomial-transfer-operator-balanced-measure-uniqueness",
+      "file": "114_polynomial_transfer_operator_balanced_measure_uniqueness.md",
+      "title": "第一百一十四章　多项式的转移算子与平衡概率的唯一性"
+    },
+    {
+      "id": "polynomial-green-measure-mixing-and-exactness",
+      "file": "115_polynomial_green_measure_mixing_and_exactness.md",
+      "title": "第一百一十五章　Green 平衡测度的混合性与精确性"
+    },
+    {
+      "id": "polynomial-green-measure-lyapunov-and-critical-heights",
+      "file": "116_polynomial_green_measure_lyapunov_and_critical_heights.md",
+      "title": "第一百一十六章 多项式 Green 平衡测度的 Lyapunov 指数与临界逃逸高度"
+    },
+    {
+      "id": "polynomial-entropy-via-inverse-labels-and-holomorphic-graph-area",
+      "file": "117_polynomial_entropy_via_inverse_labels_and_holomorphic_graph_area.md",
+      "title": "第一百一十七章 多项式的熵：逆分支标签与全纯轨迹图面积"
+    },
+    {
+      "id": "polynomial-green-holder-regularities-and-ball-mass-bounds",
+      "file": "118_polynomial_green_holder_regularities_and_ball_mass_bounds.md",
+      "title": "第一百一十八章 多项式 Green 函数的 Hölder 正则性与平衡测度球质量"
+    },
+    {
+      "id": "repelling-periodic-point-green-measure-local-dimension",
+      "file": "119_repelling_periodic_point_green_measure_local_dimension.md",
+      "title": "第一百一十九章 排斥周期点处 Green 平衡测度的精确局部维数"
+    },
+    {
+      "id": "uniformly-expanding-julia-inverse-branches-and-local-dimensions",
+      "file": "120_uniformly_expanding_julia_inverse_branches_and_local_dimensions.md",
+      "title": "第一百二十章 一致膨胀 Julia 集的逆分支与局部维数"
+    },
+    {
+      "id": "exact-dimensional-green-measure-and-hausdorff-dimension",
+      "file": "121_exact_dimensional_green_measure_and_hausdorff_dimension.md",
+      "title": "第一百二十一章 Green 测度的精确维数与 Hausdorff 维数"
+    },
+    {
+      "id": "real-quadratic-cantor-julia-coding-and-bounded-distortion",
+      "file": "122_real_quadratic_cantor_julia_coding_and_bounded_distortion.md",
+      "title": "第一百二十二章 实逃逸二次多项式的 Cantor Julia 编码与有界畸变"
+    },
+    {
+      "id": "real-quadratic-julia-pressure-and-bowen-dimension",
+      "file": "123_real_quadratic_julia_pressure_and_bowen_dimension.md",
+      "title": "第一百二十三章 实二次 Julia 集的压力零点与 Bowen 维数公式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

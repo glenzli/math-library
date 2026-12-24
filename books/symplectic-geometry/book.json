@@ -219,6 +219,16 @@
       "title": "第四十一章　作用量虽然没有最低点，为什么仍能强迫环面 Hamilton 变换有许多不动点"
     },
     {
+      "id": "focus-focus-quadratic-model-and-lagrangian-annuli",
+      "file": "42_focus_focus_quadratic_model_and_lagrangian_annuli.md",
+      "title": "第四十二章　两条可交换的二次 Hamilton 流，一条伸缩、另一条旋转，怎样产生奇异 Lagrange 纤维"
+    },
+    {
+      "id": "focus-focus-symplectic-gluing-and-period-monodromy",
+      "file": "43_focus_focus_symplectic_gluing_and_period_monodromy.md",
+      "title": "第四十三章　把焦点–焦点环带的两侧辛拼接后，绕奇异值为什么多出一条周期"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

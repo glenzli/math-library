@@ -119,6 +119,346 @@
       "title": "研究资料与来源"
     },
     {
+      "id": "dyadic-bmo-and-john-nirenberg",
+      "file": "20_dyadic_bmo_and_john_nirenberg.md",
+      "title": "第二十章　二进 BMO 中，平均振荡为何控制坏点的面积"
+    },
+    {
+      "id": "carleson-embedding-and-dyadic-paraproducts",
+      "file": "21_carleson_embedding_and_dyadic_paraproducts.md",
+      "title": "第二十一章　Carleson 嵌入怎样控制二进副乘积"
+    },
+    {
+      "id": "dyadic-hardy-atoms-and-square-function",
+      "file": "22_dyadic_hardy_atoms_and_square_function.md",
+      "title": "第二十二章　把一群不同尺度的变化装进 Hardy 原子"
+    },
+    {
+      "id": "dyadic-hardy-bmo-duality-and-endpoint-operators",
+      "file": "23_dyadic_hardy_bmo_duality_and_endpoint_operators.md",
+      "title": "第二十三章　BMO 怎样读出 Hardy 原子看重的部分"
+    },
+    {
+      "id": "bilinear-sparse-domination-of-dyadic-martingale-transforms",
+      "file": "24_bilinear_sparse_domination_of_dyadic_martingale_transforms.md",
+      "title": "第二十四章　怎样让一整棵 Haar 树只留下少数值得看的区间"
+    },
+    {
+      "id": "weighted-sparse-forms-and-sharp-linear-a2",
+      "file": "25_weighted_sparse_forms_and_sharp_linear_a2.md",
+      "title": "第二十五章　鞅变换读到的权重代价，为什么恰好随 A₂ 线性增长"
+    },
+    {
+      "id": "rubio-majorants-and-jones-weight-factorization",
+      "file": "26_rubio_majorants_and_jones_weight_factorization.md",
+      "title": "第二十六章　一个复杂的权重，怎样拆成两份容易检查的正权"
+    },
+    {
+      "id": "weighted-extrapolation-and-vector-maximal-bounds",
+      "file": "27_weighted_extrapolation_and_vector_maximal_bounds.md",
+      "title": "第二十七章　只证明一个带权指数，怎样让结论覆盖其他指数"
+    },
+    {
+      "id": "hilbert-commutators-bmo-and-analytic-conjugation",
+      "file": "28_hilbert_commutators_bmo_and_analytic_conjugation.md",
+      "title": "第二十八章　Hilbert 变换的交换子怎样量出符号的振荡"
+    },
+    {
+      "id": "cmo-closure-and-compact-hilbert-commutators",
+      "file": "29_cmo_closure_and_compact_hilbert_commutators.md",
+      "title": "第二十九章　哪些振荡会让 Hilbert 交换子失去紧性"
+    },
+    {
+      "id": "mikhlin-multipliers-and-annular-kernel-bounds",
+      "file": "30_mikhlin_multipliers_and_annular_kernel_bounds.md",
+      "title": "第三十章　从几阶频率导数，怎样读出全空间的乘子界"
+    },
+    {
+      "id": "marcinkiewicz-multipliers-and-interval-projections",
+      "file": "31_marcinkiewicz_multipliers_and_interval_projections.md",
+      "title": "第三十一章　每个频带可以有跳点，为什么乘子仍可有界"
+    },
+    {
+      "id": "besov-frequency-bands-and-first-difference-norms",
+      "file": "32_besov_frequency_bands_and_first_difference_norms.md",
+      "title": "第三十二章　Besov 的不同尺度累加，怎样在普通空间差分中读出来"
+    },
+    {
+      "id": "besov-critical-embeddings-and-product-bounds",
+      "file": "33_besov_critical_embeddings_and_product_bounds.md",
+      "title": "第三十三章　同样的临界光滑度，为什么跨尺度累加决定有界性"
+    },
+    {
+      "id": "real-hardy-cube-atoms-and-bmo-duality",
+      "file": "34_real_hardy_cube_atoms_and_bmo_duality.md",
+      "title": "第三十四章　实 Hardy 原子怎样拼出一个端点空间"
+    },
+    {
+      "id": "calderon-zygmund-atomic-endpoint-and-bmo",
+      "file": "35_calderon_zygmund_atomic_endpoint_and_bmo.md",
+      "title": "第三十五章　奇异积分的端点：原子变成可积函数，常数变成振荡"
+    },
+    {
+      "id": "first-and-second-derivative-oscillatory-integrals",
+      "file": "36_first_and_second_derivative_oscillatory_integrals.md",
+      "title": "第三十六章　振荡积分：单调斜率与曲率怎样保证抵消"
+    },
+    {
+      "id": "sublevel-estimates-and-higher-van-der-corput-bounds",
+      "file": "37_sublevel_estimates_and_higher_van_der_corput_bounds.md",
+      "title": "第三十七章　高阶振荡：先量低斜率的区域，再估计抵消"
+    },
+    {
+      "id": "fourier-support-concentration-and-two-projection-bounds",
+      "file": "38_fourier_support_concentration_and_two_projection_bounds.md",
+      "title": "第三十八章　只让两边漏少量质量：Fourier 集中与两个正交投影"
+    },
+    {
+      "id": "interval-concentration-spectrum-and-logarithmic-transition",
+      "file": "39_interval_concentration_spectrum_and_logarithmic_transition.md",
+      "title": "第三十九章　区间集中算子的谱：迹给规模，迹差给过渡层"
+    },
+    {
+      "id": "fourier-localization-dini-and-jordan",
+      "file": "40_fourier_localization_dini_and_jordan.md",
+      "title": "第四十章　普通 Fourier 部分和何时收敛：局部化、Dini 与 Jordan"
+    },
+    {
+      "id": "gibbs-profiles-and-fejer-averaging",
+      "file": "41_gibbs_profiles_and_fejer_averaging.md",
+      "title": "第四十一章　Gibbs 过冲：越来越靠近跳点，却没有越来越矮"
+    },
+    {
+      "id": "herglotz-positive-definite-sequences-and-fejer-measures",
+      "file": "42_herglotz_positive_definite_sequences_and_fejer_measures.md",
+      "title": "第四十二章　Herglotz 表示：每个有限矩阵都非负，为什么能恢复整份圆周测度"
+    },
+    {
+      "id": "bochner-positive-definite-functions-and-gaussian-tightness",
+      "file": "43_bochner_positive_definite_functions_and_gaussian_tightness.md",
+      "title": "第四十三章　Bochner 表示：实轴上的正定函数，怎样变回一份频谱"
+    },
+    {
+      "id": "wiener-square-averages-and-atomic-mass",
+      "file": "44_wiener_square_averages_and_atomic_mass.md",
+      "title": "第四十四章　Wiener 的平方平均：从频率中精确读出原子"
+    },
+    {
+      "id": "cantor-fourier-nondecay-and-rajchman-measures",
+      "file": "45_cantor_fourier_nondecay_and_rajchman_measures.md",
+      "title": "第四十五章　Cantor 测度不衰减的频率与 Rajchman 测度"
+    },
+    {
+      "id": "fourier-riesz-energy-and-ball-growth",
+      "file": "46_fourier_riesz_energy_and_ball_growth.md",
+      "title": "第四十六章　Riesz 能量：把小球质量和 Fourier 频谱连起来"
+    },
+    {
+      "id": "planar-projection-energy-and-l2-density",
+      "file": "47_planar_projection_energy_and_l2_density.md",
+      "title": "第四十七章　平面投影：平均能量何时推出正长度"
+    },
+    {
+      "id": "weyl-criterion-and-polynomial-equidistribution",
+      "file": "48_weyl_criterion_and_polynomial_equidistribution.md",
+      "title": "第四十八章　Weyl 判别与多项式等分布"
+    },
+    {
+      "id": "circle-discrepancy-and-smoothed-fourier-tests",
+      "file": "49_circle_discrepancy_and_smoothed_fourier_tests.md",
+      "title": "第四十九章　圆弧偏差与平滑 Fourier 检验"
+    },
+    {
+      "id": "lacunary-frequency-sums-and-even-moments",
+      "file": "50_lacunary_frequency_sums_and_even_moments.md",
+      "title": "第五十章　间隙频率的三角和与偶次矩"
+    },
+    {
+      "id": "riesz-products-sidon-bound-and-singular-measures",
+      "file": "51_riesz_products_sidon_bound_and_singular_measures.md",
+      "title": "第五十一章　Riesz 乘积、Sidon 界与连续奇异测度"
+    },
+    {
+      "id": "wiener-local-inverse-by-slow-cutoffs",
+      "file": "52_wiener_local_inverse_by_slow_cutoffs.md",
+      "title": "第五十二章　Wiener 局部逆与慢变化截断"
+    },
+    {
+      "id": "wiener-translate-density-and-tauberian-averages",
+      "file": "53_wiener_translate_density_and_tauberian_averages.md",
+      "title": "第五十三章　Wiener 平移稠密性与 Tauber 型平均"
+    },
+    {
+      "id": "poisson-summation-periodization-and-lattice-quadrature",
+      "file": "54_poisson_summation_periodization_and_lattice_quadrature.md",
+      "title": "第五十四章　Poisson 求和、周期化与格点求积"
+    },
+    {
+      "id": "sampling-aliases-oversampling-and-smooth-reconstruction",
+      "file": "55_sampling_aliases_oversampling_and_smooth_reconstruction.md",
+      "title": "第五十五章　采样混叠、过采样与光滑重建核"
+    },
+    {
+      "id": "holder-regularities-and-absolute-fourier-summability",
+      "file": "56_holder_regularities_and_absolute_fourier_summability.md",
+      "title": "第五十六章　Hölder 正则性与 Fourier 系数的绝对可和性"
+    },
+    {
+      "id": "rudin-shapiro-blocks-and-critical-holder-counterexample",
+      "file": "57_rudin_shapiro_blocks_and_critical_holder_counterexample.md",
+      "title": "第五十七章　Rudin–Shapiro 区块与临界 Hölder 反例"
+    },
+    {
+      "id": "zygmund-endpoint-and-logarithmic-modulus",
+      "file": "58_zygmund_endpoint_and_logarithmic_modulus.md",
+      "title": "第五十八章　Zygmund 临界光滑性与对数连续模"
+    },
+    {
+      "id": "zygmund-dyadic-frequency-characterization",
+      "file": "59_zygmund_dyadic_frequency_characterization.md",
+      "title": "第五十九章　Zygmund 类的二进频带刻画"
+    },
+    {
+      "id": "finite-cyclic-fourier-support-uncertainty",
+      "file": "60_finite_cyclic_fourier_support_uncertainty.md",
+      "title": "第六十章　有限循环群 Fourier 变换的支撑不确定性"
+    },
+    {
+      "id": "finite-fourier-entropic-uncertainty",
+      "file": "61_finite_fourier_entropic_uncertainty.md",
+      "title": "第六十一章　有限 Fourier 变换的熵不确定性"
+    },
+    {
+      "id": "boolean-fourier-noise-and-bonami-hypercontractivity",
+      "file": "62_boolean_fourier_noise_and_bonami_hypercontractivity.md",
+      "title": "第六十二章　布尔立方体 Fourier 变换、噪声算子与超收缩性"
+    },
+    {
+      "id": "boolean-log-sobolev-and-bounded-difference-concentration",
+      "file": "63_boolean_log_sobolev_and_bounded_difference_concentration.md",
+      "title": "第六十三章　布尔立方体的对数 Sobolev 不等式与有界差集中"
+    },
+    {
+      "id": "boolean-influences-noise-stability-and-tribes",
+      "file": "64_boolean_influences_noise_stability_and_tribes.md",
+      "title": "第六十四章　布尔函数的影响度、噪声稳定性与 Tribes 例子"
+    },
+    {
+      "id": "kkl-influence-bound-and-noise-covariance",
+      "file": "65_kkl_influence_bound_and_noise_covariance.md",
+      "title": "第六十五章　KKL 型影响度下界与噪声协方差"
+    },
+    {
+      "id": "boolean-edge-isoperimetry-and-subcube-equality",
+      "file": "66_boolean_edge_isoperimetry_and_subcube_equality.md",
+      "title": "第六十六章　布尔立方体的边等周不等式及子立方体取等"
+    },
+    {
+      "id": "friedgut-junta-via-hypercontractive-spectral-truncation",
+      "file": "67_friedgut_junta_via_hypercontractive_spectral_truncation.md",
+      "title": "第六十七章　超收缩频谱截断与 Friedgut 小坐标集逼近"
+    },
+    {
+      "id": "low-degree-polynomial-norms-and-nisan-szegedy-juntas",
+      "file": "68_low_degree_polynomial_norms_and_nisan_szegedy_juntas.md",
+      "title": "第六十八章　低次布尔多项式的范数比较与 Nisan–Szegedy 坐标数界"
+    },
+    {
+      "id": "fkn-nearly-linear-boolean-rigidity",
+      "file": "69_fkn_nearly_linear_boolean_rigidity.md",
+      "title": "第六十九章　FKN 型稳定性：近一次布尔函数接近常数或单坐标"
+    },
+    {
+      "id": "gross-semigroup-full-hypercontractivity-and-sharp-threshold",
+      "file": "70_gross_semigroup_full_hypercontractivity_and_sharp_threshold.md",
+      "title": "第七十章　Gross 半群方法与完整超收缩"
+    },
+    {
+      "id": "sparse-boolean-level-inequalities-and-small-set-noise-bounds",
+      "file": "71_sparse_boolean_level_inequalities_and_small_set_noise_bounds.md",
+      "title": "第七十一章　稀疏布尔集的层能量与小集合噪声界"
+    },
+    {
+      "id": "reverse-hypercontractivity-across-zero-exponents",
+      "file": "72_reverse_hypercontractivity_across_zero_exponents.md",
+      "title": "第七十二章　反向超收缩与穿越零指数的幂平均"
+    },
+    {
+      "id": "reverse-holder-and-small-set-noise-lower-bounds",
+      "file": "73_reverse_holder_and_small_set_noise_lower_bounds.md",
+      "title": "第七十三章　反向 Hölder 与小集合噪声联合概率下界"
+    },
+    {
+      "id": "talagrand-l1-l2-variance-and-influence-bound",
+      "file": "74_talagrand_l1_l2_variance_and_influence_bound.md",
+      "title": "第七十四章　Talagrand 型 L¹–L² 方差不等式与影响度"
+    },
+    {
+      "id": "noise-covariance-integral-and-general-influence-powers",
+      "file": "75_noise_covariance_integral_and_general_influence_powers.md",
+      "title": "第七十五章　噪声协方差微分、影响度幂次与频率插值"
+    },
+    {
+      "id": "balanced-boolean-composition-spectral-generating-functions",
+      "file": "76_balanced_boolean_composition_spectral_generating_functions.md",
+      "title": "第七十六章　平衡布尔函数的分块复合与谱生成函数"
+    },
+    {
+      "id": "recursive-boolean-noise-window-spectral-branching-limit",
+      "file": "77_recursive_boolean_noise_window_spectral_branching_limit.md",
+      "title": "第七十七章　递归布尔谱的分枝过程与临界噪声尺度"
+    },
+    {
+      "id": "recursive-noise-generation-function-linear-and-power-limits",
+      "file": "78_recursive_noise_generation_function_linear_and_power_limits.md",
+      "title": "第七十八章　递归布尔噪声生成函数的线性与幂次迭代极限"
+    },
+    {
+      "id": "spectral-branching-laplace-tail-negative-moments",
+      "file": "79_spectral_branching_laplace_tail_negative_moments.md",
+      "title": "第七十九章　谱分枝极限的 Laplace 尾、对数周期与负矩"
+    },
+    {
+      "id": "spectral-branching-schroeder-measure-and-periodic-small-tail",
+      "file": "80_spectral_branching_schroeder_measure_and_periodic_small_tail.md",
+      "title": "第八十章 谱分枝的 Schröder 局部极限测度与精确周期小尾"
+    },
+    {
+      "id": "spectral-branching-extreme-offspring-and-two-sided-tail-scales",
+      "file": "81_spectral_branching_extreme_offspring_and_two_sided_tail_scales.md",
+      "title": "第八十一章 谱分枝的极端后代事件与伸缩指数双边尾"
+    },
+    {
+      "id": "spectral-branching-characteristic-decay-and-absolute-continuity",
+      "file": "82_spectral_branching_characteristic_decay_and_absolute_continuity.md",
+      "title": "第八十二章 谱分枝极限的特征函数衰减与绝对连续性"
+    },
+    {
+      "id": "schroeder-density-scaling-and-tilted-fourier-regularities",
+      "file": "83_schroeder_density_scaling_and_tilted_fourier_regularities.md",
+      "title": "第八十三章 Schröder 密度的尺度极限与倾斜 Fourier 正则性"
+    },
+    {
+      "id": "spectral-branching-positive-smooth-density-away-from-zero",
+      "file": "84_spectral_branching_positive_smooth_density_away_from_zero.md",
+      "title": "第八十四章 谱分枝极限在正半轴上的光滑性与严格正密度"
+    },
+    {
+      "id": "schroeder-periodic-positive-smooth-density-asymptotics",
+      "file": "85_schroeder_periodic_positive_smooth_density_asymptotics.md",
+      "title": "第八十五章 Schröder 密度严格正的周期首项与各阶导数缩放"
+    },
+    {
+      "id": "schroeder-inverse-coefficients-and-local-density-rates",
+      "file": "86_schroeder_inverse_coefficients_and_local_density_rates.md",
+      "title": "第八十六章 Schröder 解析反演与尺度密度的定量收敛"
+    },
+    {
+      "id": "schroeder-periodic-convolution-density-full-expansion",
+      "file": "87_schroeder_periodic_convolution_density_full_expansion.md",
+      "title": "第八十七章 Schröder 周期卷积密度的全阶展开"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

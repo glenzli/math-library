@@ -76,6 +76,12 @@
 68. [第六十八章　Hilbert 不同公式与圆分分歧群：用自同构差的赋值测量野分歧](68_local_hilbert_different_cyclotomic_ramification_groups.md)
 69. [第六十九章　全局判别式的局部不同指数：在圆分子域中减去相对惯性贡献](69_global_discriminant_local_differents_cyclotomic_subfields.md)
 70. [第七十章　任意圆分子域的导子—判别式公式：局部分歧和特征标尾和的精确相等](70_cyclotomic_subfield_conductor_discriminant_formula.md)
+71. [第七十一章　数域单位的对数格：整数环的离散性怎样限制单位的自由度](71_number_field_unit_logarithmic_lattices_torsion.md)
+72. [第七十二章　Dirichlet 单位定理与调节子：用凸体逼近填满对数超平面](72_dirichlet_unit_theorem_minkowski_and_regulators.md)
+73. [第七十三章　一般数域的 Minkowski 类数界：从加权凸体体积到有限理想类](73_minkowski_class_group_bound_general_number_fields.md)
+74. [第七十四章　理想计数与解析类数公式：单位调节子如何进入 zeta 的主项](74_ideal_counting_logarithmic_domains_analytic_class_number_formula.md)
+75. [第七十五章　素数实圆分单位的对数行列式：有限群 Fourier 变换刻画调节子](75_prime_cyclotomic_real_units_log_fourier_determinants.md)
+76. [第七十六章　素数实圆分单位的指数公式：解析类数怎样衡量显式单位的缺失](76_prime_real_cyclotomic_unit_index_class_number.md)
 
 [习题解答](SOLUTIONS.md)
 

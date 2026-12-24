@@ -34,6 +34,116 @@
 26. [递增闭形式与硬墙极限](26_increasing_closed_forms_and_hard_wall_limits.md)
 27. [紧凸集的概率重心与极点的代表测度](27_compact_convex_barycenters_and_extreme_probability_measures.md)
 28. [Choquet 极点表示与非闭的极点集](28_metrizable_choquet_representation_and_nonclosed_extreme_points.md)
+29. [Mazur 凸化、弱下半连续性与极小值](29_mazur_convexification_and_weak_lower_semicontinuity.md)
+30. [一致凸性、最近点与弱到强的提升](30_uniform_convexity_and_metric_projections.md)
+31. [从归一化正泛函重建一个有序空间](31_order_units_states_and_kadison_representation.md)
+32. [极点边界何时把仿射函数变成一个格](32_bauer_simplices_and_affine_vector_lattices.md)
+33. [为什么从大指数序列空间映到小指数，任何有界算子都紧](33_pitt_compactness_and_diagonal_multipliers.md)
+34. [不能有限秩逼近，却能让任意高维子空间里至少一个方向变小](34_bernstein_numbers_and_finitely_strictly_singular_inclusions.md)
+
+35. [Rademacher 符号与 Khintchine 不等式](35_rademacher_sums_and_khintchine_geometry.md)
+36. [Rademacher 投影与端点无补性](36_rademacher_projection_and_endpoint_obstructions.md)
+
+37. [二点张量化和向量 Rademacher 矩比较](37_vector_rademacher_moments_and_two_point_tensorization.md)
+38. [型、余型与有限维嵌入失真](38_type_cotype_and_finite_dimensional_distortion.md)
+
+39. [绝对求和算子范数与 Hilbert–Schmidt 等距](39_absolutely_summing_operators_and_hilbert_schmidt.md)
+40. [Pietsch 支配与概率空间因子化](40_pietsch_domination_and_probability_factorization.md)
+
+41. [无条件级数与 c₀ 紧综合](41_unconditional_series_and_compact_c0_synthesis.md)
+42. [John 证书、Dvoretzky–Rogers 与绝对求和维数](42_dvoretzky_rogers_and_dimension_of_summing.md)
+
+43. [绝对投影常数与 Kadets–Snobar 上界](43_absolute_projection_constants_and_kadets_snobar.md)
+44. [球面对称平均与欧氏精确投影常数](44_exact_euclidean_projection_by_spherical_averaging.md)
+
+45. [Schauder 伴随紧性与有限秩逼近](45_schauder_compact_adjoint_and_finite_rank_approximation.md)
+46. [Gantmacher 弱紧判据与双对偶像](46_gantmacher_weak_compactness_and_bidual_range.md)
+47. [Chernoff 核心与收缩乘积极限](47_chernoff_core_and_contraction_product_limits.md)
+48. [Lie–Strang 交换子误差与无界高频](48_lie_strang_commutators_and_unbounded_frequency.md)
+49. [同一个分离变量的和，为何有两种大小](49_projective_and_injective_banach_tensor_norms.md)
+50. [一个表示零算子的张量，为什么还可能有非零的迹](50_approximation_property_and_the_nuclear_tensor_kernel.md)
+
+51. [迹类奇异值、循环迹和迹对偶](51_trace_class_singular_values_and_trace_duality.md)
+52. [外幂 Fredholm 行列式与可逆判据](52_fredholm_determinants_and_exterior_power_series.md)
+
+53. [Schatten 范数、von Neumann 迹界和非交换 Hölder](53_schatten_norms_von_neumann_and_holder.md)
+54. [Hilbert–Schmidt 正规化行列式与乘法修正](54_hilbert_schmidt_regularized_determinant_and_anomaly.md)
+
+55. [Hilbert Fredholm 算子、Atkinson 与指数](55_hilbert_fredholm_atkinson_and_index.md)
+56. [本质谱、Weyl 序列与本质范数](56_essential_spectrum_weyl_sequences_and_essential_norm.md)
+
+57. [解析 Fredholm 与有限秩亚纯逆](57_analytic_fredholm_and_meromorphic_inverse.md)
+58. [Riesz 投影、广义特征空间与谱簇稳定](58_riesz_projections_and_algebraic_spectral_multiplicity.md)
+
+59. [把一个全纯函数作用在一般有界算子上](59_holomorphic_functional_calculus_and_spectral_mapping.md)
+60. [用标量方程判断交换 Banach 代数里的元素能否求逆](60_gelfand_characters_and_wiener_inverse_closedness.md)
+
+61. [一般正规算子的复谱，也可以进行连续函数演算](61_normal_operators_commutative_cstar_and_continuous_calculus.md)
+62. [把复谱中的一个 Borel 集变成正交投影](62_normal_spectral_measures_and_borel_functional_calculus.md)
+
+63. [数值域：不用寻找特征向量，也能看见算子作用的复平面范围](63_numerical_range_convexity_and_resolvent_bounds.md)
+64. [谱相同的两个算子，为何对微小范数扰动可能完全不同](64_pseudospectra_and_rank_one_perturbation_equivalence.md)
+
+65. [幂有界算子的平均为何收敛：不动方向与差分方向](65_power_bounded_mean_ergodic_decomposition.md)
+66. [Abel 平均的同一极限与闭值域的一致收敛判据](66_abel_ergodic_means_and_closed_range_uniformity.md)
+
+67. [Banach–Saks 子列：弱误差怎样在平均中消失](67_banach_saks_subsequences_and_block_averages.md)
+68. [Banach 极限：滑动平均一致时，取极限的方式不再重要](68_banach_limits_and_uniform_moving_averages.md)
+
+69. [加权 Schur 检验：从两条点态不等式到算子范数](69_weighted_schur_tests_and_optimal_positive_weights.md)
+70. [Cotlar–Stein 近正交：许多算子为何可以有界地相加](70_cotlar_stein_almost_orthogonality_and_strong_sums.md)
+71. [弱收敛到零的向量，怎样选出可稳定取系数的子列](71_weakly_null_basic_subsequences_and_finite_norming_sets.md)
+72. [非紧算子从 $c_0$ 出发，会在像里保留什么](72_operators_from_c0_block_copies_and_essential_norm.md)
+73. [Fréchet 空间：同时控制所有阶导数，不必硬凑一个范数](73_frechet_spaces_and_uniform_boundedness_by_seminorms.md)
+74. [Fréchet 空间的开映射与闭图像：用一串小修正代替一个范数球](74_frechet_open_mapping_and_closed_graph.md)
+75. [分布与测试函数：阶跃的导数为什么还有一点质量](75_distributions_test_functions_and_jump_derivatives.md)
+76. [把分布磨成光滑函数，以及一个点究竟能装下几阶奇性](76_distribution_mollification_and_point_support.md)
+77. [缓增分布的 Fourier 变换：不能逐点积分时，让测试函数先变换](77_schwartz_space_and_tempered_fourier_transform.md)
+78. [用基本解响应一个点源，再用 Fourier 乘子确认唯一性](78_tempered_fundamental_solutions_and_fourier_multipliers.md)
+79. [Banach 商映射的连续齐次提举](79_continuous_homogeneous_sections_of_banach_quotients.md)
+80. [线性分裂与从 $\ell^1$ 到 $\ell^2$ 的反例](80_linear_splitting_and_the_l1_to_l2_counterexample.md)
+81. [Hilbert 空间的闭值域与 Moore–Penrose 逆](81_hilbert_closed_range_and_moore_penrose_inverse.md)
+82. [Hilbert 空间的 inf–sup 条件与混合约束](82_hilbert_infsup_and_mixed_constraint_systems.md)
+83. [第八十三章　Ekeland 变分原理与支撑泛函](83_ekeland_variation_and_support_functionals.md)
+84. [第八十四章　定量范数达到与平方根界](84_quantitative_norm_attainment_and_sharp_square_bound.md)
+85. [第八十五章　Schauder 不动点与紧像的有限维近似](85_schauder_fixed_points_via_compact_approximation.md)
+86. [第八十六章　Schaefer 延拓与非线性 Dirichlet 问题的先验界](86_schaefer_continuation_and_nonlinear_dirichlet_bounds.md)
+87. [第八十七章　Hilbert 子空间的交替投影与精确算子范数](87_alternating_hilbert_projections_and_exact_norm_rate.md)
+88. [第八十八章　Friedrichs 角、闭子空间和与残差证书](88_friedrichs_angle_closed_sums_and_residual_bounds.md)
+89. [第八十九章　凸模量与光滑模量的对偶公式](89_dual_moduli_of_convexity_and_smoothness.md)
+90. [第九十章　范数的一致 Fréchet 导数与对偶映射](90_uniform_frechet_norm_derivatives_and_duality_maps.md)
+91. [第九十一章　Daugavet 秩一等式与无原子空间](91_daugavet_rank_one_equations_and_nonatomic_spaces.md)
+92. [第九十二章　Daugavet 切片几何与紧算子范数等式](92_daugavet_slice_geometry_and_compact_operators.md)
+93. [第九十三章　Daugavet 切片细化与八面体范数](93_daugavet_slice_refinement_and_octahedral_norms.md)
+94. [第九十四章　八面体范数与对偶球的弱星强直径二](94_octahedral_norms_and_dual_weakstar_diameter_two.md)
+95. [第九十五章　Šmulian 引理与范数的逐点可微性](95_smulian_lemma_and_local_norm_differentiability.md)
+96. [第九十六章　强暴露点、局部一致凸性与对偶范数的光滑性](96_strongly_exposed_points_and_dual_norm_smoothness.md)
+97. [第九十七章　Banach 格、正算子与对偶模的构造](97_banach_lattices_positive_functionals_and_dual_modulus.md)
+98. [第九十八章　格范数的序连续性与不交向量列](98_order_continuous_lattice_norms_and_disjoint_sequences.md)
+99. [第九十九章　主带与正序投影](99_principal_bands_and_positive_order_projections.md)
+100. [第一百章　主理想、序单位范数与弱序单位](100_principal_ideals_order_unit_norms_and_weak_units.md)
+101. [第一百零一章　序单位 Banach 格的极端态与格同态](101_order_unit_lattice_extreme_states_and_homomorphisms.md)
+102. [第一百零二章　Kakutani 序单位 AM 空间表示与格映射](102_kakutani_am_space_representation_and_lattice_maps.md)
+103. [第一百零三章　AL 空间的正范数泛函与有限测度 L¹ 表示](103_al_spaces_positive_norm_functionals_and_finite_l1_representation.md)
+104. [第一百零四章　无弱单位的 AL 空间：不交主带与抽象 L¹ 表示](104_abstract_l1_representation_via_disjoint_principal_bands.md)
+105. [第一百零五章　AL 与 AM 空间的对偶关系及正对偶范数](105_al_am_duality_and_positive_dual_norms.md)
+106. [第一百零六章　无限维 AL 空间中的补 ℓ¹ 子格与非自反性](106_infinite_dimensional_al_spaces_complemented_ell1_and_reflexivity.md)
+107. [第一百零七章　序单位 AM 空间中的不交 c₀ 子格与投影范数](107_am_spaces_disjoint_c0_and_projection_norm.md)
+108. [第一百零八章　AL 空间的原子结构与 Schur 性质](108_al_spaces_atomic_structure_and_schur_property.md)
+109. [第一百零九章　Dunford–Pettis 性质、双弱配对与连续函数空间](109_dunford_pettis_property_dual_pairing_and_ck.md)
+110. [第一百一十章　AL 空间的 Dunford–Pettis 性质与非紧弱紧算子](110_dunford_pettis_property_al_spaces_and_operators.md)
+111. [第一百一十一章　Dunford–Pettis 性质的直和与有补子空间稳定性](111_dunford_pettis_property_l1_c0_sums_and_complements.md)
+112. [第一百一十二章　Dunford–Pettis 性质与两个弱紧算子的复合](112_dunford_pettis_weakly_compact_products_and_subspaces.md)
+113. [第一百一十三章　有限制集合、Gelfand–Phillips 性质与对偶序列](113_limited_sets_gelfand_phillips_property_and_dual_sequences.md)
+114. [第一百一十四章　Phillips 引理与 l∞ 中非紧有限制集合](114_phillips_lemma_and_l_infinity_limited_counterexample.md)
+115. [第一百一十五章 Grothendieck 空间、到 c₀ 的算子与可分商](115_grothendieck_spaces_c0_operators_and_separable_quotients.md)
+116. [第一百一十六章 ℓ∞ 的 Grothendieck 性质与不交开集弱紧判据](116_grothendieck_l_infinity_via_phillips_and_measure_criterion.md)
+117. [第一百一十七章 基本不连通紧空间与 Grothendieck 定理的推广](117_basically_disconnected_compact_spaces_and_grothendieck.md)
+118. [第一百一十八章 可数 Dedekind 完备 AM 空间与 L∞ 算子](118_sigma_dedekind_complete_am_spaces_and_l_infinity_operators.md)
+119. [第一百一十九章 Rademacher 系数的 Hilbert 商与严格奇异满射](119_rademacher_hilbert_quotient_and_strictly_singular_surjections.md)
+120. [第一百二十章 Rademacher 截断的非线性有界提升](120_nonlinear_bounded_lifting_by_rademacher_truncation.md)
+121. [第一百二十一章 可分 Banach 商的连续齐次截面与残差构造](121_separable_banach_quotients_continuous_homogeneous_sections.md)
+122. [第一百二十二章 Lipschitz 截面的有限维线性化与 Rademacher 阻碍](122_lipschitz_section_linearization_and_rademacher_obstruction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -50,3 +160,103 @@
 第二十五章用有界谱演算从强预解推出一致时窗的热半群；第二十六章用极小能量证明递增闭形式及硬墙的投影极限。
 
 第二十七章承接极点生成，构造紧凸集上的概率重心与重心纤维；第二十八章证明可度量 Choquet 极点表示，并用ℓ¹ 的弱星的单位球分辨存在、唯一和极点集闭性。
+
+第二十九章用凸集的两个闭包证明 Mazur 引理及凸极小值的直接法；第三十章从一致凸模量推出最近点的存在唯一、极小化序列强收敛及度量投影连续。
+
+第三十一章用归一化正泛函重建序单位范数和连续仿射函数；第三十二章把 Bauer 单纯形的代表测度唯一性与连续仿射函数的向量格结构相联系。
+
+第三十三章以滑动峰证明 Pitt 紧性并计算精确对角截断误差；第三十四章用饱和坐标求加权序列包含的 Bernstein 数，对照有限秩近似误差。
+
+第三十五章用独立变号和矩估计刻画 Rademacher 张成的系数几何；第三十六章构造内部指数的有界投影，并用有限立方体对称性证明两个端点无补。
+
+第三十七章由二点估计的张量化得到向量值随机和的矩比较；第三十八章求经典序列空间的最优型与余型指数并推出高维嵌入的失真下界。
+
+第三十九章用有限列的弱读数建立绝对求和范数，证明 Hilbert 空间间的二求和范数恰是 Hilbert–Schmidt 范数；第四十章用紧凸分离得到一份对所有输入统一的测量方案，并刻画由此产生的概率空间因子化。
+
+第四十一章区分弱无条件 Cauchy、无条件与绝对收敛，并用尾综合刻画紧性；第四十二章由 John 接触证书构造 Dvoretzky–Rogers 级数并以球面概率算出实 Hilbert 的精确一求和常数。
+
+第四十三章区分相对与绝对投影常数，并用接触证书证明 Kadets–Snobar 上界；第四十四章由球面对称平均和有限读数得到实 Euclidean 空间的精确投影常数。
+
+第四十五章以有限读数证明伴随保紧，并在一侧有逼近性质时将有限秩近似搬回原空间；第四十六章通过双对偶像和弱星闭包刻画弱紧及其伴随对称性。
+
+第四十七章用 Poisson 步数、预解和隐式 Euler 证明核心切向的乘积极限；第四十八章量化 Lie 与 Strang 的交换子误差，并构造高频强收敛不等于范数收敛的例子。
+
+第四十九章比较射影与内射张量范数并计算有限维的差距；第五十章用紧集的零序列外壳证明，逼近性质恰排除表示零算子的非零射影张量。
+
+第五十一章用正交族变分读数建立迹类范数、循环迹与有界算子对偶，并证明 Hilbert–Schmidt 乘积界；第五十二章从外幂的阶乘上界构造 Fredholm 行列式，核对连续性、乘法性、可逆性及迹幂导数式。
+
+第五十三章证明奇异方向配对的 von Neumann 迹界，以有限对偶测试与条带插值建立 Schatten Hölder；第五十四章取消行列式的一阶项，建立平方类连续正规化、可逆判据及乘法修正。
+
+第五十五章以模紧近似逆刻画一般 Hilbert Fredholm 算子，建立指数小扰动和复合公式；第五十六章通过谱投影与弱零 Weyl 序列刻画自伴本质谱，比较对角、乘法算子与本质范数。
+
+第五十七章以全纯有限维 Schur 补证明解析 Fredholm 二择一及有限秩 Laurent 主部；第五十八章从预解留数恢复紧算子根空间、建立一般 Riesz 围道投影及有限代数重数的定量扰动稳定性。
+
+第五十九章以预解围道建立全纯函数演算、乘法、谱映射与复合规则，给出 Jordan 导数公式和共同围道扰动界。
+
+第六十章从极大理想构造交换 Banach 代数的字符，证明 Gelfand 完整谱描述、Wiener 逆闭性及指数加权环域判据。
+
+第六十一章从具体 C 星代数逆闭、Gelfand 保伴随等距表示证明正规有界算子的复谱连续演算。
+
+第六十二章用标量测度和约化循环直和构造正规算子的 Borel 投影谱测度、强收敛及本质值域谱公式。
+
+第六十三章通过二阶矩阵球面参数与压缩证明数值域凸性、谱包含及谱外预解范数界。
+
+第六十四章证明抽象算子伪谱与小范数谱扰动/谱外近似特征向量的等价，计算正规及二阶幂零模型的精确值。
+
+第六十五章以不动点与闭差分值域刻画线性幂有界平均遍历，并由反身性证明强收敛；第六十六章建立 Abel 及 Cesàro 强平均等价，证明闭实际值域的算子范数一致收敛判据和定量界。
+
+第六十七章用近乎正交与滑动坐标块建立 Banach–Saks 子列平均的强收敛速度；第六十八章用 Hahn–Banach 构造平移不变极限，刻画全部取值、滑动平均一致性与差分值域闭包。
+
+第六十九章以正权将 Schur 行列检验转成算子范数界，并证明正矩阵能产生最优证书；第七十章用 Cotlar–Stein 两张交叉乘积表证明有限和有界及可数族的无条件强收敛。
+
+第七十一章以有限读数逐步选择弱零基本子列；第七十二章从精确尾范数和不交输入块检出非紧算子保留的 c₀ 副本。
+
+第七十三章以可数半范数建立 Fréchet 空间和一致有界原理；第七十四章用逐层修正证明开映射与闭图像定理。
+
+第七十五章从测试函数建立分布导数与跳跃点质量；第七十六章证明卷积正则化，并用有限 Taylor 数据刻画点支撑的分布。
+
+第七十七章建立 Schwartz 测试空间与缓增分布的 Fourier 变换；第七十八章用点源跳跃和频率乘子求常系数基本解与唯一性。
+
+第七十九章用球面连续平均与残差递推构造连续右逆；第八十章以核可补检验线性分裂，并给出 ℓ¹ 到 ℓ² 的不能线性分裂的满射。
+
+第八十一章比较 Hilbert 闭值域、伴随下界和 Moore–Penrose 最小范数逆；第八十二章用两个 inf–sup 条件分离未知、测试和约束的不稳定性。
+
+第八十三章用 Ekeland 变分原理和 Hahn–Banach 延拓构造邻近支撑泛函；第八十四章定量控制范数取等对的改动，并以方形单位球给出平方根最坏界。
+
+第八十五章用紧像的有限维逼近证明 Schauder 不动点定理；第八十六章借 Schaefer 延拓与极值比较得到非线性零边界问题的解。
+
+第八十七章用自伴幂证明交替投影强收敛与精确范数速度；第八十八章将 Friedrichs 角连接到闭和空间、残差证书及慢收敛。
+
+第八十九章交换对偶上确界得到一致凸性和一致光滑性的精确模量关系；第九十章由范数余项推导支持泛函唯一性、Fréchet 导数及定量连续性。
+
+第九十一章在无孤立点连续函数与无原子积分空间证明 Daugavet 秩一等式；第九十二章建立切片几何判据并将两种模型的等式推广到紧算子。
+
+第九十三章通过 Daugavet 切片细化得到有限维的八面体几何和强直径二性质；第九十四章证明八面体范数与对偶弱星强直径二性质的等价。
+
+第九十五章以支持泛函唯一性和 Šmulian 切片直径分别刻画逐点 Gâteaux、Fréchet 可微；第九十六章证明强暴露与对偶范数光滑性的等价及局部一致凸性。
+
+第九十七章由序区间分解建立 Banach 格正算子与对偶模；第九十八章区分序列序连续范数、不交序列弱零性及范数零性。
+
+第九十九章构造主带及正序投影；第一百章证明主理想在序单位范数下完备，并刻画弱序单位与稠密性的联系。
+
+第一百零一章刻画序单位格的极端态与格同态；第一百零二章证明 Kakutani 带序单位 AM 空间表示及保单位格映射的拉回刻画。
+
+第一百零三章由正范数泛函和主理想证明带弱单位 AL 空间的有限测度表示；第一百零四章由极大不交主带直和证明一般 AL 空间的 L¹ 表示。
+
+第一百零五章建立 AL/AM 双向对偶刻画与双对偶格嵌入；第一百零六章证明无限维 AL 空间的范数一正投影补 ℓ¹ 子格及自反性判据。
+
+第一百零七章建立带序单位 AM 的不交 c₀ 子格与范数二投影锐下界；第一百零八章由滑动区块和无原子二叉分割刻画 AL 空间的 Schur 性质。
+
+第一百零九章建立 DP 双弱配对判据和 C(K) 的性质；第一百一十章由 AM 表示、可数直和及一致可积性证明一般 AL 的 DP 性质。
+
+第一百一十一章以滑动块尾部引理证明 DP 在两类直和与有补子空间中的稳定性；第一百一十二章给出弱紧算子复合刻画及反身、闭子空间限制。
+
+第一百一十三章区分有限制集合与 DP 集合并证明弱星序列紧对偶球的 Gelfand–Phillips 性质；第一百一十四章以有限可加变差和无限储备集证明 Phillips 引理及无补反例。
+
+第一百一十五章建立 Grothendieck 性质的算子与可分商刻画；第一百一十六章以 Phillips 引理及经典测度弱紧判据证明 ℓ∞ 的 Grothendieck 性质。
+
+第一百一十七章将 Grothendieck 定理推广到基本不连通紧空间；第一百一十八章证明 C(K) 可数 Dedekind 完备判据并应用于一般 L∞ 及到可分目标的算子。
+
+第一百一十九章建立 Rademacher 系数 Hilbert 商及严格奇异满射性质；第一百二十章构造有界截断提升并证明有限维线性右逆的最优范数代价。
+
+第一百二十一章建立可分 Banach 商的连续齐次截面与残差构造；第一百二十二章建立有限维 Lipschitz 截面线性化及 Rademacher 系数满射的局部 Lipschitz 阻碍。

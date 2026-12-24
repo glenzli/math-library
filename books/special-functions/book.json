@@ -119,6 +119,306 @@
       "title": "第二十一章　到了线性转折点另一侧，指数量如何变成振荡"
     },
     {
+      "id": "large-order-bessel-airy-transition-window",
+      "file": "22_large_order_bessel_airy_transition_window.md",
+      "title": "第二十二章　当 Bessel 的阶和自变量一起变大，转折处该换哪把尺"
+    },
+    {
+      "id": "airy-zero-indexing-and-bessel-boundary-profiles",
+      "file": "23_airy_zero_indexing_and_bessel_boundary_profiles.md",
+      "title": "第二十三章　转折窗里能找见 Airy 零点，怎样确定它就是 Bessel 的前几根"
+    },
+    {
+      "id": "airy-half-line-eigenbasis-and-norming-constants",
+      "file": "24_airy_half_line_eigenbasis_and_norming_constants.md",
+      "title": "第二十四章　一道上升的线性势，为什么把所有允许振型编号成 Airy 零点"
+    },
+    {
+      "id": "airy-green-resolvent-and-robin-interlacing",
+      "file": "25_airy_green_resolvent_and_robin_interlacing.md",
+      "title": "第二十五章　点源的回声、边界斜率与两套 Airy 谱"
+    },
+    {
+      "id": "watson-lemma-and-laplace-normal-coordinates",
+      "file": "26_watson_lemma_and_laplace_normal_coordinates.md",
+      "title": "第二十六章　指数把积分压向一点以后，哪些局部系数还留得住"
+    },
+    {
+      "id": "endpoint-peak-coalescence-and-error-function-transition",
+      "file": "27_endpoint_peak_coalescence_and_error_function_transition.md",
+      "title": "第二十七章　一个 Gaussian 峰挪过端点，留下的是哪一截"
+    },
+    {
+      "id": "incomplete-gamma-uniform-gaussian-tail",
+      "file": "28_incomplete_gamma_uniform_gaussian_tail.md",
+      "title": "第二十八章　不完全 Gamma 积分：从半个钟形到指数小的尾巴"
+    },
+    {
+      "id": "incomplete-gamma-central-and-rare-quantiles",
+      "file": "29_incomplete_gamma_central_and_rare_quantiles.md",
+      "title": "第二十九章　反求 Gamma 分位数：中间移动常数，尾端移动对数"
+    },
+    {
+      "id": "kummer-confluence-and-beta-integrals",
+      "file": "30_kummer_confluence_and_beta_integrals.md",
+      "title": "第三十章　把一个奇点推到无穷远，Gauss 级数怎样变成 Kummer 方程"
+    },
+    {
+      "id": "tricomi-decay-wronskians-and-endpoint-connections",
+      "file": "31_tricomi_decay_wronskians_and_endpoint_connections.md",
+      "title": "第三十一章　同一条 Kummer 方程，怎样挑出在无穷远衰减的那条解"
+    },
+    {
+      "id": "modified-bessel-integer-order-integrals-and-wronskian",
+      "file": "32_modified_bessel_integer_order_integrals_and_wronskian.md",
+      "title": "第三十二章　振荡 Bessel 方程改成正质量后，怎样分出增长解和衰减解"
+    },
+    {
+      "id": "modified-bessel-small-arguments-and-radial-green-kernel",
+      "file": "33_modified_bessel_small_arguments_and_radial_green_kernel.md",
+      "title": "第三十三章　原点附近的奇性怎样决定径向 Green 核的低质量极限"
+    },
+    {
+      "id": "gamma-log-convex-uniqueness-and-euler-product",
+      "file": "34_gamma_log_convex_uniqueness_and_euler_product.md",
+      "title": "第三十四章　为什么阶乘延拓只有这一种：Gamma 的对数凸唯一性与乘积"
+    },
+    {
+      "id": "gamma-log-derivatives-and-normalized-ratio-corrections",
+      "file": "35_gamma_log_derivatives_and_normalized_ratio_corrections.md",
+      "title": "第三十五章　Gamma 的对数导数：递推、正核与半步比值的第一项误差"
+    },
+    {
+      "id": "regularized-incomplete-beta-and-binomial-tails",
+      "file": "36_regularized_incomplete_beta_and_binomial_tails.md",
+      "title": "第三十六章　不完全 Beta：连续积分为什么等于二项尾和"
+    },
+    {
+      "id": "incomplete-beta-central-limit-and-endpoint-asymptotics",
+      "file": "37_incomplete_beta_central_limit_and_endpoint_asymptotics.md",
+      "title": "第三十七章　不完全 Beta 的两个尺度：中间像正态，远处另有指数"
+    },
+    {
+      "id": "legendre-laplace-integral-and-bulk-asymptotics",
+      "file": "38_legendre_laplace_integral_and_bulk_asymptotics.md",
+      "title": "第三十八章　Legendre 多项式的 Laplace 积分与内部渐近"
+    },
+    {
+      "id": "legendre-mehler-heine-zeros-and-weights",
+      "file": "39_legendre_mehler_heine_zeros_and_weights.md",
+      "title": "第三十九章　Legendre 的 Mehler–Heine 极限：端点零点和 Gaussian 权重"
+    },
+    {
+      "id": "hermite-expansion-and-mehler-kernel",
+      "file": "40_hermite_expansion_and_mehler_kernel.md",
+      "title": "第四十章　Hermite 展开与 Mehler 核"
+    },
+    {
+      "id": "gaussian-semigroup-and-oscillator-heat-kernel",
+      "file": "41_gaussian_semigroup_and_oscillator_heat_kernel.md",
+      "title": "第四十一章　Gaussian 半群与谐振子热核"
+    },
+    {
+      "id": "gauss-hypergeometric-connection-at-one",
+      "file": "42_gauss_hypergeometric_connection_at_one.md",
+      "title": "第四十二章　Gauss 连接公式：在 $z=1$ 的两个模式各占多少"
+    },
+    {
+      "id": "zero-balanced-hypergeometric-log-and-transition",
+      "file": "43_zero_balanced_hypergeometric_log_and_transition.md",
+      "title": "第四十三章　零平衡超几何函数的对数、有限项与过渡尺度"
+    },
+    {
+      "id": "large-order-modified-bessel-k-debye-saddle",
+      "file": "44_large_order_modified_bessel_k_debye_saddle.md",
+      "title": "第四十四章　修正 Bessel 函数 K 的大阶鞍点"
+    },
+    {
+      "id": "large-order-modified-bessel-i-and-green-products",
+      "file": "45_large_order_modified_bessel_i_and_green_products.md",
+      "title": "第四十五章　修正 Bessel 函数 I 的大阶展开与径向乘积"
+    },
+    {
+      "id": "dilogarithm-functional-identities-and-branch-cut",
+      "file": "46_dilogarithm_functional_identities_and_branch_cut.md",
+      "title": "第四十六章　二重对数函数的变换恒等式与分支切线"
+    },
+    {
+      "id": "integer-polylogarithms-and-threshold-logarithms",
+      "file": "47_integer_polylogarithms_and_threshold_logarithms.md",
+      "title": "第四十七章　整数多对数在一附近的阈值对数"
+    },
+    {
+      "id": "complete-elliptic-integrals-and-gauss-agm",
+      "file": "48_complete_elliptic_integrals_and_gauss_agm.md",
+      "title": "第四十八章　完全椭圆积分与 Gauss 算术几何平均"
+    },
+    {
+      "id": "elliptic-second-kind-and-legendre-relation",
+      "file": "49_elliptic_second_kind_and_legendre_relation.md",
+      "title": "第四十九章　第二类完全椭圆积分与 Legendre 恒等式"
+    },
+    {
+      "id": "jacobi-elliptic-amplitude-real-periods-and-limits",
+      "file": "50_jacobi_elliptic_amplitude_real_periods_and_limits.md",
+      "title": "第五十章　Jacobi 椭圆函数的振幅、实周期与退化极限"
+    },
+    {
+      "id": "jacobi-elliptic-addition-and-quarter-periods",
+      "file": "51_jacobi_elliptic_addition_and_quarter_periods.md",
+      "title": "第五十一章　Jacobi 椭圆函数的加法与四分之一周期平移"
+    },
+    {
+      "id": "jacobi-epsilon-zeta-and-addition-primitive",
+      "file": "52_jacobi_epsilon_zeta_and_addition_primitive.md",
+      "title": "第五十二章　Jacobi epsilon、zeta 函数与加法修正"
+    },
+    {
+      "id": "elliptic-third-kind-zeta-reduction-and-pole-limit",
+      "file": "53_elliptic_third_kind_zeta_reduction_and_pole_limit.md",
+      "title": "第五十三章　第三类椭圆积分的 zeta 化简与参数极限"
+    },
+    {
+      "id": "carlson-symmetric-elliptic-integrals-and-legendre-forms",
+      "file": "54_carlson_symmetric_elliptic_integrals_and_legendre_forms.md",
+      "title": "第五十四章　Carlson 对称椭圆积分与 Legendre 形式"
+    },
+    {
+      "id": "carlson-rf-duplication-and-certified-bounds",
+      "file": "55_carlson_rf_duplication_and_certified_bounds.md",
+      "title": "第五十五章　Carlson 第一类对称积分的倍换与误差证书"
+    },
+    {
+      "id": "carlson-rd-duplication-and-second-kind-certificates",
+      "file": "56_carlson_rd_duplication_and_second_kind_certificates.md",
+      "title": "第五十六章　Carlson 第二类对称积分的倍换与误差证书"
+    },
+    {
+      "id": "carlson-rc-elementary-forms-and-rj-degenerate-reduction",
+      "file": "57_carlson_rc_elementary_forms_and_rj_degenerate_reduction.md",
+      "title": "第五十七章　Carlson 退化对称积分的初等公式"
+    },
+    {
+      "id": "carlson-rj-duplication-with-rc-correction",
+      "file": "58_carlson_rj_duplication_with_rc_correction.md",
+      "title": "第五十八章　Carlson 第三类对称积分的倍换与 RC 修正项"
+    },
+    {
+      "id": "carlson-rj-geometric-bounds-and-weighted-expansion",
+      "file": "59_carlson_rj_geometric_bounds_and_weighted_expansion.md",
+      "title": "第五十九章　第三类 Carlson 积分的几何余量与加权展开"
+    },
+    {
+      "id": "carlson-near-diagonal-series-and-certified-tail",
+      "file": "60_carlson_near_diagonal_series_and_certified_tail.md",
+      "title": "第六十章　Carlson 近等参数展开的任意阶递推与严格尾界"
+    },
+    {
+      "id": "generalized-carlson-parameter-derivatives-and-log-convexity",
+      "file": "61_generalized_carlson_parameter_derivatives_and_log_convexity.md",
+      "title": "第六十一章　广义 Carlson 积分的参数导数与联合对数凸性"
+    },
+    {
+      "id": "carlson-dirichlet-simplex-mean-and-parameter-grouping",
+      "file": "62_carlson_dirichlet_simplex_mean_and_parameter_grouping.md",
+      "title": "第六十二章　Carlson 积分的 Dirichlet 单纯形均值与参数合并"
+    },
+    {
+      "id": "carlson-generalized-euler-reciprocity-and-hypergeometric-reduction",
+      "file": "63_carlson_generalized_euler_reciprocity_and_hypergeometric_reduction.md",
+      "title": "第六十三章　Carlson 广义 Euler 倒数变换与超几何约化"
+    },
+    {
+      "id": "lauricella-fd-multivariate-series-and-euler-integral",
+      "file": "64_lauricella_fd_multivariate_series_and_euler_integral.md",
+      "title": "第六十四章　Lauricella FD 多变量级数与 Euler 积分"
+    },
+    {
+      "id": "dirichlet-projective-reciprocity-and-tilted-moments",
+      "file": "65_dirichlet_projective_reciprocity_and_tilted_moments.md",
+      "title": "第六十五章　Dirichlet 单纯形的射影变换与倾斜权重矩"
+    },
+    {
+      "id": "lauricella-fd-differential-equations-and-recurrences",
+      "file": "66_lauricella_fd_differential_equations_and_recurrences.md",
+      "title": "第六十六章　Lauricella FD 的微分方程与系数递推"
+    },
+    {
+      "id": "uniform-dirichlet-mean-spline-distribution",
+      "file": "67_uniform_dirichlet_mean_spline_distribution.md",
+      "title": "第六十七章　均匀 Dirichlet 均值的样条分布"
+    },
+    {
+      "id": "hermite-genocchi-divided-differences-and-dirichlet",
+      "file": "68_hermite_genocchi_divided_differences_and_dirichlet.md",
+      "title": "第六十八章　Hermite–Genocchi 递推与 Dirichlet 差商积分"
+    },
+    {
+      "id": "integer-dirichlet-means-confluent-power-log-formulas",
+      "file": "69_integer_dirichlet_means_confluent_power_log_formulas.md",
+      "title": "第六十九章　整数 Dirichlet 形状的合流幂与对数差商"
+    },
+    {
+      "id": "dirichlet-mean-unit-shape-cauchy-inversion",
+      "file": "70_dirichlet_mean_unit_shape_cauchy_inversion.md",
+      "title": "第七十章　单位总形状 Dirichlet 均值的 Cauchy 变换反演"
+    },
+    {
+      "id": "subunit-dirichlet-mean-fractional-abel-inversion",
+      "file": "71_subunit_dirichlet_mean_fractional_abel_inversion.md",
+      "title": "第七十一章　小于一的总形状与 Dirichlet 均值的分数 Abel 反演"
+    },
+    {
+      "id": "generalized-stieltjes-order-lowering-and-poisson-inversion",
+      "file": "72_generalized_stieltjes_order_lowering_and_poisson_inversion.md",
+      "title": "第七十二章　广义 Stieltjes 变换的降阶积分与 Poisson 反演"
+    },
+    {
+      "id": "dirichlet-superunit-shape-density-fractional-boundary",
+      "file": "73_dirichlet_superunit_shape_density_fractional_boundary.md",
+      "title": "第七十三章　总形状大于一时 Dirichlet 密度的分数边界积分"
+    },
+    {
+      "id": "dirichlet-mean-endpoint-density-and-exact-constants",
+      "file": "74_dirichlet_mean_endpoint_density_and_exact_constants.md",
+      "title": "第七十四章 Dirichlet 均值的端点密度与精确渐近常数"
+    },
+    {
+      "id": "dirichlet-endpoint-series-and-knot-identification",
+      "file": "75_dirichlet_endpoint_series_and_knot_identification.md",
+      "title": "第七十五章 Dirichlet 端点解析级数与节点识别"
+    },
+    {
+      "id": "q-pochhammer-q-binomial-and-euler-series",
+      "file": "76_q_pochhammer_q_binomial_and_euler_series.md",
+      "title": "第七十六章 q-Pochhammer 积、q-二项式定理与 Euler 级数"
+    },
+    {
+      "id": "q-gamma-convex-uniqueness-and-jackson-beta-integral",
+      "file": "77_q_gamma_convex_uniqueness_and_jackson_beta_integral.md",
+      "title": "第七十七章 q-Gamma 函数的对数凸唯一性与 Jackson Beta 积分"
+    },
+    {
+      "id": "jacobi-triple-product-and-theta-product-zeros",
+      "file": "78_jacobi_triple_product_and_theta_product_zeros.md",
+      "title": "第七十八章 Jacobi 三重积与 theta 函数的乘积和零点"
+    },
+    {
+      "id": "theta-poisson-modular-transform-and-eta-asymptotic",
+      "file": "79_theta_poisson_modular_transform_and_eta_asymptotic.md",
+      "title": "第七十九章 Theta 的 Poisson 模变换与 Eta 乘积渐近"
+    },
+    {
+      "id": "complex-eta-modular-transforms-and-e2-quasimodular",
+      "file": "80_complex_eta_modular_transforms_and_e2_quasimodular.md",
+      "title": "第八十章 复 Dedekind Eta 的模变换与拟模形式 E2"
+    },
+    {
+      "id": "eisenstein-lattice-series-and-modular-discriminant",
+      "file": "81_eisenstein_lattice_series_and_modular_discriminant.md",
+      "title": "第八十一章 Eisenstein 格点级数与模判别式恒等式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

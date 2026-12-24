@@ -1,0 +1,128 @@
+# 第八十二章　实线 Wasserstein 空间的分位数几何与重心
+
+上一章证明实线概率的 Wasserstein-p 距离等于对应分位数函数的 $L^p$ 距离。这意味着可以将看似非线性的概率测度空间等距放入普通函数空间。关键是认清分位数对应的函数类，说明它是闭凸的，并利用这一结构计算两点之间的最短路径及多个概率分布的 Wasserstein 重心。本章还区分严格凸与非严格凸成本的不同结论。
+
+## 82.1 分位数函数的闭凸像
+
+固定 $1\le p<\infty$。定义 $\mathcal C_p\subset L^p(0,1)$ 为所有具有实值非减代表函数的等价类。由上章，映射
+
+$$
+\mathcal P_p(\mathbb R)\longrightarrow\mathcal C_p,\quad \mu\longmapsto Q_\mu
+$$
+
+保持距离并为单射，因为若 $Q_\mu=Q_\nu$ 几乎处处，它们推送均匀测度后分布相同。为证明满射，设 $q$ 是 $\mathcal C_p$ 中任意非减代表，令 $\mu=q_\#du$。此概率有有限 $p$ 阶矩。对任意 $t$，集合 $\{u:q(u)\le t\}$ 是 $(0,1)$ 中的初始区间，可能包括或不包括其右端点，长度为 $F_\mu(t)$。所以它与 $\{Q_\mu(u)\le t\}$ 除端点外相等。对全部有理数 $t$ 取这些零异常集的可数并，便得在同一个满测度集合上，$q(u),Q_\mu(u)$ 对每个有理阈值的相对关系相同，因此必然相等。故 $\mathcal C_p$ 恰为该等距像。
+
+显然 $\mathcal C_p$ 凸，因为非减函数的非负权加权平均仍非减。它也是闭集：若 $q_n\in\mathcal C_p$ 在 $L^p$ 中收敛至 $q$，则取非减代表并选几乎处处收敛的子列。在一个满测度集合 $E\subset(0,1)$ 上，收敛成立且极限有限。对 $u<v$ 且 $u,v\in E$，各代表均有 $q_n(u)\le q_n(v)$，故 $q(u)\le q(v)$。在遗漏点 $u\notin E$，定义值为 $\sup\{q(v):v\in E,\ v<u\}$，由于 $E$ 满测度，$u$ 两侧均有点，且该上确界被右侧每个值控制，所以有限。补齐的代表仍非减、与原 $q$ 几乎处处相等。由此 $\mathcal C_p$ 闭。
+
+这给实线 $\mathcal P_p$ 完备性的另一证明，因为 $L^p$ 完备、$\mathcal C_p$ 闭；但第80章的完备性证明适用于不具全序的任意 Polish 空间。
+
+## 82.2 两点测地线
+
+设 $\mu_0,\mu_1\in\mathcal P_p(\mathbb R)$、$0\le t\le1$，取分位数的线性插值
+
+$$
+Q_t=(1-t)Q_{\mu_0}+tQ_{\mu_1},\qquad
+\mu_t=(Q_t)_\#du.
+$$
+
+由闭凸像结构，$Q_t$ 恰为 $\mu_t$ 的分位数函数（几乎处处）。因此对任意 $s,t\in[0,1]$，
+
+$$
+W_p(\mu_s,\mu_t)=\|Q_s-Q_t\|_p=|s-t|W_p(\mu_0,\mu_1).
+$$
+
+故该曲线为常速测地线。它是同一个分位数的点随时间作位置上的线性移动，而不是把两端的概率质量简单混合。
+
+当 $p>1$ 时，常速测地线唯一。事实上若 $\nu_t$ 为另一条常速测地线，则对 $0<t<1$，
+
+$$
+\|Q_{\mu_1}-Q_{\mu_0}\|_p
+=\|Q_{\nu_t}-Q_{\mu_0}\|_p+\|Q_{\mu_1}-Q_{\nu_t}\|_p.
+$$
+
+当端点不同，两项均非零，分别将两个增量归一化为单位向量；由三角等号和严格凸性，两个单位向量必须相同（否则其严格凸组合的范数小于一）。因为它们的范数比为 $t:(1-t)$，所以 $Q_{\nu_t}=Q_t$ 几乎处处。端点相同的测地线当然只能是恒定曲线。
+
+当 $p=1$ 严格凸性不成立，常速测地线可能不唯一。取端点 $\delta_0,\delta_1$。分位数线性插值给 $\delta_t$；另外路径 $\nu_t=(1-t)\delta_0+t\delta_1$ 也满足 $W_1(\nu_s,\nu_t)=|s-t|$，因为二者的分位函数只在长度 $|s-t|$ 的区间内取值相差一。对 $0<t<1$，$\nu_t\ne\delta_t$，这就给出两条不同的最短路径。
+
+## 82.3 平方距离的 Wasserstein 重心
+
+给定 $r$ 个概率 $\mu_1,\ldots,\mu_r\in\mathcal P_2(\mathbb R)$ 和正权重 $\lambda_i>0,\sum_i\lambda_i=1$，求使
+
+$$
+\mathcal J(\nu)=\sum_{i=1}^r\lambda_i W_2(\nu,\mu_i)^2
+$$
+
+最小的概率。将 $Q_i=Q_{\mu_i}$，定义 $\overline Q=\sum_i\lambda_i Q_i\in\mathcal C_2$。对任何 $\nu$ 的分位数 $Q$，平方展开给
+
+$$
+\begin{aligned}
+\mathcal J(\nu)&=\sum_i\lambda_i\|Q-Q_i\|_2^2\\
+&=\|Q-\overline Q\|_2^2+\sum_i\lambda_i\|\overline Q-Q_i\|_2^2.
+\end{aligned}
+$$
+
+因为交叉项中 $\sum_i\lambda_i(\overline Q-Q_i)=0$。第二项与 $\nu$ 无关，第一项非负且在 $Q=\overline Q$ 时为零。由分位数等距单射，唯一最小概率为
+
+$$
+\boxed{\overline\mu=(\textstyle\sum_i\lambda_i Q_i)_\#du.}
+$$
+
+若两测度权重为 $1-t,t$，该重心就是上一节测地线上的 $\mu_t$。这个结论不是普通概率混合重心：若把 $\delta_0,\delta_2$ 给相等权重，分位数重心为 $\delta_1$，而普通混合为 $(\delta_0+\delta_2)/2$，在平方运输目标上有不同成本。
+
+## 82.4 一般 p 次运输重心
+
+更一般地固定 $p\in(1,\infty)$，考虑 $\nu\mapsto\sum_i\lambda_i W_p(\nu,\mu_i)^p$。对每个 $u\in(0,1)$，令 $a_i=Q_i(u)$，点态问题是最小化
+
+$$
+\Phi_u(q)=\sum_i\lambda_i|q-a_i|^p.
+$$
+
+此函数严格凸且在无穷远发散，存在唯一最小值点 $q(u)$；它位于 $\min_i a_i$ 与 $\max_i a_i$ 之间，并由方程
+
+$$
+\sum_i\lambda_i\operatorname{sign}(q(u)-Q_i(u))|q(u)-Q_i(u)|^{p-1}=0
+$$
+
+唯一确定。若 $u<v$，每个 $Q_i(u)\le Q_i(v)$，故在固定 $q$ 时，左边的函数（对应 $u$）不小于对应 $v$ 的函数。它们作为 $q$ 的函数严格递增，零点因此满足 $q(u)\le q(v)$。于是 $q$ 是非减函数，且 $|q(u)|^p\le\sum_i|Q_i(u)|^p$，故属于 $\mathcal C_p$。它满足逐点最小性，所以积分后得到真正的最优概率 $q_\#du$；任何不同分位数若在正测度集上不等于 $q(u)$，由严格最小性具有严格较大的积分目标，故唯一。
+
+对于 $p=1$，逐点目标为 $\Phi_u(q)=\sum_i\lambda_i|q-Q_i(u)|$，其最小值点恰为加权中位数，即左右严格一侧的总权重各不超过 $1/2$。这可通过次梯度区间 $\sum_{a_i<q}\lambda_i-\sum_{a_i>q}\lambda_i+[-\sum_{a_i=q}\lambda_i,\sum_{a_i=q}\lambda_i]$ 是否包含零来核对。选择最小的加权中位数
+
+$$
+q(u)=\inf\{t:\sum_i\lambda_i\mathbf1_{\{Q_i(u)\le t\}}\ge1/2\}
+$$
+
+可得到一个非减代表：当 $u$ 增加时所有节点只向右移，固定阈值下的累计权重只可能减少，因此中位数不会下降。仍有 $|q|\le\max_i|Q_i|$，可积，故它构造出一个 $W_1$ 重心，但不一定唯一。例如两点质量 $\delta_0,\delta_2$ 等权，任何支撑在 $[0,2]$ 上的概率 $\nu$ 都给 $\tfrac12 W_1(\nu,\delta_0)+\tfrac12 W_1(\nu,\delta_2)=1$，正好达到三角不等式的下界。
+
+## 82.5 习题
+
+<div data-mb-exercise="ch82-ex01">
+
+证明分位数映射的等距像恰为 $L^p(0,1)$ 中具有非减代表的闭凸集，明确满射与极限代表的构造。
+
+</div>
+
+<div data-mb-exercise="ch82-ex02">
+
+证明分位数线性插值给常速测地线；基于 $L^p$ 严格凸性证明 $p>1$ 时唯一，并用点质量例子证明 $p=1$ 时可能不唯一。
+
+</div>
+
+<div data-mb-exercise="ch82-ex03">
+
+推导平方 Wasserstein 重心的分位数平均公式及唯一性；计算两点质量 $\delta_0,\delta_2$ 等权的重心及其目标值，与普通混合比较。
+
+</div>
+
+<div data-mb-exercise="ch82-ex04">
+
+对 $1<p<\infty$，证明点态 p 次损失最小值点存在唯一、随分位数参数非减，因而构成真实 Wasserstein 重心；核对 $p=2$ 的特例。
+
+</div>
+
+<div data-mb-exercise="ch82-ex05">
+
+证明加权中位数是 p=1 点态目标的全部最小点，说明最小中位数选择的非减性；对 $\delta_0,\delta_2$ 等权证明所有支撑于 $[0,2]$ 的概率都是重心，并证明其他概率不能取到最小值。
+
+</div>
+
+[本章习题解答](SOLUTIONS.md#第八十二章)

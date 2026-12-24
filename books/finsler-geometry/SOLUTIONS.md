@@ -1986,3 +1986,67 @@ $$
 **解 41.5。** 对入口切向变化 $w$，有 $D\mathcal S(w)=D\phi_\tau(w)+R(\mathcal S(\zeta))\,d\tau(w)$。应用 $\phi_\tau^*\alpha=\alpha$、$\alpha(R)=1$，给 $\mathcal S^*\alpha_+(w)=\alpha_-(w)+d\tau(w)$，取外微分即保 $d\alpha$ 与其 $(n-1)$ 次楔积的正密度。入、出射通量推到底点的密度相同（各自都来自相同的边界对偶球），于是 $\int[f(y)-f(x)]d\eta=0$。势差的混合 Hessian 为零，所以新距离在 (41.4) 中通量密度与旧距离相同；其距离项之差积分为零，所得整体体积不变。这一证明只用有向流的通量不变性，没有用反向弦的距离相等。
 
 </div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 中心 $s=(5-1)/2=2$，平移后余切区间 $[-3,3]$，极区间 $[-1/3,1/3]$ 长 $2/3$。单位一维球体积二，所以最优 BH 密度 $2/(2/3)=3$，HT 密度 $6/2=3$。原点不移动时极区间为 $[-1,1/5]$，长 $6/5$，BH 密度 $2/(6/5)=5/3$，HT 仍为三。最优平移只改变切球体积读数。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** $H_0(u)=1$，球面上 $\int u\,dS=0$ 由反向对称性得零梯度。矩阵 $\int uu^T dS$ 由旋转对称等于单位矩阵的标量倍；其迹是 $\operatorname{Area}S^{d-1}=d\kappa_d$，故矩阵等于 $\kappa_d I$。式 (42.2) 给 $D^2\Phi(0)=(d+1)\kappa_d I$，严格正定。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 以 $c$ 为中心的反射保持椭球，依 (42.4) 唯一极小点必须在反射下固定，故是 $c$。平移后的 $P-c$ 为中心在零的椭球，可以写为某个可逆线性映射 $A$ 的 Euclidean 单位球像。其极体为 $A^{-T}$ 的单位球像；两体积分别是 $\kappa_d|\det A|$、$\kappa_d/|\det A|$，故 BH 与 HT 密度均为 $|\det A|$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 令指定边的外单位法向为 $u_0$，则 $\eta_j=h_P(u_0)-s_j\cdot u_0$ 为点到支撑直线的正距离，趋向零。若 $P$ 在半径 $R$ 的球中，则在 $|u-u_0|\le\eta_j/(2R)$ 的短圆弧上，$H_{s_j}(u)\le2\eta_j$。圆弧长至少 $c\eta_j$，由 (42.1) 的 $d=2$ 版本给 $\Phi(s_j)\ge c'\eta_j^{-1}\to\infty$。这一论证不需识别哪条极边增长，而直接控制体积积分。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** $\mu_{\rm BH}=\kappa_d/\Phi(s)$，内部临界点满足 $\nabla\Phi=0$，由 (42.3) 知极切球重心零。$\Phi$ 严格凸且存在唯一极小，故该点是唯一全局 BH 最大值。对偶球与极球在共同线性变换时体积分别乘 $|\det A|$、$|\det A|^{-1}$，体积积不变，所以 (42.6) 的比值不变。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** 写 $(1/2,1/2)=\lambda_1(2,0)+\lambda_2(0,1)$，得 $\lambda_1=1/4,\lambda_2=1/2,\lambda_0=1/4$，积 $1/32$。$|\det B|=2$，原面积一，极体面积 $1/(2\cdot2/32)=8$，面积积也是八。由于三系数并非均为 $1/3$，不是最优平移；最优积为 $27/4=6.75$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** 乘积 $1/36$，体积积 $36/(2!)^2=9$，BH/HT 比为 $\pi^2/9$。换成等重心坐标后积 $1/27$，体积积 $27/4<9$，密度比变成 $4\pi^2/27>\pi^2/9$。HT 值在平移前后相同，所以比值增大完全来自 BH 密度提高。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** 可逆线性映射 $A$ 使原体积乘 $|\det A|=c$，且由 Santaló 点的仿射等变性，新最优中心为 $As(P)$。因此新极体为 $A^{-T}(P-s(P))^\circ$，其体积乘 $|\det A^{-T}|=1/c$。这不要求 $A$ 等比例，因为体积只看行列式而非各奇异值分别的大小。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** $d=4$ 时最小积 $5^5/(4!)^2=3125/576$，$\kappa_4=\pi^2/2$，所以最优比值 $(\pi^4/4)\cdot576/3125=144\pi^4/3125>1$（例如 $\pi>3$ 已给 $144\cdot81/3125>1$）。由于单纯形不是椭球，这里为严格不等号，符合中心化后的上界。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** 单位圆盘平移仍保持面积 $\pi$，所以 HT 密度始终一。原中心处极体还是单位圆盘，BH 密度一，比值一。当内部平移趋向边界，由上一章极体面积发散，BH 密度 $\pi/\Phi(s)$ 趋零，故比值趋零而不是至少一。因此 (43.7) 只保证在 Santaló 中心处的比较，不能推广到任意平移位置。
+
+</div>

@@ -1861,3 +1861,72 @@ $$
 **解 41.5。** 驻点方程为 $df(x)=0$、$2u=0$、$-2v=0$，故临界点恰为 $(x,0,0)$，其中 $x$ 是 $f$ 的临界点。Hessian 为 $\operatorname{Hess}f\oplus2I_r\oplus(-2I_r)$；若 $f$ 在 $x$ 的指标是 $k$，总指标就是 $k+r$，且完全非退化。相对同调 (41.6) 将 $H_k(T^{2n})$ 移到次数 $k+r$，因此离散指标平移在此模型中就是显式的 $r$ 个负纤维方向。普通环面 Morse 不等式与相对计数逐项一致。
 
 </div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 依 $(q_1,q_2,p_1,p_2)$ 顺序，$X_a=(q_1,q_2,-p_1,-p_2)$、$X_b=(-q_2,q_1,-p_2,p_1)$。这两个线性向量场的矩阵分别为 $\operatorname{diag}(I_2,-I_2)$ 和 $\operatorname{diag}(J,J)$，其中 $J=\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$，两者矩阵交换故 Lie 括号零。两份复坐标流分别使 $\bar zw$ 乘 $e^te^{-t}=1$ 或 $e^{-i\theta}e^{i\theta}=1$，所以实部、虚部 $a,b$ 都守恒。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** $w=c/\bar z=(1+2i)e^{i\pi/4}$。联合两流后 $z'=2e^{3\pi i/4}$、$w'=(1+2i)e^{3\pi i/4}/2$；于是 $\bar z'w'=1+2i$，与初值相同。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 在 $w=0,z\ne0$ 时 $dF(\delta z,\delta w)=\bar z\,\delta w$，对 $\delta w$ 为实可逆复数乘法，故秩二，核为 $\delta w=0$（自由变化 $\delta z$），正好是相应 $z$ 平面的切空间。这一处是正则点，原点处 $dF=0$ 秩零；整个零值纤维因包含原点而是奇异纤维，但不意味着每点临界。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** $|c|=1$，内侧 $|z|=1/2$，外侧 $|z|=2$，伸缩时间 $\log4$。内侧自然角 $\phi=\theta+\pi/2$，沿 $a$ 流不改 $\theta$，所以到外侧比内侧自然角少 $\pi/2$；再用 $b$ 流转过 $\pi/2$ 恰抵消。$a=\Re c=0$、$b=\Im c=1$，通过路径积分 $a\ell+b\alpha=\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** 在该圆上 $|z|=\sqrt{|c|}$，而 $|w|=|c|/|z|=\sqrt{|c|}$，故每点环境欧氏平方范数 $|z|^2+|w|^2=2|c|$，一致趋零。$dx=0$，角正向走一圈积分 $2\pi b$，因为 $b=\Im c\to0$ 所以趋零。这是随纤维奇异化而消失的一条显式闭圆。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** $\bar z'=\varepsilon^2/w$，乘 $w'=cw/\varepsilon^2$ 恰得 $c$。若 $z=0,|w|=\varepsilon$，有 $c=0$，输出 $(w,0)$。逆公式 $w=\varepsilon^2/\bar z'$，$z=\bar c/\bar w=z'^2\bar w'/\varepsilon^2$（因为 $\bar c=z'\bar w'$）。当 $z'\ne0$ 时分母非零，即使 $w'=0$ 仍全部光滑，所以映射延伸至两份零纤维圆周附近。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** 记 $r_c^2=a^2+b^2$，则 $d\ell\wedge da=(b/r_c^2)da\wedge db$，$d\alpha\wedge db=-(b/r_c^2)da\wedge db$。在 $dx'\wedge da+d\theta'\wedge db$ 中新增的两项抵消，故变换保辛。另一方面
+$$
+a\,d\ell+b\,d\alpha
+=\frac{-a^2 da-ab\,db-b^2 da+ab\,db}{r_c^2}=-da.
+$$
+所以变换后的 $\lambda$ 拉回等于 $\lambda-da$，虽外微分不变，但局部一形式本身并未精确保持；求作用的原始函数时须区分这一差。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** $|c|=\sqrt2$、$\ell=\log(4/\sqrt2)$，周期格基为 $\gamma_1=(0,2\pi)$ 和 $\gamma_2=(\log(4/\sqrt2),\pi/4)$。正向三圈后第一向量不动，第二的角项增加 $6\pi$，即 $\gamma_2+3\gamma_1$；对应第二协向量从 $\ell da+(\pi/4)db$ 变为原协向量加 $6\pi db$，等于增加三份第一协向量。伸缩时间不随底绕圈而改变。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 反向绕行使 $\alpha$ 减 $2\pi$，矩阵为 $M^{-1}=\left(\begin{smallmatrix}1&-1\\0&1\end{smallmatrix}\right)$。交换基顺序由 $P=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ 表示，新的矩阵为 $P^{-1}M^{-1}P=\left(\begin{smallmatrix}1&0\\-1&1\end{smallmatrix}\right)$。两个矩阵是共轭表示，不是不同的拓扑现象。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** $|I_1|\le2\pi|c|$，$|I_2|\le |c|(|1+\log(\varepsilon^2)|+|\log |c||+\pi)$，二者趋零。沿 $c=a>0,b=0$ 选通常辐角零，$I_2=a(1+\log(\varepsilon^2/a))$，其关于 $a$ 的导数 $\log(\varepsilon^2/a)$ 趋于正无穷。即使其他实值辐角分支在正实轴取 $2\pi k$，因 $b=0$ 不影响这一导数。连续函数的值趋向零并不控制差商或微分的有界性，这正是 $I_2$ 连续但在此分支下无光滑作用坐标延拓的一个具体见证。
+
+</div>

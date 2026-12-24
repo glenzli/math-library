@@ -1,0 +1,141 @@
+# 第九十二章 正稳定指数倾斜的局部极限定理与密度鞍点渐近
+
+第91章由指数换测度得到正稳定变量小偏差概率的对数首项。若希望进一步求得密度乃至分布函数的乘法首项，单有倾斜方差和 Chebyshev 不等式不足够。本章固定正稳定指数 $\alpha\in(0,1)$，利用复 Laplace 变换给出倾斜后标准化密度的一致高斯极限。关键不在形式上的二阶 Taylor 展开，而在控制整个 Fourier 积分的频率尾部。
+
+## 92.1 倾斜特征函数与标准化尺度
+
+设 $X$ 为第89章的正稳定随机变量，满足 $\mathbb Ee^{-tX}=e^{-t^\alpha}$。第91章的倾斜概率在 $t>0$ 为
+
+$$
+d\mathbb P_t=e^{-tX+t^\alpha}\,d\mathbb P,\qquad
+m_t=\alpha t^{\alpha-1},\quad
+\sigma_t^2=\alpha(1-\alpha)t^{\alpha-2}.
+$$
+
+在右半平面取主支 $z^\alpha$。Laplace 积分在该半平面全纯（紧子集的实部正下界允许积分下微分），由恒等定理有 $\mathbb Ee^{-zX}=e^{-z^\alpha}$。标准化变量 $Y_t=(X-m_t)/\sigma_t$ 在倾斜概率下的特征函数是
+
+$$
+\chi_t(u)=\exp\left[t^\alpha-(t-iu/\sigma_t)^\alpha-iu m_t/\sigma_t\right].
+$$
+
+记 $v=u/(t\sigma_t)$，则 $t\sigma_t=\sqrt{\alpha(1-\alpha)}\,t^{\alpha/2}\to\infty$。对固定 $u$，利用
+
+$$
+(1-iv)^\alpha=1-i\alpha v+
+\frac{\alpha(1-\alpha)}2v^2+O(|v|^3),
+$$
+
+线性项恰被中心化抵消，二次项恰给 $-u^2/2$。余项为 $O(|u|^3 t^{-\alpha/2})$，故 $\chi_t(u)\to e^{-u^2/2}$。这已能证明弱收敛，但尚不能直接推出密度在每点收敛。
+
+## 92.2 复幂实部的全频下界
+
+定义偶函数
+
+$$
+H(v)=\operatorname{Re}(1-iv)^\alpha-1.
+$$
+
+对于 $v>0$，令 $\theta=\arctan v$ 和 $r=\sqrt{1+v^2}$，则
+
+$$
+H'(v)=\alpha r^{\alpha-1}\sin((1-\alpha)\theta)>0.
+$$
+
+因此 $H(v)>0$ 当 $v\ne0$。在零附近有 $H(v)/v^2\to\alpha(1-\alpha)/2$，而在无穷远有 $H(v)/|v|^\alpha\to\cos(\alpha\pi/2)>0$。结合中间紧区间上的连续性，存在只依赖 $\alpha$ 的 $c>0$，使
+
+$$
+H(v)\ge
+\begin{cases}
+c v^2,& |v|\le1,\\
+c |v|^\alpha,& |v|\ge1.
+\end{cases}
+$$
+
+于是当 $t\ge1$，若 $|u|\le t\sigma_t$，有
+
+$$
+t^\alpha H(u/(t\sigma_t))\ge
+\frac{c}{\alpha(1-\alpha)}u^2.
+$$
+
+其余区域则有 $t^\alpha H(u/(t\sigma_t))\ge c|u|^\alpha/\sigma_t^\alpha$。由于 $\sigma_t\le\sqrt{\alpha(1-\alpha)}$，缩小常数得到
+
+$$
+|\chi_t(u)|\le e^{-c_1\min(u^2,|u|^\alpha)}
+\qquad(t\ge1,\ u\in\mathbb R).
+$$
+
+右侧在整条实轴可积，且常数与 $t$ 无关。这里必须固定 $\alpha$；当 $\alpha$ 向端点变化时，本论证不提供统一常数。
+
+## 92.3 一致密度局部极限
+
+第90章已证明 $X$ 有光滑密度 $f_\alpha$。指数倾斜给连续密度 $g_t(s)=e^{-ts+t^\alpha} f_\alpha(s)$，标准化变量密度为 $p_t(y)=\sigma_t g_t(m_t+\sigma_t y)$。由可积特征函数的 Fourier 反演（或由连续密度和反演的唯一性）得到
+
+$$
+p_t(y)=\frac1{2\pi}\int_{\mathbb R}e^{-iuy}\chi_t(u)\,du.
+$$
+
+将第92.1节的逐点极限与第92.2节全频支配合并，由支配收敛有 $\|\chi_t-e^{-u^2/2}\|_1\to0$。记 $\varphi(y)=(2\pi)^{-1/2}e^{-y^2/2}$，便有
+
+$$
+\sup_{y\in\mathbb R}|p_t(y)-\varphi(y)|
+\le\frac1{2\pi}\|\chi_t-e^{-u^2/2}\|_1\longrightarrow0.
+$$
+
+同样，由任何固定阶 $|u|^k$ 乘支配函数仍可积，积分下微分可得 $\sup_y|p_t^{(k)}(y)-\varphi^{(k)}(y)|\to0$，这里 $k$ 为非负整数。特别 $\sup_y p_t(y)\le C_\alpha$ 对 $t\ge1$，是下一章积分渐近不可缺少的上界。
+
+## 92.4 正稳定密度的精确小值渐近
+
+令 $x>0$ 趋于零，并取唯一参数
+
+$$
+t=t_x=(\alpha/x)^{1/(1-\alpha)},\qquad
+m_t=x,\quad I(x)=(1-\alpha)t_x^\alpha.
+$$
+
+由新旧密度关系与 $p_{t_x}(0)\to\varphi(0)$，
+
+$$
+f_\alpha(x)\sim \frac{e^{-I(x)}}{\sqrt{2\pi}\,\sigma_{t_x}}
+=\frac{t_x^{(2-\alpha)/2}}{\sqrt{2\pi\alpha(1-\alpha)}}e^{-(1-\alpha)t_x^\alpha}.
+$$
+
+这就是说，除指数级的下降外，尚有一个显式幂次乘子。半稳定情形 $\alpha=1/2$ 时 $t_x=1/(4x^2)$，等式右侧正好成为第90章的显式密度 $e^{-1/(4x)}/(2\sqrt\pi x^{3/2})$，首项在此特例甚至精确成立。
+
+更一般地，若 $\mathbb Ee^{-tX}=e^{-a t^\alpha}$ 且 $a>0$，则 $X$ 与 $a^{1/\alpha}X_1$ 同分布，其中 $X_1$ 为标准变量。由密度缩放或重复相同论证，令 $t_x=(a\alpha/x)^{1/(1-\alpha)}$，首项为
+
+$$
+f(x)\sim\frac{t_x^{(2-\alpha)/2}}{\sqrt{2\pi a\alpha(1-\alpha)}}e^{-a(1-\alpha)t_x^\alpha}.
+$$
+
+无需把针对稳定复幂的全频估计直接推广给任意正则变化 Bernstein 指数；后者若要得到乘法首项，还须独立核实倾斜后的局部极限。
+
+## 习题
+
+<div data-mb-exercise="ch92-ex01">
+
+对 $\alpha=1/2$ 写出 $H(v)$ 的平方根显式式子，直接求 $H(v)/v^2$ 在零处极限及 $H(v)/|v|^{1/2}$ 在无穷远的极限。
+
+</div>
+<div data-mb-exercise="ch92-ex02">
+
+由复幂展开求 $\log\chi_t(u)$ 的三阶项，并说明固定有限区间 $|u|\le M$ 上的余项阶数。注意中心化线性项和 $i$ 的符号。
+
+</div>
+<div data-mb-exercise="ch92-ex03">
+
+证明对固定非负整数 $k$，$\|p_t^{(k)}-\varphi^{(k)}\|_\infty\to0$，并解释为什么逐点特征函数收敛本身不能使用这个反演证明。
+
+</div>
+<div data-mb-exercise="ch92-ex04">
+
+对于 $\alpha=1/3$ 的标准正稳定变量，写出密度在 $x\downarrow0$ 时的指数以及幂次前因子的完整常数。
+
+</div>
+<div data-mb-exercise="ch92-ex05">
+
+设 $a=4,\alpha=1/2$，从密度缩放计算 $f(x)$，并与鞍点渐近公式逐项比较。
+
+</div>
+
+[本章习题解答](SOLUTIONS.md#第九十二章)

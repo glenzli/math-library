@@ -3679,3 +3679,348 @@ $$
 **解。** $n=12=4\cdot3$，$G=U(4)\times U(3)$，$H=\{(1,1),(-1,-1)\}$，$N_F=2$。对二，降模核 $I_0,I_1$ 都等于 $U(4)\times\{1\}$，阶二，且与 $H$ 的交平凡。故两层可下降特征标数均为 $N_F/2=1$，导子指数总和 $(2-1)+(2-1)=2$。对三，只有 $j=0$ 一层，核为 $\{1\}\times U(3)$，阶二，与 $H$ 的交也平凡，故可下降特征标数一，导子指数总和 $2-1=1$。因此判别式绝对值 $2^2\cdot3=12$。因为 $H$ 包含复共轭，固定域完全实，判别式为正。它就是 $\mathbb Q(\sqrt3)$，其实际整数基 $1,\sqrt3$ 判别式十二，故与直接整基计算完全吻合。
 
 </div>
+
+## 第七十一章题解
+
+<div data-mb-solution="ch71-ex01-answer" data-mb-for="ch71-ex01">
+
+**解。** 四次完全虚数域没有实嵌入，故 $r_1=0$，由 $r_1+2r_2=4$ 得 $r_2=2$。选取每对复嵌入的一个代表，两者都使用权重二，于是对数向量 $(2\log|\tau_1(u)|,2\log|\tau_2(u)|)$ 满足坐标和为零。该超平面维数为 $s-1=(0+2)-1=1$。本章的离散格论证给出单位自由秩最多为一，尽管数域次数为四。是否恰达到一则由下一章 Dirichlet 单位定理的秩下界保证。
+
+</div>
+
+<div data-mb-solution="ch71-ex02-answer" data-mb-for="ch71-ex02">
+
+**解。** $K=\mathbb Q(\sqrt{-5})$ 的整基为 $1,\sqrt{-5}$，判别式 $D=-20$，$(r_1,r_2)=(0,1)$。因此 Minkowski 整数格协体积为
+$$
+ 2^{-1}\sqrt{20}=\sqrt5.
+$$
+其单位秩上界为零，所以全部单位都是单位根。若有非实单位，它的迹可能为负一、零、正一，对应的最小多项式分别为 $T^2+T+1,T^2+1,T^2-T+1$，生成的二次域只能是 $\mathbb Q(\sqrt{-3})$ 或 $\mathbb Q(i)$。当前数域与这两个域不同，所以没有非实单位，实单位只有正负一。直接用范数 $a^2+5b^2=1$ 也给出 $b=0,a=\pm1$，与结论相符。
+
+</div>
+
+<div data-mb-solution="ch71-ex03-answer" data-mb-for="ch71-ex03">
+
+**解。** 若所有嵌入绝对值均为一，则单位的每个正整数次幂也有同一性质，并都为代数整数。其 Minkowski 嵌入像包含在各实坐标绝对值至多一、各复坐标模长至多一的有界区域中；整数格离散，所以其中只能包含有限多个不同格点。由嵌入的单射性，存在正整数 $j<k$ 使 $u^j=u^k$，从而 $u^{k-j}=1$。
+
+若只知道一个复嵌入绝对值为一，其他嵌入可能有绝对值大于一或小于一，单位的正次幂在全部嵌入中不再有统一界。这确实可能发生：$P(T)=T^4-T^3-T^2-T+1$ 模二化为五次圆分多项式，而二模五阶为四，故 $P$ 在有理数域中不可约。令 $y=T+T^{-1}$，则 $P(T)/T^2=y^2-y-3$。该二次方程的一根 $(1+\sqrt{13})/2>2$，对应两个正实互反根，其中一个大于一；另一根 $(1-\sqrt{13})/2\in(-2,2)$，对应一对单位圆上的非实共轭根。取大于一的实根 $u$，因 $P$ 首一且常数项一，$u$ 是代数整数单位；其某个复嵌入绝对值为一，但 $u>1$ 不可能是单位根。这说明必须同时控制全部嵌入。
+
+</div>
+
+<div data-mb-solution="ch71-ex04-answer" data-mb-for="ch71-ex04">
+
+**解。** $u=2+\sqrt3$ 是代数整数，其范数为 $(2+\sqrt3)(2-\sqrt3)=1$，故它是单位。因为 $2-\sqrt3=1/(2+\sqrt3)$ 也为正，该单位的两个实嵌入给出
+$$
+ \ell(u)=\big(\log(2+\sqrt3),-\log(2+\sqrt3)\big).
+$$
+它非零，故单位对数格的秩至少为一。实二次域有两个实嵌入，单位对数空间维数为一，故秩又最多为一。二者结合，单位秩恰为一。这还没有单独证明 $2+\sqrt3$ 是基本单位，只证明单位自由部分为一阶自由阿贝尔群。
+
+</div>
+
+<div data-mb-solution="ch71-ex05-answer" data-mb-for="ch71-ex05">
+
+**解。** $v_1,v_2$ 是 $\mathbb R^2$ 的一组实基。任取 $\lambda\in\Lambda$，写成 $a v_1+b v_2$，将 $a,b$ 的整数部分减去，即可得到同一陪集中且落在
+$$
+ \{t v_1+s v_2:0\le t,s<1\}
+$$
+内的一个 $\Lambda$ 元素。该平行体有界，离散加法子群在有界集合中点数有限：若有无穷多个点，可在有界集合中抽出收敛子列，使不同点的差非零且趋于零，与零点处离散性矛盾。因此商群有限。设其阶为 $m$，则 $\Lambda$ 包含 $\mathbb Z v_1+\mathbb Z v_2$，并包含于 $(1/m)(\mathbb Z v_1+\mathbb Z v_2)$，后者为秩二自由阿贝尔群。夹在两者之间的群因此是秩二自由阿贝尔群。
+
+</div>
+
+## 第七十二章题解
+
+<div data-mb-solution="ch72-ex01-answer" data-mb-for="ch72-ex01">
+
+**解。** 数域次数 $N=r_1+2r_2=2+4=6$，选定的实嵌入与复嵌入代表个数 $s=r_1+r_2=4$。Dirichlet 单位定理给出单位自由秩 $s-1=3$。使用权重 $1,1,2,2$ 后，一个目标向量为 $(t_1,t_2,t_3,t_4)$，满足
+$$
+ t_1+t_2+t_3+t_4=0 .
+$$
+这里权重已经包含于对数坐标的定义中，不应在这个线性方程中再次乘二。
+
+</div>
+
+<div data-mb-solution="ch72-ex02-answer" data-mb-for="ch72-ex02">
+
+**解。** 该坐标权重为二，而总次数四、$C=3$。代入 (72.4) 得
+$$
+ t_i-2\log3\le\ell_i(\alpha_t)\le t_i+2\log3,
+$$
+故上下偏差都至多 $2\log3$。由所有坐标上界求和并利用 $\sum_i t_i=0$，非零代数整数范数绝对值满足
+$$
+ 1\le|\operatorname{Norm}(\alpha_t)|\le C^N=3^4=81.
+$$
+这个上界不随目标向量改变，是后续有限主理想论证成立的原因。
+
+</div>
+
+<div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
+
+**解。** 若整理想 $\mathfrak a$ 的指数为五，则有限加法群 $A/\mathfrak a$ 的阶为五，因此五倍任何元素都为零，即 $5A\subseteq\mathfrak a$。所以每个这类理想是有限环 $A/5A$ 的某个子群的原像。因为 $A$ 是有限秩自由整数模，$A/5A$ 有限，其子群个数有限，从而这样的理想也只有有限个。
+
+若 $(\alpha)=(\beta)$ 且两生成元非零，则存在 $a,b\in A$ 使 $\alpha=a\beta$ 与 $\beta=b\alpha$，合并可得 $\alpha=ab\alpha$。因为在数域这个整环中 $\alpha\ne0$，所以 $ab=1$。故 $a=\alpha/\beta$ 是 $\mathcal O_K$ 的单位。这个论证不要求数域为唯一分解整环。
+
+</div>
+
+<div data-mb-solution="ch72-ex04-answer" data-mb-for="ch72-ex04">
+
+**解。** 删除第三行，所得行列式为 $ad-bc$，所以真实调节子为 $|ad-bc|$。总嵌入代表数 $s=3$，故欧氏格协体积为 $\sqrt3\,|ad-bc|$。在原对数基下，新两个单位的坐标分别为 $(2,1)$ 与 $(0,3)$，变换矩阵
+$$
+ T=\begin{pmatrix}2&0\\1&3\end{pmatrix}.
+$$
+其行列式为六，故生成的子格指数为六，新组单位的删行子式绝对值为 $6|ad-bc|$。它是六倍真实调节子，而不改变原数域的不变量。
+
+</div>
+
+<div data-mb-solution="ch72-ex05-answer" data-mb-for="ch72-ex05">
+
+**解。** 虚二次域的嵌入代表数 $s=1$，故单位自由秩为零，调节子为零阶空行列式的一，即 $R_K=1$。对 $\mathbb Q(\sqrt2)$，上一节已经证明基本单位为 $u=1+\sqrt2$，它的对数矩阵有两行，分别为 $\log u$ 与 $-\log u$，故 $R_K=\log u$。全部单位为 $\pm u^k$，而 $u>0$、$\operatorname{Norm}(u)=-1$，所以在当前实嵌入中取正且范数为一的单位只能是 $u^{2k}$。其对数格为 $\ell(u)$ 的偶数倍，故子格指数为二，对应计算出的行列式是 $2\log(1+\sqrt2)$。
+
+</div>
+
+## 第七十三章题解
+
+<div data-mb-solution="ch73-ex01-answer" data-mb-for="ch73-ex01">
+
+**解。** 完全实三次域有 $r_1=3,r_2=0$，代入 (73.3) 得
+$$
+ \operatorname{vol}(B_T)=\frac{2^3T^3}{3!}=\frac43 T^3.
+$$
+Minkowski 类数界为 $M_K=\frac{3!}{3^3}\sqrt{|D_K|}=\frac29\sqrt{|D_K|}$。对于一个实嵌入、一对复嵌入的情形，$r_1=1,r_2=1$，凸体体积为
+$$
+ 2\left(\frac\pi2\right)\frac{T^3}{3!}
+ =\frac\pi6T^3,
+$$
+类数界为 $\frac4\pi\frac{3!}{3^3}\sqrt{|D_K|}=\frac8{9\pi}\sqrt{|D_K|}$。注意不同签名中的复坐标面积元不同，所以尽管数域次数相同，公式中的常数不同。
+
+</div>
+
+<div data-mb-solution="ch73-ex02-answer" data-mb-for="ch73-ex02">
+
+**解。** $K=\mathbb Q(i)$ 的实际整基为 $1,i$，判别式 $D_K=-4$；次数二，$r_2=1$。故
+$$
+ M_K=\frac4\pi\frac{2!}{2^2}\sqrt4=\frac4\pi<2.
+$$
+由 Minkowski 类数界，每个理想类都有范数小于二的非零整理想代表。整理想范数为正整数，因此该代表的范数只能是一，故代表理想为整个整数环。所有理想类均平凡，于是类数一。
+
+</div>
+
+<div data-mb-solution="ch73-ex03-answer" data-mb-for="ch73-ex03">
+
+**解。** 按 Minkowski 界，每个类都有 $\mathcal N(\mathfrak b)\le M_K<5$ 的整理想代表。当该理想不为单位理想时，其范数只能为二、三或四。将其分解为素理想之积，任何出现的素理想范数均不大于 $\mathcal N(\mathfrak b)$，所以类群由这些范数的素理想类生成。若素理想范数为四，则它的剩余域有四个元素，因四是 $2^2$，该素理想必位于有理素数二上方，剩余次数为二。它可能在二处分歧也可能不分歧，仅凭剩余域大小不能确定分歧指数。
+
+</div>
+
+<div data-mb-solution="ch73-ex04-answer" data-mb-for="ch73-ex04">
+
+**解。** 虚二次域 $K$ 的 Minkowski 界为 $2\sqrt{24}/\pi$，介于三和四之间，故只需范数二和三的素理想类生成。因为二、三整除判别式，均在该域全分歧，记对应唯一素理想为 $\mathfrak p_2,\mathfrak p_3$，得到 $(2)=\mathfrak p_2^2$、$(3)=\mathfrak p_3^2$。又
+$$
+ (\sqrt{-6})^2=(6)=\mathfrak p_2^2\mathfrak p_3^2.
+$$
+由素理想分解唯一性，$(\sqrt{-6})=\mathfrak p_2\mathfrak p_3$。因此这两个理想的类互逆，且 $[\mathfrak p_2]^2=1$，所以类群的阶至多二。若 $\mathfrak p_2$ 为主理想，则由于 $\mathcal O_K=\mathbb Z[\sqrt{-6}]$，其生成元 $a+b\sqrt{-6}$ 必有范数二，即 $a^2+6b^2=2$。若 $b\ne0$ 左边至少六，若 $b=0$ 则 $a^2=2$ 无整数解。故 $[\mathfrak p_2]$ 非平凡，类数恰为二。
+
+</div>
+
+<div data-mb-solution="ch73-ex05-answer" data-mb-for="ch73-ex05">
+
+**解。** 因 $\alpha\in\mathfrak a$，$(\alpha)\subseteq\mathfrak a$，于是与可逆的分式理想 $\mathfrak a^{-1}$ 相乘，得到非零整理想 $\mathfrak b=(\alpha)\mathfrak a^{-1}\subseteq A$。因为 $\alpha$ 的嵌入向量属于加权凸体 $B_T$，所有 $N$ 个嵌入绝对值（每个复代表绝对值列两次）的和不超过 $T$，而乘积为范数绝对值。所以由算术—几何平均不等式，
+$$
+ |\operatorname{Norm}(\alpha)|\le(T/N)^N.
+$$
+再用范数乘法性得 $\mathcal N(\mathfrak b)=|\operatorname{Norm}(\alpha)|/\mathcal N(\mathfrak a)$，从而得到题设上界。由于 $(\alpha)$ 的理想类平凡，该代表的理想类为 $[\mathfrak a]^{-1}$。
+
+</div>
+
+## 第七十四章题解
+
+<div data-mb-solution="ch74-ex01-answer" data-mb-for="ch74-ex01">
+
+**解。** $\mathbb Q$ 的整数环为 $\mathbb Z$，唯一实嵌入，$s_0=N=1$，所以 $\mathcal H=\{0\}$、$P=\{0\}$。对非零实数 $y$，$t=\log|y|$、$q=0$，故
+$$
+ S_T=[-T,T]\setminus\{0\}.
+$$
+其整数格点数为 $2\lfloor T\rfloor$，由于单位群为 $\{1,-1\}$，每个轨道含两个代表，因此轨道数为 $\lfloor T\rfloor$。取参考理想 $\mathfrak a=\mathbb Z$，$\mathcal N(\mathfrak a)=1$，得到范数不超过 $X$ 的整理想数 $\lfloor X\rfloor=X+O(1)$，与公式常数 $2/(2\cdot1)=1$ 吻合（$h_K=R_K=|D_K|=1$）。
+
+</div>
+
+<div data-mb-solution="ch74-ex02-answer" data-mb-for="ch74-ex02">
+
+**解。** 虚二次域有一个复嵌入代表，所以 $s_0=1,N=2,w_1=2$。对非零复坐标 $z$，有 $x_1=t=2\log|z|$，而 $q=x_1-\frac{t}{2}w_1=0$。故对数基本域只有零向量，区域条件为 $z\ne0$ 且 $2\log|z|\le\log T$，即
+$$
+ S_T=\{z\in\mathbb C:0<|z|\le\sqrt T\}.
+$$
+其面积为 $\pi T$，删去原点不影响面积。因为单位对数格的秩为零，所有单位都是单位根（没有额外自由方向），调节子的空行列式为一。所以轨道计数只需除以单位根数 $w_K$，而无须再消除自由单位方向。
+
+</div>
+
+<div data-mb-solution="ch74-ex03-answer" data-mb-for="ch74-ex03">
+
+**解。** 实二次域 $\mathbb Q(\sqrt2)$ 有 $r_1=2,r_2=0,D_K=8$，单位根数为二，调节子 $R_K=\log(1+\sqrt2)$。类数一也可由 Minkowski 类数界 $\sqrt8/2=\sqrt2<2$ 得到。代入解析类数公式，
+$$
+ \lim_{u\downarrow1}(u-1)\zeta_K(u)
+ =\frac{4\log(1+\sqrt2)}{2\sqrt8}
+ =\frac{\log(1+\sqrt2)}{\sqrt2}.
+$$
+这里调节子必须使用基本单位而不是基本单位的平方，否则所得常数会被错误放大一倍。
+
+</div>
+
+<div data-mb-solution="ch74-ex04-answer" data-mb-for="ch74-ex04">
+
+**解。** 类群的阶 $h_K$ 为有限整数。因为每个类的计数都有相同主项，将这些有限个渐近式相加得
+$$
+ A_K(X)=\sum_C A_C(X)=h_KcX+o(X).
+$$
+对于指定类 $C$，有
+$$
+ \frac{A_C(X)}{A_K(X)}
+ =\frac{c+o(1)}{h_Kc+o(1)}
+ \longrightarrow\frac1{h_K}.
+$$
+这里 $c>0$ 保证分母极限非零。这个结论仅说明按范数截断后的渐近比例，不是某个具体范数上的各类理想个数一定相同。
+
+</div>
+
+<div data-mb-solution="ch74-ex05-answer" data-mb-for="ch74-ex05">
+
+**解。** 对实数 $u>1$，使用理想计数积分表达式，
+$$
+ \zeta_K(u)=u\int_1^\infty A_K(x)x^{-u-1}\,dx
+           =\frac{\kappa u}{u-1}+
+              u\int_1^\infty E(x)x^{-u-1}\,dx .
+$$
+因为 $|E(x)|\le Cx^\theta$（适当扩大 $C$ 使其对 $x\ge1$ 成立），余项积分绝对值至多
+$$
+ Cu\int_1^\infty x^{\theta-u-1}\,dx
+ =\frac{Cu}{u-\theta}.
+$$
+固定 $\theta<1$，该界在 $u\downarrow1$ 时有界，所以得到题设的 $O(1)$ 结论。相比之下，仅知道 $E(x)=o(x)$ 只能普遍保证余项是 $o(1/(u-1))$，足以识别 $(u-1)\zeta_K(u)$ 的极限，却不必有界。更强的幂次误差因此提供了更精确的实轴奇点控制，但这里仍未凭此单独声称全复平面的解析延拓。
+
+</div>
+
+## 第七十五章题解
+
+<div data-mb-solution="ch75-ex01-answer" data-mb-for="ch75-ex01">
+
+**解。** 模七单位群除以正负一后有三个陪集 $\{1,6\},\{2,5\},\{3,4\}$，对应奇数代表分别为一、五、三。因此非恒等陪集单位为
+$$
+ \epsilon_3=\zeta_7^{-1}(1+\zeta_7+\zeta_7^2),\qquad
+ \epsilon_5=\zeta_7^{-2}(1+\zeta_7+\zeta_7^2+\zeta_7^3+\zeta_7^4).
+$$
+它们均为代数整数单位且由相位修正保证复共轭不变，故属于实子域。对于嵌入 $\sigma_b$，单位根乘因子的绝对值为一，于是
+$$
+ |\sigma_b(\epsilon_a)|
+ =\frac{|1-e^{2\pi iab/7}|}{|1-e^{2\pi ib/7}|}
+ =\frac{|\sin(\pi ab/7)|}{|\sin(\pi b/7)|}.
+$$
+分母非零，因为 $b$ 为模七单位。由此才能直接计算相应实嵌入绝对值的对数。
+
+</div>
+
+<div data-mb-solution="ch75-ex02-answer" data-mb-for="ch75-ex02">
+
+**解。** 以 $a=b,b^2$ 为两列、$b,b^2$ 为删除恒等后的两行，则差矩阵为
+$$
+ \begin{pmatrix}
+ C-B&A-B\\
+ A-C&B-C
+ \end{pmatrix}.
+$$
+行列式为
+$$
+ -(B-C)^2-(A-B)(A-C)
+ =-(A^2+B^2+C^2-AB-AC-BC).
+$$
+令 $\omega=e^{2\pi i/3}$，两个非平凡特征标在 $b$ 上的值为 $\omega,\omega^2$，故两个 Fourier 系数的乘积为
+$$
+ (A+B\omega+C\omega^2)(A+B\omega^2+C\omega)
+ =A^2+B^2+C^2-AB-AC-BC
+$$
+（利用 $\omega+\omega^2=-1,\omega^3=1$）。因此差矩阵行列式恰相差一个负号，绝对值与引理吻合。
+
+</div>
+
+<div data-mb-solution="ch75-ex03-answer" data-mb-for="ch75-ex03">
+
+**解。** 展开并交换有限求和，
+$$
+ \begin{aligned}
+ \sum_{k=0}^{p-1}|T_\chi(k)|^2
+ &=\sum_{a,b=1}^{p-1}\chi(a)\overline{\chi(b)}
+                    \sum_{k=0}^{p-1}\zeta^{(a-b)k}\\
+ &=p\sum_{a=1}^{p-1}|\chi(a)|^2=p(p-1).
+ \end{aligned}
+$$
+内部几何和在 $a=b$ 时为 $p$，否则为零。另由 (75.5)，当 $k=0$ 时 $T_\chi(0)=0$；其他 $p-1$ 个 $k$ 的值模长都等于 $|\tau(\chi)|$，因为 $\chi(k)$ 是单位根。于是 $(p-1)|\tau(\chi)|^2=p(p-1)$，故 $|\tau(\chi)|^2=p>0$，Gauss 和必不为零。
+
+</div>
+
+<div data-mb-solution="ch75-ex04-answer" data-mb-for="ch75-ex04">
+
+**解。** 因 $\chi(-1)=1$，模 $p$ 换元将 $T_\chi(-k)$ 变为 $\overline{\chi(-1)}T_\chi(k)=T_\chi(k)$。所以余弦的两个指数和取平均后仍等于同一个 Gauss 加权和，使得 (75.7) 可与 $L(1,\bar\chi)$ 匹配。对于奇特征标，由 $g(p-a)=g(a)$、$\chi(p-a)=-\chi(a)$，每对正负指数的贡献相消，故
+$$
+ \sum_{a=1}^{p-1}\chi(a)g(a)=0 .
+$$
+这些奇特征标并不是 $U(p)/\{\pm1\}$ 的特征标，因为它们在被取商的二阶子群上非平凡。完全实子域的嵌入由正负配对后的群编号，所以其对数 Fourier 分解只使用偶特征标，不能额外包含这些恒为零的奇 Fourier 系数，否则会错误地得出对数行列式为零。
+
+</div>
+
+<div data-mb-solution="ch75-ex05-answer" data-mb-for="ch75-ex05">
+
+**解。** 非平凡特征标在完整模 $p$ 单位群上的和为零，且在模 $p$ 的非单位处取零。因此其作为整数函数每个长度 $p$ 的周期和均为零。任意部分和可以分解成完整周期与一个长度小于 $p$ 的剩余段，故绝对值不超过 $p-1$。对实数 $u\ge1$，从某个索引 $M$ 开始的部分和同样有统一界（至多两个前缀界之和）。用离散部分求和，对单调趋于零的权重 $k^{-u}$，可把该尾和绝对值控制在 $2(p-1)M^{-u}$ 乘一个固定常数以下，因而为 $O(1/M)$，常数与 $u\ge1$ 无关。有限的前 $M-1$ 项在 $u\downarrow1$ 时连续趋于原值，远端尾和则可通过增大 $M$ 一致地缩小。因此 $\lim_{u\downarrow1}L(u,\chi)=\sum_{k\ge1}\chi(k)/k=L(1,\chi)$。
+
+</div>
+
+## 第七十六章题解
+
+<div data-mb-solution="ch76-ex01-answer" data-mb-for="ch76-ex01">
+
+**解。** $\Phi_5(\zeta)=1+\zeta+\zeta^2+\zeta^3+\zeta^4=0$。除以 $\zeta^2$ 并令 $\eta=\zeta+\zeta^{-1}$，得
+$$
+ (\zeta^2+\zeta^{-2})+(\zeta+\zeta^{-1})+1
+ =(\eta^2-2)+\eta+1=0,
+$$
+即 $\eta^2+\eta-1=0$。由于 $\eta=2\cos(2\pi/5)>0$，故 $\eta=(-1+\sqrt5)/2$。奇数代表三对应的圆分单位为 $\epsilon_3=\zeta^{-1}(1+\zeta+\zeta^2)=1+\eta=(1+\sqrt5)/2$。该实二次域判别式五，Minkowski 类数界 $\sqrt5/2<2$，故类数一。由素数实圆分单位指数公式，$\langle-1,\epsilon_3\rangle$ 在整个单位群中的指数为一，故 $\epsilon_3$ 生成全部自由单位部分。
+
+</div>
+
+<div data-mb-solution="ch76-ex02-answer" data-mb-for="ch76-ex02">
+
+**解。** 由 (76.8)，候选单位对数行列式满足 $R_{\mathrm{cyc}}=h_F R_F$。给定 $R_{\mathrm{cyc}}=A$ 且 $h_F=3$，真实调节子为
+$$
+ R_F=A/3.
+$$
+圆分单位子群的指数恰为三，所以它是全单位群的真子群，并没有生成全部自由单位。不过 $A>0$ 确保这些单位的对数向量线性无关，其自由秩已与全单位群相同；缺失只体现在有限指数上。
+
+</div>
+
+<div data-mb-solution="ch76-ex03-answer" data-mb-for="ch76-ex03">
+
+**解。** $p=7$ 的最大实子域次数三且判别式 $7^2$。Minkowski 界为 $3!7/3^3=14/9<2$，故类数一。令 $\zeta=\zeta_7$，奇数代表三、五给出
+$$
+ \epsilon_3=\zeta^{-1}(1+\zeta+\zeta^2),\quad
+ \epsilon_5=\zeta^{-2}(1+\zeta+\zeta^2+\zeta^3+\zeta^4).
+$$
+由指数公式，它们是一组基本单位。偶特征标群为三阶，其两个非平凡特征标 $\chi,\bar\chi$ 互相共轭，故根据 (76.5)
+$$
+ L(1,\chi)L(1,\bar\chi)=\frac{4R_F}{7},
+ \qquad
+ R_F=\frac74|L(1,\chi)|^2.
+$$
+最后一步利用实轴极限仍保持共轭关系。
+
+</div>
+
+<div data-mb-solution="ch76-ex04-answer" data-mb-for="ch76-ex04">
+
+**解。** 最大实子域次数五，判别式 $11^4$，故 Minkowski 界 $120\cdot121/3125$ 介于四和五之间。类群由范数二、三、四的素理想类生成。这些范数只有可能位于有理素数二（次数一或二）及三（次数一）上方，故只需查看二、三的分解。对于二，$2^5=32\equiv-1\pmod{11}$，而二本身不等于正负一；因商群 $U(11)/\{\pm1\}$ 的阶为素数五，二的商群阶必为五。对于三，$3^5\equiv1\pmod{11}$，同样三不等于正负一，所以商群阶也为五。于是两素数都保持为剩余次数五的单一素理想，其范数为 $2^5,3^5$，均大于四。故没有范数二、三、四的素理想，所有类都平凡，类数一。
+
+</div>
+
+<div data-mb-solution="ch76-ex05-answer" data-mb-for="ch76-ex05">
+
+**解。** 非平凡偶特征标的所有 $L(1,\chi)$ 都是有限值。若其中一个等于零，则有限乘积也为零；根据 (76.3)，这意味着 $\lim_{u\downarrow1}(u-1)\zeta_F(u)=0$。然而解析类数极限 (76.4) 给出同一量
+$$
+ 2^{h-1}h_F R_F/p^{(h-1)/2}>0,
+$$
+因为类数为正整数，而调节子 $R_F>0$ 已通过一般 Dirichlet 单位定理确定。这形成矛盾。整个反证只使用理想计数、一般单位定理以及全部偶 L 因子的分解，而不使用当前显式圆分单位的任何独立性假设。恰是非消失结论随后使 (75.9) 的候选对数行列式严格为正，从而证明圆分单位满秩。
+
+</div>

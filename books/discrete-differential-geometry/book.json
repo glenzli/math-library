@@ -219,6 +219,16 @@
       "title": "第四十一章　多边形周长固定时，面积缺失怎样量出它离圆有多远"
     },
     {
+      "id": "generic-zonotope-faces-and-central-arrangements",
+      "file": "42_generic_zonotope_faces_and_central_arrangements.md",
+      "title": "第四十二章　许多线段作 Minkowski 和以后，凸体的顶点和各维面究竟有多少"
+    },
+    {
+      "id": "rounded-zonotope-steiner-coefficients-and-gram-determinants",
+      "file": "43_rounded_zonotope_steiner_coefficients_and_gram_determinants.md",
+      "title": "第四十三章　把线段和向外加一层圆角，所有 Steiner 系数为什么都能读自生成元的 Gram 行列式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -664,6 +664,56 @@
       "title": "第一百二十八章　Hermitian Lanczos 与矩匹配"
     },
     {
+      "id": "gmres-and-krylov-residual-minimization",
+      "file": "129_gmres_and_krylov_residual_minimization.md",
+      "title": "第一百二十九章　GMRES 与 Krylov 最小残差"
+    },
+    {
+      "id": "conjugate-gradient-and-energy-minimization",
+      "file": "130_conjugate_gradient_and_energy_minimization.md",
+      "title": "第一百三十章　共轭梯度与能量最小化"
+    },
+    {
+      "id": "jacobi-and-gauss-seidel-linear-iterations",
+      "file": "131_jacobi_and_gauss_seidel_linear_iterations.md",
+      "title": "第一百三十一章　Jacobi 与 Gauss–Seidel 线性方程迭代"
+    },
+    {
+      "id": "relaxation-and-weighted-jacobi",
+      "file": "132_relaxation_and_weighted_jacobi.md",
+      "title": "第一百三十二章　加权 Jacobi 与逐坐标松弛"
+    },
+    {
+      "id": "positive-definite-preconditioning-and-spectral-equivalence",
+      "file": "133_positive_definite_preconditioning_and_spectral_equivalence.md",
+      "title": "第一百三十三章　正定预条件与谱等价"
+    },
+    {
+      "id": "preconditioned-conjugate-gradient",
+      "file": "134_preconditioned_conjugate_gradient.md",
+      "title": "第一百三十四章　预条件共轭梯度法"
+    },
+    {
+      "id": "tridiagonal-characteristic-polynomials-and-interlacing",
+      "file": "135_tridiagonal_characteristic_polynomials_and_interlacing.md",
+      "title": "第一百三十五章　三对角特征多项式与严格交错"
+    },
+    {
+      "id": "sturm-counts-and-eigenvalue-bisection",
+      "file": "136_sturm_counts_and_eigenvalue_bisection.md",
+      "title": "第一百三十六章　Sturm 计数与特征值二分"
+    },
+    {
+      "id": "householder-hessenberg-and-tridiagonal-reduction",
+      "file": "137_householder_hessenberg_and_tridiagonal_reduction.md",
+      "title": "第一百三十七章　Householder 相似约化与三对角化"
+    },
+    {
+      "id": "shifted-qr-and-exact-deflation",
+      "file": "138_shifted_qr_and_exact_deflation.md",
+      "title": "第一百三十八章　移位 QR 与精确消去"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

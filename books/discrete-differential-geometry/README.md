@@ -52,6 +52,9 @@
 40. [只沿固定法向移动多边形的边，面积的二次型为什么只有一个正方向](40_polygon_support_matrix_and_mixed_area_signature.md)
 41. [多边形周长固定时，面积缺失怎样量出它离圆有多远](41_support_fourier_isoperimetric_deficit_and_polygon_limits.md)
 
+42. [许多线段作 Minkowski 和以后，凸体的顶点和各维面究竟有多少](42_generic_zonotope_faces_and_central_arrangements.md)
+43. [把线段和向外加一层圆角，所有 Steiner 系数为什么都能读自生成元的 Gram 行列式](43_rounded_zonotope_steiner_coefficients_and_gram_determinants.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -83,3 +86,5 @@
 第三十八章以法向排序和平衡叉积证明有向边长数据的平面 Minkowski 重建；第三十九章通过支撑半空间体积导数、约束最大体积与 Brunn–Minkowski 等号建立高维多面体的存在与平移唯一性。
 
 第四十、四十一章用固定法向支撑矩阵的惯性建立混合面积不等式和切圆多边形的最优性，再由圆周支撑函数的 Fourier 展开计算等周缺失与 Hausdorff 距离界。
+
+第四十二章用一般位置中央超平面区域递推求任意维 zonotope 全部面数；第四十三章以线段挤出的 Fubini 公式推广到圆化体积，统一计算全部 Gram 行列式内在体积系数。

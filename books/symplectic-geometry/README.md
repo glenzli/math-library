@@ -54,6 +54,9 @@
 40. [把很大的 Hamilton 变换切成小段，怎样把闭合轨道变成一个有限维临界点问题](40_mixed_generating_functions_and_broken_torus_action.md)
 41. [作用量虽然没有最低点，为什么仍能强迫环面 Hamilton 变换有许多不动点](41_quadratic_at_infinity_morse_and_global_torus_arnold_bound.md)
 
+42. [两条可交换的二次 Hamilton 流，一条伸缩、另一条旋转，怎样产生奇异 Lagrange 纤维](42_focus_focus_quadratic_model_and_lagrangian_annuli.md)
+43. [把焦点–焦点环带的两侧辛拼接后，绕奇异值为什么多出一条周期](43_focus_focus_symplectic_gluing_and_period_monodromy.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -81,3 +84,5 @@
 第三十八章以近恒等环面变换的中点图识别辛性为闭一形式，算位移缩放路径之通量与小图 Hamilton 终点判据；第三十九章证明小图不动点的 Morse 计数下界、缩放路径 Conley–Zehnder 指标及局部符号。
 
 第四十、四十一章由短时混合坐标生成函数拼接可缩闭轨道的离散作用量，证明 Hessian 核对应；截断为无穷远二次型后计算相对同调与 Morse 指标平移，得平坦环面任意非退化 Hamilton 终点的可缩不动点整体下界。
+
+第四十二章构造焦点–焦点二次对易Hamilton模型，算出环带辛坐标与对数通过时间；第四十三章以保持辛形式的显式领圈拼接得到捏点环面、周期格剪切和局部对数作用。

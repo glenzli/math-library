@@ -1,0 +1,136 @@
+# 第八十五章　Stieltjes 的单位指数边界与倒数尺度尾部
+
+在第83章中，指数小于一时累积质量与积分部分成正比；上一章处理了指数零的边界。指数一则是另一类截然不同的边界：直接比较原累积质量的首项会失败，因为主要贡献可以来自远大于当前尺度的质量。正确的对象是以 $1/s$ 加权的右尾。本章通过倒数尺度把这个右尾变为新累积质量，再调用已经证明的零指数反演。
+
+## 85.1 倒数尺度变换
+
+继续设正测度 $\rho\ne0$、$\int(1+s)^{-1}d\rho(s)<\infty$，令 $I(x)=\int x/(x+s)d\rho(s)$。定义倒数尺度 $u=1/s$ 上的正测度 $\widetilde\rho$ 为 $s^{-1}d\rho(s)$ 的像，即对非负 Borel 函数 $g$，
+
+$$
+\int g(u)\,d\widetilde\rho(u)=\int g(1/s)\frac{d\rho(s)}s.
+$$
+
+虽然 $s^{-1}d\rho(s)$ 总质量可能无穷，仍满足新表示条件：
+
+$$
+\int\frac{d\widetilde\rho(u)}{1+u}
+=\int\frac{d\rho(s)}{1+s}<\infty.
+$$
+
+它的累积质量与积分部分分别为
+
+$$
+\widetilde R(z)=\widetilde\rho((0,z])=\int_{[1/z,\infty)}\frac{d\rho(s)}s,\qquad
+\widetilde I(z)=\int\frac{z}{z+u}d\widetilde\rho(u)=z I(1/z).
+$$
+
+最后一式通过直接代入 $u=1/s$ 验证：$z/(z+1/s)\cdot1/s=z/(1+zs)=1/(1/z+s)$，其积分为 $zI(1/z)$。特别定义
+
+$$
+K(x)=\int_{[x,\infty)}\frac{d\rho(s)}s,\qquad H(x)=I(x)/x,
+$$
+
+则 $\widetilde R(z)=K(1/z)$、$\widetilde I(z)=H(1/z)$。在 $x>0$ 时 $K(x)<\infty$，因为 $s\ge x$ 时 $1/s$ 受 $(1+s)^{-1}$ 的常数倍控制。
+
+## 85.2 单位指数的充要关系
+
+**定理 85.1。** 在无穷端或零端，$I$ 以指数一正则变化，当且仅当 $K$ 在同一端点最终正且慢变；此时
+
+$$
+\boxed{I(x)\sim xK(x).}
+$$
+
+**证明。** $I$ 的指数一正则变化等价于 $H(x)=I(x)/x$ 慢变。将 $x$ 变成 $1/z$，无穷端与零端互换，慢变性仍为慢变性，因为乘子 $\lambda$ 被换成 $\lambda^{-1}$。故这等价于 $\widetilde I(z)$ 在互换后的端点慢变。由第84.2节 Abel 方向及第84.3节 Tauber 方向，$\widetilde I$ 慢变当且仅当 $\widetilde R$ 最终严格正且慢变，且任一条件成立时 $\widetilde I\sim\widetilde R$。换回 $x$，得到 $I(x)/x\sim K(x)$ 以及所述充要条件。
+
+这里尾定义包含下限 $x$ 处的原子，但可验证严格尾 $K_>(x)=\int_{(x,\infty)}s^{-1}d\rho(s)$ 可替代它。若 $K$ 慢变且最终正，因 $\lambda>1$ 时
+
+$$
+K(\lambda x)\le K_>(x)\le K(x),
+$$
+
+两侧除以 $K(x)$ 均趋一，故严格尾也慢变且与 $K$ 渐近相等。反过来若 $K_>$ 慢变且最终正，则 $K_>(x)\le K(x)\le K_>(x/\lambda)$，得到同样结论。不需要事先假定 $\rho$ 无原子。
+
+## 85.3 累积质量相对于积分为小项
+
+当 $I$ 具有指数一时，另可证明
+
+$$
+\boxed{R(x)/I(x)\longrightarrow0.}
+$$
+
+沿用第83章的紧化概率 $\tau_x$，此时
+
+$$
+\int\frac2{1+y}d\tau_x(y)=I(2x)/I(x)\longrightarrow2.
+$$
+
+因为 $2-2/(1+y)=2y/(1+y)\ge y$ 对 $0\le y\le1$，便有 $\int y\,d\tau_x\to0$。由 Markov 不等式，质量集中到 $y=0$，故 $\tau_x\Rightarrow\delta_0$。原累积质量的恢复公式给
+
+$$
+R(x)/I(x)=\int\mathbf1_{[1/2,1]}(y)y^{-1}d\tau_x(y)
+\le2\tau_x([1/2,1])\longrightarrow0.
+$$
+
+同一个紧化概率和测试核在指数零时集中于右端点，在指数一时集中于左端点，内部指数则具有非退化的概率密度。该几何差别正解释为什么指数一时必须用加权尾部而不是原累积质量刻画主项。
+
+也能直接从尾部恢复公式核对比例：
+
+$$
+\frac{xK(x)}{I(x)}=\int_{[0,1]}\frac{\mathbf1_{[0,1/2]}(y)}{1-y}d\tau_x(y).
+$$
+
+在 $y=1$ 处定义右端积分函数为零。这是由原定义中 $s\ge x$ 即 $t\ge1$ 对应 $y\le1/2$，且 $x/s=1/t$、$d\nu_x=(1+t)d\eta_x$ 得到。测试函数在集中点 $y=0$ 连续，取值一，故积分趋一，与 85.2 的结论吻合。
+
+## 85.4 两个端点的例子及整个函数
+
+零端取 $d\rho(s)=\mathbf1_{(0,1)}(s)ds$。对 $0<x<1$，$R(x)=x$、$K(x)=\log(1/x)$。直接积分给
+
+$$
+I(x)=x\log(1+1/x)\sim x\log(1/x).
+$$
+
+故 $I$ 指数一而 $R/I\to0$；内部指数的常数比例无法延续到这里。
+
+无穷端取 $d\rho(s)=\mathbf1_{\{s\ge e\}}ds/[\log s]^2$。可积性由 $\int_e^\infty ds/[s(\log s)^2]=1$ 保证；当 $x\ge e$，$K(x)=1/\log x$，故 $I(x)\sim x/\log x$。与此同时 $R(x)=\int_e^x ds/(\log s)^2\sim x/(\log x)^2$：二者都趋无穷，后者函数的导数为 $(\log x)^{-2}(1-2/\log x)$，与 $R'(x)$ 之比趋一。比例 $R/I$ 也趋零。
+
+若整体完全 Bernstein 函数为 $F(x)=a+bx+I(x)$，边界时必须区分已有常数及线性项。例如在无穷端，对任意此类表示，由支配收敛
+
+$$
+I(x)/x=\int\frac{d\rho(s)}{x+s}\longrightarrow0\quad(x\to\infty),
+$$
+
+因为 $x\ge1$ 时被 $(1+s)^{-1}$ 控制。因此若 $b>0$，$F(x)\sim bx$ 自动具有指数一，这不能说明积分部分 $I$ 或尾部 $K$ 是否慢变。类似地零端 $I(x)\to0$（$0<x\le1$ 时有理核被 $(1+s)^{-1}$ 控制），若 $a>0$，则整体 $F(x)\to a$ 自动慢变。边界 Tauber 定理关注的是独立的积分部分；若拟由整体的指数推断测度，必须先排除这类自动产生边界指数的项。
+
+## 85.5 习题
+
+<div data-mb-exercise="ch85-ex01">
+
+构造倒数尺度测度 $\widetilde\rho$，核查其表示条件，并证明 $\widetilde R(z)=K(1/z)$、$\widetilde I(z)=zI(1/z)$。
+
+</div>
+
+<div data-mb-exercise="ch85-ex02">
+
+利用第84章定理证明单位指数与加权尾部慢变的双向等价；证明闭尾和严格尾慢变时可相互替代。
+
+</div>
+
+<div data-mb-exercise="ch85-ex03">
+
+从尺度二的变换读数直接证明单位指数下的紧化概率集中于零，并推导 $R(x)/I(x)\to0$ 及 $xK(x)/I(x)\to1$。
+
+</div>
+
+<div data-mb-exercise="ch85-ex04">
+
+分别对均匀截断 Lebesgue 密度及无穷端对数密度例子验证积分条件、求 $K$ 与 $I$ 的首项，计算 $R/I$ 极限。
+
+</div>
+
+<div data-mb-exercise="ch85-ex05">
+
+证明任一允许的测度满足 $I(x)/x\to0$ 于无穷端及 $I(x)\to0$ 于零端。构造一个整体函数 $F$ 具有边界指数一、积分部分却不是指数一的例子，并说明相似的零端指数零现象。
+
+</div>
+
+[本章习题解答](SOLUTIONS.md#第八十五章)

@@ -124,6 +124,356 @@
       "title": "第二十二章　Hilbert 值 Radon–Nikodym 导数与 L¹ 反例"
     },
     {
+      "id": "dunford-pettis-weak-compactness-and-uniform-integrability",
+      "file": "23_dunford_pettis_weak_compactness_and_uniform_integrability.md",
+      "title": "第二十三章　积分质量不集中，为什么就能取到弱极限"
+    },
+    {
+      "id": "superlinear-gauges-and-strict-convex-strong-convergence",
+      "file": "24_superlinear_gauges_and_strict_convex_strong_convergence.md",
+      "title": "第二十四章　一个凸积分怎样发现弱极限遗漏的振荡"
+    },
+    {
+      "id": "kolmogorov-riesz-and-finite-cell-averages",
+      "file": "25_kolmogorov_riesz_and_finite_cell_averages.md",
+      "title": "第二十五章　既不逃到远处也不藏进细节，才能取到强极限"
+    },
+    {
+      "id": "aubin-lions-and-time-translation-compactness",
+      "file": "26_aubin_lions_and_time_translation_compactness.md",
+      "title": "第二十六章　只在较弱空间能测时间变化，怎样取到时空强极限"
+    },
+    {
+      "id": "young-measure-compactness-and-dirac-detection",
+      "file": "27_young_measure_compactness_and_dirac_detection.md",
+      "title": "第二十七章　弱极限看不见来回摆动，怎样把摆动记成一份概率"
+    },
+    {
+      "id": "subcritical-tests-and-concentration-defect-measures",
+      "file": "28_subcritical_tests_and_concentration_defect_measures.md",
+      "title": "第二十八章　尖峰只占越来越小的地方，为什么能量还是不会消失"
+    },
+    {
+      "id": "orlicz-modular-and-luxemburg-norm",
+      "file": "29_orlicz_modular_and_luxemburg_norm.md",
+      "title": "第二十九章　比幂次更灵活的可积性，怎样变成一个完备范数"
+    },
+    {
+      "id": "orlicz-heart-integral-duals-and-singular-parts",
+      "file": "30_orlicz_heart_integral_duals_and_singular_parts.md",
+      "title": "第三十章　积分读不全所有线性泛函时，漏掉的是什么"
+    },
+    {
+      "id": "decreasing-rearrangement-and-lorentz-spaces",
+      "file": "31_decreasing_rearrangement_and_lorentz_spaces.md",
+      "title": "第三十一章　质量一样的函数，峰值分布也许完全不同"
+    },
+    {
+      "id": "k-functional-and-real-interpolation-of-lorentz-spaces",
+      "file": "32_k_functional_and_real_interpolation_of_lorentz_spaces.md",
+      "title": "第三十二章　从可积分到有界之间，怎样用切分代价建立插值空间"
+    },
+    {
+      "id": "lorentz-holder-products-and-endpoint-pairings",
+      "file": "33_lorentz_holder_products_and_endpoint_pairings.md",
+      "title": "第三十三章　弱可积的函数怎样与另一种函数安全配对"
+    },
+    {
+      "id": "marcinkiewicz-weak-type-interpolation-and-endpoint",
+      "file": "34_marcinkiewicz_weak_type_interpolation_and_endpoint.md",
+      "title": "第三十四章　两端只得到弱估计时，中间为什么能得到强估计"
+    },
+    {
+      "id": "symmetric-decreasing-rearrangement-and-polya-szego",
+      "file": "35_symmetric_decreasing_rearrangement_and_polya_szego.md",
+      "title": "第三十五章　把峰值集中到中间，为什么梯度代价不会增加"
+    },
+    {
+      "id": "one-dimensional-talenti-comparison-for-dirichlet-problems",
+      "file": "36_one_dimensional_talenti_comparison_for_dirichlet_problems.md",
+      "title": "第三十六章　给定同样的载荷分布，怎样比较整个 Dirichlet 解"
+    },
+    {
+      "id": "convolution-rearrangement-and-oneil-inequality",
+      "file": "37_convolution_rearrangement_and_oneil_inequality.md",
+      "title": "第三十七章　卷积之后最大的那些值，怎样由两个原函数控制"
+    },
+    {
+      "id": "riesz-potentials-and-sharp-lorentz-endpoints",
+      "file": "38_riesz_potentials_and_sharp_lorentz_endpoints.md",
+      "title": "第三十八章　分数积分提高多少可积性，两个临界指数又为何特殊"
+    },
+    {
+      "id": "dyadic-relative-measure-differentiation",
+      "file": "39_dyadic_relative_measure_differentiation.md",
+      "title": "第三十九章　二进分割怎样读出一份测度相对于另一份的密度"
+    },
+    {
+      "id": "dyadic-uniform-integrability-and-partition-entropy",
+      "file": "40_dyadic_uniform_integrability_and_partition_entropy.md",
+      "title": "第四十章　比值的质量不在极限中消失：一致可积与分割相对熵"
+    },
+    {
+      "id": "weighted-hardy-averages-sharp-norms-and-endpoints",
+      "file": "41_weighted_hardy_averages_sharp_norms_and_endpoints.md",
+      "title": "第四十一章　Hardy 区间平均：幂权何时允许平均，以及最优常数"
+    },
+    {
+      "id": "dilation-averages-logarithmic-convolution-and-sharp-norms",
+      "file": "42_dilation_averages_logarithmic_convolution_and_sharp_norms.md",
+      "title": "第四十二章　换到对数坐标：尺度平均的精确范数"
+    },
+    {
+      "id": "weak-convergence-portmanteau-and-distribution-functions",
+      "file": "43_weak_convergence_portmanteau_and_distribution_functions.md",
+      "title": "第四十三章　测度弱收敛时，哪些集合的质量能直接取极限"
+    },
+    {
+      "id": "tightness-helly-selection-and-bounded-lipschitz-metric",
+      "file": "44_tightness_helly_selection_and_bounded_lipschitz_metric.md",
+      "title": "第四十四章　不让质量逃到无穷远，怎样抽出分布的弱极限"
+    },
+    {
+      "id": "quantile-coupling-and-one-dimensional-transport",
+      "file": "45_quantile_coupling_and_one_dimensional_transport.md",
+      "title": "第四十五章　用同一个均匀变量耦合分布：分位函数与实线搬运"
+    },
+    {
+      "id": "quantile-lp-convergence-and-moment-tails",
+      "file": "46_quantile_lp_convergence_and_moment_tails.md",
+      "title": "第四十六章　弱收敛何时保得住矩：分位函数的 $L^p$ 收敛"
+    },
+    {
+      "id": "total-variation-scheffe-and-maximal-coupling",
+      "file": "47_total_variation_scheffe_and_maximal_coupling.md",
+      "title": "第四十七章　全变差、Scheffé 引理与最大耦合"
+    },
+    {
+      "id": "hellinger-relative-entropy-and-pinsker-comparisons",
+      "file": "48_hellinger_relative_entropy_and_pinsker_comparisons.md",
+      "title": "第四十八章　Hellinger 距离、相对熵与 Pinsker 不等式"
+    },
+    {
+      "id": "banach-indicatrix-and-level-crossing-variation",
+      "file": "49_banach_indicatrix_and_level_crossing_variation.md",
+      "title": "第四十九章　Banach 层数公式：数穿过的高度就能求总变差"
+    },
+    {
+      "id": "weighted-area-formula-and-banach-zarecki",
+      "file": "50_weighted_area_formula_and_banach_zarecki.md",
+      "title": "第五十章　一维带权面积公式与 Banach–Zarecki 判据"
+    },
+    {
+      "id": "stieltjes-product-rules-and-common-jumps",
+      "file": "51_stieltjes_product_rules_and_common_jumps.md",
+      "title": "第五十一章　Stieltjes 乘积法则：两个跳跃同时发生时怎样记账"
+    },
+    {
+      "id": "bounded-variation-chain-rule-and-diffuse-parts",
+      "file": "52_bounded_variation_chain_rule_and_diffuse_parts.md",
+      "title": "第五十二章　BV 链式法则：连续变化乘导数，跳跃取真实差值"
+    },
+    {
+      "id": "henstock-kurzweil-gauges-and-tagged-partitions",
+      "file": "53_henstock_kurzweil_gauges_and_tagged_partitions.md",
+      "title": "第五十三章　Henstock–Kurzweil 积分与逐点网径"
+    },
+    {
+      "id": "gauge-fundamental-theorem-and-lebesgue-comparison",
+      "file": "54_gauge_fundamental_theorem_and_lebesgue_comparison.md",
+      "title": "第五十四章　逐点导数的积分与 Lebesgue 比较"
+    },
+    {
+      "id": "vitali-interval-selection-and-fine-covering",
+      "file": "55_vitali_interval_selection_and_fine_covering.md",
+      "title": "第五十五章　区间的 Vitali 选择与精细覆盖"
+    },
+    {
+      "id": "uncentered-interval-maximal-and-lebesgue-points",
+      "file": "56_uncentered_interval_maximal_and_lebesgue_points.md",
+      "title": "第五十六章　非中心区间极大函数与 Lebesgue 点"
+    },
+    {
+      "id": "caratheodory-extension-from-algebra-premeasures",
+      "file": "57_caratheodory_extension_from_algebra_premeasures.md",
+      "title": "第五十七章　集合代数上的前测度与扩张唯一性"
+    },
+    {
+      "id": "consistent-finite-cylinders-and-infinite-product-measures",
+      "file": "58_consistent_finite_cylinders_and_infinite_product_measures.md",
+      "title": "第五十八章　一致有限柱集与无穷有限字母乘积测度"
+    },
+    {
+      "id": "measure-completion-and-products-of-complete-spaces",
+      "file": "59_measure_completion_and_products_of_complete_spaces.md",
+      "title": "第五十九章　测度完备化与完备因子的乘积"
+    },
+    {
+      "id": "completed-product-sections-and-fubini-versions",
+      "file": "60_completed_product_sections_and_fubini_versions.md",
+      "title": "第六十章　完备乘积的截面与 Fubini 可测版本"
+    },
+    {
+      "id": "sigma-finite-vitali-and-integral-tightness",
+      "file": "61_sigma_finite_vitali_and_integral_tightness.md",
+      "title": "第六十一章　σ 有限空间的 Vitali 定理与积分紧性"
+    },
+    {
+      "id": "sigma-finite-dunford-pettis-sequential-criterion",
+      "file": "62_sigma_finite_dunford_pettis_sequential_criterion.md",
+      "title": "第六十二章　σ 有限空间的 Dunford–Pettis 子列判据"
+    },
+    {
+      "id": "chacon-biting-lemma-and-concentration-truncation",
+      "file": "63_chacon_biting_lemma_and_concentration_truncation.md",
+      "title": "第六十三章　Chacon 咬截引理与集中质量的截断"
+    },
+    {
+      "id": "brezis-lieb-integral-splitting-and-norm-defects",
+      "file": "64_brezis_lieb_integral_splitting_and_norm_defects.md",
+      "title": "第六十四章　Brezis–Lieb 积分分裂与范数缺陷"
+    },
+    {
+      "id": "nonatomic-measure-divisibility-and-dyadic-uniform-variable",
+      "file": "65_nonatomic_measure_divisibility_and_dyadic_uniform_variable.md",
+      "title": "第六十五章　无原子测度的精确分割与二进均匀变量"
+    },
+    {
+      "id": "lyapunov-convex-range-and-finite-purification",
+      "file": "66_lyapunov_convex_range_and_finite_purification.md",
+      "title": "第六十六章　Lyapunov 凸值域与有限混合的纯化"
+    },
+    {
+      "id": "bathtub-selection-and-vector-measure-support-functions",
+      "file": "67_bathtub_selection_and_vector_measure_support_functions.md",
+      "title": "第六十七章　阈值最优选取与向量测度的支撑函数"
+    },
+    {
+      "id": "integrated-upper-tails-stop-loss-and-convex-order",
+      "file": "68_integrated_upper_tails_stop_loss_and_convex_order.md",
+      "title": "第六十八章　上尾积分、止损变换与凸序"
+    },
+    {
+      "id": "finite-convex-order-and-martingale-coupling",
+      "file": "69_finite_convex_order_and_martingale_coupling.md",
+      "title": "第六十九章　有限凸序与鞅耦合的分离证明"
+    },
+    {
+      "id": "bounded-strassen-martingale-coupling-by-discretization",
+      "file": "70_bounded_strassen_martingale_coupling_by_discretization.md",
+      "title": "第七十章　有界实分布的 Strassen 鞅耦合：从有限网格到弱极限"
+    },
+    {
+      "id": "finite-source-integrable-target-martingale-allocation",
+      "file": "71_finite_source_integrable_target_martingale_allocation.md",
+      "title": "第七十一章　有限源与可积目标的鞅分配"
+    },
+    {
+      "id": "integrable-strassen-martingale-coupling-and-moment-tails",
+      "file": "72_integrable_strassen_martingale_coupling_and_moment_tails.md",
+      "title": "第七十二章　可积实分布的 Strassen 定理与一阶矩尾控制"
+    },
+    {
+      "id": "finite-stochastic-order-and-monotone-coupling-via-flow",
+      "file": "73_finite_stochastic_order_and_monotone_coupling_via_flow.md",
+      "title": "第七十三章　有限偏序集上的随机序与最大流单调耦合"
+    },
+    {
+      "id": "multivariate-stochastic-order-monotone-grid-and-weak-limits",
+      "file": "74_multivariate_stochastic_order_monotone_grid_and_weak_limits.md",
+      "title": "第七十四章　多维随机序的单调网格与弱极限耦合"
+    },
+    {
+      "id": "finite-kantorovich-transport-duality",
+      "file": "75_finite_kantorovich_transport_duality.md",
+      "title": "第七十五章　有限最优运输的 Kantorovich 对偶"
+    },
+    {
+      "id": "compact-metric-wasserstein-lipschitz-duality",
+      "file": "76_compact_metric_wasserstein_lipschitz_duality.md",
+      "title": "第七十六章　紧度量空间的 Wasserstein 距离与 Lipschitz 对偶"
+    },
+    {
+      "id": "polish-wasserstein-duality-via-integrable-quantization",
+      "file": "77_polish_wasserstein_duality_via_integrable_quantization.md",
+      "title": "第七十七章　Polish 空间的可积离散化与 Wasserstein 对偶"
+    },
+    {
+      "id": "wasserstein-convergence-moment-tightness-and-lipschitz-tests",
+      "file": "78_wasserstein_convergence_moment_tightness_and_lipschitz_tests.md",
+      "title": "第七十八章　Wasserstein 收敛、一阶矩尾与一致 Lipschitz 测试"
+    },
+    {
+      "id": "polish-wasserstein-p-and-gluing-by-partitions",
+      "file": "79_polish_wasserstein_p_and_gluing_by_partitions.md",
+      "title": "第七十九章　Polish 空间的 Wasserstein-p 距离与划分黏合"
+    },
+    {
+      "id": "wasserstein-p-moment-convergence-and-completeness",
+      "file": "80_wasserstein_p_moment_convergence_and_completeness.md",
+      "title": "第八十章　Wasserstein-p 的矩收敛判据与完备性"
+    },
+    {
+      "id": "real-line-wasserstein-quantile-optimal-transport",
+      "file": "81_real_line_wasserstein_quantile_optimal_transport.md",
+      "title": "第八十一章　实线上的 Wasserstein 距离与单调分位数耦合"
+    },
+    {
+      "id": "real-line-wasserstein-geodesics-and-quantile-barycenters",
+      "file": "82_real_line_wasserstein_geodesics_and_quantile_barycenters.md",
+      "title": "第八十二章　实线 Wasserstein 空间的分位数几何与重心"
+    },
+    {
+      "id": "compact-continuous-kantorovich-duality-and-potentials",
+      "file": "83_compact_continuous_kantorovich_duality_and_potentials.md",
+      "title": "第八十三章 紧空间 Kantorovich 对偶与最优传输势"
+    },
+    {
+      "id": "cyclic-monotonicity-compact-brenier-transport",
+      "file": "84_cyclic_monotonicity_compact_brenier_transport.md",
+      "title": "第八十四章 循环单调性与紧支撑 Brenier 传输"
+    },
+    {
+      "id": "empirical-wasserstein-consistency-finite-quantization",
+      "file": "85_empirical_wasserstein_consistency_finite_quantization.md",
+      "title": "第八十五章 经验测度的 Wasserstein 相合性与有限量化"
+    },
+    {
+      "id": "empirical-wasserstein-multiscale-matching-and-dimension-rates",
+      "file": "86_empirical_wasserstein_multiscale_matching_and_dimension_rates.md",
+      "title": "第八十六章 经验 Wasserstein 距离的多尺度配对与维数速率"
+    },
+    {
+      "id": "unbounded-empirical-wasserstein-annular-multiscale-moment-rates",
+      "file": "87_unbounded_empirical_wasserstein_annular_multiscale_moment_rates.md",
+      "title": "第八十七章 无界空间经验 Wasserstein 距离的环带多尺度矩界"
+    },
+    {
+      "id": "empirical-wasserstein-cost-bounded-differences-and-tail-certificates",
+      "file": "88_empirical_wasserstein_cost_bounded_differences_and_tail_certificates.md",
+      "title": "第八十八章 经验运输成本的有界差分与尾部截断证书"
+    },
+    {
+      "id": "real-empirical-wasserstein-one-bridge-limit-via-grid",
+      "file": "89_real_empirical_wasserstein_one_bridge_limit_via_grid.md",
+      "title": "第八十九章 实线上经验 Wasserstein-1 距离的 Gaussian 桥极限"
+    },
+    {
+      "id": "empirical-wasserstein-one-tail-tightness-and-moment-limits",
+      "file": "90_empirical_wasserstein_one_tail_tightness_and_moment_limits.md",
+      "title": "第九十章 经验 Wasserstein-1 的尾部紧性判据与矩渐近"
+    },
+    {
+      "id": "empirical-w1-directional-limit-against-fixed-target",
+      "file": "91_empirical_w1_directional_limit_against_fixed_target.md",
+      "title": "第九十一章 对固定目标的经验 Wasserstein-1 方向极限"
+    },
+    {
+      "id": "two-sample-w1-bridge-directional-limits-and-moments",
+      "file": "92_two_sample_w1_bridge_directional_limits_and_moments.md",
+      "title": "第九十二章 双样本 Wasserstein-1 的桥方向极限及矩渐近"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

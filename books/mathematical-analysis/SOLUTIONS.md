@@ -1398,3 +1398,4368 @@ $$
 最后一步来自在 $[0,r]$ 逐项积分几何级数再除以 $r$。当 $r\uparrow1$ 时，$(1-r)\log(1/(1-r))\to0$，可令 $u=1/(1-r)$ 后用 $\log u/u\to0$；又 $1/r\to1$，故显示的误差界趋于零。
 
 </div>
+
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解。** 积分函数 $t^2$ 的导数为 $2t$，由光滑公式 $\int_0^1 t\,d(t^2)=\int_0^1 2t^2\,dt=2/3$。按分部积分则是 $[t\cdot t^2]_0^1-\int_0^1 t^2\,dt=1-1/3=2/3$，一致。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解。** 线性分解给连续贡献 $\int_0^1t^2\,dt=1/3$，台阶贡献为 $2(1/2)^2=1/2$，合计 $5/6$。分部积分的端点项为 $3$，被减去的通常积分是
+$$
+\int_0^1 (t+2\,1_{[1/2,1]}(t))\,2t\,dt
+=\frac23+4\int_{1/2}^1t\,dt
+=\frac23+\frac32.
+$$
+因此同样得到 $3-(2/3+3/2)=5/6$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解。** $\sin t$ 在 $[0,\pi/2]$ 由 $0$ 增至 $1$，在 $[\pi/2,3\pi/2]$ 递减到 $-1$，最后回到 $0$，故按单调段相加的总变差为 $1+2+1=4$（在分割中加入两个极值点即可核对上界和取等）。由光滑公式，
+$$
+\int_0^{2\pi}\cos t\,d(\sin t)=\int_0^{2\pi}\cos^2 t\,dt=\pi.
+$$
+(20.3) 给出绝对值至多 $4\|\cos\|_\infty=4$；它是适用于所有连续测试函数的统一界，不一定对给定的 $\cos$ 精确取等。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解。** 将 $[0,1]$ 等分成 $2j+1$ 段，则 $1/2$ 总落在某段内部，网格长趋零。这一段是唯一的 $\alpha$ 增量为一的段。取它的左端点为标记，$f$ 为零，和为零；取右端点为标记，$f$ 为一，和为一。其它段的标记任取，因为它们的增量为零。由此可见两套标记分别趋不同的值，共同跳跃处没有一致连续性帮助消去这个差。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解。** 改动左端点只使第一段增量减去 $s_a$，改动右端点只使最后一段增量加上 $s_b$。对充分细的分割，这两段可分别处理；第一段的标记趋 $a$，最后一段的标记趋 $b$。故积分改变量为 $s_b f(b)-s_a f(a)$。只改一个内点时，要么该点不是分割节点而没有差，要么两侧增量得到正负相反的同一改变量，乘的两个标记值之差趋零，积分不变。只有端点处缺少另一侧的抵消。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解。** 当 $t<1/2$ 时，充分大的 $j$ 有 $t<c_j$；当 $t>1/2$ 时，则充分大时 $t>c_j$。因此仅在 $1/2$ 处没有逐点极限：随奇偶交替得到一和零。每个 $\alpha_j$ 只在 $c_j$ 有单位跳跃，故 $\int_0^1 t^2\,d\alpha_j=c_j^2\to1/4$。也可直接用定理 21.2，因为仅未收敛的那个内点是 $\alpha=1_{[1/2,1]}$ 的跳点。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解。** 每个总变差都等于一，且在 $[0,1)$ 逐点恒为零，甚至在整个内部一致收敛。选 $f\equiv1$，标记和望远镜相消，故积分恰是 $\alpha_j(1)-\alpha_j(0)=(-1)^j$，不收敛。缺的是右端点的累计值收敛；稠密的内点检测并不能替代它。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解。** 设任一子列的下标为 $j_1<j_2<\cdots$。选一个二进数 $t$，其第 $j_k$ 位对奇数 $k$ 取零、对偶数 $k$ 取一，其余位取零。这个展开有无限个零和一，不是有两种展开的二进有理数。于是 $\alpha_{j_k}(t)$ 在零与一间交替，故该子列不可能处处收敛。虽然所有值都在 $[0,1]$，但在每个深度 $j$ 的二进小区间内部，$\alpha_j$ 的常值依次交替。依次从这些小区间各选一个内点，即得变差至少为 $2^j-1$。因而没有统一总变差界，不能使用 Helly 选择定理。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解。** 对任何固定 $t>0$，当 $j$ 足够大时 $2/j<t$，所以 $\alpha_j(t)=0$；在 $0$ 也恒为零，故逐点极限是零函数。每个 $\alpha_j$ 有一个上跳和一个下跳，总变差是二，而极限总变差为零，(21.2) 因此可以严格。积分由两份台阶叠加为 $f(1/j)-f(2/j)$，连续性使它趋零，与逐点极限的积分读数相同。变差损失体现在两个异号跳跃互相靠拢，而不是每个跳跃的高度缩小。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解。** 对 $0\le t\le1$，计数给
+$$
+\alpha_j(t)=\frac{\lfloor jt+1/2\rfloor}{j}.
+$$
+在端点它分别为零和一；对每个 $t$，四舍五入的误差不超过 $1/(2j)$，故一致趋于 $t$。这些非降函数总变差均为一，从而定理 21.2 给
+$$
+\frac1j\sum_{k=1}^j f((k-\tfrac12)/j)
+=\int_0^1 f\,d\alpha_j
+\longrightarrow \int_0^1 f\,d(t)=\int_0^1 f(t)\,dt.
+$$
+这也和普通中点 Riemann 和吻合，但在这里使用的是累计读数到 Stieltjes 积分的解释。
+
+</div>
+
+## 第二十二章　Borel 导数实现与平坦截断
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1** 令 $t=x/\varepsilon$，则 $G_\varepsilon(x)=\varepsilon^n t^n\chi(t)$，故 $\|G_\varepsilon\|_\infty=\varepsilon^n\|t^n\chi(t)\|_\infty$。微分一次得 $\|G_\varepsilon'\|_\infty=\varepsilon^{n-1}\|(t^n\chi(t))'\|_\infty$。当 $n=1$ 时缩放因子是 $\varepsilon^0=1$，且在零附近 $\chi=1$，于是 $G_\varepsilon'(0)=1$ 不变。这正对应 (22.2) 只要求控制 $j<n$ 的导数。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2** 在正、负半轴，各阶导数都是某个 $1/x$ 的多项式乘 $e^{-1/x^2}$（可附固定负号）。它们以及除以 $x$ 的量都趋于零，因为指数压住任意反幂。对 $g$ 从零阶起用差商归纳，每一阶导数存在且连续、在零处等于零。若它在零附近实解析，Taylor 级数全零将推出它在一个邻域恒零，这与 $x\ne0$ 时 $g(x)\ne0$ 矛盾。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3** (22.1) 的 $\chi$ 是偶函数。若所有奇系数为零，构造中的项只有 $x^{2k}\chi(x/\varepsilon_{2k})$ 的倍数，都是偶的，逐项相加仍偶。若需要奇函数，则所有偶阶导数包括 $a_0$ 都必须为零；反之只留下奇次项，得到奇实现。必要性也由等式 $F(-x)=\pm F(x)$ 在原点逐阶微分直接得到。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4** 对固定 $n\ge1$，$n!e^{n^2y}$ 在全轴无界，乘任一固定正的缩放因子都不能形成全轴的统一小量。在 $|y|\le n$ 上，它与任意有限阶 $y$ 导数都连续有界，因此可选足够小的 $\varepsilon_n$ 吸收所有需控制的常数。对任意固定紧集，足够大的 $n$ 最终包含它，所以混合导数级数仍局部一致收敛。由实现条件对 $y$ 求导，得 $\partial_y\partial_x^n F(0,y)=n^2 n!e^{n^2y}$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5** 由 $E$ 在零点连续，使 $\|Ea\|_\infty<1$ 的邻域包含一个只限制有限坐标的基本邻域。取一个未被限制的标号 $n$，令 $a$ 只在这个坐标等于一，其余为零。所有实数倍 $t a$ 均落在该基本邻域，所以 $\|E(t a)\|_\infty=|t|\|Ea\|_\infty<1$ 对任意 $t$ 成立，迫使 $Ea$ 恒零。但按要求它的第 $n$ 阶原点导数等于一，矛盾。单纯的存在性不受影响；定理 22.1 的构造会依赖输入系数缩放支撑。
+
+</div>
+
+## 第二十三章　一维闭集 Whitney 延拓
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1** $h=1$，$t=x$，而 $A=2-1-1\cdot0=1$、$B=1-0=1$。所以
+$$
+ F(x)=1+(3x^2-2x^3)+(x^3-x^2)=1+2x^2-x^3,\qquad
+ F'(x)=4x-3x^2 .
+$$
+代入零点给 $F(0)=1,F'(0)=0$；代入一点给 $F(1)=2,F'(1)=1$。接到区间外的切线后，值与一阶导数仍配平。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2** 对不同的非负 $x,y\in E$，剩余商是 $|y^2-x^2|/|y-x|=x+y$。若不同点对的距离趋零，则它们必同时趋零：远离零的 $E$ 只有有限个孤立点，与其他点的距离都有正下界。于是这个商对距离趋零的点对统一趋零。定理给出一条在所有指定节点都水平的延拓；它不能在正半轴恰等于平方函数，因为后者在每个 $1/n$ 的导数为 $2/n$，不是零。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3** 取 $x=0,y=1/n$。给定斜率为零，剩余商却总是 $(1/n)/(1/n)=1$，无论点对有多近。因此 (23.1) 的必要条件失败。等价地，任何可微函数若同意这些取值，其沿该节点列到零的差商为一，不可能有指定的零导数。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4** 当 $\delta<d$ 时没有可用点对，故 $\omega(\delta)=0$，任何数据都可由定理延拓。对任意两点，
+$$
+ \frac{|f(y)-f(x)-g(x)(y-x)|}{|y-x|}
+   \le\frac{2\|f\|_{\infty,E}}{d}+\|g\|_{\infty,E}.
+$$
+所以右边给 $W_0$ 的上界；当 $d$ 很小而近邻函数值差未同时缩小，允许的导数界也可能变大。这与有限点上永远有解并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5** 第 $n$ 步每个保留区间长 $3^{-n}$，端点属于 Cantor 集。Cantor 阶梯的相应值域区间长 $2^{-n}$（由每保留一个三进制位就固定相应二进制位得到）。给定斜率全零，端点对的剩余商即 $(3/2)^n$，不趋零，故由必要条件不能延拓。这个反例只用闭集上的端点，不需要知道开隙里原先的阶梯画法。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 取 $w=(-1,1)/\sqrt2$，写 $x=sw+tv$。正交坐标的面积 Jacobian 的绝对值为一，故
+$$
+ \int D_v f\,\varphi\,dx
+ =\int_{\mathbb R}\int_{\mathbb R}
+   \frac{\partial}{\partial t}f(sw+tv)\,\varphi(sw+tv)\,dt\,ds
+ =-\int f(v\cdot\nabla\varphi)\,dx.
+$$
+一维绝对连续给出内层分部积分，测试函数紧支撑消掉边界项。把 $v\cdot\nabla\varphi$ 拆成两坐标导数，再以各坐标线的分部积分移回 $f$，得与 $(D_1f+D_2f)/\sqrt2$ 的测试积分相同，故几乎处处相同。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 最大值之差的绝对值至多 $\max_j|x_j-y_j|\le|x-y|$。最大项唯一时它在某邻域保持唯一，函数等于该坐标，导数是该坐标的投影。若两个或更多坐标并列最大，沿其中一个坐标的正向微小移动，函数增量为步长；沿其负向移动，另一个最高点仍在原位置，函数不变。因此该坐标上的两侧差商不同，不能可微。所有此类点都在有限个超平面 $x_j=x_k$ 的并中，故零测。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 给任意单位 $u$，找 $|u-v|\le\delta$ 的网点。由 Lipschitz，两方向函数差商的差不超过 $L\delta$；线性预测之间差不超过 $|g|\delta$。三角不等式给统一上界 $\eta+(L+|g|)\delta$。若一开始允许随所有方向分别选择有效步长，所得无穷多个步长阈值的下确界可能为零；固定有限方向表后可取阈值的最小值，再统一用 Lipschitz 补剩余方向。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** $f(t,t)=t^3/(1+t^4)$，除以 $t$ 得极限零，故该方向导数为零（单位化也一样）。沿 $y=x^3$，$f=x/2$、距离为 $|x|\sqrt{1+x^4}$，归一余项绝对值趋于 $1/2$。对固定 $x\ne0$，在 $y=0$ 的偏导是 $\lim_{y\to0}x^4/(x^6+y^2)=x^{-2}$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 两个指示函数的差只在两个端点之间取模一，故 $L^1$ 距离正好为端点差。对 $0<h<1-t$，差商是 $h^{-1}\mathbf1_{(t,t+h)}$；把 $h$ 减半后，前半段的值变成 $2/h$，后半段变成零。两个差商之差的 $L^1$ 范数恰是 $1$，不可能是 Cauchy 族，故没有导数。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 有限点集的两个不同点之间有正的最小距离，因此在小于该距离的尺度没有点对，(25.1) 的上确界为零。对每个点 $p$ 取以它为中心、彼此不相交的小球，再取等于一于 $p$ 邻域且支撑在该球内的光滑截断 $\chi_p$。函数 $\sum_{p\in E}\chi_p L_p$ 在 $p$ 邻域恰为 $L_p$，实现指定数据；它是有限个光滑函数之和。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** $g$ 恒定所以第一项为零。取 $q=(0,0),p=(1/j,0)$，则 $a(p)-L_q(p)=-1/j$，除以距离后绝对值恒为一，第二项不趋零。若 $F$ 在原点拥有给定梯度，沿这串点的导数差商应趋于一，但所有函数值都为零，差商恒为零，矛盾。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 令 $F(x)=H(x_1)$，其中 $H(s)=|s|$ 于 $|s|\ge\eta$，$H(s)=s^2/(2\eta)+\eta/2$ 于 $|s|<\eta$。在 $\pm\eta$，函数值为 $\eta$、内外导数均为相应的 $\pm1$，所以是 $C^1$。丢掉的区域是宽 $2\eta$ 的板层，其余 $n-1$ 个坐标各有长度 $2$，体积为 $2^n\eta$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 从 $x$ 移回各原块的距离不超过其直径的 $1/16$，所以 $d(x,E)$ 被 (25.3) 给出的该边长的两个正常数倍夹住。对 $Q$ 与 $P$ 同用这一结论，它们的边长就互相可比。商法则的分母至少为一；分母梯度是同点少数几个 $\nabla\eta_P$ 的和，而相交块的边长可比，各项都被 $C_n/\ell(Q)$ 控制。再用 $0\le\eta_Q\le1$，即得所求界。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 直接把 $\omega(C_nd)\le M(C_nd)^\gamma$ 代入 (25.6) 的梯度估计。对 $x_0\in E$，令 $r=|x-x_0|$，则 $d\le r,|p-x_0|\le2r$。用 (25.1) 将 $L_p(x)$ 换为 $L_{x_0}(x)$，差的绝对值至多
+$$
+ (|p-x_0|+|x-p|)\,\omega(2r)\le 3\cdot2^\gamma M r^{1+\gamma}.
+$$
+加上 (25.6) 的函数值余项，得到 $|F(x)-L_{x_0}(x)|\le C_{n,\gamma} M r^{1+\gamma}$；若 $x\in E$ 则可直接使用 (25.1)。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** 记 $d(x,A)=\inf_{a\in A}d(x,a)$。直接在 (26.1) 中代入零函数，得到 $F_+(x)=d(x,A)$、$F_-(x)=-d(x,A)$。若 $x\in\overline A$，则 $d(x,A)=0$，故上下包络都为零。任意延拓必须在两者之间，所以在闭包中无论原集合是否已闭，补值仍唯一。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** 当 $x\ge2$，旧点 $0$ 给区间 $[-x/2,x/2]$，旧点 $2$ 给区间 $[1-(x-2)/2,1+(x-2)/2]=[2-x/2,x/2]$。后者落在前者之内。因此所有可取值恰为 $[2-x/2,x/2]$：由定理 26.1，区间每点都可实现。这区间的宽度为 $x-2$，$x>2$ 时为正；而两旧点之间两束约束互相抵住，唯一值是 $x/2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** 令 $P(s)=\min(M_0,\max(m,s))$。若 $s\le t$，裁剪后的差在 $0$ 与 $t-s$ 之间，所以 $P$ 为一 Lipschitz，且在 $[m,M_0]$ 上是恒等。将这个 $P$ 分别复合到 $F_-$ 或 $F_+$ 之后，值都落在所需区间；在旧定义域上不改数据，在全空间上 Lipschitz 常数仍至多 $L$。裁剪可能改变原来的点态上下包络，但不影响它们作为延拓的有效性。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 非负性、对称性和分离点不变。对 $s,t\ge0$ 且 $s+t>0$，由于 $u^\alpha\ge u$ 对 $0\le u\le1$ 成立，
+$$
+ \left(\frac{s}{s+t}\right)^\alpha+
+ \left(\frac{t}{s+t}\right)^\alpha\ge1.
+$$
+所以 $(s+t)^\alpha\le s^\alpha+t^\alpha$；与原度量的三角不等式合起来即给新度量的三角不等式。原 $\alpha$-Hölder 界恰是度量 $d^\alpha$ 的 Lipschitz 界。于是可以用 $F_+(x)=\inf_{a\in A}(f(a)+L d(x,a)^\alpha)$，定理 26.1 保证它延拓原函数且保留同一常数。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** 当 $x<0$，第一个坐标的两个上锥候选是 $-x$ 与 $2-x$，其余每个坐标的候选是 $-x$ 与 $1-x$，所以所得 $F(x)=(-x,\dots,-x)$。因为 $F(0)=0$，欧氏距离比等于 $\sqrt m$。另一方面，每个坐标的 Lipschitz 常数都不超过一，逐坐标将差平方求和给欧氏常数至多 $\sqrt m$，故恰达到。这里的数据也有保持常数一的延拓 $x\mapsto(x,0,\dots,0)$；损失来自逐坐标上包络的特殊选择，而不来自原数据。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** 写 $y_i-p=(y_i-\bar y)+(\bar y-p)$ 并展开平方。由于 $\sum_i\lambda_i(y_i-\bar y)=0$，交叉项求和消失，余下 $\|\bar y-p\|^2+\sum_i\lambda_i\|y_i-\bar y\|^2$。另一方面，把 $y_i-y_j=(y_i-\bar y)-(y_j-\bar y)$ 代入双重和，交叉项再次消失，两项平方和各给 $\sum_i\lambda_i\|y_i-\bar y\|^2$，故得到恒等式。在复 Hilbert 空间中对交叉内积取实部即可。不能在两边将距离平方都去掉；例如在实线上取 $y_1=1,y_2=-1$、等权、$p=0$，左侧的平均普通距离为 $1$，而双重距离和的一半只有 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 两个球的半径分别为 $Lt\|x_2-x_1\|$、$L(1-t)\|x_2-x_1\|$，之和恰为输出球心距离。任何公共点 $y$ 都必须在三角不等式中取等号，同时到两中心的距离分别等于其半径。Hilbert 空间中等号迫使从 $y_1$ 经 $y$ 到 $y_2$ 的两段同向，因此 $y$ 在该线段上且距离比例是 $t:(1-t)$。唯一可能是 $(1-t)y_1+ty_2$，它确在两球中，也可由定理 27.2 继续延拓。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** 给定 $u$，记 $d=\inf_{c\in C}\|u-c\|$，取距离趋于 $d$ 的一列 $c_j\in C$。由平行四边形恒等式，
+$$
+ \|c_j-c_k\|^2=2\|u-c_j\|^2+2\|u-c_k\|^2
+                  -4\left\|u-\frac{c_j+c_k}{2}\right\|^2 .
+$$
+中点属于 $C$，最后一项所用范数至少为 $d$，故序列为 Cauchy，并在闭集内收敛到最近点。若有两个最近点，同式令其距离为零，故唯一。设 $p=P_Cu,q=P_Cv$；沿 $p+t(q-p)$、$q+t(p-q)$ 分别看平方距离的右导数，得到 $\langle u-p,q-p\rangle\le0$、$\langle v-q,p-q\rangle\le0$。相加整理得 $\|p-q\|^2\le\langle u-v,p-q\rangle$，再用 Cauchy–Schwarz 得非扩张性。于是对定理 27.2 给出的延拓复合 $P_C$，由于 $P_C$ 在 $C$ 上为恒等，既保留旧值，也不增大 Lipschitz 常数。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** 输入三个点两两都距 $2$，到原点都距 $1$。设输出顶点为 $y_1,y_2,y_3$、等权重心为 $g$。由 27.1，
+$$
+           \frac13\sum_i\|y-y_i\|^2=\|y-g\|^2+\frac43 .
+$$
+故任一候选 $y$ 到某个顶点的距离至少为 $2/\sqrt3$；而 $g$ 到三个顶点距离均等，恰为 $2/\sqrt3$。补原点后需要比较的任意旧点对本来已经满足常数一，所以整体最小常数就是 $2/\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 前面已证 $\max_i\|y-u_i\|_1\ge3$，取 $y=0$ 各距恰为三，故最优 Lipschitz 常数为 $3/\sqrt6=\sqrt{3/2}$。若另一个 $y$ 也最优，则总平均距恰为三，由上式中逐坐标的平均可知 $|y_j|\le1$ 对三个坐标都成立。在此立方体上 $\|y-u_i\|_1=3-u_i\cdot y$。各距不超过三，故四个 $u_i\cdot y$ 都非负；但 $\sum_i u_i=0$，这四个数的总和为零，因而全为零。向量 $u_i$ 张成 $\mathbb R^3$（例如 $\sum_i u_i u_i^\top=4I_3$），所以 $y=0$ 是唯一的最优补值。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1** 通常向量导数为 $(1,2t)$，但距离是用最大范数定义的，所以 $|\dot\gamma|(t)=\max(1,2t)$。积分得
+$$
+               L=\int_0^{1/2}1\,dt+\int_{1/2}^1 2t\,dt
+                 =\tfrac12+\tfrac34=\tfrac54 .
+$$
+同一路径的欧氏速度为 $\sqrt{1+4t^2}$，在 $0<t\le1$ 严格大于最大范数速度，故欧氏弧长更长。速度数值来自选择的距离，不只来自坐标轨迹。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2** 第一段的向量速度是 $(1,0)$，第二段是 $(-1,0)$，其范数均为一。度量差商在折返点朝两边也都为一；折返不妨碍度量速度取值。总长度是 $2$，但像集只是长度为一的线段，直径为一。尽管终点减起点为零，曲线长度积分的是速度的模，不能把往返的符号抵消。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3** 前一单位时间位置始终为零，后一单位时间以速度一增加，故 $s_\gamma(t)=(t-1)_+$、$L=1$。弧长参数曲线为 $\widehat\gamma(v)=v$，$0\le v\le1$。在 $s_\gamma$ 取同一值的原时刻之间，原曲线也是常值，故旧参数不能反解为唯一时刻，却不造成新曲线的值不唯一。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4** 从 $|\phi(\gamma(t+h))-\phi(\gamma(t))|\le Kd(\gamma(t+h),\gamma(t))$ 出发，先知 $\phi\circ\gamma$ 是绝对连续的；按 $|h|$ 除并在两种导数都存在的时刻取极限，即得所求界。取 $\gamma(t)=(0,t)$、$\phi(x,y)=x$，这条 $1$-Lipschitz 读数恒为零，但实际速度为一。定理的可数距离族通过取上确界，才避免了单一读数选错方向的问题。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5** 函数 $r^\alpha$ 的次可加性使它保留三角不等式，其余度量性质直接成立。轨道连续，因为 $d_\alpha(\gamma(s),\gamma(t))=|t-s|^\alpha$。等分成 $k$ 段得到折线和 $k\cdot k^{-\alpha}=k^{1-\alpha}\to\infty$。若有 (28.1) 的可积控制，所有折线和必须受 $\int_0^1g$ 约束，故不可能。内部点的差商为 $|h|^{\alpha-1}$，趋于正无穷。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1** 从 $t=0$ 到 $1$，值由 $1$ 降到 $0$；从 $1$ 到 $3$，值由 $0$ 升到 $4$。所以层数在 $0<y<1$ 为 $2$，在 $1<y<4$ 为 $1$，区间外为零，端点不影响积分。总变差 $2\cdot1+1\cdot3=5$。当 $g(y)=\max(y,0)$，
+$$
+            \int g(y)N_f(y)\,dy
+                  = 2\int_0^1 y\,dy+\int_1^4y\,dy
+                  =1+\tfrac{15}{2}=\tfrac{17}{2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2** 零高度在 $0,1/2,1$ 三个时刻出现，故 $N_f(0)=3$。每个严格正高度 $0<y<1$ 在正半周出现两次，每个 $-1<y<0$ 在负半周出现两次。区间外无原像，$y=\pm1$ 都只出现一次。故总变差为 $2\cdot 2=4$；导数积分也是
+$$
+               \int_0^1 2\pi|\cos(2\pi t)|\,dt
+                            =\int_0^{2\pi}|\cos s|\,ds=4.
+$$
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3** $N_f(y)=1$ 于 $0\le y<1$，$N_f(1)=+\infty$，而其余高度取零。所有时刻 $1\le t\le2$ 都待在 $y=1$，因此只在这个高度发生无穷重数，不改变 Lebesgue 积分；层数积分为一。函数单调由零升到一，剩余为平台，所以其总变差也为一。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4** 对每个 $y\in(0,1)$，原像有 $t=y$ 和 $t=2-y$ 两个。应用 (29.3) 的 $g=\mathbf1_A$，得到 $2|A|$。也可直接把原像写成 $A\cup(2-A)$，不相交且两块都有测度 $|A|$，而 $|f'|=1$ 几乎处处。若 $A$ 是零测集，经过这些高度占用的加权旅行量为零；本例里速度恒为一，因而占用的时间也为零。一般曲线若有停留平台，则时间量和带速度权的量不必相同。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5** 投影为 $\cos(t-\theta)$。在两个完整周期内，对几乎每个 $-1<y<1$，每周期有两个原像，共有四个参数原像；恰逢参数端点的高度只可能产生个别额外计数，不影响积分。因此每个方向的层数积分为 $4\cdot2=8$，(29.4) 的值为 $(1/2)\pi\cdot8=4\pi$。它量的是两次绕行的长度；若只看像集，那是同一个单位圆，周长为 $2\pi$。
+
+</div>
+
+## 第三十章
+
+[返回本章](30_lipschitz_area_formula_and_rank_loss.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1** 两列向量分别是 $(1,0,a)$、$(0,1,b)$，所以 Gram 矩阵是
+$$
+        \begin{pmatrix}1+a^2&ab\\ab&1+b^2\end{pmatrix},
+        \qquad J_f=\sqrt{1+a^2+b^2}.
+$$
+该映射单射，由面积公式，矩形像面积为 $A\sqrt{1+a^2+b^2}$。斜面不是把平面面积按法线角度直接乘一个余弦；投影回原平面才会缩小。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2** 除去 $x=0$，导数的对角线是 $(\operatorname{sgn}x,1)$，故 $J_f=1$。原域积分为二；像的二维体积为一。像中第一坐标大于零时恰有两个原像，折痕上只有一个，折痕的二维面积为零，所以重数积分为二。带权时左边
+$$
+     \int_{-1}^1\int_0^1(x^2+y)\,dy\,dx=\frac23+1=\frac53.
+$$
+右边在 $(z,y)\in(0,1)^2$ 的两个权重之和是 $2z^2+2y$，积分同为 $5/3$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3** 当 $y>0$，$Df=I$ 且 $J_f=1$；当 $y<0$，矩阵为 $\operatorname{diag}(1,0)$，故 $J_f=0$。折线 $y=0$ 可将 Jacobian 补零，原域积分为一。像中第二坐标在 $(0,1)$ 的点恰有一个原像；在底边 $(0,1)\times\{0\}$ 上，每点的原像包含一段竖线，重数无穷。底边的二维测度为零，在非负积分里无穷值落在零测集并不贡献质量；重数积分仍为一。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4** 两列导数是 $(-R\sin u,R\cos u,0)$、$(0,0,1)$，正交且长度分别为 $R,1$，所以 $J_f=R$。除角度零处的竖直接缝外，每个像点在区间 $(0,4\pi)$ 有两个角度原像；接缝上仅有 $u=2\pi$。接缝是线段，二维面积为零。面积公式因此给出 $4\pi R H=2\mathcal H^2(\text{圆柱侧面})$，结论为 $2\pi R H$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5** $f$ 的不可微点是零测集；$f^{-1}$ 在 $V$ 中的不可微集也是零测集。后一个集合通过 Lipschitz 的 $f^{-1}$ 拉回 $U$ 后仍是零测集，故对几乎每个 $x$，两个所需微分同时存在。由链式法则，
+$$
+                Df^{-1}(f(x))\,Df(x)=I .
+$$
+两矩阵互逆，取行列式绝对值就得到所求关系。零测性必须在同一个空间中比较；正是逆 Lipschitz 性保证了逆的异常集在拉回后仍可忽略。
+
+</div>
+
+## 第三十一章
+
+[返回本章](31_scalar_coarea_and_critical_slices.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1** 以 $a/|a|$ 为最后一个坐标轴，写 $x=(y,s)$。此时 $u=|a|s$、$|\nabla u|=|a|$，而每个固定 $s$ 上的 $dy$ 就是切片的 $\mathcal H^{n-1}$。在旋转坐标下 Fubini 先积 $dy$，再用 $dt=|a|\,ds$，立刻得到所述公式；若原域并非整个空间，将 $w$ 乘以其指示函数即可。法线位移 $ds$ 跨过的高度是 $|a|\,ds$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2** 在 $B_R$ 内取权一（或在整个空间用球的指示函数），有 $|\nabla|x||=1$ 除原点外，故
+$$
+             \omega_n R^n=\int_0^R\mathcal H^{n-1}(\partial B_r)\,dr .
+$$
+对 $R$ 微分得几乎处处 $\mathcal H^{n-1}(\partial B_r)=n\omega_n r^{n-1}$。Hausdorff 测度在相似缩放下严格乘 $r^{n-1}$，所以 $\mathcal H^{n-1}(\partial B_r)/r^{n-1}$ 对所有正 $r$ 等于同一个常数。这个常数取已求得的值，便获得每一个正半径的结论。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3** 因 $\nabla u=(y,x)$，左边被积函数为 $x$，积分是 $3/2$。对 $0<t<2$，切片是 $y=t/x$，参数区间为 $\max(1,t)<x<2$。线元是 $\sqrt{1+t^2/x^4}\,dx$，而切片上的权重
+$$
+        \frac{x}{\sqrt{x^2+(t/x)^2}}
+                =\frac1{\sqrt{1+t^2/x^4}}
+$$
+将线元系数正好约掉。故内层积分在 $0<t<1$ 为一，在 $1<t<2$ 为 $2-t$，其余高度除端点外为零。积分为 $1+\int_1^2(2-t)\,dt=3/2$，与左边一致。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4** 当 $0<t<1$，切片是 $\{x_1=t\}\cap U$，面积为一。$t=0$ 的切片包含半个开盒，正的 $n$ 维体积迫使它的 $(n-1)$ 维面积为无穷：最大直径不超过 $\delta$ 的覆盖若要盖住定量体积，直径的 $(n-1)$ 次幂总和至少为 $c/\delta$。其余 $t$ 无切片。右边的高度积分为一，因为无穷值只占单个高度；左边在 $x_1>0$ 梯度模为一，在 $x_1<0$ 为零，积分也为一。平台体积只在不带梯度权的体积推前中留下原子，此处没有误丢一般梯度权下的质量。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5** 对给定 $A$，取权重 $1/|\nabla u(x)|$ 于 $R\cap u^{-1}(A)$，其他点取零。余面积公式给
+$$
+ \nu(A)=\int_A h(t)\,dt,\qquad
+ h(t)=\int_{R\cap u^{-1}(\{t\})}\frac{1}{|\nabla u(x)|}\,d\mathcal H^{n-1}(x).
+$$
+所以这部分体积绝对连续，密度就是 $h$。如果把临界点也计回，前一题的平台 $x_1<0$ 会把体积一整个单位送到高度零，于是在该点增加一个原子，便不再绝对连续。
+
+</div>
+
+## 第三十二章
+
+[返回本章](32_gevrey_classes_and_sharp_flat_cutoffs.md)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1** 逐阶微分得到
+$$
+ f^{(n)}(x)=\frac{n!}{(1-x)^{n+1}}.
+$$
+在 $[-1,1/2]$ 上 $1-x\ge1/2$，故导数绝对值不超过 $2^{n+1}n!$，即可以取 $C=2,A=2$ 的 Gevrey 阶一估计。任取紧区间 $K'\subset(-\infty,1)$，同样取 $\min_{K'}(1-x)>0$ 就得到阶一界，所以 $f$ 在 $(-\infty,1)$ 实解析。特别在零点的 Taylor 级数为 $\sum_{n\ge0}x^n$，在 $|x|<1$ 收敛至 $f(x)$；从上面统一的导数估计得到的局部半径 $1/2$ 可以偏小，但足以证明解析性。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2** 定理 32.3 给 $F_2$ 具有全局 Gevrey 阶 $1+1/2=3/2$ 的导数界；定理 32.5 说明原点附近无法降低这一阶。对于指定的 $\sigma=4/3$，假如它成立，由引理 32.4，某些正常数 $C,c$ 将使
+$$
+ e^{-1/x^2}\le C e^{-c/x^3}
+ \qquad(0<x\text{ 足够小}).
+$$
+取对数后得到 $c/x^3-1/x^2\le\log C$，而左端为 $x^{-3}(c-x)$，当 $x\downarrow0$ 时趋于正无穷，矛盾。因此 $F_2$ 的精确阶是 $3/2$，不可能服从 $4/3$ 的阶乘限制；其光滑和平坦性质本身并不受这个结论影响。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3** 令 $p=1/(s-1)>0$，取第三十二章构造的 $B_p(u)$，它支撑于 $[0,1]$、在内部严格正、两端全阶平坦，且具有准确阶 $1+1/p=s$。定义
+$$
+ G(x)=B_p((x-a)/\ell).
+$$
+它的支撑恰是 $[a,a+\ell]$，两端仍全阶平坦。若原来的导数上界是 $C A^n(n!)^s$，链式法则给
+$$
+ \|G^{(n)}\|_\infty
+ \le C (A/\ell)^n(n!)^s .
+$$
+所以缩放后的指数常数可取 $A/\ell$。若 $G$ 在端点附近具有某个更低阶，则通过逆仿射复合 $B_p(u)=G(a+\ell u)$ 也具有该较低阶，与推论 32.6 矛盾。因此缩放并不改变准确的阶乘幂次。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4** 原点平坦使 Taylor 展开只剩余项，对任意 $n\ge1$，
+$$
+ |g(x)|\le C(Ax)^n n!\le C(Axn)^n .
+$$
+当 $x$ 足够小使 $(2Ax)^{-1}\ge2$，选择 $n=\lfloor(2Ax)^{-1}\rfloor$，则 $Axn\le1/2$ 且 $n\ge1/(4Ax)$。所以
+$$
+ |g(x)|\le C2^{-n}
+ \le C\exp\left(-\frac{\log2}{4Ax}\right).
+$$
+只需再让 $0<x\le\rho$ 即可适用题设导数界。这个选择让 Taylor 次数随着距离原点的减少而增大，因此所得估计远强于任意一个固定阶的 Taylor 余项。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5** 取缩放函数 $\psi_{1/2}(x)=2\psi(2x)$，单位积分不变，支撑缩为 $[-1/2,1/2]$。令
+$$
+ \chi(x)=\int_{-3/2}^{3/2}\psi_{1/2}(x-y)\,dy .
+$$
+由于被积函数非负且全实轴积分为一，$0\le\chi\le1$；如果 $|x|\le1$，则 $\psi_{1/2}(x-\cdot)$ 的支撑位于 $[-3/2,3/2]$，故积分为一。如果 $|x|>2$，两支撑不交，积分为零。对任意阶 $n$，若原 $\psi$ 满足 $\|\psi^{(n)}\|_\infty\le CA^n(n!)^s$，则
+$$
+ \|\chi^{(n)}\|_\infty
+ \le3\|\psi_{1/2}^{(n)}\|_\infty
+ \le6C(2A)^n(n!)^s.
+$$
+所以该平台函数仍具有 Gevrey 阶 $s$ 的全局导数界。
+
+</div>
+
+## 第三十三章
+
+[返回本章](33_gevrey_fourier_decay_and_stretched_exponential_approximation.md)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1** Fourier 系数恰为 $c_{\pm k}=\frac12e^{-k^{1/3}}$ 对 $k\ge1$，零频系数为零。定理 33.5 给它具有周期 Gevrey 阶三。对任何 $1\le\sigma<3$，若该周期函数属于阶 $\sigma$，则某个 $c,C>0$ 满足
+$$
+ \tfrac12 e^{-k^{1/3}}\le C e^{-c k^{1/\sigma}}\qquad(k\ge1).
+$$
+于是 $ck^{1/\sigma}-k^{1/3}\le\log(2C)$，但 $1/\sigma>1/3$，左端趋于正无穷。特别对于 $\sigma=2$，所需的频率衰减是 $e^{-c\sqrt k}$，比现有的更快，故不可能。因此准确周期阶为三，而不仅是「不低于阶二」。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2** 对任意 $N\ge0$，将双侧尾项的衰减分成两半，得到
+$$
+ \begin{aligned}
+ \|f-S_Nf\|_\infty
+ &\le6\sum_{k>N}e^{-2\sqrt k}\\
+ &\le6 e^{-\sqrt{N+1}}\sum_{k=1}^\infty e^{-\sqrt k}.
+ \end{aligned}
+$$
+被积函数 $e^{-\sqrt t}$ 在非负半轴递减，因此
+$$
+ \sum_{k=1}^\infty e^{-\sqrt k}
+ \le\int_0^\infty e^{-\sqrt t}dt
+ =2\int_0^\infty u e^{-u}du=2
+$$
+（换元 $t=u^2$）。故一个无需未知尾和常数的上界是 $12e^{-\sqrt{N+1}}$。它保持阶二对应的平方根指数，但前置常数并不声称最佳。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3** 第三十二章的 $B_2$ 具有准确阶 $1+1/2=3/2$，由定理 33.1，其 Fourier 变换满足某个 $Ce^{-c|\xi|^{2/3}}$ 型界。假设还具有更快的 $C'e^{-c'|\xi|^{3/4}}$ 型全局界。因 $B_2$ 紧支撑，定理 33.3 将这个 Fourier 条件传回导数侧，得到阶 $s'=1/(3/4)=4/3$ 的 Gevrey 估计。这与其精确阶 $3/2$、且端点均不能属于更低阶的结论矛盾。故 $3/4$ 不能作为统一的 Fourier 衰减指数。单个频率上的较小数值甚至为零不构成这类全局估计的证明。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4** 可直接选择
+$$
+ C_j=C\sum_{k\in\mathbb Z}|k|^j e^{-(c/2)|k|^{1/s}}
+$$
+（对 $j=0$ 的零频项规定为一）。由于指数因子压过任意固定正幂，该和有限；例如令 $r=k^{1/s}$ 后，适当的指数函数可以支配 $k^{j+2}e^{-(c/2)k^{1/s}}$，从而尾和由常数乘 $\sum k^{-2}$ 控制。在 $|k|>N$ 时，另一半指数因子满足
+$$
+ e^{-(c/2)|k|^{1/s}}\le e^{-(c/2)(N+1)^{1/s}} .
+$$
+逐项求导后取尾和，并把该常数提出来，正好得到
+$$
+ \|(f-S_Nf)^{(j)}\|_\infty
+ \le C_j e^{-(c/2)(N+1)^{1/s}}.
+$$
+$C_j$ 只依赖固定的阶数 $j$ 与预先给定的 $C,c,s$，完全不依赖截断次数 $N$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5** 对 $a>0$，用 $u=ax$ 换元，
+$$
+ \widehat g(\xi)=\int_\mathbb R e^{-ix\xi}f(ax)\,dx
+ =a^{-1}\int_\mathbb R e^{-iu\xi/a}f(u)\,du
+ =a^{-1}\widehat f(\xi/a).
+$$
+若原来 $|\widehat f(\xi)|\le C e^{-c|\xi|^{1/s}}$，则
+$$
+ |\widehat g(\xi)|\le\frac Ca
+       e^{-c a^{-1/s}|\xi|^{1/s}} .
+$$
+指数幂次保持 $1/s$，指数常数由 $c$ 变成 $ca^{-1/s}$。而导数侧 $g^{(n)}(x)=a^n f^{(n)}(ax)$，故原导数界的指数常数 $A$ 变成 $aA$。定理 33.1 中取得的衰减指数常数与 $A^{-1/s}$ 成正比，正好与变换中的 $a^{-1/s}$ 尺度吻合。两种描述因此在空间压缩下具有相同的阶数不变性。
+
+</div>
+
+## 第三十四章
+
+[返回本章](34_one_dimensional_whitney_jets_and_gap_gluing.md)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1** 左端多项式为 $P_0(x)=x^2$，右端多项式为
+$$
+ P_1(x)=1+2(x-1)+(x-1)^2=x^2.
+$$
+两者相等，故差多项式恒为零，间隙拼接的截断修正完全消失，在两个无界区间也用同一多项式。整个构造恰得到 $F(x)=x^2$，而不仅仅是在两个端点吻合。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2** $P_0(x)=x^2/2$，对 $q=1/n$ 有 $f_0(q)=0$，函数值余项除以 $q^2$ 后的绝对值恒为 $1/2$。一阶导数的余项除以 $q$ 后的绝对值恒为一。因此 (34.1) 不成立。独立地，若 $F\in C^2$ 且满足数据，那么 $F'(1/n)=F'(0)=0$，差商给出
+$$
+ F''(0)=\lim_{n\to\infty}\frac{F'(1/n)-F'(0)}{1/n}=0.
+$$
+这与规定的 $f_2(0)=1$ 矛盾。三个数据分别连续，但不构成可延拓的二阶 jet。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3** 记误差 $e_j=f_j(b)-P_a^{(j)}(b)$，则
+$$
+ P_b(x)-P_a(x)=e_0+e_1(x-b)+\frac{e_2}{2}(x-b)^2.
+$$
+在间隙内有 $|x-b|\le\ell$，故
+$$
+ \begin{aligned}
+ |P_b-P_a|&\le(1+1+1/2)\varepsilon\ell^2=\tfrac52\varepsilon\ell^2,\\
+ |(P_b-P_a)'|&\le2\varepsilon\ell,\\
+ |(P_b-P_a)''|&\le\varepsilon .
+ \end{aligned}
+$$
+这三个界显示每求一次导数，长度尺度下降一次，同时保留同一个相容误差因子。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4** 次数至多为 $m$ 的多项式在每个 $p$ 的 $m$ 阶 Taylor 展开都完全等于它自身，故 $P_p=P$，每个相容余项均为零。在补区间的拼接中只出现 $P-P=0$ 的修正，闭集上的函数值也恰为 $P$，因此得到的延拓就是 $P$。若 $E$ 为有限集且至少含两个点，则不同点间距离的最小值 $\delta$ 为正；当 $0<r<\delta$ 时余项模的上确界为空而取零，因此任意 jet 都满足 (34.1)，无需其数值来自同一多项式。单点情形更是直接成立。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5** 差多项式次数不超过二；第三次求导截断乘积时，每一项至少含一个截断导数。由 (34.3) 得
+$$
+ |F'''(t)|\le C\omega(\ell)\ell^{-1}
+ \le CM\ell^{-1/2}.
+$$
+令 $D=|x-y|\le\ell$，则
+$$
+ |F''(x)-F''(y)|\le CM\ell^{-1/2}D
+ =CM\sqrt D\sqrt{D/\ell}\le CM\sqrt D .
+$$
+看似发散的 $\ell^{-1/2}$ 和积分距离 $D$ 一起转化为 Hölder 尺度；在同一间隙内长度比 $D/\ell$ 至多为一，故不会留下依赖间隙的坏常数。
+
+</div>
+
+## 第三十五章
+
+[返回本章](35_sharp_c11_jet_extension_and_endpoint_envelopes.md)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1** $\ell=2,u=v=0$，所以 $R=3$。由 (35.3) 得 $M_*=4|R|/\ell^2=3$。所需高度差恰为上包络面积，故必须使用上包络
+$$
+ g(t)=\min\{3t,3(2-t)\}
+ =\begin{cases}3t,&0\le t\le1,\\6-3t,&1\le t\le2.\end{cases}
+$$
+从零开始积分得到
+$$
+ F(t)=\begin{cases}
+ \tfrac32t^2,&0\le t\le1,\\
+ 3-\tfrac32(2-t)^2,&1\le t\le2.
+ \end{cases}
+$$
+两段在 $t=1$ 的值和导数均匹配，$F(0)=0,F(2)=3$，且端点斜率为零。导数的两段斜率为三和负三，故其 Lipschitz 常数恰为三。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2** 此时 $\Delta=2,R=0,\ell=1$，(35.3) 给 $M_*=2$。上下包络积分相同当且仅当 $|\Delta|=M\ell$；在本题这正是 $M=2$。直接代入可知包络均为 $g(t)=-1+2t$。从零积分给出 $F(t)=t^2-t$，恰具有给定零端点值和斜率。端点斜率差已经迫使 Lipschitz 常数至少为二，故该函数最优。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3** $\Delta=1$，梯形积分 $T=1/2$，包络积分宽度的半值为
+$$
+ \frac{M\ell^2}{4}-\frac{\Delta^2}{4M}=\frac12-\frac18=\frac38.
+$$
+因而所有可行高度差的闭区间是 $[1/8,7/8]$。高度差为 $1/2$ 时取简单的斜率连线 $g(t)=t$ 即可，其积分为 $1/2$，端点斜率为零与一，Lipschitz 常数为一，不超过二。特别地，在整个可行范围内其他高度差也可用定理的包络凸组合达到。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4** 所有端点斜率为零，任意点对的最小常数为 $4|a(q)-a(p)|/(q-p)^2$。两对相邻点分别给
+$$
+ K_{0,1}=4,\qquad K_{1,3}=0.
+$$
+推论 35.4 得全局最优常数为四。非相邻点对给 $K_{0,3}=4/9$，确实不提高最优值。例如在第一段使用斜率三角形 $\min(4t,4(1-t))$ 的积分，第二段恒为一，左、右无界段分别恒为零和一；斜率在节点一致，整体 Lipschitz 常数恰为四。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5** 对任意 $p<q$，设 $\ell=q-p$，则 $\Delta=2\ell$，而
+$$
+ R_{pq}=q^2-p^2-(q-p)(p+q)=0.
+$$
+故 $K_{pq}=2$，全局最小常数为二。直接取 $F(x)=x^2$，其导数 $2x$ 在全直线上二-Lipschitz，达到下界。若把斜率全改为零，取相邻点 $p=1/(n+1),q=1/n$，则
+$$
+ K_{pq}=\frac{4(q^2-p^2)}{(q-p)^2}
+ =4\frac{q+p}{q-p}=4(2n+1)\longrightarrow\infty.
+$$
+所以尽管修改后的斜率是连续常数，仍不存在全局具有有限导数 Lipschitz 常数的延拓。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**36.1** 导数为列向量 $(1,2t)^T$，秩恒为一，而目标维数为二，故所有定义域点均为临界点。又在 $(-1,1)$ 上导数的欧氏范数一致不超过 $\sqrt5$，故 $F$ 为 Lipschitz 映射。由引理 36.1（$m=1<n=2$），其曲线像具有二维零测度。也可以把区间切为 $O(\varepsilon^{-1})$ 个长度为 $\varepsilon$ 的小区间，它们的像由半径 $\sqrt5\,\varepsilon$ 的二维球覆盖，面积总和为 $O(\varepsilon)\to0$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**36.2** 导数为行向量 $(2x,2y)$。对目标维数一，满秩等价于此行非零，故唯一临界点是 $(0,0)$，其像为零。临界值集合 $\{0\}$，所有其他实数均为正则值。负值虽然没有任何原像，但“每个原像处导数满秩”的条件对空原像自动满足，所以负数也为正则值。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**36.3** 导数矩阵为
+$$
+ DF(x,y)=\begin{bmatrix}1&0\\0&2y\end{bmatrix}.
+$$
+所以临界集是直线 $y=0$，其像也是目标平面中第二坐标为零的直线，具有二维零测度。固定第一坐标 $x=t$ 后，余下的映射为 $y\mapsto y^2$，它恰有临界值零。各个第一坐标截面的临界值均为一维零测；在任意紧矩形上用 Fubini 定理就恢复了二维零测，和命题 36.2 的降维论证相同。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**36.4** $F'(t)=3t^2$，$F''(t)=6t$，$F'''(t)=6$。因此零点的一、二阶导数均为零，而三阶导数非零，故 $0\in C_2\setminus C_3$。在命题 36.3 中取 $H=F''=6t$，则 $H(0)=0$ 且 $H'(0)=6\ne0$。此处辅助零集为单点，维数比一元定义域少一；它在目标中的像是零测的单点。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**36.5** 所需条件为 $2(k+1)>5$，即 $k+1>5/2$。最小整数 $k$ 为二，对应的覆盖指数为
+$$
+ (k+1)n-m=3\cdot2-5=1 .
+$$
+因此各小立方体中高阶全消失点的像可通过总面积 $O(\varepsilon)$ 的目标小球覆盖，令尺度趋于零即可。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**37.1** 总线性映射为 $(v,w)\mapsto w$，显然满射于 $\mathbb R$。其核是 $\{(v,0):v\in\mathbb R\}$。参数投影限制在此核上恒为零，因此不是满射。由于 $A=0$ 也不是满射，这正好核对了引理 37.1 的两个方向的等价关系。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**37.2** 总导数为 $(2x,-1)$，始终满射于 $\mathbb R$。固定参数 $b$，截面为 $x^2-b$，其零点是当 $b>0$ 时的两个 $x=\pm\sqrt b$，且导数 $2x$ 均非零；当 $b=0$ 时只有 $x=0$，导数为零，退化；当 $b<0$ 时无解，零是空原像意义下的正则值。因此全部异常参数为 $\{0\}$，与定理 37.2 的零测结论一致。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**37.3** 总映射在 $(b_1,b_2)$ 两个参数方向上的微分为负单位矩阵，故总微分满射于 $\mathbb R^2$。方程要求同时 $x=b_1,\ x^2=b_2$，因此有解参数集恰为
+$$
+ \{(b_1,b_2):b_2=b_1^2\}.
+$$
+这是一个平面抛物线，按局部一维 Lipschitz 像为二维零测的结论（引理 36.1），它具有二维零测度。本例中 $m=1<n=2$，截面导数不可能满射，所以有解参数恰是异常参数；几乎处处参数无解，与定理 37.2 一致。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**37.4** 用角度 $t$ 参数化单位圆。$D_b(t)=5/2-2\cos t$，其导数 $2\sin t$ 仅于 $t=0,\pi$ 模去 $2\pi$ 为零。二阶导为 $2\cos t$，在两个临界点分别为二、负二，因此均非退化。函数值分别为
+$$
+ D_b(0)=\frac12,\qquad D_b(\pi)=\frac92.
+$$
+它们分别是距离平方的一半的最小、最大值；这也可直接从点 $(2,0)$ 到圆周的最近距离一、最远距离三核对。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**37.5** 对 $q\in S^{N-1}$，有
+$$
+ \mathcal D_b(q)=\tfrac12(1+|b|^2)-b\cdot q .
+$$
+在切向量 $v\perp q$ 上的方向导数为 $-b\cdot v$。它在整个切空间为零当且仅当 $b$ 与 $q$ 平行，由 $|q|=1$ 及 $b\ne0$，恰有 $q_\pm=\pm b/|b|$ 两点。对任意单位切向量 $v$，过 $q_\pm$ 的大圆为 $q(t)=q_\pm\cos t+v\sin t$，其距离函数第二导在零点为
+$$
+ \frac{d^2}{dt^2}\mathcal D_b(q(t))\big|_{t=0}
+ =b\cdot q_\pm=\pm|b|.
+$$
+因为这是临界点处 Hessian 的单位切向二次型值，由齐次性对任意切向量得到 $\pm|b|\|v\|^2$。故两个 Hessian 分别严格正定和负定，均可逆，即均非退化。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**38.1** $f'(x)=3x^2>0$ 除了端点 $x=0$，因此按定理 38.2，$g(y)=y^{1/3}$ 绝对连续。对 $y>0$，其导数为 $1/(3y^{2/3})$，可积并满足
+$$
+ g(y)-g(0)=\int_0^y\frac{dt}{3t^{2/3}}=y^{1/3}\qquad(0\le y\le1).
+$$
+另一方面，从 $0$ 起的斜率 $g(y)/y=y^{-2/3}$ 无统一上界，所以它不是 Lipschitz 函数。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**38.2** $\nu_f=\beta\lambda+(1-\beta)\nu_C$，而 $\lambda(K)=0,\nu_C(K)=1$，故 $\lambda(f(K))=1-\beta$。由于 $f(t)-f(s)\ge\beta(t-s)$，逆函数是 $1/\beta$-Lipschitz，因而绝对连续。$g(f(K))=K$ 为零集，故 $\int_{f(K)}g'=\nu_g(f(K))=0$；$g'\ge0$，所以在这里几乎处处为零。在 $K$ 的各个补集开区间内，$C$ 恒定，$f$ 以斜率 $\beta$ 仿射地送到对应的像区间，因此在其上 $g'=1/\beta$，这覆盖了 $f(K)$ 的补集（不计端点）。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**38.3** 由式（38.5），$f'=4$ 在 $E$ 的补集上几乎处处成立，而在 $E$ 上几乎处处为零。$f$ 绝对连续，因此
+$$
+ \lambda(f(E))=\nu_f(E)=\int_E f'=0.
+$$
+在 $f(E)$ 的补集开区间内，$f$ 的反向斜率是 $1/4$。故 $g'=1/4$ 几乎处处，$\int_0^1g'=1/4$，而 $g(1)-g(0)=1$；其奇异增量总量为 $3/4$，并集中在 $f(E)$ 上。长度 $\lambda(f(E))$ 用的是像区间上的普通 Lebesgue 测度，增量 $\nu_g(f(E))=\lambda(E)=3/4$ 用的是逆函数的 Stieltjes 测度；这正是同一集合上两个不同的量。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**38.4** 对任意 $a\le u<v\le b$，由式（38.2）以及奇异部分非负，
+$$
+ f(v)-f(u)\ge\int_u^v f'(x)\,dx\ge m(v-u).
+$$
+令 $y_1=f(u),y_2=f(v)$，即得到 $g(y_2)-g(y_1)\le(y_2-y_1)/m$。反过来，如 $g$ 满足这一 Lipschitz 界，代入同一对像点即可恢复 $f(v)-f(u)\ge m(v-u)$，再在 $f'$ 存在的内点令 $v$ 和 $u$ 中的一个趋向该点，得到 $f'\ge m$。所需的是差值的单向控制，并不排除正向测度有奇异部分。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**38.5** 逐层剩余的长度比例为 $1-1/(j+1)^2=j(j+2)/(j+1)^2$。于是
+$$
+ |E_n|=\prod_{j=1}^n\frac{j}{j+1}\frac{j+2}{j+1}
+      =\frac1{n+1}\frac{n+2}{2}=\frac{n+2}{2(n+1)}
+      \longrightarrow\frac12.
+$$
+这些闭集递减且总测度有限，故极限闭集 $E$ 的长度为 $1/2$。取 $f(x)=2\int_0^x\mathbf1_{[0,1]\setminus E}(t)\,dt$。正向绝对连续而严格递增，$f(E)$ 的长度为零；逆在补集上几乎处处导数为 $1/2$，所以总增量 $1$ 中有 $1/2$ 是奇异部分。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**39.1** 当 $x\le1$ 时，$g(f(x))=0$；当 $x>1$ 时，$g(f(x))=\sqrt{(x-1)^2}=x-1$。故导数在 $x<1$ 时为零，在 $x>1$ 时为 $1$。令 $\widetilde g'(0)=0$，则在 $x<1$ 的整段上，$f'=0$，所以右端也为零。在 $x>1$ 时，右端为
+$$
+ \frac{1}{2\sqrt{(x-1)^2}}\cdot 2(x-1)=1 .
+$$
+连接点 $x=1$ 不可导并不影响几乎处处的等式。复合是分段线性连续函数，确实绝对连续。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**39.2** $f'=0$ 在 $[0,1/2)$，$f'=2$ 在 $(1/2,1]$（均按几乎处处理解）。$f^{-1}(\{0\})=[0,1/2]$，普通长度为 $1/2$，但积分中在这一整段乘 $f'=0$，所以左边为零，与右边 $\lambda(\{0\})=0$ 相同。又 $f^{-1}([0,1/3])=[0,2/3]$，普通长度为 $2/3$，加权积分为 $2(2/3-1/2)=1/3$，恰是像端区间 $[0,1/3]$ 的长度。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**39.3** 复合函数的第 $n$ 个峰高为 $n^{-p\alpha}$，由两段单调曲线拼成。若 $p\alpha\le1$，峰顶和两个端点给出的分割使变差至少为 $2\sum_{n=1}^N n^{-p\alpha}$，随 $N$ 无界，所以复合不绝对连续。
+
+若 $p\alpha>1$，单条峰的每条半段都是一个仿射距离的 $\alpha$ 次幂，导数在靠近零值端点处虽可能无界，但形如常数乘距离的 $\alpha-1$ 次幂，可积并恢复该半段的高度增量。其绝对导数积分为 $n^{-p\alpha}$，整条峰两半合为 $2n^{-p\alpha}$。定义一个函数，在各半峰的内部取这个导数，在边界和峰外取零。其绝对积分由收敛的级数 $\sum_n2n^{-p\alpha}$ 控制。每条完整峰的有符号导数积分为零，因此这个可积函数从 $0$ 积到任何点恰好给出复合的值。由积分表示，复合绝对连续。充要条件就是 $p\alpha>1$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**39.4** 多项式 $f$ 在闭区间上绝对连续，绝对值函数是 $1$-Lipschitz，所以复合绝对连续。对 $x\notin\{-1,0,1\}$，普通链式法则给
+$$
+ (g\circ f)'(x)=\operatorname{sgn}(x^3-x)(3x^2-1).
+$$
+三个根处 $f'$ 分别为 $2,-1,2$，均非零。若 $r$ 是其中之一，则 $|f(r+h)|=|f'(r)||h|+o(|h|)$，左右差商分别趋于 $-|f'(r)|$ 与 $|f'(r)|$，故恰在这三个内点不可导。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**39.5** 由定理 39.1 及其非增版本，复合在每一子区间绝对连续。设有限分割有 $N$ 段；对每段按绝对连续性选取给定增量容限 $\varepsilon/N$ 所需的长度阈值，取这些阈值的最小值。对于总长度低于该阈值的一组不交小区间，按分割点把每个小区间切开。每段内的小片仍不交且总长度不增，因而所有片的增量总和低于 $\varepsilon$；切开前的增量总和不超过切开后者。故在整段绝对连续。
+
+$\sin x$ 在有限个子区间单调且光滑；$\sqrt{|y|}$ 在 $[-1,1]$ 上绝对连续，它可由在两半区间分别取值为 $\pm 1/(2\sqrt{|y|})$ 的可积导数恢复。因而 $x\mapsto \sqrt{|\sin x|}$ 绝对连续。以 $0,\pi/2,\pi,3\pi/2,2\pi$ 为分割点，其函数值依次为 $0,1,0,1,0$，每段上均单调，所以总变差正好为 $4$。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**40.1** 设一段为 $[a,b]$，中点 $m=(a+b)/2$。中点缺口为 $m^2-(a^2+b^2)/2=-(b-a)^2/4$，故 $c_{j,k}=-2^{-2j-2}$，不依赖 $k$。二次函数在一段上的割线与原函数之差为 $(x-a)(b-x)$（该二次式在两端为零，二次项系数为 $-1$）。最大值在中点，故
+$$
+ \|f-P_n f\|_\infty=\frac{2^{-2n}}4.
+$$
+式（40.3）上界为 $\sum_{j=n}^\infty2^{-2j-2}=2^{-2n}/3$，与精确值同阶，常数大了因子 $4/3$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**40.2** 每层范数恰为 $(j+1)^{-2}$，这些范数可求和，所以由命题 40.1 得到连续函数，其真实的中点系数就是指定值。若它对某个 $\alpha>0$ 满足 Hölder 界，比较中点与两个端点就应有 $(j+1)^{-2}\le K 2^{-\alpha(j+1)}$ 对每层成立。但 $2^{\alpha j}/(j+1)^2\to\infty$，矛盾。因此一致收敛的三角帽展开远不足以保证正的幂次连续模。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**40.3** 两端函数值都是 $1/2$，故仿射首项为常数 $1/2$。第零层中点值为零，所以 $c_{0,0}=-1/2$，得到
+$$
+ f(x)=\frac12-\frac12\psi_{0,0}(x).
+$$
+该式在两个半区间分别线性，并在三点 $0,1/2,1$ 上取值正确。每个更细的网格小段都落在某个半区间内，原函数已经是仿射的，中点恰为端点均值，故更细层无非零缺口。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**40.4** 最左段是 $[0,2^{-j}]$，所以
+$$
+ c_{j,0}=2^{-\alpha(j+1)}-\tfrac12\,2^{-\alpha j}
+   =(2^{-\alpha}-1/2)2^{-\alpha j}>0.
+$$
+对 $0\le x<x+h\le1$，函数 $t\mapsto\alpha t^{\alpha-1}$ 非负递减，在零点附近可积。因此
+$$
+ (x+h)^\alpha-x^\alpha
+   =\int_x^{x+h}\alpha t^{\alpha-1}\,dt
+   \le\int_0^h\alpha t^{\alpha-1}\,dt=h^\alpha.
+$$
+若改用更大的指数 $\gamma>\alpha$，中点系数的必要上界为 $K2^{-\gamma(j+1)}$。而 $c_{j,0}/2^{-\gamma j}$ 以 $2^{(\gamma-\alpha)j}$ 增长，故这样的界不可能成立。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**40.5** 各层范数为 $Ar^j$，因此 $\|f-P_nf\|_\infty\le Ar^n/(1-r)$。在 $x=1/3$，相对于包含它的第 $j$ 层区间，其归一化位置是 $2^j/3$ 的小数部分，只能是 $1/3$ 或 $2/3$。帽高度在这两个位置都为 $2/3$，且每一层系数均为正。因此
+$$
+ f(1/3)-P_nf(1/3)=\frac{2A}{3}\sum_{j=n}^\infty r^j=\frac{2Ar^n}{3(1-r)}.
+$$
+可见一般不能保证比 $r^n$ 更快的衰减阶，即使具体最优常数可能比简单求和界更小。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**41.1** 对 $1/4$，前两项分别为 $1/4$、$1/4$，其余为零，所以 $T(1/4)=1/2$。对 $3/8$，前三项为 $3/8,1/8,1/8$，其余为零，所以 $T(3/8)=5/8$。对 $1/5$，$2^j$ 模 $5$ 循环取 $1,2,4,3$，距离整数的值依次为 $1/5,2/5,1/5,2/5$；这一距离序列的周期为 $2$。因此按每两项分组作几何求和，
+$$
+ T(1/5)=\frac{1/5+(1/2)(2/5)}{1-1/4}=\frac8{15}.
+$$
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**41.2** $2^j/3$ 的小数部分随 $j$ 的奇偶在 $1/3,2/3$ 间交替。对应的三角波斜率从 $+1$ 开始，与 $-1$ 交替。由于第 $n$ 层两端的值只由前 $n$ 项决定，$s_n$ 是这串交替的前 $n$ 项和：$n$ 为奇数时 $s_n=1$，偶数时 $s_n=0$。若该点存在有限导数，包含该点的网格段割线斜率必趋于导数值，见 §41.3，而此处没有极限。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**41.3** $x=1/2$ 时第零项处于峰顶，移向任一侧 $h=2^{-n}$ 都损失 $h$。对 $1\le j<n$，旧点送到整数，移动后该项恰增加 $h$；对 $j\ge n$，两点都送到整数，贡献为零。因此
+$$
+ T(1/2\pm h)-T(1/2)=-h+(n-1)h=(n-2)h.
+$$
+除以 $h$ 得右差商 $n-2\to+\infty$，除以 $-h$ 得左差商 $-(n-2)\to-\infty$。这两个极限是沿题给二进步长而言。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**41.4** 当 $0<h\le1/2$，设 $t=\log(1/h)$，则
+$$
+ h^{1-\alpha}\log_2(1/h)
+   =\frac{t e^{-(1-\alpha)t}}{\log 2}
+   \le \frac1{e(1-\alpha)\log 2}.
+$$
+最后一步可对 $t\ge0$ 的函数求导，其最大点是 $t=1/(1-\alpha)$。由式（41.3）可取 $C_\alpha=2+1/(e(1-\alpha)\log2)$。对 $h>1/2$，$0\le T\le1$，从而 $\omega_T(h)\le1\le2h^\alpha$，同一常数也足够。若 $\alpha=1$，则 $\omega_T(2^{-n})/2^{-n}\ge n$，不可能找到有限常数。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**41.5** 第 $n$ 层有 $2^n$ 个等长小段，在其内部固定了二进表示的前 $n$ 位；随着小段变化，每种 $n$ 位模式恰出现一次。第 $j$ 项（$0\le j<n$）的斜率 $\sigma_j$ 在第 $j+1$ 位为零时为 $+1$，该位为一时为 $-1$。因此 $(P_nT)'=\sum_{j<n}\sigma_j$ 几乎处处，每个 $\sigma_j^2$ 的积分是 $1$。当 $j\ne k$，固定其余二进位，让这两位取四种组合，得到两个同号产品 $+1$、两个异号产品 $-1$，所以 $\int_0^1\sigma_j\sigma_k=0$。展开平方，交叉项消失，得到所求积分 $n$。一致收敛控制函数值的范数，不控制越来越密网格上的斜率；这个计算把二者的差别具体量化了。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**42.1** 在 $[0,\rho]$ 上，$x^n$ 随 $x$ 非降，故最大误差为 $\rho^n\to0$。在 $[0,1]$ 上，其逐点极限在 $[0,1)$ 上为零，在 $x=1$ 为 $1$，不是连续函数，所以不能使用 Dini 定理。事实上任意固定 $n$，当 $x\uparrow1$ 且 $x<1$ 时误差 $x^n$ 可任意接近 $1$，故并不一致收敛。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**42.2** 在 $0$ 处 $f_n(0)=0$。给定 $x>0$，当 $n>2/x$ 时，$nx-1>1$，因而 $f_n(x)=0$。所以逐点极限为零；然而 $f_n(1/n)=1$ 且 $0\le f_n\le1$，最大误差始终为 $1$。比较最初两项，$f_1(1)=1>f_2(1)=0$，但 $f_1(1/2)=1/2<f_2(1/2)=1$。因此没有整体单调方向，不能期待由 Dini 定理获得一致收敛。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**42.3** 对 $x\in[k/n,(k+1)/n)$，$F_n(x)=k/n$，所以误差为 $x-k/n<1/n$ 且能任意接近 $1/n$；在 $x=1$ 误差为零。因此 $\|F_n-F\|_\infty=1/n$。最早达到概率 $p$ 的格点是 $\lceil np\rceil/n$，故
+$$
+ Q_{F_n}(p)=\frac{\lceil np\rceil}{n},\qquad
+ \sup_{0<p<1}|Q_{F_n}(p)-p|=\frac1n.
+$$
+例如 $p$ 从右侧趋到零时差值趋于 $1/n$。$F_n$ 在格点有跳跃，却仍然非降，每个格子内的误差被端点夹住；这正是命题 42.2 不需要近似函数连续的原因。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**42.4** 对任意固定实数 $x$，最终有 $n>x$，于是 $F_n(x)=0$，逐点极限恒为零。虽然该极限连续，但它在 $+\infty$ 的极限也是零，不是分布函数；推论中的右尾质量控制不能由它得到。实际上 $F_n(n)=1$，所以全实线上的误差上确界总为 $1$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**42.5** $0\le G-F\le\delta$，并且在 $x=0$ 取到 $\delta$。对 $0<p\le\delta$，$G(0)\ge p$，故 $Q_G(p)=0$；对 $p>\delta$，最早达到 $p$ 的位置是 $(p-\delta)^{1/k}$。原逆函数为 $Q(p)=p^{1/k}$，所以在第一段误差至多为 $\delta^{1/k}$，且在 $p=\delta$ 时相等。在第二段，因 $t\mapsto (1/k)t^{1/k-1}$ 非负递减，
+$$
+ p^{1/k}-(p-\delta)^{1/k}
+ =\int_{p-\delta}^{p}\frac1k t^{1/k-1}\,dt
+ \le\int_0^\delta\frac1k t^{1/k-1}\,dt=\delta^{1/k}.
+$$
+因此最大分位误差恰为 $\delta^{1/k}$，不能在这一例中改写成与 $\delta$ 同阶的上界。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**43.1** 任取 $v\in(-1,2)$，两端分别满足 $f'(0)<v<f'(1)$。由定理 43.1，存在 $c\in(0,1)$ 使 $f'(c)=v$。例如在 $[0,1/2)$ 为 $-1$、在 $[1/2,1]$ 为 $2$ 的阶跃函数，虽然端点满足给定的两个界，却不取 $0$，所以不可能是整个区间上某个函数的导数。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**43.2** $h'(0)=\lim_{t\to0}t\sin(1/t)=0$。取 $t_n=1/((2n+1)\pi)$，则 $2t_n\sin(1/t_n)=0$ 且 $\cos(1/t_n)=-1$，故 $h'(t_n)=1$。取 $u_n=1/(2n\pi)$，同样得 $h'(u_n)=-1$。在连接这些点的正开区间内，$h'$ 甚至连续，所以会反复经过 $-1$ 与 $1$ 的所有中间值；不连续来自越来越靠近零时仍有整段振荡，而不是一次跳跃略过了中间值。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**43.3** $\sum_j c_j<\infty$ 和 $|h'|\le3$ 确保导数级数仍一致收敛，也可按例 43.3 的差商尾界逐项求导。固定 $j$，把 $f'$ 写成 $G(x)+c_jh'(x-a_j)$，其中 $G$ 在 $a_j$ 连续，因为其余项各自连续且一致收敛。$h'(t)=2t\sin(1/t)-\cos(1/t)$ 在趋近零时的极限上确界为 $1$，下确界为 $-1$：第一项趋零，而习题 43.2 的两列达到这两个极限。加上连续项只会同时将上下两个极限平移 $G(a_j)$，所以局部直径的极限为 $(G(a_j)+c_j)-(G(a_j)-c_j)=2c_j$。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**43.4** 由式（43.2），$|f'(x)|\le3\sum_j2^{-j}=3$，故 $F'(x)=4+f'(x)\ge1$。由中值定理，任意 $x<y$ 都有 $F(y)-F(x)\ge y-x>0$。常数 $4$ 的加入不改变导数的连续点，所以 $F'$ 仍恰在有理点不连续。它也不可能单调：单调函数在内点的任何不连续都需要跳过一段值，与导数的 Darboux 性质矛盾。于是原函数严格递增，并不能推出导数连续或单调。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**43.5** 对 $n$ 足够大，每个差商都是 $J$ 上的连续函数。若它们在 $J$ 上一致收敛，因逐点极限必为 $f'$，该极限也必在 $J$ 上连续。但 $J$ 内部有有理点 $a_j$，例 43.3 中逼近 $a_j$ 的两列点最终仍落在 $J$ 内，且导数在两列上的极限不同，所以 $f'|_J$ 不连续。矛盾。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+同时对 $f$ 与 $-f$ 使用引理 44.1，得二进分点上的弦公式取等。用连续性延伸到每个实权重。在任意固定的 $a<b$ 之间，$f$ 就等于过 $(a,f(a))$、$(b,f(b))$ 的直线。若 $x>b$，把 $b$ 表成 $a,x$ 的内分点，弦公式同样迫使 $f(x)$ 落在这条直线的延长线上；$x<a$ 时用 $a$ 是 $x,b$ 的内分点。故整个 $I$ 上均为该仿射函数。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+只有当内分点为 $0$ 时，左侧函数值才为 $1$。这时或者两个端点都是 $0$，或者权重为 $0$ 或 $1$、内分点恰为坐标是 $0$ 的那个端点；弦值同样为 $1$。内分点为正时左侧为 $0$，右侧是非负端点函数值的加权平均，因此凸性成立。右极限是 $0$，所以在端点 $0$ 不连续。把 $f(0)$ 改成 $-1$ 后，取端点 $0,1$，中点值 $0$ 大于端点函数值均值 $-1/2$，已不是中点凸。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+对 $a+\delta\le x<y\le b-\delta$，式（44.3）给 $s(a,x)\le s(x,y)\le s(y,b)$。两条外侧弦的分母都至少为 $\delta$，而分子的绝对值不超过 $2B$，故 $-2B/\delta\le s(x,y)\le2B/\delta$。乘上 $y-x$ 就是所求的 Lipschitz 界。若不让端点留出 $\delta$ 宽度，左、右外侧弦都可能失去这一下界。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+按 $x<0$、$0<x<1$、$x>1$ 分段，函数分别具有斜率 $-3,-1,3$。因此在 $0$ 的支撑斜率区间是 $[-3,-1]$，在 $1$ 则为 $[-1,3]$。三段直线的内点只有其各自斜率可以支撑；再合并两处角点斜率，得到斜率 $-1$ 恰在整个 $[0,1]$ 上支撑，斜率 $0$ 则只在 $1$ 支撑。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+在 $[0,1]$ 上每项都至多为 $2^{-j}$，故级数一致收敛，极限连续。每个部分和凸，凸性不等式取极限即可。又对每项，差商绝对值至多为 $2^{-j}$，因此从 $j=N+1$ 起的差商绝对值总和至多为 $2^{-N}$，与非零步长无关。可先取有限和的单侧导数，再令 $N\to\infty$。当 $x\ne r_j$ 时，该项左右导数相同；若 $x=r_k$，第 $k$ 项的左导数是 $-2^{-k}$，右导数是 $2^{-k}$，其余项仍相同。故左右导数之差恰在 $r_k$ 为 $2^{1-k}$，其余内点为零。这是恰在所有内点有理数处有角点的凸函数。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+取 $f(x)=|x|$，有 $|x+h|+|x-h|\ge |2x|=2|x|$，所以中心二阶差分非负。但原点的左、右导数分别为 $-1$ 和 $1$。取负后中心差分非正，仍有不同的单侧导数。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+由三角加法公式，
+$$
+ \Delta_h^2(x^2+\sin x)=2h^2-4\sin x\,\sin^2(h/2).
+$$
+因 $|\sin x|\le1$ 且 $4\sin^2(h/2)\le h^2$，所得值介于 $h^2$ 和 $3h^2$。固定 $x=\pi/2$ 或 $x=3\pi/2$，再令 $h\downarrow0$，比值 $\Delta_h^2 f(x)/h^2$ 分别趋于 $1$ 和 $3$。因此不可能提高下界常数或降低上界常数。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+两端函数值为零，故弦恒为零。代入式（45.3）得
+$$
+ -3x(1-x)\le f(x)\le -x(1-x),\qquad 0\le x\le1.
+$$
+两个二次函数 $3x(x-1)$ 和 $x(x-1)$ 分别达到下界和上界；中心差分曲率分别是 $6$ 和 $2$。在 $x=1/2$ 的数值界是 $-3/4$ 与 $-1/4$，并非单纯估计的松弛。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+函数处处可微，$f'(0)=0$；零点左侧 $f'(x)=mx$，右侧 $f'(x)=Mx$。若两点同侧，导数弦斜率就是 $m$ 或 $M$。若 $x<0<y$，斜率为 $(My+m(-x))/(y-x)$，是两个常数的凸组合。故按定理 45.1，所有间隔都满足式（45.1）。在原点，$C_h f(0)=(M-m)h/4$，它与 $0$ 的差恰是式（45.5）的右侧。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+取 $k=2\pi/h_0$，$f(x)=x^2/2+2k^{-2}\sin(kx)$。正弦部分在 $x-h_0,x,x+h_0$ 的值相同，故 $\Delta^2_{h_0} f(x)=h_0^2$ 对每个 $x$ 成立。但是在 $x=h_0/4$，$f''(x)=1-2\sin(kx)=-1$；实际上
+$$
+ \frac{\Delta_h^2 f(h_0/4)}{h^2}
+  =1-\frac{8\sin^2(kh/2)}{k^2h^2}\longrightarrow -1 .
+$$
+于是在这个位置取充分小的步长，中心差分为负，违背中点凸性。一个固定步长即使处处检验通过，也可能完全看不见这种波纹。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+$B(t)=\int_0^t2s\,ds=t^2$，且 $H_a(v)=\lambda^{-1}\log(v/a)$，故 $u(t)\le a e^{\lambda t^2}$。取该上界作为函数，便有 $u'(t)=2\lambda t\,u(t)$、$u(0)=a$，积分后给出原式的等号。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+对 $\omega(s)=\sqrt s$，$H_a(v)=2(\sqrt v-\sqrt a)$，它的上端极限为无穷，所以全时间段都有 $u(t)\le(\sqrt a+t/2)^2$。对 $\omega(s)=s^2$，$H_a(v)=1/a-1/v$，只能在 $t<1/a$ 用反解得到 $u(t)\le a/(1-at)$。零起点时 $\int_0^r s^{-1/2}ds$ 有限，而 $\int_{0+}s^{-2}ds$ 发散；故第二个比较条件保证 $u$ 恒零。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+令 $v=\log(e/s)$，得 $ds/s=-dv$，所以零点的倒数积分等同 $\int^\infty v^{-\gamma}dv$，恰在 $\gamma\le1$ 时发散。对 $\gamma=1$，$e^{-B(t)}=1/2$，由式（46.3）得 $u(t)\le \sqrt{e a}$。给定 $a\le1/e$，这个值至多为一，所以反解确实落在对数公式的适用区间内。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+固定终点 $t$，对 $0\le s\le t$ 用 $s^2\le t^2$，线性比较给 $u(t)\le t^2e^t$。若保留 $v(t)=t^2+\int_0^t u(s)\,ds$，则 $v'(t)=2t+u(t)\le2t+v(t)$，$v(0)=0$。乘 $e^{-t}$ 后积分，有
+$$
+ u(t)\le v(t)\le\int_0^t 2s e^{t-s}\,ds
+             =2(e^t-1-t) .
+$$
+因为 $e^{t-s}\le e^t$，新的上界至多是 $t^2 e^t$；当 $t>0$ 时严格小。差别在于误差 $2s\,ds$ 并未在起点一次性注入。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+当 $t\ge0$，有 $\sqrt{u(s)}=s/2$，故 $\int_0^t\sqrt{u(s)}ds=t^2/4=u(t)$。此例有正解，但 $\int_0^r ds/\sqrt s=2\sqrt r<\infty$，不满足定理对保持零解所需的发散条件。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+在 $0<s<1$，$\omega'(s)=\log(1/s)\ge0$、$\omega''(s)=-1/s<0$，且左导数在 $1$ 趋于零，与常数延拓接上。所以它全局非减且凹，并在零点连续为零。由第二节的次可加论证，
+$$
+ |\omega(\max(x,0))-\omega(\max(y,0))|\le\omega(|x-y|).
+$$
+第 46 章第 3 题已证明这种模的零点倒数积分发散。由推论 47.1，任何从零出发的解都与已经存在的恒零解相同。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+正轨迹满足 $\mathcal T(x)=\int_0^x s^{-1/3}ds=3x^{2/3}/2$。因此对每个 $\tau\ge0$，在 $t\le\tau$ 令 $x_\tau(t)=0$，而在 $t>\tau$ 令
+$$
+                        x_\tau(t)=\left(\frac{2(t-\tau)}3\right)^{3/2}.
+$$
+右导数为 $(2(t-\tau)/3)^{1/2}=x_\tau(t)^{1/3}$，趋于零。右侧差商 $x_\tau(t)/(t-\tau)$ 也趋零，与左侧常值段的导数一致，所以在拼接点同样满足方程。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+令 $L=\log(e/x)$，有 $\mathcal T(x)=\int_{L}^\infty v^{-2}dv=1/L$。因此无等待轨迹为 $x(t)=e^{1-1/t}$（$0<t\le1/3$），并取 $x(0)=0$。导数 $t^{-2}e^{1-1/t}$ 随 $t\downarrow0$ 趋零，差商 $t^{-1}e^{1-1/t}$ 也趋零，故该拼接在零点可微且满足方程。等待 $\tau$ 时在 $t\le\tau$ 取零，随后把公式中的 $t$ 换成 $t-\tau$，得到另一条解。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+冻结累计误差得到 $d(t)\le(a+\varepsilon t)e^{2t}$。另一方面令 $v(t)=a+\varepsilon t+2\int_0^t d(s)\,ds$，则 $v'\le \varepsilon+2v$，$v(0)=a$。积分因子给
+$$
+ d(t)\le v(t)\le a e^{2t}+\frac{\varepsilon}{2}(e^{2t}-1).
+$$
+第二项是 $\int_0^t\varepsilon e^{2(t-s)}ds$，不超过 $\varepsilon t e^{2t}$。取右侧为 $d(t)$，其导数恰为 $2d(t)+\varepsilon$、初值为 $a$，故达到较小上界并使原不等式取等。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+对固定 $t>0$，
+$$
+         \frac{x(t)}{a^\beta}=e^{\,1-e^{-t}}a^{\,e^{-t}-\beta}.
+$$
+它在 $a\downarrow0$ 时有界当且仅当 $\beta\le e^{-t}$，所以最大 Hölder 指数是 $e^{-t}$。因为 $e^{-t}<1$，取 $\beta=1$ 时比值发散，甚至相对于零轨迹的单点 Lipschitz 界都不存在，因此包含零的区域也没有有限的统一两点 Lipschitz 常数。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+对充分大的 $x$，
+$$
+ U'(x)=x^{\rho-1}(\log x)^\beta
+        \left(\rho+\frac{\beta}{\log x}\right)>0
+$$
+因为 $\rho>0$。又 $U(tx)/U(x)=t^\rho(1+\log t/\log x)^\beta\to t^\rho$，故指数是 $\rho$。改动 $\beta$ 不改变指数，但慢变因子 $(\log x)^\beta$ 会改变，比如两个不同指数的慢变因子之比可以趋零或无穷。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+$U'(x)=2+\sin(\log x)+\cos(\log x)\ge2-\sqrt2>0$。又 $x\le U(x)\le3x$，所以 $\log U(x)/\log x\to1$。取 $t=e^\pi$，比值为
+$$
+ \frac{U(tx)}{U(x)}
+      =e^\pi\frac{2-\sin(\log x)}{2+\sin(\log x)} .
+$$
+沿 $\sin(\log x)=1$ 和 $\sin(\log x)=-1$ 的两条序列分别恒为 $e^\pi/3$、$3e^\pi$，故不收敛。知道对数增长率只确定幂的粗尺度，不控制变倍时的持续起伏。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+写 $b=\alpha+\rho$。若 $b>-1$，$\int_1^x s^b\,ds=(x^{b+1}-1)/(b+1)\sim x^{b+1}/(b+1)$。若 $b<-1$，$\int_x^\infty s^b\,ds=x^{b+1}/(-b-1)$，甚至是精确等式。两者中 $x^{b+1}=x^{\alpha+1}U(x)$，常数与定理相同。若 $b=-1$，从 $1$ 到 $x$ 的积分为 $\log x$，到无穷的尾积分发散。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+在 $t\ge e$ 取 $U(t)=t^2(\log t)^{-2}$，指数为 $2$、最终非减。第一个积分以 $t^{-1}$ 加权，所以式（48.4）给
+$$
+     \int_e^x t(\log t)^{-2}\,dt\sim\frac{x^2}{2(\log x)^2}.
+$$
+从 $e$ 而不是 $1$ 开始只剔除了固定低端，对首项无影响。第二个积分以 $t^{-4}$ 加权，由式（48.5）得
+$$
+     \int_x^\infty t^{-2}(\log t)^{-2}\,dt
+                    \sim \frac{1}{x(\log x)^2}.
+$$
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+对 $U_1$，加权后为 $1/t$，故尾积分发散。对 $U_2$，加权后为 $1/(t(\log t)^2)$，由 $v=\log t$ 算得从 $x$ 起的尾积分为 $1/\log x$，是有限的。二者都处于 $\alpha+\rho=-1$，所以决定收敛的恰是幂次之外的慢变因子，而不是指数本身。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+积分密度得 $U(x)=Cx^\rho$。又令 $u=st$，
+$$
+ Z(s)=C\rho\int_0^\infty e^{-st}t^{\rho-1}\,dt
+     =C\rho\,s^{-\rho}\Gamma(\rho)
+     =C\Gamma(\rho+1)s^{-\rho}.
+$$
+两式都精确成立。因而正向乘上 $\Gamma(\rho+1)$，反向除以同样的数，确与两个定理一致。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+几何级数给 $Z(s)=\sum_{n\ge1}e^{-sn}=1/(e^s-1)\sim1/s$。于是定理 49.2 的 $\rho=1,L=1,A=1$，得到 $U(x)\sim x/\Gamma(2)=x$。直接计数 $U(x)=\lfloor x\rfloor$，首项相同。变换辨认了主阶增长，不需要恢复每个整数处的跳跃。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+以 $z=e^{-s}$ 代入 $\sum_{n\ge1}z^n/n=-\log(1-z)$，得
+$$
+           Z(s)=-\log(1-e^{-s})\sim\log(1/s).
+$$
+这里 $\rho=0$、$A=1$、$L(x)=\log x$，所以 $U(x)\sim\log x/\Gamma(1)=\log x$。零指数只说明增长比任意正幂慢，并不说明 $\mu$ 的总质量有限。本例总质量就是发散的调和级数。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+对 $s>0$，分部积分的边界项全为零，给
+$$
+ Z(s)=s\int_0^\infty e^{-st}t(1+\sin t)\,dt
+     =\frac1s+\frac{2s^2}{(1+s^2)^2}.
+$$
+正弦部分可取 $-\frac{d}{ds}\int_0^\infty e^{-st}\sin t\,dt$，其中积分为 $1/(1+s^2)$。所以 $Z(s)\sim1/s$。但 $U(t)/t=1+\sin t$ 不收敛，不能得到定理 49.2 的结论。$U'$ 会变负（例如在足够大的奇数倍 $\pi$），故这里不是正测度；非负的累计函数本身并不能代替测度的正性。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+由 $(\log x)^\beta$ 慢变，给定的 $U(x)$ 是指数为 $2$ 的正则变动函数。定理 49.1 给
+$$
+       Z(s)\sim C\Gamma(3)s^{-2}(\log(1/s))^\beta
+             =2C s^{-2}(\log(1/s))^\beta.
+$$
+反向取 $A=6$、$\rho=2$、$L(x)=(\log x)^\beta$，定理 49.2 给 $U(x)\sim(6/\Gamma(3))x^2(\log x)^\beta=3x^2(\log x)^\beta$。慢变因子随尺度保留下来，而 Gamma 常数只取决于幂指数。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+当 $s>0$，$sx-e^x$ 是严格凹函数，最大点由 $e^x=s$ 给出，所以 $f^*(s)=s\log s-s$。当 $s=0$，$-e^x$ 的上确界是零，但只在 $x\to-\infty$ 时逼近。若 $s<0$，沿 $x\to-\infty$ 有 $sx-e^x\to+\infty$，故共轭为 $+\infty$。有限上确界不意味着一定在有限点接触。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+最优位置满足 $s=\operatorname{sgn}(x)|x|^{p-1}$，即 $x=\operatorname{sgn}(s)|s|^{q-1}$，在零点均取零。代入得 $f^*(s)=|s|^q/q$，因为 $(q-1)p=q$。Fenchel–Young 给
+$$
+                      xs\le\frac{|x|^p}{p}+\frac{|s|^q}{q}.
+$$
+等号恰在 $s=\operatorname{sgn}(x)|x|^{p-1}$。若写成通常的 $|xs|$ 上界，只需将两边变量取绝对值，此时等号条件是 $|s|=|x|^{p-1}$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+令 $y=x-a$，有
+$$
+ g^*(s)=\sup_y\bigl((s-b)y-f(y)+(s-b)a-c\bigr)
+       =f^*(s-b)+a(s-b)-c .
+$$
+所以加线性项 $bx$ 平移共轭的斜率参数 $s$；平移原变量 $a$ 则在共轭里加线性项，但其参数要用已被 $b$ 平移过的 $s-b$。常数项 $c$ 在共轭中取负。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+在 $x=0$，支撑斜率区间是 $[-1,1]$，所以 $|s|\le1$ 时最大点为零。对 $|s|>1$，最大点满足 $s=mx+\operatorname{sgn}(x)$，故
+$$
+ x(s)=\frac{\operatorname{sgn}(s)(|s|-1)_+}{m},
+ \qquad f^*(s)=\frac{(|s|-1)_+^2}{2m}.
+$$
+将最优点代入或用定理 50.2 都能比较，得到共轭导数为 $x(s)$，它在 $s=\pm1$ 都连续。原函数在零点却有左右斜率 $-1,1$，因而不可微。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+若 $0\le s\le1$，在 $x\le0$ 有 $sx\le0$，在 $x\ge0$ 有 $(s-1)x\le0$，最大值零在 $x=0$ 取得。若 $s<0$，令 $x\to-\infty$；若 $s>1$，令 $x\to+\infty$；两者都得 $f^*(s)=+\infty$。所以 $f^{**}(x)=\sup_{0\le s\le1}sx$，等于 $x$ 当 $x\ge0$，等于零当 $x\le0$。在 $x=0$，区间 $[0,1]$ 中每个斜率都产生同一个最大值零，正是该角点的支撑斜率区间。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+当 $|x|\le\lambda$，$x/\lambda\in[-1,1]=\partial f(0)$，故近端点为零。当 $x>\lambda$，取 $p=x-\lambda>0$ 满足式（51.2）；当 $x<-\lambda$，相应取 $p=x+\lambda$。代入目标得到
+$$
+ P_\lambda f(x)=\operatorname{sgn}(x)(|x|-\lambda)_+,\qquad
+ E_\lambda f(x)=
+ \begin{cases}
+  x^2/(2\lambda),&|x|\le\lambda,\\
+  |x|-\lambda/2,&|x|\ge\lambda .
+ \end{cases}
+$$
+在 $x=\lambda$，内侧导数为 $1$，外侧也为 $1$；在 $x=-\lambda$，两侧均为 $-1$，所以接得上。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+目标关于 $y$ 的导数为 $my+(y-x)/\lambda$，故
+$$
+ P_\lambda f(x)=\frac{x}{1+\lambda m},
+ \qquad E_\lambda f(x)=\frac{m}{2(1+\lambda m)}x^2 .
+$$
+包络导数的 Lipschitz 常数等于 $m/(1+\lambda m)$，随 $m\to\infty$ 趋于 $1/\lambda$。因此对普遍有限凸函数，定理中的常数不能统一缩小。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+从 $b+(y-x)/\lambda=0$ 得 $P_\lambda f(x)=x-\lambda b$。代入得
+$$
+ E_\lambda f(x)=b(x-\lambda b)+c+\lambda b^2/2
+               =f(x)-\lambda b^2/2 .
+$$
+原函数的唯一支撑斜率就是 $b$，因此式（51.5）在这个仿射例子中处处达到上界。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+$f$ 在 $p<0$、$p=0$、$p>0$ 的支撑斜率分别为 $\{0\},[0,1],\{1\}$。所以近端点分别为 $x$（$x<0$）、$0$（$0\le x\le\lambda$）、$x-\lambda$（$x>\lambda$）。而 $f^*$ 是区间 $[0,1]$ 的指标凸函数，近端最小化是在此区间中找距离 $x/\lambda$ 最近的值：
+$$
+                P_{1/\lambda}f^*(x/\lambda)=\max(0,\min(1,x/\lambda)).
+$$
+乘 $\lambda$ 得到三个区域里的残差 $0,x,\lambda$，正好与前面的近端点相加还原 $x$。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+由第 1 题的包络公式，
+$$
+          (E_\lambda f)'(c\lambda)=\max(-1,\min(1,c)).
+$$
+极限随 $c$ 可遍历 $[-1,1]$，正是 $|x|$ 在零点的支撑斜率区间；即使每条路径都逼近同一横坐标 $0$，局部梯度也不一定取同一极限。包络的逐点收敛只约束函数值，原函数在零点根本没有唯一导数，因此没有矛盾。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+对任一分割，所有增量均非负，其和为一，所以增量的 $p$ 次幂和至多为一，单段分割达到这个值。因此 $V_p=1$。在 $N$ 等分上，每个增量不超过 $2/N$，故幂和至多 $(2/N)^{p-1}$ 乘增量和一。只要 $p>1$，该上界便趋零。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+精确帐篷公式给出 $V_p^p=2\sum_{j\ge1}j^{-p/2}$。所以 $V_1,V_2$ 都无穷，$V_3$ 有限。改动后平方和与 $\sum_{j\ge2}1/[j(\log j)^{2\beta}]$ 的收敛性相同；积分中代换 $u=\log x$ 后，相应尾积分等于 $\int u^{-2\beta}\,du$。故 $V_2<\infty$ 当且仅当 $\beta>1/2$，等号时不能收敛。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+若 $s\le t$，则 $(\sqrt t-\sqrt s)^2\le t-s$，因为展开后只需 $s\le\sqrt{ts}$。这给出 $1/2$-Hölder 界。令 $s=0$，相应 Lipschitz 比为 $1/\sqrt t$，趋于无穷。由于 $f$ 单调，任一分割的绝对增量和等于 $f(1)-f(0)=1$，故 $p$ 次幂和至多一；单段分割达界，所以每个 $V_p$ 都等于一。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+任取 $[c,d]$ 的分割，其像是一串非减的时间；去掉重复时间只会去掉零增量。留下的点构成 $[a,b]$ 的分割，故 $V_p(f\circ\phi)\le V_p(f)$。反过来，对 $[a,b]$ 的任一严格递增分割，满射保证每个内点有原像。不同像值的任意两个原像按照同一先后顺序排列，端点可选 $c,d$。由此拉回整个分割且不改变其增量，得到反向不等式。常值段只在第一步产生重复点。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+每座帐篷同高 $N^{-1/p}$，故 $\|f_N\|_\infty=N^{-1/p}\to0$。有限版的帐篷公式同样成立，给
+
+$$
+V_p(f_N)^p=2N(N^{-1/p})^p=2,\qquad
+V_q(f_N)=2^{1/q}N^{1/q-1/p}.
+$$
+
+当 $q>p$，后一指数为负，所以较大指数下的变差趋零；在原指数下，$V_p(f_N)=2^{1/p}$ 不动。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+对任一小段，用均值定理得 $g(t_j)-g(t_{j-1})=2\xi_j(t_j-t_{j-1})$，其中 $\xi_j$ 在该小段内。左端点和与 $2t^2$ 的 Riemann 和只相差一个趋零的量：$|t_{j-1}-\xi_j|$ 不超过网格直径。故 $\int_0^1 f\,dg=\int_0^1 2t^2\,dt=2/3$。$df$ 的每段增量就是时间增量，另一积分直接化成 $\int_0^1 t^2\,dt=1/3$。和为一，等于两端乘积之差。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+在 $f$ 的紧值域上，$\Phi'$ 为 Lipschitz，故 $\Phi'\circ f$ 有有限 $p$-变差。于是因 $2/p>1$，Young 积分存在。在分割上逐段用 Taylor 公式，$\Phi(f(t_j))-\Phi(f(t_{j-1}))$ 与 $\Phi'(f(t_{j-1}))\Delta f_j$ 的差至多为 $(\sup|\Phi''|)\,|\Delta f_j|^2/2$。而
+
+$$
+\sum_j|\Delta f_j|^2\le
+(\max_j|\Delta f_j|)^{2-p}V_p(f;[a,b])^p\longrightarrow0.
+$$
+
+这里用了一致连续和 $2-p>0$。左边 Taylor 增量望远镜求和，右边的一次项和收敛到 Young 积分，得到所求等式。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+记 $\omega_f(\delta)=\sup_{|u-v|\le\delta}|f(u)-f(v)|$。对网格直径至多 $\delta$ 的分割，比较其标记和与任何细化的标记和。在一段原区间里，原标记的读数可反复乘细段增量而总贡献不变；换成细标记后，每项改变的绝对值不超过 $\omega_f(\delta)|\Delta g|$。从而整体误差至多 $\omega_f(\delta)V_1(g)$。任意两份细划分都可比较到公共细化，此界趋零，故存在与标记无关的极限。这一步用不到 $f$ 的变差。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+对任意 $0<\gamma<1$，系数为 $2^{-k\gamma}$ 的这类正弦或余弦级数满足
+
+$$
+\sum_{2^kh\le1} h\,2^{k(1-\gamma)}
+ +2\sum_{2^kh>1}2^{-k\gamma}\le C_\gamma h^\gamma
+\qquad (0<h\le1).
+$$
+
+低频几何和由最大项控制，高频几何和由第一项控制，因此分别代入 $\gamma=\alpha,1-\alpha$ 即证两个 Hölder 条件。另一方面，网格正交只保留同频交叉项，其系数乘积仍为 $2^{-k\alpha}2^{-k(1-\alpha)}=2^{-k}$。所以得到完全相同的 $S_\Pi$ 下界 $2(N-2)$，并发散。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+先对每个固定分割取一致极限，再取上确界，得 $V_p(f)\le\liminf_n V_p(f_n)<\infty$，故各份积分都存在。选 $p'>p$，仍满足 $1/p'+1/q>1$。令 $h_n=f_n-f$；其 $p$-变差由 Minkowski 界一致有界，于是
+
+$$
+V_{p'}(h_n)^{p'}\le
+(2\|h_n\|_\infty)^{p'-p}V_p(h_n)^p\longrightarrow0.
+$$
+
+积分的线性来自标记和的线性。对 $\int h_n\,dg$ 应用 Young 界，误差至多为 $C V_{p'}(h_n)V_q(g)$，而剩下的端点项 $h_n(a)(g(b)-g(a))$ 也趋零。这证实积分随所给的一致极限收敛。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+对任意 $\epsilon>0$，选整数 $m$ 使 $M/m<\epsilon$。当 $\|x\|<r/m$ 时，有 $\|A(x)\|=\|A(mx)\|/m\le M/m$。所以 $A$ 在零点连续，实线性由有理齐次性取极限得到。对非零 $x$，任取 $0<t<r/\|x\|$，实齐次性给 $t\|A(x)\|=\|A(tx)\|\le M$。让 $t$ 从下方趋于 $r/\|x\|$，得到所求算子范数界。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+共轭 $z\mapsto\overline z$ 连续且可加，却把 $i$ 送成 $-i$，所以并非复线性。设 $A_n(x)=2^{-n}f(2^n x)$，若复结构缺陷一致不超过 $C$，则 $\|A_n(ix)-iA_n(x)\|\le2^{-n}C$。取极限得 $A(ix)=iA(x)$。$f$ 的局部有界性转移给与它一致接近的 $A$，故 $A$ 已实线性；加上与乘 $i$ 对易，即是复线性。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+同号非零输入产生缺陷绝对值 $\delta$。异号输入的两个原值抵消，故缺陷就是 $f(x+y)$，其模至多 $\delta$；若某输入为零则缺陷为零。因此最大缺陷恰为 $\delta$。若加法 $A$ 与有界的 $f$ 相差一致有界，则 $A$ 自己也有界；利用 $A(nx)=nA(x)$ 可知只能为零。于是最小一致误差就是 $\|f\|_\infty=\delta$，确实达到 Hyers 上界。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+中点条件第一次用在 $(x,y)$，第二次用在 $(x+y,0)$，借 $f(0)=0$ 得到
+
+$$
+\left\|f((x+y)/2)-\tfrac12(f(x)+f(y))\right\|\le\epsilon,\qquad
+\left\|f((x+y)/2)-\tfrac12 f(x+y)\right\|\le\epsilon .
+$$
+
+两式相减并乘二，给加法缺陷至多 $4\epsilon$。应用 Hyers 定理即有唯一的加法修正在一致有界误差内，且误差不超过 $4\epsilon$。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+令实轴上的 $f(x)=|x|$。它满足 $f(2x)=2f(x)$，所以 $A_n=f$；但 $f(1)+f(-1)=2\ne f(0)$。放大的输入对 $(2^n,-2^n)$ 的缺陷模是 $2^{n+1}$，除以 $2^n$ 后仍为二，并未趋零。因此失败的是用统一缺陷界证明极限可加的那一步，二倍条件只保证了这条极限的存在。
+
+</div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+$p=1/2$ 时，向外缩放 $A_n(x)=2^{-n}f(2^n x)$，相邻项界为 $\epsilon 2^{-k/2}\|x\|^{1/2}$。第 $n$ 项后的尾界是
+
+$$
+\|A(x)-A_n(x)\|\le
+\frac{\epsilon\,2^{-n/2}}{1-2^{-1/2}}\|x\|^{1/2}.
+$$
+
+这里 $n=0$ 就是距原函数的界。$p=2$ 时向内缩放 $B_n=2^n f(2^{-n}x)$，相邻项界为 $\epsilon2^{-k-1}\|x\|^2$。尾界为 $\epsilon 2^{-n}\|x\|^2$，取 $n=0$ 得误差至多 $\epsilon\|x\|^2$。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+$p>1$ 时定理给 $A(x)=\lim_n 2^n f(2^{-n}x)$ 且 $f(0)=0$。在 $2^{-n}x$ 用零点的微分式，乘回 $2^n$ 以后，导数项为 $Df(0)x$，余项趋零。因此 $A=Df(0)$。$0<p<1$ 时，局部有界使 $A$ 为实线性；故
+
+$$
+\|f(tx)/t-A(x)\|=\|f(tx)-A(tx)\|/t
+\le \frac{\epsilon}{1-2^{p-1}}t^{p-1}\|x\|^p\longrightarrow0 .
+$$
+
+同一个修正分别表现为原点的一阶局部读数和远处每单位放大量的极限。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+加法性给出 $A(2^{-k})=2^{-k}A(1)$，这只用有理齐次性。在任一原点邻域内，当 $k$ 充分大时能代入 $x=2^{-k}$，但
+
+$$
+\frac{|f(2^{-k})-A(2^{-k})|}{2^{-k}}
+=|-k\log 2-A(1)|\longrightarrow\infty .
+$$
+
+所以即使只在原点附近要求相对误差有界，也不可能实现。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+对非负 $x,y$，$0<p<1$ 时 $(x+y)^p\le x^p+y^p$；例如对 $x>0$ 把 $y$ 变为 $y/x$ 后对增量函数求导即证。凹性又给 $x^p+y^p\le2^{1-p}(x+y)^p$。结合得
+
+$$
+0\le x^p+y^p-(x+y)^p\le (1-2^{p-1})(x^p+y^p).
+$$
+
+$x=y>0$ 达等，故缺陷常数最小恰为所求。如果某加法修正 $A$ 与 $f$ 的误差至多 $Cx^p$，则 $|A(2^n x)|\le(1+C)2^{np}x^p$。用 $A(2^n x)=2^n A(x)$ 并令 $n\to\infty$，得到 $A(x)=0$。其误差恰为 $x^p$，因此在这个半轴例子中向外缩放的常数达到。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+二次函数的缺陷为 $2xy$，而 $|2xy|\le x^2+y^2$，同取 $x=y\ne0$ 达等，所以 $\epsilon_{\min}=1$。向内缩放 $2^n f(2^{-n}x)=2^{-n}x^2\to0$，其修正是 $A=0$。相应误差恰为 $x^2=\epsilon |x|^2/(2^{2-1}-1)$，所给常数在 $p=2$ 不能再减小。
+
+</div>
+
+## 第五十六章
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+Borel 引理对增长没有要求，故存在所求的紧支撑光滑函数。若解析，则 Taylor 系数必须是 $a_n/n!=n!$。对任意非零实数 $x$，相邻两项绝对值之比为 $(n+1)|x|\to\infty$，这些项甚至不趋零。故收敛半径为零，不可能是解析函数的 Taylor 级数。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+令 $C_{n,j}=|a_n|\|(y^n\chi(y))^{(j)}\|_\infty/n!$。对每个 $j<n$，要求 $\lambda_n\ge(C_{n,j}/\epsilon)^{1/(n-j)}$ 即可。同时要求
+
+$$
+\lambda_n\ge\max\left\{1,\ \max_{0\le j<n}(C_{n,j}/\epsilon)^{1/(n-j)}\right\}
+$$
+
+便统一控制所有低阶导数。若还有支撑要求，把对应下界一并取最大。$j=n$ 时缩放指数为零，而且 $g_n^{(n)}(0)=a_n$ 完全不随 $\lambda_n$ 改变；当 $|a_n|>\epsilon$ 时，无法达到该范数界。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+在 $x>0$ 上每次求导都给出 $1/x$ 的某个多项式乘 $e^{-1/x^2}$。对任意固定多项式，这个乘积比每个固定的 $x$ 正幂都衰减得快。由此可归纳用差商证明从右侧延至零的每阶导数都为零，而左侧本来就恒零。取一个在零附近为一的光滑截断乘上它，得到紧支撑且在任意小的正侧邻域内非零的平坦函数；与恒零函数成对即是例子。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+把 Leibniz 公式 $(fg)^{(n)}(0)=\sum_{k=0}^n\binom nk f^{(k)}(0)g^{(n-k)}(0)$ 除以 $n!$，所得恰好是形式级数乘积第 $n$ 项的卷积系数。因此 $\mathcal B(fg)=\mathcal B(f)\mathcal B(g)$。若 $f(0)\ne0$，连续性保证在足够小的邻域里 $1/f$ 是光滑函数。该式用在 $f(1/f)=1$ 上，给 $\mathcal B(1/f)=\mathcal B(f)^{-1}$。这里右边是常数项非零的形式级数逆，左边只需要在原点邻域定义，不要求真实倒数在整条实轴上存在。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+令 $g_n=0$（$n\le m$）。对所有 $n>m$，用 56.1 的缩放，使每个 $0\le j<n$ 的导数范数至多 $\epsilon 2^{-n}$，并使支撑在 $[-R,R]$。对固定任意阶 $j$，仍有一个一致收敛的高指标尾，故所得函数光滑。对 $j\le m$，所有非零项都可使用这条范数界，因此
+
+$$
+\|f^{(j)}\|_\infty\le\epsilon\sum_{n>m}2^{-n}\le\epsilon .
+$$
+
+各项在零点的相应读数未受缩放影响，仍实现给定序列。
+
+</div>
+
+## 第五十七章
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+$F_0$ 不依赖 $y$，所以 $\bar\partial F_0=f'(x)/2$，一般不在实轴消失。对 $F_1$，$\partial_x$ 给 $f'+iyf''$，而 $i\partial_y$ 给 $-f'$，因此 $\bar\partial F_1=iyf''/2$。加入项 $iy f'$ 的函数值虽为 $O(y)$，但对 $y$ 求导是零阶量，正好消掉原来的零阶缺陷。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+令 $v=\lambda_k y$，把该项写成 $i^k f^{(k)}(x)\lambda_k^{-k}v^k\chi(v)/k!$。故混合导数范数不超过
+
+$$
+\frac{\|f^{(k+a)}\|_\infty}{k!}\,
+\lambda_k^{b-k}\|(v^k\chi(v))^{(b)}\|_\infty .
+$$
+
+当 $a+b<k$ 时必有 $b<k$，因此随着 $\lambda_k$ 放大，每个这类界都可变小，且固定 $k$ 时条件只有有限个。若 $b=k$，指数变为零，在实轴的相应法向导数又已固定为 $i^k f^{(k)}$，不能再通过放大 $\lambda_k$ 普遍压小。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+$\bar\partial |z|^2=z$，故 $\bar\partial F(z)=\eta'(|z|^2)z$。在 $w=0$，Cauchy–Green 的右侧变成
+
+$$
+-\frac1\pi\int_{\mathbb C}\eta'(|z|^2)\,dA
+=-2\int_0^\infty \eta'(r^2)r\,dr
+=-\int_0^\infty\eta'(s)\,ds=1.
+$$
+
+最后一步用到紧支撑和 $\eta(0)=1$。如果把正文前面的负号去掉，这个例子会给出错误的 $-1$。
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+记 $R_A=(zI-A)^{-1}$，则 $R_A-R_B=R_A[(zI-B)-(zI-A)]R_B=R_A(A-B)R_B$。用自伴性，各因子范数至多 $1/|y|$。所以差积分的绝对估计有权 $|y|^{-2}$。$F_1$ 只有 $O(|y|)$ 的 $\bar\partial$ 界，用此方法会碰上不可积的 $1/|y|$；$F_2$ 的 $O(y^2)$ 给有界乘积，因支撑紧而可积。这不是说一次延拓对每个固定矩阵的积分必定发散，而是说这里的统一预解式上界不能为它提供这个差估计。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+Cauchy–Green 逐一给出两个积分的值 $F(w)$、$G(w)$，它们都等于 $f(w)$。若再有至少一阶的消失，矩阵积分的范数在实轴附近由可积函数控制，可以按有限谱分解组合各本征值的标量积分。每个本征值处都给同一个 $f(w)$，故得到同一个矩阵 $f(A)$。延拓只是重建的辅助函数，不是对谱施加的额外数据。
+
+</div>
+
+## 第五十八章
+
+<div data-mb-solution="ch58-ex01-answer" data-mb-for="ch58-ex01">
+
+若 $x\in X$ 不是孤立点，则单点集 $\{x\}$ 闭且没有内点，所以它的补集开且稠密。对可数个需要去掉的点取补集之交，由 Baire 定理仍稠密。若允许孤立点 $x$，去掉它之后，非空开集 $\{x\}$ 就与补集不相交；例如只有一个点的完备空间最直接。
+
+</div>
+
+<div data-mb-solution="ch58-ex02-answer" data-mb-for="ch58-ex02">
+
+每个包含零的相对邻域都同时含 $\sin(1/x)=1$ 与 $\sin(1/x)=-1$ 的点，且函数值绝对值不超过一，所以 $\omega_f(0)=2$。令 $f_n(x)=f(x)$ 当 $|x|\ge1/n$，而在 $[-1/n,1/n]$ 令 $f_n(x)=nx\sin n$。两个端点值和外部匹配，$f_n$ 连续，且 $f_n(0)=0$。每个 $x\ne0$ 终会落到外部，所以逐点收敛。
+
+</div>
+
+<div data-mb-solution="ch58-ex03-answer" data-mb-for="ch58-ex03">
+
+当 $0<\tau\le1$，集合 $E_\tau=\{f\ge\tau\}$ 只含有限个分母不超过 $1/\tau$ 的有理点，是闭集。连续函数 $x\mapsto(1-n\,d_X(x,E_\tau))_+$ 逐点趋于其指示函数，因此是 Baire 一类。当 $\tau=0$ 时，集合是全空间，指示函数恒为一。所有有理点的指示函数不是这两者之一；它在每点振荡为一，故不是 Baire 一类。事实上它是这些正阈值指示函数点态递增的极限，说明 Baire 一类并不自动对再次取点态极限封闭。
+
+</div>
+
+<div data-mb-solution="ch58-ex04-answer" data-mb-for="ch58-ex04">
+
+记 $m$ 为 $f$ 的一个有限下界。取 $y=x$ 得 $m\le f_n(x)\le f(x)$，所以它们处处有限，且由 $nd_X$ 的系数可见随 $n$ 单调不减。三角不等式给 $f(y)+n d_X(x,y)\le f(y)+n d_X(x',y)+n d_X(x,x')$，先对 $y$ 取下确界、再互换 $x,x'$，得到 $n$-Lipschitz。
+
+对固定 $x$，选 $y_n$ 使 $f(y_n)+n d_X(x,y_n)\le f_n(x)+1/n$。于是 $d_X(x,y_n)\le(f(x)-m+1/n)/n\to0$；由下半连续性 $f(x)\le\liminf f(y_n)$。又有 $f_n(x)\ge f(y_n)-1/n$，故 $\liminf f_n(x)\ge f(x)$。与原上界合并得到逐点收敛。
+
+</div>
+
+<div data-mb-solution="ch58-ex05-answer" data-mb-for="ch58-ex05">
+
+因 $C$ 闭，连续函数 $(1-n d_X(x,C))_+$ 在 $C$ 上等于一，在补集的每个点最终等于零，因此给出所需逐点极限。补集是开集，那里 $\mathbf1_C$ 局部恒零。$C$ 无处稠密，故任何 $x\in C$ 的每个邻域都有补集点，与 $f(x)=1$ 不符，所以每个 $C$ 上的点在原空间不连续。但限制到 $C$ 后函数恒等于一，故每点相对连续。
+
+</div>
+
+## 第五十九章
+
+<div data-mb-solution="ch59-ex01-answer" data-mb-for="ch59-ex01">
+
+$\mathcal F(0)$ 是零函数。由 $2|xy|\le x^2+y^2$，有 $|F(x,y)|\le1/2$；$0<|x|\le1$ 时选 $y=x$（或 $y=-x$）取等。因此在 $x=0$ 不具有截面一致连续性。对 $x_0\ne0$，在其附近取闭区间 $I$ 避开零，$F$ 在紧集 $I\times[-1,1]$ 联合连续，故一致连续，能同时控制所有 $y$。所以截面映射的连续点集为 $[-1,1]\setminus\{0\}$，端点按相对拓扑理解。
+
+</div>
+
+<div data-mb-solution="ch59-ex02-answer" data-mb-for="ch59-ex02">
+
+在某个网格小段，写 $y=(1-a)y_j+ay_{j+1}$，$0\le a\le1$。插值误差不超过
+
+$$
+(1-a)L_x|y-y_j|+aL_x|y-y_{j+1}|
+=2L_x a(1-a)/n\le L_x/(2n).
+$$
+
+每个插值截面映射由有限个 $F(x,y_j)$ 连续系数组合而成，故关于上确界范数连续。若 $L_x$ 有统一上界，这些连续映射一致趋于 $\mathcal F$，因此 $\mathcal F$ 自己处处连续，再由 59.3 的三角不等式得联合连续。这时不必诉诸 Baire 定理来排除坏点。
+
+</div>
+
+<div data-mb-solution="ch59-ex03-answer" data-mb-for="ch59-ex03">
+
+每个 $F_j$ 给一个稠密 $G_\delta$ 集 $A_j$。其交仍是稠密 $G_\delta$，因为把各 $A_j$ 的开稠密因子合成一个可数族仍可使用 Baire 定理。对 $x$ 在交集中，每个 $j$ 的参数都可一同受控，但网径仍可以依赖 $j$。取 $F_j(x,y)=\sin(jx)$（与 $y$ 无关）：都在零处连续，可是 $x_j=\pi/(2j)\to0$ 而 $F_j(x_j,\cdot)=1$，故不存在统一关于 $j$ 的连续性模。
+
+</div>
+
+<div data-mb-solution="ch59-ex04-answer" data-mb-for="ch59-ex04">
+
+乘法和余弦都是连续的，所以 $F$ 联合连续。对 $x=0$、任意 $x'\ne0$，取 $y=\pi/x'$，两值相差 $2$。若 $x\ne0$，令 $x_k=x(1+1/(2k))$、$y_k=2\pi k/x$。则 $x_k\to x$，而 $\cos(xy_k)=1$、$\cos(x_ky_k)=\cos(2\pi k+\pi)=-1$，所以上确界差至少 $2$。函数值在 $[-1,1]$，上确界差也恰为 $2$。这证明了处处不连续，也体现最大差的见证参数可以跑向无穷远。
+
+</div>
+
+<div data-mb-solution="ch59-ex05-answer" data-mb-for="ch59-ex05">
+
+取 $X=[-1,1]$，$y,z\in[-1,1]$，令 $H(x,y,z)=yz/(y^2+z^2)$ 当 $(y,z)\ne(0,0)$，否则令其为零。固定参数时每条坐标线都连续：第一坐标根本不改变函数，后两个坐标沿零轴为零，其余截线分母不消失。可是对每个 $x$，沿 $y=z\to0$ 得值 $1/2$，而 $H(x,0,0)=0$。打包成 $Y=[-1,1]^2$ 后，截面不在 $C(Y)$ 内；所以既不能套 59.3，也不存在要求中该类全部垂直点联合连续的第一变量点。
+
+</div>
+
+## 第六十章
+
+<div data-mb-solution="ch60-ex01-answer" data-mb-for="ch60-ex01">
+
+$a_{nj}=1$ 当 $j=2n+1$，其余为零。每行绝对和及普通行和都为一，固定 $j$ 至多在某一行出现，所以列系数趋零，故正则。但对 $x_j=(-1)^j$，它只读奇数项，输出恒为 $-1$；原序列则在两个值间振荡。正则性保证已经存在的极限被保留，而不保证所有输出上出现的极限都对应某个输入极限。
+
+</div>
+
+<div data-mb-solution="ch60-ex02-answer" data-mb-for="ch60-ex02">
+
+第 $n$ 行只有 $a_{n,n}=n+1,a_{n,n+1}=-n$ 两项非零，其行和为一，绝对和 $2n+1$ 无界；固定列最终消失。代入后
+
+$$
+(Tx)_n=(-1)^n\left(\frac{n+1}{\sqrt n}+\frac{n}{\sqrt{n+1}}\right).
+$$
+
+括号内至少为 $\sqrt n$，故不趋零，而输入序列趋零。这明确显示失败来自绝对权重放大。
+
+</div>
+
+<div data-mb-solution="ch60-ex03-answer" data-mb-for="ch60-ex03">
+
+$\sum_{j=0}^n(j+1)=(n+1)(n+2)/2$，所以非负的行和等于一，绝对和也为一。固定 $j$，$\frac{2(j+1)}{(n+1)(n+2)}$ 趋零，三条件全部满足。代入数据后，每个非零行项等于 $2/((n+1)(n+2))$，共有 $n+1$ 项，因此 $(Tx)_n=2/(n+2)\to0$，保留了原序列极限。
+
+</div>
+
+<div data-mb-solution="ch60-ex04-answer" data-mb-for="ch60-ex04">
+
+对收敛到 $L$ 的输入，第一次正则性给 $(Tx)_n\to L$。这个输出已经是普通收敛序列；直接把整个序列作为下一次的输入，第二次正则性给 $(S(Tx))_n\to L$。两步的每份行和分别在有界序列上存在，所以逐次作用是良定义的。我们没有声称能将 $S(Tx)$ 中的双无限和随意换序；那个问题如果需要表示为一个显式的乘积矩阵，应另验绝对收敛条件。
+
+</div>
+
+<div data-mb-solution="ch60-ex05-answer" data-mb-for="ch60-ex05">
+
+等比求和得到
+
+$$
+\frac1{n+1}\sum_{j=0}^n e^{ij\theta}
+=\frac{1-e^{i(n+1)\theta}}{(n+1)(1-e^{i\theta})}\longrightarrow0.
+$$
+
+因为相邻原项的差的模恒为 $|e^{i\theta}-1|>0$，原序列不能收敛。这个序列并未满足正则性定义中的输入普通收敛条件，因此输出出现极限不会与正则性矛盾。
+
+</div>
+
+## 第六十一章
+
+<div data-mb-solution="ch61-ex01-answer" data-mb-for="ch61-ex01">
+
+部分和 $s_{2k}=1$、$s_{2k+1}=0$，所以普通级数不收敛。前缀平均中的一和零数量相差至多一，Cesàro 和为 $1/2$。Abel 幂级数为 $\sum(-r)^n=1/(1+r)$，令 $r\uparrow1$ 也得 $1/2$。两种方法都抹平了固定幅度的奇偶振荡，但这不代表某个原部分和真的接近 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch61-ex02-answer" data-mb-for="ch61-ex02">
+
+对 $\sum_{n\ge0}(-1)^nr^{n+1}=r/(1+r)$ 在 $0<r<1$ 逐项求导，得 $\sum(-1)^n(n+1)r^n=(1+r)^{-2}$，故 Abel 和 $1/4$。每两项 $(2j+1)-(2j+2)=-1$，所以 $s_{2k+1}=-(k+1)$，而多出一个正项时 $s_{2k}=k+1$。两者相加为零，前缀部分和平均在奇点为零，在偶点为 $(k+1)/(2k+1)$。后者趋于 $1/2$，故没有 Cesàro 和。这提供 Abel 可和而 Cesàro 不可和的严格例子。
+
+</div>
+
+<div data-mb-solution="ch61-ex03-answer" data-mb-for="ch61-ex03">
+
+有限前缀 $k<K$ 用 $1-r_n^k\le k/n$ 控制；从 $K$ 到 $n$ 的部分估计为 $\eta$；从 $n+1$ 开始用 $|a_k|\le\eta/k\le\eta/n$ 与几何级数，估计为 $\eta$。于是
+
+$$
+\left|s_n-\sum_{k\ge0}a_k r_n^k\right|
+\le\frac1n\sum_{k=0}^{K-1}k|a_k|+2\eta.
+$$
+
+在 $K$ 固定时，和是一个有限常数，除以 $n$ 趋零。如果尾部条件允许对任意小 $\eta$ 重新选取 $K$，则得到差趋零；这正是小量条件的作用。
+
+</div>
+
+<div data-mb-solution="ch61-ex04-answer" data-mb-for="ch61-ex04">
+
+对于 $a_k=(-1)^k/k$，有 $k|a_k|=1$，所以满足大 $O$ 而不是小 $o$ 条件。但由交错级数判据，$1/k$ 单调趋零，级数普通收敛。61.3 陈述的是充分条件，不是必要条件；一个不满足其假设但仍收敛的级数当然不构成反例。这也不凭本例证明一般大 $O$ 条件的 Abel 返回定理。
+
+</div>
+
+<div data-mb-solution="ch61-ex05-answer" data-mb-for="ch61-ex05">
+
+正弦是 $1$-Lipschitz，而 $\log(n+2)-\log(n+1)=\log(1+1/(n+1))\le1/(n+1)$，所以所需差界成立。令 $n_\ell+1=\lfloor e^{2\pi\ell+\pi/2}\rfloor$，其对数与 $2\pi\ell+\pi/2$ 的差趋零，得到子列 $s_{n_\ell}\to1$；将角度换成 $2\pi\ell+3\pi/2$ 同样得到一条趋于 $-1$ 的子列。故原序列不收敛。若 Cesàro 平均收敛，由 61.4 及刚证的相邻差界，就必有原序列收敛，发生矛盾。
+
+</div>
+
+## 第六十二章
+
+<div data-mb-solution="ch62-ex01-answer" data-mb-for="ch62-ex01">
+
+**解答。** $a_n\to0$ 只控制了最后跨越目标时的误差，不能保证一定跨到目标的另一侧。如果正项的总和有限，则当需要继续上升时，剩余正项可能全部加完也达不到目标；负项同理。例如 $a_n=2^{-n}$ 每项趋于零，但从零开始所有正项的和仅为一，无法重排到二。对于任意绝对收敛级数，给定 $\varepsilon$ 先使原序尾绝对值之和小于 $\varepsilon$。任何排列足够晚时都已使用全部原序前缀，其余有限项的和的模长至多为该尾绝对值之和，因此重排的部分和与原序的和的差不超过 $2\varepsilon$，只能收敛到同一值。
+
+</div>
+
+<div data-mb-solution="ch62-ex02-answer" data-mb-for="ch62-ex02">
+
+**解答。** 取 $r=2,s=1$，前 $N$ 块包括前 $2N$ 个正项与前 $N$ 个负项，所以
+
+$$
+S_N^{\rm block}=H_{4N}-\tfrac12H_{2N}-\tfrac12H_N.
+$$
+
+写 $H_M=\log M+\gamma+o(1)$，常数 $\gamma$ 及 $\log N$ 全部抵消，得到 $\log4-\tfrac12\log2=\tfrac32\log2$。每块三个项，块内某个部分和与前一块末的差不超过该块三个项的绝对值之和；这些项的索引都随 $N$ 趋于无穷，所以这段差趋于零。整个排列收敛到 $\tfrac32\log2$。
+
+</div>
+
+<div data-mb-solution="ch62-ex03-answer" data-mb-for="ch62-ex03">
+
+**解答。** 先连续取未使用的负项直至部分和低于 $-1$，然后连续取未使用的正项直至严格高于 $2$，再取负项直至低于 $-1$，循环进行。同号项均按原序取用且各侧的剩余和永远无穷，所以每一阶段有限结束；每个完整轮次消耗至少一个正项与一个负项。在每轮结束时插入一个尚未使用的零项（如果存在），则全部索引最终都得到使用。上穿、下穿对应的误差分别不超过该阶段最后一个正项和负项的模长，都趋零；阶段内部单调，所以所求的上下极限恰是 $2$ 和 $-1$。在每次上升阶段，首次达到或超过 $1/3$ 时的误差属于 $[0,u_{i_r}]$，其中 $u_{i_r}\to0$。这样取出的部分和形成趋于 $1/3$ 的子列。
+
+</div>
+
+<div data-mb-solution="ch62-ex04-answer" data-mb-for="ch62-ex04">
+
+**解答。** 将严格正项顺序记为 $u_j$，严格负项记为 $-v_j$。第 $r$ 轮先用一个正项，再继续用正项直至部分和至少为 $r+v_r$，最后加入负项 $-v_r$，必要时插入一个零项。每轮至少用一个正项保证所有正项最终都出现，即使某轮开始时部分和已很高；每轮恰用下一负项保证所有负项也出现。轮末部分和 $S_r\ge r$。在下一轮的正项阶段，它始终不小于 $S_r$，而下一轮取完最后一个负项后的值为 $S_{r+1}\ge r+1$，零项不变。因此不仅轮末，所有充分靠后的部分和都任意大。若仅知道某个轮末子列趋无穷而未控制中间的下降，不能推出全序列趋无穷。
+
+</div>
+
+<div data-mb-solution="ch62-ex05-answer" data-mb-for="ch62-ex05">
+
+**解答。** 有限上下极限定义保证存在子列分别趋于 $A,B$，且任意有限子列极限都落在 $[A,B]$ 内。固定 $c\in(A,B)$。由于 $A<c<B$，任意靠后的尾部都存在先低于 $c$ 的某项，再高于 $c$ 的某项。逐轮在上轮结束之后选取这样的区间，令 $j$ 为其内首次满足 $x_j\ge c$ 的索引，则 $x_{j-1}<c$，所以 $0\le x_j-c\le |x_j-x_{j-1}|$。选取的索引趋无穷，相邻差趋零，于是 $x_j\to c$。因此 $[A,B]$ 中每一点都是子列极限，恰为全体。
+
+</div>
+
+## 第六十三章
+
+<div data-mb-solution="ch63-ex01-answer" data-mb-for="ch63-ex01">
+
+**解答。** 若有限无符号尾集的和范数均小于 $\varepsilon/2$，任取带符号的 $F$，写 $F_+=\{n\in F:\sigma_n=1\}$、$F_-=\{n\in F:\sigma_n=-1\}$。于是
+
+$$
+\left\|\sum_{n\in F}\sigma_nx_n\right\|
+\le\left\|\sum_{n\in F_+}x_n\right\|+\left\|\sum_{n\in F_-}x_n\right\|<\varepsilon.
+$$
+
+反向只需让全部符号为一，带符号判据的 $\varepsilon$ 就直接给无符号判据的 $\varepsilon$。有限尾集中可以包含空集，此时和为零。
+
+</div>
+
+<div data-mb-solution="ch63-ex02-answer" data-mb-for="ch63-ex02">
+
+**解答。** 若判据失败，存在 $\varepsilon_0>0$，使每个尾部都有有限集 $F$ 满足 $\|\sum_{n\in F}x_n\|\ge\varepsilon_0$。先选一个非空违例集 $F_1$；再以 $N>\max F_1$ 为起点选 $F_2$；反复令下一起点大于上一有限集的最大索引。于是 $F_r$ 两两不交，且按自然顺序逐块排列。取 $A=\bigcup_r F_r$，它的升序子级数在每个块的首尾部分和差范数都至少为 $\varepsilon_0$，因此不满足 Cauchy 判据而不收敛。若不要求后一个集合索引都大于前一个，集合可能重叠或交错，把它们直接相接会重复索引或不再是原序子级数。
+
+</div>
+
+<div data-mb-solution="ch63-ex03-answer" data-mb-for="ch63-ex03">
+
+**解答。** 令 $S_N=\sum_{n=1}^N x_n$，则
+
+$$
+S_{2N}=(0,2\sum_{k=1}^N1/k^2)
+\longrightarrow (0,2\zeta(2))=(0,\pi^2/3).
+$$
+
+最后一个等号使用经典 Basel 求和；仅判定收敛不需要它。奇数部分和 $S_{2N+1}=S_{2N}+(1/(N+1),1/(N+1)^2)$ 也趋同一极限，故普通收敛。但 Euclidean 范数 $\|x_{2k-1}\|_2\ge1/k$，所以范数级数发散，不绝对收敛；由于空间有限维，也不无条件收敛。也可直接取所有奇数项，第一坐标的和发散，违反子级数判据。
+
+</div>
+
+<div data-mb-solution="ch63-ex04-answer" data-mb-for="ch63-ex04">
+
+**解答。** 勾股恒等式表明无条件收敛等价于 $\sum_n n^{-2\alpha}<\infty$。由正项 $p$ 级数的积分比较，充要条件是 $2\alpha>1$，即 $\alpha>1/2$。而 $\|n^{-\alpha}e_n\|=n^{-\alpha}$，绝对收敛恰当且仅当 $\alpha>1$。两者不同的范围为 $1/2<\alpha\le1$，其间前一种收敛而后一种不收敛。$\alpha=1/2$ 时平方和是调和级数，也发散。
+
+</div>
+
+<div data-mb-solution="ch63-ex05-answer" data-mb-for="ch63-ex05">
+
+**解答。** 任意有限集与任意符号的勾股恒等式给
+
+$$
+\left\|\sum_{n\in F}\sigma_n\frac{e_n}{n}\right\|^2
+=\sum_{n\in F}\frac1{n^2}
+\le\sum_{n=N}^\infty\frac1{n^2}
+\le\int_{N-1}^\infty\frac{dx}{x^2}=\frac1{N-1}.
+$$
+
+所以范数不超过 $1/\sqrt{N-1}$。给定 $\varepsilon>0$，只需 $N-1>\varepsilon^{-2}$，则所有有限带符号尾和都严格小于 $\varepsilon$，从而得到无条件 Cauchy 性。这比只估某个固定顺序的尾和更强。
+
+</div>
+
+## 第六十四章
+
+<div data-mb-solution="ch64-ex01-answer" data-mb-for="ch64-ex01">
+
+**解答。** 设 $g(t)=At+Bt^2+Ct^3+O(t^4)$，代入 $f(g(t))=t$ 后比较系数，得
+
+$$
+aA=1,\qquad aB+bA^2=0,\qquad aC+2bAB+cA^3=0.
+$$
+
+第一式给 $A=1/a$；第二式得 $B=-b/a^3$；第三式得 $C=2b^2/a^5-c/a^4$。所以
+
+$$
+g(t)=t/a-(b/a^3)t^2+\left(2b^2/a^5-c/a^4\right)t^3+O(t^4).
+$$
+
+每一步都用到 $a\ne0$，正是反演递推得以进行的条件。
+
+</div>
+
+<div data-mb-solution="ch64-ex02-answer" data-mb-for="ch64-ex02">
+
+**解答。** 若 $A(x)=\sum_{j\ge J}a_jx^j$，则导数为 $\sum_{j\ge J}ja_jx^{j-1}$。要使 $j-1=-1$，只能取 $j=0$，其系数 $ja_j=0$，因此留数总为零。对于 $A(t)=t^{-1}$，写 $f(x)=x u(x)$，其中 $u(0)\ne0$。则
+
+$$
+A(f(x))f'(x)=\frac{f'(x)}{f(x)}=\frac1x+\frac{u'(x)}{u(x)}.
+$$
+
+由于 $u$ 的常数项非零，$1/u$ 是普通形式幂级数，故后一项不含负次幂。右侧的留数为一，与 $\operatorname{Res}_t t^{-1}=1$ 相同。
+
+</div>
+
+<div data-mb-solution="ch64-ex03-answer" data-mb-for="ch64-ex03">
+
+**解答。** 对 $n\ge1$，先换元 $t=f(x)$：
+
+$$
+[t^n]g(t)^k=\operatorname{Res}_x x^k f'(x)f(x)^{-n-1}.
+$$
+
+再利用 $(x^k f(x)^{-n})'$ 的留数为零，得到该值等于
+
+$$
+\frac kn\operatorname{Res}_x x^{k-1} f(x)^{-n}
+=\frac kn [x^{n-k}]\phi(x)^n.
+$$
+
+因为 $\phi$ 是普通形式幂级数，若 $n<k$，负下标取系数为零，与 $g$ 的零常数项一致。若 $n=0$，所有 $k\ge1$ 都有 $[t^0]g(t)^k=g(0)^k=0$；不能代入含 $1/n$ 的公式。若 $k=0$，则 $g^0=1$，直接读取系数即可。
+
+</div>
+
+<div data-mb-solution="ch64-ex04-answer" data-mb-for="ch64-ex04">
+
+**解答。** 这里 $\phi(x)=(1+x)^3$，所以 $[t^n]g=(1/n)\binom{3n}{n-1}$，代入 $n=1,2,3,4$ 分别得到 $1,3,12,55$。因此
+
+$$
+g(t)=t+3t^2+12t^3+55t^4+O(t^5).
+$$
+
+再取 $k=2,n=5$，得 $[t^5]g^2=(2/5)\binom{15}{3}=(2/5)455=182$。直接从已算出的系数相乘也得到 $2\cdot1\cdot55+2\cdot3\cdot12=182$，两种计算相同。
+
+</div>
+
+<div data-mb-solution="ch64-ex05-answer" data-mb-for="ch64-ex05">
+
+**解答。** 此时 $\phi(x)=e^x$，$H'(x)=\beta e^{\beta x}$。由 Lagrange–Bürmann 公式，
+
+$$
+[t^n]e^{\beta g(t)}
+=\frac{\beta}{n}[x^{n-1}]e^{(n+\beta)x}
+=\frac{\beta(n+\beta)^{n-1}}{n!},\quad n\ge1.
+$$
+
+遇到 $n=1,\beta=-1$ 时，指数零次幂按常数项一理解，和系数形式相同。由 $g=t+t^2+O(t^3)$，直接展开
+
+$$
+e^{\beta g}=1+\beta t+(\beta+\beta^2/2)t^2+O(t^3).
+$$
+
+代入通式 $n=1,2$ 得 $\beta$、$\beta(2+\beta)/2$，与直接展开相符。常数项为一。
+
+</div>
+
+## 第六十五章
+
+<div data-mb-solution="ch65-ex01-answer" data-mb-for="ch65-ex01">
+
+**解答。** 将 $g=t(1+g)^2$ 重写为 $tg^2+(2t-1)g+t=0$。两根为 $(1-2t\pm\sqrt{1-4t})/(2t)$，在零点附近取平方根为一时只有减号产生可去奇点并趋于零。令 $\delta=1-4t$，则
+
+$$
+g(t)=\frac{1+\delta-2\sqrt\delta}{1-\delta}
+=\frac{1-\sqrt\delta}{1+\sqrt\delta}.
+$$
+
+所以 $1-g=2\sqrt\delta/(1+\sqrt\delta)\sim2\sqrt{1-4t}$。在 $0<t<1/4$ 内它取 $0<g<1$，与指定的局部分支连续相接。
+
+</div>
+
+<div data-mb-solution="ch65-ex02-answer" data-mb-for="ch65-ex02">
+
+**解答。** 对 $a_n=(2n)!/(n!(n+1)!)$，
+
+$$
+\frac{a_{n+1}}{a_n}=\frac{(2n+2)(2n+1)}{(n+1)(n+2)}
+=\frac{2(2n+1)}{n+2}\to4.
+$$
+
+故幂级数 $a_n t^n$ 的项比绝对值趋于 $4|t|$；在 $|t|<1/4$ 时收敛、在 $|t|>1/4$ 时发散，收敛半径为 $1/4$。对于 $b_n=n^{n-1}/n!$，
+
+$$
+\frac{b_{n+1}}{b_n}=\frac{(n+1)^{n-1}}{n^{n-1}}
+=\left(1+\frac1n\right)^{n-1}\to e.
+$$
+
+同理收敛半径为 $1/e$。仅靠比值的极限不能判断边界处的具体收敛情况。
+
+</div>
+
+<div data-mb-solution="ch65-ex03-answer" data-mb-for="ch65-ex03">
+
+**解答。** 各 Taylor 系数为正，故在 $0\le t<1/e$，$g$ 非负、递增且连续。它在整个区间满足 $g=t e^g$，由零点附近的形式系数等式及解析恒等性得到。若 $g$ 达到一，则方程要求 $t=1/e$；从初值零出发，连续性保证在此前不能达到或超过一。故 $g(t)\uparrow L$ 且 $0\le L\le1$。通过方程取极限，得 $Le^{-L}=1/e$。函数 $x e^{-x}$ 在 $[0,1]$ 上严格递增（内点导数为正），只有 $x=1$ 达到 $1/e$，所以 $L=1$。
+
+</div>
+
+<div data-mb-solution="ch65-ex04-answer" data-mb-for="ch65-ex04">
+
+**解答。** Stirling 公式给中央二项系数
+
+$$
+\binom{2n}{n}\sim\frac{4^n}{\sqrt{\pi n}},
+$$
+
+故 $a_n\sim4^n/(\sqrt\pi n^{3/2})$。对 Lambert 型系数，
+
+$$
+b_n=\frac{n^{n-1}}{n!}\sim \frac{e^n}{\sqrt{2\pi}n^{3/2}}.
+$$
+
+在各自正边界 $R=1/4$ 或 $R=1/e$，原级数的项 $a_nR^n$ 或 $b_nR^n$ 渐近于正的常数乘 $n^{-3/2}$，故绝对收敛。而导数级数的项为 $na_nR^{n-1}$ 或 $nb_nR^{n-1}$，渐近于正的常数乘 $n^{-1/2}$，故发散。这里的比较使用正边界项的非负性，不需要把导数在边界处的值等同于一个尚未证明收敛的级数。
+
+</div>
+
+<div data-mb-solution="ch65-ex05-answer" data-mb-for="ch65-ex05">
+
+**解答。** 对第一函数，$f'(x)=(1-x)/(1+x)^3$，所以 $f''(1)=-1/8$，$t_*=1/4$。局部公式给
+
+$$
+|1-g(t)|\sim\sqrt{16(1/4-t)}=2\sqrt{1-4t}.
+$$
+
+对第二函数，$f'(x)=(1-x)e^{-x}$、$f''(x)=(x-2)e^{-x}$，故 $f''(1)=-1/e$、$t_*=1/e$，于是
+
+$$
+|1-g(t)|\sim\sqrt{2e(1/e-t)}=\sqrt{2(1-et)}.
+$$
+
+两种情况指定的分支都在 $g(t)<1$ 一侧，故绝对值可写成 $1-g(t)$，与前面直接展开所得一致。
+
+</div>
+
+## 第六十六章
+
+<div data-mb-solution="ch66-ex01-answer" data-mb-for="ch66-ex01">
+
+**解答。** 因为对 $t\in[0,1]$ 有 $0\le t^{n+1}(1-t)^k\le t^n(1-t)^k$，对正测度积分即得单调性。若 $k=0$，$t^n$ 点态趋于 $\mathbf{1}_{\{1\}}(t)$，积分趋于 $\mu(\{1\})$。若 $k\ge1$，在 $t=1$ 处因子 $(1-t)^k=0$，在 $t<1$ 处 $t^n\to0$；故整个被积函数趋于零。两种情况的被积函数均被一控制，有限测度上由支配收敛得所述极限。
+
+</div>
+
+<div data-mb-solution="ch66-ex02-answer" data-mb-for="ch66-ex02">
+
+**解答。** 由 $\nabla^k a_0=1/(k+1)$，前三项的和为
+
+$$
+E_3=\frac12+\frac18+\frac1{24}=\frac23.
+$$
+
+截断误差不超过 $2^{-K}/(K+1)$。取 $K=16$，有 $2^{16}\cdot17=1\,114\,112>10^6$，所以该界小于 $10^{-6}$。$K=15$ 时分母为 $524\,288<10^6$，因此十六是使此特定误差上界不超过要求的最小正整数。这里没有声称该上界精确等于余项。
+
+</div>
+
+<div data-mb-solution="ch66-ex03-answer" data-mb-for="ch66-ex03">
+
+**解答。** 零阶矩为五，其他阶矩均为三。若部分和记作 $S_N=\sum_{n=0}^N(-1)^n a_n$，则 $S_{2m}=5$、$S_{2m+1}=2$。Abel 极限直接由原子求和得到
+
+$$
+A=\int\frac{d\mu(t)}{1+t}=2+\frac32=\frac72.
+$$
+
+零阶差分 $\nabla^0 a_0=5$，而对所有 $k\ge1$，在零点的 $(1-t)^k=1$，在一点的 $(1-t)^k=0$，故 $\nabla^k a_0=2$。Euler 级数之和为 $5/2+\sum_{k\ge1}2/2^{k+1}=5/2+1=7/2$，与 Abel 极限一致而不同于任一原部分和子序列的极限。
+
+</div>
+
+<div data-mb-solution="ch66-ex04-answer" data-mb-for="ch66-ex04">
+
+**解答。** 在 $w=r/(1+r)<1/2$ 时，$\sum_{k\ge0}\sum_{j=0}^k w^k\binom{k}{j}|a_j|\le M/(1-2w)$。因此可交换求和，$a_n$ 的系数为
+
+$$
+\frac{(-1)^n}{1+r}\sum_{k\ge n}w^k\binom{k}{n}
+=\frac{(-1)^nw^n}{(1+r)(1-w)^{n+1}}=(-r)^n.
+$$
+
+中间恒等式由 $\sum_{k\ge0}w^k=(1-w)^{-1}$ 在 $|w|<1$ 内求导 $n$ 次后乘 $w^n/n!$ 获得。例 $a_n=(-1)^n$ 有 $\nabla^k a_n=2^k(-1)^n$。左侧为 $\sum r^n=(1-r)^{-1}$；右侧为
+
+$$
+\frac{1}{(1+r)(1-2w)}=\frac1{1-r}.
+$$
+
+当 $r\uparrow1$，该值发散；$r=1$ 时形式 Euler 级数的每一项均为 $1/2$，不能用参数区间内的绝对收敛证明将其赋为有限值。
+
+</div>
+
+<div data-mb-solution="ch66-ex05-answer" data-mb-for="ch66-ex05">
+
+**解答。** 此时 $a_n=cs^n$、$\nabla^k a_0=c(1-s)^k$，两种级数都趋于 $A=c/(1+s)$。普通级数取前 $K$ 项，
+
+$$
+A-\sum_{n=0}^{K-1}(-1)^na_n=\frac{c(-s)^K}{1+s}.
+$$
+
+Euler 变换截取同样项数，误差为
+
+$$
+A-E_K=\frac{c}{1+s}\left(\frac{1-s}{2}\right)^K.
+$$
+
+对应的绝对误差几何因子是 $s$ 与 $(1-s)/2$。后者严格较小当且仅当 $1-s<2s$，即 $s>1/3$；$s=1/3$ 相等，$s<1/3$ 时原级数反而更快。可见 Euler 变换并非对每个快速收敛的交错级数都减少截断误差。
+
+</div>
+
+## 第六十七章
+
+<div data-mb-solution="ch67-ex01-answer" data-mb-for="ch67-ex01">
+
+**解答。** 因为 $a_n=\int_0^1x^n\,dx$，
+
+$$
+w_{N,k}=\binom Nk\int_0^1x^k(1-x)^{N-k}\,dx.
+$$
+
+令 $I_{a,b}=\int_0^1x^a(1-x)^b\,dx$。对非负整数 $a,b$，$I_{0,b}=1/(b+1)$；当 $a\ge1$，分部积分给 $I_{a,b}=aI_{a-1,b+1}/(b+1)$，边界项为零。故 $I_{a,b}=a!b!/(a+b+1)!$，得到 $w_{N,k}=1/(N+1)$，即所有格点等重。对于连续 $f$，写
+
+$$
+\frac1{N+1}\sum_{k=0}^N f(k/N)
+=\frac{N}{N+1}\frac1N\sum_{k=0}^{N-1}f(k/N)+\frac{f(1)}{N+1}.
+$$
+
+第一个和是 Riemann 和的常数倍，最后一项趋于零，故整体趋于 $\int_0^1 f(x)\,dx$，正是均匀概率测度。
+
+</div>
+
+<div data-mb-solution="ch67-ex02-answer" data-mb-for="ch67-ex02">
+
+**解答。** $k\binom Nk=N\binom{N-1}{k-1}$，因此
+
+$$
+\sum_k k\binom Nk x^k(1-x)^{N-k}=Nx.
+$$
+
+类似地，$k(k-1)\binom Nk=N(N-1)\binom{N-2}{k-2}$，故对应的和为 $N(N-1)x^2$。应用 $L$ 给 $\sum_k k w_{N,k}=Na_1$、$\sum_k k(k-1)w_{N,k}=N(N-1)a_2$。利用 $k^2=k(k-1)+k$ 得
+
+$$
+\int x\,d\mu_N=a_1,\qquad
+\int x^2\,d\mu_N=(1-1/N)a_2+a_1/N.
+$$
+
+二阶误差精确等于 $(a_1-a_2)/N$，因 $0\le a_2\le a_1\le a_0$，确实满足 67.3 的上界。
+
+</div>
+
+<div data-mb-solution="ch67-ex03-answer" data-mb-for="ch67-ex03">
+
+**解答。** $c\delta_s$ 的各阶矩为 $cs^n$，由定理的唯一性，它就是表示测度。差分公式给 $w_{N,k}=c\binom Nk s^k(1-s)^{N-k}$，归一化后是随机变量 $K/N$ 的分布，其中 $K$ 为参数 $(N,s)$ 的二项分布。由前题对 $N\ge2$ 的计算，
+
+$$
+\mathbb E(K/N)=s,\qquad
+\operatorname{Var}(K/N)=s(1-s)/N.
+$$
+
+$N=1$ 时直接用 Bernoulli 分布同样得出此公式。Chebyshev 不等式给 $\mathbb P(|K/N-s|\ge\varepsilon)\le s(1-s)/(N\varepsilon^2)$，故归一化离散分布在概率意义下集中至常数 $s$。借助连续函数在紧区间上的一致连续性和这个概率界，也能直接推出 $\mu_N$ 弱收敛到 $c\delta_s$。
+
+</div>
+
+<div data-mb-solution="ch67-ex04-answer" data-mb-for="ch67-ex04">
+
+**解答。** 令 $a_0=1$、$a_1=3/4$、$a_n=0$ 对 $n\ge2$。显然各项非负且单调不增，并趋于零。一阶差分均非负，但
+
+$$
+\nabla^2a_0=a_0-2a_1+a_2=-\frac12.
+$$
+
+若有正测度矩表示，该差分应等于 $\int(1-x)^2\,d\mu(x)\ge0$，矛盾。事实上 $a_2=0$ 会迫使测度集中于零点，使 $a_1=0$，也与给定数据矛盾。因此完全差分条件不能仅以单调性代替。
+
+</div>
+
+<div data-mb-solution="ch67-ex05-answer" data-mb-for="ch67-ex05">
+
+**解答。** 有限正测度 $\delta_{1/2}+3\delta_{3/4}$ 的第 $n$ 阶矩恰为题中数据，由唯一性无其他表示测度。总质量 $a_0=4$，两个端点均无原子。差分由积分式直接得到
+
+$$
+\nabla^k a_n=2^{-n}2^{-k}+3(3/4)^n(1/4)^k.
+$$
+
+取 $k=0$ 并令 $n\to\infty$ 得零，核对右端点质量；取 $n=0$ 并令 $k\to\infty$ 也得零，核对左端点质量。该序列的所有差分非负，符合表示定理的判据。
+
+</div>
+
+## 第六十八章
+
+<div data-mb-solution="ch68-ex01-answer" data-mb-for="ch68-ex01">
+
+**解答。** 对 $t>0$，$\nabla_h f(t)=-\int_0^h f'(t+u)\,du$，为一重表达式。假设 $k$ 重式成立，继续取 $t$ 与 $t+h$ 的差，在积分内把 $(-1)^k f^{(k)}$ 的差写为 $\int_0^h(-1)^{k+1}f^{(k+1)}(t+\sum_{j=1}^k u_j+v)\,dv$，变量范围正好为 $[0,h]^{k+1}$。由紧区间连续性及归纳即得各阶公式，且被积函数非负，所以差分非负。对 $t\downarrow0$，用有限差分式
+
+$$
+\nabla_h^k f(t)=\sum_{j=0}^k(-1)^j\binom kj f(t+jh)
+$$
+
+并利用 $f$ 连续到零点，各项有有限极限，故 $\nabla_h^k f(0)\ge0$。这一步并未在 $t=0$ 对 $f$ 求导，所以不要求各阶导数有限。
+
+</div>
+
+<div data-mb-solution="ch68-ex02-answer" data-mb-for="ch68-ex02">
+
+**解答。** $\mu_n$ 由网格序列 $f(k/n)$ 的完全差分非负性得到，满足 $\int v^k\,d\mu_n=f(k/n)$。对 $u=v^n$ 的推前 $\rho_n$，有
+
+$$
+\int u^j\,d\rho_n=\int v^{nj}\,d\mu_n=f(j)
+\quad(j=0,1,\ldots).
+$$
+
+特别零阶相同，所以全部整数矩相同；由第67章 Hausdorff 表示的唯一性，$\rho_n=\rho_1=\rho$。再对 $t=k/n>0$，
+
+$$
+\int u^t\,d\rho=\int(v^n)^{k/n}\,d\mu_n(v)=\int v^k\,d\mu_n(v)=f(t).
+$$
+
+这里对零点 $v=0$ 及正指数也成立，故不存在分支选择问题。正有理网格全部由同一份测度表达，后续再以连续性及支配收敛扩展到所有正实数。
+
+</div>
+
+<div data-mb-solution="ch68-ex03-answer" data-mb-for="ch68-ex03">
+
+**解答。** 取 $\nu=2\delta_0+3\delta_1+\delta_2$，则其 Laplace 变换恰为 $2+3e^{-t}+e^{-2t}$，由唯一性它就是表示测度。总质量为六，$f(0)=6$；原点原子质量二，与 $t\to\infty$ 时极限两项指数消失的结果一致。当 $k\ge1$，
+
+$$
+(-1)^k f^{(k)}(t)=3e^{-t}+2^k e^{-2t},
+$$
+
+非负且与直接积分 $\int s^k e^{-ts}\,d\nu$ 相符。零阶例外在于原点常数项二不消失。
+
+</div>
+
+<div data-mb-solution="ch68-ex04-answer" data-mb-for="ch68-ex04">
+
+**解答。** 由 Gamma 函数的正实轴定义 $\Gamma(\gamma)=\int_0^\infty u^{\gamma-1}e^{-u}du$，取 $u=(1+t)s$ 得
+
+$$
+(1+t)^{-\gamma}=\frac1{\Gamma(\gamma)}\int_0^\infty e^{-ts}s^{\gamma-1}e^{-s}\,ds.
+$$
+
+因此有限正测度的密度为 $s^{\gamma-1}e^{-s}/\Gamma(\gamma)$。在 $t=0$ 时积分等于一，所以总质量为一。测度无原点原子，而函数无穷远极限为零，与 68.3 一致。由表示可直接知完全单调；也可核对 $(-1)^k f^{(k)}(t)=(\gamma)(\gamma+1)\cdots(\gamma+k-1)(1+t)^{-\gamma-k}>0$ 对 $k\ge1$ 成立，零阶显然为正。
+
+</div>
+
+<div data-mb-solution="ch68-ex05-answer" data-mb-for="ch68-ex05">
+
+**解答。** 取 $\nu$ 非零，故各正 $t$ 时 $f(t)>0$。在 $L^2(\nu)$ 中，函数 $e^{-ts/2}$ 与 $s e^{-ts/2}$ 的平方可积性由 $t>0$ 及 $\nu$ 有限保证。Cauchy–Schwarz 得
+
+$$
+\left(\int s e^{-ts}\,d\nu\right)^2\le
+\int e^{-ts}\,d\nu\int s^2e^{-ts}\,d\nu,
+$$
+
+即 $(f')^2\le f f''$，所以 $(\log f)''\ge0$。若在某个正 $t$ 处等号成立，两向量线性相关，且第一个严格正，故存在实数 $c\ge0$ 使 $s=c$ 在 $\nu$ 意义下几乎处处。于是 $\nu=M\delta_c$，其中 $M=\nu([0,\infty))>0$；故 $f(t)=Me^{-ct}$。反过来此形式的对数为一次函数，二阶导数恒为零。
+
+</div>
+
+## 第六十九章
+
+<div data-mb-solution="ch69-ex01-answer" data-mb-for="ch69-ex01">
+
+**解答。** 由有限表示，$g(t+a)=\int e^{-ts}\,d\nu_a(s)$ 对 $t\ge0$ 成立。若 $b>a$，则
+
+$$
+g(t+b)=\int e^{-ts}\,e^{-(b-a)s}\,d\nu_a(s).
+$$
+
+因附加因子不超过一，得到有限正测度 $e^{-(b-a)s}\nu_a(ds)$，它与 $\nu_b$ 的有限 Laplace 表示相同，故由唯一性相等。两边分别乘回 $e^{bs}$，得到 $e^{bs}\nu_b(ds)=e^{as}\nu_a(ds)$，说明所有平移在反加权后给出的正测度相同，尽管它可能无限。记为 $\sigma$；给定 $t>0$ 取 $a<t$，便有 $g(t)=\int e^{-ts}\,d\sigma$。若另一份 $\widetilde\sigma$ 也表示 $g$，固定 $a>0$ 后 $e^{-as}\sigma$、$e^{-as}\widetilde\sigma$ 均为质量 $g(a)$ 的有限测度，Laplace 变换均为 $g(t+a)$，于是相等。乘回正函数后得 $\sigma=\widetilde\sigma$。局部有限性由 $\sigma=e^{as}\nu_a$ 在紧区间上加权有界直接得到。
+
+</div>
+
+<div data-mb-solution="ch69-ex02-answer" data-mb-for="ch69-ex02">
+
+**解答。** 取 $u=ts$ 于 Gamma 积分，得
+
+$$
+t^{-\gamma}=\frac1{\Gamma(\gamma)}\int_0^\infty e^{-ts}s^{\gamma-1}\,ds.
+$$
+
+这里零附近 $\gamma>0$ 保证局部可积，无穷远在任一 $t>0$ 下有指数衰减。故由 69.1 完全单调，唯一表示测度的密度为 $s^{\gamma-1}/\Gamma(\gamma)$。其无穷远总质量 $\int_1^\infty s^{\gamma-1}ds$ 发散（$\gamma-1>-1$）。这也从 $t\downarrow0$ 时函数趋于无穷看出：有限正测度的 Laplace 变换在所有非负自变量都被其总质量控制，不能有这样的极限。
+
+</div>
+
+<div data-mb-solution="ch69-ex03-answer" data-mb-for="ch69-ex03">
+
+**解答。** 因 $f\ge0,f'\ge0$，存在有限 $a=f(0+)$。对 $f'$ 的完全单调性应用 69.1，写 $f'(u)=\int e^{-us}\,d\sigma(s)$。定义 $b=\sigma(\{0\})$、$\nu=s^{-1}\sigma|_{(0,\infty)}$。对 $0<\epsilon<t$ 由 Tonelli 得
+
+$$
+f(t)-f(\epsilon)=b(t-\epsilon)+\int_{(0,\infty)}(e^{-\epsilon s}-e^{-ts})\,d\nu(s).
+$$
+
+被积函数非负且随着 $\epsilon\downarrow0$ 增大至 $1-e^{-ts}$，故单调收敛给 $f(t)=a+bt+\int(1-e^{-ts})\,d\nu(s)$。取 $t=1$，利用 $1-e^{-s}\ge(1-e^{-1})\min\{1,s\}$（$s\le1$ 用凹性，$s\ge1$ 用单调性），得 $\int\min\{1,s\}d\nu<\infty$。反过来对任意 $t>0$，
+
+$$
+0\le1-e^{-ts}\le\min\{ts,1\}\le\max\{t,1\}\min\{s,1\},
+$$
+
+所以加权可积性足以保证积分有限。此证明并未要求全测度有限。
+
+</div>
+
+<div data-mb-solution="ch69-ex04-answer" data-mb-for="ch69-ex04">
+
+**解答。** 由显式式子，$a=2$、$b=3$、$\nu=5\delta_4$，其加权质量 $\int\min\{1,s\}d\nu=5<\infty$。直接求导 $f'(t)=3+20e^{-4t}$，为有限非负指数混合，所以完全单调；原函数各项非负，故是 Bernstein 函数。另有 $\lim_{t\downarrow0}f(t)=2$ 和 $\lim_{t\to\infty}f'(t)=3$，核对两个边界量。导数测度是 $3\delta_0+20\delta_4=b\delta_0+s\nu(ds)$，借助表示唯一性再次核实计算结果。
+
+</div>
+
+<div data-mb-solution="ch69-ex05-answer" data-mb-for="ch69-ex05">
+
+**解答。** 设 $t>0$，在 $\epsilon\le s\le R$ 上分部积分，以 $u=1-e^{-ts}$、$dv=s^{-1-\alpha}ds$ 得
+
+$$
+\int_\epsilon^R(1-e^{-ts})s^{-1-\alpha}ds
+=-\frac{(1-e^{-ts})s^{-\alpha}}{\alpha}\bigg|_\epsilon^R
++\frac{t}{\alpha}\int_\epsilon^R e^{-ts}s^{-\alpha}ds.
+$$
+
+当 $R\to\infty$，边界项趋零因 $\alpha>0$；当 $\epsilon\downarrow0$，$1-e^{-t\epsilon}\le t\epsilon$，于是对应项被常数倍 $\epsilon^{1-\alpha}$ 控制而趋零。用 Gamma 积分得
+
+$$
+\int_0^\infty(1-e^{-ts})s^{-1-\alpha}ds
+=\frac{t}{\alpha}\,t^{\alpha-1}\Gamma(1-\alpha)
+=\frac{\Gamma(1-\alpha)}{\alpha}t^\alpha.
+$$
+
+所以乘上 $\alpha/\Gamma(1-\alpha)$ 恢复 $t^\alpha$。原被积函数在零附近渐近于 $t s^{-\alpha}$，可积当且仅当 $\alpha<1$；无穷远渐近于 $s^{-1-\alpha}$，可积当且仅当 $\alpha>0$。因此对于该密度公式，两端的指数限制都是必要的，不只是计算中的方便假设。
+
+</div>
+
+## 第七十章
+
+<div data-mb-solution="ch70-ex01-answer" data-mb-for="ch70-ex01">
+
+**解答。** 其 Lévy 测度为 $c\delta_r$，总质量 $c$，故 $\nu^{*k}=c^k\delta_{kr}$（零次取 $\delta_0$）。由有限测度指数式，
+
+$$
+\mu_t=e^{-ta-tc}\sum_{k=0}^{\infty}\frac{(tc)^k}{k!}\delta_{bt+kr}.
+$$
+
+总质量 $e^{-ta-tc}\sum_k(tc)^k/k!=e^{-ta}$，Laplace 变换为
+
+$$
+e^{-ta-tc}e^{-tb\lambda}\sum_{k=0}^{\infty}\frac{(tc e^{-r\lambda})^k}{k!}
+=e^{-t[a+b\lambda+c(1-e^{-r\lambda})]}.
+$$
+
+当 $c=0$，只剩第零项，仍然给 $e^{-ta}\delta_{bt}$，所以公式同时包括无跳跃项。
+
+</div>
+
+<div data-mb-solution="ch70-ex02-answer" data-mb-for="ch70-ex02">
+
+**解答。** 因为 $s\in[1/n,n]$ 时 $\min\{1,s\}\ge1/n$，故 $\nu([1/n,n])\le n\int\min\{1,s\}\,d\nu<\infty$。这些区间递增并覆盖 $(0,\infty)$，因此限制测度单调趋于 $\nu$。对每个 $\lambda\ge0$，由非负核 $1-e^{-\lambda s}$ 的单调收敛，$\psi_n(\lambda)\to\psi(\lambda)$。有限 Lévy 测度情形已知 $\nabla_h^k e^{-t\psi_n(\lambda)}\ge0$；差分是有限线性组合，故取 $n\to\infty$ 得 $\nabla_h^k e^{-t\psi(\lambda)}\ge0$。若 $k\ge1$，除以 $h^k$ 并令 $h\downarrow0$，由光滑性及差分积分式趋于 $(-1)^k(e^{-t\psi})^{(k)}(\lambda)$，从而各阶符号非负。零阶本身严格正，故完全单调。
+
+</div>
+
+<div data-mb-solution="ch70-ex03-answer" data-mb-for="ch70-ex03">
+
+**解答。** 由加法推前和 Tonelli，
+
+$$
+\int e^{-\lambda s}d(\mu_t*\mu_u)(s)
+=\iint e^{-\lambda(x+y)}d\mu_t(x)d\mu_u(y)
+=e^{-t\psi(\lambda)}e^{-u\psi(\lambda)}.
+$$
+
+它与 $\mu_{t+u}$ 的 Laplace 变换相同，且两者都是有限正测度，由唯一性相等。$\mu_0$ 的变换为一，这正是 $\delta_0$ 的变换。对 $\psi(\lambda)=b\lambda$（$b\ge0$），由唯一性 $\mu_t=\delta_{bt}$，卷积满足 $\delta_{bt}*\delta_{bu}=\delta_{b(t+u)}=\mu_{t+u}$，完全吻合半群构成。
+
+</div>
+
+<div data-mb-solution="ch70-ex04-answer" data-mb-for="ch70-ex04">
+
+**解答。** 固定 $\lambda>0$ 与 $\varepsilon>0$，在 $s\ge\varepsilon$ 上 $1-e^{-\lambda s}\ge1-e^{-\lambda\varepsilon}>0$，因此
+
+$$
+\mu_t([\varepsilon,\infty))
+\le\frac{\int(1-e^{-\lambda s})\,d\mu_t(s)}{1-e^{-\lambda\varepsilon}}
+=\frac{e^{-ta}-e^{-t\psi(\lambda)}}{1-e^{-\lambda\varepsilon}}
+\longrightarrow0\quad(t\downarrow0).
+$$
+
+同时总质量 $\mu_t([0,\infty))=e^{-ta}\to1$。对有界连续函数 $\phi$，$\int\phi\,d\mu_t-\phi(0)$ 的模不超过
+
+$$
+\sup_{0\le s<\varepsilon}|\phi(s)-\phi(0)|\,e^{-ta}
++2\|\phi\|_\infty\mu_t([\varepsilon,\infty))
++|\phi(0)|\,|e^{-ta}-1|.
+$$
+
+先令 $t\downarrow0$，再令 $\varepsilon\downarrow0$，连续性给上界趋零，故 $\mu_t$ 弱收敛到 $\delta_0$。
+
+</div>
+
+<div data-mb-solution="ch70-ex05-answer" data-mb-for="ch70-ex05">
+
+**解答。** 固定 $\lambda>0$、$h>0$ 和 $k\ge1$。因 $e^{-t\psi}$ 完全单调，$\nabla_h^k e^{-t\psi(\lambda)}\ge0$。又 $k\ge1$ 时 $\nabla_h^k1=0$，所以
+
+$$
+0\le\frac1t\nabla_h^k e^{-t\psi}(\lambda)
+=\nabla_h^k\left(\frac{e^{-t\psi}-1}{t}\right)(\lambda)
+\longrightarrow-\nabla_h^k\psi(\lambda)
+$$
+
+当 $t\downarrow0$。由光滑性，$-\nabla_h^k\psi(\lambda)/h^k\to(-1)^{k+1}\psi^{(k)}(\lambda)\ge0$，故对任意 $k\ge1$ 有所需符号，这恰好意味着 $\psi'$ 完全单调。零阶差分是恒等算子，对常数一的作用仍为一，不能像高阶差分那样消去常数项并保持原不等式。零阶 $\psi\ge0$ 已由题设提供。
+
+</div>
+
+## 第七十一章
+
+<div data-mb-solution="ch71-ex01-answer" data-mb-for="ch71-ex01">
+
+**解答。** 由完全单调函数的 Laplace 表示，$f(u)=\int e^{-su}\,d\sigma(s)$ 对每个 $u>0$ 有限。因此 $F(t)=f(\psi(t))=\int e^{-s\psi(t)}\,d\sigma(s)$，其中 $\psi(t)>0$ 保证有限。又 $e^{-s\psi}$ 对每个 $s\ge0$ 完全单调。对 $h>0,k\ge1$，
+
+$$
+\nabla_h^k F(t)=\sum_{j=0}^k(-1)^j\binom kj\int e^{-s\psi(t+jh)}\,d\sigma(s)
+=\int\nabla_h^k e^{-s\psi(t)}\,d\sigma(s)\ge0.
+$$
+
+每一项的绝对值积分有限（其值为 $f(\psi(t+jh))$），并且项数有限，所以可交换，不需要 $\sigma$ 总质量有限。$F$ 为光滑函数，故除以 $h^k$ 令 $h\downarrow0$ 可得 $(-1)^k F^{(k)}(t)\ge0$；零阶亦非负，所以结论成立。
+
+</div>
+
+<div data-mb-solution="ch71-ex02-answer" data-mb-for="ch71-ex02">
+
+**解答。** 若 Bernstein 函数 $\psi$ 在某个正 $t_0$ 为零，其非负表示各项 $a,bt_0,\int(1-e^{-t_0s})d\nu(s)$ 都必须为零。因为 $t_0>0$ 且核在 $(0,\infty)$ 严格正，便有 $a=b=0,\nu=0$，于是 $\psi$ 恒零。故非零时 $\psi$ 处处为正，可以应用上一题的复合判据：若 $\phi$ 也是 Bernstein 函数，则 $\phi'$ 完全单调，$\phi'\circ\psi$ 完全单调；再乘完全单调 $\psi'$ 仍完全单调（Leibniz）。而这正是 $(\phi\circ\psi)'$，加上复合非负，即证明 Bernstein 性质。恒零内层时以零点连续值定义复合，得到非负常数。反例是 $\phi(t)=\psi(t)=t$，各自为 Bernstein 函数，但其乘积 $t^2$ 的导数 $2t$ 递增，不完全单调，所以乘积闭性不成立。
+
+</div>
+
+<div data-mb-solution="ch71-ex03-answer" data-mb-for="ch71-ex03">
+
+**解答。** 当 $0<\alpha<1$，$t^\alpha$ 为 Bernstein 函数。因为 $\log(1+u)$ 是 Bernstein 函数，由复合闭性，$\log(1+t^\alpha)$ 也是。因 $(1+u)^{-\beta}$ 完全单调，复合判据给 $(1+t^\alpha)^{-\beta}$ 完全单调。其一阶导数分别为
+
+$$
+\frac{d}{dt}\log(1+t^\alpha)=\frac{\alpha t^{\alpha-1}}{1+t^\alpha}>0,
+\qquad
+\frac{d}{dt}(1+t^\alpha)^{-\beta}
+=-\alpha\beta\,t^{\alpha-1}(1+t^\alpha)^{-\beta-1}<0.
+$$
+
+二者符号与第一种函数递增、第二种函数递减相符。高阶交错符号已由闭性定理保证，不能仅用这两个一阶符号来证明完整的性质。
+
+</div>
+
+<div data-mb-solution="ch71-ex04-answer" data-mb-for="ch71-ex04">
+
+**解答。** 由时间弱连续性，任一有界连续函数 $h$ 的积分 $s\mapsto\int h\,d\mu_s^\psi$ 连续。任一开集的指标函数可由递增的有界连续函数逼近，因此单调收敛给开集质量可测。令 $\mathcal D$ 为质量可测的所有 Borel 集，则全空间在其中（总质量连续），取补集用总质量减原质量仍可测，可数互不相交并通过有限和的极限保持可测。开集形成生成 Borel 集的交稳定族，故 $\pi$-$\lambda$ 定理得 $\mathcal D$ 为全部 Borel 集。
+
+定义 $\rho_t(A)=\int\mu_s^\psi(A)\,d\mu_t^\phi(s)$，由单调收敛它可数可加且有限。对非负简单函数测试该定义，再使用非负函数的单调逼近，得到相应的双重积分交换公式。于是
+
+$$
+\int e^{-\lambda v}\,d\rho_t(v)
+=\int\left(\int e^{-\lambda v}\,d\mu_s^\psi(v)\right)d\mu_t^\phi(s)
+=\int e^{-s\psi(\lambda)}d\mu_t^\phi(s)
+=e^{-t\phi(\psi(\lambda))}.
+$$
+
+这里所有测度与被积函数均非负，单调收敛合法，且总质量有限保证结果为有限数。由唯一性 $\rho_t=\mu_t^{\phi\circ\psi}$，即从属关系。
+
+</div>
+
+<div data-mb-solution="ch71-ex05-answer" data-mb-for="ch71-ex05">
+
+**解答。** 外层 $\phi$ 的时间测度是形状参数 $t>0$、单位速率的 Gamma 测度，其密度为 $s^{t-1}e^{-s}/\Gamma(t)$。内层 $\psi(\lambda)=b\lambda$ 的半群为 $\mu_s^\psi=\delta_{bs}$。因此从属测度是 Gamma 测度在映射 $s\mapsto v=bs$ 下的推前，因 $b>0$，变量代换得
+
+$$
+d\mu_t^{\phi\circ\psi}(v)
+=\frac1{\Gamma(t)b^t}v^{t-1}e^{-v/b}\,dv,\qquad v>0.
+$$
+
+直接积分得总质量一；其 Laplace 变换为
+
+$$
+\frac1{\Gamma(t)b^t}\int_0^\infty v^{t-1}e^{-(\lambda+1/b)v}\,dv
+=(1+b\lambda)^{-t}=e^{-t\log(1+b\lambda)}.
+$$
+
+这与指数复合 $\phi(\psi(\lambda))$ 一致。$t=0$ 时半群测度按连续性和定义为 $\delta_0$，不能把密度公式直接代入零形状参数。
+
+</div>
+
+## 第七十二章
+
+<div data-mb-solution="ch72-ex01-answer" data-mb-for="ch72-ex01">
+
+**解答。** 对每个紧正区间 $[t_0,t_1]$，有 $(t+s)^{-k-1}\le t_0^{-k}\max(1,t_0^{-1})(1+s)^{-1}$，故积分可逐阶微分。$k\ge1$ 时
+
+$$
+(-1)^kf^{(k)}(t)=k!\left(a t^{-k-1}+\int (t+s)^{-k-1}\,d\sigma(s)\right)\ge0.
+$$
+
+零阶由定义亦非负。因此 $f$ 完全单调。又 $tf(t)=a+bt+\int t/(t+s)\,d\sigma(s)$，其中每一项均非减，故其和非减。对 $f(t)=(1+t)^{-2}$，有 $(-1)^kf^{(k)}(t)=(k+1)!(1+t)^{-k-2}>0$ 对所有 $k\ge0$ 成立，然而 $(tf(t))'=(1-t)/(1+t)^3$ 在 $t>1$ 时为负。所以此函数完全单调但不是 Stieltjes 函数。
+
+</div>
+
+<div data-mb-solution="ch72-ex02-answer" data-mb-for="ch72-ex02">
+
+**解答。** 当 $t\to\infty$ 时，$a/t\to0$；在 $t\ge1$ 条件下 $(t+s)^{-1}\le(1+s)^{-1}$ 并逐点趋零，由支配收敛，积分趋零。因此 $\lim_{t\to\infty}f(t)=b$。当 $t\downarrow0$，在 $0<t\le1$ 有 $t/(t+s)\le1/(1+s)$，且 $s>0$ 时左侧趋零，故由支配收敛 $\lim_{t\downarrow0}t f(t)=a$。对所给函数，$(a,b,\sigma)=(2,3,4\delta_5)$，其中 $\int(1+s)^{-1}d\sigma=4/6<\infty$。对应密度 $h(u)=a+\int e^{-su}d\sigma(s)=2+4e^{-5u}$，其为完全单调函数，且
+
+$$
+b+\int_0^\infty e^{-tu}h(u)\,du
+=3+\frac2t+\frac4{t+5}.
+$$
+
+因此两份表示完全吻合，端点系数分别二、三。
+
+</div>
+
+<div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
+
+**解答。** 由 $1/(t+s)=\int_0^\infty e^{-(t+s)u}\,du$，对所有正项使用 Tonelli 得
+
+$$
+f(t)=b+\int_0^\infty e^{-tu}\left(a+\int e^{-su}\,d\sigma(s)\right)du.
+$$
+
+括号里的 $h$ 是正测度 $a\delta_0+\sigma$ 的 Laplace 变换，它对每个 $u>0$ 有限，因为 $(1+s)e^{-su}$ 在 $s\ge0$ 有界；于是 $h$ 完全单调。反过来，若 $h$ 完全单调且其 Laplace 积分在所有 $t>0$ 有限，由 Bernstein–Widder 定理可写 $h(u)=\int e^{-su}d\tau(s)$，其中 $\tau$ 为正测度。分离 $a=\tau(\{0\})$ 与 $\sigma=\tau|_{(0,\infty)}$，再用 Tonelli 即得原有理核表达式。$t=1$ 时积分有限，保证 $\int(1+s)^{-1}d\sigma(s)<\infty$。
+
+若两份表示给同一个 $f$，对应的 Laplace 测度为 $b_i\delta_0+h_i(u)du$，由正参数 Laplace 变换唯一性二者相等，故 $b_1=b_2$ 且 $h_1=h_2$ 几乎处处。由完全单调密度的连续性，二者处处相等。再对 $h_i$ 使用同一个唯一性定理，得到 $a_1\delta_0+\sigma_1=a_2\delta_0+\sigma_2$，因此 $a_1=a_2,\sigma_1=\sigma_2$。所有两层测度均满足所用唯一性定理要求的正参数可积条件。
+
+</div>
+
+<div data-mb-solution="ch72-ex04-answer" data-mb-for="ch72-ex04">
+
+**解答。** 以 $v=w^2$ 换元，
+
+$$
+B_{1/2}=\int_0^\infty\frac{v^{-1/2}}{1+v}\,dv
+=2\int_0^\infty\frac{dw}{1+w^2}=\pi.
+$$
+
+对任意 $t>0$，以 $s=tv$ 换元，得 $\int_0^\infty s^{-1/2}(t+s)^{-1}ds=t^{-1/2}B_{1/2}$，所以
+
+$$
+t^{-1/2}=\frac1\pi\int_0^\infty\frac{s^{-1/2}}{t+s}\,ds.
+$$
+
+所求测度为 $d\sigma=s^{-1/2}ds/\pi$，且在 $t=1$ 时积分恰等于一，故满足加权可积条件。对 $t^{-3/2}$，虽然交错导数非负（一般 $(-1)^k(t^{-\alpha})^{(k)}=\alpha(\alpha+1)\cdots(\alpha+k-1)t^{-\alpha-k}$ 对 $k\ge1$），但乘以 $t$ 变成 $t^{-1/2}$，严格递减，与 Stieltjes 函数必要的非减性矛盾，故不属于该类。
+
+</div>
+
+<div data-mb-solution="ch72-ex05-answer" data-mb-for="ch72-ex05">
+
+**解答。** 对 $u>0$ 有 $h(u)=1+2e^{-u}+3e^{-2u}$，逐项积分得
+
+$$
+f(t)=4+\frac1t+\frac2{t+1}+\frac3{t+2}.
+$$
+
+故 $a=1,b=4,\sigma=2\delta_1+3\delta_2$，满足加权可积条件。由显式式子可见 $\lim_{t\downarrow0}tf(t)=1$、$\lim_{t\to\infty}f(t)=4$。同时
+
+$$
+(tf(t))'=4+\frac2{(t+1)^2}+\frac6{(t+2)^2}>0,
+$$
+
+核对了额外的非减性质。这里 $h$ 的 Laplace 测度为 $\delta_0+2\delta_1+3\delta_2$，正好与 Stieltjes 的 $a,\sigma$ 对应。
+
+</div>
+
+## 第七十三章
+
+<div data-mb-solution="ch73-ex01-answer" data-mb-for="ch73-ex01">
+
+**解答。** $s,t>0$ 时
+
+$$
+\int_0^\infty(1-e^{-tu})s e^{-su}\,du=s/s-s/(t+s)=t/(t+s).
+$$
+
+给定 $F(t)=a+bt+\int t/(t+s)\,d\rho(s)$，$\rho$ 正且 $\int(1+s)^{-1}d\rho(s)<\infty$。由 Tonelli 定理，
+
+$$
+F(t)=a+bt+\int_0^\infty(1-e^{-tu})m(u)\,du,\quad
+m(u)=\int s e^{-su}\,d\rho(s).
+$$
+
+这个密度在每个正参数 $u$ 有限，因为 $s(1+s)e^{-su}$ 有界。它是正测度 $s\,d\rho$ 的 Laplace 变换，故完全单调。取 $t=1$ 得 $\int(1-e^{-u})m(u)\,du<\infty$。由 $1-e^{-u}\ge(1-e^{-1})\min(1,u)$ 对 $u>0$ 成立，推出 $\int\min(1,u)m(u)du<\infty$，恰为 Lévy 条件，因此这是合法的 Bernstein 积分表示。
+
+</div>
+
+<div data-mb-solution="ch73-ex02-answer" data-mb-for="ch73-ex02">
+
+**解答。** 设 $F(t)=a+bt+\int(1-e^{-tu})m(u)\,du$，其中 $m$ 完全单调且满足 Lévy 条件。由 Bernstein–Widder 表示，存在正测度 $\tau$ 于 $[0,\infty)$，使 $m(u)=\int e^{-su}d\tau(s)$，每个 $u>0$ 时有限。若 $\tau(\{0\})>0$，则 $m(u)\ge\tau(\{0\})$ 对所有 $u>0$ 成立，导致 $\int_1^\infty m(u)du=\infty$，与 Lévy 条件矛盾。所以 $\tau$ 的零点原子为零。再次用 Tonelli，
+
+$$
+\int_0^\infty(1-e^{-tu})m(u)\,du
+=\int_{(0,\infty)}\left(\frac1s-\frac1{s+t}\right)d\tau(s)
+=\int_{(0,\infty)}\frac{t}{t+s}\frac{d\tau(s)}s.
+$$
+
+定义 $\rho=\tau/s$ 即得有理核表示。由于左边对 $t=1$ 有限，恰得 $\int(1+s)^{-1}d\rho(s)<\infty$。这样完成反向转换，且没有把 $s=0$ 处不可除的原子错误带入新测度。
+
+</div>
+
+<div data-mb-solution="ch73-ex03-answer" data-mb-for="ch73-ex03">
+
+**解答。** 第72章的 $B_{1/2}=\pi$ 给
+
+$$
+\sqrt t=\frac1\pi\int_0^\infty\frac{t}{t+s}s^{-1/2}\,ds.
+$$
+
+所以 $a=b=0,d\rho(s)=\pi^{-1}s^{-1/2}ds$。其 Lévy 密度由题一为
+
+$$
+m(u)=\frac1\pi\int_0^\infty s^{1/2}e^{-su}\,ds
+=\frac{\Gamma(3/2)}{\pi}u^{-3/2}=\frac{1}{2\sqrt\pi}u^{-3/2}.
+$$
+
+这里 $\Gamma(1/2)=\sqrt\pi$（高斯积分换元），$\Gamma(3/2)=\Gamma(1/2)/2$。进一步可独立核对常数：分部积分，
+
+$$
+\int_0^\infty(1-e^{-tu})u^{-3/2}du
+=2t\int_0^\infty e^{-tu}u^{-1/2}du
+=2\sqrt\pi\sqrt t.
+$$
+
+分部积分的边界项在零点为 $O(u^{1/2})$，在无穷处为 $O(u^{-1/2})$，均趋零。乘 $1/(2\sqrt\pi)$ 恰得到 $\sqrt t$。Lévy 条件为 $\int_0^1 u m(u)du<\infty$ 与 $\int_1^\infty m(u)du<\infty$，分别是常数倍的 $u^{-1/2}$ 与 $u^{-3/2}$ 积分，均有限。
+
+</div>
+
+<div data-mb-solution="ch73-ex04-answer" data-mb-for="ch73-ex04">
+
+**解答。** $F(t)=1-e^{-t}\ge0$，$F'(t)=e^{-t}$ 完全单调，因此 $F$ 是 Bernstein 函数。又 $F(t)=\int(1-e^{-tu})d\delta_1(u)$，其中 $\delta_1$ 满足 $\int\min(1,u)d\delta_1=1$，所以该 Lévy 表示合法（$a=b=0$）。若 $F$ 完全 Bernstein，则其 Lévy 测度有一个完全单调 Lebesgue 密度 $m(u)du$。但 Bernstein 表示唯一性迫使 $m(u)du=\delta_1$；绝对连续测度在 Lebesgue 零集 $\{1\}$ 的测度必为零，而 $\delta_1(\{1\})=1$，矛盾。所以它不是完全 Bernstein 函数。唯一性是关键：没有它，仅展示一份原子表示并不能排除另一份密度表示。
+
+</div>
+
+<div data-mb-solution="ch73-ex05-answer" data-mb-for="ch73-ex05">
+
+**解答。** 从有理核表示读出 $a=2,b=3$，并由 $\log(1+t)=\int_1^\infty t/[s(t+s)]ds$ 得
+
+$$
+d\rho(s)=4\,d\delta_2(s)+\mathbf1_{\{s\ge1\}}\frac{ds}s.
+$$
+
+该测度满足 $\int(1+s)^{-1}d\rho(s)=4/3+\log2<\infty$。对应 Lévy 密度为
+
+$$
+m(u)=\int s e^{-su}d\rho(s)
+=8e^{-2u}+\frac{e^{-u}}u.
+$$
+
+第一项的 Lévy 积分是 $8(1/2-1/(t+2))=4t/(t+2)$；第二项可先写 $e^{-u}/u=\int_1^\infty e^{-su}ds$，用 Tonelli 得 $\int_1^\infty t/[s(t+s)]ds=\log(1+t)$。因此两种表示都给原函数。端点极限从显式式子得到 $F(0+)=2$，且 $\lim_{t\to\infty}F(t)/t=3$（因 $\log(1+t)/t\to0$）。这核对了常数项与漂移项。
+
+</div>
+
+## 第七十四章
+
+<div data-mb-solution="ch74-ex01-answer" data-mb-for="ch74-ex01">
+
+**解答。** 令 $u=1/(1+s)$，则 $s=(1-u)/u$ 且 $1/(t+s)=u/[1+(t-1)u]$。因此把有限正测度 $(1+s)^{-1}d\sigma(s)$ 推前到 $(0,1)$，记为 $\mu_0$，可以写
+
+$$
+\int_{(0,\infty)}\frac{d\sigma(s)}{t+s}
+=\int_{(0,1)}\frac{d\mu_0(u)}{1+(t-1)u}.
+$$
+
+因 $K_t(0)=1,K_t(1)=1/t$，令 $\mu=b\delta_0+a\delta_1+\mu_0$，就得到 $f(t)=\int_{[0,1]}K_t\,d\mu$。若反过来给定有限正测度 $\mu$，取 $a=\mu(\{1\}),b=\mu(\{0\})$，将其开区间限制经 $s=(1-u)/u$ 推前到正半轴，最后乘权重 $1+s$ 得 $\sigma$。新测度满足 $\int(1+s)^{-1}d\sigma=\mu((0,1))<\infty$。所以两种表示严格互逆。其质量为 $\mu([0,1])=a+b+\int(1+s)^{-1}d\sigma=f(1)$，也可直接用 $K_1=1$ 验证。
+
+</div>
+
+<div data-mb-solution="ch74-ex02-answer" data-mb-for="ch74-ex02">
+
+**解答。** 对 $t$ 的各阶导数为
+
+$$
+\partial_t^k K_t(u)=(-1)^kk!\frac{u^k}{(1+(t-1)u)^{k+1}}.
+$$
+
+因为 $u\in[0,1]$ 且 $t$ 在一点附近的紧正区间上时分母统一远离零，而 $\mu$ 有限，因此可以逐阶在积分号下求导。特别在 $t=1$ 处，有 $\int u^k\,d\mu=(-1)^k f^{(k)}(1)/k!$。若两份有限正测度给出同一个 $f$，则它们在所有单项式及其有限线性组合（多项式）上的积分均相同。任意 $C[0,1]$ 连续函数均可被多项式一致逼近，有限质量保证其积分随一致逼近收敛，所以两测度对所有连续函数的积分相同。由有限正测度表示唯一性，两者相等。
+
+</div>
+
+<div data-mb-solution="ch74-ex03-answer" data-mb-for="ch74-ex03">
+
+**解答。** 设 $f_n=\int K_t\,d\mu_n$ 点态趋于有限函数 $f$。由于 $f_n(1)\to f(1)$，所有 $\mu_n([0,1])=f_n(1)$ 一致有界。故由紧区间上正测度的弱序列紧性（也可用可数稠密连续测试函数的积分抽取对角子列并应用 Riesz 表示），存在弱收敛子列 $\mu_{n_j}\Rightarrow\mu$，$\mu$ 为有限正测度。对每个 $t>0$，$K_t$ 是连续有界函数，故
+
+$$
+f(t)=\lim_j f_{n_j}(t)=\int_{[0,1]}K_t\,d\mu.
+$$
+
+根据题一，这正是合法 Stieltjes 表示，所以极限仍在该类。若 $f(1)>0$，则 $\mu([0,1])>0$，而对 $t>0$，$K_t(u)\ge1/\max(1,t)>0$，给出 $f(t)\ge f(1)/\max(1,t)>0$。若 $f(1)=0$ 则 $\mu$ 为零测度，故 $f$ 恒零。
+
+</div>
+
+<div data-mb-solution="ch74-ex04-answer" data-mb-for="ch74-ex04">
+
+**解答。** 对 $f_n$，原测度是 $\delta_{1/n}$；经加权和推前后得到
+
+$$
+\mu_n=\frac{n}{n+1}\delta_{n/(n+1)}.
+$$
+
+当 $n\to\infty$，其位置趋一，质量趋一，故弱极限为 $\delta_1$，紧化核在该点为 $1/t$，正好是 $f_n$ 的点态极限。对 $g_n$，原测度是 $n\delta_n$，加权和推前后为 $\nu_n=\frac{n}{1+n}\delta_{1/(1+n)}$，其位置趋零、质量趋一，故弱极限为 $\delta_0$，对应常数函数一。两个极限的端点质量分别落在相反端点，说明仅在开区间上讨论测度收敛可能遗漏这些贡献。
+
+</div>
+
+<div data-mb-solution="ch74-ex05-answer" data-mb-for="ch74-ex05">
+
+**解答。** $a=2,b=3$，原测度为 $4\delta_5$，经加权后质量 $4/6=2/3$，位置 $u=1/(1+5)=1/6$。所以紧化测度为
+
+$$
+\mu=2\delta_1+3\delta_0+\frac23\delta_{1/6},\qquad f(1)=\frac{17}3.
+$$
+
+对 $t\in[1/2,2]$、$u\in[0,1]$，有 $|t-1|\le1$、$1+(t-1)u\ge1/2$，故 $|\partial_u K_t|\le4$。若网格单元直径至多 $1/10$，则在每个单元内用代表点核值近似原核的误差至多 $4/10$，积分后总误差至多 $4\cdot(1/10)\cdot17/3=34/15$。这个界没有利用原测度仅有三个原子的优势，因而很保守；如果网格代表点分别直接选择三点的原位置，则可精确表达原函数，此时不会产生逼近误差。
+
+</div>
+
+## 第七十五章
+
+<div data-mb-solution="ch75-ex01-answer" data-mb-for="ch75-ex01">
+
+**解答。** 设 $f(t)=b+\sum_j c_j/(t+s_j)$，$c_j>0$、$s_j\ge0$ 互异。记极点为 $r_1<\cdots<r_m\le0$。在每个不含极点的实区间上，$f'(t)=-\sum_jc_j/(t+s_j)^2<0$。相邻极点间，左端右极限为正无穷、右端左极限为负无穷，故每个间隙恰有一个简单零点。最右极点的右边各分母为正，故无零点。最左极点的左侧，若 $b=0$，各分母都负，所以 $f<0$；若 $b>0$，$f$ 在负无穷远处趋 $b$，在最左极点左侧趋负无穷，得到一个简单零点。故找到严格负的简单零点数为 $m-1$（$b=0$）或 $m$（$b>0$）。
+
+将各项通分，以 $\prod_j(t+s_j)$ 作分母。因为每个极点留数为 $c_j$ 正，没有极点被约去。当 $b>0$ 时分子次数 $m$；当 $b=0$ 时分子最高项系数为 $\sum_jc_j>0$、次数 $m-1$。找到的根数已等于分子次数，因此不能再存在其他复根。
+
+</div>
+
+<div data-mb-solution="ch75-ex02-answer" data-mb-for="ch75-ex02">
+
+**解答。** 若 $f=b>0$ 是常量，则 $1/(tf)=b^{-1}/t$，立即属于有理 Stieltjes 类。否则由题一，每个零点 $r$ 都是严格负简单零点，$f'(r)<0$。$g(t)=1/(tf(t))$ 在这些点的留数为 $1/(rf'(r))>0$；在 $f$ 的非零极点处，$tf(t)$ 具有极点，取倒数消去极点。若 $f$ 含 $a/t$ 的正项（$a>0$），则 $tf(t)\to a$ 当 $t\to0$，所以 $g$ 原点无极点；若 $f$ 不含原点极点，则 $f(0)>0$，$g$ 在原点简单极点的留数为 $1/f(0)>0$。没有其他有限极点。若 $b>0$ 则 $g(t)\to0$ 当 $t\to+\infty$，若 $b=0$ 则 $tf(t)\to\sum_j c_j$，$g(t)\to1/\sum_j c_j>0$。把全部简单极点对应的正部分分式从 $g$ 中扣除，剩余有理函数无有限极点且在无穷远有有限极限，因此是非负常数。故 $g$ 由非负常数及正留数的非正实极点核构成，仍为有理 Stieltjes 函数。
+
+</div>
+
+<div data-mb-solution="ch75-ex03-answer" data-mb-for="ch75-ex03">
+
+**解答。** 通分得
+
+$$
+f(t)=\frac{3(t+3)}{(t+1)(t+4)},\quad
+\frac1{tf(t)}=\frac{(t+1)(t+4)}{3t(t+3)}.
+$$
+
+作部分分式，常数项由无穷远极限为 $1/3$；原点留数为 $1/f(0)=1/(2+1/4)=4/9$；在 $t=-3$ 的留数为 $(-2)\cdot 1/(3\cdot(-3))=2/9$。故
+
+$$
+\frac1{tf(t)}=\frac13+\frac4{9t}+\frac2{9(t+3)}.
+$$
+
+三个系数均正。将右侧通分为分母 $3t(t+3)$，其分子是 $t(t+3)+(4/3)(t+3)+(2/3)t=t^2+5t+4=(t+1)(t+4)$，核对了所有归一化系数。
+
+</div>
+
+<div data-mb-solution="ch75-ex04-answer" data-mb-for="ch75-ex04">
+
+**解答。** 设 $f$ 为非零 Stieltjes 函数。第74章的原子网格逼近给非零有理 Stieltjes 函数 $f_h$，保持 $f_h(1)=f(1)>0$，并局部一致趋于 $f$。有理情形的题二保证 $g_h(t)=1/(t f_h(t))$ 为 Stieltjes 函数。由紧化核严格正，$f(t)>0$ 对每个 $t>0$ 成立，所以 $g_h(t)\to1/(t f(t))$ 是有限正值。点态闭性给 $1/(tf(t))$ 属于 Stieltjes 类。第73章中完全 Bernstein 函数由其商 $F(t)/t$ 为 Stieltjes 来刻画，因此 $1/f$ 为完全 Bernstein 函数。反向，设非零完全 Bernstein 函数 $F$，$g=F/t$ 为非零 Stieltjes；把上述结果应用于 $g$，得到 $1/(tg)=1/F$ 为 Stieltjes。恒零函数无有限倒数；若不排除它，上面关于正性及点态有限极限的关键步骤不成立，故必须限定非零。
+
+</div>
+
+<div data-mb-solution="ch75-ex05-answer" data-mb-for="ch75-ex05">
+
+**解答。** 若 $F_1,F_2$ 非零且完全 Bernstein，则它们处处严格正。倒数 $1/F_1,1/F_2$ 由上题属于 Stieltjes 类，故其和也是非零 Stieltjes 函数，再取倒数得到完全 Bernstein 函数。这恰是并联组合 $1/(1/F_1+1/F_2)$。在特殊情形 $F_1=t,F_2=t+2$，
+
+$$
+F(t)=\frac{t(t+2)}{2t+2},\qquad
+\frac{F(t)}t=\frac{t+2}{2(t+1)}=\frac12+\frac1{2(t+1)}.
+$$
+
+后式常数项 $b=1/2$、零点系数 $a=0$、表示测度 $\sigma=(1/2)\delta_1$，皆满足 Stieltjes 的必要条件，因而再次核对完全 Bernstein 性质。
+
+</div>
+
+## 第七十六章
+
+<div data-mb-solution="ch76-ex01-answer" data-mb-for="ch76-ex01">
+
+若 $F_n(t)\to F(t)<\infty$ 对每个 $t>0$ 成立，且 $F_n$ 完全 Bernstein，则由第73章，$F_n(t)/t$ 属于 Stieltjes 类。第74章的点态闭性给其有限极限 $F(t)/t$ 仍为 Stieltjes，故 $F$ 完全 Bernstein。对参数正积分，先取 $[1/n,n]$ 上的截断积分，按有限网格分割，令每个单元的代表点为 $s_j$，构造有限和 $\sum_j\nu(I_j)K_{s_j}(t)$。每项系数非负，由正和封闭性知它属于该类。对每个固定 $t$，在紧区间上函数 $K_s(t)$ 随 $s$ 一致连续，且测度总质量有限，故随着网格细化，有限和趋于截断积分。由点态闭性，截断积分也属于该类。最后让 $n\to\infty$，因 $K_s(t)\ge0$，截断积分单调趋于完整积分；完整积分逐点有限，再次使用前面的闭性即得结论。
+
+</div>
+
+<div data-mb-solution="ch76-ex02-answer" data-mb-for="ch76-ex02">
+
+若 $F,G$ 非零且完全 Bernstein，则 $G$ 在正轴严格正。对每个 $s>0$，$1/G$ 是 Stieltjes 函数，故 $1+s/G$ 仍为非零 Stieltjes 函数。再次用倒数对偶，$G/(G+s)$ 是完全 Bernstein 函数。写 $F$ 的积分表示为 $F(u)=a+bu+\int u/(u+s)d\rho(s)$，代入 $u=G(t)$ 后
+
+$$
+F(G(t))=a+bG(t)+\int\frac{G(t)}{G(t)+s}\,d\rho(s).
+$$
+
+被积函数属于完全 Bernstein 类、连续依赖 $s$，且每个固定正 $t$ 处积分有限。第一题说明完整积分仍属于该类，故复合成立。若 $f$ 为非零 Stieltjes 函数，则 $1/f$ 为完全 Bernstein，所以 $(1/f)\circ G$ 是非零完全 Bernstein，再取倒数得 $f\circ G$ 为 Stieltjes。$f=0$ 时复合为零，结论也成立。不能把这一性质任意推广到两个 Stieltjes 函数，例如 $f(t)=1/t$ 就为 Stieltjes，而 $f(f(t))=t$ 严格递增，不可能是非恒定递减的 Stieltjes 函数。
+
+</div>
+
+<div data-mb-solution="ch76-ex03-answer" data-mb-for="ch76-ex03">
+
+对 $0<\alpha<1$，第73章的正积分表示说明 $u\mapsto u^\alpha$ 属于完全 Bernstein 类。故若非零 $F$ 属于该类，第二题给出 $F^\alpha$ 仍为完全 Bernstein；对恒零 $F$ 取正幂仍为零。$\alpha=1$ 是原函数。若 $f$ 非零且为 Stieltjes，则 $1/f$ 完全 Bernstein，故 $(1/f)^\alpha$ 完全 Bernstein 且非零，再取倒数即得 $f^\alpha$ 是 Stieltjes。恒零情形直接成立。对于 $p>1$，取完全 Bernstein 函数 $F(t)=t$，则 $F^p=t^p$ 的二阶导数为 $p(p-1)t^{p-2}>0$，不满足 Bernstein 函数的凹性，故一般正幂封闭性不成立。Stieltjes 类亦可用倒数对偶给出反例：$f=1/t$ 的 $p$ 次幂若仍为非零 Stieltjes，则其倒数 $t^p$ 必完全 Bernstein，已知矛盾。
+
+</div>
+
+<div data-mb-solution="ch76-ex04-answer" data-mb-for="ch76-ex04">
+
+令 $0<\theta<1$，$C_\theta=\int_0^\infty u^{\theta-1}/(1+u)\,du\in(0,\infty)$。对于每个固定正 $t$，$F(t),G(t)>0$，取 $u=sF(t)/G(t)$，有
+
+$$
+\int_0^\infty s^{\theta-1}(F^{-1}+sG^{-1})^{-1}ds
+=\int_0^\infty\frac{s^{\theta-1}F}{1+sF/G}ds
+=C_\theta F^{1-\theta}G^\theta.
+$$
+
+若 $F,G$ 完全 Bernstein，则 $1/F,1/G$ 属 Stieltjes；正和 $1/F+s/G$ 非零且仍为 Stieltjes，倒数为完全 Bernstein。以 $s^{\theta-1}ds/C_\theta$ 为正测度应用第一题（在紧子区间有限），有完整积分逐点有限，故几何均值属于完全 Bernstein 类。对非零 Stieltjes 函数 $f,g$，将上述结论用于 $1/f,1/g$，得 $(1/f)^{1-\theta}(1/g)^\theta$ 完全 Bernstein，倒数便是 $f^{1-\theta}g^\theta$，属于 Stieltjes 类。
+
+</div>
+
+<div data-mb-solution="ch76-ex05-answer" data-mb-for="ch76-ex05">
+
+若正数 $u=v$，显然 $\int_0^1u^{1-\theta}v^\theta d\theta=u$；若 $u\ne v$，直接积分
+
+$$
+\int_0^1u^{1-\theta}v^\theta d\theta
+=u\int_0^1e^{\theta(\log v-\log u)}d\theta
+=\frac{v-u}{\log v-\log u}.
+$$
+
+故任意两个非零函数的对数均值是几何均值的连续参数正平均。对每个固定 $t$，该积分可由有限 Riemann 和求得；第四题及正和、有限点态极限的封闭性说明无论两函数同属完全 Bernstein 类还是同属 Stieltjes 类，对数均值都仍属于相应类。对 $F(t)=1+t,G(t)=1$，得
+
+$$
+L(F,G)(t)=\frac{t}{\log(1+t)},
+$$
+
+完全 Bernstein。因 $\log(1+t)/t\to1$（可用基本导数或积分均值证明），在 $t\downarrow0$ 时其极限为一。
+
+</div>
+
+## 第七十七章
+
+<div data-mb-solution="ch77-ex01-answer" data-mb-for="ch77-ex01">
+
+对紧集 $K\subset\Omega$，记 $R=\max_{z\in K}|z|$。若 $s>2R+1$，则 $|z+s|\ge s-R>s/2$，故 $|z/(z+s)|\le2R/s\le4R/(1+s)$。对 $0\le s\le2R+1$，$|z+s|$ 在紧乘积上连续且不为零，有严格正下界，因此 $|z/(z+s)|(1+s)$ 在该乘积上有有限上界。联合两部分得 $|z/(z+s)|\le C_K/(1+s)$。该主控关于 $\rho$ 可积，故积分在 $\Omega$ 连续。任意紧含于 $\Omega$ 的三角形围道上，使用该主控交换 $\rho$ 积分与围道积分；每个固定 $s$ 的核解析，内层围道积分为零，Morera 定理给整体解析。对 $z=x+iy,y>0$，
+
+$$
+\operatorname{Im}\frac{z}{z+s}
+=\operatorname{Im}\left(1-\frac{s}{z+s}\right)=\frac{sy}{|z+s|^2}.
+$$
+
+所以 $\operatorname{Im}F(z)=by+\int sy|z+s|^{-2}d\rho(s)\ge0$。对正实点，原表示各项非负且实值，完成必要性。
+
+</div>
+
+<div data-mb-solution="ch77-ex02-answer" data-mb-for="ch77-ex02">
+
+由 Cayley 变换 $w=(z-i)/(z+i)$，$p(w)=-iF(z)$ 在圆盘解析且其实部非负。圆盘 Herglotz 定理给 $p(w)=i\gamma+\int(\zeta+w)/(\zeta-w)d\sigma(\zeta)$。乘 $i$ 后常数为 $A=-\gamma$。当 $\zeta=1$，$i(1+w)/(1-w)=z$，故该点原子产生 $bz$，$b=\sigma(\{1\})\ge0$。其余圆周点写 $\zeta=(u-i)/(u+i)$，直接通分，
+
+$$
+i\frac{\zeta+w}{\zeta-w}
+=i\frac{2(uz+1)}{2i(u-z)}=\frac{1+uz}{u-z}.
+$$
+
+推前 $\sigma|_{\{\zeta\ne1\}}$ 为有限正测度 $\tau$，于是得到所述表示。由于对实 $u$，$(1+uz)/(u-z)=(1+u^2)/(u-z)-u$，虚部为 $y(1+u^2)/[(u-x)^2+y^2]$。这里仅对核做逐点代数分解，并不分别积分两项（它们可能不可积）；整体核对固定上半平面点是有界的，虚部公式因此成立。
+
+</div>
+
+<div data-mb-solution="ch77-ex03-answer" data-mb-for="ch77-ex03">
+
+取 $0<c<d$。$F$ 在正区间的邻域解析且区间上的值实，故连续性和紧邻域上的一致连续性说明 $\sup_{x\in[c,d]}|\operatorname{Im}F(x+iy)|\to0$。所以对 $x$ 积分的极限为零。由第二题的虚部公式，所有项非负，应用 Tonelli 定理并仅保留 $u\in(c,d)$ 的积分，
+
+$$
+\int_c^d\operatorname{Im}F(x+iy)dx\ge
+\int_{(c,d)}(1+u^2)\bigl[\arctan((d-u)/y)+\arctan((u-c)/y)\bigr]\,d\tau(u).
+$$
+
+对每个内部 $u$，方括号非负且在 $y\downarrow0$ 时趋 $\pi$。Fatou 引理给右侧积分的下极限至少为 $\pi\int_{(c,d)}(1+u^2)d\tau(u)$。左侧趋零，所以 $\tau((c,d))=0$。选取有理端点的可数区间覆盖正半轴，即得 $\tau((0,\infty))=0$。
+
+</div>
+
+<div data-mb-solution="ch77-ex04-answer" data-mb-for="ch77-ex04">
+
+从非正支撑令 $s=-u$，得 $F(z)=A+bz+\int(sz-1)/(s+z)d\widetilde\tau(s)$。在固定正点 $t$ 附近，取 $|z-t|<t/2$，核对全部 $s\ge0$ 一致有界，$\widetilde\tau$ 有限，故实轴上该式也成立。对 $0<t<1$，利用 $(st-1)/(s+t)=s-(1+s^2)/(s+t)$ 作核的差分，而不单独积分其中的 $s$，得到
+
+$$
+F(1)-F(t)-b(1-t)=
+\int(1+s^2)\left(\frac1{s+t}-\frac1{s+1}\right)d\widetilde\tau(s).
+$$
+
+其右端非负且随 $t\downarrow0$ 单调增加，由 $F(t)\ge0,b\ge0$ 左侧不超过 $F(1)$. 因此单调收敛排除 $s=0$ 的原子，且给出 $\int (1+s^2)/[s(1+s)]d\widetilde\tau<\infty$。把差分用于任意 $0<r<t$ 可见 $F$ 单调不减，在 $r\downarrow0$ 有有限非负极限 $a$。令 $r\downarrow0$，所得差分核趋于 $(1+s^2)(1/s-1/(s+t))$，由单调收敛得到
+
+$$
+F(t)=a+bt+\int_{(0,\infty)}\frac{t}{t+s}\frac{1+s^2}{s}d\widetilde\tau(s).
+$$
+
+取 $d\rho=(1+s^2)d\widetilde\tau/s$，前述有限积分即 $\int(1+s)^{-1}d\rho<\infty$，满足完全 Bernstein 表示的所有条件。
+
+</div>
+
+<div data-mb-solution="ch77-ex05-answer" data-mb-for="ch77-ex05">
+
+设 $f$ 在割平面解析，在正轴取非负实值，在上半平面虚部非正。非负常数已是 Stieltjes 函数，故可设 $f$ 非常数。调和函数 $\operatorname{Im}f\le0$ 若在上半平面某点达到零，强极大值性质迫使其恒零；由开映射定理，原解析函数就恒为实值常数，矛盾。因此上半平面虚部严格负，不会有零点。在正轴 $f(t)$ 实，由恒等定理 $f(\bar z)=\overline{f(z)}$，下半平面虚部严格正，也无零点。由于 $f'(t)$ 为实数，
+
+$$
+f'(t)=\lim_{y\downarrow0}\frac{\operatorname{Im}f(t+iy)}{y}\le0.
+$$
+
+故 $f$ 在正轴递减；若 $f(t_0)=0$，由非负性它必在 $[t_0,\infty)$ 恒零，与非常数矛盾。于是整个割平面无零点，$1/f$ 解析，且在正轴为正、在上半平面虚部严格正，满足完全 Bernstein 函数的 Pick 刻画。由倒数对偶，$f$ 属 Stieltjes。若缺少正轴非负性，$f(z)=-z$ 就是反例：在上半平面虚部严格负，割平面解析，正轴为负值，不能是 Stieltjes 函数。
+
+</div>
+
+## 第七十八章
+
+<div data-mb-solution="ch78-ex01-answer" data-mb-for="ch78-ex01">
+
+非零完全 Bernstein 函数的正积分表示在每个正点严格为正。由第77章 Pick 刻画，$F$ 在割平面解析且上半平面虚部非负。若 $F$ 非恒定，非负虚部在上半平面内不能达到零，否则由调和强极小值性质与开映射定理，$F$ 为实常数，矛盾。又由于正轴上实值，函数 $z\mapsto\overline{F(\bar z)}$ 和 $F$ 在正轴重合且均解析，由恒等定理处处相等，故下半平面虚部严格负。正轴取正值，于是 $F(\Omega)\subset\Omega$。若函数为非零非负常数，结论也显然成立。因此 $H=\log F$ 的主值分支在割平面解析，虚部在上半平面为 $F$ 的主值辐角，满足 $0\le\operatorname{Im}H<\pi$，并且在正轴取实值。
+
+</div>
+
+<div data-mb-solution="ch78-ex02-answer" data-mb-for="ch78-ex02">
+
+由上半平面 Herglotz 表示的虚部公式，
+
+$$
+0\le by+\int\frac{y(1+u^2)}{(u-x)^2+y^2}d\tau(u)
+=\operatorname{Im}H(x+iy)\le\pi.
+$$
+
+所有项非负，若 $b>0$，随 $y\to\infty$ 第一项无界，故 $b=0$。令 $d\sigma=(1+u^2)d\tau$ 为局部有限正测度。取非负连续紧支撑 $\varphi$，以 Tonelli 交换非负积分得
+
+$$
+\pi\int\varphi(x)dx
+\ge\int\left(\int\frac{y\varphi(x)}{(x-u)^2+y^2}dx\right)d\sigma(u).
+$$
+
+对每个固定 $u$，内层令 $x=u+yv$，核变为 $\varphi(u+yv)/(1+v^2)$，由有界性及连续性，支配收敛得其趋于 $\pi\varphi(u)$。对外层用 Fatou，即 $\int\varphi\,d\sigma\le\int\varphi\,dx$。由局部有限正则测度对非负连续紧支撑测试的比较判据，得 $\sigma\le dx$。例如对紧集选非负连续函数从开邻域近似其指标，再用正则性即可。由 Radon–Nikodym 定理，$d\sigma=\eta(u)du$，其中 $0\le\eta\le1$ 几乎处处，因为测度比较排除了任何正测度集合上密度超过一的可能。
+
+</div>
+
+<div data-mb-solution="ch78-ex03-answer" data-mb-for="ch78-ex03">
+
+$H=\log F$ 在正实轴上取实值且局部解析。对任意正紧区间，虚部从上半平面趋零且一致。按第77章对 Herglotz 虚部积分并用 Fatou 可得该区间内部的 $\tau$ 质量为零，取可数覆盖知 $\tau((0,\infty))=0$。第二题给 $d\tau=\eta(u)/(1+u^2)du$，将其用 $s=-u>0$ 表示，并记 $\xi(s)=\eta(-s)$，有
+
+$$
+H(z)=A+\int_0^\infty \frac{sz-1}{(s+z)(1+s^2)}\xi(s)ds.
+$$
+
+以正点一作为基准，核的恒等式为
+
+$$
+\frac{sz-1}{(s+z)(1+s^2)}-\frac{s-1}{(s+1)(1+s^2)}
+=\frac{z-1}{(s+z)(s+1)}
+=\frac1{s+1}-\frac1{s+z}.
+$$
+
+故 $H(z)-H(1)$ 为此差分核乘 $\xi$ 的积分。对割平面中的固定紧集，核在有界 $s$ 区间一致有界，因为分母无零；对充分大 $s$ 可用 $|s+z|\ge s-\max|z|$ 得一致 $O(s^{-2})$。由 $\xi$ 有界，积分局部绝对一致收敛、解析；从上半平面成立的公式由恒等定理扩展到割平面。指数化并用 $e^{H(1)}=F(1)$，即为所求。
+
+</div>
+
+<div data-mb-solution="ch78-ex04-answer" data-mb-for="ch78-ex04">
+
+取正数 $c$ 与密度 $0\le\xi\le1$，定义
+
+$$
+J(z)=\log c+\int_0^\infty[1/(s+1)-1/(s+z)]\xi(s)ds,\qquad F(z)=e^{J(z)}.
+$$
+
+上一题的主控说明 $J$ 和 $F$ 在割平面解析，且正轴 $J$ 取实值、$F>0$。若 $z=x+iy,y>0$，则
+
+$$
+0\le\operatorname{Im}J(z)
+=\int_0^\infty\frac{y\xi(s)}{(s+x)^2+y^2}ds
+\le\int_{x/y}^\infty\frac{du}{1+u^2}
+=\frac\pi2-\arctan(x/y)=\arg z<\pi.
+$$
+
+因此 $\operatorname{Im}F= e^{\operatorname{Re}J}\sin(\operatorname{Im}J)\ge0$。应用第77章 Pick 刻画，$F$ 为非零完全 Bernstein 函数。且积分在 $z=1$ 为零，故 $F(1)=c$。同时 $J$ 在上半平面虚部属于 $[0,\pi)$，由主值对数定义有 $J=\log F$，故该上界也是 $\arg F$ 的扇区界。
+
+</div>
+
+<div data-mb-solution="ch78-ex05-answer" data-mb-for="ch78-ex05">
+
+在正实点 $t>0$，
+
+$$
+\int_0^\infty\left(\frac1{s+1}-\frac1{s+t}\right)ds
+=\lim_{R\to\infty}[\log(s+1)-\log(s+t)]_{s=0}^{s=R}
+=\log t.
+$$
+
+故 $\xi\equiv0$ 对应 $F(t)=c$，$\xi\equiv1$ 对应 $F(t)=ct$，而 $\xi\equiv\alpha$ 对应 $F(t)=ct^\alpha$。上半平面 Herglotz 表示的唯一性由圆盘 Herglotz 定理及 Cayley 变化得到；各函数的主值对数在正轴由函数唯一确定，并解析延拓至割平面，故其 Herglotz 测度 $\tau$ 唯一。由 $d\tau(u)=\eta(u)/(1+u^2)du$ 及 $\xi(s)=\eta(-s)$，密度唯一至 Lebesgue 零集。于是这些常数密度的选择也是唯一的（零集上的值无关）。
+
+</div>
+
+## 第七十九章
+
+<div data-mb-solution="ch79-ex01-answer" data-mb-for="ch79-ex01">
+
+由指数表示的虚部及主值对数性质，对 $t>0,y>0$，
+
+$$
+\arg F(-t+iy)=\int_\mathbb R\frac{y\widetilde\xi(t+v)}{v^2+y^2}dv,
+$$
+
+其中 $\widetilde\xi$ 是密度在负参数处的零延拓。若 $t$ 为其 Lebesgue 点，记 $h(v)=|\widetilde\xi(t+v)-\widetilde\xi(t)|$。给定 $\epsilon>0$，取 $\rho$ 充分小使 $\int_{-r}^{r}h(v)dv\le\epsilon r$ 对所有 $r\le2\rho$ 成立。对 $y<\rho$，在 $|v|\le y$ 的部分，误差积分不超过 $y^{-1}\epsilon y=\epsilon$。在每个环带 $2^j y<|v|\le2^{j+1}y$ 与 $|v|\le\rho$ 的交上，其核不超过 $2^{-2j}/y$，而 $h$ 积分不超过 $\epsilon 2^{j+1}y$，故合计上界 $2\epsilon\sum_{j\ge0}2^{-j}=4\epsilon$。注意最后一个非空环带的外半径不超过 $2\rho$。在 $|v|>\rho$ 的部分，由 $h\le1$，核积分不超过 $2y/\rho$。因此总误差上极限至多 $5\epsilon$，令 $\epsilon\downarrow0$ 得零。因为归一前的核总积分为 $\pi$，所求极限即 $\pi\widetilde\xi(t)=\pi\xi(t)$。Lebesgue 微分定理保证几乎所有正 $t$ 是这种点。
+
+</div>
+
+<div data-mb-solution="ch79-ex02-answer" data-mb-for="ch79-ex02">
+
+指数表示先在正实轴取对数；对局部严格正的 $t$ 区间，核的任意固定阶导数关于 $s$ 可积一致主控，故可逐项求导：
+
+$$
+(\log F)'(t)=\int_0^\infty\frac{\xi(s)}{(s+t)^2}ds,\quad
+(-1)^k[(\log F)']^{(k)}(t)
+=(k+1)!\int_0^\infty\frac{\xi(s)}{(s+t)^{k+2}}ds\ge0.
+$$
+
+这正是完全单调性。由 $0\le\xi\le1$ 及 $\int_0^\infty(s+t)^{-2}ds=1/t$，得 $0\le tF'/F\le1$。若下界在某个 $t$ 取等，则严格正核与非负密度的积分为零，推出 $\xi=0$ 几乎处处；反向显然。上界取等同理将密度改为 $1-\xi$，推出 $\xi=1$ 几乎处处。由第78章，两者分别为 $F=c$ 和 $F=ct$。对 $\lambda\ge1$，积分 $0\le(\log F)'(u)\le1/u$ 从 $t$ 到 $\lambda t$，得到 $0\le\log[F(\lambda t)/F(t)]\le\log\lambda$，指数化即 $F(t)\le F(\lambda t)\le\lambda F(t)$。
+
+</div>
+
+<div data-mb-solution="ch79-ex03-answer" data-mb-for="ch79-ex03">
+
+对于上半平面点，第78章计算给 $0\le\arg F(z)\le\int_0^\infty y/((s+x)^2+y^2)ds=\arg z$。下半平面由共轭对称得 $\arg z\le\arg F(z)\le0$，在正轴辐角等于零，所以正对称扇区保持不变。对非零 $F,G$，若 $\xi_F+\xi_G\le1$ 几乎处处，指数表示相乘后归一化值为 $F(1)G(1)$，密度为非负且不超过一的 $\xi_F+\xi_G$，故 $FG$ 完全 Bernstein。若它是完全 Bernstein，则主值对数 $\log(FG)$ 和 $\log F+\log G$ 在正轴上相等，并在割平面解析，故恒等。第一题在共同满测度集合上给边界相位相加，从而 $\xi_{FG}=\xi_F+\xi_G$，后者必须不超过一。对比值，若 $\xi_F\ge\xi_G$，差在 $[0,1]$，可按同样方法将指数式相除证明充分性；若 $F/G$ 完全 Bernstein，其主值对数与 $\log F-\log G$ 正轴相等并解析延拓，由边界相位关系得 $\xi_{F/G}=\xi_F-\xi_G\ge0$。这证明两项充要判据。
+
+</div>
+
+<div data-mb-solution="ch79-ex04-answer" data-mb-for="ch79-ex04">
+
+由第78章，$\log t$ 的指数密度恒为一，因此 $t/F(t)$ 的密度是 $1-\xi_F$（归一化值为 $1/F(1)$）。因为仍在 $[0,1]$ 内，按表示定理它完全 Bernstein。对 $F^{1-\theta}G^\theta$，密度为 $(1-\theta)\xi_F+\theta\xi_G$，归一值为 $F(1)^{1-\theta}G(1)^\theta$。只要 $0\le\theta\le1$，密度仍属于 $[0,1]$，故几何均值总保持该类。对任意 $r>0$，若 $r\xi_F\le1$ 几乎处处，指数式直接说明 $F^r$（正轴实幂的解析延拓）完全 Bernstein；反之若 $F^r$ 属于该类，其主值对数与 $r\log F$ 在正轴相等并解析延拓，由第一题的边界恢复知其密度必须为 $r\xi_F$，故 $r\xi_F\le1$ 为必要条件。特别 $0<r\le1$ 总满足，但更大的指数是否允许取决于该密度的上界。
+
+</div>
+
+<div data-mb-solution="ch79-ex05-answer" data-mb-for="ch79-ex05">
+
+对 $a>0$，积分 $\int_a^\infty[1/(s+1)-1/(s+t)]ds=\log[(a+t)/(a+1)]$，所以 $t+a$ 的密度为 $\mathbf1_{(a,\infty)}$，归一化值为 $a+1$。因此 $t+2$ 对应 $\mathbf1_{(2,\infty)}$；由上一题，$t/(t+2)$ 对应互补密度 $\mathbf1_{(0,2)}$，归一化值为 $1/3$。对 $(t+2)/(t+5)$，相位密度由相减为 $\mathbf1_{(2,5)}$（忽略端点零集），归一化值 $3/6=1/2$，在 $[0,1]$ 内，故为完全 Bernstein。反向比值若属于此类，则第三题判据要求 $\mathbf1_{(5,\infty)}-\mathbf1_{(2,\infty)}\ge0$ 几乎处处；其在 $(2,5)$ 上为负，故反向 $(t+5)/(t+2)$ 不属于该类。
+
+</div>
+
+## 第八十章
+
+<div data-mb-solution="ch80-ex01-answer" data-mb-for="ch80-ex01">
+
+令 $x=e^t$、$s=e^{t+u}$，则 $ds=e^{t+u}du$，并且
+
+$$
+\frac{x\,ds}{(x+s)^2}=\frac{e^{2t+u}}{e^{2t}(1+e^u)^2}du
+=K(u)du.
+$$
+
+取 $\eta(v)=\xi(e^v)$，便得 $g'(t)=\int K(u)\eta(t+u)du$。由于 $K(u)=d[e^u/(1+e^u)]/du$，其在全轴积分为一（括号内函数端点为零、一）。直接代入 $-u$ 并将分子分母乘以 $e^{2u}$，得到 $K(-u)=K(u)$。
+
+求导，
+
+$$
+K'(u)=\frac{e^u(1-e^u)}{(1+e^u)^3}.
+$$
+
+因此它在 $u<0$ 非负、$u>0$ 非正，且核的两个端点均趋零，$K(0)=1/4$。所以 $\int_\mathbb R |K'|=\int_{-\infty}^0K'-\int_0^\infty K'=1/4+1/4=1/2$。
+
+</div>
+
+<div data-mb-solution="ch80-ex02-answer" data-mb-for="ch80-ex02">
+
+写成 $g'(t)=\int_\mathbb R K(v-t)\eta(v)dv$，用 $0\le\eta\le1$，有
+
+$$
+|g'(t+h)-g'(t)|\le
+\int_\mathbb R|K(v-t-h)-K(v-t)|dv.
+$$
+
+由基本微积分，对 $h>0$ 可用 $\int_0^h|K'(v-t-w)|dw$ 主控核差（$h<0$ 则沿反向区间）。Tonelli 和平移不变性给差积分不超过 $|h|\int|K'|=|h|/2$，故 Lipschitz 界成立。
+
+固定 $h>0$，差商等于 $h^{-1}\int_0^h g'(t+v)dv$。将 $g'(t)$ 写成同区间上常数的平均，再取差值绝对值：
+
+$$
+\left|g'(t)-\frac{g(t+h)-g(t)}h\right|
+\le h^{-1}\int_0^h v/2\,dv=h/4.
+$$
+
+</div>
+
+<div data-mb-solution="ch80-ex03-answer" data-mb-for="ch80-ex03">
+
+令 $t=\log x$，$g(t)=\log F(e^t)$，其导数就是所讨论的对数斜率 $xF'(x)/F(x)$。若 $g'(t)\to\alpha$ 沿 $t\to\infty$ 或 $t\to-\infty$，则对固定 $h=\log a$，由有向积分
+
+$$
+\log\frac{F(ax)}{F(x)}=g(t+h)-g(t)=\int_0^h g'(t+v)dv\longrightarrow\alpha h.
+$$
+
+因为被积导数在 $[0,1]$ 内且对固定 $v$ 有极限，有限区间上的支配收敛成立。指数化即 $F(ax)/F(x)\to a^\alpha$。
+
+若上述尺度比极限成立，固定 $h>0$ 的差商趋于 $\alpha$。第二题给 $\limsup|g'(t)-\alpha|\le h/4$，再让 $h\downarrow0$ 得导数极限。两极限方向的证明完全相同。最后 $g'$ 是 $[0,1]$ 值相位经过概率核的平均，故其极限必亦在 $[0,1]$。
+
+</div>
+
+<div data-mb-solution="ch80-ex04-answer" data-mb-for="ch80-ex04">
+
+对区间相位，直接用指数表示，
+
+$$
+\begin{aligned}
+\log(F(x)/F(1))
+&=\int_a^b\left[(1+s)^{-1}-(x+s)^{-1}\right]ds\\
+&=\log\frac{(b+1)(x+a)}{(a+1)(x+b)}.
+\end{aligned}
+$$
+
+于是 $F(x)=F(1)(b+1)(x+a)/[(a+1)(x+b)]$，在零端趋于 $F(1)a(b+1)/(b(a+1))>0$，无穷端趋于 $F(1)(b+1)/(a+1)>0$。固定尺度比都趋于一，故两个指数均为零。
+
+对半轴相位，令 $b\to\infty$，积分核的尾可积性保证极限，得到 $F(x)=F(1)(x+a)/(1+a)$。在零端趋于正有限常数，所以指数仍为零；在无穷端 $F(x)/x\to F(1)/(1+a)>0$，所以指数为一。也可用相位在端点的极限分别为 $0,1$ 与第三题核对。
+
+</div>
+
+<div data-mb-solution="ch80-ex05-answer" data-mb-for="ch80-ex05">
+
+取 $t_n^\pm=\pm\sqrt{\pi/2+2\pi n}$ 与 $v_n^\pm=\pm\sqrt{3\pi/2+2\pi n}$。对应的 $s=e^{t_n^\pm}$ 相位值为一，而 $s=e^{v_n^\pm}$ 为零。正号沿无穷端、负号沿零端；相位连续，因此在任意足够远的端点邻域中都存在正测度子区间使相位大于 $3/4$，也存在正测度子区间使其小于 $1/4$，故没有本质极限。
+
+但相位在对数坐标变成 $\eta(v)=1/2+(1/2)\sin(v^2)$，其平滑斜率为
+
+$$
+g'(t)=\frac12+\frac12\operatorname{Im}\left[e^{it^2}
+\int_\mathbb R K(u)e^{iu^2}e^{2itu}du\right].
+$$
+
+令 $H(u)=K(u)e^{iu^2}$，有 $\int|H|=\int K=1$。取 $R$ 足够大使 $|u|>R$ 部分的绝对积分小于 $\epsilon$；在 $[-R,R]$ 内，$H$ 光滑，分部积分给
+
+$$
+\left|\int_{-R}^R H(u)e^{2itu}du\right|
+\le\frac{|H(R)|+|H(-R)|+\int_{-R}^R|H'(u)|du}{2|t|}
+\quad(t\ne0).
+$$
+
+因此随 $|t|\to\infty$，总积分的绝对值上极限至多 $\epsilon$；任意 $\epsilon>0$，故其趋零。因 $|e^{it^2}|=1$，得到 $g'(t)\to1/2$，第三题说明原函数在两个端点都以指数 $1/2$ 正则变化。
+
+</div>
+
+## 第八十一章
+
+<div data-mb-solution="ch81-ex01-answer" data-mb-for="ch81-ex01">
+
+对固定 $x>0$，先在有限上限 $R$ 下积分：
+
+$$
+\int_0^R\left(\frac1{1+s}-\frac1{x+s}\right)ds
+=\log(1+R)-\log(x+R)+\log x.
+$$
+
+令 $R\to\infty$，前两项之差趋零，积分值为 $\log x$。若将常数相位 $\alpha$ 提取出来，其积分为 $\alpha\log x$；把剩余相位 $u=\xi-\alpha$ 代回指数表示，得
+
+$$
+\log (F(x)/x^\alpha)=\log F(1)+
+\int_0^\infty\left[(1+s)^{-1}-(x+s)^{-1}\right]u(s)ds .
+$$
+
+这里原差核随 $s\to\infty$ 为 $O_x(s^{-2})$，因此乘有界相位后绝对可积；但各个独立的核都按 $1/s$ 衰减，不能在一般的有界相位下将它们各自积分后相减（例如相位恒为一时两个积分均发散）。
+
+</div>
+
+<div data-mb-solution="ch81-ex02-answer" data-mb-for="ch81-ex02">
+
+当 $x\ge1$，差核在 $[0,(1+s)^{-1}]$ 之间，并随 $x\to\infty$ 点态趋于 $(1+s)^{-1}$。在低端，$u$ 有界；高端假设 $\int_1^\infty |u(s)|/s\,ds<\infty$ 蕴含 $|u|/(1+s)$ 可积。支配收敛应用于第一题公式给
+
+$$
+\lim_{x\to\infty}F(x)/x^\alpha
+=F(1)\exp\left(\int_0^\infty\frac{u(s)}{1+s}ds\right)=C_\infty\in(0,\infty).
+$$
+
+当 $0<x\le1$ 时，差核非正，且绝对值不超过 $1/s-1/(1+s)=1/[s(1+s)]$，其随 $x\downarrow0$ 趋于该界的负数。在低端，假设 $\int_0^1|u(s)|/s\,ds<\infty$ 主控；在高端，核上界按 $s^{-2}$ 衰减，$|u|\le1$ 足够。另一方向的支配收敛得
+
+$$
+\lim_{x\downarrow0}F(x)/x^\alpha
+=F(1)\exp\left(-\int_0^\infty\frac{u(s)}{s(1+s)}ds\right)=C_0\in(0,\infty).
+$$
+
+</div>
+
+<div data-mb-solution="ch81-ex03-answer" data-mb-for="ch81-ex03">
+
+在无穷端固定 $R\ge1$，设 $u$ 在 $(R,\infty)$ 保持非负或非正。由于 $x\ge1$ 时差核非负且随 $x$ 增大趋于 $1/(1+s)$，单调收敛用于非负 $|u|$ 得尾积分绝对值趋于 $\int_R^\infty |u|/(1+s)ds$。这与权重 $|u|/s$ 的可积性等价，因为 $s\ge1$ 时二者之比在 $[1/2,1]$ 内。剩余有限区间上有可积主控，贡献有有限极限。故若权重积分发散，$u$ 最终非负时总对数比值趋 $+\infty$、比值趋无穷；最终非正时总对数比值趋 $-\infty$、比值趋零。若可积，由第二题得到正有限常数。因此固定符号条件下是充要关系。
+
+在零端，设 $u$ 在 $(0,R)$ 固定符号，取 $R\le1$。当 $x\downarrow0$，核负且其绝对值单调增至 $1/[s(1+s)]$，在该区间与 $1/s$ 的比值也介于 $1/2$ 与一。远离零的部分因 $u$ 有界、余核可积而趋于有限极限。因此假设最终非负且低端加权积分发散，总对数比值趋 $-\infty$，比值趋零；最终非正且发散时则趋 $+\infty$、比值趋无穷。无发散情形由第二题证明收敛到正有限常数。
+
+</div>
+
+<div data-mb-solution="ch81-ex04-answer" data-mb-for="ch81-ex04">
+
+相位偏差为 $u(s)=\beta\mathbf1_{(a,b)}(s)$，在两个端点邻域内都为零，故两方向绝对加权可积。由第一题公式对有限区间积分，得
+
+$$
+F(x)=F(1)x^\alpha\left[\frac{(b+1)(x+a)}{(a+1)(x+b)}\right]^\beta .
+$$
+
+实际比值在无穷端趋于 $F(1)[(b+1)/(a+1)]^\beta$，在零端趋于 $F(1)[a(b+1)/(b(a+1))]^\beta$，都为正有限常数。用第二题的积分公式，$\int_a^b ds/(1+s)=\log((b+1)/(a+1))$，而
+
+$$
+-\int_a^b\frac{ds}{s(1+s)}
+=-[\log s-\log(1+s)]_a^b
+=\log\frac{a(b+1)}{b(a+1)}.
+$$
+
+乘 $\beta$ 后指数化，确得同样两个渐近常数。
+
+</div>
+
+<div data-mb-solution="ch81-ex05-answer" data-mb-for="ch81-ex05">
+
+当 $x>T^2$，写作
+
+$$
+\begin{aligned}
+J(x)-\log\log x
+&=-\log\log T+\int_T^x\left[\frac1{1+s}-\frac1s\right]\frac{ds}{\log s}\\
+&\quad-\int_T^x\frac{ds}{(x+s)\log s}
++\int_x^\infty\left[\frac1{1+s}-\frac1{x+s}\right]\frac{ds}{\log s}.
+\end{aligned}
+$$
+
+第一项是常数，第二项的绝对值积分由 $1/[s(1+s)\log T]$ 主控，故趋于有限极限。第三项的绝对值分成 $T$ 至 $\sqrt x$ 和 $\sqrt x$ 至 $x$，分别至多 $1/(\sqrt x\log T)$ 和 $2/\log x$，皆趋零。最后一项在 $s\ge x$ 时被 $x/(s^2\log x)$ 主控，积分为 $1/\log x$，同样趋零。因此 $J(x)-\log\log x\to c_T\in\mathbb R$。
+
+在 $(0,T)$，相位偏差乘差核的积分有有限极限；在 $[T,\infty)$，偏差是 $\beta/\log s$，积累为 $\beta J(x)$。所以 $\log(F(x)/x^\alpha)-\beta\log\log x$ 收敛至有限实数，指数化得到 $F(x)\sim C x^\alpha(\log x)^\beta$，$C>0$。
+
+取 $\alpha=1/2,\beta=2$ 时，$T=e^4>e$ 满足 $\beta/\log T=1/2$；在 $s\ge T$ 上相位从一趋向 $1/2$，保持在允许范围。因 $F(x)/x^{1/2}\sim C(\log x)^2$，该比值趋于无穷，但对固定 $a>0$，$F(ax)/F(x)\to a^{1/2}$（$\log(ax)/\log x\to1$），故正则变化指数为 $1/2$。
+
+</div>
+
+## 第八十二章
+
+<div data-mb-solution="ch82-ex01-answer" data-mb-for="ch82-ex01">
+
+对固定 $x>0,s>0$，
+
+$$
+\int_s^\infty\frac{x}{(x+t)^2}dt=\left[-\frac{x}{x+t}\right]_s^\infty
+=\frac{x}{x+s}.
+$$
+
+将这个非负积分代入 $I(x)$，交换正测度积分与 Lebesgue 积分可直接使用 Tonelli 定理：
+
+$$
+I(x)=\int_0^\infty\frac{x}{(x+t)^2}\rho((0,t])dt
+=\int_0^\infty\frac{xR(t)}{(x+t)^2}dt.
+$$
+
+随后取 $t=xu$ 得 $I(x)=\int_0^\infty R(xu)/(1+u)^2\,du$。正核表示本身已经包含端点极限的计算，不需假定累积质量在端点的乘积边界项消失，也无需对一般测度做分部积分。
+
+</div>
+
+<div data-mb-solution="ch82-ex02-answer" data-mb-for="ch82-ex02">
+
+由正则变化，$R(2y)/R(y)\to2^\alpha$ 在指定端点成立。因此任给 $0<\epsilon<\min(\alpha,1-\alpha)$，在充分靠近端点的尺度上，有 $2^{\alpha-\epsilon}\le R(2y)/R(y)\le2^{\alpha+\epsilon}$。若 $u\ge1$，选 $j\ge0$ 使 $2^j\le u<2^{j+1}$。由单调性及 $j+1$ 次尺度比上界，
+
+$$
+R(xu)/R(x)\le R(2^{j+1}x)/R(x)
+\le2^{(j+1)(\alpha+\epsilon)}
+\le2^{\alpha+\epsilon}u^{\alpha+\epsilon}.
+$$
+
+若 $0<u\le1$，选 $j\ge0$ 使 $2^{-j-1}<u\le2^{-j}$。反向 $j$ 次迭代尺度比下界，得
+
+$$
+R(xu)/R(x)\le R(2^{-j}x)/R(x)
+\le2^{-j(\alpha-\epsilon)}
+\le2^{\alpha-\epsilon}u^{\alpha-\epsilon}.
+$$
+
+以上二进点在 $x$ 与 $xu$ 的尺度区间内，或至多超出一个因子二；将原有效区间向指定端点缩进一倍尺度，即可保证所有比较均合法。
+
+固定一个已进入有效尺度区间的 $y_0$ 并同样比较二进上下界，利用单调性填补相邻二进尺度间隙，可得无穷端 $C_1x^{\alpha-\epsilon}\le R(x)\le C_2x^{\alpha+\epsilon}$，零端 $C_1x^{\alpha+\epsilon}\le R(x)\le C_2x^{\alpha-\epsilon}$。因 $0<\alpha-\epsilon<\alpha+\epsilon<1$，无穷端 $R(x)\to\infty$、$R(x)/x\to0$；零端 $R(x)\to0$、$x/R(x)\to0$。
+
+</div>
+
+<div data-mb-solution="ch82-ex03-answer" data-mb-for="ch82-ex03">
+
+由第一题，$I(x)/R(x)=\int_0^\infty [R(xu)/R(x)](1+u)^{-2}du$。固定充分大的阈值 $T$。在 $xu\ge T$ 的部分，用第二题的幂比较，有统一主控
+
+$$
+C(1+u)^{-2}\begin{cases}
+u^{\alpha-\epsilon},&0<u\le1,\\
+u^{\alpha+\epsilon},&u>1.
+\end{cases}
+$$
+
+若 $\epsilon<\min(\alpha,1-\alpha)$，该函数在低端和高端均可积。对每个固定 $u>0$，随着 $x\to\infty$ 终于有 $xu\ge T$，且累积质量比值趋于 $u^\alpha$。另一部分 $xu<T$ 的贡献不超过 $R(T)T/(xR(x))$，随 $x\to\infty$ 趋零，因为 $R(x)\to\infty$。因此
+
+$$
+\lim\frac{I(x)}{R(x)}=\int_0^\infty\frac{u^\alpha}{(1+u)^2}du
+=\mathrm B(1+\alpha,1-\alpha)=\Gamma(1+\alpha)\Gamma(1-\alpha).
+$$
+
+Beta 参数之和为二，分母 $\Gamma(2)=1$，所以常数即 $C_\alpha$。
+
+</div>
+
+<div data-mb-solution="ch82-ex04-answer" data-mb-for="ch82-ex04">
+
+在零端固定充分小的 $T>0$，用第二题的幂控制 $xu\le T$ 部分。其可积主控与上一题完全相同，对固定 $u$ 被积函数仍趋于 $u^\alpha/(1+u)^2$。剩余部分令 $t=xu$，则
+
+$$
+\frac{x}{R(x)}\int_T^\infty\frac{R(t)}{(x+t)^2}dt
+\le\frac{x}{R(x)}\int_T^\infty\frac{R(t)}{t^2}dt.
+$$
+
+由 Tonelli，
+
+$$
+\begin{aligned}
+\int_T^\infty\frac{R(t)}{t^2}dt
+&=\int_{(0,\infty)}\int_{\max(T,s)}^\infty t^{-2}dt\,d\rho(s)\\
+&=\frac{R(T)}T+\int_{(T,\infty)}s^{-1}d\rho(s).
+\end{aligned}
+$$
+
+$T>0$，$R(T)$ 有限，后一核在 $s>T$ 处由常数倍 $(1+s)^{-1}$ 估计，故有限。又 $x/R(x)\to0$ 由第二题，余项消失，于是支配收敛给 $I(x)/R(x)\to C_\alpha$ 同一常数。
+
+若无穷端且 $b=0$，则 $I(x)\to\infty$，$a/I(x)\to0$，故 $F\sim I$；若 $b>0$，则 $I(x)/x\to0$，漂移将主导首项。零端且 $a=0$ 时，$x/I(x)\to0$，故 $F\sim I$；若 $a>0$，因 $I(x)\to0$，常数主导首项。这样明确了整个 $F$ 取得同一首项的条件。
+
+</div>
+
+<div data-mb-solution="ch82-ex05-answer" data-mb-for="ch82-ex05">
+
+$d\rho(t)=\alpha t^{\alpha-1}dt$，其中 $0<\alpha<1$。在零端 $(1+t)^{-1}\alpha t^{\alpha-1}$ 可积（指数 $\alpha-1>-1$），在无穷端至多 $\alpha t^{\alpha-2}$，也可积（指数 $\alpha-2<-1$）。累积质量为 $R(x)=\int_0^x\alpha t^{\alpha-1}dt=x^\alpha$，两端都以指数 $\alpha$ 正则变化。直接求
+
+$$
+I(x)=\int_0^\infty\frac{x}{x+t}\alpha t^{\alpha-1}dt
+=\alpha x^\alpha\int_0^\infty\frac{u^{\alpha-1}}{1+u}du
+=x^\alpha\alpha\Gamma(\alpha)\Gamma(1-\alpha).
+$$
+
+利用 $\alpha\Gamma(\alpha)=\Gamma(1+\alpha)$，得 $I(x)=C_\alpha R(x)$ 对所有 $x>0$ 精确成立，故无穷端与零端的渐近公式均核对通过。
+
+</div>
+
+## 第八十三章
+
+<div data-mb-solution="ch83-ex01-answer" data-mb-for="ch83-ex01">
+
+归一化缩放测度 $\nu_x$ 的定义意味着 $\int h(t)d\nu_x(t)=I(x)^{-1}\int h(s/x)d\rho(s)$，对所有非负可测 $h$ 成立。特别取 $h(t)=1/(1+t)$，右侧正是 $I(x)/I(x)=1$，因此 $\eta_x(dt)=(1+t)^{-1}d\nu_x(t)$ 是概率。它经 $y=(1+t)^{-1}$ 推送到 $[0,1]$ 后得到 $\tau_x$，仍是概率。原测度 $\rho$ 只要求 $(1+s)^{-1}$ 加权积分有限，总质量可以无限，所以未经加权的 $\nu_x$ 也可能总质量无限，不是概率。
+
+对 $\lambda>0$，
+
+$$
+\frac{I(\lambda x)}{I(x)}
+=\int\frac{\lambda}{\lambda+t}d\nu_x(t)
+=\int\frac{\lambda(1+t)}{\lambda+t}d\eta_x(t)
+=\int\frac{\lambda}{1+(\lambda-1)y}d\tau_x(y).
+$$
+
+最后的测试函数在 $[0,1]$ 连续有界，因为分母介于 $\min(1,\lambda)$ 与 $\max(1,\lambda)$。正则变化假设给左侧趋于 $\lambda^\alpha$，于是得到全部读数极限。
+
+</div>
+
+<div data-mb-solution="ch83-ex02-answer" data-mb-for="ch83-ex02">
+
+定义 $\nu_*(dt)=B_\alpha^{-1}t^{\alpha-1}dt$，它乘以 $(1+t)^{-1}$ 后总积分为一，因为 $B_\alpha=\int_0^\infty t^{\alpha-1}/(1+t)dt$。将这一概率推送至 $[0,1]$ 得 $\tau_*$。其测试读数为
+
+$$
+\int\frac{\lambda}{1+(\lambda-1)y}d\tau_*
+=B_\alpha^{-1}\int_0^\infty\frac{\lambda t^{\alpha-1}}{\lambda+t}dt
+=\lambda^\alpha,
+$$
+
+最后作 $t=\lambda u$ 并使用 $B_\alpha$ 的定义。
+
+若两个概率给相同测试读数，在 $\lambda=1+h,|h|<1$ 时除以 $1+h$，可知 $\int(1+hy)^{-1}$ 在两概率下相等。因 $0\le y\le1$，展开 $\sum_{j=0}^\infty(-h)^jy^j$ 对每个 $|h|<1$ 绝对一致收敛，故逐项积分；按 $h$ 的幂级数唯一性，两测度对 $y^j$ 的积分对所有 $j$ 相等。于是对所有多项式相等；Weierstrass 一致逼近使两概率对全部连续函数相等，故是同一个测度。
+
+</div>
+
+<div data-mb-solution="ch83-ex03-answer" data-mb-for="ch83-ex03">
+
+对任意向指定端点的尺度序列，因 $\tau_x$ 均为紧区间 $[0,1]$ 上的概率，可抽取弱收敛子列。第一题中的测试均连续有界，所以子列极限的每个测试读数均为 $\lambda^\alpha$。由第二题唯一性，此极限必为 $\tau_*$。若任一有界连续测试在整个尺度趋近中不收敛到 $\tau_*$ 的积分，存在误差始终远离零的尺度序列；取收敛子列后立即矛盾。因此所有测试积分均收敛，确得 $\tau_x\Rightarrow\tau_*$。
+
+由定义及 $t\in(0,1]$ 等价于 $y\in[1/2,1)$，有
+
+$$
+R(x)/I(x)=\int_{[0,1]} y^{-1}\mathbf1_{[1/2,1]}(y)d\tau_x(y).
+$$
+
+两端点之一 $y=1$ 在原测度下无质量，因此包含它不影响等式。该被积函数有界，在 $y=0$ 补零后只有 $y=1/2$ 处不连续；极限测度在此无原子，因为对应的 $t=1$ 处 $\nu_*$ 无原子。故弱收敛可传给这一测试，或用连续斜坡夹逼指标并令斜坡宽度趋零。反向恢复 $\nu_*$，
+
+$$
+\lim\frac{R(x)}{I(x)}
+=\nu_*((0,1])=\frac1{B_\alpha}\int_0^1t^{\alpha-1}dt
+=\frac{1}{\alpha B_\alpha}
+=\frac1{\Gamma(1+\alpha)\Gamma(1-\alpha)}.
+$$
+
+因此 $R\sim I/C_\alpha$，正则变化随首项比例等价关系传递。
+
+</div>
+
+<div data-mb-solution="ch83-ex04-answer" data-mb-for="ch83-ex04">
+
+从有理核表示看，$F$ 非减。若它在无穷端以 $\alpha\in(0,1)$ 正则变化，则用第82章的二进比较（同样适用于一般这样的非减函数），得 $F(x)\to\infty$ 及 $F(x)/x\to0$。若 $b>0$，由 $F(x)\ge bx$ 得 $F(x)/x\ge b$，矛盾，故 $b=0$。常数 $a$ 与 $F$ 的比值趋零，故 $I=F-a\sim F$，也具有指数 $\alpha$。第三题给 $R\sim I/C_\alpha\sim F/C_\alpha$。
+
+若相反在零端正则变化，则二进比较给 $F(x)\to0$、$x/F(x)\to0$。由 $F(x)\ge a$ 可知 $a=0$；又 $bx/F(x)\to0$，所以 $I=F-bx\sim F$，仍由第三题得到 $R\sim F/C_\alpha$。可见必须区分这两个端点才能对相应的非积分项作正确处理。
+
+</div>
+
+<div data-mb-solution="ch83-ex05-answer" data-mb-for="ch83-ex05">
+
+在无穷端，$(\log x)^{-1}$ 是慢变化因子，因为对任意固定 $\lambda>0$，$\log(\lambda x)/\log x\to1$。所以 $I$ 以指数 $1/3$ 正则变化。用第三题，
+
+$$
+R(x)\sim\frac{A}{\Gamma(4/3)\Gamma(2/3)}
+\frac{x^{1/3}}{\log x}.
+$$
+
+亦可利用 Gamma 反射公式化简为 $(3\sqrt3 A/(2\pi))x^{1/3}(\log x)^{-1}$。在零端，$|\log x|$ 也是相对零端的慢变因子：固定 $\lambda>0$ 的 $|\log(\lambda x)|/|\log x|\to1$。此时指数为 $1/2$，$C_{1/2}=\Gamma(3/2)\Gamma(1/2)=\pi/2$，所以
+
+$$
+R(x)\sim\frac{2A}{\pi}x^{1/2}|\log x|\qquad(x\downarrow0).
+$$
+
+两方向的累积质量均与各自积分部分正则变化指数相同，分别为 $1/3$ 与 $1/2$。
+
+</div>
+
+## 第八十四章
+
+<div data-mb-solution="ch84-ex01-answer" data-mb-for="ch84-ex01">
+
+因 $\lambda=2$ 时慢变比趋一且 $R$ 非减，对固定 $0<\epsilon<1$，在相应端点的有效区域内有 $1\le R(2y)/R(y)\le2^\epsilon$。$0<u\le1$ 时 $R(xu)/R(x)\le1$。$u>1$ 时取 $2^j\le u<2^{j+1}$；只要分母尺度 $x,2x,\ldots,2^jx$ 均有效，单调性及相邻比迭代给 $R(xu)/R(x)\le2^{(j+1)\epsilon}\le2^\epsilon u^\epsilon$。在无穷端若 $x$ 已足够大即对所有 $u>1$ 成立；在零端取有效区间 $0<y\le T$ 后，对 $xu\le T$ 的部分成立。对零端，选 $T$ 使 $R(T/2)>0$，对 $0<x<T/2$ 取 $n$ 使 $T/2<2^nx\le T$，则 $R(T/2)\le R(2^nx)\le2^{n\epsilon}R(x)$。因此 $R(x)\ge R(T/2)(x/T)^\epsilon$，$x/R(x)\le Cx^{1-\epsilon}\to0$。
+
+</div>
+
+<div data-mb-solution="ch84-ex02-answer" data-mb-for="ch84-ex02">
+
+以第82章的正核恒等式 $I(x)=\int R(xu)(1+u)^{-2}du$ 为起点。若 $x$ 趋向无穷，则对所有 $u>0$ 上题给主控
+
+$$
+\frac{\mathbf1_{\{u\le1\}}+2^\epsilon u^\epsilon\mathbf1_{\{u>1\}}}{(1+u)^2}.
+$$
+
+其可积性来自 $\epsilon<1$，对 u 逐点有 $R(xu)/R(x)\to1$，由支配收敛得比例极限 $\int_0^\infty(1+u)^{-2}du=1$。零端则只在 $xu\le T$ 的地方使用该主控，且对固定 $u$ 此条件最终成立。余项以原变量计算，
+
+$$
+\frac1{R(x)}\int_T^\infty\frac{xR(t)}{(x+t)^2}dt\le\frac{x}{R(x)}\int_T^\infty\frac{R(t)}{t^2}dt.
+$$
+
+后一个积分用 Tonelli 写成 $\int\rho(ds)\int_{\max(T,s)}^\infty t^{-2}dt=R(T)/T+\int_{(T,\infty)}s^{-1}d\rho(s)<\infty$，前因子由上一题趋零。故两端均为 $I(x)\sim R(x)$，同样比例也推出 $I$ 慢变。
+
+</div>
+
+<div data-mb-solution="ch84-ex03-answer" data-mb-for="ch84-ex03">
+
+利用第83章定义的紧化概率，有 $\int2/(1+y)d\tau_x=I(2x)/I(x)\to1$。而 $1-y\le2(2/(1+y)-1)$ 对 $0\le y\le1$ 成立，所以 $\int(1-y)d\tau_x\to0$；从 $\delta\,\tau_x([0,1-\delta])\le\int(1-y)d\tau_x$ 得在 $y=1$ 的概率集中。对任一有界函数 $h$，若在 $1$ 连续，则在靠近 $1$ 时 $h$ 与 $h(1)$ 的差可任意小，余区概率趋零，所以 $\int h\,d\tau_x\to h(1)$。尤其这给弱收敛 $\tau_x\Rightarrow\delta_1$，且可应用到恢复函数 $h=\mathbf1_{[1/2,1]}(y)/y$（在零处定义为零）。因为它有界、在一连续且 $h(1)=1$，$R(x)/I(x)\to1$。$I$ 严格正，所以 $R$ 最终正，并与 $I$ 具有相同慢变性。
+
+</div>
+
+<div data-mb-solution="ch84-ex04-answer" data-mb-for="ch84-ex04">
+
+$\int_1^\infty (1+s)^{-1}s^{-1}ds<\infty$（高于一时不超过 $\int_1^\infty s^{-2}ds$）。对 $x>0$，
+
+$$
+I(x)=\lim_{A\to\infty}\left[\log A-\log(x+A)+\log(x+1)\right]=\log(1+x).
+$$
+
+所以无穷端 $R(x)=\log x$（$x\ge1$）、$I(x)\sim R(x)$，它们慢变。零端 $R(x)=0$（$x<1$），不满足慢变定义所要求的最终严格正；$I(x)\sim x$，具有指数一而非慢变。故同一测度在两个端点可能有不同类型的变化。
+
+</div>
+
+<div data-mb-solution="ch84-ex05-answer" data-mb-for="ch84-ex05">
+
+作 $v=\log(1/s)$，对 $0<x\le e^{-1}$，
+
+$$
+R(x)=\int_{\log(1/x)}^\infty v^{-2}dv=\frac1{\log(1/x)}.
+$$
+
+总质量为一，故表示可积。固定 $u>0$，在足够小的 $x$ 下
+
+$$
+\frac{R(xu)}{R(x)}=\frac{\log(1/x)}{\log(1/x)-\log u}\to1,
+$$
+
+故由 Abel 方向 $I(x)\sim1/\log(1/x)$。令 $v=\log(1/x)\to\infty$，则 $I(x)/x^\theta\sim e^{\theta v}/v\to\infty$（任何 $\theta>0$）。此外对于任意有限正总质量 $\rho((0,\infty))=m>0$ 的测度，无穷端 $R(x)\to m$、$I(x)\to m$，二者皆慢变。这不表示所有有限测度在零端也慢变。
+
+</div>
+
+## 第八十五章
+
+<div data-mb-solution="ch85-ex01-answer" data-mb-for="ch85-ex01">
+
+令 $\widetilde\rho$ 为 $s^{-1}d\rho(s)$ 沿 $u=1/s$ 的像。直接计算
+
+$$
+\int(1+u)^{-1}d\widetilde\rho(u)=\int\frac{1}{1+1/s}\frac{d\rho(s)}s=\int(1+s)^{-1}d\rho(s)<\infty.
+$$
+
+集合 $0<u\le z$ 对应 $s\ge1/z$，故 $\widetilde R(z)=K(1/z)$（下限闭）。积分部分则
+
+$$
+\widetilde I(z)=\int\frac{z}{z+1/s}\frac{d\rho(s)}s=\int\frac{d\rho(s)}{z^{-1}+s}=zI(z^{-1}).
+$$
+
+它有限且严格正，适用上一章零指数定理。
+
+</div>
+
+<div data-mb-solution="ch85-ex02-answer" data-mb-for="ch85-ex02">
+
+$I$ 指数一意味着 $H(\lambda x)/H(x)=I(\lambda x)/[\lambda I(x)]\to1$，即 $H$ 慢变。由倒数尺度，$\widetilde I(z)=H(1/z)$ 慢变于互换后的端点。因此由第84章，$\widetilde R$ 最终正且慢变，且 $\widetilde I(z)\sim\widetilde R(z)$，换回 $x$ 得 $H(x)\sim K(x)$。反过来若 $K$ 最终正且慢变，则 $\widetilde R$ 同样慢变，由第84章得 $\widetilde I\sim\widetilde R$，所以 $H\sim K$ 且慢变，$I=xH$ 指数一。对闭尾与严格尾，若 $K$ 慢变，固定 $\lambda>1$ 有 $K(\lambda x)\le K_>(x)\le K(x)$，故 $K_>/K\to1$。若 $K_>$ 慢变且最终正，则 $K_>(x)\le K(x)\le K_>(x/\lambda)$，得 $K/K_>\to1$，所以两种尾的慢变等价。
+
+</div>
+
+<div data-mb-solution="ch85-ex03-answer" data-mb-for="ch85-ex03">
+
+由单位指数 $I(2x)/I(x)\to2$，紧化概率满足 $\int2/(1+y)d\tau_x(y)\to2$。因 $y\le2-2/(1+y)$，故 $\int y\,d\tau_x\to0$。Markov 给每个 $\delta>0$ 的 $\tau_x([\delta,1])\to0$，于是弱收敛到 $\delta_0$。恢复原累积质量，
+
+$$
+0\le R(x)/I(x)=\int\mathbf1_{[1/2,1]}(y)y^{-1}d\tau_x(y)
+\le2\tau_x([1/2,1])\to0.
+$$
+
+对于新尾，$xK(x)/I(x)=\int_{\{t\ge1\}}t^{-1}d\nu_x(t)$。用 $d\nu_x=(1+t)d\eta_x$、$y=(1+t)^{-1}$，得到
+
+$$
+\frac{xK(x)}{I(x)}=\int\mathbf1_{[0,1/2]}(y)(1-y)^{-1}\,d\tau_x(y)\longrightarrow1.
+$$
+
+最后的测试函数在 $y=1$ 定义为零，其有界且在集中点零连续，值为一；因此概率集中足以推出该极限。
+
+</div>
+
+<div data-mb-solution="ch85-ex04-answer" data-mb-for="ch85-ex04">
+
+对 $\rho(ds)=\mathbf1_{(0,1)}ds$，总质量一，表示条件成立。$0<x<1$ 时 $R(x)=x$、$K(x)=\log(1/x)$，而 $I(x)=x\int_0^1(x+s)^{-1}ds=x\log(1+1/x)\sim x\log(1/x)$（$x\downarrow0$），故 $R/I\to0$。对第二个例子，$(1+s)^{-1}\le1/s$，$\int_e^\infty ds/[s(\log s)^2]=1$，表示条件成立。$x\ge e$ 时直接积分 $K(x)=\int_x^\infty ds/[s(\log s)^2]=1/\log x$，在无穷端慢变；由单位指数定理 $I(x)\sim x/\log x$。同时 $R(x)=\int_e^xds/(\log s)^2\sim x/(\log x)^2$；用 l'Hôpital，导数比 $[1-2/\log x]^{-1}\to1$，两函数确实同趋无穷：例如 $R(x)\ge (x-x/2)/(\log x)^2$ 当 $x\ge2e$。于是 $R/I\sim1/\log x\to0$。
+
+</div>
+
+<div data-mb-solution="ch85-ex05-answer" data-mb-for="ch85-ex05">
+
+当 $x\ge1$，$(x+s)^{-1}\le(1+s)^{-1}$，对每个 $s>0$ 在 $x\to\infty$ 时趋零，所以支配收敛给 $I(x)/x\to0$。当 $0<x\le1$，$x/(x+s)\le1/(1+s)$ （等价于 $xs\le s$），每个 $s>0$ 下它在零端趋零，故 $I(x)\to0$。取 $\rho=\delta_1$，则 $I(x)=x/(x+1)$ 在无穷端趋于一，只是指数零。令 $F(x)=x+I(x)$，则 $F(x)\sim x$，指数一来自漂移项 $bx$。同一 $\rho$ 下，令另一个整体函数 $G(x)=1+I(x)$，则在零端 $G(x)\to1$，从而慢变，但其积分部分 $I(x)\sim x$、指数一，并非慢变。这说明自动产生边界指数的常数或线性项会掩盖积分部分的真实指数。
+
+</div>
+
+## 第八十六章
+
+<div data-mb-solution="ch86-ex01-answer" data-mb-for="ch86-ex01">
+
+若 $H'$ 非增，则在 $[x,\lambda x]$ 上 $H'(t)\le H'(x)$，而在 $[x/\lambda,x]$ 上 $H'(t)\ge H'(x)$，积分给
+
+$$
+\frac{H(\lambda x)-H(x)}{(\lambda-1)x}\le H'(x)
+\le\frac{H(x)-H(x/\lambda)}{(1-1/\lambda)x}.
+$$
+
+若 $H'$ 非减，各比较方向相反。将两差商均乘 $x/H(x)>0$，在任一指定端点用正则变化定义，两者分别趋向 $(\lambda^\gamma-1)/(\lambda-1)$ 与 $(1-\lambda^{-\gamma})/(1-\lambda^{-1})$，无论它们哪个作为上界，令 $\lambda\downarrow1$ 都趋于 $\gamma$。因此夹逼给 $xH'/H\to\gamma$。若 $\gamma\ne0$，它意味着 $|H'|\sim|\gamma|H/x$，且最终导数的符号同 $\gamma$；若 $\gamma=0$，只推出 $xH'=o(H)$。
+
+</div>
+
+<div data-mb-solution="ch86-ex02-answer" data-mb-for="ch86-ex02">
+
+令 $H_k=(-1)^{k-1}F^{(k)}$。由 Bernstein 定义，$F'\ge0$ 且 $F'$ 非增；上题应用于指数 $\alpha\in(0,1)$ 的 $F$，得到 $H_1=F'\sim\alpha F/x$，最终正且指数 $\alpha-1$。完全单调性使每个 $H_k$ 非负，导数 $H_k'=-H_{k+1}$ 非增的相反即非减（因为 $H_{k+1}$ 非增）。若已知 $H_k$ 最终正、指数 $\alpha-k<0$，用上题于 $H_k$ 得
+
+$$
+H_{k+1}=-H_k'\sim(k-\alpha)H_k/x.
+$$
+
+所以它仍最终正且指数 $\alpha-(k+1)$。归纳知 $H_k\sim C_k F/x^k$，其中 $C_1=\alpha$，$C_{k+1}=(k-\alpha)C_k$，即 $C_k=\alpha\prod_{j=1}^{k-1}(j-\alpha)>0$。证明对两端点均相同，不需要完全 Bernstein 表示的额外性质。
+
+</div>
+
+<div data-mb-solution="ch86-ex03-answer" data-mb-for="ch86-ex03">
+
+若 $\alpha=0$，第一题给 $H_1=F'=o(F/x)$。因 $H_k'=-H_{k+1}$，且 $H_{k+1}$ 非负非增，
+
+$$
+\tfrac{x}{2}H_{k+1}(x)\le\int_{x/2}^x H_{k+1}(t)dt
+=H_k(x/2)-H_k(x)\le H_k(x/2).
+$$
+
+如果 $H_k=o(F/x^k)$，由 $F(x/2)/F(x)\to2^{-\alpha}$（边界零时为一），右端乘 $2/x$ 为 $o(F(x)/x^{k+1})$。故归纳得到各阶归一化导数都趋零。若 $\alpha=1$，第一题得 $H_1\sim F/x$，所以 $H_1$ 慢变且最终正，导数非减；再次应用第一题得到 $xH_1'/H_1\to0$，即 $H_2=o(F/x^2)$。以后仍利用上面的递推得到高阶小项，故 $xF'/F\to1$、$x^kH_k/F\to0$（$k\ge2$）。
+
+</div>
+
+<div data-mb-solution="ch86-ex04-answer" data-mb-for="ch86-ex04">
+
+逐项微分 $F=x^\alpha$ 给
+
+$$
+F^{(k)}(x)=\alpha(\alpha-1)\cdots(\alpha-k+1)x^{\alpha-k},
+$$
+
+所以乘 $(-1)^{k-1}$ 后归一化常数正好是第二题的 $C_k$，这里不是渐近而是精确恒等式。对 $F=\log(1+x)$，直接求导给 $F^{(k)}=(-1)^{k-1}(k-1)!/(1+x)^k$。在无穷端，$F\sim\log x$ 慢变，归一化量 $x^kH_k/F\sim(k-1)!/\log x\to0$。在零端，$F\sim x$、$H_k\to(k-1)!$，故 $xH_1/F\to1$，而 $k\ge2$ 时 $x^kH_k/F\sim(k-1)!x^{k-1}\to0$，符合两个边界结论。
+
+</div>
+
+<div data-mb-solution="ch86-ex05-answer" data-mb-for="ch86-ex05">
+
+在 $x\ge1$，$g(x)=\alpha x^{\alpha-1}(1+\sin x/2)>0$，故 $H=1+\int_1^xg$ 严格递增且正。分部积分
+
+$$
+\int_1^x t^{\alpha-1}\sin t\,dt
+=[-t^{\alpha-1}\cos t]_1^x+(\alpha-1)\int_1^x t^{\alpha-2}\cos t\,dt.
+$$
+
+边界项有限且趋于常数，第二项由 $\alpha-2<-1$ 绝对可积，故积分有有限极限。于是 $H(x)=x^\alpha+O(1)\sim x^\alpha$，指数为 $\alpha$。但
+
+$$
+xH'(x)/H(x)=\alpha(x^\alpha/H(x))(1+\tfrac12\sin x),
+$$
+
+取 $x_n=\pi/2+2\pi n$ 与 $y_n=3\pi/2+2\pi n$，分别趋于 $3\alpha/2$ 及 $\alpha/2$，故无极限。这构造保持原函数单调，却不满足导数单调；若其导数单调，上述差商定理将强制极限为 $\alpha$，故不能删去该假设。
+
+</div>
+
+## 第八十七章
+
+<div data-mb-solution="ch87-ex01-answer" data-mb-for="ch87-ex01">
+
+固定 $t>0$，在 $s>t$ 上 $1\wedge s\ge1\wedge t>0$，故 $N(t)<\infty$。由 Tonelli，
+
+$$
+A(t)=\int_0^t\int\mathbf1_{\{s>v\}}d\nu(s)dv=\int(s\wedge t)d\nu(s),
+$$
+
+右端有限，因为 $s\wedge t\le\max(1,t)(1\wedge s)$。同样从 $1-e^{-xs}=\int_0^s xe^{-xt}dt$ 出发，
+
+$$
+I(x)=x\int_0^\infty e^{-xt}N(t)dt=\int_0^\infty e^{-u}N(u/x)du .
+$$
+
+端点 $t=s$ 是否取入不影响 Lebesgue 积分。因 $A$ 是局部绝对连续非减函数，$dA(t)=N(t)dt$，故 $I(x)/x$ 为 $dA$ 的 Laplace 变换。其有限性也由 $(1-e^{-xs})\le\max(1,x)(1\wedge s)$ 直接验证。
+
+</div>
+
+<div data-mb-solution="ch87-ex02-answer" data-mb-for="ch87-ex02">
+
+令 $y=1/x$，将尾核式除以 $N(y)$。对固定 $u>0$，比值 $N(yu)/N(y)\to u^{-\alpha}$。选 $0<\epsilon<1-\alpha$，在有效尺度内 $N(t/2)/N(t)\le2^{\alpha+\epsilon}$。若 $0<u<1$ 且 $2^{-j-1}<u\le2^{-j}$，由非增性和迭代得到 $N(yu)/N(y)\le2^{(j+1)(\alpha+\epsilon)}\le2^{\alpha+\epsilon}u^{-\alpha-\epsilon}$；$u\ge1$ 则比值至多一。乘 $e^{-u}$ 后可积。零端 $y$ 充分小，整个 $0<u<1$ 范围可用二进界，故直接支配收敛。无穷端先固定有效阈值 $T$（原二进阈值可取更小一倍），用同一界于 $yu\ge T$。剩余部分至多
+
+$$
+\int_0^{T/y}\frac{N(yu)}{N(y)}du=\frac{A(T)}{yN(y)}.
+$$
+
+由 $N(2t)/N(t)\ge2^{-\alpha-\epsilon}$ 与单调性，$N(y)\ge Cy^{-\alpha-\epsilon}$ 对充分大的 $y$ 成立，故 $yN(y)\to\infty$，余项消失。两端的主项极限均为 $\int_0^\infty e^{-u}u^{-\alpha}du=\Gamma(1-\alpha)$。将尺度换回去得 $I(x)\sim\Gamma(1-\alpha)N(1/x)$，且 $I$ 具有指数 $\alpha$。
+
+</div>
+
+<div data-mb-solution="ch87-ex03-answer" data-mb-for="ch87-ex03">
+
+设 $H(y)=Z(1/y)>0$ 在给定端点正则变化指数 $\gamma>0$。将 $dA(t)$ 按 $s=t/y$ 缩放并除以 $H(y)$ 得 $\theta_y$；乘 $e^{-s}$ 的总质量恰为 $Z(1/y)/H(y)=1$，再推到 $v=e^{-s}$ 得 $\tau_y$。其每个整数阶矩为
+
+$$
+\int v^k\,d\tau_y(v)=Z((k+1)/y)/Z(1/y)=H(y/(k+1))/H(y)\to(k+1)^{-\gamma}.
+$$
+
+取 $\theta_*(ds)=s^{\gamma-1}ds/\Gamma(\gamma)$，按同样权重与推送所得 $\tau_*$ 为概率，Gamma 积分给完全相同的矩。多项式在 $[0,1]$ 一致稠密且测度总质量一，故对所有连续测试积分收敛，$\tau_y\Rightarrow\tau_*$。累积恢复函数为 $h(v)=\mathbf1_{[e^{-1},1]}v^{-1}$，零处补零，且 $A(y)/H(y)=\int h\,d\tau_y$。该函数有界，只在 $e^{-1}$ 不连续，候选极限在该点无原子，因此可取极限得 $\theta_*([0,1])=1/[\gamma\Gamma(\gamma)]=1/\Gamma(1+\gamma)$。所有缩放比只涉及固定乘子 $k+1$，证明没有限定 $y$ 的方向，因此两个端点均适用。
+
+</div>
+
+<div data-mb-solution="ch87-ex04-answer" data-mb-for="ch87-ex04">
+
+令 $Z(x)=I(x)/x$，其对应正测度为 $dA=N(t)dt$。若 $I$ 指数 $\alpha\in(0,1)$，则 $H(y)=Z(1/y)=yI(1/y)$ 于互换端点指数 $1-\alpha>0$。上一题给 $A(y)\sim yI(1/y)/\Gamma(2-\alpha)$，且 $A$ 具有指数 $1-\alpha$。因 $N$ 非增，即便有跳跃，对 $\lambda>1$ 有
+
+$$
+\frac{A(\lambda y)-A(y)}{(\lambda-1)y}
+\le N(y)\le
+\frac{A(y)-A(y/\lambda)}{(1-1/\lambda)y}.
+$$
+
+将两边乘 $y/A(y)$，再用正则变化取比值极限，最后令 $\lambda\downarrow1$，得到 $yN(y)/A(y)\to1-\alpha$。无需假定 $A'(y)$ 在所有点等于 $N(y)$，因为单调积分差直接夹住实际尾值（无论闭、开尾在原子处如何取值）。代回得 $N(y)\sim (1-\alpha)I(1/y)/\Gamma(2-\alpha)=I(1/y)/\Gamma(1-\alpha)$。
+
+</div>
+
+<div data-mb-solution="ch87-ex05-answer" data-mb-for="ch87-ex05">
+
+对 $d\nu(s)=\alpha s^{-1-\alpha}ds$，在零端乘 $s$ 后为 $\alpha s^{-\alpha}ds$ 可积，在无穷端为 $\alpha s^{-1-\alpha}ds$ 可积，故满足 Lévy 条件。直接积分得
+
+$$
+N(t)=\int_t^\infty\alpha s^{-1-\alpha}ds=t^{-\alpha},\quad
+A(t)=\frac{t^{1-\alpha}}{1-\alpha},\quad
+I(x)=\int_0^\infty e^{-u}(u/x)^{-\alpha}du=x^\alpha\Gamma(1-\alpha).
+$$
+
+故 $I(x)/N(1/x)=\Gamma(1-\alpha)$ 精确成立，且 $A(y)/(yI(1/y))=1/\Gamma(2-\alpha)$ 同样精确。对一般整体 $F=a+bx+I(x)$，若在无穷端具有内部指数，单调二进估计（取 $\epsilon<\min(\alpha,1-\alpha)$）给 $F\to\infty$、$F/x\to0$，所以 $bx\le F$ 强制 $b=0$，另有 $a/F\to0$，于是 $I\sim F$。若在零端有内部指数，则同样估计给 $F\to0$、$x/F\to0$，所以 $a\le F$ 强制 $a=0$，而 $bx/F\to0$，故 $I\sim F$。因而相应端点抛开自动贡献后，Lévy 尾可用整体 $F$ 的首项恢复。
+
+</div>
+
+## 第八十八章
+
+<div data-mb-solution="ch88-ex01-answer" data-mb-for="ch88-ex01">
+
+给定 $\varepsilon>0$，取 $\lambda>0$ 使 $1-L(\lambda)<\varepsilon/4$。由逐点收敛，充分大 $n$ 有 $1-L_n(\lambda)<\varepsilon/2$。选 $R$ 使 $1-e^{-\lambda R}>1/2$，则
+
+$$
+\mu_n([R,\infty))\le\frac{1-L_n(\lambda)}{1-e^{-\lambda R}}<\varepsilon.
+$$
+
+有限个较小 $n$ 的尾质量各自趋零，故增大 $R$ 可统一处理。序列因此紧。弱收敛子列由有界连续测试 $e^{-\lambda x}$ 获得相同变换 $L$，唯一性保证整个序列弱收敛。
+
+只知某一个正 $\lambda_0$ 的收敛则没有上述选择小 $\lambda$ 的自由。例如 $\mu_n=\tfrac12\delta_0+\tfrac12\delta_n$，变换在每个固定 $\lambda_0>0$ 都趋于 $1/2$，但任意有限 $R$ 之外最终至少有一半质量，故不紧。
+
+</div>
+
+<div data-mb-solution="ch88-ex02-answer" data-mb-for="ch88-ex02">
+
+尺度方程 $tc a_t^{-\alpha}=1$ 给出精确的 $a_t=(ct)^{1/\alpha}$。于是
+
+$$
+\mathbb E e^{-\lambda X_t/a_t}
+=\exp[-tc(\lambda/a_t)^\alpha]
+=e^{-\lambda^\alpha}.
+$$
+
+由 Laplace 唯一性，对所有 $t>0$，$X_t/a_t$ 具有同一分布 $S_\alpha$，不只是极限下收敛。换句话说，原分布就是 $(ct)^{1/\alpha}S_\alpha$。
+
+</div>
+
+<div data-mb-solution="ch88-ex03-answer" data-mb-for="ch88-ex03">
+
+在无穷端 $\psi(\lambda)/\lambda^\beta\to1$，正则变化指数 $\beta$，所以短时间 $r_t\to\infty$ 且 $r_t^\beta\sim1/t$，故 $a_t\sim t^{1/\beta}$，$X_t/a_t\Rightarrow S_\beta$。在零端 $\psi(\lambda)/\lambda^\alpha\to1$，正则变化指数 $\alpha$，所以长时间 $r_t\to0$ 且 $r_t^\alpha\sim1/t$，$a_t\sim t^{1/\alpha}$，归一化变量趋于 $S_\alpha$。若使用各自渐近等价的幂尺度，乘法因子趋于一，故弱极限不变。这可以由弱收敛的紧性及有界连续函数在紧集上的统一连续性证明。
+
+</div>
+
+<div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
+
+$\psi$ 严格递增，值域为 $(0,1)$ 在 $\lambda>0$ 上成立。故 $1/t$ 位于其值域恰当 $t>1$；此时
+
+$$
+r_t=-\log(1-1/t),\qquad a_t=\frac1{-\log(1-1/t)}.
+$$
+
+长时间 $r_t\sim1/t$，$a_t\sim t$。又 $\psi(\lambda)\sim\lambda$ 当 $\lambda\downarrow0$，指数一，故 $X_t/a_t$ 弱收敛到 $\delta_1$。事实上原变量具有 Poisson$(t)$ 分布，长时间归一化趋于一也可由均值和方差直接得到。但 $t\le1$ 时不存在有限正的 $r_t$ 满足尺度方程，不得把这个构造推广至短时间端。
+
+</div>
+
+<div data-mb-solution="ch88-ex05-answer" data-mb-for="ch88-ex05">
+
+尺度方程给 $t\log(1+r_t)=1$，故 $r_t=e^{1/t}-1$、$a_t=(e^{1/t}-1)^{-1}$。对每个固定 $\lambda>0$，
+
+$$
+t\log(1+\lambda r_t)=1+
+t\log\left(\frac{1+\lambda r_t}{1+r_t}\right)\longrightarrow1.
+$$
+
+令 $V_t=e^{-X_t/a_t}$。每个正整数次矩都趋于 $e^{-1}$，零阶矩为一，因此由单位区间多项式逼近，$V_t$ 弱收敛至 $(1-e^{-1})\delta_0+e^{-1}\delta_1$。映回紧化半轴，即 $X_t/a_t$ 弱收敛至 $e^{-1}\delta_0+(1-e^{-1})\delta_\infty$。每个固定 $R>0$ 都是该紧化极限的连续阈值，故 $\mathbb P(X_t/a_t\le R)\to e^{-1}$。这个常数作为所有正阈值处的分布函数值，无法在 $R\to\infty$ 时趋于一，所以不能对应于有限的通常概率变量。
+
+</div>
+
+## 第八十九章
+
+<div data-mb-solution="ch89-ex01-answer" data-mb-for="ch89-ex01">
+
+由独立性，
+
+$$
+\mathbb E\exp\left[-\lambda n^{-1/\alpha}\sum_{j=1}^nS_{\alpha,j}\right]
+=\prod_{j=1}^n\exp[-(\lambda n^{-1/\alpha})^\alpha]
+=\exp[-\lambda^\alpha].
+$$
+
+因此由 Laplace 变换唯一性，两变量同分布。此式对每个正整数 $n$ 精确成立；由于正稳定分布的均值无穷，尺度 $n^{1/\alpha}$ 并非有限方差中心极限定理所用的 $\sqrt n$。
+
+</div>
+
+<div data-mb-solution="ch89-ex02-answer" data-mb-for="ch89-ex02">
+
+对于 $\alpha=1/2$，公式给 $\mathbb E S_{1/2}^{-p}=\Gamma(1+2p)/\Gamma(1+p)$。于是负一阶矩为 $\Gamma(3)/\Gamma(2)=2$，负二阶矩为 $\Gamma(5)/\Gamma(3)=12$。正四分之一阶矩为
+
+$$
+\mathbb E S_{1/2}^{1/4}=
+\frac{\Gamma(1/2)}{\Gamma(3/4)}=\frac{\sqrt\pi}{\Gamma(3/4)}.
+$$
+
+正半阶矩对应临界指数 $q=\alpha$，其 Laplace 积分在零端按 $\lambda^{-1}$ 发散，故矩无穷。
+
+</div>
+
+<div data-mb-solution="ch89-ex03-answer" data-mb-for="ch89-ex03">
+
+任意非负随机变量 $X$ 和 $q>0$，点态 $X^q=\int_0^\infty qx^{q-1}\mathbf1_{\{x<X\}}dx$，故 Tonelli 给
+
+$$
+\mathbb E X^q=q\int_0^\infty x^{q-1}\mathbb P(X>x)dx.
+$$
+
+零端积分总是有限，因为概率不超过一。对稳定变量，尾概率渐近 $x^{-\alpha}/\Gamma(1-\alpha)$，故积分无穷端和 $\int_1^\infty x^{q-\alpha-1}dx$ 有相同的敛散性：恰当 $q<\alpha$ 有限。临界 $q=\alpha$ 时为对数发散；这不仅表明较高阶矩不有限，也明确等号点不在有限矩范围内。
+
+</div>
+
+<div data-mb-solution="ch89-ex04-answer" data-mb-for="ch89-ex04">
+
+将 $\alpha=1/2$ 代入最优 Laplace 指数界，得到
+
+$$
+\mathbb P(S_{1/2}\le x)\le e^{-1/(4x)}.
+$$
+
+另一方面在 $S_{1/2}\le x$ 时 $S_{1/2}^{-p}\ge x^{-p}$，Markov 给 $x^p\mathbb E S_{1/2}^{-p}$ 为概率上界。分别取 $p=1,2$，由前题得 $2x$ 与 $12x^2$（都可额外取与一的最小值）。当 $x\downarrow0$，$12x^2=o(x)$，而 $e^{-1/(4x)}=o(x^m)$ 对任意 $m>0$ 成立，故指数上界比任意固定多项式界强得多。这里比较的是上界，不证明真实小值概率与指数上界等价。
+
+</div>
+
+<div data-mb-solution="ch89-ex05-answer" data-mb-for="ch89-ex05">
+
+无穷端 $\psi(\lambda)\sim\lambda^{2/3}$，故 $r_t=\psi^{-1}(1/t)$ 存在且趋于无穷，$Y_t=r_tX_t$ 趋于 $S_{2/3}$。由本章的倍增一致主控和支配收敛，任意 $p>0$ 均有
+
+$$
+\mathbb E Y_t^{-p}\longrightarrow
+\frac{\Gamma(1+3p/2)}{\Gamma(1+p)}.
+$$
+
+特别 $p=1$ 时极限为 $\Gamma(5/2)/\Gamma(2)=3\sqrt\pi/4$。另一方面由独立稳定变量的变换乘积，$X_t$ 同分布于 $t^{3/2}S_{2/3}+t^3S_{1/3}'$，其非负性给
+
+$$
+\mathbb E X_t^{1/2}\ge t^{3/2}\mathbb E(S_{1/3}')^{1/2}=\infty.
+$$
+
+任何正有限 $r_t$ 的倍乘都不能令这个矩有限，故归一化正半阶矩依旧无穷。然而极限 $S_{2/3}$ 的 $1/2<2/3$，其矩有限且值为 $\Gamma(1/4)/\Gamma(1/2)$。这清楚地表明弱收敛乃至所有负矩收敛仍不足以推出正矩收敛。
+
+</div>
+
+## 第九十章
+
+<div data-mb-solution="ch90-ex01-answer" data-mb-for="ch90-ex01">
+
+对于 $\operatorname{Re}z>0$，$L(z)=\mathbb Ee^{-zS_\alpha}$ 全纯，因为紧子区域上可由 $x^m e^{-\varepsilon x}$ 控制任意次导数。与 $e^{-z^\alpha}$ 在正实轴相等，所以由恒等定理，它们在整个右半平面相等。令 $z=\varepsilon-i\xi$ 并使 $\varepsilon\downarrow0$，在积分侧由有界收敛得到特征函数。对 $\xi\ne0$，$\arg(-i\xi)=-\operatorname{sign}(\xi)\pi/2$，所以
+
+$$
+\varphi_\alpha(\xi)=\exp[-|\xi|^\alpha e^{-i\operatorname{sign}(\xi)\pi\alpha/2}].
+$$
+
+当 $\alpha=1$，特征函数变为 $e^{i\xi}$，其绝对值恒为一，非 $L^1$。实际分布为常数一的点质量，不可能由这个可积特征函数的反演法得到有界连续概率密度。
+
+</div>
+
+<div data-mb-solution="ch90-ex02-answer" data-mb-for="ch90-ex02">
+
+由特征函数模等于 $e^{-c_\alpha|\xi|^\alpha}$，对任意 $m\ge0$，$|\xi|^m|\varphi_\alpha(\xi)|$ 可积，故
+
+$$
+g_\alpha^{(m)}(x)=\frac1{2\pi}\int_{\mathbb R}(-i\xi)^m e^{-i\xi x}\varphi_\alpha(\xi)d\xi.
+$$
+
+取绝对值、利用被积函数上界的偶性，再换元 $u=c_\alpha\xi^\alpha$，
+
+$$
+\frac1\pi\int_0^\infty \xi^m e^{-c_\alpha\xi^\alpha}d\xi
+=\frac1{\pi\alpha}c_\alpha^{-(m+1)/\alpha}\int_0^\infty u^{(m+1)/\alpha-1}e^{-u}du.
+$$
+
+这就是 Gamma 界。密度在负半轴上为零，所有导数也为零；由于每阶导数通过可积反演均连续，取 $x\uparrow0$ 即得 $g_\alpha^{(m)}(0)=0$。从 Taylor 展开带小 $o$ 余项可得对任意固定 $m$，$g_\alpha(x)=o(x^m)$ 当 $x\downarrow0$。
+
+</div>
+
+<div data-mb-solution="ch90-ex03-answer" data-mb-for="ch90-ex03">
+
+令 $u=1/(2\sqrt x)$，则 $x=1/(4u^2)$，$dx=-du/(2u^3)$。所以
+
+$$
+g_{1/2}(x)|dx|
+=\frac1{2\sqrt\pi}(4u^2)^{3/2}e^{-u^2}\frac{du}{2u^3}
+=\frac2{\sqrt\pi}e^{-u^2}du.
+$$
+
+积分为一。对 $p>0$，尚有
+
+$$
+\mathbb ES_{1/2}^{-p}
+=\frac{2\cdot4^p}{\sqrt\pi}\int_0^\infty u^{2p}e^{-u^2}du
+=\frac{4^p\Gamma(p+1/2)}{\sqrt\pi}.
+$$
+
+由 Gamma 的倍增公式，此值等于 $\Gamma(1+2p)/\Gamma(1+p)$，吻合第89章的通式。换元同时说明该负矩对任意 $p>0$ 均有限。
+
+</div>
+
+<div data-mb-solution="ch90-ex04-answer" data-mb-for="ch90-ex04">
+
+在任意 $a\in[a_0,a_1]$、$a_0>0$ 的紧区间上，一阶导数的绝对值被 $2a_1u^{-2}e^{-u^2-a_0^2/u^2}$ 控制，它在零端和无穷端均可积，故可微分。取 $v=a/u$，有 $du=-a v^{-2}dv$，$u^{-2}=v^2/a^2$，故
+
+$$
+H'(a)=-2a\int_0^\infty u^{-2}e^{-u^2-a^2/u^2}du
+=-2\int_0^\infty e^{-v^2-a^2/v^2}dv=-2H(a).
+$$
+
+解方程得 $H(a)=Ce^{-2a}$，令 $a\downarrow0$，由支配收敛得 $C=\sqrt\pi/2$。由上一题换元，
+
+$$
+\int_0^\infty e^{-tx}g_{1/2}(x)dx=\frac2{\sqrt\pi}H(\sqrt t/2)=e^{-\sqrt t}.
+$$
+
+$t=0$ 由归一化也成立，故确为指数二分之一的正稳定分布。
+
+</div>
+
+<div data-mb-solution="ch90-ex05-answer" data-mb-for="ch90-ex05">
+
+记 $J(v)=\int_v^\infty e^{-u^2}du$，$v>0$。将指数项写成 $-(1/2u)(e^{-u^2})'$ 并分部积分，得
+
+$$
+J(v)=\frac{e^{-v^2}}{2v}-\int_v^\infty \frac{e^{-u^2}}{2u^2}du.
+$$
+
+余项介于 $0$ 与 $J(v)/(2v^2)$ 之间，故
+$e^{-v^2}/[2v(1+1/(2v^2))]\le J(v)\le e^{-v^2}/(2v)$。因此 $J(v)\sim e^{-v^2}/(2v)$。取 $v=1/(2\sqrt x)$，半稳定小值概率为 $(2/\sqrt\pi)J(v)$，故
+
+$$
+F_{1/2}(x)\sim\frac{2\sqrt x}{\sqrt\pi}e^{-1/(4x)}.
+$$
+
+取负对数，得 $-\log F_{1/2}(x)=1/(4x)-\tfrac12\log x-\log(2/\sqrt\pi)+o(1)$，主项为 $1/(4x)$。
+
+</div>
+
+## 第九十一章
+
+<div data-mb-solution="ch91-ex01-answer" data-mb-for="ch91-ex01">
+
+定义 $d\mathbb P_t=e^{-tX}d\mathbb P/L(t)$，其中 $L(t)=e^{-\psi(t)}>0$。任取 $t_0>0$，当 $t$ 位于小邻域 $[t_0/2,3t_0/2]$ 时，$X^me^{-tX}$ 可由有界函数 $X^me^{-t_0X/2}$ 控制。因此 $L'(t)=-\mathbb E[Xe^{-tX}]$、$L''(t)=\mathbb E[X^2e^{-tX}]$ 合法，即便原分布的均值或二阶矩无限也无妨。于是
+
+$$
+m_t=-L'(t)/L(t)=\psi'(t),\qquad
+v_t=L''(t)/L(t)-(L'(t)/L(t))^2=-\psi''(t).
+$$
+
+指数倾斜下的所有整数阶矩实际上均有限，这是指数因子带来的截尾效果。
+
+</div>
+
+<div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
+
+对于 $\psi(t)=t^\alpha$，
+
+$$
+m_t=\alpha t^{\alpha-1},\quad v_t=\alpha(1-\alpha)t^{\alpha-2},
+\quad \frac{v_t}{m_t^2}=\frac{1-\alpha}{\alpha t^\alpha}\to0.
+$$
+
+故对任意 $\delta>0$，Chebyshev 给 $\mathbb P_t(|X/m_t-1|\ge\delta)\le (1-\alpha)/(\delta^2\alpha t^\alpha)\to0$。对固定 $x>0$，Chernoff 指数 $tx-t^\alpha$ 的导数为 $x-\alpha t^{\alpha-1}$，严格递增，根为 $t_x=(\alpha/x)^{1/(1-\alpha)}$，确为唯一最小点。代入指数为 $-(1-\alpha)t_x^\alpha$，所以 Chernoff 的对数常数恰为 $(1-\alpha)\alpha^{\alpha/(1-\alpha)}$。本章的还原测度下界证明它是精确对数渐近常数。
+
+</div>
+
+<div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
+
+$\psi'$ 为严格递减且指数 $\alpha-1<0$ 的正则变化函数。令 $b=c^{-1/(1-\alpha)}$，取任意 $0<b_-<b<b_+$。由 $b_\pm^{\alpha-1}$ 的严格大小关系及 $\psi'(t_x)=x$，
+
+$$
+\frac{\psi'(b_-t_x)}x\to b_-^{\alpha-1}>c,\qquad
+\frac{\psi'(b_+t_x)}x\to b_+^{\alpha-1}<c.
+$$
+
+因此充分小 $x$ 时 $\psi'(b_-t_x)>cx>\psi'(b_+t_x)$。用单调逆函数得到 $b_-<t_{cx}/t_x<b_+$，任意逼近 $b$，故 $t_{cx}/t_x\to b$。再用 $\psi$ 单调增加与正则变化，
+
+$$
+b_-^\alpha\le\liminf_{x\downarrow0}\frac{\psi(t_{cx})}{\psi(t_x)}
+\le\limsup_{x\downarrow0}\frac{\psi(t_{cx})}{\psi(t_x)}\le b_+^\alpha.
+$$
+
+令 $b_\pm\to b$，相应比值趋于 $b^\alpha=c^{-\alpha/(1-\alpha)}$。
+
+</div>
+
+<div data-mb-solution="ch91-ex04-answer" data-mb-for="ch91-ex04">
+
+取 $0<\epsilon<1/2$、$\delta=\epsilon/2$、$u=t_{(1-\epsilon)x}$。则
+
+$$
+(1+\delta)m_u=(1+\epsilon/2)(1-\epsilon)x=(1-\epsilon/2-\epsilon^2/2)x<x.
+$$
+
+因此 $E_x=[(1-\delta)m_u,(1+\delta)m_u]$ 对应的随机事件包含于 $\{X\le x\}$。两概率严格等价，Radon–Nikodym 逆密度为 $d\mathbb P/d\mathbb P_u=e^{uX-\psi(u)}$。在 $E_x$ 上 $X\ge(1-\delta)m_u$，于是
+
+$$
+\mathbb P(X\le x)\ge\int_{E_x}e^{uX-\psi(u)}d\mathbb P_u
+\ge e^{u(1-\delta)m_u-\psi(u)}\mathbb P_u(E_x).
+$$
+
+且 $\mathbb P_u(E_x)\to1$。若直接令倾斜均值为 $x$，由相对集中仅得 $X$ 位于 $[(1-\delta)x,(1+\delta)x]$ 的概率趋一，这个区间的一部分在阈值以上，不能据此保证 $X\le x$ 的倾斜概率具有可用下界。因此需先留正的相对余量。
+
+</div>
+
+<div data-mb-solution="ch91-ex05-answer" data-mb-for="ch91-ex05">
+
+这里 $\alpha=2/3$，$\psi(t)\sim3t^{2/3}$，$\psi'(t)=2t^{-1/3}+\tfrac13 t^{-2/3}\sim2t^{-1/3}$。由 $\psi'(t_x)=x$ 得 $t_x\sim(2/x)^3=8x^{-3}$，所以 $\psi(t_x)\sim3(8x^{-3})^{2/3}=12x^{-2}$。由指数 Tauber 公式，
+
+$$
+-\log\mathbb P(X\le x)\sim(1-2/3)12x^{-2}=4x^{-2}.
+$$
+
+若只保留纯稳定高阶项 $\psi_0(t)=3t^{2/3}$，通式常数为 $(1/3)3^3(2/3)^2=4$，指数为 $(2/3)/(1/3)=2$。二者对数首项完全相同；低阶项是否影响前因子或次级指数不由此式决定。
+
+</div>
+
+## 第九十二章
+
+<div data-mb-solution="ch92-ex01-answer" data-mb-for="ch92-ex01">
+
+主支平方根的实部非负。写 $\sqrt{1-iv}=A+iB$，则 $A^2-B^2=1$，$A^2+B^2=\sqrt{1+v^2}$，故
+
+$$
+H(v)=\sqrt{\frac{\sqrt{1+v^2}+1}2}-1.
+$$
+
+用 $\sqrt{1+v^2}=1+v^2/2+O(v^4)$ 再开一次平方根，得 $H(v)=v^2/8+O(v^4)$，所以第一极限为 $1/8$。另将根式内部除以 $|v|$，得 $H(v)/|v|^{1/2}\to1/\sqrt2$，恰为 $\cos(\pi/4)$。
+
+</div>
+<div data-mb-solution="ch92-ex02-answer" data-mb-for="ch92-ex02">
+
+令 $A=\alpha(1-\alpha)$、$v=u/(\sqrt A\,t^{\alpha/2})$。三阶展开为
+
+$$
+(1-iv)^\alpha=1-i\alpha v+\frac{Av^2}{2}
++\frac{i A(2-\alpha)v^3}{6}+O(v^4).
+$$
+
+用第92.1节指数表达式（即取该连续指数为对数），线性项相消，得到
+
+$$
+\log\chi_t(u)=-\frac{u^2}{2}
+-\frac{i(2-\alpha)u^3}{6\sqrt A\,t^{\alpha/2}}
++O(u^4 t^{-\alpha}).
+$$
+
+固定 $M$ 时，充分大 $t$ 保证 $|v|\le1/2$，Taylor 四阶余项常数统一，故余项为 $O_M(t^{-\alpha})$。这里对数取在 $u=0$ 值为零的连续选择。
+
+</div>
+<div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
+
+第92.2节的统一上界与 Gaussian 特征函数都在乘任意固定幂 $|u|^k$ 后可积，因此 Fourier 反演可逐次积分下微分。对任意 $y$，
+
+$$
+p_t^{(k)}(y)-\varphi^{(k)}(y)=\frac1{2\pi}
+\int_{\mathbb R}(-iu)^k e^{-iuy}(\chi_t(u)-e^{-u^2/2})du .
+$$
+
+绝对值不超过右端积分去掉振荡因子后的绝对积分，与 $y$ 无关。该积分由逐点收敛及加权的统一可积支配趋于零，故结论成立。逐点特征函数收敛不能自动控制无穷频率的质量，甚至不能保证特征函数可积；此处关键信息正是第92.2节的全频估计。
+
+</div>
+<div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
+
+此时 $t_x=(3x)^{-3/2}$，$I=(2/3)(3x)^{-1/2}$，$\sigma_t=\sqrt2\,t^{-5/6}/3$。代入第92.4节：
+
+$$
+f_{1/3}(x)\sim\frac3{2\sqrt\pi}(3x)^{-5/4}
+\exp[-\tfrac23(3x)^{-1/2}]
+=\frac{3^{-1/4}}{2\sqrt\pi}x^{-5/4}
+\exp[-\tfrac2{3\sqrt3}x^{-1/2}].
+$$
+
+这同时确定了幂次、常数和指数，不能把对数等价单独当作这个乘法等价。
+
+</div>
+<div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
+
+$X$ 与 $16X_1$ 同分布，所以
+
+$$
+f(x)=\frac1{16}\frac{e^{-1/(4(x/16))}}{2\sqrt\pi(x/16)^{3/2}}
+=\frac2{\sqrt\pi x^{3/2}}e^{-4/x}.
+$$
+
+比例鞍点为 $t_x=(2/x)^2=4/x^2$，指数 $a(1-\alpha)t_x^\alpha=2\sqrt{t_x}=4/x$，分母常数 $\sqrt{2\pi a\alpha(1-\alpha)}=\sqrt{2\pi}$。幂次 $t_x^{3/4}=2^{3/2}x^{-3/2}$，除分母即 $2x^{-3/2}/\sqrt\pi$。对应首项在这个特殊情形恰好为精确密度。
+
+</div>
+
+## 第九十三章
+
+<div data-mb-solution="ch93-ex01-answer" data-mb-for="ch93-ex01">
+
+鞍点仍为 $t_x=(3x)^{-3/2}$。第93.1节给
+
+$$
+F(x)\sim\frac3{2\sqrt\pi}(3x)^{1/4}
+\exp[-\tfrac23(3x)^{-1/2}].
+$$
+
+第92章第4题的密度渐近与此式指数及前因子常数相同，分式取比得到 $f_{1/3}(x)/F(x)\sim (3x)^{-5/4-1/4}=(3x)^{-3/2}=t_x$。
+
+</div>
+<div data-mb-solution="ch93-ex02-answer" data-mb-for="ch93-ex02">
+
+令 $A_t(w)=\int_{-\infty}^w e^z p_t(z/(t\sigma_t))\,dz$。由于 $t\sigma_t\to\infty$，在每个固定 $z$ 有 $p_t(z/(t\sigma_t))\to\varphi(0)$，并有统一有界性。对 $|w|\le M$，
+
+$$
+|A_t(w)-\varphi(0)e^w|
+\le\int_{-\infty}^M e^z |p_t(z/(t\sigma_t))-\varphi(0)|\,dz
+\longrightarrow0.
+$$
+
+最后由 $A_t(0)\to\varphi(0)>0$，分母可统一下界；结合 $e^w\le e^M$，得 $\sup_{|w|\le M}|A_t(w)/A_t(0)-e^w|\to0$，即所求。
+
+</div>
+<div data-mb-solution="ch93-ex03-answer" data-mb-for="ch93-ex03">
+
+在条件概率下设 $V_x=t_x(x-X)$。其前三阶原点矩依次趋于 $1,2,6$，故方差趋于 $2-1=1$，第三中心矩趋于 $6-3\cdot2\cdot1+2\cdot1^3=2$。将尺度还原，得到
+
+$$
+\mathbb E[x-X\mid X\le x]\sim t_x^{-1},\quad
+\operatorname{Var}(x-X\mid X\le x)\sim t_x^{-2},
+$$
+
+第三中心矩等价于 $2t_x^{-3}$。如果改问 $X$ 自身的第三中心矩，则由于 $X=x-(x-X)$，其符号为负，等价于 $-2t_x^{-3}$。
+
+</div>
+<div data-mb-solution="ch93-ex04-answer" data-mb-for="ch93-ex04">
+
+设 $J(b)=\int_b^\infty e^{-z^2}dz$，$T(b)=e^{-b^2}/(2b)$。分部积分得到 $J=T-R$，其中 $0\le R\le J/(2b^2)$。整理有
+
+$$
+\frac{T(b)}{1+1/(2b^2)}\le J(b)\le T(b).
+$$
+
+令 $b=1/(2\sqrt x)$ 并乘 $2/\sqrt\pi$，得到
+
+$$
+\frac1{1+2x}\le
+\frac{F(x)}{2\sqrt{x/\pi}e^{-1/(4x)}}\le1.
+$$
+
+故相对误差的绝对值至多为 $2x/(1+2x)\le 2x$。这不是仅从对数 Tauber 等价得到的结论，而是使用显式 Gaussian 尾积分的更强证据。
+
+</div>
+<div data-mb-solution="ch93-ex05-answer" data-mb-for="ch93-ex05">
+
+令 $y=x/a^{1/\alpha}$，标准鞍点 $t_1=(\alpha/y)^{1/(1-\alpha)}$。比例鞍点 $t_a=(a\alpha/x)^{1/(1-\alpha)}$，则
+
+$$
+\frac{t_1}{t_a}=a^{(1/\alpha-1)/(1-\alpha)}=a^{1/\alpha}.
+$$
+
+在同一缩放耦合下，事件 $X_a\le x$ 就是 $X_1\le y$，且 $t_a(x-X_a)=a^{1/\alpha}t_a(y-X_1)=t_1(y-X_1)$。故相应条件标准化短缺量不仅在极限相同，对每个 $x>0$ 已经同分布（只要条件事件概率正；充分小的 $x$ 由渐近保证）。
+
+</div>
+
+## 第九十四章
+
+<div data-mb-solution="ch94-ex01-answer" data-mb-for="ch94-ex01">
+
+以 $v=u\varepsilon/\sqrt A$，由 $\alpha(\alpha-1)=-A$，$\alpha(\alpha-1)(\alpha-2)=A(2-\alpha)$，以及四阶下降阶乘为 $-A(2-\alpha)(3-\alpha)$，有
+
+$$
+(1-iv)^\alpha=1-i\alpha v+\tfrac A2v^2
++\tfrac{iA(2-\alpha)}6v^3-\tfrac{A(2-\alpha)(3-\alpha)}{24}v^4+O_\alpha(|v|^5).
+$$
+
+代入 $t^\alpha[1-(1-iv)^\alpha]-iu m_t/\sigma_t$。线性项 $it^\alpha\alpha v$ 等于 $iu m_t/\sigma_t$，故消去。由于 $t^\alpha=\varepsilon^{-2}$，后续项分别为 $-u^2/2$、$-i(2-\alpha)u^3\varepsilon/(6\sqrt A)$ 和 $(2-\alpha)(3-\alpha)u^4\varepsilon^2/(24A)$。余项乘 $t^\alpha$ 后为 $O_\alpha(|u|^5\varepsilon^3)$。
+
+</div>
+<div data-mb-solution="ch94-ex02-answer" data-mb-for="ch94-ex02">
+
+设 $z=a_1+a_2+R$，其中 $|a_1|\le C\varepsilon|u|^3$、$|a_2|\le C\varepsilon^2|u|^4$、$|R|\le C\varepsilon^3|u|^5$。近频率范围保证 $|z|\le1$ 对充分小的 $\varepsilon$ 成立。于是
+
+$$
+|e^z-1-a_1-a_2-a_1^2/2|
+\le |R|+\tfrac12|z^2-a_1^2|+C|z|^3 .
+$$
+
+二次差由 $2|a_1||a_2+R|+|a_2+R|^2$ 控制，各项均至少含 $\varepsilon^3$ 且 $u$ 幂至多10。三次项用 $(x+y+w)^3\le9(x^3+y^3+w^3)$，至多为常数倍 $\varepsilon^3(|u|^9+|u|^{12}+|u|^{15})$（$\varepsilon\le1$）。因此总余项不超过 $C\varepsilon^3(1+|u|^{15})$，乘原 Gaussian 因子即得结论。
+
+</div>
+<div data-mb-solution="ch94-ex03-answer" data-mb-for="ch94-ex03">
+
+当 $|u|>R_\varepsilon=\varepsilon^{-1/10}\ge1$，主控变为 $e^{-c|u|^\alpha}$。对给定 $k$，
+
+$$
+\int_{|u|>R_\varepsilon}|u|^ke^{-c|u|^\alpha}du
+\le e^{-cR_\varepsilon^\alpha/2}
+\int_\mathbb R |u|^ke^{-c|u|^\alpha/2}du.
+$$
+
+右端积分有限（例如以 $w=|u|^\alpha$ 代换成 Gamma 积分）。且 $e^{-c\varepsilon^{-\alpha/10}/2}/\varepsilon^M\to0$，因为其对数 $-c\varepsilon^{-\alpha/10}/2-M\log\varepsilon\to-\infty$。故为 $o(\varepsilon^M)$。近似特征函数的尾部由 Gaussian 乘固定多项式主控，衰减更快，完全类似。
+
+</div>
+<div data-mb-solution="ch94-ex04-answer" data-mb-for="ch94-ex04">
+
+$\alpha=1/3$ 时 $A=2/9$，所以
+
+$$
+C_{1/3}=\frac{(5/3)(-1/3)}{24(2/9)}=-5/48.
+$$
+
+$\alpha=2/3$ 亦有 $A=2/9$，故 $C_{2/3}=(4/3)(1/3)/(24(2/9))=1/12$。负值表示密度相对于鞍点首项稍小（对充分小的 $x$，因为较高阶余项相对首个非零修正趋零）；正值则表示稍大。这不是原密度本身的符号，两者原密度均严格非负。
+
+</div>
+<div data-mb-solution="ch94-ex05-answer" data-mb-for="ch94-ex05">
+
+$\varphi'(0)=0$，两个偶阶修正 $H_4\varphi$ 和 $H_6\varphi$ 均为偶函数，导数在零为零。第一奇阶修正满足 $H_3(0)=0,H_3'(0)=-3$，故
+
+$$
+\frac d{dy}(bH_3(y)\varphi(y))\big|_{y=0}=-3b\varphi(0).
+$$
+
+第94.3节的导数一致余项给所需结论。奇函数的值在零为零，但其一阶导数可以非零，故密度值的 $\varepsilon$ 阶修正消失和密度斜率的 $\varepsilon$ 阶修正同时成立。
+
+</div>
+
+## 第九十五章
+
+<div data-mb-solution="ch95-ex01-answer" data-mb-for="ch95-ex01">
+
+将 $y=-v\varepsilon/\sqrt A$ 代入。因为 Gaussian 函数及其多项式乘积的导数全局有界，Taylor 定理给
+
+$$
+\varphi(y)/\varphi(0)=1-y^2/2+O(|y|^3),\quad
+H_3(y)\varphi(y)/\varphi(0)=-3y+O(y^2).
+$$
+
+二阶修正函数 $\left(cH_4+b^2H_6/2\right)\varphi/\varphi(0)$ 在零等于 $C_\alpha$，与零点的差为 $O(|y|)$。整理后得到 $1+\varepsilon^2(C_\alpha+3bv/\sqrt A-v^2/(2A))+O_\alpha(\varepsilon^3(1+v^3))$，其中 $1+v+v^2+v^3$ 可由常数倍 $1+v^3$ 控制。最后第94章的全局余项仍为 $O(\varepsilon^3)$。乘 $e^{-v}$ 后 $\int_0^\infty(1+v^3)e^{-v}dv=7$，故总误差为 $O_\alpha(\varepsilon^3)$。
+
+</div>
+<div data-mb-solution="ch95-ex02-answer" data-mb-for="ch95-ex02">
+
+由上一章第4题 $C_{1/3}=-5/48$。反向危险率的修正系数是 $1/[2(1-1/3)]=3/4$。分布函数修正 $D_{1/3}=C_{1/3}-3/4=-41/48$。因此 CDF 相对首项的第一个非零修正为 $-(41/48)t_x^{-1/3}$，而反向危险率相对于 $t_x$ 的同阶修正为 $+(3/4)t_x^{-1/3}$。
+
+</div>
+<div data-mb-solution="ch95-ex03-answer" data-mb-for="ch95-ex03">
+
+令 $J(s)=\int_s^\infty e^{-z^2}dz$，分部积分一次得 $J=e^{-s^2}/(2s)-\frac12\int_s^\infty z^{-2}e^{-z^2}dz$。再对余积分用 $d(e^{-z^2})=-2ze^{-z^2}dz$，得
+
+$$
+J(s)=\frac{e^{-s^2}}{2s}-\frac{e^{-s^2}}{4s^3}
++\frac34\int_s^\infty z^{-4}e^{-z^2}dz.
+$$
+
+最后积分不超过 $s^{-4}J(s)\le s^{-4}e^{-s^2}/(2s)$，故相对于首项误差为 $O(s^{-4})$。在半稳定情形 $s=1/(2\sqrt x)$，$F(x)=2J(s)/\sqrt\pi$，因而
+
+$$
+F(x)=2\sqrt{x/\pi}e^{-1/(4x)}[1-2x+O(x^2)].
+$$
+
+与本章系数相符，且在此具体情形具有更强余项。
+
+</div>
+<div data-mb-solution="ch95-ex04-answer" data-mb-for="ch95-ex04">
+
+用 $\int_0^\infty v^j e^{-v}dv=j!$。记 $q=q_\alpha$。均值积分为 $q(1-1)-(2-2)/(2A)=0$。乘 $v$ 的积分为 $q(2-1)-(6-2)/(2A)=q-2/A=-(2+\alpha)/(2A)$。乘 $v^2$ 的积分为 $q(6-2)-(24-4)/(2A)=4q-10/A=-2(3+\alpha)/A$。故第一原点矩 $1-(2+\alpha)\varepsilon^2/(2A)+O(\varepsilon^3)$，第二原点矩 $2-2(3+\alpha)\varepsilon^2/A+O(\varepsilon^3)$。第二矩减第一矩平方得到方差 $1-(4+\alpha)\varepsilon^2/A+O(\varepsilon^3)$。
+
+</div>
+<div data-mb-solution="ch95-ex05-answer" data-mb-for="ch95-ex05">
+
+$x-X=t_x^{-1}V_x$。由第95.4节取 $r=-1/2$，$\Gamma(r+1)=\sqrt\pi$，修正系数 $-r(r+1+\alpha)/(2A)=(1+2\alpha)/(8A)$，所以
+
+$$
+\mathbb E[(x-X)^{-1/2}\mid X\le x]
+=t_x^{1/2}\sqrt\pi
+\left[1+\frac{1+2\alpha}{8A}t_x^{-\alpha}+O_\alpha(t_x^{-3\alpha/2})\right].
+$$
+
+而 $r=-1$ 时，$v^{-1}e^{-v}$ 在零附近不可积，不能使用支配积分。事实上对充分小 $x$，第94章的 $p_{t_x}(0)$ 为严格正，连续性使 $h_x(v)$ 在零附近有正下界，因此该负一阶矩实际发散。
+
+</div>

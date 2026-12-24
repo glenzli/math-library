@@ -1401,3 +1401,4028 @@ $$
 具体取 $X=\mathbb R^2$ 为欧氏空间、$Y=\mathbb R$、$T(x_1,x_2)=x_1$，取 $f\equiv(0,1)$ 于 Lebesgue 区间。此时 $\|T\|=1$，左侧为零，而右侧对任意正测度 $E$ 等于 $\lambda(E)>0$。这是非零算子消去了密度方向，不是范数估计误差。
 
 </div>
+
+## 第二十三章
+
+[返回章末习题](23_dunford_pettis_weak_compactness_and_uniform_integrability.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解 23.1。** 这族函数由统一的 $L^2$ 范数上界知一致可积，故相对弱紧。它也弱闭。非负性等价于每个 $\int_E f\ge0$：若负集合确有正测度，则其中有一个 $\{f<-1/k\}$ 的测度为正，并在这集合上给负积分。积分总量条件是用有界测试 $1$ 得到的闭条件。二次能量有表示
+$$
+\int f^2\,\mathrm d\mu
+=\sup_{g\in L^\infty(\mu)}\int (2fg-g^2)\,\mathrm d\mu .
+$$
+任意 $g$ 给的值不超过左边，因为 $2fg-g^2=f^2-(f-g)^2$。取 $g=\max(-R,\min(f,R))$，右式的被积函数非负且逐点单调上升至 $f^2$，故左边即使无穷也取到上确界。每个右边的泛函都是弱连续仿射的，所以 $\int f^2\le M$ 是弱闭条件。三个约束的交是弱闭的相对弱紧集，因而弱紧。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解 23.2。** 若 $g$ 在第 $m$ 层每个二进子区间上恒定，$n>m$ 时，每条该层区间恰有一半子段为正、一半为负，所以 $\int gr_n=0$。一般 $g\in L^\infty(0,1)$ 先在 $L^1$ 中用连续函数逼近，再把连续函数用二进阶梯函数一致逼近；前一步可由本书第十九章的稠密性获得。记这样的阶梯逼近为 $g_m$，则 $|\int(g-g_m)r_n|\le\|g-g_m\|_1$，故 $\int gr_n\to0$。但 $\|r_n\|_1=1$，不能强收敛到零。$|r_n|\le1$ 给一致可积，与弱相对紧、已有弱极限完全相符；该判据未声称强收敛。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解 23.3。** 各 $Jf_n$ 的范数等于 $1$。闭弱星单位球紧，所有尾闭包构成递减的非空紧集族，故有共同点。给定 $0<\delta<1$，只要 $n>1/\delta$ 就有 $Jf_n(\mathbf1_{(0,\delta)})=1$；由测试连续，$T(\mathbf1_{(0,\delta)})=1$。于是 $\nu(E)=T(\mathbf1_E)$ 在线性性下有限可加，且在所有 $(0,1/m)$ 上为 $1$。这些集合向下递减到空集；有限非负测度若可列可加，必须有从上连续性。这里 $T$ 的非负性也由对任意非负测试取尾闭包得到。因此 $\nu$ 不是可列可加的，也不可能由 $L^1$ 密度表示。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解 23.4。** 相对弱紧给 $L^1$ 有界和共同的小集估计。尾集 $E_N=\{j>N\}$ 有 $\mu(E_N)=2^{-N}$，所以给定 $\varepsilon>0$，可取 $N$ 使 $\sup_f\sum_{j>N}2^{-j}|f(j)|<\varepsilon$。前 $N$ 坐标组成有限维中的有界集，故在加权 $\ell^1$ 范数下全有界。对原函数先丢掉后面的坐标，再用该有限维集合的 $\varepsilon$ 网逼近，得到原函数族的有限 $2\varepsilon$ 网。它在完备 $L^1$ 内全有界，故范数闭包紧。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解 23.5。** 有限凸组合保留统一的 $L^1$ 上界和各小集合上的同一个积分上界，皆由三角不等式。对固定 $E$，
+$$
+\int_E |f|\,\mathrm d\mu
+=\sup_{\substack{g\in L^\infty,\ |g|\le1\\g=0\ {\rm a.e.\ on}\ E^c}}\int fg\,\mathrm d\mu .
+$$
+一边由三角不等式，另一边取 $g=\mathbf1_E\operatorname{sgn}(f)$。右边是一族弱连续线性泛函的上确界，故其下水平集弱闭；取 $E=X$ 也给范数上界的弱闭性。所以每条原有积分上界均保留在弱闭凸包内。小集判据得一致可积，再用 Dunford–Pettis 得相对弱紧；它本身弱闭，故实际弱紧。
+
+</div>
+
+## 第二十四章
+
+[返回章末习题](24_superlinear_gauges_and_strict_convex_strong_convergence.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解 24.1。** 在 $(0,1)$ 令 $f(t)=1/[t(\log(1/t))^2]$ 当 $0<t<e^{-2}$，其他地方取零。令 $u=\log(1/t)$，则 $\int f=\int_2^\infty u^{-2}\,\mathrm du=1/2$，所以其单元素族一致可积（截尾积分由支配收敛趋零）。若 $p>1$，
+$$
+\int f^p=\int_2^\infty e^{(p-1)u}u^{-2p}\,\mathrm du=\infty,
+$$
+因为被积函数随 $u\to\infty$ 趋于无穷。这表明超线性控制并不必是一个幂函数。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解 24.2。** 在 $f>R>0$ 的集合上，$\log(1+f)\ge\log(1+R)$，故
+$$
+\sup_f\int_{\{f>R\}} f\,\mathrm d\mu
+\le \frac{C}{\log(1+R)}\longrightarrow0 .
+$$
+截尾判据与第二十三章给一致可积及相对弱紧。对尖峰 $n\mathbf1_{(0,1/n)}$，迭代高度常数使积分恰为 $\log(1+n)$，无统一上界；同一个族的尖峰尾积分对任意截尾高度也能保持为一。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解 24.3。** 略去最初可能能量无穷的有限项后，$(f_n)$ 的 $L^2$ 范数有界；$f\in L^2$。取 $g_R=\max(-R,\min(f,R))$，有 $g_R\in L^\infty$，且 $g_R\to f$ 于 $L^2$。固定 $R$ 时 $\int (f_n-f)g_R\to0$。剩余部分由 Cauchy–Schwarz 控制为
+$$
+\left|\int (f_n-f)(f-g_R)\right|
+\le(\|f_n\|_2+\|f\|_2)\|f-g_R\|_2 ,
+$$
+可统一随 $R\to\infty$ 消失。先取 $n$ 极限再取 $R$，得 $\int f_nf\to\int f^2$。展开 $\|f_n-f\|_2^2=\int f_n^2+\int f^2-2\int f_nf$，各项给出零极限。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解 24.4。** 取 $f_n=1+\tfrac12 r_n$，它取值在 $[1/2,3/2]$ 内。由 $r_n\rightharpoonup0$，$f_n\rightharpoonup1$。因每个 $r_n$ 积分为零且 $f_n$ 非负，$\int|f_n|=1=\int|1|$。但是 $\|f_n-1\|_1=\tfrac12\int|r_n|=1/2$，不趋零。这里所选能量 $G(t)=|t|$ 在 $[1/2,3/2]$ 是仿射的，缺少严格凸性；中点差不会记录振荡。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解 24.5。** 在 $[-R,R]$，函数 $H(t)=e^t-\tfrac12 e^{-R}t^2$ 的二阶导数为 $e^t-e^{-R}\ge0$，因此凸。对 $H$ 作中点不等式并移项，得
+$$
+\frac{e^u+e^v}2-e^{(u+v)/2}
+\ge\frac{e^{-R}}2\left(\frac{u^2+v^2}2-\frac{(u+v)^2}4\right)
+=\frac{e^{-R}}8(u-v)^2.
+$$
+在 $|f_n|,|f|\le R$ 且 $|f_n-f|\ge\varepsilon$ 的集合上，$D_n$ 至少为 $e^{-R}\varepsilon^2/8$。结合两条尾部的 Markov 估计，
+$$
+\mu(|f_n-f|\ge\varepsilon)\le
+\frac{\|f_n\|_1+\|f\|_1}{R}
++\frac{8e^R}{\varepsilon^2}\int D_n\,\mathrm d\mu .
+$$
+先固定 $R$ 使用积分差趋零，再令 $R\to\infty$；弱收敛提供范数的共同上界。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** $P_h f=\tfrac12\mathbf1_{[0,2)}$。在 $[0,2)$ 上误差模恒为 $1/2$（忽略端点），故平方积分为 $1/2$。平移两个单位区间的对称差长度为 $2\min\{|y|,1\}$，即 $\|\tau_y f-f\|_2^2$；(25.1) 的第一上界为 $\tfrac12\int_{-2}^2 2\min\{|y|,1\}\,dy=3$，确实覆盖 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 这些函数是同一单位区间指示函数的平移，范数均为一，且平移差的 $p$ 次方固定为 $2\min\{|y|,1\}$，故一致连续。任意 $R$ 可取 $k>R$，使全部质量在球外，尾部范数最大值仍是一。若 $k\ne j$，两支撑不交（可忽略端点），所以距离为 $2^{1/p}$，无 Cauchy 子列。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 处于 $[0,1-y_k)$ 的点平移后仍在支撑内，并且格编号恰增一，所以两值相反、差模为二。在 $[-y_k,0)$ 与 $[1-y_k,1)$ 两段则恰有一个值非零、差模为一。故 $\|\tau_{y_k}f_k-f_k\|_p^p=2^p(1-y_k)+2y_k\to2^p$，与 $y_k\to0$ 一起证明统一条件失败。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 任意度量空间的单元素集都是紧的。但这里对每个 $0<|y|<1$，两个支撑的对称差有正长度，差函数在其上取模一，故 $\|\tau_y f-f\|_\infty=1$。有限 $p$ 下小测度上的变化可以小，极大范数下则不然。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 换元 $z=kx$ 给 $\|f_k\|_p=\|\psi\|_p$，支撑落在 $B(0,1/k)$，所以统一紧支撑。取 $y=3e_1/k$ 后两个支撑不交，平移差的范数为 $2^{1/p}\|\psi\|_p$。步长趋零但差不趋零，一致平移连续失败，因而不能相对紧。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** 每段 $[jh,(j+1)h]$ 的平均是 $(j+\tfrac12)h$，其误差平方积分为 $h^3/12$，求和得 $h^2/12$。时间平移差恒为 $\rho$ 于长度 $1-\rho$ 的区间，其 $L^2$ 范数平方为 $\rho^2(1-\rho)$，故 (26.5) 给
+$$
+ \frac{2}{h}\int_0^h\rho^2(1-\rho)\,d\rho
+     =\frac{2h^2}{3}-\frac{h^3}{2}\ge\frac{h^2}{12}
+ \quad(0<h\le1).
+$$
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** 在 $X$ 单位球上，$B$ 中尾和满足 $\sum_{j>N}x_j^2\le(N+1)^{-2}\sum_{j>N}j^2x_j^2\le (N+1)^{-2}$；有限头部是有限维有界集，故由有限网加小尾部得到紧嵌入。并且
+$$
+ \|x\|_B^2=\sum (j x_j)(j^{-1}x_j)\le\|x\|_X\|x\|_Y,
+ \qquad
+ \sqrt{ab}\le\epsilon a+\frac{b}{4\epsilon}.
+$$
+第二界是配方得到的，所以可取 $C_\epsilon=1/(4\epsilon)$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** 在 $Y$ 中写时间差为 $\int_0^\rho v(t+s)\,ds$，对 $L^p(0,T-\rho;Y)$ 用 Minkowski；每个被平移限制的 $v$ 的范数都不超过 $K_p$，结果至多 $\rho K_p$。$p>1$ 时 $\rho=o(\rho^{1/p})$，所以同步的 $L^p$ 导数界给更快的衰减。$p=1$ 时两者阶相同。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 换元 $s=k(t-1/2)$ 得 $\|u'_k\|_1=\|\psi'\|_1$、$\|u_k\|_p=k^{-1/p}\|\psi\|_p$；支撑总在区间内部。对几乎所有 $t$，$u_k(t)$ 最终为零；若某子列有 $L^\infty$ 强极限，它也在 $L^1$ 收敛到同一个极限，因此极限只能为零。但 $\|u_k\|_\infty=\|\psi\|_\infty>0$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** 轨道在 $L^p(X)$ 中的范数都为 $T^{1/p}$，时间差及导数都为零，满足两种时间条件。但不同标准基之间的距离为 $\sqrt2$，所以轨道的 $L^p(B)$ 距离恒为 $\sqrt2\,T^{1/p}$，没有 Cauchy 子列。缺的是 $X\hookrightarrow B$ 的紧性：$\ell^2$ 恒等嵌入不紧。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** 对每个 $0<x<1$，$x^j\to0$，故依测度也趋于零。由 Dirac 判据，核为常值 $\delta_0$。若扩展到闭区间，$x=1$ 处原序列恒为一，但单点的 Lebesgue 测度为零；所有弱星测试积分不变，因此几乎处处的核仍同样由 $\delta_0$ 表示。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 固定连续 $\psi$ 与 $\Phi\in C(S^1)$。把每个格子 $[k/j,(k+1)/j]$ 上的 $\psi$ 换成 $\psi(k/j)$，总误差至多 $\|\Phi\|_\infty$ 乘 $\psi$ 在 $1/j$ 尺度的一致连续模量。由变量代换 $t=jx-k$，在每个格子上 $\Phi(u_j)$ 的平均恰为
+$$
+      \int_0^1\Phi(\cos(2\pi t),\sin(2\pi t))\,dt,
+$$
+即均匀圆周概率的读数。对格子求和并取极限，再由连续测试在 $L^1$ 的稠密性推广，得到该常值核。圆周均匀分布重心为零，故 $u_j$ 弱趋零；同时 $|u_j|^2\equiv1$，其弱极限为一。核不是点质量，所以不依测度收敛。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** 写 $u(x)=\langle\nu_x,z\rangle$。重心展开给
+$$
+ \langle\nu_x,|z-u(x)|^2\rangle
+               =\langle\nu_x,|z|^2\rangle-|u(x)|^2\ge0 .
+$$
+题设的积分等式说明这个非负函数积分为零，故几乎处处为零。在这样的 $x$ 处，概率对 $\{z:|z-u(x)|\ge\epsilon\}$ 的质量至多为零方差除以 $\epsilon^2$，所以其质量全集中在单点 $u(x)$，即为 Dirac。由命题 27.2，序列强收敛，且在每个有限 $L^r$ 中均如此。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** 记第 $k$ 个格子为 $I_{k,j}$。按定义 $\int_{I_{k,j}}u_j=\int_{I_{k,j}}p$。对连续 $\psi$，在格子内减去任意点的常数值，便有
+$$
+ \left|\int_0^1 \psi(u_j-p)\right|
+  \le \sum_k \operatorname{osc}_{I_{k,j}}\psi
+                         \int_{I_{k,j}}|u_j-p|
+  \le \max_k\operatorname{osc}_{I_{k,j}}\psi\longrightarrow0.
+$$
+两函数都在 $[0,1]$ 内，故连续测试可稠密推广至 $L^1$ 测试。由于 $u_j$ 只取零和一，$\Phi(u_j)=\Phi(0)+(\Phi(1)-\Phi(0))u_j$，其弱星极限于是 $(1-p)\Phi(0)+p\Phi(1)$，即所求核。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 记三个质量为 $a_-,a_0,a_+$。重心 $m_1=a_+-a_-$；例如 $\delta_0$ 与 $(\delta_{-1}+\delta_1)/2$ 重心都为零。二阶矩 $m_2=a_++a_-$，配合总质量一得到
+$$
+                  a_+=\frac{m_2+m_1}{2},\quad
+                  a_-=\frac{m_2-m_1}{2},\quad a_0=1-m_2 .
+$$
+所以若整个序列的一、二阶读数都有确定的弱星极限，则任何产生核的子列的这两个矩都必须相同，因而核只能有一个。也可注意到这个三点集上的任意连续读数都可用次数至多二的多项式精确插值，所以已知这两个矩和常数一便能直接验证全部读数。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1** $|u_j|^q=j^{q/p}$ 只在长度 $1/j$ 的区间上非零，所以积分是 $j^{q/p-1}$，当 $q<p$ 时趋于零。对 $q=p$，积分恒为一且集中在同一列越来越小的支撑集上，故不一致可积。核为 $\delta_0$ 只保证有界连续读数以及次临界读数趋于零；在无一致可积的 $p$ 临界读数上，定理不保证把极限读成零。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2** 尖峰的总支持测度为 $j\cdot j^{-2}=j^{-1}$，故序列依测度趋于零；Young 核为 $\delta_0$。对 $\psi\in C([0,1])$，
+$$
+ \int_0^1 \psi |u_j|^p\,dx
+  = j\sum_{k=0}^{j-1}\int_{k/j}^{k/j+1/j^2}\psi(x)\,dx .
+$$
+将每个短积分的读数改成常数 $\psi(k/j)$，误差总和至多为 $\psi$ 在尺度 $1/j^2$ 的连续模量。主项为 $j^{-1}\sum_k\psi(k/j)$，趋于 $\int_0^1\psi(x)\,dx$。所以 $\mu=dx$、$m_p=0$、$\kappa=dx$。每项的质量都在小集合中，但这些集合均匀散布，极限缺陷因而完全可以绝对连续。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3** 令 $I_j=(1/2,1/2+1/j)$。$u_j$ 与 $v_j$ 只在 $I_j$ 上不同，所以对有界连续 $\Phi$，其两种积分读数的差绝对值至多 $2\|\Phi\|_\infty\int_{I_j}|\psi|$ 对任意 $\psi\in L^1$ 成立。此量趋零，故 Young 核仍是 $(1-\theta)\delta_0+\theta\delta_1$。在 $I_j$ 上将 $a=j^{1/p}$ 代入平均值定理，
+$$
+        |(a+v_j)^p-a^p-v_j^p|
+                   \le p(a+1)^{p-1}+1 .
+$$
+乘以 $|I_j|=1/j$ 可知总误差为 $O(j^{-1/p})$，在所有固定有界测试下消失。因 $v_j^p=v_j$，普通能量部分弱星趋于 $\theta\,dx$，尖峰能量趋于 $\delta_{1/2}$。故 $\mu=\theta\,dx+\delta_{1/2}$，核矩 $m_p=\theta$，缺陷就是 $\delta_{1/2}$。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4** 每个 $C_c((0,1))$ 测试都在零点附近为零，所以从某个 $j$ 开始，其积分恒为零。若测度只在开区间里比较，极限就是零。对 $\psi\in C([0,1])$，$j\int_0^{1/j}\psi\,dx\to\psi(0)$，能量极限是闭包边界上的 $\delta_0$。选闭包测试因此保留了逃到边界的质量；特别是常数一的测试仍能读出总能量恒为一。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5** 用 $\psi\equiv1$ 测试 (28.3)，得 $\mu(\overline\Omega)=\lim_j\int_\Omega |u_j|^p$；从 $\kappa=\mu-m_p\,dx$ 直接减去 $\int_\Omega m_p$，即得公式。对正文 27.3 的固定比例条纹 $v_j$，序列一致有界且能量是 $v_j$，故无能量缺陷。可是核为 $(1-\theta)\delta_0+\theta\delta_1$，不是 Dirac；弱极限只能是 $\theta$，而
+$$
+     \int_0^1 |v_j-\theta|^p
+                =\theta(1-\theta)^p+(1-\theta)\theta^p>0
+$$
+对每个 $j$ 不变，所以没有强 $L^p$ 收敛。这是振荡而不是浓缩。
+
+</div>
+
+## 第二十九章
+
+[返回本章](29_orlicz_modular_and_luxemburg_norm.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1** 令 $q=p/(p-1)$。对 $st-t^p/p$ 求极大得 $t=s^{1/(p-1)}$，故 $\Psi(s)=s^q/q$。而 $\rho_\Phi(f/r)=\|f\|_p^p/(p r^p)$，所以 $\|f\|_\Phi=p^{-1/p}\|f\|_p$。由于 $\Phi(2t)=2^p\Phi(t)$，倍增条件成立，核心与全空间相同；也可直接看到，乘固定常数不改变 $p$ 次幂的可积性。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2** 对 $t>0$，$N$ 函数严格递增（用 $\Phi(t)/t$ 单调和正值即可），所以逆函数定义良好。因 $\rho_\Phi(1_A/r)=\mu(A)\Phi(1/r)$，使模量等于一的尺度为
+$$
+                       \|1_A\|_\Phi=\frac1{\Phi^{-1}(1/\mu(A))}.
+$$
+当 $\mu(A)\to0$，逆函数的输入趋无穷，输出亦趋无穷，因此指标函数范数趋零。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3** (29.2) 给 $\rho_\Phi(f_j/M)\le1$。在 $|f_j|>R$ 时，$t=|f_j|/M>R/M$，所以
+$$
+             t\le \frac{R/M}{\Phi(R/M)}\Phi(t),\qquad
+             \int_{\{|f_j|>R\}}|f_j|\,d\mu
+                      \le \frac{R}{\Phi(R/M)} .
+$$
+右边随 $R\to\infty$ 趋零。对小集合 $A$，再将积分分成 $|f_j|\le R$ 时的 $R\mu(A)$ 和上述尾项；先选 $R$，再使 $\mu(A)$ 小，得到一致可积。$L^1$ 范数的统一有界性也可从定理 29.1 直接读出。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4** 两端比值条件显然，且 $\Phi(0)=0$、正半轴严格为正。对 $t>0$，
+$$
+ \Phi''(t)=p(p-1)t^{p-2}(1+\log(1+t))
+              +\frac{2p t^{p-1}}{1+t}-\frac{t^p}{(1+t)^2}\ge0.
+$$
+后两项合并后的符号由 $2p(1+t)-t>0$ 给出。再由
+$1+\log(1+2t)\le1+\log2+\log(1+t)\le(1+\log2)(1+\log(1+t))$，可取 $A=2^p(1+\log2)$。这个界对所有非负 $t$ 都成立。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5** $L^1$ 范数直接等于一，而由指标函数公式和齐次性，
+$$
+                 \|f_j\|_\Phi=\frac{j}{\Phi^{-1}(j)}
+                             =\frac{\Phi(t_j)}{t_j},
+                          \qquad t_j=\Phi^{-1}(j).
+$$
+$t_j\to\infty$，右边因超线性而趋无穷。这里质量并未增大，但被压进越来越小的集合；任何固定超线性模量都会对这种集中加重计价。
+
+</div>
+
+## 第三十章
+
+[返回本章](30_orlicz_heart_integral_duals_and_singular_parts.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1** 要最大化 $st-e^t+t+1$，导数为 $s+1-e^t$，严格递减，在 $t=\log(1+s)$ 为零；$s=0$ 时最优点为端点 $t=0$。代入得到 $\Psi(s)=(1+s)\log(1+s)-s$。所以 $st=\Phi(t)+\Psi(s)$ 恰在 $s=e^t-1$ 时成立。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2** 由于 $\Psi'(s)=\log(1+s)$ 且 $\Psi(0)=0$，
+$$
+       \Psi(2s)=2\int_0^s\log(1+2t)\,dt
+                       \le4\int_0^s\log(1+t)\,dt=4\Psi(s).
+$$
+中间用 $1+2t\le(1+t)^2$。因此互补增长函数 $\Psi$ 满足倍增条件，$E^\Psi=L^\Psi$。这并没有替原来的指数函数 $\Phi$ 证明倍增，两边的稠密性可以不同。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3** 对 $r>1$，三个积分分别给
+$$
+            \rho_\Phi(f_0/r)=\frac{1}{1-1/r}-\frac1r-1
+                                         =\frac1{r(r-1)} .
+$$
+若 $r\le1$ 则模量无穷大。以模量等于一求正根，得 $\|f_0\|_\Phi=(1+\sqrt5)/2$。截断差的模量是刚才的值乘 $e^{-M}$，故
+$$
+                     \|(f_0-M)_+\|_\Phi=
+                           \frac{1+\sqrt{1+4e^{-M}}}{2}\longrightarrow1 .
+$$
+它给距离的上界一；任意有界移位都降不了积分的临界尺度一，给反向估计。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4** 所有 $\min(f_0,M)$ 都有界，因而在核心中，延拓的读数为零；在 $f_0$ 的读数为一。截断逐点单调趋于 $f_0$，但该泛函不是对一个可数可加密度的非负积分，也没有截断范数收敛。单调收敛定理没有许诺任意连续线性泛函都保持逐点单调极限；此例恰好说明这种区别。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5** 若 $\|f\|_\Phi\le1$，由 (29.2) 和 Jensen 不等式，
+$\Phi(\int|f|\,d\mu)\le\int\Phi(|f|)\,d\mu\le1$，故
+$|\Lambda(f)|\le\int|f|\,d\mu\le\Phi^{-1}(1)$。常数函数 $f=\Phi^{-1}(1)$ 有模量一，且属于核心，在两空间的单位球上同时取等。所以两个泛函范数都等于 $\Phi^{-1}(1)$。这也表明广义 Hölder 的因子二在具体配对中不应自动当成精确值。
+
+</div>
+
+## 第三十一章
+
+[返回本章](31_decreasing_rearrangement_and_lorentz_spaces.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1** 因为分布使用严格超水平集，得到
+$$
+ d_f(a)=\begin{cases}
+ 4,&0\le a<2,\\
+ 1,&2\le a<4,\\
+ 0,&a\ge4.
+ \end{cases}
+$$
+按重排的广义反函数定义，
+$$
+ f^*(t)=\begin{cases}
+ 4,&0<t<1,\\
+ 2,&1\le t<4,\\
+ 0,&t\ge4.
+ \end{cases}
+$$
+原积分直接分两个非零值的集合计算，$\int |f|^2=4^2\cdot1+2^2\cdot3=28$。重排积分同样是 $\int_0^1 16\,dt+\int_1^4 4\,dt=16+12=28$。若用层饼公式，则 $\int_0^2 8a\,da+\int_2^4 2a\,da=16+12=28$，三种计算一致。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2** 初始两个函数支撑不相交，所以 $fg=0$ 几乎处处，左端积分为零。重排后 $f^*=\mathbf1_{(0,1)}$、$g^*=2\mathbf1_{(0,1)}$（端点的取值无关积分），所以
+$$
+ \int_0^\infty f^*(t)g^*(t)\,dt=2.
+$$
+把 $g$ 改到与 $f$ 重合的支撑后，它的分布函数与重排都不改变，但原乘积积分也成为二，于是重排不等式取等。由此可见，等测函数可以具有相同的分布与重排，却因为原来的相对空间位置不同而有不一样的乘积积分。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3** 两个原子的权重记为 $w_1,w_2\in[0,1]$，则预算条件为 $2w_1+w_2\le t$；目标积分为 $6w_1+w_2$。其重排为前三个测度单位上的台阶函数：$(0,2)$ 上值三，$(2,3)$ 上值一。因而根据定理 31.3，
+$$
+ F_f(1)=3,\qquad F_f(5/2)=6+\frac12=\frac{13}{2}.
+$$
+这两个值分别由 $(w_1,w_2)=(1/2,0)$ 与 $(1,1/2)$ 达到。若权重只允许取零或一，预算 $t=1$ 时只能取第二个原子，其积分为一；预算 $t=5/2$ 时不能同时取两个原子，最大是单取第一个原子，积分为六。因此分数权重允许测度预算任意地用于原子的部分质量，不受只能整取原子的限制。它使最大积分公式同时适用于含原子的测度空间。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4** 特征函数的递减重排在 $(0,m)$ 上为一，之外为零。所以当 $q<\infty$，
+$$
+ (\|\mathbf1_E\|_{p,q}^*)^q
+ =\int_0^m t^{q/p}\frac{dt}{t}
+ =\frac{p}{q}m^{q/p},
+ \qquad
+ \|\mathbf1_E\|_{p,q}^*=(p/q)^{1/q}m^{1/p}.
+$$
+当 $q=\infty$，上确界为 $\sup_{0<t<m}t^{1/p}=m^{1/p}$。当 $q=p$ 时有限 $q$ 的系数为一，所以 $\|\mathbf1_E\|_{p,p}^*=m^{1/p}=\|\mathbf1_E\|_p$。在其他有限 $q$ 的归一化中因子一般不为一。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5** 这里选择截断位置 $x_0=e^{-1-2p\gamma}=e^{-3}$，非零部分上函数递减且其重排与原函数一致。于是
+$$
+ t^{1/2}f^*(t)=\bigl(\log(1/t)\bigr)^{-1/2}\quad(0<t<x_0),
+$$
+在其余位置为零。换元 $s=\log(1/t)$，则有限 $q$ 时的 Lorentz 积分为
+$$
+ \int_3^\infty s^{-q/2}\,ds.
+$$
+它在 $q/2>1$（即 $q>2$）时有限，$q=2$ 时对数发散，$q<2$ 时同样发散。而 $q=\infty$ 时只需取上确界 $3^{-1/2}$，显然有限。所以属于全部 $L^{2,q}$（$2<q\le\infty$），不属于 $L^{2,q}$（$1\le q\le2$）。特别 $L^{2,2}=L^2$，故没有足够的对数衰减使它成为平方可积函数。
+
+</div>
+
+## 第三十二章
+
+[返回本章](32_k_functional_and_real_interpolation_of_lorentz_spaces.md)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1** 若 $0<t\le1$，则
+$$
+ f^{**}(t)=\frac1t\int_0^t s^{-1/p}\,ds
+ =p't^{-1/p}.
+$$
+若 $t\ge1$，则 $F_f(t)=\int_0^1 s^{-1/p}\,ds=p'$，故 $f^{**}(t)=p'/t$。因此
+$$
+ t^{1/p}f^{**}(t)=
+ \begin{cases}
+ p',&0<t\le1,\\
+ p' t^{1/p-1},&t\ge1.
+ \end{cases}
+$$
+由于 $1/p-1<0$，其上确界为 $p'$。递减重排的相应上确界为一，所以 $\|f\|_{p,\infty}^{**}=p'\|f\|_{p,\infty}^*$。这给出弱空间中等价范数常数的取等例，不可能把这一普适上界中的 $p'$ 随意减小。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2** 根据前一章得到的重排，累积质量为
+$$
+ K(t,f)=F_f(t)=
+ \begin{cases}
+ 4t,&0<t\le1,\\
+ 4+2(t-1),&1<t\le4,\\
+ 10,&t>4.
+ \end{cases}
+$$
+故 $K(1/2,f)=2$、$K(2,f)=6$、$K(5,f)=10$。第一种情况可用截断阈值四，即把全部函数放到有界部分，代价 $(1/2)\cdot4=2$。第二种阈值取二：值四的集合上可积分部分为二，积分为二；有界部分的范数为二，其代价为 $2\cdot2=4$；合起来为六。最后一种取阈值零，全部放在积分部分，此时总代价为全部积分十。三者均达到最小切分代价。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3** 平均重排等于一（$t\le m$），而 $t>m$ 时为 $m/t$。因此当 $q<\infty$，
+$$
+ \begin{aligned}
+ (\|\mathbf1_E\|_{p,q}^{**})^q
+ &=\int_0^m t^{q/p}\,\frac{dt}{t}
+       +m^q\int_m^\infty t^{-q/p'}\,\frac{dt}{t}\\
+ &=\frac pq m^{q/p}+\frac{p'}q m^{q/p}
+ =\frac{p+p'}q m^{q/p}.
+ \end{aligned}
+$$
+故 $\|\mathbf1_E\|_{p,q}^{**}=((p+p')/q)^{1/q}m^{1/p}$，而前章递减重排量为 $(p/q)^{1/q}m^{1/p}$。若 $q=\infty$，两种表达式在 $t=m$ 附近取得同一上确界 $m^{1/p}$。当有限 $q=p$ 时，平均重排范数是 $(1+p'/p)^{1/p}m^{1/p}=(p')^{1/p}m^{1/p}$，一般不等于 $L^p$ 范数，但与其等价。这是归一化与所选公式的差别，不是空间的集合发生改变。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4** 主指数 $p=3$ 给 $1-\theta=1/3$，所以 $\theta=2/3$。端点算子界的实插值组合为
+$$
+ M_0^{1-\theta}M_1^\theta
+   =2^{1/3}8^{2/3}=4\sqrt[3]2.
+$$
+因此对 $1\le q\le\infty$ 均有 $\|Tf\|_{3,q}^{**}\le4\sqrt[3]2\,\|f\|_{3,q}^{**}$。而 $p'=3/2$，将平均重排范数换成前章重排量后，可直接得到充分界 $\|Tf\|_{3,q}^*\le6\sqrt[3]2\,\|f\|_{3,q}^*$。后者在具体算子上可能不紧，但只需题设的两个端点界就能确认成立。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5** $f$ 本身在 $(0,1)$ 上递减且非负，此后为零；它就是自己的重排。定理 32.3 给
+$$
+ K(s,f)=\begin{cases}
+ s^{1-\gamma}/(1-\gamma),&0<s\le1,\\
+ 1/(1-\gamma),&s\ge1.
+ \end{cases}
+$$
+当 $\theta=1-\gamma$ 时，$s^{-\theta}K(s,f)$ 在 $(0,1)$ 上为正的常数 $1/(1-\gamma)$，而在 $s\ge1$ 时以 $s^{-(1-\gamma)}$ 衰减。因此有限 $q$ 的积分在零附近含常数乘 $\int_0^1 ds/s$，必发散；$q=\infty$ 时整个上确界为 $1/(1-\gamma)$，有限。对应 Lorentz 主指数为 $1/p=1-\theta=\gamma$，故 $t^{1/p}f^*(t)=1$ 在 $(0,1)$ 上成立，不是任何有限 $q$ 的 $L^q(dt/t)$ 函数，却是有界函数。这与实插值所得结论一致。
+
+</div>
+
+## 第三十三章
+
+[返回本章](33_lorentz_holder_products_and_endpoint_pairings.md)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1** 该函数已经递减，其重排在 $(0,1)$ 上就是 $t^{-1/3}$，所以 $\|f\|_{3,\infty}^*=1$。当 $0<m\le1$，
+$$
+ \int_0^m |f(x)|^2\,dx
+ =\int_0^m x^{-2/3}\,dx=3m^{1/3},
+ \qquad
+ \int_0^m |f(x)|\,dx
+ =\frac32m^{2/3}.
+$$
+定理 33.1 在 $p=3,r=2$ 时的系数为 $3/(3-2)=3$，在 $r=1$ 时为 $3/(3-1)=3/2$。代入弱范数一与集合长度 $m$，恰得这两个精确积分。因此它们分别实现了对应局部积分界的等号。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2** 从重排定义，$\|x^{-1/2}\|_{2,\infty}^*=1$。单位区间上的常数函数 $g=1$ 有 $\|g\|_{2,1}^*=\int_0^1 t^{1/2}\,dt/t=2$。故定理 33.3 给
+$$
+ \int_0^1 |fg|\,dx\le1\cdot2=2.
+$$
+直接积分 $\int_0^1 x^{-1/2}dx=2$，恰达到该界。普通 Hölder 的 $L^2$ 条件不能用于这一例子，因为 $\int_0^1 |f|^2dx=\int_0^1dx/x=\infty$。尽管如此，弱 $L^2$ 与 $L^{2,1}$ 的端点配对仍然给出了有限且精确的乘积积分。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3** 这里 $p'=2$、$\gamma=3/4$ 给 $t_0=e^{-1-2(2)(3/4)}=e^{-4}$。故
+$$
+ \|g\|_2^2=\int_0^{e^{-4}} t^{-1}(\log(1/t))^{-3/2}dt
+ =\int_4^\infty s^{-3/2}ds=1 .
+$$
+然而
+$$
+ \int_0^1f(t)g(t)\,dt=\int_4^\infty s^{-3/4}ds=\infty.
+$$
+又由于 $g$ 递减并截断，$L^{2,1}$ 的量恰是
+$$
+ \|g\|_{2,1}^*=\int_0^{e^{-4}}(\log(1/t))^{-3/4}\frac{dt}{t}
+               =\int_4^\infty s^{-3/4}ds=\infty.
+$$
+所以 $g\in L^2$ 而不在 $L^{2,1}$ 中；该构造既展示普通共轭指数的失败，又与定理 33.3 的较强端点条件一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4** 有 $1/r=1/4+1/6=5/12$，所以 $r=12/5>1$。又 $1/q=1/2+1/\infty=1/2$，故 $q=2$。两段最有利的重排参数比例分别为 $r/p_1=(12/5)/4=3/5$ 和 $r/p_2=(12/5)/6=2/5$。因此乘积属于 $L^{12/5,2}$，且
+$$
+ \|fg\|_{12/5,2}^*
+ \le (5/3)^{1/4}(5/2)^{1/6}
+             \|f\|_{4,2}^*\|g\|_{6,\infty}^* .
+$$
+常数来自将乘积超水平的测度预算按这两个比例分配，并使用 $dt/t$ 上的一次 Hölder 控制。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5** 取 $p=3$，共轭指数 $p'=3/2$，所以集合假设恰是 $N_3(f)\le7$。由命题 33.2，
+$$
+ \|f\|_{3,\infty}^*\le N_3(f)\le7.
+$$
+故 $f$ 确实属于弱 $L^3$。对于测度为二的集合，使用定理 33.1 取 $r=2$，
+$$
+ \int_E |f|^2\,d\mu
+ \le\frac{3}{3-2}\cdot7^2\cdot2^{1-2/3}
+ =147\sqrt[3]2 .
+$$
+这里利用的是原先只控制了一次局部积分的假设，经弱分布范数后进一步获得了平方积分控制。不要求整个无限测度空间上的平方积分也有限。
+
+</div>
+
+## 第三十四章
+
+[返回本章](34_marcinkiewicz_weak_type_interpolation_and_endpoint.md)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1** 在 $\{|f|>a\}$ 上有 $|f|^2\le a^{-1}|f|^3$，因此
+$$
+ \|f\mathbf1_{\{|f|>a\}}\|_2^2
+ \le a^{-1}\|f\|_3^3,\qquad
+ \|f\mathbf1_{\{|f|>a\}}\|_2
+ \le a^{-1/2}\|f\|_3^{3/2}.
+$$
+而在 $\{|f|\le a\}$ 上有 $|f|^4\le a|f|^3$，故
+$$
+ \|f\mathbf1_{\{|f|\le a\}}\|_4^4\le a\|f\|_3^3,\qquad
+ \|f\mathbf1_{\{|f|\le a\}}\|_4
+ \le a^{1/4}\|f\|_3^{3/4}.
+$$
+因为 $f$ 的三次矩有限，两个截断所得的函数均分别属于要求的两端空间。这就是弱型插值证明能对高值部分使用较小指数、对低值部分使用较大指数估计的原因。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2** 解指数关系
+$$
+ \frac13=\frac{1-\theta}{2}+\frac{\theta}{6}
+$$
+得到 $\theta=1/2$。阈值比例
+$$
+ b=\left(\frac{M_0^{p_0}}{M_1^{p_1}}\right)^{1/(p_1-p_0)}
+   =\left(\frac{2^2}{8^6}\right)^{1/4}=\frac1{16}.
+$$
+中间常数因子为
+$$
+ C_{2,3,6}=2[3(1/(3-2)+1/(6-3))]^{1/3}
+          =2\sqrt[3]4.
+$$
+端点上界组合 $M_0^{1-\theta}M_1^\theta=\sqrt2\sqrt8=4$，故定理给 $\|Tf\|_3\le8\sqrt[3]4\,\|f\|_3$。这里可随每个水平 $\lambda$ 取高低分解阈值 $\lambda/16$；若端点常数差异较大，该比例的作用就是平衡两个端点估计的贡献。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3** 全部四点的平均为 $(0+4+0+0)/4=1$，所以第零层平均为 $(1,1,1,1)$。第一层的两个单元平均分别为二与零，对应向量 $(2,2,0,0)$。极大平均即为 $(2,2,1,1)$。在水平 $\lambda=3/2$ 上，严格超过该水平的只有前两点，各概率 $1/4$，故超水平集测度为 $1/2$。原函数的 $L^1$ 范数为四点绝对值的平均，即一；弱型估计给
+$$
+ \mu\{M_1 f>3/2\}\le\frac23 .
+$$
+实际测度 $1/2$ 确实不超过这个界。首次超过阈值的单元就是前两点组成的那个单元，且该单元上平均为二，大于指定水平。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4** 将 $p_0=1,p=2,M_0=3,M_\infty=2$ 代入定理 34.2，
+$$
+ \|Tf\|_2\le2\sqrt{\frac{2}{2-1}}\,
+                     3^{1/2}2^{1/2}\|f\|_2
+ =4\sqrt3\,\|f\|_2.
+$$
+证明中对每个目标水平 $\lambda>0$，使用截断阈值 $\lambda/(2M_\infty)=\lambda/4$。低值部分的 $L^\infty$ 范数不超过 $\lambda/4$，经算子后最多为二倍，故 $|Tf_1|\le\lambda/2$，剩余超水平事件可由高值部分的弱一型控制。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5** 令 $A=\|f\|_1$。由定义及 $x^{-1}$ 的水平集结构，若 $A>0$，则
+$$
+ \mu\{Tf>\lambda\}=\min(1,A/\lambda)\le A/\lambda
+ \qquad(\lambda>0).
+$$
+若 $A=0$，则 $Tf=0$，同样成立。故算子确实具有弱 $(1,1)$ 常数一，也满足次线性，因为 $\|f+g\|_1\le\|f\|_1+\|g\|_1$ 且范数绝对齐次。但是对 $A>0$，
+$$
+ \int_0^1 Tf(x)\,dx=A\int_0^1\frac{dx}{x}=\infty,
+$$
+故没有强 $(1,1)$ 界。它也不满足定理 34.2 还要求的强 $(\infty,\infty)$ 条件，例如 $f=1$ 有界而 $Tf=x^{-1}$ 无界。定理 34.2 的结论只适用于满足两个端点假设的算子，且强型结论只在严格 $p>p_0$ 的指数上成立；本例没有否定该定理的任何前提下结论，只说明单独的弱端点控制不足以推出同一端点的强估计。
+
+</div>
+
+## 第三十五章
+
+[返回本章](35_symmetric_decreasing_rearrangement_and_polya_szego.md)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1** 原帐篷的两段导数绝对值为 $h/a,h/b$，分别作用在长度 $a,b$ 的区间，故
+$$
+ E_p=h^p(a^{1-p}+b^{1-p}).
+$$
+其正水平长度为 $(a+b)(1-t/h)$（$0<t<h$），故重排是
+$$
+ f^\#(x)=h(1-2|x|/(a+b))_+ .
+$$
+它的两侧斜率绝对值均为 $2h/(a+b)$，支撑长度为 $a+b$，所以
+$$
+ E_p^\#=2^p h^p(a+b)^{1-p}.
+$$
+当 $p>1$ 时，$x^{1-p}$ 在正半轴上严格凸。Jensen 不等式给 $a^{1-p}+b^{1-p}\ge2((a+b)/2)^{1-p}$，且等号仅在 $a=b$ 成立。若 $p=1$，二者都是 $2h$，即每座帐篷总共从零上升到 $h$ 再下降到零。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2** 单个帐篷在水平 $0<t<1$ 的超水平长度为 $2(1-t)$，两者支撑不交，总长度为 $4(1-t)$，所以
+$$
+ f^\#(x)=(1-|x|/2)_+ .
+$$
+原来四条长度为一的斜边斜率绝对值均为一，能量为四。重排后长度为四，斜率绝对值为 $1/2$，故
+$$
+ \frac{E_p^\#}{E_p}=\frac{4(1/2)^p}{4}=2^{-p}.
+$$
+与水平穿越公式一致：原来 $N(t)=4,D(t)=4$，重排后斜率为 $2/D=1/2$。对 $p>1$，这一例的能量降低严格；不是数值大小变化，而是同一水平在空间上的穿越数减小了。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3** 两函数的支撑不相交，平方距离直接等于各自平方范数相加，即
+$$
+ \|f-g\|_2^2=1^2\cdot2+3^2\cdot1=11 .
+$$
+重排后 $f^\#=\mathbf1_{(-1,1)}$，$g^\#=3\mathbf1_{(-1/2,1/2)}$。在中间长度为一的区间上差值是 $-2$，其余长为一的外层区间上差值是一，故
+$$
+ \|f^\#-g^\#\|_2^2=4\cdot1+1\cdot1=5.
+$$
+两者的平方范数仍为二及九，变化来自内积：原来内积为零，重排后内积为三。这与平方距离恒等式和定理 35.1 均相符。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4** 对 $0\le t<2$，上升区间的穿越点为 $t/2$，下降区间为 $5-t/2$，故 $d_f(t)=5-t$。对 $t\ge2$，严格超水平集为空，$d_f(t)=0$。从左极限三跳到零，正是平台的长度。对称重排是
+$$
+ f^\#(x)=
+ \begin{cases}
+ 2,& |x|\le3/2,\\
+ 5-2|x|,&3/2<|x|<5/2,\\
+ 0,& |x|\ge5/2 .
+ \end{cases}
+$$
+原函数和重排均有两段长为一、斜率绝对值二的非水平线段，因此两者的平方梯度能量均为八。水平账本中 $D(t)=1$ 对 $0<t<2$ 成立，能量亦为 $\int_0^2 4\,dt=8$。最高平台在空间中对应一段恒值区间，导数为零，并没有额外的梯度代价。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5** 代入推论 35.5 的 $L=9,p=3$，得到
+$$
+ C=\frac{9^{2/3}}2 .
+$$
+取 $f(x)=3(1-2|x|/9)_+$，其支撑长度九且最大值三。除折点外斜率绝对值为 $2/3$，能量为
+$$
+ \|f'\|_3^3=9(2/3)^3=8/3,\qquad
+ C\|f'\|_3
+ =\frac{9^{2/3}}2(8/3)^{1/3}=3.
+$$
+因此不等式的右端在这一函数上恰为左端。更小常数无法覆盖该函数，所以所给常数不是仅由估计得到的上界，而是最小普适常数。
+
+</div>
+
+## 第三十六章
+
+[返回本章](36_one_dimensional_talenti_comparison_for_dirichlet_problems.md)
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**36.1** 累计曲线 $F(x)=2x$。若 $c=4$，则 $c-F(x)=4-2x$ 关于 $x=2$ 奇对称，其平方根带符号的函数也同样奇对称，积分为零。严格递增性保证这是唯一通量常数。积分得
+$$
+ u(x)=\frac{8-|4-2x|^{3/2}}3,
+ \qquad
+ u'(x)=\operatorname{sgn}(4-2x)|4-2x|^{1/2}.
+$$
+两端 $|4-2x|$ 都等于四，所以函数值为零。通量 $|u'|u'=4-2x$ 的导数为 $-2$，满足方程。$u$ 在 $x=2$ 达到最大值 $8/3$；其导数在该点连续归零，故积分公式没有缺少连接条件。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**36.2** 由于载荷已经对称，其递减重排为 $3\mathbf1_{(0,2)}$，从而 $H(s)=3\min(s,2)$（$0\le s\le4$）。令 $r=|x|$，由命题 36.2，
+$$
+ v(x)=\begin{cases}
+ \frac92-\frac32r^2,&0\le r\le1,\\
+ 3(2-r),&1\le r\le2 .
+ \end{cases}
+$$
+在 $r=1$ 处两式值均为三，关于 $r$ 的导数均为 $-3$；通量连续，没有接合点处的额外集中载荷。两端值为零，最大值为 $9/2$。也可以由 $v(0)=\int_0^1 3r\,dr+\int_1^2 3\,dr$ 直接得到同一最大值。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**36.3** 累计载荷 $F(x)=\min(x,2)$。在线性情形 $\Psi(y)=y$，通量条件给
+$$
+ 4c=\int_0^4F(x)\,dx=2+4=6,
+ \qquad c=3/2 .
+$$
+因此 $u'(x)=3/2-x$ 对 $0<x<2$，而 $u'(x)=-1/2$ 对 $2<x<4$。积分得
+$$
+ u(x)=\begin{cases}
+ 3x/2-x^2/2,&0\le x\le2,\\
+ 2-x/2,&2\le x\le4 .
+ \end{cases}
+$$
+两段在二处值均为一且导数相同，端点归零。原解最大值点 $x=3/2$，最大值为 $9/8$。中心重排载荷为 $\mathbf1_{(-1,1)}$，其累计质量 $H(2r)=2\min(r,1)$。中心解最大值
+$$
+ v(0)=\int_0^1 r\,dr+\int_1^2 1\,dr=\frac32>\frac98 .
+$$
+该严格不等式展示了载荷中心化相较原偏置载荷所增加的峰值。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**36.4** 指数 $k=1/(p-1)=1/2$，总质量锐界为
+$$
+ \frac L2(A/2)^k=3\sqrt4=6 .
+$$
+当 $\epsilon=1/2$ 时，载荷高度 $A/(2\epsilon)=8$，累计量在中心径向变量 $r\le1/2$ 时为 $H(2r)=16r$、其余为八。由公式
+$$
+ v_\epsilon(0)=2\left(\frac{1/2}{1+1/2}+3-\frac12\right)
+ =\frac{17}3 .
+$$
+这小于六；让 $\epsilon\downarrow0$ 可使峰值越来越接近六。因这些函数本身满足原来的非负 $L^1$ 载荷条件，锐性针对整个普通可积函数类别成立，不必将点质量本身视作可积载荷。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**36.5** 写 $R=L/2$。由对称解公式和 $p=2$，
+$$
+ v(x)=\int_{|x|}^R\int_0^r f^\#(t)\,dt\,dr.
+$$
+Tonelli 定理两次交换非负积分次序得到
+$$
+ \begin{aligned}
+ \int_{-R}^{R}v(x)\,dx
+ &=2\int_0^R\int_x^R\int_0^r f^\#(t)\,dt\,dr\,dx\\
+ &=2\int_0^R r\int_0^r f^\#(t)\,dt\,dr\\
+ &=\int_0^R(R^2-t^2)f^\#(t)\,dt .
+ \end{aligned}
+$$
+这正是题设表达式。对于高度 $h$、半宽 $a$ 的块状载荷，积分为
+$$
+ h\int_0^a(R^2-t^2)\,dt
+ =h\left(\frac{L^2a}{4}-\frac{a^3}{3}\right).
+$$
+由推论 36.4 在 $q=1$ 的情形，该数也上界任何具有同一载荷分布的原 Dirichlet 解之积分。原载荷本已关于中心对称非增时，积分比较达到等号。
+
+</div>
+
+## 第三十七章
+
+[返回本章](37_convolution_rearrangement_and_oneil_inequality.md)
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**37.1** 卷积是区间 $[0,2]\cap[x-1,x]$ 的长度。因此
+$$
+ h(x)=\begin{cases}
+ x,&0\le x\le1,\\1,&1\le x\le2,\\3-x,&2\le x\le3,\\0,&\text{其他}.
+ \end{cases}
+$$
+对 $0<u<1$，超过 $u$ 的点集为 $(u,3-u)$，测度为 $3-2u$，而 $u\ge1$ 时测度为零。反演分布函数得
+$$
+ h^*(t)=\begin{cases}
+ 1,&0<t\le1,\\(3-t)/2,&1<t<3,\\0,&t\ge3.
+ \end{cases}
+$$
+中间平台的长度一对应原卷积最大值的正测度等值集。积分得总质量二，与 $|A||B|=2$ 一致。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**37.2** 最小值为 $\min(15,3t,5t)=\min(15,3t)$，即在 $t\le5$ 时为 $3t$，在 $t>5$ 时为十五。用拆分式分别检查：当 $t\le3$，第一项为 $t^2$，第二项为 $t(3-t)$，和为 $3t$；当 $3<t\le5$，第一项为 $3t$，尾项为零；当 $t>5$，第一项为十五，尾项为零。所有区间一致。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**37.3** 由有界及支撑条件有 $f^*(s)\le F1_{(0,a)}(s)$、$g^*(s)\le G1_{(0,b)}(s)$，故
+$$
+ t f^{**}(t)g^{**}(t)+\int_t^\infty f^*g^*
+ \le FG\left[\frac{\min(a,t)\min(b,t)}t+(\min(a,b)-t)_+\right].
+$$
+利用 (37.3)，方括号等于 $\min(ab,ta,tb)/t$，也就是 $\min(a,b,ab/t)$。于是得到所需界，其中前两个量来自最高可能重合长度，而最后一项来自总质量限制。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**37.4** 对 $r=4$，有 $r/(r-1)=4/3$。推论 37.3 给
+$$
+ h^*(t)\le \frac43\cdot2\cdot3\,t^{-1/4}=8t^{-1/4}.
+$$
+乘以 $t^{1/4}$ 取上确界即得弱 $L^4$ 范数不超过八。这不意味着普通 $L^4$ 范数也有限，因为仅靠这个幂律上界不能保证积分 $\int(h^*(t))^4\,dt$ 收敛。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**37.5** 由 Tonelli，$h\in L^1$ 且 $\|h\|_1=\|f\|_1\|g\|_1$，因此 $t h^{**}(t)=\int_0^t h^*(s)\,ds$ 单调趋于此值。右侧第一项乘以 $t$ 后是 $(\int_0^t f^*)(\int_0^t g^*)$，也趋向同一乘积。尾项由 $g^*$ 非增及 $t g^*(t)\le\|g\|_1$ 给出
+$$
+ 0\le t\int_t^\infty f^*(s)g^*(s)\,ds\le\|g\|_1\int_t^\infty f^*(s)\,ds\longrightarrow0 .
+$$
+故两侧的渐近极限一致。不过例 37.4 在 $t=1$ 时 $h^{**}(1)=3/4$，而右端为一，这已否定任意有限尺度上恒有等号。
+
+</div>
+
+## 第三十八章
+
+[返回本章](38_riesz_potentials_and_sharp_lorentz_endpoints.md)
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**38.1** 核的弱指数为 $r=3/(3-1)=3/2$。输出满足
+$$
+ 1/s=1/p-\alpha/d=2/3-1/3=1/3,
+$$
+故 $s=3$。推论 38.2 给 $\|I_1 f\|_{3,2}\le C\|f\|_{3/2,2}$。这里第二个指数保持二，输出空间一般不同于普通 $L^3$；有固定第一指数的 $L^{3,2}\subset L^{3,3}=L^3$ 嵌入，但 Lorentz 估计更精细。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**38.2** $r=3$，所以 $r'=3/2$；$p=6/5<3/2$ 符合要求且 $p'=6$。输出满足
+$$
+ \frac1s=\frac56+\frac13-1=\frac16,
+$$
+所以 $s=6$。公式中的常数可以取 $M(r'p'+s)=5((3/2)\cdot6+6)=75$，因此对所有 $1\le q\le\infty$ 有 $\||f|*|g|\|_{6,q}\le75\|f\|_{6/5,q}$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**38.3** 此时核为 $|x-y|^{-1}$。当 $|x|\ge2$ 且 $|y|<1$ 时，$|x-y|\le(3/2)|x|$，故 $I_1f(x)\ge(2\pi/3)|x|^{-1}$。于是
+$$
+ \int_{|x|\ge2}|I_1f(x)|^2dx
+ \ge2\pi(2\pi/3)^2\int_2^\infty \frac{dr}{r}=\infty.
+$$
+因此不属于普通 $L^2$。但命题 38.3 给 $r=2,r'=2$，$\|f\|_1=\pi$，所以 $\|I_1f\|_{2,\infty}\le2\pi^{3/2}$，弱型估计仍成立。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**38.4** 高端指数为 $p=3$。近零的 Lorentz 准范数积分等价于常数乘
+$$
+ \int^\infty u^{-\beta q}\,du.
+$$
+当 $q=2$ 时 $\beta q=3/2>1$，故属于 $L^{3,2}$；当 $q=1$ 时 $\beta q=3/4\le1$，故不属于 $L^{3,1}$。位势在小 $|x|$ 时下界包含 $\int_{2|x|}^{r_0}dr/(r(\log(e/r))^{3/4})$。换元后该积分趋于无穷，所以位势在任何足够小的原点邻域中都可以超过任意给定阈值（缩小邻域即可），不是只在原点失去有界性。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**38.5** 定义 $I_\alpha^{(\varepsilon)}f(x)=\int_{|x-y|\ge\varepsilon}|x-y|^{\alpha-d}f(y)\,dy$。非负性给 $0\le I_\alpha^{(\varepsilon)}f\le I_\alpha f$，由 (38.2) 得同一有界性；当 $\varepsilon\downarrow0$，单调收敛定理对每个 $x$ 给极限 $I_\alpha f(x)$。
+
+但是不能在 $L^{p,1}$ 单位球上得到裁剪误差的一致趋零。取 $p=d/\alpha$，
+$$
+ f_\varepsilon(y)=C\varepsilon^{-\alpha}1_{B(0,\varepsilon/2)}(y),
+ \quad C=\frac{2^\alpha}{p\omega_d^{1/p}}.
+$$
+其 Lorentz 范数为
+$$
+ \int_0^{\omega_d(\varepsilon/2)^d}C\varepsilon^{-\alpha}t^{1/p}\frac{dt}{t}
+ =C\varepsilon^{-\alpha}p(\omega_d(\varepsilon/2)^d)^{1/p}=1.
+$$
+对于 $|x|<\varepsilon/4$，整个支撑均位于 $|x-y|<3\varepsilon/4$，被裁掉的部分至少为
+$$
+ C\varepsilon^{-\alpha}(3\varepsilon/4)^{\alpha-d}
+ \omega_d(\varepsilon/2)^d
+ = C(3/4)^{\alpha-d}\omega_d\,2^{-d}>0.
+$$
+该常数与 $\varepsilon$ 无关，且下界在正测度球上成立。因此一致于单位球的本质上确界误差不会趋零。固定一个输入的收敛与一致于所有输入的算子范数收敛是不同的问题。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**39.1** 写 $h=2^{-n}$。在每个格 $[kh,(k+1)h)$ 上，平均为
+$$
+ E_nf=\frac1h\int_{kh}^{(k+1)h}x\,dx=(k+\tfrac12)h.
+$$
+单格误差积分为 $\int_{-h/2}^{h/2}|u|\,du=h^2/4$。总格数为 $1/h$，于是 $\|E_nf-f\|_1=h/4=2^{-n-2}$。同时点态误差处处不超过 $h/2$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**39.2** 每层仅含 $1/3$ 的半开格上比值为 $2^n$，其余格为零。若阈值恰为 $2^m$，严格超越首次发生在 $m+1$ 层，故超水平集正是 $I_{m+1}(1/3)$，质量为 $2^{-m-1}$。若取 $2^m\le t<2^{m+1}$，仍是同一个首次越界小格，其质量为 $2^{-m-1}$。令 $t$ 从下方趋于 $2^{m+1}$，则
+$$
+ t\mu\{M_d\sigma>t\}\longrightarrow1=\sigma(X).
+$$
+所以任何小于一的统一常数都会在某个阈值下失败。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**39.3** 令
+$$
+ f(x)=\begin{cases}2,&x=1/2,\\3,&x\ne1/2.\end{cases}
+$$
+积分此函数相对于 $\mu$ 正好给 $\nu$，所以 $f=d\nu/d\mu$。含 $1/2$ 的格子质量分别是 $\mu(I)=1+h$ 与 $\nu(I)=2+3h$，比值趋于二。对其他点，从某一层起格子不含这个原子，比值恒为三。故在本例中极限甚至处处存在。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**39.4** 在每个正质量小格上用凸函数 $|t|^p$ 的 Jensen 不等式，得
+$$
+ |E_nf|^p\le E_n|f|^p,\qquad \|E_nf\|_p\le\|f\|_p .
+$$
+引理 39.2 的集合对称差逼近也适用于 $L^p$：指标函数的误差范数为差集质量的 $1/p$ 次方，结合简单函数即可得阶梯函数在 $L^p$ 中稠密。用固定层阶梯函数 $g$ 逼近 $f$，并在足够大 $n$ 时使用 $E_ng=g$，得误差不超过 $2\|f-g\|_p$，故收敛。
+
+反例取长度测度上的 $f=\mathbf1_{[0,1/3)}$。在包含 $1/3$ 的那个二进小格内，每层左侧所占比例为 $1/3$ 或 $2/3$，因为 $2^n/3$ 的小数部分在二者之间交替。该格中平均值便是上述比例，而两侧的原函数仍分别为一和零，且两侧长度均正。故每层 $\|E_nf-f\|_\infty\ge2/3$，不收敛于零。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**39.5** 取 $\mu=\delta_0$、$\nu=\delta_{3/4}$。从第一层起，唯一的 $\mu$ 正质量小格都在左半区，完全避开 $3/4$，所以比值为零。关于 $\mu$ 几乎处处只需考察 $x=0$，而 $\nu$ 相对于 $\mu$ 为奇异测度，其绝对连续部分密度确为零，符合定理 39.4。零层 $I_0=X$ 同时包含两个原子，比值为一；只要 $\mu(X)>0$ 与 $\nu(X)>0$，就不可能让零层比值也等于零。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**40.1** 在零层，两个整体概率均为一，比值为一，故 $D_0=0$。第一层起，每个格都处于某个常密度半区，所以 $q_n=f$。于是对所有 $n\ge1$，
+$$
+ D_n=\frac34\log\frac32+\frac14\log\frac12 .
+$$
+这严格大于零，因为密度不恒为一，且 $\Phi$ 严格凸；它也恰为密度的相对熵。因此第一层之后熵不再增加。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**40.2** 第 $n$ 层点质量所在格的长度为 $2^{-n}$，概率质量为一，其余格概率质量为零。因此
+$$
+ q_n=2^n\mathbf1_{I_n(1/3)},\qquad D_n=\log 2^n=n\log2 .
+$$
+任给 $M$，选 $2^n>M$，就有 $\int_{\{q_n>M\}}q_n\,d\mu=1$，尾部预算始终不能变小，故不一致可积。虽然如此，除 $1/3$ 外，每个点最终都在该小格之外，故几乎处处极限为零。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**40.3** 第一层质量为 $(3/4,1/4)$，所以
+$$
+ D_1=\frac34\log\frac32+\frac14\log\frac12 .
+$$
+第二层以 $1/4$ 为参考质量，四个比值为 $2,1,1/2,1/2$，因此
+$$
+ D_2=\frac12\log2+\frac14\log1+\frac14\log\frac12
+     =\frac14\log2.
+$$
+第一层到第二层时，左父格的条件概率为 $(2/3,1/3)$，右父格的条件概率为 $(1/2,1/2)$；参考两个父格的条件概率也均为 $(1/2,1/2)$。故条件熵增量为
+$$
+ \frac34\left(\frac23\log\frac43+\frac13\log\frac23\right).
+$$
+展开对数可得 $D_2-D_1$ 恰为该值，非负。零层到第一层的增量就是 $D_1$。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**40.4** 由 $\log u\le u-1$ 对一切 $u>0$ 成立，取 $u=t^{p-1}$，得到
+$$
+ t\log t\le\frac{t^p-t}{p-1}.
+$$
+在 $t=0$ 按连续约定该式仍成立。密度积分为一，故
+$$
+ D_n\le\int_X\Phi(f)\,d\mu
+ =\int_X f\log f\,d\mu
+ \le\frac{\|f\|_p^p-1}{p-1}<\infty .
+$$
+第一个不等式由格内 Jensen 给出；最后右侧非负，是概率密度的 $L^p$ 范数至少为一的结果。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**40.5** 含点 $1/3$ 的小格总质量为 $2^{-n-1}+1/2$，其余格质量为 $2^{-n-1}$。所以
+$$
+ q_n=\frac12+2^{n-1}\mathbf1_{I_n(1/3)}.
+$$
+几乎处处极限为 $1/2$，只能恢复绝对连续的半份质量。离散熵为
+$$
+ \begin{aligned}
+ D_n={}&(\tfrac12+2^{-n-1})\log(\tfrac12+2^{n-1})\\
+       &+(\tfrac12-2^{-n-1})\log\tfrac12 .
+ \end{aligned}
+$$
+第一项的对数写为 $(n-1)\log2+\log(1+2^{-n})$；除以 $n$ 后其系数趋于 $1/2$，第二项除以 $n$ 趋于零。因此
+$$
+ \lim_{n\to\infty}\frac{D_n}{n}=\frac12\log2 .
+$$
+与纯点质量情形相比，熵的增长斜率恰减少一半。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**41.1** 当 $x<1$ 时输出为零；对 $1\le x\le R$，有 $Hf_R(x)=2(x^{-1/2}-x^{-1})$；对 $x>R$，有 $Hf_R(x)=2(\sqrt R-1)x^{-1}$。所以
+$$
+ \begin{aligned}
+ \|Hf_R\|_2^2
+ &=4\int_1^R(x^{-1}-2x^{-3/2}+x^{-2})\,dx
+   +4(\sqrt R-1)^2\int_R^\infty x^{-2}\,dx\\
+ &=4\bigl(\log R-2+2R^{-1/2}\bigr).
+ \end{aligned}
+$$
+又 $\|f_R\|_2^2=\log R$，从而范数比趋于 $2$，恰好达到定理 41.1 所给的上确界。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**41.2** $Hf=1$ 在 $(0,1]$ 上，$Hf=1/x$ 在 $(1,\infty)$ 上。故
+$$
+ \|f\|_{3,1}^3=\int_0^1 x\,dx=\tfrac12,\qquad
+ \|Hf\|_{3,1}^3=\tfrac12+\int_1^\infty x^{-2}\,dx=\tfrac32.
+$$
+范数比是 $3^{1/3}$，比定理 41.1 的精确算子范数 $3/(3-1-1)=3$ 小。这只是一种输入，不能用它定义算子范数的最坏常数。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**41.3** 当 $x>2$，全部输入质量都已被计入，故 $Hf(x)=1/x$。于是
+$$
+ \int_2^R |Hf(x)|^2 x\,dx=\int_2^R\frac{dx}{x}=\log(R/2).
+$$
+随着 $R\to\infty$，这个量无界，但输入的加权平方范数始终是 $\int_1^2x\,dx=3/2$。即使每个有限区间上计算所得输出有限，也不可能找到与 $R$ 无关的统一常数。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**41.4** 这个输入在原点邻域恒为零，所以权重 $x^{-2}$ 在原点不可积并不妨碍它属于加权 $L^2$。直接积分得 $\|f\|_{2,-2}^2=\int_1^\infty x^{-2}\,dx=1$。对 $x<1$，平均为零；对 $x\ge1$，$Hf(x)=1-1/x$。用 $u=1/x$ 换元给
+$$
+ \|Hf\|_{2,-2}^2=\int_1^\infty(1-1/x)^2x^{-2}\,dx
+ =\int_0^1(1-u)^2\,du=\tfrac13.
+$$
+输出输入范数之比为 $1/\sqrt3$，其平方 $1/3$ 小于最优常数 $2/3$ 的平方 $4/9$，故没有达到最优比值。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**41.5** 记 $M=b-a$。平均在 $x\le a$ 处为零，在 $a<x\le b$ 处为 $1-a/x$，在 $x>b$ 处为 $M/x$。最大值是 $M/b$。若 $\lambda\ge M/b$，超水平集为空。若 $0<\lambda<M/b$，对上升段与下降段分别解不等式，超水平集是 $(a/(1-\lambda),M/\lambda)$，所以
+$$
+ \lambda\,|\{Hf>\lambda\}|=M-\frac{a\lambda}{1-\lambda}.
+$$
+上确界为 $M=\|f\|_1$，在 $\lambda\downarrow0$ 时趋近；因 $a>0$，任意正水平的读数都严格小于 $M$，故上确界不取到。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**42.1** 无权意味着 $\beta=0$，当 $p=2$ 时 $\gamma=1/2$。尺度测度为 $\delta_1+3\delta_2+2\delta_{1/2}$，非负。由定理 42.1，
+$$
+ \|A\|=1+3\cdot 2^{-1/2}+2\cdot(1/2)^{-1/2}
+      =1+\frac7{\sqrt2}.
+$$
+利用缩放和三角不等式能得到这个上界，而定理中的长对数平台同时控制这三个固定的尺度，给出趋向相同值的范数比，所以上界是锐的。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**42.2** 写 $\gamma=(\beta+1)/p$，正核的加权尺度质量为
+$$
+ \int_1^\infty t^{-\gamma-\delta}\frac{dt}{t}.
+$$
+当 $\delta+\gamma>0$ 时，此积分等于 $1/(\delta+\gamma)$，由定理 42.1 这就是范数。当 $\delta+\gamma=0$ 时为对数发散；更小的指数和则有幂次发散，两种情形均无界。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**42.3** 由定理 42.1，所求范数是 $\int_\eta^1t^{-\gamma}\,dt/t$。若 $\beta=-1$，有 $\gamma=0$，得到 $\log(1/\eta)$；若 $\beta\ne-1$，则得到 $(\eta^{-\gamma}-1)/\gamma$。由 $\eta^{-\gamma}=\exp(-\gamma\log\eta)=1-\gamma\log\eta+o(\gamma)$，第二个结果在 $\beta\to-1$（$\gamma\to0$）时趋于 $-\log\eta$，恰与第一个相接。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**42.4** 这里的对数核为 $\delta_0-\delta_1$，对应乘子 $m(\xi)=1-e^{i\xi}$。由三角不等式 $|m|\le2$，而 $\xi=\pi$ 时 $|m(\pi)|=2$，故式（42.3）给范数恰为 $2$。总变差也等于 $2$，所以带有负项并不强制实际范数严格变小；要看乘子是否能够同相叠加。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**42.5** 令 $\tau=\log(1/\eta)$、$g=Uf$，此时 $\gamma=0$。在对数坐标下，$A_\eta$ 成为长度 $\tau$ 的向左平移平均。由 Minkowski 不等式，
+$$
+ \|UA_\eta f-g\|_p
+ \le \frac1\tau\int_{-\tau}^0 \|g(\,\cdot+u)-g\|_p\,du\longrightarrow0.
+$$
+平移的范数连续性可以先对紧支撑连续函数用一致连续性和有界支撑得到，再由这类函数在 $L^p$ 的稠密性及平移等距性推广。这证明了对每个固定输入的收敛。
+
+若 $p=2$，该平均的频域乘子为
+$$
+ m_\tau(\xi)=\frac{1-e^{-i\xi\tau}}{i\xi\tau}\quad(\xi\ne0),
+ \qquad m_\tau(0)=1.
+$$
+在 $\xi=2\pi/\tau$ 处 $m_\tau(\xi)=0$，故乘子 $m_\tau-1$ 的上确界模至少为 $1$。由式（42.3），$\|A_\eta-I\|\ge1$ 对每个 $0<\eta<1$ 成立，所以不是算子范数收敛。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+对单点闭集有 $\mu_n(\{0\})=0$、$\mu(\{0\})=1$，所以 $\limsup_n\mu_n(\{0\})\le\mu(\{0\})$，而反向严格失败。对开集 $(0,\infty)$ 有 $\mu_n((0,\infty))=1$、$\mu((0,\infty))=0$，所以 $\liminf_n\mu_n((0,\infty))\ge\mu((0,\infty))$，反向也失败。两次失败都源于零点有原子且恰在集合的边界。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+对有界连续 $f$，
+$$
+ \left|\int f\,d\mu_n-f(0)\right|
+    \le\sup_{|x|\le1/n}|f(x)-f(0)|\to0.
+$$
+故弱极限是 $\delta_0$。每个 $\mu_n$ 在零点的分布函数值为 $1/2$，而 $\delta_0$ 的分布函数在零点取 $1$。这是极限分布函数唯一的跳点，不属于第 4 条要求检查的连续点；对每个固定非零 $x$，区间最终落在它同一侧，分布函数值也确实趋于正确的 $0$ 或 $1$。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+$\int f\,d\mu_n=n^{-1}\sum_{j=1}^n f(j/n)$，这是 $[0,1]$ 上有界连续测试的右端 Riemann 和，趋于 $\int_0^1 f(x)dx$。另一方面，对 $0\le x\le1$，有 $F_n(x)=\lfloor nx\rfloor/n\to x$；当 $x<0$ 或 $x>1$ 时分布函数已分别为 $0,1$。极限均匀分布的分布函数处处连续，故这个计算也独立给出弱收敛。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+读数误差为 $n^{-2}|f(n)-f(0)|\le2\|f\|_\infty/n^2$，所以对每个有界连续测试成立。二阶矩却是 $n^{-2}n^2=1$，而 $\delta_0$ 的二阶矩为零。问题出在 $x^2$ 无界，不能从定义自动得到它的积分收敛。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+两个原子位置分别趋向 $0$ 与 $2$，所以弱极限为 $\mu=\tfrac12\delta_0+\tfrac12\delta_2$。在 $[0,2]$ 上，第一个原子总在内；第二个在偶数 $n$ 时大于 $2$，在奇数 $n$ 时位于区间内，质量便在 $1/2$ 与 $1$ 之间交替。其边界 $\{0,2\}$ 的极限质量是 $1$。而 $[1,3]$ 对足够大的 $n$ 只含第二个原子，故质量趋于 $1/2$；边界 $\{1,3\}$ 没有极限质量，正符合连续集判据。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+固定 $x$ 后，当 $n>x$ 有 $F_n(x)=0$，因此点态极限是恒零函数。它在正无穷的极限不是 $1$，不可能是概率分布函数。对任意固定 $R$，只要 $n>R$ 就在 $[-R,R]$ 外放了全部质量；任何子列也这样，所以由弱收敛序列必须一致紧，不可能有弱收敛到概率测度的子列。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+所有质量都落在 $[-1,1]$，故一致紧。偶下标使第一个原子在 $1$，奇下标在 $-1$，第二个原子都趋零。因此两个子列的弱极限分别为 $\tfrac12\delta_1+\tfrac12\delta_0$ 与 $\tfrac12\delta_{-1}+\tfrac12\delta_0$。二者不同，例如有界连续测试 $f(x)=\max(-1,\min(1,x))$ 的读数分别为 $1/2$ 与 $-1/2$，故原列没有弱极限。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+因为 $|x|^p>R^p$ 当 $|x|>R$，有 $\mu_n(|x|>R)\le M/R^p$，右侧对所有 $n$ 一起趋零，故一致紧。若子列弱收敛，固定 $L>0$，函数 $f_L(x)=\min(|x|^p,L)$ 有界且连续，故 $\int f_L\,d\mu=\lim_j\int f_L\,d\mu_{n_j}\le M$。再让 $L\uparrow\infty$ 用单调收敛，得 $\int |x|^p d\mu\le M$。这个证明只得到上界，不保证原来的矩收敛。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+测试函数同时满足 $|f(a)-f(b)|\le|a-b|$ 与 $|f(a)-f(b)|\le2$。令 $s=(a+b)/2$，取
+$$
+                 f(x)=\max(-1,\min(1,x-s)).
+$$
+它在 $[-1,1]$ 的值域内并且 $1$-Lipschitz。在 $a,b$ 处二者的未截断值关于零对称，截断后的差的模恰为 $\min(2,|a-b|)$。所以这一数就是距离，$a=b$ 时也给零。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+对每个测试函数，读数差为 $(f(n)-f(0))/n$，所以由第 4 题，
+$$
+ d_{\rm BL}(\nu_n,\delta_0)=\frac{\min(2,n)}{n}\longrightarrow0.
+$$
+那个远处原子的质量 $1/n$ 被有界测试抑住了；一阶矩用无界函数 $x$ 读它，位置 $n$ 正好补回这个因子，所以 $\int x\,d\nu_n=1$，不随弱收敛趋向零。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+分布函数在 $-1$ 从零跳到 $1/4$，在 $2$ 跳到一。因此 $Q_\mu(u)=-1$ 当 $0<u\le1/4$，其余 $Q_\mu(u)=2$。特别地，$u=1/4$ 取 $-1$，这是式（45.1）里「大于等于」的结果。由式（45.4），到 $\delta_0$ 的成本为 $\tfrac14\cdot1+\tfrac34\cdot2=7/4$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+两点权重直接收敛，所以弱极限为 $(\delta_0+\delta_1)/2$。对每个 $n$，零点的累计质量 $1/2-1/n$ 未达到 $1/2$，故 $Q_{\mu_n}(1/2)=1$；极限的累计质量恰为 $1/2$，所以 $Q_\mu(1/2)=0$。极限分位函数在该百分位向右跳，定理没有声称这里也收敛。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+在 $0\le t<1$，两个分布函数分别是 $1-p,1-q$；在其他地方二者相同。故积分给 $W_1=|p-q|$。给共同均匀变量 $U$，取 $X=\mathbf1_{\{U>1-p\}}$、$Y=\mathbf1_{\{U>1-q\}}$。两个事件嵌套，样本不同的概率正是两事件概率差的绝对值 $|p-q|$，而样本不同时距离为一。因此这组耦合达到最优值。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+共同分位将 $0$ 配 $1$、将 $2$ 配 $3$，二者各以一半概率出现，故成本为 $1$，由式（45.4）即最优值。交叉安排的成本为 $\tfrac12|0-3|+\tfrac12|2-1|=2$。边缘分布保持不变，仅改变两边样本如何配对，就改变了成本。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+均匀测度的分位函数是 $u$。对于 $\mu_n$，在每个 $( (j-1)/n,j/n]$ 上其分位函数为 $j/n$。因而
+$$
+  W_1=\sum_{j=1}^n\int_{(j-1)/n}^{j/n}(j/n-u)\,du
+     =n\cdot\frac1{2n^2}=\frac1{2n}.
+$$
+整数分割点的赋值不影响积分。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+分位函数在 $0<u\le1-n^{-p}$ 等于 $0$，其余等于 $n$。因此 $p$ 次方的积分是 $n^p n^{-p}=1$，其 $L^p$ 范数也等于一。由式（45.4），到 $\delta_0$ 的 $W_1$ 是 $n\,n^{-p}=n^{1-p}$。$p=1$ 时它保持一，$p>1$ 时它趋零，但在后一情况下 $p$ 阶尺度仍不收敛。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+在第 $j$ 个百分位区间，两分位差是 $j/n-u$。故
+$$
+ \int_0^1|Q_{\mu_n}(u)-u|^pdu
+     =n\int_0^{1/n}v^p\,dv=\frac{1}{(p+1)n^p}.
+$$
+当 $p=1$ 时即为 $1/(2n)$，与上一章的最优绝对成本一致。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+固定 $L>0$，$\min(|x|^{p+\eta},L)$ 为有界连续测试，故其在 $\mu$ 下的积分不超过 $M$。让 $L\to\infty$ 并用单调收敛，得 $\int |x|^{p+\eta}d\mu\le M$。对序列和极限的 $p$ 阶矩都可使用定理，因为更高矩有限。并且第 $n$ 项在 $R$ 外的 $p$ 阶尾矩至多为 $M R^{-\eta}$，所以式（46.2）成立、$p$ 阶矩收敛，再由定理 46.1 得共同分位的 $L^p$ 收敛。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+令 $\chi_R$ 为题中的截断函数，并取 $0\le\chi_R\le1$。则 $f\chi_R$ 有界连续，固定 $R$ 时两侧积分由弱收敛取极限。当 $R\ge1$，剩余部分 $|f|(1-\chi_R)$ 至多为 $2C|x|^p\mathbf1_{\{|x|>R\}}$。对 $\mu_n$，其积分由式（46.2）随 $R$ 一致趋零；对 $\mu$，由其 $p$ 阶矩有限亦趋零。故先令 $n\to\infty$ 再令 $R\to\infty$ 就得到所需的积分收敛。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+由定理 46.1，$p$ 阶矩收敛与弱收敛合起来给 $\|Q_{\mu_n}-Q_\mu\|_p\to0$。在单位质量区间上由 Hölder 不等式有 $\|\cdot\|_q\le\|\cdot\|_p$，所以分位也在 $L^q$ 收敛，再用 Minkowski 比较范数得 $q$ 阶矩趋于极限。反向取第 1 题的 $\mu_n$：它弱收敛到 $\delta_0$，且 $q$ 阶矩为 $n^{q-p}\to0$，但 $p$ 阶矩恒为一。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+在成功点的质量差是 $u-v$，在失败点是 $v-u$。整个空间和空集的差为零，故 $d_{\rm TV}=|u-v|$，例如取事件 $\{1\}$ 达到绝对差。若 $u\ne v$，取 $g(1)=\operatorname{sgn}(u-v)$ 与 $g(0)=-g(1)$，则期望差是 $2|u-v|$；任何 $|g|\le1$ 的期望差均不超过这个数。若 $u=v$，任一这样的 $g$ 都达界。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+两份密度在各自区间上都为一。共同部分的质量就是交集长度 $(1-|t|)_+$，故 $d_{\rm TV}=1-(1-|t|)_+=\min(1,|t|)$。当 $|t|\ge1$ 时交集没有正长度；一个事件已经能够把两份分布完全分开，更远的平移不会让概率差超过一。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+任意有界连续函数 $g$ 满足 $\int g\,d\delta_{1/n}=g(1/n)\to g(0)=\int g\,d\delta_0$，这就是弱收敛。取事件 $\{0\}$，两份概率分别为零和一，所以全变差为一。区别在于事件指示函数 $\mathbf1_{\{0\}}$ 在原点不连续，不是弱收敛要求控制的测试函数。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+在 $[0,1]$ 上少掉的质量为 $1/n$，在 $[n,n+1]$ 上多出的质量也为 $1/n$；故 $\|f_n-f\|_1=2/n$ 且全变差是 $1/n$。但目标均值为 $1/2$，而混合分布的均值为
+
+$$
+(1-1/n)\frac12+\frac1n\left(n+\frac12\right)=\frac32 .
+$$
+
+离原点很远的部分虽只有 $1/n$ 的质量，位置却是 $n$ 量级，因而贡献了不消失的均值差。全变差的测试函数上界只适用于有界函数，不能直接代入 $x$。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+先抛一枚公平硬币。一面时从 $[1/2,1]$ 均匀抽 $Z$，令 $X=Y=Z$；另一面，从 $[0,1/2]$ 和 $[1,3/2]$ 分别均匀抽 $X,Y$。每个边缘都是两个相邻半长区间的均匀混合，所以所需边缘成立。只有第一分支相等，概率为 $1/2$。另一方面，事件 $[0,1/2)$ 在两边的概率分别为 $1/2$ 与零，故任何耦合都必须至少以概率 $1/2$ 不相等；构造达界。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+此时全变差为 $|h|$。相对熵等于 $g_{1/2}(1/2+h)$，在 $h=0$ 为零，导数也为零，二阶导数为四。这个关于 $h$ 的函数为偶函数，在 $|h|<1/2$ 光滑，故
+
+$$
+D(P\|Q)=2h^2+O(h^4).
+$$
+
+因此 $D/d_{\rm TV}^2\to2$；若存在更大的普适常数，充分小的非零 $h$ 即会违反该常数的下界。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+两点间的质量差绝对值为 $1/2$，所以全变差等于 $1/2$；亲和度 $\rho=\sqrt{1\cdot(1/2)}+\sqrt{0\cdot(1/2)}=1/\sqrt2$，故 $H^2=1-1/\sqrt2$。相对熵只需积分 $P$ 支持的零点，得到 $\log(1/(1/2))=\log2$。这里 $-2\log\rho=\log2$ 恰与相对熵相等，因为 Jensen 不等式中 $Z$ 在 $P$ 下为常量。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+先在共同控制测度的乘积上展开平方根密度，由 Tonelli 得到乘积亲和度 $\rho^n$。全变差至少为 $H^2$，故下界是 $1-\rho^n$。另一方面，令 $v=d_{\rm TV}(P,Q)$，对每个坐标使用相等概率 $1-v$ 的最大耦合，并让这些耦合彼此独立。正是这种独立性使全部坐标相等的概率为 $(1-v)^n$；整向量的全变差至多是这次耦合的不相等概率。于是
+
+$$
+1-\rho^n\le d_{\rm TV}(P^{\otimes n},Q^{\otimes n})\le1-(1-v)^n .
+$$
+
+非相同分布满足 $H^2>0$，即 $\rho<1$。下界趋于一，且全变差从不超过一，故极限为一。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+记分组格子为 $A_i$。相对熵有限保证 $P\ll Q$，因此 $Q(A_i)=0$ 的格子同时没有 $P$ 质量，可以去掉。设 $t=dP/dQ$；在其他格子内，用条件概率测度 $Q(\,\cdot\mid A_i)$ 对严格凸函数 $s\mapsto s\log s$ 应用 Jensen。该格子内 $t$ 的均值为 $P(A_i)/Q(A_i)$；乘回 $Q(A_i)$ 后加总得到
+
+$$
+D(P\|Q)\ge\sum_{i:Q(A_i)>0} P(A_i)\log\frac{P(A_i)}{Q(A_i)}.
+$$
+
+右边是观察格子编号形成的两个离散分布的相对熵。每个 Jensen 差都非负，严格凸性给出达等当且仅当 $t$ 在每个 $Q$ 正质量格子内为 $Q$ 几乎处处的常量。若该格子的 $P$ 质量为零，则常量自动为零。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+全变差为 $|n^{-1}-e^{-n}|\to0$。因 $H^2\le d_{\rm TV}$，Hellinger 距离也趋零。相对熵的罕见点贡献为
+
+$$
+\frac1n\log\frac{1/n}{e^{-n}}=1-\frac{\log n}{n}\longrightarrow1 .
+$$
+
+零点的贡献为 $(1-1/n)\log[(1-1/n)/(1-e^{-n})]$，分子和分母趋于一，故这一项趋于零。相对熵总和趋于一。这个例子指出，即使两边经常给出同一个结果，也不能据此排除在极少结果上出现很大的对数比。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+在 $0<y<1$，上升段和下降段各给一个不同原像，故 $N_f(y)=2$。峰值处只有中点一个原像，零高度有两个端点原像，区间外没有原像。两个端点高度不改变积分，故变差为 $\int_0^1 2\,dy=2$，等于上升一加下降一。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+四段各给一个原像的开区间分别为 $(0,3),(1,3),(1,2),(-1,2)$。所以 $(-1,0),(0,1),(1,2),(2,3)$ 上的层数依次为 $1,2,4,2$，其余非端点高度为零。总变差积分为 $1+2+4+2=9$，直接加四段增量绝对值是 $3+2+1+3=9$。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+高度 $a_j$ 趋零，故在任一正高度只有有限多个帐篷可能有原像。除去各峰值，$N_f(y)=2\sum_j\mathbf1_{(0,a_j)}(y)$，而零高度的无穷多个原像不影响积分。由单调收敛，
+
+$$
+V(f)=2\sum_{j\ge1}a_j.
+$$
+
+所以 $a_j=1/j$ 时变差无穷，$a_j=1/j^2$ 时变差有限。逐层有限与层数函数可积不是同一条件。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+在 $[0,1/4]$ 上由 $-1$ 线性升到零，在 $[1/4,3/4]$ 上恒为零，在 $[3/4,1]$ 上由零线性升到一。这是非减连续函数，变差为二，且零高度有无穷多个原像。反例取 $f=0$ 于 $[0,1/2)$、$f=1$ 于 $[1/2,1]$；变差为一，但只有零和一两个高度有任何原像，层数函数的积分为零。漏计的是跳过的整个开区间 $(0,1)$。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+高度一只在 $x=1/3$ 取到，真实重数为一。二等分格点形如 $j/2^n$，没有一个等于 $1/3$；所有取样值都严格小于一，所以异号小段数在每层网格上都是零。这个高度是局部极大值，恰在证明剔除的可数异常集中。漏算一个高度上的一笔并不改变 Lebesgue 积分。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+当 $0<y<1$，两个原像为 $\sqrt y,-\sqrt y$，权重各为 $1+y$。故绝对值积分为
+
+$$
+\int_0^1 2(1+y)\,dy=3.
+$$
+
+有向积分中，两原像的导数符号相反而权相同，逐层互相抵消；也可看出 $g(x)f'(x)=2x(1+x^2)$ 是奇函数。因此有向积分为零。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+在导数存在且等于零的集合上，$\int |f'|\,dx=0$，不论这组点本身有多少 Lebesgue 测度，面积公式都给该组的纤维计数在几乎每层为零。不可微点由于绝对连续而组成零测集，可包含在一个 Borel 零测集内，其 $|f'|$ 积分也为零。在两种情形，画像的 $B$ 部分由非零计数组成，其余高度已落在零测的 $B^c$；所以这些像都具有零外测度。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+Cantor 函数连续非减，两端取零和一，所以有界变差且值域为 $[0,1]$。它在 Cantor 集补集的每个开区间上为常值。若某个 $y\in[0,1]$ 由补集中的一点取到，则该点所在开区间的端点属于 Cantor 集，按连续性也取到同一个 $y$；因此 Cantor 集的像仍为整个 $[0,1]$。Cantor 集本身零测，却被送成长度一的像，违反零集保零性质，故此函数不绝对连续。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+在 $[0,\pi]$ 上，每个 $0<y<c$ 有两个原像，一个在上升段，一个在下降段，都满足集合限制；其他正高度若超过 $c$ 则无贡献。用指标权带入面积公式得到 $\int_0^c 2\,dy=2c$。两段的导数符号相反不造成抵消，因为左边使用了绝对值。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+高度在 $(-1,0)$ 时只有下降段和最后一条上升段，故有向零、无向二。在 $(0,1)$ 时三段都穿过，符号为 $+,-,+$，故有向一、无向三。在 $(1,2)$ 时第一条上升和中间下降各过一次，故有向零、无向二。三段高度区间长度都为一，得到有向积分一、无向积分七。前者等于两端高度差 $1-0$，后者等于三个绝对增量之和 $2+3+2$。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+$f=g$ 的唯一跳点为 $c$，$df=dg=\delta_c$；旧值为零，新值为一。两项都用旧值得零测度，两项都用新值得 $2\delta_c$，而平均值各为 $1/2$，两项合起来恰为 $\delta_c$。真实乘积 $fg=f$，其测度为 $\delta_c$；所以旧值公式正缺一个共同跳项 $\Delta f(c)\Delta g(c)\delta_c=\delta_c$，新值公式则多算了这一项。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+离开跳点，乘积的密度为 $2f+g$。分三段得到 $4x$（$x<1$）、$4x+5$（$1<x<3/2$）、$4x+4$（$x>3/2$）。在 $x=1$，旧的乘积为 $1\cdot2$，新的为 $3\cdot3$，差为七；拆成旧值项和共同跳项就是 $1\cdot1+2\cdot2+2\cdot1=7$。在 $x=3/2$，$f=7/2$ 不跳，$g$ 下降一，故原子质量为 $-7/2$。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+$dg=\delta_s$，而在 $s$ 左侧 $f$ 已经等于一，所以 $f_-\,dg=\delta_s$。$df=\delta_r$，而 $g(r-)=0$，故 $g_-\,df=0$。两个原子分属不同位置，$\Delta f\,\Delta g=0$ 处处成立。实际乘积从 $s$ 才成为一，所以 $d(fg)=\delta_s$ 与求和一致。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+只有包含 $1/3$ 的那段的 $g$ 增量为一，其余段贡献为零。$1/3$ 在该段内的相对位置是 $\{2^n/3\}$，随 $n$ 的奇偶在 $1/3$ 和 $2/3$ 之间交替。当相对位置为 $1/3$，段中点在跳点之后，读数为一；当为 $2/3$，读数为零。因此和不收敛。左端总在跳前给零，右端总在跳后给一，这两种约定各自有稳定极限。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+在双方均取旧值的乘积公式中令 $g=f$，得
+
+$$
+d(f^2)=2 f_-\,df+\sum_x(\Delta f(x))^2\delta_x.
+$$
+
+在 $(s,t]$ 取质量并移项即为所求。给定的例子 $f(0)=f(1)=0$，唯一跳幅为 $-1$，故积分为 $-1/2$。也可直接计算：$\int_0^1 f_-(x)\,dx=\int_0^1x\,dx-\int_{1/2}^1 1\,dx=0$，而 $df$ 的原子 $-\delta_{1/2}$ 对积分贡献 $-f(1/2-)=-1/2$。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+原测度的非原子部分是 $dx$，跳点处 $f(1-)=1,f(1)=3$，故
+
+$$
+d(e^f)=e^{x+2\mathbf1_{[1,2]}(x)}\,dx+(e^3-e)\delta_1 .
+$$
+
+若按旧值导数直接乘跳幅，原子会被错算为 $2e$；若用新值，则错算为 $2e^3$。真实质量处在二者之间，来自整个值域间隙上的积分 $\int_1^3 e^u\,du=e^3-e$。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+$C$ 连续，所以 $dC$ 没有原子。代 $\Phi(u)=u^2$ 得 $d(C^2)=2C\,dC$；在 $(0,1]$ 取质量等于 $C(1)^2-C(0)^2=1$。Cantor 集的补集有全 Lebesgue 测度，$C$ 在其每个间隙恒定，所以普通导数在几乎处处为零。把 $dC$ 替换成 $C'(x)\,dx$ 会把整份奇异连续测度去掉，错得积分零。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+这份曲线只有一次从一到三的跳跃，非原子部分为零。套立方后跳幅变成 $3^3-1^3=26$，故 $d(\Phi(f))=26\delta_{1/2}$。割线斜率为 $(27-1)/(3-1)=13$，再乘原子质量 $3-1=2$ 即得二十六；它既不是立方函数在一的导数三，也不是在三的导数二十七。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+由于值域被压在零以上，两个外函数都在一个覆盖值域闭包的紧区间上光滑。用链式法则，
+
+$$
+\begin{aligned}
+d(\log f)&=f^{-1}df^c+\sum_x\log\bigl(f(x)/f(x-)\bigr)\delta_x,\\
+d(1/f)&=-f^{-2}df^c+\sum_x\bigl(1/f(x)-1/f(x-)\bigr)\delta_x.
+\end{aligned}
+$$
+
+在 $\Delta f(x)\ne0$ 的点，第二条的跳幅可约成 $-\Delta f(x)/[f(x)f(x-)]$，因此对应乘数是 $-1/[f(x)f(x-)]$，不是任一单边平方的倒数。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+若 $\Phi(v)\ne\Phi(u)$，两份割线斜率的乘积是
+
+$$
+\frac{\Psi(\Phi(v))-\Psi(\Phi(u))}{\Phi(v)-\Phi(u)}
+\frac{\Phi(v)-\Phi(u)}{v-u}
+=\frac{(\Psi\circ\Phi)(v)-(\Psi\circ\Phi)(u)}{v-u}.
+$$
+
+再乘原始跳幅 $v-u$ 即得所需增量。若 $\Phi(v)=\Phi(u)$，第一步已经没有跳幅，因此第二步的原子质量为零，不必在中间定义一个零分母的割线；直接复合的两端函数值也相等，仍为零。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+当 $x\downarrow0$ 时 $x/2\to0$，所以不存在统一正下界。若首段标签 $t>0$，则它的邻域是 $(t/2,3t/2)$，不含首段左端点 $0$。可先用 $[0,1/8]$，标签为零；剩下的 $[1/8,1]$ 平分为 $28$ 段，各长 $1/32$ 并用中点标签。后面标签的网径至少 $1/16$，每段在其标签的邻域内；第一段也合格。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+将可能非零的不同标签记为 $t_j$。选择 $\delta(t_j)=\varepsilon 2^{-j-2}/(1+|f(t_j)|)$，其他点任选正网径。对任一细分，以 $t_j$ 为标签的所有区间位于长 $2\delta(t_j)$ 的邻域内，且内部不相交，因此它们的和的绝对值总贡献不超过 $2|f(t_j)|\delta(t_j)\le \varepsilon 2^{-j-1}$。对 $j$ 求和小于 $\varepsilon$，便得到可积与积分零。任意多个标签的高度都已各自进入预算，并没有用 $\sup|f|$。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+记 $I_f,I_g$ 为积分，取使各自的和误差小于 $\varepsilon$ 的网径，按二者最小值选同一个细分 $P$。每段长度非负且 $f(t_j)\le g(t_j)$，所以 $S(f,P)\le S(g,P)$。于是 $I_f<S(f,P)+\varepsilon\le S(g,P)+\varepsilon<I_g+2\varepsilon$。令 $\varepsilon\downarrow0$ 即得。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+对 $[a,c]$ 上的限制，将 $f(c)$ 改成 $A$ 只改了一点；差函数的 HK 积分为零，所以左段积分是 $A(c-a)$。同理右段积分是 $B(b-c)$。按 53.3，两段在 $c$ 精确拼接，整段积分为 $A(c-a)+B(b-c)$，不依赖指定的 $f(c)$。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+固定 $x>0$ 后，当 $n>1/x$，$f_n(x)=0$；在 $x=0$ 时一直为零。因此点态极限是零，积分为零。但每个 $f_n$ 都是常值乘区间指示函数，改有限点不影响其积分，故 $\int_0^1 f_n\,d_{\mathrm{HK}}x=n\cdot(1/n)=1$。越来越窄的区间携带同样的面积；逐点极限看不到它。若想交换极限与积分，还要另有控制。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+$F$ 连续且在 $(0,1)$ 上可微，$F'(x)=1/(2\sqrt x)$。零点的无穷斜率不需要填入函数值，54.1 允许那里任给有限值，积分是 $F(1)-F(0)=1$。Lebesgue 积分由极限得到 $\lim_{d\downarrow0}\int_d^1 dx/(2\sqrt x)=\lim_{d\downarrow0}(1-\sqrt d)=1$，或者直接用非负单调收敛。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+零点差商满足 $|F(x)/x|\le x^\beta\to0$，因此 $F'(0)=0$。$x>0$ 时
+
+$$
+F'(x)=(1+\beta)x^\beta\sin(x^{-\gamma})-\gamma x^{\beta-\gamma}\cos(x^{-\gamma}).
+$$
+
+第一项绝对可积。第二项的绝对值积分由 $t=x^{-\gamma}$ 化为 $\int_1^\infty t^{-(\beta+1)/\gamma}|\cos t|\,dt$。指数大于一时以 $t^{-(\beta+1)/\gamma}$ 比较便收敛；指数不大于一时，在每段 $[2\pi k-\pi/3,2\pi k+\pi/3]$，$|\cos t|\ge1/2$，下界是一项常数乘 $k^{-(\beta+1)/\gamma}$，级数发散。绝对可积的第一项不可能将这个非绝对可积项变成绝对可积。无论哪种情况，54.1 给 $\int F'\,d_{\mathrm{HK}}x=\sin1$。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+每个半开区间长度为 $2^{-n-1}$，其 Lebesgue 积分等于 $2^n2^{-n-1}=1/2$。所有区间贡献相加，积分为无穷。如果 HK 积分有限，则 54.3 会推出 Lebesgue 积分也有限，矛盾。也可以对任意有限个区间用截断的阶梯函数，得到 HK 积分至少为所有整数 $N$ 的 $N/2$，因而不可能有限。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+取 $f(x)=0$ 处处成立。因为 Cantor 集的 Lebesgue 测度为零，阶梯函数在其补集上局部常值，所以 $C'=f$ 几乎处处。但是 $\int f\,d_{\mathrm{HK}}x=0$，而 $C(1)-C(0)=1$。可数点可为每个标签分别预留一个可加的绝对误差预算；把“可数”换成任意零测集时，这个逐标签论证没有给出新结论，本例也证明不能直接改条件。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+用 $t=1/x$，对 $x>0$ 令
+
+$$
+F(x)=\int_{1/x}^\infty\frac{\sin t}{t}\,dt,\qquad F(0)=0.
+$$
+
+对 $\int_M^R \sin t/t\,dt$ 分部积分，边界项为 $[-\cos t/t]_M^R$，余项绝对值不超过 $\int_M^\infty t^{-2}dt=1/M$。所以尾积分存在，且 $F(x)=O(x)$，在零点连续。在正半轴，改变积分下限并用链式法则得 $F'(x)=\sin(1/x)/x$。故 54.1 给出
+
+$$
+\int_0^1 f\,d_{\mathrm{HK}}x=F(1)=\int_1^\infty\frac{\sin t}{t}\,dt.
+$$
+
+绝对值积分换元后是 $\int_1^\infty |\sin t|\,dt/t$；在每个 $2\pi k+\pi/2$ 周围固定宽度的小区间上，$|\sin t|\ge1/2$，贡献下界为常数乘 $1/k$，故发散。
+
+</div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+取相交点 $z\in I\cap J$ 和 $I$ 中心 $c$。任意 $y\in J$ 有 $|y-c|\le|y-z|+|z-c|\le |J|+|I|/2\le(a+1/2)|I|$，所以 $y\in(1+2a)I$。例如 $I=[-1/2,1/2]$，$J=[1/2-\eta,1/2-\eta+a]$；$0<\eta<\min(1,a)$ 时两者相交且右端离中心为 $a+1/2-\eta$。令 $\eta\downarrow0$，放大倍数确实可趋近 $1+2a$。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+可以先取长度为二的 $[3,5]$，删去 $[4,6]$，然后取长度一的 $[-1,0]$，删去共享端点的 $[0,1]$。选中区间互不相交，长度和为三。原并集为 $[-1,1]\cup[3,6]$，长度为五；三倍估计给上界九，确实覆盖但比较宽松。有限选择定理只要求上界成立，不要求贪心选择使界最紧。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+每个正长度区间内部至少有一个有理数。预先枚举全体有理数，从每个区间选其内部第一个有理数；因区间两两不交，这些有理数互不相同，故族至多可数。有限子族的长度和等于它的并集测度，且不超过 $|O|$。对越来越大的有限子族取上确界，即 $\sum_j|I_j|\le|O|$。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+两个闭区间的并是 $[-1,1]$，所以普通覆盖成立。它们在 $[-1/2,1/2]$ 重叠，不交子族最多含一个，而任意一条都留下长度 $1/2$ 的区间没有覆盖。只有两个固定长度的候选，无法给每个点长度任意小的见证区间，所以 55.2 的精细条件失败。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+由外正则性取开集 $O\supset E$ 且 $|O|<|E|+\varepsilon$。对于每个 $x\in E$，因 $O$ 开，$x$ 到其补集有正距离；从精细族中取长度比这个距离更小的含 $x$ 区间，整个区间便包含在 $O$。因此限制到 $O$ 内的候选仍精细。55.2 给不交区间族 $I_j$ 几乎覆盖 $E$ 且总长度不超过 $|O|$。若族无限，取有限前缀使 $\sum_{j>N}|I_j|<\varepsilon$，遗漏测度也小于 $\varepsilon$；有限停止时直接取全族即可。
+
+</div>
+
+## 第五十六章
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+当 $x\in[0,1]$ 内部，可取区间完全落在支撑内，得到一；端点可通过略微向外延长使平均任意接近一。对 $x>1$，一个可能有正积分的区间 $(a,b)$ 必有 $a<1,b>x$。当 $a\le0$，分子至多一而长度至少 $x$；当 $0<a<1$，平均小于等于 $(1-a)/(x-a)$。因为 $x\ge1$，$x(1-a)\le x-a$，故这个比值不超过 $1/x$。取 $a\to0$、$b\downarrow x$ 可逼近这个界。反射给 $x<0$ 时 $Mf(x)=1/(1-x)$。对 $0<\alpha<1$，超水平集是 $(1-1/\alpha,1/\alpha)$，长度 $2/\alpha-1$。于是 $\alpha|\{Mf>\alpha\}|/\|f\|_1=2-\alpha$，令 $\alpha\downarrow0$ 就得统一弱常数至少二。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+有理数在实线稠密，但可数，因此对每个有限区间 $I$，$|I\cap E|=0$，密度比恒为零。无理点处 $\mathbf1_E(x)=0$，局部绝对偏差积分也为零，都是 Lebesgue 点。有理点处函数值为一，却在几乎整个区间上取零，平均绝对偏差恒为一，因此恰好是坏点。坏点稠密但测度为零。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+在 Lebesgue 点 $x$，对 $h>0$ 有
+
+$$
+\left|\frac{F(x+h)-F(x)}h-f(x)\right|
+\le\frac1h\int_x^{x+h}|f(t)-f(x)|\,dt\to0.
+$$
+
+左侧差商用 $[x-h,x]$ 的平均同理，所以可微且导数为 $f(x)$。若有限个不重叠区间 $(a_j,b_j)$ 的长度和小于 $\delta$，则 $\sum_j|F(b_j)-F(a_j)|\le\int_{\cup_j(a_j,b_j)}|f|$。给定 $\varepsilon$，先选 $M$ 使 $\int_{\{|f|>M\}}|f|<\varepsilon/2$，然后取 $\delta<\varepsilon/(2M)$（选 $M>0$）。积分的有界部分不超过 $M\delta$，故总和小于 $\varepsilon$，即绝对连续性。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+$\int_{\mathbb R}|f|=2\int_0^1 x^{-1/2}dx=4$。当 $0<r<1$，对称平均为
+
+$$
+\frac1{2r}\int_{-r}^r f(x)\,dx
+=\frac{4\sqrt r}{2r}=\frac2{\sqrt r}\longrightarrow+\infty.
+$$
+
+这当然不趋于规定的 $f(0)=0$，但 Lebesgue 微分定理不声称每一点都是 Lebesgue 点；一个零测的例外集足够容纳零点这样的坏点。改变在这个点的有限值也不会改变区间积分。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+对 $0<r<1$，正负两半的积分相消，故 $(2r)^{-1}\int_{-r}^rf=0$，恰好等于 $f(0)$。但 $|f(t)-f(0)|=1$ 在该区间除零点外处处成立，平均绝对偏差为一。同时 $(1/r)\int_0^r f=1$，与零点值不同。因此对称带符号平均单项测试可以掩盖正负误差的相消，既不能推出平均绝对振荡为零，也不能推出所有含该点的缩小区间的平均一致。
+
+</div>
+
+## 第五十七章
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+每个点只落入一组两两不交集合中的至多一个，故对任意不交族，先按点求重量再按集合求和给同一个数。因 $X$ 有限，不交正集合也至多有有限个。于是 $\mu_0$ 是前测度。任意覆盖 $E\subset\bigcup_j A_j$ 都至少数到 $E$ 内的每个点一次，故 $\sum_j\mu_0(A_j)\ge\sum_{x\in E}w_x$；用 $E$ 自身覆盖达到该下界，所以 $\mu^*(E)=\mu_0(E)$。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+若 $E_i$ 可由代数集合近似，给有限并的误差预算 $\varepsilon$，分别选 $A_i\in\mathcal A$ 使 $\rho(E_i\triangle A_i)<\varepsilon/m$（$1\le i\le m$）。则
+
+$$
+\left(\bigcup_{i=1}^mE_i\right)\triangle
+\left(\bigcup_{i=1}^m A_i\right)
+\subset\bigcup_{i=1}^m(E_i\triangle A_i),
+$$
+
+故误差小于 $\varepsilon$。对可数并 $E=\bigcup_{i\ge1}E_i$，由 $\rho$ 有限及有限并递增到 $E$，选 $m$ 使遗漏部分测度小于 $\varepsilon/2$，再将有限并的近似误差压到 $\varepsilon/2$。总误差小于 $\varepsilon$，得到可数并封闭性。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+有限个不交集合若全都有限，并仍有限、各重量为零；若包含一个余有限集合，其余不交集合只能是有限集，并集仍余有限、总重量为一。因此有限可加。但 $\mathbb N=\bigcup_{j\ge1}\{j\}$ 为不交可数并，左侧重量一、右侧重量和为零，违反前测度条件。用这组单点集覆盖 $X$，外测度上界为零，故 $\mu^*(X)=0\ne\mu_0(X)=1$。失效的是 57.1 从覆盖的 不交化 推出原测度不超过覆盖代价的步骤，因为原赋值不能对可数不交并使用可加性。
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+设 $\nu(E)=0$ 当 $E$ 可数、$\nu(E)=\infty$ 当 $E$ 不可数。对两两不交的可数族，若每个集合可数，其并也可数，两边都是零；若至少一个不可数，其并不可数，两边都是无穷。因此 $\nu$ 可数可加。另一种测度令所有非空集值为无穷，显然也可数可加。二分代数的每个非空集合含正长度小区间，都是不可数，故两种测度在那里相同。对固定点 $x$，取每级包含 $x$ 的半开网格区间，它们嵌套、长度趋零，交恰为 $\{x\}$，所以单点可由可数代数集交生成。两种测度对它的值不同，扩张不唯一。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+设 $N$ 是完整 Carathéodory 可测集族中的零测集，$B\subset N$。外测度单调性给 $\mu^*(B)=0$。对任意 $T$，$\mu^*(T\cap B)=0$，且由单调性与次可加性 $\mu^*(T)=\mu^*(T\setminus B)$，于是 $B$ 满足 Carathéodory 可测等式且测度零。这证明完备。若预先把定义域限制为 Borel 集，零测集的任意子集未必是 Borel 集：例如 Cantor 集有连续统多点、子集数量严格超过全部 Borel 集的数量，所以它有非 Borel 子集。限制测度不一定已包含这些集合，须另做完备化。
+
+</div>
+
+## 第五十八章
+
+<div data-mb-solution="ch58-ex01-answer" data-mb-for="ch58-ex01">
+
+独立性给 $P(x_1=x_3=1)=q_1q_3=2/9$。在两位边缘表中，将 $p_2(1,x_2)$ 对第二位求和得到 $q_1((1-q_2)+q_2)=1/3$；在三位表中又多一个 $(1-q_3)+q_3=1$，故求得相同的 $1/3$。同一个柱集由不同长度的有限表计算，确实不改变概率。
+
+</div>
+
+<div data-mb-solution="ch58-ex02-answer" data-mb-for="ch58-ex02">
+
+前 $n$ 位全零的概率为 $\prod_{j=1}^n(1-q_j)$，这些事件递减到全零无限序列，由概率的从上连续性得极限乘积。各 $q_j<1$ 时且任何有限因子非零，取对数可见乘积严格正当且仅当 $\sum_j-\log(1-q_j)<\infty$。由于 $-\log(1-q)\ge q$ 对 $0\le q<1$ 成立，后者推出 $\sum q_j<\infty$。反过来若 $\sum q_j<\infty$，则 $q_j\to0$，故充分靠后的项都满足 $-\log(1-q_j)\le2q_j$；有限前缀有限，因此对数和有限。若某个 $q_j=1$，对应因子为零，全零序列概率一定为零，无论其余参数之和是否有限。
+
+</div>
+
+<div data-mb-solution="ch58-ex03-answer" data-mb-for="ch58-ex03">
+
+在新添一位的表中，全零字只有延伸为全零时具有非零质量 $1-p$；全一字也只有延伸为全一时具有非零质量 $p$；其它前缀的所有延伸质量为零。因此逐个边缘求和与上一层表一致，扩张定理给出唯一概率。对每个 $n$，前 $n$ 位全相同的事件概率一，交仍概率一，所以整条序列几乎必然是两个常值序列之一。对第一、二位，$P(x_1=x_2=1)=p$，而边缘概率乘积为 $p^2$；$0<p<1$ 时不相等，故并不独立。
+
+</div>
+
+<div data-mb-solution="ch58-ex04-answer" data-mb-for="ch58-ex04">
+
+同一个事件 $x_1=0$ 若由第一张表计算，应有概率 $1/2$；若由第二张表求边缘，则为 $p_2(0,0)+p_2(0,1)=1+0=1$。边缘一致性等式 $p_1(0)=\sum_{e\in\{0,1\}}p_2(0,e)$ 直接失败。即使两张表各自都是归一化的非负概率，也不能让同一个柱集拥有两个不同的概率。
+
+</div>
+
+<div data-mb-solution="ch58-ex05-answer" data-mb-for="ch58-ex05">
+
+二进制表示的歧义只出现在某一位之后全零或全一的情形：若两条序列在第一个不同位置发生差，后续所有较小位的和要恰好填平该位，便迫使一条尾部全一、另一条全零。这样的尾部类型由一个有限前缀决定，至多可数。每条给定序列的概率为 $\lim_n2^{-n}=0$，故歧义序列集合概率零。
+
+区间 $[1/4,3/4)$ 由两个长度 $1/4$ 的二分网格区间组成，每个概率 $1/4$，故所求是 $1/2$。对 $1/3$ 令 $k_n=\lfloor2^n/3\rfloor$，用前 $k_n$ 个二分网格区间与前 $k_n+1$ 个网格区间包夹事件 $Z\le1/3$，得到
+
+$$
+k_n/2^n\le P(Z\le1/3)\le(k_n+1)/2^n.
+$$
+
+两端都趋 $1/3$，故第二个所求概率为 $1/3$。
+
+</div>
+
+## 第五十九章
+
+<div data-mb-solution="ch59-ex01-answer" data-mb-for="ch59-ex01">
+
+**解答。** 若 $E\triangle A\subset N$，其中 $A,N\in\mathcal A$ 且 $\mu(N)=0$，则 $A_-=A\setminus N\subset E\subset A\cup N=A_+$，并且 $A_+\setminus A_-\subset N$，故差的测度为零。反向若有夹层，则 $E\triangle A_-=E\setminus A_-\subset A_+\setminus A_-$，为对称差形式。任意扩张原测度的完备测度空间都必须包含 $A_-,A_+$ 以及两者之差的所有子集，所以必包含 $E$。又 $\mu(A_+)=\mu(A_-)$，由单调性，扩张测度在 $E$ 上只能等于 $\mu(A_-)$。这种夹逼对于两端测度为无穷也成立，因为至少内层测度已为无穷。
+
+</div>
+
+<div data-mb-solution="ch59-ex02-answer" data-mb-for="ch59-ex02">
+
+**解答。** 由定义取原可测代表 $B_i$ 与零集 $N_i$，使 $E_i\triangle B_i\subset N_i$。令 $N=\bigcup_jN_j$，它仍为原可测零集。取 $A_i=B_i\setminus N$，则在 $N$ 外 $A_i$ 与 $E_i$ 完全相同，而 $A_i$ 在 $N$ 内均为空，故 $A_i$ 两两不交。并且 $E_i\triangle A_i\subset N$，故 $\bar\mu(E_i)=\mu(A_i)$。由于 $(\bigcup_i E_i)\triangle(\bigcup_i A_i)\subset N$，得到
+
+$$
+\bar\mu\Big(\bigcup_i E_i\Big)
+=\mu\Big(\bigcup_i A_i\Big)=\sum_i\mu(A_i)=\sum_i\bar\mu(E_i).
+$$
+
+这也说明若直接使用任选代表而未清理共同零集，可能无法保证它们两两不交。
+
+</div>
+
+<div data-mb-solution="ch59-ex03-answer" data-mb-for="ch59-ex03">
+
+**解答。** 由 $\nu$ 的 $\sigma$ 有限性，存在 $Y_j\in\mathcal B$ 满足 $\nu(Y_j)<\infty$ 且 $Y=\bigcup_j Y_j$。每个矩形 $N\times Y_j$ 的测度为 $\mu(N)\nu(Y_j)=0$，其中第二因子测度是有限实数。由可数次可加性，
+
+$$
+(\mu\otimes\nu)(N\times Y)
+=(\mu\otimes\nu)\Big(\bigcup_jN\times Y_j\Big)
+\le\sum_j0=0.
+$$
+
+因此结论不依赖直接计算形式上的 $0\cdot\infty$。
+
+</div>
+
+<div data-mb-solution="ch59-ex04-answer" data-mb-for="ch59-ex04">
+
+**解答。** 对任意完备因子可测的 $A',B'$，选择原域代表 $A,B$ 与零集 $N,M$，使 $A'\triangle A\subset N$、$B'\triangle B\subset M$。矩形之差包含于 $(N\times Y)\cup(X\times M)$，由上一题它是原乘积可测零集。因此完备原乘积测度在 $A'\times B'$ 上取值为原矩形 $A\times B$ 的测度，即 $\bar\mu(A')\bar\nu(B')$（零乘无穷按零约定）。这正是完备因子乘积定义的矩形值。两测度均定义于 $\overline{\mathcal A}\otimes\overline{\mathcal B}$；由于原因子的有限测度集合可数覆盖各自空间，有限测度矩形可数覆盖整个乘积。在每个有限矩形的限制上应用 $\pi$–$\lambda$ 唯一性，再由可数覆盖恢复全空间，便得到两测度在全部生成的 $\sigma$ 代数上一致。
+
+</div>
+
+<div data-mb-solution="ch59-ex05-answer" data-mb-for="ch59-ex05">
+
+**解答。** 选择非 Lebesgue 可测集 $S\subset[0,1]$，令 $E=\{0\}\times S$。原乘积可测零集 $\{0\}\times[0,1]$ 包含 $E$，故 $E$ 在完备乘积内可测且零测。若 $E\in\mathcal L\otimes\mathcal L$，则其固定横坐标 $x=0$ 的竖直截面 $E_0$ 应属于 $\mathcal L$（矩形的截面可测，此性质对生成的 $\sigma$ 代数保持）。但是 $E_0=S$ 不可测，矛盾。这说明两个因子完备并不足以保证原乘积完备。
+
+</div>
+
+## 第六十章
+
+<div data-mb-solution="ch60-ex01-answer" data-mb-for="ch60-ex01">
+
+**解答。** 对完备可测 $f$ 与每个有理数 $q$，用完备化的定义选取 $A_q,N_q\in\mathcal D$，满足 $\lambda(N_q)=0$ 且 $\{f>q\}\triangle A_q\subset N_q$。记 $N=\bigcup_{q\in\mathbb Q}N_q$，则 $N$ 是原域可测零集。令 $g(z)=\sup\{q:z\in A_q\}$，约定空集上确界为 $-\infty$。因为 $\{g>r\}=\bigcup_{q>r,\ q\in\mathbb Q}A_q$，$g$ 原域可测。对 $z\notin N$，其有理数集合正是 $\{q\in\mathbb Q:q<f(z)\}$，上确界等于 $f(z)$，包括正、负无穷的情形。因此 $g=f$ 在 $N$ 外，并没有要求原来的各水平集属于 $\mathcal D$。
+
+</div>
+
+<div data-mb-solution="ch60-ex02-answer" data-mb-for="ch60-ex02">
+
+**解答。** 由原乘积可测集合的截面性质，$N_x\in\mathcal B$ 对每个 $x$ 成立。原域 Tonelli 给 $x\mapsto\nu(N_x)$ 为 $\mathcal A$ 可测的非负函数，且
+
+$$
+\int_X\nu(N_x)\,d\mu(x)=\lambda(N)=0.
+$$
+
+因此 $A_0=\{x:\nu(N_x)>0\}$ 是原域内的零测集合。若 $x\notin A_0$，则 $\nu(N_x)=0$。对 $N_x$ 的任意子集，都必属于 $\bar{\mathcal B}$ 且为零测；只有 $\mathcal B$ 本来完备时，才能断言它必属于 $\mathcal B$。
+
+</div>
+
+<div data-mb-solution="ch60-ex03-answer" data-mb-for="ch60-ex03">
+
+**解答。** 取 $f$ 的原乘积可测代表 $g$，两者只在原乘积零集 $N$ 内可能不同。由于 $f$ 绝对可积，$g$ 也绝对可积；若在零集上有无穷值，可将原可测的这些点统统置零。对 $|g|$ 应用 Tonelli 得
+
+$$
+\int_X\left(\int_Y|g_x|\,d\nu\right)d\mu
+=\int |g|\,d\lambda=\int|f|\,d\bar\lambda<\infty.
+$$
+
+故另有一个 $\mathcal A$ 可测零集 $B_0$，使 $g_x$ 在其外绝对可积。上一题还给 $A_0$，保证 $N_x$ 在其外为零测。于是在 $A_0\cup B_0$ 之外，$f_x$ 对 $\bar{\mathcal B}$ 可测且绝对可积，并且其积分等于 $\int g_x\,d\nu$。该积分具有 $\mathcal A$ 可测的可积版本（把原域的异常截面置零），故以此版本作外层积分，由对 $g$ 的正负部逐项应用 Tonelli 得 $\int f\,d\bar\lambda=\int_X(\int_Y f_x\,d\bar\nu)\,d\bar\mu$。交换因子同理。
+
+</div>
+
+<div data-mb-solution="ch60-ex04-answer" data-mb-for="ch60-ex04">
+
+**解答。** 当固定 $x=0$，竖直截面 $E_x=S$ 不可测；当 $x\ne0$，为空集，测度零。固定纵坐标 $y$ 时，水平截面若 $y\in S$ 则为 $\{0\}$，否则为空集，均可测且测度零。因此对 $1_E$ 先积分 $y$ 时，截面积分在 $[0,1]\setminus\{0\}$ 恒零，取全域零函数为可测版本。先积分 $x$ 则每个截面积分都为零。两种累次积分与整体积分均为零；无须为不可测的特殊截面赋一个虚构的积分值。
+
+</div>
+
+<div data-mb-solution="ch60-ex05-answer" data-mb-for="ch60-ex05">
+
+**解答。** 固定 $x$ 后截面为 $\{x\}$ 或空集，固定 $y$ 也同理。定义 $d(x)=(x,x)$，它对原乘积 $\mathcal L\otimes\mathcal L$ 可测，因为矩形 $A\times B$ 的逆像是 $A\cap B\in\mathcal L$，且逆像保持取补和可数并。若 $F$ 属于原乘积族，则 $d^{-1}(F)=S$ 必可测，矛盾。另一方面主对角线 $\Delta$ 为原乘积可测零集（可用截面公式或逐级小方格覆盖验证），$F\subset\Delta$，所以必在原乘积完备化内，测度为零。全截面可测在此不足以推出未完备的乘积可测性。
+
+</div>
+
+## 第六十一章
+
+<div data-mb-solution="ch61-ex01-answer" data-mb-for="ch61-ex01">
+
+**解答。** 因 $\|f_n\|_\infty=1/n\to0$，对任意固定阈值 $\eta>0$，足够晚时异常集为空，所以在全空间依测度趋于零。若 $M\ge1$，每个高度尾 $\int_{\{|f_n|>M\}}|f_n|$ 都为零，故一致可积。对固定 $k$，当 $n>k$ 时
+
+$$
+\int_{(k,\infty)}|f_n|=\frac{n-k}{n}\longrightarrow1.
+$$
+
+故空间尾的上确界为一，不具积分紧性。而各个范数 $\|f_n\|_1=1$，所以不在 $L^1$ 中收敛到零。其失败不是高峰造成，而是质量分散到越来越长的区域。
+
+</div>
+
+<div data-mb-solution="ch61-ex02-answer" data-mb-for="ch61-ex02">
+
+**解答。** 对任意 $\eta>0$，当 $n>\eta$ 时异常集 $(0,1/n)$ 的测度为 $1/n\to0$，故全局依测度趋于零。所有函数均支撑于 $[0,1]$，所以从 $k=1$ 起空间尾为零，具有积分紧性。可是对任意 $M$，取整数 $n>M$，就有 $\int_{\{|f_n|>M\}}|f_n|=1$，故不一致可积。各函数的 $L^1$ 范数仍为一，不在积分范数下趋零。这次失败的是质量集中到越来越窄的高峰，而不是上一题的逃逸或分散。
+
+</div>
+
+<div data-mb-solution="ch61-ex03-answer" data-mb-for="ch61-ex03">
+
+**解答。** 取 $k$ 使 $\rho(k)<1$，取 $M$ 使 $\tau(M)<1$。将 $E_k$ 内按 $|f|\le M$ 或 $|f|>M$ 分开，得到
+
+$$
+\int_X|f|\le M\mu(E_k)+\tau(M)+\rho(k)<M\mu(E_k)+2.
+$$
+
+故所有成员的范数有共同上界。对任意 $\epsilon>0$，先选 $M>0$ 使 $\tau(M)<\epsilon/2$，再令 $\delta=\epsilon/(2M)$，则 $\mu(A)<\delta$ 时
+
+$$
+\int_A|f|\le M\mu(A)+\tau(M)<\epsilon.
+$$
+
+反向若范数共同界为 $C$，则 $\mu(\{|f|>M\})\le C/M$。共享的小集估计意味着这些集合的积分尾统一趋零，故得高度一致可积。然而两个条件不保证空间尾；取上一题 $n^{-1}1_{[0,n]}$ 就是反例。
+
+</div>
+
+<div data-mb-solution="ch61-ex04-answer" data-mb-for="ch61-ex04">
+
+**解答。** 固定 $m>k$，由于 $f_n$ 在 $E_m$ 上的有限测度 Vitali 结论已经给 $\|f_n-f\|_{L^1(E_m)}\to0$，故
+
+$$
+\left|\int_{E_m\setminus E_k}|f_n|-\int_{E_m\setminus E_k}|f|\right|
+\le\int_{E_m}|f_n-f|\longrightarrow0.
+$$
+
+而第一项积分不超过 $\rho(k)$。取极限得到 $\int_{E_m\setminus E_k}|f|\le\rho(k)$ 对每个 $m>k$ 成立。集合 $E_m\setminus E_k$ 递增到 $X\setminus E_k$，对非负函数 $|f|$ 使用单调收敛即可得 $\int_{X\setminus E_k}|f|\le\rho(k)$。单调收敛允许整体积分起初为无穷；这里所得有限上界才保证全局可积的一部分，而不先假设它。
+
+</div>
+
+<div data-mb-solution="ch61-ex05-answer" data-mb-for="ch61-ex05">
+
+**解答。** 设原穷尽为 $E_k$、新穷尽为 $G_m$。给定 $\epsilon>0$，先取 $k$ 使 $\sup_f\int_{X\setminus E_k}|f|<\epsilon/2$。高度一致可积给共同小集估计：存在 $\delta>0$，$\mu(A)<\delta$ 时 $\sup_f\int_A|f|<\epsilon/2$。因 $\mu(E_k)<\infty$ 且 $G_m\uparrow X$，由测度从上连续性，$\mu(E_k\setminus G_m)\to0$。选大 $m$ 使该测度小于 $\delta$，则
+
+$$
+\int_{X\setminus G_m}|f|
+\le\int_{X\setminus E_k}|f|+\int_{E_k\setminus G_m}|f|<\epsilon.
+$$
+
+所有后续 $m$ 同样适用，故新穷尽的积分尾也统一趋零。高度一致可积本身不涉及穷尽，当然保持。
+
+</div>
+
+## 第六十二章
+
+<div data-mb-solution="ch62-ex01-answer" data-mb-for="ch62-ex01">
+
+**解答。** 对 $m\ge k$，若 $h\in L^\infty(E_k)$，将其延零到 $E_m$ 得一个有界测试。因为同一对子列在 $E_k,E_m$ 上分别弱收敛，故 $\int_{E_k}h u_k=\int_{E_k}h u_m$。取 $h=\operatorname{sgn}(u_k-u_m)$，得 $\int_{E_k}|u_k-u_m|=0$，所以相容至几乎处处。取 $E_0=\varnothing$，定义 $u|_{E_j\setminus E_{j-1}}=u_j$。这个逐层拼接可测。在任给 $E_k$ 内只有有限多个层 $j\le k$，每层上的 $u_j$ 均几乎处处等于 $u_k$ 的限制，由有限零集的并仍为零集，$u=u_k$ 在 $E_k$ 几乎处处成立。
+
+</div>
+
+<div data-mb-solution="ch62-ex02-answer" data-mb-for="ch62-ex02">
+
+**解答。** 对 $m>k$，取局部有界测试 $h=\operatorname{sgn}(u)1_{E_m\setminus E_k}$ 于 $E_m$ 上。由局部弱收敛，
+
+$$
+\int_{E_m\setminus E_k}|u|
+=\lim_n\int_{E_m\setminus E_k}\operatorname{sgn}(u)g_n
+\le\rho(k).
+$$
+
+单调收敛使左边随 $m\to\infty$ 趋于全外尾，故 $\int_{X\setminus E_k}|u|\le\rho(k)$。对于 $h\in L^\infty(X)$，局部部分积分在 $E_k$ 上趋于零；外部差满足
+
+$$
+\left|\int_{X\setminus E_k}(g_n-u)h\right|
+\le\|h\|_\infty\left(\int_{X\setminus E_k}|g_n|+\int_{X\setminus E_k}|u|\right)
+\le2\|h\|_\infty\rho(k).
+$$
+
+先选 $k$ 使这一项任意小，再令 $n$ 大，便得到全空间测试的收敛。
+
+</div>
+
+<div data-mb-solution="ch62-ex03-answer" data-mb-for="ch62-ex03">
+
+**解答。** 若紧性失败，存在 $\epsilon>0$ 使每个 $k$ 都有 $\sup_n\int_{X\setminus E_k}|v_n|>2\epsilon$。若某个 $k_0$ 只有有限多个 $n$ 满足 $\int_{X\setminus E_{k_0}}|v_n|\ge\epsilon$，其余项在任何更大区域外也小于 $\epsilon$；有限个违例项因各自可积，同样能通过增大区域使尾部均小于 $\epsilon$。这会导致某个 $k$ 的尾部上确界不超过 $\epsilon$，矛盾。故每轮有任意晚的违例索引。拼接测试在所选块上的积分为该块的绝对积分，至少外尾 $\epsilon$ 减最后外尾 $\epsilon/4$，即至少 $3\epsilon/4$；此前块的总积分绝对值小于 $\epsilon/4$，此后块之和的绝对值不超过剩余外尾、小于 $\epsilon/4$。最终整个积分严格大于 $\epsilon/4$。因为拼接后的 $h$ 是同一个全局有界测试，这与弱收敛到零矛盾。
+
+</div>
+
+<div data-mb-solution="ch62-ex04-answer" data-mb-for="ch62-ex04">
+
+**解答。** 取 $f_n=1_{[n,n+1)}$，每个范数为一且若 $M\ge1$，高度尾恒为零，所以一致可积。在 $E_k=[0,k]$ 之外，任意 $n>k$ 的函数都保留单位积分质量，故积分紧性失败；这一现象对任何子列仍成立，因为其索引趋无穷。由 62.3，弱收敛序列必积分紧，因此不存在 $L^1$ 弱收敛子列。逐点极限虽然是零，却不能独自推出弱收敛（常数测试 $h=1$ 甚至总读出积分一）。
+
+</div>
+
+<div data-mb-solution="ch62-ex05-answer" data-mb-for="ch62-ex05">
+
+**解答。** 对给定 $\epsilon>0$，弱收敛序列的积分紧性允许选择一个有限测度区域 $E_k$，使 $\sup_n\int_{X\setminus E_k}|f_n|<\epsilon/2$。限制 $f_n$ 到 $E_k$ 仍弱收敛，因为该区域的有界测试可以在全空间延零。有限测度上的 Dunford–Pettis 结论给限制序列一致可积，故取 $M$ 足够大使 $\sup_n\int_{E_k\cap\{|f_n|>M\}}|f_n|<\epsilon/2$。将两部分相加，
+
+$$
+\sup_n\int_{\{|f_n|>M\}}|f_n|
+\le \sup_n\int_{E_k\cap\{|f_n|>M\}}|f_n|+\sup_n\int_{X\setminus E_k}|f_n|<\epsilon.
+$$
+
+内部由有限测度结论排除高度集中，外部由积分紧性排除质量逃逸；两者合才证明全局高度一致可积。
+
+</div>
+
+## 第六十三章
+
+<div data-mb-solution="ch63-ex01-answer" data-mb-for="ch63-ex01">
+
+**解答。** 因 $0\le a_n(1)\le M$，由 Bolzano–Weierstrass 取一个指标无限子集 $I_1$，使沿此集合增大的指标对应的 $a_n(1)$ 收敛。在 $I_1$ 中再取无限子集 $I_2$ 使 $a_n(2)$ 收敛，继续得到 $I_1\supset I_2\supset\cdots$。逐次从 $I_j$ 选严格增大的指标 $n_j$，对任何固定的 $k$，当 $j\ge k$ 都有 $n_j\in I_k$，故沿所得子列 $a_{n_j}(k)$ 收敛。若 $\alpha=0$，对任意 $\varepsilon>0$，取 $k$ 使 $a(k)<\varepsilon/2$，再取 $j_0$ 使 $j\ge j_0$ 时 $a_{n_j}(k)<\varepsilon$。对有限个 $j<j_0$，各自的 $L^1$ 尾积分趋零，故有共同的更大整数 $K\ge k$，使这些尾积分也小于 $\varepsilon$。后续项由尾积分单调性仍满足同样界。于是 $\sup_j a_{n_j}(K)\le\varepsilon$，即一致尾控制。对任何可测 $A$，
+
+$$
+\int_A|f_{n_j}|\le K\mu(A)+\int_{\{|f_{n_j}|>K\}}|f_{n_j}|,
+$$
+
+结合统一 $L^1$ 界得一致可积。
+
+</div>
+
+<div data-mb-solution="ch63-ex02-answer" data-mb-for="ch63-ex02">
+
+**解答。** 对固定整数 $K_j\ge2^j(M+1)$，利用 $a_n(K_j)\to a(K_j)$ 选 $n_j$ 增大到足以保证 $|a_{n_j}(K_j)-a(K_j)|\le1/j$。于是 $K_j\mu(E_j)\le\int_{E_j}|f_{n_j}|\le M$，给 $\mu(E_j)\le2^{-j}$。集中部分的范数为 $a_{n_j}(K_j)$，它与 $a(K_j)$ 的差趋零且 $a(K_j)\to\alpha$。当 $k\le K_j$ 时，
+
+$$
+\{|g_j|>k\}=\{k<|f_{n_j}|\le K_j\},
+$$
+
+故 $\int_{\{|g_j|>k\}}|g_j|=a_{n_j}(k)-a_{n_j}(K_j)\to a(k)-\alpha$。关键不是预先任取每一项的阈值就必然得到正确尾部质量，而是先得到针对每个整数的共同收敛，再对规定的 $K_j$ 选足够大的 $n_j$。否则当阈值随项数增大时，固定阈值上的收敛并不保证移动阈值上的极限。
+
+</div>
+
+<div data-mb-solution="ch63-ex03-answer" data-mb-for="ch63-ex03">
+
+**解答。** 设 $\sup_n\|f_n\|_p^p=C<\infty$。由 Hölder 不等式，$\|f_n\|_1\le\mu(\Omega)^{1-1/p}\|f_n\|_p$，所以一般 $L^1$ 一致有界假设成立。在 $\{|f_n|>k\}$ 上有 $|f_n|\le |f_n|^p/k^{p-1}$，故
+
+$$
+a_n(k)\le Ck^{1-p}.
+$$
+
+这个界对所有 $n$ 同时成立，沿共同尾谱子列取极限得 $a(k)\le Ck^{1-p}$，所以 $\alpha=0$。事实上原列本身已经一致可积，由 Dunford–Pettis 可直接抽取弱收敛子列，无须删除小测度区域。有限测度的假设在从 $L^p$ 控制得到 $L^1$ 范数一致有界时使用。
+
+</div>
+
+<div data-mb-solution="ch63-ex04-answer" data-mb-for="ch63-ex04">
+
+**解答。** 函数在 $(0,1/n)$ 上为 $1+n$，其余地方为一。对整数 $k\ge1$，
+
+$$
+a_n(k)=
+\begin{cases}
+1+1/n,& k<n+1,\\
+0,& k\ge n+1.
+\end{cases}
+$$
+
+故固定 $k$ 的极限是一，$\alpha=1$。以 $K_j=2^j$、$n_j=2^{2j}$，有 $E_j=(0,2^{-2j})$（忽略端点），背景 $g_j$ 在其外等于一，$\|g_j-1\|_1=2^{-2j}$，集中项 $r_j$ 的范数为 $1+2^{-2j}\to1$。若有弱收敛子列 $f_{n_j}\rightharpoonup u$，对任意固定 $m\ge1$、任意支撑在 $(1/m,1]$ 的有界测试函数，充分大 $j$ 时积分等于该测试函数的积分，故 $u=1$ 几乎处处于 $(1/m,1]$。这些集合的可数并覆盖 $(0,1]$，故 $u=1$ 几乎处处。但测试常数函数一得到 $\int u=\lim_j\int f_{n_j}=2$，与 $\int u=1$ 矛盾。因此整个空间上没有弱收敛子列。
+
+</div>
+
+<div data-mb-solution="ch63-ex05-answer" data-mb-for="ch63-ex05">
+
+**解答。** 由 $\sum_j\mu(E_j)<\infty$，对尾并集 $A_m=\bigcup_{j\ge m}E_j$ 有 $\mu(A_m)\le\sum_{j\ge m}\mu(E_j)\to0$，故 $\mu(\bigcap_m A_m)=0$。在该零集之外，每个点只属于有限多个 $E_j$，其 $r_j$ 最终为零，因此几乎处处收敛于零。若 $f_{n_j}\ge0$，则 $g_j,r_j\ge0$，且 $\int r_j=\|r_j\|_1\to\alpha$。对再抽取得到的弱收敛 $g_j\rightharpoonup g$，测试常数一给 $\int g=\lim_j\int g_j$。结合 $\int f_{n_j}\to L$，得到
+
+$$
+\int g=L-\alpha.
+$$
+
+故咬截极限遗漏的积分值恰为该子列集中部分的总质量极限 $\alpha$。当函数有符号时，$\|r_j\|_1$ 不等于 $\int r_j$，不能未经额外条件使用这个有符号总积分公式。
+
+</div>
+
+## 第六十四章
+
+<div data-mb-solution="ch64-ex01-answer" data-mb-for="ch64-ex01">
+
+**解答。** 对复数 $a,b$，
+
+$$
+|a+b|^2-|a|^2=2\operatorname{Re}(a\overline b)+|b|^2.
+$$
+
+由 $|\operatorname{Re}(a\overline b)|\le |a||b|$ 及平方非负 $(\sqrt\varepsilon |a|-|b|/\sqrt\varepsilon)^2\ge0$，
+
+$$
+\left||a+b|^2-|a|^2\right|
+\le2|a||b|+|b|^2
+\le\varepsilon|a|^2+(1+\varepsilon^{-1})|b|^2.
+$$
+
+故题中常数可行。实数情形直接使用交叉项 $2ab$；复数情形不能省略共轭及实部。
+
+</div>
+
+<div data-mb-solution="ch64-ex02-answer" data-mb-for="ch64-ex02">
+
+**解答。** 由 Fatou，$f\in L^p$；设 $a_n=f_n-f$、$H_n=|f_n|^p-|a_n|^p-|f|^p$。$a_n$ 在 $L^p$ 中有界且逐点趋零，$H_n$ 也几乎处处趋零。用 64.1，
+
+$$
+|H_n|\le\varepsilon |a_n|^p+(C_{\varepsilon,p}+1)|f|^p.
+$$
+
+令 $v_n=(|H_n|-\varepsilon |a_n|^p)_+$，则 $v_n\to0$ 几乎处处，而且由固定的可积函数 $(C_{\varepsilon,p}+1)|f|^p$ 控制。故 $\int v_n\to0$，从 $\int |H_n|\le\varepsilon\|a_n\|_p^p+\int v_n$ 得
+
+$$
+\limsup_n\int|H_n|\le\varepsilon\sup_n\|a_n\|_p^p.
+$$
+
+这对每个正 $\varepsilon$ 都成立，所以左端为零，得到 $L^1$ 分裂误差收敛及范数分裂。原序列的 $|f_n|^p$ 虽然积分一致有界，却未必存在一个同时控制全部项的可积函数；引理的关键就是从 $H_n$ 中剥离一个积分可以任意小的部分，再对余下部分使用支配收敛。
+
+</div>
+
+<div data-mb-solution="ch64-ex03-answer" data-mb-for="ch64-ex03">
+
+**解答。** 由引理，
+
+$$
+\|f_n-f\|_p^p=\|f_n\|_p^p-\|f\|_p^p+o(1).
+$$
+
+当两边的范数趋于相同值，右端趋于零，从而 $\|f_n-f\|_p\to0$。反之若强收敛，则 $|\|f_n\|_p-\|f\|_p|\le\|f_n-f\|_p$，也趋零。这个证明不使用一致凸性，甚至不需要空间的测度有限；使用的是几乎处处收敛和统一范数控制，故在 $p=1$ 也有效。
+
+</div>
+
+<div data-mb-solution="ch64-ex04-answer" data-mb-for="ch64-ex04">
+
+**解答。** 取 $p=2$，误差 $a_n=\sqrt n\,\mathbf{1}_{(0,1/n)}$，故 $\|a_n\|_2^2=1$。原函数平方积分为
+
+$$
+1-\frac1n+\frac1n(1+\sqrt n)^2=2+\frac2{\sqrt n}.
+$$
+
+而极限平方积分为一，因此范数分裂的余项为 $2/\sqrt n\to0$。由于误差范数恒为一，强收敛失败。取 $p=1$，函数、极限及误差全部非负，$|f_n|=|f|+|a_n|$ 逐点成立，所以分裂余项恒为零，而误差的 $L^1$ 范数仍恒为一，同样不强收敛。
+
+</div>
+
+<div data-mb-solution="ch64-ex05-answer" data-mb-for="ch64-ex05">
+
+**解答。** 任取原序列的一个子列，仍依测度收敛于 $f$。进一步选严格增大的指标 $n_j$，使
+
+$$
+\mu(\{|f_{n_j}-f|>1/j\})\le2^{-j}.
+$$
+
+因这些集合的测度可求和，第一 Borel–Cantelli 引理给 $f_{n_j}\to f$ 几乎处处。沿此子列由 Fatou 得 $f\in L^p$（因此对原序列和所有子列都可定义分裂误差），再由 Brezis–Lieb 引理有 $\|f_{n_j}\|_p^p-\|f_{n_j}-f\|_p^p-\|f\|_p^p\to0$。若原序列的分裂误差不趋于零，可找到一条绝对值从某正数下界起始终不下降至零的子列，将刚才抽取应用于该子列即矛盾。因此整列分裂误差趋零。
+
+相反，$f_n=\mathbf{1}_{(n,n+1)}$ 在实线上逐点趋于零，而 $\mu(\{|f_n|>1/2\})=1$ 对所有 $n$ 成立，故并不依全空间测度趋零。它在每个固定有界区间上依测度趋零，但这不是全空间定义。
+
+</div>
+
+## 第六十五章
+
+<div data-mb-solution="ch65-ex01-answer" data-mb-for="ch65-ex01">
+
+**解答。** 对正测度集合 $E$，若已有 $\mu(E)\le\varepsilon$，直接取它。否则由无原子定义有可测 $B\subset E$ 使 $0<\mu(B)<\mu(E)$，于是 $E\setminus B$ 也有正测度。选两者中质量较小者作为新集合，其质量至少为某个正数且至多为 $\mu(E)/2$。只要它的测度仍超过 $\varepsilon$，继续同样操作。经过 $k$ 步后，当前集合质量为正且不超过 $2^{-k}\mu(E)$；取足够大的有限 $k$ 即可。这里并没有要求 $B$ 或其补集恰好取得一半，而只是取任意两个均正的部分并选择较小者。
+
+</div>
+
+<div data-mb-solution="ch65-ex02-answer" data-mb-for="ch65-ex02">
+
+**解答。** 对 $0<t<\mu(E)$，设 $F_0=\varnothing$。若 $d_j=t-\mu(F_j)>0$，令 $s_j$ 为剩余集内所有测度不超过 $d_j$ 的可测子集的测度上确界。由任意小正测度子集存在性，$s_j>0$；取其中 $B_j$ 使 $\mu(B_j)>s_j/2$，并令 $F_{j+1}=F_j\cup B_j$。每步 $\mu(F_{j+1})\le t$。若从不恰好达到 $t$，令 $s=\mu(\bigcup_jF_j)$。若 $s<t$，取一个包含在 $E\setminus\bigcup_j F_j$ 的可测正测度集 $B_*$，使 $\mu(B_*)\le t-s$。对每步，$B_*$ 均满足剩余集和不超过缺额的要求，故 $s_j\ge\mu(B_*)$。于是
+
+$$
+\mu(F_k)=\sum_{j=0}^{k-1}\mu(B_j)>k\mu(B_*)/2,
+$$
+
+与 $\mu(F_k)\le t$ 在足够大 $k$ 时矛盾。故极限为 $t$，递增集合并集就是所求集合。上确界未必由单一成员取得（这里不能先假定存在最大测度子集），但任何正的上确界允许选超过其一半的成员，已经足以给出矛盾。
+
+</div>
+
+<div data-mb-solution="ch65-ex03-answer" data-mb-for="ch65-ex03">
+
+**解答。** 由精确分割，先取 $E_1\subset E$ 使 $\mu(E_1)=1/3$，剩余测度为 $2/3$。在剩余集的限制测度空间中仍无原子，因此再取 $E_2$ 使其测度为 $1/5<2/3$。最后令 $E_3=E\setminus(E_1\cup E_2)$，得
+
+$$
+\mu(E_3)=1-\frac13-\frac15=\frac7{15}.
+$$
+
+三个集合互不相交且并为 $E$。这体现了无原子性带来的完全质量可分割性，不仅限于按二进比例或整数比例分割，也可以按任意合法的实数质量分割。
+
+</div>
+
+<div data-mb-solution="ch65-ex04-answer" data-mb-for="ch65-ex04">
+
+**解答。** 对固定无穷二进路径 $(b_k)$，其原像为 $\bigcap_{m\ge1}E_{b_1\cdots b_m}$。这些集合递减且质量 $2^{-m}$，由有限测度的上连续性，交集质量为零。最终恒零或恒一的全部路径可由其有限前缀及最终恒定位确定，因而可数，所以所有这些路径的原像并为零集。
+
+除去该零集，$\{U<3/8\}$ 恰为前面三个长度 $1/8$ 的二进区间的原像并，每个测度 $1/8$，故概率为 $3/8$。对 $t=1/3$，取二进截断 $t_m=2^{-m}\lfloor2^m/3\rfloor$，则 $t_m\le1/3<t_m+2^{-m}$。因此由二进端点的分布值得
+
+$$
+t_m=\mu(U<t_m)\le\mu(U<1/3)\le\mu(U<t_m+2^{-m})=t_m+2^{-m}.
+$$
+
+令 $m\to\infty$，两端同趋于 $1/3$，故该概率为 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch65-ex05-answer" data-mb-for="ch65-ex05">
+
+**解答。** 设有正质量原子 $E$。对任意 $m$，用 $U$ 的二进半开区间原像将空间分为 $2^m$ 个质量为 $2^{-m}$ 的集合，另将零测度端点原像并入任一块。由于原子定义，每一块与 $E$ 的交的质量不是零就是 $\mu(E)$；有限可加性保证恰有其中一块的交具有 $\mu(E)$。因此 $\mu(E)\le2^{-m}$ 对所有 $m$ 成立，迫使 $\mu(E)=0$，矛盾。论证不依赖 $U$ 的具体表达式，只依赖其均匀推前分布，故任何正质量原子都会阻止这样的可测变量存在。
+
+</div>
+
+## 第六十六章
+
+<div data-mb-solution="ch66-ex01-answer" data-mb-for="ch66-ex01">
+
+**解答。** 对实 $L^\infty$ 元素 $\theta$，若对所有非负 $g\in L^1$ 有 $\int \theta g\ge0$，则 $\theta\ge0$ 几乎处处；否则某集合 $\{\theta<-\epsilon\}$ 对某个 $\epsilon>0$ 有正测度，测试其指标函数（有限测度保证其属于 $L^1$）即得负积分。以同样方式对 $1-\theta$ 测试，就得 $\theta\le1$ 几乎处处。反方向由非负函数积分显然。因此 $K$ 是一族弱星连续实泛函的闭半空间之交，且包含于 $L^\infty=(L^1)^*$ 的闭单位球，由 Banach–Alaoglu 知该单位球弱星紧，故其闭子集 $K$ 也弱星紧。$K$ 的凸性直接由逐点不等式在凸组合下保持得到。
+
+</div>
+
+<div data-mb-solution="ch66-ex02-answer" data-mb-for="ch66-ex02">
+
+**解答。** 当 $\theta$ 以正测度落在严格非零且小于一的范围内，可取正测度集 $D$ 使 $\delta\le\theta\le1-\delta$ 于 $D$。将它分为 $m+1$ 个互不相交正测度集 $D_j$，因为 $\int_{D_j}f$ 位于 $\mathbb R^m$，多于 $m$ 个向量就有不平凡线性相关关系 $\sum_j c_j\int_{D_j}f=0$（若只取 $m$ 个，它们可能线性无关）。给全部系数乘相同非零常数以保证 $|c_j|\le\delta$，定义 $h=\sum_j c_j\mathbf{1}_{D_j}$。其中至少一个系数非零而相应集合测度正，故 $h$ 非零于 $L^\infty$。$h$ 支撑在 $D$ 且模不超过 $\delta$，于是 $0\le\theta\pm h\le1$。同时 $\int h f=0$，所以 $\int(\theta\pm h)f=\int\theta f=v$。因此两个点都属于 $K_v$，彼此不同且以 $\theta$ 为中点，说明该 $\theta$ 不能成为极点。
+
+</div>
+
+<div data-mb-solution="ch66-ex03-answer" data-mb-for="ch66-ex03">
+
+**解答。** 取 $E=[1/4,3/4]$。则两个坐标分别为
+
+$$
+\int_E1\,dx=\frac12,\qquad
+\int_E x\,dx=\frac{(3/4)^2-(1/4)^2}{2}=\frac14.
+$$
+
+整个区间的向量积分为 $(1,1/2)$，所以 $E$ 的积分恰为它的一半。一般定理不依赖于存在这种对称区间：Lebesgue 测度无原子，$f$ 的两个坐标可积，故其值域为紧凸集且含零以及整个空间的积分向量，中点也在值域中。因此必存在一个真实可测集实现这个向量，虽然在一般函数和一般无原子空间中未必能写成简单区间。
+
+</div>
+
+<div data-mb-solution="ch66-ex04-answer" data-mb-for="ch66-ex04">
+
+**解答。** 将所有读数与常数一组合成向量函数 $F=(1,f_1,\ldots,f_m)$，记总积分为 $v$。先对全空间应用比例切分结论，得到 $E_1$ 使 $\int_{E_1}F=v/4$。在剩余集合上的总向量积分为 $3v/4$，且其限制测度仍无原子。对该集合使用比例 $4/9$ 的切分，获得 $E_2$ 满足
+
+$$
+\int_{E_2}F=\frac49\,\frac34 v=\frac13 v.
+$$
+
+令 $E_3$ 为其余部分，则 $\int_{E_3}F=v-v/4-v/3=5v/12$。三块互不相交并覆盖空间。由于第一坐标为常数一，全部测度值也恰好按这些比例分割。过程对任意实值坐标均合法，因为 Lyapunov 定理不要求坐标积分具有同一符号。
+
+</div>
+
+<div data-mb-solution="ch66-ex05-answer" data-mb-for="ch66-ex05">
+
+**解答。** 设两个动作函数为 $f^{(1)},f^{(2)}$，混合权重为 $\theta,1-\theta$，则所需目标向量
+
+$$
+v=\int f^{(2)}+\int\theta(f^{(1)}-f^{(2)}).
+$$
+
+令 $g=f^{(1)}-f^{(2)}$，它是可积有限维向量函数。由松弛值域等于实际值域的结论，对 $0\le\theta\le1$ 存在可测集合 $E$ 满足 $\int_Eg=\int\theta g$。取 $E_1=E$、$E_2=\Omega\setminus E$，则
+
+$$
+\int_{E_1}f^{(1)}+\int_{E_2}f^{(2)}
+=\int f^{(2)}+\int_Eg=v.
+$$
+
+因此两个动作时原 Lyapunov 定理直接解决；更多动作仍可由 66.4 的同时约束极点方法统一证明，而不能简单地把所有动作混合权重分别替换成各自无关的集合，因为彼此的分割不交性也必须保持。
+
+</div>
+
+## 第六十七章
+
+<div data-mb-solution="ch67-ex01-answer" data-mb-for="ch67-ex01">
+
+**解答。** 令 $A(t)=\mu(f>t)$。由于 $\mu$ 有限且 $f$ 几乎处处有限，$A(t)$ 在 $t\to-\infty$ 时趋近 $M$，在 $t\to+\infty$ 时趋近零。因 $0<\alpha<M$，$a=\inf\{t:A(t)\le\alpha\}$ 为有限实数。$A$ 非增，所以任意 $t>a$ 满足 $A(t)\le\alpha$，任意 $t<a$ 满足 $A(t)>\alpha$。取 $t=a+1/n$，集合 $\{f>t\}$ 递增到 $\{f>a\}$，故 $\mu(f>a)\le\alpha$。取 $t=a-1/n$，相应集合递减到 $\{f\ge a\}$，由有限测度的从上连续性得 $\mu(f\ge a)\ge\alpha$。因此若 $\mu(f=a)>0$，设 $\beta=(\alpha-\mu(f>a))/\mu(f=a)\in[0,1]$；否则设 $\beta=0$。权重 $\theta_*=\mathbf1_{\{f>a\}}+\beta\mathbf1_{\{f=a\}}$ 满足 $0\le\theta_*\le1$ 且积分为 $\alpha$。即使等值水平集由不可分割的原子组成，也可以通过分数权重调节积分。
+
+</div>
+
+<div data-mb-solution="ch67-ex02-answer" data-mb-for="ch67-ex02">
+
+**解答。** 给定上题阈值 $a$ 及权重 $\theta_*$，对任何其他同质量可行权重 $\theta$，有 $\int(\theta_*-\theta)=0$。在 $\{f>a\}$ 上 $\theta_*-\theta=1-\theta\ge0$，在 $\{f<a\}$ 上 $\theta_*-\theta=-\theta\le0$，而等值集上 $f-a=0$。所以
+
+$$
+\int(\theta_*-\theta)f=\int(\theta_*-\theta)(f-a)\ge0.
+$$
+
+这证明最优性，并给出 $S_f(\alpha)=a\alpha+\int(f-a)_+$。若 $\theta$ 也最优，非负被积函数 $(\theta_*-\theta)(f-a)$ 必几乎处处为零。因此在 $\{f>a\}$ 上 $\theta=1$、在 $\{f<a\}$ 上 $\theta=0$，反之这些条件配合质量约束就能保证取等。若 $\mu$ 无原子，由精确分割定理在 $\{f=a\}$ 内取子集 $E_0$，使 $\mu(E_0)=\alpha-\mu(f>a)$；令 $E=\{f>a\}\cup E_0$，其指标满足上述判据且质量为 $\alpha$，就是最优指标函数。
+
+</div>
+
+<div data-mb-solution="ch67-ex03-answer" data-mb-for="ch67-ex03">
+
+**解答。** 阈值为 $a=1$：函数值严格更大的原子概率为 $1/2$，函数值至少一的原子概率为 $5/6$，所需概率 $2/3$ 在两者之间。最优权重在值为三的原子上取一、值为负一的原子上取零；在值为一的原子上取 $\beta$，由
+
+$$
+\frac12+\frac13\beta=\frac23
+$$
+
+得 $\beta=1/2$。故 $S_f(2/3)=3/2+1/6=5/3$。这也等于阈值对偶式 $1\cdot(2/3)+\int(f-1)_+=2/3+1=5/3$。若只许指标函数，三个原子概率以六分之一为单位分别为 $3,2,1$，要得到质量 $4/6$ 唯一方法是选取第一和第三个原子，其积分为 $3/2-1/6=4/3<5/3$。这说明阈值松弛与指标选取在有原子的空间中可能有严格差距。
+
+</div>
+
+<div data-mb-solution="ch67-ex04-answer" data-mb-for="ch67-ex04">
+
+**解答。** 给定 $v$，对于所有 $E$，有 $v\cdot\int_E f=\int_E v\cdot f\le\int(v\cdot f)_+$，取 $E=\{v\cdot f>0\}$ 达到上界。所以 $h_R(v)=\int(v\cdot f)_+$。记 $F=\int f$，补集把 $y=\int_E f$ 送到 $F-y=\int_{\Omega\setminus E}f$，故中心平移为 $R-F/2$ 后关于零对称。其支撑函数
+
+$$
+h_{R-F/2}(v)=h_R(v)-v\cdot F/2=\tfrac12\int|v\cdot f|,
+$$
+
+其中使用 $s_+-s/2=|s|/2$。若空间无原子，第66章保证 $R$ 紧凸。对任意 $z\notin R$，选最近点 $y_0\in R$，存在性由紧性保证。对于任意 $y\in R$，$y_0+s(y-y_0)\in R$（$0\le s\le1$），所以平方距离在 $s=0$ 的右导数非负，即 $(z-y_0)\cdot(y-y_0)\le0$。取 $v=z-y_0\ne0$，就得到 $h_R(v)\le v\cdot y_0<v\cdot z$。因此不属于 $R$ 的点一定违反某个支撑不等式，证明 $R$ 是所有半空间 $v\cdot y\le h_R(v)$ 的交。这里若不能保证凸性，支撑函数通常只能恢复闭凸包。
+
+</div>
+
+<div data-mb-solution="ch67-ex05-answer" data-mb-for="ch67-ex05">
+
+**解答。** 函数 $x^2$ 在 $[0,1]$ 上严格递增，故固定长度 $1/3$ 时最大积分在 $[2/3,1]$ 达到；最小积分在 $[0,1/3]$ 达到（可对 $-x^2$ 应用最大化结论）。于是
+
+$$
+\min\int_E x^2\,dx=\frac1{81},\qquad
+\max\int_E x^2\,dx=\frac{1-(2/3)^3}{3}=\frac{19}{81}.
+$$
+
+对移动区间 $[b,b+1/3]$，$0\le b\le2/3$，积分 $( (b+1/3)^3-b^3)/3$ 为 $b$ 的连续函数，在两端分别达到上述最小值和最大值。由介值定理，每个介于两端的值均能取到，且全部对应可测、质量正确的集合。
+
+</div>
+
+## 第六十八章
+
+<div data-mb-solution="ch68-ex01-answer" data-mb-for="ch68-ex01">
+
+**解答。** 记 $B=\|X\|_\infty$。上一章的阈值公式在内部给出 $S_X(a)=\inf_t(C_X(t)+ta)$；在 $0$ 处选 $t=B$，在 $1$ 处选 $t=-B$ 也得到端点正确值。因此作为仿射函数族的逐点下确界，$S_X$ 为凹函数。每个质量 $a$ 都存在最优 $t_a\in[-B,B]$，所以对另一个质量 $b$，
+
+$$
+S_X(b)-S_X(a)\le C_X(t_a)+t_a b-(C_X(t_a)+t_a a)=t_a(b-a)\le B|b-a|.
+$$
+
+交换 $a,b$ 得反向估计，所以 Lipschitz 连续。其次对任意 $\theta\in[0,1]$，有 $\theta(X-t)\le(X-t)_+$，且取 $\theta=\mathbf1_{\{X>t\}}$ 达到。故
+
+$$
+C_X(t)=\sup_{0\le\theta\le1}\mathbb E[\theta(X-t)]
+=\sup_{0\le a\le1}\left(S_X(a)-ta\right).
+$$
+
+第二步按权重质量 $a$ 对全体权重分组，从而将上确界拆为质量内和质量间两层；这是精确等式。
+
+</div>
+
+<div data-mb-solution="ch68-ex02-answer" data-mb-for="ch68-ex02">
+
+**解答。** 固定概率 $a$ 时阈值为 $1-a$，故 $S_X(a)=\int_{1-a}^1x\,dx=a-a^2/2$（包括两端点）。直接积分正部得到
+
+$$
+C_X(t)=
+\begin{cases}
+1/2-t,&t\le0,\\
+(1-t)^2/2,&0<t<1,\\
+0,&t\ge1.
+\end{cases}
+$$
+
+核对对偶式：$S_X(a)-ta=(1-t)a-a^2/2$ 为开口向下的二次式，顶点为 $a=1-t$。若 $t\le0$，在 $[0,1]$ 上最大值于 $a=1$ 达到，为 $1/2-t$；若 $0<t<1$，顶点在开区间，最大值为 $(1-t)^2/2$；若 $t\ge1$，最大值于零达到，为零。与止损变换完全一致。
+
+</div>
+
+<div data-mb-solution="ch68-ex03-answer" data-mb-for="ch68-ex03">
+
+**解答。** 选择包含两变量所有几乎处处取值的共同有界闭区间。实值凸函数在该区间连续，可以用节点间的线性插值一致逼近。凸性使各段斜率非减，因此每个折线可表示成 $b+m_0x+\sum_j\gamma_j(x-t_j)_+$：$m_0$ 是首段斜率，$\gamma_j\ge0$ 是第 $j$ 个折点处增加的斜率，调整 $b$ 使第一段取值吻合。均值相等保证两个变量的仿射期望相同，每个正部项由假设得到期望不等式，非负组合于是仍保持该不等式。让网格最大间距趋零，在共同区间一致逼近原函数，所以期望也收敛，得到全部实值凸函数的期望比较。均值相等不能省略：若 $X=0$、$Y=1$ 恒成立，则 $(0-t)_+\le(1-t)_+$ 对每个 $t$ 都成立，但对凸仿射函数 $\varphi(x)=-x$，有 $\mathbb E\varphi(X)=0>-1=\mathbb E\varphi(Y)$，故不具备所求凸序。
+
+</div>
+
+<div data-mb-solution="ch68-ex04-answer" data-mb-for="ch68-ex04">
+
+**解答。** 两个取值列已经递减排列。$X$ 的部分和为 $3,5,6,6$；$Y$ 的部分和为 $4,5,6,6$。全部严格短前缀满足前者不超过后者，总和相同，所以 $X\preceq_{\mathrm{cx}}Y$。反向不成立，因为第一个前缀有严格不等。二者均值均为 $6/4=3/2$，二阶矩分别为
+
+$$
+\mathbb E X^2=(9+4+1)/4=7/2,\qquad
+\mathbb EY^2=(16+1+1)/4=9/2.
+$$
+
+因此 $\operatorname{Var}(X)=7/2-9/4=5/4$，$\operatorname{Var}(Y)=9/2-9/4=9/4$，符合平方函数为凸函数所要求的方差比较。方差单独不能替代所有主序条件。
+
+</div>
+
+<div data-mb-solution="ch68-ex05-answer" data-mb-for="ch68-ex05">
+
+**解答。** 条件期望保均值，且 $Y$ 有界推出 $X$ 有界。对每个 $t$，由 $(Y-t)_+\ge Y-t$ 及非负性，条件期望满足 $\mathbb E[(Y-t)_+\mid\mathcal G]\ge X-t$ 且非负，因此它不小于 $(X-t)_+$。再取期望便得 $C_X(t)\le C_Y(t)$，由题三推出凸序。均值相同，所以
+
+$$
+\operatorname{Var}(Y)-\operatorname{Var}(X)
+=\mathbb EY^2-\mathbb EX^2
+=\mathbb E(Y-X)^2,
+$$
+
+因为 $X$ 为有界 $\mathcal G$ 可测函数，有 $\mathbb E[XY]=\mathbb E[X\mathbb E(Y\mid\mathcal G)]=\mathbb EX^2$。方差相等当且仅当 $Y=X$ 几乎处处，此时 $X$ 是 $Y$ 的 $\mathcal G$ 可测版本。反之若 $Y$ 有这样的版本，条件期望保持该版本，故二者几乎处处相同，方差相等。
+
+</div>
+
+## 第六十九章
+
+<div data-mb-solution="ch69-ex01-answer" data-mb-for="ch69-ex01">
+
+**解答。** 对给定支撑上的联合分布 $\gamma$，矩阵元素 $\gamma_{ij}$ 是事件 $X=x_i,Y=y_j$ 的概率，故非负；两个边缘条件分别给行和 $a_i$、列和 $b_j$。因 $a_i>0$，$\mathbb P(Y=y_j\mid X=x_i)=\gamma_{ij}/a_i$，所以条件均值要求 $\sum_j y_j\gamma_{ij}=a_i x_i$。反过来若一个矩阵满足上述三组约束与非负性，行和总计一，故它定义联合概率，并给出题设的边缘与条件均值。对凸 $\varphi$，归一化的第 $i$ 行权重和为一，因此
+
+$$
+a_i\varphi(x_i)\le\sum_j\gamma_{ij}\varphi(y_j).
+$$
+
+对 $i$ 求和并利用列和，得到 $\sum_i a_i\varphi(x_i)\le\sum_j b_j\varphi(y_j)$，恰为凸序。
+
+</div>
+
+<div data-mb-solution="ch69-ex02-answer" data-mb-for="ch69-ex02">
+
+**解答。** 记 $P=\operatorname{conv}\{c_{ij}\}$，它为非空紧凸集。若 $z_*\notin P$，选 $p_*\in P$ 为到 $z_*$ 的最近点。对任意 $p\in P$，函数 $\|p_*+s(p-p_*)-z_*\|^2$ 在 $s\in[0,1]$ 上最小于零端，故其右导数 $2(p_*-z_*)\cdot(p-p_*)\ge0$。取 $\ell(v)=(p_*-z_*)\cdot v$，得 $\ell(z_*)=\ell(p_*)-\|p_*-z_*\|^2<\min_{p\in P}\ell(p)$。以 $u_i,v_j,w_i$ 记线性泛函在三个块上的系数，$\ell(c_{ij})=u_i+v_j+w_i y_j$。令 $\beta=\min_{ij}\ell(c_{ij})$ 再从所有 $u_i$ 中减去 $\beta$。因为 $\sum_i a_i=1$，调整之后
+
+$$
+u_i+v_j+w_i y_j\ge0,\qquad
+\sum_i a_i(u_i+w_i x_i)+\sum_j b_jv_j<0.
+$$
+
+若同时有可行的非负矩阵 $\gamma$，把第一组不等式乘 $\gamma_{ij}\ge0$ 并相加，通过行和、列和、行矩约束可得第二式左端非负，与其严格负性矛盾。故这确实是完整的不可行性证书。
+
+</div>
+
+<div data-mb-solution="ch69-ex03-answer" data-mb-for="ch69-ex03">
+
+**解答。** 假设凸序成立而耦合不可行，从上题得到一组 $u_i,v_j,w_i$ 的严格分离系数。令 $\varphi(t)=\max_i(-u_i-w_i t)$，为有限个仿射函数的最大值，故为实值凸函数。由逐项证书得到 $v_j\ge -u_i-w_i y_j$ 对每个 $i$ 成立，故 $v_j\ge\varphi(y_j)$。又 $\varphi(x_i)\ge-u_i-w_i x_i$，故 $u_i+w_i x_i\ge-\varphi(x_i)$。因两组概率均非负，
+
+$$
+\sum_i a_i(u_i+w_i x_i)+\sum_j b_jv_j
+\ge-\int\varphi\,d\mu+\int\varphi\,d\nu\ge0.
+$$
+
+最后一步由凸序，此结果矛盾于证书左端严格负。故目标向量必属于对应凸包，存在非负矩阵权重给行和、列和及行矩约束。题一知该矩阵定义鞅耦合。
+
+</div>
+
+<div data-mb-solution="ch69-ex04-answer" data-mb-for="ch69-ex04">
+
+**解答。** 设给定 $X=x$ 时 $Y=2$ 的概率为 $p(x)$，则 $2p(x)-2(1-p(x))=x$，所以 $p(x)=(x+2)/4$。对于 $x=-1,0,1$ 分别为 $1/4,1/2,3/4$。按行质量乘这些条件概率，得列对应 $-2,2$ 的矩阵
+
+$$
+\gamma=\begin{pmatrix}3/16&1/16\\1/4&1/4\\1/16&3/16\end{pmatrix}.
+$$
+
+行和依次为 $1/4,1/2,1/4$，列和分别 $3/16+1/4+1/16=1/2$ 与 $1/2$。各行的加权矩为 $-2(3/16)+2(1/16)=-1/4$、零、$-2(1/16)+2(3/16)=1/4$，正是 $a_i x_i$。因此为鞅耦合。由于每行仅有两个不同的目标值，行和及行矩两条独立线性等式已唯一决定该行的两个元素，故整个耦合矩阵也唯一。
+
+</div>
+
+<div data-mb-solution="ch69-ex05-answer" data-mb-for="ch69-ex05">
+
+**解答。** 设 $x_1=-2,x_2=2$，$y_1=-1,y_2=1$，四个边缘概率皆为 $1/2$。取 $u_1=u_2=4$、$v_1=v_2=0$、$w_1=4,w_2=-4$。则 $u_i+v_j+w_i y_j$ 对所有 $i,j$ 为零或八，非负；但
+
+$$
+\sum_i a_i(u_i+w_i x_i)+\sum_j b_jv_j=(4-8)/2+(4-8)/2=-4<0.
+$$
+
+因此给出明确的不可行性证书。由题三恢复的凸函数为 $\varphi(t)=\max(-4-4t,-4+4t)=4|t|-4$。在 $x_i=\pm2$ 处它等于四，在 $y_j=\pm1$ 处等于零，所以 $\int\varphi\,d\mu=4>0=\int\varphi\,d\nu$，是凸序失败的直接见证。
+
+</div>
+
+## 第七十章
+
+<div data-mb-solution="ch70-ex01-answer" data-mb-for="ch70-ex01">
+
+**解答。** 四个区间的概率均为 $1/4$，而每个条件分布仍为相应区间的均匀分布，所以条件均值分别为 $1/8,3/8,5/8,7/8$。离散后的分布是在这四点各取 $1/4$ 的概率。令 $\mathcal G$ 是该四块划分生成的 $\sigma$ 代数，离散变量即 $X_h=\mathbb E[X\mid\mathcal G]$。因此对任意实值凸函数 $\varphi$，在每个区间单独应用 Jensen 再求和，有 $\mathbb E\varphi(X_h)\le\mathbb E\varphi(X)$。所以它在凸序下不超过原均匀分布。本例中 $\mathbb E X_h=(1+3+5+7)/(8\cdot4)=1/2=\mathbb EX$，且逐点误差至多 $1/8$。
+
+</div>
+
+<div data-mb-solution="ch70-ex02-answer" data-mb-for="ch70-ex02">
+
+**解答。** 对区间 $[i/4,(i+1)/4]$，原均匀变量的总概率为 $1/4$。条件于落入该区间，两端点的随机舍入权重均是线性函数，平均各为 $1/2$（例如左端平均权重 $4\int_{i/4}^{(i+1)/4}((i+1)/4-y)/(1/4)\,dy=1/2$）。因此每个区间向其左右端点各分配概率 $1/8$。内部网格点各接受相邻两区间的贡献，端点只接受一个，所以
+
+$$
+\mathbb P(Y_h=0,1/4,1/2,3/4,1)
+=(1/8,1/4,1/4,1/4,1/8)
+$$
+
+（等式左侧表示这五个概率依次排列）。总概率一，且关于 $1/2$ 对称，均值为 $1/2$。条件于 $Y=y$，若 $y$ 在一小区间内，两端点的随机舍入规则使其加权均值恰好为 $y$，所以 $\mathbb E[Y_h\mid Y]=Y$。由 Jensen，$Y\preceq_{\rm cx}Y_h$。
+
+</div>
+
+<div data-mb-solution="ch70-ex03-answer" data-mb-for="ch70-ex03">
+
+**解答。** 较小变量 $X$ 在网格各单元内取条件均值 $X_h$；因单元内所有取值落在闭区间中，均值也在同区间，$|X_h-X|\le h$ 几乎处处。条件均值性质给 $X_h\preceq_{\rm cx}X$。较大变量 $Y$ 按左右端点线性权重随机取 $Y_h$，由权重定义 $\mathbb E[Y_h\mid Y]=Y$，且 $|Y_h-Y|\le h$，所以 $Y\preceq_{\rm cx}Y_h$。在 $X\preceq_{\rm cx}Y$ 的假设下传递得到 $X_h\preceq_{\rm cx}Y_h$，且两者均有限支撑，故有限鞅耦合定理适用。若 $h\to0$，对任何连续测试函数 $\psi$，在共同紧区间上一致连续性给
+
+$$
+|\mathbb E\psi(X_h)-\mathbb E\psi(X)|\le\sup_{|s-t|\le h}|\psi(s)-\psi(t)|\to0
+$$
+
+对 $Y_h$ 同理。因此原两边缘的离散近似均弱收敛。若简单把 $X,Y$ 都舍入到最近网格点，则可能改变均值，更不能保证凸函数期望的比较方向；即使网格逐渐细化，每一层的有限鞅耦合仍需要精确的凸序，不能由渐近比较代替。
+
+</div>
+
+<div data-mb-solution="ch70-ex04-answer" data-mb-for="ch70-ex04">
+
+**解答。** 设 $\gamma_k$ 的第一、第二边缘为 $\mu_k,\nu_k$，弱极限分别为 $\mu,\nu$。对紧矩形上的函数 $\psi(x)$（$\psi$ 连续），由弱收敛，
+
+$$
+\int\psi(x)\,d\gamma=\lim_k\int\psi(x)\,d\gamma_k
+=\lim_k\int\psi\,d\mu_k=\int\psi\,d\mu.
+$$
+
+由连续测试唯一性，第一边缘即为 $\mu$；对 $\psi(y)$ 类似得到第二边缘 $\nu$。对于任意连续 $\varphi(x)$，鞅条件给 $\int\varphi(x)(y-x)d\gamma_k=0$。紧矩形上被积函数连续且有界，所以该等式传递到极限。定义符号测度 $\lambda(E)=\int \mathbf1_E(x)(y-x)d\gamma$，其全变差不超过矩形内 $|y-x|$ 的统一界。所有连续 $\varphi$ 的 $\lambda$ 积分均零，由 Riesz–Markov 唯一性 $\lambda=0$。于是每个 Borel $E$ 上 $\int\mathbf1_E(x)y\,d\gamma=\int\mathbf1_E(x)x\,d\gamma$，即在坐标变量的联合分布下 $\mathbb E[Y\mid X]=X$，鞅性质得到保留。
+
+</div>
+
+<div data-mb-solution="ch70-ex05-answer" data-mb-for="ch70-ex05">
+
+**解答。** 鞅条件 $\mathbb E[Y\mid X]=X$ 给 $\mathbb EY=\mathbb EX$ 及 $\mathbb E[XY]=\mathbb E[X\mathbb E(Y\mid X)]=\mathbb EX^2$（有界性保证这些积分有限）。因此
+
+$$
+\begin{aligned}
+\mathbb E(Y-X)^2
+&=\mathbb E Y^2-2\mathbb E XY+\mathbb E X^2\\
+&=\mathbb E Y^2-\mathbb E X^2
+=\operatorname{Var}(Y)-\operatorname{Var}(X).
+\end{aligned}
+$$
+
+若两个有界实分布满足凸序且具有相同二阶矩，70.4 的存在性给出一个鞅耦合。此时右侧为零，非负随机变量 $(Y-X)^2$ 的期望为零迫使 $Y=X$ 几乎处处，因此两个边缘分布相同。也就是说在凸序成立的前提下，方差相等足以推出分布完全相等，而不只是均值和二阶矩相同。
+
+</div>
+
+## 第七十一章
+
+<div data-mb-solution="ch71-ex01-answer" data-mb-for="ch71-ex01">
+
+对源分布 $\mu=\sum_i a_i\delta_{x_i}$ 和目标 $\nu$ 的任意耦合 $\gamma$，定义 $\eta_i(B)=\gamma(\{x_i\}\times B)$。因第二边缘为 $\nu$，有 $\sum_i\eta_i=\nu$，故每个 $\eta_i$ 非负并绝对连续于 $\nu$。Radon–Nikodym 导数 $r_i=d\eta_i/d\nu$ 满足 $r_i\ge0,\sum_i r_i=1$ 几乎处处，特别是 $r_i\le1$。第一边缘约束为 $\int r_i\,d\nu=a_i$。在事件 $X=x_i$ 上的条件分布为 $\eta_i/a_i$，由于目标一阶可积，它的条件均值存在，等于 $a_i^{-1}\int yr_i(y)\,d\nu(y)$。故鞅条件正好要求 $\int yr_i\,d\nu=a_ix_i$。反向，从满足这些关系的权重组定义 $\gamma(\{x_i\}\times B)=\int_B r_i\,d\nu$ 即得到概率耦合，三个约束分别保证两个边缘及鞅条件。
+
+</div>
+
+<div data-mb-solution="ch71-ex02-answer" data-mb-for="ch71-ex02">
+
+在有限测度 $\nu$ 上，$L^\infty(\nu)$ 是 $L^1(\nu)$ 的对偶。权重组每个坐标均满足 $0\le r_i\le1$，故属于有限个对偶单位球的乘积。Banach–Alaoglu 定理及有限乘积紧性保证这一空间弱星紧。非负性等价于 $\int r_i g\,d\nu\ge0$ 对任意 $g\in L^1$ 非负成立；和为一等价于 $\int(\sum_i r_i-1)g\,d\nu=0$ 对任意 $g\in L^1$ 成立。两者均是弱星闭条件，且保持凸性，所以 $K$ 非空、弱星紧凸。由于 $\int|y|\,d\nu<\infty$，恒等函数 $y$ 在 $L^1(\nu)$ 中，质量测试函数一也在其中。故 $r\mapsto((\int r_i)_i,(\int yr_i)_i)$ 的所有坐标均弱星连续，它的有限维像 $C$ 紧且凸。如果没有一阶绝对矩控制，第二组积分未必存在或定义为弱星连续坐标。
+
+</div>
+
+<div data-mb-solution="ch71-ex03-answer" data-mb-for="ch71-ex03">
+
+记 $f_i(y)=u_i+w_i y$。由 $r_i(y)\ge0,\sum_i r_i(y)=1$，有 $\sum_i r_i(y)f_i(y)\le\max_i f_i(y)$。取 $E_i$ 为满足 $f_i(y)>f_j(y)$ 对所有 $j<i$ 且 $f_i(y)\ge f_j(y)$ 对所有 $j>i$ 的点组成的集合，则 $E_i$ 都是 Borel 集且形成分割，选择 $r_i=\mathbf1_{E_i}$ 逐点使上述不等式取等。积分存在，因为 $\max_i|f_i(y)|\le\max_i|u_i|+\max_i|w_i||y|$。这证明支撑函数公式。若 $\mu\preceq_{\rm cx}\nu$，对任何线性泛函有
+
+$$
+\sum_i a_i(u_i+w_i x_i)\le \int\max_i f_i\,d\mu\le\int\max_i f_i\,d\nu=\sup_{z\in C}\ell(z).
+$$
+
+其中 $\max_i f_i$ 为凸 Lipschitz 函数。如果目标向量 $z_*$ 不在紧凸集 $C$ 内，以其最近点 $p$ 构造泛函 $\ell(z)=(z_*-p)\cdot z$，则 $\ell(z_*)=\ell(p)+\|z_*-p\|^2>\sup_{z\in C}\ell(z)$，其中最后的上确界等于 $\ell(p)$ 由沿线段的一侧导数得出。矛盾，故目标在 $C$ 内，由对应权重得到鞅耦合。
+
+</div>
+
+<div data-mb-solution="ch71-ex04-answer" data-mb-for="ch71-ex04">
+
+对 Laplace 密度 $\frac12e^{-|y|}$，正负半轴概率均为 $1/2$（零点没有质量）。积分分部得到 $\int_0^\infty ye^{-y}dy=1$，故
+
+$$
+\int_{[0,\infty)} y\,d\nu=\frac12,\qquad
+\int_{(-\infty,0)} y\,d\nu=-\frac12.
+$$
+
+所定义的 $X$ 等概率取 $-1,1$，并且两个条件事件上的 $Y$ 均值分别为 $-1,1$，恰等于 $X$。因此这是鞅耦合。对任意凸 Lipschitz 函数应用条件 Jensen 得 $\mathbb E\varphi(X)\le\mathbb E\varphi(Y)$，即 $\tfrac12(\delta_{-1}+\delta_1)\preceq_{\rm cx}\nu$。
+
+</div>
+
+<div data-mb-solution="ch71-ex05-answer" data-mb-for="ch71-ex05">
+
+给定 $X=x\in\{-1/2,0,1/2\}$，以概率 $(1+x)/2$ 令 $Y=1$，以概率 $(1-x)/2$ 令 $Y=-1$。这都是非负概率，条件均值为 $x$；又 $\mathbb EX=0$，所以 $\mathbb P(Y=1)=(1+\mathbb EX)/2=1/2$，目标正确。具体联合矩阵为
+
+$$
+\gamma=\begin{pmatrix}1/4&1/12\\1/6&1/6\\1/12&1/4\end{pmatrix},
+$$
+
+列对应 $-1,1$，行对应 $-1/2,0,1/2$。若 $X$ 是 $Y$ 的确定函数，由于 $Y$ 只有两个可能值，$X$ 至多有两个可能值，不可能实现三个正质量点的边缘。因此纯化在此不可能；无原子纯化所需的假设不成立，因为 $\nu$ 的两个点各为质量 $1/2$ 的原子。
+
+</div>
+
+## 第七十二章
+
+<div data-mb-solution="ch72-ex01-answer" data-mb-for="ch72-ex01">
+
+在中心区域 $[-k,k)$ 内，每个分割区间长度不超过 $1/k$，其中 $X_k$ 取条件均值且仍落在相应闭区间内，因此 $|X_k-X|\le1/k$ 几乎处处。尾部并集 $T'_k=\{X<-k\}\cup\{X\ge k\}$ 属于 $\mathcal G_k$，由 $|X_k|\le\mathbb E[|X|\mid\mathcal G_k]$，
+
+$$
+\mathbb E[|X_k|\mathbf1_{T'_k}]\le\mathbb E[|X|\mathbf1_{T'_k}].
+$$
+
+所以尾部误差期望至多 $2\mathbb E[|X|\mathbf1_{T'_k}]$。中心及尾部相加，利用 $T'_k\subseteq\{|X|\ge k\}$ 得所求。右端趋零由 $X$ 可积。任取凸 Lipschitz 函数 $\varphi$，条件 Jensen 给出 $\varphi(X_k)\le\mathbb E[\varphi(X)\mid\mathcal G_k]$，取均值即保留凸序；塔式性质还给出 $\mathbb E X_k=\mathbb E X$。
+
+</div>
+
+<div data-mb-solution="ch72-ex02-answer" data-mb-for="ch72-ex02">
+
+对 $R>0$，令 $\varphi_R(t)=(|t|-R/2)_+$，它为凸且 Lipschitz，满足 $|t|\mathbf1_{\{|t|>R\}}\le2\varphi_R(t)$。由凸序，
+
+$$
+\sup_k\int_{|t|>R}|t|\,d\mu_k\le2\int \varphi_R\,d\mu\longrightarrow0.
+$$
+
+极限使用 $\varphi_R(t)\le|t|\in L^1(\mu)$ 以及逐点趋零。对联合测度 $\gamma_k$，设边缘分别为 $\mu_k,\nu_k$，令 $s=|x|+|y|$。若 $s>R$，至少有一个绝对值大于 $R/2$，且较大的绝对值至少为 $s/2$，所以
+
+$$
+s\mathbf1_{\{s>R\}}\le2|x|\mathbf1_{\{|x|>R/2\}}+2|y|\mathbf1_{\{|y|>R/2\}}.
+$$
+
+在联合测度下积分并改写为两个边缘积分，当两族边缘都有统一尾控制，两项上确界趋零，故联合读数也有一致尾控制。
+
+</div>
+
+<div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
+
+设 $\gamma_{k_j}\Rightarrow\gamma$，两个边缘已经通过纯坐标有界连续测试确认。故 $\int s\,d\gamma<\infty$，其中 $s=|x|+|y|$。令 $h$ 有界连续，取 $\chi_R$ 为一于 $s\le R$、为零于 $s\ge2R$ 的连续截断函数，则 $F_R=h(x)(y-x)\chi_R(s)$ 有界连续，所以 $\int F_R\,d\gamma_{k_j}\to\int F_R\,d\gamma$。由于各 $\gamma_{k_j}$ 满足鞅约束，
+
+$$
+\left|\int F_R\,d\gamma\right|
+\le\|h\|_\infty\sup_j\int_{s>R}s\,d\gamma_{k_j}.
+$$
+
+右端趋零由第二题；另一方面 $F_R\to h(x)(y-x)$ 且其绝对值至多 $\|h\|_\infty s$，对极限测度使用支配收敛。于是 $\int h(x)(y-x)\,d\gamma=0$。置 $\lambda(B)=\int_{B\times\mathbb R}(y-x)d\gamma$ 为有限符号测度，其在任意连续紧支撑函数上的积分为零，唯一性给出 $\lambda=0$。因此对每个 Borel 集 $B$ 有 $\int_{\{X\in B\}}Yd\gamma=\int_{\{X\in B\}}Xd\gamma$。由于 $X$ 自身可积且 $\sigma(X)$ 可测，这正是 $\mathbb E_\gamma[Y\mid X]=X$。
+
+</div>
+
+<div data-mb-solution="ch72-ex04-answer" data-mb-for="ch72-ex04">
+
+由凸序存在鞅耦合。对任何一个这样的耦合，因二阶矩有限，由 Cauchy–Schwarz 有 $\mathbb E|XY|\le(\mathbb EX^2\mathbb EY^2)^{1/2}<\infty$。取 $X_R=\max(-R,\min(R,X))$，为关于 $X$ 的有界 Borel 函数。由鞅约束 $\mathbb E[X_RY]=\mathbb E[X_RX]$，两边分别以 $|XY|$、$X^2$ 可积支配，故令 $R\to\infty$ 得 $\mathbb EXY=\mathbb EX^2$。展开平方，
+
+$$
+\mathbb E(Y-X)^2=\mathbb EY^2-2\mathbb EXY+\mathbb EX^2=\mathbb EY^2-\mathbb EX^2.
+$$
+
+若两二阶矩相等，非负随机变量 $(Y-X)^2$ 的期望为零，说明 $Y=X$ 几乎处处。特别地，两者具有相同分布。
+
+</div>
+
+<div data-mb-solution="ch72-ex05-answer" data-mb-for="ch72-ex05">
+
+对任意有界连续 $h$，
+
+$$
+\int h\,d\nu_k=(1-1/k)h(0)+(1/k)h(k)\longrightarrow h(0),
+$$
+
+所以弱极限为 $\delta_0$。然而每个 $\nu_k$ 的均值都是 $(1/k)k=1$，而极限均值为零。对任意 $R>0$，若 $k>R$，尾积分为 $(1/k)k=1$；若 $k\le R$，则尾积分为零。故 $\sup_k\int_{|y|>R}|y|\,d\nu_k=1$，永远不趋零。一阶矩尾一致可积的假设确实排除这种小质量移动到无穷远、却携走固定线性读数的现象。
+
+</div>
+
+## 第七十三章
+
+<div data-mb-solution="ch73-ex01-answer" data-mb-for="ch73-ex01">
+
+若所有递增函数的积分比较成立，任取上集 $U$，其指标函数 $\mathbf1_U$ 递增，所以得到 $\mu(U)\le\nu(U)$。反方向，对递增函数 $h$ 将其所有不同值由小到大写为 $a_1<\cdots<a_k$，则
+
+$$
+h=a_1+\sum_{j=2}^k(a_j-a_{j-1})\mathbf1_{\{h\ge a_j\}}.
+$$
+
+这些超水平集均为上集，非恒定项的系数均正，而两概率对常数项积分相同，故上集质量比较推出 $\int h\,d\mu\le\int h\,d\nu$。若有单调耦合 $(X,Y)$ 满足 $X\le Y$ 几乎处处，则 $h(X)\le h(Y)$ 对每个递增 $h$ 成立，取期望给上述积分比较；特别对指标函数即随机序。
+
+</div>
+
+<div data-mb-solution="ch73-ex02-answer" data-mb-for="ch73-ex02">
+
+对任意 $S\subseteq P$，其向上闭包为 $\uparrow S=\{y:\exists x\in S,\ x\le y\}$。由偏序传递性它是上集，由自反性 $S\subseteq\uparrow S$。若 $\mu\preceq_{\rm st}\nu$，就有
+
+$$
+\mu(S)\le\mu(\uparrow S)\le\nu(\uparrow S).
+$$
+
+这正是全部加权 Hall 条件。反之，若 $U$ 为上集，则 $\uparrow U=U$，将 Hall 条件用于 $S=U$ 就得 $\mu(U)\le\nu(U)$，即随机序。向上闭包不仅把任意源点子集变成上集，也恰描述其质量在单调耦合中允许到达的所有目标点。
+
+</div>
+
+<div data-mb-solution="ch73-ex03-answer" data-mb-for="ch73-ex03">
+
+在有限网络中，所有流量坐标位于对应有限容量区间，流守恒是有限线性等式；故可行流组成非空（例如零流）、闭且有界的有限维集合。总流量是连续线性函数，所以最大值达到。对最大流定义剩余边：原边未饱和时正方向可增流，原边流量大于零时逆方向可减流；可用容量分别是容量减流量与现有流量。若存在从源到汇的剩余路径，取单纯路径及其中最小的正可用容量，沿路径相应增减该值，仍满足容量与中间点守恒，而且源汇流量增加，矛盾。
+
+故从源在剩余图中可达的顶点集合 $W$ 不含汇。所有离开 $W$ 的原边饱和，所有进入 $W$ 的原边流量为零，否则分别具有可越过边界的正向或反向剩余边，违反可达集定义。对 $W$ 内顶点的守恒式相加，内部边相消，流量等于离开切割的流量减进入切割的流量，因而在此最大流上恰等于离开切割的容量和。任意流的总量都不超过任意割容量，这是同一个守恒式加容量不等式。于是最大流量等于最小割容量，证明未要求容量为整数。
+
+</div>
+
+<div data-mb-solution="ch73-ex04-answer" data-mb-for="ch73-ex04">
+
+用左顶点表示源分布、右顶点表示目标分布，源边容量 $\mu(x)$、汇边容量 $\nu(y)$，仅在 $x\le y$ 时连 $x_L\to y_R$ 并给容量一。总量一的流恰好使源边及汇边饱和，中间流给所需耦合。取任一割，记 $S$ 为割内左点集，$T$ 为割内右点集。若有中间边离开割，容量一使割容量至少一；若无，则 $\uparrow S\subseteq T$。此时割容量为
+
+$$
+1-\mu(S)+\nu(T)\ge1-\mu(S)+\nu(\uparrow S)\ge1,
+$$
+
+其中最后用 Hall 条件。因此最小割容量至少一，由上一题及源容量总和为一，最大流恰有总量一，存在耦合。若不存在，则最大流低于一，有割容量低于一；该割不容许任何跨割中间边，因此 $\uparrow S\subseteq T$ 且 $1-\mu(S)+\nu(T)<1$。故 $\mu(\uparrow S)\ge\mu(S)>\nu(T)\ge\nu(\uparrow S)$，向上闭包就是违背随机序的明确上集。
+
+</div>
+
+<div data-mb-solution="ch73-ex05-answer" data-mb-for="ch73-ex05">
+
+第一种情形以 $00,01,10,11$ 为行列顺序，取联合矩阵
+
+$$
+\gamma=\begin{pmatrix}
+0&1/4&0&0\\
+0&1/4&0&0\\
+0&0&0&1/4\\
+0&0&0&1/4
+\end{pmatrix}.
+$$
+
+四行均为 $1/4$、各列依次为 $0,1/2,0,1/2$，且所有非零项均从较小点送到较大点（允许相等），所以是单调耦合。第二种情形，$\mu$ 在 $01,10$ 各一半、$\nu$ 在 $00,11$ 各一半。两坐标在两个分布下都是等概率的零或一，边缘相同。然而上集 $U=\{01,10,11\}$ 有 $\mu(U)=1>\nu(U)=1/2$，排除 $\mu\preceq_{\rm st}\nu$；上集 $V=\{11\}$ 有 $\nu(V)=1/2>\mu(V)=0$，排除 $\nu\preceq_{\rm st}\mu$。故二者不可比较。
+
+</div>
+
+## 第七十四章
+
+<div data-mb-solution="ch74-ex01-answer" data-mb-for="ch74-ex01">
+
+若所有有界 Borel 递增函数积分比较成立，对 Borel 上集 $U$ 取递增指标函数 $\mathbf1_U$ 即得上集比较。假设全部上集比较成立，任给有界 Borel 递增函数 $h$，取常数 $C\ge\|h\|_\infty$，令 $g=h+C\ge0$。对 $t\ge0$，超水平集 $\{g>t\}$ 为 Borel 上集。根据 $g(x)=\int_0^\infty\mathbf1_{\{g(x)>t\}}dt$，Tonelli 定理得
+
+$$
+\int g\,d\mu=\int_0^\infty\mu(g>t)dt\le\int_0^\infty\nu(g>t)dt=\int g\,d\nu.
+$$
+
+再从两边减去相同的常数积分 $C$，得到原有界递增函数的比较。
+
+</div>
+
+<div data-mb-solution="ch74-ex02-answer" data-mb-for="ch74-ex02">
+
+地板函数、乘以正数或除以正数、与常数取最大和最小，均为非递减 Borel 操作，所以 $q_k$ 为非递减 Borel 函数，取值在从 $-k$ 到 $k$ 的有限网格 $\{j/k:-k^2\le j\le k^2,\ j\in\mathbb Z\}$ 中。当 $k>|t|+1$，截断不活跃且 $0\le t-q_k(t)<1/k$，故逐点趋于恒等。于是逐坐标的 $Q_k$ 也是 Borel、保序、有限值域且逐点趋于恒等。若 $\mu\preceq_{\rm st}\nu$，任取有限网格递增函数 $\varphi$，$\varphi\circ Q_k$ 是有界 Borel 递增函数，通过推前积分公式获得
+
+$$
+\int\varphi\,d\mu_k=\int\varphi\circ Q_k\,d\mu
+\le\int\varphi\circ Q_k\,d\nu=\int\varphi\,d\nu_k.
+$$
+
+故离散分布仍有随机序。对任意有界连续 $h$，由 $Q_k(x)\to x$ 及 $h$ 有界，可分别对 $\mu,\nu$ 用支配收敛，得到 $\int h\,d\mu_k\to\int h\,d\mu$、$\int h\,d\nu_k\to\int h\,d\nu$，即边缘弱收敛。
+
+</div>
+
+<div data-mb-solution="ch74-ex03-answer" data-mb-for="ch74-ex03">
+
+由边缘弱收敛，两个概率序列分别一致紧。具体取原边缘的高概率紧方箱，充分细的网格映像仍在稍大方箱内，对有限个粗网格再扩大方箱即可。给定 $\epsilon>0$，可以分别找到紧集 $K_1,K_2$ 使 $\sup_k\mu_k(K_1^c)<\epsilon/2,\sup_k\nu_k(K_2^c)<\epsilon/2$。对单调耦合 $\gamma_k$，
+
+$$
+\gamma_k((K_1\times K_2)^c)\le\mu_k(K_1^c)+\nu_k(K_2^c)<\epsilon.
+$$
+
+故一致紧。由 Prokhorov 定理抽取弱收敛子列。对联合弱极限，取纯坐标有界连续函数作为测试，利用上一题的边缘弱收敛，说明它的边缘为 $\mu,\nu$。集合 $C=\{(x,y):x_i\le y_i,\forall i\}$ 是各闭半空间之交，故闭。各 $\gamma_k(C)=1$，Portmanteau 定理给极限 $\gamma(C)\ge\limsup_j\gamma_{k_j}(C)=1$，即 $\gamma(C)=1$。这里只用到边缘的有界连续测试与一个闭集的概率，不需传递无界一阶矩积分，因此无需额外的矩尾一致可积性。
+
+</div>
+
+<div data-mb-solution="ch74-ex04-answer" data-mb-for="ch74-ex04">
+
+若 $\mu\preceq_{\rm st}\nu$，每条射线 $(t,\infty)$ 为 Borel 上集，故 $\mu((t,\infty))\le\nu((t,\infty))$，也即 $F_\mu(t)\ge F_\nu(t)$。反过来，若上述分布函数比较对每个 $t$ 成立，则对于 $u\in(0,1)$，$\{t:F_\nu(t)\ge u\}\subseteq\{t:F_\mu(t)\ge u\}$，从而分位数 $q_\mu(u)=\inf\{t:F_\mu(t)\ge u\}$ 满足 $q_\mu(u)\le q_\nu(u)$。取共同均匀变量 $U$，定义 $X=q_\mu(U),Y=q_\nu(U)$。分位数的推前分布性质（可由 $\mathbb P(q_\mu(U)\le t)=\mathbb P(U\le F_\mu(t))=F_\mu(t)$ 直接核对）保证两边缘为 $\mu,\nu$；且 $X\le Y$，所以形成单调耦合，并推出随机序。
+
+</div>
+
+<div data-mb-solution="ch74-ex05-answer" data-mb-for="ch74-ex05">
+
+由随机序定理，取单调耦合 $(X,Y)$。因一阶可积，对每个坐标 $Y_i-X_i\ge0$ 且可积；各坐标均值相等给出 $\mathbb E(Y_i-X_i)=0$，故每个差几乎处处为零。有限多个坐标同时相等的事件仍为满测度，遂 $X=Y$ 几乎处处，因此分布相同。凸序不蕴含随机序：取 $\mu=\delta_0,\nu=(\delta_{-1}+\delta_1)/2$，由 Jensen 有 $\mu\preceq_{\rm cx}\nu$，两者均值同为零但分布不同，所以不可有 $\mu\preceq_{\rm st}\nu$。随机序不蕴含凸序：取 $\mu=\delta_0,\nu=\delta_1$，常量有序耦合给出 $\mu\preceq_{\rm st}\nu$，而均值不同，不能满足凸序（仿射函数的两个方向测试要求同均值）。
+
+</div>
+
+## 第七十五章
+
+<div data-mb-solution="ch75-ex01-answer" data-mb-for="ch75-ex01">
+
+取 $\gamma_{ij}=a_i b_j$，有 $\sum_j\gamma_{ij}=a_i\sum_jb_j=a_i$，列和同理，故集合非空。每项非负且 $\gamma_{ij}\le a_i\le1$，所有约束为闭的线性等式或不等式，故这是有限维闭有界集，从而紧。成本线性连续，达到最小值。
+
+若 $\phi_i+\psi_j\le c_{ij}$，逐项乘以 $\gamma_{ij}$ 后求和，利用行列和，得到
+
+$$
+\sum_{i,j}\gamma_{ij}c_{ij}
+-\sum_i a_i\phi_i-\sum_j b_j\psi_j
+=\sum_{i,j}\gamma_{ij}(c_{ij}-\phi_i-\psi_j)\ge0.
+$$
+
+这也说明任意可行对偶目标不超过原问题的最小值。
+
+</div>
+
+<div data-mb-solution="ch75-ex02-answer" data-mb-for="ch75-ex02">
+
+取趋于某向量的锥内序列，以参数 $\eta^{(k)}\ge0,t^{(k)}\ge0$ 表示。行和向量收敛，故 $\sum_{i,j}\eta^{(k)}_{ij}$ 有界，逐项非负保证整个矩阵有界。取子列使 $\eta^{(k)}$ 收敛到 $\eta\ge0$。第三坐标减去 $\sum_{ij}c_{ij}\eta^{(k)}_{ij}$ 即为 $t^{(k)}$，沿此子列也收敛至某 $t\ge0$；于是极限仍有锥的参数表示，闭性得证。
+
+设原最优值为 $V$，$\epsilon>0$。$(a,b,V-\epsilon)$ 位于锥外，因为存在相应参数将意味着 $\eta\in\Pi(a,b)$ 且其成本不超过 $V-\epsilon$。锥的严格分离给出在全锥非负、在该点严格为负的线性泛函 $(u,v,w)$（锥含零且可正比例扩张，故可取过原点的分离超平面）。因 $(0,0,1)\in K$，有 $w\ge0$；又
+
+$$
+u\cdot a+v\cdot b+wV\ge0,\qquad
+u\cdot a+v\cdot b+w(V-\epsilon)<0,
+$$
+
+所以 $w\epsilon>0$，从而 $w>0$。锥中由单项单位矩阵且 $t=0$ 产生的向量，对该泛函的值为 $u_i+v_j+wc_{ij}\ge0$。定义 $\phi_i=-u_i/w,\psi_j=-v_j/w$，即有 $\phi_i+\psi_j\le c_{ij}$，且对偶值大于 $V-\epsilon$。这对任意 $\epsilon>0$ 成立，结合第一题的弱对偶，对偶上确界恰为 $V$。
+
+</div>
+
+<div data-mb-solution="ch75-ex03-answer" data-mb-for="ch75-ex03">
+
+由边缘约束，
+
+$$
+\gamma=\begin{pmatrix}s&2/3-s\\1/4-s&1/12+s\end{pmatrix},
+\qquad 0\le s\le1/4.
+$$
+
+成本 $3(2/3-s)+2(1/4-s)+(1/12+s)=31/12-4s$ 关于 $s$ 严格递减，故唯一最优参数是 $s=1/4$，最优矩阵为
+
+$$
+\gamma^*=\begin{pmatrix}1/4&5/12\\0&1/3\end{pmatrix}.
+$$
+
+取 $\phi=(0,-2),\psi=(0,3)$，价格和为 $\left(\begin{smallmatrix}0&3\\-2&1\end{smallmatrix}\right)$，逐项不大于成本，且第一个、第二个和第四个位置等于成本，对应 $\gamma^*$ 的全部正项。因此差额为零，值为 $3(5/12)+1/3=19/12$。也可用差额公式证明唯一性：第三个位置的松弛量为四，故每个最优矩阵必须令 $\gamma_{21}=0$，边缘和随之唯一确定整个矩阵。
+
+</div>
+
+<div data-mb-solution="ch75-ex04-answer" data-mb-for="ch75-ex04">
+
+令 $f(x)=\min_y(d(x,y)-\psi(y))$。三角不等式使每一项在两个输入 $x,x'$ 间之差的绝对值不超过 $d(x,x')$，所以取最小值仍保有相同界。更明确地，取达到 $f(x')$ 的网点 $y'$，有 $f(x)\le d(x,y')-\psi(y')\le f(x')+d(x,x')$；交换两点得到绝对值不等式。
+
+价格可行性给 $\phi(x)\le\min_y(d(x,y)-\psi(y))=f(x)$；又选 $y=x$ 得 $f(x)\le-\psi(x)$。因为边缘质量非负，
+
+$$
+\sum_i a_i f(z_i)-\sum_j b_j f(z_j)
+\ge\sum_i a_i\phi_i+\sum_j b_j\psi_j.
+$$
+
+Lipschitz 条件意味着 $(f,-f)$ 本身是可行价格，故强对偶已化为单势上确界。归一化 $f(z_1)=0$ 不改变目标值（两总质量均为一），并使每个 $|f(z_i)|\le d(z_i,z_1)$。归一化可行集闭有界，线性目标达到其最大值。这证明有限度量成本的最大值形式。
+
+</div>
+
+<div data-mb-solution="ch75-ex05-answer" data-mb-for="ch75-ex05">
+
+行列按 $0,1,3$ 排序，取
+
+$$
+\gamma=\begin{pmatrix}
+0&1/4&1/4\\
+0&0&1/2\\
+0&0&0
+\end{pmatrix}.
+$$
+
+行和为 $(1/2,1/2,0)$，列和为 $(0,1/4,3/4)$。成本等于 $(1/4)\cdot1+(1/4)\cdot3+(1/2)\cdot2=2$。归一化势 $f(x)=-x$ 满足 $f(0)=0$ 且 $1$-Lipschitz。目标值为
+
+$$
+\left(-\tfrac12\right)
+-\left(-\tfrac14-\tfrac94\right)=2.
+$$
+
+原问题可行值与对偶可行值相等，因此由弱对偶知二者同时最优。
+
+</div>
+
+## 第七十六章
+
+<div data-mb-solution="ch76-ex01-answer" data-mb-for="ch76-ex01">
+
+乘积测度 $\mu\otimes\nu$ 给出一个耦合，且 $0\le d(x,y)\le\operatorname{diam}(M)<\infty$，故下确界 $V$ 有限。取耦合序列 $\pi_\ell$ 令其成本趋于 $V$。由于 $M\times M$ 仍为紧度量空间，概率测度的弱序列紧性保证存在弱收敛子列，记其极限为 $\pi$。对任意连续实函数 $h$ 在 $M$ 上，函数 $(x,y)\mapsto h(x)$ 连续有界，故
+
+$$
+\int h(x)\,d\pi=\lim_{\ell}\int h(x)\,d\pi_\ell=\int h\,d\mu
+$$
+
+（极限沿子列），第一边缘为 $\mu$（紧度量空间上的连续函数测试区分 Borel 概率测度）。第二边缘同理为 $\nu$。而成本函数 $(x,y)\mapsto d(x,y)$ 连续有界，故 $\int d\,d\pi=\lim_\ell\int d\,d\pi_\ell=V$。这说明 $\pi$ 达到下确界。
+
+</div>
+
+<div data-mb-solution="ch76-ex02-answer" data-mb-for="ch76-ex02">
+
+记 $P$ 把单元 $A_i$ 映到网点 $z_i$，$d(x,Px)\le\delta$。原耦合推送出的 $(P,P)_\#\pi$ 具有离散边缘。由三角不等式，
+
+$$
+d(Px,Py)\le d(x,y)+2\delta,
+$$
+
+取期望及下确界得 $W_1(\mu_\delta,\nu_\delta)\le W_1(\mu,\nu)+2\delta$。
+
+现在取离散最优矩阵 $\gamma$、边缘 $a_i=\mu(A_i),b_j=\nu(A_j)$。若 $\gamma_{ij}>0$，则由非负性及行列和知 $a_i,b_j>0$，因此可构造归一化限制 $\mu_i=\mu|_{A_i}/a_i$、$\nu_j=\nu|_{A_j}/b_j$。令
+
+$$
+\pi=\sum_{\gamma_{ij}>0}\gamma_{ij}\,\mu_i\otimes\nu_j.
+$$
+
+其第一边缘在每个非零单元上的分量为 $\sum_j\gamma_{ij}\mu_i=a_i\mu_i$，相加即 $\mu$；第二边缘相同论证。零质量单元全行或全列为零，既不影响和，也不进行除零定义。每项乘积测度集中于 $A_i\times A_j$，其点对的距离不超过 $d(z_i,z_j)+2\delta$。故 $\int d\,d\pi\le W_1(\mu_\delta,\nu_\delta)+2\delta$。结合两方向不等式正是所求误差界。
+
+</div>
+
+<div data-mb-solution="ch76-ex03-answer" data-mb-for="ch76-ex03">
+
+令 $D$ 为单势上确界。对可行势和任一耦合，以边缘积分差写成 $\int(f(x)-f(y))\,d\pi(x,y)$，不超过 $\int d(x,y)d\pi$，故 $D\le W_1$。
+
+反向上，由上一章的有限度量成本对偶，离散问题有最优势 $f_\delta$。定义 $F_\delta(x)=\min_i(f_\delta(z_i)+d(x,z_i))$。每项均为 $1$-Lipschitz，最小值同样如此。对网点 $z_j$，由离散 Lipschitz 条件，所有项均 $\ge f_\delta(z_j)$，且第 $j$ 项正好为此值，故延拓确实保留网点上的函数值。于是 $|F_\delta(x)-f_\delta(Px)|\le\delta$。积分后分别对 $\mu,\nu$ 使用该误差，得到
+
+$$
+D\ge W_1(\mu_\delta,\nu_\delta)-2\delta
+\ge W_1(\mu,\nu)-4\delta
+$$
+
+（最后用第二题）。令 $\delta\downarrow0$，得 $D=W_1$。
+
+固定 $z_0\in M$，势函数可减去常数 $f(z_0)$。归一化族中每项绝对值不大于 $\operatorname{diam}(M)$，且同有连续模 $t\mapsto t$。Arzelà–Ascoli 定理给出相对紧性，而一致极限仍满足归一化与 Lipschitz 条件，故族本身紧。目标积分差的变化至多为两倍的一致范数误差，因而连续，达到其最大值。
+
+</div>
+
+<div data-mb-solution="ch76-ex04-answer" data-mb-for="ch76-ex04">
+
+距离成本非负，对角耦合说明自距离为零；当 $W_1(\mu,\nu)=0$，第一题的最优耦合满足非负代价 $d(x,y)$ 的积分为零，故几乎处处 $d(x,y)=0$，即 $x=y$，两边缘必相同。交换耦合坐标不改变距离成本，证明对称性。
+
+对任意 $1$-Lipschitz 势 $f$ 与第三份测度 $\lambda$，由第三题，
+
+$$
+\int f\,d(\mu-\lambda)
+=\int f\,d(\mu-\nu)+\int f\,d(\nu-\lambda)
+\le W_1(\mu,\nu)+W_1(\nu,\lambda).
+$$
+
+对 $f$ 取最大值即得到三角不等式。若两边缘分别为 $\delta_x,\delta_y$，其任何耦合均须以概率一集中在 $(x,y)$，只有 $\delta_{(x,y)}$ 一种可能，故运输距离必为 $d(x,y)$。对偶也可由 $f(z)=d(z,y)$ 直接得到相同值。
+
+</div>
+
+<div data-mb-solution="ch76-ex05-answer" data-mb-for="ch76-ex05">
+
+若 $W_1(\mu_k,\mu)\to0$，取任意连续实 $h$ 和最优耦合 $\pi_k$。在 $d(x,y)\le\eta$ 的集合上，积分差的被积绝对值至多 $\omega_h(\eta)$；在其余集合上，至多 $2\|h\|_\infty$，而该集合的 $\pi_k$ 质量至多 $W_1(\mu_k,\mu)/\eta$。因而
+
+$$
+\left|\int h\,d(\mu_k-\mu)\right|
+\le\omega_h(\eta)+\frac{2\|h\|_\infty W_1(\mu_k,\mu)}{\eta}.
+$$
+
+固定 $\eta>0$ 后取上极限，右侧趋至 $\omega_h(\eta)$；再令 $\eta\downarrow0$，紧空间连续函数一致连续，得积分差趋零。
+
+若已知 $\mu_k\Rightarrow\mu$，第三题中的归一化 Lipschitz 族在一致范数下紧。对每个 $\epsilon>0$，有限族内 $\epsilon$-网 $f_1,\ldots,f_m$ 存在，故对任何归一化势 $f$ 有 $\left|\int f\,d(\mu_k-\mu)\right|\le\max_j\left|\int f_j\,d(\mu_k-\mu)\right|+2\epsilon$。对全部 $f$ 取上确界得到距离的相同上界；有限测试的最大误差因弱收敛而消失，再令 $\epsilon\downarrow0$ 即得所求。有限网在这里将逐个测试的收敛提升为全族一致收敛。
+
+对实轴例子，任意有界连续 $h$ 的积分差为 $(h(k)-h(0))/k$，绝对值至多 $2\|h\|_\infty/k\to0$，故弱极限为 $\delta_0$。所有到 $\delta_0$ 的耦合都使第二坐标为零，成本为 $\int|x|\,d\mu_k(x)=k/k=1$。所以在非紧空间上弱收敛本身不足以推出 $W_1$ 收敛。
+
+</div>
+
+## 第七十七章
+
+<div data-mb-solution="ch77-ex01-answer" data-mb-for="ch77-ex01">
+
+任取基点 $o,o'$，由三角不等式得 $d(o',x)\le d(o,x)+d(o,o')$，交换两基点得反向的类似上界，故对概率测度的一阶可积性等价。对任意耦合 $\pi$，有
+
+$$
+\int d(x,y)d\pi\le\int d(o,x)d\mu(x)+\int d(o,y)d\nu(y)<\infty.
+$$
+
+乘积测度为可行耦合，故下确界为有限非负值。取耦合序列 $\pi_n$ 使成本趋于下确界。由两个边缘测度的紧性，对任意 $\epsilon>0$ 可取紧集 $K_1,K_2$ 使各边缘在相应紧集外的质量小于 $\epsilon/2$。原耦合在 $K_1\times K_2$ 外的质量至多这两个量的和，故一致紧。Polish 乘积空间上的 Prokhorov 定理给出弱收敛子列 $\pi_{n_j}\Rightarrow\pi$。两个投影都是连续映射，因此极限仍有原边缘。固定 $R>0$，用有界连续测试 $d\wedge R$ 得
+
+$$
+\int(d\wedge R)d\pi=\lim_j\int(d\wedge R)d\pi_{n_j}
+\le W_1(\mu,\nu).
+$$
+
+令 $R\uparrow\infty$，单调收敛给成本不超过下确界；而 $\pi$ 可行，故恰等于下确界。这证明最优耦合存在。
+
+</div>
+
+<div data-mb-solution="ch77-ex02-answer" data-mb-for="ch77-ex02">
+
+记 $r(x)=d(o,x)$。由于 $r\,d\mu$、$r\,d\nu$ 都是有限 Borel 测度，且 Polish 空间上有限 Borel 测度紧，对任意给定 $\epsilon>0$，可取紧集 $K$ 使两份加权测度在其外的质量之和小于 $\epsilon$。可将 $o$ 加入 $K$，仍紧。紧性保证有限 $\epsilon$-网存在，将 $o$ 也列为网点。构造 $P$ 将 $K$ 内的点送至第一个符合距离不超过 $\epsilon$ 的网点，其他点送至 $o$；因为半径球和 $K$ 都为 Borel 集，该映射可测。
+
+于是 $\int d(x,Px)d\mu\le\epsilon+\int_{M\setminus K}r\,d\mu$，对 $\nu$ 同理，所以二者之和小于 $3\epsilon$，可以任意小。
+
+记 $A_i=P^{-1}(z_i)$，$a_i=\mu(A_i),b_i=\nu(A_i)$。若离散耦合矩阵的一项 $\gamma_{ij}>0$，行列和保证 $a_i,b_j>0$，才能且只需在这些单元上定义归一化限制 $\mu_i,\nu_j$。所有零质量行列皆为零，不参与提升公式 $\pi=\sum_{\gamma_{ij}>0}\gamma_{ij}\mu_i\otimes\nu_j$。第一边缘为 $\sum_i a_i\mu_i=\mu$，第二边缘为 $\nu$，故提升合法。
+
+</div>
+
+<div data-mb-solution="ch77-ex03-answer" data-mb-for="ch77-ex03">
+
+记 $e_\mu,e_\nu$ 为量化误差。原耦合推送为离散耦合，由 $d(Px,Py)\le d(x,y)+d(x,Px)+d(y,Py)$，得 $W_1(\mu_P,\nu_P)\le W_1(\mu,\nu)+e_\mu+e_\nu$。另一方面，取离散最优矩阵并按第二题提升为 $\pi$。由 $d(x,y)\le d(Px,Py)+d(x,Px)+d(y,Py)$，积分中的三个值分别为离散最优成本及两个边缘量化误差，故 $W_1(\mu,\nu)\le W_1(\mu_P,\nu_P)+e_\mu+e_\nu$。二者合为绝对差界。
+
+令 $D$ 为归一化 Lipschitz 势的上确界。对任意势 $f$ 与任一耦合，积分差是 $\int(f(x)-f(y))d\pi\le\int d(x,y)d\pi$，故 $D\le W_1$。由有限对偶取离散势 $f_P$ 使 $f_P(o)=0$，并令 $F_P(x)=\min_i[f_P(z_i)+d(x,z_i)]$，此延拓保持 $1$-Lipschitz 性与网点取值（由三角不等式及有限势的 Lipschitz 条件），故 $F_P(o)=0$。$|F_P(x)-f_P(Px)|\le d(x,Px)$ 蕴含
+
+$$
+D\ge W_1(\mu_P,\nu_P)-e_\mu-e_\nu\ge W_1(\mu,\nu)-2(e_\mu+e_\nu).
+$$
+
+第二题使两个误差之和趋至零成为可能，所以 $D=W_1$，得到所求对偶。
+
+</div>
+
+<div data-mb-solution="ch77-ex04-answer" data-mb-for="ch77-ex04">
+
+由归一化，所有 $1$-Lipschitz 势满足 $|f(x)|\le r(x)$。取一列 $f_j$ 的积分差趋于对偶上确界；选择包含 $o$ 的可数稠密集 $\{v_k\}$。对每个 $k$，$\{|f_j(v_k)|\}_j$ 有界于 $r(v_k)$，故实数列可抽取收敛子列。对 $k$ 依次抽取并用对角法，得到同时在每个 $v_k$ 收敛的子列（有限稠密集时无需无穷对角法）。
+
+其极限值在稠密集上满足原 $1$-Lipschitz 不等式，并在 $o$ 处为零，故沿任意稠密点逼近序列具有 Cauchy 极限，唯一延拓成归一化 $1$-Lipschitz 势 $f$。对任意 $x\in M$，选 $v_k$ 使距离很小，由
+
+$$
+|f_j(x)-f(x)|\le 2d(x,v_k)+|f_j(v_k)-f(v_k)|
+$$
+
+先让子列指标趋无穷，再让所选距离趋零，得到在 $x$ 点的收敛。最后 $|f_j|\le r$，两边缘的一阶矩有限，故支配收敛给 $\int f_j\,d(\mu-\nu)\to\int f\,d(\mu-\nu)$。$f$ 达到对偶上确界。这种论证不要求每个势或其子列在整个非紧空间全局有界、也不要求一致收敛；共同可积主控足以通过边缘积分。
+
+</div>
+
+<div data-mb-solution="ch77-ex05-answer" data-mb-for="ch77-ex05">
+
+非负性来自距离成本。若 $\mu=\nu$，对角耦合成本为零；若 $W_1=0$，由第一题取到的最优耦合满足 $\int d(x,y)d\pi=0$，故 $d(x,y)=0$ 几乎处处，即 $x=y$ 几乎处处，两边缘相同。转置耦合不改变成本，故对称。对任意 $\lambda\in\mathcal P_1(M)$ 与归一化 Lipschitz 势 $f$，由第三题对偶，
+
+$$
+\int f\,d(\mu-\lambda)=\int f\,d(\mu-\nu)+\int f\,d(\nu-\lambda)
+\le W_1(\mu,\nu)+W_1(\nu,\lambda).
+$$
+
+对势取上确界得到三角不等式。所有成本有限已在第一题证明，因此得到距离。
+
+当第二边缘为 $\delta_y$，任何耦合都令第二坐标等于 $y$ 几乎处处，故成本只能是 $\int d(x,y)d\mu(x)$。取势 $f(x)=d(x,y)-d(o,y)$，它 $1$-Lipschitz、在 $o$ 处为零，且
+
+$$
+\int f\,d(\mu-\delta_y)=\int d(x,y)d\mu(x)
+$$
+
+（归一化常数抵消），恰为运输成本，故为一个最优势。
+
+</div>
+
+## 第七十八章
+
+<div data-mb-solution="ch78-ex01-answer" data-mb-for="ch78-ex01">
+
+设 $W_1(\mu_n,\mu)\to0$，取最优耦合 $\pi_n$，以 $\mu$ 为第二边缘。给定有界连续 $h$ 和 $\epsilon>0$，选紧集 $K$ 使 $\mu(M\setminus K)<\epsilon$。对每个中心 $y_0\in K$，由连续性取小半径 $\delta_{y_0}>0$，使距离中心小于 $2\delta_{y_0}$ 时 $h$ 值与中心之差小于 $\epsilon/2$。有限个半径 $\delta_{y_0}$ 的球覆盖 $K$，取 $\eta$ 为这些半径最小值的一半。若 $y\in K$ 且 $d(x,y)\le\eta$，$x,y$ 均在一个中心的两倍半径内，故 $|h(x)-h(y)|<\epsilon$。其余点对的 $\pi_n$ 质量至多 $\mu(M\setminus K)+\pi_n(d>\eta)\le\epsilon+W_1(\mu_n,\mu)/\eta$。于是
+
+$$
+\left|\int h\,d(\mu_n-\mu)\right|
+\le\epsilon+2\|h\|_\infty(\epsilon+W_1(\mu_n,\mu)/\eta).
+$$
+
+固定 $\epsilon$ 先令 $n\to\infty$，再令 $\epsilon\downarrow0$，得积分差趋零，即弱收敛。此外 $x\mapsto d(o,x)$ 属于归一化 Lipschitz 势族，由对偶式及对势取负的对称性，
+
+$$
+\left|\int d(o,x)d\mu_n(x)-\int d(o,x)d\mu(x)\right|
+\le W_1(\mu_n,\mu)\to0.
+$$
+
+这证明一阶矩收敛。
+
+</div>
+
+<div data-mb-solution="ch78-ex02-answer" data-mb-for="ch78-ex02">
+
+记 $r=d(o,\cdot)$。若弱收敛并且 $\int r\,d\mu_n\to\int r\,d\mu$，对固定 $R>0$，弱收敛允许测试连续有界函数 $r\wedge R$，所以
+
+$$
+\int(r-R)_+\,d\mu_n=\int r\,d\mu_n-\int(r\wedge R)\,d\mu_n
+\to\int(r-R)_+\,d\mu.
+$$
+
+因 $r$ 在 $\mu$ 下可积，末项随 $R\to\infty$ 趋零。固定容差后先取足够大 $R$，使极限积分小，再取 $n$ 足够大，使这些 $\mu_n$ 的同类积分小；其余有限个 $n$ 也各自有可积的一阶矩，只需适当增大 $R$ 即统一控制。由于 $r\mathbf1_{\{r>2R\}}\le2(r-R)_+$，故 $\sup_n\int_{r>2R}r\,d\mu_n\to0$，重标阈值即统一尾界。
+
+反过来，若弱收敛且统一矩尾成立，则对固定 $R$，有
+
+$$
+\left|\int r\,d(\mu_n-\mu)\right|
+\le\left|\int(r\wedge R)\,d(\mu_n-\mu)\right|
++\int_{r>R}r\,d\mu_n+\int_{r>R}r\,d\mu.
+$$
+
+第一项随 $n\to\infty$ 趋零，最后两项随 $R\to\infty$ 一致变小（$\mu$ 已假设一阶可积）。于是矩收敛。因此这两个条件在弱收敛前提下等价。
+
+</div>
+
+<div data-mb-solution="ch78-ex03-answer" data-mb-for="ch78-ex03">
+
+对 $f\in\mathcal L_o$，$|f|\le r$。定义有界连续截断 $f_R(x)=\max(-R,\min(R,f(x)))$。则 $|f(x)-f_R(x)|\le r(x)\mathbf1_{\{r(x)>R\}}$，由统一矩尾可使所有 $\mu_n$ 以及 $\mu$ 的截断误差一致很小。固定 $R$ 后，弱收敛给 $\int f_Rd(\mu_n-\mu)\to0$。再令 $R\to\infty$，即得固定势的积分差趋零。
+
+给定 $\epsilon>0$，先取 $R\ge1$ 使 $\sup_n\int_{r>R}r\,d\mu_n$ 与 $\int_{r>R}r\,d\mu$ 都小于 $\epsilon/2$。由弱收敛概率族在 Polish 空间上的一致紧性，找到一个共同紧集 $K$，使 $\sup_n\mu_n(M\setminus K)$ 和 $\mu(M\setminus K)$ 均小于 $\epsilon/(2R)$。于是
+
+$$
+\int_{M\setminus K}r\,d\mu_n
+\le\int_{r>R}r\,d\mu_n+R\mu_n(M\setminus K)<\epsilon.
+$$
+
+同理 $\mu$ 的外部一阶矩也小于 $\epsilon$，得到统一加权紧性。
+
+</div>
+
+<div data-mb-solution="ch78-ex04-answer" data-mb-for="ch78-ex04">
+
+取第三题中的紧集 $K$。归一化 $1$-Lipschitz 势在 $K$ 上都满足 $|f(x)|\le r(x)\le\max_{x\in K}r(x)$，并有共同连续模 $t\mapsto t$。Arzelà–Ascoli 给出限制族在 $C(K)$ 的一致范数下全有界，因此存在有限网 $f_j|_K$，其中 $f_j$ 都取自原函数族（先以较小容差覆盖再从各相交球内选原族元素，也可得到同样的 $\epsilon$-网）。对任意 $f$，选择 $\sup_K|f-f_j|\le\epsilon$ 的一项。在 $K$ 内，$\int |f-f_j|d(\mu_n+\mu)\le2\epsilon$；在外部，$|f-f_j|\le2r$，由第三题的加权紧性得该部分积分小于 $4\epsilon$。因此
+
+$$
+\left|\int f\,d(\mu_n-\mu)\right|
+\le\max_j\left|\int f_j\,d(\mu_n-\mu)\right|+6\epsilon.
+$$
+
+对原函数族取上确界，左侧由对偶等于 $W_1(\mu_n,\mu)$，第一项因第三题且网点有限而趋零。故 $\limsup W_1(\mu_n,\mu)\le6\epsilon$，任意 $\epsilon>0$ 即得趋零。这一步强调的是在紧集上的全族一致控制，加上紧集外的积分误差，而非在整个空间的统一一致逼近。
+
+</div>
+
+<div data-mb-solution="ch78-ex05-answer" data-mb-for="ch78-ex05">
+
+取基点为零，对任何有界连续函数 $h$，
+
+$$
+\int h\,d(\mu_n^{(\theta)}-\delta_0)=n^{-\theta}(h(n)-h(0)),
+$$
+
+绝对值至多 $2n^{-\theta}\|h\|_\infty\to0$，故对所有 $\theta>0$ 弱极限均为 $\delta_0$。由上一章到单点的运输距离公式，
+
+$$
+W_1(\mu_n^{(\theta)},\delta_0)=\int |x|d\mu_n^{(\theta)}(x)=n^{1-\theta}.
+$$
+
+于是 $\theta>1$ 时趋零；$\theta=1$ 时恒为一；$0<\theta<1$ 时趋于无穷。统一矩尾为
+
+$$
+\sup_n\int_{\{|x|>R\}}|x|\,d\mu_n^{(\theta)}
+=\sup_{n>R}n^{1-\theta}
+$$
+
+（取 $R\ge1$）。$\theta>1$ 时该上确界趋零；$\theta=1$ 时恒为一；$\theta<1$ 时对任意有限 $R$ 上确界都是无穷。这同第一至四题组合得到的等价判据一致。
+
+</div>
+
+## 第七十九章
+
+<div data-mb-solution="ch79-ex01-answer" data-mb-for="ch79-ex01">
+
+可分性给可数个半径 $1/n$ 开球覆盖 $F$；按索引从每个球中去掉前面的球，得到直径不超过 $2/n$ 的 Borel 分割 $A_k$。设 $q_k=\nu(A_k)$，共同边缘的假设意味着 $\pi(E\times A_k)=\tau(A_k\times G)=q_k$。对 $q_k>0$ 定义归一化限制 $\pi_k,\tau_k$，再令 $\Gamma_n=\sum_{k:q_k>0}q_k\pi_k\otimes\tau_k$。权重之和为一，故为概率。第一对边缘为 $\sum_kq_k\pi_k=\pi$，最后一对边缘同理为 $\tau$，因为被投影掉的因子是概率，且省略的零质量单元不贡献任何测度。每个乘积项的两中间点同属于 $A_k$，故其距离至多 $2/n$。
+
+</div>
+
+<div data-mb-solution="ch79-ex02-answer" data-mb-for="ch79-ex02">
+
+四个坐标边缘分别固定为 $\pi_E,\nu,\nu,\tau_G$。给定任意 $\epsilon>0$，为每个边缘取紧集，令各自外部概率小于 $\epsilon/4$；四者的乘积紧，且其补集在 $\Gamma_n$ 下概率小于 $\epsilon$。由 Prokhorov 定理抽取 $\Gamma_{n_j}\Rightarrow\Gamma$，连续投影保持原两对边缘。令 $h=1\wedge d_F(y,y')$，则它有界连续且 $\Gamma_{n_j}$ 下积分最多 $2/n_j$，故 $\Gamma$ 下积分为零。因 $h\ge0$，$y=y'$ 几乎处处。取 $\Gamma$ 的 $(x,y,z)$ 边缘，前两坐标就是 $\pi$，后两坐标等于原 $(y',z)$ 的 $\tau$，所需三坐标分布构成。
+
+</div>
+
+<div data-mb-solution="ch79-ex03-answer" data-mb-for="ch79-ex03">
+
+若更换基点 $o'$，三角不等式给 $d(o',x)\le d(o',o)+d(o,x)$，由 Minkowski 得新矩根不超过旧矩根加固定距离；反向交换基点，有限性等价。取独立耦合即可得到非空可行集；对于任一耦合，$\|d(x,y)\|_p\le\|d(o,x)\|_p+\|d(o,y)\|_p$ 由 Minkowski，故成本有限。令 $\pi_j$ 为趋近下确界的序列，固定边缘的紧性给一致紧，再由 Prokhorov 取得弱极限 $\pi$，连续投影保证可行性。对每个 $R>0$，弱收敛给
+
+$$
+\int(d^p\wedge R)d\pi=\lim_j\int(d^p\wedge R)d\pi_j\le\lim_j\int d^p d\pi_j=W_p(\mu,\nu)^p.
+$$
+
+单调收敛给同一不等式于 $d^p$，可行性给反向，于是最优耦合存在。若距离为零，最优耦合几乎处处满足 $x=y$，两个边缘相等；若边缘相等，则对角耦合成本为零。
+
+</div>
+
+<div data-mb-solution="ch79-ex04-answer" data-mb-for="ch79-ex04">
+
+选取 $\mu,\nu$ 和 $\nu,\lambda$ 间最优耦合，由黏合引理得到三坐标联合律 $\gamma$。其中 $(x,z)$ 边缘可行，故
+
+$$
+W_p(\mu,\lambda)\le\|d(x,z)\|_{L^p(\gamma)}
+\le\|d(x,y)+d(y,z)\|_p
+\le\|d(x,y)\|_p+\|d(y,z)\|_p
+=W_p(\mu,\nu)+W_p(\nu,\lambda).
+$$
+
+而在实线上，三个点质量 $\delta_0,\delta_1,\delta_2$ 的对间耦合唯一，$W_p$ 距离依次为 $1,1,2$，所以当 $p>1$，$W_p^p(\delta_0,\delta_2)=2^p>2=W_p^p(\delta_0,\delta_1)+W_p^p(\delta_1,\delta_2)$。
+
+</div>
+
+<div data-mb-solution="ch79-ex05-answer" data-mb-for="ch79-ex05">
+
+任一概率空间上 $\|h\|_p\le\|h\|_q$（Hölder 或 Jensen）；应用于 $q$ 的最优耦合，即有 $W_p\le W_q$。第二边缘为 $\delta_y$ 时，第二坐标几乎处处为 $y$，第一坐标按 $\mu$ 分布，故耦合唯一且 $W_p(\mu,\delta_y)^p=\int d(x,y)^p\,d\mu$。若空间紧且直径 $D>0$，由 $d^p\le D^{p-1}d$，取 $W_1$ 的最优耦合得
+
+$$
+W_1\le W_p\le D^{1-1/p}W_1^{1/p}.
+$$
+
+任意 $W_p$ 收敛于是等价于 $W_1$ 收敛。若 $D=0$，非空度量空间只有一个点，所有概率测度相同，结论直接成立。
+
+</div>
+
+## 第八十章
+
+<div data-mb-solution="ch80-ex01-answer" data-mb-for="ch80-ex01">
+
+设 $r(x)=d(o,x)$。弱收敛给 $\int(r^p\wedge R^p)d\mu_n\to\int(r^p\wedge R^p)d\mu$。若原矩收敛且极限矩有限，差值 $\int(r^p-R^p)_+d\mu_n$ 也收敛到同样的极限积分。后者随 $R$ 变大趋零；先对充分大 $n$ 应用收敛，再控制有限个其余 $n$，即可让上述差值的全体 supremum 小到任意程度。因为 $r^p\mathbf1_{\{r>2R\}}\le 2(r^p-R^p)_+$，得到统一矩尾。反过来，统一矩尾意味着所有原矩一致有界（在 $r\le R$ 的部分最多 $R^p$）；故所有极限截断矩均有同一上界，再由单调收敛知 $\mu$ 的原矩有限。对 $\mu_n$ 使用统一尾部、对 $\mu$ 使用自身可积性，原矩与截断矩之差都随 $R\to\infty$ 消失，截断矩已收敛，故原矩收敛。
+
+</div>
+
+<div data-mb-solution="ch80-ex02-answer" data-mb-for="ch80-ex02">
+
+将 $\mu$ 并入序列族。先取 $R$ 使各测度的 $r>R$ 矩尾小于 $\epsilon^p/2$，再用一致紧性取 $K$ 使各测度在 $K$ 外质量小于 $\epsilon^p/(2R^p)$，于是 $K$ 外原矩均小于 $\epsilon^p$。取 $K$ 的有限 $\epsilon$ 网，围绕各网点选半径在 $(\epsilon,2\epsilon)$ 中且球面为 $\mu$ 零集的开球：互不相交的正质量球面至多可数个，故可以避开。按球的先后划分，加上球并集的补集，边界均含于有限个零质量球边界之并。球内映到网点，外部映到 $o$。球并集覆盖 $K$，因此映射耦合的成本至多 $(2\epsilon)^p+\epsilon^p$。各单元概率由弱收敛趋向极限值，量化后的共同点集有限，所以其全变差 $t_n\to0$。将每点共有的质量保持原地，剩余两个质量均为 $t_n$ 的测度若非零就取积除以 $t_n$ 配对；所有移动距离小于等于有限直径 $D$，故量化测度间距离至多 $Dt_n^{1/p}$。联合三角不等式，原始距离的上极限最多 $2(2^p+1)^{1/p}\epsilon$，令 $\epsilon\downarrow0$ 即可。
+
+</div>
+
+<div data-mb-solution="ch80-ex03-answer" data-mb-for="ch80-ex03">
+
+对给定 $0<\epsilon<1$ 令 $\delta_k=2^{-k}$。Cauchy 性给 $N_k$，使 $n\ge N_k$ 时 $W_p(\mu_n,\mu_{N_k})^p<\epsilon2^{-k-2}\delta_k^p$。在 $\mu_{N_k}$ 下取紧 $L_k$，剩余质量小于 $\epsilon2^{-k-2}$。经最优耦合，距离大于 $\delta_k$ 的概率由 Markov 不超过 $\epsilon2^{-k-2}$，故 $L_k$ 的闭 $\delta_k$ 邻域在每个 $n\ge N_k$ 下质量大于 $1-\epsilon2^{-k-1}$。对有限个早期测度选取同样质量保证的各自紧集，合并进 $L_k$ 得 $K_k$，从而全部测度均满足 $\mu_n(\{d(x,K_k)>\delta_k\})\le\epsilon2^{-k-1}$。交集
+
+$$
+K=\bigcap_{k\ge1}\{x:d(x,K_k)\le\delta_k\}
+$$
+
+具有 $\inf_n\mu_n(K)\ge1-\epsilon/2$。它闭。任意 $\eta>0$ 选 $\delta_k<\eta/3$，将紧集 $K_k$ 以有限个半径 $\eta/3$ 球覆盖；每个 $K$ 中的点离 $K_k$ 最多 $\delta_k$，因此被相同球心的半径 $\eta$ 球覆盖，故 $K$ 全有界。度量空间完备，闭集 $K$ 完备且全有界，所以紧。并不是说任何单个闭邻域紧，而是交集同时具备任意精细的有限覆盖。
+
+</div>
+
+<div data-mb-solution="ch80-ex04-answer" data-mb-for="ch80-ex04">
+
+给定 $\epsilon>0$，选 $N$，使 $n\ge N$ 时 $W_p(\mu_n,\mu_N)\le\epsilon$。在这些最优耦合下，
+
+$$
+(r(x)-R)_+\le d(x,y)+(r(y)-R)_+.
+$$
+
+于是 Minkowski 给 $\|(r-R)_+\|_{L^p(\mu_n)}\le\epsilon+\|(r-R)_+\|_{L^p(\mu_N)}$。右侧第二项由支配收敛趋零，早期有限个测度也满足其各自尾范数趋零。令 $R\to\infty$ 后对全序列的尾范数上极限至多 $\epsilon$，再让 $\epsilon\downarrow0$。用 $r\mathbf1_{\{r>2R\}}\le2(r-R)_+$，提升至 $p$ 次方并积分，得到统一 $p$ 阶矩尾。上一题的一致紧性给弱收敛子列；第一题使弱极限属于 $\mathcal P_p$，第二题使子列在 $W_p$ 下收敛，原 Cauchy 性与三角不等式使全体收敛。此处直接使用的是 $L^p$ 范数，即矩的 $p$ 次方根；未开方的 $\int d^p$ 一般不能满足三角不等式，因此不能替换整条推理。
+
+</div>
+
+<div data-mb-solution="ch80-ex05-answer" data-mb-for="ch80-ex05">
+
+选包含 $o$ 的可数稠密点集 $S$。所有有限支撑在 $S$ 中、质量为有理非负数且总和为一的概率测度构成可数集。任意 $\mu\in\mathcal P_p$ 与 $\epsilon>0$，可取紧集 $K$ 使 $K$ 外 $p$ 阶矩小于 $\epsilon^p$（有限 Borel 测度 $r^p\,d\mu$ 紧）。用 $S$ 中有限网点覆盖 $K$，将其中点映至距离小于 $\epsilon$ 的网点，其余映至 $o$，所得量化误差不超过 $2^{1/p}\epsilon$。有限支撑上的权重向量可用有理概率向量近似（例如先对各权重向下取有理网格点，最后把差额交给某一坐标），全变差任意小。第二题的有限成本界与三角不等式表明所构造可数集稠密。再对例子，任意有界连续 $h$ 的积分差至多 $2\|h\|_\infty n^{-\theta}\to0$，故总弱收敛到 $\delta_0$。确定点成本公式给
+
+$$
+W_p(\mu_n,\delta_0)=n^{1-\theta/p}.
+$$
+
+当 $\theta>p$ 时趋零；$\theta=p$ 时恒为一；$0<\theta<p$ 时趋于无穷。故弱而非 $W_p$ 收敛恰发生于 $0<\theta\le p$，这时统一 $p$ 阶矩尾失败。
+
+</div>
+
+## 第八十一章
+
+<div data-mb-solution="ch81-ex01-answer" data-mb-for="ch81-ex01">
+
+对 $0<u<1$，由 $F_\mu(-\infty)=0,F_\mu(+\infty)=1$，集合 $\{t:F_\mu(t)\ge u\}$ 非空且有有限下界。因 $F_\mu$ 非减，所有大于其下确界 $a$ 的点均属于该集合；右连续性给 $F_\mu(a)=\lim_{k\to\infty}F_\mu(a+1/k)\ge u$，所以集合正为 $[a,\infty)$。即 $a=Q_\mu(u)\le t$ 当且仅当 $u\le F_\mu(t)$。均匀变量 $U$ 于是满足 $\mathbb P(Q_\mu(U)\le t)=F_\mu(t)$，说明该分布恰为 $\mu$，所以对 $p>0$，$\mathbb E|Q_\mu(U)|^p=\int|x|^p\,d\mu$（允许无穷）。同一个 $U$ 生成的两坐标事件分别等价于 $U\le F_\mu(x)$ 与 $U\le F_\nu(y)$，交事件概率为两阈值的较小者，因此联合分布函数为 $\min(F_\mu(x),F_\nu(y))$。
+
+</div>
+
+<div data-mb-solution="ch81-ex02-answer" data-mb-for="ch81-ex02">
+
+令 $a=x-y'$、$b=x'-y'$、$h=y'-y$，满足 $a\le b$、$h\ge0$。若 $p>1$，$|s|^p$ 的导数严格递增，故 $\int_a^{a+h}(|s|^p)' ds\le\int_b^{b+h}(|s|^p)'ds$，在 $a<b,h>0$ 时严格；若 $p=1$，绝对值是绝对连续的，几乎处处导数为非减符号函数，仍给不等式。整理即得 $c(x,y)+c(x',y')\le c(x,y')+c(x',y)$。
+
+有限支撑情况下最优耦合矩阵集合非空紧，再选使 $\sum ij\gamma_{ij}$ 最大的最优矩阵。若交叉项 $\gamma_{i,j'},\gamma_{i',j}$ 均正（$i<i',j<j'$），同时减去其最小值 $\epsilon$ 并在 $(i,j),(i',j')$ 同时增加 $\epsilon$，行列和不变，成本不增加，所以仍最优；次级目标却严格增加 $\epsilon(i'-i)(j'-j)>0$。故矩阵不含交叉。取任意阈值 $x,y$，两相反矩形事件 $X\le x,Y>y$ 与 $X>x,Y\le y$ 不可能同时正质量，所以联合 CDF $J(x,y)\le\min(F_\mu,F_\nu)$ 的两个差至少一个是零。因此 $J=\min(F_\mu,F_\nu)$，由第一题这等于共同分位数联合分布，该耦合必最优。
+
+</div>
+
+<div data-mb-solution="ch81-ex03-answer" data-mb-for="ch81-ex03">
+
+取第81.3节的截断加下取整映射 $P_n$，它非减且有限值域。对每个 $x$，有 $|P_n(x)-x|\le (|x|-n)_++1/n\to0$，右侧由 $|x|+1$ 控制，因矩有限，可用支配收敛得其在两个原测度下的 $L^p$ 误差趋零。用映射耦合得 $W_p((P_n)_\#\mu,\mu)\to0$，$\nu$ 同理。三角不等式给量化后的两边缘之间的距离趋于 $W_p(\mu,\nu)$。另一方面 $P_nQ_\mu$、$P_nQ_\nu$ 均非减，用共同均匀变量生成有限耦合无交叉，因此上一题给量化边缘的距离恰为 $\|P_nQ_\mu-P_nQ_\nu\|_{L^p}$. 因 $Q_\mu,Q_\nu$ 推送均匀测度到各自原测度，两个量化函数分别 $L^p$ 趋于原来的 $Q_\mu,Q_\nu$。用三角不等式取极限即有 $W_p(\mu,\nu)=\|Q_\mu-Q_\nu\|_{L^p}$。共同分位数耦合的成本正是该范数的 $p$ 次方，故它达到最优。
+
+</div>
+
+<div data-mb-solution="ch81-ex04-answer" data-mb-for="ch81-ex04">
+
+$p>1$ 时，若最优耦合的支撑含两个严格交叉点，可在两点周围选有界开矩形，使两第一坐标的递增和第二坐标的递减在闭包中仍严格。支撑定义给两个矩形均正质量。从各矩形限制取相同正质量 $\epsilon$ 的子测度 $\pi_1,\pi_2$。令 $\Gamma=\pi_1\otimes\pi_2/\epsilon$，那么两点对的边缘各是原子测度。把 $\Gamma$ 的每个样本的第二坐标互换，并将两个新点对的像测度分别加入 $\pi-\pi_1-\pi_2$，得到非负且两边缘不变的耦合。严格交叉交换不等式使每一交换严格降低成本，且紧矩形闭包上有统一正差，故总成本严格下降，矛盾。于是支撑无交叉；在 Polish 空间上支撑全测度，若两个相反阈值矩形都正质量则能各选一个支撑点构成交叉，故不可能。因此联合 CDF 为两个边缘 CDF 的最小值，唯一确定共同分位数联合律。对 $p=1$，取 $\mu=(\delta_0+\delta_1)/2,\nu=(\delta_2+\delta_3)/2$。所有配对成本均为 $\mathbb E Y-\mathbb E X=2$；共同分位数耦合仅在 $(0,2),(1,3)$ 各有质量一半，独立耦合在四点对各有质量四分之一。两者不同，但皆最优。
+
+</div>
+
+<div data-mb-solution="ch81-ex05-answer" data-mb-for="ch81-ex05">
+
+依共同分位数，$0<u\le1/3$ 时点对 $(0,1)$，质量 $1/3$；$1/3<u\le1/2$ 时点对 $(3,1)$，质量 $1/6$；$1/2<u<1$ 时点对 $(3,5)$，质量 $1/2$。故
+
+$$
+W_1=\tfrac13\cdot1+\tfrac16\cdot2+\tfrac12\cdot2=\tfrac53,\qquad
+W_2^2=\tfrac13\cdot1^2+\tfrac16\cdot2^2+\tfrac12\cdot2^2=3.
+$$
+
+所以 $W_2=\sqrt3$。各行质量为 $1/3,2/3$，各列为 $1/2,1/2$，符合原边缘。
+
+</div>
+
+## 第八十二章
+
+<div data-mb-solution="ch82-ex01-answer" data-mb-for="ch82-ex01">
+
+由第81章，分位数函数为非减且 $L^p$，映射保持 $W_p$ 距离；相同等价类的分位数推送相同概率，故单射。给定任意实值非减代表 $q\in L^p(0,1)$，令 $\mu=q_\#du$。则 $\mu\in\mathcal P_p$。对于每个有理 $t$，集合 $\{q(u)\le t\}$ 是长度 $F_\mu(t)$ 的初始区间，所以与 $\{Q_\mu(u)\le t\}$ 至多相差一个端点。取有理 $t$ 对应的零异常集之可数并，则在其外所有有理阈值比较均一致，故 $q=Q_\mu$ 几乎处处。于是满射。非减代表的凸组合非减，故像凸。若 $q_n$ 收敛至 $q$ 于 $L^p$，取非减代表及几乎处处收敛子列，在满测度集合 $E$ 上，对任意 $u<v$ 均有 $q(u)\le q(v)$。对缺失点 $u\notin E$，令其值为左侧 $E$ 上值的上确界；由于 $E$ 在区间内稠密，左侧非空、右侧实值给有限上界。该扩展非减且与 $q$ 几乎处处相等，证明闭性。等距像因此是闭凸集。
+
+</div>
+
+<div data-mb-solution="ch82-ex02-answer" data-mb-for="ch82-ex02">
+
+定义 $Q_t=(1-t)Q_0+tQ_1$，它是非减 $L^p$ 代表，因此对应概率 $\mu_t=(Q_t)_\#du$。由等距公式，
+
+$$
+W_p(\mu_s,\mu_t)=\|Q_s-Q_t\|_p=|s-t|\|Q_1-Q_0\|_p,
+$$
+
+所以是常速测地线。若 $p>1$ 且端点不同，任意另一常速测地线中间点分位数 $q_t$ 满足 $\|Q_1-Q_0\|_p=\|q_t-Q_0\|_p+\|Q_1-q_t\|_p$，两个增量分别具有总距离的 $t$ 和 $1-t$ 倍范数。严格凸性使三角等号只能由两个增量的单位方向一致产生，故 $q_t=Q_0+t(Q_1-Q_0)$。端点相同时所有距离为零，恒曲线唯一。$p=1$ 时 $\delta_0,\delta_1$ 的一条路径为 $\delta_t$，另一条为 $(1-t)\delta_0+t\delta_1$；对后者，分位数函数在 $1-t$ 处从零跳至一，两参数的函数差的绝对值积分正好为 $|s-t|$，所以另一条也为常速测地线，内部点却不同。
+
+</div>
+
+<div data-mb-solution="ch82-ex03-answer" data-mb-for="ch82-ex03">
+
+令 $Q_i=Q_{\mu_i}$、$\overline Q=\sum_i\lambda_i Q_i$，由非减闭凸类知 $\overline Q$ 对应概率 $\overline\mu$。对任意候选分位数 $Q$，展开平方，交叉项因 $\sum_i\lambda_i(\overline Q-Q_i)=0$ 消失，故
+
+$$
+\sum_i\lambda_iW_2(\nu,\mu_i)^2=\sum_i\lambda_i\|Q-Q_i\|_2^2
+=\|Q-\overline Q\|_2^2+\sum_i\lambda_i\|\overline Q-Q_i\|_2^2.
+$$
+
+第一项最小且仅在 $Q=\overline Q$ 几乎处处时为零，故唯一重心为 $\overline Q_\#du$。对 $\delta_0,\delta_2$ 等权，其分位数为常数零、二，平均常数一，所以重心 $\delta_1$，目标值 $(1^2+1^2)/2=1$。普通混合 $\nu=(\delta_0+\delta_2)/2$ 的到两端点距离平方各为二（确定点成本公式），目标值为二，并非平方重心。
+
+</div>
+
+<div data-mb-solution="ch82-ex04-answer" data-mb-for="ch82-ex04">
+
+对每个 $u$，$\sum_i\lambda_i|q-Q_i(u)|^p$ 为严格凸连续函数，当 $|q|\to\infty$ 趋无穷，所以最小点存在且唯一。其导数除以 $p$ 是 $D_u(q)=\sum_i\lambda_i\operatorname{sign}(q-Q_i(u))|q-Q_i(u)|^{p-1}$，严格递增，在所有节点最小值处非正，最大值处非负，故唯一根 $b(u)$ 位于两端之间。若 $u<v$，节点逐个非减，所以对每个固定 $q$，$D_u(q)\ge D_v(q)$。以 $q=b(u)$ 得 $D_v(b(u))\le0$，故其唯一根满足 $b(v)\ge b(u)$。于是 $b$ 非减可测，$|b|^p\le\sum_i|Q_i|^p$，故在 $L^p$ 中并对应一概率。点态最小目标积分给重心最优；若另一个候选分位数与 $b$ 在正测度集上不同，严格点态最小性使其成本差在该集上正（其余非负），积分严格正。因此唯一。$p=2$ 时根方程化为 $\sum_i\lambda_i(q-Q_i(u))=0$，所以 $b(u)=\sum_i\lambda_iQ_i(u)$，恢复制平方公式。
+
+</div>
+
+<div data-mb-solution="ch82-ex05-answer" data-mb-for="ch82-ex05">
+
+对节点 $a_i=Q_i(u)$，候选点 $q$ 的左、右、相等质量分别记 $L,R,C$，其和为一。加权绝对值目标的次梯度区间为 $[L-R-C,L-R+C]=[2L-1,1-2R]$，故含零当且仅当 $L,R\le1/2$，这恰是加权中位数。最小中位数为使累计质量至少一半的最小阈值。当 $u$ 增加时每个节点非减，固定阈值的累计质量非增，所以该最小阈值非减。它位于最小与最大节点之间，绝对值受 $\max_i |Q_i(u)|$ 控制而可积；因此它给合法分位数重心。对等权 $\delta_0,\delta_2$，任意 $\nu$ 的目标由确定点成本公式为
+
+$$
+\frac12\int (|x|+|x-2|)\,d\nu(x)\ge1.
+$$
+
+括号内在 $[0,2]$ 恰为二，区间外严格大于二，故目标取一当且仅当 $\nu([0,2])=1$。因而所有支撑于该区间的概率恰是全部重心。
+
+</div>
+
+## 第八十三章
+
+<div data-mb-solution="ch83-ex01-answer" data-mb-for="ch83-ex01">
+
+对任意耦合，成本积分由边缘性质等于 $\int a\,d\mu+\int b\,d\nu$，不依赖联合分布。取 $\phi=a,\psi=b$；两势之和逐点等于成本，因此对偶值也等于该常数，且接触集为整个 $X\times Y$。弱对偶即证明所有耦合最优。
+
+</div>
+
+<div data-mb-solution="ch83-ex02-answer" data-mb-for="ch83-ex02">
+
+对 $x,x',y\in[0,1]$，
+
+$$
+|(x-y)^2-(x'-y)^2|=|x-x'||x+x'-2y|\le 2|x-x'|.
+$$
+
+交换变量得另一估计。故两个统一连续模均可取 $2\delta$。连续与离散原问题相差至多 $4\delta$；延拓后的连续对偶值至少 $P_\delta-4\delta$，结合原问题误差，又至少 $P-8\delta$。这只是统一上界，不声称所有划分均达到该误差。
+
+</div>
+
+<div data-mb-solution="ch83-ex03-answer" data-mb-for="ch83-ex03">
+
+记非对角质量 $g_{10},g_{01}$，边缘条件给 $g_{10}-g_{01}=a-b$，故成本 $g_{10}+g_{01}\ge|a-b|$。在 $(1,1)$ 放置 $\min(a,b)$，在 $(0,0)$ 放置 $\min(1-a,1-b)$，其余质量仅放入需要的一个非对角格，达到下界。
+
+若 $a\ge b$，取 $\phi(x)=x,\psi(y)=-y$，则 $x-y\le|x-y|$，对偶值 $a-b$。若 $a<b$，取 $\phi(x)=-x,\psi(y)=y$，对偶值 $b-a$。特别 $a=b$ 时也可取零势。所有证书在有限离散空间连续，故最优值为 $|a-b|$。
+
+</div>
+
+<div data-mb-solution="ch83-ex04-answer" data-mb-for="ch83-ex04">
+
+由强对偶和对偶实现取最优势 $\phi,\psi$。最优耦合集中于接触集，而接触集闭合，故满支撑意味着整个乘积空间都是接触集，即 $c(x,y)=\phi(x)+\psi(y)$。反向若有此表示，每个耦合的成本相同，故所有耦合都最优。只有当边缘测度都满支撑时，才保证存在一个满支撑最优耦合：此时乘积测度在每个非空开矩形上为正，因而满支撑。若任一边缘不满支撑，任何耦合都不可能在整个乘积空间满支撑，故不能无条件声称反向存在满支撑耦合。
+
+</div>
+
+<div data-mb-solution="ch83-ex05-answer" data-mb-for="ch83-ex05">
+
+设原势可行，则 $\psi(y)\le c(x,y)-\phi(x)$ 对每个 $x$ 成立，取最小值得 $\psi\le\phi^c=:\psi'$。而 $\phi+\psi'\le c$，由同样推理 $\phi\le(\psi')^{\bar c}=:\phi'$，且 $\phi'+\psi'\le c$。两势分别点态不减，故积分目标不减。第二次替换的定义已给 $\phi'=(\psi')^{\bar c}$。又新对可行，$\psi'\le(\phi')^c$；但 $\phi'\ge\phi$ 导致 $(\phi')^c\le\phi^c=\psi'$，从而等号成立。两次取最小值都产生连续函数，因为成本的统一连续模独立于被最小化变量。
+
+</div>
+
+## 第八十四章
+
+<div data-mb-solution="ch84-ex01-answer" data-mb-for="ch84-ex01">
+
+任取闭包中的有限列 $(x_i,y_i)$，分别用 $\Gamma$ 中的序列逼近。每个逼近列满足循环不等式，有限项成本连续，令逼近指标趋于无穷即可得到闭包的循环不等式。
+
+设 $r=d_X(x,x_0)$。任意链终点函数 $F$ 都满足 $|F(x)-F(x_0)|\le\omega_X(r)$。因此 $F(x)\ge F(x_0)-\omega_X(r)\ge-\omega_X(r)$，取下确界给下界。零长度链的 $F(x_0)=0$，故 $\phi(x)\le F(x)\le\omega_X(r)$。两边合得结论，并特别给出全局有界性。
+
+</div>
+
+<div data-mb-solution="ch84-ex02-answer" data-mb-for="ch84-ex02">
+
+选择 $0<\varepsilon\le\min\{g_{11},g_{22}\}$。将两条原边各减去 $\varepsilon$，将交叉两边各添加 $\varepsilon$，其他边不变。新矩阵非负且行和列和不变，所以仍为同一边缘的耦合。成本改变量为
+
+$$
+\varepsilon[c(x_1,y_2)+c(x_2,y_1)-c(x_1,y_1)-c(x_2,y_2)]<0.
+$$
+
+因此原耦合非最优。这个有限交换只验证二环的必要性；一般高维最优性仍需要所有有限环。
+
+</div>
+
+<div data-mb-solution="ch84-ex03-answer" data-mb-for="ch84-ex03">
+
+取凸势 $u(x)=x_1^2+x_1+x_2^2/4$，则 $\nabla u=T$，其 Hessian 为正定对角矩阵 $\operatorname{diag}(2,1/2)$。图耦合支撑在凸梯度图上，故循环单调并最优。源测度对二维 Lebesgue 测度绝对连续，Brenier 定理保证图耦合及 $\mu$-几乎处处的映射唯一。计算
+
+$$
+\int_0^1\int_0^1\left[(x_1+1)^2+\frac{x_2^2}{4}\right]dx_1dx_2
+=\frac73+\frac1{12}=\frac{29}{12}.
+$$
+
+</div>
+
+<div data-mb-solution="ch84-ex04-answer" data-mb-for="ch84-ex04">
+
+令 $\mu=\tfrac12(\delta_{e_1}+\delta_{-e_1})$，$\nu=\tfrac13\delta_{e_2}+\tfrac23\delta_{-e_2}$。每条可能的运输边的平方成本都是 $2$，故任意耦合均最优。以行顺序 $e_1,-e_1$、列顺序 $e_2,-e_2$，所有矩阵
+
+$$
+\begin{pmatrix}t&1/2-t\\1/3-t&1/6+t\end{pmatrix},\qquad 0\le t\le1/3,
+$$
+
+都非负且有指定行列和，所以至少有两个不同的最优耦合。任何确定性映射的推前测度在 $e_2$ 的质量只能为 $0,1/2,1$，无法达到 $1/3$，故不存在所要求映射。这说明源测度非原子性乃至绝对连续性的相关假设不能完全删去。
+
+</div>
+
+<div data-mb-solution="ch84-ex05-answer" data-mb-for="ch84-ex05">
+
+两点循环取 $x_0=0,x_1=h$，即 $\langle h,Ah\rangle\ge0$，故对称部分 $(A+A^T)/2$ 半正定。为证对称性，循环条件给任意闭合多边形细分点 $z_0,\ldots,z_N=z_0$ 所对应的不等式
+
+$$
+\sum_{k=0}^{N-1}\langle Az_k,z_{k+1}-z_k\rangle\le0.
+$$
+
+沿矩形边细分趋于零网长，这个和趋于连续线积分 $\oint\langle Az,dz\rangle$。反向循环使线积分改变符号，故它必须为零。取由 $0,e_i,e_i+e_j,e_j,0$ 组成的单位矩形，逐边积分为
+
+$$
+\frac12 A_{ii}
++A_{ji}+\frac12 A_{jj}
+-\frac12 A_{ii}-A_{ij}
+-\frac12 A_{jj}=A_{ji}-A_{ij}.
+$$
+
+故每对坐标 $A_{ji}=A_{ij}$，即 $A$ 对称；结合前述二次型条件即半正定。反向，任意对称半正定 $A$ 的映射为凸二次势的梯度，因而循环单调。
+
+</div>
+
+## 第八十五章
+
+<div data-mb-solution="ch85-ex01-answer" data-mb-for="ch85-ex01">
+
+两经验测度分别为 $\mu_x=n^{-1}\sum_i\delta_{x_i}$、$\mu_y=n^{-1}\sum_i\delta_{y_i}$。令 $\gamma=n^{-1}\sum_i\delta_{(x_i,y_i)}$，其第一和第二边缘分别恰为 $\mu_x,\mu_y$。故
+
+$$
+W_p(\mu_x,\mu_y)\le\left(\frac1n\sum_i d(x_i,y_i)^p\right)^{1/p}.
+$$
+
+对于固定目标 $\mu\in\mathcal P_p(S)$，由距离的反向三角不等式，
+
+$$
+|W_p(\mu_x,\mu)-W_p(\mu_y,\mu)|\le W_p(\mu_x,\mu_y)
+\le\left(\frac1n\sum_i d(x_i,y_i)^p\right)^{1/p}.
+$$
+
+样本坐标在乘积拓扑下连续改变时，最后一项趋零，故整个函数连续，特别 Borel 可测。
+
+</div>
+
+<div data-mb-solution="ch85-ex02-answer" data-mb-for="ch85-ex02">
+
+设共同支撑的不同点为 $z_j$，质量向量为 $u_j,v_j$。在 $(z_j,z_j)$ 上直接放置质量 $\min(u_j,v_j)$，成本零。未配对的行列质量分别为 $u_j'=(u_j-v_j)_+$、$v_j'=(v_j-u_j)_+$，两者总质量相同，记为
+
+$$
+m'=\sum_ju_j'=\sum_jv_j'=\frac12\sum_j|u_j-v_j|.
+$$
+
+若 $m'=0$，两测度相同，直接配对已完成。若 $m'>0$，对剩余行列按 $u_i'v_j'/m'$ 配对，所得行和列和恰为所需剩余质量。剩余每个运输边成本至多 $D^p$，总成本至多 $D^p m'$。故结论成立。
+
+</div>
+
+<div data-mb-solution="ch85-ex03-answer" data-mb-for="ch85-ex03">
+
+取包含 $z_1=x_0$ 的稠密可数序列 $z_j$。由可分性，给任意 $x$ 和 $\varepsilon>0$，存在 $z_j$ 使 $d(x,z_j)<\varepsilon$，故当 $m\ge j$，最近点量化误差不超过 $\varepsilon$。该最小距离随 $m$ 非增，遂逐点趋零。又因基点始终在候选集，$d(x,q_m(x))\le d(x,x_0)$，后者的 $p$ 次方可积。由支配收敛，$\int d(x,q_m(x))^p d\mu(x)\to0$。各 $q_m$ 的 Borel 性来自有限个连续距离的比较和最小编号规则。可分性用于构造一条同时逼近全空间所有点的可数序列，若没有这种条件，不能直接使用上述构造；不过对某些非可分空间的特定测度，仍可能有可分的全质量支撑。
+
+</div>
+
+<div data-mb-solution="ch85-ex04-answer" data-mb-for="ch85-ex04">
+
+令 $K=\sum_{i=1}^n\mathbf1_{\{X_i=1\}}\sim\operatorname{Bin}(n,q)$，经验质量为 $K/n$。两个点距离一，任何耦合将至少 $|K/n-q|$ 的质量从一个点移至另一点，而先对角匹配再运输差额恰好达到这一成本。因此
+
+$$
+W_p(\mu_n,\mu)^p=|K/n-q|.
+$$
+
+期望由方差与 Cauchy–Schwarz 给
+
+$$
+\mathbb E W_p(\mu_n,\mu)^p\le \sqrt{\mathbb E(K/n-q)^2}
+=\sqrt{q(1-q)/n}.
+$$
+
+若 $q=0$ 或 $q=1$，两边都是零。成本的形式与 $p$ 无关，是因为非对角距离为一且 $1^p=1$，注意这里比较的是距离的 $p$ 次方，而不是距离自身。
+
+</div>
+
+<div data-mb-solution="ch85-ex05-answer" data-mb-for="ch85-ex05">
+
+网格中心个数 $m=M^d$，每个点至最近中心的距离不超过 $\sqrt d/(2M)$，且量化支撑直径不超过 $\sqrt d$。代入正文定量界，舍去频率项的 $\min$ 截断，得
+
+$$
+(\mathbb EW_p(\mu_n,\mu)^p)^{1/p}
+\le\frac{\sqrt d}{M}+\sqrt d\,2^{-1/p}M^{d/(2p)}n^{-1/(2p)}.
+$$
+
+取 $M=\lceil n^{1/(2p+d)}\rceil$，有 $n^{1/(2p+d)}\le M\le2 n^{1/(2p+d)}$。第一项至多 $\sqrt d\,n^{-1/(2p+d)}$，第二项的 $n$ 次方指数为
+
+$$
+\frac{d}{2p(2p+d)}-\frac1{2p}=-\frac1{2p+d}.
+$$
+
+故左侧为 $O_{d,p}(n^{-1/(2p+d)})$，取 $p$ 次方得所求 $O_{d,p}(n^{-p/(2p+d)})$。
+
+</div>
+
+## 第八十六章
+
+<div data-mb-solution="ch86-ex01-answer" data-mb-for="ch86-ex01">
+
+对叶层每个 $C$，从两限制测度取出共同质量 $\min(\mu(C),\nu(C))$ 并配对。剩余两边质量分别为正负部分 $(\mu(C)-\nu(C))_+$ 与 $(\nu(C)-\mu(C))_+$，因此仅一边有剩余且质量为绝对差。假设某层每个子胞腔已处理且此结论成立，父胞腔的两边剩余质量记为 $u_C,v_C$。由子胞腔分割与归纳假设，
+
+$$
+u_C-v_C=\sum_{C'\subset C}(\mu(C')-\nu(C'))=\mu(C)-\nu(C).
+$$
+
+再次取出并配对 $\min(u_C,v_C)$，剩余差不变且仅一边非零，故结论沿层级归纳成立。
+
+每轮配对只使用此前未配对的限制测度，因此两边缘分别为从原两概率中的未配对部分扣除的子测度。第零层的差为零，故最后再配对后两边均无剩余。所有轮次所得测度之和的第一边缘为整个 $\mu$、第二边缘为整个 $\nu$，是合法概率耦合。叶层配对总质量至多一、层 $j-1$ 所配对质量至多 $L_j/2$；乘相应直径成本即恢复多尺度界。
+
+</div>
+
+<div data-mb-solution="ch86-ex02-answer" data-mb-for="ch86-ex02">
+
+令 $u_C=\mu(C)$，$u_{n,C}=\mu_n(C)$，则 $\mathbb E|u_{n,C}-u_C|^2=u_C(1-u_C)/n$。由 Cauchy–Schwarz，
+
+$$
+\mathbb EL_j\le n^{-1/2}\sum_C\sqrt{u_C(1-u_C)}
+\le n^{-1/2}\sqrt{2^{dj}\sum_Cu_C}
+=n^{-1/2}2^{dj/2}.
+$$
+
+绝对差和亦至多二，故取两者最小。令 $j_*=\lfloor(\log_2n)/d\rfloor$，则第一部分为至多 $n^{-1/2}\sum_{j=1}^{j_*}r^j$，其中 $r=2^{d/2-p}$；第二部分至多 $2\cdot 2^{-p(j_*+1)}/(1-2^{-p})\le 2n^{-p/d}/(1-2^{-p})$。若 $r<1$，第一部分由 $n^{-1/2}r/(1-r)$ 控制，且第二部分更小；若 $r=1$，第一部分正好为 $j_*n^{-1/2}$，加上第二部分得 $O(n^{-1/2}\log(1+n))$；若 $r>1$，第一部分至多 $n^{-1/2}r^{j_*+1}/(r-1)$，用 $2^{j_*}\le n^{1/d}$ 得 $O(n^{-p/d})$。代回正文常数即为三种期望成本上界。
+
+</div>
+
+<div data-mb-solution="ch86-ex03-answer" data-mb-for="ch86-ex03">
+
+在每个固定 $x$，$F_n(x)$ 是独立 Bernoulli$(F(x))$ 变量的平均，故 $\mathbb E|F_n(x)-F(x)|\le\sqrt{F(x)(1-F(x))/n}$。Tonelli 与分布函数距离公式给
+
+$$
+\mathbb E W_1(\mu_n,\mu)
+\le n^{-1/2}\int_0^1\sqrt{F(x)(1-F(x))}\,dx
+\le \frac1{2\sqrt n},
+$$
+
+因为 $s(1-s)\le1/4$ 对 $0\le s\le1$。这个界无需额外密度条件，也无需网格分割。在一维 $p=1$ 属于 $d<2p$ 的情形，速率与多尺度界一致，但常数和证明更简单。
+
+</div>
+
+<div data-mb-solution="ch86-ex04-answer" data-mb-for="ch86-ex04">
+
+令 $A=\operatorname{supp}\nu$ 且 $|A|\le n$。任意耦合的第二坐标几乎处处落于 $A$，故点态成本至少 $\operatorname{dist}(x,A)^p$，积分即给所述下界。记 $B(A,r)=\{x:\operatorname{dist}(x,A)<r\}$，它被 $n$ 个半径 $r$ 的欧氏球覆盖，因此单位立方体内的 Lebesgue 质量不超过 $nv_dr^d$。令 $r=(2nv_d)^{-1/d}$，则剩下质量至少 $1/2$ 的点满足距离不小于 $r$。所以
+
+$$
+W_p(\mu,\nu)^p\ge r^p/2=\tfrac12(2v_d)^{-p/d}n^{-p/d}.
+$$
+
+经验测度的支撑对每个样本实现都至多有 $n$ 个不同点，故无论这些点如何随机产生，上述不等式均逐实现成立，取期望后依旧成立。
+
+</div>
+
+<div data-mb-solution="ch86-ex05-answer" data-mb-for="ch86-ex05">
+
+设 $S_n$ 为 $n$ 个独立均值零、取 $\pm1$ 等概率的 Rademacher 变量之和。二阶矩等于 $n$，四阶矩展开中仅同指标四次项和两个指标各出现两次的项非零，故 $\mathbb ES_n^4=n+6\binom n2=3n^2-2n\le3n^2$。令 $A=\{S_n^2\ge n/2\}$，则
+
+$$
+n=\mathbb ES_n^2\le n/2+\mathbb E(S_n^2\mathbf1_A)
+\le n/2+\sqrt{\mathbb ES_n^4\,\mathbb P(A)}.
+$$
+
+故 $\mathbb P(A)\ge1/12$。从而 $\mathbb E|S_n|\ge\sqrt{n/2}/12$。因两个原子间距一，$W_p(\mu_n,\mu)^p=|S_n|/(2n)$，得到
+
+$$
+\mathbb EW_p(\mu_n,\mu)^p\ge\frac{1}{24\sqrt{2n}}.
+$$
+
+这给出了任意 $d\ge1$ 的某个分布的 $n^{-1/2}$ 下界。临界维数 $d=2p$ 的多尺度统一上界有额外 $\log(1+n)$；本例下界只包含 $n^{-1/2}$，未证明对数因子必须存在，也未证明能去掉该因子。
+
+</div>
+
+## 第八十七章
+
+<div data-mb-solution="ch87-ex01-answer" data-mb-for="ch87-ex01">
+
+在每个环带内部完成分层配对后，剩余两边测度仅一边为正，质量总和恰为 $L_{\ell,0}$。跨环带的最终耦合 $\pi$ 的两个边缘为全部剩余测度；它们总质量相同，可在非零时由归一化乘积构造。由 $\|x-y\|^p\le2^{p-1}(\|x\|^p+\|y\|^p)$，
+
+$$
+\int\|x-y\|^p d\pi\le
+2^{p-1}\left(\int\|x\|^pd\pi_1+\int\|y\|^pd\pi_2\right)
+\le C_{d,p}\sum_{\ell\ge0}2^{p\ell}L_{\ell,0},
+$$
+
+因为在 $A_\ell$ 内 Euclidean 范数至多 $\sqrt d\,2^\ell$。各环带内部的叶层误差由 $C_{d,p}2^{-pJ}\sum_\ell 2^{p\ell}[\mu(A_\ell)+\nu(A_\ell)]$ 控制。当 $\ell\ge1$，$x\in A_\ell$ 蕴含 $2^{p\ell}\le2^p\|x\|_\infty^p\le2^p\|x\|^p$；零层权重为一。于是共同和有限，乘 $2^{-pJ}$ 趋零。这证明环带极限中没有遗失叶层质量成本。
+
+</div>
+
+<div data-mb-solution="ch87-ex02-answer" data-mb-for="ch87-ex02">
+
+对胞腔 $C$，经验频率 $U_n$ 是 Bernoulli$(\mu(C))$ 变量的平均，故
+
+$$
+\mathbb E|U_n-\mu(C)|\le\sqrt{\mu(C)(1-\mu(C))/n}\le\sqrt{\mu(C)/n}.
+$$
+
+在一个环带内，第 $j$ 层最多 $2^{dj}$ 个胞腔，质量和为 $b_\ell$。由 Cauchy–Schwarz 得
+
+$$
+\mathbb E L_{\ell,j}\le n^{-1/2}\sqrt{2^{dj}b_\ell}
+=b_\ell\,2^{dj/2}(n b_\ell)^{-1/2}
+$$
+
+对 $b_\ell>0$ 成立。另外 $L_{\ell,j}\le b_\ell+\mu_n(A_\ell)$，期望不超过 $2b_\ell$，故可取两界最小。这个形式与总质量一、样本数 $n b_\ell$ 的频率误差类似，但这里并未假设每个环带内恰有 $n b_\ell$ 个样本；它来自绝对频率方差。若 $b_\ell=0$，所有该环带样本事件概率零，贡献为零。
+
+</div>
+
+<div data-mb-solution="ch87-ex03-answer" data-mb-for="ch87-ex03">
+
+当 $p=1,d=3$，$d>2p$，故 $a=p/d=1/3$ 且 $r_d=0$。若 $r=2$，则 $b=(2-1)/2=1/2>a$，因此 $\mathbb E W_1(\mu_n,\mu)\le C M_2^{1/2}n^{-1/3}$，由维数限制。如果改为 $r=3/2$，$b=(3/2-1)/(3/2)=1/3=a$，幂指数未改变，但出现临界矩的对数修正：
+
+$$
+\mathbb E W_1(\mu_n,\mu)\le C M_{3/2}^{2/3}n^{-1/3}(1+\log n).
+$$
+
+因此矩条件降低至这一临界值时，当前证书的速率变弱。若继续降低 $r$ 至 $(1,3/2)$，尾矩指数将成为更小的限制指数。
+
+</div>
+
+<div data-mb-solution="ch87-ex04-answer" data-mb-for="ch87-ex04">
+
+当 $p=d=1$，有 $d<2p$，故 $a=1/2$、$r_d=0$。$r=2$ 给 $b=1/2$，恰为矩临界情形，因此本章界为
+
+$$
+\mathbb EW_1(\mu_n,\mu)\le C M_2^{1/2}(1+\log n)n^{-1/2}.
+$$
+
+当 $d=2,p=1$，维数恰等于 $2p$，局部胞腔多尺度计算本来就多一个对数，且 $a,b$ 仍然相等。因此将局部对数统一提出后，得到 $C M_2^{1/2}(1+\log n)^2n^{-1/2}$。第二个对数来自跨环带求和的临界矩情形。这个双对数保证是正文方法给出的上界，不证明它对所有分布都不可改进。
+
+</div>
+
+<div data-mb-solution="ch87-ex05-answer" data-mb-for="ch87-ex05">
+
+设 $D_c(x)=cx$，$\mu_c=(D_c)_\#\mu,\nu_c=(D_c)_\#\nu$。对于任意 $\gamma\in\Pi(\mu,\nu)$，其推前 $(D_c,D_c)_\#\gamma$ 耦合 $\mu_c,\nu_c$，成本恰为 $c^p$ 倍。取下确界给 $W_p(\mu_c,\nu_c)^p\le c^p W_p(\mu,\nu)^p$。使用逆缩放 $D_{1/c}$ 得反向不等式，故等号。若 $M_r>0$，用 $c=M_r^{-1/r}$ 归一化，使缩放后的最大范数 $r$ 阶矩为一；经验测度与目标同步缩放。原来的成本等于归一化成本乘 $c^{-p}=M_r^{p/r}$，故正文因子正好符合尺度规律。
+
+</div>
+
+## 第八十八章
+
+<div data-mb-solution="ch88-ex01-answer" data-mb-for="ch88-ex01">
+
+设原经验测度为 $\nu$。若 $x_i$ 的重数为 $m$，$\nu(\{x_i\})=m/n$，所以耦合 $\gamma$ 在集合 $\{x_i\}\times S$ 上的限制测度有质量 $m/n$。取其 $1/m$ 倍 $\gamma_i$，其第一边缘为 $(1/n)\delta_{x_i}$，第二边缘 $\rho$ 是质量 $1/n$ 的正测度，且 $\gamma-\gamma_i$ 非负。定义
+
+$$
+\gamma'=\gamma-\gamma_i+\delta_{x'_i}\otimes\rho.
+$$
+
+第一边缘为 $\nu-(1/n)\delta_{x_i}+(1/n)\delta_{x'_i}=\nu'$；第二边缘变化为 $-\rho+\rho=0$，仍是 $\mu$。成本从原成本中减去一个非负数，再加不超过 $D^p/n$ 的数，故新成本至多原成本加 $D^p/n$。对原耦合取任意接近最优的选择，再交换新旧样本，得到绝对变化至多 $D^p/n$。
+
+</div>
+
+<div data-mb-solution="ch88-ex02-answer" data-mb-for="ch88-ex02">
+
+令 $F$ 为运输成本样本函数，固定 $X_1,\ldots,X_{i-1}$，记
+
+$$
+g_i(z)=\mathbb E_{X_{i+1},\ldots,X_n}F(X_1,\ldots,X_{i-1},z,X_{i+1},\ldots,X_n).
+$$
+
+因样本独立，条件 Doob 变量 $M_i=g_i(X_i)$。任意两 $z,z'$ 对固定未来样本的函数差至多 $D^p/n$，积分后同样，故 $g_i$ 的范围长度至多 $D^p/n$。$M_{i-1}$ 是其条件均值，从而 $M_i-M_{i-1}$ 条件均值零且范围长度仍至多 $D^p/n$。Hoeffding 引理给
+
+$$
+\mathbb E[e^{s(M_i-M_{i-1})}\mid X_1,\ldots,X_{i-1}]
+\le e^{s^2D^{2p}/(8n^2)}.
+$$
+
+用全期望逐层递归得 $\mathbb Ee^{s(F-\mathbb EF)}\le e^{s^2D^{2p}/(8n)}$。对上尾取 Chernoff，最优 $s=4nt/D^{2p}$，得到 $\mathbb P(F-\mathbb EF\ge t)\le e^{-2nt^2/D^{2p}}$；对负差同理。再加两概率，得 $2e^{-2nt^2/D^{2p}}$ 的双侧界。若 $D=0$，函数恒为零，结论按平凡集中理解。
+
+</div>
+
+<div data-mb-solution="ch88-ex03-answer" data-mb-for="ch88-ex03">
+
+当 $[0,1]$ 上 $p=1$ 时，直径为一，前章给 $\mathbb EW_1(\mu_n,\mu)\le1/(2\sqrt n)$。取 $t=\sqrt{\log(2/\delta)/(2n)}$，则集中界的右部为 $\delta$，于是以至少 $1-\delta$ 的概率，
+
+$$
+W_1(\mu_n,\mu)\le\frac1{2\sqrt n}+
+\sqrt{\frac{\log(2/\delta)}{2n}}.
+$$
+
+如果右侧大于一，还可与直径上界一取最小。该结果对任意支撑于区间的概率成立，无需假设存在密度。
+
+</div>
+
+<div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
+
+第86章给 $\mathbb EW_p(\mu_n,\mu)^p\le C_{d,p}n^{-p/d}$，因为 $d>2p$。取 $c=1$ 和 $D=\sqrt d$，集中界给
+
+$$
+\mathbb P\left(W_p(\mu_n,\mu)^p>
+C_{d,p}n^{-p/d}+d^{p/2}\sqrt{\log n/n}\right)\le 2n^{-2}.
+$$
+
+概率和有限，Borel–Cantelli 第一引理给几乎所有样本序列只有有限次违反。因 $p/d<1/2$，$\sqrt{\log n/n}=o(n^{-p/d})$，故几乎处处 $W_p^p=O(n^{-p/d})$，取 $p$ 次根得 $W_p=O(n^{-1/d})$。几乎处处结论的有限起始阈值可以依赖样本实现。
+
+</div>
+
+<div data-mb-solution="ch88-ex05-answer" data-mb-for="ch88-ex05">
+
+若 $\|x\|_\infty\le R$，则截断位移零；否则逐坐标裁剪的位移 Euclidean 范数不超过原范数，故
+
+$$
+\mathbb E\|X-T_RX\|^p
+\le\mathbb E[\|X\|^p\mathbf1_{\{\|X\|_\infty>R\}}]
+\le M_rR^{p-r}.
+$$
+
+目标图耦合给确定性费用 $(M_rR^{p-r})^{1/p}$。经验量化的同类图耦合成本至多样本位移的 $p$ 阶均值，其期望不超过同一数，Markov 给以至少 $1-\eta$ 的概率该费用不超过 $(M_rR^{p-r}/\eta)^{1/p}$。截断分布的集中证书以至少 $1-\delta$ 的概率成立；两事件同时成立至少 $1-\eta-\delta$，不需要它们独立，三角不等式即可拼合三项。
+
+现在固定 $M_r,\eta,\delta$ 等，令 $\omega_n=\varsigma_{n,d,p}+n^{-1/2}$，取 $R=\omega_n^{-1/r}$。尾部两项为 $O(R^{1-r/p})=O(\omega_n^{1/p-1/r})$。中间项的 $p$ 次方至多常数倍 $R^p\omega_n$，故开 $p$ 次根也为 $O(R\omega_n^{1/p})=O(\omega_n^{1/p-1/r})$。因此该方便选择的整体置信证书为 $O(\omega_n^{1/p-1/r})$，常数可以依赖固定的矩和风险容限。
+
+</div>
+
+## 第八十九章
+
+<div data-mb-solution="ch89-ex01-answer" data-mb-for="ch89-ex01">
+
+令 $U$ 为 $(0,1)$ 上均匀变量，两个左分位函数 $Q_i(u)=\inf\{x:F_i(x)\ge u\}$ 产生 $Q_i(U)$，各自分布函数为 $F_i$。对每个 $x$，事件 $Q_i(U)\le x$ 与 $U\le F_i(x)$ 几乎处处等价（可从分位定义和分布函数右连续性验证），不要求严格单调。对任意实数 $y_1,y_2$，指示差绝对值的空间积分为 $|y_1-y_2|$，故 Tonelli 给该耦合的平均成本
+
+$$
+\mathbb E|Q_1(U)-Q_2(U)|=\int_\mathbb R|F_1(x)-F_2(x)|dx.
+$$
+
+反向任意耦合 $(Y_1,Y_2)$ 的同一积分表达式通过 $\mathbb E|\mathbf1_{\{Y_1\le x\}}-\mathbf1_{\{Y_2\le x\}}|\ge|F_1(x)-F_2(x)|$ 得下界。因此该共同分位耦合达到最小成本。原子只对应分位函数的平台，事件关系不受影响。
+
+</div>
+<div data-mb-solution="ch89-ex02-answer" data-mb-for="ch89-ex02">
+
+令 $p=F(v)-F(u)$。经验过程差为 $n^{-1/2}\sum_{i=1}^n(\mathbf1_{\{u<X_i\le v\}}-p)$，各项独立、零均值，故方差为 $p(1-p)$。桥增量的方差由协方差公式得
+
+$$
+\mathbb E (B(F(v))-B(F(u)))^2
+=F(v)-F(u)-(F(v)-F(u))^2=p(1-p).
+$$
+
+两者完全相同，即使在端点或区间内有原子也成立。
+
+</div>
+<div data-mb-solution="ch89-ex03-answer" data-mb-for="ch89-ex03">
+
+等宽网格的 $\delta=3/m$。第89.3节的两种误差的 $L^2$ 上界均为 $\sqrt{3\cdot 3/m}=3/\sqrt m$。要求 $3/\sqrt m\le0.01$，等价于 $m\ge300^2=90000$。故最小保证数为90000，这是统一充分界，不是对具体分布所需的最优网格。
+
+</div>
+<div data-mb-solution="ch89-ex04-answer" data-mb-for="ch89-ex04">
+
+令 $K_n=\#\{i:X_i=0\}$，则 $K_n$ 服从参数 $n,1/4$ 的二项分布。分布函数在 $[0,2)$ 上的差为 $K_n/n-1/4$，因此
+
+$$
+\sqrt n W_1=2|K_n-n/4|/\sqrt n\Longrightarrow 2|Z|,\quad Z\sim N(0,3/16).
+$$
+
+即极限为 $\sqrt3/2$ 倍标准半正态变量。桥积分在该区间上恰为 $2|B(1/4)|$，其正态参数方差 $3/16$，两者一致。
+
+</div>
+<div data-mb-solution="ch89-ex05-answer" data-mb-for="ch89-ex05">
+
+总体分布函数在 $[-1,0)$ 为 $1/3$，在 $[0,2)$ 为 $2/3$，其他位置（除端点之外）为零或一。故桥积分为 $|Z_1|+2|Z_2|$，其中 $Z_1=B(1/3)$、$Z_2=B(2/3)$。两者的联合 Gaussian 向量均值为零，方差均为 $2/9$，协方差为 $1/3-(1/3)(2/3)=1/9$，所以矩阵为
+
+$$
+\frac19\begin{pmatrix}2&1\\1&2\end{pmatrix}.
+$$
+
+不能把两项当作独立的半正态变量。
+
+</div>
+
+## 第九十章
+
+<div data-mb-solution="ch90-ex01-answer" data-mb-for="ch90-ex01">
+
+设 $M=\mathbb E|X|^{2+\epsilon}<\infty$。对 $x\ge1$，$1-F(x)=\mathbb P(X>x)\le M x^{-(2+\epsilon)}$，故 $\sqrt{F(x)(1-F(x))}\le\sqrt M x^{-1-\epsilon/2}$。对 $x\le-1$，$F(x)=\mathbb P(X\le x)\le\mathbb P(|X|\ge|x|)\le M |x|^{-(2+\epsilon)}$，同样有相应上界。两条尾积分收敛，而中间区间的被积函数至多 $1/2$，故 $J(F)<\infty$。
+
+</div>
+<div data-mb-solution="ch90-ex02-answer" data-mb-for="ch90-ex02">
+
+均匀分布的 $F(x)=x$ 对 $x\in[0,1]$，其余区间被积函数为零。取 $x=\sin^2\theta$，$0\le\theta\le\pi/2$，有 $dx=2\sin\theta\cos\theta\,d\theta$，故
+
+$$
+J(F)=2\int_0^{\pi/2}\sin^2\theta\cos^2\theta\,d\theta
+=\tfrac14\int_0^{\pi/2}(1-\cos4\theta)d\theta=\pi/8.
+$$
+
+第90.2节给期望常数 $\sqrt{2/\pi}\cdot\pi/8=\sqrt{2\pi}/8$。
+
+</div>
+<div data-mb-solution="ch90-ex03-answer" data-mb-for="ch90-ex03">
+
+$F$ 在 $[0,2)$ 的值为 $1/4$，所以 $J(F)=2\sqrt{(1/4)(3/4)}=\sqrt3/2$。由第89章，桥积分类似变量为 $V=2|Z|$，$Z\sim N(0,3/16)$。因此
+
+$$
+\mathbb EV=\sqrt{\frac2\pi}\frac{\sqrt3}2,\qquad
+\mathbb EV^2=4\cdot\frac3{16}=\frac34.
+$$
+
+这些分别是 $\sqrt n W_1$ 的期望及二阶矩的极限。
+
+</div>
+<div data-mb-solution="ch90-ex04-answer" data-mb-for="ch90-ex04">
+
+可定义生存函数 $\overline F(x)=1$ 对 $x<0$，$\overline F(x)=e^{-2}$ 对 $0\le x<e$，以及 $\overline F(x)=x^{-2}(\log x)^{-2}$ 对 $x\ge e$。该函数非增、右连续并趋于零，定义合法的非负分布（在零有原子）。尾积分公式给
+
+$$
+\mathbb EX^2=2\int_0^\infty x\overline F(x)\,dx
+<\infty
+$$
+
+因为远端积分等于常数倍 $\int_e^\infty [x(\log x)^2]^{-1}dx<\infty$。但当 $x$ 大时 $F(x)\ge1/2$，故 $\sqrt{F(x)(1-F(x))}\ge (1/\sqrt2)/(x\log x)$，其积分发散。第90.3节因此给平方根规模的经验 W1 距离族不紧，第90.2节还给归一化期望趋于无穷。这个例子表明有限二阶矩不足以保证 $J(F)$ 有限。
+
+</div>
+<div data-mb-solution="ch90-ex05-answer" data-mb-for="ch90-ex05">
+
+令 $J_R$ 和 $V_R$ 如第90.3节。由正态绝对值均值以及 Minkowski 得 $\mathbb EV_R=\sqrt{2/\pi}J_R$ 和 $\|V_R\|_2\le J_R$。令 $m_R=\mathbb EV_R>0$，将期望在 $V_R\le m_R/2$ 与补集分开，并对补集项应用 Cauchy–Schwarz：
+
+$$
+m_R\le m_R/2+J_R\,\mathbb P(V_R>m_R/2)^{1/2}.
+$$
+
+整理得概率不小于 $m_R^2/(4J_R^2)=1/(2\pi)$。如果 $J(F)=\infty$，对任意有限 $K$ 选择 $R$ 使 $m_R/2>K$；再由第89章局部收敛及 Portmanteau 的开集下界，得 $\liminf_n\mathbb P(V_n>K)\ge1/(2\pi)$。这一结论违反紧性要求的统一任意小尾概率，但没有使右端趋于1，因此不能直接宣称依概率趋于无穷。
+
+</div>
+
+## 第九十一章
+
+<div data-mb-solution="ch91-ex01-answer" data-mb-for="ch91-ex01">
+
+由反三角不等式，
+
+$$
+|\psi_t(a,u)-\psi_t(a,v)|
+\le t^{-1}|t(u-v)|=|u-v|.
+$$
+
+$\psi_0(a,\cdot)$ 是符号乘线性函数或绝对值，二者同样 $1$-Lipschitz。各函数在 $u=0$ 为零，故绝对值不超过 $|u|$。当 $a=0$，两者相同；当 $a\ne0$ 且 $t|u|<|a|$，$a+tu$ 保持 $a$ 的符号，故 $\psi_t(a,u)=\operatorname{sgn}(a)u$。只在剩余集合 $\{0<|a|\le t|u|\}$ 上可能不同，此时从二者的模上界取和，得差至多 $2|u|$，从而得到所述指标误差界。
+
+</div>
+<div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
+
+令 $e_n(x)$ 为第91章定义的方向误差。若 $D(x)=0$，$e_n(x)=0$；若 $D(x)\ne0$，则
+
+$$
+\|e_n(x)\|_2^2\le4\mathbb E[U_n(x)^2\mathbf1_{\{|U_n(x)|\ge\sqrt n |D(x)|\}}]
+\le\frac{4\mathbb EU_n(x)^4}{n|D(x)|^2}
+\le\frac{16}{n|D(x)|^2}\longrightarrow0.
+$$
+
+这只要求固定的 $x$ 处非零，并不要求对所有这样的点有统一下界。另一方面 $\|e_n(x)\|_2\le2\sqrt{F(x)(1-F(x))}$，由假设 $J(F)<\infty$ 可积。因此支配收敛给 $\int\|e_n(x)\|_2dx\to0$，再由 Minkowski 得整体积分误差在 $L^2$ 中趋零。
+
+</div>
+<div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
+
+令 $K_n$ 为样本中零点个数，服从 $\mathrm{Bin}(n,p)$，则
+
+$$
+W_1(\mu_n,\nu)=|K_n/n-q|,\qquad W_1(\mu,\nu)=|p-q|.
+$$
+
+若 $p=q$，$Z_n=|(K_n-np)/\sqrt n|$，依分布趋于 $|Z|$，其中 $Z\sim N(0,p(1-p))$。若 $p\ne q$，由大数律 $K_n/n-q$ 与 $p-q$ 同号的概率趋于一，所以 $Z_n$ 与 $\operatorname{sgn}(p-q)(K_n-np)/\sqrt n$ 以趋于一的概率相等，极限为中心正态 $N(0,p(1-p))$。桥表达式在 $[0,1)$ 上分别给 $|B(p)|$ 和 $\operatorname{sgn}(p-q)B(p)$，核对一致。
+
+</div>
+<div data-mb-solution="ch91-ex04-answer" data-mb-for="ch91-ex04">
+
+运输到单点零的成本没有耦合选择：由于全部样本非负，$W_1(\mu_n,\delta_0)=n^{-1}\sum_i X_i$、$W_1(\mu,\delta_0)=1/2$。样本均值中心极限定理给方差 $\operatorname{Var} X=1/12$ 的中心正态。桥方式：$D(x)=x-1<0$ 在 $[0,1)$ 内，故极限 $Z=-\int_0^1B(x)dx$。其方差为
+
+$$
+\int_0^1\int_0^1(\min(x,y)-xy)dxdy=\frac13-\frac14=\frac1{12}.
+$$
+
+积分是中心 Gaussian，故同一极限分布。
+
+</div>
+<div data-mb-solution="ch91-ex05-answer" data-mb-for="ch91-ex05">
+
+在 $[0,1)$ 上 $F=G=1/3$；在 $[1,2)$ 上 $F=2/3$、$G=5/6$，故 $D<0$。其他区间桥为零。极限为
+
+$$
+Z=|B(1/3)|-B(2/3),\qquad
+\mathbb EZ=\sqrt{2/\pi}\sqrt{2/9}=\frac2{3\sqrt\pi}.
+$$
+
+在第一个区间总体分布函数恰相等，中心化绝对值的方向导数必须取绝对值而不是某个固定符号的线性函数。普通线性化将丢掉该项，甚至会错误预测极限期望为零。
+
+</div>
+
+## 第九十二章
+
+<div data-mb-solution="ch92-ex01-answer" data-mb-for="ch92-ex01">
+
+单样本归一化过程 $\sqrt n(F_n-F)$ 的协方差为 $C_F(x,y)=F(\min(x,y))-F(x)F(y)$；第二样本为相应 $C_G$。相互独立使交叉协方差为零。故
+
+$$
+\operatorname{Cov}(U_{n,m}(x),U_{n,m}(y))
+=\frac{m}{n+m}C_F(x,y)+\frac{n}{n+m}C_G(x,y).
+$$
+
+因有效尺度 $a_{n,m}$ 除以第一样本的 $\sqrt n$ 为 $\sqrt{m/(n+m)}$，第一项乘此系数的平方；相应第二项乘 $n/(n+m)$。所以比例 $n/(n+m)\to\lambda$ 时权重分别为 $1-\lambda,\lambda$，而不是相反。有限维 Gaussian 极限的协方差即二者的极限组合。
+
+</div>
+<div data-mb-solution="ch92-ex02-answer" data-mb-for="ch92-ex02">
+
+定义 $B_*=\sqrt{1-\lambda}B_1-\sqrt\lambda B_2$。它连续且有限维向量为中心 Gaussian。独立性给其协方差
+
+$$
+\mathbb E B_*(s)B_*(t)=((1-\lambda)+\lambda)(\min(s,t)-st)=\min(s,t)-st .
+$$
+
+因此为标准 Brownian 桥。若 $n=m$，$a_{n,n}=\sqrt{n/2}$，所以
+
+$$
+\sqrt n W_1(\mu_n,\nu_n)\Longrightarrow \sqrt2\int_\mathbb R |B(F(x))|dx ,
+$$
+
+比有效尺度下极限多出 $\sqrt2$，不表示总体分布发生变化。
+
+</div>
+<div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
+
+只在 $[0,2)$ 上分布函数非平凡，分别取 $p,q$。令 $Z=\sqrt{1-\lambda}B_1(p)-\sqrt\lambda B_2(q)$，为零均值正态，方差 $v=(1-\lambda)p(1-p)+\lambda q(1-q)$。若 $p=q$，中心化总体距离为零，极限是 $2|Z|$，即 $2\sqrt{p(1-p)}$ 倍标准半正态变量。若 $p\ne q$，极限为 $2\operatorname{sgn}(p-q)Z$，中心正态，方差 $4v$。这里两种中心化距离均使用有效尺度 $a_{n,m}$。
+
+</div>
+<div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
+
+同总体时第92.4节给 $\sqrt{n/2}\mathbb E W_1\to\sqrt{2/\pi} J(F)$。均匀分布的 $J(F)=\pi/8$，故
+
+$$
+\sqrt n\,\mathbb EW_1\longrightarrow
+\sqrt2\sqrt{2/\pi}\,\frac{\pi}{8}=\frac{\sqrt\pi}4.
+$$
+
+这一期望结论依赖矩控制，而非仅由分布极限读取均值。
+
+</div>
+<div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
+
+在有限区间 $[a,b]$ 上，$\|U_{n,m}(x)\|_4\le2\cdot4^{1/4}$ 且 $|\psi_t(D,U_{n,m})|\le|U_{n,m}|$。Minkowski 给 $\|Z_{n,m}[a,b]\|_4\le 2\cdot4^{1/4}(b-a)$。因此对 $K>0$，
+
+$$
+\mathbb E[|Z_{n,m}[a,b]|^2\mathbf1_{\{|Z_{n,m}[a,b]|^2>K\}}]
+\le K^{-1}\mathbb E|Z_{n,m}[a,b]|^4\to0
+$$
+
+对样本量一致。这给平方均匀可积，结合局部分布收敛得到二阶矩极限。令 $I_R=[-R,R]$，利用
+
+$$
+\big|\|Z_{n,m}\|_2-\|Z_{n,m}[I_R]\|_2\big|
+\le\|Z_{n,m}-Z_{n,m}[I_R]\|_2
+\le\int_{\mathbb R\setminus I_R}(\sqrt{F(1-F)}+\sqrt{G(1-G)})dx
+$$
+
+对极限桥方向积分也有同一界。先令样本量趋无穷，再令 $R\to\infty$ 得 $\|Z_{n,m}\|_2\to\|Z_\lambda\|_2$，故二阶矩收敛。仅二阶矩有界不足：如变量取 $\sqrt n$ 的概率为 $1/n$，其余为零，则依分布趋零但二阶矩恒一；所以必须控制平方的均匀可积性或使用上述局部与尾部拼接。
+
+</div>

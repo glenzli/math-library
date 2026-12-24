@@ -137,6 +137,16 @@
 126. [正定矩阵的 QR 迭代](126_positive_definite_qr_iteration.md)
 127. [Krylov 子空间与 Arnoldi 过程](127_krylov_spaces_and_arnoldi_process.md)
 128. [Hermitian Lanczos 与矩匹配](128_hermitian_lanczos_and_moment_matching.md)
+129. [GMRES 与 Krylov 最小残差](129_gmres_and_krylov_residual_minimization.md)
+130. [共轭梯度与能量最小化](130_conjugate_gradient_and_energy_minimization.md)
+131. [Jacobi 与 Gauss–Seidel 线性方程迭代](131_jacobi_and_gauss_seidel_linear_iterations.md)
+132. [加权 Jacobi 与逐坐标松弛](132_relaxation_and_weighted_jacobi.md)
+133. [正定预条件与谱等价](133_positive_definite_preconditioning_and_spectral_equivalence.md)
+134. [预条件共轭梯度法](134_preconditioned_conjugate_gradient.md)
+135. [三对角特征多项式与严格交错](135_tridiagonal_characteristic_polynomials_and_interlacing.md)
+136. [Sturm 计数与特征值二分](136_sturm_counts_and_eigenvalue_bisection.md)
+137. [Householder 相似约化与三对角化](137_householder_hessenberg_and_tridiagonal_reduction.md)
+138. [移位 QR 与精确消去](138_shifted_qr_and_exact_deflation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -251,3 +261,13 @@
 第一百二十五章由图映射建立正交子空间迭代的精确投影误差与二阶 Ritz 谱界；第一百二十六章证明正定 QR 迭代与嵌套子空间等价及明确初始条件下的排序对角收敛。
 
 第一百二十七章由 Krylov 空间增长建立 Arnoldi 上 Hessenberg 关系、精确停止与多项式向量表示；第一百二十八章由自伴结构推导 Lanczos 三项递推、Ritz 残差与最高二倍减一次的矩匹配。
+
+第一百二十九章建立 GMRES 残差最小化、Arnoldi 小型最小二乘、有限步精确终止与多项式界；第一百三十章推导共轭梯度短递推、能量正交最优与 Chebyshev 条件数估计。
+
+第一百三十一章建立固定矩阵迭代谱半径判据、Jacobi 与 Gauss–Seidel 对角占优收敛及正定能量下降；第一百三十二章以归一化谱和逐坐标能量推导加权 Jacobi 最优参数、SOR 精确收敛区间。
+
+第一百三十三章由正定对称预变换与广义 Rayleigh 商建立谱等价和对角预条件界；第一百三十四章推导 PCG 原坐标递推、能量最优、谱等价误差界及整体尺度不变性。
+
+第一百三十五章由三对角行列式递推与特征向量坐标建立不可约简单谱和严格交错；第一百三十六章从三角合同及零项规则证明 Sturm 严格/非严格计数、分块与保序特征值二分。
+
+第一百三十七章以 Householder 相似变换建立 Hessenberg 与实对称三对角约化及谱方向恢复；第一百三十八章证明 Givens 移位 QR 结构保持、真实特征值移位的精确消去及近似分块谱界。
