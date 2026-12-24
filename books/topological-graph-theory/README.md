@@ -60,6 +60,10 @@
 51. [第五十一章　圆盘边界的响应矩阵与非交叉森林：Schur 补的子式为什么非负](51_boundary_response_minors_and_noncrossing_groves.md)
 52. [第五十二章　局部星形消元与边界电阻度量：Schur 补保存了什么](52_boundary_schur_reductions_and_resistance_metric.md)
 53. [第五十三章　加性树度量的四点条件与叶端重建：什么时候边界数据能恢复整棵树](53_four_point_tree_metrics_and_leaf_reconstruction.md)
+54. [第五十四章　有限度量的紧包络：用极小距离函数构造最小超凸空间](54_finite_metric_tight_span_hyperconvexity_and_rigidity.md)
+55. [第五十五章　加性树度量的紧包络与球交 Helly 性：从树枝到四边形的内部](55_tree_metric_tight_span_helly_and_four_cycle_example.md)
+56. [第五十六章　兼容分割与树度量的孤立指数：不用先建树也能读出边长](56_compatible_split_metrics_and_tree_isolation_indices.md)
+57. [第五十七章　任意四点度量的规范分割和矩形紧包络](57_four_point_metric_canonical_splits_and_rectangular_tight_span.md)
 
 [习题解答](SOLUTIONS.md)
 

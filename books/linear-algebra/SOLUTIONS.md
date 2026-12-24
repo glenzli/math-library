@@ -8104,3 +8104,3300 @@ $$
 **138.5** 解。若 $\mu\notin\operatorname{spec}H$，则 $H-\mu I$ 可逆。由 $H-\mu I=QR$ 且 $Q$ 正交可得 $R=Q^{\mathsf T}(H-\mu I)$ 也可逆；因为 $R$ 上三角，其所有对角元均非零，尤其末尾 $R_{nn}\ne0$。定理 138.3 正是通过 $\det(H-\mu I)=0$ 迫使末尾对角元为零，再由上三角结构和对称性得到完整的末尾零耦合。现有条件不成立，因此该论证不能保证一次移位后准确分离出一个等于 $\mu$ 的特征值；事实上如果末尾形成等于 $\mu$ 的单点块，就会与 $\mu$ 不是真实特征值矛盾。近似移位仍可用于迭代，但需另行检验之后的耦合大小。
 
 </div>
+
+## 第一百三十九章
+
+<div data-mb-solution="ch139-ex01-answer" data-mb-for="ch139-ex01">
+
+**139.1** 解。对首列中的 $(3,4)^{\mathsf T}$ 使用反射 $H=\tfrac15\begin{pmatrix}3&4\\4&-3\end{pmatrix}$，并让第三行保持不变。这样首列成为 $(5,0,0)^{\mathsf T}$，第二列仍为 $(0,0,2)^{\mathsf T}$。再交换第二、第三行，此交换也是正交变换且不改变已处理首列。两次左变换合起来使矩阵成为
+$$
+B=\begin{pmatrix}5&0\\0&2\\0&0\end{pmatrix},
+$$
+而右变换可取 $V=I_2$。原矩阵的 Gram 矩阵为 $\operatorname{diag}(25,4)$，故奇异值为五、二；约化后 $B$ 的奇异值也直接为五、二，核对了正交变换的谱保持性质。
+
+</div>
+
+<div data-mb-solution="ch139-ex02-answer" data-mb-for="ch139-ex02">
+
+**139.2** 解。原矩阵首列为 $(1,0,0)^{\mathsf T}$，已经满足消去要求，因此可保持左变换为恒等。第一行待处理末段 $(3,4)$，取
+$$
+H=\tfrac15\begin{pmatrix}3&4\\4&-3\end{pmatrix},\qquad V=\operatorname{diag}(1,H).
+$$
+右乘后第一行变为 $(1,5,0)$，下方块为 $2H$，故
+$$
+AV=\begin{pmatrix}1&5&0\\0&6/5&8/5\\0&8/5&-6/5\end{pmatrix}.
+$$
+此时再对最后两个行坐标左乘同一个反射 $H$，下方块成为 $H(2H)=2I_2$，并保持第一列与第一行不变。于是取 $U=\operatorname{diag}(1,H)$，得到 $U^{\mathsf T}AV=\begin{pmatrix}1&5&0\\0&2&0\\0&0&2\end{pmatrix}$，已经是上双对角矩阵。
+
+</div>
+
+<div data-mb-solution="ch139-ex03-answer" data-mb-for="ch139-ex03">
+
+**139.3** 解。三列分别为 $(2,0,0,0)^{\mathsf T}$、$(1,3,0,0)^{\mathsf T}$ 与 $(0,4,5,0)^{\mathsf T}$。直接计算列内积给
+$$
+B^{\mathsf T}B=
+\begin{pmatrix}4&2&0\\2&10&12\\0&12&41\end{pmatrix}.
+$$
+这里对角元为 $2^2,\ 3^2+1^2,\ 5^2+4^2$，紧邻上对角元为 $2\cdot1=2,\ 3\cdot4=12$，完全符合 (139.3)。相距两个指标的第一、第三列没有共同的非零坐标，所以对应 Gram 元素为零，这就解释了三对角结构如何从双对角列支撑中产生。
+
+</div>
+
+<div data-mb-solution="ch139-ex04-answer" data-mb-for="ch139-ex04">
+
+**139.4** 解。根据 $B=U^{\mathsf T}AV$，有 $AV=UB$。因此
+$$
+A(Vv)=U Bv=\sigma Uu.
+$$
+转置关系给 $A^{\mathsf T}U=V B^{\mathsf T}$，所以
+$$
+A^{\mathsf T}(Uu)=V B^{\mathsf T}u=\sigma Vv.
+$$
+由于 $U,V$ 正交，$\|Uu\|=\|u\|=1$、$\|Vv\|=\|v\|=1$。“左向量乘 $U$、右向量乘 $V$”分别恢复了两个原空间中的奇异方向，两条奇异方程同时成立，因此得到原矩阵的单位奇异向量对。
+
+</div>
+
+<div data-mb-solution="ch139-ex05-answer" data-mb-for="ch139-ex05">
+
+**139.5** 解。转置矩阵为 $A^{\mathsf T}=\begin{pmatrix}3&0\\4&0\\0&2\end{pmatrix}$，与习题 139.1 相同。由该题，可用左侧正交变换 $P^{\mathsf T}$ 得到 $B=P^{\mathsf T}A^{\mathsf T}=\begin{pmatrix}5&0\\0&2\\0&0\end{pmatrix}$，且右侧变换取恒等。转置该等式得到 $AP=B^{\mathsf T}=\begin{pmatrix}5&0&0\\0&2&0\end{pmatrix}$，它具有下双对角形式（本例下邻对角元恰为零）。$P$ 正交，因此非零奇异值保持为五和二；另外原矩阵的 $AA^{\mathsf T}=\operatorname{diag}(25,4)$ 也给出相同结论。
+
+</div>
+
+## 第一百四十章
+
+<div data-mb-solution="ch140-ex01-answer" data-mb-for="ch140-ex01">
+
+**140.1** 解。增广矩阵为
+$$
+\mathcal A=\begin{pmatrix}
+0&0&3&0\\0&0&0&1\\3&0&0&0\\0&1&0&0
+\end{pmatrix}.
+$$
+对于 $i=1,2$，在四维中分别取 $(e_i,e_i)^{\mathsf T}/\sqrt2$ 与 $(e_i,-e_i)^{\mathsf T}/\sqrt2$，其中每个 $e_i$ 为二维标准向量。这四向量正交归一，分别对应特征值 $3,-3,1,-1$。由此增广矩阵非零谱的最大模和最小模之比为三；因为本例无零特征值，它的普通欧氏条件数也为三。平方 Gram 矩阵为 $\operatorname{diag}(9,1)$，条件数为九，恰是前者的平方。
+
+</div>
+
+<div data-mb-solution="ch140-ex02-answer" data-mb-for="ch140-ex02">
+
+**140.2** 解。原矩阵唯一的正奇异值为 $\sqrt{3^2+4^2}=5$，取左奇异向量 $u=(3/5,4/5)^{\mathsf T}$、右奇异向量 $v=1$。由定理 140.1，增广矩阵特征值为 $5,-5,0$。正特征值对应单位向量为
+$$
+w_+=\tfrac1{\sqrt2}(3/5,4/5,1)^{\mathsf T}.
+$$
+零特征空间来自左侧 $A^{\mathsf T}$ 的核与右侧 $A$ 的核之和；后者仅有零，前者含单位向量 $(-4/5,3/5)^{\mathsf T}$。因此可取零特征向量 $w_0=(-4/5,3/5,0)^{\mathsf T}$。直接计算增广作用可见 $\mathcal A w_+=5w_+$、$\mathcal A w_0=0$，验证结果。
+
+</div>
+
+<div data-mb-solution="ch140-ex03-answer" data-mb-for="ch140-ex03">
+
+**140.3** 解。$B$ 的对角元为二、三，唯一上对角元为一。按题定顺序重新排列后，增广矩阵为
+$$
+\begin{pmatrix}
+0&2&0&0\\2&0&1&0\\0&1&0&3\\0&0&3&0
+\end{pmatrix}.
+$$
+令 $p_j(t)=\det(tI_j-T_j)$，则 $p_0=1,p_1=t$，三项递推给 $p_2=t^2-4$、$p_3=t(t^2-5)$，因此
+$$
+p_4=t^2(t^2-5)-9(t^2-4)=t^4-14t^2+36.
+$$
+这也与 $B^{\mathsf T}B=\begin{pmatrix}4&2\\2&10\end{pmatrix}$ 的特征多项式 $s^2-14s+36$ 在 $s=t^2$ 时相同，表明增广谱以原奇异值及其相反数配对出现。
+
+</div>
+
+<div data-mb-solution="ch140-ex04-answer" data-mb-for="ch140-ex04">
+
+**140.4** 解。因为 $Ae_2=A^{\mathsf T}e_2=5e_2$，两个残差均为 $(5-9/2)e_2=e_2/2$，其范数均等于 $1/2$。故
+$$
+\delta=\sqrt{\big((1/2)^2+(1/2)^2\big)/2}=1/2.
+$$
+这里 $\delta<\tau=9/2$，满足定理的严格条件，故到 $\tau$ 距离不超过 $1/2$ 的区间 $[9/2-1/2,9/2+1/2]=[4,5]$ 中至少有一个正奇异值。本题真实正奇异值为二、五，确定位了五，且区间的右端点正好达到误差上界。
+
+</div>
+
+<div data-mb-solution="ch140-ex05-answer" data-mb-for="ch140-ex05">
+
+**140.5** 解。$A=0$ 时 $Av=A^{\mathsf T}u=0$，所以两个奇异残差分别为 $-\tau u,-\tau v$，长度均为 $\tau$。因此
+$$
+\delta=\sqrt{(\tau^2+\tau^2)/2}=\tau.
+$$
+增广矩阵全为零，它的全部特征值都是零，原矩阵也没有任何正奇异值。若将定理条件错误地放宽为 $\delta\le\tau$，此例满足等号，却无法推出任何正奇异值的存在。所以严格不等式在一般情形确有必要；它确保由增广残差找到的谱值处在严格正半轴。
+
+</div>
+
+## 第一百四十一章
+
+<div data-mb-solution="ch141-ex01-answer" data-mb-for="ch141-ex01">
+
+**141.1** 解。次数向量可为 $(3,0),(2,1),(1,2),(0,3)$。对应的轨道平均基分别为 $e_1^{\otimes3}$、
+$$
+s_{(2,1)}=\tfrac13(e_1\otimes e_1\otimes e_2+
+e_1\otimes e_2\otimes e_1+e_2\otimes e_1\otimes e_1),
+$$
+$$
+s_{(1,2)}=\tfrac13(e_1\otimes e_2\otimes e_2+
+e_2\otimes e_1\otimes e_2+e_2\otimes e_2\otimes e_1),
+$$
+以及 $e_2^{\otimes3}$。因此空间维数为四，亦可由 $\binom{2+3-1}{3}=4$ 得到。因原基正交归一，$s_{(2,1)}$ 的三个普通张量基项两两正交且各为单位向量，其范数平方等于 $3(1/3)^2=1/3$，符合一般公式 $2!1!/3!$。
+
+</div>
+
+<div data-mb-solution="ch141-ex02-answer" data-mb-for="ch141-ex02">
+
+**141.2** 解。记 $C=\begin{pmatrix}1&i\\0&2\end{pmatrix}$，因子交换在坐标中为转置而非共轭转置。因此
+$$
+\mathcal S_2 C=\tfrac12(C+C^{\mathsf T})
+=\begin{pmatrix}1&i/2\\i/2&2\end{pmatrix}.
+$$
+它对应的多项式为 $x_1^2+ix_1x_2+2x_2^2$，与直接从原张量坐标得到的多项式相同。通常的 Hermitian 部分却为 $(C+C^*)/2=\begin{pmatrix}1&i/2\\-i/2&2\end{pmatrix}$，下方非对角元不同，说明完全对称张量的定义与 Hermitian 矩阵的定义不是一回事。
+
+</div>
+
+<div data-mb-solution="ch141-ex03-answer" data-mb-for="ch141-ex03">
+
+**141.3** 解。轨道平均基 $s_\alpha$ 恰对应单项式 $x^\alpha$，所以给定多项式相应的唯一对称张量是 $2s_{(3,0)}+3s_{(1,2)}$。将其展开为普通张量基，
+$$
+2e_1\otimes e_1\otimes e_1+
+e_1\otimes e_2\otimes e_2+
+e_2\otimes e_1\otimes e_2+
+e_2\otimes e_2\otimes e_1.
+$$
+因此非零坐标恰为 $C_{111}=2$，以及 $C_{122}=C_{212}=C_{221}=1$。其余坐标均为零。由这些坐标代入 (141.2) 得三项相同的乘积 $x_1x_2^2$ 再加 $2x_1^3$，确核对了原多项式。系数三来自轨道中有三个不同排列，而非每个普通张量坐标都为三。
+
+</div>
+
+<div data-mb-solution="ch141-ex04-answer" data-mb-for="ch141-ex04">
+
+**141.4** 解。取 $k=2$，极化公式为
+$$
+F(x,y)=\tfrac18(P(x+y)-P(x-y)-P(-x+y)+P(-x-y)).
+$$
+由于 $P$ 为二次齐次函数，$P(-v)=P(v)$，后两项分别等于 $-P(x-y)$ 与 $P(x+y)$，故合并得到 $\frac14(P(x+y)-P(x-y))$。对给定函数和单位坐标向量，$P(e_1+e_2)=1+2+3=6$，$P(e_1-e_2)=1-2+3=2$。所以 $F(e_1,e_2)=(6-2)/4=1$，也符合该函数交叉项系数二等于 $2F(e_1,e_2)$ 的关系。
+
+</div>
+
+<div data-mb-solution="ch141-ex05-answer" data-mb-for="ch141-ex05">
+
+**141.5** 解。通过双线性展开，
+$$
+(x+y)^{\otimes2}-(x-y)^{\otimes2}
+=2(x\otimes y+y\otimes x).
+$$
+除以四便得 $\mathcal S_2(x\otimes y)=\frac12(x\otimes y+y\otimes x)$，即所需恒等式。整个对称张量空间是 $\mathcal S_2$ 的像，而普通张量空间由纯张量 $x\otimes y$ 张成，故该像由所有 $\mathcal S_2(x\otimes y)$ 张成。刚才恒等式把每个这样的对称化纯张量写成两个纯幂的线性组合，所以纯幂张量的张成空间包含整个对称张量空间；反过来每个纯幂当然对称，故两空间相等。
+
+</div>
+
+## 第一百四十二章
+
+<div data-mb-solution="ch142-ex01-answer" data-mb-for="ch142-ex01">
+
+**142.1** 解。非零纯张量意味着三个因子都非零。第一模展开矩阵是列向量 $a$ 与其他两个因子的坐标张量展开为行的外积，故秩一；第二、第三模同理，均为一。因此多线性秩为 $(1,1,1)$，最小因子空间分别为 $\mathbb R a,\mathbb R b,\mathbb R c$：例如对其他两个因子取值泛函使其在相应非零向量上取一，缩并恰得第一因子 $a$。原张量已经是一项纯张量却不为零，故其张量秩恰为一，既符合展开秩下界也符合乘积上界。
+
+</div>
+
+<div data-mb-solution="ch142-ex02-answer" data-mb-for="ch142-ex02">
+
+**142.2** 解。该张量可写成 $e_1\otimes(f_1\otimes g_1+f_2\otimes g_2)$。第一模展开像为 $\operatorname{span}(e_1)$，秩一。第二模可分别在其他两个因子用取坐标的对偶泛函缩并得到 $f_1,f_2$，二者独立，故第二模秩为二；第三模同理得到独立的 $g_1,g_2$，秩为二。因此多线性秩为 $(1,2,2)$，最小第一因子空间为 $\operatorname{span}(e_1)$。显式表达有两项，张量秩不超过二，又由最大展开秩等于二知张量秩不低于二，故恰为二。
+
+</div>
+
+<div data-mb-solution="ch142-ex03-answer" data-mb-for="ch142-ex03">
+
+**142.3** 解。其余两个指标按 $(1,1),(1,2),(2,1),(2,2)$ 的字典序排列，第一模展开矩阵为
+$$
+T_{(1)}=\begin{pmatrix}1&0&0&0\\0&0&0&1\end{pmatrix}.
+$$
+两行独立，故秩二。由于原张量在所有因子置换下保持不变，其余两个模展开秩也均为二，得到多线性秩 $(2,2,2)$。此例本身显式由两项纯张量相加得到，故张量秩不超过二；展开秩给下界二，因而张量秩恰二。与命题 142.3 中同为 $(2,2,2)$ 但张量秩为三的例子相比，可见多线性秩不能唯一决定张量秩。
+
+</div>
+
+<div data-mb-solution="ch142-ex04-answer" data-mb-for="ch142-ex04">
+
+**142.4** 解。按 $(1,1),(1,2),(2,1),(2,2)$ 排列第二、第三指标，第一模展开为
+$$
+T_{(1)}=\begin{pmatrix}0&1&1&0\\1&0&0&0\end{pmatrix},
+$$
+秩为二。切片空间由 $M_1=\begin{pmatrix}0&1\\1&0\end{pmatrix}$ 与 $M_2=\begin{pmatrix}1&0\\0&0\end{pmatrix}$ 张成。如果两项纯张量足够，第一因子中的两个向量因秩二必独立，采用对应对偶基缩并第一因子得到两个独立的非零秩一矩阵，并必须张成该切片空间。但是 $\det(sM_1+tM_2)=-s^2$，故非零秩一矩阵只能为 $tM_2$（$t\ne0$），它们均位于同一直线，无法有两个独立项。矛盾。因此两项表示不可能；由已有三项表示得张量秩是三。
+
+</div>
+
+<div data-mb-solution="ch142-ex05-answer" data-mb-for="ch142-ex05">
+
+**142.5** 解。最大展开秩为四，从而张量秩至少为四。上界取 (142.2) 中三个乘积的最小值：
+$$
+\min(3\cdot4,\,2\cdot4,\,2\cdot3)=6.
+$$
+所以单凭这一通用界得到 $4\le\operatorname{rank}_{\otimes}T\le6$。对各展开映射取像 $W_1,W_2,W_3$，根据定理 142.1 它们的维数分别是 $2,3,4$，且 $T$ 必属于 $W_1\otimes W_2\otimes W_3$。若在各 $W_i$ 选一组基，即可用一个 $2\times3\times4$ 系数数组表示原张量。这说明每个因子可分别降至该维数，但仅凭维数没有确定张量秩的具体值。
+
+</div>
+
+## 第一百四十三章
+
+<div data-mb-solution="ch143-ex01-answer" data-mb-for="ch143-ex01">
+
+**143.1** 解。设 $\gamma=\|a\|\|b\|\|c\|>0$。任一模展开都是秩一矩阵，其唯一正奇异值等于 Frobenius 范数 $\|T\|_F=\gamma$，其余奇异值均为零。选择各因子单位首基向量为 $a/\|a\|,b/\|b\|,c/\|c\|$，并分别补成正交归一基。则
+$$
+T=\gamma\left(\frac a{\|a\|}\otimes\frac b{\|b\|}\otimes\frac c{\|c\|}\right).
+$$
+因此全核张量只有 $(1,1,1)$ 处可能非零，其值为 $\gamma$。最小 Tucker 核尺寸为 $1\times1\times1$，各因子只需对应的首个单位方向，足以无损恢复原纯张量。
+
+</div>
+
+<div data-mb-solution="ch143-ex02-answer" data-mb-for="ch143-ex02">
+
+**143.2** 解。对每个因子展开，第一个行方向只有在其余指标均为一时有系数三，第二个行方向只有在其余指标均为二时有系数一。因此每个展开的行 Gram 矩阵均为 $\operatorname{diag}(9,1)$，其奇异值列表为 $(3,1)$（若实际基维数大于二，则在后面补零）。可选各因子矩阵为原标准基下的恒等矩阵，核张量就是原张量
+$$
+C=3e_1\otimes e_1\otimes e_1+
+e_2\otimes e_2\otimes e_2.
+$$
+所有相应切片两两正交，且每模范数分别为三和一，符合 HOSVD 定义。
+
+</div>
+
+<div data-mb-solution="ch143-ex03-answer" data-mb-for="ch143-ex03">
+
+**143.3** 解。按其余两个指标的字典序 $(1,1),(1,2),(2,1),(2,2)$ 展开，有
+$$
+T_{(1)}=\begin{pmatrix}0&1&1&0\\1&0&0&0\end{pmatrix}.
+$$
+直接相乘得
+$$
+T_{(1)}T_{(1)}^{\mathsf T}=\begin{pmatrix}2&0\\0&1\end{pmatrix}.
+$$
+它已经按非增谱序对角化，故 $U_1=I_2$ 为合法选择，奇异值为 $\sqrt2,1$。原张量对三个因子任意排列不变，所以其余两个展开得到相同的行 Gram 结构，亦可分别取 $U_2=U_3=I_2$。所得核保持原三个非零元素，虽然不在超对角线上，却仍满足 (143.4) 的切片正交性。
+
+</div>
+
+<div data-mb-solution="ch143-ex04-answer" data-mb-for="ch143-ex04">
+
+**143.4** 解。第142章的最小支撑定理保证张量属于三个展开像空间的张量积，这三个空间维数分别为二、三、四。取各自的正交归一基组成矩形等距矩阵 $U_1\in\mathbb F^{5\times2}$、$U_2\in\mathbb F^{6\times3}$、$U_3\in\mathbb F^{7\times4}$。则
+$$
+G=(U_1^*\otimes U_2^*\otimes U_3^*)T,\quad
+T=(U_1\otimes U_2\otimes U_3)G.
+$$
+这里核张量尺寸为 $2\times3\times4$，而后一等式成立是因为原张量已处于这些因子子空间的张量积中，所以正交投影不改变它。各矩阵列正交归一并非要求矩形矩阵的所有行也正交归一。
+
+</div>
+
+<div data-mb-solution="ch143-ex05-answer" data-mb-for="ch143-ex05">
+
+**143.5** 解。每模展开只是同一张量的坐标重排，所以奇异值平方和均为同一个 Frobenius 能量。第一模给
+$$
+\|T\|_F^2=3^2+2^2+1^2=14.
+$$
+设第二模另一个正奇异值为 $\sigma$，因无其他非零奇异值，有 $3^2+\sigma^2=14$，故 $\sigma=\sqrt5$，因为奇异值非负。$\sqrt5$ 小于三，故与非增顺序也相容。这是由共同平方和不变量得到的必要数值关系，而不是说任意给定的跨模奇异值组合只要平方和相同就一定可实现为某个张量。
+
+</div>
+
+## 第一百四十四章
+
+<div data-mb-solution="ch144-ex01-answer" data-mb-for="ch144-ex01">
+
+**144.1** 解。每个模展开的奇异值为三和一，最前奇异方向张成 $\mathbb F e_1$，所以截断近似为 $T_H=3e_1\otimes e_1\otimes e_1$，误差就是第二项 $e_2\otimes e_2\otimes e_2$，其范数为一、平方误差为一。各模尾部能量都等于 $1^2=1$。由定理 144.2，任何目标多线性秩至多 $(1,1,1)$ 的近似必须满足平方误差 $E_*^2\ge\max_i\tau_i=1$，而截断近似恰达到一，所以在本例确为全局最优。
+
+</div>
+
+<div data-mb-solution="ch144-ex02-answer" data-mb-for="ch144-ex02">
+
+**144.2** 解。三个模展开的奇异值均为 $\sqrt2,1$，故每模尾部能量均为一。截断选择三条 $\mathbb F e_1$ 方向，每个原纯张量项含有至少一个 $e_2$，所以全部消去，得到 $T_H=0$。原三个纯张量项两两正交且均单位范数，因此截断平方误差为三。取可行近似
+$$
+X=e_1\otimes e_1\otimes e_2,
+$$
+它的每模秩都是一，剩下两个纯张量项的平方误差为二，严格小于三。因此截断 HOSVD 不是本例的全局最优解，尽管它满足定理 144.2 的准最优平方误差上界。
+
+</div>
+
+<div data-mb-solution="ch144-ex03-answer" data-mb-for="ch144-ex03">
+
+**144.3** 解。最大尾部能量为四，尾部能量和为七。由 (144.4)，有
+$$
+4\le E_*^2\le\|T-T_H\|_F^2\le7.
+$$
+因此两个误差各自都位于区间 $[2,\sqrt7]$ 内，且截断误差不小于最优误差。利用相应的最坏分子、分母上、下界，得到比值
+$$
+\frac{\|T-T_H\|_F}{E_*}\le\frac{\sqrt7}{2}=\sqrt{7/4}.
+$$
+该比值上界比对三阶张量的统一常数 $\sqrt3$ 更紧，因为本题给出了各模具体尾部能量，而不仅知道最大尾部能量至少是其余各项。
+
+</div>
+
+<div data-mb-solution="ch144-ex04-answer" data-mb-for="ch144-ex04">
+
+**144.4** 解。设矩阵 SVD 为 $T=U\Sigma V^*$。在两个因子方向分别选择与前 $s$ 个左、右奇异向量相对应的子空间；在复数张量坐标中第二因子基矩阵应取 $\overline V$，因第2模展开是矩阵转置。如此在两个因子上投影等价于普通矩阵的
+$$
+T_H=U_sU_s^*T V_sV_s^*=U_s\Sigma_sV_s^*.
+$$
+它正是普通截断 SVD，两个展开秩都等于矩阵秩，所以该约束也恰为矩阵秩不超过 $s$。由矩阵 Eckart–Young 定理，真实最小平方误差等于 $\sum_{j>s}\sigma_j^2$，故本例的 HOSVD 投影可取成全局最优。复因子选择的共轭处理保证第二因子投影与普通矩阵右乘方向一致。
+
+</div>
+
+<div data-mb-solution="ch144-ex05-answer" data-mb-for="ch144-ex05">
+
+**144.5** 解。若每个 $s_i\ge r_i=\operatorname{rank}T_{(i)}$，则各模从第 $s_i+1$ 项开始的奇异值全部为零，因此每个尾部能量 $\tau_i=0$。由定理 144.2，截断平方误差不超过 $\sum_i\tau_i=0$，故 $T_H=T$。反过来只要存在某个因子满足 $s_i<r_i$，该模至少有一个处于截断尾部的正奇异值，所以 $\tau_i>0$。定理的下界给 $E_*^2\ge\tau_i>0$，因而任何符合目标多线性秩约束的近似均存在严格正的误差。这一证明同时表明零误差的充要条件是所有目标维数不小于对应实际展开秩。
+
+</div>
+
+## 第一百四十五章
+
+<div data-mb-solution="ch145-ex01-answer" data-mb-for="ch145-ex01">
+
+**145.1** 解。系数矩阵为 $A=\operatorname{diag}(2,-3)$，普通矩阵秩为二。由定理 145.2，有系数对称秩恰为二；具体表示已是 $2(x_1)^2-3(x_2)^2$。若存在所有系数非负的实平方分解，则对任意实输入 $x$，每个实线性形式平方非负，乘非负系数再相加仍非负。但取 $x=(0,1)^{\mathsf T}$ 时，原多项式的值为 $-3<0$，产生矛盾。因此不存在所有系数非负的实平方分解。这个现象只改变符号受限的可表示性，不改变本章有系数对称秩等于二的结论。
+
+</div>
+
+<div data-mb-solution="ch145-ex02-answer" data-mb-for="ch145-ex02">
+
+**145.2** 解。在复数域中，取线性形式 $L(x_1,x_2)=ix_1$，则 $L(x)^2=(ix_1)^2=-x_1^2$，已经是一个无独立标量系数的纯平方分解，所以复有系数对称秩为一。在实数域中，同样的线性形式不是实线性形式，且任何实线性形式的平方在实输入处都非负，故不能无系数地表示 $-x_1^2$。但是允许独立实系数时，可取 $c_1=-1,L_1=x_1$，仍只需一项。非零多项式不可能由零项表示，故实有系数对称秩也是一。
+
+</div>
+
+<div data-mb-solution="ch145-ex03-answer" data-mb-for="ch145-ex03">
+
+**145.3** 解。普通代数展开得到
+$$
+(x_1+x_2)^3-(x_1-x_2)^3=6x_1^2x_2+2x_2^3,
+$$
+于是
+$$
+3x_1^2x_2=\tfrac12(x_1+x_2)^3-\tfrac12(x_1-x_2)^3-x_2^3.
+$$
+这给出三项有系数的幂分解。由第141章的张量与齐次多项式坐标同构，原多项式的对称张量是第142章中的 $W$。第142章已证明普通张量秩为三，由 (145.2) 任何对称分解至少需要三项。因此上述表示正好达到下界，最少项数为三；实数域与复数域中均成立。
+
+</div>
+
+<div data-mb-solution="ch145-ex04-answer" data-mb-for="ch145-ex04">
+
+**145.4** 解。直接展开四次幂，得到
+$$
+6x_1^2x_2^2=\tfrac12(x_1+x_2)^4+
+\tfrac12(x_1-x_2)^4-x_1^4-x_2^4,
+$$
+共四项。相应的对称张量由全部六个含两次 $e_1$ 两次 $e_2$ 的普通张量基向量之和构成，每个非零坐标系数均为一。把前后各两个指标按 $(1,1),(1,2),(2,1),(2,2)$ 排序，展开为
+$$
+F_2(T)=\begin{pmatrix}
+0&0&0&1\\
+0&1&1&0\\
+0&1&1&0\\
+1&0&0&0
+\end{pmatrix}.
+$$
+第二、三行相同，而第一、第二、第四行独立，故矩阵秩为三。由 (145.4) 和显式四项分解，得到 $3\le\operatorname{rank}_{\mathrm{sym}}T\le4$。这两个界本身还没有确定准确的实对称秩。
+
+</div>
+
+<div data-mb-solution="ch145-ex05-answer" data-mb-for="ch145-ex05">
+
+**145.5** 解。对称三阶张量空间维数为 $\binom{n+2}{3}$。根据第141章，纯三次幂张量张成这一空间，所以可以从它们中抽取 $\binom{n+2}{3}$ 个构成基。任意对称三阶张量都可用这组基作线性组合，故有系数对称秩不超过 $\binom{n+2}{3}$。当 $n=3$，该数为 $\binom53=10$。这个上界只来自空间维数，没有利用给定张量的特殊结构。例如任一非零纯幂本身的对称秩仅为一，远小于十，因此维数上界未必是具体问题的最优界。
+
+</div>
+
+## 第一百四十六章
+
+<div data-mb-solution="ch146-ex01-answer" data-mb-for="ch146-ex01">
+
+**146.1** 解。矩阵秩至多一等价于其所有二阶子式均为零。由于子式是矩阵坐标的连续函数，若矩阵序列收敛且每项满足这些等式，极限也满足。因此极限矩阵秩至多一。对于高阶张量，若每个张量秩至多一，则各模展开秩皆至多一。收敛后由同样的矩阵闭性论证，极限的每个展开秩也至多一。第142章的最小因子空间定理说明极限位于若干维数至多为一的因子空间的张量积中，因此极限若非零就可写成单个纯张量，若为零则秩零。故高阶张量的秩至多一集合也闭。
+
+</div>
+
+<div data-mb-solution="ch146-ex02-answer" data-mb-for="ch146-ex02">
+
+**146.2** 解。由 (146.2) 的展开，
+$$
+T_\varepsilon-W
+=\varepsilon(e_1\otimes e_2\otimes e_2+e_2\otimes e_1\otimes e_2+e_2\otimes e_2\otimes e_1)
++\varepsilon^2 e_2^{\otimes3}.
+$$
+这四个标准张量两两正交归一，故误差范数平方为 $3|\varepsilon|^2+|\varepsilon|^4$。当 $\varepsilon=1/10$，
+$$
+\|T_\varepsilon-W\|_F^2=3/100+1/10000=301/10000.
+$$
+该误差随 $\varepsilon$ 趋零，但每个非零 $\varepsilon$ 的分解仍只用两项，而极限张量的普通秩为三。
+
+</div>
+
+<div data-mb-solution="ch146-ex03-answer" data-mb-for="ch146-ex03">
+
+**146.3** 解。若将有系数对称边界秩定义为对称秩至多 $R$ 的集合的范数闭包所需最小 $R$，则 (146.2) 的张量 $T_\varepsilon$ 恰由两项带系数的纯幂相加得到，因此其有系数对称秩至多二，且 $T_\varepsilon\to W$。故 $W$ 的有系数对称边界秩至多二。另一方面，对称秩限制蕴含普通张量秩限制，所以普通边界秩是对称边界秩的下界；普通边界秩已证明为二。因而两种边界秩均等于二。第142章的切片空间下界给出 $W$ 的普通张量秩三，第145章的三项纯幂分解与这一下界又给出有系数对称秩三，说明两种实际秩均发生跳跃。
+
+</div>
+
+<div data-mb-solution="ch146-ex04-answer" data-mb-for="ch146-ex04">
+
+**146.4** 解。原 $W$ 的三个纯张量项分别再乘以同一非零向量 $z$，得到 $W\otimes z$ 的三项表示，所以普通秩至多三。选择线性泛函 $\varphi$ 满足 $\varphi(z)=1$（因 $z\ne0$，可将它扩展为一组基并指定其取值）。对第四因子缩并 $\varphi$ 将 $W\otimes z$ 恢复为 $W$，且任何纯张量变成一个纯张量或零，故若前者秩低于三，后者也会秩低于三，矛盾。故普通秩正为三。
+
+逼近序列为 $T_\varepsilon\otimes z$，每个张量秩至多二且趋于 $W\otimes z$，边界秩至多二。如果边界秩至多一，由同一缩并的连续性及其不增加秩的性质可推出 $W$ 的边界秩至多一，与已知结论二矛盾。因此边界秩恰二。
+
+</div>
+
+<div data-mb-solution="ch146-ex05-answer" data-mb-for="ch146-ex05">
+
+**146.5** 解。若存在某个统一常数 $C$ 控制每个逼近张量的两项纯张量分解中的每项长度，由命题 146.4 可取共同收敛子序列，使两项分别趋近某个秩至多一的张量，于是极限 $W$ 也能写成两项纯张量之和。这个结论与 $\operatorname{rank}_{\otimes}W=3$ 矛盾，故不存在这样的统一上界。对 (146.2) 的显式分解，两项的 Frobenius 范数分别为
+$$
+\|(e_1+\varepsilon e_2)^{\otimes3}/\varepsilon\|_F
+=(1+|\varepsilon|^2)^{3/2}/|\varepsilon|,
+\qquad
+\|-e_1^{\otimes3}/\varepsilon\|_F=1/|\varepsilon|.
+$$
+它们都在 $\varepsilon\to0$ 时发散，虽然两项之和有界且收敛，体现了逼近中的项间抵消。
+
+</div>
+
+## 第一百四十七章
+
+<div data-mb-solution="ch147-ex01-answer" data-mb-for="ch147-ex01">
+
+**147.1** 解。标准取向的体积元为 $e_1\wedge e_2\wedge e_3$。将每个单指标和其补集依次排列，得
+$$
+*_1e_1=e_2\wedge e_3,\qquad
+*_1e_2=-e_1\wedge e_3,\qquad
+*_1e_3=e_1\wedge e_2.
+$$
+补次数取星分别给 $*_2(e_2\wedge e_3)=e_1$，$*_2(e_1\wedge e_3)=-e_2$，$*_2(e_1\wedge e_2)=e_3$，故对三个单位基向量都有 $*_2*_1e_i=e_i$。该符号是 $(-1)^{1\cdot2}=1$，与 (147.3) 一致。
+
+</div>
+
+<div data-mb-solution="ch147-ex02-answer" data-mb-for="ch147-ex02">
+
+**147.2** 解。指标序列 $(1,3,2,4)$ 有一次逆序，因此
+$$
+*_2(e_1\wedge e_3)=-e_2\wedge e_4.
+$$
+指标序列 $(2,4,1,3)$ 有三次逆序，因此
+$$
+*_2(e_2\wedge e_4)=-e_1\wedge e_3.
+$$
+对第一个结果再取一次星，两个负号相乘，得到 $e_1\wedge e_3$；同样对第二个结果再取一次星，得到 $e_2\wedge e_4$。这也符合四维中二次外幂的星算子平方符号 $(-1)^{2(4-2)}=1$。
+
+</div>
+
+<div data-mb-solution="ch147-ex03-answer" data-mb-for="ch147-ex03">
+
+**147.3** 解。由外积双线性及交替性，
+$$
+v\wedge w=e_1\wedge e_2+3e_1\wedge e_3+6e_2\wedge e_3.
+$$
+根据习题 147.1 的星符号，得到
+$$
+v\times w=*_2(v\wedge w)=6e_1-3e_2+e_3.
+$$
+其范数平方为 $36+9+1=46$。原向量的内积数据为 $\|v\|^2=5$、$\|w\|^2=10$、$\langle v,w\rangle=2$，所以二阶 Gram 行列式为 $5\cdot10-2^2=46$。与叉积范数平方相同；此外与 $v,w$ 的内积均为零，核对了法向量性质。
+
+</div>
+
+<div data-mb-solution="ch147-ex04-answer" data-mb-for="ch147-ex04">
+
+**147.4** 解。反射 $Q$ 保持 $e_2,e_3$，把 $e_1$ 变成 $-e_1$，且 $\det Q=-1$。因此
+$$
+*_2(\bigwedge^2Q)\alpha
+=*_2((-e_1)\wedge e_2)=-e_3.
+$$
+而 $*_2\alpha=e_3$，所以
+$$
+(\det Q)(\bigwedge^1Q)*_2\alpha
+=(-1)Qe_3=-e_3.
+$$
+两边相等。如不保留 $\det Q$，右侧就会变成 $e_3$，与实际结果相反。这显示反取向的正交作用确实必须带上该符号。
+
+</div>
+
+<div data-mb-solution="ch147-ex05-answer" data-mb-for="ch147-ex05">
+
+**147.5** 解。首先展开
+$$
+v_1\wedge v_2\wedge v_3
+=e_1\wedge e_2\wedge e_3+e_4\wedge e_2\wedge e_3
+=e_1\wedge e_2\wedge e_3+e_2\wedge e_3\wedge e_4.
+$$
+前一项的补指标为四、排列符号为正，后一项的补指标为一、排列 $(2,3,4,1)$ 有三次逆序，所以星算子给 $N=e_4-e_1$。它与 $v_1=e_1+e_4$ 的内积为零，与 $e_2,e_3$ 的内积也为零。因此确为所张成三维子空间的法向量。其范数平方为二，恰等于正交向量组 $v_1,v_2,v_3$ 的 Gram 行列式 $2\cdot1\cdot1$。
+
+</div>
+
+## 第一百四十八章
+
+<div data-mb-solution="ch148-ex01-answer" data-mb-for="ch148-ex01">
+
+**148.1** 解。原矩阵的行列式是 $1\cdot3\cdot2=6$。取行一、二和列二、三，子矩阵为 $\begin{pmatrix}2&0\\3&1\end{pmatrix}$，行列式为二。两指标的排列符号都为正，因为 $(1,2,3)$ 和 $(2,3,1)$ 都为偶排列。逆矩阵可由上三角前代求出：
+$$
+A^{-1}=\begin{pmatrix}1&-2/3&1/3\\0&1/3&-1/6\\0&0&1/2\end{pmatrix}.
+$$
+互补行集、列集分别为 $J^c=(1)$、$I^c=(3)$，对应单元素为 $(A^{-1})_{13}=1/3$。故 (148.5) 右侧等于 $(+1)(+1)\cdot6\cdot(1/3)=2$，与原子式一致。
+
+</div>
+
+<div data-mb-solution="ch148-ex02-answer" data-mb-for="ch148-ex02">
+
+**148.2** 解。取行一、三与列二、三，原子矩阵为 $\begin{pmatrix}2&0\\0&2\end{pmatrix}$，行列式为四。此时 $I,I^c$ 的连接排列 $(1,3,2)$ 为奇排列，$J,J^c$ 的连接排列 $(2,3,1)$ 为偶排列，故 $\varepsilon_I\varepsilon_J=-1$。逆矩阵的互补行集为 $J^c=(1)$，列集为 $I^c=(2)$，对应元素为 $(A^{-1})_{12}=-2/3$。由上一题知 $\det A=6$，所以 (148.5) 右侧为 $(-1)\cdot6\cdot(-2/3)=4$。若漏掉排列符号，右侧将错误得到负四。
+
+</div>
+
+<div data-mb-solution="ch148-ex03-answer" data-mb-for="ch148-ex03">
+
+**148.3** 解。二次外幂在基向量 $e_1\wedge e_2,e_1\wedge e_3,e_2\wedge e_3$ 上分别乘以六、零、零。按星算子定义，这三个基向量对应到 $e_3,-e_2,e_1$。因此
+$$
+*_{2}(\bigwedge^2A)(*_{2})^{-1}
+=\operatorname{diag}(0,0,6)
+$$
+（按原标准基 $e_1,e_2,e_3$ 排序）。由 (148.7)，这就是 $\operatorname{cof}A$；也可直接计算二阶余子式核对。原矩阵含一个零对角元，故不可逆，表达式 $(\det A)A^{-\mathsf T}$ 中的逆矩阵不存在，不能把 $\det A=0$ 代入后误判余子式矩阵为零。
+
+</div>
+
+<div data-mb-solution="ch148-ex04-answer" data-mb-for="ch148-ex04">
+
+**148.4** 解。由 (148.8)，对每个 $0\le k\le5$，第 $k$ 次外幂的秩为 $\binom3k$。依次是
+$$
+1,\ 3,\ 3,\ 1,\ 0,\ 0.
+$$
+第零次外幂按约定是标量恒等，所以秩为一。第四、第五次外幂的秩均为零，故相应的外幂矩阵全零，其坐标元素分别是所有四阶子式和所有五阶子式。这说明它们都为零；而三次外幂秩一，意味着至少存在某个非零三阶子式。这与原线性变换秩为三的定义完全一致。
+
+</div>
+
+<div data-mb-solution="ch148-ex05-answer" data-mb-for="ch148-ex05">
+
+**148.5** 解。由可逆性，$\det A\ne0$，而 $\varepsilon_I\varepsilon_J$ 必为 $\pm1$，所以乘积 $\varepsilon_I\varepsilon_J\det A$ 不为零。(148.5) 立即给
+$$
+\det A[I,J]=0
+\quad\Longleftrightarrow\quad
+\det(A^{-1}[J^c,I^c])=0.
+$$
+注意逆矩阵中取的是行集 $J^c$、列集 $I^c$ 而不是反过来。比如习题 148.1 的原子式不为零，正确互补元素为 $(A^{-1})_{13}=1/3$，如果错误地不交换行列，就会取到 $(A^{-1})_{31}=0$，从而得到与真实子式非零相反的判断。即便只关心是否为零而不关心符号，行列交换也不能忽略。
+
+</div>
+
+## 第一百四十九章
+
+<div data-mb-solution="ch149-ex01-answer" data-mb-for="ch149-ex01">
+
+**149.1** 解。$\omega=e_1\wedge e_2+e_1\wedge e_3$，所以
+$$
+(ae_1+be_2+ce_3)\wedge\omega
+=(-b+c)e_1\wedge e_2\wedge e_3.
+$$
+该外积为零当且仅当 $b=c$，故
+$$
+W_\omega=\{(a,b,b)^{\mathsf T}:a,b\in\mathbb R\}
+=\operatorname{span}(e_1,e_2+e_3).
+$$
+它的维数为二，与 $\omega$ 是非零的可分解二向量这一事实完全一致。这也直接核对了命题149.1所述的纯外积张成空间与楔积零化子相等。
+
+</div>
+
+<div data-mb-solution="ch149-ex02-answer" data-mb-for="ch149-ex02">
+
+**149.2** 解。两个二阶纯外积与自己作楔积均为零，彼此交换的符号为正，因此
+$$
+\omega\wedge\omega=2e_1\wedge e_2\wedge e_3\wedge e_4\ne0.
+$$
+故由定理149.3，它不可分解。进一步令 $v=\sum_{i=1}^4 a_i e_i$，则
+$$
+v\wedge\omega=a_1e_{134}+a_2e_{234}+a_3e_{123}+a_4e_{124},
+$$
+其中 $e_{ijh}=e_i\wedge e_j\wedge e_h$（递增指标）。这四项分别对应不同的三阶基向量，故只有 $a_i=0$ 全部成立时楔积为零。因此 $W_\omega=\{0\}$，小于可分解非零二向量必有的二维零化子。
+
+</div>
+
+<div data-mb-solution="ch149-ex03-answer" data-mb-for="ch149-ex03">
+
+**149.3** 解。外积双线性给
+$$
+\omega=e_1\wedge(e_2+e_3),
+$$
+已经是一项非零纯外积，因为两个因子线性无关。其对应交替形式在对偶基中的矩阵为
+$$
+\begin{pmatrix}0&1&1\\-1&0&0\\-1&0&0\end{pmatrix},
+$$
+第二、三行相同，而第一、第二行线性无关，所以秩恰为二。再将纯外积与自身相乘，必重复出现 $e_1$，故 $\omega\wedge\omega=0$。三种判据给出同一可分解结论。
+
+</div>
+
+<div data-mb-solution="ch149-ex04-answer" data-mb-for="ch149-ex04">
+
+**149.4** 解。四维中唯一的四元递增指标为 $(1,2,3,4)$，所以二次关系
+$$
+p_{12}p_{34}-p_{13}p_{24}+p_{14}p_{23}=t-2\cdot3+0=t-6=0
+$$
+给出唯一可分解参数 $t=6$。此时取 $v=e_1-3e_4$ 与 $w=e_2+2e_3$，
+$$
+v\wedge w=e_1\wedge e_2+2e_1\wedge e_3+
+3e_2\wedge e_4+6e_3\wedge e_4.
+$$
+其系数恰为题给 $p$，且二向量非零，所以确给出显式可分解表示。
+
+</div>
+
+<div data-mb-solution="ch149-ex05-answer" data-mb-for="ch149-ex05">
+
+**149.5** 解。因为 $\omega$ 的次数为三，交换两个 $\omega$ 的符号为 $(-1)^{3\cdot3}=-1$，即 $\omega\wedge\omega=-\omega\wedge\omega$。在实数域中二非零，故 $\omega\wedge\omega=0$。但对一般向量 $v=\sum_{i=1}^6a_ie_i$，
+$$
+v\wedge\omega
+=-a_4e_{1234}-a_5e_{1235}-a_6e_{1236}
++a_1e_{1456}+a_2e_{2456}+a_3e_{3456}.
+$$
+六个四阶基向量互不相同，故外积为零迫使六个系数全部为零。所以 $W_\omega=\{0\}$，维数小于三，由定理149.2 得 $\omega$ 不可分解。这个例子说明奇次外幂的平方条件自动成立，却不能判断一般三向量的可分解性。
+
+</div>
+
+## 第一百五十章
+
+<div data-mb-solution="ch150-ex01-answer" data-mb-for="ch150-ex01">
+
+**150.1** 解。基矩阵与图矩阵为
+$$
+B=\begin{pmatrix}1&0\\0&1\\2&-1\\1&3\end{pmatrix},\qquad
+Z=\begin{pmatrix}2&-1\\1&3\end{pmatrix}.
+$$
+因为前两行已构成单位阵，$p_{12}=1$，所以 $I=(1,2)$ 对应的规范基矩阵就是 $B$，图矩阵为最后两行 $Z$。逐对取行计算全部坐标：
+$$
+(p_{12},p_{13},p_{14},p_{23},p_{24},p_{34})
+=(1,-1,3,-2,-1,7).
+$$
+二次关系 $p_{12}p_{34}-p_{13}p_{24}+p_{14}p_{23}=7-1-6=0$，符合二向量可分解判据。
+
+</div>
+
+<div data-mb-solution="ch150-ex02-answer" data-mb-for="ch150-ex02">
+
+**150.2** 解。新基矩阵为 $B'=BC$，其中 $C=\begin{pmatrix}2&1\\0&3\end{pmatrix}$，其行列式为六。对任意行集 $I$，
+$$
+p'_I=\det(B[I,:]C)=6p_I.
+$$
+故新的坐标向量为 $(6,-6,18,-12,-6,42)$，与原坐标向量仅差共同的非零尺度六。由于 Plücker 坐标正是按这一比例关系识别的，两个坐标类别完全相同；同时 $C$ 可逆，两个基矩阵的列空间本来也相同，这与几何对象的一致性相符。
+
+</div>
+
+<div data-mb-solution="ch150-ex03-answer" data-mb-for="ch150-ex03">
+
+**150.3** 解。由基准 $p_{12}=2$，位置 $3$ 的剩余行各坐标是 $p_{32}/p_{12}$ 与 $p_{13}/p_{12}$。注意 $p_{32}=-p_{23}=-6$，所以
+$$
+Z=(-3,-2),\qquad
+\widehat B=\begin{pmatrix}1&0\\0&1\\-3&-2\end{pmatrix}.
+$$
+因此可取基 $e_1-3e_3,\ e_2-2e_3$。其三组递增行子式为 $1,-2,3$，恰分别是原坐标 $2,-4,6$ 除以基准二，全部核对，因此该组坐标确表示上述二维子空间。若直接把 $p_{23}$ 的正号放入图矩阵第一列，将无法得到同一组子式。
+
+</div>
+
+<div data-mb-solution="ch150-ex04-answer" data-mb-for="ch150-ex04">
+
+**150.4** 解。基准 $p_{12}=1$。由换一个指标得到的每个坐标都为零，所以两个剩余行的图坐标全为零。候选矩阵为
+$$
+\widehat B=\begin{pmatrix}1&0\\0&1\\0&0\\0&0\end{pmatrix}.
+$$
+其 $34$ 行子式为零，但给定坐标要求 $\det\widehat B[\{3,4\},:]=p_{34}/p_{12}=1$，不满足 (150.5)。因此给定外向量不可分解，不表示任何二维子空间。这也可由二向量关系 $p_{12}p_{34}-p_{13}p_{24}+p_{14}p_{23}=1\ne0$ 直接验证，两种判据结论一致。
+
+</div>
+
+<div data-mb-solution="ch150-ex05-answer" data-mb-for="ch150-ex05">
+
+**150.5** 解。唯一补指标为四，所需一行坐标依次由换掉第一个、第二个、第三个指标得到：
+$$
+Z=(p_{423},p_{143},p_{124})/p_{123}=(4,3,2).
+$$
+因为 $(4,2,3)$ 调整为 $(2,3,4)$ 为偶排列，而 $(1,4,3)$ 调整为 $(1,3,4)$ 为奇排列。于是
+$$
+\widehat B=\begin{pmatrix}1&0&0\\0&1&0\\0&0&1\\4&3&2\end{pmatrix}.
+$$
+取行集 $123,124,134,234$ 的子式依次为 $1,2,-3,4$，完全等于给定坐标。故所得图矩阵满足 (150.5)，该外向量可分解，且相应三维子空间由 $\widehat B$ 的三列张成。
+
+</div>
+
+## 第一百五十一章
+
+<div data-mb-solution="ch151-ex01-answer" data-mb-for="ch151-ex01">
+
+**151.1** 解。$E$ 的单位基取 $e_1$，$F$ 的单位基取 $(3e_1+4e_2)/5$。它们内积为 $3/5$，故唯一主角满足 $\cos\theta=3/5$、$\sin\theta=4/5$。由 (151.2)，$d_{\max}=d_{\mathrm{ch}}=4/5$，而
+$$
+d_{\mathrm{Pl}}=\sqrt{1-(3/5)^2}=4/5.
+$$
+因此三种距离完全相同，符合一维子空间只有一个主角的结论。若把 $F$ 的单位基改成其相反向量，内积变为 $-3/5$，但绝对值和三种距离都不会变化，因为底层直线没有改变。
+
+</div>
+
+<div data-mb-solution="ch151-ex02-answer" data-mb-for="ch151-ex02">
+
+**151.2** 解。两组给定基都正交归一，交叉矩阵为 $\operatorname{diag}(3/5,5/13)$，因此两个主角余弦为 $3/5,5/13$，正弦为 $4/5,12/13$。单位外向量内积的绝对值是 $(3/5)(5/13)=3/13$。三个距离由 (151.2) 得
+$$
+d_{\max}=\frac{12}{13},\qquad
+d_{\mathrm{ch}}=\sqrt{\frac{16}{25}+\frac{144}{169}},\qquad
+d_{\mathrm{Pl}}=\sqrt{1-\frac9{169}}=\frac{4\sqrt{10}}{13}.
+$$
+这里 $d_{\max}$ 只记录最大的主角，$d_{\mathrm{ch}}$ 使用两个正弦平方之和，而 $d_{\mathrm{Pl}}$ 使用两个余弦之积，因此它们不相同。但仍满足 (151.3) 给出的相互界。
+
+</div>
+
+<div data-mb-solution="ch151-ex03-answer" data-mb-for="ch151-ex03">
+
+**151.3** 解。取单位外向量 $\alpha=e_1\wedge e_2$、$\beta=e_1\wedge e_3$。它们对应不同的正交归一外幂基，所以 $\langle\alpha,\beta\rangle=0$。因此 $d_{\mathrm{Pl}}=\sqrt{1-0}=1$。从主角角度看，两空间共同包含一维方向 $e_1$，另一个方向 $e_2$ 与 $e_3$ 正交，所以主角为 $0,\pi/2$，余弦乘积仍因第二因子为零而完全为零。这解释了为何存在共同方向并不妨碍 Plücker 距离达到最大值一。
+
+</div>
+
+<div data-mb-solution="ch151-ex04-answer" data-mb-for="ch151-ex04">
+
+**151.4** 解。不妨令可能非零的主角为最后一个 $\theta$，另外 $k-1$ 个主角均为零。则最大正弦为 $\sin\theta$，正弦平方和仅保留 $\sin^2\theta$，而余弦平方积仅保留 $\cos^2\theta$。所以
+$$
+d_{\max}=\sin\theta,\qquad
+d_{\mathrm{ch}}=\sqrt{\sin^2\theta}=\sin\theta,\qquad
+d_{\mathrm{Pl}}=\sqrt{1-\cos^2\theta}=\sin\theta.
+$$
+因 $\theta\in[0,\pi/2]$，正弦非负，三者相等。若连该角也为零，两个子空间重合，三个距离都为零，结论仍成立。
+
+</div>
+
+<div data-mb-solution="ch151-ex05-answer" data-mb-for="ch151-ex05">
+
+**151.5** 解。由 (151.3) 的第一条不等式，
+$$
+d_{\max}(E,F_j)\le d_{\mathrm{Pl}}(E,F_j)\le\frac1j.
+$$
+再用最后一条不等式得到
+$$
+d_{\mathrm{ch}}(E,F_j)\le\sqrt{k}\,d_{\max}(E,F_j)
+\le\frac{\sqrt{k}}j.
+$$
+因为这里维数 $k$ 是一个固定正整数，两个上界在 $j\to\infty$ 时都趋于零。因此两个距离均趋零，说明在固定维数的情形，这三种不同的度量对收敛的描述相容。
+
+</div>
+
+## 第一百五十二章
+
+<div data-mb-solution="ch152-ex01-answer" data-mb-for="ch152-ex01">
+
+**152.1** 解。图由向量 $(1,2)^{\mathsf T}$ 张成，且 $I+Z^{\mathsf T}Z=1+4=5$。所以 (152.1) 给
+$$
+P(Z)=\tfrac15\begin{pmatrix}1&2\\2&4\end{pmatrix}.
+$$
+该矩阵显然对称，且
+$$
+P(Z)^2=\tfrac1{25}
+\begin{pmatrix}5&10\\10&20\end{pmatrix}
+=\tfrac15\begin{pmatrix}1&2\\2&4\end{pmatrix}=P(Z).
+$$
+其像为 $(1,2)^{\mathsf T}$ 张成的直线，故确为对应于图子空间的正交投影。这也可以从单个列向量 $B=(1,2)^{\mathsf T}$ 形成的公式 $BB^{\mathsf T}/(B^{\mathsf T}B)$ 直接看出。
+
+</div>
+
+<div data-mb-solution="ch152-ex02-answer" data-mb-for="ch152-ex02">
+
+**152.2** 解。$\theta=\pi/4$ 时正弦和余弦均为 $1/\sqrt2$。代入 $z=2$ 得
+$$
+z'=\frac{-1/\sqrt2+2/\sqrt2}{1/\sqrt2+2/\sqrt2}=\frac13.
+$$
+也就是说旧坐标向量 $(1,2)^{\mathsf T}$ 在新坐标中变为 $(3,1)^{\mathsf T}/\sqrt2$，斜率正为 $1/3$。若改取旧斜率 $z=-1$，则转换后的第一坐标系数为 $\cos\theta-\sin\theta=0$，而第二坐标系数为 $-\sin\theta-\cos\theta=-\sqrt2$。它在新坐标中是一条纵轴直线，不能用以第一坐标为定义域的有限斜率图表示；子空间本身仍正常存在。
+
+</div>
+
+<div data-mb-solution="ch152-ex03-answer" data-mb-for="ch152-ex03">
+
+**152.3** 解。$P$ 的像是第一坐标方向，核为第二、第三坐标平面。按命题 152.2，切向矩阵必为
+$$
+X=\begin{pmatrix}0&a&b\\a&0&0\\b&0&0\end{pmatrix},
+\qquad a,b\in\mathbb R.
+$$
+直接乘法知 $PX+XP=X$，且矩阵显然对称，故所有上述矩阵都满足一阶条件。反过来相应条件消去两个对角块，只剩此处的两个交叉坐标。于是切向空间维数为二，也等于公式 $k(n-k)=1(3-1)$。定理 152.3 还保证每个这样的矩阵都真正来自某条同秩正交投影曲线的零处导数。
+
+</div>
+
+<div data-mb-solution="ch152-ex04-answer" data-mb-for="ch152-ex04">
+
+**152.4** 解。由图投影公式，
+$$
+P(t)=\frac1{1+9t^2}
+\begin{pmatrix}1&3t\\3t&9t^2\end{pmatrix}.
+$$
+在 $t=0$ 时其值为 $\operatorname{diag}(1,0)$。标量因子 $(1+9t^2)^{-1}$ 在零处导数为零，内部矩阵在零处导数为 $\begin{pmatrix}0&3\\3&0\end{pmatrix}$，故
+$$
+X=P'(0)=\begin{pmatrix}0&3\\3&0\end{pmatrix}.
+$$
+它对称；与 $P$ 相乘有 $PX=\begin{pmatrix}0&3\\0&0\end{pmatrix}$、$XP=\begin{pmatrix}0&0\\3&0\end{pmatrix}$，相加为 $X$，验证了 (152.3)。
+
+</div>
+
+<div data-mb-solution="ch152-ex05-answer" data-mb-for="ch152-ex05">
+
+**152.5** 解。令
+$$
+K_0=\begin{pmatrix}0&-B^{\mathsf T}\\B&0\end{pmatrix}.
+$$
+它满足 $K_0^{\mathsf T}=-K_0$，因此由矩阵指数生成的曲线 $Q(t)=\exp(tK_0)$ 为正交曲线。计算得
+$$
+K_0P=\begin{pmatrix}0&0\\B&0\end{pmatrix},\qquad
+PK_0=\begin{pmatrix}0&-B^{\mathsf T}\\0&0\end{pmatrix},
+$$
+所以交换子为 $\begin{pmatrix}0&B^{\mathsf T}\\B&0\end{pmatrix}$。这正是给定线性映射 $B$ 对应的一阶切向矩阵，而且它是曲线 $Q(t)P Q(t)^{\mathsf T}$ 在零处的导数。因为 $B$ 可任意选择，此构造确能实现命题 152.2 所列的全部切向方向。
+
+</div>
+
+## 第一百五十三章
+
+<div data-mb-solution="ch153-ex01-answer" data-mb-for="ch153-ex01">
+
+**153.1** 解。$e_1\wedge e_3\wedge e_4$ 的三个输入位置分别为 $e_1,e_3,e_4$。各对偶泛函在指定的对应基向量上取一，在其他位置取零。由 (153.1)，删去第一项的符号为正、删去第二项的符号为负、删去第三项的符号为正，得到
+$$
+\iota_{\eta_1}\omega=e_3\wedge e_4,\quad
+\iota_{\eta_3}\omega=-e_1\wedge e_4,\quad
+\iota_{\eta_4}\omega=e_1\wedge e_3.
+$$
+这些符号取决于原外积中的位置，而非基向量的绝对指标。特别地，$e_3$ 虽是全空间的第三个标准基向量，却在这里位于外积第二位，因此产生负号。
+
+</div>
+
+<div data-mb-solution="ch153-ex02-answer" data-mb-for="ch153-ex02">
+
+**153.2** 解。左侧为
+$$
+\iota_{\eta_2}(e_1\wedge e_2\wedge e_3)=-e_1\wedge e_3.
+$$
+右侧第一项为 $\iota_{\eta_2}(e_1\wedge e_2)\wedge e_3=(-e_1)\wedge e_3=-e_1\wedge e_3$。第二项的符号为 $(-1)^2=1$，但 $\iota_{\eta_2}e_3=\eta_2(e_3)=0$，所以第二项为零。合并得到与左侧相同的结果。虽然本例第二项消失，公式中的次数符号应由 $\alpha$ 的次数二确定，而不是由 $f$ 非零作用的具体位置确定。
+
+</div>
+
+<div data-mb-solution="ch153-ex03-answer" data-mb-for="ch153-ex03">
+
+**153.3** 解。对 $\omega=e_1\wedge e_2$，首先 $\epsilon_{e_1}\omega=0$，而 $\iota_{\eta_1}\omega=e_2$，故两项之和为 $0+e_1\wedge e_2=\omega$。对 $\omega=e_2\wedge e_3$，有 $\epsilon_{e_1}\omega=e_1\wedge e_2\wedge e_3$，缩并后得 $e_2\wedge e_3$；另一方面 $\iota_{\eta_1}\omega=0$，因此和仍等于 $\omega$。由于 $f(v)=\eta_1(e_1)=1$，(153.3) 的第三条应给恒等算子。这两个例子分别验证了含有指定方向和不含该方向的基元素上的两种表现。
+
+</div>
+
+<div data-mb-solution="ch153-ex04-answer" data-mb-for="ch153-ex04">
+
+**153.4** 解。$v=2e_1$，则 $f=2\eta_1$，$a=4$。因此 $P=a^{-1}\epsilon_v\iota_f=\epsilon_{e_1}\iota_{\eta_1}$，$Q=\iota_{\eta_1}\epsilon_{e_1}$。故
+$$
+Pe_{12}=e_{12},\quad Pe_{13}=e_{13},\quad Pe_{23}=0;
+$$
+$$
+Qe_{12}=0,\quad Qe_{13}=0,\quad Qe_{23}=e_{23}.
+$$
+所以次数二上的 $P$、$Q$ 分别在标准基中表示为 $\operatorname{diag}(1,1,0)$ 与 $\operatorname{diag}(0,0,1)$，秩分别为二和一。两者均为正交投影，乘积为零、和为单位矩阵，说明它们恰将含或不含 $e_1$ 方向的部分分开。
+
+</div>
+
+<div data-mb-solution="ch153-ex05-answer" data-mb-for="ch153-ex05">
+
+**153.5** 解。记 $f=v^\flat$，由定理153.3，$\epsilon_v^*=\iota_f$，所以
+$$
+\begin{aligned}
+\|\epsilon_v\omega\|^2+\|\iota_f\omega\|^2
+&=\langle\omega,\iota_f\epsilon_v\omega\rangle+
+\langle\omega,\epsilon_v\iota_f\omega\rangle\\
+&=\langle\omega,(\iota_f\epsilon_v+\epsilon_v\iota_f)\omega\rangle\\
+&=f(v)\|\omega\|^2=\|v\|^2\|\omega\|^2.
+\end{aligned}
+$$
+若用上一节的互补投影 $P,Q$，则 $\|\iota_f\omega\|^2=a\langle\omega,P\omega\rangle=a\|P\omega\|^2$，同理 $\|\epsilon_v\omega\|^2=a\|Q\omega\|^2$。它们的和就是正交分解平方范数恒等式乘上 $a=\|v\|^2$。
+
+</div>
+
+## 第一百五十四章
+
+<div data-mb-solution="ch154-ex01-answer" data-mb-for="ch154-ex01">
+
+**154.1** 解。$d_0$ 将标量映为其与 $e_1$ 的倍数，所以像是 $\mathbb R e_1$，核为零。对一次外幂，
+$$
+d_1e_1=0,\quad d_1e_2=e_{12},\quad d_1e_3=e_{13}.
+$$
+故 $\ker d_1=\mathbb R e_1$，$\operatorname{im}d_1=\operatorname{span}(e_{12},e_{13})$。对二次外幂，$d_2e_{12}=d_2e_{13}=0$，$d_2e_{23}=e_{123}$。所以 $\ker d_2$ 恰为 $d_1$ 的像，且 $d_2$ 的像为全部三次外幂。端点处 $d_{-1},d_3$ 均为零，故各次数核和前一步像完全相等，复形正合。
+
+</div>
+
+<div data-mb-solution="ch154-ex02-answer" data-mb-for="ch154-ex02">
+
+**154.2** 解。令 $n=5$，由 (154.3)，各次数 $k=0,1,2,3,4,5$ 的秩依次为
+$$
+\binom40,\binom41,\binom42,\binom43,\binom44,\binom45
+=1,4,6,4,1,0.
+$$
+相应核维数依次为 $\binom4{-1},\binom40,\binom41,\binom42,\binom43,\binom44$，即 $0,1,4,6,4,1$。核维数等于前一步映射秩（第零次之前的秩为零），与正合性一致。各对秩与核维数之和也是对应外幂维数 $1,5,10,10,5,1$，符合秩—零化度定理。
+
+</div>
+
+<div data-mb-solution="ch154-ex03-answer" data-mb-for="ch154-ex03">
+
+**154.3** 解。外乘 $v=2e_1$ 将一次外幂映到由 $e_{12},e_{13}$ 张成的二次外幂，因此 $\operatorname{im}d_1=\operatorname{span}(e_{12},e_{13})$。而 $d_2^*$ 在三次外幂上是 $2\iota_{\eta_1}$，所以 $d_2^*e_{123}=2e_{23}$，其像为 $\mathbb R e_{23}$。两者彼此正交且张成全部二次外幂。对应的正交投影分别是
+$$
+a^{-1}d_1d_1^*=\operatorname{diag}(1,1,0),\qquad
+a^{-1}d_2^*d_2=\operatorname{diag}(0,0,1)
+$$
+（按 $e_{12},e_{13},e_{23}$ 的顺序），其中 $a=\|v\|^2=4$。它们的和恰为恒等。
+
+</div>
+
+<div data-mb-solution="ch154-ex04-answer" data-mb-for="ch154-ex04">
+
+**154.4** 解。$v\wedge\omega=2e_1\wedge e_1\wedge(3e_2+4e_3)=0$，故方程有解。$v^\flat=2\eta_1$，$\|\omega\|=\sqrt{3^2+4^2}=5$，缩并得
+$$
+\iota_{v^\flat}\omega=2(3e_2+4e_3).
+$$
+由于 $\|v\|^2=4$，最小范数解为 $\eta_0=(3e_2+4e_3)/2$，长度 $5/2=\|\omega\|/\|v\|$。直接楔乘即得 $2e_1\wedge\eta_0=\omega$。此处 $\ker d_1=\mathbb R e_1$，故全部解为 $\eta=\eta_0+t e_1,\ t\in\mathbb R$。因为 $\eta_0\perp e_1$，其长度平方为 $25/4+t^2$，唯一最小在 $t=0$。
+
+</div>
+
+<div data-mb-solution="ch154-ex05-answer" data-mb-for="ch154-ex05">
+
+**154.5** 解。$v\wedge\omega=e_1\wedge e_2\wedge e_3\ne0$，故由正合判据知 $\omega$ 不在 $d_1$ 的像中，方程无解。具体地，$\operatorname{im}d_1=\operatorname{span}(e_{12},e_{13})$，而 $\omega=e_{23}$ 与该子空间正交，属于第二个正交分量 $\operatorname{im}d_2^*$。因此对于任意 $\eta$，由正交性
+$$
+\|\omega-d_1\eta\|^2
+=\|\omega\|^2+\|d_1\eta\|^2\ge1.
+$$
+当 $\eta=0$ 时残差长度为一，达到最小值。所有属于 $\ker d_1$ 的向量也取得同样的最小残差，故这个不可解方程的最小残差范数为一（但极小点不唯一）。
+
+</div>
+
+## 第一百五十五章
+
+<div data-mb-solution="ch155-ex01-answer" data-mb-for="ch155-ex01">
+
+**155.1** 解。链空间维数为 $c_0=2,c_1=5,c_2=3$，映射秩 $r_0=2,r_1=2$，边界秩 $r_{-1}=r_2=0$。由 (155.1)，
+$$
+b_0=2-2-0=0,\qquad b_1=5-2-2=1,\qquad b_2=3-0-2=1.
+$$
+所以第0次上同调为零，第1、2次各一维。链空间维数交替和是 $2-5+3=0$，上同调维数交替和是 $0-1+1=0$，核对 (155.5)。这个例子还表明交替和为零不等于复形处处正合，因为第1、2次都具有非零上同调维数，只是它们的交替贡献彼此抵消。
+
+</div>
+
+<div data-mb-solution="ch155-ex02-answer" data-mb-for="ch155-ex02">
+
+**155.2** 解。由端点约定，
+$$
+\Delta_0=D_0^{\mathsf T}D_0=(2),\qquad
+\Delta_2=D_1D_1^{\mathsf T}=(2).
+$$
+在中间次数，
+$$
+\Delta_1=D_0D_0^{\mathsf T}+D_1^{\mathsf T}D_1=\operatorname{diag}(2,2,0).
+$$
+因此 $\ker\Delta_0=\ker\Delta_2=0$，而 $\ker\Delta_1=\mathbb R(0,0,1)^{\mathsf T}$。各调和维数依次为零、一、零，恰与正文计算的上同调维数一致。由于中间的 Laplacian 有一维核，该次数的复形不是正合的；两端次数正合，其 Laplacian 均可逆。
+
+</div>
+
+<div data-mb-solution="ch155-ex03-answer" data-mb-for="ch155-ex03">
+
+**155.3** 解。若每个 $H^i$ 为零，由定理155.1 的同构，调和空间 $\mathcal H^i$ 全为零。由于 $\ker\Delta_i=\mathcal H^i=0$，每个 $\Delta_i$ 是有限维空间到自身的单射，因而也是满射、可逆。若某空间本身为零维，唯一线性自映射仍是零空间上的恒等同构，所以边界情形无例外。再由 (155.5)，
+$$
+\sum_{i=0}^m(-1)^i\dim C^i
+=\sum_{i=0}^m(-1)^i\dim H^i=0.
+$$
+这两个结论在每个上同调空间均为零的前提下成立，但只知道交替和为零，还不能反推出每个 Laplacian 都可逆。
+
+</div>
+
+<div data-mb-solution="ch155-ex04-answer" data-mb-for="ch155-ex04">
+
+**155.4** 解。取 $0\to C^0=\mathbb R\xrightarrow{D_0=0}C^1=\mathbb R\to0$。这里只有一个零映射，满足复形条件。链空间维数的交替和为 $1-1=0$。在次数零，$Z^0=\ker D_0=\mathbb R$，前一步的像为零，故 $H^0\cong\mathbb R$；在次数一，$Z^1=C^1=\mathbb R$，但 $B^1=\operatorname{im}D_0=0$，故 $H^1\cong\mathbb R$。两个次数都不正合，而上同调维数交替和为 $1-1=0$，与 (155.5) 一致。因此交替和只反映带符号的总体数量，无法分辨不同次数中的非零等价类。
+
+</div>
+
+<div data-mb-solution="ch155-ex05-answer" data-mb-for="ch155-ex05">
+
+**155.5** 解。$D_1x=2-2=0$，所以 $x$ 确为闭向量。由第155.4节，
+$$
+\operatorname{im}D_0=\mathbb R(1,1,0)^{\mathsf T},\qquad
+\mathcal H^1=\mathbb R(0,0,1)^{\mathsf T}.
+$$
+于是 $x=(2,2,0)^{\mathsf T}+(0,0,3)^{\mathsf T}$，第一项恰当，第二项调和，且二者正交。与 $x$ 等价的代表都可以写成 $(2+t,2+t,3)^{\mathsf T}$（$t\in\mathbb R$）。要属于调和空间，前两个坐标必须均为零，所以唯一可能是 $t=-2$，得到 $h=(0,0,3)^{\mathsf T}$。这正是同构定理中所述的唯一调和代表。
+
+</div>
+
+## 第一百五十六章
+
+<div data-mb-solution="ch156-ex01-answer" data-mb-for="ch156-ex01">
+
+**156.1** 解。已知 $\Delta_1=\operatorname{diag}(2,2,0)$，所以 $G=\Delta_1^\dagger=\operatorname{diag}(1/2,1/2,0)$，$Gx=(3/2,1/2,0)^{\mathsf T}$。恰当分量为
+$$
+x_B=D_0D_0^{\mathsf T}Gx=(2,2,0)^{\mathsf T},
+$$
+余恰当分量为 $x_C=D_1^{\mathsf T}D_1Gx=(1,-1,0)^{\mathsf T}$，调和分量为 $x_H=(I-\Delta_1G)x=(0,0,2)^{\mathsf T}$。三者之和为 $(3,1,2)^{\mathsf T}=x$，且两两内积均为零。其平方范数分别为八、二、四，和为十四，等于原向量范数平方 $9+1+4=14$。
+
+</div>
+
+<div data-mb-solution="ch156-ex02-answer" data-mb-for="ch156-ex02">
+
+**156.2** 解。未填充情形中 $D_1=0$，任意边向量均闭；调和空间是 $\mathbb R(1,1,1)^{\mathsf T}$。将 $x$ 投影到此直线，得到
+$$
+x_H=\frac{4+1+1}{3}(1,1,1)^{\mathsf T}=(2,2,2)^{\mathsf T}.
+$$
+最近恰当向量为 $x_B=x-x_H=(2,-1,-1)^{\mathsf T}$，其三个分量和为零，确属 $D_0$ 的像。最小残差就是 $x_H$，平方范数为十二。因为任意与 $x$ 等价的闭向量都与它相差一个恰当向量，所以 $x_H$ 也是同一上同调类中的唯一调和代表与唯一最小范数代表。
+
+</div>
+
+<div data-mb-solution="ch156-ex03-answer" data-mb-for="ch156-ex03">
+
+**156.3** 解。填充后 $\Delta_1=3I_3$，故 $G=I_3/3$。对题给 $x$，$Gx=(4/3,1/3,1/3)^{\mathsf T}$。因为 $D_1^{\mathsf T}D_1$ 是各元素均为一的矩阵，
+$$
+x_C=D_1^{\mathsf T}D_1Gx=(2,2,2)^{\mathsf T}.
+$$
+由 $D_0D_0^{\mathsf T}=3I_3-D_1^{\mathsf T}D_1$，得 $x_B=x-x_C=(2,-1,-1)^{\mathsf T}$。又 $\Delta_1G=I_3$，所以 $x_H=0$。最近闭向量为 $(2,-1,-1)^{\mathsf T}$。与未填充情形不同，三边共同值方向现在不再是调和方向，而是余恰当方向；闭条件要求三边和值为零，故原向量也不再是闭向量。
+
+</div>
+
+<div data-mb-solution="ch156-ex04-answer" data-mb-for="ch156-ex04">
+
+**156.4** 解。此例 $\Delta_1=\operatorname{diag}(2,2,0)$，所以它的像空间中第三坐标必为零。而右端 $(2,4,1)^{\mathsf T}$ 的第三坐标为一，因此无精确解。其调和分量为 $(0,0,1)^{\mathsf T}$。利用伪逆 $G=\operatorname{diag}(1/2,1/2,0)$，得到唯一的最小范数最小残差解
+$$
+y=G(2,4,1)^{\mathsf T}=(1,2,0)^{\mathsf T}.
+$$
+代回 $\Delta_1y=(2,4,0)^{\mathsf T}$，故残差为 $(0,0,1)^{\mathsf T}$、长度一。任意向量 $(1,2,t)^{\mathsf T}$ 均产生同一最小残差，然而其中只有 $t=0$ 使解的范数最小。
+
+</div>
+
+<div data-mb-solution="ch156-ex05-answer" data-mb-for="ch156-ex05">
+
+**156.5** 解。在次数 $i$ 上正合意味着 $\ker D_i=\operatorname{im}D_{i-1}$。给定闭向量 $x$ 满足 $D_ix=0$，即 $x\in\ker D_i$，于是必存在 $\xi\in C^{i-1}$ 使 $D_{i-1}\xi=x$。此外正合性等价于上同调空间 $H^i=0$，由有限维 Hodge 定理，$\mathcal H^i=0$。因此 $x$ 的调和分量为零，所对应的唯一调和代表也为零。也可直接从等价类看出：因为 $x$ 本身恰当，零与 $x$ 的差为一个恰当向量，零就是该等价类中范数最小的代表；它当然也是调和向量。
+
+</div>
+
+## 第一百五十七章
+
+<div data-mb-solution="ch157-ex01-answer" data-mb-for="ch157-ex01">
+
+**157.1** 解。$f=h=0:\mathbb R\to\mathbb R$，故二者的核与余核都为一维。$g(a,c)=(c,0)$，所以 $\ker g=\mathbb R(1,0)$，$\operatorname{coker}g=\mathbb R^2/\mathbb R(1,0)$，也是一维。于是六项空间均一维，连接映射 $\delta(c)=c$。$\ker f\to\ker g$ 的嵌入为同构，$\ker g\to\ker h$ 为零。$\operatorname{coker}f\to\operatorname{coker}g$ 的映射为零（因为 $(a,0)$ 已被商去），最后 $\operatorname{coker}g\to\operatorname{coker}h$ 按第二坐标识别为同构。因此序列在自然的一维坐标下形如
+$$
+0\to\mathbb R\xrightarrow{I}\mathbb R\xrightarrow{0}\mathbb R
+\xrightarrow{I}\mathbb R\xrightarrow{0}\mathbb R\xrightarrow{I}\mathbb R\to0,
+$$
+逐点显然正合。
+
+</div>
+
+<div data-mb-solution="ch157-ex02-answer" data-mb-for="ch157-ex02">
+
+**157.2** 解。$f$、$h$ 分别为非零标量二与三的乘法，都是可逆映射，所以核和余核都是零空间。中间映射的矩阵为
+$$
+g=\begin{pmatrix}2&1\\0&3\end{pmatrix},
+$$
+行列式为六，也可逆。因此 $\ker g=0,\operatorname{coker}g=0$。两个方块可交换：$g(a,0)=(2a,0)$，而中间映射的第二坐标是 $3c$，都恰与相应端点映射一致。连接映射从 $\ker h=0$ 到 $\operatorname{coker}f=0$，是唯一的零映射。整个蛇引理正合列在本例由全零空间构成，没有额外的连接信息。
+
+</div>
+
+<div data-mb-solution="ch157-ex03-answer" data-mb-for="ch157-ex03">
+
+**157.3** 解。固定 $c\in\ker h$，可取其标准提升 $b=(0,c)\in A\oplus C$。中间映射作用为 $g(0,c)=(sc,hc)=(sc,0)$，而底部的嵌入 $i':A'\to A'\oplus C'$ 将 $a'$ 送到 $(a',0)$，所以连接定义中的唯一代表元就是 $a'=sc$。故
+$$
+\delta(c)=sc+\operatorname{im}f.
+$$
+如果改用提升 $(a,c)$，中间映射给出 $(f(a)+sc,0)$，新代表元与原代表元相差 $f(a)$，在余核中被消去。这也直接验证了该公式与提升的自由选择无关。
+
+</div>
+
+<div data-mb-solution="ch157-ex04-answer" data-mb-for="ch157-ex04">
+
+**157.4** 解。若 $h$ 单射，则 $\ker h=0$。在蛇引理的正合列中，$\ker g\xrightarrow{p}\ker h$ 为零映射，因此它的核是整个 $\ker g$，从正合性得 $\ker g=\operatorname{im}(i|_{\ker f})$。另一方面连接映射 $\delta$ 的定义域 $\ker h$ 为零，所以 $\operatorname{im}\delta=0$。正合性给
+$$
+\ker\overline i'=\operatorname{im}\delta=0,
+$$
+故 $\overline i':\operatorname{coker}f\to\operatorname{coker}g$ 为单射。两项结论都直接来自同一个连接定义域消失，但不意味着任意两条余核之间的映射都满射。
+
+</div>
+
+<div data-mb-solution="ch157-ex05-answer" data-mb-for="ch157-ex05">
+
+**157.5** 解。连接映射 $\delta$ 从四维空间到三维空间，且秩二，所以秩—零化度定理给 $\dim\ker\delta=4-2=2$。由 $\ker h$ 处的正合性，$p(\ker g)=\ker\delta$，故所求第一维数为二。在 $\operatorname{coker}f$ 处，$\ker\overline i'=\operatorname{im}\delta$，其维数为二。由于 $\operatorname{coker}f$ 的维数为三，因此再次使用秩—零化度定理，得
+$$
+\dim\overline i'(\operatorname{coker}f)=3-2=1.
+$$
+这说明可直接从连接映射的秩读出相邻两个映射的有效像维数，而不需要先求其中每个线性映射的坐标矩阵。
+
+</div>
+
+## 第一百五十八章
+
+<div data-mb-solution="ch158-ex01-answer" data-mb-for="ch158-ex01">
+
+**158.1** 解。$A^\bullet$ 只有次数一的空间为 $\mathbb R$，所以 $H^0(A)=0,H^1(A)=\mathbb R$。$B^\bullet$ 的唯一非零微分是 $\mathbb R\xrightarrow{I}\mathbb R$，核与余核均为零，故两个上同调空间都为零。$C^\bullet$ 只有次数零为 $\mathbb R$，故 $H^0(C)=\mathbb R,H^1(C)=0$。取任意 $c\in H^0(C)$，其闭代表与提升都是标量 $c$，经 $d_B^0$ 作用得到 $c$，从 $i^1=I$ 逆取到 $A^1$ 仍是 $c$。因此 $\delta_0=I_{\mathbb R}$。非零部分为
+$$
+0\longrightarrow H^0(C)=\mathbb R\xrightarrow{I}
+H^1(A)=\mathbb R\longrightarrow0,
+$$
+确是由连接映射实现的同构。
+
+</div>
+
+<div data-mb-solution="ch158-ex02-answer" data-mb-for="ch158-ex02">
+
+**158.2** 解。所有微分为零时，每个次数的闭空间等于该链空间，恰当空间为零。因此 $H^j(A)=A^j,H^j(B)=B^j,H^j(C)=C^j$，在自然同构意义下成立。对任意 $c$ 选择提升 $b$，由于 $d_B^j=0$，连接构造中 $i^{j+1}(a)=d_B^j b=0$，再由单射性知 $a=0$，所以 $\delta_j=0$。同次上同调映射仍为原来的 $i^j,p^j$，故长正合列在各处的连接零映射处断开成为原本的短正合列 $0\to A^j\to B^j\to C^j\to0$。
+
+</div>
+
+<div data-mb-solution="ch158-ex03-answer" data-mb-for="ch158-ex03">
+
+**158.3** 解。相关长正合列的一段为
+$$
+H^j(B)\xrightarrow{p_*}H^j(C)\xrightarrow{\delta_j}
+H^{j+1}(A)\xrightarrow{i_*}H^{j+1}(B).
+$$
+由 $H^j(B)=0$，$p_*$ 的像为零。中间正合性给 $\ker\delta_j=0$，所以连接映射单射。由 $H^{j+1}(B)=0$，$i_*$ 的核为整个 $H^{j+1}(A)$。另一处正合性给 $\operatorname{im}\delta_j=H^{j+1}(A)$，故连接映射满射。线性的同时单射满射，便是同构。这个结论不要求另外两个复形完全正合，只需要中间复形在指定的两个相邻次数中上同调为零。
+
+</div>
+
+<div data-mb-solution="ch158-ex04-answer" data-mb-for="ch158-ex04">
+
+**158.4** 解。在 $H^j(A)$ 处正合，故 $\ker i_*=\operatorname{im}\delta_{j-1}$，它的维数为二。因此
+$$
+\dim\operatorname{im}i_*=\dim H^j(A)-2=4-2=2.
+$$
+在 $H^j(C)$ 处正合，$\operatorname{im}p_*=\ker\delta_j$，故 $\dim\operatorname{im}p_*=5-1=4$。而在 $H^j(B)$ 处有 $\ker p_*=\operatorname{im}i_*$，其维数为二。秩—零化度定理于是给
+$$
+\dim H^j(B)=\dim\ker p_*+\dim\operatorname{im}p_*=2+4=6.
+$$
+这个维数并非简单的 $4+5$，连接映射的两个相邻秩恰分别从这两个直接得到的维数贡献中扣除。
+
+</div>
+
+<div data-mb-solution="ch158-ex05-answer" data-mb-for="ch158-ex05">
+
+**158.5** 解。三个复形每个次数的维数满足 $3=1+2,\ 3=2+1,\ 4=1+3$，与逐次短正合相符。Euler–Poincaré 恰给
+$$
+\chi(A)=1-2+1=0,\quad
+\chi(B)=3-3+4=4,\quad
+\chi(C)=2-1+3=4.
+$$
+所以 $\chi(B)=\chi(A)+\chi(C)$。单独的各次上同调维数还依赖两个相邻微分的秩：若某复形第 $j$ 次空间维数为 $c_j$、相邻映射秩为 $r_{j-1},r_j$，则 $\dim H^j=c_j-r_{j-1}-r_j$。链空间维数本身并不固定这些秩，因此无法仅凭它们确定所有上同调维数；交替和中的秩项相互抵消才得到上述固定的总量。
+
+</div>
+
+## 第一百五十九章
+
+<div data-mb-solution="ch159-ex01-answer" data-mb-for="ch159-ex01">
+
+**159.1** 解。由同伦定义，在次数 $j$ 上有 $F^j-G^j=d_D^{j-1}h^j+h^{j+1}d_C^j$。取闭向量 $x$ 时，$d_C^jx=0$，所以
+$$
+F^jx-G^jx=d_D^{j-1}(h^jx).
+$$
+右边属于 $D^j$ 中的恰当向量空间 $\operatorname{im}d_D^{j-1}$，因此恰在上同调商空间中被商为零。由于 $F,G$ 本身是余链映射，两者对闭向量作用仍为闭向量，故 $[F^jx]=[G^jx]$。任意上同调类都可由这样的 $x$ 表示，于是两个诱导映射完全相同。
+
+</div>
+
+<div data-mb-solution="ch159-ex02-answer" data-mb-for="ch159-ex02">
+
+**159.2** 解。复形的唯一非零微分为 $d^0:C^0\to C^1$ 的恒等映射。定义 $h^1:C^1\to C^0$ 也为恒等，$h^0=h^2=0$。在次数零，
+$$
+d^{-1}h^0+h^1d^0=0+I=I_{C^0};
+$$
+在次数一，
+$$
+d^0h^1+h^2d^1=I+0=I_{C^1}.
+$$
+其他空间为零，恒等式也成立。故 $dh+hd=I$，复形可缩。直接计算，$d^0$ 的核为零、像为全部 $C^1$，所以 $H^0=H^1=0$，亦符合可缩推出正合的推论。
+
+</div>
+
+<div data-mb-solution="ch159-ex03-answer" data-mb-for="ch159-ex03">
+
+**159.3** 解。次数零的核为零，故取 $L^0=\mathbb R,B^0=H_0^0=0$。次数一的闭空间为 $\mathbb R^2$，恰当空间 $B^1=\mathbb R(1,0)$，可取补空间 $H_0^1=\mathbb R(0,1)$，而 $L^1=0$。用自然坐标识别 $H_0^1$ 为 $\mathbb R$，则 $I^1(b)=(0,b)$、$P^1(a,b)=b$，次数零的包含与投影取零。逆同伦取 $h^1(a,b)=a$，因为 $d^0|_{L^0}$ 的逆恰将 $(a,0)$ 映回 $a$。于是 $PI$ 为恒等；次数零有 $h^1d^0=I$，次数一有
+$$
+d^0h^1(a,b)=(a,0)=(a,b)-I^1P^1(a,b).
+$$
+所以 $dh+hd=I-IP$ 在两个次数均成立。
+
+</div>
+
+<div data-mb-solution="ch159-ex04-answer" data-mb-for="ch159-ex04">
+
+**159.4** 解。假定 $[x]\ne0$ 是某次数的非零上同调类，闭代表 $x$ 满足 $dx=0$ 且不是恰当向量。若有 $dh+hd=I$，则
+$$
+x=(dh+hd)x=d(hx)+h(dx)=d(hx),
+$$
+从而 $x$ 恰当，矛盾。因此不存在收缩同伦。在定理159.2 的分裂中，非零上同调意味着某个代表子空间 $H_0^j\ne0$，所以恒等式只能给出 $dh+hd=I-IP$。它收缩掉的是 $B$ 与 $L$ 的成对部分，而 $IP$ 保留了上同调方向，不能把这一项删去而仍保持恒等式。
+
+</div>
+
+<div data-mb-solution="ch159-ex05-answer" data-mb-for="ch159-ex05">
+
+**159.5** 解。$C$ 的次数零上同调为零，次数一为 $\mathbb R^2/\mathbb R(1,0)$，通过第二坐标与 $\mathbb R$ 同构。$D$ 的唯一非零上同调在次数一且为 $\mathbb R$。映射 $F$ 在非零上同调上的诱导映射恰是该同构，所以是拟同构。取 $G:D\to C$ 在次数一为 $b\mapsto(0,b)$，其他次数为零，则 $FG=I_D$。对 $C$，$GF$ 在次数一为 $(a,b)\mapsto(0,b)$，次数零为零。令 $h^1(a,b)=a$，其余 $h$ 为零，和习题159.3的计算相同，得到 $I_C-GF=dh+hd$，故 $GF\simeq I_C$。这就是显式同伦逆。
+
+</div>
+
+## 第一百六十章
+
+<div data-mb-solution="ch160-ex01-answer" data-mb-for="ch160-ex01">
+
+**160.1** 解。由于 $x$ 次数为一，有 $d_T(x\otimes y)=d_Cx\otimes y-x\otimes d_Dy$。再次作用微分时，$d_Cx$ 次数为二，因此
+$$
+\begin{aligned}
+d_T^2(x\otimes y)
+={}&d_C^2x\otimes y+d_Cx\otimes d_Dy\\
+&-d_Cx\otimes d_Dy+x\otimes d_D^2y.
+\end{aligned}
+$$
+两条原复形各自满足微分平方为零，所以第一和第四项为零。中间两项分别带正号与负号，完全抵消，得到 $d_T^2(x\otimes y)=0$。这里符号变化来自第一条路径中 $d_Cx$ 的次数已由一增加至二。
+
+</div>
+
+<div data-mb-solution="ch160-ex02-answer" data-mb-for="ch160-ex02">
+
+**160.2** 解。$C^0,C^1$ 均为 $\mathbb R$，唯一非零微分为恒等；$D^2=\mathbb R$，其余空间零。总次数二的唯一非零分量为 $C^0\otimes D^2\cong\mathbb R$，总次数三的唯一非零分量为 $C^1\otimes D^2\cong\mathbb R$。由于 $D$ 微分为零，(160.1) 给出从总次数二到三的恒等映射。故总复形为仅在次数二、三非零的 $\mathbb R\xrightarrow{I}\mathbb R$；次数二的核为零，次数三恰为前一步的像，故所有上同调为零。这也符合可缩复形 $C$ 与任意 $D$ 的张量积可缩的命题。
+
+</div>
+
+<div data-mb-solution="ch160-ex03-answer" data-mb-for="ch160-ex03">
+
+**160.3** 解。总次数零只有 $C^0\otimes D^0$，维数 $2\cdot1=2$。次数一有 $C^0\otimes D^1$ 和 $C^1\otimes D^0$ 两项，维数之和为 $2\cdot3+1\cdot1=7$。次数二只有 $C^1\otimes D^1$，维数 $1\cdot3=3$。其余次数的空间均为零。因为原复形的两个微分全零，即使在总微分中带有交替符号，最终微分也全为零。故总复形每个次数的上同调恰等于该次数空间，维数序列为 $(2,7,3)$，与上同调维数卷积公式一致。
+
+</div>
+
+<div data-mb-solution="ch160-ex04-answer" data-mb-for="ch160-ex04">
+
+**160.4** 解。两个上同调维数多项式分别为 $P_C(t)=1+2t$ 与 $P_D(t)=2+t^2$。由 Künneth 卷积公式，乘积为
+$$
+(1+2t)(2+t^2)=2+4t+t^2+2t^3.
+$$
+故总张量积从次数零至四的上同调维数为 $(2,4,1,2,0)$（更高次数均为零）。Euler 交替和为 $2-4+1-2+0=-3$。分别计算原复形得到 $\chi(C)=1-2+0=-1$、$\chi(D)=2-0+1=3$，其乘积 $(-1)\cdot3=-3$，与总复形的交替和吻合。
+
+</div>
+
+<div data-mb-solution="ch160-ex05-answer" data-mb-for="ch160-ex05">
+
+**160.5** 解。若 $x=d_Ca$ 且 $d_Dy=0$，由于 $a$ 次数为 $p-1$，
+$$
+d_T(a\otimes y)=d_Ca\otimes y+(-1)^{p-1}a\otimes d_Dy=x\otimes y.
+$$
+故 $x\otimes y$ 恰当。如果改为 $d_Cx=0$、$y=d_Db$，则
+$$
+d_T(x\otimes b)=(-1)^p x\otimes d_Db=(-1)^p x\otimes y.
+$$
+因此 $x\otimes y=d_T((-1)^p x\otimes b)$。这说明任一因子中的闭代表如果换成恰当差值，其张量积在总上同调中不变；第二因子的对应恰当代表需要带上 $(-1)^p$ 的次数符号。
+
+</div>
+
+## 第一百六十一章
+
+<div data-mb-solution="ch161-ex01-answer" data-mb-for="ch161-ex01">
+
+**161.1** 解。标准有序基 $(e_1,e_2,e_3,e_4)$ 同时适配给定滤过的三层：前两层均由前两个向量张成，第三层由全部四个向量张成。各层维数依次为 $0,2,2,4$，分次维数分别为
+$$
+2-0=2,\quad 2-2=0,\quad4-2=2.
+$$
+可选补空间 $E_1=\operatorname{span}(e_1,e_2)$、$E_2=0$、$E_3=\operatorname{span}(e_3,e_4)$。第二层只是前一空间的重复，所以它的商为空间零，适配基中不需要为其增添任何向量。
+
+</div>
+
+<div data-mb-solution="ch161-ex02-answer" data-mb-for="ch161-ex02">
+
+**161.2** 解。映射矩阵为 $\begin{pmatrix}2&1\\0&3\end{pmatrix}$。第一层的像沿 $e_1$ 方向，系数为二，故 $\operatorname{gr}_1 f$ 是乘二。第二层用 $[e_2]$ 作基，在商掉第一层后 $[f(e_2)]=3[e_2]$，故 $\operatorname{gr}_2f$ 是乘三。两分次映射均秩一，直和秩二。整体矩阵行列式 $2\cdot3=6$ 非零，秩亦二。由定理161.2 得 $f$ 严格；也可直接看 $f(F_1V)=\mathbb Re_1=\operatorname{im}f\cap G_1W$，其他边界层自动满足条件。
+
+</div>
+
+<div data-mb-solution="ch161-ex03-answer" data-mb-for="ch161-ex03">
+
+**161.3** 解。矩阵为 $\begin{pmatrix}1&1\\0&0\end{pmatrix}$。第一分次映射把 $[e_1]$ 映回其自身，秩一；第二层按第一层取商后，$f(e_2)=e_1$ 变为零类，故第二分次映射秩零。整体像是 $\mathbb Re_1$，秩一。它与第一层的交就是 $\mathbb Re_1$，同时 $f(F_1V)=\mathbb Re_1$，因此严格条件在中间层成立，边缘也成立。尽管 $f(e_1-e_2)=0$，严格性只要求每个较低输出层中的像都能从相应输入层取得，并不要求原像唯一。因此非单射与严格性并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch161-ex04-answer" data-mb-for="ch161-ex04">
+
+**161.4** 解。$U$ 是直线，$U\cap F_1V=0$，因为 $e_1+e_2$ 不在第一层；$U\cap F_2V=U$，第三层仍为 $U$。因此其滤过维数为 $(0,0,1,1)$，分次维数为 $(0,1,0)$。商空间的第 $i$ 层维数等于 $\dim F_iV-\dim(U\cap F_iV)$，故滤过维数序列是 $(0,1,1,2)$，分次维数为 $(1,0,1)$。原空间三个分次维数均为一，且
+$$
+(0,1,0)+(1,0,1)=(1,1,1).
+$$
+逐层关系正好吻合命题161.4；这里第二层的新增维数整个进入了子空间分次。
+
+</div>
+
+<div data-mb-solution="ch161-ex05-answer" data-mb-for="ch161-ex05">
+
+**161.5** 解。分次映射是同构意味着两个分次空间总维数相等，且 $\operatorname{rank}(\operatorname{gr}f)=\dim\operatorname{gr}^G W=\dim W$。由 (161.3)，$\operatorname{rank}f\ge\dim W$，故秩恰为 $\dim W$；又 $\dim V=\dim W$，所以 $f$ 可逆。分次与原映射秩相等，由定理161.2 得严格性。由于 $f$ 满射，严格性又给 $f(F_iV)=G_iW$ 对所有 $i$ 成立。对该等式施加 $f^{-1}$，便有 $f^{-1}(G_iW)=F_iV$，因此逆映射也保持滤过，事实上同样严格。
+
+</div>
+
+## 第一百六十二章
+
+<div data-mb-solution="ch162-ex01-answer" data-mb-for="ch162-ex01">
+
+**162.1** 解。第一行、第一列交维数为零，因为两个第一层为不同坐标直线；第一行第二列以及第二行第一列的交维数均为一，右下交是全空间，维数二。故去掉零边缘的交维数矩阵与差分矩阵分别为
+$$
+(h_{ij})=\begin{pmatrix}0&1\\1&2\end{pmatrix},
+\quad (m_{ij})=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+$$
+可取 $E_{12}=\mathbb Re_1,E_{21}=\mathbb Re_2$，其他分量为零。因此共同基集合为 $\{e_1,e_2\}$：第一条旗以 $e_1$ 开始排序，第二条旗以 $e_2$ 开始排序。这两个前缀排序不同不是问题。
+
+</div>
+
+<div data-mb-solution="ch162-ex02-answer" data-mb-for="ch162-ex02">
+
+**162.2** 解。$F_1$ 包含在 $G_1$ 中，故 $h_{11}=1$。$F_1\cap G_2=F_1$，$F_2\cap G_1=G_1$，全空间的交维数为三。于是
+$$
+(h_{ij})=\begin{pmatrix}1&1\\2&3\end{pmatrix},
+\quad(m_{ij})=\begin{pmatrix}1&0\\1&1\end{pmatrix}.
+$$
+具体可取 $E_{11}=\mathbb Re_1,E_{21}=\mathbb Re_2,E_{22}=\mathbb Re_3$，$E_{12}=0$。按行取和可得 $F_1=\mathbb Re_1$ 与 $F_2=V$，按列取和可得 $G_1=\operatorname{span}(e_1,e_2)$ 与 $G_2=V$，满足共同适配基要求。
+
+</div>
+
+<div data-mb-solution="ch162-ex03-answer" data-mb-for="ch162-ex03">
+
+**162.3** 解。取 $V=\mathbb R^4$，令 $E_{11}=\mathbb Re_1$、$E_{12}=\operatorname{span}(e_2,e_3)$、$E_{21}=0$、$E_{22}=\mathbb Re_4$。按行与列定义
+$$
+F_1=\operatorname{span}(e_1,e_2,e_3),\quad
+G_1=\mathbb Re_1,\quad F_2=G_2=V.
+$$
+两条滤过的第零、第一、第二层维数分别为 $(0,3,4)$ 与 $(0,1,4)$，去掉零边缘的交维数表为 $\begin{pmatrix}1&3\\1&4\end{pmatrix}$。逐格求二阶差分得到 $1,2,0,1$，正是给定矩阵。行、列边际分别为 $(3,1)$ 和 $(1,3)$，也与两滤过新增维数一致。
+
+</div>
+
+<div data-mb-solution="ch162-ex04-answer" data-mb-for="ch162-ex04">
+
+**162.4** 解。由两旗的完整边缘 $h_{i3}=i,h_{3j}=j$，去除零边缘的交维数矩阵为
+$$
+(h_{ij})=\begin{pmatrix}0&0&1\\1&1&2\\1&2&3\end{pmatrix}.
+$$
+使用 (162.1) 逐格求差分，得到
+$$
+(m_{ij})=\begin{pmatrix}0&0&1\\1&0&0\\0&1&0\end{pmatrix}.
+$$
+每行每列恰有一个一，对应置换为 $\pi(1)=3,\pi(2)=1,\pi(3)=2$。例如前两行前两列中只有位置 $(2,1)$ 为一，所以 $h_{22}=1$；其他格也能由矩形前缀和恢复，与给出的交表同样。
+
+</div>
+
+<div data-mb-solution="ch162-ex05-answer" data-mb-for="ch162-ex05">
+
+**162.5** 解。在 $\mathbb R^2$ 中第一组取两条完全旗相同，第一层都是 $\mathbb Re_1$；第二组取两条完全旗的第一层分别为 $\mathbb Re_1,\mathbb Re_2$。两组中每条旗自身的维数序列都是 $(0,1,2)$。然而第一组的两个第一层交维数为一，第二组交维数为零。任何同时保持两条滤过的线性同构都会保持交维数，故不可能把第一组映为第二组。等价地，第一组的差分矩阵是二阶单位矩阵，第二组是交换矩阵；它们的行列边际虽相同，矩阵本身不同，所以双滤过同构类型不同。
+
+</div>
+
+## 第一百六十三章
+
+<div data-mb-solution="ch163-ex01-answer" data-mb-for="ch163-ex01">
+
+**163.1** 解。以 $v_1=e_2+e_1$、$v_2=e_4+e_3$ 为基。任一非零组合若含非零 $v_2$ 系数，最大非零行号为四；否则最大非零行号为二。因此从零层到第四层的交维数依次为 $(0,0,1,1,2)$。增加位置恰是编号二和四，所以 $P=(2,4)$。第二个向量中 $e_3$ 的出现不改变其最大非零行号，也不另作一个主元。由 (163.3)，胞的自由参数数目为
+$$
+(2-1)+(4-2)=3.
+$$
+当前子空间只是这三个独立参数的某个特定取值。
+
+</div>
+
+<div data-mb-solution="ch163-ex02-answer" data-mb-for="ch163-ex02">
+
+**163.2** 解。第一列主元为二，较小的行只有一，故自由系数只有 $t_{11}$。第二列主元为四，较小的行有一、二、三，但二是前一个主元行，必须为零。因此第二列自由系数在第一、第三行。整个矩阵为
+$$
+\begin{pmatrix}
+a&b\\
+1&0\\
+0&c\\
+0&1
+\end{pmatrix},\qquad a,b,c\in\mathbb R.
+$$
+主元行二、四构成二阶单位块；若将第二行第二列或第四行第一列改为自由系数，便不再是规定的后主元标准形式。所有允许系数恰为三个，和参数公式一致。
+
+</div>
+
+<div data-mb-solution="ch163-ex03-answer" data-mb-for="ch163-ex03">
+
+**163.3** 解。从行号大于 $i$ 的全部子矩阵求秩：对 $i=0,1,2,3,4$，其秩依次为 $(2,2,1,1,0)$，因为后两个非零行分别对应第二行和第四行，且这两行独立。故交维数为 $(0,0,1,1,2)$，主元元组为 $(2,4)$。主元行子矩阵是 $B[P,:]=\begin{pmatrix}1&2\\0&1\end{pmatrix}$。依第150章的主元行单位化公式，得到
+$$
+B(B[P,:])^{-1}
+=\begin{pmatrix}1&-1\\1&0\\0&0\\0&1\end{pmatrix}.
+$$
+它的主元行构成单位块，各列最大非零行分别为二和四，符合后主元标准矩阵要求。
+
+</div>
+
+<div data-mb-solution="ch163-ex04-answer" data-mb-for="ch163-ex04">
+
+**163.4** 解。要满足 $J\preceq(1,4)$，递增元组的第一项必须为一，而第二项可为二、三或四，所以可能非零的指标恰为 $(1,2),(1,3),(1,4)$。其余三个不满足元组偏序，必须为零。其中 $(1,4)$ 的子式必须非零，其他两个允许为零。标准基矩阵可写作
+$$
+\begin{pmatrix}1&0\\0&a\\0&b\\0&1\end{pmatrix}.
+$$
+三个允许的相应子式在此标准化下为 $a,b,1$。按公式参数数目为 $(1-1)+(4-2)=2$，与矩阵的两个自由系数吻合。
+
+</div>
+
+<div data-mb-solution="ch163-ex05-answer" data-mb-for="ch163-ex05">
+
+**163.5** 解。递增二元组只有 $(1,2),(1,3),(2,3)$，对应标准矩阵分别为
+$$
+\begin{pmatrix}1&0\\0&1\\0&0\end{pmatrix},\quad
+\begin{pmatrix}1&0\\0&a\\0&1\end{pmatrix},\quad
+\begin{pmatrix}b&c\\1&0\\0&1\end{pmatrix}.
+$$
+自由参数数目分别为零、一、二。任意二维子空间与标准旗的交维数从零开始、最终到二且每步只增零或一，所以恰有某个上述元组。由定理163.1 存在唯一对应标准矩阵。各元组的交维数序列不同，故它们不可能描述同一子空间。据此三个胞无重叠且覆盖全部二维子空间。
+
+</div>
+
+## 第一百六十四章
+
+<div data-mb-solution="ch164-ex01-answer" data-mb-for="ch164-ex01">
+
+**164.1** 解。恒等置换 $\sigma=(1,2)$ 中第一列主元在第一行，没有较低行号；第二列主元在第二行，但唯一较小行已经是先前主元，所以两列分别就是 $e_1,e_2$。交换置换 $\sigma=(2,1)$ 中第一列主元在第二行，第一行可以自由取值；第二列主元在第一行，无自由位置。因此两种标准矩阵分别为
+$$
+I_2,\qquad \begin{pmatrix}a&1\\1&0\end{pmatrix},\quad a\in\mathbb R.
+$$
+前者无逆序，后者恰一个逆序。相对位置分别对应第一层固定为 $\mathbb Re_1$ 及第一层不等于该直线的全部完全旗。
+
+</div>
+
+<div data-mb-solution="ch164-ex02-answer" data-mb-for="ch164-ex02">
+
+**164.2** 解。第一列主元为三，先前无主元，第一、第二行可自由；第二列主元为一，无自由行；第三列主元为二，唯一较小行一已作为第二列主元，故该位置为零。因此一般标准矩阵为
+$$
+\begin{pmatrix}a&1&0\\b&0&1\\1&0&0\end{pmatrix},
+\qquad a,b\in\mathbb R.
+$$
+置换 $(3,1,2)$ 的逆序对为 $(1,2)$、$(1,3)$，共两个。自由系数也是两个，分别位于第一列的第一、第二行，正与逆序数公式对应。
+
+</div>
+
+<div data-mb-solution="ch164-ex03-answer" data-mb-for="ch164-ex03">
+
+**164.3** 解。前一列为 $(1,0,1)^{\mathsf T}$，其交维数从 $i=0$ 到三依次为 $(0,0,0,1)$。前两列张成 $\operatorname{span}(e_1,e_3)$，因为第二列减第一列为 $e_1$；下部行秩为 $(2,1,1,0)$，交维数为 $(0,1,1,2)$。全部三列可逆，第三个列前缀的交维数为 $(0,1,2,3)$。因此新旗各列加入的相对主元依次是三、一、二，即 $\sigma=(3,1,2)$。标准基矩阵 $X$ 可选第一列为 $e_1+e_3$、第二列 $e_1$、第三列 $e_2$。于是
+$$
+A=
+\underbrace{\begin{pmatrix}1&0&1\\0&1&0\\0&0&1\end{pmatrix}}_{L}
+\underbrace{\begin{pmatrix}0&1&0\\0&0&1\\1&0&0\end{pmatrix}}_{P_\sigma}
+\underbrace{\begin{pmatrix}1&1&0\\0&1&0\\0&0&1\end{pmatrix}}_{R}.
+$$
+前两个因子乘积为 $X$，再右乘 $R$ 恰把第二列替换为 $X$ 的前两列之和，等于原 $A$，且 $L,R$ 都是可逆上三角矩阵。
+
+</div>
+
+<div data-mb-solution="ch164-ex04-answer" data-mb-for="ch164-ex04">
+
+**164.4** 解。第一列主元为二，允许第一行自由；第二列主元为三，但较小的行二是已有主元，所以只允许第一行自由；第三列主元为一，不含自由位置。因此标准矩阵为
+$$
+\begin{pmatrix}a&b&1\\1&0&0\\0&1&0\end{pmatrix},
+\qquad a,b\in\mathbb R.
+$$
+第一列已在 $F_2$ 内，所以 $h_{2,1}=1$。第二列第三行系数为一，前两列的组合属于 $F_2$ 当且仅当第二列系数为零，因此 $h_{2,2}=1$。前三列张成全空间，故 $h_{2,3}=\dim F_2=2$。这些维数不依赖 $a,b$，也与 (164.1) 逐次统计主元编号不超过二的数目完全相同。
+
+</div>
+
+<div data-mb-solution="ch164-ex05-answer" data-mb-for="ch164-ex05">
+
+**164.5** 解。固定一份分解 $A=LP_\sigma R$。取任意不等于单位矩阵的非奇异对角矩阵 $D$，比如 $D=2I_n$。令
+$$
+\widetilde L=LD,\qquad
+\widetilde R=P_\sigma^{-1}D^{-1}P_\sigma R.
+$$
+由于排列矩阵对角共轭仍是非奇异对角矩阵，$\widetilde L,\widetilde R$ 都是可逆上三角矩阵。直接相乘得 $\widetilde L P_\sigma\widetilde R=LDD^{-1}P_\sigma R=A$。又因为 $L,R$ 可逆且 $D\ne I$，两新因子各不等于原因子。因此双陪集中的置换编号可以唯一，但左右因子本身必有这样的尺度变换自由度。
+
+</div>
+
+## 第一百六十五章
+
+<div data-mb-solution="ch165-ex01-answer" data-mb-for="ch165-ex01">
+
+**165.1** 解。每个输入 $(a,b)$ 都可取输出 $(a,0)$，每个输出 $(a,c)$ 也可取输入 $(a,0)$，故定义域与值域均为 $\mathbb R^2$。输出为零迫使 $a=c=0$，输入可为 $(0,b)$，所以 $K_R=\mathbb Re_2$。输入为零迫使 $a=b=0$，输出可为 $(0,c)$，因此 $M_R=\mathbb Re_2$。关系由三个独立参数 $a,b,c$ 表示，维数为三，等于 $2+1$。商空间两边都可通过第一坐标与 $\mathbb R$ 识别，而对应对的第一坐标相等，所以商同构就是恒等映射。
+
+</div>
+
+<div data-mb-solution="ch165-ex02-answer" data-mb-for="ch165-ex02">
+
+**165.2** 解。关系的输入恰为 $(a,0)$，所以 $D_R=\mathbb Re_1$，不等于整个 $\mathbb R^2$；每个这种输入只对应唯一输出 $2a$，故多值部分为零。它是定义在 $D_R$ 上的线性映射 $a e_1\mapsto 2a$ 的图像，而不是定义在全输入空间的线性映射图像。反向关系为
+$$
+R^{-1}=\{(2a,(a,0)):a\in\mathbb R\}
+=\{(y,(y/2,0)):y\in\mathbb R\}.
+$$
+这是一张全定义且单值的图像，因为原关系的值域是整个 $\mathbb R$ 而原核为零。
+
+</div>
+
+<div data-mb-solution="ch165-ex03-answer" data-mb-for="ch165-ex03">
+
+**165.3** 解。原核为 $\ker A=\{(t,-t):t\in\mathbb R\}$。对于任意 $y\in\mathbb R$，原像集合满足 $a+b=y$，可写作
+$$
+R^{-1}(y)=\{(y-t,t):t\in\mathbb R\}
+=(y,0)+\operatorname{span}((-1,1)).
+$$
+这是非零方向空间的陪集，每个 $y$ 都有多个原像，故反向关系不单值。特别在 $y=0$ 时其纤维恰就是原核，按照第165.4节这也是反向关系的多值部分 $M_{R^{-1}}$。原映射虽然满射，却不单射，所以不能获得通常的全定义单值逆映射。
+
+</div>
+
+<div data-mb-solution="ch165-ex04-answer" data-mb-for="ch165-ex04">
+
+**165.4** 解。由第一条投影维数等式，$\dim R=\dim D_R+\dim M_R=5+1=6$。第二个等式给 $\dim I_R=\dim R-\dim K_R=6-2=4$。再分别计算两边商空间维数，
+$$
+\dim(D_R/K_R)=5-2=3,\qquad
+\dim(I_R/M_R)=4-1=3.
+$$
+因此该关系的商同构在两个三维空间之间。注意原关系本身维数为六，并不等于商同构维数三；前者还包括核和多值方向的贡献。
+
+</div>
+
+<div data-mb-solution="ch165-ex05-answer" data-mb-for="ch165-ex05">
+
+**165.5** 解。把两个商空间都用第一坐标识别为实数，则两关系分别为
+$$
+R_1=\{((a,b),(a,c)):a,b,c\in\mathbb R\},
+\quad
+R_2=\{((a,b),(2a,c)):a,b,c\in\mathbb R\}.
+$$
+每个输入和每个输出都能在两关系中找到对应值，因为乘二及乘一都是实数上的同构，且第二坐标任意。故两边定义域和值域都是全空间。输入对应零时第一坐标必须为零，所以核为 $\mathbb Re_2$；输入为零时输出第一坐标为零，所以多值部分也为 $\mathbb Re_2$。但是 $(e_1,e_1)$ 属于第一个关系而不属于第二个，因而它们确实不同。
+
+</div>
+
+## 第一百六十六章
+
+<div data-mb-solution="ch166-ex01-answer" data-mb-for="ch166-ex01">
+
+**166.1** 解。前关系只输出零，后关系只要求输入为零且输出任意实数。故对任意 $a,b$ 都有匹配中间向量 $y=0$，复合关系是实数直和中的全空间 $\mathbb R^2$。匹配空间为 $\{(a,0,b):a,b\in\mathbb R\}$，维数二，投影遗忘中间坐标不损失维数。公式中的两关系各一维，$I_R=D_S=0$，且 $M_R=K_S=0$，故计算为 $1+1-0-0=2$，与直接计算一致。
+
+</div>
+
+<div data-mb-solution="ch166-ex02-answer" data-mb-for="ch166-ex02">
+
+**166.2** 解。由于两关系均允许任意两个坐标，所有三元组均满足匹配条件，故 $T_{R,S}=\mathbb R^3$，维数三。首尾投影满射到 $\mathbb R^2$，其核由 $(0,y,0)$ 组成，维数一，这是遗忘的共同中间方向。由 (166.2)，两关系各二维，$I_R+D_S=\mathbb R$ 且 $M_R\cap K_S=\mathbb R$，因此
+$$
+\dim(S\circ R)=2+2-1-1=2.
+$$
+与全关系的直接计算吻合，两种扣除量各贡献一维。
+
+</div>
+
+<div data-mb-solution="ch166-ex03-answer" data-mb-for="ch166-ex03">
+
+**166.3** 解。将 $\mathbb R^*$ 上泛函写成 $\eta_t(y)=ty$，将 $(\mathbb R^2)^*$ 上泛函写成 $\xi_{u,v}(a,b)=ua+vb$。对偶条件为 $ua+vb=t(2a-b)$ 对所有实数 $a,b$ 成立，所以比较两个坐标系数得到 $u=2t,v=-t$。因此对偶图像对应 $t\mapsto(2t,-t)$。原核为 $\operatorname{span}((1,2))$，其湮灭子由 $u+2v=0$ 刻画，解恰是 $(u,v)=(2t,-t)$，所以与对偶值域完全相同。这里不需要额外选择一个内积。
+
+</div>
+
+<div data-mb-solution="ch166-ex04-answer" data-mb-for="ch166-ex04">
+
+**166.4** 解。写 $\eta(a,c)=pa+qc$、$\xi(a,b)=ua+vb$。对偶条件是 $ua+vb=pa+qc$ 对任意三个独立实数参数成立，因此 $u=p,v=q=0$。在对偶坐标中关系为
+$$
+R^\vee=\{((p,0),(p,0)):p\in\mathbb R\}.
+$$
+它是一维子空间，和 $\dim X+\dim Y-\dim R=2+2-3=1$ 一致。其多值部分为零，因为当输入对偶向量为零时必有 $p=0$，输出也零；这也与 $D_R=X$ 的湮灭子为零相符。原关系本身多值，而对偶关系在其定义域上是单值的。
+
+</div>
+
+<div data-mb-solution="ch166-ex05-answer" data-mb-for="ch166-ex05">
+
+**166.5** 解。对 $R=\{(a,0)\}$，对偶条件是 $\xi(a)=\eta(0)=0$ 对任意 $a$ 成立，故 $\xi=0$ 而 $\eta$ 任意，即 $R^\vee=\{(t,0):t\in\mathbb R\}$，这里以坐标识别实数对偶。对 $S=\{(0,b)\}$，对偶条件是 $\zeta(b)=\eta(0)=0$ 对任意 $b$ 成立，故 $S^\vee=\{(0,t):t\in\mathbb R\}$。由习题166.1，原复合是全关系，故其对偶条件要求两个泛函在所有独立坐标上相等，这只能在两者均为零时成立。因此 $(S\circ R)^\vee=\{(0,0)\}$。反序复合 $R^\vee\circ S^\vee$ 同样只能以零为首尾坐标，同时中间坐标可任取，所以恰是零关系，而不是全关系。
+
+</div>
+
+## 第一百六十七章
+
+<div data-mb-solution="ch167-ex01-answer" data-mb-for="ch167-ex01">
+
+**167.1** 矩阵四个元素都非负，第一行和为 $3/4$、第二行和为1；第一列和为1、第二列和为 $3/4$，均不大于1，因此是双次随机矩阵。直接计算
+$$
+\sum_{i,j}a_i b_j m_{ij}
+=4\cdot3\cdot\tfrac12+4\cdot1\cdot\tfrac14+
+2\cdot3\cdot\tfrac12+2\cdot1\cdot\tfrac12
+=6+1+3+1=11.
+$$
+上界 $\sum_i a_i b_i=4\cdot3+2\cdot1=14$。因为 $11<14$，符合引理；两组数列严格递减末项正，而 $M\ne I_2$，也符合不可能取等的判据。
+
+</div>
+
+<div data-mb-solution="ch167-ex02-answer" data-mb-for="ch167-ex02">
+
+**167.2** 两矩阵为实对角，$A^*B=\operatorname{diag}(-15,8)$，故 $|\operatorname{tr}(A^*B)|=|-7|=7$。$A$ 的奇异值为 $(5,2)$，$B$ 的奇异值按大小排序为 $(4,3)$，故迹不等式上界等于 $5\cdot4+2\cdot3=26$。取 $\widetilde B=\operatorname{diag}(4,3)$，仍具有原 $B$ 的奇异值，但两个奇异方向与 $A$ 对应，且符号相同。因此 $\operatorname{tr}(A^*\widetilde B)=20+6=26$，达到上界。原来的矩阵因为方向排序和相位不匹配，使迹内积绝对值远小于该上界。
+
+</div>
+
+<div data-mb-solution="ch167-ex03-answer" data-mb-for="ch167-ex03">
+
+**167.3** 计算 $A^*B=vu^*pq^*=(u^*p)vq^*$，故 $\operatorname{tr}(A^*B)=(u^*p)(q^*v)$。由 Cauchy–Schwarz，
+$$
+|\operatorname{tr}(A^*B)|\le\|u\|\|p\|\|q\|\|v\|.
+$$
+秩一矩阵 $uv^*$ 的唯一非零奇异值为 $\|u\|\|v\|$，可由 $(uv^*)^*(uv^*)=\|u\|^2 vv^*$ 的唯一非零特征值 $\|u\|^2\|v\|^2$ 得到。同理 $pq^*$ 的非零奇异值为 $\|p\|\|q\|$，因此该上界等于两者奇异值之积。如果两个矩阵均非零，则四个向量都非零；取等当且仅当向量 $u,p$ 线性相关且 $v,q$ 线性相关，因为两个 Cauchy–Schwarz 上界均必须达到。若某矩阵零，则两边皆为零。
+
+</div>
+
+<div data-mb-solution="ch167-ex04-answer" data-mb-for="ch167-ex04">
+
+**167.4** $A$ 的奇异值按序为 $(7,3,1)$，而指定的 $b=(5,4,0)$ 也非增。由第167.4节确定奇异值时的 Frobenius 最优匹配公式，最小距离平方为
+$$
+(7-5)^2+(3-4)^2+(1-0)^2=4+1+1=6.
+$$
+取 $B_0=\operatorname{diag}(5,4,0)$，它具有指定奇异值，且与 $A$ 的奇异方向对齐。直接计算 $\|A-B_0\|_F^2=2^2+(-1)^2+1^2=6$，达到该下界。因此这不是只给一个候选矩阵，而是由全局的迹不等式排除了所有其他可能具有更小距离的同谱奇异矩阵。
+
+</div>
+
+<div data-mb-solution="ch167-ex05-answer" data-mb-for="ch167-ex05">
+
+**167.5** 由 (167.3) 及有限数列 Cauchy–Schwarz，
+$$
+|\operatorname{tr}(A^*B)|
+\le \sum_i\sigma_i(A)\sigma_i(B)
+\le\left(\sum_i\sigma_i(A)^2\right)^{1/2}
+\left(\sum_i\sigma_i(B)^2\right)^{1/2}
+=\|A\|_F\|B\|_F .
+$$
+假设两矩阵非零，则两奇异值向量均非零且非负；Cauchy–Schwarz 取等当且仅当两向量正比例。如果它们不是比例向量，则右端的 Frobenius 乘积严格大于奇异值配对和，因而作为迹内积上界严格较粗。若其中一矩阵为零，两种上界均为零；若两向量成正比例，两种上界数值相同，但迹不等式自身仍可能因奇异向量不匹配而不取等。
+
+</div>
+
+## 第一百六十八章
+
+<div data-mb-solution="ch168-ex01-answer" data-mb-for="ch168-ex01">
+
+**168.1** 对角矩阵 $A$ 的奇异值为其对角元素绝对值，按序为 $6,4,2$。因此 $\|A\|_{(1)}=6,\ \|A\|_{(2)}=10,\ \|A\|_{(3)}=12$。给 $k=2$，取 $P=(e_1,-e_2)$，$Q=(e_1,e_2)$，其中 $e_i$ 为标准坐标向量。两组列均正交归一，且
+$$
+P^*AQ=\operatorname{diag}(6,4),
+$$
+所以迹实部为 $10$，达到定理168.1 的最大值。这里第二列的负号至关重要：奇异值是非负的伸缩幅度，取最大迹时须用匹配的左右奇异向量吸收原对角线中的负号。
+
+</div>
+
+<div data-mb-solution="ch168-ex02-answer" data-mb-for="ch168-ex02">
+
+**168.2** $A$ 的排序奇异值为 $(3,0,0)$，其三个前缀和皆为3；$B$ 的奇异值为 $(2,0,0)$，各前缀和皆为2。二者之和 $A+B=\operatorname{diag}(3,2,0)$，奇异值为 $(3,2,0)$，前缀和依次为3、5、5。定理168.3 给每个前缀和不超过二者对应前缀和之和5。因此第1项有 $3<5$，第2项与第3项均恰等于5。虽然 $A$ 与 $B$ 的第二奇异值都为零，但和矩阵的第二奇异值为2，这再次说明弱优序不能替代为奇异值向量的逐项不等式。
+
+</div>
+
+<div data-mb-solution="ch168-ex03-answer" data-mb-for="ch168-ex03">
+
+**168.3** 应用定理168.2 中 (168.2)，取 $k=4$，即得
+$$
+\left|\sum_{i=1}^4\sigma_i(A)-\sum_{i=1}^4\sigma_i(B)\right|
+\le4\|A-B\|_{\mathrm{op}}\le4/20=1/5.
+$$
+为了说明可达性，取 $4\times4$ 矩阵 $A=I_4$，$B=(1-1/20)I_4=(19/20)I_4$。则 $A-B=(1/20)I_4$，算子范数为 $1/20$。前四个奇异值和分别为4及 $4\cdot19/20=19/5$，其绝对差为 $1/5$，恰达到该上界。这表明仅给定算子范数差时，系数4不能普遍进一步减小。
+
+</div>
+
+<div data-mb-solution="ch168-ex04-answer" data-mb-for="ch168-ex04">
+
+**168.4** 直接相乘得到 $LAR=\operatorname{diag}(5/2,0,1)$，因此按非增序的奇异值为 $(5/2,1,0)$，全部三个合法前缀和依次为 $5/2,7/2,7/2$。原矩阵 $A$ 的奇异值为 $(5,3,1)$，前缀和为 $5,8,9$。逐项比较得 $5/2\le5,\ 7/2\le8,\ 7/2\le9$，符合 (168.4)。两个压缩矩阵的最大奇异值均为1，所以它们是算子范数不超过1的映射，满足该命题的假设；这里 $L$ 删除第二坐标，$R$ 将第一方向缩小为原来一半，故不会增加奇异值部分和。
+
+</div>
+
+<div data-mb-solution="ch168-ex05-answer" data-mb-for="ch168-ex05">
+
+**168.5** 若 $\operatorname{rank} A\le k$，奇异值分解表明所有编号大于 $k$ 的奇异值均为零。故对任何合法 $\ell\ge k$，
+$$
+\|A\|_{(\ell)}
+=\sum_{i=1}^{k}\sigma_i(A)
++\sum_{i=k+1}^{\ell}\sigma_i(A)
+=\|A\|_{(k)}.
+$$
+如果矩阵秩严格大于 $k$，则至少有 $k+1$ 项严格正，尤其 $\sigma_{k+1}(A)>0$，且编号 $k+1$ 合法。由定义直接得到 $\|A\|_{(k+1)}-\|A\|_{(k)}=\sigma_{k+1}(A)>0$。此时等式不但不能必然延伸，反而对 $\ell=k+1$ 必严格失败。由此部分和序列何时达到平坦区域也可以用来识别秩。
+
+</div>
+
+## 第一百六十九章
+
+<div data-mb-solution="ch169-ex01-answer" data-mb-for="ch169-ex01">
+
+**169.1** $A$ 的奇异值按序为 $(6,3,1)$；$B$ 的对角元素为正，排序奇异值为 $(5,4,2)$。乘积 $AB=\operatorname{diag}(12,15,4)$，排序奇异值为 $(15,12,4)$。因此对 $k=1$，左端 $15$、右端 $6\cdot5=30$；对 $k=2$，左端 $15\cdot12=180$，右端 $(6\cdot3)(5\cdot4)=360$；对 $k=3$，左端 $15\cdot12\cdot4=720$，右端 $(6\cdot3\cdot1)(5\cdot4\cdot2)=720$。三者分别满足 $15\le30,180\le360,720=720$，符合 (169.3)，并展示可逆方阵最后一个前缀必取等而之前的前缀可以严格。
+
+</div>
+
+<div data-mb-solution="ch169-ex02-answer" data-mb-for="ch169-ex02">
+
+**169.2** $A$ 的两非零列正交且长度为2、3，所以排序奇异值为 $(3,2)$；$B$ 的两行正交且长度为1、4，排序奇异值为 $(4,1)$。直接相乘得 $AB=\operatorname{diag}(2,12,0)$，排序奇异值为 $(12,2,0)$。将三组均补齐长度3，则对 $k=1$ 有 $12=3\cdot4$；对 $k=2$ 有 $12\cdot2=24=(3\cdot2)(4\cdot1)$；对 $k=3$，各个含零奇异值的总乘积为0，因此两边均为0。这里 $AB$ 的秩最多为中间维数2，补零反映第三个方向无法被该复合映射保留。
+
+</div>
+
+<div data-mb-solution="ch169-ex03-answer" data-mb-for="ch169-ex03">
+
+**169.3** 对可逆方阵 $T$，$T^*T$ 的特征值为 $\sigma_i(T)^2$，因此其行列式为奇异值平方的乘积；另一方面 $\det(T^*T)=|\det T|^2$。因为奇异值全正，开平方得到 $\prod_i\sigma_i(T)=|\det T|$。再应用 $\det(AB)=\det A\det B$ 即得题设总乘积恒等式。不过 $k=n$ 的相等只控制所有方向的总体积，并不限制部分方向间是否对齐。例如 $A=\operatorname{diag}(4,1)$、$B=\operatorname{diag}(1,3)$，总乘积两边为12，但最大单项左端为4、右端为12，严格不等。故不能由总和取等反推所有前缀关系取等。
+
+</div>
+
+<div data-mb-solution="ch169-ex04-answer" data-mb-for="ch169-ex04">
+
+**169.4** $A$ 与 $B$ 均为可逆对角矩阵，且各自排序奇异值向量为 $(10,1)$，因此
+$$
+\kappa_2(A)=\kappa_2(B)=10.
+$$
+乘积 $AB=\operatorname{diag}(10,10)=10I_2$ 的两个奇异值均为10，所以 $\kappa_2(AB)=10/10=1$。普通的乘积条件数界为 $\kappa_2(A)\kappa_2(B)=100$，远大于实际值1。这个例子说明两个单独各向异性的伸缩可能相互补偿：$A$ 沿第一个坐标拉伸十倍，$B$ 沿第二个坐标拉伸十倍，复合反而成为各向同性伸缩。
+
+</div>
+
+<div data-mb-solution="ch169-ex05-answer" data-mb-for="ch169-ex05">
+
+**169.5** 若 $\operatorname{rank}A<k$ 或 $\operatorname{rank}B<k$，由矩阵复合的秩不超过任一因子秩，得到 $\operatorname{rank}(AB)<k$。所以至少第 $k$ 个奇异值为零，从而前 $k$ 项乘积为0。外幂角度下，秩小于 $k$ 的矩阵将任意 $k$ 个像向量送入维数不足 $k$ 的子空间，其楔积必零。因此相应的 $k$ 次外幂映射为零。由 $\bigwedge^k(AB)=(\bigwedge^k A)(\bigwedge^k B)$，复合外幂也为零，其算子范数为0；利用 (169.1)，同样得到前 $k$ 个奇异值乘积为零。
+
+</div>
+
+## 第一百七十章
+
+<div data-mb-solution="ch170-ex01-answer" data-mb-for="ch170-ex01">
+
+**170.1** 两向量均非增。$u$ 的前缀和依次为2、2、1；$v$ 的为3、3、1，所以 $2\le3,2\le3,1\le1$，弱优序成立。阈值 $t=0$ 时，$\sum_i(u_i-0)_+=2$，对应 $v$ 为3；阈值 $t=1$ 时，左侧仅首项贡献1，右侧首项贡献2；阈值 $t=2$ 时，左侧全零，右侧首项贡献1。因此三次比较分别为 $2\le3,\ 1\le2,\ 0\le1$，与引理170.1 一致。向量的负元素和总和相等都不妨碍这一正部比较。
+
+</div>
+
+<div data-mb-solution="ch170-ex02-answer" data-mb-for="ch170-ex02">
+
+**170.2** 两数列已按非增序排列。前缀乘积对于 $a$ 依次为3、6、0；对于 $b$ 依次为4、6、6，所以满足 $3\le4,6\le6,0\le6$。当 $p=1$，幂和为 $3+2+0=5$ 与 $4+3/2+1=13/2$；当 $p=2$，分别为 $9+4=13$ 与 $16+9/4+1=77/4$。二者均满足左边不超过右边。证明时仅需在 $a$ 的正项范围 $r=2$ 比较前缀乘积并取对数，此时 $b$ 的前两项均正；第三项 $a_3^p=0$，其对数不需要定义。剩余 $b_3^p=1$ 只会增大右边。
+
+</div>
+
+<div data-mb-solution="ch170-ex03-answer" data-mb-for="ch170-ex03">
+
+**170.3** 乘积 $AB=\operatorname{diag}(6,1)$，故 $\|AB\|_F=\sqrt{36+1}=\sqrt{37}$。两个矩阵的 Schatten $4$ 范数分别为 $(2^4+1^4)^{1/4}=17^{1/4}$、$(3^4+1^4)^{1/4}=82^{1/4}$，乘积为 $1394^{1/4}$。比较四次方可得 $(\sqrt{37})^4=37^2=1369<1394$，所以这里 Hölder 不等式严格。实际上两矩阵奇异方向已经对齐，(170.5) 取等；严格性来自标量 Hölder，因为向量 $(2^4,1)$ 与 $(3^4,1)$ 不成比例。
+
+</div>
+
+<div data-mb-solution="ch170-ex04-answer" data-mb-for="ch170-ex04">
+
+**170.4** 正半定方阵 $A$ 可酉对角化，其奇异值为非负特征值 $\lambda_i$，故 $A^2$ 的奇异值为 $\lambda_i^2$，排序与原来一致。令 $p=q/2$，于是 $1/p=1/q+1/q$，符合定理指数条件。直接计算
+$$
+\|A^2\|_{S_p}
+=\left(\sum_i\lambda_i^{2p}\right)^{1/p}
+=\left(\sum_i\lambda_i^q\right)^{2/q}
+=\|A\|_{S_q}^2.
+$$
+故以 $A$ 为两个因子时 Hölder 界取等。若 $q<2$，则 $p<1$，$\|\cdot\|_{S_p}$ 不必为范数，但仍是定义明确的非负幂和表达式；定理170.3的证明使用 $q/p=2$ 作为标量 Hölder 指数，所以照样成立，无需矩阵范数的三角不等式。
+
+</div>
+
+<div data-mb-solution="ch170-ex05-answer" data-mb-for="ch170-ex05">
+
+**170.5** 因酉矩阵 $U,V$ 的算子范数均为1，利用 (170.8) 得 $\|UXV\|_{S_p}\le\|X\|_{S_p}$。反过来 $X=U^*(UXV)V^*$，且 $U^*,V^*$ 也是酉矩阵，算子范数仍为1。再次使用同一估计得 $\|X\|_{S_p}\le\|UXV\|_{S_p}$。两方向合并即 $\|UXV\|_{S_p}=\|X\|_{S_p}$。对于 $p=\infty$，夹乘估计来自算子范数次乘性，仍然有效；对任何 $p>0$ 也成立。这个证明显示酉不变性可由两侧算子范数收缩及其可逆性统一推出。
+
+</div>
+
+## 第一百七十一章
+
+<div data-mb-solution="ch171-ex01-answer" data-mb-for="ch171-ex01">
+
+**171.1** 两矩阵的对应对角线差分别为 $(1+i)-(2-i)=-1+2i$ 和 $(2-i)-(1+i)=1-2i$，每个绝对值平方为 $1+4=5$。因此 $\|A-B\|_F^2=5+5=10$。而它们的谱点集合按重数完全相同，只是列表顺序互换。选择排列交换 $B$ 中的两个特征值，将每个 $\alpha_i$ 与相同复数匹配，平方代价为0，显然是最小值。因此 Hoffman–Wielandt 上界 $0\le10$ 成立，但并不取等。这个例子也说明两个正规矩阵若谱完全一样，仍可以因为特征方向配置不同而具有非零 Frobenius 距离。
+
+</div>
+
+<div data-mb-solution="ch171-ex02-answer" data-mb-for="ch171-ex02">
+
+**171.2** $A$ 的特征基为标准基，$B$ 的特征基为 $Q$ 的列，所以 $p_{ij}=|Q_{ij}|^2$，得到
+$$
+P=\frac1{25}\begin{pmatrix}9&16\\16&9\end{pmatrix}.
+$$
+谱列表分别为 $(3,1)$ 和 $(2,0)$，距离平方成本矩阵为 $\begin{pmatrix}1&9\\1&1\end{pmatrix}$。由 (171.1)，
+$$
+\|A-B\|_F^2=(9\cdot1+16\cdot9+16\cdot1+9\cdot1)/25
+=178/25.
+$$
+排序配对代价为 $(3-2)^2+(1-0)^2=2$，满足 $2<178/25$。也可验证反序配对代价为 $(3-0)^2+(1-2)^2=10$，原距离平方是这两个配对代价按 $9/25,16/25$ 的凸组合。
+
+</div>
+
+<div data-mb-solution="ch171-ex03-answer" data-mb-for="ch171-ex03">
+
+**171.3** 两组数本身已非增。排序配对代价为
+$$
+(4-3)^2+(1-0)^2+(-2+1)^2=3.
+$$
+反序配对将 $\beta$ 改成 $(-1,0,3)$，代价为 $(4+1)^2+(1-0)^2+(-2-3)^2=25+1+25=51$。对反序列表，将首尾两个匹配项交换就得到原排序配对；对应乘积和的增加为 $(4-(-2))(3-(-1))=6\cdot4=24$，平方代价减少两倍，即48，确有 $51-48=3$。这与推论171.3 的交换证明一致，负特征值不影响排序配对的最优性。
+
+</div>
+
+<div data-mb-solution="ch171-ex04-answer" data-mb-for="ch171-ex04">
+
+**171.4** 正规谱定理给两组酉特征基 $(u_i),(v_i)$。由于特征值按重数相同，可以重排第二组特征基使两者对应特征值一致。定义酉映射 $U$ 将每个 $v_i$ 映为 $u_i$。则
+$$
+UBU^*u_i=UBv_i=U(\alpha_i v_i)=\alpha_i u_i=Au_i.
+$$
+两边在整组基上相同，故 $A=UBU^*$。正规性保证各矩阵具有完整的酉特征基。一般非正规矩阵即使特征值按重数相同也未必相似，更不必酉相似。例如 $A=0_{2\times2}$ 与非零幂零 Jordan 块 $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ 都有两个零特征值，但酉共轭不会将零矩阵变成非零矩阵。
+
+</div>
+
+<div data-mb-solution="ch171-ex05-answer" data-mb-for="ch171-ex05">
+
+**171.5** 取 $\varepsilon=1/100$，矩阵 $A$ 的两个特征值均为零，$B$ 的特征值为 $1/10,-1/10$。由于零点列表完全相同，任意配对的平方代价均为
+$$
+(1/10)^2+(-1/10)^2=1/50.
+$$
+最小平方代价的平方根为 $1/\sqrt{50}=\sqrt2/10$。而矩阵差仅在左下角有一个非零元素，绝对值 $1/100$，故 $\|A-B\|_F=1/100$。显然 $\sqrt2/10>1/100$，平方也有 $1/50>1/10000$。所以任何配对都无法达到定理171.2所要求的上界，正规性不能删除。
+
+</div>
+
+## 第一百七十二章
+
+<div data-mb-solution="ch172-ex01-answer" data-mb-for="ch172-ex01">
+
+**172.1** $A$ 的奇异值排序为 $(5,2,0)$，$B$ 的奇异值排序为 $(4,3,1)$。故奇异值平方差和为
+$$
+(5-4)^2+(2-3)^2+(0-1)^2=1+1+1=3.
+$$
+另一方面 $A-B=\operatorname{diag}(1,1,-3)$，所以 $\|A-B\|_F^2=1^2+1^2+(-3)^2=11$。于是 (172.1) 成立且不取等。注意原矩阵的第二、第三坐标方向中，$B$ 的奇异值大小没有按序与 $A$ 匹配；奇异值向量比较必须先排序，因此不是简单地逐对角线相减。
+
+</div>
+
+<div data-mb-solution="ch172-ex02-answer" data-mb-for="ch172-ex02">
+
+**172.2** 由 (172.2)，平均绝对误差为
+$$
+\frac1r\sum_i|a_i-b_i|
+\le\frac1{\sqrt r}\|A-B\|_F
+\le\frac2{10}=\frac15.
+$$
+若至少有 $M$ 个编号的奇异值误差不小于 $1/2$，则每项的平方误差至少为 $1/4$，故平方误差总和不小于 $M/4$。由 Mirsky 不等式，平方误差总和不超过 $\|A-B\|_F^2\le4$，所以 $M/4\le4$，即 $M\le16$。因此误差至少 $1/2$ 的编号数至多16。这是整体平方预算给出的数量界，而不是简单对100项逐个分配同一误差上限。
+
+</div>
+
+<div data-mb-solution="ch172-ex03-answer" data-mb-for="ch172-ex03">
+
+**172.3** $A$ 的排序奇异值为 $(7,4,1,0)$。裁剪到 $[2,5]$ 得 $(5,4,2,2)$，因为第一项超过5，第二项已在区间内，后两项低于2。选择与 $A$ 对齐的奇异向量（零项方向可取标准基的最后一列），得到可行矩阵
+$$
+B_0=\operatorname{diag}(5,4,2,2).
+$$
+定理172.3给它全局最优，距离平方等于 $(7-5)^2+(4-4)^2+(1-2)^2+(0-2)^2=4+0+1+4=9$。因此最小 Frobenius 距离为3。即使裁剪后出现重奇异值，这一最优值仍由定理保证，此处并不需要再证明最优矩阵是否唯一。
+
+</div>
+
+<div data-mb-solution="ch172-ex04-answer" data-mb-for="ch172-ex04">
+
+**172.4** 该矩形矩阵有两个奇异值 $3,1$，其左右奇异方向可取相应标准基。一个 $3\times2$ 矩阵具有两列正交归一列向量恰等价于 $B^*B=I_2$，也即两个奇异值都等于1。所以约束正是定理172.3中区间 $[1,1]$。将 $A$ 的两个奇异值都裁剪成1，得到可行矩阵
+$$
+B_0=\begin{pmatrix}1&0\\0&1\\0&0\end{pmatrix}.
+$$
+由定理其距离平方最小，等于 $(3-1)^2+(1-1)^2=4$，故最小 Frobenius 距离为2。这里第三个左坐标没有对应的第三个右方向，所以只需裁剪两项奇异值。
+
+</div>
+
+<div data-mb-solution="ch172-ex05-answer" data-mb-for="ch172-ex05">
+
+**172.5** 所给约束要求两个奇异值均为1，正是区间 $[1,1]$。零矩阵 $A$ 的两个奇异值均为0，因此定理172.3给最小 Frobenius 距离平方
+$$
+(0-1)^2+(0-1)^2=2.
+$$
+例如取 $B_1=I_2$ 和 $B_2=-I_2$，二者均为正交矩阵，奇异值都为1，且各自 $\|0-B_j\|_F^2=2$。两矩阵明显不同，却均达到全局最小值。这里最优奇异值列表 $(1,1)$ 唯一，然而零矩阵自身并未确定任何非零奇异向量方向，所以可以选择多种矩阵实现这一列表。
+
+</div>
+
+## 第一百七十三章
+
+<div data-mb-solution="ch173-ex01-answer" data-mb-for="ch173-ex01">
+
+**173.1** 特征值排序已经为 $(4,-1,-3)$，故 $S_1(A)=4$，$S_2(A)=4-1=3$，$S_3(A)=4-1-3=0$。根据定理173.1，对 $k=2$，最大压缩迹为前两大特征值之和3，可取标架 $P=(e_1,e_2)$，此时 $P^*AP=\operatorname{diag}(4,-1)$。最小压缩迹为后两小特征值之和 $-1-3=-4$，取标架 $P=(e_2,e_3)$ 即得。两组标架都满足 $P^*P=I_2$。这里出现负的最小压缩迹，说明它与由非负奇异值构成的范数变分不同。
+
+</div>
+
+<div data-mb-solution="ch173-ex02-answer" data-mb-for="ch173-ex02">
+
+**173.2** $A,B$ 的排序特征值分别为 $(4,0,0)$ 和 $(3,0,-1)$，故右侧逐项和为 $(7,0,-1)$，其前缀和为7、7、6。另一方面 $A+B=\operatorname{diag}(4,3,-1)$，排序特征值为 $(4,3,-1)$，其前缀和为4、7、6。因此各前缀关系为 $4\le7,\ 7\le7,\ 6=6$，最后一项确实取等。由普通优序定义，$\lambda(A+B)\preceq_{\mathrm{maj}}\lambda(A)+\lambda(B)$。这里第一大特征值的界严格，而前两个特征值之和恰好达到界，表明谱和不等式的取等情况依赖具体前缀。
+
+</div>
+
+<div data-mb-solution="ch173-ex03-answer" data-mb-for="ch173-ex03">
+
+**173.3** 利用平方展开与迹循环性，
+$$
+\operatorname{tr}((tA+(1-t)B)^2)
+=t^2\operatorname{tr}(A^2)+(1-t)^2\operatorname{tr}(B^2)
++2t(1-t)\operatorname{tr}(AB).
+$$
+因此
+$$
+t\operatorname{tr}(A^2)+(1-t)\operatorname{tr}(B^2)
+-\operatorname{tr}((tA+(1-t)B)^2)
+=t(1-t)\operatorname{tr}((A-B)^2).
+$$
+因 $A-B$ Hermitian，有 $\operatorname{tr}((A-B)^2)=\|A-B\|_F^2$，当 $A\ne B$ 时严格正；结合 $0<t<1$ 得严格凸性。这与定理173.3在严格凸标量函数 $\varphi(s)=s^2$ 下的结论一致，且直接公式还给出了精确的凸性差值。
+
+</div>
+
+<div data-mb-solution="ch173-ex04-answer" data-mb-for="ch173-ex04">
+
+**173.4** 在标准坐标基中，$A_+=\operatorname{diag}(5,0,0,3)$，所以 $\operatorname{tr}(A_+)=5+3=8$。取 $Q=\operatorname{diag}(1,0,0,1)$，是到正特征值方向的正交投影，显然 $0\preceq Q\preceq I$。直接算得 $\operatorname{tr}(QA)=8$，因此达到 (173.3) 所给最大值。任何其他满足约束的 $Q$ 的各对角线项都在 $[0,1]$，故其迹贡献不超过正特征值和8。例如零特征值对应的第三方向可任意选取对角权重而不影响此最大值，所以最大化矩阵也未必唯一。
+
+</div>
+
+<div data-mb-solution="ch173-ex05-answer" data-mb-for="ch173-ex05">
+
+**173.5** 因 $A\preceq B$，矩阵 $B-A$ 半正定。对任意正交标架 $P$，其压缩 $P^*(B-A)P$ 仍半正定：对任意向量 $z$，二次型为 $(Pz)^*(B-A)(Pz)\ge0$。因此其迹非负，即 $\operatorname{tr}(P^*AP)\le\operatorname{tr}(P^*BP)$。对所有 $k$ 列标架取最大值，并由 (173.1) 识别两端，得到 $S_k(A)\le S_k(B)$。这一证明没有逐项提取各个特征值的极小极大公式，而是直接利用了整个 $k$ 维子空间上的迹变分。
+
+</div>
+
+## 第一百七十四章
+
+<div data-mb-solution="ch174-ex01-answer" data-mb-for="ch174-ex01">
+
+**174.1** 两矩阵均正定，且 $\det A=\det B=4$，所以当 $t=1/2$，右端为 $\frac12\log4+\frac12\log4=\log4$。另一方面，平均矩阵 $C=(A+B)/2=\operatorname{diag}(5/2,5/2)$，其行列式为 $25/4$。因此左端为 $\log(25/4)$，严格大于 $\log4$，因为 $25/4>4$。这符合定理174.1：两矩阵不同且 $t\in(0,1)$，对数行列式的严格凹性要求严格大于相应线性插值值。
+
+</div>
+
+<div data-mb-solution="ch174-ex02-answer" data-mb-for="ch174-ex02">
+
+**174.2** 两矩阵阶数为2，因此 $D(A)=\sqrt{\det A}=2$，$D(B)=2$，右端为4。它们的和为 $A+B=5I_2$，行列式25，故 $D(A+B)=5$。于是 Minkowski 不等式为 $5>4$。尽管两个矩阵行列式相同，$A$ 的对角线 $(1,4)$ 与 $B$ 的 $(4,1)$ 不成相同比例，因此不满足正定情形的等号条件 $B=cA$。这里两个相反方向的伸缩通过相加形成各向同性矩阵，从而使行列式根严格大于两者的行列式根之和。
+
+</div>
+
+<div data-mb-solution="ch174-ex03-answer" data-mb-for="ch174-ex03">
+
+**174.3** 因 $B=3A$，有 $D(B)=3D(A)$，$A+B=4A$，所以 $D(A+B)=4D(A)=D(A)+D(B)$，Minkowski 等号成立。对于对数行列式，$t=1/2$ 的平均矩阵为 $2A$，左端为 $\log\det A+n\log2$；右端为
+$$
+\tfrac12\log\det A+\tfrac12\log\det(3A)
+=\log\det A+\tfrac n2\log3.
+$$
+因为 $2>\sqrt3$，有 $n\log2>\tfrac n2\log3$，所以对数行列式的不等式严格。亦可直接由 $A\ne3A$（$A$ 正定）和定理174.1的严格凹性取等条件得出。
+
+</div>
+
+<div data-mb-solution="ch174-ex04-answer" data-mb-for="ch174-ex04">
+
+**174.4** 取
+$$
+A=\operatorname{diag}(1,0,0),\qquad B=\operatorname{diag}(0,2,0).
+$$
+它们是 Hermitian 半正定矩阵，显然不成比例。又 $\det A=\det B=0$，矩阵和为 $\operatorname{diag}(1,2,0)$，行列式仍为0，所以 $D(A+B)=D(A)+D(B)=0$。这给出了奇异半正定情形非比例但取等的实例。正定情形的取等刻画通过正定合同 $A^{-1/2}BA^{-1/2}$ 及所有正特征值的对数严格凸性得出，而这里 $A$ 奇异、无法定义普通逆平方根，且多个行列式根都退化为零；所以该取等刻画不能未经额外证明推广。
+
+</div>
+
+<div data-mb-solution="ch174-ex05-answer" data-mb-for="ch174-ex05">
+
+**174.5** 设矩阵的三个非负特征值为 $\lambda_1,\lambda_2,\lambda_3$，计算迹给 $\lambda_1+\lambda_2+\lambda_3=12$。由算术平均与几何平均不等式，
+$$
+\det A=\lambda_1\lambda_2\lambda_3
+\le ((\lambda_1+\lambda_2+\lambda_3)/3)^3=4^3=64.
+$$
+取等当且仅当三个特征值均等于4。由 Hermitian 谱定理，具有三个相同特征值4的矩阵必为 $4I_3$，所以这个最优矩阵唯一。若额外要求矩阵奇异，则至少一个特征值为零，行列式恒为0。这个类非空（例如 $\operatorname{diag}(12,0,0)$），故最大值为0，并且每个可行矩阵都达到它。
+
+</div>
+
+## 第一百七十五章
+
+<div data-mb-solution="ch175-ex01-answer" data-mb-for="ch175-ex01">
+
+**175.1** $V^*AV=2$，故 $(V^*AV)^2=4$。直接平方得
+$$
+A^2=\begin{pmatrix}5&5\\5&10\end{pmatrix},
+$$
+所以 $V^*A^2V=5$，压缩不等式为 $4\le5$，此处严格不等。因为 $AV=(2,1)^{\mathsf T}$ 不属于 $\operatorname{span}(e_1)$，该子空间不为 $A$ 的不变子空间，符合命题175.2的取等判据。两边之差为1，还可直接用 $(I-VV^*)AV=(0,1)^{\mathsf T}$ 的平方范数核对。
+
+</div>
+
+<div data-mb-solution="ch175-ex02-answer" data-mb-for="ch175-ex02">
+
+**175.2** 该矩阵正定，因为首主子式为2、行列式为5。由 $V^*AV=2$，左侧 $(V^*AV)^{-1}=1/2$。另一方面
+$$
+A^{-1}=\frac15\begin{pmatrix}3&-1\\-1&2\end{pmatrix},
+$$
+压缩到 $e_1$ 得 $V^*A^{-1}V=3/5$。所以 $1/2<3/5$，差为 $1/10$。由 Schur 补也可核对：分块 $B=2,C=1,D=3$，整体逆的左上块为 $(2-1/3)^{-1}=3/5$。由于耦合块非零，压缩后取逆与先取整体逆再压缩不相等。
+
+</div>
+
+<div data-mb-solution="ch175-ex03-answer" data-mb-for="ch175-ex03">
+
+**175.3** 平均矩阵为 $(A+B)/2=\operatorname{diag}(1,3)$，故左侧逆为 $\operatorname{diag}(1,1/3)$。右侧逆矩阵平均为
+$$
+\frac12\left(\operatorname{diag}(1,1/2)+\operatorname{diag}(1,1/4)\right)
+=\operatorname{diag}(1,3/8).
+$$
+右减左得到 $\operatorname{diag}(0,3/8-1/3)=\operatorname{diag}(0,1/24)$。它半正定且非零，但第一对角元为0，因此奇异并非正定。虽然 $A\ne B$，二者在第一坐标方向相同，在该共同不变方向上恰取等。这展示了取等矩阵条件与差严格正定条件并不等价。
+
+</div>
+
+<div data-mb-solution="ch175-ex04-answer" data-mb-for="ch175-ex04">
+
+**175.4** 直接展开保留非交换项，得到
+$$
+\frac12(A^2+B^2)-\left(\frac{A+B}{2}\right)^2
+=\frac14(A^2+B^2-AB-BA)
+=\frac14(A-B)^2.
+$$
+由于 $A-B$ 为 Hermitian，对任意 $x$ 的二次型为 $\frac14\|(A-B)x\|^2\ge0$，故此差半正定。如果差矩阵为零，则对所有 $x$ 均有 $\|(A-B)x\|=0$，因此 $(A-B)x=0$ 对全空间成立，得 $A=B$。反过来 $A=B$ 时差显然为零。注意此证明没有使用 $AB=BA$，因而对一般 Hermitian 矩阵成立。
+
+</div>
+
+<div data-mb-solution="ch175-ex05-answer" data-mb-for="ch175-ex05">
+
+**175.5** 权重平方分别为 $1/4,3/4$，和为1。压缩加权平均为 $(1/4)2+(3/4)8=13/2$。平方式左侧为 $(13/2)^2=169/4$，右侧为 $(1/4)2^2+(3/4)8^2=1+48=49=196/4$，所以 $169/4<196/4$。逆式左侧为 $(13/2)^{-1}=2/13$，右侧为 $(1/4)(1/2)+(3/4)(1/8)=1/8+3/32=7/32$。比较有 $2/13<7/32$，因为 $64<91$。两条均为严格不等号，因为两个标量不同且权重均严格正。这是矩阵 Jensen 形式在一阶空间的标量实例。
+
+</div>
+
+## 第一百七十六章
+
+<div data-mb-solution="ch176-ex01-answer" data-mb-for="ch176-ex01">
+
+**176.1** 对任意 $R>0$，直接积分得
+$$
+\int_0^R\left(\frac1{1+s}-\frac1{a+s}\right)ds
+=\log(1+R)-\log(a+R)+\log a.
+$$
+当前两项合并成 $\log((1+R)/(a+R))$ 时，由分式趋于1，故该项趋于0。所以无穷区间积分等于 $\log a$。在 $a>0$ 时被积量在零附近有界，而无穷远处为 $(a-1)/((1+s)(a+s))=O(s^{-2})$，因此积分确实绝对收敛。若 $a=1$，两个分母完全相同，被积量处处为零，积分及 $\log1$ 都为零。
+
+</div>
+
+<div data-mb-solution="ch176-ex02-answer" data-mb-for="ch176-ex02">
+
+**176.2** 因 $V$ 为单位向量，有
+$$
+V^*AV=(1+4)/2=5/2,\qquad
+(V^*AV)^{1/2}=\sqrt{5/2}.
+$$
+另一方面 $A^{1/2}=\operatorname{diag}(1,2)$，故 $V^*A^{1/2}V=(1+2)/2=3/2$。两边均正，比较平方得 $5/2=10/4>9/4$，所以 $\sqrt{5/2}>3/2$。这验证了分数幂压缩不等式的方向；严格差异来自我们将不同的特征值1与4混合后才开平方，与分别开方后再平均并不相同。
+
+</div>
+
+<div data-mb-solution="ch176-ex03-answer" data-mb-for="ch176-ex03">
+
+**176.3** 由上题 $V^*AV=5/2$，故左端为 $\log(5/2)$。矩阵对数按特征值作用，$\log A=\operatorname{diag}(\log1,\log4)=\operatorname{diag}(0,\log4)$，所以右端为 $\frac12\log4=\log2$。由于 $5/2>2$，而标量对数严格递增，得 $\log(5/2)>\log2$。也可从严格凹性理解：压缩向量给两个不同正特征值 $1,4$ 各一半权重，严格凹的标量对数要求先平均再取对数严格大于平均两对数。因此这一例满足 (176.7) 且严格取差。
+
+</div>
+
+<div data-mb-solution="ch176-ex04-answer" data-mb-for="ch176-ex04">
+
+**176.4** 因 $A\succeq0$，谱全非负，按谱定义 $A^p$ 时约定 $0^p=0$（$p>0$），所以 $A^p$ 及其压缩有定义。对任意 $z$，$z^*V^*AVz=(Vz)^*A(Vz)\ge0$，故压缩矩阵半正定，其 $p$ 次幂同样合法，无需可逆。具体取 $A=\operatorname{diag}(1,0)$、$V=(1,1)^{\mathsf T}/\sqrt2$，有 $A^p=A$、$V^*AV=1/2$。所以
+$$
+(V^*AV)^p=(1/2)^p>1/2=V^*A^pV
+$$
+对 $0<p<1$ 成立。若取 $V=e_2$，压缩本身为零，则两侧都为零。两例均说明奇异矩阵与奇异压缩都不需要特殊求逆约定来定义分数幂。
+
+</div>
+
+<div data-mb-solution="ch176-ex05-answer" data-mb-for="ch176-ex05">
+
+**176.5** 因 $A\preceq B$ 且两者正定，对每个 $s\ge0$，有 $A+sI\preceq B+sI$，由逆矩阵反序得 $(B+sI)^{-1}\preceq(A+sI)^{-1}$。所以
+$$
+(1+s)^{-1}I-(A+sI)^{-1}
+\preceq (1+s)^{-1}I-(B+sI)^{-1}.
+$$
+按 (176.6) 积分，得到 $\log A\preceq\log B$。对半正定差取迹非负，故 $\operatorname{tr}\log A\le\operatorname{tr}\log B$。由谱定义，$\operatorname{tr}\log A=\log\det A$，对 $B$ 同理，因此 $\log\det A\le\log\det B$。因指数函数递增，最终得 $\det A\le\det B$。这是行列式单调性的另一条证明路线。
+
+</div>
+
+## 第一百七十七章
+
+<div data-mb-solution="ch177-ex01-answer" data-mb-for="ch177-ex01">
+
+**177.1** $A,B$ 均对角，归一化 $B^{-1/2}AB^{-1/2}=\operatorname{diag}(2/1,6/3)=\operatorname{diag}(2,2)$。对平方函数，透视为 $B^{1/2}\operatorname{diag}(4,4)B^{1/2}=\operatorname{diag}(4,12)$，与逐项 $a_i^2/b_i$ 一致（$2^2/1=4,6^2/3=12$）。对逆函数，归一化谱的逆为 $\operatorname{diag}(1/2,1/2)$，透视为 $\operatorname{diag}(1/2,3/2)$，与逐项 $b_i^2/a_i$ 一致（$1^2/2=1/2,3^2/6=3/2$）。这验证了透视定义在可交换情形下确实恢复了标量比例形式。
+
+</div>
+
+<div data-mb-solution="ch177-ex02-answer" data-mb-for="ch177-ex02">
+
+**177.2** 对平方透视，一阶情形为 $\mathcal P_f(a,b)=a^2/b$。平均输入分别为 $(2+3)/2=5/2$、$(1+4)/2=5/2$，故左边透视值为 $(5/2)^2/(5/2)=5/2$。右边为两输入的透视值平均，
+$$
+\frac12\cdot\frac{2^2}{1}+\frac12\cdot\frac{3^2}{4}
+=2+\frac98=\frac{25}8.
+$$
+因为 $5/2=20/8<25/8$，符合联合凸性且严格不等。这个例子中两个变量同时变化，不能把它误写为固定一个公共分母后只比较分子的平方和。
+
+</div>
+
+<div data-mb-solution="ch177-ex03-answer" data-mb-for="ch177-ex03">
+
+**177.3** 因 $B^{-1}=\operatorname{diag}(1,1/2)$，有
+$$
+AB^{-1}A^*=\begin{pmatrix}1&2\end{pmatrix}
+\begin{pmatrix}1&0\\0&1/2\end{pmatrix}
+\begin{pmatrix}1\\2\end{pmatrix}
+=1+2=3.
+$$
+相应块矩阵为
+$$
+\begin{pmatrix}
+T&1&2\\1&1&0\\2&0&2
+\end{pmatrix}.
+$$
+其右下块正定，所以对该块作 Schur 补，整个块矩阵半正定当且仅当左上 Schur 补 $T-AB^{-1}A^*=T-3$ 非负，即 $T\ge3$。在 $T=3$ 时整体仍半正定，但 Schur 补为零，恰达到所需分式矩阵值。
+
+</div>
+
+<div data-mb-solution="ch177-ex04-answer" data-mb-for="ch177-ex04">
+
+**177.4** 由于 $B$ 正定，其逆平方根 $B^{-1/2}$ 存在且可逆。令 $C=AB^{-1/2}$，则
+$$
+AB^{-1}A^*=CC^*\succeq0
+$$
+（任意向量 $x$ 上的二次型为 $\|C^*x\|^2$）。而 $\ker(CC^*)=\ker C^*$，因为若 $CC^*x=0$，取内积得 $\|C^*x\|^2=0$，反向显然。因此 $\operatorname{rank}(CC^*)=\operatorname{rank}C^*=\operatorname{rank}C$。最后右乘可逆矩阵不改变秩，所以 $\operatorname{rank}C=\operatorname{rank}A$。合并即得两项结论。这里无需假定 $A$ 方阵或 Hermitian。
+
+</div>
+
+<div data-mb-solution="ch177-ex05-answer" data-mb-for="ch177-ex05">
+
+**177.5** 因 $(cB)^{1/2}=\sqrt c B^{1/2}$、$(cB)^{-1/2}=c^{-1/2}B^{-1/2}$，归一化矩阵保持不变：
+$$
+(cB)^{-1/2}(cA)(cB)^{-1/2}=B^{-1/2}AB^{-1/2}.
+$$
+代入定义得 $\mathcal P_f(cA,cB)=c\mathcal P_f(A,B)$。若透视联合凸，则对两组输入取权重 $1/2$，有平均输入的透视不超过两透视的平均。将两边乘2，再利用正齐次性，得到
+$$
+\mathcal P_f(A_1+A_2,B_1+B_2)
+\preceq\mathcal P_f(A_1,B_1)+\mathcal P_f(A_2,B_2).
+$$
+只要这些输入属于透视定义域（联合凸的前提保证平均输入合法，再由共同正尺度变换保持归一化谱），就得到次可加性。
+
+</div>
+
+## 第一百七十八章
+
+<div data-mb-solution="ch178-ex01-answer" data-mb-for="ch178-ex01">
+
+**178.1** 两组输入的对应平均分别为 $(1+9)/2=5$ 与 $(9+1)/2=5$。对于标量，$a\#_{1/2}b=\sqrt{ab}$，故式 (178.1) 左端为 $\sqrt{5\cdot5}=5$。右端为
+$$
+\frac12\sqrt{1\cdot9}+\frac12\sqrt{9\cdot1}
+=\frac32+\frac32=3.
+$$
+所以 $5>3$，联合凹性在该例严格成立。分别对两组数据求几何平均时，先组合的两尺度差异很大；将两组互补输入先平均则得到相等的尺度5，因而取得了更大的几何平均值。
+
+</div>
+
+<div data-mb-solution="ch178-ex02-answer" data-mb-for="ch178-ex02">
+
+**178.2** 由 $S^*AS=1$、$S^*BS=(1+9)/2=5$，左端为两标量几何平均 $\sqrt5$。而 $A=I_2$，所以 $A\#_{1/2}B=B^{1/2}=\operatorname{diag}(1,3)$，压缩得到
+$$
+S^*(A\#_{1/2}B)S=(1+3)/2=2.
+$$
+因为 $\sqrt5>2$，所以符合 (178.2)，而且严格。这里 $S$ 是从一维到二维的等距嵌入而非方阵，压缩方向同时含有两个不同的 $B$ 特征值，故几何平均与压缩并不交换。相比之下，若 $S$ 方阵可逆，则由合同等变性两边相等。
+
+</div>
+
+<div data-mb-solution="ch178-ex03-answer" data-mb-for="ch178-ex03">
+
+**178.3** 利用 $(cA)^{1/2}=\sqrt c A^{1/2}$ 和 $(cA)^{-1/2}=c^{-1/2}A^{-1/2}$，有
+$$
+(cA)^{-1/2}(cB)(cA)^{-1/2}=A^{-1/2}BA^{-1/2}.
+$$
+代入加权几何平均定义，左右平方根各引入因子 $\sqrt c$，故 $(cA)\#_t(cB)=c(A\#_t B)$。再令定理178.1 中的混合权重 $\theta=1/2$，对两边乘正数2并使用正齐次性，得到
+$$
+(A_1+A_2)\#_t(B_1+B_2)
+\succeq A_1\#_tB_1+A_2\#_t B_2.
+$$
+这就是联合超可加性。
+
+</div>
+
+<div data-mb-solution="ch178-ex04-answer" data-mb-for="ch178-ex04">
+
+**178.4** 由 $S_1,S_2$ 为两个标准坐标向量，$\Phi(T)=e_1^*Te_1+e_2^*Te_2=\operatorname{tr}T$，且 $\sum_jS_j^*S_j=2>0$，满足定理178.3的假设。对给定 $A,B$，有 $\Phi(A)=\Phi(B)=5$，故左端几何平均为5。由于 $A,B$ 对角可交换，
+$$
+A\#_{1/2}B=\operatorname{diag}(\sqrt{1\cdot4},\sqrt{4\cdot1})=\operatorname{diag}(2,2),
+$$
+所以右端 $\Phi(A\#_{1/2}B)=2+2=4$。比较得 $5>4$，正是 (178.3) 在迹映射这一特殊正线性映射上的严格情形。
+
+</div>
+
+<div data-mb-solution="ch178-ex05-answer" data-mb-for="ch178-ex05">
+
+**178.5** 对固定 $x$ 与任意分拆 $y+z=x$，该分拆在平均输入 $(A,B)=(\theta A_1+(1-\theta)A_2,\theta B_1+(1-\theta)B_2)$ 上的目标值等于在两组原输入上目标值的加权和，因此不小于
+$$
+\theta x^*H_t(A_1,B_1)x+(1-\theta)x^*H_t(A_2,B_2)x.
+$$
+再对全部分拆取最小，即得到联合凹性二次型不等式。对指定标量例，平均输入均为 $5/2$，故左端调和平均为 $5/2$。每组原输入的调和平均均为 $((1/2)/1+(1/2)/4)^{-1}=8/5$，故右端为 $8/5$。有 $5/2>8/5$，联合凹性在该例严格成立。
+
+</div>
+
+## 第一百七十九章
+
+<div data-mb-solution="ch179-ex01-answer" data-mb-for="ch179-ex01">
+
+**179.1** 对给定首一二次多项式，按定义
+$$
+C=\begin{pmatrix}0&1\\-5&-2\end{pmatrix},\qquad
+L(z)=zI-C=\begin{pmatrix}z&-1\\5&z+2\end{pmatrix}.
+$$
+行列式为 $z^2+2z+5=(z+1)^2+4$，两根为 $\lambda_\pm=-1\pm2i$。对每根取 $u_\pm=(1,\lambda_\pm)^{\mathsf T}$，则 $Cu_\pm=(\lambda_\pm,-5-2\lambda_\pm)^{\mathsf T}$。由于 $\lambda_\pm^2=-5-2\lambda_\pm$，该向量恰为 $\lambda_\pm u_\pm$。两个特征值不同，因此两向量非零且线性独立，分别张成一维特征空间。
+
+</div>
+
+<div data-mb-solution="ch179-ex02-answer" data-mb-for="ch179-ex02">
+
+**179.2** 系数矩阵为 $A_0=\operatorname{diag}(-1,2)$、$A_1=\operatorname{diag}(0,1)$、$A_2=\operatorname{diag}(1,0)$。因此
+$$
+L(z)=\begin{pmatrix}
+zI_2&-I_2\\
+\operatorname{diag}(-1,2)&\operatorname{diag}(z,1)
+\end{pmatrix}.
+$$
+定理179.1保证其行列式为 $(z^2-1)(z+2)$；也可按坐标分成两个二阶束并直接计算。有限根为 $1,-1,-2$，彼此不同且均为单重。因 $A_2$ 奇异，普通伴随矩阵公式需要的 $A_2^{-1}$ 不存在，故应保留四阶一次矩阵束，而不能把无穷远部分误认为普通有限特征值。
+
+</div>
+
+<div data-mb-solution="ch179-ex03-answer" data-mb-for="ch179-ex03">
+
+**179.3** 在 $d=3$ 时，输入变换为 $u_0=x$、$u_1=zx+y_1$、$u_2=z^2x+zy_1+y_2$。最后分量为
+$$
+\begin{aligned}
+&A_0u_0+A_1u_1+(A_2+zA_3)u_2\\
+&=P(z)x+(A_1+zA_2+z^2 A_3)y_1+(A_2+zA_3)y_2 .
+\end{aligned}
+$$
+所以 $B_1=A_1+zA_2+z^2 A_3$、$B_2=A_2+zA_3$。前两个输出分量分别为 $-y_1,-y_2$，在最后分量上分别加 $B_1$ 乘第一输出、$B_2$ 乘第二输出即可消去两项。该输出操作的逆通过减去相同的组合给出，因此是有多项式逆的变换。
+
+</div>
+
+<div data-mb-solution="ch179-ex04-answer" data-mb-for="ch179-ex04">
+
+**179.4** 行列式为 $z^2(z^2-1)$，所以0的代数重数是2。$P(0)=\operatorname{diag}(0,-1)$，核由第一坐标向量 $e_1$ 张成，几何重数是1。最高次系数 $A_2=I_2$ 可逆，故存在普通伴随矩阵；由式 (179.2) 的递推，0的右特征向量只能是 $(x,0)$，其中 $x\in\ker P(0)$。因而相应特征空间为 $\operatorname{span}\{(1,0,0,0)^{\mathsf T}\}$。代数重数大于几何重数说明伴随矩阵在这一特征值处不能仅由一阶 Jordan 块组成。
+
+</div>
+
+<div data-mb-solution="ch179-ex05-answer" data-mb-for="ch179-ex05">
+
+**179.5** 增加阶数并添加一个零系数不会改变任何参数处的 $P(z)$ 本身。因此每个 $\lambda$ 的核 $\ker P(\lambda)$ 保持原状，$\det P(z)$ 作为多项式也不变，故有限特征值与各重数不变。旧束在 $nd$ 维空间中作用，新束尺寸则增加到 $n(d+1)$。在有限参数 $\lambda$ 处，新提升向量由旧提升向量 $(x,\lambda x,\ldots,\lambda^{d-1}x)$ 附加一个分量 $\lambda^d x$ 获得，所以相应特征空间仍同构。尺寸增加却不增加有限代数重数，新增的谱重数来自无穷远而非有限参数。
+
+</div>
+
+## 第一百八十章
+
+<div data-mb-solution="ch180-ex01-answer" data-mb-for="ch180-ex01">
+
+**180.1** 在 $\lambda=2$ 的局部变量下，$P(2+h)=h^3$，局部指数为3。式 (180.4) 给出
+$$
+\nu_1=1,\quad \nu_2=2,\quad \nu_3=3,\quad \nu_4=3.
+$$
+对任意 $k\le3$，取截断向量 $x(h)=1$ 即满足 $h^3x=0\bmod h^k$，其首系数为1；若 $k\ge4$，则对首系数非零的 $x(h)$，乘积的 $h^3$ 系数仍非零，无法在模 $h^k$ 下消失。因此存在首系数非零的根链的最大长度恰为3。虽然当 $k>3$ 时截断核仍非零，但这些向量的首系数都为零。
+
+</div>
+
+<div data-mb-solution="ch180-ex02-answer" data-mb-for="ch180-ex02">
+
+**180.2** 两对角元 $h,h^2$ 的局部指数为1、2，且它们已满足整除顺序。对模 $h^k$ 的截断核，第一分量维数为 $\min(k,1)$，第二分量维数为 $\min(k,2)$，因此
+$$
+\nu_1=2,\qquad\nu_2=3,\qquad\nu_3=3.
+$$
+第一差分 $\nu_1-\nu_0=2$、$\nu_2-\nu_1=1$、$\nu_3-\nu_2=0$ 也表明有两个正的局部指数，其中恰一个达到2，没有达到3者。几何重数为 $P(0)$ 的核维数2；行列式为 $z^3$，故代数重数为3。
+
+</div>
+
+<div data-mb-solution="ch180-ex03-answer" data-mb-for="ch180-ex03">
+
+**180.3** 在 $\lambda=1$ 处，$P(1+h)=h^2$，故 $x(h)=1$ 确为模 $h^2$ 的根向量。由 (180.3)，提升后的截断向量为
+$$
+(1,1+h)^{\mathsf T}=v_0+h v_1,\quad
+v_0=(1,1)^{\mathsf T},\quad v_1=(0,1)^{\mathsf T}.
+$$
+伴随矩阵为 $C=\begin{pmatrix}0&1\\-1&2\end{pmatrix}$，故
+$$
+(C-I)v_0=0,\qquad
+(C-I)v_1=(1,1)^{\mathsf T}=v_0.
+$$
+这恰满足长度二 Jordan 链条件。它展示了根向量的局部多项式提升可以直接产生广义特征向量，而不必在原矩阵上误用普通 Jordan 公式。
+
+</div>
+
+<div data-mb-solution="ch180-ex04-answer" data-mb-for="ch180-ex04">
+
+**180.4** 由指定阶数2，倒序多项式为
+$$
+P^\sharp(w)=\operatorname{diag}(1+w^2,w^2).
+$$
+第一对角元在0处为单位，局部指数为0；第二对角元为 $w^2$，指数为2。因此无穷远代数重数为2、几何重数为1，与总阶数 $nd=4$ 减有限行列式次数2相符。倒序束在 $w=0$ 处的核由定理180.3取 $k=1$ 可知为 $(0,x)$ 的形式，其中 $x=(0,c)^{\mathsf T}$ 任意。所以普通无穷远特征空间在四维束空间内由 $(0,0,0,1)^{\mathsf T}$ 张成。
+
+</div>
+
+<div data-mb-solution="ch180-ex05-answer" data-mb-for="ch180-ex05">
+
+**180.5** 记旧倒序多项式为 $P^\sharp_d(w)$，则根据定义，新倒序多项式恰为 $wP^\sharp_d(w)$。若旧倒序多项式的 Smith 对角形为 $\operatorname{diag}(s_1,\ldots,s_n)$，用同样的多项式可逆变换作用于新倒序多项式，得到 $\operatorname{diag}(ws_1,\ldots,ws_n)$；原来的整除顺序保持，因此仍为 Smith 对角形。每个 $s_i$ 非零，其0处零点重数在乘 $w$ 后增加1，因此各指数 $a_i$ 都成为 $a_i+1$。代数重数为这些指数之和，新和为 $\sum_i a_i+n$，恰增加 $n$。新无穷远几何重数为 $n$，因为此时新最高次系数为零。
+
+</div>
+
+## 第一百八十一章
+
+<div data-mb-solution="ch181-ex01-answer" data-mb-for="ch181-ex01">
+
+**181.1** 乘开逆次序的指数，常数和一次项不变，二次项为 $\frac12B^2+BA+\frac12 A^2$。而精确指数的二次项为 $(A^2+AB+BA+B^2)/2$，相减得
+$$
+e^{hB}e^{hA}-e^{h(A+B)}
+=\frac{h^2}{2}(BA-AB)+O(|h|^3)
+=-\frac{h^2}{2}[A,B]+O(|h|^3).
+$$
+原次序的最低阶误差为 $h^2[A,B]/2$，因此当交换子非零时，改变次序将其符号翻转。如果交换子为零，两顺序都精确，不需要考虑三阶项。这是两种次序误差方向不同的代数原因。
+
+</div>
+
+<div data-mb-solution="ch181-ex02-answer" data-mb-for="ch181-ex02">
+
+**181.2** 将右边按次序展开：
+$$
+\begin{aligned}
+X^2(X-Y)+X(X-Y)Y+(X-Y)Y^2
+&=(X^3-X^2Y)+(X^2Y-XY^2)\\
+&\quad +(XY^2-Y^3)\\
+&=X^3-Y^3.
+\end{aligned}
+$$
+抵消的矩阵乘积保持了原来的顺序，所以无需 $XY=YX$。用三角不等式与次乘性，可得
+$$
+\|X^3-Y^3\|
+\le(\|X\|^2+\|X\|\|Y\|+\|Y\|^2)\|X-Y\|.
+$$
+若 $K=\max(\|X\|,\|Y\|)$，进一步得到 $3K^2\|X-Y\|$ 的上界。这样给出的控制适用于任意同阶方阵。
+
+</div>
+
+<div data-mb-solution="ch181-ex03-answer" data-mb-for="ch181-ex03">
+
+**181.3** 在给定区间内，$|t|M\le1$，故 $t^2M^2e^{|t|M}\le e$。式 (181.6) 保证误差不超过 $e/m$，因此只需
+$$
+m\ge\lceil100e\rceil=272.
+$$
+如果希望只用简单的整数上界，由 $e<3$ 也可取 $m=300$。这里计算的是严格适用于所有满足假设的矩阵和全参数区间的一个充分条件，并非声称272是实际达到误差阈值的最小步数。
+
+</div>
+
+<div data-mb-solution="ch181-ex04-answer" data-mb-for="ch181-ex04">
+
+**181.4** 由已给的精确形式，$P(h)$ 不含三次项，而 $\sinh h=h+h^3/6+O(|h|^5)$，$\cosh h=1+h^2/2+O(|h|^4)$。因此
+$$
+P(h)-E(h)
+=\frac{h^2}{2}\operatorname{diag}(1,-1)-\frac{h^3}{6}(A+B)+O(|h|^4).
+$$
+所以所求三次系数为 $-(A+B)/6$。又 $AB=E_{11},BA=E_{22}$，交换子为 $\operatorname{diag}(1,-1)$，这说明二次项确实等于通用公式 (181.1) 给出的 $[A,B]/2$ 乘上 $h^2$。
+
+</div>
+
+<div data-mb-solution="ch181-ex05-answer" data-mb-for="ch181-ex05">
+
+**181.5** 令 $F(h)=e^{hA}e^{hB}-e^{h(A+B)}$。式 (181.1) 及其余项界给
+$$
+\lim_{h\to0,\ h\ne0}\frac{F(h)}{h^2}=\frac12[A,B]
+$$
+（在矩阵范数意义下）。由假设，对于每个非零的 $h_r$，$F(h_r)/h_r^2=0$。由于 $h_r\to0$，这列零矩阵的极限同时必须为 $[A,B]/2$，故 $AB-BA=0$。由第45章，交换性又推出对所有 $h$ 都取等。因此仅沿着积聚到0的一列精确参数，也足以推出两矩阵交换。
+
+</div>
+
+## 第一百八十二章
+
+<div data-mb-solution="ch182-ex01-answer" data-mb-for="ch182-ex01">
+
+**182.1** 若 $AB=BA$，则任意实数倍的 $A,B$ 同样交换，由矩阵指数加法律可得 $e^{hA/2}e^{hB}=e^{h(A/2+B)}$。由于 $A/2+B$ 与 $A/2$ 仍交换，第二次应用加法律给
+$$
+S(h)=e^{h(A/2+B)}e^{hA/2}=e^{h(A+B)}=E(h).
+$$
+此式对每个实数 $h$ 成立，而非仅在零附近成立。由指数的同矩阵乘法性质，后续无论分裂多少步也都恰得到精确结果。非交换情形才需要控制局部误差并进行极限。
+
+</div>
+
+<div data-mb-solution="ch182-ex02-answer" data-mb-for="ch182-ex02">
+
+**182.2** 两因子均为平方零矩阵，因此
+$$
+\begin{aligned}
+S(h)&=(I+hA/2)(I+hB)(I+hA/2)\\
+&=I+h(A+B)+\frac{h^2}{2}(AB+BA)+\frac{h^3}{4}ABA.
+\end{aligned}
+$$
+此处 $AB+BA=I$、$ABA=A$，所以
+$$
+S(h)=\begin{pmatrix}1+h^2/2&h+h^3/4\\h&1+h^2/2\end{pmatrix}.
+$$
+精确矩阵 $E(h)=\cosh(h)I+\sinh(h)(A+B)$。因而三次差系数为 $A/4-(A+B)/6=A/12-B/6$，常数、一次、二次项均相消。四次及更高项组成局部余项。
+
+</div>
+
+<div data-mb-solution="ch182-ex03-answer" data-mb-for="ch182-ex03">
+
+**182.3** 记 $D=[A,B]=\operatorname{diag}(1,-1)$。由于 $AD=-A,DA=A$，所以 $[A,D]=-2A$；同理由 $BD=B,DB=-B$ 可得 $[B,D]=2B$。代入式 (182.2)，三次差系数为
+$$
+-\frac1{24}(-2A)-\frac1{12}(2B)=\frac1{12}A-\frac16 B,
+$$
+与上一题的直接矩阵乘法相同。该矩阵非零，故当 $h$ 非零且足够接近0时，对称分裂与精确指数的差非零；对称安排只保证二次项相消，并不在一般非交换输入上产生恒等公式。
+
+</div>
+
+<div data-mb-solution="ch182-ex04-answer" data-mb-for="ch182-ex04">
+
+**182.4** 在假设下 $|t|M\le1$，于是 (182.4) 给出误差上界 $e/(3m^2)$。要保证它不超过 $1/100$，可取
+$$
+m\ge\left\lceil\sqrt{\frac{100e}{3}}\right\rceil=10.
+$$
+也可以用 $e<3$ 直接确认 $m=10$ 足够。习题181.3从一阶全局误差界得到272步作为充分条件；这里二阶全局误差上界显著减少了所需步数。但二者每步的指数因子数不同，且均是适用于整个规定输入范围的充分估计，不是具体矩阵情况下的实测最小步数或完整计算代价比较。
+
+</div>
+
+<div data-mb-solution="ch182-ex05-answer" data-mb-for="ch182-ex05">
+
+**182.5** 任意反 Hermitian 矩阵 $H$ 满足 $(e^{hH})^*=e^{hH^*}=e^{-hH}$，当 $h$ 实数时成立。因此 $(e^{hH})^*e^{hH}=I$，即指数为酉矩阵。酉矩阵的乘积与正整数幂仍酉，所以 $P(h)^m,S(h)^m$ 都精确保持 Euclidean 范数。不过酉矩阵之间未必相等。例如取 $A=iE_{11}$、$B=E_{12}-E_{21}$，它们反 Hermitian 且 $[A,B]=i(E_{12}+E_{21})\ne0$，故由 (181.1)，$P(h)$ 在充分小的非零 $h$ 处不等于 $E(h)$；并且 $[A,[A,B]]=-(E_{12}-E_{21})$、$[B,[A,B]]=2i(E_{11}-E_{22})$，使 (182.2) 的三次系数非零，所以 $S(h)$ 也不等于 $E(h)$。结构保持与近似误差大小是不同的性质。
+
+</div>
+
+## 第一百八十三章
+
+<div data-mb-solution="ch183-ex01-answer" data-mb-for="ch183-ex01">
+
+**183.1** 伪逆为 $B^+=\operatorname{diag}(1/2,0)$，故 $C_0=\operatorname{diag}(1/2,0)$。比较 $AA^*=\operatorname{diag}(1,0)$ 与 $\lambda BB^*=\operatorname{diag}(4\lambda,0)$，半正定序等价于 $1\le4\lambda$，即最优常数为 $1/4=\|C_0\|_2^2$。而 $BC=A$ 要求 $C$ 第一行等于 $(1/2,0)$，第二行不受约束，因此全体解为
+$$
+C=\begin{pmatrix}1/2&0\\a&b\end{pmatrix},\quad a,b\in\mathbb C.
+$$
+其中 $C_0$ 对应 $a=b=0$，其像落在 $\ker B$ 的正交补内，且谱范数在全体解中最小。
+
+</div>
+
+<div data-mb-solution="ch183-ex02-answer" data-mb-for="ch183-ex02">
+
+**183.2** 取 $x=e_2=(0,1)^{\mathsf T}$，则 $B^*x=0$，但 $A^*x=1$，所以若有所需半正定序，就必须有 $1=\|A^*x\|_2^2\le\lambda\|B^*x\|_2^2=0$，矛盾。因此无任何有限非负 $\lambda$ 可行。另一方面，$\operatorname{im}B$ 仅为第一坐标轴，而 $A$ 的唯一列不在轴上，因子方程无解。也可直接注意因子只能是一个标量 $c$，而 $Bc=(c,0)^{\mathsf T}$ 的第二分量恒为0，不可能成为 $A$。
+
+</div>
+
+<div data-mb-solution="ch183-ex03-answer" data-mb-for="ch183-ex03">
+
+**183.3** 对 $x=(x_1,x_2)^{\mathsf T}\ne0$，式 (183.4) 的比值为
+$$
+\frac{|x_1|^2+4|x_2|^2}{9|x_1|^2+|x_2|^2}.
+$$
+分子总是不超过分母的4倍，因为二者之差（四倍分母减分子）为 $35|x_1|^2\ge0$。若取 $x=e_2$，比值恰为4，因此最优常数为4。作为核对，因 $B$ 可逆，$C_0=B^{-1}A=\operatorname{diag}(1/3,2)$，其谱范数平方确为4，与定理183.1一致。
+
+</div>
+
+<div data-mb-solution="ch183-ex04-answer" data-mb-for="ch183-ex04">
+
+**183.4** 解须为 $C=\begin{pmatrix}1&0\\a&b\end{pmatrix}$。由定理183.1，最小谱范数为 $\|C_0\|_2=1$。若该范数取得，则 $\|Ce_1\|_2^2=1+|a|^2\le1$，故 $a=0$；这时 $C$ 对角，谱范数为 $\max(1,|b|)$，所以还必须 $|b|\le1$。反之这些条件显然充分，因此全部谱范数最小解为 $\operatorname{diag}(1,b)$、$|b|\le1$。其 Frobenius 范数平方为 $1+|b|^2$，仅在 $b=0$ 时最小，正好对应 $B^+A$。
+
+</div>
+
+<div data-mb-solution="ch183-ex05-answer" data-mb-for="ch183-ex05">
+
+**183.5** 若 $C$ 为解，由 $BC=A$ 可得 $B^+BC=B^+A=C_0$。而 $B^+B$ 是到 $(\ker B)^\perp$ 的正交投影；若 $\operatorname{im}C$ 包含在此正交补内，则该投影对 $C$ 的每一列都不改变，所以 $C_0=B^+BC=C$。另一方面 $C_0$ 已满足所需像条件，因而存在且唯一。若 $B=0$，值域包含给 $A=0$，并且 $(\ker B)^\perp=\{0\}$，所以所述像条件只允许 $C=0=B^+A$，唯一性仍成立。
+
+</div>
+
+## 第一百八十四章
+
+<div data-mb-solution="ch184-ex01-answer" data-mb-for="ch184-ex01">
+
+**184.1** 主块均为正实数，因此归一化交叉因子为 $K_0=z/(2\cdot3)=z/6$，其范数为 $|z|/6$。由定理184.1，半正定当且仅当 $|z|\le6$；由定理184.2的满秩情形或二阶 Schur 补，严格正定当且仅当 $|z|<6$。另一直接计算为
+$$
+\det H=36-|z|^2.
+$$
+当 $|z|=6$ 时，矩阵半正定且秩为1；若 $|z|>6$，行列式为负，两实特征值异号，显然不是半正定矩阵。
+
+</div>
+
+<div data-mb-solution="ch184-ex02-answer" data-mb-for="ch184-ex02">
+
+**184.2** 取 $u=v=e_2$，则 $u^*Au=0,v^*Dv=1$，但 $u^*Xv=1$，所以 (184.2) 的左端为1，右端为0。交叉界失败即说明 $H$ 不半正定。直接取整体向量 $(u,-v)$，其二次型值为 $0+1-2=-1$，也给出了负方向。相应的值域障碍是 $\operatorname{im}X=\operatorname{span}\{e_2\}$ 并非包含于 $\operatorname{im}A=\operatorname{span}\{e_1\}$，因此无法将 $X$ 写成 $A^{1/2}KD^{1/2}$。
+
+</div>
+
+<div data-mb-solution="ch184-ex03-answer" data-mb-for="ch184-ex03">
+
+**184.3** 两伪平方根分别为 $A^{+1/2}=\operatorname{diag}(1/2,0)$、$D^{+1/2}=\operatorname{diag}(1/3,1)$，所以
+$$
+K_0=\operatorname{diag}((1/2)\cdot6\cdot(1/3),0)=\operatorname{diag}(1,0).
+$$
+验证 $A^{1/2}K_0D^{1/2}=\operatorname{diag}(6,0)=X$ 且 $\|K_0\|_2=1$，因而块矩阵半正定。主块秩分别为1、2，$K_0$ 只有一个奇异值等于1，故定理184.2给 $\operatorname{rank}H=1+2-1=2$。也可以按坐标重新排列，得到 $\begin{pmatrix}4&6\\6&9\end{pmatrix}$ 和 $\begin{pmatrix}0&0\\0&1\end{pmatrix}$ 两个秩为1的块。
+
+</div>
+
+<div data-mb-solution="ch184-ex04-answer" data-mb-for="ch184-ex04">
+
+**184.4** 因两个主块是单位矩阵，归一化因子即 $K$，且其谱范数为1，所以 $H\succeq0$。其主块秩分别为2、3，奇异值1的重数为1，故
+$$
+\operatorname{rank}H=2+3-1=4,\qquad\dim\ker H=5-4=1.
+$$
+若将第二个奇异值从 $1/2$ 改成1，那么因子仍为收缩，块矩阵仍然半正定，但是现在奇异值1的重数变为2，所以秩变为3，零空间维数变为2。缺少的方向数由奇异值达到1的个数精确决定。
+
+</div>
+
+<div data-mb-solution="ch184-ex05-answer" data-mb-for="ch184-ex05">
+
+**184.5** 对任意 $u,v$，块二次型为 $(u+v)^*A(u+v)\ge0$，故半正定。由于 $A\succ0$ 且 $K_0=A^{-1/2}AA^{-1/2}=I_2$，有两个归一化奇异值等于1，所以秩为 $2+2-2=2$。谱范数左边为 $\|X\|_2=2$，右边 $\sqrt{\|A\|_2\|D\|_2}=\sqrt{2\cdot2}=2$。核范数左边为 $2+1=3$，右边 $\sqrt{\operatorname{tr}A\operatorname{tr}D}=\sqrt{3\cdot3}=3$。两个尺度估计均取等，说明一般常数1不能再统一缩小。
+
+</div>
+
+## 第一百八十五章
+
+<div data-mb-solution="ch185-ex01-answer" data-mb-for="ch185-ex01">
+
+**185.1** 当 $T\succeq0$ 时，全部特征值非负，故 $\operatorname{tr}T/n\ge0$；另外 $\Phi(I_n)=n/n=1$，所以映射正且保单位。对任意 Hermitian $T$，定理185.1对平方函数给出
+$$
+\left(\frac{\operatorname{tr}T}{n}\right)^2
+\le\frac{\operatorname{tr}(T^2)}{n},
+$$
+也即 $(\operatorname{tr}T)^2\le n\operatorname{tr}(T^2)$。用 $T$ 的实特征值 $t_1,\ldots,t_n$ 表示，正是 $(\sum_i t_i)^2\le n\sum_i t_i^2$ 的标量 Cauchy–Schwarz 不等式。Hermitian 假设在此保证两边均为实数且平方的谱表达成立。
+
+</div>
+
+<div data-mb-solution="ch185-ex02-answer" data-mb-for="ch185-ex02">
+
+**185.2** 由于 $v$ 是单位向量，压缩正且保单位。计算得 $\Phi(T)=5/2$、$\Phi(T^2)=(1+16)/2=17/2$，于是平方 Jensen 的两边分别为 $25/4$、$17/2$，满足 $25/4<17/2$。又 $\Phi(T^{-1})=(1+1/4)/2=5/8$，而 $\Phi(T)^{-1}=2/5$，故
+$$
+\frac25<\frac58.
+$$
+两不等式均严格。这说明在压缩下先施加谱函数与先取压缩再施加谱函数通常不是同一个结果；压缩 Jensen 给的是序关系，而不是函数与压缩的交换恒等式。
+
+</div>
+
+<div data-mb-solution="ch185-ex03-answer" data-mb-for="ch185-ex03">
+
+**185.3** 令 $c=\|T\|_2$。由 $T$ Hermitian，可知它的实谱范围包含于 $[-c,c]$，等价于 $-cI_n\preceq T\preceq cI_n$。由于 $\Phi$ 正且保单位，作用后得到
+$$
+-cI_m\preceq\Phi(T)\preceq cI_m.
+$$
+又 $\Phi(T)$ 为 Hermitian，所以它的谱范数是特征值绝对值的最大值。上述区间包含直接给出 $\|\Phi(T)\|_2\le c=\|T\|_2$。特别 $c=0$ 时 $T=0$，线性性保证输出也为零。该证明直接依赖 Hermitian 谱区间，并未假定映射是酉共轭。
+
+</div>
+
+<div data-mb-solution="ch185-ex04-answer" data-mb-for="ch185-ex04">
+
+**185.4** 因 $X=E_{12}$，$X^*X=E_{22}$，转置后仍等于 $E_{22}$。另一方面 $\Phi(X)=E_{21}$，所以 $\Phi(X)^*\Phi(X)=E_{12}E_{21}=E_{11}$，二者之差为
+$$
+\Phi(X^*X)-\Phi(X)^*\Phi(X)=\operatorname{diag}(-1,1).
+$$
+该矩阵不半正定，故非 Hermitian 输入的平方范数不等式失败。但此例中 $X^*\ne X$，并不满足 (185.4) 关于 Hermitian 输入的前提。实际上对 Hermitian $T$，$(T^{\mathsf T})^2=(T^2)^{\mathsf T}$，所以转置在 Kadison 的平方不等式中总是取等。
+
+</div>
+
+<div data-mb-solution="ch185-ex05-answer" data-mb-for="ch185-ex05">
+
+**185.5** 迹映射是正映射，$\Phi(I_2)=2>0$，满足命题185.2。给定 $A,B$ 可交换且对角，$\Phi(A)=\Phi(B)=10$，因此左端标量几何平均为10。原矩阵的几何平均为
+$$
+A\#_{1/2}B=\operatorname{diag}(\sqrt{1\cdot9},\sqrt{9\cdot1})=3I_2.
+$$
+取迹得到右端6。故 $10>6$，严格不等式成立。值得注意的是原迹映射不保单位，必须使用185.4中的重新归一化步骤，而不是直接将185.3不加改动地用于原映射。
+
+</div>
+
+## 第一百八十六章
+
+<div data-mb-solution="ch186-ex01-answer" data-mb-for="ch186-ex01">
+
+**186.1** Choi 矩阵为张量交换矩阵，在指定基上表示为
+$$
+C_\tau=\begin{pmatrix}
+1&0&0&0\\0&0&1&0\\0&1&0&0\\0&0&0&1
+\end{pmatrix}.
+$$
+第一、第四标准基向量分别为特征值1的特征向量；中间两个坐标的对称和也为特征值1，反对称差为特征值 $-1$。这四个特征向量独立，所以特征值1的重数为3，特征值 $-1$ 的重数为1。因有负特征值，Choi 矩阵不半正定，转置映射不是完全正。其正性与保单位性并不改变这一判断。
+
+</div>
+
+<div data-mb-solution="ch186-ex02-answer" data-mb-for="ch186-ex02">
+
+**186.2** 由于 $\Phi(E_{ij})=\delta_{ij}$ 是标量，Choi 矩阵为 $C_\Phi=I_n$，秩为 $n$。所以映射完全正，最小项数为 $n$。取 $K_i=e_i^*$（$1\times n$ 行向量），则
+$$
+\Phi(T)=\sum_{i=1}^n e_i^*Te_i=\operatorname{tr}T
+$$
+给出这样的最短表示。$\Phi(I_n)=n$，故在 $n=1$ 时保单位而 $n>1$ 时不保单位；输出为一阶矩阵，其迹就是该标量，故对所有 $T$ 都保迹。这也与 $\sum_iK_i^*K_i=I_n$ 的判据一致。
+
+</div>
+
+<div data-mb-solution="ch186-ex03-answer" data-mb-for="ch186-ex03">
+
+**186.3** 因 $K=(1,0)$，有 $\Phi(E_{11})=1$，其他三个矩阵单位的像均为0。故标量块组成的 Choi 矩阵为
+$$
+C_\Phi=\begin{pmatrix}1&0\\0&0\end{pmatrix}.
+$$
+它半正定且秩为1。定理186.1保证映射完全正，推论186.2给最小合同项数1；题面已经展示这样的一项表达式。另可核对 $KK^*=1$，因此映射保单位，但 $K^*K=E_{11}\ne I_2$，所以它并不保迹。
+
+</div>
+
+<div data-mb-solution="ch186-ex04-answer" data-mb-for="ch186-ex04">
+
+**186.4** 映射保留 $E_{11},E_{22}$，并将 $E_{12},E_{21}$ 送为零。因此
+$$
+C_\Phi=E_{11}\otimes E_{11}+E_{22}\otimes E_{22},
+$$
+在标准张量基上是 $\operatorname{diag}(1,0,0,1)$，秩为2。可取 $K_1=E_{11},K_2=E_{22}$，则 $\Phi(T)=K_1TK_1^*+K_2TK_2^*$，恰为两项的最短表示。因为 $\sum_i K_iK_i^*=\sum_iK_i^*K_i=E_{11}+E_{22}=I_2$，映射同时保单位、保迹。
+
+</div>
+
+<div data-mb-solution="ch186-ex05-answer" data-mb-for="ch186-ex05">
+
+**186.5** 首先 $\Phi(X)=\operatorname{diag}(1,4)$，所以 $\Phi(X)^*\Phi(X)=\operatorname{diag}(1,16)$。另有
+$$
+X^*X=\begin{pmatrix}10&14\\14&20\end{pmatrix},
+\qquad\Phi(X^*X)=\operatorname{diag}(10,20).
+$$
+差为 $\operatorname{diag}(9,4)\succeq0$，严格验证 (186.3)。此处 $X$ 非 Hermitian 并不会产生问题，因为上一题已证明该映射有完全正的合同和表示且保单位，故满足 (186.3) 所需的2-正性。这不同于仅仅正且保单位时对 Hermitian 输入成立的 Kadison 不等式。
+
+</div>
+
+## 第一百八十七章
+
+<div data-mb-solution="ch187-ex01-answer" data-mb-for="ch187-ex01">
+
+**187.1** 因 $p\ne0$，秩至少为1。行列式等于 $ps-qr$，故恰有秩一当且仅当 $ps-qr=0$，即 $s=rq/p$。所以局部参数映射为
+$$
+(p,q,r)\longmapsto\begin{pmatrix}p&q\\r&rq/p\end{pmatrix}
+\qquad(p\ne0).
+$$
+其逆是读取前三个矩阵元素，两向均光滑，因为分母 $p$ 非零。自由实参数共有三个，故实维数为3，与定理187.1给出的 $1(2+2-1)=3$ 相符。这里作为元素记号的 $r$ 与固定秩数值1并无混淆；它可以取任意实数，而右下元素则被精确确定。
+
+</div>
+
+<div data-mb-solution="ch187-ex02-answer" data-mb-for="ch187-ex02">
+
+**187.2** 由定理187.1，独立的域值参数个数为
+$$
+r(m+n-r)=2(4+3-2)=10.
+$$
+具体左上可逆块为 $2\times2$、右上块为 $2\times1$、左下块为 $2\times2$，分别贡献4、2、4个参数；右下块 $2\times1$ 的元素由其他块通过 $RP^{-1}Q$ 确定，所以没有额外自由度。实数情形维数为10；复数情形每个复参数对应两个实参数，故实维数为20（复维数10）。这些计数适用于每个秩恰为2的矩阵附近。
+
+</div>
+
+<div data-mb-solution="ch187-ex03-answer" data-mb-for="ch187-ex03">
+
+**187.3** $A$ 的行列空间都由 $e_1$ 张成，故 $P_c=P_r=\operatorname{diag}(1,0)$。式 (187.5) 要求 $(I-P_c)H(I-P_r)=0$，即 $H_{22}=0$。例如取
+$$
+H=\begin{pmatrix}0&1\\1&0\end{pmatrix},
+$$
+其右下元素为零，因此是切向速度，但行列式为 $-1$，秩为2。可用实际曲线 $A(t)=\begin{pmatrix}2&t\\t&t^2/2\end{pmatrix}$ 验证：右下块按 (187.3) 确定，行列式恒0且左上元素非零，故恒为秩一；在零处的导数正是 $H$。切向速度本身完全可能比基点秩更高。
+
+</div>
+
+<div data-mb-solution="ch187-ex04-answer" data-mb-for="ch187-ex04">
+
+**187.4** 基点块为 $P=1,Q=2,R=3,S=6$，由于 $P^{-1}=1$，式 (187.4) 给
+$$
+\dot S=2\dot R-6\dot P+3\dot Q.
+$$
+取 $\dot P=1,\dot Q=\dot R=0$，则 $\dot S=-6$，所以 $H=\operatorname{diag}(1,-6)$ 为相应切向速度。确实可构造曲线
+$$
+A(t)=\begin{pmatrix}1+t&2\\3&6/(1+t)\end{pmatrix}
+$$
+（$t$ 充分小）。其行列式恒为0、左上元素非零，因此秩恒为1；右下元素在0的导数是 $-6$，与刚才的速度公式相同。
+
+</div>
+
+<div data-mb-solution="ch187-ex05-answer" data-mb-for="ch187-ex05">
+
+**187.5** 令 $A(t)=(I_m+tL)A(I_n+tM)$。在 $t=0$ 的邻域内，由行列式连续且两个乘子在0处均为单位矩阵，左右乘子都可逆，所以 $A(t)$ 的秩始终等于 $\operatorname{rank}A=r$。求导得
+$$
+A'(0)=LA+AM.
+$$
+所以此矩阵是固定秩集合的切向速度。也可直接检验基无关条件：$A(I_n-P_r)=0$，且 $(I_m-P_c)A=0$，因此 $(I_m-P_c)(LA+AM)(I_n-P_r)=0$，与定理187.2一致。若 $r=0$，速度就是零矩阵，曲线也恒为零，结论仍成立。
+
+</div>
+
+## 第一百八十八章
+
+<div data-mb-solution="ch188-ex01-answer" data-mb-for="ch188-ex01">
+
+**188.1** 基点实际秩为1，且 $P_c=P_r=\operatorname{diag}(1,0,0)$。按定理188.1，速度 $H$ 合法当且仅当它的右下 $2\times2$ 块的秩不超过 $2-1=1$。取
+$$
+H_1=\operatorname{diag}(0,1,0),\qquad
+H_2=\operatorname{diag}(0,0,1).
+$$
+二者的右下块均为秩一，所以各自合法；但 $H_1+H_2=\operatorname{diag}(0,1,1)$ 的右下块为 $I_2$，秩为2，故不合法。这直接证明在这一实际秩低于上界的点，切锥并非线性子空间。
+
+</div>
+
+<div data-mb-solution="ch188-ex02-answer" data-mb-for="ch188-ex02">
+
+**188.2** 本例 $\Sigma=1$、$H_{11}=H_{22}=0$、$H_{12}=H_{21}=1$。所以 $P(t)=1$，式 (188.3) 变为
+$$
+A(t)=\begin{pmatrix}1&t\\t&t^2\end{pmatrix}.
+$$
+行列式 $t^2-t^2=0$，而左上元素恒为1保证秩至少一，因此秩恰为1对所有实 $t$ 成立。又
+$$
+\frac{A(t)-A}{t}=\begin{pmatrix}0&1\\1&t\end{pmatrix}\to H
+$$
+当 $t\to0$ 且 $t\ne0$，故速度恰为给定矩阵。与直线 $A+tH$ 相比，构造所需的右下二阶项正是用于维持秩一的修正。
+
+</div>
+
+<div data-mb-solution="ch188-ex03-answer" data-mb-for="ch188-ex03">
+
+**188.3** 两侧投影均为 $P_c=P_r=\operatorname{diag}(1,0)$，所以法向剩余只保留 $Z$ 的右下元素，
+$$
+(I-P_c)Z(I-P_r)=\begin{pmatrix}0&0\\0&4\end{pmatrix}.
+$$
+由式 (188.4)，切空间投影为 $\begin{pmatrix}1&2\\3&0\end{pmatrix}$，其余三项保留，右下项置零。投影与原矩阵的 Frobenius 距离为剩余矩阵的 Frobenius 范数4。由于切空间所有矩阵右下元素必为零，对任何其他候选，前三块只会产生额外的非负误差平方，所以此投影确为唯一最近点。
+
+</div>
+
+<div data-mb-solution="ch188-ex04-answer" data-mb-for="ch188-ex04">
+
+**188.4** 基点实际秩为1，允许秩上界为2，所以切锥要求右下块秩不超过1。$Z$ 的右下块为 $\operatorname{diag}(5,3)$，其奇异值为5、3；截断至秩一的一种最佳近似是 $\operatorname{diag}(5,0)$。其余块保持 $Z$ 的元素，得到
+$$
+H=\operatorname{diag}(2,5,0).
+$$
+此速度合法（右下块秩为1），而差 $Z-H=\operatorname{diag}(0,0,3)$ 的 Frobenius 范数为3。由 (188.5)，任何合法速度的平方误差至少为舍弃奇异值的平方 $3^2=9$，所以最小距离恰为3。
+
+</div>
+
+<div data-mb-solution="ch188-ex05-answer" data-mb-for="ch188-ex05">
+
+**188.5** 若 $r=\min(m,n)$，则所有 $m\times n$ 矩阵的秩都不超过 $r$，故 $\mathcal D_r$ 为整个矩阵空间。任意 $H$ 都可通过曲线 $A+tH$ 给出速度，所以切锥也是整个空间。由 (188.2) 需检验的右下块尺寸为 $(m-k)\times(n-k)$，其秩自动不超过
+$$
+\min(m-k,n-k)=\min(m,n)-k=r-k.
+$$
+所以块条件对所有 $H$ 自动成立，确与直接论证一致。即使 $A$ 已满行秩或满列秩而右下块为空，零块的秩为0，同样符合该关系。
+
+</div>
+
+## 第一百八十九章
+
+<div data-mb-solution="ch189-ex01-answer" data-mb-for="ch189-ex01">
+
+**189.1** 令 $x_i=a_i$、$y_j=b_j/T$，均为正数。因为 $m_{ij}=1$，缩放矩阵的元素为 $P_{ij}=a_i b_j/T$。逐行求和得
+$$
+\sum_jP_{ij}=\frac{a_i}{T}\sum_j b_j=a_i,
+$$
+逐列求和得 $\sum_iP_{ij}=(b_j/T)\sum_i a_i=b_j$，所以满足全部边际。定理189.2给出该缩放矩阵唯一，而正因子可以再作相反的共同尺度变换。例如将所有行因子除以 $\sqrt T$、列因子乘以 $\sqrt T$，即可得到另一组因子但同一个矩阵。
+
+</div>
+
+<div data-mb-solution="ch189-ex02-answer" data-mb-for="ch189-ex02">
+
+**189.2** 原矩阵每行、每列和均为5。所以取所有行因子为 $1/5$、所有列因子为1，便得到
+$$
+P=\begin{pmatrix}4/5&1/5\\1/5&4/5\end{pmatrix}.
+$$
+该矩阵显然双随机。由 (189.6)，左上元应为
+$$
+z=\frac{\sqrt{4\cdot4}}{\sqrt{4\cdot4}+\sqrt{1\cdot1}}=\frac45,
+$$
+与直接求得结果一致。由唯一性，不存在另一种正对角缩放产生不同的双随机矩阵。给出的行列因子还可以作共同尺度变换而不改变结果。
+
+</div>
+
+<div data-mb-solution="ch189-ex03-answer" data-mb-for="ch189-ex03">
+
+**189.3** 对二阶双随机矩阵，若左上元素为 $z$，则由行列和等于1，右上和左下均为 $1-z$，右下为 $z$。根据正缩放保持交叉比，
+$$
+\frac{z^2}{(1-z)^2}=\frac{1\cdot4}{2\cdot3}=\frac23.
+$$
+因所有元素严格为正，$0<z<1$，所以取正平方根并求解得到
+$$
+z=\frac{2}{2+\sqrt6},\qquad1-z=\frac{\sqrt6}{2+\sqrt6}.
+$$
+据此四个元素都确定。定理189.2保证这样的双随机缩放存在，交叉比与正性使它必为上述矩阵。
+
+</div>
+
+<div data-mb-solution="ch189-ex04-answer" data-mb-for="ch189-ex04">
+
+**189.4** 令 $u'=u+c\mathbf1$、$v'=v-c\mathbf1$。每个和 $u_i'+v_j'=u_i+v_j$，所以指数项不变。两个线性项增加的总量为 $-c\sum_i a_i+c\sum_j b_j=0$，因而 $F(u',v')=F(u,v)$。对归一化条件，$\sum_i u_i'=\sum_i u_i+nc$，因此恰在 $c=-\frac1n\sum_i u_i$ 时为零。该 $c$ 唯一，故每个尺度等价类与超平面 $\mathcal H$ 相交恰一次。这种变换不改变任何实际缩放后的矩阵元素。
+
+</div>
+
+<div data-mb-solution="ch189-ex05-answer" data-mb-for="ch189-ex05">
+
+**189.5** 取 $M=\begin{pmatrix}1&1\\0&1\end{pmatrix}$。若正行因子为 $x_1,x_2$、正列因子为 $y_1,y_2$，缩放矩阵为
+$$
+\begin{pmatrix}x_1y_1&x_1y_2\\0&x_2y_2\end{pmatrix}.
+$$
+第二行和为1要求 $x_2y_2=1$。但第二列和就为 $x_1y_2+x_2y_2=x_1y_2+1>1$，不可能满足双随机条件。因此不存在所需的严格正因子。此矩阵含有零元素，违反定理189.2的每个元素严格为正的假设，故不构成反例。
+
+</div>
+
+## 第一百九十章
+
+<div data-mb-solution="ch190-ex01-answer" data-mb-for="ch190-ex01">
+
+**190.1** 原矩阵行和为3、7，按双随机目标归一化后
+$$
+R^{(0)}=\begin{pmatrix}1/3&2/3\\3/7&4/7\end{pmatrix},
+$$
+其行和均为1，列和分别为 $16/21,26/21$。故列归一化得到
+$$
+P^{(1)}=\begin{pmatrix}7/16&7/13\\9/16&6/13\end{pmatrix}.
+$$
+此矩阵列和均为1，而两个行和分别为 $203/208,213/208$，尚不等于1，故还未达到双随机目标。这直接展示了一轮行、列归一化不能保证两个约束同时满足，但迭代会按定理190.1继续趋向唯一解。
+
+</div>
+
+<div data-mb-solution="ch190-ex02-answer" data-mb-for="ch190-ex02">
+
+**190.2** 设 $M_{ij}=c>0$，原第 $i$ 行和为 $mc$。行归一化后每个该行元素为 $c\,a_i/(mc)=a_i/m$。因此每列的和都是 $\sum_i a_i/m=T/m$。将第 $j$ 列乘因子 $b_j/(T/m)=mb_j/T$，便得到
+$$
+P^{(1)}_{ij}=\frac{a_i}{m}\frac{mb_j}{T}=\frac{a_i b_j}{T}.
+$$
+对这一矩阵，行和恰为 $a_i$，列和恰为 $b_j$。由定理189.2它就是唯一指定边际缩放，后续行、列归一化的所有因子都为1，故矩阵不再改变。
+
+</div>
+
+<div data-mb-solution="ch190-ex03-answer" data-mb-for="ch190-ex03">
+
+**190.3** 若一个矩阵已经具有目标行和与列和，则 (190.1)、(190.2) 的每个分子分母相等，全部归一化因子为1，因此两操作都不改变矩阵。反向若一轮后矩阵原样返回，第一次更新所用的行因子记为 $r_i>0$，第二次列因子为 $c_j>0$，则原矩阵严格正，因此对所有指标有 $r_i c_j=1$。这要求所有 $r_i$ 为同一常数 $r$、所有 $c_j=1/r$。完整一轮的结果具有正确列和，总和为 $T$，且它等于原矩阵，故原矩阵总和也是 $T$。行归一化后的总和仍为 $T$，但它是原总和乘 $r$，所以 $rT=T$，由 $T>0$ 得 $r=1$。于是行更新原本就不改变矩阵，原行和也正确。故确为指定边际矩阵。
+
+</div>
+
+<div data-mb-solution="ch190-ex04-answer" data-mb-for="ch190-ex04">
+
+**190.4** 固定 $v$ 后，$F$ 中与 $u_i$ 有关的部分为 $B_i(v)e^{u_i}-a_i u_i$，其二阶导数 $B_i(v)e^{u_i}>0$，故严格凸。独立地对每个 $u_i$ 最小化，唯一最小点满足 $B_i(v)e^{u_i}=a_i$，亦即对应行和已正确。若更新前任何一行不正确，其旧 $u_i$ 非唯一最小点，归一化使该坐标目标严格下降；其他坐标不增加，因此整个 $F$ 严格下降。仅当所有行已经正确时，更新不改变任何 $u_i$，且函数值不变。固定 $u$ 对 $v_j$ 的证明相同，严格凸的一元函数变为 $C_j(u)e^{v_j}-b_jv_j$，其最小点对应正确列和。
+
+</div>
+
+<div data-mb-solution="ch190-ex05-answer" data-mb-for="ch190-ex05">
+
+**190.5** 设唯一双随机缩放为 $P=\operatorname{diag}(x)M\operatorname{diag}(y)$。因 $M=M^{\mathsf T}$，
+$$
+P^{\mathsf T}=\operatorname{diag}(y)M\operatorname{diag}(x)
+$$
+仍是同一原矩阵的正对角缩放，并且转置将行和、列和互换，所以 $P^{\mathsf T}$ 同样双随机。由定理189.2的唯一性，$P^{\mathsf T}=P$。这并不要求每个迭代矩阵都对称；例如当对称原矩阵的各行和不同时，第一次仅按行归一化就可能破坏对称性。但收敛到的唯一双随机解必须恢复对称性。
+
+</div>
+
+## 第一百九十一章
+
+<div data-mb-solution="ch191-ex01-answer" data-mb-for="ch191-ex01">
+
+**191.1** 原矩阵只有对角三个正条目，支撑二部图由三条互不相交的边组成，因而连通分支数为3。目标每行每列和均为1，所以缩放后对角元素只能都为1，即 $P=I_3$。若行因子任取 $x_1,x_2,x_3>0$，则列因子只能满足
+$$
+y_1=\frac1{2x_1},\qquad y_2=\frac1{3x_2},\qquad y_3=\frac1{5x_3}.
+$$
+这些因子对所有独立的正 $x_i$ 都给同一个缩放矩阵。因此自由度为每条独立边上的一个正尺度，总计三个，与定理191.2的分支自由度一致。
+
+</div>
+
+<div data-mb-solution="ch191-ex02-answer" data-mb-for="ch191-ex02">
+
+**191.2** 这里原矩阵为对角矩阵，支撑分为两个连通分支，每个仅连接一个行顶点与同编号列顶点。按 (191.1)，第一个分支要求行边际 $a_1=1$ 等于列边际 $b_1=2$，不成立；第二个分支同样要求 $2=1$，也不成立。因此同支撑可行矩阵不存在，定理191.2说明没有所需正因子解。直接看也一样：任何正对角行列缩放后的矩阵仍为对角矩阵，其各行和必须分别与同编号列和相同，无法满足给定边际。全局总和相等并不足以弥补分支内部失衡。
+
+</div>
+
+<div data-mb-solution="ch191-ex03-answer" data-mb-for="ch191-ex03">
+
+**191.3** 恒等排列的边为 $(1,1),(2,2),(3,3)$，全部正；循环排列 $\pi(1)=2,\pi(2)=3,\pi(3)=1$ 也完全位于支撑中。两组边的并恰覆盖六个正元素，故每条支撑边属于某个完全匹配，具有完整支撑。两个排列矩阵的平均就是 $M/2$，它每行、每列都有两个值为 $1/2$ 的条目，故双随机。原矩阵的所有行因子可取 $1/2$、列因子取1，于是得到正对角缩放。由定理191.2，这就是唯一双随机缩放矩阵。
+
+</div>
+
+<div data-mb-solution="ch191-ex04-answer" data-mb-for="ch191-ex04">
+
+**191.4** $I_2$ 为双随机矩阵，且其正支撑仅含两条对角边，包含于原矩阵的支撑之内。但它在原正位置 $(1,2)$ 取零，因此并非同支撑可行矩阵。反证若 $W$ 是同支撑双随机，则 $W_{21}=0$，第二行和条件给 $W_{22}=1$。第二列和条件又给 $W_{12}+W_{22}=1$，所以 $W_{12}=0$，与原位置必须严格正矛盾。这说明存在支撑包含关系下的普通可行双随机矩阵，不等于存在不缩小支撑的可行双随机矩阵。
+
+</div>
+
+<div data-mb-solution="ch191-ex05-answer" data-mb-for="ch191-ex05">
+
+**191.5** 由定理191.2，任意两组正因子 $(x_i,y_j)$、$(x_i',y_j')$ 给出同一个缩放矩阵。对每条支撑边，有
+$$
+(x_i'/x_i)(y_j'/y_j)=1.
+$$
+由于二部图连通，沿任意交替路径可将相邻变量的比值关系逐边传递，所以所有行因子比值都等于同一正数 $c$，所有列因子比值均等于 $1/c$。反过来任意 $c>0$ 的这种共同尺度变化都保持所有矩阵元素，因此所有且仅有这一自由度。严格正矩阵的支撑图是完全二部图，特别连通，故与第189章的结果一致。
+
+</div>
+
+## 第一百九十二章
+
+<div data-mb-solution="ch192-ex01-answer" data-mb-for="ch192-ex01">
+
+**192.1** 每行只有一个正条目，行归一化立即变为 $R=\operatorname{diag}(1,2,3)$。因为同时具有所需列和，列归一化不再改变它，所以第一轮已达到最终缩放。支撑图的三个分支各只有一个行顶点，规范化条件 (191.3) 要求每个 $u_i=0$，即规范化后的行因子全为1。于是对应列因子必须为 $1/2,2/5,3/7$，它们的对数分别是 $\log(1/2),\log(2/5),\log(3/7)$。这样既满足规范化条件，也给出相同最终矩阵。
+
+</div>
+
+<div data-mb-solution="ch192-ex02-answer" data-mb-for="ch192-ex02">
+
+**192.2** 若 $\sum_{(i,j)\in E} A_{ij}=\sum_{(i,j)\in E} B_{ij}$，则
+$$
+\sum_{(i,j)\in E}(-A_{ij}+B_{ij})=0,
+$$
+于是 $D(A\|B)=\sum_{(i,j)\in E}A_{ij}\log(A_{ij}/B_{ij})$。但总和不同时，这些线性项一般不会相消。例如一阶矩阵 $A=(1),B=(2)$ 的纯对数项为 $-\log2<0$；保留线性项后得到 $D(A\|B)=1-\log2>0$。因此线性项对于任意总和的非负性不可省略，也正是逐步归一化等式中需要正确保留的部分。
+
+</div>
+
+<div data-mb-solution="ch192-ex03-answer" data-mb-for="ch192-ex03">
+
+**192.3** 由第189章，全1二阶矩阵的双随机缩放为所有元素均为 $1/2$ 的矩阵 $P^*$。对每个元素，$M_{ij}=1$，所以
+$$
+D(P^*\|M)=4\left(\tfrac12\log\tfrac12-\tfrac12+1\right)=2-2\log2.
+$$
+对 $I_2$，两个对角元素等于 $M$ 的对应值，单项贡献为0；两个非对角元素为零，每项贡献为1，故 $D(I_2\|M)=2$。由 $\log2>0$，前者严格小于后者。两矩阵均满足双随机目标，差值与定理192.2所给唯一熵最优性一致。
+
+</div>
+
+<div data-mb-solution="ch192-ex04-answer" data-mb-for="ch192-ex04">
+
+**192.4** 原行和为6，目标行和为3，因此行因子为 $c=1/2$，所得 $R=(1,2)$。用 (192.1)，第一条目为零时采用 $0\log(0/b)=0$，故
+$$
+\begin{aligned}
+D(A\|Q)&=2+\left(3\log(3/4)-3+4\right)=3+3\log(3/4),\\
+D(A\|R)&=1+\left(3\log(3/2)-3+2\right)=3\log(3/2),\\
+D(R\|Q)&=\log(1/2)-1+2+2\log(1/2)-2+4\\
+&=3+3\log(1/2).
+\end{aligned}
+$$
+后二者相加得 $3+3\log(3/4)$，与第一式恰相等。这一例子明确验证 (192.4) 不要求目标比较矩阵的每个支撑条目严格为正，只要求两个作为参考的归一化矩阵在 $E$ 内严格正。
+
+</div>
+
+<div data-mb-solution="ch192-ex05-answer" data-mb-for="ch192-ex05">
+
+**192.5** 两个下降量为 $D(R^{(k)}\|P^{(k)})$ 与 $D(P^{(k+1)}\|R^{(k)})$，分别非负。如果二者之和为零，由 (192.2) 可知二者各为零，并且
+$$
+P^{(k)}=R^{(k)}=P^{(k+1)}.
+$$
+其中 $R^{(k)}$ 已有正确行边际，$P^{(k+1)}$ 已有正确列边际，所以同一个矩阵同时满足两组边际。它仍然属于 $M$ 的正对角缩放类，由定理191.2的唯一性，必等于 $P^*$。此后每一次行列归一化的乘因子全部为1，故后续矩阵保持不变，下降量也恒为零。
+
+</div>
+
+## 第一百九十三章
+
+<div data-mb-solution="ch193-ex01-answer" data-mb-for="ch193-ex01">
+
+**193.1** 四个特征值的实部依次为 $3,-2,1,-1$。因为原矩阵已经对角，定义 (193.1) 直接给
+$$
+S=\operatorname{diag}(1,-1,1,-1).
+$$
+所以两个投影分别为 $P_+=\operatorname{diag}(1,0,1,0)$ 与 $P_-=\operatorname{diag}(0,1,0,1)$，均具有两个非零特征值1，秩均为2。它们的像分别是第一、第三坐标方向张成的空间与第二、第四坐标方向张成的空间。两者互补且正交，这与原矩阵为正规对角矩阵一致。
+
+</div>
+
+<div data-mb-solution="ch193-ex02-answer" data-mb-for="ch193-ex02">
+
+**193.2** 单个 Jordan 块只具有特征值 $\lambda$，且其广义特征空间为整个块空间，因为 $A-\lambda I=N$ 幂零。由于 $\operatorname{Re}\lambda<0$，该块的所有广义特征向量均属于 $E_-$，而 $E_+$ 为零空间。因此按定义，符号函数在整个空间上作用为 $-I$，无论 $N$ 是否为零。这也可由定理193.2验证：常值多项式 $f(z)=-1$ 满足唯一特征值对应的全部同余条件，代入 $A$ 即得 $-I$。
+
+</div>
+
+<div data-mb-solution="ch193-ex03-answer" data-mb-for="ch193-ex03">
+
+**193.3** 该矩阵的互异特征值为1与-1。多项式 $f(z)=z$ 已满足 $f(1)=1$、$f(-1)=-1$，所以 $S=f(A)=A$。直接平方也确实有 $A^2=I$。于是
+$$
+P_+=\frac{I+A}{2}=\begin{pmatrix}1&1\\0&0\end{pmatrix}.
+$$
+它的平方等于自身，像为第一坐标轴，而核由 $(1,-1)^{\mathsf T}$ 张成。由于 $P_+^*\ne P_+$（或其核不垂直于像），故它不是正交投影。这是一个非正规矩阵的斜谱投影例子。
+
+</div>
+
+<div data-mb-solution="ch193-ex04-answer" data-mb-for="ch193-ex04">
+
+**193.4** Hermitian $A$ 有实特征谱和酉对角分解 $A=U\operatorname{diag}(\lambda_i)U^*$，且可逆保证 $\lambda_i\ne0$。因此 $A^2=U\operatorname{diag}(\lambda_i^2)U^*$ 正定，其正定平方根的逆为 $U\operatorname{diag}(1/|\lambda_i|)U^*$。相乘得到
+$$
+A(A^2)^{-1/2}=U\operatorname{diag}(\lambda_i/|\lambda_i|)U^*.
+$$
+对角元素为实数 $\pm1$，所以结果 Hermitian 且平方为单位矩阵，故也酉。它在正实特征值空间上为1、负实特征值空间上为-1，因此恰为矩阵符号函数。这里无需处理非平凡广义特征向量，因为 Hermitian 矩阵可正交对角化。
+
+</div>
+
+<div data-mb-solution="ch193-ex05-answer" data-mb-for="ch193-ex05">
+
+**193.5** 要求 $f(z)\equiv1\pmod{(z-1)^2}$，即 $f(1)=1,f'(1)=0$。另需 $f(-1)=-1$。可令 $f(z)=1+c(z-1)^2$，代入 $-1$ 得 $1+4c=-1$，故 $c=-1/2$，得到
+$$
+f(z)=1-\frac12(z-1)^2.
+$$
+它次数为2，满足全部条件。导数条件用来使 $f(z)-1$ 的零点重数至少为2，从而在与特征值1对应的大小为2的 Jordan 块上，代入后所有涉及非零幂零尾项的一次系数也消失。只要求 $f(1)=1$ 不能保证这一性质。
+
+</div>
+
+## 第一百九十四章
+
+<div data-mb-solution="ch194-ex01-answer" data-mb-for="ch194-ex01">
+
+**194.1** 对标量初值2，直接迭代给
+$$
+X_1=\tfrac12(2+1/2)=\tfrac54,\qquad
+X_2=\tfrac12(5/4+4/5)=\tfrac{41}{40}.
+$$
+初始 Cayley 变换 $R=(2-1)/(2+1)=1/3$，因此 $R^{2^2}=1/81$。代入 (194.6) 得
+$$
+X_2=\frac{1+1/81}{1-1/81}=\frac{82}{80}=\frac{41}{40},
+$$
+与直接迭代一致。因为 $1/3$ 反复平方趋于0，后续 $X_j$ 趋于1。
+
+</div>
+
+<div data-mb-solution="ch194-ex02-answer" data-mb-for="ch194-ex02">
+
+**194.2** 矩阵对角，逆与算术平均均逐对角元素计算。所以 $X_1=\operatorname{diag}(5/4,-5/4)$、$X_2=\operatorname{diag}(41/40,-41/40)$。第一个对角元素是右半平面标量的 Newton 迭代，由定理194.1趋于1；第二个元素因迭代公式的奇性，始终为第一个的负数，故趋于-1。因此整体矩阵极限为 $\operatorname{diag}(1,-1)$，与原矩阵的符号函数完全一致。两个对角元素始终非零，因此所有迭代步均能计算逆。
+
+</div>
+
+<div data-mb-solution="ch194-ex03-answer" data-mb-for="ch194-ex03">
+
+**194.3** 由 $N^2=0$，$(I+N)^{-1}=I-N$，所以第一步为
+$$
+X_1=\tfrac12((I+N)+(I-N))=I.
+$$
+另一方面 $B+I=2I+N$，其逆为 $\tfrac12 I-\tfrac14 N$，故 $R=N(2I+N)^{-1}=\tfrac12N$。于是 $R^2=0$，由 (194.6) 在 $j=1$ 时得到 $X_1=(I+0)(I-0)^{-1}=I$。这表明即使初始矩阵并非对角化（$N$ 可以非零），只要 Cayley 变换具有这样的幂零性，迭代也能有限步精确达到符号函数。
+
+</div>
+
+<div data-mb-solution="ch194-ex04-answer" data-mb-for="ch194-ex04">
+
+**194.4** 对 $\lambda=1+i$，有
+$$
+R=\frac{i}{2+i}=\frac{i(2-i)}{(2+i)(2-i)}=\frac{1+2i}{5}.
+$$
+于是 $|R|=\sqrt{1+4}/5=1/\sqrt5<1$。由式 (194.6)，$X_j=(1+R^{2^j})/(1-R^{2^j})$，其分母始终非零，而且 $R^{2^j}\to0$，所以 $X_j\to1$。虽然初始特征值是非实数，矩阵符号函数的分类取决于实部，$\operatorname{Re}\lambda=1>0$，因此极限确为正符号而不是单位复数 $\lambda/|\lambda|$。
+
+</div>
+
+<div data-mb-solution="ch194-ex05-answer" data-mb-for="ch194-ex05">
+
+**194.5** 由式 (194.8) 与范数次乘性，
+$$
+\|X_{j+1}-S\|
+\le\tfrac12\|X_j^{-1}\|\|X_j-S\|^2
+\le\tfrac12 M\delta^2.
+$$
+若 $\delta>0$ 且 $M\delta<2$，则 $\frac12M\delta^2<\delta$，也就是下一步的保证误差上界严格小于当前的上界 $\delta$。若 $\delta=0$，已在精确解上，下一步仍为 $S$，误差始终零。这里比较的是由给定 $M,\delta$ 导出的严格上界，不是断言在每一个远离极限的初始步误差范数均严格下降。
+
+</div>
+
+## 第一百九十五章
+
+<div data-mb-solution="ch195-ex01-answer" data-mb-for="ch195-ex01">
+
+**195.1** 这是 $A=4I+N$，其中 $N=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ 且 $N^2=0$。标量主平方根为2，式 (195.4) 给 $S=2(I+(N/4)/2)=2I+N/4$，即
+$$
+S=\begin{pmatrix}2&1/4\\0&2\end{pmatrix}.
+$$
+直接计算平方为 $\begin{pmatrix}4&1\\0&4\end{pmatrix}=A$，非对角元素为 $2(1/4)+(1/4)2=1$。两个特征值均为2，严格正实部，故按定理195.2确为唯一主平方根。
+
+</div>
+
+<div data-mb-solution="ch195-ex02-answer" data-mb-for="ch195-ex02">
+
+**195.2** 令 $q_3(z)=1+c_1z+c_2z^2$，模 $z^3$ 下平方为 $1+2c_1z+(2c_2+c_1^2)z^2$。比较 $1+z$ 的系数，得 $c_1=1/2,c_2=-1/8$，即
+$$
+q_3(z)=1+\frac z2-\frac{z^2}{8},\qquad
+S=\mu\left(I+\frac{N}{2\lambda}-\frac{N^2}{8\lambda^2}\right),
+$$
+其中 $\mu$ 为 $\lambda$ 的主平方根。利用 $N^3=0$，平方后所有三次及更高次项为零，余下正好为 $\lambda I+N$。由于 $N$ 幂零，该多项式的特征值全为 $\mu$，具有严格正实部，因此这是主平方根。
+
+</div>
+
+<div data-mb-solution="ch195-ex03-answer" data-mb-for="ch195-ex03">
+
+**195.3** 若 $S^2=-I_n$，任意 $S$ 的特征值 $\mu$ 必满足 $\mu^2=-1$（例如取相应非零特征向量并作用两次），故 $\mu=i$ 或 $-i$，两者的实部都为0。因此不存在谱全部严格在右半平面的平方根，也就是不存在按 (195.2) 定义的主平方根。这并不说明方程 $S^2=-I_n$ 无解：取 $S=iI_n$ 或 $S=-iI_n$ 都是复矩阵平方根。条件 (195.1) 排除了这一情形，因为 $-1$ 位于非正实轴上。
+
+</div>
+
+<div data-mb-solution="ch195-ex04-answer" data-mb-for="ch195-ex04">
+
+**195.4** 此时主平方根为 $S=3$，逆为 $1/3$，块矩阵为 $B=\begin{pmatrix}0&9\\1&0\end{pmatrix}$。由 $B^2=9I_2$，其特征值为 $3,-3$，且互异。故取 $f(z)=z/3$，它在这两个特征值上的值分别为1和-1，满足矩阵符号函数的多项式条件。于是
+$$
+\operatorname{sign}(B)=B/3=\begin{pmatrix}0&3\\1/3&0\end{pmatrix}.
+$$
+这正是 (195.6)，同时在右上块给主平方根3，在左下块给其逆 $1/3$；其平方为 $I_2$ 也可直接检验。
+
+</div>
+
+<div data-mb-solution="ch195-ex05-answer" data-mb-for="ch195-ex05">
+
+**195.5** 由于 $S^2=A$ 且 $S$ 可逆，有 $(S^{-1})^2=A^{-1}$。若 $\mu$ 为 $S$ 的任一特征值，$S^{-1}$ 的对应特征值为 $1/\mu$（从上三角化或特征向量关系可知）。因 $\operatorname{Re}\mu>0$，有
+$$
+\operatorname{Re}(1/\mu)=\frac{\operatorname{Re}\mu}{|\mu|^2}>0.
+$$
+此外 $A^{-1}$ 的特征值为 $A$ 特征值的倒数；非正实轴外的非零复数取倒数仍在非正实轴外，故 $A^{-1}$ 满足 (195.1)。于是 $S^{-1}$ 满足 $A^{-1}$ 的主平方根定义，唯一性确保它就是所求。
+
+</div>
+
+## 第一百九十六章
+
+<div data-mb-solution="ch196-ex01-answer" data-mb-for="ch196-ex01">
+
+**196.1** 由式 (196.1) 的标量形式，$X_1=(1+9)/2=5$，而 $X_2=(5+9/5)/2=17/5$。这两个值均大于主平方根3，误差分别为2和 $2/5$。使用 (196.2) 核对第二步误差，
+$$
+X_2-3=\frac{(X_1-3)^2}{2X_1}=\frac4{10}=\frac25.
+$$
+因为标量9满足谱条件，定理196.1说明随后迭代继续有定义并趋于3。这里误差的明显缩小来自 Newton 的二次误差恒等式，而非简单地每次减去某个固定数。
+
+</div>
+
+<div data-mb-solution="ch196-ex02-answer" data-mb-for="ch196-ex02">
+
+**196.2** 初值 $X_0=I$，故 $X_1=\tfrac12(I+A)=I+N/2$。因 $N^2=0$，
+$$
+X_1^2=(I+N/2)^2=I+N+N^2/4=I+N=A.
+$$
+$N$ 幂零意味着 $X_1$ 的全部特征值均为1，所以其谱具有严格正实部，确为主平方根（由定理195.2的唯一性）。因此该特殊矩阵在一次迭代后就精确得到平方根。后续因为 $X_1^{-1}A=X_1^{-1}X_1^2=X_1$，再次更新也不改变矩阵。
+
+</div>
+
+<div data-mb-solution="ch196-ex03-answer" data-mb-for="ch196-ex03">
+
+**196.3** 初值 $Y_0=9,Z_0=1$，代入 (196.3) 得
+$$
+Y_1=(9+1)/2=5,\quad Z_1=(1+1/9)/2=5/9.
+$$
+第二步为
+$$
+Y_2=(5+9/5)/2=17/5,\quad
+Z_2=(5/9+1/5)/2=17/45.
+$$
+因此 $Y_1=9 Z_1$、$Y_2=9 Z_2$，恰验证 (196.5) 在这两步的结果。定理196.3保证极限分别为3与 $1/3$，而不变量也与这两个极限相符。两序列中间的乘积 $Y_jZ_j$ 未必等于1，不应误将它们在每一步当作彼此精确的逆。
+
+</div>
+
+<div data-mb-solution="ch196-ex04-answer" data-mb-for="ch196-ex04">
+
+**196.4** 两个初始矩阵对角，求逆和取平均保持对角形式。由 (196.3) 第一轮得到
+$$
+Y_1=\operatorname{diag}(5/2,5),\quad
+Z_1=\operatorname{diag}(5/8,5/9).
+$$
+而主平方根为 $S=\operatorname{diag}(2,3)$，所以定理196.3给极限
+$$
+Y_\infty=\operatorname{diag}(2,3),\quad
+Z_\infty=\operatorname{diag}(1/2,1/3).
+$$
+两个极限互逆，因为成对迭代收敛到定义确定的主平方根及它的逆。此外逐坐标关系 $Y_j=AZ_j$ 在极限仍成立，与 $A=S^2$ 一致。
+
+</div>
+
+<div data-mb-solution="ch196-ex05-answer" data-mb-for="ch196-ex05">
+
+**196.5** 式 (196.1) 从单位初值给出
+$$
+X_1=\frac12(I+A)=\begin{pmatrix}5/2&1/2\\0&5/2\end{pmatrix}.
+$$
+所以 $X_1-S=\begin{pmatrix}1/2&1/4\\0&1/2\end{pmatrix}$。另一方面，由 $X_0=I$，
+$$
+\frac12X_0^{-1}(X_0-S)^2
+=\frac12\begin{pmatrix}-1&-1/4\\0&-1\end{pmatrix}^2
+=\begin{pmatrix}1/2&1/4\\0&1/2\end{pmatrix},
+$$
+恰与 $X_1-S$ 相同，验证了 (196.2)。此例非对角矩阵的非对角误差也由完整矩阵乘法计算，而非对每个矩阵元素单独应用标量平方根公式。
+
+</div>
+
+## 第一百九十七章
+
+<div data-mb-solution="ch197-ex01-answer" data-mb-for="ch197-ex01">
+
+**197.1** 特征多项式为 $(\lambda-1)(\lambda-4)-6=\lambda^2-5\lambda-2$，故
+$$
+\lambda_\pm=(5\pm\sqrt{33})/2.
+$$
+矩阵只有一对不同行，半径分别为2和3，因此双行区域为 $K_{12}=\{z:|z-1|\,|z-4|\le6\}$。特征方程给 $(\lambda_\pm-1)(\lambda_\pm-4)=6$，故两根的乘积距离均恰为6。二根均为实数，分别小于1和大于4；沿实轴各自向外微移便使乘积距离大于6，向两焦点方向微移则使乘积距离小于6，因此它们确实位于边界而不是内部。
+
+</div>
+
+<div data-mb-solution="ch197-ex02-answer" data-mb-for="ch197-ex02">
+
+**197.2** 两个普通行圆盘为 $D_1=\{z:|z|\le5\}$、$D_2=\{z:|z-8|\le1\}$，而双行区域为 $\{z:|z|\,|z-8|\le5\}$。取实点 $z=4$，则 $|z|=4\le5$，属于 $D_1$；但 $|z|\,|z-8|=4\cdot4=16>5$，故不属于双行区域。又由正文 (197.3)，任一双行区域中的点必在普通行圆盘并集内，所以这里是严格包含。圆盘只控制到一个焦点的距离，而乘积条件还利用到另一个焦点的距离；当两者的乘积过大时，即便靠近某一焦点也能排除该点。
+
+</div>
+
+<div data-mb-solution="ch197-ex03-answer" data-mb-for="ch197-ex03">
+
+**197.3** 各行半径为11、0、0。于是对所有不同指标对，右端 $r_ir_j$ 均为0：
+$$
+K_{12}=\{1,2\},\quad K_{13}=\{1,3\},\quad K_{23}=\{2,3\}.
+$$
+它们的并集是 $\{1,2,3\}$。每个单点与剩余两点组成的紧集合不交，且分别含恰一个出现的对角元，所以由定理197.2，每个单点恰有一个根按代数重数计。特征值即1、2、3，均为单根。这与上三角矩阵的已知谱相符，同时清楚表明每个卵形区域不能独立计数后相加，否则会将共享焦点的根重复计入。
+
+</div>
+
+<div data-mb-solution="ch197-ex04-answer" data-mb-for="ch197-ex04">
+
+**197.4** 行圆盘分别以0、3为中心，半径20和 $1/20$；后者甚至全在前者内，因为 $3+1/20<20$。双行区域为 $K=\{z:|z|\,|z-3|\le1\}$。若一个点到两个焦点的距离均大于1，则乘积大于1，因此 $K$ 包含于两个半径1圆盘的并。这两个圆盘不交，因为焦点距离3大于两半径之和2。分别将 $K$ 与两个圆盘相交，得到覆盖 $K$ 的两个不交紧部分，且各含一个焦点0或3。由定理197.2，每部分恰有一个特征值按代数重数计；因全部根都在 $K$ 中，两个半径1圆盘也各含一个根。完全没有求出具体根值。
+
+</div>
+
+<div data-mb-solution="ch197-ex05-answer" data-mb-for="ch197-ex05">
+
+**197.5** 因对角元素均非零，可以将 (197.4) 的每个不等式除以正数 $|a_{ii}|\,|a_{jj}|$，得到 $q_iq_j<1$ 对所有 $i<j$。将非负数 $q_i$ 从大到小排列为 $q_{(1)}\ge q_{(2)}\ge\cdots\ge q_{(n)}$；任意不同指标对中较大的数至多为 $q_{(1)}$，较小的至多为 $q_{(2)}$，所以最大乘积为 $q_{(1)}q_{(2)}$。因此条件恰等价于该乘积小于1。从 $A=\begin{pmatrix}2&3\\1&2\end{pmatrix}$ 得 $(q_1,q_2)=(3/2,1/2)$，两者乘积 $3/4<1$，但第一行比值 $3/2>1$，故不普通严格占优。
+
+</div>
+
+## 第一百九十八章
+
+<div data-mb-solution="ch198-ex01-answer" data-mb-for="ch198-ex01">
+
+**198.1** 归一化非对角矩阵为 $B=\begin{pmatrix}0&3/2\\1/2&0\end{pmatrix}$，其特征方程是 $\lambda^2-3/4=0$，所以 $\rho(B)=\sqrt3/2<1$。由定理198.1存在所需权重。具体取 $w=(7/4,1)^{\mathsf T}$，第一行要求 $2(7/4)>3$，成立；第二行要求 $2>7/4$，也成立。等价地 $Bw=(3/2,7/8)^{\mathsf T}<w$。所以由广义严格占优判据 $A$ 可逆；直接算得行列式为 $4-3=1$，得到一致的结论。
+
+</div>
+
+<div data-mb-solution="ch198-ex02-answer" data-mb-for="ch198-ex02">
+
+**198.2** 原矩阵为上三角且对角元非零。其比较矩阵与两逆分别为
+$$
+C=\begin{pmatrix}2&-\sqrt2\\0&3\end{pmatrix},\quad
+C^{-1}=\begin{pmatrix}1/2&\sqrt2/6\\0&1/3\end{pmatrix},\quad
+A^{-1}=\begin{pmatrix}1/2&-(1+i)/6\\0&1/3\end{pmatrix}.
+$$
+其 $B$ 是只有右上角可能非零的幂零矩阵，谱半径为0，符合定理198.2。$A^{-1}$ 的四个位置取模后正好分别为 $1/2,\sqrt2/6,0,1/3$，与 $C^{-1}$ 的位置完全相同。因此四个位置均取等。这里不存在多条非对角路径之间的相位抵消。
+
+</div>
+
+<div data-mb-solution="ch198-ex03-answer" data-mb-for="ch198-ex03">
+
+**198.3** $B^3=0$，且 $B^2$ 只有 $(1,3)$ 元素6非零。因此
+$$
+(I-B)^{-1}=I+B+B^2
+=\begin{pmatrix}1&2&6\\0&1&3\\0&0&1\end{pmatrix}.
+$$
+它乘全1向量得到 $w=(9,4,1)^{\mathsf T}>0$，而 $Bw=(8,3,0)^{\mathsf T}=w-\mathbf1$。故 $Bw<w$ 每个分量都严格成立。这也直接验证定理198.1构造的正权重方法，而这里几何级数恰在二次项终止，无须逼近计算无限和。
+
+</div>
+
+<div data-mb-solution="ch198-ex04-answer" data-mb-for="ch198-ex04">
+
+**198.4** 两行占优余量为 $4-1=3$、$5-2=3$，所以 $\delta(w)=3$ 且 $\|A^{-1}\|_\infty\le1/3$。这个矩阵就是自身比较矩阵，故
+$$
+C^{-1}=A^{-1}=\frac1{18}\begin{pmatrix}5&1\\2&4\end{pmatrix}.
+$$
+各行绝对和均为 $1/3$，所以逆范数界这里取等。残差 $r=(1,-1)^{\mathsf T}$ 对应真实误差 $e=A^{-1}r=(4,-2)^{\mathsf T}/18$。逐项界为 $C^{-1}|r|=(6,6)^{\mathsf T}/18$，分别大于真实误差绝对值 $4/18,2/18$；共同范数界为 $\|r\|_\infty/3=1/3$，实际误差范数为 $2/9$。所以即使逆矩阵界本身精确，某个残差的误差仍可能因符号抵消而更小。
+
+</div>
+
+<div data-mb-solution="ch198-ex05-answer" data-mb-for="ch198-ex05">
+
+**198.5** 原矩阵行列式为 $1- h(-1/h)=2>0$，所以可逆。若存在正向量 $w$ 使其广义严格行占优，则须有
+$$
+w_1>hw_2,\qquad w_2>(1/h)w_1.
+$$
+第二式乘正数 $h$ 得 $hw_2>w_1$，与第一式矛盾。等价地，归一化非负矩阵 $B=\begin{pmatrix}0&h\\1/h&0\end{pmatrix}$ 满足 $B^2=I$，且特征值为 $\pm1$，谱半径是1。所以这样的权重不存在。原矩阵非对角项符号相反，使行列式增加到2；比较过程却只记录绝对值，丢失了这个符号信息，故不足以证明其可逆。
+
+</div>
+
+## 第一百九十九章
+
+<div data-mb-solution="ch199-ex01-answer" data-mb-for="ch199-ex01">
+
+**199.1** 矩阵为上三角，其幂的对角元素为原对角元素的对应次幂，故
+$$
+s_1=2-1+3=4,\quad s_2=4+1+9=14,\quad s_3=8-1+27=34.
+$$
+Newton 恒等式按次给 $c_1=-4$，$2c_2=-(s_2+c_1s_1)=-(14-16)=2$，故 $c_2=1$；$3c_3=-(s_3+c_1s_2+c_2s_1)=-(34-56+4)=18$，故 $c_3=6$。所以 $p_A(z)=z^3-4z^2+z+6$，由常数项得 $\det A=(-1)^3c_3=-6$，与三角行列式 $2(-1)3$ 相同。
+
+</div>
+
+<div data-mb-solution="ch199-ex02-answer" data-mb-for="ch199-ex02">
+
+**199.2** 已知 $n=2,s_1=0,s_2=8$。由 (199.3) 得 $c_1=0$、$2c_2=-8$，所以 $c_2=-4$ 且
+$$
+p_A(z)=z^2-4=(z-2)(z+2).
+$$
+因而矩阵的两特征值为2和 $-2$，各代数重数1。不同特征值对应的非零特征向量线性无关，因此在二阶空间中给出完整的特征基，矩阵可对角化。这里不是仅根据矩阵迹为零下判断，而是利用第二阶幂迹恢复完整二阶特征多项式。
+
+</div>
+
+<div data-mb-solution="ch199-ex03-answer" data-mb-for="ch199-ex03">
+
+**199.3** 代入 Newton 恒等式，$c_1=-3$，$2c_2=-(5-9)=4$，$3c_3=-(9-3\cdot5+2\cdot3)=0$。所以 $p_A(z)=z^3-3z^2+2z=z(z-1)(z-2)$。从 Cayley–Hamilton 幂迹递推，$s_m=3s_{m-1}-2s_{m-2}$ 对 $m\ge3$ 成立。依次得到
+$$
+s_4=3\cdot9-2\cdot5=17,\qquad
+s_5=3\cdot17-2\cdot9=33.
+$$
+也可利用已恢复的三个特征值0、1、2检查：$s_4=0^4+1^4+2^4=17$、$s_5=0^5+1^5+2^5=33$。
+
+</div>
+
+<div data-mb-solution="ch199-ex04-answer" data-mb-for="ch199-ex04">
+
+**199.4** 取 $A=I_2$、$B=\begin{pmatrix}1&1\\0&1\end{pmatrix}=I_2+N$，其中 $N^2=0,N\ne0$。对任意整数 $k\ge1$，$A^k=I_2$ 且 $B^k=I_2+kN$，因为二项式展开的所有二阶以上 $N$ 项均消失。因此二者幂迹皆为2，也都只有特征值1，代数重数2。$A$ 显然可对角化，$B$ 的特征空间 $\ker(B-I_2)=\ker N$ 仅一维，不够提供完整特征基，故不可对角化。这表明即使全部幂迹已知，也不能由它们确定同一特征值内部的 Jordan 块结构。
+
+</div>
+
+<div data-mb-solution="ch199-ex05-answer" data-mb-for="ch199-ex05">
+
+**199.5** 对 $1\le k<n$，(199.3) 中的全部幂迹 $s_j$ 均为零，故 $kc_k=0$，即 $c_k=0$；当 $k=n$，只剩 $nc_n+s_n=0$，所以 $c_n=-s_n/n$。当 $n=1$ 时也直接得到同一公式 $p_A(z)=z-s_1$。于是 $p_A(z)=z^n-s_n/n$，常数项非零，矩阵可逆。导数为 $nz^{n-1}$，该多项式的每个根均非零，故导数在各根处非零，所有根均为简单根。复数域上恰有 $n$ 个不同特征值，因此其特征向量形成一组基，矩阵可对角化。
+
+</div>
+
+## 第二百章
+
+<div data-mb-solution="ch200-ex01-answer" data-mb-for="ch200-ex01">
+
+**200.1** 由 $M_0=I$，$c_1=-\operatorname{tr}A=-2$，所以 $M_1=A-2I=\begin{pmatrix}-1&2\\3&-1\end{pmatrix}$。直接相乘得到 $AM_1=5I$，故 $c_2=-\operatorname{tr}(5I)/2=-5$，$M_2=5I-5I=0$。因 $c_2\ne0$，原矩阵可逆，且
+$$
+A^{-1}=-M_1/c_2=\frac15\begin{pmatrix}-1&2\\3&-1\end{pmatrix}.
+$$
+由已经算出的 $AM_1=5I$ 可立即核对正向乘法为单位阵；$M_1$ 是 $A$ 的多项式，与 $A$ 交换，所以反向乘法也为单位阵。
+
+</div>
+
+<div data-mb-solution="ch200-ex02-answer" data-mb-for="ch200-ex02">
+
+**200.2** 三阶严格上三角矩阵满足 $A^3=0$，且其每个正阶幂的迹均为零，因此 (200.2) 中 $c_1=c_2=c_3=0$，$M_0=I,M_1=A,M_2=A^2,M_3=0$。特征多项式为 $z^3$。由 (200.3)
+$$
+\operatorname{adj}(zI-A)=z^2I+zA+A^2=
+\begin{pmatrix}z^2&z&1\\0&z^2&z\\0&0&z^2\end{pmatrix}.
+$$
+对 $z\ne0$，除以特征多项式便得到 $(zI-A)^{-1}=z^{-1}I+z^{-2}A+z^{-3}A^2$。直接左乘 $zI-A$ 时，各负幂中间项互相抵消，末项 $-z^{-3}A^3$ 为零，所以结果为 $I$，验证预解式。
+
+</div>
+
+<div data-mb-solution="ch200-ex03-answer" data-mb-for="ch200-ex03">
+
+**200.3** 特征多项式为 $p_A(z)=(z-1)(z-3)$，故 $p_A'(1)=-2,p_A'(3)=2$。余子式计算给
+$$
+R(z)=\begin{pmatrix}z-3&2\\0&z-1\end{pmatrix},
+\qquad
+P_1=\begin{pmatrix}1&-1\\0&0\end{pmatrix},\qquad
+P_3=\begin{pmatrix}0&1\\0&1\end{pmatrix}.
+$$
+直接相加得 $P_1+P_3=I$，直接相乘得 $P_1P_3=P_3P_1=0$；于是各 $P_i^2=P_i$。但是 $P_1^*\ne P_1$，例如其右上元素为 $-1$、左下为0；$P_3$ 同样不自伴。因此它们都是代数投影，却不是通常内积下的正交投影。
+
+</div>
+
+<div data-mb-solution="ch200-ex04-answer" data-mb-for="ch200-ex04">
+
+**200.4** 虽然 $Q$ 奇异，余子式伴随阵仍有
+$$
+\operatorname{adj}(Q)=\begin{pmatrix}4&-2\\-2&1\end{pmatrix}.
+$$
+由 (200.5) 一次系数为 $\operatorname{tr}(\operatorname{adj}(Q)H)=\operatorname{tr}\begin{pmatrix}10&-2\\-5&1\end{pmatrix}=11$。直接展开
+$$
+\det(Q+tH)=(1+2t)(4+3t)-(2+t)(2-t)
+=11t+7t^2.
+$$
+可知一次项系数确实为11。这个例子也表明用行列式的余子式导数公式可在奇异点直接计算，无需引入不存在的逆矩阵。
+
+</div>
+
+<div data-mb-solution="ch200-ex05-answer" data-mb-for="ch200-ex05">
+
+**200.5** 因 $n$ 个特征值均不同，复向量空间分解为各一维特征空间的直和。根据定理200.3，$P_{\lambda_i}$ 在第 $i$ 个特征空间上为恒等，在其他特征空间上为零。任意 $v$ 唯一写成 $v=\sum_i v_i$，其中 $v_i$ 属于对应特征空间，于是 $\sum_iP_{\lambda_i}v=\sum_i v_i=v$，且 $\sum_i\lambda_iP_{\lambda_i}v=\sum_i\lambda_i v_i=Av$。这证明前两项恒等式。对任意多项式 $f$，在每个特征空间上 $f(A)v_i=f(\lambda_i)v_i$，所以
+$$
+f(A)=\sum_{i=1}^n f(\lambda_i)P_{\lambda_i}.
+$$
+这是用多项式和投影给出的谱函数表示，不需要各个投影正交。
+
+</div>

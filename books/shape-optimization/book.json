@@ -219,6 +219,46 @@
       "title": "第四十一章　把最低特征值乘上扭转刚度的平方根，高频的二阶罚分为什么几乎相消"
     },
     {
+      "id": "dirichlet-heat-content-and-inverse-spectral-moments",
+      "file": "42_dirichlet_heat_content_and_inverse_spectral_moments.md",
+      "title": "第四十二章　让一个均匀初温逐渐消散，热含量怎样记录扭转刚度与最低频率"
+    },
+    {
+      "id": "interval-heat-content-and-orthogonal-box-boundary-terms",
+      "file": "43_interval_heat_content_and_orthogonal_box_boundary_terms.md",
+      "title": "第四十三章　区间与正交盒的热含量怎样把体积、边界和角写进短时展开"
+    },
+    {
+      "id": "brownian-range-gaussian-b-inequality-cube-heat-content",
+      "file": "44_brownian_range_gaussian_b_inequality_cube_heat_content.md",
+      "title": "第四十四章　正方形在短时和长时都保温更多，中间的全部时间也能严格比较吗"
+    },
+    {
+      "id": "discrete-heat-survival-rearrangement-ball-moments",
+      "file": "45_discrete_heat_survival_rearrangement_ball_moments.md",
+      "title": "第四十五章　把整个连续扩散过程拆成许多 Gaussian 短步，为什么同体积球能保留最多热量"
+    },
+    {
+      "id": "talenti-poisson-rearrangement-radial-comparison",
+      "file": "46_talenti_poisson_rearrangement_radial_comparison.md",
+      "title": "第四十六章　载荷不再均匀时，怎样逐个体积百分位比较 Poisson 解与球上的径向解"
+    },
+    {
+      "id": "planar-payne-rayner-reverse-norm-and-nonlinear-flux",
+      "file": "47_planar_payne_rayner_reverse_norm_and_nonlinear_flux.md",
+      "title": "第四十七章　平面首振型的正积分如何控制平方积分，为什么它不是普通 Hölder 上界"
+    },
+    {
+      "id": "p-laplacian-talenti-rearrangement-and-distribution-inequality",
+      "file": "48_p_laplacian_talenti_rearrangement_and_distribution_inequality.md",
+      "title": "第四十八章　把平方梯度能量换成任意正幂，怎样在可能有奇异水平集时仍证明 Talenti 比较"
+    },
+    {
+      "id": "p-torsion-variational-comparisons-and-cheeger-infinity-limits",
+      "file": "49_p_torsion_variational_comparisons_and_cheeger_infinity_limits.md",
+      "title": "第四十九章　让梯度能量的指数从一走向无穷，扭转泛函怎样连接 Cheeger 常数与离边界的距离"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

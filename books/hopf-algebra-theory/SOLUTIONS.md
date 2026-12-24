@@ -2484,3 +2484,501 @@ $$
 故为 $f_{0,1}$。总和 $f_{0,0}+f_{0,1}$ 正是单位，而 $\varepsilon_B(f_{p,0})=1$。因此左反极卷积恒等式在全部基元上成立。
 
 </div>
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**解。** 由编织余乘的直接展开减去两端本原型项，有
+$$
+ \widetilde\Delta(xy-u yx)
+ =(1-uq^{-1})x\otimes y+(1-u)y\otimes x.
+$$
+自由张量代数中的 $x\otimes y$ 与 $y\otimes x$ 线性无关，所以本原性要求两个系数同时为零。第二个系数给 $u=1$，第一个继而给 $q=1$。当 $q\ne1$ 时不可能同时满足，故不存在这样的 $u$。这也是为什么必须保留混合根元而不能直接杀掉一个二次交换关系。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**解。** 由 $yx=xy-z$ 及 $zx=q^{-1}xz$，
+$$
+ yx^2=(xy-z)x=x(xy-z)-zx=x^2y-(1+q^{-1})xz.
+$$
+另一方面利用 $yz=q^{-1}zy$，
+$$
+ y^2x=y(xy-z)=(xy-z)y-yz=xy^2-(1+q^{-1})zy.
+$$
+混合项系数均为 $-(1+q^{-1})$，只是正规基元分别为 $xz$ 与 $zy$。它们相应双次数为 $(2,1)$ 与 $(1,2)$，与两侧原词一致。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**解。** 取 (49.8) 中 $a=2,b=1,c=1$，则
+$$
+ D_x(x^2zy)=q(1+q)xzy.
+$$
+而
+$$
+ D_y(x^2zy)=x^2z+s q x^3
+ =x^2z+(q-1)x^3.
+$$
+第一项来自作用在末尾 $y$ 的偏导 $D_y(y)=1$；第二项来自作用在 $z$ 的偏导 $D_y(z)=s x$，并在越过右端 $y$ 时产生因子 $\chi(y,y)=q$。$D_y(x)=0$，所以左侧两个 $x$ 不直接提供任何贡献。两项已经按 $x,z,y$ 的顺序排列。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**解。** 基元 $x^a z^b y^c$ 的双次数为 $(a+b,b+c)$。令它等于 $(3,2)$，得 $a=3-b,c=2-b$，所以 $b=0,1,2$。对应三个不同的基元为
+$$
+ x^3y^2,\qquad x^2zy,\qquad xz^2.
+$$
+由 $H_R(u,v)=\sum_{a,b,c\ge0}u^{a+b}v^{b+c}$，$u^3v^2$ 的系数正好枚举上述三个非负整数解，因此为三，与 PBW 基的直接列举一致。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**解。** 总次数三意味着 $a+2b+c=3$，正规基元为
+$$
+ x^3,x^2y,xy^2,y^3,xz,zy.
+$$
+其中 $D_x$ 的非零作用为
+$$
+ [3]_q x^2,\quad [2]_q xy,\quad y^2,\quad qz
+$$
+分别来自 $x^3,x^2y,xy^2,xz$。四个输出基元不同，系数均非零（$q$ 非单位根），所以若 $D_x(r)=0$，这四个原基元系数必须为零。剩下 $r=\alpha y^3+\beta zy$。计算
+$$
+ D_y(r)=\alpha[3]_q y^2+\beta(z+s qxy).
+$$
+其中 $y^2,z,xy$ 是独立正规基元，且 $[3]_q\ne0$、$z$ 的系数就是 $\beta$。故 $D_y(r)=0$ 迫使 $\alpha=\beta=0$，完成证明。
+
+</div>
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+**解。** 当 $q=-1$，$s=1-q^{-1}=2$，$N(N-1)/2=1$。公式 (50.3) 给
+$$
+ \Delta(z^2)=z^2\otimes1+1\otimes z^2-4x^2\otimes y^2.
+$$
+可以直接核对三个余乘项 $A=z\otimes1,B=2x\otimes y,C=1\otimes z$ 两两反交换，故所有混合交叉项相消，而 $B^2=4\chi(y,x)x^2\otimes y^2=-4x^2\otimes y^2$。在杀掉 $x^2,y^2$ 的商中，最后一项消失，因此 $\Delta(z^2)=z^2\otimes1+1\otimes z^2$，使 $z^2$ 成为本原元。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+**解。** $N=3$，截断 PBW 指数 $a,b,c$ 均取 $0,1,2$，故维数 $3^3=27$。总次数 $a+2b+c$ 最大取 $2+2\cdot2+2=8$，其唯一基元为 $x^2z^2y^2$。总次数二的非负解为 $(a,b,c)=(2,0,0),(1,0,1),(0,0,2),(0,1,0)$，对应 $x^2,xy,y^2,z$，全在截断范围内，故维数为四。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+**解。** 直接由递推关系 (50.5)，
+$$
+ yx^N=x^Ny-[N]_{q^{-1}}x^{N-1}z.
+$$
+因为 $q^{-1}$ 也是原始 $N$ 次单位根，$[N]_{q^{-1}}=(1-q^{-N})/(1-q^{-1})=0$，所以 $yx^N=x^Ny$。又 $zx^N=q^{-N}x^Nz=x^Nz$，故 $x^N$ 在三个生成元上均交换，是中央元素。这样它的倍数只能把 PBW 基元的 $x$ 指数提高 $N$，而不会在换序过程中产生更低 $x$ 指数的额外项。与 $y^N,z^N$ 的同样中心性结合，理想恰由越界基元张成，所以低于截断的正规基仍线性独立；只证明低指数基元张成而没有这一论证，不能推出维数为 $N^3$。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+**解。** $q=-1$、$s=2$，取 $a=b=c=1$ 代入 (49.8)：
+$$
+ D_x(xzy)=qz y=-zy,\qquad
+ D_y(xzy)=xz+s q x^2=xz-2x^2.
+$$
+由于商中 $x^2=0$，第二式变为 $D_y(xzy)=xz$。按 $N=2$ 的截断 PBW 基，$zy$ 与 $xz$ 均为非零基元。因此 $xzy$ 的右槽次数一余乘不为零，而其总次数为四；若它本原，约化余乘应全为零，故它不是本原元。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+**解。** 在 $R_\infty$ 中，$x^N,y^N$ 都是中央本原元。故其生成理想为编织 Hopf 理想，且作为向量空间恰由 $x^a z^b y^c$ 中满足 $a\ge N$ 或 $c\ge N$ 的基元张成。商中的基仍允许 $0\le a,c<N$ 及任意 $b\ge0$，所以 $z^N$ 是其中一个非零基元。根据 (50.3)，在这个商中
+$$
+ \Delta(z^N)=z^N\otimes1+1\otimes z^N,
+$$
+因为含 $x^N\otimes y^N$ 的项已经消失。因此 $z^N$ 是总次数 $2N\ge4$ 的非零本原元。它生成的分次双边理想由本原性保持余理想条件，且完全在总次数至少 $2N$ 内，不影响次数一；故还可以继续商去这个理想。按 Nichols 代数是保留次数一的最大齐次 Hopf 理想商的定义，仅杀掉 $x^N,y^N$ 并不是最终 Nichols 商。
+
+</div>
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**解。** 群 $G=C_{MN}\times C_{MN}=C_6\times C_6$，阶为 $36$。Nichols 代数维数为 $3^3=27$，故玻色化维数为 $27\cdot36=972$。按 (51.7)，全部群状元正好为原群元素，数量为三十六。$X,Y,Z$ 的群次数分别为 $g,h,gh$，而总次数分别为一、一、二。群次数用于标记跨槽和斜本原方程，总次数用于分次与 PBW 度量，不是同一个对象。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**解。** 在普通张量积中，
+$$
+ \begin{aligned}
+ \Delta(XY)&=XY\otimes1+Xh\otimes Y+gY\otimes X+gh\otimes XY,\\
+ \Delta(YX)&=YX\otimes1+Yg\otimes X+hX\otimes Y+hg\otimes YX.
+ \end{aligned}
+$$
+因 $gY=Yg$ 且 $gh=hg$，相减时右槽 $X$ 的项完全抵消，末项为 $gh\otimes(XY-YX)$。又 $hX=q^{-1}Xh$，故剩余混合项为 $(1-q^{-1})Xh\otimes Y$。所以
+$$
+ \Delta(Z)=Z\otimes1+gh\otimes Z+(1-q^{-1})Xh\otimes Y.
+$$
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**解。** $g,h$ 不同，且各自阶至少二，因此 $1,g,h,gh$ 中与 $1$ 相异的三者也彼此不同。由 (51.8) 得
+$$
+ \begin{aligned}
+ P_{1,g}(H)&=k(1-g)\oplus kX,\\
+ P_{1,h}(H)&=k(1-h)\oplus kY,\\
+ P_{1,gh}(H)&=k(1-gh),\\
+ P_{1,1}(H)&=0.
+ \end{aligned}
+$$
+混合根元 $Z$ 非零且总次数二，其余乘有额外项 $(1-q^{-1})Xh\otimes Y$，其中标量非零、两个张量因子均非零，因此不能满足 $\Delta Z=Z\otimes1+gh\otimes Z$；这也与第三个空间仅在次数零上非零一致。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**解。** 群元 $a$ 为群状元，因此
+$$
+ \Delta(Xa)=\Delta(X)\Delta(a)
+           =(Xa)\otimes a+ga\otimes Xa.
+$$
+故 $Xa\in P_{a,ga}(H)$，且由基可知它非零并在总次数一。由于反极反乘法，
+$$
+ S(Xa)=S(a)S(X)=-a^{-1}g^{-1}X.
+$$
+这正是对斜本原方程施加反极卷积恒等式得到的结果；若希望将群元素移至右侧，可再利用 (51.3) 进行标量换序。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**解。** 例如 $\rho(g)=1$、$\rho(X)=x$，但 $gX=qXg$ 给
+$$
+ \rho(gX)=qx\ne x=\rho(g)\rho(X)
+$$
+（因 $q\ne1$ 且 $x\ne0$）。所以它不是代数同态。第 51.5 节用它只作余乘张量分量的线性投影：按玻色化公式，
+$$
+ (\rho\otimes\rho)\Delta_H(r\#a)
+   =\sum r_{(1)}\otimes r_{(2)}=\Delta_R(r).
+$$
+若 $r\#a$ 满足某个普通斜本原方程，投影的两边立即得到编织本原方程，因为 $\rho(a)=\rho(b)=1$ 对群元成立。该推论使用的是线性投影与余乘公式，不需要投影保持普通代数乘法。
+
+</div>
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**解。** $N=3$ 时 $N(N-1)/2=3$，$q^{-3}=1$，且 $q^{-1}=q^2$。所以
+$$
+ \kappa=(1-q^2)^3=1-3q^2+3q^4-q^6=3(q-q^2).
+$$
+所需关系是
+$$
+ \begin{aligned}
+ X^3&=\alpha(1-g^3),\\
+ Y^3&=\beta(1-h^3),\\
+ Z^3&=\gamma(1-g^3h^3)+3(q-q^2)\alpha\beta(1-h^3).
+ \end{aligned}
+$$
+其中 $\alpha,\beta,\gamma\in k$。第三式多出修正项，因为 $Z^3$ 的余乘中除了斜本原项，还有 $\kappa X^3h^3\otimes Y^3$。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**解。** $G_0,H_0$ 均为群状元，且相互交换，所以
+$$
+ \Delta(1-G_0H_0)
+ =1\otimes1-G_0H_0\otimes G_0H_0
+ =(1-G_0H_0)\otimes1+G_0H_0\otimes(1-G_0H_0).
+$$
+其相对于 $1,G_0H_0$ 的约化余乘为零。另一方面
+$$
+ \Delta(1-H_0)=(1-H_0)\otimes1+H_0\otimes(1-H_0),
+$$
+所以减掉 $(1-H_0)\otimes1+G_0H_0\otimes(1-H_0)$ 后，余下
+$$
+ (H_0-G_0H_0)\otimes(1-H_0)
+ =(1-G_0)H_0\otimes(1-H_0).
+$$
+这正与 (52.3) 中混合项的张量形式相同，因此乘以系数 $\kappa\alpha\beta$ 就能匹配，而第一个元素自己不能提供这种修正。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**解。** $N=2,M=3$ 时 $G_N=C_3\times C_3$，其群代数维数为九。三个提升关系都把中央多项式变量等同于该群代数中的元素，因此商中央子环仍同构于 $k[G_N]$，维数九。按 52.4 的自由基，$H_{\alpha,\beta,\gamma}$ 作为 $k[G_N]$ 模的自由秩为 $N^5=32$；所以提升代数的 $k$ 维数为 $9\cdot32=288$。也可直接由正规基 (52.6) 计数，得到 $2^3\cdot6^2=288$。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**解。** 过滤基 (52.6) 的总次数为 $a+2b+c$，因为群元的次数为零，所以在总次数一处只能有 $(a,b,c)=(1,0,0)$ 或 $(0,0,1)$。每个选择都可以带任意 $g^ih^j$（$0\le i,j<MN$），给出 $(MN)^2$ 个独立基元。由关联分次的过滤基论证，全部次数一的维数恰为 $2(MN)^2$，与参数无关。这两个方向分别是 $X,Y$，而混合根元 $Z$ 在总次数二层，虽是一个新的 PBW 方向，却不是新的次数一生成元。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**解。** $q=-1,N=2$ 给 $\kappa=(1+1)^2(-1)^{-1}=-4$。令 $G_0=g^2,H_0=h^2$，所需关系为
+$$
+ X^2=1-G_0,\qquad Y^2=1-H_0,\qquad
+ Z^2=-4(1-H_0).
+$$
+根据 (52.3)，$Z^2$ 的相对于 $1,G_0H_0$ 的约化余乘为
+$$
+ -4(1-G_0)H_0\otimes(1-H_0).
+$$
+而 $-4(1-H_0)$ 的相同约化余乘，由习题 52-ex02 的计算，亦等于该式。故两者之差是 $G_0H_0$ 型斜本原元，关系相容。若只令 $Z^2=0$，则余乘方程会留下
+$$
+ -4(1-G_0)H_0\otimes(1-H_0).
+$$
+在仅完成 $X^2,Y^2$ 提升之后，群代数仍嵌入（与 52.4 同样的中央多项式参数代入，仅保留 $Z^2$ 为自由变量），因此 $G_0,H_0$ 都是非平凡的二阶群元，两个张量因子各非零，特征零又使 $-4\ne0$，故此障碍确实非零。它解释了为何修正项不可随意删除。
+
+</div>
+
+## 第五十三章习题解答
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+此时 $T=X^2Z^2Y^2$，总次数为 $2+4+2=8$。因为 $g,h$ 的阶均为三，
+$$
+ \Gamma=g^4h^4=gh,\qquad \theta(g)=q^{-2}=q,\qquad \theta(h)=1.
+$$
+所以所求左积分、右积分分别可取
+$$
+ \Lambda_\ell=T\sum_{i,j=0}^2 q^i g^i h^j,
+ \qquad \Lambda_r=T\sum_{i,j=0}^2 g^i h^j.
+$$
+例如左乘 $g$ 时前式先获得因子 $q$，再把 $i$ 替换为 $i+1$，因子相互抵消；正次数根生成元左乘为零。后式右乘任意群元只重排各项，右乘根生成元为零。两者均非零，确实分别是积分。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+此时 $q=-1$，故 $\theta$ 恒为一，原代数的两条积分线由同一个非零元素 $T\sum_{a\in G}a$ 生成，所以 $H$ 幺模。
+
+但 $g,h$ 的阶为四，且为独立循环群因子。故 $\Gamma=g^2h^2\ne1$，且 $\Gamma^{-1}=\Gamma$。由 (53.6)，
+$$
+ \lambda_\ell(Tg^2h^2)=1,\qquad \lambda_r(T)=1,
+$$
+两泛函各自在其余所有 PBW 基元上为零。由于这两个支撑位置不同，积分线不同，$H^*$ 不幺模。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+将积分元素代入定义，有
+$$
+ \lambda_r\left(T\sum_{a\in G}\theta(a)a\right)=\theta(1)=1,
+ \qquad
+ \lambda_\ell\left(T\sum_{a\in G}a\right)=1.
+$$
+第一式只读取群因素为一的顶次项，第二式只读取群因素为 $\Gamma^{-1}$ 的顶次项。另一方面 $T$ 的次数 $D=4(N-1)>0$，由于 $\varepsilon(X)=\varepsilon(Y)=\varepsilon(Z)=0$，每个 $Ta$ 的余单位为零，从而 $\varepsilon(\Lambda_\ell)=0$。左积分线一维且非零，因而其中不存在余单位取一的积分。由 Hopf 代数 Maschke 定理，$H$ 不半单。配对归一化与余单位归一化不能混同。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+在 (53.7) 中施加 $\lambda_\ell$ 于第一槽，只有 $Ta\otimes a$ 可能留下非零项，其他第一槽次数均小于 $D$。因此
+$$
+ (\lambda_\ell\otimes\operatorname{id})\Delta(Ta)
+ =\lambda_\ell(Ta)a
+ =\lambda_\ell(Ta)\Gamma^{-1}.
+$$
+最后一步因为 $\lambda_\ell(Ta)\ne0$ 仅当 $a=\Gamma^{-1}$。对于所有较低次数基元，左右两式都为零。按基线性延拓，得到 $(\lambda_\ell\otimes\operatorname{id})\Delta(u)=\lambda_\ell(u)\Gamma^{-1}$ 对任意 $u\in H$ 成立。取 $u=T\Gamma^{-1}$ 还表明右端的群状元被该等式唯一确定。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+由反极公式 $S(X)=-g^{-1}X$、$S(Y)=-h^{-1}Y$ 与反乘法性，
+$$
+ S^2(X)=q^{-1}X,\qquad S^2(Y)=q^{-1}Y,\qquad
+ S^2(Z)=q^{-2}Z=-Z,\qquad S^2(g)=g,\quad S^2(h)=h.
+$$
+群状元 $p=g^{-2}h^{-1}$ 在 $X,Y,Z$ 上的共轭作用分别是 $q^{-1},q^{-1},q^{-2}$，在交换群 $G$ 上为恒等。因此 $S^2=\operatorname{Ad}_p$。$S^2$ 的阶为四（其在非零 $X$ 上即有此阶），故 $S^8=\operatorname{id}$ 且若 $d$ 为 $S$ 的阶，则 $d/\gcd(d,2)=4$。唯一可能为 $d=8$。
+
+</div>
+
+## 第五十四章习题解答
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+由 $q^3=1$ 和 (54.3)、(54.4) 得
+$$
+ \nu(g)=qg,\quad \nu(h)=h,\quad
+ \nu(X)=q^{-1}X,\quad \nu(Y)=qY,\quad \nu(Z)=Z.
+$$
+使用乘法性，
+$$
+ \nu(T)=(q^{-1}X)^2Z^2(qY)^2=q^{-2}q^2T=T.
+$$
+所以虽然各生成元的作用不同，顶次根基元整体不变；群因素若非单位则另受 $\theta$ 缩放。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+$Xv=T$，故 $\lambda(Xv)=1$。使用正规化关系，
+$$
+ \begin{aligned}
+ vX
+ &=q^{-(N-1)}T
+ -[N-1]_{q^{-1}}X^{N-2}Z^NY^{N-2}\\
+ &=qT.
+ \end{aligned}
+$$
+第二个等号用 $Z^N=0$ 和 $q^N=1$。于是 $\lambda(vX)=q$，且
+$\lambda(Xv)=q^{-1}\lambda(vX)=\lambda(v\nu(X))$。因为该数值非零，确实验证了 $\nu(X)$ 中的比例为 $q^{-1}$，不是 $q$ 的相反方向约定。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+$wY=T$，故 $\lambda(wY)=1$。另一方面
+$$
+ \begin{aligned}
+ Yw
+ &=q^{-(N-1)}X^{N-1}Z^{N-1}Y^{N-1}
+ -[N-1]_{q^{-1}}X^{N-2}Z^NY^{N-2}\\
+ &=qT.
+ \end{aligned}
+$$
+仍利用 $Z^N=0$。所以 $\lambda(Yw)=q=\lambda(wqY)$，与 $\nu(Y)=qY$ 精确一致。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+在 $N=2$ 时 $\nu=\operatorname{Ad}_p$，且 $p=g^{-2}h^{-1}=g^2h^3$ 是单位。右乘 $p^{-1}$ 是可逆线性映射，所以
+$\mu(z)=\lambda(zp^{-1})$ 保持 Frobenius 配对的非退化性。再用 Nakayama 恒等式，
+$$
+ \mu(uv)=\lambda(uvp^{-1})=\lambda(vp^{-1}\nu(u))
+ =\lambda(vup^{-1})=\mu(vu).
+$$
+所以 $\mu$ 是对称 Frobenius 泛函。在顶次基元上，
+$$
+ \mu(Ta)=\lambda(Tap^{-1})=\delta_{a,p}.
+$$
+唯一非零位置为 $Tg^2h^3$，其值为一。右乘群元不改变总次数，故其他所有低于最高次数的基元均具有值零。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+设正次数双边理想为 $I=\bigoplus_{d>0}H_d$。此处是未提升的分次代数，所以 $A=H/I\cong kG$。若存在任意 $p\in H^\times$ 使 $\nu(u)=pup^{-1}$，记商映射为 $\pi$，则在交换代数 $A$ 中
+$$
+ \pi(\nu(g))=\pi(p)\pi(g)\pi(p)^{-1}=\pi(g).
+$$
+然而 $\pi(\nu(g))=q^{-2}\pi(g)$，$\pi(g)$ 为单位且 $N>2$ 给 $q^{-2}\ne1$，矛盾。这只用单位在商中的像仍为单位，因此不限于群状元、不限于齐次元，更不要求已知 $H$ 的全部可逆元素。由对称代数判据，$H$ 不是对称代数。
+
+</div>
+
+## 第五十五章习题解答
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+此时 $T=XZY$，故
+$$
+ XT=X^2ZY=(1-G_0)ZY=ZY-ZYG_0.
+$$
+这两个正规基元的群标签不同，因为 $G_0=g^2\ne1$（$g$ 的阶为四），由 PBW 独立性得 $XT\ne0$。但 $G_0e_0=e_0$，所以 $XTe_0=0$。相应的群系数和 $\sum_{a\in G}\theta(a)a$ 在右乘或左乘 $G_0$ 与 $H_0$ 时不变，因此被乘 $e_0$ 固定。它与 $T$ 的乘积属于 $Ae_0$，故被 $X$ 左乘消去。对其他根元及右积分完全同理；群元的积分等式由群索引平移得到，不受这一提升关系影响。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+第 52 章已得到 $A$ 关于 $k[K]$ 的自由基
+$X^aZ^bY^c g^ih^j$，五个指数均在 $0,\ldots,N-1$。秩为 $N^5$。因为 $e_0$ 是非零中央幂等元，且每个 $c\in K$ 满足 $ce_0=e_0$，$k[K]e_0=ke_0$。乘上 $e_0$ 后原自由分解变为 $N^5$ 个一维空间的直和。因此中央直因子的维数为 $N^5$，与 $M$ 无关。当 $N=3,M=2$ 时，这个维数为 $243$，而完整代数维数为 $4\cdot243=972$。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+此时 $g,h$ 均有阶六，
+$$
+ \Gamma=g^4h^4\ne1,\qquad
+ \xi(g)=q^2\ne1,\qquad\xi(h)=1.
+$$
+$\Gamma$ 的两个独立群因子均为阶三，因此另有 $\Gamma$ 的阶为三。由于 $\xi\ne\varepsilon$，左积分不同时为右积分，故 $A$ 不幺模。另一方面 $\Gamma\ne1$ 使 (55.5) 中右积分泛函不能满足左积分槽位的公式（取 $u=T$ 即可看到差异），故 $A^*$ 也不幺模。这些判断对三个提升参数的所有取值成立。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+从 $u\notin F_{d-1}A$ 可在线性空间 $A$ 上选择线性泛函 $f$，使 $f|_{F_{d-1}A}=0$ 且 $f(u)=1$（先在 $F_{d-1}A$ 与 $u$ 的直和上指定，再扩充到基）。对任意 $i+j\le d$，由于 $d>0$，必有 $i<d$ 或 $j<d$。因而 $f\otimes f$ 在 $F_iA\otimes F_jA$ 上为零，所以在总过滤次数至多 $d$ 的整个子空间中也为零。但是 $(f\otimes f)(u\otimes u)=1$，这就证明了不属于该子空间。
+
+若 $u$ 是群状元，则 $\Delta(u)=u\otimes u$，而过滤余乘保证左边属于上述总过滤次数至多 $d$ 的子空间，故 $d>0$ 不可能。过滤次数零的部分就是 $kG$。其中若 $u=\sum_{a\in G}u_a a$ 是群状元，比较不同群标签的张量系数得到 $u_au_b=0$ 对 $a\ne b$；余单位取一说明恰有一个非零系数，且该系数为一。故只可能为原群元素。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+由第 55.4 节的分类，$ga\ne a$，故
+$$
+ P_{a,ga}(A)=k(a-ga)\oplus kXa.
+$$
+其维数为二，括号中的两个元构成一组基。由于两个循环因子独立且 $N\ge2$，$gha$ 与 $a,ga,ha$ 都不同，所以
+$$
+ P_{a,gha}(A)=k(a-gha),
+$$
+维数为一，唯一列出的非零元构成基。具体取 $a=1$ 时，$\Delta(Z)$ 保留了余乘项 $(1-q^{-1})Xh\otimes Y$；$1-q^{-1}\ne0$，两因子由 PBW 基非零，故这项不能消失。因此 $Z$ 不是 $(1,gh)$ 型斜本原元。改变 $Z^N$ 的关系并不改变 $Z$ 本身余乘中的该项。
+
+</div>
+
+## 第五十六章习题解答
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+因 $N=2$、$q=-1$，有 $T=XZY$。对于 $v=ZY$，
+$$
+ Xv=T,\qquad vX=Z(XY-Z)=-T-Z^2.
+$$
+第二式中的 $Z^2$ 是过滤次数零的中央群代数元素，不被 $\lambda$ 读取。于是 $\lambda(Xv)=1$、$\lambda(vX)=-1$，所以 $\lambda(Xv)=q^{-1}\lambda(vX)$。若 $v=T$，则
+$$
+ XT=\alpha(1-G_0)ZY,\qquad TX=-\alpha(1-G_0)ZY-XZ^2.
+$$
+左式和右式中的首项根次数为三，末项根次数为一，都低于 $D=4$，故 $\lambda(XT)=\lambda(TX)=0$。这具体演示了发生完整幂替换的项不能贡献最高泛函。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+$N=3$ 时 $q^3=1$。由 (56.2) 的乘法性，
+$$
+ \nu(X^3)=q^{-3}X^3=X^3,\qquad
+ \nu(Y^3)=q^3Y^3=Y^3,\qquad \nu(Z^3)=Z^3.
+$$
+群幂同样有 $\nu(G_0)=\nu(g)^3=q^{-6}g^3=G_0$ 和 $\nu(H_0)=H_0$。因此 $\nu$ 固定 $1-G_0,1-H_0,1-G_0H_0$ 以及这些元素的任意标量线性组合。在三个提升关系中，左右两端分别固定，故关系被保持，包括 $Z^3$ 所需的混合根余乘修正项。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+设 $e=e_\chi$，将乘 $e$ 的生成元简记为原名。这里 $s=-1,t=1$，而 $\kappa=-4$。代入 (56.7) 得
+$$
+ g^2=-e,\quad h^2=e,\quad X^2=2\alpha e,
+ \quad Y^2=0,\quad Z^2=2\gamma e.
+$$
+最后一式中的修正项因 $1-t=0$ 消失。直因子维数为 $2^5=32$。如果 $\alpha\ne0$，由于特征为零，$2\alpha\ne0$，故 $X\cdot (X/(2\alpha))=(X/(2\alpha))\cdot X=e$，即 $X^{-1}=X/(2\alpha)$（逆相对于单位 $e$）。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+展开 $e_\chi=M^{-2}\sum_{c\in K}\chi(c)^{-1}c$，用 $\lambda(Tc)=\delta_{c,1}$ 得
+$$
+ \lambda_\chi(Te_\chi)=\frac{\chi(1)^{-1}}{M^2}=\frac{1}{M^2}.
+$$
+这个数值相同不能推出直因子同构。例如取上题 $N=M=2$、$\alpha\ne0$。平凡特征直因子同构于 $M=1$ 的未提升代数，其有一维表示（根元送零，群元送一）。非平凡特征 $s=-1,t=1$ 的直因子没有任何一维表示：因为 $g$ 是单位且 $gX=-Xg$，一维表示中的标量 $X$ 必为零；但关系 $X^2=2\alpha e$ 强制它的平方非零。故两直因子不可能作为含幺代数同构，虽然上述泛函值一致。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+设有限维对称代数 $B$ 的对称 Frobenius 泛函为 $f$，$e$ 是非零中央幂等元。对 $u,v\in Be$，$f(uv)=f(vu)$，故其限制仍对称。若 $u\in Be$ 满足 $f(uv)=0$ 对所有 $v\in Be$ 成立，则任意 $w\in B$ 可写作 $we+w(1-e)$，且 $uw(1-e)=0$，所以 $f(uw)=0$ 对所有 $w\in B$ 成立。由非退化性 $u=0$；对称性保证另一槽也非退化。故 $Be$ 对称。
+
+对于有限直积 $B=\prod_{i=1}^r B_i$，每个因子是相应的中央幂等直因子，因此 $B$ 对称蕴含每个非零因子对称。反向若每个因子都有对称 Frobenius 泛函 $f_i$，则定义 $f((u_i))=\sum_i f_i(u_i)$。直积乘法逐因子进行，故 $f(uv)=f(vu)$。若对所有 $v$ 有 $f(uv)=0$，令 $v$ 仅第 $i$ 个坐标非零，得到 $f_i(u_iv_i)=0$ 对所有 $v_i$ 成立，故每个 $u_i=0$。这证明配对非退化，从而直积为对称代数。
+
+</div>

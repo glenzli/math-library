@@ -454,6 +454,96 @@
       "title": "第八十六章 Frolov 混合 Sobolev 求积误差与分离频率 Bessel 估计"
     },
     {
+      "id": "randomized-frolov-dilation-and-mean-square-error",
+      "file": "87_randomized_frolov_dilation_and_mean_square_error.md",
+      "title": "第八十七章 随机 Frolov 格膨胀、平移和均方求积误差"
+    },
+    {
+      "id": "boundary-transformation-and-randomized-frolov-optimality",
+      "file": "88_boundary_transformation_and_randomized_frolov_optimality.md",
+      "title": "第八十八章 非周期边界变换与随机混合求积的最优指数"
+    },
+    {
+      "id": "fractional-anisotropic-frolov-weighted-fourier-sampling",
+      "file": "89_fractional_anisotropic_frolov_weighted_fourier_sampling.md",
+      "title": "第八十九章 分数阶各向异性混合光滑性与 Frolov 加权 Fourier 取样"
+    },
+    {
+      "id": "fractional-mixed-randomized-cubature-interpolated-lower-bounds",
+      "file": "90_fractional_mixed_randomized_cubature_interpolated_lower_bounds.md",
+      "title": "第九十章 分数阶混合求积的随机最优速率及插值采样下界"
+    },
+    {
+      "id": "mixed-fractional-cubature-empty-dyadic-boxes-sharp-log-lower",
+      "file": "91_mixed_fractional_cubature_empty_dyadic_boxes_sharp_log_lower.md",
+      "title": "第九十一章 多尺度空盒与确定性混合求积的锐对数下界"
+    },
+    {
+      "id": "periodic-mixed-sobolev-hyperbolic-cross-widths",
+      "file": "92_periodic_mixed_sobolev_hyperbolic_cross_widths.md",
+      "title": "第九十二章 周期混合 Sobolev 的双曲交叉与线性信息最优逼近"
+    },
+    {
+      "id": "hyperbolic-cross-random-point-least-squares-stability",
+      "file": "93_hyperbolic_cross_random_point_least_squares_stability.md",
+      "title": "第九十三章 双曲交叉随机点值最小二乘及 Gram 稳定性"
+    },
+    {
+      "id": "noisy-fourier-least-squares-bias-variance-adaptive-lower",
+      "file": "94_noisy_fourier_least_squares_bias_variance_adaptive_lower.md",
+      "title": "第九十四章 有噪 Fourier 最小二乘的偏差—方差平衡与自适应下界"
+    },
+    {
+      "id": "best-n-term-orthogonal-approximation-and-weak-sequence-classes",
+      "file": "95_best_n_term_orthogonal_approximation_and_weak_sequence_classes.md",
+      "title": "第九十五章 正交基的最佳 N 项逼近与弱序列空间"
+    },
+    {
+      "id": "haar-nonlinear-bv-approximation-and-linear-width-gap",
+      "file": "96_haar_nonlinear_bv_approximation_and_linear_width_gap.md",
+      "title": "第九十六章 Haar 非线性逼近、有界变差函数及线性宽度差距"
+    },
+    {
+      "id": "adaptive-dyadic-tree-piecewise-constant-bv-certificates",
+      "file": "97_adaptive_dyadic_tree_piecewise_constant_bv_certificates.md",
+      "title": "第九十七章 自适应二进树的有界变差分片常数逼近与误差认证"
+    },
+    {
+      "id": "adaptive-continuous-linear-spline-bv-derivative-sharp-rate",
+      "file": "98_adaptive_continuous_linear_spline_bv_derivative_sharp_rate.md",
+      "title": "第九十八章 自适应连续线性样条与导数有界变差的二次逼近阶"
+    },
+    {
+      "id": "stieltjes-gauss-radau-pade-brackets",
+      "file": "99_stieltjes_gauss_radau_pade_brackets.md",
+      "title": "第九十九章 Stieltjes 函数的 Gauss–Radau 求积、对角 Padé 与双侧证书"
+    },
+    {
+      "id": "stieltjes-variational-monotonic-chebyshev-gap",
+      "file": "100_stieltjes_variational_monotonic_chebyshev_gap.md",
+      "title": "第一百章 Stieltjes 夹逼的变分单调性与 Chebyshev 残差收敛率"
+    },
+    {
+      "id": "interval-polynomial-sos-truncated-moments",
+      "file": "101_interval_polynomial_sos_truncated_moments.md",
+      "title": "第一百零一章 区间非负多项式的平方和表示与截断矩半正定判据"
+    },
+    {
+      "id": "stieltjes-even-moment-extremal-radau-noise",
+      "file": "102_stieltjes_even_moment_extremal_radau_noise.md",
+      "title": "第一百零二章 偶阶矩约束下 Stieltjes 最锐 Radau 夹逼与带噪矩证书"
+    },
+    {
+      "id": "stieltjes-odd-moment-gauss-lobatto-extremizers",
+      "file": "103_stieltjes_odd_moment_gauss_lobatto_extremizers.md",
+      "title": "第一百零三章 奇阶截断矩的 Gauss–Lobatto 最锐 Stieltjes 夹逼"
+    },
+    {
+      "id": "truncated-next-moment-sharp-schur-interval",
+      "file": "104_truncated_next_moment_sharp_schur_interval.md",
+      "title": "第一百零四章 下一阶截断矩的锐区间与 Schur 补计算"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

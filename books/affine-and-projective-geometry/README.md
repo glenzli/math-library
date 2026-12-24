@@ -50,6 +50,9 @@
 40. [两张高维二次曲面的公共交是否光滑，为什么由束的判别根决定](40_quadrics_pencil_discriminant_and_smooth_base_intersection.md)
 41. [两张二次超曲面的交为什么恰有那么多极大线性空间](41_two_quadrics_maximal_linear_spaces_and_sign_configurations.md)
 
+42. [把交比放进任意有界凸域，为什么仍得到一套完整的度量](42_hilbert_cross_ratio_support_metric_and_completeness.md)
+43. [为什么一块开单形的射影交比距离会变成对数坐标中的范数](43_hilbert_simplex_variation_norm_and_geodesics.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -69,3 +72,5 @@
 第三十八章由简单广义谱同时对角化圆锥曲线束，建立退化成员奇点和共同自极三角形；第三十九章以对偶二次式计算四条复公切线，并由平方比例、非实谱的实块区分实公共点与公切线数目。
 
 第四十、四十一章以判别根导数和各向同性核证明高维双二次完全交的光滑性判据，再由 Lagrange 插值权和循环向量分类偶维射影空间中双二次交的最大线性空间，得到全部交维数和十六直线交接图。
+
+第四十二、四十三章把 Klein 圆盘的交比距离推广至任意有界凸域，用支撑函数证明三角不等式、严格凸唯一测地与完备性，再以面函数对数坐标识别单形的完整变差范数模型、多面体的非满射嵌入及无穷小长度。

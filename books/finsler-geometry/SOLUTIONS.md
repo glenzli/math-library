@@ -2050,3 +2050,207 @@ $$
 **解 43.5。** 单位圆盘平移仍保持面积 $\pi$，所以 HT 密度始终一。原中心处极体还是单位圆盘，BH 密度一，比值一。当内部平移趋向边界，由上一章极体面积发散，BH 密度 $\pi/\Phi(s)$ 趋零，故比值趋零而不是至少一。因此 (43.7) 只保证在 Santaló 中心处的比较，不能推广到任意平移位置。
 
 </div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**44.1 解。** 立方体含单位球，$h_K(e_i)=1$，所以 $e_i$ 为接触方向。$\sum_{i=1}^d e_ie_i^T=I_d$ 且 $\sum c_i=d$，定理 44.3 给 $J(K)=B$。立方体的每个顶点 $\varepsilon\in\{-1,1\}^d$ 的长度为 $\sqrt d$，故外包含界在这些顶点达到等号；内接球在每个 $\pm e_i$ 与立方体相切。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**44.2 解。** $K$ 本身就是内接椭球，任何其他内接椭球都因体积单调性不超过 $|K|$，故最大椭球是 $K$（唯一性也可直接用命题 44.1 和定理 44.3）。线性变换 $T^{-1}$ 将它化为 $B$，每个单位向量均是接触方向；例如可用坐标单位向量的分解。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**44.3 解。** 三个方向分别是 $(1,0),(-1/2,\sqrt3/2),(-1/2,-\sqrt3/2)$。交叉项相消，而对角和分别为 $1+1/4+1/4=3/2$、$0+3/4+3/4=3/2$。即 $\sum_j u_ju_j^T=(3/2)I_2$，因此取同权 $c_j=2/3$ 得 $\sum c_ju_ju_j^T=I_2,\ \sum c_j=2$。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**44.4 解。** 接触支持条件给 $|u_i\cdot z|+|T^Tu_i|\le1$；结合接触分解，$\operatorname{tr}(TT^T)=\sum_i c_i|T^Tu_i|^2\le d$。又同样体积意味着 $(\det T)^2=1$，AM–GM 给 $\operatorname{tr}(TT^T)\ge d$，等号强制所有特征值为一，故 $TT^T=I$。于是 $|T^Tu_i|=1$，从支持条件得到每个 $u_i\cdot z=0$。由 $|z|^2=\sum_i c_i(u_i\cdot z)^2$，必有 $z=0$。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**44.5 解。** 若 $E\subset LK$ 是任意椭球，则 $L^{-1}E\subset K$ 是椭球，从最大性 $|L^{-1}E|\le |J(K)|$ 得 $|E|\le|\det L|\,|J(K)|=|LJ(K)|$。而 $LJ(K)\subset LK$，故最大性与唯一性给 $J(LK)=LJ(K)$。若群元素 $L$ 满足 $LK=K$，则 $LJ(K)=J(K)$；以 John 椭球为单位球的内积范数也被此群保存。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1 解。** $Q_d^\circ=\{\xi:\sum_i|\xi_i|\le1\}$，由 $\sum_i|\xi_i|\le\sqrt d|\xi|_2$，它含 $d^{-1/2}B$。将其放大 $\sqrt d$ 后，任取符号向量方向 $u_\varepsilon=\varepsilon/\sqrt d$，其支撑函数值为 $\sqrt d\|u_\varepsilon\|_\infty=1$，故均是接触方向。取每权 $d/2^d$，得 $\sum_\varepsilon(d/2^d)u_\varepsilon u_\varepsilon^T=I_d$，由充分性知放大后的 John 球为 $B$。所以 $J(Q_d^\circ)=d^{-1/2}B$；取极得 $L(Q_d)=\sqrt d B$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2 解。** 设中心椭球 $E=TB$，则 $E^\circ=T^{-T}B$，体积分别为 $|\det T|\kappa_d$ 与 $|\det T|^{-1}\kappa_d$，乘积 $\kappa_d^2$。这里的椭球按本章定义以零为中心。若 $K=E$，则自身是内接体积最大、外接体积最小者，故 $J(K)=L(K)=K$。在 (45.4) 中直接用 $T$ 可以令 $a=1$，而定义要求 $a\ge1$，所以距离为一。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3 解。** 切球为平面正方形，$J(K)$ 是欧氏单位圆，$|x|_J=\sqrt{x_1^2+x_2^2}$。下界的等号 $F(x)=|x|_J$ 恰在某坐标为零时成立；上界等号 $|x|_J=\sqrt2F(x)$ 恰在 $|x_1|=|x_2|$ 时成立。极体是面积为 $2$ 的菱形，$\kappa_2=\pi$，故 $\rho_{\rm BH}=\pi/4$、$\rho_{\rm HT}=2/\pi$、$\rho_J=1$。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4 解。** $d_F\le d_J\le\sqrt d\,d_F$ 使任一距离中到某点趋零等价于另一距离中趋零。因此拓扑相同；同样将两侧比较用于任意两项，Cauchy 性相互等价，且极限在两距离中一致，故完备性等价。最短曲线不由双 Lipschitz 比较决定：例如平面 $F=\max(|x_1|,|x_2|)$ 从 $(0,0)$ 到 $(1,0)$ 的路径 $t\mapsto(t,\min(t,1-t))$ 具有 $F$ 长度一（两段斜率为 $\pm1$），而 John 欧氏长度为 $\sqrt2$，大于直线欧氏距离一。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5 解。** 设坐标变换导数为 $T$，则新坐标中切球为 $TK_x$，John 椭球为 $TJ_x$，因为唯一最大性在线性变换下等变。新坐标的切体体积乘 $|\det T|$，极体按 $T^{-T}$ 变换，体积乘 $|\det T|^{-1}$。因此三个密度系数 $\kappa_d/|K_x|,\ |K_x^\circ|/\kappa_d,\ \kappa_d/|J_x|$ 均乘 $|\det T|^{-1}$；新坐标的基准体积元乘 $|\det T|$，所以密度本身良定义而且逐点比较与坐标无关。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1 解。** 一维椭球正是非退化闭区间，最大长度的内接区间只能为 $K$ 本身，中心 $(a+b)/2$，半径 $(b-a)/2$。归一化为 $[-1,1]$ 后，接触向量 $u_1=1,u_2=-1$，取权 $c_1=c_2=1/2$。则 $c_1u_1^2+c_2u_2^2=1$、$c_1u_1+c_2u_2=0$，恰给两条分解。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2 解。** 矩阵分解 $\sum c_i u_iu_i^{\mathsf T}=I_d$ 迫使 $u_i$ 张成 $\mathbb R^d$，所以至少 $d$ 个不同向量。若恰有 $d$ 个，它们必线性独立；但第二条分解以全为正且非零的系数给出线性依赖，矛盾。因此至少 $d+1$ 个。正单纯形恰有 $d+1$ 个给定接触方向，权重均为 $d/(d+1)$，满足两条分解，所以达到最少数。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3 解。** 若 $R=|x|=d$，外包含证明中的非负项和为
+
+$$
+\sum_i c_i(1-s_i)(s_i+R)=dR-R^2=0,\qquad s_i=x\cdot u_i.
+$$
+
+每个因子非负且 $c_i>0$，所以每项为零，迫使 $s_i=1$ 或 $s_i=-R=-d$。这只是对给定极点和选定接触分解所需的条件，本题不由此直接推出凸体必须是单纯形。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4 解。** 三向量之和为零，外积矩阵之和为 $\frac32 I_2$，取每个权 $2/3$ 即满足分解。三顶点是 $-2u_i$，即 $(-2,0),(1,-\sqrt3),(1,\sqrt3)$，它们各在两个其他接触支撑直线上且自己的内积为负二，故是对应三个交点。所有顶点到原点距离二，因此 $B\subset K\subset2B$，外界在顶点取等。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5 解。** 由接触支撑不等式与向量平衡，$\operatorname{tr}T\le d$。同体积给 $\det T=1$，AM–GM 又给 $\operatorname{tr}T/d\ge(\det T)^{1/d}=1$，故等号成立，所有特征值为一，因此 $T=I_d$。于是各接触条件成为 $c\cdot u_i\le0$，正权加权和为零强制每项零；接触向量张成全空间，因此 $c=0$。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**47.1 解。** 中心零时，两侧长度分别一与三，最大反向比为三，故 $s(K,0)=3$。中心一时平移区间为 $[-2,2]$，完全对称，所以 $s(K,1)=1$。当 $c\downarrow-1$，两侧长度为 $c+1$ 与 $3-c$，后者趋四而前者趋零，故其比值及不对称度趋于无穷。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**47.2 解。** 最小重心坐标 $1/6$，由 (47.4) 得 $s(K,c)=6-1=5$。三角形的最小不对称度为二，在三个重心坐标全为 $1/3$ 的重心处唯一取得。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**47.3 解。** 支撑函数为 $F(v)=|v|+c\cdot v$，而 John 中心正是 $c$，故 $\widetilde F(v)=|v|$，最大反向比为一。若令 $v$ 为单位向量，原比值为 $(1-c\cdot v)/(1+c\cdot v)$，随 $c\cdot v$ 严格递减，最大值在 $c\cdot v=-|c|$ 取得，等于 $(1+|c|)/(1-|c|)$（$c=0$ 时也给一）。当 $|c|$ 趋于一，该比值无界，因此原范数不自动受维数因子控制。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**47.4 解。** 对有序端点由 (47.8) 得 $d_g(x,y)\le d_F(x,y)-\psi(y)+\psi(x)\le d\,d_g(x,y)$。交换 $x,y$ 后得到另一条同类不等式，两个势差恰抵消，且 Riemann 距离关于端点对称。相加便得 $2d_g(x,y)\le d_F(x,y)+d_F(y,x)\le2d\,d_g(x,y)$。这依赖中心形式正合；若其积分依路径类别变化，则这一端点相消证明不适用。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**47.5 解。** John 余切椭球归一化为单位圆盘，则中心化余切球夹于半径一和二的圆盘之间，面积介于 $\pi$ 和 $4\pi$。其极体切球夹于半径 $1/2$ 和一的圆盘之间，面积介于 $\pi/4$ 和 $\pi$。HT 是余切面积除以 $\pi$，故在一至四之间且余切平移不改变它；调整后的 BH 为 $\pi$ 除以切球面积，也在一至四之间。但原余切球的中心未必为零，极体面积在平移时不保持，例如原点靠近单位余切球边界会使极体面积发散、原 BH 趋零，所以不能直接用此式控制原 BH。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**48.1 解。** 记长度 $\ell=b-a$，则差体 $D=[-\ell,\ell]$，交叠长度 $g(x)=(\ell-|x|)_+$，差体积比 $2\ell/\ell=2$。定理下界 $2^1=2$、上界 $\binom21=2$，均恰取等；任一区间本身就是一维单纯形，也是关于其中点对称的凸体。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**48.2 解。** 标准三角形面积 $1/2$，由上界单纯形等号其差体面积为 $\binom42/2=3$，差体除二面积按比例平方变成 $3/4$。故算术对称化后 HT 密度比为 $(3/4)/(1/2)=3/2$，正是 $R_2$。整体平移余切三角形不改变其体积或差体，因此选重心为零并不影响比值。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**48.3 解。** $P=1/4+1/8=3/8$，$N=1/2$，故 $\rho_D(x)=\max(P,N)=1/2$。由标准单纯形交叠公式，交叠体积比为 $(1-\rho_D(x))^3=(1/2)^3=1/8$。原三维单纯形体积为 $1/6$，交叠体积为 $1/48$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**48.4 解。** 切球 $B=[-1/b,1/a]$，余切球 $K=[-b,a]$。算术对称范数为 $(a+b)|v|/2$，其余切球长仍是 $a+b$，切球变为 $[-2/(a+b),2/(a+b)]$，长为 $4/(a+b)$。取 $\kappa_1=2$，HT 原密度与新密度均为 $(a+b)/2$，比值一；BH 原密度为 $2ab/(a+b)$，新密度 $(a+b)/2$，故比值 $(a+b)^2/(4ab)\ge1$，恰在 $a=b$ 取等。任一余切区间关于某点对称但它未必关于零点对称，所以前者总取等而后者只在原范数可逆时取等。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**48.5 解。** 两个点相隔半圈的坐标弧长为一。原有序距离可各自沿便宜方向走，均为一，故平均一。算术对称的长度代价为 $(1+3)/2=2$，其最短路径弧长一，距离二。因此 (48.9) 严格。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**49.1 解。** 差体除二为 $[-(1/a+1/b)/2,(1/a+1/b)/2]$，故 $F_{\rm m}(v)=2ab|v|/(a+b)$，恰为方向正反代价的调和平均，(49.2) 第一式取等。切球长度不变，所以 BH 密度比为一；新余切球长度 $4ab/(a+b)$，原长 $a+b$，故 HT 密度比为 $4ab/(a+b)^2\le1$，仅 $a=b$ 时取等。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**49.2 解。** $A_2(3)=4^2(1+1/9)/2^3=20/9$，$R_2=\binom42/4=3/2$。于是 BH 算术比值在 $[1,20/9]$，HT 算术比值在 $[1,3/2]$；BH 切球比值在 $[2/3,1]$、HT 切球比值在 $[9/20,1]$。各比值均以原范数的对应密度作为分母。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**49.3 解。** $\tau=3/5$、$1-\tau^2=16/25$。算术对称是 $F_{\rm a}(v)=\sqrt{v_1^2+v_2^2}$。切球对称为
+$F_{\rm m}(v)=\sqrt{(16/25)^2v_1^2+(16/25)v_2^2}$。
+由 (49.9)，$(1-\tau^2)^{3/2}=(4/5)^3=64/125$。原 $(\sigma_{\rm BH},\sigma_{\rm HT})=(64/125,1)$，切球对称为 $(64/125,64/125)$，算术对称为 $(1,1)$。两种范数及两种密度没有被简单互换。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**49.4 解。** 三者 BH 密度相同，特别 $\sigma_{\rm BH}(F_{\rm a})=\sigma_{\rm BH}(F)$，上一章的严格凸性等号判据已迫使原范数可逆。若仅切球对称化保持 BH，则由定理 49.2 只知原切球关于某点中央对称，中心不必在零点。例如 $\beta\ne0$ 的 Randers 切球是偏移椭球，BH 保持但范数不对称；所以只有切球一侧的等号不足以推出可逆性。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**49.5 解。** 将 $\Lambda=2$ 代入 (49.10)，得
+$(2/3)F\le F_{\rm m}\le(4/3)F$，
+$(3/4)F\le F_{\rm a}\le(3/2)F$。对所有连接 $x$ 至 $y$ 的路径积分后取下确界，得
+$(2/3)d_F(x,y)\le d_{F_{\rm m}}(x,y)\le(4/3)d_F(x,y)$，以及
+$(3/4)d_F(x,y)\le d_{F_{\rm a}}(x,y)\le(3/2)d_F(x,y)$。此外两可逆距离满足 $d_{F_{\rm m}}\le d_{F_{\rm a}}$。这些比较对任意有序端点均成立，尽管原 $d_F$ 一般不对称。
+
+</div>

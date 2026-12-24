@@ -49,6 +49,10 @@
 41. [张量积的各份最高权，怎样由有号折返读出来](41_racah_speiser_tensor_multiplicities_and_pieri_steps.md)
 42. [全旗标上的支配权：零次截面到底是谁的对偶](42_full_flags_dominant_borel_weil_and_kodaira.md)
 43. [A 型 Borel–Weil–Bott：为什么要先平移再排序](43_type_a_borel_weil_bott_by_adjacent_reflections.md)
+44. [第四十四章　上三角幂零李代数的外代数 Laplacian 与倒序集](44_type_a_nilradical_exterior_laplacian_and_inversion_sets.md)
+45. [第四十五章　倒序基的杯积、显式边界与上同调对偶](45_type_a_nilradical_cohomology_cup_product_and_duality.md)
+46. [第四十六章　整数外代数复形的能量收缩与挠素数界](46_integral_type_a_nilradical_energy_contraction_and_torsion_bounds.md)
+47. [第四十七章　四阶严格上三角复形的整数二挠与模二新类](47_strict_upper_triangular_rank_four_integral_torsion_and_mod_two.md)
 
 [习题解答](SOLUTIONS.md)
 

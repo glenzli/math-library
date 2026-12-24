@@ -229,6 +229,36 @@
       "title": "第四十三章　把线段和向外加一层圆角，所有 Steiner 系数为什么都能读自生成元的 Gram 行列式"
     },
     {
+      "id": "circumcircle-angles-and-discrete-willmore-nonnegativity",
+      "file": "44_circumcircle_angles_and_discrete_willmore_nonnegativity.md",
+      "title": "第四十四章　只量相邻三角形的外接圆交角，怎样算出反演不变的离散弯曲能量"
+    },
+    {
+      "id": "planar-delaunay-circle-angles-and-inscribed-convex-meshes",
+      "file": "45_planar_delaunay_circle_angles_and_inscribed_convex_meshes.md",
+      "title": "第四十五章　平面 Delaunay 翻边的角差为何正是局部圆角能量，球上凸网格怎样达到零"
+    },
+    {
+      "id": "polygonal-fenchel-equality-and-convex-order",
+      "file": "46_polygonal_fenchel_equality_and_convex_order.md",
+      "title": "第四十六章　空间闭合多边形总转角恰为一圈，为什么一定是按边界顺序走过的凸多边形"
+    },
+    {
+      "id": "discrete-willmore-zero-rigidity-from-inverted-stars",
+      "file": "47_discrete_willmore_zero_rigidity_from_inverted_stars.md",
+      "title": "第四十七章　每个反演星都是凸多边形，为什么整个零能量网格必须成为凸的球内接曲面"
+    },
+    {
+      "id": "local-steiner-curvature-measures-and-hausdorff-continuity",
+      "file": "48_local_steiner_curvature_measures_and_hausdorff_continuity.md",
+      "title": "第四十八章　多面体的棱和顶点曲率怎样变成局部测度，为什么凸逼近时它们会收敛"
+    },
+    {
+      "id": "position-normal-support-measures-and-anisotropic-curvature",
+      "file": "49_position_normal_support_measures_and_anisotropic_curvature.md",
+      "title": "第四十九章　为了保留曲率方向，怎样把最近点和外法向一起记录并证明各向异性积分收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

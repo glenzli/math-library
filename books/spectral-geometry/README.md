@@ -55,6 +55,18 @@
 41. [两群不同的对称识别，为什么能留下完全一样的频谱](41_sunada_almost_conjugacy_and_fano_plane_quotients.md)
 42. [七点与七条线之间的一张关联矩阵，怎样把振型整个搬到另一曲面](42_fano_incidence_unitary_transplantation_and_form_spectra.md)
 
+43. [平直环面的谱记录哪一个格子，格子的 Theta 级数怎样重排](43_flat_torus_dual_lattice_and_theta_doubling.md)
+44. [两张十六维环面的每个频率都一样，最短向量却能证明它们不同](44_even_unimodular_lattice_theta_and_nonisometric_tori.md)
+
+45. [格点高斯和怎样把大尺度与小尺度互换，再将谱幂级数延拓到整个复平面](45_epstein_zeta_mellin_poisson_and_functional_equation.md)
+46. [无穷多个正频率的乘积如何正规化，平直环面整体缩放为什么只留下平方因子](46_torus_zeta_determinant_scaling_and_circle_value.md)
+
+47. [二维平直环面的谱行列式，为什么能化成一个指数收敛的复乘积](47_flat_two_torus_eta_product_and_zeta_determinant.md)
+48. [在同面积的二维平直环面里，为什么六角格而不是正方格使谱行列式最大](48_modular_fundamental_domain_and_hexagonal_determinant_maximum.md)
+
+49. [环面不再要求振型绕一圈后相位原样返回，谱行列式会变成怎样的乘积](49_twisted_two_torus_determinant_and_quasiperiodic_product.md)
+50. [近乎平凡的绕行相位为什么只多出一个小本征值，矩形环面又在哪里让行列式最大](50_flat_holonomy_determinant_limit_and_rectangular_maximum.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -74,3 +86,11 @@
 第三十九章用 Fourier 有限维归约算圆盘加权 Steklov 双频率的一、二阶分裂，并核对 Möbius 权全谱不变；第四十章按快速振荡权的能量型误差及高频预解，给定固定幅度的低频收敛与精确首阶下降。
 
 第四十一章从不变空间的字符投影证明 Sunada 判据，计算 Fano 点线稳定子的等置换迹并构造非同构等谱覆盖；第四十二章用关联矩阵和 Gram 归一化显式移植振型，并给 Hodge 形式谱及不变势算子的相容移植。
+
+第四十三、四十四章推广一般平直环面的对偶格 Fourier 谱，以二维奇偶双射证明 Jacobi 四次恒等式，再从偶自对偶格 E8⊕E8 与 D16+ 的 Theta 完全相等、最短向量非正交图不同，给出十六维等谱非等距平直环面。
+
+第四十五章用格Gaussian周期化与Mellin积分建立Epstein完成函数的全平面延拓、对偶方程和留数；第四十六章扣除零模定义平直环面ζ正规化行列式，证明尺度律和实尾积分表达，通过一维对偶关系精确计算圆周值。
+
+第四十七章分离双格坐标并用 Poisson 与 Gamma 积分严格求二维环面行列式的 eta 乘积；第四十八章用短基模区域、指数级数显式横向单调和竖向凹性、六角固定点证明单位面积行列式唯一最大。
+
+第四十九章在平移的双格谱上使用 Hurwitz ζ 特殊值与 Poisson 和推导平坦相位行列式的指数乘积，处理整数频带及趋零小谱；第五十章从任意维热迹证明相对行列式公式、平凡相位的去模连续极限和矩形格全半周相位的唯一最大性。

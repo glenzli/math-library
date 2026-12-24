@@ -219,6 +219,46 @@
       "title": "第四十一章　自旋四维流形的签名为什么必须按十六跳动，复超曲面怎样给出实例"
     },
     {
+      "id": "spin-c-lifts-determinant-lines-and-line-twists",
+      "file": "42_spin_c_lifts_determinant_lines_and_line_twists.md",
+      "title": "第四十二章　当自旋提升被模二类挡住时，一条复线丛怎样消去这个障碍"
+    },
+    {
+      "id": "spin-c-four-dimensional-index-and-bordism-numbers",
+      "file": "43_spin_c_four_dimensional_index_and_bordism_numbers.md",
+      "title": "第四十三章　Spin^c 四维流形的行列式平方和签名怎样留下两个配边整数"
+    },
+    {
+      "id": "complex-bordism-degrees-two-four-chern-numbers-and-todd",
+      "file": "44_complex_bordism_degrees_two_four_chern_numbers_and_todd.md",
+      "title": "第四十四章　稳定复曲面有两项 Chern 数，为什么它们必须落在一个指数十二的整数格中"
+    },
+    {
+      "id": "complex-bordism-degree-six-milnor-basis-and-chern-lattice",
+      "file": "45_complex_bordism_degree_six_milnor_basis_and_chern_lattice.md",
+      "title": "第四十五章　实六维的射影三维空间为什么还不够，Milnor 超曲面怎样补出全部 Chern 数的整数约束"
+    },
+    {
+      "id": "complex-bordism-degree-eight-chern-lattice-and-todd",
+      "file": "46_complex_bordism_degree_eight_chern_lattice_and_todd.md",
+      "title": "第四十六章　实八维的五项 Chern 数怎样精确识别复配边，为什么 Todd 数和 Newton 数还不够"
+    },
+    {
+      "id": "complex-bordism-degree-ten-milnor-newton-and-chern-lattice",
+      "file": "47_complex_bordism_degree_ten_milnor_newton_and_chern_lattice.md",
+      "title": "第四十七章　实十维的最小 Newton 读数为什么是一，怎样用两个 Milnor 超曲面实现完整七维 Chern 格"
+    },
+    {
+      "id": "complex-bordism-newton-partition-triangular-lattice-degree-twelve",
+      "file": "48_complex_bordism_newton_partition_triangular_lattice_degree_twelve.md",
+      "title": "第四十八章　为什么把 Chern 数换成一整列 Newton 乘积，就能逐层解出实十二维的配边整数坐标"
+    },
+    {
+      "id": "complex-bordism-degree-fourteen-milnor-generator-and-lattice-index",
+      "file": "49_complex_bordism_degree_fourteen_milnor_generator_and_lattice_index.md",
+      "title": "第四十九章　为什么射影七维空间的八倍 Newton 读数还不够，怎样构造实十四维的十五维整数格"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -629,6 +629,86 @@
       "title": "第一百二十三章 实二次 Julia 集的压力零点与 Bowen 维数公式"
     },
     {
+      "id": "cantor-julia-gibbs-cylinder-measure-and-ahlfors-regularity",
+      "file": "124_cantor_julia_gibbs_cylinder_measure_and_ahlfors_regularity.md",
+      "title": "第一百二十四章 Cantor Julia 的 Gibbs 圆柱概率与 Ahlfors 正则性"
+    },
+    {
+      "id": "green-measure-dimension-strict-gap-via-relative-entropy",
+      "file": "125_green_measure_dimension_strict_gap_via_relative_entropy.md",
+      "title": "第一百二十五章 Green 测度维数的严格亏损与相对熵判据"
+    },
+    {
+      "id": "cantor-julia-variational-pressure-unique-equilibrium",
+      "file": "126_cantor_julia_variational_pressure_unique_equilibrium.md",
+      "title": "第一百二十六章 Cantor Julia 的压力变分原理与唯一平衡概率"
+    },
+    {
+      "id": "cantor-julia-lyapunov-multifractal-legendre-spectrum",
+      "file": "127_cantor_julia_lyapunov_multifractal_legendre_spectrum.md",
+      "title": "第一百二十七章 Cantor Julia 的 Lyapunov 多重分形与 Legendre 维数谱"
+    },
+    {
+      "id": "cantor-julia-endpoint-entropy-spectrum-block-concatenation",
+      "file": "128_cantor_julia_endpoint_entropy_spectrum_block_concatenation.md",
+      "title": "第一百二十八章 Cantor Julia 端点指数谱与受控符号块拼接"
+    },
+    {
+      "id": "cantor-julia-irregular-lyapunov-sets-and-interval-spectra",
+      "file": "129_cantor_julia_irregular_lyapunov_sets_and_interval_spectra.md",
+      "title": "第一百二十九章 Cantor Julia 不规则 Lyapunov 点集及区间极限谱"
+    },
+    {
+      "id": "cantor-julia-transfer-operator-coupling-spectral-gap",
+      "file": "130_cantor_julia_transfer_operator_coupling_spectral_gap.md",
+      "title": "第一百三十章 Cantor Julia 转移算子的正特征函数与耦合谱隙"
+    },
+    {
+      "id": "cantor-julia-analytic-pressure-asymptotic-variance-strict-curvature",
+      "file": "131_cantor_julia_analytic_pressure_asymptotic_variance_strict_curvature.md",
+      "title": "第一百三十一章 Cantor Julia 解析压力、渐近方差及严格正曲率"
+    },
+    {
+      "id": "meromorphic-nevanlinna-characteristic-first-fundamental-theorem",
+      "file": "132_meromorphic_nevanlinna_characteristic_first_fundamental_theorem.md",
+      "title": "第一百三十二章 亚纯函数的 Nevanlinna 特征与第一基本定理"
+    },
+    {
+      "id": "ahlfors-shimizu-spherical-area-and-rationality",
+      "file": "133_ahlfors_shimizu_spherical_area_and_rationality.md",
+      "title": "第一百三十三章 Ahlfors–Shimizu 球面面积特征及有理性逆定理"
+    },
+    {
+      "id": "poisson-jensen-and-finite-order-logarithmic-derivative",
+      "file": "134_poisson_jensen_and_finite_order_logarithmic_derivative.md",
+      "title": "第一百三十四章 Poisson–Jensen 公式与有限阶的对数导数引理"
+    },
+    {
+      "id": "nevanlinna-second-fundamental-theorem-finite-order",
+      "file": "135_nevanlinna_second_fundamental_theorem_finite_order.md",
+      "title": "第一百三十五章 有限阶亚纯函数的第二基本定理与亏值约束"
+    },
+    {
+      "id": "finite-exceptional-values-exponential-rational",
+      "file": "136_finite_exceptional_values_exponential_rational.md",
+      "title": "第一百三十六章 有限阶亚纯函数的两个有限原像目标与指数—有理分解"
+    },
+    {
+      "id": "truncated-defects-ramification-elliptic-sharpness",
+      "file": "137_truncated_defects_ramification_elliptic_sharpness.md",
+      "title": "第一百三十七章 截断亏值、完全分歧值预算与椭圆函数的锐例"
+    },
+    {
+      "id": "nevanlinna-rational-composition-characteristic",
+      "file": "138_nevanlinna_rational_composition_characteristic.md",
+      "title": "第一百三十八章 有理复合的 Nevanlinna 特征增长、球面势能与次数乘法"
+    },
+    {
+      "id": "rational-composition-ramification-defects",
+      "file": "139_rational_composition_ramification_defects.md",
+      "title": "第一百三十九章 有理复合中的亏值传递、分歧预算与指数锐族"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

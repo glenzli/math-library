@@ -2161,3 +2161,293 @@ $$
 **解 42.5。** $V$ 不变意味着 $V\,\rho(g)f=\rho(g)(Vf)$，而 $\Delta$ 本来等距不变，故 $\Delta+V$ 与所有群作用交换。按点标签形成七分量，$B$ 或 $U$ 的常数系数求和也交换该算子的逐分量作用，所获线标签族下降后就满足对应的 $\Delta+V$ 特征方程。若 $V$ 并不满足不变性，第一步交换关系已失败，甚至可能不下降到相应商面，因此不能照搬。微分形式上的外微分 $d$ 与拉回交换，又与固定矩阵的有限求和交换，故每次移植都和 $d$ 相容，给不同次数间自然的复形同构；再由等距作用和伴随可得到 Hodge Laplace 的谱相容性。
 
 </div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** $B^{-\mathsf T}=\begin{pmatrix}1/2&0\\-1/2&1\end{pmatrix}$，故 $L^*=\{(m/2,n-m/2):m,n\in\mathbb Z\}$，$V=2$。若 $m=0$ 且向量非零，平方长度至少一；若 $|m|\ge2$，第一坐标平方即至少一。若 $|m|=1$，第二坐标为半整数，最小绝对值 $1/2$，共有两个可能的 $n$ 对应每个 $m$，恰得四个平方长度 $1/2$ 的向量。因此第一正 Laplace 特征值 $2\pi^2$，重数四。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** 由长度平方相乘 $r^2$ 得 $\Theta_{rM}(q)=\Theta_M(q^{r^2})$。而 $\langle\xi,rv\rangle\in\mathbb Z$ 对所有 $v\in L$ 等价于 $r\xi\in L^*$，故 $(rL)^*=r^{-1}L^*$。代入 (43.5) 得 $Z_{T_{rL}}(t)=Z_{T_L}(t/r^2)$，周期伸长使所有正特征值下降一个 $r^{-2}$ 倍。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** 两级数平方的系数因子之差为 $1-(-1)^{m+n}$，同奇偶时为零、异奇偶时为二。因此所求子级数为 $\tfrac12(\theta_3(q)^2-\theta_4(q)^2)$，由 (43.7) 正是 $\theta_2(q^2)^2$；也可直接用 $(m,n)\leftrightarrow((m+n)/2,(m-n)/2)$ 将异奇偶点一一对应到两个半整数坐标。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 对 $q^3$ 以下系数，$\theta_3(q)$ 与 $1+2q$、$\theta_4(q)$ 与 $1-2q$ 相同。四次幂作差，$q$ 系数为 $2\binom41 2=16$，$q^3$ 系数为 $2\binom43 2^3=64$。另一方面 $\theta_2(q)=2q^{1/4}(1+q^2+O(q^6))$，四次幂为 $16q(1+4q^2+O(q^4))$，所以两系数分别也是 $16,64$。这些有限数据不限制更高阶系数，真正的全谱对应依赖 (43.9) 对所有正参数成立。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** 标准格自对偶，最小正平方长度一恰有一个坐标为 $\pm1$，其余为零，故频率值 $4\pi^2$ 的重数为 $2d$。$d\ge2$ 时平方长度二可取两个不同坐标分别为 $\pm1$，其余为零，共 $4\binom d2$ 种，对应 $8\pi^2$。级数 $\Theta_{\mathbb Z^d}(q)=(1+2q+2q^4+\cdots)^d$ 的 $q$ 与 $q^2$ 系数正为上述两数。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**解 44.1。** 第一向量为 $h+0$，第二向量为整数偶和点，平方长度均为二；由偶性不可能有更短的非零向量。其内积为 $1/2+1/2=1$。第三向量减去 $h$ 后有七个坐标为 $-1$、一个为零，整数坐标和为奇数，故不在 $h+D_8$；它含半整数坐标，也不在 $D_8$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**解 44.2。** 整数平方长度四，只有一个坐标 $\pm2$ 或四个坐标 $\pm1$ 两种形态，都自动满足偶和。故数量是 $2\cdot8+2^4\binom84=16+1120=1136$。半整数部分最小平方长为二；若要四，必须有恰好一个坐标绝对值由 $1/2$ 变为 $3/2$，其平方增加二，不能有其他增量。任选该指标有八种；在每一种中有 $2^8$ 个符号组合，但改变任一非特殊坐标的符号会翻转对应整数向量的和的奇偶性，且是无固定点对合，因此恰有一半为偶和，即 $8\cdot2^7=1024$。总数为 $2160$。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**解 44.3。** 对 $M$，平方长四的分配可以是 $(4,0),(2,2),(0,4)$，因分量平方长均偶。数量为 $2\cdot2160+240^2=61920$。对 $N$ 的整数部分，一个 $\pm2$ 或四个 $\pm1$ 的数目为 $32+16\binom{16}4=29152$；半整数部分最小平方长四，必须全取 $\pm1/2$，偶数负号有 $2^{15}=32768$ 种，故合计 $61920$。这核对了 (44.6) 的平方长度四系数。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**解 44.4。** 整数最短向量为 $\pm e_i\pm e_j$，同命题 44.2 的支撑集证明（这里只需要至少三个指标）可知它们的子图连通。任取半整数最短向量 $u$，每个坐标均为 $\pm1/2$。选择不同的 $i,j$，令 $v=\operatorname{sgn}(u_i)e_i+\operatorname{sgn}(u_j)e_j$，它是整数最短向量，且 $\langle u,v\rangle=1$。故每个半整数顶点都连到已连通的整数子图。于是 $E_8$ 的最短向量图连通，而 $M$ 的两个非空族各自连通、跨族无边，恰有两个连通分量。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**解 44.5。** 由 $M^*=M,N^*=N$，伸缩后的对偶格分别为 $r^{-1}M,r^{-1}N$，Theta 级数仍由 (44.6) 全等，故保持等谱。若有等距，引理 44.3 给 $Q(rM)=rN$，两边除以 $r$ 得 $QM=N$，与非正交图连通性相反。两对偶格的最小正平方长度均为 $2/r^2$，对应正特征值 $8\pi^2/r^2$，重数仍为 $480$。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1 解。** $M^*=\ell^{-1}\mathbb Z$，基本体积 $\ell$。由 (45.1)，
+
+$$
+ \sum_{n\in\mathbb Z}e^{-\pi t\ell^2n^2}
+ =\frac1{\ell\sqrt t}\sum_{n\in\mathbb Z}e^{-\pi n^2/(\ell^2t)}.
+$$
+
+$t\downarrow0$ 时右端零项等于 $\ell^{-1}t^{-1/2}$，其余项相对为 $O(e^{-c/t})$，故主项符合 (45.2)。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2 解。** 初始收敛区域有 $|rv|^{-2s}=r^{-2s}|v|^{-2s}$，逐项求和得所述等式，由亚纯延拓唯一性延及全平面（极点按亚纯意义）。在 $s=a=d/2$，留数乘 $r^{-2a}=r^{-d}$，与格基本体积乘 $r^d$ 后的 (45.7) 一致。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3 解。** 由于两个 $I$ 函数整，$s=0$ 时有 $I_M(0),V^{-1}I_{M^*}(a)$ 的有限值。第三项 $V^{-1}/(s-a)$ 取值为 $-V^{-1}/a$，第四项为极点 $-1/s$。故有限常数项为 $I_M(0)+V^{-1}I_{M^*}(a)-V^{-1}/a$，即下一章的 $C_M$。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4 解。** 因 $V=1$ 且 $M$ 与对偶正交等价，其 $\Lambda$ 相同，故 $\Lambda_M(s)=\Lambda_M(d/2-s)$。在 $s=d/4$ 无极点，两边求导得 $\Lambda_M'(d/4)=-\Lambda_M'(d/4)$，所以导数为零。但 $E_M(s)=\pi^s\Lambda_M(s)/\Gamma(s)$，对它求导时，全纯因子本身可能有非零导数且 $\Lambda_M(d/4)$ 也未必为零，故不能从上式单独推出 $E_M'$ 为零。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5 解。** 右半平面相等使亚纯延拓相等，故在同一极点 $d/2$ 的留数相等。由 (45.7) 两者基本体积 $V$ 必相等。若长度 Theta 和相等，直接作 Mellin 积分 (45.4) 得完成函数相等，再除 Gamma 因子即得 $E_M$ 相等，因此结论同样成立。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1 解。** 周期乘三，正特征值除以九，热迹变为 $Z_{T_L}(t/9)$。谱 ζ 变成 $3^{2s}\zeta_{T_L}(s)$，所以零点仍是 $-1$。根据 (46.4)，去零模行列式乘九。二维体积也乘九，故 (46.5) 的归一量不变。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2 解。** 由 (46.4)，$\log\det{}'\Delta_{T_{rL}}=\log\det{}'\Delta_{T_L}+2\log r$，故对 $\log r$ 的导数为二。$\log(V_{rL}^{2/d})=(2/d)\log(r^dV_L)=2\log r+(2/d)\log V_L$，其导数也为二；相减得到归一量的对数导数为零。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3 解。** 此时 $V_L=1$，Theta 和 $\vartheta_{L^*}=\vartheta_L$，故 $I_{L^*}(0)=I_L(0)$。令 $a=d/2$，代入 (46.7) 得
+
+$$
+ \log\det{}'\Delta_{T_L}=\gamma-\log(4\pi)-I_L(0)-I_L(a)+1/a.
+$$
+
+两个积分从一到无穷且指数尾部可控。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4 解。** 周期 $2\pi$ 时谱值为 $n^2,\ n\ne0$，所以谱 ζ 是 $2\zeta_{\mathbb R}(2s)$，零点导数 $4\zeta_{\mathbb R}'(0)=-2\log(2\pi)$。行列式为 $(2\pi)^2=4\pi^2$。长度为三时由定理 46.4 得 $9$，与以 $3/(2\pi)$ 倍缩放的尺度律一致。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5 解。** 完全等谱使 (46.1) 在初始收敛区域逐项相等，从而延拓相同。式 (46.2) 留数相等给 $V_L$ 相等；零点导数相等给行列式相等。但行列式只记录亚纯函数在一点的一个导数，本章没有证明该标量能复原全部 ζ 函数或谱表。因此不能用已证结论从行列式相等逆推出完全等谱。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**解 47.1。** 此时 $x=1/2,y=2$，故特征值为 $\lambda_{m,n}=\pi^2((n-m/2)^2+4m^2)$。格平行四边形面积为二，要得到面积一须对两个周期同时乘 $2^{-1/2}$，特征值因此全乘二，正规化行列式按尺度律乘 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**解 47.2。** $Z_0(0)=2\zeta_R(0)=-1$。$Z_1$ 的其他因子在零点有限，而 $1/\Gamma(s)$ 有一阶零点，故 $Z_1(0)=0$。同理 (47.3) 的积分和在零点全纯，$Z_2(0)=0$。三部分相加为负一，与扣除零模的 Epstein ζ 计算一致。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**解 47.3。** 代入 $a=2,b=\pi$，公式 (47.6) 给 $\sqrt\pi/\pi\cdot e^{-4\pi}=e^{-4\pi}/\sqrt\pi$。在 Poisson 求和中 $b=\pi|k|$，积分只依赖 $k^2$ 且为严格正，公式中的 $b$ 由平方根取正值产生，所以负 $k$ 的贡献也具有同样正系数，不能写成 $1/k$ 让负半轴项改变符号。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**解 47.4。** $y=1$ 已为单位面积，$q=e^{-2\pi}$。取前三个乘积因子给 $\mathcal D_3=e^{-\pi/3}\prod_{m=1}^3(1-q^m)^4$。由 (47.10) 乘四，$|\log\mathcal D-\log\mathcal D_3|\le4q^4/((1-q)(1-q^4))$。所有因子在零与一之间，故 $\mathcal D\le\mathcal D_3$，该界控制对数的截断差值。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**解 47.5。** 由 (47.9)，$\log\mathcal D(iy)=\log y-\pi y/3+4\sum_{m\ge1}\log(1-e^{-2\pi my})$。用 (47.10) 取 $M=0$，其尾和绝对值为 $O(e^{-2\pi y}/(1-e^{-2\pi y})^2)=O(e^{-2\pi y})$，故得渐近式。线性负项占主导，行列式趋零；面积虽固定，周期比例无限退化使正规化谱行列式降低。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**解 48.1。** 用第二格向量减两倍第一格向量，相当于 $\tau\mapsto\tau-2$，得到 $3i$，满足实部绝对值不超过 $1/2$ 且模大于一。再作模变换 $-1/\tau$，$3i$ 变为 $i/3$，所以 $\mathcal D(3i)=\mathcal D(i/3)$；后者不在标准基本区域，但代表同一归一化等距形状。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**解 48.2。** 由 (48.4) 得 $y\mapsto H(0,y)$ 严格凹，且模变换的 $y$ 与 $1/y$ 对称使在一处导数为零，故在 $y>1$ 严格递减。于是 $\mathcal D(i)>\mathcal D(2i)>\mathcal D(3i)$。而 $\mathcal D(i/2)=\mathcal D(2i)$，因为两者通过 $-1/\tau$ 互换。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**解 48.3。** 从 $\sum_{j\ge1}\varrho^j=\varrho/(1-\varrho)$ 出发，连续三次作用 $\varrho\,d/d\varrho$，其结果为 $\varrho(1+4\varrho+\varrho^2)/(1-\varrho)^4$。有理因子随正 $\varrho$ 增加（分子增加且分母减少），在 $1/200$ 处为 $(1+4/200+1/40000)/(199/200)^4$，直接通分比较小于 $11/10$，故在整个给定区间也严格小于该值。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**解 48.4。** 固定点方程为 $\tau^2-\tau+1=0$，上半平面的根为 $\tau_0=1/2+i\sqrt3/2$。复导数 $g'(\tau_0)=1/\tau_0^2=e^{-2\pi i/3}$。由模不变性 $H\circ g=H$ 在固定点求微分，得到实协向量 $dH$ 在该非平凡旋转的拉回下固定；其唯一固定的实协向量是零，所以两个偏导均为零。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**解 48.5。** 面积为 $V$ 的格由面积一的相似格整体乘 $\sqrt V$ 得到，按尺度律其行列式恰乘 $V$。固定面积时这个因子对于所有形状相同，所以最优仍为六角格 $\tau_0$。实际去零模的最大行列式为 $V\mathcal D(\tau_0)=V(\sqrt3/2)|\eta(1/2+i\sqrt3/2)|^4$；若另外除以面积作无量纲归一化，则最大值只为 $\mathcal D(\tau_0)$。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**49.1 解。** $B_2(1/2)=-1/12$，且 $x=b=0$；所以前因子为 $e^{\pi/3}$，$m+1/2$ 的绝对值取 $j+1/2$ 两遍（$j\ge0$），故
+
+$$
+ \det\Delta_{1/2,0}=e^{\pi/3}
+     \prod_{j=0}^\infty (1-e^{-4\pi(j+1/2)})^4.
+$$
+
+由 (49.1)，$\lambda_{mn}=\pi^2n^2+4\pi^2(m+1/2)^2$，最低值在 $n=0$、$m=0,-1$ 时取得，都是 $\pi^2$；重数为二，没有其他指数同时取得该值。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**49.2 解。** 直接代入 $B_2(a)=a^2-a+1/6$，得 $B_2(1/3)=B_2(2/3)=-1/18$，$B_2(1/2)=-1/12$。当 $y=3$，指数前因子分别为 $e^{\pi/3},e^{\pi/3},e^{\pi/2}$。这只是整个行列式的一部分，不能仅比较此前因子便判断斜格所有相位的最优者。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**49.3 解。** 正频带 ζ 值为两支 Hurwitz ζ 在零点的和，即零；其指数导数公式给 $4\sin^2(\pi/2)=4$。缩放周长使带内每个谱值除以 $r^2$，相应 ζ 函数乘 $r^{2s}$，零点导数因原零点值为零而不变，所以该频带行列式仍为四。此处没有需单独去除的零本征值。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**49.4 解。** $x=0$ 时每个乘积因子都为 $1-2r_m\cos(2\pi b)+r_m^2$，其中 $r_m=e^{-2\pi|m+a|y}\in(0,1)$。若 $0\le b_1<b_2\le1/2$，则 cos 严格减少，因此各因子严格增加。乘积在两点正且收敛，有限乘积之比至少为选定一项的比值（严格大于一），取极限仍严格大于一。指数前因子与 $b$ 无关，故整体严格递增。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**49.5 解。** 此时 $m=0$ 因子为 $4\sin^2(\pi b)$，除以 $4\pi^2b^2/y^2$ 后趋于 $y^2$。其余各项在 $b\to0$ 时由一致尾界允许交换极限，正负 $m$ 合并成 $\prod_{m\ge1}|1-e^{2\pi i m\tau}|^4$。乘前因子 $e^{-\pi y/3}$ 得极限 $y^2|\eta(\tau)|^4$，即无相位去零模行列式。整体缩放 $r$ 时全正谱行列式不变，但分母小本征值乘 $r^{-2}$，因此比值乘 $r^2$，与去零模行列式的缩放规律一致，毫无矛盾。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+**50.1 解。** (50.4) 给零对数比值，因被积函数 $(H_\beta-H_\alpha)/t$ 为连续非负，积分为零迫使它在全部正时间为零（若某点为正，邻近有正积分）。故热迹相等。相位仍未必相同，例如 $H_\alpha=H_{-\alpha}$ 由 Fourier 指标 $\mu\mapsto-\mu$ 直接成立，而 $2\alpha\notin2\pi\Lambda^*$ 时这两个相位不等价。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+**50.2 解。** $Z_\alpha^*(s)=Z_\alpha(s)-|\alpha|^{-2s}$，故 $Z_\alpha^*(0)=0-1=-1$。在保持绕行相位的整体线性缩放 $r$ 下两类谱均除以 $r^2$，对应正规化 ζ 均乘 $r^{2s}$。全谱原零点值为零，行列式不变；去模原零点值为负一，零点导数多 $-2\log r$，行列式恰乘 $r^2$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+**50.3 解。** 圆周全正谱 ζ 为 $(L/2\pi)^{2s}[\zeta_H(2s,a)+\zeta_H(2s,1-a)]$，零点值零、导数 $-2\log(2\sin\pi a)$，故 $\det\Delta_a=4\sin^2(\pi a)$。唯一趋零值为 $(2\pi a/L)^2$，行列式除以此后趋 $L^2$，与第 46 章的去零模圆周值及 (50.6) 相符。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+**50.4 解。** 三向量分别逐坐标非减且相邻有严格增加；皆非平凡，故依推论 50.4 行列式严格依次增加。在正方形情形，交换两坐标是保持格的欧氏等距，(50.7) 中两个相同边长的因子交换而热迹不变，由 (50.4) 得后两个指定相位 $(1/2,1/4),(1/4,1/2)$ 的行列式相等。一般边长不等时此交换论证不保证相等。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+**50.5 解。** $y=1,x=0,a=b=1/2$，最大行列式为
+
+$$
+ D_{\max}=e^{\pi/6}\prod_{j=0}^\infty(1+e^{-2\pi(j+1/2)})^4 .
+$$
+
+两项 $m=0,-1$ 对应 $j=0$，故截断为 $D_1=e^{\pi/6}(1+e^{-\pi})^4$。因 $\log(1+u)\le u$ 对 $u>0$，余下因子使
+
+$$
+ 0\le\log(D_{\max}/D_1)
+ \le4\sum_{j=1}^\infty e^{-2\pi(j+1/2)}
+ =\frac{4e^{-3\pi}}{1-e^{-2\pi}} .
+$$
+
+推论 50.4 已证明此点在固定正方形格的相位空间中为唯一最大者。
+
+</div>

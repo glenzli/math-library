@@ -82,6 +82,12 @@
 74. [第七十四章　理想计数与解析类数公式：单位调节子如何进入 zeta 的主项](74_ideal_counting_logarithmic_domains_analytic_class_number_formula.md)
 75. [第七十五章　素数实圆分单位的对数行列式：有限群 Fourier 变换刻画调节子](75_prime_cyclotomic_real_units_log_fourier_determinants.md)
 76. [第七十六章　素数实圆分单位的指数公式：解析类数怎样衡量显式单位的缺失](76_prime_real_cyclotomic_unit_index_class_number.md)
+77. [第七十七章　虚二次域的有限类数和：用原始 Gauss 变换消去无穷 L 级数](77_imaginary_quadratic_class_number_finite_character_sums.md)
+78. [第七十八章　实二次类数的圆分单位幂公式：有限对数积为何等于基本单位的类数次幂](78_real_quadratic_cyclotomic_unit_power_class_number.md)
+79. [第七十九章　虚二次域的共轭不变理想：类群二阶部分由分歧素数生成](79_imaginary_quadratic_ambiguous_ideals_two_torsion.md)
+80. [第八十章　虚二次类群的属特征：由局部二次符号读出平方商](80_quadratic_genus_characters_and_sign_pattern_primes.md)
+81. [第八十一章　Rédei 属矩阵与虚二次类群的四秩：哪些二阶类本身是平方](81_redei_matrix_ramified_classes_and_four_rank.md)
+82. [第八十二章　分裂素理想的精确阶：把主理想幂化为有界本原范数方程](82_quadratic_split_prime_ideal_orders_by_primitive_norms.md)
 
 [习题解答](SOLUTIONS.md)
 

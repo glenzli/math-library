@@ -714,6 +714,316 @@
       "title": "第一百三十八章　移位 QR 与精确消去"
     },
     {
+      "id": "rectangular-householder-bidiagonalization",
+      "file": "139_rectangular_householder_bidiagonalization.md",
+      "title": "第一百三十九章　矩形矩阵的 Householder 双对角约化"
+    },
+    {
+      "id": "singular-values-as-symmetric-eigenvalues",
+      "file": "140_singular_values_as_symmetric_eigenvalues.md",
+      "title": "第一百四十章　奇异值的对称谱表示与残差证书"
+    },
+    {
+      "id": "symmetric-tensors-and-polarization",
+      "file": "141_symmetric_tensors_and_polarization.md",
+      "title": "第一百四十一章　对称张量、齐次多项式与极化"
+    },
+    {
+      "id": "tensor-flattenings-and-multilinear-ranks",
+      "file": "142_tensor_flattenings_and_multilinear_ranks.md",
+      "title": "第一百四十二章　张量展开、多线性秩与张量秩"
+    },
+    {
+      "id": "higher-order-svd-and-tucker-core",
+      "file": "143_higher_order_svd_and_tucker_core.md",
+      "title": "第一百四十三章　高阶奇异值分解与 Tucker 核"
+    },
+    {
+      "id": "multilinear-rank-approximation-and-quasi-optimality",
+      "file": "144_multilinear_rank_approximation_and_quasi_optimality.md",
+      "title": "第一百四十四章　多线性秩近似与 HOSVD 的准最优性"
+    },
+    {
+      "id": "symmetric-tensor-rank-and-waring-decompositions",
+      "file": "145_symmetric_tensor_rank_and_waring_decompositions.md",
+      "title": "第一百四十五章　对称张量秩与齐次多项式的幂分解"
+    },
+    {
+      "id": "border-rank-and-nonclosed-tensor-approximation",
+      "file": "146_border_rank_and_nonclosed_tensor_approximation.md",
+      "title": "第一百四十六章　边界秩与张量低秩逼近的不闭性"
+    },
+    {
+      "id": "hodge-star-and-oriented-volume",
+      "file": "147_hodge_star_and_oriented_volume.md",
+      "title": "第一百四十七章　Hodge 星算子与有向体积"
+    },
+    {
+      "id": "exterior-duality-and-complementary-minors",
+      "file": "148_exterior_duality_and_complementary_minors.md",
+      "title": "第一百四十八章　外幂对偶与互补子式"
+    },
+    {
+      "id": "decomposable-exterior-vectors-and-annihilators",
+      "file": "149_decomposable_exterior_vectors_and_annihilators.md",
+      "title": "第一百四十九章　可分解外向量与楔积零化子"
+    },
+    {
+      "id": "plucker-coordinates-and-grassmann-charts",
+      "file": "150_plucker_coordinates_and_grassmann_charts.md",
+      "title": "第一百五十章　Plücker 坐标与子空间的图坐标"
+    },
+    {
+      "id": "plucker-angles-and-subspace-distances",
+      "file": "151_plucker_angles_and_subspace_distances.md",
+      "title": "第一百五十一章　Plücker 角与子空间距离"
+    },
+    {
+      "id": "grassmann-graph-transitions-and-projection-tangents",
+      "file": "152_grassmann_graph_transitions_and_projection_tangents.md",
+      "title": "第一百五十二章　子空间图坐标的变换与投影切向结构"
+    },
+    {
+      "id": "exterior-multiplication-and-contraction",
+      "file": "153_exterior_multiplication_and_contraction.md",
+      "title": "第一百五十三章　外乘算子与缩并算子"
+    },
+    {
+      "id": "koszul-exactness-and-orthogonal-decomposition",
+      "file": "154_koszul_exactness_and_orthogonal_decomposition.md",
+      "title": "第一百五十四章　Koszul 正合性与外代数的正交分解"
+    },
+    {
+      "id": "finite-complex-hodge-decomposition-and-euler-identity",
+      "file": "155_finite_complex_hodge_decomposition_and_euler_identity.md",
+      "title": "第一百五十五章　有限复形的 Hodge 分解与 Euler 维数恒等式"
+    },
+    {
+      "id": "cochain-least-squares-and-harmonic-representatives",
+      "file": "156_cochain_least_squares_and_harmonic_representatives.md",
+      "title": "第一百五十六章　复形上的最小二乘与调和代表"
+    },
+    {
+      "id": "snake-lemma-and-connecting-linear-maps",
+      "file": "157_snake_lemma_and_connecting_linear_maps.md",
+      "title": "第一百五十七章　蛇引理与连接线性映射"
+    },
+    {
+      "id": "short-exact-complexes-and-long-exact-cohomology",
+      "file": "158_short_exact_complexes_and_long_exact_cohomology.md",
+      "title": "第一百五十八章　复形的短正合列与上同调长正合列"
+    },
+    {
+      "id": "finite-cochain-homotopies-and-splittings",
+      "file": "159_finite_cochain_homotopies_and_splittings.md",
+      "title": "第一百五十九章　有限余链复形的同伦与分裂"
+    },
+    {
+      "id": "tensor-product-complexes-and-finite-kunneth-identity",
+      "file": "160_tensor_product_complexes_and_finite_kunneth_identity.md",
+      "title": "第一百六十章　复形张量积与有限维 Künneth 公式"
+    },
+    {
+      "id": "filtered-vector-spaces-and-associated-graded",
+      "file": "161_filtered_vector_spaces_and_associated_graded.md",
+      "title": "第一百六十一章　有限滤过、适配基与伴随分次空间"
+    },
+    {
+      "id": "pairs-of-filtrations-and-common-adapted-bases",
+      "file": "162_pairs_of_filtrations_and_common_adapted_bases.md",
+      "title": "第一百六十二章　双滤过与共同适配基"
+    },
+    {
+      "id": "echelon-grassmann-cells",
+      "file": "163_echelon_grassmann_cells.md",
+      "title": "第一百六十三章　Grassmann 空间的阶梯坐标与交维数分层"
+    },
+    {
+      "id": "triangular-double-cosets-and-flag-coordinates",
+      "file": "164_triangular_double_cosets_and_flag_coordinates.md",
+      "title": "第一百六十四章　完全旗的阶梯坐标与三角双陪集"
+    },
+    {
+      "id": "linear-relations-and-quotient-representation",
+      "file": "165_linear_relations_and_quotient_representation.md",
+      "title": "第一百六十五章　线性关系与商空间上的单值表示"
+    },
+    {
+      "id": "linear-relation-composition-and-duality",
+      "file": "166_linear_relation_composition_and_duality.md",
+      "title": "第一百六十六章　线性关系的复合、维数与代数对偶"
+    },
+    {
+      "id": "von-neumann-trace-inequality",
+      "file": "167_von_neumann_trace_inequality.md",
+      "title": "第一百六十七章　von Neumann 迹不等式与奇异方向的匹配"
+    },
+    {
+      "id": "ky-fan-variational-principles",
+      "file": "168_ky_fan_variational_principles.md",
+      "title": "第一百六十八章　Ky Fan 变分原理与奇异值部分和"
+    },
+    {
+      "id": "singular-value-products-and-log-majorization",
+      "file": "169_singular_value_products_and_log_majorization.md",
+      "title": "第一百六十九章　外幂、奇异值乘积与对数优序"
+    },
+    {
+      "id": "matrix-product-holder-inequalities",
+      "file": "170_matrix_product_holder_inequalities.md",
+      "title": "第一百七十章　矩阵乘积的 Hölder 不等式"
+    },
+    {
+      "id": "hoffman-wielandt-spectral-matching",
+      "file": "171_hoffman_wielandt_spectral_matching.md",
+      "title": "第一百七十一章　Hoffman–Wielandt 谱匹配定理"
+    },
+    {
+      "id": "mirsky-stability-and-singular-value-clipping",
+      "file": "172_mirsky_stability_and_singular_value_clipping.md",
+      "title": "第一百七十二章　Mirsky 奇异值稳定性与谱区间裁剪"
+    },
+    {
+      "id": "hermitian-eigenvalue-sums-and-trace-convexity",
+      "file": "173_hermitian_eigenvalue_sums_and_trace_convexity.md",
+      "title": "第一百七十三章　Hermitian 谱和变分与谱迹凸性"
+    },
+    {
+      "id": "log-determinant-and-minkowski-determinant",
+      "file": "174_log_determinant_and_minkowski_determinant.md",
+      "title": "第一百七十四章　对数行列式的严格凹性与 Minkowski 行列式不等式"
+    },
+    {
+      "id": "operator-convexity-inverse-and-square",
+      "file": "175_operator_convexity_inverse_and_square.md",
+      "title": "第一百七十五章　逆矩阵与平方的算子凸性"
+    },
+    {
+      "id": "operator-concavity-logarithms-and-fractional-powers",
+      "file": "176_operator_concavity_logarithms_and_fractional_powers.md",
+      "title": "第一百七十六章　分数幂与对数的算子凹性"
+    },
+    {
+      "id": "matrix-perspectives-and-joint-convexity",
+      "file": "177_matrix_perspectives_and_joint_convexity.md",
+      "title": "第一百七十七章　矩阵透视与联合凸性"
+    },
+    {
+      "id": "geometric-mean-joint-concavity-and-compressions",
+      "file": "178_geometric_mean_joint_concavity_and_compressions.md",
+      "title": "第一百七十八章　加权几何平均的联合凹性与压缩变换"
+    },
+    {
+      "id": "matrix-polynomial-companion-pencils",
+      "file": "179_matrix_polynomial_companion_pencils.md",
+      "title": "第一百七十九章　矩阵多项式与伴随矩阵束"
+    },
+    {
+      "id": "matrix-polynomial-root-chains-and-infinity",
+      "file": "180_matrix_polynomial_root_chains_and_infinity.md",
+      "title": "第一百八十章　矩阵多项式的根链与无穷远特征值"
+    },
+    {
+      "id": "lie-trotter-product-formula",
+      "file": "181_lie_trotter_product_formula.md",
+      "title": "第一百八十一章　非交换矩阵指数与 Lie–Trotter 乘积公式"
+    },
+    {
+      "id": "symmetric-exponential-splitting",
+      "file": "182_symmetric_exponential_splitting.md",
+      "title": "第一百八十二章　对称矩阵指数分裂与二阶乘积逼近"
+    },
+    {
+      "id": "range-inclusion-and-douglas-factorization",
+      "file": "183_range_inclusion_and_douglas_factorization.md",
+      "title": "第一百八十三章　值域包含、半正定序与 Douglas 因子分解"
+    },
+    {
+      "id": "positive-block-matrix-contraction-factorization",
+      "file": "184_positive_block_matrix_contraction_factorization.md",
+      "title": "第一百八十四章　半正定块矩阵的收缩分解与秩"
+    },
+    {
+      "id": "positive-linear-maps-and-spectral-jensen",
+      "file": "185_positive_linear_maps_and_spectral_jensen.md",
+      "title": "第一百八十五章　正线性映射与单矩阵谱 Jensen 不等式"
+    },
+    {
+      "id": "complete-positivity-and-choi-matrix",
+      "file": "186_complete_positivity_and_choi_matrix.md",
+      "title": "第一百八十六章　完全正线性映射与 Choi 矩阵"
+    },
+    {
+      "id": "fixed-rank-matrix-local-coordinates",
+      "file": "187_fixed_rank_matrix_local_coordinates.md",
+      "title": "第一百八十七章　固定秩矩阵的局部坐标与切空间"
+    },
+    {
+      "id": "rank-bounded-matrix-tangent-cones",
+      "file": "188_rank_bounded_matrix_tangent_cones.md",
+      "title": "第一百八十八章　有界秩矩阵集合的切锥与投影"
+    },
+    {
+      "id": "positive-matrix-scaling-and-margins",
+      "file": "189_positive_matrix_scaling_and_margins.md",
+      "title": "第一百八十九章　正矩阵的行列缩放与指定边际"
+    },
+    {
+      "id": "sinkhorn-alternating-matrix-scaling",
+      "file": "190_sinkhorn_alternating_matrix_scaling.md",
+      "title": "第一百九十章　Sinkhorn 交替归一化的收敛"
+    },
+    {
+      "id": "nonnegative-matrix-scaling-and-total-support",
+      "file": "191_nonnegative_matrix_scaling_and_total_support.md",
+      "title": "第一百九十一章　非负矩阵的同支撑缩放与完整支撑条件"
+    },
+    {
+      "id": "support-constrained-scaling-and-relative-entropy",
+      "file": "192_support_constrained_scaling_and_relative_entropy.md",
+      "title": "第一百九十二章　支撑约束下的交替归一化与相对熵"
+    },
+    {
+      "id": "matrix-sign-and-spectral-splitting",
+      "file": "193_matrix_sign_and_spectral_splitting.md",
+      "title": "第一百九十三章　矩阵符号函数与左右半平面的谱分解"
+    },
+    {
+      "id": "newton-matrix-sign-iteration",
+      "file": "194_newton_matrix_sign_iteration.md",
+      "title": "第一百九十四章　Newton 符号迭代与 Cayley 平方变换"
+    },
+    {
+      "id": "principal-matrix-square-root-and-block-sign",
+      "file": "195_principal_matrix_square_root_and_block_sign.md",
+      "title": "第一百九十五章　一般矩阵的主平方根与块符号函数"
+    },
+    {
+      "id": "matrix-square-root-newton-and-denman-beavers",
+      "file": "196_matrix_square_root_newton_and_denman_beavers.md",
+      "title": "第一百九十六章　Newton 平方根迭代与 Denman–Beavers 成对迭代"
+    },
+    {
+      "id": "brauer-cassini-ovals-and-spectral-counting",
+      "file": "197_brauer_cassini_ovals_and_spectral_counting.md",
+      "title": "第一百九十七章　Brauer 双行谱定位与 Cassini 卵形区域"
+    },
+    {
+      "id": "generalized-diagonal-dominance-and-inverse-bounds",
+      "file": "198_generalized_diagonal_dominance_and_inverse_bounds.md",
+      "title": "第一百九十八章　广义对角占优、比较矩阵与逆的逐项界"
+    },
+    {
+      "id": "trace-powers-and-newton-identities",
+      "file": "199_trace_powers_and_newton_identities.md",
+      "title": "第一百九十九章　矩阵幂迹与 Newton 系数恒等式"
+    },
+    {
+      "id": "faddeev-leverrier-and-adjugate-projections",
+      "file": "200_faddeev_leverrier_and_adjugate_projections.md",
+      "title": "第二百章　Faddeev–LeVerrier 递推与伴随矩阵谱投影"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

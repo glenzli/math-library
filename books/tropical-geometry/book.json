@@ -219,6 +219,26 @@
       "title": "第四十一章　从 Jacobian 的投影多面体可以读回哪些边，为什么有些边长只能以总和出现"
     },
     {
+      "id": "unramified-double-cover-norm-kernel-and-cycle-lattices",
+      "file": "42_unramified_double_cover_norm_kernel_and_cycle_lattices.md",
+      "title": "第四十二章　度量图无分歧二重覆盖的范数核，为什么总有两个连通分支"
+    },
+    {
+      "id": "double-cover-bouquet-prym-gram-and-jacobian-covolume",
+      "file": "43_double_cover_bouquet_prym_gram_and_jacobian_covolume.md",
+      "title": "第四十三章　花束双覆盖的 Prym 环流长度，为什么出现倒边长之和"
+    },
+    {
+      "id": "tropical-covector-duality-product-simplex-subdivisions",
+      "file": "44_tropical_covector_duality_product_simplex_subdivisions.md",
+      "title": "第四十四章　热带凸包的每条边和每个顶点，为什么能从两个普通单形的乘积中读出"
+    },
+    {
+      "id": "generic-tropical-polytope-cell-counts-ehrhart",
+      "file": "45_generic_tropical_polytope_cell_counts_ehrhart.md",
+      "title": "第四十五章　一般位置的热带多面体有多少顶点、边和高维胞格"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

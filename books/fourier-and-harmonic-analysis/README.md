@@ -103,6 +103,22 @@
 85. [第八十五章 Schröder 密度严格正的周期首项与各阶导数缩放](85_schroeder_periodic_positive_smooth_density_asymptotics.md)
 86. [第八十六章 Schröder 解析反演与尺度密度的定量收敛](86_schroeder_inverse_coefficients_and_local_density_rates.md)
 87. [第八十七章 Schröder 周期卷积密度的全阶展开](87_schroeder_periodic_convolution_density_full_expansion.md)
+88. [第八十八章 Schröder 对数周期的 Mellin–Fourier 系数与 Gamma 乘子](88_schroeder_log_periodic_mellin_fourier_gamma_multipliers.md)
+89. [第八十九章 分枝极限的 Mellin 亚纯延拓与对数周期极点谱](89_schroeder_mellin_meromorphic_continuation_and_poles.md)
+90. [第九十章 Schröder 小偏差条件下的种群规模与首次分枝时间](90_schroeder_rare_small_limit_conditioned_generation_and_first_branching.md)
+91. [第九十一章 小偏差窗口中的双向条件分枝链及其缩放极限](91_schroeder_rare_conditioned_two_sided_branching_profile.md)
+92. [第九十二章 Böttcher 谱分枝小偏差的精确对数周期率](92_bottcher_small_deviation_periodic_legendre_rate.md)
+93. [第九十三章 谱分枝无穷端尾的精确周期 Legendre 率](93_spectral_branching_upper_tail_periodic_legendre_rate.md)
+94. [第九十四章 抛物面 Fourier 延拓与两个锐 Strichartz 不等式](94_paraboloid_extension_and_sharp_strichartz.md)
+95. [第九十五章 抛物线双线性延拓、频率分离与加权精确恒等式](95_parabolic_bilinear_extension_and_frequency_separation.md)
+96. [第九十六章 自由 Schrödinger 的 Gaussian 传播核与色散估计](96_schrodinger_gaussian_propagator_and_dispersive_estimates.md)
+97. [第九十七章 非端点 Strichartz 混合范数、TT* 与迟后 Duhamel](97_nonendpoint_strichartz_ttstar_and_retarded_duhamel.md)
+98. [第九十八章 周期 Schrödinger 演化的精确四阶矩与整数共振](98_periodic_schrodinger_exact_fourth_moment_resonances.md)
+99. [第九十九章 周期六阶时空矩、Eisenstein 整数与约数上界](99_periodic_schrodinger_sixth_moment_eisenstein_divisor_bound.md)
+100. [第一百章 周期 Airy 波的第四矩精确式、零和共振及锐常数](100_periodic_airy_fourth_moment_resonance.md)
+101. [第一百零一章 周期 Airy 的二次相互作用、正常形与一阶平滑](101_periodic_airy_quadratic_normal_form_smoothing.md)
+102. [第一百零二章 周期 Airy 波的三元共振、三因子计数与六次矩估计](102_periodic_airy_sixth_moment_divisor.md)
+103. [第一百零三章 Airy 的调制分解、Bourgain 空间转移与低正则度时空界](103_airy_bourgain_modulation_transfer.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -189,3 +205,19 @@
 第八十四章建立谱分枝停止种群分解的正半轴光滑正密度；第八十五章分离低高卷积得到全 Schröder 指数的严格正周期首项和各阶缩放导数。
 
 第八十六章建立 Schröder 解析局部逆与卷积密度的定量收敛率；第八十七章建立全阶周期卷积密度、累计概率与导数渐近。
+
+第八十八章建立 Schröder 对数周期 Mellin–Fourier Gamma 乘子及逆平滑病态性；第八十九章建立分枝复阶矩的全平面亚纯延拓与周期极点谱。
+
+第九十章建立 Schröder 小偏差阈值下条件种群及首次分枝偏移的精确双尾；第九十一章构造双向条件分枝链与截断尺度变量联合过程并证明未来缩放几乎处处极限。
+
+第九十二章以 Böttcher 归一化二阶导数与倾斜浓缩求精确小尾周期 Legendre 对数率；第九十三章建立对应的最大后代右尾精确乘法周期对数率。
+
+第九十四章由抛物面卷积的圆周纤维和 Cauchy–Schwarz 推导一维、二维锐 Strichartz 估计；第九十五章用两频率 Jacobian 建立双线性分离、精确加权恒等式与共频退化反例。
+
+第九十六章建立自由 Schrödinger 的复 Gaussian 核及色散插值；第九十七章通过时间分数积分与 TT* 证明非端点混合 Strichartz 及同指数对迟后 Duhamel。
+
+第九十八章建立周期 Schrödinger 的整数二频共振、精确四阶及双线性恒等式；第九十九章用 Eisenstein 整数的 Euclidean 分解与约数界证明六阶 N^ε 估计。
+
+第一百章建立 Airy 周期三次共振的精确第四矩及锐常数；第一百零一章推导二次正常形、一阶锐平滑及均值共振障碍。
+
+第一百零二章推导周期 Airy 三元共振除数界与六范数小幂次估计；第一百零三章建立 Bourgain 调制转移、二进频段及时间迹临界反例。

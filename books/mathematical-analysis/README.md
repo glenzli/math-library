@@ -112,6 +112,22 @@
 93. [第九十三章 正稳定小偏差的精确乘子与条件短缺量](93_positive_stable_small_deviation_prefactor_and_conditional_overshoot.md)
 94. [第九十四章 正稳定倾斜分布的 Edgeworth 型展开与鞍点密度修正](94_positive_stable_tilted_edgeworth_and_saddle_correction.md)
 95. [第九十五章 正稳定小偏差分布函数与条件短缺量的下一阶修正](95_positive_stable_cdf_and_conditional_deficit_corrections.md)
+96. [第九十六章 正则变化 Bernstein 倾斜的 Fourier 主控与精确鞍点首项](96_bernstein_levy_tilt_fourier_smoothing_exact_saddle.md)
+97. [第九十七章 一般 Bernstein 鞍点的 Edgeworth 修正与短缺量矩](97_bernstein_saddle_edgeworth_deficit_corrections.md)
+98. [第九十八章 Bernstein 强倾斜的任意阶 Edgeworth 展开与奇偶消失](98_bernstein_all_order_tilt_edgeworth_parity.md)
+99. [第九十九章 Bernstein 端点鞍点积分的全阶修正与条件短缺矩递推](99_bernstein_all_order_endpoint_saddle_conditional_moments.md)
+100. [第一百章 Bernstein 势测度、预解恒等式与正则变化尺度](100_bernstein_potential_resolvent_measure_and_regular_variation.md)
+101. [第一百零一章 Sonine 卷积逆与一般化松弛方程](101_sonine_convolution_inverse_and_relaxation_equations.md)
+102. [第一百零二章 逆 Bernstein 时钟、矩公式及稳定尺度极限](102_inverse_bernstein_clock_law_moments_stable_scaling.md)
+103. [第一百零三章 逆时钟时间变换算子半群与广义 Volterra 演化](103_inverse_clock_time_changed_semigroups_and_volterra.md)
+104. [第一百零四章 区间上的锐 Wirtinger 不等式与三类边界条件](104_sharp_wirtinger_poincare_interval_boundary_conditions.md)
+105. [第一百零五章 加权 Hardy 不等式与临界对数权](105_weighted_hardy_critical_logarithmic_inequalities.md)
+106. [第一百零六章 实线一阶能量的锐一致嵌入、插值与 Nash 界](106_real_line_sharp_h1_embedding_gagliardo_nirenberg_nash.md)
+107. [第一百零七章 多维 Sobolev 不等式的坐标积分证明与临界失败](107_multidimensional_sobolev_loomis_whitney_and_critical_failure.md)
+108. [第一百零八章 分数阶 Sobolev 能量的 Fourier 表示、精确常数与端点极限](108_fractional_sobolev_fourier_gagliardo.md)
+109. [第一百零九章 超平面分数阶 Sobolev 迹、锐常数及最小能量延拓](109_fractional_hyperplane_trace_minimal_extension.md)
+110. [第一百一十章 分数 Laplace 算子的对称奇异积分与热半群表示](110_fractional_laplacian_symmetric_heat.md)
+111. [第一百一十一章 分数 Laplace 的加权局部延拓、边界通量与能量恒等式](111_fractional_weighted_extension_flux_energy.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -208,3 +224,19 @@
 第九十二章建立稳定指数倾斜的统一密度局部极限和小值密度首项；第九十三章求分布函数精确乘子以及条件短缺量的指数极限。
 
 第九十四章建立稳定倾斜密度 Edgeworth 型一致余项及鞍点下一阶修正；第九十五章求小偏差分布函数与条件短缺量密度、各阶矩的下一阶系数。
+
+第九十六章以正则变化 Levy 尾段质量建立一般 Bernstein 倾斜 Fourier 主控和精确鞍点首项；第九十七章以真实倾斜累积量推导定量 Edgeworth 与短缺量矩修正。
+
+第九十八章建立一般 Bernstein 强倾斜任意阶定量 Edgeworth 展开与均值处奇偶消失；第九十九章建立端点积分和条件短缺矩的全阶修正、归一化递推与四阶显式鞍点式。
+
+第一百章建立 Bernstein 势测度预解关系、完全单调密度及双端正则变化渐近；第一百零一章建立 Sonine 卷积逆、一般记忆导数的 Volterra 解及 Mittag–Leffler 松弛。
+
+第一百零二章构造逆 Bernstein 时钟分布与双重 Laplace 公式，推导正则变化下尺度极限及全阶矩；第一百零三章建立逆时钟时间变换半群预解、Volterra 演化及有界生成元绝对连续级数解。
+
+第一百零四章建立区间 Dirichlet、零均值、混合端点及周期的锐 Wirtinger 不等式和分段紧致性；第一百零五章推导加权 Hardy 的最佳常数、临界失败及对数坐标替代式。
+
+第一百零六章建立实线锐 H¹ 一致嵌入、半轴端点与 Nash/插值；第一百零七章由 Loomis–Whitney 和坐标积分证明多维 Sobolev 及临界对数反例。
+
+第一百零八章建立 Fourier 与分数阶 Gagliardo 能量精确常数、尺度及端点极限；第一百零九章证明超平面锐迹常数、最小能量延拓和临界不可控性。
+
+第一百一十章建立分数 Laplace 的对称主值积分、热半群与精确常数；第一百一十一章推导带权局部延拓、精确边界通量与能量恒等式。

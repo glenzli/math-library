@@ -54,6 +54,15 @@
 42. [非对称范数的余切球可以平移，怎样选原点才使极体体积最小](42_polar_volume_santalo_center_and_gauge_densities.md)
 43. [当余切球是一个单纯形，极体体积积怎样由重心坐标的乘积决定](43_simplex_polar_volume_barycentric_product_and_affine_bounds.md)
 
+44. [给一只对称范数球寻找最大的内接椭球，为什么若干接触方向就足以证明它最优](44_symmetric_john_ellipsoid_and_contact_decomposition.md)
+45. [从最大内接椭球读出极体的最小外接椭球，再把范数距离放进同一套比较尺度](45_dual_loewner_ellipsoid_and_finsler_distance_comparison.md)
+
+46. [非对称凸体的最大内接椭球，为什么还需要一条接触力的平衡条件](46_nonsymmetric_john_contact_decomposition_and_simplex_sharpness.md)
+47. [非可逆 Finsler 范数的方向偏差，怎样借一个合适的余切球中心统一控制](47_minkowski_asymmetry_coball_translation_and_finsler_comparison.md)
+
+48. [把非对称范数的正反方向取平均，余切球的体积增幅为什么有一个锐维数界](48_difference_body_rogers_shephard_and_arithmetic_symmetrization.md)
+49. [直接把切球变成中央对称体，为什么和正反长度取平均给出相反的体积效应](49_tangent_ball_symmetrization_dual_volume_and_distance_comparison.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -83,3 +92,9 @@
 第四十章由正则接触体积、入射流盒及切向协向量通量证明 Finsler Santaló 公式与平均穿越时间；第四十一章通过有序边界距离的混合 Hessian 恢复 HT 体积，区分度量刚性与边界势差不变性。
 
 第四十二章由球面极体积分证明 Santaló 中心唯一和极体重心判据，刻画线性范数平移下BH最大与HT不变；第四十三章以单纯形重心坐标求精确极体积和体积积，区分中心化后的密度比较及一般凸体界。
+
+第四十四章以对称凸体最大内接椭球的支撑扰动和凸锥分离建立 John 接触分解与锐维数包含；第四十五章取极得到 Löwner 唯一外接椭球，证明立方体 Banach–Mazur 锐界，并将连续可逆 Finsler 范数的椭球、距离和两种体积密度作逐点比较。
+
+第四十六章用形状加平移支撑扰动证明一般凸体 John 双接触分解、唯一性及维数包含，正单纯形达到锐界；第四十七章计算单纯形 Minkowski 不对称度，并以连续余切 John 中心规范比较 Finsler 范数、距离及体积密度。
+
+第四十八、四十九章从凸体交叠积分推导Rogers–Shephard差体界及单纯形锐性，比较余切算术对称与切球Minkowski对称的HT/BH、可逆性系数、距离；Randers偏移椭球和圆周例子区分等号及距离平均。

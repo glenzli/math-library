@@ -219,6 +219,16 @@
       "title": "第四十一章　旋转不变的非线性 Poisson 括号能否实际化为线性，球面叶面积留下什么全局障碍"
     },
     {
+      "id": "semidirect-linear-poisson-orbits-and-leaf-spaces",
+      "file": "42_semidirect_linear_poisson_orbits_and_leaf_spaces.md",
+      "title": "第四十二章　线性流拖出的辛叶为何有时不能组成 Hausdorff 空间"
+    },
+    {
+      "id": "linear-flow-casimir-polynomial-and-smooth-invariants",
+      "file": "43_linear_flow_casimir_polynomial_and_smooth_invariants.md",
+      "title": "第四十三章　同一线性 Poisson 张量的多项式与光滑 Casimir 可以相差多远"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

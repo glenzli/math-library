@@ -52,6 +52,18 @@
 40. [同一份平面分形转过不同角度，哪些投影几乎必然变得有长度](40_planar_projection_energy_and_l2_densities.md)
 41. [影子中选定一个坐标，它背后的分形切片还能剩多少维](41_planar_slice_measures_energy_and_dimension.md)
 
+42. [每条分支独立决定是否保留，随机 Cantor 构造何时拥有无穷路径](42_independent_branching_survival_and_l2_martingale.md)
+43. [随机分支留下的无穷路径怎样携带测度，并具有确定的分形维数](43_random_cantor_martingale_measure_and_dimension.md)
+
+44. [随机 Cantor 集虽然有固定的全局维数，为什么局部最密和最疏却达到两个极端](44_random_surviving_bushes_assouad_and_lower_dimension.md)
+45. [几份独立随机 Cantor 集交在一起，为什么维数相加还必须先减去环境维数](45_random_cantor_intersections_codimension_and_survival.md)
+
+46. [完整区间随机删去小柱后，独立分支为何能带来接近维数极限的 Fourier 衰减](46_b_adic_random_measure_fourier_martingale_and_salem_dimension.md)
+47. [随机分形 Fourier 强度的平均值为什么恰为维数幂律，临界能量又为何必然发散](47_random_fourier_second_moment_and_critical_energy_obstruction.md)
+
+48. [当分形测度真的具有 Fourier 衰减，几份分形相加何时产生平方可积密度甚至一个开区间](48_salem_convolution_sobolev_smoothing_and_sumset_thresholds.md)
+49. [把所有差向量只记长度，为什么球面平均 Fourier 强度能够证明距离集有正长度](49_radialized_distance_measures_spherical_fourier_and_product_salem.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -77,3 +89,11 @@
 第三十八章精确计算 Cantor Fourier 乘积，用缺口上的 Fejér 核得全部支撑概率的共振下界及集合 Fourier 维数零；第三十九章算出二次卷积精确局部维数，并以有限数字块强大数定律证明所有有限卷积幂在满区间支撑时仍纯奇异。
 
 第四十章以角平均和窗口卷积控制投影能量、长度与平方可积密度；第四十一章建立窄带切片测度及逐角逐截距平均能量，比较切片典型维数与例外方向。
+
+第四十二章以独立二项分枝生成函数求灭绝阈值，再由归一世代数的平方可和鞅增量求正极限；第四十三章把子树极限组装成随机柱测度，以共同前缀能量和真正存活柱计数证明 Hausdorff 与盒维数。
+
+第四十四章从条件骨架子分布与可达子树模式频率证明任意长完整分叉和单通道，得到 Assouad 与下维数极端；第四十五章用独立边指标精确还原交集分枝、余维相加与条件存活率，并计算临界右侧斜率。
+
+第四十六、四十七章在完整b进区间随机保留下构造密度鞅，以条件集中、周期频率网格和sinc分解证明逐样本Salem衰减；精确平均Fourier强度及期望能量，并以共同小区间覆盖证明任何非零测度的临界能量发散。
+
+第四十八章用任意维 Gaussian–Riesz 能量恒等式证明卷积 Sobolev 平滑、Salem 多重和正体积与内点阈值并区分端点条件；第四十九章将差测度旋转平均后用 Plancherel 推出距离测度平方可积判据，再精确计算坐标乘积的球面 Gamma 积分，给出乘积 Salem 距离集正长度。

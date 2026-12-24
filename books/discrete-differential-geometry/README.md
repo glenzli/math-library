@@ -55,6 +55,15 @@
 42. [许多线段作 Minkowski 和以后，凸体的顶点和各维面究竟有多少](42_generic_zonotope_faces_and_central_arrangements.md)
 43. [把线段和向外加一层圆角，所有 Steiner 系数为什么都能读自生成元的 Gram 行列式](43_rounded_zonotope_steiner_coefficients_and_gram_determinants.md)
 
+44. [只量相邻三角形的外接圆交角，怎样算出反演不变的离散弯曲能量](44_circumcircle_angles_and_discrete_willmore_nonnegativity.md)
+45. [平面 Delaunay 翻边的角差为何正是局部圆角能量，球上凸网格怎样达到零](45_planar_delaunay_circle_angles_and_inscribed_convex_meshes.md)
+
+46. [空间闭合多边形总转角恰为一圈，为什么一定是按边界顺序走过的凸多边形](46_polygonal_fenchel_equality_and_convex_order.md)
+47. [每个反演星都是凸多边形，为什么整个零能量网格必须成为凸的球内接曲面](47_discrete_willmore_zero_rigidity_from_inverted_stars.md)
+
+48. [多面体的棱和顶点曲率怎样变成局部测度，为什么凸逼近时它们会收敛](48_local_steiner_curvature_measures_and_hausdorff_continuity.md)
+49. [为了保留曲率方向，怎样把最近点和外法向一起记录并证明各向异性积分收敛](49_position_normal_support_measures_and_anisotropic_curvature.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -88,3 +97,9 @@
 第四十、四十一章用固定法向支撑矩阵的惯性建立混合面积不等式和切圆多边形的最优性，再由圆周支撑函数的 Fourier 展开计算等周缺失与 Hausdorff 距离界。
 
 第四十二章用一般位置中央超平面区域递推求任意维 zonotope 全部面数；第四十三章以线段挤出的 Fubini 公式推广到圆化体积，统一计算全部 Gram 行列式内在体积系数。
+
+第四十四章用外接圆有向切角、顶点反演和空间闭链总转角证明离散 Willmore 能量非负且保角不变；第四十五章由平面共边对角精确识别 Delaunay 亏损，再用球内接凸多面体的切锥截面证明零能量。
+
+第四十六章以删点角不增和高度极值唯一性证明非退化 Fenchel 等号、凸顶点及边界顺序；第四十七章由反演星共球传播及离散高度 Euler 指标，证明一般位置零圆角 Willmore 能量的全局凸内接刚性。
+
+第四十八、四十九章以最近点外管推前和三个厚度逆插值建立局部Steiner曲率测度、凸体Hausdorff弱连续；保留位置–法向联合支持测度、核对光滑主曲率和各向异性收敛，再由偏移边界散度推出三项Minkowski恒等式。

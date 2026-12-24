@@ -2085,3 +2085,145 @@ $$
 **解 43.5。** 在此环域 $r>1$，$|w|=|a|/r<1$，且 $\operatorname{div}w=r^{-1}\partial_r(a)=0$，场光滑至两边界，故可行。若 $w=-J\nabla v$，则 $\nabla v=Jw=(a/r)e_\theta$，沿任一逆时针同心闭圆积分为 $2\pi a\ne0$，不可能是全域单值势的梯度。因此通量版的对偶可行空间含这一场，而单值势版排除了它；没有周期条件时不能将两空间相等作为推论。这里也没有据此声称对某一特定边界数据该场恰是最优场。
 
 </div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**解 44.1。** 标准复结构 $J\partial_{x_1}=\partial_{y_1}$，故 $\omega(u,v)=\langle Ju,v\rangle=\cos\theta$。在指定区间内只有 $\theta=0$ 给正一，此时平面恰为第一复坐标平面并具有复定向；当 $\theta>0$，其切平面不再被 $J$ 保持，校准等号失效。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**解 44.2。** 限制形式为 $dx_1\wedge dy_1+dx_2\wedge dy_2$，平方除以二恰为 $dx_1\wedge dy_1\wedge dx_2\wedge dy_2$。在标准实复定向标架 $(\partial_{x_1},\partial_{y_1},\partial_{x_2},\partial_{y_2})$ 上取值一。若反转定向则取值负一，虽然绝对值仍一，但不再被同一正向校准所校准。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**解 44.3。** 代入 (44.6)，$R=1,m=3,|a|^2=4$，故面积为 $\pi+12\pi=13\pi$。图是全纯复一维子流形，由 $\omega$ 校准；且 $\omega=d\lambda$，对任意相同有向边界的比较曲面，其形式积分相同而实际面积不小于该积分，所以面积至少 $13\pi$。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**解 44.4。** $D_{\mathbb C} f=(a,b)$，故
+
+$$
+H=\begin{pmatrix}1+|a|^2&\bar a b\\\bar b a&1+|b|^2\end{pmatrix},\qquad
+\det H=1+|a|^2+|b|^2.
+$$
+
+实四维度量矩阵行列式为 $(\det H)^2$，所以体积密度为 $1+|a|^2+|b|^2$，与 $\omega^2/2$ 的图上拉回密度相同。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**解 44.5。** 全纯子流形 $N_0$ 的体积为 $\int_{N_0}\alpha_k$，由正合性和相同有向边界则 $\int_{N_1}\alpha_k$ 相同。而 $N_1$ 的体积密度减去 $\alpha_k$ 拉回密度处处非负连续；若总积分为零，必须处处等零。定理 44.1 的等号判据于是给 $N_1$ 每点切空间复线性且为复定向，局部也为复子流形。这只约束切空间及其局部性质，没有额外给出全局唯一性，不能立刻断言两者的像相同。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**解 45.1。** 标准实平面的正向标架在复坐标中为单位矩阵，$\Psi$ 的值一，故复相位为零模 $2\pi$。同时乘 $e^{i\phi}$ 后，每一个列向量都乘相同复数，复行列式变为 $e^{in\phi}$，所以相位增加 $n\phi$ 模 $2\pi$。这份旋转仍保持 Lagrange 性与 Euclidean 体积。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**解 45.2。** $H=aI$，全部特征值为 $a$，相位 $\Theta=n\arctan a$。由 (45.2)，体积密度为 $(1+a^2)^{n/2}$。故图被 $\operatorname{Re}(e^{-in\arctan a}\Psi)$ 校准；若相位整数倍改变 $2\pi$，校准形式仍为同一个。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**解 45.3。** 实 Hessian 为 $\begin{pmatrix}6x&-6y\\-6y&-6x\end{pmatrix}$，其迹为零且 $H^2=36(x^2+y^2)I_2$，故相位 $\arctan\lambda+\arctan(-\lambda)=0$，面积密度由 (45.2) 为 $1+36(x^2+y^2)$。单位圆盘上积分给
+
+$$
+\int_0^{2\pi}\int_0^1(1+36r^2)r\,dr\,d\vartheta
+=2\pi(1/2+9)=19\pi.
+$$
+
+此面积也是同一有向边界比较曲面的下界，因为图被相位零的实复体积形式校准。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**解 45.4。** $\sigma_1=1-4/3=-1/3$，$\sigma_2=1/4-2/3-2/3=-13/12$，$\sigma_3=(1/4)(-4/3)=-1/3$。所以虚部零、实部 $1-\sigma_2=25/12>0$，满足零相位正确分支。线性化矩阵为 $\operatorname{diag}(4/5,4/5,9/25)$，各对角元正，说明此处方程严格椭圆。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**解 45.5。** 可取 $H=\sqrt3 I_3$。有 $\sigma_1=3\sqrt3=\sigma_3$、$\sigma_2=9$，所以虚部为零而实部 $1-\sigma_2=-8<0$。由 (45.3) 实值相位为 $3\arctan\sqrt3=3(\pi/3)=\pi$，也可直接从 $\det(I+iH)=-8$ 看出其复相位为负一。因此它被相位 $\pi$ 的校准而非相位零的校准所校准，说明仅令虚部为零会混入错误分支。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**解 46.1。** $\cot(\pi/2)=0$、$\csc^2(\pi/2)=1$，条件成为 $H>0$ 且 $\det H=1$。仅行列式一会容许两个特征值同时为负，例如 $H=-I$，此时相位为 $-\pi/4-\pi/4=-\pi/2$，而非所求正相位。因此必须保留正定分支。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**解 46.2。** 由 $\bar x=cx+sy,\bar y=-sx+cy$，得 $\bar y\cdot d\bar x-y\cdot dx=-sc\,x\cdot dx+sc\,y\cdot dy-s^2(x\cdot dy+y\cdot dx)$，恰为 $d(\frac{sc}{2}(|y|^2-|x|^2)-s^2 x\cdot y)$。再用 $du=y\cdot dx$ 即得 $\bar y\cdot d\bar x=d\bar u$。若 $\bar x$ 不具有单值逆映射，一个 $\bar x$ 可能对应不同的原 $x$，因而右侧不一定是单值势，旋转后也未必能作为一个梯度图；所以需要局部逆或证明整域全局逆。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**解 46.3。** $\arctan2+\arctan(1/2)=\pi/2$（两角均正且余角正切互为倒数），故 $\beta=\pi/4$。由 (46.6)，特征值变为 $(2-1)/(1+2)=1/3$ 与 $(1/2-1)/(1+1/2)=-1/3$。迹为零，算子范数 $1/3$ 小于 $\cot(\pi/4)=1$，符合两项条件。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**解 46.4。** 由 (46.9)，导数对称且 $D\Phi\ge(2\cos(\theta/2))^{-1}I$。沿线段积分后与原两点差向量作内积，得 $\|\Phi(x)-\Phi(z)\|\ge(2\cos(\theta/2))^{-1}\|x-z\|$。由引理 46.2 的全局微分同胚结论，任意两像点都可写为这两个原点的像，因此逆映射全局 Lipschitz 常数至多为 $2\cos(\theta/2)$。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**解 46.5。** 取 $u(x_1,x_2)=e^{x_1}\cos x_2$，其两个纯二阶导数分别为 $e^{x_1}\cos x_2$ 和 $-e^{x_1}\cos x_2$，迹恒为零，故为零相位整域解。它不是多项式。反之，零相位给 $\Delta u=0$；若 Hessian 有界，每个二阶偏导都是有界整域调和函数，Liouville 定理迫使它们常值。对常值 Hessian 积分两次即可知 $u$ 至多二次。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**解 47.1。** 相位为 $\arctan1+\arctan(-1)=0$，度量 $G=I+A^2=2I$，单位基本域面积为 $v_A=\sqrt{\det G}=\sqrt4=2$。该截面的复体积行列式 $(1+i)(1-i)=2$，为正实数，也验证零相位及面积。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**解 47.2。** 如果存在该截面，则其实提升满足 $\widetilde f(x)=Ax+b(x)$，其中 $b$ 周期，Lagrange 条件要求 $D\widetilde f$ 对称。对基本胞积分给 $\int D\widetilde f=A$，因为每个周期偏导的积分为零。对称矩阵逐点积分后仍对称，因此 $A$ 必对称，与给定 $A$ 矛盾。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**解 47.3。** 公式 (47.4) 在 $A=0,n=2$ 给 $\int(1-\det D^2u+i\Delta u)=1$，取实部即 $\int\det D^2u=0$。直接展开为 $\int(u_{11}u_{22}-u_{12}^2)$，按周期边界先对 $x_1$ 分部积分，再对 $x_2$ 分部积分，有 $\int u_{11}u_{22}=-\int u_1u_{122}=\int u_{12}^2$，故差为零。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**解 47.4。** $G=\operatorname{diag}(5,1)$，$v_A=\sqrt5$，而 $\Delta_Gu=-\frac{4\pi^2}{5}\cos(2\pi x_1)$。由 (47.6) 积分 $\cos^2$ 得 $V''(0)=\sqrt5\cdot\frac{16\pi^4}{25}\cdot\frac12=\frac{8\pi^4\sqrt5}{25}$。这只计算初始仿射截面处给定周期势方向的二阶变分。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**解 47.5。** 任意 $c\in T^n_y$，截面 $x\mapsto Ax+c$ 的导数恒为 $A$，具有同样的相位和面积，并达到 (47.5) 的下界。若两个 $c$ 不同模整数格，则在 $x=0$ 处截面不同，所以参数族与 $T^n_y$ 一一对应，光滑参数关系通过评价 $x=0$ 读出，是 $n$ 维实环面族。式 (47.6) 只考虑周期势的梯度形变 $\nabla u$，任一周期梯度各分量平均值零，不包含非零常平移方向；常值势反而给零形变。故两种核来自不同的变动空间，没有矛盾。
+
+</div>

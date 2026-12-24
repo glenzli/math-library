@@ -56,6 +56,12 @@
 42. [同时移动的粒子占据互不相交的边，怎样用匹配多项式数构型空间的欧拉特征](42_graph_configuration_cells_matching_and_euler_polynomial.md)
 43. [每条图边拉长成为足够长的走廊后，构型的欧拉特征为什么只看顶点度数](43_graph_configuration_long_corridors_and_euler_series.md)
 
+44. [纯辫的忘点序列虽是半直积，为什么外层作用不会改变纤维的绕数](44_pure_braid_monodromy_ia_and_automorphism_filtration.md)
+45. [纯辫群的下中心级数为什么能由自由群的 Witt 数逐层相加](45_almost_direct_product_lower_central_series_and_witt_ranks.md)
+
+46. [球面整组转动的辫子，为什么是纯辫与全辫群唯一的非平凡中心元](46_spherical_braid_centers_and_binary_dihedral_three_points.md)
+47. [球面构型的整数上同调里，为什么会出现平面归一化看不到的二阶挠元](47_punctured_plane_cohomology_and_spherical_integral_ring.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -83,3 +89,7 @@
 第四十章用边匹配计数一般离散构型立方体，证明顶点链接为旗复形及各分支非球面性；第四十一章以边标签局部等距嵌入 RAAG，用三岔交换字及双点忘点投影严格构造连续多粒子交换高秩自由阿贝尔子群。
 
 第四十二章以匹配数精确枚举图上离散构型立方体，推导Euler多项式与路径、圈、星图例子；第四十三章分解充分细分走廊的低次系数，建立稳定Euler生成函数并明确连续构型的离散化输入。
+
+第四十四、四十五章以全空间标号绕数证明遗忘半直积的 IA 作用，从自同构滤过的交换子权重推导近直积下中心分解；再用 Magnus–Witt 与 PBW 输入、形式 Hilbert 级数及 Möbius 反演计算带孔纯辫群的各阶秩。
+
+第四十六章以穿孔群中心及整体作用闭路证明球面纯辫、全辫中心精确为二阶，计算无序三点二重二面体群；第四十七章结合整数 Künneth、Bockstein 与归一化三点变换，求球面有序构型完整上同调环和部分无序一次不变格。

@@ -59,6 +59,12 @@
 42. [圆盘丛连成一条负交链时，负连分数怎样同时给出边界群与链环](42_negative_plumbing_chains_continued_fractions_and_linking.md)
 43. [多条负交链围绕一个中心，怎样只用一个有理数读出正负指数和中心边界类](43_star_plumbing_schur_complement_signature_and_fiber_order.md)
 
+44. [挠群只有二的幂时，为什么对称链环配对不能总拆成一维](44_two_primary_linking_cyclic_and_even_rank_two_blocks.md)
+45. [二主链环的半阶相消子群，为什么只需看整个群阶是否为平方](45_two_primary_metabolizers_and_square_order_criterion.md)
+
+46. [链环配对已有相消子群，为什么二次细化还可能记录一个非零相位](46_homogeneous_linking_quadratic_refinements_and_gauss_sums.md)
+47. [偶整数交矩阵的正负指数，怎样由有限二次函数的 Gauss 相位恢复](47_even_discriminant_forms_gauss_milgram_signature.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -102,3 +108,7 @@
 第四十章正交拆分奇素数挠链环配对，给同阶循环组的平方类分类及有限域代谢判据；第四十一章用 Bockstein、Poincaré–Lefschetz 对偶证明有理同调四球消失子群的自正交性，得到阶数平方之外的围填障碍及相反取向围填构造。
 
 第四十二章给出树形圆盘丛拼接的同调与交矩阵，用负连分数求链的循环群和链环；第四十三章以星形中心 Schur 补判断负定性、边界群阶及中心类的精确阶，计算 E8 与奇异四臂图。
+
+第四十四、四十五章从最大精确分母分解二主非退化对称双线性链环为循环/偶二阶块，显式构造各类及成对奇指数循环块的代谢子群，证明二主平方群阶判据并区分二次细化与实际填充障碍。
+
+第四十六章区分链环齐次细化与双线性配对，计算二主循环及偶对角块 Gauss 和并证明二次代谢障碍；第四十七章以复 Gaussian Poisson 求和与小阻尼极限证明任意非奇异偶整数交矩阵的 Gauss–Milgram 签名公式，核对边界取向相位。

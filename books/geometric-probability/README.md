@@ -53,6 +53,12 @@
 41. [从一个指定位置寻找第几个近邻，为什么出现 Beta 与 Gamma 两种分布](41_manifold_nearest_neighbor_beta_gamma_limits.md)
 42. [用同一批随机样本逼近所有位置，平均最近距离是否也有确定常数](42_random_quantization_distortion_covariance_and_strong_limit.md)
 
+43. [将固定向量投到随机子空间，为什么保留的长度比例具有 Beta 分布](43_random_subspace_projection_beta_covariance_and_entries.md)
+44. [为什么只需对数级个随机坐标，就能同时近似整批点之间的距离](44_gaussian_random_projections_chi_square_concentration_and_jl.md)
+
+45. [比较一组相关高斯读数时，为什么只看两两增量的方差就能限制最大值](45_gaussian_softmax_comparison_and_sudakov_width.md)
+46. [一组几何点为何不能只数一次覆盖球，用每个尺度的增量怎样控制高斯宽度](46_gaussian_width_chaining_and_dudley_entropy_integral.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -76,3 +82,7 @@
 第三十九、四十章以球面分离网与空冠负相关给随机覆盖半径的精确对数常数、几乎处处及矩收敛，再推广至紧流形连续密度，确立最小密度主项、零密度支撑差别和确定性网覆盖尺度。
 
 第四十一章用小球质量变换，从 Beta 次序统计得到固定近邻的 Gamma 尺度及全部正阶距离矩；第四十二章以空球重叠控制随机量化的方差，证明平均误差的几乎处处和均方主项。
+
+第四十三、四十四章从旋转不变高斯子空间计算投影 Beta 律、共享方向协方差及矩阵元二阶矩；再用卡方指数集中与固定点对并合界证明 Gaussian/随机正交投影的 Johnson–Lindenstrauss 充分维数及其限制。
+
+第四十五章用软最大值、高斯分部积分和增量协方差比较建立Sudakov–Fernique与独立极差下界，得到宽度分离下界；第四十六章通过二进覆盖链和有限高斯指数矩得Dudley熵积分及球、立方体和交叉多面体宽度。

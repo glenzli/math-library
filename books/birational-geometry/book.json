@@ -219,6 +219,46 @@
       "title": "第四十一章　五十六条负一曲线配成对以后，为什么正好给出四次曲线的二十八条双切线"
     },
     {
+      "id": "eight-point-blowup-degree-one-and-240-exceptional-curves",
+      "file": "42_eight_point_blowup_degree_one_and_240_exceptional_curves.md",
+      "title": "第四十二章　八点爆破上的负一曲线为什么可以不解曲线方程就数出二百四十条"
+    },
+    {
+      "id": "degree-one-root-lattice-reflections-and-exceptional-incidence",
+      "file": "43_degree_one_root_lattice_reflections_and_exceptional_incidence.md",
+      "title": "第四十三章　二百四十条负一曲线的交接，怎样转成 E8 根格的反射与夹角"
+    },
+    {
+      "id": "degree-one-anticanonical-pencil-and-rational-elliptic-surface",
+      "file": "44_degree_one_anticanonical_pencil_and_rational_elliptic_surface.md",
+      "title": "第四十四章　度一反典范线性系为什么只留下一个基点，再爆破一次怎样得到椭圆曲面"
+    },
+    {
+      "id": "rational-elliptic-sections-mordell-weil-e8-lattice",
+      "file": "45_rational_elliptic_sections_mordell_weil_e8_lattice.md",
+      "title": "第四十五章　椭圆曲面的截面怎样组成一整个 E8 格，而二百四十条负一曲线只是最短向量"
+    },
+    {
+      "id": "reducible-elliptic-fibers-and-shioda-tate-exact-sequence",
+      "file": "46_reducible_elliptic_fibers_and_shioda_tate_exact_sequence.md",
+      "title": "第四十六章　椭圆曲面出现可约纤维时，截面群为何由整个交数格减去纤维分量得到"
+    },
+    {
+      "id": "section-height-corrections-and-hesse-pencil-torsion",
+      "file": "47_section_height_corrections_and_hesse_pencil_torsion.md",
+      "title": "第四十七章　截面高度怎样扣除可约纤维修正，Hesse 三次铅笔为何只有九条截面"
+    },
+    {
+      "id": "semistable-weierstrass-models-and-nodal-fiber-resolution",
+      "file": "48_semistable_weierstrass_models_and_nodal_fiber_resolution.md",
+      "title": "第四十八章　椭圆曲线的三次式在一个参数值重根，为什么整张曲面解开后会出现一圈有理曲线"
+    },
+    {
+      "id": "elliptic-surface-canonical-bundle-and-semistable-rank-bound",
+      "file": "49_elliptic_surface_canonical_bundle_and_semistable_rank_bound.md",
+      "title": "第四十九章　十二份判别式消失预算怎样同时限制椭圆曲面的典范类、拓扑数和截面群秩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

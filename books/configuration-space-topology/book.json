@@ -229,6 +229,26 @@
       "title": "第四十三章　每条图边拉长成为足够长的走廊后，构型的欧拉特征为什么只看顶点度数"
     },
     {
+      "id": "pure-braid-monodromy-ia-and-automorphism-filtration",
+      "file": "44_pure_braid_monodromy_ia_and_automorphism_filtration.md",
+      "title": "第四十四章　纯辫的忘点序列虽是半直积，为什么外层作用不会改变纤维的绕数"
+    },
+    {
+      "id": "almost-direct-product-lower-central-series-and-witt-ranks",
+      "file": "45_almost_direct_product_lower_central_series_and_witt_ranks.md",
+      "title": "第四十五章　纯辫群的下中心级数为什么能由自由群的 Witt 数逐层相加"
+    },
+    {
+      "id": "spherical-braid-centers-and-binary-dihedral-three-points",
+      "file": "46_spherical_braid_centers_and_binary_dihedral_three_points.md",
+      "title": "第四十六章　球面整组转动的辫子，为什么是纯辫与全辫群唯一的非平凡中心元"
+    },
+    {
+      "id": "punctured-plane-cohomology-and-spherical-integral-ring",
+      "file": "47_punctured_plane_cohomology_and_spherical_integral_ring.md",
+      "title": "第四十七章　球面构型的整数上同调里，为什么会出现平面归一化看不到的二阶挠元"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

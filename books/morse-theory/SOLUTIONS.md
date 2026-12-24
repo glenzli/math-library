@@ -1923,3 +1923,138 @@ $$
 **解 43.5。** $n=4$，完整旗总 Betti 数二十四，纤维两个实一维块的旗都是点、中间二维块的旗为 $\mathbb {RP}^1$，总 Betti 数二，故部分旗总 Betti 数十二。记两端第一类 $x,z$，中间第一、第二类 $u,v$；环为 $\mathbb F_2[x,u,v,z]/((1+xT)(1+uT+vT^2)(1+zT)-1\text{ 的正次系数})$，一次关系 $x+u+z=0$。由 (43.5) 得 $w_1(T)=3x+2u+3z=x+z=u$。故这里两份一维块第一类的和确实就是切丛第一类；它非零，因为第一与中间块的二维平面交换环路上 $x,u$ 都取一、$z$ 取零。这不是所有部分旗都能只看一维块的理由，而是这一特定块大小给出的系数结果。
 
 </div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**解 44.1。** 两组长度为 $\theta+2m\pi$ 与 $2\pi-\theta+2m\pi$，取 $\theta=\pi/3$。前四个长度依次 $\pi/3,5\pi/3,7\pi/3,11\pi/3$。因 $n-1=1$，在各长度下小于 $L/\pi$ 的正整数个数分别为零、一、二、三，因此指数依次为零、一、二、三，零度均零。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**解 44.2。** 反足点间的临界族为起点的单位切向量球 $S^3$，维数三。$L=3\pi$ 时负正弦模态为 $j=1,2$，每个法向有两个，故指数 $(4-1)\cdot2=6$。$j=3$ 的三个法向模态构成核，零度三；显式核为 $V(t)=\sin(3\pi t)v$，任取 $v\perp p,u$。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**解 44.3。** 单一法向正弦模态的平方积分为 $1/2$，导数平方积分为 $(r\pi)^2/2$。故 Hessian 值为 $\frac12\pi^2(r^2-25/4)$，$r=1,2,3$ 依次给 $-21\pi^2/8,-9\pi^2/8,11\pi^2/8$，前二者负、后一者正。没有整数频率使 $r=5/2$，所以该法向无零模态。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**解 44.4。** 半径 $R$ 的球面与单位球通过 $\gamma\mapsto\widehat\gamma=\gamma/R$ 对应，匀速长度变为 $\ell/R$，能量整体乘 $R^2$。因此 Hessian 乘正因子并保持负性、核的维数；式 (44.7) 的条件 $j\pi<L$ 应换成 $j\pi<\ell/R$，即 $j\pi R<\ell$。零度出现当且仅当 $\ell$ 为正整数倍 $\pi R$。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**解 44.5。** 此时法向维数 $n-1=2$。对 $L=2\pi$，指数为 $2(2-1)=2$；对 $L=4\pi$，指数为 $2(4-1)=6$，二者零度均为二，其临界方向族均为 $S^2$。恒常路径上 Hessian 为导数平方积分，固定两端使常值变分必须为零，所以其核维数为零。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**解 45.1。** $n=3,m=3$，临界值 $2\pi^2\cdot9=18\pi^2$。临界族 $V_2(\mathbb R^4)$ 维数 $2n-1=5$；指数 $(2m-1)(n-1)=5\cdot2=10$，零度为五，与临界族维数相同。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**解 45.2。** $n=2,m=2$，固定非零法向单位向量 $e_1$。负空间由 $e_1,\cos(2\pi t)e_1,\sin(2\pi t)e_1$ 张成；法向核由 $\cos(4\pi t)e_1,\sin(4\pi t)e_1$ 张成。再加纵向常值系数的切向场 $e_0(t)$，得整个自由环路 Hessian 零度三。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**解 45.3。** 对 $v,w$ 均与 $p,u$ 正交，$\dot p\cdot p=0,\dot u\cdot u=0$，且 $\dot p\cdot u+\dot u\cdot p=a-a=0$，正好满足三个线性化条件。单看法向零向量场 $v\cos(2\pi mt)+w\sin(2\pi mt)$，其首末值均为 $v$，故固定两端要求 $v=0$，只留下 $\sin$ 模态。纵向的 $a e_0(t)$ 首末均为 $a u$，固定两端还要求 $a=0$。于是固定端点的核恰为 $w\sin(2\pi mt)$，维数 $n-1$。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**解 45.4。** $W$ 的秩为 $n-1=3$，固定负三角空间的维数 $2m-1=3$，故负丛秩九。因为底空间给出有序正交向量对 $(p,u)$，它张成的二维平面丛有全局有序基，环境空间定向遂为其正交补 $W$ 提供定向；三个有序直和副本继承定向。定向性不等于平凡性，该论证没有给出 $W$ 的全局三元标架，也未证明其三个直和副本平凡，因此不能作此推断。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**解 45.5。** $n-1=4$，指数增量为 $[(2(m+1)-1)-(2m-1)]\cdot4=8$，临界值增量为 $2\pi^2((m+1)^2-m^2)=2\pi^2(2m+1)$，平均指数为八。每个法向仅频率恰等于 $m$ 的两个实模态为零，纵向仅常数模态为零；虽然频率位置随着 $m$ 移动，模态数却不改变，故零度恒 $2(n-1)+1=9$。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**解 46.1。** $d=4$，在度数零、四、八、十二上各为 $\mathbb Z$，在其余 $0$ 至 $13$ 度数上为零。整同调均无挠；Betti 生成函数是 $\sum_{k\ge0}t^{4k}=1/(1-t^4)$，这里可视为形式幂级数。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**解 46.2。** 源位于第 $n$ 列，总度数 $n+j>0$，没有入射微分，所以 $E^\infty_{n,j}=\ker T_j=0$。目标位于第零列，总度数 $j+n-1>0$，没有射出微分，所以 $E^\infty_{0,j+n-1}=\operatorname{coker}T_j=0$。故 $T_j$ 同时单射和满射。只比较秩则例如 $\mathbb Z\xrightarrow{\times2}\mathbb Z$ 秩相等而余核为 $\mathbb Z/2$，不能推出同构。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**解 46.3。** 匀速最短路径的每一足够短的子段仍为两端点间唯一最短弧，且其原参数在该段匀速。因此多边形替换与原路径完全重合，含固定基点的参数族仍固定该基点。一致收敛本身不控制导数；比如球面大圆坐标下取 $\gamma_k(t)=(\cos(k^{-1}\sin(2\pi kt)),\sin(k^{-1}\sin(2\pi kt)))$，可一致趋于常环路，导数的平方积分却恒为 $2\pi^2$。所以需使用平滑短弧插值的 $H^1$ 连续性，而不能仅凭一致收敛就断言在更强拓扑下有同伦。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**解 46.4。** 令 $f_j=\gamma_j\cdot(\gamma_j-\gamma)$，则 $V_j=\gamma_j-\gamma-f_j\gamma_j$，从而 $V_j'=\gamma_j'-\gamma'-f_j'\gamma_j-f_j\gamma_j'$。与 $\gamma_j'$ 作内积时含 $f_j'$ 的项因 $\gamma_j'\cdot\gamma_j=0$ 消失，积分后恰为 (46.4)。第二项绝对值至多 $\|f_j\|_\infty\|\gamma_j'\|_2^2$；第一因子依一致收敛趋零，第二因子依能量上界有界，故乘积趋零。配合微分趋零与 $V_j$ 的 $H^1$ 一致上界，得到导数范数收敛。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**解 46.5。** 前五长度为 $\pi/4,7\pi/4,9\pi/4,15\pi/4,17\pi/4$，指数是 $0,1,2,3,4$。由附着定理的链复形每阶为 $\mathbb Z$；由 Serre 计算以及连续模型和有限能量模型的比较，每阶有理同调维数一。任何非零整数边界有理化后为同构，导致其源阶同调为零，因此边界必全零。此结论不能仅由临界点非退化推出。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**解 47.1。** 此时 $d=2$，故 $\Delta(v^4)=v^4\otimes1+4v^3\otimes v+6v^2\otimes v^2+4v\otimes v^3+1\otimes v^4$。由杯积系数公式，$\xi_1^4=4!\xi_4=24\xi_4$，而 $\xi_2^2=\binom42\xi_4=6\xi_4$。两结果均位于次数八。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**解 47.2。** $d=3$ 为奇数。取 (47.7) 中 $k=2$，得
+
+$$
+\Delta(v^5)=v^5\otimes1+v^4\otimes v+2v^3\otimes v^2+
+2v^2\otimes v^3+v\otimes v^4+1\otimes v^5.
+$$
+
+因此 $\xi_3\xi_2=2\xi_5$，其度数十五；$\xi_3\xi_1=0$，因为偶次下标的余乘法中没有两个奇下标的混合项。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**解 47.3。** 假若整环由有限元素生成，将其各自按次数拆为有限多个齐次分量，所得有限齐次族也生成整个环。模任意素数后仍有限生成，并且其生成元的正次数有一个统一上界。由 (47.11)，模该素数的除幂部分在无穷多个次数中有不可分解元：在 $z_r$ 生成元的次数，所有较低次数的正次元素的乘积都只涉及 $z_0,\dots,z_{r-1}$，这些截断单项式总次数严格小于 $|z_r|$。故 $z_r$ 不能由有界次数的齐次族生成。奇数 $d$ 时还存在外因子，但可商去正次外生成元 $e$ 还原除幂部分；有限生成代数的商仍有限生成，得到同样矛盾。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**解 47.4。** $|x|=2$，次数十对应下标五，三进制为 $5=2+3$，故 $z_0^2z_1=(x^{[1]})^2 x^{[3]}=2\binom52 x^{[5]}=20x^{[5]}=2x^{[5]}$（模三），它是该次数的一维基的非零倍数。另一方面 $z_1^3=0$；整数系数乘积的系数为 $9!/(3!)^3=1680$，确实被三整除。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**解 47.5。** 先取齐次元，因为余乘法保存总度数，不同齐次分量的本原条件互不干扰。偶数 $d$ 时，对 $k\ge2$，$\Delta(v^k)$ 中 $v\otimes v^{k-1}$ 的系数 $k$ 非零，故这些幂不是本原；$v$ 本原。奇数 $d$ 时，$v,v^2$ 本原；对 $v^{2k}$ 且 $k\ge2$，混合项 $v^2\otimes v^{2k-2}$ 系数 $k$ 非零；对 $v^{2k+1}$ 且 $k\ge1$，混合项 $v\otimes v^{2k}$ 系数一。故分别只有所述两个齐次本原方向，而任意本原元由这些方向线性组合。零度单位也非本原，因为 $\Delta(1)=1\otimes1$ 而本原条件右端为 $2(1\otimes1)$。
+
+</div>

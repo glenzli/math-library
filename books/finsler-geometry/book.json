@@ -229,6 +229,36 @@
       "title": "第四十三章　当余切球是一个单纯形，极体体积积怎样由重心坐标的乘积决定"
     },
     {
+      "id": "symmetric-john-ellipsoid-and-contact-decomposition",
+      "file": "44_symmetric_john_ellipsoid_and_contact_decomposition.md",
+      "title": "第四十四章　给一只对称范数球寻找最大的内接椭球，为什么若干接触方向就足以证明它最优"
+    },
+    {
+      "id": "dual-loewner-ellipsoid-and-finsler-distance-comparison",
+      "file": "45_dual_loewner_ellipsoid_and_finsler_distance_comparison.md",
+      "title": "第四十五章　从最大内接椭球读出极体的最小外接椭球，再把范数距离放进同一套比较尺度"
+    },
+    {
+      "id": "nonsymmetric-john-contact-decomposition-and-simplex-sharpness",
+      "file": "46_nonsymmetric_john_contact_decomposition_and_simplex_sharpness.md",
+      "title": "第四十六章　非对称凸体的最大内接椭球，为什么还需要一条接触力的平衡条件"
+    },
+    {
+      "id": "minkowski-asymmetry-coball-translation-and-finsler-comparison",
+      "file": "47_minkowski_asymmetry_coball_translation_and_finsler_comparison.md",
+      "title": "第四十七章　非可逆 Finsler 范数的方向偏差，怎样借一个合适的余切球中心统一控制"
+    },
+    {
+      "id": "difference-body-rogers-shephard-and-arithmetic-symmetrization",
+      "file": "48_difference_body_rogers_shephard_and_arithmetic_symmetrization.md",
+      "title": "第四十八章　把非对称范数的正反方向取平均，余切球的体积增幅为什么有一个锐维数界"
+    },
+    {
+      "id": "tangent-ball-symmetrization-dual-volume-and-distance-comparison",
+      "file": "49_tangent_ball_symmetrization_dual_volume_and_distance_comparison.md",
+      "title": "第四十九章　直接把切球变成中央对称体，为什么和正反长度取平均给出相反的体积效应"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

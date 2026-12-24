@@ -224,6 +224,46 @@
       "title": "第四十二章　同一 Reeb 周期可以对应一片流形，怎样精确分辨正常返回与退化方向"
     },
     {
+      "id": "regular-crossing-forms-and-conley-zehnder-index",
+      "file": "43_regular_crossing_forms_and_conley_zehnder_index.md",
+      "title": "第四十三章　一条辛返回路径绕过多少次恒等方向，怎样把交叉变成整数指数"
+    },
+    {
+      "id": "ellipsoid-contact-frames-and-iterated-reeb-indices",
+      "file": "44_ellipsoid_contact_frames_and_iterated_reeb_indices.md",
+      "title": "第四十四章　同一条椭球 Reeb 轨道为何能读出不同指数，怎样用全局标架固定比较"
+    },
+    {
+      "id": "ellipsoid-ech-index-and-action-lattice-order",
+      "file": "45_ellipsoid_ech_index_and_action_lattice_order.md",
+      "title": "第四十五章　椭球上只有两条基本 Reeb 轨道，为什么组成的轨道集已经生成全部偶数阶梯"
+    },
+    {
+      "id": "ellipsoid-ech-capacities-lattice-asymptotic-obstructions",
+      "file": "46_ellipsoid_ech_capacities_lattice_asymptotic_obstructions.md",
+      "title": "第四十六章　从椭球作用量的有序数列，怎样恢复辛体积并发现仅靠体积无法给出的嵌入障碍"
+    },
+    {
+      "id": "polydisk-ech-product-optimization-and-square-ball-comparison",
+      "file": "47_polydisk_ech_product_optimization_and_square_ball_comparison.md",
+      "title": "第四十七章　把椭球换成双圆盘后，为什么容量从三角格点排序变成矩形格点的乘积约束"
+    },
+    {
+      "id": "polydisk-capacity-rational-quantization-and-irrational-limit",
+      "file": "48_polydisk_capacity_rational_quantization_and_irrational_limit.md",
+      "title": "第四十八章　两个圆盘的面积比是有理还是无理，为什么决定容量次领先余量是否振荡"
+    },
+    {
+      "id": "convex-toric-ech-lattice-paths-and-corner-removal",
+      "file": "49_convex_toric_ech_lattice_paths_and_corner_removal.md",
+      "title": "第四十九章　椭球与双圆盘之间的凸力矩区域，怎样统一成凸格路径的长度最小化"
+    },
+    {
+      "id": "convex-toric-mixed-area-capacity-bounds-and-shape-limits",
+      "file": "50_convex_toric_mixed_area_capacity_bounds_and_shape_limits.md",
+      "title": "第五十章　高阶 ECH 容量为什么恢复面积，而最优格路径本身又会逼近力矩区域的形状"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -5588,3 +5588,1036 @@ $$
 如果两个模不变量在 $\mathbb H$ 全纯且在无穷端仅有相同简单极点主项，则相减后该极点消失，差在 $q=0$ 全纯并具有某常数值 $C$。再减去 $C$ 得一个在 $\mathbb H$ 全纯且模不变、在基本区域无穷端一致趋零的函数。由第81.3节最大模论证，此函数恒零。因此原差为常数，若再要求相同常数项则两个函数相同。
 
 </div>
+
+## 第八十二章
+
+<div data-mb-solution="ch82-ex01-answer" data-mb-for="ch82-ex01">
+
+对 $\gamma\tau=(a\tau+b)/(c\tau+d)$，由 $ad-bc=1$ 知 $d(\gamma\tau)/d\tau=J^{-2}$。对 $f(\gamma\tau)=J^kf(\tau)$ 两边施加 $D$，得到
+
+$$
+J^{-2}(Df)(\gamma\tau)=J^k Df+kJ^k rf.
+$$
+
+乘以 $J^2$ 即得要求的导数变换式。再用 $P(\gamma\tau)=J^2(P+12r)$，相减后有 $(\mathcal D_k f)(\gamma\tau)=J^{k+2}\mathcal D_kf(\tau)$。
+
+若 $f$ 尖点，则 $f=\sum_{n\ge1}a_nq^n$。$Df=\sum_{n\ge1}na_nq^n$，而 $Pf$ 同样没有常数项，两项皆为 $O(q)$，因此 $\mathcal D_k f$ 是权 $k+2$ 尖点形式。
+
+</div>
+<div data-mb-solution="ch82-ex02-answer" data-mb-for="ch82-ex02">
+
+第80章已证明 $\Delta$ 是非零权12尖点形式，因此低权消失无法延伸至 $k=12$。在该权重下 $f^{12}/\Delta^{12}$ 只保证在无穷端有限，不保证趋零。
+
+若 $f$ 是权12尖点形式，则 $f/\Delta$ 在 $\mathbb H$ 全纯并且模不变。由 $f=a_1q+O(q^2),\Delta=q+O(q^2)$，可知 $f/\Delta-a_1=O(q)$。对这个差应用第81.3节的最大模论证，得到 $f/\Delta-a_1\equiv0$，即 $f=a_1\Delta$。
+
+</div>
+<div data-mb-solution="ch82-ex03-answer" data-mb-for="ch82-ex03">
+
+由分级乘积法则和 $\mathcal D_4Q=-R/3$，
+
+$$
+\mathcal D_8(Q^2)=2Q\mathcal D_4 Q=-\frac23 QR.
+$$
+
+又 $D\Delta=P\Delta$，立即有 $\mathcal D_{12}(\Delta)=D\Delta-P\Delta=0$。
+
+最后对 $DP=(P^2-Q)/12$ 再作一次微分：
+
+$$
+D^2P=\frac{2P DP-DQ}{12}
+=\frac{P(P^2-Q)-2(PQ-R)}{72}
+=\frac{P^3-3PQ+2R}{72}.
+$$
+
+这与按权重每求一次导数升两级一致；最后多项式三项的形式权重均为6。
+
+</div>
+<div data-mb-solution="ch82-ex04-answer" data-mb-for="ch82-ex04">
+
+当 $n\ge1$，等式 $3DQ=PQ-R$ 的两边第 $n$ 项给出
+
+$$
+720n\sigma_3(n)=240\sigma_3(n)-24\sigma_1(n)
+-5760\sum_{m=1}^{n-1}\sigma_1(m)\sigma_3(n-m)+504\sigma_5(n).
+$$
+
+故
+
+$$
+\sum_{m=1}^{n-1}\sigma_1(m)\sigma_3(n-m)
+=\frac{(10-30n)\sigma_3(n)+21\sigma_5(n)-\sigma_1(n)}{240}.
+$$
+
+取 $n=2$，左侧为 $\sigma_1(1)\sigma_3(1)=1$。右侧使用 $\sigma_3(2)=9,\sigma_5(2)=33,\sigma_1(2)=3$，得到 $(-450+693-3)/240=1$，相符。
+
+</div>
+<div data-mb-solution="ch82-ex05-answer" data-mb-for="ch82-ex05">
+
+写 $P=1+\sum_{n\ge1}p_nq^n,Q=1+\sum_{n\ge1}q_nq^n,R=1+\sum_{n\ge1}r_nq^n$，其中 $q_n$ 是函数 $Q$ 的第 $n$ 个系数。把三条式子乘去分母并取第 $n$ 项。分离含常数项的乘积后得到
+
+$$
+\begin{pmatrix}
+12n-2&1&0\\
+-1&3n-1&1\\
+-1&2&2n-1
+\end{pmatrix}
+\begin{pmatrix}p_n\\q_n\\r_n\end{pmatrix}
+=
+\begin{pmatrix}
+\sum_{m=1}^{n-1}p_mp_{n-m}\\
+\sum_{m=1}^{n-1}p_mq_{n-m}\\
+\sum_{m=1}^{n-1}(p_mr_{n-m}-q_mq_{n-m})
+\end{pmatrix}.
+$$
+
+右侧只含更低阶系数。矩阵行列式为
+
+$$
+(12n-2)\big((3n-1)(2n-1)-2\big)+2n-2
+=72n^2(n-1).
+$$
+
+因此 $n\ge2$ 时唯一可解。$n=1$ 时矩阵秩为二，方程要求 $q_1=-10p_1,r_1=21p_1$，并不确定 $p_1$。选择 $p_1=-24$ 后即给 $q_1=240,r_1=-504$；于是所有更高阶系数唯一。这一自由参数也可由代换 $q\mapsto\lambda q$ 保持微分方程看出。这里的递推唯一性针对给定初项的形式幂级数，不以此另行断言任意形式解的收敛性。
+
+</div>
+
+## 第八十三章
+
+<div data-mb-solution="ch83-ex01-answer" data-mb-for="ch83-ex01">
+
+由 $(Dj)^2=Qj(j-1728)$ 得
+
+$$
+Q=\frac{(Dj)^2}{j(j-1728)}.
+$$
+
+因为 $Dj=-Q^2R/\Delta$ 且 $\Delta=Q^3/j$，可写 $Dj=-jR/Q$，所以
+
+$$
+R=-\frac{QDj}{j}=-\frac{(Dj)^3}{j^2(j-1728)}.
+$$
+
+再由 $3DQ=PQ-R$ 得 $P=(3DQ+R)/Q$。在所给区域内 $Q,R,Dj$ 均非零，因此上述分母合法。实际上这样连 $P$ 也可用 $j$ 的前两阶导数表示；不经过临界点时无需额外插入未知模形式。
+
+</div>
+<div data-mb-solution="ch83-ex02-answer" data-mb-for="ch83-ex02">
+
+由固定点模变换 $S i=i$ 与 $ST\rho=\rho$，分别有 $R(i)=0,Q(\rho)=0$。用判别式及 $\Delta\ne0$，得到 $Q(i)\ne0,R(\rho)\ne0$。
+
+令 $u=2\pi i(\tau-i)$。因 $DR(i)=-Q(i)^2/2$，
+
+$$
+R=-\frac{Q(i)^2}{2}u+O(u^2),\qquad
+\Delta=\frac{Q(i)^3}{1728}+O(u).
+$$
+
+所以 $j-1728=R^2/\Delta=432Q(i)u^2+O(u^3)$。
+
+换成 $u=2\pi i(\tau-\rho)$，由于 $DQ(\rho)=-R(\rho)/3$，
+
+$$
+Q=-\frac{R(\rho)}3u+O(u^2),\qquad
+\Delta=-\frac{R(\rho)^2}{1728}+O(u).
+$$
+
+故 $j=Q^3/\Delta=64R(\rho)u^3+O(u^4)$。两个首系数非零。另外 $Dj=0$ 必有 $Q^2R=0$，由于 $\Delta\ne0$，分别推出 $j=0$ 或 $j-1728=0$。反向亦成立。这里的有限临界点均位于上半平面，不涉及 $q=0$ 的极点。
+
+</div>
+<div data-mb-solution="ch83-ex03-answer" data-mb-for="ch83-ex03">
+
+设 $L_f=f''/f'$，导数与复合在相应局部开集均有定义且相关一阶导数非零。链式法则给
+
+$$
+L_{g\circ h}=(L_g\circ h)h'+L_h.
+$$
+
+求导得 $(L_{g\circ h})'=(L_g'\circ h)(h')^2+(L_g\circ h)h''+L_h'$；减去一半平方，交叉项 $(L_g\circ h)h'L_h=(L_g\circ h)h''$ 相消，于是
+
+$$
+\{g\circ h,z\}=\{g,h(z)\}(h')^2+\{h,z\}.
+$$
+
+对局部函数 $f=z^\alpha$，有 $f'\ne0$，且 $f''/f'=(\alpha-1)/z$。因此
+
+$$
+\{z^\alpha,z\}=-\frac{\alpha-1}{z^2}-\frac{(\alpha-1)^2}{2z^2}=\frac{1-\alpha^2}{2z^2}.
+$$
+
+取 $\alpha=1/3$ 得 $4/(9z^2)$；取 $\alpha=1/2$ 得 $3/(8z^2)$。将变量平移至 $1728$ 可得该点的对应二阶极点系数，与方程中的值一致。
+
+</div>
+<div data-mb-solution="ch83-ex04-answer" data-mb-for="ch83-ex04">
+
+代入 $L=P/6-2A/3-B/2$ 的导数，
+
+$$
+DL=\frac{P^2-Q}{72}-\frac{PA}{9}-\frac{2A^2}{9}
++\frac{AB}{3}-\frac{PB}{12}+\frac{AB}{3}-\frac{B^2}{4}.
+$$
+
+另一方面
+
+$$
+\frac{L^2}{2}=\frac{P^2}{72}+\frac{2A^2}{9}+\frac{B^2}{8}
+-\frac{PA}{9}-\frac{PB}{12}+\frac{AB}{3}.
+$$
+
+两式相减，所有含 $P$ 的项消失。用 $AB=Q$ 合并得到 $\mathscr S_D(j)=23Q/72-4A^2/9-3B^2/8$。也就是
+
+$$
+-\frac{\mathscr S_D(j)}{(Dj)^2}
+=\frac4{9j^2}+\frac3{8(j-1728)^2}-\frac{23}{72j(j-1728)}.
+$$
+
+在分母 $72j^2(j-1728)^2$ 下，分子
+
+$$
+32(j-1728)^2+27j^2-23j(j-1728)
+=36(j^2-1968j+2654208).
+$$
+
+约去36即为所求方程。
+
+</div>
+<div data-mb-solution="ch83-ex05-answer" data-mb-for="ch83-ex05">
+
+取避开 $0,1728$ 的连通局部开域。对线性方程的两个线性无关解，Wronskian $W=u_1'u_2-u_1u_2'$ 满足 $W'=u_1''u_2-u_1u_2''=0$。若 $W=0$，则在 $u_2\ne0$ 的开集上 $(u_1/u_2)'=0$，由解析延拓得到线性相关，故 $W\ne0$。
+
+令 $h=u_1/u_2$，则 $h'=W/u_2^2$，$L_h=-2u_2'/u_2$，因而
+
+$$
+\{h,z\}=L_h'-\frac12L_h^2=-2\frac{u_2''}{u_2}=K(z).
+$$
+
+反向，给定满足条件的 $h$，在充分小的单连通邻域选择 $h'$ 的非零全纯平方根，令 $u_2=(h')^{-1/2},u_1=hu_2$。对 $u_2$ 两次求导有
+
+$$
+\frac{u_2''}{u_2}=-\frac12 L_h'+\frac14L_h^2=-\frac{K}{2}.
+$$
+
+又 $u_1''+(K/2)u_1=h''u_2+2h'u_2'=0$。这两解的 Wronskian 是 $W=h'u_2^2=1$，所以线性无关。至此给出了局部 Schwarzian 方程与二阶线性微分方程解商之间的双向关系，而不需全局选定平方根。
+
+</div>
+
+## 第八十四章
+
+<div data-mb-solution="ch84-ex01-answer" data-mb-for="ch84-ex01">
+
+若 $g\in M_{k-12}$，则 $\Delta g$ 在 $\mathbb H$ 全纯、按权 $k$ 变换，且 $\Delta=q+O(q^2)$ 保证尖点常数项为零，因此 $\Delta g\in S_k$。反向，若 $f\in S_k$，则除以 $\Delta$（它在上半平面无零点）后仍全纯，变换权变为 $k-12$。在 $q=0$，$f=a_1q+O(q^2),\Delta=q+O(q^2)$，故 $f/\Delta$ 全纯。于是 $f/\Delta\in M_{k-12}$，得到等式 $S_k=\Delta M_{k-12}$。
+
+若 $k<0$ 且 $f\in M_k$，权零函数 $H=f^{12}\Delta^{-k}$ 在上半平面全纯，并在尖点以正阶趋零。第81.3节的基本区域最大模原理推出 $H=0$，因此 $f=0$。对 $k<12$，$M_{k-12}=0$，故由降权式 $S_k=0$，包括权零及负权。这些证明只使用全纯尖点条件，不能直接推广到允许尖点极点的情形。
+
+</div>
+<div data-mb-solution="ch84-ex02-answer" data-mb-for="ch84-ex02">
+
+$S_2=0$ 只说明权二形式不能具有零常数项并同时非零。若所有非零形式有非零常数项，仍可能存在一维普通模形式空间，需要另行排除这一情况。
+
+假设存在 $0\ne f\in M_2$，按上面的消失结果，其常数项 $a\ne0$。令 $g=f/a$，则 $g^2\in M_4,g^3\in M_6$，其常数项为1。由于 $S_4=S_6=0$，且 $Q,R$ 分别为权4、6且常数项一，故 $g^2-Q\in S_4$、$g^3-R\in S_6$ 均为零。由此 $Q^3=g^6=R^2$，与 $Q^3-R^2=1728\Delta$ 及 $\Delta\ne0$ 矛盾。故 $M_2=0$。
+
+</div>
+<div data-mb-solution="ch84-ex03-answer" data-mb-for="ch84-ex03">
+
+以 $Q=E_4,R=E_6$，用各基的尖点首阶区分线性独立性：
+
+- $k=12$：$\dim M_{12}=2$，基为 $Q^3,\Delta$。$\dim S_{12}=\dim M_0=1$，基为 $\Delta$。
+- $k=14$：$\dim M_{14}=1$，基为 $Q^2R$；$\dim S_{14}=\dim M_2=0$。
+- $k=16$：$\dim M_{16}=2$，基为 $Q^4,\Delta Q$；$\dim S_{16}=\dim M_4=1$。
+- $k=24$：$\dim M_{24}=3$，基为 $Q^6,\Delta Q^3,\Delta^2$；$\dim S_{24}=\dim M_{12}=2$。
+- $k=26$：$\dim M_{26}=2$，基为 $Q^5R,\Delta Q^2R$；$\dim S_{26}=\dim M_{14}=1$。
+
+各权的基元素尖点首阶依次为 $q^j$，因而彼此线性独立；张成性由减去常数项、再除以 $\Delta$ 的递推保证。
+
+</div>
+<div data-mb-solution="ch84-ex04-answer" data-mb-for="ch84-ex04">
+
+由 $2a+3b=k/2$，$b$ 的奇偶性等于 $k/2$ 的奇偶性。因此对 $k=12m+r$，取如下 $b_0,a_0=(k-6b_0)/4$：
+
+| $r$ | $b_0$ | $a_0$ | 解个数 |
+| --- | --- | --- | --- |
+| 0 | 0 | $3m$ | $m+1$ |
+| 2 | 1 | $3m-1$ | $m$ |
+| 4 | 0 | $3m+1$ | $m+1$ |
+| 6 | 1 | $3m$ | $m+1$ |
+| 8 | 0 | $3m+2$ | $m+1$ |
+| 10 | 1 | $3m+1$ | $m+1$ |
+
+确实所有解由 $a=a_0-3j,b=b_0+2j$ 给出，其中 $j$ 从零到 $\lfloor a_0/3\rfloor$。当 $m=0,r=2$，有 $a_0=-1$，不存在解，表中个数为零也成立。其余情况个数与正文的维数公式相同，因此张成的同权单项式恰为基。
+
+</div>
+<div data-mb-solution="ch84-ex05-answer" data-mb-for="ch84-ex05">
+
+设有限集 $K$ 内不同权的 $f_k\in M_k$ 满足 $\sum_{k\in K}f_k=0$，且权均为非负整数。固定 $\tau$，对所有 $m\in\mathbb Z$ 用 $\gamma_m=\begin{pmatrix}1&0\\m&1\end{pmatrix}$，由变换律，
+
+$$
+0=\sum_{k\in K} f_k(\gamma_m\tau)=\sum_{k\in K}(m\tau+1)^k f_k(\tau).
+$$
+
+将右边看成关于 $u=m\tau+1$ 的多项式，因 $\tau\in\mathbb H$ 非零，$u$ 随整数 $m$ 取无穷多个不同值，所以多项式恒为零，所有不同次幂的系数 $f_k(\tau)$ 均为零。对任意 $\tau$ 成立，故各 $f_k$ 恒零。
+
+若 $Q,R$ 有非零多项式关系，按权 $4a+6b$ 分组得到这样的有限关系，各同权组都必须恒零。第84.4节的同权单项式独立性进一步保证各组所有多项式系数为零。因此两者相结合给出真正的代数独立性，而非只在固定权内的线性独立性。
+
+</div>
+
+## 第八十五章
+
+<div data-mb-solution="ch85-ex01-answer" data-mb-for="ch85-ex01">
+
+由 $k=4a+6b+12m$，要求 $a\in\{0,1,2\},b\in\{0,1\}$。逐一得到：
+
+- $k=-2$：余类10，$a=b=1,m=-1$，$F_{-2}=QR/\Delta=q^{-1}(1+O(q))$。
+- $k=2$：余类2，$a=2,b=1,m=-1$，$F_2=Q^2R/\Delta=q^{-1}(1+O(q))$。
+- $k=4$：$a=1,b=0,m=0$，$F_4=Q=1+O(q)$。
+- $k=8$：$a=2,b=0,m=0$，$F_8=Q^2=1+O(q)$。
+- $k=14$：$a=2,b=1,m=0$，$F_{14}=Q^2R=1+O(q)$。
+- $k=26$：$a=2,b=1,m=1$，$F_{26}=\Delta Q^2R=q(1+O(q))$。
+
+每一行的 Laurent 首项直接来自 $Q,R=1+O(q)$ 以及 $\Delta=q(1+O(q))$，包括 $m$ 为负的情况。
+
+</div>
+<div data-mb-solution="ch85-ex02-answer" data-mb-for="ch85-ex02">
+
+设 $P(z)=\sum_{i=0}^d c_i z^i$，$c_d\ne0$。由 $j=q^{-1}(1+O(q))$，项 $c_i j^i$ 的 Laurent 首项为 $c_i q^{-i}$。其中最高次数 $d$ 对应的幂 $q^{-d}$ 无法被任何 $i<d$ 的项抵消。因此 $F_kP(j)$ 的首项恰为 $c_dq^{m-d}$（$F_k$ 首系数一）。于是全纯等价于 $d\le m$，尖点形式等价于 $d\le m-1$。
+
+对 $m\ge0$，次数不超过 $m$ 的多项式空间维数为 $m+1$，尖点空间维数为 $m$；对 $m<0$ 两者均为零。将 $k=12q_0+r$ 且 $r$ 为偶数余类代入生成元定义，若 $r=2$ 则基准权为14，故 $m=q_0-1$；其他余类的基准权就等于 $r$，故 $m=q_0$。对于非负偶权，这正给 $\dim M_k=\lfloor k/12\rfloor$ 或 $\lfloor k/12\rfloor+1$ 的第84章公式。相应的尖点维数也与除以 $\Delta$ 降权12一致。
+
+</div>
+<div data-mb-solution="ch85-ex03-answer" data-mb-for="ch85-ex03">
+
+记 $j=q^{-1}+744+j_1q+O(q^2)$，则
+
+$$
+j^2=q^{-2}+1488 q^{-1}+(744^2+2j_1)+O(q).
+$$
+
+为依次消去两个负次幂，应写 $f=c_{-2}j^2+Bj+D$，其中 $B=c_{-1}-1488c_{-2}$。常数项匹配给
+
+$$
+D=c_0-c_{-2}(744^2+2j_1)-744(c_{-1}-1488c_{-2}).
+$$
+
+相减后的权零函数在尖点趋零，由最大模原理恒为零，故这是全局等式。可见常数项的计算还需 $j$ 的 $q^1$ 系数 $j_1$。实际上由 $Q=1+240q+2160q^2+O(q^3)$、$\Delta=q(1-24q+252q^2+O(q^3))$，
+
+$$
+qj=(1+720q+179280q^2)(1+24q+324q^2)+O(q^3)
+=1+744q+196884q^2+O(q^3),
+$$
+
+故 $j_1=196884$。$c_{-2}=0$ 时自动退化为一次表达。
+
+</div>
+<div data-mb-solution="ch85-ex04-answer" data-mb-for="ch85-ex04">
+
+$f$ 在 $q=0$ 亚纯，因而存在 $\delta>0$ 使其在 $0<|q|<\delta$ 的穿孔圆盘全纯、没有内部极点（只允许在零点有极点）。所以在 $\operatorname{Im}\tau>Y$ 的区域没有极点，其中 $Y$ 选到使 $e^{-2\pi Y}<\delta$。任一模轨道与 $\mathcal F$ 相交；截去无穷端后，$\mathcal F\cap\{\operatorname{Im}\tau\le Y\}$ 是上半平面内紧集，亚纯函数的极点是离散的，故只可能有有限个。这样所有极点轨道都有来自该有限列表的代表。
+
+若 $\tau_i$ 处 $f$ 有 $d_i$ 阶极点，而 $j-j(\tau_i)$ 有 $m_i\ge1$ 阶零点，那么因子 $(j-j(\tau_i))^{d_i}$ 在 $\tau_i$ 的零阶为 $m_i d_i\ge d_i$，与 $f$ 相乘后消去极点（可能额外出现零点）。对于同轨道的点，模变换是局部全纯双射，不变函数的零阶和极阶保持，因此同一个因子消去整条轨道上的对应极点。额外消去或重复消去都不损害最终全纯性。
+
+</div>
+<div data-mb-solution="ch85-ex05-answer" data-mb-for="ch85-ex05">
+
+$j$ 是权零模不变量，按第82章普通导数的变换式，$Dj$ 按权2齐次变换；且在 $\mathbb H$ 全纯，$j=q^{-1}+O(1)$ 给 $Dj=-q^{-1}+O(q)$，故 $Dj\in M_2^!$。第83章的恒等式进一步给
+
+$$
+Dj=-Q^2R/\Delta=-F_2,\qquad
+(Dj)^2=Q\,j(j-1728).
+$$
+
+由于权二的 $F_2$ 有尖点简单极点 ($m=-1$)，任何非零 $F_2P(j)$ 的尖点首阶是 $q^{-1-d}$，$d$ 为非负多项式次数。故不可能在尖点全纯，更不可能是尖点全纯形式，重得 $S_2=M_2=0$。这与第84章由低权唯一性及判别式推出的结果一致。
+
+</div>
+
+## 第八十六章
+
+<div data-mb-solution="ch86-ex01-answer" data-mb-for="ch86-ex01">
+
+记 $m_K=\min_{\tau\in K}\operatorname{Im}\tau>0$、$M_K=\max_{\tau\in K}\operatorname{Im}\tau$、$m_L=\min_{\sigma\in L}\operatorname{Im}\sigma>0$、$R_K=\max_K|\tau|$、$R_L=\max_L|\sigma|$。若 $\sigma=\gamma\tau$，则令 $C=\sqrt{M_K/m_L}$，有 $|c\tau+d|\le C$。取虚部得 $|c|\le C/m_K$，再用模不等式得 $|d|\le C+CR_K/m_K$。因为 $|a\tau+b|=|\sigma|\,|c\tau+d|\le R_LC$，同样得到
+
+$$
+|a|\le R_LC/m_K,\qquad |b|\le R_LC(1+R_K/m_K).
+$$
+
+整数四元组在有限盒内，故可能模变换有限。对 $\tau_0$ 取紧邻域 $K$。若某元素不在稳定子内，则 $\gamma\tau_0\ne\tau_0$，可取分离这两个点的互不相交开邻域 $A_\gamma,B_\gamma$，再取 $A_\gamma\cap\gamma^{-1}B_\gamma$ 作为 $\tau_0$ 邻域，使它的像与自身不交。对所有有限个有潜在交叠而不固定 $\tau_0$ 的元素取交，最后在所得邻域中选小 Cayley 圆盘即可。其余元素本来就不会使 $K$ 自交叠。
+
+</div>
+
+<div data-mb-solution="ch86-ex02-answer" data-mb-for="ch86-ex02">
+
+写收敛 Laurent 级数 $f(w)=\sum_{l\ge l_0}c_lw^l$，其中 $l_0$ 为整数。若 $f(\zeta w)=f(w)$，对本原 $e$ 次单位根 $\zeta$，Laurent 系数唯一性给 $c_l(\zeta^l-1)=0$。所以凡 $c_l\ne0$ 均有 $e\mid l$。令
+
+$$
+F(v)=\sum_{j:\,ej\ge l_0}c_{ej}v^j.
+$$
+
+该级数在 $0<|v|<r^e$ 收敛，因为取任意 $w$ 满足 $w^e=v$，绝对收敛来自原 Laurent 级数。有限负幂保证 $F$ 在零点亚纯，且 $f=F(w^e)$。反向任意此类复合显然旋转不变。若原阶数为 $d$，必有 $e\mid d$，且新阶数恰为 $d/e$。此式对负阶数同样成立。
+
+</div>
+
+<div data-mb-solution="ch86-ex03-answer" data-mb-for="ch86-ex03">
+
+若 $y>A>1$ 且变换后的虚部也大于 $A$，当 $c\ne0$ 时，由 $|c\tau+d|^2\ge c^2y^2$，变换后的虚部至多 $1/y<1/A<A$，矛盾。故 $c=0$。行列式 $ad=1$ 且均为整数，因而有效变换为整数平移。指数函数 $q=e^{2\pi i\tau}$ 对此平移不变，反过来若两值相同，则两点相差整数。任意 $0<|q|<e^{-2\pi A}$ 可取 $\operatorname{Im}\tau=-(2\pi)^{-1}\log |q|>A$、$\operatorname{Re}\tau=\arg(q)/(2\pi)$ 得到原像；因为导数 $2\pi iq\ne0$，局部逆全纯。由指数为开映射，穿孔圆盘坐标也是同胚。
+
+给定普通点，选包含它的一份上半平面紧邻域 $K$，设其虚部范围在 $[m,M]$。任意模变换的像点虚部若 $c=0$ 则至多 $M$，若 $c\ne0$ 则至多 $1/m$。取 $A>\max(1,M,1/m)$，则 $K$ 的模投影不交尖点的邻域 $|q|<e^{-2\pi A}$（含 $q=0$），构造了要求的分离。
+
+</div>
+
+<div data-mb-solution="ch86-ex04-answer" data-mb-for="ch86-ex04">
+
+设目标点 $z_0$，因映射非恒定且源紧连通，像在球面开闭而非空，必须满射。平常的恒等定理在曲面坐标中说明原像集离散，紧性说明有限。逐一在原像处选分离的坐标圆盘，闭圆盘像位于 $z_0$ 的目标坐标邻域，且边界不取 $z_0$。在目标坐标中让 $z_0$ 对应零点，设映射的最低非零项次数为 $m_j$。联系 $z_0$ 附近目标点的坐标值 $\eta$，若其绝对值小于所有圆盘边界上原映射坐标值的最小模，则 Rouché 定理说明每个圆盘上的原像计重数始终是 $m_j$。
+
+圆盘开集的补集紧且其像不包含 $z_0$，故存在进一步缩小的目标开邻域，它与该像不交。在该邻域内没有遗漏原像，计重总数为 $\sum_jm_j$，所以在 $z_0$ 附近局部不变。因球面连通，总数为常数。若三点为彼此不同的简单极点，且没有其他极点，则在目标 $\infty$ 的计重数为三，因此每个球面点都恰有三个计重原像，但其中可能有重合的原像点。
+
+</div>
+
+<div data-mb-solution="ch86-ex05-answer" data-mb-for="ch86-ex05">
+
+由判别式无零性，$Q=0$ 等价于 $j=0$，$R=0$ 等价于 $j=1728$。第83章已经由模变换与 Ramanujan 导数证明 $Q(\rho)=0,R(i)=0$，且两者简单。第86章的双射性说明这两个值分别恰对应 $\rho,i$ 的唯一模轨道。
+
+矩阵 $S=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ 固定 $i$，且 $S^2=-I$，所以在有效群中阶为2。矩阵 $ST=\begin{pmatrix}0&-1\\1&1\end{pmatrix}$ 固定 $\rho$（因为 $\rho(\rho+1)=-1$），$(ST)^3=-I$，它及其平方均不是 $\pm I$，所以在有效群中阶为3。另一方面 $j-j(i)$ 和 $j-j(\rho)$ 在上半平面的消失阶分别为2、3，而在商坐标的消失阶为1。由局部坐标 $w^e$，稳定子阶数恰为2、3。故上述元素已经生成各自的全部稳定子。
+
+</div>
+
+## 第八十七章
+
+<div data-mb-solution="ch87-ex01-answer" data-mb-for="ch87-ex01">
+
+依次由残余权重 $4a+6b$ 模12确定唯一的 $a,b$，再算 $m=(k-4a-6b)/12$：
+
+| $k$ | $a$ | $b$ | $m$ | $F_k$ |
+|---:|---:|---:|---:|:---|
+| $-2$ | 1 | 1 | $-1$ | $QR/\Delta$ |
+| 2 | 2 | 1 | $-1$ | $Q^2R/\Delta$ |
+| 4 | 1 | 0 | 0 | $Q$ |
+| 8 | 2 | 0 | 0 | $Q^2$ |
+| 14 | 2 | 1 | 0 | $Q^2R$ |
+| 26 | 2 | 1 | 1 | $\Delta Q^2R$ |
+
+普通阶数三元组（依次为尖点、$i$、$\rho$）为 $(m,b,a)$。加权总阶分别为 $-1+1/2+1/3=-1/6$，$-1+1/2+2/3=1/6$，$1/3$，$2/3$，$1/2+2/3=7/6$，$1+1/2+2/3=13/6$，均等于对应 $k/12$。
+
+</div>
+
+<div data-mb-solution="ch87-ex02-answer" data-mb-for="ch87-ex02">
+
+由第83章，$Dj=-Q^2R/\Delta$，其权重为 $2\cdot4+6-12=2$。在 $\mathbb H$，分母无零点；$Q$ 在 $\rho$ 轨道单零、$R$ 在 $i$ 轨道单零且其他轨道无零。因此
+
+$$
+\operatorname{ord}_\rho Dj=2,\quad
+\operatorname{ord}_i Dj=1,\quad
+\operatorname{ord}_\infty Dj=-1.
+$$
+
+尖点阶也可直接由 $Dj=D(q^{-1}+744+O(q))=-q^{-1}+O(q)$ 得到。加权和为 $-1+1/2+2/3=1/6=2/12$。它在上半平面全纯但尖点有一阶极点，所以属于弱全纯而不属于全纯权二空间。
+
+</div>
+
+<div data-mb-solution="ch87-ex03-answer" data-mb-for="ch87-ex03">
+
+这里 $F_{12}=\Delta$，有理因子 $H(z)=(z-\alpha)^3/[(z-\beta)(z-1728)]$ 在 $\alpha$ 阶3，在 $\beta$ 和 $1728$ 分别阶 $-1$，无穷远阶 $2-3=-1$。由于 $\alpha,\beta$ 都不是两个椭圆值，它们的唯一模轨道分别有普通阶数3和 $-1$。$1728$ 的轨道是 $i$，它的分歧次数为2，故 $i$ 阶数 $-2$；$\rho$ 处非零且有限，阶数0。尖点阶为 $1-1=0$。其他轨道阶数均为零，价数为
+
+$$
+0+\frac{-2}2+\frac03+3-1=1=\frac{12}{12}.
+$$
+
+它在 $\beta$ 和 $i$ 的上半平面轨道都有极点，因此不属于弱全纯形式，即使它在尖点全纯。
+
+</div>
+
+<div data-mb-solution="ch87-ex04-answer" data-mb-for="ch87-ex04">
+
+权48的生成形式为 $\Delta^4$，残余指数 $a=b=0$。为使尖点恰二阶消失，多项式 $H$ 必须恰为二次（$4-\deg H=2$）；$i,\rho$ 的所求阶数分别意味着 $H$ 在 $1728,0$ 各有一个单根。因此 $H=Cj(j-1728)$，$C\ne0$，唯一至常数因子。相应模形式为
+
+$$
+\Delta^4j(j-1728)=\Delta^2 Q^3 R^2.
+$$
+
+其权重为 $24+12+12=48$，尖点阶2且仅在所需两个椭圆轨道有零，加权总和 $2+2/2+3/3=4=48/12$。若要求额外一个普通轨道零点，其他阶数条件不变则总阶至少5；所有全纯点的阶数非负，无法抵消，故不可能。
+
+</div>
+
+<div data-mb-solution="ch87-ex05-answer" data-mb-for="ch87-ex05">
+
+$k=38=36+2$ 时 $a=2,b=1$、$m=2$，因此判等需从常数项到 $q^2$ 共三项。$k=40=36+4$ 时 $a=1,b=0$、$m=3$，需四项；$k=42=36+6$ 时 $a=0,b=1$、$m=3$，同样需四项。
+
+充分性：若两个同权全纯形式的这些系数相同，其差或者为零，或者尖点消失阶至少 $m+1$，但价数与强制椭圆零阶限制非零形式最多只能 $m$ 阶，故差必为零。
+
+必要性：对每个所给权重，非零全纯生成形式 $F_k$ 的尖点恰为 $m$ 阶，因此它与零形式在前 $m$ 项系数上完全相同，却并不相等。即使要求两个比较形式都非零，也可比较 $F_k$ 与 $2F_k$。因此不能统一减少所给的最少项数。
+
+</div>
+
+## 第八十八章
+
+<div data-mb-solution="ch88-ex01-answer" data-mb-for="ch88-ex01">
+
+对 $\theta_3^2$ 的两个整数指标 $(n,m)$，取 $(u,v)=(n+m,n-m)$。反变换是 $n=(u+v)/2,m=(u-v)/2$，整数性恰为 $u,v$ 同奇偶；指数 $(u^2+v^2)/2$ 在偶组化为 $2(r^2+s^2)$，在奇组化为 $2((r+1/2)^2+(s+1/2)^2)$，即
+
+$$
+\theta_3(\tau)^2=\theta_3(2\tau)^2+\theta_2(2\tau)^2.
+$$
+
+$\theta_4^2$ 多一个符号 $(-1)^{n+m}=(-1)^u$，同样的分组分别取正、负，得到 $\theta_4(\tau)^2=\theta_3(2\tau)^2-\theta_2(2\tau)^2$。对 $\theta_2^2$ 取 $u=n+m+1,v=n-m$，反变换为 $n=(u+v-1)/2,m=(u-v-1)/2$，整数性要求 $u,v$ 奇偶相反，指数仍为 $(u^2+v^2)/2$。两种分组各贡献 $\theta_3(2\tau)\theta_2(2\tau)$，故第三式为 $\theta_2(\tau)^2=2\theta_3(2\tau)\theta_2(2\tau)$。所有求和重排由绝对收敛合法。
+
+令 $X=\theta_3(2\tau)^2,Y=\theta_2(2\tau)^2$，则 $\theta_3^4-\theta_4^4=(X+Y)^2-(X-Y)^2=4XY=\theta_2^4$，四次恒等式得证。
+
+</div>
+
+<div data-mb-solution="ch88-ex02-answer" data-mb-for="ch88-ex02">
+
+$e^{\pi i n^2}=(-1)^n$，因此 $\tau\mapsto\tau+1$ 使 $\theta_3,\theta_4$ 互换。而 $(n+1/2)^2=n(n+1)+1/4$，$n(n+1)$ 偶，所以每个 $\theta_2$ 级数项统一乘 $e^{\pi i/4}$。倒数变换在纯虚正轴由第79章 Poisson 公式证明，系数 $\sqrt{-i\tau}$ 在 $\tau=it,t>0$ 时须取正根 $\sqrt t$。由于 $-i\tau$ 位于右半平面，主平方根在其上全纯。三个变换等式的两边因此都在上半平面全纯；纯虚正轴有域内聚点，恒等定理将其推广至整个上半平面。
+
+对 $\lambda=\theta_2^4/\theta_3^4$，$S$ 的共同因子 $(-i\tau)^2$ 抵消，得 $\lambda(-1/\tau)=\theta_4^4/\theta_3^4=1-\lambda$。$T$ 使分子乘 $e^{\pi i}=-1$，分母换成 $\theta_4^4$，得 $-\lambda/(1-\lambda)=\lambda/(\lambda-1)$。
+
+</div>
+
+<div data-mb-solution="ch88-ex03-answer" data-mb-for="ch88-ex03">
+
+变换 $z\mapsto1-z$ 保持 $1-z+z^2$ 不变，交换分母的两个平方因子。若 $u=z/(z-1)$，则 $1-u+u^2=(z^2-z+1)/(z-1)^2$、$u^2(1-u)^2=z^2/(z-1)^4$，因此也保持 $J_0$。
+
+对 $q=e^{\pi i\tau}$，原级数给 $\theta_2^4=16q(1+4q^2+O(q^4))$、$\theta_3^4=1+8q+24q^2+O(q^3)$。在这两式间取比，用 $(1+8q+24q^2)^{-1}=1-8q+40q^2+O(q^3)$，得到
+
+$$
+\lambda=16q(1-8q+44q^2+O(q^3)).
+$$
+
+在原点附近，$(1-z+z^2)^3/(1-z)^2=1-z+3z^2+O(z^3)$，故 $J_0(z)=256z^{-2}-256z^{-1}+768+O(z)$。又
+
+$$
+\lambda^{-1}=(16q)^{-1}(1+8q+20q^2+O(q^3)),
+\quad
+\lambda^{-2}=(256q^2)^{-1}(1+16q+104q^2+O(q^3)).
+$$
+
+将两式代入，$q^{-2}$ 首项系数为1，$q^{-1}$ 项消去，常数为 $104-128+768=744$。因此在全模群下不变的 $J_0(\lambda)$ 与 $j$ 的尖点首项及常数相同。
+
+</div>
+
+<div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
+
+$S(i)=i$，故 $\lambda(i)=1-\lambda(i)$，即 $\lambda(i)=1/2$。代入 $J_0$ 得
+
+$$
+J_0(1/2)=256\frac{(3/4)^3}{(1/2)^2(1/2)^2}=1728.
+$$
+
+要验证其等于 $j(i)$，无需使用模曲线分类：$J_0(\lambda)$ 由 theta 变换的有限对称性而在 $S,T$ 下不变，故为全模群不变量；它在 $\mathbb H$ 无极点，因为 theta 常数无零且 $\lambda$ 不取0、1；上题计算其尖点 Laurent 首项和常数与 $j$ 相同。两者之差是尖点全纯的权零模形式且常数项零，第84章由最大模原理证明这只能为零。这样即可直接建立 $j=J_0(\lambda)$。
+
+</div>
+
+<div data-mb-solution="ch88-ex05-answer" data-mb-for="ch88-ex05">
+
+对 $\tau=it$，由乘积的所有因子正，三个 theta 常数皆正，四次恒等式给 $0<\lambda(it)<1$。置 $X=\theta_3(2it)^2,Y=\theta_2(2it)^2$，则 $0<Y/X<1$。倍换恒等式给
+
+$$
+\lambda(it)=\theta_2(it)^4/\theta_3(it)^4
+=4XY/(X+Y)^2=\frac{4u}{(1+u)^2},
+\quad u=Y/X=\sqrt{\lambda(2it)}.
+$$
+
+于是 $1-\lambda(it)=(1-u)^2/(1+u)^2$，因 $u<1$，取正根并解得 $u=(1-\sqrt{1-\lambda(it)})/(1+\sqrt{1-\lambda(it)})$，平方即倍换关系。令 $t=1$，由上题 $\lambda(i)=1/2$，于是
+
+$$
+\lambda(2i)=\left(\frac{\sqrt2-1}{\sqrt2+1}\right)^2
+=(3-2\sqrt2)^2=17-12\sqrt2.
+$$
+
+</div>
+
+## 第八十九章
+
+<div data-mb-solution="ch89-ex01-answer" data-mb-for="ch89-ex01">
+
+在 $\mathbb F_2^2$ 中非零向量共3个，矩阵第一列只能取其中之一；第二列不能为零或第一列，只能从其余2个非零向量选，所以可逆矩阵总数6。行列式非零只能为1，故该群就是 $SL_2(\mathbb F_2)$。若某矩阵固定射影三点 $\infty,0,1$，前两条件给 $c=b=0$，可逆性又给对角元均为1，所以为单位矩阵。因此射影作用忠实，群阶恰6，等于所有三点置换。
+
+模二的 $S$ 交换0与无穷、固定1，$T$ 交换0与1、固定无穷。标签字典 $0\mapsto1,\ 1\mapsto\infty,\ \infty\mapsto0$ 将前者变成交换1、0，固定无穷（即 $s(z)=1-z$）；后者变成交换1、无穷，固定0（即 $t(z)=z/(z-1)$）。两对生成元作用完全对应。由于 $S,T$ 生成全模群，任何元素对应的 $\lambda$ 变换都由其模二射影置换决定，核恰是 $\Gamma(2)$。
+
+</div>
+
+<div data-mb-solution="ch89-ex02-answer" data-mb-for="ch89-ex02">
+
+去共同分母后要验证
+
+$$
+4(1-z+z^2)^3-27z^2(1-z)^2=(z+1)^2(z-2)^2(2z-1)^2.
+$$
+
+左边展开的从六次到常数的系数为 $4,-12,-3,26,-3,-12,4$；右边先配乘 $(z+1)(z-2)(2z-1)=2z^3-3z^2-3z+2$，再平方得同样系数。乘64再除共同分母即为所需。三个二阶变换 $1-z,1/z,z/(z-1)$，分别有非尖点固定值 $1/2,-1,2$，它们满足上述平方分解的零点。对 $1/z$ 的另一固定点1、$z/(z-1)$ 的另一固定点0、$1-z$ 的固定无穷远都属于排除的尖点。三阶变换 $1/(1-z)$ 和 $(z-1)/z$ 的固定点均为 $z^2-z+1=0$ 的两异根，恰使 $J_0=0$。这两种特殊固定点集合不交。
+
+</div>
+
+<div data-mb-solution="ch89-ex03-answer" data-mb-for="ch89-ex03">
+
+当 $z$ 不是非平凡置换的固定点时，其轨道有6个互异点，并由不变性都取同一 $J_0$ 值。因为 $J_0$ 次数为6，已占用全部计重原像，纤维恰为该轨道。对具有稳定子的特殊纤维，取目标值的邻近序列避开有限个固定点值及分歧值。对原纤维中任意 $z,w$，利用局部非恒定全纯映射的开性，可以选择这些邻近值的原像 $z_n\to z,w_n\to w$。一般纤维定理给 $w_n=g_n(z_n)$。有限群允许取恒同变换的子列，极限给 $w=g(z)$，故特殊纤维也恰为单轨道。
+
+给定 $z\notin\{0,1,\infty\}$，$J_0(z)$ 有限。全模群分类给某 $\tau$ 有 $j(\tau)=J_0(z)$。又 $j=J_0(\lambda)$，所以 $z$ 与 $\lambda(\tau)$ 在同一 $J_0$ 纤维，必存在 $g\in\mathcal S$ 将 $\lambda(\tau)$ 送至 $z$。每种 $g$ 来自全模群元素，故存在 $\gamma$ 使 $\lambda(\gamma\tau)=z$。这就是满射。
+
+</div>
+
+<div data-mb-solution="ch89-ex04-answer" data-mb-for="ch89-ex04">
+
+若两点 $\lambda$ 相同，则 $j$ 相同，所以存在 $\gamma\in\Gamma$ 将 $\tau_1$ 送到 $\tau_2$。其有限作用 $g\in\mathcal S$ 固定 $z=\lambda(\tau_1)$。若 $z$ 普通，稳定子平凡直接得 $\gamma\in\Gamma(2)$。特殊值时 $g$ 可能非恒等。若 $j=1728$，$\tau_1$ 是 $i$ 的全群轨道点，稳定子是 $S$ 生成的阶二群的共轭；模二 $S$ 非恒等且阶二，故该稳定子对应的有限作用为阶二并包含于 $z$ 的稳定子，恰相等。若 $j=0$，相同论证用 $ST$ 的阶三群及其阶三模二作用。因此能选择 $\eta$ 固定 $\tau_1$ 且有限作用与 $g$ 相同，$\gamma\eta^{-1}$ 属于 $\Gamma(2)$ 并仍将 $\tau_1$ 送到 $\tau_2$。这些修正解释了为何不能仅由 $g(z)=z$ 推出 $g$ 恒等。
+
+普通 $j$ 值处 $j'=(J_0'\circ\lambda)\lambda'$ 非零，故 $\lambda'\ne0$。特殊 $1728$ 处，$j-1728$ 的局部阶数2，而 $J_0-1728$ 在对应 $\lambda$ 值处阶数也为2，故复合阶数公式 $2=2\,\operatorname{ord}(\lambda-z)$ 强迫 $\operatorname{ord}=1$。$j=0$ 的特殊点用 $3=3\,\operatorname{ord}(\lambda-z)$ 同理。由此导数在全部上半平面非零。
+
+</div>
+
+<div data-mb-solution="ch89-ex05-answer" data-mb-for="ch89-ex05">
+
+全群在有理尖点加无穷远上传递，固定 $\infty$ 的子群 $\langle T\rangle$。因为 $\Gamma(2)$ 正规，尖点轨道由有限商群 $G=\Gamma/\Gamma(2)$ 中右乘 $\langle\overline T\rangle$ 的陪集分类。$|G|=6$、$|\langle\overline T\rangle|=2$，所以恰有三个。代表 $\infty,0,1$ 在模二射影线上互异，对应矩阵 $I,S,TS$。
+
+在高虚部区域，能使两点均留在该区域的整数模变换必为平移（若 $c\ne0$，像虚部至多 $1/y$）。其中属于 $\Gamma(2)$ 的是且仅是偶整数平移。所以宽度2、自然穿孔圆盘参数 $q=e^{\pi i\tau}$；其他尖点由代表矩阵转移此区域，因为子群正规而保持同样宽度。
+
+$\lambda(\tau)=16q+O(q^2)$，故在 $\infty$ 的局部目标坐标 $\lambda$ 简单消失。在尖点0，$\lambda(S\tau)=1-\lambda(\tau)=1-16q+O(q^2)$，局部目标坐标 $\lambda-1$ 简单消失。在尖点1，
+
+$$
+\lambda(TS\tau)=1-\frac1{\lambda(\tau)}
+=-\frac1{16q}+O(1),
+$$
+
+故 $1/\lambda(TS\tau)=-16q+O(q^2)$ 简单消失。三个补入尖点对应三个不同球面点，且各局部目标坐标都全纯可逆。
+
+</div>
+
+## 第九十章
+
+<div data-mb-solution="ch90-ex01-answer" data-mb-for="ch90-ex01">
+
+由第88章倍换，令 $X=\theta_3(2it)^2,Y=\theta_2(2it)^2$，则 $A=X+Y,B=X-Y$，故 $(A+B)/2=X=A(2t)$。相乘得 $AB=X^2-Y^2=\theta_4(2it)^4=B(2t)^2$。纯虚正轴上三重积每个因子均正且产品非零，所以 $B(2t)>0$，取正平方根即为几何平均。反复迭代得 $(A(2^nt),B(2^nt))$。对应 nome $q_n=e^{-\pi2^nt}\to0$，两级数偏离 $1$ 的绝对值均不超过 $2q_n/(1-q_n)$，平方后也趋于 $1$。故两平均共同极限是 $1$，即 $\operatorname{AGM}(A(t),B(t))=1$。
+
+</div>
+<div data-mb-solution="ch90-ex02-answer" data-mb-for="ch90-ex02">
+
+四次恒等式给 $1-m=B^2/A^2$，且 $A,B$ 正，故 $\sqrt{1-m}=B/A$。AGM 齐次性与上一题给 $\operatorname{AGM}(1,B/A)=1/A$，代入第48章公式得 $\mathsf K(m)=\pi A/2$。Poisson 变换有 $\lambda(i/t)=1-m$、$\theta_3(i/t)^2=tA$，故 $\mathsf K(1-m)=t\pi A/2=t\mathsf K(m)$。另一方面 $T(m)=\mathsf K(1-m)/\mathsf K(m)$ 严格递减，由积分连续性、严格单调性及端点 $\mathsf K(0)=\pi/2,\mathsf K(1-)=+\infty$ 得其从 $(0,1)$ 双射到 $(0,\infty)$。其中极限无穷来自单调收敛至 $\sec\theta$ 的发散积分。因此 $T(\lambda(it))=t$ 唯一确定 $m=\lambda(it)$，反演公式 $q(m)=e^{-\pi T(m)}$ 随之成立。
+
+</div>
+<div data-mb-solution="ch90-ex03-answer" data-mb-for="ch90-ex03">
+
+记 $X,Y$ 如第一题，则
+$$
+\sqrt{\lambda(2it)}=Y/X=(A-B)/(A+B)=\frac{1-\sqrt{1-m}}{1+\sqrt{1-m}} .
+$$
+它严格正，平方后得到 $m_1$。同时 $A(2t)=(A(t)+B(t))/2$，乘 $\pi/2$ 得 $\mathsf K(m_1)=\frac{1+\sqrt{1-m}}2\mathsf K(m)$。因 $T(m_1)=2T(m)>T(m)$，由 $T$ 严格递减得 $m_1<m$；指数化 $q(m_1)=e^{-2\pi T(m)}=q(m)^2$。
+
+</div>
+<div data-mb-solution="ch90-ex04-answer" data-mb-for="ch90-ex04">
+
+写 $n=N+1+j$，则 $n^2=(N+1)^2+2(N+1)j+j^2\ge(N+1)^2+(2N+3)j$，因 $j^2\ge j$。所以对 $0<q<1$，余项 $2\sum_{n>N}q^{n^2}\le2q^{(N+1)^2}\sum_{j\ge0}q^{(2N+3)j}=2q^{(N+1)^2}/(1-q^{2N+3})$。theta₂ 的级数从 $n=0$ 开始，令 $n=N+1+j$，$n(n+1)=(N+1)(N+2)+(2N+3)j+j^2\ge(N+1)(N+2)+(2N+4)j$，故尾至多 $2q^{1/4+(N+1)(N+2)}/(1-q^{2N+4})$。若两截断正和分别是 $S_2,S_3$，上述尾上界为 $U_2,U_3$，则单调性给
+$$
+\frac{S_2^4}{(S_3+U_3)^4}\le\lambda(it)\le\frac{(S_2+U_2)^4}{S_3^4}.
+$$
+两分母严格正，因此方向正确。
+
+</div>
+<div data-mb-solution="ch90-ex05-answer" data-mb-for="ch90-ex05">
+
+因为 $m'(0)=16\ne0$，有解析逆。令 $q=am+bm^2+cm^3+O(m^4)$，代入后依次比较：
+$$
+16a=1,\quad 16b-128a^2=0,\quad16c-256ab+704a^3=0 .
+$$
+由此 $a=1/16,b=1/32,c=21/1024$。故 $q(m)=m/16\,(1+m/2+21m^2/64+O(m^3))$，取负对数除 $\pi$ 得 $T(m)=\pi^{-1}\log(16/m)+O(m)$。小参数的 $q$ 趋零而 $T$ 趋无穷，和积分端点吻合。
+
+</div>
+
+## 第九十一章
+
+<div data-mb-solution="ch91-ex01-answer" data-mb-for="ch91-ex01">
+
+简记 $K_c=\mathsf K(1-m)$ 并注意 $K_c'=-\dot{\mathsf K}(1-m)$。商导数分子为
+$$
+K K_c'-K_c K'=-\frac{K(E_c-mK_c)+K_c(E-(1-m)K)}{2m(1-m)}
+=-\frac{\pi}{4m(1-m)}.
+$$
+最后一步用了 Legendre 恒等式。除以 $K^2$ 得 $T'=-\pi/[4m(1-m)K^2]$；再由 $\log q=-\pi T$ 得 $d\log q/dm=\pi^2/[4m(1-m)K^2]$。正导数保证逆函数可微且 $q\,dm/dq=4m(1-m)K^2/\pi^2$。
+
+</div>
+<div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
+
+纯虚轴上 $K(m)=\pi\theta_3(it)^2/2$，上一题给 $q\,dm/dq=m(1-m)\theta_3(it)^4$。由于 $q=e^{-\pi t}$、$m=\lambda(it)$，得 $i\lambda'(it)=-\pi m(1-m)\theta_3(it)^4$，所以 $\lambda'(it)=\pi i\,m(1-m)\theta_3(it)^4$。两边的复函数在上半平面全纯，在纯虚正轴上一致且有内点聚点，恒等定理将等式推广为 $\lambda'=\pi i\,\lambda(1-\lambda)\theta_3^4$。第88章三重积及四次恒等式给 $\theta_3\ne0,\lambda\ne0,1$，故导数处处非零。
+
+</div>
+<div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
+
+在 $|m|<1$ 展开 $(1-m\sin^2\theta)^{-1/2}$，第 $n$ 项系数为 $\binom{2n}{n}\sin^{2n}\theta/4^n$。分部积分给 $J_n/J_{n-1}=(2n-1)/(2n)$、$J_0=\pi/2$，故 $J_n=(\pi/2)\binom{2n}{n}/4^n$。于是 $c_n=(\binom{2n}{n}/4^n)^2$，有 $(n+1)^2c_{n+1}=(n+1/2)^2c_n$。将 $\sum c_nm^n$ 代入 $m(1-m)y''+(1-2m)y'-y/4$，第 $m^n$ 系数正是 $(n+1)^2c_{n+1}-(n+1/2)^2c_n=0$，所以满足所需方程。换成 $1-m$ 时一阶导数与其系数同时反号，因此互补积分也是解。在 $W=KK_c'-K'K_c$ 中直接用第一题分子算式，得 $W=-\pi/[4m(1-m)]$ 非零，确认独立性与常数。
+
+</div>
+<div data-mb-solution="ch91-ex04-answer" data-mb-for="ch91-ex04">
+
+令 $w=y_1/y_0,z=y_0'/y_0$、$W=y_0y_1'-y_0'y_1$。在 $y_0\ne0$ 区域，$w'=W/y_0^2$，而由方程 $W'=-pW$，故 $w''/w'=-p-2z$。另有 $z'=-pz-r-z^2$。因此
+$$
+\{w,m\}=(-p-2z)'-\tfrac12(-p-2z)^2=2r-p'-\tfrac12p^2 .
+$$
+本章 $p=1/m-1/(1-m)$、$r=-1/[4m(1-m)]$，代入就给
+$$
+\frac1{2m^2}+\frac1{2(1-m)^2}+\frac1{2m(1-m)}
+=\frac{1-m+m^2}{2m^2(1-m)^2}.
+$$
+乘商解以 $i$ 不改变导数比，故 $\tau=iK_c/K$ 具有同一 Schwarzian。
+
+</div>
+<div data-mb-solution="ch91-ex05-answer" data-mb-for="ch91-ex05">
+
+写 $A=f''/f'$、$B=g''/g'$。复合函数的二一导数比为 $(A\circ g)g'+B$，求导再减平方的一半，结果为
+$$
+(A'\circ g)(g')^2+(A\circ g)g''+B'-\tfrac12(A\circ g)^2(g')^2-(A\circ g)g'B-\tfrac12B^2.
+$$
+中间两交叉项因 $g'B=g''$ 相消，其余是 $\{f,g\}(g')^2+\{g,x\}$。令 $f=\tau(m),g=\lambda(\tau)$ 互逆，故左侧为零，把上一题的有理式代入得到 $\{\lambda,\tau\}+(1-\lambda+\lambda^2)(\lambda')^2/[2\lambda^2(1-\lambda)^2]=0$。全纯性、非零导数及恒等定理给全上半平面有效。若更换独立解基 $(y_0,y_1)$ 为 $(ay_0+by_1,cy_0+dy_1)$，商变为 $(c+dw)/(a+bw)$，由于 $ad-bc\ne0$ 是非退化分式线性变换；实际全局逆的轨道仍需第89章的分类，而不由链式法则独自决定。
+
+</div>
+
+## 第九十二章
+
+<div data-mb-solution="ch92-ex01-answer" data-mb-for="ch92-ex01">
+
+令 $b=\sqrt{1-m}$，$s=(1+b)/2$，$m_1=((1-b)/(1+b))^2$。计算 $b'=-1/(2b)$、$s'=-1/(4b)$、$m_1'/m_1=-4b'/(1-b^2)=2/(bm)$，且 $1-m_1=4b/(1+b)^2$。由 $\mathsf K(m_1)=s\mathsf K(m)$ 微分得 $\dot{\mathsf K}(m_1)=[s'\mathsf K+s\dot{\mathsf K}]/m_1'$。用第二类导数表达式，
+$$
+\mathsf E(m_1)=(1-m_1)[bm(s'\mathsf K+s\dot{\mathsf K})+s\mathsf K].
+$$
+其中 $\dot{\mathsf K}=(\mathsf E-b^2\mathsf K)/(2mb^2)$，代入后括号为 $(1+b)\mathsf E/(4b)+(1+b)\mathsf K/4$。乘 $1-m_1$ 得 $\mathsf E(m_1)=(\mathsf E+b\mathsf K)/(1+b)$。
+
+</div>
+<div data-mb-solution="ch92-ex02-answer" data-mb-for="ch92-ex02">
+
+由平均变换 $a_{n+1}^2-b_{n+1}^2=(a_n+b_n)^2/4-a_nb_n=(a_n-b_n)^2/4$，且 $a_n\ge b_n$，故 $c_{n+1}=(a_n-b_n)/2$。取 $b=b_n/a_n$、$s=a_{n+1}/a_n$，则下一参数是此 $b$ 的 Landen 下降参数。第一类公式给 $K_{n+1}=sK_n$，第二类反向公式 $E_n=(1+b)E_{n+1}-bK_n$。相除得 $R_n=2s^2R_{n+1}-b$，再乘 $a_n^2$ 得 $a_n^2R_n=2a_{n+1}^2R_{n+1}-a_nb_n$。因此
+$$
+D_n=a_n^2-2a_{n+1}^2+a_nb_n+2D_{n+1}=\tfrac12(a_n^2-b_n^2)+2D_{n+1}.
+$$
+
+</div>
+<div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
+
+$R_n$ 是 $1-m_n\sin^2\theta$ 的正权平均，在 $[1-m_n,1]$ 内，故 $D_n=a_n^2(1-R_n)\in[0,c_n^2]$。递推相加得 $D_0=S_N+2^ND_N$，从而余量在 $[0,2^Nc_N^2]$ 中。令 $d_n=a_n-b_n$。由第92.3节的差递推，
+$$
+d_{n+1}/d_n\le\eta_0=\frac{1-\sqrt{b_0}}{2(1+\sqrt{b_0})}<1/2.
+$$
+如果差为零，则以后差均零；否则迭代知 $2^N c_N^2\le2^{N+1}d_N\le2d_0(2\eta_0)^N\to0$。必须有这个带 $2^N$ 的衰减界，单独知道 $c_N\to0$ 并不足以推出乘积趋零。于是 $D_0=1-\mathsf E(m)/\mathsf K(m)=\sum_{n\ge0}2^{n-1}c_n^2$，再用 $\mathsf K=\pi/(2M)$ 得全级数。
+
+</div>
+<div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
+
+由 $b_N\le M\le a_N$，$K$ 在 $[\pi/(2a_N),\pi/(2b_N)]$ 内；余量式给 $R$ 在 $[\max(0,1-S_N-2^Nc_N^2),1-S_N]$ 内。二者正，乘各端即证。对于 $N=1$，令 $b=\sqrt{1-m}$，则 $a_1=(1+b)/2,b_1=\sqrt b,S_1=m/2,c_1=(1-b)/2$，且
+$$
+1-S_1-2c_1^2=1-m/2-(1-b)^2/2=b>0.
+$$
+因此得到 $\pi b/(1+b)\le\mathsf E(m)\le\pi(1+b^2)/(4\sqrt b)$。当 $m\to0$ 两边都趋 $\pi/2$，与积分极限吻合。
+
+</div>
+<div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
+
+$d_{n+1}=(a_n+b_n)/2-\sqrt{a_nb_n}=(\sqrt{a_n}-\sqrt{b_n})^2/2=d_n^2/[2(\sqrt{a_n}+\sqrt{b_n})^2]$。分母不小于 $8b_0>0$，所以令 $s_j=d_{n_0+j}/(8b_0)$，当选定 $n_0$ 使 $s_0<1$ 时，有 $s_{j+1}\le s_j^2$，遂 $d_{n_0+j}\le 8b_0s_0^{2^j}$。初始差可写 $1-b_0=m/(1+b_0)$，避免两个接近的数相减；更新差可直接用平方公式，而 $c_n^2=(a_n+b_n)d_n$ 或 $n\ge1$ 时 $c_n=d_{n-1}/2$。实际浮点下严谨夹逼还需向外舍入，代数重写本身并非舍入证书。
+
+</div>
+
+## 第九十三章
+
+<div data-mb-solution="ch93-ex01-answer" data-mb-for="ch93-ex01">
+
+三个产品相乘，利用 $(1+q^{2n-1})(1-q^{2n-1})=1-q^{4n-2}$，得 $2q^{1/4}\prod_n(1-q^{2n})^3(1+q^{2n})^2(1-q^{4n-2})^2$。而
+$$
+\prod_n (1+q^{2n})=\prod_n (1-q^{4n})/(1-q^{2n})
+=1/\prod_n(1-q^{4n-2}),
+$$
+所以剩下 $2q^{1/4}\prod_n(1-q^{2n})^3=2\eta(\tau)^3$。$q=e^{\pi i\tau}$，$q^{1/4}$ 与 $q^{1/12}$ 明确为 $e^{\pi i\tau/4}$、$e^{\pi i\tau/12}$；乘积在 $|q|<1$ 下绝对收敛且无零，故重排和取对数导数没有分支歧义。
+
+</div>
+<div data-mb-solution="ch93-ex02-answer" data-mb-for="ch93-ex02">
+
+定义 $L_j=\mathfrak D\theta_j/\theta_j$。由 $\lambda$ 及 $1-\lambda$ 的对数导数与 $\mathfrak D\lambda=\lambda(1-\lambda)\theta_3^4$，
+$$
+L_2-L_3=\theta_4^4/4,\quad L_4-L_3=-\theta_2^4/4.
+$$
+eta 对数微分给 $\mathfrak D\eta/\eta=1/12-2\sum n q^{2n}/(1-q^{2n})=E_2/12$；乘积等式给 $L_2+L_3+L_4=E_2/4$。代前两个差关系得到 $12L_3=E_2+\theta_2^4-\theta_4^4$；再分别加 $3\theta_4^4$、减 $3\theta_2^4$ 并用 $\theta_3^4=\theta_2^4+\theta_4^4$，就得到 $12L_2=E_2+\theta_3^4+\theta_4^4$、$12L_4=E_2-\theta_2^4-\theta_3^4$。当 $q\to0$，右端依次为 $3,0,0$，对应 $L_2\to1/4$、$L_3,L_4\to0$，与各级数首项（theta₂ 带 $q^{1/4}$）一致。
+
+</div>
+<div data-mb-solution="ch93-ex03-answer" data-mb-for="ch93-ex03">
+
+在实 nome 上，$\mathsf K=\pi\theta_3^2/2$，故 $\mathfrak D\log\mathsf K=2L_3$。而 $d m/d\log q=m(1-m)\theta_3^4$，且 $\dot{\mathsf K}=(\mathsf E-(1-m)\mathsf K)/(2m(1-m))$，于是
+$$
+2L_3=\frac{\theta_3^4}2[\mathsf E/\mathsf K-(1-m)] .
+$$
+解得 $\mathsf E/\mathsf K=1-m+4L_3/\theta_3^4$。代入 $12L_3=E_2+\theta_2^4-\theta_4^4$，利用两个比值分别为 $m,1-m$：
+$$
+\mathsf E/\mathsf K=1-m+\tfrac13[E_2/\theta_3^4+2m-1]
+=(2-m)/3+E_2/(3\theta_3^4).
+$$
+再乘 $\mathsf K$ 给精确第二类表达式。
+
+</div>
+<div data-mb-solution="ch93-ex04-answer" data-mb-for="ch93-ex04">
+
+令 $x=q^2$。Lambert 尾中 $1-x^n\ge1-x^{N+1}$，所以
+$$
+0\le \widehat E_2^{(N)}-E_2
+=24\sum_{n>N}\frac{nx^n}{1-x^n}
+\le\frac{24x^{N+1}((N+1)-Nx)}{(1-x^{N+1})(1-x)^2}
+$$
+其中 $\sum_{n>N}nx^n=x(d/dx)(x^{N+1}/(1-x))$。theta₃ 导数尾为 $2\sum_{n>N}n^2q^{n^2}$，写 $n=A+j$，$A=N+1$、$j\ge0$，有 $q^{n^2}\le q^{A^2}r_0^j$、$r_0=q^{2N+3}$，展开 $(A+j)^2$，用 $\sum r^j=1/(1-r)$、$\sum jr^j=r/(1-r)^2$、$\sum j^2r^j=r(1+r)/(1-r)^3$ 得本章上界。若 $E_2\in[L,U]$、$\theta_3^4\in[B,C]$ 且 $0<B\le C$，商在四个端点商 $L/B,L/C,U/B,U/C$ 的最小与最大之间；尤其负分子除较大分母的绝对值反而较小，故不能沿用两因子都正时的同样规则。
+
+</div>
+<div data-mb-solution="ch93-ex05-answer" data-mb-for="ch93-ex05">
+
+在 $\tau=i$ 时 $-1/\tau=i$，由 $E_2(-1/\tau)=\tau^2 E_2(\tau)+6\tau/(\pi i)$ 得 $E_2(i)=-E_2(i)+6/\pi$，故 $E_2(i)=3/\pi$。又 $m=1/2$，所以 $\mathsf E/\mathsf K=1/2+1/(\pi\theta_3(i)^4)=1/2+\pi/(4\mathsf K^2)$。移项得 $2\mathsf K\mathsf E-\mathsf K^2=\pi/2$，恰是 Legendre 恒等式在两个互补参数相同处的结论。
+
+</div>
+
+## 第九十四章
+
+<div data-mb-solution="ch94-ex01-answer" data-mb-for="ch94-ex01">
+
+在 $|z|\le R$ 的紧集，$|\lambda|>2R$ 时 $|z-\lambda|\ge|\lambda|/2$，所以
+$$
+|(z-\lambda)^{-2}-\lambda^{-2}|\le4(2|\lambda|R+R^2)/|\lambda|^4\le10R/|\lambda|^3.
+$$
+由于晶格的实线性基变换有正的最小伸缩率，按 $\max(|m|,|n|)=k$ 分层每层 $8k$ 个点，$\sum_{\lambda\ne0}|\lambda|^{-3}$ 收敛。有限其余项在避开格点的紧集全纯，得局部一致绝对收敛。导数级数 $-2\sum_\lambda(z-\lambda)^{-3}$ 在相同紧集亦绝对一致收敛，可逐项导出并对 $\lambda$ 平移重排，因而导数双周期。原 $\wp$ 对 $z\mapsto-z$ 由 $\lambda\mapsto-\lambda$ 重排可知偶性。对每个基周期 $\omega_i$，差 $\wp(z+\omega_i)-\wp(z)$ 导数零，故在去掉格点的连通域为常数，取 $z=-\omega_i/2$ 用偶性得常数零。两个周期因而都成立。
+
+</div>
+<div data-mb-solution="ch94-ex02-answer" data-mb-for="ch94-ex02">
+
+将非零格点项用幂级数展开，减项去掉常数，$\lambda$ 与 $-\lambda$ 配对去掉奇次，得到 $\wp=z^{-2}+Az^2+Bz^4+O(z^6)$，其中 $A=3G_4,B=5G_6$。逐项求导与乘方，
+$$
+\wp'^2-4\wp^3=-20Az^{-2}-28B+O(z^2).
+$$
+取 $g_2=20A=60G_4,\ g_3=28B=140G_6$，则 $\wp'^2-4\wp^3+g_2\wp+g_3=O(z^2)$，由周期性每个格点极点均消失。剩余函数全纯双周期，在一个基本平行四边形有界，再用 Liouville 知常数；零点极限为零，故恒等式成立。求导得到 $2\wp'(\wp''-6\wp^2+g_2/2)=0$，在 $\wp'\ne0$ 的开集上约去后以亚纯恒等定理延续，得到二阶方程。
+
+</div>
+<div data-mb-solution="ch94-ex03-answer" data-mb-for="ch94-ex03">
+
+选平移基本平行四边形使边界避开零点和极点，由辩值原理零点数减极点数为 $(2\pi i)^{-1}\oint f'/f\,dz$。该对数导数双周期，相对两边的积分大小相同方向相反，所以周线积分零。对 $\wp-\wp(v)$，模格点只有二阶极点一处，零点总重数必须二。若 $v$ 与 $-v$ 模格点不同且都不是极点，偶性给两个不同零点，故它们都恰是一次零点且无其他零点模格点。这证明一般原像的精确两张性。
+
+</div>
+<div data-mb-solution="ch94-ex04-answer" data-mb-for="ch94-ex04">
+
+$\wp'$ 模格点有一个三阶极点，故恰三个零点（按重数）。三个非零半周期 $h_i$ 两两不同模格点；$-h_i\equiv h_i$，由于 $\wp'$ 奇且双周期，$\wp'(h_i)=0$。三个点已达到总重数，故都是一阶零点，$\wp''(h_i)\ne0$。若 $e_i=e_j$，函数 $\wp-e_i$ 在这两个点各有二阶零点，因为一阶导数零、二阶导数非零，这与它的零点总重数二矛盾。因此 $e_i$ 互异；三次微分方程表明它们是 $4w^3-g_2w-g_3$ 的全部根，从标准三次判别式（直接展开根差平方乘积）得 $g_2^3-27g_3^2=16\prod_{i<j}(e_i-e_j)^2\ne0$。
+
+</div>
+<div data-mb-solution="ch94-ex05-answer" data-mb-for="ch94-ex05">
+
+将 $c\Lambda$ 的求和指标写成 $c\lambda$，由绝对收敛得 $\wp(cz;c\Lambda)=c^{-2}\wp(z;\Lambda)$，同理 $G_{2j}(c\Lambda)=c^{-2j}G_{2j}(\Lambda)$，所以 $g_2,g_3$ 分别按 $c^{-4},c^{-6}$ 伸缩。如果 $i\Lambda=\Lambda$，取 $c=i$ 得 $g_3=i^{-6}g_3=-g_3$，故 $g_3=0$。判别式非零又给 $g_2\ne0$，对应方程 $\wp'^2=4\wp^3-g_2\wp=\wp(4\wp^2-g_2)$。
+
+</div>
+
+## 第九十五章
+
+<div data-mb-solution="ch95-ex01-answer" data-mb-for="ch95-ex01">
+
+固定 $v,2v\notin\Lambda$，写 $p=\wp(v),q=\wp'(v)\ne0$，令 $R(u)=-\wp(u)-p+\frac14[(\wp'(u)-q)/(\wp(u)-p)]^2$。分母的有限零点模格点恰 $v,-v$。在 $v$ 处分母单零点、分子也为零，因此商全纯。在 $0$ 附近由 Laurent 式，
+$$
+\frac{\wp'(u)-q}{\wp(u)-p}=-2/u-2pu-qu^2+O(u^3),
+$$
+所以 $R(u)=p+qu+O(u^2)$。在 $-v+\eta$ 处分母 $-q\eta+d\eta^2/2+O(\eta^3)$，分子 $-2q+d\eta+O(\eta^2)$，其中 $d=\wp''(v)$。比值 $2/\eta+O(\eta)$，因为一次相对修正相同而常数项相消。因此 $R$ 主部仅 $\eta^{-2}$。$\wp(u+v)$ 的主部相同，故 $R(u)-\wp(u+v)$ 无极点、双周期、必常数。零点处极限为 $p-p=0$，证得公式；其它合法参数以亚纯恒等或趋近延续。
+
+</div>
+<div data-mb-solution="ch95-ex02-answer" data-mb-for="ch95-ex02">
+
+若 $\wp'(u)\ne0$，令 $v\to u$，商的极限为 $\wp''(u)/\wp'(u)$，于是 $\wp(2u)=-2x+(6x^2-g_2/2)^2/[4(4x^3-g_2x-g_3)]$，其中 $x=\wp(u)$。对 $v=h_i$ 取半周期值 $e_i$，加法律在 $x\ne e_i$ 化为
+$$
+-x-e_i+\frac{(x-e_j)(x-e_k)}{x-e_i}
+=e_i+\frac{(e_i-e_j)(e_i-e_k)}{x-e_i}.
+$$
+令 $C=(e_i-e_j)(e_i-e_k)\ne0$，映射 $M(x)=e_i+C/(x-e_i)$。直接计算 $M(M(x))=e_i+C/(C/(x-e_i))=x$，在扩充复平面上由有理延拓也成立，与 $2h_i$ 是周期相符。
+
+</div>
+<div data-mb-solution="ch95-ex03-answer" data-mb-for="ch95-ex03">
+
+矩形晶格共轭不变，故 $\overline{\wp(z)}=\wp(\bar z)$。对实半周期直接成立，对虚半周期由偶性，对混合半周期因 $\overline{\alpha+i\beta}=(\alpha+i\beta)-2i\beta$ 再用周期性，三值皆实。$0<t<\alpha$ 内 $\wp'(t)$ 实且无零点，靠近零为 $-2t^{-3}+O(t)$，所以严格递减，值从 $+\infty$ 到 $e_1$。若某根大于 $e_1$，将在内部取得，微分方程强迫 $\wp'=0$，矛盾。虚轴 $P(t)=\wp(it)$ 为实函数，$P'(t)=i\wp'(it)$ 无零点且初始正，严格从 $-\infty$ 增至 $e_3$，同理无根小于 $e_3$。三根互异，所以 $e_1>e_2>e_3$。
+
+</div>
+<div data-mb-solution="ch95-ex04-answer" data-mb-for="ch95-ex04">
+
+记 $A=e_1-e_3,\ m=(e_2-e_3)/A$。在实轴，$s=\sqrt{A/(\wp-e_3)}$ 增加，故 $\wp=e_3+A/s^2$，$\wp-e_1=A(1-s^2)/s^2$，$\wp-e_2=A(1-ms^2)/s^2$。三次方程左右除以 $4A^2/s^6$ 后得 $s'^2=A(1-s^2)(1-ms^2)$，取正根并以 $s(0+)=0$ 积分，得 $s=\operatorname{sn}(\sqrt A\,t\mid m)$。到实半周期时 $s=1$，故 $\alpha=K(\sqrt m)/\sqrt A$。在虚轴，$P=\wp(it)$ 满足 $P'^2=-4(P-e_1)(P-e_2)(P-e_3)$。令 $r=\sqrt{A/(e_1-P)}$，则 $P=e_1-A/r^2$，$e_2-P=A(1-(1-m)r^2)/r^2,\ e_3-P=A(1-r^2)/r^2$。代入后 $r'^2=A(1-r^2)(1-(1-m)r^2)$，取增加支及零起点，得 $r=\operatorname{sn}(\sqrt A\,t\mid 1-m)$、$\beta=K(\sqrt{1-m})/\sqrt A$。换回 $\wp$ 即两式。
+
+</div>
+<div data-mb-solution="ch95-ex05-answer" data-mb-for="ch95-ex05">
+
+由 Vieta，$e_1e_2+e_1e_3+e_2e_3=-13/4$，$e_1e_2e_3=3/2$，故 $g_2=13,\ g_3=6$。$A=7/2,\ m=(e_2-e_3)/A=2/7$，实半周期 $\alpha=\sqrt{2/7}K(\sqrt{2/7})$。方形晶格 $\alpha=\beta$，故 $K(\sqrt m)=K(\sqrt{1-m})$。当 $0<k<1$ 时，积分核 $(1-k^2r^2)^{-1/2}(1-r^2)^{-1/2}$ 在 $0<r<1$ 上随 $k$ 严格增加，积分也严格增加。因此 $\sqrt m=\sqrt{1-m}$，即 $m=1/2$。等价地，方形晶格的 $g_3=0$ 使三个不同实根为 $0$ 与两个相反非零根，按顺序 $e_2=0,e_1=-e_3$，也立刻得相同模数。
+
+</div>
+
+## 第九十六章
+
+<div data-mb-solution="ch96-ex01-answer" data-mb-for="ch96-ex01">
+
+当 $|z|\le R$、$|\lambda|>2R$，括号 $\frac1{z-\lambda}+\frac1\lambda+z/\lambda^2=-z^2/(\lambda^3(1-z/\lambda))$ 的模至多 $2R^2/|\lambda|^3$。晶格倒三次幂绝对可和，所以在避开格点的紧集一致收敛，且每格点仅有简单极点，留数一。重排 $\lambda\mapsto-\lambda$ 得 ζ 为奇函数。逐项求导恰得到 $-\wp(z)$ 的减项级数；由第94章 $\wp=z^{-2}+3G_4z^2+5G_6z^4+O(z^6)$，积分后奇性消去常数项，得到 $\zeta_\Lambda=z^{-1}-G_4z^3-G_6z^5+O(z^7)$。
+
+</div>
+<div data-mb-solution="ch96-ex02-answer" data-mb-for="ch96-ex02">
+
+$\zeta_\Lambda'=-\wp$ 为双周期，故 $\zeta_\Lambda(z+\omega_i)-\zeta_\Lambda(z)=\eta_i$ 是常数，由奇性 $\eta_i=2\zeta_\Lambda(\omega_i/2)$。选择逆时针基顺序（$\operatorname{Im}(\omega_2/\omega_1)>0$）的平移基本平行四边形避开边界极点，内部恰含一个留数一的格点，因此 $\oint\zeta_\Lambda dz=2\pi i$。沿 $\omega_1$ 方向的相对两边积分差为 $-\eta_2\omega_1$，沿 $\omega_2$ 的两边差为 $\eta_1\omega_2$，求和即 $\eta_1\omega_2-\eta_2\omega_1=2\pi i$。若半周期与半准周期分别记 $\widetilde\omega_i=\omega_i/2,\widetilde\eta_i=\eta_i/2$，等式除四得 $\widetilde\eta_1\widetilde\omega_2-\widetilde\eta_2\widetilde\omega_1=\pi i/2$。
+
+</div>
+<div data-mb-solution="ch96-ex03-answer" data-mb-for="ch96-ex03">
+
+对尾部 $|z/\lambda|<1/2$，因子的解析对数是 $\log(1-z/\lambda)+z/\lambda+z^2/(2\lambda^2)=-\sum_{k\ge3}(z/\lambda)^k/k$，模 $\le2|z/\lambda|^3$；在任意紧集尾对数一致绝对收敛。因此尾积全纯无零，有限前段恰给各非零格点的一阶零点，前导 $z$ 给原点的一阶零点且 $\sigma'(0)=1$。对数求导得 $\sigma'/\sigma=\zeta_\Lambda$。在去除格点的连通域，比值 $\sigma(-z)/\sigma(z)$ 的对数导数为 $-\zeta_\Lambda(-z)-\zeta_\Lambda(z)=0$，故常数。原点处因 $\sigma(z)\sim z$，比值极限为 $-1$，所以 $\sigma(-z)=-\sigma(z)$。
+
+</div>
+<div data-mb-solution="ch96-ex04-answer" data-mb-for="ch96-ex04">
+
+$\sigma(z+\omega_i)/\sigma(z)$ 因两者有相同简单格点零点可延拓成全纯非零函数。它的对数导数由 ζ 准周期给 $\eta_i$，所以商为 $C_ie^{\eta_i z}$。在 $z=-\omega_i/2$，奇性使商为 $-1$，即 $C_i=-e^{\eta_i\omega_i/2}$，得 $\sigma(z+\omega_i)=-e^{\eta_i(z+\omega_i/2)}\sigma(z)$。若先加 $\omega_1$ 后加 $\omega_2$，指数交叉项为 $\eta_2\omega_1$；反向交叉项为 $\eta_1\omega_2$。二者的差为 $-2\pi i$ 或 $2\pi i$，其指数等于一；负号两次也都相消，故平移顺序一致。
+
+</div>
+<div data-mb-solution="ch96-ex05-answer" data-mb-for="ch96-ex05">
+
+在 $c\Lambda$ 的级数中将每个格点写成 $c\lambda$，有理项各带 $c^{-1}$，故 $\zeta_{c\Lambda}(cz)=c^{-1}\zeta_\Lambda(z)$。σ 乘积中 $cz/(c\lambda)=z/\lambda$，前导因子为 $cz$，故 $\sigma_{c\Lambda}(cz)=c\sigma_\Lambda(z)$。当 $i\Lambda=\Lambda$，取 $c=i$ 得 $\zeta_\Lambda(iz)=-i\zeta_\Lambda(z)$，因此 $\eta_2=2\zeta_\Lambda(i/2)=-i\eta_1$。Legendre 关系 $i\eta_1-\eta_2=2\pi i$ 给 $2i\eta_1=2\pi i$，所以 $\eta_1=\pi,\eta_2=-i\pi$。
+
+</div>
+
+## 第九十七章
+
+<div data-mb-solution="ch97-ex01-answer" data-mb-for="ch97-ex01">
+
+固定非格点 $v$，令 $F_v(u)=\sigma(u+v)\sigma(u-v)/[\sigma(u)^2\sigma(v)^2]$。在 $u$ 平移 $\omega_i$ 时，两处分子因子与两处分母因子均乘指数 $e^{\eta_i(2u+\omega_i)}$，负号均两次相消，故双周期。奇性给 $F_v$ 关于 $u$ 偶，且原点主部 $-u^{-2}$，没有一次极点，因为分子零点处趋到 $-\sigma(v)^2$ 而分母主项为 $u^2\sigma(v)^2$。其余极点仅是这些格点平移，所以 $F_v+\wp(u)$ 全纯双周期为常数；取 $u=v$ 时 $F_v(v)=0$，常数 $\wp(v)$。即 $\wp(v)-\wp(u)=F_v(u)$。让 $v\to u$（$u$ 非格点）并将两边除以 $v-u$，由于 $\sigma(u-v)/(v-u)\to-\sigma'(0)=-1$，得 $\wp'(u)=-\sigma(2u)/\sigma(u)^4$。
+
+</div>
+<div data-mb-solution="ch97-ex02-answer" data-mb-for="ch97-ex02">
+
+固定 $v,2v\notin\Lambda$。$A(u)=\zeta_\Lambda(u+v)-\zeta_\Lambda(u)-\zeta_\Lambda(v)$ 因准周期常数抵消而双周期，在 $u=0,-v$ 的主部分别为 $-1/u,1/(u+v)$。比较 $B(u)=(\wp'(u)-\wp'(v))/(2(\wp(u)-\wp(v)))$：原点 Laurent 展开给 $B=-1/u+O(u)$；分母只在 $\pm v$ 有简单零点，$v$ 处分子亦零故可去，在 $-v$ 处第95章展开给 $B=1/(u+v)+O(u+v)$。因此 $A-B$ 双周期无极点，且原点极限零，必恒为零。也即 ζ 加法公式。令 $v\to h_i=\omega_i/2$，当 $\wp(u)\ne e_i$ 时两边函数连续；利用 $\wp'(h_i)=0,\zeta_\Lambda(h_i)=\eta_i/2$，得 $\zeta_\Lambda(u+h_i)-\zeta_\Lambda(u)-\eta_i/2=\wp'(u)/(2(\wp(u)-e_i))$，并作为亚纯等式延拓。
+
+</div>
+<div data-mb-solution="ch97-ex03-answer" data-mb-for="ch97-ex03">
+
+在双边指数级数 $i\theta_1(w|\tau)=\sum_{n\in\mathbb Z}(-1)^n e^{i\pi\tau(n+1/2)^2}e^{i(2n+1)w}$ 中，$w\mapsto w+\pi$ 直接乘 $-1$；$w\mapsto w+\pi\tau$ 时二次指数的幂 $(n+1/2)^2+2n+1=(n+3/2)^2-1$，改指标 $m=n+1$，系数乘 $-1$，空间指数另乘 $e^{-2iw}$，故得 $-e^{-i\pi\tau-2iw}$。令候选 $F(z)=\omega_1 e^{\eta_1z^2/(2\omega_1)}\theta_1(\pi z/\omega_1|\tau)/(\pi\theta_1'(0|\tau))$。平移 $\omega_1$ 的乘子直接为 $-e^{\eta_1(z+\omega_1/2)}$；平移 $\omega_2$ 的指数为 $\eta_1\omega_2 z/\omega_1+\eta_1\omega_2^2/(2\omega_1)-i\pi\tau-2\pi iz/\omega_1$，Legendre 关系使其恰 $\eta_2(z+\omega_2/2)$。所以两乘子等于 σ 的准周期。theta 乘积给 $F$ 零点正为晶格简单零点，因而 $F/\sigma$ 全纯双周期，必常数；原点导数皆一，常数为一。
+
+</div>
+<div data-mb-solution="ch97-ex04-answer" data-mb-for="ch97-ex04">
+
+对 σ 的 theta 表达取对数导数，$\zeta_\Lambda(z)=\eta_1 z/\omega_1+(\pi/\omega_1)(\theta_1'(\pi z/\omega_1)/\theta_1(\pi z/\omega_1))$。若 $\theta_1(w)=a w+b w^3+\cdots$，其对数导数为 $1/w+2bw/a+\cdots$。由 ζ 的线性项为零，得 $\eta_1=-(\pi^2/(3\omega_1))\,\theta_1'''(0)/\theta_1'(0)$。从乘积将 $\theta_1'(0)w$ 提出，余下对数的 $w^2$ 系数是 $-1/6+4\sum q^{2n}/(1-q^{2n})^2$，因 $\sin w/w$ 贡献第一项，而 $\cos2w=1-2w^2+\cdots$ 给后续各项。局部一致收敛的尾对数允许逐项读系数。此系数等于 $b/a$，因此 $\theta_1'''/\theta_1'=-1+24\sum Q^n/(1-Q^n)^2$，$Q=q^2$。展开各项为 $\sum_{k\ge1} kQ^{nk}$，换序使系数为 $\sigma_1(j)$，故该导数比等于 $-E_2(\tau)$。于是 $\eta_1=\pi^2E_2(\tau)/(3\omega_1)$，Legendre 关系再给 $\eta_2=\tau\eta_1-2\pi i/\omega_1$。
+
+</div>
+<div data-mb-solution="ch97-ex05-answer" data-mb-for="ch97-ex05">
+
+方形晶格 $\Lambda=\mathbb Z+i\mathbb Z$ 满足 $i\Lambda=\Lambda$。上一章的伸缩公式给 $\zeta_\Lambda(iz)=-i\zeta_\Lambda(z)$，故 $\eta_2=-i\eta_1$；Legendre 式给 $2i\eta_1=2\pi i$，所以 $\eta_1=\pi,\eta_2=-i\pi$。此时 $\omega_1=1,\tau=i$，公式 $\eta_1=(\pi^2/3)E_2(i)$ 即得 $E_2(i)=3/\pi$。一般完整周期下 Legendre 关系是 $\eta_1\omega_2-\eta_2\omega_1=2\pi i$，若误令 $\eta_2=\tau\eta_1$，左端将为零，与格胞内部 ζ 留数一矛盾。因此必须含非齐次项 $-2\pi i/\omega_1$。
+
+</div>
+
+## 第九十八章
+
+<div data-mb-solution="ch98-ex01-answer" data-mb-for="ch98-ex01">
+
+每个 $-t$ 模格点恰有一个求和项出极点，在该点的主部是 $(z+t)^{-2}$；$m^2\wp(mz)$ 有相同主部，亦无一阶项。因此其差是整个复平面上的全纯双周期函数，由基本平行四边形紧致性与 Liouville 定理为常数 $c_m$。
+
+又令 $Z=\sum_t\zeta(z+t)-m\zeta(mz)$。两边的简单极点留数皆为 $1$，故 $Z$ 整；并有 $Z'=-c_m$。在 $z$ 增加 $\omega_i$ 时，第一项增加 $m^2\eta_i$，第二项也增加 $m\cdot m\eta_i$，故 $Z$ 有周期 $\omega_i\ne0$。从 $Z(z+\omega_i)-Z(z)=-c_m\omega_i=0$ 得 $c_m=0$。
+
+</div>
+
+<div data-mb-solution="ch98-ex02-answer" data-mb-for="ch98-ex02">
+
+用上题 $Z'\equiv0$，并令 $z\to0$。零扭点的 $\zeta(z)$ 与 $m\zeta(mz)$ 主部均为 $1/z$，二者常数项均为零，故 $Z=L_m=\sum_{t\ne0}\zeta(t)$。
+
+写 $t=(j\omega_1+k\omega_2)/m$，令 $\bar j,\bar k\in\{0,\dots,m-1\}$ 为 $-j,-k$ 的代表，设 $t'$ 对应 $(\bar j,\bar k)$。有
+$$
+t+t'=\mathbf1_{j>0}\omega_1+\mathbf1_{k>0}\omega_2,
+\quad
+\zeta(t)+\zeta(t')=\mathbf1_{j>0}\eta_1+\mathbf1_{k>0}\eta_2.
+$$
+反号置换保留非零扭点集合，两个指示量分别取 $1$ 共 $m(m-1)$ 次，因此
+$$
+L_m=\frac{m(m-1)}2(\eta_1+\eta_2).
+$$
+
+</div>
+
+<div data-mb-solution="ch98-ex03-answer" data-mb-for="ch98-ex03">
+
+每个模格点的扭点反号处，分子 $\prod_t\sigma(z+t)$ 恰有一个简单零点，而 $\sigma(mz)$ 也恰有一个简单零点。因此比值延拓为整个复平面上的无零全纯函数 $F$。由 $\sigma'/\sigma=\zeta$，
+$$
+F'/F=\sum_t\zeta(z+t)-m\zeta(mz)=L_m.
+$$
+故 $F(z)=F(0)e^{L_mz}$；利用 $\sigma(z)=z+O(z^5)$，有
+$$
+F(0)=\lim_{z\to0}\frac{\sigma(z)}{\sigma(mz)}\prod_{t\ne0}\sigma(z+t)
+=\frac1m\prod_{t\ne0}\sigma(t).
+$$
+故得到所求乘积恒等式。
+
+</div>
+
+<div data-mb-solution="ch98-ex04-answer" data-mb-for="ch98-ex04">
+
+展开 $\sum_t\wp(z+t)=m^2\wp(mz)$，其中 $\wp(z)=z^{-2}+3G_4z^2+5G_6z^4+O(z^6)$。常数项给 $S_1=\sum_{t\ne0}\wp(t)=0$，二次项给 $\sum_{t\ne0}\wp''(t)=6G_4(m^4-1)$，四次项给 $\sum_{t\ne0}\wp''''(t)=120G_6(m^6-1)$。
+
+写 $S_r=\sum_{t\ne0}\wp(t)^r$、$N=m^2-1$。由 $\wp''=6\wp^2-g_2/2$ 与 $g_2=60G_4$，
+$$
+6S_2-Ng_2/2=6G_4(m^4-1),
+\qquad S_2=G_4(m^4+5m^2-6).
+$$
+再微分两次并代入 $\wp'^2=4\wp^3-g_2\wp-g_3$，
+$$
+\wp''''=12(\wp'^2+\wp\wp'')=120\wp^3-18g_2\wp-12g_3.
+$$
+故 $120S_3-18g_2S_1-12g_3N=120G_6(m^6-1)$。因 $g_3=140G_6$ 且 $S_1=0$，
+$$
+S_3=G_6(m^6-1)+14G_6(m^2-1)=G_6(m^6+14m^2-15).
+$$
+
+</div>
+
+<div data-mb-solution="ch98-ex05-answer" data-mb-for="ch98-ex05">
+
+代 $m=2$ 得 $S_1=0,\ S_2=30G_4=g_2/2,\ S_3=105G_6=3g_3/4$。三半周期值为 $x^3-g_2x/4-g_3/4$ 的三根，故和为零、两两乘积和为 $-g_2/4$、积为 $g_3/4$。平方和于是为 $-2(-g_2/4)=g_2/2$；各根满足 $x^3=g_2x/4+g_3/4$，求和给 $3g_3/4$，一致。
+
+代 $m=3$，有八个非零扭点，$S_1=0,\ S_2=120G_4=2g_2,\ S_3=840G_6=6g_3$。
+
+</div>
+
+## 第九十九章
+
+<div data-mb-solution="ch99-ex01-answer" data-mb-for="ch99-ex01">
+
+令 $x=\wp(z)$、$y=\wp'(z)$、$P=4x^3-g_2x-g_3$。倍角加法式取极限得到
+$$
+\wp(2z)=-2x+\frac14\frac{(6x^2-g_2/2)^2}{P}
+=\frac{x^4+g_2x^2/2+2g_3x+g_2^2/16}{P}.
+$$
+若 $\wp(mz)=R_m(x)$，微分得 $\wp'(mz)=R_m'(x)y/m$。以 $mz,z$ 代入加法式并用 $y^2=P$，
+$$
+R_{m+1}(x)=-R_m(x)-x+
+\frac P4\left(\frac{R_m'(x)/m-1}{R_m(x)-x}\right)^2.
+$$
+当 $m\ge2$ 时，$z\to0$ 给 $\wp(mz)/\wp(z)\to m^{-2}\ne1$，故 $R_m(x)-x$ 不恒为零。归纳得到有理函数，在加法式分母非零的开集上成立，再由亚纯恒等定理延拓。两个有理式若复合 $\wp$ 相等，由 $\wp$ 非常值的开映射性质便必相同。
+
+</div>
+
+<div data-mb-solution="ch99-ex02-answer" data-mb-for="ch99-ex02">
+
+当 $z\to0$ 时，$x=z^{-2}+O(z^2)$，而
+$$
+R_m(x)=\wp(mz)=m^{-2}z^{-2}+O(z^2)=m^{-2}x+O(z^2).
+$$
+由于 $xz^2\to1$，最后余项为 $O(1/x)$。函数 $R_m$ 是有理函数，因此沿趋向无穷的这些值已可判定其无穷点 Laurent 最高项：恰为 $x/m^2$，并且常数项为零。无穷点是一阶极点，首项系数 $1/m^2$。
+
+</div>
+
+<div data-mb-solution="ch99-ex03-answer" data-mb-for="ch99-ex03">
+
+$\wp(mz)$ 在各模格点扭点 $t$ 恰有二阶极点。非零扭点的 $\wp(t)$ 为有限值。由 $\wp$ 的二对一性质，有限值的所有原像为 $t,-t$（重数计），因此这些轨道正好对应 $R_m$ 的所有有限极点。若 $t\ne-t$，则 $\wp'(t)\ne0$，复合有理函数的极点阶仍是二；若 $t=-t$，则为非零半周期，其局部坐标 $\wp(z)-\wp(t)$ 恰为二阶零点，故 $R_m$ 的极点只是一阶。
+
+奇数 $m$ 下非零扭点中无半周期，故有 $(m^2-1)/2$ 个二阶极点。偶数 $m$ 下有三个非零半周期，故有三个一阶极点和 $(m^2-4)/2$ 个二阶极点。两种情形总有限极点阶均为 $m^2-1$，即约分后的分母次数。无穷点一阶极点给分子次数 $m^2$。
+
+</div>
+
+<div data-mb-solution="ch99-ex04-answer" data-mb-for="ch99-ex04">
+
+由复合关系
+$$
+R_m(R_n(\wp(z)))=\wp(mnz)=R_{mn}(\wp(z)),
+$$
+及有理表示唯一性得 $R_m\circ R_n=R_{mn}$。按上一题的极点阶，首一分母正是
+$$
+Q_m(x)=\prod_{t\ne0}(x-\wp(t)).
+$$
+反号二元轨道产生两个同因子，非零半周期只产生一个，故没有遗漏或多余因子。令 $N=m^2-1$、$a_t=\wp(t)$。Vieta 和第98章给
+$$
+[x^{N-1}]Q_m=-\sum a_t=0,\quad
+[x^{N-2}]Q_m=\frac{(\sum a_t)^2-\sum a_t^2}{2}
+=-\frac{g_2}{120}(m^4+5m^2-6).
+$$
+这两个系数无需实际执行有理递推即可求出。
+
+</div>
+
+<div data-mb-solution="ch99-ex05-answer" data-mb-for="ch99-ex05">
+
+$m=2$ 的三个非零扭点皆为半周期，首一分母 $Q_2=x^3-g_2x/4-g_3/4$。倍角式的分子分母同除以 $4$，约分后无遗漏极点，故首一分母对应分子最高项为 $x^4/4$。
+
+$m=3$ 时非零扭点共八个，无非零反号固定点，故正好四个不同的二阶极点，分母次数八、分子次数九。代 $m=3$ 入上题系数，得到
+$$
+Q_3(x)=x^8+0x^7-g_2x^6+\text{次数至多五的多项式}.
+$$
+分子最高项相应为 $x^9/9$。
+
+</div>

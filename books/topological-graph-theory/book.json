@@ -279,6 +279,26 @@
       "file": "53_four_point_tree_metrics_and_leaf_reconstruction.md"
     },
     {
+      "id": "finite-metric-tight-span-hyperconvexity-and-rigidity",
+      "title": "第五十四章　有限度量的紧包络：用极小距离函数构造最小超凸空间",
+      "file": "54_finite_metric_tight_span_hyperconvexity_and_rigidity.md"
+    },
+    {
+      "id": "tree-metric-tight-span-helly-and-four-cycle-example",
+      "title": "第五十五章　加性树度量的紧包络与球交 Helly 性：从树枝到四边形的内部",
+      "file": "55_tree_metric_tight_span_helly_and_four_cycle_example.md"
+    },
+    {
+      "id": "compatible-split-metrics-and-tree-isolation-indices",
+      "title": "第五十六章　兼容分割与树度量的孤立指数：不用先建树也能读出边长",
+      "file": "56_compatible_split_metrics_and_tree_isolation_indices.md"
+    },
+    {
+      "id": "four-point-metric-canonical-splits-and-rectangular-tight-span",
+      "title": "第五十七章　任意四点度量的规范分割和矩形紧包络",
+      "file": "57_four_point_metric_canonical_splits_and_rectangular_tight_span.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

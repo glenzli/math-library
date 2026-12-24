@@ -1,0 +1,195 @@
+# 第九十六章 正则变化 Bernstein 倾斜的 Fourier 主控与精确鞍点首项
+
+第91章对一般正则变化 Bernstein 指数建立了小偏差的对数首项；第92至95章在正稳定指数下获得了乘法首项及更高阶修正。这里将局部密度极限推广至一般指数：Levy 测度可以没有密度，甚至允许离散原子，只要小跳跃的尾部满足由指数正则变化推出的渐近结构。关键是从一段尺度适当的跳跃质量直接获得高频阻尼。
+
+## 96.1 设定与倾斜指数
+
+设 $X\ge0$ 的 Laplace 变换为 $\mathbb E e^{-tX}=e^{-\psi(t)}$，其中 $\psi$ 为 Bernstein 函数，$\psi(0+)=0$，且在无穷端以指数 $\alpha\in(0,1)$ 正则变化。由第69章的表示与第86章的导数渐近，
+
+$$
+\psi(t)=\int_{(0,\infty)}(1-e^{-ts})\,d\nu(s),\qquad
+\int(1\wedge s)\,d\nu(s)<\infty .
+$$
+
+常数项为零是由 $\psi(0+)=0$ 得到；漂移系数为零是因为 $\psi(t)/t\to0$，而表示中的漂移非负。由内部指数和单调性，$\psi(t)\to\infty$，所以 $\nu$ 非零且为无限测度。
+
+定义指数倾斜概率 $d\mathbb P_t=e^{-tX+\psi(t)}d\mathbb P$，沿用
+
+$$
+m_t=\psi'(t),\quad \sigma_t^2=-\psi''(t)>0,\quad
+H_t=t\sigma_t,\quad Y_t=\frac{X-m_t}{\sigma_t}.
+$$
+
+由第86章，
+
+$$
+H_t^2\sim\alpha(1-\alpha)\psi(t)\longrightarrow\infty,\qquad
+m_t\sim\alpha\psi(t)/t,\qquad \sigma_t/m_t\longrightarrow0.
+$$
+
+对任意固定 $k\ge1$，记 $M_k(t)=\int s^k e^{-ts}d\nu(s)$，则
+
+$$
+M_k(t)=(-1)^{k-1}\psi^{(k)}(t)\sim
+\alpha(1-\alpha)\cdots(k-1-\alpha)\frac{\psi(t)}{t^k}.
+$$
+
+$k=1$ 时系数为 $\alpha$。积分下微分合法，因为在零附近 $s^k=O(s)$，在远端 $s^ke^{-ts}$ 有界，且远端 Levy 测度有限。特别 $M_1=m_t,M_2=\sigma_t^2$。
+
+记 $\chi_t(u)=\mathbb E_t e^{iuY_t}$，$\psi$ 的积分式在 $\operatorname{Re}z>0$ 有全纯延拓，Laplace 变换也全纯且在正轴等于 $e^{-\psi}$，故由恒等原理复半平面上等式成立。于是令 $v=u/\sigma_t$，得精确连续指数表示
+
+$$
+\log\chi_t(u)=\int e^{-ts}(e^{ivs}-1-ivs)d\nu(s).
+$$
+
+这里的对数表示指定义于频率零点取零的连续指数；无需为每个复数另外选择对数分支。
+
+## 96.2 仅用跳跃尾部控制全部频率
+
+记 $N(s)=\nu((s,\infty))$。由第87章的正则变化 Tauber 反演，
+
+$$
+N(1/t)\sim\frac{\psi(t)}{\Gamma(1-\alpha)},\qquad
+\nu((1/t,2/t])=N(1/t)-N(2/t)
+\sim\frac{1-2^{-\alpha}}{\Gamma(1-\alpha)}\psi(t).
+$$
+
+后一个系数严格正，故对所有充分大 $w$，区间 $(1/w,2/w]$ 内的质量至少 $c_0\psi(w)$。这不要求 $\nu$ 有密度。
+
+由倾斜特征函数的表达，
+
+$$
+-\log|\chi_t(u)|=\int e^{-ts}(1-\cos(vs))d\nu(s).
+$$
+
+若 $|v|\le t$，考虑 $s\in(1/t,2/t]$，有 $|vs|\le2$，且 $1-\cos(vs)\ge c_1v^2s^2\ge c_1(v/t)^2$。同时 $e^{-ts}\ge e^{-2}$。因此
+
+$$
+-\log|\chi_t(u)|\ge c_2\psi(t)(v/t)^2\ge c_3u^2
+\quad(|u|\le H_t).
+$$
+
+最后使用 $H_t^2\asymp\psi(t)$。若 $|v|\ge t$，则考虑 $s\in(1/|v|,2/|v|]$，此时 $|vs|\in(1,2]$，$1-\cos(vs)$ 有统一正下界，$e^{-ts}\ge e^{-2}$。故
+
+$$
+-\log|\chi_t(u)|\ge c_4\psi(|v|).
+$$
+
+利用 $\psi$ 的正则变化和单调性，对任意 $w\ge t$ 且 $t$ 充分大，有
+
+$$
+\frac{\psi(w)}{\psi(t)}\ge c_5(w/t)^{\alpha/2}.
+$$
+
+详证：由 $\psi(2t)/\psi(t)\to2^\alpha$，当参数超过固定阈值时比值至少 $2^{\alpha/2}$。取整数 $j\ge0$ 使 $2^j\le w/t<2^{j+1}$，迭代及非减性即可得到上述不等式（常数 $2^{-\alpha/2}$）。所以在 $|u|\ge H_t$ 时，
+
+$$
+-\log|\chi_t(u)|\ge c_6 H_t^2(|u|/H_t)^{\alpha/2}\ge c_6|u|^{\alpha/2}
+$$
+
+于 $H_t\ge1$ 成立。合并两段得到精确适用域内的统一界
+
+$$
+\boxed{|\chi_t(u)|\le \exp[-c\min(u^2,|u|^{\alpha/2})]}
+\quad(t\ge t_0,\ u\in\mathbb R).
+$$
+
+乘任意固定频率幂，此右侧仍可积。因此强的高频控制来自连续尺度上的尾质量，不必事先假定光滑的 Levy 密度。
+
+## 96.3 一致密度局部极限
+
+**定理（正则变化 Bernstein 倾斜局部极限）。** 在上述条件下，原变量 $X$ 有全实轴光滑密度 $f$。对充分大的 $t$，$Y_t$ 有全实轴光滑密度 $p_t$，且对每个固定非负整数 $k$，
+
+$$
+\sup_{y\in\mathbb R}|p_t^{(k)}(y)-\varphi^{(k)}(y)|\longrightarrow0,\qquad
+\varphi(y)=\frac{e^{-y^2/2}}{\sqrt{2\pi}}.
+$$
+
+**证明。** 对实数 $a$，$e^{ia}-1-ia=-a^2/2+O(|a|^3)$，全实轴余项可取 $|a|^3/6$（由积分形式 Taylor 余项）。故
+
+$$
+\log\chi_t(u)=-u^2/2+O\left(|u|^3M_3(t)/\sigma_t^3\right)
+=-u^2/2+O(|u|^3/H_t).
+$$
+
+对第二个等号，利用 $M_3\sim\alpha(1-\alpha)(2-\alpha)\psi(t)/t^3$ 以及 $H_t^2\asymp\psi(t)$。对每个固定 $u$，$\chi_t(u)\to e^{-u^2/2}$。上一节统一可积界和带权支配收敛给
+
+$$
+\int_{\mathbb R}(1+|u|^k)|\chi_t(u)-e^{-u^2/2}|du\longrightarrow0.
+$$
+
+由可积特征函数 Fourier 反演，倾斜标准变量具有光滑密度（各阶导数通过带权可积性），且上述积分控制密度及其各阶导数的全局一致误差。任取一个充分大固定 $t$，还原倾斜概率得原变量的密度
+
+$$
+f(x)=e^{tx-\psi(t)}\sigma_t^{-1}p_t((x-m_t)/\sigma_t).
+$$
+
+它光滑于全实轴；作为两个连续密度的等式也逐点成立。原定理得证。
+
+## 96.4 小值的乘法首项和条件短缺量
+
+对于充分小的 $x>0$，记 $t=t_x$ 为唯一满足 $m_t=x$ 的大鞍点，$I(x)=\psi(t)-tx$。存在唯一性由第91章的严格递减导数及其趋零性得到。代入上面的密度式与 $p_t(0)\to\varphi(0)$，得到
+
+$$
+f(x)\sim\frac{e^{-I(x)}}{\sqrt{2\pi}\sigma_t}.
+$$
+
+再以 $v=t(x-z)$ 对原密度积分（密度在负实轴为零），得到精确表示
+
+$$
+F(x)=\mathbb P(X\le x)=\frac{e^{-I(x)}}{H_t}
+\int_0^\infty e^{-v}p_t(-v/H_t)dv .
+$$
+
+因为 $p_t$ 全实轴一致收敛且 $H_t\to\infty$，上式积分趋于 $\varphi(0)$，从而
+
+$$
+\boxed{F(x)\sim\frac{e^{-I(x)}}{\sqrt{2\pi}H_t}.}
+$$
+
+特别 $F(x)>0$ 对充分小的正 $x$ 成立，且 $f(x)/(tF(x))\to1$。这补全了第91章的对数阶估计，给出了精确的乘法首项。
+
+条件于 $X\le x$，定义短缺量 $V_x=t_x(x-X)$。它在 $v\ge0$ 的密度为
+
+$$
+g_x(v)=\frac{e^{-v}p_t(-v/H_t)}{\int_0^\infty e^{-z}p_t(-z/H_t)dz}.
+$$
+
+分母趋严格正的 $\varphi(0)$，分子除去 $e^{-v}$ 后一致有界且逐点趋 $\varphi(0)$，故对任意实数 $k\ge0$，由支配收敛得到
+
+$$
+\int_0^\infty (1+v^k)|g_x(v)-e^{-v}|dv\to0,\qquad
+\mathbb E[V_x^k\mid X\le x]\to\Gamma(k+1).
+$$
+
+其中 $g_x$ 已经是条件密度，后一式的期望仍明确标出原条件。这里的首项适用于一般指数 $\psi$，鞍点和方差必须按真实 $\psi$ 计算；未假设 $\psi$ 本身恰等于幂函数。
+
+## 习题
+
+<div data-mb-exercise="ch96-ex01">
+
+由 $\psi(t)/t\to0$ 和 Bernstein 表示证明漂移为零；并由 $\psi(t)\to\infty$ 证明 $X$ 在零点没有原子。
+
+</div>
+<div data-mb-exercise="ch96-ex02">
+
+用第87章的尾部渐近，推广第96.2节的区间质量估计至 $\nu((a/t,b/t])$，$0<a<b<\infty$，求其相对于 $\psi(t)$ 的极限比例。
+
+</div>
+<div data-mb-exercise="ch96-ex03">
+
+仔细证明两段频率下界。解释为什么只用一次围绕 $1/t$ 的固定跳跃区间不能保证所有高频的余弦阻尼下界。
+
+</div>
+<div data-mb-exercise="ch96-ex04">
+
+利用密度局部极限与指数测度还原，计算有限 $\lambda\ge0$ 时 $F(x-\lambda/t_x)/F(x)$ 的极限，并证明 $x-\lambda/t_x>0$ 对充分小 $x$ 成立。
+
+</div>
+<div data-mb-exercise="ch96-ex05">
+
+取 $\psi(t)=a t^\alpha+b t^\beta$，$a,b>0,0<\beta<\alpha<1$。证明其满足所需条件，写出真实鞍点方程及 $H_t^2$，说明为何在一般情形不能只凭 $\psi(t)\sim a t^\alpha$ 就把乘法首项中的指数 $I(x)$ 替成其等价首项。
+
+</div>
+
+[本章习题解答](SOLUTIONS.md#第九十六章)

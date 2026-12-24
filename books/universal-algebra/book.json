@@ -244,6 +244,26 @@
       "title": "第四十六章　没有单位元的中项拟群，也能恢复一个仿射交换群结构"
     },
     {
+      "id": "medial-quasigroup-affine-morphisms-and-congruence-modules",
+      "title": "第四十七章　中项拟群的同态为什么也必须是仿射的",
+      "file": "47_medial_quasigroup_affine_morphisms_and_congruence_modules.md"
+    },
+    {
+      "id": "finite-simple-medial-quasigroups-field-classification",
+      "title": "第四十八章　有限简单中项拟群的完整有限域表示",
+      "file": "48_finite_simple_medial_quasigroups_field_classification.md"
+    },
+    {
+      "id": "counting-finite-simple-medial-quasigroups-mobius-and-frobenius",
+      "title": "第四十九章　有多少种有限简单中项拟群",
+      "file": "49_counting_finite_simple_medial_quasigroups_mobius_and_frobenius.md"
+    },
+    {
+      "id": "finite-medial-quasigroup-local-operator-rings-and-monoliths",
+      "title": "第五十章　有限中项拟群的局部算子环与最小同余",
+      "file": "50_finite_medial_quasigroup_local_operator_rings_and_monoliths.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

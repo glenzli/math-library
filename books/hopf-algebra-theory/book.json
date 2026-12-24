@@ -254,6 +254,46 @@
       "file": "48_dual_hopf_cocycle_multiplication_deformations.md"
     },
     {
+      "id": "cartan-a2-nichols-quantum-serre-pbw-and-braided-derivatives",
+      "title": "第四十九章　A₂ 型 Nichols 代数：三次量子 Serre 关系与三个正规基方向",
+      "file": "49_cartan_a2_nichols_quantum_serre_pbw_and_braided_derivatives.md"
+    },
+    {
+      "id": "cartan-a2-root-of-unity-nichols-power-relations-and-dimension",
+      "title": "第五十章　A₂ 型 Nichols 代数的单位根截断：三个幂关系与立方维数",
+      "file": "50_cartan_a2_root_of_unity_nichols_power_relations_and_dimension.md"
+    },
+    {
+      "id": "cartan-a2-bosonization-group-likes-and-skew-primitives",
+      "title": "第五十一章　A₂ 型 Nichols 代数的玻色化：群状元与斜本原元的完整描述",
+      "file": "51_cartan_a2_bosonization_group_likes_and_skew_primitives.md"
+    },
+    {
+      "id": "cartan-a2-power-lifting-coproduct-correction-and-pbw",
+      "title": "第五十二章　A₂ 型的幂提升：混合根余乘迫使一个修正项",
+      "file": "52_cartan_a2_power_lifting_coproduct_correction_and_pbw.md"
+    },
+    {
+      "id": "cartan-a2-bosonization-integrals-and-distinguished-grouplikes",
+      "title": "第五十三章　A₂ 玻色化的积分：最高基元、模特征与两个群状不变量",
+      "file": "53_cartan_a2_bosonization_integrals_and_distinguished_grouplikes.md"
+    },
+    {
+      "id": "cartan-a2-frobenius-nakayama-and-symmetric-algebra-criterion",
+      "title": "第五十四章　A₂ 玻色化的 Frobenius 配对与 Nakayama 自同构",
+      "file": "54_cartan_a2_frobenius_nakayama_and_symmetric_algebra_criterion.md"
+    },
+    {
+      "id": "cartan-a2-lifted-integrals-and-modular-invariants",
+      "title": "第五十五章　A₂ 幂提升的积分、群状元与模不变量",
+      "file": "55_cartan_a2_lifted_integrals_and_modular_invariants.md"
+    },
+    {
+      "id": "cartan-a2-lifted-nakayama-central-blocks-and-symmetry",
+      "title": "第五十六章　A₂ 提升中的 Frobenius 形式与中央特征直因子",
+      "file": "56_cartan_a2_lifted_nakayama_central_blocks_and_symmetry.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

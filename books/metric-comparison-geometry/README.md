@@ -56,6 +56,18 @@
 40. [高维双曲空间的视觉测度怎样变化，边界重心映射的导数如何写成矩阵](40_high_dimensional_visual_measures_and_barycentric_differential.md)
 41. [重心映射的体积为什么不能增加，达到等号时怎样恢复整个等距映射](41_barycentric_jacobian_inequality_and_equivariant_rigidity.md)
 
+42. [没有向量加法，怎样在有限图上唯一地解出 Dirichlet 能量](42_cat_zero_graph_dirichlet_energy_and_harmonic_maps.md)
+43. [同步重心迭代为何有限步后必收缩，边界误差怎样由吸收概率传进来](43_cat_zero_graph_barycentric_iteration_and_harmonic_measure.md)
+
+44. [没有圆也没有向量坐标，为什么 CAT(0) 四点距离仍满足 Ptolemy 不等式](44_cat_zero_ptolemy_inequality_by_comparison_triangles.md)
+45. [把某一点推到无穷远，再把整个空间收进有限尺度，哪些度量条件能保持不变](45_ptolemy_metric_inversion_sphericalization_and_cross_ratios.md)
+
+46. [把近端步长缩到零，没有梯度坐标也能构造连续收缩流吗](46_cat_zero_gradient_flow_discrete_evi_and_contraction.md)
+47. [只有距离和函数下降量，怎样验证连续梯度流恰好沿最陡方向运动](47_metric_gradient_flow_slope_energy_identity_and_rates.md)
+
+48. [没有向量梯度可相加，为什么轮流沿几个能量下降仍会逼近它们的总梯度流](48_cat_zero_lie_trotter_resolvent_and_semigroup_splitting.md)
+49. [先走一个无约束下降步再投影回来，能否逼近始终留在凸集内的梯度流](49_cat_zero_projected_resolvent_flows_and_convex_constraints.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -83,3 +95,11 @@
 第三十八章扩展双曲边界重心到一般概率测度，证明统一小帽质量强制性、临界半原子的对数尾判据与弱连续性；第三十九章通过圆盘视觉测度推前及重心构造共形自然延拓，证明内部光滑与边界连续。
 
 第四十、四十一章从 Lorentz 零向量计算高维视觉密度及重心映射的协方差微分，证明三维以上的精确体积 Jacobian 界、单点等号刚性和给定边界共轭时闭双曲流形的等距刚性。
+
+第四十二、四十三章利用 CAT(0) 四点配对及固定边界的路径 Poincaré 不等式证明有限图 Dirichlet 能量强凸、唯一解及逐点重心刻画；再以吸收随机游走矩阵证明同步重心有限步收缩、误差率和调和测度的边界扰动界。
+
+第四十四章用共同边比较及非凸端点投影严格证明CAT(0)的Ptolemy四点不等式；第四十五章用该不等式构造反演与球面化度量，证明完备性、proper空间一点紧化及四点交比不变。
+
+第四十六、四十七章以双时间平方距离插值建立不同近端步长的直接比较，构造无紧性要求的连续 EVI 收缩半群；从实值距离函数证明度量速度存在，以 EVI 和离散耗散夹成能量等式并推导能量率及有限停止判据。
+
+第四十八章推广双时间 EVI 比较到有二阶容差的近端网格，证明任意次序的有限凸能量近端与连续流 Lie–Trotter 乘积及显式误差；第四十九章用凸集投影的平方距离耗散证明限制流的投影乘积，并构造固定步长假不动点与限制极小点不同的反例。

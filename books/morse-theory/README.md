@@ -54,6 +54,12 @@
 42. [实完整旗的下降方向只有一维，为什么模二 Morse 复形仍然完美](42_real_full_flags_mod_two_morse_perfection_and_quaternion_cover.md)
 43. [把许多连续的旗层合并成大块，怎样算出实部分旗的杯积与可定向性](43_real_partial_flags_mod_two_ring_and_orientability.md)
 
+44. [圆球上固定两端的测地线走得越长，为什么能量下降方向就越多](44_round_sphere_fixed_endpoint_energy_and_conjugate_index.md)
+45. [自由环路里的大圆每多走一圈，为什么形成整族新的 Morse–Bott 临界点](45_round_sphere_free_loop_bott_index_and_negative_bundles.md)
+
+46. [两端之间有无穷多条测地线，怎样知道它们真的给出不同的同调类](46_path_loop_serre_homology_and_morse_indices.md)
+47. [把两条环路先后走完，为什么奇偶维球面得到不同的杯积环](47_loop_sphere_pontryagin_and_divided_power_cohomology.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -85,3 +91,7 @@
 第四十、四十一章以实迹计算四元数 Grassmann 和完整旗流形的四倍 Morse 指标，由球面丛与逐次选线得到整射影丛公式、旗流形余不变式环和 Vandermonde 顶维积分。
 
 第四十二章计算完整实旗的实Morse逆序指标、射影塔模二环及三维四元数覆盖挠同调；第四十三章证明部分实旗的模二完美性、块特征类环呈示和可定向奇偶判据。
+
+第四十四、四十五章以球面路径能量的归一化变分及 Fourier 模态求固定端点、自由环路的精确指数与零度，再识别 Stiefel 临界族切空间、Morse–Bott Hessian 与定向负丛，计算圆球闭测地线迭代指数。
+
+第四十六章以两列 Serre 谱序列独立计算基点环路同调，补足路径能量的紧性并验证 Morse 胞腔边界；第四十七章用环路作用的微分兼容性证明 Pontryagin 环，按奇偶符号推导整杯积与模素数除幂结构。

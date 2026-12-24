@@ -54,6 +54,18 @@
 40. [七点爆破上，为什么除了直线和二次曲线还出现七条三次曲线](40_seven_point_blowup_and_fifty_six_exceptional_curves.md)
 41. [五十六条负一曲线配成对以后，为什么正好给出四次曲线的二十八条双切线](41_degree_two_anticanonical_cover_and_geiser_bitangents.md)
 
+42. [八点爆破上的负一曲线为什么可以不解曲线方程就数出二百四十条](42_eight_point_blowup_degree_one_and_240_exceptional_curves.md)
+43. [二百四十条负一曲线的交接，怎样转成 E8 根格的反射与夹角](43_degree_one_root_lattice_reflections_and_exceptional_incidence.md)
+
+44. [度一反典范线性系为什么只留下一个基点，再爆破一次怎样得到椭圆曲面](44_degree_one_anticanonical_pencil_and_rational_elliptic_surface.md)
+45. [椭圆曲面的截面怎样组成一整个 E8 格，而二百四十条负一曲线只是最短向量](45_rational_elliptic_sections_mordell_weil_e8_lattice.md)
+
+46. [椭圆曲面出现可约纤维时，截面群为何由整个交数格减去纤维分量得到](46_reducible_elliptic_fibers_and_shioda_tate_exact_sequence.md)
+47. [截面高度怎样扣除可约纤维修正，Hesse 三次铅笔为何只有九条截面](47_section_height_corrections_and_hesse_pencil_torsion.md)
+
+48. [椭圆曲线的三次式在一个参数值重根，为什么整张曲面解开后会出现一圈有理曲线](48_semistable_weierstrass_models_and_nodal_fiber_resolution.md)
+49. [十二份判别式消失预算怎样同时限制椭圆曲面的典范类、拓扑数和截面群秩](49_elliptic_surface_canonical_bundle_and_semistable_rank_bound.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -85,3 +97,11 @@
 第三十八章以整数交数和逐次 Cremona 降阶得到七十二种平面直线拉回类；第三十九章由幺模正交补及唯一伙伴行证明六条不交曲线与标记对应、三十六组双六及其显式配对恒等式。
 
 第四十、四十一章分类七点爆破的五十六条负一曲线，证明反典范丰沛和无基点，构造分支于光滑四次曲线的二重覆盖，并由伙伴对计算二十八条双切线及 Geiser 对合的交数格作用。
+
+第四十二、四十三章以八点位置和亏格不等式证明度一反典范丰沛，再由 Riemann–Roch、互补对合实现二百四十条负一曲线；以 E8 型正定偶幺模正交补、根反射次数下降及传递性完整计算曲线交接。
+
+第四十四章用反典范RR消没与交数一解出唯一简单基点，爆破得到无可约纤维的有理椭圆曲面；第四十五章将截面类固定投影到E8正交格，以Riemann–Roch实现全部向量，并由一般纤维Picard限制证明Mordell–Weil加法和根截面交数。
+
+第四十六、四十七章允许九点铅笔爆破出现可约纤维，以带权交数平方和证明 Shioda–Tate 整数正合列，再由正交投影及链逆矩阵推导高度修正；Hesse 铅笔的四个三角纤维给出精确的九条挠截面。
+
+第四十八章以线丛粘合 Weierstrass 方程，从判别式消失阶及保底坐标的结点变换导出 A 型解消与完整 I_n 纤维循环；第四十九章追踪留数典范标架、相对对偶及 Euler 数，证明射影直线底的 Hodge 数、典范维数和半稳定 Shioda–Tate 秩上界。

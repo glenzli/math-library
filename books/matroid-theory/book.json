@@ -339,6 +339,46 @@
       "file": "65_unitary_gain_incidence_and_cycle_rooted_determinants.md"
     },
     {
+      "id": "additive-gain-graph-lift-matroids-rank-circuits",
+      "title": "第六十六章　加性增益图的提升拟阵：一行全局增益如何改变回路相依",
+      "file": "66_additive_gain_graph_lift_matroids_rank_circuits.md"
+    },
+    {
+      "id": "lift-matroid-unicycle-basis-determinants-and-energy",
+      "title": "第六十七章　提升拟阵的单环基行列式：加权计数与势差残差能量",
+      "file": "67_lift_matroid_unicycle_basis_determinants_and_energy.md"
+    },
+    {
+      "id": "complete-lift-matroids-coning-and-graphic-contraction",
+      "title": "第六十八章　完整提升拟阵与仿射增益方程：添加一个元素使提升与图收缩统一",
+      "file": "68_complete_lift_matroids_coning_and_graphic_contraction.md"
+    },
+    {
+      "id": "additive-gain-affine-arrangements-characteristic-region-counts",
+      "title": "第六十九章　加性增益仿射排列的特征多项式：平衡边集、有限域着色与实区域数",
+      "file": "69_additive_gain_affine_arrangements_characteristic_region_counts.md"
+    },
+    {
+      "id": "gain-arrangement-feasible-orientations-recession-strong-connectivity",
+      "title": "第七十章　增益排列的可行定向：从严格差分约束判断区域及相对有界性",
+      "file": "70_gain_arrangement_feasible_orientations_recession_strong_connectivity.md"
+    },
+    {
+      "id": "gain-contraction-bounded-beta-and-generic-forest-counts",
+      "title": "第七十一章　增益收缩与相对有界区域的 beta 数：一般位置增益怎样将计数变成森林计数",
+      "file": "71_gain_contraction_bounded_beta_and_generic_forest_counts.md"
+    },
+    {
+      "id": "graphical-shi-ish-path-partition-characteristic-equality",
+      "title": "第七十二章　图形 Shi 与 Ish 排列：为什么不同的增益方程有相同的特征多项式",
+      "file": "72_graphical_shi_ish_path_partition_characteristic_equality.md"
+    },
+    {
+      "id": "nested-ish-forbidden-sets-rook-factorizations",
+      "title": "第七十三章　嵌套 Ish 禁值集合与棋车因式：为什么一次选择可以拆成线性因子",
+      "file": "73_nested_ish_forbidden_sets_rook_factorizations.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

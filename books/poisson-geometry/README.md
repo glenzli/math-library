@@ -52,6 +52,9 @@
 40. [把所有旋转平均一遍，球面线性 Poisson 括号的上同调为什么变得很少](40_so3_poisson_cohomology_by_compact_group_averaging.md)
 41. [旋转不变的非线性 Poisson 括号能否实际化为线性，球面叶面积留下什么全局障碍](41_rotation_invariant_poisson_radial_maps_and_leaf_area.md)
 
+42. [线性流拖出的辛叶为何有时不能组成 Hausdorff 空间](42_semidirect_linear_poisson_orbits_and_leaf_spaces.md)
+43. [同一线性 Poisson 张量的多项式与光滑 Casimir 可以相差多远](43_linear_flow_casimir_polynomial_and_smooth_invariants.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -79,3 +82,5 @@
 第三十八章以 Heisenberg 多项式余链复形和显式原函数求各阶上同调、齐次维数；第三十九章计算零平面两层势的参数二阶 Jacobi 障碍、精确无障碍族与秩零集合的非线性化实例。
 
 第四十、四十一章以紧连通旋转群的显式平均同伦计算 SO(3) 线性泊松的多项式及光滑上同调环，并分类旋转不变括号、构造原点实际线性化及用球面叶面积判定径向环带的全局泊松同构。
+
+第四十二、四十三章把三维含二维交换理想的线性 Poisson 括号化为矩阵指数轨道，区分周期叶、非 Hausdorff 正则叶空间与秩零集；再用单项式权重、Jordan 算子和象限截断函数计算 Casimir，展示多项式、光滑不变量与叶空间可分离性的差异。

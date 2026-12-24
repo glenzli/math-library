@@ -474,6 +474,86 @@
       "title": "第九十二章 双样本 Wasserstein-1 的桥方向极限及矩渐近"
     },
     {
+      "id": "empirical-cdf-bootstrap-conditional-l1-bridge",
+      "file": "93_empirical_cdf_bootstrap_conditional_l1_bridge.md",
+      "title": "第九十三章 经验分布 Bootstrap 的条件 L¹ 桥极限"
+    },
+    {
+      "id": "wasserstein-directional-bootstrap-failure-and-valid-alternatives",
+      "file": "94_wasserstein_directional_bootstrap_failure_and_valid_alternatives.md",
+      "title": "第九十四章 Wasserstein-1 方向 Bootstrap 的失效判据与有效改良"
+    },
+    {
+      "id": "uniform-order-spacing-quantile-process-and-wp-bridge",
+      "file": "95_uniform_order_spacing_quantile_process_and_wp_bridge.md",
+      "title": "第九十五章 指数间隔、经验分位过程与平滑总体的 Wasserstein-p 桥极限"
+    },
+    {
+      "id": "empirical-wp-fixed-target-twosample-gaussian-delta",
+      "file": "96_empirical_wp_fixed_target_twosample_gaussian_delta.md",
+      "title": "第九十六章 固定目标与双样本的 Wasserstein-p 成本高斯极限"
+    },
+    {
+      "id": "bootstrap-quantile-process-uniform-composition",
+      "file": "97_bootstrap_quantile_process_uniform_composition.md",
+      "title": "第九十七章 经验分位过程的 Bootstrap 复合表示与条件桥极限"
+    },
+    {
+      "id": "empirical-wp-bootstrap-positive-and-zero-distance",
+      "file": "98_empirical_wp_bootstrap_positive_and_zero_distance.md",
+      "title": "第九十八章 一般 Wasserstein-p 的 Bootstrap 正距离与零距离分界"
+    },
+    {
+      "id": "1d-entropy-displacement-convexity-hwi-and-transport",
+      "file": "99_1d_entropy_displacement_convexity_hwi_and_transport.md",
+      "title": "第九十九章 一维运输中的熵位移凸性、HWI 与运输信息不等式"
+    },
+    {
+      "id": "1d-quantile-fokker-planck-evi-contraction",
+      "file": "100_1d_quantile_fokker_planck_evi_contraction.md",
+      "title": "第一百章 一维 Fokker–Planck 方程的分位梯度流与演化变分不等式"
+    },
+    {
+      "id": "entropy-variational-formula-lsc-and-displacement-extension",
+      "file": "101_entropy_variational_formula_lsc_and_displacement_extension.md",
+      "title": "第一百零一章 相对熵的变分表示、弱下半连续与位移凸性推广"
+    },
+    {
+      "id": "quantile-jko-minimization-discrete-evi-and-contraction",
+      "file": "102_quantile_jko_minimization_discrete_evi_and_contraction.md",
+      "title": "第一百零二章 分位 JKO 变分步、离散 EVI 与熵收敛"
+    },
+    {
+      "id": "jko-limit-evi",
+      "file": "103_jko_limit_evi.md",
+      "title": "第一百零三章 分位梯度流的连续极限、演化变分不等式与唯一性"
+    },
+    {
+      "id": "jko-weak-fokker-planck",
+      "file": "104_jko_weak_fokker_planck.md",
+      "title": "第一百零四章 JKO 最优性的一阶变分与反射扩散的弱形式"
+    },
+    {
+      "id": "reflecting-heat-kernel-images-cosine",
+      "file": "105_reflecting_heat_kernel_images_cosine.md",
+      "title": "第一百零五章 区间反射热核的镜像构造、余弦谱与概率半群"
+    },
+    {
+      "id": "reflecting-heat-entropy-fisher-spectral-decay",
+      "file": "106_reflecting_heat_entropy_fisher_spectral_decay.md",
+      "title": "第一百零六章 反射热流的熵耗散、Fisher 信息与谱衰减"
+    },
+    {
+      "id": "weighted-poincare-brascamp-lieb-neumann",
+      "file": "107_weighted_poincare_brascamp_lieb_neumann.md",
+      "title": "第一百零七章 加权 Neumann Poincaré、不等式的曲率证书与 Brascamp–Lieb 界"
+    },
+    {
+      "id": "weighted-reflecting-diffusion-resolvent-spectral",
+      "file": "108_weighted_reflecting_diffusion_resolvent_spectral.md",
+      "title": "第一百零八章 加权反射扩散的紧预解算子、谱半群与弱解唯一性"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

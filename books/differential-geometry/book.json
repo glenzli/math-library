@@ -219,6 +219,36 @@
       "title": "第四十一章　法方向多了以后，仅知道内在曲率为什么还不足以构造浸入"
     },
     {
+      "id": "warped-product-connections-and-sectional-curvature",
+      "file": "42_warped_product_connections_and_sectional_curvature.md",
+      "title": "第四十二章　把一族等距切片按不同尺度连接起来，径向和切向曲率为何读出不同的导数"
+    },
+    {
+      "id": "warped-einstein-equations-and-radial-analysis",
+      "file": "43_warped_einstein_equations_and_radial_analysis.md",
+      "title": "第四十三章　把 Ricci 方向收缩成一个尺度方程，为何 Einstein 条件不必等于常截面曲率"
+    },
+    {
+      "id": "gradient-ricci-soliton-identities-and-warped-equations",
+      "file": "44_gradient_ricci_soliton_identities_and_warped_equations.md",
+      "title": "第四十四章　如果 Ricci 曲率可以被一个势函数的 Hessian 抵消，度量就会怎样随流演化"
+    },
+    {
+      "id": "complete-rotational-steady-surface-solitons-and-cigar",
+      "file": "45_complete_rotational_steady_surface_solitons_and_cigar.md",
+      "title": "第四十五章　二维稳态 Ricci 孤子从一个光滑极点长出，为什么会变成平面或雪茄状曲面"
+    },
+    {
+      "id": "perelman-f-first-variation-and-conjugate-heat",
+      "file": "46_perelman_f_first_variation_and_conjugate_heat.md",
+      "title": "第四十六章　让热密度沿 Ricci 流反向演化，为什么曲率能量的变化只剩一个平方"
+    },
+    {
+      "id": "perelman-w-entropy-shrinker-equality-and-scaling",
+      "file": "47_perelman_w_entropy_shrinker_equality_and_scaling.md",
+      "title": "第四十七章　引入剩余时间与归一化热密度，为什么收缩孤子成为新的熵等号"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

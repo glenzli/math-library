@@ -56,6 +56,18 @@
 41. [一个复多项式的零集切开球面，为什么产生按各坐标权重旋转的 Reeb 流](41_brieskorn_links_weighted_contact_and_reeb_periods.md)
 42. [同一 Reeb 周期可以对应一片流形，怎样精确分辨正常返回与退化方向](42_brieskorn_reeb_fixed_sets_and_morse_bott_return.md)
 
+43. [一条辛返回路径绕过多少次恒等方向，怎样把交叉变成整数指数](43_regular_crossing_forms_and_conley_zehnder_index.md)
+44. [同一条椭球 Reeb 轨道为何能读出不同指数，怎样用全局标架固定比较](44_ellipsoid_contact_frames_and_iterated_reeb_indices.md)
+
+45. [椭球上只有两条基本 Reeb 轨道，为什么组成的轨道集已经生成全部偶数阶梯](45_ellipsoid_ech_index_and_action_lattice_order.md)
+46. [从椭球作用量的有序数列，怎样恢复辛体积并发现仅靠体积无法给出的嵌入障碍](46_ellipsoid_ech_capacities_lattice_asymptotic_obstructions.md)
+
+47. [把椭球换成双圆盘后，为什么容量从三角格点排序变成矩形格点的乘积约束](47_polydisk_ech_product_optimization_and_square_ball_comparison.md)
+48. [两个圆盘的面积比是有理还是无理，为什么决定容量次领先余量是否振荡](48_polydisk_capacity_rational_quantization_and_irrational_limit.md)
+
+49. [椭球与双圆盘之间的凸力矩区域，怎样统一成凸格路径的长度最小化](49_convex_toric_ech_lattice_paths_and_corner_removal.md)
+50. [高阶 ECH 容量为什么恢复面积，而最优格路径本身又会逼近力矩区域的形状](50_convex_toric_mixed_area_capacity_bounds_and_shape_limits.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -85,3 +97,11 @@
 第三十九章从接触 Hamilton 流推出喷流图的 Hamilton–Jacobi 方程、投影正则性与焦散；第四十章用阻尼二次模型求精确有效时间、焦散阈值与折扣 Hopf–Lax 半群，并验证缩放延拓的粘性解性质。
 
 第四十一章从加权复零集横截证明 Brieskorn 链的接触形式与显式 Reeb 流，计算坐标支撑的最短周期及两坐标圆分支；第四十二章精确分解固定集、线性返回与 Morse–Bott 清洁性，并计算多重覆盖的首次退化。
+
+第四十三章由辛路径交叉空间的对称形式计算正则交叉 Conley–Zehnder 指数、旋转与双曲路径；第四十四章从三球径向变换构造椭球全局接触平面标架，明确与局部坐标标架的迭代指数差及平均指数。
+
+第四十五章结合轴常标架 Chern/链接交数及 CZ 累加，证明椭球 ECH 分次与作用量格点计数；第四十六章以 U 映射、容量单调性和无理旋转均布计算椭球容量领先/次领先项及辛嵌入必要障碍。
+
+第四十七、四十八章以Hutchings双圆盘ECH公式为明确输入，求矩形乘积约束有限优化、正方容量闭式及球嵌入尖锐尺度；使用无理旋转统一有限网和有理预算同余格，分别严格计算次领先极限及振荡幅度。
+
+第四十九章以 Hutchings 原论文 Proposition 5.6 为明确输入，将凸 toric 容量化为支撑长度混合面积、逐格点削角及任意格点预算，从中恢复椭球与双圆盘公式；第五十章合并混合面积刚性、Pick 边界预算与内部格点近似，严格给出一般凸 toric 域有界容量误差和最优格多边形 Hausdorff 形状极限。

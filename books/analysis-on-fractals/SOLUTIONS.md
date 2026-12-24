@@ -1942,3 +1942,297 @@ $s\ge1$ 时，每个 $x>0$ 的内积分发散，故总能量无穷。它的实�
 **解 41.5。** 上一章已证明 $C+C=[0,2]$，所以对角投影为 $[0,\sqrt2]$，长度为 $\sqrt2$。截距零要求 $x+y=0$，只能得 $(0,0)$；截距 $\sqrt2$ 要求 $x+y=2$，只能得 $(1,1)$；两者维数均为零。截距 $1/\sqrt2$ 要求 $x+y=1$，由 $1-C=C$ 知切片是 $\{(x,1-x):x\in C\}$，放大 $\sqrt2$ 的相似像，维数 $\log2/\log3$，严格大于 $d-1=\log4/\log3-1$。此对角方向的投影概率由二次卷积放缩得到，是纯奇异测度，并不满足 (41.7) 要求的典型方向密度前提；也不能从投影长度推得每个截距的纤维维数。
 
 </div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**42.1 解。** 根全部三个候选边均关闭的概率为 $q_1=(2/3)^3=8/27$。均值 $m=3(1/3)=1$，方差 $\sigma^2=3(1/3)(2/3)=2/3$。临界情形由定理 42.1 知最终灭绝概率为 $1$。尽管每代 $\mathbb EZ_n=1$，几乎每个样本最终都有 $Z_n=0$。这正说明不能把非零均值当作实际存活概率。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**42.2 解。** $m=3/2>1$。由首层条件独立，灭绝方程为 $q=(1/4+3q/4)^2$；展开得 $9q^2-10q+1=0$，两根为 $1/9,1$。最小根给灭绝概率 $1/9$，存活概率 $8/9$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**42.3 解。** 此时 $m=2,\sigma^2=1$，由 (42.3) 得 $\operatorname{Var}W=1/(2\cdot1)=1/2$。平方尾误差为 $(1/2)2^{-3}=1/16$。因此三代归一计数的均方根误差为 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**42.4 解。** 因为 $W\ge0$ 且 $\mathbb EW=1$，
+
+$$
+ 1=\big(\mathbb E[W{\boldsymbol 1}_{W>0}]\big)^2
+ \le \mathbb EW^2\cdot\mathbb P(W>0).
+$$
+
+在 $b=2,p=3/4$ 时，$m=3/2,\ \sigma^2=3/8$，故 $\mathbb EW^2=1+(3/8)/[(3/2)(1/2)]=3/2$。下界为 $2/3$，而精确存活概率为 $8/9$；一般情况下该二阶矩界不是等号。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**42.5 解。** 这里假定仍处于上一节的超临界情形 $m>1$。第一层有 $b$ 个子节点，其各自子树独立。全树灭绝当且仅当这 $b$ 棵子树均灭绝，概率为 $q^b$。对 $n\ge1$，$Z_n=\sum_i Z_{n-1}^{(i)}$，故 $Z_n/m^{n-1}\to\sum_i W^{(i)}$ 几乎处处且在 $L^2$ 中。极限期望为 $b$，方差为 $b\sigma^2/[m(m-1)]$。若改用 $m^n$ 归一，上述和再除以 $m$，方差再除以 $m^2$。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**43.1 解。** $b=2,r=1/3,p=3/4$，故存活概率为 $8/9$（练习 42.2），$m=3/2$。中三分构造满足强分离，故存活时几乎处处 $\dim_H F=\log(3/2)/\log3$，并且两个盒维数也等于该数。这里的 $F$ 可理解为序列边界或它的 Cantor 编码像。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**43.2 解。** 深度 $n$ 有 $b^n$ 个候选柱，由 (43.3) 及 (42.3)，
+
+$$
+ \mathbb E\sum_{|w|=n}\nu(C_w)^2
+ =b^n m^{-2n}p^n\mathbb EW^2
+ =m^{-n}\left(1+\frac{\sigma^2}{m(m-1)}\right).
+$$
+
+实际质量为 $m^{-n}I_wW_w$，子树极限随未来分枝变化。在 $0<p<1,m>1$ 时，某个开放子树可以灭绝且质量为零，另一棵可存活且质量为正；平均分配给开放节点不能区分二者，也不满足实际的逐层质量递推。仅在确定全开放的情形 $p=1$ 及某些特殊抽样上两种方案才一致。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**43.3 解。** 写 $a=r^{-s}$。因 $a<m$，
+
+$$
+ \begin{aligned}
+ \mathbb EI_s(\nu)
+ &=\mathbb EW^2\left(1+(a-1)\sum_{n\ge1}a^{n-1}/m^n\right)\\
+ &=\mathbb EW^2\left(1+\frac{a-1}{m-a}\right)\\
+ &=\mathbb EW^2\frac{m-1}{m-a}.
+ \end{aligned}
+$$
+
+当 $s\uparrow s_*$，$a\uparrow m$，所以期望趋于无穷。这不表示在临界值以下任一个固定 $s$ 的实际能量无穷：式 (43.5) 已证明每个此类 $s$ 几乎处处有限。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**43.4 解。** $p=1$ 时所有指标为一，$m=3$，所有 $W_w=1$。故 $\nu(C_w)=3^{-n}$，是全 $3$ 元序列均匀乘积概率。$F=K$，定理 43.2 与 43.3 给 $\dim_H F=\underline{\dim}_B F=\overline{\dim}_B F=\log3/\log5$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**43.5 解。** 仅凭 $Y_n\le Z_n$，用 $\log Z_n/n\to\log m$ 可得上盒维数 $\overline{\dim}_B F\le s_*$，从而下盒维数也不超过它；却得不到同阶下界，因为目前开放的柱可能以后全部消失，只留下少数实际相交柱。式 (43.6) 给条件均值 $\theta Z_n$ 和条件方差 $\theta(1-\theta)Z_n$。在存活时 $Z_n/m^n\to W>0$，用分层事件 $Z_n\ge m^n/k$ 的 Chebyshev 可和界和 Borel–Cantelli，使 $Y_n/Z_n\to\theta>0$ 几乎处处。取对数后其差除以 $n$ 消失，故两种盒维数都等于 $s_*$。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**44.1 解。** 二叉超临界灭绝根 $q=((1-p)/p)^2=1/9$，故 $\theta=8/9$。孩子边开放且子树存活的概率 $p\theta=2/3$；由 (44.1)，$J=1$ 的概率为 $2(2/3)(1/3)/(8/9)=1/2$，$J=2$ 也为 $(2/3)^2/(8/9)=1/2$。平均骨架孩子数为 $3/2=bp$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**44.2 解。** 两层完全分叉需要二加四等于六条边开放，以及四个末端子树都存活，所以 $\pi_2^+=(3/4)^6(8/9)^4$。固定编号单通道每步一边开一边关，末端子树存活，故 $\pi_2^-=[(3/4)(1/4)]^2(8/9)=1/32$。两者均严格正，因此可在整树存活时利用引理 44.1。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**44.3 解。** 在给定第 $n$ 层过去信息后，各可达节点的未来边集合互不相交，所以同一世代的模式指标条件独立，从而得到二项方差估计。对于不同世代，某一子树可能包含另一子树，指标未必独立；但第一 Borel–Cantelli 引理只要求坏事件概率的和有限，不要求不同坏事件独立。若模式进一步包含末端子树是否具有无穷路径，这只依赖对应节点的未来边，仍在各同层互不相交的子树内，因而条件二项分布不变。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**44.4 解。** 分枝均值 $bp=2$ 超临界且 $p<1$。故存活时 Hausdorff、上盒、下盒维数均为 $\log2/\log5$。Assouad 维数为全三叉树的 $\log3/\log5$，下维数为零。全局维数小于最大局部维数，理由是任意固定长的极端完全分叉模式仍有正概率。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**44.5 解。** 在一个指定可达柱下即使条件于该柱有无穷后代，也有正概率只出现一条开放通道直到某固定深度，例如 $E_1^-$ 即有正概率。因此不能说该柱从自身开始对每个深度的全部后代都完全分叉；更不能把这种断言用于一个事先选定的固定点的前缀链。本章定理使用较弱但足够的结论：对任意固定 $k$，几乎必然存在某些深处节点满足 $E_k^+$，不要求所有 $k$ 共用同一个起点。由这些不同位置的大、小球覆盖对统一常数造成反例，从而依定义推出 Assouad 维数达到全树值。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1 解。** 共同保留概率 $P=(4/5)^3=64/125$，故 $2P=128/125>1$，存活概率正。非空时 Hausdorff 与上下盒维数为 $\log(128/125)/\log3$，正但很小。因 $P<1$，Assouad 维数仍为全树的 $\log2/\log3$（下维数为零）。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2 解。** 单份存活率分别为 $1-((1/3)/(2/3))^2=3/4$、$1-((1/10)/(9/10))^2=80/81$。共同保留概率 $P=3/5$，故共同存活率为 $1-((2/5)/(3/5))^2=5/9$。两份都存活的概率为 $(3/4)(80/81)=20/27$，共同存活事件蕴含此事件，所以条件概率为 $(5/9)/(20/27)=3/4$。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3 解。** 确定子树为三叉；与随机边保持概率 $1/2$ 相交后的均值为 $3/2>1$，故有正存活概率，非空维数为 $\log(3/2)/\log6$。原确定集维数 $\log3/\log6$、随机集非空维数 $\log(4\cdot1/2)/\log6=\log2/\log6$、全树维数 $\log4/\log6$，相加减后为 $\log(3\cdot2/4)/\log6=\log(3/2)/\log6$，与直接计算一致。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4 解。** 二叉时 $bp-1=\varepsilon$，显式存活率为 $1-((1-p)/p)^2=1-((1-\varepsilon)/(1+\varepsilon))^2=4\varepsilon/(1+\varepsilon)^2=4\varepsilon+O(\varepsilon^2)$。定理 (45.5) 的系数 $2b/(b-1)=4$，一致。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5 解。** 完全共享的两份开放指标逐边相同，即 $\xi_e^{(1)}=\xi_e^{(2)}=\xi_e$，而 $\xi_e^2=\xi_e$，所以共同边指标的开放概率仍为 $p$ 而不是 $p^2$。两份随机集合完全相同，交集就是其中任一份；当 $bp>1$ 时在非空事件上其 Hausdorff 及上下盒维数均为 $\log(bp)/\log(1/r)$，当 $bp\le1$ 时几乎必然为空。独立乘积余维规律所需的不同模型独立条件此时不成立。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1 解。** $m=bp=2$，故 $s=\log2/\log3$。$\mathbb EZ_n=m^n$，而密度总质量为 $W_n=Z_n/m^n$，所以期望一。该均值包括灭绝样本；在存活事件上极限质量正，(46.10) 得两维数均为 $\log2/\log3$。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2 解。** 首层两个新指标一开一关，$\epsilon_0/p-1=1/3$，$\epsilon_1/p-1=-1$。在 (46.3) 取 $n=0$，子端编号为零与一，故 $G_0(t)=\frac12(1/3-e^{-2\pi it})$，$\Delta_0(\xi)=\Phi(\xi/2)\frac12(1/3-e^{-\pi i\xi})$。在零频率 $\Delta_0(0)=-1/3$；首层只保留半区间、密度 $4/3$，所以总质量从一变为 $2/3$，差为负三分之一，核对一致。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3 解。** $B_0=4/3,b=2,M=2$，指数系数 $b L_M^2/(4 B_0^2 M)=9L_M^2/64$。取 $L_M=6$ 时该值 $324/64=81/16=5.0625>3\log2+2$（右侧约 $4.079$），故满足所需严格条件。网格点数的指数 $3\log b$ 已被超过，剩下至少二的指数给可和概率。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4 解。** 相邻项比为 $\sqrt{(j+2)/(j+1)}\,m^{-1/2}\to m^{-1/2}<1$，故比值判别法给收敛。对于 $n=N+j$，有
+$\sqrt{n+1}m^{-n/2}=\sqrt{N+j+1}\,m^{-N/2}m^{-j/2}\le\sqrt{N+1}m^{-N/2}\sqrt{j+1}m^{-j/2}$。求和后得到常数倍 $\sqrt{N+1}m^{-N/2}$，恰是 (46.9) 证明中高层尾项的统一界。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5 解。** 因 $s-t>0$，函数 $\sqrt{\log(2+r)}(1+r)^{-(s-t)/2}$ 在 $r\ge0$ 上有界（连续且无穷远趋零）。将 (46.9) 除以正总质量 $W$，再分离 $(1+|\xi|)^{-t/2}$，即可吸收剩余因子得到常数 $C_t$。若 $t=s$，剩余因子为 $\sqrt{\log(2+r)}$，无界，所以此方法不能给严格端点幂次的无对数统一常数。这不影响由指数的上确界定义的 Fourier 维数。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**47.1 解。** $m=3/2$，(47.3) 给 $\mathbb E W^2=1+(1/4)/(1/2)=3/2$，因 $\mathbb EW=1$ 可得方差 $1/2$。分枝子数的方差为 $2(3/4)(1/4)=3/8$，第 42 章给 $\operatorname{Var}W=(3/8)/((3/2)(1/2))=1/2$，完全一致。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**47.2 解。** 当 $\xi=b^N$，初始 $\Phi(b^N)=0$，且 $1\le k\le N$ 时 $\xi/b^k=b^{N-k}$ 为正整数，$\Phi$ 亦为零。剩余项代入 $k=N+j$ 得
+$\mathbb E|\widehat\mu(b^N)|^2=(1-p)m^{-N}\sum_{j\ge1}m^{-j}|\Phi(b^{-j})|^2$。
+在频率一时初始项 $\Phi(1)=0$，其余级数恰为这个和（含 $1-p$ 因子），故精确关系
+$\mathbb E|\widehat\mu(b^N)|^2=m^{-N}\mathbb E|\widehat\mu(1)|^2$。这是真正的期望尺度自相似关系，不断言逐样本有同样的等式。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**47.3 解。** $m=2$，$s=\log_4 2=1/2$，故 (47.6) 给 $\mathbb E I_{1/4}(\mu)<\infty$，$\mathbb E I_{1/2}(\mu)=\infty$。一个非负随机变量可能每次都有限、却有无限期望（例如满足 $\mathbb P(X=k)=1/[k(k+1)]$ 的正整数值变量），所以仅凭期望无限不能证明几乎处处无限。这里真正的逐样本临界无穷由定理 47.4 的覆盖计数另行证明。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**47.4 解。** 原子情形能量已无穷。非原子时 $\sum\rho_w^2\ge 1/(9m^n)$，对每层的核增量 $m^n-m^{n-1}$ 相乘得至少 $(1-m^{-1})/9$。连同零层的质量平方一，前 $N$ 层累计下界为 $1+N(1-m^{-1})/9$，随 $N\to\infty$ 发散。该下界仅使用覆盖数量与概率质量，不要求测度与构造的鞅测度相同。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**47.5 解。** 由假设，高频能量被积函数有上界 $C^2|\xi|^{-1}(\log|\xi|)^{-2}$，从三至无穷的积分经 $v=\log|\xi|$ 换元变为 $\int_{\log3}^\infty v^{-2}dv$，有限。低频处 Fourier 变换由总质量控制、$|\xi|^{s-1}$ 在零附近可积，故 (47.5) 给 $I_s(\rho)<\infty$。若该测度支撑在本模型非空样本的集合上，定理 47.4 对几乎所有存活样本则给 $I_s(\rho)=\infty$，矛盾。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**48.1 解。** 条件 $s+t\ge d+2\sigma$ 为 $1+6/5\ge2+2\sigma$，即 $2\sigma\le1/5$。故可直接保证最高 $H^{1/10}$；因为提供的是实际指数一的衰减与实际有限的 $I_{6/5}$，定理 48.1 包含等号，不需要再将 $1/10$ 降为严格较小的指数。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**48.2 解。** 对正长度需要 $0.37k>1$，最小正整数 $k=3$（$1.11>1$）；可选实际指数如 $s=0.35$，三重和的指数和仍为 $1.05$。对连续密度进而包含开区间，需要 $0.37k>2$，最小为六（$2.22>2$）；例如同样选择 $s=0.35$ 给 $6s=2.1$。这是在存活样本具有所述 Fourier 衰减时的充分保证，不说明较少重和不可能有正长度或内点。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**48.3 解。** $S=1/2+1/4+3/4+2/3=13/6$。条件 $S>1+2\sigma$ 等价于 $0\le\sigma<7/12$，可直接保证这个范围的 Sobolev 密度。$S>2$，故 Fourier 变换绝对可积，密度有连续代表。因此还得到非空开区间包含于四重和集；未证明 $H^{7/12}$ 端点，因为当前纯幂估计在那里只给临界对数积分。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**48.4 解。** 卷积仍为概率测度，其密度几乎处处支撑于紧和集 $A+B$，故 $1=\int_{A+B}h\le |A+B|^{1/2}\|h\|_2\le3|A+B|^{1/2}$。所以和集体积至少 $1/9$；这个结论并不要求其支撑内部已知含有开球。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**48.5 解。** 平方后极坐标的高频上界正比于 $\int_3^\infty r^{d-1}r^{-d}(\log r)^{-2\gamma}dr$。令 $u=\log r$，得到 $\int_{\log3}^\infty u^{-2\gamma}du$，当且仅当 $\gamma>1/2$ 收敛。此时低频由有限总质量控制，整体 Fourier 变换在 $L^2$，故有平方可积密度。纯幂端点 $\gamma=0$ 给发散的 $\int dr/r$；它是上界积分而不是下界，所以不能从发散直接断言该具体测度无 $L^2$ 密度。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**49.1 解。** 点态估计平方给 $|\widehat\mu(r\omega)|^2\le C^2(1+r)^{-6/5}$，故同一界适用于球面平均 $G(r)$。在二维高频判据积分被 $\int_1^\infty r^{1-12/5}dr=\int_1^\infty r^{-7/5}dr$ 控制，有限。低频由概率质量一控制，故 (49.5) 成立，该距离测度有 $L^2$ 密度并且距离集正长度。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**49.2 解。** 平方后与 $r^{2}$ 相乘，高频积分不超过 $C^2\int_3^\infty r^{-1}(\log r)^{-3/2}dr$。令 $v=\log r$，它变成 $C^2\int_{\log3}^\infty v^{-3/2}dv$，有限。若对数指数改为 $1/2$，上界积分为 $\int_{\log3}^\infty v^{-1}dv$，发散，故该估计无法保证判据成立；由于只是估计上界，也不能据此证明实际距离测度必无平方可积密度。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**49.3 解。** 代 $d=2$，$\Gamma(d/2)=1$，所以
+
+$$
+ \int_{\mathbb S^1}|\omega_1|^{-s_1}|\omega_2|^{-s_2}d\sigma
+ =\frac{\Gamma((1-s_1)/2)\Gamma((1-s_2)/2)}
+        {\pi\Gamma(1-(s_1+s_2)/2)} .
+$$
+
+当两个指数均趋零，分子趋 $\Gamma(1/2)^2=\pi$，分母趋 $\pi\Gamma(1)=\pi$，比值一，正是常值一在归一化圆周概率测度下的积分。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**49.4 解。** 三维阈值 $d/2=3/2$。取实际指数 $s_1=0.39,s_2=0.44,s_3=0.79$，分别严格小于三集维数，和为 $1.62>1.5$，且每个在 $(0,1)$ 内。于是当各存活样本的 Salem 衰减成立时，推论 49.2 给乘积距离测度的平方可积密度和距离集正长度。该距离测度将两个端点都按照乘积概率测度平均，而没有对任一个固定端点提供谱估计；不能将平均结论替换为所有钉住距离的结论。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**49.5 解。** $d=2$ 时未归一圆周面积 $\kappa=2\pi$，$D=2$，故 $\|g\|_2^2\le \kappa^2 D M=8\pi^2M$。距离测度质量一，$1=\int_{\mathcal D(E)}g\le|\mathcal D(E)|^{1/2}\|g\|_2$，于是 $|\mathcal D(E)|\ge 1/(8\pi^2M)>0$。这是在给定实际球面平方强度积分上界时的定量长度保证。
+
+</div>

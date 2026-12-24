@@ -55,6 +55,18 @@
 40. [四维自旋流形上的曲面自交为什么是偶数，基本群又怎样通过配边消去](40_spin_four_manifold_even_intersection_and_circle_surgery.md)
 41. [自旋四维流形的签名为什么必须按十六跳动，复超曲面怎样给出实例](41_spin_dirac_quaternionic_index_and_hypersurface_signature.md)
 
+42. [当自旋提升被模二类挡住时，一条复线丛怎样消去这个障碍](42_spin_c_lifts_determinant_lines_and_line_twists.md)
+43. [Spin^c 四维流形的行列式平方和签名怎样留下两个配边整数](43_spin_c_four_dimensional_index_and_bordism_numbers.md)
+
+44. [稳定复曲面有两项 Chern 数，为什么它们必须落在一个指数十二的整数格中](44_complex_bordism_degrees_two_four_chern_numbers_and_todd.md)
+45. [实六维的射影三维空间为什么还不够，Milnor 超曲面怎样补出全部 Chern 数的整数约束](45_complex_bordism_degree_six_milnor_basis_and_chern_lattice.md)
+
+46. [实八维的五项 Chern 数怎样精确识别复配边，为什么 Todd 数和 Newton 数还不够](46_complex_bordism_degree_eight_chern_lattice_and_todd.md)
+47. [实十维的最小 Newton 读数为什么是一，怎样用两个 Milnor 超曲面实现完整七维 Chern 格](47_complex_bordism_degree_ten_milnor_newton_and_chern_lattice.md)
+
+48. [为什么把 Chern 数换成一整列 Newton 乘积，就能逐层解出实十二维的配边整数坐标](48_complex_bordism_newton_partition_triangular_lattice_degree_twelve.md)
+49. [为什么射影七维空间的八倍 Newton 读数还不够，怎样构造实十四维的十五维整数格](49_complex_bordism_degree_fourteen_milnor_generator_and_lattice_index.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -78,3 +90,11 @@
 第三十八章利用分裂循环扩张的低阶同调谱序列推导不动子群除范数像的公式、完整自旋曲面配边和可交换环面代表；第三十九章计算二面体的半圈奇偶杯积读数及旋转阶取商时的坐标变换。
 
 第四十章由曲面法丛读出四维自旋的偶交格，并用可填盘法标架进行圈手术；第四十一章以半自旋表示四元数结构及经典指标公式得到十六签名整除，算出复超曲面和 K3 的整数配边分量。
+
+第四十二、四十三章以 Čech 符号消去判定 Spin^c 提升、线丛扭转及行列式二挠歧义，再从经典指标/签名公式计算四维指数、特征向量模八和两项配边特征数满射，明确不冒称完整分类。
+
+第四十四章以Milnor–Novikov整环为明示输入，建立实二维和四维稳定复配边基与Chern数精确同余/Todd和签名；第四十五章计算双线性Milnor超曲面补出六维整生成元，解出三项Chern数的整数格及Todd/Newton/顶Chern独立坐标。
+
+第四十六、四十七章继续利用明确的Milnor–Novikov输入，计算复四维和五维的五项/七项Chern数完整整数格，先以Newton数扣除最高生成元，再精确反解乘积坐标；从Todd特征级数推导对应属，并给出两个属整读数不充分的显式例子。
+
+第四十八、四十九章利用 Newton 幂和对直和的可加性与分拆编号分配证明一般特征数三角阵、整数实现及 Chern 格指数公式；具体给出复六、七维完整生成元 Newton 数据和十一/十五项整递推，构造最高数二的 Milnor 组合及最高读数、Todd 整性不足的候选反例。

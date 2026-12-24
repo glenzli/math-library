@@ -349,6 +349,26 @@
       "file": "67_koszul_trace_resolution_explicit_differentials.md"
     },
     {
+      "id": "trivial-massey-operations-and-golod-resolution-from-linearity",
+      "title": "第六十八章　从线性分解构造 Golod 自由分解：次数差使高阶 Massey 运算消失",
+      "file": "68_trivial_massey_operations_and_golod_resolution_from_linearity.md"
+    },
+    {
+      "id": "flag-face-rings-golod-chordal-and-induced-cycle-products",
+      "title": "第六十九章　旗复形面环的 Golod 判据：一条无弦圈为什么让 Koszul 乘积非零",
+      "file": "69_flag_face_rings_golod_chordal_and_induced_cycle_products.md"
+    },
+    {
+      "id": "chordal-elimination-degrees-and-closed-betti-formula",
+      "title": "第七十章　弦图消去次数的 Betti 闭公式：不枚举全部诱导子图也能求分解",
+      "file": "70_chordal_elimination_degrees_and_closed_betti_formula.md"
+    },
+    {
+      "id": "chordal-clique-trees-face-ring-fiber-products-and-series",
+      "title": "第七十一章　弦图的团树与面环纤维积：按最大团和分隔团合并级数",
+      "file": "71_chordal_clique_trees_face_ring_fiber_products_and_series.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

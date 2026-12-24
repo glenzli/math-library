@@ -41,6 +41,12 @@
 33. [两个交换算子为何给出恰好两倍长度的切空间](33_plane_hilbert_tangent_trace_duality_and_smoothness.md)
 34. [带框交换子方程如何精确记下平面点族](34_framed_commutator_equations_and_cyclic_hilbert_quotients.md)
 35. [矩阵的迹二形式如何穿过两点相撞](35_hilbert_scheme_algebraic_symplectic_reduction_and_local_forms.md)
+36. [第三十六章　平面点 Hilbert 概形的环面切特征与臂腿公式](36_hilbert_scheme_torus_tangent_character_and_arm_leg_formula.md)
+37. [第三十七章　一参数缩放的固定点、钩长权与切方向](37_hilbert_scheme_one_parameter_fixed_loci_and_hook_weights.md)
+38. [第三十八章　Hilbert–Chow 的迹坐标与原点纤维的曲线型开图](38_hilbert_chow_trace_moments_and_curvilinear_punctual_charts.md)
+39. [第三十九章　原点 Hilbert–Chow 纤维在单项式理想处的切秩](39_punctual_hilbert_fiber_tangent_rank_and_staircase_drops.md)
+40. [第四十章　固定幂零矩阵的中心化代数与幂零锥](40_nilpotent_matrix_centralizer_radical_and_nilpotent_cone.md)
+41. [第四十一章　原点 Hilbert–Chow 纤维的 Jordan 分层维数](41_punctual_hilbert_jordan_stratification_dimension_and_monomial_singularity.md)
 
 [习题解答](SOLUTIONS.md)
 

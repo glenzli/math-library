@@ -54,6 +54,18 @@
 41. [Alexander 多项式在单位圆上有重根时，签名究竟会怎样跳](41_hermitian_germ_diagonalization_and_multiple_signature_jumps.md)
 42. [分式链接配对在单位圆根附近的剩余式，为什么恰好读出签名跳跃](42_local_blanchfield_residue_forms_and_partial_signature_jumps.md)
 
+43. [在 Jones 多项式的一个特殊值处，为什么只剩棋盘图的生成树](43_tait_spanning_tree_bracket_specialization_and_determinant.md)
+44. [交替结的完整 Jones 多项式怎样读成平面 Tutte 多项式](44_alternating_tait_tutte_polynomial_and_planar_duality.md)
+
+45. [同一张抽象图在不同曲面上为何有不同的括号，边界圆数怎样记住亏格](45_orientable_ribbon_graphs_bollobas_riordan_and_brackets.md)
+46. [在高亏格带状图上只留一条边界，为什么生成树要让位给带把手的准树](46_ribbon_duality_quasi_trees_and_bracket_specialization.md)
+
+47. [弦的交错怎样算出盘带曲面的边界，为什么准树可以由一个整数行列式识别](47_chord_interlacement_intersection_form_and_boundary_nullity.md)
+48. [任意带状图的生成准树怎样由一棵树的边界转成弦图行列式](48_spanning_tree_switch_bouquets_and_quasi_tree_determinants.md)
+
+49. [一棵准树怎样变成另一棵准树，为什么总能先成对切换两条边](49_ribbon_quasi_tree_delta_matroids_and_principal_pivots.md)
+50. [给准树随机加权，为什么亏格分布竟然等价于若干独立的硬币](50_weighted_quasi_tree_determinantal_inclusion_and_size_laws.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -87,3 +99,11 @@
 第三十九章构造整 Laurent 商上的 Seifert 矩阵 Blanchfield 配对，证明完美性及扩增不变性；第四十章从半维相消块推导整多项式范数、Alexander 自正交子模与独立的签名障碍。
 
 第四十一、四十二章在单位圆根处用解析 Hermitian 合同消元区分消失阶与正负号，建立局部 Blanchfield 过滤剩余形式并精确恢复重根签名跳与根处读数偏差。
+
+第四十三、四十四章以球面棋盘带的边界圆数识别生成树，计算 Jones 特殊值的带号树行列式并以 skein 与 Conway/Alexander 核对，再从完整状态和推导交替图 Tutte 公式、删缩及平面对偶。
+
+第四十五章从定向带状图Euler边界数推导Bollobás–Riordan三变量状态和、括号代换与非自环删缩；第四十六章用几何对偶互补的共同边界分解亏格，从准树与互补准树得到特殊括号值的有符号亏格计数。
+
+第四十七、四十八章由定向花束的整数交叉同调格证明弦交错秩、边界零度及零一主子式；再用普通生成树的半边边界置换重标号，逐项证明一般定向带状图的多变量准树行列式及亏格、括号特殊值。
+
+第四十九章以主元输入输出交换证明全部主子式及零度的对称差公式，推出准树偶 delta 拟阵交换、任意准树重标号；第五十章建立加权切换包含核和正负相关反例，再用树边零块证明真正亏格多项式负实根分解及独立 Bernoulli 亏格分布。

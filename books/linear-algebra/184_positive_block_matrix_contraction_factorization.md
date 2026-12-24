@@ -1,0 +1,153 @@
+# 第一百八十四章　半正定块矩阵的收缩分解与秩
+
+在分块半正定矩阵中，对角块控制各自方向上的平方长度，非对角块表达两类方向之间的交叉项。第37章已经给出了带值域条件的广义 Schur 补判据；本章将这一判据改写为不依赖主块可逆性的收缩因子分解。这样不仅得到广义 Cauchy–Schwarz 不等式，也能通过归一化交叉块的奇异值描述整个块矩阵的秩。
+
+## 184.1 半正定块矩阵中的交叉项
+
+设 $A\in\mathbb C^{n\times n}$、$D\in\mathbb C^{m\times m}$ 均为 Hermitian 半正定矩阵，$X\in\mathbb C^{n\times m}$，并定义
+$$
+H=\begin{pmatrix}A&X\\X^*&D\end{pmatrix}.
+\tag{184.1}
+$$
+这里只讨论指定的两个主块，不交换二者的尺寸。若 $H\succeq0$，任意 $u\in\mathbb C^n$、$v\in\mathbb C^m$ 可给出从 $\mathbb C^2$ 到整体空间的矩阵 $(\alpha,\beta)^{\mathsf T}\mapsto(\alpha u,\beta v)^{\mathsf T}$，对 $H$ 作合同得到半正定的二阶矩阵
+$$
+\begin{pmatrix}
+u^*Au&u^*Xv\\
+v^*X^*u&v^*Dv
+\end{pmatrix}.
+$$
+因此其行列式非负，即
+$$
+|u^*Xv|^2\le (u^*Au)(v^*Dv).
+\tag{184.2}
+$$
+
+反过来，若 (184.2) 对所有 $u,v$ 都成立，则
+$$
+\begin{aligned}
+\binom uv^* H\binom uv
+&=u^*Au+v^*Dv+2\operatorname{Re}(u^*Xv)\\
+&\ge u^*Au+v^*Dv-2\sqrt{u^*Au}\sqrt{v^*Dv}\\
+&=(\sqrt{u^*Au}-\sqrt{v^*Dv})^2\ge0.
+\end{aligned}
+$$
+所以 $H\succeq0$。这就是块矩阵半正定性与交叉 Cauchy–Schwarz 界的等价描述。特别若 $u\in\ker A$，则 $u^*Xv=0$ 对所有 $v$ 成立，故 $\ker A\subseteq\ker X^*$、$\operatorname{im}X\subseteq\operatorname{im}A$。同样 $\ker D\subseteq\ker X$。这两项约束在对角块奇异时尤为重要。
+
+## 184.2 收缩因子与唯一的归一化交叉块
+
+记 $A^{+1/2}=(A^{1/2})^+$，并类似定义 $D^{+1/2}$。从谱分解可知
+$$
+P_A=A^{1/2}A^{+1/2}=A^{+1/2}A^{1/2},\qquad
+P_D=D^{1/2}D^{+1/2}
+$$
+分别是到 $\operatorname{im}A$ 与 $\operatorname{im}D$ 的正交投影。
+
+**定理184.1。** 对式 (184.1) 所给的矩阵，有
+$$
+H\succeq0\quad\Longleftrightarrow\quad
+X=A^{1/2}K D^{1/2}\text{ 对某 }\|K\|_2\le1\text{ 成立}.
+\tag{184.3}
+$$
+其中 $K$ 的尺寸为 $n\times m$。若存在此分解，则
+$$
+K_0=A^{+1/2} X D^{+1/2}
+\tag{184.4}
+$$
+也是收缩因子，且为唯一满足 $P_A K_0 P_D=K_0$ 的因子。
+
+**证明。** 若 $H\succeq0$，由上一节，$\operatorname{im}X\subseteq\operatorname{im}A$ 且 $X$ 消灭 $\ker D$。故 $X=P_A X P_D$，所以 $A^{1/2}K_0D^{1/2}=X$。对于任意 $a\in\mathbb C^n,b\in\mathbb C^m$，在 (184.2) 中代入 $u=A^{+1/2}a,v=D^{+1/2}b$，有
+$$
+|a^*K_0 b|^2\le(a^*P_A a)(b^*P_D b)\le\|a\|_2^2\|b\|_2^2.
+$$
+对固定 $b$，取 $a=K_0 b$（若该向量为零则结论已成立），可得 $\|K_0 b\|_2\le\|b\|_2$，故 $\|K_0\|_2\le1$。
+
+反之，若 $X=A^{1/2}K D^{1/2}$ 且 $K$ 为收缩，则
+$$
+|u^*Xv|
+\le\|A^{1/2}u\|_2\|K D^{1/2}v\|_2
+\le\sqrt{u^*Au}\sqrt{v^*Dv}.
+$$
+所以交叉界 (184.2) 成立，由上一节推出 $H\succeq0$。最后若某一因子 $K$ 还满足 $P_A K P_D=K$，在分解两侧各乘相应伪平方根，得到 $A^{+1/2}X D^{+1/2}=P_A K P_D=K$，即唯一性。$\square$
+
+例如 $A=D=I_n$ 时，这一定理说
+$$
+\begin{pmatrix}I_n&K\\K^*&I_n\end{pmatrix}\succeq0
+\quad\Longleftrightarrow\quad
+\|K\|_2\le1.
+$$
+也可直接由普通 Schur 补得到 $I_n-K^*K\succeq0$。定理184.1将它从单位主块推广到了任意半正定主块，并明确了奇异主块时要丢弃的核方向。
+
+## 184.3 秩由哪些奇异值达到1决定
+
+记 $r=\operatorname{rank}A$、$s=\operatorname{rank}D$，令 $H\succeq0$，并使用 (184.4) 的 $K_0$。其非零奇异值均至多1。设 $k$ 为其等于1的奇异值的个数，按重数计数。
+
+**定理184.2。** 有
+$$
+\operatorname{rank}H=r+s-k.
+\tag{184.5}
+$$
+当 $r=0$ 或 $s=0$ 时，$X=0$、$k=0$，公式仍成立。
+
+**证明。** 若某个主块为零，由 (184.2) 知 $X=0$，公式直接成立。否则按 $\operatorname{im}A\oplus\ker A$ 和 $\operatorname{im}D\oplus\ker D$ 选择正交基。$X=P_A X P_D$ 意味着与核方向相关的行、列全零；丢弃这些零块后，$H$ 的秩等于一个 $(r+s)$ 阶矩阵 $H_1$ 的秩。该矩阵的主块 $A_1,D_1$ 在各自值域中严格正定，其交叉块为 $A_1^{1/2} K_1 D_1^{1/2}$，其中 $K_1$ 是 $K_0$ 在两个值域上的限制。以 $\operatorname{diag}(A_1^{-1/2},D_1^{-1/2})$ 作可逆合同，得到
+$$
+J=\begin{pmatrix}I_r&K_1\\K_1^*&I_s\end{pmatrix}.
+$$
+合同保持秩。由普通 Schur 补的可逆消元，$J$ 与 $\operatorname{diag}(I_r,I_s-K_1^*K_1)$ 合同。故
+$$
+\operatorname{rank}J=r+s-\dim\ker(I_s-K_1^*K_1).
+$$
+$K_1^*K_1$ 的特征值是奇异值平方（包含必要的零值），因此该核的维数恰为奇异值1的重数。而 $K_0$ 在核方向上为零，其奇异值1与 $K_1$ 完全相同，于是得到 (184.5)。$\square$
+
+如果两个主块正定，则 $r=n,s=m$。在这种情况下，块矩阵严格正定当且仅当归一化因子满足 $\|K_0\|_2<1$。若某个奇异值达到1，恰失去一个独立方向；若主块本身奇异，则还需先计入它们的核，不能只看交叉因子的范数。
+
+## 184.4 交叉块的尺度估计
+
+由分解 (184.3) 及范数次乘性，
+$$
+\|X\|_2\le \sqrt{\|A\|_2\|D\|_2}.
+\tag{184.6}
+$$
+还可得到核范数（奇异值之和）估计
+$$
+\|X\|_*\le\sqrt{\operatorname{tr}A\operatorname{tr}D}.
+\tag{184.7}
+$$
+确实，由第170章的 Schatten Hölder 不等式，$\|UV\|_*\le\|U\|_F\|V\|_F$ 对可乘的矩形矩阵成立。取 $U=A^{1/2}$、$V=KD^{1/2}$，有
+$$
+\|U\|_F^2=\operatorname{tr}A,\qquad
+\|V\|_F^2=\operatorname{tr}(D^{1/2}K^*K D^{1/2})
+\le\operatorname{tr}D.
+$$
+最后一步使用 $K^*K\preceq I_m$ 以及半正定序下的迹单调性，因此推出 (184.7)。两界的形式很像标量 Cauchy–Schwarz，但分别控制交叉块的最大奇异值与所有奇异值之和。
+
+## 习题
+
+<div data-mb-exercise="ch184-ex01">
+
+**184.1** 令标量主块 $A=4,D=9$，交叉块 $X=z\in\mathbb C$。求块矩阵半正定及正定的充要条件，并写出归一化收缩因子。
+
+</div>
+
+<div data-mb-exercise="ch184-ex02">
+
+**184.2** 取 $A=\operatorname{diag}(1,0)$、$D=I_2$、$X=\operatorname{diag}(0,1)$。证明相应块矩阵不半正定，指出哪一个值域条件被破坏。
+
+</div>
+
+<div data-mb-exercise="ch184-ex03">
+
+**184.3** 令 $A=\operatorname{diag}(4,0)$、$D=\operatorname{diag}(9,1)$、$X=\operatorname{diag}(6,0)$。计算归一化因子，判定正半定性并求整个块矩阵的秩。
+
+</div>
+
+<div data-mb-exercise="ch184-ex04">
+
+**184.4** 取 $A=I_2,D=I_3$，$K$ 为 $2\times3$ 矩阵且奇异值为 $1,1/2$。令 $X=K$，求 $H$ 的秩及零空间维数，并说明改变第二奇异值为1时的结果。
+
+</div>
+
+<div data-mb-exercise="ch184-ex05">
+
+**184.5** 给定同阶 $A=D=\operatorname{diag}(2,1)$ 及 $X=A$，验证块矩阵半正定，确定其秩，并计算式 (184.6)、(184.7) 两边，判断是否取等。
+
+</div>

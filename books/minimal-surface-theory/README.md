@@ -57,6 +57,12 @@
 42. [欧氏极小图的通量转过九十度，为什么成为 Lorentz 极大图的高度梯度](42_minimal_maximal_graph_calabi_duality_and_periods.md)
 43. [同一份极小图的面积可以变成对偶最大化问题，边界通量也一并转换](43_calabi_graph_convex_duality_boundary_flux_and_linearization.md)
 
+44. [复子流形的面积为什么已经由闭二形式的幂给出下界](44_wirtinger_calibration_and_complex_submanifold_area.md)
+45. [Lagrange 图上二次形式为零，为什么另一个复体积相位还能校准面积](45_special_lagrangian_calibration_and_phase_equation.md)
+
+46. [二维特殊 Lagrange 图经过旋转，为什么非零相位的整域解只能是平面](46_special_lagrangian_lewy_rotation_and_plane_bernstein.md)
+47. [在平坦复环面上绕一圈，为什么特殊 Lagrange 图只允许仿射截面](47_special_lagrangian_flat_torus_sections_and_volume_gap.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -84,3 +90,7 @@
 第四十章从环境共形形算子及对数距离散度推导反演 Willmore 能量差、多重度下界与圆球等号刚性；第四十一章以亚纯端最高阶数的通量求反演量子化能量，区分光滑添点、分支与对数正则性障碍。
 
 第四十二章从极小图的旋转通量建立 Calabi 对偶、同一共形结构、曲率及整体周期障碍；第四十三章由凸共轭建立固定边界面积的强对偶证书、极大图自然边界条件与线性化椭圆通量对应。
+
+第四十四、四十五章以限制复结构的斜对称正规形证明 Wirtinger 校准及全纯子流形面积等号，继而用复体积行列式建立特殊 Lagrange 校准、梯度图相位方程、椭圆线性化与二维和三维分支条件。
+
+第四十六章从非零相位的分支正定性和半相位 Lewy 旋转建立整域调和图，证明二维 Bernstein 刚性；第四十七章分类平坦复环面上特殊 Lagrange 截面，用复体积积分得到面积差和周期势方向的精确二阶变分。

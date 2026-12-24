@@ -229,6 +229,26 @@
       "title": "第四十三章　同一份极小图的面积可以变成对偶最大化问题，边界通量也一并转换"
     },
     {
+      "id": "wirtinger-calibration-and-complex-submanifold-area",
+      "file": "44_wirtinger_calibration_and_complex_submanifold_area.md",
+      "title": "第四十四章　复子流形的面积为什么已经由闭二形式的幂给出下界"
+    },
+    {
+      "id": "special-lagrangian-calibration-and-phase-equation",
+      "file": "45_special_lagrangian_calibration_and_phase_equation.md",
+      "title": "第四十五章　Lagrange 图上二次形式为零，为什么另一个复体积相位还能校准面积"
+    },
+    {
+      "id": "special-lagrangian-lewy-rotation-and-plane-bernstein",
+      "file": "46_special_lagrangian_lewy_rotation_and_plane_bernstein.md",
+      "title": "第四十六章　二维特殊 Lagrange 图经过旋转，为什么非零相位的整域解只能是平面"
+    },
+    {
+      "id": "special-lagrangian-flat-torus-sections-and-volume-gap",
+      "file": "47_special_lagrangian_flat_torus_sections_and_volume_gap.md",
+      "title": "第四十七章　在平坦复环面上绕一圈，为什么特殊 Lagrange 图只允许仿射截面"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -2034,3 +2034,310 @@ $$
 **解 43.5。** 共形微分同胚的 $K=1$，于是最优下界 (43.5) 和 (43.3) 迫使 $|\sigma-\tau|=0$。另由共形不变性，保持标记的 $f$ 对每个斜率保留极值长度，特别 $(1,0),(0,1),(1,1)$ 的三个读数完全相同；上一章的重建公式于是给 $\tau=\sigma$。取消标记后，$f$ 可以将这些曲线分别送到别的本原斜率，故不能再比较同名读数；例如 $\tau=i,\sigma=i+1$ 对应同一格、未标记共形映射可为恒等，而同名基方向已被改变。
 
 </div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**解 44.1。** $f'=\sec^2 z$，故 $P_f=2\tan z$。于是 $P_f'-P_f^2/2=2\sec^2z-2\tan^2z=2$。方程为 $y''+y=0$，可取 $y_1=\sin z,y_2=\cos z$，Wronskian 为一，二解比值恰为 $\tan z$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**解 44.2。** $\{g,w\}=-1/2$；$f'=2z,P_f=1/z$，故 $\{f,z\}=-3/(2z^2)$。代 (44.2) 得
+
+$$
+\{e^{z^2},z\}=-2z^2-\frac{3}{2z^2}.
+$$
+
+计算只在 $z\ne0$ 使用，因为复合在零点的导数为零，不能当作局部射影坐标。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**解 44.3。** 对 $f=z^3$，$P_f=2/z$，故 $\{f,z\}=-4/z^2$；对 $g=z^{-3}$，$P_g=-4/z$，故 $\{g,z\}=4/z^2-8/z^2=-4/z^2$。二者相同也可由 $g=(w\mapsto1/w)\circ f$ 及 Möbius 后合成不变性直接解释。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**解 44.4。** 方程 $y''-4y=0$，基本解 $e^{2z},e^{-2z}$，比值 $e^{4z}$，由 (44.1) $P_f=4$，Schwarzian 为 $-8$。若分子换为 $e^{2z}+e^{-2z}$，比值变成 $e^{4z}+1$，这是原比值后合成 Möbius 平移，所以 Schwarzian 完全不变。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**解 44.5。** 由 (44.5)，$\{z^{1/3},z\}=(1-1/9)/(2z^2)=4/(9z^2)$。绕原点一次使函数乘 $e^{2\pi i/3}$，它是一个非恒等的三阶 Möbius 变换。对 $\log z$，绕一圈使函数加 $2\pi i$，这是无限阶的非平凡平移；两者甚至固定点数也不同：前者固定零与无穷远，后者只固定无穷远。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**解 45.1。** $w'=2z$ 且 $\{w,z\}=-3/(2z^2)$。由 $0=S_w(z^2)4z^2-3/(2z^2)$ 得 $S_w(w)=3/(8w^2)$。若射影连接是普通二次微分，从 $S_z=0$ 就应推出 $S_w=0$；这里非零项恰来自附加的 Schwarzian 链式项。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**解 45.2。** 对 $g\ge2$，$h^0(K^{-1})=0$，Riemann–Roch 给 $h^0(K^{\otimes2})=3g-3$；三种亏格依次为三、六、九。定理 45.1 中选择 $\mathscr P_0$ 只是在仿射空间中选一个参考原点：每个结构已有且仅有一个相对该参考的二次微分坐标，基准自身不是新增独立维数。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**解 45.3。** 取 $a=2\pi i$，满足 $a^2=-4\pi^2=-2c$。发展映射 $e^{2\pi i z}$。周期一对应乘 $e^{2\pi i}=1$，是恒等变换；周期 $i$ 对应乘 $e^{-2\pi}$。因为周期一是非零甲板变换而 holonomy 为恒等，此表示不忠实。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**解 45.4。** 原 holonomy 为 $M_\lambda(w)=w+\lambda$，且 $N^{-1}=N$。新 holonomy 为 $N M_\lambda N^{-1}(w)=1/(1/w+\lambda)=w/(1+\lambda w)$，作为射影变换延至无穷远。直接由新的发展映射 $1/z$ 验算 $1/(z+\lambda)=(1/z)/(1+\lambda/z)$，与之相同。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**解 45.5。** 基准连接为零；由 (44.5)，取 $\alpha=1/2$ 得 $(1-\alpha^2)/(2z^2)=3/(8z^2)$，故局部发展映射 $\sqrt z$，正向绕行一圈将其乘负一。这在非零点局部导数非零，因而穿孔域结构无分歧。若可按无分歧射影结构定义填回原点，连接在普通坐标 $z$ 中应于原点全纯；实际有非零二阶极点，且绕原点的局部 holonomy 非恒等，均排除这样的延拓。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1 解。** $3/8=(1-\theta^2)/2$ 给 $\theta^2=1/4$，选 $\theta=1/2$。指数为 $3/4,1/4$。可取 $y_+=z^{3/4},y_-=z^{1/4}$，比值 $F=z^{1/2}$。一次正向绕行乘 $e^{2\pi i(1/2)}=-1$，故射影 holonomy 为 $F\mapsto-F$。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2 解。** 此时 $\theta=0$，双指数为 $1/2$。取 $y_+=z^{1/2}$，降阶积分 $y_+^{-2}=1/z$ 给 $y_-=z^{1/2}\log z$。比值 $F=\log z$，其绕行平移 $F\mapsto F+2\pi i$。两解 Wronskian 非零，故确是独立基本解；对数项系数恰为 $b_0=1$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3 解。** 双极点系数 $-3/2=(1-m^2)/2$ 给 $m=2$，$B=2$。表观条件由 (46.8) 为 $B^2+2C=0$，即 $C=-2$。若 $C=0$，则 $b_2=4/16=1/4$，在发展坐标 $F=y_-/y_+$ 中一次正绕行平移 $2\pi i b_2=\pi i/2$。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4 解。** 指数为 $5/2,-3/2$，纯幂解 $z^{5/2},z^{-3/2}$ 的绕行乘子均为 $-1$，故线性 monodromy 是 $-I$。比值 $z^4$ 的一次绕行乘子为一，射影 holonomy 恒等，填回点的局部映射次数四、分歧阶三。线性单值与射影单值不同。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5 解。** 一次乘子 $e^{4\pi i/3}$，二次 $e^{8\pi i/3}=e^{2\pi i/3}$，三次 $e^{4\pi i}=1$。发展映射由 (46.4) 为 $F(z)=z^{2/3}h_+(z)/h_-(z)$，经 $z=w^3$ 拉回后成为 $w^2h_+(w^3)/h_-(w^3)$，正规因子在零点非零。因此在覆盖的填回点是局部映射次数二（分歧阶一）的全纯单值映射。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**47.1 解。** 只有一个有限点时 $q=A/z^2+B/z$，由 $\sum B_i=0$ 得 $B=0$。变换 $w=1/z$，有 $q_\infty(w)=w^{-4}A w^2=A/w^2$，故无穷远双极点系数同为 $A$，其指数差满足 $\theta_\infty^2=1-2A$，与零点的指数差仅可能差一个符号。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**47.2 解。** $H=1/2+3/2-3/8=13/8$，由 (47.5)
+
+$$
+ q=-\frac{3}{2z^2}+\frac{3}{8(z-1)^2}+\frac{13}{8z(z-1)}.
+$$
+
+原点的指数差是二，局部 $B=-13/8$，正规项 $C=3/8-13/8=-5/4$。所以 $B^2+2C=169/64-5/2=9/64\ne0$，原点不是表观奇点。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**47.3 解。** $H=0$，由 (47.6) $B_2=b,\ B_1=-2b,\ B_0=b$，于是
+
+$$
+ q(z)=\frac{2b}{z(z-1)(z-2)}.
+$$
+
+当 $z\to\infty$，$q(z)=2b z^{-3}+O(z^{-4})$，故 $q_\infty(w)=2b/w+O(1)$。若 $b\ne0$，无穷远有简单极点；若 $b=0$，则连接系数恒零。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**47.4 解。** 有四个有限点，两个独立线性条件，故仿射空间维数二。齐次条件是 $\sum B_i=0$ 及 $B_2+2B_3+3B_4=0$。两个线性独立方向可取 $(1,-2,1,0)$ 和 $(2,-3,0,1)$，两者均满足两个等式，并且分别在第三、四坐标具有唯一非零自由系数，故张成齐次核。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**47.5 解。** $H=3/2$，$t=2$，故 $B_0=-3/2+b,\ B_1=3/2-2b,\ B_t=b$。正规项
+$C=A_1-B_1+A_t/4-B_t/2=-3/2+(3/2)b$。表观条件为
+
+$$
+ B_0^2+2C=(b-3/2)^2-3+3b=b^2-3/4=0.
+$$
+
+故 $b=\pm\sqrt3/2$。此时只保证原点为表观奇点，其余指定点是否单值仍需分别核对。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**48.1 解。** $c=1-1/2=1/2$，由 $1-\theta_0-\theta_1=0$ 得 $a=1/6,b=-1/6$，所以 $d=1/2$。因 $a+b+1=1,ab=-1/36$，方程为
+$z(1-z)y''+(1/2-z)y'+y/36=0$。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**48.2 解。** 首两系数为 $u_1=ab/c$、$u_2=a(a+1)b(b+1)/(2c(c+1))$。参数 $(1,1,2)$ 时通项系数为 $(n!)^2/((n+1)!n!)=1/(n+1)$。故 $F(1,1;2;z)=\sum_{n\ge0}z^n/(n+1)=-\log(1-z)/z$，$z=0$ 处按解析延拓取值一；恒等式来自对几何级数积分并除以 $z$。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**48.3 解。** 有 $c>b>0$，$d=c-a-b=1/2>0$，所以 (48.9) 及 Gauss 极限都可直接使用。式 (48.10) 给
+$\Gamma(3/2)\Gamma(1/2)/(\Gamma(1)\Gamma(1))=(\sqrt{\pi}/2)\sqrt\pi=\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**48.4 解。** $d=2/3-1/5=7/15$，$c,d$ 均非整数。$a=0$ 使幂级数在恒定项后终止，故 $U_0\equiv1$，且 $U_1=F(0,b;1-d;1-z)\equiv1$。(48.13) 中 $A=\Gamma(c)\Gamma(d)/(\Gamma(c)\Gamma(d))=1$；$B$ 含倒数 Gamma 值 $1/\Gamma(0)=0$，故 $B=0$。因此同一解析解恰在两个局部基中都为第一支。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**48.5 解。** 两参数均非整数，公式 (48.14) 给 $\Delta=(3/4-1)/(1/6)=-(1/4)6=-3/2$。推导仅比较两个正则解基的 Wronskian 常数，不依赖其他参数的具体取值（$a+b=c-d$ 固定即可）；其非零已证明连接矩阵可逆，即便某些单独 Gamma 系数由于倒数 Gamma 为零而消失。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**49.1 解。** $d=1/6$，所以 $D_0=\operatorname{diag}(1,e^{\pi i/2})=\operatorname{diag}(1,i)$，$D_1=\operatorname{diag}(1,e^{\pi i/3})$。$a=1/4,b=1/3,c-a=1/2,c-b=5/12$ 均非整数，故由定理 49.1 不可约。四数都在 $(0,1)$，四个正弦为正，$\Xi>0$，故不变型符号为 $(1,1)$。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**49.2 解。** $c=3/4\notin\mathbb Z$，$d=3/4-1-1/6=-5/12\notin\mathbb Z$，但 $a=1$ 为整数，故可约。由 (48.13) $C$ 的分母含 $\Gamma(1-a)=\Gamma(0)$，即 $C=0$；其余三项的全部分母参数均不是非正整数，故仍非零。于是 $V_0=D V_1$，共同不变直线是 $\mathbb C V_0=\mathbb C V_1$。这不是说另一对特征线也相同。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**49.3 解。** $d=1/2$，$c-a=1/3,c-b=2/3$。四个正弦分别为 $1/2,-1/2,\sqrt3/2,\sqrt3/2$，故 $\Xi=-3/16<0$，且各参数满足不可约判据，所以不变型正定。两个有限点的指数差都为 $1/2$，各自的局部特征值之比为 $-1$，对应射影绕行均为二阶。它们各自阶二并不单凭这里的型判据就决定整个群是否有限。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**49.4 解。** $\Delta=4-6=-2$，$P=\begin{pmatrix}1&3\\2&4\end{pmatrix}$，所以 $H_1=\operatorname{diag}(8,-3)$，$H_0=\operatorname{diag}(-4,24)$。直接计算
+$P^T\operatorname{diag}(8,-3)P=\begin{pmatrix}8-12&24-24\\24-24&72-48\end{pmatrix}=\operatorname{diag}(-4,24)$，符号均为 $(1,1)$。若对应的两个对角作用各有不同模一特征值，这就是它们在换基后的共同不变型。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**49.5 解。** 四角都严格在零与 $\pi$ 之间，正弦均为正，故 $\Xi>0$，由定理 49.3 得不定符号。每个生成元在各自特征基内当然保持正定对角型，但同一个型要同时在两组特征基里为对角，必须满足 $AC h_1+BD h_2=0$。由 $ABCD>0$ 可知 $AC$、$BD$ 同号，因此非零解的两个对角项必异号，无法同时为正。这是共同保持条件的障碍，而不是单独某个生成矩阵的谱值不在单位圆上。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+**50.1 解。** 三角形三个角都是 $\pi/3$，故三边等长。$F(0)=0$，$F(1)=B(1/3,1/3)>0$，且从零指向第三顶点的方向为 $\pi\alpha=\pi/3$，所以 $F(\infty)/F(1)=e^{i\pi/3}=1/2+i\sqrt3/2$。符号正虚部由上半平面的分支选择确定。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+**50.2 解。** 直角在 $F(0)$，$F(1)$ 与 $F(\infty)$ 均为 $\pi/4$。式 (50.5) 给 $L_{1\infty}/L_{01}=\sin(\pi/2)/\sin(\pi/4)=\sqrt2$，由另一对边的同样公式得 $L_{\infty0}/L_{01}=\sin(\pi/4)/\sin(\pi/4)=1$。因此 $L_{1\infty}$ 是斜边，另两边为等长直角边。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+**50.3 解。** $F''/F'=-1/(2z)-2/(3(z-1))$。导数为 $1/(2z^2)+2/(3(z-1)^2)$，平方的一半为 $1/(8z^2)+2/(9(z-1)^2)+1/(3z(z-1))$。相减得
+
+$$
+ \{F,z\}=\frac{3}{8z^2}+\frac{4}{9(z-1)^2}
+              -\frac{1}{3z(z-1)} .
+$$
+
+在无穷远的 $z^{-2}$ 系数为 $3/8+4/9-1/3=35/72$，即 $(1-(1/6)^2)/2$，核对第三个角。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+**50.4 解。** 由二项式 $(1-z)^{\beta-1}=1+(1-\beta)z+(1-\beta)(2-\beta)z^2/2+\cdots$ 逐项积分，
+
+$$
+ F(z)=z^\alpha\left[\frac1\alpha+
+ \frac{1-\beta}{\alpha+1}z+
+ \frac{(1-\beta)(2-\beta)}{2(\alpha+2)}z^2+O(z^3)\right].
+$$
+
+这与 (50.7) 的 Pochhammer 系数一致。上半平面靠零点采用 $\arg z\in(0,\pi)$，故正实轴的 $z^\alpha$ 为正、负实轴一侧相位为 $e^{i\pi\alpha}$，从而确定了两边的夹角及射影绕行；改变分支会给整体积分一个相位因子，并不能随意将其视为同一标记的三角形坐标。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+**50.5 解。** 令 $\omega=e^{2\pi i/3}$。围绕零点的作用 $R_0(w)=\omega w$；围绕一点的作用 $R_1(w)=1+\omega(w-1)=\omega w+1-\omega$。因此 $R_0R_1(w)=\omega^2w+\omega(1-\omega)$、$R_1R_0(w)=\omega^2w+1-\omega$，其常数差为 $(\omega-1)(1-\omega)\ne0$，故不交换。$R_0$ 唯一有限不动点为零，$R_1$ 为一，因此没有共同有限不动点；二者为仿射映射，共同固定 Riemann 球上的无穷远，正体现可约射影作用。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1 解。** $\alpha+\beta+\gamma=41/42<1$，代 (51.6) 得 $c=1/2$，$a=(1-1/2-1/3+1/7)/2=13/84$，$b=(1-1/2-1/3-1/7)/2=1/84$。$c-a=29/84,c-b=41/84$，四数皆严格在零与一之间，故定理 49.3 的四正弦积为正，对应共同不变 Hermitian 型符号 $(1,1)$（不定而非正定）。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2 解。** 由 $h=za(z)$、$a(0)=c_0,a'(0)=c_1$，有 $h'/h=z^{-1}+c_1/c_0+O(z)$。链式法则给
+
+$$
+ \{F,z\}=\frac{1-\theta^2}{2}(h'/h)^2+\{h,z\}
+ =\frac{1-\theta^2}{2z^2}
+    +\frac{(1-\theta^2)c_1}{c_0z}+O(1).
+$$
+
+因为 $h'$ 在零点非零，$\{h,z\}$ 无极点。可见角指数决定二阶主项，但一阶极点系数还需局部映射的下一项；三点几何中由全局有理连接约束一并确定。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3 解。** 角指数之和 $1/2+1/4+1/5=19/20$。曲率负一的三角形面积为 $\pi/20$，定向基本域面积为 $\pi/10$。给定指标四十的无挠子群，则覆盖曲面面积为 $4\pi$，由 $4\pi(g-1)=4\pi$ 得 $g=2$。同样 (51.8) 给 $2g-2=40/20=2$。这是在子群存在的假定下得到结论。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4 解。** 三角均正且和 $\sqrt2/4+1/2<1$，因为 $\sqrt2<2$。零点绕行旋转角 $2\pi\alpha=\pi\sqrt2/2$，为整周角的无理倍数，其正整数次幂有非平凡元素任意接近恒等（可由狄利克雷盒子原则逼近整数倍，或者无理圆旋转的稠密性）。因此这个单值群含有非离散循环子群，自身也不离散。存在共形双曲三角形不意味着其所有解析续接服从离散镶嵌。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5 解。** (51.8) 给 $2g-2=168/42=4$，故 $g=3$。三处圆锥点阶数为二、三、七，原像数分别 $168/2=84$、$168/3=56$、$168/7=24$。总分歧贡献为 $84(2-1)+56(3-1)+24(7-1)=340$。Riemann–Hurwitz 得 $2g-2=-2\cdot168+340=4$，一致。这些数值只是给定无挠子群指数的必要结果；还需另证其存在，若要获得阶 $168$ 的自同构群作用还须子群正规。
+
+</div>

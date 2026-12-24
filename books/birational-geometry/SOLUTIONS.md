@@ -1864,3 +1864,275 @@ $$
 **解 41.5。** $D'^2=64-7\cdot9=1$，$A\cdot D'=3\cdot8-7\cdot3=3$。$T_i$ 的七个重数之和为八，因此 $D'\cdot T_i=8\cdot3-3\cdot8=0$。实际 $D'=(\beta\circ\iota)^*H_{\rm old}$，和一条非压缩曲线的交数必为像次数乘映射次数且严格正。于是 $T_i$ 被 $\beta\circ\iota$ 压成一点；这也直接来自 $\iota$ 将它交换为 $E_i$，后者由 $\beta$ 压缩为原 $p_i$。
 
 </div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 假设反典范交数非正，记 $s=\sum_i m_i\ge3d$。Cauchy–Schwarz 与严格变换算术亏格非负给 $s^2/8-s\le d^2-3d+2$。因左侧在 $s\ge9$ 上严格递增，所以 $9d^2/8-3d\le d^2-3d+2$，即 $d^2\le16$。若 $d=4$，两边恰相等，故必须 $s=12$ 且八个重数全部等于 $12/8=3/2$，违反整数性。若允许题设不可约三次曲线，指定点总重数至少九，故严格变换与 $A$ 的交数至多为零，违背丰沛性；亏格公式实际上迫使一处二重、其余一次，交数恰零。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** $D^2=16-3\cdot4-5=-1$，$A\cdot D=12-6-5=1$。因此 $\chi(\mathcal O_X(D))=1$。$A\cdot(K_X-D)=-2$，丰沛性给 $h^0(K_X-D)=0$，Serre 对偶给 $h^2(D)=0$，故 $h^0(D)\ge1$。有效代表因与 $A$ 交数为一而必为不可约且重数一。由伴随公式 $p_a=0$，是光滑有理曲线。若存在两个不同代表，彼此交数为负一，不可能，故严格变换及其平面像均唯一。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** $L_{12}^\star=5H-E_1-E_2-2\sum_{i=3}^8 E_i$。二者交数 $5-1-1=3$。类 $V$ 为二次型负一曲线，与 $L_{12}$ 的交数为 $2-1=1$；由 $L_{12}+L_{12}^\star=2A$，另一交数为 $2A\cdot V-1=1$。这给非伙伴曲线与该伙伴对均相交一次的例子。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** $d=3$ 时普通和八、平方和十，故 $\sum_i m_i(m_i-1)=2$，恰一重数二、其余零或一；普通和再要求六个一、一个零。对于题定类，互补把原重数 $m_i$ 变成 $2-m_i$，即互换二重下标一与零重下标八，故互补类为 $3H-2E_8-\sum_{i=2}^7 E_i$。每个有序的二重、零重指标给一条曲线，共 $8\cdot7=56$，交换二者得到对合的另一个成员，因此这一次数型内部有 $28$ 对。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** $E_2^\star=2A-E_2$，故 $E_1\cdot E_2^\star=2A\cdot E_1-E_1\cdot E_2=2$。而 $(2A-E_1)\cdot(2A-E_2)=4-2-2=0$，所以两条互补例外类所对应的六次严格变换反而不交。交数是所有局部交重数之和；交数二例如可以来自两个横截点，也可能来自同一个更高局部交数的点。仅凭这样的整数总量不能断言每个局部交点均横截。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** 减去 $2\beta$ 得 $E_1+E_2+E_3-E_4-E_5-E_6$。依次对八个例外系数作累计，得到差向量系数为 $(1,2,3,2,1,0,0)$，故 $r=2\beta+\alpha_1+2\alpha_2+3\alpha_3+2\alpha_4+\alpha_5$。原坐标中 $A\cdot r=6-6=0$、$r^2=4-6=-2$，因此正定平方长度为二。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** $C\cdot\beta=3-2-1-1=-1$，故 $s_\beta(C)=C-\beta=2H-E_1-E_4-E_5-E_6-E_7$，恰为过五点的二次型负一曲线。其自交 $4-5=-1$、反典范交数 $6-5=1$，次数由三下降到二。无需构造额外的高次平面映射。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** $E_1\cdot D=0$，由 (43.7) 得两根内积一，二者平方长度同为二，夹角余弦为 $1/2$，故夹角 $\pi/3$。互补根为 $-r_D$，因此内积变为负一，夹角变为 $2\pi/3$；这也对应 $E_1\cdot D^\star=2$。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 反射传递性和交数表说明每个顶点恰有 $56$ 个不交邻居，故这是 $240$ 顶点的 $56$ 正则图，总边数 $240\cdot56/2=6720$。由 (43.7)，根的正交恰对应两曲线交数一，所以每根有 $126$ 个与它正交的不同根。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** $r_{E_1}=E_1-A$、$A+r_{E_2}=E_2$，有 $E_2\cdot(E_1-A)=-1$，故反射给 $E_2-(E_1-A)=A+E_2-E_1=3H-2E_1-\sum_{i=3}^8E_i$，为指定一点二重、指定另一点未经过的三次型。根反射是交数格上的整数等距并固定反典范类，由定理 42.2 保证其像是实际存在的曲线类；但交数等距只给数值关系，不确保八点配置、曲线具体交点等几何信息都被同一曲面自同构保持，所以不能从该计算推出实际自同构。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**44.1 解。** $2A=K_X+3A$，由 Kodaira 消没 $h^i(2A)=0\ (i>0)$。Riemann–Roch 给
+$\chi(2A)=1+(2A)\cdot(3A)/2=4$。因此 $h^0(2A)=4$，$|2A|$ 为射影三维，而 $h^0(A)=2$，$|A|$ 为射影一维。这个维数计算本身没有声称 $|2A|$ 的基点自由性或其像的形状。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**44.2 解。** 两成员为不同整曲线，交数由局部交数相加，整体为 $A^2=1$，故仅有一个交点且局部交数为一。在光滑曲面局部环，两个定义函数生成的商长度一，理想恰为极大理想；它们在极大理想模平方中生成二维余切空间，因而一次项线性独立。若有奇异或相切，二者一次项将不独立，与此矛盾。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**44.3 解。** 利用 $\pi^*A\cdot O=0$，$(\pi^*A)^2=1$，$O^2=-1$，得 $F^2=1-1=0,\ F\cdot O=0-(-1)=1$，$O^2=-1$。又 $K_Y=-F$，故 $K_Y\cdot F=0,\ K_Y\cdot O=-1$。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**44.4 解。** 竖直不可约曲线被 $f$ 映射为某点，因此包含于该点纤维。因所有纤维不可约约化，这条曲线恰为完整纤维，类为 $F$，所以与 $F$ 交数为零。水平不可约曲线与 $F$ 的交数是到基底的次数，严格正。因此全体不可约曲线的 $F$ 交数非负，即 $F$ nef。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**44.5 解。** $C$ 不过基点，由命题 44.4，其严格变换 $S$ 是与 $O$ 不交的截面，$D$ 的严格变换是一个完整纤维。截面与每个纤维相交恰一点且交数一；即便纤维奇异，也可用截面和纤维除子的拉回看出交数一。由于 $S\cap O=\varnothing$，这个交点不是零截面在纤维上的点。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1 解。** $v\cdot F=v\cdot O=0,\ F^2=0,\ F\cdot O=1,\ O^2=-1$。因此 $D_v\cdot F=1$；$D_v^2=-1+v^2+2q(v)=-1$；$D_v\cdot O=-1+q(v)$。这里 $q(v)=-v^2/2$ 为整数。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2 解。** $q(r)=1$，故 $q(r-(-r))=q(2r)=4$。由 (45.6) 截面交数为 $-1+4=3$。两条截面均与零截面不交，收缩零截面不改变它们彼此交数，故原曲面互补负一曲线交数为三。直接计算也有 $C\cdot(2A-C)=2\cdot1-(-1)=3$。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3 解。** $q(2r)=4$，所以 $S_{2r}=O+2r+4F$（等号为除子类等号）。由 (45.6)，$S_{2r}\cdot O=-1+4=3$，而 $S_{2r}\cdot S_r=-1+q(r)=0$。定理 45.3 说明 $S_{2r}$ 是 $S_r$ 在一般纤维群中相加自身一次所得截面，不表示有效除子 $2S_r$。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4 解。** 因两者的 $q$ 都为一，$q(r-s)=2-\langle r,s\rangle$，所以 $S_r\cdot S_s=1-\langle r,s\rangle$。内积为 $-1$ 时交数二，为零时交数一，为一时交数零。对于不同不可约曲线，其局部交数非负且实际相交时为正，因此前两种相交，第三种互不相交。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5 解。** 若 $nS=O$（截面群加法），由 (45.5) 得 $nv(S)=v(O)=0$。$\Lambda_Y$ 是自由整数格，无挠，所以 $v(S)=0$。由定理 45.2，每个格向量对应唯一截面，故 $S=O$。如果只知道投影到某无挠格的群同态而不知其核为零，就不能排除原群中有非零挠元落在该核内。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1 解。** $H\cdot E_i=0$、$E_j\cdot E_i=-\delta_{ij}$，故 $(3H-\sum_jE_j)\cdot E_i=1$。一般截面 $P$ 同构于底 $\mathbb P^1$，且 $F\cdot P=1$，用 $K_Y=-F$ 及伴随公式得 $-2=P^2+K_Y\cdot P=P^2-1$，所以 $P^2=-1$。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2 解。** 三个重数一且 $F_t\cdot C_i=0$，故每个自交 $-2$，非对角交数一，完整矩阵为
+$\begin{pmatrix}-2&1&1\\1&-2&1\\1&1&-2\end{pmatrix}$，核由 $(1,1,1)$ 生成。删除第零行列后为 $\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$，行列式 $4-1=3$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3 解。** 对中心 $C$，关系 $F_t\cdot C=0$ 给 $2C^2+4=0$，所以 $C^2=-2$；对任一叶子 $L_i$，有 $L_i^2+2=0$，故也为负二。若 $O$ 与中心相接，交数至少为一，则仅该分量就对 $O\cdot F_t$ 贡献至少二，与 $O\cdot F_t=1$ 矛盾。故零截面只与一条重数一的叶子相接一次。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4 解。** 贡献的独立负方向数为 $(5-1)+(3-1)+(2-1)=7$，故自由秩为 $8-7=1$。如果再有一个至少三分量的可约纤维，其至少贡献二，使总数至少九，得到负的自由秩，或等价地使 $T$ 的独立向量数超过 $L$ 的秩十，矛盾。这里公式对任意分量交图适用，不依赖分量数之外的奇异纤维分类。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5 解。** 模去 $(2,0)$ 后第一坐标只剩模二类，第二坐标仍为整数，故 $L/T\simeq\mathbb Z/2\mathbb Z\oplus\mathbb Z$。而 $T_\mathbb Q=\mathbb Q\times\{0\}$，所以 $T^{\mathrm{sat}}=\mathbb Z(1,0)$、$T^{\mathrm{sat}}/T\simeq\mathbb Z/2\mathbb Z$，恰为挠子群。若只在 Q 上取商，整个第一坐标方向均消失，无法分辨 $(1,0)$ 是否已经在整数核中，所以不能识别该挠元。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**47.1 解。** $O^2=-1$ 使 $V(O)=O-O-(1-1)F=0$，且 $d_t(O)=0$，故 $\Phi(O)=0$。式 (47.5) 的非修正部分变成 $1+O^2+Q\cdot O-O\cdot Q=0$，修正项乘零列也为零，故 $\langle O,Q\rangle=0$，与投影定义一致。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**47.2 解。** 取 $n=5,i=1,j=3$，式 (47.6) 给双线性修正 $1(5-3)/5=2/5$。各自的修正分别为 $1(5-1)/5=4/5$ 和 $3(5-3)/5=6/5$；它们都是要从相应未修正高度中扣除的量。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**47.3 解。** $P\cdot O=0$，唯一纤维修正是 $i(n-i)/n=2(4-2)/4=1$。故 $\langle P,P\rangle=2-1=1>0$。由定理 47.1，此截面不是挠元；它在一般纤维群中具有无穷阶。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**47.4 解。** Gram 矩阵为 $G=\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$，其逆是 $G^{-1}=\frac13\begin{pmatrix}-2&-1\\-1&-2\end{pmatrix}$。对偶格为 $G^{-1}\mathbb Z^2$，其模 $\mathbb Z^2$ 的商阶 $|\det G|=3$；可用 $(-2/3,-1/3)$ 的类作为非零三阶生成元。所以四块对偶商均被三杀死。有限阿贝尔群阶九本来可能是循环九阶或两个三阶循环群；借助 $L/T$ 嵌入上述指数三对偶商，才排除了循环九阶群。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**47.5 解。** $P$ 为挠截面，且两条不同例外曲线不交，故 $P\cdot O=0$。每个 $I_3$ 型三角纤维的自高度修正为零（相接 $C_0$）或 $i(3-i)/3=2/3$（相接 $C_1$ 或 $C_2$）。设共有 $k$ 个纤维对 $P$ 有非零修正，则 $0=\langle P,P\rangle=2-(2/3)k$，于是 $k=3$。另一个纤维的修正为零，即 $P$ 与其 $C_0$ 相接；这不要求 $P$ 与 $O$ 在这条分量上相交同一点。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**48.1 解。** 三次式 $x^3-12x+16=(x-2)^2(x+4)$，二重根为二，单根为负四。奇点是 $(x,y)=(2,0)$，令 $X=x-2$ 后有 $y^2=X^2(6+X)$，最低齐次部分为 $y^2-6X^2$，两条切线为 $y=\pm\sqrt6(x-2)$，互异，故为普通结点。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**48.2 解。** $4A^3+27B^2=-108+27(2+t^4)^2=27t^4(4+t^4)$，故 $\Delta$ 在零点消失四阶。又 $A(0)=-3,B(0)=2$ 非零，本章的半稳定条件成立；总空间模型为 $uv=t^4$，A 型奇点 $A_3$。极小解消插入长度三的例外链，连接原有理曲线的两结点分支；完整纤维有四个重数一的循环分量，故为 $I_4$。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**48.3 解。** 三图统一式具体为
+
+$$
+ (u,v,t)=(p_1,p_1^2q_1^3,p_1q_1),\
+ (p_2^2q_2,p_2q_2^2,p_2q_2),\
+ (p_3^3q_3^2,q_3,p_3q_3).
+$$
+
+第一条例外曲线在第一图为 $p_1=0$、在第二图为 $q_2=0$；其一般消失阶 $(\operatorname{ord}u,\operatorname{ord}v,\operatorname{ord}t)=(1,2,1)$。第二条例外曲线在第二图为 $p_2=0$、第三图为 $q_3=0$，其三阶为 $(2,1,1)$。由中间图两轴横交知二者交一次；首图的 $q_1=0$ 和末图的 $p_3=0$ 是原纤维两支的严格变换而非新例外分量。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**48.4 解。** 两分量为 $C_0,E_1$，各自自交负二，且在两不同点横交，故矩阵
+
+$$
+ \begin{pmatrix}-2&2\\2&-2\end{pmatrix}.
+$$
+
+对向量 $(a,b)$ 的二次型为 $-2(a-b)^2$，半负定核为 $\mathbb R(1,1)$，对应完整纤维。删去零截面相接的 $C_0$ 后，余下格 Gram 矩阵为 $(-2)$，严格负定，即用于 Shioda–Tate 修正的 A 型格。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**48.5 解。** 以 $t=\sigma^4$ 代入 $uv=t^3$，得到 $uv=\sigma^{12}$，判别式阶也乘四成十二。新极小解消链有十一条，完整纤维为 $I_{12}$，含原有理分量的严格变换共十二条重数一分量。这个局部结果没有宣称底变换在全局每个点都具有指数四。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**49.1 解。** 底曲线 $K_C$ 次数 $2\cdot3-2=4$，加上 $\deg L=4$ 得 $\deg(K_C\otimes L)=8$，所以 $K_S\cdot O=8$；伴随公式在 $O\simeq C$ 上给 $4=(K_S+O)\cdot O=8+O^2$，故 $O^2=-4$，与 (49.3) 一致。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**49.2 解。** $d=3$ 时 (49.5) 给 $q=0,p_g=2,\chi(\mathcal O_S)=3$；$e(S)=36$，$b_2=34$，减去 $2p_g=4$ 得 $h^{1,1}=30$。五次典范幂由 $\mathcal O(5(d-2))=\mathcal O(5)$ 从底拉回，截面空间维数六。正次数典范截面比值均从底拉回且已生成有理函数域，所以 Kodaira 维数一。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**49.3 解。** 判别式消失阶总和 $2\cdot4+4\cdot1=12=12d$，相容。不同奇异底点数 $r=2+4=6$，因 $d=1$ 时 $\rho=10$，式 (49.7) 给截面群秩 $r-4=2$。也可直接扣去 $F,O$ 两个独立方向和两套 $I_4$ 的非零分量秩 $2(4-1)=6$，得 $10-2-6=2$。这里只是给定分布后的必要计算，没有从秩与次数相容推出该配置的实现。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**49.4 解。** Euler 数 $2\cdot6+4\cdot3=24$，与 $d=2$ 相符。各非零分量格秩之和 $2(6-1)+4(3-1)=18$；加 $F,O$ 共二十个独立除子方向，所以 $\rho\ge20$。而 K3 情况 $h^{1,1}=20$ 给 $\rho\le20$，恰为二十，截面群秩 $20-2-18=0$。这一计算不决定截面群有限挠部分的阶。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**49.5 解。** $A,B$ 是 $L=\mathcal O(2)$ 的四次、六次幂截面，因此零截面自交 $-2$。判别式与 $t^{24}-4s^{24}$ 成非零常数倍，有二十四个互异根，且根中两系数均非零，所以恰二十四个 $I_1$ 型纤维，没有额外的可约分量方向。式 (49.7) 精确给 $\operatorname{rank}E(\mathbb C(t))=\rho(S)-2$，因此仅能直接推出 $0\le\operatorname{rank}\le18$。由于未计算该具体 K3 曲面的 Néron–Severi 群秩，不能无条件把上界当作实际秩。
+
+</div>

@@ -88,6 +88,24 @@
 79. [第七十九章 Theta 的 Poisson 模变换与 Eta 乘积渐近](79_theta_poisson_modular_transform_and_eta_asymptotic.md)
 80. [第八十章 复 Dedekind Eta 的模变换与拟模形式 E2](80_complex_eta_modular_transforms_and_e2_quasimodular.md)
 81. [第八十一章 Eisenstein 格点级数与模判别式恒等式](81_eisenstein_lattice_series_and_modular_discriminant.md)
+82. [第八十二章 Ramanujan 微分恒等式与模协变导数](82_ramanujan-differential-identities.md)
+83. [第八十三章 模不变量 j 的微分关系、分歧与 Schwarzian 方程](83_modular-j-ramification-and-schwarzian.md)
+84. [第八十四章 全模群全纯模形式的分级多项式代数](84_modular_forms_polynomial_ring_and_dimension_formula.md)
+85. [第八十五章 模不变量函数域与弱全纯模形式的 Laurent 结构](85_modular_invariant_function_field_and_weakly_holomorphic_forms.md)
+86. [第八十六章 完备化模空间与模不变量 j 的轨道分类](86_modular_quotient_compactification_and_j_orbit_classification.md)
+87. [第八十七章 亚纯模形式的价数公式与零极点阶](87_modular_form_valence_formula_and_divisor_orders.md)
+88. [第八十八章 Theta 倍换、Jacobi 四次恒等式与模 λ 函数](88_theta_duplication_quartic_lambda_and_j_relation.md)
+89. [第八十九章 主同余群 Γ(2) 的模 λ 轨道分类与三个尖点](89_lambda_gamma2_orbits_and_three_cusps.md)
+90. [第九十章 Theta 算术几何平均、椭圆积分与实 nome 反演](90_theta_agm_elliptic_integral_and_nome_inversion.md)
+91. [第九十一章 Legendre nome 导数、Picard–Fuchs 方程与 Schwarzian 逆坐标](91_legendre_nome_derivative_picard_fuchs_schwarzian.md)
+92. [第九十二章 第二类完全椭圆积分的 AGM 校正与严格尾证书](92_elliptic_second_kind_agm_correction_certified_tails.md)
+93. [第九十三章 Theta 对数导数、拟模 E₂ 与第二类椭圆积分](93_theta_logarithmic_derivatives_e2_elliptic_second_kind.md)
+94. [第九十四章 Weierstrass 椭圆函数的格点构造、三次方程与半周期](94_weierstrass_elliptic_lattice_ode.md)
+95. [第九十五章 Weierstrass 加法公式、矩形周期与 Jacobi 反演](95_weierstrass_addition_jacobi_real.md)
+96. [第九十六章 Weierstrass ζ 与 σ 的正规级数、零点和准周期](96_weierstrass_zeta_sigma_legendre.md)
+97. [第九十七章 Sigma 加法公式、Theta 互证与准模 E₂ 常数](97_sigma_addition_theta_e2_quasiperiod.md)
+98. [第九十八章 Weierstrass 扭点平移求和、乘法迹与 σ 乘积公式](98_weierstrass_torsion_trace_sigma_multiplication.md)
+99. [第九十九章 Weierstrass 整数乘法的有理函数、递推与极点次数](99_weierstrass_multiplication_rational_degree.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -158,3 +176,21 @@
 第七十八章以 Laurent 递推及 Durfee 方阵证明 Jacobi 三重积和 theta 零点；第七十九章由 Gaussian Poisson 公式证明 theta/eta 倒数变换及 q-乘积精确渐近。
 
 第八十章建立复 eta 模变换与 E2 拟模修正；第八十一章建立 Eisenstein 格点级数和判别式恒等式。
+
+第八十二章建立 Ramanujan 微分恒等式、分级协变导数及因子和卷积；第八十三章推导模不变量的局部分歧与 Schwarzian 方程。
+
+第八十四章以判别式降权建立全模群全纯模形式的分级多项式环及维数；第八十五章以尖点极点消去证明弱全纯生成结构与模不变量有理函数域。
+
+第八十六章建立模群紧完备化的自然商坐标、唯一简单极点原像计数和 j 整体轨道分类；第八十七章推导任意偶权亚纯模形式的价数公式、椭圆零阶及精确 Fourier 判等。
+
+第八十八章从双级数奇偶倍换证明 Jacobi 四次恒等式、模 λ 变换与 j 有理关系；第八十九章建立 Γ(2) 的 λ 轨道双全纯分类、三个尖点与局部坐标。
+
+第九十章以 theta 倍换和 AGM 建立完全椭圆积分、实 nome 反演及级数证书；第九十一章由 Legendre 恒等式推出 λ 导数、Picard–Fuchs 方程及 Schwarzian 逆坐标。
+
+第九十二章建立第二类椭圆积分的 AGM 校正级数、严格尾余量和双侧计算证书；第九十三章推导 theta 对数导数、拟模 E₂ 的第二类积分表示及 Lambert 尾核验。
+
+第九十四章从收敛格点和建立 Weierstrass 椭圆函数及半周期三根；第九十五章通过极点消去证明加法律并反演矩形周期的 Jacobi 函数。
+
+第九十六章建立 ζ/σ 正规构造、准周期与 Legendre 关系；第九十七章推导 σ 和 ζ 加法、theta 识别及准模 E₂ 的准周期常数。
+
+第九十八章建立 Weierstrass 扭点乘法迹、σ 乘积与幂和；第九十九章推导整数倍有理函数、极点结构和次数。

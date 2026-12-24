@@ -499,6 +499,86 @@
       "title": "第九十五章 正稳定小偏差分布函数与条件短缺量的下一阶修正"
     },
     {
+      "id": "bernstein-levy-tilt-fourier-smoothing-exact-saddle",
+      "file": "96_bernstein_levy_tilt_fourier_smoothing_exact_saddle.md",
+      "title": "第九十六章 正则变化 Bernstein 倾斜的 Fourier 主控与精确鞍点首项"
+    },
+    {
+      "id": "bernstein-saddle-edgeworth-deficit-corrections",
+      "file": "97_bernstein_saddle_edgeworth_deficit_corrections.md",
+      "title": "第九十七章 一般 Bernstein 鞍点的 Edgeworth 修正与短缺量矩"
+    },
+    {
+      "id": "bernstein-all-order-tilt-edgeworth-parity",
+      "file": "98_bernstein_all_order_tilt_edgeworth_parity.md",
+      "title": "第九十八章 Bernstein 强倾斜的任意阶 Edgeworth 展开与奇偶消失"
+    },
+    {
+      "id": "bernstein-all-order-endpoint-saddle-conditional-moments",
+      "file": "99_bernstein_all_order_endpoint_saddle_conditional_moments.md",
+      "title": "第九十九章 Bernstein 端点鞍点积分的全阶修正与条件短缺矩递推"
+    },
+    {
+      "id": "bernstein-potential-resolvent-measure-and-regular-variation",
+      "file": "100_bernstein_potential_resolvent_measure_and_regular_variation.md",
+      "title": "第一百章 Bernstein 势测度、预解恒等式与正则变化尺度"
+    },
+    {
+      "id": "sonine-convolution-inverse-and-relaxation-equations",
+      "file": "101_sonine_convolution_inverse_and_relaxation_equations.md",
+      "title": "第一百零一章 Sonine 卷积逆与一般化松弛方程"
+    },
+    {
+      "id": "inverse-bernstein-clock-law-moments-stable-scaling",
+      "file": "102_inverse_bernstein_clock_law_moments_stable_scaling.md",
+      "title": "第一百零二章 逆 Bernstein 时钟、矩公式及稳定尺度极限"
+    },
+    {
+      "id": "inverse-clock-time-changed-semigroups-and-volterra",
+      "file": "103_inverse_clock_time_changed_semigroups_and_volterra.md",
+      "title": "第一百零三章 逆时钟时间变换算子半群与广义 Volterra 演化"
+    },
+    {
+      "id": "sharp-wirtinger-poincare-interval-boundary-conditions",
+      "file": "104_sharp_wirtinger_poincare_interval_boundary_conditions.md",
+      "title": "第一百零四章 区间上的锐 Wirtinger 不等式与三类边界条件"
+    },
+    {
+      "id": "weighted-hardy-critical-logarithmic-inequalities",
+      "file": "105_weighted_hardy_critical_logarithmic_inequalities.md",
+      "title": "第一百零五章 加权 Hardy 不等式与临界对数权"
+    },
+    {
+      "id": "real-line-sharp-h1-embedding-gagliardo-nirenberg-nash",
+      "file": "106_real_line_sharp_h1_embedding_gagliardo_nirenberg_nash.md",
+      "title": "第一百零六章 实线一阶能量的锐一致嵌入、插值与 Nash 界"
+    },
+    {
+      "id": "multidimensional-sobolev-loomis-whitney-and-critical-failure",
+      "file": "107_multidimensional_sobolev_loomis_whitney_and_critical_failure.md",
+      "title": "第一百零七章 多维 Sobolev 不等式的坐标积分证明与临界失败"
+    },
+    {
+      "id": "fractional-sobolev-fourier-gagliardo",
+      "file": "108_fractional_sobolev_fourier_gagliardo.md",
+      "title": "第一百零八章 分数阶 Sobolev 能量的 Fourier 表示、精确常数与端点极限"
+    },
+    {
+      "id": "fractional-hyperplane-trace-minimal-extension",
+      "file": "109_fractional_hyperplane_trace_minimal_extension.md",
+      "title": "第一百零九章 超平面分数阶 Sobolev 迹、锐常数及最小能量延拓"
+    },
+    {
+      "id": "fractional-laplacian-symmetric-heat",
+      "file": "110_fractional_laplacian_symmetric_heat.md",
+      "title": "第一百一十章 分数 Laplace 算子的对称奇异积分与热半群表示"
+    },
+    {
+      "id": "fractional-weighted-extension-flux-energy",
+      "file": "111_fractional_weighted_extension_flux_energy.md",
+      "title": "第一百一十一章 分数 Laplace 的加权局部延拓、边界通量与能量恒等式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

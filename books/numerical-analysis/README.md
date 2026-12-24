@@ -101,6 +101,22 @@
 86. [第八十六章 ADMM 的遍历鞍点差、可行性与目标误差证书](86_admm_ergodic_saddle_gap_and_feasibility_certificates.md)
 87. [第八十七章 Korpelevich 额外梯度法、单调变分不等式及遍历差](87_korpelevich_extragradient_monotone_vi_gap_and_rates.md)
 88. [第八十八章 Tseng 前向–后向–前向法及单调复合包含](88_tseng_forward_backward_forward_monotone_composite_inclusions.md)
+89. [第八十九章 前向–反射–后向法与单次新映射评价的分裂迭代](89_forward_reflected_backward_single_evaluation_splitting.md)
+90. [第九十章 不精确 FRB 的残差预算与遍历间隙证书](90_forward_reflected_backward_inexact_residual_and_ergodic_gap.md)
+91. [第九十一章 Tseng FBF 的局部 Lipschitz 回溯与非全局光滑包含](91_tseng_fbf_backtracking_local_lipschitz.md)
+92. [第九十二章 无回溯自适应 FBF 的步长比扰动与全程残差预算](92_tseng_fbf_adaptive_nonmonotone_slope_budget.md)
+93. [第九十三章 双随机评价额外梯度法与真正的期望遍历间隙](93_stochastic_extragradient_adaptive_unbiased_oracle_gap.md)
+94. [第九十四章 强单调随机额外梯度的末次迭代收敛与采样预算](94_strongly_monotone_stochastic_extragradient_last_iterate_and_batches.md)
+95. [第九十五章 随机 Kaczmarz 法、秩亏解选择与行抽样设计](95_randomized_kaczmarz_consistent_row_projection_and_sampling.md)
+96. [第九十六章 不相容最小二乘的扩展随机 Kaczmarz 法](96_extended_randomized_kaczmarz_inconsistent_least_squares.md)
+97. [第九十七章 随机坐标下降的加权收敛率、采样设计与误差证书](97_randomized_coordinate_descent_weighted_rates_and_certificates.md)
+98. [第九十八章 有限和优化的 SVRG 方差缩减与周期收敛](98_svrg_variance_reduction_epoch_convergence.md)
+99. [第九十九章 SAGA 梯度表的条件方差、联合势函数与线性收敛](99_saga_gradient_table_lyapunov_linear_rate.md)
+100. [第一百章 SARAH 递归梯度、条件鞅差误差与周期收敛](100_sarah_recursive_gradient_martingale_error_and_epoch_rate.md)
+101. [第一百零一章 BFGS 拟 Newton 更新的正定割线、逆公式与二次有限终止](101_bfgs_secant_positive_quadratic_finite.md)
+102. [第一百零二章 BFGS 的 Wolfe 条件、迹行列式势函数与全局线性率](102_bfgs_wolfe_trace_determinant_global_rate.md)
+103. [第一百零三章 L-BFGS 的有限曲率记忆、双循环递推与隐式矩阵](103_lbfgs_two_loop_finite_memory.md)
+104. [第一百零四章 有限记忆 BFGS 的统一谱界及 Wolfe 全局收敛](104_lbfgs_spectral_bounds_wolfe_convergence.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -189,3 +205,19 @@
 第八十五章建立一致性 ADMM 与对偶 DRS 的等价和分裂残差率；第八十六章建立遍历鞍点差和可行、目标误差证书。
 
 第八十七章建立 Korpelevich 额外梯度法的单调变分不等式残差及遍历差；第八十八章建立 Tseng 前向–后向–前向复合包含分裂。
+
+第八十九章建立单次新映射评价 FRB 势函数收敛与残差证书；第九十章建立可和误差预算、全序列收敛及有界比较域的遍历间隙。
+
+第九十一章建立局部 Lipschitz 单调 FBF 回溯验收、全序列收敛与加权差证书；第九十二章建立无回溯自适应下一步斜率的全程扰动预算及收敛率。
+
+第九十三章由两次条件无偏随机评价及鞅差建立真正的期望统一额外梯度间隙；第九十四章建立强单调随机额外梯度的末次均方率、几乎处处收敛和小批量预算。
+
+第九十五章建立随机 Kaczmarz 的秩亏解选择、精确逐步均方与最优行概率；第九十六章建立不相容最小二乘平台、扩展行列投影耦合及收敛/后验证书。
+
+第九十七章建立随机坐标下降的加权强凸率、采样设计、秩亏最小二乘及后验误差；第九十八章从 SVRG 无偏控制变量及梯度差估计推出周期快照收敛和评价成本。
+
+第九十九章构造 SAGA 梯度表联合势函数与线性率；第一百章证明 SARAH 递归梯度鞅差恒等式、估计能量预算及周期梯度平方收敛。
+
+第一百零一章建立 BFGS 正定割线、逆公式及二次有限终止；第一百零二章由 Wolfe 下降和矩阵迹行列式势函数证明全局线性率。
+
+第一百零三章证明 L-BFGS 双循环的隐式矩阵和复杂度；第一百零四章由统一谱界建立 Wolfe 及 Armijo 全局线性率。

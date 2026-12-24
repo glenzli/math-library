@@ -229,6 +229,26 @@
       "title": "第四十三章　A 型 Borel–Weil–Bott：为什么要先平移再排序"
     },
     {
+      "id": "type-a-nilradical-exterior-laplacian-and-inversion-sets",
+      "title": "第四十四章　上三角幂零李代数的外代数 Laplacian 与倒序集",
+      "file": "44_type_a_nilradical_exterior_laplacian_and_inversion_sets.md"
+    },
+    {
+      "id": "type-a-nilradical-cohomology-cup-product-and-duality",
+      "title": "第四十五章　倒序基的杯积、显式边界与上同调对偶",
+      "file": "45_type_a_nilradical_cohomology_cup_product_and_duality.md"
+    },
+    {
+      "id": "integral-type-a-nilradical-energy-contraction-and-torsion-bounds",
+      "title": "第四十六章　整数外代数复形的能量收缩与挠素数界",
+      "file": "46_integral_type_a_nilradical_energy_contraction_and_torsion_bounds.md"
+    },
+    {
+      "id": "strict-upper-triangular-rank-four-integral-torsion-and-mod-two",
+      "title": "第四十七章　四阶严格上三角复形的整数二挠与模二新类",
+      "file": "47_strict_upper_triangular_rank_four_integral_torsion_and_mod_two.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

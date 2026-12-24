@@ -1872,3 +1872,269 @@ $$
 **解 42.5。** 权重四、六的最小公倍数十二，周期 $12\pi$，首次退化覆盖次数 $9/\gcd(9,12)=3$；权重四、九的最小公倍数三十六，$36\pi$，因六整除三十六，第一次就退化；权重六、九的最小公倍数十八，$18\pi$，首次退化覆盖次数 $4/\gcd(4,18)=2$。$q=12$ 与 $q=18$ 均只有相应两指标进入固定集，维数一；$q=36$ 三个指标全进入，维数三。在 $q=36$ 的固定集，之前周期 $12\pi,18\pi$ 的轨道以三次、二次覆盖返回，所以完整固定集不等同于全部轨道具有最短周期 $36\pi$ 的集合。
 
 </div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**43.1 解。** 对 $\rho=3/4$，正时间不足一圈，没有内部交叉，起点贡献 $+1$，故指数 $1$。对 $\rho=7/4$，在 $t=4/7$ 恰转一圈，有一个内部正定交叉贡献 $+2$，指数 $3$。对 $\rho=-5/4$，在 $t=4/5$ 恰转负一圈，内部负定贡献 $-2$；起点贡献 $-1$，指数 $-3$。均与 (43.4) 一致。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**43.2 解。** $A=\operatorname{diag}(\eta,-\eta)$，$\omega(v,Av)=-2\eta xy$，形式矩阵为
+$\begin{pmatrix}0&-\eta\\-\eta&0\end{pmatrix}$，特征值为 $\eta,-\eta$。因 $\eta\ne0$，正负各一，符号差恒为零。$t>0$ 时 $e^{\eta t},e^{-\eta t}$ 都不等于一，所以无其他交叉。将 $\eta$ 换为 $-\eta$ 仍满足这两条，指数不变且为零。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**43.3 解。** 两分量分别为正、负 $3/2$ 圈旋转。零时刻交叉空间为四维，交叉形式签名 $(2,2)$，贡献零。唯一内部交叉发生在 $t=2/3$，两块同步到达恒等，交叉空间同样四维，签名仍是 $(2,2)$，贡献零且非退化。末端两个分量均为负恒等，无特征值 $1$，所以指数为零。这也等于 $3+(-3)$。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**43.4 解。** $C(0)=C(1)=I$，新的路径为 $R(2\pi(\rho-k)t)$，所以末端矩阵不变。因 $\rho-k$ 仍非整数，新指数为 $2\lfloor\rho-k\rfloor+1=\mu_{\rm CZ}(\Psi)-2k$。差值来自随时间旋转的标架而非固定辛共轭。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**43.5 解。** 初始 $A(0)=-\pi J+\operatorname{diag}(\eta,-\eta)$，交叉形式为 $-\pi(x^2+y^2)-2\eta xy$。对 $0<\eta<\pi$，两特征值 $-\pi\pm\eta$ 均负，所以起点贡献 $-1$。迹为 $2\cos(\pi t)\cosh(\eta t)$，与正半圈情形一致，故同样由 $\frac d{dt}\log(\cos(\pi t)\cosh(\eta t))<0$（$0<t<1/2$）及后半段余弦非正，排除内部交叉。末端特征值为 $-e^{\pm\eta}$，非退化，指数是 $-1$。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**44.1 解。** 两轴一次遍历的作用量为 $\pi$ 和 $\sqrt2\pi$。因 $a/b=1/\sqrt2$、$b/a=\sqrt2$，其整数部分为 $0,1$。沿轴常标架指数分别为 $1,3$；由 (44.6) 全局标架都多出 $2$，所以分别为 $3,5$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**44.2 解。** 第一轴条件是 $2k/5$ 为整数，最早 $k=5$；第二轴条件是 $5k/2$ 为整数，最早 $k=2$。第一轴 $k=4$ 时整数部分为 $\lfloor8/5\rfloor=1$，全局指数 $8+2+1=11$。第二轴 $k=1$ 时整数部分 $\lfloor5/2\rfloor=2$，全局指数 $2+4+1=7$。两条最早退化遍历都不代入普通指数公式。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**44.3 解。** $\bar w_1(-\bar w_2)+\bar w_2\bar w_1=0$，所以 Hermite 内积的实部和虚部均零，分别保证切向与 $\alpha_0=0$。在 $S^3$ 有 $|E|^2=|w_1|^2+|w_2|^2=1$；标准辛形式 $\omega(v,Jv)=|v|^2$，限制到接触平面即 $d\alpha_0(E,JE)=1$。长度恒为一，故任何点（含两轴）都不会消失。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**44.4 解。** 由 (44.6)，$k=1,2,3,4$ 时 $\lfloor k\sqrt2\rfloor=1,2,4,5$，指数分别为 $5,9,15,19$。平均指数为 $2(1+\sqrt2)$；每个差精确等于 $1-2\{k\sqrt2\}$，因 $\sqrt2$ 无理故严格在 $(-1,1)$ 中。亦可数值核对差约为 $0.172,-0.657,0.515,-0.314$。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**44.5 解。** 比值 $a/b,b/a$ 不变，因此各遍历的非退化条件不变，两类指数公式不变，平均指数也不变。作用量 $k\pi a,k\pi b$ 各乘以 $c$。于是 (44.8) 中的共同平均指数作用量比率除以 $c$，与 $\frac2\pi(1/(ca)+1/(cb))$ 一致。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1 解。** $c_\tau=2+1=3$，$Q_\tau=2\cdot2\cdot1=4$。第一轴两重的指数分别为 $2\lfloor1/\sqrt2\rfloor+1=1$、$2\lfloor2/\sqrt2\rfloor+1=3$，第二轴一次为 $2\lfloor\sqrt2\rfloor+1=3$，CZ 总和七。因此 $I=3+4+7=14$，作用量 $2+\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2 解。** 低于 $2+\sqrt2$ 的矩形部分有 $(0,0),(1,0),(2,0),(0,1),(1,1)$。矩形外还有 $(3,0)$ 因 $3<2+\sqrt2$，以及 $(0,2)$ 因 $2\sqrt2<2+\sqrt2$。没有其他点：$m\ge4$ 或 $n\ge3$ 都超出阈值，而 $(1,2)$ 也超过阈值。总计七，故 $I=2\cdot7=14$。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3 解。** 全局标架下接触丛全局平凡，所以 $c_{\rm glob}=0$，比沿轴标架少 $m+n$。由于两个轴的全局推离各带一圈负链接，而交叉链接不变，$Q_{\rm glob}=2mn-m^2-n^2$，比沿轴标架少 $m^2+n^2$。各 $k$ 重 CZ 指数比沿轴标架多 $2k$，所以累加项多 $m(m+1)+n(n+1)$。总差为 $-(m+n)-(m^2+n^2)+m(m+1)+n(n+1)=0$，确实独立。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4 解。** $B<A<2B$。前三个作用量依次为零、$B$、$A$，因为 $2B>A$ 且任何涉及两条非零次数的混合项更大。因此分次零、二、四分别对应 $\varnothing,\gamma_2,\gamma_1$。由 (45.5) 亦可核对 $I(0,1)=2$，$I(1,0)=2(1+\lfloor A/B\rfloor)=4$。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5 解。** 若 $A/B$ 有理，则两个旋转角具有共同整数周期，两个坐标都非零的点也可以闭合，出现整族闭轨道；坐标圆的某些多重遍历达到整数转角并发生退化。因而不满足 ECH 的非退化轨道集构造条件，链群也不再只有此前的两个简单允许轨道类型。作用量还可能重复，使格点严格排序时同一条直线上出现多个格点。因此不能直接沿用普通 CZ 指数公式或 (45.6) 的唯一边界格点分析，须使用退化形式的适当推近/过滤定义。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1 解。** 每个作用量 $dC$ 的重数是 $d+1$，因为有 $m=0,\ldots,d$ 及 $n=d-m$ 共 $d+1$ 个格点。因此从零开始的十项是 $0,C,C,2C,2C,2C,3C,3C,3C,3C$，对应 $d=0,1,2,3$ 的重数一、二、三、四。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2 解。** 前六项为 $0,1,\sqrt2,2,1+\sqrt2,2\sqrt2$。对应格点依次 $(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)$；在这六项前不存在其他格点，因为 $m\ge3$ 或 $n\ge3$ 的最小作用量均大于 $2\sqrt2$，而 $(2,1),(1,2)$ 也超出。上一章 (45.6) 给分次依次 $0,2,4,6,8,10$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3 解。** 若 $Ax+By\le L$ 且 $x,y\ge0$，取整数左下角 $(\lfloor x\rfloor,\lfloor y\rfloor)$，其作用量不大于原点所处的线性函数值，故被计入；该单位方块包含原点 $(x,y)$。反过来任意被计入的方块中的点为 $(m+s,n+t)$，$0\le s,t<1$，其线性函数值为 $mA+nB+sA+tB<L+A+B$，故被大三角形包含。方块总面积即格点数，给两边面积界。有理比值时，多格点可具有同一作用量；若 $c_k$ 落在一个重复块的中间，则 $N(c_k)$ 等于该重复块末项的序号加一，而不是 $k+1$。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4 解。** $AB=4\sqrt2$，故领先项为 $\sqrt{8\sqrt2}\sqrt k$；次领先常数为 $-(2+2\sqrt2)/2=-(1+\sqrt2)$。由于 $\operatorname{Vol}(E)=AB/2=2\sqrt2$，四倍体积为 $8\sqrt2$，恰等于领先项系数的平方。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5 解。** 值为整数 $d$ 的块含 $d+1$ 个项，从其前各块共含 $1+2+\cdots+d=d(d+1)/2$ 项可知块起点零基序号 $k_0=d(d+1)/2$，末项 $k_1=d(d+1)/2+d=d(d+3)/2$。因此 $c_{k_0}-\sqrt{2k_0}=d-\sqrt{d^2+d}\to-1/2$，而 $c_{k_1}-\sqrt{2k_1}=d-\sqrt{d^2+3d}\to-3/2$，由有理化分子或平方根展开直接得到两个不同极限。故整体误差不收敛，确实需要次领先式的无理比值条件。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**47.1 解。** 对 $K=1,2,3,4,5,6$，分别用 $x$ 从一到 $K$ 算代价 $x+2\lceil K/x\rceil$，其最小值依次为 $3,4,5,6,7,7$。减去 $A+B=3$，得容量 $0,1,2,3,4,4$。例如 $K=6$ 时 $(x,y)=(3,2)$ 代价七，且其他候选不小于七。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**47.2 解。** $1\le x\le\lfloor(10-3)/1\rfloor=7$；对应的最大 $y=\lfloor(10-x)/3\rfloor$ 依次为 $3,2,2,2,1,1,1$，乘积依次为 $3,4,6,8,5,6,7$。故 $H(10)=8$。第十七容量需要 $K=18$，若容量至多六则加 $A+B=4$ 后的预算 $L_K\le10$，但该预算仅能承载八个格点，故不可能，$c_{17}>6$。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**47.3 解。** 对 $k=80$，$K=81$，所以 $c_{80}=2(18-2)=32$。对 $k=81$，$K=82$，$18<2\sqrt{82}<19$，故 $c_{81}=2(19-2)=34$。差为二，说明相邻容量并不总是相等。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**47.4 解。** 体积障碍给 $C\ge\sqrt{2\cdot1\cdot(3/2)}=\sqrt3$，第二容量给 $C\ge2$，故必要条件为 $C\ge2$，比体积更强。若 $C\ge A+B=5/2$，包含映射可直接使用。于是 $C<2$ 不可能，$C\ge5/2$ 已证明可行，对于 $2\le C<5/2$ 本章没有给出完整的可否嵌入判决。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**47.5 解。** $AB=10,K=100$，式 (47.8) 给 $20\sqrt{10}-7\le c_{99}<20\sqrt{10}$。相应体积是十，首项平方除序号的极限是四倍体积即四十。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**48.1 解。** 利用 $BK=Ax_0^2$ 和 $2\sqrt{ABK}=2Ax_0$，
+$Ax+B K/x-2\sqrt{ABK}=A(x+x_0^2/x-2x_0)=A(x-x_0)^2/x$。若 $|x-x_0|\le D$ 且 $x_0>D$，则 $x\ge x_0-D>0$、分子不超过 $AD^2$，所以有题设上界，且对固定 $D$ 当 $K\to\infty$ 时趋零。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**48.2 解。** 代入 $AB=\sqrt3$，得
+$c_k=2\,3^{1/4}\sqrt k-(1+\sqrt3)+o(1)$。证明只要求给定误差 $\varepsilon$ 后，从每个起始相位的某个统一有限前缀中找一个合适的无理旋转相位；由稠密性与紧圆可得这种有限网。网长可依 $\varepsilon$ 增大，但在令 $K\to\infty$ 时已固定，无需其对误差的显式增长速率，故不要求连分数逼近估计。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**48.3 解。** $A=6=2\cdot3,B=10=2\cdot5$，故 $\delta=2,a=3,b=5$。由 (48.5) 余量下极限零、上极限二。选 $K_j=15j^2$，对应 $x=5j,y=3j$，乘积恰为 $K_j$，价为 $6\cdot5j+10\cdot3j=60j=2\sqrt{60\cdot15j^2}$，达到连续下界，所以 $R_{K_j}=0$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**48.4 解。** 连续最优 $x=N/(2a)=15$，且同余 $2x\equiv60\pmod3$ 要求 $x\equiv0\pmod3$，所以恰可取 $x=15,y=(60-30)/3=10$，乘积为一百五十。引理的上界 $60^2/(4\cdot2\cdot3)=150$ 取等，下界是 $150-(2\cdot3)/4=148.5$，实际值满足双边界。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**48.5 解。** 由 (47.6)，$R_K=a(\lceil2\sqrt K\rceil-2\sqrt K)$。在 $K=j^2$ 时正好为零；在 $K=j^2+1$ 时，$2j<2\sqrt{j^2+1}<2j+1$ 对 $j\ge1$ 成立，因此 $R_K=a(2j+1-2\sqrt{j^2+1})\to a$。当 $k=K-1\to\infty$，首项 $2a\sqrt{k}$ 与 $2a\sqrt K$ 的差趋零，所以 $c_k-2a\sqrt k$ 的两列极限为 $-2a,-a$，即 (48.5) 的正方特例。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**49.1 解。** 两边向量为 $(1,-1),(3,-2)$，矩形支撑 $h_\Omega(v,u)=2v+3u$，总长度 $(2+3)+(4+9)=18$。同截距矩形 $x=4,y=3$ 的路径长度同为 $2\cdot3+3\cdot4=18$。但原路径的斜率先 $-1$ 后 $-2/3$，反而增加，不满足上边界凸下闭格多边形所需的斜率不增；故该两折线并非第 49 章优化中的合法凸整路径。这也说明对边计算长度本身与能否用于容量优化是不同条件。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**49.2 解。** 单位正方形格点为 $(0,0),(1,0),(0,1),(1,1)$。删去唯一在 $u+v$ 最大的 $(1,1)$，其余三点凸包为 $\{x,y\ge0:x+y\le1\}$，恰三个格点且下闭性保持，长度不增。若删原点，剩余点例如 $(1,0)$ 的逐坐标较小格点 $(0,0)$ 已不存在，因此下闭性失效，不是容许的削角。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**49.3 解。** 预算 $C$ 对应计数集合 $\{(m,n)\in\mathbb Z_{\ge0}:2m+3n\le C\}$。作用量升序起始为 $0,2,3,4,5,6,6,\ldots$；其中六由 $(3,0),(0,2)$ 两点同时取得，必须按两项计数。由 (49.7)–(49.6)，$c_0,\ldots,c_5$ 即 $0,2,3,4,5,6$（再下一项仍是六）。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**49.4 解。** 极端非负上边界顶点为 $(2,1/2)$ 与 $(3/2,1)$，对于所需正权法向只需比较二者。故 $h_\Omega(1,1)=5/2$，$h_\Omega(1,2)=7/2$（在 $(3/2,1)$ 取得），$h_\Omega(2,1)=9/2$（在 $(2,1/2)$ 取得）。截距 $a=2,b=1$，得 $c_1=1$，$c_2=\min(4,2,5/2)=2$，$c_3=\min(6,3,3,7/2,9/2)=3$。此例的早期容量受较短截距限制，而不是截角支撑值独自决定。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**49.5 解。** 可取轴上长度 $k$ 的格线段，当在横轴上时有 $k+1$ 个格点，费用 $bk$，在竖轴上费用 $ak$。取较小者即得 $c_k\le k\min(a,b)$。若某路径费用 $\ell\le k\min(a,b)$，则各边费用至少为 $av$、$bu$，相加得 $ay\le\ell,bx\le\ell$，故 $0\le x\le\lfloor k\min(a,b)/b\rfloor$、$0\le y\le\lfloor k\min(a,b)/a\rfloor$，截距候选有限。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+**50.1 解。** $\mathcal A=5,C=1/2+1/3=5/6$。代入精确下界和上界，
+
+$$
+ 2\left(\sqrt{500+625/36}-25/6\right)
+ \le c_{100}\le2\sqrt{505}.
+$$
+
+对应首项为 $2\sqrt{5k}$，容量平方除以 $k$ 的极限为 $4\mathcal A=20$。这些是对给定任一符合假设的力矩区域的统一界，而不是具体的精确格路径值。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+**50.2 解。** $P+t\Omega=[0,x+ta]\times[0,y+tb]$，面积 $xy+t(bx+ay)+t^2ab$。故 $\ell_\Omega=2V(P,\Omega)=bx+ay$。由算术几何平均 $bx+ay\ge2\sqrt{abxy}=2\sqrt{|\Omega||P|}$，两矩形都非退化时等号当且仅当 $bx=ay$，即 $x/a=y/b$，它们等比相似，和一般混合面积等号判据完全相符。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+**50.3 解。** 路径向量为 $(3,-1),(2,-2),(0,-1)$，斜率依次为 $-1/3,-1,-\infty$，合法。两轴总格段数 $5+4=9$，路径格段数 $1+2+1=4$，故边界格点数 $B=13$。用两个梯形的面积和，得到 $|P|=3(4+3)/2+2(3+1)/2=21/2+4=29/2$；竖段没有额外面积。Pick 公式给 $L=29/2+13/2+1=22$。且 $B=13\le2(x+y)=18$。这里边界格点只按格段数累计，不会重复计路径与轴的共享顶点。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+**50.4 解。** 由上界 $c_k\le2\sqrt{\mathcal A(k+1)}=O(\sqrt k)$，最优路径的截距满足 $x_k\le c_k/b$、$y_k\le c_k/a$，从而 $x_k+y_k=O(\sqrt k)$。若退化在轴上，恰有 $L=k+1=x_k+y_k+1$，即 $k=x_k+y_k$，在大 $k$ 矛盾。故大 $k$ 可用 Pick 定理 $|P_k|=k-B(P_k)/2$，又 $B(P_k)\le2(x_k+y_k)=O(\sqrt k)$，所以 $0\le1-|P_k|/k=O(k^{-1/2})$。这个相对面积结论不需要证明混合面积的等号刚性，只有更强的 Hausdorff 形状极限需要它。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+**50.5 解。** 三角形面积 $\mathcal A=2\cdot8/2=8$，故最终缩放为 $1/\sqrt8$ 倍的原三角形，轴截距为 $2/\sqrt8=1/\sqrt2$、$8/\sqrt8=2\sqrt2$，面积恰一。有限 $k$ 的格点预算要求恰有 $k+1$ 点，甚至可能需要在某个斜率的整线上删掉部分共线格点。格点凸包的上边界于是可由多条边组成，或较小序号只退化为一条轴线段。这与宏观极限中的单条斜边并不矛盾。
+
+</div>

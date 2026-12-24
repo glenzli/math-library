@@ -106,6 +106,22 @@
 90. [第九十章 经验 Wasserstein-1 的尾部紧性判据与矩渐近](90_empirical_wasserstein_one_tail_tightness_and_moment_limits.md)
 91. [第九十一章 对固定目标的经验 Wasserstein-1 方向极限](91_empirical_w1_directional_limit_against_fixed_target.md)
 92. [第九十二章 双样本 Wasserstein-1 的桥方向极限及矩渐近](92_two_sample_w1_bridge_directional_limits_and_moments.md)
+93. [第九十三章 经验分布 Bootstrap 的条件 L¹ 桥极限](93_empirical_cdf_bootstrap_conditional_l1_bridge.md)
+94. [第九十四章 Wasserstein-1 方向 Bootstrap 的失效判据与有效改良](94_wasserstein_directional_bootstrap_failure_and_valid_alternatives.md)
+95. [第九十五章 指数间隔、经验分位过程与平滑总体的 Wasserstein-p 桥极限](95_uniform_order_spacing_quantile_process_and_wp_bridge.md)
+96. [第九十六章 固定目标与双样本的 Wasserstein-p 成本高斯极限](96_empirical_wp_fixed_target_twosample_gaussian_delta.md)
+97. [第九十七章 经验分位过程的 Bootstrap 复合表示与条件桥极限](97_bootstrap_quantile_process_uniform_composition.md)
+98. [第九十八章 一般 Wasserstein-p 的 Bootstrap 正距离与零距离分界](98_empirical_wp_bootstrap_positive_and_zero_distance.md)
+99. [第九十九章 一维运输中的熵位移凸性、HWI 与运输信息不等式](99_1d_entropy_displacement_convexity_hwi_and_transport.md)
+100. [第一百章 一维 Fokker–Planck 方程的分位梯度流与演化变分不等式](100_1d_quantile_fokker_planck_evi_contraction.md)
+101. [第一百零一章 相对熵的变分表示、弱下半连续与位移凸性推广](101_entropy_variational_formula_lsc_and_displacement_extension.md)
+102. [第一百零二章 分位 JKO 变分步、离散 EVI 与熵收敛](102_quantile_jko_minimization_discrete_evi_and_contraction.md)
+103. [第一百零三章 分位梯度流的连续极限、演化变分不等式与唯一性](103_jko_limit_evi.md)
+104. [第一百零四章 JKO 最优性的一阶变分与反射扩散的弱形式](104_jko_weak_fokker_planck.md)
+105. [第一百零五章 区间反射热核的镜像构造、余弦谱与概率半群](105_reflecting_heat_kernel_images_cosine.md)
+106. [第一百零六章 反射热流的熵耗散、Fisher 信息与谱衰减](106_reflecting_heat_entropy_fisher_spectral_decay.md)
+107. [第一百零七章 加权 Neumann Poincaré、不等式的曲率证书与 Brascamp–Lieb 界](107_weighted_poincare_brascamp_lieb_neumann.md)
+108. [第一百零八章 加权反射扩散的紧预解算子、谱半群与弱解唯一性](108_weighted_reflecting_diffusion_resolvent_spectral.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -194,3 +210,19 @@
 第八十九章由有限维中心极限定理与网格误差建立实线经验 Wasserstein-1 桥积分极限；第九十章证明尾积分紧性充要判据和精确一二阶矩渐近。
 
 第九十一章建立经验 W1 对固定目标的中心化方向极限；第九十二章建立双样本有效尺度桥方向极限与前两阶矩渐近。
+
+第九十三章建立经验 Bootstrap 条件 L¹ 桥过程极限及独立副本联合极限；第九十四章证明方向 W1 统计量普通 Bootstrap 充要有效性判据、小样本 Bootstrap 与数值方向微分改良。
+
+第九十五章建立指数间隔的分位过程与经验 Wasserstein-p 桥极限及全部有限阶矩渐近；第九十六章推导固定目标和双样本成本的高斯极限、方差严格正定性及零距离桥范数。
+
+第九十七章以独立均匀分位复合及渐近一致连续性建立 Bootstrap 条件分位桥与矩收敛；第九十八章建立一般 Wp 正距离 Bootstrap 高斯、零距离严格失效及重抽样替代方法和双样本推广。
+
+第九十九章建立一维分位熵位移凸性、HWI、运输-熵和对数 Sobolev 不等式；第一百章以无通量 Fokker–Planck 方程的分位梯度流证明 EVI、两解收缩及熵耗散。
+
+第一百零一章建立相对熵连续测试变分、弱下半连续、光滑恢复及一般位移凸性；第一百零二章建立分位 JKO 存在唯一、离散 EVI、收缩及时间紧性。
+
+第一百零三章严格传递分位 JKO 的连续 EVI 并证明唯一性；第一百零四章通过有限熵密度的空间变换导出弱反射扩散方程。
+
+第一百零五章构造反射热核的镜像和余弦谱半群；第一百零六章建立有限熵及正时间 Fisher 耗散、锐平方率与熵领先渐近。
+
+第一百零七章建立加权 Neumann Poincaré 与 Brascamp–Lieb 曲率证书；第一百零八章构造紧预解谱扩散半群及弱概率解唯一性。

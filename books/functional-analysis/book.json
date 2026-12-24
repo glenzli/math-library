@@ -624,6 +624,86 @@
       "title": "第一百二十二章 Lipschitz 截面的有限维线性化与 Rademacher 阻碍"
     },
     {
+      "id": "uniform-local-linear-liftings-and-bidouble-dual-sections",
+      "file": "123_uniform_local_linear_liftings_and_bidouble_dual_sections.md",
+      "title": "第一百二十三章 一致有限维线性提升、双对偶截面与对偶分裂"
+    },
+    {
+      "id": "l-infty-c0-local-liftings-and-phillips-noncomplementation",
+      "file": "124_l_infty_c0_local_liftings_and_phillips_noncomplementation.md",
+      "title": "第一百二十四章 ℓ∞/c₀ 的可分子空间等距提升与显式对偶分裂"
+    },
+    {
+      "id": "separable-lipschitz-section-cube-averaging-linearization",
+      "file": "125_separable_lipschitz_section_cube_averaging_linearization.md",
+      "title": "第一百二十五章 可分 Banach 商的局部 Lipschitz 截面与累积立方平均"
+    },
+    {
+      "id": "lipschitz-free-spaces-and-isometric-linear-lifting",
+      "file": "126_lipschitz_free_spaces_and_isometric_linear_lifting.md",
+      "title": "第一百二十六章 Lipschitz 自由空间、线性化泛性质及等距提升"
+    },
+    {
+      "id": "lipschitz-free-molecule-norm-and-finite-transport",
+      "file": "127_lipschitz_free_molecule_norm_and_finite_transport.md",
+      "title": "第一百二十七章 Lipschitz 自由空间的分子范数与有限运输最小化"
+    },
+    {
+      "id": "lipschitz-free-real-trees-length-measure-l1",
+      "file": "128_lipschitz_free_real_trees_length_measure_l1.md",
+      "title": "第一百二十八章 树度量的 Lipschitz 自由空间与长度 L¹ 表示"
+    },
+    {
+      "id": "lipschitz-free-approximation-property-compact-doubling",
+      "file": "129_lipschitz_free_approximation_property_compact_doubling.md",
+      "title": "第一百二十九章 Lipschitz 自由空间的逼近性质与紧倍增度量"
+    },
+    {
+      "id": "lipschitz-free-banach-bap-equivalence-and-mollification",
+      "file": "130_lipschitz_free_banach_bap_equivalence_and_mollification.md",
+      "title": "第一百三十章 有限维自由空间的度量逼近与 Banach 空间 BAP 等价"
+    },
+    {
+      "id": "real-interpolation-k-functional-rearrangement-and-lorentz",
+      "file": "131_real_interpolation_k_functional_rearrangement_and_lorentz.md",
+      "title": "第一百三十一章 实插值的 K 泛函、递减重排与 Lorentz 空间"
+    },
+    {
+      "id": "marcinkiewicz-weak-type-interpolation-and-endpoints",
+      "file": "132_marcinkiewicz_weak_type_interpolation_and_endpoints.md",
+      "title": "第一百三十二章 Marcinkiewicz 弱型插值与端点的强弱差别"
+    },
+    {
+      "id": "kolmogorov-riesz-compactness-translation-and-tails",
+      "file": "133_kolmogorov_riesz_compactness_translation_and_tails.md",
+      "title": "第一百三十三章 Kolmogorov–Riesz 紧致性：平移模、空间尾与有限秩投影"
+    },
+    {
+      "id": "compact-interpolation-l1-linfty-finite-rank-contractions",
+      "file": "134_compact_interpolation_l1_linfty_finite_rank_contractions.md",
+      "title": "第一百三十四章 L¹–L∞ 的紧插值、有限秩压缩与局部积分算子"
+    },
+    {
+      "id": "hausdorff-kuratowski-noncompactness",
+      "file": "135_hausdorff_kuratowski_noncompactness.md",
+      "title": "第一百三十五章 Hausdorff 与 Kuratowski 非紧性指标、凸包及本质范数"
+    },
+    {
+      "id": "darbo-condensing-fixed-point",
+      "file": "136_darbo_condensing_fixed_point.md",
+      "title": "第一百三十六章 Darbo 非紧性收缩、凝聚映射及不动点存在性"
+    },
+    {
+      "id": "hilbert-nonexpansive-demiclosed-browder",
+      "file": "137_hilbert_nonexpansive_demiclosed_browder.md",
+      "title": "第一百三十七章 Hilbert 非扩张映射、不动点存在与隐式锚定强收敛"
+    },
+    {
+      "id": "mann-halpern-convergence-residual",
+      "file": "138_mann_halpern_convergence_residual.md",
+      "title": "第一百三十八章 Krasnoselskii–Mann 平均迭代的弱收敛与 Halpern 的强锚定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

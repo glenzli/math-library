@@ -224,6 +224,26 @@
       "title": "第四十二章　用同一批随机样本逼近所有位置，平均最近距离是否也有确定常数"
     },
     {
+      "id": "random-subspace-projection-beta-covariance-and-entries",
+      "file": "43_random_subspace_projection_beta_covariance_and_entries.md",
+      "title": "第四十三章　将固定向量投到随机子空间，为什么保留的长度比例具有 Beta 分布"
+    },
+    {
+      "id": "gaussian-random-projections-chi-square-concentration-and-jl",
+      "file": "44_gaussian_random_projections_chi_square_concentration_and_jl.md",
+      "title": "第四十四章　为什么只需对数级个随机坐标，就能同时近似整批点之间的距离"
+    },
+    {
+      "id": "gaussian-softmax-comparison-and-sudakov-width",
+      "file": "45_gaussian_softmax_comparison_and_sudakov_width.md",
+      "title": "第四十五章　比较一组相关高斯读数时，为什么只看两两增量的方差就能限制最大值"
+    },
+    {
+      "id": "gaussian-width-chaining-and-dudley-entropy-integral",
+      "file": "46_gaussian_width_chaining_and_dudley_entropy_integral.md",
+      "title": "第四十六章　一组几何点为何不能只数一次覆盖球，用每个尺度的增量怎样控制高斯宽度"
+    },
+    {
       "id": "solutions",
       "title": "习题解答",
       "file": "SOLUTIONS.md"

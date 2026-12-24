@@ -144,6 +144,22 @@
 120. [第一百二十章 Rademacher 截断的非线性有界提升](120_nonlinear_bounded_lifting_by_rademacher_truncation.md)
 121. [第一百二十一章 可分 Banach 商的连续齐次截面与残差构造](121_separable_banach_quotients_continuous_homogeneous_sections.md)
 122. [第一百二十二章 Lipschitz 截面的有限维线性化与 Rademacher 阻碍](122_lipschitz_section_linearization_and_rademacher_obstruction.md)
+123. [第一百二十三章 一致有限维线性提升、双对偶截面与对偶分裂](123_uniform_local_linear_liftings_and_bidouble_dual_sections.md)
+124. [第一百二十四章 ℓ∞/c₀ 的可分子空间等距提升与显式对偶分裂](124_l_infty_c0_local_liftings_and_phillips_noncomplementation.md)
+125. [第一百二十五章 可分 Banach 商的局部 Lipschitz 截面与累积立方平均](125_separable_lipschitz_section_cube_averaging_linearization.md)
+126. [第一百二十六章 Lipschitz 自由空间、线性化泛性质及等距提升](126_lipschitz_free_spaces_and_isometric_linear_lifting.md)
+127. [第一百二十七章 Lipschitz 自由空间的分子范数与有限运输最小化](127_lipschitz_free_molecule_norm_and_finite_transport.md)
+128. [第一百二十八章 树度量的 Lipschitz 自由空间与长度 L¹ 表示](128_lipschitz_free_real_trees_length_measure_l1.md)
+129. [第一百二十九章 Lipschitz 自由空间的逼近性质与紧倍增度量](129_lipschitz_free_approximation_property_compact_doubling.md)
+130. [第一百三十章 有限维自由空间的度量逼近与 Banach 空间 BAP 等价](130_lipschitz_free_banach_bap_equivalence_and_mollification.md)
+131. [第一百三十一章 实插值的 K 泛函、递减重排与 Lorentz 空间](131_real_interpolation_k_functional_rearrangement_and_lorentz.md)
+132. [第一百三十二章 Marcinkiewicz 弱型插值与端点的强弱差别](132_marcinkiewicz_weak_type_interpolation_and_endpoints.md)
+133. [第一百三十三章 Kolmogorov–Riesz 紧致性：平移模、空间尾与有限秩投影](133_kolmogorov_riesz_compactness_translation_and_tails.md)
+134. [第一百三十四章 L¹–L∞ 的紧插值、有限秩压缩与局部积分算子](134_compact_interpolation_l1_linfty_finite_rank_contractions.md)
+135. [第一百三十五章 Hausdorff 与 Kuratowski 非紧性指标、凸包及本质范数](135_hausdorff_kuratowski_noncompactness.md)
+136. [第一百三十六章 Darbo 非紧性收缩、凝聚映射及不动点存在性](136_darbo_condensing_fixed_point.md)
+137. [第一百三十七章 Hilbert 非扩张映射、不动点存在与隐式锚定强收敛](137_hilbert_nonexpansive_demiclosed_browder.md)
+138. [第一百三十八章 Krasnoselskii–Mann 平均迭代的弱收敛与 Halpern 的强锚定](138_mann_halpern_convergence_residual.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -260,3 +276,19 @@
 第一百一十九章建立 Rademacher 系数 Hilbert 商及严格奇异满射性质；第一百二十章构造有界截断提升并证明有限维线性右逆的最优范数代价。
 
 第一百二十一章建立可分 Banach 商的连续齐次截面与残差构造；第一百二十二章建立有限维 Lipschitz 截面线性化及 Rademacher 系数满射的局部 Lipschitz 阻碍。
+
+第一百二十三章以紧性建立一致局部提升的双对偶截面、弱星连续性判据及自反核整体提升；第一百二十四章建立 ℓ∞/c₀ 可分子空间等距提升和显式范数一对偶分裂，连接 Phillips 非补反例。
+
+第一百二十五章以可和方向立方平均证明可分局部 Lipschitz 截面的整体线性化；第一百二十六章建立 Lipschitz 自由空间泛性质、重心等距提升和实线 L¹ 具体模型。
+
+第一百二十七章以 Hahn–Banach 分子范数和有限流消环证明 Lipschitz 自由空间最优运输公式；第一百二十八章建立树切割范数和可分实树自由空间的长度 L¹ 等距表示。
+
+第一百二十九章以有限点度量逼近、倍增网及局部权重建立紧倍增自由空间 BAP；第一百三十章以对数截断和平滑有限维值域逼近建立有限维自由空间 MAP 及可分 Banach BAP 等价。
+
+第一百三十一章建立实插值 K 泛函、精确 L¹/L∞ 重排公式及 Lorentz 范数等价；第一百三十二章以振幅拆分证明 Marcinkiewicz 弱型插值、端点失败及极大算子应用。
+
+第一百三十三章建立 Kolmogorov–Riesz 紧致性判据、分片均值的平移和尾误差证书；第一百三十四章以有限秩共同压缩证明 L¹–L∞ 紧插值及局部卷积应用。
+
+第一百三十五章构造 Hausdorff/Kuratowski 非紧性指标、闭凸包稳定性及 Hilbert 值域本质范数；第一百三十六章建立 Darbo 与严格凝聚映射的不动点定理。
+
+第一百三十七章建立 Hilbert 非扩张映射的半闭原则、存在与隐式投影强收敛；第一百三十八章推导 Mann 残差弱收敛及 Halpern 锚定强收敛。

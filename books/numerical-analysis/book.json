@@ -454,6 +454,86 @@
       "title": "第八十八章 Tseng 前向–后向–前向法及单调复合包含"
     },
     {
+      "id": "forward-reflected-backward-single-evaluation-splitting",
+      "file": "89_forward_reflected_backward_single_evaluation_splitting.md",
+      "title": "第八十九章 前向–反射–后向法与单次新映射评价的分裂迭代"
+    },
+    {
+      "id": "forward-reflected-backward-inexact-residual-and-ergodic-gap",
+      "file": "90_forward_reflected_backward_inexact_residual_and_ergodic_gap.md",
+      "title": "第九十章 不精确 FRB 的残差预算与遍历间隙证书"
+    },
+    {
+      "id": "tseng-fbf-backtracking-local-lipschitz",
+      "file": "91_tseng_fbf_backtracking_local_lipschitz.md",
+      "title": "第九十一章 Tseng FBF 的局部 Lipschitz 回溯与非全局光滑包含"
+    },
+    {
+      "id": "tseng-fbf-adaptive-nonmonotone-slope-budget",
+      "file": "92_tseng_fbf_adaptive_nonmonotone_slope_budget.md",
+      "title": "第九十二章 无回溯自适应 FBF 的步长比扰动与全程残差预算"
+    },
+    {
+      "id": "stochastic-extragradient-adaptive-unbiased-oracle-gap",
+      "file": "93_stochastic_extragradient_adaptive_unbiased_oracle_gap.md",
+      "title": "第九十三章 双随机评价额外梯度法与真正的期望遍历间隙"
+    },
+    {
+      "id": "strongly-monotone-stochastic-extragradient-last-iterate-and-batches",
+      "file": "94_strongly_monotone_stochastic_extragradient_last_iterate_and_batches.md",
+      "title": "第九十四章 强单调随机额外梯度的末次迭代收敛与采样预算"
+    },
+    {
+      "id": "randomized-kaczmarz-consistent-row-projection-and-sampling",
+      "file": "95_randomized_kaczmarz_consistent_row_projection_and_sampling.md",
+      "title": "第九十五章 随机 Kaczmarz 法、秩亏解选择与行抽样设计"
+    },
+    {
+      "id": "extended-randomized-kaczmarz-inconsistent-least-squares",
+      "file": "96_extended_randomized_kaczmarz_inconsistent_least_squares.md",
+      "title": "第九十六章 不相容最小二乘的扩展随机 Kaczmarz 法"
+    },
+    {
+      "id": "randomized-coordinate-descent-weighted-rates-and-certificates",
+      "file": "97_randomized_coordinate_descent_weighted_rates_and_certificates.md",
+      "title": "第九十七章 随机坐标下降的加权收敛率、采样设计与误差证书"
+    },
+    {
+      "id": "svrg-variance-reduction-epoch-convergence",
+      "file": "98_svrg_variance_reduction_epoch_convergence.md",
+      "title": "第九十八章 有限和优化的 SVRG 方差缩减与周期收敛"
+    },
+    {
+      "id": "saga-gradient-table-lyapunov-linear-rate",
+      "file": "99_saga_gradient_table_lyapunov_linear_rate.md",
+      "title": "第九十九章 SAGA 梯度表的条件方差、联合势函数与线性收敛"
+    },
+    {
+      "id": "sarah-recursive-gradient-martingale-error-and-epoch-rate",
+      "file": "100_sarah_recursive_gradient_martingale_error_and_epoch_rate.md",
+      "title": "第一百章 SARAH 递归梯度、条件鞅差误差与周期收敛"
+    },
+    {
+      "id": "bfgs-secant-positive-quadratic-finite",
+      "file": "101_bfgs_secant_positive_quadratic_finite.md",
+      "title": "第一百零一章 BFGS 拟 Newton 更新的正定割线、逆公式与二次有限终止"
+    },
+    {
+      "id": "bfgs-wolfe-trace-determinant-global-rate",
+      "file": "102_bfgs_wolfe_trace_determinant_global_rate.md",
+      "title": "第一百零二章 BFGS 的 Wolfe 条件、迹行列式势函数与全局线性率"
+    },
+    {
+      "id": "lbfgs-two-loop-finite-memory",
+      "file": "103_lbfgs_two_loop_finite_memory.md",
+      "title": "第一百零三章 L-BFGS 的有限曲率记忆、双循环递推与隐式矩阵"
+    },
+    {
+      "id": "lbfgs-spectral-bounds-wolfe-convergence",
+      "file": "104_lbfgs_spectral_bounds_wolfe_convergence.md",
+      "title": "第一百零四章 有限记忆 BFGS 的统一谱界及 Wolfe 全局收敛"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

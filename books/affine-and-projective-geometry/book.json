@@ -219,6 +219,16 @@
       "title": "第四十一章　两张二次超曲面的交为什么恰有那么多极大线性空间"
     },
     {
+      "id": "hilbert-cross-ratio-support-metric-and-completeness",
+      "file": "42_hilbert_cross_ratio_support_metric_and_completeness.md",
+      "title": "第四十二章　把交比放进任意有界凸域，为什么仍得到一套完整的度量"
+    },
+    {
+      "id": "hilbert-simplex-variation-norm-and-geodesics",
+      "file": "43_hilbert_simplex_variation_norm_and_geodesics.md",
+      "title": "第四十三章　为什么一块开单形的射影交比距离会变成对数坐标中的范数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -419,6 +419,96 @@
       "title": "第八十一章 Eisenstein 格点级数与模判别式恒等式"
     },
     {
+      "id": "ramanujan-differential-identities",
+      "file": "82_ramanujan-differential-identities.md",
+      "title": "第八十二章 Ramanujan 微分恒等式与模协变导数"
+    },
+    {
+      "id": "modular-j-ramification-and-schwarzian",
+      "file": "83_modular-j-ramification-and-schwarzian.md",
+      "title": "第八十三章 模不变量 j 的微分关系、分歧与 Schwarzian 方程"
+    },
+    {
+      "id": "modular-forms-polynomial-ring-and-dimension-formula",
+      "file": "84_modular_forms_polynomial_ring_and_dimension_formula.md",
+      "title": "第八十四章 全模群全纯模形式的分级多项式代数"
+    },
+    {
+      "id": "modular-invariant-function-field-and-weakly-holomorphic-forms",
+      "file": "85_modular_invariant_function_field_and_weakly_holomorphic_forms.md",
+      "title": "第八十五章 模不变量函数域与弱全纯模形式的 Laurent 结构"
+    },
+    {
+      "id": "modular-quotient-compactification-and-j-orbit-classification",
+      "file": "86_modular_quotient_compactification_and_j_orbit_classification.md",
+      "title": "第八十六章 完备化模空间与模不变量 j 的轨道分类"
+    },
+    {
+      "id": "modular-form-valence-formula-and-divisor-orders",
+      "file": "87_modular_form_valence_formula_and_divisor_orders.md",
+      "title": "第八十七章 亚纯模形式的价数公式与零极点阶"
+    },
+    {
+      "id": "theta-duplication-quartic-lambda-and-j-relation",
+      "file": "88_theta_duplication_quartic_lambda_and_j_relation.md",
+      "title": "第八十八章 Theta 倍换、Jacobi 四次恒等式与模 λ 函数"
+    },
+    {
+      "id": "lambda-gamma2-orbits-and-three-cusps",
+      "file": "89_lambda_gamma2_orbits_and_three_cusps.md",
+      "title": "第八十九章 主同余群 Γ(2) 的模 λ 轨道分类与三个尖点"
+    },
+    {
+      "id": "theta-agm-elliptic-integral-and-nome-inversion",
+      "file": "90_theta_agm_elliptic_integral_and_nome_inversion.md",
+      "title": "第九十章 Theta 算术几何平均、椭圆积分与实 nome 反演"
+    },
+    {
+      "id": "legendre-nome-derivative-picard-fuchs-schwarzian",
+      "file": "91_legendre_nome_derivative_picard_fuchs_schwarzian.md",
+      "title": "第九十一章 Legendre nome 导数、Picard–Fuchs 方程与 Schwarzian 逆坐标"
+    },
+    {
+      "id": "elliptic-second-kind-agm-correction-certified-tails",
+      "file": "92_elliptic_second_kind_agm_correction_certified_tails.md",
+      "title": "第九十二章 第二类完全椭圆积分的 AGM 校正与严格尾证书"
+    },
+    {
+      "id": "theta-logarithmic-derivatives-e2-elliptic-second-kind",
+      "file": "93_theta_logarithmic_derivatives_e2_elliptic_second_kind.md",
+      "title": "第九十三章 Theta 对数导数、拟模 E₂ 与第二类椭圆积分"
+    },
+    {
+      "id": "weierstrass-elliptic-lattice-ode",
+      "file": "94_weierstrass_elliptic_lattice_ode.md",
+      "title": "第九十四章 Weierstrass 椭圆函数的格点构造、三次方程与半周期"
+    },
+    {
+      "id": "weierstrass-addition-jacobi-real",
+      "file": "95_weierstrass_addition_jacobi_real.md",
+      "title": "第九十五章 Weierstrass 加法公式、矩形周期与 Jacobi 反演"
+    },
+    {
+      "id": "weierstrass-zeta-sigma-legendre",
+      "file": "96_weierstrass_zeta_sigma_legendre.md",
+      "title": "第九十六章 Weierstrass ζ 与 σ 的正规级数、零点和准周期"
+    },
+    {
+      "id": "sigma-addition-theta-e2-quasiperiod",
+      "file": "97_sigma_addition_theta_e2_quasiperiod.md",
+      "title": "第九十七章 Sigma 加法公式、Theta 互证与准模 E₂ 常数"
+    },
+    {
+      "id": "weierstrass-torsion-trace-sigma-multiplication",
+      "file": "98_weierstrass_torsion_trace_sigma_multiplication.md",
+      "title": "第九十八章 Weierstrass 扭点平移求和、乘法迹与 σ 乘积公式"
+    },
+    {
+      "id": "weierstrass-multiplication-rational-degree",
+      "file": "99_weierstrass_multiplication_rational_degree.md",
+      "title": "第九十九章 Weierstrass 整数乘法的有理函数、递推与极点次数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -55,6 +55,15 @@
 41. [把 Hamilton 向量场投影到少数多项式上，为什么多取求积点就能精确守能](41_legendre_projected_line_integral_and_polynomial_energy.md)
 42. [守能投影法有更多求积节点，为什么线性稳定函数却没有变](42_projected_runge_kutta_rank_stability_and_symplectic_defect.md)
 
+43. [随时间变化的矩阵为什么不能先取平均再指数化，首个交换子从哪里来](43_centered_magnus_logarithm_and_matrix_group_invariants.md)
+44. [只在两个时间点取矩阵，用两次指数怎样得到无显式交换子的四阶步](44_two_exponential_commutator_free_fourth_order.md)
+
+45. [当矩阵向量场还依赖当前位置，怎样把普通四阶 Runge–Kutta 搬进 Lie 群](45_exponential_chart_runge_kutta_munthe_kaas_and_dexp.md)
+46. [若矩阵指数比较昂贵，能否用有理 Cayley 坐标仍得到四阶的保群步](46_cayley_chart_runge_kutta_group_constraints_and_phase.md)
+
+47. [矩阵只沿相似轨道运动时，怎样设计一步更新使整个谱精确不变](47_matrix_lax_isospectral_midpoint_and_cayley_similarity.md)
+48. [等谱中点步何时还是 Poisson 映射，怎样从一对共轭矩阵变量严格推导](48_trace_poisson_reduction_and_coadjoint_leaf_symplecticity.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -80,3 +89,9 @@
 第三十九、四十章由 Gauss 正交求积证明任意阶段 Gauss 配点的精确辛性、对称性及端点2s阶收敛，并独立证明左半平面阶段可逆、Padé稳定函数及振子精确模长与相位滞后首项。
 
 第四十一章将 Legendre 投影与 Gauss 积分节点数分离，证明多项式 Hamilton 守能、一般能量误差及端点超收敛；第四十二章给出低秩阶段表、与 Gauss 一致的线性稳定函数和显式秩二辛条件缺失，构造非线性守能非保辛反例。
+
+第四十三章从非自治矩阵流的迭代积分推导中心化三阶 Magnus 对数、保持形式的矩阵指数及反演；第四十四章以两个时间采样匹配两指数乘积的交换子，构造精确保持形式的四阶步，验证错误顺序及上三角模型的精确局部误差。
+
+第四十五章推导指数右平凡化微分及逆交换子级数，建立非自治非线性 Lie 群四阶 RKMK 与一次截断反例；第四十六章推导 Cayley 逆微分的精确三因子式，证明四阶有理图积分及常旋转相位误差首项。
+
+第四十七、四十八章在纯抽象矩阵空间建立Lax等谱中点、Cayley精确相似与二阶/反步；再用Q转置乘P的正则Poisson约化证明迹Lie–Poisson保持及相似叶辛性，并给出了非谱Hamilton能量不保的代数反例。

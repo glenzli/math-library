@@ -229,6 +229,26 @@
       "title": "第四十三章　把许多连续的旗层合并成大块，怎样算出实部分旗的杯积与可定向性"
     },
     {
+      "id": "round-sphere-fixed-endpoint-energy-and-conjugate-index",
+      "file": "44_round_sphere_fixed_endpoint_energy_and_conjugate_index.md",
+      "title": "第四十四章　圆球上固定两端的测地线走得越长，为什么能量下降方向就越多"
+    },
+    {
+      "id": "round-sphere-free-loop-bott-index-and-negative-bundles",
+      "file": "45_round_sphere_free_loop_bott_index_and_negative_bundles.md",
+      "title": "第四十五章　自由环路里的大圆每多走一圈，为什么形成整族新的 Morse–Bott 临界点"
+    },
+    {
+      "id": "path-loop-serre-homology-and-morse-indices",
+      "file": "46_path_loop_serre_homology_and_morse_indices.md",
+      "title": "第四十六章　两端之间有无穷多条测地线，怎样知道它们真的给出不同的同调类"
+    },
+    {
+      "id": "loop-sphere-pontryagin-and-divided-power-cohomology",
+      "file": "47_loop_sphere_pontryagin_and_divided_power_cohomology.md",
+      "title": "第四十七章　把两条环路先后走完，为什么奇偶维球面得到不同的杯积环"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

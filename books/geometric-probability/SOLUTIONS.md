@@ -1639,3 +1639,148 @@ $k=1,p=2$ 时化简为 $L^2/[2(n+1)(n+2)]$。最大可能半径 $L/2$ 的端点�
 **解 42.5。** 等间距误差由 (42.9) 为 $L/(4n)=3/n$，凸性证明最小。均匀随机期望 (42.10) 为 $6/(n+1)$，而 (42.8) 给 $nZ_n\to6$ 几乎必然。因此 $Z_n/(3/n)\to2$ 几乎必然。三个不等间隙的实际误差为 $(2^2+4^2+6^2)/(4\cdot12)=56/48=7/6$，确实大于 $n=3$ 时最优误差一。
 
 </div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** 形状参数为 $(2,3)$；均值 $2/5$。由 (43.5)，方差 $2\cdot4\cdot6/(10^2\cdot12)=1/25$。三阶矩由 (43.4) 为 $2\cdot3\cdot4/(5\cdot6\cdot7)=4/35$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** 此时为 $\operatorname{Beta}(1/2,1)$ 分布，密度 $(1/2)x^{-1/2}$。从零积分到 $x$ 得分布函数 $\sqrt{x}$，在两个端点零与一分别取零与一。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** 此时 $V_0=2\cdot2\cdot6/(8^2\cdot10)=3/80$。正交时因子为 $-1/7$，得 $-3/560$；当内积平方为 $1/8$ 时因子为零，故协方差零；同方向时因子一，得 $3/80$。最后一个恰是单个投影比例的方差。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 每个方向的方差均为 $V_0$，不同的正交方向协方差为 $-V_0/(d-1)$。故
+
+$$
+\operatorname{Var}(\overline X)=\frac{1}{m^2}
+\left(mV_0-\frac{m(m-1)V_0}{d-1}\right)
+=\frac{V_0}{m}\frac{d-m}{d-1}.
+$$
+
+$m=d$ 时为零，因为此时 $\sum_{j=1}^d X_{u_j}$ 就是投影矩阵在一组正交基上对角元之和，恒为 $k$，其平均恒为 $k/d$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** $\mathbb E P_{11}^2=k(k+2)/(d(d+2))=8/35$；由 (43.7)，$\mathbb E P_{12}^2=k(d-k)/(d(d-1)(d+2))=6/140=3/70$。于是 $8/35+4(3/70)=2/5$，恰为 $\mathbb E P_{11}=k/d$。这也核对了幂等式 $(P^2)_{11}=\sum_j P_{1j}^2=P_{11}$ 的期望。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**解 44.1。** 上尾不超过 $\exp[-50(1/2-\log(3/2))]$；下尾不超过 $\exp[-50(-1/2-\log(1/2))]$。粗总界从 (44.2) 为 $2\exp[-100(1/2)^2/8]=2e^{-25/8}$。前两式保留了上、下尾不同形状。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**解 44.2。** $M=101\cdot100/2=5050$。由 (44.5)，可取 $k=\lceil32\log(101000)\rceil$。这个充分维数大于五十（例如 $101000>e^2$ 即给 $32\log(101000)>64$）；所以若原空间维数为五十，该粗充分界并不保证降维，直接取恒等映射即可精确保距。不能从这个上界推断更低维映射一定不存在。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**解 44.3。** 两正值的比值落在 $[0.95/1.05,\ 1.05/0.95]=[19/21,\ 21/19]$，故对一的偏差至多 $\max(2/21,2/19)=2/19\approx0.10526<0.11$，足以保证所要求的误差。分子分母相关并不影响这个确定性区间估计。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**解 44.4。** 由极化恒等式，原内积为零，所以
+
+$$
+|\langle Ax,Ay\rangle|\le
+\frac{\varepsilon}{4}(|x+y|^2+|x-y|^2)
+=\frac{\varepsilon}{4}(2+2)=\varepsilon.
+$$
+
+相对内积误差通常以 $|\langle x,y\rangle|$ 为分母，此处为零，无法定义有限的非零相对误差尺度；只能作上述绝对误差声明。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**解 44.5。** 由秩–零度定理，$\ker A$ 含非零向量 $v$，取两点 $0,v$，投影后都为零而原距离为 $|v|>0$，平方距离比例为零。定理 44.2 只对取样前预先固定的有限点集给高概率保证；上述反例是在已知矩阵后从它的核中挑选点对，违背固定点集的假设，故不矛盾。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1 解。** $f_\beta(0,a)=\beta^{-1}\log(1+e^{\beta a})$。若 $a\ge0$，减去 $a$ 后是 $\beta^{-1}\log(1+e^{-\beta a})$；若 $a\le0$，最大值为零，差即 $\beta^{-1}\log(1+e^{\beta a})$。统一写为 $\beta^{-1}\log(1+e^{-\beta|a|})\in[0,\log2/\beta]$，核对 (45.1)。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2 解。** 令 $\widetilde X_i=X_i+Z$，则 $\widetilde X_i-\widetilde X_j=X_i-X_j$，增量方差完全相同。对每个样本，$\max_i(X_i+Z)=Z+\max_iX_i$。取期望、用 $\mathbb EZ=0$，得最大值期望不变；这一步甚至不需要独立性，独立性只是保证比较对象仍是中心高斯族的一种充分方式。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3 解。** $\sup_{x\in T}g\cdot x=|\langle g,v\rangle|$，为方差 $\|v\|^2$ 的中心高斯的绝对值，故 $w(T)=\|v\|\sqrt{2/\pi}$。若 $v\ne0$，点数二、分离距离 $2\|v\|$，(45.9) 给下界 $\sqrt2c_0\|v\|\sqrt{\log2}$，与精确值同为 $\|v\|$ 乘绝对常数，但常数不锐。$v=0$ 时宽度为零。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4 解。** $X_1-X_2=2g$，方差四；$Y_1-Y_2=h_1-h_2$ 的方差为二。因此定理 45.2 给 $\mathbb E\max X_i\ge\mathbb E\max Y_i$。直接算 $\max X_i=|g|$，期望 $\sqrt{2/\pi}$。用 $\max(h_1,h_2)=(h_1+h_2+|h_1-h_2|)/2$，期望为 $\frac12\sqrt2\sqrt{2/\pi}=1/\sqrt\pi$，故确实严格较小。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5 解。** 标准坐标单位向量的两两距离是 $\sqrt2$，所以 $d\ge2$ 时 (45.9) 给 $w(T)\ge c_0\sqrt{\log d}$。若只知道 $T$ 包含一支坐标向量，最大值比较中的独立样本规模为一，$\mathbb E g_1=0$；不能推出任何严格正的分离型下界（单点集合宽度确为零）。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1 解。** 取 $\sigma=2$，(46.1) 得 $\mathbb E\max_jZ_j\le2\sqrt{2\log M}$。其证明仅对各单变量使用高斯指数矩并求和，再利用对数的凹性；不对各变量的指数乘积求期望，所以完全不需要独立性。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2 解。** 对一维标准高斯 $g$，$\sup_{x\in[0,1]}gx=\max(g,0)$，故宽度为 $1/\sqrt{2\pi}$。用等距网点覆盖区间可使点数不超过 $1+\lceil1/r\rceil$；在 $0<r\le1$ 时它不超过 $3/r$，故熵积分不超过 $\int_0^1\sqrt{\log(3/r)}\,dr$。令 $r=e^{-u}$，积分变为 $\int_0^\infty\sqrt{\log3+u}\,e^{-u}\,du<\infty$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3 解。** 因可以直接用全体 $T$ 覆盖，任意 $r>0$ 有 $N(T,r)\le m$，故 (46.4) 给 $w(T)\le12D\sqrt{\log m}$。另取固定 $x_0\in T$，所有中心变量 $\langle g,x-x_0\rangle$ 方差不超过 $D^2$，而 $\mathbb E\sup_{x\in T}\langle g,x-x_0\rangle=w(T)$。引理 46.1 直接得更优界 $D\sqrt{2\log m}$。若 $m=1$，两界都为零，与宽度相符。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4 解。** 对每个 $g$，线段上内积的最大值由某个端点取得，故两集合的支撑函数相同，期望也相同。若 $v\ne0$，两点集合在 $r<\|v\|$ 时只需要两个球覆盖；线段长 $2\|v\|$，每个半径 $r$ 的球沿该直线覆盖长度至多 $2r$，从而覆盖数至少 $\|v\|/r$，在 $r\downarrow0$ 时发散。熵及几何覆盖信息并不完全由宽度决定。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5 解。** 对任意固定 $g$，
+$\sup_{x\in T,y\in S}\langle g,x+y\rangle=\sup_{x\in T}\langle g,x\rangle+\sup_{y\in S}\langle g,y\rangle$，因为可以独立选择两项的最大点。取期望即证。给定长方体是各坐标线段 $[-a_i e_i,a_i e_i]$ 的 Minkowski 和；每条线段宽度为 $a_i\mathbb E|g_i|=a_i\sqrt{2/\pi}$，所以总宽度 $\sqrt{2/\pi}\sum_i a_i$。
+
+</div>

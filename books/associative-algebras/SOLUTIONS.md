@@ -2537,3 +2537,918 @@ $$
 归一性保证 $b_1=1$，这确为归一化上边界。因此整个相对 Brauer 群的每个元素的阶都整除 $n$。结合前一题，给定被 $L$ 分裂的次数 $m$ 的中心单代数，其类的阶同时整除 $m$ 与 $n$；若二者互素，则类为单位，所以原代数在底域上已经分裂。
 
 </div>
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+**解。** $D$ 的次数三，所以 $\dim_F D=9$。$A=M_4(D)$ 的次数为 $4\cdot3=12$，指数为三，总维数 $12^2=144$。其右理想由 $D^4$ 的右 $D$ 子空间参数化，该子空间的秩 $k$ 可为 $0,1,2,3,4$。约化维数为 $kd=3k$，故可能取
+$$
+ 0,3,6,9,12.
+$$
+对应的 $F$ 维数为次数十二乘约化维数，即 $0,36,72,108,144$。不存在约化维数一的右理想，故原代数不分裂。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+**解。** 算子属于 $J_U\cap J_{U'}$，恰当且仅当其全部列同时属于 $U$ 与 $U'$，也即其像含于 $U\cap U'$，这给第一个等式。对于和，若 $T=S+S'$ 且 $S\in J_U,S'\in J_{U'}$，则列向量之和属于 $U+U'$，故 $J_U+J_{U'}\subseteq J_{U+U'}$。反过来，若 $T\in J_{U+U'}$，其每一列 $t_j$ 可独立拆为 $u_j+u'_j$，其中 $u_j\in U,u'_j\in U'$。以两组列组成矩阵 $S,S'$，分别属于 $J_U,J_{U'}$，且 $T=S+S'$。这给反向包含。这里考察的是所有像含于指定空间的算子：对两个固定矩阵 $S,S'$，$\operatorname{im}(S+S')$ 一般只包含于 $\operatorname{im}S+\operatorname{im}S'$，不必等于，矩阵 $S'$ 取为 $-S\ne0$ 就是反例。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+**解。** $n=6,d=3$，按点存在判据，$\mathrm{SB}_h(A)(F)$ 非空恰当且仅当 $3\mid h$，在题给范围内只有 $h=3$。在代数闭包上各簇同构于 Grassmann 簇 $\operatorname{Gr}_h(\overline F^6)$，故维数 $h(6-h)$，依次为 $5,8,9,8,5$。没有 $F$ 值点并不表示簇为空或维数为零，它在分裂域上有整个相应维数的 Grassmann 簇。
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+**解。** 右理想由两列均在 $U$ 中的矩阵组成，即
+$$
+ J_U=\left\{\begin{pmatrix}a&b\\ta&tb\end{pmatrix}:a,b\in F\right\}.
+$$
+对任意 $C=\begin{pmatrix}p&q\\r&s\end{pmatrix}$，右乘得到
+$$
+ \begin{pmatrix}ap+br&aq+bs\\t(ap+br)&t(aq+bs)\end{pmatrix},
+$$
+仍在上述集合，因此确为右理想。其 $F$ 维数为二，代数次数二，故约化维数为一。这对应射影直线中有限参数 $t$ 的坐标片；另一条未覆盖直线 $F(0,1)^\mathsf T$ 对应第一行恒零的右理想。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+**解。** 在实数域上方程 $a^2+b^2+c^2=0$ 仅有零解，或直接由 $\mathbb H$ 是次数二的中心除代数得到其指数二，因此不存在约化维数一右理想。扩张到 $\mathbb C$ 后，记复数虚单位为 $\iota$，取矩阵表示
+$$
+ i\mapsto\begin{pmatrix}\iota&0\\0&-\iota\end{pmatrix},
+ \qquad j\mapsto\begin{pmatrix}0&1\\-1&0\end{pmatrix},
+ \qquad k\mapsto ij.
+$$
+它们满足 $i^2=j^2=-1,ij=-ji$，并且 $1,i,j,k$ 的像线性无关，从维数四知此为 $\mathbb H_\mathbb C\cong M_2(\mathbb C)$ 的同构。纯虚元素 $i+\iota j$ 对应非零矩阵 $\begin{pmatrix}\iota&\iota\\-\iota&-\iota\end{pmatrix}$，它平方为零，其像为直线 $U=\mathbb C(1,-1)^\mathsf T$。由 57.1，所有列在该直线中的矩阵构成约化维数一右理想；这给出一个具体的复值点。实际上所有 $\mathbb C^2$ 中的直线都产生这样的右理想，故复扩张后的簇为 $\mathbb P^1_\mathbb C$。
+
+</div>
+
+<div data-mb-solution="ch58-ex01-answer" data-mb-for="ch58-ex01">
+
+**解。** 由 (58.2)，在广义 Severi–Brauer 簇的函数域上，新的指数整除原指数六与所选约化维数 $h$ 的最大公因数。故当 $h=5$，最大公因数为一，必须分裂。当 $h=6$，最大公因数为六，新指数可能受到的整除约束为 $d'\in\{1,2,3,6\}$；本章没有证明它必取其中任何一个具体值。当 $h=8$，最大公因数为二，新指数只能为一或二，但不能仅凭该约束断言必定分裂。
+
+</div>
+
+<div data-mb-solution="ch58-ex02-answer" data-mb-for="ch58-ex02">
+
+**解。** $A=M_2(D)$ 的次数六、指数三。无限域上，58.3 的满次数分离子域定理给 $D$ 中一个次数三的分离域扩张 $E/F$，满次数子域分裂 $D$，从而分裂 $A$。所以 $\mathrm{SB}(A)(E)$ 非空。取该点的像，其剩余域 $\kappa$ 嵌入 $E$，且 $A_\kappa$ 分裂。由分裂域次数整除定理 $3\mid[\kappa:F]$，而 $[\kappa:F]\mid3$，故该剩余域为 $E$，给出次数三的分离闭点。对任一闭点同样有 $3\mid[\kappa(x):F]$，因而不可能存在次数一、二或四的闭点。
+
+</div>
+
+<div data-mb-solution="ch58-ex03-answer" data-mb-for="ch58-ex03">
+
+**解。** $X$ 是几何整簇，故其泛点的剩余域就是 $F(X)$；自然的泛点态射 $\operatorname{Spec}F(X)\to X$ 是一个 $F(X)$ 值点。根据 57.6，存在该点意味着 $A_{F(X)}$ 存在约化维数一右理想，故其指数为一即分裂。这个论证没有构造底域值点，不能反向推断 $A$ 在 $F$ 上分裂。例如 $F=\mathbb R,A=\mathbb H$ 时，$A$ 的指数为二，故 $X(\mathbb R)$ 为空，但 $X$ 仍是整簇，其函数域泛点给出约化维数一右理想，$\mathbb H\otimes_\mathbb R\mathbb R(X)$ 分裂。这只是扩域后的现象，不意味着原代数已经分裂。
+
+</div>
+
+<div data-mb-solution="ch58-ex04-answer" data-mb-for="ch58-ex04">
+
+**解。** $D$ 次数四，$A=M_3(D)$ 次数十二，二者 Brauer 类相同。因此定理给出
+$$
+ \mathrm{SB}(D)\times\mathbb P_F^{11}
+ \quad\dashrightarrow\quad
+ \mathrm{SB}(A)\times\mathbb P_F^3
+$$
+的双有理等价。左侧维数为 $(4-1)+11=14$，右侧为 $(12-1)+3=14$。这个结论不是说两个原簇双有理：原簇的维数分别为三与十一，无法在不添加超越变量的情况下双有理。两边添加的射影空间恰补据各自所缺的维数。
+
+</div>
+
+<div data-mb-solution="ch58-ex05-answer" data-mb-for="ch58-ex05">
+
+**解。** 若存在有理映射 $\mathbb P_F^q\dashrightarrow\mathrm{SB}(A)$，则它在某个非空开集 $U\subseteq\mathbb P_F^q$ 上是态射。由于 $F$ 无限，取与 $U$ 相交的标准仿射片，其中存在非空主开集 $D(f)$ 包含于 $U$；非零多项式 $f$ 在 $F^q$ 上不可能处处为零，故有 $F$ 值点位于 $U$。将该点代入态射得到 $\mathrm{SB}(A)$ 的 $F$ 值点，由判据知 $A$ 分裂。若 $q=0$，射影空间本身就是一点，论证直接成立。反之，若 $A$ 分裂，则 Severi–Brauer 簇为射影空间并存在 $F$ 值点；取映到该点的常值态射，就得到题中的有理映射。这里不要求映射占优，故反向对每个 $q\ge0$ 都成立。
+
+</div>
+
+<div data-mb-solution="ch59-ex01-answer" data-mb-for="ch59-ex01">
+
+**解。** 代数自身已为全矩阵代数，无需扩域。因为给定矩阵上三角，约化特征多项式为
+$$
+ \chi_a^\mathrm{red}(t)=(t-1)(t-3)(t+1)
+                         =t^3-3t^2-t+3.
+$$
+故约化迹为 $1+3-1=3$，约化范数为 $1\cdot3\cdot(-1)=-3$（这些整数都取其在 $F$ 中的像）。左乘算子作用在九维矩阵空间上，其特征多项式由 (59.5) 得
+$$
+ (t-1)^3(t-3)^3(t+1)^3.
+$$
+此式即使因特征使某些根重合仍成立。
+
+</div>
+
+<div data-mb-solution="ch59-ex02-answer" data-mb-for="ch59-ex02">
+
+**解。** $a=\begin{pmatrix}1&0\\0&0\end{pmatrix}$，所以 $\operatorname{Trd}(a)=1$、$\operatorname{Nrd}(a)=0$。左乘 $E_{11}$ 保留矩阵第一行而使第二行变为零，作用在四维向量空间上，有两个特征值一及两个特征值零，普通迹为 $2=0$ 在 $\mathbb F_2$ 中成立。故普通迹为零，却有非零约化迹；且代数次数二在底域中等于零，不存在可用来恢复的除法。
+
+</div>
+
+<div data-mb-solution="ch59-ex03-answer" data-mb-for="ch59-ex03">
+
+**解。** 四元数的标量部为一，三个纯虚分量为 $2,-1,3$，故约化迹为二、约化范数为 $1+4+1+9=15$。因此
+$$
+ \chi_a^\mathrm{red}(t)=t^2-2t+15,
+ \qquad \det(L_a)=15^2=225.
+$$
+由四元数共轭或约化 Cayley–Hamilton，
+$$
+ a^{-1}=\frac{1-2i+j-3k}{15}.
+$$
+确实 $a(1-2i+j-3k)=15=(1-2i+j-3k)a$，故是双侧逆元。
+
+</div>
+
+<div data-mb-solution="ch59-ex04-answer" data-mb-for="ch59-ex04">
+
+**解。** 选一个分裂同构，使 $a$ 对应矩阵 $T$。标量元素 $\lambda1$ 对应 $\lambda I_n$，所以
+$$
+ \chi_{a+\lambda1}^\mathrm{red}(t)
+ =\det(tI_n-T-\lambda I_n)
+ =\det((t-\lambda)I_n-T)
+ =\chi_a^\mathrm{red}(t-\lambda).
+$$
+约化迹直接由矩阵迹线性性得到 $\operatorname{Trd}(a+\lambda1)=\operatorname{Trd}(a)+n\lambda$。等式都在 $F$ 内成立并适用于任意特征。
+
+</div>
+
+<div data-mb-solution="ch59-ex05-answer" data-mb-for="ch59-ex05">
+
+**解。** 次数二时约化 Cayley–Hamilton 写作
+$$
+ a^2-\operatorname{Trd}(a)a+\operatorname{Nrd}(a)1=0.
+$$
+移项给
+$$
+ a(\operatorname{Trd}(a)1-a)=\operatorname{Nrd}(a)1
+ = (\operatorname{Trd}(a)1-a)a.
+$$
+当范数非零时将两边乘中心标量 $\operatorname{Nrd}(a)^{-1}$ 即得双侧逆元公式。这个推导只除以非零范数，没有除以次数二；当特征二时负号与正号相同，但上式的恒等式和逆元仍然成立。
+
+</div>
+
+<div data-mb-solution="ch60-ex01-answer" data-mb-for="ch60-ex01">
+
+**解。** 这里 $e=3,n=12$，分裂后的三个特征空间各有维数 $k=12/3=4$。中心化子 $C=C_A(E)$ 在 $E$ 上次数为四，所以
+$$
+ \dim_E C=4^2=16,\qquad\dim_F C=3\cdot16=48.
+$$
+对 $x\in E$，约化特征多项式是 $(N_{E/F}(t-x))^4$，比较迹范数得到
+$$
+ \operatorname{Trd}_A(x)=4\operatorname{Tr}_{E/F}(x),\qquad
+ \operatorname{Nrd}_A(x)=N_{E/F}(x)^4.
+$$
+其中迹公式中的四是底域里的整数标量，因此即使底域特征二、该标量为零，公式仍成立。
+
+</div>
+
+<div data-mb-solution="ch60-ex02-answer" data-mb-for="ch60-ex02">
+
+**解。** $n=2,e=2$，所以中心化子在 $E$ 上次数为一，必为 $E$ 自身。也能直接看出实四元数中与 $i$ 交换的恰为 $a+bi$ 形式的元素；$j,k$ 分量反交换。公式 (60.4) 中 $n/e=1$，于是
+$$
+ \operatorname{Trd}_{\mathbb H}(a+bi)=\operatorname{Tr}_{\mathbb C/\mathbb R}(a+b\iota)=2a,
+ \quad
+ \operatorname{Nrd}_{\mathbb H}(a+bi)=N_{\mathbb C/\mathbb R}(a+b\iota)=a^2+b^2.
+$$
+这与第五十九章完整四元数范数的纯 $i$ 分量特殊化一致。
+
+</div>
+
+<div data-mb-solution="ch60-ex03-answer" data-mb-for="ch60-ex03">
+
+**解。** 对矩阵单位，
+$$
+ \operatorname{Trd}(E_{ij}E_{kl})
+   =\delta_{jk}\operatorname{tr}(E_{il})
+   =\delta_{jk}\delta_{il}.
+$$
+因此每个基元 $E_{ij}$ 恰与 $E_{ji}$ 配对为一，Gram 矩阵为置换矩阵，任意域特征皆可逆。普通左乘迹配对等于 $2\operatorname{Trd}(ab)$，在特征二下恒为零。限制到标量子域 $F1$ 上，$B_A(\lambda1,\mu1)=2\lambda\mu=0$，而该子空间维数一，故限制型退化。这并不影响整个矩阵空间上配对的非退化。
+
+</div>
+
+<div data-mb-solution="ch60-ex04-answer" data-mb-for="ch60-ex04">
+
+**解。** 直接展开
+$$
+ \det(a+sb)=(u+sx)(v+sw)-s^2yz
+ =uv+s(vx+uw)+s^2(xw-yz).
+$$
+一次项系数为 $vx+uw$。另一方面 $\operatorname{Nrd}(a)=uv$，
+$$
+ a^{-1}b=\begin{pmatrix}x/u&y/u\\z/v&w/v\end{pmatrix},
+ \qquad
+ \operatorname{Trd}(a^{-1}b)=x/u+w/v.
+$$
+故 (60.6) 给 $uv(x/u+w/v)=vx+uw$，与直接展开一致；$u,v$ 非零保证这两个除法合法。
+
+</div>
+
+<div data-mb-solution="ch60-ex05-answer" data-mb-for="ch60-ex05">
+
+**解。** $\operatorname{Nrd}(1+i)=2$。形式展开
+$$
+ \operatorname{Nrd}(a+sb)=(1+st)^2+(1+sx)^2+s^2y^2+s^2z^2
+ =2+2s(t+x)+s^2(t^2+x^2+y^2+z^2).
+$$
+因此 $d\operatorname{Nrd}_a(b)=2(t+x)$。也可用 $a^{-1}=(1-i)/2$，乘出 $a^{-1}b$ 的实部为 $(t+x)/2$，所以其约化迹为 $t+x$，再乘原范数二得到同样结果。范数固定为二要求一阶项为零，故切方向为满足 $t+x=0$ 的全部实四元数 $b$，形成三维实线性空间。这里仅要求一阶变化为零，不能断言沿该切向量的整条直线范数恒为二。
+
+</div>
+
+<div data-mb-solution="ch61-ex01-answer" data-mb-for="ch61-ex01">
+
+**解。** 取矩阵单位 $a=E_{12},b=E_{21}$，则
+$$
+ [a,b]=E_{11}-E_{22}=E_{11}+E_{22}=I_2
+$$
+因为特征为二。全矩阵代数的约化迹就是普通矩阵迹，所以 $\operatorname{Trd}(I_2)=\operatorname{tr}(I_2)=2=0$ 在 $\mathbb F_2$ 中成立。这正符合 (61.1)：单位虽然非零，但在特征除以代数次数的情况下也位于约化迹的核中。
+
+</div>
+
+<div data-mb-solution="ch61-ex02-answer" data-mb-for="ch61-ex02">
+
+**解。** 对 $x=\begin{pmatrix}a&b\\d&e\end{pmatrix}$，直接计算
+$$
+ [c,x]=\begin{pmatrix}0&(\lambda-\mu)b\\(\mu-\lambda)d&0\end{pmatrix}.
+$$
+所以方程可解恰当且仅当 $z_{11}=z_{22}=0$，此时全部解为
+$$
+ x=\begin{pmatrix}
+ a&z_{12}/(\lambda-\mu)\\
+ z_{21}/(\mu-\lambda)&e
+ \end{pmatrix},\qquad a,e\in F\text{ 任意}.
+$$
+中心化子正好是对角矩阵子空间，对其按矩阵迹配对的正交补正好是零对角线矩阵，与 (61.2) 一致。一个迹为零但对角线非零的矩阵（例如 $\operatorname{diag}(1,-1)$）不在这个固定交换子的像内。
+
+</div>
+
+<div data-mb-solution="ch61-ex03-answer" data-mb-for="ch61-ex03">
+
+**解。** 四个元素为 $0,1,\alpha,1+\alpha$。Frobenius 作用满足 $\sigma(0)=0,\sigma(1)=1,\sigma(\alpha)=1+\alpha,\sigma(1+\alpha)=\alpha$。域迹为 $x+\sigma(x)$，依次给出 $0,0,1,1$。因特征二，$\sigma(x)-x=\sigma(x)+x$，其取值也是 $0,0,1,1$，像恰为 $\{0,1\}$。域迹的核正是 $\{0,1\}$，两者相等。特别地 $\sigma(\alpha)-\alpha=1$，虽然扩张次数二在底域中为零，加法 Hilbert 90 仍成立。
+
+</div>
+
+<div data-mb-solution="ch61-ex04-answer" data-mb-for="ch61-ex04">
+
+**解。** 取 $E=\mathbb R[i]$，$u=j,c=i$。目标元素为 $3i+(2-i)j$，所以令
+$$
+ v=\frac{2-i}{2i}j=(-\tfrac12-i)j=-\tfrac12 j-k,
+ \qquad y_0=-\tfrac32 i.
+$$
+四元数乘法给 $[i,j]=2k$、$[i,k]=-2j$、$[j,k]=2i$，故
+$$
+ [i,v]=-k+2j.
+$$
+又 $j^{-1}=-j$，$y_0j^{-1}=\tfrac32 k$，故 $[j,y_0j^{-1}]=3i$。两项相加为 $3i+2j-k$，完成核对。
+
+</div>
+
+<div data-mb-solution="ch61-ex05-answer" data-mb-for="ch61-ex05">
+
+**解。** 这里 $n=8,e=4$，由第六十章，$C_A(c)=C_A(F[c])$ 是次数 $8/4=2$ 的中心单 $F[c]$ 代数，其 $F$ 维数为 $4\cdot2^2=16$。固定交换子像的维数为
+$$
+ \dim_F[c,A]=\dim_FA-\dim_FC_A(c)=64-16=48.
+$$
+但零约化迹空间维数为 $64-1=63$，显著大于 $48$。因此存在零约化迹元素不属于固定 $c$ 的交换子像；准确判据是同时对中心化子的全部元素作约化迹正交，而不是只对单位元正交。
+
+</div>
+
+<div data-mb-solution="ch62-ex01-answer" data-mb-for="ch62-ex01">
+
+**解。** $D=\mathbb H$ 的次数二，在复分裂表示下，基本行加法矩阵为块三角矩阵、单位对角块，因此约化范数等于一。两行交换在四维复矩阵表示上交换两对坐标，范数为 $(-1)^2=1$。最后，块对角矩阵 $\operatorname{diag}(2,j)$ 的范数为
+$$
+ \operatorname{Nrd}_{\mathbb H}(2)\operatorname{Nrd}_{\mathbb H}(j)
+ =2^2\cdot1=4.
+$$
+三者的范数均为正，与实四元数矩阵代数的范数像 $\mathbb R_{>0}$ 一致。
+
+</div>
+
+<div data-mb-solution="ch62-ex02-answer" data-mb-for="ch62-ex02">
+
+**解。** 由矩阵放大范数像定理 (62.2)，每个可逆 $T\in M_m(D)$ 的约化范数都属于 $\operatorname{Nrd}_D(D^\times)$。因此若 $z$ 不在这个像内，则任何可逆矩阵的范数都不能等于 $z$。例如对 $D=\mathbb H,F=\mathbb R$，范数像为正实数，故 $M_m(\mathbb H)^\times$ 中不存在约化范数等于负一的矩阵。即使增大矩阵阶数也无法改变这个障碍。
+
+</div>
+
+<div data-mb-solution="ch62-ex03-answer" data-mb-for="ch62-ex03">
+
+**解。** 由等式 $y/\sigma(y)=y'/\sigma(y')$，交叉相乘得到 $y'\sigma(y)=y\sigma(y')$。两边除以 $y\sigma(y)$，有
+$$
+ \frac{y'}y=\frac{\sigma(y')}{\sigma(y)}
+ =\sigma\left(\frac{y'}y\right).
+$$
+该比值为非零且被非平凡自同构固定，故属于 $F^\times$。反过来若将一组见证 $y$ 乘以任意 $a\in F^\times$，则 $(ay)/\sigma(ay)=y/\sigma(y)$ 不变。因此所有见证构成 $yF^\times$ 这一乘法陪集。
+
+</div>
+
+<div data-mb-solution="ch62-ex04-answer" data-mb-for="ch62-ex04">
+
+**解。** 有 $jij^{-1}=-i$，于是 $j(1+i)^{-1}j^{-1}=(1-i)^{-1}=(1+i)/2$。故
+$$
+ [1+i,j]_{\mathrm{mult}}=(1+i)\frac{1+i}{2}=i.
+$$
+又 $i^{-1}=-i$，$ji^{-1}j^{-1}=i$，因此
+$$
+ [i,j]_{\mathrm{mult}}=i\cdot i=-1.
+$$
+范数分别为二者平方模长 $\operatorname{Nrd}(i)=1$、$\operatorname{Nrd}(-1)=1$。这与任意乘法交换子的范数为一的结论吻合。
+
+</div>
+
+<div data-mb-solution="ch62-ex05-answer" data-mb-for="ch62-ex05">
+
+**解。** $x$ 位于二次子域 $E=\mathbb R[k]$，域范数 $(3/5)^2+(4/5)^2=1$。因为 $ik=-ki$ 且 $i^{-1}=-i$，有 $iki^{-1}=-k$，所以取 $u=i$ 实现该子域的非平凡共轭。选择 $y=2+k$（与 $1+x$ 相差一个非零实标量），则 $\sigma(y)=2-k$，
+$$
+ [y,u]_{\mathrm{mult}}=\frac{2+k}{2-k}
+ =\frac{(2+k)^2}{(2-k)(2+k)}
+ =\frac{3+4k}{5}=x.
+$$
+分母 $(2-k)(2+k)=5\ne0$，故所选 $y,u$ 可逆，计算成立。显式共轭作用证明这个交换子并非仅靠群存在性宣称得出。
+
+</div>
+
+<div data-mb-solution="ch63-ex01-answer" data-mb-for="ch63-ex01">
+
+**解。** $d=18=2\cdot3^2$、$q=6=2\cdot3$。由 $d'\mid18$ 且 $18\mid6d'$ 得 $v_2(d')\in\{0,1\}$、$v_3(d')\in\{1,2\}$，故允许的指数为 $3,6,9,18$。如果 $q=7$，则 $7$ 与 $18$ 互素，由 $18\mid7d'$ 得 $18\mid d'$，又 $d'\mid18$，故 $d'=18$。无需假设扩张分离。
+
+</div>
+
+<div data-mb-solution="ch63-ex02-answer" data-mb-for="ch63-ex02">
+
+**解。** 分裂域次数都必须被原指数整除，故原指数 $d$ 整除 $\gcd(12,18)=6$。若周期为六，由周期整除指数反得 $6\mid d$，所以 $d=6$。若周期为二，则周期与指数具有相同素因子，故指数是二的正整数幂；同时它又整除六，因此只能为二。后一步实际使用了素因子一致，比仅使用周期整除指数更强（否则还不能排除六）。
+
+</div>
+
+<div data-mb-solution="ch63-ex03-answer" data-mb-for="ch63-ex03">
+
+**解。** 指数 $30=2\cdot3\cdot5$ 平方自由，周期整除三十且必须含有素因子 $2,3,5$，所以周期恰为三十。若指数为 $72=2^3\cdot3^2$，则周期形如 $2^a3^b$，其中 $1\le a\le3$，$1\le b\le2$。所有允许值为
+$$
+ 6,12,18,24,36,72.
+$$
+这只是由本章两项约束推出的候选集合，并非已经构造出每个候选值所对应的中心单代数。
+
+</div>
+
+<div data-mb-solution="ch63-ex04-answer" data-mb-for="ch63-ex04">
+
+**解。** $|G|=60=2^2\cdot3\cdot5$，故 Sylow 三子群的阶为三。由 Galois 对应，
+$$
+ [E:F]=60/3=20,\qquad[L:E]=3.
+$$
+原指数十二的三主部分为三，由 (63.6)，$\operatorname{ind}(A_E)=3$。也可直接核对：新指数整除 $[L:E]=3$（因为 $L$ 分裂 $A_E$），且扩张 $[E:F]=20$ 与三互素，故原指数中的一个三次幂必须保留，得到唯一答案三。
+
+</div>
+
+<div data-mb-solution="ch63-ex05-answer" data-mb-for="ch63-ex05">
+
+**解。** 记 $d_0,d_1,d_2$ 分别为原代数及在 $E,K$ 上的指数，记 $q_1=[E:F]$、$q_2=[K:E]$。两次应用 (63.1)，有
+$$
+ d_2\mid d_1\mid d_0,\qquad
+ d_0\mid q_1d_1,\quad d_1\mid q_2d_2.
+$$
+对任意素数 $p$ 取 $p$ 进赋值，得到
+$$
+ \begin{aligned}
+ 0&\le v_p(d_0)-v_p(d_1)\le v_p(q_1),\\
+ 0&\le v_p(d_1)-v_p(d_2)\le v_p(q_2),\\
+ 0&\le v_p(d_0)-v_p(d_2)\le v_p(q_1)+v_p(q_2).
+ \end{aligned}
+$$
+若 $\gcd(q_2,d_1)=1$，因为 $d_1\mid q_2d_2$，Euclid 引理迫使 $d_1\mid d_2$；再利用 $d_2\mid d_1$，得 $d_2=d_1$。
+
+</div>
+
+<div data-mb-solution="ch64-ex01-answer" data-mb-for="ch64-ex01">
+
+**解。** $r=15=3\cdot5$。要求 $u_3\equiv1\pmod3$、$u_3\equiv0\pmod5$，可以取 $u_3=10$；要求 $u_5\equiv0\pmod3$、$u_5\equiv1\pmod5$，可以取 $u_5=6$。所以 $\alpha_3=10\alpha$、$\alpha_5=6\alpha$。因原类阶十五，$10\alpha$ 的阶是 $15/\gcd(15,10)=3$，$6\alpha$ 的阶是 $15/\gcd(15,6)=5$。而两者相加得 $16\alpha=\alpha$（因为 $15\alpha=0$），验证主分解。
+
+</div>
+
+<div data-mb-solution="ch64-ex02-answer" data-mb-for="ch64-ex02">
+
+**解。** 周期六分成二主周期二、三主周期三。指数三十六分成 $2^2\cdot3^2=4\cdot9$，根据 (64.2)，二主类的指数为四，三主类指数为九。设两主类的除代表分别为 $D_2,D_3$，原类除代表为 $D$。主分解说明 $D_2\otimes_FD_3$ 的 Brauer 类为原类且次数 $4\cdot9=36$，等于原指数，故该张量积本身为除代数，并由唯一除代表得 $D\cong D_2\otimes_FD_3$。以上均为从假定的周期、指数推论出的结构结论，尚未给出代数的存在构造。
+
+</div>
+
+<div data-mb-solution="ch64-ex03-answer" data-mb-for="ch64-ex03">
+
+**解。** 两个中心除代数的次数就是各自指数，即五与八；它们互素，所以由 (64.3)，张量积的指数为 $5\cdot8=40$，又张量积次数也是四十，因此矩阵块大小为一，张量积仍是除代数。两个类的周期五与二互素，和的阶为它们的乘积十（见本章主分解的唯一性，亦可直接用下一题的群论论证）。因此所给条件下张量积的周期十、指数四十。这里仍以题设两个除代数的存在为前提。
+
+</div>
+
+<div data-mb-solution="ch64-ex04-answer" data-mb-for="ch64-ex04">
+
+**解。** $d=60=2^2\cdot3\cdot5$，所以主分量指数依次为四、三、五。扩张次数 $q=6$ 的二、三赋值各为一，五赋值为零：（1）二主分量的指数可为二或四；（2）三主分量的指数可为一或三；（3）五主分量指数必须保持为五。依据扩域后的主分解相乘，全指数允许为
+$$
+ 2\cdot1\cdot5=10,\quad 4\cdot1\cdot5=20,\quad
+ 2\cdot3\cdot5=30,\quad 4\cdot3\cdot5=60.
+$$
+这里得到的是整除约束的所有候选，而不是在具体域上每个候选均可实现的证明。
+
+</div>
+
+<div data-mb-solution="ch64-ex05-answer" data-mb-for="ch64-ex05">
+
+**解。** 设阿贝尔群元素 $x,y$ 的阶分别为 $r,s$，$\gcd(r,s)=1$。$rs(x+y)=0$，故和的阶整除 $rs$。若 $k(x+y)=0$，则 $kx=-ky$。两边乘 $s$ 得 $skx=0$，所以 $r\mid sk$，因 $r,s$ 互素得 $r\mid k$；同理两边乘 $r$ 得 $s\mid k$。由互素性 $rs\mid k$，故最小正的这样的 $k$ 为 $rs$。对于互素指数的中心单代数，其周期分别整除各自指数，因而周期互素，可以在 Brauer 群中直接采用该论证。反之若两个中心除代数互为反代数，Brauer 类相加为零，张量积由第四十九章的包络同构分裂为 $M_{d^2}(F)$，其中 $d$ 是除代数次数。若 $d>1$，该矩阵代数有非零非可逆元素（例如一个矩阵单位），所以不是除代数。这说明指数互素的重要性。
+
+</div>
+
+<div data-mb-solution="ch65-ex01-answer" data-mb-for="ch65-ex01">
+
+**解。** 由赋值定义
+$$
+ v(t_1^{-100}t_2)=(-100,1),\qquad v(t_1^5)=(5,0).
+$$
+先比较第二坐标即外层 $t_2$ 次数，故 $(5,0)<(-100,1)$。两个值不同，所以和的赋值恰为较小者 $(5,0)$。虽然前一个单项式的指数总和为负九十九，远小于后者的五，但此赋值不是指数总和，而是先比较外层次数的有序向量值。
+
+</div>
+
+<div data-mb-solution="ch65-ex02-answer" data-mb-for="ch65-ex02">
+
+**解。** $z$ 的常数项值 $(0,0)$，项 $t_2^{-1}x$ 的值 $(1/2,-1)$，其第二坐标更小，故最低项为 $t_2^{-1}x$。$z'$ 中 $x$ 的值 $(1/2,0)$，$y$ 的值 $(0,1/2)$，故最低项为 $x$。乘积最低项是
+$$
+ t_2^{-1}x\cdot x=t_1t_2^{-1},
+ \qquad\omega(zz')=(1,-1).
+$$
+其余三项为 $x,y,t_2^{-1}xy$，赋值分别为 $(1/2,0),(0,1/2),(1/2,-1/2)$。它们的第二坐标均大于负一，因此最低项唯一，且它所在的基元即常数基元，没有其他项能抵消其系数。
+
+</div>
+
+<div data-mb-solution="ch65-ex03-answer" data-mb-for="ch65-ex03">
+
+**解。** $r=3$ 时是三个独立变量对上的四元数因子的张量积。其向量空间维数为 $4^3=64$，次数为 $2^3=8$。第六十五章最低值论证证明它是除代数，因此指数为八；各四元数的 Brauer 类均被二消去，整体类非零，故周期为二。根据有限分裂域次数约束，任一有限分裂域次数必须是八的倍数，所以任何正次数小于八的有限扩张都不能分裂它。65.5 的显式满次数子域确实给出次数八的分离分裂域。
+
+</div>
+
+<div data-mb-solution="ch65-ex04-answer" data-mb-for="ch65-ex04">
+
+**解。** $x_1,x_2$ 来自不同的张量因子，彼此交换，满足 $x_1^2=t_1,x_2^2=t_3$。因此所生成交换子代数被 $1,x_1,x_2,x_1x_2$ 张成；这四个元素是张量积标准基中的不同元素，故线性无关。它的维数为四且嵌入除代数，无非零零因子，有限维交换整域必是域。因此 $E=F[x_1,x_2]$ 为次数四扩张。两个生成元各满足可分的二次多项式（特征不为二且参数非零），所以整个扩张分离。原张量除代数的次数也为四，按满次数内部子域分裂定理，$E$ 是分裂域。
+
+</div>
+
+<div data-mb-solution="ch65-ex05-answer" data-mb-for="ch65-ex05">
+
+**解。** 若 $a=c^2$、$c\in F^\times$，四元数关系给
+$$
+ (x-c)(x+c)=x^2-c^2=0.
+$$
+两个因子均非零，因为 $1,x$ 是标准基中的不同向量，故代数含非零零因子。赋值证明要求 $\tfrac12v(a)$ 模整数值群不为零，并与另一基元的分数值区分开；但 $v(a)=2v(c)$，于是 $\tfrac12v(a)=v(c)$ 已在整数值群中。因而 $x$ 与标量 $c$ 可具有相同值，$x-c$ 的最低项不再唯一，最高独立性假设失败。即使 $b$ 仍有独立的 Laurent 值，也无法挽救这个失效。
+
+</div>
+
+<div data-mb-solution="ch66-ex01-answer" data-mb-for="ch66-ex01">
+
+**解。** 取 $x^6=t_1$，在代数闭包中全部根为 $x\zeta^j$，其中 $\zeta$ 为原始六次单位根。若存在首一次数 $h=2$ 或 $3$ 的因子，常数项 $c$ 便是这 $h$ 个根的乘积乘一个符号，因此 $c^6=\pm t_1^h$。赋值给 $6v(c)=h e_1$，其右侧在第一坐标为二或三，不可能在 $6\mathbb Z^2$ 中，矛盾。同一论证实际上适用于 $1\le h<6$，所以 $X^6-t_1$ 不可约。其六个不同根全在 $F(x)$ 中，因为 $\zeta\in F$；故其扩张为次数六的循环 Galois 扩张，生成自同构 $x\mapsto\zeta x$。
+
+</div>
+
+<div data-mb-solution="ch66-ex02-answer" data-mb-for="ch66-ex02">
+
+**解。** 在 $F=k((t_1))((t_2))$ 上，$v(a)=e_1,v(b)=e_2$。由 (66.4)，任意非零域范数的值属于 $3\Gamma+\mathbb Ze_1$，其中第二个坐标必须被三整除。然而 $v(b)=e_2$ 与 $v(b^2)=2e_2$ 的第二坐标分别为一、二，故均不是范数。另一方面，因为 $b$ 在底域，扩张次数三意味着 $N_{E/F}(b)=b^3$。所以 $b$ 在范数商群中的阶为三，按循环符号 Brauer 类分类，单符号代数的周期恰为三（其指数也为三）。
+
+</div>
+
+<div data-mb-solution="ch66-ex03-answer" data-mb-for="ch66-ex03">
+
+**解。** 有三个次数四的符号因子，每个代数向量空间维数 $4^2=16$，故张量积维数 $16^3=4096$、次数 $4^3=64$。第 66.4 节赋值论证保证它仍是除代数，指数为六十四；第 66.5 节扩张消去其他因子后保留首个周期四，所以整体周期恰为四。任意有限分裂域次数被指数六十四整除，而取内部交换子域 $F[x_1,x_2,x_3]$ 得到次数 $4^3=64$ 的分离分裂域。因此最小有限分裂域次数也是六十四。
+
+</div>
+
+<div data-mb-solution="ch66-ex04-answer" data-mb-for="ch66-ex04">
+
+**解。** 取原始三次单位根 $\zeta$，令
+$$
+ X=\begin{pmatrix}c&0&0\\0&c\zeta^{-1}&0\\0&0&c\zeta^{-2}\end{pmatrix},
+ \qquad
+ Y=\begin{pmatrix}0&0&b\\1&0&0\\0&1&0\end{pmatrix}.
+$$
+$Y$ 将基向量依次向后移动一个位置，并在从最后一个返回第一个时乘以 $b$，因此三次作用后每个基向量恰乘一次 $b$，$Y^3=bI$。对于 $j=0,1$，
+$$
+ YXe_j=c\zeta^{-j}e_{j+1},\qquad
+ \zeta XYe_j=\zeta c\zeta^{-(j+1)}e_{j+1},
+$$
+两边相同。对于 $j=2$，前者为 $cb\zeta^{-2}e_0$，后者为 $cb\zeta e_0$，因 $\zeta^{-2}=\zeta$ 也相同。所以 $YX=\zeta XY$ 且显然 $X^3=c^3I$。由 66.2，该矩阵表示实现符号代数的分裂。
+
+</div>
+
+<div data-mb-solution="ch66-ex05-answer" data-mb-for="ch66-ex05">
+
+**解。** 令 $F'=k((s_1))((s_2))((s_3))((s_4))$，映射
+$$
+ t_1\mapsto s_1,\quad t_2\mapsto s_2,\quad
+ t_3\mapsto s_3^6,\quad t_4\mapsto s_4.
+$$
+根据形式 Laurent 级数逐层替换的论证，这是一条域嵌入。第二个符号的第一参数成为 $s_3^6$，所以它在扩张后分裂；第一个符号仍为 $(s_1,s_2)_{6,\zeta}$，其参数具有两个独立赋值方向，由 66.3 的范数障碍知周期仍为六。因此整个张量积的限制类周期为六，原类阶必须为六的倍数。另一方面两原类阶均整除六，所以其和的阶也整除六，二者合并得到原周期恰为六。仅知道两个类的阶为六还不够，因为在阿贝尔群中两个阶六元素可能互为逆，和的阶甚至降为一。因此必须保留一个实际可检验的周期下界，而不能只将两个周期相加或直接取最大值。
+
+</div>
+
+<div data-mb-solution="ch67-ex01-answer" data-mb-for="ch67-ex01">
+
+**解。** 设两个四元数因子的生成元分别为 $x_1,y_1$ 与 $x_2,y_2$，平方参数为 $(a,b)$ 和 $(a,c)$，每对生成元反交换。取
+$$
+ X=x_1,\quad Y=y_1y_2,\qquad U=x_1^{-1}x_2,\quad V=y_2.
+$$
+此时 $X^2=a,Y^2=bc,YX=-XY$，故前一对子生成 $(a,bc)_F$；后一组满足 $U^2=1,V^2=c,VU=-UV$，生成 $(1,c)_F$。两个子代数互相交换：除 $Y$ 与 $U$ 外直接利用不同因子交换即可；对后两者，$y_1$ 穿过 $x_1^{-1}$ 产生负号，$y_2$ 穿过 $x_2$ 也产生负号，抵消后仍交换。所以两子代数的乘法给出从其张量积到原张量代数的非零同态；中心单性使它单射，两边维数均为十六，故为同构。$(1,c)_F$ 因第一参数为平方而分裂，所以
+$$
+ (a,b)_F\otimes_F(a,c)_F\cong M_2((a,bc)_F).
+$$
+
+</div>
+
+<div data-mb-solution="ch67-ex02-answer" data-mb-for="ch67-ex02">
+
+**解。** 由第一参数双线性，
+$$
+ 0=\{1,b\}_m=\{a a^{-1},b\}_m
+ =\{a,b\}_m+\{a^{-1},b\}_m,
+$$
+得到取逆变负。对第二参数，正整数 $h$ 时反复应用乘法到加法的关系，直接得 $\{a,b^h\}_m=h\{a,b\}_m$。$h=0$ 时两边均零；$h<0$ 时先由 $\{a,b^{-1}\}_m=-\{a,b\}_m$，再对正整数 $-h$ 使用公式 得
+$$
+ \{a,b^h\}_m=(-h)\{a,b^{-1}\}_m=h\{a,b\}_m.
+$$
+因此关系对全部整数成立。
+
+</div>
+
+<div data-mb-solution="ch67-ex03-answer" data-mb-for="ch67-ex03">
+
+**解。** 若 $a=c^m$，则 $t^m-a=\prod_{j=0}^{m-1}(t-c\zeta^j)$，因 $c\ne0$ 且 $\zeta$ 原始，线性因子两两不同。中国剩余定理给
+$$
+ E\cong\prod_{j=0}^{m-1}F,\qquad
+ u\mapsto(u(c\zeta^j))_j.
+$$
+在该坐标下左乘 $u=(u_0,\ldots,u_{m-1})$ 的线性算子为对角矩阵，故范数是 $\prod_j u_j$。任给 $b\in F^\times$，取 $u=(b,1,\ldots,1)$ 为单位元，即有 $N_{E/F}(u)=b$。由有限分离代数范数判据，$S(a,b)$ 分裂。这个论证不需要把 $E$ 视作一个域，事实上此时 $E$ 一般就是多个域的乘积。
+
+</div>
+
+<div data-mb-solution="ch67-ex04-answer" data-mb-for="ch67-ex04">
+
+**解。** 因 $1+\zeta+\zeta^2=0$、$\zeta^3=1$，
+$$
+ (1-\zeta x)(1-\zeta^2x)
+ =1-(\zeta+\zeta^2)x+\zeta^3x^2=1+x+x^2.
+$$
+再乘 $1-x$ 得 $1-x^3=1-a\ne0$，所以 $1-x$ 可逆。在三维 $F$ 向量空间 $E$ 上取 $X(z)=xz$、$Y(z)=(1-x)\sigma(z)$，其中 $\sigma(x)=\zeta x$。于是 $X^3=a I$，$YX=\zeta XY$；而
+$$
+ Y^3(z)=(1-x)(1-\zeta x)(1-\zeta^2x)z=(1-a)z.
+$$
+两个算子给出 $S(a,1-a)$ 到 $\operatorname{End}_F(E)$ 的保单位同态，前者中心单、两者维数同为九，因此它是同构，符号分裂。
+
+</div>
+
+<div data-mb-solution="ch67-ex05-answer" data-mb-for="ch67-ex05">
+
+**解。** 由两个参数的双线性，$\{a^2,b^2\}_4=4\{a,b\}_4$。任意次数四符号的 Brauer 类都被四消去（可由第二参数幂次与四次幂参数分裂推出），故结果为零。但参数本身不必为四次幂，例如 $F=\mathbb C(t)$、$a=b=t$，$t^2$ 在 $t$ 进离散赋值下的值为二；任何四次幂的赋值均为四的整数倍，因此 $t^2$ 不是四次幂。即使这样，符号 $\{t^2,t^2\}_4$ 仍为零。
+
+</div>
+
+<div data-mb-solution="ch68-ex01-answer" data-mb-for="ch68-ex01">
+
+**解。** 双线性给 $0=\{a,1\}=\{a,bb^{-1}\}=\{a,b\}+\{a,b^{-1}\}$，从而取逆变负。又 $2\{a,-1\}=\{a,(-1)^2\}=\{a,1\}=0$。第 68.2 节由 Steinberg 关系证明 $\{a,a\}=\{a,-1\}$；若底域特征二，则 $-1=1$，因此 $\{a,a\}=\{a,1\}=0$ 对所有 $a\ne0$ 均成立。一般特征不能仅凭反对称性推出所有对角符号为零，反对称性只保证它们被二消去。
+
+</div>
+
+<div data-mb-solution="ch68-ex02-answer" data-mb-for="ch68-ex02">
+
+**解。** 通常离散赋值满足 $v(t^ru)=r$、$v(t^sw)=s$。由温和剩余定义，
+$$
+ \partial_v\{t^ru,t^sw\}
+ =(-1)^{rs}\overline{(t^ru)^s/(t^sw)^r}
+ =(-1)^{rs}u^s w^{-r}\in k^\times.
+$$
+角分量分别为 $\operatorname{ac}_t(t^ru)=u$ 及 $\operatorname{ac}_t(t^sw)=w$，所以专门化为 $s_t\{t^ru,t^sw\}=\{u,w\}\in K_2^M(k)$。两种计算均适用于任意正、负或零的整数指数。
+
+</div>
+
+<div data-mb-solution="ch68-ex03-answer" data-mb-for="ch68-ex03">
+
+**解。** $v(a)=-2$，且 $1-t^{-2}=t^{-2}(t^2-1)$ 的赋值也是负二。两者比值
+$$
+ a/(1-a)=1/(t^2-1)
+$$
+是单位，剩余值为 $-1$。因此
+$$
+ \partial_v\{a,1-a\}
+ =(-1)^{(-2)^2}\overline{(a/(1-a))^{-2}}
+ =(-1)^4(-1)^{-2}=1.
+$$
+负赋值时两者同阶，剩余比值之所以是负一，是因为 $1-a$ 的主项来自 $-a$。温和剩余的符号因子与此负号的幂配合，恰使 Steinberg 关系的剩余为一（在特征二中两个负一都等于一，也成立）。
+
+</div>
+
+<div data-mb-solution="ch68-ex04-answer" data-mb-for="ch68-ex04">
+
+**解。** 由 68.4 的标准公式，$\partial_v\{u,t\}=u\in k^\times$。若 $\{u,t\}$ 在模 $m$ 群中为零，则由 (68.7)，$u$ 在 $k^\times/(k^\times)^m$ 中必须为单位类，也即是 $m$ 次幂，与假设矛盾。故原符号在模 $m$ 群中非零。反之若 $u=w^m$，双线性直接给 $\{u,t\}=m\{w,t\}$，在模 $m$ 商群中为零。这个双向结论针对第一个参数为系数域单位、第二个参数为均匀化元的特定类。
+
+</div>
+
+<div data-mb-solution="ch68-ex05-answer" data-mb-for="ch68-ex05">
+
+**解。** 假设 $c\{t_1,t_2\}+d\{t_3,t_4\}=0$ 于模四 Milnor $K_2$。在最外层 $t_4$ 赋值下，第一个符号的两参数都是单位，所以剩余为一；第二个符号的剩余为 $t_3$。故 $t_3^d$ 必是 $k((t_1))((t_2))((t_3))$ 中的四次幂。对此剩余域再取 $t_3$ 赋值，得到 $4\mid d$，因此第二个模四符号项可删去。剩余关系 $c\{t_1,t_2\}=0$ 先通过 $s_{t_4}$ 专门化到 $k((t_1))((t_2))((t_3))$，再通过 $s_{t_3}$ 到 $k((t_1))((t_2))$；由于 $t_1,t_2$ 都来自相应系数域，两步实际保持该符号。于是对 $t_2$ 取剩余得 $t_1^c$ 为 $k((t_1))$ 的四次幂，取 $t_1$ 赋值即 $4\mid c$。所以任何关系的两个系数均为四的倍数，两个符号生成 $(\mathbb Z/4)^2$ 的一份拷贝。
+
+</div>
+
+<div data-mb-solution="ch69-ex01-answer" data-mb-for="ch69-ex01">
+
+**解。** 两个多项式在 $\mathbb Q[t]$ 中不可约、均为首一二次，差值 $P-Q=3$ 为非零常数。因此用 (69.3) 得
+$$
+ \{t^2+1,t^2-2\}
+ =\{t^2+1,-3\}-\{t^2-2,-3\}+\{t^2-2,-1\}.
+$$
+每一项至少有一个常数参数，因而相邻层中不再出现两个同时为二次的参数。此式来自 Steinberg 关系 $\{P/Q,1-P/Q\}=0$，其中 $1-P/Q=-3/Q$，并用 $\{Q,Q\}=\{Q,-1\}$。
+
+</div>
+
+<div data-mb-solution="ch69-ex02-answer" data-mb-for="ch69-ex02">
+
+**解。** 多项式相乘及除法为 $t(t+1)=P+(t-1)$，所以商 $q=1$、余式 $h=t-1$，乘积在剩余域中的低次代表为 $t-1$。由 (69.6)，
+$$
+ \{t,P\}+\{t+1,P\}-\{t-1,P\}
+ =-\{t(t+1)/(t-1),-1/(t-1)\}.
+$$
+右边各参数的不可约因子至多一次，因此整个右式属于 $L_1$，尽管第一个参数分子本身为二次多项式。在 $L_2/L_1$ 中该式变为
+$j_P(\bar t)+j_P(\overline{t+1})=j_P(\overline{t-1})$，
+恰是剩余域乘法对应目标加法。
+
+</div>
+
+<div data-mb-solution="ch69-ex03-answer" data-mb-for="ch69-ex03">
+
+**解。** 在 $t=0$ 处，第一个参数赋值一、第二个为单位（剩余为 $-1$），所以剩余为 $(-1)^{-1}=-1$。在 $t-1=0$ 处，第一参数单位且剩余为一，第二个赋值一，故剩余为一。其他有限位置两个参数均为单位，因此剩余均为一。也可由 Steinberg 关系
+$$
+ 0=\{t,1-t\}=\{t,-1\}+\{t,t-1\}
+$$
+得到 $\{t,t-1\}=-\{t,-1\}=\{t,-1\}$（由于后者被二消去）。因此原符号实际上可用一个一次不可约参数与常数参数的符号表示。
+
+</div>
+
+<div data-mb-solution="ch69-ex04-answer" data-mb-for="ch69-ex04">
+
+**解。** 取单个符号 $z=\{t,t^2+1\}$。在 $P=t^2+1$ 处，第一个参数单位、第二个赋值一，故 $\partial_P z=\bar t$，正是指定的数据。在 $t=0$ 处，第一参数赋值一、第二个单位且剩余为一，故 $\partial_t z=1^{-1}=1$。其他有限位置两个参数均为单位，剩余恒为一。因此该符号直接实现全部所需数据，无需另加低次修正。这说明低次修正只是通用构造，未必每次都非平凡。
+
+</div>
+
+<div data-mb-solution="ch69-ex05-answer" data-mb-for="ch69-ex05">
+
+**解。** 由正合列 (69.9)，所有有限剩余平凡意味着 $z$ 必属于常数域的像，所以可写为 $z=i(c)$，$c\in K_2^M(F)$，其中 $i$ 为自然嵌入。专门化满足 $s_t\circ i=\operatorname{id}$，因此 $0=s_t(z)=c$，从而 $z=0$。这一论证只需要选择的专门化在常数域嵌入上取恒等；如果取另一个 $F$ 值有理点的赋值，并选择其均匀化元，常数仍为赋值零单位且其剩余就是自身，故相应的专门化也满足该条件。
+
+</div>
+
+<div data-mb-solution="ch70-ex01-answer" data-mb-for="ch70-ex01">
+
+**解。** 在 $P=t^2+1$ 处，剩余为 $(\bar t-2)^{-1}\in\mathbb Q[t]/(t^2+1)\cong\mathbb Q(i)$。因为 $N(i-2)=(i-2)(-i-2)=5$，该剩余的域范数为 $1/5$。在 $Q=t-2$ 处，剩余为 $P(2)=5$，其剩余域为 $\mathbb Q$，范数就是五。其他有限位置剩余均为一。无穷处赋值分别为负二、负一，角分量均为一，符号 $(-1)^2=1$，故剩余为一。全部范数积为 $(1/5)\cdot5\cdot1=1$。
+
+</div>
+
+<div data-mb-solution="ch70-ex02-answer" data-mb-for="ch70-ex02">
+
+**解。** $P=t^2+2$ 在 $\mathbb Q[t]$ 上不可约。有限非平凡剩余仅在 $P$ 处，值为 $3\in\mathbb Q[t]/(P)$，该域次数二，因此范数 $3^2=9$。在无穷位置，第一个参数赋值零、第二个赋值 $-2$，角分量分别为三和一，故 $\partial_\infty\{3,P\}=3^{-2}=1/9$。二者相乘为一，与互反律一致。
+
+</div>
+
+<div data-mb-solution="ch70-ex03-answer" data-mb-for="ch70-ex03">
+
+**解。** 在 $P$ 处，两个参数均赋值一，温和剩余为 $-1$，其从次数 $d$ 的剩余域取范数为 $(-1)^d$。在其他有限位置，两个参数均为单位，剩余平凡。在无穷处，两个参数均赋值 $-d$、角分量均为一，故剩余为 $(-1)^{d^2}=(-1)^d$。当 $d$ 为偶数，两者均为一；当 $d$ 为奇数，两者均为负一（特征二情形正负一相同），两种情况下乘积均为一。
+
+</div>
+
+<div data-mb-solution="ch70-ex04-answer" data-mb-for="ch70-ex04">
+
+**解。** 两个有限位置的剩余域均为 $\mathbb Q$，故有限范数积为 $2\cdot3=6$。无穷位置必须取 $1/6$ 才满足互反条件。选择
+$$
+ z=\{2,t\}+\{3,t-1\}.
+$$
+第一项只在有限 $t$ 处有剩余二，第二项只在有限 $t-1$ 处有剩余三。无穷处两项分别为 $2^{-1}$ 与 $3^{-1}$，相乘为 $1/6$。这样全部位置恰好得到指定的数据。
+
+</div>
+
+<div data-mb-solution="ch70-ex05-answer" data-mb-for="ch70-ex05">
+
+**解。** 设 $a,b\in\{0,1\}$，假定 $a\{2,t\}+b\{3,t-1\}=0$ 在模平方群中成立。在有限 $t$ 处取剩余平方类，得到 $2^a$ 必为有理数平方；因为二不是平方，$a=0$。在有限 $t-1$ 处同样由 $3^b$ 必为平方得 $b=0$。两个符号各自被二消去且不存在非平凡关系，所以生成 $(\mathbb Z/2)^2$ 的一份拷贝。它们的无穷剩余分别为 $2^{-1},3^{-1}$，在平方类群中恰与二、三自己的平方类相同。若某模平方符号类的全部有限剩余平方类都平凡，则按模平方的 Bass–Tate 正合列 (70.6)，它在常数域 $K_2^M(\mathbb Q)/2$ 的自然嵌入像中，而不一定已经为零。
+
+</div>
+
+<div data-mb-solution="ch71-ex01-answer" data-mb-for="ch71-ex01">
+
+**解。** 交换相邻参数时由次数二的反对称性得到
+$$
+ \{a,b,c\}=-\{b,a,c\}.
+$$
+将末尾 $c$ 逐次交换过 $b,a$ 两个参数，恰进行两次带负号的交换，因此
+$$
+ \{a,b,c\}=-\{a,c,b\}=\{c,a,b\}.
+$$
+这也体现分次交换性：将一个次数一的元素 $\{c\}$ 与一个次数二的元素 $\{a,b\}$ 交换，符号为 $(-1)^{1\cdot2}=1$，而交换两个次数一元素时符号为负一。
+
+</div>
+
+<div data-mb-solution="ch71-ex02-answer" data-mb-for="ch71-ex02">
+
+**解。** 按所采用的均匀化元置末约定，
+$$
+ \partial_v\{u,\pi,w\}
+ =-\partial_v\{u,w,\pi\}
+ =-\{\bar u,\bar w\}.
+$$
+另一方面 $\{\pi,\pi\}=\{\pi,-1\}$，所以
+$$
+ \partial_v\{u,\pi,\pi\}
+ =\partial_v\{u,\pi,-1\}
+ =-\partial_v\{u,-1,\pi\}
+ =-\{\bar u,-1\}.
+$$
+最后一个符号被二消去，因为 $2\{\bar u,-1\}=\{\bar u,1\}=0$，所以也可以写成 $\{\bar u,-1\}$。这与扩展代数中 $\epsilon^2=\lambda\epsilon$ 的计算一致。
+
+</div>
+
+<div data-mb-solution="ch71-ex03-answer" data-mb-for="ch71-ex03">
+
+**解。** 当 $q=1$，$\epsilon^1=\lambda^0\epsilon$。若 $\epsilon^q=\lambda^{q-1}\epsilon$，利用结合律和 $\epsilon^2=\lambda\epsilon$，
+$$
+ \epsilon^{q+1}=(\lambda^{q-1}\epsilon)\epsilon
+ =\lambda^{q-1}\epsilon^2=\lambda^q\epsilon.
+$$
+归纳得全部 $q\ge1$。因为 $\Phi_\pi(\{\pi\})=\epsilon$，故 $\Phi_\pi(\{\pi,\pi,\pi\})=\epsilon^3=\lambda^2\epsilon$，其温和边界即 $\lambda^2=\{-1,-1\}$。这也说明多个均匀化元的符号一般不能被简单判为温和边界零。
+
+</div>
+
+<div data-mb-solution="ch71-ex04-answer" data-mb-for="ch71-ex04">
+
+**解。** 对于系数域 $K$ 的任意非零元素，在 Laurent 域 $K((t))$ 中其 $t$ 进赋值为零、角分量即元素自身。因此高阶专门化 $s_t$ 与自然嵌入 $i$ 的复合在任意纯符号上为恒等，因纯符号生成群，得到 $s_t\circ i=\operatorname{id}_{K_n^M(K)}$。故 $i$ 是单射。对群同态 $s_t,i$ 同时作模 $m$ 商后，复合恒等关系仍保持，所以模 $m$ 后的嵌入也单射。这里不是直接依赖取商保持单射，而是利用已有左逆保证单射。
+
+</div>
+
+<div data-mb-solution="ch71-ex05-answer" data-mb-for="ch71-ex05">
+
+**解。** 用多线性先展开
+$$
+ \{a,b,h\}=\{u,w,h\}+s\{u,\pi,h\}
+        +r\{\pi,w,h\}+rs\{\pi,\pi,h\}.
+$$
+第一项为全单位符号，边界为零。第二项将 $\pi$ 移到最后需一次交换，其边界为 $-s\{\bar u,\bar h\}$。第三项将 $\pi$ 移过两个单位，符号为正，边界为 $r\{\bar w,\bar h\}$。最后 $\{\pi,\pi,h\}=\{\pi,-1,h\}=\{-1,h,\pi\}$（两次交换为正），所以边界为 $rs\{-1,\bar h\}$。合并得
+$$
+ \partial_v\{a,b,h\}=
+ -s\{\bar u,\bar h\}+r\{\bar w,\bar h\}
+       +rs\{-1,\bar h\}.
+$$
+最后一项也可写成负号，因为 $\{-1,\bar h\}$ 被二消去。这与使用 $\epsilon$ 的乘法直接计算一致。
+
+</div>
+
+<div data-mb-solution="ch72-ex01-answer" data-mb-for="ch72-ex01">
+
+**解。** $P=t^2+1$ 为不可约二次多项式，其剩余域 $F_P=\mathbb Q[t]/(P)\cong\mathbb Q(i)$。两个参数 $2,t$ 都为 $v_P$ 的单位，最后一个参数 $P$ 是均匀化元。因此
+$$
+ \partial_P\{2,t,P\}=\{2,\bar t\}\in K_2^M(F_P).
+$$
+在任一不同于 $P$ 的其他首一不可约二次位置，三个参数均为单位：该多项式不可能整除常数二、一次多项式 $t$ 或与自身不同的二次不可约 $P$。故边界均为零。我们没有凭符号形式进一步断言 $\{2,\bar t\}$ 在该剩余域中非零，这需要另外计算。
+
+</div>
+
+<div data-mb-solution="ch72-ex02-answer" data-mb-for="ch72-ex02">
+
+**解。** 令 $R=P-Q$，因二者首一、同次数且不同，$R\ne0$ 且次数严格小于 $\deg P$。第六十九章的等式为
+$$
+ \{P,Q\}=\{P,-R\}-\{Q,-R\}+\{Q,-1\}.
+$$
+在此等式前乘 $\{a\}$、后乘 $\{b\}$，由 Milnor K 环乘法得到
+$$
+ \{a,P,Q,b\}=
+ \{a,P,-R,b\}-\{a,Q,-R,b\}+\{a,Q,-1,b\}.
+$$
+每项最多只含一个次数为 $\deg P$ 的多项式参数，且 $a,b,-1$ 为常数、$R$ 为低次多项式。如果还需要按 (72.3) 的形式，可将 $P$ 或 $Q$ 移至最后，并依据交换次数加入符号。
+
+</div>
+
+<div data-mb-solution="ch72-ex03-answer" data-mb-for="ch72-ex03">
+
+**解。** 在 $\mathbb F_5$ 中，非零平方为 $1,4$，非平方为 $2,3$。取 $a=3$，则 $1-a=-2=3$，两者都是非平方。生成元可取 $g=2$，有 $3=g^3$。由 Steinberg 关系得
+$$
+ 0=\{3,1-3\}=\{g^3,g^3\}=9\{g,g\}.
+$$
+又反对称性保证 $2\{g,g\}=0$，由于九与二互素，得 $\{g,g\}=0$。而乘法群由 $g$ 生成，所以所有符号均为 $\{g,g\}$ 的整数倍，故 $K_2^M(\mathbb F_5)=0$。
+
+</div>
+
+<div data-mb-solution="ch72-ex04-answer" data-mb-for="ch72-ex04">
+
+**解。** 由 72.5，
+$$
+ K_2^M(\mathbb F_2(t))\cong \bigoplus_P\mathbb F_{2^{\deg P}}^\times.
+$$
+模三后每个因子取其模三商，直和依然直接。次数一的首一不可约多项式是 $t,t+1$，其剩余域乘法群 $\mathbb F_2^\times$ 平凡，故均无非零贡献。次数二唯一首一不可约式为 $t^2+t+1$，乘法群 $\mathbb F_4^\times$ 为三阶循环群，模三后仍为三阶循环群。次数三的两个首一不可约式 $t^3+t+1,t^3+t^2+1$ 的剩余乘法群均为七阶循环群，因三与七互素，乘三在群上为同构，模三商为零。这里只确定了题目指定的低次坐标；由于正合列右端为直和，更高次数因子与它们独立，不会生成混合关系使该三阶因子消失。
+
+</div>
+
+<div data-mb-solution="ch72-ex05-answer" data-mb-for="ch72-ex05">
+
+**解。** 取 $n=3$ 应用 (72.7)。常数域 $\mathbb F_q$ 的 $K_3^M$ 为零，每个有限位置的剩余域也是有限域，其 $K_2^M$ 为零。因此正合性给 $K_3^M(\mathbb F_q(t))=0$。但 $n=2$ 时右端变成有限域的 $K_1^M$ 即非零元素的乘法群，它常常不平凡。具体取 $q=2$、$P=t^2+t+1$；该位置剩余域为 $\mathbb F_4$。符号 $\{t,P\}$ 在 $P$ 处的剩余为 $\bar t\in\mathbb F_4^\times$，它满足 $\bar t^2+\bar t+1=0$，故不等于一。于是该二阶符号类非零。这说明次数二与次数三正合列的剩余群具有本质区别。
+
+</div>
+
+<div data-mb-solution="ch73-ex01-answer" data-mb-for="ch73-ex01">
+
+**解。** 令平方根的常数项为一，写为 $1+At+Bt^2+Ct^3+O(t^4)$。平方后依次得到 $2A=a$、$2B+A^2=b$、$2C+2AB=c$。因为二可逆，取
+$$
+ A=\frac a2,\qquad B=\frac b2-\frac{a^2}8,\qquad
+ C=\frac c2-\frac{ab}4+\frac{a^3}{16}.
+$$
+每一式代回相应系数方程恰满足等式，且线性首系数二非零确保三个系数唯一。特征二时 $(1+v_1t+\cdots)^2=1+v_1^2t^2+\cdots$，其一次系数总是零，所以 $1+t$ 没有常数项为一的平方根。在特征二若任意 Laurent 级数平方等于 $1+t$，其赋值必须为零，常数项平方等于一，故常数项也为一，仍与一次系数矛盾。
+
+</div>
+
+<div data-mb-solution="ch73-ex02-answer" data-mb-for="ch73-ex02">
+
+**解。** 不依赖 $m$，定义 $T=K_*^M(k)[\epsilon;\sigma]/(\epsilon^2-\lambda\epsilon)$，并以第七十一章映射 $\Phi_t$ 从 $K_*^M(k((t)))$ 送到 $T$。常数嵌入配合 $\epsilon\mapsto\{t\}$ 给出右逆 $i$，故每个 $\xi$ 唯一分解为 $i\Phi_t(\xi)+(\xi-i\Phi_t(\xi))$，第二项属于 $\ker\Phi_t$。该核包含所有主单位生成的理想 $I$；商掉 $I$ 后任何次数一符号只由常数符号与 $\{t\}$ 生成，所以 $T\to K_*^M(F)/I$ 满射，并有由 $\Phi_t$ 给出的左逆，于是核恰是 $I$。在次数 $n$ 即得所求三项直和。模 $m$ 后第三项为 $I_n/mI_n$，并非自动为零。
+
+取 $k=\mathbb F_p$、$m=p$、$n=1$，$\{1+t\}$ 映入第三项且不为零。如果它为零模 $p$，则 $1+t=f^p$ 对某个 $f\in k((t))^\times$ 成立。赋值给 $v(f)=0$，恒定系数给 $f$ 的首系数为一，故 $f$ 为主单位。Frobenius 公式表明 $f^p$ 只有 $p$ 的倍数次幂项，与 $1+t$ 的一次系数矛盾。
+
+</div>
+
+<div data-mb-solution="ch73-ex03-answer" data-mb-for="ch73-ex03">
+
+**解。** 两个主单位由 (73.2) 有五次根，它们的次数一符号模五为零，故 $\{f\}=\{2\}-3\epsilon$、$\{g\}=\{3\}+2\epsilon$。因五为奇数，$\lambda$ 模五为零。相乘用 $\epsilon\{3\}=-\{3\}\epsilon$ 与 $\epsilon^2=0$ 得
+$$
+ \{f,g\}=\{2,3\}+(2\{2\}+3\{3\})\epsilon.
+$$
+常数坐标为 $\{2,3\}\bmod5$，温和剩余坐标为 $\{108\}\bmod5$，因为 $2^2 3^3=108$。这里的第二坐标在 $K_1^M(\mathbb Q)/5=\mathbb Q^\times/(\mathbb Q^\times)^5$ 中非零，因为有理数 $108$ 的素数二赋值为二而非五的倍数。
+
+</div>
+
+<div data-mb-solution="ch73-ex04-answer" data-mb-for="ch73-ex04">
+
+**解。** 记 $A=\{a\}$、$B=\{b\}$。交换次数一元素并运用 $\epsilon^2=\bar\lambda\epsilon$ 得
+$$
+ \epsilon A\epsilon B
+ =-A\epsilon^2B=-A\bar\lambda\epsilon B
+ =A\bar\lambda B\epsilon.
+$$
+它的常数坐标为零，剩余为 $\{a,-1,b\}$。另一方面 $\epsilon^4=\bar\lambda^3\epsilon$，这是反复用平方关系以及 $\epsilon\bar\lambda=\bar\lambda\epsilon$ 得到的，所以其常数坐标为零，剩余为 $\{-1,-1,-1\}$。当 $m$ 为奇数，$\bar\lambda=0$，两者均消失；偶数模下不能只根据出现重复的 $t$ 就判断为零。
+
+</div>
+
+<div data-mb-solution="ch73-ex05-answer" data-mb-for="ch73-ex05">
+
+**解。** 因 $1+t$ 是主单位，$\epsilon'=\epsilon+\{c\}$。故 $\alpha+\beta\epsilon=(\alpha-\beta\{c\})+\beta\epsilon'$。为直接验证，写 $C=\{c\},A=\{a\},B=\{b\}$。相对 $t'$ 的角分量分别为 $ac^{-r}$、$bc^{-s}$，赋值仍为 $r,s$。原坐标为
+$$
+ \alpha=AB,\qquad\beta=sA-rB+rs\bar\lambda.
+$$
+新专门化为
+$$
+ (A-rC)(B-sC)=AB-sAC+rBC+rsC^2
+ =AB-\beta C,
+$$
+其中 $CB=-BC$，$C^2=C\bar\lambda=-\bar\lambda C$。新剩余则为
+$$
+ s(A-rC)-r(B-sC)+rs\bar\lambda=\beta.
+$$
+因此两种计算相同，对任意整数 $r,s$ 均成立。
+
+</div>
+
+<div data-mb-solution="ch74-ex01-answer" data-mb-for="ch74-ex01">
+
+**解。** 采用复合映射从右向左作用的约定，$P_{\{1,3\}}=\partial_1 s_2\partial_3$，$P_{\{2,3\}}=s_1\partial_2\partial_3$。先作用 $\partial_3$ 得 $b\epsilon_1+c\epsilon_2$，不含 $\epsilon_3$ 的 $a$ 被消去。经 $s_2$ 后只剩 $b\epsilon_1$，再经 $\partial_1$ 得 $b$。另一条路径经 $\partial_2$ 后只剩 $c$，经 $s_1$ 得常数域中的 $c$。两条操作都只剥去当层最右端的均匀化方向，不发生换序。
+
+</div>
+
+<div data-mb-solution="ch74-ex02-answer" data-mb-for="ch74-ex02">
+
+**解。** $d=\gcd(7-1,6)=6$，所以次数零、一次、二次、三次、四次的群依次为
+$$
+ \mathbb Z/6,\quad(\mathbb Z/6)^3,\quad
+ (\mathbb Z/6)^3,\quad\mathbb Z/6,\quad0.
+$$
+基域的乘法群六阶，选生成元对应 $x$，则 $-1$ 对应 $3x$。因此 $\epsilon_1^2\epsilon_2=3x\epsilon_1\epsilon_2$。次数三是由 $x\epsilon_1\epsilon_2$ 生成的六阶循环群，三倍生成元的阶为二。不能因为 $\epsilon_1$ 重复出现就判零。其 $P_{\{1,2\}}$ 坐标恰是基域的 $3x$，也直接验证阶为二。
+
+</div>
+
+<div data-mb-solution="ch74-ex03-answer" data-mb-for="ch74-ex03">
+
+**解。** $d=\gcd(4-1,3)=3$，$r=3$，按 (74.5) 各阶群是若干三阶循环群的直和。次数二有 $\binom32+\binom31=6$ 个因子，次数三有 $\binom33+\binom32=4$ 个，次数四有 $\binom34+\binom33=1$ 个，次数五没有因子。故群大小依次为 $3^6=729,3^4=81,3,1$。对 $x\epsilon_1\epsilon_2\epsilon_3$ 连续依次取 $\partial_3,\partial_2,\partial_1$ 得非零的 $x$，从而原元素非零且其阶是三（所有群都被三消去）。
+
+</div>
+
+<div data-mb-solution="ch74-ex04-answer" data-mb-for="ch74-ex04">
+
+**解。** 由代数闭基域情形，所有 $\epsilon_i$ 平方为零，标准单项式以严格递增的下标为序。第一式经一次交换得 $-\epsilon_1\epsilon_2\epsilon_3$；第二式也经一次交换得到同一表达，因此二者相等。标准基的这一坐标在 $\mathbb Z/8$ 中为 $-1$，故阶恰为八。展开平方得到
+$$
+ (\epsilon_1+3\epsilon_2)^2
+ =\epsilon_1^2+3(\epsilon_1\epsilon_2+\epsilon_2\epsilon_1)+9\epsilon_2^2=0.
+$$
+这使用的是外代数中平方零以及反对称两条性质，而不是把整数三误作零。
+
+</div>
+
+<div data-mb-solution="ch74-ex05-answer" data-mb-for="ch74-ex05">
+
+**解。** 模二实基域中 $\lambda=x$，且 $\epsilon_i^2=x\epsilon_i$。有 $\epsilon_1^3=x^2\epsilon_1$，$\epsilon_2^2=x\epsilon_2$，故
+$$
+ \epsilon_1^3\epsilon_2^2=x^3\epsilon_1\epsilon_2.
+$$
+其 $\partial_1\partial_2$ 坐标为 $x^3$，符号映射将它送为 $\mathbb F_2[X]$ 中的 $X^3$，因此非零。由 (74.2) 的四个子集，次数五的完整基为
+$$
+ x^5,\quad x^4\epsilon_1,\quad x^4\epsilon_2,\quad
+ x^3\epsilon_1\epsilon_2.
+$$
+各系数可分别由 $s_1s_2,\partial_1s_2,s_1\partial_2,\partial_1\partial_2$ 独立读出，故维数精确为四。
+
+</div>

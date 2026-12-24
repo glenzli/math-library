@@ -2075,3 +2075,360 @@ $$
 **解 41.5。** 对任意固定 $\alpha>0$，纯 $m$ 模的周期 $H^\alpha$ 范数平方与 $(1+m^2)^\alpha\pi$ 成比例（常数取决于 Fourier 归一化）。而组合 Hessian $\mathcal F''_0/\mathcal F_0=2(2-\xi_m)$ 有界且趋向四，两者比值趋零。因此不可能存在统一正常数使 Hessian 下界控制任何固定正指数 Sobolev 范数平方。但 $m\ge2$ 时它始终严格为正，并由 (41.8) 控制 $L^2$ 范数平方；更强的范数不能被控制，与这种严格正定性没有矛盾。
 
 </div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**42.1 解。** 以 $\mu/V$ 为概率测度，则 $Q(t)/V=\mathbb E e^{-t\lambda}$。两函数 $f(\lambda)=e^{-t\lambda},g(\lambda)=e^{-s\lambda}$ 同为非增，故
+
+$$
+ \mathbb E(fg)-\mathbb Ef\,\mathbb Eg
+ =\tfrac12\mathbb E[(f(\lambda)-f(\sigma))(g(\lambda)-g(\sigma))]\ge0,
+$$
+
+其中 $\lambda,\sigma$ 独立同分布。乘以 $V^2$ 即得结论。当 $t=0$ 或 $s=0$ 时有等号；当二者均正，函数均严格递减，且本章已经证明 $\mu$ 至少有两个支持点，所以严格。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**42.2 解。** 因 $V>0$ 且谱值严格正，每个 $M_p=\sum a_j\lambda_j^{-p}$ 都正且有限。对 $p=0,h=1$ 使用 (42.8) 得到 $T^2<VM_2$；对 $p=1$ 使用 (42.9)，且连通性保证 $\lambda_*=\lambda_1$，得到 $M_2/T<1/\lambda_1$。因此
+
+$$
+ \frac{T^2}{V}<M_2<\frac{T}{\lambda_1}.
+$$
+
+第一项也来自 $1$ 与 $v$ 的 Cauchy–Schwarz（常函数与 Dirichlet Poisson 解不会成比例）。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**42.3 解。** 逐点代入得到
+
+$$
+ M_0=4,\quad M_1=\tfrac32+\tfrac18=\tfrac{13}{8},\quad
+ M_2=\tfrac34+\tfrac1{64}=\tfrac{49}{64}.
+$$
+
+故 $r_0=13/32,\ r_1=49/104$。一般地，
+
+$$
+ r_p=\frac{3/2+4^{-p}/8}{3+4^{-p}}\longrightarrow \tfrac12.
+$$
+
+具体数值满足 $13/32<49/104<1/2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**42.4 解。** 根据 (42.10)，$V(c\Omega)=c^dV$、$M_p(c\Omega)=c^{d+2p}M_p$，故分子分母同乘 $c^{d+2p}$；对于 $r_p$，二者同乘 $c^2$。当 $d=3,p=2,c=2$ 时，$M_2$ 乘 $2^7=128$，$r_2$ 乘 $2^2=4$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**42.5 解。** 长度 $L$ 的区间归一第一振型为 $\sqrt{2/L}\sin(\pi x/L)$，特征值 $\pi^2/L^2$，积分平方为
+
+$$
+ \bigg(\sqrt{2/L}\frac{2L}{\pi}\bigg)^2=\frac{8L}{\pi^2}.
+$$
+
+两个区间的谱为直和，较长的区间有严格较低第一特征值 $\pi^2/4$（另一区间最低值为 $\pi^2$）。因此 $\lambda_*=\pi^2/4,\ a_*=16/\pi^2$。由 (42.3) 所求极限为 $16/\pi^2$。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**43.1 解。** 可见点编号 $1,3,5,\ldots$，所以第一及第二权为 $16/\pi^2,16/(9\pi^2)$。直接代入区间 Poisson 解矩公式，
+
+$$
+ T=2^3/12=2/3,\quad M_2=2^5/120=4/15,\quad
+ r_0=(2/3)/2=1/3,\quad r_1=(4/15)/(2/3)=2/5.
+$$
+
+二者都小于第一特征值的倒数 $4/\pi^2$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**43.2 解。** 由 (43.8) 得
+
+$$
+ Q(t)=1-\frac{12}{\sqrt\pi}\sqrt t+\frac{48}{\pi}t
+ -\frac{64}{\pi^{3/2}}t^{3/2}
+ +O(\sqrt t\,e^{-1/(4t)}).
+$$
+
+余维零是单位体积，余维一是六个单位面积的面，余维二是十二条单位长度的棱，余维三是八个顶点（零维体积每点为一）。它们分别乘 $( -2/\sqrt\pi)^k$，恰为上述四个系数。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**43.3 解。** 张量基特征值为 $\pi^2(m^2/a^2+n^2/b^2)$，唯一最小编号 $(1,1)$。其权是区间首权的乘积 $64ab/\pi^4$。写 $A=ab,\ \rho=a/b>0$，则第一特征值为 $\frac{\pi^2}{A}(\rho+\rho^{-1})$，由 AM–GM 当 $\rho=1$ 时最小；且在 $\rho\ge1$ 时随 $\rho$ 严格增加（端点导数为零）。谱权恒为 $64A/\pi^4$，与长宽比无关。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**43.4 解。** 由 $t\downarrow0$ 极限知面积 $ab$ 相同。再取
+
+$$
+ P=\frac{\sqrt\pi}{2}\lim_{t\downarrow0}\frac{ab-Q(t)}{\sqrt t},
+$$
+
+由 (43.9) 得周长亦相同。边长 $a,b$ 正是二次方程 $z^2-(P/2)z+ab=0$ 的两个正根，所以两个矩形的无序边长组相同。这个推断只用了短时两项。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**43.5 解。** 首点权 $64ab/\pi^4$ 且 $\lambda_1=\pi^2(a^{-2}+b^{-2})$。级数中还有其他正权点，所以
+
+$$
+ \frac{64ab}{\pi^6(a^{-2}+b^{-2})}<T
+ <\frac{ab}{\pi^2(a^{-2}+b^{-2})}.
+$$
+
+左端是首点对逆矩的贡献，右端是所有谱权乘最大倒数所得的界，并且另一正权点的倒数严格更小。对于正方形，
+
+$$
+ \frac{32}{\pi^6}L^4<T<\frac{1}{2\pi^2}L^4.
+$$
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**44.1 解。** 路径振幅五。长度四时允许范围 $-m_t<x<L-M_t$ 即 $2<x<1$ 为空，长度零、比例零。长度七时范围 $2<x<4$，长度二，归一化比例 $2/7$。两者均符合 $(L-R_t)_+/L$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**44.2 解。** 两步长度各为 $t/2$，增量方差 $t$，写作 $\sqrt t Z_1,\sqrt t Z_2$。离散位置为 $0,\sqrt t Z_1,\sqrt t(Z_1+Z_2)$；两两绝对差不超过 $L$ 等价于 $|Z_1|\le L/\sqrt t,\ |Z_2|\le L/\sqrt t,\ |Z_1+Z_2|\le L/\sqrt t$。三个闭对称条带的交为原点中心对称的闭凸多边形，且随 $L>0$ 正比例缩放，所以满足 Gaussian B 不等式的条件。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**44.3 解。** 令 $u=\pi^2te^{-2s}$。每一奇数模指数 $\exp(-j^2u)\le e^{-u}$，谱权和一，故 $s\to-\infty$ 时 $f_t(s)\le e^{-u}\to0$；当 $s\to+\infty$ 时指数逐点趋一、可由正权和支配，故 $f_t(s)\to1$。因此 $h_t$ 左端趋负无穷、右端趋零，不可能是全局仿射函数。一般凹函数可以在局部有仿射区段，即使全局不仿射也不足以严格 Jensen；这里实解析性把任一仿射开区间延拓到整个实线，排除局部等号。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**44.4 解。** 初始体积十六，均衡后边长为 $(\sqrt8,2,\sqrt8)$，仍保持体积。对数边长的第一、第三项原先不同，取平均由严格凹性使 $\sum h_t(\log L_i)$ 严格增加，故初始热含量严格小于均衡后的热含量。最终立方体的边长为 $16^{1/3}$，均衡后的三条边仍不全等，所以其热含量又严格小于该立方体。对所有 $t>0$ 都有这两个严格不等式。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**44.5 解。** 正方形 $B_*$ 在每个 $t>0$ 有 $Q_{B_*}(t)>Q_B(t)$。对 $p=1/2$ 用严格正的权函数 $t^{-1/2}/\Gamma(1/2)$，对 $p=2$ 用 $t/\Gamma(2)=t$，分别积分得到 $M_{1/2}(B_*)>M_{1/2}(B)$ 及 $M_2(B_*)>M_2(B)$。积分有限因为短时间热含量有面积上界、长时间指数衰减。$M_0$ 恰等于总谱权即面积，已由约束固定，故相等。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1 解。** $Q_{\Omega,1}(t)=\int_{\Omega^2}p_t(x_1-x_0)\,dx_0dx_1$；$Q_{\Omega,2}(t)=\int_{\Omega^3}p_{t/2}(x_1-x_0)p_{t/2}(x_2-x_1)\,dx_0dx_1dx_2$。第二式多检查一个中间时刻，存活事件包含于第一式事件，故 $Q_{\Omega,2}(t)\le Q_{\Omega,1}(t)$。二进细分增加检测时刻，序列非增束向连续存活积分，光滑边界正则性保证该极限恰为 $Q_\Omega(t)$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2 解。** 稠密采样中全部位置位于开域，连续性只保证所有未采样位置位于闭包。连续路径可能在两个采样时刻之间恰接触边界又返回内部且始终不进入闭包外，而 Dirichlet 杀死过程在首次接触就停止。$C^2$ 边界的局部二次图估计和布朗小时间重对数律证明，从边界出发会几乎必然立即进入闭包外；对首退出时间应用强 Markov 性，继而依靠外部开时间区间会被某层稠密采样捕捉，才得到连续杀死事件的正确极限。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3 解。** (45.8) 给极限 $2P/\sqrt\pi$。这里生成元为 $\Delta$ 的布朗运动在单位时间的法向分量方差二，最大值与其绝对值同分布，所以期望为 $2/\sqrt\pi$。若改用方差一的标准布朗运动（生成元 $\frac12\Delta$），相应热方程的时间尺度另差一半，边界热损系数变为 $P\sqrt{2/\pi}$；不能混用两种常数。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4 解。** 等周严格性和短时公式给球热含量在某小时间区间严格更大；全时重排证明其他正时间差非负。于是
+
+$$
+M_{3/2}(\Omega^*)-M_{3/2}(\Omega)
+=\frac1{\Gamma(3/2)}\int_0^\infty\sqrt t\,(Q_{\Omega^*}(t)-Q_\Omega(t))\,dt>0.
+$$
+
+零附近热含量差有体积上界，所以 $\sqrt t$ 乘差可积；无穷处两个区域的热含量均由体积乘正指数衰减上界控制，乘 $\sqrt t$ 仍可积。严格差来自具有正测度的小时间区间。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5 解。** 两区域热含量在整个正时间轴实解析，若在非空开区间相等，则恒等定理使它们在全部正时间相等。取短时热损极限来比较周长（高维为表面积），必相等。与同体积球等周等号刻画结合，得另一光滑区域亦为球（允许平移）。若只在单独一个正时刻相等，实解析恒等定理不能直接应用，因为非零实解析函数允许孤立零点；本章的非严格式与短时严格性并未排除所有这样的孤立等号。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1 解。** 体积参数重排在 $(0,3)$ 为二、$(3,10)$ 为一，故 $F(s)=2s$ 当 $0\le s\le3$，$F(s)=6+(s-3)=s+3$ 当 $3\le s\le10$。面积五的子集载荷至多 $F(5)=8$；若选入全部面积三的高载荷部分，再取两面积的低载荷部分，便取等号。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2 解。** $F(t)=t$，所以 (46.8) 给
+$v^*(s)=K_n^{-1}\int_s^V t^{2/n-1}dt=(V^{2/n}-s^{2/n})/(2n\omega_n^{2/n})$。代入 $V=\omega_n R^n$、$s=\omega_n r^n$，为 $v(r)=(R^2-r^2)/(2n)$，中心值恰为 $R^2/(2n)$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3 解。** 二维 $K_2=4\pi$。累计载荷为 $F(s)=2s$ 对 $s\le V/2$，而 $F(s)=s+V/2$ 对 $s\ge V/2$。由径向公式
+$v^*(0)=(4\pi)^{-1}[\int_0^{V/2}2\,ds+\int_{V/2}^V(1+V/(2s))\,ds]=V(3+\log2)/(8\pi)$。
+该载荷只分段常值，但径向通量连续、在中心为零，故该公式作为弱解积分仍有效。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4 解。** 式 (46.8) 把每个 $v_i^*(s)$ 表为正权 $t^{2/n-2}/K_n$ 对 $F_i(t)$ 的积分，故 $F_1\le F_2$ 直接推出 $v_1^*\le v_2^*$。总载荷相等只给 $F_1(V)=F_2(V)$，不给中间体积参数顺序。例如二维单位总面积区间的两递减载荷 $f_1^*=3$ 于前 $1/4$、$1/3$ 于后 $3/4$，总量一；$f_2^*=2$ 于前 $1/2$、零于后 $1/2$，总量一。其累计量在 $1/4$ 时 $F_1=3/4>F_2=1/2$，在 $1/2$ 时 $F_1=5/6<F_2=1$，故仅总量相等不能保证前提中的累计量顺序。甚至这两种球解并不全程有序：取单位面积二维圆盘，由 (46.8) 可算 $4\pi(v_1^*(0)-v_2^*(0))=\int_0^1(F_1(t)-F_2(t))dt/t=(\log 2)/3>0$（在 $1/4,1/2$ 处分段积分）；但对 $1/2\le s<1$，累计差为 $(t-1)/3<0$ 当 $s\le t<1$，故 $v_1^*(s)<v_2^*(s)$。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5 解。** 椭圆面积 $V=\pi ab$。在 $0<t<C$，上层集为相似缩小椭圆，面积 $V(1-t/C)$，故 $u^*(s)=C(1-s/V)$。同面积圆盘半径平方为 $ab$，其重排为 $v^*(s)=\frac{ab}{4}(1-s/V)$。比较两个常数的比为 $C/(ab/4)=2ab/(a^2+b^2)\le1$，恰在 $a=b$ 取等。若 $a\ne b$，则每个 $0\le s<V$ 严格小于球解（边界参数 $V$ 二者均零）。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**47.1 解。** 由 (47.8) $a_1\ge4\pi/(8\pi)=1/2$。又 $a_1<|\Omega|$，故域面积严格大于 $1/2$。这里 $a_1$ 是首振型与常函数投影的平方，首振型已按平方积分一归一；未归一时需除以 $\int\phi^2$ 才得到谱权。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**47.2 解。** 极坐标代换 $x=j r/R$ 得
+$I_1=2\pi R^2j^{-2}\int_0^j xJ_0(x)dx=2\pi R^2J_1(j)/j$；
+$I_2=2\pi R^2j^{-2}\cdot(j^2/2)J_1(j)^2=\pi R^2J_1(j)^2$。因此 $I_1^2=4\pi^2 R^4 J_1(j)^2/j^2$，右端 $4\pi I_2/\lambda_1$ 恰同值。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**47.3 解。** 分别积分得 $I_1=(2\sqrt A/\pi)^2=4A/\pi^2$，$I_2=(\sqrt A/2)^2=A/4$，$\lambda_1=2\pi^2/A$。左、右比为
+$(16A^2/\pi^4)/(4\pi A/4\cdot A/(2\pi^2))=32/\pi^3>1$。严格性也符合正方形的非圆形状；虽角点不在光滑域假设中，显式积分直接证实这个例子。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**47.4 解。** 此时 $u(r)=\lambda(R^2-r^2)/4$，积分 $\int u=\lambda\pi R^4/8$，左端是面积平方 $\pi^2R^4$，右端 $(8\pi/\lambda)\int u=\pi^2R^4$，故取等。对相同面积非圆光滑连通域，定理 47.2 的必要等号形状排除取等，故不等式严格。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**47.5 解。** 将平面水平集等周常数改为 $K_n=n^2\omega_n^{2/n}$，得 $K_n\mu^{2-2/n}\le\lambda M_p(-\mu')$。乘 $2t^{p-1}/\lambda$，左侧是题中被积量，右侧由 (47.12) 恰为 $-(M_p^2)'$。积分到最大值、利用 $M_p(\max u)=0$，得所述式。当 $n=2$ 时 $\mu$ 指数为一，层积分将该积分化为 $\int u^p/p$，就是 (47.13)。在 $n>2$ 时指数大于一，层积分恒等式只处理 $\mu$ 的一次方，不能直接将该非线性分布积分化为普通的 $p$ 次积分，故相同证明不产生同一型的 $L^p$ 比较。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**48.1 解。** $p=q=2$，因此 $I(s)^q/F(s)^{1/(p-1)}=d^2\omega_d^{2/d}s^{2-2/d}/F(s)$。由 (48.6) 正好是线性章节的 $-\mu'\ge K_d\mu^{2-2/d}/F(\mu)$，其中 $K_d=d^2\omega_d^{2/d}$。式 (48.7) 则给 $G(s)=K_d^{-1}\int_s^V v^{2/d-2}F(v)dv$，完全一致；本章不同之处在使用分布测度的单调增长来证明而无需假定反函数的正则性。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**48.2 解。** $d=2,p=3,q=3/2$，由 (48.10)，$v(r)=\frac{2}{3\sqrt2}(R^{3/2}-r^{3/2})$，中心值为 $\frac{\sqrt2}{3}R^{3/2}$。求导得 $|\nabla v|=-v'(r)=\sqrt{r/2}$。径向通量乘圆周长 $2\pi r$ 为 $(r/2)\cdot 2\pi r=\pi r^2$，恰为半径 $r$ 的累计载荷，亦验证方程。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**48.3 解。** 累计函数 $F(s)=2s$ 对 $s\le V/2$，而外层 $F(s)=s+V/2$。令 $R=\sqrt{V/\pi}$，分界半径为 $r_0=R/\sqrt2$。由 (48.9) 得
+
+$$
+ -v'(r)=
+ \begin{cases}
+  \sqrt r,&0<r\le r_0,\\
+  \sqrt{(\pi r^2+V/2)/(2\pi r)},&r_0\le r\le R.
+ \end{cases}
+$$
+
+在 $r=r_0$ 时 $\pi r_0^2=V/2$，外层平方值为 $V/(2\pi r_0)=r_0$，与内层相同，所以径向一阶导数连续。载荷跳跃不导致累计通量本身跳跃。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**48.4 解。** 两球轮廓都是 $G_i(s)=\int_s^V F_i(v)^{1/(p-1)} I(v)^{-q}dv$，正幂函数严格递增，故 $G_1(s)\le G_2(s)$ 对全体 $s$。若在非空开区间 $(a,b)\subset(0,V)$ 上累计量严格不等，则对 $s<b$ 的积分区间 $(s,V)$ 与它有正测交集，因而 $G_1(s)<G_2(s)$。这包括对应较小体积百分位的内区；对 $s\ge b$ 则仅凭所给区间不能保证严格。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**48.5 解。** $H(t)=G(\mu(t))$ 非减，因为 $G$ 非增且 $\mu$ 非增；在 $\mu$ 可导且其值处于内区间的点（$K$ 连续给 $G'=-K$），$H'(t)=-K(\mu(t))\mu'(t)\ge1$。单调函数的区间增量至少为导数积分，故对 $0<a<t$ 有 $H(t)-H(a)\ge t-a$。由 $H(a)\ge0$，让 $a\downarrow0$ 得 $H(t)\ge t$。若 $\mu$ 向下跳跃，$G(\mu)$ 只会向上跳跃，因此其正奇异增量只会增加左端，不破坏导数下界的积分结论；这里不曾扣除这些跳跃。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**49.1 解。** $d=2,p=3,q=3/2,R=2$；由 (48.10)，最大高度 $\frac{2}{3\sqrt2}\cdot2^{3/2}=4/3$。由 (49.5) 得
+
+$$
+ T_p=\frac{\pi/\sqrt2}{2+3/2}\,2^{7/2}
+     =\frac{16\pi}{7}.
+$$
+
+体积 $V=4\pi$，所以 (49.8) 的下界 $(4/3)^{-2}=9/16$，上界 $V^2/T_p^2=(7/4)^2=49/16$，严格有 $\lambda_{1,3}<49/16$，下界为非严格关系。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**49.2 解。** 用 $w_\rho(x)=w(x/\rho)$ 在 Rayleigh 商中换元，梯度积分乘 $\rho^{d-p}$，函数 $p$ 次积分乘 $\rho^d$，所以两域下确界之比恰为 $\rho^{-p}$（换元在两域的零边界函数空间间双射）。又 $T_p^{p-1}$ 乘 $\rho^{(d+q)(p-1)}$，$V^{p-1}$ 乘 $\rho^{d(p-1)}$，相乘后净指数为 $-p+q(p-1)=0$，故谱积无量纲不变。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**49.3 解。** 对任何非负光滑紧支撑试探函数，等周给其超水平集周长 $P(E_t)\ge d\omega_d^{1/d}|E_t|^{1-1/d}\ge d\omega_d^{1/d}V^{-1/d}|E_t|$。余面积及层积分得 $\int|\nabla\phi|\ge d\omega_d^{1/d}V^{-1/d}\int\phi$，取下确界即 $h(\Omega)\ge d\omega_d^{1/d}V^{-1/d}=d/R=h(B_R)$。因此 $1/h(\Omega)\le R/d$；由 (49.10)，这正是 $p$-扭转幂归一极限的同体积球上界，亦可从 (49.6) 取极限得到。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**49.4 解。** 将 $\delta$ 作为 (49.3) 的试探函数，因 $\int|\nabla\delta|^p\le V$，得 $(1-1/p)T_p\ge\int\delta-V/p$。乘以 $p/(p-1)>0$ 即所需式。若 $p\int\delta<V$，右侧为负，只给平凡下界；当 $p\to\infty$，右端趋于 $\int\delta$，故 $\liminf T_p\ge\int\delta$。在无穷指数紧性证明中，这一积分下界与所有一致极限的点态上界 $u_\infty\le\delta$ 联合迫使极限函数等于 $\delta$。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**49.5 解。** 在球内 $\delta(r)=R-r$，故
+
+$$
+ \int_{B_R}\delta=d\omega_d\int_0^R(R-r)r^{d-1}dr
+    =\omega_d R^{d+1}/(d+1).
+$$
+
+上一题的等周下界在球上为 $d/R$，取紧含的半径 $R'<R$ 球给 $h(B_R)\le d/R'$，令 $R'\uparrow R$，知 $h(B_R)=d/R$。从 (49.5)，$p\to\infty$ 时 $q\to1$、几何常数 $d^{-1/(p-1)}\to1$，得 $T_p\to\omega_dR^{d+1}/(d+1)$。另一方面 $p\downarrow1$ 时取 $p-1$ 次幂，$R^{(d+q)(p-1)}\to R$、$\omega_d^{p-1}\to1$、$(d+q)^{p-1}\to1$、$d^{-(p-1)/(p-1)}=d^{-1}$，故归一极限 $R/d=1/h(B_R)$，恰与两端点定理一致。
+
+</div>

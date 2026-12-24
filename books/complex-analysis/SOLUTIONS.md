@@ -6967,3 +6967,825 @@ $$
 等比情形每个字长 $n$ 的归一化长度为 $a_0^n$，所以 $Z_n(s)=2^n a_0^{ns}$、压力 $P(s)=\log2+s\log a_0$。唯一零点暨集合维数为 $s_*=\log2/\log(1/a_0)$。等概率符号测度的第 $n$ 层质量 $2^{-n}=a_0^{ns_*}$。由停止区间论证有小球质量上界 $C r^{s_*}$；任意点的编码圆柱取足够小的层使其长度首次小于 $r/2$，该圆柱包含在以该点为中心的半径 $r$ 圆盘内，而其长度仍至少为 $a_0r/2$。它的质量因此至少是常数倍 $r^{s_*}$，所以每点的局部维数均为 $s_*$。在非等比情形里相同层数的圆柱几何长度可不同，普通符号概率与几何压力概率未必相同，因此不能把一个固定收缩比的公式直接用于整个集合。
 
 </div>
+
+## 第一百二十四章
+
+<div data-mb-solution="ch124-ex01-answer" data-mb-for="ch124-ex01">
+
+对 $n=|w|\le N$，$\eta_N([w])=\sum_{|v|=N-n}l_{wv}^s/Z_N(s)$。准乘法给
+
+$$
+C^{-s}l_w^s \frac{Z_{N-n}(s)}{Z_N(s)}
+\le\eta_N([w])\le C^s l_w^s\frac{Z_{N-n}(s)}{Z_N(s)} .
+$$
+
+长度和的双边界使比值在 $C^{-2s}e^{-nP}$ 到 $C^{2s}e^{-nP}$ 之间，因此整体常数为 $C^{3s}$。弱极限 $\eta$ 保持此界。对移位 $k$，有 $(\sigma^k)_*\eta([w])=\sum_{|v|=k}\eta([vw])$，故上界为
+
+$$
+C^{3s}e^{-(n+k)P}\sum_{|v|=k}l_{vw}^s
+\le C^{4s}e^{-(n+k)P} l_w^s Z_k
+\le C^{5s}e^{-nP} l_w^s .
+$$
+
+下界同理得到 $C^{-5s}e^{-nP}l_w^s$。这里对整个前缀 $v$ 只用一次准乘法性，而不是对每个符号逐次使用畸变因子；$Z_k$ 的指数因子抵消 $e^{-kP}$，所以常数不随 $k$ 增长。
+
+</div>
+<div data-mb-solution="ch124-ex02-answer" data-mb-for="ch124-ex02">
+
+当 $s=0$，由所有 $l_w>0$，$Z_n(0)=2^n$，$P(0)=\log2$，常数 $D=C^{5s}=1$，双边界重合为 $\nu_0([w])=2^{-|w|}$。这是公平 Bernoulli 圆柱概率，唯一决定一个 Borel 概率。对每个 $w$，
+
+$$
+\nu_0(\sigma^{-1}[w])=\nu_0([+w])+\nu_0([-w])=2\cdot2^{-(|w|+1)}=\nu_0([w]).
+$$
+
+由圆柱生成 Borel 集，$\nu_0$ 已不变，所以不必依赖额外移位平均。
+
+</div>
+<div data-mb-solution="ch124-ex03-answer" data-mb-for="ch124-ex03">
+
+对 $|u|=n,|v|=m$，求和中间词 $a$（$|a|=k$），
+
+$$
+\begin{aligned}
+\nu_s([u]\cap\sigma^{-(n+k)}[v])
+&\le D e^{-(n+k+m)P}\sum_{|a|=k}l_{uav}^s\\
+&\le D C^{2s}e^{-(n+k+m)P}l_u^s l_v^s Z_k(s)\\
+&\le D C^{3s} e^{-(n+m)P}l_u^s l_v^s\\
+&\le D^3 C^{3s}\nu_s([u])\nu_s([v]).
+\end{aligned}
+$$
+
+最后一步使用 Gibbs 下界。这与正文下界合起来将相关事件概率比较于两个概率的乘积，但常数一般不是1，也不随 $k$ 增大而改善。因此不等式允许相关比值长期偏离1；它足以建立遍历性（没有两个不变正质量互斥事件），却不能单独证明 $\nu_s(A\cap\sigma^{-k}B)\to\nu_s(A)\nu_s(B)$。
+
+</div>
+<div data-mb-solution="ch124-ex04-answer" data-mb-for="ch124-ex04">
+
+给定 $0<r<2\beta$，沿每条无限编码取首个满足 $|I_w|\le r$ 的前缀。因为每个 $n$ 层区间长度 $\le2\beta q^n$，停止层有统一上界，所以停止字集合有限；其词互不为前缀，故对应区间互不交叠且覆盖 $J$。父字长度大于 $r$，子字长度与父字之比至少 $C^{-1}r_-=\kappa$。因此每个区间长度满足 $\kappa r<|I_w|\le r$。
+
+球与实轴相交于长度至多 $2r$ 的区间，所有被其碰到的停止区间都包含在往两端各扩展 $r$ 的区间中，总长度至多 $4r$。不交性及各长度大于 $\kappa r$ 限制其数量至多 $4/\kappa$。Gibbs 上界使每个区间的质量不超过 $D(r/(2\beta))^{s_*}$，于是给球质量上界。
+
+反过来，$x\in J$ 必属于一个停止区间，整个区间包含于 $\overline B(x,r)$，其长度超过 $\kappa r$，由 Gibbs 下界，$\nu_*(\overline B(x,r))\ge D^{-1}(\kappa r/(2\beta))^{s_*}$。若是开球，使用尺度 $r/2$ 的停止区间，因为该区间包含于 $\overline B(x,r/2)\subset B(x,r)$，下界仅再乘 $2^{-s_*}$。
+
+</div>
+<div data-mb-solution="ch124-ex05-answer" data-mb-for="ch124-ex05">
+
+任意非空开集包含某个圆柱 $[w]$。由 Gibbs 下界，$\nu_s([w])>0$，所以 $\nu_s$ 有完整支撑。
+
+更进一步，对任意词 $w$ 和单个符号 $i$，Gibbs 双边界与准乘法给
+
+$$
+\frac{\nu_s([wi])}{\nu_s([w])}
+\ge D^{-2} e^{-P(s)} C^{-s}l_i^s
+\ge D^{-2}e^{-P(s)}C^{-s}r_-^s=:\delta>0 .
+$$
+
+两种单符号扩张的质量相加为 $\nu_s([w])$，故每种扩张的比例也不超过 $1-\delta$，必有 $\delta\le1/2$。沿任意无限词 $\omega$ 的前 $n$ 个坐标连续应用上界，得 $\nu_s([\omega_1\cdots\omega_n])\le(1-\delta)^n\to0$。由概率对递减集合的连续性，单点 $\{\omega\}$ 质量为零。此证明对 $s=0$ 也成立，对 $s>0$ 不受压力符号影响。
+
+</div>
+
+## 第一百二十五章
+
+<div data-mb-solution="ch125-ex01-answer" data-mb-for="ch125-ex01">
+
+对 $\omega\in[w]$ 记 $x=\pi_{\rm cod}(\omega)$。由 $f_w(p^n x)=x$ 及导数链式法则，$|f_w'(p^n x)|=\exp(-\sum_{j=0}^{n-1}\phi(\sigma^j\omega))$。而 $l_w=(2\beta)^{-1}\int_I|f_w'(y)|dy$。畸变界使平均值与指定点值的比介于 $C^{-1},C$，所以取负对数，误差不超过 $\log C$。对 $\omega$ 以公平 Bernoulli 概率积分，左侧圆柱常数的期望为 $-\sum_w2^{-n}\log l_w$，右侧和的期望为 $n\chi$，即平均长度等式。
+
+由 $Z_n(s)=2^n\sum_w2^{-n}e^{s\log l_w}$ 及指数函数凸性，
+
+$$
+\log Z_n(s)\ge n\log2+s\sum_w 2^{-n}\log l_w\ge n(\log2-s\chi)-s\log C.
+$$
+
+除以 $n$ 取极限得到压力下界。这里有限层 Jensen 的严格性本身不必意味着严格压力下界，因为其差值除以 $n$ 可能趋零，这正是正文需要相对熵判据之处。
+
+</div>
+<div data-mb-solution="ch125-ex02-answer" data-mb-for="ch125-ex02">
+
+若有限指标组 $A$ 的 $p,q$ 总质量分别为 $a,b$（$b>0$），则用权重 $q_i/b$ 对凸函数 $t\log t$ 作 Jensen 得
+
+$$
+\sum_{i\in A}p_i\log(p_i/q_i)
+=b\sum_{i\in A}(q_i/b)(p_i/q_i)\log(p_i/q_i)
+\ge a\log(a/b).
+$$
+
+同样对补集应用，得到 $K_n\ge a\log(a/b)+(1-a)\log((1-a)/(1-b))\ge a\log(1/b)-\log2$。若 $K_n\le M$，则 $a\le(M+\log2)/\log(1/b)$。从有限圆柱并推广到开集、再用外正则性，即为正文引理。
+
+仅有 $K_n/n\to0$ 并不能在一般逻辑上保证 $(K_n)$ 有界，例如一个非负数列可按 $\sqrt n$ 增长。这时上述右侧分子若随层数无限增长，就不能在任意有限圆柱并上给统一的绝对连续性估计。正文的特殊信息是 $K_n=n(P-\log2+s\chi)+O(1)$，正因这个可控余项，增长率为零才真的给有界性。
+
+</div>
+<div data-mb-solution="ch125-ex03-answer" data-mb-for="ch125-ex03">
+
+若 $\nu_s=\mu$ 且 $s>0$，那么对于所有长度 $n$ 的词 $w$，
+
+$$
+D^{-1} e^{-nP}l_w^s\le 2^{-n}\le D e^{-nP}l_w^s,
+$$
+
+故 $|-\log l_w/n-(\log2-P)/s|\le(\log D)/(sn)$。对固定点对应的词 $+^n,-^n$，畸变公式给
+
+$$
+\left|-\log l_{+^n}/n-\log(2\beta)\right|\le\log C/n,\quad
+\left|-\log l_{-^n}/n-\log(2(\beta-1))\right|\le\log C/n .
+$$
+
+两边分别取极限，均应等于 $(\log2-P)/s$，但 $\beta>\beta-1>0$，其对数不同，矛盾。因此任何 $s>0$ 的 Gibbs 概率都不能是公平 Bernoulli 概率。
+
+</div>
+<div data-mb-solution="ch125-ex04-answer" data-mb-for="ch125-ex04">
+
+已知 $\chi>0$，令 $d_G=(\log2)/\chi$。第123章压力夹界给
+
+$$
+P(d_G)\ge \frac{\log Z_n(d_G)-d_G\log C}{n}.
+$$
+
+因此若有限层计算证明 $\log Z_n(d_G)>d_G\log C$，即 $Z_n(d_G)>C^{d_G}$，就有 $P(d_G)>0$，从而压力零点严格大于 $d_G$。如果只知道 $\chi$ 的可靠下界 $\chi_{\rm lo}>0$，可取 $s_{\rm hi}=\log2/\chi_{\rm lo}\ge d_G$，再验证 $\log Z_n(s_{\rm hi})>s_{\rm hi}\log C$，同样给严格证书。数值验证时需以区间下界计算左侧，以区间上界控制右侧。
+
+由本章定理 $P(d_G)>0$，且 $\log Z_n(d_G)\ge nP(d_G)-d_G\log C$。当 $nP(d_G)>2d_G\log C$ 时，证书条件必成立。因此即使不知道何时首次出现，它在充分大层数必出现（若用 $s_{\rm hi}$ 替代，还需该上界足够接近 $d_G$，保证 $P(s_{\rm hi})>0$）。
+
+</div>
+<div data-mb-solution="ch125-ex05-answer" data-mb-for="ch125-ex05">
+
+对固定相似缩放比例 $a,b$，复合圆柱长度比为沿词的比例乘积，因此 $Z_n(s)=(a^s+b^s)^n$，$P(s)=\log(a^s+b^s)$。公平 Bernoulli 测度的平均对数膨胀指数 $\chi=-(\log a+\log b)/2$。若 $a=b$，则 $P(s)=\log2+s\log a=\log2-s\chi$，其零点为 $\log2/\chi$，与公平测度局部维数一致。
+
+若 $a\ne b$、$s>0$，指数函数严格凸，
+
+$$
+\frac{a^s+b^s}{2}>\exp\left(\frac{s}2(\log a+\log b)\right).
+$$
+
+取对数并乘回二的因子，得 $P(s)>\log2-s\chi$。于是 $P(\log2/\chi)>0$，严格递减性给其零点大于公平测度维数。零点位于 $(0,1)$，因为 $P(0)=\log2>0$ 而 $a+b<1$ 使 $P(1)<0$。在相似模型中有限层 Jensen 差恰为线性增长项，而非线性逆分支系统的长度只准乘法，需要正文的精确论证。
+
+</div>
+
+## 第一百二十六章
+
+<div data-mb-solution="ch126-ex01-answer" data-mb-for="ch126-ex01">
+
+当 $s<0$，长度准乘法式 $C^{-1}l_wl_v\le l_{wv}\le C l_wl_v$ 在取 $s$ 次幂后不等号反向，即
+
+$$
+C^{-|s|} l_w^s l_v^s\le l_{wv}^s\le C^{|s|}l_w^s l_v^s.
+$$
+
+对两个词集求和得长度和准乘法性。且 $r_-^n\le l_w\le q^n$，故 $2^nq^{ns}\le Z_n(s)\le2^n r_-^{ns}$，归一化对数有有限界。对 $\log Z_n$ 加减 $|s|\log C$ 使用次可加及超可加引理，得到压力存在及 $C^{-|s|}e^{nP(s)}\le Z_n(s)\le C^{|s|}e^{nP(s)}$。
+
+在第124章有限层概率构造中，对某圆柱的质量先用长度准乘法常数 $C^{|s|}$，再用两个长度和之比的常数 $C^{2|s|}$，总常数为 $C^{3|s|}$。用不变平均时，再乘一次准乘法常数及一次长度和常数，得到 $D_s=C^{5|s|}$ 比较界。遍历性的相关下界仅使用这些正的统一常数，也不需要 $s$ 为正。
+
+</div>
+<div data-mb-solution="ch126-ex02-answer" data-mb-for="ch126-ex02">
+
+设长度 $n+m$ 的联合圆柱分布为 $p_{uv}=\eta([uv])$，边际 $p_u=\eta([u]),q_v=\eta(\sigma^{-n}[v])$。不变性给 $q_v=\eta([v])$。对联合分布与乘积边际分布的相对熵应用非负性，得
+
+$$
+-\mathsf H_{n+m}+\mathsf H_n+\mathsf H_m
+=\sum_{u,v}p_{uv}\log\frac{p_{uv}}{p_uq_v}\ge0.
+$$
+
+故 $\mathsf H_n$ 次可加，$h=\inf_{n\ge1}\mathsf H_n/n$。每层圆柱为开闭集，概率弱收敛时其质量连续，函数 $x\mapsto-x\log x$ 在 $[0,1]$ 连续（约定零值为零），因此每个 $\mathsf H_n$ 连续。连续函数的下确界为上半连续函数，故 $h$ 上半连续。
+
+公平分布每条长度 $n$ 的词概率 $2^{-n}$，熵为 $n\log2$，熵率为 $\log2$。对任意一层分布，与 $2^n$ 项均匀分布的相对熵非负给 $\mathsf H_n\le n\log2$，故任意不变概率的熵率均不超过 $\log2$。
+
+</div>
+<div data-mb-solution="ch126-ex03-answer" data-mb-for="ch126-ex03">
+
+由 Gibbs 界写 $\log\nu_s([w])=-nP(s)+s\log l_w+\epsilon_w$，其中 $|\epsilon_w|\le\log D_s$。于是
+
+$$
+K_n(\eta\mid\nu_s)=-\mathsf H_n(\eta)+nP(s)-s\sum_w\eta([w])\log l_w-\sum_w\eta([w])\epsilon_w.
+$$
+
+积分长度与 Lyapunov 和的比较，利用 $\eta$ 不变性，得到 $|-\sum_w\eta([w])\log l_w-n\chi_\eta|\le\log C$。因此
+
+$$
+\big|K_n+\mathsf H_n-n(P(s)+s\chi_\eta)\big|\le\log D_s+|s|\log C.
+$$
+
+若 $\eta$ 最大化，则 $P(s)+s\chi_\eta=h(\eta)$。又 $\mathsf H_n\ge n h(\eta)$，故 $K_n\le\log D_s+|s|\log C$ 对所有 $n$ 一致。应用第125章有界有限层相对熵的绝对连续引理，得到 $\eta\ll\nu_s$，再由不变性和 $\nu_s$ 遍历性得 $\eta=\nu_s$。若仅使用 $\mathsf H_n/n\to h$，只能推出 $K_n/n\to0$，一般不足以给绝对连续；次可加性产生的额外单边不等式正是此步要点。
+
+</div>
+<div data-mb-solution="ch126-ex04-answer" data-mb-for="ch126-ex04">
+
+首先 $P$ 是仿射函数 $h(\eta)-s\chi_\eta$ 的最大值，因 $\chi_\eta$ 有界而连续。若 $s_j\to s$，任取 $\nu_{s_j}$ 弱收敛子列，极限 $\eta$ 不变；由熵率上半连续性及 Lyapunov 指数连续，$h(\eta)-s\chi_\eta\ge\limsup_j P(s_j)=P(s)$，所以唯一性迫使 $\eta=\nu_s$。弱紧性给 $\nu_{s_j}\to\nu_s$，从而 $\chi_{\nu_s}$ 连续。对 $t>s$，分别在参数 $t$ 用 $\nu_s$ 作比较、在参数 $s$ 用 $\nu_t$ 作比较，得到
+
+$$
+-\chi_{\nu_s}\le (P(t)-P(s))/(t-s)\le-\chi_{\nu_t}.
+$$
+
+令 $t\downarrow s$ 得右导数，反向同样得左导数。因此 $P'(s)=-\chi_{\nu_s}$。
+
+若 $s_1<s_2$ 之间某内点取得凸性的线段等号，令该内点为 $(1-\lambda)s_1+\lambda s_2$，$0<\lambda<1$，并令 $\eta$ 为此内点平衡概率。仿射函数 $h(\eta)-s\chi_\eta$ 在两个端点不超过压力；其中间值等于压力线性插值，故两端必须同时取等号。由唯一性 $\eta=\nu_{s_1}=\nu_{s_2}$。
+
+对这个共同概率的同一圆柱分别使用两条 Gibbs 对数比较式，相减得 $(s_2-s_1)\log l_w-n(P(s_2)-P(s_1))$ 的绝对值有与 $n,w$ 无关的界，故对各个词序列 $-\log l_w/n$ 一致趋于 $-(P(s_2)-P(s_1))/(s_2-s_1)$。然而全正和全负固定词的极限分别为 $\log(2\beta)$、$\log(2(\beta-1))$，严格不同，矛盾。故压力严格凸。
+
+</div>
+<div data-mb-solution="ch126-ex05-answer" data-mb-for="ch126-ex05">
+
+不变概率集合弱紧、$\chi_\eta$ 连续，故 $a_\pm$ 均达到。两个固定点的 Dirac 概率指数不同，保证 $a_-<a_+$。令 $\eta_-$ 达到最小指数，对 $s>0$，
+
+$$
+s(\chi_{\nu_s}-a_-)\le h(\nu_s)-h(\eta_-)\le\log2,
+$$
+
+故 $s\to+\infty$ 时 $\chi_{\nu_s}\to a_-$。同理取最大指数测度，对 $s<0$ 有 $|s|(a_+-\chi_{\nu_s})\le\log2$，故趋于另一端。严格凸且可微的压力的导数严格递增（如果在两个参数相等，凸性使中间恒定，产生仿射段），所以 $-\!P'(s)=\chi_{\nu_s}$ 连续严格递减。结合两端极限，每个内部值唯一取得，且有限参数不可能等于端点。
+
+这里的端点是所有不变概率上 Lyapunov 指数的极值。证明只利用极值存在、熵有界及固定点产生不同指数，没有证明极值必须由某个固定点、周期点或非周期测度取得；确定这些端点的优化测度是另一个问题。
+
+</div>
+
+## 第一百二十七章
+
+<div data-mb-solution="ch127-ex01-answer" data-mb-for="ch127-ex01">
+
+固定 $x\in J$ 的长度 $n$ 前缀 $w$。若 $y\in J\setminus I_w$，它与 $x$ 的编码首次分歧在某长度 $k<n$ 的共同前缀 $v$ 之后；二者落入 $I_v$ 两个不同的第一级子区间，中间距离至少 $(g/C)|I_v|\ge(g/C)|I_w|$。取 $\zeta=g/(2C)$，所以半径 $\zeta L_n$ 的闭球只与 $I_w$ 内的 Julia 点相交。反向，$x$ 本身在 $I_w$ 内，该区间直径为 $L_n$，故整个区间包含在半径 $2L_n$ 的开球内。
+
+由准乘法性，$L_{n+1}\ge \kappa L_n$，$\kappa=C^{-1}r_-$，且 $L_{n+j}\le C q^j L_n$。对任意小 $r$ 选首层相邻尺度，使 $\zeta L_{n+1}<r\le\zeta L_n$。选一个仅依赖常数的整数 $j$ 使 $2Cq^j\le\zeta\kappa$，则
+
+$$
+2L_{n+j}\le2Cq^jL_n\le\zeta\kappa L_n\le\zeta L_{n+1}<r.
+$$
+
+所以 $I_{\omega|_{n+j}}\cap J$ 包含在 $B(x,r)$ 内，而该球的 Julia 点包含在 $I_{\omega|_n}$ 中。$j$ 固定且与 $x,r$ 无关，故任意概率的球质量由相差至多 $j$ 层的圆柱质量夹住。另有 $r$ 与 $L_n$ 比值介于 $\zeta\kappa$ 与 $\zeta$，故对数只相差统一常数。
+
+</div>
+<div data-mb-solution="ch127-ex02-answer" data-mb-for="ch127-ex02">
+
+若编码 $\omega$ 的 Lyapunov 时间平均收敛到 $a$，构造轨道经验概率 $\eta_n=n^{-1}\sum_{j=0}^{n-1}\delta_{\sigma^j\omega}$。紧度量空间上的概率弱紧，故任取弱收敛子列，记其极限 $\eta$。对任意连续函数 $f$，
+
+$$
+\int(f\circ\sigma-f)d\eta_n=\frac{f(\sigma^n\omega)-f(\omega)}{n}\longrightarrow0
+$$
+
+因 $f$ 有界。又 $\sigma$ 连续，故对该子列取弱极限知 $\int f\circ\sigma\,d\eta=\int f\,d\eta$，所以 $\eta$ 不变。由 $\phi$ 连续，
+
+$$
+\chi_\eta=\int\phi\,d\eta
+=\lim_j \frac1{n_j}\sum_{k=0}^{n_j-1}\phi(\sigma^k\omega)=a.
+$$
+
+按 $a_-,a_+$ 的定义便有 $a_-\le a\le a_+$。此证明不要求轨道经验概率本身整体收敛，任何弱聚点都给同一 Lyapunov 指数。
+
+</div>
+<div data-mb-solution="ch127-ex03-answer" data-mb-for="ch127-ex03">
+
+若 $w\in\mathcal W_n(a,\epsilon)$，则 $|\log l_w+na|\le n\epsilon$。乘上任意实数 $s$ 时，统一得到 $s\log l_w\ge -nsa-n|s|\epsilon$，从而
+
+$$
+\#\mathcal W_n(a,\epsilon)e^{-n(sa+|s|\epsilon)}
+\le\sum_{w\in\mathcal W_n}l_w^s\le Z_n(s)
+\le C^{|s|}e^{nP(s)}.
+$$
+
+故词数不超过 $C^{|s|}e^{n(P(s)+sa+|s|\epsilon)}$。当 $s<0$，乘不等式会颠倒方向，使用 $s\epsilon$ 而非 $|s|\epsilon$ 会给出一般错误的下界。
+
+每个这样的区间长度不超过 $2\beta e^{-n(a-\epsilon)}$。对任意 $t>(P(s)+sa)/a$ 且 $t>0$，选择足够小 $\epsilon>0$，则 $P(s)+sa+|s|\epsilon-t(a-\epsilon)<0$，因此这些区间的 $t$ 次覆盖代价至多
+
+$$
+(2\beta)^t C^{|s|}e^{n(P(s)+sa+|s|\epsilon-t(a-\epsilon))}\longrightarrow0.
+$$
+
+对每个固定起始层 $N$，这些区间覆盖从该层起一直符合长度窗口的点；水平集包含于这些集合的可数并。最大区间直径趋零，故水平集的 $t$ 维 Hausdorff 测度为零，令 $t$ 下降即得维数上界。
+
+</div>
+<div data-mb-solution="ch127-ex04-answer" data-mb-for="ch127-ex04">
+
+$P(s)+sa$ 的导数为 $P'(s)+a=a-\chi_{\nu_s}$。指数参数函数 $\chi_{\nu_s}$ 连续严格递减，由 $a_+$ 变化至 $a_-$。因此给定内部 $a$，导数在唯一参数 $s(a)$ 处为零，在其左负右正，故该处是唯一全局最小点。
+
+取 $a=\chi_{\nu_0}$，有 $s(a)=0$，$P(0)=\log2$，所以
+
+$$
+\dim_HJ(\chi_{\nu_0})=\frac{\log2}{\chi_{\nu_0}}=d_G.
+$$
+
+这是公平 Green 概率典型的 Lyapunov 水平集。取 $a=\chi_{\nu_{s_*}}$，有 $s(a)=s_*,P(s_*)=0$，于是 $\dim_H J(\chi_{\nu_{s_*}})=s_*=\dim_HJ$。两者不同，且 $s_*>0$ 意味着 $\chi_{\nu_{s_*}}<\chi_{\nu_0}$；第125章也已证明 $s_*>d_G$。
+
+</div>
+<div data-mb-solution="ch127-ex05-answer" data-mb-for="ch127-ex05">
+
+两个相似分支的长度比例为 $u,v$，故压力 $P(s)=\log(u^s+v^s)$。令 $+$ 的长期频率为 $\vartheta$，则该点的 Lyapunov 指数是 $a=-\vartheta\log u-(1-\vartheta)\log v>0$。取 Bernoulli 概率以权重 $\vartheta,1-\vartheta$ 给符号赋值，由大数定律，频率水平集有满质量。其典型 $\log$ 圆柱质量除以 $-n$ 趋于 $h=-\vartheta\log\vartheta-(1-\vartheta)\log(1-\vartheta)$，长度对数除以 $-n$ 趋于 $a$。由于分支分离且比例固定，球圆柱比较成立如本章，所以该测度精确维数为 $h/a$，给水平集维数下界。
+
+取 $s=\log(\vartheta/(1-\vartheta))/\log(u/v)$，则 $\vartheta=u^s/(u^s+v^s)$，$1-\vartheta=v^s/(u^s+v^s)$。因此
+
+$$
+P(s)+sa=-\vartheta\log\vartheta-(1-\vartheta)\log(1-\vartheta)=h.
+$$
+
+第127.3节的压力型覆盖上界也适用于相似分支（其长度为精确乘积），故频率水平集的维数至多 $h/a$。结合下界，
+
+$$
+\dim_H J_\vartheta=
+\frac{-\vartheta\log\vartheta-(1-\vartheta)\log(1-\vartheta)}
+{-\vartheta\log u-(1-\vartheta)\log v}.
+$$
+
+这个 $s$ 满足 $-\!P'(s)=a$，正是 Legendre 公式中的唯一参数。在此常比例模型中平衡概率可显式求出，与非线性 Cantor Julia 需要 Gibbs 圆柱构造的情形形成对照。
+
+</div>
+
+## 第一百二十八章
+
+<div data-mb-solution="ch128-ex01-answer" data-mb-for="ch128-ex01">
+
+$\mathcal I$ 弱紧，$\chi_\eta$ 连续且在不变概率的凸集上仿射。由于两端取到，任意中间指数的纤维是非空紧集。熵率上半连续，所以纤维上最大值达到。若 $a_j\to a$，取最大化者 $\eta_j$ 的一个沿 $H(a_j)$ 上极限的弱收敛子列，极限不变测度 $\eta$ 满足 $\chi_\eta=a$，于是 $\limsup H(a_j)\le h(\eta)\le H(a)$。对两个最大化者的凸组合，圆柱熵的凹性给熵率不小于两者熵率的同权重组合，且指数也线性混合。因此 $H$ 凹。
+
+压力变分原理先按指数纤维取最大值，得 $P(s)=\max_a(H(a)-sa)$。对于 $s>0$，令 $a_s=\chi_{\nu_s}, h_s=h(\nu_s)=H(a_s)$，则
+
+$$
+H(a_-)\le P(s)+sa_-=h_s-s(a_s-a_-)\le h_s.
+$$
+
+根据 $a_s\to a_-$ 及上半连续性，$\limsup h_s\le H(a_-)$，所以压力组合和 $h_s$ 均趋于 $H(a_-)$。当 $s<0$ 则用 $H(a_+)\le P(s)+sa_+=h_s-|s|(a_+-a_s)\le h_s$，同理得两者趋于 $H(a_+)$。
+
+</div>
+
+<div data-mb-solution="ch128-ex02-answer" data-mb-for="ch128-ex02">
+
+给定有限 $s$ 与精度 $\epsilon>0$，取 $\delta=\epsilon/[4(1+|s|)]$。由遍历性和统一有界畸变，
+
+$$
+\nu_s\{\omega:|-\log l_{\omega|_m}/m-a_s|\le\delta\}\to1.
+$$
+
+对应的词集合充分大时概率至少一半。对每个词使用 Gibbs 界，得到 $|-\log\nu_s([w])/m-h_s|\le |s|\delta+\log D_s/m$。选 $m$ 足够大时此误差至多 $\epsilon/2$，所以
+
+$$
+\tfrac12e^{m(h_s-\epsilon/2)}\le|\mathcal W|\le e^{m(h_s+\epsilon/2)}.
+$$
+
+再令 $m\epsilon/2\ge\log2$，即得计数量级双侧估计；长度误差 $\delta$ 比 $\epsilon$ 小，故长度要求也成立。对于无界参数，$D_s$ 可随 $|s|$ 急速增大，所需的 $\delta$ 也相应缩小。必须为每个参数单独使用其遍历极限、选足够大的 $m$，不能把单个 $s$ 的充分大尺度当作一切参数的统一尺度。
+
+</div>
+
+<div data-mb-solution="ch128-ex03-answer" data-mb-for="ch128-ex03">
+
+一个前缀由若干完整块和至多一个部分块组成。重复使用准乘性，前缀长度的负对数与各块负对数和的绝对差至多 $(|\mathcal B_n|+1)\log C$。因为 $m_j\to\infty$，任意 $M$ 固定后只存在有限个阶段具有 $m_j<M$，这些阶段的总块数是固定的；其余完整块的数量不超过 $n/M$，故 $|\mathcal B_n|/n\to0$。类似地，固定足够晚的阶段后所有 $\epsilon_j$ 至多任意小的 $\epsilon$，而更早的总目标误差为固定数，因此 $\sum_{B\in\mathcal B_n}\epsilon_{j(B)}m_{j(B)}=o(n)$。
+
+若当前阶段为 $j$，当前部分块长度不超过 $m_j$。由于 $n\ge N_{j-1}\ge(j-1)m_j$，它的长度除以 $n$ 趋零，故由 $\phi$ 有界和畸变界，它的负对数贡献也是 $o(n)$。由此得到长度式。对于乘积概率，每个完整块贡献 $\log|\mathcal W_j|$ 的负对数，而部分块的质量介于 $1/|\mathcal W_j|$ 与1，故其负对数介于0和 $m_j\log2=o(n)$。加起来得到概率式，误差估计全部与实际词无关。
+
+如果没有类似 $m_j/N_{j-1}\to0$ 的控制，可能刚进入后一阶段时当前块远长于此前全部长度；那么只知道整块良好，并不控制其内部前缀，当前证明就无法宣称部分块贡献为 $o(n)$。也可以设计其他足够强的前缀控制，但这里采用长度安排解决该问题。
+
+</div>
+
+<div data-mb-solution="ch128-ex04-answer" data-mb-for="ch128-ex04">
+
+对任一端点 $a_*$ 选择有限参数向对应无穷方向趋近，上一题的极限给 $a_j\to a_*$、$h_j\to H(a_*)$。选择典型块并按受控拼接引理构造紧非空集合 $E$ 和乘积概率 $\vartheta$。完成块总长度为 $n-o(n)$；固定有限阶段在长度 $n$ 中所占比例趋零，故以块长加权的平均目标指数趋于 $a_*$，加权熵趋于 $H(a_*)$。结合统一误差，每个编码点的真实指数为 $a_*$ 且质量负对数除以 $n$ 趋于 $H(a_*)$。因此 $J(a_*)$ 非空，并由球圆柱比较得到该集合上的拼接概率的精确维数 $H(a_*)/a_*$，作为其 Hausdorff 维数下界。
+
+反之第127章的通用压力水平集上界给 $\dim_H J(a_*)\le(P(s)+sa_*)/a_*$ 对每个有限 $s$ 成立。按对应无穷方向取极限，得到 $H(a_*)/a_*$ 的上界，匹配下界。内部公式已知，且 $H$ 在内部由 $P(s(a))+s(a)a$ 连续，在端点由熵极限连续，因 $a_->0$，其除以 $a$ 的维数谱在整个闭区间连续。
+
+</div>
+
+<div data-mb-solution="ch128-ex05-answer" data-mb-for="ch128-ex05">
+
+由于 $J\subset[-\beta,\beta]$，逐点 $\log|p'(x)|=\log(2|x|)\le\log(2\beta)$。点 $\beta$ 为正固定点，所以对应 Dirac 不变概率达到该上界，最大指数恰为 $\log(2\beta)$。
+
+如有不变概率达到最大指数，非负连续差 $\log(2\beta)-\log(2|x|)$ 的积分为零，故它必须支撑在其零集 $\{-\beta,\beta\}$。在该集合上多项式把两个点都送到 $\beta$，不变性因此要求测度为 $\delta_\beta$。固定点概率每个有限层圆柱熵为零，故 $H(a_+)=0$，由端点维数公式得 $\dim_H J(a_+)=0$。这个证明只排除了其他最大化不变概率；个别非周期轨道可以具有同一时间平均，即使经验概率趋于固定点概率也不代表每个时刻就是固定点，因此集合唯一性不能由该论证推出。
+
+</div>
+
+## 第一百二十九章
+
+<div data-mb-solution="ch129-ex01-answer" data-mb-for="ch129-ex01">
+
+设有界序列 $(v_n)$ 的上下极限为 $a,b$，且 $|v_{n+1}-v_n|\to0$。端点都是聚点，区间外的数不是聚点。若 $a<c<b$，则序列在 $c$ 的两侧均有无穷多个指标。选择无穷多对越来越晚的指标，前一点小于 $c$、后一点大于 $c$。在每对之间取第一个不小于 $c$ 的指标 $j$，则 $v_{j-1}<c\le v_j$，故 $0\le v_j-c\le |v_j-v_{j-1}|\to0$。所以 $c$ 也是聚点，证明了整个区间。
+
+对 Lyapunov 时间平均，由 $\phi$ 有界，
+
+$$
+|A_{n+1}-A_n|=|\phi(\sigma^n\omega)-A_n|/(n+1)
+\le2\|\phi\|_\infty/(n+1)\to0.
+$$
+
+所有聚点又由经验轨道概率的不变弱聚点表示为某不变概率的指数，故都在 $[a_-,a_+]$ 内。应用上述一般事实即可。
+
+</div>
+
+<div data-mb-solution="ch129-ex02-answer" data-mb-for="ch129-ex02">
+
+固定 $a$ 和 $s$。有子列平均趋于 $a$ 的点，对任意 $\epsilon>0$ 存在无穷多个足够长的前缀 $w$ 满足 $e^{-n(a+\epsilon)}\le l_w\le e^{-n(a-\epsilon)}$。由 $l_w^s\ge e^{-n(sa+|s|\epsilon)}$ 及压力上界，合格词个数至多 $C^{|s|}e^{n(P(s)+sa+|s|\epsilon)}$。取 $t>(P(s)+sa)/a$，将 $\epsilon$ 缩小至使 $\delta=t(a-\epsilon)-(P(s)+sa+|s|\epsilon)>0$，每层 $t$ 次直径代价至多常数乘 $e^{-n\delta}$。
+
+仅有子列趋于 $a$ 时，不能任意选一个充分大的层覆盖所有点，因为每点合格层可能不同。但对每个 $N$，所有 $n\ge N$ 的合格圆柱之并仍覆盖该集合，代价为几何尾和 $O(e^{-N\delta})$，趋零，最大直径也趋零。普通收敛水平集在从某层起全合格的子集上可逐个单层覆盖；本题则需把可能出现的各层相加。两种方法最终均给 $\dim_H L(a)\le(P(s)+sa)/a$，再对 $s$ 取下确界得到 $D(a)$。
+
+</div>
+
+<div data-mb-solution="ch129-ex03-answer" data-mb-for="ch129-ex03">
+
+全部 $m_j$ 与词集合可在选阶段重复次数之前确定。已知 $N_{j-1}$、$m_j,m_{j+1}$ 时，取充分大的整数 $r_j$ 使 $N_j=N_{j-1}+r_jm_j$ 同时不小于 $jN_{j-1}$ 和 $jm_{j+1}$，不存在上界限制。后者保证下一阶段的部分块误差为 $o(n)$，前者保证在第 $j$ 阶段结束时此前全部块的长度比例不超过 $1/j$。
+
+因此由拼接引理，在 $N_j$ 时平均长度指数与当前 $a_j$ 的差不超过统一常数乘此前比例再加 $o(1)$，趋零；奇数和偶数阶段端点分别趋到 $a,b$。对任意长度 $n$，完整块总长为 $n-o(n)$，晚期全部目标指数均处于 $[a-\epsilon,b+\epsilon]$，早期有限阶段贡献除以 $n$ 趋零。因此所有聚点都在 $[a,b]$，而两端均被实现。相邻平均差趋零又迫使全部中间值也是聚点。
+
+</div>
+
+<div data-mb-solution="ch129-ex04-answer" data-mb-for="ch129-ex04">
+
+记 $d_0=\min(D(a),D(b))$。任意 $\epsilon>0$，对充分晚的阶段，$h_j\ge(d_0-\epsilon)a_j$。由拼接概率的块质量对数式与长度对数式，固定早期阶段仅贡献与 $n$ 无关的误差。因此
+
+$$
+-\log\vartheta([\omega|_n])
+\ge(d_0-\epsilon)(-\log l_{\omega|_n})+o(n).
+$$
+
+长度对数分母至少年平均正下界乘 $n$（差一个统一常数），故比值下极限至少 $d_0-\epsilon$，令 $\epsilon\downarrow0$ 得 $d_0$。球圆柱比较给 $\vartheta(B(x,r))\le\vartheta([\omega|_n])$，并有 $-\log r=-\log l_{\omega|_n}+O(1)$，故球局部下维数亦至少 $d_0$。
+
+若 $d_0>0$，取 $t\in(0,d_0)$，点态下界说明每个构造集合中的点自某足够小的半径起都有 $\vartheta(B(x,r))\le r^t$。按统一半径阈值分类为可数并（可以先用有理半径的 Borel 条件，利用开球半径从下逼近延拓），因此某一类 $A$ 有正概率。对于 $A$ 的任意充分小覆盖 $\{U_i\}$，选取与 $A$ 相交的每个 $U_i$ 的一点为中心，用半径 $2\operatorname{diam} U_i$ 的球包住该覆盖元；零直径单点由点质量为零处理。球质量上界说明 $\vartheta(A)\le2^t\sum_i(\operatorname{diam} U_i)^t$。取下确界，得 $\mathcal H^t(A)>0$，所以维数至少 $t$；趋向 $d_0$ 即得完整下界。若 $d_0=0$，非空性已保证维数不小于零。
+
+</div>
+
+<div data-mb-solution="ch129-ex05-answer" data-mb-for="ch129-ex05">
+
+在零压力的内部指数 $a_{s_*}$ 上，$D(a_{s_*})=\dim_H J=s_*$。由 $D$ 连续，任意 $\epsilon>0$ 可选两个不同内部指数 $a,b$ 都接近这一点，使 $D(a),D(b)>s_*-\epsilon$。精确区间谱给 $E(a,b)$ 维数至少 $s_*-\epsilon$，且因 $a<b$，集合中的点的平均不收敛，故 $E(a,b)\subset E_{\rm irr}$。因此不规则集合维数至少 $s_*-\epsilon$，随 $\epsilon\downarrow0$ 得 $s_*$，而它是整个 Julia 集的子集以给相反上界。
+
+对于任意 Gibbs 遍历概率 $\nu_s$，Birkhoff 定理给时间平均几乎处处收敛至 $\int\phi\,d\nu_s$，因此不规则集合概率为零。Hausdorff 维数衡量的是点集可用小尺度覆盖的复杂度，不是某个概率给它分配的质量。一个集合可以维数很大却在特定概率下没有质量，本例由精确区间谱和遍历定理同时严格证明这两个性质。
+
+</div>
+
+## 第一百三十章
+
+<div data-mb-solution="ch130-ex01-answer" data-mb-for="ch130-ex01">
+
+令 $\omega,\eta$ 的公共前缀长度为 $n$。逆分支的共同收缩率 $\theta<1$ 给出编码点距离不超过 $2\beta\theta^n$。在编码点上 $|x|\ge a_0>0$，因此
+$$
+|\log |2x|-\log|2y||\le a_0^{-1}||x|-|y||\le a_0^{-1}|x-y|.
+$$
+取 $C_\phi=2\beta/a_0$ 即有 Lipschitz 性。若 $w$ 长 $n$，则移位 $j<n$ 后两个词的公共前缀至少增加了 $n-j$ 个位置，故
+$$
+|\phi_n(w\omega)-\phi_n(w\eta)|\le C_\phi d_\theta(\omega,\eta)\sum_{j=0}^{n-1}\theta^{n-j}
+\le \frac{C_\phi\theta}{1-\theta}d_\theta(\omega,\eta).
+$$
+常数独立于 $n,w$。
+
+</div>
+<div data-mb-solution="ch130-ex02-answer" data-mb-for="ch130-ex02">
+
+记 $\lambda=e^{P(s)}$，$H_n=\lambda^{-n}\mathcal L_s^n1$。由有界失真及配分函数估计，存在 $c,C>0$ 使 $c\le H_n\le C$ 对所有 $n$ 成立。上一题保证每个权重的比值位于 $[e^{-M d},e^{M d}]$，其中 $M=|s|C_\phi\theta/(1-\theta)$、$d=d_\theta(\omega,\eta)$。加和后的比值同样在此区间内，故 $\operatorname{Lip}(H_n)\le CM e^M$。Cesàro 平均 $h_N=N^{-1}\sum_{n=0}^{N-1}H_n$ 保留这些界。紧空间上 Arzelà–Ascoli 给出一致收敛子列，限制函数 $h$ 严格正且 Lipschitz。由于 $\lambda^{-1}\mathcal L_s H_n=H_{n+1}$，
+$$
+\lambda^{-1}\mathcal L_s h_N-h_N=N^{-1}(H_N-H_0)\to0
+$$
+一致成立。算子在一致范数下有界，取极限得 $\mathcal L_s h=\lambda h$。
+
+</div>
+<div data-mb-solution="ch130-ex03-answer" data-mb-for="ch130-ex03">
+
+分配匹配标签 $i$ 的质量 $\min(p_i(\omega),p_i(\eta))$，剩余的两边质量互补地配对，即得到正确边缘的耦合。匹配率至少 $2c$，不匹配率恰为 $|p_+(\omega)-p_+(\eta)|\le L_p d_\theta$。设 $D=\min(1,A d_\theta)$，选 $A$ 使 $\kappa=\theta+L_p/A<1$。当 $D<1$ 时，匹配后距离为 $\theta D$，不匹配后最多为 $1$，故条件期望不超过 $\theta D+L_p D/A=\kappa D$。当 $D=1$ 时，一步后期望至多 $1$。每一步均不增加期望距离；连续 $K$ 步匹配的概率至少 $(2c)^K$，在此事件上 $D_K\le A\theta^K\le1/2$，其中 $K$ 取足够大。因此若初始 $D=1$，有 $\mathbb E D_K\le1-(2c)^K/2$；若初始 $D<1$，先收缩一步再利用非扩张性得 $\mathbb E D_K\le\kappa D$。统一收缩率为 $\kappa_0=\max(\kappa,1-(2c)^K/2)<1$。
+
+</div>
+<div data-mb-solution="ch130-ex04-answer" data-mb-for="ch130-ex04">
+
+对耦合过程迭代 $K$ 步估计并处理余数，得
+$$
+|\mathcal P^n f(\omega)-\mathcal P^n f(\eta)|\le \operatorname{Lip}_D(f)\kappa_0^{\lfloor n/K\rfloor}D(\omega,\eta).
+$$
+Feller 性和紧致性使任意初始概率的 Cesàro 平均具有不变弱极限 $\pi$。将上式对不变 $\eta$ 积分，得一致范数误差小于同一常数；结合 Lipschitz 半范数控制和 $d_\theta\le D\le A d_\theta$，得到 $\|\mathcal P^n f-\pi(f)\|_{\mathcal B}\le C\gamma^n\|f\|_{\mathcal B}$，$\gamma=\kappa_0^{1/K}<1$。任意其他不变概率积分此极限，必须与 $\pi$ 在 Lipschitz 函数上相等；此类函数一致稠密，因此概率唯一。令 $\Pi f=\pi(f)1$，$N=\mathcal P-\Pi$，则 $\Pi N=N\Pi=0$，$N^n=\mathcal P^n-\Pi$（$n\ge1$）。因 $\|N^n\|\le C\gamma^n$，级数 $\sum_{n\ge0}z^{-n-1}N^n$ 给出 $|z|>\gamma$ 的逆 $(zI-N)^{-1}$。在常数与 $\ker\pi$ 的直和中，$\mathcal P$ 分别为恒等与谱半径不超过 $\gamma$ 的部分，故特征值 $1$ 代数简单且孤立。
+
+</div>
+<div data-mb-solution="ch130-ex05-answer" data-mb-for="ch130-ex05">
+
+对于有界可测函数 $f$，$\mathcal P(f\circ\sigma)=f$，不变性给出 $\sigma_*\pi=\pi$。固定长 $n$ 的词 $w$，逐步相乘归一化转移权重得到
+$$
+\mathcal P^n 1_{[w]}(\omega)=\lambda^{-n}e^{-s\phi_n(w\omega)}\frac{h(w\omega)}{h(\omega)}.
+$$
+积分即为 $\pi([w])$，因此全支撑，且由 $h$ 的正上下界、失真界得 $\pi([w])\asymp \lambda^{-n}l_w^s$。对每个圆柱取代表点，利用统一变差亦得 $-\log\pi([w])=nP(s)+s\phi_n(\xi)+O(1)$，$\xi\in[w]$。积分并除以 $n$，得熵率 $h(\pi)=P(s)+s\pi(\phi)$；所以 $\pi$ 达到变分等式，由第126章的唯一性 $\pi=\nu_s$。另外 $\mathcal P^n((g\circ\sigma^n)f)=g\mathcal P^nf$，积分后从谱隙估计得相关差至多 $C\gamma^n\|g\|_\infty\|f\|_{\mathcal B}$。
+
+</div>
+
+## 第一百三十一章
+
+<div data-mb-solution="ch131-ex01-answer" data-mb-for="ch131-ex01">
+
+乘积的 Lipschitz 半范数至多为 $\|f\|_\infty\operatorname{Lip}(g)+\|g\|_\infty\operatorname{Lip}(f)$，故 $\|fg\|_{\mathcal B}\le\|f\|_{\mathcal B}\|g\|_{\mathcal B}$。Banach 代数中的指数级数在 $z$ 的任意紧集上一致绝对收敛，$\mathcal L_z f=\mathcal L_0(e^{-z\phi}f)$ 遂是解析算子族。令 $\ell(f)=\nu_s(f/h_s)$，固定基点 $(s,h_s,\lambda)$；归一条件 $\ell(h)=1$ 下，关于 $(h,\lambda)$ 的微分将 $(u,b)$ 送到 $((\mathcal L_s-\lambda)u-bh_s,\ell(u))$。给定右端 $(v,c)$，应用 $\ell\mathcal L_s=\lambda\ell$ 得 $b=-\ell(v)$；余下解为
+$$
+u=ch_s+(\mathcal L_s-\lambda)^{-1}_{\ker\ell}(v-\ell(v)h_s).
+$$
+逆存在且有界，因为乘以 $h_s$ 将 $\lambda^{-1}\mathcal L_s$ 共轭为有谱隙的 $\mathcal P$，在 $\ker\nu_s$ 上采用 Neumann 级数。因此微分是有界同构，可应用解析隐函数定理。
+
+</div>
+<div data-mb-solution="ch131-ex02-answer" data-mb-for="ch131-ex02">
+
+由共轭对称和隐函数解的局部唯一性，实参数处新特征值与特征函数均实。解析依赖蕴含一致连续性，故缩小邻域可保证特征函数 $\widehat h$ 具有正下界 $m$、有限上界 $M$，亦有特征值 $\widehat\lambda>0$。由 $m\le\widehat h\le M$、算子正性，
+$$
+\frac{m}{M}\widehat\lambda^n\le \mathcal L_t^n1\le\frac{M}{m}\widehat\lambda^n.
+$$
+两边取对数除以 $n$，利用配分函数增长率即知 $\log\widehat\lambda=P(t)$。若没有正下界，不可把 $\widehat h$ 与常数函数作双向比较；其他特征值的增长率也未必等于总质量增长率。正特征值的对数在实邻域解析，基点任意，因此压力全实轴实解析。
+
+</div>
+<div data-mb-solution="ch131-ex03-answer" data-mb-for="ch131-ex03">
+
+记 $\overline\phi=\nu(\phi)$、$g=\phi-\overline\phi$，归一方程为 $\mathcal P_t k_t=\zeta(t)k_t$，$\nu(k_t)=1$、$k_0=1$、$\zeta(0)=1$。一次微分给出 $-\mathcal P\phi+\mathcal P k'_0=\zeta'(0)+k'_0$；积分得 $\zeta'=-\overline\phi$。故 $(I-\mathcal P)k'_0=-\mathcal P g$，结合 $\nu(k'_0)=0$ 得 $k'_0=-u$，$u=\sum_{n\ge1}\mathcal P^n g$ 在 Lipschitz 范数收敛。二次微分为
+$$
+\mathcal P\phi^2-2\mathcal P(\phi k'_0)+\mathcal Pk''_0
+=\zeta''(0)+2\zeta'(0)k'_0+k''_0.
+$$
+积分并消去归一化导数得 $\zeta''=\nu(\phi^2)+2\nu(\phi u)$。因此
+$$
+P''(s)=(\log\zeta)''(0)=\nu(g^2)+2\sum_{n\ge1}\nu(g\mathcal P^n g).
+$$
+前章移位积分恒等式也给出 $\nu(g\mathcal P^n g)=\nu(g(g\circ\sigma^n))$；谱隙保证绝对收敛。
+
+</div>
+<div data-mb-solution="ch131-ex04-answer" data-mb-for="ch131-ex04">
+
+平稳性使 $\nu((\sum_{j=0}^{n-1}g\circ\sigma^j)^2)/n=\nu(g^2)+2\sum_{k=1}^{n-1}(1-k/n)\nu(g\mathcal P^k g)$，由绝对收敛取极限即为 $P''(s)$。设 $m_0=g+u-u\circ\sigma$，则 $\mathcal Pm_0=\mathcal Pg+\mathcal Pu-u=0$。对 $j<k$，平稳性和 $\mathcal P^{k-j}m_0=0$ 给出 $\nu((m_0\circ\sigma^j)(m_0\circ\sigma^k))=0$，所以其部分和平方期望恰为 $n\nu(m_0^2)$。两种部分和相差 $-u+u\circ\sigma^n$，一致有界；Cauchy–Schwarz 控制交叉项为 $O(\sqrt n)$。除以 $n$ 取极限便得到 $P''(s)=\nu(m_0^2)$。若零，则 $m_0$ 几乎处处零；因其连续且 $\nu$ 全支撑，任一非零点将产生一个有正测度的邻域，矛盾。故余边界等式 $g=u\circ\sigma-u$ 处处成立。
+
+</div>
+<div data-mb-solution="ch131-ex05-answer" data-mb-for="ch131-ex05">
+
+若某实参数有 $P''=0$，上一题给出连续余边界 $\phi-\overline\phi=u\circ\sigma-u$。在两个常值符号序列上右边都为零，故对应固定点的势均应等于 $\overline\phi$。然而两个固定点的导数模分别为 $2\beta$、$2(\beta-1)$，其对数不同。因此对每个实数 $s$ 都有 $P''(s)>0$。记 $a=-P'(s)$；它严格递减、实解析，且在可达内部区间的逆 $s(a)$ 实解析，满足 $s'=-1/P''(s(a))$。熵函数微分得
+$$
+H'(a)=P'(s(a))s'(a)+s'(a)a+s(a)=s(a),
+\qquad H''(a)=-1/P''(s(a))<0.
+$$
+由于 $a>0$，$D(a)=H(a)/a$ 实解析；其曲率不能仅由 $H''<0$ 判定。
+
+</div>
+
+## 第一百三十二章
+
+<div data-mb-solution="ch132-ex01-answer" data-mb-for="ch132-ex01">
+
+每个非零极点在 $n(t,f)-n(0,f)$ 中从 $t=|b|$ 开始贡献其重数，积分 $dt/t$ 得 $\log(r/|b|)$，再加原点极阶 $n(0,f)\log r$ 就是计数。对零点同理。若 $f(z)=cz^\ell(1+O(z))$ 于原点，除去原点及闭盘内非零零极点，写成 $f=z^\ell h\prod_j(1-z/a_j)/\prod_k(1-z/b_k)$，$h$ 全纯无零且 $h(0)=c$。$\log|h|$ 圆平均为 $\log|c|$；当 $|a|<r$ 时平均 $\log|1-z/a|=\log(r/|a|)$，这是提出 $r/|a|$ 后对剩余因子使用调和均值。边界 $|a|=r$ 的平均为零，可由 $\rho\uparrow1$ 时 $\log|1-\rho e^{i\theta}|$ 的支配收敛（近零处绝对值由 $C+|\log|\theta||$ 控制）得到。于是对数平均为 $\log|c|+\ell\log r+\sum_j\log(r/|a_j|)-\sum_k\log(r/|b_k|)$，恰等于 $\log|c|+N(r,1/f)-N(r,f)$。
+
+</div>
+<div data-mb-solution="ch132-ex02-answer" data-mb-for="ch132-ex02">
+
+圆周上 $\log^+|f|-\log^+|1/f|=\log|f|$，将其积分并由 Jensen 公式，得到
+$$
+m(r,f)-m(r,1/f)=\log|c|+N(r,1/f)-N(r,f).
+$$
+移项即 $T(r,f)-T(r,1/f)=\log|c|$。若 $f=z^{-m}$ 且整数 $m\ge1$，$r\ge1$ 时 $m(r,f)=0,N(r,f)=m\log r$；倒数 $z^m$ 无极点且 $m(r,1/f)=m\log r$。两特征相等，原点首 Laurent 系数 $c=1$，右侧为零，吻合。
+
+</div>
+<div data-mb-solution="ch132-ex03-answer" data-mb-for="ch132-ex03">
+
+$f-a$ 与 $f$ 具有同样的极点数据，因而 $N(r,f-a)=N(r,f)$。由三角不等式，
+$$
+\max(1,|w-a|)\le(1+|a|)\max(1,|w|),
+$$
+反向把 $w$ 写成 $(w-a)+a$，得到对数邻近项差的绝对值至多 $\log(1+|a|)$。故 $|T(r,f-a)-T(r,f)|\le\log(1+|a|)$。设 $c_a$ 为 $f-a$ 在原点的首非零 Laurent 系数，倒数恒等式给 $T(r,1/(f-a))=T(r,f-a)-\log|c_a|$。因此 $m(r,a;f)+N(r,a;f)=T(r,f)+e_a(r)$，其中 $|e_a(r)|\le\log(1+|a|)+|\log|c_a||$。这一界对所有半径一致。
+
+</div>
+<div data-mb-solution="ch132-ex04-answer" data-mb-for="ch132-ex04">
+
+每点的极阶计数对于乘积不超过两极阶和，对函数和不超过两极阶最大值，故 $N(r,fg),N(r,f+g)\le N(r,f)+N(r,g)$，因为各计数权在 $r\ge1$ 时非负。圆周上 $\log^+|fg|\le\log^+|f|+\log^+|g|$、$\log^+|f+g|\le\log 2+\log^+|f|+\log^+|g|$，积分相加给两条特征界。商用 $f\cdot1/g$，再用 $T(1/g)=T(g)-\log|c_g|\le T(g)+|\log|c_g||$ 即得。若 $\alpha=|\alpha|e^{i\varphi}$，则 $e^{\alpha z}$ 无极点，圆周邻近项为 $|\alpha|r\max(0,\cos(\theta+\varphi))$ 的平均，余弦正部的周期积分为 $2$，故 $T(r,e^{\alpha z})=|\alpha|r/\pi$。
+
+</div>
+<div data-mb-solution="ch132-ex05-answer" data-mb-for="ch132-ex05">
+
+设 $P,Q$ 互素，次数分别 $p,q$，每个分母零点均为极点，故总有限极阶为 $q$。对于超过所有极点模的 $r$，各非零极点贡献 $m_b(\log r-\log|b|)$，原点贡献 $m_0\log r$，所以 $N=q\log r+O(1)$。圆周上首项近似 $R(z)=(a_p/b_q)z^{p-q}(1+O(1/r))$ 一致成立，因此 $\log^+|R|=(p-q)_+\log r+O(1)$ 一致，得特征 $T=\max(p,q)\log r+O(1)$。所给函数分母根为 $\pm\sqrt2$，分子在这些点分别为 $\pm2\sqrt2+1$，均不为零，互素。因此 $p=3,q=2$，特征首项为 $3\log r$。
+
+</div>
+
+## 第一百三十三章
+
+<div data-mb-solution="ch133-ex01-answer" data-mb-for="ch133-ex01">
+
+若 $g=1/f$，普通非零点有 $|g'|=|f'|/|f|^2$，$1+|g|^2=(1+|f|^2)/|f|^2$，故商相同。用 $\partial_{\bar z}\bar f=\overline{f'}$，$\partial_z f=f'$，可算出
+$$
+\partial_z\partial_{\bar z}\tfrac12\log(1+f\bar f)
+=\frac12\,\frac{f'\overline{f'}}{(1+|f|^2)^2}.
+$$
+乘 $4$ 得 $2(f^\#)^2$。极点 $b$ 附近若 $g=(z-b)^m h$、$h$ 全纯无零，则 $u=\tfrac12\log(1+|g|^2)-m\log|z-b|-\log|h|$。第一项普通 Laplace 为 $2(g^\#)^2$，末项调和，$\Delta\log|z-b|=2\pi\delta_b$ 分布成立。因此合并所有极点得 $\Delta u=2(f^\#)^2dA-2\pi\sum_bm_b\delta_b$，其中连续球面导数的定义在倒数图下一致。
+
+</div>
+<div data-mb-solution="ch133-ex02-answer" data-mb-for="ch133-ex02">
+
+原点有限且圆周无极点时，$v=u+\sum_{|b|<r}m_b\log|z-b|$ 在闭圆盘附近光滑，Laplace 为 $2(f^\#)^2$。由散度定理 $2\pi tM_v'(t)=\int_{|z|<t}\Delta v\,dA$，积分 $t$ 得 $M_v(r)-v(0)=T_A(r,f)$。补回对数项，因其圆平均 $\log r$、原点值 $\log|b|$，得 $M_u(r)+N(r,f)-u(0)=T_A(r,f)$。经过极点的圆周，只需在小环带附近把相关有限个对数奇性减掉，剩余圆平均连续；对数项平均 $\log\max(r,|b|)$ 本身连续，故等式延续。由于 $0\le u-\log^+|f|\le\tfrac12\log2$，得 $0\le T_A+u(0)-T\le\tfrac12\log2$。若原点极点，换成 $1/f$，球面导数及 $T_A$ 不变，上一章倒数特征相差固定常数，故一般地 $T_A-T=O_f(1)$。
+
+</div>
+<div data-mb-solution="ch133-ex03-answer" data-mb-for="ch133-ex03">
+
+当 $T(r,f)\le C\log r$（大 $r$）时，对固定 $R\ge1$，有 $n(R,f)\log(r/R)\le N(r,f)\le C\log r$，因为 $r>R$ 时每个 $|b|\le R$ 的极点贡献至少 $\log(r/R)$。除以 $\log r$ 取 $r\to\infty$ 得 $n(R,f)\le C$，因此全部极点有限。作 $Q=\prod_b(z-b)^{m_b}$，整函数 $g=Qf$ 满足 $m(r,g)\le m(r,Q)+m(r,f)=O(\log r)$。连续次调和函数 $\log^+|g|$ 由半径 $2r$ 上的 Poisson 积分支配；$|z|\le r$ 的 Poisson 核至多 $3$，故 $\log^+|g(z)|\le3m(2r,g)=O(\log r)$。所以最大模 $O(r^D)$ 对某 $D$ 成立。对任何整数 $n>D$，其 Taylor 系数由 Cauchy 界为 $O(r^{D-n})\to0$，所以只有有限非零系数，$g$ 是多项式，$f=g/Q$ 有理。
+
+</div>
+<div data-mb-solution="ch133-ex04-answer" data-mb-for="ch133-ex04">
+
+若总球面面积有限，即 $A_f(t)\le C$，则 $T_A(r)=\int_0^1 A_f(t)dt/t+\int_1^r A_f(t)dt/t=O(\log r)$，由上一题有理。反向有理函数特征为 $O(\log r)$，所以 $T_A=O(\log r)$，其非减面积满足 $A_f(R)\log(r/R)\le T_A(r)$，令 $r\to\infty$ 给 $A_f(R)$ 一致有界。若有理函数 $R=P/Q$ 度数 $d$，排除有限个临界值和 $R(\infty)$ 后，各普通目标都有恰 $d$ 个相异有限原像。局部共形逆支换元使 $\int (R^\#)^2$ 等于普通目标球面密度积分的 $d$ 倍，排除有限目标点及临界原像不影响积分。极坐标算
+$$
+d\int_{\mathbb C}(1+|w|^2)^{-2}dA(w)=2\pi d\int_0^\infty r/(1+r^2)^2dr=\pi d.
+$$
+因此归一化总面积 $A_R(\infty)=d$。
+
+</div>
+<div data-mb-solution="ch133-ex05-answer" data-mb-for="ch133-ex05">
+
+由定义与连续面积，$(d/ds)T_A(e^s,f)=A_f(e^s)$，右侧非减，故函数凸。超越函数不可能有有限总面积，于是 $A_f(r)\to\infty$，给任意 $C>0$ 选 $R$ 使 $A_f(R)>C$，则 $T_A(r)\ge C\log(r/R)$ 对 $r>R$。除 $\log r$ 取下极限至少 $C$，由 $C$ 任意及特征有界差，得到 $T/\log r\to\infty$。对 $f=z^d$，
+$$
+A_f(r)=2d^2\int_0^r\frac{t^{2d-1}}{(1+t^{2d})^2}dt
+=d\,\frac{r^{2d}}{1+r^{2d}}.
+$$
+因此 $T_A(r)=d\int_0^r t^{2d-1}/(1+t^{2d})dt=\tfrac12\log(1+r^{2d})$，$A_f(\infty)=d$。$r\ge1$ 时 $T(r,z^d)=d\log r$，相差 $\tfrac12\log(1+r^{-2d})$，介于零与 $\tfrac12\log 2$，与第133.3节归一化完全吻合。
+
+</div>
+
+## 第一百三十四章
+
+<div data-mb-solution="ch134-ex01-answer" data-mb-for="ch134-ex01">
+
+定义 $B_{a,R}=R(z-a)/(R^2-\bar az)$。分母零点若存在，其模为 $R^2/|a|>R$，故盘内非零；当 $|z|=R$ 时，分子模平方 $R^2(R^2-2\operatorname{Re}(z\bar a)+|a|^2)$ 恰等于分母模平方，故圆周模一。将 $f$ 除去盘内零点的相应 Blaschke 因子、乘上极点因子，得全纯无零 $h=f\prod B_b/\prod B_a$，且 $|h|=|f|$ 于圆周。对 $\log|h|$ 调用调和 Poisson 公式，再写 $\log|f|=\log|h|+\sum\log|B_a|-\sum\log|B_b|$，即得 Poisson–Jensen。重复列出因子自动计重，$a=0$ 的因子 $z/R$ 也同样成立。
+
+</div>
+<div data-mb-solution="ch134-ex02-answer" data-mb-for="ch134-ex02">
+
+由于 $h$ 在圆盘内非零且域单连通，存在全纯对数，实部是 $\log|h|$。Schwarz 积分 $\int (Re^{i\theta}+z)/(Re^{i\theta}-z)\log|f(Re^{i\theta})|d\theta/(2\pi)$ 的实部为同一 Poisson 积分，所以它与全纯对数差纯虚常数。微分得 $h'/h$ 的积分核为 $2Re^{i\theta}/(Re^{i\theta}-z)^2$。再由 $f=h\prod B_a/\prod B_b$，取对数导数，零点因子相加、极点因子相减，且 $B_a'/B_a=1/(z-a)+\bar a/(R^2-\bar az)$。在 $|z|=r<R$ 时，$|Re^{i\theta}-z|\ge R-r$，核模至多 $2R/(R-r)^2$；因 $|a|<R$，校正项模 $\le R/(R^2-Rr)=1/(R-r)$。
+
+</div>
+<div data-mb-solution="ch134-ex03-answer" data-mb-for="ch134-ex03">
+
+旋转变量后令 $\rho=|a|/r$，提出 $r^{-\delta}$。若 $\rho<1/2$ 或 $\rho>2$，$|e^{i\theta}-\rho|\ge1/2$；若 $1/2\le\rho\le2$，模平方 $(1-\rho)^2+4\rho\sin^2(\theta/2)\ge2\sin^2(\theta/2)$，积分由常数倍 $\int_0^{2\pi}|\sin(\theta/2)|^{-\delta}d\theta$ 控制。近端点的幂函数可积正因 $0<\delta<1$，统一估计成立。当 $\delta=1$、$a=r$ 时，近 $\theta=0$ 有核模倒数约为 $1/(r|\theta|)$，积分发散。对非负 $u$，$\log^+u\le \delta^{-1}\log(1+u^\delta)$；由于归一化圆周测度总质量一，凹函数 $\log$ 的 Jensen 上界为 $\delta^{-1}\log(1+\int u^\delta)$，即所需。
+
+</div>
+<div data-mb-solution="ch134-ex04-answer" data-mb-for="ch134-ex04">
+
+设 $T(r,f)=O(r^\sigma)$、$\sigma>0$。任意大 $r$ 选 $R\in(2r,3r)$ 无零极点圆周，紧环中仅有限禁止半径。倒数特征恒等式给 $L_R=m(R,f)+m(R,1/f)\le2T(R,f)+O(1)=O(r^\sigma)$。$R$ 内每个零极点在半径 $6r$ 的相应计数中贡献至少 $\log2$，所以总数 $M_R$ 也 $O(r^\sigma)$。根据第二题公式，圆周 $|z|=r$ 上
+$$
+|f'/f(z)|\le (6L_R+M_R)/r+\sum_j|z-c_j|^{-1}.
+$$
+固定 $0<\delta<1$，由 $(\sum u_j)^\delta\le\sum u_j^\delta$ 及第三题均匀核界，圆周平均的 $\delta$ 次幂不超过 $[(6L_R+M_R)/r]^\delta+C_\delta M_R r^{-\delta}$，总为 $O_f(1+r^\sigma)$。取对数 Jensen 上界即 $m(r,f'/f)=O_f(\log r)$。全部常量仅依赖函数的阶与固定 $\delta$，$R$ 的选择范围统一；即使 $r$ 穿过零极点，分数矩估计仍有限，故结论对所有充分大 $r$ 成立。
+
+</div>
+<div data-mb-solution="ch134-ex05-answer" data-mb-for="ch134-ex05">
+
+由第132章平移特征界 $T(r,f-a)\le T(r,f)+\log(1+|a|)$，所以 $f-a$ 非恒定有限阶。上一题应用于 $f-a$，其导数为 $f'$，直接得 $m(r,f'/(f-a))=O_{f,a}(\log r)$。对 $f=e^{z^d}$，无极点且 $\log|f(re^{i\theta})|=r^d\cos(d\theta)$，正部在一周积分仍为 $2r^d$、故 $T=r^d/\pi$。对数导数恰为 $d z^{d-1}$，在 $r\ge1$ 时 $m=\log d+(d-1)\log r$，与引理量级相符。
+
+</div>
+
+## 第一百三十五章
+
+<div data-mb-solution="ch135-ex01-answer" data-mb-for="ch135-ex01">
+
+取 $0<\delta<1$ 且 $2\delta$ 小于所有不同目标之间的距离。则在任何普通值 $w$ 处最多一个 $|w-a_k|<\delta$，其他邻近项各自最多 $\log(1/\delta)$。若存在近目标，使用
+$$
+\log^+\frac1{|f-a_k|}\le\log^+\frac1{|f'|}+\log^+\left|\frac{f'}{f-a_k}\right|;
+$$
+若不存在则所有项均有界。所以逐点的总和不超过 $q\log(1/\delta)+\log^+(1/|f'|)+\sum_j\log^+|f'/(f-a_j)|$。排除零极点等有限角度集合不影响圆周积分。由第134章，每个目标的对数导数邻近为 $O(\log r)$，故 $\sum_jm_j(r)\le m(r,1/f')+O(\log r)$。
+
+</div>
+<div data-mb-solution="ch135-ex02-answer" data-mb-for="ch135-ex02">
+
+$f$ 的极点阶 $m$ 对应 Laurent 主项 $cz^{-m}$（局部中心），导数主项 $-mc z^{-m-1}$，阶增加一；全纯点不会产生极点。所以每个极点对导数组积分计数贡献原来的权重加一份，得 $N(r,f')=N(r,f)+\overline N(r,f)$。又 $m(r,f')\le m(r,f)+m(r,f'/f)\le m(r,f)+O(\log r)$，故 $T(r,f')\le T(r,f)+\overline N(r,f)+O(\log r)$。设 $f'$ 原点首非零 Laurent 系数为 $c'$，倒数特征等式给 $m(r,1/f')=T(r,f')-N(r,1/f')-\log|c'|$。代入上一题的联合上界，得 $\sum_jm_j\le T+\bar N(r,f)-N(r,1/f')+O(\log r)$。
+
+</div>
+<div data-mb-solution="ch135-ex03-answer" data-mb-for="ch135-ex03">
+
+逐目标第一基本定理给 $\sum_j(m_j+N_j)=qT+O(1)$。结合上一题，移项得
+$$
+(q-1)T\le\sum_j N_j+\overline N(r,f)-N(r,1/f')+O(\log r).
+$$
+若 $f(z_0)=a_j$ 的重数为 $m$，则局部 $f(z)-a_j=c(z-z_0)^m+\cdots$，导数零阶 $m-1$。它贡献 $N_j-\overline N_j$ 相应的积分权；不同目标的原像不交，故全部这些贡献累积不超过 $N(r,1/f')$。即使 $z_0=0$，上述权也只是 $\log r$ 而非 $\log(r/|z_0|)$，按规定且当 $r\ge1$ 仍非负，重数比较照常成立。所以代入得到 $(q-1)T\le\sum_j\overline N_j+\overline N(r,f)+O(\log r)$。
+
+</div>
+<div data-mb-solution="ch135-ex04-answer" data-mb-for="ch135-ex04">
+
+超越亚纯函数有 $T/\log r\to\infty$。若遗漏三值且含 $\infty$，取两有限漏值使用第二基本定理，右端计数均零，得 $T=O(\log r)$，矛盾；若三值全有限，则以 $q=3$ 得 $2T\le\overline N(r,f)+O(\log r)\le T+O(\log r)$，同样矛盾。对任意有限目标组，加入 $\infty$ 后若总数少于三结论显然。否则应用第二基本定理除以 $T$，误差趋零，取上极限并用 $\overline N\le N$ 与有限和上极限不等式，得
+$$
+q-1\le\sum_{j=1}^{q+1}\limsup N(r,a_j;f)/T
+=q+1-\sum_{j=1}^{q+1}\delta(a_j;f).
+$$
+所以总亏值最多二。若额外加入 $\infty$，删除该非负项不增加和。每个 $\delta\ge1/n$ 的目标至多 $2n$ 个，正亏值目标是这些集合的可数并。对于有理函数，$T$ 恰为 $d\log r+O(1)$，不能断定 $O(\log r)/T\to0$，故不可照搬该渐近推导。
+
+</div>
+<div data-mb-solution="ch135-ex05-answer" data-mb-for="ch135-ex05">
+
+对于 $a\ne0$，选 $\log a=\alpha+i\beta$，全部原像为 $\alpha+i(\beta+2\pi k)$，$k\in\mathbb Z$。当 $t>|\alpha|$，闭盘条件等价于 $|\beta+2\pi k|\le\sqrt{t^2-\alpha^2}$，该区间内格点数为 $\sqrt{t^2-\alpha^2}/\pi+O(1)=t/\pi+O_a(1)$；每个根简单，因为 $e^{z_k}=a\ne0$。对 $t\ge1$ 的计数积分加上在半径一处固定的常量，得
+$$
+N(r,a;f)=N(1,a;f)+\int_1^r n(t,a;f)\frac{dt}{t}
+=r/\pi+O_a(\log r).
+$$
+由 $T(r,e^z)=r/\pi$，故每个 $a\ne0,\infty$ 的亏值为零；零和无穷均漏取、计数恒零，亏值各为一。它们的和等于二，恰用尽亏值总和界。
+
+</div>
+
+## 第一百三十六章
+
+<div data-mb-solution="ch136-ex01-answer" data-mb-for="ch136-ex01">
+
+在任一位置，$fg$ 极阶不超过 $f,g$ 极阶之和，且 $\log^+|fg|\le\log^+|f|+\log^+|g|$，故两部分相加得 $T(r,fg)\le T(r,f)+T(r,g)$。加固定常数 $a$ 不改变极阶，$|f+a|\le(1+|a|)\max(1,|f|)$ 给邻近函数上差至多 $\log(1+|a|)$，反向使用 $f=(f+a)-a$ 得有界差。乘非零常数同理；倒数由第132章 $T(r,1/f)=T(r,f)+O_f(1)$。若 $M(w)=(aw+b)/(cw+d)$ 且 $ad-bc\ne0$，当 $c=0$ 为仿射，当 $c\ne0$ 分解为 $a/c+(bc-ad)/(c^2(w+d/c))$，故总特征差有界。局部重数可在目标附近选球面全纯坐标表达；可逆 Möbius 在任何点的局部坐标导数不为零，复合不改变局部零阶，包含无穷处取倒数坐标，所以原像重数保持。
+
+</div>
+<div data-mb-solution="ch136-ex02-answer" data-mb-for="ch136-ex02">
+
+$h'/h$ 为整函数，在单连通平面有整原函数 $G$，选择常数使 $e^{G(0)}=h(0)$，则 $he^{-G}$ 导数零且初值一，故 $h=e^G$。令 $u(\theta)=\operatorname{Re}G(re^{i\theta})$，因为 $h$ 无极点，$\frac1{2\pi}\int u^+=T(r,h)$；均值性质又给 $\frac1{2\pi}\int u=\operatorname{Re}G(0)$。所以 $\frac1{2\pi}\int |u|=2T(r,h)-\operatorname{Re}G(0)$。若 $G=\sum c_kz^k$，在圆周对实部取 $k$ 次正 Fourier 系数（$k\ge1$），得到 $c_kr^k/2$。因此 $|c_k|\le2r^{-k}(2T(r,h)-\operatorname{Re}G(0))=O(r^{\rho-k})$。对 $k>\rho$ 令 $r\to\infty$ 得 $c_k=0$。故 $G$ 为多项式，不需要最大模增长的先验界。
+
+</div>
+<div data-mb-solution="ch136-ex03-answer" data-mb-for="ch136-ex03">
+
+将两个有限原像球面值 $a,b$ 经 Möbius 变换分别送至 $0,\infty$，所得 $F=M\circ f$ 仍有限阶，且零点和极点皆有限。取非零有理函数 $R$ 使其有限零极点的位置和重数恰与 $F$ 一致，则 $h=F/R$ 延拓为无零整函数，并有 $T(r,h)\le T(r,F)+T(r,1/R)=O(r^\rho)$（有理因子提供 $O(\log r)$，可增大 $\rho>0$）。上题给 $h=e^P$；若 $P$ 常数，则 $F$ 及 $f$ 都为有理，矛盾。所以 $P$ 非常数。反之 $Re^P$ 的零和极来自 $R$，均有限；其特征具有本章明确正整数阶的增长，故超越，经逆 Möbius 恢复目标。若两个值都遗漏，则 $F$ 既无零也无极点，直接由上题得 $F=e^P$，$f=M^{-1}(e^P)$，常数因子可并入指数常数。
+
+</div>
+<div data-mb-solution="ch136-ex04-answer" data-mb-for="ch136-ex04">
+
+有理因子 $R=(z+1)/(z-2)$ 的唯一零点为 $-1$、唯一极点为 $2$，指数不产生零极点，所以 $0,\infty$ 的原像分别就是这两个简单点。$P(z)=3iz^2+z$，最高次 $d=2$、$|c|=3$。对大圆有理因子对数为 $O(\log r)$，多项式实部主项为 $r^2\operatorname{Re}(3ie^{2i\theta})$，误差 $O(r)$。正部的平均乘 $r^2$ 为 $3r^2/\pi$，极点计数 $O(\log r)$。故
+$$
+T(r,F)=3r^2/\pi+O(r+\log r).
+$$
+对每个有限非零目标 $w$，第二基本定理取 $0,w,\infty$，得到 $\overline N(r,w;F)\ge T(r,F)-O_w(\log r)$；第一基本定理给 $N(r,w;F)\le T(r,F)+O_w(1)$。因 $\overline N\le N$，二者均为 $3r^2/\pi+O_w(r+\log r)$，其它亏值均零。
+
+</div>
+<div data-mb-solution="ch136-ex05-answer" data-mb-for="ch136-ex05">
+
+整函数已遗漏 $\infty$，故 $a,\infty$ 为两个不同有限原像球面值。直接令 $F=f-a$，它有有限零点且无极点。选择对应有限零点的多项式 $Q$（若无零点则 $Q=1$），则 $F/Q$ 为无零整函数，由有限阶特征及上题论证得 $f-a=Qe^P$，$P$ 为非常数多项式（否则 $f$ 为多项式）。设其次数 $d\ge1$，最高系数 $c\ne0$，本章增长公式给 $T(r,f-a)=|c|r^d/\pi+O(r^{d-1}+\log r)$。因平移不改特征首项，$f$ 的 Nevanlinna 阶为正整数 $d$。
+
+</div>
+
+## 第一百三十七章
+
+<div data-mb-solution="ch137-ex01-answer" data-mb-for="ch137-ex01">
+
+定义 $\overline\delta(a;f)=1-\limsup_{r\to\infty}\overline N(r,a;f)/T(r,f)$。由 $0\le\overline N\le N\le T+O(1)$ 及 $T\to\infty$，知 $0\le\delta(a;f)\le\overline\delta(a;f)\le1$。若所有原像的局部重数 $m_z\ge m$，每个原像的积分计数权为非负（原点是 $\log r$，其他盘内点为 $\log(r/|z|)$），截断权为原来的 $1/m_z$，故 $\overline N\le N/m$。除以 $T$ 取上极限，得到 $\overline\delta(a;f)\ge1-1/m$。遗漏值的截断计数恒零，故截断亏值一，与 $1/\infty=0$ 的约定相容。
+
+</div>
+<div data-mb-solution="ch137-ex02-answer" data-mb-for="ch137-ex02">
+
+取 $q+1$ 个不同球面目标含无穷，$q\ge2$。第二基本定理给 $(q-1)T\le\sum_i\overline N_i+O(\log r)$，超越性给误差相对于 $T$ 趋零。除以 $T$ 取上极限并用有限和上极限上界，得 $q-1\le\sum_i(1-\overline\delta_i)$，故 $\sum_i\overline\delta_i\le2$。若有限集合不含无穷，可先加入并最终去掉非负项；少于三项时由每项至多一即可。整函数遗漏 $\infty$，已耗去一；每个有原像完全分歧值的下界 $1/2$，因而最多再有两个。$\cos z$ 是有限阶超越整函数（$|\cos z|\le e^{|z|}$ 且不是多项式），有 $\cos z-1=-2\sin^2(z/2)$、$\cos z+1=2\cos^2(z/2)$，两组零点都简单后平方成二重，因此 $\pm1$ 是有原像完全分歧值。与无穷的贡献一加两个至少半，正好达到二，给出锐例。
+
+</div>
+<div data-mb-solution="ch137-ex03-answer" data-mb-for="ch137-ex03">
+
+将平移晶格点与平铺平面的半开基本格胞配对。若所有点到自己格胞内位置的距离至多 $C$，中心位于半径 $R$ 盘内的格胞之并包含半径 $\max(0,R-C)$ 的圆盘，并包含在半径 $R+C$ 的盘内（允许忽略零面积边界）。每胞面积均 $A_\Lambda$，计数乘面积夹在两个盘面积间；展开给 $\pi R^2/A_\Lambda+O_\Lambda(R+1)$。若 $f$ 每基本域极阶总和为 $D$，辩值原理给任意目标原像的重数和同为 $D$，不计重数则为 $r(a)$。分别按有限原像类的晶格平移估计并求和，得 $n(t,a)=\pi Dt^2/A_\Lambda+O_a(t+1)$ 与 $\overline n(t,a)=\pi r(a)t^2/A_\Lambda+O_a(t+1)$。对 $t\in[1,R]$ 除以 $t$ 积分，初始区间及原点贡献至多 $O(\log R+1)$，得 $N(R,a)=\pi DR^2/(2A_\Lambda)+O_a(R+\log R)$ 与相应截断的 $r(a)$ 首项。
+
+</div>
+<div data-mb-solution="ch137-ex04-answer" data-mb-for="ch137-ex04">
+
+球面导数平方 $(f^\#)^2$ 连续周期，故一致有界。在基本域内，对除去有限临界值、无穷及边界像之外的球面点，恰有 $D$ 个简单原像，由局部换元每处原像贡献同一个球面面积元，故一个格胞内 $\int(f^\#)^2dA=\pi D$（球面规范的总面积为 $\pi$）。被排除的目标集合面积零；除离散临界点外，局部微分同胚拉回也为零面积，故不影响等式。半径 $R$ 圆盘内整格胞数为 $\pi R^2/A_\Lambda+O(R+1)$、部分格胞仅在固定宽度边界环带且为 $O(R+1)$，因密度有界，得到归一化球面积 $A_f(R)=\pi DR^2/A_\Lambda+O(R+1)$。积分至 $R$ 并用第133章 $T=T_A+O(1)$，得 $T(R,f)=\pi DR^2/(2A_\Lambda)+O(R+\log R)$。上一题的两种计数各除以此式，普通比值趋一、截断比值趋 $r(a)/D$，故 $\delta(a)=0,\overline\delta(a)=1-r(a)/D$。
+
+</div>
+<div data-mb-solution="ch137-ex05-answer" data-mb-for="ch137-ex05">
+
+在有限原像 $z$，$f-a$ 的零阶 $m$ 意味着 $f'$ 在此零阶 $m-1$；在极点阶 $m$，$f'$ 有极阶 $m+1$。模格点求所有极阶总和得 $D+r(\infty)$；双周期辩值原理使其等于所有零阶总和。这些零阶恰为各有限目标的重数缺损 $\sum_{a\in\mathbb C}(D-r(a))$，而无穷目标还有缺损 $D-r(\infty)$。合并得总缺损 $2D$，仅有限个非零项。由上一题将每项除以 $D$ 即得截断亏值总和二。Weierstrass $\wp$ 的每格有二阶极点一处、$D=2$，且三个半周期有限值 $e_i$ 互异、各仅一处二重原像，因此 $r(e_i)=r(\infty)=1$，四个各截断亏值 $1/2$。其余目标有两个简单原像模格点，截断亏值零；所有普通亏值也零。
+
+</div>
+
+## 第一百三十八章
+
+<div data-mb-solution="ch138-ex01-answer" data-mb-for="ch138-ex01">
+
+设 $R=P/Q$ 互素、$d=\max(\deg P,\deg Q)$。对有限 $b$，$P-bQ$ 为非零多项式，有限零点均有 $Q\ne0$，故根阶就是原像局部重数；其阶数和为该多项式次数。反转为 $\widetilde P(\zeta)-b\widetilde Q(\zeta)=\zeta^d(P(1/\zeta)-bQ(1/\zeta))$，在零的阶为 $d-\deg(P-bQ)$。若此阶正，$\widetilde Q(0)\ne0$（否则两反转多项式同时零），所以该阶恰是无穷原像局部重数；若阶零则无穷不是原像。因此总数为 $d$。当 $b=\infty$，使用 $1/R=Q/P$，同理用 $Q$ 与反转 $\widetilde Q$ 计算极阶，总数也为 $d$。
+
+</div>
+<div data-mb-solution="ch138-ex02-answer" data-mb-for="ch138-ex02">
+
+在有限处，因为 $P,Q$ 无公共零点，$v_R=\tfrac12\log(|P|^2+|Q|^2)-\frac d2\log(1+|w|^2)$ 光滑。置 $\zeta=1/w$，两个对数中同样的 $-d\log|\zeta|$ 相消，得到 $v_R(1/\zeta)=\tfrac12\log(|\widetilde P|^2+|\widetilde Q|^2)-\frac d2\log(1+|\zeta|^2)$，在零也光滑，因为两反转多项式不同时消失。球面紧，故全局有界。在 $Q\ne0$ 处第一项等于 $\log|Q|+\tfrac12\log(1+|R|^2)$；$\log|Q|$ 调和，另一项由第133章的 Laplace 计算等于 $2(R^\#)^2$。在 $Q=0$ 处改用 $P\ne0$，写 $\log|P|+\tfrac12\log(1+|1/R|^2)$，倒数球面导数不改，结论同样成立。扣除 $\frac d2\Delta\log(1+|w|^2)=2d/(1+|w|^2)^2$，得到所需公式。
+
+</div>
+<div data-mb-solution="ch138-ex03-answer" data-mb-for="ch138-ex03">
+
+令 $g=R\circ f$。在 $f$ 非极点处对 $v_R\circ f$ 用全纯复合 Laplace 规则，得 $\Delta(v_R\circ f)=|f'|^2(\Delta v_R)(f)=2(g^\#)^2-2d(f^\#)^2$；极点附近用 $1/f$ 与光滑球面势函数延拓，公式处处成立。对全平面光滑函数 $v_R\circ f$ 应用 Green 圆盘均值式，得到
+$$
+\frac1{2\pi}\int_0^{2\pi}v_R(f(re^{i\theta}))d\theta-v_R(f(0))=T_A(r,g)-dT_A(r,f).
+$$
+因 $v_R$ 有界，右端模不超过 $2\|v_R\|_\infty$，无异常半径。由第133章的 $T=T_A+O(1)$，立刻推出 $T(r,g)=dT(r,f)+O(1)$。
+
+</div>
+<div data-mb-solution="ch138-ex04-answer" data-mb-for="ch138-ex04">
+
+若 $f$ 超越，第133章 $T(r,f)/\log r\to\infty$，前题给 $T(r,g)/\log r=dT(r,f)/\log r+O(1/\log r)\to\infty$，所以 $g$ 也超越。且 $T(r,g)/T(r,f)\to d>0$，故 $\log T(r,g)=\log T(r,f)+\log d+o(1)$，除以 $\log r$ 取上极限给两者阶相同。若 $R(w)=w^d$，则 $\log^+|f^d|=d\log^+|f|$，每个极点极阶都乘 $d$，包括原点极阶，所以 $m,N$ 都准确乘 $d$，$T(r,f^d)=dT(r,f)$ 精确成立。
+
+</div>
+<div data-mb-solution="ch138-ex05-answer" data-mb-for="ch138-ex05">
+
+记 $F_b=R^{-1}(b)$，$f(z_0)=a\in F_b$。选 $a,b$ 附近的全纯坐标（无穷点用倒数坐标），$f$ 在 $z_0$ 的局部首项为 $c(z-z_0)^k$，$R$ 在 $a$ 附近的局部首项为 $c' u^{e_a}$，故复合首项阶为 $ke_a$。对于不同 $a\in F_b$，原像集合不交，正好并成 $g^{-1}(b)$。将局部重数乘法按积分计数权求和（原点权 $\log r$ 也照样乘重数）得到 $N(r,b;g)=\sum_{a\in F_b}e_a N(r,a;f)$。而截断时每处原像只按一次计数，$ke_a$ 与 $k$ 都被截为一，所以 $\overline N(r,b;g)=\sum_{a\in F_b}\overline N(r,a;f)$。
+
+</div>
+
+## 第一百三十九章
+
+<div data-mb-solution="ch139-ex01-answer" data-mb-for="ch139-ex01">
+
+$g=R\circ f$ 满足 $T(r,g)=dT(r,f)+O(1)$，且每个归一计数比值有界。令 $F_b=R^{-1}(b)$。由计重传递式除以 $T(r,g)$ 并对有限和取上极限，
+$$
+1-\delta(b;g)\le \frac1d\sum_{a\in F_b}e_a(1-\delta(a;f)).
+$$
+因 $\sum e_a=d$，即得 $\delta(b;g)\ge d^{-1}\sum e_a\delta(a;f)$。截断式没有 $e_a$，所以 $1-\overline\delta(b;g)\le d^{-1}\sum_{a\in F_b}(1-\overline\delta(a;f))$，移项得 $\overline\delta(b;g)\ge(d-|F_b|)/d+d^{-1}\sum_{a\in F_b}\overline\delta(a;f)$。若所使用的每个归一计数在有限纤维内都具有普通极限，就可将上极限改为极限且有限和相加，故相应传递不等式成为等号。仅知道各自上极限一般不足以保证它们同时达到。
+
+</div>
+<div data-mb-solution="ch139-ex02-answer" data-mb-for="ch139-ex02">
+
+有理函数 $R'(w)$ 非恒零，它的有限零极点及无穷点的带符号阶数和为零；微分 $dw$ 在无穷处 $\zeta=1/w$ 中写成 $-\zeta^{-2}d\zeta$，因此 $dR=R'dw$ 的阶数和为 $-2$。对任何局部点 $a$，若 $R(a)$ 有限且首项局部阶为 $e_a$，则 $dR$ 系数阶为 $e_a-1$；若 $R(a)=\infty$，则系数阶为 $-e_a-1=(e_a-1)-2e_a$。由极点计重总数 $d$，求和得
+$$
+-2=\sum_a(e_a-1)-2\sum_{R(a)=\infty}e_a=\sum_a(e_a-1)-2d.
+$$
+所以总分歧为 $2d-2$，并且分组纤维后为 $\sum_b(d-|F_b|)$。只有有限个局部重数大于一的点，因此此和有限。
+
+</div>
+<div data-mb-solution="ch139-ex03-answer" data-mb-for="ch139-ex03">
+
+由截断传递不等式对有限组目标求和，取包含全部分歧目标及任意有限源目标的像，之后取非负和的上确界，得到
+$$
+\sum_b\overline\delta(b;g)\ge(2d-2)/d+d^{-1}\sum_a\overline\delta(a;f).
+$$
+若原总和为二，右端为二。因复合保持有限阶超越性，第137章对 $g$ 的预算上界亦为二，所以 $g$ 恰耗尽预算。若某单一纤维的截断传递不等式严格（差为某个正数），在上述有限求和中总包括这个目标，再取上确界，会使左边总和至少二加该正数，矛盾。故每个纤维都达到截断传递等号（这里不自动推出普通亏值传递等号）。
+
+</div>
+<div data-mb-solution="ch139-ex04-answer" data-mb-for="ch139-ex04">
+
+$f=e^z$ 的 $T=r/\pi$。对于 $a=0,\infty$，普通与截断计数都为零；任意其他 $a$ 的两种计数都是 $r/\pi+O_a(\log r)$，其归一比值都有极限一。令 $F_b=R^{-1}(b)$、$E_b=F_b\cap\{0,\infty\}$。因此计重传递式的普通归一计数极限为 $(d-\sum_{a\in E_b}e_a)/d$，截断为 $(|F_b|-|E_b|)/d$。故
+$$
+\delta(b;R(e^z))=\frac{\sum_{a\in E_b}e_a}{d},\qquad
+\overline\delta(b;R(e^z))=\frac{d-|F_b|+|E_b|}{d}.
+$$
+因为 $\sum_b(d-|F_b|)=2d-2,\ \sum_b|E_b|=2$，正截断亏值的总和为 $[(2d-2)+2]/d=2$，且只有有限个正项。
+
+</div>
+<div data-mb-solution="ch139-ex05-answer" data-mb-for="ch139-ex05">
+
+$R(w)=(w-1)^2/(w+1)^2$ 的次数二。它在 $1$ 有二重零点，在 $-1$ 有二重极点，因此两个分歧点的重数均二，目标 $0,\infty$；总分歧 $2d-2=2$ 已用尽，故没有其它分歧点。$R(0)=1,R(\infty)=1$，并且两个源点在该纤维都简单（例如 $R(w)=1-4w/(w+1)^2$，在 $w=0$ 或倒数坐标零处与一的差皆一阶）。因此目标一的两个原像恰为两个遗漏源点。由上一题，$R(e^z)$ 的普通亏值只有 $\delta(1)=2/2=1$ 为正；截断亏值对 $b=1$ 为一，对 $b=0,\infty$ 各 $(2-1)/2=1/2$，其余为零。总截断亏值二，与预算吻合。
+
+</div>

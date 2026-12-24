@@ -73,6 +73,14 @@
 63. [自由群颜色的计数：一般 Dowling 格的特征多项式为何逐层因式分解](63_dowling_characteristic_factorization_by_free_group_colours.md)
 64. [一般群增益图的框架拟阵：平衡圈、两圈套索与最小相依](64_gain_graph_frame_matroids_rank_and_circuits.md)
 65. [酉增益关联矩阵：为什么非平衡圈留下一个 $1-g$ 的行列式因子](65_unitary_gain_incidence_and_cycle_rooted_determinants.md)
+66. [第六十六章　加性增益图的提升拟阵：一行全局增益如何改变回路相依](66_additive_gain_graph_lift_matroids_rank_circuits.md)
+67. [第六十七章　提升拟阵的单环基行列式：加权计数与势差残差能量](67_lift_matroid_unicycle_basis_determinants_and_energy.md)
+68. [第六十八章　完整提升拟阵与仿射增益方程：添加一个元素使提升与图收缩统一](68_complete_lift_matroids_coning_and_graphic_contraction.md)
+69. [第六十九章　加性增益仿射排列的特征多项式：平衡边集、有限域着色与实区域数](69_additive_gain_affine_arrangements_characteristic_region_counts.md)
+70. [第七十章　增益排列的可行定向：从严格差分约束判断区域及相对有界性](70_gain_arrangement_feasible_orientations_recession_strong_connectivity.md)
+71. [第七十一章　增益收缩与相对有界区域的 beta 数：一般位置增益怎样将计数变成森林计数](71_gain_contraction_bounded_beta_and_generic_forest_counts.md)
+72. [第七十二章　图形 Shi 与 Ish 排列：为什么不同的增益方程有相同的特征多项式](72_graphical_shi_ish_path_partition_characteristic_equality.md)
+73. [第七十三章　嵌套 Ish 禁值集合与棋车因式：为什么一次选择可以拆成线性因子](73_nested_ish_forbidden_sets_rook_factorizations.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -54,6 +54,12 @@
 40. [图的环流格中，离零点最近的区域为什么是一个投影盒](40_cycle_lattice_voronoi_zonotope_and_simple_circuit_facets.md)
 41. [从 Jacobian 的投影多面体可以读回哪些边，为什么有些边长只能以总和出现](41_metric_jacobian_coedge_recovery_and_series_contractions.md)
 
+42. [度量图无分歧二重覆盖的范数核，为什么总有两个连通分支](42_unramified_double_cover_norm_kernel_and_cycle_lattices.md)
+43. [花束双覆盖的 Prym 环流长度，为什么出现倒边长之和](43_double_cover_bouquet_prym_gram_and_jacobian_covolume.md)
+
+44. [热带凸包的每条边和每个顶点，为什么能从两个普通单形的乘积中读出](44_tropical_covector_duality_product_simplex_subdivisions.md)
+45. [一般位置的热带多面体有多少顶点、边和高维胞格](45_generic_tropical_polytope_cell_counts_ehrhart.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -75,3 +81,7 @@
 第三十八章以最优路径的有限严格代价骨架和强连通图步数同余证明任意实权最终周期；第三十九章补全矩阵条目的可达余数、证明最小矩阵周期为临界周期数最小公倍数，并构造达到该周期的有限初值。
 
 第四十、四十一章以同向简单环分解证明图环流格 Voronoi 胞是坐标盒的加权投影且刻面恰对应简单环，由一维面恢复本原余边和串联类长度总和，再证明约化森林收缩格等距及带长度余图拟阵的可恢复性。
+
+第四十二、四十三章借无分歧二重覆盖的奇偶换层模型分解实环流与整数格，求范数核两分支及有限拼接指数；在花束度量下计算半尺度 Prym Gram/体积，并以生成树补集核对全源 Jacobian 体积。
+
+第四十四章把 max-plus 接触类型反序对应到负高度乘积单形的下胞格，利用二部图分量计算互补维数；第四十五章以森林幺模性和两种内部格点计数证明一般位置热带凸包的精确胞数。

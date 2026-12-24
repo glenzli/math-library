@@ -229,6 +229,46 @@
       "title": "第四十三章　两个标记环面互相变形，最小可能的局部伸缩比为什么由仿射映射达到"
     },
     {
+      "id": "schwarzian-chain-rule-and-second-order-ode",
+      "file": "44_schwarzian_chain_rule_and_second_order_ode.md",
+      "title": "第四十四章　一个三阶微分式怎样分辨 Möbius 换坐标，并恢复二阶微分方程"
+    },
+    {
+      "id": "complex-projective-structures-quadratic-differentials-and-holonomy",
+      "file": "45_complex_projective_structures_quadratic_differentials_and_holonomy.md",
+      "title": "第四十五章　固定一张黎曼曲面以后，为什么它的复射影结构排成二次微分空间"
+    },
+    {
+      "id": "regular-singular-schwarzian-monodromy-and-apparent-poles",
+      "file": "46_regular_singular_schwarzian_monodromy_and_apparent_poles.md",
+      "title": "第四十六章　Schwarzian 在穿孔处留下二阶极点，什么时候发展映射只多出一个分歧而不留下单值障碍"
+    },
+    {
+      "id": "spherical-fuchsian-schwarzian-and-accessory-parameters",
+      "file": "47_spherical_fuchsian_schwarzian_and_accessory_parameters.md",
+      "title": "第四十七章　球面上几个正则奇点的指数配好以后，为什么还可能留下独立的附属参数"
+    },
+    {
+      "id": "three-point-schwarzian-hypergeometric-and-gauss-connection",
+      "file": "48_three_point_schwarzian_hypergeometric_and_gauss_connection.md",
+      "title": "第四十八章　三点 Schwarzian 方程怎样变成超几何方程，两个局部解基如何由 Gamma 系数连接"
+    },
+    {
+      "id": "hypergeometric-monodromy-irreducibility-and-hermitian-signature",
+      "file": "49_hypergeometric_monodromy_irreducibility_and_hermitian_signature.md",
+      "title": "第四十九章　三穿孔球面的超几何解怎样判断不可约性，为什么相同的局部旋转可以产生不同的全局几何"
+    },
+    {
+      "id": "euclidean-schwarz-christoffel-triangles-and-beta-lengths",
+      "file": "50_euclidean_schwarz_christoffel_triangles_and_beta_lengths.md",
+      "title": "第五十章　三点的指数差之和恰好为一，为什么超几何解能直接画出欧氏三角形"
+    },
+    {
+      "id": "hyperbolic-schwarz-triangles-reflection-monodromy-and-area",
+      "file": "51_hyperbolic_schwarz_triangles_reflection_monodromy_and_area.md",
+      "title": "第五十一章　三角形三个角之和低于一，超几何解比为什么会在双曲圆盘里展开"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

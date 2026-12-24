@@ -147,6 +147,68 @@
 136. [Sturm 计数与特征值二分](136_sturm_counts_and_eigenvalue_bisection.md)
 137. [Householder 相似约化与三对角化](137_householder_hessenberg_and_tridiagonal_reduction.md)
 138. [移位 QR 与精确消去](138_shifted_qr_and_exact_deflation.md)
+139. [矩形矩阵的 Householder 双对角约化](139_rectangular_householder_bidiagonalization.md)
+140. [奇异值的对称谱表示与残差证书](140_singular_values_as_symmetric_eigenvalues.md)
+141. [对称张量、齐次多项式与极化](141_symmetric_tensors_and_polarization.md)
+142. [张量展开、多线性秩与张量秩](142_tensor_flattenings_and_multilinear_ranks.md)
+143. [高阶奇异值分解与 Tucker 核](143_higher_order_svd_and_tucker_core.md)
+144. [多线性秩近似与 HOSVD 的准最优性](144_multilinear_rank_approximation_and_quasi_optimality.md)
+145. [对称张量秩与齐次多项式的幂分解](145_symmetric_tensor_rank_and_waring_decompositions.md)
+146. [边界秩与张量低秩逼近的不闭性](146_border_rank_and_nonclosed_tensor_approximation.md)
+147. [Hodge 星算子与有向体积](147_hodge_star_and_oriented_volume.md)
+148. [外幂对偶与互补子式](148_exterior_duality_and_complementary_minors.md)
+149. [可分解外向量与楔积零化子](149_decomposable_exterior_vectors_and_annihilators.md)
+150. [Plücker 坐标与子空间的图坐标](150_plucker_coordinates_and_grassmann_charts.md)
+151. [Plücker 角与子空间距离](151_plucker_angles_and_subspace_distances.md)
+152. [子空间图坐标的变换与投影切向结构](152_grassmann_graph_transitions_and_projection_tangents.md)
+153. [外乘算子与缩并算子](153_exterior_multiplication_and_contraction.md)
+154. [Koszul 正合性与外代数的正交分解](154_koszul_exactness_and_orthogonal_decomposition.md)
+155. [有限复形的 Hodge 分解与 Euler 维数恒等式](155_finite_complex_hodge_decomposition_and_euler_identity.md)
+156. [复形上的最小二乘与调和代表](156_cochain_least_squares_and_harmonic_representatives.md)
+157. [蛇引理与连接线性映射](157_snake_lemma_and_connecting_linear_maps.md)
+158. [复形的短正合列与上同调长正合列](158_short_exact_complexes_and_long_exact_cohomology.md)
+159. [有限余链复形的同伦与分裂](159_finite_cochain_homotopies_and_splittings.md)
+160. [复形张量积与有限维 Künneth 公式](160_tensor_product_complexes_and_finite_kunneth_identity.md)
+161. [有限滤过、适配基与伴随分次空间](161_filtered_vector_spaces_and_associated_graded.md)
+162. [双滤过与共同适配基](162_pairs_of_filtrations_and_common_adapted_bases.md)
+163. [Grassmann 空间的阶梯坐标与交维数分层](163_echelon_grassmann_cells.md)
+164. [完全旗的阶梯坐标与三角双陪集](164_triangular_double_cosets_and_flag_coordinates.md)
+165. [线性关系与商空间上的单值表示](165_linear_relations_and_quotient_representation.md)
+166. [线性关系的复合、维数与代数对偶](166_linear_relation_composition_and_duality.md)
+167. [von Neumann 迹不等式与奇异方向的匹配](167_von_neumann_trace_inequality.md)
+168. [Ky Fan 变分原理与奇异值部分和](168_ky_fan_variational_principles.md)
+169. [外幂、奇异值乘积与对数优序](169_singular_value_products_and_log_majorization.md)
+170. [矩阵乘积的 Hölder 不等式](170_matrix_product_holder_inequalities.md)
+171. [Hoffman–Wielandt 谱匹配定理](171_hoffman_wielandt_spectral_matching.md)
+172. [Mirsky 奇异值稳定性与谱区间裁剪](172_mirsky_stability_and_singular_value_clipping.md)
+173. [Hermitian 谱和变分与谱迹凸性](173_hermitian_eigenvalue_sums_and_trace_convexity.md)
+174. [对数行列式的严格凹性与 Minkowski 行列式不等式](174_log_determinant_and_minkowski_determinant.md)
+175. [逆矩阵与平方的算子凸性](175_operator_convexity_inverse_and_square.md)
+176. [分数幂与对数的算子凹性](176_operator_concavity_logarithms_and_fractional_powers.md)
+177. [矩阵透视与联合凸性](177_matrix_perspectives_and_joint_convexity.md)
+178. [加权几何平均的联合凹性与压缩变换](178_geometric_mean_joint_concavity_and_compressions.md)
+179. [矩阵多项式与伴随矩阵束](179_matrix_polynomial_companion_pencils.md)
+180. [矩阵多项式的根链与无穷远特征值](180_matrix_polynomial_root_chains_and_infinity.md)
+181. [非交换矩阵指数与 Lie–Trotter 乘积公式](181_lie_trotter_product_formula.md)
+182. [对称矩阵指数分裂与二阶乘积逼近](182_symmetric_exponential_splitting.md)
+183. [值域包含、半正定序与 Douglas 因子分解](183_range_inclusion_and_douglas_factorization.md)
+184. [半正定块矩阵的收缩分解与秩](184_positive_block_matrix_contraction_factorization.md)
+185. [正线性映射与单矩阵谱 Jensen 不等式](185_positive_linear_maps_and_spectral_jensen.md)
+186. [完全正线性映射与 Choi 矩阵](186_complete_positivity_and_choi_matrix.md)
+187. [固定秩矩阵的局部坐标与切空间](187_fixed_rank_matrix_local_coordinates.md)
+188. [有界秩矩阵集合的切锥与投影](188_rank_bounded_matrix_tangent_cones.md)
+189. [正矩阵的行列缩放与指定边际](189_positive_matrix_scaling_and_margins.md)
+190. [Sinkhorn 交替归一化的收敛](190_sinkhorn_alternating_matrix_scaling.md)
+191. [非负矩阵的同支撑缩放与完整支撑条件](191_nonnegative_matrix_scaling_and_total_support.md)
+192. [支撑约束下的交替归一化与相对熵](192_support_constrained_scaling_and_relative_entropy.md)
+193. [矩阵符号函数与左右半平面的谱分解](193_matrix_sign_and_spectral_splitting.md)
+194. [Newton 符号迭代与 Cayley 平方变换](194_newton_matrix_sign_iteration.md)
+195. [一般矩阵的主平方根与块符号函数](195_principal_matrix_square_root_and_block_sign.md)
+196. [Newton 平方根迭代与 Denman–Beavers 成对迭代](196_matrix_square_root_newton_and_denman_beavers.md)
+197. [Brauer 双行谱定位与 Cassini 卵形区域](197_brauer_cassini_ovals_and_spectral_counting.md)
+198. [广义对角占优、比较矩阵与逆的逐项界](198_generalized_diagonal_dominance_and_inverse_bounds.md)
+199. [矩阵幂迹与 Newton 系数恒等式](199_trace_powers_and_newton_identities.md)
+200. [Faddeev–LeVerrier 递推与伴随矩阵谱投影](200_faddeev_leverrier_and_adjugate_projections.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -271,3 +333,65 @@
 第一百三十五章由三对角行列式递推与特征向量坐标建立不可约简单谱和严格交错；第一百三十六章从三角合同及零项规则证明 Sturm 严格/非严格计数、分块与保序特征值二分。
 
 第一百三十七章以 Householder 相似变换建立 Hessenberg 与实对称三对角约化及谱方向恢复；第一百三十八章证明 Givens 移位 QR 结构保持、真实特征值移位的精确消去及近似分块谱界。
+
+第一百三十九章证明矩形 Householder 左右双对角约化、Gram 三对角结构及奇异向量恢复；第一百四十章建立对称增广奇异谱、双对角增广三对角排列和严格正奇异值残差证书。
+
+第一百四十一章由排列平均建立对称张量投影、轨道基、齐次多项式和极化纯幂张成；第一百四十二章证明各模展开的最小乘积子空间、张量秩上下界及展开秩相同而张量秩不同的反例。
+
+第一百四十三章由各模展开谱分解建立 HOSVD 核切片正交、无损 Tucker 最小形式及非超对角反例；第一百四十四章证明多线性秩近似存在性、截断 HOSVD 误差尾界与准最优常数和非全局最优反例。
+
+第一百四十五章刻画有系数对称秩与 Waring 幂分解、二阶秩及高阶展开下界；第一百四十六章通过显式秩二逼近秩三反例建立边界秩、普通张量秩非闭、近似不取得与分解项不紧致。
+
+第一百四十七章以有向体积刻画 Hodge 星算子、平方及正交变换符号与广义法向量；第一百四十八章由外幂对偶推导 Jacobi 互补子式、余子式变换及各阶子式矩阵秩。
+
+第一百四十九章由楔积零化子维数刻画可分解外向量、二向量平方外积及二次坐标关系；第一百五十章建立 Plücker 坐标单射、任意非零子式图坐标和显式可分解性核验。
+
+第一百五十一章由外幂内积建立 Plücker 距离与投影、主角度量的比较界；第一百五十二章证明图坐标分式转换、正交投影可行一阶方向与具体投影路径。
+
+第一百五十三章从位置交替符号建立外乘/缩并反交换、伴随及互补投影；第一百五十四章由缩并同伦证明有限 Koszul 正合、映射秩、正交分解及楔积方程最小范数解。
+
+第一百五十五章从有限复形核像与商空间建立 Hodge 正交分解、调和代表同构和 Euler–Poincaré 维数恒等式；第一百五十六章推导 Laplacian 广义逆分量、闭向量/恰当像最小二乘与调和代表最小范数。
+
+第一百五十七章由相容短正合列构造蛇引理连接映射、逐点证明六项正合；第一百五十八章由复形短正合列构造闭代表提升与跨次数连接映射、证明上同调长正合列及 Euler 可加性。
+
+第一百五十九章证明余链同伦诱导映射不变、有限维复形向上同调代表分裂与拟同构的同伦逆；第一百六十章证明分次符号的张量积复形、可缩张量积和数域上 Künneth 同构及 Euler 乘法。
+
+第一百六十一章证明有限滤过的适配基及分次映射秩的严格性判据；第一百六十二章通过交维数差分构造双滤过共同适配基并刻画完全旗的相对位置。
+
+第一百六十三章建立 Grassmann 空间的后主元标准矩阵、交维数分层与 Plücker 零元判据；第一百六十四章证明完全旗的三角双陪集分解及逆序数坐标。
+
+第一百六十五章证明线性关系的四个基本子空间与商同构表示；第一百六十六章通过匹配空间计算复合维数并证明代数对偶反序。
+
+第一百六十七章由双次随机层分解证明 von Neumann 奇异值迹不等式与非退化取等，第一百六十八章建立 Ky Fan 正交标架变分、部分和范数、弱优序与扰动界。
+
+第一百六十九章用外幂复合证明奇异值乘积、可逆对数优序及尾部乘积下界；第一百七十章证明非负乘积优序向幂和传递、矩阵乘积 Schatten Hölder 及夹乘估计。
+
+第一百七十一章用正规特征基双随机重叠证明 Hoffman–Wielandt 谱匹配、Hermitian 有序匹配与酉轨道距离；第一百七十二章证明 Mirsky 平方误差、谱统计阈值稳定和奇异值区间裁剪最优性。
+
+第一百七十三章由正交压缩迹变分建立 Hermitian 谱和优序、谱迹凸性与严格性；第一百七十四章用正定合同证明 logdet 严格凹性、Minkowski 行列式根不等式及取等界限。
+
+第一百七十五章证明平方和逆的算子凸性、压缩 Jensen 与分块取等；第一百七十六章由预解积分建立分数幂及对数的算子凹性、保序和多矩阵压缩 Jensen。
+
+第一百七十七章以归一化等距压缩证明矩阵透视的联合凸凹性与分式二次型块判据；第一百七十八章证明加权几何平均联合凹、矩形压缩和有限和压缩映射的变换界。
+
+第一百七十九章由辅助向量构造矩阵多项式伴随束，证明多项式等价、行列式和有限谱保持；第一百八十章用截断根向量和倒序多项式证明局部根链及无穷远结构保持。
+
+第一百八十一章用矩阵幂级数余项和非交换差分恒等式证明 Lie–Trotter 指数乘积与一阶误差；第一百八十二章通过嵌套交换子展开和对称分裂证明二阶收敛及酉性质保持。
+
+第一百八十三章用伪逆证明有限维 Douglas 值域包含、半正定序与最小范数因子分解；第一百八十四章建立半正定块的交叉 Cauchy–Schwarz、收缩分解以及奇异值与秩的精确关系。
+
+第一百八十五章由谱投影构造保单位正映射的单矩阵压缩 Jensen 与一般几何平均变换界；第一百八十六章建立完全正性、Choi 矩阵、最短合同和表示及二阶 Schwarz 界。
+
+第一百八十七章用可逆子式与 Schur 消元建立固定秩矩阵的局部坐标和切空间；第一百八十八章刻画有界秩矩阵切锥、固定秩正交投影及切锥的最佳低秩近似。
+
+第一百八十九章由对数尺度严格凸函数与紧子水平集证明严格正矩阵的边际缩放存在唯一；第一百九十章以分块最小化和下降量证明 Sinkhorn 交替归一化全局收敛。
+
+第一百九十一章建立非负矩阵同支撑缩放、支撑分支尺度自由度与完整支撑匹配判据；第一百九十二章证明支撑约束的交替归一化收敛和相对熵最优及下降恒等式。
+
+第一百九十三章用广义特征空间与多项式同余构造矩阵符号函数及谱投影；第一百九十四章从 Cayley 平方变换证明 Newton 符号迭代的全程合法性与收敛。
+
+第一百九十五章由 Jordan 有限多项式和 Sylvester 方程证明主平方根存在唯一并推导块符号公式；第一百九十六章用符号迭代证明 Newton 平方根和 Denman–Beavers 成对迭代收敛。
+
+第一百九十七章由最大与次大特征向量坐标建立 Brauer 双行谱定位、隔离根数及缩放判据；第一百九十八章用非负矩阵几何级数建立广义严格占优、比较逆的逐项界及残差估计。
+
+第一百九十九章由形式幂级数乘积证明幂迹 Newton 恒等式与特征系数的逐级恢复；第二百章以 Faddeev–LeVerrier 递推构造余子式伴随阵多项式、逆与简单谱投影。

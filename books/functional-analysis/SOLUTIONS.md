@@ -6444,3 +6444,830 @@ $$
 故全局 Lipschitz。第122.3节已证明 Rademacher 系数算子不存在局部 Lipschitz 截面，所以第121章的实齐次连续截面不可能全空间一致连续。另一方面第121.3节有 $R(0)=0,\|R(y)\|\le K/(1-\theta)\|y\|$，因而在原点满足一点线性增长界；这并未给出离开原点后任意两点的同一控制。
 
 </div>
+
+## 第一百二十三章
+
+<div data-mb-solution="ch123-ex01-answer" data-mb-for="ch123-ex01">
+
+取任意 $\|y\|=1$，$E=\operatorname{span}\{y\}$。由 $TS_Ey=y$，有 $1\le\|T\|\|S_Ey\|\le\|T\| C$。因此非零目标空间必有 $\|T\|C\ge1$。
+
+在乘积 $K=\prod_{y\in Y}C\|y\|B_{X^{**}}$ 中，加法条件 $s(u+v)-s(u)-s(v)=0$ 是有限坐标之间的线性等式，对每个 $x^*$ 评价后为连续的标量零等式，因此闭。数乘同理；提升条件可由全部 $y^*\in Y^*$ 的评价等式 $s(y)(T^*y^*)=y^*(y)$ 表示，也闭。
+
+若选有限个此类约束，把其中出现的有限个向量（含 $u+v,\lambda u$ 等）取线性张成 $E$，在这些坐标上用 $J_XS_E$ 赋值。每个向量落在对应的球中，所有给定线性约束和提升约束均由 $S_E$ 保证。未出现的坐标置零。这就证实了任意有限闭条件组具有非空交集，从而可使用紧性。
+
+</div>
+<div data-mb-solution="ch123-ex02-answer" data-mb-for="ch123-ex02">
+
+对每个整数 $m\ge1$，由正文定理应用常数 $C+1/m$ 给出双对偶截面，范数不超过 $C+1/m$。要达到 $C$，在固定紧乘积
+
+$$
+K=\prod_{y\in Y}(C+1)\|y\|B_{X^{**}}
+$$
+
+中考虑所有线性及提升闭条件，再加入对每个 $m,y$ 的范数条件 $\|s(y)\|\le(C+1/m)\|y\|$。这些球条件弱星闭，因为范数是对原 Banach 空间单位对偶测试向量的上确界。任取有限个条件，只需选其中最大的 $m$ 的双对偶截面（没有范数条件时任选 $m=1$），便满足所有选定条件。因此紧性给共同满足点，令 $m\to\infty$ 即知其范数至多 $C$。
+
+同样可直接在有限交证明中使用范数 $C+1/m$ 的局部提升；重要的是用一个固定紧的乘积，同时施加全部精度要求。
+
+</div>
+<div data-mb-solution="ch123-ex03-answer" data-mb-for="ch123-ex03">
+
+由 $S$ 定义 $R:X^*\to Y^*$ 为 $(Rx^*)(y)=(Sy)(x^*)$，则 $RT^*=I$。$P=T^*R$ 满足 $P^2=T^*RT^*R=P$，且值域为 $T^*Y^*$，范数至多 $\|T\|\|S\|$。
+
+反向设 $P:X^*\to T^*Y^*$ 是有界投影，在该值域上取恒等。由于 $T$ 满射，由开放映射定理存在 $K$，对每个 $y$ 可取 $Tx=y,\|x\|\le K\|y\|$。因此对每个 $y^*\in Y^*$，
+
+$$
+|y^*(y)|=|(T^*y^*)(x)|\le K\|T^*y^*\|\|y\|.
+$$
+
+在单位球取上确界，得 $\|y^*\|\le K\|T^*y^*\|$，所以 $T^*$ 单射且在值域上具有范数至多 $K$ 的逆。令 $R=(T^*)^{-1}P$，便有 $RT^*=I$。按正文的反向构造 $S=R^*J_Y$，其满足 $T^{**}S=J_Y$。该方向未要求投影弱星连续，因此只能得到双对偶截面。
+
+</div>
+<div data-mb-solution="ch123-ex04-answer" data-mb-for="ch123-ex04">
+
+若 $TS_0=I$，则 $P=I_X-S_0T$ 满足 $TP=0$，故值域包含于 $M=\ker T$；又对 $x\in M$ 有 $Px=x$，故 $P$ 是到 $M$ 的投影，$\|P\|\le1+\|S_0\|\|T\|$。
+
+反向若 $P$ 是 $X$ 到 $M$ 的有界投影，令 $N=\ker P$（闭子空间）。$T|_N:N\to Y$ 单射，因为若 $x\in N\cap\ker T$，则 $Px$ 同时为零和 $x$。它也满射：对任意 $y=Tx$，有 $T(x-Px)=y$ 且 $x-Px\in N$。故由有界逆定理，$S_0=(T|_N)^{-1}$ 是有界线性右逆。
+
+若 $M$ 自反且一致有限维提升常数为 $C$，第123.4节直接给 $\|S_0\|\le C$；带入上述构造得 $P=I_X-S_0T$、$\|P\|\le1+C\|T\|$。
+
+</div>
+<div data-mb-solution="ch123-ex05-answer" data-mb-for="ch123-ex05">
+
+令 $S_0=\Pi S:Y\to X$，它是有界线性映射，范数至多 $\|\Pi\|C$。由兼容条件与双对偶右逆等式，
+
+$$
+J_YTS_0=J_YT\Pi S=T^{**}S=J_Y .
+$$
+
+$J_Y$ 单射，故 $TS_0=I$。
+
+如果只有 $\Pi J_X=I_X$，则它只说明 $\Pi$ 在 $J_X(X)$ 上是自然逆。然而 $Sy$ 可能不属于 $J_X(X)$；$J_YT\Pi$ 和 $T^{**}$ 虽然在 $J_X(X)$ 上一致，却未必在整个 $X^{**}$ 上一致。若想由这一稠密嵌入推延拓相等性，还需相应拓扑连续性（$J_X(X)$ 的弱星稠密性不能替代范数稠密性）。因此必须另有兼容性证明，不能自动断言合成仍是右逆。
+
+</div>
+
+## 第一百二十四章
+
+<div data-mb-solution="ch124-ex01-answer" data-mb-for="ch124-ex01">
+
+令 $L=\limsup_n |x_n|$。因为任何 $z\in c_0$ 都有 $|x_n-z_n|-|x_n|$ 的绝对值不超过 $|z_n|\to0$，故 $\|x-z\|_\infty\ge L$。用有限截断逼近可得距离不超过 $L$，如正文所示。
+
+为实现精确距离，令 $w_n=\max(-L,\min(x_n,L))$，$z_n=x_n-w_n$。则 $|z_n|=(|x_n|-L)_+\to0$（由上极限定义），所以 $z\in c_0$。而 $\|x-z\|_\infty=\|w\|_\infty\le L$，结合下界便为 $L$。当 $L=0$ 时该构造取 $z=x$，正确给零距离。这里构造的是单点最小范数原像，不自动保证这个构造随商向量线性。
+
+</div>
+<div data-mb-solution="ch124-ex02-answer" data-mb-for="ch124-ex02">
+
+给定线性提升 $L:E\to X$，令 $(Ly)_n=\lambda_n(y)$。取单位球面的上确界与坐标上确界可交换，故
+
+$$
+\sup_{n>N}\|\lambda_n\|=
+\sup_{\|y\|=1}\sup_{n>N}|\lambda_n(y)|
+=\sup_{\|y\|=1}\|P_N L y\|_\infty.
+$$
+
+由商范数公式，最后被取上确界的函数随 $N$ 点态递减至一，且连续。紧单位球面的有限子覆盖论证保证一致趋一，从而上述上确界趋一。
+
+令 $\widetilde\lambda_n=\lambda_n/\max(1,\|\lambda_n\|)$，确实是与输入 $y$ 无关的标量乘法，故 $S_Ey=(\widetilde\lambda_n(y))_n$ 线性。且
+
+$$
+|(S_Ey)_n-(Ly)_n|
+\le(\|\lambda_n\|-1)_+\|y\|\longrightarrow0.
+$$
+
+所以差属于 $c_0$，$\pi S_Ey=y$。由 $\|\widetilde\lambda_n\|\le1$ 得 $\|S_Ey\|_\infty\le\|y\|$，由商映射反向不等式即得等距。
+
+</div>
+<div data-mb-solution="ch124-ex03-answer" data-mb-for="ch124-ex03">
+
+取稠密列 $(y_j)$，固定代表元 $x^{(j)}$，并在 $E_m=\operatorname{span}\{y_1,\ldots,y_m\}$ 上取等距提升 $S_m$。对每个 $j\le m$，因 $\pi S_m y_j=\pi x^{(j)}$，二者差属于 $c_0$，可以选统一整数 $N_m>N_{m-1}$ 使 $|(S_m y_j)_n-x_n^{(j)}|\le1/m$ 对 $n\ge N_m$ 及所有 $j\le m$ 成立。
+
+对 $N_m\le n<N_{m+1}$，将坐标泛函 $(S_m\cdot)_n$ 以保持范数的方式延拓至 $E$，记作 $\lambda_n$。于是 $\|\lambda_n\|\le1$，而 $Sy=(\lambda_n(y))_n$ 给有界线性映射。固定 $j$，当 $n\ge N_j$，其块指标 $m(n)\ge j$，$\lambda_n(y_j)=(S_{m(n)}y_j)_n$，故误差不超过 $1/m(n)\to0$。因此对每个 $j$，$\pi Sy_j=y_j$。
+
+由 $\pi S$ 与自然嵌入均连续，这些等式从稠密列延伸到整个 $E$。最后利用 $\pi$ 与 $S$ 均为收缩映射，有 $\|y\|=\|\pi Sy\|\le\|Sy\|\le\|y\|$，使 $S$ 等距。此构造不要求相邻提升直接相容，仅以同一组代表元的尾近似相容。
+
+</div>
+<div data-mb-solution="ch124-ex04-answer" data-mb-for="ch124-ex04">
+
+$\mathcal A$ 由各坐标值 $a_n=\varphi(e_n)$ 唯一确定，且 $(\mathcal A\varphi)(e_n)=a_n$，所以 $\mathcal A^2=\mathcal A$，其值域为全部由 $\ell^1$ 系数表示的泛函。$\mathcal N=I-\mathcal A$ 因而也是投影，值域为 $c_0^\perp$。由正文的范数可加式，$\|\mathcal A\|,\|\mathcal N\|\le1$。$\mathcal A$ 的值域含非零坐标泛函，$\mathcal N$ 的值域含非零商泛函的拉回：常一序列的商范数为一，Hahn–Banach 定理给在该商向量上非零的 $Y^*$ 元素。非零投影范数至少一，所以两者范数都恰为一。
+
+$\pi^*$ 是 $Y^*$ 到 $c_0^\perp$ 的等距同构，故 $R=(\pi^*)^{-1}\mathcal N$ 的范数至多一，且对 $\psi\in Y^*$，$\pi^*\psi\in c_0^\perp$，故 $\mathcal N\pi^*\psi=\pi^*\psi$，$R\pi^*\psi=\psi$。取任意非零 $\psi$，则 $\|\psi\|=\|R\pi^*\psi\|\le\|R\|\|\psi\|$，所以 $\|R\|=1$。
+
+</div>
+<div data-mb-solution="ch124-ex05-answer" data-mb-for="ch124-ex05">
+
+若这样的 $P$ 存在，对每个 $j$ 定义 $\mu_j(A)=(P\mathbf1_A)_j$。有限可加性来自 $P$ 的线性。任意有限分割 $\mathbb N=\bigsqcup_h A_h$ 中，选 $\sigma_h$ 使 $\sigma_h\mu_j(A_h)=|\mu_j(A_h)|$，则
+
+$$
+\sum_h|\mu_j(A_h)|=\left(P\sum_h\sigma_h\mathbf1_{A_h}\right)_j\le\|P\|.
+$$
+
+这给统一有界的总变差。对每个固定 $A$，$P\mathbf1_A\in c_0$，所以 $\mu_j(A)\to0$。第114章定理114.1 Phillips 引理给 $\sum_n|\mu_j(\{n\})|\to0$。但 $\mathbf1_{\{n\}}=e_n\in c_0$，故 $Pe_n=e_n$，使每个 $j$ 的单点绝对和恰为一，矛盾。
+
+若对偶左逆 $R$ 弱星连续，上一章结论给原空间有界线性右逆 $S$，进而 $P=I-S\pi$ 为上述投影。因此这种弱星连续性必失效。这里引用前篇已证明的 Phillips 引理，不需要假定有限可加集合函数具有可数可加性。
+
+</div>
+
+## 第一百二十五章
+
+<div data-mb-solution="ch125-ex01-answer" data-mb-for="ch125-ex01">
+
+取 $Y$ 的可数稠密列 $y_1,y_2,\ldots$，从第一个非零元素开始选择，之后按顺序扫描，只在当前 $y_j$ 不属于已选向量的有限线性张成时将其加入。每增加一个都在旧张成之外，所以得到线性无关序列 $(v_i)$。每个被扫描向量要么被加入，要么已在当时的张成中，故整条稠密列包含于 $\bigcup_n\operatorname{span}(v_1,\ldots,v_n)$，其闭包为 $Y$。无限维意味着所选序列不能有限，因为有限维子空间闭。
+
+给定原球半径 $\delta>0$，例如取 $e_i=\delta 2^{-i-2}v_i/\|v_i\|$。这些方向非零，保持原序列的有限线性独立和张成，且 $\sum_{i\ge1}\|e_i\|=\delta/4<\delta/2$。所以立方 $\sum_{i\le n}t_i e_i$（$0\le t_i\le1$）始终落在半径 $\delta/2$ 的球内，给平移参数留有充分余量。
+
+</div>
+<div data-mb-solution="ch125-ex02-answer" data-mb-for="ch125-ex02">
+
+当 $n=1$，
+
+$$
+A_1(se_1)=\int_0^1 R(y_0+(t+s)e_1)\,dt.
+$$
+
+将积分区间平移并减去 $A_1(0)$，得到 $\int_1^{1+s}R(y_0+te_1)dt-\int_0^sR(y_0+te_1)dt$，故除以 $s$ 取极限得
+
+$$
+S_1e_1=R(y_0+e_1)-R(y_0).
+$$
+
+在二维立方中，沿 $e_1$ 移位内层积分而保留 $t_2$，得到
+
+$$
+S_2e_1=\int_0^1[R(y_0+e_1+t_2e_2)-R(y_0+t_2e_2)]dt_2.
+$$
+
+同理沿另一坐标得到
+
+$$
+S_2e_2=\int_0^1[R(y_0+t_1e_1+e_2)-R(y_0+t_1e_1)]dt_1.
+$$
+
+对这些表达施加 $T$，由 $TR(y)=y$，每一个被积差 $\mapsto e_i$，单位区间积分指向同一 $e_i$，从而 $TS_ne_i=e_i$（适用于所有相应基方向）。
+
+</div>
+<div data-mb-solution="ch125-ex03-answer" data-mb-for="ch125-ex03">
+
+对 $i\le n$，用 $z=y_0+\sum_{j\le n,j\ne i}t_je_j$。将原 $S_ne_i$ 额外写成在 $t\in[0,1]$ 上的常数积分，则两次提升差的被积函数为
+
+$$
+R(z+e_i+te_{n+1})-R(z+e_i)
+-\big(R(z+te_{n+1})-R(z)\big).
+$$
+
+由两次 Lipschitz 不等式，模不超过 $2Lt\|e_{n+1}\|$。其余积分区域体积一，对 $t$ 积分给 $L\|e_{n+1}\|$，即正文结论。
+
+对固定 $h=\sum_{i=1}^k a_i e_i$、$n\ge k$，依次相减并求和，
+
+$$
+\|Sh-S_nh\|\le
+L\left(\sum_{i=1}^k|a_i|\right)\sum_{j=n+1}^\infty\|e_j\|.
+$$
+
+右侧为可计算的任意给定有限坐标输入的尾误差；因为坐标系数和可能不受全空间范数的统一约束，不能把该式自动变成整个单位球上算子范数收敛证书。
+
+</div>
+<div data-mb-solution="ch125-ex04-answer" data-mb-for="ch125-ex04">
+
+记 $\lambda_{\rm lin}=\inf\{\|S\|: S:Y\to X\text{有界线性},\ TS=I\}$，$\lambda_{\rm Lip}$ 为定义在任意非空开球上的截面的 Lipschitz 常数下确界。每个有界线性右逆本身为全局 Lipschitz 截面，限制到开球仍给常数至多其范数，所以 $\lambda_{\rm Lip}\le\lambda_{\rm lin}$。
+
+反向，每个局部 Lipschitz 截面 $R$ 由第125.4节得到线性右逆 $S$，且 $\|S\|\le\operatorname{Lip}(R)$。对所有这种 $R$ 取下确界即 $\lambda_{\rm lin}\le\lambda_{\rm Lip}$。故两数相等。若某一集合为空，规定其下确界为 $+\infty$，上述构造说明另一集合也为空，因此等式在扩充实数意义下仍成立。该论证不需要任一最优常数必被某个截面达到。
+
+</div>
+<div data-mb-solution="ch125-ex05-answer" data-mb-for="ch125-ex05">
+
+在 $Z$ 内选范数可和的线性无关稠密张成方向 $e_i$（有限维时直接取有限基缩小），对 $E_n=\operatorname{span}(e_1,\ldots,e_n)\subset Z$ 作
+
+$$
+A_n(h)=\int_{[0,1]^n}R(y_0+h+\sum_{i\le n}t_ie_i)\,dt,\qquad h\in E_n.
+$$
+
+由于移动量范数总和小于原球半径，截面均可评价，不要求 $y_0$ 在 $Z$ 中。施加 $T$，
+
+$$
+TA_n(h)=y_0+h+\frac12\sum_{i\le n}e_i.
+$$
+
+对 $h$ 求微分，中心 $y_0$ 和其余常数全部消失，因此 $TS_nh=h$。相邻平均仅在相同仿射位置加新方向 $t_{n+1}e_{n+1}$，第125.3节的可和误差证明不变。取极限及在 $Z$ 的稠密子空间延拓即可得 $S_Z:Z\to X$，$TS_Z z=z,\|S_Z\|\le L$。
+
+</div>
+
+## 第一百二十六章
+
+<div data-mb-solution="ch126-ex01-answer" data-mb-for="ch126-ex01">
+
+若 $(f_n)$ 在 Lipschitz 范数中 Cauchy，则 $|f_n(x)-f_m(x)|\le\|f_n-f_m\|_{\rm Lip}d(x,o)$，故其逐点极限 $f$ 存在且 $f(o)=0$。给定 $\epsilon>0$，对 $n,m$ 足够大及任意 $x,y$，有
+
+$$
+|(f_n-f_m)(x)-(f_n-f_m)(y)|\le\epsilon\,d(x,y).
+$$
+
+令 $m\to\infty$ 得同式关于 $f_n-f$ 对所有 $x,y$ 成立，因此 $\|f_n-f\|_{\rm Lip}\le\epsilon$，$f$ 有限 Lipschitz 范数。故空间完备。
+
+点评价满足 $|\delta_x(f)|\le\|f\|_{\rm Lip}d(x,o)$，而取 $f(z)=d(z,o)$ 即达到 $d(x,o)$，故 $\|\delta_x\|=d(x,o)$。同样对 $\delta_x-\delta_y$ 有范数上界 $d(x,y)$；选择 $f(z)=d(z,x)-d(o,x)$ 可使绝对评价差达到该值。这证明 $\|\delta_x-\delta_y\|=d(x,y)$，恰是等距嵌入。
+
+</div>
+<div data-mb-solution="ch126-ex02-answer" data-mb-for="ch126-ex02">
+
+若有限评价和 $u=\sum_i a_i\delta_{x_i}$，意欲定义 $v=\sum_i a_i g(x_i)$。对每个 $x^*\in X^*$，因为 $x^*\circ g$ 是基点零的 Lipschitz 函数，有
+
+$$
+|x^*(v)|=|u(x^*\circ g)|\le\|u\|\|x^*\|\operatorname{Lip}(g).
+$$
+
+令 $\|x^*\|\le1$ 并取上确界，得 $\|v\|\le\|u\|\operatorname{Lip}(g)$。若两个评价和表示同一个 $u$，对它们之差使用该界，输出之差为零，所以定义不依赖表示。线性连续延拓到 $\mathcal F(M)$ 的范数至多 $\operatorname{Lip}(g)$。
+
+反向，由 $\delta$ 等距，对任意两点 $x,y$，$\|g(x)-g(y)\|\le\|\widehat g\|\|\delta_x-\delta_y\|=\|\widehat g\|d(x,y)$，取上确界给反向范数不等式。从而范数相等。若有另一有界线性延拓，则在每个点评价上都相同，因而在稠密的线性张成上相同，连续性使它们整体相同，证明唯一性。
+
+</div>
+<div data-mb-solution="ch126-ex03-answer" data-mb-for="ch126-ex03">
+
+对应的有向区间和为
+
+$$
+h=g_2-2g_1+g_{-1}
+=-\mathbf1_{(-1,0]}-\mathbf1_{(0,1]}+\mathbf1_{(1,2]}.
+$$
+
+三个区间不交且长度均为1，所以 $\|u\|=\|h\|_1=3$。取 $f(t)=\int_0^t\operatorname{sgn}(h(x))dx$，这是从零出发的 $1$-Lipschitz 函数。其在三个相关点的值为 $f(-1)=1,\ f(1)=-1,\ f(2)=0$。故
+
+$$
+u(f)=f(2)-2f(1)+f(-1)=0+2+1=3 .
+$$
+
+正好达到范数。这里实直线模型的负向区间符号不可忽略，否则对 $-1$ 的评价会得到错误结果。
+
+</div>
+<div data-mb-solution="ch126-ex04-answer" data-mb-for="ch126-ex04">
+
+若全局截面 $R$ 不以零为零，则 $TR(0)=0$，所以可用 $\widetilde R(y)=R(y)-R(0)$ 替换它而不改变提升等式及 Lipschitz 常数。由泛性质，存在 $\widehat R:\mathcal F(Y)\to X$，满足 $\widehat R(\delta_y)=\widetilde R(y)$、$\|\widehat R\|\le L$。对每个 $y$，$T\widehat R(\delta_y)=y=\beta_Y(\delta_y)$，因此按线性、稠密性和连续性，在整个自由空间上 $T\widehat R=\beta_Y$。
+
+因为 $Y$ 可分，正文已用立方平均得到等距线性提升 $J:Y\to\mathcal F(Y)$，$\beta_YJ=I_Y$。令 $S=\widehat R J$，则 $TS=T\widehat R J=\beta_YJ=I_Y$，且 $\|S\|\le \|\widehat R\|\|J\|\le L$。这个方法保留原截面 Lipschitz 常数，不另引入不必要的投影常数。
+
+</div>
+<div data-mb-solution="ch126-ex05-answer" data-mb-for="ch126-ex05">
+
+取 $M$ 的可数稠密点集 $D$。由 $\delta$ 等距连续，$\{\delta_x:x\in D\}$ 在 $\delta(M)$ 中稠密。含有理数系数的有限评价和构成可数集合，且在这些点评价的实线性张成中稠密，再取闭包即在 $\mathcal F(M)$ 中稠密。因此 $\mathcal F(M)$ 可分。
+
+但对偶不必可分。取 $M=\mathbb R$，其自由空间同构于 $L^1(\mathbb R)$，对偶为 $L^\infty(\mathbb R)$，该空间非可分。也可直接证明 Lipschitz 函数空间的非可分性：对任意 $A\subset\mathbb N$ 取
+
+$$
+f_A(t)=\int_0^t \mathbf1_{\bigcup_{n\in A}(n,n+1]}(x)dx .
+$$
+
+每个 $f_A$ 从零出发且 Lipschitz 常数至多一。若 $A\ne A'$，在某个单位区间内 $f_A-f_{A'}$ 的斜率恰为1或 $-1$，故两者 Lipschitz 范数距离至少一。这样得到不可数的两两距离至少一的函数集合，排除可分性。该反例同时说明 Banach 空间可分不保证其对偶可分。
+
+</div>
+
+## 第一百二十七章
+
+<div data-mb-solution="ch127-ex01-answer" data-mb-for="ch127-ex01">
+
+若有非零零质量系数组合，则合并所有相同位置后必有某非基点 $x$ 的系数非零（只有基点非零将与总质量为零矛盾）。在有限支持与基点上令 $f(x)=1$、其他值零，有限点之间的最小正距离为正，所以该赋值是某个有限 $L$-Lipschitz 函数。对任意子集合 $A$ 包含基点，定义
+
+$$
+\widetilde f(y)=\inf_{a\in A}\big(f(a)+Ld(y,a)\big).
+$$
+
+由 $f(o)=0$，$f(a)\ge-Ld(a,o)$，加上三角不等式得到下界 $f(a)+Ld(y,a)\ge-Ld(y,o)$；选择 $a=o$ 给出上界 $Ld(y,o)$，故取下确界仍是有限值。由 $d(y,a)\le d(z,a)+d(y,z)$，逐项取下确界得 $\widetilde f(y)\le\widetilde f(z)+Ld(y,z)$，交换两点得 Lipschitz 条件。若 $y\in A$，原赋值的 Lipschitz 条件保证每项至少 $f(y)$，选择 $a=y$ 给等号。因而延拓正确。在前面的有限系数组合上，该测试函数读出 $x$ 的非零系数，证明点评价分子不可能恒零。
+
+</div>
+
+<div data-mb-solution="ch127-ex02-answer" data-mb-for="ch127-ex02">
+
+任意有限测度表达直接用基点差分得到一个有限成本表示，故运输型下确界有限。对任意单位 Lipschitz 函数，
+
+$$
+\left|\sum_i t_i(f(u_i)-f(v_i))\right|
+\le\sum_i|t_i|d(u_i,v_i).
+$$
+
+取测试函数上确界及运输下确界得 $\|\gamma\|_{\mathcal F}\le\|\gamma\|_{\rm AE}$。因此正定性来自已构造的自由范数；标量倍数的范数齐次性由缩放分解及反向缩放得到，三角不等式来自连接两个任意精度的近最优分解。
+
+固定非零分子 $\gamma$，在其一维张成上定义 $\Phi(t\gamma)=t\|\gamma\|_{\rm AE}$，关于运输范数的范数为1。实 Hahn–Banach 将其延拓到全部有限分子空间。置 $f(x)=\Phi(\delta_x)$，则 $f(o)=0$ 且
+
+$$
+|f(x)-f(y)|\le\|\delta_x-\delta_y\|_{\rm AE}\le d(x,y),
+$$
+
+最后一步来自单边分解。故 $f$ 是单位 Lipschitz 球内的测试函数，并有 $\gamma(f)=\Phi(\gamma)=\|\gamma\|_{\rm AE}$。这给出了范数相等的另一方向和达到上确界的测试函数。
+
+</div>
+
+<div data-mb-solution="ch127-ex03-answer" data-mb-for="ch127-ex03">
+
+设流量边 $u\to v$ 对应系数 $t\ge0$ 的分子 $t(\delta_u-\delta_v)$，顶点净流出就是分子系数。加入超源到所有正质量点的边及所有负质量点到超汇的边，流量分别取正质量和负质量绝对值，使每个普通顶点流入等于流出。若图内有正流回路，则对回路每条边同时减去其中最小流量。每个普通点的流入流出同时减少相同值，平衡保持，至少一条正流边被删去；成本因边长度非负而不增加。有限消环后图无正流有向回路。
+
+从任一超源正流出边出发，进入普通点后因为流守恒总能经正流出边继续；没有回路且图有限，所以必到超汇。减去整条路径上的最小流量 $\eta>0$ 后至少一条正流边消失，重复直到源流量为零。若此时仍有正流普通边，则有限无环正流图内有起点不接收正流入，却有正流出，违反平衡，所以流量完全耗尽。每条记下路径以原正质量点开始、负质量点结束，用相同量 $\eta$ 的直接运输替换，三角不等式保证其成本不超过路径成本。路径总量用尽超源、超汇边，故行和列和恰为规定质量。每一步删除一条有限集合中的正流边，故有限终止。
+
+</div>
+
+<div data-mb-solution="ch127-ex04-answer" data-mb-for="ch127-ex04">
+
+正质量为点1处2、点4处1；负质量为点0处1、点3处2。给出运输计划：点1向点0运1，向点3运1，点4向点3运1。距离成本为 $1+2+1=4$，满足所有边际。
+
+取测试函数 $f(0)=0,f(1)=1,f(3)=-1,f(4)=0$。相邻点值的差绝对值分别为1、2、1，恰等于相邻点的距离；沿实轴相邻点串联即可知所有点对均满足单位 Lipschitz 条件。因此
+
+$$
+\gamma(f)=2f(1)+f(4)-f(0)-2f(3)=4.
+$$
+
+上界计划和下界测试数值相等，故最优值亦即自由范数为4。
+
+</div>
+
+<div data-mb-solution="ch127-ex05-answer" data-mb-for="ch127-ex05">
+
+对 $A\subset M$ 含基点，任意单位 Lipschitz 函数在 $M$ 上限制至 $A$ 不增范数，反向由习题1的公式给同范数延拓。因此任意由 $A$ 点评价组成的有限分子的自由范数在 $A,M$ 两空间完全相同。有限分子上的自然映射线性等距，延拓到完备自由空间后仍为等距嵌入。
+
+本题净分子 $\mu-\nu=(\delta_0-\delta_5)/2$，共同的点2质量相消。正点0、负点5的唯一净直接计划为 $1/2$ 质量跨越距离5，故 $W_1(\mu,\nu)=5/2$。自由范数由 $\|\delta_0-\delta_5\|=5$ 的等距嵌入性质同样得 $5/2$。原概率耦合可让点2的共同质量零成本配对，其余按净计划搬运。
+
+</div>
+
+## 第一百二十八章
+
+<div data-mb-solution="ch128-ex01-answer" data-mb-for="ch128-ex01">
+
+令 $s_e$ 为去掉边 $e$ 后远离根的分支的系数之和。对非根顶点 $x$，进向边相应的 $s_e$ 计入该点及其全部后代，各出向边的 $s_e$ 分别覆盖后代的互不相交分支，故净入贡献减出贡献正是 $c_x$。根上的对应关系由总质量为零得到，所以 $\gamma=\sum_es_e(\delta_{q_e}-\delta_{p_e})$，分子范数给上界 $\sum_e\ell_e|s_e|$。
+
+取 $f(o)=0$，每条边增量 $\operatorname{sgn}(s_e)\ell_e$。由于根路径唯一此赋值定义良好，并且任意两个点之间函数差沿唯一路径的绝对值不超过相应路径长度，所以 $f$ 为1-Lipschitz。代入分解可得 $\gamma(f)=\sum_e\ell_e|s_e|$，达到上界。线性变换 $\gamma\mapsto(\ell_es_e)_e$ 由此等距。对每条边的分子 $\delta_{q_e}-\delta_{p_e}$，只有删除自身边才分离这两个相邻顶点，其自身切割系数1，其余皆0，故变换像为对应坐标向量的 $\ell_e$ 倍。每条 $\ell_e>0$，因此所有坐标向量都能获得，满射成立。
+
+</div>
+
+<div data-mb-solution="ch128-ex02-answer" data-mb-for="ch128-ex02">
+
+给定根方向，$o-a$ 的远根分支质量为 $2-1=1$，$a-b$ 的远根分支质量为2，$a-c$ 的为 $-1$。因此切割公式给范数
+
+$$
+2|1|+1|2|+3|-1|=7.
+$$
+
+直接计划只有正质量点 $b$，从 $b$ 向 $c$ 运1、向 $o$ 运1。其距离成本是 $d(b,c)+d(b,o)=(1+3)+(1+2)=7$，达到范数。取 $f(o)=0$，则按照对应边符号，$f(a)=2,f(b)=3,f(c)=2-3=-1$。每条边的绝对差不超过边长，故为1-Lipschitz，并有
+
+$$
+2f(b)-f(c)-f(o)=6+1-0=7.
+$$
+
+验证了对偶达到性。
+
+</div>
+
+<div data-mb-solution="ch128-ex03-answer" data-mb-for="ch128-ex03">
+
+对任意 $v\in[o,x)$，取稠密序列中的 $x_n$ 使 $d(x,x_n)<d(v,x)$。两根弧分叉点 $c$ 由实树路径公式满足 $d(x,c)\le d(x,x_n)$，于是 $c$ 在 $v$ 之后（更靠近 $x$），故 $v\in[o,c]\subset[o,x_n]$。所以除可能的终点 $x$ 外，根弧都包含于 $T_\infty$。
+
+添加弧 $A_n=(b_n,x_n]$ 不交，且其与任何根弧的交集在该添加弧参数下是一段区间（可能为空）。在根弧自身的等距参数下，同一非退化子弧的两个长度参数只差平移或反向，Lebesgue 长度相同，对 Borel 子集也保持长度。把根弧自身以这些交集分割，除了根和可能的终点外不缺失任何点，而单点长度为零。可数可加性于是保证
+
+$$
+\lambda(E\cap[o,x]\cap T_\infty)
+=\text{弧长测度}(E\cap[o,x])
+$$
+
+对根弧的 Borel 子集成立。这同时说明 $\lambda([o,x]\cap T_\infty)=d(o,x)$，以及任意根弧的非共同部分都有正确的长度。
+
+</div>
+
+<div data-mb-solution="ch128-ex04-answer" data-mb-for="ch128-ex04">
+
+映射 $x\mapsto h_x=\mathbf1_{[o,x]\cap T_\infty}$ 保持距离，因为两个指标函数差的 $L^1$ 范数恰等于对称差长度 $d(x,y)$。自由空间泛性质给线性化 $H$，范数不超过1。对任意有限分子 $\gamma=\sum_i c_i\delta_{y_i}$，将所有根弧并成有限实树，以所有端点和分叉点作顶点。通过第127章子空间等距性，其有限顶点度量自由范数即原空间自由范数。按习题1，范数等于各边长度乘切割质量绝对值之和。$H\gamma=\sum_i c_i h_{y_i}$ 在每条边内部为对应切割质量常数；所有边互不重叠除了零测度端点，故其 $L^1$ 范数恰相同。这给有限分子的等距性，完备延拓给全空间等距性且像闭。
+
+任意添加弧 $A_n$ 内的有向子区间 $(v,w]$，其中 $w$ 比 $v$ 更远离根，指标函数在 $L^1$ 中等于 $h_w-h_v$，自然属于 $H$ 的像。每条弧上阶梯函数稠密；全部弧不交且可数，所以先限制到有限多弧（$L^1$ 绝对积分尾趋零），再分别以阶梯函数逼近，可得到全 $L^1$ 的稠密子空间。闭像包含它，因此 H 满射。
+
+</div>
+
+<div data-mb-solution="ch128-ex05-answer" data-mb-for="ch128-ex05">
+
+以 $c$ 为基点的分子 $s\delta_a+t\delta_b$ 等价于整棵树原根为基点的零质量组合
+
+$$
+\gamma=s\delta_a+t\delta_b-(s+t)\delta_c.
+$$
+
+这是保持基点差分的自然嵌入。星形树的三条切割边分别只含一个叶子，长度均为1，所以范数是 $|s|+|t|+|s+t|$。在整棵树的长度模型中，它对应三个分支上分别为常数 $s,t,-s-t$ 的函数。所有这样的向量构成二维实空间（第一和第二常数可自由确定，第三被总质量约束确定）。而整棵树自由空间为三个 $L^1(0,1)$ 的 $\ell^1$ 直和，允许每条分支上的任意可积函数，显然大得多。因此子度量空间的等距嵌入不应理解为整个自由空间的满射。
+
+</div>
+
+## 第一百二十九章
+
+<div data-mb-solution="ch129-ex01-answer" data-mb-for="ch129-ex01">
+
+有限集合是紧集，因此紧集定义推出有限集合性质。反过来，若 $K$ 紧，任选一个有限 $\delta$-网 $F\subset K$，对其使用有限集合性质得到 $\|S\|\le\Lambda$，且在网点误差不超过 $\eta/2$。任意 $x\in K$ 选 $y\in F$ 距离不超过 $\delta$，则
+
+$$
+\|Sx-x\|\le\|S(x-y)\|+\|Sy-y\|+\|y-x\|
+\le(\Lambda+1)\delta+\eta/2.
+$$
+
+选择 $\delta$ 足够小即可统一小于 $\eta$。类似地，若算子族范数不超过 $\Lambda$ 且在稠密集合逐点趋恒等，则任意 $x$ 先固定一个稠密近邻 $y$，差异上界为 $(\Lambda+1)\|x-y\|$ 加上 $y$ 的误差。让误差及近邻距离依次变小即可推得逐点收敛；对紧集取有限近邻网并同时保障有限点的收敛，得到紧集一致收敛。统一范数界正用于将近邻误差控制为统一常数乘距，否则该论证不能成立。
+
+</div>
+
+<div data-mb-solution="ch129-ex02-answer" data-mb-for="ch129-ex02">
+
+设有限集合 $A$ 上有任意精度的保基点映射 $u$，其 Lipschitz 常数不超 $\Lambda$ 且像张成有限维子空间。第126章的线性化给 $\widehat u$，范数不超 $\Lambda$，由于像包含在指定有限维子空间，稠密点评价张成的连续延拓仍落在此闭子空间，所以是有限秩算子。给有限多分子 $\gamma_l=\sum_i t_{li}\delta_{x_{li}}$，取其所需点的有限并。若 $u$ 在每点评价的误差不超 $\kappa$，则
+
+$$
+\|\widehat u\gamma_l-\gamma_l\|\le\kappa\sum_i|t_{li}|.
+$$
+
+取足够小 $\kappa$ 可同时逼近所有分子。利用稠密性和统一范数界推广到任意有限集，即得 BAP。反向，有限秩算子 $S$ 给 $u(x)=S\delta_x$，范数界传递为 Lipschitz 界，自由点集的逼近就是 $\delta_x$ 的逼近。
+
+线性化是对点评价值作线性组合，因此只需该像的线性张成有限维，完全不必只有有限个不同值。若要求连续映射在连通的 $M$ 上只有有限值，则它只能为常值，因为连通集的连续像连通，而有限度量空间的连通子集只能是单点。这显然不能普遍逼近多个相隔较远的点评价。
+
+</div>
+
+<div data-mb-solution="ch129-ex03-answer" data-mb-for="ch129-ex03">
+
+紧性给有限个半径小于 $\epsilon/2$ 的球覆盖 $M$，每球中两点距离小于 $\epsilon$，所以每个 $\epsilon$-分离点集的基数不超过这些球的数目。逐个添加与已有点均相隔至少 $\epsilon$ 的点，最多有限次就无法再添加，得到极大分离网。若某点与全部网点的距离都不小于 $\epsilon$ 且未包含于网内，就可以再加入，矛盾，所以网覆盖成立。
+
+从半径 $3\epsilon$ 的闭球开始，按倍增条件连续细分三次，得到至多 $D^3$ 个半径 $3\epsilon/8$ 的闭球。每个小球直径至多 $3\epsilon/4<\epsilon$，故至多包含一个 $\epsilon$-分离网点。因此原大球内最多有 $D^3$ 个网点，此界与网的全局规模无关。
+
+</div>
+
+<div data-mb-solution="ch129-ex04-answer" data-mb-for="ch129-ex04">
+
+若 $d(x,y)<\epsilon$，令 $J$ 为在 $x$ 或 $y$ 处帽形权重非零的索引集合，则所有网点落在 $B(x,3\epsilon)$ 内，故 $|J|\le D^3=M_0$。每个帽形权重是1-Lipschitz，故
+
+$$
+\sum_i|w_i(x)-w_i(y)|\le M_0d(x,y),\qquad
+|W(x)-W(y)|\le M_0d(x,y).
+$$
+
+将 $\alpha_i(x)-\alpha_i(y)$ 拆为 $(w_i(x)-w_i(y))/W(x)+w_i(y)(1/W(x)-1/W(y))$，绝对值求和并用 $\sum_iw_i(y)=W(y)$，得到 $\sum_i|\alpha_i(x)-\alpha_i(y)|\le2M_0d(x,y)/\epsilon$。
+
+两处 $\alpha$ 的和相同，故其差的总系数为零；用 $\delta_{x_i}-\delta_x$ 代替 $\delta_{x_i}$ 不改变组合，却让所有相关向量范数被局部距离 $3\epsilon$ 控制，而非到基点的全局距离。因此
+
+$$
+\|u_0(x)-u_0(y)\|\le 3\epsilon\cdot 2M_0 d(x,y)/\epsilon=6M_0d(x,y).
+$$
+
+当 $d(x,y)\ge\epsilon$ 时，统一值近似 $\|u_0(x)-\delta_x\|\le2\epsilon$ 给 $d(x,y)+4\epsilon\le5d(x,y)$，所以 Lipschitz 常数不超过 $\max(5,6D^3)$。减去 $u_0(o)$ 不改常数，且对 $\delta_x$ 的误差至多 $4\epsilon$。因此满足自由空间逼近判据。
+
+</div>
+
+<div data-mb-solution="ch129-ex05-answer" data-mb-for="ch129-ex05">
+
+由泛性质，保基点映射 $r$ 给线性化 $\widehat r:\mathcal F(M)\to\mathcal F(A)$，范数不超过 $L$。子度量空间由 McShane 延拓定理给等距嵌入 $J:\mathcal F(A)\to\mathcal F(M)$。对每个 $a\in A$，$\widehat rJ\delta_a=\delta_{r(a)}=\delta_a$，由稠密性知 $\widehat rJ=I$，故 $J\widehat r$ 为像空间上的投影。
+
+若原空间有 $\Lambda$-BAP，给定 $\mathcal F(A)$ 的有限集合 $F$，可取范数不超过 $\Lambda$ 的有限秩近似 $S$ 在 $JF$ 上任意精度逼近恒等。组合 $T=\widehat r S J$ 的范数不超过 $\Lambda L$，有限秩且在 $F$ 上误差不超过原误差乘 $L$。由有限集判据得 $\Lambda L$-BAP。当 $L=1,\Lambda=1$ 时，该空间具有 MAP。
+
+</div>
+
+## 第一百三十章
+
+<div data-mb-solution="ch130-ex01-answer" data-mb-for="ch130-ex01">
+
+由定义，$\chi(r)$ 对 $r>0$ 是 $\chi(r)=\max(0,\min(1,1-\epsilon\log(r/R)))$，在对数变量中的截断操作是 $1$-Lipschitz。因此对 $0<r\le s$，$\chi(r)\ge\chi(s)$ 且 $\chi(r)-\chi(s)\le\epsilon\log(s/r)$。当 $r=\|x\|\le s=\|y\|$ 且 $r>0$，用自由空间等距性质，
+
+$$
+\begin{aligned}
+\|\chi(r)\delta_x-\chi(s)\delta_y\|
+&\le\chi(s)\|\delta_x-\delta_y\|+
+|\chi(r)-\chi(s)|\|\delta_x\|\\
+&\le\|x-y\|+\epsilon r\log(s/r)\\
+&\le\|x-y\|+\epsilon(s-r)
+\le(1+\epsilon)\|x-y\|.
+\end{aligned}
+$$
+
+若 $r=0$，则 $x=0$，$\delta_x=0$，所求差至多 $\|\delta_y\|=\|x-y\|$。若 $s<r$ 交换两点即可。由于 $\chi=0$ 当半径至少 $Re^{1/\epsilon}$，映射支撑在有限维的紧闭球中，并在半径 $R$ 球内原样保留 $\delta_x$。
+
+</div>
+
+<div data-mb-solution="ch130-ex02-answer" data-mb-for="ch130-ex02">
+
+取非负光滑核 $\rho$ 积分为1，且支撑于半径 $\delta$ 球。对于有界连续 $h$，卷积是有定义的 Bochner 积分，由范数积分不等式，
+
+$$
+\|H(x)-h(x)\|\le \int\|h(x-u)-h(x)\|\rho(u)du
+\le \operatorname{Lip}(h)\delta,
+$$
+
+且对 $x,y$，将两点卷积中同样的 $u$ 配对，得到 $\|H(x)-H(y)\|\le\operatorname{Lip}(h)\|x-y\|$。因此平滑不会增加 Lipschitz 常数。
+
+因为紧支撑 $h$ 的像紧，取有限值 Borel 函数 $h_\eta$ 使 $\|h_\eta-h\|_\infty\le\eta$，其像张成有限维。定义 $H_\eta=h_\eta*\rho$，其值仍在该子空间中。令 $b=h_\eta-h$，则差映射的增量范数为
+
+$$
+\left\|\int b(v)[\rho(x-v)-\rho(y-v)]dv\right\|
+\le\eta\int|\rho(x-v)-\rho(y-v)|dv.
+$$
+
+用 $\rho(x-v)-\rho(y-v)=\int_0^1D\rho(y-v+t(x-y))(x-y)dt$，交换标量非负积分并平移变量，得到上界 $\eta\|x-y\|\int\|D\rho(w)\|_{E^*}dw=\eta C_\rho\|x-y\|$。故在已固定核之后，用任意小 $\eta$ 便能控制 Lipschitz 常数的损失，而不是仅仅控制值差。
+
+</div>
+
+<div data-mb-solution="ch130-ex03-answer" data-mb-for="ch130-ex03">
+
+给定待逼近有限点集 $F$，选择 $R$ 覆盖它。按前两题先造 $h$，再造 $H_\eta$，满足 $\operatorname{Lip}(H_\eta)\le1+\epsilon+\eta C_\rho$ 和 $\|H_\eta-h\|_\infty\le(1+\epsilon)\delta+\eta$，后者来自两次值近似。取 $\eta C_\rho\le\epsilon$，中心化并缩放为
+
+$$
+u(x)=(H_\eta(x)-H_\eta(0))/(1+2\epsilon).
+$$
+
+它保基点且 Lipschitz 常数不超过1。对 $x\in F$，$h(x)=\delta_x$，$\|\delta_x\|\le R$，而 $h(0)=0$，所以
+
+$$
+\|u(x)-\delta_x\|
+\le 2(1+\epsilon)\delta+2\eta+2\epsilon R.
+$$
+
+依次选取 $\epsilon,\delta,\eta$ 足够小即可得到任意精度；有限值近似的平滑后像张成有限维，中心化和比例缩放保持此性质。由第129章度量判据，$u$ 的线性化有限秩且范数不超1，并可推广到任意紧集的恒等逼近。因此 $\mathcal F(E)$ 有 MAP。
+
+</div>
+
+<div data-mb-solution="ch130-ex04-answer" data-mb-for="ch130-ex04">
+
+给定有限点集 $F\subset X$，选 $\|T\|\le\Lambda$ 的有限秩算子使 $\|Tx-x\|\le\eta$ 在 $F$ 上成立。设 $E=T(X)$，由线性化泛性质得 $\widehat T:\mathcal F(X)\to\mathcal F(E)$，$\|\widehat T\|\le\Lambda$。前题知 $\mathcal F(E)$ 有 MAP，故存在范数不超过1的有限秩算子 $S_E$，使 $\|S_E\delta_{Tx}-\delta_{Tx}\|\le\eta$ 对 $x\in F$。取自然等距嵌入 $J:\mathcal F(E)\to\mathcal F(X)$，组合 $S=JS_E\widehat T$ 为有限秩且 $\|S\|\le\Lambda$。对 $x\in F$，
+
+$$
+\|S\delta_x-\delta_x\|
+\le\|S_E\delta_{Tx}-\delta_{Tx}\|+\|\delta_{Tx}-\delta_x\|
+\le2\eta.
+$$
+
+于是自由空间有 $\Lambda$-BAP。这个证明对每个有限点评价集合局部进行，不需要 $X$ 可分。若只用 $\widehat T$ 而无 $S_E$，可能仍无限秩；例如 $T=I$ 在一维实线是有限秩，但自由空间线性化是 $\mathcal F(\mathbb R)\simeq L^1(\mathbb R)$ 的恒等算子，显然无限秩。
+
+</div>
+
+<div data-mb-solution="ch130-ex05-answer" data-mb-for="ch130-ex05">
+
+设可分实 Banach 空间 $X$ 的自由空间具有 $\Lambda$-BAP。由第126章得到 $\beta_X:\mathcal F(X)\to X$ 和 $J_X:X\to\mathcal F(X)$，均范数一，且 $\beta_XJ_X=I_X$。给定有限集合 $F\subset X$，选择自由空间的有限秩算子 $S$，范数不超过 $\Lambda$，使 $\|SJ_Xx-J_Xx\|\le\eta$ 对 $x\in F$ 成立。则 $T=\beta_X S J_X$ 为 $X$ 上有限秩算子，范数不超过 $\Lambda$，且
+
+$$
+\|Tx-x\|=\|\beta_X(SJ_Xx-J_Xx)\|\le\eta.
+$$
+
+故 $X$ 本身具有 $\Lambda$-BAP。与前题结合得等价性，取 $\Lambda=1$ 便得到 MAP 等价。可分条件用于第126章的等距线性重心截面 $J_X$ 的存在（其构造依赖可分 Lipschitz 提升线性化）。若未验证非可分空间也拥有相应的截面，就不能仅由这个组合论证推出非可分情形的反向结论。
+
+</div>
+
+## 第一百三十一章
+
+<div data-mb-solution="ch131-ex01-answer" data-mb-for="ch131-ex01">
+
+K 的齐次性由分解同时缩放得到；次可加由各取近似最小分解再相加、并让误差趋零得到。若 $K(t,x)=0$，存在分解 $x_0+x_1=x$，两端范数均趋零，由公共 Hausdorff 空间的连续嵌入推出 $x=0$。固定分解的代价 $\|x_0\|+t\|x_1\|$ 为单调仿射函数，对它们取下确界仍单调；且对 $0<a<1$，每条仿射函数在 $(1-a)t+as$ 的值至少为 $(1-a)K(t,x)+aK(s,x)$，再取下确界说明凹性。若端点算子范数分别不超过 $M_i>0$，则对于任意分解 $K(t,Tx)\le M_0(\|x_0\|+(tM_1/M_0)\|x_1\|)$，故 $K(t,Tx)\le M_0K(tM_1/M_0,x)$。换元 $s=tM_1/M_0$ 后 $dt/t=ds/s$、$t^{-\theta}=(M_1/M_0)^\theta s^{-\theta}$，直接给插值因子 $M_0^{1-\theta}M_1^\theta$；上确界情形同理。
+
+</div>
+<div data-mb-solution="ch131-ex02-answer" data-mb-for="ch131-ex02">
+
+$d_f(a)$ 非增且从右侧连续，因为当 $a_n\downarrow a$ 时 $1_{\{|f|>a_n\}}\uparrow1_{\{|f|>a\}}$。若 $s\ge d_f(a)$，定义中阈值 $a$ 可行，故 $f^*(s)\le a$；若 $s<d_f(a)$，右连续性保证存在 $\epsilon>0$ 使 $d_f(a+\epsilon)>s$，整个 $[0,a+\epsilon]$ 中阈值不可行，故 $f^*(s)>a$。所以 $\{s:f^*(s)>a\}=(0,d_f(a))$（允许无穷长度）。对 $u\ge0$，$u^p=\int_0^\infty p a^{p-1}1_{\{u>a\}}da$，对原函数与重排分别积分并用 Tonelli 得二者的相同 $p$ 次积分 $p\int_0^\infty a^{p-1}d_f(a)da$，无须预先假定有限。
+
+</div>
+<div data-mb-solution="ch131-ex03-answer" data-mb-for="ch131-ex03">
+
+若 $f=g+h$、$a=\|h\|_\infty$，则 $(|f|-a)_+\le|g|$，因此分解代价至少为 $J_t(a)=ta+\int_a^\infty d_f(u)du$。反向对有限 $J_t(a)$ 取 $h=\operatorname{sgn}(f)\min(|f|,a)$、$g=f-h$，则代价至多 $J_t(a)$，故 $K=\inf_aJ_t(a)$。任意 $a$ 有 $J_t(a)\ge\int_0^\infty\min(t,d_f(u))du$。因为 $d_f(u)$ 非增，取 $a=f^*(t)$ 时在 $u<a$ 的部分 $d_f(u)>t$、在 $u>a$ 的部分 $d_f(u)\le t$，故达到下界。这里 $a$ 有限，因为 $f\in L^1+L^\infty$ 的大阈值测度趋零。Tonelli 与重排分布性质给 $\int_0^\infty\min(t,d_f(u))du=\int_0^t f^*(s)ds$。阈值截断可在原子上直接减去固定振幅，不需切分原子或挑出任意指定测度的子集。
+
+</div>
+<div data-mb-solution="ch131-ex04-answer" data-mb-for="ch131-ex04">
+
+令 $\theta=1-1/p$，则 $t^{-\theta}K(t,f)=t^{1/p}f^{**}(t)$。因 $f^*$ 非增，$f^*\le f^{**}$ 给下界。又
+$$
+t^{1/p}f^{**}(t)=\int_0^1 v^{-1/p}(tv)^{1/p}f^*(tv)\,dv.
+$$
+以 $dt/t$ 测度取 $L^q$ 范数，Minkowski、变量替换 $s=tv$ 和 $\int_0^1v^{-1/p}dv=p/(p-1)$ 给上界 $(p/(p-1))L_{p,q}$。若 $q=\infty$，直接对各 $t$ 估计积分内的上确界。若 $L_{p,q}$ 有限，对任意 $s>0$，用 $t\in[s/2,s]$ 上 $f^*(t)\ge f^*(s)$ 可得 $L_{p,q}^q\ge (\log2)(s/2)^{q/p}(f^*(s))^q$，$q=\infty$ 直接由定义。因此 $f^*(s)\le C s^{-1/p}$，$\int_0^1f^*$ 有限。取 $a=f^*(1)$，分布性质表明 $\int_a^\infty d_f(u)du\le\int_0^1 f^*(s)ds<\infty$，据阈值截断构造得 $f\in L^1+L^\infty$。
+
+</div>
+<div data-mb-solution="ch131-ex05-answer" data-mb-for="ch131-ex05">
+
+$f=A1_E$ 的重排等于 $A1_{(0,m)}$，故 $K(t,f)=A\min(t,m)$。对于 $q<\infty$，
+$$
+\|f\|_{\theta,q;K}^q=A^q\int_0^m t^{q(1-\theta)-1}dt+A^qm^q\int_m^\infty t^{-q\theta-1}dt
+=A^qm^{q(1-\theta)}\left(\frac1{q(1-\theta)}+\frac1{q\theta}\right).
+$$
+而 $q=\infty$ 时函数在 $t=m$ 前递增、其后递减，最大为 $Am^{1-\theta}$。对 $(0,1)$ 上 $f=x^{-1/p}$，非增重排即 $f^*(t)=t^{-1/p}$ 当 $0<t<1$，之后为零，因此 $\sup t^{1/p}f^*=1$。但 $\int_0^1 f^p=\int_0^1dx/x=+\infty$，故弱 $L^p$ 并不意味着强 $L^p$。
+
+</div>
+
+## 第一百三十二章
+
+<div data-mb-solution="ch132-ex01-answer" data-mb-for="ch132-ex01">
+
+令 $a,u>0$，大振幅部分 $f^u$ 的 $p_0$ 次积分至多 $(au)^{p_0-p}\int|f|^p$，因为 $p_0-p<0$；小振幅部分 $f_u$ 的 $p_1$ 次积分至多 $(au)^{p_1-p}\int|f|^p$，因为 $p_1-p>0$。故两部分属于端点空间。由次线性，若 $|Tf|>2u$，则至少有 $|Tf^u|>u$ 或 $|Tf_u|>u$（除零测例外）；施加两端弱型界并取集合测度和，得到
+$$
+d_{Tf}(2u)\le M_0^{p_0}u^{-p_0}\int_{|f|>au}|f|^{p_0}+M_1^{p_1}u^{-p_1}\int_{|f|\le au}|f|^{p_1}.
+$$
+
+</div>
+<div data-mb-solution="ch132-ex02-answer" data-mb-for="ch132-ex02">
+
+将上一题乘 $p2^p u^{p-1}$ 并从零至无穷积分，左侧等于 $\|Tf\|_p^p$。右侧非负可 Tonelli。对 $b=|f(x)|>0$，大振幅部分内积分为 $\int_0^{b/a}u^{p-p_0-1}du=(b/a)^{p-p_0}/(p-p_0)$，小振幅部分为 $\int_{b/a}^\infty u^{p-p_1-1}du=(b/a)^{p-p_1}/(p_1-p)$；原始被积项在 $b=0$ 时为零。乘相应 $b^{p_i}$ 后均留下 $b^p$，所以
+$$
+\|Tf\|_p^p\le p2^p\left[\frac{M_0^{p_0}a^{p_0-p}}{p-p_0}+\frac{M_1^{p_1}a^{p_1-p}}{p_1-p}\right]\|f\|_p^p.
+$$
+选 $a^{p_1-p_0}=M_0^{p_0}/M_1^{p_1}$，分子相同，等于 $M_0^{p_0(p_1-p)/(p_1-p_0)}M_1^{p_1(p-p_0)/(p_1-p_0)}$。由共轭倒数式定义的插值参数，两个幂指数分别为 $p(1-\theta),p\theta$，取 $p$ 次方根得所需系数。
+
+</div>
+<div data-mb-solution="ch132-ex03-answer" data-mb-for="ch132-ex03">
+
+取 $f_u=f1_{\{|f|\le u/M_\infty\}}$，则 $\|Tf_u\|_\infty\le M_\infty\|f_u\|_\infty\le u$，所以 $d_{Tf}(2u)\le M_0^{p_0}u^{-p_0}\int_{|f|>u/M_\infty}|f|^{p_0}$。乘层蛋糕因子并交换积分，
+$$
+\|Tf\|_p^p\le p2^pM_0^{p_0}\int |f|^{p_0}\frac{(M_\infty |f|)^{p-p_0}}{p-p_0}\,d\mu
+=2^p\frac p{p-p_0}M_0^{p_0}M_\infty^{p-p_0}\|f\|_p^p.
+$$
+取根即结论。阈值选择含 $M_\infty^{-1}$，正是为了使小振幅块的输出不超过同一输出阈值 $u$，才能彻底去掉该块的任何弱尾估计。
+
+</div>
+<div data-mb-solution="ch132-ex04-answer" data-mb-for="ch132-ex04">
+
+给每个 $x\in E_\lambda$ 选平均值大于 $\lambda$ 的开中心区间，覆盖任意紧集 $K\subset E_\lambda$，取有限子覆盖。按长度从大到小每次保留最长的剩余区间，并删除所有相交者。保留的不交；若长度为 $\ell$ 的删除区间与长度 $L\ge\ell$ 的保留区间相交，则两中心距小于 $(L+\ell)/2$，其任一点距保留区间中心不超过 $L/2+\ell\le3L/2$，故整个删除区间在三倍扩张中。于是 $|K|\le3\sum |I|\le3\lambda^{-1}\sum\int_I|f|\le3\lambda^{-1}\|f\|_1$。内正则性给 $d_{Mf}(\lambda)\le3\|f\|_1/\lambda$。由于 $\|Mf\|_\infty\le\|f\|_\infty$ 且算子次线性，代入前题 $p_0=1,M_0=3,M_\infty=1$ 得 $\|Mf\|_p\le2(3p/(p-1))^{1/p}\|f\|_p$，$p>1$。
+
+</div>
+<div data-mb-solution="ch132-ex05-answer" data-mb-for="ch132-ex05">
+
+取 $f=1_{[0,1]}$，对 $x>1$ 选半径 $r=x$，区间 $(0,2x)$ 覆盖原支撑（差端点不影响积分），故 $Mf(x)\ge1/(2x)$，从而 $\int_1^\infty Mf=\infty$，而 $\|f\|_1=1$。这表明弱 $(1,1)$ 端点不能升级成强 $(1,1)$。在 132.2 的推导中，当 $p=p_0$ 时，低端振幅项的积分成为 $\int_0^{b/a}u^{-1}du$ 并发散；当 $p=p_1$ 时，高端对应积分成为 $\int_{b/a}^\infty u^{-1}du$ 同样发散。故插值定理只推导严格中间指数的强型界，没有说明两个端点一定强型。
+
+</div>
+
+## 第一百三十三章
+
+<div data-mb-solution="ch133-ex01-answer" data-mb-for="ch133-ex01">
+
+给 $f\in L^p$，先取光滑紧支撑 $g$ 满足 $\|f-g\|_p<\epsilon$。$g$ 一致连续且小位移支撑落在某固定紧集内，因此 $\|\tau_hg-g\|_p\to0$。由 $\|\tau_hf-f\|_p\le2\|f-g\|_p+\|\tau_hg-g\|_p$，先令 $h\to0$ 再令 $\epsilon\to0$，即得平移连续。单个 $L^p$ 函数尾积分趋零由 $|f|^p$ 可积。若集合相对紧，对每个 $\epsilon>0$ 取有限 $\epsilon$ 网 $g_i$。任意 $f$ 有一个 $g_i$ 使得
+$$
+\|1_{\{|x|_\infty>R\}}f\|_p\le\epsilon+\|1_{\{|x|_\infty>R\}}g_i\|_p,\quad
+\|\tau_hf-f\|_p\le2\epsilon+\|\tau_hg_i-g_i\|_p .
+$$
+有限中心的两个量可统一趋零，故集合上的两个上确界也趋零。
+
+</div>
+<div data-mb-solution="ch133-ex02-answer" data-mb-for="ch133-ex02">
+
+每个网格单元 $Q$ 的均值 $\bar f_Q$ 满足 $|\bar f_Q|^p\le|Q|^{-1}\int_Q|f|^p$，乘 $|Q|$ 并求和，得 $\|P_\ell f\|_p\le\|f\|_p$。另外
+$$
+\int_Q|f(x)-\bar f_Q|^pdx\le\ell^{-d}\int_Q\int_Q|f(x)-f(y)|^p\,dy\,dx .
+$$
+求和后换 $h=y-x$；同一网格单元内 $|h|_\infty\le\ell$，舍去其余限制，得 $\ell^{-d}\int_{[-\ell,\ell]^d}\|\tau_h f-f\|_p^pdh$。后者至多为 $2^d\sup_{|h|_\infty\le\ell}\|\tau_h f-f\|_p^p$，取 $p$ 次根即 $2^{d/p}$。
+
+</div>
+<div data-mb-solution="ch133-ex03-answer" data-mb-for="ch133-ex03">
+
+给 $R,\ell>0$，取网格中与 $[-R,R]^d$ 相交的有限单元的并 $E$，定义 $P_{R,\ell}f=1_EP_\ell f$。其秩至多这些单元数且范数不超过一。被删单元都在盒外，逐单元 Jensen 给 $\|1_{E^c}P_\ell f\|_p^p\le\int_{E^c}|f|^p$。三角不等式与上一题给 $\|f-P_{R,\ell}f\|_p\le2^{d/p}\omega(\ell)+A(R)$，对集合一致。若 $\omega,A$ 均消失，可使上界小于任意指定 $\epsilon/2$。同时投影值域有限维，投影函数范数不超过统一界 $B$，故该有界集合有有限 $\epsilon/2$ 网，原集合有有限 $\epsilon$ 网。由 $L^p$ 完备性，原集合相对紧。必要性见第一题，故判据成立。
+
+</div>
+<div data-mb-solution="ch133-ex04-answer" data-mb-for="ch133-ex04">
+
+沿线段积分 $f(x+h)-f(x)=\int_0^1\nabla f(x+th)\cdot h\,dt$。Minkowski 及平移不改变范数，故 $\|\tau_h f-f\|_p\le\int_0^1|h|_2\|\nabla f(\cdot+th)\|_pdt=|h|_2\|\nabla f\|_p$。对于完备化的一阶 Sobolev 类，取光滑逼近在函数及梯度 $L^p$ 同时收敛，左右取极限保留该式。若函数与梯度范数统一有界，有 $B<\infty$ 和 $\omega(\delta)\le\sqrt d\,\delta \sup\|\nabla f\|_p\to0$。若支撑全部在同一盒内，那么 $A(R)=0$ 当 $R$ 超过该盒，故 Kolmogorov–Riesz 判据给相对紧。
+
+</div>
+<div data-mb-solution="ch133-ex05-answer" data-mb-for="ch133-ex05">
+
+取非零紧支撑 $g$，$f_j(x)=g(x-jLe_1)$，$L$ 大于支撑直径。范数恒定，平移差范数与 $g$ 的相同，所以平移模一致趋零。但对任何 $R$ 存在 $j$ 使支撑在盒外，$A(R)=\|g\|_p>0$，故不紧。再取一维 $f_n(x)=1_{(0,1)}(x)e^{2\pi i n x}$，有 $\|f_n\|_p=1$，尾在 $R\ge1$ 时零。令 $h_n=1/(2n)$，在 $x\in(0,1-h_n)$ 上两函数均非零且 $f_n(x+h_n)=-f_n(x)$，所以 $\|\tau_{h_n} f_n-f_n\|_p^p\ge2^p(1-h_n)$。虽然 $h_n\to0$，该下界趋于 $2^p$，一致平移连续性失败。两族分别违背两个额外条件。
+
+</div>
+
+## 第一百三十四章
+
+<div data-mb-solution="ch134-ex01-answer" data-mb-for="ch134-ex01">
+
+对有限正测度 $E_j$，$L^1+L^\infty$ 中的函数在 $E_j$ 上可积，故平均有意义。算子线性，像位于有限个示性函数的张成空间，第二次平均不改变常值，于是为有限秩投影。Jensen 得 $\|Pf\|_p^p=\sum_j\nu(E_j)|\bar f_{E_j}|^p\le\sum_j\int_{E_j}|f|^p\le\|f\|_p^p$；$p=\infty$ 由每个平均模至多 $\|f\|_\infty$。给定有限个 $g_i$，先用有限测度支撑简单函数 $s_i$ 逼近至 $\delta$。对其支撑并内的有限值集共同细分成不交有限测度集合，零测部分可忽略。于是 $Ps_i=s_i$，由压缩性 $\|g_i-Pg_i\|_1\le2\|g_i-s_i\|_1\le2\delta$，同一个 $P$ 适用全体 $g_i$。
+
+</div>
+<div data-mb-solution="ch134-ex02-answer" data-mb-for="ch134-ex02">
+
+紧（相对紧）集合 $\mathcal C$ 对给定 $\epsilon>0$ 有有限 $\epsilon/4$ 网 $g_i$。由第一题可构造同一个 $P$，使所有 $\|g_i-Pg_i\|_1\le\epsilon/2$。对任意 $g$ 到某中心距离小于 $\epsilon/4$，又 $\|I-P\|_{1\to1}\le2$，所以 $\|g-Pg\|_1\le2\|g-g_i\|_1+\|g_i-Pg_i\|_1\le\epsilon$。若 $T$ 在 $L^1$ 紧，取 $\mathcal C=T(B_{L^1})$，便得 $\|(I-P)T\|_{1\to1}\le\epsilon$。$PT$ 有限秩且在该端点有界，故 $T$ 为其算子范数极限。
+
+</div>
+<div data-mb-solution="ch134-ex03-answer" data-mb-for="ch134-ex03">
+
+由第二题，对于任意 $\epsilon>0$，选 $P$ 使 $S=(I-P)T$ 在 $L^1$ 的范数 $\le\epsilon$。第一题同时给 $\|S\|_{\infty\to\infty}\le2M_\infty$，$M_\infty$ 为 $T$ 的强无穷端点范数。令 $\theta=1-1/p$，第131章 K 插值给
+$$
+\|Sf\|_p\le\|Sf\|_{\theta,p;K}\le\epsilon^{1/p}(2M_\infty)^{1-1/p}\|f\|_{\theta,p;K}\le p'\epsilon^{1/p}(2M_\infty)^{1-1/p}\|f\|_p .
+$$
+同样对 $T$ 的端点界使用插值知中间有界，因此 $PT$ 在 $L^p$ 有界有限秩。令 $\epsilon\to0$，便知 $T$ 在中间算子范数上为有限秩算子的极限，故紧。没有需要在 $\infty$ 端点作紧逼近，只要残差在那里统一有界即可。
+
+</div>
+<div data-mb-solution="ch134-ex04-answer" data-mb-for="ch134-ex04">
+
+$Tf=1_B\int_Ak(x-y)f(y)dy$，直接积分给 $L^1$ 范数界 $|B|\|k\|_\infty\|f\|_1$，一致范数界 $|A|\|k\|_\infty\|f\|_\infty$。有限小立方体分割 $B=\bigcup B_j$，选 $x_j\in B_j$，近似 $T_\ell f=\sum1_{B_j}\int_Ak(x_j-y)f(y)dy$ 为有限秩。对于 $x\in B_j$，$|x-x_j|_2\le\sqrt d\,\ell$，核差不超过 $\omega_k(\sqrt d\,\ell)$，故点态残差 $\le1_B\omega_k(\sqrt d\,\ell)\|1_A f\|_1$。其 $L^1$ 算子范数不超过 $|B|\omega_k(\sqrt d\,\ell)\to0$，所以紧；由本章定理得中间亦紧。再用 Hölder $\|1_A f\|_1\le|A|^{1-1/p}\|f\|_p$，得到中间直接误差界 $|B|^{1/p}|A|^{1-1/p}\omega_k(\sqrt d\,\ell)\|f\|_p$。
+
+</div>
+<div data-mb-solution="ch134-ex05-answer" data-mb-for="ch134-ex05">
+
+因核 $k$ 连续非零且紧支撑，可取足够窄的非负单位积分光滑核 $\phi$，使 $g=k*\phi$ 在某点非零（由连续性和近似恒等核）。它仍紧支撑且非零。取相距超过 $g$ 支撑直径的平移向量 $h_n$，$f_n=\phi(\cdot-h_n)$ 的 $L^p$ 范数相同，卷积交换平移给 $Cf_n=g(\cdot-h_n)$。这些输出支撑两两不交，故不同输出距离恒为 $2^{1/p}\|g\|_p>0$，没有 Cauchy 子列。这成立于任意 $1\le p<\infty$，故特别 $L^1$ 端点不紧。虽然 Young 给两端有界性，却不符合紧插值定理要求的 $L^1$ 紧性，因此不矛盾。
+
+</div>
+
+## 第一百三十五章
+
+<div data-mb-solution="ch135-ex01-answer" data-mb-for="ch135-ex01">
+
+若有限半径 $r$ 球覆盖 $A$，每球与 $A$ 的交集直径不超过 $2r$，所以 $\alpha(A)\le2\chi(A)$。若有限直径不超过 $\delta$ 的非空集合覆盖 $A$，从每个选一点即以有限半径 $\delta+\epsilon$ 球覆盖，故 $\chi(A)\le\alpha(A)$。对闭包，有限开球覆盖可改用相同半径闭球覆盖 $\overline A$，再稍增半径改回开球；直径覆盖可逐个取闭包且不增直径。反向由包含关系即得两者均闭包不变。两个集合的有限覆盖合并得并集指标上界为两者最大，反向仍由包含关系。若 $\chi(A)=0$，它恰有任意小半径的有限覆盖，因此全有界；闭包也全有界且在 Banach 空间闭而完备，所以紧。反向紧集具有任意小半径有限覆盖，再由指标比较得两种指标为零的条件都与相对紧等价。
+
+</div>
+<div data-mb-solution="ch135-ex02-answer" data-mb-for="ch135-ex02">
+
+将 $A,C$ 分别有限覆盖，Minkowski 和可用各对覆盖集相加覆盖。球和在半径之和的球内，集合和的直径也不超过直径之和，故两种指标均次可加。对 $\chi$，若 $A$ 被有限半径 $r$ 的球覆盖，任意凸组合可将每个点替成球心，误差仍小于 $r$；所有球心的凸包为紧集，用有限 $\epsilon$ 网覆盖后得凸包 $r+\epsilon$ 覆盖。反向由包含关系即相等。对 $\alpha$，若 $A$ 被有限子集 $A_i$ 直径 $\le\delta$ 覆盖，则 $\operatorname{conv}A_i$ 直径仍 $\le\delta$，因为两个凸组合之差可写为点差的凸组合。任意凸包点可写 $\sum_i\lambda_i v_i$，$v_i\in\operatorname{conv}A_i$，$\lambda$ 为概率单纯形向量。固定 $\lambda$ 时这样的集合直径 $\le\delta$，但 $\lambda$ 可能连续变化。取单纯形有限 $\ell^1$ 的 $\epsilon$ 网，若所有 $v_i$ 范数 $\le R$，近似权重改变点至多 $R\epsilon$。于是有限若干固定权重集合的 $R\epsilon$ 邻域覆盖整个凸包，每个直径 $\le\delta+2R\epsilon$。令 $\epsilon\to0$ 再取 $\delta$ 下确界，得等号；闭包由上一题处理。
+
+</div>
+<div data-mb-solution="ch135-ex03-answer" data-mb-for="ch135-ex03">
+
+所有 $e_n$ 范数一，所以 $\chi(A)\le1$。对任意有限个球心 $z_j\in\ell^2$，$\langle e_n,z_j\rangle\to0$，故 $\|e_n-z_j\|^2=1+\|z_j\|^2-2\operatorname{Re}\langle e_n,z_j\rangle\to1+\|z_j\|^2\ge1$。若半径 $r<1$，最终所有这些距离都大于 $r$，有限球不能覆盖，故 $\chi(A)\ge1$。另一方面不同 $e_n,e_m$ 的距离等于 $\sqrt2$，所以 $A$ 本身直径 $\sqrt2$，$\alpha(A)\le\sqrt2$；任何直径小于 $\sqrt2$ 的集合最多含一个 $e_n$，有限覆盖不可能，故 $\alpha(A)=\sqrt2$。
+
+</div>
+<div data-mb-solution="ch135-ex04-answer" data-mb-for="ch135-ex04">
+
+若 $A$ 有有限 $r$ 球覆盖，取球心的线性张成 $F$ 得 $\sup_{x\in A}\operatorname{dist}(x,F)\le r$，故距离公式右边不大于 $\chi(A)$。反向，若该上确界为 $r$，给每个 $x$ 选 $v_x\in F$ 距离小于 $r+\epsilon$，这些 $v_x$ 因 $A$ 有界而有界。有限维 $F$ 的有界集合全有界，以有限 $\epsilon$ 球覆盖，再加上原距离得 $A$ 有有限 $r+2\epsilon$ 覆盖。取下确界得距离公式。对 $A=TB_X\subset H$，正交投影 $P_F$ 给 $\sup_{x\in A}\operatorname{dist}(x,F)=\|T-P_FT\|$。有限秩 $P_FT$ 为紧算子，所以 $\|T\|_{\rm ess}\le\chi(TB_X)$。对任意紧算子 $K$，$TB_X\subset KB_X+(T-K)B_X$，故 $\chi(TB_X)\le0+\|T-K\|$，取紧算子下确界得到反向等号。
+
+</div>
+<div data-mb-solution="ch135-ex05-answer" data-mb-for="ch135-ex05">
+
+偶数列 $|c_{2j}|\to0$，奇数列 $|c_{2j-1}|=1/2+1/j\to1/2$，所以 $\limsup_n |c_n|=1/2$。将对角算子截断前 $N$ 项到有限秩，误差范数 $\sup_{n>N}|c_n|$，因此本质范数不超过 $1/2$。反向任一紧 $K$ 满足 $\|Ke_n\|\to0$，因为 $e_n$ 弱趋零而紧像的每个范数收敛子列只能有极限零。由 $\|T-K\|\ge\limsup_n(|c_n|-\|Ke_n\|)=1/2$ 得等号。本质范数正故不紧；相应 $\chi(TB_H)=1/2$。
+
+</div>
+
+## 第一百三十六章
+
+<div data-mb-solution="ch136-ex01-answer" data-mb-for="ch136-ex01">
+
+从每个非空 $C_n$ 任取 $x_n$。对任意 $\epsilon>0$，由 $\chi(C_n)\le\beta(C_n)\to0$，某个 $C_N$ 可有限 $\epsilon$ 球覆盖。所有 $x_n$（$n\ge N$）包含在其中，余下有限个可单独覆盖。因此 $\{x_n\}$ 全有界，Banach 空间完备，故有收敛子列 $x_{n_j}\to x$；若空间不完备，该子列只保证 Cauchy，不保证极限在空间里。对任意 $N$，最终 $x_{n_j}\in C_N$，闭性给 $x\in C_N$，所以交集非空。交集闭且指标不超过 $\beta(C_N)$ 对所有 $N$，故指标零、全有界；再由完备性与闭性得紧。若各集合凸，交集显然凸。
+
+</div>
+<div data-mb-solution="ch136-ex02-answer" data-mb-for="ch136-ex02">
+
+令 $C_0=C$，$C_{n+1}=\overline{\operatorname{conv}}T(C_n)$。由于连续映射自映 $C$ 且 $C$ 闭凸，$C_1\subset C_0$；包含关系通过 $T$ 及闭凸包保存，故递推集合嵌套且非空闭凸有界。闭凸包不改指标，由假设反复得 $\beta(C_n)\le q^n\beta(C_0)\to0$。上一题给紧凸非空交集 $D$；若 $x\in D$ 则 $Tx\in T(C_n)\subset C_{n+1}$ 对所有 $n$，所以 $Tx\in D$。Schauder 定理在 $D$ 上给固定点。反例取 $C=[0,1]$、$T$ 恒等，由有限维有界集的两种指标均零，收缩条件对任意 $q<1$ 成立，但所有点都是不动点，因此不保证唯一性。
+
+</div>
+<div data-mb-solution="ch136-ex03-answer" data-mb-for="ch136-ex03">
+
+选 $x_0\in C$，令 $\mathcal D$ 为包含 $x_0$、闭凸且满足 $T(D)\subset D$ 的 $D\subset C$ 的全体。它非空（含 $C$），交集 $D_*$ 包含 $x_0$，仍闭凸不变，是最小成员。令 $D'=\overline{\operatorname{conv}}(\{x_0\}\cup T(D_*))$。因 $D_*$ 闭凸不变，有 $D'\subset D_*$。又 $T(D')\subset T(D_*)\subset D'$，所以 $D'$ 也是成员，从而 $D'=D_*$。取指标，闭凸包和有限并性质给 $\beta(D_*)=\max(0,\beta(T(D_*)))=\beta(T(D_*))$。若这个指标正，凝聚条件与等式矛盾。因此 $\beta(D_*)=0$，$D_*$ 是非空闭且全有界的紧凸不变集，对连续映射在此使用 Schauder，得到不动点。
+
+</div>
+<div data-mb-solution="ch136-ex04-answer" data-mb-for="ch136-ex04">
+
+对任意非空 $A\subset C$，$T(A)\subset P(A)+Q(A)$。Kuratowski 指标的和上界给 $\alpha(T(A))\le\alpha(P(A))+\alpha(Q(A))$。因 $P$ 在 $C$ 上 $q$-Lipschitz，每个直径 $\delta$ 的覆盖子集的像直径 $\le q\delta$，从而 $\alpha(P(A))\le q\alpha(A)$。$Q(C)$ 相对紧，故 $\alpha(Q(A))=0$。因此满足 Darbo 条件。论证只需要 $P,Q$ 在 $C$ 上定义、$T=P+Q$ 连续且 $T(C)\subset C$；不需要 $P(C)\subset C$ 或 $Q(C)\subset C$，因为不变集合构造应用于 $T$。
+
+</div>
+<div data-mb-solution="ch136-ex05-answer" data-mb-for="ch136-ex05">
+
+取 $C=\{u\in C([0,1]):\|u\|_\infty\le1\}$，$P(u)=u/2$，$Q(u)(t)=t/4+\int_0^1(ts/4)\sqrt{|u(s)|}ds$。对 $u\in C$，$\|a\|_\infty=1/2$、$\|h\|_\infty=1/4$、$K_\infty=1/4$、$M_1=1$，所以 $\|Tu\|_\infty\le1/2+1/4+1/4=1$，$T(C)\subset C$。$P$ 的 Lipschitz 常数 $1/2$。$Q(u)$ 都是 $t$ 的一次函数，系数介于 $1/4$ 与 $1/4+(1/4)\int_0^1s\,ds=3/8$，故相对紧（也可用一致有界且共同 Lipschitz 模由 Arzelà–Ascoli）。平方根在紧区间 $[0,1]$ 上一致连续，所以 $Q$ 关于 $u$ 的一致范数连续。上一题给不动点存在，亦即满足方程的连续解；尽管 $\sqrt{|v|}$ 在零处并不 Lipschitz，仍不影响这个证明。
+
+</div>
+
+## 第一百三十七章
+
+<div data-mb-solution="ch137-ex01-answer" data-mb-for="ch137-ex01">
+
+$T$ Lipschitz 连续且 $C$ 闭，所以固定点序列的范数极限仍为固定点。若 $p,q\in F$，$z=(1-\lambda)p+\lambda q$，非扩张性给 $\|Tz-p\|\le\lambda\|p-q\|$、$\|Tz-q\|\le(1-\lambda)\|p-q\|$。平方加权后用恒等式
+$$
+\|Tz-z\|^2+\lambda(1-\lambda)\|p-q\|^2
+=(1-\lambda)\|Tz-p\|^2+\lambda\|Tz-q\|^2
+\le\lambda(1-\lambda)\|p-q\|^2.
+$$
+从而 $z=Tz$，$F$ 凸。若 $F$ 非空，闭凸 Hilbert 投影定理给唯一最近点 $p=P_Fa$，沿任意 $q\in F$ 的线段从 $p$ 单侧求 $\|a-(p+t(q-p))\|^2$ 的导数非负，得到 $\langle a-p,q-p\rangle\le0$。这个角度不等式将在隐式锚定极限中辨认最近不动点。
+
+</div>
+<div data-mb-solution="ch137-ex02-answer" data-mb-for="ch137-ex02">
+
+$x_n\rightharpoonup x$，由闭凸集的弱闭性得 $x\in C$，因此 $Tx$ 有定义；弱收敛列范数有界。记 $\epsilon_n=\|x_n-Tx_n\|\to0$，由非扩张性 $\|x_n-Tx\|\le\epsilon_n+\|Tx_n-Tx\|\le\epsilon_n+\|x_n-x\|$。平方相减后左边为 $\|x-Tx\|^2+2\langle x_n-x,x-Tx\rangle$，右边被 $2\epsilon_n\|x_n-x\|+\epsilon_n^2$ 控制。弱收敛使内积趋零，有界性使右边趋零，故 $\|x-Tx\|^2\le0$，即 $Tx=x$。证明中不需要 $T$ 在弱拓扑连续。
+
+</div>
+<div data-mb-solution="ch137-ex03-answer" data-mb-for="ch137-ex03">
+
+任选 $a\in C$，$0<t<1$。$x\mapsto ta+(1-t)Tx$ 由凸性在 $C$ 中取值且收缩常数不超过 $1-t$；$C$ 闭而完备，Banach 压缩定理给唯一不动点 $x_t$。其原映射残差 $x_t-Tx_t=t(a-Tx_t)$，因 $a,Tx_t\in C$ 且 $C$ 有界，范数至多 $t\operatorname{diam}C$。选择 $t_n\downarrow0$，$x_{t_n}$ 有界，Hilbert 空间可抽弱收敛子列；其残差趋零，上一题半闭性给弱极限属于 $\operatorname{Fix}(T)$，证得存在。
+
+</div>
+<div data-mb-solution="ch137-ex04-answer" data-mb-for="ch137-ex04">
+
+即使 $C$ 无界，收缩自映射 $x\mapsto ta+(1-t)Tx$ 仍有唯一 $x_t$。固定 $p_0\in F$，有 $\|x_t-p_0\|\le t\|a-p_0\|+(1-t)\|x_t-p_0\|$，因此 $\|x_t-p_0\|\le\|a-p_0\|$，而 $\|x_t-Tx_t\|=t\|a-Tx_t\|\le2t\|a-p_0\|$。故任意趋零参数的弱子列极限属于 $F$。取 $p=P_Fa$，将隐式式减 $p$ 后与 $x_t-p$ 取内积，利用 $\|Tx_t-p\|\le\|x_t-p\|$ 得 $\|x_t-p\|^2\le\langle a-p,x_t-p\rangle$。如果范数不趋零，存在 $t_n\downarrow0$ 使其至少 $\epsilon>0$；提取弱子列趋 $q\in F$，右端趋 $\langle a-p,q-p\rangle\le0$（投影性质），左端至少 $\epsilon^2$，矛盾。故全路径强趋 $p$。
+
+</div>
+<div data-mb-solution="ch137-ex05-answer" data-mb-for="ch137-ex05">
+
+正交投影 $P_M$ 的固定点集是 $M$，写 $a=a_M+a_\perp$、$x_t=x_M+x_\perp$ 按 $M\oplus M^\perp$ 分解。隐式方程 $x_t=t a+(1-t)P_Mx_t$ 分成 $x_M=t a_M+(1-t)x_M$ 及 $x_\perp=t a_\perp$，故 $x_t=a_M+t a_\perp$。最近不动点是 $P_Ma=a_M$，距离 $\|x_t-a_M\|=t\|a_\perp\|$，且残差 $x_t-P_Mx_t=t a_\perp$。这个例子给精确的线性参数误差率，但一般非扩张映射的强极限证明未声称相同速率。
+
+</div>
+
+## 第一百三十八章
+
+<div data-mb-solution="ch138-ex01-answer" data-mb-for="ch138-ex01">
+
+对任意 $p\in F$，凸组合平方恒等式和非扩张性给 $\|x_{k+1}-p\|^2\le\|x_k-p\|^2-\lambda_k(1-\lambda_k)d_k^2$，其中 $d_k=\|x_k-Tx_k\|$。利用 $x_{k+1}-Tx_k=(1-\lambda_k)(x_k-Tx_k)$ 以及 $\|Tx_k-Tx_{k+1}\|\le\|x_k-x_{k+1}\|=\lambda_k d_k$，由三角不等式得 $d_{k+1}\le d_k$。累加平方下降式并用单调残差 $d_k\ge d_N$（$k<N$），得 $d_N^2\sum_{k<N}\lambda_k(1-\lambda_k)\le\|x_0-p\|^2$。对 $p$ 取下确界、开方，给末次残差预算。固定 $\lambda\in(0,1)$ 时分母为 $\sqrt{N\lambda(1-\lambda)}$，即 $O(N^{-1/2})$。
+
+</div>
+<div data-mb-solution="ch138-ex02-answer" data-mb-for="ch138-ex02">
+
+Fejér 性质保证序列有界、对每个固定不动点距离有极限。加权步长和发散时上一题给 $d_k\to0$，故任意弱子列极限由半闭性属于 $F$。若存在两个这样的极限 $p,q$，距离平方之差的全列极限存在，因为两距离都单调非增。将差写为 $2\langle x_k,q-p\rangle+\|p\|^2-\|q\|^2$，沿弱趋 $p$ 的子列趋 $-\|p-q\|^2$，沿弱趋 $q$ 的子列趋 $+\|p-q\|^2$，必相等，故 $p=q$。由 Hilbert 弱序列紧性确有弱聚点。若全列不弱趋唯一的 $p$，有固定连续线性泛函值远离其在 $p$ 的值的一条子列；它又有弱收敛子列且只能趋 $p$，与泛函值条件矛盾。所以全列弱收敛。
+
+</div>
+<div data-mb-solution="ch138-ex03-answer" data-mb-for="ch138-ex03">
+
+固定参数时 $x_{k+1}=(1-\lambda)x_k+\lambda(-x_k)=(1-2\lambda)x_k$，因此 $x_k=(1-2\lambda)^k x_0$。当 $\lambda=1$，非零初值两点交替且不收敛；当 $\lambda=1/2$，一步到零；任意 $0<\lambda<1$ 则 $|1-2\lambda|<1$，所以以几何率强趋零，且残差恰 $2|1-2\lambda|^k|x_0|$。$\lambda=0$ 时停在初值。这个例子说明 $T$ 本身非扩张还不够让任意直接固定点迭代收敛。
+
+</div>
+<div data-mb-solution="ch138-ex04-answer" data-mb-for="ch138-ex04">
+
+固定任一 $p\in F$，非扩张性给 $\|x_{k+1}-p\|\le\alpha_k\|a-p\|+(1-\alpha_k)\|x_k-p\|$，故全列有界，并有 $\|a-Tx_k\|\le B$。相邻迭代式相减，记 $e_k=\|x_k-x_{k-1}\|$，得
+$$
+e_{k+1}\le(1-\alpha_k)e_k+B|\alpha_k-\alpha_{k-1}|
+=\frac{k+1}{k+2}e_k+\frac{B}{(k+1)(k+2)} .
+$$
+乘 $k+2$ 后累加，$(N+1)e_N\le2e_1+B\sum_{k=1}^{N-1}1/(k+1)$，即 $e_N=O((1+\log N)/N)$。从迭代式 $\|x_{k+1}-Tx_k\|=\alpha_k\|a-Tx_k\|\le B\alpha_k$，故 $\|x_k-Tx_k\|\le e_{k+1}+B\alpha_k\to0$。
+
+</div>
+<div data-mb-solution="ch138-ex05-answer" data-mb-for="ch138-ex05">
+
+记 $p=P_Fa$。上题有界并残差趋零，因此每个弱子列极限 $q\in F$。由投影不等式，$\langle a-p,q-p\rangle\le0$，故 $\limsup\langle a-p,x_{k+1}-p\rangle\le0$：若上极限正，选取趋该值的子列，再抽弱收敛子列即可矛盾。设 $A_k=\|x_k-p\|^2,\ b_k=2\langle a-p,x_{k+1}-p\rangle$。写 $x_{k+1}-p=(1-\alpha_k)(Tx_k-p)+\alpha_k(a-p)$，平方恒等式 $\|b+c\|^2=\|b\|^2+2\langle c,b+c\rangle-\|c\|^2$ 及非扩张性给 $A_{k+1}\le(1-\alpha_k)^2A_k+\alpha_k b_k\le(1-\alpha_k)A_k+\alpha_k b_k$。任给 $\epsilon>0$ 最终 $b_k\le\epsilon$，所以从该指标 $K$ 起
+$$
+A_N\le\epsilon+(A_K-\epsilon)^+\prod_{k=K}^{N-1}(1-\alpha_k).
+$$
+因 $\sum\alpha_k=\infty$，乘积不超过 $e^{-\sum_{k=K}^{N-1}\alpha_k}\to0$。得 $\limsup A_N\le\epsilon$，再令 $\epsilon\downarrow0$，由非负性 $A_N\to0$，即强收敛到 $p$。
+
+</div>

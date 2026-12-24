@@ -229,6 +229,26 @@
       "title": "第四十三章　多条负交链围绕一个中心，怎样只用一个有理数读出正负指数和中心边界类"
     },
     {
+      "id": "two-primary-linking-cyclic-and-even-rank-two-blocks",
+      "file": "44_two_primary_linking_cyclic_and_even_rank_two_blocks.md",
+      "title": "第四十四章　挠群只有二的幂时，为什么对称链环配对不能总拆成一维"
+    },
+    {
+      "id": "two-primary-metabolizers-and-square-order-criterion",
+      "file": "45_two_primary_metabolizers_and_square_order_criterion.md",
+      "title": "第四十五章　二主链环的半阶相消子群，为什么只需看整个群阶是否为平方"
+    },
+    {
+      "id": "homogeneous-linking-quadratic-refinements-and-gauss-sums",
+      "file": "46_homogeneous_linking_quadratic_refinements_and_gauss_sums.md",
+      "title": "第四十六章　链环配对已有相消子群，为什么二次细化还可能记录一个非零相位"
+    },
+    {
+      "id": "even-discriminant-forms-gauss-milgram-signature",
+      "file": "47_even_discriminant_forms_gauss_milgram_signature.md",
+      "title": "第四十七章　偶整数交矩阵的正负指数，怎样由有限二次函数的 Gauss 相位恢复"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

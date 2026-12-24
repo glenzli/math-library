@@ -53,6 +53,18 @@
 40. [圆盘的首 Dirichlet 特征值在等面积变化下怎样产生精确的 Fourier 二阶代价](40_dirichlet_disk_constrained_hessian_and_bessel_multipliers.md)
 41. [把最低特征值乘上扭转刚度的平方根，高频的二阶罚分为什么几乎相消](41_scale_invariant_eigenvalue_torsion_product_and_hessian_cancellation.md)
 
+42. [让一个均匀初温逐渐消散，热含量怎样记录扭转刚度与最低频率](42_dirichlet_heat_content_and_inverse_spectral_moments.md)
+43. [区间与正交盒的热含量怎样把体积、边界和角写进短时展开](43_interval_heat_content_and_orthogonal_box_boundary_terms.md)
+
+44. [正方形在短时和长时都保温更多，中间的全部时间也能严格比较吗](44_brownian_range_gaussian_b_inequality_cube_heat_content.md)
+45. [把整个连续扩散过程拆成许多 Gaussian 短步，为什么同体积球能保留最多热量](45_discrete_heat_survival_rearrangement_ball_moments.md)
+
+46. [载荷不再均匀时，怎样逐个体积百分位比较 Poisson 解与球上的径向解](46_talenti_poisson_rearrangement_radial_comparison.md)
+47. [平面首振型的正积分如何控制平方积分，为什么它不是普通 Hölder 上界](47_planar_payne_rayner_reverse_norm_and_nonlinear_flux.md)
+
+48. [把平方梯度能量换成任意正幂，怎样在可能有奇异水平集时仍证明 Talenti 比较](48_p_laplacian_talenti_rearrangement_and_distribution_inequality.md)
+49. [让梯度能量的指数从一走向无穷，扭转泛函怎样连接 Cheeger 常数与离边界的距离](49_p_torsion_variational_comparisons_and_cheeger_infinity_limits.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -82,3 +94,11 @@
 第三十八章从移动边界能量与归一化导数推导固定 Robin 系数的 Hadamard 公式及特征函数边值方程；第三十九章按角模比较径向边界乘子，求圆盘精确等面积二阶形式，证明去掉平移后的严格正性及高频曲率代价。
 
 第四十、四十一章从 Dirichlet 边界二阶展开得到圆盘首谱约束 Hessian 的精确 Bessel 权重，再与扭转刚度二阶式组合证明尺度不变谱积的 Riccati 比较、高频领先消去及 L² 正定性。
+
+第四十二章把 Dirichlet 热含量写成有权谱的 Laplace 变换，证明逆矩严格对数凸性与最低可见频率恢复；第四十三章计算区间奇数谱权，借 Gaussian 求和和张量分解得到正交盒各余维短时项。
+
+第四十四章用布朗路径振幅、Gaussian B 不等式与 Prékopa 边缘化证明正交盒全时热含量及逆矩的立方体严格最优性；第四十五章以杀死布朗离散步重排证明等体积球全时比较，并独立推导光滑边界短时热损和逆矩严格性。
+
+第四十六、四十七章以层通量和累计载荷推出高维Talenti逐体积重排比较与严格域形状；二维精确幂载荷通量给Payne–Rayner首振型反向范数、非线性幂积分及热含量最低谱权和逆矩下界。
+
+第四十八章用弱截断、余面积与分布测度而不假定临界值零测，证明任意 p-Laplace 非线性 Talenti 重排及单位载荷严格等号；第四十九章由扭转变分、Picone 谱界与精确球尺度推导 Cheeger 幂归一极限和无穷指数的一致边界距离极限。

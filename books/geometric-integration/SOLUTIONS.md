@@ -1984,3 +1984,234 @@ $I_2-zG_2$ 的行列式为 $1-z/2+z^2\xi_1^2=1-z/2+z^2/12$，其逆矩阵左上�
 **解 42.5。** $k=s=2$ 是两节点 Gauss，辛系数条件成立，四次 Hamilton 函数在 $4s=8>2k=4$ 时不满足统一守能次数界，故不保证精确守能而非断言必不守能。$s=2,k=4$ 有 $4s=8=2k$，精确守能；但因 $k>s$，辛系数缺失矩阵秩二，所以该表不满足一般保辛条件。两者全局一般阶数都为四，线性稳定函数都由练习 42.2 给出的二阶分子分母有理式决定。较多节点在这里提高的是线积分精确次数，不是一般解的阶数。
 
 </div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**43.1 解。** 若 $X^T=-X,Y^T=-Y$，则 $[X,Y]^T=Y^TX^T-X^TY^T=YX-XY=-[X,Y]$。反对称性对实线性组合封闭。对任意反对称 $Z$，$(e^Z)^Te^Z=e^{-Z}e^Z=I$，故正交。由 $\det(e^Z)=e^{\operatorname{tr}Z}=1$（反对称的对角元全零），还得到行列式为一。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**43.2 解。** 内层积分为 $\int_{-h/2}^x(y-x)\,dy=-\tfrac12(x+h/2)^2$，再积分乘 $\frac12$ 即 $-h^3/12$。原传播迭代只出现 $A(c+x)A(c+y)$ 且 $y<x$；全正方形中的逆序部分变为 $A(c+y)A(c+x)$，二者相减才是交换子。不同时刻的矩阵一般不交换，所以不能将逆序部分当作相同矩阵积。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**43.3 解。** 所有 $A(t)$ 是 $D$ 的标量倍数，故传播为
+$\exp((\int_{-h/2}^{h/2}(1+t^2)dt)D)=\exp((h+h^3/12)D)$。
+$A_0=D,A_1=0,A_2=2D$，因此中点指数 $M_h=e^{hD}$ 缺少 $h^3D/12$；三阶截断 $C_h=\exp((h+h^3/12)D)$ 在该例恰好精确。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**43.4 解。** $\int t e^{-t}dt=-(t+1)e^{-t}$，故
+
+$$
+ e^{h/2}\int_{-h/2}^{h/2}t e^{-t}dt
+ =(1-h/2)e^h-(1+h/2).
+$$
+
+展开 $e^h$ 得 $-h^3/12-h^4/24+O(h^5)$。它不是 $h$ 的奇函数（四次项非零）；中心化反演只说明传播矩阵 $U_{-h}=U_h^{-1}$，局部矩阵对数才是奇函数。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**43.5 解。** 令 $N$ 为总步数。精确望远镜差式为
+
+$$
+ S_N\cdots S_1-U_N\cdots U_1
+ =\sum_{j=1}^N S_N\cdots S_{j+1}(S_j-U_j)U_{j-1}\cdots U_1,
+$$
+
+空乘积为恒等。每项范数至多 $e^{K(N-1)h}Ch^{p+1}$，故总范数至多 $C(Nh)e^{KNh}h^p$。固定 $Nh=t_f-t_0$ 后成为常数倍 $h^p$，得证。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**44.1 解。** $\delta^2=1/12$，取正根 $\delta=\sqrt3/6$；再由 $\delta(\beta-\alpha)=1/6$ 得 $\beta-\alpha=1/\sqrt3$。结合和为 $1/2$，$\alpha=1/4-\sqrt3/6=(3-2\sqrt3)/12<0$，$\beta=1/4+\sqrt3/6=(3+2\sqrt3)/12>0$。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**44.2 解。** 两指数都是 $D$ 的标量倍数，故乘积为 $\exp(B_1+B_2)=\exp(h(A_-+A_+)/2)$。采样点为 $\pm\delta h$，平均后二奇次项消失，剩 $2+\delta^2h^2=2+h^2/12$。所以 $S_h=\exp((2h+h^3/12)D)$。直接积分 $2+t+t^2+t^3$ 跨对称区间也得到 $2h+h^3/12$，故传播完全相同。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**44.3 解。** 写 $r=e^{h/2}$，由 (44.6) 得 $e^{B_1}=\begin{pmatrix}r&-h(r-1)/3\\0&1\end{pmatrix}$，$e^{B_2}=\begin{pmatrix}r&h(r-1)/3\\0&1\end{pmatrix}$。错误顺序的非对角元是 $h(r-1)^2/3=h^3/12+O(h^4)$。精确传播的非对角元为 $-h^3/12+O(h^4)$，故数值减精确的首项是 $+h^3/6$，正与 $[D,N]=N$ 的 (44.5) 对应。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**44.4 解。** 对 $X=\begin{pmatrix}x&y\\z&w\end{pmatrix}$ 直接乘得 $X^TB+BX=(x+w)B$，故当且仅当迹零。所给 $A(t)$ 处处迹零，两个指数矩阵的线性组合也迹零，指数的积保 $B$。中心零时 $A_0=N=\begin{pmatrix}0&1\\0&0\end{pmatrix}$，$A_1=\operatorname{diag}(1,-1)$，$A_2=0$；由于 $A_0A_1=-N,\ A_1A_0=N$，有 $[A_0,A_1]=-2N$，故目标三阶项为 $-h^3[A_0,A_1]/12=h^3N/6$。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**44.5 解。** 数值非对角元减精确元的五阶系数是
+
+$$
+ -\frac7{576}+\frac1{80}=\frac1{2880}.
+$$
+
+因此误差为 $h^5/2880+O(h^6)$。反演性意味着局部传播的对数只有奇数阶 Taylor 系数，特别会消去四阶误差，却不迫使下一项五阶消失。传播矩阵本身甚至可以有偶次项，所以反演性绝不等同于精确传播。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1 解。** 若 $[U,V]=0$，则对所有 $j\ge1$ 有 $\operatorname{ad}_U^jV=0$，故 (45.3) 只剩 $V$。若时间生成矩阵两两交换，取 $U(t)=\int_{t_0}^t A(s)\,ds$，则 $[U(t),A(t)]=0$，所以由 (45.5) 直接有 $U'=A(t)$。因此精确演化矩阵为 $\exp(\int A)$，不需非交换的 Magnus 修正。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2 解。** 一次系数 $1/2-1/2=0$；二次系数 $1/6-1/4+1/12=0$；三次系数 $1/24-1/12+1/24=0$。常数为一，所以乘积为 $1+O(z^4)$，核对逆级数中常、一次、二次项以及三次系数为零。由于这是单一算子 $\operatorname{ad}_U$ 的幂级数，乘法次序不产生额外交叉问题。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3 解。** $K_1=X$。在 $K_2$ 中 $U=hX/2$，与 $X$ 交换，故两个显式交换子为零，$K_2=X$；相同地 $K_3,K_4$ 都等于 $X$。因此 $U_h=h(X+2X+2X+X)/6=hX$，群更新为 $e^{hX}Y_0$，正是常系数矩阵方程的精确解。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4 解。** 由向量三重积恒等式，$[J_a,J_b]v=a\times(b\times v)-b\times(a\times v)=(a\times b)\times v$，所以 $[X,Z]=J_{e_3}$，再与 $X$ 交换得到 $[X,[X,Z]]=J_{e_1\times e_3}=-J_{e_2}=-Z$。根据 (45.8)，完整坐标减一次截断坐标的误差为 $-h^4Z/96+O(h^5)$，非零首项说明一次截断一般不是四阶方法。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5 解。** 代数条件 $U^{\mathsf T}\mathsf J+\mathsf J U=0$ 对线性组合及交换子封闭，因此 (45.7) 的所有代数阶段及加权和满足该条件。对任一此类 $U$，函数 $s\mapsto(e^{sU})^{\mathsf T}\mathsf J e^{sU}$ 的导数为零，初值为 $\mathsf J$，所以每个指数都保持 $\mathsf J$；与现有群状态乘法仍保持。此过程不需要对不同阶段群元素做可能破坏约束的普通平均。但它只证明了指定的群结构，不产生任意额外非线性能量的守恒定理。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1 解。** 若 $Y=\mathcal C(U)$，则 $(I-U/2)Y=I+U/2$，整理得 $Y-I=(U/2)(Y+I)$，右乘 $(Y+I)^{-1}$ 即得逆式。反过来对靠近恒等的 $Y$ 代回验证成立。若 $Y^\dagger=Y^{-1}$，则 $U^\dagger=2(Y^{-1}+I)^{-1}(Y^{-1}-I)$；两个矩阵是 $Y$ 的函数可交换，利用 $Y^{-1}+I=Y^{-1}(Y+I)$、$Y^{-1}-I=Y^{-1}(I-Y)$ 得 $U^\dagger=-2(Y+I)^{-1}(Y-I)=-U$。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2 解。** 伴随运算次序反转，且 $U^\dagger=-U,A^\dagger=-A$。因此
+
+$$
+((I-U/2)A(I+U/2))^\dagger
+=(I-U/2)(-A)(I+U/2)
+=-(I-U/2)A(I+U/2).
+$$
+
+故它仍满足反伴随条件，在 Lie 代数中。这个结论不要求 $U$ 与 $A$ 交换。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3 解。** $hK_1=X$，第二阶段坐标为 $X/2$，所以 $hK_2=X(1-X^2/16)=X-X^3/16$。第三阶段坐标为 $(X-X^3/16)/2$，故
+
+$$
+hK_3=X\bigl(1-(X-X^3/16)^2/16\bigr)
+=X-X^3/16+X^5/128+O(X^7).
+$$
+
+于是第四阶段用 $U=hK_3$，得 $hK_4=X-X^3/4+X^5/32+O(X^7)$。加权和除六后五次系数为 $(2/128+1/32)/6=1/128$，三次系数为 $(-2/16-2/16-1/4)/6=-1/12$，即 (46.7)。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4 解。** 总角误差为 $-T\omega^5h^4/1920+O(h^6)=-32h^4/1920+O(h^6)=-h^4/60+O(h^6)$。每个步都是 $SO(2)$ 元素，故乘积也是正交旋转，对任意初始二维向量 $v$ 保持 $\|v\|$ 精确。转角偏差改变方向，而不会改变长度。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5 解。** 当 $A$ 常值时每个 $hK_j$ 由 $X$ 和此前阶段代数坐标的平方递推，形为 $X(I-U_j^2/4)$。初始 $hK_1=X$ 为奇多项式，若先前阶段为奇多项式，则平方为偶多项式，乘 $X$ 仍奇，故各 $hK_j$ 及 $U_h$ 都是奇多项式。把 $h$ 换成 $-h$，即 $X\mapsto-X$，给 $U_{-h}=-U_h$，由 $\mathcal C(-U)=\mathcal C(U)^{-1}$ 得正逆步恰相消。状态依赖时反步的基点不同，阶段中的生成矩阵也改变，不能把它们视为同一个固定 $X$ 的多项式，因此不能用该证明推出一般对称性。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**47.1 解。** 连续方程下 $\frac d{dt}\operatorname{tr}(W^r)=r\operatorname{tr}(W^{r-1}[B(W),W])=0$，因为迹中两个乘积通过循环恰相等；也可由连续相似式直接得出。离散步的 (47.5) 是明确的可逆矩阵共轭，故所有相似不变量都保持，包括可能有非平凡 Jordan 块的矩阵的相似类。这强于仅验证有限个迹的数值保持。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**47.2 解。** $D^2=0$，所以 $(I-hD/2)^{-1}=I+hD/2$，Cayley 矩阵 $I+hD=e^{hD}$。$W_1=(I+hD)W_0(I-hD)=\begin{pmatrix}1&h\\0&2\end{pmatrix}$，恰等于连续相似流 $e^{hD}W_0e^{-hD}$。此例二阶以上的相似矩阵级数均因 $D^2=0$ 消失，所以一步为精确解；一般 $D$ 不满足此幂零条件时，方法并不精确。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**47.3 解。** 将 (47.6) 相减得到 $W_1-W_0=h[D,Z]$，相加取一半得到 $(W_0+W_1)/2=Z-(h^2/4)DZD$。故 $Z-(W_0+W_1)/2=(h^2/4)DZD$，一般不为零。改成算术中点会改变隐式方程，原来的两端因子分解不再保证成立，不能据同一证明推断改后的方法等谱。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**47.4 解。** $P_\pm=I\pm hD/2$ 满足 $P_\pm^T=P_\mp$ 且彼此交换。所以 $(P_+P_-^{-1})^T=P_+^{-1}P_-=(P_+P_-^{-1})^{-1}$，Cayley 矩阵正交。其行列式为 $\pm1$，由零步长时为一、在小步长连续知为一。令 $Q$ 为该正交矩阵，$W_1=QW_0Q^T$，有 $\operatorname{tr}(W_1^T W_1)=\operatorname{tr}(Q W_0^T W_0 Q^T)=\operatorname{tr}(W_0^T W_0)$，故 Frobenius 范数精确保持（其实无须 $W_0$ 对称）。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**47.5 解。** 当 $D$ 固定且与 $W_0$ 交换，Cayley 矩阵为 $D$ 的有理函数，也与 $W_0$ 交换，所以 $W_1=\mathcal C(hD)W_0\mathcal C(hD)^{-1}=W_0$。辅助矩阵 $Z=(I-hD/2)^{-1}W_0(I+hD/2)^{-1}=W_0(I-h^2D^2/4)^{-1}$，一般不同于 $W_0$，例如 $D=I$、$W_0\ne0$ 时相差标量 $(1-h^2/4)^{-1}$。这说明精确固定点结论是关于两端状态的，而不是说正则辅助变量必须等于初值。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**48.1 解。** (48.5) 得 $\{w_{12},w_{21}\}=w_{22}-w_{11}$，$\{w_{11},w_{12}\}=-w_{12}$。迹梯度分别为 $E_{21},E_{12},E_{11}$，交换子 $[E_{21},E_{12}]=E_{22}-E_{11}$，$[E_{11},E_{21}]=-E_{21}$。乘 $W$ 取迹恰得到前述两个结果。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**48.2 解。** $dF(W)[V]=\operatorname{tr}(VW+WV)=2\operatorname{tr}(WV)$，所以 $B_F=2W$。故 $\{F,H\}=2\operatorname{tr}(W[W,B_H])=0$，由迹循环性可见两项抵消。与任意函数括号恒零的函数称为 Casimir；它在各 Hamilton 向量场沿线都为常数，等谱步也保持它。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**48.3 解。** $B_H=D$ 恒定，令 $P_\pm=I\pm hD/2$。由 (48.7) 得
+$Q_1=Q_0(P_-^T)^{-1}P_+^T$、$P_1=P_0P_+^{-1}P_-$。故
+$W_1=Q_1^T P_1=P_+P_-^{-1}W_0P_+^{-1}P_-$。两个因子 $P_+,P_-$ 交换，右侧即 $\mathcal C(hD) W_0\mathcal C(hD)^{-1}$，核对相同 Cayley 相似。这里 $P_\pm$ 是用固定系数 $D$ 定义的辅助因子，不是共轭坐标 $P_0,P_1$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**48.4 解。** $[E_{12},W]=(\lambda_2-\lambda_1)E_{12}$、$[E_{21},W]=(\lambda_1-\lambda_2)E_{21}$。对角矩阵与 $W$ 交换，因此这两个非零向量 $v_1,v_2$ 张成二维切空间；又 $[E_{12},E_{21}]=E_{11}-E_{22}$，所以 $\omega(v_1,v_2)=\operatorname{tr}(W(E_{11}-E_{22}))=\lambda_1-\lambda_2$。两基向量上的矩阵为 $\begin{pmatrix}0&\lambda_1-\lambda_2\\-(\lambda_1-\lambda_2)&0\end{pmatrix}$，行列式 $(\lambda_1-\lambda_2)^2>0$，故非退化。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**48.5 解。** 由两端矩阵直接展开，对角和均为 $1-h^2/2$，行列式均为 $-(1-h^2/2)^2$（也可由 $\det Z=-1$ 与两因子行列式各为 $1-h^2/2$ 得到）。非对角条目代入 $H=w_{12}^2w_{21}$，相减得 $2h^3-3h^5/8$，所以三次首项非零。迹及行列式是共轭不变量，Cayley 相似迫使它们精确保守；Hamilton 函数不是此例的相似类不变量，Poisson 性本身也不要求离散步精确保该 Hamilton 值，故互不矛盾。
+
+</div>

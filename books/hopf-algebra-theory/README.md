@@ -55,6 +55,14 @@
 46. [第四十六章　十六维扭转群代数的余代数块与张量等价](46_twisted_group_algebra_coalgebra_blocks_and_tensor_equivalence.md)
 47. [第四十七章　从余乘扭转得到三角结构：不余交换的代数也能有对称的张量编织](47_twisted_triangular_structure_and_symmetric_braiding.md)
 48. [第四十八章　有限对偶中的乘法余循环变形：扭转余乘的镜面公式](48_dual_hopf_cocycle_multiplication_deformations.md)
+49. [第四十九章　A₂ 型 Nichols 代数：三次量子 Serre 关系与三个正规基方向](49_cartan_a2_nichols_quantum_serre_pbw_and_braided_derivatives.md)
+50. [第五十章　A₂ 型 Nichols 代数的单位根截断：三个幂关系与立方维数](50_cartan_a2_root_of_unity_nichols_power_relations_and_dimension.md)
+51. [第五十一章　A₂ 型 Nichols 代数的玻色化：群状元与斜本原元的完整描述](51_cartan_a2_bosonization_group_likes_and_skew_primitives.md)
+52. [第五十二章　A₂ 型的幂提升：混合根余乘迫使一个修正项](52_cartan_a2_power_lifting_coproduct_correction_and_pbw.md)
+53. [第五十三章　A₂ 玻色化的积分：最高基元、模特征与两个群状不变量](53_cartan_a2_bosonization_integrals_and_distinguished_grouplikes.md)
+54. [第五十四章　A₂ 玻色化的 Frobenius 配对与 Nakayama 自同构](54_cartan_a2_frobenius_nakayama_and_symmetric_algebra_criterion.md)
+55. [第五十五章　A₂ 幂提升的积分、群状元与模不变量](55_cartan_a2_lifted_integrals_and_modular_invariants.md)
+56. [第五十六章　A₂ 提升中的 Frobenius 形式与中央特征直因子](56_cartan_a2_lifted_nakayama_central_blocks_and_symmetry.md)
 
 [习题解答](SOLUTIONS.md)
 

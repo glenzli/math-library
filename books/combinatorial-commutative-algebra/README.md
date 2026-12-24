@@ -74,6 +74,10 @@
 65. [图代数的二次对偶：带符号可交换词与独立集多项式的倒数](65_signed_trace_algebra_quadratic_dual_and_clique_reciprocal.md)
 66. [为什么二次对偶就是 Koszul 代数的 Ext 代数](66_diagonal_bar_ext_algebra_and_quadratic_dual.md)
 67. [用迹类作自由生成元：从对偶关系写出显式极小分解](67_koszul_trace_resolution_explicit_differentials.md)
+68. [第六十八章　从线性分解构造 Golod 自由分解：次数差使高阶 Massey 运算消失](68_trivial_massey_operations_and_golod_resolution_from_linearity.md)
+69. [第六十九章　旗复形面环的 Golod 判据：一条无弦圈为什么让 Koszul 乘积非零](69_flag_face_rings_golod_chordal_and_induced_cycle_products.md)
+70. [第七十章　弦图消去次数的 Betti 闭公式：不枚举全部诱导子图也能求分解](70_chordal_elimination_degrees_and_closed_betti_formula.md)
+71. [第七十一章　弦图的团树与面环纤维积：按最大团和分隔团合并级数](71_chordal_clique_trees_face_ring_fiber_products_and_series.md)
 
 [习题解答](SOLUTIONS.md)
 

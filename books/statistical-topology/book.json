@@ -224,6 +224,26 @@
       "title": "第四十二章　当对象和见证都换了一批，关系持久图怎样用共同对应控制误差"
     },
     {
+      "id": "persistent-cohomology-ring-cup-length-and-product-ranks",
+      "file": "43_persistent_cohomology_ring_cup_length_and_product_ranks.md",
+      "title": "第四十三章　两条环持续存在时，为什么还要问它们的上同调杯积是不是同一个面"
+    },
+    {
+      "id": "persistent-cup-erosion-stability-and-same-barcode-examples",
+      "file": "44_persistent_cup_erosion_stability_and_same_barcode_examples.md",
+      "title": "第四十四章　杯积也怕测量误差吗，为什么稳定性必须把整段时间向内收缩"
+    },
+    {
+      "id": "sliced-wasserstein-signed-projection-metric-and-stability",
+      "file": "45_sliced_wasserstein_signed_projection_metric_and_stability.md",
+      "title": "第四十五章　把持久图投影到每条直线上，怎样用对角线补点得到真正的距离"
+    },
+    {
+      "id": "sliced-wasserstein-negative-type-exact-angles-and-compactness",
+      "file": "46_sliced_wasserstein_negative_type_exact_angles_and_compactness.md",
+      "title": "第四十六章　切片距离为何自然生成正定核，又怎样把无穷多个投影方向化成有限个角区间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

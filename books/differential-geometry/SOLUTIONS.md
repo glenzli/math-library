@@ -2183,3 +2183,243 @@ $$
 **解 41.5。** 直接微分得 $F_u=(-\cosh v\sin u,\cosh v\cos u,0)$、$F_v=(\sinh v\cos u,\sinh v\sin u,1)$，而 $G_u=F_v,G_v=-F_u$。因此两者同有度量 $\cosh^2 v(du^2+dv^2)$，且 $G_u\times G_v=F_u\times F_v$，共同的定向单位法向为 $\nu=(\cos u/\cosh v,\sin u/\cosh v,-\tanh v)$。对二阶导数与 $\nu$ 配对，$F$ 的第二基本形式矩阵为 $\begin{pmatrix}-1&0\\0&1\end{pmatrix}$；$G$ 的由 $G_{uu}=F_{vu},G_{uv}=F_{vv},G_{vv}=-F_{uv}$ 得 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$。除以共同的度量因子 $\cosh^2v$ 即两形算子。在由 $(u,v)$ 正向归一化的切基中，$J$ 正是练习 41.4 的矩阵，因此 $S_G=-JS_F$，即伴随族角 $\theta=-\pi/2$。两者皆无迹，均为最小浸入；该计算实际得到一组等距但外在形算子不同的曲面。
 
 </div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**42.1 解。** $f'=f''=0$，故 $\nabla_TT=\nabla_TX=\nabla_XT=0$，$\nabla_XY=\nabla_X^hY$。径向截面曲率为 $0$，切片截面曲率为 $K_h/a^2$。这就是区间与常数缩放切片 $(N,a^2h)$ 的普通黎曼直积；常数缩放不改联络而使截面曲率反比缩放。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**42.2 解。** $f'=f''=e^r=f$，且切片曲率为零。因此由 (42.4) 径向曲率为 $-1$，切片平面曲率为 $-(f')^2/f^2=-1$。由 (42.3) 混合项和完整曲率张量均等于常曲率 $-1$ 的对应项，故所有二维截面都是 $-1$；在 $m=1$ 时仅有径向二维截面，结论同样成立。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**42.3 解。** $f'=\cos(r/2)$，$f''=-\frac12\sin(r/2)=-f/4$。所以径向曲率 $1/4$；切片曲率为 $(1-\cos^2(r/2))/(4\sin^2(r/2))=1/4$。由完整曲率公式知任意截面曲率为 $1/4$（$m=1$ 时仍成立，切片平面不存在）。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**42.4 解。** 由 $(r')^2=1-\ell^2/r^2\ge0$，在 $r>0$ 有 $r\ge\ell$。若某点 $r=\ell$，则 $r'=0$。由 $r''=ff'|\dot y|_h^2=r|\dot y|_h^2$，以及 $|\dot y|_h=\ell/r^2$，得到 $r''=\ell^2/r^3=1/\ell>0$。所以该点确是严格局部径向最低点而非沿径向的最大点。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**42.5 解。** 沿径向线 $h(X,X)$ 恒定，令 $a=|X|_h>0$，则 $|J|_g=af(r)$。一阶及二阶导数分别为 $af'$ 与 $af''$。由 (42.4)，$K_g(T,J)=-f''/f=-\frac{d^2|J|_g/dr^2}{|J|_g}$。此处用的是所写径向测地变分产生的特定横向 Jacobi 场，不是任意 Jacobi 场范数的无条件公式。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**43.1 解。** $k=1$，取 $C=1$，有 $f''+f=0$ 和 $(f')^2+f^2=1$。由 (43.2) $\lambda=m$，空间维数为 $m+1$，故 $\operatorname{Scal}_g=m(m+1)$。这与全部截面曲率为一也是一致的。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**43.2 解。** 切片 $k=0$，$f''=a^2f$，取 $C=-a^2$ 得 $f''+Cf=0$，且 $(f')^2+Cf^2=0$。由 Einstein 方程 $\lambda=-ma^2$。因为切片所有截面曲率都是零，即为常曲率 $k$，所以完整翘曲积的所有截面都是 $-a^2$。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**43.3 解。** 取切片中来自第一球面因子的一条 $g$ 单位方向。它与径向形成的平面曲率为零；与同一球面因子的另一单位方向形成的平面曲率为 $2/r^2$；与另一因子的两个单位方向形成的平面各为 $-1/r^2$。Ricci 和为 $0+2/r^2-1/r^2-1/r^2=0$。其他切片方向的对角 Ricci 相同，径向 Ricci 也是零，混合项由 (43.1) 消失；完整 Ricci 张量为零，而上述非零截面曲率说明不平坦。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**43.4 解。** 体积由 (43.4) 为 $|N|_h(b^{m+1}-a^{m+1})/(m+1)$。径向调和一般式为 $u(r)=A+B r^{1-m}$，两个边界值给
+
+$$
+ u(r)=\frac{r^{1-m}-a^{1-m}}{b^{1-m}-a^{1-m}}.
+$$
+
+分母非零，因为 $0<a<b$ 且 $m\ge2$。它满足两个边界条件，并由 $r^m u'$ 恒定确认调和。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**43.5 解。** 此处 $C=\lambda/m=-1$。$f''=f$ 且 $(f')^2-f^2=\sinh^2r-\cosh^2r=-1=k$，故 Einstein 方程满足。径向截面为 $-1$，切片平面曲率为 $-1+(K_h+1)/\cosh^2r$。对径向函数 $u$，由 (43.5) 得 $\Delta_gu=u''+m\tanh r\,u'$；一般函数再加 $\cosh^{-2}r\,\Delta_hu$ 项。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**44.1 解。** $\nabla u=\lambda x$，故时间依赖流满足 $\partial_t\phi_t=\frac{\lambda}{1-2\lambda t}\phi_t$，从初值 $\phi_0(x)=x$ 得 $\phi_t(x)=(1-2\lambda t)^{-1/2}x$。当 $1-2\lambda t>0$，拉回 Euclidean 度量乘因子 $(1-2\lambda t)^{-1}$，再乘 (44.2) 的时间因子便恰为原度量，符合 Ricci 恒零且原流不变。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**44.2 解。** 由 (44.3) 有 $\Delta u=n\lambda-R$，由 (44.4) 有 $|\nabla u|^2=C-R+2\lambda u$。所以 $\Delta_u u=\Delta u-|\nabla u|^2=n\lambda-C-2\lambda u$，是一条明确的漂移势方程。当 $\lambda\ne0$ 时给 $u$ 平移常数可以同步改变 $C$，但这个等式的两边仍一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**44.3 解。** 孤子方程给 $\nabla^2u=(\lambda-\mu)g$，取迹 $\Delta u=n(\lambda-\mu)$。闭流形上 Laplace 积分为零，所以 $n(\lambda-\mu)\operatorname{Vol}(M)=0$，即 $\lambda=\mu$。再得 $\Delta u=0$，乘 $u$ 分部积分给梯度范数平方积分零，连通性说明 $u$ 常值。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**44.4 解。** 直积的径向 Ricci 为零，球方向 Ricci 为 $(m-1)/a^2$ 倍度量。势的径向 Hessian 为 $b$，球方向 Hessian 为零。因此两个方向都满足同一 $\lambda$ 恰当 $b=\lambda=(m-1)/a^2$（收缩型）。标量曲率 $R=m(m-1)/a^2=m\lambda$，$|\nabla u|^2=b^2r^2$，$2\lambda u=\lambda b r^2$，两后项相消，故常数 $C=m\lambda$。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**44.5 解。** (44.8) 给 $(e^{-u}f^m w')'=0$，故通解为
+
+$$
+w(r)=A+B\int_{r_0}^r e^{u(s)}f(s)^{-m}\,ds .
+$$
+
+普通径向调和解的积分中没有 $e^u$ 因子（第 43 章），因为它使用原体积密度 $f^m$，不是漂移算子的加权密度 $e^{-u}f^m$。若 $u$ 常数，差别可吸收入积分常数 $B$。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1 解。** 两式相减 $u''-u'f'/f=0$，故 $(u'/f)'=(u''f-u'f')/f^2=0$；因极点外 $f>0$，积分为 $u'=Cf$。代回 $-f''/f+Cf'=0$ 得 $(f'-Cf^2/2)'=0$，利用极点初值 $f(0)=0,f'(0)=1$ 得 $f'=1+Cf^2/2$。全过程没有除以 $f'$，故在可能的驻点也合法。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2 解。** 由 (45.7)，$K(0)=2a^2=8$，守恒常数 $R+|\nabla u|^2=4a^2=16$。尺度函数趋于 $1/a=1/2$，故远端圆周长度趋于 $2\pi/a=\pi$。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3 解。** 写 $g=F(dx^2+dy^2)$，$F=(1+a^2r^2)^{-1}$，二维曲率 $K=-(2F)^{-1}\Delta_0\log F$。对 $\log F=-\log(1+a^2r^2)$ 求径向导数并加上 $r^{-1}\partial_r$，得 $\Delta_0\log F=-4a^2/(1+a^2r^2)^2$，故 $K=2a^2/(1+a^2r^2)$。因为 $1+a^2r^2=\cosh^2(a\rho)$，恰与 (45.7) 相同。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4 解。** 当 $L\to\infty$，$\log\cosh(aL)=aL-\log2+o(1)$，故原球面积 $V(L)\sim(2\pi/a)L$，而加权面积 $\pi\sinh^2(aL)/a^2\sim\pi e^{2aL}/(4a^2)$。闭流形上的加权积分可以对常值测试函数全局应用散度定理且没有边界项；在无限加权体积的雪茄上必须先控制积分边界与截断项，不能直接仿照该步骤令 $\int\Delta_u R\,e^{-u}$ 为零。因此没有与稳态闭流形刚性矛盾。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5 解。** $C>0$ 时令 $a=\sqrt{C/2}$，尺度函数为 $\tan(a\rho)/a$，其导数为 $\sec^2(a\rho)$，二阶导数为 $2a\sec^2(a\rho)\tan(a\rho)$。所以 $K=-f''/f=-2a^2\sec^2(a\rho)$，在有限距离 $\rho=\pi/(2a)$ 处趋负无穷。此外圆周长度 $2\pi f$ 此时发散，而光滑第二极点必须让圆周长度随径向距离趋零且曲率保持有限；故不能将该终端作为光滑极点补入。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1 解。** $\operatorname{tr}h=2an$，保持测度要求 $\phi=an$。由 (46.6)，$\mathcal F'=-2a\int(R+\Delta f)dm=-2a\mathcal F$，最后使用 $\int\Delta f\,dm=\int|\nabla f|^2dm$。直接取 $g_s=e^{2as}g$、$f_s=f+nas$，体积乘 $e^{nas}$、权重乘 $e^{-nas}$，故测度确实固定，曲率和梯度范数平方均乘 $e^{-2as}$，所以 $\mathcal F_s=e^{-2as}\mathcal F$，导数一致。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2 解。** $h=0$ 且由 (46.2) 得一阶质量约束 $\int\phi\,dm=0$。式 (46.5) 为
+
+$$
+ \mathcal F'=-\int_M (R+2\Delta f-|\nabla f|^2)\phi\,dm .
+$$
+
+取 $\phi$ 为括号中函数减去其加权平均值；这是合法测试（可通过加一个依参数的归一化常数实现）。驻值迫使该函数的加权方差为零，故在整个 $M$ 上是常数。由 $\int\Delta f\,dm=\int|\nabla f|^2dm$、总质量一，将其积分得常数为 $\mathcal F(g,f)$。所以驻值必要方程为 $R+2\Delta f-|\nabla f|^2=\mathcal F(g,f)$，反向也保证针对这类变化的一阶驻值。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3 解。** 空间常值的归一要求 $u\operatorname{Vol}(M)=1$，即 $u=1/V(t)$。因 $R$ 空间常数，体积变分 $V'=-\int R\,dV_g=-RV$，故 $u'=-V'/V^2=Ru$。又 $\Delta u=0$，恰满足 (46.7)。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4 解。** 从 $\kappa=1,n=2$ 得 $g(t)=(1-2t)g_0$（$t<1/2$），标量曲率为 $2/(1-2t)$。Rayleigh 公式中此项为空间常数，梯度积分的最小值零由常函数取得；故 $\lambda_{\mathcal F}=2/(1-2t)$，导数 $4/(1-2t)^2$。平方公式中 $\operatorname{Ric}=g(t)/(1-2t)$，常密度的 Hessian 为零，故归一质量给导数 $2\cdot2/(1-2t)^2$，相符。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5 解。** 两式相减得 $\nabla^2(f_1-f_2)=0$，取迹 $\Delta(f_1-f_2)=0$。分部积分说明差函数梯度平方积分为零，连通性故差为常数 $C$。归一质量一给 $1=\int e^{-f_1}dV=e^{-C}\int e^{-f_2}dV=e^{-C}$，故 $C=0$。全过程在固定时刻的单个度量上进行，不需要任何 Ricci 流存在或唯一性结论。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**47.1 解。** 当 $\tau$ 乘 $b$ 时，(47.1) 的预因子乘 $b^{-n/2}$。若 $f$ 增加 $C$，权重乘 $e^{-C}$，两项之积要为一恰要求 $C=-(n/2)\log b$。这是固定度量变化的结果；同时将度量乘 $b$ 时体积也会乘 $b^{n/2}$，故此时不需要对 $f$ 加任何常数。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**47.2 解。** $R=0$，常值 $f=\log V-\frac n2\log(4\pi\tau)$，Hessian 和梯度均零。因此 $\mathcal W=f-n$，在 $\tau'=-1$ 下导数 $n/(2\tau)$。式 (47.7) 内张量等于 $-g/(2\tau)$，范数平方 $n/(4\tau^2)$，归一积分后乘 $2\tau$ 正好给上述值。平直稳态模型对于 $\mathcal F$ 取等而对于有限正尺度的 $\mathcal W$ 严格单调。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**47.3 解。** 这里 $c=1-2t=2\tau$，初始体积 $V_0=4\pi$，故 $V=4\pi c=8\pi\tau$、$f=\log2$。$R=2/c=1/\tau$，梯度项零。所以 $\mathcal W=1+\log2-2=\log2-1$，在整个区间恒定。Ricci 为 $g/(2\tau)$，确实满足收缩孤子等号方程。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**47.4 解。** 任意对称张量 $B$ 的特征值给 $|B|^2\ge(\operatorname{tr}B)^2/n$，等号当且仅当它是度量的标量倍数。对 $B=A-g/(2\tau)$ 应用此式，在归一测度下再用 Cauchy–Schwarz，得
+
+$$
+ \begin{aligned}
+ \mathcal W'&=2\tau\int|B|^2dm
+ \ge\frac{2\tau}{n}\int(\operatorname{tr}B)^2dm\\
+ &\ge\frac{2\tau}{n}\left(\int(\operatorname{tr}A-n/(2\tau))dm\right)^2
+ =\frac{2\tau}{n}(E-n/(2\tau))^2.
+ \end{aligned}
+$$
+
+最后使用前文 $E=\int\operatorname{tr}A\,dm$。若 $E\ne n/(2\tau)$，此式直接给严格正的定量下界，强于仅非减。两级取等当且仅当 $B$ 逐点为度量标量倍数，且 $\operatorname{tr}B$ 空间常数（正密度与连续性排除只在零测集出错的情况）；合起来即 $B=cg$，$c$ 为空间常数。估计等号并不要求 $c=0$，只有 $\mathcal W'=0$ 才要求该张量为零。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**47.5 解。** 由 $f=-2\log w-\frac n2\log(4\pi\tau)$，可得
+
+$$
+ \mathcal W=\int_M\left[4\tau|\nabla w|^2+\tau Rw^2-w^2\log w^2\right]dV_g
+             -\frac n2\log(4\pi\tau)-n .
+$$
+
+取测试 $\eta$ 满足 $\int w\eta=0$，这是单位平方范数的一阶约束；由于 $w$ 处处正可用小参数变化并重归一实现。对积分求导并分部积分，除去因子二，得到
+
+$$
+ \int_M \bigl(-4\tau\Delta w+\tau Rw-w\log w^2-w\bigr)\eta\,dV_g=0.
+$$
+
+因为这对所有正交于 $w$ 的光滑测试成立，括号为常数倍 $w$；将 $-w$ 吸入乘子后得
+
+$$
+ -4\tau\Delta w+\tau Rw-w\log w^2=Cw.
+$$
+
+乘以 $w$ 积分，利用单位质量及分部积分，得 $C=\mathcal W+\frac n2\log(4\pi\tau)+n$。这是正光滑归一函数驻值的必要方程；反向该方程也给一阶驻值，但没有证明该驻值为全局最小或在任意给定度量上必存在。
+
+</div>

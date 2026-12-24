@@ -54,6 +54,12 @@
 41. [同一张对象与见证的关系表，从两边建立拓扑为何得到相同持久条带](41_dowker_relation_complexes_and_persistent_duality.md)
 42. [当对象和见证都换了一批，关系持久图怎样用共同对应控制误差](42_dowker_correspondence_interleavings_and_witness_sampling.md)
 
+43. [两条环持续存在时，为什么还要问它们的上同调杯积是不是同一个面](43_persistent_cohomology_ring_cup_length_and_product_ranks.md)
+44. [杯积也怕测量误差吗，为什么稳定性必须把整段时间向内收缩](44_persistent_cup_erosion_stability_and_same_barcode_examples.md)
+
+45. [把持久图投影到每条直线上，怎样用对角线补点得到真正的距离](45_sliced_wasserstein_signed_projection_metric_and_stability.md)
+46. [切片距离为何自然生成正定核，又怎样把无穷多个投影方向化成有限个角区间](46_sliced_wasserstein_negative_type_exact_angles_and_compactness.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -83,3 +89,7 @@
 第三十九章从任一非零链主元建立显式链收缩与零时差精确滤过约化，并给正间隔精确分块条件；第四十章使用实际像子空间继承滤过，证明非对称受控同伦及原时钟、半步前移后的尖锐瓶颈保证。
 
 第四十一章以关系的两份反单调面映射证明 Dowker 同伦等价及其持久自然性；第四十二章用双侧对应和邻接同伦构造交错，给出单侧见证抽样、时钟前移和与 Čech/Rips 半径比较的误差界。
+
+第四十三、四十四章从上链杯积与 Leibniz 公式建立持久像环、杯长和乘积秩；用空间交错的两端向内收缩证明侵蚀与持续长度稳定，再以环面/球圆楔和的锥化滤过区分完全相同的普通条形码。
+
+第四十五章以持久图对角补偿有符号测度、一维累积差和投影排序证明切片Wasserstein度量及W1稳定性；第四十六章从整数阈值获得平方Hilbert表示与严格正定核，建立有限角区间积分和紧有界图族的逆拓扑连续性。

@@ -5016,3 +5016,1074 @@ $$
 控制；$r\ge1$ 使逐坐标倒权重可积。Fourier 反演和绝对积分给有界连续函数及同一一致范数界。若 $f_n$ 为定义完备化的光滑 Cauchy 序列，则它在一致范数下亦 Cauchy，极限连续，且各 $f_n$ 在 $\Omega$ 外零，所以极限也在那里零。另一方面范数控制 $L^2$ 差，故该一致极限和完备化的 $L^2$ 元素为同一代表。若 $r=0$，空间权重固定为常数且倒权重在全空间不可积。取光滑紧支撑 bump $\phi$ 且 $\phi(0)=1$，固定内点 $x_0$，设 $f_\epsilon(x)=\epsilon^{-d/2}\phi((x-x_0)/\epsilon)$。充分小 $\epsilon$ 使其支撑在内部，$\|f_\epsilon\|_2=\|\phi\|_2$，但 $f_\epsilon(x_0)=\epsilon^{-d/2}\to\infty$，所以纯 $L^2$ 范数无法控制点取值。
 
 </div>
+
+## 第八十七章
+
+<div data-mb-solution="ch87-ex01-answer" data-mb-for="ch87-ex01">
+
+$U_1(-2)$ 均匀于 $[-4,-2]$，$U_2(5)$ 均匀于 $[5,10]$。由独立性，联合密度为
+
+$$
+\frac1{2\cdot5}\mathbf 1_{[-4,-2]\times[5,10]}(x)=\frac1{10}\mathbf 1_{[-4,-2]\times[5,10]}(x).
+$$
+
+盒的面积为10，总质量为一；任何盒内点的坐标乘积绝对值至少为10，与原频率的坐标乘积绝对值一致地给出下界。
+
+</div>
+<div data-mb-solution="ch87-ex02-answer" data-mb-for="ch87-ex02">
+
+对固定非零频率 $y$，随机点的每条边长为 $(b-1)|y_i|$，密度为 $1/[(b-1)^d\prod_i|y_i|]$。其支撑仍在 $D_N$。若给定 $x$ 被该频率盒覆盖，则 $y_i$ 与 $x_i$ 同号，且 $|x_i|/b\le|y_i|\le|x_i|$。设 $p_x=\prod|x_i|$，候选盒体积为 $(1-1/b)^dp_x$，候选数至多 $1+(1-1/b)^dp_x/N$。每项密度至多 $b^d/[(b-1)^dp_x]$，因此
+
+$$
+\lambda_{N,b}(x)\le\left(\frac b{b-1}\right)^d\frac1{p_x}+\frac1N
+\le\frac{1+(b/(b-1))^d}{N}
+$$
+
+于 $D_N$。使用 Tonelli 把频率密度积分起来即得推广。若 $b$ 非常接近1，这个界的常数可以很大；不能据此认为完全没有膨胀时仍有统一密度。
+
+</div>
+<div data-mb-solution="ch87-ex03-answer" data-mb-for="ch87-ex03">
+
+固定 $U$ 后取 $f_j\in C_c^\infty((0,1)^d)$ 逼近 $f\in H_{\rm mix,0}^r$。连续代表估计给 $f_j\to f$ 一致，节点数和权重有统一界，所以关于 $V$ 的求积也一致收敛。在第86.1节的离散 Bessel 估计中取 $\Lambda=S(U)\mathbb Z^d$，其最大范数分离性仍至少1（坐标乘积差至少 $N$）。因此
+
+$$
+\sum_m|\widehat f_j(S(U)m)-\widehat f(S(U)m)|^2
+\le C_d\|f_j-f\|_2^2\longrightarrow0.
+$$
+
+固定 $U$ 的条件均方等式两端均收敛，故对 $f$ 仍成立。均匀平移使 $e^{2\pi i m\cdot V}$ 的不同频率在积分中正交；独立于 $U$ 则保证给定膨胀后的条件分布仍为该均匀分布。若不满足这些条件，一般不能再用原正交公式，必须单独检查条件平移分布的 Fourier 系数。
+
+</div>
+<div data-mb-solution="ch87-ex04-answer" data-mb-for="ch87-ex04">
+
+只用一个 $U$ 时，给定非零 $y=Tm$，随机频率落在直线线段 $[y,2y]$ 上。在 $d\ge2$ 时此线段的 $d$ 维 Lebesgue 测度是零，故其概率测度对 Lebesgue 测度不是绝对连续的。
+
+选择任意一个 $m_0\ne0$，令 $h=\mathbf 1_{[Tm_0,2Tm_0]}$。由于该线段包含于 $D_N$，有 $\int_{D_N}h(x)dx=0$，但
+
+$$
+\mathbb E_U\sum_{m\ne0}h(UTm)\ge\mathbb E_U h(UTm_0)=1.
+$$
+
+因此同类连续积分控制对所有非负可测函数必失败。本例只否定这个密度论证，不自动否定对某些更窄函数类可能成立的其他估计。
+
+</div>
+<div data-mb-solution="ch87-ex05-answer" data-mb-for="ch87-ex05">
+
+设 $Q_1,\ldots,Q_k$ 独立同分布，$\overline Q=k^{-1}\sum_i Q_i$。由每个规则无偏，平均仍无偏。若 $E_i=Q_i-I$，不同误差独立、均值零（对复函数用共轭乘积），故
+
+$$
+\mathbb E|\overline Q-I|^2=k^{-2}\sum_i\mathbb E|E_i|^2=k^{-1}\mathbb E|Q_1-I|^2.
+$$
+
+由单规则误差界及 $N\asymp n/k$，
+
+$$
+\left(\mathbb E|\overline Q-I|^2\right)^{1/2}
+\le C k^{-1/2}(n/k)^{-r-1/2}\|f\|
+=C k^r n^{-r-1/2}\|f\|.
+$$
+
+这里 $r>0$，故在固定总预算、仅比较此最坏误差上界时，拆成很多小规则并不优于一个充分大的规则。不过重复独立查询可用于估计实际随机误差；那是另一项目标。
+
+</div>
+
+## 第八十八章
+
+<div data-mb-solution="ch88-ex01-answer" data-mb-for="ch88-ex01">
+
+$\int_0^1t^2(1-t)^2dt=1/3-1/2+1/5=1/30$，所以 $c_2=30$，
+
+$$
+\psi(t)=10t^3-15t^4+6t^5,\qquad
+\psi'(t)=30t^2(1-t)^2.
+$$
+
+$\psi'(1/2)=30/16=15/8$，积分 $\int_0^1\psi'=1$ 由端点 $\psi(1)=1,\psi(0)=0$ 得到。因为变换函数为 $f(\psi(t))\psi'(t)$，即使 $f(0),f(1)$ 非零，额外的 $\psi'$ 在两个端点都二阶消失。变换函数的零延拓因而可保持所需的一阶 Sobolev 正则性；不必改动原数据边界值。
+
+</div>
+<div data-mb-solution="ch88-ex02-answer" data-mb-for="ch88-ex02">
+
+直接求导得
+
+$$
+(f(\psi)\psi')'=f'(\psi)(\psi')^2+f(\psi)\psi''.
+$$
+
+由 $|a+b|^2\le2|a|^2+2|b|^2$，再换元 $x=\psi(t)$，可得
+
+$$
+\|(T_\psi f)'\|_2^2\le
+2\|\psi'^3\|_\infty\|f'\|_2^2
++2\|(\psi'')^2/\psi'\|_\infty\|f\|_2^2.
+$$
+
+第一项中的 $\psi'^3$ 来自 $(\psi')^4$ 除掉 Jacobian $\psi'$。对 $p=2$，$\psi''=60t(1-t)(1-2t)$，所以在开区间
+
+$$
+\frac{(\psi'')^2}{\psi'}=120(1-2t)^2\le120,\qquad
+\psi'^3\le(15/8)^3.
+$$
+
+同时 $\|T_\psi f\|_2^2\le\|\psi'\|_\infty\|f\|_2^2$。连同导数估计给出完整一维一阶范数界。
+
+</div>
+<div data-mb-solution="ch88-ex03-answer" data-mb-for="ch88-ex03">
+
+固定 $y$，对第一坐标用一元不等式得
+
+$$
+|f(x,y)|\le\int_0^1|f(s,y)|ds+\int_0^1|\partial_1 f(s,y)|ds .
+$$
+
+对右侧每个被积函数，在第二坐标同样应用一元不等式，升为二维积分，得到
+
+$$
+|f(x,y)|\le \|f\|_1+\|\partial_1f\|_1+\|\partial_2 f\|_1+\|\partial_1\partial_2 f\|_1
+\le 2\|f\|_{\mathcal H^1}.
+$$
+
+最后使用立方体积为一的 $L^2$ 到 $L^1$ 界，再对四项用 Cauchy–Schwarz。若光滑函数序列在 $\mathcal H^1$ 中 Cauchy，则由此式在一致范数中 Cauchy，从而收敛至连续函数，此连续极限也等于原 $L^2$ 极限几乎处处。两个等价序列之差范数趋零，故产生同一连续代表。该界也对连续代表保持成立。
+
+</div>
+<div data-mb-solution="ch88-ex04-answer" data-mb-for="ch88-ex04">
+
+同样定义 $M$ 个符号及幅值 $aM^{-r}$。范数估计仍与 $M$ 无关，给定预算 $n$ 的算法最多确定 $n$ 个符号。于是平均平方误差至少 $\lambda^2 M^{-2r-2}(M-n)$。取 $M=cn$，则此量为
+
+$$
+\lambda^2 n^{-2r-1}\frac{c-1}{c^{2r+2}}.
+$$
+
+对 $c>1$，函数 $(c-1)c^{-2r-2}$ 的导数为
+
+$$
+c^{-2r-3}\big(2r+2-(2r+1)c\big).
+$$
+
+它在 $c_*=(2r+2)/(2r+1)$ 处由正变负，且两端趋零，因此这是唯一最大点。整数预算下可选附近整数 $M>n$ 并重新计算常数；正文用简单的 $M=2n$ 已足以确定最优指数。
+
+</div>
+<div data-mb-solution="ch88-ex05-answer" data-mb-for="ch88-ex05">
+
+对固定算法种子及观测历史 $\mathcal H$，设已知符号指标集为 $K$，真实积分为 $Z=\lambda M^{-r-1}\sum_j\epsilon_j$。未读符号在该条件下独立且对称，故
+
+$$
+\mathbb E[Z\mid\mathcal H]=\lambda M^{-r-1}\sum_{j\in K}\epsilon_j,\quad
+\operatorname{Var}(Z\mid\mathcal H)=\lambda^2 M^{-2r-2}(M-|K|).
+$$
+
+对任意由历史确定的估计 $a(\mathcal H)$，展开平方误差，交叉项的条件均值为零，有
+
+$$
+\mathbb E[(Z-a(\mathcal H))^2\mid\mathcal H]
+=\operatorname{Var}(Z\mid\mathcal H)+(\mathbb E[Z\mid\mathcal H]-a(\mathcal H))^2 .
+$$
+
+因此条件均值恰为最优估计，条件方差是精确最小值。即使将输出任意非线性化，第二项仍非负。自适应选点能改变已知指标集 $K$，但每一步的位置由已有历史决定，任何未读符号都不参与确定下一位置；若下一观测非零，也至多暴露其中一个。由逐步归纳，每个历史条件下未读符号仍独立均匀。于是 $|K|\le n$ 保证同样的方差下界，算法种子的随机性无法使这一逐条件不等式失效。
+
+</div>
+
+## 第八十九章
+
+<div data-mb-solution="ch89-ex01-answer" data-mb-for="ch89-ex01">
+
+因为倒权重为非负乘积，Tonelli 给
+
+$$
+\int_{\mathbb R^d}w_{\boldsymbol r}(\xi)^{-1}d\xi
+=\prod_i\int_\mathbb R (1+|2\pi\xi_i|^2)^{-r_i}d\xi_i .
+$$
+
+每个一维积分在任意有限区间有限，且在 $|\xi_i|\to\infty$ 被积函数与 $|\xi_i|^{-2r_i}$ 相差常数因子，所以可积恰当且仅当 $2r_i>1$。所有一维积分均严格正，因而乘积有限当且仅当每个 $r_i>1/2$。
+
+在该条件下，可在 Fourier 反演中用 Cauchy–Schwarz 得 $\|f\|_\infty\le\|\widehat f\|_1\le\|w_{\boldsymbol r}^{-1}\|_1^{1/2}\|f\|_{\boldsymbol r}$，从而控制所有点的取值。条件未满足时，该特定积分证明失效；此处没有单凭积分发散就断言其他具有额外结构的函数空间也不能控制点值。
+
+</div>
+<div data-mb-solution="ch89-ex02-answer" data-mb-for="ch89-ex02">
+
+实数 $a,b$ 满足 $|a+b|^2\le2|a|^2+2|b|^2$，故
+
+$$
+1+|2\pi(a+b)|^2\le2(1+|2\pi a|^2)(1+|2\pi b|^2).
+$$
+
+以 $a=\xi_i,b=\lambda_i-\xi_i$ 逐坐标替入、取 $r_i/2$ 次方并相乘，得到 $\sqrt{w_{\boldsymbol r}(\lambda)}\le 2^{(\sum_i r_i)/2}\sqrt{w_{\boldsymbol r}(\xi)}\sqrt{w_{\boldsymbol r}(\lambda-\xi)}$。
+
+对任意中心 $\xi$，分离点在最大范数半径 $j+1$ 的闭盒中至多 $(2j+3)^d$ 个：其中心边长1的开盒两两不交，而且都包含在半径 $j+3/2$ 的扩展盒中。利用 $K(z)\le C_M(1+\|z\|_\infty)^{-M}$ 及整数距离分层，
+
+$$
+\sum_{\lambda\in\Lambda}K(\lambda-\xi)
+\le C_M\sum_{j=0}^\infty (2j+3)^d(1+j)^{-M}<\infty
+$$
+
+对 $\xi$ 一致成立，只要 $M>d+1$。此界即与 $\Lambda$ 的数量和具体位置无关的统一主控。
+
+</div>
+<div data-mb-solution="ch89-ex03-answer" data-mb-for="ch89-ex03">
+
+$r_*=1,\nu=2$，非临界坐标为第二坐标。若 $s_2=t$、总层级 $\ell$，第一、第三坐标的层级合计 $\ell-t$，共有 $\ell-t+1$ 种。权重因子为 $2^{-2(3/2-1)t}=2^{-t}$，故
+
+$$
+\sum_{s_1+s_2+s_3=\ell}2^{-2\sum_i(r_i-r_*)s_i}
+=\sum_{t=0}^\ell(\ell-t+1)2^{-t}\le2(\ell+1).
+$$
+
+代入倒权重层级和，得到 $O(N^{-2}(1+\log N))$；开平方后确定性误差率为
+
+$$
+|Q_N(f)-I(f)|\le C N^{-1}(1+\log N)^{1/2}\|f\|_{\boldsymbol r}.
+$$
+
+对数的平方根来自两个临界方向，而不是总维数3。
+
+</div>
+<div data-mb-solution="ch89-ex04-answer" data-mb-for="ch89-ex04">
+
+这里 $r_*=3/4,\nu=1$，第二坐标非临界。给定总层级 $\ell$，固定非临界层级 $s_2=t$ 后，临界坐标 $s_1=\ell-t$ 唯一确定。因此
+
+$$
+\sum_{s_1+s_2=\ell}2^{-2\sum_i(r_i-r_*)s_i}
+=\sum_{t=0}^\ell 2^{-t}\le2 .
+$$
+
+由 $2r_*-1=1/2$，取 $L=\lceil\log_2N\rceil$，
+
+$$
+\frac1N\sum_{\ell\ge L}2^{-\ell/2}
+=\frac{2^{-L/2}}{N(1-2^{-1/2})}
+=O(N^{-3/2}).
+$$
+
+所以倒权重尾和是 $O(N^{-3/2})$，确定性误差上界为 $CN^{-3/4}\|f\|_{\boldsymbol r}$。单临界方向只允许一个剩余层级，未产生多项式层级计数，因而没有对数因子。
+
+</div>
+<div data-mb-solution="ch89-ex05-answer" data-mb-for="ch89-ex05">
+
+若 $r_i\in\mathbb N$，二项式展开给
+
+$$
+w_{\boldsymbol r}(\xi)=\sum_{0\le\alpha_i\le r_i}
+\left(\prod_i\binom{r_i}{\alpha_i}\right)|\prod_i(2\pi \xi_i)^{\alpha_i}|^2.
+$$
+
+逐项积分并使用 Fourier 微分公式及 Plancherel，
+
+$$
+\|f\|_{\boldsymbol r}^2=\sum_{0\le\alpha_i\le r_i}
+\left(\prod_i\binom{r_i}{\alpha_i}\right)\|\partial^\alpha f\|_2^2.
+$$
+
+第89.2节的证明不需要这个有限和：用固定支撑引入 $\chi$，在 Fourier 侧直接利用 $\sqrt w$ 的乘法比较与快速衰减，再对离散频率用分离计数和 Cauchy–Schwarz。因此只要求权重指数为相应正实数，即可证明同样的加权取样界；不需要给每个分数阶导数赋予局部支撑性质。
+
+</div>
+
+## 第九十章
+
+<div data-mb-solution="ch90-ex01-answer" data-mb-for="ch90-ex01">
+
+由条件平移方差公式及第87章密度引理，$\mathbb E|Q-I|^2\le(2^d+1)N^{-1}\int_{D_N}|\widehat f|^2$。在 $D_N$，因为所有 $r_i\ge r_*$ 且每个权重的底数至少一，
+
+$$
+w_{\boldsymbol r}(\xi)\ge\prod_i(1+|2\pi\xi_i|^2)^{r_*}
+\ge(2\pi)^{2dr_*}N^{2r_*}.
+$$
+
+于是 $\int_{D_N}|\widehat f|^2\le(2\pi)^{-2dr_*}N^{-2r_*}\|f\|_{\boldsymbol r}^2$，代入并开平方，得随机误差上界 $CN^{-r_*-1/2}\|f\|_{\boldsymbol r}$。当 $\boldsymbol r=(2/3,1,5/4)$，$r_*=2/3$，指数为 $2/3+1/2=7/6$，即 $O(N^{-7/6})$。这里没有依赖最小指数是否为整数。
+
+</div>
+<div data-mb-solution="ch90-ex02-answer" data-mb-for="ch90-ex02">
+
+设 $v=M^{-3/4}\sum_j\epsilon_j\varphi(Mx-j)$，$|\epsilon_j|\le1$。由不交支撑及一元缩放，
+
+$$
+\|v\|_2^2\le M^{-3/2}\|\varphi\|_2^2,\qquad
+\|v'\|_2^2\le M^{1/2}\|\varphi'\|_2^2 .
+$$
+
+因此 $\|v\|_{(0)}^2=O(M^{-3/2})$，$\|v\|_{(1)}^2=\|v\|_2^2+\|v'\|_2^2=O(M^{1/2})$。由相邻整数插值（$\theta=3/4$），
+
+$$
+\|v\|_{(3/4)}^2
+\le(\|v\|_{(0)}^2)^{1/4}(\|v\|_{(1)}^2)^{3/4}
+\le C M^{-(3/2)/4+(1/2)(3/4)}=C.
+$$
+
+次数恰好抵消，故范数一致有界，而且与符号配置无关。
+
+</div>
+<div data-mb-solution="ch90-ex03-answer" data-mb-for="ch90-ex03">
+
+对整数 $u\ge0$，普通微分保持各 bump 的支撑，且
+
+$$
+v_\epsilon^{(u)}(x)=M^{u-s}\sum_j\epsilon_j\varphi^{(u)}(Mx-j).
+$$
+
+不同 $j$ 的被积函数支撑不交，所以平方范数可直接相加。再令 $y=Mx-j$，每项积分因子为 $1/M$，得到
+
+$$
+\|v_\epsilon^{(u)}\|_2^2=M^{2u-2s-1}\|\varphi^{(u)}\|_2^2\sum_j|\epsilon_j|^2.
+$$
+
+一般分数阶 Fourier 导数由乘子定义，不再是局部微分，其作用后的函数可在原支撑之外非零，所以原 bump 支撑不交不意味着分数阶导数支撑不交，也不能直接抹去所有交叉内积。正文使用两个相邻整数阶的精确缩放及 Fourier 权重 Hölder 插值，避开这个障碍。
+
+</div>
+<div data-mb-solution="ch90-ex04-answer" data-mb-for="ch90-ex04">
+
+使用 $M>n$ 个符号，固定算法种子，任意历史至多揭示 $n$ 个符号；剩余独立均匀符号至少 $M-n$ 个，故真实积分的条件方差至少 $\lambda^2 M^{-2s-2}(M-n)$。取 $M=cn$（忽略整数约束），得到
+
+$$
+\lambda^2 n^{-2s-1}(c-1)c^{-2s-2}.
+$$
+
+对 $c>1$，常数因子导数为 $c^{-2s-3}[(2s+2)-(2s+1)c]$。因此最大点为 $c=(2s+2)/(2s+1)$，在其左侧递增、右侧递减。取 $M=2n$ 不一定优化常数，但仍保证相同的最优代数阶；可取附近整数，并依据原始公式调整常数。
+
+</div>
+<div data-mb-solution="ch90-ex05-answer" data-mb-for="ch90-ex05">
+
+在零输入上运行确定性算法，其每一步查询由此前全零的观测值确定。记录至多 $n$ 个位置后，选 $M=2n$ 个第一坐标条带的未被查询部分构造 $f_+$：在未查询条带取系数1，其余取0。另令 $f_-=-f_+$。两函数在记录的全部位置均为零（条带边界处 bump 也为零）。归纳地，算法在任一非零输入上的第一步位置与零输入相同，所获值同为零；若前 $j$ 步相同，则下一位置与零输入仍相同，所获值也同为零。故在全部步骤及输出上不可区分。
+
+两输入积分相反且绝对值至少 $\lambda (2n)^{-s-1}n$，所以共同输出无法同时在这一量以下逼近两个积分。这给确定性最坏误差下界 $c n^{-s}$。
+
+第89章的确定性上界是 $Cn^{-s}(1+\log n)^{(\nu-1)/2}$。当唯一最弱方向（$\nu=1$）时，与下界完全匹配；多于一个最弱方向时，本下界并未匹配上界的对数因子，尚不能由这一论证确定完全最优的对数率。
+
+</div>
+
+## 第九十一章
+
+<div data-mb-solution="ch91-ex01-answer" data-mb-for="ch91-ex01">
+
+对每个方向 $i$ 有 $2^{j_i}$ 个二进开区间，笛卡尔积形成 $\prod_i2^{j_i}=2^m$ 个开盒。每个样本点投影在至多一个盒内部，因为同层一维开区间不交；若在网格边界，则不属于任何盒内部。故至多 $n$ 个盒内有样本，至少 $2^m-n$ 个开盒内无样本。
+
+设 $\varphi$ 紧支撑于 $(0,1)$，则乘积 $\prod_i\varphi(2^{j_i}x_i-k_i)$ 的支撑紧包含于对应开盒。因此空盒内的函数不可能在任何样本点非零，网格边界的样本也处处取零。盒内函数积分随变量替换产生因子 $2^{-m}$，每个空盒贡献 $2^{-m}(\int\varphi)^\nu$。当 $2^m\ge2n$ 时至少半数盒为空，故每层总积分至少 $(\int\varphi)^\nu/2$。
+
+</div>
+
+<div data-mb-solution="ch91-ex02-answer" data-mb-for="ch91-ex02">
+
+逐坐标求导，
+
+$$
+\partial^{\boldsymbol\beta}F_{\boldsymbol j}
+=\sum_{\boldsymbol k\in\mathcal E_{\boldsymbol j}}
+\prod_i2^{j_i\beta_i}\varphi^{(\beta_i)}(2^{j_i}x_i-k_i).
+$$
+
+由于所有求导项仍支撑在彼此不交的盒内部，平方范数恰为各项的平方范数之和，再逐坐标换元，得到
+
+$$
+\|\partial^{\boldsymbol\beta}F_{\boldsymbol j}\|_2^2
+=|\mathcal E_{\boldsymbol j}|\,2^{-m}\prod_i 2^{2j_i\beta_i}
+\|\varphi^{(\beta_i)}\|_2^2.
+$$
+
+因空盒数不超过 $2^m$，当每个 $\beta_i\in\{0,M\}$ 时范数至多 $C 2^{\sum_i j_i\beta_i}$。在频带 $I_{\boldsymbol l}$ 上，若 $l_i>j_i$，该坐标必有 $l_i\ge1$，从而 $|2\pi\xi_i|\ge2\pi 2^{l_i-1}$。选择这些方向的 $\beta_i=M$，其余为0，由 Plancherel 得
+
+$$
+\|\widehat F_{\boldsymbol j}\mathbf1_{I_{\boldsymbol l}}\|_2
+\le C 2^{-M\sum_{l_i>j_i}(l_i-j_i)}.
+$$
+
+乘权重上界 $C2^{s|\boldsymbol l|_1}$，拆成 $2^{s|\boldsymbol j|_1}$ 乘坐标比例，得高频衰减 $2^{-(M-s)(l_i-j_i)}$ 与低频衰减 $2^{-s(j_i-l_i)}$。若 $l_i=0$，必是低频方向，不需要对接近零的 Fourier 乘子取倒数，而其权重有统一常数上界。取两种衰减指数的最小值 $\delta>0$ 就得到统一核。
+
+</div>
+
+<div data-mb-solution="ch91-ex03-answer" data-mb-for="ch91-ex03">
+
+对有限支撑核 $K$，卷积是平移 $h(\cdot-u)$ 的有限线性组合，$\ell^2$ 三角不等式与平移等距性给 $\|K*h\|_2\le\sum_u|K(u)|\|h\|_2$。一般 $\ell^1$ 核用有限截断逼近，右侧尾和趋零，所得卷积在 $\ell^2$ 完备性下收敛，估计保持。这里 $K(u)=2^{-\delta|u|_1}$ 的和恰为
+
+$$
+\left(\frac{1+2^{-\delta}}{1-2^{-\delta}}\right)^\nu<\infty.
+$$
+
+由前题频带估计，$F=\sum_{\boldsymbol j\in\mathcal J_m}F_{\boldsymbol j}$ 的频带权重能量根被 $C2^{sm}(K*\mathbf1_{\mathcal J_m})(\boldsymbol l)$ 控制。所有频带不相交，所以总能量根是各频带根的 $\ell^2$ 范数；用卷积估计后，$\|\mathbf1_{\mathcal J_m}\|_{\ell^2}=\sqrt{J_m}$，得到 $C2^{sm}\sqrt{J_m}$。直接在整个 Fourier 空间使用三角不等式只会给出与 $J_m$ 成正比的界，不能捕捉不同尺度频带间的衰减。
+
+</div>
+
+<div data-mb-solution="ch91-ex04-answer" data-mb-for="ch91-ex04">
+
+先将算法作用于恒零函数并记录其实际查询点 $P$，至多 $n$ 个。令 $m$ 是满足 $2^m\ge2n$ 的最小整数，构造归一化函数
+
+$$
+f(x)=c2^{-sm}J_m^{-1/2}
+\sum_{\boldsymbol j\in\mathcal J_m}F_{\boldsymbol j}(x_1,\ldots,x_\nu)
+\prod_{i>\nu}\eta(x_i).
+$$
+
+前题给出其混合范数不超过1（选择统一的小正常数 $c$），且在 $P$ 上为零。算法的初次查询对三种输入相同，因为尚无历史。若此前查询与结果相同，则确定性自适应规则的下一查询及停止判断相同；下一查询已在 $P$ 中，三种输入结果仍为零。归纳证明全部历史与输出相同。
+
+设输出为 $a$。$|a-I(f)|+|a+I(f)|\ge2 I(f)$，故最坏误差至少 $I(f)$。每层积分有统一正常数下界，故
+$I(f)\ge c'2^{-sm}\sqrt{J_m}$。由 $2^m<4n$ 与 $J_m=\binom{m+\nu-1}{\nu-1}\asymp(1+m)^{\nu-1}$，得到
+$c''n^{-s}(1+\log n)^{(\nu-1)/2}$。该下界适用于非线性恢复和自适应取点，因它只依赖相同观测历史。
+
+</div>
+
+<div data-mb-solution="ch91-ex05-answer" data-mb-for="ch91-ex05">
+
+由第91章及第89至90章上界，确定性最优阶为 $n^{-s}(1+\log n)^{(\nu-1)/2}$，随机均方根最优阶为 $n^{-s-1/2}$：
+
+| $\boldsymbol r$ | $s$ | $\nu$ | 确定性 | 随机均方根 |
+|---|---:|---:|---|---|
+| $(1,2,3)$ | 1 | 1 | $n^{-1}$ | $n^{-3/2}$ |
+| $(3/2,3/2,2)$ | $3/2$ | 2 | $n^{-3/2}(1+\log n)^{1/2}$ | $n^{-2}$ |
+| $(2,2,2,3)$ | 2 | 3 | $n^{-2}(1+\log n)$ | $n^{-5/2}$ |
+
+若只取一种盒形状，便只有一层函数；它的积分是统一常数，混合能量至多 $C2^{sm}$，归一化后只给 $n^{-s}$。额外的对数来自同一体积的不同矩形形状数 $J_m\asymp(1+m)^{\nu-1}$，相加后积分增长为 $J_m$，近正交使能量只增长为 $\sqrt{J_m}$，两者之比产生对数平方根。
+
+</div>
+
+## 第九十二章
+
+<div data-mb-solution="ch92-ex01-answer" data-mb-for="ch92-ex01">
+
+$l=0$ 时条件 $1\le1+|k|<2$ 仅允许 $k=0$。若 $l\ge1$，则 $|k|$ 为从 $2^l-1$ 到 $2^{l+1}-2$ 的连续 $2^l$ 个正整数，每个有两种符号，因此 $|A_l|=2^{l+1}$。矩形频带中的权重介于 $2^{\sum_i r_i l_i}$ 与 $2^{\sum_i r_i l_i+\sum_i r_i}$ 之间，格点数介于 $2^{|\boldsymbol l|_1}$ 与 $2^d2^{|\boldsymbol l|_1}$ 之间。
+
+如果 $\sum_i r_i l_i\le\log_2 T-\sum_i r_i$，该频带的全部点进入 $\Lambda(T)$；反之若它有任意点进入，必有 $\sum_i r_i l_i\le\log_2T$。求和得到所需夹逼。若另一权重 $\widetilde W$ 满足 $cW\le\widetilde W\le CW$，则 $\Lambda(T/C)\subset\widetilde\Lambda(T)\subset\Lambda(T/c)$。固定缩放不改变 $T^{1/s}(1+\log T)^{\nu-1}$ 的数量级，因此权重等价保持最终结果。
+
+</div>
+
+<div data-mb-solution="ch92-ex02-answer" data-mb-for="ch92-ex02">
+
+取 $q=\lfloor t/s\rfloor$，和式 $S_*(t)=\sum_{j=0}^{q}2^j\binom{j+\nu-1}{\nu-1}$ 的最后一项给下界 $2^q\binom{q+\nu-1}{\nu-1}$；用二项式系数的单调性及几何和给上界 $2^{q+1}\binom{q+\nu-1}{\nu-1}$。故 $S_*(t)\asymp2^{t/s}(1+t)^{\nu-1}$。
+
+分组非临界指标 $\boldsymbol v$，其对应临界部分预算为 $L-\sum_{i>\nu}r_i v_i$。代入上式并用其中多项式因子至多 $(1+L)^{\nu-1}$，得到
+
+$$
+S(L)\le C2^{L/s}(1+L)^{\nu-1}
+\prod_{i>\nu}(1-2^{1-r_i/s})^{-1}.
+$$
+
+下界取全部非临界指标为零。若 $\nu=1$，格点数为 $T^{1/s}$ 量级，没有对数；若 $\nu=d$，格点数为 $T^{1/s}(1+\log T)^{d-1}$，因为所有方向共享最小光滑指数。
+
+</div>
+
+<div data-mb-solution="ch92-ex03-answer" data-mb-for="ch92-ex03">
+
+对 Fourier 基按权重非减排列，前 $n$ 项正交投影的尾平方误差满足
+
+$$
+\sum_{j>n}|\widehat f(\boldsymbol k_j)|^2
+\le w_{n+1}^{-2}\sum_{j>n}w_j^2|\widehat f(\boldsymbol k_j)|^2
+\le\sigma_{n+1}^2.
+$$
+
+这是使用 $n$ 个 Fourier 积分读数可达到的上界。对任意其他算法，在零函数上取得其至多 $n$ 个连续线性泛函，并将它们限制在前 $n+1$ 个 Fourier 基的线性空间，齐次系统的核有非零向量 $g$。将它归一化使 $H_{\boldsymbol r}$ 范数为1，可知其 $L^2$ 范数至少 $1/w_{n+1}$。由于所有这些泛函在 $g$ 上为零，对 $g,-g,0$ 的实际自适应过程逐步归纳仍一致，最终输出同一 $h$。
+
+三角不等式 $\|g-h\|_2+\|-g-h\|_2\ge 2\|g\|_2$ 给下界。实值空间时，常数基加每对 $k,-k$ 的归一化实余弦和正弦，具有相同的逐基权重和正交性；实维数恰一个常数再加每对两个，故按实线性条件得到同样证明。
+
+</div>
+
+<div data-mb-solution="ch92-ex04-answer" data-mb-for="ch92-ex04">
+
+第一种 $s=1,\nu=2$，所以
+
+$$
+|\Lambda(T)|\asymp T(1+\log T),\quad
+a_n\asymp n^{-1}(1+\log n),\quad
+n(\epsilon)\asymp\epsilon^{-1}(1+\log(1/\epsilon)).
+$$
+
+第二种 $s=2,\nu=3$，因此
+
+$$
+|\Lambda(T)|\asymp T^{1/2}(1+\log T)^2,\quad
+a_n\asymp n^{-2}(1+\log n)^4,\quad
+n(\epsilon)\asymp\epsilon^{-1/2}(1+\log(1/\epsilon))^2.
+$$
+
+其中信息预算也可不显式反解 $a_n$，直接按阈值 $W<1/\epsilon$ 保留所有奇异值大于 $\epsilon$ 的方向即可；下界说明这些方向数是必需的，阈值相等一层的处理不改变数量级。
+
+</div>
+
+<div data-mb-solution="ch92-ex05-answer" data-mb-for="ch92-ex05">
+
+若各 $r_i>1/2$，则 $\sum_{\boldsymbol k}W(\boldsymbol k)^{-2}<\infty$。Cauchy–Schwarz 给
+
+$$
+\sum_{\boldsymbol k}|\widehat f(\boldsymbol k)|
+\le\|f\|_{H_{\boldsymbol r}}
+\left(\sum_{\boldsymbol k}W(\boldsymbol k)^{-2}\right)^{1/2}.
+$$
+
+因此 Fourier 级数绝对一致收敛，表示一个连续版本，每个点值有界线性。
+
+若 $0<r_1\le1/2$，令 $S_N=\sum_{k=-N}^N (1+|k|)^{-2r_1}$，它随 $N\to\infty$ 发散。取
+
+$$
+f_N(x)=S_N^{-1/2}\sum_{k=-N}^N(1+|k|)^{-2r_1}e^{2\pi ikx_1}.
+$$
+
+由于仅在第一坐标非零，范数平方为 $S_N^{-1}\sum_{k=-N}^N(1+|k|)^{-2r_1}=1$。而 $f_N(0)=\sqrt{S_N}\to\infty$。此构造还是实值的，因为相反频率系数成对相同。因此点值泛函在整个 Hilbert 空间上不能有界延拓。可是每个 Fourier 系数总满足 $|\widehat f(k)|\le W(k)^{-1}\|f\|_{H_{\boldsymbol r}}$，所以仍然是连续线性信息；本章线性信息误差的结论依旧适用。
+
+</div>
+
+## 第九十三章
+
+<div data-mb-solution="ch93-ex01-answer" data-mb-for="ch93-ex01">
+
+每个 Fourier 基函数绝对值处处为1，所以 $\|v(x)\|^2=m$。Gram 期望的第 $(j,k)$ 项为 $\int\overline{e_j(x)}e_k(x)dx$，由环面上的 Fourier 正交关系恰为 Kronecker 符号。令 $Y=vv^*$，则 $Y^2=v(v^*v)v^*=mY$，故 $Y/m$ 是正交投影，$Y$ 的特征值为 $m$ 及其余零值。由谱函数计算，对实 $t$，
+
+$$
+e^{-tY}=I_m+(e^{-tm}-1)Y/m.
+$$
+
+因此当 $X$ 为均匀点时，$\mathbb E e^{-tY}=[1+(e^{-tm}-1)/m]I_m$。这条标量倍数单位矩阵的期望恒等式，正好用于后续非交换迹的条件计算。
+
+</div>
+
+<div data-mb-solution="ch93-ex02-answer" data-mb-for="ch93-ex02">
+
+令 $\alpha=1+(e^{-tm}-1)/m$，$S_i=\sum_{j\le i}Y_j$。使用 Golden–Thompson 得
+
+$$
+\operatorname{tr}e^{-t S_i}\le
+\operatorname{tr}(e^{-t S_{i-1}}e^{-tY_i}).
+$$
+
+给定前 $i-1$ 次位置，$e^{-t S_{i-1}}$ 已固定，$Y_i$ 独立，故 $\mathbb E[e^{-tY_i}\mid X_1,\ldots,X_{i-1}]=\alpha I_m$。于是 $\mathbb E\operatorname{tr}e^{-t S_i}\le\alpha\mathbb E\operatorname{tr}e^{-t S_{i-1}}$，归纳给 $m\alpha^N$（$S_0=0$）。
+
+若 $\lambda_{\min}(G)<1/2$，则 $\operatorname{tr}e^{-tS_N}>e^{-tN/2}$，所以 Markov 不等式给上界 $me^{tN/2}\alpha^N$。取 $t=1/m$，由 $\log\alpha\le(e^{-1}-1)/m$，指数为 $-(1/2-e^{-1})N/m$，且 $1/2-e^{-1}>1/8$，得到所求。独立性用在每次条件期望能够替换为相同的 $\alpha I_m$，并未要求矩阵本身两两可交换。
+
+</div>
+
+<div data-mb-solution="ch93-ex03-answer" data-mb-for="ch93-ex03">
+
+设每组候选位置满足 $\mathcal G$ 的概率为 $p\ge1/2$，并令各候选组相互独立。第一组接受的编号 $J$ 服从 $\mathbb P(J=k)=(1-p)^{k-1}p$，因此几乎必然有限且 $\mathbb EJ=1/p\le2$。若事件 $A$ 关于某一组候选位置，则接受组落在 $A$ 中的概率是
+
+$$
+\sum_{k\ge1}(1-p)^{k-1}\mathbb P(A\cap\mathcal G)
+=\mathbb P(A\cap\mathcal G)/p
+=\mathbb P(A\mid\mathcal G).
+$$
+
+在拒绝或检查阶段只用位置和已知基函数，未读取 $f$，所以实际评价未知函数的次数为接受组的 $N$。总候选位置数为 $NJ$，平均不超过 $2N$。如果把候选位置计算、Gram 检查也计入开销，则算法确有额外随机预处理成本，但其函数查询预算仍严格为 $N$ 次。
+
+</div>
+
+<div data-mb-solution="ch93-ex04-answer" data-mb-for="ch93-ex04">
+
+写 $f=P_mf+h$，其中 $h$ 与基空间正交，正规方程给 $G(\widehat a-a)=z=N^{-1}\sum_i v(X_i)h(X_i)$。独立均匀采样下，$\mathbb E[v(X_i)h(X_i)]=0$；对不同样本编号，交叉项期望以独立性分解成两个零均值的乘积，所以
+
+$$
+\mathbb E\|z\|^2=N^{-2}\sum_i m\mathbb E|h(X_i)|^2
+=m\|h\|_2^2/N.
+$$
+
+接受设计服从条件律；接受事件依赖于全部位置，给定它并不能保留每个位置的均匀独立性。因此不应声称条件下 $z$ 仍零均值，正确处理是 $\mathbb E(\|z\|^2\mid\mathcal G)\le\mathbb E\|z\|^2/\mathbb P(\mathcal G)\le2m\|h\|_2^2/N$。同时条件下 $\|G^{-1}\|\le2$，所以 $\mathbb E\|\widehat a-a\|^2\le8m\|h\|_2^2/N$。最后由正交误差分解 $\|f-\widehat f\|_2^2=\|h\|_2^2+\|\widehat a-a\|^2$，得到本章误差证书。
+
+</div>
+
+<div data-mb-solution="ch93-ex05-answer" data-mb-for="ch93-ex05">
+
+$\boldsymbol r=(1,1,3)$ 时 $s=1,\nu=2$，第92章最优确定性线性信息误差量级是 $N^{-1}(1+\log N)$；本章随机点值最小二乘给 $N^{-1}(1+\log N)^2$ 的均方根上界。
+
+$\boldsymbol r=(2,2)$ 时 $s=2,\nu=2$，线性信息最优宽度为 $N^{-2}(1+\log N)^2$；本章点值恢复上界为 $N^{-2}(1+\log N)^4$。
+
+前者确实是第92章特定信息模型的精确最优数量级；后者只是由良好 Gram 设计与 $m\log m$ 过采样推出的一种算法上界。由于两类信息和随机性模型不同，不能由理想线性宽度直接证明随机点值上界的额外对数因子是必要的。本章证明的是可获得的恢复误差而非所有点值方法的最优性。
+
+</div>
+
+## 第九十四章
+
+<div data-mb-solution="ch94-ex01-answer" data-mb-for="ch94-ex01">
+
+设计矩阵 $A$ 满足 $A^*A=NG$。在良好设计上，$G$ 可逆，最小二乘反算子 $L=(A^*A)^{-1}A^*$ 的平方范数等于 $LL^*$ 的最大特征值，而
+
+$$
+LL^*=(A^*A)^{-1},\qquad\|L\|^2=1/(N\lambda_{\min}(G))\le2/N.
+$$
+
+因此当 $|\xi_i|\le\delta$ 时，$\|L\xi\|\le\sqrt{2/N}\sqrt N\delta=\sqrt2\delta$。
+
+对于下界取 $f_+=\delta,f_-=-\delta$（$\delta\le1$），其 Sobolev 范数均为 $\delta$。分别令每次噪声为 $-\delta$ 或 $+\delta$，得到完全相同的零读数序列。即便算法有随机种子，对同一个种子也会产生相同查询历史和相同输出 $h$。由 $\|f_+-f_-\|_2=2\delta$，两误差范数之和至少 $2\delta$，故两平方误差之和至少 $2\delta^2$。对种子取期望后至少一个输入的均方误差不小于 $\delta^2$。所以均方根风险的平台下界为 $\delta$，允许算法随机化与自适应也无法避免。
+
+</div>
+
+<div data-mb-solution="ch94-ex02-answer" data-mb-for="ch94-ex02">
+
+给定最终接受位置，$z$、$G$、$A$ 皆确定，而噪声向量 $\xi$ 条件均值零、协方差 $\sigma^2I_N$。因此
+
+$$
+\mathbb E(L\xi\mid X)=0,\qquad
+\operatorname{Cov}(L\xi\mid X)=L(\sigma^2 I_N)L^*
+=\sigma^2(A^*A)^{-1}=(\sigma^2/N)G^{-1}.
+$$
+
+均方范数等于此协方差的迹，所以不超过 $2\sigma^2m/N$。总系数误差为 $G^{-1}z+L\xi$，其交叉项在给定位置后通过 $\mathbb E(L\xi\mid X)=0$ 消失；完全不需要 $\mathbb E(z\mid\mathcal G)=0$。剩余混叠误差直接由第93章非负平方的条件估计控制。最终再加上正交尾误差，得风险上界。
+
+</div>
+
+<div data-mb-solution="ch94-ex03-answer" data-mb-for="ch94-ex03">
+
+$f_\varepsilon=a\sum_{j=1}^m\varepsilon_j e_j$ 的混合 Sobolev 范数平方是 $a^2\sum_{j=1}^m w_j^2$，因为 Fourier 权重按非减排序，该值至多 $a^2 m w_m^2$，当 $a\le1/(w_m\sqrt m)$ 时属于单位球。两个只差一个符号的输入之差为 $\pm2ae_j$，其逐点绝对值至多 $2\sqrt2a$。
+
+对同一历史和独立算法种子，两种参数下下一查询位置由同一规则给定；相应的条件观测密度分别为 $p_i(y\mid\text{history})$ 与 $q_i(y\mid\text{history})$，均为方差 $\sigma^2$ 的正态且均值差绝对值至多 $2\sqrt2a$。直接积分正态对数似然比得条件相对熵为均值差平方除以 $2\sigma^2$，不超过 $4a^2/\sigma^2$。由联合密度按条件逐项分解，对数比成为 $\sum_i\log(p_i/q_i)$，在参数 $\varepsilon$ 下逐步取条件期望，得
+
+$$
+\operatorname{KL}(P_\varepsilon\mid P_{\varepsilon'})
+\le 4Na^2/\sigma^2.
+$$
+
+随机种子分布与输入无关，所以比较两联合律时其密度部分抵消；查询选择的适应性由逐条件历史的似然分解完全覆盖。若算法在不足 $N$ 步停止，添加不会影响输出的额外查询仍给同样预算下界。
+
+</div>
+
+<div data-mb-solution="ch94-ex04-answer" data-mb-for="ch94-ex04">
+
+取 $a=\min(1/(w_m\sqrt m),\sigma/(4\sqrt N))$。上题给相邻符号输入的相对熵至多 $1/4$，由 Pinsker 得总变差小于 $1/2$。针对第 $j$ 坐标，将参数两两配成只差这一符号的组合。任何由恢复函数给出的符号判定是观测及种子的可测函数。对一对相邻参数，正负判错的概率之和至少 $1-\|P_\varepsilon-P_{\varepsilon'}\|_{\rm TV}\ge1/2$，因此对所有符号参数均匀平均，每个坐标错判概率至少 $1/4$。
+
+由 Bessel 不等式和符号判错意味着系数平方误差至少 $a^2$，得到
+
+$$
+\sup_\varepsilon\mathbb E_\varepsilon\|\widehat f-f_\varepsilon\|_2^2
+\ge 2^{-m}\sum_\varepsilon\mathbb E_\varepsilon\|\widehat f-f_\varepsilon\|_2^2
+\ge ma^2/4
+=\frac14\min(\sigma_m^2,\sigma^2 m/(16N)).
+$$
+
+故至少为 $1/64$ 倍的 $\min(\sigma_m^2,\sigma^2m/N)$。这里仅从输出的 Fourier 系数判符号，未要求输出线性依赖观测，也未要求输出属于所选 Fourier 空间，因而非线性恢复同样受到该下界约束。
+
+</div>
+
+<div data-mb-solution="ch94-ex05-answer" data-mb-for="ch94-ex05">
+
+记 $R=N/\sigma^2$。对 $\boldsymbol r=(1,1,2)$，$s=1,\nu=2$，故平衡截断维数为 $m\asymp R^{1/3}(1+\log R)^{2/3}$。噪声风险和截断风险同时为
+
+$$
+R^{-2/3}(1+\log R)^{2/3},
+$$
+
+因此最优均方根误差为 $R^{-1/3}(1+\log R)^{1/3}$。对 $\boldsymbol r=(2,3)$，$s=2,\nu=1$，故 $m\asymp R^{1/5}$、最优均方风险 $R^{-4/5}$、均方根误差 $R^{-2/5}$，没有对数因子。两种情形固定正 $\sigma$ 后，所取 $m$ 都具有严格低于 $N$ 的多项式阶，从而充分大 $N$ 时都满足良好 Gram 设计所需的 $N\ge8m\log(2m)$。因此在这些噪声主导渐近区间，章内上界下界实际匹配。
+
+</div>
+
+## 第九十五章
+
+<div data-mb-solution="ch95-ex01-answer" data-mb-for="ch95-ex01">
+
+固定支撑 $\Lambda$ 时，Parseval 将误差平方写成 $\sum_{j\notin\Lambda}|c_j|^2+\sum_{j\in\Lambda}|c_j-a_j|^2$。后一项非负且仅在 $a_j=c_j$ 全部成立时为零，所以固定支撑的最佳系数唯一。选择支撑相当于最大化所选系数的能量；若漏选比某已选系数更大的项，则交换提高能量。因此最优选择是任意前 $N$ 大系数（若非零数少于 $N$ 就选全部非零）。平方可和保证任意正阈值上只有有限项，有非零剩余时其正上确界必达到，依次取最大值即可重排所有非零项；一个仍未出现的非零系数最终会被超过它的有限项耗尽后取到。相等项选择不唯一但能量不变，尾和误差最优。
+
+</div>
+<div data-mb-solution="ch95-ex02-answer" data-mb-for="ch95-ex02">
+
+记 $A=\sup_{k\ge1}k^{1/p}c_k^*$，则 $c_k^*\le A k^{-1/p}$。由第95.1节以及递减函数的积分上界，
+$$
+\sigma_N^2\le A^2\sum_{k>N}k^{-2/p}\le A^2\frac{p}{2-p}N^{1-2/p}.
+$$
+开平方得结论。取 $c_k=k^{-1/p}$，其平方和有限且弱准范数为 $1$。此时尾和同时至少为 $\int_{N+1}^\infty x^{-2/p}dx=p(N+1)^{1-2/p}/(2-p)$。因此 $N^{1/p-1/2}\sigma_N$ 趋于 $\sqrt{p/(2-p)}$，更高指数不可能统一有界，原指数下的常数也不能更小。
+
+</div>
+<div data-mb-solution="ch95-ex03-answer" data-mb-for="ch95-ex03">
+
+设 $B=\sup N^s\sigma_N$，$p^{-1}=s+1/2$。当 $k\ge2$ 时取 $N=\lfloor k/2\rfloor$，则 $\sigma_N^2\ge(k-N)(c_k^*)^2$，故 $c_k^*\le B N^{-s}/\sqrt{k-N}\le\sqrt2\,3^sB k^{-1/p}$。$k=1$ 由 $c_1^*\le\|f\|$ 控制。反过来第95.2节及 $\|c\|_2^2\le A^2\sum k^{-2/p}$ 控制两项，故等价。对计数刻画，若 $M(t)>0$，则 $c_{M(t)}^*>t$，所以 $tM(t)^{1/p}\le A$。反向固定 $k$ 且 $c_k^*>0$，对 $t<c_k^*$ 有 $M(t)\ge k$，令 $t\uparrow c_k^*$ 得 $k^{1/p}c_k^*\le\sup_t tM(t)^{1/p}$。取上确界即等式。
+
+</div>
+<div data-mb-solution="ch95-ex04-answer" data-mb-for="ch95-ex04">
+
+在第 $j$ 个坐标若丢弃，误差代价是 $|c_j|^2$；若选择，最佳非零值为 $c_j$（零系数不应选择），总代价是 $\lambda^2$。所以全局目标下界是 $\sum \min(|c_j|^2,\lambda^2)$。取所有 $|c_j|>\lambda$ 的坐标，阈值等号者任选，同时取精确原系数，就达到下界。因为 $\sum|c_j|^2<\infty$，$\lambda>0$ 时有 $|c_j|\ge\lambda$ 的数量有限，故达成有限基展开。阈值等号的非零系数保留或丢弃代价相同，其余坐标决策唯一。
+
+</div>
+<div data-mb-solution="ch95-ex05-answer" data-mb-for="ch95-ex05">
+
+令 $c_k=1/(\sqrt k\log k)$（$k\ge2$）且 $c_1=c_2$。递减且平方可和，因为积分 $\int_2^\infty dx/(x(\log x)^2)=1/\log2$。对 $N\ge2$，
+$$
+\frac1{\log(N+1)}\le\sigma_N^2=\sum_{k>N}\frac1{k(\log k)^2}\le\frac1{\log N},
+$$
+故 $\sigma_N\sim(\log N)^{-1/2}$，任何正幂 $N^s\sigma_N$ 都无界。又设 $U$ 是固定有限维子空间，正交规范基为 $(u_i)_{i=1}^r$。投影 $P_U$ 满足 $\sum_j\|P_Ue_j\|^2=\sum_{i=1}^r\sum_j|\langle e_j,u_i\rangle|^2=r$，因此 $\|P_Ue_j\|\to0$。从 $\operatorname{dist}(e_j,U)^2=1-\|P_Ue_j\|^2$ 得其上确界为 $1$，而各 $e_j$ 最佳一项误差均为零。
+
+</div>
+
+## 第九十六章
+
+<div data-mb-solution="ch96-ex01-answer" data-mb-for="ch96-ex01">
+
+$h_{jk}$ 在长度 $2^{-j}$ 上取绝对值 $2^{j/2}$，平方范数为 $1$，且左右等长异号积分为零。两个二进区间不交或嵌套；嵌套时粗 Haar 在细区间上常值，细 Haar 积分零，所以正交。到第 $J-1$ 层连常数一共 $2^J$ 项，均在深度 $J$ 的阶梯空间，而该空间维数也是 $2^J$，因此是基。所有深度阶梯空间的并可一致逼近连续函数，连续函数在 $L^2$ 稠密，故完备。对左右半段配对得
+$$
+|c_{jk}|\le2^{j/2}2^{-j-1}V_{\bar I_{jk}}(f)=2^{-j/2-1}V_{\bar I_{jk}}(f).
+$$
+将局部变差相加并用全区间变差控制，即 $\sum_k|c_{jk}|\le2^{-j/2-1}V(f)$。
+
+</div>
+<div data-mb-solution="ch96-ex02-answer" data-mb-for="ch96-ex02">
+
+每层最多 $2^j$ 项，且大于 $t$ 的项数不超过层绝对和除以 $t$。由上一题 $M_j(t)\le\min(2^j,V2^{-j/2}/(2t))$。若 $t\ge V$ 则 $M=0$；若 $0<t<V$ 取 $L=\lfloor\log_2((V/t)^{2/3})\rfloor$。前 $L+1$ 层计数至多 $2^{L+1}\le2(V/t)^{2/3}$，其余层至多 $V\,2^{-(L+1)/2}/(2t(1-2^{-1/2}))\le(V/t)^{2/3}/(2(1-2^{-1/2}))$。所以弱 $\ell^{2/3}$ 准范数至多 $C_0^{3/2}V$（第95章计数等式）。由 Stechkin，$\sigma_N\le C V N^{-1}$，因为 $1/(2/3)-1/2=1$；零均值令常数系数为零。
+
+</div>
+<div data-mb-solution="ch96-ex03-answer" data-mb-for="ch96-ex03">
+
+$f(x)-f(x+2^{-j-1})=-2^{-j-1}$，左半段长度又为 $2^{-j-1}$，所以每个 $c_{jk}=2^{j/2}(-2^{-2j-2})=-2^{-3j/2-2}$。同一层绝对值一致、跨层下降。$N=2^J-1$ 时前 $J$ 层正好保留，故
+$$
+\sigma_N^2=2^{-4}\sum_{j=J}^\infty 2^{-2j}=\frac1{12}\,2^{-2J},
+\qquad\sigma_N=\frac1{\sqrt{12}(N+1)} .
+$$
+对一般 $N$ 选择最小 $J$ 使 $2^J-1\ge N$，于是 $2^J<2(N+1)$，单调性得 $\sigma_N\ge1/(2\sqrt{12}(N+1))$。固定此 $f$ 已提供有界变差单位球的匹配下界阶。
+
+</div>
+<div data-mb-solution="ch96-ex04-answer" data-mb-for="ch96-ex04">
+
+将区间分成 $N$ 段等长度的小区间，在 $I$ 上用平均值 $\bar f_I$。任意 $x,y\in I$ 有 $|f(x)-f(y)|\le V_{\bar I}(f)$，对 $y$ 积分平均给 $|f(x)-\bar f_I|\le V_{\bar I}(f)$。故全域平方误差
+$$
+\sum_I\int_I |f(x)-\bar f_I|^2 dx
+\le N^{-1}\sum_I V_{\bar I}(f)^2\le N^{-1}V(f)^2.
+$$
+开平方即所需误差。所有阶梯逼近均属于事先固定的 $N$ 维空间，故按 Kolmogorov 宽度定义取该空间就有 $d_N\le N^{-1/2}$。
+
+</div>
+<div data-mb-solution="ch96-ex05-answer" data-mb-for="ch96-ex05">
+
+设 $U$ 任意 $\dim U\le N$，$P_*$ 为常数投影，$U_0=(I-P_*)U$。对零均值 $f$，$\|f-(I-P_*)u\|\le\|f-u\|$，故 $U_0$ 的最坏误差不超过 $D$。令 $M=2N+2$，取 $S_j=1_{[0,j/M)}-j/M$（$S_M=0$），均值零且变差至多 $1$。用 $P_0$ 表示 $U_0$ 投影，令 $e_j=\sqrt M\,1_{[(j-1)/M,j/M)}$，$w_j=e_j-M^{-1/2}1=\sqrt M(S_j-S_{j-1})$。由三角不等式 $\|(I-P_0)w_j\|\le2\sqrt M D$。又 $P_0w_j=P_0e_j$，$\sum_j\|w_j\|^2=M-1$，由 Bessel $\sum_j\|P_0e_j\|^2\le N$。求和得 $4M^2D^2\ge M-1-N=N+1$，故 $D\ge1/(4\sqrt{N+1})$。若把未中心化的正交增量用 $U+\operatorname{span}\{1\}$ 投影，维数至多 $N+1$ 而不是 $N$；使用中心化增量则必须相应扣除总能量中一个常数方向，故不能将两种计数混用。
+
+</div>
+
+## 第九十七章
+
+<div data-mb-solution="ch97-ex01-answer" data-mb-for="ch97-ex01">
+
+对 $I$ 内任意 $x,y$，$|f(x)-f(y)|\le V_I(f)$。于是 $|f(x)-\bar f_I|\le |I|^{-1}\int_I|f(x)-f(y)|dy\le V_I(f)$，平方积分得 $\|f-\bar f_I\|_{L^2(I)}^2\le |I|V_I(f)^2=e(I)^2$。叶区间内部不交覆盖全域（端点零测），平方误差可逐叶相加，因此 $\|f-P_\mathcal T f\|^2\le\sum_{I\text{ 叶}} e(I)^2$。
+
+</div>
+<div data-mb-solution="ch97-ex02-answer" data-mb-for="ch97-ex02">
+
+第 $j$ 层 $e(I)\le 2^{-j/2}V$，当 $j$ 足够大时此上界小于阈值，故不再有细分。内部节点数 $B_j\le2^j$；每个被选节点 $V_I>\epsilon 2^{j/2}$，同层变差和不超过 $V$，所以 $B_j\le(V/\epsilon)2^{-j/2}$。若 $\epsilon\ge V$ 根即停止；否则设 $L=\lfloor\log_2((V/\epsilon)^{2/3})\rfloor$，低层计数至多 $2^{L+1}\le2(V/\epsilon)^{2/3}$，高层至多 $(V/\epsilon)2^{-(L+1)/2}/(1-2^{-1/2})\le(V/\epsilon)^{2/3}/(1-2^{-1/2})$。相加给 $B\le C_0(V/\epsilon)^{2/3}$。每次细分将一个叶变为两个，总内部节点数增加一且叶数增加一；初始 $B=0,M=1$，故 $M=B+1$，全部节点数 $2M-1$。
+
+</div>
+<div data-mb-solution="ch97-ex03-answer" data-mb-for="ch97-ex03">
+
+若 $N\ge2,V>0$，取 $\epsilon=V(C_0/(N-1))^{3/2}$。根停止时叶数一，否则计数界给 $B\le N-1$，故最多 $N$ 叶。局部证书合并得 $\|f-P_\mathcal T f\|\le\sqrt N\epsilon\le 2^{3/2}C_0^{3/2}V/N$；$N=1$ 用根，$V=0$ 恒定，皆成立。下界选 $f(x)=x$（$V=1$），在长度 $h_i$ 的区间最佳常数为中点值，残差平方积分 $h_i^3/12$。任意分割 $M\le N$ 段，$\sum h_i=1$，Jensen 给 $\sum_i h_i^3\ge M^{-2}\ge N^{-2}$，所以误差至少 $1/(\sqrt{12}N)$，即使允许非二进分割也一样。
+
+</div>
+<div data-mb-solution="ch97-ex04-answer" data-mb-for="ch97-ex04">
+
+若把待细分区间 $I$ 分两半，左右平均分别是 $A_-,A_+$，旧平均为 $(A_-+A_+)/2$。于是新旧差为 $(A_--A_+)/2(1_{I^-}-1_{I^+})=\langle f,h_I\rangle h_I$，因为 $\langle f,h_I\rangle=|I|^{1/2}(A_--A_+)/2$。从根开始把全部变化求和得 $P_\mathcal T f=\bar f+\sum_{I\text{ 内部}}\langle f,h_I\rangle h_I$。对于非二进跳点的 $1_{[0,a)}$，每次只细分含跳点的一个叶，$J$ 次后叶数 $J+1$，最后含跳点区间长度 $2^{-J}$。若该段中取一的比例为 $p$，平均为 $p$，误差平方为 $2^{-J}[p(1-p)^2+(1-p)p^2]=2^{-J}p(1-p)\le 2^{-J}/4$。其余叶误差为零，因此整体误差小于等于 $2^{-J/2}/2$。
+
+</div>
+<div data-mb-solution="ch97-ex05-answer" data-mb-for="ch97-ex05">
+
+$\widehat V_I\ge V_I$，所以用 $\widehat e(I)=|I|^{1/2}\widehat V_I$ 的误差证书仍然可靠。若第 $j$ 层 $\sum_I\widehat V_I\le CV$，则每个上界也不超过 $CV$，从而算法有限终止，且 $B_j\le\min(2^j,(CV/\epsilon)2^{-j/2})$。复用第二、三题的计数和阈值选择（将 $V$ 替换为 $CV$），得到不超过 $N$ 叶、误差 $O(CV/N)$。仅有有限点值则无法精确确定局部变差：任选未采样开子区间 $(c,d)$，在其中加入一个在 $c,d$ 为零、中点高度 $A>0$ 的三角帐篷函数。它在所有已采样点为零，而自身变差为 $2A$，与零函数相比数据完全相同但变差可不同。即使限制全域变差上限也只能取允许范围内的不同 $A$，不能据数据识别真实局部变差。
+
+</div>
+
+## 第九十八章
+
+<div data-mb-solution="ch98-ex01-answer" data-mb-for="ch98-ex01">
+
+令 $g=f'$ 的 BV 代表元，$s_I=h^{-1}\int_a^b g$ 为插值斜率。对几乎每个 $t$，$|g(t)-s_I|\le h^{-1}\int_a^b|g(t)-g(y)|dy\le V_I(g)$。由于绝对连续，
+$$
+f(x)-\ell_I(x)=\int_a^x(g(t)-s_I)dt=-\int_x^b(g(t)-s_I)dt.
+$$
+取两式较小上界即 $\min(x-a,b-x)V_I(g)$。平方积分为 $V_I(g)^2\,2\int_0^{h/2}t^2dt=h^3V_I(g)^2/12$。公共节点上的插值都取同一 $f$ 值，故拼接连续，平方误差逐段相加即得全树证书。
+
+</div>
+<div data-mb-solution="ch98-ex02-answer" data-mb-for="ch98-ex02">
+
+第 $j$ 层指标 $\le W2^{-\alpha j}$，所以一定有限终止；若 $\epsilon\ge W$，根已符合。否则内部节点计数 $B_j\le2^j$，且每个被细分区间满足 $V_I>\epsilon 2^{\alpha j}$，故同层变差和界给 $B_j\le(W/\epsilon)2^{-\alpha j}$。令 $L=\lfloor\log_2((W/\epsilon)^{1/(1+\alpha)})\rfloor$，前若干层计数 $<2^{L+1}\le 2(W/\epsilon)^{1/(1+\alpha)}$，以后层之和 $\le(W/\epsilon)2^{-\alpha(L+1)}/(1-2^{-\alpha})\le (W/\epsilon)^{1/(1+\alpha)}/(1-2^{-\alpha})$。合计得到 $B\le C_\alpha(W/\epsilon)^{1/(1+\alpha)}$。叶数仍为 $B+1$。
+
+</div>
+<div data-mb-solution="ch98-ex03-answer" data-mb-for="ch98-ex03">
+
+$\alpha=3/2$ 给 $1/(1+\alpha)=2/5$。令 $\epsilon=W(C_{3/2}/(N-1))^{5/2}$；非根停止时计数给 $B\le N-1$，故至多 $N$ 叶，根停止亦如此。局部平方证书给全域误差不超过 $\epsilon\sqrt{N/12}\le2^{5/2}C_{3/2}^{5/2}W/(\sqrt{12}N^2)$。$W=0$ 时精确，$N=1$ 直接用根。对均匀 $N$ 段，平方误差上界为 $\frac1{12}N^{-3}\sum_I V_I^2\le\frac1{12}N^{-3}W^2$，相应直接误差证书为 $WN^{-3/2}/\sqrt{12}$，慢于自适应证明中的 $N^{-2}$ 阶。
+
+</div>
+<div data-mb-solution="ch98-ex04-answer" data-mb-for="ch98-ex04">
+
+在 $[a,a+h]$ 以 $t=x-a$，$f=t^2/2+at+a^2/2$。后两项仿射，因此最佳残差来自前项。令 $p(t)=t^2-ht+h^2/6$，求积分 $\int_0^h p=h^3(1/3-1/2+1/6)=0$、$\int_0^h tp=h^4(1/4-1/3+1/12)=0$，故 $p/2$ 为投影到仿射空间的正交残差。平方积分为
+$$
+h^5\frac14\int_0^1(y^4-2y^3+\tfrac43y^2-\tfrac13y+1/36)dy
+=\frac{h^5}{720}.
+$$
+所有至多 $N$ 段分割的误差平方至少 $\sum_i h_i^5/720\ge N^{-4}/720$，因为 $\sum_i h_i=1$、$M\le N$，凸性给 $\sum h_i^5\ge M^{-4}$。端点插值残差为 $(t^2-ht)/2$，平方积分 $h^5/4(1/5-1/2+1/3)=h^5/120$。均匀 $h=1/N$ 求和得 $N^{-4}/120$，开根为 $N^{-2}/\sqrt{120}$。
+
+</div>
+<div data-mb-solution="ch98-ex05-answer" data-mb-for="ch98-ex05">
+
+单折点函数在不含折点的各区间仿射，端点插值准确。每次只细分含折点的一叶，$J$ 次后有 $J+1$ 叶，最终误差只在长度 $2^{-J}$ 的那段，而导数变差在该区间为 $1$。局部证书给误差 $\le (2^{-J})^{3/2}/\sqrt{12}$；若折点是某个网格节点，则分段准确。一般函数的端点值不能认证导数变差：例如在两个相邻采样点之间插入一个非零光滑紧支撑 bump，保证所有已知采样值均不变，其导数有界变差却不为常值；将 bump 放大则导数变差增大。于是相同点值可能对应不同导数变差，需要独立的局部上界信息才能使用证书。
+
+</div>
+
+## 第九十九章
+
+<div data-mb-solution="ch99-ex01-answer" data-mb-for="ch99-ex01">
+
+测度 $d\nu=x\,d\mu$ 同样在所有内部开区间有正质量，所以第12章的规则适用。定义 $G(z)=\int(1-zx)^{-1}d\nu$、$\widehat R_n$ 为它的高斯逼近。核分解 $1/(1-zx)=1+zx/(1-zx)$ 给 $F(z)=M+zG(z)$。第12章的两个误差公式在 $z=-s<0$ 分别严格给 $R_n(-s)<F(-s)$ 及 $\widehat R_n(-s)<G(-s)$，因 $-s<0$，乘负数并加 $M$ 后得 $S_n(-s)=M-s\widehat R_n(-s)>M-sG(-s)=F(-s)$。
+
+</div>
+<div data-mb-solution="ch99-ex02-answer" data-mb-for="ch99-ex02">
+
+设 $y_i\in(0,1),a_i>0$ 是 $\nu$ 的节点和权；定义 $B_i=a_i/y_i>0$、$B_0=M-\sum_iB_i$。任意 $\deg r\le2n$，写 $r(x)=r(0)+xv(x)$，$\deg v\le2n-1$。则
+$$
+\int r\,d\mu=Mr(0)+\int v\,d\nu=Mr(0)+\sum_i a_i v(y_i)=B_0r(0)+\sum_iB_i r(y_i).
+$$
+取 $r=q_n^2/q_n(0)^2$，其节点值仅端点零为一，其余为零，故 $B_0=\int q_n^2/q_n(0)^2\,d\mu>0$，因为 $q_n$ 非零且 $q_n(0)\ne0$。若还能精确积分所有 $\deg r\le2n+1$，取 $r=xq_n(x)^2$，全部节点值为零，但在某内部开区间中严格正，积分正，矛盾。故恰为 $2n$。
+
+</div>
+<div data-mb-solution="ch99-ex03-answer" data-mb-for="ch99-ex03">
+
+由 $S_n=M+z\widehat R_n$，分母 $\widehat Q_n=z^nq_n(1/z)$ 次数 $n$、零点归一化值一，分子次数至多 $n$。$G-\widehat R_n$ 在零有至少 $2n$ 阶零点，故 $F-S_n=z(G-\widehat R_n)$ 在零至少 $2n+1$ 阶，满足对角 $[n/n]$ 定义。节点分式权 $a_i/y_i>0$，故其 $n$ 个单极点不消失。应用第12章的误差式于 $\nu$ 得
+$$
+F(z)-S_n(z)=z^{2n+1}\widehat Q_n(z)^{-2}\int\frac{xq_n(x)^2}{1-zx}d\mu .
+$$
+在任意实 $z<1$ 非零处，积分严格正、分母平方正，所以误差符号由奇数幂 $z^{2n+1}$ 决定。对 $z<0$ 严格负，而 $0<z<1$ 严格正。
+
+</div>
+<div data-mb-solution="ch99-ex04-answer" data-mb-for="ch99-ex04">
+
+高斯误差在零的首项是 $h_nz^{2n}$，其中 $h_n=\int p_n^2d\mu$，而 Radau 误差是 $O(z^{2n+1})$。两式相减给 $S_n-R_n=h_nz^{2n}+O(z^{2n+1})$。通同分母 $Q_n\widehat Q_n$ 后，分子次数至多 $2n$，且分母常数项为一，因而分子必须恰等 $h_nz^{2n}$。于是当 $s>0$，夹宽为 $h_ns^{2n}/(Q_n(-s)\widehat Q_n(-s))$，上下界分别为 $h_ns^{2n}/(1+s)^{2n}$、$h_ns^{2n}$，由各节点在 $[0,1]$ 得到。由于 $F(-s)$ 严格居于 $R_n,S_n$ 之间，取中点的绝对误差至多该实际夹宽的一半，即无需原积分值的事后证书。
+
+</div>
+<div data-mb-solution="ch99-ex05-answer" data-mb-for="ch99-ex05">
+
+对 $d\mu=dx$，$n=1$ 的节点为 $\int x\,d\mu/M=1/2$，而 $\nu$ 的节点为 $(\int x^2dx)/(\int xdx)=2/3$，其质量是 $1/2$。所以 $R_1(-2)=1/(1+1)=1/2$，$S_1(-2)=1-1/(1+4/3)=4/7$。夹宽 $4/7-1/2=1/14$，中点为 $15/28$。真实积分 $\log3/2$ 的中点绝对误差不超过 $1/28$；无需先算对数即可得严格夹逼 $1/2<\log3/2<4/7$。
+
+</div>
+
+## 第一百章
+
+<div data-mb-solution="ch100-ex01-answer" data-mb-for="ch100-ex01">
+
+写 $w=1+sx,\ f=1/w$，直接配平方得 $F(-s)-J_\mu(p)=\int w(f-p)^2d\mu=\int(1-wp)^2/w\,d\mu$。当 $\deg p\le n-1$，$p$ 和 $wp^2$ 次数分别不超过 $n-1,2n-1$，皆由 $n$ 节点高斯规则精确积分，故 $J_\mu(p)=\sum_iW_i(2p(x_i)-w(x_i)p(x_i)^2)$。所有节点值均可独立由低次 Lagrange 多项式取到。对每个节点值 $c$，严格凹二次式 $2c-w(x_i)c^2$ 的唯一最大点为 $c=1/w(x_i)$，其值为 $1/w(x_i)$。正权相加给整个最大值 $\sum_i W_i/w(x_i)=R_n(-s)$，等价于误差的最小残差平方积分。
+
+</div>
+<div data-mb-solution="ch100-ex02-answer" data-mb-for="ch100-ex02">
+
+变分最大值因空间嵌套非减。若 $R_n=R_{n+1}$，则旧空间的最大化多项式 $p_n^*$ 也是 $\mathcal P_n$ 上最大点，对每个 $r\in\mathcal P_n$ 的方向导数零，得 $\int(1-wp_n^*)r\,d\mu=0$。可取 $r=1-wp_n^*$ 因其次数不超过 $n$，于是残差平方积分为零。测度的支撑条件迫使多项式恒零，但其在 $x=-1/s$ 取一，矛盾。因此严格递增。对 $\nu=x\mu$ 相同论证给 $\widehat R_n$ 严格递增，再由 $S_n=M-s\widehat R_n$ 得上界严格递减。对原空间的最优点，取方向 $r$ 遍历 $\mathcal P_{n-1}$ 已足够证明残差与低次多项式正交；次数不超过 $n$。因为它在 $-1/s$ 非零，残差不恒零，所以次数必须恰 $n$，为首一正交多项式 $p_n$ 的常数倍。由归一化在 $-1/s$ 值一，得 $1-wp_n^*=p_n(x)/p_n(-1/s)$。
+
+</div>
+<div data-mb-solution="ch100-ex03-answer" data-mb-for="ch100-ex03">
+
+次数至多 $n$ 的残差恰满足 $e(-1/s)=1$，因为反向 $1-e$ 可整除 $w=1+sx$，商次数至多 $n-1$。候选 $e_n=T_n(2x-1)/T_n(-1-2/s)$ 满足此约束且一致范数为 $\delta_n=1/|T_n(-1-2/s)|$。交错点 $x_j=(1+\cos(j\pi/n))/2$ 上 $e_n$ 的值交错 $\pm\delta_n$。若另一候选 $e$ 范数严格小于 $\delta_n$，则差 $e_n-e$ 在这些点上严格交错变号，相邻点间产生 $n$ 个不同零点。它在区间外的 $-1/s$ 也取零，总至少 $n+1$ 个不同零点；但差为非零且次数至多 $n$，矛盾。因此候选达到最小一致残差范数。
+
+</div>
+<div data-mb-solution="ch100-ex04-answer" data-mb-for="ch100-ex04">
+
+记 $a=1+2/s$、$b=a+\sqrt{a^2-1}$. 因 $b+b^{-1}=2a$，数列 $(b^n+b^{-n})/2$ 满足 Chebyshev 递推和初值，故等于 $T_n(a)$。代入 $a$ 并约分，
+$$
+\rho=b^{-1}=\frac{s+2-2\sqrt{1+s}}{s}=\frac{\sqrt{1+s}-1}{\sqrt{1+s}+1}.
+$$
+因此 $\delta_n=2\rho^n/(1+\rho^{2n})$。将 Chebyshev 残差代入 $\mu$ 的平方积分最小值式，得 $F-R_n\le\delta_n^2F$；同样应用于 $\nu$ 得 $G-\widehat R_n\le\delta_n^2G$。在 $-s$ 处，$S_n-F=s(G-\widehat R_n)\le\delta_n^2(M-F)$。求和得夹宽 $\le M\delta_n^2\le4M\rho^{2n}$。中点误差最多夹宽一半，真实值 $F(-s)\ge M/(1+s)$，两者相除即相对误差 $\le(1+s)\delta_n^2/2$。
+
+</div>
+<div data-mb-solution="ch100-ex05-answer" data-mb-for="ch100-ex05">
+
+$s=3$ 时 $\sqrt{1+s}=2$，所以 $\rho=(2-1)/(2+1)=1/3$。要求简单上界 $4/3^{2n}\le 10^{-6}$，等价于 $3^{2n}\ge4\,000\,000$。整数比较给
+$$
+3^{12}=531441<4\,000\,000,\qquad
+3^{14}=4782969>4\,000\,000.
+$$
+故最小足够整数 $n=7$，保证夹宽不超过 $4/4782969<10^{-6}$，且中点绝对误差不超过 $2/4782969$。这里的最小性针对给定的简单上界证书，而非声称对某个指定测度 $n=6$ 的实际夹宽一定超过目标。
+
+</div>
+
+## 第一百零一章
+
+<div data-mb-solution="ch101-ex01-answer" data-mb-for="ch101-ex01">
+
+若 $P$ 非零且实轴非负，次数偶、首项系数正，所有实零点必须偶重（不然零点两侧异号），非实根成共轭对。取复多项式 $Q$ 的每个实根重数为其一半、每个非实共轭根对只取一边且保留重数、首项系数为 $P$ 首项系数的正平方根，就有 $P(t)=Q(t)\overline{Q(t)}$ 对实 $t$ 成立，$\deg Q=\deg P/2$。若另有 $P(-t)=P(t)$，写 $Q(t)=A(t^2)+tB(t^2)$，则
+$$
+P(t)=\tfrac12(|A(t^2)+tB(t^2)|^2+|A(t^2)-tB(t^2)|^2)
+=|A(t^2)|^2+t^2|B(t^2)|^2.
+$$
+交叉项在平均中恰相消。复模平方可以分解为实部与虚部平方和，故得实平方和表示。
+
+</div>
+<div data-mb-solution="ch101-ex02-answer" data-mb-for="ch101-ex02">
+
+偶截断 $2n$ 时设 $P(t)=(1+t^2)^{2n}p(t^2/(1+t^2))$，为非负偶多项式，次数 $\le4n$。上一题使 $P=|A(t^2)|^2+t^2|B(t^2)|^2$，$\deg A\le n,\deg B\le n-1$（平方模分解中的 $Q$ 次数 $\le2n$）。令 $t^2=x/(1-x)$ 后乘回 $(1-x)^{2n}$，得
+$$
+p=\left|(1-x)^nA(x/(1-x))\right|^2+x(1-x)\left|(1-x)^{n-1}B(x/(1-x))\right|^2 .
+$$
+括号内皆多项式，次数分别不超过 $n,n-1$；分实虚部得到平方和，并由多项式恒等延至 $x=1$。$n=0$ 仅有非负常数。奇截断 $2n+1$ 时，取指数 $2n+1$，平方模 $Q$ 次数 $\le2n+1$，故 $A,B$ 次数均 $\le n$。代回得到 $(1-x)|(1-x)^nA(x/(1-x))|^2+x|(1-x)^nB(x/(1-x))|^2$，再分实虚部即所求。反向显然非负。
+
+</div>
+<div data-mb-solution="ch101-ex03-answer" data-mb-for="ch101-ex03">
+
+有表示测度则 $L_m(p)=\int p\,d\mu\ge0$ 对每个非负 $p$。反之，先有 $m_0=L_m(1)\ge0$。若 $m_0=0$，对任意 $p$ 利用 $\|p\|_\infty\pm p\ge0$ 得 $|L_m(p)|\le m_0\|p\|_\infty=0$，故全矩零，由零测度表示。若 $m_0>0$，取 $z=(m_1,\ldots,m_N)/m_0$，$C$ 为曲线 $(x,\ldots,x^N)$（$x\in[0,1]$）的凸包，Carathéodory 定理使之为有限单纯形与紧区间乘积的连续像而紧。若 $z\notin C$，严格分离给 $c\cdot z>M=\max_{x\in[0,1]}\sum_{j=1}^N c_jx^j$，但是 $p(x)=M-\sum c_jx^j\ge0$ 而 $L_m(p)=m_0(M-c\cdot z)<0$，矛盾。故 $z$ 为至多 $N+1$ 个曲线点的凸组合，乘 $m_0$ 作为相应原子权得到表示测度。$N=0$ 仅需任选一个单位区间点分配质量 $m_0$。
+
+</div>
+<div data-mb-solution="ch101-ex04-answer" data-mb-for="ch101-ex04">
+
+对偶阶 $N=2n$，令 $A(x)=\sum_{i=0}^n a_i x^i$，$B(x)=\sum_{i=0}^{n-1} b_i x^i$。则 $L_m(A^2)=a^TH_na$；$L_m(x(1-x)B^2)=b^TJ_{n-1}b$，其中 $H_n=(m_{i+j})$，$J_{n-1}=(m_{i+j+1}-m_{i+j+2})$。这两矩阵半正定与上一题的非负多项式泛函非负条件等价，因所有非负多项式都具有这些项的平方和形式。奇阶同理得到 $K_n=(m_{i+j+1}),L_n=(m_{i+j}-m_{i+j+1})$ 的半正定条件。对 $N=3$，$n=1$，明确为
+$$
+\begin{pmatrix}m_1&m_2\\m_2&m_3\end{pmatrix}\succeq0,\qquad
+\begin{pmatrix}m_0-m_1&m_1-m_2\\m_1-m_2&m_2-m_3\end{pmatrix}\succeq0.
+$$
+两者同时成立既必要又充分。
+
+</div>
+<div data-mb-solution="ch101-ex05-answer" data-mb-for="ch101-ex05">
+
+当 $m_0=1$、$N=2$，判据等价 $m_1^2\le m_2\le m_1$。第一组 $1/9\le1/6\le1/3$，可行；第二组 $1/12<1/9$，不可行，因违反方差非负；第三组 $m_2=m_1=1/3$，可行且 $\int x(1-x)d\mu=m_1-m_2=0$，非负被积式在内部为正，故支撑只能在端点。总质量一、第一矩 $1/3$，唯一测度为 $(2/3)\delta_0+(1/3)\delta_1$。
+
+</div>
+
+## 第一百零二章
+
+<div data-mb-solution="ch102-ex01-answer" data-mb-for="ch102-ex01">
+
+令 $\mu_R=(1-x)\mu$，其 $n$ 点高斯节点 $r_i\in(0,1)$、权 $b_i>0$，首一正交多项式 $p_R$。定义 $B_i=b_i/(1-r_i)>0$、$B_1^*=M-\sum B_i$。任意 $\deg P\le2n$ 写 $P=P(1)+(1-x)V$，$\deg V\le2n-1$，所以
+$$
+\int P\,d\mu=MP(1)+\int V\,d\mu_R
+=MP(1)+\sum b_iV(r_i)
+=B_1^*P(1)+\sum B_iP(r_i).
+$$
+取 $P=p_R(x)^2/p_R(1)^2$（$p_R(1)\ne0$），右端仅留 $B_1^*$，而左端严格正，故端点权也正。取 $P=x^j$ 对 $0\le j\le2n$，证得该离散测度重现全部偶阶矩。
+
+</div>
+<div data-mb-solution="ch102-ex02-answer" data-mb-for="ch102-ex02">
+
+在 $x=1/z$，由 $Q_L(z)=z^np_L(1/z)$，$U$ 的分子 $1-z^{2n+1}(1/z)p_L(1/z)^2/Q_L^2=0$。同理 $L$ 的分子为 $1+z^{2n+1}(1-1/z)z^{-2n}/(1-z)=1+(z-1)/(1-z)=0$。两分子次数至多 $2n+1$，所以被 $1-zx$ 整除后为次数至多 $2n$ 的多项式。对 $z<0$，$1-zx>0,1-z>0,-z^{2n+1}>0$，两包络差
+$$
+U-k_z=\frac{-z^{2n+1}x p_L(x)^2}{Q_L^2(1-zx)},\qquad
+k_z-L=\frac{-z^{2n+1}(1-x)p_R(x)^2}{(1-z)Q_R^2(1-zx)}
+$$
+皆非负。第一个恰在 $0$ 或任意 $p_L$ 根处为零，第二个恰在 $1$ 或任意 $p_R$ 根处为零，因为其它因子严格正。
+
+</div>
+<div data-mb-solution="ch102-ex03-answer" data-mb-for="ch102-ex03">
+
+对于任何与 $m_0,\ldots,m_{2n}$ 相容的正测度 $\nu$，多项式 $L,U$ 的积分只由矩表决定。由上题包络得 $\int Ld\nu\le F_\nu(z)\le\int Ud\nu$。两端分别用同矩的 $\nu_R,\nu_L$ 积分，并利用它们的支撑为相应零差集合，得 $\int Ld\nu=F_{\nu_R}(z)$、$\int Ud\nu=F_{\nu_L}(z)$；因 $\nu_R,\nu_L$ 本身相容，确为可达到的极小与极大。如果上界等号成立，非负差 $U-k_z$ 积分零，故测度集中于其零点集（每个 $\{U-k_z\ge1/j\}$ 质量零）；$n+1$ 个不同节点上各权由前 $n+1$ 个矩的 Vandermonde 方程唯一确定，故为 $\nu_L$。下界同理。节点与权都只由矩表构造，不随 $s>0$ 改变，故对所有负实轴目标参数同时给唯一极值。
+
+</div>
+<div data-mb-solution="ch102-ex04-answer" data-mb-for="ch102-ex04">
+
+$\mu_L$ 质量 $m_1=1/2$、第一矩 $m_2=1/3$，一节点 $l=2/3$，高斯权 $1/2$。故左侧内部权 $(1/2)/(2/3)=3/4$、端点零权 $1/4$，$\nu_L=\delta_0/4+3\delta_{2/3}/4$。$\mu_R$ 质量 $m_0-m_1=1/2$、第一矩 $m_1-m_2=1/6$，节点 $r=1/3$，内部 Radau 权 $(1/2)/(1-1/3)=3/4$，端点一权 $1/4$，故 $\nu_R=3\delta_{1/3}/4+\delta_1/4$。在 $s=1$ 时，
+$$
+F_{\nu_R}(-1)=\frac{3/4}{1+1/3}+\frac{1/4}{2}=\frac{11}{16},\qquad
+F_{\nu_L}(-1)=\frac14+\frac{3/4}{1+2/3}=\frac7{10}.
+$$
+因两端确有相容测度取到，这是精确允许区间 $[11/16,7/10]$；所有中间值亦可对两极值测度取凸组合达到（矩约束线性、核积分线性）。
+
+</div>
+<div data-mb-solution="ch102-ex05-answer" data-mb-for="ch102-ex05">
+
+若 $P_-\le k_{-s}\le P_+$ 在 $[0,1]$ 成立，正测度积分给 $\sum c_j^-m_j\le F_\nu(-s)\le\sum c_j^+m_j$。因各矩误差 $|m_j-\widetilde m_j|\le\epsilon_j$，三角不等式给 $\big|\sum c_j(m_j-\widetilde m_j)\big|\le\sum |c_j|\epsilon_j$，代入上下端恰得所述安全证书。因 $1+sx>0$，两包络等价于 $1-(1+sx)P_-\ge0$ 与 $(1+sx)P_+-1\ge0$。其次数不超过 $2n+1$，上一章表示定理使各非负多项式等价于 $xv_n^TAv_n+(1-x)v_n^TBv_n$，$A,B\succeq0$。必要性因平方和可将各系数向量外积相加，充分性因半正定矩阵可因子分解成平方和。系数匹配是线性等式，再为各系数设 $u_j\ge c_j,\ u_j\ge-c_j$ 便在下界中扣除 $\sum u_j\epsilon_j$、上界中加上之，分别得到可优化的线性目标及半正定可行域。任意这样的可行点就给安全区间，不要求求解器已经证明最优或带噪矩已找到某个相容测度。
+
+</div>
+
+## 第一百零三章
+
+<div data-mb-solution="ch103-ex01-answer" data-mb-for="ch103-ex01">
+
+令 $n-1$ 节点规则对 $d\rho=x(1-x)d\mu$ 的内部节点 $\ell_i$、正权 $b_i$ 精确至 $2n-3$ 次。置 $B_i=b_i/[\ell_i(1-\ell_i)]>0$；匹配质量和一阶矩给
+$$
+B_0^*=m_0-m_1-\sum_i(1-\ell_i)B_i,\quad B_1^*=m_1-\sum_i\ell_iB_i.
+$$
+对 $\deg r\le2n-1$，减去端点线性插值后可除以 $x(1-x)$，商次数至多 $2n-3$，故该规则精确积分剩余项及插值项。取 $r_0=(1-x)q_{n-1}^2/q_{n-1}(0)^2$，它仅在左端节点取一，其余节点都为零，因此 $B_0^*=\int r_0d\mu>0$。同理用 $r_1=xq_{n-1}^2/q_{n-1}(1)^2$ 得 $B_1^*>0$。若 $n=1$，无内点，$q_0=1$，规则即 $B_0^*=m_0-m_1$、$B_1^*=m_1$，二者均正且精确至一次。
+
+</div>
+
+<div data-mb-solution="ch103-ex02-answer" data-mb-for="ch103-ex02">
+
+记 $P=z^np_n(1/z)$、$Q=z^{n-1}q_{n-1}(1/z)$；$z<0$ 时反转值非零。由于 $p_n(1/z)^2=P^2/z^{2n}$，分子 $1-z^{2n}p_n^2/P^2$ 被 $1-zx$ 整除，商 $L$ 次数至多 $2n-1$。其与核的差为
+$$
+k_z-L=\frac{z^{2n}p_n^2}{P^2(1-zx)}\ge0.
+$$
+令 $H=x(1-x)q_{n-1}^2$，则 $H(1/z)=(z-1)Q^2/z^{2n}<0$。取 $C=1/H(1/z)<0$ 使 $1-CH$ 可被 $1-zx$ 整除，同样得次数至多 $2n-1$ 的商 $U$。在 $[0,1]$ 上 $H\ge0$，故
+$$
+U-k_z=\frac{-CH}{1-zx}\ge0.
+$$
+等号集合分别是 Gauss 节点和两个端点加 Lobatto 内部节点。
+
+</div>
+
+<div data-mb-solution="ch103-ex03-answer" data-mb-for="ch103-ex03">
+
+$L,U$ 是次数至多 $2n-1$ 的多项式，故其积分仅由共同矩表决定。Gauss 测度 $\nu_G$ 集中于 $L=k_z$ 的点，Lobatto 测度 $\nu_B$ 集中于 $U=k_z$ 的点，故对任意相容 $\nu$，
+$$
+F_{\nu_G}(z)=\int L\,d\nu\le F_\nu(z)\le\int U\,d\nu=F_{\nu_B}(z).
+$$
+两端均由相容测度达到。若左侧等号成立，$\int(k_z-L)d\nu=0$ 强迫 $\nu$ 集中在 $p_n$ 的 $n$ 个根；已知 $m_0,\dots,m_{n-1}$ 使对应 Vandermonde 线性方程唯一，故 $\nu=\nu_G$。右侧同理，节点数 $n+1$，已知至 $m_n$ 已足够（$n\le2n-1$）。竞争测度无须构造自己的正交多项式；一致性只需正性及共同矩，因而可包括这些有限支撑的端点规则。
+
+</div>
+
+<div data-mb-solution="ch103-ex04-answer" data-mb-for="ch103-ex04">
+
+写 $M=m_0$、$a=m_1/M\in(0,1)$。一个内部 Gauss 节点为 $a$，权 $M$；Lobatto 只含两端，权分别 $M(1-a),Ma$。于是 $s=-z>0$ 时
+$$
+F_{\nu_G}(-s)=\frac{M}{1+sa},\qquad F_{\nu_B}(-s)=M(1-a)+\frac{Ma}{1+s}.
+$$
+直接通分给夹宽
+$$
+F_{\nu_B}(-s)-F_{\nu_G}(-s)=\frac{Ms^2a(1-a)}{(1+s)(1+sa)}>0.
+$$
+下端测度为 $M\delta_a$，上端为 $M(1-a)\delta_0+Ma\delta_1$，均唯一。
+
+</div>
+
+<div data-mb-solution="ch103-ex05-answer" data-mb-for="ch103-ex05">
+
+设 $p_2=x^2+cx+d$，方程 $1/3+c/2+d=0$、$1/4+c/3+d/2=0$ 给 $c=-1,d=1/6$。故节点为 $g_\pm=(1\pm1/\sqrt3)/2$。匹配质量与均值，两权各 $1/2$。加权测度 $\rho$ 的零阶、一阶矩分别 $1/6,1/12$，故 $q_1=x-1/2$，其加权 Gauss 权 $b=1/6$；原 Lobatto 内点权为 $(1/6)/(1/4)=2/3$。匹配质量和均值得端点权各 $1/6$。因此
+$$
+F_{\nu_G}(-2)=\frac12\left(\frac1{2+1/\sqrt3}+\frac1{2-1/\sqrt3}\right)=\frac6{11},
+$$
+$$
+F_{\nu_B}(-2)=\frac16+\frac13+\frac1{18}=\frac59.
+$$
+这两个端点与四项矩约束相容，故不是近似而是精确极值。
+
+</div>
+
+## 第一百零四章
+
+<div data-mb-solution="ch104-ex01-answer" data-mb-for="ch104-ex01">
+
+给定至 $m_{2n-1}$。对 $p=x^n+\sum_i c_ix^i$ 展开平方，得 $\int p^2d\nu=t+2c^Tv+c^THc$，其中 $H_{ij}=m_{i+j}$、$v_i=m_{n+i}$。最小化得到 $c=-H^{-1}v$ 与 $\int p^2d\nu=t-v^TH^{-1}v\ge0$。
+
+对 $q=x^{n-1}+\sum_i d_ix^i$ 展开 $\int x(1-x)q^2d\nu$，得 $m_{2n-1}-t+2d^Tw+d^TKd$，$K_{ij}=m_{i+j+1}-m_{i+j+2}$、$w_i=m_{n+i}-m_{n+i+1}$。最小化得到 $t\le m_{2n-1}-w^TK^{-1}w$，当 $n=1$ 时空二次型按零计算。
+
+最优系数对应两种加权正交多项式，故 Gauss 规则在 $p$ 的根上有支撑，取得下界 $\alpha$；Lobatto 规则在 $x(1-x)q^2$ 的根上有支撑，取得上界 $\beta$。它们有全部已知矩相同，混合 $(1-\lambda)\nu_G+\lambda\nu_B$ 的下一矩为 $(1-\lambda)\alpha+\lambda\beta$，故闭区间全部可行。
+
+</div>
+
+<div data-mb-solution="ch104-ex02-answer" data-mb-for="ch104-ex02">
+
+给定至 $m_{2n}$。令 $p_L,p_R$ 为首一 $n$ 次多项式，其低阶系数列 $c,d$。由平方积分非负，
+$$
+0\le t+2c^Tv_L+c^TH_Lc,\qquad
+0\le m_{2n}-t+2d^Tv_R+d^TH_Rd.
+$$
+其中 $H_L=(m_{i+j+1}),v_L=(m_{n+i+1})$，$H_R=(m_{i+j}-m_{i+j+1}),v_R=(m_{n+i}-m_{n+i+1})$。取最优系数 $-H_L^{-1}v_L,-H_R^{-1}v_R$ 得
+$$
+v_L^TH_L^{-1}v_L\le t\le m_{2n}-v_R^TH_R^{-1}v_R.
+$$
+左端 Radau 的全部支撑点为 $0$ 或 $p_L$ 根，即 $xp_L^2=0$ 处，所以第一式取等，得到下一矩下界。右端 Radau 的支撑同理是 $(1-x)p_R^2=0$ 处，获得上界。混合两测度实现每个中间值；零积分强迫对应有限支撑，而矩表决定权重，故端点唯一。
+
+</div>
+
+<div data-mb-solution="ch104-ex03-answer" data-mb-for="ch104-ex03">
+
+将未知向量写成 $(u,r)$，直接配方得二次型
+$$
+(u+rA^{-1}b)^TA(u+rA^{-1}b)+(s-b^TA^{-1}b)r^2.
+$$
+若 $A$ 正定且 Schur 补非负，两项均非负，矩阵半正定。反之取 $u=-A^{-1}b,r=1$，半正定强迫 Schur 补非负。
+
+计算时令 $A=LL^T$ 为 Cholesky 分解，解 $Ly=b$。因为 $A^{-1}=L^{-T}L^{-1}$，所以 $b^TA^{-1}b=y^Ty$。不需要显式求出逆矩阵。对于本章的双侧界分别执行相应加权矩矩阵的这一计算即可。
+
+</div>
+
+<div data-mb-solution="ch104-ex04-answer" data-mb-for="ch104-ex04">
+
+矩阵及列向量为
+$$
+H=\begin{pmatrix}1&1/2\\1/2&1/3\end{pmatrix},\
+v=\begin{pmatrix}1/3\\1/4\end{pmatrix},\
+K=(1/6),\quad w=(1/12).
+$$
+解 $H^{-1}v=(-1/6,1)^T$、$K^{-1}w=1/2$，故
+$$
+\alpha=-1/18+1/4=7/36,\qquad\beta=1/4-1/24=5/24.
+$$
+两 Gauss 节点 $g_\pm$ 各满足 $g^2=g-1/6$，因而 $g^4=(2/3)g-5/36$。均值为 $1/2$，所以第四矩为 $1/3-5/36=7/36$。Lobatto 的第四矩为 $1/6+(2/3)(1/2)^4=5/24$。两者均核对了锐界。
+
+</div>
+
+<div data-mb-solution="ch104-ex05-answer" data-mb-for="ch104-ex05">
+
+由 Cauchy–Schwarz 及 $x^2\le x$，得到 $m_1^2/M\le m_2\le m_1$。下端的方差为零，即 $\int(x-m_1/M)^2d\nu=0$，故唯一测度为 $M\delta_{m_1/M}$。上端由 $\int x(1-x)d\nu=0$ 强迫支撑在两端，唯一测度为 $(M-m_1)\delta_0+m_1\delta_1$。混合二者给出全部区间。
+
+若 $m_1^2/M<m_2<m_1$，该矩表有满足内部正质量的代表：先减去小量 $\epsilon$ 的均匀测度，剩余质量及前两阶矩分别为 $M-\epsilon,m_1-\epsilon/2,m_2-\epsilon/3$；由各严格不等式的连续性，小 $\epsilon>0$ 下仍严格满足同样的可行条件。对剩余矩表使用上面的两个端点混合，再加回 $\epsilon\,dx$ 即得代表。因而可应用偶阶表结论，并且 $H_L=(m_1),v_L=m_2,H_R=(M-m_1),v_R=m_1-m_2$，得到锐区间
+$$
+\boxed{\frac{m_2^2}{m_1}\le m_3\le m_2-\frac{(m_1-m_2)^2}{M-m_1}.}
+$$
+两端分母均严格正。
+
+</div>

@@ -219,6 +219,46 @@
       "title": "第四十一章　影子中选定一个坐标，它背后的分形切片还能剩多少维"
     },
     {
+      "id": "independent-branching-survival-and-l2-martingale",
+      "file": "42_independent_branching_survival_and_l2_martingale.md",
+      "title": "第四十二章　每条分支独立决定是否保留，随机 Cantor 构造何时拥有无穷路径"
+    },
+    {
+      "id": "random-cantor-martingale-measure-and-dimension",
+      "file": "43_random_cantor_martingale_measure_and_dimension.md",
+      "title": "第四十三章　随机分支留下的无穷路径怎样携带测度，并具有确定的分形维数"
+    },
+    {
+      "id": "random-surviving-bushes-assouad-and-lower-dimension",
+      "file": "44_random_surviving_bushes_assouad_and_lower_dimension.md",
+      "title": "第四十四章　随机 Cantor 集虽然有固定的全局维数，为什么局部最密和最疏却达到两个极端"
+    },
+    {
+      "id": "random-cantor-intersections-codimension-and-survival",
+      "file": "45_random_cantor_intersections_codimension_and_survival.md",
+      "title": "第四十五章　几份独立随机 Cantor 集交在一起，为什么维数相加还必须先减去环境维数"
+    },
+    {
+      "id": "b-adic-random-measure-fourier-martingale-and-salem-dimension",
+      "file": "46_b_adic_random_measure_fourier_martingale_and_salem_dimension.md",
+      "title": "第四十六章　完整区间随机删去小柱后，独立分支为何能带来接近维数极限的 Fourier 衰减"
+    },
+    {
+      "id": "random-fourier-second-moment-and-critical-energy-obstruction",
+      "file": "47_random_fourier_second_moment_and_critical_energy_obstruction.md",
+      "title": "第四十七章　随机分形 Fourier 强度的平均值为什么恰为维数幂律，临界能量又为何必然发散"
+    },
+    {
+      "id": "salem-convolution-sobolev-smoothing-and-sumset-thresholds",
+      "file": "48_salem_convolution_sobolev_smoothing_and_sumset_thresholds.md",
+      "title": "第四十八章　当分形测度真的具有 Fourier 衰减，几份分形相加何时产生平方可积密度甚至一个开区间"
+    },
+    {
+      "id": "radialized-distance-measures-spherical-fourier-and-product-salem",
+      "file": "49_radialized_distance_measures_spherical_fourier_and_product_salem.md",
+      "title": "第四十九章　把所有差向量只记长度，为什么球面平均 Fourier 强度能够证明距离集有正长度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

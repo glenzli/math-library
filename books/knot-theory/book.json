@@ -224,6 +224,46 @@
       "title": "第四十二章　分式链接配对在单位圆根附近的剩余式，为什么恰好读出签名跳跃"
     },
     {
+      "id": "tait-spanning-tree-bracket-specialization-and-determinant",
+      "file": "43_tait_spanning_tree_bracket_specialization_and_determinant.md",
+      "title": "第四十三章　在 Jones 多项式的一个特殊值处，为什么只剩棋盘图的生成树"
+    },
+    {
+      "id": "alternating-tait-tutte-polynomial-and-planar-duality",
+      "file": "44_alternating_tait_tutte_polynomial_and_planar_duality.md",
+      "title": "第四十四章　交替结的完整 Jones 多项式怎样读成平面 Tutte 多项式"
+    },
+    {
+      "id": "orientable-ribbon-graphs-bollobas-riordan-and-brackets",
+      "file": "45_orientable_ribbon_graphs_bollobas_riordan_and_brackets.md",
+      "title": "第四十五章　同一张抽象图在不同曲面上为何有不同的括号，边界圆数怎样记住亏格"
+    },
+    {
+      "id": "ribbon-duality-quasi-trees-and-bracket-specialization",
+      "file": "46_ribbon_duality_quasi_trees_and_bracket_specialization.md",
+      "title": "第四十六章　在高亏格带状图上只留一条边界，为什么生成树要让位给带把手的准树"
+    },
+    {
+      "id": "chord-interlacement-intersection-form-and-boundary-nullity",
+      "file": "47_chord_interlacement_intersection_form_and_boundary_nullity.md",
+      "title": "第四十七章　弦的交错怎样算出盘带曲面的边界，为什么准树可以由一个整数行列式识别"
+    },
+    {
+      "id": "spanning-tree-switch-bouquets-and-quasi-tree-determinants",
+      "file": "48_spanning_tree_switch_bouquets_and_quasi_tree_determinants.md",
+      "title": "第四十八章　任意带状图的生成准树怎样由一棵树的边界转成弦图行列式"
+    },
+    {
+      "id": "ribbon-quasi-tree-delta-matroids-and-principal-pivots",
+      "file": "49_ribbon_quasi_tree_delta_matroids_and_principal_pivots.md",
+      "title": "第四十九章　一棵准树怎样变成另一棵准树，为什么总能先成对切换两条边"
+    },
+    {
+      "id": "weighted-quasi-tree-determinantal-inclusion-and-size-laws",
+      "file": "50_weighted_quasi_tree_determinantal_inclusion_and_size_laws.md",
+      "title": "第五十章　给准树随机加权，为什么亏格分布竟然等价于若干独立的硬币"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

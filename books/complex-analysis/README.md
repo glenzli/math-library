@@ -146,6 +146,22 @@
 121. [第一百二十一章 Green 测度的精确维数与 Hausdorff 维数](121_exact_dimensional_green_measure_and_hausdorff_dimension.md)
 122. [第一百二十二章 实逃逸二次多项式的 Cantor Julia 编码与有界畸变](122_real_quadratic_cantor_julia_coding_and_bounded_distortion.md)
 123. [第一百二十三章 实二次 Julia 集的压力零点与 Bowen 维数公式](123_real_quadratic_julia_pressure_and_bowen_dimension.md)
+124. [第一百二十四章 Cantor Julia 的 Gibbs 圆柱概率与 Ahlfors 正则性](124_cantor_julia_gibbs_cylinder_measure_and_ahlfors_regularity.md)
+125. [第一百二十五章 Green 测度维数的严格亏损与相对熵判据](125_green_measure_dimension_strict_gap_via_relative_entropy.md)
+126. [第一百二十六章 Cantor Julia 的压力变分原理与唯一平衡概率](126_cantor_julia_variational_pressure_unique_equilibrium.md)
+127. [第一百二十七章 Cantor Julia 的 Lyapunov 多重分形与 Legendre 维数谱](127_cantor_julia_lyapunov_multifractal_legendre_spectrum.md)
+128. [第一百二十八章 Cantor Julia 端点指数谱与受控符号块拼接](128_cantor_julia_endpoint_entropy_spectrum_block_concatenation.md)
+129. [第一百二十九章 Cantor Julia 不规则 Lyapunov 点集及区间极限谱](129_cantor_julia_irregular_lyapunov_sets_and_interval_spectra.md)
+130. [第一百三十章 Cantor Julia 转移算子的正特征函数与耦合谱隙](130_cantor_julia_transfer_operator_coupling_spectral_gap.md)
+131. [第一百三十一章 Cantor Julia 解析压力、渐近方差及严格正曲率](131_cantor_julia_analytic_pressure_asymptotic_variance_strict_curvature.md)
+132. [第一百三十二章 亚纯函数的 Nevanlinna 特征与第一基本定理](132_meromorphic_nevanlinna_characteristic_first_fundamental_theorem.md)
+133. [第一百三十三章 Ahlfors–Shimizu 球面面积特征及有理性逆定理](133_ahlfors_shimizu_spherical_area_and_rationality.md)
+134. [第一百三十四章 Poisson–Jensen 公式与有限阶的对数导数引理](134_poisson_jensen_and_finite_order_logarithmic_derivative.md)
+135. [第一百三十五章 有限阶亚纯函数的第二基本定理与亏值约束](135_nevanlinna_second_fundamental_theorem_finite_order.md)
+136. [第一百三十六章 有限阶亚纯函数的两个有限原像目标与指数—有理分解](136_finite_exceptional_values_exponential_rational.md)
+137. [第一百三十七章 截断亏值、完全分歧值预算与椭圆函数的锐例](137_truncated_defects_ramification_elliptic_sharpness.md)
+138. [第一百三十八章 有理复合的 Nevanlinna 特征增长、球面势能与次数乘法](138_nevanlinna_rational_composition_characteristic.md)
+139. [第一百三十九章 有理复合中的亏值传递、分歧预算与指数锐族](139_rational_composition_ramification_defects.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -264,3 +280,19 @@
 第一百二十章建立一致膨胀 Julia 集的固定尺度逆分支与点态维数；第一百二十一章建立精确维数的 Hausdorff 判据并导出 Green 测度维数公式。
 
 第一百二十二章建立实二次 Cantor Julia 的符号编码及逆分支有界畸变；第一百二十三章由圆柱长度压力零点证明该 Julia 集的 Hausdorff 维数公式。
+
+第一百二十四章建立 Cantor Julia 不变遍历 Gibbs 圆柱概率与 Ahlfors 正则性；第一百二十五章以相对熵和固定点乘子证明 Green 测度与集合维数严格分离。
+
+第一百二十六章建立实二次 Cantor Julia 压力变分原理、唯一平衡概率与严格凸可微性；第一百二十七章建立 Lyapunov 内部水平集 Legendre 维数谱及 Green 局部维数水平集。
+
+第一百二十八章用条件熵端点与受控典型块拼接证明闭区间 Lyapunov 维数谱；第一百二十九章建立精确区间极限集的维数、不规则集合完整维数与 Gibbs 零质量。
+
+第一百三十章以正特征函数和最大匹配耦合推出 Cantor Julia 动力系统转移算子的谱隙；第一百三十一章由解析隐函数定理、相关级数和余边界论证得到压力的严格正曲率及解析条件熵谱。
+
+第一百三十二章建立亚纯 Jensen、Nevanlinna 特征和第一基本定理；第一百三十三章证明 Ahlfors–Shimizu 球面面积特征与有理性、度数及超越增长判据。
+
+第一百三十四章建立 Poisson–Jensen 对数导数式及有限阶无异常半径的对数导数引理；第一百三十五章证明有限阶截断第二基本定理与超越函数亏值总和限制。
+
+第一百三十六章建立两个有限原像目标的指数有理分解及精确特征计数；第一百三十七章建立截断亏值预算并证明椭圆函数恰耗尽预算。
+
+第一百三十八章以球面有界势函数证明有理复合的精确特征比例；第一百三十九章由有理微分阶数论证分歧预算及指数复合的全部亏值。

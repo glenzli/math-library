@@ -219,6 +219,46 @@
       "title": "第四十一章　重心映射的体积为什么不能增加，达到等号时怎样恢复整个等距映射"
     },
     {
+      "id": "cat-zero-graph-dirichlet-energy-and-harmonic-maps",
+      "file": "42_cat_zero_graph_dirichlet_energy_and_harmonic_maps.md",
+      "title": "第四十二章　没有向量加法，怎样在有限图上唯一地解出 Dirichlet 能量"
+    },
+    {
+      "id": "cat-zero-graph-barycentric-iteration-and-harmonic-measure",
+      "file": "43_cat_zero_graph_barycentric_iteration_and_harmonic_measure.md",
+      "title": "第四十三章　同步重心迭代为何有限步后必收缩，边界误差怎样由吸收概率传进来"
+    },
+    {
+      "id": "cat-zero-ptolemy-inequality-by-comparison-triangles",
+      "file": "44_cat_zero_ptolemy_inequality_by_comparison_triangles.md",
+      "title": "第四十四章　没有圆也没有向量坐标，为什么 CAT(0) 四点距离仍满足 Ptolemy 不等式"
+    },
+    {
+      "id": "ptolemy-metric-inversion-sphericalization-and-cross-ratios",
+      "file": "45_ptolemy_metric_inversion_sphericalization_and_cross_ratios.md",
+      "title": "第四十五章　把某一点推到无穷远，再把整个空间收进有限尺度，哪些度量条件能保持不变"
+    },
+    {
+      "id": "cat-zero-gradient-flow-discrete-evi-and-contraction",
+      "file": "46_cat_zero_gradient_flow_discrete_evi_and_contraction.md",
+      "title": "第四十六章　把近端步长缩到零，没有梯度坐标也能构造连续收缩流吗"
+    },
+    {
+      "id": "metric-gradient-flow-slope-energy-identity-and-rates",
+      "file": "47_metric_gradient_flow_slope_energy_identity_and_rates.md",
+      "title": "第四十七章　只有距离和函数下降量，怎样验证连续梯度流恰好沿最陡方向运动"
+    },
+    {
+      "id": "cat-zero-lie-trotter-resolvent-and-semigroup-splitting",
+      "file": "48_cat_zero_lie_trotter_resolvent_and_semigroup_splitting.md",
+      "title": "第四十八章　没有向量梯度可相加，为什么轮流沿几个能量下降仍会逼近它们的总梯度流"
+    },
+    {
+      "id": "cat-zero-projected-resolvent-flows-and-convex-constraints",
+      "file": "49_cat_zero_projected_resolvent_flows_and_convex_constraints.md",
+      "title": "第四十九章　先走一个无约束下降步再投影回来，能否逼近始终留在凸集内的梯度流"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

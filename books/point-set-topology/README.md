@@ -124,6 +124,86 @@
 114. [伪紧致性与度量空间紧致：有界的所有连续实函数意味着什么](114_pseudocompactness_and_metric_compactness.md)
 115. [饱和集与商空间的分离性：把点合并后还能不能区分不同的点](115_saturated_sets_and_quotient_separation.md)
 116. [拓扑群的陪集空间与商群：平移怎样确保商映射是开的](116_topological_group_quotients_and_cosets.md)
+117. [可数链条件与有限支集的 Delta 系统](117_countable_chain_condition_and_delta_systems.md)
+118. [可分空间的积与 Cantor 积的密度判据](118_separable_products_and_cantor_cube_density.md)
+119. [Alexandroff 空间与特化预序](119_alexandroff_spaces_and_specialization_preorders.md)
+120. [偏序空间的连通分支与拍点退缩](120_finite_poset_components_and_beat_points.md)
+121. [有限偏序的序复形与几何退缩](121_order_complexes_and_poset_retractions.md)
+122. [偏序的 Möbius 反演与开区间的 Euler 特征](122_mobius_inversion_and_interval_euler_characteristic.md)
+123. [由闭包公理重建拓扑](123_closure_operator_axioms.md)
+124. [闭包与补集的 Kuratowski 十四集定理](124_kuratowski_fourteen_set_theorem.md)
+125. [初始拓扑与终拓扑的映射判据](125_initial_and_final_topologies.md)
+126. [Sierpiński 立方体与 Kolmogorov 商](126_sierpinski_cubes_and_kolmogorov_quotients.md)
+127. [闭等价类与空间的 T₁ 反射](127_t1_reflection_and_closed_equivalence_classes.md)
+128. [Hausdorff 反射与紧空间的闭关系商](128_hausdorff_reflection_and_compact_quotients.md)
+129. [σ 紧空间与紧穷竭](129_sigma_compactness_and_compact_exhaustions.md)
+130. [紧支连续函数、无穷远消失与真函数](130_compact_support_and_vanishing_at_infinity.md)
+131. [局部紧仿紧空间的开闭分解](131_locally_compact_paracompact_decompositions.md)
+132. [σ 紧开集与无穷远消失函数的余零集](132_sigma_compact_open_sets_and_cozero_functions.md)
+133. [完美正规性、零集与遗传正规性](133_perfect_and_hereditary_normality.md)
+134. [半连续函数与正规空间的插入定理](134_semicontinuous_functions_and_normal_insertion.md)
+135. [半连续包络与紧空间上的极值](135_semicontinuous_envelopes_and_compact_extrema.md)
+136. [紧值对应的连续性与 Berge 最大值定理](136_compact_correspondences_and_berge_maximum_theorem.md)
+137. [凸值对应的近似连续选择](137_convex_correspondences_and_approximate_selections.md)
+138. [Michael 连续选择定理与相对延拓](138_michael_selection_and_relative_extension.md)
+139. [Baire 空间的 Banach–Mazur 博弈刻画](139_baire_spaces_and_banach_mazur_games.md)
+140. [强 Choquet 博弈与完全度量空间](140_strong_choquet_games_and_complete_metrics.md)
+141. [Baire 范畴的映射保持与稠密子空间](141_category_preserving_maps_and_dense_subspaces.md)
+142. [Kuratowski–Ulam 定理与 Baire 空间的积](142_kuratowski_ulam_theorem_and_baire_products.md)
+143. [σ 局部有限基与仿紧性](143_sigma_locally_finite_bases_and_paracompactness.md)
+144. [Nagata–Smirnov 度量化定理](144_nagata_smirnov_metrization.md)
+145. [Gδ 对角线与开覆盖的星](145_gdelta_diagonals_and_star_covers.md)
+146. [紧 Hausdorff 空间的对角线度量化](146_compact_hausdorff_diagonal_metrization.md)
+147. [紧 Hausdorff 空间的唯一一致结构](147_compact_hausdorff_uniformity.md)
+148. [Lebesgue 邻近关系与开覆盖的星细化](148_lebesgue_entourages_and_star_refinements.md)
+149. [离散闭集族与集合族正规性](149_collectionwise_normality_and_discrete_families.md)
+150. [可数仿紧性与闭区间积的正规性](150_countable_paracompactness_and_interval_products.md)
+151. [局部有限闭细化与完美映射的原像](151_locally_finite_closed_refinements_and_perfect_preimages.md)
+152. [完美映射的像与紧因子乘积的仿紧性](152_perfect_images_and_compact_factor_paracompactness.md)
+153. [完美映射与覆盖紧性条件的传递](153_perfect_maps_and_compactness_conditions.md)
+154. [完美映射的像与可数邻域基](154_perfect_images_and_countable_bases.md)
+155. [纤维超空间与 Vietoris 嵌入](155_fiber_hyperspaces_and_vietoris_embeddings.md)
+156. [纤维 Hausdorff 度量与开完美映射](156_hausdorff_fiber_metrics_and_open_perfect_maps.md)
+157. [度量链分支与紧空间的连通性](157_metric_chain_components_and_compactness.md)
+158. [性质 S 与紧空间的局部道路连通](158_property_s_and_compact_local_path_connectivity.md)
+159. [Cantor 空间参数化任意紧度量空间](159_cantor_parametrization_of_compact_metric_spaces.md)
+160. [Hahn–Mazurkiewicz 定理与空间填充曲线](160_hahn_mazurkiewicz_and_peano_curves.md)
+161. [Cantor 空间的拓扑刻画](161_cantor_space_characterization.md)
+162. [Baire 空间的拓扑刻画](162_baire_space_characterization.md)
+163. [零维 Polish 空间的闭树模型](163_closed_tree_models_of_zero_dimensional_polish_spaces.md)
+164. [Polish 空间的 Baire 开满射参数化](164_open_baire_parametrizations_of_polish_spaces.md)
+165. [紧开拓扑的局部一致度量与完备性](165_compact_open_metrics_and_completeness.md)
+166. [局部 Arzelà–Ascoli 与对角子列](166_local_arzela_ascoli_and_diagonal_limits.md)
+167. [紧开拓扑的可数基与 Polish 函数空间](167_countable_compact_open_bases_and_polish_spaces.md)
+168. [紧开拓扑中的复合与求值连续性](168_compact_open_composition_and_evaluation.md)
+169. [紧度量空间的同胚群与相容完备度量](169_homeomorphism_groups_and_complete_metrics.md)
+170. [紧度量空间等距群的紧致性](170_compact_metric_isometry_groups.md)
+171. [紧群作用与完美轨道商](171_compact_group_actions_and_perfect_orbit_quotients.md)
+172. [紧群作用的相容不变度量](172_invariant_metrics_for_compact_group_actions.md)
+173. [局部紧空间的紧化商与余部等价关系](173_compactification_quotients_and_closed_remainder_relations.md)
+174. [紧化偏序、共同精细化与完备格](174_lattice_of_locally_compact_space_compactifications.md)
+175. [有限点余部紧化与紧集之外的分区](175_finite_remainder_compactifications_and_sectors.md)
+176. [局部有限图的顶点集端点紧化](176_locally_finite_graph_end_compactification.md)
+177. [真度量、紧球与相容距离的构造](177_proper_compatible_metrics_and_compact_balls.md)
+178. [真度量中的 Lipschitz 截断与一致逼近](178_compactly_supported_lipschitz_approximation.md)
+179. [度量曲线的长度与弧长参数](179_metric_curve_length_and_arclength_parametrization.md)
+180. [长度空间、最短曲线与真度量的紧性](180_length_spaces_and_proper_geodesic_spaces.md)
+181. [集合的 Kuratowski 极限与截断距离函数](181_kuratowski_set_limits_and_distance_functions.md)
+182. [Fell 超空间与一点紧化的关系](182_fell_hyperspace_and_one_point_compactification.md)
+183. [紧超空间的连通性与连续体子空间](183_compact_hyperspace_connectedness_and_continua.md)
+184. [超空间中的并运算与 Whitney 尺度函数](184_whitney_functions_and_hyperspace_operations.md)
+185. [Čech 完备性与紧化的选择无关性](185_cech_completeness_and_compactifications.md)
+186. [Čech 完备空间的 Baire 性、乘积与完全可度量性](186_cech_complete_spaces_and_permanence.md)
+187. [完备开覆盖序列与内部的完备性判据](187_complete_sequences_of_open_covers.md)
+188. [完美映射与 Čech 完备性的双向保持](188_perfect_maps_and_cech_completeness.md)
+189. [伪紧致性、零点集与紧化中的 Gδ 稠密性](189_pseudocompactness_and_gdelta_density.md)
+190. [实紧化、连续实函数与 Lindelöf 空间](190_realcompactification_and_lindelof_spaces.md)
+191. [伪紧空间的保持性质与紧因子乘积](191_pseudocompact_spaces_and_permanence.md)
+192. [预紧拓扑群、有限平移覆盖与紧完备化](192_precompact_topological_groups.md)
+193. [共轭不变邻域与双不变度量](193_sin_groups_and_biinvariant_metrics.md)
+194. [陪集商度量及完备性、真性的保持](194_coset_metrics_and_quotient_completeness.md)
+195. [度量空间的 Samuel 紧化与一致连续读数](195_samuel_compactification_of_metric_spaces.md)
+196. [Atsuji 空间与所有连续函数的一致连续性](196_atsuji_spaces_and_uniform_continuity.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -160,3 +240,83 @@
 第一百一十三章用递减闭集和序列聚集刻画可数紧致性，并说明第一可数、T₁ 与 Lindelöf 条件的不同作用；第一百一十四章以局部有限开集与无界连续函数刻画伪紧致，并在度量情形下还原各种紧致性等价。
 
 第一百一十五章用饱和集刻画开闭商映射、饱和限制与商空间分离性，并分析双原点实直线；第一百一十六章以陪集商开性给出拓扑群的闭子群 Hausdorff 判据、正规商群和稠密子群商。
+
+第一百一十七章以有限支集 Delta 系统证明任意积的可数链条件由有限子积刻画；第一百一十八章构造连续统多个可分因子的可数稠密集并给出 Cantor 积的精确可分判据。
+
+第一百一十九章建立 Alexandroff 拓扑和特化预序互逆、连续保序及积商条件；第一百二十章刻画可比较图连通分支、点态可比较映射的同伦及拍点强变形退缩。
+
+第一百二十一章构造偏序的序复形、面偏序重心细分和拍点几何退缩；第一百二十二章建立 Möbius 反演及开区间序复形的约化 Euler 特征恒等式。
+
+第一百二十三章以 Kuratowski 闭包公理重建拓扑并刻画内部、拓扑粗细及任意并保持；第一百二十四章证明闭包和补集运算的十四集上界及实数锐例。
+
+第一百二十五章从函数族构造初始与终拓扑并证明各自连续性泛性质；第一百二十六章证明 Sierpiński 立方体嵌入、开闭基的二值积表示与 Kolmogorov 商的 T₀ 泛性质。
+
+第一百二十七章以闭类等价关系之交构造 T₁ 反射及比较图判据；第一百二十八章建立 Hausdorff 反射与紧 Hausdorff 空间的闭等价关系商判据。
+
+第一百二十九章建立局部紧空间的 σ 紧性、紧穷竭及一点紧化邻域基等价；第一百三十章构造紧支截断、无穷远消失函数的一致逼近与非负真函数判据。
+
+第一百三十一章由紧穷竭和局部有限闭包邻接图建立局部紧仿紧空间的 σ 紧开闭分解；第一百三十二章证明 σ 紧开集与 C₀ 余零集等价、严格正 C₀ 函数及紧空间 Fσ 判据。
+
+第一百三十三章建立完美正规性与精确闭零集的等价、遗传正规判据；第一百三十四章从半连续函数有限阈值近似证明正规空间的连续插入定理。
+
+第一百三十五章建立半连续包络、闭上下图判据与紧极值；第一百三十六章研究紧值对应的双半连续、闭图以及 Berge 最大值与最优集性质。
+
+第一百三十七章通过下半连续凸值对应与单位分解建立近似选择；第一百三十八章以相邻误差控制证明 Michael 连续选择定理及相对延拓，并给非凸值反例。
+
+第一百三十九章用 Banach–Mazur 开集博弈与稠密历史树刻画 Baire 性；第一百四十章建立强 Choquet 博弈在完全度量、局部紧及完全度量 Gδ 子空间中的策略。
+
+第一百四十一章刻画无处稠密原像保持、贫集传递与稠密子空间 Baire 性；第一百四十二章证明 Kuratowski–Ulam 截面定理及带第二可数因子的 Baire 积性质。
+
+第一百四十三章证明 σ 局部有限基的局部与遗传性质及正则空间仿紧性；第一百四十四章通过局部有限函数上确界与可数加权伪度量证明 Nagata–Smirnov 度量化定理。
+
+第一百四十五章刻画 Gδ 对角线与开覆盖星的点分离条件，区分发展序列；第一百四十六章证明紧 Hausdorff 空间的 Gδ 对角线、可数连续函数分离与度量化等价。
+
+第一百四十七章用有限闭缩小与对角线邻域建立紧 Hausdorff 空间唯一相容一致结构；第一百四十八章证明 Lebesgue 邻近关系、有限开星细化与逐层星细化。
+
+第一百四十九章从离散闭集族和局部有限细化证明集合族正规性及仿紧空间判据；第一百五十章建立可数仿紧的闭缩小条件与正规空间的闭区间积判据。
+
+第一百五十一章证明局部有限闭细化判据与完美映射原像的仿紧性；第一百五十二章证明完美映射像保持局部有限和仿紧性，并推导紧因子积与闭满射的正规性。
+
+第一百五十三章建立完美映射的 Lindelöf、可数紧、σ 紧和局部紧性质等价传递；第一百五十四章证明紧纤维控制全局基数和外邻域基，并构造非紧纤维闭商反例。
+
+第一百五十五章建立纤维映射的上下 Vietoris 连续性、闭开映射与嵌入；第一百五十六章以 Hausdorff 纤维距离证明开完美映射的相容度量及完备性、紧等距群商度量。
+
+第一百五十七章从小步链的开闭分支恢复紧度量空间连通分支并构造伪超度量；第一百五十八章证明性质 S、统一小连通尺度与逐层链构造导致的局部道路连通性。
+
+第一百五十九章用有限紧覆盖树和二进制块构造 Cantor 连续满射；第一百六十章通过有限网点的回路插入和一致极限证明 Hahn–Mazurkiewicz 定理与空间填充曲线存在性。
+
+第一百六十一章以有限开闭划分及二进制块证明 Cantor 空间的同胚刻画；第一百六十二章以可数无限开闭划分、完备嵌套集和前缀柱集证明 Baire 空间的同胚刻画。
+
+第一百六十三章建立修剪树的闭分支空间与紧性判据、零维 Polish 的闭树模型；第一百六十四章以闭包余量和满自然数覆盖树构造任意非空 Polish 空间的 Baire 连续开满射。
+
+第一百六十五章证明紧开拓扑与紧穷竭局部一致度量、目标完备时的函数空间完备性；第一百六十六章证明局部 Arzelà–Ascoli 紧性判据、对角子列及非紧域误差例子。
+
+第一百六十七章由相对紧可数基证明紧开函数空间第二可数和 Polish 性、显式有理分段近似；第一百六十八章证明前后及联合复合连续性、求值和指数律，并给非局部紧反例。
+
+第一百六十九章证明紧度量空间同胚群的复合/求逆连续、双向相容完备度量及退化反例；第一百七十章证明等距自嵌入满射、等距群紧性和双边不变度量。
+
+第一百七十一章建立紧群作用的开完美轨道商、Hausdorff 性与稳定子陪集模型；第一百七十二章证明相容不变度量、完备性与 Polish 轨道商。
+
+第一百七十三章证明局部紧空间的紧化开嵌入、余部闭关系商与 Stone–Čech 紧化的分类；第一百七十四章用对角积闭包及公共读数构造上下确界，证明紧化偏序的完备格性质。
+
+第一百七十五章建立有限外部分区构造及刻画多点余部紧化和紧集内修改的等价判据；第一百七十六章用局部有限图的有限球与嵌套无限分支构造端点逆极限紧化及根不变性。
+
+第一百七十七章建立真度量的存在条件、紧球、真函数构造与真映射的逃离序列判据；第一百七十八章证明真度量的紧支 Lipschitz 截断及无穷远消失函数的一致逼近。
+
+第一百七十九章证明度量曲线长度可加、下半连续与弧长参数；第一百八十章建立长度空间、近似中点、真长度空间测地线及完备中点的二进构造。
+
+第一百八十一章证明集合 Kuratowski 上下极限的序列刻画、真度量上截断距离局部一致收敛判据；第一百八十二章用一点紧化与 Vietoris 超空间建立 Fell 拓扑的紧可度量性及显式度量。
+
+第一百八十三章证明紧子集超空间的连通性与连续体空间闭性、区间连续体三角形模型；第一百八十四章建立并运算、交集上极限及严格包含单调的 Whitney 函数。
+
+第一百八十五章建立 Čech 完备性与紧化无关性、开闭和 Gδ 子空间的保持性质；第一百八十六章证明 Baire 性、可数积保持以及与完全可度量性的等价。
+
+第一百八十七章建立完备开覆盖序列的内部刻画并证明与 Čech 完备性等价；第一百八十八章用紧纤维闭映射证明 Stone–Čech 延拓的原空间反像及完美满射双向保持 Čech 完备。
+
+第一百八十九章用连续零点集证明伪紧性与 Stone–Čech 紧化 Gδ 稠密性等价；第一百九十章构造 Hewitt 实紧化及泛性质，证明 Lindelöf 实紧性与伪紧实紧推出紧致。
+
+第一百九十一章证明伪紧性保持于正则闭子空间、紧因子积及仿紧伪紧推出紧致；第一百九十二章建立伪紧拓扑群预紧、紧群子群预紧与可度量双边紧完备化。
+
+第一百九十三章证明 SIN 群共轭不变邻域与双不变度量的存在条件、紧群统一共轭控制；第一百九十四章建立闭子群陪集商度量、完备性和真度量闭球保持。
+
+第一百九十五章构造度量空间 Samuel 紧化与有界一致连续读数的延拓；第一百九十六章建立 Atsuji 空间的接近点对及非孤立点紧性与统一隔离判据。

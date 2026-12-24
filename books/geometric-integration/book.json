@@ -224,6 +224,36 @@
       "title": "第四十二章　守能投影法有更多求积节点，为什么线性稳定函数却没有变"
     },
     {
+      "id": "centered-magnus-logarithm-and-matrix-group-invariants",
+      "file": "43_centered_magnus_logarithm_and_matrix_group_invariants.md",
+      "title": "第四十三章　随时间变化的矩阵为什么不能先取平均再指数化，首个交换子从哪里来"
+    },
+    {
+      "id": "two-exponential-commutator-free-fourth-order",
+      "file": "44_two_exponential_commutator_free_fourth_order.md",
+      "title": "第四十四章　只在两个时间点取矩阵，用两次指数怎样得到无显式交换子的四阶步"
+    },
+    {
+      "id": "exponential-chart-runge-kutta-munthe-kaas-and-dexp",
+      "file": "45_exponential_chart_runge_kutta_munthe_kaas_and_dexp.md",
+      "title": "第四十五章　当矩阵向量场还依赖当前位置，怎样把普通四阶 Runge–Kutta 搬进 Lie 群"
+    },
+    {
+      "id": "cayley-chart-runge-kutta-group-constraints-and-phase",
+      "file": "46_cayley_chart_runge_kutta_group_constraints_and_phase.md",
+      "title": "第四十六章　若矩阵指数比较昂贵，能否用有理 Cayley 坐标仍得到四阶的保群步"
+    },
+    {
+      "id": "matrix-lax-isospectral-midpoint-and-cayley-similarity",
+      "file": "47_matrix_lax_isospectral_midpoint_and_cayley_similarity.md",
+      "title": "第四十七章　矩阵只沿相似轨道运动时，怎样设计一步更新使整个谱精确不变"
+    },
+    {
+      "id": "trace-poisson-reduction-and-coadjoint-leaf-symplecticity",
+      "file": "48_trace_poisson_reduction_and_coadjoint_leaf_symplecticity.md",
+      "title": "第四十八章　等谱中点步何时还是 Poisson 映射，怎样从一对共轭矩阵变量严格推导"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

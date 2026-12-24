@@ -52,6 +52,10 @@
 44. [不用预先知道哪一层，怎样从一个二元运算复原半格和](44_partition_functions_and_semilattice_decomposition.md)
 45. [运算交换、中心化克隆与中项律](45_commuting_operations_and_medial_identity.md)
 46. [中项拟群与 Toyoda–Bruck 仿射表示](46_medial_quasigroups_and_affine_toyoda_bruck.md)
+47. [第四十七章　中项拟群的同态为什么也必须是仿射的](47_medial_quasigroup_affine_morphisms_and_congruence_modules.md)
+48. [第四十八章　有限简单中项拟群的完整有限域表示](48_finite_simple_medial_quasigroups_field_classification.md)
+49. [第四十九章　有多少种有限简单中项拟群](49_counting_finite_simple_medial_quasigroups_mobius_and_frobenius.md)
+50. [第五十章　有限中项拟群的局部算子环与最小同余](50_finite_medial_quasigroup_local_operator_rings_and_monoliths.md)
 
 [习题解答](SOLUTIONS.md)
 

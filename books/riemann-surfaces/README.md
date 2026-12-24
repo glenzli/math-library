@@ -56,6 +56,18 @@
 42. [共形类没有固定的长度单位，如何从整个曲线族读出确定的长度比](42_extremal_length_annulus_and_flat_torus.md)
 43. [两个标记环面互相变形，最小可能的局部伸缩比为什么由仿射映射达到](43_marked_torus_optimal_quasiconformal_distortion.md)
 
+44. [一个三阶微分式怎样分辨 Möbius 换坐标，并恢复二阶微分方程](44_schwarzian_chain_rule_and_second_order_ode.md)
+45. [固定一张黎曼曲面以后，为什么它的复射影结构排成二次微分空间](45_complex_projective_structures_quadratic_differentials_and_holonomy.md)
+
+46. [Schwarzian 在穿孔处留下二阶极点，什么时候发展映射只多出一个分歧而不留下单值障碍](46_regular_singular_schwarzian_monodromy_and_apparent_poles.md)
+47. [球面上几个正则奇点的指数配好以后，为什么还可能留下独立的附属参数](47_spherical_fuchsian_schwarzian_and_accessory_parameters.md)
+
+48. [三点 Schwarzian 方程怎样变成超几何方程，两个局部解基如何由 Gamma 系数连接](48_three_point_schwarzian_hypergeometric_and_gauss_connection.md)
+49. [三穿孔球面的超几何解怎样判断不可约性，为什么相同的局部旋转可以产生不同的全局几何](49_hypergeometric_monodromy_irreducibility_and_hermitian_signature.md)
+
+50. [三点的指数差之和恰好为一，为什么超几何解能直接画出欧氏三角形](50_euclidean_schwarz_christoffel_triangles_and_beta_lengths.md)
+51. [三角形三个角之和低于一，超几何解比为什么会在双曲圆盘里展开](51_hyperbolic_schwarz_triangles_reflection_monodromy_and_area.md)
+
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
@@ -95,3 +107,11 @@
 第四十章用同长边自粘的一洞环面及相交双曲平移矩阵推导穿缝长度的扭转函数；第四十一章从 Cayley–Hamilton 得 Fricke 三次迹关系，证明正迹的扭转逆向实现和整圈多项式作用。
 
 第四十二章以曲线族长度平方除面积建立共形极值长度，精确计算圆环及平坦环面本原斜率；第四十三章由极值长度畸变求标记环面的最优仿射伸缩比及其上半平面距离公式。
+
+第四十四、四十五章推导 Schwarzian 链式法则、Möbius 核与二阶方程基本解之比，建立复射影连接和固定复结构上的全纯二次微分仿射参数，计算环面发展、holonomy 与穿孔局部绕行。
+
+第四十六章以Frobenius递推收敛和降阶积分识别Schwarzian正则奇点的线性、射影绕行及整数共振表观判据；第四十七章由无穷远换图建立球面有理连接约束、三点唯一及多点附属参数空间，再核对低阶表观条件。
+
+第四十八、四十九章从三点Schwarzian归约至超几何方程，推导Euler积分、Gauss连接及Wronskian行列式；以连接零项证明非共振不可约判据，再构造实参数下唯一不变Hermitian型并给四正弦符号判别。
+
+第五十章构造欧氏 Schwarz–Christoffel 三角形 Beta 积分并用边界绕数证明单叶，计算长度正弦定理、超几何约化与仿射绕行；第五十一章以双曲三角形的反射、角点局部幂和三点 Schwarzian 唯一性识别几何解比，再由整数分角反射定理、面积和 Hurwitz 分歧数计算覆盖亏格。

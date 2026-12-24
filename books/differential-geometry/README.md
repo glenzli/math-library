@@ -51,6 +51,15 @@
 40. [知道度量和形算子，何时真的能画出一张超曲面](40_hypersurface_fundamental_theorem_and_flat_ambient_connection.md)
 41. [法方向多了以后，仅知道内在曲率为什么还不足以构造浸入](41_gauss_codazzi_ricci_and_normal_bundle_reconstruction.md)
 
+42. [把一族等距切片按不同尺度连接起来，径向和切向曲率为何读出不同的导数](42_warped_product_connections_and_sectional_curvature.md)
+43. [把 Ricci 方向收缩成一个尺度方程，为何 Einstein 条件不必等于常截面曲率](43_warped_einstein_equations_and_radial_analysis.md)
+
+44. [如果 Ricci 曲率可以被一个势函数的 Hessian 抵消，度量就会怎样随流演化](44_gradient_ricci_soliton_identities_and_warped_equations.md)
+45. [二维稳态 Ricci 孤子从一个光滑极点长出，为什么会变成平面或雪茄状曲面](45_complete_rotational_steady_surface_solitons_and_cigar.md)
+
+46. [让热密度沿 Ricci 流反向演化，为什么曲率能量的变化只剩一个平方](46_perelman_f_first_variation_and_conjugate_heat.md)
+47. [引入剩余时间与归一化热密度，为什么收缩孤子成为新的熵等号](47_perelman_w_entropy_shrinker_equality_and_scaling.md)
+
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
 
@@ -83,3 +92,9 @@
 第三十八章从 Codazzi 平行主分布和 Gauss 混合曲率恒等式分类两常主曲率的欧氏柱面与球面乘积；第三十九章求球面乘积焦集及极小成员，用完整乘积 Laplace 谱精确计算面积指标与 Jacobi 零度。
 
 第四十、四十一章以平坦扩张联络和闭焊接一形式证明常曲率超曲面与高余维欧氏浸入基本定理，分离法丛 Ricci 兼容、全局周期障碍及最小曲面伴随等距族。
+
+第四十二章从 Koszul 推导一维底翘曲积完整联络与曲率、径向测地及 Jacobi 场；第四十三章取 Ricci 迹求 Einstein 尺度方程、非平坦 Ricci 平坦开锥，并推导体积与径向 Laplace 公式。
+
+第四十四章从缩并Bianchi与Hessian散度推导梯度Ricci孤子的自相似流、标量加权方程和闭流形稳态/扩张刚性；第四十五章积分旋转稳态极点ODE，分类所述完备模型，核对雪茄的曲率、两种体积及完整自相似Ricci流。
+
+第四十六章推导加权曲率能量的完整第一变分，通过共轭热流与微分同胚得到非负平方及最低谱量单调性；第四十七章加入时间尺度及归一热密度，证明收缩孤子熵公式、尺度不变性、紧 Einstein 模型与固定尺度熵下确界的单调性。

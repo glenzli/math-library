@@ -224,6 +224,46 @@
       "title": "第四十二章　七点与七条线之间的一张关联矩阵，怎样把振型整个搬到另一曲面"
     },
     {
+      "id": "flat-torus-dual-lattice-and-theta-doubling",
+      "file": "43_flat_torus_dual_lattice_and_theta_doubling.md",
+      "title": "第四十三章　平直环面的谱记录哪一个格子，格子的 Theta 级数怎样重排"
+    },
+    {
+      "id": "even-unimodular-lattice-theta-and-nonisometric-tori",
+      "file": "44_even_unimodular_lattice_theta_and_nonisometric_tori.md",
+      "title": "第四十四章　两张十六维环面的每个频率都一样，最短向量却能证明它们不同"
+    },
+    {
+      "id": "epstein-zeta-mellin-poisson-and-functional-equation",
+      "file": "45_epstein_zeta_mellin_poisson_and_functional_equation.md",
+      "title": "第四十五章　格点高斯和怎样把大尺度与小尺度互换，再将谱幂级数延拓到整个复平面"
+    },
+    {
+      "id": "torus-zeta-determinant-scaling-and-circle-value",
+      "file": "46_torus_zeta_determinant_scaling_and_circle_value.md",
+      "title": "第四十六章　无穷多个正频率的乘积如何正规化，平直环面整体缩放为什么只留下平方因子"
+    },
+    {
+      "id": "flat-two-torus-eta-product-and-zeta-determinant",
+      "file": "47_flat_two_torus_eta_product_and_zeta_determinant.md",
+      "title": "第四十七章　二维平直环面的谱行列式，为什么能化成一个指数收敛的复乘积"
+    },
+    {
+      "id": "modular-fundamental-domain-and-hexagonal-determinant-maximum",
+      "file": "48_modular_fundamental_domain_and_hexagonal_determinant_maximum.md",
+      "title": "第四十八章　在同面积的二维平直环面里，为什么六角格而不是正方格使谱行列式最大"
+    },
+    {
+      "id": "twisted-two-torus-determinant-and-quasiperiodic-product",
+      "file": "49_twisted_two_torus_determinant_and_quasiperiodic_product.md",
+      "title": "第四十九章　环面不再要求振型绕一圈后相位原样返回，谱行列式会变成怎样的乘积"
+    },
+    {
+      "id": "flat-holonomy-determinant-limit-and-rectangular-maximum",
+      "file": "50_flat_holonomy_determinant_limit_and_rectangular_maximum.md",
+      "title": "第五十章　近乎平凡的绕行相位为什么只多出一个小本征值，矩形环面又在哪里让行列式最大"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

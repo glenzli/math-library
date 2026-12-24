@@ -459,6 +459,86 @@
       "title": "第八十七章 Schröder 周期卷积密度的全阶展开"
     },
     {
+      "id": "schroeder-log-periodic-mellin-fourier-gamma-multipliers",
+      "file": "88_schroeder_log_periodic_mellin_fourier_gamma_multipliers.md",
+      "title": "第八十八章 Schröder 对数周期的 Mellin–Fourier 系数与 Gamma 乘子"
+    },
+    {
+      "id": "schroeder-mellin-meromorphic-continuation-and-poles",
+      "file": "89_schroeder_mellin_meromorphic_continuation_and_poles.md",
+      "title": "第八十九章 分枝极限的 Mellin 亚纯延拓与对数周期极点谱"
+    },
+    {
+      "id": "schroeder-rare-small-limit-conditioned-generation-and-first-branching",
+      "file": "90_schroeder_rare_small_limit_conditioned_generation_and_first_branching.md",
+      "title": "第九十章 Schröder 小偏差条件下的种群规模与首次分枝时间"
+    },
+    {
+      "id": "schroeder-rare-conditioned-two-sided-branching-profile",
+      "file": "91_schroeder_rare_conditioned_two_sided_branching_profile.md",
+      "title": "第九十一章 小偏差窗口中的双向条件分枝链及其缩放极限"
+    },
+    {
+      "id": "bottcher-small-deviation-periodic-legendre-rate",
+      "file": "92_bottcher_small_deviation_periodic_legendre_rate.md",
+      "title": "第九十二章 Böttcher 谱分枝小偏差的精确对数周期率"
+    },
+    {
+      "id": "spectral-branching-upper-tail-periodic-legendre-rate",
+      "file": "93_spectral_branching_upper_tail_periodic_legendre_rate.md",
+      "title": "第九十三章 谱分枝无穷端尾的精确周期 Legendre 率"
+    },
+    {
+      "id": "paraboloid-extension-and-sharp-strichartz",
+      "file": "94_paraboloid_extension_and_sharp_strichartz.md",
+      "title": "第九十四章 抛物面 Fourier 延拓与两个锐 Strichartz 不等式"
+    },
+    {
+      "id": "parabolic-bilinear-extension-and-frequency-separation",
+      "file": "95_parabolic_bilinear_extension_and_frequency_separation.md",
+      "title": "第九十五章 抛物线双线性延拓、频率分离与加权精确恒等式"
+    },
+    {
+      "id": "schrodinger-gaussian-propagator-and-dispersive-estimates",
+      "file": "96_schrodinger_gaussian_propagator_and_dispersive_estimates.md",
+      "title": "第九十六章 自由 Schrödinger 的 Gaussian 传播核与色散估计"
+    },
+    {
+      "id": "nonendpoint-strichartz-ttstar-and-retarded-duhamel",
+      "file": "97_nonendpoint_strichartz_ttstar_and_retarded_duhamel.md",
+      "title": "第九十七章 非端点 Strichartz 混合范数、TT* 与迟后 Duhamel"
+    },
+    {
+      "id": "periodic-schrodinger-exact-fourth-moment-resonances",
+      "file": "98_periodic_schrodinger_exact_fourth_moment_resonances.md",
+      "title": "第九十八章 周期 Schrödinger 演化的精确四阶矩与整数共振"
+    },
+    {
+      "id": "periodic-schrodinger-sixth-moment-eisenstein-divisor-bound",
+      "file": "99_periodic_schrodinger_sixth_moment_eisenstein_divisor_bound.md",
+      "title": "第九十九章 周期六阶时空矩、Eisenstein 整数与约数上界"
+    },
+    {
+      "id": "periodic-airy-fourth-moment-resonance",
+      "file": "100_periodic_airy_fourth_moment_resonance.md",
+      "title": "第一百章 周期 Airy 波的第四矩精确式、零和共振及锐常数"
+    },
+    {
+      "id": "periodic-airy-quadratic-normal-form-smoothing",
+      "file": "101_periodic_airy_quadratic_normal_form_smoothing.md",
+      "title": "第一百零一章 周期 Airy 的二次相互作用、正常形与一阶平滑"
+    },
+    {
+      "id": "periodic-airy-sixth-moment-divisor",
+      "file": "102_periodic_airy_sixth_moment_divisor.md",
+      "title": "第一百零二章 周期 Airy 波的三元共振、三因子计数与六次矩估计"
+    },
+    {
+      "id": "airy-bourgain-modulation-transfer",
+      "file": "103_airy_bourgain_modulation_transfer.md",
+      "title": "第一百零三章 Airy 的调制分解、Bourgain 空间转移与低正则度时空界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

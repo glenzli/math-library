@@ -99,6 +99,24 @@
 84. [第八十四章 周期 Sobolev 求积的确定性与随机自适应采样下界](84_periodic_sobolev_sampling_lower_bounds_with_disjoint_bumps.md)
 85. [第八十五章 Frolov 代数容许格与对偶 Poisson 求积](85_frolov_admissible_algebraic_lattice_and_poisson_cubature.md)
 86. [第八十六章 Frolov 混合 Sobolev 求积误差与分离频率 Bessel 估计](86_frolov_mixed_sobolev_cubature_error_and_bessel_sampling.md)
+87. [第八十七章 随机 Frolov 格膨胀、平移和均方求积误差](87_randomized_frolov_dilation_and_mean_square_error.md)
+88. [第八十八章 非周期边界变换与随机混合求积的最优指数](88_boundary_transformation_and_randomized_frolov_optimality.md)
+89. [第八十九章 分数阶各向异性混合光滑性与 Frolov 加权 Fourier 取样](89_fractional_anisotropic_frolov_weighted_fourier_sampling.md)
+90. [第九十章 分数阶混合求积的随机最优速率及插值采样下界](90_fractional_mixed_randomized_cubature_interpolated_lower_bounds.md)
+91. [第九十一章 多尺度空盒与确定性混合求积的锐对数下界](91_mixed_fractional_cubature_empty_dyadic_boxes_sharp_log_lower.md)
+92. [第九十二章 周期混合 Sobolev 的双曲交叉与线性信息最优逼近](92_periodic_mixed_sobolev_hyperbolic_cross_widths.md)
+93. [第九十三章 双曲交叉随机点值最小二乘及 Gram 稳定性](93_hyperbolic_cross_random_point_least_squares_stability.md)
+94. [第九十四章 有噪 Fourier 最小二乘的偏差—方差平衡与自适应下界](94_noisy_fourier_least_squares_bias_variance_adaptive_lower.md)
+95. [第九十五章 正交基的最佳 N 项逼近与弱序列空间](95_best_n_term_orthogonal_approximation_and_weak_sequence_classes.md)
+96. [第九十六章 Haar 非线性逼近、有界变差函数及线性宽度差距](96_haar_nonlinear_bv_approximation_and_linear_width_gap.md)
+97. [第九十七章 自适应二进树的有界变差分片常数逼近与误差认证](97_adaptive_dyadic_tree_piecewise_constant_bv_certificates.md)
+98. [第九十八章 自适应连续线性样条与导数有界变差的二次逼近阶](98_adaptive_continuous_linear_spline_bv_derivative_sharp_rate.md)
+99. [第九十九章 Stieltjes 函数的 Gauss–Radau 求积、对角 Padé 与双侧证书](99_stieltjes_gauss_radau_pade_brackets.md)
+100. [第一百章 Stieltjes 夹逼的变分单调性与 Chebyshev 残差收敛率](100_stieltjes_variational_monotonic_chebyshev_gap.md)
+101. [第一百零一章 区间非负多项式的平方和表示与截断矩半正定判据](101_interval_polynomial_sos_truncated_moments.md)
+102. [第一百零二章 偶阶矩约束下 Stieltjes 最锐 Radau 夹逼与带噪矩证书](102_stieltjes_even_moment_extremal_radau_noise.md)
+103. [第一百零三章 奇阶截断矩的 Gauss–Lobatto 最锐 Stieltjes 夹逼](103_stieltjes_odd_moment_gauss_lobatto_extremizers.md)
+104. [第一百零四章 下一阶截断矩的锐区间与 Schur 补计算](104_truncated_next_moment_sharp_schur_interval.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -181,3 +199,21 @@
 第八十三章证明随机素数、好格点和随机平移的近最优随机化速率；第八十四章以不交光滑 bump 证明确定性及随机自适应点值求积的采样下界。
 
 第八十五章建立 Frolov 代数容许格及 Poisson 求积关系；第八十六章证明分离频率 Bessel 采样和混合 Sobolev 求积误差。
+
+第八十七章证明随机 Frolov 频率密度界与最优指数的均方上界；第八十八章建立平坦边界换元及自适应点值求积匹配下界。
+
+第八十九章建立分数阶各向异性混合 Fourier 加权取样及临界坐标 Frolov 上界；第九十章通过整数范数插值证明随机最优及确定性点值求积下界。
+
+第九十一章建立多尺度二进空盒和矩形频带近正交的确定性混合求积锐对数下界；第九十二章推导周期混合 Sobolev 双曲交叉格点锐阶、任意确定性线性信息恢复的精确最优误差。
+
+第九十三章以矩阵指数 Gram 下尾、设计拒绝与 Fourier 尾混叠建立随机点值最小二乘恢复上界；第九十四章推导有界噪声平台、独立噪声偏差方差及 Gaussian 自适应查询噪声锐下界。
+
+第九十五章建立正交最佳 N 项尾和、Stechkin 上下界、弱序列等价及硬阈值；第九十六章证明 Haar 有界变差的 N^{-1} 最佳项数速率与固定线性宽度的 N^{-1/2} 差距。
+
+第九十七章建立自适应二进树分片常数的 BV 证书、完整祖先代价与 N^{-1} 锐阶；第九十八章建立导数 BV 下连续线性样条的 N^{-2} 自适应上界及任意分割锐下界。
+
+第九十九章由左端点 Gauss–Radau 公式和 Padé 通分建立 Stieltjes 精确夹宽；第一百章证明变分夹逼的严格嵌套与 Chebyshev 残差几何收敛。
+
+第一百零一章建立区间非负多项式平方和与截断矩半正定充要判据；第一百零二章证明偶阶矩最锐双端 Radau 极值及带噪多项式包络证书。
+
+第一百零三章建立奇阶矩的 Gauss–Lobatto 最锐 Stieltjes 极值；第一百零四章以平方证书与 Schur 补推导下一阶矩的精确可行区间。
