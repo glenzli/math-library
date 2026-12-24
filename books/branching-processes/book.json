@@ -129,6 +129,86 @@
       "title": "第二十三章　两条路径各有偏好，共同行走的一段会被看重多少"
     },
     {
+      "id": "fractional-moments-of-additive-martingales",
+      "file": "24_fractional_moments_of_additive_martingales.md",
+      "title": "第二十四章　二阶矩已经爆掉，加权家系还能保住平均值吗"
+    },
+    {
+      "id": "tilted-spine-and-additive-martingale-collapse",
+      "file": "25_tilted_spine_and_additive_martingale_collapse.md",
+      "title": "第二十五章　按质量抽中的那条路，何时让原鞅归零"
+    },
+    {
+      "id": "subcritical-immigration-log-moment-threshold",
+      "file": "26_subcritical_immigration_log_moment_threshold.md",
+      "title": "第二十六章　亚临界移民过程的对数矩门槛"
+    },
+    {
+      "id": "bernoulli-branching-and-heavy-immigration-tails",
+      "file": "27_bernoulli_branching_and_heavy_immigration_tails.md",
+      "title": "第二十七章　伯努利繁殖下的重尾移民与大输入批次"
+    },
+    {
+      "id": "growing-spine-prefix-total-variation",
+      "file": "28_growing_spine_prefix_total_variation.md",
+      "title": "第二十八章　观察窗口随着截止代数变长，脊柱近似还管用吗"
+    },
+    {
+      "id": "reduced-critical-tree-and-yule-clock",
+      "file": "29_reduced_critical_tree_and_yule_clock.md",
+      "title": "第二十九章　删去没有走到终点的枝，剩下的树在哪一代分叉"
+    },
+    {
+      "id": "linear-birth-death-branching-exact-yaglom",
+      "file": "30_linear_birth_death_branching_exact_yaglom.md",
+      "title": "第三十章　一条连续时间分枝的规模，可以精确算到哪里"
+    },
+    {
+      "id": "conditioned-continuous-branching-and-backbone",
+      "file": "31_conditioned_continuous_branching_and_backbone.md",
+      "title": "第三十一章　活到很晚、最终消失和永不消失怎样改变整段路径"
+    },
+    {
+      "id": "critical-multitype-poisson-survival-constants",
+      "file": "32_critical_multitype_poisson_survival_constants.md",
+      "title": "第三十二章　临界家系有多种类型，为什么存活率仍只差一个系数"
+    },
+    {
+      "id": "multitype-yaglom-rank-one-mass-limits",
+      "file": "33_multitype_yaglom_rank_one_mass_limits.md",
+      "title": "第三十三章　熬过很多代的临界家系，各类型会按什么比例留下来"
+    },
+    {
+      "id": "linear-fractional-offspring-and-exact-environment-clock",
+      "file": "34_linear_fractional_offspring_and_exact_environment_clock.md",
+      "title": "第三十四章　线性分式繁殖与逐代变化环境的精确时钟"
+    },
+    {
+      "id": "polynomial-mean-growth-and-conditional-mass-limits",
+      "file": "35_polynomial_mean_growth_and_conditional_mass_limits.md",
+      "title": "第三十五章　多项式均值增长下的生存临界线与条件规模"
+    },
+    {
+      "id": "conditioned-galton-watson-degree-laws-and-critical-tilting",
+      "file": "36_conditioned_galton_watson_degree_laws_and_critical_tilting.md",
+      "title": "第三十六章　固定一棵分枝树的总规模后，节点的度数怎样分布"
+    },
+    {
+      "id": "conditioned-tree-degree-count-gaussian-projection",
+      "file": "37_conditioned_tree_degree_count_gaussian_projection.md",
+      "title": "第三十七章　固定规模树中节点分类计数的高斯波动为何少一个自由方向"
+    },
+    {
+      "id": "near-critical-bounded-offspring-survival-clock",
+      "file": "38_near_critical_bounded_offspring_survival_clock.md",
+      "title": "第三十八章　有界后代分枝的近临界生存时钟"
+    },
+    {
+      "id": "near-critical-conditional-mass-and-compound-poisson-limit",
+      "file": "39_near_critical_conditional_mass_and_compound_poisson_limit.md",
+      "title": "第三十九章　近临界存活规模与多祖先复合 Poisson 极限"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

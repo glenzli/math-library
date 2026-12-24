@@ -134,6 +134,536 @@
       "title": "研究资料与来源"
     },
     {
+      "id": "loewner-order-fractional-powers-and-parallel-sum",
+      "file": "23_loewner_order_fractional_powers_and_parallel_sum.md",
+      "title": "第二十三章　矩阵的大小能开平方，却不一定能平方"
+    },
+    {
+      "id": "positive-matrix-geometric-means-and-block-order",
+      "file": "24_positive_matrix_geometric_means_and_block_order.md",
+      "title": "第二十四章　两张正定矩阵之间，什么才是几何平均"
+    },
+    {
+      "id": "majorization-and-doubly-stochastic-mixing",
+      "file": "25_majorization_and_doubly_stochastic_mixing.md",
+      "title": "第二十五章　把两项向中间挪：优序与双随机混合"
+    },
+    {
+      "id": "schur-horn-diagonals-and-projection-equality",
+      "file": "26_schur_horn_diagonals_and_projection_equality.md",
+      "title": "第二十六章　知道特征值，哪些对角线仍然可以改"
+    },
+    {
+      "id": "principal-angles-and-two-projection-blocks",
+      "file": "27_principal_angles_and_two_projection_blocks.md",
+      "title": "第二十七章　两组子空间的夹角，要分几条方向来量"
+    },
+    {
+      "id": "alternating-projections-and-optimal-relaxation",
+      "file": "28_alternating_projections_and_optimal_relaxation.md",
+      "title": "第二十八章　轮流投影为何会靠近交集，以及怎样少投几轮"
+    },
+    {
+      "id": "chordal-graphs-and-positive-semidefinite-completion",
+      "file": "29_chordal_graphs_and_positive_semidefinite_completion.md",
+      "title": "第二十九章　弦图、Gram 拼接与半正定补全"
+    },
+    {
+      "id": "maximum-determinant-completion-and-inverse-zeros",
+      "file": "30_maximum_determinant_completion_and_inverse_zeros.md",
+      "title": "第三十章　最大行列式补全与逆矩阵的零"
+    },
+    {
+      "id": "numerical-range-ellipses-and-toeplitz-hausdorff",
+      "file": "31_numerical_range_ellipses_and_toeplitz_hausdorff.md",
+      "title": "第三十一章　特征值之间还有什么：从二阶椭圆到数值域"
+    },
+    {
+      "id": "nonnormal-transient-growth-and-resolvent-pseudospectra",
+      "file": "32_nonnormal_transient_growth_and_resolvent_pseudospectra.md",
+      "title": "第三十二章　谱都在左边，为什么一开始还会放大"
+    },
+    {
+      "id": "positive-matrices-perron-eigenvectors-and-collatz-wielandt",
+      "file": "33_positive_matrices_perron_eigenvectors_and_collatz_wielandt.md",
+      "title": "第三十三章　正元素矩阵为何只有一个占优势的正特征方向"
+    },
+    {
+      "id": "irreducible-nonnegative-matrices-periods-and-cyclic-limits",
+      "file": "34_irreducible_nonnegative_matrices_periods_and_cyclic_limits.md",
+      "title": "第三十四章　非负不可约矩阵的周期怎样决定外围谱与矩阵幂极限"
+    },
+    {
+      "id": "courant-fischer-weyl-and-hermitian-interlacing",
+      "file": "35_courant_fischer_weyl_and_hermitian_interlacing.md",
+      "title": "第三十五章　不必逐一求特征向量，也能控制特征值的变化"
+    },
+    {
+      "id": "inverse-compression-spectra-and-nested-subspaces",
+      "file": "36_inverse_compression_spectra_and_nested_subspaces.md",
+      "title": "第三十六章　交错条件究竟只是必要约束，还是足以反向构造一个子空间"
+    },
+    {
+      "id": "block-elimination-and-generalized-schur-complements",
+      "file": "37_block_elimination_and_generalized_schur_complements.md",
+      "title": "第三十七章　分块消元与 Schur 补：消去一部分变量后还剩什么"
+    },
+    {
+      "id": "low-rank-determinants-and-small-system-updates",
+      "file": "38_low_rank_determinants_and_small_system_updates.md",
+      "title": "第三十八章　矩阵的低秩修改：用一个小矩阵判断可逆性、行列式与解集"
+    },
+    {
+      "id": "commuting-operators-and-joint-spectral-projections",
+      "file": "39_commuting_operators_and_joint_spectral_projections.md",
+      "title": "第三十九章　交换算子的共同特征基与联合谱投影"
+    },
+    {
+      "id": "definite-generalized-eigenvalues-and-joint-congruence",
+      "file": "40_definite_generalized_eigenvalues_and_joint_congruence.md",
+      "title": "第四十章　正定度量下的广义特征值：同时合同对角化"
+    },
+    {
+      "id": "alternating-forms-and-symplectic-bases",
+      "file": "41_alternating_forms_and_symplectic_bases.md",
+      "title": "第四十一章　交替双线性型与成对基：为什么反对称矩阵的秩总是偶数"
+    },
+    {
+      "id": "pfaffians-and-skew-block-elimination",
+      "file": "42_pfaffians_and_skew_block_elimination.md",
+      "title": "第四十二章　Pfaffian：反对称行列式为何是一个平方"
+    },
+    {
+      "id": "gershgorin-disks-and-diagonal-scaling",
+      "file": "43_gershgorin_disks_and_diagonal_scaling.md",
+      "title": "第四十三章　Gershgorin 圆盘：从逐行误差估计定位矩阵的特征值"
+    },
+    {
+      "id": "adapted-matrix-norms-and-spectral-radius",
+      "file": "44_adapted_matrix_norms_and_spectral_radius.md",
+      "title": "第四十四章　改变坐标长度如何逼近谱半径：矩阵幂的增长与收敛"
+    },
+    {
+      "id": "matrix-exponentials-and-constant-linear-systems",
+      "file": "45_matrix_exponentials_and_constant_linear_systems.md",
+      "title": "第四十五章　矩阵指数：从幂级数到 Jordan 块和常系数方程"
+    },
+    {
+      "id": "matrix-logarithms-and-branch-uniqueness",
+      "file": "46_matrix_logarithms_and_branch_uniqueness.md",
+      "title": "第四十六章　矩阵对数：幂零尾项、指数分支与唯一性"
+    },
+    {
+      "id": "matrix-commutants-and-jordan-intertwiners",
+      "file": "47_matrix_commutants_and_jordan_intertwiners.md",
+      "title": "第四十七章　与给定矩阵交换的所有矩阵：从 Jordan 链逐块计算"
+    },
+    {
+      "id": "single-matrix-bicommutant-and-cyclic-criterion",
+      "file": "48_single_matrix_bicommutant_and_cyclic_criterion.md",
+      "title": "第四十八章　双交换子定理：为什么与所有对称变换都交换就只剩矩阵多项式"
+    },
+    {
+      "id": "sylvester-equations-and-spectral-separation",
+      "file": "49_sylvester_equations_and_spectral_separation.md",
+      "title": "第四十九章　Sylvester 方程：两个矩阵之间的谱分离如何决定唯一解"
+    },
+    {
+      "id": "commutator-equations-and-trace-criteria",
+      "file": "50_commutator_equations_and_trace_criteria.md",
+      "title": "第五十章　交换子方程的可解性：迹条件、循环矩阵与逐对角线恢复"
+    },
+    {
+      "id": "oblique-projections-and-complementary-subspaces",
+      "file": "51_oblique_projections_and_complementary_subspaces.md",
+      "title": "第五十一章　斜投影与互补子空间：同一个像为什么会有不同的投影"
+    },
+    {
+      "id": "commuting-idempotents-and-joint-decompositions",
+      "file": "52_commuting_idempotents_and_joint_decompositions.md",
+      "title": "第五十二章　投影的代数运算：交、并与联合分量什么时候可以直接从矩阵读出来"
+    },
+    {
+      "id": "rank-of-compositions-and-factorizations",
+      "file": "53_rank_of_compositions_and_factorizations.md",
+      "title": "第五十三章　复合映射的秩与满秩分解：经过中间空间时会损失多少维"
+    },
+    {
+      "id": "dual-spaces-and-annihilators",
+      "file": "54_dual_spaces_and_annihilators.md",
+      "title": "第五十四章　对偶空间与湮灭子：用线性测量描述子空间与商空间"
+    },
+    {
+      "id": "quotient-spaces-and-isomorphism-theorems",
+      "file": "55_quotient_spaces_and_isomorphism_theorems.md",
+      "title": "第五十五章　商空间与三个同构定理：忽略一个子空间后剩下什么"
+    },
+    {
+      "id": "exact-sequences-and-splittings",
+      "file": "56_exact_sequences_and_splittings.md",
+      "title": "第五十六章　正合列与分裂：核与像如何组成一条可追踪的信息链"
+    },
+    {
+      "id": "affine-subspaces-and-barycentric-coordinates",
+      "file": "57_affine_subspaces_and_barycentric_coordinates.md",
+      "title": "第五十七章　仿射子空间与重心坐标：不指定原点也能进行线性计算"
+    },
+    {
+      "id": "convex-hulls-and-finite-dimensional-separation",
+      "file": "58_convex_hulls_and_finite_dimensional_separation.md",
+      "title": "第五十八章　凸包与有限维分离：非负重心坐标怎样控制线段与距离"
+    },
+    {
+      "id": "convex-projection-and-distance-estimates",
+      "file": "59_convex_projection_and_distance_estimates.md",
+      "title": "第五十九章　凸集的最近点投影：为什么改变输入不会被放大"
+    },
+    {
+      "id": "finite-polytopes-and-supporting-faces",
+      "file": "60_finite_polytopes_and_supporting_faces.md",
+      "title": "第六十章　有限凸多胞体的顶点与支撑面：哪些点其实是冗余的"
+    },
+    {
+      "id": "gram-matrices-and-isometric-realizations",
+      "file": "61_gram_matrices_and_isometric_realizations.md",
+      "title": "第六十一章　Gram 矩阵与等距实现：知道所有两两内积，能恢复多少几何信息"
+    },
+    {
+      "id": "cholesky-factorization-and-positive-pivots",
+      "file": "62_cholesky_factorization_and_positive_pivots.md",
+      "title": "第六十二章　Cholesky 分解与正定枢轴：把正矩阵拆成唯一的三角因子"
+    },
+    {
+      "id": "weighted-least-squares-and-metric-minimum-norm",
+      "file": "63_weighted_least_squares_and_metric_minimum_norm.md",
+      "title": "第六十三章　加权最小二乘与度量最短解：误差空间和参数空间可以使用不同的尺子"
+    },
+    {
+      "id": "equality-constrained-least-squares-and-kkt",
+      "file": "64_equality_constrained_least_squares_and_kkt.md",
+      "title": "第六十四章　等式约束下的最小二乘：从可行子空间到乘子方程"
+    },
+    {
+      "id": "matrix-condition-numbers-and-distance-to-singularity",
+      "file": "65_matrix_condition_numbers_and_distance_to_singularity.md",
+      "title": "第六十五章　矩阵条件数与奇异边界：为什么有的线性方程对数据特别敏感"
+    },
+    {
+      "id": "linear-system-perturbations-and-residual-bounds",
+      "file": "66_linear_system_perturbations_and_residual_bounds.md",
+      "title": "第六十六章　线性方程的扰动与残差：一个近似解究竟离真解多远"
+    },
+    {
+      "id": "complexification-and-conjugation-invariant-subspaces",
+      "file": "67_complexification_and_conjugation_invariant_subspaces.md",
+      "title": "第六十七章　实空间的复化与共轭不变子空间：复数计算结果什么时候能返回实空间"
+    },
+    {
+      "id": "realification-and-real-linear-complex-maps",
+      "file": "68_realification_and_real_linear_complex_maps.md",
+      "title": "第六十八章　复空间的实化与实线性映射：怎样分开复线性和共轭线性作用"
+    },
+    {
+      "id": "vandermonde-and-polynomial-interpolation",
+      "file": "69_vandermonde_and_polynomial_interpolation.md",
+      "title": "第六十九章　Vandermonde 矩阵与多项式插值：为什么不同节点能决定唯一多项式"
+    },
+    {
+      "id": "hermite-interpolation-and-confluent-vandermonde",
+      "file": "70_hermite_interpolation_and_confluent_vandermonde.md",
+      "title": "第七十章　Hermite 插值与合流 Vandermonde 矩阵：在节点上同时指定值和导数"
+    },
+    {
+      "id": "finite-differences-and-binomial-basis",
+      "file": "71_finite_differences_and_binomial_basis.md",
+      "title": "第七十一章　有限差分与二项式基：等距节点上的多项式怎样逐阶降次"
+    },
+    {
+      "id": "orthogonal-polynomials-and-three-term-recurrence",
+      "file": "72_orthogonal_polynomials_and_three_term_recurrence.md",
+      "title": "第七十二章　正交多项式与三项递推：如何在多项式空间中构造一组适合内积的基"
+    },
+    {
+      "id": "gaussian-quadrature-and-positive-weights",
+      "file": "73_gaussian_quadrature_and_positive_weights.md",
+      "title": "第七十三章　高斯求积与正权重"
+    },
+    {
+      "id": "polynomial-orthogonal-projection-and-least-squares",
+      "file": "74_polynomial_orthogonal_projection_and_least_squares.md",
+      "title": "第七十四章　多项式正交投影与有限维最小二乘"
+    },
+    {
+      "id": "cauchy-matrices-and-determinants",
+      "file": "75_cauchy_matrices_and_determinants.md",
+      "title": "第七十五章　Cauchy 矩阵与行列式"
+    },
+    {
+      "id": "rational-interpolation-with-fixed-poles",
+      "file": "76_rational_interpolation_with_fixed_poles.md",
+      "title": "第七十六章　指定极点的有理插值与多阶评价"
+    },
+    {
+      "id": "indefinite-orthogonality-and-radicals",
+      "file": "77_indefinite_orthogonality_and_radicals.md",
+      "title": "第七十七章　非正定正交补与根空间"
+    },
+    {
+      "id": "real-witt-decomposition-and-null-subspaces",
+      "file": "78_real_witt_decomposition_and_null_subspaces.md",
+      "title": "第七十八章　实对称型的 Witt 分解与全迷向子空间"
+    },
+    {
+      "id": "adjoints-for-nondegenerate-symmetric-forms",
+      "file": "79_adjoints_for_nondegenerate_symmetric_forms.md",
+      "title": "第七十九章　非退化对称型下的伴随算子"
+    },
+    {
+      "id": "indefinite-isometries-and-reflections",
+      "file": "80_indefinite_isometries_and_reflections.md",
+      "title": "第八十章　实非退化型的等距与反射"
+    },
+    {
+      "id": "fourier-matrices-and-circulant-diagonalization",
+      "file": "81_fourier_matrices_and_circulant_diagonalization.md",
+      "title": "第八十一章　离散 Fourier 矩阵与循环矩阵的对角化"
+    },
+    {
+      "id": "polynomial-convolution-and-circulant-embeddings",
+      "file": "82_polynomial_convolution_and_circulant_embeddings.md",
+      "title": "第八十二章　多项式卷积与循环矩阵嵌入"
+    },
+    {
+      "id": "fitting-decomposition-and-rank-stabilization",
+      "file": "83_fitting_decomposition_and_rank_stabilization.md",
+      "title": "第八十三章　Fitting 分解与秩的稳定"
+    },
+    {
+      "id": "drazin-inverse-and-group-inverse",
+      "file": "84_drazin_inverse_and_group_inverse.md",
+      "title": "第八十四章　Drazin 逆与群逆"
+    },
+    {
+      "id": "givens-rotations-householder-and-qr",
+      "file": "85_givens_rotations_householder_and_qr.md",
+      "title": "第八十五章　Givens 旋转、Householder 反射与 QR 消元"
+    },
+    {
+      "id": "orthogonal-group-paths-and-cayley-transform",
+      "file": "86_orthogonal_group_paths_and_cayley_transform.md",
+      "title": "第八十六章　正交群的路径与 Cayley 变换"
+    },
+    {
+      "id": "takagi-factorization-of-complex-symmetric-matrices",
+      "file": "87_takagi_factorization_of_complex_symmetric_matrices.md",
+      "title": "第八十七章　复对称矩阵的 Takagi 分解"
+    },
+    {
+      "id": "unitary-congruence-of-complex-skew-matrices",
+      "file": "88_unitary_congruence_of_complex_skew_matrices.md",
+      "title": "第八十八章　复反对称矩阵的酉合同与奇异值成对"
+    },
+    {
+      "id": "regular-matrix-pencils-and-projective-eigenvalues",
+      "file": "89_regular_matrix_pencils_and_projective_eigenvalues.md",
+      "title": "第八十九章　正则矩阵束与射影广义特征值"
+    },
+    {
+      "id": "fitting-reduction-of-regular-matrix-pencils",
+      "file": "90_fitting_reduction_of_regular_matrix_pencils.md",
+      "title": "第九十章　正则矩阵束的 Fitting 化简"
+    },
+    {
+      "id": "structural-rank-and-bipartite-matchings",
+      "file": "91_structural_rank_and_bipartite_matchings.md",
+      "title": "第九十一章　结构秩与二分图匹配"
+    },
+    {
+      "id": "total-unimodularity-and-integral-vertices",
+      "file": "92_total_unimodularity_and_integral_vertices.md",
+      "title": "第九十二章　全幺模矩阵与整数顶点"
+    },
+    {
+      "id": "graph-incidence-cycle-and-cut-spaces",
+      "file": "93_graph_incidence_cycle_and_cut_spaces.md",
+      "title": "第九十三章　图关联矩阵的秩、循环与割空间"
+    },
+    {
+      "id": "weighted-graph-laplacian-and-matrix-tree",
+      "file": "94_weighted_graph_laplacian_and_matrix_tree.md",
+      "title": "第九十四章　加权图 Laplacian 与矩阵树定理"
+    },
+    {
+      "id": "discrete-dirichlet-problem-and-schur-complement",
+      "file": "95_discrete_dirichlet_problem_and_schur_complement.md",
+      "title": "第九十五章　离散 Dirichlet 问题与 Schur 补"
+    },
+    {
+      "id": "graph-laplacian-pseudoinverse-and-effective-resistance",
+      "file": "96_graph_laplacian_pseudoinverse_and_effective_resistance.md",
+      "title": "第九十六章　图 Laplacian 伪逆与有效电阻"
+    },
+    {
+      "id": "graph-algebraic-connectivity-and-rayleigh-bounds",
+      "file": "97_graph_algebraic_connectivity_and_rayleigh_bounds.md",
+      "title": "第九十七章　图的代数连通度与 Rayleigh 估计"
+    },
+    {
+      "id": "normalized-laplacian-and-reversible-random-walks",
+      "file": "98_normalized_laplacian_and_reversible_random_walks.md",
+      "title": "第九十八章　归一化 Laplacian 与可逆随机游走"
+    },
+    {
+      "id": "graph-coarea-and-sweep-cuts",
+      "file": "99_graph_coarea_and_sweep_cuts.md",
+      "title": "第九十九章　图余面积公式与阈值扫割"
+    },
+    {
+      "id": "finite-graph-cheeger-inequality",
+      "file": "100_finite_graph_cheeger_inequality.md",
+      "title": "第一百章　有限加权图的 Cheeger 不等式"
+    },
+    {
+      "id": "schur-products-and-positive-diagonal-multipliers",
+      "file": "101_schur_products_and_positive_diagonal_multipliers.md",
+      "title": "第一百零一章　Schur 逐项积与正性保持"
+    },
+    {
+      "id": "entrywise-positive-functions-and-gaussian-gram-kernels",
+      "file": "102_entrywise_positive_functions_and_gaussian_gram_kernels.md",
+      "title": "第一百零二章　逐项函数的正性与 Gaussian Gram 核"
+    },
+    {
+      "id": "euclidean-distance-matrices-and-centered-gram",
+      "file": "103_euclidean_distance_matrices_and_centered_gram.md",
+      "title": "第一百零三章　欧氏距离矩阵与中心化 Gram 重建"
+    },
+    {
+      "id": "conditionally-negative-type-and-exponential-kernels",
+      "file": "104_conditionally_negative_type_and_exponential_kernels.md",
+      "title": "第一百零四章　条件负定型与指数核"
+    },
+    {
+      "id": "principal-components-and-centered-data-projections",
+      "file": "105_principal_components_and_centered_data_projections.md",
+      "title": "第一百零五章　主成分与中心化数据的最优投影"
+    },
+    {
+      "id": "orthogonal-procrustes-and-rigid-alignment",
+      "file": "106_orthogonal_procrustes_and_rigid_alignment.md",
+      "title": "第一百零六章　正交 Procrustes 问题与刚性对齐"
+    },
+    {
+      "id": "column-pivoted-qr-and-rank-revelation",
+      "file": "107_column_pivoted_qr_and_rank_revelation.md",
+      "title": "第一百零七章　列主元 QR 与秩揭示"
+    },
+    {
+      "id": "skeleton-decomposition-and-maximum-volume-minors",
+      "file": "108_skeleton_decomposition_and_maximum_volume_minors.md",
+      "title": "第一百零八章　矩阵骨架分解与最大体积子式"
+    },
+    {
+      "id": "total-least-squares-and-attainment",
+      "file": "109_total_least_squares_and_attainment.md",
+      "title": "第一百零九章　总体最小二乘与最小值是否达到"
+    },
+    {
+      "id": "ridge-regularization-and-singular-value-filters",
+      "file": "110_ridge_regularization_and_singular_value_filters.md",
+      "title": "第一百一十章　岭正则化与奇异值滤波"
+    },
+    {
+      "id": "generalized-tikhonov-and-common-kernels",
+      "file": "111_generalized_tikhonov_and_common_kernels.md",
+      "title": "第一百一十一章　广义 Tikhonov 正则化与共同核"
+    },
+    {
+      "id": "regularization-path-and-limiting-problems",
+      "file": "112_regularization_path_and_limiting_problems.md",
+      "title": "第一百一十二章　正则参数路径与端点极限"
+    },
+    {
+      "id": "hankel-rank-and-exponential-recurrences",
+      "file": "113_hankel_rank_and_exponential_recurrences.md",
+      "title": "第一百一十三章　Hankel 矩阵的秩与指数型递推"
+    },
+    {
+      "id": "prony-reconstruction-and-identifiability",
+      "file": "114_prony_reconstruction_and_identifiability.md",
+      "title": "第一百一十四章　Prony 重建与有限数据可辨识性"
+    },
+    {
+      "id": "repeated-root-recurrences-and-binomial-sequences",
+      "file": "115_repeated_root_recurrences_and_binomial_sequences.md",
+      "title": "第一百一十五章　重复根递推与二项式序列基"
+    },
+    {
+      "id": "rational-generating-functions-and-minimal-recurrences",
+      "file": "116_rational_generating_functions_and_minimal_recurrences.md",
+      "title": "第一百一十六章　有理生成函数与最小递推阶数"
+    },
+    {
+      "id": "defect-spaces-and-unitary-completions",
+      "file": "117_defect_spaces_and_unitary_completions.md",
+      "title": "第一百一十七章　收缩矩阵的缺陷空间与酉补全"
+    },
+    {
+      "id": "finite-horizon-unitary-dilations",
+      "file": "118_finite_horizon_unitary_dilations.md",
+      "title": "第一百一十八章　有限步幂压缩与最小酉扩张维数"
+    },
+    {
+      "id": "finite-frames-and-canonical-duals",
+      "file": "119_finite_frames_and_canonical_duals.md",
+      "title": "第一百一十九章　有限框架与典范对偶"
+    },
+    {
+      "id": "parseval-frames-and-orthogonal-projections",
+      "file": "120_parseval_frames_and_orthogonal_projections.md",
+      "title": "第一百二十章　Parseval 框架与正交投影"
+    },
+    {
+      "id": "frame-perturbation-and-stability-bounds",
+      "file": "121_frame_perturbation_and_stability_bounds.md",
+      "title": "第一百二十一章　框架的扰动与稳定性"
+    },
+    {
+      "id": "frame-deletion-and-leverage-scores",
+      "file": "122_frame_deletion_and_leverage_scores.md",
+      "title": "第一百二十二章　框架删去向量与杠杆值"
+    },
+    {
+      "id": "power-iteration-and-shift-invert",
+      "file": "123_power_iteration_and_shift_invert.md",
+      "title": "第一百二十三章　幂迭代与移位逆迭代"
+    },
+    {
+      "id": "symmetric-jacobi-eigenvalue-method",
+      "file": "124_symmetric_jacobi_eigenvalue_method.md",
+      "title": "第一百二十四章　实对称矩阵的 Jacobi 特征值法"
+    },
+    {
+      "id": "subspace-iteration-and-ritz-values",
+      "file": "125_subspace_iteration_and_ritz_values.md",
+      "title": "第一百二十五章　正交子空间迭代与 Ritz 值"
+    },
+    {
+      "id": "positive-definite-qr-iteration",
+      "file": "126_positive_definite_qr_iteration.md",
+      "title": "第一百二十六章　正定矩阵的 QR 迭代"
+    },
+    {
+      "id": "krylov-spaces-and-arnoldi-process",
+      "file": "127_krylov_spaces_and_arnoldi_process.md",
+      "title": "第一百二十七章　Krylov 子空间与 Arnoldi 过程"
+    },
+    {
+      "id": "hermitian-lanczos-and-moment-matching",
+      "file": "128_hermitian_lanczos_and_moment_matching.md",
+      "title": "第一百二十八章　Hermitian Lanczos 与矩匹配"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -119,6 +119,56 @@
       "title": "第二十一章　只重抽一条边，怎样比较整张图的连通"
     },
     {
+      "id": "planar-random-cluster-duality-and-self-dual-weights",
+      "file": "22_planar_random_cluster_duality_and_self_dual_weights.md",
+      "title": "第二十二章　打开原图的一条边，为什么要闭上对偶的一条边"
+    },
+    {
+      "id": "series-parallel-reduction-and-diamond-fixed-point",
+      "file": "23_series_parallel_reduction_and_diamond_fixed_point.md",
+      "title": "第二十三章　许多层菱形网络，怎样缩成一条有效边"
+    },
+    {
+      "id": "curie-weiss-spinodal-and-free-energy-barrier",
+      "file": "24_curie_weiss_spinodal_and_free_energy_barrier.md",
+      "title": "第二十四章　外场选定了平衡相，为什么另一相还能留下"
+    },
+    {
+      "id": "magnetization-birth-death-and-metastable-passage-time",
+      "file": "25_magnetization_birth_death_and_metastable_passage_time.md",
+      "title": "第二十五章　翻过磁化势垒，到底要等多久"
+    },
+    {
+      "id": "ising-even-subgraphs-and-integer-random-currents",
+      "file": "26_ising_even_subgraphs_and_integer_random_currents.md",
+      "title": "第二十六章　自旋求和之后，只剩哪些子图：Ising 的偶边与整数流"
+    },
+    {
+      "id": "random-current-switching-and-truncated-four-point",
+      "file": "27_random_current_switching_and_truncated_four_point.md",
+      "title": "第二十七章　两份随机流合在一起，哪些源点可以换边"
+    },
+    {
+      "id": "ising-nonnegative-fields-and-auxiliary-spin",
+      "file": "28_ising_nonnegative_fields_and_auxiliary_spin.md",
+      "title": "第二十八章　把外场接到一颗辅助自旋上，磁化就成了连通概率"
+    },
+    {
+      "id": "ghost-disconnection-current-covariances-and-susceptibility",
+      "file": "29_ghost_disconnection_current_covariances_and_susceptibility.md",
+      "title": "第二十九章　扣掉各自的磁化后，什么连接还算两点传递的扰动"
+    },
+    {
+      "id": "lee-yang-circle-theorem-by-disk-contractions",
+      "file": "30_lee_yang_circle_theorem_by_disk_contractions.md",
+      "title": "第三十章　不必是一条链，为什么铁磁 Ising 的零点仍在圆上"
+    },
+    {
+      "id": "zero-measures-and-field-analyticity",
+      "file": "31_zero_measures_and_field_analyticity.md",
+      "title": "第三十一章　零点都在圆上，实外场的压力就一定光滑吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

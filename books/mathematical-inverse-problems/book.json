@@ -99,6 +99,36 @@
       "title": "第十七章　噪声是随机的，同一个目标怎样重算最坏均方误差"
     },
     {
+      "id": "radon-fourier-slice-and-filtered-backprojection",
+      "file": "18_radon_fourier_slice_and_filtered_backprojection.md",
+      "title": "第十八章　直线积分怎样拼回平面上的图像"
+    },
+    {
+      "id": "finite-and-limited-angle-radon-data",
+      "file": "19_finite_and_limited_angle_radon_data.md",
+      "title": "第十九章　方向没有量全，何时看不见，何时只是看不清"
+    },
+    {
+      "id": "disk-ridge-polynomials-and-chebyshev-projections",
+      "file": "20_disk_ridge_polynomials_and_chebyshev_projections.md",
+      "title": "第二十章　圆盘上的脊多项式与 Chebyshev 投影"
+    },
+    {
+      "id": "disk-radon-singular-values-and-optimal-spectral-cutoff",
+      "file": "21_disk_radon_singular_values_and_optimal_spectral_cutoff.md",
+      "title": "第二十一章　圆盘 Radon 的奇异值与最优次数截断"
+    },
+    {
+      "id": "l1-regularization-soft-threshold-and-dual-certificates",
+      "file": "22_l1_regularization_soft_threshold_and_dual_certificates.md",
+      "title": "第二十二章　稀疏凸正则化、软阈值与可核查对偶证书"
+    },
+    {
+      "id": "convex-bregman-source-condition-and-sparse-error-bounds",
+      "file": "23_convex_bregman_source_condition_and_sparse_error_bounds.md",
+      "title": "第二十三章　凸 Bregman 误差、源条件与稀疏支撑的定量稳定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -25,6 +25,16 @@
 16. [稳定的进动和守得住的竖直旋转](16_regular_precession_and_sleeping_top_stability.md)
 17. [变频振子的刻度与 Ermakov 不变量](17_time_dependent_oscillator_and_ermakov_invariant.md)
 18. [慢变振子的绝热作用量](18_adiabatic_action_of_slowly_varying_oscillators.md)
+19. [两段都在振荡，为什么重复起来可能发散](19_two_step_oscillator_and_floquet_stability.md)
+20. [频率只轻轻晃动，什么时候会打在共振上](20_primary_parametric_resonance_and_rotating_average.md)
+21. [有阻尼的周期振子，一圈之后究竟变小多少](21_periodic_damping_and_exact_floquet_shift.md)
+22. [接近两倍频率时，驱动要多强才压得住阻尼](22_damped_primary_resonance_and_detuning_threshold.md)
+23. [平面陀螺稳定与异号能量模态](23_planar_gyroscopic_stabilization_and_signed_mode_energy.md)
+24. [阻尼诱导失稳与半平面根计数](24_dissipation_induced_instability_for_planar_gyro.md)
+25. [球摆的能量图：从两维摆动读出一维转向](25_spherical_pendulum_reduction_and_action_integrals.md)
+26. [绕着球摆的上平衡走一圈，作用量基底为什么变了](26_spherical_pendulum_pole_winding_and_monodromy.md)
+27. [靠近球摆直立点，慢了多少又多转了多少](27_spherical_pendulum_focus_period_and_uniform_winding.md)
+28. [把慢周期和转角合成一个带对数分支的作用量](28_spherical_pendulum_logarithmic_action_and_branches.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -37,3 +47,5 @@
 第九章从连续点对称与端点项读出 Noether 守恒量；第十章把单摆的闭轨道分支推到临界能量，比较周期与作用量。
 
 第十七章用刻度二次型构造变频振子的精确不变量；第十八章把刻度缺陷转化为长时间绝热作用量的可算误差。
+
+第二十三章用旋转坐标分解倒置平面振子的正负能量模；第二十四章通过特征根与能量耗散比较，刻画不同方向阻尼诱导的线性失稳。

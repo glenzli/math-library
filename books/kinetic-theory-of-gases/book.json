@@ -89,6 +89,46 @@
       "title": "第十五章　一条异常快的轨迹，要付出怎样的概率代价"
     },
     {
+      "id": "asymmetric-switching-drift-and-speed-rate",
+      "file": "16_asymmetric_switching_drift_and_speed_rate.md",
+      "title": "第十六章　两边换向速率不相同，扩散中心会移到哪里"
+    },
+    {
+      "id": "doob-transform-for-rare-flight-speeds",
+      "file": "17_doob_transform_for_rare_flight_speeds.md",
+      "title": "第十七章　罕见的平均速度，在哪条换向链上会变得平常"
+    },
+    {
+      "id": "kac-energy-sphere-pair-rotation-and-exact-moment-relaxation",
+      "file": "18_kac_energy_sphere_pair_rotation_and_exact_moment_relaxation.md",
+      "title": "第十八章　在固定能量球面上随机转动，哪些矩可以精确求出"
+    },
+    {
+      "id": "energy-sphere-marginals-gaussian-limit-and-finite-correlations",
+      "file": "19_energy_sphere_marginals_gaussian_limit_and_finite_correlations.md",
+      "title": "第十九章　能量固定的高维球面，为什么少数坐标趋于独立高斯"
+    },
+    {
+      "id": "energy-sphere-empirical-polynomial-central-limit",
+      "file": "20_energy_sphere_empirical_polynomial_central_limit.md",
+      "title": "第二十章　少数速度接近独立高斯，为什么经验矩的涨落却不同"
+    },
+    {
+      "id": "joint-momentum-energy-constraints-and-projected-fluctuations",
+      "file": "21_joint_momentum_energy_constraints_and_projected_fluctuations.md",
+      "title": "第二十一章　总速度和总能量同时固定时，经验观测失去哪两个涨落方向"
+    },
+    {
+      "id": "growing-sphere-marginal-total-variation-and-macroscopic-limit",
+      "file": "22_growing_sphere_marginal_total_variation_and_macroscopic_limit.md",
+      "title": "第二十二章　能量球面的增长维边际及高斯近似的比例极限"
+    },
+    {
+      "id": "partitioned-sphere-energy-dirichlet-and-vector-fluctuations",
+      "file": "23_partitioned_sphere_energy_dirichlet_and_vector_fluctuations.md",
+      "title": "第二十三章　分块能量的 Dirichlet 分布与向量涨落"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

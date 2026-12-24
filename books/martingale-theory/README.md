@@ -27,6 +27,20 @@
 
 19. [每步平均平方不大，大跳还能抬高终点的几阶矩吗](19_martingale_rosenthal_predictable_budget.md)
 20. [把实际踩过的步子平方，能不能反推出终点的尺度](20_optional_square_function_and_transform.md)
+21. [不另扔硬币，只靠布朗首次出界能生成哪些终点](21_finite_brownian_embeddings_by_interval_exits.md)
+22. [同一个终点分布，过程曾经走多高最多能多大](22_call_maximal_bound_and_uniform_embedding.md)
+23. [终点只有几个值，最优回撤线是一道楼梯](23_discrete_barycenter_maximal_embedding.md)
+24. [把连续分布的尾部均值翻成回撤线](24_continuous_barycenter_and_drawdown.md)
+25. [怎样判断两张分布表能不能接成一次保均值的变化](25_finite_convex_order_and_mean_preserving_couplings.md)
+26. [中间时刻的分布都一样，路径仍可能记得更早的事](26_multistep_martingale_couplings_and_linear_duality.md)
+27. [条件平均虽一直为零，样本平均何时真的趋零](27_martingale_strong_laws_and_predictable_clock.md)
+28. [反复观察一条路径，为何最大波动会多一个迭对数](28_martingale_iterated_logarithm_upper_and_simple_walk_sharpness.md)
+29. [有限信息树上的鞅表示与局部创新基](29_finite_information_tree_and_martingale_representation.md)
+30. [可预测条件投影与不能被驱动表示的正交余项](30_predictable_projection_and_orthogonal_martingale_residuals.md)
+31. [在一次矩的端点，熵怎样控制鞅的最大值](31_doob_l_log_l_and_entropy_maximal_bounds.md)
+32. [凸函数的跨越余量与离散 Tanaka 局部时](32_discrete_tanaka_convex_remainders_and_local_time.md)
+33. [信息扩大下的鞅与可预测补偿](33_filtration_enlargement_and_predictable_compensator.md)
+34. [条件随机游走桥的漂移与鞅](34_conditioned_random_walk_bridge_martingales.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -43,3 +57,17 @@
 第十七章将固定预算 Freedman 界分层，得到任意时刻可用的随机方差警戒线；第十八章在条件对称下直接用实际平方和作高斯混合自归一化，并给出非对称失败与不连通置信集合。
 
 第十九章从 Taylor 余项推出一般有限实鞅的 Rosenthal 型高阶界，并分清随机可预测方差与单步跳幅；第二十章用实际平方函数与终点平方恒等式，在给定高阶矩范围内证明双向控制并推广可预测变换。
+
+第二十一章用条件均值的区间出界嵌入有限分布与有限鞅，计算总用时并构造最大值不同的嵌入。第二十二章以正部支付给运行最大值作锐上界，再证明均匀终点的线性回撤障碍恰能达到它。
+
+第二十三章将有限离散终点的尾部均值排成布朗出界楼梯，同时实现所有高度的鞅最大值上界，并识别顶点原子。第二十四章对有界区间上的正密度用网格夹证连续回撤公式，再以尾部重心反演恢复终点律、计算最大值生存律。
+
+第二十五章用折线与有限线性不可行证书证明凸序等价于有限支撑鞅耦合。第二十六章拼接多时刻边缘，以相邻表不变但三时刻成本不同的例子解释路径自由度，再证明有限线性上下界的无间隙。
+
+第二十七章用可预测预算局部化与 Kronecker 引理证明确定及方差时钟的鞅强律，给均方不足以保证强律的反例。第二十八章以几何分层和 Freedman 界证明迭对数常数一的上界，并用独立块和 Stirling 中偏差验证对称游走的锐性。
+
+第二十九章构造有限信息树的概率加权创新正交基，证明全局展式、逐层可预测表示及驱动维数下界。第三十章用条件协方差法方程及伪逆得到平方可积鞅的最佳可预测拟合、条件正交余项和终点能量分解，并证明岭正则化的拟合收敛。
+
+第三十一、三十二章从首次越界事件积分与终点熵推导归一化 Doob 端点最大不等式，构造闭鞅可积终点而最大值不可积反例；建立离散正部 Tanaka 跨越余量、可预测补偿与空间积分平方变差，以及整数最近邻随机游走局部时。
+
+第三十三章建立有限过滤浸入的等价条件、初始扩大可预测补偿、增量能量及条件概率密度漂移。第三十四章以无放回端点桥证明精确漂移、归一化偏移鞅、协方差闭式与中前段最大偏移界。

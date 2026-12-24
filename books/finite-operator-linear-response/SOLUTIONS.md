@@ -784,3 +784,372 @@ $$
 $r\downarrow0$ 时比值趋向二，所以任何统一小于二的上界均会被充分小的正 $r$ 违反，即使 $r=0$ 本身因两信息同时为零而不能取比。$r\uparrow1$ 时比值趋向一，故任何统一的下界系数大于一也会被足够接近一但仍严格小于一的 $r$ 违反。两个极端均由正定、非交换的例子逼近。
 
 </div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+两结果的概率为 $(1\pm(\theta_1\cos\alpha+\theta_2\sin\alpha))/2$，因此在基点概率两者都是 $1/2$，梯度分别为 $\pm(\cos\alpha,\sin\alpha)^{\mathsf T}/2$。求和得到
+$$
+ I=\begin{pmatrix}
+ \cos^2\alpha&\cos\alpha\sin\alpha\\
+ \cos\alpha\sin\alpha&\sin^2\alpha
+ \end{pmatrix}.
+$$
+这是向量 $(\cos\alpha,\sin\alpha)$ 的一维正交投影，所以沿该向量及其倍数达到对应的 SLD 方向上界；垂直方向的概率梯度投影完全为零，局部不能辨认。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+完整测量的三个结果概率均为 $1/3$，得分是 $(1,1),(-1,1),(0,-2)$。取三份等权的外积相加得 $I=J=\operatorname{diag}(2/3,2)$。前两个结果并为一项时，概率为 $2/3$ 且得分为两份的条件平均 $(0,1)$，剩下一项的得分仍为 $(0,-2)$。于是新信息为 $\operatorname{diag}(0,2)$。第二参数在两个被合并结果上的得分相同，所以它未受损；第一参数的相反得分在合并后恰好抵消。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+对某个方向取等时，该测量中每个效应的值域都必须落在 $L_u$ 的单个特征子空间内。若存在严格正定的效应，它的值域就是全空间，故 $L_u=\lambda I$。然而 SLD 满足 $\operatorname{Tr}(\rho L_u)=\operatorname{Tr}X_u=0$，所以 $\lambda=0$，推出 $X_u=0$，与假设矛盾。满秩效应正是在「单个特征子空间必须是整个空间」这一步起作用；某些非满秩效应则可以只读取一个真子空间。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+直接相乘得 $\sigma_x\sigma_z=-\mathrm i\sigma_y$、$\sigma_z\sigma_x=\mathrm i\sigma_y$，所以 $[L_1,L_2]=-2\mathrm i\sigma_y\ne0$。在 $\rho=I/2$ 时其相对于 $\rho$ 的迹为 $-\mathrm i\operatorname{Tr}\sigma_y=0$。根据定理 16.1，若能共同取等，所有效应的值域必须张成全空间且各自位于共同特征子空间；这会迫使交换子为零。因此这个零迹不允许共同谱测量。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+独立复制的联合概率是各项概率之积，故联合得分为 $\sum_{b=1}^N\ell_{a_b}$。在基点每项得分均值为零且独立，故交叉外积期望为零，总信息是 $NJ$。可以报告
+$$
+ T=(NJ)^{-1}\sum_{b=1}^N\ell_{a_b}.
+$$
+该报告基点均值为零，与联合得分的配对为单位矩阵，故局部无偏；协方差为 $(NJ)^{-1}$。任意联合广义测量的结果概率不能假定分解为单份概率乘积，因而联合得分不一定是这一串独立得分之和；这里没有给任意联合测量的可达界。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+切向 $u=e_x$ 与 $r$ 垂直，式 (17.1) 前的解给 $a=0,b=e_x$，所以 $L_x=\sigma_x$，$J(e_x,e_x)=1$。径向 $u=e_z$ 时 $a=-s/(1-s^2)$、$b=e_z/(1-s^2)$，所以
+$$
+ L_z=\frac{\sigma_z-sI}{1-s^2},\qquad J(e_z,e_z)=\frac1{1-s^2}.
+$$
+径向变化影响基点的本征值，临近球边时较小本征概率会对 Fisher 权重 $1/p_a$ 更敏感；切向的单位 Bloch 坐标导数没有这种径向加权。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+基点有 $J=I_3$。测 $\sigma_x$ 的信息是 $e_xe_x^{\mathsf T}$，测 $\sigma_y$ 的信息是 $e_ye_y^{\mathsf T}$。由于设定以已知概率被独立选取并可以记录，二者信息等权相加，得 $I_{\mathrm{cl}}=\operatorname{diag}(1/2,1/2,0)$。它的迹为一，所以已用尽迹预算；但是沿 $z$ 没有信息。迹饱和只说使用了全部预算，并不保证三个方向都灵敏。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+三轴的投影测量各只读自己的方向，对 $x,y$ 的单方向信息为一，对 $z$ 为 $(1-s^2)^{-1}$。乘设定概率后
+$$
+ I_{\mathrm{cl}}=\operatorname{diag}\left(\tfrac15,\tfrac3{10},\tfrac1{2(1-s^2)}\right),\qquad
+ F=\operatorname{diag}\left(\tfrac15,\tfrac3{10},\tfrac12\right).
+$$
+因为 $J=\operatorname{diag}(1,1,(1-s^2)^{-1})$，径向较大的最佳单方向灵敏度被 $J^{-1/2}$ 的两次乘法约掉。$F$ 读到的是各方向获得自己最优信息的比例，不是同一 Bloch 坐标长度下的原始数值。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+在 $r=0$，两结果概率都是 $1/2$，关于坐标的梯度分别为 $\pm\lambda e_z/2$，故
+$$
+ I_{\mathrm{cl}}=\lambda^2e_ze_z^{\mathsf T},\qquad
+ \operatorname{tr}(J^{-1}I_{\mathrm{cl}})=\lambda^2<1.
+$$
+两个效应有特征值 $(1+\lambda)/2,(1-\lambda)/2$，在 $\lambda<1$ 时都严格正定，不是秩一效应；对应的 $|n_a|=\lambda$ 小于一。这就是定理 17.1 的迹估计中出现严格不等的步骤。若取 $\lambda=1$ 才成为正交投影，迹为一。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+$\det(I_{\mathrm{cl}})/\det J=\det F$。设 $F$ 的特征值为 $q_1,q_2,q_3\ge0$，且和至多为一。由算术—几何平均，
+$$
+ \det F=q_1q_2q_3\le\left(\frac{q_1+q_2+q_3}{3}\right)^3\le\frac1{27}.
+$$
+两处同时取等要求三个特征值均为 $1/3$，于是唯一归一化信息矩阵为 $F=I_3/3$。按定理 17.1，独立等概率选择三个实现正交归一化方向的投影测量（并保留其设定）实现它。
+
+</div>
+
+## 第十八章　Bures 距离与密度矩阵的幅度对齐
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+共同的对角基中，两边开方后逐项相乘，迹是 $2\sqrt{(3/4)(1/4)}=\sqrt3/2$。故 $f=\sqrt3/2$、$d_{\rm B}^2=2-\sqrt3$。因为 $C=\sqrt\rho\sqrt\omega$ 已是正半定对角矩阵，取 $U=I$ 的实迹已等于它的迹范数。因此正平方根本身就是一组最优对齐，不需额外旋转辅助空间。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+两态都是投影，保真度根为 $|\langle0,+\rangle|=1/\sqrt2$，故 $d_{\rm B}^2=2-\sqrt2$。它们的正平方根就是自身，若不对齐，得到
+$$
+\|\rho-\omega\|_{\rm HS}^2=\operatorname{Tr}\rho^2+\operatorname{Tr}\omega^2-2\operatorname{Tr}(\rho\omega)=2-2\cdot\tfrac12=1.
+$$
+因为 $2-\sqrt2<1$，这个例子中只比较正平方根并非最优。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+$d_{\rm B}^2=2$ 等价于 $f=0$，而 $f$ 是 $\sqrt\rho\sqrt\omega$ 的非负奇异值之和。这只有在乘积矩阵为零时出现。乘积为零等价于 $\operatorname{ran}\sqrt\omega\subseteq\ker\sqrt\rho$。正半定矩阵与它的正平方根有相同的像和核，且核是像的正交补，所以这正是两态支撑子空间正交。反向从正交支撑同样推出乘积为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+令 $\omega$ 的特征值为 $q_i$。在其特征基中，单位向量 $v$ 给 $\langle v,\omega v\rangle=\sum_i q_i|v_i|^2$，是特征值的凸组合，故上下界是 $q_{\max},q_{\min}$。它们分别由对应特征子空间中的单位向量取得。纯态公式给最大根保真度 $\sqrt{q_{\max}}$、最小根保真度 $\sqrt{q_{\min}}$，相应距离由（18.1）分别是最小值 $\sqrt{2-2\sqrt{q_{\max}}}$ 和最大值 $\sqrt{2-2\sqrt{q_{\min}}}$。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+因 $r\cdot s=0$，$\operatorname{Tr}(\rho\omega)=1/2$。两态的本征值分别为 $(4/5,1/5)$ 和 $(9/10,1/10)$，故行列式为 $4/25$ 与 $9/100$。从二阶平方根公式，
+$$
+f^2=\frac12+2\sqrt{\frac4{25}\frac9{100}}
+=\frac12+\frac6{25}=\frac{37}{50},\qquad
+d_{\rm B}^2=2-2\sqrt{\frac{37}{50}}.
+$$
+第一项只由 Bloch 向量的内积给出；第二项含两个向量长度造成的正定程度。
+
+</div>
+
+## 第十九章　Bures 的局部度量与单量子位半球
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+取同时对角的路径 $\rho_t=\rho+tX$，其概率为 $p_i+t x_i$，对够小的 $|t|$ 均为正。以 $\sqrt{p_i+t x_i}=\sqrt{p_i}+t x_i/(2\sqrt{p_i})+o(t)$ 代入交换态距离式，
+$$
+d_{\rm B}^2=t^2\sum_i\frac{x_i^2}{4p_i}+o(t^2).
+$$
+故 $g_{\rm B,\rho}(X,X)=\sum_i x_i^2/(4p_i)$。SLD 的对角元 $L_{ii}=x_i/p_i$，其信息 $\sum_i p_i L_{ii}^2=\sum_i x_i^2/p_i$，确为局部 Bures 平方系数的四倍。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+由指数乘积求导，$X=-\mathrm i[H,\rho]$。直接算得
+$$
+X=\begin{pmatrix}0&\mathrm i/4\\-\mathrm i/4&0\end{pmatrix}.
+$$
+两个对角元都为零，故只记录这个基下占据数在一阶会读不到变化。但非对角两项各有模平方 $1/16$，分母 $p_1+p_2=1$，于是（19.3）给 $g_{\rm B,\rho}(X,X)=1/16$。这里 $\rho_t$ 的本征值也不变，改变的是相对于固定基的特征方向。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+横向取 $\delta r=e_1$，则 $|dr|^2=1$、$r\cdot dr=0$，得平方长度 $1/4$。径向取 $\delta r=e_3$，式（19.5）给
+$$
+\frac14\left(1+\frac{r_0^2}{1-r_0^2}\right)=\frac{1}{4(1-r_0^2)}.
+$$
+当 $r_0$ 接近零时，两方向接近同一长度尺度；当 $r_0\uparrow1$，横向仍固定为 $1/4$，径向的平方系数发散。这是径向坐标关于半球高度变化越来越陡造成的，不意味着到边界的有限距离无穷大。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+两个半球向量是 $(1,0,0,0)$ 和 $(4/5,0,0,3/5)$，夹角 $\Theta=\arccos(4/5)$，所以所求最短路径长是 $\Theta/2$。有限距离则为
+$$
+2\sin(\Theta/4)=\sqrt{2-\frac{6}{\sqrt{10}}}.
+$$
+两者不同，因为 $\Theta>0$ 时 $\sin(\Theta/4)<\Theta/4$。球面短弧可按 $q(u)=(\cos(u\Theta),0,0,\sin(u\Theta))$ 参数化，$0\le u\le1$；投回 Bloch 坐标后就是沿第三轴从零到 $3/5$ 的径向线段，按 $r_3(u)=\sin(u\Theta)$ 的参数前进。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+初态纯，$|r_0|=1$，所以（18.2）中两个平方根的乘积消失，而 $r_0\cdot r_t=1-t$。于是 $f^2=1-t/2$，从而
+$$
+d_{\rm B}(r_0,r_t)^2=2-2\sqrt{1-t/2}
+=\tfrac12t+O(t^2).
+$$
+所以 $d_{\rm B}(r_0,r_t)/t\sim1/\sqrt{2t}$，从右侧趋于无穷，没有有限的线性速度极限。这正是满秩处二次极限不能直接延到纯态边界的例子。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1 解。** 取 $W_0=\operatorname{diag}(1,0,0)$、$W_1=\operatorname{diag}(0,1/\sqrt2,1/\sqrt2)$。其交叉乘积为零，所以最优重叠为零，角距离 $\theta=\pi/2$。代入 (20.2)，
+$$
+ W_t=\cos(\pi t/2)W_0+\sin(\pi t/2)W_1,
+ \qquad
+ \rho_t=\operatorname{diag}\left(\cos^2\frac{\pi t}2,\,
+                \frac12\sin^2\frac{\pi t}2,\,
+                \frac12\sin^2\frac{\pi t}2\right).
+$$
+三项均非负且和为一。这条路径有精确的角距离 $\vartheta(\rho_s,\rho_t)=|s-t|\pi/2$；对 $0<t<1$，三个对角项都严格正，即途中的状态反而满秩。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2 解。** 取端点为 $|0\rangle\langle0|$ 和 $|1\rangle\langle1|$，角距离 $\pi/2$。第一种对齐选择 $W_0=|0\rangle\langle0|$、$W_1=|1\rangle\langle0|$，交叉乘积为零，(20.2) 产生幅度 $W_t=|v_t\rangle\langle0|$，其中
+$$
+ |v_t\rangle=\cos(\pi t/2)|0\rangle+\sin(\pi t/2)|1\rangle.
+$$
+故沿途是纯态 $|v_t\rangle\langle v_t|$。第二种选择为 $W'_0=|0\rangle\langle0|$、$W'_1=|1\rangle\langle1|$，两者交叉乘积亦为零。得到
+$$
+ \rho'_t=\operatorname{diag}(\cos^2(\pi t/2),\sin^2(\pi t/2)).
+$$
+对于 $0<t<1$，该状态秩为二而第一条路径的状态秩为一，二者不同。定理 20.2 对两个对齐均适用，故皆有总路径长度 $\pi/2$，证明最短路径并非总唯一。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3 解。** 两态交换，正平方根已经最优对齐。根保真度为 $2\sqrt{(3/4)(1/4)}=\sqrt3/2$，故
+$$
+ \theta=\arccos(\sqrt3/2)=\pi/6,\qquad
+ d_{\rm B}=\sqrt{2-\sqrt3}=2\sin(\pi/12).
+$$
+中点幅度是两正平方根的相同正系数线性组合，因此两个对角元相等；每个幅度范数为一，故中点幅度为 $I_2/\sqrt2$，中点状态为 $I_2/2$。角距离从任一端点到中点为 $\pi/12$。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4 解。** 写 $W_t=aW_0+bW_1$，其中 $a,b\ge0$ 为 (20.2) 的系数。因两个端点密度矩阵均至少为 $mI$，方阵幅度的最小奇异值均至少为 $\sqrt m$，故 $W_i^*W_i\ge mI$。又 $W_0^*W_1$ 正半定，且其最小奇异值至少为 $\sigma_{\min}(W_0)\sigma_{\min}(W_1)\ge m$（逐次使用 $\|Av\|\ge\sigma_{\min}(A)\|v\|$）。故
+$$
+ W_t^*W_t=a^2W_0^*W_0+b^2W_1^*W_1+2abW_0^*W_1
+           \ge m(a+b)^2I .
+$$
+而 $\|W_t\|_{\rm HS}=1\le a\|W_0\|_{\rm HS}+b\|W_1\|_{\rm HS}=a+b$，所以 $W_t^*W_t\ge mI$。$W_tW_t^*$ 与 $W_t^*W_t$ 有相同的特征值（它们均为奇异值平方），故中间状态亦满足下界。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5 解。** 相邻分割点角距离为 $\theta/N$，所以弦长之和为
+$$
+ N\cdot2\sin(\theta/(2N)).
+$$
+因为 $\theta/(2N)>0$ 且不超过 $\pi/4$，有严格不等式 $\sin x<x$，故弦长和小于 $\theta$。当 $N\to\infty$ 时，$\sin(\theta/(2N))/(\theta/(2N))\to1$，弦长和趋于 $\theta$。所以有限弦距离和连续路径长度虽不同，却在细分极限中连接起来。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1 解。** 两个输入密度矩阵为
+$$
+ \rho=\frac12\begin{pmatrix}1&1\\1&1\end{pmatrix},\quad
+ \omega=\frac12\begin{pmatrix}1&-1\\-1&1\end{pmatrix}.
+$$
+两纯态向量正交，所以输入根保真度为零、角距离为 $\pi/2$、Bures 弦长为 $\sqrt2$。去相干映射删去非对角元后，两个输出均为 $\operatorname{diag}(1/2,1/2)$，完全相同，故输出根保真度为一，角距离和弦长均为零。距离严格缩小，符合 (21.3)。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2 解。** 两 Kraus 矩阵分别满足 $K_0^*K_0=\operatorname{diag}(1,1-\gamma)$ 与 $K_1^*K_1=\operatorname{diag}(0,\gamma)$，求和为单位阵。对两个基纯态，
+$$
+ \Phi(|0\rangle\langle0|)=\operatorname{diag}(1,0),\qquad
+ \Phi(|1\rangle\langle1|)=\operatorname{diag}(\gamma,1-\gamma).
+$$
+输出两态交换，根保真度为 $\sqrt\gamma$，角距离为 $\arccos\sqrt\gamma$，弦长平方为 $2-2\sqrt\gamma$。$\gamma=0$ 时输入的两种距离完全保持；$\gamma>0$ 时均严格减少，且 $\gamma=1$ 时两个输出完全相同。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3 解。** 幺正映射只有一个 Kraus 矩阵 $U$，满足 $U^*U=I$，逆映射 $Y\mapsto U^*YU$ 也是保迹 Kraus 映射，在所有态上恢复原输入。由推论 21.3，距离保持。若固定辅助态的谱分解为 $\tau=\sum_j\lambda_j |e_j\rangle\langle e_j|$，取
+$$
+ K_jv=\sqrt{\lambda_j}\,v\otimes e_j .
+$$
+由 $\sum_j\lambda_j=1$ 知 $\sum_jK_j^*K_j=I$，且 $\sum_jK_j\rho K_j^*=\rho\otimes\tau$。恢复映射用对辅助空间的部分迹，其 Kraus 分块可取 $J_j=I\otimes\langle e_j|$，满足 $\sum_jJ_j^*J_j=I$，并将 $\rho\otimes\tau$ 恢复为 $\rho\operatorname{Tr}\tau=\rho$。所以添加固定辅助态也完全保持根保真度、角距离及 Bures 弦长。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4 解。** 合并前根保真度为
+$$
+ \sqrt{(1/2)\cdot0}+\sqrt{(1/2)(1/2)}+\sqrt{0\cdot(1/2)}=1/2.
+$$
+第一、第三分量组成的组在两概率向量下总质量均为 $1/2$；第二个分量也均为 $1/2$。所以合并后的两向量相同，根保真度为一。第一组的两个平方根向量分别为 $(1/\sqrt2,0)$ 与 $(0,1/\sqrt2)$，它们内积为零，而两长度的乘积为 $1/2$，所以该组的 Cauchy–Schwarz 严格。第二组取等，总体根保真度增加量正好为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5 解。** 固定一组 $A$，令 $a=(\sqrt{p_i})_{i\in A}$、$b=(\sqrt{q_i})_{i\in A}$，它们的坐标均非负。合并前该组贡献为 $a\cdot b$，合并后为 $\|a\|\|b\|$。若二者非零，Cauchy–Schwarz 等号当且仅当它们线性相关；由于非负且均非零，恰当且仅当存在正比例系数 $\lambda$ 使 $a=\lambda b$，等价于该组两个概率向量成固定比例。若某一方的总质量为零，整个平方根向量为零，合并前后的贡献都为零，自动取等。每组差值均非负，因此整体取等恰要求每一组要么自动为零，要么两个非零平方根向量成正比例。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** $M=\operatorname{diag}(3/2,\sqrt{7/12})$，由 $MPM=Q$ 可验证最优性。$Z=\sqrt P\sqrt Q=\operatorname{diag}(3/8,\sqrt{21}/8)$，因为分块矩阵是 $\binom{\sqrt P}{\sqrt Q}(\sqrt P\ \sqrt Q)$ 所得的 Gram 矩阵，故可行。其目标迹 $(3+\sqrt{21})/8$。另一方面 $\operatorname{Tr}(PM)$ 等于相同量，$\operatorname{Tr}(QM^{-1})=\operatorname{Tr}(PM)$，所以上下界证书完全相等。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** $M$ 的特征值为三和一，严格正定。计算 $Q=\begin{pmatrix}9&6\\6&6\end{pmatrix}$，亦正定且恰满足 $MPM=Q$。将等式左右乘 $\sqrt P$，得 $(\sqrt P M\sqrt P)^2=\sqrt P Q\sqrt P$，左边底矩阵正定，故正平方根唯一性给 $M$ 正是 (22.4)，从而唯一最优。$f(P,Q)=\operatorname{Tr}(PM)=6$。用 $X=I$ 的上界为 $(3+15)/2=9$，比正确值大三，与非最优矩阵的误差证书一致。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 正交投影乘积为零，根保真度为零。取 $X_\epsilon=\operatorname{diag}(\epsilon,1/\epsilon)$，两项 $\operatorname{Tr}(PX_\epsilon),\operatorname{Tr}(QX_\epsilon^{-1})$ 都为 $\epsilon$，上界趋零。但任一正定 $X$ 的相关两个对角期望都严格正，故不能达到零。分块取 $Z=0$ 即可行且目标为零，由变分上界极限知它达到最佳。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 两组最佳分块分别以 $Z_1,Z_2$ 为非对角块，两个半正定块矩阵的凸组合依旧半正定。对应混合矩阵的可行 $Z=\lambda Z_1+(1-\lambda)Z_2$ 的目标值为 $\lambda f(P_1,Q_1)+(1-\lambda)f(P_2,Q_2)$，而混合根保真度作为最大值不小于它。取两对相反正交纯投影、$\lambda=1/2$ 时，两对原值为零，混合矩阵双方为 $I/2$，值为一，因此严格。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** $\mathcal U_I=(\operatorname{Tr}\rho+\operatorname{Tr}\omega)/2=1$，故 $f\le1$。若两者正定且 $f=1$，则 $I$ 达到变分最小值；唯一性迫使 $M=I$，故 $\omega=M\rho M=\rho$。反过来若 $\rho=\omega$，$\sqrt\rho\sqrt\rho=\rho$ 有迹范数一，故取等。这里等号证明特意按题意使用正定唯一性；奇异两态的取等也可由幅度最佳重叠的 Cauchy–Schwarz 等号条件证明。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 未归一化时 $M_0\,\operatorname{diag}(2,1)\,M_0=\begin{pmatrix}9&6\\6&6\end{pmatrix}$。归一化后需 $M=M_0/\sqrt5$，确有 $M\rho M=\omega$。其特征向量 $e_\pm=(1,\pm1)^\mathsf T/\sqrt2$，特征值分别 $3/\sqrt5,1/\sqrt5$。$\rho$ 在这两个基的读数为 $(1/2,1/2)$，另一态的读数由 $q_i=\mu_i^2p_i$ 得 $(9/10,1/10)$。平方根重叠为 $3/\sqrt{20}+1/\sqrt{20}=2/\sqrt5$，恰等于 $\operatorname{Tr}(M\rho)$，即根保真度。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 两态为
+$$
+ \rho=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad
+ \omega=\begin{pmatrix}9/25&12/25\\12/25&16/25\end{pmatrix}.
+$$
+差矩阵为 $\frac1{25}\begin{pmatrix}16&-12\\-12&-16\end{pmatrix}$，平方为 $\frac{16}{25}I$，迹为零，特征值 $\pm4/5$。故 $D=4/5$，纯态根保真度为 $|\psi^*\varphi|=3/5$，因此 $\sqrt{1-f^2}=4/5=D$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 迹距离为 $(0+3/4+3/4)/2=3/4$，平方根重叠仅第一位置贡献 $1/4$，所以 $f=1/4$。左界 $1-f=3/4$ 恰取等，右界 $\sqrt{1-1/16}=\sqrt{15}/4$ 严格大于 $3/4$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 两 Bloch 向量等长 $1/2$，相差的长度为 $1/\sqrt2$，故 $D=1/(2\sqrt2)$。公式 (23.5) 给 $f^2=(1+0+3/4)/2=7/8$，故 $\sqrt{1-f^2}=1/(2\sqrt2)$。矩阵为 $\rho=I/2+\sigma_1/4$、$\omega=I/2+\sigma_2/4$，交换子 $[\rho,\omega]=[\sigma_1,\sigma_2]/16=i\sigma_3/8\ne0$。因此不交换的混合态也能够达到右界。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 两态差的特征值为 $\pm1/2$，所以 $D=1/2$。根保真度 $f=1/\sqrt2$。代入得 $1-f^2-D^2=1-1/2-1/4=1/4$，与第三式给的 $\tfrac14(1-0)^2$ 一致。两 Bloch 向量长度为零与一，故右界等号条件不满足，事实上 $D=1/2<1/\sqrt2$。
+
+</div>

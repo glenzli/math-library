@@ -94,6 +94,46 @@
       "title": "第十六章　整队天体只转向和缩放，为什么仍走同一条 Kepler 规律"
     },
     {
+      "id": "ordered-collinear-central-configurations-and-euler-polynomial",
+      "file": "17_ordered_collinear_central_configurations_and_euler_polynomial.md",
+      "title": "第十七章　把天体排成一列，每种顺序有几个中心构型"
+    },
+    {
+      "id": "radial-blowup-and-collision-shape-dynamics",
+      "file": "18_radial_blowup_and_collision_shape_dynamics.md",
+      "title": "第十八章　把总碰撞放到边界上，形状方程还能继续读"
+    },
+    {
+      "id": "collision-restpoint-shape-hessians-and-equilateral-modes",
+      "file": "19_collision_restpoint_shape_hessians_and_equilateral_modes.md",
+      "title": "第十九章　中心构型旁边的扰动，究竟向内还是向外发展"
+    },
+    {
+      "id": "collinear-collision-modes-and-angular-momentum-reduction",
+      "file": "20_collinear_collision_modes_and_angular_momentum_reduction.md",
+      "title": "第二十章　共线碰撞的形状方向并不等价，转动还要另外剔除"
+    },
+    {
+      "id": "equal-mass-shape-sphere-and-exact-potential",
+      "file": "21_equal_mass_shape_sphere_and_exact_potential.md",
+      "title": "第二十一章　把三体的完整形状铺在球上，直接读出三条边的引力势"
+    },
+    {
+      "id": "shape-potential-sublevel-topology-and-euler-necks",
+      "file": "22_shape_potential_sublevel_topology_and_euler_necks.md",
+      "title": "第二十二章　形状球上的三处通道，在同一个势值一起打通"
+    },
+    {
+      "id": "nonzero-momentum-amended-potential-and-hill-regions",
+      "file": "23_nonzero_momentum_amended_potential_and_hill_regions.md",
+      "title": "第二十三章　在固定角动量下，哪些大小和形状还能同时出现"
+    },
+    {
+      "id": "mechanical-connection-and-reconstructed-shape-phase",
+      "file": "24_mechanical_connection_and_reconstructed_shape_phase.md",
+      "title": "第二十四章　没有总角动量，三角形也能在一次形变循环后转过角度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

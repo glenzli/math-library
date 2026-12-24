@@ -21,6 +21,14 @@
 13. [同时允许变亮和偏移，哪些位移还看得见](13_local_translation_and_brightness_nuisance_projection.md)
 14. [先忘记平移：把旋转和缩放变成对数极坐标上的平移](14_log_polar_fourier_magnitude_for_rotation_and_scale.md)
 15. [用复频谱区分正反朝向，再把位移放回来](15_centered_complex_spectra_and_exact_similarity_ambiguities.md)
+16. [像素分箱与高斯光点的定位信息](16_pixel_quantization_and_gaussian_localization_information.md)
+17. [微移曝光和通量背景的得分投影](17_dithered_poisson_exposures_and_nuisance_information.md)
+18. [拍一条直边，为什么能测出一个方向的清晰度](18_edge_spread_projections_and_directional_mtf.md)
+19. [把直边斜着拍：子像素相位、差分与混叠](19_slanted_edge_sampling_and_difference_transfer.md)
+20. [一张 Bayer 原始图里，三个颜色放在哪些频带](20_bayer_mosaic_modulation_and_color_band_separation.md)
+21. [彩色伪影来自哪里：频带重叠与噪声可以分开算](21_bayer_color_aliasing_noise_and_residual_diagnostics.md)
+22. [像素重叠积分、守恒重采样与复合损失](22_pixel_overlap_conservative_remapping_and_composition_loss.md)
+23. [像素内部的分片线性重建与精确再积分](23_piecewise_linear_pixel_reconstruction_and_exact_remapping.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -29,3 +37,9 @@
 与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
 
 第二章把已知模糊当作正向成像算子，区分不可辨认的分量与容易放大误差的分量。第三章讨论两种二次正则化。第四章改用离散总变差并给出边流证书；第五章用带权累计折线与管道约束求一维去噪解。第六章转向泊松光子计数及非负似然；第七章推导乘法更新，并区分损失下降、边界的固定点和真正的最优解。第八章由 Fourier 切片推导滤波反投影；第九章区别有限角数据下的唯一性、稳定性与缺角置零。第十章用投影矩和频率原点的光滑性刻画相容数据；第十一章用角向 Fourier 模分开讨论离散角度混叠和带限测量噪声。
+
+第十六章用条件方差衡量像素积分丢掉的定位信息；第十七章在固定光子预算下比较微移相位，并从共有通量与背景中提取可区分的局部位移。
+
+第十八章把直边扩展的导数接到方向传递函数，区分光学和像素积分；第十九章说明斜边子像素采样、差分频率修正、混叠与差分噪声。
+
+第二十章用周期滤阵的调制分离强度与色差；第二十一章逐项核对超带宽细纹被误认作颜色的过程，并比较同量副本的噪声。

@@ -99,6 +99,46 @@
       "title": "第十七章　有限伸长怎样改变剪切、持续拉伸和旧模型的极限"
     },
     {
+      "id": "oscillatory-shear-and-second-normal-harmonics",
+      "file": "18_oscillatory_shear_and_second_normal_harmonics.md",
+      "title": "第十八章　振荡剪切何时产生两倍频率的法向应力"
+    },
+    {
+      "id": "periodic-deformation-and-conformation-stability",
+      "file": "19_periodic_deformation_and_conformation_stability.md",
+      "title": "第十九章　周期流的构象稳定性要看整周期的伸长"
+    },
+    {
+      "id": "hookean-brownian-dumbbells-and-exact-moment-closure",
+      "file": "20_hookean_brownian_dumbbells_and_exact_moment_closure.md",
+      "title": "第二十章　从一根受布朗扰动的弹簧，怎样得到闭合的构象方程"
+    },
+    {
+      "id": "fene-equilibrium-and-peterlin-closure-error",
+      "file": "21_fene_equilibrium_and_peterlin_closure_error.md",
+      "title": "第二十一章　有限伸长的真平均，为什么不能只把平均放入分母"
+    },
+    {
+      "id": "finite-ensemble-gaussian-conformation-covariance",
+      "file": "22_finite_ensemble_gaussian_conformation_covariance.md",
+      "title": "第二十二章　构象方程给出的是平均值，有限根链的统计误差又有多大"
+    },
+    {
+      "id": "equilibrium-conformation-time-average-and-correlation-time",
+      "file": "23_equilibrium_conformation_time_average_and_correlation_time.md",
+      "title": "第二十三章　沿同一根链反复取样，真正增加了多少构象统计信息"
+    },
+    {
+      "id": "hookean-quadratic-time-integral-and-riccati-transform",
+      "file": "24_hookean_quadratic_time_integral_and_riccati_transform.md",
+      "title": "第二十四章　Hookean 构象平方时间积分的有限窗指数矩"
+    },
+    {
+      "id": "hookean-conformation-time-mean-large-deviations",
+      "file": "25_hookean_conformation_time_mean_large_deviations.md",
+      "title": "第二十五章　平衡构象时间平均的长窗大偏差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

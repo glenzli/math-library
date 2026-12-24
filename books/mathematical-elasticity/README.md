@@ -24,6 +24,16 @@
 15. [轴对称圆环：双调和模态与单值位移](15_axisymmetric_annulus_and_compatible_airy_modes.md)
 16. [梁的哪一层不伸不缩，为什么不总在几何中线](16_graded_beam_neutral_axis_and_axial_constraint.md)
 17. [悬臂一端受力时，怎样从边界条件算到任一点挠度](17_beam_boundary_work_and_cantilever_green_kernel.md)
+18. [轴向力不直接横推，为什么仍会使直梁失去二次稳定性](18_ideal_beam_buckling_quadratic_forms_and_first_modes.md)
+19. [两段刚度不同，界面应该接上哪两条量](19_nonuniform_buckling_interface_and_layer_order.md)
+20. [同样的转角，截面为什么会沿杆轴翘曲](20_saint_venant_torsion_and_prandtl_potential.md)
+21. [空心杆多了一圈内壁，为什么不能把应力势也设成零](21_hollow_section_torsion_and_warping_periods.md)
+22. [平板有一个圆孔，为什么孔边应力不是远处的拉力](22_circular_hole_airy_modes_and_uniaxial_stress.md)
+23. [圆孔解能否绕一圈仍接得回来](23_circular_hole_displacement_and_biaxial_response.md)
+24. [圆孔填进另一种材料以后，哪一部分应变会被放大](24_bonded_circular_inclusion_under_bulk_loading.md)
+25. [给圆夹杂裹一层材料，能不能让远处察觉不到它](25_coated_circular_inclusion_and_bulk_neutrality.md)
+26. [圆夹杂遇到面内剪切，哪几种径向项真正留下](26_circular_inclusion_in_plane_shear_and_m2_modes.md)
+27. [面外剪切只剩一个标量，但环壳并不会抹去所有角向模式](27_coated_antiplane_modes_neutrality_and_radial_screening.md)
 
 [习题解答](SOLUTIONS.md)
 

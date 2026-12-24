@@ -30,6 +30,20 @@
 
 20. [相关慢慢衰减，一段正态读数的最大值还像独立抽样吗](20_gaussian_comparison_and_berman_condition.md)
 21. [相关只有对数倒数那么小，远处的极值为什么仍会一起抬高](21_critical_log_dependence_and_mixed_poisson.md)
+22. [一次重尾冲击，能在有无穷记忆的序列里留下多久](22_heavy_tail_pareto_ar_tail_process.md)
+23. [整段越界怎样从独立冲击长成几何大小的簇](23_pareto_ar_geometric_clusters_and_poisson_counts.md)
+24. [最猛烈的一次与整段总量，怎样用同一张极值图来算](24_pareto_positive_stable_sum_and_maximum.md)
+25. [很小的跳也会累积，为什么要先扣掉它们的平均](25_compensated_stable_sums_with_maximum.md)
+26. [用高斯差分刻画空间极端，为什么极大值还能平移](26_brown_resnick_spectral_tilt_and_variogram.md)
+27. [已知一处冲到极端，周围那一片怎样变](27_extreme_anchor_and_conditional_spectral_process.md)
+28. [广义 Pareto 的形状和尺度，怎样在信息矩阵里缠在一起](28_generalized_pareto_scores_and_information.md)
+29. [有限尾端点能辨认到什么精度](29_finite_pareto_endpoint_hellinger_and_resolution.md)
+30. [同时知道许多地方的极端系数，怎样判断它们能否来自同一场极值](30_extremal_coefficient_set_functions_and_mobius_weights.md)
+31. [只记录各地点是否共同越界，怎样估计极端的覆盖权重](31_extreme_exceedance_patterns_and_joint_inference.md)
+32. [广义极值分布的概率加权矩与 L 矩识别](32_gev_probability_weighted_moments_and_l_moment_identification.md)
+33. [样本 L 矩、U 统计量与 GEV 参数推断](33_sample_l_moments_u_statistics_and_gev_inference.md)
+34. [一条 Hill 曲线的各个点为什么并不是独立估计](34_exponential_spacings_and_joint_hill_path.md)
+35. [从最极端的排序间距开始，何时停止仍能保证覆盖](35_anytime_pareto_tail_index_confidence_sequences.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -50,3 +64,17 @@
 第十八章用随机门槛的 Beta 矩证明 Hill 二阶均方展开与门槛规模。第十九章拆解 Weissman 外推的对数误差，确定分位相对一致的距离条件及乘法区间。
 
 第二十章由高斯矩形比较证明 Berman 条件下的平稳序列极值；第二十一章识别对数相关的临界高斯位移，并以随机抽检证明多段越界的混合 Poisson 极限。
+
+第二十二章给正 Pareto 自回归构造无限记忆尾界，从主导冲击的随机年龄得到双侧条件极值形状。第二十三章分开漏报、重复和边界误差，推出几何簇的复合 Poisson 计数、极值指数与视角导致的大小偏置。
+
+第二十四章用同一个 Poisson 高度表构造 Pareto 最大与正稳定总和，计算总量/峰值和第二峰相对高度。第二十五章处理指数过一时的小跳补偿、与最大值的联合特征式及临界对数中心。
+
+第二十六章从带谱标记的 Poisson 极大值构造 Brown–Resnick 有限维律，证明高斯倾斜下的平稳性、可行变差条件及二元 Hüsler–Reiss 关系。第二十七章在原始锚点重标极大过程，得到给定极端高度的精确条件律、大值条件下的对数增量与竞争谱项。
+
+第二十八章用指数刻度计算广义 Pareto 形状与尺度信息、有效得分及正则域的平方根密度可微性。第二十九章分三种端点幂推导 Hellinger 精确首项、两点区分尺度与样本最大值的边界。
+
+第三十、三十一章由谱水平集得到高维极端系数的非负覆盖权重和子集反演可行判据，三点与同门槛辨识限制；证明有限阈值越界模式概率及稀有多项极限、固定阈值系数联合协方差与合法权重投影。
+
+第三十二章以分位积分和Gamma计算GEV概率加权矩与前三L矩，证明形状比率严格单调、值域及唯一参数恢复。第三十三章把无偏秩估计写成小子集最大值U统计量，证明有限均值的一致性、有限二阶矩时的联合投影CLT和形状误差传播，区分重尾边界。
+
+第三十四章由精确Pareto对数排序间距推导Hill路径联合协方差、Gamma总量与均匀间距形状、门槛选择偏差。第三十五章构造指数间距的Gamma混合似然比鞅，建立全门槛同时置信序列及凸区间反演，明确精确模型的有限样本适用边界。

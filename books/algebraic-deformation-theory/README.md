@@ -31,6 +31,16 @@
 23. [结点曲线的整体形变与稳定维数](23_nodal_curve_gluing_and_stable_tangent_dimension.md)
 24. [射影直线的扩张怎样变成一个真正的分裂跳变](24_projective_line_extensions_and_a_splitting_jump.md)
 25. [由连接矩阵的秩读出向量丛的分裂层](25_rank_two_splitting_strata_by_cech_connecting_matrices.md)
+26. [从最高扭转截面读出射影直线上的全部分裂型](26_grothendieck_splitting_and_rigidity_on_the_projective_line.md)
+27. [分裂型怎样在特化时变得不均衡](27_splitting_type_specialization_and_elementary_balancing.md)
+28. [固定环境空间时，哪些方程能一起挪动](28_embedded_first_order_deformations_and_normal_module.md)
+29. [两个乘法矩阵怎样给出平面三点的六参数图](29_three_point_hilbert_chart_and_commuting_multipliers.md)
+30. [两个点碰到一起，为什么还留下一个方向](30_length_two_hilbert_charts_and_tangent_directions.md)
+31. [对称平方的锥顶，怎样在 Hilbert–Chow 下打开](31_hilbert_chow_and_symmetric_square_blowup.md)
+32. [单项式阶梯怎样展开成一组不同的点](32_monomial_staircases_relations_and_grid_smoothings.md)
+33. [两个交换算子为何给出恰好两倍长度的切空间](33_plane_hilbert_tangent_trace_duality_and_smoothness.md)
+34. [带框交换子方程如何精确记下平面点族](34_framed_commutator_equations_and_cyclic_hilbert_quotients.md)
+35. [矩阵的迹二形式如何穿过两点相撞](35_hilbert_scheme_algebraic_symplectic_reduction_and_local_forms.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -55,3 +65,11 @@
 第二十二章由结点完成环辨认平滑参数的两支切线张量，再把切层和算术亏格读回正规化；第二十三章在光滑交集上直接黏合结点曲线的形变，计算稳定曲线的总切维数和小扩张提升。
 
 第二十四章将射影直线上的向量丛一阶方向写成实际扩张族，并核对纤维分裂的跳变；第二十五章用 Čech 连接矩阵的秩决定一类秩二丛的分裂型。
+
+第二十六章从最高扭转截面证明任意秩的 Grothendieck 分裂并判断平衡型的形式刚性；第二十七章在离散赋值环上从截面比较读出分裂型支配关系，并用实际扩张族实现逐步均衡。
+
+第二十八章固定环境空间，从理想关系推出嵌入一阶形变的法模；第二十九章将平面长度三的特殊理想写成交换乘法矩阵，直接计算六个互不受限的形式参数。
+
+第三十二章将一般平面单项式理想写成阶梯及相邻关系，并构造平坦的网格点族；第三十三章由交换子与迹对偶得到任意长度的切维数及重言权，再推出平面 Hilbert 概形光滑。
+
+第三十四章从带框交换子方程严格恢复平面有限点族；第三十五章由矩阵空间上的迹二形式证明约化后的辛性，并在两点相撞的同一张图上把二形式算到底。

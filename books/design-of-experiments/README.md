@@ -28,6 +28,10 @@
 19. [二次曲线的份额，可以精确分到三个位置](19_quadratic_optimal_design_and_integer_allocation.md)
 20. [如果只估一个对比，信息该往哪里放](20_c_optimal_design_and_elfving_geometry.md)
 21. [在区间内测，怎样把区间外的预测做准](21_chebyshev_extrapolation_and_contrast_allocation.md)
+22. [实验次数不能切开，怎样精确安排单个对比](22_exact_integer_contrast_allocation_and_marginal_gains.md)
+23. [两种对比都要准，怎样分给最吃亏的一个](23_minimax_multi_contrast_allocation_and_dual_weights.md)
+24. [加权 A 最优设计与逆信息矩阵的迹证书](24_weighted_a_optimality_and_trace_inverse_certificate.md)
+25. [E 最优设计的最小特征值、谱证书与二次回归](25_e_optimality_spectral_certificate_and_quadratic_design.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -48,3 +52,5 @@
 第十八章由信息矩阵的点方向导数证明 D-最优与 G-最优的等价，并给非最优配置的效率下界；第十九章为单因素二次回归写出全域证书，比较近似份额、三点整数配额与专门估计曲率的分配。
 
 第二十章用 Elfving 正负凸包证明单对比最优设计，纳入秩不足但对比仍可估与已知成本差异。第二十一章用切比雪夫交替证书给任意次数多项式的外推位置、最高次系数份额与实际整数配额损失。
+
+第二十四章从逆信息加权迹的严格凸性证明A最优点敏感性等价证书，并显式求二次回归的加权平方根份额。第二十五章由最小谱的凸对偶及分离定理证明E最优全域证书、二次回归唯一三点配置与参数尺度边界。

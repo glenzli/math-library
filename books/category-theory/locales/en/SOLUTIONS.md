@@ -6891,3 +6891,1049 @@ $Y^A\times A\to Y$.
 **Solution E.8.** An ordinary directed graph can record the two arrows $f$ and $g$. An adjunction also needs a unit $\eta:\operatorname{id}\Rightarrow gf$, a counit $\varepsilon:fg\Rightarrow\operatorname{id}$, and the triangle identities, which involve $2$-morphisms and their relations. Thus $2$-dimensional data are required.
 
 </div>
+
+## Chapter 59
+
+[Return to the exercises](59_finite_groupoid_cardinality_and_fiber_sums.md#exercises)
+
+<div data-mb-solution="ct-59-1-answer" data-mb-for="ct-59-1">
+
+**Solution 59.1.** The orbits are $\{1,2\}$, $\{3\}$, and $\{4\}$. Each object of the first orbit is fixed only by the identity; the other two orbits are fixed by both elements of $C_2$. Their weights are $1,1/2,1/2$, summing to $2$, whereas there are three unweighted orbits. Dividing four labeled objects by the group order two gives the same weighted count.
+
+</div>
+
+<div data-mb-solution="ct-59-2-answer" data-mb-for="ct-59-2">
+
+**Solution 59.2.** The image is the subgroup of order two of $C_4$, so the kernel has $6/2=3$ elements. The fiber is the action groupoid of the elements of $C_4$ translated by $C_6$ through its image. There are two orbits, each stabilized by the kernel, so each component is equivalent to $BC_3$. The fiber cardinality is $2/3$. Dividing by the sole target object's automorphism order $4$ gives source cardinality $1/6$, agreeing with the direct count of $BC_6$.
+
+</div>
+
+<div data-mb-solution="ct-59-3-answer" data-mb-for="ct-59-3">
+
+**Solution 59.3.** The first target class has two fiber parts: a contractible groupoid from the identity component, of cardinality $1$, and two disconnected objects from the point component, of cardinality $2$. The second target class has only the identity component, giving fiber cardinality $1$. Fiber summation therefore gives
+
+$$
+\frac{1+2}{2}+\frac13=\frac{11}{6}.
+$$
+
+The three source components likewise contribute $1/2+1+1/3=11/6$ directly. The fiber of an identity component has cardinality one because the group acts on itself freely and transitively by translation.
+
+</div>
+
+<div data-mb-solution="ct-59-4-answer" data-mb-for="ct-59-4">
+
+**Solution 59.4.** An orbit is determined by how often $a$ occurs, say $j$ times. The stabilizer permutes positions colored $a$ (of which there are $j$) and those colored $b$ separately, so it has order $j!(n-j)!$. For three positions the weights are $1/6,1/2,1/2,1/6$, giving $4/3$. For $n$ positions write the terms over the common denominator $n!$:
+
+$$
+\sum_{j=0}^n\frac1{j!(n-j)!}
+=\frac1{n!}\sum_{j=0}^n\binom nj=\frac{2^n}{n!}.
+$$
+
+In the labeled count there are $2^n$ colorings and the permutation group has order $n!$, so Proposition 59.2 gives the same result.
+
+</div>
+
+<div data-mb-solution="ct-59-5-answer" data-mb-for="ct-59-5">
+
+**Solution 59.5.** No source object maps exactly to $1$, so the strict fiber is empty and has cardinality zero. There is exactly one isomorphism from $0$ to $1$, so the homotopy fiber has one object. Its only arrow is the source identity, making its cardinality one. The functor $F$ is fully faithful because both the source object and its image have trivial automorphisms. It is essentially surjective because $1$ is isomorphic to $0$, hence it is an equivalence. The homotopy fiber sees a specified isomorphism to the target, not literal equality of representatives.
+
+</div>
+
+## Chapter 60
+
+[Return to the exercises](60_groupoid_spans_and_weighted_matrix_composition.md#exercises)
+
+<div data-mb-solution="ct-60-1-answer" data-mb-for="ct-60-1">
+
+**Solution 60.1.** In a discrete groupoid, only identities are isomorphisms, so matching intermediate labels gives exactly one match. From the first input there is one path to the first intermediate class and three paths onward, with no contribution from the other class, giving three. From the second input there are $2\cdot3$ matches through the first class and $1\cdot1$ through the second, giving seven. The composite matrix is therefore
+
+$$
+\begin{pmatrix}3&7\end{pmatrix}
+=\begin{pmatrix}3&1\end{pmatrix}\begin{pmatrix}1&2\\0&1\end{pmatrix}.
+$$
+
+</div>
+
+<div data-mb-solution="ct-60-2-answer" data-mb-for="ct-60-2">
+
+**Solution 60.2.** The middle automorphism group has order $3$ and the forward target group has order $6$, so (60.2) gives entry $6/3=2$. The reverse target is a point of order $1$, giving entry $1/3$. For input value $f$ and test value $g$, the forward pairing is $(2f)g/6=fg/3$; the reverse pairing is $f(g/3)$. They agree although the two entries differ.
+
+</div>
+
+<div data-mb-solution="ct-60-3-answer" data-mb-for="ct-60-3">
+
+**Solution 60.3.** The sole pair of points maps to equal objects in the strict pullback, yielding one object and only its identity, of cardinality one. The homotopy pullback also chooses a target automorphism; there are $2$ choices. Both source arrows must be identities, so the choices cannot be joined, giving cardinality two. The forward entry is $2/1$ and the reverse is $1/1$. Their product is $2$, agreeing with the homotopy pullback. Forgetting the intermediate isomorphism loses one unit of cardinality.
+
+</div>
+
+<div data-mb-solution="ct-60-4-answer" data-mb-for="ct-60-4">
+
+**Solution 60.4.** In the homotopy fiber over $y$, each object $(m,\beta)$ has an arrow $\beta:q(m)\cong y$ identifying $q(m)$ with $y$. Hence $(q^\ast g)([m])$ is $g([y])$ on every term of this fiber, independent of its automorphism weight. Factoring that common value out of the sum in (60.1) gives
+
+$$
+(q_!(h\,q^\ast g))([y])=g([y])\sum_{[m,\beta]\in\pi_0(\mathcal M_y)}
+\frac{h([m])}{|\operatorname{Aut}_{\mathcal M_y}(m,\beta)|}
+=(q_!(h)g)([y]).
+$$
+
+This holds for every target class, proving the identity of functions.
+
+</div>
+
+<div data-mb-solution="ct-60-5-answer" data-mb-for="ct-60-5">
+
+**Solution 60.5.** The two entries from (60.2) are $3/6=1/2$ and $4/12=1/3$. On the other hand, pullback objects are labeled by intermediate automorphisms $\eta\in C_3$, and the two morphism groups form $C_6\times C_{12}$. They act by the difference of their residues: $(u,v)$ sends $\eta$ to $\eta+v-u\pmod3$. The difference map is surjective, so the three objects are in one orbit. The stabilizer of each label is the kernel of that map, of order $6\cdot12/3=24$. The composite span thus has a single intermediate class. Its target automorphism order is $4$, giving matrix entry $4/24=1/6$, which equals the product.
+
+</div>
+
+## Chapter 61
+
+[Return to the exercises](61_burnside_rings_and_fixed_point_marks.md#exercises)
+
+<div data-mb-solution="ct-61-1-answer" data-mb-for="ct-61-1">
+
+**Solution 61.1.** Write $B=[G/1]$ for the free orbit. In subgroup order $1,G$, $\Phi(B)=(p,0)$, and the unit has marks $(1,1)$. The square of a free orbit has $p^2$ points, and a pair still has trivial stabilizer. It splits into $p$ free orbits, giving $B^2=pB$, which also follows by squaring the marks coordinatewise. Integer coordinates $(a,b)$ come from $rB+s\mathbf 1$ exactly when we can take $s=b$ and $r=(a-b)/p$. The condition is therefore $a\equiv b\pmod p$, and when it holds this formula constructs the virtual orbit class.
+
+</div>
+
+<div data-mb-solution="ct-61-2-answer" data-mb-for="ct-61-2">
+
+**Solution 61.2.** The free two-point action has one orbit and trivial stabilizer, so its action groupoid cardinality is $1$. The two globally fixed points give separate isomorphism classes, each with automorphism group $C_2$, so the cardinality is $1/2+1/2=1$. The marks at the whole group are instead $0$ for the first action and $2$ for the second. An equivariant bijection would preserve this count, so the actions are not isomorphic.
+
+</div>
+
+<div data-mb-solution="ct-61-3-answer" data-mb-for="ct-61-3">
+
+**Solution 61.3.** In $XY$ the stabilizer of a pair is the intersection of subgroups of orders two and three. Their coprime orders make it trivial. There are $3\cdot2=6$ pairs, giving a single free orbit $R$. In $Y^2$ the group acts through the quotient $G/C_3$ of order two. The nonidentity element moves every pair, so all pair stabilizers equal $C_3$. The four pairs split into two two-point orbits, giving $2Y$. A separate coordinatewise check using (61.5) gives
+$$
+ (3,1,0,0)\cdot(2,0,2,0)=(6,0,0,0),\qquad
+ (2,0,2,0)^2=(4,0,4,0).
+$$
+These are precisely the two predicted columns.
+
+</div>
+
+<div data-mb-solution="ct-61-4-answer" data-mb-for="ct-61-4">
+
+**Solution 61.4.** Substitute in (61.6) to obtain $n_{\mathbf 1}=0$, $n_Y=3$, and $n_X=2$, followed by $n_R=(6-6-6)/6=-1$. The candidate is the mark vector of $2X+3Y-R$ and hence comes from a virtual class. Injectivity precludes a different representation with nonnegative orbit coefficients. The free orbit has negative coefficient, so this cannot come from a genuine finite action.
+
+</div>
+
+<div data-mb-solution="ct-61-5-answer" data-mb-for="ct-61-5">
+
+**Solution 61.5.** Restriction changes neither the underlying set nor the fixed-point condition for any $K\le H$, so the mark of the restriction at $K$ is the mark of the original action at the same subgroup. In order $1,H$, the restricted marks of $X$ and $Y$ are respectively $(3,1)$ and $(2,0)$. For the singleton and free orbit of $H$, the marks are $(1,1)$ and $(2,0)$, respectively. Thus
+$$
+ \operatorname{Res}^G_H X=[H/H]+[H/1],\qquad
+ \operatorname{Res}^G_H Y=[H/1].
+$$
+Since marks are injective, these are the actual orbit decompositions.
+
+</div>
+
+## Chapter 62
+
+[Return to the exercises](62_mobius_inversion_and_burnside_idempotents.md#exercises)
+
+<div data-mb-solution="ct-62-1-answer" data-mb-for="ct-62-1">
+
+**Solution 62.1.** The subgroups form the chain $1<C_2<G$. The two adjacent intervals have Möbius coefficient $-1$, whereas $\mu(1,G)=-(1-1)=0$. All subgroups are normal, so the normalizer indices in order are $4,2,1$. Formula (62.4) gives the corresponding numerators $u_1-u_{C_2}$, $u_{C_2}-u_G$, and $u_G$. Thus the necessary and sufficient congruences are
+$$
+ u_1\equiv u_{C_2}\pmod 4,\qquad
+ u_{C_2}\equiv u_G\pmod 2.
+$$
+There is no further condition for the largest subgroup, whose index is one.
+
+</div>
+
+<div data-mb-solution="ct-62-2-answer" data-mb-for="ct-62-2">
+
+**Solution 62.2.** Since $G$ is abelian, $|N_G(G)|=4$. Every $L_i$ is maximal, so $\mu(L_i,G)=-1$. Counting upward from the bottom gives $\mu(1,G)=-(1-3)=2$, and hence
+$$
+ e_{[G]}=[G/G]-\tfrac12\sum_{i=1}^3[G/L_i]+\tfrac12[G/1].
+$$
+At the trivial subgroup the mark is $1-\frac12\cdot6+\frac12\cdot4=0$. At one $L_i$, only its corresponding two-point orbit contributes two fixed points among the two-point orbits, and the free orbit has none. The mark is therefore $1-\frac12\cdot2=0$. The whole-group mark is $1$, since the singleton alone contributes.
+
+</div>
+
+<div data-mb-solution="ct-62-3-answer" data-mb-for="ct-62-3">
+
+**Solution 62.3.** The subgroup of order two is self-normalizing, with normalizer of order two; the subgroup of order three is normal, with normalizer of order six. Both have prime order, so the Möbius coefficient from the bottom to each is $-1$. Thus
+$$
+ e_{[C_2]}=X-\tfrac12R,\qquad e_{[C_3]}=\tfrac12Y-\tfrac16R.
+$$
+Substituting in (61.5) gives the mark vectors $(0,1,0,0)$ and $(0,0,1,0)$. Their coordinatewise product is zero, so injectivity shows that the product of the two idempotents is zero: they are orthogonal.
+
+</div>
+
+<div data-mb-solution="ct-62-4-answer" data-mb-for="ct-62-4">
+
+**Solution 62.4.** Restriction to $H=C_2$ keeps only the two mark coordinates $1,H$. In the order given, the three idempotents restrict to vectors $(0,0)$, $(0,1)$, and $(1,0)$. In $A_{\mathbb Q}(H)$ these are precisely
+$$
+ 0,\qquad [H/H]-\tfrac12[H/1],\qquad \tfrac12[H/1].
+$$
+For instance, the free orbit has marks $(2,0)$ for the two subgroups, and the singleton has $(1,1)$, which verifies the identification directly. Each of the two nonzero answers has only one nonzero mark, so is primitive.
+
+</div>
+
+<div data-mb-solution="ct-62-5-answer" data-mb-for="ct-62-5">
+
+**Solution 62.5.** Both marks of an integral idempotent must be $0$ or $1$. Exercise 61.1 also requires $a\equiv b\pmod p$. Since $p\ge2$ and the numbers differ by at most one, the congruence forces equality, giving exactly $(0,0)$ and $(1,1)$, which correspond to zero and the unit. After tensoring with $\mathbb Q$ there is no divisibility constraint, so the two coordinates may be chosen independently. This gives four idempotents: zero, the two primitive idempotents, and the unit.
+
+</div>
+
+## Chapter 63
+
+<div data-mb-solution="ct-63-1-answer" data-mb-for="ct-63-1">
+
+**Solution 63.1.** Define the maps
+$$
+ [g,[h,x]]\longmapsto[gh,x],\qquad
+ [g,x]\longmapsto[g,[1,x]] .
+$$
+The first map respects the inner relation $[hj,x]=[h,jx]$ for $j\in J$ because in the target $[ghj,x]=[gh,jx]$. The two sides of the outer relation $[ga,[h,x]]=[g,[ah,x]]$ for $a\in H$ both map to $[gah,x]$. The second map is well defined by $[gj,[1,x]]=[g,[j,x]]=[g,[1,jx]]$. One composite is immediately the identity, and the other uses $[gh,[1,x]]=[g,[h,x]]$. Equivariance follows because the left action of $G$ changes only the outermost group coordinate, and both maps commute pointwise with equivariant maps of $X$.
+
+</div>
+
+<div data-mb-solution="ct-63-2-answer" data-mb-for="ct-63-2">
+
+**Solution 63.2.** Identify the three cosets $G/H$ with the three letters, since $H$ is the stabilizer of the third. The action of $H$ fixes the third letter and exchanges the other two. The base has two $H$-orbits with stabilizers $H$ and $1$, respectively. Use $1$ as representative over the fixed point; its summand is $X$. Over the free orbit the summand is $\operatorname{Ind}_1^H(\operatorname{Res}_1^H X)$, consisting of $|X|$ free orbits. Thus if $X$ is a fixed point the result is one fixed point and one free orbit; if $X$ is a free orbit the result is three free orbits.
+
+</div>
+
+<div data-mb-solution="ct-63-3-answer" data-mb-for="ct-63-3">
+
+**Solution 63.3.** Any $L$-fixed point must project to an $L$-fixed coset. For a fixed coset $gH\in(G/H)^L$ choose a representative $g$; then $g^{-1}Lg\le H$. On that fiber, $\ell[g,x]=[g,(g^{-1}\ell g)x]$, so the point is fixed by $L$ exactly when $x\in X^{g^{-1}Lg}$. Hence
+$$
+ \left|(\operatorname{Ind}_H^G X)^L\right|
+    =\sum_{gH\in(G/H)^L}|X^{g^{-1}Lg}|.
+$$
+Replacing the representative by $gh$ changes its fixed-point subgroup to $h^{-1}(g^{-1}Lg)h$, and $x\mapsto h^{-1}x$ identifies the two fixed sets. Thus the summand depends only on the coset. Linearity extends the formula to virtual orbits and rational coefficients.
+
+</div>
+
+<div data-mb-solution="ct-63-4-answer" data-mb-for="ct-63-4">
+
+**Solution 63.4.** Apply the fixed-point sum from the preceding exercise. The mark of $e_{[J]_H}^{H}$ is $1$ on subgroups conjugate to $J$ in $H$, and $0$ elsewhere. The induced class can therefore have a nonzero mark at $L$ only if $L$ and $J$ are conjugate in $G$. At $L=J$, the contributing cosets $gH$ are exactly those for which $g^{-1}Jg$ is conjugate to $J$ in $H$. Equivalently, there exists $h\in H$ with $g^{-1}Jg=hJh^{-1}$, or $gh\in N_G(J)$. Thus the contributing cosets are those represented by elements of $N_G(J)$. Two such elements define the same coset exactly when they belong to the same left coset of $N_H(J)$ in that normalizer. The nonzero mark is therefore $[N_G(J):N_H(J)]$, and injectivity of marks gives the requested identity.
+
+</div>
+
+<div data-mb-solution="ct-63-5-answer" data-mb-for="ct-63-5">
+
+**Solution 63.5.** Normality gives $HgH=gH$ and $H\cap gHg^{-1}=H$. Each left coset therefore contributes one block $X_g$, where $h\in H$ acts as $g^{-1}hg$. If $H$ is central, then $g^{-1}hg=h$ and the original action is recovered in every block. For instance, in $G=C_2\times C_3$ take $H$ to be the first factor and let $X=H/1$. Restricting the induced set yields three two-point free orbits, not one. The twist can disappear from the notation without merging the three base cosets.
+
+</div>
+
+## Chapter 64
+
+<div data-mb-solution="ct-64-1-answer" data-mb-for="ct-64-1">
+
+**Solution 64.1.** For $L=1$, three base orbits contribute $|X|=2$ each, for a mark of $8$. For $L=C_2$ take $L=H$ by conjugacy invariance. The fixed base coset $H$ contributes a factor of $|X^H|=0$, making the mark $0$. For $L=C_3$ there is one free base orbit; its stabilizer corresponds to $1$ in $H$, so it contributes $2$. For $L=G$, the mark is $|X^H|=0$. The vector $(8,0,2,0)$ is the sum of the columns for $R+Y$ in (61.5), hence the orbit decomposition is $G/1\amalg G/C_3$. Here $Y$ denotes the orbit basis element in (61.5), not the input to the norm.
+
+</div>
+
+<div data-mb-solution="ct-64-2-answer" data-mb-for="ct-64-2">
+
+**Solution 64.2.** For $H=1$ the base is $G$ itself. Left multiplication by $L$ acts freely, giving $[G:L]$ orbits. The subgroup fixing each value in (64.3) is $1$, so every factor is $n$ and the product is $n^{[G:L]}$. For $G=C_3$, the possible stabilizers are $1$ and $C_3$. The latter gives $n$ fixed singletons. The remaining $n^3-n$ points are grouped into orbits of size three, so there are $(n^3-n)/3$ free orbits.
+
+</div>
+
+<div data-mb-solution="ct-64-3-answer" data-mb-for="ct-64-3">
+
+**Solution 64.3.** From $f\in N_J^G X$ define
+$$
+ F(g)(h)=f(gh)\qquad(g\in G,\ h\in H).
+$$
+The inner condition is $F(g)(hj)=j^{-1}F(g)(h)$ for each $j\in J$, so $F(g)\in N_J^H X$. The outer condition, for $a\in H$, is $F(ga)(h)=F(g)(ah)$, which says precisely $F(ga)=a^{-1}\cdot F(g)$. Conversely, for $F$ satisfying both conditions, set $f(g)=F(g)(1)$. For $j\in J$ one has $f(gj)=F(g)(j)=j^{-1}F(g)(1)=j^{-1}f(g)$. The maps are inverse, using $F(gh)(1)=F(g)(h)$ for the non-immediate composite. The outer $G$-action replaces $g$ with $u^{-1}g$ and does not change the inner $h$, so the bijection is equivariant.
+
+</div>
+
+<div data-mb-solution="ct-64-4-answer" data-mb-for="ct-64-4">
+
+**Solution 64.4.** The group $G$ is abelian, so the twist in (64.4) leaves $Y$ unchanged. The norm of the singleton is $G/G$, and the mixed term is $\operatorname{Ind}_H^G Y=G/1$. It remains to decompose $N_H^G Y$. Its size is $4$. The subgroup $H$ fixes both base cosets but $Y^H=\varnothing$, so the $H$-mark is $0$; the whole-group mark is also $0$. Both $K$ and $D$ are transitive on the two base cosets, and each has intersection $1$ with $H$, giving a mark of $2$ each. In an abelian group the mark of $G/M$ at $L$ is $[G:M]$ when $L\le M$ and $0$ otherwise. Thus $G/K\amalg G/D$ has exactly the five required marks. The whole decomposition is
+$$
+ G/G\amalg G/K\amalg G/D\amalg G/1 .
+$$
+
+</div>
+
+<div data-mb-solution="ct-64-5-answer" data-mb-for="ct-64-5">
+
+**Solution 64.5.** Write the surjection as $\phi:X\to Y$; the induced map sends $f$ to $\phi\circ f$. For a target function, choose one representative $g$ of each coset $gH$ and lift its value at $g$ to some $x_g$. Assign $h^{-1}x_g$ at $gh$ to obtain a function satisfying the constraint, and equivariance of $\phi$ gives the target function exactly. But a fixed point need not lift to a fixed point. Take $G=C_2\times C_2$, with $H$ the first factor and $\phi:H/1\to H/H$ the map to a singleton. Since $(N_H^G X)^G\simeq X^H$, the source has no whole-group fixed points, while the target has one. The induced fixed-point map is therefore not surjective.
+
+</div>
+
+## Chapter 65
+
+<div data-mb-solution="ct-65-1-answer" data-mb-for="ct-65-1">
+
+**Solution 65.1.** The original set is empty and remains empty when its base map is composed with $f$, so $\Sigma_f$ gives the empty $G$-set. There is one empty section over the sole target point, so $\Pi_f$ gives a singleton $G$-set, with trivial action. The adjunctions say the same thing: for every $B\to\{*\}$, the pullback $f^*B$ is empty, and in the empty slice there is exactly one map between any two objects. The left adjoint's result has exactly one map to every $B$, hence is initial; the right adjoint's result has exactly one map from every $B$, hence is terminal.
+
+</div>
+
+<div data-mb-solution="ct-65-2-answer" data-mb-for="ct-65-2">
+
+**Solution 65.2.** The pullback only uses the old base point $0$, giving $X'=\{(s,a),(s,b),(t,a),(t,b)\}$; $c$ is absent from the pullback. At each of $s,t$ the fiber of $\Sigma_{f'}v^*A$ has size $1+2=3$, and the fiber of $\Pi_{f'}v^*A$ has size $1\cdot2=2$. Over the old point $0$ the sum and product fibers already had sizes $3,2$, so the left sides of the base-change isomorphisms give the same sizes. The old point $1$ has one position, namely $c$, with an empty value set, so its sum and product are both zero. This is not an empty index set and does not contribute over $s,t$.
+
+</div>
+
+<div data-mb-solution="ct-65-3-answer" data-mb-for="ct-65-3">
+
+**Solution 65.3.** Both paths from $\{0\}$ to the bottom-right point are the unique map to a singleton, so the square commutes. In a pullback along the identity of the singleton, the top-left set would still have two points; here it has one. For the sum comparison, the left fiber has size $2+3=5$, whereas on the right only the old position $0$ remains, of size $2$. For the product comparison the left size is $2\cdot3=6$, whereas the right side has just one factor of size $2$. Neither side-by-side comparison can be a bijection. The failure is in the missing position over the base, not inside the old fibers.
+
+</div>
+
+<div data-mb-solution="ct-65-4-answer" data-mb-for="ct-65-4">
+
+**Solution 65.4.** A section is a pair $(\zeta_0,\zeta_1)$, where $\zeta_i\in\{0,1\}$ records its second coordinate at position $i$. All four pairs occur. The nontrivial group element swaps the positions and the second coordinates, hence acts by
+$$
+ (\zeta_0,\zeta_1)\longmapsto(1-\zeta_1,1-\zeta_0).
+$$
+The fixed pairs are $(0,1)$ and $(1,0)$; the pairs $(0,0)$ and $(1,1)$ are exchanged. No second coordinate is individually fixed by the swap, but its transformed value can be exactly the value at the other position. A fixed section is equivariant, not pointwise fixed with the positions held unchanged.
+
+</div>
+
+<div data-mb-solution="ct-65-5-answer" data-mb-for="ct-65-5">
+
+**Solution 65.5.** Fix $z\in Z$. The left product chooses $(a_x)_{g(f(x))=z}$ with $a_x\in A_x$. The right chooses for each $y\in g^{-1}(z)$ a family at that $y$, namely $(a_x)_{x\in f^{-1}(y)}$. Group the first family by $f(x)=y$, or flatten the right-hand groups; these operations are inverse. An empty intermediate fiber has one empty family, imposing no extra condition; if the outer index set is empty, both sides likewise have one empty family. The action transports $x,y,z,a_x$ together, so grouping is equivariant. In the sum case a tagged element is $(y,x,a_x)$ with $y=f(x)$; forgetting the redundant $y$ is a bijection.
+
+</div>
+
+## Chapter 66
+
+<div data-mb-solution="ct-66-1-answer" data-mb-for="ct-66-1">
+
+**Solution 66.1.** Number the tags $0,1$ at each position. The four sections are $(0,0),(0,1),(1,0),(1,1)$, and their product sizes are, respectively,
+$$
+ 2\cdot5=10,\quad 2\cdot7=14,\quad 3\cdot5=15,\quad 3\cdot7=21.
+$$
+The right-hand side is their disjoint union, of size $60$. The left-hand side first collects each position's choices and then chooses independently at the two positions, so its size is $(2+3)(5+7)=60$. The cardinality equality alone does not specify which section carries each of the four numbers.
+
+</div>
+
+<div data-mb-solution="ct-66-2-answer" data-mb-for="ct-66-2">
+
+**Solution 66.2.** When $X_y=\varnothing$, the left product has one empty choice. On the right there is one empty section and its evaluation pullback has no positions, so the inner product has one empty choice as well. If $X_y$ has one position whose tag set is empty, the left has an empty sum as a factor and is empty. On the right there is no section, hence the outer sum is empty. If tags exist but $Z_a=\varnothing$, precisely those sections choosing such an $a$ at some position have an empty factor and contribute nothing. All other sections still use their own factors; one empty candidate does not remove every section.
+
+</div>
+
+<div data-mb-solution="ct-66-3-answer" data-mb-for="ct-66-3">
+
+**Solution 66.3.** Choosing $S$ at all positions gives $2^3=8$ functions. The two constant functions are fixed by $C_3$; the other six form two free orbits. Choosing $T$ at all positions gives one fixed function. The part choosing $T$ once gives $2^2\cdot1=4$ free orbits, and the part choosing $T$ twice gives $2\cdot1^2=2$ free orbits. No mixed part has fixed points. The total is therefore three fixed points and eight free three-element orbits, of size $3+8\cdot3=27=(2+1)^3$. A free orbit stands for more than one choice.
+
+</div>
+
+<div data-mb-solution="ct-66-4-answer" data-mb-for="ct-66-4">
+
+**Solution 66.4.** When $y$ is fixed, $G$ acts on $X_y$. By (65.2), a section being fixed is equivalent to $\forall u\in G,\forall x\in X_y,\ s(ux)=u\,s(x)$, precisely equivariance. In the two-position example the action on the second coordinate $S$ is trivial. An equivariant section must take the same $S$ value at both positions, and every common value works, so the fixed-point count is $|S|$. But $X_y^G$ is empty, so multiplying only over fixed positions would give the empty product $1$. This loses the simultaneous choices at nonfixed positions that the group action forces to agree.
+
+</div>
+
+<div data-mb-solution="ct-66-5-answer" data-mb-for="ct-66-5">
+
+**Solution 66.5.** First choose $j\in J$. Then choose a value of $P(T)$ for each $x\in F_j$. This value has tag $i=\sigma(x)\in I$ and a function $E_{\sigma(x)}\to T$. The new shape and its position set are
+$$
+ b=(j,\sigma),\quad \sigma:F_j\to I,\qquad
+ R_b=\coprod_{x\in F_j}E_{\sigma(x)}.
+$$
+The family of maps is the same as one function $R_b\to T$: assemble values on the tagged blocks and recover each old map by restriction to its block. This yields $\coprod_b T^{R_b}$, naturally for maps on $T$. The position $x$ is a tag; even if two positions have the same $i$, their copies of $E_i$ must not be merged.
+
+</div>
+
+## Chapter 67
+
+<div data-mb-solution="ct-67-1-answer" data-mb-for="ct-67-1">
+
+**Solution 67.1.** Write $a_+=\max\{a,0\}$. Since $(a+b)_+\le a_++b_+$, we have $(z-x)_+\le(y-x)_++(z-y)_+$, the required triangle inequality. The diagonal is zero. Translation leaves differences unchanged, since $(y+c)-(x+c)=y-x$, and is therefore isometric and nonexpansive. Reflection at $x=1,y=0$ changes $d(1,0)=0$ into $d(-1,0)=1$, which violates nonexpansiveness. Its behavior for the usual symmetric metric does not carry over to this metric charging only rightward travel.
+
+</div>
+
+<div data-mb-solution="ct-67-2-answer" data-mb-for="ct-67-2">
+
+**Solution 67.2.** A module from the singleton needs only the target propagation condition. Taking $y=0,y'=1$ gives $v\le u+1$, and taking $y=1,y'=0$ gives $u\le v+3$. The diagonal gives no further conditions. For the reverse module write $u=\Psi(0,*)$ and $v=\Psi(1,*)$. Only source propagation remains. With the target fixed at the singleton, starting with the trip from $0$ to $1$ gives $u\le1+v$, while the trip from $1$ to $0$ gives $v\le3+u$. Keeping the inequalities additive makes them valid even for infinite costs, without subtracting infinities.
+
+</div>
+
+<div data-mb-solution="ct-67-3-answer" data-mb-for="ct-67-3">
+
+**Solution 67.3.** Use rows as sources, columns as targets, and take the first cost from $P$ and the second from $Q$. This gives
+$$
+ Q\circ P=\begin{pmatrix}
+ \min(2+4,5+1)&\min(2+0,5+3)\\
+ \min(\infty+4,1+1)&\min(\infty+0,1+3)
+ \end{pmatrix}
+ =\begin{pmatrix}6&2\\2&4\end{pmatrix}.
+$$
+For the upper left entry the first intermediate point costs $2+4$, and the second costs $5+1$. Both routes cost $6$. The tie gives two optimal witnesses, not a larger composite cost formed by adding their costs.
+
+</div>
+
+<div data-mb-solution="ct-67-4-answer" data-mb-for="ct-67-4">
+
+**Solution 67.4.** If $\varphi(x)=\psi(x)=0$, target propagation gives $\varphi(y)\le\varphi(x)+d_X(x,y)=d_X(x,y)$, and the counit gives $d_X(x,y)\le\psi(x)+\varphi(y)=\varphi(y)$. Thus they are equal. For the right weight, source propagation and the counit give $\psi(y)\le d_X(y,x)+\psi(x)=d_X(y,x)\le\psi(y)+\varphi(x)=\psi(y)$, again giving equality. If $x'$ also has both costs zero, insert it into both formulas to obtain $d_X(x,x')=d_X(x',x)=0$. Without a separation condition, they need not literally be the same point.
+
+</div>
+
+<div data-mb-solution="ct-67-5-answer" data-mb-for="ct-67-5">
+
+**Solution 67.5.** Fix $x,z$. For every intermediate $y$, nonexpansiveness of $g$ and the triangle inequality in $Z$ give
+$$
+ d_Y(fx,y)+d_Z(gy,z)
+ \ge d_Z(gfx,gy)+d_Z(gy,z)
+ \ge d_Z(gfx,z).
+$$
+At $y=fx$ the first cost is zero, so the lower bound is attained. The infimum over intermediate points is therefore $(gf)_*(x,z)$. The lower bound moves the first leg from $Y$ to $Z$ for comparison, requiring $g$ to be nonexpansive on it. Nonexpansiveness of $f$ already ensures that $f_*$ is a module.
+
+</div>
+
+## Chapter 68
+
+<div data-mb-solution="ct-68-1-answer" data-mb-for="ct-68-1">
+
+**Solution 68.1.** Choose rational numbers $q_n\to\sqrt2$. This is a Cauchy sequence in the usual metric, and for each fixed rational $q$, $\lim_n|q_n-q|=|\sqrt2-q|$. Theorem 68.1 therefore gives an adjoint pair. If a rational point $x$ represented it, setting $q=x$ would give $\varphi(x)=d(x,x)=0$. But $|x-\sqrt2|>0$ because $\sqrt2$ is irrational. Thus no original point represents the pair.
+
+</div>
+
+<div data-mb-solution="ct-68-2-answer" data-mb-for="ct-68-2">
+
+**Solution 68.2.** The triangle inequality gives
+$$
+ \varphi(y)=d(x_0,y)+c\le d(x_0,x)+c+d(x,y)=\varphi(x)+d(x,y),
+$$
+so this is a module from the singleton. But for any proposed right weight $\psi$, nonnegativity $\psi(x)\ge0$ gives $\varphi(x)+\psi(x)\ge c$. The infimum of round-trip costs is at least $c>0$, contradicting the unit in (68.1). Nonexpansiveness controls variations of cost with the destination; it does not supply old points where round-trip costs tend to zero.
+
+</div>
+
+<div data-mb-solution="ct-68-3-answer" data-mb-for="ct-68-3">
+
+**Solution 68.3.** Equation (68.4) gives $\delta(\varphi,\iota(x_n))=\varphi(x_n)\to0$ and $\delta(\chi,\iota(y_n))=\chi(y_n)\to0$. Using the isometry $\iota$ and the reverse triangle inequality,
+$$
+ \bigl|\delta(\varphi,\chi)-d(x_n,y_n)\bigr|
+ \le \delta(\varphi,\iota(x_n))+\delta(\chi,\iota(y_n))\longrightarrow0 .
+$$
+This proves the limit formula. Equivalent Cauchy sequences satisfy $d(x_n,y_n)\to0$, so their weights have zero $\delta$-distance and are the same function. Conversely, equal weights make the paired distances tend to zero by the same bound.
+
+</div>
+
+<div data-mb-solution="ct-68-4-answer" data-mb-for="ct-68-4">
+
+**Solution 68.4.** Given $\varphi$ and $\varepsilon>0$, first take $x\in X$ with $\delta(\varphi,\iota(x))<\varepsilon/2$. Then, by density of $D$, take $a\in D$ with $d(x,a)<\varepsilon/2$. Because $\iota$ is isometric,
+$$
+ \delta(\varphi,\iota(a))\le\delta(\varphi,\iota(x))+d(x,a)<\varepsilon.
+$$
+Thus $\iota[D]$ meets every positive-radius neighborhood of any weight, and remains countable. The two approximation errors add; the first approximating point $x$ need not already belong to $D$.
+
+</div>
+
+<div data-mb-solution="ct-68-5-answer" data-mb-for="ct-68-5">
+
+**Solution 68.5.** Use the unit to choose $x_n$ with $\varphi(x_n)+\psi(x_n)<2^{-n}$. In both directions the counit bounds $d(x_n,x_m)$ and $d(x_m,x_n)$ by $2^{-n}+2^{-m}$. Thus $(x_n)_n$ is $d_s$-Cauchy and has a $d_s$-limit $x$. The triangle inequality gives $|d(x_n,y)-d(x,y)|\le d_s(x_n,x)$ and likewise $|d(y,x_n)-d(y,x)|\le d_s(x_n,x)$. Propagation and the counit give
+$$
+ \varphi(y)-\varphi(x_n)\le d(x_n,y)\le\psi(x_n)+\varphi(y),
+ \qquad
+ \psi(y)-\psi(x_n)\le d(y,x_n)\le\varphi(x_n)+\psi(y).
+$$
+Taking limits separately yields $\varphi(y)=d(x,y)$ and $\psi(y)=d(y,x)$. The two readings are in opposite travel directions, so no equality of the costs was assumed.
+
+</div>
+
+## Chapter 69
+
+<div data-mb-solution="ct-69-1-answer" data-mb-for="ct-69-1">
+
+**Solution 69.1.** From $\psi=(b-v,a-u)$ we get $\psi=(1/2,1)$. For a fixed old point $z$, (69.5) gives $\phi(z)$ for the outward trip from that point and $\psi(z)$ for the return, hence
+$$
+ D(\iota(0),P)=2,\quad D(P,\iota(0))=1/2,\qquad
+ D(\iota(1),P)=1/2,\quad D(P,\iota(1))=1 .
+$$
+The two equal halves are in different tables and come from different old points. Neither old point has equal outward and return cost here.
+
+</div>
+
+<div data-mb-solution="ct-69-2-answer" data-mb-for="ct-69-2">
+
+**Solution 69.2.** The nonzero old costs give feasibility by $2+1\ge3$ and $2+2\ge1$, and the diagonal inequalities hold. Updating $\phi$ gives $B(2,1)=(2,0)$, and then updating $\psi$ gives $A(2,0)=(1,1)$; the pair satisfies the rectangle conjugacy formula. In reverse order, update $\psi$ by $A(2,2)=(0,1)$ and then $\phi$ by $B(0,1)=(2,1)$; this too satisfies the formula. The outputs have $\phi=(2,0)$ and $\phi=(2,1)$, respectively. They are different, but their other tables also differ, so minimality is not contradicted.
+
+</div>
+
+<div data-mb-solution="ct-69-3-answer" data-mb-for="ct-69-3">
+
+**Solution 69.3.** From the inbound tables, $P\to Q$ gives $\max\{0,2,-1/2\}=2$ and $Q\to P$ gives $\max\{0,-2,1/2\}=1/2$. The outbound tables are $\psi_P=(1/4,3)$ and $\psi_Q=(3/4,1)$. For travel from $P$ to $Q$ use $\psi_P-\psi_Q=(-1/2,2)$, with largest positive part $2$. For $Q$ to $P$ use $\psi_Q-\psi_P=(1/2,-2)$, with largest positive part $1/2$. Keeping the same subtraction order on the outbound table would exchange the answers.
+
+</div>
+
+<div data-mb-solution="ct-69-4-answer" data-mb-for="ct-69-4">
+
+**Solution 69.4.** For fixed destination $y$ and any origin $x$, $(d(x,y)-\phi(x))_+\le M$ since $d(x,y)\le M$ and $\phi(x)\ge0$. Thus $\psi(y)=(A\phi)(y)\in[0,M]$. Fixing origin $x$ and varying the destination, use $\psi(y)\ge0$ in the same way to obtain $\phi(x)=(B\psi)(x)\in[0,M]$. A singleton has $M=0$, so both tables must be zero tables. These tables satisfy conjugacy, giving exactly one tight pair.
+
+</div>
+
+<div data-mb-solution="ct-69-5-answer" data-mb-for="ct-69-5">
+
+**Solution 69.5.** If the minimum is zero, finiteness and nonemptiness give a minimizer $z$, and nonnegativity gives $\phi(z)=\psi(z)=0$. Fix destination $z$ in (69.1) to get $d(x,z)\le\phi(x)$; the inbound triangle bound from $B$ gives $\phi(x)\le d(x,z)+\phi(z)=d(x,z)$. Fix origin $z$ to get $d(z,y)\le\psi(y)$; applying the triangle inequality entry by entry in $A$ gives $\psi(y)\le\psi(z)+d(z,y)=d(z,y)$. This identifies the tables of $\iota(z)$. Conversely, at old point $z$ their sum is $d(z,z)+d(z,z)=0$. The proof never exchanges the origin and destination of a trip.
+
+</div>
+
+## Chapter 70
+
+<div data-mb-solution="ct-70-1-answer" data-mb-for="ct-70-1">
+
+**Solution 70.1.** By (69.6) the old points are $(0,1)$ and $(3,0)$. The costs from $0$ to the candidate and back to $0$ are $u$ and $1-v$; those from $1$ and back to $1$ are $v$ and $3-u$, because $0\le u\le3$ and $0\le v\le1$. Thus the constraints are
+$$
+ u\le1,\quad 1-v\le1/2,\quad v\le1/2,\quad 3-u\le2 .
+$$
+Their unique solution is $\phi=(1,1/2)$. It lies in the rectangle, so the corresponding tight pair exists. Every direction uses its full budget, and neither old point can stand in for the new one.
+
+</div>
+
+<div data-mb-solution="ct-70-2-answer" data-mb-for="ct-70-2">
+
+**Solution 70.2.** The wrong bound for $0\to1$ is $\beta_0+\alpha_1=2+1=3$, and that for $1\to0$ is $\beta_1+\alpha_0=1/2+1/2=1$. The diagonal bounds hold as well, so the wrong test passes. The correct bound for $0\to1$ is $\alpha_0+\beta_1=1/2+1/2=1<3$. A solution $Q$ would give this bound by $D(P_0,P_1)\le D(P_0,Q)+D(Q,P_1)$, so no solution exists. Budget order comes from the route, not from a choice of table layout.
+
+</div>
+
+<div data-mb-solution="ct-70-3-answer" data-mb-for="ct-70-3">
+
+**Solution 70.3.** By (69.5) the first family gives $\phi_Q\le\phi_P$, and the second gives $\psi_Q\le\psi_P$. Since $Q$ is feasible and $P$ minimal, $P=Q$. With only the first family, in the rectangle for $a=3,b=1$ choose $\phi_P=(2,1/2)$ and $\phi_Q=(1,1/2)$. We have $\phi_Q\le\phi_P$, but conjugacy gives $\psi_P=(1/2,1)$ and $\psi_Q=(1/2,2)$. Thus the second family fails at old point $1$, and the pairs differ.
+
+</div>
+
+<div data-mb-solution="ct-70-4-answer" data-mb-for="ct-70-4">
+
+**Solution 70.4.** Call the new point $w$. If an extension sends $w$ to $0$, its fixing old point $1$ makes the original cost $1/2$ of $1\to w$ become $d(1,0)=1$, violating nonexpansiveness. If it sends $w$ to $1$, its fixing old point $0$ makes the original cost $1$ of $0\to w$ become $d(0,1)=3$, again violating nonexpansiveness. The codomain has only those two points. Equation (69.5) makes the old cost table genuinely isometric in the three-point subspace; the example does not alter the costs on $X$.
+
+</div>
+
+<div data-mb-solution="ct-70-5-answer" data-mb-for="ct-70-5">
+
+**Solution 70.5.** Call the spaces $Y,Z$ and identify their respective copies of $X$ using the given embeddings. Injectivity of $Z$ extends the identity on $X$ to a nonexpansive $F:Y\to Z$, and injectivity of $Y$ similarly gives $G:Z\to Y$. Both $GF$ and $FG$ fix $X$ nonexpansively and hence are identities. So $F$ is a bijection, and on any ordered pair nonexpansiveness of $F$ bounds the distance from above while nonexpansiveness of $G$ gives the reverse inequality. Thus it is isometric. For another such map $F'$, rigidity makes $GF'$ an identity, and composing on the left with $F$ gives $F'=F$.
+
+</div>
+
+## Chapter 71
+
+<div data-mb-solution="ct-71-1-answer" data-mb-for="ct-71-1">
+
+**Solution 71.1.** The table reads $(y_1,y_2)=(x_3x_1,x_2)$. The first position of $y_2y_1y_1$ reads entry two, $x_2$, and each of the remaining positions reads entry one, $x_3x_1$. This yields $x_2x_3x_1x_3x_1$. Three is the number of input variables shared by the entries of the first table; two is its number of outputs. The outer word has three positions but is written on two variables, so it takes those two outputs. The theory arrow $3\to2$ is the Kleisli description $2\to T3$, with no count of the nodes of the outer word conflated with its input list.
+
+</div>
+
+<div data-mb-solution="ct-71-2-answer" data-mb-for="ct-71-2">
+
+**Solution 71.2.** The unit sends $x$ to $\{x\}$, whose join is still $x$. Multiplication of the finite-powerset monad flattens a finite set of finite sets $\mathcal S$ to $\bigcup\mathcal S$. Flattening then joining gives $\bigvee(\bigcup\mathcal S)$; joining internally and then externally gives $\bigvee_{S\in\mathcal S}\bigvee S$. Both are the least upper bound of the same elements. Empty inner or outer joins are bottom, with no exception. If several input slots repeat an element, only one occurrence survives in the finite subset; even if duplicates are written out, idempotence leaves the least upper bound unchanged.
+
+</div>
+
+<div data-mb-solution="ct-71-3-answer" data-mb-for="ct-71-3">
+
+**Solution 71.3.** Let $y:1\to X$ have sole entry $b$ and let $f:2\to1$ send both slots to that one slot. The original input list is $yf$, and reading $x_1x_2$ writes $b$ followed by $b$. Reindexing by $T(f)$ replaces the two original variable names by the same new variable, giving the unary word $zz$, not $z$. Reading $zz$ at $y$ still gives two copies of $b$ multiplied in order, so (71.3) holds. In a word it is positions that are repeated; one variable name in the input list does not merge the two positions.
+
+</div>
+
+<div data-mb-solution="ct-71-4-answer" data-mb-for="ct-71-4">
+
+**Solution 71.4.** Each finite inclusion $A\subseteq X$ induces $\mathcal P(A)\to\mathcal P(X)$, compatibly, giving the comparison. Any resulting subset is contained in a finite $A$ and is finite; conversely any finite subset appears on its own stage. If two representatives give the same subset, they agree already on the union of their stages, so the comparison is injective too. Its image is $\mathcal P_f(X)$ and contains no infinite subset, in particular not the infinite set $X$ itself. With $\mathcal P_f$ the target already consists of exactly those subsets, so the comparison is a bijection. This proves the comparison for this particular finite-subset diagram; finitarity generally concerns all filtered diagrams.
+
+</div>
+
+<div data-mb-solution="ct-71-5-answer" data-mb-for="ct-71-5">
+
+**Solution 71.5.** Use the comparison maps to identify the model values at $n$ with $X^n,Y^n$. Naturality at projection $i$ requires that the $i$-th output coordinate be obtained by applying $h$ to the corresponding input; the product property makes the entire component $h^n$, uniquely at the empty product as well. Naturality at any term arrow $t:n\to1$ then requires $h\circ t_X=t_Y\circ h^n$. If a term value violates this equality, that naturality square fails. Even though projections determine all the other components, none of them can be changed to repair this square.
+
+</div>
+
+## Chapter 72
+
+<div data-mb-solution="ct-72-1-answer" data-mb-for="ct-72-1">
+
+**Solution 72.1.** Take $f:2\to1$ sending both slots to the unique slot and $z:1\to X$ with value $x$. Then $zf=(x,x)$, and (72.1) gives $[u,(x,x)]=[u^f,z]$. The term on the right fills both original slots with the one variable. If we use $(x,y)$ with $x\ne y$, it cannot result from repeating the one input by this reindexing. For instance, if $u$ is the second projection, the records give generators $x$ and $y$, distinct in the projection-only theory. The quotient lets the variable list and term change together; it does not allow changing only a value in the input list.
+
+</div>
+
+<div data-mb-solution="ct-72-2-answer" data-mb-for="ct-72-2">
+
+**Solution 72.2.** A term is either a projection to an input or the designated constant. A projection record is some $x\in X$, while for the constant we can forget the whole input list, obtaining the single constant record $\ast$. No axiom identifies the constant with a generator or two distinct generators; their values are distinct in the model with carrier $X\sqcup\{\ast\}$ and designated $\ast$. Thus $S(X)\cong X\sqcup\{\ast\}$ with the left inclusion as unit. In $S(S(X))$ there are inner and outer copies of the constant, both sent to the same $\ast$ by multiplication, while the original generators are kept. For $X=\varnothing$, only the constant on the empty list remains, giving a one-point model.
+
+</div>
+
+<div data-mb-solution="ct-72-3-answer" data-mb-for="ct-72-3">
+
+**Solution 72.3.** Write $u$ as a list of variable slots in order and use $x$ to replace them by elements of $X$. Reindexing slot labels and reindexing the list produce the same word, so this respects (72.1). Any finite word is obtained using its own list of letters, giving surjectivity. If two records read the same word, place their two input images in a finite injective common list $z$. Equal letters at each position then lie in the same slot of $z$, so the reindexed formal words agree position by position, and the quotient criterion gives injectivity. On a common support, monoid multiplication in (72.2) concatenates the two slot lists, and hence concatenates the words on $X$.
+
+</div>
+
+<div data-mb-solution="ct-72-4-answer" data-mb-for="ct-72-4">
+
+**Solution 72.4.** An input list $x:n\to\varnothing$ exists only for $n=0$, and then only the empty list exists. The common support in the equality criterion is also $0$ with only the identity reindexing, so no two different nullary terms are identified. This gives $S_{\mathcal L}(\varnothing)\cong\mathcal L(0,1)$. For $\mathcal L=\mathbf{FinSet}^{\mathrm{op}}$, each single-output term is a projection that selects one slot. Its record reads the generator in that slot, and (72.1) turns it into the corresponding one-slot unit record. Distinct generators still occupy distinct slots on any injective common support, so do not agree. Thus $S_{\mathcal L}(X)\cong X$, including the empty set.
+
+</div>
+
+<div data-mb-solution="ct-72-5-answer" data-mb-for="ct-72-5">
+
+**Solution 72.5.** On the same list $\operatorname{id}_n$, represent each input as $[t_i,\operatorname{id}_n]$. Monad multiplication first makes the product arrow $\langle t_0,\ldots,t_{m-1}\rangle:n\to m$, then (72.2) gives $[u\circ\langle t_0,\ldots,t_{m-1}\rangle,\operatorname{id}_n]$. Under $S_{\mathcal L}(n)\cong\mathcal L(n,1)$ this is exactly composition of the outer term with the input table in the original theory. Applying the same formula to every output recovers the entire arrow. The comparison is therefore not just a bijection of terms: it preserves the operation of composing them in their specified slots.
+
+</div>
+
+## Chapter 73
+
+<div data-mb-solution="ct-73-1-answer" data-mb-for="ct-73-1">
+
+**73.1** The two pullbacks identify with $\{0,2\}\to A$ and $\{1\}\to B$, sending each entire set to the sole point of its side. The counit on $\{0,2\}\sqcup\{1\}$ forgets the supplementary tag, sending the three elements back to $0,2,1$. Its inverse sends the elements of $\{0,2\}$ to the left and $1$ to the right. If the original map has empty inverse image on the right, the second datum is simply $\varnothing\to B$. This does not remove the base set $B$; it means that no point lies over $B$. The entire domain lies on the left, and the counit is still bijective.
+
+</div>
+
+<div data-mb-solution="ct-73-2-answer" data-mb-for="ct-73-2">
+
+**73.2** The inverse images $Z_A,Z_B$ are clopen. An open set in the disjoint sum consists of relatively open subsets $U_A\subseteq Z_A$ and $U_B\subseteq Z_B$. Because both pieces are open in $Z$, these relatively open subsets are open in $Z$ as well, so the counit's image $U_A\cup U_B$ is open. This is continuity of the inverse. Partition $\mathbb R$ into its infinitely many closed singletons. Their disjoint sum is discrete $\mathbb R$, and the canonical bijection to the usual $\mathbb R$ does not have continuous inverse because singletons are not open in the usual topology. Disjointness and closedness do not substitute for open pieces.
+
+</div>
+
+<div data-mb-solution="ct-73-3-answer" data-mb-for="ct-73-3">
+
+**73.3** In a thin category there is at most one arrow between a given pair of objects. Since $A\vee A=A$, both coproduct injections are $\mathrm{id}_A$, and their pullback is $A\wedge A=A$, not $0$. So the disjointness condition in Theorem 73.2 fails. On the other hand, lattice distributivity gives $(W\wedge A)\vee(W\wedge B)=W\wedge(A\vee B)$, the product distributivity law for binary coproducts. The empty coproduct also works because $W\wedge0=0$. Thus distributivity does not imply splitting of coproduct slices; every nontrivial distributive lattice is a counterexample.
+
+</div>
+
+<div data-mb-solution="ct-73-4-answer" data-mb-for="ct-73-4">
+
+**73.4** An underlying monomorphism is a slice monomorphism, since parallel arrows in the slice are among the parallel arrows in the base. Conversely, suppose the slice arrow $f:U\to V$ is monic and underlying arrows $h_1,h_2:K\to U$ satisfy $fh_1=fh_2$. Make the structure arrow of $K$ the common composite via $V$. The two arrows are now slice arrows, so $h_1=h_2$. Regard $(m,n)$ as a morphism from $(m,n)$ to $(\mathrm{id}_A,\mathrm{id}_B)$. It is componentwise monic in the product. The slice equivalence $\Sigma_{A,B}$ preserves monomorphisms, and the underlying arrow of this image, under the canonical identification of sums, is $m+n$.
+
+</div>
+
+<div data-mb-solution="ct-73-5-answer" data-mb-for="ct-73-5">
+
+**73.5** The initial object is $0\to T$, with its unique underlying arrow. A slice arrow into it is an isomorphism on the base by strictness, and commutation gives its slice inverse. For objects $X\to T$ and $Y\to T$, the coproduct uses the underlying $X+Y$ with the two structure maps assembled into a map to $T$. Pullbacks also form first in $\mathcal C$, with the common composite defining their map to $T$. Thus the injections are monic and disjoint by the base properties. For a slice arrow $Z\to X+Y$, the underlying sum of its two pullbacks is canonically isomorphic to the source by extensivity. The arrow is over $T$, so its inverse is over $T$ as well. All three criterion conditions hold.
+
+</div>
+
+## Chapter 74
+
+<div data-mb-solution="ct-74-1-answer" data-mb-for="ct-74-1">
+
+**74.1** The complement is $B_*=\{2\}$, so $D$ has two points denoted $k(2),j(c)$. We have $k(0)=k(1)=j(c)$, while $k(2)$ is on the left. Thus $k$ is not injective; $j$ remains the right coproduct injection. The pullback condition is $k(b)=j(c)$, so $B\times_D C=\{(0,c),(1,c)\}$. Its two points are obtained bijectively from $A$ by $a\mapsto(a,c)$. The pushout identifies the two old points, but pulling back retains them as two distinct witnesses through the left-hand domain $B$.
+
+</div>
+
+<div data-mb-solution="ct-74-2-answer" data-mb-for="ct-74-2">
+
+**74.2** Each point of $A$ lands on the right, and can match each of $x,y$, so $|A_E|=4$. The old points $0,1$ of $B$ also each match $x,y$, whereas the new point $2$ matches only $z$, giving $|B_E|=5$. The unique point of $C$ matches only the right-hand $x,y$, so $|C_E|=2$. The image of $i_E$ consists of the first four old-point pairs, hence $B_E\setminus i_E(A_E)=\{(2,z)\}$. The tagged sum of this one complement point and the two in the right pullback canonically recovers the three points of $E$, checking the base-change result directly.
+
+</div>
+
+<div data-mb-solution="ct-74-3-answer" data-mb-for="ct-74-3">
+
+**74.3** The object $Z=X_*\sqcup Y$ has fibre of size $1$ at $k(2)$ and size $2$ at $j(c)$. Pulling back to $0$ and $1$ gives a copy of $Y_c$ at both, because $k(0)=k(1)=j(c)$. To identify these copies with the given $X_0$ and $X_1$, use $\theta_0^{-1}$, the identity, for the first and $\theta_1^{-1}$, the swap, for the second. This recovers the original compatibility datum. The two source tables need not have the same labelling order. What matters is retaining the particular identification used at each $a$.
+
+</div>
+
+<div data-mb-solution="ct-74-4-answer" data-mb-for="ct-74-4">
+
+**74.4** If $f$ is not injective, choose $a\ne a'$ with $f(a)=f(a')$. Injectivity of $i$ gives $i(a)\ne i(a')$ but $k(i(a))=k(i(a'))$. If $f$ is injective, the old points $i(A)$ map by $jf$ injectively to the right, and the new points $B_*$ map injectively to the left by the coproduct injection. The sides are disjoint, so $k$ is injective. Regardless of injectivity of $f$, the intersection is $j(f(A))$. When $f$ is injective, $a\mapsto j(f(a))$ is a bijection from $A$ onto that intersection.
+
+</div>
+
+<div data-mb-solution="ct-74-5-answer" data-mb-for="ct-74-5">
+
+**74.5** If the data comes by pullback from $W\to D$, both sides are the fibre of $W$ over the unique base point, so the canonical identifications at both values of $a$ agree. An isomorphism of data uses fixed fibre isomorphisms for $X,Y$, the same for both values of $a$, so agreement is invariant under that change. Conversely, if both identifications equal $\theta:X\to Y$, take $W=X$ over the singleton. Identify its left pullback with $X$ by the identity and the right with $Y$ by $\theta$. The identity on the common pullback then becomes $\theta$ at both values of $a$, giving an isomorphism with the data obtained by pulling back $W$.
+
+</div>
+
+## Chapter 75
+
+<div data-mb-solution="ct-75-1-answer" data-mb-for="ct-75-1">
+
+**75.1** Fix the object $a$. The representable acts on an arrow $f:a\to i$ by postcomposition; in particular, it sends $\mathrm{id}_a$ to $f$. The set colimit identifies representatives with their images under diagram arrows, so its quotient identifies the identity at stage $a$ with the representative $f$ at stage $i$. Every representative arises this way, and the identity exists, giving exactly one class. It is the quotient relation that is symmetric, not the arrow $f$ that needs an inverse. Empty values at some other stages do not affect this argument.
+
+</div>
+
+<div data-mb-solution="ct-75-2-answer" data-mb-for="ct-75-2">
+
+**75.2** Name the two objects $a,b$. The stagewise product is again a singleton at each stage, and discreteness prevents between-stage identifications, so the left side is labelled by $\{a,b\}$. The comparison sends representatives from a common stage only to $(a,a)$ or $(b,b)$. On the right the choices are independent, so $(a,b)$ and $(b,a)$ appear too. For the pair $(a,b)$, an object of $(a,b)/\Delta$ would require a common target for both objects. This category has only identity arrows, so there is none. The defect is thus a missing mixed pair, not a mistaken identification between images from two sources.
+
+</div>
+
+<div data-mb-solution="ct-75-3-answer" data-mb-for="ct-75-3">
+
+**75.3** Fix $a,b\in P$. Objects of $(a,b)/\Delta$ are just upper bounds for the pair, and its arrows are the inherited order, because a poset category has at most one arrow between each pair. If the category is sifted, this comma category is nonempty, so every pair has an upper bound. Conversely, suppose every pair has an upper bound. This gives an initial choice; then choose a common upper bound $m$ for any two prior choices $k,l$. The point $m$ is still an upper bound for the original pair, so $k\to m\leftarrow l$ connects them inside the comma category. The nonempty hypothesis and the diagonal criterion now give siftedness.
+
+</div>
+
+<div data-mb-solution="ct-75-4-answer" data-mb-for="ct-75-4">
+
+**75.4** A nonempty word of generating arrows starting at $1$ first uses $s$. If a $d_i$ comes next, delete the two steps via $d_is=\mathrm{id}_1$. Repetition leaves only $\mathrm{id}_1$ or $s$. To check that neither equalizes the pair, realize the diagram in sets by $B=\{0,1\}$, $A=\{0,1,c\}$, with $s$ the inclusion and $d_i$ fixing $B$ and sending $c$ to $i$. This satisfies the section relations, but $d_0$ and $d_1$ differ at $c$, and still differ after postcomposition with $s$. Consequently neither equality holds in the presented category, and no subsequent arrow fulfills the filtered condition.
+
+</div>
+
+<div data-mb-solution="ct-75-5-answer" data-mb-for="ct-75-5">
+
+**75.5** The product source is a singleton. The first pair still chooses $0,1$ and the second chooses $1,0$, so the only generating identification is $(0,1)\sim(1,0)$. There are exactly three classes: $\{(0,1),(1,0)\}$, $\{(0,0)\}$ and $\{(1,1)\}$. The other two points occur in no generating relation, so even the transitive closure cannot join them. By contrast, in each separate coequalizer its two points are identified, and the product of the two singletons has one element. Reversing the second pair changes the diagonal merged, not the lack of independent changes of coordinates.
+
+</div>
+
+## Chapter 76
+
+<div data-mb-solution="ct-76-1-answer" data-mb-for="ct-76-1">
+
+**76.1** In the constant simplicial set $S$, the two faces of every edge are the same element of $S$. No generating relation identifies distinct vertices, so the colimit is $S$. In $\Delta[n]$, the vertices are $0,\ldots,n$. Given any two distinct vertices, put them in their given order $i<j$ and choose the monotone map $[1]\to[n]$ sending $0$ to $i$ and $1$ to $j$. This map is the desired one-dimensional simplex of the representable. All the vertices therefore give one class; for $n=0$, there is still exactly one class without needing any extra edge.
+
+</div>
+
+<div data-mb-solution="ct-76-2-answer" data-mb-for="ct-76-2">
+
+**76.2** The empty order $[-1]$ has a unique map to every order and is initial in augmented $\Delta$, hence terminal in its opposite. For the colimit, each value maps to the added value $X_{-1}$ by its unique structural arrow, so every cocone is determined uniquely by its map from that added value. Thus $X_{-1}$ computes the colimit. For example, take the constant two-element simplicial set in nonnegative degrees and augment it by a singleton at $[-1]$ using the unique functions. The unaugmented diagram has two components but the augmented one has a single colimit point.
+
+</div>
+
+<div data-mb-solution="ct-76-3-answer" data-mb-for="ct-76-3">
+
+**76.3** For a first-coordinate edge $e$, fix a vertex $y$ of the second factor and use the product edge $(e,s_0(y))$, whose two endpoints in the second slot are equal. Thus each unoriented step in the first factor lifts with $y$ fixed, including a backward step. Then fix the first-coordinate endpoint $x'$ already reached, and use $(s_0(x'),f)$ to lift a second-coordinate step $f$. Lifting and concatenating the two finite zigzags connects product vertices when respective coordinates lie in the same components. Conversely, projecting each product edge to its slots yields valid connections in both factors. The coordinate condition is therefore necessary too.
+
+</div>
+
+<div data-mb-solution="ct-76-4-answer" data-mb-for="ct-76-4">
+
+**76.4** The section $s:B\to A$ is inclusion on the two letters and its composite with either displayed homomorphism is the identity. Each source letter is sent to a single letter by each map, so every generating relation preserves length. Conversely, for arbitrary words $u,v$ in $a,b$, the source word $ucv$ generates $uav\sim ubv$. Changing one position at a time connects every pair of words of the same length. Thus each nonnegative length labels one class, length zero being the empty word. As concatenation adds lengths, the induced quotient monoid is $(\mathbb N,+,0)$, not just an unspecified countable set.
+
+</div>
+
+<div data-mb-solution="ct-76-5-answer" data-mb-for="ct-76-5">
+
+**76.5** The colimit of an empty diagram of sets is $\varnothing$. The colimit of an empty diagram of monoids is the initial monoid, the one-element unit monoid: its sole element must and can be sent to the unit of any target monoid. In particular its underlying set cannot be $\varnothing$, since the nullary operation must specify an element. Checking only operations with inputs would miss this point. The empty-product comparison supplies the stage for constants in the general proof; the empty index category does not satisfy it, so the example does not refute the theorem.
+
+</div>
+
+## Chapter 77
+
+<div data-mb-solution="ct-77-1-answer" data-mb-for="ct-77-1">
+
+**77.1** The image of the original map is the ordered subset $\{0,2,3\}$. Number its points in increasing order as $0,1,2$. The arrow $[4]\to[2]$ has value list $(0,0,1,1,2)$; the arrow $[2]\to[3]$ then has list $(0,2,3)$. The first hits every intermediate point and the second is strictly increasing, so they are respectively surjective and injective. The composite has the required values. Choosing $[3]$ in the middle would give a composite with four image points, contrary to the given three. It is the order of the image, not the full target, that decides the intermediate object.
+
+</div>
+
+<div data-mb-solution="ct-77-2-answer" data-mb-for="ct-77-2">
+
+**77.2** The inverse arrows are opposites of the two vertex selections $[0]\to[1]$, giving $d_1,d_0$. The direct input is the opposite of the unique surjection $[1]\to[0]$, giving $s_0$. The latching input is one copy of $X_0$, and the matching boundary has two independent vertex slots $X_0\times X_0$. A vertex selection followed by the surjection is the identity on $[0]$, so $d_1s_0=d_0s_0=\mathrm{id}_{X_0}$. Thus both coordinates of $\gamma_1$ are the identity, giving $x\mapsto(x,x)$ rather than a choice of two independent input vertices.
+
+</div>
+
+<div data-mb-solution="ct-77-3-answer" data-mb-for="ct-77-3">
+
+**77.3** The two surjections have value lists $(0,0,1)$ and $(0,1,1)$. Postcomposing either with the unique $[1]\to[0]$ gives the same map $[2]\to[0]$. In the opposite category the input from degree zero factors through each input from degree one. The latching index therefore has an arrow from the degree-zero object to each of the two degree-one objects, with diagram value $s_0:X_0\to X_1$ in both cases. Its colimit identifies the corresponding degenerate edges in the two copies of $X_1$ from the same vertex. It is $X_1\sqcup_{X_0}X_1$, not the disjoint union obtained by ignoring the lower relation.
+
+</div>
+
+<div data-mb-solution="ct-77-4-answer" data-mb-for="ct-77-4">
+
+**77.4** The triple $(\ell_a,e,e)$ qualifies. Its edges in slots $01,02,12$ have vertices $0,1$ both equal to $a$ and vertex $2$ equal to $b$, so all three matching equalities hold. For $(e,\ell_a,e)$, vertex $1$ is read as $b$ from slot $01$ and as $a$ from slot $12$, exhibiting $d_0e\ne d_1e$. This fails compatibility already, so the triple does not belong to $M_2X$. Edge labels determine fixed vertex slots; the matching condition cannot be checked by comparing the lists of edges without their slots.
+
+</div>
+
+<div data-mb-solution="ct-77-5-answer" data-mb-for="ct-77-5">
+
+**77.5** Applying $d_0$ to $s_0a=s_1b$ gives $a=s_0d_0b$. Applying $d_2$ gives $b=s_0d_1a$. Substituting the first equality in the second and using $d_1s_0=\mathrm{id}$ yields $b=s_0d_0b=a$. Cross-copy coincidences thus arise exactly from degeneracies of the same vertex, precisely as identified by the latching pushout. Each $s_i$ also has a face as a left inverse, so there are no additional identifications within one copy. The canonical map from the pushout to $X_2$ is injective; this says nothing about all two-simplices being degenerate.
+
+</div>
+
+## Chapter 78
+
+<div data-mb-solution="ct-78-1-answer" data-mb-for="ct-78-1">
+
+**78.1** Take $X_1=\{\ell_a,\ell_b,e\}$. The first arrow is given by $s_0(a)=\ell_a$ and $s_0(b)=\ell_b$. The second sends $\ell_a,\ell_b,e$ to $(a,a),(b,b),(a,b)$, respectively, with source first and target second. The composite on $a,b$ gives $(a,a)$ and $(b,b)$, so is the required diagonal. The new edge $e$ is not in the image of the first arrow and therefore need not have diagonal endpoints. This factorization gives exactly the prescribed vertex, degeneracy, and face data for a degree-one extension.
+
+</div>
+
+<div data-mb-solution="ct-78-2-answer" data-mb-for="ct-78-2">
+
+**78.2** In the first extension the endpoint pair of an edge is always $(s,s)$, since its edges are just the prescribed degenerate loops. In the second extension the coordinates give the endpoints, so for $s\ne t$ there is an edge over $(s,t)$. An isomorphism fixing vertices must commute with the two face maps and therefore preserve the fibre of edges over each ordered endpoint pair. The first fibre over $(s,t)$ is empty and the second has one point. Even if $S$ is infinite and the edge sets might have equal cardinality, they cannot be isomorphic with the boundary maps fixed.
+
+</div>
+
+<div data-mb-solution="ct-78-3-answer" data-mb-for="ct-78-3">
+
+**78.3** At $1$ the single direct input gives $L_1A=A_0$ and $L_1B=B_0$. The inverse index is empty, so $M_1X=M_1Y=1_{\mathcal C}$, where $1_{\mathcal C}$ is terminal. Thus $E_1=A_1\sqcup_{A_0}B_0$ and $G_1\cong Y_1$. The diagonal $\ell_1$ restricts to $u_1$ on $A_1$. On the part mapped from $B_0$ it agrees with $\ell_0$ followed by the structural arrow of $X$. That is naturality at the direct input. The other condition just requires $p_1\ell_1=v_1$.
+
+</div>
+
+<div data-mb-solution="ct-78-4-answer" data-mb-for="ct-78-4">
+
+**78.4** Now the direct index is empty, so $L_1A=L_1B=0_{\mathcal C}$ for the initial object $0_{\mathcal C}$ and $E_1\cong A_1$. The sole inverse output gives $M_1X=X_0$ and $M_1Y=Y_0$, hence $G_1=Y_1\times_{Y_0}X_0$. The diagonal restricts to $u_1$ on $A_1$. Its projection to $Y_1$ gives $v_1$, and the projection to $X_0$ must equal the map down from $B_1$ to $B_0$ followed by $\ell_0$. Naturality is now encoded by the $X_0$ projection from the pullback, not by a pushout condition.
+
+</div>
+
+<div data-mb-solution="ct-78-5-answer" data-mb-for="ct-78-5">
+
+**78.5** The first arrow sends $a$ to the specified edge $s_0(a)$. If this is assigned endpoints $(b,b)$, the composite takes the value $(b,b)$ at $a$, whereas the fixed lower comparison gives $\gamma_1(a)=(a,a)$. Because $a\ne b$, they differ. Equivalently $d_1s_0=d_0s_0=\mathrm{id}_{X_0}$ fails at $a$. Adding other edges can change other elements of the edge set, but cannot change either of the two specified values on the chosen edge or change the lower diagonal. The specified degeneracy or its endpoints must change for the factorization to hold.
+
+</div>
+
+## Chapter 79
+
+<div data-mb-solution="ct-79-1-answer" data-mb-for="ct-79-1">
+
+**79.1** The fibres at target slots $0,1,2$ are $\{0,1\},\{2\},\{3,4\}$. The complete list of section tables is therefore $(0,2,3),(0,2,4),(1,2,3),(1,2,4)$. Each is increasing and its composite with $\alpha$ has values $0,1,2$, so each defines a monotone section. The prescribed positions can be chosen simultaneously, with $(1,2,4)$, because positions $1$ and $4$ lie in different fibres. By contrast, two different positions in one fibre could not both be selected by a single section at that target slot.
+
+</div>
+
+<div data-mb-solution="ct-79-2-answer" data-mb-for="ct-79-2">
+
+**79.2** Choose the section $d:[1]\to[2]$ with table $(1,2)$. Since $\alpha d=\mathrm{id}_{[1]}$, applying $X(d)$ to $X(\alpha)y$ recovers $y$. But $\beta d$ has list $(1,1)$ and factors through $[1]\twoheadrightarrow[0]$ followed by selection of vertex $1$ of $[1]$. If the two original simplices were equal, this would give $y=X(\beta d)y$, whose right side degenerates from degree zero, contradicting nondegeneracy of $y$. Using position $1$ is important: it is a slot on which the two surjections disagree, unlike their common endpoints.
+
+</div>
+
+<div data-mb-solution="ct-79-3-answer" data-mb-for="ct-79-3">
+
+**79.3** Take one object $*$ and endomorphisms given by its identity and a nonidentity arrow $g$ with $g^2=\mathrm{id}_*$, for example the category of a group of order two. The edge $g$ has both endpoints $*$ but cannot result from inserting an identity at that vertex, so it is nondegenerate. The consecutive string $(g,g)$ gives a two-simplex. Although the edge across the middle is $g^2=\mathrm{id}_*$, neither consecutive arrow is an identity, so this two-simplex is still nondegenerate. Degeneracy tests adjacent slots, not arbitrary long composites.
+
+</div>
+
+<div data-mb-solution="ct-79-4-answer" data-mb-for="ct-79-4">
+
+**79.4** An $n$-simplex is a monotone map $\alpha:[n]\to[d]$. Its image factorization is $\alpha=\iota\sigma$ with $\sigma$ surjective and $\iota$ injective. If $\alpha$ is not injective, $\sigma$ strictly lowers dimension, so $\alpha$ degenerates from the lower simplex $\iota$ by precomposition with $\sigma$. If $\alpha$ is injective, no such precomposition with a nonidentity surjection is possible: the composite would identify a pair of distinct slots. Thus exactly the injective monotone maps are nondegenerate. When $n>d$, the domain has too many points to inject, so there are no nondegenerate simplices of that dimension.
+
+</div>
+
+<div data-mb-solution="ct-79-5-answer" data-mb-for="ct-79-5">
+
+**79.5** For a simplicial map $f:X\to Y$ and a degeneracy $X(\alpha)y$, naturality gives $f_n(X(\alpha)y)=Y(\alpha)f_p(y)$, so the same nonidentity surjection $\alpha$ witnesses degeneracy. The reverse property fails. The unique map $\Delta[1]\to\Delta[0]$ sends the nondegenerate one-dimensional identity map $[1]\to[1]$ to the unique map $[1]\to[0]$. This image degenerates from the single vertex through $[1]\twoheadrightarrow[0]$, namely by using $s_0$ to repeat the sole vertex slot.
+
+</div>
+
+## Chapter 80
+
+<div data-mb-solution="ct-80-1-answer" data-mb-for="ct-80-1">
+
+**80.1** The preceding exercise identifies the nondegenerate $p$-simplices as strictly increasing maps $[p]\to[d]$. Choosing the $p+1$ elements of the image in $[d]$ forces their pairing in order with $0,\ldots,p$. Thus each image subset gives exactly one map, with no extra permutation choice. For $0\le p\le d$ the number is $\binom{d+1}{p+1}$, and for $p>d$ it is zero. Reading a given subset in reverse order, for example, has the same image but is not a monotone map, so does not give an additional simplex.
+
+</div>
+
+<div data-mb-solution="ct-80-2-answer" data-mb-for="ct-80-2">
+
+**80.2** In $\Delta[2]$, the normal-form source dimension of a map $[m]\to[2]$ is the cardinality of its image minus one. Thus it belongs to $\operatorname{sk}_1\Delta[2]$ exactly when the image has at most two points, equivalently the map is not surjective. That is precisely membership of $\partial\Delta[2]$. In degree two this set is nonempty: the constant map $[2]\to[2]$ with value vertex $0$ lies in it and degenerates from that vertex. The skeleton rules out a nondegenerate source of dimension two, not the presence of any two-simplex at all.
+
+</div>
+
+<div data-mb-solution="ct-80-3-answer" data-mb-for="ct-80-3">
+
+**80.3** In degree $m$, the permitted normal forms consist of $x\in X_0$ and the unique surjection $[m]\twoheadrightarrow[0]$, so the underlying set is naturally $X_0$. Precomposition by any operator $[k]\to[m]$ still gives the unique map to $[0]$. Thus the label in $X_0$ stays unchanged under every operator: this is the constant simplicial set at $X_0$. Degeneracies of distinct vertices cannot coincide. If two higher-degree images coincide, apply a vertex selection as a section and recover the original vertex; it must be the same on both sides.
+
+</div>
+
+<div data-mb-solution="ct-80-4-answer" data-mb-for="ct-80-4">
+
+**80.4** Pointwise, the nonsurjective maps in the two copies of $\Delta[2]$ are exactly the shared boundary elements, so corresponding faces and vertices are identified. In degree two the only surjective monotone self-map is $\mathrm{id}_{[2]}$. There is a separate copy under each label, and neither lies in $\partial\Delta[2]$, so they are not glued together. Neither degenerates from lower degree: all lower-degree elements are in the common boundary, which is closed under degeneracy maps. There are therefore exactly two nondegenerate two-simplices, with their three faces equal one by one.
+
+</div>
+
+<div data-mb-solution="ct-80-5-answer" data-mb-for="ct-80-5">
+
+**80.5** Naturality forces the image of $s_0(x)$ to be $s_0$ of the chosen vertex image. The nondegenerate edges already have prescribed images. The endpoint hypotheses verify naturality for $d_0,d_1$, and the degenerate-edge assignments verify it for $s_0$. Every other direct, inverse, or same-degree operation in the truncation is a composite of these, so the assignments form a natural transformation through degree one and extend uniquely by Proposition 80.2. A nondegenerate edge may map to a degenerate one: if the two assigned vertex images agree, its degenerate loop satisfies the required endpoint conditions.
+
+</div>
+
+## Chapter 81
+
+<div data-mb-solution="ct-81-1-answer" data-mb-for="ct-81-1">
+
+**81.1** By the zero-coskeleton formula there are two independent choices at each ordered slot, so $(C_0A)_m$ has $2^{m+1}$ elements. Precomposing $(a,b,a)$ by the selection of vertices $0,2$ reads the zeroth and second entries of the table, giving the edge $(a,a)$. In the zero-coskeleton it is exactly the loop degenerated from vertex $a$, since a degeneracy repeats a vertex value. The middle $b$ is not selected by the restriction and cannot affect the selected edge.
+
+</div>
+
+<div data-mb-solution="ct-81-2-answer" data-mb-for="ct-81-2">
+
+**81.2** The vertex lists are $(a,a,a),(a,a,b),(a,b,b),(b,b,b)$. Every pair of indices $i<j$ needs an edge from the vertex at $i$ to the vertex at $j$, but there is no edge $b\to a$, so no list can return from $b$ to $a$. The four listed cases satisfy this condition. Each allowed endpoint pair has exactly one edge, so all three edges of each list are forced. There are four two-simplices, with all restrictions tied to their fixed slots rather than freely chosen from an unordered list of edges.
+
+</div>
+
+<div data-mb-solution="ct-81-3-answer" data-mb-for="ct-81-3">
+
+**81.3** In degree zero a map $[0]\to[2]$ selects just one vertex. In degree one a map $[1]\to[2]$ has at most two image points. They are all nonsurjective, so $T_1\partial\Delta[2]$ and $T_1\Delta[2]$ have identical elements and operators in the retained degrees. The identity $\mathrm{id}_{[2]}$ sees all three vertices and is surjective onto $[2]$, but its source is a copy of $[2]$ in degree two, removed by the truncation. The low table cannot test with that identity whether a two-simplex was already present.
+
+</div>
+
+<div data-mb-solution="ct-81-4-answer" data-mb-for="ct-81-4">
+
+**81.4** The two truncations through dimension one agree. For the one-truncation of $\Delta[2]$, a coskeleton element in degree $m$ gives a list of $m+1$ vertices and an edge on every ordered pair of positions. In the chain $[2]$ there is exactly one edge for a weak increase of vertex and no other edge. Thus the data are exactly a monotone map $[m]\to[2]$, with position restriction or repetition given by precomposition, recovering $\Delta[2]$. The map $\mathrm{id}_{[2]}$ absent from the boundary has now been inserted: it is the nondegenerate triangle on the three distinct vertices.
+
+</div>
+
+<div data-mb-solution="ct-81-5-answer" data-mb-for="ct-81-5">
+
+**81.5** Name the objects $a,b$. Degree one of $X$ originally has just the two identity loops, with no edge between distinct vertices. The zero-coskeleton remembers only the vertex set and puts every ordered pair in degree one. Thus it adds the two new edges $(a,b),(b,a)$ and sends the old loops to $(a,a),(b,b)$. In degree one the unit is injective but not surjective. Recovery of a nerve from a higher truncation does not imply that a vertex table suffices: the two oppositely directed new edges are exactly the extra fillings in this example.
+
+</div>
+
+## Chapter 82
+
+<div data-mb-solution="ct-82-1-answer" data-mb-for="ct-82-1">
+
+**82.1** The third edge must have source $0$ and target $2$. An identity has the same source and target, so no identity even has the required type. In the category $[2]$ there is exactly one arrow $0\to2$, and it is the composite of the adjacent pair. It is therefore the only permissible third edge. A nerve triangle is not an arbitrary list of three edges; it is a functor from $[2]$ to the category, and fixing its adjacent arrows forces the displayed composite. An identity is not a placeholder for a missing long edge.
+
+</div>
+
+<div data-mb-solution="ct-82-2-answer" data-mb-for="ct-82-2">
+
+**82.2** Set $f_{01}=f_{12}=\mathrm{id}$ and $f_{02}=h$. Since there is only one object, the three edges have compatible endpoints regardless of their assignments. They form a legal two-simplex table in the one-coskeleton. The nerve also demands $f_{02}=f_{12}f_{01}$, whose right side is $\mathrm{id}$, not the nonidentity $h$ on the left. Thus this table is absent from the nerve. The missing condition is the composition relation supplied by the two-face, not another test of vertex compatibility.
+
+</div>
+
+<div data-mb-solution="ct-82-3-answer" data-mb-for="ct-82-3">
+
+**82.3** For an edge $f:x\to y$, the positions in $s_0(f)$ are $x,x,y$. Its $01$ edge is $\mathrm{id}_x$, its $12$ edge is $f$, and its long edge $02$ is still $f$, giving $f\mathrm{id}_x=f$. In $s_1(f)$ the positions are $x,y,y$. The $01$ edge is $f$, the $12$ edge is $\mathrm{id}_y$, and the long edge is again $f$, giving $\mathrm{id}_yf=f$. These equalities are read in the two respective triangles for the indicated adjacent pairs. The repeated slots differ, placing the identity on opposite sides in the two composites.
+
+</div>
+
+<div data-mb-solution="ct-82-4-answer" data-mb-for="ct-82-4">
+
+**82.4** Read $02=gf$ in face $012$ and $13=hg$ in face $123$. In face $013$, the $03$ edge is composition of $01$ and $13$, giving $(hg)f$. In face $023$, the $03$ edge is composition of $02$ and $23$, giving $h(gf)$. In each calculation one restricts the same tetrahedron and then selects the vertices originally labelled $0,3$. The composite position map is in both cases $[1]\to[3]$ selecting $0,3$, so the answers refer to the same prescribed edge, not to two separate choices. The equality is forced by the restrictions of that fixed simplex.
+
+</div>
+
+<div data-mb-solution="ct-82-5-answer" data-mb-for="ct-82-5">
+
+**82.5** In dimension zero the map gives an object function; in dimension one it gives an arrow function. Commuting with $d_0,d_1$ preserves sources and targets, and commuting with $s_0$ preserves identities. For any composable pair $f,g$, choose its unique triangle in the source nerve. Its image is the corresponding triangle in the target; preservation of its middle face says the image of $gf$ is the composite of the images. This is a functor $\mathcal C\to\mathcal D$. Its induced nerve map agrees with the original through degree one, and any higher nerve simplex is determined by adjacent edges, so they agree everywhere. The original object and arrow functions already determine the functor uniquely.
+
+</div>
+
+## Chapter 83
+
+<div data-mb-solution="ct-83-1-answer" data-mb-for="ct-83-1">
+
+**83.1** At each $j\in[2]$, take the unique arrow $\eta_j:j\to j+1$. For $a:j\to k$, both paths around the square lead from $j$ to $k+1$. They are equal because a poset category has at most one arrow between fixed endpoints. The source edge $0\to2$ at times $(0,1)$ starts at $F(0)=0$ and ends at $G(2)=3$, giving $0\to3$. The path $0\to1\to2$ at times $(0,0,1)$ first uses an arrow of $F$ and then a mixed arrow, giving $0\to1\to3$. Deleting the middle vertex recovers the previous mixed edge, as compatibility requires.
+
+</div>
+
+<div data-mb-solution="ct-83-2-answer" data-mb-for="ct-83-2">
+
+**83.2** The point maps are determined by their images $a,b,c$. A cylinder out of a point is $\Delta[1]$, so choosing one means choosing exactly one target edge with the required ordered endpoints. The complete list of ordered pairs is $(a,a),(b,b),(c,c),(a,b),(b,c)$, with the first three given by degeneracies. The existence of $(a,b)$ without $(b,a)$ disproves symmetry. Existence of the consecutive pairs $(a,b),(b,c)$ without $(a,c)$ disproves transitivity. Gluing along one vertex adds no third edge; a formal path in the graph is not automatically an edge of the target.
+
+</div>
+
+<div data-mb-solution="ct-83-3-answer" data-mb-for="ct-83-3">
+
+**83.3** The only possible components are $a\to c$ and $b\to d$. In the free category the paths $(a\to b\to d)$ and $(a\to c\to d)$ are distinct: an arrow there is specified by its ordered word of edges, not just its endpoints. Naturality along the single nonidentity source arrow requires these paths to be equal, so neither a transformation nor a corresponding cylinder exists. Impose $(a\to b\to d)=(a\to c\to d)$ in the target. This is the only required nonidentity-arrow square; the identity square already commutes. Taking the congruence generated by this relation imposes no other independent conditions.
+
+</div>
+
+<div data-mb-solution="ct-83-4-answer" data-mb-for="ct-83-4">
+
+**83.4** With a stationary cylinder on $A$, the vertical edge at every $c\in\mathcal C'$ is degenerate, obtained by dragging a constant vertex along time. Thus $\eta_c=1_{F(c)}$. Conversely, fix any $a:c\to d$ in $\mathcal C'$. The same-time arrows are already equal by $F|_{\mathcal C'}=G|_{\mathcal C'}$, and the mixed one is $G(a)\eta_c=F(a)$. Objects and arrows in the product therefore have the original images independently of time. Reading off higher nerve simplices shows that the cylinder is stationary. Fullness is immaterial: arrows between included objects that are not in the subcategory do not enter this restriction.
+
+</div>
+
+<div data-mb-solution="ct-83-5-answer" data-mb-for="ct-83-5">
+
+**83.5** Fix $a:c\to d$. Going up first and then along the top gives $K(a)\circ\nu_c\circ\eta_c$; starting with the horizontal arrow at time zero gives $\nu_d\circ\eta_d\circ F(a)$. Naturality for $\nu$ replaces $K(a)\circ\nu_c$ with $\nu_d\circ G(a)$, and naturality for $\eta$ yields the same composite. The time edges $0\to1,1\to2,0\to2$ give $\eta,\nu,\nu\eta$, with components read right to left. When composing over three times, composing the two vertical arrows gives the assigned long edge; composing at a fixed time uses the given functor. Thus these restrictions fit an actual three-time functor rather than three unrelated cylinders.
+
+</div>
+
+## Chapter 84
+
+<div data-mb-solution="ct-84-1-answer" data-mb-for="ct-84-1">
+
+**84.1** Write the bottom vertices as $a_0,b_0$ and the top ones as $a_1,b_1$. The table for $p_0(x)$ is $(a_0,a_1,b_1)$ at times $(0,1,1)$; for $p_1(x)$ it is $(a_0,b_0,b_1)$ at times $(0,0,1)$. Deleting position $1$ gives the same diagonal $a_0\to b_1$ in both. The first coefficient is $-1$ and the second, including the sign of its prism term, is $+1$. What remains in $\partial P_1(x)$ is the top $a_1\to b_1$ with positive sign, bottom $a_0\to b_0$ with negative sign, left side $a_0\to a_1$ with positive sign and right side $b_0\to b_1$ with negative sign. The term $P_0\partial x$ gives the sides with opposite signs and leaves top minus bottom.
+
+</div>
+
+<div data-mb-solution="ct-84-2-answer" data-mb-for="ct-84-2">
+
+**84.2** The outer $\sigma_1^1$ has table $(0,1,1)$. Plugging in the interior values of the three collapses gives $\sigma_1^1\sigma_i^2$ equal to $(0,0,1,1),(0,1,1,1),(0,1,1,1)$ for $i=0,1,2$, respectively. When $i=0$, the spatial entries repeat across $(0,1),(2,3)$ and time switches across $(0,1)$, so choose $(2,3)$. For $i=1$ the last two adjacent pairs repeat in space, and the time switch is across $(1,2)$, so again choose $(2,3)$. For $i=2$ the spatial repeats are the same but the switch is across $(2,3)$, so choose $(1,2)$. In each case one position works for both tables, which is what makes the product simplex degenerate.
+
+</div>
+
+<div data-mb-solution="ct-84-3-answer" data-mb-for="ct-84-3">
+
+**84.3** The first prism piece on $[0,1]$ goes to $(0,2,2)$ and is already degenerate. The second goes to $(0,1,2)$ and has negative weight, so $P_1([0,1])=-[0,1,2]$. The two endpoint cylinders give $P_0([0])=[0,2]$ and $P_0([1])=[1,2]$. On this edge,
+$$
+\partial P_1([0,1])=-[1,2]+[0,2]-[0,1],\qquad
+P_0\partial([0,1])=[1,2]-[0,2].
+$$
+Adding gives $-[0,1]$, which is the constant map (zero on positive chains) minus the identity. Assigning a positive sign to the second piece would leave uncancelled vertical edges, so this tests the orientation and not merely the endpoints.
+
+</div>
+
+<div data-mb-solution="ct-84-4-answer" data-mb-for="ct-84-4">
+
+**84.4** At the vertex of $A$ the cylinder runs from $(0,0)$ to $(0,1)$ along the time edge. It is not stationary, and the endpoints are distinct in the original target. But $A\times\Delta[1]=B$ and $H$ is the identity, so $H(A\times\Delta[1])\subseteq B$. Both endpoint maps send the source subset into $B$, and the prism operator preserves the corresponding subcomplexes. Specifically, $P_0([0])$ is the nondegenerate edge $[(0,0),(0,1)]$: it need not vanish in $N_1(Y)$, but it belongs to $N_1(B)$, so its class in the relative quotient is zero. This is a quotient argument, not an instance of a component becoming degenerate.
+
+</div>
+
+<div data-mb-solution="ct-84-5-answer" data-mb-for="ct-84-5">
+
+**84.5** Write $\epsilon$ for the augmentation and $\iota(1)=[i]$. The unaugmented identity is $\partial P+P\partial=\operatorname{id}-(\operatorname{const}_i)_*$, which runs in the opposite direction from the terminal-object case. Take $K=P$ in nonnegative degree. The constant map vanishes in positive degrees and the chain-homotopy identity there is already the identity; in degree zero its first term is $\partial K_0=1-\iota\epsilon$. Choose $K_{-1}=\iota$ with positive sign so that adding $K_{-1}\epsilon$ restores the identity. In degree minus one, $\epsilon K_{-1}=\epsilon\iota=1$, and there are no lower terms. Only the sign of the nonnegative-degree prism changes; the augmentation insertion remains positive.
+
+</div>
+
+## Chapter 85
+
+<div data-mb-solution="ct-85-1-answer" data-mb-for="ct-85-1">
+
+**85.1** The objects are the two singleton intervals $[0,0],[1,1]$ and the full interval $[0,1]$, corresponding to the two identities and the unique nonidentity of the original category. The nonidentity morphisms are precisely $[0,0]\to[0,1]$ and $[1,1]\to[0,1]$, since both singleton intervals lie in the full interval but neither contains the other. This is a poset with two incomparable sources pointing to a common target. In the ordinary arrow category the components move in the same direction, producing the chain $[0,0]\le[0,1]\le[1,1]$. Their comparabilities differ, so these are not the same category.
+
+</div>
+
+<div data-mb-solution="ct-85-2-answer" data-mb-for="ct-85-2">
+
+**85.2** The six intervals are $[0,0],[0,1],[0,2],[1,1],[1,2],[2,2]$, agreeing with $(2+1)(2+2)/2=6$. From the fixed interval $[i,j]$ there are $(i+1)(3-j)$ targets containing it, including itself: the left endpoint can independently be chosen from $0,\ldots,i$, and the right endpoint from $j,\ldots,2$. Summing in the displayed order gives $3+2+1+4+2+3=15$; subtracting the six identities leaves nine nonidentity arrows. The full list of targets of $[1,1]$ is $[0,1],[0,2],[1,1],[1,2]$, with the interval itself corresponding to the identity.
+
+</div>
+
+<div data-mb-solution="ct-85-3-answer" data-mb-for="ct-85-3">
+
+**85.3** Write $k=|G|$. The original one-object category has $k$ arrows, hence there are $k$ twisted arrow objects. For every ordered object pair $(f,g)$, each $u\in G$ determines the unique $v=gu^{-1}f^{-1}$. There are therefore $k$ morphisms from $f$ to $g$, and $k^3$ morphisms in total, including the identities. Distinct choices of $u$ give different ordered pairs $(u,v)$ and different first-component arrows under the projection. Identifying them merely because their sources and targets agree would destroy the category-of-elements structure of the original Hom functor.
+
+</div>
+
+<div data-mb-solution="ct-85-4-answer" data-mb-for="ct-85-4">
+
+**85.4** Here $m=1,n=2$. The reversed block gives $2-\theta(1)=0$ and $2-\theta(0)=2$; the forward block gives $3+\theta(0)=3$ and $3+\theta(1)=5$. Thus the ordered values are $(0,2,3,5)$. In the chain $x_2\to x_1\to x_0\to y_0\to y_1\to y_2$ of the original five-simplex, the four selected points are $x_2,x_0,y_0,y_2$. The two outer edges compose the skipped adjacent original arrows, and the central edge remains $f_0$. This agrees with selecting twisted arrow objects $f_0,f_2$ and the composite morphism between them.
+
+</div>
+
+<div data-mb-solution="ct-85-5-answer" data-mb-for="ct-85-5">
+
+**85.5** Write $u:a\to b$, $f:b\to c$, and $v:c\to d$ for the three given edges. The twisted arrow morphism is $(u,v):f\to vfu$, with target the composite arrow from $a$ to $d$. In dimension $0$ the twisted arrow nerve is an original arrow, corresponding to dimension $1=2\cdot0+1$ of the original nerve. In dimension $1$ we have just computed a three-edge chain, corresponding to dimension $3=2\cdot1+1$. Its two endpoints select the central edge and the whole composite, exactly the two vertex selections of edgewise subdivision, including the indispensable reversal of the first side.
+
+</div>
+
+## Chapter 86
+
+<div data-mb-solution="ct-86-1-answer" data-mb-for="ct-86-1">
+
+**86.1** The theorem gives the limit of a diagram in which both identity objects map to the unique nonidentity object. The end is therefore the pullback
+$$
+F(0,0)\times_{F(0,1)}F(1,1).
+$$
+The two maps to the common target are $F(1_0,f):F(0,0)\to F(0,1)$ and $F(f,1_1):F(1,1)\to F(0,1)$. In sets the pullback is the set of pairs whose images in the common target agree, precisely the wedge condition for the category's only nonidentity arrow; the two identity conditions follow automatically from functoriality.
+
+</div>
+
+<div data-mb-solution="ct-86-2-answer" data-mb-for="ct-86-2">
+
+**86.2** Reversing the arrows and swapping the cross-term endpoints gives the pushout
+$$
+F(0,0)\amalg_{F(1,0)}F(1,1).
+$$
+The common source is $F(1,0)$. Its two arrows into the diagonal terms are $F(f,1_0):F(1,0)\to F(0,0)$ and $F(1_1,f):F(1,0)\to F(1,1)$. The first input is contravariant and the second covariant. Incorrectly using $F(0,1)$ from the preceding exercise gives arrows into the cross-term rather than arrows out of it, so does not form the required pushout diagram. The pushout enforces the sole nonidentity cowedge condition by identifying the two images from the common source.
+
+</div>
+
+<div data-mb-solution="ct-86-3-answer" data-mb-for="ct-86-3">
+
+**86.3** Denote the underlying sets of the actions by $X,Y$. A natural transformation for the one-object category has just one component $p:X\to Y$. But every element $g\in G$ is an arrow, so naturality demands $Q(g)p=pP(g)$, or, for all $x\in X$, $p(gx)=gp(x)$, interpreting the actions on the respective sets. This is exactly the definition of an equivariant function. Conversely, any equivariant function satisfies naturality for every arrow in the group category. The end is the subset of all underlying functions satisfying these equivariance conditions.
+
+</div>
+
+<div data-mb-solution="ct-86-4-answer" data-mb-for="ct-86-4">
+
+**86.4** The disjoint union of the diagonal terms has three representatives $(*,a)_0,(*,b)_0,(*,c)_1$. The unique nonidentity arrow produces the generating relations
+$$
+(*,a)_0\sim(*,c)_1,\qquad (*,b)_0\sim(*,c)_1.
+$$
+The reversed weight map $W(f)$ is the unique function between singletons, whereas $P(f)$ sends both old elements to the new element $c$. All three representatives consequently lie in one equivalence class; there are no further elements, so the quotient has cardinality one. We may also regard the weight as the Hom functor represented by the terminal object of the chain: co-Yoneda gives the singleton $P(1)$, agreeing with the direct quotient calculation.
+
+</div>
+
+<div data-mb-solution="ct-86-5-answer" data-mb-for="ct-86-5">
+
+**86.5** For $W(x)=C(x,c)$, the map $W(u)$ precomposes an arrow at its source by $u$. Since $w=vu$, apply the generating relation to arrow $u$ and suffix $v$ to obtain $[w,p]_x=[v,P(u)p]_y$. Applying the relation once more to arrow $v$ and identity $1_c$ gives $[v,P(u)p]_y=[1_c,P(v)P(u)p]_c=[1_c,P(w)p]_c$. This is an explicit chain of equivalences, showing that acting by $w$ in one step or in two steps lands in the same quotient class. The co-Yoneda map sends all three to $P(w)p$, and its explicit inverse is given by the last representative.
+
+</div>

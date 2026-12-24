@@ -99,6 +99,46 @@
       "title": "第五十八章：从链复形重建单纯群：Dold–Kan 对应"
     },
     {
+      "id": "59-finite-groupoid-cardinality-and-fiber-sums",
+      "file": "59_finite_groupoid_cardinality_and_fiber_sums.md",
+      "title": "第五十九章：有限群胚怎样数出分数"
+    },
+    {
+      "id": "60-groupoid-spans-and-weighted-matrix-composition",
+      "file": "60_groupoid_spans_and_weighted_matrix_composition.md",
+      "title": "第六十章：把群胚跨度合成变成矩阵乘法"
+    },
+    {
+      "id": "burnside-rings-and-fixed-point-marks",
+      "file": "61_burnside_rings_and_fixed_point_marks.md",
+      "title": "第六十一章：把有限群作用拆成轨道与固定点标记"
+    },
+    {
+      "id": "mobius-inversion-and-burnside-idempotents",
+      "file": "62_mobius_inversion_and_burnside_idempotents.md",
+      "title": "第六十二章：哪些标记来自整数轨道，怎样切出有理幂等元"
+    },
+    {
+      "id": "induction-restriction-and-double-coset-sums",
+      "file": "63_induction_restriction_and_double_coset_sums.md",
+      "title": "第六十三章：限制、诱导与双陪集求和"
+    },
+    {
+      "id": "coinduction-norms-and-fixed-point-products",
+      "file": "64_coinduction_norms_and_fixed_point_products.md",
+      "title": "第六十四章：余诱导、范数与固定点的乘积"
+    },
+    {
+      "id": "equivariant-slice-adjoints-and-base-change",
+      "file": "65_equivariant_slice_adjoints_and_base_change.md",
+      "title": "第六十五章：沿有限群作用的底集取和、取积与换底"
+    },
+    {
+      "id": "exponential-diagrams-and-dependent-distributivity",
+      "file": "66_exponential_diagrams_and_dependent_distributivity.md",
+      "title": "第六十六章：当每个因子里都有选择，先取积还是先取和"
+    },
+    {
       "id": "15-two-categories-and-bicategories",
       "file": "15_two_categories_and_bicategories.md"
     },
@@ -157,6 +197,106 @@
     {
       "id": "25-enriched-profunctors-equipments-and-base-change",
       "file": "25_enriched_profunctors_equipments_and_base_change.md"
+    },
+    {
+      "id": "lawvere-metric-modules-and-inf-sum-composition",
+      "file": "67_lawvere_metric_modules_and_inf_sum_composition.md",
+      "title": "第六十七章：把距离当成态射以后，跨空间的费用怎样复合"
+    },
+    {
+      "id": "cauchy-metric-modules-and-completion",
+      "file": "68_cauchy_metric_modules_and_completion.md",
+      "title": "第六十八章：两个方向的费用能同时趋于零，怎样补出一个新的极限点"
+    },
+    {
+      "id": "directed-isbell-conjugacy-and-two-point-rectangles",
+      "file": "69_directed_isbell_conjugacy_and_two_point_rectangles.md",
+      "title": "第六十九章：给一个新点安排进出两张费用表"
+    },
+    {
+      "id": "directed-ball-intersections-and-injective-envelopes",
+      "file": "70_directed_ball_intersections_and_injective_envelopes.md",
+      "title": "第七十章：要同时满足许多单向路程，什么时候一定有解"
+    },
+    {
+      "id": "finitary-set-monads-and-finite-kleisli-theories",
+      "file": "71_finitary_set_monads_and_finite_kleisli_theories.md",
+      "title": "第七十一章：只看有限自由代数，如何读回所有运算"
+    },
+    {
+      "id": "lawvere-theories-and-free-finitary-monads",
+      "file": "72_lawvere_theories_and_free_finitary_monads.md",
+      "title": "第七十二章：从有限积理论反过来造一份自由模型"
+    },
+    {
+      "id": "extensive-categories-and-slice-decomposition",
+      "file": "73_extensive_categories_and_slice_decomposition.md",
+      "title": "第七十三章：怎样把一个对象沿不交并拆开"
+    },
+    {
+      "id": "set-pushout-gluing-along-injections",
+      "file": "74_set_pushout_gluing_along_injections.md",
+      "title": "第七十四章：沿单射拼接，纤维数据还能完整找回来吗"
+    },
+    {
+      "id": "sifted-colimits-and-reflexive-coequalizers",
+      "file": "75_sifted_colimits_and_reflexive_coequalizers.md",
+      "title": "第七十五章：哪一种余极限能和有限积交换"
+    },
+    {
+      "id": "simplicial-components-and-sifted-algebra-colimits",
+      "file": "76_simplicial_components_and_sifted_algebra_colimits.md",
+      "title": "第七十六章：用边识别单纯分量，用积拼好代数运算"
+    },
+    {
+      "id": "reedy-factorizations-and-latching-matching-objects",
+      "file": "77_reedy_factorizations_and_latching_matching_objects.md",
+      "title": "第七十七章：往外升的输入和往下投的边界，怎样在一层相遇"
+    },
+    {
+      "id": "reedy-degreewise-extensions-and-lifting",
+      "file": "78_reedy_degreewise_extensions_and_lifting.md",
+      "title": "第七十八章：从低次图形往上接，何时只差一个填图"
+    },
+    {
+      "id": "eilenberg-zilber-degenerate-simplex-normal-form",
+      "file": "79_eilenberg_zilber_degenerate_simplex_normal_form.md",
+      "title": "第七十九章：一个退化单形究竟来自哪一份低维数据"
+    },
+    {
+      "id": "simplicial-skeletons-and-boundary-cell-attachments",
+      "file": "80_simplicial_skeletons_and_boundary_cell_attachments.md",
+      "title": "第八十章：只有新单形的边界要接上，里面的点不再另选"
+    },
+    {
+      "id": "simplicial-coskeletons-and-boundary-fillings",
+      "file": "81_simplicial_coskeletons_and_boundary_fillings.md",
+      "title": "第八十一章：反过来只看低维边界，能补出多少高维单形"
+    },
+    {
+      "id": "ordinary-nerves-and-segal-reconstruction",
+      "file": "82_ordinary_nerves_and_segal_reconstruction.md",
+      "title": "第八十二章：连续边给出一条路线，三角形和四面体又多说了什么"
+    },
+    {
+      "id": "simplicial-cylinders-and-natural-transformations",
+      "file": "83_simplicial_cylinders_and_natural_transformations.md",
+      "title": "第八十三章：在两个图表之间插入一条有方向的时间"
+    },
+    {
+      "id": "prism-operators-and-normalized-chain-homotopies",
+      "file": "84_prism_operators_and_normalized_chain_homotopies.md",
+      "title": "第八十四章：一个单纯柱怎样变成可逐项核对的链同伦"
+    },
+    {
+      "id": "twisted-arrow-categories-and-edgewise-subdivision",
+      "file": "85_twisted_arrow_categories_and_edgewise_subdivision.md",
+      "title": "第八十五章：把箭头作为对象时，为什么两端的方向故意不同"
+    },
+    {
+      "id": "twisted-arrow-limits-and-coend-quotients",
+      "file": "86_twisted_arrow_limits_and_coend_quotients.md",
+      "title": "第八十六章：端点处的两个兼容条件，怎样变成普通的极限和余极限"
     },
     {
       "id": "28-six-functor-formalism-base-change-and-projection-formula",
@@ -611,6 +751,118 @@
         "58-dold-kan-by-surjection-summands": {
           "file": "locales/en/58_dold_kan_by_surjection_summands.md",
           "title": "Chapter 58 — Reconstructing Simplicial Abelian Groups: Dold–Kan"
+        },
+        "59-finite-groupoid-cardinality-and-fiber-sums": {
+          "file": "locales/en/59_finite_groupoid_cardinality_and_fiber_sums.md",
+          "title": "Chapter 59 — Why Finite Groupoids Count in Fractions"
+        },
+        "60-groupoid-spans-and-weighted-matrix-composition": {
+          "file": "locales/en/60_groupoid_spans_and_weighted_matrix_composition.md",
+          "title": "Chapter 60 — Turning Groupoid Span Composition into Matrix Multiplication"
+        },
+        "burnside-rings-and-fixed-point-marks": {
+          "file": "locales/en/61_burnside_rings_and_fixed_point_marks.md",
+          "title": "Chapter 61 — From Finite Group Actions to Orbit Bases and Fixed-Point Marks"
+        },
+        "mobius-inversion-and-burnside-idempotents": {
+          "file": "locales/en/62_mobius_inversion_and_burnside_idempotents.md",
+          "title": "Chapter 62 — Integral Mark Congruences and Rational Burnside Idempotents"
+        },
+        "induction-restriction-and-double-coset-sums": {
+          "file": "locales/en/63_induction_restriction_and_double_coset_sums.md",
+          "title": "Chapter 63 — Restriction, Induction, and Double-Coset Sums"
+        },
+        "coinduction-norms-and-fixed-point-products": {
+          "file": "locales/en/64_coinduction_norms_and_fixed_point_products.md",
+          "title": "Chapter 64 — Coinduction, Norms, and Fixed-Point Products"
+        },
+        "equivariant-slice-adjoints-and-base-change": {
+          "file": "locales/en/65_equivariant_slice_adjoints_and_base_change.md",
+          "title": "Chapter 65 — Sums, Products, and Base Change over Finite Group Sets"
+        },
+        "exponential-diagrams-and-dependent-distributivity": {
+          "file": "locales/en/66_exponential_diagrams_and_dependent_distributivity.md",
+          "title": "Chapter 66 — Distributing a Product When Each Factor Carries Choices"
+        },
+        "lawvere-metric-modules-and-inf-sum-composition": {
+          "file": "locales/en/67_lawvere_metric_modules_and_inf_sum_composition.md",
+          "title": "Chapter 67 — Lawvere Distances and the Composition of Cost Tables"
+        },
+        "cauchy-metric-modules-and-completion": {
+          "file": "locales/en/68_cauchy_metric_modules_and_completion.md",
+          "title": "Chapter 68 — Recovering a Missing Limit from Two Cost Tables"
+        },
+        "directed-isbell-conjugacy-and-two-point-rectangles": {
+          "file": "locales/en/69_directed_isbell_conjugacy_and_two_point_rectangles.md",
+          "title": "Chapter 69 — Assigning a New Point Two Tables of Travel Costs"
+        },
+        "directed-ball-intersections-and-injective-envelopes": {
+          "file": "locales/en/70_directed_ball_intersections_and_injective_envelopes.md",
+          "title": "Chapter 70 — When Can Many One-Way Travel Budgets Be Met Together?"
+        },
+        "finitary-set-monads-and-finite-kleisli-theories": {
+          "file": "locales/en/71_finitary_set_monads_and_finite_kleisli_theories.md",
+          "title": "Chapter 71 — Recovering All Operations from Finite Free Algebras"
+        },
+        "lawvere-theories-and-free-finitary-monads": {
+          "file": "locales/en/72_lawvere_theories_and_free_finitary_monads.md",
+          "title": "Chapter 72 — Building the Free Model Back from a Finite-Product Theory"
+        },
+        "extensive-categories-and-slice-decomposition": {
+          "file": "locales/en/73_extensive_categories_and_slice_decomposition.md",
+          "title": "Chapter 73 — Splitting an Object along a Disjoint Sum"
+        },
+        "set-pushout-gluing-along-injections": {
+          "file": "locales/en/74_set_pushout_gluing_along_injections.md",
+          "title": "Chapter 74 — Can Gluing along an Injection Recover the Fibre Data?"
+        },
+        "sifted-colimits-and-reflexive-coequalizers": {
+          "file": "locales/en/75_sifted_colimits_and_reflexive_coequalizers.md",
+          "title": "Chapter 75 — Which Colimits Commute with Finite Products?"
+        },
+        "simplicial-components-and-sifted-algebra-colimits": {
+          "file": "locales/en/76_simplicial_components_and_sifted_algebra_colimits.md",
+          "title": "Chapter 76 — Reading Simplicial Components from Edges and Assembling Algebra Operations"
+        },
+        "reedy-factorizations-and-latching-matching-objects": {
+          "file": "locales/en/77_reedy_factorizations_and_latching_matching_objects.md",
+          "title": "Chapter 77 — Lower Inputs and Compatible Boundaries at a Single Degree"
+        },
+        "reedy-degreewise-extensions-and-lifting": {
+          "file": "locales/en/78_reedy_degreewise_extensions_and_lifting.md",
+          "title": "Chapter 78 — Extending a Diagram by Choosing a Filler at Each Degree"
+        },
+        "eilenberg-zilber-degenerate-simplex-normal-form": {
+          "file": "locales/en/79_eilenberg_zilber_degenerate_simplex_normal_form.md",
+          "title": "Chapter 79 — The Unique Lower-Degree Data behind a Degenerate Simplex"
+        },
+        "simplicial-skeletons-and-boundary-cell-attachments": {
+          "file": "locales/en/80_simplicial_skeletons_and_boundary_cell_attachments.md",
+          "title": "Chapter 80 — Attaching the Boundary without Rechoosing the Interior"
+        },
+        "simplicial-coskeletons-and-boundary-fillings": {
+          "file": "locales/en/81_simplicial_coskeletons_and_boundary_fillings.md",
+          "title": "Chapter 81 — How Much Higher Data Can Be Filled from Low-Degree Boundaries?"
+        },
+        "ordinary-nerves-and-segal-reconstruction": {
+          "file": "locales/en/82_ordinary_nerves_and_segal_reconstruction.md",
+          "title": "Chapter 82 — Adjacent Edges Give a Route: What Do Triangles and Tetrahedra Add?"
+        },
+        "simplicial-cylinders-and-natural-transformations": {
+          "file": "locales/en/83_simplicial_cylinders_and_natural_transformations.md",
+          "title": "Chapter 83 — Putting a Direction of Time between Two Diagrams"
+        },
+        "prism-operators-and-normalized-chain-homotopies": {
+          "file": "locales/en/84_prism_operators_and_normalized_chain_homotopies.md",
+          "title": "Chapter 84 — Turning a Simplicial Cylinder into a Chain Homotopy"
+        },
+        "twisted-arrow-categories-and-edgewise-subdivision": {
+          "file": "locales/en/85_twisted_arrow_categories_and_edgewise_subdivision.md",
+          "title": "Chapter 85 — Why the Two Ends of an Arrow Deliberately Move in Opposite Directions"
+        },
+        "twisted-arrow-limits-and-coend-quotients": {
+          "file": "locales/en/86_twisted_arrow_limits_and_coend_quotients.md",
+          "title": "Chapter 86 — Turning Endpoint Compatibility into Ordinary Limits and Colimits"
         }
       }
     }

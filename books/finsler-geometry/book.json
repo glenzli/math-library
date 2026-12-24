@@ -109,6 +109,116 @@
       "file": "19_projective_s_curvature_funk_and_exact_randers.md"
     },
     {
+      "id": "forward-hopf-rinow-and-global-minimizers",
+      "file": "20_forward_hopf_rinow_and_global_minimizers.md",
+      "title": "第二十章　正向 Hopf–Rinow 与全局最短测地线"
+    },
+    {
+      "id": "distance-differential-eikonal-and-minimizing-directions",
+      "file": "21_distance_differential_eikonal_and_minimizing_directions.md",
+      "title": "第二十一章　有向距离的微分、eikonal 方程与最短方向"
+    },
+    {
+      "id": "cut-time-and-maxwell-points",
+      "file": "22_cut_time_and_maxwell_points.md",
+      "title": "第二十二章　一条测地线能继续走，却在哪一步不再最短"
+    },
+    {
+      "id": "finite-distance-branches-and-randers-cylinder",
+      "file": "23_finite_distance_branches_and_randers_cylinder.md",
+      "title": "第二十三章　最短路在两份光滑时间表之间换班"
+    },
+    {
+      "id": "terminal-barriers-and-distance-differentiability",
+      "file": "24_terminal_barriers_and_distance_differentiability.md",
+      "title": "第二十四章　只看最短路线的末段，也能认出距离的导数"
+    },
+    {
+      "id": "supergradients-and-viscosity-eikonal",
+      "file": "25_supergradients_and_viscosity_eikonal.md",
+      "title": "第二十五章　割迹上的折痕，怎样满足 eikonal 方程"
+    },
+    {
+      "id": "planar-cosine-transform-and-positive-line-weights",
+      "file": "26_planar_cosine_transform_and_positive_line_weights.md",
+      "title": "第二十六章　平面范数的余弦反演与正的方向权"
+    },
+    {
+      "id": "crofton-line-metrics-and-the-planar-hamel-converse",
+      "file": "27_crofton_line_metrics_and_the_planar_hamel_converse.md",
+      "title": "第二十七章　正的直线权与平面射影尺的反向刻画"
+    },
+    {
+      "id": "translation-invariant-hyperplane-lengths-and-crossings",
+      "file": "28_translation_invariant_hyperplane_lengths_and_crossings.md",
+      "title": "第二十八章　用超平面测长，为什么同一面要数两次"
+    },
+    {
+      "id": "zonoids-dual-balls-and-positive-hyperplane-obstructions",
+      "file": "29_zonoids_dual_balls_and_positive_hyperplane_obstructions.md",
+      "title": "第二十九章　看对偶球的一个面，判断能不能用正权测长"
+    },
+    {
+      "id": "hilbert-projective-diameter-and-birkhoff-contraction",
+      "file": "30_hilbert_projective_diameter_and_birkhoff_contraction.md",
+      "title": "第三十章　正矩阵能把两条射线拉近多少"
+    },
+    {
+      "id": "positive-matrix-iteration-and-projective-spectral-gap",
+      "file": "31_positive_matrix_iteration_and_projective_spectral_gap.md",
+      "title": "第三十一章　射影收缩怎样同时给出幂迭代速度和谱隙"
+    },
+    {
+      "id": "simplex-hilbert-horofunctions-and-busemann-rays",
+      "file": "32_simplex_hilbert_horofunctions_and_busemann_rays.md",
+      "title": "第三十二章　都朝同一个单纯形顶点走，为什么无穷远的读数可以不同"
+    },
+    {
+      "id": "simplex-horofunction-detour-parts-and-supports",
+      "file": "33_simplex_horofunction_detour_parts_and_supports.md",
+      "title": "第三十三章　两张无穷远的距离图，何时相差有限的一段绕行"
+    },
+    {
+      "id": "minkowski-perimeter-and-wulff-curvature",
+      "file": "34_minkowski_perimeter_and_wulff_curvature.md",
+      "title": "第三十四章　把走路的尺换掉，等面积的最优轮廓为什么也要换"
+    },
+    {
+      "id": "anisotropic-isoperimetric-fourier-deficit-and-stability",
+      "file": "35_anisotropic_isoperimetric_fourier_deficit_and_stability.md",
+      "title": "第三十五章　各向异性周长多出来的部分，怎样约束轮廓的偏差"
+    },
+    {
+      "id": "thompson-order-metric-and-projective-scaling",
+      "file": "36_thompson_order_metric_and_projective_scaling.md",
+      "title": "第三十六章　不仅比较方向，还比较大小：有序锥中的 Thompson 距离"
+    },
+    {
+      "id": "positive-matrix-thompson-geodesics-and-midpoint-uniqueness",
+      "file": "37_positive_matrix_thompson_geodesics_and_midpoint_uniqueness.md",
+      "title": "第三十七章　正定矩阵的几何平均总是中点，什么时候它是唯一中点"
+    },
+    {
+      "id": "birkhoff-orthogonality-and-planar-antinorm",
+      "file": "38_birkhoff_orthogonality_and_planar_antinorm.md",
+      "title": "第三十八章　范数里的垂直为什么有方向，怎样用面积把它反过来"
+    },
+    {
+      "id": "radon-norms-by-quadrant-bipolarity",
+      "file": "39_radon_norms_by_quadrant_bipolarity.md",
+      "title": "第三十九章　拿一个象限决定另一个，怎样造出不是椭圆的对称正交"
+    },
+    {
+      "id": "finsler-santalo-formula-and-boundary-covector-flux",
+      "file": "40_finsler_santalo_formula_and_boundary_covector_flux.md",
+      "title": "第四十章　把经过内部的每条测地线改从入射边界计数，体积怎样守恒"
+    },
+    {
+      "id": "boundary-distance-mixed-hessian-and-holmes-thompson-volume",
+      "file": "41_boundary_distance_mixed_hessian_and_holmes_thompson_volume.md",
+      "title": "第四十一章　只知道边界两点的距离，怎样用混合 Hessian 算出整体体积"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -109,6 +109,46 @@
       "title": "第十九章　加法只近似成立，能不能找到一条真正加性的函数"
     },
     {
+      "id": "dalembert-cosine-automatic-regularity-and-wilson",
+      "file": "20_dalembert_cosine_automatic_regularity_and_wilson.md",
+      "title": "第二十章　余弦的加法公式如何逼出一个微分方程"
+    },
+    {
+      "id": "multivariate-cosines-rank-one-and-torus",
+      "file": "21_multivariate_cosines_rank_one_and_torus.md",
+      "title": "第二十一章　几维空间的余弦，为什么只沿一个方向变化"
+    },
+    {
+      "id": "quadratic-functional-equation-and-parallelogram-polarization",
+      "file": "22_quadratic_functional_equation_and_parallelogram_polarization.md",
+      "title": "第二十二章　知道所有平行四边形的平方差，就能找回双线性形式"
+    },
+    {
+      "id": "orthogonally-additive-functions-and-radial-decomposition",
+      "file": "23_orthogonally_additive_functions_and_radial_decomposition.md",
+      "title": "第二十三章　只在垂直方向相加，为什么仍能决定函数的全部形状"
+    },
+    {
+      "id": "finite-translation-spaces-and-exponential-polynomials",
+      "file": "24_finite_translation_spaces_and_exponential_polynomials.md",
+      "title": "第二十四章　函数的所有平移只张成有限维空间，函数还能长成什么样"
+    },
+    {
+      "id": "sampled-exponentials-aliasing-and-exact-hankel-rank",
+      "file": "25_sampled_exponentials_aliasing_and_exact_hankel_rank.md",
+      "title": "第二十五章　连续平移模态在采样后会合并，怎样从无噪声序列读出准确阶数"
+    },
+    {
+      "id": "abel-coordinates-and-fractional-interval-iterations",
+      "file": "26_abel_coordinates_and_fractional_interval_iterations.md",
+      "title": "第二十六章　没有固定点的单调迭代，能否改写成每次前进一步"
+    },
+    {
+      "id": "schroeder-conjugacy-by-normalized-iterations",
+      "file": "27_schroeder_conjugacy_by_normalized_iterations.md",
+      "title": "第二十七章　吸引固定点附近，归一化轨道怎样给出精确乘法坐标"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

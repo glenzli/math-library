@@ -89,6 +89,46 @@
       "title": "第十五章　热方程的旁边，剩下怎样的密度波动"
     },
     {
+      "id": "open-symmetric-exclusion-reservoirs-and-absorbing-duality",
+      "file": "16_open_symmetric_exclusion_reservoirs_and_absorbing_duality.md",
+      "title": "第十六章　两端水库不一样，稳态为何仍能持续流动"
+    },
+    {
+      "id": "open-exclusion-stationary-covariance-and-green-kernel",
+      "file": "17_open_exclusion_stationary_covariance_and_green_kernel.md",
+      "title": "第十七章　隔了半条链的两个位置，为什么仍然负相关"
+    },
+    {
+      "id": "segment-exclusion-height-coupling-and-spectral-gap",
+      "file": "18_segment_exclusion_height_coupling_and_spectral_gap.md",
+      "title": "第十八章　线段排斥的高度保序与精确谱隙"
+    },
+    {
+      "id": "segment-exclusion-sine-variance-and-mixing-bounds",
+      "file": "19_segment_exclusion_sine_variance_and_mixing_bounds.md",
+      "title": "第十九章　正弦模态的涨落与线段排斥混合时间"
+    },
+    {
+      "id": "finite-exclusion-cut-current-and-exact-variance",
+      "file": "20_finite_exclusion_cut_current_and_exact_variance.md",
+      "title": "第二十章　对称排斥系统穿过分界的累计净流，怎样归结为一粒随机游走"
+    },
+    {
+      "id": "infinite-line-exclusion-current-and-quarter-power-fluctuations",
+      "file": "21_infinite_line_exclusion_current_and_quarter_power_fluctuations.md",
+      "title": "第二十一章　无限直线上的排斥净流，为什么标准差只按时间的四分之一次方增长"
+    },
+    {
+      "id": "complete-graph-exclusion-johnson-spectrum",
+      "file": "22_complete_graph_exclusion_johnson_spectrum.md",
+      "title": "第二十二章　完全图排斥链的全部谱，怎样从子集的升降运算中算出"
+    },
+    {
+      "id": "complete-graph-exclusion-heat-kernel-and-mixing-window",
+      "file": "23_complete_graph_exclusion_heat_kernel_and_mixing_window.md",
+      "title": "第二十三章　谱隙虽然恒为一，完全图排斥链为何仍需对数时间混合"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

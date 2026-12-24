@@ -114,6 +114,46 @@
       "title": "第二十章　异质乘积扩散：总偏置决定何时能分辨"
     },
     {
+      "id": "separation-and-strong-stationary-refresh-times",
+      "file": "21_separation_and_strong_stationary_refresh_times.md",
+      "title": "第二十一章　什么时候每个角落都分到了足够多的平稳概率"
+    },
+    {
+      "id": "birth-death-absorption-duality-and-spectral-separation",
+      "file": "22_birth_death_absorption_duality_and_spectral_separation.md",
+      "title": "第二十二章　从一端出发的生灭链，为什么混合等待时间只由特征值决定"
+    },
+    {
+      "id": "dynamic-boundary-response-and-thermal-memory",
+      "file": "23_dynamic_boundary_response_and_thermal_memory.md",
+      "title": "第二十三章　边界刚改温度，删掉的内部节点还记得什么"
+    },
+    {
+      "id": "visible-thermal-modes-and-effective-capacity",
+      "file": "24_visible_thermal_modes_and_effective_capacity.md",
+      "title": "第二十四章　哪些内部热模式能从边界测出来"
+    },
+    {
+      "id": "half-line-thermal-admittance-and-square-root-memory",
+      "file": "25_half_line_thermal_admittance_and_square_root_memory.md",
+      "title": "第二十五章　热链伸向无穷远，边界为什么出现平方根导纳"
+    },
+    {
+      "id": "finite-heat-chain-boundaries-and-diffusive-crossover",
+      "file": "26_finite_heat_chain_boundaries_and_diffusive_crossover.md",
+      "title": "第二十六章　加热后，什么时候能看出远端是恒温还是绝热"
+    },
+    {
+      "id": "lattice-heat-kernel-fourier-local-limit",
+      "file": "27_lattice_heat_kernel_fourier_local_limit.md",
+      "title": "第二十七章　无限整格上的热核为何逐点变成高斯剖面"
+    },
+    {
+      "id": "lattice-recurrence-and-massive-green-asymptotics",
+      "file": "28_lattice_recurrence_and_massive_green_asymptotics.md",
+      "title": "第二十八章　游走回来无穷多次还是最终离开，由哪一段热核决定"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

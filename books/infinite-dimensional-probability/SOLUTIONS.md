@@ -840,3 +840,503 @@ $$
 这个证明先把全部层一起放进一个平方范数，不必逐层用三角不等式增加一个绝对求和条件。
 
 </div>
+
+
+## 第十七章
+
+[返回本章](17_gaussian_isoperimetric_profile_and_semigroup.md)
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+令 $u=\Phi^{-1}(p)$，则 $du/dp=1/\phi(u)$，所以 $I'(p)=\phi'(u)/\phi(u)=-u$，再微分得 $I''(p)=-1/\phi(u)=-1/I(p)$。正态对称性给 $\Phi^{-1}(1-p)=-u$、$\phi(-u)=\phi(u)$，所以轮廓左右对称。因凹性且 $I'(1/2)=0$，切线给 $I(p)\le I(1/2)=1/\sqrt{2\pi}$，内部只有 $p=1/2$ 取等，端点也严格小。若 $f=c$ 为常数（$c\in[0,1]$），两边都等于 $I(c)$；此处不要求 $c=1/2$，因为比较的不是切线上界。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+写 $B=1+x_1-x_2/2$。Mehler 代入后的正态噪声方差为 $(3/4)(2^2+(-1)^2)=15/4$。用独立标准正态与这项比较得 $P_t f=\Phi(2B/\sqrt{19})$。把原式中的常数 $1$ 视为可变参数，对它微分，即
+$$
+ P_t I(f)=(2/\sqrt{19})\,\phi(2B/\sqrt{19}).
+$$
+同时 $|\nabla f|^2=5 I(f)^2$。正确系数 $3/4$ 把上式乘以 $\sqrt{19}/2$，两边相等；若换成 $1/2$，右端改乘 $\sqrt{1+5/2}$，比原右端小，比例为 $\sqrt{14/19}$。因为每个有限 $x$ 都有 $\phi(2B/\sqrt{19})>0$，故处处严格违背局部不等式。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+取 $a=\Phi^{-1}(1-p)$，$k(z)=1_{\{z>a\}}$。$E k(Z)=p$，且对每个 $z$ 有 $(z-a)(g(z)-k(z))\le0$。因此消掉等平均的常数项后，
+$$
+ E[Zg(Z)]\le E[Zk(Z)]=\int_a^\infty z\phi(z)\,dz=\phi(a)=I(p).
+$$
+对单位 $u$、$Y\sim\gamma_d$，从 Mehler 转移密度对 $x$ 求方向导数得
+$$
+ u\cdot\nabla P_t f(x)
+ ={e^{-t}\over\sqrt{1-e^{-2t}}}\;
+ E[(u\cdot Y)f(e^{-t}x+\sqrt{1-e^{-2t}}Y)] .
+$$
+求导可在固定 $x$ 邻域用有可积一阶矩的高斯密度上界控制，$f$ 只需有界。条件于 $Z=u\cdot Y$，被乘因数的条件均值是 $[0,1]$ 值函数，整体平均为 $P_t f(x)$，于是可用一维估计。若平均为 $0$ 或 $1$，因数几乎必为相应常数，导数为零。对 $u$ 取上确界得模长界。半空间指标达到该界，因为沿法线方向的条件均值正是阈值指标；常数也给平凡的零梯度边界情形（值 $0,1$）。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+极坐标中半径密度为 $s e^{-s^2/2}$（$s\ge0$），所以 $1-e^{-R^2/2}=1/2$，即 $R=\sqrt{2\log 2}$。闭距离扩张是半径 $R+r$ 的圆盘，给
+$$
+ m(r)=1-e^{-(R+r)^2/2},\qquad m'(0)=R/2=\sqrt{(\log 2)/2}.
+$$
+同质量半空间的增长率为 $1/\sqrt{2\pi}$。因为 $\log2=\int_1^2 dt/t>1/2$、$\pi>2$，有 $\log2>1/\pi$；比较两边平方得圆盘的增长率严格更大。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+扩张是 $|x_1|\le a+r$，故 $m(r)=2\Phi(a+r)-1$。令 $s=1-\Phi(a+r)$，则 $0<s<1/2$，由对称性和严格凹性 $I(m(r))=I(2s)<2I(s)=2\phi(a+r)=m'(r)$。这里严格性来自 $s$ 是 $0$ 和 $2s$ 的中点，且 $I(0)=0$。故 $\Phi^{-1}(m(r))$ 的导数始终大于 $1$，从零到任意正 $r$ 积分得 $\Phi^{-1}(m(r))>\Phi^{-1}(m(0))+r$。对两边取 $\Phi$，右边就是原质量相同的半空间的扩张质量。
+
+</div>
+
+## 第十八章
+
+[返回本章](18_product_gaussian_enlargement_and_hilbert_concentration.md)
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+每个坐标区间是紧集，可数乘积仍紧（亦可逐坐标抽子列后取对角子列）。令 $p_j=\Pr(|Z|>j)$。Chernoff 法给 $p_j\le2e^{-j^2/2}$，所以 $\sum_jp_j<\infty$；每个 $1-p_j>0$，而足够大的 $j$ 有 $-\log(1-p_j)\le2p_j$，故 $\mu(K)=\prod_j(1-p_j)>0$。在第 $j$ 坐标，离 $[-j,j]$ 最近的点把 $x_j$ 截到该区间内，误差绝对值恰为 $(|x_j|-j)_+$。因此
+$$
+ x\in K+B_2(r)\quad\Longleftrightarrow\quad
+ \sum_{j\ge1} (|x_j|-j)_+^2\le r^2.
+$$
+必要性来自逐坐标最小代价，充分性由同时取所有坐标截断点实现。若和发散，则不存在有限预算的见证。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+$S=\bigcup_m\bigcap_{j>m}\{x_j=0\}$ 是 Borel 集。给定任何前 $n$ 项，令其余坐标为零，便得到 $\pi_nS=\mathbb R^n$。$S$ 与 $B_2(r)$ 均包含于 $\ell^2$。反过来，对任意平方可和的 $x$，可取前段截断 $y\in S$ 使 $\|x-y\|_2\le r$，因此当 $r>0$ 时扩张恰为 $\ell^2$。在乘积正态下，独立事件 $\{|X_j|>1\}$ 有共同的正概率，第二 Borel–Cantelli 引理给无穷多次发生，平方和发散，所以扩张概率为零。$r=0$ 时扩张是 $S$ 本身，严格小于 $\ell^2$，概率仍为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+普通范数下梯度为 $u=e_2+e_3$，Lipschitz 常数 $\sqrt2$，而 $\sqrt{\|Q\|}=1/2$，故通用尺度为 $1/\sqrt2$。精确尺度是
+$$
+ L=\|Q^{1/2}u\|=\sqrt{4^{-2}+4^{-3}}=\sqrt5/8.
+$$
+预算见证取 $v=Q^{1/2}u/L$ 为单位输入，实际位移 $h=Q^{1/2}v=Qu/L=((1/16)e_2+(1/64)e_3)/L$；其位移范数为 $1$，$f(h)=L$。$f(X)\sim N(0,L^2)$，故所求宽度为 $L[\Phi^{-1}(0.9)-\Phi^{-1}(0.1)]=(\sqrt5/4)\Phi^{-1}(0.9)$。其正态分位宽恰好达到用精确尺度所得的界，不能用更小尺度统一覆盖这些分位点。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+两个最大值之差的绝对值至多两坐标改变量绝对值的最大者，后者不超过 $\|h\|_2$。第一坐标严格领先时单独向上移第一坐标即达等号，所以最小常数是 $1$。独立性给 $\mu(F\le s)=\Phi(s)^2$，故 $q_p=\Phi^{-1}(\sqrt p)$。实际宽度为 $\Phi^{-1}(\sqrt b)-\Phi^{-1}(\sqrt a)$，本章上界为 $\Phi^{-1}(b)-\Phi^{-1}(a)$。比较也可直接用第十八章的集合扩张：从两个坐标都 $\le s$ 出发，移动预算 $r$ 的点一定落在两个坐标都 $\le s+r$ 的方框，因而后者质量达到所需下界。中位数 $m=\Phi^{-1}(1/\sqrt2)$，精确右尾为 $1-\Phi(m+r)^2$。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+$Q^{1/2}=\operatorname{diag}(3,1,0)$，故可达位移为 $(h_1,h_2,0)$，其最小原像取第三坐标零，范数 $\sqrt{h_1^2/9+h_2^2}$。$X_3=5$ 几乎必然，$X_1,X_2$ 是相互独立的中心正态，方差分别为 $9$ 和 $1$。所以 $f(X)\sim N(500,13)$，中位数为 $500$，精确尺度 $\sqrt{13}$；第三坐标的系数 $100$ 不改变方差。位移扩张无法移动第三坐标，仍为 $\{z_3\le4\}$，质量为零。欧氏闭半径 $1$ 的扩张却是 $\{z_3\le5\}$，质量为一。两种扩张使用的是不同的预算。
+
+</div>
+
+## 第十九章
+
+[返回本章](19_infinite_gaussian_observations_and_bayes_risk.md)
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+观测方差为 $4\cdot4+4=20$，观测与信号的协方差为 $-8$，故条件均值是 $-2y/5$。条件方差由把投影成分扣除而得，
+$$
+ v=4-\frac{(-8)^2}{20}=\frac45 .
+$$
+均值估计量的方差是 $(2/5)^2\cdot20=16/5$。两者相加得 $4$，回到原信号方差。负号说明读数取反会翻转条件估计方向，但不改变解释的方差。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+奇数坐标不能观测，$r_j=1$；偶数坐标的信噪比为一，$r_j=a_j=1/2$。偶数方差总和是 $\sum_{k\ge1}2^{-2k}=1/3$，其余是 $2/3$，因而
+$$
+ R_\infty=\frac23+\frac12\cdot\frac13=\frac56,
+ \qquad E\|m(Y)\|^2=\frac16.
+$$
+缩噪后偶数方差的保留比例为 $\varepsilon^2/(1+\varepsilon^2)$，所以风险为 $2/3+\varepsilon^2/[3(1+\varepsilon^2)]$，极限是 $2/3$。奇数方向的读数再精确也不透露信号。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+事件 $\{|\xi_j|>1\}$ 相互独立、具有共同的正概率，因此由第二 Borel–Cantelli 引理发生无穷多次，给 $\xi\notin\ell^2$ 几乎必然。信号 $X\in\ell^2$；若 $Y=X+\xi$ 也在 $\ell^2$，则 $\xi=Y-X$ 必在 $\ell^2$，矛盾。另一方面，
+$$
+ \sum_j E[m_j(Y)^2]=\sum_j\frac{\lambda_j^2}{1+\lambda_j}
+ \le\sum_j\lambda_j<\infty.
+$$
+Tonelli 给 $m(Y)\in\ell^2$ 几乎必然。条件律只需以乘积 Borel 数据为输入，构造出的输出是合法的信号空间随机元；输入输出不是同一个空间。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+每个坐标剩下原方差的四分之一，全观测风险为 $1/4$。前 $N$ 个按四分之一计，后段全计，给
+$$
+ R_N=\frac14(1-2^{-N})+2^{-N}=\frac14+\frac34\,2^{-N}.
+$$
+缺口不超过 $1/100$ 等价于 $2^N\ge75$；$2^6=64$、$2^7=128$，因此最少读七个。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+由（19.7）速率已经是 $\varepsilon$。令 $h=\varepsilon^{1/3}$，可将精确和写成 Riemann 和：
+$$
+ \frac{R_\infty(\varepsilon)}{\varepsilon}
+  =h\sum_{j\ge1}f(hj),\qquad f(t)=\frac{t^2}{1+t^6}.
+$$
+对每个固定 $A\ge2$，$[0,A]$ 上的该和因连续性收敛到积分。右尾用 $f(t)\le t^{-4}$：对 $h\le1$，若 $J=\lfloor A/h\rfloor$，则 $h\sum_{j>J}(hj)^{-4}\le\int_{hJ}^\infty t^{-4}\,dt\le 1/[3(A-1)^3]$，故可以随后让 $A\to\infty$。在积分中代换 $u=t^3$，得到 $\tfrac13\int_0^\infty (1+u^2)^{-1}\,du=\pi/6$。这给出了速率前的常数。
+
+</div>
+
+## 第二十章
+
+[返回本章](20_gaussian_posterior_equivalence_and_information.md)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+只有前两项非零，因此互信息是 $\tfrac12(\log 4+\log9)=\log 6$。这两项的方差缩减比例依次为 $3/4$ 和 $8/9$，故
+$$
+ \mathrm{KL}(\mu_y\|\mu)
+ =\log6-\frac{59}{72}
+ +\frac12\left(\frac{m_1(y)^2}{\lambda_1}+\frac{m_2(y)^2}{\lambda_2}\right).
+$$
+括号内的期望是 $3/4+8/9=59/36$，刚好抵消常数里的扣除项。也就是说，互信息是这个依赖数据的相对熵的平均值，不是每次更新的精确熵代价。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+$q_j=j^{-\gamma}\le1$，所以 $q_j/2\le a_j\le q_j$。中心取零时，由对角判据，两律等价当且仅当 $\sum_jj^{-2\gamma}<\infty$，即 $\gamma>1/2$；其余情况下奇异。实际后验几乎必然等价当且仅当 $\sum_jj^{-\gamma}<\infty$，即 $\gamma>1$。在 $1/2<\gamma\le1$，全零数据给公式版本的均值为零，所以这个版本在该点确与先验等价。该点概率为零（已经包含于第一个非退化正态读数恰为零的事件），条件律在此可以改版本；结果不违背几乎处处的定理。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+每个坐标都有 $q_j=\varepsilon^{-2}$，方差保留比例为 $\varepsilon^2/(1+\varepsilon^2)$，因此
+$$
+ R_\infty=\frac{\varepsilon^2}{1+\varepsilon^2}\sum_{j\ge1}2^{-j}
+ =\frac{\varepsilon^2}{1+\varepsilon^2}.
+$$
+取 $\varepsilon$ 足够小便可使风险任意小。但对每个固定的 $\varepsilon>0$，无穷多个信噪比是同一个正常数，$\sum_jq_j=\infty$。定理 20.1 给出奇异性，而（20.3）是同一个正数无穷次相加。风险平均时乘了迅速衰减的 $\lambda_j$，信息计算没有这一因子。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+这里 $q_j=j^{-2}$，$b_j\ne0$，$k_j=b_j\lambda_j/(1+j^{-2})$ 不为零。取 $y_j=\sqrt{\lambda_j}\,j^{-1/3}/k_j$，则 $m_j(y)=\sqrt{\lambda_j}\,j^{-1/3}$，确在 $H$ 中，因为其平方和不超过 $\sum_j2^{-j}$。方差变化满足 $\sum a_j^2<\infty$；但 $\sum_jm_j(y)^2/\lambda_j=\sum_jj^{-2/3}=\infty$，所以此点的后验版本与先验奇异，条件相对熵无穷。互信息却有限，因为 $\sum_jq_j<\infty$，而这一个指定数据值是零概率点，且不同的正则条件律版本可以在这里不同。它说明不能把几乎处处的等价表述加强为对每个形式上允许的数据值都等价。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+对任意 $x\ge0$，积分 $\log(1+x)=\int_0^x (1+t)^{-1}\,dt$，用 $1-t\le (1+t)^{-1}\le1$ 得 $x-x^2/2\le\log(1+x)\le x$。分别将 $x=c2^{-j}$ 代入并对 $j>N$ 求和；$\sum_{j>N}2^{-j}=2^{-N}$，$\sum_{j>N}4^{-j}=4^{-N}/3$。再乘以互信息公式的 $1/2$，恰是所需界。误差的量级为 $4^{-N}$，故缺口首项是 $\tfrac c2\,2^{-N}$。
+
+</div>
+
+
+## 第二十一章
+
+[返回本章](21_brownian_l2_small_ball_and_laplace_steepening.md)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+令 $z=\sqrt{2s}$，利用 $\log\cosh z=z^2/2-z^4/12+O(z^6)$、$\log(\sinh z/z)=z^2/6-z^4/180+O(z^6)$，得到
+$$
+ \log\phi_W(s)=-s/2+s^2/6+O(s^3),\qquad
+ \log\phi_G(s)=-s/6+s^2/90+O(s^3).
+$$
+负一次系数是均值，二次系数的两倍是方差。运动的均值、方差为 $1/2,1/3$，桥为 $1/6,1/45$。均值大幅改变，然而小尾的对数首项取决于 $s\to\infty$，不能只从 $s=0$ 的这些系数读取；它们在（21.3）恰好相同。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+过程 $W(Tu)$ 作为 $u\in[0,1]$ 上的函数，与 $\sqrt T W(u)$ 同律。钉在 $T$ 的桥 $W(Tu)-u W(T)$ 同样与 $\sqrt T G(u)$ 同律。在积分换元 $t=Tu$ 时又有 $dt=T\,du$，故 $[0,T]$ 上的平方积分与 $T^2 X_V$ 同律，而 $L^2$ 范数与 $T\|V\|_2$ 同律。$P(\|V\|_{L^2[0,T]}\le\varepsilon)$ 于是等于 $P(\|V\|_{L^2[0,1]}\le\varepsilon/T)$；乘 $\varepsilon^2$ 取对数极限为 $-T^2/8$。若先用时间长度归一化能量，则定义不同，不应套用这个系数。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+设 $Y_k=\sqrt{\lambda_k}N_k$。事件就是 $Y$ 进半径 $\varepsilon$ 的 Euclidean 球，$Y$ 的联合密度在零连续且为 $(2\pi)^{-m/2}\prod_k\lambda_k^{-1/2}>0$。令 $Y=\varepsilon z$，积分的首项为这个密度乘单位球体积再乘 $\varepsilon^m$。因而固定 $m$ 时 $\varepsilon^2\log P(X_m\le\varepsilon^2)\to0$。这没有得到（21.3）的非零指数；必须随半径缩小保留越来越多坐标，不能交换固定截断与小球极限。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+平方能量 $X$ 是 $d$ 个独立的 $X_W$ 的和，所以 $\phi(s)=\phi_W(s)^d$，$\log\phi(s)/\sqrt s\to-d/\sqrt2$。引理 21.2 给 $\varepsilon^2\log P(X\le\varepsilon^2)\to-d^2/8$。若只让每个坐标都有独立的半径 $\varepsilon$，那是方盒式条件，允许总能量达 $d\varepsilon^2$；真正的能量条件要分摊同一 $\varepsilon^2$，所以不能把每个半径都保持不变然后乘概率。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+对 $s>0$ 有 $E_s X_W=-\phi_W'(s)/\phi_W(s)$；可在局部正 $s$ 处由 $X e^{-sX}$ 有界交换积分和导数。由 $\log\phi_W=-(1/2)\log\cosh\sqrt{2s}$，
+$$
+ E_s X_W=\frac{\tanh\sqrt{2s}}{2\sqrt{2s}}.
+$$
+因此 $\sqrt{s}E_sX_W\to1/(2\sqrt2)=a/2$，与负倾斜下 $\sqrt s X_W$ 的集中位置一致。这一核对不是只靠期望就声称有集中，而是与引理的双侧指数估计吻合。
+
+</div>
+
+## 第二十二章
+
+[返回本章](22_brownian_uniform_small_ball_and_killed_heat_kernel.md)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+在 $(0,L)$ 上的正交函数为 $\sqrt{2/L}\sin(j\pi y/L)$，到时刻一的衰减系数为 $e^{-j^2\pi^2/(2L^2)}$。积分终点后偶数项为零，奇数项的正弦积分为 $2L/(j\pi)$，故
+$$
+ P_{\alpha L}(\tau>1)=\frac4\pi\sum_{j\ge1,\ j\ {\rm odd}}
+       \frac{\sin(j\pi\alpha)}j e^{-j^2\pi^2/(2L^2)}
+ \sim \frac4\pi\sin(\pi\alpha)e^{-\pi^2/(2L^2)} .
+$$
+固定内点比例保证第一个正弦严格为正，剩余项由更快的指数率控制。若初点落在边界，第一项也消失，问题不再处于此固定内点情形。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+置 $L=(a+b)\varepsilon$、$\alpha=a/(a+b)$。将区间平移到 $(0,L)$，起点和指定终点都成为 $\alpha L$。照（22.3）用终点窗口夹逼，所得概率是该点的杀死热核对角元除以自由热核对角元 $1/\sqrt{2\pi}$，即
+$$
+ \frac{2\sqrt{2\pi}}{(a+b)\varepsilon}
+  \sum_{j\ge1}\sin^2(j\pi\alpha)e^{-j^2\pi^2/(2(a+b)^2\varepsilon^2)}.
+$$
+最低频系数为 $\sin^2(\pi\alpha)>0$，故保留 $j=1$ 即为乘性首项，$\varepsilon^2$ 乘对数趋到 $-\pi^2/[2(a+b)^2]$。若 $a=b=1$，只剩奇数，便回到（22.2）。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+对任一 $V=W,G$，一致小球的 $\varepsilon^2$ 对数系数是 $-\pi^2/8$；平方积分范数的小球系数是 $-1/8$。因此 $\varepsilon^2\log\bigl[P(\|V\|_\infty\le\varepsilon)/P(\|V\|_2\le\varepsilon)\bigr]\to-(\pi^2-1)/8$。区间长度是一，逐路径 $\|V\|_2\le\|V\|_\infty$，所以分子事件包含于分母事件，对数应非正，与结果一致。用另一时间长度时需先相应地重算两把半径尺。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+（22.3）的核在 $y=\alpha\varepsilon$ 时，第一模态为 $\varepsilon^{-1}e^{-\pi^2/(8\varepsilon^2)}\cos(\pi\alpha/2)$。固定 $|\alpha|<1$ 保证系数非零，且 $p_1(0,\alpha\varepsilon)\to1/\sqrt{2\pi}$，故
+$$
+ P(\|G_t+\alpha\varepsilon t\|_\infty<\varepsilon)
+ \sim \frac{\sqrt{2\pi}}\varepsilon\cos(\pi\alpha/2)\,e^{-\pi^2/(8\varepsilon^2)} .
+$$
+这里范数针对函数 $t\mapsto G_t+\alpha\varepsilon t$；若 $|\alpha|\ge1$，指定末端已不在开窗内，所以严格不越界的概率为零。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+条件密度在 $u\in(-1,1)$ 处为 $\varepsilon K_1^\varepsilon(0,\varepsilon u)/P_0(\tau_\varepsilon>1)$。提出首模态公共指数后，分子一致趋向 $\cos(\pi u/2)$，分母的对应首项趋于 $4/\pi$；余项由高频指数尾和在整个窗口一致控制。得到极限密度 $(\pi/4)\cos(\pi u/2)$，积分确为一。该密度在中心比均匀分布高，在两端为零，反映了存活路径的终点也避开了吸收墙。
+
+</div>
+
+
+## 第二十三章
+
+[返回本章](23_gaussian_shifted_small_balls_and_cameron_martin_cost.md)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+正方向构成平面 $x_3=0$，故 $(2,-1,0)$ 的 Cameron–Martin 平方代价是 $4/4+1=2$，极限比为 $e^{-1}$。$(0,0,1/5)$ 离支撑平面恰为 $1/5$；由于用的是开球，$r\le1/5$ 就没有质量，极限为零。$r>1/5$ 时平面截面是半径 $\sqrt{r^2-1/25}$ 的圆盘，故概率又为正。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+每项 $h_j^2/\lambda_j=4^{-j}$，所以 $S_N=(1-4^{-N})/3$。$b_N$ 有 $N$ 个系数一，普通范数为 $\sqrt N$。取对数后（23.2）给
+$$
+ 0\le\log R_r(h)+1/6\le4^{-N}/6+r\sqrt N .
+$$
+对小于 $1/4$ 的半径，取 $N=\lceil\log_4(1/r)\rceil$，第一项至多 $r/6$，第二项为 $O(r\sqrt{\log(1/r)})$。这只是用有限投影得到的误差上界，不必须等于真正的校正项。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+$k_j^2/\lambda_j=1/16$，所以 $S_N=N/16$。$b_N$ 的系数为 $2^{j-2}$，有
+$$
+ \|b_N\|^2=(4^{N+1}-4)/48\le4^N/12.
+$$
+因此 $\log R_r(k)\le-N/32+r\,2^N/\sqrt{12}$。取题定 $N$ 时 $r2^N\le1$，且 $N>\log_2(1/r)-1$，有 $R_r(k)\le e^{1/32+1/\sqrt{12}}r^{1/(32\log2)}$。证明只给一个有用的上界指数，没有相应下界，所以不能据此辨认精确幂指数。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+$\|h_j\|_C=1$，而 $\|h_j\|=\sqrt{\lambda_j}\to0$。固定 $r>0$，条件于除第一个正方差坐标之外的所有坐标后，$\|x\|=r$ 要求一个连续正态变量的平方等于常数，概率为零。现在 $h_j\to0$ 时，除在边界 $\|x\|=r$ 以外，$1_{\{\|x-h_j\|<r\}}\to1_{\{\|x\|<r\}}$，有界收敛给 $R_r(h_j)\to1$。但对每个固定 $j$，式（23.1）让 $r\downarrow0$ 得到 $e^{-1/2}$。所以对每一个半径，单位球上相应误差的上确界至少为 $1-e^{-1/2}$，不随半径一起消失。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+代入（23.4）得到 $R_r(h)\le e^{-(2r)^2/(2r^2)}=e^{-2}$。反过来当 $0<a\le1$ 且 $R_r(h)\ge a$，取对数有 $(\|Q_Nh\|-r)_+\le\sqrt{2\lambda_{N+1}\log(1/a)}$，所以
+$$
+ \|Q_N h\|\le r+\sqrt{2\lambda_{N+1}\log(1/a)} .
+$$
+零尾方差时，任何超过 $r$ 的尾长度使小球比为零，故同一个公式在根号项为零时也成立。例如正的概率比下限不允许中心保持固定的尾长度同时移入方差趋零的方向。
+
+</div>
+
+## 第二十四章
+
+[返回本章](24_posterior_small_ball_modes_and_penalized_estimation.md)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$CL^*=(4,1,0,\ldots)^\top$，$S=4+1+1=6$，故 $m(y)=(2,1/2,0,\ldots)^\top$。头两维的后验协方差为
+$$
+ \begin{pmatrix}4&0\\0&1\end{pmatrix}
+ -\tfrac16\begin{pmatrix}16&4\\4&1\end{pmatrix}
+ =\begin{pmatrix}4/3&-2/3\\-2/3&5/6\end{pmatrix}.
+$$
+其余坐标从未进入观测，与头两维和观测噪声原本独立，所以保持中心零、原方差并与前两维的后验独立。即使先验头两维独立，知道它们的带噪和也会诱导负协方差。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+数据项只看 $h_1$，其余方向在最小化时皆置零，否则白白增加先验代价。令 $t=h_1^2\ge0$，需最小化 $\tfrac12(y-t)^2+t/(2\lambda_1)$。它严格凸，无约束极小点是 $t=y-1/(2\lambda_1)$，受约束时取其正部。若 $y\le1/(2\lambda_1)$，唯一中心为零；若 $y>1/(2\lambda_1)$，两个中心是 $\pm\sqrt{y-1/(2\lambda_1)}e_1$。门槛正好时 $t$ 仍只能为零。由定理 24.2，这不是两条候选曲线的简单排序，而确实是全部强小球众数。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+展开两项损失的差，在 $m=m(y)$ 与方向 $v$ 处，线性项是
+$$
+ \langle m,v\rangle_C+\tau^{-2}\langle Lm-y,Lv\rangle .
+$$
+由例题里的正规方程（或代入 $m=CL^*S^{-1}y$ 与 $Lm-y=-\tau^2S^{-1}y$）此和为零。因此
+$$
+ J(m+v)-J(m)=\tfrac12\|v\|_C^2+\tfrac1{2\tau^2}\|Lv\|^2 .
+$$
+若 $Lv=0$，仍有先验代价；观测有响应时还要加上该响应平方。这也直接证明同半径的后验概率比趋于这个代价差的负指数。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+在中心高斯律下，无穷多个正方向的标准化坐标 $X_j/\sqrt{\lambda_j}$ 独立标准正态，平方具有均值一。由大数律，其平方部分和增长到无穷，所以 $\mu(\mathcal H_C)=0$。后验密度处处严格正且有限，故 $\nu\sim\mu$，也有 $\nu(\mathcal H_C)=0$。但有限的 $J$ 只在 $\mathcal H_C$ 取得，定理 24.2 给全部强众数都在其中。若 $h\in M\setminus\mathcal H_C$，引理 23.1 仍给 $\mu(B(h,r))>0$（任意 $r>0$），因此后验球也正。只是（24.2）的标准化概率趋零，远不及众数球，并非附近没有样本。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+损失依赖 $h_1^2$，原高斯律自反对称，因此后验也自反对称。后验的二阶矩有限，因为其对先验密度比有统一上界，故均值存在且是零。由练习 24.2 两个强众数是 $\pm\sqrt2\,e_1$。零点代价 $J(0)=9/2$；两处众数的损失为 $1/2$、先验代价为 $2$，总计 $5/2$。所以零球除以任一个众数球的概率比趋 $e^{5/2-9/2}=e^{-2}$。均值在两侧之间，不表示居中的可行曲线有最高的小球质量。
+
+</div>
+
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+代入例题 25.4 的矩阵，新前两维协方差为
+
+$$
+ \begin{pmatrix}2&1/2\\1/2&1/2\end{pmatrix}.
+$$
+
+唯一非平凡相对方差比为 $\rho=3$，方向白化标量 $Z(u;x)=(\langle x,e_1\rangle+2\langle x,e_2\rangle)/\sqrt2$。由（25.4），密度比为 $3^{-1/2}\exp[Z(u;x)^2/3]$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+将 $\rho=4$ 代入（25.6）和（25.7），得到
+
+$$
+ D_{\rm KL}(Q\|P)=\tfrac12(3-\log4),\qquad
+ D_{\rm KL}(P\|Q)=\tfrac12(-3/4+\log4),\qquad
+ h(P,Q)=\sqrt{4/5}.
+$$
+
+两种相对熵不同，亲和度则对两者的互换保持对称。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+相对方差比为二和二分之一，取逆后仅互换两者。并且 $\log2+\log(1/2)=0$。由（25.6），$D_{\rm KL}(Q\|P)=\frac12[(2-1)+(1/2-1)]=1/4$。反向公式的方差比取逆后给完全相同的和，因此也为 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+对有限截断方向 $u^{(m)}=\sum_{i\le m}\langle u,e_i\rangle e_i$，式（25.2）的 $P$ 方差为 $\sum_{i\le m}\langle u,e_i\rangle^2=\|u^{(m)}\|^2$。平方均值收敛保证方差趋于 $\|u\|^2$，证明所述公式。若 $H$ 无限维，正交基上的白化坐标在 $P$ 下是独立标准正态，由大数律，平方的样本平均趋向一，故平方和几乎必然无穷大。以这些坐标构造的整个标准化序列一般不属于 $H$，但每个固定方向都仍有合法的标量极限。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+相对算子允许半正定，命题 25.1 的截断坐标构造和协方差式仍成立，因为其证明只需要相对算子有界和非负。设相对单位方向 $u$ 在 $Q$ 下方差为零，则 $Z(u)=0$ 在 $Q$ 下几乎必然。在 $P$ 下该坐标是标准正态，所以 $P(Z(u)=0)=0$。共同 Borel 版本使事件 $\{x:Z(u;x)=0\}$ 可测，它在一律下概率一而在另一律下概率零，正是互相奇异的证据。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$\rho_j-1=j^{-3/4}$，平方和 $\sum_j j^{-3/2}$ 有限，故由（26.2）两律等价。但该相对扰动是正算子，其迹类判据是特征值之和有限，而 $\sum_jj^{-3/4}$ 发散。因此 $K$ 为 Hilbert–Schmidt 算子但非迹类。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+所有 $\rho_j$ 都在 $[1/2,1)$ 内，所以 $S$ 有统一正下界 $1/2$ 和上界一；$\rho_j-1\to0$，相对对角扰动紧。然而
+
+$$
+ \sum_j(\rho_j-1)^2=\frac14\sum_j j^{-1}=\infty.
+$$
+
+定理 26.2 因此给两律奇异。这表明所有相对方差均正且趋近一，尚不足以保证无穷维等价。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+在（26.3）中，随机中心化部分为 $\frac12\sum_j\alpha_j(Z_j^2-1)$。各坐标独立且 $\operatorname{Var}_P(Z_j^2)=2$，所以全部随机级数的方差是 $\frac12\sum_j\alpha_j^2<\infty$。保留第 $m$ 项之后的尾部，其方差正是
+
+$$
+ \frac12\sum_{j>m}(1-\rho_j^{-1})^2.
+$$
+
+由平方可和性，该尾部方差趋零，故随机级数的平方均值收敛也可直接这样核对。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+对小的非负 $h$，$h-\log(1+h)=\int_0^h t/(1+t)\,dt\le h^2/2$。取 $h=j^{-\gamma}$，由（26.4）可得尾和
+
+$$
+ 0\le\frac12\sum_{j>m}(\rho_j-1-\log\rho_j)
+ \le\frac14\sum_{j>m}j^{-2\gamma}
+ \le\frac{m^{1-2\gamma}}{4(2\gamma-1)} .
+$$
+
+最后一步用下降正函数的积分比较，要求 $2\gamma>1$。这不仅证明有限，也给出截断误差量级。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+在旋转方向 $u_{2j-1}=(e_{2j-1}+e_{2j})/\sqrt2$，白化坐标为
+
+$$
+ Z_{2j-1}(x)=\frac{(2j-1)\langle x,e_{2j-1}\rangle+
+                       2j\langle x,e_{2j}\rangle}{\sqrt2}.
+$$
+
+其相对方差为 $1+1/j$，所以对应对数密度贡献为
+
+$$
+ \frac12\left[\frac{Z_{2j-1}(x)^2-1}{j+1}
+        +\frac1{j+1}-\log(1+1/j)\right].
+$$
+
+中心化独立波动具有可求和方差，而确定差值为 $O(j^{-2})$。若把所有未中心化随机平方项与所有对数方差项分别相加，确定正级数 $\sum_j\log(1+1/j)$ 已发散；随机非负级数 $\sum_j Z_{2j-1}^2/(j+1)$ 也几乎必然发散，因为它与发散调和级数 $\sum_j1/(j+1)$ 的差正是已收敛的中心化级数。因此必须按本章的方式作中心化配对。
+
+</div>

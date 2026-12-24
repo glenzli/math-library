@@ -114,6 +114,76 @@
       "title": "第二十章　把实际踩过的步子平方，能不能反推出终点的尺度"
     },
     {
+      "id": "finite-brownian-embeddings-by-interval-exits",
+      "file": "21_finite_brownian_embeddings_by_interval_exits.md",
+      "title": "第二十一章　不另扔硬币，只靠布朗首次出界能生成哪些终点"
+    },
+    {
+      "id": "call-maximal-bound-and-uniform-embedding",
+      "file": "22_call_maximal_bound_and_uniform_embedding.md",
+      "title": "第二十二章　同一个终点分布，过程曾经走多高最多能多大"
+    },
+    {
+      "id": "discrete-barycenter-maximal-embedding",
+      "file": "23_discrete_barycenter_maximal_embedding.md",
+      "title": "第二十三章　终点只有几个值，最优回撤线是一道楼梯"
+    },
+    {
+      "id": "continuous-barycenter-and-drawdown",
+      "file": "24_continuous_barycenter_and_drawdown.md",
+      "title": "第二十四章　把连续分布的尾部均值翻成回撤线"
+    },
+    {
+      "id": "finite-convex-order-and-mean-preserving-couplings",
+      "file": "25_finite_convex_order_and_mean_preserving_couplings.md",
+      "title": "第二十五章　怎样判断两张分布表能不能接成一次保均值的变化"
+    },
+    {
+      "id": "multistep-martingale-couplings-and-linear-duality",
+      "file": "26_multistep_martingale_couplings_and_linear_duality.md",
+      "title": "第二十六章　中间时刻的分布都一样，路径仍可能记得更早的事"
+    },
+    {
+      "id": "martingale-strong-laws-and-predictable-clock",
+      "file": "27_martingale_strong_laws_and_predictable_clock.md",
+      "title": "第二十七章　条件平均虽一直为零，样本平均何时真的趋零"
+    },
+    {
+      "id": "martingale-iterated-logarithm-upper-and-simple-walk-sharpness",
+      "file": "28_martingale_iterated_logarithm_upper_and_simple_walk_sharpness.md",
+      "title": "第二十八章　反复观察一条路径，为何最大波动会多一个迭对数"
+    },
+    {
+      "id": "finite-information-tree-and-martingale-representation",
+      "file": "29_finite_information_tree_and_martingale_representation.md",
+      "title": "第二十九章　有限信息树上的鞅表示与局部创新基"
+    },
+    {
+      "id": "predictable-projection-and-orthogonal-martingale-residuals",
+      "file": "30_predictable_projection_and_orthogonal_martingale_residuals.md",
+      "title": "第三十章　可预测条件投影与不能被驱动表示的正交余项"
+    },
+    {
+      "id": "doob-l-log-l-and-entropy-maximal-bounds",
+      "file": "31_doob_l_log_l_and_entropy_maximal_bounds.md",
+      "title": "第三十一章　在一次矩的端点，熵怎样控制鞅的最大值"
+    },
+    {
+      "id": "discrete-tanaka-convex-remainders-and-local-time",
+      "file": "32_discrete_tanaka_convex_remainders_and_local_time.md",
+      "title": "第三十二章　凸函数的跨越余量与离散 Tanaka 局部时"
+    },
+    {
+      "id": "filtration-enlargement-and-predictable-compensator",
+      "file": "33_filtration_enlargement_and_predictable_compensator.md",
+      "title": "第三十三章　信息扩大下的鞅与可预测补偿"
+    },
+    {
+      "id": "conditioned-random-walk-bridge-martingales",
+      "file": "34_conditioned_random_walk_bridge_martingales.md",
+      "title": "第三十四章　条件随机游走桥的漂移与鞅"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

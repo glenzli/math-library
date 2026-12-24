@@ -27,6 +27,16 @@
 19. [零点在边缘挤成什么样，温度下降又会改变什么](19_ising_zero_density_and_finite_wall_scaling.md)
 20. [先连边，再给每个连通块涂一种颜色](20_potts_random_clusters_and_edwards_sokal.md)
 21. [只重抽一条边，怎样比较整张图的连通](21_random_cluster_heatbath_and_positive_association.md)
+22. [打开原图的一条边，为什么要闭上对偶的一条边](22_planar_random_cluster_duality_and_self_dual_weights.md)
+23. [许多层菱形网络，怎样缩成一条有效边](23_series_parallel_reduction_and_diamond_fixed_point.md)
+24. [Curie–Weiss 外场、亚稳极限与自由能势垒](24_curie_weiss_spinodal_and_free_energy_barrier.md)
+25. [磁化生灭链中的亚稳首达时间](25_magnetization_birth_death_and_metastable_passage_time.md)
+26. [自旋求和之后，只剩哪些子图：Ising 的偶边与整数流](26_ising_even_subgraphs_and_integer_random_currents.md)
+27. [两份随机流合在一起，哪些源点可以换边](27_random_current_switching_and_truncated_four_point.md)
+28. [把外场接到一颗辅助自旋上，磁化就成了连通概率](28_ising_nonnegative_fields_and_auxiliary_spin.md)
+29. [扣掉各自的磁化后，什么连接还算两点传递的扰动](29_ghost_disconnection_current_covariances_and_susceptibility.md)
+30. [不必是一条链，为什么铁磁 Ising 的零点仍在圆上](30_lee_yang_circle_theorem_by_disk_contractions.md)
+31. [零点都在圆上，实外场的压力就一定光滑吗](31_zero_measures_and_field_analyticity.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -39,3 +49,13 @@
 第十四章用 Curie–Weiss 的计数与熵求平均场压力和磁化阈值；第十五章从格点 Riemann 和说明高温正态、临界四次波动、临界窗口及三种易感量尺度。
 
 第二十章从 Potts 边因子展开证明 Edwards–Sokal 耦合，读出 Ising 连通相关和固定边界磁化。第二十一章用单边热浴和共同均匀数建立参数/边界支配、两侧独立边界与有限随机簇的正关联。
+
+第二十二章用外部面和连通块数推导球面有限图的随机簇对偶；第二十三章给串并网络的等效赔率与菱形分层网络的精确连通阈值。
+
+第二十四章用外场分支确定 Curie–Weiss 亚稳极限和三半次势垒；第二十五章从热浴生灭链的精确首达式推出越阱时间的指数率。
+
+第二十六章把零场 Ising 相关改写成偶子图和整数流的源点权重；第二十七章对两份流做源点切换，从连接事件读出关联不等式与四点截断。
+
+第二十八章以辅助自旋把非负场嵌入零场模型，并用鬼点簇表示磁化；第二十九章用双流的断开事件表达截断关联和磁化率。
+
+第三十章用开圆盘非零性和副本收缩证明有限铁磁图的 Lee–Yang 圆定理；第三十一章用归一化零点测度推导磁化率、非零场解析性和零场统一缺口判据。

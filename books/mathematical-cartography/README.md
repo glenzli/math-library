@@ -25,6 +25,16 @@
 15. [椭球测地线会在什么纬度折回来](15_clairaut_turning_points_and_geodesic_quadrature.md)
 16. [沿球面边界走一圈，怎样把里面的面积读出来](16_spherical_polygon_area_boundary_primitives_and_poles.md)
 17. [椭球上的边界积分怎样算，等积球为什么不能替边](17_ellipsoidal_area_quadrature_and_authalic_edge_mismatch.md)
+18. [椭球上的保角圆锥：真尺度线应放在哪儿](18_ellipsoidal_lambert_and_minimax_scale.md)
+19. [椭球等积圆锥：斜率也要跟着调](19_ellipsoidal_albers_and_minimax_anisotropy.md)
+20. [地物沿斜方向延伸，怎样把保角带转过去](20_oblique_mercator_and_great_circle_fitting.md)
+21. [最坏变形由哪几个点决定，中央比例又该怎样选](21_minimax_spherical_belts_and_scale_calibration.md)
+22. [从直角坐标找回参考椭球的足点和高度](22_cartesian_ellipsoid_normal_height_and_inverse.md)
+23. [以站点为原点：同高点为什么落在切平面下](23_local_east_north_up_and_curvature_sag.md)
+24. [球面最近点划分为什么与空间凸包互为对偶](24_spherical_voronoi_normal_cones_and_delaunay_faces.md)
+25. [球面最近点网格的面积和最远空白怎样精确计算](25_spherical_voronoi_area_and_covering_radius.md)
+26. [球面区域的向量面积与代表点的质心改进](26_spherical_vector_area_and_centroidal_quantization.md)
+27. [给球面分区预定面积：加权最近胞的凸对偶](27_weighted_spherical_cells_and_prescribed_area_duality.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -37,3 +47,5 @@
 第十章比较球面方位图的保角和等积半径；第十一章从两张球极坐标读出过渡式、面积密度与圆直线的对应。
 
 第十四章计算墨卡托展开中不同绕数的实地弧长；第十五章用旋转对称性求椭球测地线的转点及连续经差。
+
+第二十二章用凸投影将椭球法线高的逆换算化为单调方程；第二十三章区分站心天坐标与椭球高，并求出东西、南北方向的局部弓高。

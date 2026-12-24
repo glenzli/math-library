@@ -109,6 +109,36 @@
       "title": "第十九章　酉矩阵元的 Haar 平均：从置换 Gram 矩阵读出矩"
     },
     {
+      "id": "unitary-radial-laplacian-and-weyl-denominator",
+      "file": "20_unitary_radial_laplacian_and_weyl_denominator.md",
+      "title": "第二十章　酉群的热为何不能只给每个特征角做独立扩散"
+    },
+    {
+      "id": "unitary-class-heat-kernel-and-alternating-determinant",
+      "file": "21_unitary_class_heat_kernel_and_fermionic_determinant.md",
+      "title": "第二十一章　特征标怎样把酉群的类热核写成一个行列式"
+    },
+    {
+      "id": "odd-special-orthogonal-weyl-density",
+      "file": "22_odd_special_orthogonal_weyl_density.md",
+      "title": "第二十二章　奇维旋转的固定轴，怎样改写特征角的密度"
+    },
+    {
+      "id": "even-special-orthogonal-weyl-orientation-and-pfaffian",
+      "file": "23_even_special_orthogonal_weyl_orientation_and_pfaffian.md",
+      "title": "第二十三章　偶维没有固定轴，为何同一组特征值会有两种定向"
+    },
+    {
+      "id": "compact-symplectic-spectral-coordinates-and-weyl-density",
+      "file": "24_compact_symplectic_spectral_coordinates_and_weyl_density.md",
+      "title": "第二十四章　紧辛群的共轭配对与正弦行列式"
+    },
+    {
+      "id": "symplectic-sine-projection-and-exact-trace-covariances",
+      "file": "25_symplectic_sine_projection_and_exact_trace_covariances.md",
+      "title": "第二十五章　正弦投影怎样精确数出紧辛群的迹波动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

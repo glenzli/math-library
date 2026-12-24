@@ -94,6 +94,56 @@
       "title": "第十六章　行星位涡梯度多大，才能压住层间的增长"
     },
     {
+      "id": "topographic-rossby-waves-and-stationary-resonance",
+      "file": "17_topographic_rossby_waves_and_stationary_resonance.md",
+      "title": "第十七章　水流经过固定地形，为什么有些波能留在地面坐标里"
+    },
+    {
+      "id": "topographic-form-stress-and-resonance-limits",
+      "file": "18_topographic_form_stress_and_resonance_limits.md",
+      "title": "第十八章　地形的形阻由哪一部分相位决定，小阻尼极限为何不同"
+    },
+    {
+      "id": "surface-and-bottom-ekman-layer-transport",
+      "file": "19_surface_and_bottom_ekman_layer_transport.md",
+      "title": "第十九章　风向朝东，为什么水被送到了南边"
+    },
+    {
+      "id": "ekman-pumping-and-linear-vorticity-damping",
+      "file": "20_ekman_pumping_and_linear_vorticity_damping.md",
+      "title": "第二十章　不同地方的表层水错开后，深层水怎样补上"
+    },
+    {
+      "id": "sverdrup-interior-transport-and-basin-compatibility",
+      "file": "21_sverdrup_interior_transport_and_basin_compatibility.md",
+      "title": "第二十一章　内海的风驱输运已算出，为什么海岸仍接不上"
+    },
+    {
+      "id": "stommel-western-boundary-layer-and-dissipation",
+      "file": "22_stommel_western_boundary_layer_and_dissipation.md",
+      "title": "第二十二章　底摩擦几乎为零，回流为什么反而挤到西岸"
+    },
+    {
+      "id": "munk-lateral-viscosity-and-two-boundary-layers",
+      "file": "23_munk_lateral_viscosity_and_two_boundary_layers.md",
+      "title": "第二十三章　把底摩擦换成水平黏性，为什么两岸都要补一层"
+    },
+    {
+      "id": "munk-return-jet-and-viscous-dissipation",
+      "file": "24_munk_return_jet_and_viscous_dissipation.md",
+      "title": "第二十四章　西岸的最快回流为什么不再贴着岸"
+    },
+    {
+      "id": "mixed-western-layers-and-root-transition",
+      "file": "25_mixed_western_layers_and_root_transition.md",
+      "title": "第二十五章　底摩擦和水平黏性都在，西岸回流还会反向吗"
+    },
+    {
+      "id": "mixed-dissipation-and-no-slip-crossover",
+      "file": "26_mixed_dissipation_and_no_slip_crossover.md",
+      "title": "第二十六章　同样的海盆能量收支，两种摩擦各拿走多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

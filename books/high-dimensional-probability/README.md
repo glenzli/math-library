@@ -27,6 +27,14 @@
 17. [先叠方差矩阵，还是先挑每次最坏的方向](17_matrix_bernstein_and_covariance.md)
 18. [噪声只占少数方向，尾界不必为所有维度买单](18_intrinsic_dimension_matrix_bernstein.md)
 19. [函数观测可以有无限维，样本方差仍能衡量](19_hilbert_covariance_and_fourth_moment_truncation.md)
+20. [高斯尺拉过一个扁椭球，要看全部方向还是看能量](20_gaussian_ellipsoid_uniform_stretch.md)
+21. [高斯样本协方差的有效秩，哪两项都不能省](21_sharp_gaussian_covariance_effective_rank.md)
+22. [随机少看一些坐标，哪些距离仍会保持](22_gaussian_johnson_lindenstrauss_and_subspaces.md)
+23. [把最小二乘压成小表，解会偏多少](23_gaussian_sketch_least_squares_and_exact_risk.md)
+24. [从一组随机正交方向读数，为什么能少掉重复测量的波动](24_haar_projection_beta_and_covariance.md)
+25. [正交压缩的尾界与只丢掉少数方向时的误差极限](25_orthogonal_embedding_tail_and_fixed_codimension.md)
+26. [高斯随机值域近似与幂迭代误差](26_gaussian_range_finder_and_power_iteration_error.md)
+27. [半正定矩阵去除子空间后的迹估计与相对方差](27_deflated_trace_estimation_psd_relative_variance.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -43,3 +51,11 @@
 第十六章用迹指数和 Golden–Thompson 推出有界谱宽度的矩阵 Hoeffding 界；第十七章用 Lieb 凹性保留方差方向，得到矩阵 Bennett–Bernstein 与有界样本二阶矩浓缩。
 
 第十八章减去常数迹，用双曲余弦得到以方差有效秩作前因子的矩阵 Bernstein 界。第十九章经递增投影把界延伸到 Hilbert 二阶矩，区分有界观测与四阶矩截断带来的波动和偏差。
+
+第二十章给高斯极值比较加上依方向变化的共同噪声，控制任意椭球上两侧的统一伸缩误差。第二十一章用它得到高斯协方差的有效秩速率，证明两段下界及概率一致性的门槛，并处理无限维与用样本均值去中心的情形。
+
+第二十二章从卡方指数矩和球面网推出有限点距离、固定子空间与有限子空间族的统一高斯嵌入。第二十三章用近似等距和残差正交性证明压缩最小二乘的高概率误差，再用高斯独立块算固定设计的精确期望与临界发散。
+
+第二十四、二十五章用正交不变随机子空间得到固定长度的精确 Beta 方差与方向间协方差、保迹守恒；从卡方比推导相对熵尾界和固定子空间嵌入，互补投影近满维改善及固定余维的非正态 Wishart 型联合极限。
+
+第二十六章由奇异值分块证明高斯随机值域的确定性残差界、伪逆二阶矩、过采样期望误差与幂迭代间隔改进。第二十七章将其用于半正定矩阵精算主子空间和独立残余迹探测，给无偏性、相对方差和独立中位数的高概率乘向量复杂度。

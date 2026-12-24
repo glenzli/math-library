@@ -119,6 +119,106 @@
       "title": "第二十一章　有限平面里不让三点排成一线"
     },
     {
+      "id": "rational-normal-curves-hankel-minors-and-osculation",
+      "file": "22_rational_normal_curves_hankel_minors_and_osculation.md",
+      "title": "第二十二章　有理正规曲线：高维里的点、方程和接触阶"
+    },
+    {
+      "id": "binary-forms-apolarity-and-secant-ranks",
+      "file": "23_binary_forms_apolarity_and_secant_ranks.md",
+      "title": "第二十三章　二元齐次式的幂分解：为什么切线极限不等于割线分解"
+    },
+    {
+      "id": "two-view-epipolar-geometry-and-exact-triangulation",
+      "file": "24_two_view_epipolar_geometry_and_exact_triangulation.md",
+      "title": "第二十四章　两张中心投影为什么只留下一条配对直线"
+    },
+    {
+      "id": "projective-camera-pairs-and-planar-degeneracy",
+      "file": "25_projective_camera_pairs_and_planar_degeneracy.md",
+      "title": "第二十五章　从秩二关系重建相机，平面又为什么会让它不唯一"
+    },
+    {
+      "id": "rational-normal-duals-and-discriminant-singularities",
+      "file": "26_rational_normal_duals_and_discriminant_singularities.md",
+      "title": "第二十六章　切超平面怎样组成一个带奇点的判别超曲面"
+    },
+    {
+      "id": "secant-tangent-spans-and-multiple-double-root-duals",
+      "file": "27_secant_tangent_spans_and_multiple_double_root_duals.md",
+      "title": "第二十七章　割线簇的切超平面，为什么要求成对出现的重根"
+    },
+    {
+      "id": "grassmann-charts-and-general-plucker-relations",
+      "file": "28_grassmann_charts_and_general_plucker_relations.md",
+      "title": "第二十八章　把子空间写成坐标图与 Plücker 关系"
+    },
+    {
+      "id": "schubert-subspace-incidence-and-singular-loci",
+      "file": "29_schubert_subspace_incidence_and_singular_loci.md",
+      "title": "第二十九章　一个相交条件如何产生 Schubert 奇点"
+    },
+    {
+      "id": "grassmann-adjacency-and-maximal-linear-families",
+      "file": "30_grassmann_adjacency_and_maximal_linear_families.md",
+      "title": "第三十章　子空间之间的射影直线，为何只有两种极大延伸"
+    },
+    {
+      "id": "projective-three-space-from-its-line-incidence",
+      "file": "31_projective_three_space_from_its_line_incidence.md",
+      "title": "第三十一章　只知道哪两条直线相交，还能找回点、平面和坐标吗"
+    },
+    {
+      "id": "grassmann-schubert-echelon-cells-and-closures",
+      "file": "32_grassmann_schubert_echelon_cells_and_closures.md",
+      "title": "第三十二章　右主元怎样给出 Schubert 胞腔与它们的闭包"
+    },
+    {
+      "id": "plucker-boundary-multiplicities-and-schubert-degrees",
+      "file": "33_plucker_boundary_multiplicities_and_schubert_degrees.md",
+      "title": "第三十三章　Plücker 超平面怎样把一个 Schubert 簇切成重数一的边界"
+    },
+    {
+      "id": "grassmann-two-plane-dual-and-pfaffian-contact-loci",
+      "file": "34_grassmann_two_plane_dual_and_pfaffian_contact_loci.md",
+      "title": "第三十四章　Grassmannian 的切超平面，为什么要找交替形式的核"
+    },
+    {
+      "id": "skew-schur-complements-and-pfaffian-singularities",
+      "file": "35_skew_schur_complements_and_pfaffian_singularities.md",
+      "title": "第三十五章　剥去不退化的交替块，Pfaffian 的奇点还剩什么"
+    },
+    {
+      "id": "harmonic-quadrangles-and-chord-polarity",
+      "file": "36_harmonic_quadrangles_and_chord_polarity.md",
+      "title": "第三十六章　只用尺子画六条边，怎样找出调和共轭点"
+    },
+    {
+      "id": "desargues-involution-of-a-conic-pencil",
+      "file": "37_desargues_involution_of_a_conic_pencil.md",
+      "title": "第三十七章　同一条直线截一束圆锥曲线，两个交点为何总成对"
+    },
+    {
+      "id": "conic-pencil-generalized-eigenvalues-and-self-polar-triangle",
+      "file": "38_conic_pencil_generalized_eigenvalues_and_self_polar_triangle.md",
+      "title": "第三十八章　两条圆锥曲线的三个退化成员，为何会给出共同的自极三角形"
+    },
+    {
+      "id": "dual-conic-common-tangents-and-real-spectrum",
+      "file": "39_dual_conic_common_tangents_and_real_spectrum.md",
+      "title": "第三十九章　圆锥曲线有四个公共点，是否也一定有四条实公切线"
+    },
+    {
+      "id": "quadrics-pencil-discriminant-and-smooth-base-intersection",
+      "file": "40_quadrics_pencil_discriminant_and_smooth_base_intersection.md",
+      "title": "第四十章　两张高维二次曲面的公共交是否光滑，为什么由束的判别根决定"
+    },
+    {
+      "id": "two-quadrics-maximal-linear-spaces-and-sign-configurations",
+      "file": "41_two_quadrics_maximal_linear_spaces_and_sign_configurations.md",
+      "title": "第四十一章　两张二次超曲面的交为什么恰有那么多极大线性空间"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

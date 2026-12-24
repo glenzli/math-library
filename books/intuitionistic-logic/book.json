@@ -99,6 +99,156 @@
       "title": "第十七章　禁止一个有限框架，为什么会把逻辑分成两边"
     },
     {
+      "id": "rieger-nishimura-ladder-and-unary-normal-forms",
+      "file": "18_rieger_nishimura_ladder_and_unary_normal_forms.md",
+      "title": "第十八章　一个命题变量为何会长成无限阶梯"
+    },
+    {
+      "id": "unary-implication-and-finite-heyting-quotients",
+      "file": "19_unary_implication_and_finite_heyting_quotients.md",
+      "title": "第十九章　先找最早的坏世界，再算出有限商"
+    },
+    {
+      "id": "godel-chain-semantics-and-variable-compression",
+      "file": "20_godel_chain_semantics_and_variable_compression.md",
+      "title": "第二十章　在线性世界里，公式只会挑出原有的几个真值"
+    },
+    {
+      "id": "finite-height-godel-logics-and-sharp-countermodel-bounds",
+      "file": "21_finite_height_godel_logics_and_sharp_countermodel_bounds.md",
+      "title": "第二十一章　只用一条公理，就能限制世界链的长度"
+    },
+    {
+      "id": "finite-tree-countermodels-and-implication-witness-pruning",
+      "file": "22_finite_tree_countermodels_and_implication_witness_pruning.md",
+      "title": "第二十二章　一般 Kripke 反模型能否只保留真正需要的蕴涵见证"
+    },
+    {
+      "id": "subformula-types-and-polynomial-space-decision",
+      "file": "23_subformula_types_and_polynomial_space_decision.md",
+      "title": "第二十三章　如何只用子公式记录来搜索直觉主义反模型"
+    },
+    {
+      "id": "finite-kripke-bisimulations-and-implication-depth",
+      "file": "24_finite_kripke_bisimulations_and_implication_depth.md",
+      "title": "第二十四章　两个有限世界何时对所有直觉主义命题都无法区分"
+    },
+    {
+      "id": "stable-kripke-partitions-and-minimal-theory-quotients",
+      "file": "25_stable_kripke_partitions_and_minimal_theory_quotients.md",
+      "title": "第二十五章　不断合并不能区分的世界，怎样得到一个最小的有限 Kripke 模型"
+    },
+    {
+      "id": "finite-heyting-nuclei-and-retained-worlds",
+      "file": "26_finite_heyting_nuclei_and_retained_worlds.md",
+      "title": "第二十六章　有限 Kripke 框架上的核，究竟保留了哪些世界"
+    },
+    {
+      "id": "nucleus-composition-and-height-bounds",
+      "file": "27_nucleus_composition_and_height_bounds.md",
+      "title": "第二十七章　两个核轮流应用，要走几步才等于同时满足"
+    },
+    {
+      "id": "frame-nuclei-joins-and-transfinite-closure",
+      "file": "28_frame_nuclei_joins_and_transfinite_closure.md",
+      "title": "第二十八章　合并一族核时，为什么要重新闭合到不再变化"
+    },
+    {
+      "id": "ordinal-chains-and-sharp-nucleus-stages",
+      "file": "29_ordinal_chains_and_sharp_nucleus_stages.md",
+      "title": "第二十九章　两个简单的核，为什么能交替到任意长的序数阶段"
+    },
+    {
+      "id": "bi-heyting-algebras-and-predecessor-subtraction",
+      "file": "30_bi_heyting_algebras_and_predecessor_subtraction.md",
+      "title": "第三十章　蕴涵问将来，余蕴涵问已经发生过什么"
+    },
+    {
+      "id": "two-way-kripke-lifting-and-finite-duality",
+      "file": "31_two_way_kripke_lifting_and_finite_duality.md",
+      "title": "第三十一章　要保住过去和将来，折叠世界就必须向两个方向抬升"
+    },
+    {
+      "id": "sheaf-forcing-and-open-truth-values",
+      "file": "32_sheaf_forcing_and_open_truth_values.md",
+      "title": "第三十二章　一个句子能在每个小邻域成立，却不必选同一个见证吗"
+    },
+    {
+      "id": "sheaf-quantifiers-and-local-lifts",
+      "file": "33_sheaf_quantifiers_and_local_lifts.md",
+      "title": "第三十三章　把局部见证沿着映射搬过去，哪些还能来回传递"
+    },
+    {
+      "id": "dense-cover-sheaves-and-regular-open-sites",
+      "file": "34_dense_cover_sheaves_and_regular_open_sites.md",
+      "title": "第三十四章　一个开集少了一条稀薄边界，截面还能恢复吗"
+    },
+    {
+      "id": "dense-closure-and-boolean-subobjects",
+      "file": "35_dense_closure_and_boolean_subobjects.md",
+      "title": "第三十五章　给一个局部成员关系取补，要在哪个开集里算"
+    },
+    {
+      "id": "alexandrov-sheaves-and-kripke-transition-diagrams",
+      "file": "36_alexandrov_sheaves_and_kripke_transition_diagrams.md",
+      "title": "第三十六章　每个世界有最小邻域时，怎样从层读出转移图"
+    },
+    {
+      "id": "dense-reflection-by-maximal-worlds",
+      "file": "37_dense_reflection_by_maximal_worlds.md",
+      "title": "第三十七章　要让截面沿稠密开集唯一延拓，有限世界中只须留下什么"
+    },
+    {
+      "id": "godel-translation-and-s4-persistence",
+      "file": "38_godel_translation_and_s4_persistence.md",
+      "title": "第三十八章　把直觉主义蕴涵放进盒子，是让它检查哪些未来"
+    },
+    {
+      "id": "grzegorczyk-frames-and-finite-intuitionistic-validity",
+      "file": "39_grzegorczyk_frames_and_finite_intuitionistic_validity.md",
+      "title": "第三十九章　去掉循环与无限上升，哪些模态公式才会变真"
+    },
+    {
+      "id": "here-and-there-and-equilibrium-models",
+      "file": "40_here_and_there_and_equilibrium_models.md",
+      "title": "第四十章　固定“彼处”的答案，为什么还要削减“此处”"
+    },
+    {
+      "id": "strong-equivalence-and-context-witnesses",
+      "file": "41_strong_equivalence_and_context_witnesses.md",
+      "title": "第四十一章　两套规则答案一样，换进别的地方还一样吗"
+    },
+    {
+      "id": "friedman-parameter-translation-and-freshness",
+      "file": "42_friedman_parameter_translation_and_freshness.md",
+      "title": "第四十二章　把矛盾换成一个目标，原推导怎样还能走通"
+    },
+    {
+      "id": "arithmetic-conservation-with-decidable-matrices",
+      "file": "43_arithmetic_conservation_with_decidable_matrices.md",
+      "title": "第四十三章　经典算术证明了总有一个见证，何时可搬到直觉主义算术"
+    },
+    {
+      "id": "projective-unifiers-and-admissible-rule-covers",
+      "file": "44_projective_unifiers_and_admissible_rule_covers.md",
+      "title": "第四十四章　找一个最一般的替换，让可容许性变成普通推导"
+    },
+    {
+      "id": "horn-closure-and-explicit-projective-unifiers",
+      "file": "45_horn_closure_and_explicit_projective_unifiers.md",
+      "title": "第四十五章　先关上事实的闭包，再写出最一般的 Horn 替换"
+    },
+    {
+      "id": "minimal-logic-and-fallible-worlds",
+      "file": "46_minimal_logic_and_fallible_worlds.md",
+      "title": "第四十六章　允许出现矛盾的世界，并不等于任意命题都在那里成立"
+    },
+    {
+      "id": "atomic-explosion-and-relative-intuitionistic-recovery",
+      "file": "47_atomic_explosion_and_relative_intuitionistic_recovery.md",
+      "title": "第四十七章　恢复有限个原子的爆炸规则，就足以恢复哪些直觉主义结论"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

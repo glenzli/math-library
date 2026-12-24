@@ -1270,3 +1270,675 @@ $$
 其余分区的 $k,n_S$ 固定。旧组计数因子 $n_S+\gamma/K$ 趋于 $n_S$，新组因子 $(K-k)\gamma/K$ 趋于 $\gamma$，各密度比和 $K$ 无关。故极限权重分别为 $n_S m(S\cup\{i\})/m(S)$ 与 $\gamma\,m(\{i\})$，再对这些量归一。只看先验而没有数据密度因子时，第一条记录占一个组，第二条按 $1:\gamma$ 选择旧组与新组，所以同组概率趋于 $1/(1+\gamma)$。练习 28.1 的精确式 $(1+\gamma/K)/(1+\gamma)$ 也给同一极限。
 
 </div>
+
+
+## 第二十九章
+
+[返回本章](29_dirichlet_process_gaussian_mixtures_and_truncation.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+第一条总会开组，第二条加入它的概率为 $1/(\gamma+1)$。同组二者减去相同的均值，差只剩两个独立观测噪声之差，方差 $2\sigma^2$。异组时两个均值从连续 $H$ 独立获得，差多了方差 $2\tau^2$，总方差为 $2(\sigma^2+\tau^2)$。两种差的分布都连续且支持全实轴，恰等于零的机会都为零；即使差很小，也不是必然同组。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+联合界要求 $40(2/3)^M\le0.01$，即 $M\ge\log4000/\log(3/2)$，最小整数是 $21$。平均后验界为两倍联合界，所以要求 $80(2/3)^M\le0.01$，得 $M\ge\log8000/\log(3/2)$，最小整数是 $23$。这些是按该简单证书选择的最小保留数，不排除用精确误差或更紧评估可以少留。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+令两种律均满足 $P(X=1)=Q(X=1)=\epsilon$。在 $X=0$ 下两者都设 $T=0$；在 $X=1$ 下，$P$ 固定 $T=0$ 而 $Q$ 固定 $T=1$。两种联合律只把 $\epsilon$ 从格 $(1,0)$ 挪到 $(1,1)$，故总变差为 $\epsilon$；在 $X=1$ 时，两个条件律是不同点质量，总变差为 $1$。数据边缘甚至完全一致，也不能把平均证书当成点态证书。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+先验同组与异组的赔率为 $(1/3)/(2/3)=1/2$。同组的二元读数协方差为 $I_2+\mathbf1\mathbf1^\mathsf T$，行列式 $3$，在零点密度为 $1/(2\pi\sqrt3)$；异组两个独立 $N(0,2)$ 的联合密度为 $1/(4\pi)$。边缘密度比是 $2/\sqrt3$，乘先验赔率得后验赔率 $1/\sqrt3$，故同组概率为 $1/(1+\sqrt3)$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+令 $D(X)$ 为给定数据的后验总变差。定理给 $E_{P_X} D(X)\le2\delta$，因此 $P_X(D(X)>\eta)\le\min(1,2\delta/\eta)$。给定数值时上界为 $0.002/0.05=0.04$，意思是除去最多 $4\%$ 的原模型先验预测概率质量，其余数据的后验总变差不超过 $0.05$。这个概率陈述依赖用原模型预测生成数据，并不为真实分布下任意样本自动提供同样的保证。
+
+</div>
+
+## 第三十章
+
+[返回本章](30_dp_mixture_occupied_cluster_count_inconsistency.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+乘入 $\binom nb=n!/[b!(n-b)!]$，逐项约掉阶乘得 $n/[b(n-b)]$，当固定 $b$ 而 $n\to\infty$ 时趋于 $1/b$；乘 $\gamma$ 则给 (30.1) 的系数。若 $n=2b$，每个两块分区的两块等大，遍历所有大小为 $b$ 的集合将同时遇到 $T$ 和 $T^c$，所以要除以二或选定只算其中之一。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+把两条写成同一个 $N(\mu,v)$ 均值加两个独立标准正态噪声。联合均值为 $(\mu,\mu)$，协方差为
+$$
+ \begin{pmatrix}1+v&v\\v&1+v\end{pmatrix}.
+$$
+沿 $(1,-1)$ 的特征值为 $1$，沿 $(1,1)$ 为 $1+2v$，行列式 $1+2v$。随着参数趋零，均值向量趋零、协方差和逆均趋单位阵，行列式趋一。高斯指数的二次式在固定方形上一致趋于标准二次式，所以密度一致收敛；除以方形上有正下界的 $\phi_1(x)\phi_1(y)$ 得所述密度比。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+期望中的真密度消去分母，得到 $N(m_0,1+\tau^2)$ 在 $[-R,R]$ 的概率，即
+$$
+ \Phi\left(\frac{R-m_0}{\sqrt{1+\tau^2}}\right)
+ -\Phi\left(\frac{-R-m_0}{\sqrt{1+\tau^2}}\right).
+$$
+$m_0=0,\tau^2=3,R=2$ 时是 $\Phi(1)-\Phi(-1)=2\Phi(1)-1$。扩大立方体最终包含全部一维正态概率；它趋于一，是小块边缘模型的归一化，不是把每个样本都视作来自小块模型。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+只取 $b=1$，赔率下极限至少 $1$，一块后验上极限至多 $1/(1+1)=1/2$。取到四，则赔率至少 $1+1/2+1/3+1/4=25/12$，上极限至多 $1/(1+25/12)=12/37$。任何固定的 $B$ 给的谐和和都是有限值，单靠该界仍允许正的上极限；严格证明零极限要在同一个全概率事件上先固定任意 $B$ 做 $n\to\infty$，再利用 $B$ 可任意大。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+设 $Y_i=(X_i-\theta_0)/\sigma$、$\widetilde\theta=(\theta-\theta_0)/\sigma$。真实 $Y_i$ 独立标准正态，条件观测方差为一，基准改成均值 $(m_0-\theta_0)/\sigma$、方差 $\tau^2/\sigma^2>0$ 的正态；定理允许任意这种均值与方差。潜在参数的仿射变换是一一对应，相等关系不变。将所有读数的联合密度换回原坐标，每个分区均乘同一个 Jacobian $\sigma^{-n}$，归一化时抵消。因此同一份数据的分区后验在变换前后相等，真实一成分下仍趋向不相信只有一块。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+边际为 $N(2,4)$，所以 $s(y)=-(y-2)/4$ 且 $s'(y)=-1/4$。在 $y=6$，后验均值 $6-1=5$，方差 $1-1/4=3/4$。这也等同于先验精度 $1/3$ 与观测精度 $1$ 相加所得的共轭方差。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+后验均值为 $2\tanh(2y)$，原点为零，导数是 $4[1-\tanh^2(2y)]$，在零等于四。由方差恒等式或两点均匀权重，$v_G(0)=4$。因此 $\delta_G(y)=4y+o(y)$，对小正 $y$ 有 $\delta_G(y)>y$。两个先验中心相隔很远时，轻微偏向一侧的读数会让后验从两峰的中间向该侧明显移动。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$m$ 是 $N(0,\tau^2+\sigma^2)$ 的密度，$s(y)=-y/(\tau^2+\sigma^2)$，故 $I(m)=1/(\tau^2+\sigma^2)$。最优风险为 $\sigma^2-\sigma^4/(\tau^2+\sigma^2)=\sigma^2\tau^2/(\tau^2+\sigma^2)$，恰等于该共轭模型的常数后验方差。让 $\tau^2\to\infty$，风险回到 $\sigma^2$，说明非常分散的先验几乎不能改进单次直接读数。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+分数误差 $\widehat s-s=s$，所以额外风险为 $\sigma^4 I(m)$，加回最优风险 $\sigma^2-\sigma^4 I(m)$ 后得到 $\sigma^2$，与直接用 $Y$ 相同。几何上，两种估计 $\widehat\delta=Y+2\sigma^2s(Y)$ 与 $Y$ 到后验均值 $Y+\sigma^2s(Y)$ 的距离相等，只是方向相反。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+读数 $3/2$ 离两个原子都是 $3/2$，高斯核值相同，所以后验权重仍为 $3/4,1/4$。均值为 $3/4$，由 (31.2) 得 $s(3/2)=3/4-3/2=-3/4$。修正朝零这个先验概率更大的中心方向，尽管这个读数本身并不偏向任一原子。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+此时 $r=1$、$I=\{2\}$。亦可直接看出，对所有 $\theta$，$\phi_\sigma(2-\theta)\le\phi_\sigma(0)$，仅在 $\theta=2$ 取等；对 $\theta$ 混合不可能超过这个值，只有 $\delta_2$ 能取等。其 $D_G(\theta)=\phi_\sigma(2-\theta)/\phi_\sigma(0)=e^{-(\theta-2)^2/(2\sigma^2)}$。五次重复观测在支撑上界里只留一个不同位置。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+两网格点的核值同为 $\phi_\sigma(1)$，所以混合后在零处也同为这个值，任意网格权重都给同一似然。真实最优曲线点在 $\theta=0$，给 $\phi_\sigma(0)>\phi_\sigma(1)$。这里观测包围区间退化为 $\{0\}$，只需把它纳入候选就找到了全局最大。若候选排除了它，网格上没有改进方向并不能证明原问题已最优。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+按 (32.4)，$D_{\delta_0}(\theta)=e^{-\theta^2/2}\cosh(a\theta)$。对 $a=1/2$，$\log D\le -(1-a^2)\theta^2/2\le0$，故 $\delta_0$ 全局最优。对 $a=2$，在零附近 $\log D=(a^2-1)\theta^2/2+O(\theta^4)>0$。任取一个充分小的非零 $\theta\in[-2,2]$，把少量原有质量转移给它，便因正方向导数提升似然。不需要预先算出新拟合的所有原子才能证实原方案不是最优。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+代入 (32.6) 得每观测差至多 $0.008+0.6\cdot0.04=0.032$。平均对数似然乘观测数才是总对数似然，所以五十个观测的总差最多 $50\cdot0.032=1.6$。这并不把对数分数差换成未知先验的 Wasserstein 距离或参数误差。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+两个比值为 $3/2$ 与 $4/5$，所以加权平均 $D=(3/2+4/5)/2=23/20$。方向导数是 $D-1=3/20>0$，证明可以改进，但这只是一个方向。全局差的上界需要控制所有允许中心上 $D_G$ 的上确界；拿到某处的值只能给这个上确界的下界，不能把它当作证书中的上界。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+$v=1/100,\tau^2=4$，所以 $w=400/401$。中心项为零，亲和度是 $\big(2\sqrt{400/401}/(1+400/401)\big)^{25}$。由上界得到全变差至多 $\sqrt{1-\big(2\sqrt{400/401}/(1+400/401)\big)^{50}}\approx0.00623$。尽管中心相同，后验协方差是 $w vI$ 而不是 $vI$，仍会改变密度。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+两方差相同，两个密度相等的分界是过中心连线中点、垂直于中心连线的超平面。全变差是由一侧半空间在两个分布下的概率之差。把投影到单位连线方向，两分布的标准差都是 $\sqrt v$，均值相隔 $(1-w)\|Y\|$，所以距离为 $2\Phi((1-w)\|Y\|/(2\sqrt v))-1$。中心一样时也由此得零。真正控制偏移的是位移除以单方向噪声标准差，而不是未经刻度化的欧氏距离。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$v_n=1/n$，$d_nv_n^2=1/n$，所以方差项趋零。又 $v_n\|\theta_n\|^2=1$，$v_n\|Y-\theta_n\|^2$ 的期望为 $1/n$，故 $v_n\|Y\|^2$ 依概率趋一。由 $(1-w_n)/v_n\to1$，中心项趋 $1/8$。亲和度遂依概率趋 $e^{-1/8}$，而全变差至少 $1-\mathcal A$，给出渐近的正下界 $1-e^{-1/8}$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+先验方差和观测方差相同，$w=1/2$。零观测时亲和度为 $(2\sqrt{1/2}/(1+1/2))^{d/2}$，其中括号内为 $2\sqrt2/3<1$。故亲和度趋零、全变差由下界强制趋一。即使没有中心偏移，多坐标对不变的尺度误差也极敏感。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+三个固定方向的投影仍是三维高斯序列，真实投影是零。于是三维的方差门槛 $3v_n^2\to0$，中心门槛自动满足，适用定理。原向量方差项的规模却是 $n^3v_n^2=\sigma^4 n$，亲和度趋零，联合全变差趋一。若改成 $k_n$ 个事先给定的正交方向且真值仍为零，投影近似恰要求 $k_nv_n^2\to0$，即 $k_n=o(n^2)$；这不声称事后挑出的任意方向也能如此对待。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$w=100/101$，零真值使非中心量为零。$d=1$ 时中心卡方分位数为 $z_{.975}^2$，所以覆盖是 $2\Phi(z_{.975}\sqrt{101/100})-1$，约 $0.9511$，略高于 $0.95$。这反映球心的抽样波动被收缩，而非中心偏差在零真值上不存在。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+$\sqrt d(1-w_n)=n/(n+1)\to1$，$\lambda_n=0$，所以极限覆盖 $\Phi(z_{.95}+1/\sqrt2)\approx0.9907$。没有中心偏差；在这里平方长度的随机波动是 $\sqrt d$ 阶，方差收缩对半径与球心标准化的差异恰仍看得到。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+联合亲和度如练习 33.3 依概率趋 $e^{-1/8}$，故全变差不能趋零，渐近下界为 $1-e^{-1/8}$。而对球，$\sqrt d(1-w_n)=\sqrt n/(n+1)\to0$，$\lambda_n=v_n\|\theta_n\|^2=1$，除以 $\sqrt n$ 也趋零，所以覆盖仍趋 $1-\alpha$。联合比较检测的变化比这一个统计量所检测的更细。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$u=1$，$\lambda_n=\|\theta_n\|^2/n=nc^2$，故 $\ell=c^2$。三个极限依次为 $\Phi(z_{.95}+1/\sqrt2)$、$0.95$、$\Phi(z_{.95}-3/\sqrt2)$，最后一个约为 $0.317$。当 $c=1$，会提高覆盖的幅度与信号中心偏差推高平方误差的幅度在 $\sqrt d$ 尺度上相等，故名义覆盖重现。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+基准半径为 $r_0=\sqrt{vq_d}$，收缩中心球的保证半径为 $w r_0+(1-w)B$。因为 $0<w<1$，后一个半径小于前一个当且仅当 $B<r_0$；$B=r_0$ 时相等。收缩球的频率保证用到了已知范数上界和这个新半径，而原可信球半径是 $\sqrt w\,r_0$，并不等于此校准公式。两种球各自依赖不同的保证，不能只换名称。
+
+</div>
+
+
+## 第三十五章
+
+[返回本章](35_dirichlet_histogram_density_and_posterior_risk.md)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+第二格质量后验为 $\operatorname{Beta}(2,4)$，故方差 $2\cdot4/[6^2(6+1)]=2/63$。由于 $p_1+p_2=1$ 恒成立，$\operatorname{Cov}(p_1,p_2\mid X)=-2/63$。下一读数落入第二格的概率为其后验平均质量 $2/6=1/3$；预测密度高度为 $2/3$，乘上半格宽后才是这个概率。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+此时 $p^0=u$，逼近项、均值收缩偏差均为零。$\hat p$ 的频率均值仍为 $u$，且 $E_0\|\hat p\|^2=1/m+n(1-1/m)/A^2$。代入（35.3），后验抽样的期望平方误差为
+$$
+ (m-1)\left[\frac{1-n/A^2}{A+1}+\frac n{A^2}\right],
+$$
+而后验均值的平方误差只为 $(m-1)n/A^2$。当固定 $\alpha$ 且 $m/n\to0$ 时 $A/n\to1$，前者渐近 $2(m-1)/n$，后者渐近 $(m-1)/n$。两倍来自样本频数和后验抽样各贡献一个同阶散布，并不是预测密度本身再随机抽了一次。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+仍置 $A=n+m\alpha_n$、$\xi=m\alpha_n/A$，则 $A\ge n$ 且 $\xi\to \kappa/(1+\kappa)$。后验密度的平均中心（先取后验均值再取频率期望）为 $(1-\xi)f_m^0+\xi$，它在 $L^2$ 中趋于
+$$
+ f_*=\frac1{1+\kappa}f_0+\frac{\kappa}{1+\kappa}.
+$$
+后验抽样绕该中心的总平方误差期望为（35.3）的第二、三项之和，至多 $2m/n\to0$。由三角不等式和后验 Markov 界，因此后验在 $P_0$ 概率下向 $f_*$ 集中。除非 $f_0$ 均匀，否则 $f_*\ne f_0$，所以不一致。更多样本并没有自动把同阶增长的总先验质量冲淡。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+因窗口长度一，Cauchy–Schwarz 给 $\|f_p-f_0\|_1\le\|f_p-f_0\|_2$。同时
+$$
+ \int(\sqrt{f_p}-\sqrt{f_0})^2
+ =\int\frac{(f_p-f_0)^2}{(\sqrt{f_p}+\sqrt{f_0})^2}
+ \le c^{-1}\|f_p-f_0\|_2^2 .
+$$
+因此两种距离都在 $M_n\varepsilon_n$ 尺度（乘固定常数也不变）以（35.4）的方式收缩。只用分母里的真密度下界，不需要给每个后验格高度加截断。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+格中点为 $c_j$ 时，$f_m^0=2c_j$，宽 $h=1/m$ 的单格误差 $\int_{J_j}(2t-2c_j)^2dt=4h^3/12$。总和为 $4m h^3/12=1/(3m^2)$。只要 $m=o(n)$ 且增长，固定 $\alpha$ 下抽样方差项量级为 $m/n$；因为每个 $p_j^0\le2/m$，$1-\|p^0\|^2\to1$。令两阶相配即 $m\asymp n^{1/3}$，均方量级 $n^{-2/3}$。这个风险量级没有要求 $f_0$ 在零点也有正下界。
+
+</div>
+
+## 第三十六章
+
+[返回本章](36_histogram_model_evidence_and_local_separation.md)
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$m=1$ 只含均匀密度，$M_1=1$。对 $m=2$，$p$ 均匀分布于 $[0,1]$，同一半区的两条读数给 $M_2=4\int_0^1 p^2\,dp=4/3$（另一半区对称）；不同半区则 $M_2=4\int_0^1p(1-p)\,dp=2/3$。所以证据比就是这两个数，前者支持两格、后者支持一格。两条具体读数有自己的索引，未将它们换成所有可能归类合起来的事件。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$\alpha-1/2=0$，消去（36.2）中唯一涉及 $q$ 的常数级项。$m=2$ 时 $\log\Gamma(1)-2\log\Gamma(1/2)+\tfrac12\log(2\pi)=\tfrac12\log(2/\pi)$。$m=1$ 时各 Gamma 项抵消且没有 Laplace 维数项，常数为零，与一格密度恒一相符。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+$q\to0.6$，最佳两格对数似然的每条差额是 $D((q,1-q)\|(1/2,1/2))$，所以 $\log B_n/n\to 0.6\log(1.2)+0.4\log(0.8)>0$。证据惩罚是 $\tfrac12\log n$，此例的信号提供的是 $n$ 级对数似然增益；命题 36.3 的真强度随 $n$ 靠近均匀，增益只到 $\log n$ 级，才会与该惩罚竞争。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+依次代入（36.4）得 $-0.18,0,0.22$。在中间情形，仅除以 $\log n$ 不能读出符号；再按（36.5）除以 $\sqrt{\log n}$，得到标准正态，而且极限在零没有原子。因此 $P_n(\log B_n>0)\to1/2$，$P_n(\log B_n<0)\to1/2$。固定先验对数赔率只移动一个常数，结论仍成立。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+$m_*=2$，两格的真质量分别为 $3/4,1/4$。一格为均匀，因不含真密度，后验对数赔率首阶是
+$$
+ -n\left[\tfrac34\log(3/2)+\tfrac14\log(1/2)\right]+o_{P_0}(n).
+$$
+四格与八格都能精确表示同一真密度，由（36.3）分别为 $-\log n+O_{P_0}(1)$ 与 $-3\log n+O_{P_0}(1)$。前者被指数排除，后两者只受多项式量级的赔率惩罚，不能把三种排除速度都混成同一个数。
+
+</div>
+
+
+## 第三十七章
+
+[返回本章](37_gaussian_spike_slab_inclusion_and_decision.md)
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$\kappa=3/4$，在 $y=0$ 有 $B(0)=(1+3)^{-1/2}=1/2$。先验赔率 $\pi/(1-\pi)=1/4$，所以后验赔率为 $1/8$，即 $w(0)=1/9$。等成本阈值平方为
+$$
+ \frac43[\log4+2\log4]=8\log2.
+$$
+正负幅度达到同一门槛时会给相同的纳入概率。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+后验均值为 $\kappa y/2$，方差为 $\kappa/2+\kappa^2y^2/4$。给定正阈值上的读数，其绝对值非零，故均值非零；按等成本分类时 $w=1/2$，纳入与不纳入的后验分类风险相同，可以任选。平方误差估计则有确定的最优实数 $\kappa y/2$，并不需要先在零和非零类之间作硬决定。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+纳入与不纳入的风险分别是 $3(1-w)$ 与 $w$，故要求 $w\ge3/4$。这等价于后验赔率至少为三。将（37.1）取对数，与原先赔率至少为一的条件比较，平方阈值须增加 $2\log3/\kappa$。代价更高的错误需要更多纳入证据。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+零类的预测分布为 $N(0,1)$；非零类的条件信号为 $N(\kappa y,\kappa)$，再加独立噪声便为 $N(\kappa y,1+\kappa)$。所以整体预测为
+$$
+ (1-w)N(0,1)+wN(\kappa y,1+\kappa).
+$$
+它的均值是 $w\kappa y$，预测方差为 $1+w\kappa+w(1-w)\kappa^2 y^2$。比信号的后验方差多出一份未来独立测量噪声；不对类平均的不确定性与测量噪声作重复计算。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+选前两个，后验期望错纳比例为 $(0.1+0.2)/2=0.15$。选全部四个则为 $(0.1+0.2+0.7+0.9)/4=0.475$。这两个量都来自给定数据后的后验概率。如果改成固定一个真实支持，然后在该支持下反复生成噪声，误纳比例的平均会变成另一份关于数据分布的期望。除非已经另外证明有关的频率学覆盖或控制性质，不能把前一个条件量直接当成后一个保证。两种概率的参照对象不同。
+
+</div>
+
+## 第三十八章
+
+[返回本章](38_sparse_gaussian_posterior_support_mass_and_marginal_decisions.md)
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+$d\pi_d=2,\pi_d\to0$，由定理 38.1 后验空支持质量依概率趋 $e^{-2}$。由推论 38.2，等成本支持估计完全为空的频率学概率却趋于一。此时最大概率支持确实是正确的，但整份后验仍留有约 $1-e^{-2}$ 的质量分散在各种非空支持中。只有第一项才表示完整支持的后验概率。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+后验选到任一活动坐标的概率至多为 $\sum_j w_j$。由 $w_j\le \pi_d B_j/(1-\pi_d)$ 及 $\mathbb E_0B_j=1$，这个和的期望不超过 $d\pi_d/(1-\pi_d)\to0$。所以由 Markov 不等式，后验非空支持质量依概率趋零。即使连续层方差随 $d$ 改变，零与非零的观测密度比用零类密度积分仍为一，因此这条特殊的充分条件证明不需连续层固定；定理 38.1 在 $d\pi_d\to c>0$ 时的其余步骤则没有在这里作同样推广。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+$\kappa=1/2$，零坐标的总上界量级为 $d\pi_d=d^{-1}\to0$。第二项在题设下至多为
+$$
+ d^{2+1/2}\exp[-(1/2)(16\log d)/(2(1+1/2))]
+ =d^{5/2-8/3}=d^{-1/6}\to0 .
+$$
+因此两个充分条件都成立。按例题 38.4 查看，$K=16$ 大于所需的门槛 $15$。这只验证所给模型在这条充分条件内，并不声称幅度略低于 $4\sqrt{\log d}$ 就必然无法恢复。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+积分写成
+$$
+ \frac1{\sqrt{2\pi}}\int_\mathbb R
+ \exp[-\{(y-\vartheta)^2+\kappa y^2\}/2]\,dy .
+$$
+配方有 $(y-\vartheta)^2+\kappa y^2=(1+\kappa)(y-\vartheta/(1+\kappa))^2+\kappa\vartheta^2/(1+\kappa)$。将后一项提出，前一项是一个没有归一化的正态密度，积分给 $(1+\kappa)^{-1/2}$，于是得到 $(1+\kappa)^{-1/2}\exp[-\kappa\vartheta^2/(2(1+\kappa))]$，与定理所需的表达式完全一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+证明（38.1）时已得 $\sum_j w_j\to_p c$，故后验每坐标平均误纳概率 $d^{-1}\sum_jw_j\to_p0$。但整体正确支持的后验质量趋于 $e^{-c}$，因此至少一个坐标误纳的后验概率趋 $1-e^{-c}>0$。平均 Hamming 损失给每个错坐标 $1/d$ 的代价，整表支持损失则只要有一个错坐标就计一；在维数增长时二者甚至会有不同的极限。
+
+</div>
+
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+正确后验下，十个名次 $0,\ldots,9$ 各具有条件概率 $1/10$。所以名次为零、为九的概率各为 $1/10$；从三至六一共四个名次，概率为 $4/10=2/5$。这些结果都条件于所生成的数据成立。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+退化后验使真值和每个后验样本都完全相同，因此不处理并列时，严格较小的抽样数恒为零。辅助随机化时，各值相同而各个辅助数独立连续，于是按辅助数排序，真标签可占据每个名次且概率相等；名次在 $0,\ldots,M$ 上均匀。这与退化本身是否合法无关。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+由（39.5），条件于模拟数据的平均覆盖率为 $(97-3)/(99+1)=94/100=94\%$。这是一份对后验抽样所形成的随机区间的覆盖计算，并非说每一份已抽出来的区间的真实后验质量都恰好为 $94\%$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+重复抽样时名次以各一半的概率取零或四，均值为二，方差为 $(0-2)^2/2+(4-2)^2/2=4$。正确均匀名次有五个等概率取值 $0,1,2,3,4$，均值也是二，但方差为 $(4+1+0+1+4)/5=2$。仅检查平均名次会漏掉这个错误；更完整的直方图明显区分二者。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+设数据组为事件 $B=\{Y\in\mathcal B\}$，$\mathbb P(B)>0$。由（39.4），$\mathbb P(R=r,B)=\mathbb E[1_B\mathbb P(R=r\mid Y)]=\mathbb P(B)/(M+1)$。再除以组概率，得 $\mathbb P(R=r\mid B)=1/(M+1)$。对另一组亦同。这要求分组是根据数据的规则，而不是先看真值在样本中的名次再挑组。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+条件混合表示变为普通二项分布。$M=1$ 时，$\operatorname{Bin}(1,1/2)$ 在零、一上各占一半，与均匀名次相同。$M=2$ 时，概率分别为 $1/4,1/2,1/4$，与三个名次各 $1/3$ 不同。因为 $U$ 恒为 $1/2$ 时第一矩正确，第二矩 $1/4$ 却不等于均匀分布的 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+由（40.2），$\mathbb EU=1/2,\mathbb EU^2=1/3$，所以方差为 $1/3-1/4=1/12$。这两条不能确定整个分布。例如取 $U$ 以各 $1/2$ 的概率等于 $1/2-1/\sqrt{12}$ 或 $1/2+1/\sqrt{12}$，均值与方差恰符合上述条件，两个值都在 $[0,1]$ 内，却显然不是连续均匀分布。它可通过两次抽样的名次检查，但不能通过所有抽样规模的检查。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+例题 40.3 的（40.3）给 $\mathbb E(U\mid Y=\sqrt6)=\Phi(1)$。再由二项条件均值，
+$$
+ \mathbb E(R_M\mid Y=\sqrt6)=20\Phi(1)\approx16.83 .
+$$
+正确后验时条件平均名次应为 $M/2=10$。忽略数据输出先验的程序在这一正数据情景下把真值系统地排在靠后的位置。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+每条正确实验的名次均匀于二十个取值；指定的四个极端名次合计概率为 $4/20=1/5$。条件于组内的数据，极端名次计数服从 $\operatorname{Bin}(200,1/5)$，其均值 $200/5=40$、方差 $200(1/5)(4/5)=32$。这一计算无需知道该组在整个先验预测总体中的比例，只需条件于本次组内记录数量及资料。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+两个模型的每个坐标边缘均为标准正态，故任一单坐标的条件名次都能精确均匀。取线性组合 $L=\Theta_1+\Theta_2$。真实后验的方差是 $1+1+2(1/2)=3$，近似后验却给方差二；二者均值为零。对从真后验生成的 $L$，近似分布函数给 $U=\Phi(L/\sqrt2)$，所以
+$$
+ \mathbb P(U\le\Phi(1)\mid Y)
+ =\mathbb P(L\le\sqrt2\mid Y)=\Phi(\sqrt{2/3})\ne\Phi(1).
+$$
+该概率积分变换不是均匀分布，因此由定理 40.2 与后续全矩辨识结论，必有某些抽样规模的条件名次分布不均匀。联合函数的检查能发现这里单坐标遗漏的相关结构错误。
+
+</div>
+
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+$p_{x+1}/p_x=\lambda_0/(x+1)$、$p_{x+2}/p_x=\lambda_0^2/[(x+1)(x+2)]$。代（41.3）得 $\delta(x)=\lambda_0$、$v(x)=\lambda_0^2-\lambda_0^2=0$。先验恒定即表示真实强度已知，任何观测都不会改变它的后验。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+给零计数，两原子似然分别为一和 $e^{-2}$，故强度二的后验概率 $q=e^{-2}/(1+e^{-2})=1/(1+e^2)$。于是 $\delta(0)=2q$、$v(0)=4q(1-q)$。若 $X>0$，零强度的条件似然为零，后验必在强度二，故均值二、方差零。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+后验为 Gamma$(3+4,2+1)=\operatorname{Gamma}(7,3)$，均值 $7/3$、方差 $7/9$。先验平均风险由例题 41.7 给 $a/[b(b+1)]=3/(2\cdot3)=1/2$。对同强度的未来计数，条件预测方差 $\delta(4)+v(4)=7/3+7/9=28/9$，大于该次潜强度后验方差。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+后验方差非负，由（41.3）给 $(x+1)(x+2)p_{x+2}/p_x \ge (x+1)^2 p_{x+1}^2/p_x^2$。同乘 $p_x^2/(x+1)>0$ 得目标不等式。再除以 $p_xp_{x+1}>0$，得到 $(x+2)p_{x+2}/p_{x+1}\ge(x+1)p_{x+1}/p_x$，恰为 $\delta(x+1)\ge\delta(x)$。它是 Poisson 混合边际概率的必要相容性之一。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+若 $\Lambda'$ 与 $X$ 独立，则 $\mathbb E(\Lambda'\mid X)=\mathbb E\Lambda'$、$\operatorname{Var}(\Lambda'\mid X)=\operatorname{Var}(\Lambda')$，所以在先验已知下观察原计数不能改善新强度的最小平方风险。新实验的计数 $Y'$ 的最佳预测均值亦为 $\mathbb E\Lambda'$，其方差为 $\mathbb E\Lambda'+\operatorname{Var}(\Lambda')$。命题 41.8 的改善来自两次计数共享同一个潜在强度，原观测因此携带关于未来计数条件均值的信息。两决策的目标不同。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$N$ 取零、一、二的概率分别为 $1/4,1/2,1/4$，所以期望为 $(1/4)(1)+(1/2)(1/2)+(1/4)(1/3)=7/12$。公式（42.2）给 $(1-(1/2)^3)/(3/2)=7/12$，正好一致。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+真实后验均值为 $(2+1)(0.1/0.2)=3/2$。由（42.3），未截平比率期望为 $\frac32\frac{10}{11}[1-0.8^{11}]$，小于 $3/2$。精确期望约为 $1.247$；这里只计算加一后的原始比率，若进一步截平到已知上界，期望还可能改变。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+真实后验均值与截平估计都在 $[0,2]$，故该计数位置的平方误差不超过四。按新实验的真实概率加权，它贡献至多 $4p_x=4/(2n)=2/n$，即便训练样本从未见到这个计数也成立。对低频位置强行估准每个条件均值不是控制总平均风险的必要条件。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+$L=\lceil\log1000+(e-1)\rceil=\lceil8.626\ldots\rceil=9$。式（42.6）给 $[6(10)(11)+28(10)+1]/1000=941/1000=0.941$。这条界用的是很粗的统一控制；所有截平估计与真实潜强度均在 $[0,1]$，额外风险还可以通过 $|\hat\delta-\delta|\le1$ 直接得到上界一。在更小样本时（42.6）的右边可能超过一，此时取两个合法上界中较小者即可。证明目标是随样本增大的统一收敛阶，不是声称每个有限样本的常数最优。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+同一份一个读数时，若它等于 $x+1$，分子一、分母一；若不等于 $x+1$，分子零。因此期望恰为 $p_{x+1}=q$。若分子、分母分别来自两个独立读数，则 $\mathbb E N_{x+1}=q$、$\mathbb E[(N_x+1)^{-1}]=(1-p_x)+p_x/2=1-p_x/2$，期望为 $q(1-p_x/2)$，一般与 $q$ 不同。原因在于同一批内互斥使分子非零时分母计数必为零，独立乘积公式不能使用。
+
+</div>
+
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+由命题 43.1，均值为一。二阶矩为 $(1-(1/2)^2)^{-1/2}=2/\sqrt3$。矩存在条件是 $p<1+1/R_n=3$，所以三阶矩在临界值处无穷。这里虽有有限方差，不代表更高各阶矩也有限。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+代入（43.3）， $c_n=\sqrt{(5/4)\log5}$，选择事件为 $|Z_n|>\sqrt{(5/4)\log5}$。在原假设下 $Z_n$ 标准正态，因此概率为 $2[1-\Phi(\sqrt{(5/4)\log5})]$。这个概率由给定先验宽度和证据门槛确定，并不是事前独立指定的显著性水平。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+第一种序列中 $c=2$，由（43.5），极限为 $(4-1)/2=3/2$，所以证据趋正无穷。第二种 $c=1/2$，极限为 $(1/4-1)/2=-3/8$，证据趋零。两种效应本身都趋于零，却在相对于 $\sqrt{\log n/n}$ 的尺度上位于不同一侧。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+与命题 43.5 的边界参数比较，$h=-1$。因此固定门槛 $K>0$ 的证据事件概率趋于 $\Phi(-1)$（约 $0.1587$）。改用其他固定正门槛不会改变这个极限，因为 $\log K/\sqrt{\log n}\to0$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+在原假设下每个 $Z_n$ 精确为标准正态，而（43.1）中的 $R_n=r$ 恒定，故证据量分布恒为 $(1+r)^{-1/2}\exp(rZ^2/[2(1+r)])$，不依赖样本量。由（43.2），二阶矩仅当 $2<1+1/r$，即 $r<1$ 时有限，值为 $(1-r^2)^{-1/2}$。这种结论与固定 $\tau$ 的原模型不同，因为先验宽度实际随样本量缩小。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+这里零点附近消失阶为四，因此 $2r=4,r=2$，适当幂次是 $n^{5/2}$。由定理 44.1，在原假设下 $Z_n$ 精确标准正态，放大证据的极限分布为
+
+$$
+ C\sigma^5\int_{\mathbb R}|w|^4e^{Zw-w^2/2}\,dw,\qquad Z\sim N(0,1).
+$$
+
+这比普通零点密度正的先验多了 $n^{-2}$ 的衰减幂次。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+由（44.5），证据比为 $1/(1+3)+3\cdot2^2/(1+3)^2=1/4+12/16=1$。两种先验在这份标准化数据上给出完全相同的证据量；不能仅依据二次矩先验在零点消失就断言它的数值永远较小。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+方括号大于一等价于 $(1+R)+Rz^2>(1+R)^2$，亦即 $Rz^2>R(1+R)$。由于 $R>0$，故条件为 $z^2>1+R$；等于此阈值时证据相同，小于时二次矩证据更小。该比较使用相同的观测、相同的原假设及相同的基础正态宽度。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+效应系数 $c=3/2$。普通正态先验的标准化对数证据极限为 $(9/4-1)/2=5/8>0$，故证据趋正无穷。二次矩先验的极限为 $(9/4-3)/2=-3/8<0$，故证据趋零。这个序列的真实效应位于普通边界一与二次矩边界 $\sqrt3$ 之间，因而两个先验给不同的渐近模型选择行为。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+由（44.7），$\log B_{\rm M}/\sqrt{3\log n}$ 依分布趋 $N(1/2,1)$。对固定正门槛 $K$，$\log K/\sqrt{3\log n}\to0$，且该正态极限在零处无原子。因此选择替代的概率趋 $\mathbb P(N(1/2,1)>0)=\Phi(1/2)$（约 $0.6915$）。
+
+</div>
+
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+第一候选是真实分布，$K_1=0$。第二候选的 KL 距离为 $\frac12\log(2)+\frac12\log(2/3)=\frac12\log(4/3)$。故（45.2）给
+
+$$
+ n^{-1}\log(w_{n,2}/w_{n,1})\longrightarrow
+ -\tfrac12\log(4/3).
+$$
+
+先验比固定且正，所以对数除以 $n$ 后消失。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+$K_*=0.1$，定理 45.2 分别给 $n^{-1}\log w_{n,1}\to0,n^{-1}\log w_{n,2}\to0,n^{-1}\log w_{n,3}\to-0.4$。第三候选后验以指数阶趋零，前两个候选后验合计趋一，但两个单独权重的极限并未被这个指数关系决定。如果它们在真实支撑上预测相同，就保持先验赔率；如果对数赔率具有较大随机波动，则后验也可能在两个模型间持续变化。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+$n\delta_j/2=200(0.2)/2=20$，故阈值为 $e^{-20}$。由（45.5），超过阈值的概率不超过
+
+$$
+ \exp[-200(0.2)^2/(2\cdot1^2)]=e^{-4}.
+$$
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+三个先验概率均为 $1/3$。由确定性后悔界（45.7），累计 Bayes 预测损失最多为 $60-\log(1/3)=60+\log3$。这个上界对给定的一整条观察序列成立，不依赖数据来自哪个候选。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+全部观测在真实支撑上几乎必然出现。在该集合上，所有候选的每个观察概率相同，因此各模型的整份似然乘积也相同且正。将共同乘积从（45.1）的分子分母约去，得到 $w_{n,j}=\pi_j$。这个结论对任意样本数以及真实支撑内的每一条观察路径成立。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+对数概率比均值为零，方差为四，满足定理 46.1。固定初始先验对数比 $\log9$ 在 $\sqrt n$ 尺度上消失。因此第一模型后验权重弱收敛到等概率取零和一的变量，其期望趋向 $1/2$，并不趋向先验概率 $0.9$ 或稳定的后验常数 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+在真实支撑上，$\log(q_1(X)/q_2(X))=0$ 几乎必然。由精确赔率公式 $w_{n,1}/w_{n,2}=(\pi_1/\pi_2)\prod_iq_1(X_i)/q_2(X_i)$，乘积恒为一，故赔率一直等于先验比。支撑外的差别不会被真实样本直接观察到。此时 $v=\operatorname{Var}_p L=0$，违反定理 46.1 的严格正方差条件，故不发生非退化随机端点极限。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+第一模型相对第二模型在成功时对数赔率增量为 $-\log3$、失败时为 $\log3$。所以 $\mathbb E_{p_n}L=(1-2p_n)\log3=-2c\log3/\sqrt n$，同时 $\operatorname{Var}_{p_n}L\to(\log3)^2$。代入命题 46.4，第一模型成为极限后验赢家的概率为
+
+$$
+ \Phi\left(\frac{-2c\log3}{\log3}\right)=\Phi(-2c).
+$$
+
+若 $c>0$，真实成功率略向较大的第二候选偏移，第一模型选择概率小于一半。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+相互独立的连续标准正态变量发生最大值平局的概率为零。由三坐标的交换对称性，每个坐标成为唯一最大值的概率相等，且三者之和为一，故都是 $1/3$。应用定理 46.3，极限后验向量等概率为三个相应的单位向量。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+固定等权混合给成功率 $(1/4+3/4)/2=1/2$，即真实概率，所以 KL 为零。根据推论 46.6，随机后验预测的 KL 距离趋向两最优候选的共同值 $\frac12\log(4/3)>0$。极限预测成功概率等概率取 $1/4,3/4$，其均值 $1/2$，方差为 $(1/4)^2=1/16$。这正是固定混合与随机模型选择在风险上的区别。
+
+</div>

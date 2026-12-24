@@ -109,6 +109,36 @@
       "title": "第十九章　偶尔的一段失联，为何能拖高平均方差"
     },
     {
+      "id": "markov-observation-gaps-and-matrix-moment-thresholds",
+      "file": "20_markov_observation_gaps_and_matrix_moment_thresholds.md",
+      "title": "第二十章　缺测会连成串时，平均收到几成读数为什么不够"
+    },
+    {
+      "id": "equilibrium-renewal-age-and-filtering-moments",
+      "file": "21_equilibrium_renewal_age_and_filtering_moments.md",
+      "title": "第二十一章　从随机时刻看仪器，为什么总容易撞见一个很长的空档"
+    },
+    {
+      "id": "process-sensor-cross-covariance-in-innovations",
+      "file": "22_process_sensor_cross_covariance_in_innovations.md",
+      "title": "第二十二章　同一阵扰动既改传感器读数，又改下一步状态"
+    },
+    {
+      "id": "colored-sensor-noise-and-differenced-observations",
+      "file": "23_colored_sensor_noise_and_differenced_observations.md",
+      "title": "第二十三章　传感器误差有记忆，差分为什么还要保留相关项"
+    },
+    {
+      "id": "continuous-diffusion-exact-interval-observation-model",
+      "file": "24_continuous_diffusion_exact_interval_observation_model.md",
+      "title": "第二十四章　连续变化的温度由一段积分读数测量时，怎样得到精确的离散模型"
+    },
+    {
+      "id": "scalar-kalman-bucy-innovations-and-riccati-limit",
+      "file": "25_scalar_kalman_bucy_innovations_and_riccati_limit.md",
+      "title": "第二十五章　连续读数下的高斯条件均值，为什么由创新布朗运动驱动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

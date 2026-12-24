@@ -84,6 +84,26 @@
       "title": "第十四章　平衡截断的保持稳定与能量误差界"
     },
     {
+      "id": "feedthrough-passivity-and-positive-real-certificate",
+      "file": "15_feedthrough_passivity_and_positive_real_certificate.md",
+      "title": "第十五章　输出有直通项时，怎样用一个矩阵验证无源"
+    },
+    {
+      "id": "energy-metric-projection-for-passive-systems",
+      "file": "16_energy_metric_projection_for_passive_systems.md",
+      "title": "第十六章　按储能的尺子投影，降阶后才不会凭空生能"
+    },
+    {
+      "id": "output-regulator-equations-and-persistent-reference-modes",
+      "file": "17_output_regulator_equations_and_persistent_reference_modes.md",
+      "title": "第十七章　持续参考信号与输出调节方程"
+    },
+    {
+      "id": "integral-tracking-zero-frequency-and-robust-equilibria",
+      "file": "18_integral_tracking_zero_frequency_and_robust_equilibria.md",
+      "title": "第十八章　积分跟踪的零频秩与鲁棒平衡"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

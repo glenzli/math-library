@@ -26,6 +26,14 @@
 18. [反对称环流与平稳渐近方差](18_skew_drift_and_stationary_asymptotic_variance.md)
 19. [超立方体上的混合突降及高斯剖面](19_hypercube_diffusion_cutoff_and_gaussian_profile.md)
 20. [异质乘积扩散：总偏置决定何时能分辨](20_heterogeneous_product_chains_and_likelihood_profiles.md)
+21. [分离距离与强平稳刷新](21_separation_and_strong_stationary_refresh_times.md)
+22. [生灭链吸收对偶与分离谱表](22_birth_death_absorption_duality_and_spectral_separation.md)
+23. [边界刚改温度，删掉的内部节点还记得什么](23_dynamic_boundary_response_and_thermal_memory.md)
+24. [哪些内部热模式能从边界测出来](24_visible_thermal_modes_and_effective_capacity.md)
+25. [热链伸向无穷远，边界为什么出现平方根导纳](25_half_line_thermal_admittance_and_square_root_memory.md)
+26. [加热后，什么时候能看出远端是恒温还是绝热](26_finite_heat_chain_boundaries_and_diffusive_crossover.md)
+27. [无限格热核与统一局部极限](27_lattice_heat_kernel_fourier_local_limit.md)
+28. [格点复返与质量 Green 渐近](28_lattice_recurrence_and_massive_green_asymptotics.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -42,3 +50,9 @@
 第十五章给出有限可逆图热流的熵耗散及两点锐常数；第十六章证明对数 Sobolev 与 Gross 超收缩等价，并计算乘积游走的最佳常数。
 
 第十七章用乘法可逆化检验非可逆链的时间块收缩；第十八章比较相同对称耗散下的反对称环流与平稳渐近方差。
+
+第二十一章以重叠块刷新的覆盖时间给出分离距离的强平稳尾式；第二十二章在生灭链构造前缀吸收对偶，将端点分离化成由谱决定的指数和。
+
+第二十五章计算半无限热链的平方根导纳和正谱阶跃尾；第二十六章比较固定与绝热远端的长链响应、静态极限及扩散时间尺度。
+
+第二十七章从 Poisson 跳跃及 Fourier 积分严格推导无限整格热核的统一局部极限；第二十八章用访问次数几何律判断复返，并推导质量 Green 值的维数依赖渐近。

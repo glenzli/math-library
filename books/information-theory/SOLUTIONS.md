@@ -932,3 +932,380 @@ $$
 若 $A$ 是失败事件，其概率为 $p_n$，则输出零所致的失败失真贡献为 $\mathbb E[Z_n1_A]\le\sigma^2\sqrt{1+2/n}\sqrt{p_n}$。这条 Cauchy–Schwarz 界不要求 $1_A$ 与 $Z_n$ 独立，因此失败事件偏向于难压缩样本也不破坏估计。
 
 </div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+$\frac12\log_2(1+3)=1$ 比特每次实数传递。两比特每次在任意长码下都比容量高一个固定的比特速率，故由强逆平均正确率趋零（于是平均错误率趋一）。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+$V=P(P+2N)/[2(P+N)^2]=3/8$。取 $\gamma=n(C+0.1)$，Chebyshev 项不超过 $4V/[n(0.2)^2]=3/8$，第二项不超过 $e^{-10}$。故真正平均正确率不超过 $3/8+e^{-10}\approx0.37505$；这是保守上界，不是该码的预测正确率。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+单个错误候选越过阈值的概率不超过 $e^{-0.4n}$，乘候选数得至多 $e^{-0.1n}$。仍需另外控制真实码字没过阈值的概率；本证明最终还单独删掉能量超额的候选，不能从误认界直接推断每条码字合规。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+$\sqrt{0.0025}=0.05$，按平均界至多删除 $0.0025/0.05=5\%$。留下的量不超过 $0.05<1$，指示量必为零，故无能量违规且每条消息错误率不超过 $0.05$。若删除后输出获删消息会判错，将它重定向给任一保留消息也不会破坏此界。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+给定 $X=x$ 时，方差为 $Nx^2/(P+N)^2+P^2/[2(P+N)^2]$，其对 $X$ 的平均恰为 $V$。但条件均值还有随机项 $(X^2-P)/[2(P+N)]$，其方差是 $P^2/[2(P+N)^2]$。全方差为 $V+P^2/[2(P+N)^2]=P/(P+N)$。二者之差来自随机高斯码字实际能量的波动；此计算没有推出任何有限块长的最优二阶公式。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+$P=8$ 时 $\nu=(8+1+4)/2=13/2$，分配为 $(11/2,5/2,0)$，容量为 $\frac12\log(169/16)$。$P=18$ 时 $\nu=(18+1+4+10)/3=11$，分配为 $(10,7,1)$，容量为 $\frac12\log(1331/40)$。水位刚到十需预算 $(10-1)+(10-4)=15$，故第三条支路在 $P>15$ 时领到严格正的功率。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+$P>0$ 时所有支路同时使用，$\nu=N+P/d$，各 $p_j=P/d$，容量为 $(d/2)\log(1+P/(dN))$；$P=0$ 同式给零。噪声相同给所有支路对称的边际收益曲线，所以共同水位自然产生均匀分配。曲线不同才会使相同水位对应不同功率。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+噪声本征值是 $1,3$，对应方向分别为 $(1,-1)/\sqrt2,(1,1)/\sqrt2$。水位 $\nu=4$，给上述两个方向功率 $3,1$，容量为 $\frac12\log(16/3)$。把这两项功率沿本征向量投回原坐标，得到输入协方差 $\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+接收端分别除以非零的 $g_j$ 是可逆的，噪声方差变成 $4/4=1$ 和 $1/(1/4)=4$。若仅第一条注水，水位是 $1+5/2=7/2<4$，所以分配为 $(5/2,0)$、容量 $\frac12\log(7/2)$。输入功率按原发送坐标算，不跟着接收端增益再乘一次。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+若有 $k$ 条在用，$\nu'(P)=1/k$。每个在用项 $\frac12\log(\nu/N_j)$ 的导数是 $\nu'(P)/(2\nu)$，总和为 $1/(2\nu)$。跨越新支路的阈值时水位本身连续，左右边际收益都等于阈值水位的倒数再除以二；变化的是用到多少支路及水位上升的速度。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+$X_t$ 是方差 $\sigma^2+t$ 的高斯变量。密度对数为 $-\frac12\log(2\pi(\sigma^2+t))-(x-\mathbb EX)^2/[2(\sigma^2+t)]$。取负期望得 $h(X_t)=\frac12\log(2\pi e(\sigma^2+t))$。score 为 $-(x-\mathbb EX)/(\sigma^2+t)$，取平方期望得 $J(X_t)=1/(\sigma^2+t)$，熵导数正好等于其一半，即 $h'(X_t)=J(X_t)/2$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+高斯坐标独立，其协方差为 $\operatorname{diag}(1+t,4+t)$，故 $h(X_t)=\log(2\pi e)+\frac12\log[(1+t)(4+t)]$，$J(X_t)=1/(1+t)+1/(4+t)$。在零时 $J=5/4$，而 (19.3) 的右边为 $2^2/5=4/5$，故不取等。两个不同方向方差不同，score 并非同一个标量乘上中心化向量，Cauchy–Schwarz 的等号条件不能成立。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+用 $L=\pm1$ 表示选中的分量，等概率，令 $X=Lm+sG$。分量 score 为 $V=-(X-Lm)/s^2$，命题 19.1 的加权平均公式即 $\rho_X(X)=\mathbb E[V\mid X]$。故 $J(X)\le\mathbb E V^2=1/s^2$，同时 $X$ 的方差是 $s^2+m^2$，(19.3) 给下界。在每个实数 $x$，两个高斯分量的后验权均严格在零一之间，两个 score 值相差 $2m/s^2>0$，故 $\operatorname{Var}(V\mid X)>0$ 几乎处处成立。全方差公式给平方范数严格减少，于是上界严格。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+约束 $u+v=1$。要求最小化 $2u^2+8v^2=2(1-v)^2+8v^2$，导数为 $-4+20v$，故唯一最优 $v=1/5,u=4/5$，值为 $8/5$。等价地 (19.7) 给 $J(X+Y)\le(1/2+1/8)^{-1}=8/5$。取独立高斯方差分别为 $1/2,1/8$，则和方差为 $5/8$，其 Fisher 信息恰 $8/5$。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+高斯 $X+Y$ 的协方差为 $A+B$，其 score 由高斯密度公式直接求出为 $-(A+B)^{-1}(X+Y)$。因此 (19.5) 已给所求条件期望，无需另外关于联合高斯条件分布的公式。若 $A=B$，有 $J(X+Y)=\operatorname{tr}((2A)^{-1})=(1/2)\operatorname{tr}(A^{-1})$；(19.6) 的右边在 $u=v=1/2$ 时是 $(1/4+1/4)\operatorname{tr}(A^{-1})$，两者相等。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+二维高斯熵功率是协方差行列式的平方根，故 $\mathcal N(X)=\mathcal N(Y)=\sqrt4=2$。和的协方差为 $\operatorname{diag}(5,5)$，其熵功率为五，严格大于 $2+2=4$。两个协方差不成比例，恰符合定理 20.3 的严格不等式情形。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+合成 $\sqrt\lambda X+\sqrt{1-\lambda}Y$ 的方差是 $2\lambda+8(1-\lambda)=8-6\lambda$。在两种给定权下分别等于五、$34/5$；相应熵为 $\frac12\log(2\pi e)$ 加上各自对数方差的一半。而右边是相同常数加 $\frac12(\lambda\log2+(1-\lambda)\log8)$。严格的对数凹性说明两者不等，因为两方差不同且两权都在零一之间。规范化时 $X/\sqrt2,Y/\sqrt8$ 都具有单位方差，故在 $\lambda=2/(2+8)=1/5$ 时对规范化向量的 (20.3) 恰取等。原向量和的方差为十，因此 $\mathcal N(X+Y)=10=2+8$。原始向量的加权熵不等式严格，不妨碍其熵功率加法恰取等。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+由独立性，$X+Y$ 与 $Z$ 独立；$X+Y$ 仍在有限混合类。先应用两向量不等式于 $X+Y,Z$，再应用于 $X,Y$，得
+$$
+ \mathcal N(X+Y+Z)\ge\mathcal N(X+Y)+\mathcal N(Z)
+ \ge\mathcal N(X)+\mathcal N(Y)+\mathcal N(Z).
+$$
+最终取等要求两步均取等。对于三个高斯向量，这先要求 $X,Y$ 的协方差成比例，再要求两者协方差的和与 $Z$ 的协方差成比例，等价于三个矩阵均为同一个正定矩阵的正数倍。反方向上述比例条件保证两步同时取等。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+若 $A$ 的特征值为 $\alpha_1,\ldots,\alpha_d>0$，则 $\mathcal N(X)=(\prod_j\alpha_j)^{1/d}$、$J(X)=\operatorname{tr}(A^{-1})=\sum_j1/\alpha_j$。算术–几何平均给
+$$
+ \mathcal N(X)J(X)
+   =\left(\prod_j\alpha_j\right)^{1/d}\sum_j\alpha_j^{-1}
+   \ge d\left(\prod_j\alpha_j\right)^{1/d}
+           \left(\prod_j\alpha_j^{-1}\right)^{1/d}=d .
+$$
+恰当各 $\alpha_j$ 相等才取等，即 $A=cI$（$c>0$）。一维情形自然始终取等。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+练习 19.3 给严格上界 $J(X)<1/s^2$，(20.6) 在一维给 $\mathcal N(X)\ge1/J(X)>s^2$。高斯协方差熵上界说明 $\mathcal N(X)\le s^2+m^2$。因为 $m>0$，该混合不是高斯：其四阶矩 $m^4+6m^2s^2+3s^4$ 小于相同方差的中心高斯四阶矩 $3(m^2+s^2)^2$，相差 $2m^4>0$。相对熵非负的等号只在两个密度几乎处处相等时成立（由严格对数不等式），故匹配协方差的熵上界也严格，最终得到 $s^2<\mathcal N(X)<s^2+m^2$。
+
+</div>
+
+## 第二十一章　高斯观测多增加一点强度，究竟多知道了什么
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+等概率的取值 $-a,a$ 使（21.2）的两个指数中 $-sa^2/2$ 公因子相消。标准化后得到
+$$
+m_s(y)=a\tanh(a\sqrt s\,y),\qquad
+v_s(y)=a^2(1-\tanh^2(a\sqrt s\,y)).
+$$
+因为该输入均值为零、方差 $a^2$，由（21.8）知 $I'(0+)=a^2/2$。原离散熵恒为 $\log2$，与 $a>0$ 的数值无关，故（21.9）给 $\int_0^\infty M(s)\,ds=2\log2$。初始误差与尺度平方成正比，但曲线全面积不随非零尺度改变。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+用 $w_1,w_0$ 分别表示取值一、零的后验概率。式（21.2）给两者比值为
+$$
+\frac{w_1(s,y)}{w_0(s,y)}
+=\frac p{1-p}\exp(\sqrt s\,y-s/2).
+$$
+于是对数比为 $\log(p/(1-p))+\sqrt s\,y-s/2$。记此量为 $z$，则后验均值 $w_1=e^z/(1+e^z)$，后验方差是 $w_1(1-w_1)=e^z/(1+e^z)^2$。初始方差是 $p(1-p)$，故零点信息导数为 $p(1-p)/2$，取概率的不同影响初始斜率，也影响整个后验权重。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+令 $\mu=\mathbb EX$，则中心化观测为 $\sqrt s(X-\mu)+Z$。误差的平方期望为
+$$
+\mathbb E[(X-\widehat X)^2]=(1-c\sqrt s)^2v+c^2
+=v-2cv\sqrt s+c^2(1+sv),
+$$
+交叉项消去来自 $Z$ 独立且中心化。二次式系数 $1+sv>0$，故最优 $c=\sqrt s\,v/(1+sv)$，对应误差 $v/(1+sv)$。因为后验均值可在所有可测函数中达到最优，所以 $M(s)$ 不超过该仿射误差。代入（21.8），
+$$
+I(s)\le\tfrac12\int_0^s\frac{v}{1+uv}\,du
+=\tfrac12\log(1+sv).
+$$
+当 $v=0$ 两边均为零。这个证明没有使用输出微分熵的高斯比较，而是用估计误差的上界和 I–MMSE。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+第一个先验均值为零且二次矩 $1/4+1/4=1/2$，故 $M(0)=1/2$。离散熵为
+$$
+H(X)=-2\cdot\tfrac14\log\tfrac14-\tfrac12\log\tfrac12
+=\tfrac32\log2,
+$$
+所以总积分为 $3\log2$。第二种等概率正负 $1/\sqrt2$ 也有方差 $1/2$，因此初始误差相同，但熵为 $\log2$，总积分为 $2\log2$。二者有相同的零点信息斜率 $1/4$，却不能拥有完全一致的误差曲线。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+记最近点估计为 $\widehat X$。如（21.9）的证明，在 $|Z|<\sqrt s\,\Delta/2$ 时，$|Y_s/\sqrt s-X|<\Delta/2$，因此最近点必唯一且等于 $X$。不论哪种估计错误，$\widehat X$ 仍是输入支撑中的点，所以 $|X-\widehat X|\le D$。由此
+$$
+\mathbb E[(X-\widehat X)^2]\le
+D^2\Pr(\widehat X\ne X)\le D^2\Pr(|Z|\ge\sqrt s\,\Delta/2).
+$$
+最小误差 $M(s)$ 不超过该估计的误差，命题得证。这只提供一个可计算的上界，不证明最近点估计最优。事实上等概率正负一时后验均值是 $\tanh(\sqrt s\,y)$，有限 $y$ 处绝对值严格小于一，而最近点估计取正负一；两者一般不同。平方误差最优值由条件均值给出，并非必然由分类错误概率最小的估计给出。
+
+</div>
+
+## 第二十二章　后验方差本身怎样随观测强度下降
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+在 $W_s$ 坐标中，先验对称且两值平方皆为一，因此（22.1）分子分母的 $e^{-s/2}$ 因子相消。得到
+$$
+m=\tanh y,\qquad v=1-m^2,\qquad
+c_3=m-3m+2m^3=-2m(1-m^2).
+$$
+其中三阶原点矩为 $m$、二阶原点矩为一，故中心三阶矩按展开等于所写的表达式。直接微分，$m_y=1-m^2=v$；再微分得 $m_{yy}=-2m(1-m^2)=c_3$。固定 $y$ 时 $m$ 不含 $s$，故 $m_s=0$，而 $-mv-c_3/2=-mv+mv=0$。三个偏导关系完全吻合。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+由定理 22.3，$M'(0+)=-V^2=-9$；由（21.8），$I'(0+)=V/2=3/2$，其右导数又为 $I''(0+)=M'(0+)/2=-9/2$。式（22.8）给
+$$
+I(s)=\tfrac32s-\tfrac94s^2+o(s^2).
+$$
+注意二阶导数是$-9/2$，Taylor 二次项还要乘 $1/2$，所以其系数为 $-9/4$。这些量以自然对数计。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+两个输入均为零均值，方差分别是 $1$ 与 $(2/4)+(2/4)=1$。所以（22.8）对两者都给 $I(s)=s/2-s^2/4+o(s^2)$。可是第一种熵为 $\log2$，第二种熵为 $-2(1/4)\log(1/4)-(1/2)\log(1/2)=(3/2)\log2$。根据（21.9），两份误差曲线的总积分分别为 $2\log2$ 与 $3\log2$。若它们在全部 $s$ 上一致，则非负曲线积分必一致，矛盾。这说明低强度二阶数据不能决定全局误差曲线。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+固定任何正强度，有限非恒值输入的后验方差函数连续、正且趋于零于正无穷方向，如推论 22.5 证明。因此 $\mathbb E[v^2]>(\mathbb Ev)^2$。再由（22.6）知 $(1/M)' >1$；在 $[s_1,s_2]$ 上积分得到
+$$
+\frac1{M(s_2)}>\frac1{M(s_1)}+s_2-s_1 .
+$$
+分母均正，倒数即给所要求的误差界。相同推理对任意 $u\in(s_1,s_2]$ 有 $M(u)<M(s_1)/(1+(u-s_1)M(s_1))$。再用（21.8）积分，
+$$
+I(s_2)-I(s_1)=\tfrac12\int_{s_1}^{s_2}M(u)\,du
+<\tfrac12\log(1+(s_2-s_1)M(s_1)).
+$$
+严格性来自一个正长度区间上的点态严格界及连续性，不是只在一个端点严格。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+记最佳仿射估计为 $\ell(Y_s)$，后验均值为 $m_s(Y_s)$。对任意由 $Y_s$ 决定的函数，条件正交性都给
+$$
+\mathbb E[(X-\ell(Y_s))^2]
+=\mathbb E[(X-m_s(Y_s))^2]
++\mathbb E[(m_s(Y_s)-\ell(Y_s))^2].
+$$
+因此 $L(s)-M(s)$ 就是两个估计的平方距离。上一章习题 21.3 求出 $L(s)=V/(1+sV)$，本章推论 22.5 证明有限非恒值输入、正强度下真正的 $M(s)$ 严格小于这个值，所以平方距离严格为正。这不是假设后验均值“看起来弯曲”所得的判断，而是从后验方差平方导数和严格 Jensen 不等式得到的可检验结论。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1 解。** 两个输入符号的参考概率都为 $1/2$，因此 $f=Q/P-1=(1/2,-1/2)$，其参考均值为零，而
+$$
+ \chi^2(Q\|P)=\mathbb E_P f^2
+       =\tfrac12(1/2)^2+\tfrac12(-1/2)^2=\tfrac14.
+$$
+若信道固定输出同一个符号，则 $QW=PW$，输出密度差为零、输出 $\chi^2$ 为零。事实上对于任何 $Q$ 均如此，所以该信道的固定参考收缩系数为零，而不仅是题中这一对分布碰巧变得相同。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2 解。** 信道各列和为一，故参考均匀输入下的输出也均匀。由于 $\sqrt{P(x)}/\sqrt{R(y)}=1$，公式 (23.6) 给
+$$
+ B=\begin{pmatrix}3/4&1/4\\1/4&3/4\end{pmatrix}.
+$$
+它对常数方向 $(1,1)/\sqrt2$ 的本征值为一，对均值零方向 $(1,-1)/\sqrt2$ 的本征值为 $1/2$。这两个方向正交，$B^{\mathsf T}B$ 的相应本征值为一和 $1/4$。由推论23.3，去掉常数方向后得到精确平方型收缩系数 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3 解。** 取任意非零均值零 $f\in L^2(P)$。若观察未擦除，则知道真实输入值，所以条件期望 $Tf$ 为相应的 $f(x)$；若观察到擦除符号，因擦除概率与输入无关，条件输入分布仍为 $P$，故条件期望为零。因此
+$$
+       \|Tf\|_{L^2(R)}^2=(1-\varepsilon)\|f\|_{L^2(P)}^2.
+$$
+其范数比与 $f$ 无关，由定理23.2 精确系数就是 $1-\varepsilon$。当 $\varepsilon=0$，未擦除输出概率为一，条件期望保留所有方向；当 $\varepsilon=1$，只剩擦除符号，所有均值零方向被消掉。两端同样符合公式。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4 解。** 令 $f(1)=f(2)=1,\ f(3)=-2$。参考均匀，所以 $\mathbb E_P f=(1+1-2)/3=0$，且 $\|f\|^2=(1+1+4)/3=2$。输出概率为 $R(a)=2/3,R(b)=1/3$，根据确定的输出分组，
+$$
+       (Tf)(a)=1,\quad (Tf)(b)=-2,\qquad
+       \|Tf\|^2=(2/3)\cdot1+(1/3)\cdot4=2.
+$$
+这给非零方向的不损失平方范数。二分支持图有两个连通分量：$\{1,2,a\}$ 与 $\{3,b\}$，由命题23.4，收缩常数为一。即使信道确实丢掉了符号1与2的区别，也仍完整保留“是否为3”的二元分类，因此最坏方向没有损失。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5 解。** 沿均值零方向 $f=(1,-1)$，有 $\|f\|^2=1$。输出条件期望为 $Tf=f/2$（两边参考均匀），故 $\|Tf\|^2=1/4$。令 $Q_\delta=P(1+\delta f)$，足够小的非零实数 $\delta$ 给合法的不同分布。由二阶展开，
+$$
+       \lim_{\delta\to0}
+       \frac{D(Q_\delta W\|PW)}{D(Q_\delta\|P)}
+         =\frac{\|Tf\|^2}{\|f\|^2}=\frac14.
+$$
+所以固定参考的全局相对熵系数至少为 $1/4$。但该论证只控制 $\delta$ 趋零时的比值，没有控制远离 $P$ 的所有其他 $Q$，而定义中的上确界包括它们。要证明最多为 $1/4$，仍须另给全局不等式。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1 解。** $a=1/5$ 给 $\tau=1-2a=3/5$，因此由定理24.1，全局相对熵收缩系数为
+$$
+                       \tau^2=\frac9{25}.
+$$
+固定参考 $p=1/4$ 的输出参数为 $p'=1/5+(3/5)(1/4)=7/20$。使用 (24.4)，
+$$
+ \eta_{\chi^2}(P,W)
+ =\frac{(9/25)(3/16)}{(7/20)(13/20)}
+ =\frac{27}{91}.
+$$
+这是该固定参考的精确平方型系数，比 $9/25$ 小；不能因为局部系数较小就自动将全局相对熵收缩值同样改小。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2 解。** 串联后总结果翻转，恰对应两次中只有一次翻转，因此
+$$
+ a_{\mathrm{eff}}=\frac14\left(1-\frac1{10}\right)
+ +\left(1-\frac14\right)\frac1{10}
+ =\frac3{10}.
+$$
+由定理24.1，最终系数为 $(1-2a_{\mathrm{eff}})^2=(2/5)^2=4/25$。各单层系数为 $(1-2/4)^2=1/4$ 和 $(1-2/10)^2=16/25$，其乘积 $(1/4)(16/25)=4/25$ 恰好一致。因此本例的串联不等式取等。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3 解。** 设擦除独立发生，与输入无关。对一个固定的擦除位置模式 $J$，其概率记为 $w_J$，在 $P,Q$ 下完全相同。若该模式所有位置都擦除，输出向量恒定，故相对熵贡献为零。若至少有一个位置未擦除，则这些位置一致显示原始输入符号 $x$；对于该模式和该符号，两种输出概率为 $w_JP(x)$ 与 $w_JQ(x)$，密度比为 $Q(x)/P(x)$，相应散度贡献为 $w_JD(Q\|P)$。对全部未全擦除的模式求和，
+$$
+ D(QV_m\|PV_m)=D(Q\|P)\sum_{J\text{ 非全擦除}}w_J
+             =(1-\varepsilon^m)D(Q\|P).
+$$
+当 $\varepsilon=0$ 或 $1$，同一公式也成立。若 $P$ 存在零概率且 $Q$ 并不绝对连续于 $P$，该等式在 $1-\varepsilon^m>0$ 时两边均为无穷，而 $\varepsilon=1$ 的退化情形应直接判断输出散度为零，不把 $0\cdot\infty$ 当成普通乘法；本文通常采用全支持参考避免此边界问题。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4 解。** 由第24.5节的条件 Chebyshev 界，
+$$
+ \Pr(\widehat X_m\ne X\mid X)
+    \le\frac{(1/4)(3/4)}{m(1/2-1/4)^2}
+    =\frac3m.
+$$
+因此取 $m=300$ 已给上界 $1/100$，任何更大的整数次数也足够。这并不意味着300次是达到目标的最小次数，只是由此界保证的一个次数。若是串联且只观察末端符号，中间观测并没有共同保留，就不存在条件于同一个原始输入的一组独立同分布错误计数，无法形成上述多数判定，故不能使用这一估计。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5 解。** 若信道确定且一一对应，则每个输出符号恰好标识一个输入（删去不可达输出后）。对任意参考和另一输入分布，输出只是重新标号，故
+$$
+              D(QW\|PW)=D(Q\|P)
+$$
+且系数为一。若所有输入都产生同一个输出分布 $R$，则任意 $P,Q$ 的输出都为 $R$，所以 $D(QW\|PW)=D(R\|R)=0$，收缩系数为零。两者都满足 $D(QW\|PW)\le D(Q\|P)$，但前者对全部可区分输入保持差异，后者完全擦掉差异。普通数据处理只提供共同的上界一，不能区分这两种极端。
+
+</div>

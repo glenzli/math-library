@@ -1019,3 +1019,849 @@ $$
 这里左边读圆内 Cauchy 支，右边的 $Cg(z)$ 读圆外支。取指数即得 $\Phi_-(z)\overline{\Phi_+(1/\overline z)}=e^{c_0}$。除非 $c_0=0$，这个常数不是一；例如 $G$ 是正的常数 $c$ 时，因子是 $\Phi_+=c$、$\Phi_-=1$，乘积为 $c$。
 
 </div>
+
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**习题 20.1 解。** 在 $m=-2$ 时，缺失负频是 $-2,-1$；原数据的 $-1$ 系数为二，故无解。删掉那一项后，两份缺失系数都为零，且没有重叠自由度。由 $u_+=P_+h$ 和 $u_-=-\zeta^2P_-h$ 得 $u_+=\zeta^2$、$u_-=-\zeta^{-1}$。代入得 $\zeta^2-\zeta^{-2}(-\zeta^{-1})=\zeta^2+\zeta^{-3}$，与删项后的数据一致。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**习题 20.2 解。** 此时重叠频带为 $0,1$，取 $p=A+B\zeta$。全部解是
+$$
+u_+=2+A+B\zeta,\qquad
+u_-=A\zeta^{-2}+B\zeta^{-1}-\zeta^{-3}.
+$$
+外支只有严格负频，故在无穷远消失。相减 $u_+-\zeta^2u_-$ 后自由的两项抵消，余下 $2+\zeta^{-1}$，验证可解且这两项确是任意的。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**习题 20.3 解。** 底行 $n=2$ 无缺失负频，允许 $p=p_0+p_1\zeta$。顶行缺 $-2,-1$ 两项。若 $\beta=1$，$\beta\zeta^{-2}p=p_0\zeta^{-2}+p_1\zeta^{-1}$，故 $\mathcal C$ 是二阶恒等矩阵，所有数据可解且唯一。若 $\beta=\zeta$，同一式变为 $p_0\zeta^{-1}+p_1$，所以在 $(-2,-1)$ 排列下 $\mathcal C(p_0,p_1)=(0,p_0)$。又 $\beta w_-^0=-\zeta^{-1}P_-h_2$ 的 $-2$ 系数为 $-\widehat h_2(-1)$、$-1$ 系数为零。此时可解当且仅当 $\widehat h_1(-2)=\widehat h_2(-1)$；若可解，$p_0=-\widehat h_1(-1)$，而 $p_1$ 自由，所以不唯一。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**习题 20.4 解。** 底行 $n=-1$ 缺少的唯一频率是 $-1$，故需要 $\widehat h_2(-1)=0$，在这个条件下 $w_\pm$ 被唯一确定。顶行 $m=1$ 没有频率缺口，对 $h_1+\beta w_-$ 总可解，还有一个自由常数。齐次时底行两支都是零，故顶行只剩 $v_+=A,v_-=A\zeta^{-1}$，核一维。$\beta$ 仅出现在顶行，从未进入底行方程，所以不能补偿底行本身缺失的 $-1$ 模。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**习题 20.5 解。** 此处唯一的有限约束矩阵条目是 $\widehat\beta(0)=0$，所以底行的自由常数不会产生顶行所需的 $-1$ 模。直接取 $w_+=1$、$w_-=\zeta^{-1}$；此时 $\beta w_-=1+\zeta^{-2}$。再取 $v_+=1$、$v_-=-\zeta^{-1}$，便有 $v_+-\zeta^{-1}v_--\beta w_-=0$，底行也满足 $w_+-\zeta w_-=0$。所有外支都在无穷远消失，确是一份非零齐次解。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**习题 21.1 解。** 两个矩阵行列式都是一，所以
+$$
+F_+^{-1}=\begin{pmatrix}\zeta&-c\\c^{-1}&0\end{pmatrix},
+\qquad
+F_-^{-1}=\begin{pmatrix}1&0\\c^{-1}\zeta^{-1}&1\end{pmatrix}.
+$$
+$F_+$ 与逆的各项均为 $\zeta$ 的多项式，在闭盘有界解析；$F_-$ 与逆的各项均为 $\zeta^{-1}$ 的多项式，在闭外域有界、在无穷远解析，且 $F_-$ 的常数项是单位矩阵。代入 $G_cF_-$ 可直接得 $F_+$，故这是合法的规范分解。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**习题 21.2 解。** $\eta=1$，$P_-h_2=2\zeta^{-1}$，公式给
+$$
+w_+=-c^{-1},\quad
+w_-=-c^{-1}\zeta^{-1}-2\zeta^{-2},\quad
+v_+=0,\quad v_-=2c\zeta^{-1}.
+$$
+底行 $w_+-\zeta w_-=2\zeta^{-1}$。顶行 $v_+-\zeta^{-1}v_--c w_-= -2c\zeta^{-2}+\zeta^{-1}+2c\zeta^{-2}=\zeta^{-1}$。随 $c\to0$，内支 $w_+$ 的常数系数、外支 $w_-$ 的 $-1$ 系数都为 $-c^{-1}$ 而发散；产生这个发散的是顶行的缺失频率。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**习题 21.3 解。** 只要将原分解的 $\zeta$ 与 $\zeta^{-1}$ 换成 $\zeta^m$ 与 $\zeta^{-m}$，即
+$$
+F_-=\begin{pmatrix}1&0\\-c^{-1}\zeta^{-m}&1\end{pmatrix},\qquad
+F_+=\begin{pmatrix}0&c\\-c^{-1}&\zeta^m\end{pmatrix}.
+$$
+直接算得 $G_{c,m}F_-=F_+$，行列式均为一，逆和原矩阵在对应解析侧都有界，故是规范分解。若 $c=0$，矩阵就是对角幂 $(\zeta^{-m},\zeta^m)$。外支消失规范下，第二个分量留下 $m$ 个自由系数，第一个分量缺失 $m$ 个负频，故核和可解余维均为 $m$。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**习题 21.4 解。** $M\epsilon\le5/10=1/2<1$，所以可逆性保留，而且 (21.7) 给 $\|L_{G+\Delta G}^{-1}\|\le5/(1-1/2)=10$。式（21.8）给 $\|\tilde u-u\|_X\le(1/2)/(1-1/2)\|u\|_X=\|u\|_X$，当 $u\ne0$ 时相对改动不超过一；若 $u=0$，则数据为零，两解均为零。这些数字是从已知误差上界给出的最坏情形保证，不意味着任何实际改动都达到它们。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**习题 21.5 解。** 常值矩阵不会混合不同 Fourier 指标，所以取正负频得到 $u_+=P_+h$、$u_-=-G^{-1}P_-h$。两解的范数之和不超过 $\|P_+h\|_2+\|G^{-1}\|\|P_-h\|_2$。因两份数据正交，Cauchy–Schwarz 将其上控为 $(1+\|G^{-1}\|^2)^{1/2}\|h\|_2$。若 $h$ 只有负频，内支为零，输出正是 $-G^{-1}h$；取 $h(\zeta)=\zeta^{-1}v$、$v$ 是 $\|G^{-1}\|$ 的极值单位向量，则输出范数等于 $\|G^{-1}\|$。因此至少在这片数据子空间，不可能用更小的统一常数代替它。
+
+</div>
+
+## 第二十二章　Landweber 滤波与早停
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1** $Bv=\sigma^2v$，且 $A^*y^\delta=\sigma(\sigma c+\eta)v$。式 (22.2) 给出输出系数
+$$
+ [1-(1-\omega\sigma^2)^k]\,c
+   +[1-(1-\omega\sigma^2)^k]\frac{\eta}{\sigma}.
+$$
+对真实系数的倍率从零趋一；对数据误差的倍率则趋 $1/\sigma$。当 $\omega k\sigma^2$ 小时，分子至多 $\omega k\sigma^2$，误差倍率至多 $\omega k\sigma$，因此在早期很小的奇异值方向还没有被过度放大。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2** 将误差拆成 $\|x_k^\delta-x_k\|+\|x_k-x^\dagger\|$。第一项至多 $\delta\sqrt{\omega k}$，这条证明不依赖源条件；第二项等于 $\|Q^k x^\dagger\|$，命题 22.1 的谱极限使其在 $k\to\infty$ 时趋零。两条条件各控制一项，故收敛成立；没有源条件时不从这里读出一个统一的幂次速率。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3** 若 $h\in\ker A^*$，更新项增加的是 $\omega A^*h=0$，故每一步点相同，尽管数据残差会保留 $h$。进而 $\mathrm{ran}\,A^*$ 始终与 $\ker A$ 正交，所以每次增量的 $\ker A$ 分量为零。从非零初值出发，最终每一步的 $\ker A$ 分量都仍是初值上的那一份；令初值为零才自动选定最小范数分支。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4** 数值上只激发了 $j=k$ 的方向，奇异值是 $1/\sqrt{k}$。用习题 22.1 的公式，输出范数恰等于 $\delta\sqrt k\,[1-(1-1/k)^k]$。由于 $(1-1/k)^k\le e^{-1}$（$k=1$ 时左边是零），即得到所述下界。这是一个固定的紧算子，只是每次选最不利的噪声方向，所以不能在整个噪声类上改进 $\sqrt k$ 的阶数。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5** 令 $t_j=\omega\sigma_j^2$。因为 $(1-t_j)^k\le e^{-kt_j}$，$kt_j\ge\log 2$ 就能保证恢复倍率至少一半；另一方面 $1-(1-t_j)^k\le kt_j$，所以达到一半须有 $kt_j\ge1/2$。代入奇异值，得到充分条件 $j-\tfrac12\le\sqrt{\omega k/\log 2}/\pi$，必要条件 $j-\tfrac12\le\sqrt{2\omega k}/\pi$。两者量阶一致，因此随 $\omega k$ 增大，有常数倍 $\sqrt{\omega k}$ 个方向达到所要求的程度。
+
+</div>
+
+## 第二十三章　差距停步与噪声水平
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1** 零步通过意味着 $\|y^\delta\|\le\tau\delta$，由噪声界得 $\|Ax^\dagger\|=\|y\|\le(\tau+1)\delta$。对 $w$ 使用 (23.4) 以及 $\|B^{\nu+1/2}w\|=\|Ax^\dagger\|$，得
+$$
+ \|x^\dagger\|\le M^{1/(2\nu+1)}((\tau+1)\delta)^{2\nu/(2\nu+1)}.
+$$
+所以在这组源条件下，即使一行迭代也不做，零近似的误差仍有对应的噪声幂次上界。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2** $C$ 的两个特征值为 $1/4,0$，故 $r_k^\delta=((3/4)^k,1/4)$。停步要求平方范数至多 $(1/2)^2$，即 $(3/4)^{2k}\le3/16$。$k=2$ 给 $81/256>3/16$，$k=3$ 给 $729/4096<3/16$，因单调性较早的步都不通过。因此 $k_\delta=3$。由 $(x_k^\delta/2)=(1-(3/4)^k)$，得 $x_3^\delta=2(1-27/64)=37/32$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3** 残差为 $((3/4)^k,\delta)$，其范数 $\sqrt{(3/4)^{2k}+\delta^2}$ 对每个有限 $k$ 都严格大于 $\delta$，虽然极限精确等于 $\delta$。第二坐标属于 $\ker A^*$，算法无法调整；它正好用完全部阈值预算，于是还要求第一坐标残差恰好为零。这个算法的有限步并不能做到这一点。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4** 左边是 $t^\nu\|v\|$；右边是
+$$
+ \|v\|^{1/(2\nu+1)}(t^{\nu+1/2}\|v\|)^{2\nu/(2\nu+1)}
+ =t^\nu\|v\|.
+$$
+故单一谱点取得等号。单看数据空间范数 $t^{\nu+1/2}\|v\|$，要恢复解空间范数仍需乘 $t^{-1/2}$；若 $t$ 可以很小，没有一个统一放大倍数。插值式的另一项 $\|v\|$，也就是源条件中允许的大小，才补上了这个缺口。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5** 阈值由 $\tau\delta$ 提高到 $\tau\eta$，同一序列在较高阈值下达到要求不会更晚。由于 $\eta$ 仍是有效的噪声上界，并且若满足定理的小噪声范围，(23.6) 可用 $\eta$ 重写，但这只给更保守的保证。较早停步使估计出的噪声放大上界变小，同时还可能留有较大偏差。真实误差由两者的大小和方向共同决定，仅由停止步排序不能推出真实误差必然变大或变小。
+
+</div>
+
+## 第二十四章
+
+[返回本章](24_mercer_positive_kernels_and_fredholm_series.md)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 样点矩阵的二次型等于 $|\sum_j a_j x_j|^2$，所以核为正。算子为 $Tf(x)=x\int_0^1 y f(y)\,dy$。其像由函数 $x$ 张成，取 $\phi(x)=\sqrt3 x$ 则 $\|\phi\|_2=1$、$T\phi=\phi/3$，故唯一正本征值为 $1/3$，其余方向为核。于是 $\operatorname{Tr}T=1/3$，和 $\int_0^1 x^2 dx$ 相合。行列式为 $D(z)=1+z/3$，而从核级数看，所有二阶及以上采样行列式因秩至多一而为零。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 算子 $T=a_1\otimes a_1^*+a_2\otimes a_2^*$，因此为正。其像在 $a_1,a_2$ 的张成空间内，在该空间以这两个线性独立向量为基，作用矩阵就是 Gram 矩阵
+$$
+ G=\begin{pmatrix}
+ \langle a_1,a_1\rangle&\langle a_2,a_1\rangle\\
+ \langle a_1,a_2\rangle&\langle a_2,a_2\rangle
+ \end{pmatrix}
+ =\begin{pmatrix}1&1/2\\1/2&1/3\end{pmatrix}.
+$$
+其正交补上算子为零。迹和行列式与有限维中选择非正交基无关，故
+$$
+ D(z)=\det(I_2+zG)=1+\tfrac43 z+\tfrac1{12}z^2 .
+$$
+对角迹积分 $\int_0^1(1+x^2)dx=4/3$，恰给一次项系数。二次项等于 Gram 矩阵的行列式，而不是两个平方范数的简单乘积；其差反映方向并未正交。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 对任意 $f$，算子为 $\sum_{j=1}^m\langle f,\phi_j\rangle\phi_j$，即到这 $m$ 个正交方向张成空间的正交投影。其全部正本征值都为一，个数 $m$，故 $D(z)=(1+z)^m=\sum_{n=0}^m \binom mn z^n$。与定理 24.3 的幂级数系数逐项对照，
+$$
+ \frac1{n!}\int_{[0,1]^n}\det[K(x_i,x_j)]\,dx_1\cdots dx_n
+ =\begin{cases}\binom mn,&0\le n\le m,\\0,&n>m.\end{cases}
+$$
+高阶为零也可直接从采样矩阵秩至多 $m$ 看出。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 利用 $\min(x,y)=\int_0^1 1_{\{t\le x\}}1_{\{t\le y\}}dt$，任一采样二次型为 $\int_0^1|\sum_j a_j 1_{\{t\le x_j\}}|^2dt\ge0$，故为正核。记 $u=Tf$，直接拆积分求导可得 $u(0)=0$、$u'(1)=0$、$u''=-f$（一般 $L^2$ 输入先在弱意义下成立）。若 $Tf=\lambda f$、$\lambda>0$，可选连续本征函数代表，方程化成
+$$
+ -u''=\lambda^{-1}u,\qquad u(0)=0,\quad u'(1)=0.
+$$
+非零解为正弦函数，其角频率 $k=\lambda^{-1/2}$ 必须满足 $\cos k=0$，所以 $k=(j-\tfrac12)\pi$、$j=1,2,\ldots$。反过来 $f(x)=\sin(kx)$ 代入时，$Tf$ 和 $\lambda f$ 具有相同二阶导数与这两个边界条件，二者之差为满足齐次条件的一次函数，只能为零。因此全部正本征值恰为
+$$
+ \lambda_j=\frac{1}{(j-\tfrac12)^2\pi^2},\qquad j\ge1 .
+$$
+最后 Mercer 迹公式给 $\sum_j\lambda_j=\int_0^1 K(x,x)dx=\int_0^1 x\,dx=1/2$，无需另外求无穷平方倒数和。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 证明中 $K-K_N$ 为正核，故其任意两点的采样矩阵半正定。两个对角元非负且二阶行列式非负，遂有
+$$
+ |K(x,y)-K_N(x,y)|^2
+ \le (K(x,x)-K_N(x,x))(K(y,y)-K_N(y,y)).
+$$
+若对角尾误差 $K(x,x)-K_N(x,x)$ 在所有 $x$ 上不超过 $\varepsilon$，则整个正方形上的核误差模不超过 $\varepsilon$。对相应算子差在任意单位 $L^2$ 输入上用 Cauchy–Schwarz，算子范数误差至多其平方可积核范数；因正方形面积为一，该范数不超过 $\varepsilon$。这是真正由核的正性给出的全域误差控制，而不适用于任意非正核的对角误差。
+
+</div>
+
+## 第二十五章
+
+[返回本章](25_fredholm_first_minor_and_resolvent_kernel.md)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 积分算子为 $Tf=\langle f,b\rangle a$，所以秩至多一。记 $\mu=\langle a,b\rangle=\int_0^1a(t)\overline{b(t)}dt$。普通主子式级数除常数和一次项外全为零，故 $D(z)=1+z\mu$。首余子式的采样矩阵也可分解为一列 $a$ 取样乘一行 $\overline b$ 取样，秩至多一，因此 $n\ge1$ 时的 $(n+1)$ 阶行列式为零，$\Delta(z;x,y)=a(x)\overline{b(y)}$。若 $1+z\mu\ne0$，
+$$
+ Q_z(x,y)=\frac{a(x)\overline{b(y)}}{1+z\mu},\qquad
+ u=f-\frac{z\,\langle f,b\rangle}{1+z\mu}\,a.
+$$
+若 $1+z\mu=0$ 则 $I+zT$ 不可逆。若 $\mu=0$，这一条件对任何 $z$ 都不会发生，此时 $T^2=0$ 且逆为 $I-zT$，与上述解式相同。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 记 $P_i f=\langle f,\phi_i\rangle\phi_i$，$T=\lambda_1P_1+\lambda_2P_2$。因此 $D(z)=(1+z\lambda_1)(1+z\lambda_2)$。在任一非零处，$T(I+zT)^{-1}=\sum_{i=1}^2 \lambda_i(1+z\lambda_i)^{-1}P_i$，故
+$$
+ Q_z(x,y)=\frac{\lambda_1}{1+z\lambda_1}\phi_1(x)\overline{\phi_1(y)}
+          +\frac{\lambda_2}{1+z\lambda_2}\phi_2(x)\overline{\phi_2(y)}.
+$$
+乘上 $D(z)$，得到
+$$
+ \Delta(z;x,y)=\lambda_1(1+z\lambda_2)\phi_1(x)\overline{\phi_1(y)}
+              +\lambda_2(1+z\lambda_1)\phi_2(x)\overline{\phi_2(y)}.
+$$
+这两个式子由连续核对应算子相同的一致性成立；后一个等式最初在 $D(z)\ne0$ 处成立，但两边对每个固定 $x,y$ 都是整函数，故推广到所有 $z$。如果两个本征值相等，在对应的谱极点处首余子式还可能同时为零，不能只用分子的值判断可逆性。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 二阶主子式逐项展开；由于级数第 $n=2$ 项系数有 $2!$，求二阶导后恰好抵消，故
+$$
+ D''(0)=\int_0^1\int_0^1
+       \bigl(K(x,x)K(y,y)-K(x,y)K(y,x)\bigr)\,dx\,dy .
+$$
+第一项积分是 $(\int K(x,x)dx)^2=(\operatorname{Tr}T_K)^2$。第二项中，$T_K^2$ 的核为 $L(x,y)=\int K(x,t)K(t,y)dt$，它连续，而且乘积算子为迹类（迹类与有界算子的积仍为迹类）。由定理 25.1 对 $L$ 的对角迹公式得第二项积分等于 $\operatorname{Tr}(T_K^2)$。于是
+$$
+ D''(0)=(\operatorname{Tr}T_K)^2-\operatorname{Tr}(T_K^2).
+$$
+第二项一般会使用 $x\ne y$ 处的核值，这正是不同坐标之间相互作用的修正，不能由核对角值平方的积分代替。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 由 Neumann 级数，
+$$
+ T_K(I+zT_K)^{-1}=T_K-zT_K^2+z^2T_K^3-\cdots .
+$$
+若记 $K^{(2)}(x,y)=\int_0^1K(x,t)K(t,y)dt$，则对应的核为 $K-zK^{(2)}+O(z^2)$，这里的余项可在 $x,y$ 的一致范数下控制。事实上对 $n\ge1$，算子 $T_K^{n+1}$ 的核可以写为把函数 $K(\cdot,y)$ 送入 $T_K^{n-1}$ 后，再在左侧用 $K(x,\cdot)$ 积分；据 Cauchy–Schwarz，其一致模界为 $\|K\|_\infty^2\|T_K\|^{n-1}$，所以适用的 Neumann 级数还在核的一致范数下收敛。独立地，首余子式恒等式给
+$$
+ \Delta(z;x,y)=K(x,y)
+       +z\left(D'(0)K(x,y)-K^{(2)}(x,y)\right)+O(z^2).
+$$
+因为 $D(z)=1+zD'(0)+O(z^2)$，两式相除得到 $Q_z=K-zK^{(2)}+O(z^2)$。一次项正是两次核作用的负值。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 令 $Vf(x)=\int_0^x f(y)dy$，其核为 $1_{\{y<x\}}$，在平方上积分为 $1/2$，故 $V$ 为 Hilbert–Schmidt 算子。Fubini 定理给 $V^2f(x)=\int_0^x (x-y) f(y)dy$，即 $T_K=V^2$，所以为迹类。对任意采样组，将 $x_i$ 从小到大同时排列行列，得到严格下三角矩阵（重复值处也为零）；每个正阶普通主子式均为零。因此 $D(z)=1$，且 $I+zT_K$ 对所有复数 $z$ 都可逆。
+
+归纳计算 Volterra 幂：$V^m$（$m\ge2$）的核是 $(x-y)_+^{m-1}/(m-1)!$。从 $m$ 到 $m+1$ 时，只需在 $y<t<x$ 上积分 $(t-y)^{m-1}/(m-1)!$，就得到所称下一项。于是 $T_K^{n+1}=V^{2n+2}$，所以
+$$
+ Q_z(x,y)=\sum_{n=0}^\infty
+      \frac{(-z)^n(x-y)_+^{2n+1}}{(2n+1)!}.
+$$
+对靠近零的参数，这由 Neumann 级数给出；对其余参数，右侧在全复平面按阶乘一致收敛，而 $Q_z=\Delta(z;\cdot,\cdot)$ 因 $D=1$ 也为整函数，由恒等定理可延拓同一表达。也可直接将此级数代入 $S_z+zT_KS_z=T_K$，按幂次消去每对相邻项。若形式上写成 $x>y$ 时的 $\sin(\sqrt z(x-y))/\sqrt z$，其幂级数正是所列表达，故没有复平方根分支选择问题。
+
+</div>
+
+## 第二十六章
+
+[返回本章](26_carleman_integral_operator_and_mellin_diagonalization.md)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** 核由
+$$
+ \frac{e^{(t+s)/2}}{e^t+e^s}
+ =\frac1{e^{(t-s)/2}+e^{-(t-s)/2}}
+ =k(t-s)
+$$
+得到，所以同时平移两个变量保持差值不变；交换两变量使差值变号，但 $k(-u)=k(u)$。这也说明卷积算子与实轴平移、反射相交换。由乘子公式，
+$$
+ m(0)=\pi,\qquad
+ m((\log2)/\pi)
+   =\frac{\pi}{\cosh(\log2)}
+   =\frac{4\pi}{5}.
+$$
+其中 $\cosh(\log2)=(2+1/2)/2=5/4$。乘子是未归一化的核 Fourier 积分；若求酉 Fourier 变换 $\mathcal Fk$ 本身，应再除以 $\sqrt{2\pi}$。在卷积后的算子表示中则恰为 $m$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** 由 $m(\xi)>\lambda_0$ 得 $\cosh(\pi\xi)<\pi/\lambda_0$。$\cosh$ 为偶函数且在非负半轴严格增加，所以频率恰位于
+$$
+ \left(-\frac{\operatorname{arcosh}(\pi/\lambda_0)}{\pi},
+        \frac{\operatorname{arcosh}(\pi/\lambda_0)}{\pi}\right).
+$$
+其长度是 $2\operatorname{arcosh}(\pi/\lambda_0)/\pi$。当 $\lambda_0=\pi/2$ 时，区间半径为 $\operatorname{arcosh}(2)/\pi=\log(2+\sqrt3)/\pi$，总长度是 $2\log(2+\sqrt3)/\pi$。严格或非严格不等式的端点都是零测集，不影响频率区间的 Lebesgue 测度。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** 由 Mellin 变换的酉性，$\|f\|_2^2=\int_R^{R+1}1\,d\xi=1$。在频率表示中，
+$$
+ \begin{aligned}
+ \|Cf\|_2^2
+ &=\int_R^{R+1}\frac{\pi^2}{\cosh^2(\pi\xi)}\,d\xi\\
+ &=\pi\bigl(\tanh(\pi(R+1))-\tanh(\pi R)\bigr).
+ \end{aligned}
+$$
+因为 $\cosh(\pi\xi)\ge e^{\pi\xi}/2$（$\xi>0$），积分不超过
+$$
+ \int_R^{R+1}4\pi^2 e^{-2\pi\xi}d\xi
+ =2\pi(1-e^{-2\pi})e^{-2\pi R}.
+$$
+故 $Cf$ 的平方范数按指数趋零，而输入范数始终为一。这是逆问题不稳定的直接单位向量列，不需要任何本征向量恰好对应零特征值。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 由值域判据，若有平方可积解，则必要且唯一的变换为
+$$
+ (\mathcal Mf)(\xi)=\frac{e^{-a|\xi|}\cosh(\pi\xi)}{\pi}.
+$$
+对 $r=|\xi|\ge0$，有
+$$
+ \frac{1}{2\pi}e^{-(a-\pi)r}
+ \le|(\mathcal Mf)(\xi)|
+ \le\frac1\pi e^{-(a-\pi)r}.
+$$
+因此当 $a>\pi$ 时它平方可积，取酉逆变换就得到唯一解；当 $a=\pi$ 时，它的绝对值在远处仍至少为 $1/(2\pi)$，不平方可积；$a<\pi$ 时它甚至指数增长，同样不平方可积。故所需严格阈值为 $a>\pi$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** 直接换元求范数，
+$$
+ \|f_L\|_2^2=\frac1L\int_{e^{-L/2}}^{e^{L/2}}\frac{dx}{x}
+ =\frac LL=1 .
+$$
+上一章计算的配对为
+$$
+ \langle Cf_L,f_L\rangle=\int_{\mathbb R}(1-|u|/L)_+ k(u)\,du.
+$$
+对于 $L_2>L_1>0$，括号内因子点态非减，且在 $0<|u|<L_1$ 上严格增加，而 $k(u)>0$，所以整个积分严格增加。每个有限 $L$ 中，括号内因子处处不超过一，且在正测度集合上严格小于一；因此积分严格小于 $\int k=\pi$。最后由主导收敛，$L\to\infty$ 时该积分趋于 $\pi$。所以 $\pi$ 是普适不等式的锐常数，但这些逼近单位向量没有一个达到等号；推论 26.4 进一步说明任何非零平方可积函数都不能取到等号。
+
+</div>
+
+## 第二十七章
+
+[返回本章](27_truncated_carleman_trace_moments_and_eigenvalue_counts.md)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** 令 $y=\pi\xi$，有
+$$
+ \int_\mathbb R m(\xi)\,d\xi
+ =\int_\mathbb R\operatorname{sech}y\,dy.
+$$
+再作 $t=e^y$ 的换元，积分变成
+$$
+ 2\int_0^\infty\frac{dt}{1+t^2}=\pi.
+$$
+类似地，
+$$
+ \int_\mathbb R m(\xi)^2\,d\xi
+ =\pi\int_\mathbb R\operatorname{sech}^2 y\,dy
+ =\pi[\tanh y]_{-\infty}^{\infty}=2\pi .
+$$
+两种矩除以 $2\pi$，得到单位长度的一次迹极限 $1/2$ 和平方迹极限一。一次迹实际对全部 $L$ 都等于 $L/2$；平方迹则只在除以 $L$ 后趋于一。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 对积分表达式先关于 $L$ 求导，因端点 $u=\pm L$ 处 $L-|u|=0$，有
+$$
+ \frac d{dL}\operatorname{tr}K_L^2
+ =\int_{-L}^L\frac{du}{4\cosh^2(u/2)}
+ =\tanh(L/2).
+$$
+再从零积分得到 $\operatorname{tr}K_L^2=2\log\cosh(L/2)$。对 $L=\log4$，$L/2=\log2$，所以
+$$
+ \operatorname{tr}K_{\log4}^2=2\log(5/4),\qquad
+ \operatorname{tr}K_{\log4}=\log2.
+$$
+此特定窗中平方迹小于一次迹，因为 $2\log(5/4)=\log(25/16)<\log2$。这不意味着所有窗都具有同样大小关系：长窗的单位长度极限分别是一与 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** 由迹矩定理并作 $y=\pi\xi$ 换元，
+$$
+ \frac1{2\pi}\int_\mathbb R m(\xi)^3\,d\xi
+ =\frac\pi2\int_{-\infty}^\infty \operatorname{sech}^3 y\,dy .
+$$
+以 $t=\tanh y$ 换元，$dt=\operatorname{sech}^2 y\,dy$ 且 $\operatorname{sech}y=\sqrt{1-t^2}$，所以
+$$
+ \int_{-\infty}^\infty \operatorname{sech}^3y\,dy
+ =\int_{-1}^1\sqrt{1-t^2}\,dt=\frac\pi2 .
+$$
+后一个积分是单位半圆的面积。因此第三幂的单位长度极限为 $\pi^2/4$。这里的指数三作用在本征值上，极限相应地作用在乘子三次方上，而不是将一次迹的极限简单立方。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** 定理 27.5 给
+$$
+ \lim_{L\to\infty}N_L(\pi/2)/L
+ =\frac{\operatorname{arcosh}2}{\pi^2}
+ =\frac{\log(2+\sqrt3)}{\pi^2}.
+$$
+粗上界来自每个被计入的本征值都严格大于 $\pi/2$，故
+$$
+ (\pi/2)N_L(\pi/2)\le\sum_j\lambda_j(L)=L/2,
+ \qquad N_L(\pi/2)/L\le 1/\pi .
+$$
+极限严格为正，所以当 $L$ 足够大时计数至少为一，从而最大本征值 $\lambda_1(L)>\pi/2$。也可直接从命题 27.1 的最大本征值趋于 $\pi$ 推出同一结论。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 测试函数满足 $\varphi(\lambda)=\lambda h(\lambda)$，其中 $h(\lambda)=\pi-\lambda$ 连续。因此定理 27.4 或前两个迹矩直接给
+$$
+ \begin{aligned}
+ \lim_{L\to\infty}\frac1L\sum_j\lambda_j(L)(\pi-\lambda_j(L))
+ &=\pi\cdot\frac12-1\\
+ &=\frac{\pi}{2}-1>0.
+ \end{aligned}
+$$
+最大本征值趋于 $\pi$ 只意味着它自己的这一测试值趋于零；整个谱和包含随窗长度增加的一族其余本征值，不能用最大值替代全部分布。事实上测试值在 $0<\lambda<\pi$ 内严格正，谱计数极限表明存在按窗长度增长的大量本征值处在内部阈值范围内，因而得到正的单位长度极限并不矛盾。
+
+</div>
+
+## 第二十八章
+
+[返回本章](28_stieltjes_transform_poisson_inversion_and_atoms.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1** 变换为
+$$
+ S_\mu(z)=\frac2{-1-z}+\frac3{2-z}.
+$$
+区间 $[-1,2]$ 内部没有质量，两个端点分别有二和三的原子，因此反演极限为 $(2+3)/2=5/2$。在 $a=-1$ 处，
+$$
+ \eta\operatorname{Im}S_\mu(-1+i\eta)
+ =2+\frac{3\eta^2}{9+\eta^2}\longrightarrow2.
+$$
+这直接分辨出端点只获得一半的区间反演贡献和单点反演的完整原子质量。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2** 直接对原变量 $s$ 积分得到
+$$
+ u_\eta(x)=\frac1\pi\left[\arctan\frac{1-x}{\eta}
+ +\arctan\frac{x}{\eta}\right].
+$$
+当 $x=0$ 时两项分别趋于 $\pi/2$ 和零，故极限为 $1/2$；当 $x=1/2$ 时两项都趋于 $\pi/2$，故极限为一；当 $x=1$ 时又得到 $1/2$。端点的半值来自对称 Poisson 核跨越密度跳跃，并不意味着均匀测度在两端具有原子：它在每个单点的质量均为零。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3** 代入 (28.5) 得
+$$
+ \left|\int\varphi u_\eta-\int\varphi\,d\mu\right|
+ \le\frac{2}{100\pi}(3\log(10001)+4)<0.202.
+$$
+这是一条由总质量及测试函数的有界性、Lipschitz 常数产生的保证，不要求测度具有密度或有限的二阶矩。实际误差可以更小。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4** 根据虚部的公式，
+$$
+ y\operatorname{Im}S_\mu(iy)
+ =\int_\mathbb R\frac{y^2}{s^2+y^2}\,d\mu(s).
+$$
+对每个固定 $s$，分数随 $y\to\infty$ 趋于一且始终不超过一。由于测度有限，支配收敛给极限 $\mu(\mathbb R)$。证明未要求 $\int s^2\,d\mu$ 有限；若想进一步获得具体的误差衰减速率，矩信息才可能有用。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5** 由紧支撑展开，
+$$
+ S_\mu(z)=-\frac1z-\frac{2}{3z^2}-\frac1{2z^3}+R(z).
+$$
+支撑在单位区间且总质量为一，所以每个高阶矩都满足 $0\le m_k\le1$。因此 $|z|>1$ 时余项有界于几何级数
+$$
+ |R(z)|\le\sum_{k=3}^\infty |z|^{-k-1}
+ =\frac1{|z|^3(|z|-1)}.
+$$
+这个误差界仅依赖紧支撑和总质量；它不需要知道更高阶的实际矩值。
+
+</div>
+
+## 第二十九章
+
+[返回本章](29_hausdorff_moments_and_binomial_measure_reconstruction.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1** $\Delta m_k=(a-1)a^k$，故反复差分得
+$$
+ (-1)^j\Delta^jm_k=a^k(1-a)^j\ge0.
+$$
+于是 $w_{N,j}=\binom Nj a^j(1-a)^{N-j}$，恰为参数 $a$ 的二项分布相应概率。原矩由单点概率测度 $\delta_a$ 明显产生；由 Hausdorff 定理唯一性，这就是唯一原测度。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2** 权重是 Bernstein 基对均匀测度的积分，
+$$
+ w_{N,j}=\binom Nj\int_0^1 x^j(1-x)^{N-j}\,dx.
+$$
+对积分逐次分部（或由二项 Beta 积分公式）得 $\int_0^1 x^j(1-x)^{N-j}dx=j!(N-j)!/(N+1)!$。与二项系数相乘即得 $w_{N,j}=1/(N+1)$，与 $j$ 无关。因此该测度的离散恢复恰为 $N+1$ 个等距网格点上的均匀概率测度。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3** 首先二阶有限差分给
+$$
+ m_0-2m_1+m_2=1-\frac32+\frac13=-\frac16<0,
+$$
+但它应当等于 $\int(1-x)^2\,d\mu\ge0$。其次由概率测度下的 Cauchy–Schwarz（总质量为一），应有 $m_1^2\le m_2$，而 $9/16>1/3$。两个必要条件均被违反，所以任何后续矩取值都不能令此前三项成为单位区间上非负概率测度的矩。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4** 代入 (29.5)，$m_0=2,L=3,N=100$，得误差不超过 $3\cdot2/(2\cdot10)=3/10$。对 $k=0$，权重和恒为 $m_0$；对 $k=1$，因为 $(j)_1/(N)_1=j/N$，(29.3) 恰给 $\int x\,d\mu_N=m_1$。所以总质量和一阶矩精确保持，并不是只有渐近收敛。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5** 零阶至四百阶共 $401$ 项，故取 $N=400$。$z=2+i$ 到区间 $[0,1]$ 的最近点为一，距离 $\delta=\sqrt2$。变换误差界为
+$$
+ |S_{\mu_N}(2+i)-S_\mu(2+i)|
+ \le\frac1{2\delta^2\sqrt N}=\frac1{80}.
+$$
+这条估计以到支撑集的距离为参数；若观测点更靠近支撑，其核函数随位置变化的 Lipschitz 常数可能按 $\delta^{-2}$ 增大，不能从当前一个远场点的界直接推出轴附近的同一精度。特别是保留有限矩并不意味着能无损还原任意细小的测度特征。
+
+</div>
+
+## 第三十章
+
+[返回本章](30_power_law_laplace_karamata_tauberian_equivalence.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1** 直接积分 $U(t)=\int_0^t3x^2dx=t^3$。变换用 $u=sx$ 计算，
+$$
+ L(s)=3s^{-3}\int_0^\infty e^{-u}u^2du=3\Gamma(3)s^{-3}=6s^{-3}.
+$$
+所以本章的参数是 $\alpha=3,C=6$；$C/\Gamma(\alpha+1)=6/\Gamma(4)=6/6=1$，恰为累计函数的三次幂前系数。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2** 定理 30.3 给 $C=12,\alpha=2$，故
+$$
+ U(t)\sim\frac{12}{\Gamma(3)}t^2=6t^2.
+$$
+于是 $U(3t)/U(t)\to6(3t)^2/(6t^2)=9$。该结果是对正累计函数的增长比例判断，不要求 $U$ 在每个点可微，也不能未经其他条件直接求其导数渐近。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3** 定理中的极限 $\nu$ 具有密度 $C y^{\alpha-1}/\Gamma(\alpha)$。在指数坐标 $z=e^{-y}$ 下先赋权 $e^{-y}$，所以
+$$
+ \int_{[0,1]}1\,d\rho
+ =\frac C{\Gamma(\alpha)}\int_0^\infty e^{-y}y^{\alpha-1}dy=C,
+$$
+而一阶矩再乘一个 $e^{-y}$，变为
+$$
+ \int_{[0,1]}z\,d\rho
+ =\frac C{\Gamma(\alpha)}\int_0^\infty e^{-2y}y^{\alpha-1}dy
+ =C2^{-\alpha}.
+$$
+该两项正对应原缩放变换在倍数一和二的参数下的极限。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4** 零点原子质量为一，其 Laplace 变换恒为一。密度部分由 Gamma 换元给 $\Gamma(\alpha)s^{-\alpha}$，故
+$$
+ L(s)=1+\Gamma(\alpha)s^{-\alpha}.
+$$
+因为 $\alpha>0$，变换主项随 $s\downarrow0$ 发散，原子的有界贡献乘 $s^\alpha$ 后趋零，所以主渐近不变。累计函数为 $U(t)=1+t^\alpha/\alpha$，大 $t$ 时原子的固定贡献同样消失，与 $C/\Gamma(\alpha+1)=1/\alpha$ 一致。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5** 半开区间的测度恰等于累计差：
+$$
+ \mu((t,2t])=U(2t)-U(t).
+$$
+由定理 30.3，对两项分别按同一尺度归一化，
+$$
+ t^{-\alpha}\mu((t,2t])
+ \longrightarrow\frac C{\Gamma(\alpha+1)}(2^\alpha-1).
+$$
+此处仅利用非负测度的累计函数及其渐近，原测度即使存在跳跃或完全不具 Lebesgue 密度也仍成立。区间采用半开形式，端点原子已由累计差准确处理。
+
+</div>
+
+## 第三十一章
+
+[返回本章](31_monotone_density_and_generating_function_tauberian_limits.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1** 由单调密度定理 $D=5,\alpha=3$，可得
+$$
+ f(t)\sim 15t^2.
+$$
+它趋向无穷。若 $f$ 最终非增，取进入单调阶段的某个有限位置，此后的函数值就不能超过该处有限值，与趋向无穷矛盾。所以这里与结果相容的单调方向是最终非减。定理本身同时允许两个方向，但输入渐近的次数会排除不相容者。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2** $C=2,\alpha=1/2$。累计 Tauber 极限给
+$$
+ U(t)\sim\frac{2}{\Gamma(3/2)}t^{1/2}
+ =\frac4{\sqrt\pi}t^{1/2}.
+$$
+由于密度最终单调，进一步得 $f(x)\sim (2/\sqrt\pi)x^{-1/2}$，正好也可从推论 31.2 直接读取。此结果趋向零且最终为正，通常与最终非增的方向相容，而非一个正的最终非减函数。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3** 累计积分为 $U(t)=t+\frac12\sin t$，所以 $U(t)\sim t$。Laplace 变换为
+$$
+ L(s)=\frac1s+\frac12\frac{s}{s^2+1}.
+$$
+后项是利用 $\int_0^\infty e^{-sx}\cos x\,dx=\operatorname{Re}(1/(s-i))=s/(s^2+1)$ 得到。故 $sL(s)=1+s^2/[2(s^2+1)]\to1$。但 $f(x)$ 在 $1/2$ 和 $3/2$ 之间持续振荡，没有极限。累计渐近成立，密度不收敛，正好说明最终单调性不能随意删除。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4** 用生成函数部分和定理，$C=6,\alpha=3$，故
+$$
+ \sum_{k=0}^n a_k\sim\frac6{\Gamma(4)}n^3=n^3.
+$$
+若数列最终单调，再由离散单调密度结论给
+$$
+ a_n\sim\frac6{\Gamma(3)}n^2=3n^2.
+$$
+这是在原部分和渐近之外额外利用单调性新取得的信息。没有单调条件，不能将三次部分和直接作形式上的逐项差分并把主项宣称为单项渐近。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5** 几何级数求导给 $\sum_{n\ge0}(n+1)r^n=(1-r)^{-2}$，故
+$$
+ A(r)=\frac1{(1-r)^2}+\frac1{(1+r)^2}
+ \sim(1-r)^{-2}.
+$$
+定理 31.4 取 $C=1,\alpha=2$，得 $\sum_{k=0}^n a_k\sim n^2/2$。但偶数项等于 $2(n+1)$、奇数项等于零，所以 $a_n/n$ 沿偶数趋于二、沿奇数恒为零，没有共同极限。此例数列非负，但不最终单调，因而部分和 Tauber 结论成立而单项结论不成立。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1** 取 $r=\lambda^2v^2$，$dr=2\lambda^2v\,dv$。于是
+$$
+ \int_0^\infty \frac{\lambda}{\pi\sqrt r(r+\lambda^2)}\,dr
+ =\frac2\pi\int_0^\infty\frac{dv}{1+v^2}
+ =\frac2\pi\cdot\frac\pi2=1 .
+$$
+这直接验证了半阶情形的密度归一化。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2** 由定理 32.1 后的两个首项，在零点，矩的被积函数与正的常数倍 $r^{p+\alpha-1}$ 渐近等价，积分有限恰要求 $p+\alpha>0$；而在无穷远与 $r^{p-\alpha-1}$ 渐近等价，要求 $p-\alpha<0$。其他紧区间内无奇点，故合并得到充要条件 $-\alpha<p<\alpha$。两个等号对应 $r^{-1}$，均对数发散。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3** 由正混合求导，
+$$
+ U''(t)=\int_0^\infty r^2e^{-rt}\rho(r)\,dr>0 .
+$$
+所以 $U$ 在正时间区间严格凸。令 $R,S$ 为在密度 $\rho$ 下相互独立的两个变量。固定时间 $t,v>0$，因函数 $r\mapsto e^{-tr}$ 与 $r\mapsto e^{-vr}$ 都递减，两者在同一对变量间的差的乘积非负。于是
+$$
+ \begin{aligned}
+ &U(t+v)-U(t)U(v)\\
+ &\quad=\frac12\mathbb E[(e^{-tR}-e^{-tS})
+                         (e^{-vR}-e^{-vS})]\ge0.
+ \end{aligned}
+$$
+展开乘积并利用独立性即可核对恒等式。实际上因密度非原子且两个函数严格递减，右边严格为正。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4** 取 $\alpha=1/2,\lambda=2$，有 $\sin(\pi\alpha)=1$，$\Gamma(1/2)=\sqrt\pi$、$\Gamma(3/2)=\sqrt\pi/2$。在定理 32.3 分别令 $n=0,1$，得到
+$$
+ U(t)\sim\frac1{2\sqrt\pi}t^{-1/2},\qquad
+ -U'(t)\sim\frac1{4\sqrt\pi}t^{-3/2}.
+$$
+第二个首项依据导数的独立积分表示取得，不是直接对一个未经证明可逐项求导的渐近式求导。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5** 对 $t>0$ 令 $\rho_t(r)=e^{-rt}\rho(r)/U(t)$，这是严格正的概率密度，且所有正整数阶矩均有限。定义 $a(t)=-U'(t)/U(t)$，则 $a(t)=\int r\rho_t(r)\,dr$。直接求导，
+$$
+ a'(t)=-\frac{U''(t)}{U(t)}+\frac{U'(t)^2}{U(t)^2}
+      =-\operatorname{Var}_{\rho_t}(R)<0 .
+$$
+方差严格正，因为 $\rho_t$ 不是集中在一个点的测度。因此所给函数严格递减。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1** 由 $G=-U'/\lambda$ 或正混合的 Tonelli 换序，
+$$
+ \int_0^\infty G(t)\,dt=\frac{U(0)-U(\infty)}{\lambda}
+ =\frac1\lambda .
+$$
+Laplace 变换在正实点 $s=\lambda^{1/\alpha}$ 的值为
+$$
+ \frac1{(\lambda^{1/\alpha})^\alpha+\lambda}=\frac1{2\lambda}.
+$$
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2** 由命题 33.1 的累计积分及定理 33.2，
+$$
+ u(t)=u_0U(t)+\frac{c}{\lambda}(1-U(t))
+ =\frac{c}{\lambda}+
+   (u_0-c/\lambda)U(t).
+$$
+若 $u_0=0,c>0$，则 $u(t)=c(1-U(t))/\lambda$。因对 $t>0$ 有 $U'(t)<0$，它严格增加。由 $U(t)\to0$ 得其极限为 $c/\lambda$，其值从零增加到该极限以下。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3** 代入幅度界，
+$$
+ |u(t)|\le2U(t)+\frac64(1-U(t))
+ =\frac32+\frac12U(t)\le2.
+$$
+因 $U(t)\to0$，此时间依赖上界趋于 $3/2$。注意如果只知道输入的统一上界，而不知道实际输入是否存在极限，不能据此声称 $u(t)$ 本身一定趋于 $3/2$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4** 此时齐次初值和常值极限都为零，偏离函数就是 $h=f$，且
+$$
+ \int_0^1(1-s)\,ds=\frac12.
+$$
+核长时间常数为
+$$
+ \frac{\sin(\pi/2)\Gamma(3/2)}{\pi}
+ =\frac1{2\sqrt\pi}.
+$$
+由定理 33.4 得 $t^{3/2}u(t)\to1/(4\sqrt\pi)$，因此 $u(t)\sim(4\sqrt\pi)^{-1}t^{-3/2}$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5** 相同初值使齐次项相消，于是
+$$
+ |u_1(t)-u_2(t)|\le
+ \int_0^tG(t-s)|f_1(s)-f_2(s)|\,ds
+ \le\frac{1-U(t)}{\lambda}\|f_1-f_2\|_\infty.
+$$
+正核保证没有绝对值估计损失的必要性：取 $f_1-f_2\equiv c>0$，两解之差精确等于 $c(1-U(t))/\lambda$，恰达到该界。因而对统一有界输入差类，这个每个时刻的 Lipschitz 常数不能降低。
+
+</div>

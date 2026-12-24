@@ -30,6 +30,22 @@
 21. [从桥的最低处切开，怎样得到一棵大树的整段轮廓](21_cyclic_bridge_to_brownian_excursion.md)
 22. [两条路有同一段祖先，不能各自重走](22_many_to_two_and_pair_ancestry.md)
 23. [两条路径各有偏好，共同行走的一段会被看重多少](23_tilted_pairs_and_cross_martingale_moments.md)
+24. [二阶矩已经爆掉，加权家系还能保住平均值吗](24_fractional_moments_of_additive_martingales.md)
+25. [按质量抽中的那条路，何时让原鞅归零](25_tilted_spine_and_additive_martingale_collapse.md)
+26. [亚临界移民过程的对数矩门槛](26_subcritical_immigration_log_moment_threshold.md)
+27. [伯努利繁殖下的重尾移民与大输入批次](27_bernoulli_branching_and_heavy_immigration_tails.md)
+28. [观察窗口随着截止代数变长，脊柱近似还管用吗](28_growing_spine_prefix_total_variation.md)
+29. [删去没有走到终点的枝，剩下的树在哪一代分叉](29_reduced_critical_tree_and_yule_clock.md)
+30. [一条连续时间分枝的规模，可以精确算到哪里](30_linear_birth_death_branching_exact_yaglom.md)
+31. [活到很晚、最终消失和永不消失怎样改变整段路径](31_conditioned_continuous_branching_and_backbone.md)
+32. [临界家系有多种类型，为什么存活率仍只差一个系数](32_critical_multitype_poisson_survival_constants.md)
+33. [熬过很多代的临界家系，各类型会按什么比例留下来](33_multitype_yaglom_rank_one_mass_limits.md)
+34. [线性分式繁殖与逐代变化环境的精确时钟](34_linear_fractional_offspring_and_exact_environment_clock.md)
+35. [多项式均值增长下的生存临界线与条件规模](35_polynomial_mean_growth_and_conditional_mass_limits.md)
+36. [固定一棵分枝树的总规模后，节点的度数怎样分布](36_conditioned_galton_watson_degree_laws_and_critical_tilting.md)
+37. [固定规模树中节点分类计数的高斯波动为何少一个自由方向](37_conditioned_tree_degree_count_gaussian_projection.md)
+38. [有界后代分枝的近临界生存时钟](38_near_critical_bounded_offspring_survival_clock.md)
+39. [近临界存活规模与多祖先复合 Poisson 极限](39_near_critical_conditional_mass_and_compound_poisson_limit.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -46,3 +62,19 @@
 第二十章把均匀平面树编码成 Dyck 轮廓，用反射核求根深度的有限精确律及中间时刻尺度极限。第二十一章通过首次最低点旋转和布朗桥收敛证明整轮廓极限，并由此读出树高、平均深度与直径。
 
 第二十二章把多对一推进到同胞相关下的多对二，区分按对数选树并求共同祖先的三种尺度。第二十三章让两个端点各有指数倾斜，分开公共边、成对同胞边与后续，得到分叉深度和两个鞅的交叉矩。
+
+第二十四章用条件中心幂次和证明分支随机游走加性鞅的分数矩收敛，展示正极限超出二阶区的情形。第二十五章构造显式指数倾斜脊柱，以临界和正漂移排除非零原极限，并给出正则高斯树的精确门槛与无穷树律的互相奇异性。
+
+第二十六至二十七章按移民到达的年龄拆分总体：先在不要求移民均值有限时证明平稳分布的精确对数矩门槛，再在单链伯努利繁殖模型中证明幂尾如何被各年龄批次叠加。
+
+第二十八章求临界分枝的终点存活律与尺寸加权律在增长前缀上的精确全变差极限，证明亚线性深度门槛。第二十九章从终代祖先树的生成函数得到对数时钟下的 Yule 有限维极限、共同主干的首次分叉与末期家系大小。
+
+第三十章从连续时间第一次分裂推出线性出生—消失过程的精确规模、临界与次临界条件极限和超临界增长系数。第三十一章比较最终消失、迟时非空和永不消失的前缀条件律，给率互换、Q 过程和纯生骨架。
+
+第三十二章对原始临界多型 Poisson 模型用 Perron 主方向和二次递推证明逐类型生存常数。第三十三章用小初值非线性递推得到条件联合 Yaglom 极限及类型比例，再独立验证一二阶矩，区别分布极限与矩极限。
+
+第三十四章对线性分式繁殖的逐代变化环境以倒数复合给出生存概率、条件几何规模、精确永不灭绝判据及L²鞅极限。第三十五章研究几何繁殖的多项式均值增长族，证明指数一的生存临界线、三种条件尺度及指数矩极限，再处理固定多个始祖的幸存家系混合。
+
+第三十六章由循环引理推出固定规模树的条件度数计数、指数倾斜下的完整树律不变性与临界规模局部渐近。第三十七章以受整数和约束的Fourier反演证明度数计数条件CLT，给出秩一投影协方差和零方向。
+
+第三十八章用统一有界后代生成函数的倒数递推严格控制近临界有限比例生存时钟与一致误差。第三十九章以小初值 Laplace 递推证明存活条件指数极限、独立阶乘矩复核及多祖先复合 Poisson 质量与灭绝原子。

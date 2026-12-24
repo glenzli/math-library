@@ -23,6 +23,12 @@
 14. [浓度未必变得均匀，怎样证明它走向正确平衡](14_gibbs_equilibrium_and_discrete_relative_entropy.md)
 15. [可逆扩散的路径、谱隙与瓶颈](15_reversible_diffusion_path_bounds_and_bottlenecks.md)
 16. [平方根密度、熵速率与隐式收敛](16_sqrt_density_entropy_rates_and_implicit_decay.md)
+17. [网格也在移动时，为什么一定要让通量知道格面速度](17_moving_cell_geometric_conservation_and_ale_fluxes.md)
+18. [重新切格时，怎样不改总量，又知道混合抹掉了多少起伏](18_overlap_remapping_and_convex_entropy_loss.md)
+19. [不让湖自己流动：浅水方程的水静力重构](19_hydrostatic_reconstruction_and_lake_at_rest_invariance.md)
+20. [把水位放在格心，把流量放在格面：小波的离散能量](20_staggered_wet_linearization_and_discrete_wave_energy.md)
+21. [非负 Cartesian 扩散模板与张量方向锥](21_positive_cartesian_diffusion_stencils_and_tensor_cones.md)
+22. [有理方向宽模板与单调一致扩散](22_rational_direction_wide_stencils_and_consistent_diffusion.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -35,3 +41,9 @@
 第十一章由双曲守恒转入正交网格扩散，按面组装通量、处理混合边界；第十二章核对显隐热推进的保正、能量与均值衰减。
 
 第十五章从路径负荷与跨界通量估计扩散谱隙；第十六章以平方根密度控制连续和隐式近似的熵下降。
+
+第十七章让格面速度进入移动网格通量与离散几何守恒；第十八章用交叠再映射核对守恒、凸熵和二次混合损失。
+
+第十九章用水静力重构把底坡压力与守恒通量配平；第二十章把全湿小波交错排列，核对空间与时间上的离散能量。
+
+第二十一章给出常系数扩散的非负九点方向锥与保守能量；第二十二章证明任意二维正定张量的非负有理方向表示，并建立周期网格有限时间收敛界。

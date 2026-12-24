@@ -109,6 +109,76 @@
       "title": "第十九章　必须一起走的几局，为什么由最短的一局决定"
     },
     {
+      "id": "finite-poset-chomp-and-strategy-stealing",
+      "file": "20_finite_poset_chomp_and_strategy_stealing.md",
+      "title": "第二十章　巧克力切块：整块先手能赢，但该先切哪一角"
+    },
+    {
+      "id": "chomp-row-extensions-and-exact-grundy-values",
+      "file": "21_chomp_row_extensions_and_exact_grundy_values.md",
+      "title": "第二十一章　顶行越加越长，双行棋的每个 Grundy 值怎样出现"
+    },
+    {
+      "id": "red-blue-hackenbush-graph-number-theorem",
+      "file": "22_red_blue_hackenbush_graph_number_theorem.md",
+      "title": "第二十二章　蓝红 Hackenbush 的任意有限图为什么仍是数"
+    },
+    {
+      "id": "partizan-ordinal-sums-and-stem-transforms",
+      "file": "23_partizan_ordinal_sums_and_stem_transforms.md",
+      "title": "第二十三章　非公平序和：固定底座时，上层的大小不会被改写"
+    },
+    {
+      "id": "undirected-vertex-geography-and-maximum-matching",
+      "file": "24_undirected_vertex_geography_and_maximum_matching.md",
+      "title": "第二十四章　一枚棋子不回头，为什么最大匹配能告诉谁赢"
+    },
+    {
+      "id": "rooted-tree-geography-mex-messages-and-sharp-size",
+      "file": "25_rooted_tree_geography_mex_messages_and_sharp_size.md",
+      "title": "第二十五章　树上的棋子局，怎样同时算出每个起点的 Grundy 值"
+    },
+    {
+      "id": "silver-dollar-selected-gaps-and-exact-position-counts",
+      "file": "26_silver_dollar_selected_gaps_and_exact_position_counts.md",
+      "title": "第二十六章　银元棋：只数交错空隙就能算出局面值"
+    },
+    {
+      "id": "triangular-coin-turning-and-odd-weight-nim-values",
+      "file": "27_triangular_coin_turning_and_odd_weight_nim_values.md",
+      "title": "第二十七章　从高位翻到低位：硬币翻转的异或分解"
+    },
+    {
+      "id": "euclid-positive-game-exact-mex-and-golden-ratio",
+      "file": "28_euclid_positive_game_exact_mex_and_golden_ratio.md",
+      "title": "第二十八章　欧几里得取数游戏的 Grundy 值为何由两个比例的差决定"
+    },
+    {
+      "id": "euclid-zero-terminal-game-continued-fraction-discrepancy",
+      "file": "29_euclid_zero_terminal_game_continued_fraction_discrepancy.md",
+      "title": "第二十九章　只改变终止规则，为什么要追踪连分数的相同商"
+    },
+    {
+      "id": "global-pass-parity-for-finite-impartial-games",
+      "file": "30_global_pass_parity_for_finite_impartial_games.md",
+      "title": "第三十章　共享的跳过次数为什么只看奇偶"
+    },
+    {
+      "id": "two-heap-nim-with-a-shared-pass",
+      "file": "31_two_heap_nim_with_a_shared_pass.md",
+      "title": "第三十一章　双堆 Nim 的共享跳过与相邻配对"
+    },
+    {
+      "id": "moore-nim-bit-column-invariants",
+      "file": "32_moore_nim_bit_column_invariants.md",
+      "title": "第三十二章　Moore Nim：从一列二进制位找出胜着"
+    },
+    {
+      "id": "exact-k-nim-tetris-function-and-mex",
+      "file": "33_exact_k_nim_tetris_function_and_mex.md",
+      "title": "第三十三章　恰动 k 堆：最长排程何时等于 mex"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

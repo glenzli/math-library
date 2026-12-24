@@ -89,6 +89,66 @@
       "title": "第十五章　分离度只能非负，似然比为何有一半机会停在零"
     },
     {
+      "id": "population-em-critical-slowdown",
+      "file": "16_population_em_critical_slowdown.md",
+      "title": "第十六章　两个成分合到一起，EM 每次到底走多远"
+    },
+    {
+      "id": "sample-em-on-the-square-root-clock",
+      "file": "17_sample_em_on_the_square_root_clock.md",
+      "title": "第十七章　同一批数据反复做 EM，为什么时钟是样本数的平方根"
+    },
+    {
+      "id": "unknown-variance-mixture-eighth-root-separation",
+      "file": "18_unknown_variance_mixture_eighth_root_separation.md",
+      "title": "第十八章　成分方差未知时，对称混合的八次根分辨率"
+    },
+    {
+      "id": "local-power-and-kurtosis-in-symmetric-mixtures",
+      "file": "19_local_power_and_kurtosis_in_symmetric_mixtures.md",
+      "title": "第十九章　八次根边界上的局部似然与峰度检验"
+    },
+    {
+      "id": "unequal-gaussian-mixture-moment-inverse",
+      "file": "20_unequal_gaussian_mixture_moment_inverse.md",
+      "title": "第二十章　两个高斯成分不等权时，怎样从偏度找回混合比例"
+    },
+    {
+      "id": "matched-variance-mixture-weight-sixth-root-resolution",
+      "file": "21_matched_variance_mixture_weight_sixth_root_resolution.md",
+      "title": "第二十一章　同样的均值和方差，要多少样本才能看清混合权重"
+    },
+    {
+      "id": "poisson-mixture-factorial-moments-and-hankel-identification",
+      "file": "22_poisson_mixture_factorial_moments_and_hankel_identification.md",
+      "title": "第二十二章　Poisson 混合分布的阶乘矩与 Hankel 辨识"
+    },
+    {
+      "id": "finite-poisson-mixture-moment-inference-and-jacobian",
+      "file": "23_finite_poisson_mixture_moment_inference_and_jacobian.md",
+      "title": "第二十三章　有限 Poisson 混合的矩估计、Jacobian 与渐近协方差"
+    },
+    {
+      "id": "binomial-mixture-moment-equivalence-and-finite-support",
+      "file": "24_binomial_mixture_moment_equivalence_and_finite_support.md",
+      "title": "第二十四章　每组只能重复有限次试验，能识别潜在成功概率的多少信息"
+    },
+    {
+      "id": "binomial-mixture-next-trial-sharp-predictive-bounds",
+      "file": "25_binomial_mixture_next_trial_sharp_predictive_bounds.md",
+      "title": "第二十五章　潜在成功概率并未完全识别，下一次试验还能预测到什么程度"
+    },
+    {
+      "id": "nonparametric-mixture-likelihood-support-certificates",
+      "file": "26_nonparametric_mixture_likelihood_support_certificates.md",
+      "title": "第二十六章　非参数混合似然的有限支撑与最优性证书"
+    },
+    {
+      "id": "two-trial-binomial-mixture-likelihood-boundary",
+      "file": "27_two_trial_binomial_mixture_likelihood_boundary.md",
+      "title": "第二十七章　两次试验的二项混合似然与单原子边界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

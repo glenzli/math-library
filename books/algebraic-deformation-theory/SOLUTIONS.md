@@ -1331,3 +1331,416 @@ $$
 在 $a=2$、$r=0$ 时，$b=0,1$ 都给维数二，$b=2$ 给维数三。所以只看 $r=0$ 无法辨清均衡型与 $b=1$。再取 $r=1$，两个遗漏层的维数分别是零与一，便可区分；$b=2$ 时该扭转维数二，也与前两种不同。
 
 </div>
+
+
+## 第二十六章
+
+[返回章末习题](26_grothendieck_splitting_and_rigidity_on_the_projective_line.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解 26.1。** 最后一行、列给独立直和项 $\mathcal O(2)$。其余两项组成扩张 $0\to\mathcal O(-2)\to E'\to\mathcal O(4)\to0$，右上项为 $z^4\cdot z^{-1}$，故其 Laurent 类为 $z^{-1}$。扭转 $-4$ 后，商的常值截面经连接映射送到 $[z^{-1}]\ne0$ 于 $H^1(\mathcal O(-6))$，子丛也无截面，故 $H^0(E'(-4))=0$。更大的负扭转使两端同时无截面。扭转 $-3$ 时，商为 $\mathcal O(1)$，截面 $z$ 与 $z^{-1}$ 相乘得 $1$，在 Čech 商中为零，故它能提升。于是最高次数为 $3$。$E'$ 的行列式次数是 $-2+4=2$，另一次数必为 $-1$。整个 $E$ 分裂型为 $(3,2,-1)$，不同于原对角线的指数列。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解 26.2。** 先按式 (26.2) 作一阶差分。从 $m=-2$ 到 $4$，$\#\{i:d_i\ge m\}$ 依次为 $4,4,3,3,3,1,1$。$N_E(5)=0$ 已排除所有 $d_i\ge5$，而秩为四及 $m=-2$ 处的差为四排除了更小次数。再对上述计数作差：恰为 $-1$ 的有一项，恰为 $2$ 的有两项，恰为 $4$ 的有一项。故排序分裂型为 $(4,2,2,-1)$，行列式丛次数为 $4+2+2-1=7$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解 26.3。** 每条从 $\mathcal O(e)$ 到 $\mathcal O(f)$ 的内部同态层为 $\mathcal O(f-e)$。将源次数 $3,1,-2$ 依次列为三行，目标次数 $2,0$ 依次列为两列，差值表为
+$$
+\begin{pmatrix}-1&-3\\1&-1\\4&2\end{pmatrix}.
+$$
+零次维数逐项为 $0,0,2,0,5,3$，和为 $10$。只有源次数 $3$、目标次数 $0$ 这个有序对给小于等于 $-2$ 的差，贡献 $h^1(\mathcal O(-3))=2$。其余五项均不贡献一次上同调，所以一次总维数是 $2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解 26.4。** 三个对角项都是 $\mathcal O$，给零次维数 $3$。对每一对不同次数，从低次到高次的差分别为 $3,6,3$，给零次维数 $4,7,4$；高到低的三项没有零次，所以总为 $3+4+7+4=18$。后三项分别给一次维数 $2,5,2$，总为 $9$，其余一次为零。两仿射图及交集均仿射，所有二次为零。由第十八、十九章，$18$ 是一阶带标记自同构空间维数，$9$ 是第一阶带标记形变方向空间维数，$H^2=0$ 则使小扩张的障碍空间为零。障碍消失不等于这九个方向互相同构，也不等于没有自同构。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解 26.5。** 写 $-7=5(-2)+3$。平衡型只能使用相差一的两个相邻次数，因此有三条 $\mathcal O(-1)$、两条 $\mathcal O(-2)$，即 $(-1,-1,-1,-2,-2)$。任意两次数差至多一，公式 (26.3) 给 $H^1(\mathcal E nd(E))=0$，于是推论 26.2 对每个带给定留数域的有限长度局部 Artin 底给出唯一的形变同构类：常值类。另一方面，$\mathrm{id}_E$ 是非零全局自同态，所以在双数上 $1+\varepsilon\,\mathrm{id}_E$ 是不等于恒等的一阶自同构，逆为 $1-\varepsilon\,\mathrm{id}_E$，且在特殊纤维上还原为恒等。这正好把形变类唯一和自同构平凡区分开来。
+
+</div>
+
+## 第二十七章
+
+[返回章末习题](27_splitting_type_specialization_and_elementary_balancing.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解 27.1。** $t=0$ 时过渡矩阵对角，分裂型为 $(5,-1)$。当 $t\ne0$ 时，两端为 $\mathcal O(-1),\mathcal O(5)$，且扩张代表为 $t z^{-1}$。在扭转 $-5$ 后的商截面 $1$ 被送到 $[t z^{-1}]\ne0$ 于 $H^1(\mathcal O(-6))$，子丛也没有截面，故 $H^0(E_t(-5))=0$。更高扭转时两端都没有截面。在扭转 $-4$ 后，商 $\mathcal O(1)$ 的截面 $z$ 乘 $t z^{-1}$ 得常数，故连接类为零、可提升。最高次数为 $4$，行列式次数仍为 $4$，其余次数为 $0$。所以一步把 $(5,-1)$ 变成 $(4,0)$，恰为命题 27.3。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解 27.2。** 取扭转 $-5$，即 $m=4$。分裂型 $(5,1,-2)$ 给 $B(4)=1$，而 $(4,4,-4)$ 给 $B(4)=0$。再取扭转 $-1$，即 $m=0$，前者给 $5+1=6$，后者给 $4+4=8$。若前者为特殊型，第二个扭转违反命题 27.1 的截面不减少；若后者为特殊型，第一个扭转违反同一条件。故两方向均不可能。前缀和也验证：第一项 $5>4$，前两项和却为 $6<8$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解 27.3。** 张量分式域以后，两个挠项消失，故一般纤维的 $(h^0,h^1)$ 为 $(2,1)$。在式 (27.1) 中，$M^1[\varpi]$ 每个循环挠项各有一个留数域方向，分别由 $\varpi$ 与 $\varpi^4$ 的类生成，所以 $h^0(E_s)=2+2=4$（这里省略已固定的扭转）。$M^1/\varpi M^1$ 从自由项及两个循环挠项分别得到一维，故 $h^1(E_s)=3$。总长度 $2+5=7$ 记录解除挠项所需的幂次数，不是被单个 $\varpi$ 杀掉的方向数；纤维比较只取后者。两纤维的 Euler 特征都为 $1$。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解 27.4。** 起始总和与目标总和均为 $4$，前缀和分别为 $(6,7,6,4)$ 和 $(3,5,5,4)$，故起始支配目标。算法给出
+$$
+(6,1,-1,-2)\longrightarrow(5,2,-1,-2)
+\longrightarrow(4,2,0,-2)\longrightarrow(3,2,0,-1).
+$$
+第一步从 $(6,1)$ 到 $(5,2)$，第二步从 $(5,-1)$ 到 $(4,0)$，第三步从 $(4,-2)$ 到 $(3,-1)$。每步都是把较大次数减一、较小次数加一，差在移动前分别是 $5,6,6$，所以均满足命题 27.3 的条件。每次让未动的两条线丛常值直和，即给出所写左型为零纤维、右型为非零纤维的实际族。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解 27.5。** 所求差为
+$$
+(a-m)_++(b-m)_+-(a-1-m)_+-(b+1-m)_+.
+$$
+第一项与第三项贡献 $1$ 当且仅当 $m<a$，其余为零；第二项与第四项贡献 $-1$ 当且仅当 $m\le b$，其余为零。因 $a\ge b+2$，合起来是
+$$
+h^0(E_s(-m-1))-h^0(E_\eta(-m-1))
+=\begin{cases}1,&b<m<a,\\0,&\text{其他整数 }m.\end{cases}
+$$
+在两边各直和同一个向量丛后，相同扭转下相同的截面维数同时加到两边，故差不变。
+
+</div>
+
+
+## 第二十八章
+
+[返回章末习题](28_embedded_first_order_deformations_and_normal_module.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 商 $k[x,y]/I=k$，两个生成元构成正则序列，故法模是 $k^2$。给定 $(u,v)\in k^2$，理想是
+$$
+(x-a-\epsilon u,\ y-b-\epsilon v).
+$$
+代入坐标 $a+\epsilon u,b+\epsilon v$ 把商同构到 $D$，模 $\epsilon$ 与原标记一致。不同 $(u,v)$ 给不同的嵌入理想，因为坐标在商 $D$ 中的像不同；忘掉坐标之后，商代数看不见移动。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 在 $D[x][y]$ 中关系 $y^2-\epsilon x$ 对 $y$ 首一，逐次除法给这个商以 $1,y$ 作 $D[x]$ 基，因而对 $D$ 自由。模 $\epsilon$ 为恒等的自同构只能把 $y$ 送到 $y+\epsilon h$，故作用于 $y^2$ 只产生 $y^2+2\epsilon yh$。对应切向量在 $k[x,y]/(y^2)$ 中是 $-2yh$，一定落在 $(y)$ 的像里；目标切向量却是 $x$ 的像，它模 $y$ 仍为 $x\ne 0$。两者不可能给同一理想。在特征 $2$，上述自同构方向甚至全部为零，结论仍成立。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 若 $f x^d+g y=0$，令 $y=0$ 得 $f$ 可被 $y$ 整除，写作 $f=yh$；于是 $g=-x^dh$。因此唯一所需的关系由 $(y,-x^d)$ 生成，而这两个系数都在 $I$，在商中不限制像。$R/I$ 以 $1,x,\ldots,x^{d-1}$ 为基，故两个生成元的像可独立取两个次数小于 $d$ 的多项式 $p,q$，得维数 $2d$。相应理想为 $(x^d-\epsilon p,\ y-\epsilon q)$。消去 $y$ 后商就是 $D[x]/(x^d-\epsilon p)$，有对应的 $d$ 个自由基项，这也直接核对平坦性。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 第一项若平坦，则不能杀死特殊纤维非零的 $y$；实际由 $x^2=\epsilon$ 与 $xy=0$ 却得到 $\epsilon y=x(xy)=0$，违反引理 28.1。第二项的切向量给 $x^2$ 的像为 $x$，其余为零，满足 $yx=0$ 与另一条零关系，所以定理 28.2 给平坦。关系中的二次项都可用 $1,x,y$ 的组合替换，故三者生成；它们模 $\epsilon$ 是基，由平坦判据的证明，这三项也正是一组自由基。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 所有这样的自同构形如 $\operatorname{id}+\epsilon\partial$，因为展开乘积便是导子律，反之其逆为 $\operatorname{id}-\epsilon\partial$。写 $\partial(x),\partial(y)$ 的常数项为 $\lambda,\mu$。在 $R/(x,y)^2$ 中乘一个 $x$ 或 $y$ 会抹去它们的线性部分，所以得到的有序三元组为
+$$
+(-2\lambda x,\ -\lambda y-\mu x,\ -2\mu y).
+$$
+$\lambda,\mu$ 任取都由常系数导子实现。中间项为零已经迫使两个系数都为零；即使特征为 $2$，该子空间仍有维数 $2$。因此六维嵌入切空间对这个子空间的商有维数 $4$。这说的是固定特殊纤维、对模 $\epsilon$ 为恒等的环境变换取商，不是对所有坐标变换作全局分类。
+
+</div>
+
+## 第二十九章
+
+[返回章末习题](29_three_point_hilbert_chart_and_commuting_multipliers.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 代入式 (29.2) 得 $u_0=6$、$v_0=-14$、$w_0=-10$。对应理想为
+$$
+(x^2-6-2x-y,\ xy+14-3x-4y,\ y^2+10+2x-5y).
+$$
+取其中三项乘积的表达式 $U=6+2x+y$、$V=-14+3x+4y$、$W=-10-2x+5y$。先乘 $y$ 后乘 $x$ 时，$XY(x)=-14x+3U+4V=-38+4x+19y$。反过来 $YX(x)=6y+2V+W$，也等于 $-38+4x+19y$，与消元条件相符。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 从平移后的三个关系写出
+$$
+x^2=-r^2+2rx,\qquad xy=-rs+sx+ry,\qquad y^2=-s^2+2sy.
+$$
+六项是 $(2r,0,s,r,0,2s)$，常数分别为 $-r^2,-rs,-s^2$。这些关系给的商确实有指定基：改用 $1,x-r,y-s$ 是可逆的三角换基，后二项的所有二次乘积都为零。矩阵迹为 $u_x+v_y=3r$ 以及 $v_x+w_y=3s$。若特征为 $3$，迹总为零，不随坐标改变；个别线性系数仍可读回 $r=v_y$、$s=v_x$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 在 $k[t]/(t^3)$ 里保留给定一阶关系，要求 $u_y,w_x$ 各形如 $t+\lambda t^2$，而 $v_x,v_y$ 都是 $t^2$ 的倍数。因此 $u_yw_x=t^2$、$v_xv_y=0$，式 (29.2) 强制 $v_0=t^2$，无论自由系数的二阶项怎么选。取 $u_y=w_x=t$、其余四项为零，系统给出的平坦理想即 $(x^2-ty,xy-t^2,y^2-tx)$；其商按命题 29.1 是自由秩三模。把 $xy$ 的常数项误写为零会破坏交换性。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 在基 $1,x,x^2$ 下，$x^3$ 与 $y$ 都有唯一的次二坐标，因此给出所示的六个系数。反之，先由第二个关系消去 $y$，剩下一个首一三次多项式的商，确以 $1,x,x^2$ 为基；映到原商时三项的像是给定基，故显示的理想就是整个核。以旧基为坐标，三列 $1,x,y$ 构成上三角矩阵，最后一个对角元是 $b_2$，所以新基存在当且仅当 $b_2$ 可逆。此时
+$$
+x^2=-b_2^{-1}b_0-b_2^{-1}b_1x+b_2^{-1}y.
+$$
+若 $b_2$ 不是单位，即使 $y$ 与 $x$ 在某些纤维上不成线性倍数，也不能把三者当成整个底上的基。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 三点的商满足 $x^2=x$、$xy=0$、$y^2=y$，故可先取生成理想 $(x^2-x,xy,y^2-y)$。在其商中，$x,y$ 是正交幂等元，$1-x-y$ 也幂等且与它们正交，三者和为 $1$。每个分别在一个点取值 $1$、另两个点取值 $0$，所以线性独立；又因所有高次项可降到 $1,x,y$，它们构成基并给商 $k^3$。求值映射无额外核，显示理想就是三点理想。若三点都在 $y=0$ 且横坐标互异，商同样是 $k^3$，但 $y$ 的像为零，不能以 $1,x,y$ 作基。此时对三个横坐标求值的 Vandermonde 矩阵行列式为横坐标差的乘积且非零，所以 $1,x,x^2$ 才给另一张图。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1** 当前图的理想为 $(y+2-3(x-1),(x-1)^2-4)$。取 $x-1=\pm2$，由第一式读出两点 $(3,4),(-1,-8)$。改成 $\delta_x=0$ 后，支持只剩中心 $(1,-2)$，但商为 $k[\varepsilon]/(\varepsilon^2)$，$x\mapsto1+\varepsilon$、$y\mapsto-2+3\varepsilon$。因此仍能读出方向 $k(1,3)$，不是原点处没有方向的单个约化点。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2** 在 $x$ 图令 $t=x-c_x$，则 $y-c_y=\lambda t$ 且 $t^2=\delta_x$。在 $y$ 图新基元为 $t'=y-c_y$，所以新方向是 $(\lambda^{-1},1)$、$\delta_y=\lambda^2\delta_x$。新线性生成元 $x-c_x-\lambda^{-1}(y-c_y)$ 是旧线性生成元的 $-\lambda^{-1}$ 倍；模此线性式，新二次式 $(y-c_y)^2-\delta_y$ 恰等于 $\lambda^2$ 乘旧二次式。因 $\lambda$ 是单位，两组生成元生成同一理想。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3** 映射为 $x_1\mapsto\varepsilon,x_2\mapsto2\varepsilon,x_3\mapsto-\varepsilon$。展开得 $f\mapsto f(0)+\varepsilon(\partial_1 f+2\partial_2 f-\partial_3 f)(0)$，所以在理想中恰要求常数和这一方向导数都为零。生成元可取 $x_2-2x_1,x_3+x_1,x_1^2$：前二式消去 $x_2,x_3$，后一式使剩下的环有基 $1,x_1$，恰同于 $k[\varepsilon]/(\varepsilon^2)$，故没有更大核。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4** 坐标环为 $k[u,x,y]/(y-2x,x^2-u)\cong k[u,T]/(T^2-u)$。首一二次方程给它一组 $k[u]$ 基 $1,T$，所以自由从而平坦。$u=0$ 时是中心零、方向 $(1,2)$ 的非约化二点；任一非零几何参数 $u$ 的代数闭值域上，$T^2-u$ 有两个不同根，给两点 $(\sqrt u,2\sqrt u)$ 与其相反点。平方根只用于描述该几何纤维，族自身的定义不依赖选取它。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5** 在基 $1,T$ 下，$m_1=I_2$ 给迹 $2=0$；$m_T$ 的两列都等于 $(0,1)^{\mathsf T}$，因为 $T^2=T$，所以迹为 $1$。于是无迹空间含标量线 $k1$，不能像本章那样与它成直和，且除以二本来也无意义。此例仍是实际存在的长度二商代数；它只否定这套迹归一化，不能否定特征二的 Hilbert 概形或其其他坐标构造。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1** 记 $u=q_{11},w=q_{12},v=q_{22}$，唯一关系 $uv=w^2$。$uT\ne0$ 图以 $\delta=u,\lambda=w/u$ 作坐标，给 $(u,w,v)=(\delta,\delta\lambda,\delta\lambda^2)$；$vT\ne0$ 图以 $\delta'=v,\lambda'=w/v$ 作坐标，给 $(u,w,v)=(\delta'(\lambda')^2,\delta'\lambda',\delta')$。二者在 $\lambda$ 可逆处满足 $\lambda'=1/\lambda,\delta'=\lambda^2\delta$。例外纤维在两图分别是 $\delta=0$、$\delta'=0$ 的仿射直线，按 $\lambda'=1/\lambda$ 拼成 $\mathbb P^1$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2** 中心 $c=(1,3)$，差的一半可取 $z=(-1,-2)$。故 $Q=\begin{pmatrix}1&2\\2&4\end{pmatrix}$。因 $q_{11}=1$ 可用第一图，$\delta_1=q_{11}=1,\lambda_2=q_{12}/q_{11}=2$。恢复的无序两点是 $c\pm(1,2)$，恰为题给两点。交换顺序只把 $z$ 换成 $-z$，所有 $z_i z_j$ 不变，所以这两项图坐标也不变。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3** 取行 $1,2$、列 $1,3$ 的二阶子式 $q_{11}q_{23}-q_{13}q_{12}=0$，先得 $q_{12}q_{13}q_{23}=q_{11}q_{23}^2$。再取行列均为 $2,3$ 的主二阶子式 $q_{22}q_{33}-q_{23}^2=0$，得到 $q_{11}q_{22}q_{33}$。这些替换在锥的坐标环内进行，没有除以任何可能为零的量。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4** 中心贡献四维；锥在顶点没有一次关系，独立的对称条目有 $4\cdot5/2=10$ 个。因此对称平方在对角点的切维数为 $14$，而概形维数是中心与锥维数之和 $4+4=8$。Hilbert 平方每个方向图是八维仿射空间，故其任一点切维数为八；固定对角点的纤维是 $\mathbb P^3$，维数为三。纤维维数不能用两个切维数相减得出。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5** 第一个图以 $\delta=0$ 刻画曲线，第二个图以 $\delta'=0$ 刻画，且 $\delta'=\lambda^2\delta$。沿曲线线性化，横向向量的两个局部系数也按 $\lambda^2$ 变换；方向线的标准基向量在重叠处按 $\lambda^{-1}$ 改变，因此这是 $\mathcal O_{\mathbb P^1}(-1)$ 的平方相应的纤维系数变换，法丛为 $\mathcal O_{\mathbb P^1}(-2)$。光滑曲面内的自交数是其法线丛的度，故为 $-2$。这里计算的是在中心固定的二维切片中一条曲线的自交。
+
+</div>
+
+
+## 第三十二章
+
+[返回第三十二章](32_monomial_staircases_relations_and_grid_smoothings.md)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 固定 $x$ 指数分别为 $0,1,2,3$ 时，容许的 $y$ 指数从零到对应上界前一项，高度依次为 $5,3,3,1$；$x$ 指数至少四时没有格子。总长度 $5+3+3+1=12$。按题中生成元依次标为 $g_0,g_1,g_2,g_3$，三条关系为
+$$
+ xg_0-y^2g_1=0,\qquad x^2g_1-y^2g_2=0,\qquad xg_2-yg_3=0.
+$$
+它们分别在双次数 $(1,5),(3,3),(4,1)$，正是每对相邻生成元的最小公倍单项式处。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 等比缩放将两个生成元分别乘 $t,t^2$，所以理想固定。商由 $y=-x,x^2=0$ 识别为 $\mathbb C[x]/(x^2)$，长度二。只缩放 $x$ 而保持 $y$，若因子取 $2$，则第一个生成元变为 $2x+y$，在原商中变成非零的 $x$，故新理想不等于原理想。32.1 节用的是可独立选两个缩放因子的整个环面；单个等比子群只能分离总次数，不能把同一次的 $x,y$ 拆开。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 依 (32.3)，理想为 $(x(x-t),xy,y(y-t))$。三个点是 $(0,0),(t,0),(0,t)$。在 $1,x,y$ 上依次求值，矩阵为
+$$
+ \begin{pmatrix}1&0&0\\1&t&0\\1&0&t\end{pmatrix},
+$$
+其行列式为 $t^2$。因此非零纤维中的这三个元素独立，且由 $x^2=tx,xy=0,y^2=ty$ 张成，求值把商识别为 $\mathbb C^3$。零纤维的这三条关系正是 $x^2=xy=y^2=0$，保留三个基元但只在一个点支撑。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 阶梯是 $(0,0),(0,1),(0,2),(1,0)$，故非零纤维为
+$$
+ (0,0),(0,t),(0,3t),(2t,0).
+$$
+参数方程为 $y(y-t)(y-3t)=0$、$xy=0$、$x(x-2t)=0$。中间的 $xy=0$ 对所有参数保持相同，因为产生第一个列坐标与第一个行坐标的 $\alpha_0,\beta_0$ 都取零。用三条方程可将任意单项式降至 $1,y,y^2,x$ 的组合；在非零纤维四个不同点求值独立，按定理 32.2 得自由秩四。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 按题序记三个原基为 $e_0,e_1,e_2$。两条基本关系向量是 $x^2e_0-y^2e_1$ 和 $x^3e_1-y^2e_2$，双次数分别为 $(2,4)$ 与 $(5,2)$。故在 $(4,4)$ 只能达到第一条关系，为一维，基 $x^4e_0-x^2y^2e_1$。在 $(5,4)$ 两条都可达到，为二维，基为
+$$
+ x^5e_0-x^3y^2e_1,\qquad x^3y^2e_1-y^4e_2 .
+$$
+这里的两个相邻差分别连接三条可用的原生成元；它们线性独立且基元个数等于三减一。
+
+</div>
+
+## 第三十三章
+
+[返回第三十三章](33_plane_hilbert_tangent_trace_duality_and_smoothness.md)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 因 $X=Y=0$，(33.2) 两个微分全部为零。$W$ 维数 $m^2$，故零、一次、二次同调维数正是 $m^2,2m^2,m^2$。当 $m>1$，一个向量在零算子下仅生成一维子模，$B$ 不是循环模，更不是 $R/I$ 的商表示。于是同时中心化子是整个 $W$ 而非维数 $m$ 的循环商；也没有当前理想的切空间识别。对 $m=1$，的确退化回原点理想的循环商。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 唯一关系在两个生成元之间，以 $y^b,x^a$ 作系数；它们在商中都是零，所以两个生成元的像可在 $B$ 中完全独立选取。以 $H=(1+\cdots+u^{a-1})(1+\cdots+v^{b-1})$ 记商特征标，切空间为 $(u^{-a}+v^{-b})H$。由 $H^\vee=u^{1-a}v^{1-b}H$ 可算
+$$
+ (1-u^{-1})(1-v^{-1})H^\vee
+ =1-u^{-a}-v^{-b}+u^{-a}v^{-b}.
+$$
+代入 (33.3) 后，$u^{-1}v^{-1}H^\vee=u^{-a}v^{-b}H$ 正好与最后一项抵消，得同一结果。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 设三个像为 $b_0,b_1,b_2$，在 $B$ 中各写成常数 $c_i$ 加上 $x,y$ 线性项。第一条关系为 $xb_0=yb_1$，即 $c_0x=c_1y$，所以 $c_0=c_1=0$。第二条同理给 $c_2=0$。非恒定项都被再乘一个 $x$ 或 $y$ 杀掉，故没有别的限制。生成元依次有权 $v^2,uv,u^2$，目标 $x,y$ 的权是 $u,v$，所以所得六项依次为 $(uv^{-2},v^{-1})$、$(v^{-1},u^{-1})$、$(u^{-1},vu^{-2})$。求和给 $uv^{-2}+2v^{-1}+2u^{-1}+vu^{-2}$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 商有基 $1,x,y,y^2$。令 $b_0,b_1,b_2$ 分别为 $y^3,xy,x^2$ 的像。第一关系 $xb_0=y^2b_1$ 的左右分别只有 $b_0$ 的常数乘 $x$ 与 $b_1$ 的常数乘 $y^2$，故二常数为零。第二关系 $xb_1=yb_2$ 左边已为零，右边可能有 $b_2$ 的常数乘 $y$ 与其 $y$ 系数乘 $y^2$，故这两个系数也为零。于是允许的目标分别是 $(x,y,y^2),(x,y,y^2),(x,y^2)$，除以各生成元的权，求和得
+$$
+ uv^{-3}+v^{-2}+2v^{-1}+2u^{-1}+u^{-1}v+u^{-2}v^2.
+$$
+共有八维，是长度四的两倍，而不是由三个生成元每个四维得到的十二维。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 在原理想添入 $xy=x^3-x(x^2-y)$、$y^2=x(xy)-y(x^2-y)$。以 $x^2-y,xy,y^2$ 为基候选，首项依次为 $x^2,xy,y^2$；两两的 $S$ 多项式分别为 $-y^2,-y^3,0$，都被 $y^2$ 约为零（这里按第一与第二、第一与第三、第二与第三排序）。故这是一组 Gröbner 基，标准单项式为 $1,x,y$。在参数族中，同一组 $S$ 多项式只将前两项改为 $-ty^2,-ty^3$，仍约为零，单项式 $1,x,y$ 张成。非零参数时 $y=t^{-1}x^2$、$xy=0$，商同构于 $\mathbb C[x]/(x^3)$；在函数域上 $1,x,y$ 独立，所以依无挠核论证在 $\mathbb C[t]$ 上就是自由基。$t=1$ 给原理想，$t=0$ 给 $(x^2,xy,y^2)$。
+
+</div>
+
+## 第三十四章
+
+### 带框矩阵与平面有限点族
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 所有算子是标量，循环子模就是 $R\xi$，等于 $R$ 当且仅当 $\xi$ 是单位。此时式 $\xi\eta=0$ 强制 $\eta=0$，换基用 $\xi^{-1}$ 把向量定成 $1$，而两个标量 $A,B$ 不变。商为 $\mathbb A^2$，在任意底上对应理想 $(x-A,y-B)$。在域上单位与非零等价，在环上则不能用非零代替可逆。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** $A=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$，$B=\left(\begin{smallmatrix}0&0\\0&1\end{smallmatrix}\right)$，所以 $AB=A$、$BA=0$。$\xi\eta=e_1(-e_2^*)=-A$，故方程成立。$\xi=e_1$ 被两个算子都杀掉，所有非空字词的作用为零，它只张成 $\langle e_1\rangle$。引理要求张成整个二维空间，所以并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 以 $(\xi,A\xi)$ 为序，$A=\left(\begin{smallmatrix}0&b\\1&a\end{smallmatrix}\right)$。循环引理先给 $[A,B]=0$，所以 $B$ 与 $cA+dI$ 在 $\xi$ 上相等，在 $A\xi$ 上也相等，即 $B=cA+dI$。两个关系给理想 $(x^2-ax-b,y-cx-d)$；先消去 $y$ 再用首一二次式归约，商有自由基 $1,x$，故它正是核而无更多关系。反向任取 $a,b,c,d$ 都得一组合法乘法矩阵和循环向量，所以没有被遗忘的参数方程。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 令 $C=(c_{ij})$，取其中复常系数部分即可。$\epsilon$ 的系数方程是
+$$
+       \begin{pmatrix}-c_{12}+p&q\\c_{11}-c_{22}&c_{12}\end{pmatrix}=0 .
+$$
+于是 $c_{12}=0,c_{11}=c_{22},p=q=0$，而 $c_{21}$ 自由。所以 $C=c_{11}I+c_{21}A$；没有非零的一阶余向量分支。由于 $(e_1,Ae_1)=(e_1,e_2)$ 在整个系数环上是一组基，这个计算正好检验了循环引理对含幂零底的一个实例。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 把 $V$ 认作 $Q=\mathbb C[x,y]/I$ 且 $\xi=1$。若 $T$ 与乘 $x,y$ 交换，则对任意 $f$ 有 $T(f\cdot1)=f\cdot T(1)$；反之任何乘以 $u\in Q$ 的算子都有此性质。故中心化代数等同于 $Q$，维数 $n$。它的单位群是乘以可逆 $u$，固定 $1$ 只可能 $u=1$。对 $I=(x^2,y)$，中心化代数为 $\{\alpha I+\beta A:\alpha,\beta\in\mathbb C\}$，其中 $A^2=0$；无框时 $\alpha\ne0$ 即可逆，带框后只剩 $(\alpha,\beta)=(1,0)$。
+
+</div>
+
+## 第三十五章
+
+### 矩阵辛约化与局部形式
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 令无穷小换基为标量 $Z$，矩阵部分的方向是零，向量与余向量方向为 $(Z\xi,-\eta Z)$。与 $(p,q)$ 配对得 $qZ\xi+\eta Zp=Z(p\eta+\xi q)$，正好是 $Z\,\mathrm d(\xi\eta)$，没有额外负号。循环零簇可取截面 $\xi=1,\eta=0$，在该截面向量项消失，矩阵部分的两个标量坐标给 $\mathrm dA\wedge\mathrm dB$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 在 $(A,B,\xi,\eta)=(J,0,e_1,0)$，其中 $Je_1=e_2,Je_2=0$，线性约束为 $[J,b]+e_1q=0$。同第三十四章的计算，$q=0$ 且 $b$ 是 $I,J$ 的线性组合，而 $a,p$ 任意。零簇切空间为 $2+4+2=8$ 维。加上无穷小换基后，$p'=p+Ze_1$，故唯一要求 $Ze_1=-p$；又 $a'e_1=ae_1+Ze_2-JZe_1$，故唯一要求 $Ze_2=-ae_1-Jp$。这唯一决定 $Z$，满足所需归一；商空间只剩 $a'e_2$ 的两个坐标和 $b$ 的两个系数，共四维。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 当 $c\ne0$ 时，$y=cx+d$ 允许改用 $\{1,y\}$，此时 $x=c' y+d'$，其中 $c'=c^{-1},d'=-d/c$。新的主矩阵是原 $B$ 的共轭，迹为 $a'=ca+2d$，常数参数为 $b'=-\det B=c^2b-cad-d^2$。若以主矩阵为 $y$、次矩阵为 $x$ 套用式 (35.4)，计算的是 $\operatorname{tr}(\mathrm dB\wedge\mathrm dA)$，等于原形式的负值。换基的变化项不影响已下沉的形式，由式 (35.3) 都落在式 (35.3) 的核里。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 两个可拆的二形式各自平方为零，交叉项可交换，故
+$$
+           \omega^2/2
+        =(a\,\mathrm da+\mathrm db)\wedge\mathrm dc
+                           \wedge\mathrm da\wedge\mathrm dd
+        =\mathrm da\wedge\mathrm db\wedge\mathrm dc\wedge\mathrm dd .
+$$
+含两份 $\mathrm da$ 的项为零，余项将 $\mathrm da$ 移到最前时跨过两个一次形式，不变号。这一顶次形式处处非零，包括 $a^2+4b=0$ 处；四维上二形式的顶外幂非零等价于非退化。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 式 (35.1) 给 $X_F=(0,-I,0,0)$、$X_{G_0}=(I,0,0,0)$。两个方向都是加标量矩阵，保持交换子和循环性，且与换基相容，故其流和切向量都下沉到商。对任意零簇方向，配对等于相应函数的微分，所以它们下沉的方向仍是商上的 Hamilton 向量。代回式 (35.1) 得 $\omega(X_F,X_{G_0})=\operatorname{tr}I=n$。按题给符号约定为正；若只独立看每个点的平面坐标，这就是 $n$ 个等于一的贡献相加。
+
+</div>

@@ -149,6 +149,86 @@
       "title": "研究资料与来源"
     },
     {
+      "id": "power-diagrams-lower-subdivisions-and-hidden-sites",
+      "file": "26_power_diagrams_lower_subdivisions_and_hidden_sites.md",
+      "title": "第二十六章　给平面上的点加权，哪些点会在剖分中消失"
+    },
+    {
+      "id": "regular-triangulation-cones-of-convex-polygons",
+      "file": "27_regular_triangulation_cones_of_convex_polygons.md",
+      "title": "第二十七章　用每条对角线的折差给正则剖分定坐标"
+    },
+    {
+      "id": "gkz-area-vectors-and-polygon-secondary-polytope",
+      "file": "28_gkz_area_vectors_and_polygon_secondary_polytope.md",
+      "title": "第二十八章　面积向量把多边形的三角剖分收进一个多胞体"
+    },
+    {
+      "id": "associahedron-face-products-and-trees",
+      "file": "29_associahedron_face_products_and_trees.md",
+      "title": "第二十九章　结合多胞体的每个面对应固定的一组对角线"
+    },
+    {
+      "id": "zonotope-faces-and-hyperplane-arrangements",
+      "file": "30_zonotope_faces_and_hyperplane_arrangements.md",
+      "title": "第三十章　线段和多面体的面，怎样藏在超平面排列里"
+    },
+    {
+      "id": "zonotope-extrusion-steiner-and-gram-volumes",
+      "file": "31_zonotope_extrusion_steiner_and_gram_volumes.md",
+      "title": "第三十一章　把一条线段接上去，逐层算出线段和的体积"
+    },
+    {
+      "id": "affine-hyperplane-arrangements-and-finite-field-counts",
+      "file": "32_affine_hyperplane_arrangements_and_finite_field_counts.md",
+      "title": "第三十二章　仿射超平面不再共点，怎样用有限域算出排列多项式"
+    },
+    {
+      "id": "affine-arrangement-bounded-regions-and-recession-cones",
+      "file": "33_affine_arrangement_bounded_regions_and_recession_cones.md",
+      "title": "第三十三章　室数代入负一，有界室为什么还要看排列的秩"
+    },
+    {
+      "id": "lattice-zonotope-ehrhart-fiber-deletion-contraction",
+      "file": "34_lattice_zonotope_ehrhart_fiber_deletion_contraction.md",
+      "title": "第三十四章　格点线段和的膨胀计数为何是一个具有正整数系数的多项式"
+    },
+    {
+      "id": "lattice-zonotope-interior-reciprocity-and-indices",
+      "file": "35_lattice_zonotope_interior_reciprocity_and_indices.md",
+      "title": "第三十五章　把格点多项式代入负数，为何恰好得到相对内部格点数"
+    },
+    {
+      "id": "graphical-zonotope-indegrees-and-cycle-reversals",
+      "file": "36_graphical_zonotope_indegrees_and_cycle_reversals.md",
+      "title": "第三十六章　图的入度如何排成一座格点多面体"
+    },
+    {
+      "id": "graphical-zonotope-forest-counts-and-codegree",
+      "file": "37_graphical_zonotope_forest_counts_and_codegree.md",
+      "title": "第三十七章　森林怎样数出入度格点，桥又怎样认出最早的内部格点"
+    },
+    {
+      "id": "polar-volume-variation-and-santalo-point",
+      "file": "38_polar_volume_variation_and_santalo_point.md",
+      "title": "第三十八章　把极变换的原点放在哪里，极体积才最小"
+    },
+    {
+      "id": "affine-volume-products-of-simplices-and-parallelotopes",
+      "file": "39_affine_volume_products_of_simplices_and_parallelotopes.md",
+      "title": "第三十九章　怎样让体积与极体积相乘以后，不再偏爱任何坐标轴"
+    },
+    {
+      "id": "extended-catalan-arrangements-and-circular-gaps",
+      "title": "第四十章　扩展 Catalan 排列：用圆上的空位计算室数",
+      "file": "40_extended_catalan_arrangements_and_circular_gaps.md"
+    },
+    {
+      "id": "extended-shi-arrangements-and-cyclic-descents",
+      "title": "第四十一章　扩展 Shi 排列：为什么圆上一处下降要多留一步",
+      "file": "41_extended_shi_arrangements_and_cyclic_descents.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -30,6 +30,14 @@
 21. [射影丛 K 环与 Hirzebruch 曲面的整数区别](21_projective_bundle_ring_and_hirzebruch_surfaces.md)
 22. [等变向量丛为何在一个圆盘上仍能记住权](22_equivariant_bundles_orbits_and_weight_restriction.md)
 23. [射影直线的两个固定点如何夹住一个等变 K 类](23_equivariant_projective_line_two_fixed_points_and_localization.md)
+24. [射影空间的固定点数据，怎样逐个插回整数 K 环](24_equivariant_projective_space_and_newton_restriction.md)
+25. [逐边都能对上，什么时候就能拼成一个等变 K 类](25_equivariant_edge_congruences_and_coprime_weights.md)
+26. [等变射影线丛的上同调，为什么能由单项式权重读出](26_equivariant_projective_line_bundle_cech_cohomology.md)
+27. [固定点分式怎样精确给出 Euler 特征标与整数配对](27_projective_fixed_point_euler_character_and_perfect_pairing.md)
+28. [射影空间的对角线，为什么会给出整数对偶基](28_projective_diagonal_koszul_and_euler_dual_bases.md)
+29. [一个 Euler 多项式，怎样读回射影空间的整数 K 类](29_integer_valued_euler_polynomials_and_finite_differences.md)
+30. [截去负 Fourier 次数后，为什么会留下绕数](30_hardy_toeplitz_operators_and_scalar_winding_index.md)
+31. [矩阵 Toeplitz 指数怎样记住赤道拼接](31_matrix_toeplitz_extension_and_sphere_clutching.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -47,7 +55,11 @@
 
 第二十章将线丛的 Thom 构造扩展到任意复秩，以 Koszul 外幂与圆球丛正合列算出新的整数挠元；第二十一章从重言子线写出射影丛的环关系，比较同样加法群上的不同整数乘法。
 
-第二十二章由轨道稳定子和等变平移计算表示环与圆盘向量丛；第二十三章用两个固定点和圆周拼接求等变射影直线的整数 K 环、局部化与忘却作用。
+第二十二章由轨道稳定子和等变平移计算表示环与圆盘向量丛；第二十三章用两个固定点和圆周拼接求等变射影直线的整数 K 环、局部化与忘却作用。第二十四、二十五章推广到等变射影空间，区分 Newton 插值、边同余与高阶整性；第二十六、二十七章直接计算线丛的 Čech 权重上同调和 Euler 特征标，证明固定点分式的整性及其在整数 K 环上的完美配对。
+
+第二十八章从对角线的 Koszul 复形写出整 Euler 对偶基；第二十九章忘掉等变权，用整数有限差分在虚丛与整数值 Euler 多项式之间往返。
+
+第三十章用 Hardy 压缩和局部 Poisson 核读出 Toeplitz 指数；第三十一章转向矩阵赤道拼接，计算解析指数与球面虚丛的对应，以及紧扰动下的可逆提升障碍。
 
 之后可继续学习下列主题。
 

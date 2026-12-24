@@ -99,6 +99,66 @@
       "title": "第十七章　光线擦得再近一点，为什么会多绕好几圈"
     },
     {
+      "id": "null-jacobi-screen-and-optical-focusing",
+      "file": "18_null_jacobi_screen_and_optical_focusing.md",
+      "title": "第十八章　一束光的截面怎样变小，什么时候必然聚焦"
+    },
+    {
+      "id": "flrw-redshift-and-cosmological-distance-relations",
+      "file": "19_flrw_redshift_and_cosmological_distance_relations.md",
+      "title": "第十九章　宇宙在膨胀时，同一束光有几种距离"
+    },
+    {
+      "id": "comoving-redshift-drift-and-cosmographic-coefficients",
+      "file": "20_comoving_redshift_drift_and_cosmographic_coefficients.md",
+      "title": "第二十章　再看一遍同一个共动源，红移会朝哪个方向变"
+    },
+    {
+      "id": "distance-drift-and-same-source-experiments",
+      "file": "21_distance_drift_and_same_source_experiments.md",
+      "title": "第二十一章　对同一个源连续观测，为什么三种距离漂移得不一样"
+    },
+    {
+      "id": "thin-lens-fermat-potential-and-point-mass-delays",
+      "file": "22_thin_lens_fermat_potential_and_point_mass_delays.md",
+      "title": "第二十二章　同一次闪光为什么能先后出现在两处"
+    },
+    {
+      "id": "projected-lens-density-and-mass-sheet-degeneracy",
+      "file": "23_projected_lens_density_and_mass_sheet_degeneracy.md",
+      "title": "第二十三章　像的位置不动，透镜的质量还能怎样变"
+    },
+    {
+      "id": "point-lens-with-external-shear-and-astroid-caustic",
+      "file": "24_point_lens_with_external_shear_and_astroid_caustic.md",
+      "title": "第二十四章　一点外部剪切怎样把爱因斯坦环展开成四尖焦散"
+    },
+    {
+      "id": "cusp-fermat-reduction-signed-magnification-and-delay",
+      "file": "25_cusp_fermat_reduction_signed_magnification_and_delay.md",
+      "title": "第二十五章　三幅像在尖点附近会合时，哪些量放大、哪些量缩小"
+    },
+    {
+      "id": "wave-optics-fold-airy-and-morse-phase",
+      "file": "26_wave_optics_fold_airy_and_morse_phase.md",
+      "title": "第二十六章　两幅像还分得开吗：折叠焦散的 Airy 条纹"
+    },
+    {
+      "id": "wave-optics-cusp-pearcey-and-finite-source",
+      "file": "27_wave_optics_cusp_pearcey_and_finite_source.md",
+      "title": "第二十七章　三幅像如何一起干涉：尖点的 Pearcey 图样"
+    },
+    {
+      "id": "exact-point-lens-wave-amplification-and-einstein-ring",
+      "file": "28_exact_point_lens_wave_amplification_and_einstein_ring.md",
+      "title": "第二十八章　点质量透镜的精确波解：一整圈驻点如何成像"
+    },
+    {
+      "id": "finite-source-wave-magnification-and-mass-sheet-scaling",
+      "file": "29_finite_source_wave_magnification_and_mass_sheet_scaling.md",
+      "title": "第二十九章　有限源怎样磨平环纹，质量片怎样改写频率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

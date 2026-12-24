@@ -184,6 +184,66 @@
       "title": "第三十四章　Rankin–Selberg 展开与 Petersson 范数的留数"
     },
     {
+      "id": "cusp-paths-and-period-polynomial-relations",
+      "file": "35_cusp_paths_and_period_polynomial_relations.md",
+      "title": "第三十五章　把尖点之间的路径积分折成周期多项式"
+    },
+    {
+      "id": "critical-mellin-values-and-delta-period-ratios",
+      "file": "36_critical_mellin_values_and_delta_period_ratios.md",
+      "title": "第三十六章　周期多项式的系数能读出哪些临界值"
+    },
+    {
+      "id": "complex-affine-grassmannian-and-a-length-two-quadric",
+      "file": "37_complex_affine_grassmannian_and_a_length_two_quadric.md",
+      "title": "第三十七章　复仿射 Grassmannian 中，两个格点台阶怎样变成一个二次锥"
+    },
+    {
+      "id": "minuscule-convolution-and-geometric-satake-for-gl2",
+      "file": "38_minuscule_convolution_and_geometric_satake_for_gl2.md",
+      "title": "第三十八章　两次微小修改卷起来，为什么多一份行列式表示"
+    },
+    {
+      "id": "jacobian-periods-and-rank-one-local-systems",
+      "file": "39_jacobian_periods_and_rank_one_local_systems.md",
+      "title": "第三十九章　一份秩一局部系统怎样从曲面搬到 Jacobian"
+    },
+    {
+      "id": "picard-hecke-eigen-local-systems-and-symmetric-powers",
+      "file": "40_picard_hecke_eigen_local_systems_and_symmetric_powers.md",
+      "title": "第四十章　给线丛加一个点，为什么正好乘上一个局部系统"
+    },
+    {
+      "id": "two-block-springer-fibers-and-affine-paving",
+      "file": "41_two_block_springer_fibers_and_affine_paving.md",
+      "title": "第四十一章　双 Jordan 块的完整旗标：从第一条直线算出整座纤维"
+    },
+    {
+      "id": "iterated-lattice-convolution-and-gl2-tensor-multiplicities",
+      "file": "42_iterated_lattice_convolution_and_gl2_tensor_multiplicities.md",
+      "title": "第四十二章　多次格修改的卷积：从纤维数出张量重数"
+    },
+    {
+      "id": "attracting-cells-and-hermite-lattice-coordinates",
+      "file": "43_attracting_cells_and_hermite_lattice_coordinates.md",
+      "title": "第四十三章　一列 Hermite 坐标怎样写出吸引胞腔"
+    },
+    {
+      "id": "convolution-word-paving-and-satake-weights",
+      "file": "44_convolution_word_paving_and_satake_weights.md",
+      "title": "第四十四章　格链的字词铺砌，怎样从卷积中分离出一个权"
+    },
+    {
+      "id": "cyclotomic-frobenius-and-rank-one-dirichlet-factors",
+      "file": "45_cyclotomic_frobenius_and_rank_one_dirichlet_factors.md",
+      "title": "第四十五章　分圆域中的 Frobenius 为什么就是素数的剩余类"
+    },
+    {
+      "id": "primitive-gauss-sums-and-dirichlet-theta-functional-equation",
+      "file": "46_primitive_gauss_sums_and_dirichlet_theta_functional_equation.md",
+      "title": "第四十六章　Dirichlet 角色在 Fourier 变换下，怎样恢复同一个 L 函数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

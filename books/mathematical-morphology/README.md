@@ -25,6 +25,18 @@
 17. [局部厚度、球形开运算与扰动下的双尺度保证](17_local_thickness_and_ball_opening_stability.md)
 18. [在轮廓一条窄带里，距离怎样记下曲率](18_signed_distance_and_normal_offset_curvature.md)
 19. [把边界向里外各挪一点，为什么能从面积认出孔洞](19_planar_parallel_areas_and_euler_readouts.md)
+20. [三维外偏移：面长成薄层，棱长成扇筒，顶点长成球瓣](20_polyhedral_parallel_volume_and_normal_cones.md)
+21. [没有锐棱的凸体，为什么也有同一个外偏移多项式](21_convex_parallel_volume_and_support_coefficients.md)
+22. [朝各个方向投影，能从影子读出多少表面积](22_cauchy_projection_area_and_mean_projected_perimeter.md)
+23. [影子只认正反面之和：球面余弦变换](23_brightness_and_even_spherical_cosine_transform.md)
+24. [把轮廓平移一点，重叠面积读出了哪些弦长](24_directional_covariograms_and_chord_distributions.md)
+25. [重叠完全消失的位置，能反推出原图形吗](25_covariogram_support_and_ellipse_reconstruction.md)
+26. [各向同性截弦、长度偏置与点对距离](26_isotropic_chord_sampling_and_distance_moments.md)
+27. [沿弦计算分数周长](27_chord_integrals_for_fractional_perimeter.md)
+28. [两张轮廓只错开一小步，短弦会透露什么](28_short_chord_curvature_and_covariogram_corrections.md)
+29. [短时间的热流失如何分清圆角与尖角](29_gaussian_heat_loss_and_corner_corrections.md)
+30. [圆盘中值与规则轮廓的曲率位移](30_disk_median_and_local_curvature_displacement.md)
+31. [Gaussian 阈值步与面积校正](31_gaussian_threshold_curvature_and_area_correction.md)
 
 [习题解答](SOLUTIONS.md)
 

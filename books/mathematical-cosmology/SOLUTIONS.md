@@ -895,3 +895,464 @@ $$
 **解。** $L_6(\mu)$ 的最高次项是 $(231/16)\mu^6$，而 $L_0,L_2,L_4$ 的次数更低。故 $\mu^6$ 展开中的第六阶系数恰为 $16/231$，所给额外项对 $P_6$ 的贡献是 $16 A(k)/231$。若可靠观测到非零的 $P_6$，仅靠本章的四次角谱不可能描述它；但测到该项并不能单独确定多出的效应是非线性速度、几何、窗口还是别的建模残差。
 
 </div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**习题 16.1 解。** 横向梯度就是 $p(\chi)$，和实际轨道无关，所以
+$$
+x_\varepsilon(s)=s\theta-2\varepsilon\int_0^s(s-\chi)p(\chi)\,d\chi .
+$$
+这正是 Born 轨道计算的答案，没有换轨误差。用透镜势也能看见：$\psi_s(\theta)=2\varepsilon\bigl[\int_0^s(s-\chi)p(\chi)\,d\chi\bigr]\cdot\theta/s$，对角坐标是线性的，所以 Hessian 为零、$\kappa=\gamma_1=\gamma_2=0$。像面上小图形整体平移而不变形。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**习题 16.2 解。** 令
+$$
+C_s=2\varepsilon\int_0^s\frac{\chi(s-\chi)}s b(\chi)\,d\chi\ge0 .
+$$
+代入势积分得 $\psi_s=C_s(3\theta_1^2+\theta_2^2)/2$，所以 Hessian 为 $\operatorname{diag}(3C_s,C_s)$，从而 $\kappa=2C_s,\gamma_1=C_s,\gamma_2=0$。源角对像角的两个倍率是 $1-3C_s,1-C_s$。当两者为正，取逆才得到像面上的长度倍数，因此若 $C_s>0$，$\theta_1$ 方向有更大的伸长 $1/(1-3C_s)$；若 $C_s=0$，两个方向等长。结论只用未截断区域里的 Born 导数。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**习题 16.3 解。** 写 $z=2\theta_1+\theta_2$。二阶偏导是 $\psi_{11}=-4A\cos z,\ \psi_{22}=-A\cos z,\ \psi_{12}=-2A\cos z$，所以
+$$
+\kappa=-\tfrac52 A\cos z,\qquad \gamma_1=-\tfrac32 A\cos z,\qquad
+\gamma_2=-2A\cos z .
+$$
+非零模只有 $\pm(2,1)$，两模的 $c_{\mathbf k}=3/5,\ d_{\mathbf k}=4/5$ 都相同。用傅里叶线性组合，E 对应的余弦系数是 $-(3/5)(3A/2)-(4/5)(2A)=-5A/2$，B 对应 $(4/5)(3A/2)-(3/5)(2A)=0$。这核对了 E 就是会聚、B 消失。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**习题 16.4 解。** 取 $\gamma_1(\theta)=0,\ \gamma_2(\theta)=\cos\theta_1$。它们光滑且平均皆零。两个非零模 $\mathbf k=\pm(1,0)$ 上，$c_{\mathbf k}=1,\ d_{\mathbf k}=0$，故 B 系数等于 $\gamma_2$ 的系数 $1/2$。如果该剪切有周期势，$\widehat{\psi_{12}}=-k_1k_2\widehat\psi$ 在这两个模必须为零，因为 $k_2=0$，矛盾。失败位于明确的非零模；给会聚补上一个常数不能改变它。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**习题 16.5 解。** 原有局部行列式为 $(4/5)^2-(1/10)^2=63/100$；约化剪切为 $(1/8,0)$，故面积放大率为 $100/63$。新参数为
+$$
+\kappa_\lambda=\frac14+\frac34\frac15=\frac25,\qquad
+\gamma_{\lambda,1}=\frac3{40},\qquad \gamma_{\lambda,2}=0 .
+$$
+将 $\gamma_{\lambda,1}$ 除以 $1-\kappa_\lambda=3/5$，仍得 $1/8$，形状读数相同。行列式乘 $(3/4)^2=9/16$，新放大率是 $1600/567$。因此若另外有能确定放大率的独立读数，就可区分这两份模型；约化剪切本身不能。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**习题 17.1 解。** 源比层前缘更近时读数为零；穿入层内后积分到 $s$；完全越过后积分到 $b$，故
+$$
+K(s)=
+\begin{cases}
+0,&s<a,\\
+F(s-a)^2/2,&a\le s\le b,\\
+F(b-a)s-F(b^2-a^2)/2,&s>b .
+\end{cases}
+$$
+在 $a$ 两侧函数值与一阶导数都为零。在 $b$ 内段末值是 $F(b-a)^2/2$，外段代 $b$ 化简也是它，两侧导数同为 $F(b-a)$。因此只有二阶导数在边界跳变。对 $s>b$，$\kappa_s=F(b-a)-F(b^2-a^2)/(2s)$，在源距无限增大时趋向总层强度 $F(b-a)$（物理模型可用的最大源距有限时，这只是表达式的数学极限）。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**习题 17.2 解。** 记 $K_i=K(s_i)$。由于第一源还没越过第二层，$K_1=m_a(s_1-a)$。第二源对两层都有读数，所以
+$$
+m_a=\frac{K_1}{s_1-a},\qquad
+m_b=\frac{K_2-(s_2-a)K_1/(s_1-a)}{s_2-b}.
+$$
+两分母按题设皆为正。若第一个源在 $a$ 之前，则它只报 $K_1=0$；第二个源只有一个线性组合 $(s_2-a)m_a+(s_2-b)m_b$。除非另给退化约束（例如两强度非负且该组合恰为零），不能据此唯一指定两强度。对两个正强度，沿保持线性组合的方向小幅改动仍能给出相同数据。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**习题 17.3 解。** 两个剖面的总强度都为 $2m$；一阶矩分别为 $2mc$ 和 $m(c-h)+m(c+h)=2mc$。所以在最后一层之后，两者都给 $K(s)=2m(s-c)$，再除以 $s$ 得相同会聚。$s=c$ 时，第一剖面刚到本层，$K_{\rm single}=0$；第二剖面只看到 $c-h$ 的一层，$K_{\rm double}=mh$。故双层的 $\kappa_c$ 比单层大 $mh/c$。这不是噪声效应；只在层外取源，两剖面就是严格不可辨的。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**习题 17.4 解。** Taylor 公式给 $f(s+u)=f(s)+uf'(s)+R(u)$，且 $|R(u)|\le Mu^2/2$。三角权对称，一阶项积分为零，并且
+$$
+\int_{-h}^h\frac{h-|u|}{h^2}u^2\,du
+ =\frac{2}{h^2}\left(\frac{h\,h^3}{3}-\frac{h^4}{4}\right)
+ =\frac{h^2}{6}.
+$$
+故偏差不超过 $Mh^2/12$，确定性的噪声界仍是 $4\delta/h^2$。令这两项相等，得可行的最优间距 $h=(48\delta/M)^{1/4}$；由均值不等式，最小上界为 $2\sqrt{M\delta/3}$。如果这个间距超出邻域，必须取可行上端而不是跨过模型适用的层边界。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**习题 17.5 解。** 整箱都在透镜后，故 $\kappa_s=M_0-M_1/s$。均匀平均给
+$$
+\overline\kappa=M_0-\frac{M_1}{2a}\log\frac{s_0+a}{s_0-a}.
+$$
+中心面只有 $\kappa_{s_0}=M_0-M_1/s_0$；若 $M_1>0$，因 $s\mapsto1/s$ 严格凸，箱平均严格较小。直接将 $\log(1+z)-\log(1-z)=2z+2z^3/3+O(z^5)$ 用到 $z=a/s_0$，得
+$$
+\overline\kappa-\kappa_{s_0}
+=-\frac{M_1a^2}{3s_0^3}+O\!\left(\frac{|M_1|a^4}{s_0^5}\right).
+$$
+若 $M_1=0$，差恰为零。有限宽度的这个箱仍只看见两个矩；把箱读数当成单源面，还会额外引入上述系统偏差。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1** 参数导数给
+$$
+ \dot R=\frac{A}{B}\frac{\sin\theta}{1-\cos\theta}.
+$$
+括号的商对 $\theta$ 求导，分子为 $\cos\theta(1-\cos\theta)-\sin^2\theta=-(1-\cos\theta)$。再除以 $dt/d\theta=B(1-\cos\theta)$，得到
+$$
+ \ddot R=-\frac{A}{B^2(1-\cos\theta)^2}=-\frac{GM}{R^2}.
+$$
+在 $\theta=\pi$ 时，半径 $2A$、速度零，而加速度 $-GM/(4A^2)$ 仍严格向内；球壳随即开始收缩，不是静力平衡。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2** 停胀对应 $\theta=\pi$，因而
+$$
+ 1+\delta_{\mathrm{NL}}=\frac92\frac{\pi^2}{2^3}=\frac{9\pi^2}{16},
+ \qquad
+ \delta_{\mathrm L}=\frac35\left(\frac{3\pi}{4}\right)^{2/3}.
+$$
+将 $\theta$ 改成 $2\pi$ 得线性塌缩阈值，二者相除为 $2^{2/3}$。也可直接由 $t_{\mathrm c}/t_{\mathrm{ta}}=2$ 及线性增长律 $t^{2/3}$ 得出。同一比较若用于真密度比，不会得到有限的比例。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3** 写 $z=\theta^2$。将 $\theta-\sin\theta$ 除以 $\theta^3/6$，得 $1-z/20+z^2/840+O(z^3)$；将 $1-\cos\theta$ 除以 $\theta^2/2$，得 $1-z/12+z^2/360+O(z^3)$。把前者平方、后者取负三次幂然后相乘，常数已由 (18.3) 归一为一，得到
+$$
+ \delta_{\mathrm{NL}}=\frac{3}{20}z+\frac{37}{2800}z^2+O(z^3).
+$$
+对 (18.3) 第二行将第一种归一后的级数取 $2/3$ 次幂，得到
+$$
+ \delta_{\mathrm L}=\frac{3}{20}z-\frac1{200}z^2+O(z^3).
+$$
+差为 $51z^2/2800+O(z^3)$。又 $z=(20/3)\delta_{\mathrm L}+O(\delta_{\mathrm L}^2)$，代入平方项并化简 $51(20/3)^2/2800=17/21$，即得所求。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4** 停胀球的密度比停胀背景是 $9\pi^2/16$。终态半径取停胀的一半，球内密度变成原来的 $8$ 倍；与同一个停胀背景相比，密度比就是 $9\pi^2/2$。若改为塌缩时刻背景，时间翻倍、背景密度再乘 $1/4$，所以密度比乘四，得到 $18\pi^2$。两个数的分子都是同一假定终态球的密度，只是分母取的是不同宇宙时刻。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5** 固定 $M$ 时，$A$ 与 $|\mathcal E|^{-1}$ 成正比，所以 $R_{\mathrm{ta}}=2A$ 变为 $1/4$。$B$ 与 $A^{3/2}$ 成正比，因此 $t_{\mathrm c}=2\pi B$ 变为 $(1/4)^{3/2}=1/8$。改变负能量只改变参数半径与时标，$\theta=2\pi$ 处的线性阈值在 (18.3) 里与 $A,B$ 都无关，仍为 $\delta_{\mathrm c}$。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1** 由 (19.1) 直接积分得 $S(K)=P_0K^3/(6\pi^2)$。壳 $[K,2K]$ 的方差是 $S(2K)-S(K)=(8-1)S(K)$，壳 $[2K,4K]$ 是 $S(4K)-S(2K)=(64-8)S(K)$。两增量协方差为零：用 (19.2) 展开四项，较小方差项两两抵消。联合高斯保证零协方差就是独立。若只知道谱而不知高斯，不能单凭零协方差作同一结论。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2** 此时 $\delta_*/\sqrt s=1$，到该尺度已越障的分数是 $2[1-\Phi(1)]\approx0.3173$；末值在阈值之上的概率为 $1-\Phi(1)\approx0.1587$。第二个只看最后一次读数；第一个还包含早先跨过障碍、末值却已回到阈值以下的路径。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3** 此时 $\gamma=1$，由 (19.5) 每个 $d\log M$ 区间的质量分数密度是
+$$
+ \frac{M^2n(M)}{\overline\mu_{\mathrm{com}}}
+    =\frac{\nu}{\sqrt{2\pi}}e^{-\nu^2/2},
+ \qquad \nu=\delta_*\sqrt{M/C}.
+$$
+关于 $\nu>0$ 求导，符号由 $1-\nu^2$ 决定；而 $\nu$ 随 $M$ 严格增加。最大值在 $\nu=1$，即 $M=C/\delta_*^2$ 取得。这里最大化的是质量分数密度，并不是每单位质量的团块数密度。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4** 以 $I(\nu)=\int_\nu^\infty e^{-x^2/2}\,dx$ 记未归一尾积分。将被积函数写成 $x^{-1}x e^{-x^2/2}$ 分部积分，
+$$
+ I(\nu)=\frac{e^{-\nu^2/2}}{\nu}
+           -\int_\nu^\infty x^{-2}e^{-x^2/2}\,dx.
+$$
+余项不超过 $\nu^{-2}I(\nu)$，故 $I(\nu)\sim e^{-\nu^2/2}/\nu$。由 (19.3)，越障分数为 $2I(\nu)/\sqrt{2\pi}$，于是
+$$
+ \mathbb P(\tau\le s)\sim
+ \sqrt{\frac{2}{\pi}}\frac{\sqrt s}{\delta_*}
+    \exp(-\delta_*^2/(2s))\qquad(s\downarrow0).
+$$
+末值单独越过阈值的高尾概率少一半，指数率完全相同。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5** 所有可达尺度对应 $0\le s\le S_{\max}$，故沿 (19.4) 将质量分数积分，只积分首次通过密度到 $S_{\max}$。其值是
+$$
+ 2\left[1-\Phi\left(\delta_* /\sqrt{S_{\max}}\right)\right]
+     =2[1-\Phi(2)]\approx0.0455.
+$$
+其余质量路径在可用尺度范围内从未过线，没有被模型分配给单个团块。若强行将这一分数归一到一，就隐式改成“已过线条件下”的分布，把未过线的原事件从总体中抹掉。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1 解。** 将 $a=s=1$ 代入 (20.3)，在 $x=0$ 时未越障概率为 $1-\exp(-2)$。在 $x=1/2$ 时，未越障概率为 $1-\exp(-1)$。由于 $\exp(-1)>\exp(-2)$，第二个条件概率更小。两种末值都低于障碍，但条件历史的存活概率不同。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2 解。** 代入密度并积分，
+$$
+ \int_{-\infty}^1[\phi_4(x)-\phi_4(2-x)]\,dx
+     =\Phi(1/2)-[1-\Phi(1/2)]=2\Phi(1/2)-1.
+$$
+全体高斯末值密度在障碍以下还包括此前到达过障碍而后来回落的轨道。这些路径已经归属于早先首次越障尺度，若将它们再次用 $g_{1-x}(u)$ 延拓，就会把「从当前时刻再到障碍」误计为第一次到达。因此正确的混合权重是已存活密度 $k_1(4,x)$，而非无条件末值密度。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3 解。** 命题20.3 给 $\tau_2-\tau_1$ 独立于首次到达一的时刻，且服从从零首次到达高度 $2-1=1$ 的布朗时间律。于是
+$$
+ \mathbb P(\tau_2-\tau_1\le1)=2[1-\Phi(1)].
+$$
+由于这段时间独立于 $\tau_1$，条件于任何给定的早期停止时间资料，该概率（相应条件概率的常数版本）仍为 $2[1-\Phi(1)]$，并不变成与原停时有关的表达式。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4 解。** 对 $x<a$，
+$$
+ \log g_{a-x}(u)=\log(a-x)-\tfrac12\log(2\pi)-\tfrac32\log u-\frac{(a-x)^2}{2u}.
+$$
+对 $x$ 求导得 $-1/(a-x)+(a-x)/u$。在 $x=0$ 处为
+$$
+ -1/a+a/u=\frac{a^2-u}{au}.
+$$
+因此若 $0<u<a^2$ 为正；$u=a^2$ 为零；$u>a^2$ 为负。早期首次到达密度随末值的小正偏移增加，而晚期某固定时间处的密度可下降。此结论比较给定存活情况下的一维条件时间密度，并非直接给出真实空间上的团块相关函数。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5 解。** 记 $h=a-x>0$，则 (20.3) 写成 $1-\exp(-2ah/s)$。固定 $a,s$，对 $h\downarrow0$ 展开指数，
+$$
+ 1-\exp(-2ah/s)=\frac{2a}{s}h+O(h^2).
+$$
+故存活条件概率趋于零，其一阶近似为 $2a(a-x)/s$。虽然限定 $x<a$ 并未直接观察到过线点，但靠近障碍的末值可能来自大量曾经越障而后返回的轨道。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1 解。** 令 $b=0$，(21.2) 两项完全相同，给
+$$
+ \mathbb P(\tau_{a,0}\le s)=2\Phi(-a/\sqrt s)
+                    =2[1-\Phi(a/\sqrt s)].
+$$
+在 (21.3) 中将 $a+bs$ 换成 $a$，密度变为
+$$
+ \frac a{\sqrt{2\pi}s^{3/2}}\exp(-a^2/(2s)),
+$$
+正是第十九章的固定障碍公式。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2 解。** $a=2,b=1/2$ 时 $2ab=2$，所以最终有限越障概率为 $\exp(-2)$，从不越障的概率为 $1-\exp(-2)$。若改为 $b=-1/2<0$，由 (21.4) 最终越障概率为一，从不越障概率为零。两种条件的初始高度相同，但移动方向改变了能否最终越过的概率。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3 解。** 对 $b>0$，有限首达事件概率为 $\exp(-2ab)$，因此条件密度为
+$$
+ \exp(2ab)\frac a{\sqrt{2\pi}s^{3/2}}
+           \exp\left(-\frac{(a+bs)^2}{2s}\right)
+ =\frac a{\sqrt{2\pi}s^{3/2}}
+           \exp\left(-\frac{(a-bs)^2}{2s}\right)
+ =g_{a,-b}(s).
+$$
+两份未归一化密度满足 $g_{a,b}(s)=\exp(-2ab)g_{a,-b}(s)$，其中下降障碍的首次密度积分为一，上升障碍的积分为 $\exp(-2ab)$。因此经过最终越障条件化后时间分布一样，但总体路径的越障概率不同。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4 解。** 固定 $a,s>0$，密度的对数对 $b$ 的依赖仅在 $-(a+bs)^2/(2s)$ 中，故
+$$
+ \partial_b\log g_{a,b}(s)=-(a+bs).
+$$
+当 $b\ge0$，$a+bs>0$，所以固定 $s$ 的未归一化密度随 $b$ 严格减小。这与上升障碍的总体越障概率减小相一致。若另对最终越障的条件密度求导，还会出现归一化因子的导数，不能直接使用上述表达式。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5 解。** 代入 (21.2) 得 $F_\tau(1)=\Phi(-2)+\exp(-2)/2$。最终有限首达总概率为 $\exp(-2)$，所以
+$$
+ \begin{aligned}
+ \mathbb P(1<\tau<\infty)&=\exp(-2)-F_\tau(1)=\tfrac12\exp(-2)-\Phi(-2),\\
+ \mathbb P(\tau=\infty)&=1-\exp(-2).
+ \end{aligned}
+$$
+这两项与 $F_\tau(1)$ 的和恰为一，分别描述当前已越障、有限时间内还未越障但终将越过、以及永远不越过的三种情况。因此只把第一项的密度归一到一会丢弃另外两种情况的真实概率。
+
+</div>
+
+## 第二十二章　条件于轨道端点后，布朗桥会不会碰到线性障碍
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+障碍两端值是 $H(0)=2,H(2)=3$，因此间隙 $d_0=2-0=2,d_1=3-1=2$。桥段长度为二，故
+
+$$
+S=1-\exp(-2\cdot2\cdot2/2)=1-e^{-4},
+$$
+
+越障概率是 $e^{-4}$。两个采样点都在障碍下，并没有将这概率变成零。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+对 $a>0$，两个间隙均为 $a$，定理给出 $\mathbb P(M<a)=1-e^{-2a^2}$。因为这个式子对 $a>0$ 连续，令 $b\downarrow a$ 便得 $\mathbb P(M\le a)=1-e^{-2a^2}$，所以在正数 $a$ 处没有点质量。又 $M\ge0$，且当 $a\downarrow0$ 时上述概率趋零，故零点也没有质量。整个分布函数为
+
+$$
+F_M(a)=
+\begin{cases}0,&a\le0,\\1-e^{-2a^2},&a>0.\end{cases}
+$$
+
+于是对正数 $a$，两个尾概率 $\mathbb P(M>a),\mathbb P(M\ge a)$ 均为 $e^{-2a^2}$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+末端核可写成
+
+$$
+K(T;0,y)=\big[\phi_T(y)-e^{-2ab}\phi_T(y-2a)\big]\mathbf1_{\{y<a+bT\}}.
+$$
+
+对 $y<a+bT$ 积分得存活概率
+
+$$
+\Phi((a+bT)/\sqrt T)-e^{-2ab}\Phi((bT-a)/\sqrt T).
+$$
+
+以一减去此量并使用正态对称性，得到
+
+$$
+\mathbb P(\tau_{a,b}\le T)=\Phi((-a-bT)/\sqrt T)+e^{-2ab}\Phi((bT-a)/\sqrt T),
+$$
+
+与第二十一章首达时间分布一致。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+给定中点为零，每段长度一且两个间隙均为一，故每段存活概率为 $1-e^{-2}$。两个桥段在各端点固定后条件独立，全段存活概率为 $(1-e^{-2})^2$。若只固定起终点不固定中点，则直接用长度二的桥公式，存活概率为 $1-e^{-1}$。两值不同，因为固定中点为零消去了许多中点接近障碍甚至超过障碍的路径。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+由桥中点均值与方差，$X_1\sim\mathcal N(0,1/2)$。若中点为 $u<1$，两段之间的端点间隙顺序为 $1,1-u,1$，故每段存活概率为 $1-e^{-2(1-u)}$。若 $u\ge1$，存活概率为零。由条件期望得到
+
+$$
+S=\int_{-\infty}^1\frac{e^{-u^2}}{\sqrt\pi}
+\left(1-e^{-2(1-u)}\right)^2du.
+$$
+
+由定理22.1 直接用于全长二的一段桥，或利用其末端核复合再除以自由密度，知该积分精确等于 $1-e^{-1}$。
+
+</div>
+
+## 第二十三章　分段线性障碍的核乘积与光滑边界的可计算夹界
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+端点间隙分别为 $1-0=1,3/2-1/2=1,5/4-1/4=1$，两段时间长度为一、二。条件于全部端点后桥段独立，故
+
+$$
+S=(1-e^{-2})(1-e^{-1}).
+$$
+
+曾越障概率是 $1-S=e^{-2}+e^{-1}-e^{-3}$。若只是逐个端点检查，它们全部在障碍下，无法得出这个非零结果。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+中点 $U\sim\mathcal N(0,1/2)$，障碍两端为二，中间为一。给定 $U=u<1$ 后，两段长度均为一，间隙排列为 $2,1-u,2$。所以
+
+$$
+S=\int_{-\infty}^1\frac{e^{-u^2}}{\sqrt\pi}
+\left(1-e^{-4(1-u)}\right)^2du.
+$$
+
+常值一不高于该障碍，常值二不低于它。对总长度二的布朗桥，两个对应存活概率分别为 $1-e^{-1}$ 与 $1-e^{-4}$，故
+
+$$
+1-e^{-1}\le S\le1-e^{-4}.
+$$
+
+分段核积分进一步确定了在这两个界之间的实际值。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+$H''=2$，所以 $M=2$；网格最大步长为 $h=1/4$。线性误差界为 $Mh^2/8=2/(16\cdot8)=1/64$。设 $L_h$ 为节点插值，可用 $L_h-1/64$ 作为下界。由于 $H$ 本身凸，任何节点间弦都在曲线之上，所以 $L_h$ 已是上界，无须再提高 $1/64$。实际夹界为 $L_h-1/64\le H\le L_h$，两端均可由分段仿射核递推计算存活概率。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+用第二十一章的固定障碍公式，首次越障分布 $\Pr(\tau\le t)=2\Phi(-1/\sqrt t)$，故
+
+$$
+S_1=2\Phi(1)-1,\qquad S_2=2\Phi(1/\sqrt2)-1.
+$$
+
+区间 $(1,2]$ 的首达概率为 $S_1-S_2=2[\Phi(1)-\Phi(1/\sqrt2)]$。这是真正的时间段首达概率，而不是仅统计末端超过一的轨道概率。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+设第 $m$ 次网格为 $\{jT/2^m:0\le j\le2^m\}$，记所有端点严格低于 $H$ 的事件为 $A_m$。网格嵌套，故 $A_{m+1}\subseteq A_m$。若连续轨道有严格正的越障 $X_t-H(t)>0$，由连续性它在一个相对开时间区间内仍严格为正，而二进制网格之并在 $[0,T]$ 中稠密，于是足够细的网格必发现该越障。若轨道整个区间都严格低于障碍，则所有网格都通过检查。
+
+唯一尚未区分的情形是 $\max(X_t-H(t))=0$；由引理23.3 其概率为零。因此 $\mathbf1_{A_m}$ 逐点几乎处处递减到连续存活的指示函数，概率也单调收敛到连续存活概率。对有限网格，连续存活事件包含于端点检查事件，故后者是上界。对仿射障碍，若端点间隙均为正且段长为正，定理22.1 仍给每段严格正的连续越障条件概率；因此有限端点检查无法精确代替桥校正。
+
+</div>

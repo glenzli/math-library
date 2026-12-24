@@ -119,6 +119,106 @@
       "title": "第二十一章　尖点的阈值与乘子理想怎样跳跃"
     },
     {
+      "id": "monomial-point-blowups-and-newton-thresholds",
+      "file": "22_monomial_point_blowups_and_newton_thresholds.md",
+      "title": "第二十二章　怎样沿 Newton 多边形选择该做的爆破"
+    },
+    {
+      "id": "newton-interiors-and-monomial-multiplier-ideals",
+      "file": "23_newton_interiors_and_monomial_multiplier_ideals.md",
+      "title": "第二十三章　为什么乘子理想要检查平移后指数的内部"
+    },
+    {
+      "id": "du-val-type-a-resolution-and-crepant-forms",
+      "file": "24_du_val_type_a_resolution_and_crepant_forms.md",
+      "title": "第二十四章　A 型曲面为什么解开成一串自交负二的曲线"
+    },
+    {
+      "id": "type-a-intersection-lattice-and-divisor-class-group",
+      "file": "25_type_a_intersection_lattice_and_divisor_class_group.md",
+      "title": "第二十五章　曲线穿过奇点时，例外链怎样给出拉回的分母"
+    },
+    {
+      "id": "cyclic-surface-quotients-and-hirzebruch-jung-fans",
+      "file": "26_cyclic_surface_quotients_and_hirzebruch_jung_fans.md",
+      "title": "第二十六章　循环商曲面的格怎样长成一串例外曲线"
+    },
+    {
+      "id": "cyclic-surface-discrepancies-and-canonical-index",
+      "file": "27_cyclic_surface_discrepancies_and_canonical_index.md",
+      "title": "第二十七章　同一条例外链怎样读出典范指数和差数"
+    },
+    {
+      "id": "canonical-cyclic-cover-as-a-du-val-surface",
+      "file": "28_canonical_cyclic_cover_as_a_du_val_surface.md",
+      "title": "第二十八章　把典范除子的指数变成一层循环覆盖"
+    },
+    {
+      "id": "quotient-axis-adjunction-and-the-different",
+      "file": "29_quotient_axis_adjunction_and_the_different.md",
+      "title": "第二十九章　曲线本身虽光滑，商点为何仍留下分数系数"
+    },
+    {
+      "id": "cremona-base-multiplicities-and-noether-inequality",
+      "file": "30_cremona_base_multiplicities_and_noether_inequality.md",
+      "title": "第三十章　平面双有理变换的重数账，为什么前三项会超过次数"
+    },
+    {
+      "id": "birational-degree-growth-and-henon-stability",
+      "file": "31_birational_degree_growth_and_henon_stability.md",
+      "title": "第三十一章　只看无穷远的一次收缩，能否预测迭代的次数"
+    },
+    {
+      "id": "smooth-toric-surface-intersections-and-star-blowups",
+      "file": "32_smooth_toric_surface_intersections_and_star_blowups.md",
+      "title": "第三十二章　扇图的每一条射线怎样记下边界曲线的交数"
+    },
+    {
+      "id": "toric-divisor-polygons-and-lattice-corner-cuts",
+      "file": "33_toric_divisor_polygons_and_lattice_corner_cuts.md",
+      "title": "第三十三章　把格多边形削掉一个角，除子的交数怎样变化"
+    },
+    {
+      "id": "six-point-blowup-and-twenty-seven-exceptional-curves",
+      "file": "34_six_point_blowup_and_twenty_seven_exceptional_curves.md",
+      "title": "第三十四章　把平面爆破六次以后，为什么恰有二十七条负一曲线"
+    },
+    {
+      "id": "exceptional-curve-incidence-and-anticanonical-triples",
+      "file": "35_exceptional_curve_incidence_and_anticanonical_triples.md",
+      "title": "第三十五章　二十七条曲线哪些相交，为什么恰能组成四十五组三曲线"
+    },
+    {
+      "id": "six-point-conic-fibers-and-twenty-seven-pencils",
+      "file": "36_six_point_conic_fibers_and_twenty_seven_pencils.md",
+      "title": "第三十六章　在六点爆破上选一束有理曲线，为什么也恰有二十七种纤维类"
+    },
+    {
+      "id": "conic-bundle-section-codes-and-ruled-contractions",
+      "file": "37_conic_bundle_section_codes_and_ruled_contractions.md",
+      "title": "第三十七章　十六条截面如何记录五根分裂纤维，收缩的选择为何只剩两种直纹曲面"
+    },
+    {
+      "id": "seventy-two-plane-markings-and-cremona-reduction",
+      "file": "38_seventy_two_plane_markings_and_cremona_reduction.md",
+      "title": "第三十八章　同一张六点爆破曲面，为什么能有七十二种平面直线类"
+    },
+    {
+      "id": "six-skew-exceptional-curves-and-double-sixes",
+      "file": "39_six_skew_exceptional_curves_and_double_sixes.md",
+      "title": "第三十九章　二十七条负一曲线中，六条互不相交的选择为何组成三十六对"
+    },
+    {
+      "id": "seven-point-blowup-and-fifty-six-exceptional-curves",
+      "file": "40_seven_point_blowup_and_fifty_six_exceptional_curves.md",
+      "title": "第四十章　七点爆破上，为什么除了直线和二次曲线还出现七条三次曲线"
+    },
+    {
+      "id": "degree-two-anticanonical-cover-and-geiser-bitangents",
+      "file": "41_degree_two_anticanonical_cover_and_geiser_bitangents.md",
+      "title": "第四十一章　五十六条负一曲线配成对以后，为什么正好给出四次曲线的二十八条双切线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

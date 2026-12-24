@@ -124,6 +124,176 @@
       "title": "第二十二章　截断多项式的 Hochschild 上同调环"
     },
     {
+      "id": "wedderburn-malcev-sections-and-conjugacy",
+      "file": "23_wedderburn_malcev_sections_and_conjugacy.md",
+      "title": "第二十三章　半单商怎样回到代数里：Wedderburn–Malcev 截面"
+    },
+    {
+      "id": "triangular-algebras-gluing-and-projective-dimension",
+      "file": "24_triangular_algebras_gluing_and_projective_dimension.md",
+      "title": "第二十四章　三角矩阵代数：怎样把两边的模粘在一起"
+    },
+    {
+      "id": "kronecker-regular-pencils-and-projective-jordan-parameters",
+      "file": "25_kronecker_regular_pencils_and_projective_jordan_parameters.md",
+      "title": "第二十五章　两条平行箭放在一起，怎样看见 Jordan 块和无穷远点"
+    },
+    {
+      "id": "kronecker-regular-hom-ext-and-nilpotent-extensions",
+      "file": "26_kronecker_regular_hom_ext_and_nilpotent_extensions.md",
+      "title": "第二十六章　同一个 Jordan 参数内，扩张还能把两段链接起来吗"
+    },
+    {
+      "id": "kronecker-reflections-and-unbalanced-indecomposable-blocks",
+      "file": "27_kronecker_reflections_and_unbalanced_indecomposable_blocks.md",
+      "title": "第二十七章　两端维数不同，怎样把箭图反射到一个简单模"
+    },
+    {
+      "id": "kronecker-square-regularity-and-polynomial-minimal-indices",
+      "file": "28_kronecker_square_regularity_and_polynomial_minimal_indices.md",
+      "title": "第二十八章　方阵束若处处奇异，为什么一定能拆成更小的块"
+    },
+    {
+      "id": "kronecker-mixed-hom-and-ext-tables",
+      "file": "29_kronecker_mixed_hom_and_ext_tables.md",
+      "title": "第二十九章　知道所有块以后，哪些箭还能从一类块走到另一类"
+    },
+    {
+      "id": "kronecker-almost-split-sequences-in-rays-and-tubes",
+      "file": "30_kronecker_almost_split_sequences_in_rays_and_tubes.md",
+      "title": "第三十章　哪些非分裂扩张能接住所有非平凡来箭"
+    },
+    {
+      "id": "modular-p-group-augmentation-radical-and-elementary-layers",
+      "file": "31_modular_p_group_augmentation_radical_and_elementary_layers.md",
+      "title": "第三十一章　模特征的有限 p 群代数为什么是局部代数"
+    },
+    {
+      "id": "modular-cyclic-group-modules-ext-and-tensor-jordan-blocks",
+      "file": "32_modular_cyclic_group_modules_ext_and_tensor_jordan_blocks.md",
+      "title": "第三十二章　循环 p 群的块怎样产生周期扩张与张量积模态"
+    },
+    {
+      "id": "cyclic-group-stable-modules-hom-quotients-and-projective-injective",
+      "file": "33_cyclic_group_stable_modules_hom_quotients_and_projective_injective.md",
+      "title": "第三十三章　循环 p 群的稳定模范畴：消去投射因子后的同态"
+    },
+    {
+      "id": "cyclic-group-stable-tensor-syzygy-and-endotrivial-modules",
+      "file": "34_cyclic_group_stable_tensor_syzygy_and_endotrivial_modules.md",
+      "title": "第三十四章　循环群的稳定张量、周期核与端平凡模"
+    },
+    {
+      "id": "cartan-matrices-and-euler-pairings",
+      "file": "35_cartan_matrices_and_euler_pairings.md",
+      "title": "第三十五章　Cartan 矩阵与 Euler 配对"
+    },
+    {
+      "id": "radical-square-zero-cartan-cycles-and-ext-series",
+      "file": "36_radical_square_zero_cartan_cycles_and_ext_series.md",
+      "title": "第三十六章　根平方为零时，回路如何进入 Cartan 行列式"
+    },
+    {
+      "id": "skew-group-algebras-and-averaging-corners",
+      "file": "37_skew_group_algebras_and_averaging_corners.md",
+      "title": "第三十七章　把群作用放进代数，再用平均取一个角"
+    },
+    {
+      "id": "orbit-stabilizer-blocks-for-skew-group-algebras",
+      "file": "38_orbit_stabilizer_blocks_for_skew_group_algebras.md",
+      "title": "第三十八章　群在有限集合上的作用怎样拆成矩阵块"
+    },
+    {
+      "id": "partial-bijection-algebras-and-rank-blocks",
+      "file": "39_partial_bijection_algebras_and_rank_blocks.md",
+      "title": "第三十九章　部分双射的代数与秩分块"
+    },
+    {
+      "id": "rook-module-characters-and-cycle-traces",
+      "file": "40_rook_module_characters_and_cycle_traces.md",
+      "title": "第四十章　部分双射怎样作用在子集与置换模上"
+    },
+    {
+      "id": "incidence-algebras-quivers-and-radical-layers",
+      "file": "41_incidence_algebras_quivers_and_radical_layers.md",
+      "title": "第四十一章　有限偏序的关联代数：道路何时应该合并"
+    },
+    {
+      "id": "poset-interval-cohomology-and-ext",
+      "file": "42_poset_interval_cohomology_and_ext.md",
+      "title": "第四十二章　开区间的上同调怎样数出简单模的 Ext"
+    },
+    {
+      "id": "graded-incidence-algebras-and-interval-koszul-criterion",
+      "file": "43_graded_incidence_algebras_and_interval_koszul_criterion.md",
+      "title": "第四十三章　把秩差留在分解里：关联代数的 Koszul 判据"
+    },
+    {
+      "id": "boolean-incidence-yoneda-algebra-and-anticommuting-squares",
+      "file": "44_boolean_incidence_yoneda_algebra_and_anticommuting_squares.md",
+      "title": "第四十四章　布尔格的 Yoneda 乘法为什么让方格反交换"
+    },
+    {
+      "id": "trivial-extensions-symmetry-and-cartan-matrices",
+      "file": "45_trivial_extensions_symmetry_and_cartan_matrices.md",
+      "title": "第四十五章　平凡扩张：添一份对偶，怎样得到对称代数"
+    },
+    {
+      "id": "trivial-extension-quivers-and-returning-arrows",
+      "file": "46_trivial_extension_quivers_and_returning_arrows.md",
+      "title": "第四十六章　平凡扩张的箭图：为什么回返箭跨过一整条路"
+    },
+    {
+      "id": "central-simple-envelopes-and-scalar-extension",
+      "file": "47_central_simple_envelopes_and_scalar_extension.md",
+      "title": "第四十七章　中心单代数：两侧乘法为什么能张出全部线性算子"
+    },
+    {
+      "id": "skolem-noether-and-double-centralizers",
+      "file": "48_skolem_noether_and_double_centralizers.md",
+      "title": "第四十八章　Skolem–Noether 与双中心化子：两个嵌入怎样只差一次共轭"
+    },
+    {
+      "id": "brauer-group-stable-matrix-classes-and-index",
+      "file": "49_brauer_group_stable_matrix_classes_and_index.md",
+      "title": "第四十九章　Brauer 群：去掉矩阵外壳以后，中心单代数还剩什么"
+    },
+    {
+      "id": "splitting-degrees-and-real-division-algebras",
+      "file": "50_splitting_degrees_and_real_division_algebras.md",
+      "title": "第五十章　分裂域的次数与实除代数：为什么实 Brauer 群只有两个类"
+    },
+    {
+      "id": "cyclic-algebras-and-norm-splitting-criterion",
+      "title": "第五十一章　循环中心单代数：分裂问题为什么变成一个域范数方程",
+      "file": "51_cyclic_algebras_and_norm_splitting_criterion.md"
+    },
+    {
+      "id": "cyclic-algebra-tensor-corners-and-brauer-multiplication",
+      "title": "第五十二章　循环代数的张量矩阵角：两个参数相乘如何给出 Brauer 乘积",
+      "file": "52_cyclic_algebra_tensor_corners_and_brauer_multiplication.md"
+    },
+    {
+      "id": "relative-brauer-group-for-cyclic-extensions",
+      "title": "第五十三章　循环扩张的相对 Brauer 群：范数商群何时已经分类全部分裂类",
+      "file": "53_relative_brauer_group_for_cyclic_extensions.md"
+    },
+    {
+      "id": "semilinear-galois-descent-and-matrix-hilbert-ninety",
+      "title": "第五十四章　半线性 Galois 下降与矩阵 Hilbert 90：怎样找回底域的固定基",
+      "file": "54_semilinear_galois_descent_and_matrix_hilbert_ninety.md"
+    },
+    {
+      "id": "galois-crossed-products-and-coboundary-splitting",
+      "title": "第五十五章　一般 Galois 交叉积：从循环变量到二阶上同调的分裂判据",
+      "file": "55_galois_crossed_products_and_coboundary_splitting.md"
+    },
+    {
+      "id": "relative-brauer-group-and-second-galois-cohomology",
+      "title": "第五十六章　相对 Brauer 群与二阶 Galois 上同调：交叉积的张量积与完整分类",
+      "file": "56_relative_brauer_group_and_second_galois_cohomology.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

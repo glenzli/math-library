@@ -1028,3 +1028,1309 @@ $$
 最后一个等号用平方自然性。非退化配对给 $f^*v_i(N)=v_i(M)$。再用 Wu 公式和自然性得 $f^*w(TN)=w(TM)$。对任意总次数为 $n$ 的 Stiefel–Whitney 类乘积，拉回既保乘法又保顶次求值，所以特征数相同。这个论证只用同伦等价在上同调与同调上的作用；没有把连续映射的微分当作切丛同构。
 
 </div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1。** 反转定向，$h^2$ 在基本类上的取值从一变成负一，所以交形式仅有一条负方向，$\sigma=-1$。原来的实切丛没有变，$p_1$ 仍是 $3h^2$；改变的是基本类，第一 Pontryagin 数因此为 $-3$，式（21.1）同样给出 $-1$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2。** 设 $a,b$ 为两曲线的切丛第一陈类的拉回，则 $c_1=a+b,\ c_2=ab$。各因子实维二，故 $a^2=b^2=0$。$\int_X ab=(2-2g)(2-2h)$，所以
+$$
+c_1^2[X]=2(2-2g)(2-2h),\qquad
+c_2[X]=(2-2g)(2-2h),\qquad \sigma(X)=0 .
+$$
+即使两个陈数都不为零，式（21.3）中的组合仍可抵消。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3。** 对二次曲面 $c_1=2h,\ c_2=2h^2$，$\int h^2=2$，得两个陈数分别为 $8,4$，故 $\sigma=0$。对三次曲面 $c_1=h,\ c_2=3h^2$，$\int h^2=3$，得两个陈数分别为 $3,9$，因而第一 Pontryagin 数为 $3-18=-15$、符号差 $-5$。第一 Pontryagin 数是定向取值，并且按（21.2）是两个量之差，不是曲率的非负范数。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4。** 当 $d$ 偶，$c_1=(4-d)h$ 为偶倍，故 $w_2=0$。当 $d$ 奇，若 $h$ 模二为零，则 $h^2$ 模二也为零，其模二取值应为零，但 $\int h^2=d$ 是奇数。这说明此时 $h$ 模二非零，且 $4-d$ 奇，故 $w_2\ne0$。光滑复曲面已取向，由第十三章的提升障碍，$X_d$ 自旋恰在 $d$ 偶时。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5。** 交形式是 $r$ 个 $[1]$ 与 $s$ 个 $[-1]$ 的正交和，所以 $\sigma=r-s$、第一 Pontryagin 数 $3(r-s)$。当 $r=s=1$，两侧都会贡献 Euler 数三，作连通和时各切去示性数一的四球，沿示性数零的三球面黏合，得到 $\chi=4$。切丛平凡会使顶欧拉类和 Euler 数都为零，因此这个例子中的切丛并不平凡。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1。** 从两张图写的是同一个 $(x,y)$ 得 $s=1/v,\ t=uv$，其中 $v\ne0$。在两套射影坐标，万有线丛的标架分别为 $(1,v)$ 和 $(s,1)$；因 $(1,v)=v(s,1)$，纤维向量 $u(1,v)$ 等于 $t(s,1)$，故正常坐标正是线丛纤维坐标。第一张图上 $du\wedge d(uv)=u\,du\wedge dv$，第二张图上 $d(st)\wedge dt=t\,ds\wedge dt$。因为 $E$ 的局部方程分别是 $u=0$ 和 $t=0$，系数恰消失一阶。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2。** 起初 $b_2^+=1,b_2^-=0,c_1^2=9,c_2=3$。每吹一次，新添一条负方向、第一陈类平方减一、顶陈数加一，所以
+$$
+(b_2^+,b_2^-)=(1,r),\qquad
+c_1^2=9-r,\quad c_2=3+r,\quad \sigma=1-r .
+$$
+当 $r=9$，相应为 $(1,9),0,12,-8$。这时虽然第一陈类平方的取值是零，它仍在每条例外曲线上取值一，故第一陈类本身非零。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3。** 光滑四次曲面的原 $c_1=0$、$c_2[X]=24$、$\sigma=-16$。吹起后新 $c_1=-e$，其平方为 $-1$，新顶陈数为 $25$，符号差 $-17$；按（21.3）也有 $(-1-2\cdot25)/3=-17$。原曲面的 $w_2=0$，但新的 $c_1$ 在例外曲线上取值一，所以吹起引入了非零自旋障碍。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4。** 在总拉回基底，$e_1^2=e_2^2=-1,\ e_1\cdot e_2=0$。旧严格变换的对偶类为 $e_1-e_2$，新曲线类为 $e_2$，所以实际交数矩阵是
+$$
+\begin{pmatrix}-2&1\\1&-1\end{pmatrix}.
+$$
+新 $c_1$ 为来自原曲面的拉回减 $e_1$ 减 $e_2$。原类与两条曲线都正交，剩余项配对给 $(-e_1-e_2)\cdot(e_1-e_2)=0$ 和 $(-e_1-e_2)\cdot e_2=1$。因此旧实际曲线上第一陈类的取值也随着再次吹起改变了。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5。** 仍以 $h$ 表原超平面类的拉回，$L'$ 的对偶为 $h-e$。有 $h^2=1,h\cdot e=0,e^2=-1$（均记基本类取值），所以 $L'^2=(h-e)^2=0$，$(h-e)\cdot e=1$。新第一陈类为 $3h-e$，它在曲线上的取值为 $(3h-e)\cdot(h-e)=3-1=2$。
+
+</div>
+
+## 第二十三章　多条方程相交以后，切丛与陈数怎样改变
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+$n=1,N=3,D=6$，一次系数 $A=4-2-3=-1$。所以 $c_1(TX)=-i^\ast h$，由（23.5）有 $\chi(X)=\int_Xc_1=-6$。若连通，$\chi=2-2g$ 给出 $g=4$。取切丛正常列的行列式及射影 Euler 列，有 $K_X\simeq i^\ast\mathcal O(2+3-4)=i^\ast\mathcal O(1)$。其次数为六，也核对了曲线的典范丛次数 $2g-2=6$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+$n=2,N=4,D=8,A=5-2-4=-1$，$B=5-4-16=-15$，因此
+$$
+c_1^2[X]=8,\qquad
+\chi(X)=\frac{8(1+15)}2=64,\qquad
+\sigma(X)=\frac{8(-15)}3=-40.
+$$
+$c_1(TX)=-i^\ast h$，故 $w_2(TX_{\mathbb R})=i^\ast h\bmod2$。这个表示并未自动等于零；若要据此证明自旋，必须证明超平面限制的模二类消失。相反，要断言不自旋必须证明它非零。这里 $\int_X(i^\ast h)^2=8$ 为偶数，平方数的奇偶不能决定 $i^\ast h\bmod2$ 是否为零。因此仅凭本章的数值公式不能推出自旋或不自旋；不能把整系数表达式上出现奇数系数就当作非零模二类的独立证明。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+$n=3,N=5,D=8,S_1=6,S_2=20,S_3=72$。所以 $A=0,B=-14,C=-66$。由（23.7），$C_2=7,C_3=-22$，因此
+$$
+\int_X c_2(TX)i^\ast h=7\cdot8=56,\qquad
+\chi(X)=-22\cdot8=-176.
+$$
+典范丛由取行列式得 $i^\ast\mathcal O(2+4-6)\simeq\mathcal O_X$。这些式子没有使用复三维完全交的 Hodge 数或分类。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+置 $x,y$ 为两个超平面类，$x^2=y^2=0$，$\int_Yxy=1$。$c_1(TY)=2x+2y$、正常线丛的第一陈类为 $\lambda=ax+by$，因而 $c_1(TX)=i^\ast((2-a)x+(2-b)y)$。按（23.3）求积分，
+$$
+\chi(X)=[xy]((2-a)x+(2-b)y)(ax+by)
+=2a+2b-2ab.
+$$
+连通曲线有 $2-2g=\chi(X)$，故 $g=(a-1)(b-1)$。取 $(a,b)=(2,3)$，得 $\chi=-2$、$g=2$。若直接把 $(a,b)$ 合成一个射影次数，就会丢失环境空间的两个独立生成元及其平方为零的关系。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+在环境环 $\mathbb Z[x,y]/(x^2,y^3)$ 中，$c(TY)=(1+x)^2(1+y)^3$ 的一次部分为 $2x+3y$、二次部分为 $6xy+3y^2$。除以 $1+x+3y$，一次部分变为 $x$，二次部分为
+$$
+(6xy+3y^2)-(2x+3y)(x+3y)+(x+3y)^2
+=3xy+3y^2.
+$$
+故 $c_1^2[X]=0$。二次部分乘上 $\lambda=x+3y$ 后取 $xy^2$ 系数，是 $9+3=12$，即 $c_2[X]=12$。第一 Pontryagin 数为 $0-2\cdot12=-24$，符号差为负八。也可按正常丛相减先算 $p_1=3y^2-(x+3y)^2=-6xy-6y^2$，乘 $x+3y$ 得顶系数负二十四。
+
+</div>
+
+## 第二十四章　双覆盖的分支曲线怎样改变特征数
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+横截截面 $s$ 的零点由第一陈类 $c_1(L^{\otimes2})=2c_1(L)$ 计数，因此简单零点有 $2d$ 个，每点按复方向贡献一。由（24.5）的第一式和次数二，
+$$
+\chi(X)=2\int_Y(c_1(TY)-l)=2(2-2g-d).
+$$
+若覆盖曲线连通，令其亏格为 $g_X$，则 $2-2g_X=4-4g-2d$，所以 $g_X=2g+d-1$。相比不分支双覆盖的亏格 $2g-1$，简单分支共添 $d$，即分支点数的一半。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+$L=\mathcal O(4)$，$K_Y=\mathcal O(-3)$，故 $K_X\simeq\pi^\ast\mathcal O(1)$。$c_1(TX)=-\pi^\ast h$，其平方数为二。由（24.8），
+$$
+\chi(X)=6-24+64=46,\qquad
+\sigma(X)=2-32=-30.
+$$
+分支次数为八，故 $\chi(B)=8(3-8)=-40$。Euler 修正给 $2\chi(Y)-\chi(B)=2\cdot3+40=46$；签名修正给 $2\sigma(Y)-2\int_Yl^2=2-2\cdot16=-30$。两种修正吻合正合列所算的数值。此外 $c_1^2[X]-2\chi(X)=2-92=-90$，除以三仍是负三十，核对 Pontryagin 数。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+分歧除子 $R$ 是 $\pi^\ast L$ 上横截截面的零集，故其 Poincaré 对偶为 $\pi^\ast l$；分支除子 $B$ 的对偶为 $2l$。用次数二，
+$$
+R^2=\int_X(\pi^\ast l)^2=2\int_Y l^2,\qquad
+B^2=\int_Y(2l)^2=4\int_Yl^2=2R^2.
+$$
+平面双覆盖 $d=3$ 时 $\int_Yl^2=9$，故 $R^2=18$、$B^2=36$。$B$ 是六次平面曲线，由切丛正常列 $\chi(B)=6(3-6)=-18$。因为 $R\cong B$，$\chi(R)=-18$，与 $R^2=18$ 的符号不同。这正说明一条曲线内部的 Euler 类与它在曲面中正常线丛的度数是不同对象。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+在环境环中 $l=x+3y$，$l^2=6xy$；$c_1-l=x-y$，$(c_1-l)^2=-2xy$。因此 $c_1^2[X]=-4$。由（24.9），$\chi(X)=8-4-12+24=16$，$\sigma(X)=-12$。独立计算分支曲线的 Euler 数，
+$$
+\chi(B)=\int_Y2l(c_1-2l)
+=\int_Y(2x+6y)(-4y)=-8 .
+$$
+故 $2\chi(Y)-\chi(B)=8+8=16$，确认 Euler 公式。又 $\sigma(Y)=0$、$\int_Yl^2=6$，符号差修正为负十二；两者与 $(-4-32)/3=-12$ 一致。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+记 $h=c_1(\mathcal O(1))$。在环境的截断环中，
+$$
+(1+h)^4\frac{1+4h}{1+8h}
+=(1+4h+6h^2+4h^3)(1-4h+32h^2-256h^3)
+=1+22h^2-148h^3
+$$
+（只保留前三次项）。因此 $c_1(TX)=0,c_2(TX)=22\pi^\ast h^2,c_3(TX)=-148\pi^\ast h^3$。由次数二，$\int_X\pi^\ast h^3=2$，故
+$$
+\int_X c_2(TX)\pi^\ast h=44,\qquad
+\chi(X)=\int_X c_3(TX)=-296.
+$$
+最后，由 $K_Y=\mathcal O(-4)$，$K_X\simeq\pi^\ast(K_Y\otimes\mathcal O(4))\simeq\mathcal O_X$。整个推导只用复三维的切丛及顶陈类，未使用实四维的符号差公式。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解 25.1。** 两个根都为 $x$，故 Todd 类为 $Q(x)^2$。直接展开至根次数三得
+$$
+1+x+\left(\frac14+\frac16\right)x^2+\frac1{12}x^3
+=1+x+\frac5{12}x^2+\frac1{12}x^3.
+$$
+而 $c_1=2x$、$c_2=x^2$，代入 (25.5) 得一次 $x$、二次 $(4x^2+x^2)/12=5x^2/12$、三次 $(2x)(x^2)/24=x^3/12$，计算一致。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解 25.2。** 由 (25.5)，$c_1(E)=0$ 使 Todd 一次为零，二次为 $c_2(E)/12$，三次因包含因子 $c_1(E)$ 也为零。故截断 Todd 类为 $1+c_2(E)/12$。也可由形式根 $x,-x$ 相乘 $Q(x)Q(-x)$，该乘积为偶函数，其低次奇数项都消失。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解 25.3。** 曲线线丛公式给
+$$
+\chi(X,L)=\deg L+1-g=7+1-3=5.
+$$
+它表示 $\dim H^0(X,L)-\dim H^1(X,L)=5$，而非两者的单独数值。仅有差值不能确定两个非负整数。若再利用典范线丛次数或 Serre 消失、Serre 对偶等额外信息，可以进一步计算；这已经超出单用 Euler 特征的结论。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解 25.4。** 由 (25.10)，$\chi(\mathbb{CP}^3,\mathcal O(k))=(k+1)(k+2)(k+3)/6$。代入 $k=2,-2,-4$，依次得
+$$
+\frac{3\cdot4\cdot5}{6}=10,\qquad
+\frac{(-1)\cdot0\cdot1}{6}=0,\qquad
+\frac{(-3)(-2)(-1)}{6}=-1.
+$$
+负一没有矛盾，因为 Euler 特征是层上同调维数的交错和。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解 25.5。** 复三维结构层的 Chern 特征为一，积分只取 Todd 次数三（普通上同调次数六）。由 (25.5) 该项为 $c_1c_2/24$，故
+$$
+\chi(X,\mathcal O_X)=48/24=2.
+$$
+虽然 $c_3$ 本来也处于次数六，但在 Todd 多项式内部其贡献已抵消，因而这个特定的全纯 Euler 量并不使用独立的 $\int c_3$；后者仍有其它意义，例如复切丛的顶 Euler 数。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解 26.1。** 由 (26.3)，
+$$
+\chi(\mathcal O(3,-2))=(3+1)(-2+1)=-4.
+$$
+这是 $h^0-h^1+h^2$ 的交错和，完全可能为负，并不表示存在负维数的截面空间。没有正扭转消失条件时不能把 Euler 特征直接认作 $h^0$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解 26.2。** 曲面式 (26.9) 给 $2k^2+2$，在 $k=0,1,2$ 分别为 $2,4,10$。二项式公式为 $\binom{k+3}{3}-\binom{k-1}{3}$，广义二项式意义下依次为
+$$
+\binom33-\binom{-1}3=1-(-1)=2,\quad
+\binom43-\binom03=4,\quad
+\binom53-\binom13=10.
+$$
+所以两套计算一致。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解 26.3。** 将 $N=3,d=2$ 代入 (26.5)，得
+$$
+\binom{k+3}{3}-\binom{k+1}{3}
+=\frac{(k+3)(k+2)(k+1)-(k+1)k(k-1)}6
+=(k+1)^2.
+$$
+双射影直线上的对角线丛 $\mathcal O(k,k)$ 根据 (26.3) 的 Euler 特征也为 $(k+1)^2$。这符合光滑二次曲面在 Segre 嵌入下的超平面丛为 $\mathcal O(1,1)$ 的标准几何识别。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解 26.4。** 三个次数为二、二、三，子集和按基数分布为：空集零；单元素二、二、三；双元素四、五、五；全体七。于是 (26.5) 化成
+$$
+\begin{aligned}
+\chi={}&\binom{k+5}{5}-2\binom{k+3}{5}-\binom{k+2}{5}
++\binom{k+1}{5}+2\binom{k}{5}-\binom{k-2}{5}.
+\end{aligned}
+$$
+维数 $n=5-3=2$，完全交度数 $2\cdot2\cdot3=12$，故由 (26.7) 最高次系数为 $12/2!=6$。交错式虽然由五次多项式组成，但最终次数恰为二。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解 26.5。** 在 (26.5) 取 $N=3$、唯一超曲面次数 $d$、$k=0$，得
+$$
+\chi(\mathcal O_X)=\binom33-\binom{3-d}{3}
+=1+\frac{(d-1)(d-2)(d-3)}6.
+$$
+当 $d=1,2,3$ 时乘积中均含零因子，故为一；当 $d=4$ 时乘积为六，故为二。这与前三种低次数光滑曲面和四次曲面的结构层 Euler 特征计算相容；单凭该 Euler 数本身不需要断言具体曲面的额外几何类型。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解 27.1。** 复线丛实化的形式 Pontryagin 根平方为 $x^2$，故
+$$
+\widehat A(L_{\mathbb R})=1-\frac{x^2}{24}+\frac{7x^4}{5760}+\cdots .
+$$
+为了核对 Todd 类低次关系，乘 $e^{x/2}=1+x/2+x^2/8+\cdots$，根次数一为 $x/2$，次数二为 $x^2(1/8-1/24)=x^2/12$，与 $Q(x)=x/(1-e^{-x})$ 的相应项相符。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解 27.2。** 由 (27.6)，
+$$
+\chi(X,L)=-(-96)/24=4.
+$$
+四维符号定理给 $\sigma(X)=p_1[X]/3=-32$。亦可由 (27.7) 验证 $\sigma=-8\chi=-32$，确是十六的倍数。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解 27.3。** Serre 对偶给 $h^2(L)=h^0(L)=3$。因此
+$$
+\chi(X,L)=3-4+3=2,
+\qquad \sigma(X)=-8\chi(X,L)=-16.
+$$
+题给 $h^1=4$ 本身为偶数，与定理 27.4 的中间交替完美配对要求一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解 27.4。** 复三维对应实六维，而 $\widehat A$ 仅含普通上同调次数四的倍数的项，不存在次数六分量。根据 (27.5)，
+$$
+\chi(X,L)=\int_X\widehat A(T_{X,\mathbb R})=0.
+$$
+此结论仅为交错和为零，并不要求每个全纯上同调群均为零。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解 27.5。** 六次曲面上 $h^2[X]=6$，由切丛总 Chern 类 $(1+h)^4/(1+6h)$ 得 $c_1=-2h$、$c_2=18h^2$，因此 $\chi(\mathcal O_X)=(4+18)6/12=11$。对 $L=\mathcal O_X(1)$，除数类 $D=h$、典范类 $K_X=2h$，由 (26.1) 得
+$$
+\chi(X,L)=11+\tfrac12 h(h-2h)[X]
+=11-3=8.
+$$
+所以符号 $\sigma=-8\chi=-64$。用 $p_1[X]=(c_1^2-2c_2)[X]=(4-36)6=-192$ 核对，除以三也得负六十四。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 两根因子的低次展开为 $(1+y_1/3-y_1^2/45)(1+y_2/3-y_2^2/45)$。二次部分为
+$$
+-\frac{y_1^2+y_2^2}{45}+\frac{y_1y_2}{9}
+=\frac{-(y_1+y_2)^2+7y_1y_2}{45}.
+$$
+由 $p_1=y_1+y_2,p_2=y_1y_2$，正是 $(7p_2-p_1^2)/45$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 由 (28.7)，$P=896\cdot2+4\cdot16=1856$、$Q=128\cdot2+7\cdot16=368$。核对
+$$
+7Q-P=7\cdot368-1856=720=45\cdot16,
+$$
+$$
+7P-4Q=7\cdot1856-4\cdot368=11520=5760\cdot2.
+$$
+两式都符合给定符号及 A-hat 数。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 由乘积公式 (28.8)，$P=2\cdot3\cdot3=18$、$Q=9$。故
+$$
+\sigma=\frac{7\cdot9-18}{45}=1,\qquad
+\widehat A=\frac{7\cdot18-4\cdot9}{5760}=\frac1{64}.
+$$
+$\mathbb{CP}^2$ 的第二 Stiefel–Whitney 类是其超平面类模二，非零；乘积上该类为两个因子的拉回之和，限制到一个因子仍非零。因此乘积不是自旋流形，不能应用自旋 Dirac 指标的整数结论，A-hat 数为分数并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** A-hat 特征数由 (27.2) 必为
+$$
+\frac{7P-4Q}{5760}=\frac{175-40}{5760}=\frac3{128},
+$$
+不是整数。如果该流形存在自旋结构，外部定理 28.3 会迫使此数为整数，所以它不能是自旋流形。符号公式同时给 $(70-25)/45=1$，定向流形的符号整性仍完全成立。无需辨认它是否具体为 $\mathbb{CP}^4$。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 将 $A=0$ 代入 (28.7) 得 $P=4\sigma,Q=7\sigma$。若还知道 $\sigma=0$，则两个 Pontryagin 数均为零。但闭八维流形不能仅据这些特征数推定可缩；例如八维环面 $T^8$ 的切丛平凡，所以两个 Pontryagin 数均为零，却有基本群 $\mathbb Z^8$，不是可缩空间。因此这些数值只反映某些特征类积分，不足以恢复完整同伦型。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 直接展开
+$$
+(1+y e^{-x_1})(1+y e^{-x_2})
+=1+y(e^{-x_1}+e^{-x_2})+y^2e^{-(x_1+x_2)}.
+$$
+零次系数是 $\Lambda^0E^*$ 的平凡线丛 Chern 特征一；一次系数为对偶丛的两个根的指数和；二次系数为行列式对偶线丛的指数，其第一 Chern 类为 $-x_1-x_2$。这与外幂阶数的定义一致。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 曲线结构层的 Euler 特征为 $1-g$。由 Serre 对偶或定理 29.4 在复维数一的情形，$\chi(C,\Omega_C^1)=g-1$。故
+$$
+\chi_y(C)=(1-g)+(g-1)y=(1-g)(1-y).
+$$
+在 $y=0$ 为 $1-g$；在 $y=-1$ 为 $2-2g$，恰为普通曲面的拓扑 Euler 数；在 $y=1$ 为零，符合复维数奇数的 L 类顶次项消失。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 奇复维数的对偶对称给 $\chi(\Omega_X^2)=-b$、$\chi(\Omega_X^3)=-a$，故
+$$
+\chi_y(X)=a+by-by^2-ay^3.
+$$
+在 $y=-1$ 代入得 $a-b-b+a=2(a-b)$，由 (29.5) 这就是顶 Chern 数 $\int_Xc_3(T_X)$。同时 $y=1$ 为零。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 射影直线亏格零，故 $\chi_y(\mathbb{CP}^1)=1-y$。由乘积定理，
+$$
+\chi_y(\mathbb{CP}^1\times\mathbb{CP}^1)=(1-y)^2=1-2y+y^2.
+$$
+在 $y=-1$ 得四，为两个二球面乘积的拓扑 Euler 数；在 $y=1$ 得零，即符号零；在 $y=0$ 得一，亦核对第二十六章的结构层 Euler 特征。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 每个根因子在 $y=1$ 为 $2L(x/2)$，其中此处 $L(x)=x/\tanh x$ 表示单根幂级数，所以 $d$ 个因子提出 $2^d$。积分选取根次数 $d$ 的齐次分量，齐次多项式在每个根缩为原来一半时整体乘 $2^{-d}$，恰使外部因子消失。故所得是 L 类的顶次积分。L 类只包含普通次数四的整数倍，若复维数 $d$ 奇数，实维数 $2d$ 不是四的倍数，所需顶次数项缺失，所以积分零。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 由 (30.1)，首尾系数为 $(9+3)/12=1$，中间系数为 $(9-5\cdot3)/6=-1$。因此
+$$
+\chi_y(\mathbb{CP}^2)=1-y+y^2,
+$$
+恰好与定理 30.4 取 $n=2$ 的结果一致。三个特化依次为 $\chi_0=1$、$\chi_{-1}=3$、$\chi_1=1$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 此时 $P=0,Q=24$，代入 (30.1) 得首尾系数二、中间系数负二十，故 $\chi_y=2-20y+2y^2$。四次曲面具有同一对 Chern 数，所以这个多项式相同。但 chi-y 属仅由切丛 Chern 数决定，不包括所选超平面线丛的自交信息。第二十六章算出 $(2,3)$ 完全交的超平面自交为六，而四次曲面为四，因此两者的对应扭转 Hilbert 多项式不同。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 由所给 Chern 类，
+$$
+R=c_1c_2[X]=2\cdot4\cdot3=24,\qquad S=c_3[X]=-2\cdot3=-6.
+$$
+故 (30.2) 中 $a=R/24=1$，$b=a-S/2=1+3=4$，于是
+$$
+\chi_y(X)=1+4y-4y^2-y^3.
+$$
+核对 $y=-1$ 得 $-6$，为顶 Chern 数；$y=0$ 得一，与第二十六章结构层 Euler 特征一致。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 每个 $\mathbb{CP}^2$ 的多项式为 $1-y+y^2$，故乘积为
+$$
+(1-y+y^2)^2=1-2y+3y^2-2y^3+y^4.
+$$
+代 $y=-1,0,1$ 依次得 $9,1,1$；它们分别为拓扑 Euler 数、结构层 Euler 特征和符号。第三个值也与两个射影平面的符号乘积吻合。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 由 $y=-1$ 特化，$Q=4+18+4=26$。常数项给 $(P+Q)/12=4$，所以 $P=48-26=22$。由 $y=1$ 特化，符号为 $4-18+4=-10$；用四维公式核对，
+$$
+(P-2Q)/3=(22-52)/3=-10.
+$$
+因此两 Chern 数分别为 $22,26$，符号为负十。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** $r=3,p=2$ 给 $a=\binom21=2$、$b=\binom10=1$，故秩三、$c_1(\Lambda^2 E)=2c_1$、$c_2(\Lambda^2E)=c_1^2+c_2$。三个根为 $x_1+x_2,x_1+x_3,x_2+x_3$，亦可写成 $c_1-x_i$（$i=1,2,3$）。其一次和为 $3c_1-c_1=2c_1$，二次基本对称和为
+$$
+3c_1^2-c_1(2c_1)+c_2=c_1^2+c_2,
+$$
+与公式吻合。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 由 (31.6)，$R=\binom42=6$、$a=\binom43=4$、$b=\binom44=1$。故 (31.8)、(31.9) 给
+$$
+\operatorname{rank}\operatorname{Sym}^2 E=6,\qquad
+c_1(\operatorname{Sym}^2 E)=4c_1(E),\qquad
+c_2(\operatorname{Sym}^2 E)=5c_1(E)^2+5c_2(E).
+$$
+其六个根为 $2x_i$ 的三个及 $x_i+x_j$ 的三个，权重数亦核对秩六。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 两个原根为 $x,-x$，三次对称幂根列表为 $3x,x,-x,-3x$。其和零，平方和为 $(9+1+1+9)x^2=20x^2$，所以
+$$
+c_1=0,\qquad c_2=-10x^2.
+$$
+用 (31.9) 核对：$r=2,m=3$ 给 $a=\binom42=6,b=\binom43=4$；原 $c_1=0,c_2=-x^2$，故 $c_2(\operatorname{Sym}^3E)=(6+4)(-x^2)$，同样为 $-10x^2$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 因原 $c_1(E)=0$，两种第一 Chern 类均为原 $c_1$ 的整数倍，所以一律为零，不需要再限制 $p,m$（在定义的外幂和对称幂范围内即可）。第二 Chern 类公式化为
+$$
+c_2(\Lambda^pE)=
+\left(\binom{r-1}{p-1}-\binom{r-2}{p-2}\right)c_2(E)
+=\binom{r-2}{p-1}c_2(E),
+$$
+$$
+c_2(\operatorname{Sym}^mE)
+=\left(\binom{m+r-1}{r}+\binom{m+r-1}{r+1}\right)c_2(E)
+=\binom{m+r}{r+1}c_2(E).
+$$
+最后的化简分别用了 Pascal 恒等式及越界二项式为零的约定。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 秩二时 $a=m(m+1)/2$，$b=(m-1)m(m+1)/6$。代入 (31.9)，得到
+$$
+\begin{aligned}
+a+b&=\frac{m(m+1)(m+2)}6,\\
+\binom a2-b&=\frac{m(m-1)(m+1)(3m+2)}{24}.
+\end{aligned}
+$$
+故 $c_2(\operatorname{Sym}^mE)$ 是前式第二个系数乘 $c_1^2$，第一个系数乘 $c_2$。当 $m=0$ 二者均零；当 $m=1$ 分别为零与一，恢复 $E$；当 $m=2$ 分别为二与四，核对 $2c_1^2+4c_2$。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 把实际丛写成虚类之和，张量平方为
+$$
+[E]^2=[L_1]^2+2[L_1][L_2]+[L_2]^2.
+$$
+而 $\Lambda^2 E=L_1\otimes L_2$，故减去两份该线丛得到
+$$
+\psi^2(E)=[L_1]^2+[L_2]^2.
+$$
+这正与分裂空间上的 Adams 公式相同，且虚秩为二，而普通张量平方的秩为四。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** Adams 运算保持虚秩，所以秩为二。由 (32.6)，$c_1=3c_1(E)=0$，$c_2=9z$。原 $\operatorname{ch}_2(E)=(c_1^2-2c_2)/2=-z$，故 (32.5) 给 $\operatorname{ch}_2(\psi^3E)=-9z$。由新的 Chern 类再计算 $\operatorname{ch}_2$ 也恰为 $-9z$，两式一致。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 写 $u_j=\operatorname{ch}_j(u)$，则 $A=u_0+u_1+u_2$、$B=u_0+2u_1+4u_2$、$C=u_0+3u_1+9u_2$。由二阶差分，
+$$
+u_2=\tfrac12(C-2B+A).
+$$
+再用 $B-A=u_1+3u_2$ 得
+$$
+u_1=4B-\tfrac52 A-\tfrac32 C,\qquad
+u_0=3A-3B+C.
+$$
+逐项回代即可核对三个系数。它们是有理上同调中的线性组合，不涉及整数 K 群分裂。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 曲线只有零、一次 Chern 特征次数。Todd 零次为一，Todd 一次积分为 $1-g$；Chern 特征零次为秩 $r$，一次积分为 $d$。因此 (32.7) 给
+$$
+\chi(C,\psi^mE)=r(1-g)+md.
+$$
+它和原丛的曲线 Riemann–Roch 关系相同，只是 Adams 运算保持秩并将第一 Chern 类乘 $m$。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 代入 $m=3$ 得
+$$
+2+\tfrac92\cdot3+\tfrac32\cdot9
+=2+\tfrac{27}{2}+\tfrac{27}{2}=29.
+$$
+由 Newton 多项式 $\psi^3(E)=E^{\otimes3}-3E\otimes\Lambda^2E+3\Lambda^3E$，若秩为二，则三项虚秩分别为八、六、零，虚秩 $8-6+0=2$。而普通 $E^{\otimes3}$ 的秩是八。故 Adams 虚丛的 RR 指数不是将原切丛简单取三次张量所得的指数。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 取 $r=s=2$，由 (33.1)–(33.2)
+$$
+c_1(E\otimes F)=2a+2b,\qquad
+c_2(E\otimes F)=a^2+3ab+b^2+2u+2v.
+$$
+张量积秩四；二次中的交叉系数为 $rs-1=3$，它不是直接将两丛总 Chern 类相乘所得，因为张量根是两丛各根的两两和。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 设 $\ell=c_1(L)$。由 (33.3)，
+$$
+c_1(E\otimes L)=3\ell,\qquad c_2(E\otimes L)=w+3\ell^2.
+$$
+故
+$$
+\Delta(E\otimes L)=6(w+3\ell^2)-2(3\ell)^2=6w=\Delta(E).
+$$
+再由 (33.5)，$\operatorname{End}(E)$ 的第二 Chern 类也是 $6w$，且第一 Chern 类为零。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 因秩为二，$\operatorname{ch}_2=(c_1^2-2c_2)/2$，所以
+$$
+c_1^2-4\operatorname{ch}_2
+=c_1^2-2(c_1^2-2c_2)=4c_2-c_1^2,
+$$
+正是 (33.4) 取 $r=2$ 的判别式。尽管 Chern 特征在有理上同调中计算，组合的右端为整数 Chern 类多项式。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 由 (33.8)，张量丛秩为六，其判别式数
+$$
+3^2\cdot8+2^2\cdot18=72+72=144.
+$$
+归一化量为 $144/6^2=4$。分别看两个原丛，归一化量为 $8/2^2=2$、$18/3^2=2$，相加也为四。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 原根为 $2h,-h$，故 $c_1=h,c_2=-2h^2$，于是
+$$
+\Delta[X]=(4(-2h^2)-h^2)[X]=-9.
+$$
+扭转 $\mathcal O(1)$ 后两根为 $3h,0$，所以 $c_1=3h,c_2=0$，判别式数为 $-9$。两次根差都为 $3h$，这直接体现线丛共同平移不变性。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 秩 $r=s=1$，且 $z_E=a^2/2,z_F=b^2/2$。代入 (34.2)，用 $c=-K_X$，
+$$
+\chi(E,F)=\chi(\mathcal O_X)+
+\int_X\left(-\frac{(b-a)K_X}2+\frac{a^2+b^2-2ab}2\right)
+=\chi(\mathcal O_X)+\frac{(b-a)(b-a-K_X)}2.
+$$
+这与对 $E^*\otimes F$ 这个第一 Chern 类为 $b-a$ 的线丛直接应用曲面 Riemann–Roch 一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 线丛的秩为一，第二 Chern 类为零，故第三坐标为 $t=1+a^2/2=4$，即 $v(L)=(1,a,4)$。自配对
+$$
+\langle v,v\rangle=a^2-2(1)(4)=6-8=-2.
+$$
+于是 $\chi(L,L)=-v^2=2$，也可由 $\operatorname{End}(L)=\mathcal O_X$ 的 Euler 特征二直接核对。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** $z_E[X]=-\!c_2[X]=-4$，故 $v(E)=(2,0,-2)$。自配对为 $0-2(2)(-2)=8$，所以 $\chi(E,E)=-8$。若额外斜率稳定，由 (34.11)
+$$
+\dim\operatorname{Ext}^1(E,E)=2+8=10.
+$$
+也可由 $\Delta=4c_2=16$ 和 (34.4) 核对 $\chi=2\cdot2^2-16=-8$。一阶维数的结论使用了稳定性，Euler 交错和本身不需要。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 由 (34.10)，新秩仍二，新二次类为 $a+2\ell$，第三坐标为
+$$
+3+a\ell+\frac{2}2\ell^2=3+1+2=6.
+$$
+原自配对为 $4-2\cdot2\cdot3=-8$。新二次类平方为 $4+4\cdot1+4\cdot2=16$，新自配对为 $16-2\cdot2\cdot6=-8$，确实不变。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 线丛秩一且 $\operatorname{End}(L)=\mathcal O_X$，所以 $\operatorname{Ext}^1(L,L)=H^1(X,\mathcal O_X)=0$，与定理 (34.11) 一致：秩一的判别式为零，$0-2+2=0$。更一般地，(34.11) 的逻辑前提是已经给定一个斜率稳定向量丛，然后计算其一阶自扩张空间。即使右边为非负整数，也没有由此构造稳定丛或验证其存在；这些属于独立的存在问题，不能把必要的数值条件当作充分条件。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 记 $u=c_1(E)$，因 $E$ 为线丛，$P(E)\cong X$ 且重言线正是 $E$。由倒数公式，
+$$
+c_f(F-E)=\sum_{j=0}^f c_j(F)(-u)^{f-j}.
+$$
+若 $F$ 的形式根为 $b_j$，右式为 $\prod_{j=1}^f(b_j-u)=c_f(F\otimes E^*)$。分裂原理保证恒等式回到原空间。原映射此时是 $F\otimes E^*$ 的截面，故符合通常横截零点类公式。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 记 $h=c_1(H)$。差丛总 Chern 多项式为
+$$
+\frac{(1+hz)^3}{1+hz}=(1+hz)^2.
+$$
+预期复余维 $3-2+1=2$，所以取 $c_2=h^2$，积分为一，且正则零点均取正号，故有一个点。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 两秩都为二，所以应用 (35.6) 的第一类：
+$$
+c_1(F-E)=(3+4-1-2)h=4h .
+$$
+在 $\mathbb{CP}^1$ 积分得四，故在题目假设下零点有四个。两个秩二丛同时张量次数 $\ell$ 的同一线丛，其各自第一类都加 $2\ell h$，差保持不变。几何上纤维映射 $\varphi_p\otimes\operatorname{id}_{L_p}$ 与原映射的秩相同，且这种扭转局部只须选取线丛标架即可识别，因此零点及横截性都保持。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 对偶化以后，映射为 $(H^*)^{\oplus2}\to\mathcal O^3$ 的降秩一问题。取 $h=c_1(H)$，有
+$$
+c(E^*-F^*;z)=(1-hz)^{-2}
+=1+2hz+3h^2 z^2+\cdots.
+$$
+复余维 $3-2+1=2$，故点数为 $\int_{\mathbb{CP}^2}3h^2=3$。这里须使用对偶后的差丛，不能把原来的不满射映射直接代入要求 $e\le f$ 的 (35.6)。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 由命题 35.4，一般系数横截各秩层。秩不超过一的层具有复余维至少 $(3-1)(4-1)=6$，大于底空间复维二，因而不会出现。秩二的层余维 $(3-2)(4-2)=2$。差丛总 Chern 类为 $(1+hz)^4$，故其第二类为 $6h^2$。积分得六点。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 此时 $a=2$，$C_1=2h,C_2=h^2,C_3=0$，故 $C_2^2-C_1C_3=h^4$，积分为一。另一方面，秩零等价于四个元素全零。一般参数下四条独立线性方程在五维齐次坐标向量空间的公共核是一维，其射影化是唯一一点；独立性也使零点处的四个仿射方向横截。两种计算一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 有 $a=4-3+2=3$，$C_2=6h^2,C_3=4h^3,C_4=h^4$。所以
+$$
+C_3^2-C_2C_4=(16-6)h^6=10h^6.
+$$
+底空间上积分为十。更深的核为三维，即秩零，其固定秩层的复余维为 $3\cdot4=12>6$，由一般参数的横截性排除。秩一的层正好具有复余维六，因此给十个正则点。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 写 $\alpha=u+v,\beta=uv,\gamma=b+d,\delta=bd$。由 $c(E;z)c(F-E;z)=c(F;z)$ 比较系数，
+$$
+C_1=\gamma-\alpha,\quad C_2=\delta-\alpha C_1-\beta,
+\quad C_3=-\alpha C_2-\beta C_1.
+$$
+故
+$$
+C_2^2-C_1C_3=C_2(C_2+\alpha C_1)+\beta C_1^2
+=C_2(\delta-\beta)+\beta C_1^2.
+$$
+令 $p(t)=t^2-\gamma t+\delta$。因为 $u,v$ 都满足 $t^2-\alpha t+\beta=0$，故 $p(u)=\delta-\beta-C_1u,p(v)=\delta-\beta-C_1v$。相乘为
+$$
+(\delta-\beta)^2-\alpha C_1(\delta-\beta)+\beta C_1^2
+=C_2(\delta-\beta)+\beta C_1^2 .
+$$
+这等于上式；又 $p(u)p(v)=(b-u)(d-u)(b-v)(d-v)$，得到所求恒等式。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 扭转后 $E'=(H^*)^{\oplus3},F'=\mathcal O^3$。取 $h=c_1(H)$，
+$$
+c(F'-E';z)=(1-hz)^{-3}
+=1+3hz+6h^2z^2+10h^3z^3+\cdots.
+$$
+代入 $a=2$ 的公式，得 $C_2^2-C_1C_3=(36-30)h^4=6h^4$，积分仍六。线丛扭转在每个纤维下保持矩阵的秩，因为局部线丛标架令扭转前后的矩阵相同；核的维数及秩层横截性均不变，故同一退化集应给同一点数。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 每点的核是整个三维纤维，因此 $D_2=X$。关联截面恒为零，其零集为 $\operatorname{Gr}_2(\mathcal O^3)=X\times\operatorname{Gr}_2(\mathbb C^3)$。纤维 $\operatorname{Gr}_2(\mathbb C^3)$ 是二维复流形，故投影不是同构；截面微分恒零而其所在丛的秩为六，所以也不横截零截面。定理 36.2 假设核恰为二维且秩层横截，本例两者均不满足，因而不是反例。它说明不能把全体退化点的集合直接视为预期余维的正则基本类。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 三对指标给出的乘积是
+$$
+(1-z_2/z_1)(1-z_3/z_1)(1-z_3/z_2).
+$$
+先乘前两项再乘最后一项，合并消去两项后为
+$$
+1-z_2/z_1-z_3/z_2+
+\frac{z_3^2}{z_1z_2}+\frac{z_2z_3}{z_1^2}
+-\frac{z_3^2}{z_1^2}.
+$$
+另一方面，将三阶 Vandermonde 行列式 $\det(z_i^{3-j})$ 除以 $z_1^2z_2$，其六项恰按同样符号给上述式子。故确实是式 (37.7) 所需的 Laurent 多项式。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 将三阶矩阵按第一行展开，得
+$$
+\begin{aligned}
+\det\begin{pmatrix}C_a&C_{a+1}&C_{a+2}\\ C_{a-1}&C_a&C_{a+1}\\C_{a-2}&C_{a-1}&C_a\end{pmatrix}
+={}&C_a^3-2C_{a-1}C_a C_{a+1}\\
+&+C_{a-2}C_{a+1}^2+C_{a+2}C_{a-1}^2
+-C_{a-2}C_a C_{a+2}.
+\end{aligned}
+$$
+各项的三个下标之和均为 $3a$，所以都是上同调次数 $6a$ 的类，与复余维 $3a$ 相符。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 有 $a=3-3+3=3$，$C_3=h^3$，次数超过三的 $C_4,C_5$ 为零，故 Chern 行列式为下三角，其值 $C_3^3=h^9$。评价基本类为一。此时降秩三就是秩零，即九个齐次一次形式同时为零；一般系数下九个独立方程在十维向量空间有一维公共核，故射影化确为一个点。一般线性形式横截的条件也在这里由独立性直接看到。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 此处 $a=3$；$C_1=4h,C_2=6h^2,C_3=4h^3,C_4=h^4,C_5=0$。代入行列式，
+$$
+C_3^3-2C_2 C_3 C_4+C_1C_4^2
+=(64-48+4)h^9=20h^9.
+$$
+故积分为二十。根据正则假设每一点权重是正一，从而得到二十个实际点。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 纤维核是 $\ker\varphi_p\oplus0$，维数不变，故退化集相同。新矩阵多一个可逆单位块，Schur 余块仍可取成原来的 $M$，因此对秩层横截性也相同。两丛秩同时增加 $\operatorname{rank}A$，差 $f-e$ 不变，而
+$$
+c(F\oplus A;z)/c(E\oplus A;z)=c(F;z)/c(E;z).
+$$
+故 $a=f-e+r$ 及每个 $C_j$ 均不变，行列式相同。这与同一个退化子流形的几何描述吻合。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 两个因子为
+$$
+P_2(2)=\frac{5!}{2!3!}\cdot\frac{6!}{3!4!}=10\cdot5=50.
+$$
+而二阶矩阵为
+$$
+\begin{pmatrix}10&10\\5&10\end{pmatrix},
+$$
+其行列式 $100-50=50$，两者一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 有 $a=6-4+2=4$，所需底空间为 $\mathbb{CP}^8$。公式给
+$$
+N_2(6,4)=\frac{6!}{4!2!}\cdot\frac{7!}{5!3!}
+=15\cdot7=105 .
+$$
+而降秩三的层复余维为 $3(6-4+3)=15$，降秩四更高。一般参数横截各固定秩层，故这些层在八维底面均不存在，计数确针对秩二的点。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 二项式对称性给
+$$
+\binom f{f-a+j-i}=\binom f{a+i-j}.
+$$
+故改变中心为 $f-a$ 得原矩阵转置，行列式不变。若 $a=1$（$f\ge1$），每个乘积因子变为 $(f+i)/(i+1)$，因此
+$$
+D_m(1)=\prod_{i=0}^{m-1}\frac{f+i}{i+1}
+=\binom{f+m-1}{m},
+$$
+其中 $m=0$ 时空乘积仍为一。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 单步比例正是末因子 $R_m=(f+m-1)!(m-1)!/((a+m-1)!(f-a+m-1)!)$。故
+$$
+\frac{R_{m+1}}{R_m}
+=\frac{(f+m)m}{(a+m)(f-a+m)}
+=1-\frac{a(f-a)}{(a+m)(f-a+m)}.
+$$
+当 $0<a<f$ 时小于一，所以 $R_m$ 严格递减。两个分母因子随 $m$ 增大，故这个相邻单步比例之商严格增大并趋于一。不能由商趋于一立即断言 $R_m$ 趋于一；这里只需要确定相邻比例变化。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 当 $l(p)\ne0$ 时，矩阵为 $l(p)$ 乘所有元素为一的矩阵，因此秩一、核维数二；当 $l(p)=0$ 时秩零、核维数三。所以降秩二集合 $D_2$ 是整个 $\mathbb{CP}^4$，不是六个点。且超平面上有更深的核，退化条件没有预期余维，固定核及横截条件均失败。一般线性矩阵的六点结论依赖参数横截，不能直接解释该特殊矩阵集合的基数。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 由非零一次形式的超平面零点 $Z=\mathbb{CP}^2$ 及其横截性，法导数识别 $N_{Z/X}\cong H|_Z$ 到第一因子，余两个分量为零。故 $K=H^{\otimes2}|_Z\oplus H^{\otimes3}|_Z$。写 $h=c_1(H)$，
+$$
+\int_Xc_3(V)=\int_Z c_2(K)=\int_Z(2h)(3h)=6 .
+$$
+直接计算原丛顶次类为 $h\cdot2h\cdot3h=6h^3$，其积分也是六。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 因 $u$ 从不为零，$s(p)=0$ 当且仅当 $\sigma(p)=0$。在此零点集 $Z$ 上，导数满足 $ds=d\sigma\otimes u+\sigma\otimes du=d\sigma\otimes u$。横截性给法丛同构 $N_{Z/X}\cong L|_Z$，而 $u$ 嵌入平凡复线 $\mathcal O$ 到 $W$，故法导数单射、像为 $L|_Z\otimes\langle u\rangle$。商为
+$$
+K=\left(L\otimes(W/\langle u\rangle)\right)|_Z .
+$$
+其秩为 $m-1$，正好给原丛 $L\otimes W$ 的超额次数。由 (39.4)，其顶次类的贡献为 $i_!c_{m-1}(K)$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 恒零时 $Z=X$，法丛为零丛，零丛到 $V$ 的映射单射，故干净条件真。$K=V$，包含是恒等，右端 $i_!c_m(K)=c_m(V)$，完全正确。处处非零时零点集为空，回拉的相对 Thom 类没有支撑，故其绝对像 $c_m(V)$ 为零；这也正是存在非零截面时顶次 Euler 类消失的情形。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 两个独立线性方程的公共零集是 $\mathbb{CP}^1$。前两个分量的导数在法丛满射到两个 $H|_Z$，第三分量恒零，故法向导数单射，超额丛为平凡线 $\mathcal O|_Z$。其第一类为零，因此
+$$
+\int_Xc_3(V)=\int_Zc_1(\mathcal O|_Z)=0.
+$$
+直接计算时平凡第三因子也使顶次类消失。零点集非空不妨碍顶次类为零。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 零点是 $\ell$ 的唯一零点。在它附近用 $\ell$ 的局部坐标及线丛标架，$s$ 对应 $z^k$。小圆周 $z=\epsilon e^{it}$ 的像的归一化为 $e^{ikt}$，绕数 $k$，即该零点的局部 Euler 贡献。微分在 $z=0$ 为零，而零点法纤维为一维复空间，所以法向导数不单射。虽然零点集是光滑点，干净线性化不适用。全局顶次 Chern 数 $\int_{\mathbb{CP}^1}c_1(\mathcal O(k))=k$ 与局部绕数一致。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 式 (40.8) 中 $n=5,p=q=3,d=2$，超额秩 $5-3-3+2=1$，故 $Q=H|_Z$。交集在底空间中的复余维为三，所以
+$$
+(i_X)_!c_1(Q)=(i_X)_!(h|_Z)=h[Z]_X=h^4.
+$$
+两个三维空间的各自对偶类均为 $h^2$，其乘积也是 $h^4$。这里结果不是最高次类，尚需乘一份 $h$ 才可评价于五维底空间基本类。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 此处 $n=4,p=1,q=2,d=1$，超额秩 $4-1-2+1=2$，由 (40.8)，$Q=(H|_Z)^{\oplus2}$。但是 $Z=\mathbb{CP}^1$，复维一，故 $c_2(Q)=h|_Z^2=0$。推出仍为零。而原对偶类乘积 $h^3h^2=h^5$ 在 $\mathbb{CP}^4$ 上也为零。这是非空但超额次数过高的干净交集。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 恒等映射的图像就是对角线，不动集为 $Z=X$，且 $df-I=0$，其核为 $TX$，所以干净。式 (40.10) 给 $Q=TX$；式 (40.11) 给
+$$
+\int_{X\times X}[\Delta]^2=\int_Xc_n(TX)=\chi(X).
+$$
+另一边，对角线的法丛为 $(TX\oplus TX)/\operatorname{diag}(TX)\cong TX$，故自交公式 (40.7) 直接给同一结果。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 特征值 $1$ 的二维特征空间给一条 $\mathbb{CP}^1$ 固定分支；特征值 $2$ 与 $3$ 的特征空间分别给一个点。各分支法方向上的特征值比都不为一，故 (40.10) 的商丛同构到分支切丛。于是超额丛秩依次为一、零、零，各贡献为 $\chi(\mathbb{CP}^1)=2$、$1$、$1$。交数合计四，与 $\mathbb{CP}^3$ 的 Euler 特征相同。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 在零点 $df_0=1$，所以 $\ker(df_0-I)$ 是整条复切线，而局部固定集作为点的切空间为零。这违反 (40.9)，不可由一阶法单射作干净线性化。在图像和对角线的法坐标中，差为 $f(z)-z=z^2$；沿小圆绕数为二，故局部交重数为二。单纯说固定集是一个光滑点没有包含这个二阶信息，不能把贡献按一阶横截点的权重一处理。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 取 $h\in H^2(S^2;\mathbb Q)$ 满足 $\int h=1$。$1,h$ 的对偶分别是 $h,1$，所以
+$$
+\delta=p_1^*h+p_2^*h,\qquad
+\gamma_f^*\delta=h+f^*h=(1+D)h .
+$$
+积分为 $1+D$，与式 (41.4) 的零次、二次两个正号迹一致。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** 记 $\omega=a\smile b$，则 $1$ 的对偶为 $\omega$，$\omega$ 的对偶为 $1$；一次基底 $(a,b)$ 的对偶为 $(b,-a)$，因为 $b\smile a=-\omega$。所以
+$$
+\delta=p_1^*\omega+p_2^*\omega
++p_1^*b\smile p_2^*a-p_1^*a\smile p_2^*b .
+$$
+一次部分的负号不可省去，它来自分次交换的反对称性，例如图像拉回到恒等映射后一次项为 $ba-ab=-2\omega$，与零次和二次的 $2\omega$ 正好抵消，给 $L(\operatorname{id})=0$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 恒等映射一次上同调矩阵为 $I_{2g}$，迹为 $2g$，拓扑度一，故由 (41.7) 得 $L=2-2g=\chi(\Sigma_g)$。同伦到常值时一次矩阵为零、拓扑度为零，故 $L=1$。后一结果保证至少有一个固定点。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 两个球面的 Lefschetz 数各为 $1-1=0$、$1+3=4$。乘积按 (41.6) 得零。存在固定点的推论只处理非零的情形，故不能由此保证不动点。例如第一因子若选择无固定点的反极映射，则乘积的确无固定点；若第一因子选择一个固定两极的球面反射，则也具有度 $-1$，而第二因子因 $L=4$ 必有固定点，此时乘积存在固定点。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 定向保持给拓扑度一，故由 (41.7)，$L=1-(-3)+1=5$。本章的存在性结论能够断言至少一个不动点；还没有假设不动点孤立、非退化或局部指数绝对值为一，因此不能直接断言恰好五个，也不能仅由该公式得到五个不同点的下界。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 由 (42.4) 得 $L=1+3+9=13$。按支撑大小，大小为一给三个点；大小为二给三个支撑，每个有两个选择，合计六；大小为三给一个支撑及四个选择。总计 $3+6+4=13$。幂映射在固定坐标的局部导数分别为零或三，故所有点非退化且指数一，直接点数和迹完全一致。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 有
+$$
+I-A=\begin{pmatrix}-1&-1\\-1&0\end{pmatrix},\qquad
+\det(I-A)=-1.
+$$
+所以 $L=-1$，固定点数为 $1$，唯一点是环面的零元，其局部指数 $-1$。由曲面公式也可核对：$A$ 的迹三、行列式一，故 $1-3+1=-1$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 固定点满足 $2x-x\in\mathbb Z^4$，故只有零元。因为 $I-A=-I_4$ 行列式为正一，局部指数 $+1$。第 $k$ 次外幂的迹为 $\binom4k2^k$，所以
+$$
+L=\sum_{k=0}^4(-1)^k\binom4k2^k=(1-2)^4=1,
+$$
+与唯一点的指数相同。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 这是与恒等映射同伦的平移，上同调各次作用均为恒等，故 $L=1-2+1=0$。固定方程要求 $y+\alpha=y$ 于 $\mathbb R/\mathbb Z$ 中成立，即 $\alpha\in\mathbb Z$，与题目条件冲突，所以没有不动点。该例也说明 $L=0$ 不会强迫存在固定点。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** 第一映射中 $I-dF_0=\operatorname{diag}(-1,1/2)$，行列式 $-1/2<0$，故原点非退化，局部指数为 $-1$。第二映射中 $df_0=I$，$\det(I-df_0)=0$，不能用 (42.3)。但直接按 (42.1)，$z-F(z)=-z^3$ 在圆周上的归一化绕数为三，故局部指数为 $3$。第一例由线性反向确定符号，第二例必须保留三次非线性项。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** 次数零拉回为恒等，而 (43.4) 给转移为乘 $d$。次数一两侧都是 $\mathbb Z$，圆周度为 $d$，故 $p^*$ 是乘 $d$；转移若为乘 $t$，则 $td=d$，从而 $t=1$。所以零次转移乘 $d$、一次转移恒等于两个定向生成元的识别。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** 覆盖次数为 $m^2$。以两个坐标圆的标准一次生成元为基底，拉回作用在零次、一次、二次分别为 $1,mI_2,m^2$，二次结果也可由杯积自然性得到。再由 $\operatorname{tr}_pp^*=m^2I$，利用这几个整数群无挠，分别解出转移为 $m^2,mI_2,1$。这与零次相加纤维点数及顶次保向积分关系一致。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** 底曲面的 Euler 特征为 $2-2\cdot2=-2$，覆盖乘法给 $\chi(Y)=5(-2)=-10$。由于覆盖连通且继承定向，写 $2-2g'=-10$，解得 $g'=6$。这里不需要假设覆盖正则。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 由 (43.8)，$p^*\operatorname{tr}_p b=\sum_g g^*b=0$。有理拉回单射，因此 $\operatorname{tr}_p b=0$。一个群表示中的向量可能在取群平均后消失而本身非零；例如若取任意 $u$，则 $b=u-g^*u$ 的全部群和为零，因为群右乘 $g$ 重新排列全体元素，而若 $g^*u\ne u$ 则 $b$ 非零。转移只保留群平均方向的贡献。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** 记两整数类之差为 $a$，自然性给覆盖上的差是 $p^*a$。若其为零，则 (43.4) 给 $da=\operatorname{tr}_pp^*a=0$，所以差是被 $d$ 杀掉的挠类。若 $H^{2k}(X;\mathbb Z)$ 无挠，则 $a=0$，两类在原底空间就相同。若有挠，则仅凭此计算不能判断两类必然相等。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**解 44.1。** 每个底点的两个覆盖点始终有全局编号，故诱导丛就是 $E_1\oplus E_2$，覆盖符号线平凡，而其行列式为 $\det E_1\otimes\det E_2$，正是范数行列式。转移在此覆盖上将两个分支的同次类相加，因此
+$$
+\operatorname{tr}_p\operatorname{ch}(E)
+=\operatorname{ch}(E_1)+\operatorname{ch}(E_2)
+=\operatorname{ch}(E_1\oplus E_2).
+$$
+无需使用辅助编号覆盖即可核对。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**解 44.2。** 覆盖次数为九，原丛秩一，所以诱导丛秩九。根据习题 43.2 的二次转移公式及 (44.6)，其有理第一类等于七乘底环面的定向生成元；由于整数二次群为 $\mathbb Z$ 无挠，这同时确定其整数第一类，故第一 Chern 数为七。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**解 44.3。** 由 (44.8) 的线丛构造，$S_p^{\otimes2}\cong\mathcal O$。偶数秩 $r=2k$ 时，$S_p^{\otimes r}\cong(S_p^{\otimes2})^{\otimes k}\cong\mathcal O$，只剩范数行列式。奇数秩时该因子同构于 $S_p$，然而 $S_p$ 未必非平凡：例如平凡覆盖全程无需重排，或所有覆盖片单值化置换都是偶置换时，过渡函数恒为一。故奇数秩只说明符号有可能保留，并不保证其非平凡。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**解 44.4。** 平凡秩二丛是两份平凡线的直和，双覆盖中每份线的诱导丛为 $\mathcal O\oplus S_p$。故整体为 $\mathcal O^{\oplus2}\oplus S_p^{\oplus2}$。它的第一 Chern 类是 $2c_1(S_p)=0$，虽然 $c_1(S_p)$ 本身是非零二挠类。所有正次有理 Chern 特征均为零，零次特征为秩四，即 $\operatorname{ch}=4$。这也可直接从 $\operatorname{ch}(\mathcal O^{\oplus2})=2$ 和覆盖转移乘二得到。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**解 44.5。** 由 (44.3)，$p_\oplus(E\otimes p^*A)\cong(p_\oplus E)\otimes A$，对其作 Chern 特征的乘法性即得结论。另一方面，依 (44.6) 使用自然性与乘法性，
+$$
+\begin{aligned}
+\operatorname{ch}(p_\oplus(E\otimes p^*A))
+&=\operatorname{tr}_p\bigl(\operatorname{ch}(E)\,p^*\operatorname{ch}(A)\bigr)\\
+&=\operatorname{tr}_p\operatorname{ch}(E)\,\operatorname{ch}(A)
+=\operatorname{ch}(p_\oplus E)\,\operatorname{ch}(A).
+\end{aligned}
+$$
+第二等号由转移投影公式，且 Chern 特征的次数都为偶数，交换两个因子不产生分次符号。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**解 45.1。** 这里 $2n-1=5$，即 $n=3$，覆盖次数 $m=6$。由 (45.4)，
+$$
+H^0=H^5=\mathbb Z,\quad H^1=H^3=0,\quad
+H^2=H^4=\mathbb Z/6.
+$$
+其余更高次数为零。$\eta$ 生成二次群，$\eta^2$ 生成四次群，两者各自的加法阶都恰为六。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**解 45.2。** 公式 (45.6) 给 $c_1(E_2)=-2\eta$，其中 $\eta$ 阶为八，所以该类的阶为 $8/\gcd(2,8)=4$。张量 $k$ 次等于 $E_{2k}$，由定理 45.3 它平凡当且仅当 $8\mid 2k$，故最小正整数为四。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**解 45.3。** 由 (45.7)，三根为 $-\eta,-2\eta,-4\eta$，所以
+$$
+c_1=-(1+2+4)\eta=-7\eta=0,
+\quad c_2=(1\cdot2+1\cdot4+2\cdot4)\eta^2
+=14\eta^2=0 .
+$$
+在此空间两次群的生成元均为阶七，故相应系数都是零类；三次 Chern 类因已超过实维五也为零。这个计算只表明这些 Chern 类没有检测出区别，并不独立证明该秩三平坦丛平凡。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**解 45.4。** 该空间上 $c(E)=(1-\eta)^3$。展开给
+$$
+c_1=-3\eta,\qquad c_2=3\eta^2,\qquad c_3=-\eta^3.
+$$
+$\eta,\eta^2,\eta^3$ 各为阶六的生成元，所以前两个类非零且阶二，第三个 非零类阶六。所有更高正 Chern 类为零。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**解 45.5。** 根为 $-2\eta,2\eta$，故 $c_1=0$、$c_2=-4\eta^2=0$，因为 $\eta^2$ 的阶为四。因此这两个类都未检测到不平凡。然而表示的循环群生成元在线因子上为 $e^{-\pi i}=-1$ 与 $e^{\pi i}=-1$，不是单位矩阵，故该平坦表示非平凡。平坦表示的同构需要保持其单值化数据；普通向量丛的拓扑同构不一定保平坦联络，而且若干 Chern 类同时为零也不足以直接确定表示或普通丛同构类。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**解 46.1。** 这里 $n=4,m=5$，由 (46.4)，$p_1=4\eta^2$。$\eta^2$ 阶为五，与四互素，故 $p_1$ 阶五非零。$m$ 为奇数且 $n$ 为偶数，$w_2=0$，所以有 Spin 结构。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**解 46.2。** 这里 $n=3,m=6$，故 $p_1=3\eta^2$，其阶为 $6/\gcd(6,3)=2$，非零。$\bar\eta$ 非零（因 $m$ 偶），所以 $w_2=3\bar\eta=\bar\eta\ne0$，没有 Spin 结构。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**解 46.3。** 该空间实维九，整数类 $\eta^2,\eta^4$ 都存在且阶十。由公式
+$$
+p_1=5\eta^2,\qquad p_2=\binom52\eta^4=10\eta^4=0 .
+$$
+所以 $p_1$ 非零、阶二；$p_2$ 为零，阶按加法群约定是一。更高 $p_j$ 因次数而为零。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**解 46.4。** 权重 $1,2,3$ 都与七互素，故作用自由。由 (46.9)，
+$$
+p_1=(1+4+9)\eta_a^2=14\eta_a^2=0,
+$$
+因为 $\eta_a^2$ 阶七。$m$ 为奇数，故 $\bar\eta_a=0$，$w_2=0$，该带权透镜空间有 Spin 结构。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**解 46.5。** 三权重的模八逆元分别为 $1,3,5$，因为 $1^2=1,3^2=9\equiv1,5^2=25\equiv1\pmod8$。故可选 $b=(1,3,5)$、$c=(1,3,5)$；两个等变幂映射均由这些正次数给出。第一类公式给
+$$
+p_1=(1+9+25)\eta_a^2=35\eta_a^2=3\eta_a^2 ,
+\qquad
+w_2=(1+1+1)\bar\eta_a=\bar\eta_a.
+$$
+$\eta_a^2$ 阶八，三与八互素，故 $p_1$ 阶八非零。$m$ 偶且三权重均奇，约化 $\bar\eta_a$ 非零，所以没有 Spin 结构。
+
+</div>

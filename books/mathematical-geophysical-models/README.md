@@ -22,6 +22,16 @@
 14. [剪切流能不能把微扰放大：位涡梯度的三道检验](14_rayleigh_kuo_mode_equation_and_shear_stability_tests.md)
 15. [同一层里没有剪切，两层之间为什么仍会失稳](15_two_layer_qg_baroclinic_normal_modes.md)
 16. [行星位涡梯度多大，才能压住层间的增长](16_beta_threshold_and_baroclinic_energy_transfer.md)
+17. [水流经过固定地形，为什么有些波能留在地面坐标里](17_topographic_rossby_waves_and_stationary_resonance.md)
+18. [地形的形阻由哪一部分相位决定，小阻尼极限为何不同](18_topographic_form_stress_and_resonance_limits.md)
+19. [风向朝东，为什么水被送到了南边](19_surface_and_bottom_ekman_layer_transport.md)
+20. [不同地方的表层水错开后，深层水怎样补上](20_ekman_pumping_and_linear_vorticity_damping.md)
+21. [内海的风驱输运已算出，为什么海岸仍接不上](21_sverdrup_interior_transport_and_basin_compatibility.md)
+22. [底摩擦几乎为零，回流为什么反而挤到西岸](22_stommel_western_boundary_layer_and_dissipation.md)
+23. [把底摩擦换成水平黏性，为什么两岸都要补一层](23_munk_lateral_viscosity_and_two_boundary_layers.md)
+24. [西岸的最快回流为什么不再贴着岸](24_munk_return_jet_and_viscous_dissipation.md)
+25. [底摩擦和水平黏性都在，西岸回流还会反向吗](25_mixed_western_layers_and_root_transition.md)
+26. [同样的海盆能量收支，两种摩擦各拿走多少](26_mixed_dissipation_and_no_slip_crossover.md)
 
 [习题解答](SOLUTIONS.md)
 

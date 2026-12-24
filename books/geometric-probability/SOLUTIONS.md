@@ -960,3 +960,682 @@ $$
 **习题 24.5 解。** 球帽面积 $\int_0^{2\pi}\int_0^\vartheta\sin t\,dt\,d\phi=2\pi(1-\cos\vartheta)$，所以期望长度为 $\pi(1-\cos\vartheta)\sqrt{\ell(\ell+1)/2}\,e^{-u^2/2}$。球帽边界在球面面积下是零集；式（24.2）用该边界作 $D$，给边界上的等高线期望长度为零。这里并未断言没有边界交点，只说计入这些点不会增加期望的一维长度。
 
 </div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1。** 给定 $R>0$，在 $-R<u<R$ 时超阈域是一个球帽，欧拉示性数为一；$u>R$ 时空，$u<-R$ 时为全球、示性数为二。固定 $u$ 遇到等号的概率为零。若 $u\ge0$，期望为 $\Pr(R>u)$。标准三维高斯经球坐标换元，$R$ 的密度为 $2r^2\varphi(r)$（$r>0$），故
+$$
+\Pr(R>u)=2\int_u^\infty r^2\varphi(r)\,dr
+=2\bar\Phi(u)+2u\varphi(u).
+$$
+若 $u<0$，期望为 $2-\Pr(R>-u)$，代入同一个尾公式，用 $\bar\Phi(-u)=1-\bar\Phi(u)$ 和 $\varphi(-u)=\varphi(u)$，得到相同表达式。$\ell=1$ 的 $\lambda=1$，正好是（25.3）。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2。** 取新坐标向量 $e_1'=\cos\theta\,e_1+\sin\theta\,e_2$、$e_2'=-\sin\theta\,e_1+\cos\theta\,e_2$。对无迹对称矩阵作坐标变换，得到
+$$
+\binom{A'}{B'}
+=\begin{pmatrix}\cos(2\theta)&\sin(2\theta)\\-\sin(2\theta)&\cos(2\theta)\end{pmatrix}
+\binom{A}{B}.
+$$
+当 $\theta=\pi/2$，两分量同时反号而高度不变，故与高度的两个协方差皆零。联合高斯性给独立。当 $\theta=\pi/4$，$(A,B)$ 变为 $(B,-A)$，所以 $\mathbb E A^2=\mathbb E B^2$，$\mathbb E AB=-\mathbb E AB$，即交叉协方差为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3。** 此时 $\lambda=3$，两方差各为 $3$，因此 $\mathbb E[\det H\mid F=z,V=0]=9z^2-6$，无条件平均为 $9\cdot1-6=3$。条件平均矩阵是 $-3z I_2$，其行列式为 $9z^2$，会多算 $6$。若直接取无条件平均矩阵，因中心化它等于零，其行列式则会把正确的平均 $3$ 丢掉。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4。** 几乎必然零是正则水平，集合 $\{F=0\}$ 为若干光滑闭圈的并（或空集），其欧拉示性数为零。令 $A=\{F\ge0\}$、$B=\{F\le0\}$，则 $A\cup B$ 是整个球、$A\cap B$ 是零集合。欧拉示性数的粘合公式给 $\chi(A)+\chi(B)=2$；而 $F,-F$ 同分布，两个期望相等，故各为一。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5。** 两个阈值的 $\varphi$ 乘积项正负抵消，而 $\bar\Phi(u)+\bar\Phi(-u)=1$，所以总和为二。取 $\ell=3$ 则 $\lambda=6$，在 $u=-1$ 得 $2\bar\Phi(-1)-12\varphi(1)<0$，因为 $\bar\Phi(-1)<1$ 且 $\varphi(1)=1/\sqrt{2\pi e}>1/6$。欧拉示性数记录连通块与孔洞的代数组合，例如一个球面域若是球面去掉三个不交的开圆盘，示性数为 $-1$。因此其期望可为负，不能解释成概率。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1。** 由非负变量尾积分，
+$$
+\mathbb E(R-x)_+=\int_0^\infty \Pr(R>x+t)\,dt
+=\int_0^\infty e^{-(x+t)/\gamma}\,dt=\gamma e^{-x/\gamma}.
+$$
+恒等式 $(x-R)_+-(R-x)_+=x-R$ 的期望为 $x-\gamma$，将第一式加过去即得第二式。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2。** 沿 $e_i$ 朝 $e_j$ 的大圆为 $x(t)=\cos t\,e_i+\sin t\,e_j$，高度等于 $\mu_i\cos^2 t+\mu_j\sin^2 t$，二阶导数在零为 $2(\mu_j-\mu_i)$。沿两个互相正交的特征向量方向，Hessian 的交叉项为零（在该切平面上它是 $2(M-\mu_i I)$ 的限制）。故在 $\pm e_3$ 两个导数都负、在 $\pm e_1$ 都正、在 $\pm e_2$ 一正一负，分别是两个峰、两个谷、两个鞍。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3。** 由（26.3）和对称性，正高度鞍的期望数为 $S/2$。按期望计数归一后，高度是均值零的高斯，二阶矩为 $\sigma_*^2=(\lambda-1)/(3\lambda-1)$。$\ell=2$ 时 $\lambda=3$，得 $S=2$，正高度鞍的期望数为一，归一高度二阶矩为 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4。** $S/\lambda=2(1-1/\lambda)\sqrt{(\lambda-1)/(3\lambda-1)}\to2/\sqrt3$。总数期望按（26.2）是 $2+2S$，除以 $\lambda$ 后趋于 $4/\sqrt3$。峰谷合在一起的期望数比鞍只多两个；因此期望数之比 $S/(2+2S)\to1/2$。这不证明单次样本的鞍点比例收敛。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5。** 峰的高度须为正，故在 $z\ge u\ge0$ 对（26.1）的第二项乘 $(2/\lambda)\varphi(z)$ 积分。用 $\int_u^\infty z^2\varphi(z)\,dz=u\varphi(u)+\bar\Phi(u)$、$\lambda^2-\gamma=\lambda$，并把含指数一项按（26.3）换成高斯尾，得到
+$$
+\mathbb E N_{\rm m}([u,\infty))
+=2\lambda u\varphi(u)+2\bar\Phi(u)+S\bar\Phi(u/\sigma_*).
+$$
+阈上没有谷，阈上鞍的期望恰为最后一项，故按带符号计数相减还原（25.3）。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+一维重叠是 $(a-|z|)_+$，所以有符号差的密度为 $(a-|z|)_+/a^2$。取绝对值把正负折叠，对 $0<r<a$ 的密度为 $2(a-r)/a^2$。因此
+$$
+\mathbb E R=\frac{2}{a^2}\int_0^a r(a-r)\,dr=\frac a3,\qquad
+\mathbb E R^2=\frac{2}{a^2}\int_0^a r^2(a-r)\,dr=\frac{a^2}{6}.
+$$
+后式也等于两倍单个均匀点的方差 $a^2/12$，与正文的独立交叉项核对一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$G(0)=\pi a^2$，而 $G'(s)=-\sqrt{4a^2-s^2}$，故 $G(s)=\pi a^2-2as+O(s^3)$（$a>0$ 固定）。代入密度并从零积分到 $r$，
+$$
+\mathbb P(R\le r)=\frac{r^2}{a^2}-\frac{4r^3}{3\pi a^3}+O(r^5).
+$$
+(27.3) 在二维取 $\kappa_2=\pi,\ \kappa_1=2,\ V=\pi a^2,\ S(K)=2\pi a$，得相同的 $r^2$ 系数 $1/a^2$ 与 $r^3$ 系数 $-4/(3\pi a^3)$。圆的更高阶光滑性给了这里比一般公式更尖的余项。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+在 $x^2+y^2\le r^2$ 且 $r\le\min(a,b)$ 时，两正部可去掉，重叠就是 $(a-|x|)(b-|y|)$。圆内 $\int |x|\,dxdy=\int |y|\,dxdy=4r^3/3$，例如在第一象限先沿 $y$ 积分，得 $4\int_0^r x\sqrt{r^2-x^2}\,dx$。相同做法给 $\int |xy|\,dxdy=r^4/2$。因此
+$$
+\mathbb P(R\le r)
+=\frac{\pi ab\,r^2-\frac43(a+b)r^3+r^4/2}{a^2b^2}.
+$$
+这个矩形没有满足正文定理的光滑边界假设，但这里直接积分说明角点不妨碍它的前两阶恰好也符合面积、周长公式。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+令 $U$ 在单位圆盘均匀，$X=(aU_1,bU_2)$ 通过常数 Jacobian 成为椭圆上的均匀点。因对称性 $\mathbb E U=0$，且 $\mathbb E U_1^2=\mathbb E U_2^2=\frac12\mathbb E\|U\|^2=1/4$。所以 $\mathbb E\|X\|^2=(a^2+b^2)/4$，均方距离为 $(a^2+b^2)/2$。当 $a=b$ 时回到圆盘的 $a^2$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+写 $d=2a-s$，重叠面积为 $\int_0^d\sqrt{4au-u^2}\,du$，首项 $(4/3)\sqrt a\,d^{3/2}$。所以密度
+$$
+f_R(2a-d)\sim \frac{16}{3\pi a^{5/2}}\,d^{3/2}.
+$$
+对 $0<d<\varepsilon$ 积分，尾概率首项为 $32\varepsilon^{5/2}/(15\pi a^{5/2})$。先将两个几何片的差写成一份正积分，避免了在 $s$ 接近直径时展开两项大小相近的表达式。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+$W=R/2$ 的条件密度为 $6w(1-w)$，关于 $1/2$ 对称，所以 $R>1$ 的条件概率为 $1/2$。二阶矩为 $\int_0^1 6w^3(1-w)\,dw=3/10$，故 $\mathbb E[R^2\mid L=2]=4(3/10)=6/5$。若再给定 $R=1$，沿有向弦从起始端量的起点位置在 $[0,1]$ 均匀；再往前一步长度一的位置就是另一个点。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+直接命中圆盘的带符号偏移在 $[-a,a]$ 上均匀。设其与 $a$ 的绝对值之比为 $u$，则 $u$ 在 $[0,1]$ 均匀，弦长 $L=2a\sqrt{1-u^2}$。所以
+$$
+\mathbb E_\mu L^4=16a^4\int_0^1(1-u^2)^2\,du=\frac{128a^4}{15}.
+$$
+第四章给 $\mathbb E_\mu L^3=3(\pi a^2)^2/(2\pi a)=3\pi a^3/2$。由 (28.3) 取 $d=2,q=1$，前置因子是 $1/2$，所以
+$$
+\mathbb E R=\frac12\frac{128a^4/15}{3\pi a^3/2}=\frac{128a}{45\pi}.
+$$
+与用整个圆盘重叠函数直接积分的结果一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+给定方向和偏移，把均匀内点沿所在线积分，单点律相对于命中律正比于 $L$。两点律相对于单点律因此正比于 $L^d$。在单点律下，$L^d$ 与 $\mathbf1_{\{L>t\}}$ 同为递增函数，协方差非负：取两份独立的弦长，两个差函数值的乘积非负，取期望并除二就是协方差。所以增加这层权重不会减小尾概率。题给平面两点分布的例子中，单点权重比是 $1:2$，取长弦概率为 $2/3$；两点权重比变成 $1^3:2^3=1:8$，概率为 $8/9$。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+$A=\operatorname{diag}(2,1)$。沿长轴 $\|A^{-1}v\|=1/2$，沿短轴为一。方向密度的公共因子 $1/|\det A|$ 消掉，所以长、短轴密度比是四。长度的条件均值则分别是单位盘两点平均距离的两倍和一倍，比为二。两个比值不相同，分别来自方向空间的二维密度归一化以及沿线长度的一次缩放。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+对 $q>0$，由 $\operatorname{Beta}(d,2)$ 密度在零处的幂次，$W^{-q}$ 的期望有限恰当 $q<d$；$L$ 与 $W$ 独立且 $L$ 正、有限，所以 $q\ge d$ 时乘上 $L^{-q}$ 后依旧发散。$q<d$ 时，(28.3) 的弦矩指数 $d-q+1>1$，且弦长有界，故有限。圆盘在直接命中律下 $\mathbb E_\mu L^2=4a^2(1-1/3)=8a^2/3$。取 (28.3) 的矩指数为 $-1$，得到
+$$
+\mathbb E R^{-1}=3\frac{8a^2/3}{3\pi a^3/2}=\frac{16}{3\pi a}.
+$$
+同一圆盘的 $\mathbb E R^{-2}$ 则发散，不能直接越过零附近的临界幂。
+
+</div>
+
+## 第二十九章　随机三角形的面积与 Sylvester 四点问题
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+用以 $u,v$ 为列的线性映射把单位正方形送到平行四边形，再加适当平移。平均面积为 $\tfrac{11}{144}|\det(u,v)|$，四点凸位置概率为 $25/36$，因为可逆仿射映射不改变哪个点是凸包顶点。题给行列式为 $2\cdot3-1\cdot(-1)=7$，平均面积为 $77/144$，概率仍为 $25/36$。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+给定两个极值后，有序密度中依赖中间横坐标的部分只是 $h(x_{\rm M})$，变成 $\tau$ 后还有与 $\tau$ 无关的 Jacobian $D=1/2$。此时 $h(x_{\rm M})=3/4-\tau/2$，在 $\tau\in[0,1]$ 上其积分为 $1/2$。故概率密度为 $3/2-\tau$，期望为
+$$
+\int_0^1\tau(3/2-\tau)\,d\tau=3/4-1/3=5/12.
+$$
+正方形的竖直截长不变，但三角形靠左的列更长，给定两端后中点的横坐标偏左。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+端点密度是 $6(x_{\rm R}-x_{\rm L})$。当 $D=w$，横坐标较小的端点可在 $0$ 到 $1-w$ 中变化，因此 $D$ 的密度为 $6w(1-w)$，$0<w<1$。积分得分布函数 $3w^2-2w^3$，它在区间外分别延为零或一。二阶矩为 $6(1/4-1/5)=3/10$，一阶矩为 $6(1/3-1/4)=1/2$。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+四点几乎处处无三点共线，故 $N=3+B$，其中 $B$ 是参数 $p_4(K)$ 的 Bernoulli 变量。平行四边形内，$\mathbb E N=3+25/36=133/36$，方差 $25\cdot11/36^2=275/1296$；指定第一点为内点的概率是 $(1-p_4)/4=11/144$。在三角形内，$\mathbb E N=11/3$，方差 $2/9$，指定内点概率 $1/12$。这里只有互斥性与交换性，不能把四个“指定点为内点”事件当成独立。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+写另两点为 $(U_1,V_1),(U_2,V_2)$，则两个乘积 $P=U_1V_2,Q=U_2V_1$ 相互独立且同分布，面积为 $|P-Q|/2$。对 $0<t<1$，按第一个乘数积分得 $F(t)=t+\int_t^1 t/s\,ds=t(1-\log t)$；乘积均值为 $1/4$。因此
+$$
+\begin{aligned}
+\mathbb E\min(P,Q)&=\int_0^1(1-F(t))^2\,dt\\
+&=1-2\cdot\tfrac34+\left(\tfrac13+\tfrac29+\tfrac2{27}\right)=\tfrac7{54}.
+\end{aligned}
+$$
+其中 $\int_0^1t^2(-\log t)\,dt=1/9$、$\int_0^1t^2(\log t)^2\,dt=2/27$ 可由分部积分得出。于是平均面积是 $\tfrac14-\tfrac7{54}=\tfrac{13}{108}$，不同于三个随机点的 $11/144$；把一个点固定在边界的角上，改变了原本的均匀抽样。
+
+</div>
+
+## 第三十章　圆盘随机三角形与面积平方的协方差公式
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+把单位圆盘放大 $R$ 倍，面积变量乘 $R^2$，所以
+$$
+\operatorname{Var}(A)=R^4\left(\frac3{32}-\frac{1225}{2304\pi^2}\right).
+$$
+平均面积与圆盘面积之比是 $35/(48\pi^2)$，由（29.3）得四点凸位置概率 $1-35/(12\pi^2)$。非奇异仿射变换送均匀分布到均匀分布，并保持凸包顶点关系，故拉成任意非退化椭圆，这一概率不变。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+正方形的坐标独立，均值各 $1/2$，方差各 $1/12$，所以 $\Sigma_\square=I_2/12$，$\mathbb E A_\square^2=1/96$。在三角形中，横坐标密度 $2(1-x)$，故 $\mathbb E X=1/3,\mathbb E X^2=1/6$；给 $X=x$ 后，$Y$ 的均值为 $(1-x)/2$，故 $\mathbb E XY=1/12$。两坐标交换同分布，于是
+$$
+\Sigma_\triangle=\begin{pmatrix}1/18&-1/36\\-1/36&1/18\end{pmatrix},\qquad
+\det\Sigma_\triangle=1/432,\qquad \mathbb E A_\triangle^2=1/288.
+$$
+面积归一化后，正方形的方差为 $1/96-(11/144)^2=95/20736$；三角形的归一化二阶矩为 $4/288=1/72$，减去 $(1/12)^2$ 得 $1/144$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+另两点的半径 $R_1,R_2$ 独立，均有密度 $2r$，与各自方向独立。相对角 $\Theta$ 按 $2\pi$ 取模均匀，也与两半径独立。面积是 $A=\tfrac12 R_1R_2|\sin\Theta|$。利用 $\mathbb E R_i=2/3,\mathbb E R_i^2=1/2,\mathbb E|\sin\Theta|=2/\pi,\mathbb E\sin^2\Theta=1/2$，得
+$$
+\mathbb E A=\frac{4}{9\pi},\qquad \mathbb E A^2=\frac1{32}.
+$$
+固定的一点不是从同一个圆盘分布抽来的，扩展行列式的三行虽然仍独立，却没有同一个二阶矩矩阵，不能用（30.2）的简化。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+单位立方体的协方差是 $I_3/12$，故由（30.2）
+$$
+\mathbb E V_3^2=\frac{4}{3!}\left(\frac1{12}\right)^3=\frac1{2592}.
+$$
+沿三轴缩放使每个四面体的体积乘 $abc$，所以体积的平方期望乘 $a^2b^2c^2$，结果为 $a^2b^2c^2/2592$。用协方差 $\operatorname{diag}(a^2,b^2,c^2)/12$ 代入也能独立检验。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+离散情形三点互异的概率为 $4\cdot3\cdot2/4^3=3/8$，此时三点取自方形的三个顶点，面积为二；不互异时面积零。均值为 $3/4$，二阶矩为 $3/2$。连续方形的边长 $2\sqrt3$，所以按（29.2）平均面积为 $12\cdot11/144=11/12$，而（30.2）仍给二阶矩 $3/2$。两者的坐标方差都为一、坐标协方差为零，但平均面积不等。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 差 $X_1-X_0$ 服从 $N(0,2)$，其绝对值为 $V_1$。对标准正态 $G$，积分 $2\int_0^\infty x e^{-x^2/2}dx/\sqrt{2\pi}$ 得 $\mathbb E|G|=\sqrt{2/\pi}$，二阶矩为一；缩放 $\sqrt2$ 后得到 $2/\sqrt\pi$ 和二。由 (31.2)，$V_1\stackrel{\rm law}{=}\sqrt2\chi_1$，得到相同两式。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 分解为 $V_2\stackrel{\rm law}{=}(\sqrt3/2)\chi_1\chi_2$。两因子的一阶矩分别为 $\sqrt{2/\pi}$ 和 $\sqrt{\pi/2}$，而二阶矩分别为一和二。因此 $\mathbb EV_2=\sqrt3/2$，$\mathbb EV_2^2=3/2$，方差为 $3/2-3/4=3/4$。$\sqrt3$ 来自共同顶点造成的差分协方差行列式，$1/2$ 是由平行四边形面积换算成三角形面积。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** $\det\Sigma=4\cdot1-1^2=3$，故仿射变换将上题的面积乘 $\sqrt3$。于是均值为 $3/2$，二阶矩为 $3(3/2)=9/2$。共同均值给所有点同一个平移，不影响面积。投影到第一坐标轴后，三点都在同一条直线上，二维面积恒为零，尽管沿该轴的点还具有非零方差。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** $\mathbb E\chi_k^2=k$、$\mathbb E\chi_k^4=k(k+2)$（两次 Gamma 递推）。常数缩放在比分子的四次方和分母的平方中消去，所以
+$$
+\frac{\mathbb EV_d^4}{(\mathbb EV_d^2)^2}
+=\prod_{k=1}^d\frac{k+2}{k}
+=\frac{(d+1)(d+2)}2 .
+$$
+这里利用了独立卡分布分解和每个卡变量的四阶矩。协方差一般只给上一章的二阶矩恒等式，甚至不足以保证四阶矩有限。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 边矩阵有 $d$ 行、$k$ 列，行内协方差为 $C=I_k+\mathbf1\mathbf1^{\mathsf T}$。将它右乘 $C^{-1/2}$ 后得到独立标准高斯元素的长方阵，其列张成的平行体体积由 Gram 行列式平方根给出。还原原边矩阵时，体积乘 $\sqrt{\det C}=\sqrt{k+1}$；再除以 $k!$ 得单纯形。列正交化的独立余长依次服从 $\chi_d,\chi_{d-1},\ldots,\chi_{d-k+1}$，所以内禀体积分布为 $\frac{\sqrt{k+1}}{k!}\prod_{j=d-k+1}^d\chi_j$。最小自由度给最严格的负幂积分条件，恰在 $s>-(d-k+1)$ 时有有限的 $s$ 阶矩。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** $\psi_1(1)=\sum_{j\ge1}j^{-2}=\pi^2/6$；而 $\psi_1(1/2)=4\sum_{j\ge0}(2j+1)^{-2}=4(\pi^2/6-\pi^2/24)=\pi^2/2$。故 (32.4) 给 $\operatorname{Var}(L_2)=\frac14(\pi^2/2+\pi^2/6)=\pi^2/6$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 用首项加积分控制 (32.2) 的四次倒数和，得到 $\psi_3(k/2)=O(k^{-3})$，所以四阶累积量是 $O(k^{-3})$。另一方面，方差为 $1/(2k)+O(k^{-2})$，三倍方差平方为 $3/(4k^2)+O(k^{-3})$，它才是中心四阶矩的主导项。故中心四阶矩为 $O(k^{-2})$，而 $\sum_{k\ge n}k^{-2}=O(1/n)$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 按仿射缩放，带协方差的对数体积在分布上等于 $L_d+\frac12\log\det\Sigma_d$。只要 $\Sigma_d$ 正定，这项是确定平移，不改方差，故用 $m_d+\frac12\log\det\Sigma_d$ 中心化即可，甚至不要求这些行列式有共同上下界。若协方差奇异，原样本落在一个真仿射子空间中，$d$ 维体积恒为零，实数值的对数不再存在。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 由一阶矩公式，
+$$
+\mathbb EV_d\sqrt{d!}=\frac{\sqrt{d+1}\,2^{d/2}\Gamma((d+1)/2)}{\sqrt\pi\sqrt{d!}} .
+$$
+Stirling 公式给 $2^{d/2}\Gamma((d+1)/2)\sim\sqrt{2\pi}\,d^{d/2}e^{-d/2}$，其中将 $(d+1)^{d/2}$ 换成 $d^{d/2}$ 的极限因子 $e^{1/2}$ 与指数中的 $e^{-1/2}$ 抵消。又有 $\sqrt{d!}\sim(2\pi d)^{1/4}d^{d/2}e^{-d/2}$。相除得到 $(2/\pi)^{1/4}d^{1/4}$。取对数并结合定理 32.1 的均值估计，得 $\log\mathbb EV_d-\mathbb E\log V_d=\frac14\log d+O(1)$。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 写 $j_0=d-k_d+1$。去除确定性前因子的对数后，中心化体积对数是 $Z_{j_0}-\mathbb EZ_{j_0},\ldots,Z_d-\mathbb EZ_d$ 的独立和。由 (32.3)，方差为 $\frac12\sum_{j=j_0}^d j^{-1}+O(\sum_{j=j_0}^d j^{-2})$。因为 $j_0/d\to1-\rho>0$，后一项趋于零，前一项由 Riemann 和趋于 $v_\rho=-\frac12\log(1-\rho)>0$。四阶矩之和为 $O(\sum_{j=j_0}^d j^{-2})=O(1/d)$，除以方差平方仍趋于零。Lyapunov 定理因此给中心化体积对数收敛到 $N(0,v_\rho)$；若要标准正态，仅除以 $\sqrt{v_\rho}$ 即可。这一次只保留了自由度与 $d$ 同阶的因子，相应的调和和趋于有限常数。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 一般位置下 $R(4,3)=2(1+3+3)=14$，总符号数是 $16$，成功的概率为 $14/16=7/8$。若 $n\le d$，求和上限 $d-1$ 覆盖二项系数从零到 $n-1$ 的全部非零项，所以 $R(n,d)=2\cdot2^{n-1}=2^n$，恰等于所有可能符号串数。也可以从法向线性独立推出任意指定的 $n$ 个非零内积可同时实现。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 四个格的面积是 $1/3,1/3,1/6,1/6$。等概率选四格时平均面积为 $1/4$。方向选格时两类格分别以概率 $2/3$、$1/3$ 被选中，所以平均为 $(2/3)(1/3)+(1/3)(1/6)=5/18$。也可直接求面积平方和 $2(1/3)^2+2(1/6)^2$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 单张超平面分开这两个方向的概率是 $1/3$。四张都未分开时两者同格，概率 $(2/3)^4=16/81$。只有一张分开是二项计数，概率 $\binom41(1/3)(2/3)^3=32/81$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 三对的夹角均为 $\pi/2$，故单张下同号的概率为 $1-(3\pi/2)/(2\pi)=1/4$，$n$ 张下同格的概率为 $4^{-n}$。另一种核对是把三个正交方向作为法向坐标轴。均匀法向在这三个坐标上独立翻号不改变分布，边界为零概率，八个符号串等概率；全正和全负恰有两个，故单张同号概率也为 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 由 (33.2) 取 $\varphi(x)=x$ 得 $\mathbb EV_{\!0}=R\,\mathbb EV_{\rm typ}^2$，而 $\mathbb EV_{\rm typ}=1/R$。所以 $\operatorname{Var}(V_{\rm typ})=\mathbb EV_{\!0}/R-1/R^2$。给定排列，$\sum_i A_i^2\ge(\sum_i A_i)^2/R=1/R$，等号恰在所有格面积相同。故平均后达到 $1/R$ 当且仅当几乎每个划分的全部格面积都相同。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 将第一条有标签的直线置为射影角原点，第二条直线与它的有向角差除以 $\pi$ 后是均匀变量 $U\in(0,1)$。两个射影间隔是 $U,1-U$，完整圆周上各给两格。均匀选格的二倍面积在两间隔中等概率选一，故仍均匀，密度是一。按方向选格时长度偏倚把密度乘以 $2u$，变成 $2u$。若以随机方向所在的间隔开头，起点本身已经受长度偏倚，不再是均匀间隔的采样。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 若 $n\ge2$，$\operatorname{Beta}(1,n-1)$ 的均值是 $1/n$、方差是 $(n-1)/(n^2(n+1))$，$\operatorname{Beta}(2,n-1)$ 的均值是 $2/(n+1)$。将变量除以二，故两个均值分别为 $1/(2n),1/(n+1)$，典型格面积方差为 $(n-1)/(4n^2(n+1))$。$n=1$ 时两种面积均为 $1/2$，方差为零，数值公式仍成立。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** $c_3=(\int_0^\pi\sin\theta\,d\theta)^{-1}=1/2$。由 (34.2)，$n^2\mathbb EV_0\to (1/2)\pi^2\Gamma(2)=\pi^2/2$。同时 $R(n,3)=n^2-n+2$，故 $n^2\mathbb EV_{\rm typ}\to1$，比值趋于 $\pi^2/2$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 在 (34.1) 取 $n=1$。密度满足 $f(\pi-\theta)=f(\theta)$，故 $\Theta$ 与 $\pi-\Theta$ 同分布，$\mathbb E\Theta=\pi/2$。所以积分为 $1-\mathbb E\Theta/\pi=1/2$。这没有借用几何上单张超平面切成两个半球的事实。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 记 $u\in[0,1]$。由典型格密度积分到一，得尾概率 $(1-u)^{n-1}$。另一密度 $n(n-1)u(1-u)^{n-2}$ 的尾函数是 $(1-u)^{n-1}(1+(n-1)u)$：它在一处为零，且导数等于负的该密度。代 $u=t/n$，两个尾函数分别趋于 $e^{-t}$、$e^{-t}(1+t)$，包络区间为 $t\ge0$。这分别是速率一的指数与形状二、速率一的 Gamma 尾概率，所以 $2nV_{\rm typ},2nV_0$ 收敛于相应分布。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 子空间作为凸锥只有它自己一个非空面，所以 $v_k=1$，其余为零。极锥就是正交补；标准高斯在两个空间中的分量独立，故 $(X,Y)$ 是独立的 $\chi_k^2,\chi_{d-k}^2$。$k=0,d$ 时零维分量按常量零理解。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 每张 $k$ 维面由固定的 $k$ 个坐标轴张成，要求这些坐标非负；相应法锥要求剩下 $d-k$ 个坐标非正。两角为 $2^{-k}$ 与 $2^{-(d-k)}$，故每面对 (35.2) 贡献 $2^{-d}$。共 $\binom dk$ 张面，得 $v_k=2^{-d}\binom dk$。等价地，$V_C$ 数高斯独立坐标中的正值。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** $G_1>0$ 时落在射线相对内部，$G_1<0$ 时落在零点；概率均为 $1/2$。在 $V_C=0$ 时，极锥投影就是 $G$，而 $G_1<0$ 只限制方向、没有削减高斯整体半径，因此 $Y\sim\chi_d^2$。也可直接用 $G_1$ 的符号与平方独立，其余坐标不受条件影响。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 当 $0<\theta<\pi$ 时，每张一维面是它所张成直线中的半射线，对应法锥是正交直线中的外向半射线。两个独立的一维高斯事件各概率 $1/2$，乘积为 $1/4$；两条边合计 $1/2$，与 $1-\theta/(2\pi)-(\pi-\theta)/(2\pi)$ 一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 平方距离在两个正交因子上可加，因此 $\Pi_{C_1\times C_2}(g_1,g_2)=(\Pi_{C_1}g_1,\Pi_{C_2}g_2)$。落到的面是相应两个面的积，维数相加；这个积确是面，且两相对内部的积是积面的相对内部。标准高斯的两个因子独立，所以面维数的和恰按两张概率表卷积。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 写 $u=\theta/\pi$，则 $\mathbb EV_C=1/2+u$，$\mathbb EV_C^2=1/2+2u$。相减得 $\operatorname{Var}(V_C)=1/4+u-u^2=1/2-(u-1/2)^2$。因此直角楔形处波动最大，方差为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 单坐标贡献 $Z=\max(G_i,0)^2$，对称性给 $\mathbb EZ=\tfrac12\mathbb EG_i^2=1/2$，$\mathbb EZ^2=\tfrac12\mathbb EG_i^4=3/2$，故 $\operatorname{Var}(Z)=5/4$。各坐标独立，所以 $\mathbb EX=d/2$、$\operatorname{Var}(X)=5d/4$。由 (36.1) 再减 $2\delta(C)=d$，得到 $\operatorname{Var}(V_C)=d/4$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** $G_d>0$ 时原点投影未改动，所在面维数 $d$；$G_d<0$ 时只删掉最后一个坐标，落在维数 $d-1$ 的边界面，概率各 $1/2$。故 $\delta(C)=d-1/2$、方差为 $1/4$。上界是 $2\min(d-1/2,1/2)=1$，没有取等。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** $C\subset D$ 使 $\operatorname{dist}(x,C)\ge\operatorname{dist}(x,D)$，且 $\|\Pi_Cx\|^2=\|x\|^2-\operatorname{dist}(x,C)^2$。故逐点的投影平方长度在 $D$ 上不小，取期望得非严格不等式。若真包含，取 $x\in D\setminus C$；在 $x$ 处到 $D$ 距离为零而到闭集 $C$ 距离为正。由连续性，在一只开球上仍严格不等；标准高斯对此球质量为正，期望也严格不等。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 对 $s>0$，Chebyshev 给
+$$
+\mathbb P(|V_C-\delta(C)|\ge s)
+\le \min\left(1,\frac{2\min(\delta(C),d-\delta(C))}{s^2}\right).
+$$
+若 $\delta(C)\le M$ 一致成立，对任意 $\epsilon>0$，当 $\epsilon\sqrt d\ge2M$，事件 $V_C\ge\epsilon\sqrt d$ 包含在 $|V_C-\delta(C)|\ge\epsilon\sqrt d/2$ 内，概率至多 $8M/(\epsilon^2d)$，趋于零。
+
+</div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** $d=1$ 时 $I_1=\pi$，所以 $Q_1(r)=r/\pi$，$a_1=1/\pi$。$d=2$ 时 $I_2=2$，故 $Q_2(r)=(1-\cos r)/2$，在零附近主项为 $r^2/4$，$a_2=1/4$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 由 $r=2\arcsin(s/2)$ 得 $r^d=s^d(1+ds^2/24+O(s^4))$，且 $r^2=s^2+O(s^4)$。因此相对二阶系数是 $d/24-d(d-1)/(6(d+2))=d(2-d)/(8(d+2))$。取 $d=2$ 为零；又 $1-\cos r=2\sin^2(r/2)=s^2/2$，所以整只球冠概率恰为 $s^2/4$。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 固定 $Y$ 后，$X\cdot Y$ 与 $X$ 的第一坐标同分布。反射该坐标使均值为零；$d+1$ 个坐标的平方同均值，而平方和恒为一，所以第一坐标的二阶矩及方差都是 $1/(d+1)$。这不依赖所固定的 $Y$，故也是无条件方差。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 取 $d=2$，(37.5) 给极限 $e^{-u^2/4}$（$u\ge0$）。若用弦长，帽概率在阈值 $r=u/\sqrt N$ 处恰为 $u^2/(4N)$，故 $(1-u^2/(4N))^N$ 同样趋于 $e^{-u^2/4}$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 写 $\omega_f(r)=\sup_{d_S(x,p)\le r}|f(x)-f(p)|$，由紧性和连续性，$\omega_f(r)\to0$。在球冠上有 $|f(x)-f(p)|\le\omega_f(r)$，故
+$$
+|Q_{d,f}(p,r)-f(p)Q_d(r)|\le\omega_f(r)Q_d(r).
+$$
+对 $r>0$ 除以 $Q_d(r)$，得到对所有中心一致的误差界。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 三棵树使用的样本互不相交，三事件独立；若边数为 $e_1,e_2,e_3$，概率为 $q_N^{e_1+e_2+e_3}$。对任一给定三角形，三边都短必然推出两条生成树边都短，概率至多 $q_N^2$。并集界给至多 $\binom N3q_N^2$，而 $q_N=O(N^{-2})$，故为 $O(N^{-1})$，趋于零。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 无共点时样本独立；有共点时条件于公共点，另两样本独立，且每个球冠概率仍是 $q_N$，故联合概率为 $q_N^2$。所以两不同指示量协方差为零，精确方差是 $\binom N2 q_N(1-q_N)$。这不推出所有边一起独立。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 弦长阈值 $u/N$ 的单边概率是 $u^2/(4N^2)$（$N$ 大到阈值不超过二时）。球冠形状仍只依赖中心与半径，森林证明照用，因而极限 Poisson 参数为 $u^2/8$。最近弦长乘 $N$ 后的尾概率趋于 $e^{-u^2/8}$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 由反射对称 $\int x_1\,d\sigma_d=0$，并由坐标平方和为一得 $\int x_1^2\,d\sigma_d=1/(d+1)$。故 $f$ 确实是非负概率密度，而且 $\int f^2\,d\sigma_d=1+\eta^2/(d+1)$。这个数就是指数系数的倍率。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 期望是 $\mu_N=\binom N2 Q_d(r_N)\sim(a_du^d/2)N^{2-\alpha d}$。若 $\alpha>2/d$，由 $\mathbb P(W_N\ge1)\le\mu_N$ 得零极限。若 $\alpha<2/d$，$\mu_N\to\infty$。按练习 38.2 方差至多 $\mu_N$，故 $\mathbb P(W_N=0)\le\mu_N/\mu_N^2=1/\mu_N\to0$，即出现短边的概率趋于一。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** $S^2$ 的归一化球冠面积 $Q_2(r)=(1-\cos r)/2$。极大 $r$ 分离集半径 $r$ 的冠覆盖、半径 $r/2$ 的开冠两两不交，所以 $2/(1-\cos r)\le K_r\le 2/(1-\cos(r/2))$。利用 $1-\cos r\sim r^2/2$，得 $(4+o(1))/r^2\le K_r\le (16+o(1))/r^2$。这只是数量级及常数区间，不断言极大网唯一或达到最优球面填充密度。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 各空事件概率为 $(1-p)^N,(1-q)^N$，因集合不相交，同时为空概率是 $(1-p-q)^N$。故协方差 $(1-p-q)^N-[(1-p)(1-q)]^N$。$p,q\ge0$、$p+q\le1$，又 $(1-p)(1-q)=1-p-q+pq\ge1-p-q$，所以协方差非正。这里没要求两质量相同；不同密度区域的球也可这样控制。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** $q=Q_2(r_N)=r_N^2/4+O(r_N^4)$，故 $Nq=(1-\epsilon)\log N+O((\log N)^2/N)$，且 $Nq^2\to0$。于是 $(1-q)^N=N^{-(1-\epsilon)}(1+o(1))$。极大 $2r_N$ 分离网的冠数 $K\ge1/Q_2(2r_N)\ge c_1N/\log N$。期望 $K(1-q)^N\ge c_2 N^\epsilon/\log N$，尤其充分大 $N$ 时也至少为 $c_2N^{\epsilon/2}/\log N$，趋于无穷。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 记 $g(N)=N/\log N$，充分大时递增。在 $N_k\le N\le N_{k+1}$，有 $R_{N_{k+1}}\le R_N\le R_{N_k}$，所以 $a_d g(N_k)R_{N_{k+1}}^d\le a_dg(N)R_N^d\le a_dg(N_{k+1})R_{N_k}^d$。左端等于 $[g(N_k)/g(N_{k+1})]\cdot[a_dg(N_{k+1})R_{N_{k+1}}^d]$，在子序列概率一的收敛事件上趋向 $1/b$；右端同理趋向 $b$。取上下极限得到全序列的夹逼。再取趋向一的可数 $b$ 值可恢复极限一。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 单位三维欧氏球体积为 $4\pi/3$，单位 $S^3$ 的面积 $2\pi^2$，故 $a_3=2/(3\pi)$（也可由 $I_3=\pi/2$ 得到）。所以 $2NR_N^3/(3\pi\log N)\to1$ 几乎处处，即 $R_N/[(3\pi/2)(\log N/N)]^{1/3}\to1$。由矩收敛结论，$\mathbb ER_N\sim[(3\pi/2)(\log N/N)]^{1/3}$。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 均匀采样相对于未归一化体积的密度为 $f=1/V_0$，所以 $\kappa_d N R_N^d/(V_0\log N)\to1$。方平坦环面维 $d=2$、体积 $L^2$、$\kappa_2=\pi$，故覆盖半径主项为 $L\sqrt{\log N/(\pi N)}$，几乎处处归一化比值趋一。这里环面没有正方形边界，不能套用有边界区域的边缘空球尺度。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 归一化密度的最小值为 $1/2$，所以 (40.5) 给半径主项 $2\sqrt{2\log N/N}$，相对均匀的 $2\sqrt{\log N/N}$ 放大 $\sqrt2$。另一方面，最近点对的指数系数乘 $\int(1+x_1/2)^2d\sigma_2=1+(1/4)(1/3)=13/12$，因为一次坐标平均零、平方平均 $1/3$。两种倍率不同，前者由最小密度决定，后者由密度平方的整体平均决定。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** $d=1,a_1=1/\pi$，在 $p=-e_1$ 附近采样密度 $1-\cos\theta$，由两侧圆弧积分 $Q(p,r)=(r-\sin r)/\pi\sim r^3/(6\pi)$。因此 $\mathbb P(N^{1/3}D_N(p)>t)=(1-Q(p,t N^{-1/3}))^N\to e^{-t^3/(6\pi)}$。覆盖半径 $R_N$ 是对所有可能中心的最大值，只知道 $R_N\ge D_N(p)$，其他中心可产生更大的空弧，故这个单中心极限仅给尺度下界及相应尾概率下界，不能直接当作 $R_N$ 的分布。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 若 $f$ 在开球 $B(x,r)$ 内恒零，则该球质量零；对可数的全部样本取交集，概率一地无一落入此球。因此每个 $N$ 都有 $\min_i d(x,X_i)\ge r$，且 $R_N\ge r>0$。若仅在一点为零，其余点正且连续，则任意非空开球质量正，支撑全 $M$，所以由有限网的最终命中论证 $R_N\to0$ 几乎处处；但因最小值为零，(40.4) 又给 $N R_N^d/\log N\to+\infty$，排除了正密度那一速度。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 单位圆周长 $2\pi$，按圆周排序后的 $N$ 个间隔长度和为 $2\pi$（重复点可给零间隔），最大间隔至少为 $2\pi/N$。任一间隔中点到最近选点的测地距离恰为该间隔长度的一半，这是覆盖半径的最大可能位置。因此覆盖半径至少 $\pi/N$；等间隔的 $N$ 个点使每间隔长度恰 $2\pi/N$，达到下界。均匀随机样本由第三十九章给 $R_N\sim\pi\log N/N$ 几乎处处，所以随机覆盖半径除以最优覆盖半径的比值约为 $\log N$。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 质量坐标为 $\operatorname{Beta}(2,3)$，密度 $12u(1-u)^2$。生存概率为 $(1-u)^4+4u(1-u)^3=(1-u)^3(1+3u)$；代入 $u=0,1$，其差为一，亦给密度积分一。由矩式得均值 $2/5$、方差 $2\cdot3/(5^2\cdot6)=1/25$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** $d=2$ 时 $\kappa_2=\pi$，均匀单位体积密度一，故 $n\pi D_{n,k}^2\Rightarrow\operatorname{Gamma}(k,1)$。当 $k=3$，(41.9) 对 $p=2$ 给 $3/\pi$，对 $p=4$ 给 $\Gamma(5)/(\Gamma(3)\pi^2)=12/\pi^2$。这些结果只需局部欧氏首项，环面形状不改变常数。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** $0\le r\le L/2$ 时球弧长 $2r$，质量 $2r/L$，所以 $D_{n,k}=(L/2)U_{n,k}$。因此精确有
+$$
+\mathbb E D_{n,k}^p=(L/2)^p\frac{\Gamma(k+p)\Gamma(n+1)}{\Gamma(k)\Gamma(n+1+p)}.
+$$
+$k=1,p=2$ 时化简为 $L^2/[2(n+1)(n+2)]$。最大可能半径 $L/2$ 的端点具有概率零，不影响公式。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 在角度零处 $q_0(r)\sim r^3/(6\pi)$。取 $r=t n^{-1/3}$，则 $nq_0(r)\to t^3/(6\pi)$。Gamma 形状二的尾概率为 $e^{-u}(1+u)$，故 $n^{1/3}D_{n,2}$ 的极限生存概率是 $e^{-t^3/(6\pi)}(1+t^3/(6\pi))$（$t\ge0$）。用 (41.10) 取 $p=\gamma=3$，极限 $n\mathbb E D_{n,2}^3=6\pi\,\Gamma(3)/\Gamma(2)=12\pi$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** $\mathbb EU_{n,k_n}=k_n/(n+1)\to b$，方差 $k_n(n-k_n+1)/[(n+1)^2(n+2)]\le1/[4(n+2)]\to0$。由 Chebyshev 得依概率收敛到 $b$。固定 $k$ 时质量本身趋零且乘 $n$ 才有非退化极限；此处质量在零与一之间收敛到固定内点，乘 $n$ 会趋向无穷（依概率）。若 $q_x$ 在达到一之前连续严格递增，则对 $b$ 的逆函数连续，在 $b$ 处的连续映射定理给 $D_{n,k_n}\to q_x^{-1}(b)$ 依概率。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 各自空概率 $(3/4)^2=9/16$。不相交时联合空概率 $(1-1/4-1/4)^2=1/4$，协方差 $1/4-(9/16)^2=-17/256$。完全重合时联合空即同一事件，概率 $9/16$，协方差 $9/16-(9/16)^2=63/256$。虽边缘概率相同，协方差符号相反。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 第一项的底为 $1-a-b+c$，第二项可写为 $(1-a-b+ab)^n$。两底均非负且对正整数 $n$ 取 $n$ 次幂严格保序（包括零），故差的符号恰同 $c-ab$ 的符号，等号也等价。球不相交只是给 $c=0\le ab$ 的一个充分情形，并非这一符号判据的条件；相交时依交叠质量相对于独立基准 $ab$ 的大小判断。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 积分上界为 $2\int_0^\infty u^5e^{-u^2}du$。令 $t=u^2$，$u^5du=\frac12t^2dt$，得到 $\int_0^\infty t^2e^{-t}dt=\Gamma(3)=2$。全象限的相应上界为两倍，即四。幂次 $-1-2p/d=-3$，故 $\operatorname{Var}Z_n=O(n^{-3})$，再乘 $n^2$ 得 $\operatorname{Var}(nZ_n)=O(n^{-1})$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 对 $2^j\le n<2^{j+1}$ 单调性给 $2^{-p/d}(2^{j+1})^{p/d}Z_{2^{j+1}}\le n^{p/d}Z_n\le2^{p/d}(2^j)^{p/d}Z_{2^j}$。故下上极限界为 $2^{-p/d}L$ 和 $2^{p/d}L$，中间仍有正宽度，因为 $p>0,L>0$。例如人为构造单调序列在 $[2^j,2^{j+1})$ 取常值 $L2^{-jp/d}$，几何子列精确等于目标，但归一全序列在区间内周期上升后跳落。需要可数倍率趋一并让各自概率一事件同时成立，才可消除这项误差。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** 等间距误差由 (42.9) 为 $L/(4n)=3/n$，凸性证明最小。均匀随机期望 (42.10) 为 $6/(n+1)$，而 (42.8) 给 $nZ_n\to6$ 几乎必然。因此 $Z_n/(3/n)\to2$ 几乎必然。三个不等间隙的实际误差为 $(2^2+4^2+6^2)/(4\cdot12)=56/48=7/6$，确实大于 $n=3$ 时最优误差一。
+
+</div>

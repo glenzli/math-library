@@ -99,6 +99,126 @@
       "title": "第十七章　复射影超曲面为什么能把 Newton 数的公因子降下来"
     },
     {
+      "id": "bordism-over-a-circle-and-cut-and-cap",
+      "file": "18_bordism_over_a_circle_and_cut_and_cap.md",
+      "title": "第十八章　让流形映到圆周，切开一次会留下什么"
+    },
+    {
+      "id": "torus-valued-surface-bordism-and-minimum-genus",
+      "file": "19_torus_valued_surface_bordism_and_minimum_genus.md",
+      "title": "第十九章　曲面映入高维环面，最少需要几个把手"
+    },
+    {
+      "id": "bordism-over-spheres-and-normal-disk-surgery",
+      "file": "20_bordism_over_spheres_and_normal_disk_surgery.md",
+      "title": "第二十章　目标从圆周变成球面，切片还能够消掉吗"
+    },
+    {
+      "id": "bordism-over-graphs-and-oriented-surfaces",
+      "file": "21_bordism_over_graphs_and_oriented_surfaces.md",
+      "title": "第二十一章　映到多孔曲面时，哪几种切片一起才能把信息读全"
+    },
+    {
+      "id": "surface-cycles-and-bordism-over-two-complexes",
+      "file": "22_surface_cycles_and_bordism_over_two_complexes.md",
+      "title": "第二十二章　把二维循环粘成曲面，再问它能不能配边"
+    },
+    {
+      "id": "three-cell-relations-and-torsion-bordism",
+      "file": "23_three_cell_relations_and_torsion_bordism.md",
+      "title": "第二十三章　三维胞腔怎样把一张球面变成零，甚至留下挠元"
+    },
+    {
+      "id": "unoriented-loop-bordism-and-cutting-graphs",
+      "file": "24_unoriented_loop_bordism_and_cutting_graphs.md",
+      "title": "第二十四章　不记方向时，闭路的哪一部分还能配边"
+    },
+    {
+      "id": "unoriented-surface-bordism-and-mod-two-cycles",
+      "file": "25_unoriented_surface_bordism_and_mod_two_cycles.md",
+      "title": "第二十五章　曲面映入胞腔后，要同时记下哪两项奇偶"
+    },
+    {
+      "id": "unoriented-degree-three-and-skeletal-filtration",
+      "file": "26_unoriented_degree_three_and_skeletal_filtration.md",
+      "title": "第二十六章　三维源本身可以填，映到空间里为什么仍有两项数据"
+    },
+    {
+      "id": "unoriented-degree-four-and-characteristic-maps",
+      "file": "27_unoriented_degree_four_and_characteristic_maps.md",
+      "title": "第二十七章　四维流形到了低维骨架，哪几类特征数还能留下"
+    },
+    {
+      "id": "spin-surface-tangent-lifts-and-quadratic-refinements",
+      "file": "28_spin_surface_tangent_lifts_and_quadratic_refinements.md",
+      "title": "第二十八章　自旋曲面上的闭路，为什么要给交点多记一笔"
+    },
+    {
+      "id": "arf-invariant-spin-surgery-and-surface-bordism",
+      "file": "29_arf_invariant_spin_surgery_and_surface_bordism.md",
+      "title": "第二十九章　哪种自旋曲面没有三维填充"
+    },
+    {
+      "id": "spin-bordism-over-circle-and-bounding-lifts",
+      "file": "30_spin_bordism_over_circle_and_bounding_lifts.md",
+      "title": "第三十章　切下一条圆之后，自旋结构怎样决定能不能封起来"
+    },
+    {
+      "id": "spin-surface-bordism-over-torus-and-quadratic-slope",
+      "file": "31_spin_surface_bordism_over_torus_and_quadratic_slope.md",
+      "title": "第三十一章　自旋曲面映到环面，斜着切为什么会多出次数的一位"
+    },
+    {
+      "id": "spin-bordism-over-closed-oriented-surfaces",
+      "file": "32_spin_bordism_over_closed_oriented_surfaces.md",
+      "title": "第三十二章　目标换成任意亏格的曲面，哪些自旋数据仍然能把配边读全"
+    },
+    {
+      "id": "surface-target-maps-and-spin-quadratic-invariants",
+      "file": "33_surface_target_maps_and_spin_quadratic_invariants.md",
+      "title": "第三十三章　曲面目标再接一个映射，切片的二次修正怎样传播"
+    },
+    {
+      "id": "spin-twists-arf-differences-and-mod-two-target-classes",
+      "file": "34_spin_twists_arf_differences_and_mod_two_target_classes.md",
+      "title": "第三十四章　自旋结构改变一份模二闭路数据，如何准确读出 Arf 的改变量"
+    },
+    {
+      "id": "spin-surface-bordism-over-finite-two-complexes",
+      "file": "35_spin_surface_bordism_over_finite_two_complexes.md",
+      "title": "第三十五章　二维胞腔的一条附着路，怎样消掉图上的自旋配边位"
+    },
+    {
+      "id": "spin-bordism-over-higher-cell-targets",
+      "file": "36_spin_bordism_over_higher_cell_targets.md",
+      "title": "第三十六章　给目标再粘一个三维胞腔，自旋曲面的哪些读数会消失"
+    },
+    {
+      "id": "spin-bordism-of-finite-abelian-classifying-spaces",
+      "file": "37_spin_bordism_of_finite_abelian_classifying_spaces.md",
+      "title": "第三十七章　有限阿贝尔群的哪些关系，会在带群背景的自旋曲面上留下读数"
+    },
+    {
+      "id": "spin-bordism-split-cyclic-extensions-and-norm",
+      "file": "38_spin_bordism_split_cyclic_extensions_and_norm.md",
+      "title": "第三十八章　两个循环群不再交换时，二维自旋配边还剩下哪些整数读数"
+    },
+    {
+      "id": "dihedral-spin-bordism-tori-twists-and-quotients",
+      "file": "39_dihedral_spin_bordism_tori_twists_and_quotients.md",
+      "title": "第三十九章　二面体群的旋转与反射怎样共同产生一个二阶自旋配边坐标"
+    },
+    {
+      "id": "spin-four-manifold-even-intersection-and-circle-surgery",
+      "file": "40_spin_four_manifold_even_intersection_and_circle_surgery.md",
+      "title": "第四十章　四维自旋流形上的曲面自交为什么是偶数，基本群又怎样通过配边消去"
+    },
+    {
+      "id": "spin-dirac-quaternionic-index-and-hypersurface-signature",
+      "file": "41_spin_dirac_quaternionic_index_and_hypersurface_signature.md",
+      "title": "第四十一章　自旋四维流形的签名为什么必须按十六跳动，复超曲面怎样给出实例"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -99,6 +99,36 @@
       "title": "第十七章　弹簧链的 Airy 波前与最慢衰减"
     },
     {
+      "id": "chiral-spring-domain-walls-and-exact-midgap-modes",
+      "file": "18_chiral_spring_domain_walls_and_exact_midgap_modes.md",
+      "title": "第十八章　两种交替弹簧接起来，界面会留住什么振动"
+    },
+    {
+      "id": "finite-edge-splitting-and-bidiagonal-inverse-asymptotics",
+      "file": "19_finite_edge_splitting_and_bidiagonal_inverse_asymptotics.md",
+      "title": "第十九章　有限弹簧链的端模劈裂有多小"
+    },
+    {
+      "id": "alternating-half-chain-weyl-function-and-local-spectral-measure",
+      "file": "20_alternating_half_chain_weyl_function_and_local_spectral_measure.md",
+      "title": "第二十章　交替半链的端点 Green 函数与局部谱测度"
+    },
+    {
+      "id": "half-chain-boundary-shift-complete-bound-state-thresholds",
+      "file": "21_half_chain_boundary_shift_complete_bound_state_thresholds.md",
+      "title": "第二十一章　只改端点：半链局域谱的完整门槛"
+    },
+    {
+      "id": "jacobi-boundary-spectral-moments-and-reconstruction",
+      "file": "22_jacobi_boundary_spectral_moments_and_reconstruction.md",
+      "title": "第二十二章　只看半链端点的谱矩，能把多少内部系数恢复出来"
+    },
+    {
+      "id": "finite-chain-gauss-quadrature-and-local-resolvent-error",
+      "file": "23_finite_chain_gauss_quadrature_and_local_resolvent_error.md",
+      "title": "第二十三章　有限链为何能精确给出很多无限链的端点矩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

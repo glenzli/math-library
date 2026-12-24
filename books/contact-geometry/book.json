@@ -104,6 +104,126 @@
       "file": "18_explicit_legendrian_stabilization_and_transverse_numbers.md"
     },
     {
+      "id": "toric-contact-forms-and-reeb-periods",
+      "file": "19_toric_contact_forms_and_reeb_periods.md",
+      "title": "第十九章　接触形式在一串环面上旋转，哪条 Reeb 轨道先闭合"
+    },
+    {
+      "id": "explicit-periodic-reeb-family-splitting",
+      "file": "20_explicit_periodic_reeb_family_splitting.md",
+      "title": "第二十章　一整圈周期 Reeb 轨道，怎样只留下两个"
+    },
+    {
+      "id": "geodesic-reeb-linearization-and-normal-jacobi-fields",
+      "file": "21_geodesic_reeb_linearization_and_normal_jacobi_fields.md",
+      "title": "第二十一章　闭测地线旁的两种微扰，怎样变成一张返回矩阵"
+    },
+    {
+      "id": "curvature-signs-riccati-bounds-and-periodic-multipliers",
+      "file": "22_curvature_signs_riccati_bounds_and_periodic_multipliers.md",
+      "title": "第二十二章　负曲率怎样把一圈扰动分成收缩和伸长"
+    },
+    {
+      "id": "heisenberg-horizontal-curves-and-vertical-distance",
+      "file": "23_heisenberg_horizontal_curves_and_vertical_distance.md",
+      "title": "第二十三章　不能往上走，为什么绕一圈反而能升高"
+    },
+    {
+      "id": "heisenberg-geodesic-dido-and-cut-locus",
+      "file": "24_heisenberg_geodesic_dido_and_cut_locus.md",
+      "title": "第二十四章　指定平面终点和升高量，为什么最短路不会绕过一整圈"
+    },
+    {
+      "id": "heisenberg-exponential-jacobian-and-ball-volume",
+      "file": "25_heisenberg_exponential_jacobian_and_ball_volume.md",
+      "title": "第二十五章　一束水平圆弧怎样扫出一个四次方体积的球"
+    },
+    {
+      "id": "heisenberg-distance-eikonal-and-ball-profile",
+      "file": "26_heisenberg_distance_eikonal_and_ball_profile.md",
+      "title": "第二十六章　距离的水平梯度指向哪里，球为什么不是普通的凸球"
+    },
+    {
+      "id": "weighted-heisenberg-models-and-area-calibration",
+      "file": "27_weighted_heisenberg_models_and_area_calibration.md",
+      "title": "第二十七章　不同平面的弯曲权重，决定了谁最省力地抬升"
+    },
+    {
+      "id": "anisotropic-endpoint-synthesis-and-cut-cone",
+      "file": "28_anisotropic_endpoint_synthesis_and_cut_cone.md",
+      "title": "第二十八章　最快平面先转一圈，割点却不一定在竖轴"
+    },
+    {
+      "id": "weighted-exponential-jacobian-and-first-conjugacy",
+      "file": "29_weighted_exponential_jacobian_and_first_conjugacy.md",
+      "title": "第二十九章　端点映射何时丢掉方向，先看最快的转圈平面"
+    },
+    {
+      "id": "weighted-contact-ball-volume-and-hausdorff-dimension",
+      "file": "30_weighted_contact_ball_volume_and_hausdorff_dimension.md",
+      "title": "第三十章　球的体积不只遵循维数计数，还能积分出精确常数"
+    },
+    {
+      "id": "contact-forms-supporting-open-books",
+      "file": "31_contact_forms_supporting_open_books.md",
+      "title": "第三十一章　让每一页都量面积，再把接触形式接到书脊上"
+    },
+    {
+      "id": "binding-collar-return-times-and-boundary-twists",
+      "file": "32_binding_collar_return_times_and_boundary_twists.md",
+      "title": "第三十二章　回到同一页时，书脊附近已经转了几圈"
+    },
+    {
+      "id": "legendrian-generating-families-and-caustics",
+      "file": "33_legendrian_generating_families_and_caustics.md",
+      "title": "第三十三章　一个函数为何能生成多条 Legendrian 分支，而前沿还有尖点"
+    },
+    {
+      "id": "generating-family-difference-and-reeb-chords",
+      "file": "34_generating_family_difference_and_reeb_chords.md",
+      "title": "第三十四章　两份生成族相减，为什么临界值正是 Reeb 弦的长度"
+    },
+    {
+      "id": "radial-contact-tori-and-reeb-slopes",
+      "file": "35_radial_contact_tori_and_reeb_slopes.md",
+      "title": "第三十五章　一族接触环面缩到中心时，Reeb 场如何穿过坐标奇点"
+    },
+    {
+      "id": "full-lutz-turn-and-relative-gauss-degree",
+      "file": "36_full_lutz_turn_and_relative_gauss_degree.md",
+      "title": "第三十六章　绕满一整圈的接触形式，怎样造出过旋盘而不改平面场同伦类"
+    },
+    {
+      "id": "contact-hamiltonian-reeb-rescaling-and-invariant-density",
+      "file": "37_contact_hamiltonian_reeb_rescaling_and_invariant_density.md",
+      "title": "第三十七章　接触 Hamilton 流改变体积时，还能不能找到真正守恒的测度"
+    },
+    {
+      "id": "regular-zero-contact-hamiltonian-and-characteristic-graphs",
+      "file": "38_regular_zero_contact_hamiltonian_and_characteristic_graphs.md",
+      "title": "第三十八章　接触 Hamilton 函数恰好为零时，留下的是曲面的特征方向"
+    },
+    {
+      "id": "contact-hamilton-jacobi-and-legendrian-graph-flow",
+      "file": "39_contact_hamilton_jacobi_and_legendrian_graph_flow.md",
+      "title": "第三十九章　沿接触 Hamilton 流移动一张函数图像，什么时候会失去单值性"
+    },
+    {
+      "id": "damped-quadratic-hamilton-jacobi-and-discounted-hopf-lax",
+      "file": "40_damped_quadratic_hamilton_jacobi_and_discounted_hopf_lax.md",
+      "title": "第四十章　阻尼能否阻止 Hamilton–Jacobi 图折叠，折叠后如何继续取单值解"
+    },
+    {
+      "id": "brieskorn-links-weighted-contact-and-reeb-periods",
+      "file": "41_brieskorn_links_weighted_contact_and_reeb_periods.md",
+      "title": "第四十一章　一个复多项式的零集切开球面，为什么产生按各坐标权重旋转的 Reeb 流"
+    },
+    {
+      "id": "brieskorn-reeb-fixed-sets-and-morse-bott-return",
+      "file": "42_brieskorn_reeb_fixed_sets_and_morse_bott_return.md",
+      "title": "第四十二章　同一 Reeb 周期可以对应一片流形，怎样精确分辨正常返回与退化方向"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

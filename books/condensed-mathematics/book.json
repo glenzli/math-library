@@ -868,6 +868,18 @@
       "volume": "volume-4"
     },
     {
+      "id": "volume-4-09-derived-inverse-limits-of-countable-towers",
+      "file": "volume-4/09_derived_inverse_limits_of_countable_towers.md",
+      "title": "第九章：可数塔为什么不只剩一个逆极限",
+      "volume": "volume-4"
+    },
+    {
+      "id": "volume-4-10-p-adic-completion-and-limit-obstructions",
+      "file": "volume-4/10_p_adic_completion_and_limit_obstructions.md",
+      "title": "第十章：两条整数塔，哪条得到完备化",
+      "volume": "volume-4"
+    },
+    {
       "id": "volume-4-solutions",
       "file": "volume-4/SOLUTIONS.md",
       "title": "习题解答",
@@ -1621,6 +1633,14 @@
         "mainline-architecture": {
           "title": "How the Lectures Fit Together",
           "file": "locales/en/MAINLINE_ARCHITECTURE.md"
+        },
+        "volume-4-09-derived-inverse-limits-of-countable-towers": {
+          "title": "Chapter 9: Why countable towers have a second limit invariant",
+          "file": "locales/en/volume-4/09_derived_inverse_limits_of_countable_towers.md"
+        },
+        "volume-4-10-p-adic-completion-and-limit-obstructions": {
+          "title": "Chapter 10: Two towers of integers, only one completion",
+          "file": "locales/en/volume-4/10_p_adic_completion_and_limit_obstructions.md"
         }
       }
     }

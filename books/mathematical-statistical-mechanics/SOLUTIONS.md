@@ -1168,3 +1168,435 @@ $$
 树中不同边独立，协方差为零。两条边开通的指示函数都随边集增加不减；(21.2) 只要求协方差非负，树上的等号与三角形上的严格正值都符合该结论。
 
 </div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+若 $A$ 未取全圈，则它是森林，$k_G(A)=n-|A|$。若取全圈，则 $k_G(A)=1$。因此
+$$
+ Z_G(q,v)=(q+v)^n-v^n+qv^n=(q+v)^n+(q-1)v^n.
+$$
+对偶中，全闭权为 $q^2$，其余边状态都只有一个连通块，故
+$$
+ Z_{G^*}(q,q/v)=q^2+q[(1+q/v)^n-1].
+$$
+在原圈上 $|V|=|E|=n$，(22.3) 的比例因子是 $v^n/q$。乘回后恰得到直接算出的 $(q+v)^n+(q-1)v^n$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+给定所有其它边后，桥的两端一定未通，所以开边使连通块数减少一个，其条件开关赔率恒为 $v/q$，开边概率为 $v/(q+v)$。因为这一条件概率不依赖其余配置，平均后仍是原图的边缘概率。对偶的环无论开关都不改块数，开关赔率为 $v^*$，概率为 $v^*/(1+v^*)=q/(q+v)$，恰为原桥关闭的概率。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+自对偶赔率 $v=\sqrt4=2$。桥的开边概率为 $v/(q+v)=2/6=1/3$，环的开边概率为 $v/(1+v)=2/3$。其和等于一，正是边数二的一半。两概率不必各为二分之一，因为球面对偶的重标号把桥和环相交换，保律的是「取补集再重标号」的整个操作。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+原赔率为 $v=(3/5)/(2/5)=3/2$。对偶赔率 $v^*=2/(3/2)=4/3$，对应 $p^*=(4/3)/(1+4/3)=4/7$，不是 $2/5$。再对偶一次赔率回到 $2/(4/3)=3/2$；由赔率转回参数便恢复 $3/5$。取补边时除有开关，还要照顾配分权中的连通块因子。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+网格有三行三列交点，共 $9$ 个顶点。横竖各 $3$ 条线，每条分两边，因此总边数为 $12$。四个单位方面加一个外部面，共 $5$ 面；也符合 $9-12+5=2$。对偶每面化为一个顶点，故只有 $5$ 个顶点，与原图的 $9$ 个不相等。代入自对偶参数只说明赔率在对偶变换下不变，图本身并没有变成同一张。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+先把前两条折合为 $u=v_1v_2/(q+v_1+v_2)$。再与第三条串联，得到
+$$
+ \frac{uv_3}{q+u+v_3}
+ =\frac{v_1v_2v_3}{q^2+q(v_1+v_2+v_3)+v_1v_2+v_1v_3+v_2v_3}.
+$$
+分母在三个赔率中完全对称，所以从另一端先消去一节也给同一结果。传递时分子中的三个因子对应原内部终端连通需要三条边全开。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+一条两边路径连通的概率为 $p^2$，两条路径用不同边，故端点概率为 $1-(1-p^2)^2=2p^2-p^4$。不动点条件因式分解成
+$$
+ p^4-2p^2+p=p(p-1)(p^2+p-1)=0 .
+$$
+所以 $(0,1)$ 中唯一解为 $(\sqrt5-1)/2$。用赔率，$q=1$ 时 (23.2) 改写为 $v^3-2v-1=(v+1)(v^2-v-1)=0$，正根是 $(1+\sqrt5)/2$；换回 $p=v/(1+v)=1/v$，恰等于前一结果。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+第一层中一条串联路径的等效赔率为 $s=2^2/(4+2\cdot2)=1/2$，两路径并联给 $H(2)=1+1/4=5/4$，所以连通概率为 $(5/4)/(4+5/4)=5/21$。因 $H(2)<2$ 且固定点唯一，$v_*>2$；继续迭代将趋零，故终端概率也趋零。$v=2$ 确是 $q=4$ 时使对偶赔率相同的值，但这个分层网络的端点换元不等于对偶变换，也不是在自对偶无限格点上求临界点。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+写 $R(v)=H(v)/v$。证明中算得 $R'(v)>0$，且 $R(v_*)=1$。由 $H'=R+vR'$，
+$$
+ H'(v_*)=1+v_*R'(v_*)>1.
+$$
+取 $\delta=(H'(v_*)-1)/2>0$。导数连续，故存在 $0<\varepsilon<v_*$，使 $|v-v_*|<\varepsilon$ 时 $H'(v)>1+\delta$。对 $v$ 与 $v_*$ 用中值定理，得 $|H(v)-v_*|\ge(1+\delta)|v-v_*|$，只要 $v\ne v_*$ 就严格放大。这是局部的一步比较；以后若已离开该邻域，就用定理中全局的上下分流，而不套同一个局部常数。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+固定外部后，内部全闭、只开第一边、只开第二边的权因子分别是 $3,1,2$，和为 $C_0=6$。两边都开时，若外部原已相连，不另减外部块数，附加权为 $1\cdot2=2$，总因子为 $8$；若外部原本不通，需额外乘 $1/3$，总因子为 $6+2/3=20/3$。按等效规则，赔率是 $C_1/C_0=2/6=1/3$。外部已连时总因子为 $6(1+1/3)=8$，未连时为 $6(1+(1/3)/3)=20/3$，与直接枚举一致。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章习题](24_curie_weiss_spinodal_and_free_energy_barrier.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1。** $\beta^{-1}=3/4$，故 $m_s=\sqrt{1-3/4}=1/2$。于是
+$$
+h_{\rm sp}=\frac43\frac12-\operatorname{arctanh}(1/2)
+=\frac23-\frac12\log3.
+$$
+从积分式 $\operatorname{arctanh}(1/2)=\int_0^{1/2}(1-u^2)^{-1}du$ 看，被积函数在右端等于 $4/3$、其余位置严格小于 $4/3$，故该积分严格小于 $(1/2)(4/3)=2/3$，得到正号。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2。** 此时 $m_s=1/\sqrt2$，$h_{\rm sp}=\sqrt2-\operatorname{arctanh}(1/\sqrt2)$。零场的负峰和正峰等高；开弱正场后，负峰和中间谷仍不同，但负峰低于正峰。沿着 $h$ 增加，负峰在左外段向右移（$B_\beta'>0$），中间谷在内段向左移（$B_\beta'<0$）。在 $h=h_{\rm sp}$，两者到达同一磁化 $-1/\sqrt2$；此处 $\Phi'$ 虽为零，但两侧都正，不再是局部极大。更强正场没有负侧临界点。合并点在 $(h,m)$ 平面中的坐标是 $(\sqrt2-\operatorname{arctanh}(1/\sqrt2),-1/\sqrt2)$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3。** 两个峰各满足 $\partial_m\Phi=0$，所以沿临界点曲线，$D'(h)=\partial_h\Phi(m_+)-\partial_h\Phi(m_-)=m_+-m_->0$。零场的两峰因翻转对称而等高，且两个极大点分支可连续接到零场，所以 $D(0)=0$，弱正场下两峰差增大。相比之下 $\Delta'(h)=m_--m_0<0$。前者比较两个峰，后者比较负峰与局部谷；两种高度差并非一个量。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4。** 此时 $K=8/9$。写 $\delta=h_{\rm sp}-h$，从交点方程得到两临界点距离 $2\sqrt{\delta/K}+O(\delta)=(3/\sqrt2)\sqrt\delta+O(\delta)$。取 $u=\sqrt{\delta/K}$，二次近似给
+$$
+\int_{-u}^u(\delta-Kx^2)\,dx=2u\delta-\frac23 K u^3
+=\frac{4}{3\sqrt K}\delta^{3/2}=\sqrt2\,\delta^{3/2}.
+$$
+这一积分还包括被积函数的典型高度 $\delta$；仅看临界点的间距只能看见半次幂，并不能得到势垒的三半次幂。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5。** 对 $B_\beta(m_-(h))=h$ 求导，得 $dm_-/dh=1/B_\beta'(m_-)$。在 $x=m_-+m_s=-\sqrt{\delta/K}+O(\delta)$ 处，
+$$
+B_\beta'(m_-)=-2Kx+O(x^2)=2\sqrt{K\delta}+O(\delta).
+$$
+所以 $dm_-/dh\sim (2\sqrt{K\delta})^{-1}$。在正侧，$m_+$ 随 $h$ 趋向右外单调段上的唯一根 $\bar m>m_s$，它仍严格小于一且 $B_\beta'(\bar m)>0$；响应趋于有限正常数 $1/B_\beta'(\bar m)$，不会发散。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_magnetization_birth_death_and_metastable_passage_time.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1。** $m_0=-1,m_1=0$，故 $\lambda_0=2p(h-\beta/2)$、$\lambda_1=p(h+\beta/2)$。由两格点权重相除，$w_1/w_0=2e^{-\beta+2h}$。从 $1$ 到 $2$ 的式（25.2）只含 $k=1$，给
+$$
+\mathbb E_1\tau_2
+=\frac{w_0+w_1}{\lambda_1w_1}
+=\frac{1+\tfrac12 e^{\beta-2h}}{p(h+\beta/2)}.
+$$
+权重 $w_0$ 所对应的贡献来自从状态一退回状态零再向上走的可能性，不能只用第一次向上跳的单一速率。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2。** 此时 $p=1/2$，$\lambda_k=(4-k)/2$，权可取未乘 $2^{-4}$ 的二项数。两个需要的参数为 $\lambda_0=2,\lambda_1=3/2$，两个权重是 $w_0=1,w_1=4$。所以
+$$
+\mathbb E_0\tau_2=\frac{1}{2}+\frac{1+4}{(3/2)\cdot4}=\frac{4}{3}.
+$$
+若走到一只正自旋，仍可能以速率 $\nu_1=1/2$ 跳回零，第二项便是 $5/6$ 而不是只等待上行所设想的 $1/\lambda_1=2/3$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3。** 权重的熵界和 $\lambda_k$ 的多项式界仍适用。沿 $y\in[m_-,t]$，$\max_{x\le y}\Phi(x)=\Phi(m_-)$，而 $\Phi(y)$ 严格递减。所以最大的差是 $\Phi(m_-)-\Phi(t)$；下界可用靠近 $m_-$ 的 $j$ 和 $\ell_n-1$ 对应的 $k$ 直接逼近。由于 $t<m_0$ 且 $\Phi(t)>\Phi(m_0)$，这个指数严格小于完整过谷的指数 $\Delta(h)$。到达前坡上的一个目标比到达谷后目标容易，因为还没逼近最稀少的磁化格点。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4。** 每个速率都除以 $n$，所以详细平衡的每条边两边同时除以 $n$，平稳分布不变。式（25.2）的每项分母都多一个比例 $1/n$，所以平均首达时间乘以 $n$；也可理解为同样的跳转序列等得更久。对数除以 $n$ 后只多 $(\log n)/n\to0$，指数率不变。这不表示时钟选择无关紧要，只表示这两个时钟之间的差异属于指数以下的尺度。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5。** 零场两峰等高，峰间的谷在 $0$；之前的最大值分析仍给最大差 $\Phi_{\beta,0}(-m_\beta)-\Phi_{\beta,0}(0)$。可用逼近 $-m_\beta,0$ 的格点作下界，其他候选差不超过它，故这是同一热浴时钟的指数率。对有限系统，翻转全部自旋对应 $k\mapsto n-k$。因 $h=0$、$p(-z)=1-p(z)$，有 $\lambda_k=\nu_{n-k}$、$\nu_k=\lambda_{n-k}$，所以翻转后整条运行连同各次等待时间都具有镜像分布。将两端格点同时镜像，有限首达时间的分布与均值均不变。
+
+</div>
+
+## 第二十六章
+
+[返回本章习题](26_ising_even_subgraphs_and_integer_random_currents.md#习题)。
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 无非空偶边子图，所以共同分母为一。对源 $\{1,4\}$，唯一边子集是整条路径，权重 $(1/2)(1/3)(3/4)=1/8$。对源 $\{2,4\}$，选择第二与第三条边，权重 $1/4$。对四个奇点，最外面的两条边必须选中，再选中间边会把两个内部顶点的度变偶，故唯一子集为 $\{12,34\}$，权重为 $(1/2)(3/4)=3/8$。也可从它与任一同源子集的对称差必为空来验证唯一性。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 偶子图只有空图和整环，归一前配分函数的边因子之和为 $1+(1/2)^4=17/16$。相邻点的两弧长 $1,3$，分子为 $1/2+1/8=5/8$，给 $10/17$；对角点的弧都长 $2$，分子为 $2(1/2)^2=1/2$，给 $8/17$。不能只取较短信路，或以未归一的两弧和当成相关值。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 空源要求边重数偶，权重和为 $\sum_{j\ge0}K^{2j}/(2j)!=\cosh K$，其中零项权重一，因此 $\Pr(n=0)=1/\cosh K$。两侧皆源要求边重数奇，和为 $\sinh K$，次数一的权重 $K$ 给 $\Pr(n=1)=K/\sinh K$。若 $K=0$，正概率的重数只剩零，空源条件仍存在且取零的概率为一；奇源的事件质量为零，不能归一化它。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** $bc$ 的 $t$ 值为零，只需保留 $ab$ 与 $cd$，除空集没有偶子图。两点源 $\{a,d\}$ 将一个奇点留在每个正边分量里，无法由正权边集产生，故相关为零。四点源在每个分量恰为两个：唯一正权子集为 $\{ab,cd\}$，相关为 $\tanh K_{ab}\tanh K_{cd}>0$。有形式上连通的原图不足以产生两点正相关，关键是正权边。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 任取 $\partial F=\{x,y\}$，按每个分量的奇点数为偶，$x,y$ 同在一个分量，因此存在一条简单路径 $\gamma\subseteq F$。令 $J=F\setminus\gamma$，则 $\partial J=\varnothing$ 且 $t(F)=t(\gamma)t(J)$。固定路径时，这个变换把所有包含它的同源子集映到若干与其边不重合的偶子图。按所有路径求和会将每个 $F$ 至少算一次；再把内层放宽到所有偶子图，因为权重非负，所以
+$$
+ \sum_{\partial F=\{x,y\}}t(F)
+ \le\sum_{\gamma} t(\gamma)\sum_{\partial J=\varnothing}t(J).
+$$
+除分母即得。树上路径唯一，唯一偶子图为空，包含路径的源子集也唯一，因此没有过计或放宽，恰取等。
+
+</div>
+
+## 第二十七章
+
+[返回本章习题](27_random_current_switching_and_truncated_four_point.md#习题)。
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 初始应染 $ab$ 为红、$bc$ 为蓝，两色奇点分别为 $a,b$ 与 $b,c$。第二色源集为 $\{b,c\}$，选择标签边集 $Q$ 只含 $bc$ 的那个副本。切换后两条边都红，蓝色为空。红色在 $b$ 有度二、在 $a,c$ 有度一，所以源为 $\{a,c\}$；蓝色源为空。总流仍各有一条边，切换逆操作就是再翻一次同一条 $bc$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 四个总源点是 $a,b,c,d$。若蓝色源要求 $\{a,c\}$，它在分量 $ab$ 与 $cd$ 内各只要求一个奇点，违背分量内奇点数偶；因此不可能。若蓝色源为 $\{a,b\}$，把 $ab$ 染蓝、$cd$ 染红即可，红色源为 $\{c,d\}$，等于总源对称差蓝源。可见只是规定蓝源有两个点还不够，得检查这两个点在总流支撑中是否相连。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 空源约束下，每份流的重数只能为偶，取零概率 $1/\cosh K_{xy}$。总流断开恰当两份都取零，概率为 $1/\cosh^2 K_{xy}$。所以连接概率是 $1-\cosh^{-2}K_{xy}=\tanh^2 K_{xy}$。树上相关 $\langle\sigma_x\sigma_y\rangle=\tanh K_{xy}$，故正是其平方。这里两份流都没有奇源，仍可借重数为正且为偶的边连上，不能只画奇重数边。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 四源唯一奇边子集为 $\{ab,cd\}$，故 $\langle\sigma_U\rangle=t_1t_3$。第一对乘积为 $t_1t_3$，第二对为 $(t_1t_2)(t_2t_3)$，第三对为 $(t_1t_2t_3)t_2$。相减得
+$$
+\mathcal U_4=t_1t_3-t_1t_3-2t_1t_2^2t_3
+           =-2t_1t_3t_2^2 .
+$$
+在源为 $U$ 的流里，外两边重数为奇，因此已连接 $(a,b)$ 与 $(c,d)$；中边为偶。空源流的所有重数也为偶。两份流独立，故中边至少出现一次的概率为 $1-(1/\cosh K_{bc})^2=t_2^2$，这恰是四点全连概率。代 (27.6) 的归一化版本给出同一结果。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 树的路径公式给 $\langle\sigma_a\sigma_c\rangle=t_1t_2$，而 $\partial_{K_{bc}}\tanh K_{bc}=1-t_2^2$，所以直接导数为 $t_1(1-t_2^2)$。取 $A=\{a,c\},B=\{b,c\}$，共同顶点 $c$ 出现两次，在 $\sigma_A\sigma_B$ 中化为 $1$，故 $A\triangle B=\{a,b\}$。协方差为
+$$
+\langle\sigma_a\sigma_b\rangle
+   -\langle\sigma_a\sigma_c\rangle\langle\sigma_b\sigma_c\rangle
+ =t_1-(t_1t_2)t_2=t_1(1-t_2^2),
+$$
+一致且非负。这也检验式 (27.3) 不需要 $A,B$ 不相交。
+
+</div>
+
+## 第二十八章
+
+[返回本章习题](28_ising_nonnegative_fields_and_auxiliary_spin.md#习题)。
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 原模型 $Z_h=e^h+e^{-h}=2\cosh h$，磁化为 $(e^h-e^{-h})/(e^h+e^{-h})=\tanh h$。增广图两点一边，共四个构型，两同号、两异号，故 $Z^+=2e^h+2e^{-h}=2Z_h$。增广开边的权重为 $p$，闭边时多一个自由簇所以权重为 $2(1-p)$。令 $p=1-e^{-2h}$，开边概率
+$$
+ \frac{p}{p+2(1-p)}=\frac{1-e^{-2h}}{1+e^{-2h}}=\tanh h,
+$$
+正好是单自旋的磁化。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** 增广图是两条辅助边组成的小树，因为树上 $k(\omega)-1$ 等于闭边数，故权重按边拆成开时的 $p_i$ 和闭时的 $2(1-p_i)$；归一化也按边分开，因此打开事件独立，各自概率 $s_i=\tanh h_i$。两自旋要在增广图中连通，只能两条辅助边都开，所以两点相关为 $s_1s_2=m_1m_2$。这并不表示原图两自旋相互作用，反而与原图上二者独立一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 路径 $i-j-\star$ 上，$i$ 连鬼点必须两边都开，概率 $\tanh K\tanh h$；$j$ 连鬼点只要求辅助边开，概率 $\tanh h$；$i,j$ 相连只要求原边开，概率 $\tanh K$。删除辅助边相当于取 $h=0$，使前两种事件概率降零，原边仍是同耦合的树边，故最后一种概率不变。这个“不变”用到了路径结构，在有其他绕道的增广图不能逐字照搬。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** $\star,a,b$ 所在簇的符号固定 $+1$，而 $c,d$ 同在一个自由簇，记其共同符号为 $S$，等概率为 $\pm1$。所以 $\sigma_a\sigma_c\sigma_d=S^2=1$，条件期望是一；$\sigma_a\sigma_c=S$，条件期望为零。固定簇不存在正负平均，因此出现奇数次也不造成消去；偶数条件只约束自由簇。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 原图没有耦合，自旋独立，故两点相关为 $\tanh h_1\tanh h_2<0$。连接概率按定义不能为负。若照辅助边操作，负场对应的 $p=1-e^{-2h}$ 为负，不能当作开边概率，非负随机流权也不再由齐次公式给出。这里失败的是正权表达的前提，不是两自旋的期望或条件自旋本身无法计算。
+
+</div>
+
+## 第二十九章
+
+[返回本章习题](29_ghost_disconnection_current_covariances_and_susceptibility.md#习题)。
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** $i=j$ 时合并源集 $U=\varnothing$，双流均为空源。单辅助边在每份流里重数偶，取零的概率 $1/\cosh h$，两份独立，故总图断开概率 $1/\cosh^2 h$。式 (29.3) 前面的相关 $\langle\sigma_i^2\rangle_h=1$；所得恰为 $C_h(i,i)=1-\tanh^2h$，也等于 $d(\tanh h)/dh$。场为零时同一公式取值一。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 记 $t=\tanh K,s=\tanh h$。上章给 $m_i=ts$，故 $\partial_hm_i=t(1-s^2)$。按 (29.3)，源为 $\{i,j\}$ 的流在增广路径上要求原边 $ij$ 为奇、辅助边 $j\star$ 为偶；空源流两边都偶。于是 $i,j$ 总相连，而不连鬼点当且仅当辅助边在两流中都取零，概率 $(1/\cosh h)^2=1-s^2$。再乘上两点相关 $t$，与导数同值。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 去除 $\cosh K\cosh h_i\cosh h_j$ 的共同因子后，权重展开为 $(1+t\sigma_i\sigma_j)(1+s_i\sigma_i)(1+s_j\sigma_j)$。对两个自旋求和只保留每项偶次，得到共同分母 $D=1+t s_i s_j$。乘上相应自旋前因子再取偶次，给
+$$
+ m_i=\frac{s_i+t s_j}{D},\qquad m_j=\frac{s_j+t s_i}{D},\qquad
+ \langle\sigma_i\sigma_j\rangle_h=\frac{t+s_i s_j}{D}.
+$$
+相减时通分到 $D^2$，分子
+$$
+ (t+s_i s_j)D-(s_i+t s_j)(s_j+t s_i)
+   =t(1-s_i^2)(1-s_j^2),
+$$
+故截断关联为 $t(1-s_i^2)(1-s_j^2)/D^2\ge0$。令一侧场为零正好回到上一题。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** 每颗自旋均值 $\tanh h$、方差 $1-\tanh^2h$，又彼此独立，故 $\operatorname{Var}(M)=N(1-\tanh^2h)$，每点磁化率 $\chi_N=1-\tanh^2h$。若误把普通两点相关求和除以 $N$，对角每项是一，非对角每项是 $\tanh^2h$，会得到 $1+(N-1)\tanh^2h$，比真值多 $N\tanh^2h$。多出来的是总磁化均值平方除以 $N$，并非物理波动。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 此时 $H_i\ge2$，从 (29.5) 得 $m_i\ge\tanh2>0$，故
+$$
+ C_h(i,i)=1-m_i^2\le\operatorname{sech}^2 2\le4e^{-4}.
+$$
+对其他 $j$，由 Cauchy–Schwarz 与 $1-m_j^2\le1$，
+$$
+ 0\le C_h(i,j)\le\sqrt{1-m_i^2}\le\operatorname{sech}2\le2e^{-2}.
+$$
+两界都只依赖点 $i$ 的局部场盈余，与 $i,j$ 相隔多少条边无关。不能从这个一致幅度上界推出更远时必更小；空间衰减是另外需要推导的结论。
+
+</div>
+
+## 第三十章
+
+[返回第三十章习题](30_lee_yang_circle_theorem_by_disk_contractions.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** 同变量多项式是 $z^2+2tz+1$，解得 $z=-t\pm i\sqrt{1-t^2}$。当 $0<t<1$ 时有两个不同的共轭根，模均为一；无耦合 $t=1$ 时在 $-1$ 处为二重根。有限正耦合给 $t=e^{-2J}>0$，不会恰等于零；在 $J\to+\infty$ 的形式极限 $t\to0$，多项式变成 $1+z^2$，根趋于 $\pm i$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 分别翻转左端、中间、右端时，跨割权为 $s,st,t$。记 $\gamma=s+st+t$，由补集对称，两点翻转的总权同样为 $\gamma$。无翻转、全翻转权均为一，因此
+$$
+      F_3(z)=1+\gamma z+\gamma z^2+z^3
+           =(1+z)(1+(\gamma-1)z+z^2).
+$$
+$0<\gamma\le3$，故 $-1<\gamma-1\le2$。第二个因子的根满足 $z+z^{-1}=1-\gamma\in[-2,2]$，可写为一对单位圆点（端点允许重根）。第一个根 $-1$ 也在圆上。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** 左边因子写成 $A_1+B_1u$，其中 $A_1=1+sz_1,B_1=s+z_1$；右因子为 $A_2+B_2v$，其中 $A_2=1+tz_3,B_2=t+z_3$。关于 $u,v$ 的常数项是 $A_1A_2$，$uv$ 的系数是 $B_1B_2$。合并中点变量为 $z_2$ 后得到
+$$
+      (1+sz_1)(1+tz_3)+z_2(s+z_1)(t+z_3).
+$$
+只出现 $u$ 或只出现 $v$ 的项被去掉，它们表示中点在两条边的自旋副本一个翻转、一个不翻转，不对应任何真实的三点配置。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** 两根是 $-t-\sqrt{t^2-1}$ 与 $-t+\sqrt{t^2-1}$，都为负实数。前者绝对值 $t+\sqrt{t^2-1}>1$；两根乘积为一，故后者绝对值是其倒数，严格小于一。此处把铁磁条件改成 $t>1$，所以原来边模长比较的符号反了，不能沿用圆盘非零结论。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** 取 $z_1=1/2$，把边因子看作 $z_2$ 的一次式，其根为 $-(1+tz_1)/(t+z_1)=-5/4$，绝对值大于一。由 $|e^{-2h_v}|=e^{-2\operatorname{Re}h_v}$，第一场实部正，第二场实部负；例如 $h_1=(\log2)/2$、$h_2=-(\log(5/4))/2+i\pi/2$。第二场并不是实数。若两个 $h_v$ 都是实数，则两个 $z_v$ 都正，所有配置项均正，所以即使实场符号不同也不会为零。
+
+</div>
+
+## 第三十一章
+
+[返回第三十一章习题](31_zero_measures_and_field_analyticity.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解。** 无耦合时所有翻转集合权为一，$F_N(z)=(1+z)^N$，于是所有零点都在 $-1$ 且 $\rho_N=\delta_{-1}$。用 (31.2) 得 $m_N(h)=(1-z)/(1+z)=\tanh h$；用 (31.4)，$\chi_N(0)=4/|1-(-1)|^2=1$。后者与 $\tanh h$ 在零的导数完全一致。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解。** 两个根的积为一、和为 $-2t$，倒数和也为 $-2t$，故 $a_{2,1}=-t$。于是 $g_2(z)=tz+O(z^2)$，而 (31.2) 给 $m_2(h)=1-2tz+O(z^2)$。两个根实部都是 $-t$，所以 $|1-\zeta|^2=2+2t$；按 (31.4)，$\chi_2(0)=4/(2+2t)=2/(1+t)$。即使 $t=1$ 两根重合，按重数平均也给同一个结果。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解。** 对数尾绝对值被 $\sum_{k>K}r^k/k$ 控制，故最多 $r^{K+1}/((K+1)(1-r))$。磁化展开为 $1+2\sum_{k\ge1}a_{N,k}z^k$，同样截断的尾不超过 $2r^{K+1}/(1-r)$。两者都随 $K$ 指数降，但对数还多一个 $1/(K+1)$ 因子；越接近单位圆，单凭系数界给出的 $1/(1-r)$ 就越大。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解。** 因子 $1+z^m$ 的根为 $e^{i(2k+1)\pi/m}$，最近的角距离是 $\pi/m$；其余根在 $-1$，不更近。对实外场，用 $F_N$ 的两个因子并合进 $h$ 项，得到
+$$
+  p_N(h)=(1-m/N)\log(2\cosh h)+N^{-1}\log(2\cosh(mh)).
+$$
+第二项的绝对值不超过 $(m|h|+\log2)/N$，故极限为 $\log(2\cosh h)$。有限磁化是 $(1-m/N)\tanh h+(m/N)\tanh(mh)$，极限是 $\tanh h$，没有跳变。可是 $\chi_N(0)=1-m/N+m^2/N\to2$；极限磁化在零处的导数只有一。缺乏统一缺口时，即便一阶磁化很平顺，仍不能无条件交换极限和二阶求导。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解。** 写 $M_N(u)=\int(1+u/\zeta)/(1-u/\zeta)\,d\rho_N$。在实段 $z=e^{-2h}\le u\le1$ 上有 $|1-u|\le1-e^{-2h}<2h<\delta/2$，故 $|u-\zeta|\ge\delta-|1-u|>\delta/2$。对 $u$ 求导，$|M_N'(u)|\le\int 2/|u-\zeta|^2\,d\rho_N\le8/\delta^2$。由自旋翻转，$M_N(1)=m_N(0)=0$；沿这条实段积分导数得到 $|m_N(h)|\le(8/\delta^2)(1-z)\le16h/\delta^2$。
+
+</div>

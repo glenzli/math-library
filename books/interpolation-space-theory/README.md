@@ -25,6 +25,15 @@
 17. [不同端点指数怎样把奇异值分成头尾](17_holmstedt_real_interpolation_of_schatten_classes.md)
 18. [Schatten 乘法与外幂不等式](18_schatten_products_and_exterior_power_inequalities.md)
 19. [无限维迹对偶与两个端点](19_infinite_schatten_trace_duality_and_endpoints.md)
+20. [二进 J 小块、K 方法与精确有限表示](20_dyadic_j_method_and_k_equivalence.md)
+21. [实插值对偶、倒数价格与弱端障碍](21_real_interpolation_duality_and_endpoints.md)
+22. [共同源端或靶端时的紧性插值](22_compact_interpolation_with_one_common_endpoint.md)
+23. [有限秩逼近的紧性插值与对角尾误差](23_finite_rank_interpolation_and_diagonal_compactness.md)
+24. [有限秩预算怎样随插值改变](24_diagonal_approximation_numbers_and_interpolation_rank_budgets.md)
+25. [用多少个球盖住一个椭球](25_ellipsoid_entropy_numbers_and_sharp_decay_scales.md)
+
+26. [有限个球的覆盖预算，如何经过算子加法与复合](26_entropy_number_budget_calculus_and_finite_rank_covers.md)
+27. [不增加对数损失：从线性秩误差推到熵数幂律](27_carl_polynomial_entropy_bounds_from_approximation_numbers.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -37,3 +46,11 @@
 第十二章把复条带上的三线估计变成一个完备空间的构造，第十三章精确计算加权序列空间的复插值范数。
 
 第十八章从外幂的部分乘积推出 Schatten 乘法界；第十九章用一致有限压缩建立无限维迹对偶并区分紧、有界两个端点。
+
+第二十章从相邻 K 拆分构造等价的二进 J 表示，取得有限精确替代；第二十一章用单块的 Hahn–Banach 延拓反转价格，并区分有限累加指数与弱端对偶。
+
+第二十二章分别从共同靶空间的有限覆盖与共同源空间的乘积估计推出紧性；第二十三章用同一族有限秩近似将端点误差插值，并精确计算对角例的尾误差。
+
+第二十六章用一般 Banach 空间有限球覆盖推导熵数加乘预算、紧性及有限秩指数界。
+
+第二十七章分配逐级秩近似差块的覆盖精度，证明 Carl 型无对数损失的有限尺度逼近数控制并给出锐幂律模型。

@@ -94,6 +94,46 @@
       "title": "第十六章　只读计数分布，能否分开恒定振幅和随机模态"
     },
     {
+      "id": "mixed-poisson-moment-tests-and-count-law-characterization",
+      "file": "17_mixed_poisson_moment_tests_and_count_law_characterization.md",
+      "title": "第十七章　哪一些光计数分布，根本不可能来自随机泊松曝光"
+    },
+    {
+      "id": "thinning-dark-counts-and-factorial-witnesses",
+      "file": "18_thinning_dark_counts_and_factorial_witnesses.md",
+      "title": "第十八章　纯损失与暗计数，怎样改变混合泊松的判断"
+    },
+    {
+      "id": "correlated-closure-phase-noise-and-profiled-likelihood",
+      "file": "19_correlated_closure_phase_noise_and_profiled_likelihood.md",
+      "title": "第十九章　两条闭合相位共用一条基线，误差就不独立"
+    },
+    {
+      "id": "closure-amplitudes-unsigned-incidence-and-gauge",
+      "file": "20_closure_amplitudes_unsigned_incidence_and_gauge.md",
+      "title": "第二十章　闭合振幅为什么通常要四条边，而不是一只三角形"
+    },
+    {
+      "id": "triangle-coherence-disk-and-closure-phase-feasibility",
+      "file": "21_triangle_coherence_disk_and_closure_phase_feasibility.md",
+      "title": "第二十一章　已经测出两条相干边，第三条能落在复平面的哪里"
+    },
+    {
+      "id": "tree-coherence-completion-and-sparse-inverse",
+      "file": "22_tree_coherence_completion_and_sparse_inverse.md",
+      "title": "第二十二章　只知道树上的相干边，怎样补全所有取光点之间的相关"
+    },
+    {
+      "id": "clique-separator-coherence-completion-and-sparse-precision",
+      "file": "23_clique_separator_coherence_completion_and_sparse_precision.md",
+      "title": "第二十三章　相交相干团块的拼接、行列式和逆矩阵"
+    },
+    {
+      "id": "four-cycle-coherence-disk-intersection-and-closure-phase",
+      "file": "24_four_cycle_coherence_disk_intersection_and_closure_phase.md",
+      "title": "第二十四章　四点闭环的相干圆盘交集与闭合相位"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -124,6 +124,26 @@
       "title": "第二十二章　时均策略逼近零和均衡，眼前状态却仍可能转圈"
     },
     {
+      "id": "rationalizability-and-strict-mixed-dominance",
+      "file": "23_rationalizability_and_strict_mixed_dominance.md",
+      "title": "第二十三章　可合理化：严格混合支配与删除顺序"
+    },
+    {
+      "id": "trembling-hand-perfection-and-admissibility",
+      "file": "24_trembling_hand_perfection_and_admissibility.md",
+      "title": "第二十四章　颤抖手完美性：微小失误怎样筛掉边界均衡"
+    },
+    {
+      "id": "perfect-recall-and-kuhn-behavioral-equivalence",
+      "file": "25_perfect_recall_and_kuhn_behavioral_equivalence.md",
+      "title": "第二十五章　开局抽整张计划，能换成临场分别抽签吗"
+    },
+    {
+      "id": "zero-sum-sequence-form-and-dual-certificates",
+      "file": "26_zero_sum_sequence_form_and_dual_certificates.md",
+      "title": "第二十六章　不必把纯策略一张张列出，怎样精确解双人零和树"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

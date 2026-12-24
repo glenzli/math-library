@@ -1,0 +1,85 @@
+# 第三十八章　杯平方怎样把整数提升标签合并
+
+有些两阶段模型的提升障碍只是一个杯平方。只检验这个平方有没有消失，能判断能否提升；却不能回答不同提升最终等不等价。本章把上一章的回路传递放到 $X\times S^1$ 上，直接计算杯平方沿圆的一次分量。结果中的因子二会把看似不同的整数标签合并成有限多个同伦类。
+
+## 38.1　底图回路等于圆方向上的一次分量
+
+先取整系数，令 $K=K(\mathbb Z,2)$，$U\in Z^2(K;\mathbb Z)$ 是代表恒等映射的普遍余循环。取 $k=U\smile U$、$T=T_k$。固定底图 $f:X\to K$，令 $a=[f^*U]$。由 (37.1)，提升存在当且仅当
+$$
+ a\smile a=0\qquad\text{于 }H^4(X;\mathbb Z).
+\tag{38.1}
+$$
+
+令 $C=\Delta^1/\partial\Delta^1$ 是有一个顶点和一条非退化边的单纯圆，$e$ 是其一维链基，$\sigma\in H^1(C;\mathbb Z)$ 用 $\sigma(e)=1$ 归一。一个首尾都为 $f$ 的 $F:X\times\Delta^1\to K$，在首尾认同后给 $\overline F:X\times C\to K$；这是逐单纯形作商，因其两个端点限制严格相同。设 $z=[\overline F^*U]$。由于 $N_*(C)$ 只有一个零次和一个一次生成元且微分为零，Eilenberg–Zilber 给直接分解
+$$
+ H^r(X\times C;\mathbb Z)=
+ \bigl(H^r(X;\mathbb Z)\times1\bigr)\ \oplus\
+ \bigl(H^{r-1}(X;\mathbb Z)\times\sigma\bigr).
+$$
+这里 $\alpha\times\beta=\mathrm{pr}_X^*\alpha\smile\mathrm{pr}_C^*\beta$。在链层，外积用 Alexander–Whitney 的对应双次数分量来求值，故在洗牌 $\mathrm{sh}(c\otimes e)$ 上读取第二分量。这个分解不要求 $X$ 的上同调无挠。
+
+因此 $z=a\times1+\xi\times\sigma$，其中 $\xi\in H^1(X;\mathbb Z)$。反过来，对任何 $\xi$ 取这一类的余循环代表；其限制于 $X\times *$ 与 $f^*U$ 之差是一个余边界，将余边界的原像上链沿投影拉回后调整代表，即可使限制在链层正好等于 $f^*U$。第三十五章的余循环表示就给一张严格限制为 $f$ 的 $\overline F$，故每个 $\xi$ 都由真实的回路产生。
+
+## 38.2　计算一次平方，得到两倍杯积
+
+**定理 38.1（杯平方模型的提升标签）。** 若 (38.1) 成立，底类 $a$ 上的提升同伦类是下列群的挠子：
+$$
+ H^3(X;\mathbb Z)\Big/\{2a\smile\xi:\xi\in H^1(X;\mathbb Z)\}.
+\tag{38.2}
+$$
+
+**证明。** 回路的 $k$ 拉回来自 $\overline F^* k$，其类是 $z^2$。外积乘法带符号：
+$$
+ (\alpha\times\beta)\smile(\gamma\times\eta)
+ =(-1)^{|\beta||\gamma|}
+   (\alpha\smile\gamma)\times(\beta\smile\eta).
+$$
+在此处两条交叉项都是 $(a\smile\xi)\times\sigma$，因为 $a$ 是偶数次；而 $(\xi\times\sigma)^2=0$，因为 $\sigma^2=0$。故
+$$
+ z^2=(a\smile a)\times1+2(a\smile\xi)\times\sigma .
+$$
+参照第三十五章，棱柱 $P(c)$ 在认同首尾后成为 $(-1)^{|c|}\mathrm{sh}(c\otimes e)$。所以传递类在次数三正是圆方向分量带一个负号，即 $-2a\smile\xi$。如果换棱柱取向，整体符号也会换；子群不变。因为每个 $\xi$ 均可实现，(37.4) 的商就是 (38.2)。$\square$
+
+二来自杯平方的两条交叉项，而非二次上同调群被加倍。先固定一个提升，商群才给各个类的标签；若换选起点，标签整体平移，没有与之无关的固定零类。
+
+## 38.3　三组空间对照
+
+**例 38.2（圆与二球面的积）。** 在 $S^2\times S^1$ 上，取 $\alpha$ 为球面类、$s$ 为圆类的拉回。任意底类 $a=p\alpha$ 都有平方零，且 $H^3$ 由 $\alpha\smile s$ 生成。回路位移是 $2p\mathbb Z$，所以 $p$ 非零时有 $2|p|$ 个提升类，标签取 $\mathbb Z/(2p)\mathbb Z$；$p=0$ 时没有位移，仍是整数挠子。只考查固定底图的挠子，会对 $p\ne0$ 错报无限多个类。
+
+**例 38.3（两个二球面的积）。** 在 $S^2\times S^2$ 以 $\alpha,\beta$ 表示两因子的类，$a=p\alpha+q\beta$ 的平方为 $2pq\,\alpha\smile\beta$。因此 $pq\ne0$ 时连提升都没有；当 $pq=0$ 时有提升且同伦类唯一，因为 $H^3=0$。所以「存在障碍」与「回路识别」确实是两步：这个例子只有第一步会造成差异。
+
+这些是给定显式两阶段总空间 $T$ 的映射类。即使它与某个熟悉空间的低次同伦群吻合，也不能仅凭这两个群把所有高维映射类互换。
+
+## 习题
+
+[查看本章题解](SOLUTIONS.md#第三十八章)
+
+<div data-mb-exercise="ch38-ex01">
+
+**练习 38.1。** 对 $X=S^2\vee S^3$，按底类区分 $[X,T]$ 的纤维，并说明其中的整数标签是否可以被非恒定底回路识别。
+
+</div>
+
+<div data-mb-exercise="ch38-ex02">
+
+**练习 38.2。** 对 $S^2\times S^1$，分别取 $p=0,3,-3$。在选定初始提升后，举出一对固定底图时不等价、但在 $p=3$ 纤维中等价的整数标签，并比较 $p=-3$。
+
+</div>
+
+<div data-mb-exercise="ch38-ex03">
+
+**练习 38.3。** 对三维环面，记 $e_1,e_2,e_3$ 为整数一次生成元，取 $a=pe_1e_2+qe_1e_3+re_2e_3$。按 $(p,q,r)$ 给出提升纤维的群标签。
+
+</div>
+
+<div data-mb-exercise="ch38-ex04">
+
+**练习 38.4。** 对复射影平面 $\mathbb{CP}^2$，判定哪些底类可以提升，并计算每个非空纤维的类数。
+
+</div>
+
+<div data-mb-exercise="ch38-ex05">
+
+**练习 38.5。** 改用 $A=B=\mathbb F_2$ 的相同两阶段构造与杯平方类。证明所有回路的传递均为零，并求 $S^2\times S^2$ 上各底类的提升情况。
+
+</div>

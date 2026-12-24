@@ -969,3 +969,292 @@ $$
 在练习 19.1 中下界为 $2^{-(n+1)}$。这不妨碍误差随 $n$ 变小，却说明不能从有限秩样本矩阵精确恢复无限秩的真矩阵。
 
 </div>
+
+## 第二十章
+
+[返回本章](20_gaussian_ellipsoid_uniform_stretch.md)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+$X$ 的条目协方差是 $\langle a,b\rangle\langle w,z\rangle+\|a\|\|b\|=(-2)(-1/2)+2=3$，$Y$ 的是 $\|a\|\|b\|\langle w,z\rangle+\langle a,b\rangle=-1-2=-3$。同一坐标的两种方差相等，第一坐标为 $8$、第二坐标为 $2$，故增量方差分别为 $10-6=4$ 与 $10+6=16$，$Y$ 的比 $X$ 大 $12$。若同一行则 $a=b$，因子 $\|a\|^2-\langle a,a\rangle$ 为零，所有成对的列协方差都相同；这不同于同一行里不同列彼此独立。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+$Au=M\langle e,u\rangle e$，$R=\|Ge\|$ 与 $\|g\|$ 同分布。因 $d\ge2$，$|\langle e,u\rangle|$ 能在 $[0,1]$ 取任意值，故
+$$
+ D_+=M(R-\theta_n)_+,\qquad
+ D_-=M(\theta_n-R)_+,\qquad
+ \max(D_+,D_-)=M|R-\theta_n|.
+$$
+两个单侧期望恰等于 $M E|R-\theta_n|/2\le M/2$。这只随一个长度 $R$ 波动，环境维度不会进入。这里 $r=1$，所有横向方向的真实方差和经验方差均为零。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+有 $M=3$、$\operatorname{tr}\Sigma=14$。取 $t=\sqrt{2\log100}$ 使 $2e^{-t^2/2}=0.02$。于是统一伸缩误差不超过 $\sqrt{14}+3(\sqrt{2\log100}+3/2)$。记
+$$
+ \delta=\frac{\sqrt{14}+3(\sqrt{2\log100}+3/2)}{\sqrt n}.
+$$
+在同一事件上协方差误差至多 $6\delta+\delta^2$。即使添加任意多个零方差坐标，同一个界也适用，不必先把每维算进一个统一的维数因子。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+$A$ 可逆而 $G$ 有非零核。取其中非零向量 $v$，令 $u=A^{-1}v/\|A^{-1}v\|$，则 $GAu=0$、$Au\ne0$。所以 $\sup_{\|u\|=1}|\|GAu\|/(\sqrt n\|Au\|)-1|\ge1$。另一方面 $r=1+(d-1)\eta^2$，固定 $d$ 只要减小 $\eta$ 就可任意逼近一，秩仍是 $d$。有效秩上的绝对误差界不能直接变成成比例的误差界。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+若原始共同值为 $c$，扰动后二行的值为 $c$ 和 $c+M\gamma$。上极值是 $c+M\gamma_+$，下极值是 $c-M(-\gamma)_+$。两种正部的期望均为 $\int_0^\infty z e^{-z^2/2}\,dz/\sqrt{2\pi}=1/\sqrt{2\pi}$，对期望分别贡献 $+M/\sqrt{2\pi}$ 和 $-M/\sqrt{2\pi}$。单条行扰动都有均值零，但它们不相等，取极值后就不能直接去掉；Jensen 给的两个方向正好都正确。
+
+</div>
+
+## 第二十一章
+
+[返回本章](21_sharp_gaussian_covariance_effective_rank.md)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+$L=1$，$r=\sum_j j^{-2}=\pi^2/6$，所以（21.3）给 $\Theta(n^{-1/2})$。经验二阶矩秩不超过 $n$；在前 $n+1$ 个特征向量张成的空间有单位向量 $u$ 与所有样本正交。于是 $\widehat\Sigma u=0$，且 $\langle u,\Sigma u\rangle\ge(n+1)^{-2}$，得确定下界。这个下界只关心有没有某个第 $n+1$ 档的方向被漏掉，不包含最大方向与许多随机方向的交叉波动，数值远小于真实期望阶。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+取 $X=(2Z,U,V)$，其中三变量独立标准正态。垂直分量为 $2Z(U,V)$，由独立性其长度期望是 $2E|Z|\,E\sqrt{U^2+V^2}$。标准正态的绝对值均值是 $\sqrt{2/\pi}$；后一个半径的密度为 $s e^{-s^2/2}$（$s\ge0$），均值由分部积分为 $\sqrt{\pi/2}$。乘积给 $2$，故期望算子范数误差至少为 $2$（不是声称每个样本都至少有这一误差）。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+正交变换后留下两个中心高斯坐标，平方和的分布为 $\lambda Q$，$Q\sim\chi^2_2$。因此 $S=\lambda Q/2$ 同分布，其均值为 $\lambda$，方差为 $\lambda^2\cdot4/4=\lambda^2$。分母取三得 $\lambda Q/3$，均值 $2\lambda/3$，方差 $4\lambda^2/9$。两者都是同一个残差平方和的函数；残差与变换中的第一坐标独立，故两者都独立于样本均值。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+此时 $L=1$、$r=d_n$。第一种 $x\asymp n^{-1/2}$，期望误差阶是 $n^{-1/4}$，算子范数误差依概率趋零，故所有经验特征值同时依概率靠近一，特别是最小的。第二种 $x=2$，期望误差为常数量级；$d_n>n$ 时经验二阶矩必有零特征值，所以误差至少一，不能一致。这个秩结论只给一侧的误差下界；若取 $d_n\gg n$，仍然只是最小特征值为零，而最大特征值已会让误差达到 $d_n/n$ 的量级。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+令 $t=\sqrt{2\log(2/\alpha)}$、$C=\sqrt r+t+3/2$。（21.2）要求 $2v+v^2\le\varepsilon$，其中 $v=C/\sqrt n$；解二次式可取
+$$
+ n\ge\left\lceil\frac{C^2}{(\sqrt{1+\varepsilon}-1)^2}\right\rceil .
+$$
+在所给误差范围里，$v\le\varepsilon/3$ 已经充分，故粗略可取 $n$ 为 $9C^2/\varepsilon^2$ 向上取整，量级为 $(r+\log(1/\alpha))/\varepsilon^2$。当要求的失败概率固定且小于定理中的 $c_0$ 时，由定理的概率下界看到 $r/\varepsilon^2$ 是控制典型量级的正确阶；这里没有从该下界宣称对所有 $\alpha$ 都得到精确最优样本数。未知均值时用 $n-1$ 的无偏估计，将样本数再加一即可。
+
+</div>
+
+
+## 第二十二章
+
+[返回本章](22_gaussian_johnson_lindenstrauss_and_subspaces.md)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+对 $Y=\chi_m^2$，上尾指数是 $-m[\varepsilon-\log(1+\varepsilon)]/2$，由最小化 $-m(1+\varepsilon)t-(m/2)\log(1-2t)$ 得到。下尾对 $t<0$ 同样给 $-m[-\varepsilon-\log(1-\varepsilon)]/2$。两个正的方括号至少分别为 $\varepsilon^2/4$ 与 $\varepsilon^2/2$，故总界 $2e^{-m\varepsilon^2/8}$。每行方差为 $\|x\|^2/m$，加 $m$ 项后平方范数期望才等于原平方范数。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+若 $e_1,e_2$ 都映成 $u$ 且 $\|u\|=1$，则 $(e_1-e_2)/\sqrt2$ 的像为零，$(e_1+e_2)/\sqrt2$ 的像为 $\sqrt2\,u$，原本两者都是单位向量。遗漏的是两个像之间的非零内积，正是组合长度不能由单根轴长判断的原因。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+对每个空间用失败预算 $\delta/L$，再求并界。足够取 $m\ge32\varepsilon^{-2}[d\log9+\log(2L/\delta)]$。只要 $\varepsilon<1$，下侧范数保证要求限制在线性空间上单射。若空间维数恰为 $d$，而目的空间维数 $m<d$，秩至多 $m$，必有非零核。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+看见 $S$ 后从 $\ker S$ 取一个非零 $v$ 并选 $E=\operatorname{span}\{v\}$，就有 $\|Sv\|^2=0$。每个固定方向的尾界不变；这个方向却是从已发现会失败的核中依结果选出的，不是定理里事前给定的对象。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+每个 $k$ 坐标支撑对应一个 $k$ 维空间，较小支撑都包含在其中。取 $L=\binom nk$ 代入 22.3 的式即可，且 $\log\binom nk\le k\log(en/k)$。若保持两点距离，就改为对差向量保范数，支撑大小至多 $\min(2k,n)$，所以把 $k$ 换成这个量再使用相同并界。只保住各个稀疏向量本身的长度不自动保住其差的长度。
+
+</div>
+
+## 第二十三章
+
+[返回本章](23_gaussian_sketch_least_squares_and_exact_risk.md)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+目标夹逼给 $11/9$，而正规方程结果给 $1+(1/9)^2=82/81$。后者用 $U^\top r=0$ 将右端的混合内积变成 $(S^\top S-I)$ 的误差，再用 $Uv\perp r$ 让拟合向量误差按平方加到残差。这两处正交性都未被只比较两个目标值的推导使用。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+原解满足 $Ax_*=b$，因此压缩目标也可取零。任何压缩解都满足 $SA(\widehat x-x_*)=0$；单射性先推出 $A(\widehat x-x_*)=0$，再由列满秩得到 $\widehat x=x_*$。没有非零残差要和拟合方向一起控制，因而整个列空间已足够。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+压缩后记列规范成 $M=Su$。直接有 $v=M^\top(Sr)/\|M\|^2$；条件于 $M$，它的方差为 $\|r\|^2/(m\|M\|^2)$。而 $m\|M\|^2\sim\chi_m^2$，倒数均值在 $m>2$ 时是 $1/(m-2)$，故平均超额平方是 $\|r\|^2/(m-2)$。$m=2$ 时卡方密度在零处非零，对倒数积分对数发散（若 $r\ne0$）。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+需要 $d/(m-d-1)\le 1/20$，即 $m\ge21d+1$。这是对 $S$ 的平均控制；例如由 Markov 可以换成某一置信水平的较弱概率上界，不能声称每次压缩都只增加 $5\%$。控制所有方向的高概率界来自另一个论证。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+使用 $\|Ae\|\ge\sigma_{\min}(A)\|e\|$，故系数误差不超过预测误差上界除以 $\sigma_{\min}(A)$。取 $A=\operatorname{diag}(1,\tau)$，$\tau\downarrow0$，误差 $e=(0,1)$ 的系数范数为一而预测范数为 $\tau$，恰达到放大因子 $1/\tau$。压缩保证原表的拟合准确，不会把原表自身的弱方向变得可辨。
+
+</div>
+
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$B\sim\operatorname{Beta}(2,3)$。由（24.2），$\operatorname{Var}(Z_x)=2(10-4)/(4(10+2))=1/4$。独立高斯压缩方差为 $2/4=1/2$，二者之比为 $(10-4)/(10+2)=1/2$，即正交压缩的方差只有独立压缩的一半。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+$B\sim\operatorname{Beta}(1,1)$，所以在 $[0,1]$ 上均匀，并且 $Z_x=2B$。事件 $Z_x\le1/2$ 等价于 $B\le1/4$，概率 $1/4$；事件 $Z_x\ge3/2$ 等价于 $B\ge3/4$，概率也为 $1/4$。两个端点无原子。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+单方向方差是 $2(6-3)/(3(6+2))=1/4$。对正交方向，$t=0$，因此（24.3）给协方差为 $(1/4)(-1/5)=-1/20$。两方差相同且严格正，所以相关系数即 $-1/5$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+$t^2=1/d$ 使（24.3）的协方差恰为零。独立高斯压缩的协方差却是 $2/(kd)>0$。零协方差不能推出独立：例如 $d=2,k=1$，两个方向夹角 $\pi/4$，均匀投影轴角度为 $\theta$ 时，两读数分别为 $Z_x=1+\cos(2\theta)$ 与 $Z_y=1+\sin(2\theta)$。它们均具有正的方差，且中心化后的平方和恒为一。两个绝对中心偏差超过 $0.8$ 的事件各有正概率，却不能同时发生，故不独立。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+令 $v=2(d-k)/(k(d+2))$ 为单项方差。不同正交方向的协方差均等于 $-v/(d-1)$。所以总和的方差为
+$$
+ sv-\frac{s(s-1)v}{d-1}=sv\frac{d-s}{d-1}.
+$$
+$s=d$ 时为零，与全部正交方向的读数总和恰为 $d$ 一致。若 $s=1$，得到原单方向方差。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+$p=1/2$，故 $D(p\|3/4)=\frac12\log(2/3)+\frac12\log2=\frac12\log(4/3)$。上尾（25.1）为 $\exp(-25\log(4/3))=(3/4)^{25}$。另一方面，$q/p=3/2$，故可由普通（25.2）按 $\eta=1/2$ 给上界 $2e^{-50(1/2)^2/8}=2e^{-25/16}$。前者约为 $0.000753$，后者约为 $0.419$；使用完整维数比例和单侧阈值得到的界在本例更紧。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+$k\eta/r=90/(20\cdot10)=9/20<1$，符合互补偏差范围。新的指数绝对值是 $k^2\eta^2/(8r)=8100/(400\cdot80)=81/320$，普通指数绝对值是 $k\eta^2/8=90/(400\cdot8)=9/320$，前者是后者九倍。不过这组参数下，两式中的 $2$ 乘指数都仍大于一，作为概率上界还应截到一；指数改进不代表这个具体偏差已经由这些粗界得到非平凡保证。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+单个子空间的失败概率至多 $2\cdot9^s e^{-k\eta^2/32}$；对 $L$ 个预先指定子空间用并集界，足够取
+$$
+ k\ge32\eta^{-2}\bigl(s\log9+\log(2L/\alpha)\bigr),
+$$
+并且 $k<d$ 且为整数（若此条件过强，也可用 $k=d$ 直接正交保距）。若最大子空间有维数 $s_0$ 且 $k<s_0$，任何线性映射到 $k$ 维都在该子空间有非零核；该方向的平方长度被映成零，不可能满足误差小于一的保证。因此维数下界至少为 $s_0$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+$Y$ 是一个两个坐标独立标准正态的列向量，且几乎处处不为零。$YY^\top$ 在其方向上的特征值为 $\|Y\|^2$，在正交方向上的特征值为零。因此极限 $I_2-YY^\top$ 的两个特征值为 $1-\|Y\|^2$ 与 $1$。前者分布为 $1-\chi_2^2$，后者恒为一；即使二维子空间的维数保持不变，这也不是逐元素独立高斯噪声。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+极限是 $W=3-\chi_3^2$，均值零、方差六。对任意标准正态 $N$，$(N^2-1)$ 均值零、方差二，三阶中心矩 $\mathbb E(N^2-1)^3=15-9+3-1=8$。三个这样的独立项求和，第三矩只有单项的三阶贡献，等于二十四；取负号后 $\mathbb EW^3=-24$。任何中心正态的第三矩都为零（而且其支撑不受有限上界限制），故该极限不可能是中心正态。
+
+</div>
+
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$\Sigma_2=\operatorname{diag}(2,1)$，尾部平方能量五；$\Omega_1=1,\Omega_2=(1,0)^\top$，第二项平方为四，故上界九。$Y=(3,2,0)^\top$，归一化后投影矩阵 $P=YY^\top/13$。残差平方为 $\operatorname{tr}(A^\top A)-\operatorname{tr}(A^\top PA)=14-(3^4+2^4)/13=14-97/13=85/13$，约 $6.54$，确实小于九。定理 26.1 的确定性部分不要求高斯输入的列数满足期望界的条件。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$r=4,s=3$，引理 26.2 给 $4/(3-1)=2$。改为 $4\times5$ 时 $s=1$，逆 Gram 对角元对应自由度 $s+1=2$ 的逆卡方，期望发散，故伪逆平方 Frobenius 范数的期望无穷大。两矩阵都几乎必然行满秩，区分是否存在逆矩十分重要。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+要求 $1+20/(s-1)\le1.5$，即 $s-1\ge40$，最小整数 $s=41$，总列数 $r+s=61$。该近似的秩至多六十一，而不是二十；其误差以最佳秩二十的尾能量作为比较基准。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+$\rho=1/2,r/(s-1)=1$，故附加系数对三个 $q$ 依次为 $1,1/16,1/256$；总误差因子相应为 $2,1+1/16,1+1/256$。每多一次幂迭代增加一次 $A^\top$ 和一次 $A$ 对输入列块的作用，实践中还要考虑中间正交化。只有当谱间隔存在，确定界才保证额外项按该比例缩小。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+令 $E=\|(I-P_Y)A\|_{\mathrm F}^2\ge0$、$U=(1+r/(s-1))\sum_{j>r}\sigma_j^2$。由（26.3）$\mathbb EE\le U$。若 $U>0$，Markov 给 $P(E>U/\delta)\le\delta$；$U=0$ 时 $E=0$ 几乎必然。概率界控制的是随机值域投影 $P_YA$ 的误差，其秩至多 $r+s$，并未证明严格截断到 $r$ 后也保持同样上界。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+对独立公平符号 $\varepsilon_1,\varepsilon_2$，二次型为 $4+2\varepsilon_1\varepsilon_2$，故等概率取二和六。均值四即迹，方差四；由（27.1）也得到 $2(1^2+1^2)=4$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$Q=(1,0)^\top$，精算迹为二；$B=(I-P)A(I-P)=\operatorname{diag}(0,2)$，对任意符号向量二次型恒为二。故估计恒为四、方差零。此 $P$ 与 $A$ 不交换，因为 $PA$ 保留第一行、$AP$ 保留第一列，二者不同。迹恒等式只用循环性及投影幂等性，仍精确成立。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+设每个正特征值为 $c>0$。总迹 $\tau=2rc$，去掉前 $r$ 后还有 $r$ 个值为 $c$，其平方和 $rc^2$。而 $\tau^2/(4r)=4r^2c^2/(4r)=rc^2$，故（27.4）恰取等号。即便目标谱完全平坦到第 $2r$ 个，此界仍适用。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+$r=l=\lceil2/0.1\rceil=20$，$s=r+1=21$，一次最多 $2(r+s)+l=102$ 次乘法。中位数复本要求 $M\ge\log100/\log(2/\sqrt3)\approx32.02$，故最少奇数 $M=33$，最多 $33\cdot102=3366$ 次乘法。若维数较小，直接求迹可能更省；这个数是给定高概率界下的保守统一预算。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+取 $A=\operatorname{diag}(1,-1)$，迹零但 Frobenius 平方为二；更换为相似的非对角对称矩阵，例如 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$，两个符号探针的二次型甚至取 $\pm2$。总迹中的正负谱可以完全相消，不能用 $\tau^2$ 控制谱尾平方和，且除以迹的相对误差本身无定义。因此（27.5）的半正定和正迹前提都不能省略。
+
+</div>

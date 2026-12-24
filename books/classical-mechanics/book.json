@@ -104,6 +104,56 @@
       "title": "第十八章　频率慢慢换，什么量能在很长时间里几乎不变"
     },
     {
+      "id": "two-step-oscillator-and-floquet-stability",
+      "file": "19_two_step_oscillator_and_floquet_stability.md",
+      "title": "第十九章　两段都在振荡，为什么重复起来可能发散"
+    },
+    {
+      "id": "primary-parametric-resonance-and-rotating-average",
+      "file": "20_primary_parametric_resonance_and_rotating_average.md",
+      "title": "第二十章　频率只轻轻晃动，什么时候会打在共振上"
+    },
+    {
+      "id": "periodic-damping-and-exact-floquet-shift",
+      "file": "21_periodic_damping_and_exact_floquet_shift.md",
+      "title": "第二十一章　有阻尼的周期振子，一圈之后究竟变小多少"
+    },
+    {
+      "id": "damped-primary-resonance-and-detuning-threshold",
+      "file": "22_damped_primary_resonance_and_detuning_threshold.md",
+      "title": "第二十二章　接近两倍频率时，驱动要多强才压得住阻尼"
+    },
+    {
+      "id": "planar-gyroscopic-stabilization-and-signed-mode-energy",
+      "file": "23_planar_gyroscopic_stabilization_and_signed_mode_energy.md",
+      "title": "第二十三章　朝外的力，为什么还能有两种有界圆周运动"
+    },
+    {
+      "id": "dissipation-induced-instability-for-planar-gyro",
+      "file": "24_dissipation_induced_instability_for_planar_gyro.md",
+      "title": "第二十四章　阻尼明明在耗能，为什么慢圆反而越画越大"
+    },
+    {
+      "id": "spherical-pendulum-reduction-and-action-integrals",
+      "file": "25_spherical_pendulum_reduction_and_action_integrals.md",
+      "title": "第二十五章　球摆的能量图：从两维摆动读出一维转向"
+    },
+    {
+      "id": "spherical-pendulum-pole-winding-and-monodromy",
+      "file": "26_spherical_pendulum_pole_winding_and_monodromy.md",
+      "title": "第二十六章　绕着球摆的上平衡走一圈，作用量基底为什么变了"
+    },
+    {
+      "id": "spherical-pendulum-focus-period-and-uniform-winding",
+      "file": "27_spherical_pendulum_focus_period_and_uniform_winding.md",
+      "title": "第二十七章　靠近球摆直立点，慢了多少又多转了多少"
+    },
+    {
+      "id": "spherical-pendulum-logarithmic-action-and-branches",
+      "file": "28_spherical_pendulum_logarithmic_action_and_branches.md",
+      "title": "第二十八章　把慢周期和转角合成一个带对数分支的作用量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

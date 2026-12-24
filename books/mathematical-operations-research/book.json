@@ -89,6 +89,56 @@
       "title": "第十五章　需求还没揭晓，应该把库存补到多少"
     },
     {
+      "id": "fixed-order-fees-and-k-convex-thresholds",
+      "file": "16_fixed_order_fees_and_k_convex_thresholds.md",
+      "title": "第十六章　每订一次都要付固定费，为什么只差一点不值得立刻补货"
+    },
+    {
+      "id": "finite-horizon-stochastic-ss-inventory-policies",
+      "file": "17_finite_horizon_stochastic_sS_inventory_policies.md",
+      "title": "第十七章　明天的订货费也算进去，为什么今天仍然有两道库存线"
+    },
+    {
+      "id": "single-machine-smith-ratios-and-due-date-exchange",
+      "file": "18_single_machine_smith_ratios_and_due_date_exchange.md",
+      "title": "第十八章　把相邻两件工作换一换，哪些单机排序真的最优"
+    },
+    {
+      "id": "preemptive-edf-and-overloaded-interval-certificates",
+      "file": "19_preemptive_edf_and_overloaded_interval_certificates.md",
+      "title": "第十九章　同一段时间到底塞得下多少工作：可抢占截止期的过载证书"
+    },
+    {
+      "id": "capacitated-inventory-interval-feasibility",
+      "file": "20_capacitated_inventory_interval_feasibility.md",
+      "title": "第二十章　补货和库位都有上限时，什么时候真的会断货"
+    },
+    {
+      "id": "fixed-setup-inventory-and-sliding-window-dp",
+      "file": "21_fixed_setup_inventory_and_sliding_window_dp.md",
+      "title": "第二十一章　每次下单有固定费，库存递推怎样少做一整层枚举"
+    },
+    {
+      "id": "two-machine-flow-shop-and-johnson-exchange",
+      "file": "22_two_machine_flow_shop_and_johnson_exchange.md",
+      "title": "第二十二章　两道工序串起来，怎样排队才最早全部完工"
+    },
+    {
+      "id": "three-machine-flow-shop-diagonal-reduction-and-gap",
+      "file": "23_three_machine_flow_shop_diagonal_reduction_and_gap.md",
+      "title": "第二十三章　加上第三道工序，哪两次换机能合到同一个位置"
+    },
+    {
+      "id": "identical-parallel-machine-list-scheduling-and-sharp-bound",
+      "file": "24_identical_parallel_machine_list_scheduling_and_sharp_bound.md",
+      "title": "第二十四章　把下一件工作交给最空闲的机器，最晚会慢多少"
+    },
+    {
+      "id": "two-machine-partition-dynamic-programming-and-rounding",
+      "file": "25_two_machine_partition_dynamic_programming_and_rounding.md",
+      "title": "第二十五章　两台机器的最优划分，怎样既算出答案又控制计算量"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

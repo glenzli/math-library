@@ -46,9 +46,9 @@ $$
 B_j(s)=\log\sum_{i\in S}q_i e^{s z_i}P_{ij}.
 $$
 则 $B_j(1)-B_j(0)=\log((pP)_j/(qP)_j)$。导数 $B_j'(s)$ 是 $z_i$ 对权重
-\[
+$$
 w_i^{(j,s)}=\frac{q_i e^{s z_i}P_{ij}}{\sum_{\ell\in S}q_\ell e^{s z_\ell}P_{\ell j}}
-\]
+$$
 的平均。所有这些权重都含有同一部分：若
 $v_i(s)=q_i e^{s z_i}/\sum_{\ell\in S}q_\ell e^{s z_\ell}$，则 $w_i^{(j,s)}\ge(m/M)v_i(s)$。因此任意两个 $j$ 的导数之差，最多是剩余权重 $1-m/M$ 乘 $z_i$ 的极差。当 $m=M$ 时全部权重相同，差为零。对 $s$ 积分并取任何两坐标的最大差，就得 (9.3)。证毕。
 

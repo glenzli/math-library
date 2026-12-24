@@ -921,3 +921,478 @@ $$
 第一段的积分权重七、第二段一。若 $K_1>K_2$，本排列与交换后的位移之差为 $2P(1/K_1-1/K_2)<0$，所以把较硬的一段放在靠夹紧端的位置，会使右端挠度较小。比较只用同一根线性梁的两个理想刚度分布。
 
 </div>
+
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解 18.1。** 记 $\lambda_j=j\pi/L$。由于整半周期的 $\sin^2$ 和 $\cos^2$ 在 $[0,L]$ 上积分均为 $L/2$，
+$$
+\int(v'')^2=\frac{A^2L\lambda_j^4}{2},\qquad
+\int(v')^2=\frac{A^2L\lambda_j^2}{2}.
+$$
+故 $\mathcal Q_P(v)=\frac{A^2L\lambda_j^2}{2}(K\lambda_j^2-P)$，在 $P=K\lambda_j^2$ 由正转负。因 $j$ 为正整数，$j=1$ 给最早的变号；定理 18.2 的最小化证明说明没有更早的其他形状。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解 18.2。** 简支–简支的临界值 $K\pi^2/L^2$ 是夹紧–自由的 $K\pi^2/(4L^2)$ 的四倍。分别以单位挠度系数取 $\sin(\pi x/L)$ 与 $1-\cos(\pi x/(2L))$，其右端斜率是 $-\pi/L$ 与 $\pi/(2L)$，都非零。自由端的两项自然条件限制弯矩及包含轴向功的剪力，并不预设一个几何斜率；令 $w'(L)=0$ 作为边界条件是另一种约束问题。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解 18.3。** 在周期、均值零的 $H^1$ 类中极小化，沿引理 18.1 的同一紧性证明可得归一化极小者；端点相同的条件由一致收敛保留。对任一周期测试函数减去均值，所得弱式（18.3）与原来相同，因为 $\int u=0$。内部仍是 $u''+\lambda^2u=0$，而端点分部积分给 $u'(L)=u'(0)$（测试值在两端相同且任意）。故 $u,u'$ 均周期。以 $(u,u'/\lambda)$ 表示初始数据，一个周期的推进矩阵是转角 $\lambda L$ 的正交旋转；非零初值返回要求 $\lambda L=2j\pi$，$j$ 为正整数。最低可行 $\lambda=2\pi/L$，取 $u=\sin(2\pi x/L)$ 核对。它的两端值都为零且均值为零，所以较小的两端夹紧类也达到同一最小值 $4K\pi^2/L^2$。挠度取 $v(x)=(1-\cos(2\pi x/L))/(2\pi/L)$，则两端挠度与斜率都为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解 18.4。** 写 $\lambda=\pi/(2L)$，则 $w'=\lambda\sin(\lambda x)$、$M=K\lambda^2\cos(\lambda x)$。在 $P=K\lambda^2$ 时，
+$$
+M''+Pw''=(-K\lambda^4+P\lambda^2)\cos(\lambda x)=0.
+$$
+在自由端 $\cos(\lambda L)=0$，所以 $M(L)=0$；又 $M'(L)=-K\lambda^3$、$P w'(L)=K\lambda^3$，第二条件也满足。只写 $M'(L)=0$ 会错误排除这个首临界形状，因为丢掉了轴力通过自由端转角引起的剪力项。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解 18.5。** $v=x^2$ 满足左端的必要约束，且 $v'=2x,v''=2$。代入商式得到 $4KL/(4L^3/3)=3K/L^2$，比实际的 $\pi^2K/(4L^2)$ 高。$M(L)=2K$ 非零，说明它不是驻值解。变分类只预设位移和斜率中的必要约束；自然条件要在极小点由一阶式导出，所以任一满足左端条件的非零试探函数都可给最小值的上界。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解 19.1。** 硬段在左时，$t=\arctan(1/\sqrt2)$，左、右相位分别为 $t,2t$。硬段在右时，$t=\arctan(1/\sqrt5)$，左、右相位分别为 $2t,t$。两种 $t$ 都在 $(0,\pi/4)$，所以都符合本章首根的相位范围。在硬段在左的配置，从 $\cot t=\sqrt2$ 得（19.2）左侧 $2\sqrt2$；由倍角公式 $\tan(2t)=2(1/\sqrt2)/(1-1/2)=2\sqrt2$，恰和右侧相同。对应压力约为 $1.515$；反序为约 $0.707$，两者均以题中刚度和长度选定的同一单位计。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解 19.2。** 刚度相同，记 $\lambda=\sqrt{P/K}$，消去（19.2）两边的 $\sqrt K$ 后为 $\cot(a\lambda)=\tan(b\lambda)$。在首根范围，$\cot(a\lambda)=\tan(\pi/2-a\lambda)$，且两角均在 $(0,\pi/2)$，正切一一对应。所以 $b\lambda=\pi/2-a\lambda$，即 $\lambda L=\pi/2$，得到 $P_1=K\pi^2/(4L^2)$，与接口选在何处无关。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解 19.3。** 界面处的弯矩相同且严格正，因此
+$$
+\frac{u'(a^-)}{u'(a^+)}
+=\frac{M(a)/K_1}{M(a)/K_2}=\frac{K_2}{K_1}\ne1 .
+$$
+若同时强行令左右曲率相同，等弯矩要求 $(K_1-K_2)u'(a)=0$，从而曲率和弯矩都为零。这与首模态内点的正弯矩矛盾。界面要接的是 $u$ 与 $Ku'$，不能用曲率连续替代后一条件。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解 19.4。** 设 $\widehat u$ 是 $\widehat K$ 下归一化首斜率，$\int\widehat u^2=1$。按命题 19.1，其导数在 $(0,L)$ 几乎处处严格正（$\widehat M>0$、$\widehat K>0$）。因此
+$$
+P_1\le\int K(\widehat u')^2
+<\int\widehat K(\widehat u')^2=\widehat P_1.
+$$
+中间严格由正测度集合上的正差和导数不为零给出。若 $\widehat K=cK$，对每个 $u$ 商整体乘常数 $c$，故 $\widehat P_1=cP_1$，所有归一化极小斜率与原来相同。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解 19.5。** 对所有斜率 $\int K(u')^2\ge K_{\min}\int(u')^2$，并用常刚度一的临界值 $\pi^2/(4L^2)$，得到
+$$
+\frac{\pi^2 K_{\min}}{4L^2}\le P_1\le\frac{\pi^2 K_{\max}}{4L^2}.
+$$
+上界是把常刚度首斜率 $\sin(\pi x/(2L))$ 放进真实变分商，其分子至多乘 $K_{\max}$。下界要证明严格时，改在真实刚度的极小者取商：正测度集合上 $K>K_{\min}$，且该极小者导数几乎处处正，故分子严格大于 $K_{\min}\int(u')^2$。上界严格则仍用上述正弦试探，其导数在内部正，而在正测度集合上 $K<K_{\max}$，所以试探值已经严格小于右界。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解 20.1。** 在同一个物理点，新坐标为 $(x-p_x,y-p_y)$，所以新刚性场为 $b_p=b+(p_y,-p_x)$。把翘曲同时改为 $w_p=w-p_y x+p_x y$（若要零均值，再减一个常数），便有 $b_p+\nabla w_p=b+\nabla w$。加同一仿射函数也会把所有旧试探翘曲一一送到新试探翘曲，故平衡场和最小能量均不变。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解 20.2。** 设 $C=a^2b_0^2/(a^2+b_0^2)$。由翘曲公式，
+$$
+ (q_x,q_y)=\left(-\frac{2Cy}{b_0^2},\frac{2Cx}{a^2}\right).
+$$
+椭圆的外法向与 $(x/a^2,y/b_0^2)$ 同向，点乘的两项分别是 $-2Cxy/(a^2b_0^2)$ 与 $2Cxy/(a^2b_0^2)$，恰好抵消。若 $P=ab_0$ 固定，记 $r=a/b_0$，则 $a^2+b_0^2=P(r+r^{-1})$，所以
+$$
+ J=\frac{\pi P^2}{r+r^{-1}}\longrightarrow0\qquad(r\to\infty).
+$$
+不变的是截面积 $\pi P$；因此仅知道截面积，不能给 $J$ 一个正下界。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解 20.3。** 写 $b+\nabla z=q+\nabla(z-w)$；平衡式 (20.3) 使交叉项为零，左侧第一个积分等于 $J+\|\nabla(z-w)\|_2^2$。另一方面，由 $\int\nabla\phi\cdot\nabla v=2\int v$，完成平方得第二个括号等于 $J-\|\nabla(v-\phi)\|_2^2$。相减得到所求。宽度为零当且仅当两误差梯度都为零；连通、零边迹蕴含 $v=\phi$，而 $z=w+\text{常数}$。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解 20.4。** 具有常梯度的 $\lambda_i$ 两两法向夹角 $120^\circ$，且梯度长为 $1/h$，所以不同指标的梯度点乘为 $-1/(2h^2)$。乘积的 Laplace 算子为
+$$
+ \Delta(\lambda_1\lambda_2\lambda_3)
+ =2\left(\lambda_1\nabla\lambda_2\cdot\nabla\lambda_3+
+          \lambda_2\nabla\lambda_1\cdot\nabla\lambda_3+
+          \lambda_3\nabla\lambda_1\cdot\nabla\lambda_2\right)
+ =-\frac1{h^2}.
+$$
+每条边都有一个重心坐标为零，给定的三次势满足零边迹；由弱唯一性，这就是截面势。标准单纯形上取 $(u,v,1-u-v)$，有 $\int_0^1\int_0^{1-u}uv(1-u-v)\,\mathrm dv\,\mathrm du=1/120$，仿射换元的 Jacobian 是 $2|\Omega|$。于是 $J=4h^2|\Omega|/60=|\Omega|h^2/15=\sqrt3\,s^4/80$。这一步只用弱边值问题，三角形的角不影响该多项式的验证。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解 20.5。** 令 $\phi_s(x)=s^2\phi(x/s)$；两个空间导数消去 $s^2$，故源仍是二，零边界也恰好放大。用 $J=2\int\phi$ 得 $J(s\Omega)=s^4J(\Omega)$。对嵌套截面，较小截面的 $H_0^1$ 试探函数可零延拓到较大截面，保持积分与能量，所以 (20.6) 说明较大截面的 $J$ 不小。应用圆盘公式便得 $\pi r^4/2\le J(\Omega)\le\pi R^4/2$。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解 21.1。** 若 $v$ 内部紧支，$v_i=0$，故 (21.5) 给出分布方程 $-\Delta\phi=2$。借助光滑边界及分边界常迹正则性，对 $v=h_i$ 使用 Green 公式：
+$$
+ \int_\Omega\nabla\phi\cdot\nabla h_i-2\int_\Omega h_i
+  =\int_{\Gamma_i}\partial_n\phi\,\mathrm ds .
+$$
+(21.5) 的左减右恰好给 $2|H_i|$。如果只让 $v\in H_0^1(\Omega)$，孔壁试探值永远全为零，边界通量不被测试；在 $\phi$ 上加任意 $\sum c_i h_i$ 都不改变这些受限方程。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解 21.2。** 代入 $\phi(a)=0$ 得
+$$
+ A=\frac{R_0^2-a^2}{2\log(R_0/a)}>0 .
+$$
+极坐标下 $q=-R\nabla\phi=(r-A/r)\mathbf e_\vartheta$，而 $b=r\mathbf e_\vartheta$。逆时针半径 $r$ 的周期是 $\int_0^{2\pi}(-A/r)r\,\mathrm d\vartheta=-2\pi A$，不依赖走哪一条同伦圆，且不为零。这里使用逆时针；若按材料内壁正向走则反号。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解 21.3。** 强最小值原理表明 $\phi$ 在内部严格大于所有边界值中的最小值。若某个 $c_j$ 为负，取具有最小值的内壁；若所有 $c_j$ 非负但其中某个为零，这个零内壁也达到了全局最小。在任一种情况下，边界点引理给该壁上 $\partial_n\phi<0$（外法向指向孔），其积分不可能等于正数 $2|H_j|$。所以所有内壁常数严格正。仅凭 Poisson 方程而不包含 (21.2)，不能排除错误的零内壁。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解 21.4。** 调和测度是 $h_1(r)=\log(r/R_0)/\log(a/R_0)$。记 $L=\log(R_0/a)$，积分其梯度平方得到 $C_{11}=2\pi/L$。由 $c_1=(R_0^2-a^2)/2$ 和 (21.4)，
+$$
+ J_0=J-C_{11}c_1^2
+     =\frac{\pi}{2}(R_0^4-a^4)-
+       \frac{\pi(R_0^2-a^2)^2}{2L}.
+$$
+取 $x=\epsilon/R_0$。第一个项按 $\pi R_0^4$ 归一是 $2x-3x^2+2x^3+O(x^4)$。第二项按同样因子归一是
+$$
+ \frac{(2x-x^2)^2}{2[-\log(1-x)]}
+ =2x-3x^2+\frac43 x^3+O(x^4).
+$$
+于是 $J=2\pi R_0^3\epsilon+O(\epsilon^2)$，而 $J_0=(2\pi R_0/3)\epsilon^3+O(\epsilon^4)$。忽略绕孔条件主要是把一阶的刚度算成了三阶，而不只是给一阶系数添误差。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解 21.5。** 取实心截面的极小翘曲 $w_D$，限制到 $\Omega$ 后仍是允许试探，于是
+$$
+ J\le \int_\Omega|b+\nabla w_D|^2
+   =J_D-\sum_i\int_{H_i}|b+\nabla w_D|^2.
+$$
+每个非空开孔上，$q_D=b+\nabla w_D$ 都不可能几乎处处为零；否则其在该孔上的分布旋度为零，却应为常数二。故至少一个被减积分严格正。另一方面 (21.4) 的修正 $d^{\mathsf T}C^{-1}d>0$ 是相对于失去单值翘曲的错误边界问题，而不是相对于实心截面；两个比较不冲突。
+
+</div>
+
+## 第二十二章
+
+[返回第二十二章](22_circular_hole_airy_modes_and_uniaxial_stress.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 极坐标 Laplace 算子对 $r^m\cos(n\theta)$ 作用一次给 $(m^2-n^2)r^{m-2}\cos(n\theta)$，第二次再乘 $((m-2)^2-n^2)$。因此条件是 $m=-n,n,2-n,2+n$ 中取一个。$n\ge2$ 时四根互异，$n=1$ 时 $n$ 和 $2-n$ 都等于 $1$；其他两根分别为 $-1$ 和 $3$。遇到重复根时，另一径向基解为 $r\log r$，而不是把相同的 $r$ 写两遍。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** $\cos(2\theta)=-1$ 给最大值 $3T$，位置为 $\pi/2,3\pi/2$。$\cos(2\theta)=1$ 给最小值 $-T$，位置为 $0,\pi$。零读数要求 $\cos(2\theta)=1/2$，在一圈内得到 $\pi/6,5\pi/6,7\pi/6,11\pi/6$。最大和最小的符号不同，说明在同一拉伸下孔边有拉伸部分也有压缩部分。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 这里 $z=1/4$、$\cos(2\theta)=0$、$\sin(2\theta)=1$。三分量依次为 $3T/8,5T/8,-21T/32$。在局部正交基里，应力矩阵的迹是 $T$，两对角元的半差是 $-T/8$；将这个半差与剪切项一起代入二阶对称矩阵的特征值式，得到
+$$
+\sigma_\pm=\frac{T}{2}\pm\frac{\sqrt{457}}{32}T.
+$$
+因为剪切项不为零，原来的径向、切向并不是该矩阵的特征方向。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 远处的轴对称势取 $P r^2/2$，可再加 $B\log(r/a)$。径向应力因此为 $P+B/r^2$，孔边为零给 $B=-Pa^2$，故
+$$
+\Sigma_{rr}=P(1-a^2/r^2),\qquad
+\Sigma_{\theta\theta}=P(1+a^2/r^2),\qquad \Sigma_{r\theta}=0.
+$$
+孔边切向应力恒为 $2P$。单向拉伸时另有一个二次角谐波，所以切向应力随角度变化，而不是同一个常数乘远场应力。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 无孔场就是 (22.3) 取 $z=0$ 的部分。减去后，一次项在径向、切向、剪切读数里分别为
+$$
+-\frac{T}{2}z(1+4\cos(2\theta)),\qquad
+\frac{T}{2}z,\qquad -Tz\sin(2\theta).
+$$
+余下各项均与 $z^2$ 成正比，其角函数有界，故为 $O(Ta^4/r^4)$。除了一次系数恰为零的角度外，最先读到的孔扰动按 $r^{-2}$ 衰减。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章](23_circular_hole_displacement_and_biaxial_response.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 首先 $U/r=1+\nu+4z-(1+\nu)z^2$。对 $V$ 求导再减去 $V/r$，线性于 $r$ 的项抵消，得到 $V'-V/r=-4(1-\nu)z-4(1+\nu)z^2$。所以
+$$
+U/r+(V'-V/r)/2=(1+\nu)(1+2z-3z^2).
+$$
+将它乘 $Q'/2$ 后，就是 $Y E_{r\theta}$；与 (23.1) 比较，恰等于 $(1+\nu)\Sigma_{r\theta}$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 此时 $Q=S\sin(2\theta)$，孔边的切向应力为 $-4S\sin(2\theta)$。最大 $4S$ 在 $\theta=3\pi/4,7\pi/4$，最小 $-4S$ 在 $\theta=\pi/4,5\pi/4$。远处纯剪切矩阵的特征值为 $S,-S$，大主方向是 $\pi/4$；它与最大值位置相差 $\pi/2$，与 (23.4) 的方向判断一致。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** $Q=Q'=0$，所以
+$$
+\Sigma_{rr}=P-(P+p)z,\quad
+\Sigma_{\theta\theta}=P+(P+p)z,\quad \Sigma_{r\theta}=0,\qquad
+u_r=\frac{(1-\nu)Pr+(1+\nu)(P+p)a^2/r}{Y},\quad u_\theta=0.
+$$
+当 $P=-p$，所有含 $P+p$ 的扰动项为零，整场应力为 $-p I$，位移只剩背景仿射压缩。这个均匀应力在孔壁上已经产生所需的压力牵引，所以不存在另一个校正场必须补偿的牵引缺口。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 取式 (23.3) 中正比于 $r$ 的两项，得到
+$$
+Y u_r^\infty=r[(1-\nu)P+(1+\nu)Q],\qquad
+Y u_\theta^\infty=\tfrac12 r(1+\nu)Q'.
+$$
+它们是 $E_\infty x$ 在两局部基方向的读数，其中 $E_\infty$ 来自对 $\Sigma_\infty$ 用 (23.2) 的逆本构。在余下的位移中，所有径向因子是 $r^{-1}$ 或 $r^{-3}$ 的常数倍，角因子及其导数有界，所以位移差为 $O(r^{-1})$，空间梯度再少一阶，为 $O(r^{-2})$；切向求空间导数还会除以 $r$。$Q,Q'$ 和两个单位基均随角度 $2\pi$ 周期，因此实际位移在同一点已经接合，不存在绕孔产生的附加转动。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 孔内无压力，代入 (23.4) 得最大值 $3T-T/3=8T/3$，最小值 $3(T/3)-T=0$。最小值位于大主方向对应的 $\pi/6,7\pi/6$；最大值在垂直方向 $2\pi/3,5\pi/3$。这个旋转只挪动极值在圆周上的位置，不改由两个主应力算出的数值。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章](24_bonded_circular_inclusion_under_bulk_loading.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** (24.2) 给 $A_i=5E/10=0.005$，$B/a^2=-5E/10=-0.005$，所以 $B=-0.02$。夹杂内的径向应力是 $2\cdot8\cdot0.005=0.08$。基体侧径向应力在 $a$ 处为 $2\cdot3\cdot0.01-2\cdot2(-0.005)=0.08$，确实连续；外侧的环向应力是 $0.06+4(-0.005)=0.04$，与内部环向应力 $0.08$ 不同。界面条件比较的是径向牵引，不包括环向正应力的这一分量。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 在 $E>0$ 下，$\kappa_i<\kappa_m$ 时，$A_i/E>1$ 且 $B>0$，核心膨胀幅度大于基体远场，基体外任一有限半径有 $\sigma_{\varphi\varphi}-\sigma_{rr}=4\mu_mB/r^2>0$。当 $\kappa_i>\kappa_m$，有 $0<A_i<E$、$B<0$，所以核心少胀，环应力相对径应力的差反号。这里说的软、硬仅比较用于这一加载的二维体积模量 $\kappa_i$，并不比较夹杂和基体的剪切模量。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 按 (24.2)，
+$$
+A_i\to0,\qquad B/a^2\to-E,\qquad
+\sigma_{rr}(a)=\frac{2\kappa_i(\kappa_m+\mu_m)}{\kappa_i+\mu_m}E
+  \longrightarrow 2(\kappa_m+\mu_m)E .
+$$
+核心应变趋零、界面位移趋零，但非零 $E$ 时对应的径向应力并不趋零。倍增后的刚度与相应缩小后的应变乘积仍有有限极限；这是刚性夹杂，不是取消牵引的空孔。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 两个主应变在基体外分别为 $E-B/r^2,E+B/r^2$，其迹与统一背景一样，仍为 $2E$。去迹部分的平方范数为 $2B^2/r^4$，所以能量密度多了 $2\mu_m B^2/r^4$。对 $a<r<\infty$ 积分得
+$$
+\Delta W_{\rm ext}
+=2\pi\int_a^\infty \frac{2\mu_m B^2}{r^4}r\,dr
+=\frac{2\pi\mu_m B^2}{a^2}.
+$$
+这只统计外部区域相对基体均匀膨胀的额外储能。夹杂里的储能变化、远场加载边界的实际作功都没包含在这个数里，不能以它代替全系统能量返算。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 可选 $(a,0)$，该点取同向单位法向 $n=(1,0)$。若外部仍为统一剪切应变 $sS$（$s\ne0$），位移连续使核心的边界值为 $sSx$，唯一的内域解就是同一仿射位移。迹为零所以两侧法向牵引的横分量分别为 $2\mu_i s$ 和 $2\mu_m s$。两者不等，已违反界面牵引连续，无须计算其余方位的应力分布。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章](25_coated_circular_inclusion_and_bulk_neutrality.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** $\eta=(5-1)/(1+2)=4/3$。由 (25.3) 得 $f=(5-3)(1+2)/[(3+2)(5-1)]=3/10$，所以 $a=2\sqrt{3/10}$。中性时 $U(b)/b=E$，故
+$$
+A_s/E=\frac{1}{1+f\eta}=\frac57,\qquad
+A_c/E=\frac{1+\eta}{1+f\eta}=\frac53 .
+$$
+核心是幅度为 $(5/3)E$ 的纯膨胀，环壳的膨胀幅度为 $(5/7)E$ 且还伴随去迹项。两者一般都与远场不同，只有外部完全保留原来的均匀场。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 写 $\Delta=\kappa_c-\kappa_s$，从 (25.2) 减去 $\kappa_s+f\Delta$，得
+$$
+\kappa_{\rm eff}-[(1-f)\kappa_s+f\kappa_c]
+=-\frac{f(1-f)\Delta^2}{\kappa_s+\mu_s+(1-f)\Delta}.
+$$
+分母为 $(1-f)\kappa_c+f\kappa_s+\mu_s>0$。因此差不正；对于有限正模量，等号恰在 $f=0,1$ 或 $\kappa_c=\kappa_s$ 时成立。一般情况下简单的算术平均高估外缘径向模量，因为环壳还可以通过一部分去迹应变调整界面。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 由第一式移项得到
+$$
+\frac{\kappa_s-\kappa_{\rm eff}}{\kappa_{\rm eff}+\mu_s}
+=f\,\frac{\kappa_s-\kappa_c}{\kappa_c+\mu_s}.
+$$
+因此在两层材料参数都相同时，每套一层就是把同一个变换坐标乘其面积比，两次合计乘 $f_1f_2$。若三个半径分别为 $a,b,d$，该乘积就是 $(a^2/b^2)(b^2/d^2)=a^2/d^2$。变换坐标在正模量域内可逆，因此最终有效模量相同。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 若 $\kappa_c=\kappa_s=\kappa_m$，有 $\eta=0$，所以任意 $f$ 都给 $\kappa_{\rm eff}=\kappa_m$，无须调整半径比例。一般剪切不随这个匹配自动成立。例如取核心与环壳的剪切模量彼此相同、但与基体不同，这个核壳实际上是一块均匀圆夹杂；上一章的去迹加载已经给出不可能中性的牵引矛盾。等双轴中性和一般载荷中性不是同一个命题。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 先计算
+$$
+\eta=\frac{\kappa_s-\kappa_{\rm eff}}{f(\kappa_{\rm eff}+\mu_s)},\qquad
+\kappa_c=\frac{\kappa_s-\mu_s\eta}{1+\eta}.
+$$
+数据若确来自正的球盘参数，必有 $\eta>-1$ 且分子为正，反解唯一。若 $f$ 未知，例如固定 $\kappa_s=5,\mu_s=2,\kappa_{\rm eff}=3$，则需要 $f\eta=2/5$。取 $f=3/10$ 得 $\eta=4/3,\kappa_c=1$；改取 $f=1/2$ 得 $\eta=4/5,\kappa_c=17/9$。两组均符合范围且产生同一径向模量，说明单项测量并未辨识核的模量及尺寸。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章](26_circular_inclusion_in_plane_shear_and_m2_modes.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 当 $\kappa=\mu$，有 $h=\mu/2$，表中位移向量为 $(0,-3/2)$，而 $R=0,T=-3\mu$（在 $\rho=1$，其余半径带 $\rho^2$）。径向位移确实为零，但切向位移 $\rho^3$ 模式非零，剪应力也非零，所以它仍是一个独立正则解。若先强令 $A=1$ 才求 $B$，反而会在这里误删原有的模式。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** $\chi=2/5$、$h=6/5$，共同分母为 $5(1+2/5)+6/5=41/5$，所以
+$$
+C/E=20/41,\qquad F/E=-30/41,\qquad G/E=9/41.
+$$
+在外侧 $\rho=1$，径向位移幅度除以 $aE$ 是 $1+F/E+G/E=1-30/41+9/41=20/41$，确与核心幅度 $C/E$ 匹配。两个负幂项在这个快照中不是彼此抵消为零，夹杂确实改变了外场。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 分母趋于 $h>0$，故 $C/E\to2M/h$、$F/E\to2M/h$，且 $G/E\to-1$。匹配后的外侧径向牵引系数是 $2ME-hF$，切向系数是它的负数，两者都趋零。$F$、$G$ 的极限一般不是零，外层仍要保留修正才能让两种牵引在圆周上同时消失。这个不承剪切的材料只在极限意义下达到，不能将 $\mu_i=0$ 当作正定性定理的普通输入。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 非零均匀膨胀下，第二十四章给的外部修正为零当且仅当 $\kappa_i=\kappa_m$。非零纯剪切下，从 (26.4) 有 $F=G=0$ 当且仅当 $\mu_i=\mu_m$；若 $F\ne0$，两个不同径向幂不可能在整个外区互相抵消。故两种加载都中性恰需要两个独立模量都与基体相同。这些判据都与半径无关，$a$ 只为外部修正的距离依赖设置尺度。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 两式的径向振幅都含相同的前因子 $a$，比值是
+$$
+\frac{G\rho^{-3}}{F\rho^{-1}}=-\frac{1-\chi}{2\rho^2}.
+$$
+因为 $0<\chi<1$，在 $\rho=2$ 时比值的绝对值是 $(1-\chi)/8<1/8$。这说明距离较远时高阶修正确实较小，但在界面匹配时它的牵引作用仍须保留。
+
+</div>
+
+## 第二十七章
+
+[返回第二十七章](27_coated_antiplane_modes_neutrality_and_radial_screening.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** $\eta=(4-1)/(4+1)=3/5$。一阶中性给 $f=[(4-2)/(4+2)]/(3/5)=5/9$。二阶的 $\eta f^2=5/27$，故 $\mu_2=4(1-5/27)/(1+5/27)=11/4$；外场系数由 (27.2) 成为 $(2-11/4)/(2+11/4)=-3/19$。二阶修正非零，不能用一阶的结果替代。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 由 (27.3)，有效模量差为 $O(f^n)$；若 $\eta=0$，它恒为零而非仅仅渐近变小。对于外缘幅度 $W$，牵引幅度差等于 $(n/b)(\mu_n-\mu_s)W$，所以绝对差为 $O(nf^n)|W|/b$，多一个随阶数线性增长的因子。因 $f<1$ 固定，二者都趋零；这是对**差值**的结论，并不意味着均匀壳材料本身的 $n\mu_s W/b$ 也趋零。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 由 (27.2) 等价得到
+$$
+\frac{\mu_s-\mu_n}{\mu_s+\mu_n}
+=f^n\frac{\mu_s-\mu_c}{\mu_s+\mu_c}.
+$$
+用同一壳材料包两次，就是在同一个变换坐标中先乘 $f_1^n$、再乘 $f_2^n$，合计乘 $(f_1f_2)^n$。只要取正模量，该变换坐标可逆；两次和一次的外缘响应标量必相同。这个推导固定了阶数 $n$，没有把其它阶的有效模量混作核心输入。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** $x_1=r\cos\varphi$、$x_2=r\sin\varphi$ 同属 $n=1$；由于圆对称，正弦和余弦解有完全相同的 $Q/(E b^2)$。只要这个系数为零，它对二者的任意线性组合也为零。反观 $x_1^2-x_2^2=r^2\cos2\varphi$ 属 $n=2$，需使用 $\eta f^2$ 而不是 $\eta f$；对于非平凡壳，定理 27.2 甚至明确排除了同时中性。共同朝向的线性叠加与不同空间次数的平衡，是两回事。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 记 (27.4) 右边为 $z\in(0,1)$。则 $f_n=z^{1/n}$，故 $f_1=z<f_2=\sqrt z$，并且 $a_n=b\sqrt{f_n}=b e^{\log z/(2n)}$。展开指数即得
+$$
+b-a_n=-\frac{b\log z}{2n}+O(n^{-2}).
+$$
+虽然待调的模量差在各阶相同，高阶角模对距离更敏感；要维持同一 $f_n^n=z$，壳就得随阶数升高而变薄。
+
+</div>

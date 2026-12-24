@@ -84,6 +84,56 @@
       "title": "第十四章　布拉格镜挡住哪些频率，禁带边缘又怎样衰减"
     },
     {
+      "id": "mirror-symmetric-defects-and-localized-center-modes",
+      "file": "15_mirror_symmetric_defects_and_localized_center_modes.md",
+      "title": "第十五章　两面布拉格镜之间，为什么反而能透过一个频率"
+    },
+    {
+      "id": "defect-resonance-frequency-line-shape-and-width",
+      "file": "16_defect_resonance_frequency_line_shape_and_width.md",
+      "title": "第十六章　扫的是整个频率时，缺陷峰有多窄"
+    },
+    {
+      "id": "polarization-coherency-and-stokes-geometry",
+      "file": "17_polarization_coherency_and_stokes_geometry.md",
+      "title": "第十七章　两束光通过直线偏振片都一样亮，怎么还会不一样"
+    },
+    {
+      "id": "tetrahedral-polarimetry-and-noise-projection",
+      "file": "18_tetrahedral_polarimetry_and_noise_projection.md",
+      "title": "第十八章　只测四次亮度，怎么把偏振的四个数分清"
+    },
+    {
+      "id": "jones-mueller-determinants-and-diattenuation",
+      "file": "19_jones_mueller_determinants_and_diattenuation.md",
+      "title": "第十九章　一块透光片为什么可能改变偏振度，却不能磨掉纯态的偏振"
+    },
+    {
+      "id": "incoherent-mueller-mixtures-and-positivity-tests",
+      "file": "20_incoherent_mueller_mixtures_and_positivity_tests.md",
+      "title": "第二十章　不同光路的读数叠在一起，真实的退偏振如何认出来"
+    },
+    {
+      "id": "lossless-jones-rotations-and-composed-waveplates",
+      "file": "21_lossless_jones_rotations_and_composed_waveplates.md",
+      "title": "第二十一章　把无损偏振元件读成转动：波片的顺序为什么重要"
+    },
+    {
+      "id": "polarization-triangle-and-pancharatnam-phase",
+      "file": "22_polarization_triangle_and_pancharatnam_phase.md",
+      "title": "第二十二章　绕过三种偏振后，干涉条纹为何移位"
+    },
+    {
+      "id": "annular-pupil-overlap-and-normalized-contrast-tradeoff",
+      "file": "23_annular_pupil_overlap_and_normalized_contrast_tradeoff.md",
+      "title": "第二十三章　圆环瞳孔的重叠几何与归一化反差差异"
+    },
+    {
+      "id": "pupil-phase-variance-and-small-aberration-transfer",
+      "file": "24_pupil_phase_variance_and_small_aberration_transfer.md",
+      "title": "第二十四章　光瞳相位差方差与小像差时的传递函数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

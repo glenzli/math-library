@@ -813,52 +813,52 @@ $$
 
 <div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
 
-写 \(\Delta u_j=u_{j+1}-2u_j+u_{j-1}\)。冲激的奇阶时间导数在零点都为零，而二阶、四阶分别由 \(c^2\Delta\delta_0,c^4\Delta^2\delta_0\) 给出。因为 \((\Delta\delta_0)_0=-2\)、\((\Delta\delta_0)_1=1\)、\((\Delta\delta_0)_2=0\)，且 \((\Delta^2\delta_0)_2=1\)，得到
-\[
+写 $\Delta u_j=u_{j+1}-2u_j+u_{j-1}$。冲激的奇阶时间导数在零点都为零，而二阶、四阶分别由 $c^2\Delta\delta_0,c^4\Delta^2\delta_0$ 给出。因为 $(\Delta\delta_0)_0=-2$、$(\Delta\delta_0)_1=1$、$(\Delta\delta_0)_2=0$，且 $(\Delta^2\delta_0)_2=1$，得到
+$$
  C_0=1-c^2t^2+O(t^4),\qquad C_1=c^2t^2/2+O(t^4),\qquad
  C_2=c^4t^4/24+O(t^6).
-\]
-在贝塞尔级数中，\(N=0\) 的 \(q=1\) 项是 \(-(ct)^2\)，而 \(N=2,4\) 的 \(q=0\) 项分别是 \((ct)^2/2!\)、\((ct)^4/4!\)，互相核对。
+$$
+在贝塞尔级数中，$N=0$ 的 $q=1$ 项是 $-(ct)^2$，而 $N=2,4$ 的 $q=0$ 项分别是 $(ct)^2/2!$、$(ct)^4/4!$，互相核对。
 
 </div>
 
 <div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
 
-由级数取绝对值，有 \(|C_j(t)|\le e^{(ct)^2}(ct)^{2|j|}/(2|j|)!\)。故固定有界时间区间内，可以逐项求和，且乘 \(j^2\) 仍绝对可和。给 \(\widehat C(k)=\cos(2ct\sin(k/2))\) 取 \(k=0\) 得 \(\sum_j C_j(t)=1\)，再对 \(t\) 积分得 \(\sum_j S_j(t)=t\)。对 \(\widehat C\) 在零点求二阶导数：\(\widehat C(k)=1-c^2t^2 k^2/2+O(k^4)\)。另一方面逐项微分给 \(\widehat C''(0)=-\sum_j j^2 C_j(t)\)，于是第二矩为 \(c^2t^2\)。
+由级数取绝对值，有 $|C_j(t)|\le e^{(ct)^2}(ct)^{2|j|}/(2|j|)!$。故固定有界时间区间内，可以逐项求和，且乘 $j^2$ 仍绝对可和。给 $\widehat C(k)=\cos(2ct\sin(k/2))$ 取 $k=0$ 得 $\sum_j C_j(t)=1$，再对 $t$ 积分得 $\sum_j S_j(t)=t$。对 $\widehat C$ 在零点求二阶导数：$\widehat C(k)=1-c^2t^2 k^2/2+O(k^4)$。另一方面逐项微分给 $\widehat C''(0)=-\sum_j j^2 C_j(t)$，于是第二矩为 $c^2t^2$。
 
 </div>
 
 <div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
 
-记 \(Du_j=u_{j+1}-u_j\)。在平方可和空间，\(\Delta=-D^*D\)，因为移位的伴随为反向移位。解和它的时间导数都在该空间，故可对内积范数求导：
-\[
+记 $Du_j=u_{j+1}-u_j$。在平方可和空间，$\Delta=-D^*D$，因为移位的伴随为反向移位。解和它的时间导数都在该空间，故可对内积范数求导：
+$$
  E'(t)=\Re\langle\dot u,\ddot u\rangle+
            c^2\Re\langle D\dot u,Du\rangle
       =c^2\Re\langle\dot u,(\Delta+D^*D)u\rangle=0.
-\]
-位移冲激的 \(D\delta_0\) 在两个位置取 \(\pm1\)，故能量为 \(c^2\)。速度冲激的初位移为零，初速度 \(\delta_0\) 的范数为一，能量为 \(1/2\)。
+$$
+位移冲激的 $D\delta_0$ 在两个位置取 $\pm1$，故能量为 $c^2$。速度冲激的初位移为零，初速度 $\delta_0$ 的范数为一，能量为 $1/2$。
 
 </div>
 
 <div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
 
-固定定理选取的 \(y>0\)。对每个 \(0\le s\le t\)，
-\[
+固定定理选取的 $y>0$。对每个 $0\le s\le t$，
+$$
  |C_j(s)|\le e^{-2|j|y+2cs\sinh y}
        \le e^{-2(c+\delta)ty+2ct\sinh y}=e^{-\eta t}.
-\]
-故 \(\left|\int_0^t C_j(s)\,ds\right|\le t e^{-\eta t}\)。此处控制了整个时间区间的振幅，不要求 \(C_j\) 随时间单调。实际上 \(C_j\) 会振荡、甚至在某些终点时刻为零，而这并不迫使它的过去时间积分为零，不能用终点值直接替代区间内的上界。
+$$
+故 $\left|\int_0^t C_j(s)\,ds\right|\le t e^{-\eta t}$。此处控制了整个时间区间的振幅，不要求 $C_j$ 随时间单调。实际上 $C_j$ 会振荡、甚至在某些终点时刻为零，而这并不迫使它的过去时间积分为零，不能用终点值直接替代区间内的上界。
 
 </div>
 
 <div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
 
-令 \(N=2|j|\)、\(z=ct>0\)。交错级数相邻绝对值之比为 \(z^2/[(q+1)(N+q+1)]\le z^2/(N+1)<1\)。因此首项与首两项分别给上、下界：
-\[
+令 $N=2|j|$、$z=ct>0$。交错级数相邻绝对值之比为 $z^2/[(q+1)(N+q+1)]\le z^2/(N+1)<1$。因此首项与首两项分别给上、下界：
+$$
  \frac{z^N}{N!}\left(1-\frac{z^2}{N+1}\right)
        \le C_j(t)\le \frac{z^N}{N!}.
-\]
-括号正；固定 \(z\) 而 \(N\to\infty\) 时趋于一，所以 \(C_j(t)\sim z^{2|j|}/(2|j|)!\)。这也直接说明固定正时间并不会出现有限支撑。
+$$
+括号正；固定 $z$ 而 $N\to\infty$ 时趋于一，所以 $C_j(t)\sim z^{2|j|}/(2|j|)!$。这也直接说明固定正时间并不会出现有限支撑。
 
 </div>
 
@@ -866,51 +866,355 @@ $$
 
 <div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
 
-物理坐标为 \(x=dj\)，右前沿中心 \(x=dc\,t\)。由于 \(\alpha=2(j-ct)/L\)，固定范围的 \(\alpha\) 对应物理长度标度 \(dL/2\)，即 \(t^{1/3}\) 阶；这并不改变中心速度。最近整数带来至多 \(1/2\) 格误差，故 \(\alpha=2\beta+O(L^{-1})\)。由定理和 Airy 函数的连续性，\(LC_{j(t)}(t)\to\operatorname{Ai}(2\beta)\)。
+物理坐标为 $x=dj$，右前沿中心 $x=dc\,t$。由于 $\alpha=2(j-ct)/L$，固定范围的 $\alpha$ 对应物理长度标度 $dL/2$，即 $t^{1/3}$ 阶；这并不改变中心速度。最近整数带来至多 $1/2$ 格误差，故 $\alpha=2\beta+O(L^{-1})$。由定理和 Airy 函数的连续性，$LC_{j(t)}(t)\to\operatorname{Ai}(2\beta)$。
 
 </div>
 
 <div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
 
-\(H(1)=0\)，且求导后两个含 \(v/\sqrt{v^2-1}\) 的项相消，得 \(H'(v)=\operatorname{arcosh}v\)。由 \(\cosh s=1+s^2/2+O(s^4)\)，有 \(\operatorname{arcosh}(1+\rho)\sim\sqrt{2\rho}\)。积分得到
-\[
+$H(1)=0$，且求导后两个含 $v/\sqrt{v^2-1}$ 的项相消，得 $H'(v)=\operatorname{arcosh}v$。由 $\cosh s=1+s^2/2+O(s^4)$，有 $\operatorname{arcosh}(1+\rho)\sim\sqrt{2\rho}$。积分得到
+$$
  H(1+\rho)\sim \frac{2\sqrt2}{3}\rho^{3/2}\qquad(\rho\downarrow0).
-\]
-若 \(j-ct=\beta(ct)^{1/3}+o((ct)^{1/3})\) 且 \(\beta>0\)，则 \(\rho=j/(ct)-1\sim\beta(ct)^{-2/3}\)，故锥外指数 \(2ct H(1+\rho)\to 4\sqrt2\,\beta^{3/2}/3\)。这个界不再随时间趋零，且没有给出 Airy 近似里的振幅因子。
+$$
+若 $j-ct=\beta(ct)^{1/3}+o((ct)^{1/3})$ 且 $\beta>0$，则 $\rho=j/(ct)-1\sim\beta(ct)^{-2/3}$，故锥外指数 $2ct H(1+\rho)\to 4\sqrt2\,\beta^{3/2}/3$。这个界不再随时间趋零，且没有给出 Airy 近似里的振幅因子。
 
 </div>
 
 <div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
 
-傅里叶乘子给 \(u_j(t)=\sum_{\ell}C_{j-\ell}(t)g_\ell\)，此和绝对收敛。取每项绝对值，用统一核界，得到 \(\sup_j|u_j(t)|\le K_0(1+ct)^{-1/3}\sum_\ell|g_\ell|\)。若能换成更大的幂，取 \(g=\delta_0\)，则它应在前沿最近整数上也成立，但那里 \(L C_j(t)\to\operatorname{Ai}(0)>0\)。乘 \(L\) 后较大幂的假想上界会趋零，矛盾。
+傅里叶乘子给 $u_j(t)=\sum_{\ell}C_{j-\ell}(t)g_\ell$，此和绝对收敛。取每项绝对值，用统一核界，得到 $\sup_j|u_j(t)|\le K_0(1+ct)^{-1/3}\sum_\ell|g_\ell|$。若能换成更大的幂，取 $g=\delta_0$，则它应在前沿最近整数上也成立，但那里 $L C_j(t)\to\operatorname{Ai}(0)>0$。乘 $L$ 后较大幂的假想上界会趋零，矛盾。
 
 </div>
 
 <div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
 
-对固定 \(\ell\) 在前沿，\(j-\ell>0\) 当 \(t\) 充分大。其前沿坐标由 \(\alpha\) 改为 \(\alpha-2\ell/L\)。各移位的 Airy 近似在同一个稍大的有界区间一致；又 Airy 函数在紧区间一致连续，故
-\[
+对固定 $\ell$ 在前沿，$j-\ell>0$ 当 $t$ 充分大。其前沿坐标由 $\alpha$ 改为 $\alpha-2\ell/L$。各移位的 Airy 近似在同一个稍大的有界区间一致；又 Airy 函数在紧区间一致连续，故
+$$
  L u_j(t)=\sum_\ell g_\ell\operatorname{Ai}(\alpha-2\ell/L)+O_g(L^{-1/2})
          =\operatorname{Ai}(\alpha)\sum_\ell g_\ell+o(1)
-\]
-且对有界 \(\alpha\) 一致。取 \(g=\delta_0-\delta_1\) 即消去主要项。这不是逐格位移恒等于零，只是前沿首项精确抵消。
+$$
+且对有界 $\alpha$ 一致。取 $g=\delta_0-\delta_1$ 即消去主要项。这不是逐格位移恒等于零，只是前沿首项精确抵消。
 
 </div>
 
 <div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
 
-设 \(\phi=N\theta-z\sin\theta\)，\(b(\theta)=1-e^{-2i\theta}\)。贝塞尔积分用同一相位写成
-\[
+设 $\phi=N\theta-z\sin\theta$，$b(\theta)=1-e^{-2i\theta}$。贝塞尔积分用同一相位写成
+$$
  C_j-C_{j-1}=\frac1{2\pi}\int_{-\pi}^{\pi} b(\theta)e^{i\phi(\theta)}\,d\theta .
-\]
-固定 \(R\) 并令 \(w=L\theta\)，在 \(|w|\le R\) 上 \(Lb(w/L)\to2iw\)，而相位一致趋近 \(\alpha w+w^3/3\)。故乘 \(L^2\) 后的中段趋近对应的导数积分乘 \(2\)。
+$$
+固定 $R$ 并令 $w=L\theta$，在 $|w|\le R$ 上 $Lb(w/L)\to2iw$，而相位一致趋近 $\alpha w+w^3/3$。故乘 $L^2$ 后的中段趋近对应的导数积分乘 $2$。
 
-还需把尾部一致地去掉。设 \(s=R/L\)，对 \(R\) 充分大及 \(s\le\theta\le\pi\)，有 \(\phi'\ge c_1L^3\theta^2,\ \phi''\ge0\)，其中 \(c_1>0\) 固定；这是主文 \(1-\cos\theta\) 的下界吸收了 \(-AL\) 以后得到的。又 \(|b|\le2\theta,\ |b'|\le2\)。分部积分产生的两个端点项合计为 \(O(1/(L^3s))\)，含 \(b'\) 的一项由 \(\int_s^\pi 2/(c_1 L^3\theta^2)\,d\theta=O(1/(L^3s))\) 控制，剩余项用
-\[
+还需把尾部一致地去掉。设 $s=R/L$，对 $R$ 充分大及 $s\le\theta\le\pi$，有 $\phi'\ge c_1L^3\theta^2,\ \phi''\ge0$，其中 $c_1>0$ 固定；这是主文 $1-\cos\theta$ 的下界吸收了 $-AL$ 以后得到的。又 $|b|\le2\theta,\ |b'|\le2$。分部积分产生的两个端点项合计为 $O(1/(L^3s))$，含 $b'$ 的一项由 $\int_s^\pi 2/(c_1 L^3\theta^2)\,d\theta=O(1/(L^3s))$ 控制，剩余项用
+$$
  \int_s^\pi\frac{\theta\phi''}{(\phi')^2}\,d\theta
    =[-\theta/\phi']_s^\pi+\int_s^\pi\frac{d\theta}{\phi'}
    =O(1/(L^3s)).
-\]
-乘 \(L^2\) 后为 \(O(1/R)\)，负端同理。Airy 导数的尾也为 \(O(1/R)\)：在相位 \(\alpha w+w^3/3\) 上用同一分部积分，将 \(\phi'\) 换成 \(\alpha+w^2\)，振幅换成 \(iw\) 即可。截断积分本身及其 \(\alpha\) 导数因此都在紧区间一致收敛，导数积分确是 \(\operatorname{Ai}'\)。先令 \(t\to\infty\) 再令 \(R\to\infty\)，得到所求的一致极限。
+$$
+乘 $L^2$ 后为 $O(1/R)$，负端同理。Airy 导数的尾也为 $O(1/R)$：在相位 $\alpha w+w^3/3$ 上用同一分部积分，将 $\phi'$ 换成 $\alpha+w^2$，振幅换成 $iw$ 即可。截断积分本身及其 $\alpha$ 导数因此都在紧区间一致收敛，导数积分确是 $\operatorname{Ai}'$。先令 $t\to\infty$ 再令 $R\to\infty$，得到所求的一致极限。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+例中 $v=0$，归一化后 $|u_n|^2=(3/5)4^{-|n|}$。由于 $M\ge1$，正、负两个尾部不相交，而且 $n$ 与 $-n$ 贡献相同。总和为
+$$
+ 2\frac35\sum_{n=M}^\infty4^{-n}
+ =\frac85\,4^{-M}.
+$$
+两边各贡献 $(4/5)4^{-M}$；这不是一般域壁都满足的性质，只来自这个例子左右绝对值完全对称。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+现在 $r_-<1<r_+$，故 $u=0$。跨界一步满足 $v_0=-b_{-1}v_{-1}/a_0=-2/2=-1$。左尾向左每步乘 $-1/2$，右尾向右每步也乘 $-1/2$，于是
+$$
+ v_{-1-k}=(-1/2)^k,\qquad v_k=-(-1/2)^k\qquad(k\ge0).
+$$
+总平方和是 $2\sum_{k\ge0}4^{-k}=8/3$，故乘 $\sqrt{3/8}$ 后归一。跨界系数同时用了左格的 $b_{-1}$ 和右格的 $a_0$；从左继续往右的体乘子本是 $-2$，进入右尾后才是 $-1/2$，二者都不等于实际跨界的 $-1$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+左尾与 $u_0=1$ 不变，原递推的第一步 $u_1=-1/2$ 变成 $u_1=-\eta/2$，右尾其余各步仍乘 $-1/2$，故 $u_n=\eta(-1/2)^n$（$n\ge1$）、$v=0$。中点的刚度值可能因补偿 $C$ 改选而变，但此时中点方程仍是 $Tu=0$。平方范数分两侧计为
+$$
+ \sum_{n\le0}4^{-|n|}+\eta^2\sum_{n\ge1}4^{-n}
+ =\frac43+\frac{\eta^2}3.
+$$
+归一化后 $n\ge1$ 的振幅平方和就是 $\eta^2/(4+\eta^2)$，随 $\eta$ 增大而增大。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+左尾还是 $u_{-j}=(-1/2)^j$（$j\ge1$），平方和有限。右侧连乘为
+$$
+ u_n=(-1)^n\prod_{k=0}^{n-1}\left(\frac{k+1}{k+2}\right)^p
+     =\frac{(-1)^n}{(n+1)^p}.
+$$
+因此右尾的平方和收敛当且仅当 $2p>1$。在 $p=1/2$ 正好是发散的调和级数。这里 $r_+=1$，对应的极限体链在中点闭隙；即使 $p>1/2$，振幅也只按幂衰减，且不满足定理中 $r_+\ne1$ 的假设。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+设 $g_n=(-1/2)^{|n|}$，$e_0$ 为第零格的基向量。未补偿刚度算子为 $3I-H-P$，其中 $P(u,v)=(u_0e_0,0)$。若特征值为 $3$，必须满足 $Tu=0,\ T^*v=-u_0e_0$。由定理使用的递推，$u=u_0g$ 且 $\ker T^*=\{0\}$。第一类珠子的方程与 $g$ 取内积，则
+$$
+ \langle g,T^*v\rangle=\langle Tg,v\rangle=0,\qquad
+ \langle g,-u_0e_0\rangle=-u_0\quad(\langle g,e_0\rangle=1).
+$$
+因此 $u_0=0$，先有 $u=0$，再有 $T^*v=0$ 而 $v=0$。说明不补那一根弹簧不是只改旧模的振幅，确实消除了恰在 $\lambda=3$ 的模。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+此时 $r=1/2$，定理给
+$$
+ \lim_{N\to\infty}2^N s_1(T_N)
+ =b(1-r^2)=2(1-1/4)=\frac32 .
+$$
+因此刚度劈裂为 $2s_1(T_N)=3\cdot2^{-N}(1+o(1))$。这是相邻两支 $\lambda$ 的差，不是各支离中点的距离，后者少一个因子 $2$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+$T_2=\bigl(\begin{smallmatrix}1&2\\0&1\end{smallmatrix}\bigr)$，所以 $T_2^*T_2=\bigl(\begin{smallmatrix}1&2\\2&5\end{smallmatrix}\bigr)$。特征多项式是 $x^2-6x+1$，根为 $3\pm2\sqrt2=(\sqrt2\pm1)^2$。两奇异值为 $\sqrt2-1,\sqrt2+1$；刚度谱是 $3\pm(\sqrt2-1)$ 和 $3\pm(\sqrt2+1)$。开体隙是 $(3-1,3+1)=(2,4)$，只有离中心距离 $\sqrt2-1<1$ 的前一对进入，后一对的距离超过 $1$。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+$\|x\|=1$ 时，所给 $x_j=(-1)^j/\sqrt{N}$ 的前 $N-1$ 个分量经 $T_N$ 作用为 $(a-b)x_j$，末分量仅为 $ax_{N-1}$，因为右移到边界外被置零。因此
+$$
+ (a-b)^2\le s_1(T_N)^2\le\|T_Nx\|^2
+ =(a-b)^2+\frac{b(2a-b)}{N}.
+$$
+系数 $b(2a-b)=a^2-(a-b)^2$ 就是末格不能与右邻抵消时，多出来的平方；用在每格均分的单位试向量后，它乘上 $1/N$。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+由 $\sin t/t\to1$，有 $2N\sin(\pi/(4N+2))\to\pi/2$；这就是所求极限。$N=1$ 时 $T_1=[a]$，公式给 $2a\sin(\pi/6)=a$。$N=2$ 时 $T_2^*T_2/a^2=\bigl(\begin{smallmatrix}1&1\\1&2\end{smallmatrix}\bigr)$，较小特征值是 $(3-\sqrt5)/2$。故 $s_1=a(\sqrt5-1)/2=2a\sin(\pi/10)$，与公式一致。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+令 $s=s_1(T_N)$。取正根并有理化差值：
+$$
+ \omega_+-\omega_-=\frac{2s}{\sqrt m\,(\sqrt{C+s}+\sqrt{C-s})}
+ =\frac{b(1-r^2)}{\sqrt{mC}}r^N(1+o(1)).
+$$
+这里 $s>0$，因为有限链的 $T_N$ 可逆；又有 $s<C$，因为 $D_N$ 正定。故平方根的严格凹性给 $(\omega_++\omega_-)/2<\sqrt{C/m}$，两条频率关于 $\sqrt{C/m}$ 并不严格对称。
+
+</div>
+
+## 第二十章　交替半链的端点 Green 函数与局部谱测度
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+$\gamma=1,\beta=3$，两个闭谱带为 $[-3,-1]$ 与 $[1,3]$。弱首键给零处原子 $1-1/4=3/4$。在 $E=2$ 处，（20.3）给
+$$
+\rho_1(2)=\frac{\sqrt{(9-4)(4-1)}}{2\pi\cdot4\cdot2}=\frac{\sqrt{15}}{16\pi}.
+$$
+交换 $a,b$ 不改变两段谱带，但原子降为零，分母中的第二根键平方变为一，所以该处的密度为 $\sqrt{15}/(4\pi)$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+零能量首方程 $a u_1=0$，因此 $u_1=0$；后面从递推得奇数位置全为零，偶数位置 $u_{2j}=(-a/b)^j u_0$。非零解平方可和恰在 $a<b$，此时若令 $u_0=1$，平方范数为 $\sum_{j\ge0}(a/b)^{2j}=[1-(a/b)^2]^{-1}$。规范化后端点模平方为 $1-(a/b)^2$，并且零模空间只一维，端点测度在零的质量恰为单位端点投影到此模的平方范数。若 $a\ge b$，没有此模，也就没有原子。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+置 $E=2a\sin\theta$，$|\theta|\le\pi/2$。半圆密度乘 $dE$ 成为 $(2/\pi)\cos^2\theta\,d\theta$，积分是一。二阶矩为
+$$
+\frac{8a^2}{\pi}\int_{-\pi/2}^{\pi/2}\sin^2\theta\cos^2\theta\,d\theta=a^2.
+$$
+直接计算 $J_{a,a}e_0=a e_1$，故 $e_0^\ast J_{a,a}^2e_0=\|J_{a,a}e_0\|^2=a^2$，与密度积分一致。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+在三点上，尾部 $1,2$ 的 resolvent 首项是 $z/(z^2-b^2)$，再作一次 Schur 消去得
+$$
+m_{[0,2]}(z)=\frac{z^2-b^2}{z(z^2-a^2-b^2)}.
+$$
+展开为 $z^{-1}+a^2 z^{-3}+a^2(a^2+b^2)z^{-5}+O(z^{-7})$，所以二、四阶矩与无限链相同：从零出发并返回的长度四以内的路径不可能走到第三号点。有限式的零原子权为 $b^2/(a^2+b^2)$，因为这个奇数点的截断总有零模；无限时还须检查整个偶数尾的平方可和性，尤其 $a\ge b$ 时有限式里的零原子不能原样留下。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+$J_{a,b}e_0=a e_1$，再作用一次得 $J_{a,b}^2e_0=a^2e_0+ab e_2$。故 $M_2=a^2$、$M_4=a^4+a^2b^2$，于是
+$$
+a=\sqrt{M_2},\qquad b=\sqrt{M_4/M_2-M_2}.
+$$
+正键允许取正根。题给矩得 $a=2,\ b=\sqrt{5-4}=1$；这是强首键，虽然谱带与弱首键 $(1,2)$ 相同，端点矩已经区分两者。
+
+</div>
+
+## 第二十一章　只改端点：半链局域谱的完整门槛
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+均匀链的 $m_a$ 满足 $a^2m_a^2-zm_a+1=0$，故在真实外侧根上 $E=\tau+a^2/\tau$。这只有 $|\tau|>a$ 时才落在定理 21.2 允许的分支。沿该分支写成 $E=a^2m_a+1/m_a$，微分给 $m_a'(E)=1/(a^2-\tau^2)$。端点原子权因而为 $1-a^2/\tau^2$。在 $|\tau|=a$，候选到达 $\pm2a$，极点退化成平方根阶的边界奇性，不再有非零原子；权重从外侧趋零也与此相符。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+两种参数均有 $\tau+b^2/\tau=5$，候选同为 $(5-\sqrt{13})/2$ 和 $(5+\sqrt{13})/2$。前者在 $(0,1)$，后者在 $(3,\infty)$。$\tau=1<b$，真实特征值是从旧零模移动来的中隙小根；$\tau=4>b$，真实特征值是带外大根。平方消根抹掉了 $m_a$ 分支信息，故单看候选集合分不清两个情况。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+$\beta=3,\gamma=1$，中隙是 $(-1,1)$。式（21.4）成为 $E^2-\tfrac52 E-3=0$，解为
+$$
+E_+=\frac{5+\sqrt{73}}4>3,\qquad -1<E_-=\frac{5-\sqrt{73}}4<0 .
+$$
+因 $\tau=2>b=1$、$a>b$，定理 21.2 在正带外和负半中隙各给一个根，二者都是真实特征值，没有其他根。严格单调的 $m_a$ 限制的是**每个连通谱隙**中的根数，不限制不同谱隙合在一起总只有一个。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+定理 21.2 给 $0<|\tau|<b$ 时的唯一同号中隙根。由 $m_a(E)=1/\tau$ 且在这段中隙只有零处发散，$|\tau|\to0$ 时必有 $E(\tau)\to0$。将（21.4）乘 $\tau$ 并整理，得
+$$
+\frac{E(\tau)}{\tau}=\frac{b^2-a^2+E(\tau)^2}{b^2+\tau^2}
+\ \longrightarrow\ 1-\frac{a^2}{b^2}.
+$$
+极限正是未扰动零模在端点的谱权；端点权越高，它受到同样小边界改动时的能量初速越大。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+半圆式给 $m_a(1+i0)=(1-i\sqrt3)/2$、$m_a(-1+i0)=(-1-i\sqrt3)/2$，原密度在两处均为 $\sqrt3/(2\pi)$。由（21.2），正侧分母为 $(3/4)^2+(\sqrt3/4)^2=3/4$，负侧为 $(5/4)^2+(\sqrt3/4)^2=7/4$。所以新密度分别是 $2\sqrt3/(3\pi)$、$2\sqrt3/(7\pi)$，比为 $7/3$。加端点对角修正破坏了原先把能量反号的对称性，因此原谱带位置不动，但端点分布不再对称。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1 解。** 先由 $s_1=1$ 得 $b_0=1$。二阶矩给 $a_0^2=s_2-b_0^2=5-1=4$，而正键条件保证 $a_0=2$。三阶矩满足 $17=1+2\cdot1\cdot4+4b_1$，故 $b_1=2$。四阶矩由 (22.3) 给
+$$
+ 97=5^2+4(1+2)^2+4a_1^2=61+4a_1^2,
+$$
+故 $a_1^2=9$、$a_1=3$。恢复结果为 $(b_0,b_1)=(1,2)$、$(a_0,a_1)=(2,3)$，并且正值规范消除了键系数平方根的符号歧义。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2 解。** 端点向量经一次及两次作用分别为
+$$
+ Je_0=ae_1,\qquad J^2e_0=a^2e_0+abe_2 .
+$$
+由自伴性，$s_2=\|Je_0\|^2=a^2$，$s_4=\|J^2e_0\|^2=a^4+a^2b^2$。因为 $a,b$ 均正，反解为
+$$
+ a=\sqrt{s_2},\qquad b=\sqrt{\frac{s_4-s_2^2}{s_2}} .
+$$
+在这类半链中 $s_2>0,s_4>s_2^2$，两个根式有正值。如果首根键断开，$s_2=0$ 就不能用后一个公式恢复第二根键，这也与端点无法看到断开后的部分一致。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3 解。** 对任意非零实列向量 $c=(c_0,\ldots,c_n)^T$，令 $P(x)=\sum_{i=0}^n c_i x^i$。由谱表示，
+$$
+ c^TG_nc=\int P(x)^2d\mu(x)=\|P(J)e_0\|^2 .
+$$
+引理22.1 表明最高非零次数项在对应最大坐标上的系数不为零，故 $P(J)e_0\ne0$，于是 Gram 矩阵实对称正定。若从端点数起第 $N$ 根键为零，即 $a_{N-1}=0$，所有 $J^ke_0$ 永远留在前 $N$ 个坐标；因此 $e_0,Je_0,\ldots,J^Ne_0$ 共 $N+1$ 个向量在线性维数最多为 $N$ 的空间内必相关。取一个非零关系的系数向量 $c$ 即有 $c^TG_Nc=0$，从而 $G_N$ 奇异。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4 解。** 由 $p_0=1$ 得 $\kappa_0=1$，而 (22.5) 给 $\kappa_{j+1}=\kappa_j/a_j$。迭代即有 $\kappa_n=(a_0\cdots a_{n-1})^{-1}$。在均匀零对角链中，(22.6) 化为 $p_{j+1}=xp_j/a-p_{j-1}$（取 $p_{-1}=0$）。于是
+$$
+ p_0=1,\quad p_1=\frac xa,\quad
+ p_2=\frac{x^2}{a^2}-1,\quad
+ p_3=\frac{x^3}{a^3}-\frac{2x}a .
+$$
+每个首项系数都为 $a^{-j}$，与通式一致；由定理22.2，这些多项式关于端点局部谱测度标准正交。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5 解。** 例如将所有后续键都取一，两条链的首根键分别取 $\varepsilon$ 和 $2\varepsilon$，其中 $0<\varepsilon<1/2$，且全部对角元均为零。第二十二章的二阶矩公式给两者分别为 $\varepsilon^2$ 和 $4\varepsilon^2$，差为 $3\varepsilon^2$。但恢复的首键差等于 $\varepsilon$，两种误差的比为
+$$
+ \frac{\varepsilon}{3\varepsilon^2}=\frac1{3\varepsilon}
+ \longrightarrow\infty\quad(\varepsilon\downarrow0).
+$$
+因此即使键系数统一有界，只要没有统一正下界，就不存在对这族链将二阶矩差统一 Lipschitz 地转成首键差的常系数。这否定的是以二阶矩恢复首键的统一 Lipschitz 界，不否定准确矩下的唯一性。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1 解。** $J_1$ 是一阶矩阵 $(b_0)$，故 $s_0^{(1)}=1,s_1^{(1)}=b_0,s_2^{(1)}=b_0^2$。无限链由 (22.3) 有 $s_0=1,s_1=b_0,s_2=b_0^2+a_0^2$。所以前 $2N-1=1$ 阶及零阶一致，首差 $s_2-s_2^{(1)}=a_0^2$，正合 (23.1)。若改动截断对角元为 $b_0+c$，它的一阶矩变为 $b_0+c\ne s_1$，因此不再满足一阶一致。定理要求的是未经额外边界修正的主子矩阵。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2 解。** 被删去的首个坐标为三，能够在六步之内到达它并返回端点的唯一额外路径为 $(0,1,2,3,2,1,0)$，取对应键权得
+$$
+ s_6-s_6^{(3)}=a^2b^2c^2 .
+$$
+三点截断为
+$$
+ \begin{pmatrix}0&a&0\\a&0&b\\0&b&0\end{pmatrix}.
+$$
+其特征多项式为 $z(z^2-a^2-b^2)$，因此本征值为 $0$、$\pm\sqrt{a^2+b^2}$。第三根键 $c$ 不进入截断本征值，却出现在首次漏掉的端点谱矩中。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3 解。** 二点矩阵的本征值为 $-2,2$、端点权重各为 $1/2$，对无限链已知 $s_0=1,s_1=0,s_2=4,s_3=0,s_4=2\cdot2^4=32$。因此 $P(x)=1+x+x^2+x^3$ 的准确积分是 $1+4=5$，而有限求积为
+$$
+ \tfrac12[1-2+4-8]+\tfrac12[1+2+4+8]=5 .
+$$
+对 $P=x^4$，有限求积恰为 $16$，与无限链准确值之差为 $32-16=16$，即首两根键平方之积 $a^4$。这核对了最高统一精确次数为三，而非四。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4 解。** 代入 (23.4)，得到
+$$
+ |m_0(z)-m_3(z)|\le
+ \frac{2\cdot 2^6}{4^7(1-2/4)}=\frac1{64}.
+$$
+若 $z=i$，则 $|z|=1<R$，不满足将 resolvent 作为矩级数按 $R/|z|<1$ 求绝对尾和的条件，(23.4) 不能用。但函数 $f(x)=1/(i-x)$ 在整个实区间 $[-2,2]$ 上连续；其实部、虚部均可由多项式一致逼近。因此由 (23.3) 可知 $|m_0(i)-m_N(i)|\to0$。这一论证只给收敛性，若要定量收敛率还需一个相应的一致逼近界。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5 解。** 对互异节点 $\xi_1,\ldots,\xi_N$，Lagrange 多项式 $L_i$ 的次数为 $N-1$，满足 $L_i(\xi_j)=0$ 在 $j\ne i$ 时、$L_i(\xi_i)=1$。所以 $L_i^2$ 次数为 $2N-2$，不超过给定的精确次数。用它作为被积函数得
+$$
+ \int L_i(x)^2d\mu(x)=\sum_j w_jL_i(\xi_j)^2=w_i .
+$$
+而 $L_i$ 为非零实多项式，上一章证明的矩内积正定性使该积分严格正。因此所有权重 $w_i>0$，没有额外的正权假设也能推出。
 
 </div>

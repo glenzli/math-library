@@ -94,6 +94,136 @@
       "title": "第十六章　不走负时间，四阶精度需要多算哪一项"
     },
     {
+      "id": "positive-splitting-order-barrier-and-staircase-defect",
+      "file": "17_positive_splitting_order_barrier_and_staircase_defect.md",
+      "title": "第十七章　纯漂移与纯踢步，全向前为何卡在二阶"
+    },
+    {
+      "id": "exact-oscillator-shears-and-mode-dependent-steps",
+      "file": "18_exact_oscillator_shears_and_mode_dependent_steps.md",
+      "title": "第十八章　已知振动频率时，三次剪切可以走到精确位置"
+    },
+    {
+      "id": "action-preserving-symplectic-twists-and-phase-drift",
+      "file": "19_action_preserving_symplectic_twists_and_phase_drift.md",
+      "title": "第十九章　每个作用量都保住了，相位还会走错吗"
+    },
+    {
+      "id": "radial-average-vector-field-actions-and-phase-curl",
+      "file": "20_radial_average_vector_field_actions_and_phase_curl.md",
+      "title": "第二十章　径向 AVF 保住每个作用量，什么时候仍是辛步"
+    },
+    {
+      "id": "cayley-orthogonal-isospectral-midpoint-and-second-order",
+      "file": "21_cayley_orthogonal_isospectral_midpoint_and_second_order.md",
+      "title": "第二十一章　用 Cayley 正交变换构造二阶等谱中点步"
+    },
+    {
+      "id": "centered-double-bracket-step-exact-energy-gain-and-convergence",
+      "file": "22_centered_double_bracket_step_exact_energy_gain_and_convergence.md",
+      "title": "第二十二章　等谱双交换子步怎样同时保留精确的单调量"
+    },
+    {
+      "id": "kahan-polarization-hamiltonian-and-measure",
+      "file": "23_kahan_polarization_hamiltonian_and_measure.md",
+      "title": "第二十三章　二次向量场只解一个线性系统，为什么还能精确保住修正能量"
+    },
+    {
+      "id": "kahan-euler-top-and-modified-quadrics",
+      "file": "24_kahan_euler_top_and_modified_quadrics.md",
+      "title": "第二十四章　刚体的一步会离开原来的球面，却没有离开两张修正曲面"
+    },
+    {
+      "id": "implicit-midpoint-residual-and-symplectic-defect",
+      "file": "25_implicit_midpoint_residual_and_symplectic_defect.md",
+      "title": "第二十五章　中点方程只解到一个容差，辛性还剩多少"
+    },
+    {
+      "id": "finite-picard-iterations-and-oscillator-energy-drift",
+      "file": "26_finite_picard_iterations_and_oscillator_energy_drift.md",
+      "title": "第二十六章　中点方程只迭代几轮，振幅为什么会系统地变大或变小"
+    },
+    {
+      "id": "magnetic-variational-edge-integrals-and-gauge-invariance",
+      "file": "27_magnetic_variational_edge_integrals_and_gauge_invariance.md",
+      "title": "第二十七章　磁项究竟该沿整条边积分，还是只看中点"
+    },
+    {
+      "id": "uniform-magnetic-cayley-motion-and-electric-kicks",
+      "file": "28_uniform_magnetic_cayley_motion_and_electric_kicks.md",
+      "title": "第二十八章　常磁场下，离散圆能保半径，却仍会走慢一点"
+    },
+    {
+      "id": "spherical-midpoint-and-area-identity",
+      "file": "29_spherical_midpoint_and_area_identity.md",
+      "title": "第二十九章　归一化以后再取中点，为什么球面上的面积没变"
+    },
+    {
+      "id": "coupled-spherical-midpoint-and-spin-momentum",
+      "file": "30_coupled_spherical_midpoint_and_spin_momentum.md",
+      "title": "第三十章　几个球面一起取中点，哪些交换量真的不会漂移"
+    },
+    {
+      "id": "damping-splitting-and-conformal-symplectic-forms",
+      "file": "31_damping_splitting_and_conformal_symplectic_forms.md",
+      "title": "第三十一章　有阻尼时不再保辛，怎样让形式仍按正确比例缩小"
+    },
+    {
+      "id": "damped-oscillator-trace-test-and-phase-threshold",
+      "file": "32_damped_oscillator_trace_test_and_phase_threshold.md",
+      "title": "第三十二章　面积收缩以后振幅未必收缩，阻尼振子怎样看出界限"
+    },
+    {
+      "id": "relaxation-runge-kutta-quadratic-invariants-and-effective-time",
+      "file": "33_relaxation_runge_kutta_quadratic_invariants_and_effective_time.md",
+      "title": "第三十三章　普通 Runge–Kutta 步走完了，再调整整一步的长度能保住什么"
+    },
+    {
+      "id": "relaxation-strictly-convex-invariants-and-time-grid",
+      "file": "34_relaxation_strictly_convex_invariants_and_time_grid.md",
+      "title": "第三十四章　守恒曲面不再是二次曲面，标量松弛还能不能找到正确的根"
+    },
+    {
+      "id": "symplectic-polar-correction-and-reversibility",
+      "file": "35_symplectic_polar_correction_and_reversibility.md",
+      "title": "第三十五章　线性一步只有少许辛亏损，能否直接把它修到辛群上"
+    },
+    {
+      "id": "nonlinear-symplectic-defect-and-local-moser-correction",
+      "file": "36_nonlinear_symplectic_defect_and_local_moser_correction.md",
+      "title": "第三十六章　每一点的 Jacobian 都修成辛矩阵，为什么还得重新找一张映射"
+    },
+    {
+      "id": "partitioned-runge-kutta-and-symplectic-conjugate-tableaux",
+      "file": "37_partitioned_runge_kutta_and_symplectic_conjugate_tableaux.md",
+      "title": "第三十七章　位置与动量用不同的 Runge–Kutta 表，怎样仍精确保辛"
+    },
+    {
+      "id": "runge-kutta-discrete-adjoint-and-cotangent-lift",
+      "file": "38_runge_kutta_discrete_adjoint_and_cotangent_lift.md",
+      "title": "第三十八章　原方程已经离散成一步，反向灵敏度为什么不能另选一张表"
+    },
+    {
+      "id": "general-gauss-collocation-symplecticity-and-superconvergence",
+      "file": "39_general_gauss_collocation_symplecticity_and_superconvergence.md",
+      "title": "第三十九章　任意多个 Gauss 配点为什么既精确保辛，又能将端点精度加倍"
+    },
+    {
+      "id": "gauss-pade-stability-and-oscillator-phase-lag",
+      "file": "40_gauss_pade_stability_and_oscillator_phase_lag.md",
+      "title": "第四十章　Gauss 配点的有理稳定函数为什么近似指数，而且振子走过的角度仍差一点"
+    },
+    {
+      "id": "legendre-projected-line-integral-and-polynomial-energy",
+      "file": "41_legendre_projected_line_integral_and_polynomial_energy.md",
+      "title": "第四十一章　把 Hamilton 向量场投影到少数多项式上，为什么多取求积点就能精确守能"
+    },
+    {
+      "id": "projected-runge-kutta-rank-stability-and-symplectic-defect",
+      "file": "42_projected_runge_kutta_rank_stability_and_symplectic_defect.md",
+      "title": "第四十二章　守能投影法有更多求积节点，为什么线性稳定函数却没有变"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

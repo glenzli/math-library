@@ -26,6 +26,12 @@
 17. [一个市场的最低价和最高价，可以沿路径读出来](17_assignment_price_lattice_and_difference_constraints.md)
 18. [完备状态商品与风险分担](18_complete_state_goods_and_risk_sharing.md)
 19. [不完备支付空间与状态价格区间](19_incomplete_payoff_spans_and_state_price_intervals.md)
+20. [覆盖一份新交付，为什么对应无套利区间的上端](20_superhedging_linear_duality_and_boundary_certificates.md)
+21. [买价和卖价不同时，状态价格躲在什么位置](21_bid_ask_cones_and_positive_shadow_state_prices.md)
+22. [单参数拍卖的分配单调性与支付恒等式](22_single_parameter_auctions_and_payment_envelopes.md)
+23. [正则虚拟值与最优单物拍卖](23_regular_virtual_values_and_optimal_single_item_auctions.md)
+24. [上尾分位、定成交率与收益曲线凹包](24_quantile_revenue_curves_and_concave_envelopes.md)
+25. [熨平虚拟值与非正则单物最优拍卖](25_ironed_virtual_values_and_optimal_auctions.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -40,3 +46,5 @@
 第十章分开成本最小化和供给选择；第十一章引入净产出、利润份额与清算，并证明含生产的第一福利定理。
 
 第十八章计算完备状态商品下的风险分担；第十九章从支付空间推出正状态价格，区分可复制交付与非唯一报价。
+
+第二十四章将固定成交率的单买者收益解释为报价曲线的最小凹上包络；第二十五章证明熨平虚拟价的最优性，并以实现取等的平局规则和支付例完成非正则情形。

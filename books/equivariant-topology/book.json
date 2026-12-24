@@ -109,6 +109,266 @@
       "title": "第十九章　完全旗的整系数边同余与反对称积分"
     },
     {
+      "id": "orbit-categories-and-bredon-cellular-cohomology",
+      "file": "20_orbit_categories_and_bredon_cellular_cohomology.md",
+      "title": "第二十章　不同稳定子的胞腔怎样用不同系数"
+    },
+    {
+      "id": "burnside-coefficients-and-mackey-double-cosets",
+      "file": "21_burnside_coefficients_and_mackey_double_cosets.md",
+      "title": "第二十一章　把轨道系数限制下来，再转移回去"
+    },
+    {
+      "id": "burnside-mark-tables-mobius-and-idempotents",
+      "file": "22_burnside_mark_tables_mobius_and_idempotents.md",
+      "title": "第二十二章　固定点读数怎样重建 Burnside 环"
+    },
+    {
+      "id": "rational-mackey-functors-and-weyl-components",
+      "file": "23_rational_mackey_functors_and_weyl_components.md",
+      "title": "第二十三章　有理 Mackey 函子：每类稳定子留下一个 Weyl 表示"
+    },
+    {
+      "id": "odd-prime-smith-complexes-and-fixed-sphere-parity",
+      "file": "24_odd_prime_smith_complexes_and_fixed_sphere_parity.md",
+      "title": "第二十四章　奇素数阶作用的两串链怎样约束固定球面"
+    },
+    {
+      "id": "free-sphere-actions-and-borel-periodicity",
+      "file": "25_free_sphere_actions_and_borel_periodicity.md",
+      "title": "第二十五章　球面只有两行上同调，为什么群的高次必须周期"
+    },
+    {
+      "id": "finite-group-equivariant-polyhedral-neighborhood-retracts",
+      "file": "26_finite_group_equivariant_polyhedral_neighborhood_retracts.md",
+      "title": "第二十六章　有限群等变邻域退缩与多面体"
+    },
+    {
+      "id": "equivariant-extension-fixed-spaces-and-close-maps",
+      "file": "27_equivariant_extension_fixed_spaces_and_close_maps.md",
+      "title": "第二十七章　有限等变多面体的固定子空间与邻近等变同伦"
+    },
+    {
+      "id": "equivariant-hilbert-cube-embeddings-and-fixed-anrs",
+      "file": "28_equivariant_hilbert_cube_embeddings_and_fixed_anrs.md",
+      "title": "第二十八章　有限群等变 Hilbert 立方体嵌入与固定空间 ANR"
+    },
+    {
+      "id": "equivariant-finite-polyhedral-domination",
+      "file": "29_equivariant_finite_polyhedral_domination.md",
+      "title": "第二十九章　紧等变 ANR 的有限多面体同伦支配"
+    },
+    {
+      "id": "equivariant-absolute-retracts-and-equivariant-contractibility",
+      "file": "30_equivariant_absolute_retracts_and_equivariant_contractibility.md",
+      "title": "第三十章　紧等变绝对退缩与等变可缩性"
+    },
+    {
+      "id": "subgroup-restriction-and-induced-anrs",
+      "file": "31_subgroup_restriction_and_induced_anrs.md",
+      "title": "第三十一章　子群限制与诱导空间的等变 ANR 性质"
+    },
+    {
+      "id": "equivariant-cell-extension-via-fixed-spaces",
+      "file": "32_equivariant_cell_extension_via_fixed_spaces.md",
+      "title": "第三十二章　有限等变单纯复形上的胞腔延拓"
+    },
+    {
+      "id": "fixed-space-contractibility-and-equivariant-ar",
+      "file": "33_fixed_space_contractibility_and_equivariant_ar.md",
+      "title": "第三十三章　固定空间可缩性如何推出全局等变可缩"
+    },
+    {
+      "id": "double-barycentric-orbit-triangulation-and-euler",
+      "file": "34_double_barycentric_orbit_triangulation_and_euler.md",
+      "title": "第三十四章　二次重心细分与轨道空间的 Euler 平均公式"
+    },
+    {
+      "id": "integral-weighted-transfer-on-orbit-spaces",
+      "file": "35_integral_weighted_transfer_on_orbit_spaces.md",
+      "title": "第三十五章　带稳定子权重的整数轨道转移"
+    },
+    {
+      "id": "equivariant-euler-class-in-burnside-ring",
+      "file": "36_equivariant_euler_class_in_burnside_ring.md",
+      "title": "第三十六章　Burnside 环值的等变 Euler 示性数"
+    },
+    {
+      "id": "lefschetz-character-and-join-euler",
+      "file": "37_lefschetz_character_and_join_euler.md",
+      "title": "第三十七章　Lefschetz 特征标与表示球面的等变 Euler 量"
+    },
+    {
+      "id": "representation-parity-burnside-units",
+      "file": "38_representation_parity_burnside_units.md",
+      "title": "第三十八章　表示球面的奇偶标记与 Burnside 环单位"
+    },
+    {
+      "id": "euler-orbit-type-relative-strata",
+      "file": "39_euler_orbit_type_relative_strata.md",
+      "title": "第三十九章　按稳定子层计算等变 Euler 系数"
+    },
+    {
+      "id": "equivariant-homotopy-extension-and-ndr-pairs",
+      "file": "40_equivariant_homotopy_extension_and_ndr_pairs.md",
+      "title": "第四十章　有限等变单纯对的同伦延拓性质"
+    },
+    {
+      "id": "equivariant-strong-retractions-and-cofibration-quotients",
+      "file": "41_equivariant_strong_retractions_and_cofibration_quotients.md",
+      "title": "第四十一章　等变强变形收缩与余纤维化商空间"
+    },
+    {
+      "id": "relative-equivariant-cells-and-homotopy-extension",
+      "file": "42_relative_equivariant_cells_and_homotopy_extension.md",
+      "title": "第四十二章　有限相对等变胞腔对的同伦延拓"
+    },
+    {
+      "id": "mapping-cylinders-and-fixed-space-homotopy-equivalence",
+      "file": "43_mapping_cylinders_and_fixed_space_homotopy_equivalence.md",
+      "title": "第四十三章　映射柱与固定空间的等变同伦等价判据"
+    },
+    {
+      "id": "equivariant-simplicial-approximation",
+      "file": "44_equivariant_simplicial_approximation.md",
+      "title": "第四十四章　有限群作用下的等变单纯逼近"
+    },
+    {
+      "id": "equivariant-contiguity-and-finite-homotopy-chains",
+      "file": "45_equivariant_contiguity_and_finite_homotopy_chains.md",
+      "title": "第四十五章　等变单纯映射的相邻性与有限同伦链"
+    },
+    {
+      "id": "equivariant-simplicial-mapping-complexes",
+      "file": "46_equivariant_simplicial_mapping_complexes.md",
+      "title": "第四十六章　有限等变单纯映射复形"
+    },
+    {
+      "id": "parametric-equivariant-simplicial-approximation",
+      "file": "47_parametric_equivariant_simplicial_approximation.md",
+      "title": "第四十七章　带参数的等变单纯逼近"
+    },
+    {
+      "id": "mapping-complex-fixed-space-retractions",
+      "file": "48_mapping_complex_fixed_space_retractions.md",
+      "title": "第四十八章　映射复形的固定空间与等变映射的选择"
+    },
+    {
+      "id": "mapping-complex-subdivision-and-homotopy-components",
+      "file": "49_mapping_complex_subdivision_and_homotopy_components.md",
+      "title": "第四十九章　映射复形细分导图与同伦分支"
+    },
+    {
+      "id": "equivariant-contiguity-and-integral-chain-homotopies",
+      "file": "50_equivariant_contiguity_and_integral_chain_homotopies.md",
+      "title": "第五十章　相邻等变单纯映射的整系数链同伦"
+    },
+    {
+      "id": "equivariant-subdivision-and-acyclic-carriers",
+      "file": "51_equivariant_subdivision_and_acyclic_carriers.md",
+      "title": "第五十一章　重心细分的等变链等价与无环载体"
+    },
+    {
+      "id": "bredon-fixed-chain-functors-and-representables",
+      "file": "52_bredon_fixed_chain_functors_and_representables.md",
+      "title": "第五十二章　轨道范畴中的投射分解与族支撑系数"
+    },
+    {
+      "id": "bredon-cohomology-homotopy-invariance",
+      "file": "53_bredon_cohomology_homotopy_invariance.md",
+      "title": "第五十三章　Bredon 上同调的等变同伦不变性"
+    },
+    {
+      "id": "bredon-coinduced-coefficients-and-injectives",
+      "file": "54_bredon_coinduced_coefficients_and_injectives.md",
+      "title": "第五十四章　从固定空间取值的余诱导系数与内射对象"
+    },
+    {
+      "id": "bredon-coinduced-universal-coefficient-sequences",
+      "file": "55_bredon_coinduced_universal_coefficient_sequences.md",
+      "title": "第五十五章　余诱导 Bredon 上同调的整系数泛系数序列"
+    },
+    {
+      "id": "bredon-homology-and-orbit-coends",
+      "file": "56_bredon_homology_and_orbit_coends.md",
+      "title": "第五十六章　Bredon 同调与轨道范畴上的平衡张量"
+    },
+    {
+      "id": "bredon-induced-homological-universal-coefficients",
+      "file": "57_bredon_induced_homological_universal_coefficients.md",
+      "title": "第五十七章　诱导协变系数与 Bredon 同调的泛系数定理"
+    },
+    {
+      "id": "relative-bredon-pairs-and-excision",
+      "file": "58_relative_bredon_pairs_and_excision.md",
+      "title": "第五十八章　相对 Bredon 群、对正合列与子复形切除"
+    },
+    {
+      "id": "bredon-mayer-vietoris-and-suspension",
+      "file": "59_bredon_mayer_vietoris_and_suspension.md",
+      "title": "第五十九章　Bredon Mayer–Vietoris 序列与等变悬挂"
+    },
+    {
+      "id": "bredon-tensor-hom-duality",
+      "file": "60_bredon_tensor_hom_duality.md",
+      "title": "第六十章　Bredon 链的张量与 Hom 对偶"
+    },
+    {
+      "id": "bredon-weighted-euler-and-coefficient-reduction",
+      "file": "61_bredon_weighted_euler_and_coefficient_reduction.md",
+      "title": "第六十一章　带系数的 Bredon Euler 量与素数约化"
+    },
+    {
+      "id": "bredon-hyperext-spectral-sequence",
+      "file": "62_bredon_hyperext_spectral_sequence.md",
+      "title": "第六十二章　Bredon 上同调的超 Ext 谱序列"
+    },
+    {
+      "id": "bredon-hypertor-spectral-sequence",
+      "file": "63_bredon_hypertor_spectral_sequence.md",
+      "title": "第六十三章　Bredon 同调的超 Tor 谱序列"
+    },
+    {
+      "id": "borel-bar-chain-model-and-shapiro",
+      "file": "64_borel_bar_chain_model_and_shapiro.md",
+      "title": "第六十四章　Borel 同伦商的 bar 链模型与 Shapiro 同构"
+    },
+    {
+      "id": "borel-cellular-and-group-homology-spectral-sequences",
+      "file": "65_borel_cellular_and_group_homology_spectral_sequences.md",
+      "title": "第六十五章　Borel 同调的稳定子谱序列与群同调谱序列"
+    },
+    {
+      "id": "borel-pushouts-and-orbit-suspension-homology",
+      "file": "66_borel_pushouts_and_orbit_suspension_homology.md",
+      "title": "第六十六章　Borel 构造的粘合与轨道悬挂同调"
+    },
+    {
+      "id": "equivariant-graph-amalgamated-fundamental-groups",
+      "file": "67_equivariant_graph_amalgamated_fundamental_groups.md",
+      "title": "第六十七章　轨道悬挂同伦商的 amalgamated 基本群"
+    },
+    {
+      "id": "borel-graphs-of-groups-and-virtual-freeness",
+      "file": "68_borel_graphs_of_groups_and_virtual_freeness.md",
+      "title": "第六十八章　等变图的 Borel 群图呈示与虚自由性"
+    },
+    {
+      "id": "borel-graph-homology-exact-sequence",
+      "file": "69_borel_graph_homology_exact_sequence.md",
+      "title": "第六十九章　一般等变图的 Borel 同调正合列"
+    },
+    {
+      "id": "equivariant-finite-trees-and-geodesic-contraction",
+      "file": "70_equivariant_finite_trees_and_geodesic_contraction.md",
+      "title": "第七十章　有限等变树的中心固定点与测地收缩"
+    },
+    {
+      "id": "invariant-spanning-trees-and-forest-collapses",
+      "file": "71_invariant_spanning_trees_and_forest_collapses.md",
+      "title": "第七十一章　不变森林的压缩与不变生成树判据"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

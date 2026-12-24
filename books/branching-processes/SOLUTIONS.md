@@ -981,3 +981,598 @@ $$
 相反边规则有两个次序，分叉边位置和总为零，故 $J=2$、$b=2/(2\cosh\theta)^2$。这时 $r+b=1$，(23.4) 的方差恒为零；也可用每个父点的加权质量总和恒为 $2\cosh\theta$ 直接核对。同号规则的两个有序对同为 $(1,1)$ 或同为 $(-1,-1)$，故 $J=2\cosh(2\theta)$、$b=r$。方差为 $(2r-1)\sum_{k=0}^{n-1}r^k=\tanh^2\theta\sum_{k=0}^{n-1}r^k$，在 $\theta\ne0,n\ge1$ 时严格正。相同的 $r$ 给相同的归一化分叉代数，却不会抵消 $b$ 的不同。
 
 </div>
+
+## 第二十四章
+
+[返回本章](24_fractional_moments_of_additive_martingales.md)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$D_1$ 公平，均值零；条件于 $\epsilon$ 后乘子 $2+\epsilon$ 已知而 $E\eta=0$，所以 $D_2$ 的条件均值为零。两差之和以概率 $1/4,1/2,1/4$ 依次取 $4,-2,0$，故左边是 $(4^p+2\cdot2^p)/4$。右边是 $2^{2-p}(1+(3^p+1)/2)$。$p=2$ 时两边均为 $6$，由于此时交叉项均值恰为零，平方正交给等式。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+$\log\rho_p=(p-1)(3p/4-1)\log2$。在所问范围内，负号恰等价于 $1<p<4/3$。取 $p=5/4$ 给 $\log\rho_p=-(\log2)/64$，即 $\rho_p=2^{-1/64}$。二阶时 $\rho_2=\sqrt2>1$；这里清单总质量的方差为正（两个独立、非恒定的指数正态项），第十八章的公式给二阶矩无界。因此正极限和均值一依赖可用的分数矩，而不意味着 $L^2$ 收敛。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+$m=E D=2$，故 $B=D/2$ 等概率取 $1/2$ 或 $3/2$，$\rho_p=2^{1-p}$。于是 $E|B-1|^{3/2}=2^{-3/2}$，$C_{3/2}^2=2$，代入得到
+$$
+ E|W_\infty-W_n|^{3/2}
+ \le \frac{2^{-1/2}2^{-n/2}}{1-2^{-1/2}}.
+$$
+每个顶点至少一个孩子，灭绝概率为零，所以 $W_\infty>0$ 几乎必然。这不是说 $W_\infty$ 恒等于一；子代数已经随机。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+级数 $\sum_{k\ge1}k^{-5/2}$ 收敛，故归一化良好；$E D^s=c\sum_{k\ge1}k^{s-5/2}$ 有限当且仅当 $s<3/2$。取 $p=5/4$，有 $E|D/m-1|^p<\infty$，且 $\rho_p=m^{1-p}<1$，其中 $m=E D>1$。由定理极限保均值且几乎必然正，因为从无零子代。$E W_1^2=\infty$；由非负鞅 $E[W_n\mid\mathcal F_1]=W_1$ 和 Jensen，所有 $n\ge1$ 都有 $E W_n^2\ge E W_1^2=\infty$，所以不可能在 $L^2$ 中收敛。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+每个清单两条边同取 $Y$，所以 $E\sum e^{\theta\xi_j}=2E e^{\theta Y}=2\cosh\theta$。$\kappa(\theta)=\log(2\cosh\theta)$，并且
+$$
+ \rho_2=\frac{2\cosh(2\theta)}{(2\cosh\theta)^2}
+       =1-\frac{1}{2\cosh^2\theta}<1
+$$
+对每个有限 $\theta$ 成立。$B$ 是两个正权重相加，只有两个可能值，具有任意阶矩。于是每个有限参数下都有二阶收敛与几乎必然的正极限；没有本章高斯例子那样在某个有限值处由正极限变成零。清单内相关没有破坏证明，因为独立性用在不同父点之间。
+
+</div>
+
+## 第二十五章
+
+[返回本章](25_tilted_spine_and_additive_martingale_collapse.md)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+对正态密度乘 $e^{\theta x-\ell(\theta)}$ 后配方，脊柱位移为 $N(4\theta,4)$。$\kappa=\log2+2\theta^2$，故 $\theta\xi-\kappa$ 有均值 $2\theta^2-\log2$、方差 $4\theta^2$（$\theta=0$ 时退化为常数 $-\log2$）。$P$ 下正极限的范围是 $|\theta|<\sqrt{(\log2)/2}$。端点的漂移为零，但有正方差；定理的零漂移论证说明端点也属塌缩区。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+在临界点，$S_n\sim N(0,n\sigma^2\theta^2)$，其中 $\Phi$ 为标准正态分布函数；所求为 $1-\Phi(K/(\sigma|\theta|\sqrt n))$，趋向 $1/2$ 而不是一。对任意 $m$，所有 $n\ge m$ 的超出事件的并至少和其中一个事件一样大，所以该并的概率至少为这些概率的极限 $1/2$。这些并随 $m$ 递减，给无穷多次超出 $K$ 的概率至少一半。再对所有正整数阈值取交，$\limsup S_n=\infty$ 仍至少有一半概率；此事件不受有限个增量的改变，属于尾域，概率因此为一。它蕴含对任意指定高度有无穷多次超出，但没有说远期每个时刻都在其上。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+沿脊柱由大数律 $S_n/n\to d$，所以 $e^{S_n}\ge e^{dn/2}$ 对充分大的 $n$ 成立；$W_n$ 至少为这条标记路的权重，结论不依赖保留标记，故在 $Q$ 下成立。在 $P$ 下，Markov 给 $\Pr_P(W_n\ge e^{dn/2})\le e^{-dn/2}$，可对 $n$ 求和。第一 Borel–Cantelli 引理说明这事最多发生有限多次，不需要各世代事件独立。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+由（25.1）和 $Q$ 下 $W_n\to\infty$，
+$$
+ E_P[W_n1_{\{W_n\le K\}}]=Q(W_n\le K)\to0.
+$$
+总期望恒等于一，所以互补部分的期望趋向一。但 $P$ 下 $W_n\to0$，对固定 $K>0$ 有 $\Pr_P(W_n>K)\to0$。三条并不矛盾：小概率的部分可以取越来越大的值，承载几乎全部均值。这个例子也表明此处不能用几乎处处收敛单独交换极限与未截断的期望。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+原位移等于 $a$，做指数倾斜后仍是点质量于 $a$。有 $\kappa=\log b+\theta a$、$d=\theta a-\kappa=-\log b<0$，每一路在第 $n$ 代的权重是 $e^{\theta na-n(\log b+\theta a)}=b^{-n}$；共 $b^n$ 路，故 $W_n=1$。无论 $\theta$ 取多大，各条路径没有相对位置差，倾斜不可能挑出一条越积越重的脊柱。门槛看的是漂移与质量归一化之间的关系，不是参数数字本身。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+第一代灭绝率 $f(0)=3/4$，所以第二代灭绝率为 $f(f(0))=3/4+(3/4)^2/4=57/64$。于是 $q_2=7/64$。本题 $a=1/4$、$m=1/2$，(26.1) 的两端为 $1/16=4/64$ 和 $1/4=16/64$，确实夹住该值。把 $a$ 当作 $m$ 会漏掉一次可有两个子代的情况。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+尾和 $\mathbb EI=\sum_{k\ge1}k^{-1/2}$ 发散。另一方面，$\mathbb P(I>u)=(\lfloor u\rfloor+1)^{-1/2}\le u^{-1/2}$ 对 $u\ge1$ 成立，故
+$$
+\mathbb E I^{1/4}=\int_0^\infty\frac14 u^{-3/4}\mathbb P(I>u)\,du
+\le1+\int_1^\infty\frac14 u^{-5/4}\,du=2.
+$$
+对数矩有限，因而平稳分布存在；由于 $W\ge B_0=I_0$，其均值无穷。从空态使用 (26.6)–(26.7) 得 $d_{\mathrm{TV}}\le 2m^{n/4}/(1-m^{1/4})$，也可与平凡界一取较小者。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$\lceil e^k\rceil\ge e^k$，所以 $\mathbb E\log(1+I)\ge C\sum_{k\ge1}k/k^2=\infty$。对 $m=1/3$，定理 26.1 给无平稳概率且从任意初值逃离每个有限集合。对 $m=0$，非负子代数零均值迫使子代数恒为零，故每一步 $X_{t+1}=I_{t+1}$，$\mathcal L(I)$ 是唯一平稳律。这里的关键差别是旧输入是否可能留下后代。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+年龄 $j$ 的单条谱系以概率 $m^j$ 延续，条件于移民数后做独立二项稀释。批次的生成函数为 $\exp\{\beta m^j(z-1)\}$，即 Poisson 均值 $\beta m^j$。独立相乘后，从空态有 $X_n\sim\mathrm{Pois}(\beta(1-m^n)/(1-m))$，平稳状态 $W\sim\mathrm{Pois}(\beta/(1-m))$。后一参数是各年龄批次的均值总和，不只是最新一批的均值。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+此时 $r_j=q_j\le(1/3)^j$，初始谱系存活概率至多 $\min(1,2\cdot3^{-n})$。于是全变差在截断到一后不超过 $(2+3/2)3^{-n}=(7/2)3^{-n}$。伯努利子代时每批贡献是均值 $3^{-j}$ 的伯努利变量，空态第 $n$ 代均值为 $\sum_{j<n}3^{-j}$，平稳均值减去它正好为 $(3/2)3^{-n}$。固定 $I=1$ 时，这个均值差实际上对同均值的其他子代分布也成立，因为每个年龄的期望仍是 $m^j$。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+$m^\alpha=(1/4)^{1/2}=1/2$，所以 $\mathbb P(W>x)\sim4x^{-1/2}$。年龄从零开始，其条件极限概率为 $(1/2)^{j+1}$。年龄为 $0$ 的概率为 $1/2$，为 $1$ 的为 $1/4$，至少为 $2$ 的为 $\sum_{j\ge2}(1/2)^{j+1}=1/4$。最后一项也可直接用前两项的补集算出。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+尾积分给 $\mathbb EW^\eta=\int_0^\infty\eta x^{\eta-1}\mathbb P(W>x)\,dx$。有限区间上因 $\eta>0$ 可积，远端与 $\int_1^\infty x^{\eta-\alpha-1}\,dx$ 同敛散，所以正阶矩有限恰当 $\eta<\alpha$。在 $\eta=\alpha$，比较的是发散的 $1/x$ 积分；因此 $\alpha=1$ 时均值无穷，而 $\alpha>1$ 时均值有限，并能用上一章公式写成 $\mathbb EI/(1-m)$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+$m^\gamma=1/2$，所以几何比为 $(1/2)/(3/4)=2/3$。归一化权重带来 $(1-b)^{-1}=4$，等比求和再给 $(1-2/3)^{-1}=3$。故后段和超过 $\varepsilon x$ 的概率不超过 $12C\varepsilon^{-1}2^{-K}x^{-1}$。增大 $K$ 才减少这个误差，不能在固定 $K$ 下只靠令 $\varepsilon$ 变小改善它。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+有限截断的尾常数是 $c(1+m^\alpha+m^{2\alpha})$。除以全量的 $c/(1-m^\alpha)$，比值化简为 $1-m^{3\alpha}$。由于截断过线蕴含全量过线，这也是所问条件捕获率的极限。代入 $m^\alpha=4/5$ 得 $1-64/125=61/125<1/2$，因此三个批次不够。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+事件 $L\ge K$ 就是至少一个年龄 $j\ge K$ 的批次活动，约定无活动时 $L=-1$。联合界和 $1-(1-m^j)^3\le3m^j$ 给 $\mathbb P(L\ge K)\le3m^K/(1-m)$，可截到一。这里每个批次至多贡献三人，$x\ge3$ 时没有任何单批能过线；而对任意有限 $x$，有限多个年龄同时各有三个后代的概率为正，取批次数足够多就有 $\mathbb P(W>x)>0$。于是给定总量过线，过线批次数反而恒为零，幂尾假设在定理中不是可随意删去的。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+第二代要存活，第一代必为二，因此第一代条件前缀与尺寸加权前缀相同，距离零。原本第二代的层宽零、二、四的概率分别为 $5/8,1/4,1/8$；在第二代存活下，二与四相应概率是 $2/3,1/3$，尺寸加权后则各半。两个前缀密度之比只依赖末层宽，因此距离是二点分布的全变差 $|2/3-1/2|=1/6$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+此时 $n-k\sim n$，$q_{n-k}\sim1/(a n)$，所以 $a k q_{n-k}\sim n^{-1/2}$，给所求上界。证明在两步用了不等式，尤其把同一前缀两种观测律的比较换成了多支同时存活造成的偏差，因此并未给出误差的精确常数或等价式。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+$t/(1-t)=1$，故正根 $x$ 满足 $1-e^{-x}=x/2$，数值约 $1.59362$。极限为 $(x/2)e^{-x}=(x/2)(1-x/2)$，约 $0.1619$。零也满足未除法的等式，但它不是密度越过一的正交叉点。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+在 $k=n$ 时 $q_{n-k}=q_0=1$，所以密度比是 $1/(q_n Z_n)$。它大于一恰在 $q_nZ_n<1$ 的前缀上，这个集合给出两概率之差即全变差。截止存活律下 $q_n Z_n\Rightarrow \operatorname{Exp}(1)$，故集合概率趋于 $1-e^{-1}$；尺寸加权律下趋于单位尺度 Gamma 二，故集合概率趋于 $1-2e^{-1}$。相减得到 $e^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+对固定 $x>0$，有 $1-e^{-t x/(1-t)}-t x=t^2(x-x^2/2)+O(t^3)$。固定任意 $0<\eta<2$，在 $x=2-\eta$ 处右端主项为正，在 $x=2+\eta$ 处为负，故唯一正根 $x_t\to2$。于是 $v(t)/t=x_t e^{-x_t}\to2e^{-2}$。命题 28.1 在先固定 $t$ 再让 $n$ 大时给 $v(t)\le t/(1-t)$，其小 $t$ 的线性系数是一，比 $2e^{-2}$ 大，仍是有效上界。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+第一代为零或二；若第一代有两个孩子，各自延续到第二代的概率为 $1/2$、独立。因此原树中缩减第一代的零、一、二计数概率分别为 $5/8,1/4,1/8$。去掉零计数后，一与二各占 $2/3,1/3$。未删枝的第一代只要给定第二代存活就必有两个，所以两种层宽甚至在这个小深度已经不同。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+正整数几何变量的参数为 $1-t=1/4$，因此至少三条的概率是 $t^2=9/16$。由几何级数求导可得均值 $1/(1-t)=4$，方差 $t/(1-t)^2=12$。这不是原来整层人数的均值：整层还包括其后会消失的枝。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+每个现有祖系在新区间后贡献一个参数 $(1-t)/(1-s)=1/3$ 的正整数几何数，两份独立。和为三要么 $(1,2)$ 要么 $(2,1)$，故概率 $2(1/3)^2(2/3)=4/27$。和为二只能两份都是一，概率 $1/9$。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+写 $p=1-t$。给定 $r$，Gamma 分布的 Laplace 变换是 $(1+p\lambda)^{-r}$。乘几何权重 $p t^{r-1}$ 对 $r\ge1$ 求和得到
+$p/(1+p\lambda-t)=1/(1+\lambda)$，即均值一的指数变换，和 Yaglom 极限一致。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+全部末代顶点分属两个第一代祖系，所以共同主干分成两个时首个有两支的代数为一。每支恰有两个末代顶点，所以随机抽一个无序的不同顶点对，同一祖系的概率为 $2\binom22/\binom42=1/3$。这些对仍共享第一个祖系，而全体末代顶点不共享，由此可见两种谱系问题不能用同一个分叉统计量回答。
+
+</div>
+
+
+## 第三十章
+
+[返回本章](30_linear_birth_death_branching_exact_yaglom.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+纯分裂时（30.2）给 $u_t=1,p_t=e^{-\lambda t}$，故人数恰为从一取值的几何分布；零概率恒零。纯消失时 $u_t=e^{-\mu t},p_t=1$，一个根只是其指示变量。$m$ 个独立根各自存活概率同为 $e^{-\mu t}$，又没有后代，所以 $Z_t\sim\operatorname{Bin}(m,e^{-\mu t})$。在 $t=0$ 这两种情形均退化到起始人数。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+每个根的存活概率为 $u_t=1/(1+at)$，故总存活概率 $1-(1-u_t)^m\sim m/(at)$。至少两个根各自存活的概率由并界至多 $\binom m2 u_t^2$；除以总存活概率后趋零。恰一个根存活的条件下，哪个根存活的混合不改变其后代的条件几何分布，因为每一支原来独立同分布。因此在总存活条件下，人数除以 $at$ 的分布与单根条件分布的差在总变差中趋零；由推论 30.3 得率一指数极限。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+这里 $r=-1$，$u_t=(2e^t-1)^{-1}$，$p_t=e^t/(2e^t-1)\to1/2$。从一计数的几何分布均值为 $1/p_t$、方差 $(1-p_t)/p_t^2$，分别趋于二和二。无条件人数均值却为 $e^{-t}$，这是还要乘以渐消的入选概率的结果。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+最终消失概率与零质量同为 $1/3$。正部权重 $2/3$，条件指数率 $2/3$，故 $P_1(W>2)=(2/3)e^{-4/3}$，$E_1[W\mid W>0]=3/2$。将后者乘上 $P_1(W>0)=2/3$，得无条件均值一，与 $L^2$ 鞅极限的均值相符。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+对 $\beta\ne0$，代入 $r_T=\beta/T$、$e^{-r_TT}=e^{-\beta}$ 得
+$$
+ T u_T\longrightarrow\frac{\beta}{a(1-e^{-\beta})},\qquad
+ T p_T\longrightarrow c=\frac{\beta}{a(e^\beta-1)}.
+$$
+两式在正负 $\beta$ 时都正。对条件几何尾，$(1-p_T)^{\lfloor Tx\rfloor}\to e^{-cx}$ 对 $x\ge0$，故 $Z_T/T$ 趋于率 $c$ 的指数律。$\beta=0$ 时精确 $u_T=p_T=(1+aT)^{-1}$，两系数同为 $1/a$，也是上式的连续延拓。这里模型参数随观察期变，不能用一个先固定的次临界末期几何极限代替计算。
+
+</div>
+
+## 第三十一章
+
+[返回本章](31_conditioned_continuous_branching_and_backbone.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+每根最终消失概率 $q=1/3$，两根独立故为 $q^2=1/9$。条件过程的分裂率一、消失率三，每根在 $s$ 的均值为 $e^{-2s}$，所以总均值 $2e^{-2s}$。从状态二向上、向下的跳率分别为 $2$ 和 $6$。给定最终消失，并非说在当前时刻链已必须为零。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+置 $h=u_{T-s}=[1+a(T-s)]^{-1}$、$v=u_T=(1+aT)^{-1}$。对任意整数 $z\ge0$，将 $z$ 个独立概率 $h$ 的事件取并：Bonferroni 给 $0\le zh-[1-(1-h)^z]\le\binom z2 h^2$。密度 $D_T=[1-(1-h)^{Z_s}]/v$ 与极限密度 $Z_s$ 的绝对差于是至多 $Z_s|h/v-1|+\binom{Z_s}{2}h^2/v$。由上一章临界矩，$E Z_s=1$、$E\binom{Z_s}{2}=as$。故所需总变差至多
+$$
+ \frac12\left[\frac{as}{1+a(T-s)}
+     +\frac{as(1+a T)}{[1+a(T-s)]^2}\right]=O(T^{-1})
+$$
+对固定 $s$ 成立。若让 $s$ 随 $T$ 走，两个分子不能当成固定常数，这不是任意长前缀的同一误差结论。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$\rho=1/2$，由（31.4）得到 $P(Z=z)=z/2^{z+1}$，$z\ge1$。令 $Y=Z-1$，其生成式为 $[(1-\rho)/(1-\rho s)]^2$，即两个从零计数的独立几何变量之和。于是 $E Z=1+2\rho/(1-\rho)=3$，$\operatorname{Var}Z=2\rho/(1-\rho)^2=4$。普通迟时条件律从一计数且参数 $1/2$，均值二；依尺寸加权确实把大规模增加了权重。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+设骨架人数 $L_s$。它从一开始按率 $r=\lambda-\mu$ 纯分裂，故 $E L_s=e^{rs}$。在 $ds$ 内，所有当时长存谱系的必灭附生总条件强度是 $2\mu L_s$。补偿并取期望，得
+$$
+ E(\text{截至 }t\text{ 的必灭支系出现数})
+       =\int_0^t 2\mu e^{rs}\,ds
+       =\frac{2\mu}{r}(e^{rt}-1).
+$$
+这份统计每次出现只加一，随后不因该支消失而减掉，也不因其中粒子又分裂而增加；因此它不是末期必灭粒子总数。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+对尺寸加权，$h(i)=i,c=r$，所以从一到二的率是 $2\lambda$。永不消失则用 $h(i)=1-q^i,c=0$，同一率为 $\lambda(1-q^2)/(1-q)=\lambda(1+q)=\lambda+\mu$。两种加权都使从一到零的率为零，但由于 $\lambda>\mu$，两个向上率严格不同。单凭「不再掉到零」不能识别用的是哪份早期路径律。
+
+</div>
+
+
+## 第三十二章
+
+[返回本章](32_critical_multitype_poisson_survival_constants.md)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+单型临界 Poisson 均值是一，所以 $M=1$，两向量均归一为 $u=v=1$，$b=1/2$。生存递推化为 $p_{n+1}=1-e^{-p_n}$。它在零附近为 $p_n-p_n^2/2+O(p_n^3)$，由定理 32.1 得 $p_n\sim2/n$。这同单型模型的子代方差为一所得的临界存活常数吻合。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+所有行和为一，所以 $u=(1,1)^{\mathsf T}$。左平稳向量的平衡关系为 $v_1/5=3v_2/10$，且和为一，给 $v=(3/5,2/5)^{\mathsf T}$。由于 $\sum v_j u_j^2=1$，故 $b=1/2$。从 $p_0=(1,1)^{\mathsf T}$ 起，每当存活概率两坐标相同，$M$ 相乘后仍是这个相同的数，递推后两坐标一起变为 $1-e^{-p}$。所以每个有限代都完全相同，不只是渐近首项相同。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+直接相乘可见 $Mu=u,v^{\mathsf T}M=v^{\mathsf T}$；$v$ 两项和为一，且 $(2/3)(3/4)+(1/3)(3/2)=1$。因此
+$$
+ b=\tfrac12[(2/3)(9/16)+(1/3)(9/4)]=9/16.
+$$
+由（32.3），$n p_{n,1}\to4/3$、$n p_{n,2}\to8/3$，故后者相对前者的概率比趋于二，而不是等于各自灭绝概率的比。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+非零非负向量 $x$ 至少有一个正坐标。因原始的 $M$ 没有全零列，$Mx$ 不可能全部为零。若 $x=\Psi(x)$，则对每个坐标都有 $x_i\le(Mx)_i$，并在 $(Mx)_i>0$ 的任一个坐标严格成立。用所有系数 $v_i>0$ 加权，得 $v^{\mathsf T}x<v^{\mathsf T}Mx=v^{\mathsf T}x$，矛盾。这个严格不等式只需一个坐标严格，不需要先讨论向量的其它零坐标。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+所有初始个体的家系独立，因此第 $n$ 代非空概率为 $1-\prod_i(1-p_{n,i})^{m_i}$。由于初始个体数固定，展开乘积得 $\sum_i m_i p_{n,i}+O(n^{-2})$，首项为 $(\sum_i m_i u_i)/(bn)$。在例题 32.3 中取 $m=(2,1)$，$\sum_i m_i u_i=3$，首项为 $16/(3n)$；初始三棵家系中同时有两棵活到很晚的事件是更低阶的贡献。
+
+</div>
+
+## 第三十三章
+
+[返回本章](33_multitype_yaglom_rank_one_mass_limits.md)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+行和为一使 $u$ 为全一向量，因 $v$ 的总和为一，$b=\tfrac12\sum_j v_j=1/2$。定理 33.2 中总个体数除以 $n$ 趋于均值 $1/2$ 的指数变量，即率为二。这也符合直接将类型忘掉后的单型临界 Poisson 模型，此时各个母代的总子代数都是独立的 $\operatorname{Poisson}(1)$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+此时 $b=9/16,v=(2/3,1/3)^{\mathsf T}$。因此条件联合极限是 $(2W/3,W/3)$，其中 $W$ 为均值 $9/16$ 的指数变量。两坐标的条件极限均值为 $3/8$ 与 $3/16$，由（33.3）也直接得到。归一后的极限比例为 $(2/3,1/3)$，即数量比为二比一。虽然起始第二型的存活优势更大，条件于最后仍存活时的类型比例却与起始类型无关。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+给定行向量 $Z_n=z$，下一代第 $j$ 坐标服从均值 $(zM)_j$ 的 Poisson 分布，各坐标条件独立。故列向量的条件均值为 $M^{\mathsf T}z^{\mathsf T}$，条件协方差为 $\operatorname{diag}(zM)$。对条件协方差取期望得到 $\operatorname{diag}(m_nM)=\operatorname{diag}(m_{n+1})$；条件均值的协方差为 $M^{\mathsf T}C_n M$。全协方差公式给两项之和，初始单个个体的类型已固定故 $C_0=0$。转置位置正是由原先的均值矩阵约定（行表示母代、列表示子代）决定的。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+初始固定有限个家系相互独立。第 $n$ 代仍存活的总事件概率由练习 32.5 为 $C/n$ 的首项，$C>0$；至少两个初始家系同时幸存的概率由有限对的并集界为 $O(n^{-2})$，除以总体非空概率后趋零。所以条件于非空，几乎所有渐近质量来自恰一个初始家系仍存活。给定这一家系的起始类型，独立性使其它家系灭绝的信息不改变它自身的幸存条件律，而定理 33.2 对每种类型均给同一个极限。有限个可能初始家系的这种极限一致，故整体条件向量仍趋向 $Wv^{\mathsf T}$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+扣除条件均值的外积，由（33.3）得条件协方差矩阵极限 $2b^2 vv^{\mathsf T}-b^2vv^{\mathsf T}=b^2vv^{\mathsf T}$，秩为一。若 $v^{\mathsf T}a=0$，则该方向的条件原二阶矩极限是 $a^{\mathsf T}(2b^2 vv^{\mathsf T})a=0$，所以 $Z_na/n$ 甚至依条件均方趋零。个体出生当然仍随机，矩阵在有限代也不必退化；这里只说在放大到代数 $n$ 的总量尺度后，非主类型方向的波动变成更低阶，不再贡献这个极限矩阵。
+
+</div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$m=3/2\le1+b=2$，参数合法。按（34.2），零概率 $1-(3/2)/2=1/4$，一的概率 $(3/2)/4=3/8$，二的概率 $(3/8)/2=3/16$。均值 $3/2$，二阶阶乘矩 $2mb=3$，方差 $3+3/2-9/4=9/4$，与 $m(1+2b-m)$ 相同。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+$M_0=1,M_1=2,M_2=2,M_3=1$。因 $b_j=m_j$，$B_3=1/M_0+1/M_1+1/M_2=2$，故 $q_3=1/(1+2)=1/3$，$A_3=3$。条件正几何首项概率为 $1/3$，故 $\mathbb P(Z_3\ge3\mid Z_3>0)=(2/3)^2=4/9$。注意后代率顺序进入 $B_3$，不只进入最后的积。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+$M_n=1$，$B_n=\sum_{j=0}^{n-1}2^{-j-1}=1-2^{-n}$，因此 $q_n\to1/2$，即永不灭绝概率 $1/2$。$W_n=Z_n$，$A_n\to2$，所以按命题 34.6，$W$ 正值条件分布为首项概率 $1/2$ 的正整数几何分布。二阶矩由（34.6）趋于 $2+1=3$，由于 $L^2$ 收敛，亦为 $\mathbb EW^2$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$M_n=m^n$，$B_n=\sum_{j=0}^{n-1}m^{-j}$，故 $B_\infty=m/(m-1)$，$M_n^{-1}\to0$。定理 34.5 给永不灭绝概率 $(m-1)/m$；命题 34.6 给 $W$ 正值条件分布指数律，均值 $m/(m-1)$。二者相乘为一，与无条件均值保持一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+每个存活个体至多有一名后代，故始祖一直留下的概率为 $m^n$，$Z_n$ 取一的概率 $m^n$，否则零。$W_n$ 以概率 $m^n$ 取 $m^{-n}$，否则零，均值恒为一。最终灭绝以概率一发生，故 $W_n\to0$ 几乎必然；其二阶矩为 $m^{-n}$，趋于无穷，所以不可能在 $L^2$ 中收敛。越来越大的值出现在越来越稀少的存活路径上。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$a=0$ 给 $m_j=b_j=1$、$M_n=1,B_n=n$。所以 $q_n=1/(n+1)$，$A_n=n+1$，条件分布为首项概率 $1/(n+1)$ 的正几何。尾概率 $\mathbb P(Z_n\ge3\mid Z_n>0)=[n/(n+1)]^2$，对 $n=0$ 也给零。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+当 $a=-1/2$，$q_n\sim(3/2)n^{-3/2}$，$A_n\sim(2/3)n$，两者乘积等价 $n^{-1/2}$，即 $M_n=(n+1)^{-1/2}$ 的等价式。当 $a=1/2$，则 $q_n\sim(1/2)n^{-1/2}$、$A_n\sim2n$，两者乘积等价 $n^{1/2}$，同样符合 $M_n=(n+1)^{1/2}$。两个模型存活条件规模都为线性阶，但存活率完全不同。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+$\zeta(2)=\pi^2/6$，由（35.3）生存概率为 $6/\pi^2$；（35.6）的正值条件指数律均值为 $\pi^2/6$。条件指数的二阶矩为 $2(\pi^2/6)^2$，乘正值概率 $6/\pi^2$，总体二阶矩为 $\pi^2/3$，也就是 $2\zeta(2)$，与命题 35.7 一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+$a=1$ 时单祖先 $q_n\sim1/\log n$，四个家系总生存概率 $1-(1-q_n)^4\sim4/\log n$。给定至少一个存活，恰有一个的概率为
+$$
+ \frac{4q_n(1-q_n)^3}{1-(1-q_n)^4}\longrightarrow1.
+$$
+始祖数为固定四，不随世代增长，是此极限的一项前提。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+写 $q=1/\zeta(a)\in(0,1)$。极限幸存始祖数为两次独立 Bernoulli$(q)$ 的和，条件于至少一条存活后，一条、两条的权重分别为
+$$
+ \frac{2q(1-q)}{1-(1-q)^2}=\frac{2(1-q)}{2-q},\qquad
+ \frac{q^2}{1-(1-q)^2}=\frac q{2-q}.
+$$
+按命题 35.5，极限是以这些权重混合标准指数与形状二、尺度一的 Gamma，两者均值分别一、二。所以混合均值为 $2/(2-q)>1$，不能是标准指数律；规模除的是单祖先存活条件均值 $A_n$，不是两个始祖的平均总条件规模。
+
+</div>
+
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+两条确定关系为 $N_0+N_1+N_2=5,N_1+2N_2=4$。相减得 $N_0=N_2+1$，且 $N_1=4-2N_2$。非负整数要求 $N_2=0,1,2$，所以可能的向量是 $(1,4,0),(2,2,1),(3,0,2)$。若三个概率均正，由（36.3）它们都确实具有正概率。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+三节点链的概率为 $p_0p_1^2=(1/2)(1/4)^2=1/32$，根分出两个叶的概率为 $p_0^2p_2=(1/2)^2(1/4)=1/16$。两者相加得到 $V=3$ 的概率 $3/32$，所以链的条件概率为 $(1/32)/(3/32)=1/3$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+临界倾斜要求 $e^{2\theta_*}=p_0/p_2=3$，故 $\theta_*=(\log3)/2$，$M(\theta_*)=3/4+(1/4)3=3/2$。原分布规模三的树只有根分出两个叶，概率 $(1/4)(3/4)^2=9/64$；在临界公平二叉律下相应概率为 $(1/2)^3=1/8$。用（36.5）得到 $(3/2)^3 e^{-2\theta_*}(1/8)=(27/8)(1/3)(1/8)=9/64$，吻合。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+临界等价于倾斜后的零子节点概率等于二子节点概率，因为 $q_0+q_1+q_2=1$ 且 $q_1+2q_2=1$。由倾斜公式，这等价于 $p_0=p_2 e^{2\theta_*}$，所以 $e^{\theta_*}=\sqrt{p_0/p_2}$。单子节点对子代数减一的均值贡献为零，因此其原始概率不出现在临界参数方程中；当然最终归一化后的全部概率仍依赖它。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+由（36.1），$3N_3=n-1$，所以 $n-1$ 必为三的倍数。若 $n=3k+1$，则 $N_3=k,N_0=n-k=2k+1$。两类概率均正时，该计数的多项式概率正，由（36.3）也知每个此类合法规模具有正概率。这是跨度三的格点限制。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+总节点数约束 $N_0+N_1+N_2=n$，总边数约束 $N_1+2N_2=n-1$。两式相减得 $N_0-N_2=1$，第二式直接给 $N_1=n-1-2N_2$。因此只要知道规模与 $N_2$，其余两类计数已经确定，不可能出现三个独立的分类涨落。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+此时 $\sigma^2=2/3$，$c=(-1/3,0,1/3)^\top$。普通多项式的叶节点方差系数是 $q_0(1-q_0)=2/9$，扣除 $c_0^2/\sigma^2=(1/9)/(2/3)=1/6$，得到极限方差 $2/9-1/6=1/18$。叶与二子节点的普通协方差为 $-1/9$，扣除 $c_0c_2/\sigma^2=-1/6$，得到 $-1/9+1/6=1/18$，正好与叶节点极限方差相等。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+若 $Z=bA$，则 $\Sigma=\sigma^2bb^\top$，$c=\sigma^2b$。所以 $\Sigma-cc^\top/\sigma^2=0$，极限为确定的零向量。在原条件 $\sum_i A_i=-1$ 下，$n^{-1/2}\sum_i Z_i=-b/\sqrt n$ 是确定向量，且趋零。这直接说明条件化消去了与 $A$ 线性相关的涨落方向。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+由（37.6）后的核空间刻画，零方向恰由 $\mathbf1=(1,1,1,1)^\top$ 和 $a=(-1,0,1,2)^\top$ 张成。它们线性独立，且所有四个支撑点概率正保证不存在其他零方向，因此秩为四减二等于二。这两个方向分别对应总节点数与中心化总边数的约束。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+分母的独立子代数总和有均值 $n$、方差 $n\sigma^2$，事件是取 $n-1$，离均值仅差一，跨度一局部中心极限定理给概率渐近于 $(2\pi n\sigma^2)^{-1/2}$。分子的 $n-1$ 个总和均值为 $n-1$，事件取 $n-1-j$（固定 $j$），概率渐近于 $(2\pi(n-1)\sigma^2)^{-1/2}$。因此两概率比趋一，代入（37.2）并除以 $n$，即得到期望分类比例趋于 $q_j$。条件树中的分类比例不能简单用原非临界子代律的概率替代；这里的 $q$ 必须为临界倾斜后的概率。
+
+</div>
+
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+$m_n=(1/3)3=1$，二阶阶乘矩为 $(1/3)3\cdot2=2$，故 $b_n=1$，$\lambda=0,b=1$。由（38.6），$nP(Z_{\lfloor nt\rfloor}>0)\to1/t$。与后代零或二的等概率模型相比，均值相同但阶乘二阶矩更大，所以生存概率的渐近常数更小。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+此处 $b=1/2$，$H_\lambda(2)=(1-e^{-2\log3})/\log3=8/(9\log3)$。故
+
+$$
+ \lim_n nP(Z^{(n)}_{2n}>0)=
+ \frac1{(1/2)H_\lambda(2)}=\frac{9\log3}{4}.
+$$
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+由于被积函数 $e^{-\lambda s}$ 恒正，$H_\lambda(t)=\int_0^t e^{-\lambda s}\,ds$ 随 $t$ 严格增加。固定 $t>0$，若 $\lambda_2>\lambda_1$，则对每个 $s\in(0,t]$，$e^{-\lambda_2s}<e^{-\lambda_1s}$，积分严格下降。故在固定 $b>0$ 下，生存常数 $1/(bH_\lambda(t))$ 随 $t$ 严格下降、随 $\lambda$ 严格增加。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+$\xi_n\equiv1$ 使 $m_n=1$、$\lambda=0$，但 $b_n=\mathbb E[\xi_n(\xi_n-1)]/2=0$，违反（38.1）要求的 $b>0$；因此二次衰减不再存在。实际从一祖先出发每代恰有一个个体，生存概率恒为一，乘 $n$ 后趋于无穷大，而非有限常数。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+$k$ 个祖先的家系独立。令单始祖的生存概率为 $q=q_{n,\lfloor nt\rfloor}$，则至少一个家系存活的概率为 $1-(1-q)^k=kq+O(q^2)$，其中 $k$ 固定。由（38.6），$q=O(1/n)$，故乘以 $n$ 后极限是 $k/(bH_\lambda(t))$；二阶余项消失。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$H_0(3)=3$，$c_3=b t=3$。条件规模极限为均值三的指数分布，其方差为九。由（38.6），单始祖生存概率乘以 $n$ 的极限为 $1/(1\cdot3)=1/3$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+$H_{\log2}(1)=(1-1/2)/\log2=1/(2\log2)$，因此 $c_1=(1/2)2H_{\log2}(1)=1/(2\log2)$；概率乘 $n$ 的极限为 $1/[(1/2)/(2\log2)]=4\log2$。条件 Laplace 变换的极限为
+
+$$
+ \frac1{1+s/(2\log2)}.
+$$
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+当 $m=1$ 时，二阶阶乘矩递推 $B_{j+1}=B_j+2b$，且 $B_0=0$，故 $B_j=2bj$。由于 $\mathbb EZ_j=1$，有 $\mathbb EZ_j^2=B_j+1$，所以 $\operatorname{Var}(Z_j)=B_j+1-1=2bj$。从零阶开始的方差也正确为零。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+$bH_0(1)=1/2,c_1=1/2$，初始尺度 $x=2$，故极限家系数 $J\sim\operatorname{Poisson}(4)$，各家系规模 $E_i$ 为均值 $1/2$ 的指数分布且相互独立。总和的均值为 $\mathbb EJ\mathbb EE_i=4(1/2)=2$；由全方差，
+
+$$
+ \operatorname{Var}\left(\sum_{i=1}^{J}E_i\right)
+ =4\operatorname{Var}(E_i)+4(\mathbb EE_i)^2
+ =4(1/4)+4(1/4)=2.
+$$
+
+灭绝原子位于零，概率 $P(J=0)=e^{-4}$，实际灭绝概率同样趋向该值。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+固定 $t>0$ 时由（38.6）有每个家系存活概率 $q_{n,j}=O(1/n)$。并集上界给至少一个存活的概率至多 $k_nq_{n,j}=O(k_n/n)\to0$。在其补事件上总规模恒为零，所以 $P(S^{(n)}_j/n>\epsilon)\le P(S^{(n)}_j>0)\to0$ 对任意 $\epsilon>0$ 成立，即总规模除以 $n$ 依概率趋零，因而分布极限也为零点质量。
+
+</div>

@@ -759,3 +759,424 @@ $$
 不受半径限制时，取一幅能量为一、质心在零的单位圆斑 $u$，另加一个幅度一、面积 $k^{-2}$ 的圆斑 $n_k$，圆心在 $(k^2,0)$，$k\ge2$，两者不交。则 $\|n_k\|_2=1/k\to0$，新总能量为 $1+k^{-2}$；质心却是 $(1,0)/(1+k^{-2})$，并不趋向零。远斑能量与其距离相乘仍为一，这正是仅控制无权 $L^2$ 误差所遗漏的量。
 
 </div>
+
+## 第十六章
+
+[返回第十六章习题](16_pixel_quantization_and_gaussian_localization_information.md#习题)
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1。** 对格 $[\ell,u)$，换元后积分上下限是 $\ell-\theta,u-\theta$，其导数为 $\varphi_\sigma(\ell-\theta)-\varphi_\sigma(u-\theta)$。光点在中心时两端点到它距离相等，高斯偶对称使导数为零。在共用边界 $\theta$ 的左格，两项的差是 $\varphi_\sigma(-h)-\varphi_\sigma(0)<0$；右格给 $\varphi_\sigma(0)-\varphi_\sigma(h)>0$。两格的信号变化方向正好相反。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2。** 在固定阈值位置 $\theta=t$ 时，左右概率各为 $1/2$，其位置导数为 $-\varphi_\sigma(0)$ 与 $\varphi_\sigma(0)$。信息是
+$$
+\frac{\varphi_\sigma(0)^2}{1/2}+\frac{\varphi_\sigma(0)^2}{1/2}
+=4\varphi_\sigma(0)^2=\frac{2}{\pi\sigma^2}.
+$$
+因此只记录阈值一侧，保留了连续信息 $1/\sigma^2$ 的 $2/\pi$，比连续读数严格少。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3。** 连续信息为 $1/\sigma^2=1/4$，而通用亏损上界为 $h^2/(4\sigma^4)=1/64$。故单位格信息满足 $15/64\le I_{h,\delta}(\theta)<1/4$。对题设的无背景完整格网曝光，总光子数均值为 $64$，将单位信息乘 $64$，得 $15\le I_{\rm total}<16$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4。** 高斯位置得分 $S=(X-\theta)/\sigma^2$ 随 $X$ 严格上升。两相邻细格各有正概率，左格条件得分均值严格小于右格的条件得分均值：左格内取值几乎处处低于共用边界的得分，右格内则几乎处处高于它。合并后，在同一粗格内的两个细格得分均值不同，故它关于粗格的条件方差严格正。推论 16.3 给这份正条件方差恰是相应的信息亏损。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5。** 定理 16.4 给 $D_h=h^2/(12\sigma^4)+o(h^2)$，而 $D_{h/2}=(h/2)^2/(12\sigma^4)+o(h^2)$，其首项非零，两式相除趋于四。由于首项的相位一致性，两个格网不必有相同的相对相位。通用界只给 $0<D_h\le h^2/(4\sigma^4)$，既没有匹配的下界，也不知道首项系数，不能单凭它推出某个比值极限。
+
+</div>
+
+## 第十七章
+
+[返回第十七章习题](17_dithered_poisson_exposures_and_nuisance_information.md#习题)
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1。** 格中心的信息趋零，格边界的信息趋于 $2/(\pi\sigma^2)$。三份曝光独立且总预算固定，边界上的两份合计占 $1/4+1/2=3/4$，故全信息的极限为
+$$
+F\cdot\frac34\cdot\frac{2}{\pi\sigma^2}=\frac{3F}{2\pi\sigma^2}.
+$$
+中间那张仍用了光子，只是其所有计数对名义位置的一阶敏感度在极限中消失。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2。** 两个均值都为 $Ap+b$，位置列为 $(Ad,-Ad)^\top$，通量列为 $(p,p)^\top$。在权重 $1/(Ap+b)$ 下，它们的内积为零，因为两项大小相等、符号相反。因此扣除通量后仍保留全部位置列范数平方，等于 $2A^2d^2/(Ap+b)$。相同的已知背景给两个像素同样的方差权重，并不加入新的附带参数方向，所以没有打破这种正交。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3。** 两份曝光同为 $f_1=f_2=1/2$。若导数都为 $1/8$，式（17.4）括号的第一项为 $1/16$，第二项为 $(1/8)^2/(1/4)=1/16$，故扣除后信息为零。若导数后一个取 $-1/8$，第一项仍为 $1/16$，而加权导数和变为零，故信息为 $A/16$。一般地，信息为零当且仅当位置列 $A f_j p_j'$ 与通量列 $f_jp_j$ 成比例；在所有保留像素的 $f_j,p_j$ 均正时，这就是 $p_j'/p_j$ 为同一常数。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4。** 记周期函数 $I_{h,\delta}(\theta)=g(\delta-\theta)$。将 $\theta$ 增加 $h/N$ 使第 $e$ 项变为 $g(\delta_0+(e-1)h/N-\theta)$；把 $e-1$ 模 $N$ 重编号，只相差整周期 $h$，等权和不变。因此 $h/N$ 是信息的一个周期。周期较小并不等于没有起伏；例如 $N=1$ 且格较粗时，中心与边界的信息并不相同。命题 17.1 给出的是随 $N$ 增大的相位一致收敛，而不是任意有限平均已经精确等于常数。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5。** 通量与背景的导数列分别为 $(p_1,p_2)^\top$ 和 $(1,1)^\top$。因为 $p_1\ne p_2$，这两列在线性空间 $\mathbb R^2$ 中独立，张成整个空间。因此任何位置导数列 $u$ 都在 $V$ 的列空间内，式（17.2）为零。两个原始像素仍各有正方差 $\lambda_j$；零的是位置变化在扣除两种可模拟它的变化以后留下的一阶信息，并不是原始计数没有噪声。
+
+</div>
+
+## 第十八章
+
+[返回本章习题](18_edge_spread_projections_and_directional_mtf.md#习题)。
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 矩形面积 $8$，故内部密度为 $1/8$。把 $y$ 方向长度 $2$ 积掉，$L_{(1,0)}(u)=\frac14\mathbf1_{[-2,2]}(u)$；把 $x$ 方向长度 $4$ 积掉，$L_{(0,1)}(u)=\frac12\mathbf1_{[-1,1]}(u)$。水平的边扩展在 $s\le-2$ 为 $0$、在 $-2<s<2$ 为 $(s+2)/4$、在 $s\ge2$ 为 $1$。水平与竖直的 Fourier 模分别是 $|\operatorname{sinc}(4\nu)|$、$|\operatorname{sinc}(2\nu)|$。代 $\nu=1/4$ 得 $0$ 与 $2/\pi$。方向较宽的扩散损失了更多这一空间频率的对比。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 两轴方差直接从对角元读出 $4$、$1$。正对角法线 $(1,1)/\sqrt2$ 方差为 $(4+2+1)/2=7/2$，负对角 $(1,-1)/\sqrt2$ 为 $(4-2+1)/2=3/2$。一般若已由两轴得到 $\Sigma_{11},\Sigma_{22}$，正对角的法线方差减去 $(\Sigma_{11}+\Sigma_{22})/2$ 就是 $\Sigma_{12}$；若测的是负对角，则用同一个轴平均减去该方差。式 (18.4) 说明在高斯模型内，任一非零频率的无误差 MTF 在 $(0,1]$ 上可取对数反算这些方差。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 平移后的点扩散为 $p(\mathbf x-\boldsymbol\zeta)$。在法线积分中，切向位移可用积分变量平移完全吸收，只留下法向位移
+$$
+a=\mathbf n\cdot\boldsymbol\zeta=\frac{3}{10}+\frac{4}{15}=\frac{17}{30}.
+$$
+所以 $L_{\text{新}}(s)=L_{\text{旧}}(s-17/30)$，方向复传递函数乘 $e^{-2\pi \mathrm i\nu(17/30)}$。这个因子模长恰为一，所以 MTF 完全不变，却不能从复传递函数里删掉相位。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 水平法线时，只有宽度 $1$ 起作用，像素部分倍数为 $|\operatorname{sinc}(1/2)|=2/\pi$，故合成 MTF 为 $8/(5\pi)$。竖直法线时用高度 $2$，倍数为 $|\operatorname{sinc}(1)|=0$，合成 MTF 为 $0$。竖直方向无法从该频率的合成值辨识任意光学 MTF；除以零不是一种校正。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 两者均是横纵两个归一化密度的乘积，积分掉纵向时都只剩同一个横向高斯，故法线水平的直边产生相同的过渡和 MTF。改用竖直法线时，边导数分别变成宽 $2$ 与宽 $4$ 的均匀密度。取 $\nu=1/4$，它们的 MTF 分别是 $|\operatorname{sinc}(1/2)|=2/\pi$ 和 $|\operatorname{sinc}(1)|=0$，可区分。这也解释了为什么看见点扩散的一份投影，不等于看见点扩散本身。
+
+</div>
+
+## 第十九章
+
+[返回本章习题](19_slanted_edge_sampling_and_difference_transfer.md#习题)。
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** $qi-pj=5i-2j$，$j=0,1,2,3,4$ 给余数 $0,3,1,4,2$。合并无限列后每个整数对应一个位置，因此相邻投影间隔 $\delta=1/\sqrt{29}$；单行的相邻列间隔 $5/\sqrt{29}$。若边平行像素列，则 $p=0,q=1$，每一行的投影只是同一串间隔 $1$ 的点，增加行数可平均读数，不能提供新的相位。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 因子取 $\operatorname{sinc}(\nu/4)$。在 $\nu=0$ 倍率和倒数都为 $1$；在 $\nu=1$ 倍率为
+$$
+ \frac{\sin(\pi/4)}{\pi/4}=\frac{2\sqrt2}{\pi},
+$$
+倒数为 $\pi/(2\sqrt2)$；在 $\nu=2$ 倍率 $2/\pi$，倒数 $\pi/2$。在 $\nu=4$ 第一个 sinc 零点恰出现，连续差分平均已经把该频率消掉，不可能从它直接除回原值。并且当 $\delta=1/4$ 时样点频率为 $4$、无混叠的名义 Nyquist 边界为 $2$；即使校正倍率非零，从离散数据作连续估计仍要检查别频项。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 零频值是 $\delta\sum_{\ell=-M}^M L_\delta(x_\ell)$。相邻中点距离 $\delta$，式 (19.2) 的右端减左端逐格相消，剩下
+$$
+E\!\left(x_*+(M+1/2)\delta\right)
+   -E\!\left(x_*-(M+1/2)\delta\right).
+$$
+给定端点时，零频估计为 $0.95-0.02=0.93$，少了暗端尾部 $0.02$ 与亮端尾部 $0.05$，总计 $0.07$。因为 sinc 校正的零频因子为 $1$，它不能补这项截断损失。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 从第 $\ell$ 格开始的 $m$ 个差分求平均，原始噪声逐项相消，只剩
+$$
+\frac1m\sum_{j=0}^{m-1} d_{\ell+j}
+ =\frac{\varepsilon_{\ell+m}-\varepsilon_\ell}{m\delta}.
+$$
+两端独立，所以方差为 $2\sigma^2/(m^2\delta^2)$。若把差分独立，便错误得到 $2\sigma^2/(m\delta^2)$。每个内部读数同时以正号进入左差分、负号进入右差分，造成负邻接协方差并在平均中抵消；只有外端未成对。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 式 (19.7) 给位置误差至多 $40(0.002)+0.03=0.11$ 像素。绝对连续边曲线的斜率本质上界 $0.5$，乘得读数误差至多 $0.055$。虽然 $0.11<0.25/2=0.125$，分箱仍不一定不变：一个样点可本来就在分界线一侧 $0.001$ 像素处，此时朝分界线的 $0.01$ 像素误差已能使其移到相邻箱。只有知道样点离任一分界都比其误差界更远时，才能逐个保证留在原箱。
+
+</div>
+
+## 第二十章
+
+[返回第二十章习题](20_bayer_mosaic_modulation_and_color_band_separation.md#习题)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 按行索引 $m$、列索引 $n$ 排列，滤阵是
+$$
+ C=\begin{pmatrix}10&6\\6&2\end{pmatrix}.
+$$
+单位化变换在本题除以 $2$，所以 $\widehat C(0,0)=12$，$\widehat C(1,0)=(10+6-6-2)/2=4$，$\widehat C(0,1)=(10-6+6-2)/2=4$，而 $\widehat C(1,1)=(10-6-6+2)/2=0$。取 $K=\{(0,0)\}$，三组合在该频率的系数为 $12,4,0$，逆变换得到常数 $L=6,P=2,Q=0$。代入 (20.3) 恢复 $R=10,G=6,B=2$。两个不同位置读出同一个红蓝差，不需要把它们再相加成两倍。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 设灰度数组为 $g$。此时 $R=G=B=g$，由 (20.1) 可得 $L=g,P=Q=0$，所以无论 $g$ 是否带限，每个像素都有 $C_{mn}=g_{mn}$。限制“已知灰度”已经把每像素三个未知数变成统一的一个。仅见到滤阵，则可以同时存在彩色解释，例如在任何偶偶格把蓝通道改成 $g_{mn}+\eta$，其中 $\eta>0$，但不改该格的红通道；这仍产生相同滤阵，却不再是灰度场。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 第一轴跨度 $4<6$，第二轴跨度 $2<4$；无论用哪一个非零半圈移位，至少有一轴可以判定两带不交。$(2,7)$ 的第二坐标代表 $-1$，在 $K$ 中。模 $(12,8)$ 计算，
+$$
+ \xi+x=(8,7),\qquad \xi+y=(2,3),\qquad \xi+z=(8,3).
+$$
+故 $(\widehat L,\widehat P,\widehat Q)(\xi)=(8,2,-1)$。线性逆式可在频域逐点使用，得到 $\widehat R(\xi)=8+4-1=11$、$\widehat G(\xi)=8+1=9$、$\widehat B(\xi)=8-4-1=3$。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 蓝通道仅在奇奇格有人测。因此偶偶格增加量对 $C$ 完全不可见，奇奇格增加多少，对应的滤阵读数就增加多少，二者不存在跨格相抵。具体取 $R=G=B=1$，只在一个偶偶格把 $B$ 改为 $2$。两张三通道图在该格颜色不同，但每个通道处处为正、原始滤阵处处都是 $1$。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 原式的 $(-1)^m$ 变成 $-(-1)^m$，$(-1)^n$ 不动，乘积变号，即
+$$
+ C'_{mn}=L_{mn}+\big(-(-1)^m+(-1)^n\big)P_{mn}-(-1)^{m+n}Q_{mn}.
+$$
+仍假设四带不交，基带正确；$\widehat C'(\xi+x)=-\widehat P(\xi)$、$\widehat C'(\xi+y)=\widehat P(\xi)$、$\widehat C'(\xi+z)=-\widehat Q(\xi)$。误把两个 $P$ 副本同号平均甚至会把真实 $P$ 抵消，且 $Q$ 的符号也错。这里改变的是滤色掩模相位，场景本身并没有整体移动，所以不能附加一个整图平移的谱相位来解释。
+
+</div>
+
+## 第二十一章
+
+[返回第二十一章习题](21_bayer_color_aliasing_noise_and_residual_diagnostics.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 记两个副本的估计误差为 $a,b$。平均值和差值的中心化量是 $(a+b)/2$、$(a-b)/2$。于是
+$$
+ \operatorname{Cov}_{\mathbb C}(\widetilde P_0,D)
+ =\tfrac14\mathbb E[(a+b)(\bar a-\bar b)]
+ =\tfrac14(v_x-v_y)
+$$
+，其中 $v_x,v_y$ 分别为误差方差，交叉项因不相关为零。白噪声时二者相同，故两统计量不相关；方差不同则会留下方差差的四分之一。不能在不知道分布时把不相关写成相互独立。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 对第一副本取实权 $w$，误差方差是 $4w^2+(1-w)^2=5(w-1/5)^2+4/5$。故权重为 $(1/5,4/5)$，最小方差 $4/5$。等权平均方差为 $(4+1)/4=5/4$；只用较安静的第二副本方差为 $1$。有用的不是“任何二者平均都会更好”，而是把较安静副本的权重设得更大。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 灰度棋盘在偶偶、奇奇格的三通道都是 $(6,6,6)$，在偶奇、奇偶格都是 $(4,4,4)$。常色场的每个格都为 $(6,4,6)$。按 RGGB 逐格抽样，两张滤阵都是
+$$
+     C=\begin{pmatrix}6&4\\4&6\end{pmatrix},
+$$
+并按周期重复。还原算法以相同输入得到同样输出，但两幅原图不相同，故确定性方法不可能都还原正确。对随机化方法，相同输入也给完全相同的输出分布；一个分布不能分别以概率一等于两个不同原图，故无法给出两边都正确的保证。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 灰度场有 $P=Q=0$，频率 $x$ 处的亮度系数是 $a\sqrt{MN}$，$y,z$ 处为零，基频亮度为 $\lambda\sqrt{MN}$。由 (21.2)，得到常量 $\widetilde L=\lambda,\widetilde P=a/2,\widetilde Q=0$，而半差 $D=a\sqrt{MN}/2$ 对应常量 $a/2$。颜色逆式给 $\widetilde R=\lambda+a,\widetilde G=\lambda,\widetilde B=\lambda-a$。条纹的污染仅在 $P$ 的一条副本带，因此差值有读数；对角棋盘的高频只进入 $Q$ 带，两个 $P$ 副本仍一致，差值不响。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 三个组合分别从 $K$、$(K+x)\cup(K+y)$、$K+z$ 中的噪声线性求和，所用频率彼此不交。噪声谱的 Hermitian 协方差在不同频率间为零，故任一像素上三组逆变换结果也互不相关；因 $K=-K$，这些结果为实。由推论 21.4，三者方差顺序为 $(v,v/2,v)$。用 (20.3) 合成，逐项平方系数得到
+$$
+ \operatorname{Var}(\widetilde R)=v+4(v/2)+v=4v,\qquad
+ \operatorname{Var}(\widetilde G)=v+v=2v,\qquad
+ \operatorname{Var}(\widetilde B)=v+4(v/2)+v=4v .
+$$
+这是理想白噪声、带限、周期格下的传播结果，不能代替实际不同滤色通道的异方差模型。
+
+</div>
+
+## 第二十二章　像素重叠积分、守恒重采样与复合损失
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+源长度为 $(2,3)$，目标长度为 $(1,3,1)$。直接求区间交集有
+
+$$
+W=\begin{pmatrix}1&0\\1&2\\0&1\end{pmatrix},\quad
+R=\begin{pmatrix}1&0\\1/3&2/3\\0&1\end{pmatrix}.
+$$
+
+所以 $Ru=(2,6,8)$。源总积分 $2\cdot2+3\cdot8=28$；目标总积分 $1\cdot2+3\cdot6+1\cdot8=28$。误用不加权求和则得到 $10$ 和 $16$，它们不是总通量。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+源平方范数为 $2\cdot4+3\cdot64=200$，目标为 $4+3\cdot36+64=176$，损失 $24$。只有中间目标像素混合了两种亮度：其平均值为 $6$，在其中旧像素值 $2$ 的重叠长度是 $1$，值 $8$ 的长度是 $2$，故平方损失
+
+$$
+1(2-6)^2+2(8-6)^2=16+8=24.
+$$
+
+首尾各只含一个源值，偏差均为零。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+此时源长度均为 $1$，目标长度为 $(1/2,1,1/2)$，故
+
+$$
+R=\begin{pmatrix}1&0\\1/2&1/2\\0&1\end{pmatrix},
+\qquad S=\begin{pmatrix}1/2&1/2&0\\0&1/2&1/2\end{pmatrix},
+\qquad T=\begin{pmatrix}3/4&1/4\\1/4&3/4\end{pmatrix}.
+$$
+
+本征向量 $(1,1)$、$(1,-1)$ 的本征值分别为 $1,1/2$。将初值分解为 $(1,1)-(1,-1)$，往返 $r$ 次得到 $(1-2^{-r},1+2^{-r})$，总积分不变，反差逐次减半。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+源协方差 $C=\operatorname{diag}(4,9)$，所以
+
+$$
+RCR^\mathsf T=
+\begin{pmatrix}
+4&2&0\\
+2&13/4&9/2\\
+0&9/2&9
+\end{pmatrix}.
+$$
+
+目标通量为 $v_1/2+v_2+v_3/2$，实际上恰等于 $u_1+u_2$。直接按协方差计算其方差，
+
+$$
+4/4+13/4+9/4+2(1/2)2+2(1/2)(9/2)=13,
+$$
+
+与源总通量方差 $4+9=13$ 一致。如果把新读数误当独立，会漏掉交叉项。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+两个轴均使用第三题的 $R$，故
+
+$$
+V=RUR^\mathsf T=
+\begin{pmatrix}
+1&2&3\\
+3&4&5\\
+5&6&7
+\end{pmatrix}.
+$$
+
+纵横面积权重向量都是 $(1/2,1,1/2)$。新图三行按横向长度加权的和为 $(4,8,12)$，再按纵向长度求和为 $2+8+6=16$，等于源值总和。按横向加权的平方和分别为
+
+$$
+\tfrac12+4+\tfrac92=9,\qquad
+\tfrac92+16+\tfrac{25}2=33,\qquad
+\tfrac{25}2+36+\tfrac{49}2=73.
+$$
+
+故面积加权平方范数为 $9/2+33+73/2=74$；源为 $1+9+25+49=84$，损失 $10$。
+
+</div>
+
+## 第二十三章　像素内部的分片线性重建与精确再积分
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+源中心为 $1/2,2,7/2$，两侧中心距都是 $3/2$，所以
+
+$$
+d_2^-=(4-1)/(3/2)=2,\quad d_2^+=(7-4)/(3/2)=2.
+$$
+
+斜率为 $(0,2,0)$，中间重建 $q(x)=4+2(x-2)$。两半区间中心是 $3/2,5/2$，平均值分别为 $3,5$，新积分 $3+5=8$ 与原中间像素积分 $2\cdot4=8$ 一致。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+内点两侧差分是 $7,-5$，异号，故 minmod 给零，三段斜率均为零。重建最大亮度为 $9$。若取 $s_2=8$，则中心 $3/2$ 处亮度仍为 $9$，左右端点亮度分别为 $9-4=5$ 和 $9+4=13$。平均值仍为 $9$，却产生了比全部旧亮度更大的值 $13$。平均值守恒与无新极值是两个不同约束。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+源中心为 $1/2,3/2,5/2,7/2$，平均值为 $(2,4,6,8)$，内点斜率均为 $2$。这里 $J$ 两半恰好分别取第二、第三个源像素的一半，所以常数重建平均为 $(4+6)/2=5$。线性重建在两个内点像素完全等于 $2x+1$，真实目标平均为 $2\cdot2+1=5$，因此两种重建在这个特定对称区间恰好都正确。
+
+而 $J'=[0,1/2]$ 位于首像素内，常数与指定的线性重建都给 $2$；真实平均为 $2\cdot(1/4)+1=3/2$。误差 $1/2$ 源于边界设定，而非线性积分公式。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+中间斜率为 $2$，三段重建分别为 $1$、$2x$、$5$。目标平均值逐段计算：
+
+$$
+\begin{aligned}
+v_1&=1,\\
+v_2&=\frac{(1/4)\cdot1+\int_1^{5/4}2x\,dx}{1/2}
+=\frac{1/4+9/16}{1/2}=\frac{13}8,\\
+v_3&=\int_{5/4}^2 2x\,dx+(1/4)\cdot5
+=4-\frac{25}{16}+\frac54=\frac{59}{16},\\
+v_4&=5.
+\end{aligned}
+$$
+
+四个值非减。目标长度为 $(3/4,1/2,1,3/4)$，加权积分
+
+$$
+\frac34+\frac{13}{16}+\frac{59}{16}+\frac{15}4
+=9,
+$$
+
+等于源积分 $1+3+5=9$。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+原平均为 $(1/3,7/3,19/3)$，两侧差分分别为 $2,4$，故中间斜率取 $2$，重建为
+
+$$
+q(x)=\frac73+2(x-\tfrac32)=2x-\frac23.
+$$
+
+子区间 $[1,3/2]$ 的真实平均亮度为
+
+$$
+2\int_1^{3/2}x^2\,dx
+=\frac{2}{3}\left(\frac{27}8-1\right)=\frac{19}{12}.
+$$
+
+常数重建给 $7/3=28/12$，误差 $9/12$；线性平均取中点 $5/4$，值 $5/2-2/3=11/6=22/12$，误差 $3/12$，在这次比较中有所改善。整体误差界取 $H=1,L=3,A=6,B=2$，故 $\int_0^3|q-f|\le(6+12)\cdot1=18$。这是全局保守上界，而不是该具体误差的精确值。
+
+</div>

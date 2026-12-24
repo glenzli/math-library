@@ -99,6 +99,56 @@
       "title": "第十七章　悬臂一端受力时，怎样从边界条件算到任一点挠度"
     },
     {
+      "id": "ideal-beam-buckling-quadratic-forms-and-first-modes",
+      "file": "18_ideal_beam_buckling_quadratic_forms_and_first_modes.md",
+      "title": "第十八章　轴向力不直接横推，为什么仍会使直梁失去二次稳定性"
+    },
+    {
+      "id": "nonuniform-buckling-interface-and-layer-order",
+      "file": "19_nonuniform_buckling_interface_and_layer_order.md",
+      "title": "第十九章　两段刚度不同，界面应该接上哪两条量"
+    },
+    {
+      "id": "saint-venant-torsion-and-prandtl-potential",
+      "file": "20_saint_venant_torsion_and_prandtl_potential.md",
+      "title": "第二十章　同样的转角，截面为什么会沿杆轴翘曲"
+    },
+    {
+      "id": "hollow-section-torsion-and-warping-periods",
+      "file": "21_hollow_section_torsion_and_warping_periods.md",
+      "title": "第二十一章　空心杆多了一圈内壁，为什么不能把应力势也设成零"
+    },
+    {
+      "id": "circular-hole-airy-modes-and-uniaxial-stress",
+      "file": "22_circular_hole_airy_modes_and_uniaxial_stress.md",
+      "title": "第二十二章　平板有一个圆孔，为什么孔边应力不是远处的拉力"
+    },
+    {
+      "id": "circular-hole-displacement-and-biaxial-response",
+      "file": "23_circular_hole_displacement_and_biaxial_response.md",
+      "title": "第二十三章　圆孔解能否绕一圈仍接得回来"
+    },
+    {
+      "id": "bonded-circular-inclusion-under-bulk-loading",
+      "file": "24_bonded_circular_inclusion_under_bulk_loading.md",
+      "title": "第二十四章　圆孔填进另一种材料以后，哪一部分应变会被放大"
+    },
+    {
+      "id": "coated-circular-inclusion-and-bulk-neutrality",
+      "file": "25_coated_circular_inclusion_and_bulk_neutrality.md",
+      "title": "第二十五章　给圆夹杂裹一层材料，能不能让远处察觉不到它"
+    },
+    {
+      "id": "circular-inclusion-in-plane-shear-and-m2-modes",
+      "file": "26_circular_inclusion_in_plane_shear_and_m2_modes.md",
+      "title": "第二十六章　圆夹杂遇到面内剪切，哪几种径向项真正留下"
+    },
+    {
+      "id": "coated-antiplane-modes-neutrality-and-radial-screening",
+      "file": "27_coated_antiplane_modes_neutrality_and_radial_screening.md",
+      "title": "第二十七章　面外剪切只剩一个标量，但环壳并不会抹去所有角向模式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

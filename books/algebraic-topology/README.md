@@ -38,6 +38,20 @@
 30. [两个球面的楔和：平方关系之上的关系](30_wedge_of_spheres_and_low_rational_homotopy.md)
 31. [球面束的 Euler 类怎样进入长正合列](31_thom_class_euler_class_and_integral_gysin_sequence.md)
 32. [透镜空间的整数挠元和模二杯平方](32_lens_spaces_cohomology_and_bockstein_multiplication.md)
+33. [一个积单纯形怎样切开，两条链又怎样洗牌](33_alexander_whitney_and_simplicial_shuffle_maps.md)
+34. [给折线与对角线填出一份自然链同伦](34_eilenberg_zilber_homotopy_and_graded_commutativity.md)
+35. [一份余循环为什么可以看成一张单纯映射](35_simplicial_cocycle_models_and_cohomology_representability.md)
+36. [每个单纯形都能提升，为什么整个空间未必有截面](36_cochain_fibrations_and_explicit_coboundary_torsors.md)
+37. [底图绕一圈，为什么会改变上层提升](37_two_stage_postnikov_models_and_loop_transport.md)
+38. [杯平方怎样把整数提升标签合并](38_cup_square_postnikov_lifts_and_secondary_labels.md)
+39. [映射环面的相对同调与 Wang 正合列](39_mapping_torus_relative_homology_and_wang_sequence.md)
+40. [环面束的整同调与底圆循环覆盖](40_torus_bundle_integral_homology_and_cyclic_covers.md)
+41. [Borsuk–Ulam 的杯积阻碍与对径覆盖](41_borsuk_ulam_projective_cup_powers_and_antipodal_covers.md)
+42. [共半分超平面与离散点云弱平分](42_ham_sandwich_hyperplanes_and_discrete_bisections.md)
+43. [一个空间至少要分成几块才能各自收缩](43_ls_category_cup_length_and_categorical_covers.md)
+44. [给起点和终点选一条路，为什么球面有奇偶之分](44_topological_complexity_zero_divisor_cups_and_spheres.md)
+45. [总空间什么也没留下，球面的圈空间却每隔几维留下一个生成元](45_loop_sphere_path_fibration_and_integral_homology.md)
+46. [每个次数只有一个生成元，整数杯积为什么仍不是幂运算](46_loop_sphere_cup_products_and_divided_powers.md)
 
 第十七章用提升到普遍覆盖的胞腔链计算局部系数，第十八章在实射影空间上比较普通整系数、符号系数与定向局部系数。
 
@@ -58,3 +72,15 @@
 第二十九章引入有理多项式形式和 Sullivan 极小模型的精确输入，逐生成元实现球面及射影空间；第三十章在两个二球面的楔和上找出二次关系与下一层代数制约，并核对有理 Whitehead 方向。
 
 第三十一章从定向圆盘对粘出 Thom 类，经 Euler 乘法得到整数 Gysin 列；第三十二章计算标准透镜空间的整系数挠杯幂，并用模四提升辨认模二的一次类平方。
+
+第三十三章用截取与有向网格路径写出正规化单纯链的 Alexander–Whitney 和 shuffle 映射；第三十四章在格点模型上逐次填出自然链同伦，得到积链的等价与杯积在上同调上的分次交换性。
+
+第三十五章构造余循环的 Eilenberg–Mac Lane 单纯集合，以柱体证明上同调的同伦表示；第三十六章用全上链的 Kan 纤维化逐项计算相对提升、挠子与截面障碍。
+
+第三十七章给两阶段 Postnikov 模型的映射写出回路传递和提升商；第三十八章对杯平方计算其传递具体为两倍杯积，并算出几个有限复形的提升标签。
+
+第四十一章从射影空间双覆盖及杯幂推出 Borsuk–Ulam 和闭覆盖对径结论；第四十二章用参数球面的奇映射证明共同测度半分，并从连续密度过渡到离散严格侧计数。
+
+第四十三章用相对杯积与重心开星夹住范畴数；第四十四章把该障碍用于路径规则，用对角线零因子和显式半圆证明球面拓扑复杂度的奇偶区别。
+
+第四十五章利用路径空间可缩，计算球面圈空间逐层移位的整同调；第四十六章用谱序列微分的导子法则补上其整数杯积。

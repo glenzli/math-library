@@ -32,6 +32,16 @@
 23. [一般紧流形上的 Hodge 分解与 Green 算子](23_compact_hodge_decomposition_via_energy_and_green_operator.md)
 24. [为什么 Kähler 度量把调和形式分成两种次数](24_kahler_identities_and_hodge_bidegrees.md)
 25. [双微分势与紧 Kähler 流形的形式性](25_ddc_lemma_potentials_and_formality.md)
+26. [为什么乘一幂 Kähler 类能跨过中间次数](26_harmonic_lefschetz_strings_and_hard_lefschetz.md)
+27. [正的 Kähler 方向和负的原始方向](27_kahler_surface_hodge_star_and_intersection_signature.md)
+28. [有边界时，哪两种条件能让 Hodge 能量不从边沿漏走](28_hodge_green_forms_and_boundary_conditions.md)
+29. [给每个孔通一个电位，能否读出所有调和环流](29_planar_harmonic_forms_and_capacitance_periods.md)
+30. [把环形区域的孔往边上挪，容量为什么会变大](30_conformal_capacity_of_eccentric_annuli.md)
+31. [两条边界快碰到时，漏过窄缝的能量有多少](31_near_contact_gap_and_capacity_asymptotics.md)
+32. [联络可以换，曲率的迹怎么还代表同一个类](32_chern_weil_curvature_traces_and_transgression.md)
+33. [同为平坦联络，三维的 Chern–Simons 积分为什么能差一个整数](33_chern_simons_gauge_change_and_su2_degree.md)
+34. [两张互不相碰的子流形，怎样用方向图的度数读出链接](34_angular_linking_degrees_and_transverse_fillings.md)
+35. [沿一张子流形做纤维积分，怎样得到其补空间里的链接形式](35_linking_forms_by_fiber_integration_and_meridians.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -54,3 +64,7 @@
 第二十二章从 Clifford 关系得到 Weitzenböck 能量式、Ricci 和常曲率的消失结论；第二十三章用紧嵌入与弱变分逆构造一般紧流形的 Green 算子，证明 Hodge 分解。
 
 第二十四章用局部楔乘与缩并建立 Kähler 恒等式和 Hodge 双次数；第二十五章写出双微分势的 Green 公式，并由两个拟同构证明实 de Rham 代数的形式性。
+
+第二十六章将 Kähler 楔乘和缩并限制到调和形式，逐串证明硬 Lefschetz 定理；第二十七章在复曲面上用 Hodge 星区分正负交叉方向，计算交叉型的惯性指数。
+
+第三十二章用 Bianchi 恒等式和联络路径证明曲率迹形式的 Chern–Weil 传递；第三十三章算出 Chern–Simons 换框的精确项与 $SU(2)$ 度数项，并回到四球面拼接。

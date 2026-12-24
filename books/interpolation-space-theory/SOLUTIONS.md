@@ -1056,3 +1056,359 @@ $$
 **习题 19.5 解。** 因 $I$ 不紧，分解 $K+\alpha I$ 唯一，$\ell$ 因而定义无歧义。任取一个正交归一列 $(e_n)$；它弱趋零，紧性使 $Ke_n$ 强趋零。从而 $\|K+\alpha I\|_\infty\ge\lim_n\|(K+\alpha I)e_n\|=|\alpha|$，所以泛函范数至多一，并在 $I$ 处取到一。用复 Hahn–Banach 定理可将它延拓到 $\mathcal B(H)$。若某份延拓等于 $\operatorname{Tr}(B^*\,\cdot\,)$ 且 $B$ 迹类，它在所有秩一矩阵单位上的零值迫使 $B$ 的每个矩阵元素为零，故在 $I$ 处也应取零，与 $\ell(I)=1$ 矛盾。
 
 </div>
+
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解。** 两个方向分别求几何级数：
+$$
+\|h\|_{\ell^1}
+=\frac{1}{1-2^{-\theta}}+\frac{1}{2^{1-\theta}-1}.
+$$
+第一项含 $j=0$ 和所有正 $j$，当 $\theta\downarrow0$ 时发散，第二项有有限极限。第二项来自 $j<0$，当 $\theta\uparrow1$ 时发散而第一项有限。这与核在两个方向上分别失去指数衰减对应。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解。** 置 $w_k=2^{\theta k}/\max(1,2^k)$，块费用为 $\|u_k\|/w_k$。由三角不等式和 Hölder，
+$$
+\|x\|\le \sum_k\|u_k\|
+\le\|w\|_{\ell^{q'}}\left\|(\|u_k\|/w_k)_k\right\|_{\ell^q}.
+$$
+所以 $\|x\|_{J,d}\ge\|x\|/\|w\|_{\ell^{q'}}$。当 $1<q<\infty$，取 $u_k=w_k^{q'}x/\sum_j w_j^{q'}$，则各项相加等于 $x$，且因 $(q'-1)q=q'$，费用恰为下界。$q=1$ 时，$w$ 的最大值一在 $k=0$ 取得，只在这一块取 $x$ 即达最优；$q=\infty$ 时取 $u_k=w_kx/\sum_jw_j$，费用逐项固定为 $\|x\|/\|w\|_{\ell^1}$。三种情况都得到所求等式，也说明即使同一端点对，$K$ 与 $J$ 的常数也不必相同。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解。** 误差是尾和 $\sum_{|k|>N}u_k$，由 (20.1) 它的 $K$ 二进范数不超过 $\|h\|_{\ell^1}$ 乘尾费用范数。当 $q<\infty$，对两侧几何尾分别求和，得到
+$$
+\left\|x-\sum_{|k|\le N}u_k\right\|_{K,d}
+\le C\|h\|_{\ell^1}
+   \left(\frac{2\,2^{-\alpha q(N+1)}}{1-2^{-\alpha q}}\right)^{1/q}.
+$$
+对于 $q=\infty$，直接对尾费用取上确界，得 $C\|h\|_{\ell^1}2^{-\alpha(N+1)}$。这一端点也收敛，因为题设已经保证具体表示的块费用趋零，并非对所有有限无穷范数表示都有这个性质。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解。** 若 $x=\sum_k u_k$ 于 $A_0+A_1$，端点有界性给 $Tx=\sum_k Tu_k$ 于和空间，因为 $K_B(1,Tz)\le\max(M_0,M_1)K_A(1,z)$。令 $v_\ell=Tu_{\ell+m}$，有
+$$
+J_B(2^\ell,v_\ell)
+\le M_0\max\{\|u_{\ell+m}\|_{A_0},2^\ell(M_1/M_0)\|u_{\ell+m}\|_{A_1}\}
+=M_0 J_A(2^{\ell+m},u_{\ell+m}).
+$$
+乘 $2^{-\theta\ell}$ 就多出 $2^{m\theta}$，移位不改变 $\ell^q$ 范数。对表示取下确界，得 $\|Tx\|_{J,d}\le M_0^{1-\theta}M_1^\theta\|x\|_{J,d}$。若改回 $K$ 二进范数，两次用 (20.2) 即给相同的端点指数和一个只依赖 $\theta$ 的常数。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解。** 在相同的端点范数下，块在价格 $2^k$ 的费用是 $b_k\|v_k\|$，其中 $b_k=2^{-\theta k}\max(1,2^k)$。对每个允许的分解，费用之和至少为 $(\min b_k)\sum_k\|v_k\|\ge(\min b_k)\|x\|$。取一个最小的 $b_k$ 所在位置直接放入 $x$，其余放零，就达到这个下界。当五个价格都趋于零时，最终每个都小于一，成本倍率成为 $(2^k)^{-\theta}$；最便宜的是其中最大的价格，但连这个最大价格也趋零，所以只要 $x\ne0$，最优费用也趋于正无穷。这和允许所有价格、总能选 $2^0=1$ 的情形不同。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解。** $J(t,u)=\max(a,tb)|u|$，所以泛函范数为 $|\gamma|/\max(a,tb)$。两端对偶范数为 $|\gamma_0|/a,|\gamma_1|/b$。拆分 $\gamma=\gamma_0+\gamma_1$ 的费用为 $|\gamma_0|/a+|\gamma_1|/(tb)$，由三角不等式至少为 $\min(a^{-1},(tb)^{-1})|\gamma|$，把 $\gamma$ 全分到更便宜的一端即达下界。这和所算的 $J$ 对偶范数相同，且显示了 $t$ 应出现在倒数位置。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解。** 按上确界的定义，先选 $k_0$ 使 $d_{k_0}>M$。再按单块对偶范数的定义取 $u_{k_0}\in\Delta$，使 $2^{-\theta k_0}J(2^{k_0},u_{k_0})\le1$ 且 $|\ell(u_{k_0})|>M$，其它块取零。因为块费用总和不超过一，任意这样的序列与 $\ell$ 的绝对配对都不超过 $\sum_k d_k c_k\le(\sup_k d_k)\sum_k c_k$。反过来只用一个价格就可接近 $\sup_k d_k$，所以正确的对偶读数是 $\ell^\infty$ 上确界，不是把不同价格的读数加起来。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解。** 第 8 章的二次归一化下，中间 Hilbert 范数是 $\ell^2(w)$ 范数，其中 $w(j)=w_0(j)^{1-\theta}w_1(j)^\theta$。以逐坐标配对识别时，其对偶为 $\ell^2(w^{-1})$：Cauchy–Schwarz 给上界，取与对偶系数成权重反比的向量后用有限部分求和趋于取等。对偶端点的权重分别是 $w_i^{-1}$；在同一 $\theta$ 下作几何插值恰给 $(w_0^{-1})^{1-\theta}(w_1^{-1})^\theta=w^{-1}$。因此在这个二次规范中识别是等距的。未经二次化的 $K$ 费用与 $K_2$ 只满足 $K_2\le K\le\sqrt2K_2$，且第 8 章还有归一化积分常数，所以这个等距不能直接搬到普通 $K$ 范数。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解。** 令 $u=x-x^{(N)}$ 为尾项。因 $x^{(N)}$ 在 $\ell^1$，例 21.3 的下界直接给 $\|u\|_{K,d}\ge1/\theta$。上界也可精确给出：对任意拆分 $x=a+b$，把前 $N$ 坐标同时在 $a,b$ 中置零，得到 $u$ 的一个拆分，且两端范数不增加，所以 $K(t,u)\le K(t,x)$。在 $t=2^k\ge1$，例中整数公式和递减积分比较给
+$$
+t^{-\theta}K(t,x)\le t^{-\theta}\left(1+\frac{t^\theta-1}{\theta}\right)\le1/\theta .
+$$
+在 $t<1$，$t^{-\theta}K(t,x)\le t^{1-\theta}\|x\|_\infty\le1$。因此 $\|u\|_{K,d}=1/\theta$，每次删去有限头部都不降低这个二进无穷范数的远尾下界。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解。** 交空间是 $A_0$。取 $\ell_1(x,y)=y$，其在 $A_1$ 上是范数为一的非零泛函，却在 $\Delta$ 上恒为零。正则性用于让限制 $A_i^*\to\Delta^*$ 为单射：若 $\Delta$ 在 $A_i$ 中稠密，连续泛函在稠密子空间为零就处处为零。这里 $\Delta$ 不在 $A_1$ 中稠密，故会丢失非零方向。若要单独讨论它在交空间上的限制，得到的是零读数，不能一边把它与零识别，一边保留它在原 $A_1^*$ 中的正范数。
+
+</div>
+
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**练习 22.1 解。** 对中间二进单位球上的 $x$，已知 $\|Tb_x\|\le 2^{1+\theta}M_1 t^{-(1-\theta)}$。若 $M_1>0$，可取
+$$
+t\ge\max\left\{1,\left(\frac{2^{2+\theta}M_1}{\epsilon}\right)^{1/(1-\theta)}\right\}.
+$$
+则 $2^{1+\theta}M_1 t^{-(1-\theta)}\le\epsilon/2$，而紧端点中所有 $a_x$ 落在半径 $2^{1+\theta}t^\theta$ 的球内。若 $M_1=0$，该部分误差恒为零，任意取 $t>0$ 即可。紧端点的半径可以依赖给定精度，但不能依赖具体输入。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**练习 22.2 解。** 对 $1=u+v$，有 $a|u|+tb|v|\ge\min(a,tb)$，且把 $1$ 完全放在便宜端点便取等，故 $K(t,1)=\min(a,tb)$。按 $a/b$ 切开积分，在 $\theta=1/3,q=2$ 得
+$$
+\|1\|_{\theta,2}^2=a^{4/3}b^{2/3}\left(\frac{1}{2(2/3)}+\frac{1}{2(1/3)}\right)=\tfrac94 a^{4/3}b^{2/3}.
+$$
+因此精确范数是 $\frac32 a^{2/3}b^{1/3}$，与 (22.3) 完全相等。就仅凭两端范数给出的统一乘积估计而言，这个常数不能普遍降低。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**练习 22.3 解。** 同一拆法 (22.2) 仍有效。当 $t\downarrow0$，仅有界的 $A_0$ 部分的输出范数由 $2^{1+\theta}t^\theta\|T|_{A_0}\|$ 控制，能一致变小。先按精度选一个固定的小 $t$；此时 $\|b_x\|_{A_1}\le2^{1+\theta}t^{\theta-1}$ 可能较大，但仍是与输入无关的有限半径。紧端点 $A_1$ 将这个球的像变成全有界集，再加入小误差即可。这和原证明的区别是价格趋于零，而不是无穷大。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**练习 22.4 解。** 作为 $\ell^2\to B_0$ 算子，尾部乘子范数是 $(N+1)^{-2}$，趋零，故为有限秩截断的范数极限而紧。作为 $\ell^2\to B_1$ 算子，其平方范数为 $\sum_jj^4j^{-4}|x_j|^2=\|x\|_2^2$，即有界且等距（不是紧的）。$q=2$ 的二次归一化中间权重为 $j^{4\theta}$，故尾部的逐坐标放大因子是 $j^{-2(1-\theta)}$。取所有 $j>N$ 的上确界，并在第 $N+1$ 归一基向量上取等，得精确尾范数 $(N+1)^{-2(1-\theta)}$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**练习 22.5 解。** 尾误差为 $(N+1)^{-s(1-\theta)}$。固定 $N$ 时，随着 $\theta\uparrow1$ 该值趋一，所以在整个 $(0,1)$ 上的上确界是一（对 $N\ge1$ 不取到）。限制 $\theta\le1-\delta$ 后，上确界在 $\theta=1-\delta$ 处，等于 $(N+1)^{-s\delta}$。它随 $N$ 趋零，故在离非紧端点至少 $\delta$ 的范围内，有限秩逼近可以对所有参数使用同样的 $N$。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**练习 23.1 解。** 无论权重 $w_i(j)$ 如何，删掉若干坐标只会减小 $\sum_j w_i(j)|x_j|^2$，所以 $\|P_N\|_{B_i\to B_i}\le1$。对任意 $x\in B_0$（事实上任一端都行），平方尾和 $\sum_{j>N}w_0(j)|x_j|^2$ 趋零，所以强收敛。每个 $P_N$ 的范围包含于同一个由前 $N$ 个基向量张成的空间；这些基向量在两端都存在且范数有限。没有用到两权重的可比性。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**练习 23.2 解。** 端点零的逐坐标放大因子是 $j^{-1}$，故有界且因趋零而紧。端点一的因子是 $j^{-1}\sqrt{j^4/j^2}=1$，故有界但不紧。中间归一算子逐坐标的放大因子为 $(j^{-1})^{1-\theta}1^\theta=j^{-(1-\theta)}$，故 (23.2) 给尾误差 $(N+1)^{-(1-\theta)}$。对每个内点参数趋零，而衰减率在接近端点一时变慢。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**练习 23.3 解。** 由式（23.1），误差不超过 $C^{1-\theta}M^\theta N^{-s(1-\theta)}$。因此可取
+$$
+N=\max\left\{1,\left\lceil
+\left(\frac{C^{1-\theta}M^\theta}{\epsilon}\right)^{1/(s(1-\theta))}
+\right\rceil\right\}.
+$$
+使用 $P_N T$ 的秩至多为这个 $N$。这只是保证某个给定近似族达到精度的上界：真实端点误差可以严格小于所用估计，而且另一组秩相近的算子也可能更贴近目标，故不应把它当成必要支出。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**练习 23.4 解。** 在 $B_0$ 中，第一部分是压缩投影，追加项的范数至多 $\|x\|_{B_0}/N$，故一致有界且强趋于恒等。而在 $B_1$ 中，测试 $x=e_1$，追加方向 $e_{N^3}$ 的 $B_1$ 范数为 $N^3$，乘 $N^{-1}$ 后仍为 $N^2$，所以算子范数无界。二次归一化的中间权重是 $j$，故
+$$
+(P_N-I)T x=N^{-1}x_1e_{N^3},\qquad
+\|(P_N-I)T\|_{\ell^2\to (B_0,B_1)_{1/2,2}}=N^{1/2}.
+$$
+最大值在 $x=e_1$ 取得。结论不是 $T$ 失去紧性：它仍为秩一。失效的是「选了在一个端点强收敛的有限秩近似，就能在中间范数逼近」这个推理，原因正是另一端的截断算子范数没有统一控制。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**练习 23.5 解。** 对 $B_1$ 中的紧集 $\overline{T(\operatorname{Ball} A_1)}$ 使用引理 23.1，得 $m_1(N)\to0$；在 $B_0$ 中仍有 $m_0(N)\le \|T\|_{A_0\to B_0}(1+\sup_N\|P_N\|_{B_0\to B_0})$。因此同一个插值乘积估计给 (23.1)，只不过现在趋零的是第二因子。若给出题设的速率，则误差不超过 $M^{1-\theta}C^\theta N^{-s\theta}$。权重在端点一上的指数为 $\theta$，所以衰减指数也从 $s(1-\theta)$ 换为 $s\theta$。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1。** 若 $\operatorname{rank}R<n$，则 $\|T-R\|\le\|T-S\|+\|S-R\|$，对 $R$ 取下确界得 $a_n(T)-a_n(S)\le\|T-S\|$；交换 $S,T$ 即得绝对值。又 $URV$ 仍秩 $<n$，差 $UTV-URV=U(T-R)V$ 的范数至多 $\|U\|\|V\|\|T-R\|$；取下确界得第二式。两式只用范数和秩的基本性质，不需要 Hilbert 内积。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2。** 逐坐标几何平均后是 $(1/2,1/\sqrt2,\sqrt2,1/16)$。排序为 $\sqrt2,1/\sqrt2,1/2,1/16$，所以 $a_3=1/2$，可保留第三、第二坐标。若只取第一、第二，未保留的第三、第四因子最大值为 $\sqrt2$，这才是该截断的实际误差。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3。** 两个共同降序的序列在内点给 $j^{-\gamma}$，其中 $\gamma=(1-\theta)c+\theta d$。秩为至多 $N$ 的最优误差为 $a_{N+1}=(N+1)^{-\gamma}$。所以最少 $N$ 满足 $N+1\ge\epsilon^{-1/\gamma}$，即 $N=\lceil\epsilon^{-1/\gamma}\rceil-1$；直接取这许多最大坐标即可达到。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4。** 两端分别为 $(1,1,1/16,1/16)$ 与 $(1/16,1/16,1,1/16)$。其 $(p,q)$ 两端误差都是 $1/16$，但内点因子为 $(1/4,1/4,1/4,1/16)$，所以 $a_3=1/4,a_4=1/16$。若只给秩二，定理 24.1 已排除误差 $1/16$；必须保留三条出现过端点大因子的坐标，这需要秩三。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5。** 排序不改变乘积。若两个端点的因子乘积都是 $M$，则内点因子的乘积为 $M^{1-\theta}M^\theta=M$，与排列无关。取同一组 $(1,1/4)$、$\theta=1/2$。若两个端点一致排列，内点逼近数是 $(1,1/4)$；若第二端交换，内点成为 $(1/2,1/2)$。最大最小均变化，但两者乘积仍为 $1/4$。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1。** 可取的非零候选为 $2^{-(n-1)}a$ 与 $2^{-(n-1)/2}\sqrt{ab}$。二维项不小于一维项，等价于 $2^{(n-1)/2}\ge\sqrt{a/b}$，也就是允许球数 $2^{n-1}\ge a/b$。若球数还小于轴比，单看最细截面的体积不足以给强于一维长轴的下界。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2。** 目标像是长 $2a$ 的线段，每个半径 $\epsilon$ 球在该直线上的交集是长度至多 $2\epsilon$ 的区间，所以覆盖它必有 $2^{n-1}\epsilon\ge a$。将线段平均切成 $2^{n-1}$ 段，以各段中点为球心，半径 $2^{-(n-1)}a$ 已覆盖。故 $e_n=2^{-(n-1)}a$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3。** 内点因子为 $j^{-\gamma}$，$\gamma=(1-\theta)c+\theta d$。因子本身已从大到小排，$a_n(T_\theta)=n^{-\gamma}$。由推论 25.2，$e_n(T_\theta)\asymp n^{-\gamma}$，所以幂律问题中两种预算的指数一致；是否有常数一的精确等号，不能从熵数的体积论证推出。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4。** 令 $a_0=n-1$，几何均值为 $2^{-(m+1)/2}$。当 $n\ge2$，连续最优轴数 $m_*=\sqrt{2a_0}$ 使 $m/2+a_0/m$ 最小为 $\sqrt{2a_0}$。向上取整至多使该表达式增加 $1/2$，故
+$$
+2^{-\sqrt{2(n-1)}-1}\le \eta_n
+ \le 2^{-\sqrt{2(n-1)}-1/2}.
+$$
+把左边原样送进 $e_n$ 下界，右边乘 $2\sqrt5$ 给上界。主指数为 $-\sqrt{2(n-1)}$，基底为二；$n=1$ 时 $e_1=1/2$。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5。** 记 $G_m=(\prod_{j=1}^m\sigma_j)^{1/m}$。只有 $m=1,\ldots,r$ 的候选为正；对任意 $m<r$，它与 $m=r$ 项的比值为 $(G_m/G_r)\,2^{-(n-1)(1/m-1/r)}$，趋零。因候选有限，充分大的 $n$ 时最大项正是 $G_r\,2^{-(n-1)/r}$。由 (25.2)，$e_n$ 与这个值成常数倍，始终为正；而线性近似可直接取算子本身，$a_n=0$ 对 $n>r$ 成立。
+
+</div>
+
+## 第二十六章
+
+[返回本章](26_entropy_number_budget_calculus_and_finite_rank_covers.md)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** 使用复合规则，
+$$
+ e_{3+4-1}(ST)\le e_3(S)e_4(T)\le\tfrac14\cdot\tfrac15=\tfrac1{20}.
+$$
+两个预算分别为 $2^{3-1}=4$ 与 $2^{4-1}=8$ 个球，组合球数至多 $4\cdot8=32=2^{6-1}$。因熵数定义是下确界，若半径界并未达到，可以用任意稍大的半径构造覆盖，再取极限；上界 $1/20$ 仍成立。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** 和算子覆盖球的球心取三个原覆盖球心之和，故最多 $4\cdot8\cdot2=64=2^6$ 个球，半径不超过
+$$
+ \frac1{10}+\frac1{20}+\frac1{40}=\frac7{40}.
+$$
+对应第七个二进制熵数的上界为 $e_7\le7/40$。乘合的球数并不意味着误差相乘；加法时误差应按三角不等式相加。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** $R=1,\varepsilon=1/2,d=3$，体积下界为 $(1/(1/2))^3=8$。贪心分离点的覆盖上界为
+$$
+ (1+2/(1/2))^3=5^3=125.
+$$
+所以最少覆盖球数介于八与一百二十五之间。这两个通用界不利用具体单位球形状，因此不应将任一端误认为必然精确。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 复秩最多三意味着实维数最多六。若秩为零熵数当然为零，否则使用 (26.2) 得
+$$
+ e_{25}(T)\le4\cdot2\cdot2^{-24/6}=\frac12.
+$$
+若实际为实秩三，指数分母可用三，得到 $e_{25}(T)\le8\cdot2^{-24/3}=1/32$。这一差异完全来自实维数的覆盖体积指数。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** 单位球像是区间 $[-a,a]$，用 $N=2^{n-1}$ 个半径 $\varepsilon$ 的闭区间覆盖至少要求 $2N\varepsilon\ge2a$。将原区间平均分为 $N$ 段并用各段中点作球心，恰好达到 $\varepsilon=a/N$。故
+$$
+ e_n(T)=a2^{-(n-1)},\qquad
+ a_1(T)=a,\quad a_m(T)=0\quad(m\ge2).
+$$
+因此对每个 $m\ge2$，熵数仍严格正而逼近数已等于零，不可能普遍要求 $e_m(T)\le C a_m(T)$，更不可能有逐项双边常数倍比较。不过它并不妨碍由一段逼近数共同控制某个熵数。
+
+</div>
+
+## 第二十七章
+
+[返回本章](27_carl_polynomial_entropy_bounds_from_approximation_numbers.md)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** 代入 $\varepsilon_j=M2^{-4}2^{-(4-j)}$，依次得到 $M/128,M/64,M/32,M/16$。总和为
+$$
+ M\left(\frac1{128}+\frac2{128}+\frac4{128}+\frac8{128}\right)
+ =\frac{15M}{128}<\frac M8=2M2^{-4}.
+$$
+保留末块粗尺度误差的同时，之前各块的误差按几何级数缩小，因此不需为它们再付出一个块数因子。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 令 $k=J-j$，则
+$$
+ \sum_{j=1}^J2^j(J-j)=2^J\sum_{k=0}^{J-1}k2^{-k}
+ <2^J\sum_{k=0}^\infty k2^{-k}=2^{J+1}.
+$$
+若将每个 $2^j$ 都替换为 $2^J$，上界就变成 $2^J\sum_{k=0}^{J-1}k=2^JJ(J-1)/2$，相对原来同阶于 $2^J$ 的成本多出二次的块数因子。该因子来自过于粗暴地给每一块同样的维数预算，而不来自函数实际的覆盖需求。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** 所知最大秩下标 $128=2^7$，正好足够使用定理。取 $\alpha=2,J=7$，
+$$
+ e_{128D_2+1}(T)\le4M2^{-14}=\frac{M}{4096}.
+$$
+对应球数预算为 $2^{128D_2}$。此估计不要求 $m>128$ 后的逼近数满足相同幂律，因为块构造只涉及下标不超过 $128$ 的近似。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** 截取前 $n-1$ 个坐标立即给 $a_n\le n^{-3/2}$；任意更低秩算子在前 $n$ 个坐标张成的空间内有非零核，取其中单位向量，原对角算子在此空间内的最小放大率为 $n^{-3/2}$。故
+$$
+ a_n(T)=n^{-3/2}.
+$$
+第二十五章体积下界取 $m=n$，得 $e_n(T)\ge2^{-(n-1)/n}(n!)^{-3/(2n)}\ge\tfrac12n^{-3/2}$，本章给上界 $e_n(T)\le C_{3/2}n^{-3/2}$。因此幂次达到精确阶。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 定理 27.3 分别给 $e_k(T)\le C_\alpha Mk^{-\alpha}$ 与 $e_\ell(S)\le C_\beta K\ell^{-\beta}$。令 $k=\lfloor(n+1)/2\rfloor$、$\ell=n+1-k$，则 $\ell+k-1=n$ 且各自至少 $n/2$。上一章复合规则得
+$$
+ e_n(ST)\le e_\ell(S)e_k(T)
+ \le 2^{\alpha+\beta}C_\alpha C_\beta MK n^{-(\alpha+\beta)}.
+$$
+如果两算子的非零方向彼此错开，复合甚至可能为零，所以这种上界不自动意味着相同阶的下界。
+
+</div>

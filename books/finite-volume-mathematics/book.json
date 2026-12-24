@@ -94,6 +94,36 @@
       "title": "第十六章　很多格子初始为空，熵下降还能不能给出统一的速度"
     },
     {
+      "id": "moving-cell-geometric-conservation-and-ale-fluxes",
+      "file": "17_moving_cell_geometric_conservation_and_ale_fluxes.md",
+      "title": "第十七章　网格也在移动时，为什么一定要让通量知道格面速度"
+    },
+    {
+      "id": "overlap-remapping-and-convex-entropy-loss",
+      "file": "18_overlap_remapping_and_convex_entropy_loss.md",
+      "title": "第十八章　重新切格时，怎样不改总量，又知道混合抹掉了多少起伏"
+    },
+    {
+      "id": "hydrostatic-reconstruction-and-lake-at-rest-invariance",
+      "file": "19_hydrostatic_reconstruction_and_lake_at_rest_invariance.md",
+      "title": "第十九章　不让湖自己流动：浅水方程的水静力重构"
+    },
+    {
+      "id": "staggered-wet-linearization-and-discrete-wave-energy",
+      "file": "20_staggered_wet_linearization_and_discrete_wave_energy.md",
+      "title": "第二十章　把水位放在格心，把流量放在格面：小波的离散能量"
+    },
+    {
+      "id": "positive-cartesian-diffusion-stencils-and-tensor-cones",
+      "file": "21_positive_cartesian_diffusion_stencils_and_tensor_cones.md",
+      "title": "第二十一章　扩散张量不是沿网格轴的，通量还能全部取正权吗"
+    },
+    {
+      "id": "rational-direction-wide-stencils-and-consistent-diffusion",
+      "file": "22_rational_direction_wide_stencils_and_consistent_diffusion.md",
+      "title": "第二十二章　把网格方向适当加宽，就能表示任意二维正定扩散"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

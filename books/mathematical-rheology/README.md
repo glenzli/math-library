@@ -23,6 +23,14 @@
 15. [同一材料在剪切中有稳态，在持续拉伸中却不一定](15_oldroyd_b_shear_and_planar_extension_threshold.md)
 16. [伸长有上限时，构象为何既不塌陷也不越界](16_fene_p_trace_barrier_and_free_energy.md)
 17. [有限伸长怎样改变剪切、持续拉伸和旧模型的极限](17_fene_p_steady_shear_extension_and_limit.md)
+18. [振荡剪切何时产生两倍频率的法向应力](18_oscillatory_shear_and_second_normal_harmonics.md)
+19. [周期流的构象稳定性要看整周期的伸长](19_periodic_deformation_and_conformation_stability.md)
+20. [从一根受布朗扰动的弹簧，怎样得到闭合的构象方程](20_hookean_brownian_dumbbells_and_exact_moment_closure.md)
+21. [有限伸长的真平均，为什么不能只把平均放入分母](21_fene_equilibrium_and_peterlin_closure_error.md)
+22. [有限高斯构象集合的协方差](22_finite_ensemble_gaussian_conformation_covariance.md)
+23. [平衡构象时间平均与积分相关时间](23_equilibrium_conformation_time_average_and_correlation_time.md)
+24. [Hookean 构象平方时间积分的有限窗指数矩](24_hookean_quadratic_time_integral_and_riccati_transform.md)
+25. [平衡构象时间平均的长窗大偏差](25_hookean_conformation_time_mean_large_deviations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -31,3 +39,9 @@
 各章从所需先修与可检验的例子出发。
 
 第六章从变换域互逆推出有限正谱速率交错；第七章把任意加载的能量账本与频率损耗联系起来。第八章建立连续正谱、幂律记忆及有限窗口截断界；第九章从等间隔松弛样本辨认精确谱，并比较有限噪声下合并近邻速率的可能性。第十、十一章改用对数频率的损耗卷积，区分连续精确数据下的谱唯一性、噪声造成的不稳定和可控的截断误差。第十二章通过复边界值求分数阶 Zener 的正谱、幂律尾部和损耗；第十三章给出正支路的精确线性加载步和时间、谱求积的误差界。
+
+第十八章算出振荡简单剪切的法向直流项与二倍频；第十九章用整周期变形与松弛源刻画构象的稳定阈值。
+
+第二十章从 Hookean 布朗哑铃推出构象矩、正定性与平衡判据；第二十一章精确计算 FENE 平衡径向矩，比较 Peterlin 迹闭合和全张量误差。
+
+第二十二章推导 Hookean 高斯构象的有限独立样本矩误差；第二十三章计算平衡链的二次构象时间相关、平均方差与有效样本数。

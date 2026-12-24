@@ -29,11 +29,30 @@
 21. [从边界放出测地线，怎样数遍内部方向](21_santalo_formula_and_boundary_flux.md)
 22. [把每条纤维压成一点，为什么底面的曲率反而会增大](22_riemannian_submersion_horizontal_connection_and_curvature.md)
 23. [只拉长 Hopf 圆，球面上的哪些截面先变弯](23_hopf_submersion_and_berger_sphere_curvature.md)
+24. [每一点都按自己的倍率放大，曲率如何记账](24_conformal_changes_of_connection_and_curvature.md)
+25. [怎样把常标量曲率问题改写成一个函数方程](25_conformal_laplacian_and_yamabe_variation.md)
+26. [欧氏高维保角图为什么只剩相似和反演](26_flat_conformal_liouville_and_space_form_factors.md)
+27. [原点若不在场，常标量曲率就不止圆球一种](27_radial_yamabe_equation_and_cylindrical_periodic_solutions.md)
+28. [测地线的路线相同，走法却不同](28_projective_geodesic_equivalence_and_affine_parameters.md)
+29. [为什么测地线全画成直线会锁定曲率](29_beltrami_flat_projective_metrics_and_constant_curvature.md)
+30. [非负 Ricci 曲率怎样限制调和一形式](30_bochner_identity_and_harmonic_one_forms.md)
+31. [负 Ricci 曲率为什么排斥连续的等距转动](31_killing_fields_ricci_and_local_jet_rigidity.md)
+32. [测地线互相远离时，为什么仍有一半扰动会收缩](32_constant_negative_curvature_geodesic_flow_jacobi_splitting.md)
+33. [曲率沿路变化时，怎样找到一直收缩的方向](33_pinched_negative_curvature_surface_anosov_via_riccati.md)
+34. [沿法向推出一层薄壳，为什么三次项记着曲面的拓扑](34_parallel_hypersurfaces_and_symmetric_tube_volume.md)
+35. [把一根闭曲线包进圆管，体积和重心为什么都不数弯曲次数](35_curve_normal_disks_and_exact_tube_centroids.md)
+
+36. [空间本身也弯曲时，薄壳体积怎样分辨环境曲率与曲面拓扑](36_space_form_parallel_jacobi_and_surface_tubes.md)
+37. [法空间不只一个方向时，管体积的首个弯曲改正仍是内在曲率](37_higher_codimension_tube_and_scalar_curvature.md)
+
+38. [如果只有两种常主曲率，超曲面为什么只能局部是乘积](38_two_constant_principal_curvatures_and_product_classification.md)
+39. [从一族球面乘积中找出极小成员，为什么能精确数出负变分方向](39_spherical_products_focal_sets_and_clifford_index.md)
+
+40. [知道度量和形算子，何时真的能画出一张超曲面](40_hypersurface_fundamental_theorem_and_flat_ambient_connection.md)
+41. [法方向多了以后，仅知道内在曲率为什么还不足以构造浸入](41_gauss_codazzi_ricci_and_normal_bundle_reconstruction.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
-24. [每一点都按自己的倍率放大，曲率如何记账](24_conformal_changes_of_connection_and_curvature.md)
-25. [怎样把常标量曲率问题改写成一个函数方程](25_conformal_laplacian_and_yamabe_variation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -54,3 +73,13 @@
 第二十二章建立黎曼下沉的水平联络、纤维距离和 O’Neill 曲率公式；第二十三章计算 Hopf 圆丛垂直缩放后的 Berger 球截面与 Ricci 曲率。
 
 第二十四章逐项求共形度量的联络、截面曲率、Ricci 和标量曲率；第二十五章给出共形 Laplace 算子、体积归一变分与圆球解，区分方程、变分和存在性问题。
+
+第三十章比较外微分与联络的两个 Laplace 算子，用 Ricci 控制调和一形式及一次上同调；第三十一章考察相反曲率号下的 Killing 场，并用 Jacobi 方程证明一阶数据的刚性。
+
+第三十二章用常负曲率的横截 Jacobi 方程建立稳定、流向和不稳定分裂；第三十三章用有限终点斜率的一致极限证明夹逼负曲率曲面的 Anosov 性。
+
+第三十六章以常曲率法向 Jacobi 方程推广平行曲面与双侧管体积，由环境曲率、面积与 Euler 示性数给出精确表达；第三十七章在高余维法圆盘束上展开 Weyl 管体积，证明首个曲率改正由内在标量曲率控制，并计算低维及四维产品例子。
+
+第三十八章从 Codazzi 平行主分布和 Gauss 混合曲率恒等式分类两常主曲率的欧氏柱面与球面乘积；第三十九章求球面乘积焦集及极小成员，用完整乘积 Laplace 谱精确计算面积指标与 Jacobi 零度。
+
+第四十、四十一章以平坦扩张联络和闭焊接一形式证明常曲率超曲面与高余维欧氏浸入基本定理，分离法丛 Ricci 兼容、全局周期障碍及最小曲面伴随等距族。

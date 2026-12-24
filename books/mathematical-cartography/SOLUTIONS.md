@@ -1000,3 +1000,462 @@ $$
 若多边形各边都这样处理，给每条边分别用自己的 $L$ 和分划，最后把所有误差上界相加，便得到面积积分的总误差界。原函数仍须在闭区域上可用；采样误差界不能纠正选错极点规范或绕数造成的整球偏差。
 
 </div>
+
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解 18.1。** 设 $x_c=\psi(\varphi_c)$、$G_c=G(\varphi_c)$。割线斜率由中值定理趋于 $g'(x_c)=\sin\varphi_c=:n_c>0$；（18.5）逐点给出极限
+$$
+\rho_c(\varphi)=\frac{G_c}{n_c}e^{-n_c(\psi(\varphi)-x_c)},\qquad
+k_c(\varphi)=\frac{G_c}{G(\varphi)}e^{-n_c(\psi(\varphi)-x_c)}.
+$$
+在任意固定紧纬度区间，$\psi$ 和 $G^{-1}$ 有界，这两个式子的参数连续收敛也给出一致收敛。$k_c(\varphi_c)=1$，且 $\frac{d}{d\varphi}\log k_c=(\sin\varphi-n_c)\psi'(\varphi)$ 在 $\varphi_c$ 为零，导数从负转正。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解 18.2。** 以 $n=n_0$、$D=G_1e^{nx_1}$ 表示（18.5），则 $n\to0$、$D\to a$，而 $\rho=D e^{-n x}/n$。在固定紧图幅内 $x=\psi(\varphi)$ 和 $\lambda$ 都有界。均匀使用 $\sin(n\lambda)/n=\lambda+O(n^2)$，得到横坐标
+$$
+D e^{-nx}\frac{\sin(n\lambda)}{n}\longrightarrow a\lambda .
+$$
+纵坐标是 $\frac Dn(1-e^{-nx}\cos(n\lambda))$。同一紧集上，$e^{-nx}=1-nx+O(n^2)$、$\cos(n\lambda)=1+O(n^2)$，所以纵坐标为 $Dx+O(n)$，一致趋于 $a\psi(\varphi)$。分开看 $\rho(0)=D/n$ 与 $\rho(\varphi)\cos(n\lambda)$ 都趋于正无穷，只有先相减才保留有限的纵向读数。两极不在这里的一致收敛范围内。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解 18.3。** $s k_0$ 在边界为 $s$，在中间唯一极小值处为 $s k_*$。因两侧分别严格递减和严格递增，恰有两个内部单位值要求两个端点都高于 $1$ 且极小值严格低于 $1$，即 $1<s<1/k_*$。若 $s=1$，只有两个边界点为单位值，开区间没有；若 $s=1/k_*$，内部仅极小点为单位值。低于前一临界值时整带低于 $1$，高于后一临界值时整带高于 $1$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解 18.4。** 记 $H_i=g(x_i)-nx_i$。由（18.4），$g-nx$ 在 $[x_1,x_2]$ 严格递增（左端导数可以为零），所以 $H_2>H_1$。改变 $B$ 只加常数 $\log(nB/a)$，整带绝对值最大处必在两端；令两端一个为负、一个为正且绝对值相等，唯一得到
+$$
+B=\frac an\exp\!\left(-\frac{H_1+H_2}{2}\right),
+\qquad
+E=\frac{H_2-H_1}{2}=\frac{(n_0-n)(x_2-x_1)}2.
+$$
+最优性也可由端点差固定推出：任何两读数的最大绝对值至少是两者差的一半，等号恰在这次配平。因 $n\le\sin\varphi_1<n_0$，不可能等于定理 18.2 给出的唯一全体极小解，故 $E>\Delta/2$。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解 18.5。** 球面纵读数对大地纬度的导数是 $\sec\varphi$，所以 $-\rho'=n\rho\sec\varphi$。由（18.2），
+$$
+\frac{k_N}{k_E}=\frac{G\sec\varphi}{M}
+=\frac{N}{M}=\frac{1-e^2\sin^2\varphi}{1-e^2}.
+$$
+$a=5,b=4$ 时 $1-e^2=16/25$，赤道上比值为 $25/16$。只要 $a>b$ 且纬度不在极点，该比值严格大于 $1$。参数 $B$ 同乘两个尺度，在比值中消失；改 $B$ 无法把变形椭圆变圆。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解 19.1。** 设 $A_c=A(\varphi_c)$、$f_c=f(A_c)$。由（19.2）和中值定理，$n_0\to -f'(A_c)/2=:n_c=\sin\varphi_c$，直线趋于 $\ell_c(A)=f_c-2n_c(A-A_c)$。它是 $f$ 在 $A_c$ 的切线，严格凹性给出 $\ell_c(A)>f(A)$ 当 $A\ne A_c$，而 $A=A_c$ 时两者相等。这保证非极点半径 $\sqrt{\ell_c}/n_c$ 合法，且只有 $\varphi_c$ 真尺度。$(\ell_c/f)'$ 在 $A_c$ 为零，因为 $\ell_c=f$、$\ell_c'=f'$；又 $A'(\varphi_c)>0$，所以 $k_E$ 对纬度的导数也为零。南北尺度互为倒数，并在该线上一同取 $1$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解 19.2。** 写 $s=\sin\varphi$，则 $A=a^2s$，$f=a^2(1-s^2)$。两给定点的弦在除以 $a^2$ 后是 $\ell_0/a^2=11/9-s$，即 $n_0=1/2$。式（19.4）变为 $s(11/9-s)=(1-s^2)/2$，即 $s^2-(22/9)s+1=0$。只有
+$$
+s_*=\frac{11-2\sqrt{10}}9
+$$
+落在 $(1/3,2/3)$；另一根大于 $1$。由极小点方程，$m=n_0/s_*=(11+2\sqrt{10})/18$，它约为 $0.96248$，严格小于 $1$。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解 19.3。** 图上是角宽 $nd<2\pi$、外半径 $\rho(u)$、内半径 $\rho(v)$ 的环形扇区。面积为
+$$
+\frac{nd}{2}(\rho(u)^2-\rho(v)^2)
+=\frac d{2n}(\ell(A(u))-\ell(A(v)))
+=d(A(v)-A(u)),
+$$
+最后用 $\ell$ 斜率为 $-2n$。故包括（19.5）在内，每张这样的图都精确保面积。若只把原来两个半径都乘 $r^{-1/2}$ 而扇区角宽不变，图面面积乘以 $1/r$；通常这就不再是等积图。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解 19.4。** 记 $w=\rho(\varphi_0)-y$，由（18.1），$\rho=\sqrt{x^2+w^2}>0$，而 $\theta$ 是 $w+ix$ 在 $(-n\pi,n\pi)$ 内的辐角。由于 $0<n<1$，区间长度小于 $2\pi$，图幅内像点给出唯一这样的读数。于是 $\lambda=\lambda_0+\theta/n$，并由 $n^2\rho^2=L-2n A$ 得
+$$
+A=\frac{L-n^2(x^2+w^2)}{2n}.
+$$
+在 $(-\pi/2,\pi/2)$ 上，$A(\varphi)$ 严格递增且值域为 $(-A_{\mathrm p},A_{\mathrm p})$，所以可用单调求根唯一恢复纬度。给 $\theta$ 额外加上 $2\pi$ 会使经度改变 $2\pi/n$ 并离开取定切缝内的经度范围，不是地图上的同一个逆坐标。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解 19.5。** 记 $q=k_E^2$。两轴尺度为 $\sqrt q,1/\sqrt q$，所以长短轴之比为 $\max(q,1/q)$。边界真尺度图中 $m\le q\le1$，最大轴比 $1/m$ 在 $A_*$ 取得。按定理 6.3，整带最大角误差是
+$$
+2\arcsin\frac{1-m}{1+m}.
+$$
+极小最大图中 $\sqrt m\le q\le1/\sqrt m$，最大轴比 $1/\sqrt m$ 在 $A_1,A_*,A_2$ 都取得。故整带最大角误差变为
+$$
+2\arcsin\frac{1-\sqrt m}{1+\sqrt m}.
+$$
+因 $m<\sqrt m<1$，函数 $z\mapsto(1-z)/(1+z)$ 严格递减，且反正弦严格递增，所以第二个角误差严格更小。
+
+</div>
+
+## 第二十章
+
+[返回第二十章](20_oblique_mercator_and_great_circle_fitting.md#习题)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 这组标架右手，因为 $\mathbf e_1\times(-\mathbf e_3)=\mathbf e_2$。由 (20.2) 得
+$$
+x=-k_0R\operatorname{atan2}(p_3,p_1),\qquad
+y=k_0R\operatorname{arctanh}(p_2).
+$$
+第一式用到了 $p_1>0$，该分支内 $\operatorname{atan2}(-p_3,p_1)=-\operatorname{atan2}(p_3,p_1)$。若令第八章那张图的坐标为 $(x_8,y_8)$，则 $(x_8,y_8)=(y,-x)$。这只是纸面绕原点旋转四分之一圈，尺度 $k_0/\sqrt{1-p_2^2}$ 未变。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** $p$ 离新经度原点的经差为零，且 $n\cdot p=\sin(\pi/6)=1/2$，故 $(x,y)=(0,(R/2)\log3)$。真实横距是 $R\pi/6$，局部长度倍率为 $1/\cos(\pi/6)=2/\sqrt3$。图面对应的横距不同于真实距离，即使中央线的倍率取 $1$；横向积分读到的是逐渐增大的尺度。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 若两点不共线，取垂直于它们张成平面的单位法向 $n=\pm(p_1\times p_2)/|p_1\times p_2|$。所有平方项为零，得到最小值 $0$。反过来，权重均为正使取零必须同时垂直两个向量，所以中央大圆唯一。若两个点重合或对径，则只张成一条直线，垂直它的任意单位法向都使两项为零；去掉互为相反数的重复表示，仍有无穷多条过该对径轴的大圆。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** $z$ 分量成正负对，所以 $xz,yz$ 项抵消，而每个点的 $xy$ 积本来就为零。各对角项给
+$$
+C=\operatorname{diag}\bigl(\tfrac12\cos^2\delta,\ \tfrac12\cos^2\delta,\ \sin^2\delta\bigr).
+$$
+比较末项与前两项，交点为 $\tan\delta=1/\sqrt2$。低于该值时最小特征空间为竖直轴，只有 $\pm\mathbf e_3$；高于该值时为水平平面，任意水平单位法向都最优；正好相等时矩阵为标量矩阵，每个单位方向的代价都相同。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 三个水平角等间隔，故均值为 $\bar p=(0,0,\sqrt3/2)$。不减均值时，$C=\operatorname{diag}(1/8,1/8,3/4)$；代入 (20.3)，最小法向必须水平。减掉均值以后，协方差变为 $C-\bar p\bar p^{\mathsf T}=\operatorname{diag}(1/8,1/8,0)$，最小法向变成竖直。第二个算的是绕经过点群中心的平面怎样最贴合，水平面 $z=\sqrt3/2$ 恰好经过所有点，却不经过球心。如果要求中央线是大圆，就必须用第一个过球心的拟合。
+
+</div>
+
+## 第二十一章
+
+[返回第二十一章](21_minimax_spherical_belts_and_scale_calibration.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 凸包等于 $\{|x_1|+|x_2|+|x_3|\le1\}$：这是包含各带符号单位基向量的凸集；反向可以按 $|x_j|$ 作权重写成带符号单位向量的凸组合，剩余权重给凸包中的原点。因此八个面半空间为 $\sigma_1x_1+\sigma_2x_2+\sigma_3x_3\le1$，其中每个 $\sigma_i\in\{-1,1\}$。所有面的距离都是 $1/\sqrt3$，故 $\rho_*=1/\sqrt3$。删去整体符号的重复后可令 $\sigma_1=1$，共四个法向 $(1,\sigma_2,\sigma_3)/\sqrt3$，对应四条中央大圆。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 八点已经关于原点对称，凸包是 $[-a,a]\times[-b,b]\times[-c,c]$。面距离为 $a,b,c$，所以在 $0<c<b<a$ 时最小距离为 $c$，半带宽角为 $\arcsin c$，唯一的无向最优法向是第三轴。若 $0<b=c<a$，第二轴和第三轴两对面都取等，最优的无向法向正好变成第二轴和第三轴。两轴间的斜向不取等，因为它对应的是棱附近另一张支撑平面，不是这里的最近面。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** $\delta=\pi/6$ 时 $s=2/\sqrt3$。绝对相对误差的最优解为
+$$
+k_0=\frac{2\sqrt3}{\sqrt3+2},\qquad
+\max|k-1|=\frac{2-\sqrt3}{2+\sqrt3}.
+$$
+对数误差的最优解为
+$$
+k_0=\sqrt{\sqrt3/2},\qquad
+\max|\log k|=\tfrac12\log(2/\sqrt3).
+$$
+两种 $k_0$ 都小于 $1$。把中央稍微压短，目的是也让尺度最膨胀的边缘付出更小的偏差。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 均方矩阵为 $\operatorname{diag}(8/11,2/11,1/11)$，所以第三轴的代价为 $1/11$。最窄带的三个法向分量平方都为 $1/3$，代价为 $\sum_jw_j/3=1/3$，确实比均方最优值大。可是均方解的第三个样本有 $|n\cdot p_3|=1$，落在新极点处，最大尺度发散。最窄带解对所有样本只有 $|n\cdot p_j|=1/\sqrt3$，最大倍率为 $k_0\sqrt{3/2}$，是有限的。两种准则优化的东西不同，没有必要用一个数去代替另一个。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 球面上到集合 $G_n$ 的角距离是 $1$-Lipschitz，由三角不等式可知，它在样本点的 $\eta$ 邻域内最多增加 $\eta$，且绝不会超过 $\pi/2$。沿恰当的一条新经线从该点向最近的新极点移动，就能让这个距离以所走角度等量增加，直到极点处饱和；样本在赤道上时任选一侧即可。因此固定法向的保证半带宽角为
+$$
+\min\bigl\{\pi/2,\ \arcsin\rho(n)+\eta\bigr\}.
+$$
+该表达式随 $\rho(n)$ 不减，故对法向也优化时得到 $\min\{\pi/2,\arcsin\rho_*+\eta\}$。若结果为 $\pi/2$，保护所有可能点并不能保证该投影的最大尺度有限。
+
+</div>
+
+## 第二十二章
+
+[返回第二十二章习题](22_cartesian_ellipsoid_normal_height_and_inverse.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** $Aq=(0,-3/25,1/5)$，故 $R=(0,-27/5,36/5)$。从这组直角坐标独立出发，在式 (22.3) 代 $t=20$ 得
+$$
+q(20)=\left(0,\frac{25}{45}\frac{-27}{5},\frac{16}{36}\frac{36}{5}\right)
+      =(0,-3,16/5).
+$$
+它满足椭球边界方程，因为 $9/25+16/25=1$。而 $R$ 有 $F(0)>1$，所以唯一非负根正是 $20$，不需比较任何其他候选足点。负 $Y$ 轴方向给出经度 $\lambda=-\pi/2$（模 $2\pi$）；外法线的竖、横分量绝对值之比为 $(1/5)/(3/25)=5/3$，即 $\tan\varphi=5/3$。最后 $h=20\|(0,-3/25,1/5)\|=4\sqrt{34}/5$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** $\|R\|=\sqrt{4+9+36}=7$。球面时 $F(t)=16\cdot49/(16+t)^2$，因此在 $t\ge0$ 有 $16+t=28$，即 $t_*=12$。足点 $q=(16/28)R=(8,-12,24)/7$，法线高 $h=7-4=3$。由于 $Aq=q/16$，足点法线和 $R$ 共线，两种纬度都为 $\operatorname{atan2}(6,\sqrt{13})$。这是因为 $A$ 恰好是标量矩阵；对真正扁椭球，乘 $A$ 在不同轴缩放不同，不能照抄径向算法。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 对固定非零非极的 $\varphi$，$N$ 是常数。从式 (22.2) 得
+$$
+ |\tan\theta|=\left(1-\frac{e^2N}{N+h}\right)|\tan\varphi|,\qquad
+ \frac{d}{dh}|\tan\theta|=\frac{e^2N|\tan\varphi|}{(N+h)^2}>0.
+$$
+极限是 $|\tan\varphi|$；除非让 $h$ 趋于无穷，比例不等于 $1$。最低比例在 $h=0$ 达到，为 $1-e^2$。故恰当的范围为 $1-e^2\le u<1$；解一次方程得 $h=N(e^2/(1-u)-1)$，在此范围恰非负。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 南极外点的方程是 $4b^4/(b^2+t)^2=1$，故 $t_*=b^2$ 且 $q=(0,0,-b)$，$h=b$；经度无意义。原点则在实体内部。对任一表面点，由
+$$
+ 1=\frac{q_x^2+q_y^2}{a^2}+\frac{q_z^2}{b^2}
+ \le\frac{\|q\|^2}{b^2}
+$$
+知 $\|q\|\ge b$；当且仅当 $q_x=q_y=0$ 才达等，正负两极都达到。外点的问题是投影到凸实体，唯一性由严格的距离平方差保证；原点的问题强制找表面点而非实体点，最近表面点不唯一。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 每次二分保留根，区间长度至多为 $T/2^k$，故 $|\tilde t-t_*|\le T/2^{k+1}$。记 $c_1=c_2=a,c_3=b$。对 $t\ge0$，各分量满足
+$$
+ |q_i'(t)|=\frac{c_i^2|R_i|}{(c_i^2+t)^2}
+       \le\frac{|R_i|}{c_i^2}\le\frac{|R_i|}{b^2}.
+$$
+所以 $\|q'(t)\|\le\|R\|/b^2$。对拟合区间积分，得到 $\|q(\tilde t)-q(t_*)\|\le\|R\||\tilde t-t_*|/b^2$；两距离的差不超过中间两个足点候选的距离，这是反三角不等式。代入区间半宽得到题设误差界。若某次正好命中根，误差就是零。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章习题](23_local_east_north_up_and_curvature_sag.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 由式 (23.1)，
+$$
+ e_E=(-4/5,3/5,0),\quad
+ e_N=(-9/25,-12/25,4/5),\quad
+ e_U=(12/25,16/25,3/5).
+$$
+分别与 $(5,5,5)$ 取内积，得到 $E_{\rm loc}=-1$、$N_{\rm loc}=-1/5$、$U_{\rm loc}=43/5$。原长度平方是 $75$，变换后为 $1+1/25+1849/25=75$。符号不同不妨碍保长，局部方向仍需逐个以轴的朝向解释。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 记 $r=a+h_0$。赤道等高线正是 $Z=0$ 平面中的半径 $r$ 圆；相对起点的单位法线沿径向，东向沿逆时针切线，北向沿正 $Z$。对转角 $\delta$ 的位置做投影，得到
+$$
+ (E_{\rm loc},N_{\rm loc},U_{\rm loc})=(r\sin\delta,\ 0,\ r(\cos\delta-1)).
+$$
+因此 $U_{\rm loc}=-r\delta^2/2+O(\delta^4)$。赤道有 $N_0=a$ 且 $\cos\varphi_0=1$，二阶系数与式 (23.4) 相同；这里对称性还使三阶项消失。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 赤道上 $N_0=a=5$、$M_0=b^2/a=16/5$，加高度后分别为 $6$ 与 $21/5$。同一条经线的弦在经线平面内，故其局部东向分量为零；赤道弦的局部北向分量为零。两个水平分量各随对应小转角以正的一阶系数增加，因而可以在正向各取一个使水平长度为 $d$ 的邻近点。由式 (23.5)，北向下沉绝对值为 $d^2/(2(21/5))+O(d^3)$，东向为 $d^2/(2\cdot6)+O(d^3)$；比值趋于 $6/(21/5)=10/7$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** $d=\sqrt{3^2+4^2}=5$，所以精确值是 $-10+\sqrt{100-25}=-10+5\sqrt{3}$，二次近似是 $-25/(2\cdot10)=-5/4$。精确值减近似值等于 $5\sqrt{3}-35/4<0$。一般而言，只要 $0<d<r$，就有 $\sqrt{r^2-d^2}<r$，从而
+$$
+  |U_{\rm loc}|=\frac{d^2}{r+\sqrt{r^2-d^2}}>\frac{d^2}{2r}.
+$$
+零距离为等号。可见低估不是把某个数取近似时的偶然舍入，而是分母结构决定的。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 同经纬的法线方向不变，$R_1-R_0=(h_1-h_0)e_U$，故三个站心分量是 $(0,0,h_1-h_0)$。一旦换经纬，局部天轴仍然固定在出发点，不能替代目标点处的法线。举例：半径 $a=5$ 的球、两点高度均为 $0$，在赤道取第一点经度 $0$、第二点经度 $\pi/3$。两点高度差为零，但式 (23.2) 直接给 $U_{\rm loc}=5(\cos(\pi/3)-1)=-5/2$。第一个情形的相等不应外推到第二个情形。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+各 $p_i\cdot p_i=1$，任意两个不同标记点点积为 $-1/3$。在 $x=-p_i$ 时，其与 $p_i$ 的点积为负一，而与另外三点的点积都为 $1/3$，故共同最近角距为 $\arccos(1/3)$。四点之和为零，且其三维凸包是正四面体，零在内部，四个面分别由去掉任一点后的三点组成。因此定理 24.2 给全部 Voronoi 顶点正是四个 $-p_i$；没有其他二维支撑面，故没有其他 Voronoi 顶点。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+写 $x=(x_1,x_2,x_3)$，最近于 $e_1$ 等价于 $x_1\ge\max(|x_2|,|x_3|)$，这是从与五个其余标记点比较点积得到的。开半球条件给 $x_1>0$。在 $x_1=1$ 的中心投影平面中，区域是 $-1\le x_2,x_3\le1$ 的正方形，归一化其四顶点得 $(1,\pm1,\pm1)/\sqrt3$。正八面体凸包的每个三角面选取每个坐标轴的一个符号，八个面都是三角形，原点在内部。$n=6$ 给边数 $3\cdot6-6=12$，面数为 $2\cdot6-4=8$，与凸包直接计数一致。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+在 $e_1$ 方向，与第一坐标为正的四个点点积均为 $1/\sqrt3$，与其余四点点积为 $-1/\sqrt3$。因此四个点共同最近，其凸包是立方体的一个正方形二维面。该面在球面上的径向投影为四边形，四个顶点都在同一个空球冠的边界上。选四边形的两条对角线中任意一条均可剖成两个三角形，且它们顶点仍同球冠边界；单从标记点的空球冠数据不能选择哪条对角线，故 Delaunay 多边形的对角线并不唯一。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+棱 $[p_1,p_2]$ 邻接的两个三角面分别缺少 $p_3,p_4$，故由练习 24.1 其外法向为 $-p_3,-p_4$，正是共同边的两个端点。归一化的向量和给弧的等距中点：
+$$
+ \frac{-p_3-p_4}{\|-p_3-p_4\|}=e_1.
+$$
+其中两端点的第一坐标同为 $1/\sqrt3$，其余分量相反。与两标记点点积都为 $1/\sqrt3$，另两点均为负，因此中点确在共同边相对内部。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+三个标记点均在平面 $x_3=0$，故南北极 $\pm e_3$ 与它们的点积都为零，角距离均为 $\pi/2$。这两个极点属于每个闭 Voronoi 区域。因此区域不可能包含在 $x\cdot p_i>0$ 的开半球内，中心投影到 $p_i\cdot y=1$ 时极点处的分母为零。原点不是凸包的三维内部点，找不到一个正半径的欧氏三维球包含于凸包；命题 24.1 的统一正内积下界和有界平面多边形论证失效。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+三个顶点间以四分之一大圆连接，每个顶点的两条切方向是另外两个坐标轴方向，故内角全为 $\pi/2$。由 (25.1) 面积为 $R^2(3\pi/2-\pi)=\pi R^2/2$。对三个坐标分别选正、负符号得到八个面积相同的卦限，合计 $8(\pi R^2/2)=4\pi R^2$，正好全球面积。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+$p_1$ 与另外三点各邻一边，三条内向单位法向为 $(0,1,1)/\sqrt2,(1,0,1)/\sqrt2,(1,1,0)/\sqrt2$。任意两条的点积均为 $1/2$，夹角为 $\pi/3$。由 (25.2) 区域面积为 $R^2(2\pi-3\pi/3)=\pi R^2$，等于全球四分之一。凸包各三角面支撑常数为 $1/3$（练习 24.1），故最坏最近距为 $R\arccos(1/3)$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+从 $x_1\ge|x_2|,|x_3|$ 得四条边的内向法向可按中心投影正方形的循环顺序取 $(1,1,0)/\sqrt2,(1,0,1)/\sqrt2,(1,-1,0)/\sqrt2,(1,0,-1)/\sqrt2$。相邻点积均为 $1/2$，故四个相邻法向夹角都是 $\pi/3$。面积为 $R^2(2\pi-4\pi/3)=2\pi R^2/3$，六区相加为全球。支撑面方向为 $(\pm1,\pm1,\pm1)/\sqrt3$，支撑值均为 $1/\sqrt3$；所以覆盖角为 $\arccos(1/\sqrt3)$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+因为可独立选择每个坐标的符号，给定方向 $x$ 时，最大内积是 $(|x_1|+|x_2|+|x_3|)/\sqrt3$。标记点 $p$ 达到最大值恰当 $x_1,x_2,x_3$ 全部非负，所以其闭区域为第一卦限，与练习 25.1 一致，面积为 $\pi R^2/2$。对任意单位向量，$\sum_j|x_j|\ge(\sum_jx_j^2)^{1/2}=1$，等号恰当只有一个非零坐标。故最小支撑值为 $1/\sqrt3$，最坏角半径为 $\arccos(1/\sqrt3)$。这与正八面体相同，是两个凸包最近支撑面到原点的距离均为 $1/\sqrt3$ 导致的，虽然各个区域面积不同。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+点数四、六、八在 (25.4) 中分别给必要角下界 $\arccos(1/2)$、$\arccos(2/3)$、$\arccos(3/4)$。实际正四面体角为 $\arccos(1/3)$，因 $1/3<1/2$ 而严格大于对应下界。正八面体与正立方体实际角同为 $\arccos(1/\sqrt3)$，因 $1/\sqrt3<2/3<3/4$，也各严格大于点数下界。这些比较仅表明一条简单共同必要界没有被这些规则点组取到；它们不能单独证明某个点数的最优覆盖半径，也不能从下界倒推出具体网格的质量。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** 球冠面积为 $2\pi(1-1/2)=\pi$；向量面积为 $\pi(1-1/4)e_3=3\pi e_3/4$。最优方向为 $e_3$，最小误差 $2(\pi-3\pi/4)=\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** 依正向取 $e_1,e_2,e_3$，三边长均为 $\pi/2$，法线为 $e_3,e_1,e_2$。因此 $M=\pi(e_1+e_2+e_3)/4$，模为 $\pi\sqrt3/4$，最优代表点是 $(e_1+e_2+e_3)/\sqrt3$。区域面积 $\pi/2$，故极小误差
+
+$$
+2\left(\frac\pi2-\frac{\pi\sqrt3}4\right)=\pi\left(1-\frac{\sqrt3}2\right).
+$$
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** 站点为 $a,-a$ 时，最大点积分区为两半球 $x\cdot a\ge0$ 与 $x\cdot a\le0$。二者质量各为 $2\pi$，向量面积分别为 $\pi a,-\pi a$，按命题26.2 更新方向不变。每个半球的最小误差 $2(2\pi-\pi)=2\pi$，总误差为 $4\pi$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 北半球 $M=\pi e_3$。旧代表点与向量面积的点积为 $\pi\cos(\pi/3)=\pi/2$，所以固定区域误差下降量为 $2(\pi-\pi/2)=\pi$。直接核验：旧误差 $4\pi-2(\pi/2)=3\pi$，新误差 $4\pi-2\pi=2\pi$，差为 $\pi$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** 整球的 $\int x\,dA=0$；由旋转与反射对称，$\int x_ix_j dA=0$ 对 $i\ne j$，对角项相等且其和为 $\int|x|^2dA=4\pi$。因此
+
+$$
+m_\rho(S^2)=4\pi,\qquad
+M_\rho(S^2)=c\int_{S^2}x(x\cdot e_3)dA=\frac{4\pi c}3 e_3.
+$$
+
+最优方向为 $e_3$。整球没有边界，普通向量面积公式只给零；现在密度并非常数，加权向量面积非零，不能直接套用原边界公式。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** 两站点之差的模为 $\sqrt2$，所以权重差为
+
+$$
+w_2-w_1=\sqrt2(1-3/2)=-\frac{\sqrt2}{2}.
+$$
+
+第一胞为 $x_1-x_2\ge-\sqrt2/2$，分界小圆在平面 $x_1-x_2=-\sqrt2/2$ 上。第一胞确比半球大，符号与第一权重较高一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 这里 $d=2$，目标 $m_1=\pi$ 给 $\Delta=2(1-1/2)=1$；配合零和得到 $w_1=-1/2,w_2=1/2$。边界阈值 $q=\Delta/2=1/2$。由最小误差公式，
+
+$$
+E_{\min}=4\pi(1+1/4)=5\pi.
+$$
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** 权重全为零时，按 $2\pi/3$ 绕极轴旋转，站点及对应胞被循环交换，因此三个胞面积完全相同。它们分割整球（边界面积为零），每个面积为 $4\pi/3$，符合目标。定理27.2 的正目标条件成立，所有其他实现目标的权重都只是这组权重加公共常数；零和条件强制该常数为零。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** 第一胞为 $x_3\ge(w_2-w_1)/2$。要求其面积为零，等价于阈值至少为一，即 $w_2-w_1\ge2$；等号对应单个北极点，大于二对应空集。第二胞质量均为 $4\pi$。所有差值不小于二均成立，公共加数不改变差值，所以这些不同差值不能通过公共平移互相得到，唯一性失效。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 权重差为 $-1/2$，阈值为 $-1/4$。第一胞面积 $2\pi(1+1/4)=5\pi/2$，第二胞 $3\pi/2$。由梯度公式，
+
+$$
+\nabla\Phi=(\pi/2,-\pi/2).
+$$
+
+第一胞面积过大，应降低 $w_1$、升高 $w_2$；在零和约束下恢复等面积的唯一解为两权重均零。这个方向也就是当前的负梯度方向。
+
+</div>

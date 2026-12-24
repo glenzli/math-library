@@ -23,6 +23,12 @@
 15. [噪声没有固定上界，怎样同时为所有截断设门槛](15_gaussian_noise_simultaneous_spectral_cutoff_bounds.md)
 16. [有限噪声下的标量线性目标、最坏精度与对偶](16_linear_functional_recovery_and_noise_modulus.md)
 17. [高斯噪声下的标量目标、精确线性风险与两点下界](17_gaussian_functionals_and_linear_minimax_risk.md)
+18. [直线积分怎样拼回平面上的图像](18_radon_fourier_slice_and_filtered_backprojection.md)
+19. [方向没有量全，何时看不见，何时只是看不清](19_finite_and_limited_angle_radon_data.md)
+20. [圆盘上的脊多项式与 Chebyshev 投影](20_disk_ridge_polynomials_and_chebyshev_projections.md)
+21. [圆盘 Radon 的奇异值与最优次数截断](21_disk_radon_singular_values_and_optimal_spectral_cutoff.md)
+22. [稀疏凸正则化、软阈值与可核查对偶证书](22_l1_regularization_soft_threshold_and_dual_certificates.md)
+23. [凸 Bregman 误差、源条件与稀疏支撑的定量稳定](23_convex_bregman_source_condition_and_sparse_error_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 

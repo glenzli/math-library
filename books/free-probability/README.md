@@ -27,6 +27,14 @@
 18. [从同一条谱带读出两个投影的和、差和交换子](18_two_projection_blocks_and_spectral_pushforwards.md)
 19. [自由分布能拆成任意多份吗](19_free_infinite_divisibility_and_fock_cumulants.md)
 20. [怎样用一份正谱测度记下自由卷积半群](20_compact_free_levy_pairs_and_compound_poisson_limits.md)
+21. [多型树的根测度与向量 Dyson 方程](21_typed_fock_trees_and_vector_dyson_equation.md)
+22. [两种边权交替时，谱隙和边界原子从哪里来](22_alternating_jacobi_links_spectral_gap_and_boundary_atom.md)
+23. [自由差商、共轭变量与原子障碍](23_free_difference_quotients_conjugate_variables_and_atoms.md)
+24. [自由和的投影、Stam 不等式与半圆平滑](24_free_stam_projection_and_semicircular_smoothing.md)
+25. [词的相乘，为什么会从两端消去相配的张量](25_semicircular_fock_wick_words_and_contractions.md)
+26. [用一份独立半圆噪声，将每个张量等级按幂次缩小](26_free_mehler_semigroup_and_chaos_spectral_gap.md)
+27. [参数一自由泊松的多次乘法卷积与 Fuss–Catalan 矩](27_fuss_catalan_multiplicative_powers_and_moment_growth.md)
+28. [Fuss–Catalan 密度的三角参数与两种谱边缘](28_fuss_catalan_trigonometric_density_and_edge_asymptotics.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -41,3 +49,5 @@
 第十五、十六章补上一般紧支撑自由加法的解析次从属与原子阈值：先在上半平面证明双反馈固定点的唯一性并接回局部反函数，再用边界缩放确定所有留在实轴上的点质量。
 
 第十七章用乘法变换和实轴反演算出自由投影的 Jacobi 谱带与端点原子，区分全迹和角迹。第十八章先分出投影交空间，再从通用二维块把同一份谱推前到和、差与交换子。
+
+第十九至二十二章连接 Fock 实现、自由卷积半群和有类型的树；第二十三、二十四章由自由差商进入自由 Fisher 信息。第二十五、二十六章在完整 Fock 空间中证明 Wick 词乘法、迹正交分解，并以第二份自由半圆变量的旋转压缩构造 Mehler 半群及谱隙。

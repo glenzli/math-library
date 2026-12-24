@@ -134,6 +134,96 @@
       "title": "第二十四章　随机球谐函数的零线，能不能只数大圆上的交点"
     },
     {
+      "id": "spherical-harmonic-excursion-euler-characteristic",
+      "file": "25_spherical_harmonic_excursion_euler_characteristic.md",
+      "title": "第二十五章　球面的弯曲在超阈集合里留下哪一项"
+    },
+    {
+      "id": "spherical-harmonic-critical-counts-and-heights",
+      "file": "26_spherical_harmonic_critical_counts_and_heights.md",
+      "title": "第二十六章　球面上的峰、谷、鞍各有多少，它们出现在哪些高度"
+    },
+    {
+      "id": "uniform-point-pair-distances-and-boundary-correction",
+      "title": "第二十七章　独立撒下两个点，它们相距很近的概率由什么决定",
+      "file": "27_uniform_point_pair_distances_and_boundary_correction.md"
+    },
+    {
+      "id": "pair-selected-chords-and-beta-separation",
+      "title": "第二十八章　穿过两个随机内点的直线，为什么格外偏爱长弦",
+      "file": "28_pair_selected_chords_and_beta_separation.md"
+    },
+    {
+      "id": "random-triangles-in-polygons-and-sylvester-four-points",
+      "file": "29_random_triangles_in_polygons_and_sylvester_four_points.md",
+      "title": "第二十九章　随机三角形的面积与 Sylvester 四点问题"
+    },
+    {
+      "id": "disk-triangle-mean-and-random-simplex-covariance",
+      "file": "30_disk_triangle_mean_and_random_simplex_covariance.md",
+      "title": "第三十章　圆盘随机三角形与面积平方的协方差公式"
+    },
+    {
+      "id": "gaussian-simplex-volumes-and-chi-products",
+      "file": "31_gaussian_simplex_volumes_and_chi_products.md",
+      "title": "第三十一章　高斯单纯形的体积为什么是一串独立长度的积"
+    },
+    {
+      "id": "log-gaussian-simplex-volume-and-fluctuations",
+      "file": "32_log_gaussian_simplex_volume_and_fluctuations.md",
+      "title": "第三十二章　高斯单纯形体积取对数后，为什么只波动到对数尺度"
+    },
+    {
+      "id": "central-hyperplane-chambers-and-cell-bias",
+      "file": "33_central_hyperplane_chambers_and_cell_bias.md",
+      "title": "第三十三章　随机超平面切出格子以后，从名单选和从球面选一样吗"
+    },
+    {
+      "id": "spherical-zero-cell-angles-and-asymptotics",
+      "file": "34_spherical_zero_cell_angles_and_asymptotics.md",
+      "title": "第三十四章　脚下那格通常有多大，为什么平面上恰好多出一个 Beta 参数"
+    },
+    {
+      "id": "gaussian-faces-and-conic-intrinsic-volumes",
+      "file": "35_gaussian_faces_and_conic_intrinsic_volumes.md",
+      "title": "第三十五章　把高斯点投到一只锥上，最后会落在哪一维的面"
+    },
+    {
+      "id": "statistical-dimension-and-face-dimension-variance",
+      "file": "36_statistical_dimension_and_face_dimension_variance.md",
+      "title": "第三十六章　不必真是子空间，也能用高斯投影量出一个平均维数"
+    },
+    {
+      "id": "spherical-cap-measures-and-short-chords",
+      "title": "第三十七章　单位球面上一只小球冠，面积怎样区分弧长和弦长",
+      "file": "37_spherical_cap_measures_and_short_chords.md"
+    },
+    {
+      "id": "spherical-closest-pairs-and-poisson-forest-bounds",
+      "title": "第三十八章　从整把随机点里挑出最近的一对，为什么距离尺度会变",
+      "file": "38_spherical_closest_pairs_and_poisson_forest_bounds.md"
+    },
+    {
+      "id": "spherical-random-covering-radius-and-empty-caps",
+      "file": "39_spherical_random_covering_radius_and_empty_caps.md",
+      "title": "第三十九章　整张单位球面最大的空帽，为什么比固定中心的最近距离多出一个对数"
+    },
+    {
+      "id": "manifold-random-coverings-density-minimum-and-deterministic-nets",
+      "file": "40_manifold_random_coverings_density_minimum_and_deterministic_nets.md",
+      "title": "第四十章　撒点密度不均匀时，最大的几何空洞究竟由哪里决定"
+    },
+    {
+      "id": "manifold-nearest-neighbor-beta-gamma-limits",
+      "file": "41_manifold_nearest_neighbor_beta_gamma_limits.md",
+      "title": "第四十一章　从一个指定位置寻找第几个近邻，为什么出现 Beta 与 Gamma 两种分布"
+    },
+    {
+      "id": "random-quantization-distortion-covariance-and-strong-limit",
+      "file": "42_random_quantization_distortion_covariance_and_strong_limit.md",
+      "title": "第四十二章　用同一批随机样本逼近所有位置，平均最近距离是否也有确定常数"
+    },
+    {
       "id": "solutions",
       "title": "习题解答",
       "file": "SOLUTIONS.md"

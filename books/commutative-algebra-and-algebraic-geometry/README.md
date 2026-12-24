@@ -44,6 +44,20 @@
 - [研究资料与来源](SOURCES.md)
 34. [正则方程的每一阶法向项为什么没有额外关系](34_regular_ideal_graded_ring_and_normal_cone.md)
 35. [吹起的例外除子是怎样从法锥射影化来的](35_blowup_charts_exceptional_divisor_and_normal_line.md)
+36. [法锥退化怎样从一次整体吹起中切出来](36_extended_rees_and_deformation_to_the_normal_cone.md)
+37. [饱和以后才读得出严格变换和真正的极限](37_rees_closures_initial_ideals_and_strict_transforms.md)
+38. [只允许一组指数时，整闭包会补上哪些单项式](38_affine_monoid_rings_and_saturated_cone_normalization.md)
+39. [点上哪些单项式不消失：环面轨道与锥顶的切方向](39_toric_face_orbits_and_the_fixed_point_tangent.md)
+40. [沿射线量阶：怎样看出环面除子是 Cartier 的](40_toric_ray_valuations_and_cartier_support_functions.md)
+41. [截面有多少，把整张扇面的不等式叠在一起](41_toric_section_polytopes_and_lattice_point_bases.md)
+42. [高次上同调藏在哪几条不满足的不等式里](42_toric_cech_weights_and_negative_ray_complexes.md)
+43. [一点吹起后的线丛：什么时候失掉截面，什么时候长出上同调](43_toric_point_blowup_line_bundle_cohomology.md)
+44. [第四十四章　环面除子类群的整格表示：光滑、单纯与有限扭结从哪里来](44_toric_divisor_class_groups_and_q_factoriality.md)
+45. [第四十五章　Cox 分次坐标与零次局部环：怎样从射线变量恢复整个环面扇](45_cox_graded_coordinates_and_degree_zero_charts.md)
+46. [第四十六章　光滑环面概形的对数微分与 Euler 序列：射线除子如何控制切丛](46_toric_logarithmic_differentials_and_euler_sequence.md)
+47. [第四十七章　光滑完备环面曲面的交叉矩阵：射线邻接与吹起如何修改 Chern 数](47_toric_surface_intersections_and_blowup_chern_numbers.md)
+48. [第四十八章　严格支撑函数与单项式射影嵌入：格多面体何时真正给出原概形](48_toric_strict_support_and_monomial_projective_embeddings.md)
+49. [第四十九章　环面曲面的边界正性与丰沛锥：局部交叉数怎样变成全局支撑条件](49_toric_surface_boundary_positivity_and_ample_cones.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -66,6 +80,12 @@
 第三十二章用 Rees 模比较两种过滤，证明 Artin–Rees 引理与有限模完备正合；第三十三章把有限模完备化认作张量换底，说明何时忠实平坦，并计算形式幂级数邻域。
 
 第三十四章从正则序列逐层消去伴随分次的关系，辨认法锥与法向量丛；第三十五章从 Rees 代数的仿射图构造一般吹起、例外概形与其负一次法线丛。
+
+第三十六章把法锥退化辨认为整体吹起的一个开集，算出中心纤维里的射影完备化与无穷远边界；第三十七章区分普通逆像、平坦极限与严格变换，用参数饱和处理多条方程及非约化结构。
+
+接在仿射幺半群环与面轨道之后，第四十章把环面边界除子的 Cartier 条件写成整数线性方程；第四十一章用多面体格点给出各次截面的基，并区分截面环正规与一次生成。
+
+第四十二章把环面除子的每个 Čech 权分量写成熟悉的相对单纯复形；第四十三章在一点吹起的完整扇面上区分常值截面、漏掉的高阶条件与例外曲线带来的高次上同调。
 
 下一批章节依学科主线安排如下。
 

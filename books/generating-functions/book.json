@@ -104,6 +104,166 @@
       "title": "第十八章　去掉根后，为什么不是把有根树数随手除以顶点数"
     },
     {
+      "id": "riordan-arrays-and-binomial-inversion",
+      "file": "19_riordan_arrays_and_binomial_inversion.md",
+      "title": "第十九章　用两列确定一个三角阵：Riordan 乘法与二项反演"
+    },
+    {
+      "id": "riordan-production-matrices-and-catalan-triangle",
+      "file": "20_riordan_production_matrices_and_catalan_triangle.md",
+      "title": "第二十章　从上一行长出下一行：生产矩阵和 Catalan 三角"
+    },
+    {
+      "id": "multivariate-lagrange-good-and-logarithmic-residues",
+      "file": "21_multivariate_lagrange_good_and_logarithmic_residues.md",
+      "title": "第二十一章　多个未知级数相互定义时，怎样直接取系数"
+    },
+    {
+      "id": "typed-labelled-trees-and-multipartite-tree-counts",
+      "file": "22_typed_labelled_trees_and_multipartite_tree_counts.md",
+      "title": "第二十二章　多类带标号的根树：完全多部图的生成树从哪里来"
+    },
+    {
+      "id": "plane-forest-degree-profiles-and-cycle-lemma",
+      "file": "23_plane_forest_degree_profiles_and_cycle_lemma.md",
+      "title": "第二十三章　有序森林的度谱与循环引理"
+    },
+    {
+      "id": "plane-tree-total-depth-and-two-moments",
+      "file": "24_plane_tree_total_depth_and_two_moments.md",
+      "title": "第二十四章　有序树的总深度与前两阶矩"
+    },
+    {
+      "id": "durfee-rectangle-decomposition-and-finite-q-vandermonde",
+      "file": "25_durfee_rectangle_decomposition_and_finite_q_vandermonde.md",
+      "title": "第二十五章　Durfee 矩形怎样将一张分拆图分成两个独立区域"
+    },
+    {
+      "id": "dyson-rank-bivariate-series-and-exact-moments",
+      "file": "26_dyson_rank_bivariate_series_and_exact_moments.md",
+      "title": "第二十六章　Dyson 秩：怎样同时跟踪分拆的最长行与行数"
+    },
+    {
+      "id": "large-polynomial-powers-positive-saddle-and-lattice-support",
+      "file": "27_large_polynomial_powers_positive_saddle_and_lattice_support.md",
+      "title": "第二十七章　大幂次系数的正实鞍点：指数倾斜与系数的尺度函数"
+    },
+    {
+      "id": "uniform-large-power-coefficients-and-lattice-local-limit",
+      "file": "28_uniform_large_power_coefficients_and_lattice_local_limit.md",
+      "title": "第二十八章　大幂次系数的均匀局部极限：高斯因子与格距修正"
+    },
+    {
+      "id": "rook-polynomials-and-ferrers-factorization",
+      "file": "29_rook_polynomials_and_ferrers_factorization.md",
+      "title": "第二十九章　棋盘上的车为什么会生成一个下降阶乘的乘积"
+    },
+    {
+      "id": "hit-polynomials-and-staircase-eulerian-distribution",
+      "file": "30_hit_polynomials_and_staircase_eulerian_distribution.md",
+      "title": "第三十章　多少个指定位置恰好命中：从车数反推完整排列的分布"
+    },
+    {
+      "id": "weighted-worpitzky-and-major-index-series",
+      "file": "31_weighted_worpitzky_and_major_index_series.md",
+      "title": "第三十一章　给有序字排序，怎样得到带权 Worpitzky 恒等式"
+    },
+    {
+      "id": "eulerian-real-roots-and-bernoulli-laws",
+      "file": "32_eulerian_real_roots_and_bernoulli_laws.md",
+      "title": "第三十二章　Eulerian 多项式的负根与下降次数分布"
+    },
+    {
+      "id": "toeplitz-total-nonnegativity-and-convolution",
+      "file": "33_toeplitz_total_nonnegativity_and_convolution.md",
+      "title": "第三十三章　负实根怎样控制 Toeplitz 矩阵的所有子式"
+    },
+    {
+      "id": "sign-variation-diminishing-and-descartes-rule",
+      "file": "34_sign_variation_diminishing_and_descartes_rule.md",
+      "title": "第三十四章　卷积改变变号次数，怎样读出正根界"
+    },
+    {
+      "id": "foata-records-and-weighted-cycle-counts",
+      "file": "35_foata_records_and_weighted_cycle_counts.md",
+      "title": "第三十五章　擦掉循环括号后，为什么会出现上记录"
+    },
+    {
+      "id": "ewens-insertion-and-joint-cycle-factorial-moments",
+      "file": "36_ewens_insertion_and_joint_cycle_factorial_moments.md",
+      "title": "第三十六章　Ewens 插入怎样保留删除一致性与短循环计数"
+    },
+    {
+      "id": "touchard-poisson-moments-and-block-count-roots",
+      "file": "37_touchard_poisson_moments_and_block_count_roots.md",
+      "title": "第三十七章　集合分块、Poisson 矩与 Touchard 根"
+    },
+    {
+      "id": "stam-allocation-and-random-partition-blocks",
+      "file": "38_stam_allocation_and_random_partition_blocks.md",
+      "title": "第三十八章　随机箱子怎样生成带权集合分割"
+    },
+    {
+      "id": "stirling-permutation-insertion-and-second-order-eulerian-roots",
+      "file": "39_stirling_permutation_insertion_and_second_order_eulerian_roots.md",
+      "title": "第三十九章　Stirling 排列的插入规则与二阶 Eulerian 负根"
+    },
+    {
+      "id": "ternary-increasing-trees-and-stirling-partial-gamma-positivity",
+      "file": "40_ternary_increasing_trees_and_stirling_partial_gamma_positivity.md",
+      "title": "第四十章　递增三叉树怎样解释 Stirling 排列的三色平等"
+    },
+    {
+      "id": "alternating-permutations-and-secant-tangent-series",
+      "file": "41_alternating_permutations_and_secant_tangent_series.md",
+      "title": "第四十一章　交错排列：从最大值的位置数出正割与正切"
+    },
+    {
+      "id": "entringer-triangle-and-first-rank-sine-law",
+      "file": "42_entringer_triangle_and_first_rank_sine_law.md",
+      "title": "第四十二章　Entringer 三角：交错排列的第一张牌偏向哪边"
+    },
+    {
+      "id": "marked-word-clusters-and-overlap-equations",
+      "title": "第四十三章　词的标记簇：把相邻的重叠模式一起数",
+      "file": "43_marked_word_clusters_and_overlap_equations.md"
+    },
+    {
+      "id": "word-pattern-first-hit-and-border-moments",
+      "title": "第四十四章　第一回等到一个模式：真正起作用的是前后缀边界",
+      "file": "44_word_pattern_first_hit_and_border_moments.md"
+    },
+    {
+      "id": "schur-finitization-and-gap-two-partitions",
+      "title": "第四十五章　Schur 的有限交错式：相邻部件至少差二的分拆",
+      "file": "45_schur_finitization_and_gap_two_partitions.md"
+    },
+    {
+      "id": "rogers-ramanujan-products-and-continued-fraction",
+      "title": "第四十六章　Rogers–Ramanujan 乘积：从相邻差距走到模五余数",
+      "file": "46_rogers_ramanujan_products_and_continued_fraction.md"
+    },
+    {
+      "id": "bailey-pairs-and-finite-limiting-transformation",
+      "title": "第四十七章　Bailey 对与有限三角变换：一个求和恒等式怎样产生新的恒等式",
+      "file": "47_bailey_pairs_and_finite_limiting_transformation.md"
+    },
+    {
+      "id": "bailey-chains-and-odd-modulus-multisum-products",
+      "title": "第四十八章　Bailey 链与奇模多重和乘积：从一次变换到任意阶恒等式",
+      "file": "48_bailey_chains_and_odd_modulus_multisum_products.md"
+    },
+    {
+      "id": "shifted-unit-bailey-pair-and-parameter-change",
+      "title": "第四十九章　移位单位 Bailey 对：怎样在不改变第二列时交换参数",
+      "file": "49_shifted_unit_bailey_pair_and_parameter_change.md"
+    },
+    {
+      "id": "andrews-gordon-multisums-all-linear-tails",
+      "title": "第五十章　Andrews–Gordon 多重和：所有线性尾如何选择被排除的余数",
+      "file": "50_andrews_gordon_multisums_all_linear_tails.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

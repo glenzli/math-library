@@ -833,3 +833,461 @@ $$
 故 $b_N=2\chi\int_0^T N\sum_j|h_s(j+1)-h_s(j)|^2ds=\chi(\|\phi\|_N^2-\|S_T^N\phi\|_N^2)$。热平均的收敛和 Riemann 和给极限 $\chi(\|\phi\|_{L^2(\mathbb T)}^2-\|S_T\phi\|_{L^2(\mathbb T)}^2)$。对频率为 $\lambda$ 的归一单模式得到 $\chi(1-e^{-2\lambda T})$，与练习 15.2 核对。
 
 </div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**习题 16.1 解。** 接触长度为 $r_L=2,\ r_R=1/2$，总长 $R=3+2+1/2=11/2$。因此密度步差 $\delta=-6/55$，四站均值为
+$$
+(m_1,m_2,m_3,m_4)=\frac1{55}(32,26,20,14).
+$$
+内部向右净流量为两站之差 $6/55$。左接触给 $(1/2)(4/5-32/55)=6/55$；右接触给 $2(14/55-1/5)=6/55$。两者同为正，表示从高密度左库到低密度右库的净传输。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**习题 16.2 解。** 不分水库时，单个位置的上跳总速率为 $u=\gamma_L\alpha+\gamma_R\beta$，下跳为 $v=\gamma_L(1-\alpha)+\gamma_R(1-\beta)$。故稳态占据概率为
+$$
+p=\frac{u}{u+v}=\frac{\gamma_L\alpha+\gamma_R\beta}{\gamma_L+\gamma_R}.
+$$
+左入向右的量 $\gamma_L(\alpha-p)$ 和右出的量 $\gamma_R(p-\beta)$ 相等，都是 $\gamma_L\gamma_R(\alpha-\beta)/(\gamma_L+\gamma_R)$。若只看二态状态变化，$(1-p)u=pv$ 就是其唯一一对转移的详细平衡条件，确实成立。按水库分开看时，这个等式只保证两个通道的总净量为零，不能使每个通道的净量为零。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**习题 16.3 解。** 单位置从内点 $i$ 的吸收概率须满足 $h_{i-1}-2h_i+h_{i+1}=0$。左端方程为 $h_2-h_1-\gamma_Lh_1=0$；右端为 $h_{N-1}-h_N+\gamma_R(1-h_N)=0$。写共同差 $d=h_{i+1}-h_i$，两端给 $h_1=r_Ld$ 和 $h_N=1-r_Rd$，所以 $Rd=1$。这直接得
+$$
+h_i=(r_L+i-1)/R,\qquad
+h_i\longrightarrow\frac{a+x}{1+a+b},\qquad
+NJ\longrightarrow\frac{\alpha-\beta}{1+a+b}.
+$$
+最后两式用 $R/N\to1+a+b$、$(i-1)/N\to x$。正的 $a$ 或 $b$ 会在尺度变大后保留接触造成的落差。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**习题 16.4 解。** 每个对偶位置最终被某个水库吸收；两库同为 $\rho$ 时，不论吸收去向，权重都是 $\rho^{|A|}$。对任意互不相交 $A,B$，用展开式
+$$
+\mathbb E_\pi\!\left[\prod_{i\in A}\eta_i\prod_{j\in B}(1-\eta_j)\right]
+=\sum_{D\subseteq B}(-1)^{|D|}\rho^{|A|+|D|}
+=\rho^{|A|}(1-\rho)^{|B|}
+$$
+得到任意给定占据与空位模式的乘积概率。详细平衡也可逐类检查：内边交换保持粒子数，所以配置权重不变，两向速率相同；一处由空到满把配置权重乘 $\rho/(1-\rho)$，反向速率对正向则乘 $(1-\rho)/\rho$，两者抵消。任一水库均满足这一点。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**习题 16.5 解。** 两位置都占据时内部交换不改变集合，最先的有效动作是两端各速率一的吸收，左右各以 $1/2$ 的概率先发生。若先被右库吸收，剩下的位置在左站一，其到右库的概率是 $1/3$；若先被左库吸收，右站二剩余位置最终去左库的概率也是 $1/3$。因此两左、两右各以 $1/6$ 的概率发生，左右各一的概率是 $2/3$。代入对偶给
+$$
+\mathbb E_\pi[\eta_1\eta_2]=\frac{\alpha^2}{6}+\frac{2\alpha\beta}{3}+\frac{\beta^2}{6}.
+$$
+例如 $\alpha=\beta=\rho$ 时正好回到 $\rho^2$，但两库不同时不能把每个位置的吸收方向分别独立取样。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**习题 17.1 解。** 此时 $R=4,\ \delta=1/8$，站点均值为 $3/8,1/2,5/8$，故单点方差分别为 $15/64,1/4,15/64$。不同位置的分母是 $3$，用 $L_i=i,\ B_j=4-j$ 得
+$$
+C_{12}=-\frac1{96},\qquad C_{13}=-\frac1{192},\qquad C_{23}=-\frac1{96}.
+$$
+总数的方差是对角之和加两倍的不同位置协方差和，即
+$$
+\operatorname{Var}_\pi(\eta_1+\eta_2+\eta_3)
+=\frac{23}{32}-\frac5{96}=\frac23 .
+$$
+只拿单点方差相加会多出 $5/96$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**习题 17.2 解。** 此时两位置状态只有 $(1,2)$，内部交换不能改变它。左、右两种杀死方式的速率加起来为 $\gamma_L+\gamma_R$，稳态方程是 $-(\gamma_L+\gamma_R)C_{12}=\delta^2$，故
+$$
+C_{12}=-\frac{\delta^2}{\gamma_L+\gamma_R}.
+$$
+一般式在 $N=2$ 时 $R-1=r_L+r_R,\ L_1=r_L,\ B_2=r_R$；$r_Lr_R/(r_L+r_R)=1/(\gamma_L+\gamma_R)$，确实一致。注意这里 $\delta=(\beta-\alpha)/(1+r_L+r_R)$ 仍是链中梯度，不是整个水库差。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**习题 17.3 解。** 对常数一的测试，
+$$
+\int_0^1 G(x,y)\,dy=\frac{x(1-x)}2,\qquad
+\int_0^1\!\!\int_0^1 G(x,y)\,dx\,dy=\frac1{12}.
+$$
+总数归一后的方差与把它减去均值后相同，因此极限为
+$$
+\frac{\alpha+\beta}{2}-\frac{\alpha^2+\alpha\beta+\beta^2}{3}
+-\frac{(\beta-\alpha)^2}{12}.
+$$
+前两项是独立近似的极限，真实结果再减掉最后一项。对题给 $\alpha,\beta$，独立近似为 $11/48$，修正为 $1/48$，真实极限为 $5/24$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**习题 17.4 解。** 由 $-\bigl(\sin(\pi x)/\pi^2\bigr)''=\sin(\pi x)$ 且两端为零，Dirichlet 逆作用后得到 $w(x)=\sin(\pi x)/\pi^2$。故
+$$
+\int_0^1\varphi(x)w(x)\,dx=\frac1{\pi^2}\int_0^1\sin^2(\pi x)\,dx
+=\frac1{2\pi^2}.
+$$
+在方差中的非局部修正是 $-(\beta-\alpha)^2/(2\pi^2)$。同密度时水库差为零，有限链的不同位置协方差本就为零，极限自然只剩局部方差。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**习题 17.5 解。** 写 $R_*=1+a+b$。若 $i<j$ 且 $x_i\to x,x_j\to y$，有 $L_i/N\to a+x$、$B_j/N\to b+1-y$、$R/N,(R-1)/N\to R_*$，故
+$$
+NC_{ij}\longrightarrow
+-\left(\frac{\beta-\alpha}{R_*}\right)^2G_{a,b}(x,y),\qquad
+G_{a,b}(x,y)=\frac{(a+\min(x,y))(b+1-\max(x,y))}{R_*}.
+$$
+对 $i>j$ 对称；这里是不同位置的公式，即使它们的缩放坐标最终相同，也不能用来替代单点方差。固定 $0<y<1$，左段斜率 $(b+1-y)/R_*$、右段斜率 $-(a+y)/R_*$，跳变为 $-1$。左端函数值等于 $a$ 乘左段斜率，右端等于 $-b$ 乘右段斜率，恰好是题给的两个 Robin 条件。因此该式仍是 $-d^2/dx^2$ 的 Green 核，只是接触足够慢时，核的端点条件不再是 Dirichlet。
+
+</div>
+
+## 第十八章　线段排斥的高度保序与精确谱隙
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+依次相加占据数得到 $(H_1,H_2,H_3,H_4)=(0,1,1,2)$，另有 $H_0=0,H_5=2$。四个生成元值是向右占据减向左占据，依次为 $(1,-1,1,-1)$。逐边看，边一是 $01$ 只可使 $H_1$ 增加；边二是 $10$ 只可使 $H_2$ 减少；边三是 $01$ 只可使 $H_3$ 增加；边四是 $10$ 只可使 $H_4$ 减少。每次改变的速率是 $1$，给出同一结果。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+开始时 $01\preceq10$。若共享一个无条件换位的时钟，第一次响后两条链分别变成 $10$ 和 $01$，顺序逆转。若用两个方向的钟，向上钟响时只有 $01$ 变成 $10$，两链合在上态；向下钟响时只有 $10$ 变成 $01$，合在下态。同态以后共享更新不会分开。对任何边际，现处于 $01$ 时只有向上钟会使它变化，速率为 $1$；现处于 $10$ 时类似。故只改变两条链的联合运行方式，没有改其单独跳率。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+空位在格点一或三时只能移向格点二，居中时可以往两侧移动，所有方向速率为一。按空位位置 $1,2,3$ 排序，
+$$
+\mathcal L=\begin{pmatrix}-1&1&0\\1&-2&1\\0&1&-1\end{pmatrix}.
+$$
+向量 $(1,1,1)$、$(1,0,-1)$、$(1,-2,1)$ 分别对应特征值 $0,-1,-3$，三者线性独立。于是 $-\mathcal L$ 的谱隙为 $1=2(1-\cos(\pi/3))$，等于定理值。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+沿五条内部边，极端高度差为 $(1,2,2,2,1)$；权重为 $(1/2,\sqrt3/2,1,\sqrt3/2,1/2)$。所以 $D_0=3+2\sqrt3$，$a_{\min}=1/2$，$\lambda=2-\sqrt3$。由（18.4），失配概率至多
+$$
+\min\{1,(6+4\sqrt3)e^{-(2-\sqrt3)t}\}.
+$$
+若直接代入 $t=0$，取最小值是必要的，因为指数上界的前系数大于一。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+将 $\eta_i$ 变为 $\eta'_i=1-\eta_i$，新粒子数为 $N-k$。取补与交换任意相邻坐标可交换，因此生成元（18.1）在取补后仍给对应的排斥链。新高度是 $H'_j=j-H_j$，故原来偏序的方向被反转。又有
+$$
+H'_j-\frac{(N-k)j}{N}
+=-\left(H_j-\frac{kj}{N}\right),
+$$
+正弦权重只依赖 $N$，所以两个粒子数扇区的 $F$ 在取补时精确变号。
+
+</div>
+
+## 第十九章　正弦模态的涨落与线段排斥混合时间
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+令 $\zeta=e^{2\pi\mathrm i/N}$。$N\ge2$，所以 $\sum_{j=0}^{N-1}\zeta^j=0$。取实部再用 $\sin^2(j\pi/N)=(1-\cos(2j\pi/N))/2$ 求和，得到 $N/2$；$j=0$ 的正弦项是零，可以删去。
+
+若 $N$ 为偶数，占据序列 $1010\cdots10$（或其互补）在每条内部边都有不同占据数，且有 $N/2$ 个粒子。因此（19.3）保留全部平方权重，取到 $N/2$。更一般地，取等要求每条内部边都活跃，因为每个 $a_j>0$，删除任何一项都会严格减小。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+$\rho=k/N$，单点占据方差为 $\rho(1-\rho)$。对 $i\ne j$，联合占据概率为 $k(k-1)/(N(N-1))$，减去 $\rho^2$ 后协方差为 $-\rho(1-\rho)/(N-1)$。由于 $\sum_i b_i=0$，有 $\sum_{i\ne j}b_i b_j=-\sum_i b_i^2$，故
+$$
+\operatorname{Var}_\nu F=
+\rho(1-\rho)\frac{N}{N-1}\sum_i b_i^2.
+$$
+由 $\cos^2 u=(1+\cos 2u)/2$ 和 $\sum_{i=1}^N e^{\mathrm i(2i-1)\theta}=0$，得 $\sum_i\cos^2((i-\tfrac12)\theta)=N/2$，所以 $\sum_i b_i^2=N/(2\lambda)$。代入即为 $k(N-k)/(2\lambda(N-1))$。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+这时 $\theta=\pi/2$，只有一个权重 $a_1=1$，两态的 $F$ 分别为 $+1/2,-1/2$。从 $F>0$ 的状态出发，二状态方程给仍在这一状态的概率为 $(1+e^{-2t})/2$：差于 $1/2$ 的部分以速率 $2$ 衰减。于是
+$$
+\mathbb E F=\tfrac12e^{-2t},\qquad
+\operatorname{Var}(F)=\tfrac14(1-e^{-4t}),
+$$
+因为 $F^2$ 恒为 $1/4$。在（19.2）中 $\lambda=2$，$B=1/4$，故非平衡方差界恰为等号。这也与两态上 $\Gamma_F$ 恒为一吻合。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+这是 $\sin(k\theta)=1$ 的情形，且 $N^2\lambda\to\pi^2$。因此 $N^{-2}f_0=1/(N^2\lambda)\to1/\pi^2$。由精确平稳方差式，
+$$
+N^{-3}\operatorname{Var}_\nu F=\frac{1}{8\lambda N(N-1)}
+\longrightarrow \frac{1}{8\pi^2}.
+$$
+初态信号在指数衰减前是 $N^2$ 阶，典型平稳涨落的标准差是 $N^{3/2}$ 阶。对任意时间的方差上界 $B$ 也是 $N^3$ 阶，故从最左态出发的均值要缩小约 $\sqrt N$ 倍，才降到这个共同方差尺度；（19.5）正把此前的信号分离变成混合下界。只比较初始均值和平稳方差还不够，必须同时控制演化中的方差。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+因 $0<k\theta\le\pi/2$，有 $\sin(k\theta)\ge 2k/N$。结合 $B\le k/\lambda$ 和 $N\sqrt\lambda\le\pi$，得到
+$$
+\frac{f_0\sqrt{1-\epsilon}}{\sqrt{8B}}
+\ge \frac{\sqrt{1-\epsilon}}{\sqrt2\,N\sqrt\lambda}\sqrt k
+\ge \frac{\sqrt{1-\epsilon}}{\sqrt2\,\pi}\sqrt k .
+$$
+故可取 $c_\epsilon=\log(\sqrt2\,\pi/\sqrt{1-\epsilon})$。当 $\lambda t<\tfrac12\log k-c_\epsilon$ 时，代入（19.5）会得到 $d(t)>\epsilon$；于是
+$$
+t_{\mathrm{mix}}(\epsilon)\ge
+\lambda^{-1}\max\{0,\tfrac12\log k-c_\epsilon\}.
+$$
+$k$ 固定时，右端最多是常数乘 $N^2$，若括号不正则只给平凡下界；不能由此推出 $N^2\log N$。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1 解。** 单标签从一个顶点出发，每次唯一边钟响铃就切换顶点。时刻 $t$ 在另一顶点的概率等于速率一 Poisson 钟响奇数次的概率。也可设该跨块概率为 $p(t)$，由两状态方程 $p'=1-2p,p(0)=0$ 得
+$$
+ p(t)=(1-e^{-2t})/2.
+$$
+固定一个粒子时 $N=2$、$\rho=1/2$、$\chi=1/4$，$C_B(t)=p(t)$，由 (20.3) 得
+$$
+ \operatorname{Var}J_B(t)=\frac{2\cdot2\cdot(1/4)}{2-1}p(t)=p(t).
+$$
+事实上在交换次数为奇数时，净流为正一或负一且等概率；为偶数时净流为零，这也直接核对了方差。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2 解。** $N=3,|A|=1,|B|=2,\rho=1/3$，所以 $\chi=2/9$。由 (20.5)，$C_B(\infty)=2/3$。固定总数平衡的方差极限为
+$$
+ \frac{2\cdot3\cdot(2/9)}{3-1}\cdot\frac23=\frac49.
+$$
+乘积平衡的相应极限为 $2\cdot(2/9)\cdot(2/3)=8/27$。二者之比为 $3/2=N/(N-1)$，反映固定粒子数对初始占据协方差的修正，而单标签跨块热核量并没有改变。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3 解。** 划分的两块之间只有一条单位速率的边，所以由 (20.5) 得 $C_B'(0)=1$。于是乘积平衡的净流方差原点右导数为 $2\chi$，固定数平衡右导数为 $2N\chi/(N-1)$。也可从短时间只有一次跨边交换的主要概率出发：它在初始两端异质时才改变净流，乘积平衡中这两个相反占据的概率之和恰为 $2\chi$；固定数平衡中该概率为 $2K(N-K)/(N(N-1))=2N\chi/(N-1)$。这与公式完全一致。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4 解。** 非空真的连续区间在环图上有两个边界切口，即两条跨块边，各速率为一。因此 $C_B'(0)=2$，乘积平衡的方差初始增长率为 $2\chi\cdot2=4\chi$。割净流是经过两个边界进入该区间的带符号交换数之和；如果只给其中一条边计算净流，它不再等于该区间的总占据增量，因为另一个切口也能增减区间粒子数。所以不能直接把割净流的方差公式当成任何一条边净流的方差公式。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5 解。** 完全图单位边速率给生成元
+$$
+ (Lh)(x)=\sum_y h(y)-Nh(x).
+$$
+所以在常数方向特征值零，在其计数正交补特征值 $-N$。指数半群为常数投影加 $e^{-Nt}$ 乘该正交补投影，故
+$$
+ p_t(x,y)=\frac1N+e^{-Nt}\left(\mathbf1_{\{x=y\}}-\frac1N\right).
+$$
+跨块时 $x\ne y$，求和得到 $C_B(t)=(|A||B|/N)(1-e^{-Nt})$。固定数平衡净流方差为
+$$
+ \frac{2N\chi}{N-1}C_B(t)=\frac{2\chi|A||B|}{N-1}(1-e^{-Nt}).
+$$
+其原点导数及长期极限均与 (20.5) 的一般结论一致。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1 解。** 将游走位移写为 $X_t=N_+(t)-N_-(t)$，两个 Poisson 变量独立且各参数为 $t$，所以 $\mathbb E X_t=t-t=0$，方差为 $t+t=2t$。特征函数由独立乘积得
+$$
+ \mathbb E e^{\mathrm i\theta X_t}
+ =e^{t(e^{\mathrm i\theta}-1)}e^{t(e^{-\mathrm i\theta}-1)}
+ =e^{-2t(1-\cos\theta)}.
+$$
+两个时钟合并后，总跳数过程速率为二，因此相邻跳跃间等待时间为速率二的指数随机变量，平均值为一半，但取值并非固定为一半。两时钟的下一次事件方向各以一半概率出现。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2 解。** 条件于交换钟，两个最终跨边的标签集合已经确定且不相交，各有 $m$ 个初始独立 Bernoulli 变量。故净流条件律是两个独立 $\operatorname{Binomial}(m,\rho)$ 随机变量之差。其条件特征函数为
+$$
+ \begin{aligned}
+ &(1-\rho+\rho e^{\mathrm i\theta})^m(1-\rho+\rho e^{-\mathrm i\theta})^m\\
+ &=[1-2\rho(1-\rho)(1-\cos\theta)]^m.
+ \end{aligned}
+$$
+因为相减的两变量同分布，条件均值为零，方差为两方差之和，即 $2m\rho(1-\rho)=2m\chi$。这与定理21.1 中条件方差的表达式相同。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3 解。** 当 $\rho=1/2$，$\chi=1/4$，式 (21.3) 给
+$$
+ \operatorname{Var}J(t)\sim\frac12\sqrt{t/\pi},
+ \qquad
+ \sqrt{\operatorname{Var}J(t)}\sim\frac1{\sqrt2}(t/\pi)^{1/4}.
+$$
+因此方差的幂指数为 $1/2$，标准差的幂指数为 $1/4$。净流均值仍为零，不应将标准差的增长解释为平均向某个方向输运粒子。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4 解。** 总跳数 $N_+(t)+N_-(t)$ 服从参数 $2t$ 的 Poisson 分布。恰有一步的概率为 $2te^{-2t}$，此时绝对位移为一；任意样本路径的绝对位移不会超过总跳数。于是
+$$
+ 2te^{-2t}\le\mathbb E|X_t|\le2t.
+$$
+由 $e^{-2t}=1-2t+O(t^2)$，可得 $\mathbb E|X_t|=2t+O(t^2)$。乘 $\chi$ 并使用 (21.2) 得 $\operatorname{Var}J(t)=2\chi t+O(t^2)$。短时间大部分路径根本不跳或只跳一步；长时间存在许多左右跳跃互相抵消，绝对位移典型大小变为平方根时间。因此两种不同时间尺度下的渐近行为并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5 解。** 条件于交换钟，净流等于两个独立同分布二项变量之差，交换两个变量不改变联合分布，因此条件律关于零对称。无条件分布作为这些对称条件律的混合，仍关于零对称。又 $|J(t)|$ 不超过指定边在该时段内的 Poisson 响铃数（每次增量模最多为一），故所有固定正整数阶矩都存在。对奇数 $k$，对称性给 $\mathbb E[J(t)^k]=\mathbb E[(-J(t))^k]=-\mathbb E[J(t)^k]$，所以为零。
+
+这并不足以证明归一化极限正态。例如等概率取 $-1,1$ 的变量具有均值零、方差一且所有奇数阶矩为零，却不是正态变量。即使已知归一化净流方差趋一，仍需证明分布收敛以及识别其极限；方差恒等式只确定二阶尺度。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1 解。** 这里 $r=\min(2,2)=2$，由 (22.8) 得
+$$
+ (\lambda_0,\lambda_1,\lambda_2)=(0,1,3/2),\quad
+ (d_0,d_1,d_2)=(1,4-1,6-4)=(1,3,2).
+$$
+总重数 $1+3+2=6=\binom42$，与四点中选两个粒子位置的配置空间维数一致。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2 解。** $S\mapsto E\setminus S$ 将四粒子的配置双射到单空位配置，交换粒子与空位变成空位向任一其他点跳跃，速率仍为 $1/5$。所以 $r=1$、$-L$ 特征值为零与一，对应重数一、四。若每条交换速率改为一，新生成元为旧生成元的五倍，故特征值变为零与五，重数保持一和四。这正说明谱隙的数值需要结合时间速率规范。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3 解。** 此时 $m-2k=6-4=2>0$。引理22.1 给
+$$
+ D_3U_2-U_1D_2=2I,qquad
+ \|U_2f\|^2=\|D_2f\|^2+2\|f\|^2.
+$$
+若 $U_2f=0$，右侧非负且第二项只有在 $f=0$ 时才为零，故 $U_2$ 单射。对 $H_2=\ker D_2$，由 $D_2$ 是单射 $U_1$ 的伴随，秩为 $\dim V_1=6$，故 $\dim H_2=\binom62-\binom61=15-6=9$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4 解。** 由 (22.6)，$k=3,j=1,m=8$ 时代入得到
+$$
+ D_3h_3=(3-1)(8-3-1+1)h_2=10h_2 .
+$$
+由定义 $h_3=U_2h_2$，所以 $U_2D_3h_3=10h_3$。再代入 (22.7)，
+$$
+ -Lh_3=\frac{3(8-3+1)-10}{8}h_3=h_3.
+$$
+这与 (22.8) 的 $j=1$ 指数 $1\cdot(8-1+1)/8=1$ 相同。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5 解。** 只有一个粒子时配置空间就是 $E$，$r=1$，所以谱为零（重数一）及一（重数 $m-1$）。对点 $i$ 的函数直接计算
+$$
+ Lf(i)=\frac1m\sum_{j\ne i}(f(j)-f(i))
+      =\bar f-f(i),
+ \quad \bar f=\frac1m\sum_jf(j).
+$$
+因此 $f$ 分解为常数 $\bar f$ 及衰减指数一的中心化部分，$P_tf=\bar f+e^{-t}(f-\bar f)$。由此 $\operatorname{Var}_\pi(P_tf)=e^{-2t}\operatorname{Var}_\pi(f)$，而 $-Lf=f-\bar f$ 给 $\mathcal E(f,f)=\langle f,f-\bar f\rangle_\pi=\operatorname{Var}_\pi(f)$，两条 (22.9) 均取等。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1 解。** 由上一章练习22.1，非零特征值为一和 $3/2$，重数分别为三和二，故 (23.1) 给
+$$
+ \chi^2(t)=3e^{-2t}+2e^{-3t}.
+$$
+在 $t=0$ 时等于 $3+2=5$。状态数为 $\binom42=6$，确定初态对均匀平衡的卡方距离正为 $6-1=5$，与公式吻合。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2 解。** 卡方距离中的衰减指数是原生成元相应正谱值的两倍，因为定义中密度误差取平方，谱迹关系使用 $P_{2t}$。在 $t=\log2$ 时，
+$$
+ \chi^2(t)=3e^{-2\log2}+2e^{-3\log2}
+ =3/4+2/8=1 .
+$$
+因此 $d_{\rm TV}(\log2)\le\tfrac12\sqrt1=1/2$。这是由卡方距离给的上界，不必等于真实总变差距离。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3 解。** 在 (23.5) 中取 $\theta=1/2$、$c=\log8$，于是
+$$
+ \frac{e^{-2c}}{\theta^2(1-\theta)^2}
+ =\frac{1/64}{1/16}=\frac14.
+$$
+所以 $\liminf_{m\to\infty}d_{\rm TV}(\tfrac12\log m-\log8)\ge3/4$。即对充分大的系统，前侧这段时间仍能与均匀平衡以较大的总变差区别开来；这是下界而不是精确窗口曲线。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4 解。** 对固定起点 $i$，以每个状态 $j$ 的指示函数代入半群公式，得
+$$
+ P_t(i,j)=\frac1m+e^{-t}(\mathbf1_{\{j=i\}}-1/m).
+$$
+因此到均匀平衡的距离为
+$$
+ d_{\rm TV}(t)=\tfrac12 e^{-t}
+       [(1-1/m)+(m-1)/m]
+       =(1-1/m)e^{-t}.
+$$
+对固定 $\eta\in(0,1)$，达到阈值的时间为 $\max(0,\log((1-1/m)/\eta))$，随 $m\to\infty$ 只趋于常数 $\log(1/\eta)$。这里粒子比例趋零，不满足定理23.2 与23.4 中严格正密度的联合假设，故没有 $(1/2)\log m$ 的总变差混合窗。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5 解。** 将速率由 $1/m$ 改为 $2/m$，整个生成元由 $L$ 改为 $\widetilde L=2L$，转移半群 $\widetilde P_t=P_{2t}$。所以对应总变差距离 $\widetilde d(t)=d_{\rm TV}(2t)$，混合阈值时间恰为旧时间的一半。由正文的正密度结论，
+$$
+ \widetilde t_{\rm mix}^{(m)}(\eta)
+ =\tfrac12 t_{\rm mix}^{(m)}(\eta)
+ =\tfrac14\log m+O_{\theta,\eta}(1).
+$$
+同时 $-\widetilde L$ 的谱隙为二，而不是一。配置空间和粒子比例未变，但时间尺度加速，故引用特征值或混合时间时必须明确交换速率的规范。
+
+</div>

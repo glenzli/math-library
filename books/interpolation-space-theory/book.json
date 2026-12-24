@@ -109,6 +109,46 @@
       "title": "第十九章　所有有限块都能读出一个矩阵，无限维对偶究竟是哪一类算子"
     },
     {
+      "id": "dyadic-j-method-and-k-equivalence",
+      "file": "20_dyadic_j_method_and_k_equivalence.md",
+      "title": "第二十章　用二进小块重写实插值的拆分"
+    },
+    {
+      "id": "real-interpolation-duality-and-endpoints",
+      "file": "21_real_interpolation_duality_and_endpoints.md",
+      "title": "第二十一章　实插值的对偶：为什么价格要倒过来"
+    },
+    {
+      "id": "compact-interpolation-with-one-common-endpoint",
+      "file": "22_compact_interpolation_with_one_common_endpoint.md",
+      "title": "第二十二章　单端紧性怎样越过中间空间"
+    },
+    {
+      "id": "finite-rank-interpolation-and-diagonal-compactness",
+      "file": "23_finite_rank_interpolation_and_diagonal_compactness.md",
+      "title": "第二十三章　用有限秩截断证明两对空间之间的插值紧性"
+    },
+    {
+      "id": "diagonal-approximation-numbers-and-interpolation-rank-budgets",
+      "file": "24_diagonal_approximation_numbers_and_interpolation_rank_budgets.md",
+      "title": "第二十四章　有限秩预算怎样随插值改变"
+    },
+    {
+      "id": "ellipsoid-entropy-numbers-and-sharp-decay-scales",
+      "file": "25_ellipsoid_entropy_numbers_and_sharp_decay_scales.md",
+      "title": "第二十五章　用多少个球盖住一个椭球"
+    },
+    {
+      "id": "entropy-number-budget-calculus-and-finite-rank-covers",
+      "file": "26_entropy_number_budget_calculus_and_finite_rank_covers.md",
+      "title": "第二十六章　有限个球的覆盖预算，如何经过算子加法与复合"
+    },
+    {
+      "id": "carl-polynomial-entropy-bounds-from-approximation-numbers",
+      "file": "27_carl_polynomial_entropy_bounds_from_approximation_numbers.md",
+      "title": "第二十七章　不增加对数损失：从线性秩误差推到熵数幂律"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

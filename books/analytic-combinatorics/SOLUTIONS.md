@@ -1190,3 +1190,1403 @@ $$
 **习题 21.5 解。** $(1+xy)^n=\sum_{j=0}^n\binom nj x^j y^j$，所以仅当 $k=l=j$ 且 $0\le j\le n$ 时非零，值为 $\binom nj$。中央系数 $\binom n{n/2}=2^n\sqrt{2/(\pi n)}(1+O(n^{-1}))$。两坐标始终相同，协方差在方向 $(1,-1)$ 为零，真正波动只有一维；尽管中心属于线段的相对内部，却不是 $\mathbb R^2$ 中的内部点。二维主式要求满秩协方差，不能读成除以零。
 
 </div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+第一次长度为二的概率是 $1/4$；余下两个标签在条件下构成一个均匀置换，故第二次数到的长度为一的条件概率是 $1/2$。联合概率为 $1/8$。即使给出了完整第一条二循环，补集仍有两个等可能置换：两个固定点或一条二循环；后者即以 $1/2$ 的条件概率出现。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+由独立性，$\mathbb E U^s=\mathbb E(1-U)^s=1/(s+1)$，因此 $\mathbb E p_j^s=(s+1)^{-j}$。交换非负求和与期望得到
+
+$$
+ \mathbb E\sum_{j\ge1}p_j^s
+ =\sum_{j\ge1}(s+1)^{-j}=1/s.
+$$
+
+$s=1$ 时为一，和每条折棒路径的各块总长为一完全相符。此计算不需先排序，因为非负项的和在排序下不变。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+递推给 $\Delta_{n,j}\le\Delta_{n,j-1}+1/n$，故 $\Delta_{n,j-1}\le(j-1)/n$。于是 $|a_{n,j}-p_j|\le U_j\Delta_{n,j-1}+\epsilon_{n,j}/n\le j/n$。对题给的 $n,k$，期望距离至多 $20/1024+2/1024=22/1024$。排序是 $\ell^1$ 距离的收缩，故这个数也是排序后的上界。这里每一项的确定性界与整列的期望界是不同陈述。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+在固定循环型的条件下，置换仍在该共轭类上均匀，因此任意重标号保持条件分布。恰有 $\ell c_\ell$ 个标签位于长度为 $\ell$ 的循环中，所以由标签交换性，标签 $1$ 属于这种循环的概率就是 $\ell c_\ell/n$。若在已有的循环之间均匀选，概率反而是 $c_\ell/\sum_j c_j$。只有所有循环等长等特殊情形，两种权才相同。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+给第一枚随机标签重标号为 $1$ 后，含它的循环长度 $K$ 仍均匀于 $\{1,\ldots,n\}$。第 2 枚标签独立且允许与第一枚相同，所以在条件 $K$ 下同环概率为 $K/n$；取期望得 $(n+1)/(2n)$。另一种写法是先给定全部循环长度，则条件概率等于各归一化长度的平方和。有限样本的平方和期望由此趋于 $1/2$，与第 2 题取 $s=2$ 一致。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+递推给 $q_{1,2}=1,q_{2,2}=1,q_{3,2}=2/3$，故 $q_{4,2}=(2/3+1)/4=5/12$。直接数时全是固定点有 1 种，只有一个二循环有 $\binom42=6$ 种，两个二循环即把四点分成两对，计 $\binom42/2=3$ 种。没有另外的容许类型，所以总数 10、比率 $10/4!=5/12$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+当 $m\ge n/2$ 时，任一置换中至多一条循环长度超过 $m$。因此“存在这样的循环”的概率等于这种循环数量的期望。长度 $\ell$ 的循环期望数为 $1/\ell$：每个固定标签入长 $\ell$ 循环的概率为 $1/n$，所以这种标签的期望总数为 $1$，再除以每条环有 $\ell$ 个标签。对 $\ell>m$ 求和即得精确式。若 $m/n\to x$ 且 $m\ge n/2$，调和和 $\sum_{\ell=m+1}^{n}1/\ell$ 作为 $u^{-1}$ 在 $[x,1]$ 的 Riemann 和趋于 $-\log x$，所以极限为 $1+\log x$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+对 $2<v\le3$，有 $\rho(v-1)=1-\log(v-1)$，故
+
+$$
+ \rho(v)=\rho(2)-\int_2^v\frac{1-\log(u-1)}u\,du
+ =1-\log v+\int_2^v\frac{\log(u-1)}u\,du.
+$$
+
+在 $v=2$ 积分项为零，给回 $1-\log2$；对开区间求导也恢复原延迟方程。超过三时只要把这一段代入新的延迟项，即可继续逐段计算。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+取 $x=1/v$。若 $x\ge1$，显然 $F(x)=1$；若 $0<x<1$，选 $k$ 使 $(1-x/2)^k\le x$，要求头 $k$ 个 $U_j$ 皆在 $[x/2,x]$。此事件概率 $(x/2)^k>0$，每块前部长度不超过 $x$，余棒总长也不超过 $x$，所以保证 $M\le x$，证明 $\rho(v)>0$。另一方面 $\rho$ 随 $v$ 不增。积分关系对整数 $j\ge2$ 给 $j\rho(j)\le\rho(j-1)$，而 $\rho(1)=1$，故 $\rho(j)\le1/j!$。对非整数用单调性得 $\rho(v)\le\rho(\lfloor v\rfloor)\le1/\lfloor v\rfloor!$。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+对 $0<x<1$，$F'(x)=\rho(1/x-1)/x$，由 $\rho$ 在 $[0,\infty)$ 上取值于 $[0,1]$，在 $x\ge\epsilon/2$ 时有 $|F'(x)|\le2/\epsilon$；$F$ 在 $x\ge1$ 为常数，因而可在 $[\epsilon/2,\infty)$ 使用同一 Lipschitz 界。上一章的耦合和取最大值的收缩性给 $\mathbb E|L_n/n-M|=O(\log n/n)$。若 $0<\eta<\epsilon/2$，则
+
+$$
+ F(x-\eta)-\Pr(|L_n/n-M|>\eta)
+ \le\Pr(L_n/n\le x)
+ \le F(x+\eta)+\Pr(|L_n/n-M|>\eta).
+$$
+
+两侧相对 $F(x)$ 的误差由 $2\eta/\epsilon+O(\log n/(n\eta))$ 控制，后项是 Markov 界。令 $\eta=\sqrt{\log n/n}$，且 $n$ 充分大，所求对 $\epsilon\le x\le1$ 一致成立。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 依公式，固定点数 $0,2,4,6$ 对应的对数分别为 $3,2,1,0$。代入得到 $Z_6(u)=15+45u^2+15u^4+u^6$，均匀时总数为 $76$。固定点必须正好是 $1,2$，其余四个标签全配成对，共 $4!/(2^2\,2!)=3$ 种。因此概率是 $3/76$，而不是不指定哪两个点时的 $45/76$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 若 $1$ 不动，删去它以后余下是一份 $n-1$ 点对合，删去的权为 $u$，所以概率是 $uZ_{n-1}(u)/Z_n(u)$。若 $1,2$ 互换，删除该换位的权是 $1$，概率是 $Z_{n-2}(u)/Z_n(u)$。后一条件下每个余下的对合恰有一个原像，条件概率就是自己的权除以 $Z_{n-2}(u)$。标签 $1$ 要么不动，要么恰与另外 $n-1$ 点中的一者互换，事件不交；相加得 $1=(uZ_{n-1}+(n-1)Z_{n-2})/Z_n$，重排即为递推。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 对每个权 $u^f$ 求导等价于任选一个不动点作标记，同时去掉它的因子 $u$。标记的标签有 $n$ 种，其他标签的权和为 $Z_{n-1}$，故 $Z_n'=nZ_{n-1}$。令 $D=u\,d/du$，则 $DZ_n/Z_n=\mathbb E F_n$，$D^2 Z_n/Z_n=\mathbb E F_n^2$，因为单项式经过一次、两次 $D$ 分别乘 $f,f^2$。商法则给 $D(\mathbb E F_n)=\mathbb E F_n^2-(\mathbb E F_n)^2$。当 $n\ge2$ 且 $u>0$ 时，全固定与恰有一个换位都正概率发生，固定点数不同，方差严格正，故均值严格递增。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 约束 $f+2h=5$ 下，$(f,h)$ 只可能为 $(1,2),(3,1),(5,0)$。各联合 Poisson 质量共同含 $e^{-2r-r^2/2}r^5$，剩下的相对权 $2^f/(f!2^h h!)$ 依次是 $1/4,\,2/3,\,4/15$。同乘 $60$ 得 $15:40:16$；归一化后概率分别为 $15/71,40/71,16/71$。公因子已经消去，换任何 $r>0$ 都不会改变结果。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 此处 $Z_4(1)=10$、$Z_3(1)=4$、$Z_2(1)=2$、$Z_1(1)=1$。标记一个单点和一个换位给 $\mathbb E(F_4H_4)=(4)_{\underline3}Z_1/(2Z_4)=6/5$。分别标记单点、换位和两个单点，给 $\mathbb E F_4=8/5$、$\mathbb E H_4=6/5$、$\mathbb E(F_4)_{\underline2}=12/5$。于是 $\operatorname{Var}(F_4)=12/5+8/5-(8/5)^2=36/25$，且 $\operatorname{Cov}(F_4,H_4)=6/5-(8/5)(6/5)=-18/25$。独立地从 $H_4=2-F_4/2$ 得 $\operatorname{Cov}(F_4,H_4)=-\operatorname{Var}(F_4)/2$，核对了数值与符号。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 当 $u=4$，由正根公式，$\alpha=4\sqrt n-8+O(n^{-1/2})$，所以 $\sqrt\alpha/n^{1/4}\to2$。由于正确奇偶类步长为 $2$，$|a_n-\alpha|\le1$（充分大的 $n$），故标准化的点位置趋于零。定理给 $\sqrt\alpha\Pr(F_n=a_n)\to 2\phi(0)$，再除以上述比值，答案是 $\phi(0)=1/\sqrt{2\pi}$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 只在同奇偶的 $a$ 上求和，置 $x_a=(a-\alpha)/\sqrt\alpha$。满足 $|x_a|\le1$ 的这类点相邻间距为 $2/\sqrt\alpha$，数目为 $O(\sqrt\alpha)$。每一点的质量为 $(2/\sqrt\alpha)\phi(x_a)+o(1/\sqrt\alpha)$，误差一致，故总误差为 $o(1)$。主和正是步长 $2/\sqrt\alpha$ 的 Riemann 和，趋于给定积分。局部式的 $2$ 就进入了正确格点的步长，而不是把积分再乘二。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 权为零时规定 $u^0=1$，对 $f>0$ 权为零。若 $n$ 奇数，不可能全部成对，总权为零。若 $n$ 偶数，则 $Z_n(0)=n!/(2^{n/2}(n/2)!)$。分别对两个阶乘用 Stirling，$\sqrt{2\pi n}/\sqrt{\pi n}=\sqrt2$，而指数幂部分是 $n^{n/2}e^{-n/2}$。所以沿偶数的等价式为 $\sqrt2\,n^{n/2}e^{-n/2}$，是把零形式代入推论的两倍。此处没有任何单点 Poisson 变量去平分奇偶类，固定正 $u$ 的假设不能省略。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 两种总权的公共因子相消，$(2-1)\sqrt n=\sqrt n$，常数在指数中差 $-(2^2-1^2)/4=-3/4$，故比值 $\sim\exp(\sqrt n-3/4)$。均匀抽取时每个对合概率为 $1/Z_n(1)$，所以该比值正是 $\mathbb E_{u=1}2^{F_n}$。$2^x$ 严格凸，$n\ge2$ 时 $F_n$ 不是常数，Jensen 不等式是严格的。事实上由正态极限后的矩结论，$\mathbb E_{u=1}F_n\sim\sqrt n$，所以 $n^{-1/2}\log 2^{\mathbb E F_n}\to\log2$，而 $n^{-1/2}\log \mathbb E 2^{F_n}\to1$，二者连对数主增长系数也不同。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** Poisson 中心生成函数为 $e^{\alpha(e^s-1-s)}$，其 $s^4$ 系数是 $\alpha/24+\alpha^2/8$，所以四阶中心矩为 $\alpha+3\alpha^2$。条件质量可写成 $\Pr(A=a)\Pr(2B=n-a)/\Pr(A+2B=n)$。根据全局 Poisson 上界和已证的分母等价式，当 $n$ 够大时分子第二因子与分母的比值由某常数 $C$ 控制（不可能的格点取零）。故 $\mathbb E(F_n-\alpha)^4\le C(\alpha+3\alpha^2)$。再令 $n$ 充分大使 $\alpha\ge1$，用 Markov 不等式除以 $t^4\alpha^2$ 得所求，例如可取 $C_u=4C$。
+
+</div>
+
+## 第二十六章　有界 Dyck 路径：转移矩阵与两道反射墙
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$G_0=1$，所以只有 $D_{0,0}=1$。式（26.1）依次给 $G_1=1/(1-z)$、$G_2=(1-z)/(1-2z)$，所以 $D_{n,1}=1$，$D_{0,2}=1$、$D_{n,2}=2^{n-1}$（$n\ge1$）。高度二以内的单个首返段在去掉两端步后，只能是高度一以内的交替路径，因此任给该段的正半长便有且只有一种。整条路径的各段半长就是 $n$ 的有序正整数分拆；在 $n$ 个单位之间的 $n-1$ 个缝处选切或不切，共 $2^{n-1}$ 种。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+由 $G_2=(1-z)/(1-2z)$，得到 $G_3=(1-2z)/(1-3z+z^2)$，分子分母没有公共根。其系数从 $1,1,2$ 开始，之后按递推 $D_{n,3}=3D_{n-1,3}-D_{n-2,3}$。Fibonacci 数满足 $F_{m+4}=2F_{m+2}+F_{m+1}=3F_{m+2}-F_m$，故取奇数下标也满足同一递推。由于 $F_1=1,F_3=2$，两列从 $n=1,2$ 起一致。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$M=n+1$ 时，$k=0$ 给 Catalan 数。对 $k=-1$，第一项下标是 $-1$，第二项下标为零，合起来减一；其余 $k$ 的两项全越界，所以结果是 $C_n-1$。要达到高度 $n$，必须在第一次下降前用完全部 $n$ 次上升，否则剩余上升不足以把最高点推到 $n$；随后只有连续下降。因此唯一禁路是先连升 $n$ 步、再连降 $n$ 步。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+半长四时，高度上界为 $1,2,3,4$ 的数目依次为 $1,8,13,14$：前两项用首返，第三项用 $F_7=13$，最后一项等于 $C_4=14$。另一方面取 $M=5$ 的双墙式可见，$D_{4,3}=C_4-\binom80=13$。逐次做差得恰为各高度的条数分别是 $1,7,5,1$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+固定高度时，两条端点模态给同一个最大平方特征值 $4\cos^2(\pi/(h+2))$，其权重和严格为正；其余项以较小底数增长，所以比值趋向这个最大值。$h=2$ 时中间项的特征值为零，$n\ge1$ 只剩端点模态，故比值恒为二。$h=3$ 时较大平方特征值为 $(3+\sqrt5)/2$，中间两模态的平方特征值均为 $(3-\sqrt5)/2$；它们的比率是 $(3-\sqrt5)/(3+\sqrt5)<1$，所以相对误差按其 $n$ 次幂衰减。
+
+</div>
+
+## 第二十七章　随机 Dyck 路径的高度尺度与 theta 分布
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+首项是 $L=4\pi^{5/2}e^{-\pi^2}$。令 $a_j=j^2e^{-\pi^2j^2}$，则 $a_{j+1}/a_j=((j+1)/j)^2e^{-\pi^2(2j+1)}\le4e^{-3\pi^2}$ 对所有 $j\ge1$ 成立。所有项为正，故至少有首项；以该比率的等比级数作上界即得 $F(1)\le L/(1-4e^{-3\pi^2})$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+上尾为 $2\sum_{k\ge1}(8k^2-1)e^{-4k^2}$，首项 $L=14e^{-4}$。因为 $8k^2-1\ge7k^2$、$(k+1)^2/k^2\le4$，相邻项比不超过 $r=(32/7)e^{-12}<1$。故 $0\le(1-F(2))/L-1\le r/(1-r)$。这里被估的是从一减去 $F$ 的上尾；（27.1）的首项则是 $F$ 自身的一部分。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+若 $\alpha<1/2$，对任意 $x>0$，充分大时 $h_n\le x\sqrt n$，所以概率上极限不超过 $F(x)$；令 $x\downarrow0$ 得零。若 $\alpha=1/2$，直接得到 $F(c)$。若 $\alpha>1/2$，则任意固定 $x$ 最终都满足 $h_n\ge\lfloor x\sqrt n\rfloor$，概率下极限至少为 $F(x)$；令 $x\to\infty$ 得一。这避免把（27.1）错误地当作对所有随 $n$ 改变的 $x$ 都一致的估计。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+对每个 $k$，$(1-2k^2x^2)e^{-k^2x^2}$ 等于 $x e^{-k^2x^2}$ 的导数。在 $[a,\infty)$ 上可逐项积分：用 $u=kx$ 换元，积分绝对值不超过 $k^{-1}\int_{ka}^\infty(1+2u^2)e^{-u^2}\,du$，随 $k$ 按 Gaussian 尾下降，可加和。因此
+$$
+\int_a^\infty[1-F(x)]\,dx=2a\sum_{k\ge1}e^{-(ka)^2}.
+$$
+右端当 $a\downarrow0$ 时是 $2\int_0^\infty e^{-u^2}\,du=\sqrt\pi$ 的 Riemann 和；可用递减函数的上下矩形界，误差至多 $2a$。左端经单调收敛趋于 $\int_0^\infty(1-F(x))\,dx=\mathbb E Z$。不能直接从零逐项积分，否则每项端点差都是零，绝对积分的总和却不收敛。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+$c\le0$ 时被积随机量有界。若 $c>0$，先在 $[0,Z]$ 积分函数 $2cx e^{cx^2}$，再用非负性换序，得到
+$$
+\mathbb E e^{cZ^2}=1+2c\int_0^\infty x e^{cx^2}(1-F(x))\,dx.
+$$
+由（27.3），无穷远的被积函数（连同 $2c$）渐近于 $8c x^3e^{-(1-c)x^2}$。当 $c<1$ 它可积；当 $c=1$ 它像 $8x^3$ 一样发散；当 $c>1$ 更发散。原点附近不造成问题，因此有限范围正是 $c<1$。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+六步的步前高程依次为 $0,1,2,1,2,1$，总和为 $7$，所以 $A=7$、$B=(7-3)/2=2$。第一次回零发生在末端，分解为 $U(UDUD)D$，其 $P_1=UDUD$ 与空的 $P_2$ 均有 $B=0$，而左段半长 $k=2$。故 (28.2) 同样给 $B=2$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+递推先给 $C_1(q)=1$、$C_2(q)=1+q$、$C_3(q)=1+2q+q^2+q^3$。在 $n=4$ 时四个左段半长分别为 $0,1,2,3$，所以
+$$
+ C_4(q)=C_3(q)+q C_2(q)+q^2 C_2(q)+q^3 C_3(q)
+        =1+3q+3q^2+3q^3+2q^4+q^5+q^6.
+$$
+令 $q=1$ 得十四，正是第四个 Catalan 数。令 $q=0$ 只留下 $B=0$ 的那一条路径 $UDUDUDUD$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+由 $C_3(1)=5$，公式给 $\mathbb EA=4^3/5-6-1=29/5$。另一方面，$C_3(q)$ 表明 $B=0,1,2,3$ 的次数分别为 $1,2,1,1$，相应面积 $2B+3$ 为 $3,5,7,9$。加权平均为 $(3+2\cdot5+7+9)/5=29/5$，吻合。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+奇数时刻的高程至少一，偶数时刻至少零，故和至少 $n$。要取等，偶时刻全为零、奇时刻全为一，正是交替的 $(UD)^n$。另一方面，从起点到时刻 $j$ 至多升 $j$ 格，并且还必须能在余下 $2n-j$ 步回零，所以 $H_j\le\min(j,2n-j)$。各步前上界的和为 $n^2$，只有每项都达上界才取等；这恰是先全部升完再全部降的 $U^nD^n$。$n=0$ 时两种描述都是空路径。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+记树上所求和为 $L(T)$。根本身贡献零。记左、右子树为 $T_\ell,T_r$。左子树内部的每条路径接到根时都多一次左转；若左子树有 $k$ 个结点，总共多 $k$。右子树的起步是向右，不增加左转数。因此
+$$
+ L(T)=L(T_\ell)+L(T_r)+k .
+$$
+首次回零对应的左子树大小就是 $P_1$ 的半长，而空树贡献零。这个递推和初值与 (28.2) 中的 $B$ 完全一致，按结点数归纳即得相等。
+
+</div>
+
+[返回第二十八章习题](28_dyck_area_carlitz_riordan_polynomials_and_exact_mean.md#习题)
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+半长三的五条路径的 $B$ 读数为 $0,1,1,2,3$。因此 $\mathbb EB=7/5$，而 $\mathbb E[B(B-1)]=(0+0+0+2+6)/5=8/5$。这时须加回一次矩：$\mathbb E B^2=8/5+7/5=3$，所以 $\operatorname{Var}(B)=3-(7/5)^2=26/25$。$A=2B+3$，得 $\operatorname{Var}(A)=104/25$。遗漏一次矩会使这个短路径例子给出错误的方差。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+$s^{-4}=(1-4z)^{-2}$，故 $[z^n]s^{-4}=(n+1)4^n$。$(1+s)^{-2}=C(z)^2/4$，再用 $C^2=(C-1)/z$ 得系数为 $C_{n+1}(1)/4$。最后 $s^3=(1-4z)s$；而 $s=1-2zC$，其正次系数为 $-2C_{n-1}(1)$，从 Catalan 渐近看是 $O(4^n n^{-3/2})$。乘一次多项式只使这份界平移有限项，阶数仍相同。三种系数都比 $s^{-5}$ 的 $4^n n^{3/2}$ 量级小。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+令 $E_n=\{A(P_n)\ge\mu_n/2\}$。在补集上的面积期望至多 $\mu_n/2$，故 $\mathbb E[A(P_n)\mathbf1_{E_n}]\ge\mu_n/2$。Cauchy–Schwarz 得
+$$
+ \Pr(E_n)\ge \frac{\mu_n^2}{4\,\mathbb EA(P_n)^2}.
+$$
+用 $\mu_n^2/n^3\to\pi$ 与 (29.5)，右侧趋于 $\pi/(4\cdot10/3)=3\pi/40$。这是一个下极限界，不是该事件概率的精确极限。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+由 $Q=(5/8)s^{-5}+O(s^{-4})$ 与 $d(s^{-5})/dz=10s^{-7}$，有 $Q'=(25/4)s^{-7}+O(s^{-6})$。所以 (29.6) 的括号内，$C\cdot3zQ'$ 给 $75/8$，而 $3QM$ 与 $3MQ$ 各给 $15/16$，都是 $s^{-7}$ 的系数。其余各项极点至多六阶。相加为 $45/4$，再乘 $z/s$，得到 $R$ 的 $s^{-8}$ 系数 $45/16$。因此
+$$
+ [z^n]R\sim\frac{45}{16}4^n\binom{n+3}{3}
+              \sim\frac{15}{32}4^n n^3.
+$$
+由同样的分式拆分，低于八阶的极点和在 $s=-1$ 的部分不改变首项。除以 $C_n(1)n^{9/2}$，得到极限 $15\sqrt\pi/32$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+由 $A(P_n)\ge0$，
+$$
+ Z_n\ge-\frac{\mathbb EA(P_n)}{\sqrt{\operatorname{Var}(A(P_n))}}
+       \longrightarrow-\frac{\sqrt\pi}{\sqrt{10/3-\pi}} .
+$$
+这里趋于有限数的是右侧下界，不是声称 $Z_n$ 收敛到这个数。取一个严格小于该有限数的固定门槛 $b$，则对所有足够大的 $n$，$\Pr(Z_n\le b)=0$。标准正态却在这一门槛下有严格正的概率，且其分布函数连续，因而不可能是 $Z_n$ 的弱极限。
+
+</div>
+
+[返回第二十九章习题](29_dyck_area_second_moment_and_sharp_variance_scale.md#习题)
+
+## 第三十章　带权 Motzkin 路径与矩
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+由 $F_0=1+a_0tF_0+b_1t^2F_1F_0$，以及 $F_1=1+a_1t+(a_1^2+b_2)t^2+\cdots$，逐次比较得
+$$
+ \mu_0=1,\quad\mu_1=a_0,\quad\mu_2=a_0^2+b_1,\quad
+ \mu_3=a_0^3+2a_0b_1+a_1b_1,
+ $$
+并有
+$$
+\begin{aligned}\mu_4&=a_0\mu_3+b_1(\mu_2+a_1\mu_1+a_1^2+b_2)\\ &=a_0^4+3a_0^2b_1+2a_0a_1b_1+a_1^2b_1+b_1^2+b_1b_2.\end{aligned}
+$$
+新权 $b_2$ 首次出现，因上升到高度二再下降回零至少四步；$a_2$ 还要再有一水平步，故在第四阶矩中不出现。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+取 $a=b=1$，对 $m=0,1,\ldots,5$ 依 (30.3) 得 $1,1,2,4,9,21$；如 $M_5=1+\binom52+\binom54\cdot2=21$。改为 $a=0,b=1$ 时，任何有水平步的路径权为零，只剩长度偶数的 Dyck 路径。故 $\mu_{2j}=\binom{2j}{j}/(j+1)$、$\mu_{2j+1}=0$（次数零的空路径仍为一）。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+最上层取 $F_1=(1-a_1t)^{-1}$，代回得
+$$
+ F_0^{(2)}(t)=\frac{1-a_1t}{(1-a_0t)(1-a_1t)-b_1t^2}.
+$$
+原中被截掉的游程必须到达高度二，最短四步；正好四步时只可能「上、上、下、下」，权为 $b_2b_1$。因此次数零至三完全相同，原级数减截断的首项为 $b_1b_2t^4$（若该权为零，则至少保证这个系数为零，不断言它是非零首项）。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+在 (30.3) 中每个 $j$ 的项为 $\binom{m}{2j}C_j2^{m-2j}3^j$。前五阶为 $1,2,7,26,106$。第四阶的无 Dyck 步贡献 $2^4=16$；两个 Dyck 步贡献 $\binom42 2^2\cdot3=72$；四个 Dyck 步贡献 $C_2\cdot3^2=18$。三者相加为 $106$，没有额外排序因子，因为 $\binom{4}{2j}$ 已记录水平步的位置。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+只剩偶长 Dyck 路径，故 $\mu_0=1,\mu_1=0,\mu_2=1,\mu_3=0,\mu_4=2$。矩阵
+$$
+ D_3=\det\begin{pmatrix}1&0&1\\0&1&0\\1&0&2\end{pmatrix}=1.
+$$
+式 (30.7) 给每个 $D_n=1$。递推 (30.6) 化为 $P_{j+1}=xP_j-P_{j-1}$，从 $P_0=1,P_1=x$ 得 $P_2=x^2-1,P_3=x^3-2x$，均为首一，每个范数平方也恰为一。
+
+</div>
+
+## 第三十一章　Gaussian 求积与 Padé 截断
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$J_2=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ 的节点为 $-1,1$，单位特征向量第一坐标平方各为 $1/2$。故 $Q_2(x^m)$ 在偶数次为一、奇次为零，零至四阶是 $1,0,1,0,1$。原路径矩是 $1,0,1,0,2$，因为四步有两条 Dyck 游程。第一次不一致在四次，差一，恰为 $b_1b_2=1$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+三阶矩阵特征多项式 $P_3=x^3-2x$，故节点为 $-\sqrt2,0,\sqrt2$。在非零节点 $\lambda$ 可取特征向量 $(1,\lambda,1)$，其范数平方为四；零节点可取 $(1,0,-1)$，范数平方二。因此权依次是 $1/4,1/2,1/4$。求积六次为 $(1/4)2^3+(1/4)2^3=4$，而原矩 $\mu_6=C_3=5$，差一，正好是 $b_1b_2b_3=1$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$J_2=\left(\begin{smallmatrix}1&1\\1&3\end{smallmatrix}\right)$，特征方程 $x^2-4x+2=0$，得 $\lambda_\pm=2\pm\sqrt2$。权重满足 $w_++w_-=1$ 及 $\lambda_+ w_++\lambda_-w_-=a_0=1$，故 $w_+=(\sqrt2-1)/(2\sqrt2)$、$w_-=(\sqrt2+1)/(2\sqrt2)$。矩阵逆首项给
+$$
+ F^{(2)}(t)=\frac{1-3t}{1-4t+2t^2}.
+$$
+它与无限级数匹配至三次；四步遗漏的唯一游程为上上、下下，权 $b_1b_2=b_2>0$。故第一个误差依赖后续下降权 $b_2$，不依赖尚未走水平步的 $a_2$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+由 $b_n=D_{n+1}D_{n-1}/D_n^2$，得 $b_1=2$、$b_2=12/4=3$、$b_3=360\cdot2/12^2=5$。也可用乘积式 $D_4=b_1^3b_2^2b_3$ 核对为 $8\cdot9\cdot5=360$。所有 Hankel 行列式公式只依赖下降权，完全不含水平权。因此仅有这些行列式不能确定水平权；即使给全套 $D_n$ 也不够。例如固定所有 $b_j$ 时将全部 $a_j$ 增加任意常数，所有 $D_n$ 不变，而一阶矩改变。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+令 $x=2\cos\theta$，$0\le\theta\le\pi$，则题中密度在此变量下化为 $(2/\pi)\sin^2\theta\,d\theta$，积分为一。递推为 $P_{j+1}(x)=xP_j(x)-P_{j-1}(x)$；用正弦加减公式归纳得
+$$
+ P_j(2\cos\theta)=\frac{\sin((j+1)\theta)}{\sin\theta}.
+$$
+代入所给测度计算 $\int P_iP_j\,d\nu$，分母与 $\sin^2\theta$ 抵消，由正弦正交得 $\delta_{ij}$。特别地，$\int P_j\,d\nu=0$ 对 $j\ge1$，零次为一；而由定理 30.3，$\mathcal L(P_j)$ 也取同样的值。首一多项式 $P_j$ 组成全部多项式的基，故两个泛函在所有 $x^m$ 上相等。此例 $M=2$，测度位于该紧区间，由推论 31.4 的唯一性即为所求。
+
+</div>
+
+## 第三十二章　随机函数及循环核心
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+四个函数可用有序对 $(f(1),f(2))$ 表示为 $(1,1),(1,2),(2,1),(2,2)$。第一及最后一个都是一个自环与一个指向该自环的点，故只有一个循环点。第二个是两个自环、第三个是长二循环，均有两个循环点。因此两种概率均为二分之一。从 (32.2)，$\mathbb P(C_2=1)=\frac12(2)_1/2=1/2$，$\mathbb P(C_2=2)=(2)_2/2^2=1/2$，一致。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+由公式依次得到概率 $1/3$、$(2/3)(6/9)=4/9$、$6/27=2/9$。乘以总数 $3^3=27$，得到函数数目九、十二、六，合计二十七。期望为
+$$
+ \mathbb E C_3=\tfrac13+2\cdot\tfrac49+3\cdot\tfrac29=\tfrac{17}{9}.
+$$
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+若全部节点都是循环点，则由命题 32.1，函数图是一组互不相交的有向循环（没有任何额外树枝），每个点恰有一条入边，故函数为双射；反之置换由不交循环组成，所有点都是循环点。其概率为 $(n)_n/n^n=n!/n^n$，正是置换数与总函数数之比。只有一个循环点的概率为 $(1/n)(n)_1/n=1/n$。此时必仅有一条长一的循环（自环），且原函数的所有点迭代后都到达该自环。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+整数值 $c\in[1,n]$ 有 $c=\sum_{m=1}^n\mathbf1_{\{c\ge m\}}$，$c^2=\sum_{m=1}^n(2m-1)\mathbf1_{\{c\ge m\}}$（后一式是前 $c$ 个奇数之和）。取期望并代入 (32.2) 得
+$$
+ \mathbb E C_n=\sum_{m=1}^n\frac{(n)_m}{n^m},\qquad
+ \mathbb E C_n^2=\sum_{m=1}^n(2m-1)\frac{(n)_m}{n^m}.
+$$
+当 $n=2$ 时尾概率第一项一、第二项 $1/2$，故均值 $3/2$、二阶矩 $5/2$，亦等于用两个各半概率的直接计算，方差 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+公式 (32.2) 给 $\mathbb P(C_n\le m)=1-\prod_{j=0}^{m}(1-j/n)$（$m=n$ 时乘积为零）。对 $u_j\in[0,1]$，不等式 $1-\prod_j(1-u_j)\le\sum_j u_j$ 由逐个因子归纳得到：新一步的左边等于原左边加上新 $u$ 乘原乘积，故增量至多 $u$。代 $u_j=j/n$，得所求上界 $m(m+1)/(2n)$。固定 $\varepsilon>0$，取 $m=\lfloor\varepsilon\sqrt n\rfloor$，充分大 $n$ 有 $1\le m\le n$。上界趋于 $\varepsilon^2/2$，因而得到所说上极限。
+
+</div>
+
+## 第三十三章　随机映射分量数
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+公式 (33.2) 给 $G_3(s)=s(s+1)(s+2)/6=(s^3+3s^2+2s)/6$，故一、二、三循环的概率分别为 $1/3,1/2,1/6$。均值 $1/3+1+1/2=11/6=H_3$。二阶矩 $1/3+2+3/2=23/6$，方差为 $23/6-(11/6)^2=17/36$。另一方面 $H_3^{(2)}=1+1/4+1/9=49/36$，故 $H_3-H_3^{(2)}=17/36$，吻合 (33.3) 对 $m=3$ 的条件式。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+上一章练习 32.2 得 $C_3=1,2,3$ 的概率为 $1/3,4/9,2/9$。代入条件生成函数，得到
+$$
+ \mathbb E s^{K_3}
+ =\frac{s}{3}+\frac49\frac{s(s+1)}2
+                  +\frac29\frac{s(s+1)(s+2)}6
+ =\frac{17s+9s^2+s^3}{27}.
+$$
+因此 $K_3=1,2,3$ 的概率分别为 $17/27,9/27,1/27$。最后一种只能是每个点各有一个自环的恒等函数，符合直接计数。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+在 $G_m(s)=s(s+1)\cdots(s+m-1)/m!$ 中，一次项系数为 $(m-1)!/m!=1/m$（$m=1$ 时也成立）。所以条件于 $C_n=m$，一个分量的概率恰 $1/m$。对上一章的循环点概率求和，
+$$
+ \mathbb P(K_n=1)=\sum_{m=1}^n\frac1m\frac mn\frac{(n)_m}{n^m}
+     =\frac1n\sum_{m=1}^n\frac{(n)_m}{n^m}
+     =\frac{\mathbb EC_n}{n}.
+$$
+最后一步使用练习 32.4 的有限尾和。因此 $\sqrt n\mathbb P(K_n=1)=\mathbb E C_n/\sqrt n\to\sqrt{\pi/2}$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+由条件均值式 $\mathbb E(K_n\mid C_n)=H_{C_n}$，有 $\operatorname{Cov}(K_n,C_n)=\operatorname{Cov}(H_{C_n},C_n)$。若 $C_n'$ 为独立同分布的副本，协方差可写为
+$$
+ \tfrac12\mathbb E[(H_{C_n}-H_{C_n'})(C_n-C_n')].
+$$
+因调和和严格递增，每项乘积非负；若 $n\ge2$，精确分布给 $C_n=1$ 和 $C_n=2$ 均有正概率，于是独立的两副本取不同值的事件有正概率，乘积在其上严格正，故协方差严格正。$n=1$ 时两量皆恒一、协方差零。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+记 $a_n=\frac12\log n$。由 (33.5)，$\mathbb E K_n/a_n\to1$，$\operatorname{Var}(K_n/a_n)=(a_n+O(1))/a_n^2\to0$。Chebyshev 不等式给 $K_n/a_n-\mathbb EK_n/a_n\to0$ 于概率，故 $K_n/a_n\to1$ 于概率。这只刻画相对误差消失的尺度。中心极限定理进一步说明减去主项 $a_n$ 之后的典型随机误差为 $\sqrt{a_n}$ 量级，并给出这一更细尺度上的非退化正态极限，故不能由大数律直接代替它。
+
+</div>
+
+## 第 34 章　Ewens 置换权重与短循环极限
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+三个标号上的置换中，有两个三圈置换（各只有一圈），三个由一个二圈和一个固定点组成的置换（各两圈），以及一个恒等置换（三圈）。故概率依次为
+
+$$
+ \frac{2}{(\theta+1)(\theta+2)},\qquad
+ \frac{3\theta}{(\theta+1)(\theta+2)},\qquad
+ \frac{\theta^2}{(\theta+1)(\theta+2)}.
+$$
+
+分子之和为 $\theta^2+3\theta+2=(\theta+1)(\theta+2)$，正好归一。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+令 $H_m=\sum_{j=1}^m j^{-1}$，$H_m^{(2)}=\sum_{j=1}^m j^{-2}$。此时第 $i$ 步新开一圈的概率为 $2/(i+1)$，故
+
+$$
+ \mathbb E K_n=2(H_{n+1}-1),\qquad
+ \operatorname{Var}K_n=2(H_{n+1}-1)-4(H_{n+1}^{(2)}-1).
+$$
+
+方差公式用了这些 Bernoulli 变量独立；平方倒数项是每步概率的平方，不是对均值总和求平方。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+固定点数 $C_1$ 趋于平均 $\theta$ 的 Poisson 分布，所以无固定点概率趋于 $e^{-\theta}$；例如利用区间 $(-1/2,1/2)$ 的概率即可从分布收敛得到这个点概率。对有限 $n$，二项恒等式 $\sum_{k=0}^{C_1}(-1)^k\binom{C_1}{k}=\mathbf1_{\{C_1=0\}}$ 给
+
+$$
+ \Pr(C_1=0)=\sum_{k=0}^n \frac{(-1)^k\theta^k}{k!}\,
+       \frac{n^{\underline k}\theta^{\overline{n-k}}}{\theta^{\overline n}}.
+$$
+
+这就是以被标记固定点的个数为层次的容斥式。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+记 $R_n(s)=n^{\underline s}\theta^{\overline{n-s}}/\theta^{\overline n}$。混合矩给
+
+$$
+ \operatorname{Cov}(C_1,C_2)
+ =\frac{\theta^2}{2}\bigl(R_n(3)-R_n(1)R_n(2)\bigr)
+ =\frac{\theta^2}{2}R_n(2)\left(\frac{n-2}{n+\theta-3}
+                                  -\frac{n}{n+\theta-1}\right).
+$$
+
+因 $n\ge3,\theta>0$，分母均为正。括号通分后的分子是 $-2(\theta-1)$，故协方差在 $0<\theta<1$ 为正，在 $\theta>1$ 为负，在 $\theta=1$ 为零。后者仍不能保证独立：对 $n=3$ 的均匀置换，$C_1=3$ 与 $C_2=1$ 各有正边际概率，却不可能同时发生。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+$(C_1,C_2)$ 的极限为平均分别是 $\theta,\theta/2$ 的独立 Poisson 对，故所求极限为 $(\theta e^{-\theta})e^{-\theta/2}=\theta e^{-3\theta/2}$。此处独立性来自混合阶乘矩中的有限大小比值趋于一；同一比值在有限 $n$ 下没有普遍变成一，而且长度不同的圈仍共享有限个标号。因此极限乘积不能当成原来的精确概率。
+
+</div>
+
+## 第 35 章　Ewens 的 Beta 断棒与幂和
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$\theta=1$ 时 $1^{\overline{n-\ell}}=(n-\ell)!$，$1^{\overline n}=n!$。于是
+
+$$
+ \Pr(L_n=\ell)=\frac{\binom{n-1}{\ell-1}(\ell-1)!(n-\ell)!}{n!}
+ =\frac1n.
+$$
+
+均匀 $B$ 混合二项式后也得到在 $0,\ldots,n-1$ 上均匀的 $L_n-1$：每个质量是 $\binom{n-1}{\ell-1}\int_0^1x^{\ell-1}(1-x)^{n-\ell}dx=1/n$。两种计算一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+设 $m=n-1$。对 $B\sim\operatorname{Beta}(1,\theta)$，有 $\mathbb E B=1/(\theta+1)$、$\mathbb E B(1-B)=\theta/((\theta+1)(\theta+2))$、$\operatorname{Var}B=\theta/((\theta+1)^2(\theta+2))$，可直接用 Beta 积分得出。给定 $B$ 时，$L_n-1$ 的均值为 $mB$、方差为 $mB(1-B)$。用总期望与总方差，
+
+$$
+ \mathbb E L_n=1+\frac{n-1}{\theta+1},\qquad
+ \operatorname{Var}L_n
+ =m\,\mathbb E B(1-B)+m^2\operatorname{Var}B
+ =\frac{(n-1)\theta(n+\theta)}{(1+\theta)^2(2+\theta)}.
+$$
+
+两式在 $n=1$ 时给均值一、方差零，符合只有一个圈的情况。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+剩余质量为 $R_k=\prod_{i\le k}(1-B_i)$，由独立性 $\mathbb E R_k=\prod_i\mathbb E(1-B_i)=(\theta/(\theta+1))^k$。对非负的 $R_k$ 用 Markov 不等式，得 $\Pr(R_k\ge\varepsilon)\le\varepsilon^{-1}(\theta/(\theta+1))^k$（当然还可与一取较小值）。这个界只依赖断棒次数和参数，不涉及有限 $n$ 的舍入误差。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+先删掉其余标号，互属同圈的关系在留下的三个点间不会改变：每条受影响的循环只是绕过了被删的点。三点 Ewens 置换只有两个三圈排列，每个权为 $\theta$，所以事件概率是 $2\theta/\bigl(\theta(\theta+1)(\theta+2)\bigr)=2/((\theta+1)(\theta+2))$。极限公式取 $q=3$ 给 $\mathbb E\sum_i W_i^3=\Gamma(3)\Gamma(\theta+1)/\Gamma(\theta+3)=2/((\theta+1)(\theta+2))$，与有限一致性计算完全一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+此时 $W_1=B_1,W_2=(1-B_1)B_2$，两个 $B_i$ 独立均匀。在 $B_1=x\le1/4$ 时，第二段大于 $1/2$ 的条件为 $B_2>1/(2(1-x))$，右端小于一。故所求概率是
+
+$$
+ \int_0^{1/4}\left(1-\frac1{2(1-x)}\right)\,dx
+ =\frac14+\frac12\log(3/4)>0.
+$$
+
+在此事件上第二段甚至超过总量一半，而第一段至多四分之一。因此按发现顺序的第一段有正概率明显小于最大段。
+
+</div>
+
+## 第 36 章　Dobiński 公式与 Poisson 空盒
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+三个标号全部同块有一法；选一个单点块、其余两个同块有三法；全部分开有一法。因此 $B_3=5$，块数为二的有三种分拆。对每种这样的 $\pi$，$\Pr(\Pi=\pi,E=0)=1/(5\mathrm e)$，相加得 $3/(5\mathrm e)$。等价地，用独立性乘 $\Pr(K=2)=3/5$ 与 $\Pr(E=0)=\mathrm e^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+对 $n+1$ 标号的分拆，按有多少个旧标号**不在**新标号的块里分类。若有 $k$ 个，选这些标号有 $\binom nk$ 种，把它们自由分拆有 $B_k$ 种，其余标号都在新块中，不需再选。故 $B_{n+1}=\sum_{k=0}^n\binom nk B_k$。从 $B_0=1$ 算出 $B_3=5$、$B_4=15$、$B_5=52$，因此
+
+$$
+ \mathbb E K_3=15/5-1=2,\qquad
+ \operatorname{Var}K_3=52/5-(15/5)^2-1=2/5.
+$$
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+分别标记一个一块或一个二块，再分拆其他点，给
+
+$$
+ \mathbb E C_1=n\frac{B_{n-1}}{B_n},\qquad
+ \mathbb E C_2=\binom n2\frac{B_{n-2}}{B_n}.
+$$
+
+若同时标记一块和二块，从 $n$ 点中先选单点、再从其余点选二点，有 $n\binom{n-1}{2}$ 种。然后分拆余下 $n-3$ 点，所以 $\mathbb E(C_1C_2)=n\binom{n-1}{2}B_{n-3}/B_n$，与阶乘矩公式一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+指定盒子在 $m$ 个盒子中被每个标号错开的概率是 $(1-1/m)^n$，故 $\mathbb E(E\mid M=m)=m(1-1/m)^n$。于是
+
+$$
+ \mathbb E E
+ =\frac{1}{\mathrm e B_n}\sum_{m\ge1}\frac{m(m-1)^n}{m!}
+ =\frac{1}{\mathrm e B_n}\sum_{\ell\ge0}\frac{\ell^n}{\ell!}=1.
+$$
+
+第二个等号换元 $\ell=m-1$，最后用 Dobiński 公式。这与平均一的 Poisson 分布吻合。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+把这 $q$ 个指定标号看成一个新的合并标号，分拆中它们同块的方案与剩下 $n-q+1$ 个标号的一切分拆一一对应。因此概率是 $B_{n-q+1}/B_n$。给定 $M=m$，第一个指定标号选任何盒子，其余 $q-1$ 个都命中该盒的概率为 $m^{1-q}$。直接由盒数概率得
+
+$$
+ \mathbb E M^{1-q}
+ =\frac{1}{\mathrm e B_n}\sum_{m\ge1}\frac{m^{n-q+1}}{m!}
+ =\frac{B_{n-q+1}}{B_n}.
+$$
+
+</div>
+
+## 第 37 章　Bell 数的离散鞍点与块数极限
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+令 $L=\log n$，则充分大时 $r=L-\log r\le L$，从而 $r\ge L-\log L$。故 $r/L=1+O(\log L/L)$，并有 $\log r=\log L+O(\log L/L)$。代入 $r=L-\log r$ 得
+
+$$
+ r=\log n-\log\log n+O(\log\log n/\log n).
+$$
+
+于是 $x=n/r\sim n/\log n$，而 $\sigma^2=x/(1+r)\sim n/(\log n)^2$，即 $\sigma\sim\sqrt n/\log n$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+渐近式的乘法误差是 $1+o(1)$，取对数带来 $o(1)$，得到
+
+$$
+ \log B_n=nr-n+x-1-\tfrac12\log(1+r)+o(1).
+$$
+
+$\mathrm e^{-1}$ 恰贡献常数项 $-1$，省掉后误差会相差一个常数而不是 $o(1)$。若只需要 $\log B_n$ 的首阶量级，当然可以忽略这个常数；所要求的精度不同。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+对 $m_t,m_0$ 应用同一固定中央窗口的渐近式，指数前因子和共同的 $1+o(1)$ 误差在比值中消掉。由于 $\sigma\to\infty$，整数误差小于一，标准化后小于 $1/\sigma$，故 $(m_t-x)/\sigma\to t$、$(m_0-x)/\sigma\to0$。因此所求比值趋于 $\exp(-t^2/2)$，不需要 $x$ 本身碰巧是整数。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+若 $\Phi$ 是标准正态分布函数，两端 $-1,1$ 都是连续点，所以
+
+$$
+ \Pr(|K_n-x|\le\sigma)\longrightarrow\Phi(1)-\Phi(-1).
+$$
+
+此外 $(K_n-x)/\sigma$ 依分布收敛故紧；乘上趋于零的 $\sigma/x$ 后依概率趋零。因 $K_n/x-1=(\sigma/x)(K_n-x)/\sigma$，得到所求的相对集中性。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+两个指定标号同块的精确概率为 $B_{n-1}/B_n$，因此首阶为 $x^{-1}=r/n$。大小 $j$ 的块数均值为 $\binom nj B_{n-j}/B_n$；固定 $j$ 时，$\binom nj\sim n^j/j!$，$B_{n-j}/B_n\sim x^{-j}$，故期望首阶是 $r^j/j!$。这里 $r$ 随 $n$ 增长，不应把它当作固定的 Poisson 均值。
+
+</div>
+
+## 第 38 章　Bell 数的统一移位与最大块量级
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+$\Delta/\sigma=(x/r^2)\sqrt{(1+r)/x}\sim\sqrt x/r^{3/2}\to\infty$，所以这仍是一个比高斯峰宽大得多的窗口。$s\le Cr$ 时，$M\ge1$ 给 $(x/M)^s\le x^{Cr}=\exp(Cr^2)$；与偏小盒数的概率上界相乘，至多是常数乘 $\exp(Cr^2-cx/r^3)$。因为 $x=\mathrm e^r$ 比 $r^5$ 增长得快，指数趋于负无穷，故这一尾部贡献仍趋零。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$j=\lfloor r\rfloor$ 时 $j/r\to1$，由 Stirling，$\log(r^j/j!)=r+O(\log r)$，故 $\lambda_j=r^j/j!\to\infty$。统一比值可用于 $s=j,2j$，所以 $\mathbb E C_j\sim\lambda_j$、$\mathbb E(C_j)_{\underline2}\sim\lambda_j^2$。继而
+
+$$
+ \frac{\operatorname{Var}(C_j)}{(\mathbb E C_j)^2}
+ =\frac{\mathbb E(C_j)_{\underline2}}{(\mathbb E C_j)^2}
+     -1+\frac1{\mathbb E C_j}\longrightarrow0.
+$$
+
+第一项趋一，最后一项趋零，两个条件均用到了这个块长没超过对数级窗口。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+相邻项的比从 $j$ 开始至多为 $\rho/(j+1)<1$，故
+
+$$
+ \sum_{\ell\ge j}\frac{\rho^\ell}{\ell!}
+ \le\frac{\rho^j}{j!}\frac{1}{1-\rho/(j+1)}.
+$$
+
+若 $j=\lceil\beta r\rceil$，有 $\rho/r\to1$、$\rho/(j+1)\to1/\beta<1$。首项的对数是 $\beta r(1-\log\beta)+O(\log r)$，因 $\beta>\mathrm e$ 而趋于负无穷；几何因子有界，故尾和趋零。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+按 $M$ 的分布，左侧等于
+
+$$
+ \frac1{\mathrm e B_n}\sum_{1\le m<a}\frac{(m+2)^n}{m!}.
+$$
+
+换元 $v=m+2$ 后，条件变为 $3\le v<a+2$，而 $1/(v-2)!=v(v-1)/v!$。这恰使换元后的和等于右侧。少掉的是阶乘最后两个不同的因子 $v$ 与 $v-1$，因此不是把同一个 $v$ 平方。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+由于 $r/\log n\to1$，$L_n/\log n=(L_n/r)(r/\log n)$ 依概率趋于 $\mathrm e$。而 $r/x=r/\mathrm e^r\to0$，所以 $L_n/x=(L_n/r)(r/x)$ 依概率趋于零。在盒模型里，$x$ 是总盒数（也近似是非空块数）的尺度，$n/x=r\sim\log n$ 则是把标号均摊到这许多盒子时的平均填充尺度。最大块和平均填充尺度同阶，却远小于总盒数。
+
+</div>
+
+## 第 39 章　集合分拆最大块的晶格极值
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+有 $\lambda_{j_n+1}/\lambda_{j_n}=r/(j_n+1)\to1/\mathrm e$，因为 $j_n/r\to\mathrm e$。门槛增加一时，新的相位是 $(j_n+1)-b_n\to t+1$，因此 Poisson 平均从 $A\mathrm e^{-t}$ 变成 $A\mathrm e^{-(t+1)}$，也就是原来的 $1/\mathrm e$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+阈值以上块数 $D_n$ 趋于平均 $\mu$ 的 Poisson 变量。整数点的概率可用各自的半整数窗口，从分布收敛读出。因此 $\Pr(D_n=1)\to\mu\mathrm e^{-\mu}$，而 $\Pr(D_n\ge1)=1-\Pr(D_n=0)\to1-\mathrm e^{-\mu}$。后一事件也就是 $L_n\ge j_n$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+差值 $j_n-b_n$ 在 $[t,t+1]$ 内，因此任一子列都可再选子列使差值趋向某个 $u$ 属于这个区间。相应的概率极限是 $\exp(-A\mathrm e^{-u})$，它随 $u$ 递增。由此
+
+$$
+ \exp(-A\mathrm e^{-t})
+ \le \liminf_n\Pr(L_n<j_n)
+ \le \limsup_n\Pr(L_n<j_n)
+ \le \exp(-A\mathrm e^{-(t+1)}).
+$$
+
+不必假定相位能达到每个端点；任何可能的极限已落在这个范围。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+把 $n$ 暂看作实变量。由 $r\mathrm e^r=n$ 得 $dr/dn=1/(\mathrm e^r(1+r))\to0$，而 $db/dr=\mathrm e-1/(2r)$ 最终为正且有界。故 $b_n$ 最终递增、趋于无穷，而且相邻差趋零。固定 $0<\alpha<1$，令 $n_m$ 为第一次跨过 $m+\alpha$ 的下标；跨过时的超额至多一个趋零的步长，因而 $b_{n_m}$ 的小数部分趋于 $\alpha$。这样可分别取相位 $1/4$ 与 $3/4$ 的子列。
+
+对任意固定 $0<y<1/4$，在两条子列上 $\lceil b_n+y\rceil=\lfloor b_n\rfloor+1$ 终将成立。因此阈值与 $b_n$ 的差分别趋于 $3/4,1/4$，从而 $\Pr(L_n-b_n<y)=\Pr(L_n<\lceil b_n+y\rceil)$ 在这两条子列上有不同的极限。若存在全序列弱极限，其分布函数在区间 $(0,1/4)$ 中总有连续点，那里不应出现两个不同极限，矛盾。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+事件恰为 $\{L_n<j_n+d\}$ 去掉 $\{L_n<j_n\}$。第一个门槛的相位趋于 $t+d$，第二个趋于 $t$，故概率之差趋于
+
+$$
+ \exp(-A\mathrm e^{-(t+d)})-\exp(-A\mathrm e^{-t}).
+$$
+
+这个差只由区间两端的门槛律给出，不需要假设两个门槛对应的计数相互独立。
+
+</div>
+
+## 第 40 章　整数分拆的几何占位模型
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+五份分拆是 $4$、$3+1$、$2+2$、$2+1+1$、$1+1+1+1$。在 Boltzmann 分布中，每份的概率都是 $q^4/Z(t)$，故 $\Pr(S=4)=5q^4/Z(t)$。例如 $4$ 只有一个大小四的部件，而 $1+1+1+1$ 有四个大小一的部件；二者重数不同，却在给定 $S=4$ 后各有概率 $1/5$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+对一个至少有 $a$ 个大小一的部件的分拆，删去 $a$ 个一，得到任意一个 $n-a$ 的整数分拆；反向添回 $a$ 个一便唯一还原。所以条件下有 $p(n-a)$ 份满足要求的分拆，在 $p(n)$ 份均匀表中所占比例正是题设。无条件几何尾为 $q^a$，依赖温度；条件比例不依赖温度，并且当 $a>n$ 时必为零，不能把二者视为同一分布。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$L\le d$ 当且仅当所有 $j>d$ 都有 $X_j=0$。独立性给概率 $\prod_{j>d}(1-q^j)$，无限交可由有限交的极限得到。若记 $p_{\le d}(n)$ 为只允许大小至多 $d$ 的部件的分拆数，条件均匀性给 $\Pr(L\le d\mid S=n)=p_{\le d}(n)/p(n)$；分子的生成函数是 $\prod_{j=1}^d(1-q^j)^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+由 $\sum_{k\ge0}a^k=(1-a)^{-1}$ 求一次与两次导数，可得
+
+$$
+ \mathbb EX=(1-a)\sum_{k\ge1}k a^k=\frac{a}{1-a},\qquad
+ \mathbb E[X(X-1)]=\frac{2a^2}{(1-a)^2}.
+$$
+
+所以 $\operatorname{Var}X=\mathbb E[X(X-1)]+\mathbb EX-(\mathbb EX)^2=a/(1-a)^2$。在总和里，大小 $j$ 的重数 $X_j$ 贡献的是 $jX_j$ 而非 $X_j$，所以方差乘 $j^2$；各 $X_j$ 独立，才可将这些方差逐项相加。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+由 $\operatorname{Var}_t S=O(t^{-3})$ 和 Chebyshev 不等式，
+
+$$
+ \Pr(|S-\mu(t)|>t^{-7/4})\le
+ t^{7/2}\operatorname{Var}_t S=O(t^{1/2})\to0.
+$$
+
+而窗口宽度与均值的比是 $t^{-7/4}/\mu(t)\sim t^{1/4}/A\to0$。窗口在标准差 $t^{-3/2}$ 的尺度上变宽，却在均值 $t^{-2}$ 的尺度上变窄。
+
+</div>
+
+## 第 41 章　分拆数的对数阶与倾斜法
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+算术—几何平均给 $nt+A/t\ge2\sqrt{An}$，等号条件是 $nt=A/t$，即 $t=\sqrt{A/n}$。这个表达式来自 $\log p(n)\le nt+\log Z(t)$，只知道真实系数不会超过加权整和的对应倍数；没有给出该系数在整和里所占的比例。特别地，任何较小的乘法因子都可能在取对数后只造成低阶变化，所以这个最优化不能给完整的系数渐近。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+若 $0<\alpha<1$，倾斜后的均值仍与 $n$ 等价，所以 $t_n\sim\sqrt{A/n}$，方差仍为 $O(n^{3/2})$。Chebyshev 窗外上界是 $O(n^{3/2-2\alpha})$，它趋零需要 $\alpha>3/4$。另一方面 $t_n\Delta=O(n^{\alpha-1/2})$，除以 $\sqrt n$ 后趋零需要 $\alpha<1$。因此可取的窗口指数是 $3/4<\alpha<1$；在下端点，单凭这一方差上界不够。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+分别代入 $\log p_d(n)=\pi\sqrt{2dn/3}+o(\sqrt n)$ 与 $\log p(n)=\pi\sqrt{2n/3}+o(\sqrt n)$，相减得
+
+$$
+ \log\bigl(p_d(n)/p(n)\bigr)
+ =\pi\sqrt{2n/3}\,(\sqrt d-1)+o(\sqrt n).
+$$
+
+因为 $d\ge2$ 固定，主项系数为正；这说明颜色造成的是指数尺度的增长，而不是只多一个固定比例。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+由 $(1+q^j)=(1-q^{2j})/(1-q^j)$，有
+
+$$
+ \prod_{j\ge1}(1+q^j)
+ =\frac{\prod_{j\ge1}(1-q^{2j})}{\prod_{j\ge1}(1-q^j)}
+ =\prod_{j\ge1}(1-q^{2j-1})^{-1}.
+$$
+
+左边每种大小选零次或一次，右边只用奇数大小并允许任意重数，所以系数相同。对一个非空互异分拆，把最大部件增加一，仍是互异分拆，且原分拆可在像中把唯一最大部件减少一而还原。这是到下一阶的注入；空分拆映到单部件 $1$，所以计数序列非减。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+二者的对数之差只是 $\log(n+1)=o(\sqrt n)$，故同有首阶 $\pi\sqrt{2n/3}$。但二者之比为 $n+1\to\infty$，所以不可能都与同一个正的主项乘法渐近等价；若果真如此，它们之比应趋一。本章只判定对数尺度，不能分辨这类多项式因子，正像不能从指数中的 $o(\sqrt n)$ 恢复原数列的 $1+o(1)$ 误差。
+
+</div>
+
+## 第 42 章　Euler 分拆乘积的奇点前因子
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+比值 $(1-\mathrm e^{-y})/y=\int_0^1\mathrm e^{-sy}\,ds$ 在零点延拓为一，且通过对被积函数逐阶求导可知光滑。负对数于是光滑延拓为零。这正是 $g$ 在零点附近的定义。积分分两部分：$\int_0^\infty f=A$，而加上的 $\log y$ 只出现在 $(0,1]$，$\int_0^1\log y\,dy=[y\log y-y]_0^1=-1$，故 $\int g=A-1$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+这里 $g(0)=1,\int_0^\infty g=1$，梯形修正给 $\sum_{j\ge1}g(jt)=1/t-1/2+O(t)$。直接取几何和，$\sum_{j\ge1}\mathrm e^{-jt}=1/(\mathrm e^t-1)$。由 $\mathrm e^t-1=t+t^2/2+O(t^3)$，它的倒数正是 $1/t-1/2+O(t)$，核对了端点项的符号和大小。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+$g_c$ 在零点的延拓是 $-\log c$，其积分为 $A+\int_0^c\log(y/c)\,dy=A-c$。梯形估计给
+
+$$
+ \sum_{j\ge1}g_c(jt)=(A-c)/t+\tfrac12\log c+O(t).
+$$
+
+若 $N_c=\lfloor c/t\rfloor$，要加回的奇性和为 $-N_c\log(t/c)-\log(N_c!)$。用 Stirling 并写 $(t/c)N_c=1+O(t)$，与正文相同的线性抵消给 $c/t+\frac12\log(t/c)-\frac12\log(2\pi)+O(t)$。两和相加后，$c/t$ 与 $\frac12\log c$ 相关项都抵消，只剩 $A/t+\frac12\log(t/(2\pi))+O(t)$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+记 $t_0=\sqrt{A/n}$。均值关系先给 $t_n\sim t_0$；精确些，把 $n=A/t_n^2-1/(2t_n)+O(1)$ 乘 $t_n^2$，得
+
+$$
+ n(t_n-t_0)(t_n+t_0)=-t_n/2+O(t_n^2).
+$$
+
+因 $t_n+t_0$ 与 $t_n$ 同阶，先得到 $t_n-t_0=O(n^{-1})$。再除以 $n(t_n+t_0)$，其中 $t_n/(t_n+t_0)=1/2+O(n^{-1/2})$，余项 $O(t_n^2/(n(t_n+t_0)))=O(n^{-3/2})$，于是 $t_n-t_0=-1/(4n)+O(n^{-3/2})$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+从 Euler 乘积首项相除，
+
+$$
+ Z_D(t)\sim
+ \frac{\sqrt{t/(2\pi)}\,\mathrm e^{A/t}}
+      {\sqrt{2t/(2\pi)}\,\mathrm e^{A/(2t)}}
+ =2^{-1/2}\mathrm e^{A/(2t)}.
+$$
+
+均值则直接算 $\mu(t)-2\mu(2t)=A/(2t^2)+O(1)$。在差式中，$\mu(t)$ 的次项为 $-1/(2t)$，而减掉 $2\mu(2t)$ 时出现 $+2/(4t)$，恰好抵消，而不是通过对乘法近似的误差项求导得出。
+
+</div>
+
+## 第 43 章　局部极限与 Hardy–Ramanujan 首项
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+每个几何因子的分母用 $z=q^j\mathrm e^{iju}$ 展开，分子用 $z=q^j$ 展开，其对数差为 $\sum_{k\ge1}q^{jk}(\mathrm e^{ijku}-1)/k$。对全部 $j$ 求和并取指数，就是所求表示。展开 $\mathrm e^{ijku}$ 的三阶余项给绝对值 $O(|u|^3j^3k^3)$，但外面每项早已有对数级数的 $1/k$，故加总的系数为 $j^3k^2$。缺掉这个因子就不能直接用正文的 $\sum k^{-2}$ 上界。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+从 $a$ 到 $a+N-1$ 的相位和是 $\mathrm e^{iau}(1-\mathrm e^{iNu})/(1-\mathrm e^{iu})$。分子的绝对值不超过二，分母的绝对值为 $2|\sin(u/2)|$，故有题设界。又在 $0<|u|\le\pi$ 时，该界不超过 $\pi/|u|$。对 $J_t$ 及 $|u|\ge Kt$，若 $K>4\pi$、$t$ 足够小，这个相位和绝对值小于 $|J_t|/2$。于是 $|J_t|-\operatorname{Re}\sum_{j\in J_t}\mathrm e^{iju}\ge|J_t|/2$，代入模长估计得到 $\exp(-c/t)$ 型的界。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+三因子的主项分别为 $t^{3/2}/(2\sqrt{\pi A})$、$\sqrt{t/(2\pi)}\exp(A/t)$、$\exp(tn)$。乘起来的前因子为
+
+$$
+ \frac{t^2}{2\pi\sqrt{2A}}=\frac{\sqrt A}{2\pi\sqrt2\,n}
+   =\frac{1}{4\sqrt3\,n}.
+$$
+
+指数为 $A/t+tn=2\sqrt{An}=\pi\sqrt{2n/3}$。两个幂次因子都不可少：一个来自点概率的窗口宽度，一个来自乘积的奇点修正。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+当 $t=\sqrt{A/n}$ 时，$(n-\mu(t))t^{3/2}\to0$。把 $n$ 移到 $m$，增加的标准化位移是 $\lfloor y t^{-3/2}\rfloor t^{3/2}\to y$，因此局部极限定理在两个整数点给同一前因子 $t^{3/2}/(2\sqrt{\pi A})$，但 $m$ 处额外有 $\exp(-y^2/(4A))$。所求比值便趋于该额外因子。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+设 $a_n=\lceil c\sqrt n\rceil$。删去指定数量的大小一部件给精确概率 $p(n-a_n)/p(n)$。用两个阶数的首项渐近，前因子之比 $n/(n-a_n)\to1$。指数之差为
+
+$$
+ 2\sqrt A\,(\sqrt{n-a_n}-\sqrt n)
+ =-\frac{2\sqrt A\,a_n}{\sqrt{n-a_n}+\sqrt n}
+ \longrightarrow -c\sqrt A.
+$$
+
+故比值趋于 $\exp(-c\sqrt A)$，也包含 $c=0$ 时概率恒为一的情形。
+
+</div>
+
+## 第 44 章　彩色分拆的局部极限与小部件
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+$d=2$ 时公式为
+
+$$
+ p_2(n)\sim
+ \frac{(2A)^{3/4}}{4\pi^{3/2}}\,n^{-5/4}
+ \exp(2\sqrt{2An}).
+$$
+
+把 $A=\pi^2/6$ 代入，常数也可写成 $1/(4\,3^{3/4})$，指数为 $\pi\sqrt{4n/3}$。而 $d=1$ 时常数是 $A^{1/2}/(2\sqrt\pi\sqrt{2\pi})=1/(4\sqrt3)$，幂为 $n^{-1}$，与普通分拆一致。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+令 $C_d=(dA)^{(d+1)/4}/(2\sqrt\pi(2\pi)^{d/2})$。先取对数再相减，得
+
+$$
+ \log\frac{p_d(n)}{p(n)}
+ =2\sqrt A(\sqrt d-1)\sqrt n
+  -\frac{d-1}{4}\log n+\log(C_d/C_1)+o(1).
+$$
+
+$\log n$ 的系数来自渐近幂 $-(d+3)/4$ 与普通分拆的 $-1$ 相减；指数项之外仍有一个不可忽略的多项式因子。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+删去指定数量的红一、蓝二，剩下的是任意一个两色 $n-a-2b$ 分拆；反向把这些部件添回便唯一还原。因此概率为 $p_2(n-a-2b)/p_2(n)$（若 $a+2b>n$ 则为零）。令 $t=\sqrt{2A/n}$ 后，总扣减 $s=a+2b$ 满足 $ts\to x+2y$，故概率趋于 $\exp(-x-2y)$，是速率一与速率二的两个指数尾的乘积。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+在选定温度下 $d\mu(t)=n+O(t^{-1})$，故 $(n-d\mu(t))t^{3/2}\to0$，而 $(m-d\mu(t))t^{3/2}\to y$。彩色格点局部极限给两点同一公共因子 $t^{3/2}/(2\sqrt{\pi dA})$；$m$ 对应的指数因子为 $\exp(-y^2/(4dA))$，而 $n$ 对应一。因此比值趋于 $\exp(-y^2/(4dA))$。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+若两个条件都是针对大小 $j$、颜色 $c$ 的同一重数 $X$，则 $X\ge a$ 与 $X\ge b$ 合起来只要求 $X\ge\max(a,b)$；满足彩色阈值并不需要两批部件互不重叠。概率为 $p_d(n-j\max(a,b))/p_d(n)$，超过总数则为零。在 $a=\lceil x/t\rceil,b=\lceil y/t\rceil$ 时，极限是 $\exp(-j\max(x,y))$。若两条件针对不同颜色，则部件种类确实不同，需要扣掉 $j(a+b)$，极限为 $\exp(-j(x+y))$；它们正好是不同的联合分布。
+
+</div>
+
+## 第 45 章　互异分拆的 Bernoulli 鞍点
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+对第 $j$ 个因子，取 $z=q^j\mathrm e^{iju}$，则
+
+$$
+ \frac{1+z}{1+q^j}
+ =\frac{1-q^j}{1-z}\,
+   \frac{1-z^2}{1-q^{2j}}.
+$$
+
+第一个因子是 $\phi_t(u)$ 的第 $j$ 项，第二个是 $\phi_{2t}(2u)$ 的对应倒数，乘起来给比值式。在连续对数中，$\phi_{2t}(2u)$ 的一阶项为 $2i\mu(2t)u$，二阶项为 $-\frac12\,4v(2t)u^2$；整体相减，故均值、方差恰是 $\mu(t)-2\mu(2t)$、$v(t)-4v(2t)$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+在 $t=\sqrt{A/(2n)}$ 下，格点概率主项给 $t^{3/2}/\sqrt{2\pi A}$，乘积主项给 $2^{-1/2}\exp(A/(2t))$，第三因子为 $\exp(tn)$。因此三者乘积的前因子是
+
+$$
+ \frac{t^{3/2}}{2\sqrt{\pi A}}
+ =\frac{A^{1/4}}{2^{7/4}\sqrt\pi}\,n^{-3/4}
+ =\frac{1}{4\,3^{1/4}}\,n^{-3/4}.
+$$
+
+指数为 $A/(2t)+tn=2\sqrt{An/2}=\pi\sqrt{n/3}$，于是指数和前因子都与所述吻合。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+每个允许的部件是偶数，所以总和为奇数时计数为零。总和为 $2n$ 时，把每个部件除以二，恰得到一份总和为 $n$ 的任意互异分拆，故计数为 $p_D(n)$。在 $u=\pi$，每个可能出现的部件大小 $2j$ 都有 $\mathrm e^{i(2j)\pi}=1$，因而整个特征函数也等于一。这是格跨度二的频率重合，不满足正文依靠连续大小段所得到的远频率衰减。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+在固定大小集合 $\{1,2,3\}$ 上，题目指定了一个三位零一图案。由联合极限，概率趋于 $2^{-3}=1/8$。有限 $n$ 时，总和约束仍耦合这些变量；例如 $n=3$ 的两份互异分拆为 $\{3\}$ 和 $\{2,1\}$，大小一与大小三各以概率 $1/2$ 出现，却不能同时出现。这不妨碍在 $n$ 增长时任何固定图案趋于公平概率。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+设 $a_n=\lceil c\sqrt n\rceil$。从奇部件分拆删去 $a_n$ 个一，任意奇部件的 $n-a_n$ 分拆都可唯一加回来。故概率为奇部件计数的比，亦即 $p_D(n-a_n)/p_D(n)$。由完整首项，前因子之比趋一，指数差
+
+$$
+ 2\sqrt{A/2}\,(\sqrt{n-a_n}-\sqrt n)\longrightarrow-c\sqrt{A/2}.
+$$
+
+于是极限为 $\exp(-c\sqrt{A/2})>0$。互异模型中一最多出现一次，而 $a_n$ 最终大于一，故互异模型的同一事件最终概率为零。等数并不能保存这个重数统计。
+
+</div>
+
+## 第 46 章　最大部件的 Erdős–Lehner 极限
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+两份几何和分别为 $q^{m+1}/(1-q)$ 和 $q^{2(m+1)}/(1-q^2)$。由取整定义，$t(m+1)=R_t+y+O(t)$，所以第一项趋于 $\mathrm e^{-y}$，第二项为 $O(t)$。在尾部所有 $q^j=O(t)$ 一致成立，$\log(1-q^j)=-q^j+O(q^{2j})$，故求和后得到 $\log\Pr_t(L\le m)=-q^{m+1}/(1-q)+O(t)\to-\mathrm e^{-y}$。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+换元 $\ell=j-(m+1)$ 得
+
+$$
+ \sum_{j>m}j q^j
+ =q^{m+1}\left(\frac{m+1}{1-q}+\frac{q}{(1-q)^2}\right).
+$$
+
+由于 $q^{m+1}=O(t)$、$1-q\sim t$、$m+1=O(R_t/t)$，上式为 $O(R_t/t)$。在该尾部 $1-q^j$ 统一远离零，因此 $\mathbb E T_m=\sum_{j>m}j q^j/(1-q^j)$ 也为此量级。乘上 $t^{3/2}$，所得 $O(\sqrt t\,R_t)$ 趋零。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+独立几何变量给 $\operatorname{Var}T_m=\sum_{j>m}j^2q^j/(1-q^j)^2$。分母统一远离零。写 $j=m+1+\ell$，用 $(m+1+\ell)^2\le2(m+1)^2+2\ell^2$，并由几何级数导数得 $\sum_{\ell\ge0}\ell^2q^\ell=O((1-q)^{-3})$，所以方差至多为常数乘
+
+$$
+ q^{m+1}\left(\frac{(m+1)^2}{1-q}+(1-q)^{-3}\right)
+ =O(t^{-2}R_t^2).
+$$
+
+除以完整方差的量级 $t^{-3}$ 得 $O(tR_t^2)\to0$，所以尾部方差在完整总和的尺度上消失。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+由分布收敛可知 $tL_n-R_t$ 在概率意义下有界。由于 $t=\sqrt{A/n}$，$R_t=(\log n-\log A)/2$，故
+
+$$
+ \frac{L_n}{\sqrt n\log n}
+ =\frac{R_t+(tL_n-R_t)}{\sqrt A\log n}
+ \ \longrightarrow\ \frac1{2\sqrt A}=\frac{\sqrt6}{2\pi}
+$$
+
+依概率成立。有界尺度的 Gumbel 波动只在上式分子的次阶中。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+$(4,3,1)$ 的四列长度依次是 $3,2,2,1$，故转置分拆为 $(3,2,2,1)$。原分拆的最大部件是四、部件数是三；转置后最大部件是三、部件数是四。转置是在所有同总和分拆上的双射，均匀分布下互换了这两个统计，所以边际分布相同。它没有把同一份图的行与列拆成两次独立随机抽样；例如若最大部件已等于总和，则只能有一个部件，明显限制了另一统计。
+
+</div>
+
+## 第 47 章　极端部件的 Poisson 点数与尾部转移
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+由 $(n-\mu(t))t^{3/2}\to0$ 及窗口条件，$(k_t-\mu(t))t^{3/2}\to0$。因此截尾局部极限的分子与未截尾的 $n$ 点概率都渐近等于 $t^{3/2}/(2\sqrt{\pi A})$，比值趋一。若在整个窗口内不一致，就有一条子列及每个子列指标上的一个整数 $k_t$，使比值与一相差至少同一个正数；但是这些整数仍符合窗口条件，代入刚才的逐序列极限即矛盾。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+两个不交区间的极限均值分别为 $\int_{-a}^0\mathrm e^{-z}dz=\mathrm e^a-1$ 与 $\int_0^\infty\mathrm e^{-z}dz=1$，且计数极限独立。于是恰一个与没有的联合概率趋于
+
+$$
+ (\mathrm e^a-1)\exp(-(\mathrm e^a-1))\exp(-1)
+ =(\mathrm e^a-1)\exp(-\mathrm e^a).
+$$
+
+整数计数的联合点概率可由半整数端点的矩形从联合分布收敛得到。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+令 $\lambda=\mathrm e^{-y}$。第二大部件的归一化高度不超过 $y$，恰等价于高于 $y$ 的部件数至多为一，故分布函数极限为 $\mathrm e^{-\lambda}(1+\lambda)$。若要求恰有一个部件高于 $y$，则是同一 Poisson 计数等于一，极限为 $\lambda\mathrm e^{-\lambda}$。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+在无条件模型里，对 $j>m_t(y_0)$，几何尾概率 $\Pr(X_j\ge2)=q^{2j}$。并集界给出现任一重复大小的概率至多 $q^{2(m+1)}/(1-q^2)=O(t)\to0$。这是整个尾部重数记录可判定的事件，所以它在均匀分拆（即给定总和）下的概率与无条件概率之差至多为尾部全变差距离，亦趋零。这个由无条件转到均匀分拆的步骤用到了整体尾部转移。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+若 $z_j=tj-R_t=y$ 有整数解，则只有一个，对应的无条件出现概率为 $q^j=t\mathrm e^{-y}\to0$。若无解，事件概率为零。选固定 $y_0<y$，该事件在可由尾部记录识别的范围内，故给定总和后仍趋于零。对有限多个端点取并集，改动端点开闭只在这些端点有部件时才影响计数，因而不会改变联合极限。
+
+</div>
+
+## 第 48 章　均匀整数分拆的 Ferrers 极限形状
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+三行长度为 $4,2,1$，故在 $(0,t]$ 高度是 $3t$，在 $(t,2t]$ 是 $2t$，在 $(2t,4t]$ 是 $t$，在 $4t$ 之后为零。面积为 $3t\cdot t+2t\cdot t+t\cdot2t=7t^2$，即原有七个方格各缩成面积 $t^2$。个别坐标轴端点的高度不影响积分。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+由定义，$\mathrm e^{-f(x)}=1-\mathrm e^{-x}$，故
+
+$$
+ f(f(x))=-\log(1-\mathrm e^{-f(x)})
+        =-\log(\mathrm e^{-x})=x.
+$$
+
+这是说曲线 $y=f(x)$ 关于对角线 $y=x$ 对称，等同于 Ferrers 图转置交换两轴所带来的对称性。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+由独立性，方差是 $\sum_{jt\ge x}\mathrm e^{-jt}/(1-\mathrm e^{-jt})^2$。对 $jt\ge x$，分母至少 $(1-\mathrm e^{-x})^2$，而分子的几何和为 $O_x(t^{-1})$，故有题设结果。于是 Chebyshev 给 $\Pr(t|N_t(x)-\mathbb E N_t(x)|>\varepsilon)=O_x(t/\varepsilon^2)$。直接除以 $t^{3/2}$ 后只得到 $O_x(t^{-1/2}/\varepsilon^2)$，不足以证明条件下概率趋零。这解释了正文需要指数矩尾界的原因。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+令 $x_-=\log2-\delta>0$、$x_+=\log2+\delta$。因 $f$ 递减且 $f(\log2)=\log2$，有 $f(x_-)>x_-$、$f(x_+)<x_+$。取 $k_\pm=\lceil x_\pm/t\rceil$，则 $0\le t k_\pm-x_\pm<t$。$N_t(x_\pm)$ 正是至少长 $k_\pm$ 的行数，而 $D_n\ge k$ 当且仅当至少有 $k$ 行长度都不小于 $k$。轮廓点态收敛与两边严格不等，使得以趋一的概率 $N_t(x_-)\ge k_-$、$N_t(x_+)<k_+$。因此 $k_-\le D_n<k_+$，乘以 $t$ 后任意小的 $\delta$ 给所求极限。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+给定 $S=n$ 时，$\int F_t=\int f=A$，因此
+
+$$
+ \int_J F_t=\int_J f+\int_a^b (f-F_t).
+$$
+
+再由两函数非负，$\int_J|F_t-f|\le\int_J F_t+\int_Jf$，代入上一式并将剩下的有符号误差界以绝对值得题设。等面积正是把区间外的随机面积改写成区间内误差所得，并没有先假定外部点态有一个共同的上界。
+
+</div>
+
+## 第 49 章　固定面积下的轮廓高斯波动
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+令 $h(y)=1/(\mathrm e^y-1)$，则 $h'(y)=-H(y)$，且 $h(y)\to0$，所以第一积分为 $h(x)$。第二积分分部积分为
+
+$$
+ \int_x^\infty yH(y)\,dy=xh(x)+\int_x^\infty h(y)\,dy
+ =\frac{x}{\mathrm e^x-1}+f(x).
+$$
+
+无穷端的边界项 $y h(y)$ 趋零；第二个等号使用上一章对 $f$ 的积分表达式。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+当 $x=\log2$，有 $\mathrm e^x-1=1$ 与 $f(x)=\log2$。因此 $\Sigma_{11}=1$、$\gamma_1=2\log2$。总和方向的方差为 $2A=\pi^2/3$，所以固定总和扣掉 $(2\log2)^2/(2A)=12(\log2)^2/\pi^2$，保留下来的方差是 $1-12(\log2)^2/\pi^2$。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+在权 $H(y)dy$ 下，令 $g_x(y)=\mathbf1_{\{y\ge x\}}$、$h(y)=y$。两者平方范数分别为 $\Sigma_{11}$ 与 $\int_0^\infty y^2H(y)dy=2A$，内积为 $\gamma_1$。Cauchy–Schwarz 给 $\gamma_1^2\le2A\Sigma_{11}$，而因 $x>0$，在 $(0,x)$ 上 $g_x=0$、$h>0$，在 $[x,\infty)$ 上 $g_x=1$。权在这两段都为正，两个函数不能成比例，所以不等式严格，得到 $\Sigma_{11}-\gamma_1^2/(2A)>0$。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+记 $b=\xi^\mathsf T\gamma$。指数中 $-Az^2-bz=-A(z+b/(2A))^2+b^2/(4A)$。对 $z$ 平移后，高斯积分本身与分母相同，于是比值为
+
+$$
+ \exp\bigl(-\xi^\mathsf T\Sigma\xi/2+
+             (\xi^\mathsf T\gamma)^2/(4A)\bigr)
+ =\exp\left(-\tfrac12\,\xi^\mathsf T
+              (\Sigma-\gamma\gamma^\mathsf T/(2A))\xi\right).
+$$
+
+正的平方项使指数里的负二次型变小，恰是从原协方差扣掉与总面积相关的一条方向。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+可取 $1/2\le jt\le1$。这些重数的大小都低于两个观测阈值，分子特征函数中它们只带总和相位，不带轮廓相位；同时它们构成长度约 $(2t)^{-1}$ 的连续整数段，足以做远频率控制。若 $x_1=0$，所有正大小都进入第一份轮廓统计，就不存在一段正大小完全不受两份观测改变。此时不能照搬该支配论证，而且前面的固定正阈值矩估计也需要另行处理。
+
+</div>
+
+## 第 50 章　小部件与极端部件的联合条件转移
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+小窗口的上端 $K_t$ 远小于 $1/t$；极值尾部的起点 $m_t(y_0)$ 乘 $t$ 后趋于无穷，故远大于 $2/t$。两者都不碰中间的连续整数段。小部件的期望总质量至多 $K_t/t$，所以乘 $t^{3/2}$ 至多 $t^{1/2}K_t=O(t^{1/6})$；大部件的贡献乘该因子为 $O(\sqrt t\log(1/t))$。二者均趋零，符合第二条件。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+在未条件化的模型中，几何尾给前两事件的概率分别为 $q^{\lceil a/t\rceil}\to\mathrm e^{-a}$ 与 $q^{2\lceil b/t\rceil}\to\mathrm e^{-2b}$。最大部件限制只使用 $j>m_t(y)$ 的重数，故与两个小部件事件独立，且其概率趋于 $\exp(-\mathrm e^{-y})$。取能包含大小一、二的小窗口，由联合全变差转移，均匀分拆下的联合极限正是
+
+$$
+ \exp(-a-2b-\mathrm e^{-y}).
+$$
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+$tj_t\to3$，所以它最终不在 $[1/t,2/t]$ 内；此外 $\mathbb E_t(j_tX_{j_t})\le1/t$，故乘 $t^{3/2}$ 趋零。联合转移准则适用。未条件的几何参数为 $q^{j_t}\to\mathrm e^{-3}$，因此条件分拆中 $X_{j_t}$ 趋于参数 $\mathrm e^{-3}$ 的几何分布，即在 $k=0,1,\ldots$ 上概率为 $(1-\mathrm e^{-3})\mathrm e^{-3k}$。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+令 $\mathsf P$ 表示条件模型的记录分布，$\mathsf Q$ 为未条件模型的记录分布。因为 $\mathsf Q$ 下两端独立，
+
+$$
+ \begin{aligned}
+ |\mathsf P(A_t\cap B_t)-\mathsf P(A_t)\mathsf P(B_t)|
+ &\le |\mathsf P(A_t\cap B_t)-\mathsf Q(A_t\cap B_t)|\\
+ &\phantom{\le{}}+|\mathsf Q(A_t)\mathsf Q(B_t)-\mathsf P(A_t)\mathsf P(B_t)|.
+ \end{aligned}
+$$
+
+第一项至多 $\varepsilon_t$，第二项用两个概率至多一而上界为 $|\mathsf Q(A_t)-\mathsf P(A_t)|+|\mathsf Q(B_t)-\mathsf P(B_t)|\le2\varepsilon_t$。相加即得 $3\varepsilon_t$。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+在该窗口中 $jt\le\sqrt t$，因此 $\mathrm e^{jt}-1=jt(1+o(1))$ 对所有这些 $j$ 一致成立。小部件质量的期望遂为 $\sum_{j\le K_t}j/(\mathrm e^{jt}-1)=(K_t/t)(1+o(1))$，乘 $t^{3/2}$ 后趋于一而非零。定理只给一个充分条件；当它失败时，原证明不能再用未改的中心直接比较截取前后的特征函数，但也不能由此否定条件转移。更细的证明可能利用被观测质量自身的集中或重新居中。
+
+</div>
+
+## 第 51 章　最大部件与总部件数的渐近独立
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+$j>K$ 且 $|b|\le K/2<j/2$，所以 $j-|b|\ge j/2$。于是
+
+$$
+ \sum_{j>K}(j-|b|)^{-2}
+ \le4\sum_{j>K}j^{-2}
+ \le4\int_K^\infty x^{-2}\,dx=4/K.
+$$
+
+因此对数母函数上界形如 $C' b^2/K$。取 $b=cK$ 且 $0<c\le1/2$，对 $V_t>\varepsilon$ 的指数 Markov 上界是 $\exp[-(\varepsilon c-C'c^2)K]$。选 $c$ 还小于 $\varepsilon/(2C')$ 即得指数衰减；对另一侧用 $-b$。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+趋零的是中心化尾量 $V_t=t\sum_{j>K}(X_j-\mathbb E_tX_j)$，不是 $t\sum_{j>K}X_j$。事实上，对 $K<j\le1/t$，有 $\mathrm e^{jt}-1\le C jt$，所以尾部平均 $t\sum_{j>K}\mathbb E_tX_j$ 至少为常数乘 $\sum_{K<j\le1/t}1/j$。在 $K=\lfloor t^{-1/4}\rfloor$ 时，该和以 $\log(1/t)$ 的量级长大。准确的近似须保留这份确定的平均移位，只丢掉它的随机波动。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+设两个极限分别为 $G_1,G_2$。由独立性，
+
+$$
+ \Pr(\max(G_1,G_2)\le y)=\Lambda(y)^2
+ =\exp(-2\mathrm e^{-y})=\Lambda(y-\log2).
+$$
+
+故较大者的分布是一个标准 Gumbel 变量加上 $\log2$。共同平移规模仍为常数，因为已使用 $t$ 对边长度作缩放。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+事件 $L_n=n$ 指只有一个部件 $n$，概率为 $1/p(n)>0$；事件 $J_n=n$ 指所有部件都是一，概率也为 $1/p(n)>0$。当 $n\ge2$ 时两事件互斥，联合概率为零，当然不等于两个边际概率的乘积。渐近独立是指围绕各自中心、在 $1/t$ 尺度上观察到的分布收敛，不是固定 $n$ 的事件逐一独立；这两个边界事件还都具有趋零的概率。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+由联合收敛和连续映射，$t|L_n-J_n|$ 趋于 $|G_1-G_2|$。差的分布函数为 $F(z)=1/(1+\mathrm e^{-z})$，且连续、关于零对称。因此对 $z\ge0$，
+
+$$
+ \Pr(|G_1-G_2|\le z)=F(z)-F(-z)
+   =\frac{1-\mathrm e^{-z}}{1+\mathrm e^{-z}},
+$$
+
+负 $z$ 时分布函数为零。取绝对值只改变读取差分布的范围，不需要重新证明极值独立。
+
+</div>

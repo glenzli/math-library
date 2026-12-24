@@ -935,3 +935,518 @@ $$
 **练习 20.5 解答。** 定理 20.2 给 $\|Q_n^{1/2}\|_p\le C_p\|M_n\|_p$。引理 20.1 给 $\|A_n^{1/2}\|_p+J_p\le(\sqrt{p/2}+1)\|Q_n^{1/2}\|_p$，合起来就是所求的反向估计。结合第十九章即可得到双向控制，但不能单独删除 $J_p$：练习 20.1 的 $A_1$ 固定而任意 $p>2$ 下 $\|M_1\|_p=m^{1/2-1/p}$ 无界。
 
 </div>
+
+## 第二十一章
+
+[返回本章](21_finite_brownian_embeddings_by_interval_exits.md)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+均值零等价于 $P(Y=-a)=b/(a+b)$、$P(Y=b)=a/(a+b)$。从零开始用第一次离开 $(-a,b)$ 就得到此律。由（21.1）平均用时为 $ab$；终点二阶矩 $[a^2 b+b^2 a]/(a+b)$ 也等于 $ab$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+右组 $\{0,1\}$ 的条件均值是 $1/2$，左组均值为 $-2$。根区间 $(-2,1/2)$ 从零出发，右出口概率 $2/(2+1/2)=4/5$，根用时均值 $2\cdot(1/2)=1$。进入右组后从 $1/2$ 走到零或一，二者各半，用时期望 $1/4$。左组是叶子直接停止，故总平均为 $1+(4/5)(1/4)=6/5$，与终点方差 $4/5+2/5=6/5$ 一致。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+两组的条件均值均为零，当前值也为零。若将它们作为区间的两端，就只得到一个退化为单点的区间；出界不能提供一个把两分支区分开的有意义端点，式（21.1）的概率也无法用。连续按支撑位置切分保证左组的每个值都小于右组的每个值，所以两组均值严格有序、出界才兼具两个不同且可观察的结果。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+先停在第一次离开 $(-1,1)$，$\tau_1$ 末值等概率为负一或一，期望用时一。若到负一，$\tau_2=\tau_1$；若到一，再用从一开始第一次离开 $(0,2)$ 的时间，两个出口各半，额外平均用时一。故 $E\tau_2=1+(1/2)1=3/2$。总终点取 $-1,0,2$ 的概率为 $1/2,1/4,1/4$，均值零、方差 $1/2+4/4=3/2$。允许两个停止时刻相等，恰好表示离散鞅在负分支那步没有变化。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+在方案一中，第一层最高正出口仅 $3/2<7/4$，所以必须先到右组（概率 $1/2$），再从 $3/2$ 先到 $7/4$ 而非一（概率 $(3/2-1)/(7/4-1)=2/3$）。故越界概率 $1/3$。方案二先到 $2/3$ 的概率仍为 $3/4$；再在 $(0,2)$ 内先到 $7/4$ 而非零的概率是 $(2/3)/(7/4)=8/21$，总概率 $2/7$。若这个子分支先到零，后续最后支撑在 $[-1,1]$，不会补回该次越界。
+
+</div>
+
+## 第二十二章
+
+[返回本章](22_call_maximal_bound_and_uniform_embedding.md)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+区间内右侧是 $r(a)=(1-a)^2/[4(z-a)]$。可直接配方：
+$$
+ r(a)-(1-z)=\frac{(a-(2z-1))^2}{4(z-a)}\ge0 .
+$$
+等号点 $a=2z-1$ 落在 $(-1,z)$。若 $a<-1$，由于 $Y-a$ 处处为正，右侧是 $(-a)/(z-a)$。它随 $-a>1$ 增大而增大，刚过边界时至少为 $1/(1+z)$，而 $1/(1+z)>1-z$ 对 $z>0$ 成立。因此再降低临界位移不会变好。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+$S_\tau$ 均匀于 $[0,1]$，均值 $1/2$，方差 $1/12$。截停终点 $B_\tau$ 均匀于 $[-1,1]$，均值零、二阶矩 $1/3$。对 $B_t^2-t$ 在 $\tau\wedge t$ 可选停止后取极限，因位置有界而时间单调增加，得 $E\tau=E B_\tau^2=1/3$。最高位置均值只计空间路径达到哪里；平均用时由平方鞅对应到终点的二阶矩，不应和最高位置作等同。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+在（22.1）取 $a=-u$，则 $E(Y+u)_+=EY+u=u$，给上界 $u/(u+z)$。布朗从零出发停在第一次离开 $(-u,v)$ 的时刻，终点即给定两点律。对 $z\le v$，停前或停时达到 $z$ 恰是先到 $z$ 而不是先到 $-u$；由区间出界概率，这一事件的概率等于 $u/(u+z)$。$z=v$ 时在上端的停止点也算“达到”，与事件中的非严格不等式相合。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+从 $B=S=s$ 开始，在到 $s+h$ 前障碍至少 $2s-1$、至多 $2(s+h)-1$。小步条件 $2h<1-s$ 保证两个下端都在 $s$ 以下。先于较高下端到上端的概率为 $(1-s-2h)/(1-s-h)$，它是足够条件；先于较低下端到上端的概率为 $(1-s)/(1-s+h)$，它是必要条件。实际最大值可能在两个高度之间逐渐增加，此时障碍已抬高，路径可能停在高于较低常数的位置。因此未碰较低常数时仍未必尚未停止，不能把必要条件当成精确事件。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+取 $\widehat B_t=B_{u^2t}/u$，按布朗尺度不变性它是标准布朗运动。若 $\widehat S$ 为其最大值，在缩放坐标中使用 $\widehat B_t\le2\widehat S_t-1$ 的停止规则。换回原坐标为 $\tau_u=\inf\{s:B_s\le2S_s-u\}$。因此空间长度乘 $u$，最大值 $S_{\tau_u}$ 均匀于 $[0,u]$、终点均匀于 $[-u,u]$；时间乘 $u^2$，所以 $E\tau_u=u^2/3$。
+
+</div>
+
+
+## 第二十三章
+
+[返回本章](23_discrete_barycenter_maximal_embedding.md)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+尾质量为 $1,2/3,1/3$，重心为 $0,1,3$。两次晋级概率是 $(0+2)/(1+2)=2/3$ 与 $(1+1)/(3+1)=1/2$。高度 $1/2$ 在第一级，概率 $2/(2+1/2)=4/5$；高度二在第二级，概率 $(2/3)2/(2+1)=4/9$；高度三需要两次晋级，概率 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+重心为 $0,6/5,8/3,4$，尾质量为 $1,5/7,3/7,1/7$，因此三次条件晋级概率分别为 $5/7,3/5,1/3$。由平方鞅，平均用时为 $(2\cdot9+2\cdot1+2\cdot4+16)/7=44/7$。这些时刻的计算只用终点二阶矩，晋级高度则要知道各个尾部的均值。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+从零到三积最大值尾概率，得 $\int_0^1 2/(z+2)\,dz+\int_1^3 4/[3(z+1)]\,dz=2\log(3/2)+(4/3)\log2$。不能另加原子贡献：取到三的那一份路径已经进入每个较低高度的尾概率，积分把这份路径的三单位全算进去了。将积分中的 $\ge$ 改成 $>$ 只改变端点等零长度处的值。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+第一次碰到三的概率为 $(3/2)/(3+3/2)=1/3$。到 $-3/2$ 的概率 $2/3$，后续到 $-2,-1$ 条件等概率，给出所需另两个 $1/3$。进入后一段后路径总在 $[-2,-1]$ 直到停止，不会去到高度二。故只需在第一段里先碰到二而不是 $-3/2$，概率为 $(3/2)/(2+3/2)=3/7<4/9$。两种规则的终点律相同，越界能力不同。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+当 $a\in[x_i,x_{i+1}]$，只有 $j\ge i+1$ 的项可能贡献正部，边界等号的项贡献零。因此 $\mathbb E(Y-a)_+=a_{i+1}(b_{i+1}-a)$，除以 $z-a$ 得 $a_{i+1}$，用本章的构造知道此值已经最优。这里 $x_{i+1}<b_{i+1}$，所以区间端点也是合法的阈值。
+
+</div>
+
+## 第二十四章
+
+[返回本章](24_continuous_barycenter_and_drawdown.md)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+右尾质量是 $1-y^2$；右尾条件下 $X$ 的均值是 $(2/3)(1-y^3)/(1-y^2)$。减去 $2/3$，得到 $b(x)=(2/3)y^2/(1+y)$。当 $y=1/2$，这个高度为 $1/9$，所以其最大值尾概率是 $1-(1/2)^2=3/4$。平均用时为 $\operatorname{Var}(X)=1/2-(2/3)^2=1/18$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+在 $X\ge y=x+1/3$ 条件下，归一化后的剩余 $(X-y)/(1-y)$ 仍有密度 $2(1-x)$，其均值 $1/3$。所以 $b(x)=2y/3$，反函数为 $\psi(s)=3s/2-1/3$，尾概率为 $(1-3s/2)^2$ 对 $0\le s\le2/3$。最大值同分布于 $b(Y)=2X/3$，因此均值 $2/9$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+在 $\ell<a<z$，对比值求导得 $A(a)(b(a)-z)/(z-a)^2$。因为 $b$ 严格递增且 $b(\psi(z))=z$，该导数在 $\psi(z)$ 左方为负、右方为正；又 $\psi(z)<z$，故是内部唯一最小值。在 $a\le\ell$，分子是 $-a$，比值导数为 $-z/(z-a)^2<0$，不能在更左边取到同一最优值。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+在首次到达 $u$ 时，当前值与运行最高值都恰是 $u$，所以强 Markov 性使前史不再影响下一段的判定。重复引理 24.1 的逐层夹逼，或把它的两个尾概率相除，得 $\exp[-\int_u^v ds/d]=\exp(-(v-u)/d)$。在 $u$ 以下哪些路径被拦下，只影响走到 $u$ 的总概率，不影响已走到它的这一组。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+由连续性和正的端点密度，$A(x)\sim f(r)(r-x)$，而 $\int_x^r (r-y)f(y)\,dy\sim f(r)(r-x)^2/2$。相除有 $r-b(x)\sim(r-x)/2$；置 $x=\psi(z)$ 后就是 $r-\psi(z)\sim2(r-z)$。因此尾概率 $A(\psi(z))\sim2f(r)(r-z)$。这说的是接近端点时仍能达到的比例，不是在最右点有质量。
+
+</div>
+
+
+## 第二十五章
+
+[返回本章](25_finite_convex_order_and_mean_preserving_couplings.md)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解 25.1。** 按这五个门槛排列，$C_\mu$ 的值为 $(2,1,1/2,0,0)$，$C_\nu$ 为 $(2,5/4,1/2,1/4,0)$。例如 $t=-1$ 时，第二律的零点贡献 $1/2$，两单位点贡献 $3/4$，其负端不贡献。各结点比较方向正确且均值同为零，故由引理 25.2 有 $\mu\preceq_{\rm cx}\nu$。这只查两张边缘表，不用假定之前已构造的耦合。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解 25.2。** 两者均值零，方差分别为 $1,9/5$；绝对值平均分别为 $1,3/5$。若 $\mu\preceq_{\rm cx}\nu$，凸函数 $|z|$ 的期望排序不符；若 $\nu\preceq_{\rm cx}\mu$，凸函数 $z^2$ 的期望排序不符。因此两方向都不成立。方差排序只能排除一种方向，不能独自证明另一种方向。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解 25.3。** 令 $X=x_0$ 恒定、$Y$ 按 $\nu$ 取值，唯一的一行联合表就是 $\nu$ 的质量列。其行条件均值为 $\int y\,\nu(dy)=x_0$。由于原变量恒定，在每个取值格没有再配到另一行的自由，所以耦合唯一。直接用 Jensen 得 $\varphi(x_0)=\varphi(\int y\,\nu(dy))\le\int\varphi\,d\nu$，也证凸序。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解 25.4。** 给定 $X=x$，令 $\Pr(Y=b\mid X=x)=(x-a)/(b-a)$，其余质量放在 $a$。因为 $x\in[a,b]$，是合法的概率，且条件均值恰为 $x$。取期望，$\Pr(Y=b)=(\mathbb EX-a)/(b-a)$，由均值相同，这正是给定两点律的质量。条件概率由均值和总和的两条等式唯一决定。若 $X$ 在区间外以正概率出现，则该处的条件均值不能等于它，故任何合法耦合都不可能。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解 25.5。** 由定理 25.3 取鞅耦合。因 $\mathbb E[XY]=\mathbb E[X\mathbb E(Y\mid X)]=\mathbb EX^2$，得到
+$$
+\mathbb E (Y-X)^2=\mathbb E Y^2-\mathbb E X^2=0.
+$$
+非负平方为零几乎必然，所以在这张耦合表里只会配到同一个数，边缘必相同。这个结论甚至给出了耦合在对角线上，而不是仅比较了两个期望。
+
+</div>
+
+## 第二十六章
+
+[返回本章](26_multistep_martingale_couplings_and_linear_duality.md)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解 26.1。** 先以公平概率生成 $X_1$，故给定 $X_0=0$ 平均不变。在给定 $X_1=x$ 时，让 $X_2=2$ 的概率为 $(x+2)/4$，余概率给 $-2$。于是条件均值为 $x$，取两行平均得 $X_2=2$ 的边缘概率 $1/2$。所求联合概率是 $1/2$ 乘 $3/4$，即 $3/8$。由于 $|X_2|=2>|X_1|$，加和正当且仅当 $X_2=2$，所以第二个概率为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解 26.2。** 塔式律给 $\mathbb E[X_t\mid\mathcal F_s]=X_s$，因此 $\mathbb E[X_sX_t]=\mathbb EX_s^2$。展开平方得 $\mathbb E[(X_t-X_s)^2]=\mathbb EX_t^2-\mathbb EX_s^2$。这是一个特定的二次表达式由条件均值消去交叉项；其他路径事件不能用同一恒等式展开，例 26.2 就表明即使各相邻表也相同，读三个位置的事件期望仍可不同。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解 26.3。** 设 $f_2(x)=\mathbf1\{|x|=1\}$，其他 $f_t,h_t$ 恒零。对每条路径 $c\le f_2(x_2)$，故对偶目标为 $\mu_2(\{-1,1\})=1/4$，例中的非马尔可夫过程达到它。对于马尔可夫过程，给定 $X_1=0$，早期 $X_0$ 与后一步指标条件独立，而且由唯一的首对鞅表，$X_0=1$ 的条件概率为 $1/2$。于是 $\mathbb E c=(1/2)\Pr(X_1=0,|X_2|=1)\le (1/2)(1/4)=1/8$，严格较低。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解 26.4。** 取 $f_0(x)=-x^2$、$f_1(y)=y^2$、$h_0(x)=-2x$。左边是 $y^2-x^2-2x(y-x)=(y-x)^2$，对每条路径都等于成本，因此对偶值和任意合法路径的期望都是 $\int y^2d\mu_1-\int x^2d\mu_0$。换成 $(y-x)_+^2$ 后，此式依然逐点上界，给同样的上界；若过程有负增量且其平方期望正，则原证书相对于该过程严格偏大，不能由此断言仍达到上界。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解 26.5。** 抽 $X_0$ 为公平的 $\pm1$，再令 $X_1=-X_0$。两个边缘均值为零、严格反转概率一，但条件于 $X_0=1$ 的下一均值为 $-1$ 而非 $1$，在相应历史的线性均值条件上失败。若是真鞅，两边缘二阶矩相同，由练习 25.5 的平方差结论 $X_1=X_0$ 几乎必然，故变化概率只能为零。仅检查无条件均值会漏掉如此大的区别。
+
+</div>
+
+
+## 第二十七章
+
+[返回本章](27_martingale_strong_laws_and_predictable_clock.md)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+因为条件平方预算 $v_i\le K^2$，取 $b_i=i$ 有 $\sum_i v_i/i^2\le K^2\sum_i i^{-2}<\infty$。由定理 27.3 得 $M_n/n\to0$ 几乎必然。所需的是零条件均值和条件平方预算的控制，并未使用不同鞅差之间的独立性；零条件均值本身已经使平方和中的交叉期望消失。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+若 $a>(1+\gamma)/2$，则 $\gamma-2a<-1$，故 $\sum_i v_i/i^{2a}\le C\sum_i i^{\gamma-2a}<\infty$。由定理 27.3 得 $M_n/n^a\to0$ 几乎必然。特别 $a=1>(1+\gamma)/2$，所以样本平均趋零。若 $a$ 恰等于边界，所给预算上界只变为调和级数型，不能凭同一充分条件得出结论，也不能因为它失效直接断言任何具体模型都不收敛。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+$v_i=i$，$V_n=n(n+1)/2$，故定理 27.4 给 $M_n/[1+n(n+1)/2]\to0$ 几乎必然。若试图取 $b_i=i$，条件预算变为 $\sum_i1/i=\infty$，定理 27.3 不提供该结论。事实上，对任意固定 $t$，$M_n/n$ 的特征函数为 $\prod_{i=1}^n\cos(t\sqrt i/n)$。利用 $\log\cos u=-u^2/2+O(u^4)$（对这里所有因子一致有效），平方项之和趋 $-t^2/4$，四次余项因 $\sum_{i\le n}i^2/n^4=O(n^{-1})$ 趋零。故 $M_n/n$ 依分布趋于方差 $1/2$ 的中心正态，甚至不依概率趋零。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+$v_i=i/\log i$，故 $\sum_{i\ge3}v_i/i^2=\sum_{i\ge3}1/(i\log i)=\infty$。另一方面，令 $k=\lfloor\sqrt n\rfloor$，则
+$$
+ \frac1{n^2}\sum_{i=3}^n\frac{i}{\log i}
+ \le\frac1{n^2}\sum_{i=3}^k i+
+       \frac2{n^2\log n}\sum_{i=k+1}^{n}i
+ =O(n^{-1})+O((\log n)^{-1})\to0 .
+$$
+这说明均方趋零；它不意味着按各步加权后的整个条件平方预算是有限的。例题的无穷多次单位归一跳跃正是强律在这里失败的原因。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+由于 $L$ 已在初始信息中可见，第 $i$ 步的条件平方预算为 $v_i=1_{\{i\le L\}}$，所以 $V_n=\min(n,L)$ 且 $V_\infty=L<\infty$ 几乎必然。但 $\mathbb E V_\infty=\mathbb E L=\infty$。引理 27.1 的局部化结论仍给鞅收敛；实际这里从第 $L$ 步后就完全不再变化。它直观区分了「每条路径的预算有穷」与「所有路径的平均预算有穷」。
+
+</div>
+
+## 第二十八章
+
+[返回本章](28_martingale_iterated_logarithm_upper_and_simple_walk_sharpness.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+有效幂指数趋于 $(1+\varepsilon)^2/\rho$。取 $\rho=2$ 时为 $121/200<1$，这份幂次上界不能给出对层号可求和的控制。可取 $\rho=11/10$，指数就为 $11/10>1$；待 $j$ 足够大，可以选一个仍大于一的稍小幂指数控制概率。层乘数必须同时兼顾宽度与越界指数，而不是只选最方便的时间刻度。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+若 $c>0$，则 $\log\log V_n/\log\log n\to1$，与 $V_n/n\to c$ 合并，得
+$$
+ \limsup_n \frac{|M_n|}{\sqrt{2n\log\log n}}\le\sqrt c .
+$$
+若 $c=0$ 但 $V_n\to\infty$，由于 $V_n\le b^2 n$，迭对数之比有界（上极限至多为一），而 $V_n/n\to0$，所以同一换尺给上界零。若 $V_n$ 有有限极限，引理 27.1 使 $M_n$ 有有限极限，也可直接除以趋于无穷的分母得到零。因此在 $c=0$ 的两种事件上结论都成立。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+块阈值的指数为 $(9/10)^2/(1-1/100)=9/11<1$，所以概率和发散，独立块越界无穷多次。旧路径的归一贡献上界为 $r^{-1/2}=1/10$。据此得到原游走归一上极限至少为 $9/10-1/10=4/5$。这里第二个选取条件刚好取等号，但不妨碍这一次下界。要把下界推进到一，需继续缩小 $\delta$ 并相应增大 $r$；$4/5$ 并不是定理报告的最终常数。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+此时窗口包含 $\sqrt m/(2\sqrt{\log m})+O(1)$ 个合法位置；同奇偶的位置间隔为二。因为 $e^{-z_m^2/2}=m^{-1/2}$，每个位置的质量由 Stirling 在该窗一致夹在两个正常数倍的 $m^{-1}$ 之间。相乘得到 $\mathbb P(S_m\ge\sqrt{m\log m})\ge C/\sqrt{m\log m}$。另一奇偶性的全部位置质量恒为零；如果把整数每点都当作能被取到，单格的归一常数和窗内计数就会不匹配。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+将正数系数改成固定 $0<c<1$ 时，本证明在方差层里的有效幂指数为 $c^2/\rho<1$，因为 $\rho>1$。它不能提供一个指数大于一的可求和幂次上界，第一 Borel–Cantelli 的这条证明便不能继续。更重要的是定理 28.4 已给独立对称随机游走的精确上极限为一；若把普遍上界降到任意小于一的常数，这个简单模型就构成反例。并非只缺少一种更好用的不等式。
+
+</div>
+
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$e=(\sqrt3,-1/\sqrt3)$，根部均值为 $1$，孩子增量为 $(3,-1)$。局部系数 $\langle Z-1,e\rangle=(1/4)3\sqrt3+(3/4)/\sqrt3=\sqrt3$（根部概率一，该基也是全局基）。乘回 $e$ 得 $(3,-1)$，平方系数为三，也等于 $3^2/4+3/4=3$，与（29.2）一致。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+$M_0=2$，$M_1=\mathbb E(Z\mid X)=2+3X$，$M_2=Z$。两次驱动分别为 $X,Y$，系数为 $H_1=3,H_2=1+2X$，后者在第二步前已知。方差为 $\mathbb E(3X)^2+\mathbb E((1+2X)Y)^2=9+(1+4)=14$，也等于独立 Walsh 方向 $X,Y,XY$ 的系数平方和 $9+1+4$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+叶子数 $2+1+4=7$，故终点空间维数七。第一步创新数为 $3-1=2$，第二步分别在三个父节点产生 $1,0,3$ 个创新方向，合计四。因此全局基为一常数加六创新。驱动向量只需在同一到达节点同时张成其局部方向，最大为三（有四个孩子的节点），故最少维数三，而非全局创新数六或叶子数七。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+局部标准创新孩子值为 $(1,-1)$，全局创新在两个孩子上的值为 $(\sqrt5,-\sqrt5)$，外部为零。系数为 $\mathbb E(Z\xi)=(1/5)(2\sqrt5)=2/\sqrt5$，平方 $4/5$，即终点方差 $\mathbb E Z^2=(1/5)4$。若用未归一化的局部基，条件系数是二，但其全局范数平方是 $1/5$；直接拿系数平方四当方差便将真实贡献夸大五倍。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+取另一标准方向 $Z=e_2=(1,1,-2)/\sqrt2$，均值零、平方均值一、与 $e_1$ 正交。根部可预测系数只能为常数 $h$，平方误差 $\mathbb E(e_2-he_1)^2=1+h^2$。最小误差一由 $h=0$ 达到，即没有任何可表示的非零分量。这给出标量驱动不能线性张成三分支零均值空间的直接反例。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$G=I_2$，$b=(2,-3)^\top$（$UV$ 与 $U,V$ 都正交），$v=4+9+1=14$。最优系数 $(2,-3)$，拟合增量 $2U-3V$，残差 $UV$，均值零、方差一。交叉矩 $\mathbb E[U(UV)]=\mathbb E V=0$、$\mathbb E[V(UV)]=\mathbb E U=0$，正交性严格成立。式（30.1）也给 $14-(4+9)=1$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+在 $A$ 上，$\mathbb E(D^2\mid\mathcal F_{\mathrm{prev}})=0$，所以 $\mathbb E[\mathbf1_A D^2]=0$，驱动在该事件上几乎必然为零。由条件 Cauchy–Schwarz，交叉矩也为零。伪逆系数在 $A$ 上为零，在 $A^c$ 上是 $c/s^2$。在零方差事件上任意有限系数产生的拟合均为零，因而不存在通过任取巨大系数改善误差的可能。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+唯一正特征值为五，$b=(3,6)^\top$ 在对应方向上。$G+5I$ 在此方向的特征值为十，所以 $\theta^{(5)}=(3/10,6/10)$，拟合为 $(3/10+12/10)U=3U/2$。最优为 $3U$，故拟合平方差 $9/4$。谱式中 $b^\top G^+b=9$，$\lambda/(g+\lambda)=1/2$，恰得 $9/4$。正则化减小了系数，但在这个固定 $\lambda$ 下增加了目标平方误差。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+第一步条件法方程 $G_1=1,b_1=1$，得 $\theta_1=1,R_1=V_1$。第二步前 $V_1$ 已知，$G_2=1,b_2=V_1$，故 $\theta_2=V_1,R_2=2V_2$。拟合终点 $U_1+V_1U_2$ 的能量为 $1+1=2$，余项 $V_1+2V_2$ 的能量为 $1+4=5$；二者正交，目标终点能量为七。若错误地要求第二步系数为常数，将不能表示 $V_1U_2$，最佳误差增大一。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+初始信息平凡时，$G=1,b=\mathbb E(U^2V)=0$，最优系数零，残差 $UV$ 方差一。若前期已知 $V$，则 $U$ 仍独立公平，$\mathbb E(UV\mid V)=0$，$G=1,b=V$，故可预测系数为 $V$，拟合 $VU$ 完全等于目标，残差零。两个模型驱动及目标的无条件联合分布相同，但旧信息不同；可预测表示由条件关系决定。
+
+</div>
+
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$H_1=(1/2)2\log2=\log2$。最大值以各半概率取一或二，因此 $m_1=3/2$。（31.2）的左边为 $3/2-\log(3/2)$，右边为 $1+\log2$，二者差（右减左）是 $\log3-1/2>0$，故满足不等式。虽然终点平均等于一，路径最大值期望仍严格大于一。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+最大值为一、四、十六、六十四，对应概率依次为 $3/4,3/16,3/64,1/64$；四项概率和为一。于是期望为 $3/4+4(3/16)+16(3/64)+64(1/64)=13/4$。终点只在概率 $1/64$ 的事件上为六十四，其余为零，故熵 $H_3=\log64=3\log4$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+函数 $x/2-\log x$ 在 $x\ge1$ 上由导数 $1/2-1/x$ 可知最小值在 $x=2$，该值 $1-\log2>0$。因此 $\log m_n\le m_n/2$，从（31.2）第一式得 $m_n/2\le1+H_n$，即所求。由于 $e>2$，$e/(e-1)<2$，第二个常数更小。第一式隐式上界还可在具体 $H_n$ 下进一步收紧。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+在 $J=j$ 条件下终点熵为 $j^2\log2$，最大值期望为 $1+j^2/2$。利用题给级数在 $x=1/2$ 的取值，
+
+$$
+ \sum_{j\ge1}j^2 2^{-j}
+ =\frac{(1/2)(3/2)}{(1/2)^3}=6 .
+$$
+
+因此 $\mathbb E[X\log X]=6\log2$，而 $\mathbb E\sup_k M_k=1+6/2=4$，二者均有限。这与原例条件长度增长太快导致最大值不可积形成对照。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+取平凡初始信息 $\mathcal F_0$，令 $\mathcal F_1=\sigma(X)$，之后不再变化，定义 $M_k=\mathbb E[X\mid\mathcal F_k]$。于是 $M_0=1$，$M_k=X$（$k\ge1$），这是非负鞅。路径上确界为 $\max(1,X)\le1+X$，故期望不超过二。命题 31.5 是有限熵推出可积上确界的充分条件，不是其任意信息流下的必要条件，因此并无矛盾。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+第一步 $-2\to3$ 的起点不大于零，线性项为零，余量为三。第二步 $3\to-1$ 的线性项为 $-4$，余量为一；第三步 $-1\to2$ 的线性项零，余量为二。故总余量六，总线性项负四。初始正部零，终点正部二，右边 $0-4+6=2$，与终点相符。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+终点平均 $(-1)/3+2(2/3)=1$，等于初值一，若初始信息平凡，则是一阶段鞅。起点正，在跳至负一时跨越余量为一，跳至二时余量零。因此 $R_1(0)$ 分别以 $1/3,2/3$ 的概率取一、零；初始补偿 $B_1(0)=1/3$。终点正部均值为 $2\cdot2/3=4/3$，减去初值正部一，恰为 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+从零到二的余量为 $2-a$（水平 $0\le a<2$），积分 $\int_0^2(2-a)\,da=2$。从二到负一的余量为 $a+1$（水平 $-1\le a<2$），积分 $\int_{-1}^2(a+1)\,da=9/2$。故合计 $13/2$，而平方变差为 $2^2+(-3)^2=13$，一半恰是 $13/2$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+由（32.7），$\mathbb E L_4(0)=\mathbb E|S_4|$。$S_4$ 取正负四各 $1/16$、正负二各 $4/16$、零 $6/16$，故绝对值期望为 $8/16+16/16=3/2$。另一方面，（32.9）在 $n=4$ 只含时间零和二的访问：$1+\binom21/4=1+1/2=3/2$。两种计算一致，注意时间四自身的访问不在 $L_4$ 的定义内。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+对于每一个 $k=0,\ldots,n-1$，起点所在水平唯一，故 $\sum_{a\in\mathbb Z}\mathbf1_{\{S_k=a\}}=1$。对有限步数交换和的次序，得到总访问次数为 $n$。一般实值路径的正部跨越余量不再等于访问次数；定理 32.4 给 $\int_{\mathbb R}R_n(a)\,da=\frac12\sum_{k=1}^n(m_k-m_{k-1})^2$。在单位步长情形，后者为 $n/2$；这与绝对值访问局部时的计数定义不同，不应混为同一个密度。
+
+</div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+在扩大过滤的时刻零，$\xi$ 已可测，故 $a_1=\mathbb E(\xi|\mathcal G_0)=\xi$。补偿后鞅为 $\widetilde M_0=\widetilde M_1=0$。原始增量能量 $\mathbb E\xi^2=1$，扩大后的创新能量为零，漂移能量为一，恰核对（33.2）。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+由于 $\xi_1$ 与初始已知的 $\xi_2$ 独立，第一步漂移 $a_1=0$。第二步取值 $\xi_2$ 此时已经可测，所以 $a_2=\xi_2$。补偿后的鞅为 $(0,\xi_1,\xi_1)$，第二步创新恒为零。从终点总量中扣除已知的第二步之后，保留的才是无法从初始附加信息预测的第一步增量。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+设 $M$ 是任意可积原鞅，有 $M_t=\mathbb E(M_N|\mathcal F_t)$。令 $X_k=\max(-k,\min(k,M_N))$，这是终点过滤可测且有界的变量，并在 $L^1$ 中趋于 $M_N$。由推论 33.3，$\mathbb E(X_k|\mathcal G_t)=\mathbb E(X_k|\mathcal F_t)$。条件期望是 $L^1$ 收缩，取极限给相同等式对 $M_N$ 也成立。因此 $M_t=\mathbb E(M_N|\mathcal G_t)$，故仍是扩大过滤下的鞅。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+在原过滤时刻一，$p_1^1=P(\xi_1\xi_2=1|\xi_1)=1/2$，而 $p_2^1=\mathbf1_{\{\xi_2=\xi_1\}}$。所以给定 $\xi_1$，
+
+$$
+ \mathbb E(\xi_2p_2^1|\mathcal F_1)=\xi_1/2,
+ \qquad a_2=\frac{\xi_1/2}{1/2}=\xi_1.
+$$
+
+这与在事件 $L=1$ 上 $\xi_2=\xi_1$ 的确定性完全相符。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+每项 $\mathbb E a_t^2\ge0$，有限和为零意味着每一项都为零。因而 $a_t=0$ 几乎必然对全部时刻成立（有限个零测集合可一起去掉）。由其定义 $\mathbb E(\Delta M_t|\mathcal G_{t-1})=0$，原过程已经是 $\mathcal G$ 适应且可积，所以满足扩大过滤的鞅定义。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$N=6,t=2,z=0,s=2$，剩余四个增量的和为负二，正号数只有一个。因此（34.1）给第三步为正的概率 $1/4$，条件均值 $d_2=-1/2$。相应条件创新方差为 $1-d_2^2=3/4$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+$a=z/N=1/4$，$v=1-a^2=15/16$，不同增量对的协方差为 $-v/(N-1)=-15/112$。式（34.5）在 $s=t=4$ 时给
+
+$$
+ \operatorname{Var}_z(S_4)=\frac{(15/16)4(8-4)}7=\frac{15}7.
+$$
+
+减掉确定的线性插值不改变方差。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+$M_2=S_2/(6-2)=1/2$，下一步条件均值 $d_2=-1/2$。下一步正号的概率为 $1/4$，创新 $\xi_3-d_2=3/2$；负号概率 $3/4$，创新为 $-1/2$。根据（34.3），归一化鞅增量分别为 $1/2$ 与 $-1/6$。其条件均值为 $(1/4)(1/2)+(3/4)(-1/6)=0$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$N=10,z=0,v=1,m=5,u=1/2$。由（34.6），所求概率不超过
+
+$$
+ \frac{5}{9(10-5)(1/2)^2}=\frac49.
+$$
+
+这是对整个前五步的最大归一化偏移的概率界，不是仅对第五步的概率计算。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+当 $z=N$，合法序列唯有全部正号，故 $S_t=t$，每步漂移 $d_t=(N-t)/(N-t)=1$。补偿 $A_t=t$，补偿后鞅恒零；$a=z/N=1$，故归一化偏移 $M_t=(t-t)/(N-t)=0$ 对 $t<N$ 也恒定。每个创新条件平方均值 $1-d_t^2=0$，可预测平方变差为零，两鞅的实际二次变差也为零。这是无路径随机性的极端终点，自然发生退化。
+
+</div>

@@ -40,6 +40,18 @@
 32. [实处 Whittaker 函数怎样给出 Gamma 因子](32_archimedean_whittaker_and_gamma_integrals.md)
 33. [Poincaré 级数怎样表示尖点形式的系数泛函](33_poincare_series_and_petersson_coefficient_functionals.md)
 34. [Rankin–Selberg 展开与 Petersson 范数的留数](34_rankin_selberg_unfolding_and_petersson_norm_residue.md)
+35. [把尖点之间的路径积分折成周期多项式](35_cusp_paths_and_period_polynomial_relations.md)
+36. [周期多项式的系数能读出哪些临界值](36_critical_mellin_values_and_delta_period_ratios.md)
+37. [复仿射 Grassmannian 中，两个格点台阶怎样变成一个二次锥](37_complex_affine_grassmannian_and_a_length_two_quadric.md)
+38. [两次微小修改卷起来，为什么多一份行列式表示](38_minuscule_convolution_and_geometric_satake_for_gl2.md)
+39. [一份秩一局部系统怎样从曲面搬到 Jacobian](39_jacobian_periods_and_rank_one_local_systems.md)
+40. [给线丛加一个点，为什么正好乘上一个局部系统](40_picard_hecke_eigen_local_systems_and_symmetric_powers.md)
+41. [双 Jordan 块的完整旗标：从第一条直线算出整座纤维](41_two_block_springer_fibers_and_affine_paving.md)
+42. [多次格修改的卷积：从纤维数出张量重数](42_iterated_lattice_convolution_and_gl2_tensor_multiplicities.md)
+43. [一列 Hermite 坐标怎样写出吸引胞腔](43_attracting_cells_and_hermite_lattice_coordinates.md)
+44. [格链的字词铺砌，怎样从卷积中分离出一个权](44_convolution_word_paving_and_satake_weights.md)
+45. [分圆域中的 Frobenius 为什么就是素数的剩余类](45_cyclotomic_frobenius_and_rank_one_dirichlet_factors.md)
+46. [Dirichlet 角色在 Fourier 变换下，怎样恢复同一个 L 函数](46_primitive_gauss_sums_and_dirichlet_theta_functional_equation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -64,6 +76,18 @@
 第三十一章把圆盘模型经 Fourier–Laplace 变换等距搬到正频率半轴；第三十二章用点值读出最低权 Whittaker 函数，计算局部 Gamma 积分与高权有限修正。
 
 第三十三章用 Poincaré 级数和展开积分表示尖点形式的系数泛函；第三十四章证明古典 Rankin–Selberg 展开，并在正规化 Dirichlet 级数的留数中读出 Petersson 内积。
+
+第三十五章以尖点路径换元构造周期多项式和两条 Manin 关系；第三十六章由有限系数计算求出判别式尖点形式的数个临界完备值之比。
+
+第三十七章切换到复仿射 Grassmannian，把长度二的 Schubert 闭包显式写成二次锥；第三十八章算出其微小卷积的两份层论贡献，并在几何 Satake 下对照标准表示的张量平方。
+
+第三十九章从 Abel–Jacobi 对周期格的作用构造秩一乘法局部系统；第四十章在 Picard 各次数上证明其 Hecke 本征性、相干性，并检验对称幂中相撞的修改。
+
+第四十一章按第一条直线切开双 Jordan 块的 Springer 纤维，并算出全部 Betti 数；第四十二章把它用在任意次微小格修改上，几何地找出标准表示张量幂中各项的重数。
+
+第四十三章用一列 Hermite 坐标写出仿射 Grassmannian 的吸引胞腔；第四十四章沿初等格修改逐步计数，算出卷积与交叉上同调复形各权的紧支撑群。
+
+第四十五、四十六章回到古典秩一互反：从分圆多项式不可约、未分歧 Frobenius 到 Dirichlet 角色的局部因子，再由本原 Gauss 和与 theta 变换证明完备 L 函数的整延拓及函数方程。
 
 下一批章节依学科主线安排如下。
 

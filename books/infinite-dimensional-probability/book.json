@@ -94,6 +94,56 @@
       "title": "第十六章　平均多久，平方可积才能变成高阶可积"
     },
     {
+      "id": "gaussian-isoperimetric-profile-and-semigroup",
+      "file": "17_gaussian_isoperimetric_profile_and_semigroup.md",
+      "title": "第十七章　同样多的高斯质量，哪些集合向外长得最慢"
+    },
+    {
+      "id": "product-gaussian-enlargement-and-hilbert-concentration",
+      "file": "18_product_gaussian_enlargement_and_hilbert_concentration.md",
+      "title": "第十八章　无穷多条高斯读数，同时移动时怎样计费"
+    },
+    {
+      "id": "infinite-gaussian-observations-and-bayes-risk",
+      "file": "19_infinite_gaussian_observations_and_bayes_risk.md",
+      "title": "第十九章　读完无穷多个带噪坐标，误差能降到多少"
+    },
+    {
+      "id": "gaussian-posterior-equivalence-and-information",
+      "file": "20_gaussian_posterior_equivalence_and_information.md",
+      "title": "第二十章　有限窗口都能改密度，为何整个高斯后验可能奇异"
+    },
+    {
+      "id": "brownian-l2-small-ball-and-laplace-steepening",
+      "file": "21_brownian_l2_small_ball_and_laplace_steepening.md",
+      "title": "第二十一章　整条布朗路径的平方能量，为什么很难同时变小"
+    },
+    {
+      "id": "brownian-uniform-small-ball-and-killed-heat-kernel",
+      "file": "22_brownian_uniform_small_ball_and_killed_heat_kernel.md",
+      "title": "第二十二章　限制整条路径的最高振幅，为什么常数变了"
+    },
+    {
+      "id": "gaussian-shifted-small-balls-and-cameron-martin-cost",
+      "file": "23_gaussian_shifted_small_balls_and_cameron_martin_cost.md",
+      "title": "第二十三章　高斯小球换一个中心，概率会掉多少"
+    },
+    {
+      "id": "posterior-small-ball-modes-and-penalized-estimation",
+      "file": "24_posterior_small_ball_modes_and_penalized_estimation.md",
+      "title": "第二十四章　从后验的小球概率读出众数"
+    },
+    {
+      "id": "gaussian-relative-covariance-finite-rank-perturbations",
+      "file": "25_gaussian_relative_covariance_finite_rank_perturbations.md",
+      "title": "第二十五章　高斯相对协方差的有限秩扰动与非交换情形"
+    },
+    {
+      "id": "gaussian-compact-relative-covariance-equivalence",
+      "file": "26_gaussian_compact_relative_covariance_equivalence.md",
+      "title": "第二十六章　紧相对协方差扰动的等价门槛与重整化密度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

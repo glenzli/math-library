@@ -34,6 +34,21 @@
 25. [把中心挪对以后，怎样比较真正的近球形程度](25_recentered_radial_graphs_and_fraenkel_asymmetry.md)
 26. [驻定 varifold 与径向单调公式](26_stationary_varifolds_and_radial_monotonicity.md)
 27. [切 varifold 与重量测度的锥状极限](27_tangent_varifolds_and_conical_weight_limits.md)
+28. [共用一条边的薄片，怎样在边上达到平衡](28_half_plane_junctions_and_force_balance.md)
+29. [三个端点的最短连线，以及为什么十字结点可以拆开](29_calibrated_steiner_trees_and_crossings.md)
+30. [为什么一张复曲面能给自己证明面积最小](30_wirtinger_calibrations_and_complex_currents.md)
+31. [同是拉格朗日图，为什么还要检查一个相位](31_special_lagrangian_phase_and_gradient_graphs.md)
+32. [平面 Kakeya 管重叠与 Minkowski 维数](32_planar_kakeya_tube_overlaps_and_minkowski_dimension.md)
+33. [多尺度 Kakeya 覆盖与 Hausdorff 维数](33_multiscale_kakeya_coverings_and_hausdorff_dimension.md)
+34. [点质量是搬过去，还是留在原地](34_atomic_flat_norm_and_partial_transport.md)
+35. [连续的点质量如何搬运，一维又如何只看累计差](35_measure_flat_norm_duality_and_cumulative_formula.md)
+
+36. [光滑曲面的法向短管及体积多项式](36_smooth_normal_tubes_and_curvature_polynomial.md)
+37. [曲面短管体积与 Gauss–Bonnet 系数](37_surface_tube_volume_and_gauss_bonnet.md)
+38. [四角 Cantor 集有一维长度，为什么哪里都没有切线](38_four_corner_cantor_pure_unrectifiability_and_cone_escape.md)
+39. [同一个四角集，有的投影是零，有的却铺满一段](39_four_corner_exceptional_rational_projections_and_digit_collisions.md)
+40. [把集合平移一小步，非局部周长怎样收回到普通周长](40_bv_translation_and_fractional_perimeter_limit.md)
+41. [只有分数阶差分的界，能否反推出总变差并保住极小化下界](41_fractional_variation_converse_and_gamma_convergence.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -58,3 +73,9 @@
 第二十四章从径向体积与质心条件消去低次模式，用球谐谱隙证明近球形周长稳定；第二十五章证明重新居中，比较 Fraenkel 不对称度和 Hausdorff 偏离，并检验二次指数。
 
 第二十六章从径向第一变分推出驻定 varifold 的重量单调公式；第二十七章构造切极限并区分重量齐次与方向分布不变。
+
+第三十二章通过平面细管重叠证明 Kakeya 的盒维数估计；第三十三章按覆盖半径给方向分类，用部分管及外测度计数获得完整的平面 Hausdorff 维数结论。
+
+第三十四章将原子零流的平坦范数等同于带弃运成本的有限配对；第三十五章推广到紧支测度，构造达到最优的正规流，并给出一维短区间的累计差公式。
+
+第三十八章用四角 Cantor 集区分一维质量、可整流性与近似切线；第三十九章用模四余数及前缀碰撞计算有理投影的正长度例外与掉维情形。

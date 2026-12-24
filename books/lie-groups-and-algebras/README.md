@@ -25,6 +25,12 @@
 17. [一行谱指数怎样变成一张交错权表](17_unitary_branching_and_gelfand_tsetlin_weights.md)
 18. [张量幂的双中心化：酉群和位置置换](18_schur_weyl_tensor_power_commutants.md)
 19. [酉矩阵元的 Haar 平均：从置换 Gram 矩阵读出矩](19_haar_unitary_entry_moments_by_permutation_gram.md)
+20. [酉群的热为何不能只给每个特征角做独立扩散](20_unitary_radial_laplacian_and_weyl_denominator.md)
+21. [特征标怎样把酉群的类热核写成一个行列式](21_unitary_class_heat_kernel_and_fermionic_determinant.md)
+22. [奇维旋转的固定轴，怎样改写特征角的密度](22_odd_special_orthogonal_weyl_density.md)
+23. [偶维没有固定轴，为何同一组特征值会有两种定向](23_even_special_orthogonal_weyl_orientation_and_pfaffian.md)
+24. [紧辛群的共轭配对与正弦行列式](24_compact_symplectic_spectral_coordinates_and_weyl_density.md)
+25. [正弦投影怎样精确数出紧辛群的迹波动](25_symplectic_sine_projection_and_exact_trace_covariances.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -37,3 +43,5 @@
 第十四章在双齐次多项式里构造 Clebsch–Gordan 分量；第十五章用调和分解把三维旋转群的不可约表示落实到球面函数上。
 
 第十六章把交替商的整性、正交范数及单位元极限合起来，证明酉群不可约特征标分类；第十七章用列相减推出逐层限制的交错规则，并给出 Gelfand–Tsetlin 表的环面权。
+
+第二十二、二十三章逐张旋转平面计算奇、偶维特殊正交群的 Weyl 密度，并用 Pfaffian 看清偶维中同谱但不同的定向共轭类。

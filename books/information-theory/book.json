@@ -94,6 +94,46 @@
       "title": "第十六章　多个高斯方向共用一个误差预算，应该让谁先失真"
     },
     {
+      "id": "awgn-capacity-under-codeword-energy",
+      "file": "17_awgn_capacity_under_codeword_energy.md",
+      "title": "第十七章　每条发送向量都有限能量，高斯噪声下能传多快"
+    },
+    {
+      "id": "parallel-gaussian-channels-and-water-filling",
+      "file": "18_parallel_gaussian_channels_and_water_filling.md",
+      "title": "第十八章　多条高斯信道共用功率时怎样注水"
+    },
+    {
+      "id": "gaussian-mixture-heat-flow-de-bruijn-and-fisher-projection",
+      "file": "19_gaussian_mixture_heat_flow_de_bruijn_and_fisher_projection.md",
+      "title": "第十九章　加一点高斯噪声时，微分熵增加多少"
+    },
+    {
+      "id": "entropy-power-inequality-and-gaussian-equality",
+      "file": "20_entropy_power_inequality_and_gaussian_equality.md",
+      "title": "第二十章　独立相加时，熵功率为什么至少相加"
+    },
+    {
+      "id": "finite-input-gaussian-observation-i-mmse",
+      "file": "21_finite_input_gaussian_observation_i_mmse.md",
+      "title": "第二十一章　高斯观测多增加一点强度，究竟多知道了什么"
+    },
+    {
+      "id": "posterior-variance-derivative-and-information-concavity",
+      "file": "22_posterior_variance_derivative_and_information_concavity.md",
+      "title": "第二十二章　后验方差本身怎样随观测强度下降"
+    },
+    {
+      "id": "chi-square-conditional-expectation-and-maximal-correlation",
+      "file": "23_chi_square_conditional_expectation_and_maximal_correlation.md",
+      "title": "第二十三章　数据处理究竟损失多少区分能力，能否从一张矩阵读出来"
+    },
+    {
+      "id": "binary-kl-contraction-and-serial-parallel-observations",
+      "file": "24_binary_kl_contraction_and_serial_parallel_observations.md",
+      "title": "第二十四章　二元随机观测怎样精确收缩相对熵，重复观察又为何能找回区分能力"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

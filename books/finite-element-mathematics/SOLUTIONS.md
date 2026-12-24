@@ -1014,3 +1014,1033 @@ $$
 若只知全局对偶正则性，第二因子可再由 $h C_{\rm reg}\|e\|_{L^2}$ 控制；保留原式则显式记录了两份解在不同单元上的正则性分布。
 
 </div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**习题 17.1 解。** 按分量，$q=(u-1,u/2,(u+1)/4)^T$。守恒给 $(7u-3)/4=3$，所以
+$$
+u=\frac{15}7,\qquad
+q=\left(\frac87,\frac{15}{14},\frac{11}{14}\right)^T .
+$$
+三个通量的和确为三。当三边的势都加二，$u$ 也加二会使 $u\mathbf1-\lambda$ 原样不变，所以 $q$ 与该格散度都不变；唯一性排除了其他改变。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**习题 17.2 解。** 取三边势 $\lambda=c\mathbf1$。当 $F=0$，局部式由 $q=0,\ u=c$ 满足。当 $F\ne0$ 时由 (17.2) 得 $u=c+F/\alpha,\ q=F R\mathbf1/\alpha$。其能量为
+$$
+q^T Mq=\frac{F^2}{\alpha^2}\mathbf1^T RMR\mathbf1
+=\frac{F^2}{\alpha}.
+$$
+因此通量能量仅依赖源和局部材料，平移统一边势不影响它。单独将一个边的势改动则一般会改变通量。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**习题 17.3 解。** 令 $z=q+\delta$，其中 $\mathbf1^T\delta=0$。目标函数的增量是
+$$
+(Mq+\lambda)^T\delta+\tfrac12\delta^T M\delta
+=\tfrac12\delta^T M\delta ,
+$$
+因为 $Mq+\lambda=u\mathbf1$。正定性给唯一极小点。对任意守恒向量 $z$，$-\lambda^Tz=q^TMz$；在 $M$ 内积下用 Cauchy–Schwarz 得 $(\lambda^T z)^2/(z^TMz)\le q^TMq=\lambda^TC\lambda$。若 $q\ne0$，取 $z=q$ 就达等号。若 $q=0$，局部式给 $\lambda$ 是常数，所有分子都为零；反过来常数 $\lambda$ 的确与每个守恒 $z$ 正交。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**习题 17.4 解。** 系数乘三时，$M$ 除三、$C$ 乘三；$R\mathbf1/\alpha$ 不变，因而两格的各项基础源分别为 $2/3$、$1/3$。记共享斜边势为 $\lambda$，外向合量为
+$$
+(2/3-4\lambda)+(1/3-12\lambda)=1-16\lambda .
+$$
+令它为零得 $\lambda=1/16$；斜边向外量分别是 $5/12$ 和 $-5/12$。第一格两条外缘各流出 $2/3+2/16=19/24$，第二格各流出 $1/3+6/16=17/24$。于是每格总外向量依次是 $5/12+2(19/24)=2$ 与 $-5/12+2(17/24)=1$，正好等于各自源。内部边的合量单独为零。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**习题 17.5 解。** 三个单位边中点值对应的仿射基是 $-1+2x_1+2x_2$、$1-2x_1$、$1-2x_2$，梯度依次为 $(2,2),(-2,0),(0,-2)$。源为零时局部能量等于 $|K|\nabla w_K^T\mathsf A\nabla w_K$，$|K|=1/2$，所以
+$$
+C=\begin{pmatrix}
+2(a+b)&-2a&-2b\\
+-2a&2a&0\\
+-2b&0&2b
+\end{pmatrix}.
+$$
+例如第一与第二梯度的 $\mathsf A$ 内积是 $-4a$，再乘面积得到 $-2a$。三行的和仍为零，且改变 $a$ 只直接改沿第一坐标梯度记账的板块；无需先装配或反演 $M$ 就可验证。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**习题 18.1 解。** 不能。第一分支需净流出二而它当前为零；第二分支需净流出负二而它也为零。两个分支没有公共边可以互相抵消这种不相容，合并整个网格的一个总和只是较弱的必要条件。分别把边界外向总量给为 $2,-2$ 就相容，例如在每个分支任选一条外边各承担该分支的全部指定总量，其他边为零。负号表示第二分支净流入二。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**习题 18.2 解。** 钉住一条边会排除这个连通分支唯一的常数零方向；其余边的主子矩阵正定，故删行后的方程可解且唯一。恢复为全边势后，用原方程右端减去 $L\lambda$ 得残差。由于右端各分量和为零，且 $\mathbf1^T L=0$，残差总和也为零。保留各行残差都为零，所以删去的那一行也必为零。设回填后的格平均势的体积平均为
+$$
+\bar u=\frac{\sum_K|K|u_K}{\sum_K|K|}.
+$$
+在所有边势和格势上共同减 $\bar u$，通量及原始方程都不变。新的规范下被钉住的边一般不再是零，但体积平均已经为零，两者都是可用的不同基准。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**习题 18.3 解。** 两格共用的斜边对应同一内部边。由例 17.3 得 $L_{JJ}=8$、$L_{JB}=-2\mathbf1^T$、$L_{BB}=2I_4$，这里 $\mathbf1\in\mathbb R^4$。因此
+$$
+S_B=2I_4-\tfrac12\mathbf1\mathbf1^T.
+$$
+当 $\lambda_B=(1,0,0,0)^T$，$q_B=-S_B\lambda_B=(-3/2,1/2,1/2,1/2)^T$。它的总和为零，无源守恒；但单条边都有非零交换。内边势为 $-L_{JJ}^{-1}L_{JB}\lambda_B=1/4$，用局部式可独立恢复这四个外向量。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**习题 18.4 解。** 源向量逐格在三边平均分配。共有内边的 $r_J=2/3-1/3=1/3$；外四边的 $r_B=(2/3,2/3,-1/3,-1/3)^T$。外缘势为零，故
+$$
+\lambda_J=1/24,\qquad
+\widetilde r_B=r_B+2(1/24)\mathbf1=(3/4,3/4,-1/4,-1/4)^T .
+$$
+这就是外向量，总和是一，等于 $F_1+F_2$ 而不是零。斜边两侧量分别是 $2/3-4/24=1/2$ 和 $-1/3-4/24=-1/2$，内边仍然精确相消。外边是给势的，不应另要求零通量。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**习题 18.5 解。** 记 $d=v_J-v_J^*$。零源意味着最优值满足 $L_{JJ} v_J^*+L_{JB}\lambda_B=0$。在能量中用 $v_J=v_J^*+d$ 展开，交叉项因这条式子消失，超额正好是 $d^T L_{JJ}d$。近似回填的内部边外向合量为 $m_J=-(L_{JJ}v_J+L_{JB}\lambda_B)=-L_{JJ}d$，所以
+$$
+\text{能量超额}=m_J^TL_{JJ}^{-1}m_J .
+$$
+这里用的是由同一批单元回填得到的合量，不是仅量格内散度。每个格都守恒并不保证公共边不漏量；这条恒等式正好测量后一种不相容。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解 19.1。** 边 $F$ 的相邻单元记为 $K$。梯度 $g_K$ 为常向量，所以
+$$
+ h_F\|\partial_n v_h\|_F^2=|F|^2|n\cdot g_K|^2
+ \le (|F|^2/|K|)\|\nabla v_h\|_K^2 .
+$$
+每个三角形至多贡献三条边，因而得到题述常数。整体缩放时分子 $|F|^2$ 和分母 $|K|$ 都按长度二次方变，比例不改变。形状正则进一步使各单元不因退化成针状而使这个比例无界。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解 19.2。** 在长度 $h$ 的仿射元上，梯度为 $(b-a)/h$；两端外法导数分别是 $-(b-a)/h$、$(b-a)/h$。体积能量是 $(b-a)^2/h$，两个通量项各减去 $(b-a)^2/h$，再加上两端罚量，故
+$$
+ A=\frac1h\begin{pmatrix}\gamma-1&1\\1&\gamma-1\end{pmatrix}.
+$$
+向量 $(1,1)$ 的特征值为 $\gamma/h$；$(1,-1)$ 的为 $(\gamma-2)/h$。因此 $\gamma>2$ 才正定，$\gamma=2$ 的零向量方向是奇端点值 $(1,-1)$，而不是常数。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解 19.3。** 仿射函数 $u$ 本来就在 $V_h$，且外法导数是 $bn_x+cn_y$。由于 $\Delta u=0$，逐格积分分部后内边通量抵消，$\int_\Omega\nabla u\cdot\nabla v_h=\sum_F\langle\partial_nu,v_h\rangle_F$。它抵消 (19.1) 的第一通量项；第二个通量及罚项再用 $u=g$，恰成为边界右侧。故 $u$ 满足离散方程，强制性给唯一性，所以 $u_h=u$。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解 19.4。** 被删的左侧精确项是 $-\langle\partial_n v_h,u\rangle$，由于 $u=g$，原本等于同时被删的右侧项，故原一致性保留。记修改的型为 $a_h^-$。对零边迹的对偶解 $z$，所有含 $z|_\Gamma$ 的项消失，得到
+$$
+ a_h^-(e,z)=(\nabla e,\nabla z)
+           =(e,e)+\sum_F\langle\partial_n z,e\rangle_F.
+$$
+最后一项就是未被对称项抵消的边界误差。不能不作额外估计就重复原先的二阶 $L^2$ 误差推导。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解 19.5。** 对任意 $w_h$ 令 $\xi_h=u_h-w_h$。正交性给
+$$
+ c_D\|\xi_h\|_D^2
+ \le a_h(\xi_h,\xi_h)=a_h(u-w_h,\xi_h)
+ \le C_a C_{\rm tr}'\|u-w_h\|_*\|\xi_h\|_D .
+$$
+若 $\xi_h\ne0$，约掉一次范数再用范数比较，得 $\|\xi_h\|_*\le C_a(C_{\rm tr}')^2\|u-w_h\|_*/c_D$；$\xi_h=0$ 时也真。最后三角不等式给 $1+C_a(C_{\rm tr}')^2/c_D$ 作为可用系数。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解 20.1。** 先展开单边分子：
+$$
+ \langle w,v\rangle-d_F\langle w,\partial_n v\rangle
+ +\epsilon\langle\partial_n w,v\rangle
+ -\epsilon d_F\langle\partial_n w,\partial_n v\rangle
+ -\langle g_\epsilon,v-d_F\partial_n v\rangle.
+$$
+再把第一分部积分的 $-\langle\partial_n w,v\rangle$ 合入，$\partial_nw$ 和 $v$ 的总系数变为 $\epsilon/(\epsilon+d_F)-1=-d_F/(\epsilon+d_F)$，与对称的另一项相同。已知项移至右侧即得所列负载。若删去负通量平方项，精确 $u$ 配任意试探 $v$ 的左减右增量为 $\sum_F\epsilon d_F\langle\partial_nu,\partial_n v\rangle_F/(\epsilon+d_F)$，通常不为零。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解 20.2。** 对端点值 $(a,b)$，记 $\sigma=(b-a)/h$。有体积能量 $h\sigma^2$，两端法导数为 $-\sigma,\sigma$，故
+$$
+ a_{\epsilon,h}(v,v)
+ =h\sigma^2+\frac{(a^2+b^2)-2dh\sigma^2-2\epsilon d\sigma^2}{\epsilon+d}.
+$$
+代入 $(1,1)$、$(1,-1)$ 并除各自的欧氏范数平方二，得到特征值
+$$
+ \lambda_e=(\epsilon+d)^{-1},\qquad
+ \lambda_o=(1-2/\gamma)\frac{1+2\epsilon/h}{\epsilon+d}.
+$$
+两方向交叉项为零（也可直接乘组装矩阵），有限 $\epsilon$ 时正定的条件仍是 $\gamma>2$。极限分别为 $0$ 与 $2(1-2/\gamma)/h$：常数失去控制，非平凡斜率仍有严格正能量。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解 20.3。** 在 (20.5) 以常数一作试探，左侧为零，右侧为 $\int_\Omega f+\int_\Gamma g_N$，故总量相容必要。反之若相容，负载消灭所有常数，能下放到 $V_h/\mathbb R$。由逆迹估计，
+$$
+ a_{\infty,h}(v_h,v_h)\ge(1-C_{\mathrm{tr}}/\gamma)\|\nabla v_h\|_2^2 .
+$$
+$\gamma>C_{\mathrm{tr}}$ 时，右侧只在常值方向为零，在商空间上正定。有限维线性问题因而有唯一商解，提升回 $V_h$ 有任意加法常数；负项没有新增核。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解 20.4。** 仿射 $u$ 的 Laplace 算子为零，积分分部给 $\int_\Omega \nabla u\cdot\nabla v-\sum_F\langle\partial_n u,v\rangle_F=0$。由 $g_D=u|_\Gamma$、$g_N=\partial_nu$，第二残差 $u+\epsilon\partial_nu-g_D-\epsilon g_N$ 也消失。对每个有限 $\epsilon$，$u$ 是离散空间成员又满足方程，故由强制性得 $u_h=u$。在纯通量极限，只有 $\partial_nu$ 是数据，仅能得到 $u_h-u$ 为常数；若再按同一规则固定平均，便选择它们的同一代表。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解 20.5。** 常数测试得到的是
+$$
+ \sum_F\frac{\int_F[u_h-g_D-d_F(\partial_nu_h-g_N)]}{\epsilon+d_F}
+  =F_*,
+$$
+因为左侧型还保留了与 $\partial_nu_h$ 有关的那一个通量项。设 $\tau=1/\epsilon$、$C_\tau=\tau c_\epsilon$，记 $Z=\{z_h\in V_h:\int_\Omega z_h=0\}$。在固定网格上，原离散矩阵各系数关于 $\tau$ 在零点解析。把试探空间分成常数一与 $Z$：常数试探下，$C_\tau$ 的系数趋于 $|\Gamma|$，$z_\epsilon$ 的系数趋零；对 $v\in Z$，$C_\tau$ 的系数趋于 $\sum_F\int_F(v-d_F\partial_nv)$，$z_\epsilon$ 的型是 (20.5) 的极限型。极限系统因此是一个首块 $|\Gamma|$、第二对角块为 $a_{\infty,h}|_Z$ 的下三角块系统。两块可逆，故缩放后的两项有解析极限，$C_\tau=F_*/|\Gamma|+O(\tau)$ 且 $z_\epsilon=O(1)$。若 $F_*\ne0$，这给题述常数发散。若 $F_*=0$，则 $C_\tau$ 的零阶项为零，所以 $c_\epsilon$ 也有有限极限。将加权恒等式乘 $\epsilon$ 后取极限，得到 $\sum_F\int_F[u_\infty-g_D-d_F(\partial_nu_\infty-g_N)]=0$，它固定了 Neumann 解的常数代表。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1** 在整个扇形上先定义单位尺度的模板 $u_1=\chi_1w$、$f_1=-\Delta u_1$，二者都支撑在半径 $2$ 以内。由 $w$ 的齐次性，
+$$
+ u_R(x)=R^\alpha u_1(x/R),\qquad
+ \nabla u_R(x)=R^{\alpha-1}(\nabla u_1)(x/R),\qquad
+ f_R(x)=R^{\alpha-2}f_1(x/R).
+$$
+在二维换元 $x=Ry$ 时面积乘 $R^2$，只要整个支撑装进正确的局部扇形，故 $|u_R|_1=R^\alpha|u_1|_1$、$\|f_R\|_2=R^{\alpha-1}\|f_1\|_2$；右边范数在模板扇形上取。这里第一道导数和第二道导数分别造成一个与两个 $R^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2** 写 $\overline G=|K|^{-1}\int_K G$。因为 $\int_K(G-\overline G)=0$，
+$$
+ \int_K|G-g|^2=\int_K|G-\overline G|^2+|K|\,|\overline G-g|^2,
+$$
+故唯一的最优常向量为 $\overline G$。对角尖处的梯度，$\nabla u(hy)=h^{\alpha-1}\nabla w(y)$，故 $g_h=h^{\alpha-1}|K_*|^{-1}\int_{K_*}\nabla w$。取得的最小平方误差为 $h^{2\alpha}$ 乘以参考三角形上 $\nabla w$ 到其平均的平方距离；最小范数则正比于 $h^\alpha$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3** 角度 $3\pi/2$ 给出 $\alpha=2/3$。每个单位方块有 $m^2$ 小正方形，每个再分为两个三角形，故 $N_h=6m^2$。所有单元直径均为 $h=\sqrt2/m$，且原点附近有随 $1/m$ 缩放的固定形状三角形，因而可用 (21.3)–(21.4)。能量误差与 $m^{-2/3}$ 同阶，也就是与 $N_h^{-1/3}$ 同阶。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4** 以 $e=u_h-u$ 记误差。展开 $J(u+e)$，得到
+$$
+ J(u_h)-J(u)=\tfrac12|e|_1^2+
+         \int_\Omega\nabla u\cdot\nabla e-\int_\Omega fe.
+$$
+最后两项由弱方程相消，因为 $e\in H_0^1(\Omega)$。于是在满足相似角单元条件的准一致网格上，$J(u_h)-J(u)\asymp h^{2\alpha}$。这并非 $L^2$ 误差的结论，只是该能量泛函在极小点附近的二次差值。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5** $g''(z)=\alpha(\alpha-1)r^{\alpha-2}e^{i(\alpha-2)\theta}$。当 $\theta\downarrow0$，它趋于实数 $\alpha(\alpha-1)r^{\alpha-2}$，由引理 21.1 的 Hessian 表示可知
+$$
+ D^2u\longrightarrow \alpha(\alpha-1)r^{\alpha-2}
+               \begin{pmatrix}0&1\\1&0\end{pmatrix}.
+$$
+第一条边上径向单位向量趋于 $(1,0)$，其径向二次型极限为零，但两个混合导数并不为零。完整 Hessian 对任意方向的向量都保持同一长度倍率，不能只观察某个方向上的二次型就断定没有曲率。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1** 当 $\mu=1>\alpha$，定理 22.3 给 $h^{2/3}\asymp N_h^{-1/3}$。若 $\mu=2/3$，等于临界值，得到 $h\sqrt{\log(1/h)}\asymp N_h^{-1/2}\sqrt{\log N_h}$。若 $\mu=1/2<2/3$，得到 $h\asymp N_h^{-1/2}$。最后一种取得这里线性元的无对数一阶；刚好临界的尺寸会让每圈误差积累成对数。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2** 在最内层用直径与离角距离同阶的分界，自洽条件为 $\delta\asymp h\delta^\sigma$，故 $\delta\asymp h^{1/(1-\sigma)}$。对应 $\mu=1-\sigma$。无对数的一阶要求 $\mu<\alpha$，即 $\sigma>1-\alpha$；另外题设 $\sigma<1$ 保证 $\mu>0$。在 $\sigma=1-\alpha$ 只有临界的对数修正。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3** 重心 $z_K=(s/3,s/3)$，最优常向量为 $b+Hz_K$。因为 $|Hv|^2=\gamma^2|v|^2$，
+$$
+ \inf_g\|G-g\|_{L^2(K)}^2
+   =\gamma^2\frac{(s^2/2)(s^2+s^2+2s^2)}{36}
+   =\frac{\gamma^2s^4}{18}.
+$$
+故最小范数为 $|\gamma|s^2/\sqrt{18}$。这里 $h_K=\sqrt2s, |K|^{1/2}=s/\sqrt2$，乘积正好是 $s^2$。在角点问题中 $|\gamma|$ 的量级由 Hessian 提供，是 $r_K^{\alpha-2}$；这便是 (22.4) 的三个因子。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4** 在局部扇形内，用面积元 $\rho\,d\rho\,d\theta$，有
+$$
+ M_h(r)=\omega h^{-2}\int_r^{2r}\rho^{2\mu-1}\,d\rho
+       =\frac{\omega(2^{2\mu}-1)}{2\mu}\,h^{-2}r^{2\mu}.
+$$
+故 $M_h(2r)/M_h(r)=2^{2\mu}$。向内半径减半时，这项计数只剩 $2^{-2\mu}$ 倍：即使单个三角形更小，环带面积也缩得更快。这里是连续计数的精确比例，不要求真实网格有某一整圈刚好由完整三角形构成。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5** $\omega=5\pi/3$ 对应 $\alpha=3/5$。对 $\mu=1$，误差与 $N_h^{-3/10}$ 同阶，因此达到 $\varepsilon$ 精度所需的单元数为 $\varepsilon^{-10/3}$ 的量级。对 $\mu=1/2<3/5$，误差与 $N_h^{-1/2}$ 同阶，所以只需 $\varepsilon^{-2}$ 的量级。两边都是由上下误差界得到的量级，不是一次试网格得到的经验数字。
+
+</div>
+
+## 第二十三章
+
+[返回本章](23_overlapping_schwarz_energy_and_strip_modes.md)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1** 正交直和中，$e=e_1+e_2$ 且 $P_1e=e_1$、$P_2e_2=e_2$。逐步扣除后误差为零。此时 (23.1) 可取 $C_s=1$，但 (23.2) 只保证误差平方最多留 $2/3$；证明用了适合非正交情形的统一上界，没有在这组正交分量上重新取最优常数。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2** 只有 $B=(\beta,\alpha)\times(0,H)$ 中有非零的 $\nabla\chi_i$。保持该处的积分，就有
+$$
+       \sum_i\|\nabla(\chi_i v)\|_2^2
+              \le 2\|\nabla v\|_2^2+4\delta^{-2}\|v\|_{L^2(B)}^2 .
+$$
+若 $v$ 在重叠带内很小，第二项就远低于用全域 Poincaré 得到的统一项。特别地，带内为零时只剩第一项；不能因为某一个误差有此性质就断言所有误差共享更小的常数。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3** 两个比值相同，均为 $\sinh(\mu_k)/\sinh(2\mu_k)=1/(2\cosh\mu_k)$，所以
+$$
+                      r_k=\frac1{4\cosh^2(\mu_k)}
+                                \sim e^{-2\mu_k}\qquad(k\to\infty).
+$$
+这个常数正对应每轮跨两次宽度为一的重叠。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4** 高度方向常数意味着左块振幅是一条从 $0$ 到 $g$ 的直线，在 $x=\beta$ 取 $g\beta/\alpha$。同样，右块振幅从 $x=\beta$ 的这个值线性降到 $x=L$ 的零值，在 $x=\alpha$ 再乘 $(L-\alpha)/(L-\beta)$。因此
+$$
+                  r_0=\frac{\beta}{\alpha}\frac{L-\alpha}{L-\beta} .
+$$
+它正是 (23.3) 中以 $\sinh(\mu s)\sim\mu s$ 取出的极限。水平外边界仍保留左右的 Dirichlet 锚定，所以这一常数模态并不是整个区域的未锚定常数。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5** $\beta\uparrow\alpha$ 时两个分子分别趋于各自分母，故固定 $k$ 的 $r_k\to1$。没有物理重叠，两次 Dirichlet 交换只是在同一条线上反复抄同一个迹，不会衰减它。若固定 $\delta>0$ 后细化网格，连续计算的 $r_k$ 和离散分解所保护的物理重叠都没有消失；不能只看重叠层数而忘了它的长度。
+
+</div>
+
+## 第二十四章
+
+[返回本章](24_robin_transmission_and_optimized_schwarz.md)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 用 $\coth z=z^{-1}+z/3+O(z^3)$ 及指数形式，得
+$$
+ d(\mu)=1/s+(s/3)\mu^2+O(\mu^4)\quad(\mu\downarrow0),\qquad
+ d(\mu)=\mu[1+2e^{-2\mu s}+O(e^{-4\mu s})]\quad(\mu\to\infty).
+$$
+零频时调和振幅为从外侧的零值线性变到界面值 $g$，外法向导数为 $g/s$，直接读出 $d(0)=1/s$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** (24.4) 给 $p_*=\sqrt{1\cdot9}=3$，因子为 $(3-1)/(3+1)=1/2$。$2^{-9}=1/512$ 大于阈值，而 $2^{-10}=1/1024<1/1000$，所以最坏情况下须十轮。取端点 $d=1$ 或 $9$ 的纯模态即可实现这个最坏因子。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 两侧在对称模型中都读到同一个 $d$。若不翻法向，方程变成 $(p+d)g_1^{\,m+1}=(p+d)g_2^{\,m}$，另一条同样，所以迭代矩阵是
+$$
+                     \begin{pmatrix}0&1\\1&0\end{pmatrix}.
+$$
+每轮交换两侧，不衰减。两个外法向相反，发送块按自己的外法向量出的导数必须取反，才是接收端外法向方向的导数。一个全局光滑解的两侧外法向导数之和为零，这给出简单的实现检验。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 当 $p=d_2$，(24.2) 的右上项为零，所以第一轮左迹为零；下一轮右迹也从这个零迹读到零，且左迹仍为零。亦即 $M$ 严格下三角且 $M^2=0$。若让左块的接收参数为 $p_1=d_2$、右块的为 $p_2=d_1$，两条发送系数同时为零，因而一轮消掉。要对多个频率同时这么做，传输参数就必须能随频率改变。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** $p_*=\sqrt{d_- c/h}$，而
+$$
+       1-\rho_*=\frac2{\sqrt{c/(h d_-)}+1}
+                =2\sqrt{d_-/c}\sqrt h+O(h).
+$$
+对于固定 $p$，在 $d_+>p$ 后，高频端
+$$
+       1-|q(d_+,p)|=\frac{2p}{p+c/h}
+                        =\frac{2p}{c}h+O(h^2).
+$$
+所以当高端持续增大，固定参数的收缩裕量是 $h$ 阶，优化参数给出 $\sqrt h$ 阶。两者都会失去固定正裕量，但后者失去得更慢。
+
+</div>
+
+## 第二十五章
+
+[返回本章](25_conforming_eigenvalue_minmax_and_ritz_error.md)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 唯一帽函数 $\phi$ 在左半区间为 $2x$，右半区间为 $2(1-x)$。故
+$$
+ m=\int_0^1\phi^2=2\int_0^{1/2}4x^2\,dx=\frac13,\qquad
+ a=\int_0^1|\phi'|^2=4.
+$$
+离散空间仅一维，特征值为 Rayleigh 商 $a/m=12$。连续首特征函数是 $\sin(\pi x)$ 的归一化倍数，首特征值为 $\pi^2<12$，符合保形空间给出特征值上界的性质。若问题讨论的是弦的角频率而不是其平方，则离散首角频率为 $\sqrt{12}$，真实首角频率为 $\pi$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 记两个空间的离散特征值为 $\lambda_{k,1}$、$\lambda_{k,2}$。由定理 25.2 对共同编号，分别有
+$$
+ \lambda_1\le\lambda_{1,2}\le\lambda_{1,1},
+ \qquad
+ \lambda_3\le\lambda_{3,2}\le\lambda_{3,1}.
+$$
+对于第四个编号，第二个空间有四维子空间，因此 $\lambda_4\le\lambda_{4,2}$。而 $V_1$ 的维数为三，只有三个矩阵特征值（按重数计），没有四维候选子空间。于是无法给出一个有限的 $\lambda_{4,1}$，也不能在缺少定义的情况下比较它与 $\lambda_{4,2}$。要近似某一个编号，离散空间至少须有该编号所需的维数。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 参数为 $2\eta_h^2/\lambda_1=2(0.2)^2/4=0.02=1/50$，小于一，符合定理前提。因此
+$$
+ 25\le\lambda_{k,h}\le\frac{25}{1-1/50}
+ =\frac{1250}{49},
+$$
+相应误差界为
+$$
+ 0\le\lambda_{k,h}-25\le\frac{25}{49}\approx0.5102.
+$$
+这个保形误差上界使用的是整个前 $k$ 维模态空间的最坏能量投影误差；仅拿某一个模态的插值误差代入而不验明其他模态，一般不够。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 由于两个归一化特征函数 $L^2$ 正交，$v$ 也满足 $\|v\|_0=1$；它们的能量内积亦为零。于是
+$$
+ \mathcal R(v)
+ =\lambda_1\cos^2\theta+\lambda_2\sin^2\theta
+ =\lambda_1+(\lambda_2-\lambda_1)\sin^2\theta .
+$$
+第一模态之外的平方质量为 $1-|(v,u_1)_0|^2=1-\cos^2\theta=\sin^2\theta$，恰等于 $(\mathcal R(v)-\lambda_1)/(\lambda_2-\lambda_1)$（假设首谱间隙严格为正）。因此当间隙非常小时，即使 $\sin^2\theta$ 较大，Rayleigh 商也可能与 $\lambda_1$ 很接近；仅从一个很小的特征值误差无法据此断言振型接近某个特定的首模态。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 分解 $u-v_h=(u-\Pi_hu)+(\Pi_hu-v_h)$，后项属于 $V_h$，由能量正交性知两项正交，所以平方范数恰相加。尤其 $\|u-\Pi_hu\|_a\le\|u-v_h\|_a$。对单位质量向量 $u=\sum_{j=1}^kc_j u_j$，有 $\sum_j|c_j|^2=1$。应用投影的线性性与该最佳逼近不等式，
+$$
+ \|u-\Pi_hu\|_a
+ \le\sum_{j=1}^k|c_j|\|u_j-\Pi_hu_j\|_a
+ \le Ch^p\sum_j|c_j|\le C\sqrt{k}\,h^p.
+$$
+故 $\eta_h\le C\sqrt{k}\,h^p$。固定 $k$ 且 $p>0$ 时，当 $h$ 足够小时满足 $2\eta_h^2<\lambda_1$，定理 25.3 得 $\lambda_{k,h}-\lambda_k=O(h^{2p})$。这个推导明确核对了对整个子空间的一致上界，而不是仅依赖各个近似函数的个别收敛性。
+
+</div>
+
+## 第二十六章
+
+[返回本章](26_mass_lumping_and_uniform_string_spectrum.md)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** 线性函数在单元上的两个顶点值为一和三。用一维精确局部质量矩阵，得
+$$
+ m_T(v,v)=\frac h6(2+2\cdot1\cdot3+2\cdot9)=\frac{13h}{3},
+ \qquad m_{L,T}(v,v)=\frac h2(1+9)=5h.
+$$
+二者之差为 $2h/3$。梯度为常数 $(3-1)/h=2/h$，因此能量 $a_T(v,v)=4/h$。用质量差恒等式 $h^2a_T(v,v)/6=(h^2/6)(4/h)=2h/3$，恰好与直接计算一致。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** 对二维单纯形，局部矩阵为 $M_T=|T|(I+\mathbf1\mathbf1^T)/12$、$M_{L,T}=|T|I/3$。取向量 $v=(1,-1,0)^T$，有 $\mathbf1^T v=0$、$\|v\|_2^2=2$，所以
+$$
+ m_T(v,v)=|T|/6,\qquad m_{L,T}(v,v)=2|T|/3=4m_T(v,v).
+$$
+当 $v=\mathbf1$，平方范数为三且元素之和为三，得到 $m_T(v,v)=|T|(3+9)/12=|T|$、$m_{L,T}(v,v)=|T|$。因此一般二维单纯形的最坏比例确实可以达到四（对于任一非零均值为零的顶点向量都能取到），这一局部普适因子不能再降低。如果额外对局部向量施加结构限制，则可能有不同的上界，但那不是同一命题。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** 在一维有 $\alpha=1/6$。所以集中质量特征值满足
+$$
+ \frac{100}{1+(1/6)(0.1)^2\,100}
+ =\frac{600}{7}\le\lambda_{k,L,h}\le100.
+$$
+另一个仅依赖维数的下界为 $100/(1+2)=100/3$，显著弱于 $600/7\approx85.71$。这里比较的两者都是离散特征值，不能只由这个数字区间断言集中质量的结果小于某一个尚不知道的真实连续特征值。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 此时 $h=1/4$、$\theta_2=2\pi/4=\pi/2$，第二个向量的三个内点分量为
+$$
+ x^{(2)}=(\sin(\pi/2),\sin(\pi),\sin(3\pi/2))^T=(1,0,-1)^T .
+$$
+用命题 26.3 得
+$$
+ \lambda_{2,h}=\frac{6}{(1/16)\cdot2}=48,\qquad
+ \lambda_{2,L,h}=\frac{2}{1/16}=32.
+$$
+真实特征值是 $(2\pi)^2=4\pi^2\approx39.48$，故 $32<4\pi^2<48$。在该模态上两种离散方法使用同一个振型向量，却因为分母的质量型不同而给出不同的频率平方。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** 固定首编号，真实值 $\lambda_1=\pi^2$ 为常数。命题 26.4 中两种特征值的主误差分别为 $\pi^4h^2/12$ 和 $-\pi^4h^2/12$，绝对值同阶且主系数相等。步长减半后两者误差绝对值与原值之比均趋于 $1/4$（即缩小四倍）。算术平均的主误差为 $\pi^6 h^4/360$，步长减半后比值趋于 $1/16$（缩小十六倍）。若只问角频率而非频率平方，由平方根在正的 $\lambda_1$ 处可微，展开仍得到相同的阶数比值，但误差系数不同。
+
+若每次改用最高可用编号 $k=N-1$，则 $\lambda_k$ 随 $N$ 增长，且 $\theta_k=(N-1)\pi/N$ 趋于 $\pi$ 而非零，余弦的小角展开不能据此给出一致的二阶、四阶收敛比值。要讨论这类最高频误差，需回到命题 26.3 的精确离散谱公式。
+
+</div>
+
+## 第二十七章
+
+[返回本章](27_projection_constants_and_certified_eigenvalue_lower_bounds.md)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** 两个单元长度均为 $1/2$，所以 $C_h=1/(2\pi)$。代入定理 27.1，
+$$
+ \frac{12}{1+12/(4\pi^2)}
+ =\frac{12\pi^2}{\pi^2+3}\le\lambda_1\le12 .
+$$
+区间宽度为 $12-12\pi^2/(\pi^2+3)=36/(\pi^2+3)$。因为 $\pi^2>9$，下界 $12\pi^2/(\pi^2+3)$ 小于 $\pi^2$；同时 $\pi^2<12$，所以连续首特征值确实位于这条夹逼中。这一证书不需要在构建有限元解时就把精确首特征值作为常数输入；精确值仅用于比较。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 最长单元为 $[1/4,3/4]$，长度 $1/2$，故最优常数仍是 $1/(2\pi)$。取
+$$
+ e(x)=
+ \begin{cases}
+ \sin(2\pi(x-1/4)),&1/4\le x\le3/4,\\
+ 0,&\text{其他}.
+ \end{cases}
+$$
+该函数连续、属于 $H_0^1(0,1)$，在全部节点为零，所以能量投影为零。它在最长单元的 Dirichlet 首模态正好实现区间 Poincaré 等号，质量与能量范数之比为 $1/(2\pi)$。细分第一个单元以后最长单元不变，并且这个函数仍在新节点处取零，故最优投影常数不变。若只希望降低这一全局最坏情况常数，必须处理当前最长单元。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** 本定理给的区间宽度为 $\Lambda-\Lambda/(1+C_h^2\Lambda)$，相对于上界的比例为
+$$
+ 1-\frac1{1+C_h^2\Lambda}
+ =\frac{C_h^2\Lambda}{1+C_h^2\Lambda}.
+$$
+记 $x=C_h^2\Lambda\ge0$，则要求 $x/(1+x)\le1/100$。由于分母为正，等价于 $100x\le1+x$，故充要条件为
+$$
+ C_h^2\Lambda\le\frac1{99}.
+$$
+这是该证书达到相对宽度目标的充要条件；实际误差可能比证书宽度小，所以它不是实际误差小于 $1\%$ 的必要条件。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** 在 $V_h=\operatorname{span}(u_1,\ldots,u_N)$ 时，能量投影消去后留下的误差只能由第 $N+1$ 号及以后模态组成。因此
+$$
+ \|e\|_0^2=\sum_{j>N}|c_j|^2
+ \le\frac1{\lambda_{N+1}}\sum_{j>N}\lambda_j|c_j|^2
+ =\frac{\|e\|_a^2}{\lambda_{N+1}}.
+$$
+取 $e=u_{N+1}$ 可取等，所以最优常数恰为 $\lambda_{N+1}^{-1/2}$。再从 Poisson 解算子看，对单位质量源项 $f$，能量投影误差为
+$$
+ \|Tf-T_hf\|_a^2
+ =\sum_{j>N}\frac{|(f,u_j)_0|^2}{\lambda_j}
+ \le\lambda_{N+1}^{-1}.
+$$
+取 $f=u_{N+1}$ 同样取等。因此两种定义得到相同的最优常数。这正是命题 27.4 在精确谱子空间上的特例。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 写严格包围的离散特征值为 $\Lambda\in[99,101]$，且 $C_h^2\le10^{-4}$。函数 $F(t)=t/(1+10^{-4}t)$ 对正数严格递增，而用更大的投影常数只会降低证书的下界。于是
+$$
+ \lambda_k\ge\frac{\Lambda}{1+C_h^2\Lambda}
+ \ge\frac{\Lambda}{1+10^{-4}\Lambda}
+ \ge\frac{99}{1+99/10000}
+ =\frac{990000}{10099}.
+$$
+上界则由 $\lambda_k\le\Lambda\le101$ 得到。故严格区间为 $[990000/10099,101]$。在下界证书中要控制其最小可能值，所以代入已验证的离散下端点 $99$；代入 $101$ 会使表达式增加，除非另有证据证明实际 $\Lambda$ 也达到了这一值，否则无法从现有数据保证这个更大的下界。
+
+</div>
+
+## 第二十八章
+
+[返回本章](28_equilibrated_eigen_residuals_and_gap_enclosures.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1** 归一化组合的两个平方质量系数都是 $1/2$，故 $\mu=(2+5)/2=7/2$，而 $\lambda_1-\mu=-3/2$、$\lambda_2-\mu=3/2$。命题 28.1 第一式给
+$$
+ \delta^2=\frac12\left(\frac{(3/2)^2}{2}+
+                         \frac{(3/2)^2}{5}\right)=\frac{63}{80}.
+$$
+第二式中的加权倒谱和为 $b=(1/2)(1/2+1/5)=7/20$，故
+$$
+ \mu^2 b-\mu=\frac{49}{4}\frac7{20}-\frac72=\frac{63}{80}.
+$$
+两条表达式一致。这一误差是相对于连续的能量对偶范数，而非普通 $L^2$ 算子残差范数。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2** 因为 $u_3$ 是精确特征函数，$\mu=\lambda_3$ 且 $a(u_3,v)-\lambda_3(u_3,v)_0=0$ 对全部 $v\in V$ 成立，因此 $\delta=0$。选 $\rho=0$，便有 $\epsilon=0$，定理 28.3 得到单点区间 $[\lambda_3,\lambda_3]$。这确实包含一个真实特征值，但假设 $\lambda_3>\lambda_1$ 正说明它不是首特征值区间。对任意具体模态作残差检查，若没有独立的编号信息，只能说明该模态在谱中接近某个位置，不能仅凭残差大小识别位置。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3** 已知 $\mu=7/2$、$\rho^2=63/80$、$\beta=5$，于是
+$$
+ \frac{\beta\rho^2}{\mu(\beta-\mu)}
+ =\frac{5(63/80)}{(7/2)(3/2)}=\frac34 .
+$$
+下界为 $(7/2)/(1+3/4)=2$，恰是首特征值。更一般地，若试探函数只由第一、第二特征值对应的模态组成，则定理 28.4 证明中非零系数只对应 $\lambda_1$ 和 $\lambda_2$。当 $\beta=\lambda_2$ 时，两个谱项各自都满足
+$$
+ \frac{(\lambda_j-\lambda_1)(\lambda_j-\beta)}{\lambda_j}=0.
+$$
+所以求和后原本的非负性关系取等。若 $\mu<\beta$ 且 $\rho=\delta$，定理证明中除以正分母的步骤不会产生额外不等式，所以下界精确等于 $\lambda_1$。这说明仅凭 $\mu,\delta$ 和精确第二谱界所能给出的这条下界，在该类别上已经是锐的。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4** 由命题 28.2，残差范数上界为
+$$
+ \rho=0.2+\frac13\cdot0.3=0.3 .
+$$
+由于 $\mu=10<\beta=30$，定理 28.4 适用，所以
+$$
+ \lambda_1\ge\frac{10}{1+30(0.3)^2/(10(30-10))}
+ =\frac{20000}{2027},
+ \qquad \lambda_1\le10.
+$$
+若错误丢弃散度误差项，就没有足够理由断言真实连续残差范数不大于 $0.2$。将这个尚未验证的小数进一步代入首谱公式，会得到一个增大的下界，但它没有从题设得到严格支持。正确的通量界须同时核实梯度匹配与散度平衡。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5** 在左半区间上 $q'(x)=-24\sqrt3\,x$，恰等于 $-12w(x)$。由右半区间的反射定义，
+$$
+ q'(x)=q'(1-x)=-24\sqrt3(1-x)=-12w(x).
+$$
+$1/2$ 处左右的通量值均为零，故 $q$ 具有全局弱导数，且散度平衡确实成立。因为 $w(0)=w(1)=0$，有 $\int_0^1w'=0$；通量关于中点反对称，亦有 $\int_0^1q=0$。于是定义
+$$
+ v(x)=\int_0^x (w'(t)-q(t))\,dt,
+$$
+便得 $v(0)=v(1)=0$，且 $v\in H_0^1(0,1)$、$v'=w'-q$。由平衡残差表示，$r(v)=\int_0^1(w'-q)v'=\|v'\|_2^2$，所以 $\delta\ge r(v)/\|v'\|_2=\|w'-q\|_2$（此处 $v$ 非零）。命题 28.2 给反向不等式，故 $\delta=\rho$、$\delta^2=12/5$。这次的通量估计并非仅仅一个保守上界，而是确实达到了对偶范数。
+
+</div>
+
+## 第二十九章
+
+[返回本章](29_eigenvalue_cluster_residuals_and_certified_multiplicity.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1** 由于 $w$ 在两个模式上的平方系数均为 $1/2$，所以 Ritz 值为 $\nu=(0.5+0.2)/2=0.35$。残差是
+$$
+ r=\frac{(0.5-0.35)e_1+(0.2-0.35)e_2}{\sqrt2}
+   =\frac{0.15}{\sqrt2}(e_1-e_2),
+$$
+范数为 $0.15$。目标窗口内只有 $0.5$，簇外最近谱值为 $0.2$，其与 $\nu$ 距离正好 $0.15$，其余均更远，因此指定的 $g$ 有效。定理 29.1 给 $\|(I-P)w\|_a\le0.15/0.15=1$，而实际距离为 $\|e_2/\sqrt2\|_a=1/\sqrt2$。此例的证书较为保守，并且没有达到命题 29.2 所需的严格小于一条件；要自动认证簇维数，仍需改善试探向量或获得更好的残差与距离证据。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2** 三个残差上界平方之和为 $0.01^2+0.02^2+0.02^2=0.0009$，平方根为 $0.03$。故
+$$
+ \|(I-P)W\|_{\mathrm{HS}}\le\frac{0.03}{0.04}=0.75.
+$$
+算子范数不超过相同上界，严格小于一，因此命题 29.2 的条件满足，窗口至少含有三个计重数的真实特征值。只能证明至少为三，不能由这个误差预算排除第四个特征值；要做到后者还需检验窗口两侧的编号界或其他维数上界。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3** 倒数谱窗口对应原特征值的闭区间 $[10,20]$。已知第三个特征值小于九，故前面三个编号都严格小于窗口左端点十；又知第六个特征值大于二十一，因此第六个及以后所有编号均严格大于窗口右端点二十。只有第四、第五个编号有可能落在窗口，而已认证窗口内至少有两个，故恰是编号四和五。若只能证明 $\lambda_6>19$，该下界并未排除 $\lambda_6$ 处于 $(19,20]$ 的可能，因此不能据此证明恰包含两个特征值。至少两个的认证仍有效。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4** 若 $Te=\theta e$，则 $w_1,w_2$ 各自取 $\nu=\theta$ 时残差均为零。但这两向量完全相同，不构成标准正交基；对应的 Gram 矩阵是
+$$
+ W^*W=\begin{pmatrix}1&1\\1&1\end{pmatrix}\ne I_2.
+$$
+非零系数 $(1,-1)^T$ 映射为零，故 $W$ 不单射，更不是等距嵌入。命题 29.2 的证明需要用 $\|Wc\|_a=\|c\|_2$ 排除 $PWc=0$，这一步在本构造中失效。重复提交同一振型不能增加空间维数；在应用定理前必须先对试探向量组做正交化并确认其秩。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5** 在能量归一化、倒数特征值 $\nu$ 的约定下，通量残差上界为
+$$
+ \rho\le0.004+\frac12\cdot0.003=0.0055.
+$$
+若簇外间隔已验证为至少 $0.02$，定理 29.1 给
+$$
+ \|(I-P)w\|_a\le\frac{0.0055}{0.02}=0.275.
+$$
+此结果是针对当前单位能量向量及倒数谱窗口的能量距离；若需换成质量范数的距离，则可以再用已验证的 Poincaré 常数上界，而不能直接把未经缩放的数值作为质量距离。
+
+</div>
+
+## 第三十章
+
+[返回本章](30_cluster_polar_alignment_and_quadratic_ritz_errors.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1** 正交投影把 $w$ 变为 $(3/5)e_1$，所以 $E$ 的唯一列为 $(4/5)e_2$、$s=4/5$。有
+$$
+ B=W^*PW=(9/25),\qquad F=PW B^{-1/2}=e_1.
+$$
+（这里 $F$ 作为一列的等距嵌入，$F1=e_1$。）直接计算
+$$
+ \|w-F1\|_a^2=(-2/5)^2+(4/5)^2=\frac45.
+$$
+命题给的精确式为 $2(1-\sqrt{1-s^2})=2(1-3/5)=4/5$，与直接计算一致。上界 $2s^2=32/25$ 在这个角度较大的例子中不是紧的。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2** 试探向量构成精确二维空间的一组新的能量标准正交基，所以 $(I-P)w_i=0$ 对两列均成立，$s=0$。又因为 $T$ 在该精确重特征空间上等于 $\vartheta I$，所以
+$$
+ G_{ij}=a(Tw_j,w_i)=\vartheta a(w_j,w_i)=\vartheta\delta_{ij},
+ \qquad G=\vartheta I_2.
+$$
+近似空间与精确空间完全相同，特征值的重数和数值也完全正确。如果执意逐个比较 $w_1$ 与 $e_1$，两者能量范数距离为 $\sqrt{2-\sqrt2}$ 不为零；但这种坐标基旋转并不是真实的谱空间误差，所以本章使用投影距离和整个 Ritz 谱，而非这种任意基底的逐项误差。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3** 目标空间只含 $e_2$，故簇外分量为 $\tau e_1$，$s=\tau$。精确倒数谱为 $\vartheta=1/2$，而 Ritz 值为
+$$
+ \nu=a(Tw,w)=\frac12(1-\tau^2)+\tau^2=\frac12+\frac{\tau^2}{2}.
+$$
+因此 $|\nu-\vartheta|=s^2/2$，确为平方量级，且当已验证全算子范数 $L\ge1$ 时不超过 $Ls^2$。倒数转回原问题后，近似原特征值是 $1/\nu=2/(1+\tau^2)$，低于真实的二，其误差绝对值为
+$$
+ 2-\frac2{1+\tau^2}=\frac{2\tau^2}{1+\tau^2}.
+$$
+这不违背保形问题的全局编号上界：此处一维试探空间只是试图表示原算子的内点谱簇，未同时包含较小的原特征值所对应的空间，所以这个 Ritz 值的簇内匹配并非全局极小极大编号。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4** 由定理 29.1，算子角度平方界为
+$$
+ s^2\le\widehat s^2
+ =\frac{2(0.001)^2}{(0.05)^2}=\frac1{1250}<1.
+$$
+将 $\alpha=0.1$、$L=0.5$ 和这个可信角度上界代入命题 30.3，
+$$
+ \left|\frac1{\nu_i}-\frac1{\vartheta_i}\right|
+ \le \frac{0.5/1250}{(1-1/1250)(0.1)^2}
+ =\frac{50}{1249}\approx0.04003.
+$$
+这适用于两个对应编号的原特征值。前提中已经证实簇的维数恰为二，因此可使用本章的等维对齐；同时 $\alpha$ 严格为正，控制了倒数转化的分母。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5** 仅一列有簇外分量，故 $\|E\|_{\mathrm{HS}}^2=s^2=0.02^2=0.0004$。定理 30.2 给每个倒数谱误差的统一上界 $Ls^2=0.5\cdot0.0004=0.0002$。若直接对四个统一上界求和，迹误差最多为 $4\cdot0.0002=0.0008$。而定理 30.4 直接根据实际的平方距离和得到
+$$
+ |\operatorname{tr}G-\operatorname{tr}H|
+ \le L\|E\|_{\mathrm{HS}}^2=0.0002.
+$$
+这个整簇证书比直接累加最坏方向界小四倍，正是因为只有一列带有簇外误差。该例说明整体误差统计的意义，不需要推断只有哪个具体的谱值受到影响，因为簇内基旋转可能混合各向量所对应的谱信息。
+
+</div>
+
+## 第三十一章
+
+[返回本章](31_legendre_endpoint_trace_and_sharp_p_inverse_scales.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1** 当 $k=3$，低阶指数中和三奇偶相反的是零与二。故 $P_3'=P_0+5P_2$。由正交性，
+$$
+ \|P_3'\|_2^2=\|P_0\|_2^2+25\|P_2\|_2^2
+ =2+25\cdot\frac25=12.
+$$
+这与 $k(k+1)=3\cdot4$ 一致。也可用 $P_3=(5x^3-3x)/2$ 直接微分核对展开。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2** $P_0=1,P_1=x,P_2=(3x^2-1)/2$，所以
+$$
+ K_2(x,1)=\frac12+\frac32x+\frac52\frac{3x^2-1}{2}
+ =\frac{15x^2+6x-3}{4}.
+$$
+在一处取值为 $9/2$；利用正交性，
+$$
+ \|K_2(\cdot,1)\|_2^2=\sum_{k=0}^2\frac{2k+1}{2}=\frac92.
+$$
+因而平方端点值除以范数平方为 $(9/2)^2/(9/2)=9/2$，恰等于定理的最优常数 $(2+1)^2/2$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3** 物理区间的端点迹常数为 $(p+1)^2/h=25/(1/5)=125$。导数次数至多三，故导数端点迹常数为 $p^2/h=16/(1/5)=80$。它们分别用于函数平方端点值相对于函数平方体积范数的比较，以及导数平方端点值相对于导数平方体积范数的比较，不能互换。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4** 对 $p=3$，公式 (31.3) 给
+$$
+ 5=\frac{4\cdot5}{4}\le D_3\le\frac42\sqrt{3\cdot5}=2\sqrt{15}.
+$$
+参考区间长度为二；映射到长度四的物理区间后，导数与函数范数之比额外乘上 $2/4=1/2$，所以新常数的下界为 $5/2$，上界为 $\sqrt{15}$。长度增大使导数对函数的相对放大减小。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5** 写 $v(x)=a+bx$，则 $\|v'\|_2^2=2b^2$、$\|v\|_2^2=2a^2+2b^2/3$。若 $b\ne0$，其比值平方至多三，并在 $a=0$ 时达到。若 $b=0$、$a\ne0$，比值为零。故 $D_1=\sqrt3$。公式 (31.3) 在 $p=1$ 给 $3/2\le D_1\le\sqrt3$，确实上下包夹且上界达到。加入常数分量只增加函数范数而不改变导数，故无法改进比值。
+
+</div>
+
+## 第三十二章
+
+[返回本章](32_tensor_product_trace_and_hp_sipdg_penalties.md)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1** 竖直边的法向长度为 $h_x=1/4$，次数 $p_x=3$；水平边的法向长度为 $h_y=2$，次数 $p_y=5$。因此函数迹常数分别是
+$$
+ \frac{(3+1)^2}{1/4}=64,\qquad
+ \frac{(5+1)^2}{2}=18.
+$$
+法向导数迹常数分别是 $3^2/(1/4)=36$ 与 $5^2/2=25/2$。即使竖直边本身长度比水平边更长，真正控制其通量迹的是与边垂直的长度，而非沿边长度。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2** 左单元相应尺度为 $2^2/(1/2)=8$，右单元为 $4^2/(1/8)=128$。取最大得 $w_e=128$，所以形式中实际乘在跳量平方边积分前的惩罚系数 $\sigma w_e=5\cdot128=640$。这比只考虑左侧尺寸和次数得到的系数大，因为公共边必须同时控制两侧平均通量。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3** 代入 $\sigma=5$ 得
+$$
+ a_h(v,v)\ge\tfrac12G(v)+(5-4)J(v)
+ \ge\tfrac12[G(v)+J(v)].
+$$
+因为 $G+J$ 是范数平方，这证明正定。若 $\sigma=4$，该估计仅给 $a_h(v,v)\ge G(v)/2$，无法单靠它控制逐单元为非零常数、梯度为零但跳量非零的模式。因此仅凭此不等式不能宣布严格正定；实际是否正定需要进一步分析，不等式只是充分条件。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4** 精确阈值为 $p^2/h=9/(1/2)=18$。取任何非零的二次多项式 $q$ 达到该区间上左端迹的等号（由上一章反射并缩放再生核即可得到），且令
+$$
+ v(x)=-q(0)/12+\int_0^x q(s)\,ds .
+$$
+这是次数至多三的非零多项式。用单边能量完成平方式，最后平方项为零，且 $|q(0)|^2=18\|q\|_2^2$，故
+$$
+ a(v,v)=\left(1-\frac{18}{12}\right)\|q\|_2^2=-\frac12\|q\|_2^2<0.
+$$
+这具体构造了负能量模式，而不仅说明某个充分估计失效。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5** $v'=b,v(0)=a$，所以
+$$
+ a(v,v)=hb^2+2ab+\tau a^2
+ =\left(h-\frac1\tau\right)b^2+\tau(a+b/\tau)^2.
+$$
+若 $\tau>1/h$，两项对任何非零 $(a,b)$ 总和严格为正。若 $\tau=1/h$，取 $b\ne0,a=-b/\tau$ 得零能量；若 $\tau<1/h$，同一选择给负能量。因此正定的精确阈值为 $\tau>1/h$，与 $p^2/h$ 在 $p=1$ 时一致。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1** 当 $p=1$ 时，导数投影空间仅为常数，所以
+$$
+ \Pi_0u'=\frac12\int_{-1}^1u'(x)\,dx=\frac{u(1)-u(-1)}2.
+$$
+积分定义给出 $\mathcal I_1u(x)=u(-1)+(x+1)(u(1)-u(-1))/2$，它是连接两个端点的唯一线性函数。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2** 由 $u'=\phi_p$ 与全部次数至多 $p-1$ 的多项式正交，投影后的导数为零；又 $u(-1)=0$，所以 $\mathcal I_pu$ 为零函数。误差导数的范数恰为一。按引理 33.2，
+$$
+ u=a_p\phi_{p+1}-b_p\phi_{p-1},
+ \qquad
+ \|u-\mathcal I_pu\|_2=\sqrt{a_p^2+b_p^2}.
+$$
+两项正交，故平方范数没有交叉项；这个精确例子体现了反导数收益的 $p^{-1}$ 阶。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3** 因 $u'=3x^2=1+2P_2(x)$，投影到 $\mathbb P_1$ 得常数一，因此 $\mathcal I_2u(x)=-1+\int_{-1}^x1\,dt=x$。从误差导数的 Legendre 展开得到
+$$
+ \|(u-\mathcal I_2u)'\|_2^2=4\int_{-1}^1P_2^2=\frac85 .
+$$
+函数误差为 $x^3-x$，平方积分直接计算：
+$$
+ \|u-\mathcal I_2u\|_2^2
+ =\int_{-1}^1(x^6-2x^4+x^2)\,dx
+ =\frac27-\frac45+\frac23=\frac{16}{105}.
+$$
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4** 代入物理单元误差界，
+$$
+ \|u-\mathcal I_{K,4}u\|_2
+ \le\frac{0.2}{2\cdot4-1}\times0.01
+ =\frac{1}{3500}.
+$$
+这是从已知导数误差得到的上界，不要求知道函数的更高阶导数。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5** 算子的定义由取端点值、线性正交投影及积分组成，因此线性且值域含于 $\mathbb P_p$。若 $u\in\mathbb P_p$，其导数已经属于 $\mathbb P_{p-1}$，投影不变，再由左端点微积分基本定理可知 $\mathcal I_pu=u$。故它是投影。对任意 $u,v\in H^1$，
+$$
+ \|(\mathcal I_pu-\mathcal I_pv)'\|_2
+ \le\|(u-v)'\|_2,
+$$
+且由命题 33.1，其导数误差在全部同次多项式逼近中最小。只用导数半范数无法区分相差常数的函数，因为常数导数为零；定义中的端点值条件正是补齐该常数自由度。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1** 当 $s=1$，$F_{n,1}=(n+1)!/(n-1)!=n(n+1)$。于是 $p\ge1$ 时
+$$
+ \|v-\Pi_{p-1}v\|_2^2
+ \le\frac1{p(p+1)}\int_{-1}^1(1-x^2)|v'(x)|^2\,dx .
+$$
+开方后界的系数为 $1/\sqrt{p(p+1)}$，其量级为 $p^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2** 代入 $p=4,s=2$，
+$$
+ \frac{(p-s)!}{(p+s)!}=\frac{2!}{6!}=\frac1{360}.
+$$
+若 $\int_{-1}^1(1-x^2)^2|v''|^2=360$，定理 34.2 得尾项的平方范数不超过一，因此范数不超过一。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3** $h/2=1/4$，阶乘比为 $(3-2)!/(3+2)!=1/120$。能量半范数的系数为
+$$
+ (1/4)^2\sqrt{1/120}=\frac1{16\sqrt{120}} .
+$$
+函数误差系数再乘 $h/(2p-1)=(1/2)/5=1/10$，因此为 $1/(160\sqrt{120})$。两个系数都应乘物理单元上的 $\|u^{(3)}\|_2$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4** 两单元 $h=p=s=1$，每项能量误差平方的系数为
+$$
+ (1/2)^2\frac{0!}{2!}=\frac18 .
+$$
+故全域能量误差平方不超过 $(2^2+4^2)/8=5/2$，误差半范数至多为 $\sqrt{5/2}$。函数误差每项再乘 $h^2/(2p-1)^2=1$，因此本例给出的函数误差范数上界也为 $\sqrt{5/2}$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5** 连续真解为 $u(x)=x(1-x)$，其负二阶导为二，端点为零。它在每个人为单元上都是二次多项式，且公共节点处连续，所以只要所有 $p_j\ge2$，便有 $u\in V_h$。因此局部投影保持它不变，$\mathcal I_hu=u$。由定理 34.4 的 Ritz 等价得 $u_h=u$。也可直接由真解满足所有有限元测试方程、有限元解唯一性推出这一等式。
+
+</div>

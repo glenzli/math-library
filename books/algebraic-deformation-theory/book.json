@@ -139,6 +139,56 @@
       "title": "第二十五章　由连接矩阵的秩读出向量丛的分裂层"
     },
     {
+      "id": "grothendieck-splitting-and-rigidity-on-the-projective-line",
+      "file": "26_grothendieck_splitting_and_rigidity_on_the_projective_line.md",
+      "title": "第二十六章　从最高扭转截面读出射影直线上的全部分裂型"
+    },
+    {
+      "id": "splitting-type-specialization-and-elementary-balancing",
+      "file": "27_splitting_type_specialization_and_elementary_balancing.md",
+      "title": "第二十七章　分裂型怎样在特化时变得不均衡"
+    },
+    {
+      "id": "embedded-first-order-deformations-and-normal-module",
+      "file": "28_embedded_first_order_deformations_and_normal_module.md",
+      "title": "第二十八章　固定环境空间时，哪些方程能一起挪动"
+    },
+    {
+      "id": "three-point-hilbert-chart-and-commuting-multipliers",
+      "file": "29_three_point_hilbert_chart_and_commuting_multipliers.md",
+      "title": "第二十九章　两个乘法矩阵怎样给出平面三点的六参数图"
+    },
+    {
+      "id": "length-two-hilbert-charts-and-tangent-directions",
+      "file": "30_length_two_hilbert_charts_and_tangent_directions.md",
+      "title": "第三十章　两个点碰到一起，为什么还留下一个方向"
+    },
+    {
+      "id": "hilbert-chow-and-symmetric-square-blowup",
+      "file": "31_hilbert_chow_and_symmetric_square_blowup.md",
+      "title": "第三十一章　对称平方的锥顶，怎样在 Hilbert–Chow 下打开"
+    },
+    {
+      "id": "monomial-staircases-relations-and-grid-smoothings",
+      "file": "32_monomial_staircases_relations_and_grid_smoothings.md",
+      "title": "第三十二章　单项式阶梯怎样展开成一组不同的点"
+    },
+    {
+      "id": "plane-hilbert-tangent-trace-duality-and-smoothness",
+      "file": "33_plane_hilbert_tangent_trace_duality_and_smoothness.md",
+      "title": "第三十三章　两个交换算子为何给出恰好两倍长度的切空间"
+    },
+    {
+      "id": "framed-commutator-equations-and-cyclic-hilbert-quotients",
+      "file": "34_framed_commutator_equations_and_cyclic_hilbert_quotients.md",
+      "title": "第三十四章　带框交换子方程如何精确记下平面点族"
+    },
+    {
+      "id": "hilbert-scheme-algebraic-symplectic-reduction-and-local-forms",
+      "file": "35_hilbert_scheme_algebraic_symplectic_reduction_and_local_forms.md",
+      "title": "第三十五章　矩阵的迹二形式如何穿过两点相撞"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

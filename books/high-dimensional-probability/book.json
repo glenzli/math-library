@@ -109,6 +109,46 @@
       "title": "第十九章　函数观测可以有无限维，样本方差仍能衡量"
     },
     {
+      "id": "gaussian-ellipsoid-uniform-stretch",
+      "file": "20_gaussian_ellipsoid_uniform_stretch.md",
+      "title": "第二十章　高斯尺拉过一个扁椭球，要看全部方向还是看能量"
+    },
+    {
+      "id": "sharp-gaussian-covariance-effective-rank",
+      "file": "21_sharp_gaussian_covariance_effective_rank.md",
+      "title": "第二十一章　高斯样本协方差的有效秩，哪两项都不能省"
+    },
+    {
+      "id": "gaussian-johnson-lindenstrauss-and-subspaces",
+      "file": "22_gaussian_johnson_lindenstrauss_and_subspaces.md",
+      "title": "第二十二章　随机少看一些坐标，哪些距离仍会保持"
+    },
+    {
+      "id": "gaussian-sketch-least-squares-and-exact-risk",
+      "file": "23_gaussian_sketch_least_squares_and_exact_risk.md",
+      "title": "第二十三章　把最小二乘压成小表，解会偏多少"
+    },
+    {
+      "id": "haar-projection-beta-and-covariance",
+      "file": "24_haar_projection_beta_and_covariance.md",
+      "title": "第二十四章　从一组随机正交方向读数，为什么能少掉重复测量的波动"
+    },
+    {
+      "id": "orthogonal-embedding-tail-and-fixed-codimension",
+      "file": "25_orthogonal_embedding_tail_and_fixed_codimension.md",
+      "title": "第二十五章　正交压缩的尾界与只丢掉少数方向时的误差极限"
+    },
+    {
+      "id": "gaussian-range-finder-and-power-iteration-error",
+      "file": "26_gaussian_range_finder_and_power_iteration_error.md",
+      "title": "第二十六章　高斯随机值域近似与幂迭代误差"
+    },
+    {
+      "id": "deflated-trace-estimation-psd-relative-variance",
+      "file": "27_deflated_trace_estimation_psd_relative_variance.md",
+      "title": "第二十七章　半正定矩阵去除子空间后的迹估计与相对方差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

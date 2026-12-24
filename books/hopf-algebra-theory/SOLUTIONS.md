@@ -1311,3 +1311,1176 @@ $$
 **解。** 若 $z=\sum_{g\in G}a_g g$ 本原，对 $g\ne1_G$ 比较 $g\otimes g$ 的系数：左边 $\Delta(z)$ 为 $a_g$，右边 $z\otimes1+1\otimes z$ 为零。故只可能余下 $a_{1_G}1_G$，比较 $1_G\otimes1_G$ 得 $a_{1_G}=2a_{1_G}$，于是也为零。函数代数中，本原式逐对求值就是 $f(gh)=f(g)+f(h)$，即加法特征；它自动在单位元取零。$C_p$ 的加法特征由生成元像 $c$ 决定，唯一约束为 $pc=0$。在特征零时只有零特征，维数为零；在特征 $p$ 时每个 $c\in k$ 都给一个特征，线性同构于 $k$，维数为一。
 
 </div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1** $x^2$ 的群次数为 $g_0^2$，它作用于 $x^3$ 乘 $q^{2\cdot3}=q$，所以首次编织给 $q x^3\otimes x^2$。再交换时，$g_0^3$ 作用于 $x^2$ 仍乘 $q^6=q$，结果为 $q^2 x^2\otimes x^3$。因 $q$ 五阶而 $q^2\ne1$，不是原向量；六角式并不要求双重互换等于恒等。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2** 将所有 $V$ 向右搬，$(U+V)^2=U^2+(1+q)UV+V^2$；再乘 $U+V$ 得 $(U+V)^3=U^3+(1+q+q^2)U^2V+(1+q+q^2)UV^2+V^3$。用 $U^aV^b=x^a\otimes x^b$ 即给两条余乘。若 $q=-1$，平方的中间系数消失，第一个是 $x^2$。若 $q$ 三阶，则平方中间系数不为零，立方两个中间项都消失，第一个是 $x^3$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3** 共轭作用保群乘法，并把 $g$ 的次数送到共轭次数，故可用命题 23.1。基元素乘法为 $(s\otimes t)(a\otimes b)=sta t^{-1}\otimes tb$。按题设送到 $(stat^{-1}tb,tb)=(st ab,tb)$，正是 $(st,t)(ab,b)$；映射在基上的逆为 $(p,t)\mapsto pt^{-1}\otimes t$，故是代数同构。若把基元素原样送入，以 $t=(12),a=(23)$ 为例，$(1\otimes t)(a\otimes1)=(13)\otimes t$，而在普通群代数中 $(e,t)(a,e)=(a,t)$。因此原样读法一般不保乘法。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4** 此时编织二项式系数退化为普通二项式系数在特征 $p$ 的值。对 $1\le j\le p-1$，$\binom pj$ 被 $p$ 整除，故 $\Delta_R(x^p)=x^p\otimes1+1\otimes x^p$，理想 $(x^p)$ 是稳定的余理想，而且反极 $x^p\mapsto(-1)^p x^p$ 保持它。对 $2\le m<p$，$x^{m-1}\otimes x$ 的系数 $m$ 非零，故 $x^m$ 不本原且 $(x^m)$ 不是余理想。任意更高次的齐次理想都包含在 $(x^p)$ 中，所以最大理想就是它；当 $p=2$ 中间候选为空，仍成立。原定理把 $[m]_1=m$ 判作永不为零，正是用了特征零。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5** 反极依次给 $1,-x,qx^2,-q^3x^3$。再次施行同一线性映射，依次得到 $1,x,q^2x^2,q^6x^3$。四阶根满足 $q^2=q^6=-1$，且特征零，所以平方固定前两项，在后二项上取负，不是恒等。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** $q=-1$，基为 $1,\gamma,\gamma^2,\gamma^3,X,X\gamma,X\gamma^2,X\gamma^3$。由余乘保乘，
+$\Delta(X\gamma^2)=X\gamma^2\otimes\gamma^2+\gamma^3\otimes X\gamma^2$。反极公式给 $S(X\gamma^2)=-\gamma^{-2}\gamma^{-1}X=-\gamma X=X\gamma$，最后一步用 $\gamma X=-X\gamma$。这里的 $\gamma^{-3}=\gamma$ 用了四阶关系。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 令 $U=X\otimes1$、$V=\gamma\otimes X$，则 $VU=\gamma X\otimes X=qX\gamma\otimes X=qUV$。故
+$$
+\Delta(X^a\gamma^b)
+=\sum_{j=0}^a C_{a,j}(q)\,X^{a-j}\gamma^{b+j}\otimes X^j\gamma^b .
+$$
+先展开 $(U+V)^a$，其正规顺序为 $U^{a-j}V^j$，再右乘 $\gamma^b\otimes\gamma^b$，所以不会新添交换因子。给出 $q$ 的正是 $VU$ 里的左槽 $\gamma X$，不是右槽内碰到一个 $X$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 对上题展开在右槽施 $\pi$ 时，只有 $j=0$ 留下，结果为 $X^a\gamma^b\otimes g_0^b$，所以右余不变空间由 $X^a$ 张成。在左槽施 $\pi$ 时，只有 $j=a$ 留下，结果为 $g_0^{a+b}\otimes X^a\gamma^b$，故左余不变空间由 $X^a\gamma^{-a}$ 张成。把这两种条件在共同的张量积基上同时比较，要求 $b=0$ 且 $a\equiv0\pmod N$。因为 $0\le a<d\le N$，只剩 $a=0$，交空间为 $k1$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 有 $S(\gamma)=\gamma^{-1}$、$S(X)=-\gamma^{-1}X$。利用普通 Hopf 反极反转乘法，$S^2(X)=-S(X)S(\gamma^{-1})=\gamma^{-1}X\gamma=q^{-1}X$，且 $S^2(\gamma)=\gamma$。所以基向量 $X^a\gamma^b$ 的特征值是 $q^{-a}$；所有特征值的 $d$ 次方都是一，而 $X$ 的特征值恰为 $d$ 阶，故 $S^2$ 的阶正好为 $d$，特别有 $S^{2d}=\mathrm{id}$。若 $N>2$，$S$ 在 $\gamma$ 上是非平凡的取逆，每个能使 $S^k$ 恒等的 $k$ 必为偶数；若 $N=2$，则 $d=2$，$S^2$ 有偶数阶，同样不可能有奇数次的 $S$ 幂恒等。因此 $S$ 的阶为 $2d$。当 $d$ 奇时，只知 $S^2$ 阶为 $d$ 本来有两种可能，$\gamma$ 的取逆排除了 $S$ 阶为 $d$ 的可能。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 因群作用平凡，乘法 $(a\#g)(b\#h)=ab\#gh$ 就是普通张量积乘法。然而写 $X=x\#e,\gamma=1\#g_0$，仍有 $\Delta(X)=X\otimes1+\gamma\otimes X$。翻转后差值为 $X\otimes(1-\gamma)-(1-\gamma)\otimes X$，不为零，因为 $X$ 与 $1-\gamma$ 是线性无关向量。两份原来的 Hopf 代数余交换，普通张量积也余交换，而余交换性在 Hopf 同构下保留，故所得 Hopf 代数不与普通张量积同构。
+
+</div>
+
+## 第二十五章　双生成元 Nichols 代数与量子线性空间
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+对 $Axy+Byx$，余乘的两个混合槽系数为 $A+sB$ 与 $rA+B$，行列式为 $1-rs\ne0$，故两者均为零只在 $A=B=0$。若一个商不改变整个一次空间，却杀去一个这样的非零二次元，则该元余乘的 $(1,1)$ 项在商的两个一次槽都保持原样，至少有一个非零；但零元素的余乘为零，矛盾。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+两指数独立，因此总次数 Hilbert 多项式为
+$$
+(1+t+t^2)(1+t+t^2+t^3)=1+2t+3t^2+3t^3+2t^4+t^5.
+$$
+先把 $y^2x$ 写成 $r^{-2}xy^2$，再将 $y^2$ 跨过来自第二个因子的 $x$，又乘 $r^{-2}$，得到 $r^{-4}x^2y^3$，其两指数都未越界。另一乘积中 $x$ 指数达到三，正规候选项 $r^{-2}x^3y^3$ 为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+把 $x^2$ 的三个余乘项与 $y$ 的两个余乘项相乘，得到
+$$
+\begin{aligned}
+\Delta(x^2y)={}&x^2y\otimes1+1\otimes x^2y+x^2\otimes y+r^2 y\otimes x^2\\
+ &+(1+q)x\otimes xy+(1+q)r\,xy\otimes x.
+\end{aligned}
+$$
+例如 $x^2\otimes y$ 对应左槽双次数 $(2,0)$、右槽双次数 $(0,1)$，系数为一，且这两个单项式非零；没有别项能抵消。因此 $x^2y$ 不是本原元。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+若 $N_x\nmid n$，则 $[n]_{q_x}\ne0$，余乘里 $x^{n-1}\otimes x$ 在商中保持非零，故不相容。若 $n=N_x$，已知 $x^{N_x}$ 本原，故其理想是余理想。若 $n=mN_x$ 且 $m>1$，设 $z=x^{N_x}$，它与自己交叉的系数为 $q_x^{N_x^2}=1$，所以 $\Delta z^m$ 是普通二项式展开，混合项 $m z^{m-1}\otimes z$ 在商中仍然非零；此处使用特征零。正规单项式构造（让 $y$ 指数无上界、把 $x$ 截在 $n$ 以下）保证前述混合槽没有额外归零。所以只有 $n=N_x$ 可行。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+对 $x^a y^b$ 试用乘子 $s_a t_b$，其中 $s_a=(-1)^a q_x^{a(a-1)/2}$，$t_b=(-1)^b q_y^{b(b-1)/2}$。无论将候选反极施于左槽还是右槽，两槽最后相乘时，都要把左槽的 $b-j$ 个 $y$ 挪过右槽的 $i$ 个 $x$，故乘 $r^{-i(b-j)}$，正好抵消（25.3）的交叉系数。施于右槽时，留下两个独立的二项式和
+$$
+\left(\sum_i C_{a,i}(q_x)s_i\right)
+\left(\sum_j C_{b,j}(q_y)t_j\right).
+$$
+按第二十三章的有限乘积公式，任一正指数使对应乘积含 $1-q^0=0$；两个指数为零时该值为一。施于左槽时，利用 $C_{a,i}=C_{a,a-i}$、$C_{b,j}=C_{b,b-j}$ 得同样结果。故两边都是所需的卷积单位，反极正为 $S_R(x^a y^b)=s_a t_b x^a y^b$。
+
+</div>
+
+## 第二十六章　一个十六维提升：改了哪条关系还保留余乘
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+按普通张量乘法，
+$$
+\begin{aligned}
+\Delta(XY)&=XY\otimes1+Xh\otimes Y+gY\otimes X+z\otimes XY,\\
+\Delta(YX)&=YX\otimes1+Yg\otimes X+hX\otimes Y+z\otimes YX.
+\end{aligned}
+$$
+相加消掉两组混合项。又 $\Delta(e_\pm)=(1\otimes1\pm z\otimes z)/2$，用 $1=e_++e_-,z=e_+-e_-$ 代入得
+$$
+\Delta(e_+)=e_+\otimes e_++e_-\otimes e_-,
+\qquad
+\Delta(e_-)=e_+\otimes e_-+e_-\otimes e_+.
+$$
+二者均不只落在自身块的张量平方，块作为子空间在余乘下并不封闭，所以不是这样的 Hopf 子代数分解。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+该块中 $XY+YX=\mu\,1$，故 $P+Q=1$。平方零关系给 $XY\,YX=0=YX\,XY$，从而 $PQ=QP=0$，再乘 $P+Q=1$ 得 $P^2=P,Q^2=Q$。还有 $XYX=(\mu-YX)X=\mu X$、$YXY=\mu Y$，故
+$$
+PX=XQ=X,\quad QX=XP=0,\qquad QY=YP=Y,\quad PY=YQ=0.
+$$
+因此 $X$ 从 $Q$ 角移到 $P$ 角，$Y$ 从 $P$ 角移到 $Q$ 角。这两种箭头在矩阵实现中就是两个非对角矩阵单位的倍数。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+令 $X=E_{12},Y=2\lambda E_{21}$，并令 $D=\operatorname{diag}(1,-1)$。两种表示分别取 $g=D,h=-D$ 与 $g=-D,h=D$；它们都使 $z=-I$，故 $XY+YX=2\lambda I$，平方零、翻符号等关系也成立。$X,Y$ 生成整个矩阵代数，所以两种作用都简单。任一等价的交织算子须同时与 $X,Y$ 交换，所以是一个标量；非零标量不能把 $D$ 交织到 $-D$。因此两者不等价。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+总变量次数零、一、二时，$(a,b)$ 的选择数依次为一、二、一，每种都配四个群元，故三层为 $4,8,4$。若群状元 $U$ 的最小过滤层次数 $d>0$，则 $\Delta U$ 的张量总次数至多 $d$，但 $U\otimes U$ 在双槽 $(d,d)$ 的关联分次中有非零顶项 $\overline U\otimes\overline U$，总次数 $2d>d$。这与 $\Delta U=U\otimes U$ 矛盾。因此它在零次层 $k[G]$。写作 $\sum_{s\in G}c_s s$ 并比较两个槽的不同群标签，得 $c_sc_t=0$ 对所有 $s\ne t$ 成立；余单位为一又迫使唯一非零系数为一，得到所列四个元。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+$\lambda=0$ 时有玻色化投影，或者直接令 $X,Y$ 映到零、群元保持原样，按（26.1）和（26.2）核对即为 Hopf 收缩。反过来，任一收缩 $\pi$ 甚至作为代数映射，就要满足 $g\pi(X)=-\pi(X)g$ 和 $g\pi(Y)=-\pi(Y)g$。目标 $k[G]$ 交换，而 $2g$ 可逆，故两个生成元都映到零。于是混合关系给 $\lambda(1-z)=0$ 于 $k[G]$；$1,z$ 是不同基元，故 $\lambda=0$。这说明非零提升不能保留玻色化原有的收缩。
+
+</div>
+
+## 第二十七章　根树切割与反极
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+链上的每个下闭集必是从根开始的一个前缀，长度可为零到四，所以 $\Delta l_4=l_4\otimes1+l_3\otimes l_1+l_2\otimes l_2+l_1\otimes l_3+1\otimes l_4$。三重余乘等价于任选两个嵌套前缀，长度 $0\le i\le j\le4$；三层依次长 $4-j,j-i,i$。这恰对应三项非负整数和为四，数量 $\binom62=15$。也可从两结合次序分别通过 $1+2+3+4+5=15$ 计数。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+链的前缀长度取零到三，故 $\Delta l_3=l_3\otimes1+p\otimes q+q\otimes p+1\otimes l_3$。两叶树多出保留哪一个叶的选择，故 $\Delta f=f\otimes1+2p\otimes q+p^2\otimes p+1\otimes f$。由 (27.4) 且 $S(p)=-p,S(q)=-q+p^2$，得 $S(l_3)=-l_3+2pq-p^3$。对两叶树得到 $S(f)=-f-2S(p)q-S(p^2)p=-f+2pq-p^3$。虽然中间项不同，反极对二点链的第二修正 $p^2$ 与对两单点森林的乘法性恰使两次最终修正相同。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+取余乘各张量项并逐个求值，得到 $(\phi*\psi)(p)=a+x$、$(\phi*\psi)(q)=b+y+ax$、$(\phi*\psi)(f)=c+z+2ay+a^2x$。其中平方项来自 $\phi(p^2)=a^2$。取 $\phi$ 对前面反极公式求值，得逆的三个值为 $-a,-b+a^2,-c+2ab-a^3$，代入相应卷积式均为零，正好是非空树上余单位的值。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+链的下闭集总是某个前缀，故 $\Delta l_n=\sum_{i=0}^n l_{n-i}\otimes l_i$。反极左逆等式给次数 $n>0$ 时 $\sum S(l_{n-i})l_i=0$，常数项为一，所以 $S(L)L=1$，即所求逆。展开 $L^{-1}=1-(L-1)+(L-1)^2-(L-1)^3+(L-1)^4-\cdots$，取 $t^4$ 的系数，分别给 $-l_4$、$2p l_3+q^2$、$-3p^2q$、$p^4$。故 $S(l_4)=-l_4+2pl_3+q^2-3p^2q+p^4$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+下闭集或者为空，或者保留根并任选 $i$ 个叶，其中后者的剪下森林为 $p^{m-i}$，保留树为 $C_i$，共有 $\binom mi$ 种。因此 $\Delta C_m=C_m\otimes1+\sum_{i=0}^m\binom mi p^{m-i}\otimes C_i$，其中 $i=m$ 项为 $1\otimes C_m$。用反极左逆式并把 $C_m\otimes1$ 的项移到一侧，得
+$$
+ S(C_m)=-\sum_{i=0}^m \binom mi (-p)^{m-i}C_i ,
+$$
+这里 $S(p^{m-i})=(-p)^{m-i}$ 由乘法性。$m=2$ 时正好恢复 $-f+2pq-p^3$。
+
+</div>
+
+## 第二十八章　对偶本原元、自同构重数与包络
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+次数三的森林为 $l_3,f,pq,p^3$。三点链的两种单边剪法分别给 $p\otimes q$、$q\otimes p$，每种一次；两叶树只给 $p\otimes q$ 型的单边剪法，两次。森林 $pq$ 可将一个完整分量置左、另一个置右，故两指定张量各出现一次；若对其二点链内部剪，两个张量总有一侧非指定树型。森林 $p^3$ 无二点树型不能给所要项。因此
+$$
+ \delta_p*\delta_q=\delta_{l_3}+2\delta_f+\delta_{pq},\qquad
+ \delta_q*\delta_p=\delta_{l_3}+\delta_{pq}.
+$$
+交换子是 $2\delta_f$，也确实不再在任何多树森林上取非零值。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$a_p=1,a_f=2$。接到 $f$ 的根时产生三叶星树 $U$，只有一个嫁接位置，三个叶可以任意置换故 $a_U=6$；在 $U$ 剪任一叶都给 $p,f$，所以剪法三种。式 (28.2) 是 $6\cdot1=1\cdot2\cdot3$。若接到原有两个叶之一，产生同一种不对称四点树 $V$，故嫁接位置二个，自同构阶 $a_V=1$（两个根孩子不等型，分别不能再换）。只有剪掉二点链孩子的末叶，才能恢复剪下单点和含根两叶树；剪另一根孩子只留下三点链。因此此时 $c_{p,f}^V=1$，式为 $1\cdot2=1\cdot2\cdot1$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+在 $q$ 中只有一条边，故 $\Delta q$ 的 $p\otimes p$ 系数一。在 $p^2$ 中挑一个分量保留有两种选择，故系数二。次数二只有这两种森林，得到 $\delta_p*\delta_p=\delta_q+2\delta_{p^2}$。在特征二时第二项消失，故平方等于 $\delta_q$，仍是本原。命题 28.1 说本原元空间由单棵树对偶张成，并没有说所有本原元的乘积都不可能本原。这里恰因特征二的交叉项系数二消失，使本原元平方仍本原。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+生成元的次数分别是 $1,2,3,3$，所以次数三的有序词恰为 $\delta_p^{*3}$、$\delta_p*\delta_q$、$\delta_{l_3}$、$\delta_f$。按森林分量数，第一词在三单点森林上的值为 $3!=6$，第二词在 $pq$ 上的值一且在三单点上为零；后两词只在各自的单树上取一，在其他森林上为零。因而评价矩阵按分量数给三角结构，对角为六、一、一、一，在特征零可逆。所以这四词恰为基，维数四。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+设本原生成子代数中某元素的次数三分量要在 $p^3$ 上取非零值。对任何由齐次本原元相乘且总次数为三的词，若不足三个因子，就无法为三个原连通分量安排各自非空的层，故取值零；若恰三个因子，则各次数一，均为 $\delta_p$ 的倍数，评价带有因子 $3!=0$。因此所有这些词的线性组合在 $p^3$ 上也为零，而 $\delta_{p^3}$ 在其上取一，矛盾。一般非齐次本原元仍可按次数拆分成齐次本原元，因为余乘与分次相容，且其常数项为零。对它们的任意词展开，并取次数三时，仍只是上述齐次词的和，所以放宽生成元齐次性不改变障碍。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+设 $U=(a+b,c)+(a,b+c)$，$V=(a+b+c)$，$w=(a,b,c)$。由连续块权分别得 $\mathcal E w=w+U/2+V/6$、$\mathcal L w=w-U/2+V/3$，又 $\mathcal L U=U-V$，$\mathcal L V=V$。于是 $\mathcal L\mathcal E w=w-U/2+V/3+(U-V)/2+V/6=w$。即使出现相同字，也保留上述线性和的重数，所以计算不受影响。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+先作 $\eta$ 再作 $\theta$，普通形式复合为
+$$
+ \theta(\eta(t))=t+(b+c)t^2+2bc\,t^3+cb^2t^4.
+$$
+在长三的字上最多只需前三个系数。连续块长 $(1,1,1)$ 权一，$(1,2),(2,1)$ 各权 $b+c$，$(3)$ 权 $2bc$。因此结果是 $(a_1,a_2,a_3)+(b+c)((a_1+a_2,a_3)+(a_1,a_2+a_3))+2bc(a_1+a_2+a_3)$。两阶段直接切法中，三字合一块只能先分为一块长二与一块长一，再合并，恰两种切口，权均 $bc$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+普通交错为 $(2,1,3)+(1,2,3)+(1,3,2)$。作 $\mathcal E$ 得三项原长字以及
+$$
+ (3,3)+\tfrac12(2,4)+\tfrac12(4,2)
+ +(1,5)+\tfrac12(6).
+$$
+另一侧 $\mathcal E u=(2)$、$\mathcal E v=(1,3)+(4)/2$。先求 $(2)*(1,3)$，得三项原长字、$(3,3)$ 与 $(1,5)$；另 $(2)*(4)/2$ 给 $(2,4)/2+(4,2)/2+(6)/2$。两边逐项相同。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+$n$ 个单字母的标记位置可任意排列，所有排列忘掉标签后皆为 $w_n$，所以普通洗牌幂为 $n!w_n$。其指数变换是
+$$
+ \sum_{r_1+\cdots+r_s=n,\ r_i>0}
+ \frac{n!}{r_1!\cdots r_s!}(r_1a,\ldots,r_sa).
+$$
+系数是多项式系数；不同连续块长给不同的正整数部件列（因为 $a>0$）。由定理 29.2，这又正是 $a$ 的 $n$ 次合并洗牌幂。取 $n=3$ 得 $6(a,a,a)+3(2a,a)+3(a,2a)+(3a)$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+先作 $\mathcal L(a,b)=(a,b)-(a+b)/2$。普通反极在双字母项带正号反序，在单字母项带负号，结果 $(b,a)+(a+b)/2$。最后作 $\mathcal E$ 得 $(b,a)+(a+b)$。因 $\Delta(a,b)=1\otimes(a,b)+(a)\otimes(b)+(a,b)\otimes1$，左反极卷积结果是 $(a,b)-(a)*(b)+(b,a)+(a+b)=0$，恰为该非空字的余单位值。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+按合成长度收集，长度一为 $(4)$；长度二为 $(1,3),(2,2),(3,1)$；长度三为 $(1,1,2),(1,2,1),(2,1,1)$；长度四为 $(1,1,1,1)$。故
+$$
+ \begin{aligned}
+ P_4&=\mathbf H_4-\tfrac12(\mathbf H_1\mathbf H_3+
+               \mathbf H_2^2+\mathbf H_3\mathbf H_1)\\
+ &\quad+\tfrac13(\mathbf H_1^2\mathbf H_2+
+             \mathbf H_1\mathbf H_2\mathbf H_1+\mathbf H_2\mathbf H_1^2)
+             -\tfrac14\mathbf H_1^4.
+ \end{aligned}
+$$
+不能把三项不同次序的长度三字合并成同一个普通交换单项式。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+三向量均本原，因为首个由定理 30.1 给出，后两者由本原空间对交换子封闭给出。其自由结合 $P$ 字展开分别为 $P_4$、$P_1P_3-P_3P_1$、$P_1^2P_2-2P_1P_2P_1+P_2P_1^2$，恰分别是长度一、二、三的非零组合；因此它们线性无关。式 (30.5) 给 $g_4=((16-1)-(4-1))/4=3$，故三者就是基。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+七的除数只有一与七，故 $g_7=((128-1)-(2-1))/7=18$。八的除数中仅一和二有非零 Möbius 值，所以 $g_8=((256-1)-(16-1))/8=30$。对于连通正分次的多项式代数 $R$，正次部分 $R_+$ 模其乘积理想 $R_+^2$ 的权重 $n$ 正由那个权重的独立变量类组成，因为所有至少含两个变量的单项式恰落在乘积理想中。应用定理 30.2，这维数为 $g_n$；而权重 $n$ 的全部维数 $2^{n-1}$ 同时包含低权重变量的乘积，不能当作新生成元的数目。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+权重一只有 $M_{(1)}$。权重二的低次乘积为 $M_{(1)}^2=2M_{(1,1)}+M_{(2)}$，所以 $M_{(2)}$ 的类不为零，恰补一维。权重三的低次乘积空间由
+$$
+ \begin{aligned}
+ M_{(1)}^3&=6M_{(1,1,1)}+3M_{(1,2)}+3M_{(2,1)}+M_{(3)},\\
+ M_{(1)}M_{(2)}&=M_{(1,2)}+M_{(2,1)}+M_{(3)}
+ \end{aligned}
+$$
+张成。若 $cM_{(3)}+dM_{(1,2)}$ 属于其张成，先比较 $M_{(1,1,1)}$ 系数迫使第一个乘积的系数为零，再比较 $M_{(2,1)}$ 迫使第二个系数也为零，故 $c=d=0$。因此恰补两维。由定理 30.2 已有某套分次多项式坐标，这四个元素在各自权重的不可分解空间中给可逆线性变换（模低次多项式）。逐权重解出旧变量，保留高于三次的旧变量，即成三角自同构。所以可扩充为全套生成元。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+普通洗牌的权重六结果是 $6(2,2,2)=0$。合并洗牌中先算 $(2)*(2)=2(2,2)+(4)$；再乘 $(2)$ 并按两来源合并的规则展开，得到 $6(2,2,2)+3(2,4)+3(4,2)+(6)=(6)$，非零。这个计算也符合拟对称函数的 Frobenius 公式 $M_{(2)}^3=M_{(6)}$。普通洗牌的该字母是非零幂零元，合并洗牌中对应字母则不是。
+
+</div>
+
+## 第三十一章　置换的移位洗牌、切口与自对偶
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$\mathbf F_{21}\mathbf F_1$ 将 $3$ 放进 $21$ 的三个空隙，得到 $321,231,213$ 的基元之和。$\mathbf F_1\mathbf F_{21}$ 则要将 $1$ 放进 $32$，得到 $132,312,321$ 的基元之和，因此不交换。$231$ 的两个内部切口分别给 $(1,21),(12,1)$，这里 $1$ 表示一字置换，完整余乘为
+$$
+\Delta\mathbf F_{231}=1\otimes\mathbf F_{231}
++\mathbf F_1\otimes\mathbf F_{21}
++\mathbf F_{12}\otimes\mathbf F_1
++\mathbf F_{231}\otimes1.
+$$
+交换张量分量后，两项内部切口变成 $\mathbf F_{21}\otimes\mathbf F_1$ 和 $\mathbf F_1\otimes\mathbf F_{12}$，与原式不同。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+三次洗牌相当于交错来自三个不同来源的单字母 $1,2,3$，没有任何内部次序限制，故六个置换恰各出现一次。二次时 $\mathbf F_1^2=\mathbf F_{12}+\mathbf F_{21}$，两个二字词的内部切口都给 $\mathbf F_1\otimes\mathbf F_1$，所以
+$$
+\Delta(\mathbf F_1^2)=1\otimes\mathbf F_1^2+2\mathbf F_1\otimes\mathbf F_1+\mathbf F_1^2\otimes1.
+$$
+特征二时只中间项消失，因子各自没有变成零。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+一般的二次元为 $a\mathbf F_{12}+b\mathbf F_{21}$。减去两端项 $1\otimes v+v\otimes1$ 后，余下 $(a+b)\mathbf F_1\otimes\mathbf F_1$，故恰当 $b=-a$ 时本原。所有解为 $\mathbf F_{12}-\mathbf F_{21}$ 张成的一维空间。特征二时生成元写成 $\mathbf F_{12}+\mathbf F_{21}$，仍非零，因为它是两个不同基元的和。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+$312^{-1}=231$，而 $\mathbf F_{21}\mathbf F_1$ 含 $\mathbf F_{231}$ 恰一次，所以配对值为一。对 $\Delta\mathbf F_{312}$，次数 $(2,1)$ 的唯一切口是 $31|2$，标准化后为 $21|1$；逆配对在这两个小置换上也都给一。若改用同名配对，乘积中没有 $\mathbf F_{312}$，故左边变零；上述切口的两个小置换仍与 $u,v$ 同名，所以右边仍一。这表明配对的取逆不能删。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+先乘得词 $123,132,312$。首字标准化均为 $1$，后二字标准化依次为 $12,21,12$，所以所求部分为 $2\mathbf F_1\otimes\mathbf F_{12}+\mathbf F_1\otimes\mathbf F_{21}$。从原词来看，两个切口的前缀长可为 $(1,0)$ 或 $(0,1)$：前者右边要洗牌两个单字，给 $12,21$；后者左边是第二词的单字，右边只余完整 $12$。因此 $12$ 在右边出现两次，并不是同一个交错被重复计算。
+
+</div>
+
+## 第三十二章　忘掉置换只留下降集，得到怎样的商与对偶
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+$21$ 的下降集为 $\{1\}$，单字没有下降。乘法的三个词为 $213,231,321$，它们的下降集依次是 $\{1\},\{2\},\{1,2\}$。下降映射保乘法，故
+$$
+L_{\{1\}}^{(2)}L_{\varnothing}^{(1)}
+=L_{\{1\}}^{(3)}+L_{\{2\}}^{(3)}+L_{\{1,2\}}^{(3)}.
+$$
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+分在第一、二个位置之间时，右边两个位置保留原来的下降，换成局部位置一；分在第二、三个位置之间时，严格比较跨了两套字母表而自动满足，两段内部都没有下降。因此
+$$
+\Delta L_{\{2\}}^{(3)}=
+1\otimes L_{\{2\}}^{(3)}+
+L_{\varnothing}^{(1)}\otimes L_{\{1\}}^{(2)}+
+L_{\varnothing}^{(2)}\otimes L_{\varnothing}^{(1)}+
+L_{\{2\}}^{(3)}\otimes1 .
+$$
+对 $231$，两个标准化内部切口为 $1|21$、$12|1$，取各自下降集就得到上式。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+不在 $D$ 中的相邻位置是 $3,5$，故分成长度 $3,2,1$ 的三段。前段用 $1,2,3$ 倒排成 $321$，次段用 $4,5$ 倒排成 $54$，最后放 $6$，所得 $321546$ 在一、二、四处下降，在三、五处上升。对于 $L_{\{1\}}^{(3)}$，切口集合可为 $\{1\}$ 或 $\{1,2\}$，对应合成为 $(1,2)$、$(1,1,1)$，所以展开为 $M_{(1,2)}+M_{(1,1,1)}$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+三字词同类的非单点类是下降集 $\{1\}$ 的 $213,312$ 和下降集 $\{2\}$ 的 $132,231$。所以两条基差取 $\mathbf F_{213}-\mathbf F_{312}$ 与 $\mathbf F_{132}-\mathbf F_{231}$，支撑不交故独立。下降映射满射到四维（四种下降集），原空间六维，故核维数恰二。第一条基差的两个词内部切口都为 $1|12$、$21|1$，相减后只剩两端项，因而本原。第二条的两个词内部切口都为 $1|21$、$12|1$，也本原。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+$D_\alpha=\{2\}$。下降集包含在 $\{2\}$ 的词恰为 $123,132,231$，其中后两者的下降集恰等于 $\{2\}$。它们取逆后分别为 $123,132,312$。由此
+$$
+\iota(\mathbf H_{(2,1)})=\mathbf F_{123}+\mathbf F_{132}+\mathbf F_{312},
+\qquad
+\iota(\mathbf R_{(2,1)})=\mathbf F_{132}+\mathbf F_{312}.
+$$
+尤其 $312$ 的下降集是 $\{1\}$，它会被纳入正是因为逆置换 $231$ 的下降集才是 $\{2\}$，不是因为它自己满足同一条件。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+迭代余乘下，每一份 $x$ 可以独立被送进某个输出，占有次数 $a_i$ 的一种分配给 $c^{a_i}$。对于 $x^3$ 和合成 $\alpha=(a_1,\ldots,a_r)$，共有整数 $3!/(a_1!\cdots a_r!)$ 种这样的分配，故
+$$
+\Psi_\zeta(x^3)
+=c^3\bigl(M_{(3)}+3M_{(1,2)}+3M_{(2,1)}+6M_{(1,1,1)}\bigr).
+$$
+又 $\Psi_\zeta(x)=cM_{(1)}$。直接立方时，三个位置全同给 $M_{(3)}$；两个位置相同时，按重复的是较小或较大的变量分别给两个两部件项，各有三种排列；三个位置各不同给六种排列。整数系数在任意特征中都照常解释。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+第十章给 $\Delta\mathbf H_n=\sum_{i+j=n}\mathbf H_i\otimes\mathbf H_j$，所以迭代后每组非负次数且总和为 $n$ 的张量项系数为一。在任意合成 $\alpha$ 上，各正次生成元的特征仍为一，故 $\Psi_\zeta(\mathbf H_n)=\sum_{|\alpha|=n}M_\alpha$。这正是所有非降下标单项式的完全齐次函数 $h_n$，因为按变量出现的重数分组，就恰得每种有序指数列一份。$h_n$ 生成对称函数代数，故像是整个对称函数子代数；在自由代数上压掉 $\mathbf H_i\mathbf H_j-\mathbf H_j\mathbf H_i$ 之后，按下标非增排序的不同字给出 $h_\lambda$ 基，因此这些交换子生成全部核。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$\Psi_\xi\circ f$ 是分次 Hopf 映射，而且 $\zeta_Q\circ\Psi_\xi\circ f=\xi\circ f$，故按唯一性即为 $\Psi_{\xi\circ f}$。也可逐合成读取，因为 $f$ 保分次与迭代余乘，各次 $\xi_d$ 复合在 $f$ 上恰为输入特征的对应 $d$ 次读数。若 $\zeta=\epsilon_H$，所有正次数读数均为零；任何非空合成都因此得零，只有零次留下，故映射为 $h\mapsto\epsilon_H(h)1$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+在链上，每个秩恰有一个元素，所以给定合成 $\alpha$ 的真前缀和，就唯一确定所有中间切点。故 $C_n$ 的拟对称函数是 $\sum_{|\alpha|=n}M_\alpha=h_n$。用 $m$ 个变量全置为一，所数的是这些变量总次数为 $n$ 的所有单项式，即 $m$ 个非负整数和为 $n$ 的数目（或从 $m$ 个标签中有重复地非降取 $n$ 个），为 $\binom{m+n-1}{n}$，等于弱链计数。数值在一般域中读作这个整数的像。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+$\zeta'$ 在一部件合成上取 $2$、在恰两部件上取 $1$，更长则取 $0$。第十章余乘按整个部件切开，故 $M_{(a)}$ 仅给合成 $(a)$ 自身一项，系数 $2$。$M_{(a,b)}$ 的单部件读数为 $\zeta'(M_{(a,b)})=1$，给 $M_{(a+b)}$；若分两块，只有按 $a,b$ 的切口，取两份各为二的读数，给 $4M_{(a,b)}$。不能交换两个输出的位置。于是
+$$
+\Psi_{\zeta'}(M_{(a)})=2M_{(a)},\qquad
+\Psi_{\zeta'}(M_{(a,b)})=M_{(a+b)}+4M_{(a,b)}.
+$$
+特征二中前者为零，后者只剩 $M_{(a+b)}$。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+保持不交换的次序，直接从 $\mathbf H(-t)\mathbf H(t)$ 得
+$$
+\begin{aligned}
+E_2&=2\mathbf H_2-\mathbf H_1^2,\\
+E_3&=\mathbf H_2\mathbf H_1-\mathbf H_1\mathbf H_2,\\
+E_4&=2\mathbf H_4-\mathbf H_1\mathbf H_3+\mathbf H_2^2-\mathbf H_3\mathbf H_1.
+\end{aligned}
+$$
+第一关系给商中 $\mathbf H_2=\mathbf H_1^2/2$，与 $\mathbf H_1$ 自动交换，故 $E_3$ 不增添限制。最后由 $E_4=0$ 得
+$$
+\mathbf H_4=\frac{\mathbf H_1\mathbf H_3+\mathbf H_3\mathbf H_1}{2}
+-\frac{\mathbf H_1^4}{8}.
+$$
+两个三次与一次生成元的乘积都应保留，不能合在一个字里。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+$E_1=0$，故一次基是 $M_{(1)}$。二次只有关系 $E_2=2\mathbf H_2-\mathbf H_1^2$，因此二次分量的系数满足 $c_{11}=2c_2$，基为 $M_{(2)}+2M_{(1,1)}$。三次的理想由 $\mathbf H_1E_2$、$E_2\mathbf H_1$ 与 $E_3$ 张成；$E_3=(E_2\mathbf H_1-\mathbf H_1E_2)/2$，已在前两者的张成中。配对前两者给 $c_{111}=2c_{12}=2c_{21}$，而 $c_3$ 自由，故一组基为 $M_{(3)}$ 与 $M_{(1,2)}+M_{(2,1)}+2M_{(1,1,1)}$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+在次数三，$\eta$ 由 $E_3=\mathbf H_2\mathbf H_1-\mathbf H_1\mathbf H_2$ 读取，两项分别配到 $1,1$，所以 $\eta(h)=0=\epsilon_H(h)$。但 $\mathbf H_1E_2=2\mathbf H_1\mathbf H_2-\mathbf H_1^3$ 在 $h$ 上读出 $2$，因特征不为二而不为零。它是理想元素，所以 $h$ 没有满足两侧也允许切段的检验。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+每个偏序的唯一整段都给 $M_{(2)}$。$B_2$ 有两个中间切点，$C_2$ 只有一个，所以函数分别为 $M_{(2)}+2M_{(1,1)}$ 和 $M_{(2)}+M_{(1,1)}$。前者与 $E_2$ 的配对是 $2-2=0$，后者为 $2-1=1$，故恰有前者在奇子代数内。普通 Möbius 反演在每条秩一子区间给 $-1$，端点值为 $-(1-\text{中间点数})$，故两端点值分别为 $1$ 和 $0$。Euler 性在秩二要求 $+1$，与上述两种不同的行为一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+本原性给 $S(x)=-x$，所以 $\zeta^{-1}(x)=\zeta(-x)=-c=\bar\zeta(x)$。两者都是保幺代数同态，而 $x$ 生成整个多项式代数，故处处相等。若 $c\ne0$，$\zeta(x^2)=c^2\ne0$，说明“偶次全取零”不是奇性的意思。普适映射将 $x$ 送到 $cM_{(1)}$，由保乘法可知像是由这一个元素生成的子代数。$c=0$ 时只剩常数；$c\ne0$ 时像为 $k[M_{(1)}]$。其各幂非零且线性独立，因为按次数互异、在 $M_{(j)}$ 上的系数为一（把全部 $j$ 个因子取成同一个变量）。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$314265$ 的唯一真切口是在第四位之后：前四字母恰为 $1,2,3,4$，第五字母是 $6$ 而非 $5$，更早也没有合适前缀。故 $314265=3142\oplus21$。$213546$ 的真切口是位置 $2,3,5$，故 $213546=21\oplus1\oplus21\oplus1$。$3412$ 不论取前三种非空真前缀都包含太大的标签，不能切，故它本身是一整块。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+两块为 $21$ 与 $43$，选前者在四个位置中的一对，便列出 $2143,2413,2431,4213,4231,4321$ 六项，每项一次。后五项的第一位不为一，前两位不恰为 $\{1,2\}$，前三位又全含 $4$，所以都没有真切口。移项就是
+$$
+\mathbf F_{2143}
+=\mathbf F_{21}\mathbf F_{21}
+-\mathbf F_{2413}-\mathbf F_{2431}-\mathbf F_{4213}-\mathbf F_{4231}-\mathbf F_{4321}.
+$$
+这里后一式的每个被减基元已经是连通生成元。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+由 $c_n=n!-\sum_{j<n}c_j(n-j)!$ 逐次得 $1,1,3,13,71$，例如 $c_4=24-(6+2+3)=13$、$c_5=120-(24+6+6+13)=71$。四阶时，按第一块大小计数为 $c_1 3!=6,\ c_2 2!=2,\ c_3 1!=3,\ c_4 0!=13$，恰合计二十四。这种分类固定的是第一份真实连通块，而不是任取一个可能的切口。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+$u\oplus v$ 的不可分块串就是先列 $u$ 的块，再列 $v$ 的块：两段之间必是切口，而每段内部哪些切口合法不会被另一段的值域平移改变。于是按照 $B$ 的定义，乘法恰把这两个块串接起来。$132=1\oplus21$，而 $21$ 自身不可分，所以
+$$
+B_{132}B_{21}=\mathbf F_1\mathbf F_{21}\mathbf F_{21}=B_{13254}.
+$$
+对应的直和词由 $1$、$32$、$54$ 依次用连续值域组成，不能与整个洗牌和混为一谈。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+逆序一份 $u$ 与 $v[a]$ 的洗牌词，会分别保留逆序后的 $u$、逆序后的 $v[a]$ 各自的内部顺序；低值域与高值域仍不变。这给到 $\operatorname{rev}(u)$ 和 $\operatorname{rev}(v)[a]$ 洗牌词间的双射，所以该映射保乘法；逆序两次为恒等，故是自同构。逆序后如果前 $j$ 项是最大 $j$ 个标签，则逆序前的后 $j$ 项正是最大 $j$ 个标签，故前 $n-j$ 项恰为最小的 $n-j$ 项，给真直和切口。反过来也成立。于是自同构恰将直和不可分排列的自由基元送到没有最大值域真前缀的排列基元，这些也自由生成。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+二次两个排列都自逆。要求与 $B_{21}$ 配对分别为零、一，再要求与 $B_{12}$ 配对分别为一、零，得到 $C_{12}=\mathbf F_{12}$，$C_{21}=\mathbf F_{21}-\mathbf F_{12}$。$12$ 有唯一内部边界 $1|1$，故其余乘非端点项为 $C_1\otimes C_1$；$21$ 为一块，余乘没有非端点项。直接代入原 $\mathbf F$ 基的切口公式，两份 $\mathbf F_1\otimes\mathbf F_1$ 在差里抵消。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$13254=1\oplus21\oplus21$，只可从块边界位置 $1$ 和 $3$ 作内部切口。相应的后、前两块分别是 $21\oplus21=2143$ 与 $1\oplus21=132$，故
+$$
+\bar\Delta C_{13254}=C_1\otimes C_{2143}+C_{132}\otimes C_{21}.
+$$
+逆置换已经用在定出每个 $C_w$ 的坐标上；进入对偶基后，余乘的系数由 $B_uB_v=B_{u\oplus v}$ 直接读取，只需找出 $u\oplus v=w$，无须再取逆。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+由 $C_1=\mathbf F_1$、$C_{21}=\mathbf F_{21}-\mathbf F_{12}$，四个积用移位洗牌分别为
+$$
+\begin{aligned}
+\mathbf F_1\mathbf F_{21}&=\mathbf F_{132}+\mathbf F_{312}+\mathbf F_{321},\\
+\mathbf F_1\mathbf F_{12}&=\mathbf F_{123}+\mathbf F_{213}+\mathbf F_{231},\\
+\mathbf F_{21}\mathbf F_1&=\mathbf F_{213}+\mathbf F_{231}+\mathbf F_{321},\\
+\mathbf F_{12}\mathbf F_1&=\mathbf F_{123}+\mathbf F_{132}+\mathbf F_{312}.
+\end{aligned}
+$$
+取对应的第一项减第二项再减第三项加第四项，得 $2(\mathbf F_{132}+\mathbf F_{312}-\mathbf F_{213}-\mathbf F_{231})=2(C_{231}-C_{312})$。在特征二时整个交换子为零，两个三次本原基元本身仍是不同基元。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+$\mathbf F_1$ 本原，且 $\mathbf F_1\otimes1$ 与 $1\otimes\mathbf F_1$ 交换，所以在特征 $p$ 有
+$$
+\Delta(\mathbf F_1^p)
+=(\mathbf F_1\otimes1+1\otimes\mathbf F_1)^p
+=\mathbf F_1^p\otimes1+1\otimes\mathbf F_1^p .
+$$
+$p$ 份单字母因子依次用不同的连续值域，全部 $p!$ 个排列各是一次洗牌，故 $\mathbf F_1^p=\sum_{w\in S_p}\mathbf F_w\ne0$，不受 $p!$ 在域中取零的影响。$p\ge2$ 时它当然是正次乘积。推论 36.2 说本原元在 $C_w$ 坐标上由单块张成，而正次乘积在 $B_w$ 坐标上由多块张成；这是两张不同的基，不断言这两个子空间没有公共向量。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+迭代余乘的所有正次输出，按 $n$ 的有序正部件分配，各项系数一。由于 $p$ 只保留大小一和二，$n=1$ 得 $\Phi(d_1)=u$；$n=2$ 有分配 $2$ 与 $1+1$，给 $\Phi(d_2)=v+u\otimes u$。$n=3$ 的可用分配为 $1+2,2+1,1+1+1$，故
+$$
+\Phi(d_3)=u\otimes v+v\otimes u+u\otimes u\otimes u .
+$$
+这些是不同长度的张量，不能把 $u\otimes v$ 与 $v\otimes u$ 并成一个无序项。
+
+</div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+根为二，左孩子一；右孩子四，四的左、右孩子分别是三、五。非平凡子树大小是根的五和右子树的三，故类大小为 $5!/(5\cdot3)=8$。裁到 $[3,5]$，跳过根二，结果原标签根四、左三右五；标准化成根二、左一右三。裁到 $[1,3]$，保留根二与左一，右侧要跳过四再保留三，得到根二、左一右三。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$213$ 与 $231$ 都给根二、左一右三。删掉二后分别余 $13$、$31$，标准化为 $12,21$，一棵是右链，一棵是左链。保留集合 $\{1,3\}$ 不是连续值域，删掉的根把两边都留下了，哪边先出现的信息原树未记。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+单节点先乘 $12$ 的树，置换展开为 $123,213,231$，因此是 $\mathbf P_{T(123)}+\mathbf P_{T(213)}$，后者包含中间两词。反序乘的词为 $123,132,312$，三者分属不同单词类，所以是 $\mathbf P_{T(123)}+\mathbf P_{T(132)}+\mathbf P_{T(312)}$。两积不同。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+从 $c_0=1$ 用递推逐项得到 $c_1=1,c_2=2,c_3=5,c_4=14,c_5=42$。树是平面的，左和右为具有固定身份的两个位置；即使两边同样大，也可以选择不同树形，而且交换两边通常改变整个形状，不应对交换取商。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+七节点树的非平凡子树大小为 $7,3,3$，故类大小 $7!/(7\cdot3\cdot3)=80$。若每个节点至多一个孩子，祖先关系是一条链，插入词只能有一种。若某节点左右子树都非空，其两边任取各自合法词后，至少有“左边全排在右边之前”和“右边全排在左边之前”两种合法交错；把这些次序在该子树之外作同样补全，就得到两个不同的合法全词。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+四个下理想大小分别是零至三，因为根一的右孩子三又有左孩子二，整个祖先关系是链。取根时，余下子树三、二标准化为 $21$；取根和孩子时，前半一、三标准化为 $12$。故 $\Delta V=1\otimes V+V\otimes1+u\otimes L+R\otimes u$。原来的 $(1,2)$ 部分是 $u\otimes L$，交换后变为 $u\otimes R$；$(2,1)$ 部分也相应改变。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$u$ 是本原元，$S(u)=-u$；$R,L$ 的约化余乘都是 $u\otimes u$，所以 $S(R)=-R+u^2=L$，$S(L)=R$。再用正文中 $\Delta Y$ 的内部项：
+
+$$
+ S(Y)=-Y+u(R+L)-(R+L)u=-Y,
+$$
+
+因为 $R+L=u^2$。但是约化余乘的 $(1,2)$ 分量 $u\otimes(R+L)$ 非零，所以 $Y$ 不是本原元。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+只保留一个节点的下理想只能是根三。补集左子树二、一标准化为 $21$，右子树四为单节点。右因子 $Lu$ 是 $\mathbf F_{213}+\mathbf F_{231}+\mathbf F_{321}=Y+\mathbf P_{T(321)}$，故该双次数部分是 $u\otimes(Y+\mathbf P_{T(321)})$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+依次看 $u\otimes R,u\otimes L,R\otimes u,L\otimes u$。若五列系数是 $(a,b,c,d,e)$，约化余乘为零恰要求
+
+$$
+ a+c+d=0,\quad b+c+e=0,\quad a+b+c=0,\quad c+d+e=0.
+$$
+
+解得 $b=d=-a-c$、$e=a$，自由量为 $a,c$。故一组基为 $A-B-D+E$ 与 $Y-B-D$。上述消元没有除以二，特征二只是把减号变成加号，维数仍为二。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+给某树的乘积系数，等于该树余乘中 $u\otimes R$ 的系数。对三字母词，这要求切掉首项后，第二和第三项递增。满足的是 $123,213,312$，分别属于三个树类；其中 $213$ 同类的 $231$ 不满足，不会令该类再多加一。故积为 $\mathbf P_{T(123)}^\vee+Y^\vee+\mathbf P_{T(312)}^\vee$。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$u_\lambda u_\varnothing$ 要求选零子空间，商即整体，所以只当整体为 $\lambda$ 时贡献一。$u_\varnothing u_\lambda$ 要求商为零，这使子空间等于整体，同样只在整体型为 $\lambda$ 时贡献一。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+要商为二维零算子，所选线必须包含整体的 $\operatorname{im}T$。型 $(3)$ 的像有二维所以不可能；型 $(2,1)$ 的像本身是一条线，且在核里，给唯一选择。型 $(1,1,1)$ 的像为零，三维线数为 $q^2+q+1$。因此结果为 $u_{(2,1)}+(q^2+q+1)u_{(1^3)}$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+由 $u_1^2=u_{(2)}+(q+1)u_{(1,1)}$ 以及前题，
+$u_1^3=u_{(3)}+(2q+1)u_{(2,1)}+(q+1)(q^2+q+1)u_{(1^3)}$。对型 $(2,1)$ 先选一条稳定线：若取 $\operatorname{im}T$，商是二维零算子，后面有 $q+1$ 条线可选；其余稳定线位于二维核中，共 $q$ 条，各使商成为二阶块，后面只有一条稳定线。合计 $q+1+q=2q+1$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+单个 $n$ 阶块是循环 $k[t]$ 模 $k[t]/(t^n)$，其子模对应包含 $(t^n)$ 的理想，故每个维数只有唯一子模，完整旗系数一。零算子时可任意选第一条线，再对商做同样的选择，逐维数相乘得到 $\prod_{r=1}^n (q^r-1)/(q-1)$。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+在四维零算子空间中，要求子空间是任一二维平面。先数张成平面的有序线性无关对，共 $(q^4-1)(q^4-q)$；每个平面内这样的有序对有 $(q^2-1)(q^2-q)$。相除为 $(q^2+1)(q^2+q+1)$。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+共轭列长度为 $4,3,1$。$j=1$ 有 $(q^4-q^3)/(q-1)=q^3$ 条，缩去一个一阶块，商为 $(3,2,2)$。$j=2$ 有 $(q^3-q)/(q-1)=q^2+q$ 条，把一个二阶块改为一阶，商为 $(3,2,1,1)$。$j=3$ 剩一条线，把三阶块改为二阶，商为 $(2,2,2,1)$。三数和为四维核中的总线数 $q^3+q^2+q+1$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+这里只有两个二阶块，$\ker T=\operatorname{im}T$ 为二维，且 $T^2=0$。因此任意不变线都落在 $F_2\setminus F_3$ 所描述的层（即包含于 $F_2$ 而非 $F_3$），使两个二阶块里减短一个，商为 $(2,1)$。相应系数 $g^{(2,2)}_{(2,1),(1)}$ 为 $(q^2-1)/(q-1)=q+1$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$(2,1)'=(2,1)$，所以 $P_{(2,1)}=e_2e_1$，中间子空间是一条线 $G_1$，且包含 $\operatorname{im}T$。型 $(2,1)$ 的像恰为一条线，唯一合适；型 $(3)$ 的像为二维，不可能。零算子没有限制，任意一条线都可，共 $q^2+q+1$ 条。于是 $P_{(2,1)}=u_{(2,1)}+(q^2+q+1)e_3$。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+中间 $G_1$ 为二维，条件确是 $\operatorname{im}T\subseteq G_1\subseteq\ker T$，故只考虑平方为零的算子。型 $(2,2)$ 的像与核同为一个二维空间，只此一个选择。型 $(2,1,1)$ 的像一维、核三维，平面对应 $\ker T/\operatorname{im}T$ 中一条线，共 $q+1$ 个。型 $(1^4)$ 有任意二维平面，给 $(q^2+1)(q^2+q+1)$ 个。因此 $e_2^2=u_{(2,2)}+(q+1)u_{(2,1,1)}+(q^2+1)(q^2+q+1)e_4$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+平方公式给 $u_{(2)}=e_1^2-(q+1)e_2$。用上一章立方公式以及 $u_{(2,1)}=e_2e_1-(q^2+q+1)e_3$，得 $u_{(3)}=e_1^3-(2q+1)e_2e_1+q(q^2+q+1)e_3$。同次数的标准单项式组成基，所以表达唯一。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+长度一为 $a,b$，长度二为 $ab$，长度三为 $aab,abb$，长度四为 $aaab,aabb,abbb$。都可逐项比较真后缀；Witt 公式在 $r=2$ 时给 $2,1,2,3$，故列表没有漏项。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+最后的 $a$ 是最小的非空后缀；任何以 $a$ 起头的更长后缀都有它作真前缀，而以 $b$ 起头的更大。去掉后剩 $babab$，最小后缀是 $ab$；再去掉剩 $bab$，最小后缀也是 $ab$；最后只剩 $b$。分解为 $b\cdot ab\cdot ab\cdot a$，确为非递增。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$aab$ 比后缀 $ab,b$ 都小；$abb$ 比 $bb,b$ 都小。第二位即给 $aab<abb$，所以拼接引理说明 $aababb$ 是 Lyndon 词。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+五的非零 Möbius 项给 $L_r(5)=(r^5-r)/5$；六的四个除数对应符号正、负、负、正，给 $L_r(6)=(r^6-r^3-r^2+r)/6$。代入二分别得 $6,9$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+最长的真后缀就是 $ababb$，它确为 Lyndon：比 $babb,bb,b$ 小；和 $abb$ 比前两位同为 $ab$，第三位为 $a$ 而后者为 $b$，仍更小。因此标准切分是 $a\cdot ababb$。$aab\cdot abb$ 虽也是两个顺序合格的 Lyndon 词拼接，但右块不是最长 Lyndon 真后缀，故不取。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$aab$ 的标准切分为 $a\cdot ab$，故 $P_{aab}=[a,[a,b]]=aab-2aba+baa$；$abb$ 为 $ab\cdot b$，故 $P_{abb}=[[a,b],b]=abb-2bab+bba$。两者各自列出的第一个词都严格小于同式其他词，且系数一。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+中间词 $aba$ 的系数 $-2$ 在特征二变零，剩 $P_{aab}=aab+baa$。$P_{abb}$ 同理为 $abb+bba$。二者的最小词不同且系数仍为一，故依然线性独立。项消失并未消去首项。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+最长 Lyndon 真后缀为 $abb$，故 $P_{aabb}=[a,P_{abb}]$。展开得到 $aabb-2abab+2baba-bbaa$（两个 $abba$ 相消）。其中 $aabb$ 仍为最小词。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+$\gcd(2,2)=2$，所以维数为 $(\binom42-\binom21)/4=(6-2)/4=1$，相应 Lyndon 词是 $aabb$。$\gcd(3,1)=1$，维数为 $\binom43/4=1$，相应词为 $aaab$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+前四层自由 Lie 维数依次为 $2,1,2,3$。四个度数一因子有五种有序幂；一个度数二加两个度数一有三种；两个度数二有一种；一个度数三加一个度数一有 $2\cdot2=4$ 种；单个度数四有三种。合计 $5+3+1+4+3=16$，与四字张量的 $2^4$ 个普通词相同。
+
+</div>
+
+## 第四十三章　张量 Hopf 代数的原始元
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+对每个字母分别选择放入左或右张量因子，并在各自因子中保留原顺序。全放一边得 $aba\otimes1+1\otimes aba$；单个字母放在左边共有 $a\otimes ba+b\otimes a^2+a\otimes ab$，单个放在右边给它们的对换。因此
+
+$$
+\Delta(aba)=aba\otimes1+1\otimes aba+
+a\otimes(ba+ab)+(ab+ba)\otimes a+b\otimes a^2+a^2\otimes b.
+$$
+
+反转顺序仍是 $aba$，三次负号给 $S(aba)=-aba$；特征二时负号即正号。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+$z^3,w^9$ 都是原始生成元的迭代三次幂，故它们的和原始。$z^6$ 的混合项 $z^3\otimes z^3$ 系数为 $\binom63=20\equiv2\pmod3$。$z^3w^3$ 的余乘是两个原始公式的乘积，其中 $z^3\otimes w^3$ 的系数为 $1$。后二者不原始。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+四字母位置的普通 Lie 基下标是 $aaab,aabb,abbb$；字长二基是 $[a,b]$，字长一基为 $a,b$。所有符合 $4=2^j\deg b_i$ 的元素给出
+
+$$
+P_{aaab},\quad P_{aabb},\quad P_{abbb},\quad
+[a,b]^2,\quad a^4,\quad b^4.
+$$
+
+后三者不是普通 Lie 元素：$[a,b]^2$ 的 PBW 阶数是二，$a^4,b^4$ 是四，普通 Lie 元素属于 $F_1$。甚至后三者的非零线性组合也不属于 $F_1$，因为同阶首项互不相同。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+令 $c=[a,b]$。它是两个字长二词的非零差（特征二时是和），所以字长二；它同时属于非零的 Lie 基方向，因而 PBW 阶数一。$c^3$ 的最高符号是交换多项式里的 $\overline c^{\,3}$，非零，故阶数三。实际余乘含混合项 $3c^2\otimes c+3c\otimes c^2$。特征三时两项消失；特征零时二者非零，且字长二与四对换的两个双次数不同，不能相消。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+每个次数 $n$ 的 Lie 基方向在原始空间贡献字长 $p^j n$ 的一项，对所有 $j\ge0$ 独立贡献。因此生成函数为 $\sum_{j\ge0}\sum_{n\ge1}L_r(n)t^{np^j}$；对固定总次数只会出现有限项。两字母特征二、字长六时仅 $j=0,1$，Witt 公式给
+
+$$
+L_2(6)=\frac{64-8-4+2}{6}=9,\qquad
+L_2(3)=\frac{8-2}{3}=2.
+$$
+
+故维数为 $11$。
+
+</div>
+
+## 第四十四章　受限包络的截断 PBW 基
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+因为 $[x,x]=0$，先有 $[t x+y,x]=[y,x]$。再套一次括号得到
+$[y,[y,x]]+t[x,[y,x]]$。常数项就是 $s_1$，一次项是 $2s_2$。在特征三中 $-1/2=1$，所以 $s_2=[x,[x,y]]$。从而
+
+$$
+(x+y)^{[3]}=x^{[3]}+y^{[3]}+[y,[y,x]]+[x,[x,y]].
+$$
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+矩阵积满足 $x^2=x,\ xy=y,\ yx=0,\ y^2=0$，所以 $[x,y]=y$。归纳有 $(a x+b y)^m=a^m x+a^{m-1}b y$ 对所有 $m\ge1$ 成立，取 $m=p$ 即知受限幂留在原来的二维子空间，且 $x^{[p]}=x,\ y^{[p]}=0$。截断 PBW 给出基 $\{y^i x^j:0\le i,j<p\}$，故维数 $p^2$。普通包络中的交换关系写成 $xy=yx+y$；不能把矩阵实现中的 $yx=0$ 直接当作泛包络关系。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+普通包络是 $k[X]$，受限包络为 $k[X]/(X^p-\lambda X)$，原始空间仍是 $kX$。若 $\lambda=0$，$X$ 生成幂零理想，商为 $k$；任何常数项非零的元素都有有限几何级数逆元，故这是唯一极大理想。若 $\lambda\ne0$，定义多项式的导数为非零常数 $-\lambda$，所以各不可约因子只出现一次。由中国剩余定理，商是这些不可约因子对应的有限多个域的直积，不要求 $k$ 代数闭。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+按 $y<x$ 排序的基是 $1,y,x,yx$，自然表示将它们送到 $I,E_{12},E_{11},0$。前三个矩阵独立，张成全体上三角二阶矩阵；核恰是 $k\,yx$。$y,x$ 的像独立，因此 Lie 子空间的限制是忠实的，但包络多了非零乘积 $yx$，它在这个具体的矩阵实现中被压成零。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+自由受限性质给出唯一的映射取指定两个字母值。字长二基为 $a^2,[a,b],b^2$；两种平方映到 $e^{[2]}=0$，括号也映到 $[e,e]=0$。另定义普通线性映射：从张量词展开中取 $a,b,a^2$ 的系数之和，再乘 $e$。任意两个原始元余单位为零，故它们的交换子没有一次项；二次项来自它们的一次部分作交换子，而这没有 $a^2$ 系数。所以该映射杀掉全部交换子，是去往交换目标的普通 Lie 同态。它仍将 $a,b$ 各送到 $e$，却把 $a^2$ 送到 $e$ 而不是零，故不受限。
+
+</div>
+
+## 第四十五章题解
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+对任何二重张量 $x$，有
+$(\Delta^J\otimes\operatorname{id})(x)=(J\otimes1)(\Delta\otimes\operatorname{id})(x)(J^{-1}\otimes1)$。代入 $x=J\Delta(h)J^{-1}$ 给
+$$
+ \begin{aligned}
+ (\Delta^J\otimes\operatorname{id})\Delta^J(h)
+ &=(J\otimes1)(\Delta\otimes\operatorname{id})(J)
+ (\Delta\otimes\operatorname{id})\Delta(h)\\
+ &\quad\cdot(\Delta\otimes\operatorname{id})(J^{-1})
+ (J^{-1}\otimes1).
+ \end{aligned}
+$$
+最后两个因子的顺序是 $(\Delta\otimes\operatorname{id})(J^{-1})(J^{-1}\otimes1)$，恰好为左端扭转因子 $T_L$ 的逆。若每个 $h$ 都满足 $J\Delta(h)=\Delta(h)J$，则直接得 $\Delta^J(h)=\Delta(h)$，整个余乘不变。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+两个字符在 $a$ 上的值分别为 $1,-1$，故 $e_+=(1+a)/2,\ e_-=(1-a)/2$。用 $a^2=1$ 直接得 $e_+^2=e_+,e_-^2=e_-,e_+e_-=0$，并且 $1=e_++e_-,a=e_+-e_-$。由 $\Delta(a)=a\otimes a$，
+$$
+ \begin{aligned}
+ \Delta(e_+)
+ &=\tfrac12(1\otimes1+a\otimes a)
+ =e_+\otimes e_++e_-\otimes e_-,\\
+ \Delta(e_-)
+ &=\tfrac12(1\otimes1-a\otimes a)
+ =e_+\otimes e_-+e_-\otimes e_+.
+ \end{aligned}
+$$
+交叉项的符号相消，恰好对应两个字符乘积为指定字符的分解方式。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+在 $\mathbb F_2$ 中，两侧的余循环指数分别为
+$p_1q_2+(p_1+q_1)r_2$ 与 $q_1r_2+p_1(q_2+r_2)$，展开后完全相同。任一变量为零时指数为零，所以这是归一化二阶余循环。每个 $p$ 的逆为自身，所以 $u_p=\sigma(p,p)=(-1)^{p_1p_2}$。它仅在 $p=(1,1)$ 时为负一，其余为一。因此
+$$
+ U=e_{00}+e_{10}+e_{01}-e_{11}
+ =1-2e_{11},\qquad U^{-1}=U
+$$
+（最后一步由 $e_{11}^2=e_{11}$ 得到）。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+若 $G$ 交换，则 $\mathbb CG$ 与其二重张量代数都交换，因此 $J$ 与任意 $\Delta(h)$ 交换，新余乘等于原余乘。乘法、单位及余单位本来就不变。反极公式中 $U$ 是交换代数内的可逆元，所以 $US(h)U^{-1}=S(h)$。故完整 Hopf 结构不改变，不论所用归一化二阶余循环是否上同调平凡。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+原来取平凡余循环 $\sigma_0\equiv1$，即 $J_0=1\otimes1$。令 $t=\sum_\alpha\nu(\alpha)e_\alpha$，则 Fourier 幂等元的余乘公式给
+$$
+ J_\sigma=(t\otimes t)\Delta(t^{-1}).
+$$
+定义 $\Phi(h)=tht^{-1}$，为代数内自同构。对余乘有
+$$
+ \begin{aligned}
+ \Delta^{J_\sigma}(\Phi(h))
+ &=(t\otimes t)\Delta(t^{-1})\Delta(tht^{-1})
+   \Delta(t)(t^{-1}\otimes t^{-1})\\
+ &=(t\otimes t)\Delta(h)(t^{-1}\otimes t^{-1})
+ =(\Phi\otimes\Phi)\Delta(h).
+ \end{aligned}
+$$
+并且 $\varepsilon(t)=\nu(1)=1$，故 $\varepsilon(\Phi(h))=\varepsilon(h)$。因为两侧均为 Hopf 代数，双代数同构自动使反极对应（由卷积逆的唯一性），从而是所求 Hopf 同构。
+
+</div>
+
+## 第四十六章题解
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+取 $r=(1,0,0),s=(0,1,0)$，满足 $r+s=p$。其对应系数为 $c(r,s)=(-1)^{1(1+0)}=-1$，翻转项系数为 $c(s,r)=(-1)^{0(0+0)}=1$。两项属于不同的二重张量基元，系数不相等，所以该余乘的翻转并不等于自身，证实新 Hopf 代数不是余交换的。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+对任一 $s\in\mathbb F_2^3$，$z_rz_s=c(r,s)z_{r+s}$，$z_sz_r=c(s,r)z_{r+s}$。它们对所有 $s$ 相等当且仅当
+$$
+ r_1(s_2+s_3)=s_1(r_2+r_3)\quad\text{在 }\mathbb F_2\text{ 中}.
+$$
+分别取 $s=(0,1,0)$、$(1,0,0)$，得到必要条件 $r_1=0,r_2+r_3=0$；反过来这两个条件立即使等式恒成立。现在设一般中心元素为 $z=\sum_r\lambda_r z_r$。对固定 $s$，中心条件比较 $zz_s$ 与 $z_sz$ 的系数，由于 $r\mapsto r+s$ 为双射，互相不能抵消，故对每个非零 $\lambda_r$ 都要求上述条件对所有 $s$ 成立。满足者仅 $0,(0,1,1)$，故中心恰为它们对应基元所张的二维空间。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+在 $E_+$ 块中将 $E_+,XE_+,YE_+,XYE_+$ 依次映为
+$$
+ I,\quad
+ P=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\quad
+ Q=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+ PQ=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+$$
+直接得 $P^2=Q^2=I,QP=-PQ$，恰与 $X^2=Y^2=1,YX=-XY$ 一致。任意两个基单项的乘积都可以仅用这些关系化简回一个带符号基单项，因此映射在线性延伸后保持乘法。若 $aI+bP+cQ+dPQ=0$，对角给 $a+b=a-b=0$，非对角给 $c+d=c-d=0$，复数域特征零，所以四个系数全为零。四矩阵线性无关并张成四维矩阵代数，故得到代数同构。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+设余代数 $D=D_0\oplus D_1$，且 $g=g_0+g_1$ 群状。$\Delta(g)$ 仅有 $D_0\otimes D_0$ 与 $D_1\otimes D_1$ 中的分量；而 $g\otimes g$ 还分别在 $D_0\otimes D_1,D_1\otimes D_0$ 中含有 $g_0\otimes g_1,g_1\otimes g_0$。若两部分均非零，则这些纯张量均非零且来自不同直和分量，不能消去。因此只能有一个部分非零，且该部分本身满足群状恒等式。十六维例子中 $C_0$ 有八个群状元，$C_1^*$ 为两个二阶全矩阵代数的直和，没有到复数域的保单位同态，故 $C_1$ 没有群状元。原群代数具有十六个群状元，扭转后有八个，少了八个。Hopf 同构必须保持余乘及余单位，故双射群状元集合，因此两 Hopf 代数不可能同构。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+原张量的作用元是 $\Delta(h)$，目标扭转张量的作用元为 $\Delta^J(h)$。因为
+$J\Delta(h)=\Delta^J(h)J$，从原张量到扭转张量的正确结构映射是 $J$；$J^{-1}$ 则是逆向映射。左结合时先把前两因子的原张量映到扭转张量，再把这一模与第三因子合并，其三重张量作用元为
+$$
+ (\Delta^J\otimes\operatorname{id})(J)(J\otimes1)
+ =(J\otimes1)(\Delta\otimes\operatorname{id})(J).
+$$
+右结合相应为 $(1\otimes J)(\operatorname{id}\otimes\Delta)(J)$。归一化扭转方程正是二者相等；因此两种结合方式对应的张量结构映射一致。
+
+</div>
+
+## 第四十七章题解
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+翻转二重张量因子是代数自同构，所以 $R_{21}=J(J_{21})^{-1}$；进而
+$$
+ R_{21}R=J(J_{21})^{-1}J_{21}J^{-1}=1\otimes1.
+$$
+设 $x\in V\otimes_J W$。由共轭关系 $R\Delta^J(h)=\Delta^{J,\mathrm{op}}(h)R$，有
+$$
+ c_{V,W}(\Delta^J(h)x)
+ =\tau\big(\Delta^{J,\mathrm{op}}(h)Rx\big)
+ =\Delta^J(h)\tau(Rx)
+ =\Delta^J(h)c_{V,W}(x).
+$$
+第二步用到了翻转后两项模作用也交换位置。故 $c_{V,W}$ 是模同态，且 $R$ 与翻转都可逆；此外 $R_{21}R=1$ 直接给两次编织为恒等。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+记 $\widetilde\Delta=\Delta^J$，第一条恒等式为 $(\widetilde\Delta\otimes\operatorname{id})(R)=R_{13}R_{23}$。将三重张量的头两个位置交换，左侧成为 $(\widetilde\Delta^{\mathrm{op}}\otimes\operatorname{id})(R)$，而右侧因交换位置使 $R_{13}$ 变成 $R_{23}$、使 $R_{23}$ 变成 $R_{13}$。张量位置交换是代数自同构，故乘积次序不反转，所得为 $R_{23}R_{13}$。另一方面共轭恒等式给
+$$
+ (\widetilde\Delta^{\mathrm{op}}\otimes\operatorname{id})(R)
+ =R_{12}(\widetilde\Delta\otimes\operatorname{id})(R)R_{12}^{-1}
+ =R_{12}R_{13}R_{23}R_{12}^{-1}.
+$$
+令两式相等并右乘 $R_{12}$，即得 $R_{12}R_{13}R_{23}=R_{23}R_{13}R_{12}$。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+若要求对所有 $q$ 有 $b(p,q)=1$，取 $q=(0,1,0)$ 得 $p_1=0$，取 $q=(1,0,0)$ 得 $p_2=0$。反过来，当这两个坐标都为零时指数对所有 $q$ 为零，所以全部这样的 $p$ 为 $(0,0,0),(0,0,1)$。其次
+$$
+ (p_1+p'_1)q_2+(p_2+p'_2)q_1
+ =(p_1q_2+p_2q_1)+(p'_1q_2+p'_2q_1)
+$$
+在 $\mathbb F_2$ 中成立，将其作为 $(-1)$ 的指数即给所求乘性。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+按题目所给顺序，$c_{V,V}$ 的矩阵为
+$$
+ C=\begin{pmatrix}
+ 1&0&0&0\\
+ 0&0&-1&0\\
+ 0&-1&0&0\\
+ 0&0&0&1
+ \end{pmatrix}.
+$$
+因此 $C^2=I_4,\operatorname{Tr}C=2$。因复数域特征零，$C^2=I$ 意味着 $C$ 可对角化且特征值只可能为 $\pm1$；正负重数满足 $m_++m_-=4,\ m_+-m_-=2$，求得 $m_+=3,m_-=1$。具体正空间由两个纯张量与两个混合张量的差张成，负空间由混合张量的和张成，这与直接计算矩阵一致。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+令 $a(\alpha,\beta)=\nu(\alpha)\nu(\beta)/\nu(\alpha\beta)$。因为 $X$ 交换，$a(\beta,\alpha)=a(\alpha,\beta)$，所以
+$$
+ b'(\alpha,\beta)
+ =\frac{\sigma'(\beta,\alpha)}{\sigma'(\alpha,\beta)}
+ =\frac{a(\beta,\alpha)}{a(\alpha,\beta)}
+   \frac{\sigma(\beta,\alpha)}{\sigma(\alpha,\beta)}
+ =b(\alpha,\beta).
+$$
+用到交换性的位置正是 $\alpha\beta=\beta\alpha$，这使得两侧余边界分母相同；若群不交换，不能直接断言该比率为一。
+
+</div>
+
+## 第四十八章题解
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+给两个张量元 $J,L\in H\otimes H$，分别对应泛函 $\omega,\theta$。由 $\Delta_B$ 与 $H$ 的乘法对偶，
+$$
+ (\omega*\theta)(f,g)=
+ \sum\langle f_1\otimes g_1,J\rangle
+ \langle f_2\otimes g_2,L\rangle
+ =\langle f\otimes g,JL\rangle.
+$$
+现在假定 $\omega$ 有双侧卷积逆 $\overline\omega$，令 $L$ 为它对应的张量元。因卷积单位 $\varepsilon_B\otimes\varepsilon_B$ 对应 $1_H\otimes1_H$，所以 $JL$ 与 $LJ$ 的每一个张量配对都等于单位元的配对。有限维性保证非退化，故 $JL=LJ=1_H\otimes1_H$，即 $J$ 可逆且 $L=J^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+先由归一化及卷积逆知 $\overline\omega(1_B,f)=\varepsilon_B(f)$，因为与 $\omega(1_B,-)=\varepsilon_B$ 的卷积逆必须是 $\varepsilon_B$；同理 $\overline\omega(f,1_B)=\varepsilon_B(f)$。由 $\Delta_B(1_B)=1_B\otimes1_B$ 给
+$$
+ 1_B\star f=\sum\varepsilon_B(f_1) f_2\varepsilon_B(f_3)=f,
+$$
+另一侧同理。对新乘积作用原余单位，由它对旧乘积的乘法性得到
+$$
+ \begin{aligned}
+ \varepsilon_B(f\star g)
+ &=\sum\omega(f_1,g_1)\varepsilon_B(f_2)\varepsilon_B(g_2)
+          \overline\omega(f_3,g_3)\\
+ &=\sum\omega(f_1,g_1)\overline\omega(f_2,g_2)
+ =\varepsilon_B(f)\varepsilon_B(g).
+ \end{aligned}
+$$
+第二步由余单位恒等式，第三步正是卷积逆关系。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+在普通群代数中，$\Delta_B^{(2)}(g)=g\otimes g\otimes g$，$h$ 也类似。卷积逆恒等式对群状元只有单项，给 $\omega(g,h)\overline\omega(g,h)=1$。故新乘积公式化为
+$$
+ g\star h=\omega(g,h)\,gh\,\overline\omega(g,h)=gh.
+$$
+群状元 $g,h$ 各自是群代数的一组基，因此由双线性性新乘法与原乘法处处一致。这与群代数余乘扭转可改变余乘并不矛盾，因为此处讨论的是普通群代数自身的标量乘法余循环变形。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+对 $t=s=1$，扭曲系数为 $(-1)^{p_1(q_2+q_3)}$。因此
+$$
+ f_{p,1}\star f_{q,1}=-f_{p+q,1},\qquad
+ f_{q,1}\star f_{p,1}=f_{p+q,1}.
+$$
+两者不同，显示新乘法不交换。若 $t=0,s=1$，乘积公式中的 $\delta_{t,s}$ 为零，故 $f_{p,0}\star f_{q,1}=0$。两个陪集分量彼此乘积为零，但其中第二个分量内部是非交换代数。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+将余乘展开为 $\sum_{v+w=t} f_{p,v}\otimes f_{T^vp,w}$，则
+$$
+ \sum_{v+w=t}\frac{u_p}{u_{T^vp}} f_{T^vp,v}\star f_{T^vp,w}
+$$
+是所求左卷积。当 $t=1$，可能 $(v,w)=(0,1),(1,0)$，始终不同，因此每项均为零，恰好等于 $\varepsilon_B(f_{p,1})1_B=0$。当 $t=0$，两项来自 $(0,0)$ 与 $(1,1)$。前一项为 $f_{0,0}$，系数一。后一项的系数为
+$$
+ \frac{u_p}{u_{Tp}}\frac{\sigma(Tp,Tp)}{\sigma(p,p)}
+ =\frac{u_p}{u_{Tp}}\frac{u_{Tp}}{u_p}=1,
+$$
+故为 $f_{0,1}$。总和 $f_{0,0}+f_{0,1}$ 正是单位，而 $\varepsilon_B(f_{p,0})=1$。因此左反极卷积恒等式在全部基元上成立。
+
+</div>

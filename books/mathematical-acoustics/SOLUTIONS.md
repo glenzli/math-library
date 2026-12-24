@@ -939,3 +939,684 @@ $$
 **19.5。** 一条声线在时间 $t$ 内经过的总距离是 $ct$；若它共撞壁 $N_t$ 次，可拆成未必完整的首尾段和中间若干整弦，至多 $N_t+1$ 段。每一段都不超过房间直径 $D$，故 $ct\le(N_t+1)D$。由于 $\log r<0$，有 $r^{N_t}\le r^{ct/D-1}$，对初始相点取平均即得上界。球室直径为 $2R$，定理 19.3 给相同的指数率 $\gamma=c[-\log r]/D$，且有 $C t^{-1}e^{-\gamma t}$ 的下界。对任何更快的指数率 $\gamma'>\gamma$，这个下界与 $e^{-\gamma't}$ 的比值趋于无穷，所以没有固定前因子能让较快指数统一作为上界。
 
 </div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+方格内 $R=W/\pi=\sqrt2$。D 允许的正整数下标只有 $(1,1)$，故每格计数为 $1$；N 还允许 $(0,0),(1,0),(0,1)$，因此每格计数为 $4$。对 L 形的两种外墙，都有
+$$
+ 3\le N_B^\Omega(\pi\sqrt2)\le 12.
+$$
+真正面积为 $3$，且 $v_2/(2\pi)^2=1/(4\pi)$、波速为 $1$，因此高频计数是 $3W^2/(4\pi)+O(W)$。具体有限频率的夹逼不能直接用这个渐近主项代替。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+N 空间比 D 多数至少一个坐标为零的下标。在两条非负坐标轴上分别新增 $1,\ldots,\lfloor W/\pi\rfloor$ 的正下标，原点只数一次，所以差为
+$$
+ 1+2\lfloor W/\pi\rfloor.
+$$
+若 $W/\pi$ 为整数 $m>0$，两轴上 $(m,0)$ 和 $(0,m)$ 的频率恰好等于 $W$，给出的公式都将它们纳入，因为按 $\omega\le W$ 数。若 $W=0$，只有 N 的原点一项。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+设总容积为 $V$，共同因子 $v_3/(2\pi)^3$ 可约去。不均匀房间的速度加权容积是
+$$
+ \frac V2\left(c^{-3}+(2c)^{-3}\right)=\frac{9V}{16c^3},
+$$
+匀速比较房间则为 $V(3c/2)^{-3}=8V/(27c^3)$。故不均匀主系数除以匀速主系数为 $243/128$。慢速格的影响不能用与快格做算术平均而抵掉。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+令 $\Omega_1=(0,1)^2\cup((2,3)\times(0,1))$，$\Omega_2=(0,3)\times(0,1)$。N 的零本征函数满足 $\nabla u=0$，即在每个连通分支各自为常数。故小域有两个独立零模，大矩形只有一个。命题 20.2 比的是固定房间的高频主项，零频这一个差不产生 $W^d$ 的变化。D 的放大不等式利用 $H^1_0$ 的延零；在被并入的缝隙处，N 模的常数延零会跳跃，通常不在大域的 $H^1$ 中。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+圆环面积是 $\pi(R^2-r^2)$。在常数波速 $c$ 下，由推论得到
+$$
+ N_{\mathrm D}(W)=\frac{R^2-r^2}{4c^2}W^2+o(W^2).
+$$
+网格内外近似的误差集合都离两条圆周不超过 $\delta=\sqrt2h$。对足够小的 $h$，半径 $s\in\{r,R\}$ 的这条邻带面积为 $\pi[(s+\delta)^2-(s-\delta)^2]=4\pi s\delta$。于是体积误差为 $O(h)$。但乘上主项的 $W^2$ 后，误差为 $O(hW^2)$；同时切缝越来越多，小格误差常数也不保持固定。具体地从单位格胞估计，每小格的余项为 $O(1+hW)$，$O(h^{-2})$ 个小格给 $O(h^{-2}+W/h)$。合起来取 $h=W^{-1/2}$ 可得 $O(W^{3/2})$ 的一条粗界，不足以给出 $O(W)$。这不排除用别的方法得到更好的余项。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+取 $\eta=1/2$，右端的相位因子为 $(-1)^m$。正负半整数成对，所以用 (21.2) 的一半：
+$$
+ Z_{L,\mathrm{DN}}(t)
+ =\frac L{\sqrt{4\pi t}}\left(1-2e^{-L^2/t}
+ +O(e^{-4L^2/t})\right).
+$$
+第一个指数修正来自 $m=\pm1$，各符号为负。其余 $|m|\ge2$ 有 $m^2\ge4+(|m|-2)$，以几何级数求和得到括号内的界。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+全 N 的热迹代数部分为 $(L\rho+1/2)^2=L^2\rho^2+L\rho+1/4$；全 D 的部分为 $(L\rho-1/2)^2=L^2\rho^2-L\rho+1/4$。相减时面积项和角点常数项消掉，墙项相减为 $2L\rho$。直接用 $Z_{L,\mathrm{NN}}-Z_{L,\mathrm{DD}}=1$ 还有
+$$
+ Z_{L,\mathrm{NN}}^2-Z_{L,\mathrm{DD}}^2
+ =Z_{L,\mathrm{NN}}+Z_{L,\mathrm{DD}}
+ =2L\rho+O_L(t^{-1/2}e^{-L^2/t}),
+$$
+给出同样的代数项与更细的差值余项。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+三个因子为 $2\rho,\ 3\rho+1/2,\ 4\rho-1/2$，乘积为
+$$
+ 24\rho^3+\rho^2-\tfrac12\rho.
+$$
+第一个方向的两面墙各为 $3\cdot4=12$，一正一负抵消；第二个方向两面 N 墙面积共 $2(2\cdot4)=16$；第三个方向两面 D 墙面积共 $2(2\cdot3)=12$。净带符号面积是 $4$，除以 $4$ 恰为 $\rho^2$ 的系数 $1$。第一对的端点常数为零，因此无角点常数项。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+题目使用的是角频率平方，不是波数平方。因为 $\omega^2=4\lambda$，应把热参数设为 $t=4\tau$，此时 $\rho=(16\pi\tau)^{-1/2}$。代数三项为
+$$
+ (\rho+\tfrac12)^2
+ =\frac1{16\pi\tau}+\frac1{4\sqrt{\pi\tau}}+\frac14.
+$$
+前两项依次对应面积与全 N 四面墙，最后一项来自四个正号角点。余项由定理给出 $O(\tau^{-1}e^{-1/(4\tau)})$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+第一种布置的两个因子是 $\rho+1/2$ 与 $\rho-1/2$，代数部分为 $\rho^2-1/4$；第二种两个因子都是 $\rho$，代数部分为 $\rho^2$。面积项都为 $\rho^2$，各有两条单位长度的 N 与 D 墙，故墙项都消失。第一种四个角都由一 D 一 N 相接，各角贡献 $-1/16$；第二种四角中同号与异号搭配各有两个，贡献相互抵消。这是单独的墙面积合计看不到、但角项能区分的信息。
+
+</div>
+
+## 第二十二章
+
+[返回第二十二章习题](22_robin_end_conditions_and_exact_phase_quantization.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1。** 第零支满足 $k_0L=\arctan(h/k_0)$，故 $0<k_0<\pi/(2L)$；存在唯一根已由相位函数的递增性保证。由于 $h/k_0\ge 2Lh/\pi\to\infty$，右边趋于 $\pi/2$，所以 $k_0\to\pi/(2L)$。这正是两端一硬一零压时的最低波数，不是双零压的 $\pi/L$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2。** 若 $\lambda=0$，能量式右端三个非负项之和为零，先得 $u'=0$，所以 $u$ 常数；若任一 $h_i>0$，还迫使这个常数为零，不成模态。只有 $h_0=h_L=0$ 时非零常函数满足条件。此时两相位均为零，正根为 $k_n=n\pi/L$（$n\ge1$），左端硬条件取余弦解，故对应函数可取 $\cos(n\pi x/L)$；常数单独对应 $n=0$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3。** 设 $\lambda_0=k_0^2$，$h>0$ 小时由常函数的试探界有 $\lambda_0\le2h/L$。三角方程给
+$$
+\lambda_0=h^2+2h k_0\cot(k_0L)
+=\frac{2h}{L}+h^2-\frac{2hL}{3}\lambda_0+O(h^3).
+$$
+第一次估计给 $\lambda_0=2h/L+O(h^2)$；放回右侧含 $\lambda_0$ 的项，得 $\lambda_0=2h/L-h^2/3+O(h^3)$，正是式（22.4）在 $H=2h$、$h_0h_L=h^2$ 时的值。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4。** 命题 22.3 给 $\lambda_n-\kappa_n^2=2h/L+O(n^{-2})$，极限为 $2h/L$。平方差是 $(k_n-\kappa_n)(k_n+\kappa_n)$：第一因子约为 $h/(L\kappa_n)$，第二因子约为 $2\kappa_n$，一个变小、一个变大，积有有限的非零极限。波数本身趋近不要求波数平方的差也趋零。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5。** 对 $G(k_n)=n\pi$ 直接隐式求导，给
+$$
+\frac{\partial k_n}{\partial h_0}=
+\frac{k_n/(k_n^2+h_0^2)}
+{L+h_0/(k_n^2+h_0^2)+h_L/(k_n^2+h_L^2)} >0 .
+$$
+因而在任一正根分支上增大左端参数会升高波数；$h_0=0$ 的正根也可取右导数。全硬边界的零根不属于此公式的适用对象，应使用最低特征值的弱端点展开。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章习题](23_robin_heat_traces_and_weighted_wall_corrections.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1。** 两种边界的参数和都为 $2h$，所以式（23.1）中 $\sqrt t$ 的系数都为 $-2h/\sqrt\pi$。最低特征值则还含乘积项。用式（22.4），对 $(h,h)$ 有 $2h/L-h^2/3+O(h^3)$，对 $(2h,0)$ 有 $2h/L-4h^2/3+O(h^3)$；前者比后者高 $h^2+O(h^3)$。因此这一阶热迹相同，不保证低模相同。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2。** 此时 $B=6hL^2$，故所要抵消的系数是 $3L/(8\sqrt\pi)-6hL^2/(4\pi^{3/2})$。令它为零，得到 $h=\pi/(4L)>0$。抵消只涉及这一阶的正棱项和负墙响应，并非与全硬壁相等；全硬壁的此项本来是正值，且全硬壁含零模，正参数房间并无零模。弱形式的极小极大比较还给各谱值都不低于硬壁谱，故对固定 $t>0$ 其整份热迹也不同。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3。** 两个首项相乘给 $L_1L_2/(4\pi t)$。一个首项乘另一份的 $1/2$，合计给 $(L_1+L_2)t^{-1/2}/(4\sqrt\pi)$。常数来自两个常数相乘及一个首项乘另一份的 $\sqrt t$ 项，因此总展开为
+$$
+\frac{L_1L_2}{4\pi}t^{-1}
++\frac{L_1+L_2}{4\sqrt\pi}t^{-1/2}
++\frac14-\frac{L_1H_2+L_2H_1}{2\pi}+O(\sqrt t).
+$$
+例如 $H_1$ 配的是垂直于第一坐标轴的两边长度 $L_2$，所以交叉方向不是记号错误，而是墙长加权。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4。** 左端相位恒零，右端趋于 $\pi/2$，故 $k_n\to(n+1/2)\pi/L$。用 $e^{-t(n\pi/L)^2}$ 作固定 $t$ 的可和控制项，热迹趋于一硬一零压的混合热迹。若先取 $t$ 小且右端参数固定有限，扣主项后得到常数 $1/2$；若先让右端参数趋无穷，混合热迹的常数是 $0$（命题 21.1）。所以两种顺序仍不同，但不是双强边界情形的 $1/2$ 与 $-1/2$。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5。** 房间几何未改，$V=24$、$S=52$。甲的唯一带参数墙面积为 $3\cdot4=12$，故 $B=2h\cdot12=24h$；乙的相应面积是 $2\cdot4=8$，故 $B=3h\cdot8=24h$。因此两方案的三个系数都是
+$$
+\frac{24}{(4\pi)^{3/2}},\qquad\frac{52}{16\pi},\qquad
+\frac9{8\sqrt\pi}-\frac{6h}{\pi^{3/2}}.
+$$
+在这一阶已知几何时，可以恢复总的面积加权参数 $B$，却不能由它区分墙的具体方向、位置或各参数分配；这里没有声称整条谱也相同。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章](24_waveguide_cutoffs_and_modal_power.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 写 $b=2h$ 后，$\lambda_{mn}=(\pi/h)^2(m^2/4+n^2)$。最小的正值由 $(m,n)=(1,0)$ 取到，截止频率为 $\pi c/(2h)$。下一个不同正值是 $(\pi/h)^2$，由 $(2,0)$ 与 $(0,1)$ 同时取到，截止频率为 $\pi c/h$。它们具有相同阈值，但在截面上仍是两个正交图案。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 有 $(\omega/c)^2-\lambda_j=\lambda_j/4$，所以 $q_j=\sqrt{\lambda_j}/2$。因此相速度 $\omega/q_j=\sqrt5\,c$，而由 (24.4)，群速度 $c^2q_j/\omega=c/\sqrt5$。两者的乘积为 $c^2$；这里相速度大于 $c$ 并不推出群速度也大于 $c$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 模态幅值以 $e^{-\kappa x}$ 变化，故降到入口一半发生在 $x=(\log 2)/\kappa$。这一支的导纳是 $-\mathrm i\kappa/(\rho\omega)$，所以 $\tfrac12\operatorname{Re}(P\overline{U_x})=0$，在该截面和其他任何截面都没有平均纵向功率。半幅衰减读的是压力，不是原有的实功率减半。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 记正交归一的截面振型为 $\phi_1,\phi_2$。压力为 $a e^{-\mathrm i q x}\phi_1+b e^{-\kappa x}\phi_2$；速度的两项分别乘 $q/(\rho\omega)$ 和 $-\mathrm i\kappa/(\rho\omega)$。在 $\frac12\int_D P\overline{U_x}\,dA$ 里，两份交叉项因 $\int_D\phi_1\overline{\phi_2}\,dA=0$ 消失。第二个对角项纯虚，故取实部后只剩 $q|a|^2/(2\rho\omega)$，没有 $b$ 的贡献。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 因 $\lambda_j=(\omega_j/c)^2$，
+$$
+q_j=\frac{\sqrt{2\omega_j\epsilon+\epsilon^2}}{c}
+ \sim\frac{\sqrt{2\omega_j\epsilon}}{c},\qquad
+v_g=\frac{c^2q_j}{\omega}
+ \sim c\sqrt{\frac{2\epsilon}{\omega_j}}.
+$$
+当 $\epsilon=0$，纵向方程是 $p_j''=0$，解为常数加线性项，在半无限管中有界只保留常数。它的纵向速度为零，与传播支趋近截止时导纳趋零相符。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章](25_waveguide_mode_matching_and_evanescent_slab.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 常数模态的纵向波数为 $q_s=\omega/c_s$，因此 $Y_s=1/(\rho_s c_s)=1/Z_s$。将这个倒数代入 (25.1)，得
+$$
+R=\frac{Z_2-Z_1}{Z_2+Z_1},\qquad T=\frac{2Z_2}{Z_2+Z_1}.
+$$
+这与第三章法向平面波的结果相同；横向振型非零时才必须用改变过的纵向波数与导纳。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** $Y_2/Y_1=-\mathrm i$，所以 $R=(1+\mathrm i)/(1-\mathrm i)=\mathrm i$，$T=2/(1-\mathrm i)=1+\mathrm i$。其模分别为 $1,\sqrt2$。右面的导纳纯虚，故功率透射率为零，反射功率比例为一。透射压力的模大于入射压力，只表示界面附近有一个较大的衰减场；该场的压力和速度不同时达到同向极值，不输出平均功率。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 当 $B=Y_0$，式 (25.4) 变成 $1/[1+\sinh^2(\kappa d)]=\operatorname{sech}^2(\kappa d)$。代入 $\cosh(\log2)=(2+1/2)/2=5/4$，得功率透射率 $16/25$。若把相同材料一直延伸到右方无穷远，只保留一支衰减解，功率透射率反而为零；有限厚度与右边的再次匹配是这里产生透射的条件。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 当 $d\to\infty$，$\sinh^2(\kappa d)\sim e^{2\kappa d}/4$。式 (25.4) 分母的常数 $1$ 相对这一增长项可略去，故
+$$
+\mathcal T_d\sim
+\frac{16}{(B/Y_0+Y_0/B)^2}\,e^{-2\kappa d}.
+$$
+功率的指数率是 $\kappa$ 的两倍，这与场的幅值自身不是同一个指数率。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 此时 $B/Y_0\to0$，而 $Y_0/B$ 按 $1/\kappa$ 增大；与之相乘的 $\sinh(\kappa d)\sim\kappa d$ 刚好抵消这一小参数。因此
+$$
+\mathcal T_d\longrightarrow
+\frac{1}{1+(Y_{0,c}\rho_{\rm s}\omega_c d/2)^2}.
+$$
+虽然 $\sinh(\kappa d)$ 单独趋零，连着导纳比的乘积并不必趋零，所以不能先设 $\kappa=B=0$ 后按两项各自的数值猜透射率。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章](26_baffled_apertures_and_far_field_directivity.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 在 (26.1) 令新变量 $u=y-b$，得 $p_b(x,z)=p(x-b,z)$，即完整声场随振膜平移。远场变换中有
+$$
+V_b(k\sigma)=e^{\mathrm ik\sigma\cdot b}V(k\sigma).
+$$
+相位因子随方向变，但模为一。因此不同的整体平移可以有完全相同的远场幅值；这不表示近场或复声压也相同。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 在沿长边的主平面内，(26.5) 的第一因子在 $\sin\theta=\lambda/(4\lambda)=1/4$ 首次为零，故 $\theta=\arcsin(1/4)$，约为 $14.48$ 度。沿短边时最大参数为 $k(\lambda/2)/2=\pi/2$，还没到第一个非零根 $\pi$，所以连掠射极限也没有零点。两条主平面不同，与驱动速度是否同相无关。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 利用平移相位，变换为
+$$
+V(k\sigma)\left[e^{\mathrm ikds_1/2}-e^{-\mathrm ikds_1/2}\right]
+=2\mathrm iV(k\sigma)\sin(kds_1/2).
+$$
+它总在法线方向 $s_1=0$ 相消。第一主平面取 $s_1=\sin\theta>0$，阵列因子的首个额外零点满足 $\sin\theta=\lambda/d$；若 $d>\lambda$，它在 $\theta=\arcsin(\lambda/d)$，若相等则只在掠射边界，若 $d<\lambda$ 连边界也没有额外零点。原振膜自己的方向因子可能另有零点，不应与这个平移差造成的零点合并计数。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 归一化到 $\|g\|_1$ 后，误差界为 $(1+ka/2)/(r/a-1)$。在两处分别为 $4/19\approx0.211$ 和 $4/99\approx0.0404$。第二处能保证对 $\|g\|_1$ 的绝对误差小于百分之五；在任何远场零点，$V(k\sigma)=0$，对它谈相对误差没有定义。所以哪怕第二个界很小，也不能保证该方向有限距离的压力恰为零。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 由于零阶积分为零，指数的 Taylor 余项在支撑上统一可控，故 $V(k\sigma)=\mathrm ik\,\sigma\cdot\boldsymbol m+O(k^2)$。半球内 $s_1,s_2$ 的平方积分各为 $2\pi/3$，对称性使交叉积分为零。于是
+$$
+\mathcal P=\frac{\rho c\,k^4}{12\pi}|\boldsymbol m|^2+O(k^5).
+$$
+若矩也为零，则直接用统一 $V=O(k^2)$ 得 $\mathcal P=O(k^6)$。这里的语句是对固定的 $g$ 极限成立，不能让 $g$ 的振幅随 $k$ 无界变动还沿用同一个余项常数。
+
+</div>
+
+## 第二十七章
+
+[返回第二十七章](27_circular_piston_radiation_impedance.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 在 (27.2) 令 $z$ 下降到零，得
+$$
+\frac{p(0,0^+)}{g_0}=\rho c(1-e^{-\mathrm iK})
+=\rho c\bigl[K^2/2+O(K^4)+\mathrm i(K+O(K^3))\bigr].
+$$
+面平均阻抗的实部首项也为 $\rho c K^2/2$，但虚部线性系数是 $\rho c\,8/(3\pi)$，而中心系数是 $\rho c$。所以只测中心尤其不能把它当成整个振膜的惯性负载。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 由弦长矩，$I_1/I_0=1/4$、$I_2/I_0=1/8$，所以
+$$
+D_0(q)=1-\frac{q^2}{8}+\frac{q^4}{192}+O(q^6),\qquad
+|D_0(q)|^2=1-\frac{q^2}{4}+\frac{5q^4}{192}+O(q^6).
+$$
+同一半径与频率下正面 $q=0$，归一化为一。掠射方向 $q=K$，比正面少 $K^2/4+O(K^4)$；$\sin\theta=1/2$ 的方向 $q=K/2$，只少 $K^2/16+O(K^4)$。这个比较是功率强度比，不是压力振幅比。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 独立取 $y,y'$ 均匀布在同一圆盘，均值为零，且各自的 $\mathbb E|y|^2=a^2/2$，故 $\mathbb E|y-y'|^2=a^2$。在 (27.3) 的原双重积分中，以 $\sin(ks)/s=k-k^3s^2/6+O(k^5s^4)$ 总成实部，得
+$$
+\frac{R}{\rho c}=\frac{k^2S}{2\pi}
+ -\frac{k^4Sa^2}{12\pi}+O(K^6)
+=\frac{K^2}{2}-\frac{K^4}{12}+O(K^6).
+$$
+虚部先让 $\cos(ks)$ 取一，用 (27.5) 得 $k(8a^3/3)/S=8K/(3\pi)$。余项有 $\cos(ks)-1=O(k^2s^2)$，而 $s\le 2a$，故是 $O(K^3)$。这一算式只用圆盘的矩和重合面积，不用特殊函数表。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 用 $D_0(q)^2=1-q^2/4+O(q^4)$ 及 $\int_0^{\pi/2}\sin^3\theta\,d\theta=2/3$，(27.8) 给
+$$
+\frac{R}{\rho c}=\frac{K^2}{2}\left(1-\frac{K^2}{6}+O(K^4)\right).
+$$
+于是 $Q=2+K^2/3+O(K^4)$，零频的参照因子为二，说明基准使用了全空间均匀源。如果基准只均匀向前半空间辐射，相同功率的基准声强大一倍，$Q$ 应改为 $1+K^2/6+O(K^4)$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 对同一振膜和速度，功率为 $S|g_0|^2R/2$，而 $R$ 的首项随 $\omega^2$ 变化，故把频率减半后，新旧比为 $1/4+O(K^2)$（$K$ 指原频率的无量纲数）。同时
+$$
+S\,\mathrm iX
+=\mathrm i\omega \frac{8\rho Sa}{3\pi}
++\mathrm i\rho c S\,O(K^3).
+$$
+因此有效附加质量为 $8\rho Sa/(3\pi)=8\rho a^3/3$。相量惯性力与速度相位相差四分之一周期，不应把这个质量解释成额外的有功功率。
+
+</div>
+
+## 第二十八章
+
+[返回第二十八章](28_viscous_slit_admittance_and_wall_layer.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 零频方程为 $\mu u''=-G$，补上两个零壁值即得 $u(x)=G(a^2-x^2)/(2\mu)$。其平均值是 $U=Ga^2/(3\mu)$，于是 $Z=3\mu/a^2$，是实的正值。式 (28.5) 中虚部的一阶项趋零、余项也趋零，实部恰有上述极限。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** 在非零驱动下，$|U|^2>0$。从 (28.4) 除以 $|U|^2$，实部为 $\mu\langle|u_x|^2\rangle/|U|^2>0$（壁面为零、内部不恒零），对应真实功率损失；虚部为 $-\omega\rho_0\langle|u|^2\rangle/|U|^2<0$，对应在 $e^{-\mathrm i\omega t}$ 约定下的惯性项。反换时间因子时，复幅值关系是原关系的共轭，$Z$ 的实部不变、虚部翻号；物理耗散没有随记号改变。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** $u_x=-Gx/\mu$，所以
+$$
+\mu\langle|u_x|^2\rangle
+=\frac{|G|^2}{\mu}\langle x^2\rangle
+=\frac{|G|^2 a^2}{3\mu}=G\overline U .
+$$
+稳态关系中没有惯性虚部。若只把这个结果用于随时间正弦变动的准稳近似，周期平均后的耗散还应乘 $1/2$；这里的式子保留的是题设的幅值算术约定。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** 微分 (28.2) 得 $u_x(a)=-\mathrm iGq\tanh(qa)/(\omega\rho_0)$。由于 $\mu\mathrm i/(\omega\rho_0)=1/q^2$，有
+$$
+\mu u_x(a)=-\frac{G}{q}\tanh(qa)\ \longrightarrow\ -Ga.
+$$
+上壁外法向为 $+\partial_x$ 时，这就是轴向牵引分量；取反法向后同一个应力张量给出的牵引变号，极限成为 $+Ga$。这不是把动力黏度或压力梯度的符号改掉。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 固定平均速度时 $G/U=3\mu/a^2$，所以 $a$ 减半需四倍梯度。固定单位缝宽流率时 $G/Q=3\mu/(2a^3)$，所以需八倍梯度。差的一倍来自缝宽也减半：为了保持同一总体流率，已经被挤窄的截面还必须把平均速度提高一倍。
+
+</div>
+
+## 第二十九章
+
+[返回第二十九章](29_thermoviscous_slit_compressibility_and_dispersion.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** $f_t\to1$ 给 $C_{\rm eff}\to1/P_0$，$f_t\to0$ 给 $C_{\rm eff}\to1/(\gamma P_0)$，所以等温与绝热压缩率之比为 $\gamma$。根据 $\langle\varrho\rangle/\rho_0=C_{\rm eff}P$，同幅度的压强扰动下，等温极限的平均密度响应幅度更大。能把热及时传给壁，就不会像绝热时那样因温升增加压力，固定压力因而可以多压入一些质量。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** $\nu=\alpha$ 时 $\delta_v=\delta_t$，式 (29.4) 的衰减首项系数由只计黏性时的 $\delta_v$ 变为 $\delta_v+(\gamma-1)\delta_v=\gamma\delta_v$。故两者比为 $7/5$。这是薄层展开的**首阶衰减**的比例，不是任意频率下总的复波数或每个截面内温度的精确比例。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 有效压力扩散系数为 $a^2P_0/(3\mu)$，故半间距减半使系数变为四分之一。式 (29.5) 的 $\operatorname{Im} k$ 是 $\sqrt{3\mu\omega/(2a^2P_0)}$，则翻倍。低频扩散长度按扩散系数的平方根变，不是与它本身成比例。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** 这一个权重取一时，
+$$
+f_t=\frac{\lambda}{\lambda-\mathrm i\lambda}=\frac{1+\mathrm i}{2},
+\qquad
+C_{\rm eff}=\frac{(\gamma+1)+\mathrm i(\gamma-1)}{2\gamma P_0}.
+$$
+因 $\gamma>1$，两个部分均严格为正。真实平缝中的热源在截面是常数，在零温度壁值的 Dirichlet 模态基底中不可能只等于一个本征函数：本征函数在两壁为零，而这个常数不为零；若两者在内部几乎处处相等，由内部连续性与端点极限也会冲突。单模近似可以讨论，但不能把它当成该截面方程的精确解。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 取 $\Theta=P/(\rho_0c_p)$，其横向导数为零，既满足绝热壁也令 (29.1) 两边同为零。对齐次差方程乘其复共轭并积分，边界通量为零，实部逼出导数恒为零，再由非零频率的方程逼出常量也为零；故该温度幅值唯一。用理想气体关系得 $C_{\rm eff}=1/(\gamma P_0)$。这里只去掉通过壁面的热通量；速度仍在固壁零值，(28.4) 的黏性耗散仍存在。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** 乘积 $\phi_{mn}=2(ab)^{-1/2}\sin(m\pi x/a)\sin(n\pi y/b)$ 的平方积分为一，因为一维正弦的平方积分是区间长度的一半。对奇数 $m$，正弦在第一方向的积分为 $2a/(m\pi)$，偶数 $m$ 则为零；第二方向同理。因此 $m,n$ 均奇时 $\int_\Omega\phi_{mn}=8\sqrt{ab}/(\pi^2 mn)$，$w_{mn}=64/(\pi^4m^2n^2)$，否则为零。正方形设 $a=b=\ell$。因首个遗漏的非零权重对应 $10\pi^2/\ell^2$，正性与遗漏权重和给
+$$
+\frac{32\ell^2}{\pi^6}
+\leq m_1\leq
+\frac{32\ell^2}{\pi^6}+
+\left(1-\frac{64}{\pi^4}\right)\frac{\ell^2}{10\pi^2}.
+$$
+上界用下一个可见本征值，不是把所有高模都误算成该本征值。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 对原域解的频率改成 $s^2\omega$，再令 $\widetilde v(x)=s^2v(x/s;s^2\omega)$。二阶微分抵消前面的 $s^2$，频率项则正好成为 $-\mathrm i s^2\omega v$，故 $\widetilde v$ 满足新域的单位源问题，零迹也不变。换元后新均值为
+$$
+\widetilde M_d(\omega)=s^2 M_d(s^2\omega).
+$$
+于是 $\widetilde m_1=s^2m_1$，按均速定义的静态阻抗为原先的 $s^{-2}$。新面积为 $s^2A$，按体积流量定义的静态阻抗则为原先的 $s^{-4}$。这两个尺度不能互换。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** 下界由 $h$ 的严格正方差：$m_2-m_1^2=\langle|h-m_1|^2\rangle$；等号将迫使 $h$ 为常数，与单位源零边值问题冲突。分量上 $\lambda_j^{-2}\leq\lambda_j^{-1}/\lambda_1$，因此求和给 $m_2\leq m_1/\lambda_1$。人工双模模型中
+$$
+m_1=\frac{13}{16\lambda},\qquad
+m_2=\frac{49}{64\lambda^2},\qquad
+\frac{m_2}{m_1^2}=\frac{196}{169}.
+$$
+这里两权重只是代入矩公式的测试，不声称一根某形细管恰好只有这两项。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** 第一个管子的均速近似为 $U_1=Gm_1/\mu$，第二个相似截面的 $m_1$ 是原先四倍，故 $U_2=4U_1$。面积也成四倍，所以第二根的体积流量 $Q_2=16Q_1$。同一个压力梯度推动两条支路，横截面总通量为 $Q_1+Q_2=17Q_1$。因此 $G/(Q_1+Q_2)$ 是第一根 $G/Q_1$ 的 $1/17$；若先把两根阻抗直接平均，就不满足它们共用压差的边界条件。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** 对正向波 $e^{\mathrm i k z}$，长度 $2\pi/\operatorname{Re}k$ 使相位增加 $2\pi$，振幅乘上
+$$
+\exp\!\left[-2\pi\,\frac{\operatorname{Im}k}{\operatorname{Re}k}\right]=e^{-2\pi}.
+$$
+低频首阶下实部与虚部相同，振幅过一个这样的间距只剩约千分之二。它定义了一个相位间距，但不是无损近似可以跟踪很多周期的波长；时域上的主导响应是压力扩散。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解。** $\Delta_\perp(r^2)=4$，故 $-\Delta_\perp h=1$，且 $r=R$ 时 $h=0$。令 $t=r^2/R^2$，径向均值权重 $2r\,dr/R^2$ 恰好是 $dt$。于是
+$$
+m_1=\frac{R^2}{4}\int_0^1(1-t)dt=\frac{R^2}{8},\qquad
+m_2=\frac{R^4}{16}\int_0^1(1-t)^2dt=\frac{R^4}{48}.
+$$
+中心值的平方为 $R^4/16$，仅是截面上最大的点值平方；各处速度形状不同，静态流量与下一项惯性都按截面取平均。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解。** 比较圆管 (31.2) 与平缝 (28.5)。在同材料与 $a=R$ 时，静态阻力之比（圆管对平缝）为 $8/3$，虚部首阶惯性系数之比为 $(4/3)/(6/5)=10/9$。圆盘的 $L_\partial/A=2/R$，无限宽平缝以 $f_d\sim1/(q_da)$ 计算，等效的壁长面积比为 $1/a$。在两种壁层都薄的长波区间，令其余参数相同，(31.4) 的圆管首阶衰减是平缝的两倍。三种比例不同，不能用单一水力尺寸同时匹配它们。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解。** 令 $\epsilon_v=\delta_\nu/R$、$\epsilon_t=\omega R^2/\alpha$，在所给窗口中二者都小。圆管壁层式给 $f_\nu=(1+\mathrm i)\epsilon_v+O(\epsilon_v^2)$；而热场处在小 $qR$ 极限，由 (31.1) 得 $f_\alpha=1+\mathrm i\epsilon_t/8+O(\epsilon_t^2)$。所以
+$$
+\rho_{\rm eff}=\rho_0[1+(1+\mathrm i)\epsilon_v+O(\epsilon_v^2)],
+\qquad
+C_{\rm eff}=\frac1{P_0}\left[1+\frac{\mathrm i(\gamma-1)}{8\gamma}\epsilon_t+O(\epsilon_t^2)\right].
+$$
+将两个括号相乘再取平方根，令 $c_{\rm iso}=\sqrt{P_0/\rho_0}$，则
+$$
+k=\frac{\omega}{c_{\rm iso}}
+\left[1+\frac{1+\mathrm i}{2}\epsilon_v+
+\frac{\mathrm i(\gamma-1)}{16\gamma}\epsilon_t+
+O\big((\epsilon_v+\epsilon_t)^2\big)\right].
+$$
+这里速度场近乎轴向无黏均匀运动，但热扩散已来得及贯穿截面；基准声速应是等温的，而不是绝热声速。这个尺度窗口需要材料扩散率有足够反差，不能在所有气体中默认存在。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解。** $A=\pi(R_o^2-R_i^2)$、$L_\partial=2\pi(R_o+R_i)$，故 $L_\partial/A=2/(R_o-R_i)$。外圆外法向朝径向外，$\kappa=1/R_o$；内壁的外法向指向孔内，$\kappa=-1/R_i$。积分为 $2\pi-2\pi=0$，因此 (31.3) 的 $q^{-2}$ 项消失。沿内圆法向进到流体时半径增大、面积因子为 $1+y/R_i$，也可直接读出负曲率。等面积圆的半径 $R_*=\sqrt{R_o^2-R_i^2}$，环形截面的首阶薄层衰减是等面积的圆截面管的 $R_* /(R_o-R_i)=\sqrt{(R_o+R_i)/(R_o-R_i)}$ 倍，大于一。比较须在两者同时满足长波薄层条件时进行。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解。** 极坐标面积积分给 $A=\pi a_\varepsilon^2(1+\varepsilon^2/2)$，所以 $a_\varepsilon=R(1+\varepsilon^2/2)^{-1/2}$。周长积分中的 $\sqrt{r^2+(r')^2}$ 除以 $a_\varepsilon$，逐点展开为
+$$
+1+\varepsilon\cos m\theta+\frac{\varepsilon^2 m^2}{2}\sin^2m\theta+O(|\varepsilon|^3).
+$$
+积分中一阶项为零，$\sin^2m\theta$ 的均值为 $1/2$；周长作为 $\varepsilon$ 的光滑函数是偶的，因为旋转 $\pi/m$ 把正负 $\varepsilon$ 对换。乘回 $a_\varepsilon$ 后
+$$
+\frac{L_\partial}{A}=\frac2R\left[1+\frac{m^2-1}{4}\varepsilon^2+O(\varepsilon^4)\right].
+$$
+因此在两者都满足模型的薄层范围内，起伏增加了首阶衰减，其相对增量从二次项开始。这里比较的是固定 $m$ 的小变形；对 $m$ 随 $\varepsilon$ 同时变大的极限，没有证明同样的统一误差。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解。** 每项 $\lambda_j e^{-\lambda_j\tau}$ 的积分是一，权重也和为一，故 $D_\Omega$ 为单位质量。乘 $\tau$ 后积分，非负性允许逐项计算，得到 $\sum_j w_j/\lambda_j=m_1$。因正特征值有下界，近零复频率处求导可以用指数大时间尾控制；由 (32.2)，$\mathfrak f(0)=1$，$\mathfrak f'(0)=-m_1$。这说明小频率的首个偏差由平均退出扩散的时间（未乘扩散率的时间尺度）决定，而不是只由最慢横模决定。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解。** 正方形与圆的周长分别是 $4\sqrt A$ 和 $2\sqrt{\pi A}$，所以 $q^{-1}$ 项的系数比为 $2/\sqrt\pi$。$q^{-2}$ 项的系数分别是 $-16/(\pi A)$、$-\pi/A$，比值为 $16/\pi^2$。首项只比较周长与面积，至多检验薄层首阶尺度；把其中某个同面积截面的总转角代进去推次项，不足以解释角点。应另行测出次项，或者区分该实验的边界类型是否满足光滑公式的假设。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解。** 第二方向的 Neumann 半群保留常数；乘积中仅剩第一方向的 $H_a$，与 $b$ 无关。取 $q^2=\zeta$，壁响应满足第一方向的 $-W''+q^2 W=0$、$W(0)=W(a)=1$。解为 $\cosh(q(x-a/2))/\cosh(qa/2)$，横向均值是 $2\tanh(qa/2)/(qa)$。$\operatorname{Re}q>0$ 时双曲余弦分母不为零，且在固定右半扇区的高频端，双曲正切与一的差指数小。因两个冷壁只在同一方向上，此例没有两个独立方向的 $\sqrt\tau$ 损失交叉项，自然也没有 $q^{-2}$ 项。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解。** 乘起三个区间的 (32.4)，得到
+$$
+H=1-\frac4{\sqrt\pi}\Big(\frac1a+\frac1b+\frac1c\Big)\sqrt\tau
++\frac{16}{\pi}\Big(\frac1{ab}+\frac1{ac}+\frac1{bc}\Big)\tau
+-\frac{64}{\pi^{3/2}abc}\tau^{3/2}+R .
+$$
+$R$ 及各固定阶导数指数小。取负导数再变换，使用 $\int_0^\infty e^{-\zeta\tau}\tau^{-1/2}\,d\tau=\sqrt\pi/q$、常数项的变换 $q^{-2}$、以及 $\tau^{1/2}$ 的变换 $\sqrt\pi/(2q^3)$，得到
+$$
+\mathfrak f=\frac2q\Big(\frac1a+\frac1b+\frac1c\Big)
+-\frac{16}{\pi q^2}\Big(\frac1{ab}+\frac1{ac}+\frac1{bc}\Big)
++\frac{48}{\pi abc q^3}+O_N(|\zeta|^{-N}).
+$$
+余项与虚轴极限可按 (32.6) 的截断证明处理；对未截断的 $\tau^{1/2}$ 尾部，取至少二阶导数才绝对可积，因此可先选任意整数 $N\geq2$ 分部积分，再涵盖较弱的界。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解。** 固定 $ab=A$，周长比 $2(a+b)/A\geq4/\sqrt A$，等号要求 $a=b$，所以正方形在矩形中首阶衰减最小。由 (32.6)，只要都是四壁 Dirichlet 且面积固定，$\mathfrak f$ 中的 $q^{-2}$ 系数始终是 $-16/(\pi A)$，不随宽长比变。这个不变性不意味着完整的波数次项也不变：从 $f_\nu,f_\alpha$ 到 $k$ 的非线性还会引入周长项的平方。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解。** 对 $t\geq T_0$，(33.1) 的卷积只积分到 $T_0$；代入每个指数得到
+$$
+U(t)=\frac{G_0}{\rho_0}\sum_j
+      w_j\frac{1-e^{-r_jT_0}}{r_j}\,e^{-r_j(t-T_0)}.
+$$
+最小的正权重速率 $r_1$ 的总系数严格正，故它决定最慢衰减。对应速率 $r_j\geq r_2$ 的尾部系数中 $(1-e^{-r_jT_0})/r_j\leq T_0$，所以删去 $r_1$ 后的余项非负且不超过 $(G_0T_0/\rho_0)(\sum_{r_j\geq r_2}w_j)e^{-r_2(t-T_0)}$。若不存在第二可见速率，删掉第一组即无余项。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解。** 正方形的 $P_\partial=4\ell$、$A=\ell^2$。故
+$$
+\frac{\rho_0 U}{G_0}
+=t-\frac{16\sqrt\nu}{3\ell\sqrt\pi}t^{3/2}
+ +\frac{8\nu}{\pi\ell^2}t^2+O(e^{-c/t}).
+$$
+令一个指数的总权重取一可匹配初始斜率；再令时间常数为 $m_1/\nu$ 可匹配稳态。但单指数阶跃是 $\tau(1-e^{-t/\tau})=t-t^2/(2\tau)+O(t^3)$，它的修正从整数幂 $t^2$ 开始。非零的 $t^{3/2}$ 系数来自许多横模共同决定的壁层，不能靠把那一个 $\tau$ 重新微调消除。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解。** 替代时间常数为 $\bar\tau=(1+4)/2=5/2$。以 $G_0/\rho_0$ 归一化，近似减去真实阶跃等于
+$$
+\frac12 e^{-t}+2e^{-t/4}-\frac52 e^{-2t/5}
+=\frac9{80}t^2+O(t^3).
+$$
+两个值单独都是从零单调上升，且共享稳态值 $5/2$。根据 (33.7)，近似值对任何正时间高于这组真实二模的阶跃，并不是超过二者共享的稳态终值；这才是此处比较的“过冲”。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解。** 两者 $K(0)$ 都是一，对应同一起始斜率；对指数积分得时间常数，以加权算术平均匹配了 $\int K$。但 $\int_0^\infty t e^{-t/\tau}dt=\tau^2$，故真实与近似的尾部矩差为 $\sum_{\rm tail} w_j(\tau_j-\bar\tau)^2>0$。由 $M_\nu=\int K(t)e^{\mathrm i\omega t}dt$ 分别对常数项与一阶项展开，实的静态项相同，复导纳的 $\mathrm i\omega$ 首阶系数被这一个替代模态低估。由于阶跃与频域的误差含义不同，不能把 (33.7) 直接套在两复数上排序。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解。** 稳态振幅是 $\widehat U=M_\nu\widehat G/\rho_0$。两个实谐波乘积的周期均值为 $\operatorname{Re}(\widehat G\,\overline{\widehat U})/2$，所以
+$$
+\overline{G U}
+=\frac{|\widehat G|^2}{2\rho_0}\operatorname{Re}M_\nu
+=\frac{|\widehat G|^2}{2\rho_0}\sum_j
+      \frac{w_j r_j}{r_j^2+\omega^2}\geq0 .
+$$
+若振幅非零，不等式严格。在稳态一周期的前后，截面速度场相同，能量恒等式的储能变化为零，剩余正好由黏性耗散取得；个别相位上的功率可以换号，不影响周期净功。
+
+</div>

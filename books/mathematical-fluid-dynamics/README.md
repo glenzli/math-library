@@ -23,6 +23,10 @@
 15. [弱输运与自洽流的 Yudovich 唯一性](15_yudovich_uniqueness_via_transport_and_flow_stability.md)
 16. [平面点涡动力学与守恒量](16_planar_point_vortices_and_conserved_quantities.md)
 17. [同号单涡团的集中估计](17_single_vortex_blob_concentration.md)
+18. [分开的涡团怎样同时跟住点涡](18_separated_vortex_blobs_and_the_point_vortex_limit.md)
+19. [涡团的质心为什么比最外层粒子更像点涡](19_vortex_centroid_quadrupoles_and_second_order_accuracy.md)
+20. [线性 Couette 的无黏阻尼与 Orr 瞬态](20_linear_couette_inviscid_damping_and_orr_mixing.md)
+21. [Couette 增强耗散与精确半群](21_couette_enhanced_dissipation_and_exact_semigroup.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -35,3 +39,7 @@
 第十四章闭合涡量输运与速度重建，构造周期二维 Euler 的有界涡量解；第十五章用输运交换子和平均流距离估计，证明弱解唯一性与固定时窗稳定性。
 
 第十六章由平面点涡方程推出守恒量及同号全局轨道；第十七章通过自诱发项成对抵消，证明同号单涡团的集中估计。
+
+第十八章在分离假设下估计涡团的同步点涡逼近；第十九章量出质心的二阶误差和形状对平均速度的四极修正。
+
+第二十章在线性 Couette 剪切中分清涡量搬运、速度两阶阻尼与瞬态放大；第二十一章沿频率特征计算精确黏性半群，得到增强耗散时标及受迫响应界。

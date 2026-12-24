@@ -28,6 +28,31 @@
 18. [模素数同调：重根时要看整段局部关系](18_modular_cyclic_cover_homology_and_repeated_roots.md)
 19. [不交叉的弧怎样变成可以相乘的代数基](19_temperley_lieb_diagram_basis_and_closure_trace.md)
 20. [怎样扣掉所有横弧，留下能重复使用的一块图](20_jones_wenzl_projectors_and_loop_specialization.md)
+21. [把 Jones 的状态和改造成一个带微分的立方体](21_khovanov_cube_and_graded_euler_characteristic.md)
+22. [一个小卷如何在链层消去，Hopf 链环又留下哪些群](22_khovanov_first_reidemeister_cancellation_and_hopf_link.md)
+23. [改一道圆周乘法，为什么只剩下整张图的定向](23_lee_deformation_and_orientation_survivors.md)
+24. [让两条 Lee 同调类回到量子标尺上](24_lee_filtration_basepoint_and_positive_knot_gradings.md)
+25. [有限拟群着色与闭辫上的 Markov 移动](25_finite_quandles_and_markov_stabilization_of_colourings.md)
+26. [把 Alexander 着色化成闭辫的线性方程](26_alexander_quandle_colourings_of_two_and_three_strand_braids.md)
+27. [把 Seifert 曲面的自链接压成一个比特](27_seifert_quadratic_refinements_and_arf.md)
+28. [二层分支覆盖的阶怎样读出 Arf 不变量](28_knot_arf_and_determinant_mod_eight.md)
+29. [把一条结藏进另一条结的管里，Alexander 模怎样改变](29_satellite_knot_alexander_modules_and_winding.md)
+30. [绕伴随结几圈，缆结的曲面就多几个把手](30_cable_knot_torus_polynomials_and_genus_bounds.md)
+31. [一条结转了多少弯，可以用各方向的极大值来数](31_spherical_tangent_crofton_and_height_maxima.md)
+32. [只有一个高度峰，为什么这条线就没有打结](32_bridge_number_and_total_curvature_bounds.md)
+
+33. [不画上下交叉，怎样用两条曲线的方向图读出链接数](33_gauss_linking_integral_and_direction_map_degree.md)
+34. [丝带的链接整数，怎样拆成边线扭转与中心线盘绕](34_ribbon_twist_writhe_and_self_linking_limit.md)
+35. [把一个交叉改掉，Conway 的二次项到底变多少](35_conway_second_coefficient_and_crossing_changes.md)
+36. [同时拨动几个交叉，为什么二次不变量只认弦是否交错](36_finite_type_differences_and_degree_two_classification.md)
+37. [沿关系词逐字走，为什么 Fox 导数就是覆盖的边界矩阵](37_fox_derivatives_and_meridional_alexander_presentations.md)
+38. [闭辫的 Burau 行列式，为什么还要除掉一段几何级数](38_reduced_burau_and_alexander_closure_determinant.md)
+
+39. [Alexander 模的两条闭路之间还能留下怎样的分式链接数](39_seifert_blanchfield_pairing_and_s_equivalence.md)
+40. [Seifert 形式有半维相消空间时，多项式为何必须裂成互反因子](40_metabolic_seifert_forms_norm_and_alexander_lagrangian.md)
+
+41. [Alexander 多项式在单位圆上有重根时，签名究竟会怎样跳](41_hermitian_germ_diagonalization_and_multiple_signature_jumps.md)
+42. [分式链接配对在单位圆根附近的剩余式，为什么恰好读出签名跳跃](42_local_blanchfield_residue_forms_and_partial_signature_jumps.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -46,3 +71,19 @@
 第十五章提升子午线并用幂映射封成循环分支覆盖；第十六章用链正合列计算闭分支覆盖的一阶同调，在二层情形读出整系数对称 Seifert 矩阵。
 
 第十九章建立 Temperley–Lieb 非交叉图的 Catalan 基、部分闭合与闭迹；第二十章用图接线递推 Jones–Wenzl 幂等元，并把闭迹为零与专门化不可解分开。
+
+第二十三章把 Lee 微分拆入幂等着色子立方体，证明哪些全局定向留下同调；第二十四章用基点算子控制量子滤过的两个跳跃，并由 Seifert 圆的数目计算正结的平均滤过次数。
+
+第二十七章用 Seifert 自链接构造二次细化，以有符号计数定义并分类 Arf 值。第二十八章用模八消元证明其不依赖曲面，并从二层分支覆盖的群阶或归一化 Alexander 系数读取同一比特。
+
+第二十九章沿外环面拆开卫星结的循环覆盖，区分正绕数的模诱导和零绕数的消去。第三十章计算环面图样的多项式，用跨度和接带曲面夹住缆结亏格。
+
+第三十一章在切向球面上用 Crofton 面积公式平均高度峰数；第三十二章光滑地填出单桥圆盘，并得到总曲率对桥数的下界。
+
+第三十三章计算两参数方向图的度，核对 Gauss 积分与带号交叉；第三十四章控制薄丝带的近对角极限，将链接数分成扭转与盘绕。
+
+第三十五章由 Conway skein 关系用平滑链接数计算二次系数变化；第三十六章用交替差分、弦图及局部小卷规则完成阶至多二的有限型不变量分类。
+
+第三十九章构造整 Laurent 商上的 Seifert 矩阵 Blanchfield 配对，证明完美性及扩增不变性；第四十章从半维相消块推导整多项式范数、Alexander 自正交子模与独立的签名障碍。
+
+第四十一、四十二章在单位圆根处用解析 Hermitian 合同消元区分消失阶与正负号，建立局部 Blanchfield 过滤剩余形式并精确恢复重根签名跳与根处读数偏差。

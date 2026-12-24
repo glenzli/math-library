@@ -104,6 +104,256 @@
       "title": "第二十一章　看见所有生成方向，为什么还看不见所有自同构"
     },
     {
+      "id": "finite-group-transfer-and-burnside-normal-complements",
+      "file": "22_finite_group_transfer_and_burnside_normal_complements.md",
+      "title": "第二十二章　有限群的转移映射与 Burnside 正规补"
+    },
+    {
+      "id": "abelian-sylow-focal-quotients-and-abelianization",
+      "file": "23_abelian_sylow_focal_quotients_and_abelianization.md",
+      "title": "第二十三章　阿贝尔 Sylow 子群怎样读出群的阿贝尔化"
+    },
+    {
+      "id": "coprime-complements-and-schur-zassenhaus",
+      "file": "24_coprime_complements_and_schur_zassenhaus.md",
+      "title": "第二十四章　互素阶怎样消去扩张缺陷：正规 Hall 子群的补群"
+    },
+    {
+      "id": "hall-subgroups-in-finite-solvable-groups",
+      "file": "25_hall_subgroups_in_finite_solvable_groups.md",
+      "title": "第二十五章　把几个素数同时挑出来：可解群的 Hall 子群"
+    },
+    {
+      "id": "character-orthogonality-and-integral-class-sums",
+      "file": "26_character_orthogonality_and_integral_class_sums.md",
+      "title": "第二十六章　把共轭类的元素加起来，为什么能读出表示次数"
+    },
+    {
+      "id": "prime-power-conjugacy-classes-and-burnside-solvability",
+      "file": "27_prime_power_conjugacy_classes_and_burnside_solvability.md",
+      "title": "第二十七章　一个素数幂大小的共轭类，为什么会挡住有限单群"
+    },
+    {
+      "id": "schreier-refinement-and-jordan-holder-factors",
+      "file": "28_schreier_refinement_and_jordan_holder_factors.md",
+      "title": "第二十八章　Schreier 加细与 Jordan–Hölder 组成因子"
+    },
+    {
+      "id": "alternating-group-simplicity-and-symmetric-normal-subgroups",
+      "file": "29_alternating_group_simplicity_and_symmetric_normal_subgroups.md",
+      "title": "第二十九章　交错群的单性与对称群的正规子群"
+    },
+    {
+      "id": "induced-representations-and-frobenius-reciprocity",
+      "file": "30_induced_representations_and_frobenius_reciprocity.md",
+      "title": "第三十章　怎样把子群上的表示延伸到整个群"
+    },
+    {
+      "id": "mackey-decomposition-and-permutation-module-rank",
+      "file": "31_mackey_decomposition_and_permutation_module_rank.md",
+      "title": "第三十一章　双陪集为什么能拆开限制表示，又能数出不可约的重数"
+    },
+    {
+      "id": "rational-conjugacy-and-cyclic-permutation-characters",
+      "file": "32_rational_conjugacy_and_cyclic_permutation_characters.md",
+      "title": "第三十二章　循环子群的陪集特征标为什么足以展开有理类函数"
+    },
+    {
+      "id": "elementary-abelian-permutation-character-lattice-and-brauer-relation",
+      "file": "33_elementary_abelian_permutation_character_lattice_and_brauer_relation.md",
+      "title": "第三十三章　置换集合不同而表示相同：二维初等交换群的整数关系"
+    },
+    {
+      "id": "burnside-ring-marks-and-integral-stabilizer-inversion",
+      "file": "34_burnside_ring_marks_and_integral_stabilizer_inversion.md",
+      "title": "第三十四章　正规化子怎样给出 Burnside 环的整数标记同余"
+    },
+    {
+      "id": "burnside-rational-idempotents-and-integral-units",
+      "file": "35_burnside_rational_idempotents_and_integral_units.md",
+      "title": "第三十五章　整幂等元为什么只看完美子群，单位怎样变成符号"
+    },
+    {
+      "id": "permutation-blocks-and-affine-primitivity",
+      "file": "36_permutation_blocks_and_affine_primitivity.md",
+      "title": "第三十六章　置换块、点稳定子与仿射本原性"
+    },
+    {
+      "id": "imprimitive-wreath-products-and-cycle-indices",
+      "file": "37_imprimitive_wreath_products_and_cycle_indices.md",
+      "title": "第三十七章　花环积的内外动作与循环指标"
+    },
+    {
+      "id": "clifford-isotypic-orbits-and-inertia-subgroups",
+      "file": "38_clifford_isotypic_orbits_and_inertia_subgroups.md",
+      "title": "第三十八章　Clifford 理论：限制到正规子群后，哪些表示一起出现"
+    },
+    {
+      "id": "cyclic-quotients-character-extensions-and-alternating-restriction",
+      "file": "39_cyclic_quotients_character_extensions_and_alternating_restriction.md",
+      "title": "第三十九章　循环商为何允许表示扩张，指数二又怎样判定分裂"
+    },
+    {
+      "id": "frobenius-schur-indicators-and-invariant-forms",
+      "file": "40_frobenius_schur_indicators_and_invariant_forms.md",
+      "title": "第四十章　Frobenius–Schur 指标：实特征标背后有哪种双线性型"
+    },
+    {
+      "id": "real-irreducible-representations-and-antilinear-structures",
+      "file": "41_real_irreducible_representations_and_antilinear_structures.md",
+      "title": "第四十一章　从复表示回到实数：共轭两次为什么可能等于负一"
+    },
+    {
+      "id": "frobenius-groups-and-normal-derangement-kernel",
+      "file": "42_frobenius_groups_and_normal_derangement_kernel.md",
+      "title": "第四十二章　Frobenius 群：不固定任何点的元素，为什么闭合"
+    },
+    {
+      "id": "frobenius-induced-characters-with-abelian-kernel",
+      "file": "43_frobenius_induced_characters_with_abelian_kernel.md",
+      "title": "第四十三章　阿贝尔 Frobenius 核：从平移特征标拼成整张表"
+    },
+    {
+      "id": "supersolvable-groups-and-monomial-characters",
+      "file": "44_supersolvable_groups_and_monomial_characters.md",
+      "title": "第四十四章　超可解群的单项性：高维表示从一条线诱导出来"
+    },
+    {
+      "id": "finite-heisenberg-characters-and-central-tensor-rules",
+      "file": "45_finite_heisenberg_characters_and_central_tensor_rules.md",
+      "title": "第四十五章　有限 Heisenberg 群：中心怎样唯一指定一个高维表示"
+    },
+    {
+      "id": "relative-projectivity-and-higman-trace",
+      "title": "第四十六章　相对投射性：把一个子群同态的迹搬回全群",
+      "file": "46_relative_projectivity_and_higman_trace.md"
+    },
+    {
+      "id": "modular-vertices-sources-and-intersection",
+      "title": "第四十七章　模表示的顶点与源：最小的诱导子群为何共轭",
+      "file": "47_modular_vertices_sources_and_intersection.md"
+    },
+    {
+      "id": "projective-representations-and-multiplier-cocycles",
+      "title": "第四十八章　射影表示的乘子：矩阵相乘为什么只能对到一个标量",
+      "file": "48_projective_representations_and_multiplier_cocycles.md"
+    },
+    {
+      "id": "finite-abelian-twisted-group-algebras-and-radicals",
+      "title": "第四十九章　交换群的扭曲群代数：交换子配对怎样定出矩阵块",
+      "file": "49_finite_abelian_twisted_group_algebras_and_radicals.md"
+    },
+    {
+      "id": "projective-characters-and-multiplier-regular-classes",
+      "title": "第五十章　射影特征标：不是每个共轭类都留下一个取值位置",
+      "file": "50_projective_characters_and_multiplier_regular_classes.md"
+    },
+    {
+      "id": "dihedral-double-covers-and-projective-character-tables",
+      "title": "第五十一章　二面体双覆盖：一张带符号的特征标表怎样算全",
+      "file": "51_dihedral_double_covers_and_projective_character_tables.md"
+    },
+    {
+      "id": "schreier-coset-graphs-and-free-subgroup-bases",
+      "title": "第五十二章　Schreier 余类图：自由群的子群怎样从一棵树外读出基",
+      "file": "52_schreier_coset_graphs_and_free_subgroup_bases.md"
+    },
+    {
+      "id": "stallings-folding-and-free-subgroup-intersections",
+      "title": "第五十三章　Stallings 折叠：用很小的标号图保存自由子群",
+      "file": "53_stallings_folding_and_free_subgroup_intersections.md"
+    },
+    {
+      "id": "finite-cover-completion-and-marshall-hall-theorem",
+      "title": "第五十四章　有限标号图的覆盖补全：Hall 定理与子群分离",
+      "file": "54_finite_cover_completion_and_marshall_hall_theorem.md"
+    },
+    {
+      "id": "stallings-fiber-products-and-malnormal-subgroups",
+      "title": "第五十五章　Stallings 自纤积：共轭交与异常双陪集",
+      "file": "55_stallings_fiber_products_and_malnormal_subgroups.md"
+    },
+    {
+      "id": "classical-hanna-neumann-rank-sum-bound",
+      "title": "第五十六章　从纤积顶点度数到经典 Hanna–Neumann 秩和估计",
+      "file": "56_classical_hanna_neumann_rank_sum_bound.md"
+    },
+    {
+      "id": "cayley-subtrees-and-subgroup-commensurators",
+      "title": "第五十七章　Cayley 树上的最小不变子树与共度化子",
+      "file": "57_cayley_subtrees_and_subgroup_commensurators.md"
+    },
+    {
+      "id": "abelian-cayley-fourier-spectra-and-expansion-obstruction",
+      "title": "第五十八章　有限阿贝尔群的 Cayley 谱：为什么固定生成元无法保证统一扩张",
+      "file": "58_abelian_cayley_fourier_spectra_and_expansion_obstruction.md"
+    },
+    {
+      "id": "quasirandom-groups-convolution-and-product-triples",
+      "title": "第五十九章　拟随机有限群：高维不可约表示怎样迫使乘积三元组混合",
+      "file": "59_quasirandom_groups_convolution_and_product_triples.md"
+    },
+    {
+      "id": "sl2-unipotent-weights-and-quasirandom-dimension",
+      "title": "第六十章　有限域上的 SL₂：幺幂字符的共轭轨道怎样迫使表示维数增长",
+      "file": "60_sl2_unipotent_weights_and_quasirandom_dimension.md"
+    },
+    {
+      "id": "quasirandom-product-growth-and-uniform-covering",
+      "title": "第六十一章　拟随机群的乘积增长：从混合误差到全群覆盖",
+      "file": "61_quasirandom_product_growth_and_uniform_covering.md"
+    },
+    {
+      "id": "sl2-projective-line-and-steinberg-character",
+      "title": "第六十二章　有限域射影直线上的 SL₂：置换表示怎样分出 Steinberg 表示",
+      "file": "62_sl2_projective_line_and_steinberg_character.md"
+    },
+    {
+      "id": "borel-induction-and-sl2-principal-series",
+      "title": "第六十三章　从 Borel 子群诱导 SL₂ 主系列：两个双陪集如何决定不可约性",
+      "file": "63_borel_induction_and_sl2_principal_series.md"
+    },
+    {
+      "id": "quadratic-principal-series-and-signed-determinant-intertwiner",
+      "title": "第六十四章　二次主系列的显式分裂：行列式核为什么产生两个等维表示",
+      "file": "64_quadratic_principal_series_and_signed_determinant_intertwiner.md"
+    },
+    {
+      "id": "quadratic-principal-characters-from-binary-form-sums",
+      "title": "第六十五章　二元二次型的字符和：二次主系列两个分量的完整字符公式",
+      "file": "65_quadratic_principal_characters_from_binary_form_sums.md"
+    },
+    {
+      "id": "symplectic-heisenberg-groups-and-stone-von-neumann",
+      "title": "第六十六章　有限辛 Heisenberg 群：任意维数的中心字符唯一性",
+      "file": "66_symplectic_heisenberg_groups_and_stone_von_neumann.md"
+    },
+    {
+      "id": "projective-weil-action-fourier-shears-and-gauss-phase",
+      "title": "第六十七章　有限射影 Weil 作用：Fourier、辛剪切与 Gauss 相位",
+      "file": "67_projective_weil_action_fourier_shears_and_gauss_phase.md"
+    },
+    {
+      "id": "rank-one-weil-linearization-and-bruhat-normal-forms",
+      "title": "第六十八章　秩一 Weil 表示的线性提升：怎样用 Gauss 相位真正满足群乘法",
+      "file": "68_rank_one_weil_linearization_and_bruhat_normal_forms.md"
+    },
+    {
+      "id": "even-odd-weil-irreducibles-and-quadratic-principal-series",
+      "title": "第六十九章　有限 Weil 表示的奇偶分量：从相位权重到四个不可约表示",
+      "file": "69_even_odd_weil_irreducibles_and_quadratic_principal_series.md"
+    },
+    {
+      "id": "weil-linearization-by-parity-determinant-ratio",
+      "title": "第七十章　奇偶行列式比：任意秩有限 Weil 作用的线性提升",
+      "file": "70_weil_linearization_by_parity_determinant_ratio.md"
+    },
+    {
+      "id": "higher-rank-weil-normalizations-and-parity-irreducibility",
+      "title": "第七十一章　高秩 Weil 表示的显式相位与奇偶不可约分量",
+      "file": "71_higher_rank_weil_normalizations_and_parity_irreducibility.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md"
     }

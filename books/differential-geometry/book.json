@@ -139,6 +139,86 @@
       "file": "25_conformal_laplacian_and_yamabe_variation.md"
     },
     {
+      "id": "flat-conformal-liouville-and-space-form-factors",
+      "file": "26_flat_conformal_liouville_and_space_form_factors.md",
+      "title": "第二十六章　欧氏高维保角图为什么只剩相似和反演"
+    },
+    {
+      "id": "radial-yamabe-equation-and-cylindrical-periodic-solutions",
+      "file": "27_radial_yamabe_equation_and_cylindrical_periodic_solutions.md",
+      "title": "第二十七章　原点若不在场，常标量曲率就不止圆球一种"
+    },
+    {
+      "id": "projective-geodesic-equivalence-and-affine-parameters",
+      "file": "28_projective_geodesic_equivalence_and_affine_parameters.md",
+      "title": "第二十八章　测地线的路线相同，走法却不同"
+    },
+    {
+      "id": "beltrami-flat-projective-metrics-and-constant-curvature",
+      "file": "29_beltrami_flat_projective_metrics_and_constant_curvature.md",
+      "title": "第二十九章　为什么测地线全画成直线会锁定曲率"
+    },
+    {
+      "id": "bochner-identity-and-harmonic-one-forms",
+      "file": "30_bochner_identity_and_harmonic_one_forms.md",
+      "title": "第三十章　非负 Ricci 曲率怎样限制调和一形式"
+    },
+    {
+      "id": "killing-fields-ricci-and-local-jet-rigidity",
+      "file": "31_killing_fields_ricci_and_local_jet_rigidity.md",
+      "title": "第三十一章　负 Ricci 曲率为什么排斥连续的等距转动"
+    },
+    {
+      "id": "constant-negative-curvature-geodesic-flow-jacobi-splitting",
+      "file": "32_constant_negative_curvature_geodesic_flow_jacobi_splitting.md",
+      "title": "第三十二章　测地线互相远离时，为什么仍有一半扰动会收缩"
+    },
+    {
+      "id": "pinched-negative-curvature-surface-anosov-via-riccati",
+      "file": "33_pinched_negative_curvature_surface_anosov_via_riccati.md",
+      "title": "第三十三章　曲率沿路变化时，怎样找到一直收缩的方向"
+    },
+    {
+      "id": "parallel-hypersurfaces-and-symmetric-tube-volume",
+      "file": "34_parallel_hypersurfaces_and_symmetric_tube_volume.md",
+      "title": "第三十四章　沿法向推出一层薄壳，为什么三次项记着曲面的拓扑"
+    },
+    {
+      "id": "curve-normal-disks-and-exact-tube-centroids",
+      "file": "35_curve_normal_disks_and_exact_tube_centroids.md",
+      "title": "第三十五章　把一根闭曲线包进圆管，体积和重心为什么都不数弯曲次数"
+    },
+    {
+      "id": "space-form-parallel-jacobi-and-surface-tubes",
+      "file": "36_space_form_parallel_jacobi_and_surface_tubes.md",
+      "title": "第三十六章　空间本身也弯曲时，薄壳体积怎样分辨环境曲率与曲面拓扑"
+    },
+    {
+      "id": "higher-codimension-tube-and-scalar-curvature",
+      "file": "37_higher_codimension_tube_and_scalar_curvature.md",
+      "title": "第三十七章　法空间不只一个方向时，管体积的首个弯曲改正仍是内在曲率"
+    },
+    {
+      "id": "two-constant-principal-curvatures-and-product-classification",
+      "file": "38_two_constant_principal_curvatures_and_product_classification.md",
+      "title": "第三十八章　如果只有两种常主曲率，超曲面为什么只能局部是乘积"
+    },
+    {
+      "id": "spherical-products-focal-sets-and-clifford-index",
+      "file": "39_spherical_products_focal_sets_and_clifford_index.md",
+      "title": "第三十九章　从一族球面乘积中找出极小成员，为什么能精确数出负变分方向"
+    },
+    {
+      "id": "hypersurface-fundamental-theorem-and-flat-ambient-connection",
+      "file": "40_hypersurface_fundamental_theorem_and_flat_ambient_connection.md",
+      "title": "第四十章　知道度量和形算子，何时真的能画出一张超曲面"
+    },
+    {
+      "id": "gauss-codazzi-ricci-and-normal-bundle-reconstruction",
+      "file": "41_gauss_codazzi_ricci_and_normal_bundle_reconstruction.md",
+      "title": "第四十一章　法方向多了以后，仅知道内在曲率为什么还不足以构造浸入"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"

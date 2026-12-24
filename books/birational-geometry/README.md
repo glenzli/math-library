@@ -28,6 +28,31 @@
 19. [半条固定曲线怎样变成整数消失阶](19_fixed_parts_rounding_and_infinitely_near_linear_series.md)
 20. [爆破的 Jacobian 怎样决定局部可积阈值](20_blowup_jacobian_and_log_canonical_threshold.md)
 21. [尖点的阈值与乘子理想怎样跳跃](21_cusp_resolution_and_multiplier_ideals.md)
+22. [怎样沿 Newton 多边形选择该做的爆破](22_monomial_point_blowups_and_newton_thresholds.md)
+23. [为什么乘子理想要检查平移后指数的内部](23_newton_interiors_and_monomial_multiplier_ideals.md)
+24. [A 型曲面为什么解开成一串自交负二的曲线](24_du_val_type_a_resolution_and_crepant_forms.md)
+25. [曲线穿过奇点时，例外链怎样给出拉回的分母](25_type_a_intersection_lattice_and_divisor_class_group.md)
+26. [循环商曲面的格怎样长成一串例外曲线](26_cyclic_surface_quotients_and_hirzebruch_jung_fans.md)
+27. [同一条例外链怎样读出典范指数和差数](27_cyclic_surface_discrepancies_and_canonical_index.md)
+28. [把典范除子的指数变成一层循环覆盖](28_canonical_cyclic_cover_as_a_du_val_surface.md)
+29. [曲线本身虽光滑，商点为何仍留下分数系数](29_quotient_axis_adjunction_and_the_different.md)
+30. [平面双有理变换的重数账，为什么前三项会超过次数](30_cremona_base_multiplicities_and_noether_inequality.md)
+31. [只看无穷远的一次收缩，能否预测迭代的次数](31_birational_degree_growth_and_henon_stability.md)
+
+32. [扇图的每一条射线怎样记下边界曲线的交数](32_smooth_toric_surface_intersections_and_star_blowups.md)
+33. [把格多边形削掉一个角，除子的交数怎样变化](33_toric_divisor_polygons_and_lattice_corner_cuts.md)
+
+34. [把平面爆破六次以后，为什么恰有二十七条负一曲线](34_six_point_blowup_and_twenty_seven_exceptional_curves.md)
+35. [二十七条曲线哪些相交，为什么恰能组成四十五组三曲线](35_exceptional_curve_incidence_and_anticanonical_triples.md)
+
+36. [在六点爆破上选一束有理曲线，为什么也恰有二十七种纤维类](36_six_point_conic_fibers_and_twenty_seven_pencils.md)
+37. [十六条截面如何记录五根分裂纤维，收缩的选择为何只剩两种直纹曲面](37_conic_bundle_section_codes_and_ruled_contractions.md)
+
+38. [同一张六点爆破曲面，为什么能有七十二种平面直线类](38_seventy_two_plane_markings_and_cremona_reduction.md)
+39. [二十七条负一曲线中，六条互不相交的选择为何组成三十六对](39_six_skew_exceptional_curves_and_double_sixes.md)
+
+40. [七点爆破上，为什么除了直线和二次曲线还出现七条三次曲线](40_seven_point_blowup_and_fifty_six_exceptional_curves.md)
+41. [五十六条负一曲线配成对以后，为什么正好给出四次曲线的二十八条双切线](41_degree_two_anticanonical_cover_and_geiser_bitangents.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -42,3 +67,21 @@
 第十八章从有限交数约束推出有效曲面除子的 Zariski 分解；第十九章证明任意整数次数上的固定部分取整，并算尽两次无穷近爆破后一个线性系的截面数。
 
 第二十章把第八章的典范除子公式变为积分判据，算出普通多重点的对数典范阈值；第二十一章接第三章尖点模型的方程账，逐项补上 Jacobian 并用积分计算整条乘子理想跳跃序列。
+
+第二十二章用逐点爆破主化平面单项式理想，把阈值化为 Newton 边的法向比值；第二十三章从分子的沿除子阶证明指数平移后的内部判据，并逐项算出乘子理想与跳跃。
+
+第二十四章逐图解消 A 型曲面奇点，用典范二形式证明每条例外曲线自交为负二；第二十五章计算例外交叉链的逆矩阵、分数拉回与局部模型的 Weil 类群之间的关系。
+
+第二十六章将 A 型链推广到经典循环商曲面的 Hirzebruch–Jung 细分；第二十七章从两条边射线读出典范指数、类群与例外差数，并用交数核对。
+
+第二十八章把典范指数实现成显式循环覆盖，并在覆盖上找出 A 型方程；第二十九章沿坐标轴取对数留数，算出商点在伴随公式中留下的分数系数。
+
+第三十二章从光滑扇图的射线关系算边界与典范交数，并把星形细分识别为逐点爆破；第三十三章用格多边形的支撑数、截角和格点读出线性系与亏格怎样改变。
+
+第三十四章从两份交数限制精确分类平面六点爆破的二十七条负一曲线并逐项构造；第三十五章计算完整交接图、四十五个反典范三曲线组及强正则共同邻居数。
+
+第三十六章从 Picard 数值及二次 Cremona 换标实现六点爆破上的二十七个有理纤维铅笔，每个恰有五根分裂纤维；第三十七章用十六条负一截面的偶校验码计算交数，并依五次分量收缩的奇偶确定两种 Hirzebruch 曲面。
+
+第三十八章以整数交数和逐次 Cremona 降阶得到七十二种平面直线拉回类；第三十九章由幺模正交补及唯一伙伴行证明六条不交曲线与标记对应、三十六组双六及其显式配对恒等式。
+
+第四十、四十一章分类七点爆破的五十六条负一曲线，证明反典范丰沛和无基点，构造分支于光滑四次曲线的二重覆盖，并由伙伴对计算二十八条双切线及 Geiser 对合的交数格作用。

@@ -144,6 +144,36 @@
       "title": "第二十六章　二次项虽然转一圈抵消，也会改写 Hopf 判据"
     },
     {
+      "id": "flip-bifurcation-and-signed-cubic-second-iterate",
+      "file": "27_flip_bifurcation_and_signed_cubic_second_iterate.md",
+      "title": "第二十七章　过了负一之后：用二次迭代找到倍周期"
+    },
+    {
+      "id": "rotation-equivariant-map-invariant-circles-and-phase",
+      "file": "28_rotation_equivariant_map_invariant_circles_and_phase.md",
+      "title": "第二十八章　离散时间里的不变圆，不一定是一条周期轨道"
+    },
+    {
+      "id": "stuart-landau-isochrons-and-asymptotic-phase",
+      "file": "29_stuart_landau_isochrons_and_asymptotic_phase.md",
+      "title": "第二十九章　半径终会回到振荡圈，为什么这一下仍会改时钟"
+    },
+    {
+      "id": "adjoint-phase-response-and-finite-time-forcing",
+      "file": "30_adjoint_phase_response_and_finite_time_forcing.md",
+      "title": "第三十章　不必把整张等时线画出来，也能算一推的相位响应"
+    },
+    {
+      "id": "periodic-averaging-primitives-and-slow-time-errors",
+      "file": "31_periodic_averaging_primitives_and_slow_time_errors.md",
+      "title": "第三十一章　只在整周期读数，怎样让慢方程再准一阶"
+    },
+    {
+      "id": "forced-phase-locking-and-return-map-tongues",
+      "file": "32_forced_phase_locking_and_return_map_tongues.md",
+      "title": "第三十二章　周期驱动之后，什么时候会锁住相位而不是继续滑动"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -879,3 +879,465 @@ $$
 **15.5。** $H(s)=s[(s-3)^2+3]=(s-2)^3+8$，在正轴上严格递增，仅导数在 $s=2$ 消失。因此每个 $F>0$ 仍只有一个正根，不存在三支区间。当 $F^2=8$ 时，$H'(2)=H''(2)=0$，$H'''(2)=6$；这不是局部极大或极小，且平均平衡的 Jacobian 此时奇异。非退化折叠证明使用了非零的二阶导，不能直接处理此三次退化点；须把失谐等参数一同纳入更高阶展开。
 
 </div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 低频平方的三项为 $w_1^2e^{-2i\theta}$、$2|w_1|^2$、$\bar w_1^2e^{2i\theta}$。高频两项为 $w_2e^{-2i\theta},\bar w_2e^{2i\theta}$，只有头尾分别配对使指数为零，剩下的常项为 $\kappa(w_1^2\bar w_2+\bar w_1^2w_2)/4$。高频基频改成 $3$ 后，其指数变为 $\pm3$，与低频平方的 $0,\pm2$ 相加不能等于零，故一次平均不保留该耦合。这不排除更高阶扰动另有贡献。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** $w_1^2\bar w_2=i$，所以其虚部为一。由作用量公式得 $I_1'=-4g=-1$、$I_2'=2g=1/2$，故 $J_0'=I_1'+2I_2'=0$。它们的作用量绝对变化率并非相同；高频的能量权重是低频的两倍，低频能量减一与高频能量加一才相互抵消。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 若 $w_1(0)=0$，则 $w_1$ 恒为零、$w_2(T)=w_2(0)e^{-i\sigma T}$ 是原初值的解，因唯一性就是所求，所以没有向低频的传递。若 $w_2(0)=0,w_1(0)\ne0$，则 $w_2'(0)=-igw_1(0)^2\ne0$，有
+$$
+w_2(T)=-igw_1(0)^2T+O(T^2),\qquad
+I_2(T)=g^2|w_1(0)|^4T^2+O(T^3).
+$$
+后一种初始重复驱动由低频平方直接供给。两种纯模态初值在平均方程中不具有交换对称性。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** $|w_2|^2$ 在变换下不变，而 $w_1^2\bar w_2$ 多出 $e^{2i\alpha}e^{-2i\alpha}=1$，其共轭也不变，所以 $\mathcal H$ 不变。对自治的 $\mathcal H$，沿解有
+$$
+\mathcal H'=\sum_j\bigl(\mathcal H_{w_j}(-i\mathcal H_{\bar w_j})
++\mathcal H_{\bar w_j}(i\mathcal H_{w_j})\bigr)=0.
+$$
+第二项使用 $\mathcal H$ 实值且 $\bar w_j'$ 是 $w_j'$ 的共轭。故除了这一相位对称导致的模态守恒账，还可直接得到平均 Hamiltonian 的常值。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 对差方程使用积分因子，有
+$$
+y(T)-Y(T)=e^{-T}\int_0^T e^s\cos(s/\epsilon)\,ds
+=\operatorname{Re}\frac{e^{iT/\epsilon}-e^{-T}}{1+i/\epsilon}.
+$$
+分子模至多 $2$、分母模至少 $1/\epsilon$，所以差不超过 $2\epsilon$，这里对任意 $T\ge0$ 成立。它依赖该例中阻尼带来衰减的积分核；定理 16.2 的证明只在固定慢时间用 Lipschitz 与 Grönwall，常数会随时间增加，不提供任意长时间的统一控制。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 高能量比为 $2J/M=\tanh^2(\Omega T)$。等于 $1/2$ 时应取 $\tanh(\Omega T)=1/\sqrt2$（$T>0$），故
+$$
+T=\frac{\operatorname{artanh}(1/\sqrt2)}{g\sqrt{2M}} .
+$$
+此时 $I_2=J=M/4$、$I_1=M-2J=M/2$。两作用量不相等，但主阶能量 $I_1$ 与 $2I_2$ 都等于 $M/2$，恰均分。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 代 (17.4) 得 $u_*=(\sqrt{17}-1)/4$，所以
+$$
+J_{\max}=\frac{9-\sqrt{17}}8,\qquad
+\frac{2J_{\max}}M=\frac{9-\sqrt{17}}8 .
+$$
+它严格小于一，且在有限的慢时间就可到达。若失谐为零，同一初值下 $J$ 向 $M/2=1$ 渐近，不在有限时间达到这个上端，能量比例的极限才是一。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** 将第二式的分母提取 $|\sigma|$：
+$$
+u_*=\frac{4|g|M}{|\sigma|\,[\sqrt{1+32g^2M/\sigma^2}+1]}.
+$$
+方括号趋于二，故 $u_*\sim2|g|M/|\sigma|$，平方得要求。这是对 (16.3) 的参数 $\sigma$ 作大值极限；连接到原快系统时，定理 16.2 只为每个固定的 $\sigma$ 提供充分小 $\epsilon$ 的保证，不能不加论证把同样误差常数视作对所有 $\sigma$ 一致。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** $w_1$ 恒为零，$w_2(T)=w_2(0)e^{-i\sigma T}$，因此 $J=M/2$、$E=\sigma M/2$。把这个能量代入 (17.1) 得
+$$
+P(J)=(M-2J)^2\left(4g^2J-\frac{\sigma^2}{4}\right).
+$$
+当 $2g^2M>\sigma^2/4$ 时，最后的括号在 $J=M/2$ 严格正，故左邻域允许，且是非退化双根。等号或反号时，光靠这一能量层在左侧没有 $P>0$ 的近邻（等号时括号在 $J<M/2$ 为负）。在允许情形，$\sqrt{P(J)}$ 与 $M/2-J$ 同阶，所以其它分支若从左趋向，所需时间随剩余间距倒数的对数发散；纯高频解自身没有开始这条过渡。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 沿轨道 $P(J)\ge0$，所以 $E^2\le4g^2(M-2J)^2J$。由 $M-2J\le M$，
+$$
+J\ge\frac{E^2}{4g^2M^2}>0 .
+$$
+再用 $J\le M/2$ 得
+$$
+M-2J\ge \frac{|E|}{2|g|\sqrt{M/2}}>0.
+$$
+二者分别排除纯低频和纯高频端点。它们本质上说明非零的 Hamiltonian 交叉项需要两支同时有振幅；不是慢轨道在某个端点会停留多久的问题。
+
+</div>
+
+## 第十八章　慢扫鞍结的尺度与 Airy 延迟
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+代入 $t=\ell s,x=m y$，三项系数分别是 $\epsilon m/\ell,a\ell,bm^2$。令它们相等，先有 $m=\epsilon/(b\ell)$，再有 $\ell^3=\epsilon^2/(ab)$。因此
+$$
+\ell=\left(\frac{\epsilon^2}{ab}\right)^{1/3},\qquad
+m=\left(\frac{a\epsilon}{b^2}\right)^{1/3}.
+$$
+约去公共系数后仍是 $y'=s+y^2$，而冻结的负根仍映成 $y=-\sqrt{-s}$。故进入解的归一化极点还是 $s=\alpha$，慢参数极点为 $\alpha(\epsilon^2/(ab))^{1/3}$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+取 $u(s_0)=1,\ u'(s_0)=-h$，线性问题为 $u''+s u=0$。在 $s_1$ 之前 $u$ 无零点，$y=-u'/u$ 满足原初值问题。$u(s_1)=0$ 而 $u'(s_1)\ne0$，否则唯一性会给 $u\equiv0$，和 $u(s_0)=1$ 矛盾。由 Taylor 公式，
+$$
+-\frac{u'(s)}{u(s)}\sim-\frac{1}{s-s_1}=\frac{1}{s_1-s}\qquad(s\uparrow s_1).
+$$
+因此从左边趋于正无穷，而不是负无穷，不可能作为有限值解跨过 $s_1$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+令 $z=-t/\epsilon^{2/3}>0$。由（18.4）乘回状态尺度 $\epsilon^{1/3}$，
+$$
+x_*(t)=-\sqrt{-t}-\frac{\epsilon}{4|t|}
+       +O\!\left(\epsilon^2 |t|^{-5/2}\right),
+\qquad |t|/\epsilon^{2/3}\to\infty .
+$$
+故首个差项为 $-\epsilon/(4|t|)$，表示轨迹落在冻结负根的更低一侧。它相对根的大小为 $\epsilon/(4|t|^{3/2})$，在 $|t|$ 进入 $\epsilon^{2/3}$ 量级时不再是渐近小量。这个比较只定位失效尺度，没有在该区间里继续使用远处展开。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+慢参数的极点相对折叠延迟为 $\alpha\epsilon^{2/3}=\alpha\cdot10^{-2}\approx0.02338107$。快钟使用 $\tau=t/\epsilon$，相应延迟为 $\alpha\epsilon^{-1/3}=10\alpha\approx23.38107$。扫参速率 $\epsilon$ 减小，所需额外经过的参数距离变小，而对应的快时钟等待变长。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+设 $z=-s>0$，以 $\mathcal R(y)=y'-(s+y^2)$ 为残差。对冻结曲线 $-\sqrt z$，右端恰是零，但导数为 $1/(2\sqrt z)$，故残差非零。若 $y=-\sqrt z-c/z$，那么
+$$
+y'=\tfrac12 z^{-1/2}-c z^{-2},\qquad
+s+y^2=2c z^{-1/2}+c^2z^{-2}.
+$$
+所以残差是 $(1/2-2c)z^{-1/2}-(c+c^2)z^{-2}$。消掉首项要求 $c=1/4$，和（18.4）中的第一个 Airy 比值修正相同。这只解释了远离折叠的第一修正，不能推出正时刻的极点常数。
+
+</div>
+
+## 第十九章　有限初值如何选中 Airy 支，有限阈值何时跨过
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+将（19.2）除以增长解和衰减解的相应值，得
+$$
+c=\frac{\operatorname{Ai}(T)}{\operatorname{Bi}(T)}
+\frac{\operatorname{Ai}'(T)/\operatorname{Ai}(T)+\sqrt T}
+     {-\sqrt T-\operatorname{Bi}'(T)/\operatorname{Bi}(T)} .
+$$
+第二因子的分子为 $-1/(4T)+O(T^{-5/2})$，分母渐近为 $-2\sqrt T$，所以它渐近于 $1/(8T^{3/2})$，是正的。第一因子渐近于 $\frac12e^{-(4/3)T^{3/2}}$。乘得
+$$
+c\sim\frac1{16T^{3/2}}\,e^{-(4/3)T^{3/2}}>0.
+$$
+冻结吸引根并不是精确进入轨迹，但在远处用它作为初值只混进很小的增长支。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+先取一个足够小的固定正数 $c$，在 $s=-T$ 指定
+$$
+y_{\mathrm{in}}=
+\frac{\operatorname{Ai}'(T)+c\operatorname{Bi}'(T)}
+     {\operatorname{Ai}(T)+c\operatorname{Bi}(T)} .
+$$
+分母正。由于固定 $T>0$ 的 $\operatorname{Ai}'(T)<0$，还可令 $c$ 足够小使分子仍负。以 $x(t_{\mathrm{in}})=\epsilon^{1/3}y_{\mathrm{in}}$ 作为每个 $\epsilon$ 的初值，线性表示和初值唯一性给出同一个归一化混合系数 $c$。这里 $T$ 没有随 $\epsilon$ 增长，不能得到 $c=O(e^{-\text{常数}/\epsilon})$。对足够小的非零 $c$，零点也会偏离 $\alpha$；原单位下变动仍乘整体的 $\epsilon^{2/3}$ 尺度。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+$\epsilon^{2/3}=10^{-4}$，故极点主项为 $\alpha\cdot10^{-4}\approx2.338107\cdot10^{-4}$。阈值修正为 $\epsilon/h=2\cdot10^{-6}$，所以
+$$
+t_h\approx 2.338107\cdot10^{-4}-2\cdot10^{-6}
+=2.318107\cdot10^{-4}.
+$$
+这里是慢参数值；这是取两项的近似，不声称忽略的项恰好为零。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+将 $\operatorname{Ai}(-s_*(c))+c\operatorname{Bi}(-s_*(c))=0$ 对 $c$ 求导，在 $c=0,s_*=\alpha$ 处给
+$$
+s_*'(0)=\frac{\operatorname{Bi}(-\alpha)}{\operatorname{Ai}'(-\alpha)} .
+$$
+用 Wronskian 并代入 $\operatorname{Ai}(-\alpha)=0$，得 $-\operatorname{Ai}'(-\alpha)\operatorname{Bi}(-\alpha)=1/\pi$。故
+$$
+s_*'(0)=-\frac1{\pi\,\operatorname{Ai}'(-\alpha)^2}<0.
+$$
+增加一点正的增长支系数会把极点向较早的 $s$ 移动。符号来自零点处的 Wronskian，不依赖图像目测。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+用第十八章给出的 $\ell=(\epsilon^2/(ab))^{1/3}$、$m=(a\epsilon/b^2)^{1/3}$，吸引进入解的极点在 $t_*=\ell\alpha$，归一化阈值为 $H=h/m$。由本章极点附近的估计，达到阈值的归一化位置比 $\alpha$ 早 $H^{-1}+O(H^{-3})$，恢复慢参数得
+$$
+t_h=\alpha\left(\frac{\epsilon^2}{ab}\right)^{1/3}
+-\frac{\epsilon}{b h}+O(\ell m^3/h^3).
+$$
+用的是 $\ell m=\epsilon/b$。因此慢扫率与二次曲率 $b$ 和阈值 $h$ 决定首个提前量；线性扫参系数 $a$ 进入极点主项，但在首个阈值修正中抵消。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1 解。** $8=2^3$，对应指数为三。由命题20.2，全部正连续解为
+$$
+ F(x)=x^3P(\log_2 x),
+$$
+其中 $P$ 是任意正连续一周期函数。比如取 $P(t)=2+\cos(2\pi t)$，始终严格为正，而且 $P(t+1)=P(t)$。于是 $F(2x)=8F(x)$，但周期因子并非常数，因此不是纯幂律。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2 解。** 两倍率的指数均为二。若 $\log3/\log2$ 为有理数 $m/n$（$m,n$ 为正整数），则 $n\log3=m\log2$，进而 $3^n=2^m$。左式只含素因子3、右式只含素因子2，与整数唯一分解矛盾，所以两对数之比是无理数。由定理20.4，正连续函数只能为 $F(x)=F(1)x^2$。这里第二种尺度与第一种不可公度，排除了非恒定的对数周期因子。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3 解。** $16=4^2$，可选
+$$
+ F(x)=x^2[2+\cos(2\pi\log_4 x)].
+$$
+因为把 $x$ 乘四时周期因子的自变量加一，所以严格有 $F(4x)=16F(x)$。而乘二时自变量只加 $1/2$，余弦翻转符号。具体地 $F(1)=3$，$F(2)=4[2+\cos(\pi)]=4$，并不等于 $4F(1)=12$。所以只知道倍率四上的幂律，不能推出倍率二上的幂律。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4 解。** 将 $\lambda=q^{1/2}$ 代入响应比。第一列 $x=q^n$ 的周期因子为 $1+\delta$，缩放后为 $1-\delta$，故
+$$
+ \alpha_{\rm eff}(q^n;\lambda)=
+ \alpha+\frac{2}{\log q}\log\frac{1-\delta}{1+\delta}<\alpha .
+$$
+第二列 $x=q^{n+1/2}$ 正好交换两个因子，故
+$$
+ \alpha_{\rm eff}(q^{n+1/2};\lambda)=
+ \alpha+\frac{2}{\log q}\log\frac{1+\delta}{1-\delta}>\alpha .
+$$
+两种有效指数在各自无限尺度序列上保持不同常数，且偏离量相反。这不是大尺度后自动消失的有限尺度误差，而是由离散尺度周期性产生。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5 解。** 在 (20.1) 下，定理20.1 给 $F(x)=2x^\alpha$。因此 $F(e)=2e^\alpha=6$，解得 $\alpha=\log3$。于是 $m(\lambda)=\lambda^{\log3}$、$F(x)=2x^{\log3}$。没有尺度协变条件时，满足两个给定函数值的正连续函数有无穷多个。例如
+$$
+ F(x)=2x^{\log3}\exp[(\log x)(\log x-1)]
+$$
+在 $x=1,e$ 的额外指数均为零，仍具有给定数值，但指数修正并非线性于 $\log x$，因此不是同一个幂律函数。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1 解。** 对固定 $\lambda>0$，
+$$
+ \frac{F(\lambda x)}{F(x)}
+ =\lambda^\alpha\left(1+\frac{\log\lambda}{\log x}\right)^\beta\longrightarrow\lambda^\alpha.
+$$
+因此正则变动指数为 $\alpha$。直接求导可得 $xF'(x)/F(x)=\alpha+\beta/\log x\to\alpha$，与命题21.1一致。若 $\alpha\ne0$，对充分大的 $x$ 导数的符号等于 $\alpha$ 的符号，故最终单调；若 $\alpha=0$，符号由 $\beta$ 决定，$\beta=0$ 时为常数，因此这些情形均满足最终单调性。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2 解。** 该函数为 $x^{1/2}(\log x)^{-1}$，由21.1 知指数 $\alpha=1/2>-1$ 且最终递增，因此 (21.4) 适用。得到
+$$
+ \int_e^x \frac{\sqrt y}{\log y}dy
+ \sim\frac{x\sqrt x}{(3/2)\log x}
+ =\frac23\frac{x^{3/2}}{\log x}.
+$$
+这不是精确的纯幂 $Cx^{3/2}$，还保留慢变因子 $1/\log x$；积分本身以指数 $3/2$ 正则变动并趋于无穷。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3 解。** 指数为 $-2<-1$，且 $F$ 最终递减，故尾积分由 (21.5) 给出
+$$
+ \int_x^\infty\frac{\log y}{y^2}dy\sim\frac{xF(x)}1=\frac{\log x}{x}.
+$$
+直接积分，
+$$
+ \int_x^\infty\frac{\log y}{y^2}dy
+ =\left[-\frac{\log y+1}{y}\right]_x^\infty
+ =\frac{\log x+1}{x}.
+$$
+其与上述渐近主项的比值为 $1+1/\log x\to1$，核对正确。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4 解。** 对每个固定倍率，$F(\lambda x)/F(x)\to\lambda^{-1}$，故所有实数 $p$ 对应的正则变动指数都是 $-1$。令 $s=\log y$，则
+$$
+ \int_e^x\frac{dy}{y(\log y)^p}
+ =\int_1^{\log x}s^{-p}ds
+ =\begin{cases}
+ \big((\log x)^{1-p}-1\big)/(1-p),&p\ne1,\\
+ \log\log x,&p=1 .
+ \end{cases}
+$$
+若 $p<1$，第一项趋于正无穷；若 $p=1$，第二项也发散；若 $p>1$，第一项趋于有限值 $1/(p-1)$。同一个临界幂指数可以对应三类累积行为，慢变因子给出了额外信息。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5 解。** 对数周期因子正且夹在 $1-\delta$ 与 $1+\delta$ 之间，因而其对数有界。因此
+$$
+ \frac{\log F(x)}{\log x}
+ =\alpha+\frac{\log[1+\delta\cos(2\pi\log_q x)]}{\log x}
+ \longrightarrow\alpha.
+$$
+然而对固定倍率 $\lambda=\sqrt q$，分别沿 $x=q^n$ 与 $x=q^{n+1/2}$ 有响应比
+$$
+ \lambda^\alpha\frac{1-\delta}{1+\delta},\qquad
+ \lambda^\alpha\frac{1+\delta}{1-\delta}.
+$$
+两者不同，故该倍率下的响应比没有唯一极限，违反正则变动的定义 (21.1)。仅有全局对数增长指数，不能排除持续的对数周期修正。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1** 无常数时指数 $\alpha=2$、对数幂 $\gamma=1$，故逆尺度为 $\sqrt2\, y^{1/2}(\log y)^{-1/2}$。原响应乘了三，取逆增加因子 $3^{-1/2}$，所以
+
+$$
+F^{-1}(y)\sim\sqrt{\frac{2y}{3\log y}}.
+$$
+
+也可将右端直接代回：因其对数与 $\log y$ 之比趋 $1/2$，$3V(y)^2\log V(y)/y=2\log V(y)/\log y\to1$，再用定理22.2 得到同样结论。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2** 展开 $F(x)=x^{3/2}+x^{7/6}$，两个幂次为正且导数都为正，故严格递增。它与 $x^{3/2}$ 渐近等价，且取 $V(y)=y^{2/3}$ 有
+
+$$
+F(V(y))/y=1+y^{-2/9}\to1.
+$$
+
+因此 $F^{-1}(y)\sim y^{2/3}$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3** 内层趋于无穷且指数为 $1/3$；外层最终递增、指数为二，故复合指数为 $2/3$。计算对数 $\log H(x)=\frac13\log x+2\log\log x\sim\frac13\log x$。而 $H(x)^2=x^{2/3}(\log x)^4$，所以
+
+$$
+F(H(x))=\frac{x^{2/3}(\log x)^4}
+{\frac13\log x+2\log\log x}
+\sim3x^{2/3}(\log x)^3.
+$$
+
+这保留了比例规律不能单独给出的慢变因子及常数三。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4** 令 $G=F^{-1}$，由常数推广，$V(y)/G(y)\to16^{1/4}=2$。故候选逆尺度大了一倍；将它缩为 $V(y)/2$ 可纠正渐近常数。确实，由固定倍率的比例律，$F(V(y)/2)/F(V(y))\to2^{-4}=1/16$，乘上原比值十六，乘积便趋于一。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5** 对固定 $c>0$，$(\log(cx)/\log x)^2\to1$，指数为零。函数严格递增且无界，其逆函数为 $G(y)=e^{\sqrt y}$（$y>0$）。取固定倍率四，则 $G(4y)/G(y)=e^{\sqrt y}\to\infty$；若有有限指数 $\nu$，同一比值本应趋于有限正数 $4^\nu$，矛盾。缺少的正是定理要求的原响应指数 $\alpha>0$。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1** 换元 $t=xu$ 得卷积为 $x B(3/2,1/2)$。再令 $u=\sin^2\theta$，$0<\theta<\pi/2$，Beta 被积式与微分的乘积为 $2\sin^2\theta\,d\theta$，故
+
+$$
+B(3/2,1/2)=\int_0^{\pi/2}2\sin^2\theta\,d\theta=\frac\pi2,
+\qquad H(x)=\frac{\pi x}2.
+$$
+
+这又是幂函数恰好严格齐次的例子，故主项不是近似，而是精确式。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2** 指数分别为一、二，常数为 $B(2,3)=1!2!/4!=1/12$，故 $H(x)\sim x^4/12$。直接计算乘积 $(1+t)(1+x-t)^2$ 的最高总次数项 $t(x-t)^2$，积分为
+
+$$
+\int_0^x t(x-t)^2dt
+=x^4\left(\frac12-\frac23+\frac14\right)
+=\frac{x^4}{12}.
+$$
+
+其余项至多为二次，积分至多为三次，确证同一主项。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3** $F$ 最终递增，指数为二。由 Gamma 递推 $\Gamma(3)=2$，所以
+
+$$
+\mathcal L F(z)\sim
+2z^{-3}\log(1/z).
+$$
+
+初始有限段积分不超过 $e$，而右侧趋无穷，改变该段的具体数值不影响主项。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4** 直接积分得 $H(x)=1-(1+x)^{-1}$，它最终为正、递增且趋于一，故指数为零。定理23.2 给 $\mathcal L H(z)\sim\Gamma(1)H(1/z)/z\sim z^{-1}$。原函数 $F$ 指数为 $-2$，远端累计有限，所以卷积由其总质量一决定；$xF(x)G(x)\sim x^{-1}$ 反而趋零。这不满足定理23.1 的 $\alpha>-1$ 条件。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5** 换元 $u=zt$，分别得 $\mathcal L F(z)=\Gamma(p)z^{-p}$、$\mathcal L G(z)=\Gamma(r)z^{-r}$。卷积本身为 $H(x)=B(p,r)x^{p+r-1}$，其变换为
+
+$$
+B(p,r)\Gamma(p+r)z^{-(p+r)}
+=\Gamma(p)\Gamma(r)z^{-(p+r)}.
+$$
+
+它恰等于两个原变换之积；由于所有积分均为正且有限，Tonelli 与换元都合法。
+
+</div>

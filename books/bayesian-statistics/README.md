@@ -36,6 +36,24 @@
 26. [预测比均值后验更宽，先验能不能不用正定尺度](26_multivariate_t_prediction_and_improper_priors.md)
 27. [混合里有几种成分，和成分该叫几号](27_finite_gaussian_mixtures_identifiability_and_label_symmetry.md)
 28. [忘掉组号以后，还能精确算哪些读数在一起](28_finite_mixture_collapsed_allocations_and_partitions.md)
+29. [分组可以无限开，计算时扔掉的尾巴有多大](29_dirichlet_process_gaussian_mixtures_and_truncation.md)
+30. [只有一个正态来源，为什么后验仍会拆出多组](30_dp_mixture_occupied_cluster_count_inconsistency.md)
+31. [边际曲线的斜率，怎样给出单次观测的后验均值](31_tweedie_identity_and_gaussian_bayes_risk.md)
+32. [不预设混合组数，也能检验先验似然是否做到最好](32_gaussian_mixing_npmle_and_support_certificates.md)
+33. [每个坐标都只收一点，整个后验还能贴近吗](33_growing_dimension_gaussian_posterior_total_variation.md)
+34. [后验质量正好九成五，反复实验也一定盖住九成五吗](34_growing_dimension_credible_ball_coverage.md)
+35. [给直方图放先验，后验误差怎样分账](35_dirichlet_histogram_density_and_posterior_risk.md)
+36. [用同一批读数比较直方图，细格什么时候值得](36_histogram_model_evidence_and_local_separation.md)
+37. [稀疏信号中，到底是没有影响还是影响很小](37_gaussian_spike_slab_inclusion_and_decision.md)
+38. [每个坐标几乎确定为零，整体支持还不一定确定](38_sparse_gaussian_posterior_support_mass_and_marginal_decisions.md)
+39. [先从先验生成一个真参数，再检查后验能不能认出它](39_simulation_based_posterior_rank_calibration.md)
+40. [总名次图看起来均匀，为什么还不能证明后验计算正确](40_conditional_rank_calibration_and_identification_limits.md)
+41. [Poisson 后验矩的边际概率比率与贝叶斯决策](41_poisson_posterior_moment_ratios_and_bayes_decisions.md)
+42. [有界 Poisson 强度的经验贝叶斯比率估计及误差](42_bounded_poisson_empirical_bayes_frequency_ratio_error.md)
+43. [点原假设的 Bayes 因子在原假设下怎样波动](43_normal_point_null_bayes_factor_and_local_alternatives.md)
+44. [替代先验在零点消失，为什么会改变模型证据的幂次](44_nonlocal_prior_order_and_bayes_factor_asymptotics.md)
+45. [有限错设模型的后验集中与 KL 距离](45_finite_misspecified_bayes_model_kl_concentration.md)
+46. [等 KL 模型之间的随机后验选择](46_equal_kl_models_and_random_posterior_selection.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -60,3 +78,21 @@
 第二十五章推导逆 Wishart 归一、正态联合共轭与数据证据；第二十六章区别均值与未来观测的多元 t、联合预测相关，以及非正规先验的秩门槛和预测矩门槛。
 
 第二十七章区分有限高斯混合的无序可辨识、开放方差似然退化和后验标签对称。第二十八章把固定组数模型折叠为无标签分区，给出计数与预测密度、重新分组公式和固定样本的 Pólya 极限。
+
+第二十九章把 Dirichlet 过程接到有观测噪声的高斯混合，积分得到分区后验，并证明折棍截断的联合、数据平均后验误差。第三十章按小块大小累加赔率，严格证明真实单正态下占用一块的后验趋零，并区别密度识别与分组计数。
+
+第三十一章由高斯卷积推导 Tweedie 后验矩、边际信息与风险，以及估计分数的确切额外代价。第三十二章用混合似然凸包给出有限支撑、全局方向检验和带网格误差的经验贝叶斯拟合证书。
+
+第三十三章用精确 Hellinger 亲和度给增维高斯后验的全变差充要条件，区分联合与固定投影。第三十四章用非中心卡方给可信球的频率覆盖极限，比较收缩与维数的尺度，并给已知范数上界下的有限样本校准。
+
+第三十五章以 Dirichlet 等长直方图给出后验预测、有限样本四项风险和 Hölder 率。第三十六章以共同读数密度计算模型证据、定维选格及两格相对均匀的局部门槛。
+
+第三十七章用点质量–正态混合推导信号后验、类别决策及平方损失/预测的区别。第三十八章证明全零模型的整体支持后验质量极限，区分正确的边际分类与完整支持概率，再给强稀疏信号的整体后验集中充分条件。
+
+第三十九、四十章建立先验预测模拟的后验秩精确均匀、并列随机化、抽样区间覆盖及依赖反例；由近似后验名次的二项混合刻画有限矩条件与条件辨识，给忽略数据的反例、预定分组校准和联合结构边界。
+
+第四十一章证明Poisson混合后验矩的相邻边际比率、均值单调性与平方风险分解，区分估计潜强度与预测同强度新计数。第四十二章以独立分子分母频数、加一和合法区间截平给固定强度上界下的有限样本加权误差及统一额外风险O(log²n/n)。
+
+第四十三章在正态点原假设中推出Bayes因子分数矩、原假设精确尾部及中间信号检测边界。第四十四章由先验零点消失阶推导局部证据幂次、二次矩先验精确因子和相应中间效应边界。
+
+第四十五章证明有限错设候选的KL后验赔率、指数集中和Hoeffding证书，以及模型平均顺序预测的确定后悔界。第四十六章以CLT/重对数律刻画等KL双候选随机端点、多候选高斯赢家、局部差异与预测风险。

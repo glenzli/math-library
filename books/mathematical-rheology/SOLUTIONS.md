@@ -1098,3 +1098,433 @@ $$
 **解答 17.5。** 固定 $w=1$，推论给 $A_{11}/b\to(2w-1)/(2w)=1/2$，$f\to2w=2$，故 $A_{22}\to1/(f+2w)=1/4$。固定有限 $b$ 而让 $w$ 增大，定理 17.2 给 $A_{11}\to b$，所以 $A_{11}/b\to1$。前者撤走材料伸长上限、加载率保持；后者材料不变而加载率升高，不能把两条结论当成相同极限。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**习题 18.1 解。** 速率为零时两个方程各自衰减：
+$$
+B=B_0 e^{-u},\qquad N=N_0 e^{-u},\qquad
+\det A=1+N_0 e^{-u}-B_0^2 e^{-2u}.
+$$
+最后一式也等于 $(1-e^{-u})+e^{-u}\det A(0)+B_0^2(e^{-u}-e^{-2u})$，所以只要 $\det A(0)>0$ 就一直为正。构象的一阶方程没有冲量，$A$ 连续，故停止瞬间聚合物剪切应力等于 $GB_0$；除非它原来恰为零，否则不能跳为零。牛顿溶剂的剪切读数正比于速率，速率一停便归零。这两部分不应合并成一个共同的瞬时衰减。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**习题 18.2 解。** 把 $B=p\cos u+q\sin u$ 代入 $B'+B=\cos u$，得 $p+q=1,\ q-p=0$，故 $p=q=1/2$。于是 $2wB=\tfrac12(1+\cos2u+\sin2u)$。取 $N=m+c\cos2u+d\sin2u$，从方程得 $m=1/2,\ c+2d=1/2,\ d-2c=1/2$，即
+$$
+N=\frac12-\frac1{10}\cos2u+\frac3{10}\sin2u .
+$$
+波动振幅是 $\sqrt{10}/10$，故最大、最小值为 $1/2+\sqrt{10}/10$ 和 $1/2-\sqrt{10}/10$。当 $B=0$，$u=-\pi/4$ 模 $\pi$，所以 $\cos2u=0,\ \sin2u=-1$，这时 $N=1/5$ 并未归零。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**习题 18.3 解。** 三个无量纲读数依次为
+$$
+\overline N=\frac{W^2}{1+\Omega^2},\qquad
+\operatorname{amp}_{2\Omega}(N)=\frac{W^2}{\sqrt{1+\Omega^2}\sqrt{1+4\Omega^2}},\qquad
+\operatorname{amp}_{\Omega}(B)=\frac{|W|}{\sqrt{1+\Omega^2}} .
+$$
+固定 $W$ 时，前两项随 $\Omega^{-2}$ 消失，非零 $W$ 时主系数分别是 $W^2,W^2/2$；剪切振幅随 $\Omega^{-1}$ 消失。固定 $\Gamma$ 则取 $W=\Gamma\Omega$，三项分别趋于 $\Gamma^2,\Gamma^2/2,\Gamma$，都不为零。得到聚合物应力读数时三项乘相同的 $G$。本题未将溶剂另外贡献的 $\eta_{\mathrm s}g$ 算作聚合物剪切振幅。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**习题 18.4 解。** 在历史积分把 $u$ 换成 $u+P/2$，被积的 $w$ 反号，所以 $B$ 反号。于是 $wB$ 在半周期平移下不变，第二条历史积分也不变。只要 $w=0$ 几乎处处，两个读数都为零；反过来 $\overline N=2\,\overline{B^2}=0$ 迫使连续函数 $B$ 在整周期恒为零，(18.1) 再给 $w=B'+B=0$ 几乎处处。半周期性质来自换号对称，但平均值恒等式不需要该额外对称。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**习题 18.5 解。** 在 $0\le u\le a$ 有 $B(u)=W+(B(0)-W)e^{-u}$。半周期换号使 $B(a)=-B(0)$，联立得
+$$
+B(0)=-W\frac{1-e^{-a}}{1+e^{-a}}=-W\tanh(a/2).
+$$
+两半周期的 $wB$ 完全相同，因此
+$$
+\overline N=\frac{2W}{a}\int_0^a B(u)\,du
+=2W^2\left(1-\frac{2\tanh(a/2)}{a}\right).
+$$
+最后一步用了 $(1+\tanh(a/2))(1-e^{-a})=2\tanh(a/2)$。当 $a\to\infty$，上式趋于 $2W^2$；乘 $G$ 后等于任一符号的恒剪切的法向差 $2\eta_{\mathrm p}\tau g^2$。当 $a\downarrow0$，由 $\tanh(a/2)=a/2-a^3/24+O(a^5)$，平均量为 $W^2a^2/6+O(a^4)$，因频繁反转而变小。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**习题 19.1 解。** 常矩阵的基解给 $P=\operatorname{diag}(e^{gT},e^{-gT})$，故 $\rho(P)=e^{gT}$。判据是 $g<1/(2\tau)$，临界恰为 $g=1/(2\tau)$。沿第一主轴的源项为
+$$
+q=\frac1\tau\int_0^T e^{(2g-1/\tau)(T-s)}\,ds,
+$$
+在临界为 $T/\tau$，且齐次周期系数 $e^{(2g-1/\tau)T}=1$。因此每周期 $A_{11}$ 正好多 $T/\tau$，与第十五章临界式 $A_{11}(t)=A_{11}(0)+t/\tau$ 一致。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**习题 19.2 解。** 两段为相反的对角梯度，第二段变形是第一段的逆，故 $P=I$。于是 $W=e^{-h/\tau}I$，$\rho(W)<1$ 对任意有限 $g$ 都成立。由周期固定点得到
+$$
+A_*=(1-e^{-2h/\tau})^{-1}Q .
+$$
+全过程的 $F(T,s)$ 都是对角矩阵，所以 $Q$ 对角且 $A_*$ 也对角。这不表示每段都不伸长；周期内某些分量可很大，稳定只要求重复整个周期时不继续累积无界。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**习题 19.3 解。** 后做的阶段左乘，故
+$$
+P=Y(-a)X(-a)Y(a)X(a)
+=\begin{pmatrix}1-a^2&-a^3\\a^3&1+a^2+a^4\end{pmatrix}.
+$$
+各因子行列式一，所以 $\det P=1$，矩阵迹 $2+a^4$。当 $a\ne0$，特征值是两个正的倒数，较大者满足 $\log\rho(P)=2\operatorname{arsinh}(a^2/2)$；$a=0$ 时同式给零。吸引的周期解条件等价于
+$$
+a^2<2\sinh\!\left(\frac{T}{4\tau}\right).
+$$
+中间两阶段对换后，先后变成 $X(a),X(-a),Y(a),Y(-a)$；相邻逆矩阵抵消，$P=I$，于是任意 $a$ 都稳定。原序和新序的速度梯度积分均等于零：每种剪切都有一正一反，段长又相同。差异只来自不交换的次序，不来自平均梯度。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**习题 19.4 解。** 记 $\mu=\rho(P)>1$，(19.3) 等价于 $0<\tau<\tau_c=T/(2\log\mu)$。沿题给复向量取固定点式 (19.4) 得
+$$
+v^*A_*v=\frac{q(\tau)}{1-\mu^2 e^{-T/\tau}},\qquad q(\tau)=v^*Q(\tau)v.
+$$
+在 $\tau$ 接近正数 $\tau_c$ 的紧区间上，(19.1) 的积分核连续于 $\tau$ 且有共同可积上界，故 $q(\tau)\to q(\tau_c)>0$。函数 $\mu^2 e^{-T/\tau}$ 在 $\tau_c$ 等于一，导数为 $T/\tau_c^2$，所以
+$$
+v^*A_*v\sim
+\frac{q(\tau_c)\tau_c^2}{T}\frac1{\tau_c-\tau}.
+$$
+这个常数由一个固定投影的周期内源项决定；不要求 $P$ 对称，也没有断言整个矩阵的范数必以同一常数发散。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**习题 19.5 解。** 将传播从 $s$ 分段写成
+$$
+F(s+T,s)=F(s+T,T)F(T,0)F(0,s)=F(s,0)\,P\,F(s,0)^{-1}.
+$$
+最后一步用梯度周期性，同一个相位图的传播矩阵可逆，故两个整周期矩阵相似，谱半径相同。若 $A$ 为正定周期解，则从 $s$ 到 $s+T$ 自由能的净变化为零。沿一周期积分能量式给
+$$
+\int_s^{s+T}\sigma_{\mathrm p}:D\,dt
+=\frac{\eta_{\mathrm p}}{2\tau^2}\int_s^{s+T}\operatorname{tr}(A+A^{-1}-2I)\,dt\ge0.
+$$
+由正定构象的特征值逐一满足 $a+a^{-1}\ge2$，右侧非负。瞬时功可以正负交替，但周期总聚合物功恰好付给松弛耗散，而非积在构象里。若另计溶剂，其非负耗散另加，不改变这里的聚合物等式。
+
+</div>
+
+## 第二十章
+
+[返回本章习题](20_hookean_brownian_dumbbells_and_exact_moment_closure.md#习题)。
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** $L=0$、$\tau=2$ 时，$\Phi(t,0)=e^{-t/4}I$，故 $m(t)=e^{-t/4}(0,1)^{\mathsf T}$。由式 (20.4)，
+$$
+ A(t)=I+e^{-t/2}(A(0)-I)
+      =\operatorname{diag}(1-e^{-t/2},1+3e^{-t/2}).
+$$
+取 $t=2\log2$ 得 $A=\operatorname{diag}(1/2,5/2)$、$m=(0,1/\sqrt2)^{\mathsf T}$。虽然初始第一方向二阶矩为零，布朗积分协方差在它上也给 $1-e^{-t/2}>0$，没有被初态约束住。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** $M=L-I/(2\tau)$ 上三角，两特征值均为 $-1/(2\tau)$，故 Hurwitz。把 $A_*=\begin{pmatrix}a&c\\ c&d_0\end{pmatrix}$ 放入 $\dot A=0$，得到 $d_0=1,\ c=\tau\gamma d_0=2,\ a=1+2\tau\gamma c=9$。于是 $A_*=\begin{pmatrix}9&2\\2&1\end{pmatrix}$，行列式 $9-4=5>0$。速度梯度不是对角矩阵，平衡协方差仍存在；两个坐标的连接向量在平衡并不独立。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** $M=\operatorname{diag}(0,-1)$，所以 $A_{11}'=1$、$A_{22}'=-2A_{22}+1$，非对角元由初始零保持零。解得
+$$
+ A_{11}(t)=1+t,\qquad A_{22}(t)=\tfrac12+\tfrac12e^{-2t}.
+$$
+第一主方向的确定性伸长恰好抵消线性回弹，导致 $M$ 的特征值为零；布朗运动却继续注入 $1$ 的二阶矩速率，因而不是稳态。第二方向仍有净回复，平衡到 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 设 $t\ge s$，平衡下 $\mathbb E|R_s|^2=\mathbb E|R_t|^2=d$。取式 (20.5) 的迹得 $\mathbb E(R_s^{\mathsf T}R_t)=d e^{-(t-s)/(2\tau)}$，所以
+$$
+ \mathbb E|R_t-R_s|^2=2d\big(1-e^{-(t-s)/(2\tau)}\big).
+$$
+一般用 $|t-s|$ 替代差值；在相隔很久时趋于 $2d$。各时的构象都维持不变，却不意味着一根链没有运动。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 两种初始分布均零均值、二阶矩一，故 (20.4) 给所有时刻二阶矩一。设 $a=e^{-t/(2\tau)}$、$b^2=1-a^2$，则 $R_t=aR_0+bZ$，其中 $Z$ 为独立标准正态。若 $R_0$ 正态，$R_t$ 仍标准正态，四阶矩为 $3$。若 $R_0$ 对称取 $\pm1$，奇次交叉项期望为零，四阶矩为
+$$
+  a^4+6a^2b^2+3b^4=3-2a^4.
+$$
+对每个有限 $t$ 此值小于 $3$，无穷远才趋同。这表明二阶矩方程已闭合，并不等于有限时刻的整个分布由该矩唯一确定。
+
+</div>
+
+## 第二十一章
+
+[返回本章习题](21_fene_equilibrium_and_peterlin_closure_error.md#习题)。
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 由 (21.3)，真实 $A_{\mathrm{eq}}=(10/14)I=(5/7)I$ 且 $T_{\mathrm{eq}}=I$。将该 $A$ 代入未校准式 (21.4)，分母 $1-(10/7)/10=6/7$，故 $T_{\mathrm P}=(5/6)I$。未校准模型在无流要求 $T_{\mathrm P}=I$，令平衡 $A=aI$，解 $a/(1-2a/10)=1$ 得 $a=5/6$。这里两个 $5/6$ 分属“真实平衡代进近似回弹”和“近似模型的平衡构象”，数值相同不代表量相同。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 此时 Beta 参数 $a=3/2,c=5$。用一次、两次 Beta 递推分别得
+$$
+ \mathbb E S=\frac{a}{a+c}=\frac3{13},\qquad
+ \mathbb E S^2=\frac{a(a+1)}{(a+c)(a+c+1)}=\frac1{13}.
+$$
+方差是 $1/13-9/169=4/169$。真实径向平方均值为 $b\mathbb E S=24/13$；由各向同性平均分到三个对角元，每个 $8/13$，也等于式 (21.3) 的 $8/(8+3+2)$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 等概率给 $A=\operatorname{diag}(1/2,2)$，故 $\operatorname{tr}A=5/2$、闭合分母 $1-(5/2)/10=3/4$。对两个真实伸长，分母分别为 $9/10$ 与 $6/10$。因此
+$$
+T=\operatorname{diag}(5/9,10/3),\qquad
+T_{\mathrm P}=\operatorname{diag}(2/3,8/3).
+$$
+迹的真值减近似为 $35/9-10/3=5/9>0$，第一方向的真值减近似却是 $-1/9$，第二方向为 $2/3$。因为第一方向只在较短状态贡献，应取较小的回弹放大；用同一平均分母反而高估了它。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 各向异性权重给 $A=\operatorname{diag}(3/4,1/4)$，迹为一。这里每个状态都满足 $|R|^2=1$，所以不论方向，分母是同一个 $1-1/b$，可以直接提出期望。于是
+$$
+ T=T_{\mathrm P}(A)=\frac{b}{b-1}\operatorname{diag}(3/4,1/4).
+$$
+平均代换在此恰好成立，依赖的是伸长的零方差，不要求方向均匀。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 真实微观平衡对角元 $A_0=5/7$，归一后的上界 $B=b/A_0=14$。式 (21.6) 在 $A'=I$ 时系数 $(14-2)/(14-2)=1$，得到 $I$；当 $A'=\operatorname{diag}(2,1)$，其迹为 $3$，系数为 $(14-2)/(14-3)=12/11$，结果 $\operatorname{diag}(24/11,12/11)$。真实回弹要对不同长度和方向的分布求期望，而一个二阶矩没有确定这个分布；在平衡对齐尺度，只给第一式设定了正确零点，不能证明第二式对任意实现该构象的微观分布都精确。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1 解。** 根据 (22.3)，对角元方差为 $2/m=1/50$，非对角元方差为 $1/m=1/100$。由 (22.4)，总体均方误差为
+$$
+ \frac{(\operatorname{tr}I_3)^2+\operatorname{tr}(I_3^2)}{100}
+ =\frac{9+3}{100}=\frac3{25}.
+$$
+令 $B=C=I_3$，(22.5) 给迹估计方差为 $2\operatorname{tr}I_3/100=3/50$。迹的均值是三，Frobenius 误差则包括所有九个矩元的平方差，两种误差并不相同。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2 解。** 该矩阵正定（首主子式为二，行列式为五）。对 $(i,j,k,l)=(1,1,2,2)$，(22.3) 给两个配对都为 $A_{12}^2=1$，因此
+$$
+ \operatorname{Cov}(\widehat A_{11},\widehat A_{22})=2/20=1/10 .
+$$
+对 $(i,j,k,l)=(1,2,1,2)$，配对分别为 $A_{11}A_{22}=6$、$A_{12}A_{21}=1$，故 $\operatorname{Var}(\widehat A_{12})=7/20$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3 解。** $\operatorname{tr}B=\operatorname{tr}C=0$，$B^2=C^2=I_2$ 且 $\operatorname{tr}(BC)=0$。所以 (22.5) 给两个读数均值为零、方差均为 $4/m$、交协方差为零。但交协方差为零不推出一般二次型独立。例如取 $m=1$、$(X,Y)$ 为标准二维高斯，两个读数是 $D=X^2-Y^2$ 和 $E=2XY$。由极坐标 $X=r\cos\theta,Y=r\sin\theta$，$D=r^2\cos2\theta,E=r^2\sin2\theta$。半径、角度独立，角度均匀分布。由密度 $re^{-r^2/2}$ 得 $\mathbb E r^8=2^4\cdot4!=384$，而角平均 $\cos^2(2\theta)\sin^2(2\theta)$ 为 $1/8$，所以 $\mathbb ED^2E^2=48$。另一方面 $\mathbb ED^2\cdot\mathbb EE^2=4\cdot4=16$。若独立则这两个量应相等，矛盾。故这对零协方差的二次型并不独立。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4 解。** 由定理22.4，秩几乎必然为 $\min(4,2)=2$。两个高斯向量的张成空间几乎必然二维，所以两个外积之和有两个零特征值。但是这个随机二维空间随抽样改变。无偏性只说 $\mathbb E\widehat A_2=A$，而不要求每个样本实现都精确等于 $A$；秩和取期望不可线性交换。因此期望矩阵完全可以有秩四，并不与每个实现的秩为二矛盾。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5 解。** 取 $d=3,\epsilon=1/4$，(22.6) 给失败概率至多
+$$
+ \min\left(1,\frac{3\cdot4}{m(1/4)^2}\right)
+ =\min(1,192/m).
+$$
+令 $192/m\le0.05$ 即得 $m\ge3840$。这是用整个矩阵的 Frobenius 均方误差、再用 Markov 不等式控制算子范数所得的充分样本量。这些步骤可能都比较保守，故不应宣称3840是实际所需的最小值。若有更精确的高斯矩阵谱集中估计，可另行降低充分样本量。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1 解。** 这里 $g_B(R_t)=|R_t|^2$，均值为 $\operatorname{tr}I_3=3$，瞬时方差为 $2\operatorname{tr}I_3=6$。取 $h=\tau\log2$，则 $e^{-h/\tau}=1/2$，代入 (23.3) 得相隔这段时间的协方差为 $6/2=3$。归一化相关恰为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2 解。** $\operatorname{tr}B^2=2$、$T^2=4\tau^2$，括号中的量为
+$$
+ \tau(2\tau)-\tau^2(1-e^{-2})
+ =\tau^2(1+e^{-2}).
+$$
+故 (23.4) 给方差 $2(1+e^{-2})$。单个瞬时样本方差为四，因而有效样本数是
+$$
+ m_{\rm eff}(2\tau)=\frac4{2(1+e^{-2})}
+                   =\frac2{1+e^{-2}}.
+$$
+这比把连续时间长度直接换成“两根独立链”所假想的数值小，反映窗内关联。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3 解。** 有 $q=e^{-\Delta/\tau}=1/2$、$\operatorname{tr}B^2=1$。代入 (23.7)，方括号为
+$$
+ 3+2[2(1/2)+1(1/2)^2]=3+2(5/4)=11/2.
+$$
+所以方差为 $2(11/2)/9=11/9$。若使用三根独立链，每根瞬时方差二，则独立样本平均的方差是 $2/3$。因此三次等间距相关读数的平均方差比三根独立链的平均方差更大，其等效独立样本数为 $2/(11/9)=18/11$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4 解。** $q=1/3$ 时，(23.9) 的渐近方差放大倍数为
+$$
+ \frac{1+q}{1-q}=\frac{4/3}{2/3}=2.
+$$
+相对独立平均的方差等效有效样本数为记录数的 $1/2$（渐近意义）。即使间距固定，正相关的邻近读数仍然在方差双和中作出非零贡献：它们不是独立样本；随着记录数增大，相对方差倍数也不会自动趋一。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5 解。** 对 $T=\tau$，(23.6) 的括号等于 $\tau^2e^{-1}$，因此 $m_{\rm eff}(\tau)=e/2$。单根链估计的 Frobenius 均方误差为 $3(3+1)/(e/2)=24/e$；四根链独立且无偏，取平均使所有误差分量的方差除以四，其结果为
+$$
+ \mathbb E\left\|\frac14\sum_{j=1}^4\bar A_T^{(j)}-I_3\right\|_F^2
+ =\frac6e .
+$$
+这个等式要求每根无流 Hookean 链都由标准中心高斯平衡初态起步，初态和后续布朗增量相互独立，四根链之间也独立。若初态非平衡，需补计平均的偏差；若各链共用相关噪声或初态，也不能直接使用四分之一的方差缩放。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 此时 $\delta=\sqrt{1+8}=3$，且 $\cosh(3\log2)=65/16$、$\sinh(3\log2)=63/16$。定理中的根号内为 $65/16+(5/3)(63/16)=85/8$，因此
+
+$$
+Z_{\log2}(-2)=\frac{\sqrt2}{\sqrt{85/8}}=\frac4{\sqrt{85}}.
+$$
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 由变常数式 $X_s=e^{-s}x+\sqrt2\int_0^s e^{-(s-r)}dW_r$。积分的均值为零，后项的方差为 $1-e^{-2s}$，所以 $\mathbb E_x X_s^2=1+(x^2-1)e^{-2s}$。积分得
+
+$$
+\mathbb E_x J_T=T+\frac{x^2-1}{2}(1-e^{-2T}).
+$$
+
+对 $T>0$ 其等于 $T$ 当且仅当 $x^2=1$；$T=0$ 时任意初态都满足等式。随机平衡初态也因 $\mathbb E X_0^2=1$ 而无偏。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 双时间积分按 $t\ge s$ 合并为
+
+$$
+\operatorname{Var}(J_T)=4\int_0^T(T-h)e^{-2h}dh
+=2T-1+e^{-2T}.
+$$
+
+展开指数，短窗为 $2T^2+O(T^3)$；长窗为 $2T-1+O(e^{-2T})$，首项 $2T$。短窗的构象几乎不变化，正是瞬时平方方差二乘时间平方；长窗的持续相关只产生有限积分相关时间，因此方差只按时长的一次方增长。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 两个参数是 $2q$ 和 $-q$；都需小于 $1/4$，即 $-1/4<q<1/8$。在此区间中变换为 $Z_T(2q)Z_T(-q)$。若只看正方向，公式保证的区间为 $q<1/8$，没有左端限制。负特征值使负参数下的部分轨道反而受到指数放大，故必须新增长度限制；这些是公式的保证区间，不是有限窗的最大全体收敛区间。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 归一化时长为 $T=8/(2\cdot2)=2$，积分参数为 $q=2\tau\eta=-2$，故 $\delta=3$，直接得到
+
+$$
+\mathbb E e^{-\frac12\int_0^8R_t^2dt}
+=\frac e{\sqrt{\cosh6+\frac53\sinh6}}.
+$$
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** $q_2=(1-1/4)/4=3/16$；$q_{1/2}=(1-4)/4=-3/4$。两个率分别为 $(2+1/2-2)/4=1/8$ 与 $(1/2+2-2)/4=1/8$。定理25.2 因而给出
+
+$$
+\lim_{T\to\infty}T^{-1}\log\mathbb P(Y_T\ge2)
+=\lim_{T\to\infty}T^{-1}\log\mathbb P(Y_T\le1/2)=-1/8.
+$$
+
+这里相等的是指数率，不表示有限时长的两事件概率相等。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** $I'(y)=(1-y^{-2})/4$，$I''(y)=1/(2y^3)>0$，所以严格凸，最小点为 $y=1$。当 $y\downarrow0$ 时，$I(y)\sim1/(4y)$；当 $y\to\infty$ 时，$I(y)\sim y/4$。两端都发散，但低平均趋零的代价按倒数增长，高平均的代价按一次方增长，不能用一个全局二次函数准确替代。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** $\Lambda'(-3/4)=1/\sqrt4=1/2$，所以重加权后的平均集中在 $1/2$。此时 $\Lambda(-3/4)=(1-2)/2=-1/2$，且 $q_y y=-3/8$。故
+
+$$
+\Lambda(q_y)-q_yy=-\frac12+\frac38=-\frac18.
+$$
+
+原概率的指数为上述值，即 $-I(1/2)$；重加权使该平均变为典型的，而变换的逆向因子精确补回原概率指数。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 此阈值大于均值三。由独立乘积变换，$I_3(6)=3I(2)=3/8$，故归一时间极限是 $-3/8$。若 $\tau=2$，则 $T=H/4$，从而 $H^{-1}\log\mathbb P(Y_{H/4}^{(3)}\ge6)$ 趋于 $-3/32$。同一个时间平均在两种单位下数值相同，只有概率指数分母的时间量纲发生变化。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** $I(1/2)=1/8$，$I(3/2)=(3/2+2/3-2)/4=1/24$，所以下尾的率较大。由两个精确尾指数相减，
+
+$$
+\lim_{T\to\infty}\frac1T\log
+\frac{\mathbb P(Y_T\le1/2)}{\mathbb P(Y_T\ge3/2)}
+=-\frac18+\frac1{24}=-\frac1{12}.
+$$
+
+因而等量的负偏差在这里指数上更罕见。只保留 $\xi^2/4$ 时，$\xi=-1/2$ 与 $\xi=1/2$ 给相同数值，无法表现精确率函数分母 $y$ 带来的不对称。
+
+</div>

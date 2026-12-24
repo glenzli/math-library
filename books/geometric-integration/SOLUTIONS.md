@@ -947,3 +947,1040 @@ $$
 第二项可代入验证，也满足 $pq^3$ 沿流恒定；$q=0$ 时公式保持原点的这一条坐标直线不动。对 $t=h^2$，须有 $1-h^2q^2/6>0$，可在任意固定紧集内取足够小的 $h$ 实现。反向 $t=-h^2$ 时对所有实 $q$ 分母为正；在正向定义域上先正向再反向，恰回到原状态。
 
 </div>
+
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解 17.1。** 唯一竖段的横坐标是 $1/2$，故 $\int x^2dy=1/4$。两横段的纵坐标依次是 $0,1$，长度各为 $1/2$，故 $\int y^2dx=1/2$。所以
+$$
+e_A=\frac18-\frac16=-\frac1{24},\qquad
+e_B=\frac14-\frac16=\frac1{12}.
+$$
+平方积分分段为 $\int_0^{1/2}x^2dx=1/24$、$\int_0^1(1/2-y)^2dy=1/12$、$\int_{1/2}^1(x-1)^2dx=1/24$，总和 $1/6$。除以四正是 $e_A+e_B=1/24$。两个缺陷允许异号，它们的和依然严格为正。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解 17.2。** 第 $j$ 个小步由位于对角线上的点出发，结束时两个累计量各增 $t_j$。在该步内设标准单元坐标为 $(X,Y)$，则 $x-y=t_j(X-Y)$、$dx+dy=t_j(dX+dY)$。因此它对平方积分贡献 $t_j^3/6$，由（17.3）得
+$$
+e_A+e_B=\frac1{24}\sum_{j=1}^N t_j^3\ge\frac1{24N^2}.
+$$
+因为 $t\mapsto t^3$ 在正轴严格凸，等号只在所有 $t_j=1/N$ 取得。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解 17.3。** 将路径反向，增量序列变成原序列的逆序且每个增量变号。旋转 $(x,y)\mapsto(1-x,1-y)$ 也把增量变号，因此合成后从 $(0,0)$ 出发，得到原增量的逆序。回文条件保证这个逆序仍是原来的序列。故对竖段积分，把路径用该变换重写，得到 $\int x\,dy=\int(1-x)\,dy=1-\int x\,dy$，即 $\int x\,dy=1/2$。同理横段积分也为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解 17.4。** 去掉零段后，首段从 $(0,0)$ 出发。若它是长度 $a>0$ 的横段，则 $y=0$，而它的横中点是 $a/2>0$，不能满足中点恰在对角线上的按段等号条件。事实上该积分为 $a^3/3$，比 $a^3/12$ 多 $a^3/4$。竖段同理。其他各段仍有非严格下界，因此全程总和严格大于按段立方和下界，再应用凸性也不能恢复等号。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解 17.5。** 本章把误差定义为分裂步读数减真流读数。由（17.4），两个坐标的三次项就是
+$$
+(\Delta q,\Delta p)=h^3(2e_Bp,-2e_Aq)+O(h^4).
+$$
+在给定初值处，三阶系数分别是 $2e_B,-2e_A$。它们的最大绝对值至少为 $|e_B|+|e_A|\ge e_B+e_A$，而后者由（17.3）不小于题设下界。于是至少有一个坐标真有三次误差，尽管另一个坐标的系数有可能为零。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解 18.1。** 这里 $d=\sqrt3/4,k=1/(2\sqrt3)$。初始 $q=0$，首踢不改动量，所以状态仍是 $(0,1)$；漂移后是 $(\sqrt3/4,1)$；末踢后
+$$
+p=1-\frac{4}{2\sqrt3}\frac{\sqrt3}{4}=\frac12 .
+$$
+（18.1）第二列在相位 $\pi/3$ 正是 $(\sqrt3/4,1/2)^{\mathsf T}$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解 18.2。** 用 $\sin z=z-z^3/6+z^5/120+O(z^7)$ 与 $\tan s=s+s^3/3+2s^5/15+O(s^7)$，得
+$$
+d=h-\frac{\omega^2h^3}{6}+\frac{\omega^4h^5}{120}+O(h^7),\qquad
+k=\frac h2+\frac{\omega^2h^3}{24}+\frac{\omega^4h^5}{240}+O(h^7).
+$$
+漂移总时间为 $d$，故相对 $h$ 的三次偏差为 $-\omega^2h^3/6$；踢步总时间是 $2k$，偏差为 $+\omega^2h^3/12$。由于 $\omega>0$，这些三次系数均非零，故对应函数在任何含小步的区间上不可能是固定系数乘 $h$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解 18.3。** 精确矩阵为 $-I$，其右上角是零，因而若用三剪切表示，必须 $d=0$。但矩阵乘式中的对角项从而是 $1$，不可能为 $-1$。把时间等分，子段相位为 $\pi/2$，由（18.2）每段用 $d=k=1/\omega$。代入剪切乘积得
+$$
+\begin{pmatrix}0&1/\omega\\-\omega&0\end{pmatrix},
+$$
+其平方为 $-I$，且两个相同子段的三个子时间都为正。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解 18.4。** 两相位分别是 $\pi/4,\pi/2$，故
+$$
+D_h=\operatorname{diag}(\sqrt2/2,\,1/2),\qquad
+B_h=\operatorname{diag}(\sqrt2-1,\,2).
+$$
+逐段计算，首踢得 $p=(1-\sqrt2,-2)$；漂移后 $q=(\sqrt2/2,0)$，末踢得到 $p=(-\sqrt2/2,-2)$。初始能量为 $(1+4)/2=5/2$；末态动能为 $(1/2+4)/2=9/4$，势能为 $(1/2+0)/2=1/4$，所以总能量不变。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解 18.5。** 在 $\omega=0$ 处，把 $\sin(h\omega)/\omega$ 按极限定义为 $h$，把 $\omega\tan(h\omega/2)$ 定为 $0$。这正好把零频模态的两次踢步都变成恒等，保留一次 $q\leftarrow q+hp$。该模态的精确方程是 $q'=p,p'=0$，所以匹配。非零模态仍由（18.2）精确；所有模态的剪切系数实对称，楔积中非标准项成对抵消，即使踢步矩阵在零方向只半正定，也不影响辛性。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**练习 19.1 解。** 交叉偏导为 $\partial_{I_2}\alpha_1=1=\partial_{I_1}\alpha_2$，故辛。取 $S=I_1^2+I_1I_2+\tfrac32 I_2^2$，它的梯度恰为 $\alpha$。相应 Hamilton 方程使 $I$ 不动，并在时间一把两个角度加上 $\alpha$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**练习 19.2 解。** 映射没有更改任何 $I_i$，只把 $\theta_1$ 加上 $I_2$。代入得
+$$
+\Psi^*\omega=(d\theta_1+dI_2)\wedge dI_1+d\theta_2\wedge dI_2
+=\omega+dI_2\wedge dI_1 .
+$$
+余项非零，例如在 $(\partial_{I_2},\partial_{I_1})$ 上取值 $1$，所以不辛。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**练习 19.3 解。** 写映射为 $\Psi(\theta_1,\theta_2,I_1,I_2)=(\theta_2,\theta_1,I_2,I_1)$。新的两个作用量分别等于原先的，恰在 $I_1=I_2$ 时成立。拉回把 $d\theta_1\wedge dI_1$ 与 $d\theta_2\wedge dI_2$ 互换，因而总和不变；$I_1+I_2$ 也不变。该和作为 Hamilton 量时，$\dot\theta_1=\dot\theta_2=1$、$\dot I=0$，任意时间都把两个角度加上同一常量，且不交换作用量。只取一个 $I_1\ne I_2$ 的点就能排除把 $\Psi$ 当成这样的流，时间随状态改变也不行。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**练习 19.4 解。** 频率为 $F'(I)=I$，所以等效物理时间是 $\tau(I)=\alpha(I)/I=h+h^3I$（选给定的未折回相位）。积分相位得 $S_h(I)=\tfrac h2 I^2+\tfrac{h^3}3 I^3$，时间一的角位移是 $S_h'(I)=\alpha(I)$。真实流每个时间 $h$ 前进 $hI$；两边保持 $I$，所以每步差均为 $h^3I^2$，合计 $mh^3I^2$。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**练习 19.5 解。** 在去掉从圆心向左的半径后取角度 $t\in(-\pi,\pi)$。由 $x=r\cos t,y=r\sin t$ 微分，有 $-y\,dx+x\,dy=r^2\,dt$，所以 $S(I)=t$ 在该域的梯度为给定 $\alpha$。但整条逆时针小圆上 $\int\alpha\cdot dI=\int_0^{2\pi}dt=2\pi$。任何另一个全局实值提升只加某个固定 $2\pi k$，其闭路积分是 $2\pi k\cdot\int dI=0$。因此不存在生成此映射的全局只依赖作用量的势。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解。** 在（20.2）中 $F'(I_s)=I_s$，积分用到 $\int_0^1s(1-s)\,ds=1/6$，所以精确方程为
+$$
+2\tan(\alpha/2)=hI\left(1-\tfrac23\sin^2(\alpha/2)\right).
+$$
+展开得 $\alpha+\alpha^3/12=hI-hI\alpha^2/6+O(h^5)$，因为 $\alpha=hI+O(h^3)$。代入三阶项，$\alpha=hI-h^3I^3/4+O(h^5)$。它仅依赖一个作用量，按命题 19.1 辛。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解。** 第一条为 $2\tan(\alpha_1/2)=h\omega$，故 $\alpha_1=2\arctan(h\omega/2)$。第二条为 $2\tan(\alpha_2/2)=hI_2(1-\tfrac23\sin^2(\alpha_2/2))$。小相位分支分别只看到本模式的作用量或常频率，因此交叉导数全为零。真实第一相位为 $h\omega$。对 $h\omega>0$，$\arctan x<x$（其导数 $1/(1+x^2)<1$ 对 $x>0$），所以 $\alpha_1<h\omega$；负值由奇性反向，不等仍成立。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解。** 写 $Q=I_1+I_2$。因 $F_1=F_2=Q$，小相位相等；精确方程为 $2\tan(\beta/2)=hQ(1-\tfrac23\sin^2(\beta/2))$。与单模式的计算相同，$\beta(Q,h)=hQ-h^3Q^3/4+O(h^5)$。因为两个偏导都等于 $\partial_Q\beta$，辛性并不只在截断近似上成立。若 $Q_*$ 为所考察区间内一点，则 $S_h(I_1,I_2)=\int_{Q_*}^{I_1+I_2}\beta(s,h)\,ds$ 的两个偏导各为 $\beta(Q,h)$；它的时间一流就是此步。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解。** 两项三阶偏导分别是 $\partial_{I_2}b_1=-I_2^2/4-I_1^2/6$ 和 $\partial_{I_1}b_2=-I_1^2/4-I_2^2/6$。在 $(1,2)$ 的差为 $(1-4)/12=-1/4$，而一次相位的偏导相消。按（19.3）约定方向，所以偏差为 $\big[-h^3/4+O(h^5)\big]\,dI_2\wedge dI_1$。非零的主项控制充分小的非零步长；改角度提升只加常数 $2\pi$ 的整数倍，不改变任何偏导。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解。** 在（20.2）中把 $h$ 和所有 $\alpha_i$ 同时变号，正切变号，弦上的 $I_s$ 不变。因此唯一的小角分支满足 $\alpha(I,-h)=-\alpha(I,h)$。第一步仍保持原 $I$，第二步按同一组作用量选择反角，故旋转复合为恒等。这个论证只要求步长反号时相位反号，没有要求 $\partial_{I_2}\alpha_1=\partial_{I_1}\alpha_2$。例 20.2 的三阶偏差正是关于 $h$ 的奇函数，所以可逆和不辛可以同时发生。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+记 $a=h\omega/2$。二维直接求逆得到
+$$
+ C_h(K)=\frac1{1+a^2}\begin{pmatrix}1-a^2&-2a\\2a&1-a^2\end{pmatrix}.
+$$
+由半角公式，这正是角 $\theta=2\arctan a$ 的平面旋转（连续取零步的角零）。在 $h\to0$，$\arctan a=a-a^3/3+O(a^5)$，故 $\theta=h\omega-h^3\omega^3/12+O(h^5)$，首个三阶误差为 $-h^3\omega^3/12$。矩阵仍为精确正交矩阵，角度误差不意味着范数损失。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+由于 $B$ 为常值，中点求解不再必要，数值一步为 $C_h(K)L C_h(K)^\mathsf T$，精确一步为 $e^{hK}L e^{-hK}$（直接微分满足交换子方程）。两种共轭矩阵都正交，故谱相同。由 (21.3)，$C_h(K)=I+hK+h^2K^2/2+O(h^3)$，指数矩阵有同样展开；两个共轭表达的二阶展开都为
+$$
+ L+h[K,L]+\tfrac12h^2[K,[K,L]]+O(h^3).
+$$
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+记 $F=[B(L),L]$，为对称矩阵。平方再取迹得到
+$$
+ \operatorname{tr}(L+hF)^2-\operatorname{tr}L^2
+ =2h\operatorname{tr}(LF)+h^2\operatorname{tr}(F^2)
+ =h^2\|F\|_F^2.
+$$
+其中 $\operatorname{tr}(LF)=\operatorname{tr}(LB(L)L-L^2B(L))=0$，用了迹循环性。只要 $F\ne0,h\ne0$，差值严格为正，所以 Euler 步破坏谱不变量。而 (21.4) 为精确正交共轭，迹平方始终完全保持，不能把 Euler 步的二次差值当成这一方法的守恒误差。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+有 $B(X)-B(Y)=[D,X-Y]$，由 $\|DX\|_F,\|XD\|_F\le\|D\|_2\|X\|_F$，得 Lipschitz 常数可取 $\kappa=2\|D\|_2$。定理 21.3 的压缩因子至多 $2|h|R\|D\|_2$，故 $2|h|R\|D\|_2<1$ 是保证闭球内唯一解的充分条件。若 $D=0$ 则交换子恒零，任何步长都为恒等步；上述条件不是对一般给定输入的必要条件。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+每一步都用同一 $Q=C_h(K)$ 共轭，直接归纳得到 $Q^nL_0(Q^\mathsf T)^n$。令精确一步矩阵为 $E=e^{hK}$，二者均正交且 $\|Q-E\|_F=O(h^3)$。望远镜恒等式
+$$
+ Q^n-E^n=\sum_{j=0}^{n-1}Q^{n-1-j}(Q-E)E^j
+$$
+及正交因子范数一给 $\|Q^n-E^n\|_F\le n\|Q-E\|_F=O(Th^2)$。再拆开两次共轭结果的差，得到上界 $2\|L_0\|_F\|Q^n-E^n\|_F=O(h^2)$。这是常系数情形的独立误差估计。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+计算得到 $K=[D,X]=\begin{pmatrix}0&u\\-u&0\end{pmatrix}$。于是 $[K,X]=\begin{pmatrix}2u^2&2u\\2u&-2u^2\end{pmatrix}$，由 (22.4) 新旧差为此矩阵乘 $h$。迹增益为 $\operatorname{tr}(D(L_+-L_-))=h(4u^2-2u^2)=2hu^2$，与 $h\|K\|_F^2=2hu^2$ 一致，对正步长非负且只在 $u=0$ 时为零。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+由定理 22.1 的代数分解 $L_+=QL_-Q^\mathsf T$，$Q$ 正交，所以 $\det(zI-L_+)=\det(Q(zI-L_-)Q^\mathsf T)=\det(zI-L_-)$。内部中心 $X$ 一般不与端点正交相似。取 $D=\operatorname{diag}(1,0)$、$X=\begin{pmatrix}0&1\\1&0\end{pmatrix}$，则 $K=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，$KXK=X$。两个端点的算术中点为 $(1-h^2/4)X$，之差为 $2h\operatorname{diag}(1,-1)$，故端点皆为迹零矩阵，特征值为 $\pm\sqrt{(1-h^2/4)^2+h^2}=\pm(1+h^2/4)$。若 $h\ne0$，这不同于中心 $X$ 的 $\pm1$，所以中心变量并非同谱的中间态。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+若 $D=cI$，对任意对称矩阵 $X$ 都有 $K(X)=[cI,X]=0$。第一式化为 $L_-=X$，第二式给 $L_+=X=L_-$，所以任意初态都静止，包括非对角初态。全体矩阵都与 $D$ 交换，此时由 $[D,L_\infty]=0$ 并不能推出 $L_\infty$ 是对角矩阵。因此对角元互异的假设正是把交换子零条件转成对角条件的一步。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+初始谱为 $\{1,-1\}$，初始迹量 $\operatorname{tr}(DL_0)=0$。对固定充分小的正步长，定理 22.3 给极限为两个谱值的某个对角排列。两个可能矩阵分别为 $\operatorname{diag}(1,-1)$、$\operatorname{diag}(-1,1)$，对应迹量分别是一与负一。由 (22.5)，迹量从零起不减，故不可能趋于负一；唯一剩余候选为 $\operatorname{diag}(1,-1)$。这里已由谱守恒、收敛定理和精确单调性确定极限，无需逐步解出中心变量。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+在一组将 $D$ 对角化的正交基中，$\operatorname{tr}(DL_j)=\sum_i\delta_i(L_j)_{ii}$。由于全部 $L_j$ 与初始矩阵同谱，$\|L_j\|_2=M$，对任意单位向量 $v$ 都有 $|v^\mathsf TL_jv|\le M$，故各对角元绝对值至多 $M$。于是 $\operatorname{tr}(DL_j)\le M\sum_i|\delta_i|$。将 (22.5) 从零步到 $N-1$ 步相加，左边为 $h\sum_{j=0}^{N-1}\|[D,X_j]\|_F^2$，右边为 $\operatorname{tr}(DL_N)-\operatorname{tr}(DL_0)$，被所列常数控制。因为每项非负，取 $N\to\infty$ 得无穷级数的上界，不需要 $D$ 对角元互异。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解 23.1。** 当 $Q=0$，(23.1) 的右端正是 $L((x+y)/2)+c=f((x+y)/2)$。对二次或更低次的 $H$，精确地有 $H(y)-H(x)=\nabla H((x+y)/2)^\mathsf T(y-x)$。中点步使 $y-x$ 等于 $hJ\nabla H((x+y)/2)$；因 $J$ 反对称，点积为零。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解 23.2。** $g=(q^2,p)^\mathsf T$，$f=(p,-q^2)^\mathsf T$。故 $A_h=\left(\begin{smallmatrix}1&-h/2\\hq&1\end{smallmatrix}\right)$，$D_h=1+h^2q/2$。利用逆矩阵乘以 $f$，有
+$$
+g^\mathsf T A_h^{-1}f
+=\frac{q^2(p-hq^2/2)+p(-hqp-q^2)}{D_h}
+=-\frac{h(q^4/2+qp^2)}{D_h}.
+$$
+因此 $\widetilde H_h=p^2/2+q^3/3-h^2(q^4+2qp^2)/(6D_h)$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解 23.3。** 在起点 $D_h=3/2$，由 (23.2) 得增量 $(-1/3,-2/3)$，终点为 $(2/3,-2/3)$。原能量由 $1/3$ 变为 $26/81$，差是 $-1/81$。起点修正项扣去 $1/9$，终点扣去 $8/81$，两端修正能量皆为 $2/9$。终点 $D_h=4/3$，由 (23.3) 得通常面积的 Jacobian 是 $(4/3)/(3/2)=8/9$，这也具体说明了带权面积和通常面积不同。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解 23.4。** $f=((1+z)p,-q^2,0)^\mathsf T$，所以 $A_h$ 的末行是 $(0,0,1)$，左上二阶子块为 $\left(\begin{smallmatrix}1&-h(1+z)/2\\hq&1\end{smallmatrix}\right)$。因此 $D_h=1+h^2(1+z)q/2$。在关系 $A_h\delta=hf(x)$ 的末行得到 $\delta_z=0$，与 $J$ 的零方向一致。只要 $D_h$ 在起、终点均不为零，三维带权体积的公式依然适用，不要求 $J$ 非退化。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解 23.5。** 假设 $A_{-h}(y)=I+\tfrac h2f'(y)$ 也可逆。由 (23.3) 正向导数可逆，逆函数定理给局部微分同胚。交换 $x,y$ 及 $h,-h$，得反向方程；它在终点附近依连续性有唯一解，且在 $y$ 处解为 $x$，所以局部逆是 $\Phi_{-h}$。若 $A_{-h}(y)$ 奇异，则在假定正向方程正常的前提下，(23.3) 使 $D\Phi_h(x)$ 奇异，不可能是局部光滑微分同胚。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解 24.1。** 将平方差分别拆成 $(X_i-x_i)(X_i+x_i)$ 和 $(X_j-x_j)(X_j+x_j)$。代入后两项都有公因子 $\tau a_i a_j$，其中括号内的化简是
+$$
+(X_jx_k+x_jX_k)(X_i+x_i)
+-(X_ix_k+x_iX_k)(X_j+x_j)
+=(X_k-x_k)(x_jX_i-x_iX_j).
+$$
+而 $D_{ij}=x_j(X_i-x_i)-x_i(X_j-x_j)$ 给 $-\tau(X_kA+x_kB)$，$D_{ij}=X_j(X_i-x_i)-X_i(X_j-x_j)$ 给 $-\tau(X_kB+x_kA')$。将两式分别乘以 $X_k,x_k$ 后相减，$X_kx_kB$ 恰好抵消，故 $(X_k-x_k)D_{ij}=-\tau(X_k^2A-x_k^2A')$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解 24.2。** 由逆惯量确得 $a=(1,1,-2)$。原动能为 $(3x_1^2+x_2^2+2x_3^2)/2$，起点取二，终点三个分量平方都是 $16/25$，因此取 $48/25$。$F_{31}^{(h)}=(x_3^2+2x_1^2)/(1+x_2^2/8)$，起点为 $2/(9/8)=16/9$，终点为 $(48/25)/(27/25)=16/9$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解 24.3。** 首式给 $X_1=x_1=c$。令 $v=(x_2,x_3)^\mathsf T$，$V=(X_2,X_3)^\mathsf T$，$M=\tau bc\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$。其余两式给 $V-v=M(V+v)$，即 $V=(I-M)^{-1}(I+M)v$。$I-M$ 可逆，且 $M^\mathsf T=-M$，故 $(I-M)^\mathsf T(I-M)=(I+M)^\mathsf T(I+M)=I-M^2$。又因这些矩阵相互可交换，Cayley 矩阵的转置乘它自己是恒等矩阵，因此 $\|V\|^2=\|v\|^2$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解 24.4。** 沿方程求导给 $(\sum_i d_i x_i^2)'=2x_1x_2x_3\sum_i d_i a_i$。若后一个和为零，显然守恒；若非零，以三个分量均非零的点作初值，一开始的导数非零，不是对每条解的守恒量。条件在 $(d_1,d_2,d_3)$ 空间切出二维平面。$A_{12}$ 与 $A_{23}$ 都满足条件，其第一和第三系数分别为 $a_2$ 与 $-a_2$，在另一个量中均为零，故它们线性独立而构成基。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解 24.5。** 线性系统矩阵对角元全为一，非对角位置 $(i,j)$ 的元素为 $-\tau a_i x_k$，其中 $i,j,k$ 各异。三项换位贡献二次项，两项三循环贡献相同的三次项，所以行列式为
+$$
+1-\tau^2(a_1a_2x_3^2+a_2a_3x_1^2+a_3a_1x_2^2)
+-2\tau^3a_1a_2a_3x_1x_2x_3.
+$$
+给定数据下，前两项之和为 $19/16$，三次项在正负 $\tau$ 下为 $1/16$ 和 $-1/16$，故两个值是 $5/4$ 与 $9/8$。上一章抵消 Jacobian 所用的是 $D_{-h}(x)=D_h(x)$；此例该条件不成立，不能凭同一证明得到相同密度。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解 25.1。** 方程变为 $\Psi(z)-z=r$，所以 $\Psi$ 是平移。$Dr=0$，(25.1) 给出零亏损；直接看，$D\Psi=I$，任意两条切向量的 $\Omega$ 配对也原样保留。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解 25.2。** 第一张图将 $dq\wedge dp$ 拉回到 $dq\wedge(dp+\epsilon g'(q)dq)=dq\wedge dp$，辛亏损为零。第二张图拉回为 $(1+\epsilon)dq\wedge dp$，故亏损是 $\epsilon\,dq\wedge dp$（矩阵 $\epsilon J$）。两张都是微分同胚，但一个侧向剪切，一个改变相空间面积。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解 25.3。** 记 $\beta=h/2$。从 $z=0$ 出发，$(I-\beta J)y=(\epsilon,0)$，于是
+$$
+y=\frac{\epsilon}{1+\beta^2}(1,-\beta),\qquad
+H(y)-H(0)=\frac{\epsilon^2}{2(1+\beta^2)}.
+$$
+也可在 (25.3) 中取 $\nabla H(m)=y/2$。常残差的导数为零，辛亏损为零；这里却改变了原 Hamilton 量的数值，两种要求不是同一个条件。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解 25.4。** 对足够小 $h$，$1-|h|L/2\ge1/2$，故近似输出距精确中点输出至多 $2C|h|^3$。精确中点一步距真解也是 $O(|h|^3)$：展开 $d=hX_H(z+d/2)$ 得 $d=hX_H(z)+\frac12h^2DX_H(z)X_H(z)+O(|h|^3)$（在向量场有足够光滑度、通常取 $H\in C^3$ 时），与真流二阶展开相同。由三角不等式，局部误差仍是 $O(|h|^3)$。然而取 $H=0$ 并把正文振荡残差例的 $\epsilon$ 换成 $|h|^3$，在 $q=0$ 仍有固定的面积亏损矩阵 $J/2$，所以不能从值的阶数推出辛亏损的阶数。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解 25.5。** 在中点坐标中，$Ds=\operatorname{diag}(a,b)$，所以 $JDs+(Ds)^{\mathsf T}J=(a+b)J$。输入坐标是 $(u,v)-s(u,v)/2$，两对角项分别为 $1-a/2$、$1-b/2$，按假设都非零，故可用中点判据。没有亏损当且仅当 $b=-a$。此时取 $U(u,v)=auv$ 就有 $s=(\partial_v U,-\partial_u U)$。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解 26.1。** $P_1(ib)=1+2ib$，模方是 $1+4b^2$。$P_2(ib)=1-2b^2+2ib$，模方是 $(1-2b^2)^2+4b^2=1+4b^4$。两轮的能量误差少两个 $b$ 的幂，但对非零 $b$，二者仍向同一方向漂移。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解 26.2。** 代入 (26.3) 得
+$$
+Q_3(ib)=\frac{-4b^4+4b^8}{1+b^2}=-4b^4(1-b^2),\qquad
+Q_4(ib)=\frac{-4b^6+4b^{10}}{1+b^2}=-4b^6(1-b^2).
+$$
+二者在给定范围都是负的，首项分别是 $-4b^4$ 与 $-4b^6$。四轮比三轮在每步少两个 $b$ 的幂，方向仍为衰减。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解 26.3。** 对 $k\ge1$、$0<|b|<1$，(26.3) 给出 $|Q_k(ib)|\le \delta:=8|b|^{k+1}$。要求 $N\delta\le\epsilon/2$。此时若 $g_k\ge1$，则 $g_k^N-1\le e^{N\delta}-1\le2N\delta$，最后一步用 $e^x-1\le2x$ 对 $0\le x\le1/2$ 成立。若 $g_k\le1$，由 $(1-\delta)^N\ge1-N\delta$ 得 $1-g_k^N\le N\delta$。所以可取任何 $k\ge1$ 且
+$$
+k+1\ \ge\ \frac{\log(16N/\epsilon)}{\log(1/|b|)}.
+$$
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解 26.4。** $B^2=0$，故 (26.1) 的一轮残差恒为零，或者直接算 $(I-B)^{-1}(I+B)=(I+B)^2=I+2B=P_1(B)$。对 $H=p^2/2$，$A(q,p)=(p,0)$，一步是 $(q+hp,p)$，这又恰好是原微分方程的真流。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解 26.5。** 一轮正步是 $I+2bJ$，负步是 $I-2bJ$，合成得到 $I-4b^2J^2=(1+4b^2)I$。所以最后状态是 $(1+4b^2)z$，非零初值确实没有回来。对精确中点，正步为 $(I-bJ)^{-1}(I+bJ)$，负步把两个因子交换，且它们都由 $J$ 生成而彼此交换，合成恒等。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解 27.1。** 常系数 $\alpha$ 的边积分是 $\alpha(Q-q)$。求生成函数两端导数，得到 $p=(Q-q)/h+\alpha$、$P=(Q-q)/h+\alpha$。因此 $\pi=\Pi=(Q-q)/h$，每一步 $Q=q+h\pi$，物理动量保持不变。常磁势只有正则坐标的平移效应，没有磁力。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解 27.2。** 对一条边令 $m=(q+Q)/2$、$\Delta=Q-q$。二项式展开给 $Q^4-q^4=4m^3\Delta+m\Delta^3$，故中点项减精确项为 $E=-m\Delta^3$。左边的公共端点是 $Q$，其贡献 $\partial_QE=-\Delta^3/2-3m\Delta^2$ 在 $(q,Q)=(-h,0)$ 等于 $h^3$。右边的公共端点是 $q$，其贡献 $\partial_qE=-\Delta^3/2+3m\Delta^2$ 在 $(q,Q)=(0,h)$ 也等于 $h^3$。精确端点差的前后导数抵消，动能项在等步长下也抵消，故只剩 $2h^3$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解 27.3。** $dp_i=d\pi_i+d\alpha_i$，于是
+$$
+\sum_i dq_i\wedge dp_i=\sum_i dq_i\wedge d\pi_i+
+\sum_i dq_i\wedge d\alpha_i
+=\sum_i dq_i\wedge d\pi_i-d\alpha .
+$$
+第二个等号用 $d(\alpha_i dq_i)=d\alpha_i\wedge dq_i$ 和一形式反交换。把 $\pi$ 误当正则坐标会遗漏 $-\beta$，磁场非零时不能省去。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解 27.4。** (27.3) 两式相减，因权重为 $s$ 与 $1-s$，恰得
+$$
+\Pi-\pi=\int_0^1\beta_{q+s\Delta}(\,\cdot\,,\Delta)\,ds
+          -\tfrac h2\bigl(\nabla V(q)+\nabla V(Q)\bigr).
+$$
+由端点隐函数式，$\Delta=h\pi+O(h^2)$，所以积分为 $h\beta_q(\,\cdot\,,\pi)+O(h^2)$，势项为 $-h\nabla V(q)+O(h^2)$。新的动量增量的一阶项正是连续方程的右端乘 $h$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解 27.5。** 反步以 $Q$ 为第一端、$q$ 为第二端，因生成函数反号，其第一端动量 $-D_1L_{-h}(Q,q)$ 等于 $D_2L_h(q,Q)=P$，第二端动量等于原来的 $p$。两端分别减同一位置的磁势，故物理动量也恢复。若 $\Phi_h(y)=y+h f(y)+h^2g(y)+O(h^3)$，则
+$$
+\Phi_{-h}(\Phi_h(y))=y+h^2(2g(y)-Df(y)f(y))+O(h^3).
+$$
+恒等性迫使 $g=Df\,f/2$，恰与连续方程的二阶 Taylor 系数相同。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 由 $J^2=-I$，$ (I+aJ)^{-1}=(I-aJ)/(1+a^2)$，所以
+$$
+(I-aJ)(I+aJ)^{-1}
+=\frac{1-a^2}{1+a^2}I-\frac{2a}{1+a^2}J.
+$$
+两系数的平方和为一，分别是转角 $-2\arctan a$ 的余弦与正弦，行列式为一。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 连续方程给 $d(J\pi/B)/dt=J(-BJ\pi)/B=\pi=\dot q$，故 $q-J\pi/B$ 不动。离散方程给 $Q-q=J(\Pi-\pi)/B$，同一个圆心保持。由于 Cayley 保 $|\pi|$，数值点距该中心一直为 $|\pi|/|B|$。在圆上精确流由动量转角确定位置，设 $-Bt_{\mathrm{eff}}=-2\arctan(hB/2)$，得到 $t_{\mathrm{eff}}=2\arctan(hB/2)/B$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** $a=hB/2=1$，旋转矩阵为 $-J$，故 $\Pi=(0,-1)$。$Q=q+h(\pi+\Pi)/2=(1,-1)$。原圆心为 $q-J\pi=(0,-1)$，新圆心也为 $Q-J\Pi=(0,-1)$。数值转角是 $-\pi/2$；连续时间二转角是 $-2$ 弧度，方向相同，数值转过的绝对角度较小。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 第一次半步得动量 $(-1/2,0)$；$a=hB/2=1$，磁步把它旋转为 $(0,1/2)$，位置从 $(1,0)$ 到 $(3/4,1/4)$。再扣 $\nabla V(Q)/2$，最终动量为 $(-3/8,3/8)$。初始能量为 $1/2$，最后为
+$$
+\tfrac12\bigl(|Q|^2+|\Pi|^2\bigr)
+=\tfrac12(5/8+9/32)=29/64\ne1/2 .
+$$
+这不与辛性冲突：保的是 (27.4)，不是精确保这一个能量函数。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 连续与离散点在半径 $R=|\pi_0|/|B|$ 的同一个圆上，两者的相角差为 $\delta=n(-2\arctan(hB/2)+hB)$。故位置误差是弦长 $2R|\sin(\delta/2)|$。在 $T=nh$ 固定时，$\delta=TB^3h^2/12+O(h^4)$，所以弦长首项为 $T|\pi_0|B^2h^2/12$（余项 $O(h^4)$）。半径的精确保留并没有消除这项二阶相位误差。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 因为 $X(u)\perp u$，式 (29.1) 两边与 $x+x_+$ 作内积给 $|x_+|^2-|x|^2=0$。令 $r=|x+x_+|/2$、$\delta=(x_+-x)/2$，则 $x_\pm$（将旧点记为 $x_-$）是 $ru\pm\delta$。归一化方向在两端互为对径时没有定义，而此时弦也没有唯一的球面中点可选；不能再用同一条方程。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 沿任意切向 $v$ 求导，$\delta$ 的环境导数是 $a(-v_3u-u_3v)$，切向投影为 $-au_3v$。所以 $\operatorname{div}\delta=-2au_3$，面积差为 $-4au_3\sigma$，并非恒零。另一方面 $|\delta|\le|a|<1$、$\delta\perp u$，所以 (29.2) 的两个端点仍为单位向量。它说明保半径不蕴含保面积。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 两端的第三坐标差为零，因 $X(u)=\nu u\times e_3$ 无第三分量，故运动留在赤道。将旧点转到 $(1,0,0)$、新点写成 $(\cos\theta,\sin\theta,0)$，小步长时 $u=(\cos(\theta/2),\sin(\theta/2),0)$。沿赤道正向切向，弦差系数为 $2\sin(\theta/2)$，右侧系数是 $-h\nu$。故
+$$
+\theta=-2\arcsin(h\nu/2)=-h\nu-h^3\nu^3/24+O(h^5).
+$$
+对正小步长，旋转方向与连续转角 $-h\nu$ 相同，但其绝对转角更大。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 写 $m=(x+x_+)/2=ru$。对称性使二次型之差等于 $(Km)\cdot(x_+-x)=hr(Ku)\cdot(u\times Ku)=0$。把 $K$ 改为 $K+\gamma I$ 只增加平行于 $u$ 的梯度，不改变叉积，离散步不变；在单位球面上这也只是让能量整体加常数 $\gamma/2$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 计算 $X(u)=u\times\nabla H(u)=(-54,96,-30)/343$，三个坐标都不为零。记 $\delta=hX(u)/2$；三次乘积在 $ru+\delta$ 与 $ru-\delta$ 的差恰为 $2r^2\nabla H(u)\cdot\delta+2\delta_1\delta_2\delta_3$。第一项为零，第二项在非零 $h$ 时不为零。对足够小的 $h$，该参数给出实际中点步而非另一个远分支，因 $F_-$ 此时是微分同胚。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 因 $v=0$，右侧变为 $2[A_V,w]$，它可能非零，因为 $i$ 分量的速度可以依赖 $V$ 正在改变的别的向量。所以同因子的检验无法覆盖来自不同因子的两条变分；要证辛性，须用 (30.2) 处理全部切向并让总和相消。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 每个 $X_i$ 只依赖 $u_i$，所以 $F_{\pm,i}$ 也只依赖自身分量。近恒等反解逐因子独立，实际更新就是各单球面更新的乘积。每个更新都保持自己的面积，其他因子又不影响它，作用于乘积后各 $\sigma_i$ 分别保持。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 每条耦合边为两处速度之和贡献 $\kappa_i(u_i\times u_{i+1}+u_{i+1}\times u_i)=0$。剩下的只有 $\nu_i u_i\times e_3$，没有第三坐标，所以 $\Delta S_3=0$。若 $\nu_i=\nu$，则 $\Delta S=h\nu(\sum_i u_i)\times e_3$；这里是球面中点之和，而非无条件等于用算术中点之和得到的式子。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 两分量向量场为 $\kappa u_1\times u_2,\ \kappa u_2\times u_1$，彼此相反，故 $|\delta_1|=|\delta_2|$ 且 $r_1=r_2=r>0$。两端总自旋都为 $r(u_1+u_2)$，若非零则方向相同。平行或反平行时叉积都为零，可以直接取两个端点等于原状态，近恒等分支的唯一性说明这些点是离散不动点。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 有 $r_1=\sqrt{1-h^2/4}=1-h^2/8+O(h^4)$，$r_3=\sqrt{1-4h^2/25}=1-2h^2/25+O(h^4)$，故 $r_1-r_3=-9h^2/200+O(h^4)$。能量差是 $-\tfrac9{250}h^3+O(h^5)$。真实一步能量差为零，二阶离散法允许 $O(h^3)$ 的一步局部误差；这项非零正好在允许的阶，不影响已证明的二阶收敛。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** Jacobian 的两个对角块为 $I$、$e^{-\gamma t}I$。每项 $dq_i\wedge dp_i$ 乘 $e^{-\gamma t}$，所以 $D_t^*\omega=e^{-\gamma t}\omega$；而体积因子是 $e^{-n\gamma t}$。在 $n=3$ 时，后者为 $e^{-3\gamma t}$，单个辛面积的比例仍为 $e^{-\gamma t}$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 拉回为 $e^{-\gamma_1t}dq_1\wedge dp_1+e^{-\gamma_2t}dq_2\wedge dp_2$，体积因子为 $e^{-(\gamma_1+\gamma_2)t}$。对非零 $t$，两个系数不同，所以没有统一的辛放缩因子；体积只记住它们的乘积。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 逆映射为 $D_{-h/2}\circ\Psi_h^{-1}\circ D_{-h/2}$。要与按步长 $-h$ 直接定义的 $S_{-h}$ 相同，必须有 $\Psi_{-h}=\Psi_h^{-1}$；只知道 $\Psi_h$ 可逆，不能自动把它的逆认成同一个方法的负步长。两边恰为同一个半步，倒序以后才保持同样排列。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 两个阻尼步各给 $e^{-\gamma h}$，故合计共形因子为 $e^{-2\gamma h}$、体积因子为 $e^{-2n\gamma h}$。更新在 $h=0$ 的导数会给 $X_H+2Y$，而非 $X_H+Y$；两者在一般非零动量上相差 $Y$。于是对原阻尼方程一般连一阶相容性都没有。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 逐项比较 $dq_i\wedge dp_j$，得 $\partial_jg_i=\lambda\delta_{ij}$。对任意 $j$ 选 $i\ne j$，混合偏导相等给 $\partial_j\lambda=\partial_j\partial_i g_i=\partial_i\partial_jg_i=0$，故 $\lambda$ 在连通区域上恒定。于是 $g(p)=\lambda p+b$。一维时没有 $i\ne j$ 可用，任意光滑且导数非零的 $g$ 都将 $dq\wedge dp$ 乘以局部因子 $g'(p)$，这个因子可以随 $p$ 变化。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 当 $\tau=1+d$，多项式是 $(z-1)(z-d)$，根为 $1,d$。当 $\tau=-(1+d)$，是 $(z+1)(z+d)$，根为 $-1,-d$。两种情形都有模长一的方向，所以不是所有非零初值都衰减到零；不等号不能放宽成小于等于。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 此时 $\theta=\pi$、$A_{\mathrm{rot}}=-I$，故 $M=-\operatorname{diag}(1,d)$。纯位置初值只交替变号而不变模，两个阻尼半步都见到零动量。真实流的 $\dot H=-\gamma p^2$，虽初始 $p=0$，但 $q\ne0$ 时立刻有 $\dot p=-\omega^2q\ne0$，所以任意随后的正时间段都发生能量损失。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** $D A_{\mathrm V}D$ 送 $(0,1)$ 到 $(r,d/2)$，因为此时右上角为 $r$、右下角为 $d/2$。原能量在缩放坐标正比于范数平方，故比值为 $d+d^2/4=9/10+81/400=441/400>1$。但 $\theta=1$ 在稳定区内，谱稳定只要求重复多次最终衰减，并不限制原 Euclidean 范数每一步单调。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 有 $\cosh\theta=1+\theta^2/2+\theta^4/24+O(\theta^6)$，所以
+$$
+\cosh\theta(1-\theta^2/2)=1-\frac5{24}\theta^4+O(\theta^6).
+$$
+这比一小而仍大于负一，因此是复根。由 $1-\cos\varphi=\varphi^2/2+O(\varphi^4)$，有 $\varphi=\sqrt{5/12}\,\theta^2+O(\theta^4)$，故 $\varphi/h=\sqrt{5/12}\,\omega^2h+O(h^3)$。真实临界系统无这个振荡。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 令多项式为 $P(z)$，代入 $\tau=(1+d)(1-\theta^2/2)$，有 $P(-1)=1+\tau+d=(1+d)(2-\theta^2/2)<0$。$P(z)$ 在 $z\to-\infty$ 时正且趋于无穷，由连续性至少有一根在 $(-\infty,-1)$。行列式只规定两个根的乘积，一个根模长变得大于一，可以由另一个根额外缩小抵消。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 将 $x+\gamma h d_h$ 代入 $I$，差值为 $\gamma h x^{\mathsf T}Cd_h+\gamma^2h^2d_h^{\mathsf T}Cd_h/2$。除去 $\gamma=0$ 的根，得到式 (33.1)。原步误差 $E_h=h x^{\mathsf T}Cd_h+h^2d_h^{\mathsf T}Cd_h/2$，整理出 $\gamma=1-2E_h/(h^2d_h^{\mathsf T}Cd_h)$，即 (33.2)。正定和非零斜率保证二次项严格非零；若矩阵不定，则可能有非零但二次型为零的方向，此分式不再可保证有效。靠近平衡时斜率也可能太小，不能无条件套其统一误差界。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** Euler 只有 $d_h=f(x)$，由连续守恒知 $x^{\mathsf T}Cd_h=0$。所以差值是 $\gamma^2h^2d_h^{\mathsf T}Cd_h/2$，除非 $\gamma=0$ 否则严格正；唯一的根就是原地不动。Euler 的通常阶数只有一，其 $E_h$ 为二阶量，与 (33.2) 的分母同阶，不能得到 $\gamma\to1$；前章给近一的保证明确要求至少二阶。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 显式中点斜率为 $(A+hA^2/2)x$，用 $A^2=-\omega^2I$ 与斜对称性得 $\gamma=1/(1+\omega^2h^2/4)$。于是松弛矩阵为
+$$
+\frac{(1-\omega^2h^2/4)I+hA}{1+\omega^2h^2/4}.
+$$
+另一方面 $(I-hA/2)^{-1}=(I+hA/2)/(1+\omega^2h^2/4)$，所以乘上 $(I+hA/2)$ 后正是上式。在 $\omega h=2$ 时，松弛矩阵为 $A/\omega$，它正是按场的旋转方向转过 $\pi/2$ 的正交矩阵；而真旋转的名义时刻角度为二弧度。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 代入所给斜率及松弛根，得
+$$
+(Q,P)=\left(\frac{h}{1+h^2/4},\frac{1-h^2/4}{1+h^2/4}\right).
+$$
+分子平方和恰为 $(1+h^2/4)^2$，故仍在单位圆上。真实第一坐标满足 $q'(0)=1$、$q''(0)=q'(0)p(0)+(1+q(0))p'(0)=1$，所以 $q(h)=h+h^2/2+O(h^3)$，而 $Q=h+O(h^3)$。差为 $-h^2/2+O(h^3)$，二次系数非零，显示固定名义时刻的一步误差确实可能降阶。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 令 $F(t)=\Phi_t(x)$。将原终点误差乘 $\gamma$ 后剩下
+$$
+(\gamma-1)\int_0^h F'(u)du-\int_h^{\gamma h}F'(s)ds .
+$$
+若 $\gamma=1$，直接消失；否则把两项除以各自的带符号长度，得到的两个平均导数之差至多为 $O(h)$，因为它们采样的时刻全部在一个长度 $O(h)$ 的区间且 $F'$ 为 Lipschitz。乘回带符号长度 $(\gamma-1)h$，即得 $O(|\gamma-1|h^2)=O(h^{p+1})$。再加 $\gamma O(h^{p+1})$，得到实际时刻的总局部误差 $O(h^{p+1})$。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 由于 $G_h(1)=O(h^{p+1})=O(h^3)$，Taylor 展开 $G_h(1)=h\nabla I(x)\cdot d_h+h^2c_h/2+O(h^3)$ 给 $h\nabla I(x)\cdot d_h=-h^2c_h/2+O(h^3)$。再展开 $h\nabla I(x+\gamma h d_h)\cdot d_h$ 即得 (34.1)。若 $c_h\ge c_0>0$ 且该展开余项绝对值至多 $C_0h^3$，则在 $3/4\le\gamma\le5/4$ 上，主项至少 $c_0h^2/4$；取 $C_0h\le c_0/8$，便有 $G_h'\ge c_0h^2/8$，给出明确的严格单调区间。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 有 $e^{q_h}=1+h-h^3/3+O(h^4)$，$p_h=1-h-h^2/2-h^3/8+O(h^4)$，故 $p_h^2/2=1/2-h+3h^3/8+O(h^4)$。加起来比 $3/2$ 多 $h^3/24+O(h^4)$。因 $c_h=2+O(h)$ 且已知根 $\gamma_h=1+O(h)$，在它与一之间 (34.1) 给 $G_h'=h^2(1+O(h))$。由均值定理，
+$$
+\gamma_h-1=-\frac{h^3/24+O(h^4)}{h^2(1+O(h))}=-h/24+O(h^2).
+$$
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 严格单调意味着在该区间 $\varphi$ 单射，于是 $\varphi(I(x+\gamma h d_h))=\varphi(I(x))$ 当且仅当 $I(x+\gamma h d_h)=I(x)$，根集合相同，无论新方程是否还能显式解。若 $I=\|x\|^2/2$，其指数函数严格递增，且 $\nabla^2 e^I=e^I(I_d+xx^{\mathsf T})$ 正定（$I_d$ 为单位矩阵），满足本章的凸性条件，松弛系数仍是上一章同一分式。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 两频率和名义步长代入上一章的显式根，分别得 $\gamma_1=1/(1+1/4)=4/5$、$\gamma_2=1/(1+4/4)=1/2$。两初始分量非零，所用非平凡根确实唯一，各自要求标量取不同值，故不存在一份共同非零根同时保两份范数。唯一共同的代数根零只意味着完全不前进；即使调整总范数，也不能由其守恒推出两个分量各自守恒。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 从初误差零递推，得
+$$
+e_k\le Ch^{p+1}\sum_{j=0}^{k-1}e^{L(t_k-t_{j+1})}
+\le Ch^{p+1} k e^{LT}.
+$$
+因实际每步至少 $h/2$，$t_k\le T$ 推出 $k\le2T/h$，故 $e_k\le2CTe^{LT}h^p$。此递推每次用的是精确流经过同一次实际时间增量 $\gamma_j h$ 的误差；若换成名义增量，则还要比较两个不同长度的真流，从而引入时间偏移的额外误差。本式不能在名义网格上不加处理地套用。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 以 $(q,p)$ 分块直接求得 $A^\#=\operatorname{diag}(V^{\mathsf T},U^{\mathsf T})$，所以 $B=\operatorname{diag}(V^{\mathsf T}U,U^{\mathsf T}V)$。若两阵为正对角阵，记元素 $u_i,v_i>0$，则 $B$ 对应每对元素都为 $u_iv_i$。经校正，$q_i$ 方向乘数为 $\sqrt{u_i/v_i}$，$p_i$ 为 $\sqrt{v_i/u_i}$；它们相乘为一，因而保住每对坐标的交替形式。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 只需将 $C_1^2=(I-D/2)^2$ 与 $I+D$ 相乘，得到 $I-3D^2/4+D^3/4$，所以与能否对角化无关。当 $C_2=I-D/2+3D^2/8$ 时同样计算，得到
+
+$$
+C_2(I+D)C_2-I
+=\frac58D^3-\frac{15}{64}D^4+\frac9{64}D^5.
+$$
+
+只要 $D^\#=D$，两端的修正都是这个同一多项式，故没有交换次序的额外项。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** $B=A^\#A=(1+\epsilon)^2I$，在足够小的 $\epsilon$ 下正分支给 $B^{-1/2}=(1+\epsilon)^{-1}I$，所以 $\mathcal P(A)=S$。逆矩阵为 $(1+\epsilon)^{-1}S^{-1}$，相应的平方根校正是乘 $1+\epsilon$，因此 $\mathcal P(A^{-1})=S^{-1}=\mathcal P(A)^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 旋转块乘积的转角沿同一个旋转方向相加。迭代 $N$ 步的转角为 $N\arctan h$，而精确角为 $Nh=T$。由 $\arctan h=h-h^3/3+O(h^5)$，取未按 $2\pi$ 重新折叠的角，得误差
+
+$$
+N(\arctan h-h)=-Th^2/3+O(Th^4).
+$$
+
+固定 $T$ 下它为二阶，而单步相位误差为三阶。二者分别对应全局与局部误差；状态误差也至多是两角差乘初始半径。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 在按坐标对成组的基底中 $J=\operatorname{diag}(J_2,J_2)$，$B$ 是两个标量块 $(1+h^2\omega_j^2)I_2$。所以
+
+$$
+\mathcal P(A)=\operatorname{diag}\left(
+\frac{I_2+h\omega_1J_2}{\sqrt{1+h^2\omega_1^2}},
+\frac{I_2+h\omega_2J_2}{\sqrt{1+h^2\omega_2^2}}
+\right).
+$$
+
+一个共同因子 $c$ 要保每个独立辛平面就必须满足 $c^2(1+h^2\omega_1^2)=c^2(1+h^2\omega_2^2)=1$；当 $h\ne0$ 且频率绝对值不同时无解。使用全局行列式因子可以保四维体积，却不保每个平面的辛形式。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 将 $x=(q,p)$ 插到第一变量，得 $\delta_{sx}(x,v)=g(sq,sp)(qv_p-pv_q)$，故
+
+$$
+\alpha=\left[\int_0^1 s g(sq,sp)\,ds\right](q\,dp-p\,dq).
+$$
+
+若 $g$ 齐次次数 $m$，积分为 $g(q,p)/(m+2)$。用乘积法则求导，外微分等于 $[q\partial_qg+p\partial_pg+2g]dq\wedge dp/(m+2)=g\,dq\wedge dp$，此处用了齐次 Euler 恒等式。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 逐点投影为 $M=\operatorname{diag}(\sqrt{f'},1/\sqrt{f'})$。第一行可积分为 $q$ 的函数，第二行若为导数必须满足 $\partial_q M_{22}=\partial_p M_{21}=0$，即 $f''=0$。所以在任何连通小矩形上，点态修正可积的充要条件是 $f'$ 为常数；此时积分给线性加平移的辛映射。实际映射的另一份修正为 $\Psi(q,p)=(q,p/f'(q))$，使 $(F\circ\Psi)(q,p)=(f(q),p/f'(q))$；它的 Jacobian 是下三角阵且行列式一，在 $f'>0$ 的光滑局部定义域内严格保辛，不需要 $f'$ 恒定。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 速度上界为 $\eta/(1-\eta)$；要它严格小于 $R-r=1$，取 $0\le\eta<1/2$ 即可。若 $\eta=1/4$，时间一内最大位移估计为 $(1/4)/(3/4)=1/3$。所以从半径一的球出发的轨线不会到达半径二的边界，可用光滑向量场在内部紧子球上的 ODE 延拓保证所需的时间区间。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 当 $q_0=0$ 时 $\rho^2=1$，正分支恒为一；当 $t=0$ 时也得到 $\rho(0)=1$。在 $\epsilon$ 近零处设 $\rho=1+\epsilon a+O(\epsilon^2)$，代入隐式式，得 $2a+2tq_0/3=0$。所以 $\Psi_1(q,p)=(q-\epsilon q^2/3,\ p-\epsilon qp/3)+O(\epsilon^2)$，合成 $F$ 则为
+
+$$
+\widehat F(q,p)=\big(q-\epsilon q^2/3,\ p+2\epsilon qp/3\big)+O(\epsilon^2).
+$$
+
+在有界内部域上，隐式函数关于 $(q,p,\epsilon)$ 光滑，展开也成立于 $C^1$。首阶位移场的散度等于 $-2q/3+2q/3=0$，所以面积乘子为 $1+O(\epsilon^2)$。这是对精确保辛定理的一阶检验，不是对高阶保辛的替代证明。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 对 $F_h$ 和 $G_h$ 分别应用 36.3 的一步估计，可得 $\|\widehat F_h-\Phi_h\|=O(h^{p+1})$ 与 $\|\widehat G_h-\Phi_h\|=O(h^{p+1})$。由三角不等式，二者之差也是 $O(h^{p+1})$，但这只比较同一个输入点的一步。即便每步都保辛，不同步之间的相位误差也会累积；非线性流还有可能放大初始偏差，并且轨道可能离开共同校正域。没有进一步的稳定性与共同存在域假设，就不能将一步误差界解读为长时轨道相同。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** (37.4) 给 $\hat a=1-\theta$，而两表相同要求 $\theta=1-\theta$，即 $1/2$，正是隐式中点。当 $\theta=0$ 时 $Q=q,P=p-hH_q(q,P)$，故先隐式动量更新、再位置更新，为辛 Euler 的动量先行版本；当 $\theta=1$ 时 $P=p,Q=q+hH_p(Q,p)$，然后动量更新，为另一版本。在可分情况下，两者分别化为先踢后漂、先漂后踢。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** $dK_i=T_{pp}(P_i)dP_i$、$dL_i=-V_{qq}(Q_i)dQ_i$，其 Hessian 对称，所以每个同类楔积和是零（交换两个分量使楔积变负，系数却相同）。此时只要 $b_i\hat a_{ij}+\hat b_j a_{ji}=b_i\hat b_j$ 对所有指标成立，(37.2) 的全部项都消失，即为辛步，不需要另有逐项相等的 $b_i=\hat b_i$。不可分时 $dK_i$ 与 $dL_i$ 各含混合的 $dQ_i,dP_i$ 分量，只有它们按相等系数相加时混合项一般才能取消。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 由于权重相等，(37.4) 即 $\hat a_{ij}=1/2-a_{ji}$，所以
+$$
+\widehat A=\begin{pmatrix}1/2&-1/2\\1/2&1/2\end{pmatrix}.
+$$
+两份行和值分别为 $c=(0,1)^{\mathsf T}$、$\hat c=(0,1)^{\mathsf T}$，后者虽行和值相等，矩阵本身却不相同。二者与 $b$ 点积均为 $1/2$，权重和为一，故 (37.7) 给二阶精度；由构造满足 (37.3)，还精确保辛。配对表中存在上三角非零系数，因此分区方法一般隐式。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** $H_p=q^2,H_q=2qp$，代入阶段方程即 $Q=q,P=p-2hqP$，所以 $p_+=p/(1+2hq)$，$q_+=q+hq^2$。其 Jacobian 为
+$$
+\begin{pmatrix}
+1+2hq&0\\ -2hp/(1+2hq)^2&(1+2hq)^{-1}
+\end{pmatrix}.
+$$
+行列式为一，和充分条件的辛性相符。若 $1+2hq=0$，不能再使用这一局部解析分支，故须有题中的非零条件。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 前向 (37.6) 的最后一式可改写为 $P=p_++hH_q(q_+,P)/2$，恰是从新点以 $-h$ 求第一阶段；前向第二式改写成 $q=q_+-h[H_p(q_+,P)+H_p(q,P)]/2$，恰是逆步第二式；前向第一式则改写为逆步最后一式 $p=P+hH_q(q,P)/2$。这些等式说明在唯一局部分支内反步还原。对两表，$c=(0,1)^{\mathsf T},\hat c=(1/2,1/2)^{\mathsf T}$，故 $b^{\mathsf T}c=b^{\mathsf T}\hat c=1/2$，又权重之和为一，给局部误差 $O(h^3)$，全程没有假设 $H$ 可分。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 单阶段 $a=0,b=1$，$Q=q,J=Df(q)$，故 $v=h p_+$，$p=p_++hJ^{\mathsf T}p_+=(I+hJ)^{\mathsf T}p_+$。直接微分 $\Phi_h(q)=q+hf(q)$ 给同样结论。这条逆向传播即使 $I+hJ$ 奇异也定义良好。若其可逆，前向协向量为 $p_+=(I+hJ)^{-\mathsf T}p$，绝不是普通 Euler 公式 $p_+=(I-hJ^{\mathsf T})p$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 两阶段为 $Q_1=q,Q_2=q+hq^2/2$，$J_1=2q,J_2=2Q_2$。逆向先有 $v_2=hp_+$，再有 $v_1=hJ_2v_2/2=h^2Q_2p_+$。故
+$$
+p=p_+(1+2hQ_2+2h^2qQ_2).
+$$
+直接求导 $q_+=q+h(q+hq^2/2)^2$ 得 $\Phi_h'(q)=1+2hQ_2(1+hq)$，两式完全相同。第一阶段虽然没有直接输出权重，却进入 $Q_2$，删去 $v_1$ 会漏掉 $2h^2qQ_2$ 的链式导数项。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 原步的稳定因子为 $R(z)=1+z+z^2/2$，故 $p=R(z)p_+$，即 $p_+=R(z)^{-1}p$ 当 $R(z)\ne0$。普通 Heun 同时用于连续伴随给 $p_+=R(-z)p$，所以面积乘子 $(1+z+z^2/2)(1-z+z^2/2)=1+z^4/4$。常步长重复 $N$ 步则总乘子为 $(1+z^4/4)^N$。正确离散协切提升每步乘子恰为一，无此误差。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 正向切向量 $\delta q_3=M_2M_1M_0\delta q_0$，反向梯度 $p_0=M_0^{\mathsf T}M_1^{\mathsf T}M_2^{\mathsf T}p_3$。一步中由 $p_i=M_i^{\mathsf T}p_{i+1}$、$\delta q_{i+1}=M_i\delta q_i$ 有 $p_i^{\mathsf T}\delta q_i=p_{i+1}^{\mathsf T}\delta q_{i+1}$，逐步得到全链相等。这只用相邻矩阵与其转置的关系，绝不交换矩阵。若每个 $M_i$ 可逆，还可以用 $p_{i+1}=M_i^{-\mathsf T}p_i$ 解释为正向的协切提升。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 微分端点式得 $(I-hJ/2)\delta q_+=(I+hJ/2)\delta q$，故 $D\Phi_h=(I-hJ/2)^{-1}(I+hJ/2)$（小步长时两个矩阵可逆）。单阶段 $a=1/2,b=1$ 的辛共轭仍是 $1/2$，所以协向量也满足 $p_+=p-(h/2)J^{\mathsf T}(p+p_+)$，即
+$$
+p_+=(I+hJ^{\mathsf T}/2)^{-1}(I-hJ^{\mathsf T}/2)p
+=D\Phi_h^{-\mathsf T}p.
+$$
+最后一个等式由逆与转置的乘积次序直接核对。隐式中点在这里确实可用同一张表，其理由是表本身满足辛自共轭，而不是因为任何 Runge–Kutta 步都能这样做。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 一次首一正交多项式为 $t-1/2$，故 $c_1=1/2$，$\ell_1=1$，从 (39.1) 得 $b_1=1,a_{11}=1/2$。阶段 $Y=y_0+(h/2)f(Y)$、终点 $y_1=y_0+h f(Y)$，所以 $Y=(y_0+y_1)/2$，即隐式中点公式。交换 $y_0,y_1$ 并令 $h$ 变成 $-h$，方程保持不变，且小步长选定分支唯一，故时间对称。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** $\ell_i^2$ 的次数不超过 $2s-2$，故其 Gauss 求积积分精确；在全部节点仅第 $i$ 个取一，所以 $\int_0^1\ell_i^2=b_i>0$。由 (39.4) 取 $i=j$ 得 $2b_i a_{ii}=b_i^2$，可除正数 $b_i$ 得 $a_{ii}=b_i/2$。最后 $\sum_j\ell_j(t)=1$（在所有节点相等且次数至多 $s-1$），从零积分到 $c_i$ 便得 $\sum_j a_{ij}=c_i$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 记 $A_*=\max_i\sum_j|a_{ij}|$、$M_*=\max_j\|Y_j-y_0\|$、Lipschitz 常数 $L$。阶段方程给 $M_*\le |h|A_*(\|f(y_0)\|+LM_*)$。取 $|h|A_*L<1$，则 $M_*\le |h|A_*\|f(y_0)\|/(1-|h|A_*L)$。若某个 $Y_i=y_0$，因 $h\ne0$ 及行和 $c_i$，有 $c_i f(y_0)=-\sum_j a_{ij}(f(Y_j)-f(y_0))$，从而 $c_i\|f(y_0)\|\le A_*LM_*\le |h|A_*^2L\|f(y_0)\|/(1-|h|A_*L)$。取步长进一步小到最后系数小于 $\min_i c_i>0$，即迫使 $f(y_0)=0$。再由 $M_*$ 上界得所有 $Y_j=y_0$，终点也为 $y_0$。不应将这条小步长结论扩展到任意步长或任意系数表；它用到了 Gauss 节点的严格正性。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 对 $\varphi_{h-t}(u_h(t))$ 求导得 $-f(\varphi_{h-t}(u_h))+D\varphi_{h-t}(u_h)u_h'$。利用自治流半群性质，对初始点沿 $f$ 的微小时间变化求导，得 $D\varphi_\sigma f=f\circ\varphi_\sigma$。于是上式等于 $D\varphi_{h-t}(u_h)(u_h'-f(u_h))$，积分即 (39.7)。若节点残差范数不超过 $\delta$，在短时间流微分有界为 $M$ 时，$\|G_h(hc_i)\|\le M\delta$；权正且和为一，求积和范数不超过 $hM\delta$。若其余导数界仍成立，求积误差为 $O(h^{2s+1})$，故端点误差界为 $O(h^{2s+1})+hM\delta$。这里估计的是实际给定数值曲线的残差效果，不声称任何有限阶段迭代都自动有同样导数界。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 设 $V=y_0+h V_1(\tau)+h^2 V_2(\tau)+h^3 V_3(\tau)+O(h^4)$，由正文归纳 $\deg V_j\le j$。二次 $\tau$ 导数使常数和一次项消失，所以 $\partial_\tau^2 V=O(h^2)$；三次导数还使二次项消失，所以 $\partial_\tau^3V=O(h^3)$。对物理时间求导需要乘相应的 $h^{-j}$，故两阶物理导数均一致 $O(1)$。仅知每个 $V$ 的 $\tau$ 次数三，只能保证四阶及更高导数为零，二三阶的系数可能不随 $h$ 缩小，因此不能纯靠次数推出物理时间导数界。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 代入系数公式得 $P_1=1+z/2$，$P_2=1+z/2+z^2/12$，$P_3=1+z/2+z^2/10+z^3/120$。由 $C_s=(s!)^2/((2s)!(2s+1)!)$，依次 $C_1=1/12,C_2=1/720,C_3=1/100800$。对应角度误差首项是 $-\vartheta^3/12$、$-\vartheta^5/720$、$-\vartheta^7/100800$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** $R_1(-10)=(1-5)/(1+5)=-2/3$，模长为 $2/3$，而实际乘子 $e^{-10}$ 约为 $4.54\cdot10^{-5}$。数值没有增长所以稳定，但保留的模态振幅远大于精确流，并带有符号反转。A 稳定性只规定左半平面模长不超过一；若还要求刚性极限 $z\to-\infty$ 时稳定函数趋零，则是 L 稳定条件，中点法不满足后者。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** $U$ 非零且 $U(0)=0$，故 $U(t)/t$ 是次数至多 $s-1$ 的多项式。对实 $t$，$\operatorname{Re}(U'\overline U)=\frac12(|U|^2)'$。分部积分给 $\operatorname{Re}\int_0^1 U'\overline U/t=|U(1)|^2/2+\frac12\int_0^1|U|^2/t^2$，零点边界项因 $U=O(t)$ 而零，积分因 $U$ 不恒零严格正。$U'(t)$ 和 $\overline{U(t)/t}$ 分别为次数不超过 $s-1$ 的多项式（后者对实 $t$ 只共轭系数），乘积次数不超过 $2s-2$，实虚两部分都能精确求积。若节点满足齐次阶段关系且 $\operatorname{Re}z\le0$，求积反而给非正，矛盾。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** $R_2(iy)=(1-y^2/12+iy/2)/(1-y^2/12-iy/2)$，非零分子分母互为共轭，故模长一。在 $y=0$ 附近其连续角度为 $2\arctan(\frac{y}{2(1-y^2/12)})$。令 $u=y/2+y^3/24+y^5/288+O(y^7)$，利用 $\arctan u=u-u^3/3+u^5/5+O(u^7)$ 得二倍展开为 $y-y^5/720+O(y^7)$。对应首个相位滞后系数精确 $1/720$，与一般公式相符。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 三阶段 $C_3=1/100800$，故固定时间 $T$、小步长 $h$ 时累计相位误差为 $-T\omega^7h^6/100800+O(T|\omega|^9h^8)$。把步长缩小一半而保持 $T$，主项绝对值乘 $2^{-6}=1/64$，即约缩小六十四倍。在此计算中振幅仍在每次精确 Gauss 步中保持，因为 $\omega h$ 对应纯虚轴稳定函数的模长一。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** $P_0=1$，$V(\tau)=y_0+h\tau\gamma_0=y_0+\tau(y_1-y_0)$。端点方程为 $y_1-y_0=h\sum_i b_i f(y_0+c_i(y_1-y_0))$。$k=1$ 的 Gauss 节点是 $1/2$、权一，退化为隐式中点。$k=2$ 时 $2k=4\ge 3s=3$，对三次 Hamilton 函数精确守能；这里甚至四次也在次数界内。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** 次数条件 $6\cdot3=18\le2k$，最少取 $k=9$ 才由统一充分条件保证。全局解阶数一般为 $2s=6$，能量偏差在精确阶段解下恒为零。若只取三个节点，则 $2k=6<18$，不能由该条件保证一般六次 Hamilton 函数守能；个别函数可能巧合地守能，故也不能据此断言每个都会改变能量。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 任取一条次数至多 $s$ 的候选曲线，$f(V(\tau))=LV(\tau)+d$ 次数也至多 $s$，与 $P_\ell(\tau)$ 相乘的每个分量次数至多 $s+\ell\le2s-1$。$k\ge s$ 的 Gauss 求积全部精确，所以各正交矩恰等于 $\int_0^1P_\ell(\tau)f(V(\tau))d\tau$，与 $k$ 无关。故所定义的隐式方程也与 $k$ 无关，近邻唯一分支当然给同一解。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 两基为一和 $\sqrt3(2\tau-1)$，所以约束可写为 $\sum_ib_i r_h(hc_i)=0$ 以及 $\sum_i b_i c_i r_h(hc_i)=0$（等价于原正交基）。一次 Taylor 多项式 $F_h(0)+tF_h'(0)$ 的加权残差和为零，由此余项 $O(h^2)$ 和残差 $O(h^2)$ 相乘，再乘步长，贡献 $O(h^5)$；四节点求积自身的误差为 $O(h^9)$，因此总端点误差为 $O(h^5)$，并非 $O(h^9)$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 曲线仍为次数至多 $s$，满足次数界时 Gauss 求积精确给真实能量变化，
+$$
+H(y_1)-H(y_0)=h\sum_\ell \eta_\ell^T\gamma_\ell
+=h\sum_\ell\eta_\ell^T(J\eta_\ell+e_\ell)
+=h\sum_\ell\eta_\ell^Te_\ell.
+$$
+由于反对称项为零，上界是 $\lvert h\rvert(\sum_\ell\|\eta_\ell\|^2)^{1/2}(\sum_\ell\|e_\ell\|^2)^{1/2}$。在共同紧域内梯度有界、固定求积表使前一因子有统一上界。因此即使求积节点够多，非线性阶段误差仍可能造成非零能量缺失。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** $P_0=1,I_0(t)=t$，故 $a_{ij}=c_i b_j$，$A=cb^T$。$G_1=\sum_i b_i c_i=\int_0^1t\,dt=1/2$，因一次求积已精确，任意 $k\ge1$ 都取同一值。稳定函数为 $1+z/(1-z/2)=(1+z/2)/(1-z/2)$，与中点一致。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 由 (42.5)，列零对应 $P_0/2+\xi_1P_1$，列一对应 $\xi_2P_2-\xi_1P_0$；投影掉 $P_2$，故
+$$
+G_2=\begin{pmatrix}1/2&-\xi_1\\\xi_1&0\end{pmatrix},
+\qquad \xi_1=\frac1{2\sqrt3}.
+$$
+$I_2-zG_2$ 的行列式为 $1-z/2+z^2\xi_1^2=1-z/2+z^2/12$，其逆矩阵左上元为该行列式的倒数。代入 (42.4) 得 $(1+z/2+z^2/12)/(1-z/2+z^2/12)$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 对列向量 $v$，由 (42.6) 的二次型为 $2\xi_s (p_s^TBv)(p_{s-1}^TBv)$。这两个线性泛函独立（因 $B$ 可逆、两向量独立），故可分别选 $v$ 使读数为 $(1,1)$ 或 $(1,-1)$，从而二次型既取正也取负。秩正好二已证，于是非零特征值中恰一正一负。这里不必求两个具体特征值。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 当 $q_0=0,p_0=1$，第二式给 $p_1=1-hq_1^2/3$，第一式化为 $q_1=h-h^2q_1^2/6$。小步长分支 $q_1=h+O(h^4)$，重新代入得 $q_1=h-h^4/6+O(h^7)$。式 (42.8) 变为 $(1+h^2q_1/6)/(1+h^2q_1/3)$，展开给 $1-h^3/6+O(h^6)$。因此一般不保辛，尽管能量仍精确守恒；二阶解精度只要求每步状态和精确一步相差 $O(h^3)$，不要求导数行列式精确为一，也不与此缺失项矛盾。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** $k=s=2$ 是两节点 Gauss，辛系数条件成立，四次 Hamilton 函数在 $4s=8>2k=4$ 时不满足统一守能次数界，故不保证精确守能而非断言必不守能。$s=2,k=4$ 有 $4s=8=2k$，精确守能；但因 $k>s$，辛系数缺失矩阵秩二，所以该表不满足一般保辛条件。两者全局一般阶数都为四，线性稳定函数都由练习 42.2 给出的二阶分子分母有理式决定。较多节点在这里提高的是线积分精确次数，不是一般解的阶数。
+
+</div>

@@ -27,6 +27,33 @@
 18. [射影丛的扭转写进了关系式，为何又在陈数里相消](18_projective_bundles_over_curves_and_chern_numbers.md)
 19. [Thom 类的 Steenrod 平方与嵌入的 Gysin 映射](19_thom_steenrod_squares_and_gysin.md)
 20. [Wu 公式：从对角线读出切丛与自交奇偶](20_wu_classes_diagonal_and_intersection_parity.md)
+21. [四维相交的正负，怎样从一个 Pontryagin 数读出](21_signature_pontryagin_and_surface_chern_numbers.md)
+22. [拿一个复射影直线换掉一点，哪些特征数会变](22_complex_surface_blowup_and_exceptional_class.md)
+23. [多条方程相交以后，切丛与陈数怎样改变](23_chern_numbers_of_complete_intersections.md)
+24. [双覆盖的分支曲线怎样改变特征数](24_branched_double_covers_and_chern_numbers.md)
+25. [Todd 类与 Hirzebruch–Riemann–Roch 公式](25_todd_classes_hirzebruch_riemann_roch.md)
+26. [曲面 Riemann–Roch 与完全交的 Hilbert 多项式](26_surface_riemann_roch_and_complete_intersection_hilbert_polynomials.md)
+27. [A-hat 类、Todd 类与复自旋曲面的符号整性](27_ahat_todd_and_spin_surface_signatures.md)
+28. [八维符号公式与 A-hat 特征数](28_eight_dimensional_signature_and_ahat_numbers.md)
+29. [Hirzebruch 的 chi-y 属与特征数特化](29_hirzebruch_chi_y_genus_and_specializations.md)
+30. [低维 chi-y 多项式与射影空间的精确计算](30_chi_y_genus_low_dimensions_and_projective_spaces.md)
+31. [外幂、对称幂的第一和第二 Chern 类](31_chern_classes_of_exterior_and_symmetric_powers.md)
+32. [Adams 运算与 Chern 特征的次数权重](32_adams_operations_and_chern_character_weights.md)
+33. [张量积判别式、自对偶 End 丛与线丛扭转](33_tensor_discriminants_and_twisting_invariance.md)
+34. [曲面 Riemann–Roch 的 Euler 配对与 Mukai 向量](34_rr_euler_pairing_and_mukai_vectors.md)
+
+35. [降秩一的退化集 与射影关联空间](35_rank_one_degeneracy_loci_projective_incidence.md)
+36. [降秩二的 Grassmann 关联与 Chern 行列式](36_rank_two_degeneracy_loci_grassmann_incidence.md)
+37. [固定核维数的退化类与一般旗丛行列式](37_general_transverse_degeneracy_flag_determinant.md)
+38. [线性形式矩阵的二项式退化计数与行列式乘积](38_binomial_degeneracy_counts_and_determinant_products.md)
+39. [干净零点集与超额 Chern 类](39_clean_zero_sets_and_excess_chern_class.md)
+40. [干净相交的超额法丛与交乘积](40_clean_intersection_and_excess_normal_bundle.md)
+41. [对角线对偶类与 Lefschetz 上同调迹](41_diagonal_class_and_lefschetz_cohomological_trace.md)
+42. [局部不动点指数与射影空间、环面计数](42_fixed_point_local_indices_and_projective_torus_counts.md)
+43. [有限覆盖的上同调转移与特征数](43_finite_cover_transfer_and_characteristic_numbers.md)
+44. [有限覆盖的诱导丛与 Chern 特征转移](44_finite_cover_induced_bundles_and_chern_character.md)
+45. [透镜空间的整数 Gysin 计算与平坦线丛](45_lens_spaces_integral_gysin_and_flat_line_classes.md)
+46. [透镜空间的稳定切丛与带权线丛计算](46_lens_space_stable_tangent_and_weighted_line_classes.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -46,3 +73,5 @@
 第十七章用整数 Gysin 推出证明射影丛的 Segre 倒数公式；第十八章以垂直切丛和曲面底的次数关系计算全部切丛陈数，并与交形式的奇偶区别。
 
 第十九章把 Steenrod 平方作用在模二 Thom 类上，与第十一章的实射影定义对齐，并算出低次平方与嵌入 Gysin 的关系。第二十章用对角线证明 Wu 公式，从模二上同调运算恢复切丛特征类及四维自交奇偶。
+
+第二十一、二十二章计算复曲面的符号差及吹起前后的特征数。第二十三、二十四章从横截完全交和分支双覆盖的切丛正合列求陈数、Euler 数与四维符号差，同时区分环境空间的交数和覆盖空间的实际次数。

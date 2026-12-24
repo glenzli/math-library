@@ -33,6 +33,12 @@
 24. [适配收缩范数与强迫稳态图](24_adapted_contraction_norms_and_forced_graphs.md)
 25. [一对虚特征值穿过虚轴后，周期轨道怎样出现](25_planar_hopf_bifurcation_from_the_return_map.md)
 26. [二次项虽然转一圈抵消，也会改写 Hopf 判据](26_hopf_return_cubic_by_polar_integration.md)
+27. [标量翻转分岔与二次迭代的三次系数](27_flip_bifurcation_and_signed_cubic_second_iterate.md)
+28. [旋转对称映射的不变圆与相位](28_rotation_equivariant_map_invariant_circles_and_phase.md)
+29. [半径终会回到振荡圈，为什么这一下仍会改时钟](29_stuart_landau_isochrons_and_asymptotic_phase.md)
+30. [不必把整张等时线画出来，也能算一推的相位响应](30_adjoint_phase_response_and_finite_time_forcing.md)
+31. [只在整周期读数，怎样让慢方程再准一阶](31_periodic_averaging_primitives_and_slow_time_errors.md)
+32. [周期驱动之后，什么时候会锁住相位而不是继续滑动](32_forced_phase_locking_and_return_map_tongues.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -53,3 +59,9 @@
 第二十三章从错开短块恢复最坏增长率及不变概率见证；第二十四章用适配范数控制扰动与强迫，并从过去构造稳态图。
 
 第二十五章用有符号截面和半圈映射证明平面 Hopf 分岔的周期轨道存在、唯一和稳定性；第二十六章由极坐标积分直接算返回映射的三次项，分开二次耦合与三次径向贡献。
+
+第二十七章从二次迭代的三次项证明标量离散翻转分岔；第二十八章在旋转对称模型中将不变圆的径向稳定、圆上周期和渐近相位分开。
+
+第二十九章显式求连续稳定振子的等时线与渐近相位；第三十章用伴随方程核对相位梯度，计算瞬时扰动和有限时间弱输入。
+
+第三十一章扣除慢流自身位移，以交换子构造二阶整周期修正并恢复圈内快振动；第三十二章用相位返回映射及导数证明锁定、舌区边界和平均漂移。

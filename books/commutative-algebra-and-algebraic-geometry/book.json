@@ -199,6 +199,76 @@
       "title": "第三十五章　吹起的例外除子是怎样从法锥射影化来的"
     },
     {
+      "id": "extended-rees-and-deformation-to-the-normal-cone",
+      "file": "36_extended_rees_and_deformation_to_the_normal_cone.md",
+      "title": "第三十六章　法锥退化怎样从一次整体吹起中切出来"
+    },
+    {
+      "id": "rees-closures-initial-ideals-and-strict-transforms",
+      "file": "37_rees_closures_initial_ideals_and_strict_transforms.md",
+      "title": "第三十七章　饱和以后才读得出严格变换和真正的极限"
+    },
+    {
+      "id": "affine-monoid-rings-and-saturated-cone-normalization",
+      "file": "38_affine_monoid_rings_and_saturated_cone_normalization.md",
+      "title": "第三十八章　只允许一组指数时，整闭包会补上哪些单项式"
+    },
+    {
+      "id": "toric-face-orbits-and-the-fixed-point-tangent",
+      "file": "39_toric_face_orbits_and_the_fixed_point_tangent.md",
+      "title": "第三十九章　点上哪些单项式不消失：环面轨道与锥顶的切方向"
+    },
+    {
+      "id": "toric-ray-valuations-and-cartier-support-functions",
+      "file": "40_toric_ray_valuations_and_cartier_support_functions.md",
+      "title": "第四十章　沿射线量阶：怎样看出环面除子是 Cartier 的"
+    },
+    {
+      "id": "toric-section-polytopes-and-lattice-point-bases",
+      "file": "41_toric_section_polytopes_and_lattice_point_bases.md",
+      "title": "第四十一章　截面有多少，把整张扇面的不等式叠在一起"
+    },
+    {
+      "id": "toric-cech-weights-and-negative-ray-complexes",
+      "file": "42_toric_cech_weights_and_negative_ray_complexes.md",
+      "title": "第四十二章　高次上同调藏在哪几条不满足的不等式里"
+    },
+    {
+      "id": "toric-point-blowup-line-bundle-cohomology",
+      "file": "43_toric_point_blowup_line_bundle_cohomology.md",
+      "title": "第四十三章　一点吹起后的线丛：什么时候失掉截面，什么时候长出上同调"
+    },
+    {
+      "id": "toric-divisor-class-groups-and-q-factoriality",
+      "title": "第四十四章　环面除子类群的整格表示：光滑、单纯与有限扭结从哪里来",
+      "file": "44_toric_divisor_class_groups_and_q_factoriality.md"
+    },
+    {
+      "id": "cox-graded-coordinates-and-degree-zero-charts",
+      "title": "第四十五章　Cox 分次坐标与零次局部环：怎样从射线变量恢复整个环面扇",
+      "file": "45_cox_graded_coordinates_and_degree_zero_charts.md"
+    },
+    {
+      "id": "toric-logarithmic-differentials-and-euler-sequence",
+      "title": "第四十六章　光滑环面概形的对数微分与 Euler 序列：射线除子如何控制切丛",
+      "file": "46_toric_logarithmic_differentials_and_euler_sequence.md"
+    },
+    {
+      "id": "toric-surface-intersections-and-blowup-chern-numbers",
+      "title": "第四十七章　光滑完备环面曲面的交叉矩阵：射线邻接与吹起如何修改 Chern 数",
+      "file": "47_toric_surface_intersections_and_blowup_chern_numbers.md"
+    },
+    {
+      "id": "toric-strict-support-and-monomial-projective-embeddings",
+      "title": "第四十八章　严格支撑函数与单项式射影嵌入：格多面体何时真正给出原概形",
+      "file": "48_toric_strict_support_and_monomial_projective_embeddings.md"
+    },
+    {
+      "id": "toric-surface-boundary-positivity-and-ample-cones",
+      "title": "第四十九章　环面曲面的边界正性与丰沛锥：局部交叉数怎样变成全局支撑条件",
+      "file": "49_toric_surface_boundary_positivity_and_ample_cones.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

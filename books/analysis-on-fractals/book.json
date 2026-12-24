@@ -99,6 +99,126 @@
       "file": "17_neumann_heat_kernel_pointwise_and_near_diagonal.md"
     },
     {
+      "id": "gasket-resistance-volume-and-euclidean-chains",
+      "file": "18_gasket_resistance_volume_and_euclidean_chains.md",
+      "title": "第十八章　垫片上两点看着近，电阻和走过去的路到底有多长"
+    },
+    {
+      "id": "subgaussian-heat-kernel-lower-bound-by-chaining",
+      "file": "19_subgaussian_heat_kernel_lower_bound_by_chaining.md",
+      "title": "第十九章　把许多近距离热传播串起来，为什么出现次 Gaussian 指数"
+    },
+    {
+      "id": "biased-cantor-measure-and-local-dimensions",
+      "file": "20_biased_cantor_measure_and_local_dimensions.md",
+      "title": "第二十章　同一条 Cantor 集上，球里的质量为何有不同的幂次"
+    },
+    {
+      "id": "cantor-frequency-sets-and-multifractal-legendre-spectrum",
+      "file": "21_cantor_frequency_sets_and_multifractal_legendre_spectrum.md",
+      "title": "第二十一章　相同质量幂次的点，合起来究竟有多大"
+    },
+    {
+      "id": "variable-branching-cantor-hausdorff-and-box-dimensions",
+      "file": "22_variable_branching_cantor_hausdorff_and_box_dimensions.md",
+      "title": "第二十二章　有些层只留一支，整体维数怎样读自分叉密度"
+    },
+    {
+      "id": "moran-block-densities-assouad-and-lower-dimensions",
+      "file": "23_moran_block_densities_assouad_and_lower_dimensions.md",
+      "title": "第二十三章　局部缩放的最密与最疏，究竟由哪一段分叉决定"
+    },
+    {
+      "id": "graph-directed-equal-ratio-cantor-dimension-and-pf-measure",
+      "file": "24_graph_directed_equal_ratio_cantor_dimension_and_pf_measure.md",
+      "title": "第二十四章　有限状态图导向 Cantor 集的维数与路径计数"
+    },
+    {
+      "id": "graph-directed-variable-ratios-pressure-and-stopping-cylinders",
+      "file": "25_graph_directed_variable_ratios_pressure_and_stopping_cylinders.md",
+      "title": "第二十五章　非等比图导向分形的加权压力与停止柱"
+    },
+    {
+      "id": "bedford-mcmullen-approximate-squares-and-box-dimension",
+      "file": "26_bedford_mcmullen_approximate_squares_and_box_dimension.md",
+      "title": "第二十六章　横竖压缩速度不同，怎样仍用近正方形数地毯"
+    },
+    {
+      "id": "bedford-mcmullen-hausdorff-dimension-and-entropy",
+      "file": "27_bedford_mcmullen_hausdorff_dimension_and_entropy.md",
+      "title": "第二十七章　同样多的格子，集中在少数列里为何改变 Hausdorff 维数"
+    },
+    {
+      "id": "carpet-descendant-counts-and-local-dimensions",
+      "file": "28_carpet_descendant_counts_and_local_dimensions.md",
+      "title": "第二十八章　只看地毯的一块，为什么最密与最疏分别由一列决定"
+    },
+    {
+      "id": "carpet-separation-and-two-scale-dimension-spectra",
+      "file": "29_carpet_separation_and_two_scale_dimension_spectra.md",
+      "title": "第二十九章　逐级放大地毯，哪一个缩放比例开始看见最拥挤的列"
+    },
+    {
+      "id": "cantor-pair-prefixes-and-riesz-energy",
+      "file": "30_cantor_pair_prefixes_and_riesz_energy.md",
+      "title": "第三十章　两粒 Cantor 灰尘离得很近，概率按什么幂次消失"
+    },
+    {
+      "id": "cantor-staircase-fractional-sobolev-threshold",
+      "file": "31_cantor_staircase_fractional_sobolev_threshold.md",
+      "title": "第三十一章　怎样用平移的平方误差读出 Cantor 阶梯的分数阶光滑性"
+    },
+    {
+      "id": "binary-cantor-jump-energy-and-haar-spectra",
+      "file": "32_binary_cantor_jump_energy_and_haar_spectra.md",
+      "title": "第三十二章　只按共同前缀收费，为什么 Haar 函数正好是跳跃特征模"
+    },
+    {
+      "id": "ultrametric-heat-kernel-mixtures-and-jump-bounds",
+      "file": "33_ultrametric_heat_kernel_mixtures_and_jump_bounds.md",
+      "title": "第三十三章　先选随机柱再均匀取点，为什么就是这套热核"
+    },
+    {
+      "id": "cantor-point-capacity-and-resistance-threshold",
+      "file": "34_cantor_point_capacity_and_resistance_threshold.md",
+      "title": "第三十四章　缩到只剩一个点，跳跃能量还看不看得见它"
+    },
+    {
+      "id": "cantor-cylinder-pinning-and-rank-one-resolvent-limits",
+      "file": "35_cantor_cylinder_pinning_and_rank_one_resolvent_limits.md",
+      "title": "第三十五章　把一小块柱集固定为零，缩成一个点时预解算子会变吗"
+    },
+    {
+      "id": "cantor-finite-cylinder-capacity-and-equilibrium-matrix",
+      "file": "36_cantor_finite_cylinder_capacity_and_equilibrium_matrix.md",
+      "title": "第三十六章　同时把好几个小柱固定为一，容量为何需要一整张相互作用矩阵"
+    },
+    {
+      "id": "sparse-branching-capacity-and-critical-logarithms",
+      "file": "37_sparse_branching_capacity_and_critical_logarithms.md",
+      "title": "第三十七章　一个零体积的 Cantor 子集，什么时候仍能有正容量"
+    },
+    {
+      "id": "cantor-fourier-products-and-set-fourier-dimension",
+      "file": "38_cantor_fourier_products_and_set_fourier_dimension.md",
+      "title": "第三十八章　Cantor 集上有很多细节，为什么 Fourier 高频仍不能全部衰减"
+    },
+    {
+      "id": "cantor-convolution-full-support-and-singular-powers",
+      "file": "39_cantor_convolution_full_support_and_singular_powers.md",
+      "title": "第三十九章　两个 Cantor 集相加填满一个区间，概率密度却为什么仍然不存在"
+    },
+    {
+      "id": "planar-projection-energy-and-l2-densities",
+      "file": "40_planar_projection_energy_and_l2_densities.md",
+      "title": "第四十章　同一份平面分形转过不同角度，哪些投影几乎必然变得有长度"
+    },
+    {
+      "id": "planar-slice-measures-energy-and-dimension",
+      "file": "41_planar_slice_measures_energy_and_dimension.md",
+      "title": "第四十一章　影子中选定一个坐标，它背后的分形切片还能剩多少维"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

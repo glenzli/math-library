@@ -94,6 +94,126 @@
       "title": "第十六章　两套括号规则不一样，能不能找出一条反例词"
     },
     {
+      "id": "buchi-infinite-word-runs-and-lasso-certificates",
+      "file": "17_buchi_infinite_word_runs_and_lasso_certificates.md",
+      "title": "第十七章　没有最后一个字母时：Büchi 接受与套索证书"
+    },
+    {
+      "id": "generalized-buchi-and-synchronized-product-intersection",
+      "file": "18_generalized_buchi_and_synchronized_product_intersection.md",
+      "title": "第十八章　不是同一刻满足，而是在同一条运行上反复满足"
+    },
+    {
+      "id": "deterministic-buchi-cobuchi-and-prefix-obstructions",
+      "file": "19_deterministic_buchi_cobuchi_and_prefix_obstructions.md",
+      "title": "第十九章　“反复出现”的否定，为什么不能仍靠反复进入某个状态"
+    },
+    {
+      "id": "cobuchi-breakpoint-determinization",
+      "file": "20_cobuchi_breakpoint_determinization.md",
+      "title": "第二十章　只能选一条运行，为什么记录两组状态就能去掉猜测"
+    },
+    {
+      "id": "deterministic-muller-acceptance-and-infinitely-recurring-sets",
+      "file": "21_deterministic_muller_acceptance_and_infinitely_recurring_sets.md",
+      "title": "第二十一章　无限运行终究留下哪些状态，怎样决定它是否被接受"
+    },
+    {
+      "id": "latest-appearance-records-and-deterministic-parity",
+      "file": "22_latest_appearance_records_and_deterministic_parity.md",
+      "title": "第二十二章　只记最近出现的顺序，怎样把整个接受集合变成奇偶优先级"
+    },
+    {
+      "id": "buchi-run-dag-rejection-ranks-and-pruning",
+      "file": "23_buchi_run_dag_rejection_ranks_and_pruning.md",
+      "title": "第二十三章　非确定 Büchi 机拒绝无限词时，能否给所有运行一个统一的有限秩"
+    },
+    {
+      "id": "nondeterministic-buchi-rank-complement-construction",
+      "file": "24_nondeterministic_buchi_rank_complement_construction.md",
+      "title": "第二十四章　怎样让有限自动机逐层验证原 Büchi 机的所有运行都会失败"
+    },
+    {
+      "id": "mso-on-finite-words-and-projection",
+      "file": "25_mso_on_finite_words_and_projection.md",
+      "title": "第二十五章　把“存在一组位置”做成一列可以抹掉的标记"
+    },
+    {
+      "id": "mso-on-infinite-words-and-buchi-runs",
+      "file": "26_mso_on_infinite_words_and_buchi_runs.md",
+      "title": "第二十六章　无限字上没有末位，怎么让逻辑句子认出接受运行"
+    },
+    {
+      "id": "finite-graph-attractors-and-buchi-games",
+      "file": "27_finite_graph_attractors_and_buchi_games.md",
+      "title": "第二十七章　对手也能选下一步，怎样保证总能回到目标"
+    },
+    {
+      "id": "finite-parity-games-and-positional-determinacy",
+      "file": "28_finite_parity_games_and_positional_determinacy.md",
+      "title": "第二十八章　优先级反复出现时，怎样切出各方的位置胜区"
+    },
+    {
+      "id": "bisimulation-and-finite-branching-certificates",
+      "file": "29_bisimulation_and_finite_branching_certificates.md",
+      "title": "第二十九章　每走一步都能跟上：有限迁移系统的互模拟"
+    },
+    {
+      "id": "modal-logic-and-image-finite-boundary",
+      "file": "30_modal_logic_and_image_finite_boundary.md",
+      "title": "第三十章　怎样写出分支不同的证据：模态公式与像有限边界"
+    },
+    {
+      "id": "interval-abstraction-and-sound-invariants",
+      "file": "31_interval_abstraction_and_sound_invariants.md",
+      "title": "第三十一章　用区间代替可达集合，哪一头可以错、哪一头不行"
+    },
+    {
+      "id": "interval-widening-narrowing-and-termination",
+      "file": "32_interval_widening_narrowing_and_termination.md",
+      "title": "第三十二章　区间一直变大时，怎样停下来而不丢掉保证"
+    },
+    {
+      "id": "syntactic-monoids-and-aperiodic-transformations",
+      "file": "33_syntactic_monoids_and_aperiodic_transformations.md",
+      "title": "第三十三章　把一个词放在中间，才看全它对状态的影响"
+    },
+    {
+      "id": "first-order-word-logic-and-aperiodicity",
+      "file": "34_first_order_word_logic_and_aperiodicity.md",
+      "title": "第三十四章　只靠先后和字母，为什么不能坚持数出奇偶"
+    },
+    {
+      "id": "weighted-automata-and-finite-equivalence-witnesses",
+      "file": "35_weighted_automata_and_finite_equivalence_witnesses.md",
+      "title": "第三十五章　让每个词返回一个数，多少步能检查两台机器是否等价"
+    },
+    {
+      "id": "hankel-rank-and-minimal-weighted-realizations",
+      "file": "36_hankel_rank_and_minimal_weighted_realizations.md",
+      "title": "第三十六章　从前缀和后缀的读数表，恢复最小的加权机器"
+    },
+    {
+      "id": "proper-series-products-and-rational-automata",
+      "file": "37_proper_series_products_and_rational_automata.md",
+      "title": "第三十七章　有了带权自动机以后，怎样真正计算词级数的乘法和星号"
+    },
+    {
+      "id": "weighted-state-elimination-and-rational-recurrences",
+      "file": "38_weighted_state_elimination_and_rational_recurrences.md",
+      "title": "第三十八章　从加权矩阵消回有理表达式，怎样确保每条路径只数一次"
+    },
+    {
+      "id": "synchronizing-words-and-pair-graph-certificates",
+      "file": "39_synchronizing_words_and_pair_graph_certificates.md",
+      "title": "第三十九章　同步词的存在性：为什么只比较两个状态就够了"
+    },
+    {
+      "id": "power-automata-and-exact-cyclic-reset-lengths",
+      "file": "40_power_automata_and_exact_cyclic_reset_lengths.md",
+      "title": "第四十章　最短同步词的精确长度：子集图和循环区间反像"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

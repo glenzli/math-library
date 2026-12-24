@@ -154,6 +154,96 @@
       "title": "第二十八章　忘掉组号以后，还能精确算哪些读数在一起"
     },
     {
+      "id": "dirichlet-process-gaussian-mixtures-and-truncation",
+      "file": "29_dirichlet_process_gaussian_mixtures_and_truncation.md",
+      "title": "第二十九章　分组可以无限开，计算时扔掉的尾巴有多大"
+    },
+    {
+      "id": "dp-mixture-occupied-cluster-count-inconsistency",
+      "file": "30_dp_mixture_occupied_cluster_count_inconsistency.md",
+      "title": "第三十章　只有一个正态来源，为什么后验仍会拆出多组"
+    },
+    {
+      "id": "tweedie-identity-and-gaussian-bayes-risk",
+      "file": "31_tweedie_identity_and_gaussian_bayes_risk.md",
+      "title": "第三十一章　边际曲线的斜率，怎样给出单次观测的后验均值"
+    },
+    {
+      "id": "gaussian-mixing-npmle-and-support-certificates",
+      "file": "32_gaussian_mixing_npmle_and_support_certificates.md",
+      "title": "第三十二章　不预设混合组数，也能检验先验似然是否做到最好"
+    },
+    {
+      "id": "growing-dimension-gaussian-posterior-total-variation",
+      "file": "33_growing_dimension_gaussian_posterior_total_variation.md",
+      "title": "第三十三章　每个坐标都只收一点，整个后验还能贴近吗"
+    },
+    {
+      "id": "growing-dimension-credible-ball-coverage",
+      "file": "34_growing_dimension_credible_ball_coverage.md",
+      "title": "第三十四章　后验质量正好九成五，反复实验也一定盖住九成五吗"
+    },
+    {
+      "id": "dirichlet-histogram-density-and-posterior-risk",
+      "file": "35_dirichlet_histogram_density_and_posterior_risk.md",
+      "title": "第三十五章　给直方图放先验，后验误差怎样分账"
+    },
+    {
+      "id": "histogram-model-evidence-and-local-separation",
+      "file": "36_histogram_model_evidence_and_local_separation.md",
+      "title": "第三十六章　用同一批读数比较直方图，细格什么时候值得"
+    },
+    {
+      "id": "gaussian-spike-slab-inclusion-and-decision",
+      "file": "37_gaussian_spike_slab_inclusion_and_decision.md",
+      "title": "第三十七章　稀疏信号中，到底是没有影响还是影响很小"
+    },
+    {
+      "id": "sparse-gaussian-posterior-support-mass-and-marginal-decisions",
+      "file": "38_sparse_gaussian_posterior_support_mass_and_marginal_decisions.md",
+      "title": "第三十八章　每个坐标几乎确定为零，整体支持还不一定确定"
+    },
+    {
+      "id": "simulation-based-posterior-rank-calibration",
+      "file": "39_simulation_based_posterior_rank_calibration.md",
+      "title": "第三十九章　先从先验生成一个真参数，再检查后验能不能认出它"
+    },
+    {
+      "id": "conditional-rank-calibration-and-identification-limits",
+      "file": "40_conditional_rank_calibration_and_identification_limits.md",
+      "title": "第四十章　总名次图看起来均匀，为什么还不能证明后验计算正确"
+    },
+    {
+      "id": "poisson-posterior-moment-ratios-and-bayes-decisions",
+      "file": "41_poisson_posterior_moment_ratios_and_bayes_decisions.md",
+      "title": "第四十一章　Poisson 后验矩的边际概率比率与贝叶斯决策"
+    },
+    {
+      "id": "bounded-poisson-empirical-bayes-frequency-ratio-error",
+      "file": "42_bounded_poisson_empirical_bayes_frequency_ratio_error.md",
+      "title": "第四十二章　有界 Poisson 强度的经验贝叶斯比率估计及误差"
+    },
+    {
+      "id": "normal-point-null-bayes-factor-and-local-alternatives",
+      "file": "43_normal_point_null_bayes_factor_and_local_alternatives.md",
+      "title": "第四十三章　点原假设的 Bayes 因子在原假设下怎样波动"
+    },
+    {
+      "id": "nonlocal-prior-order-and-bayes-factor-asymptotics",
+      "file": "44_nonlocal_prior_order_and_bayes_factor_asymptotics.md",
+      "title": "第四十四章　替代先验在零点消失，为什么会改变模型证据的幂次"
+    },
+    {
+      "id": "finite-misspecified-bayes-model-kl-concentration",
+      "file": "45_finite_misspecified_bayes_model_kl_concentration.md",
+      "title": "第四十五章　有限错设模型的后验集中与 KL 距离"
+    },
+    {
+      "id": "equal-kl-models-and-random-posterior-selection",
+      "file": "46_equal_kl_models_and_random_posterior_selection.md",
+      "title": "第四十六章　等 KL 模型之间的随机后验选择"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

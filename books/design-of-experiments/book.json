@@ -119,6 +119,26 @@
       "title": "第二十一章　在区间内测，怎样把区间外的预测做准"
     },
     {
+      "id": "exact-integer-contrast-allocation-and-marginal-gains",
+      "file": "22_exact_integer_contrast_allocation_and_marginal_gains.md",
+      "title": "第二十二章　实验次数不能切开，怎样精确安排单个对比"
+    },
+    {
+      "id": "minimax-multi-contrast-allocation-and-dual-weights",
+      "file": "23_minimax_multi_contrast_allocation_and_dual_weights.md",
+      "title": "第二十三章　两种对比都要准，怎样分给最吃亏的一个"
+    },
+    {
+      "id": "weighted-a-optimality-and-trace-inverse-certificate",
+      "file": "24_weighted_a_optimality_and_trace_inverse_certificate.md",
+      "title": "第二十四章　加权 A 最优设计与逆信息矩阵的迹证书"
+    },
+    {
+      "id": "e-optimality-spectral-certificate-and-quadratic-design",
+      "file": "25_e_optimality_spectral_certificate_and_quadratic_design.md",
+      "title": "第二十五章　E 最优设计的最小特征值、谱证书与二次回归"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

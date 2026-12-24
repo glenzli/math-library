@@ -89,6 +89,46 @@
       "title": "第十五章　哪些涨落真的能读出一次微小旋转"
     },
     {
+      "id": "multiparameter-sld-information-and-joint-equality",
+      "file": "16_multiparameter_sld_information_and_joint_equality.md",
+      "title": "第十六章　每个方向都有最佳测量，为什么不能同时做到"
+    },
+    {
+      "id": "qubit-measurement-information-region-and-designs",
+      "file": "17_qubit_measurement_information_region_and_designs.md",
+      "title": "第十七章　单量子位的测量，能拿到哪一块矩阵信息"
+    },
+    {
+      "id": "bures-distance-and-amplitude-alignment",
+      "file": "18_bures_distance_and_amplitude_alignment.md",
+      "title": "第十八章　Bures 距离与密度矩阵的幅度对齐"
+    },
+    {
+      "id": "bures-sld-metric-and-qubit-hemisphere",
+      "file": "19_bures_sld_metric_and_qubit_hemisphere.md",
+      "title": "第十九章　Bures 的局部度量与单量子位半球"
+    },
+    {
+      "id": "bures-angle-and-aligned-amplitude-geodesics",
+      "file": "20_bures_angle_and_aligned_amplitude_geodesics.md",
+      "title": "第二十章　从最优幅度对齐出发，怎样走出任意有限维状态的最短弧"
+    },
+    {
+      "id": "kraus-maps-and-root-fidelity-monotonicity",
+      "file": "21_kraus_maps_and_root_fidelity_monotonicity.md",
+      "title": "第二十一章　保迹的算子映射为何不能增加 Bures 角距离"
+    },
+    {
+      "id": "root-fidelity-positive-matrix-variation-and-joint-concavity",
+      "file": "22_root_fidelity_positive_matrix_variation_and_joint_concavity.md",
+      "title": "第二十二章　把根保真度写成正矩阵变分式：最优对齐的上下界证书"
+    },
+    {
+      "id": "trace-distance-fidelity-inequalities-and-qubit-equalities",
+      "file": "23_trace_distance_fidelity_inequalities_and_qubit_equalities.md",
+      "title": "第二十三章　迹距离与根保真度的两条锐界：测量读数和二阶矩阵等号"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

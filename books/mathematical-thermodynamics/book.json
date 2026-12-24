@@ -94,6 +94,46 @@
       "title": "第十六章　冷物体也能帮忙做功，环境定下了可用功的零点"
     },
     {
+      "id": "multicomponent-convexification-and-tangent-planes",
+      "file": "17_multicomponent_convexification_and_tangent_planes.md",
+      "title": "第十七章　三种以上的组分，怎样画出共存切平面"
+    },
+    {
+      "id": "symmetric-ternary-stability-and-global-demixing",
+      "file": "18_symmetric_ternary_stability_and_global_demixing.md",
+      "title": "第十八章　三元混合在小扰动下稳定，为什么仍可能分相"
+    },
+    {
+      "id": "relaxed-heat-capacity-and-constrained-schur-complement",
+      "file": "19_relaxed_heat_capacity_and_constrained_schur_complement.md",
+      "title": "第十九章　内部结构锁住和放开，量到的热容为什么不同"
+    },
+    {
+      "id": "complex-heat-capacity-and-relaxation-spectrum",
+      "file": "20_complex_heat_capacity_and_relaxation_spectrum.md",
+      "title": "第二十章　周期加热时，慢下来的热容去哪了"
+    },
+    {
+      "id": "capillary-chemical-shift-and-critical-droplet",
+      "file": "21_capillary_chemical_shift_and_critical_droplet.md",
+      "title": "第二十一章　较小的液滴为什么需要较高的蒸气压"
+    },
+    {
+      "id": "finite-vapor-reservoir-and-droplet-thresholds",
+      "file": "22_finite_vapor_reservoir_and_droplet_thresholds.md",
+      "title": "第二十二章　有限蒸气里，能留下的液滴何时成为最省能的状态"
+    },
+    {
+      "id": "spherical-cap-young-balance-and-heterogeneous-barrier",
+      "file": "23_spherical_cap_young_balance_and_heterogeneous_barrier.md",
+      "title": "第二十三章　同一股蒸气贴着平壁成核，为什么能少花一部分能量"
+    },
+    {
+      "id": "contact-line-tension-and-droplet-detachment-thresholds",
+      "file": "24_contact_line_tension_and_droplet_detachment_thresholds.md",
+      "title": "第二十四章　接触线也要付费时，小液滴还能不能贴住墙"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

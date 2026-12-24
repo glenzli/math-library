@@ -26,6 +26,25 @@
 17. [把奇点积分掉，再判断采样矩阵是否可靠](17_product_integration_sampling_and_collective_stability.md)
 18. [同一个圆周积分，从里外逼近为什么差一个原函数](18_circle_cauchy_projections_and_plemelj_jump.md)
 19. [圆周上的两份解析函数怎样拼接，绕一圈又会留下什么](19_scalar_riemann_hilbert_jumps_and_winding.md)
+20. [三角矩阵跳跃与缺失频率的有限方程](20_triangular_matrix_jumps_and_fourier_obstructions.md)
+21. [显式内外因子与矩阵跳跃稳定性](21_elementary_matrix_factorizations_and_jump_stability.md)
+22. [Landweber 谱滤波与早停](22_landweber_spectral_filters_and_early_stopping.md)
+23. [Morozov 差距停步与源条件速率](23_morozov_discrepancy_and_landweber_source_rates.md)
+
+24. [Mercer 正核展开及 Fredholm 积分级数](24_mercer_positive_kernels_and_fredholm_series.md)
+25. [Fredholm 首余子式与预解积分核](25_fredholm_first_minor_and_resolvent_kernel.md)
+
+26. [Carleman 半轴核、Mellin 对角化与连续谱](26_carleman_integral_operator_and_mellin_diagonalization.md)
+27. [截断 Carleman 的迹矩与特征值数量极限](27_truncated_carleman_trace_moments_and_eigenvalue_counts.md)
+
+28. [Stieltjes 变换的虚部，怎样还原真实轴上的质量](28_stieltjes_transform_poisson_inversion_and_atoms.md)
+29. [一列数何时真的是非负测度的矩：有限差分与二项恢复](29_hausdorff_moments_and_binomial_measure_reconstruction.md)
+
+30. [从 Laplace 变换的小参数幂律，能否反推出质量的长程增长](30_power_law_laplace_karamata_tauberian_equivalence.md)
+31. [累计增长已经确定，怎样再恢复密度和单项系数的渐近](31_monotone_density_and_generating_function_tauberian_limits.md)
+
+32. [Mittag–Leffler 松弛为什么是正指数函数的混合](32_mittag_leffler_positive_mixtures_and_tail_asymptotics.md)
+33. [分数 Volterra 方程的正预解核与强迫响应](33_fractional_volterra_positive_forcing_resolvents.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -38,3 +57,23 @@
 第十章把对数坐标用于 Mellin 反演与尺度卷积；第十一章从二维 Fourier 的角平均推导径向 Hankel 反演、圆盘及高斯公式。
 
 第十八章用圆周正核、奇核与正负频证明 Cauchy 主值的两侧跳跃，第十九章用对数因子与整数绕数完整分类标量圆周解析拼接。
+
+第二十章计算三角矩阵跳跃的频率约束及其有限耦合矩阵；第二十一章构造显式内外因子并求临界参数附近的逆范数和小扰动界。
+
+第二十二章量出 Landweber 迭代的谱偏差与噪声放大，第二十三章用差距停步和谱插值，在未知光滑阶时取得相应源条件速率。
+
+第二十四章从采样正性和紧的谱坐标图证明 Mercer 一致展开、对角迹与正核 Fredholm 级数；第二十五章通过分片秩压缩推广至连续迹类核，并以首余子式的核恒等式恢复积分方程的预解核。
+
+第二十六章通过对数坐标上的酉卷积化和留数积分给 Carleman 的显式 Mellin 乘子、范数、连续谱与不稳定逆。
+
+第二十七章将正核压缩到有限对数窗，从循环积分求单位长度迹矩，经连续测试逼近恢复固定阈值的特征值计数。
+
+第二十八章由 Stieltjes 变换的虚部还原区间及原子质量，证明 Poisson 弱反演的定量测试误差。
+
+第二十九章由交替有限差分与二项阶乘矩证明 Hausdorff 矩存在唯一性，给离散测度和远场变换重建误差。
+
+第三十章用非负Laplace测度缩放与指数坐标紧支撑矩，证明纯幂律Karamata Abel/Tauber双向。
+
+第三十一章用前后区间平均证明单调密度定理，恢复生成函数部分和/单项并构造非负振荡反例。
+
+第三十二章由割线 Stieltjes 表示证明 Mittag–Leffler 正混合、完全单调及导数尾项；第三十三章推出正 Volterra 预解核、强迫响应、精确幅度界及有限输入偏离的长时间渐近。

@@ -109,6 +109,76 @@
       "title": "第十九章　圆周上的两份解析函数怎样拼接，绕一圈又会留下什么"
     },
     {
+      "id": "triangular-matrix-jumps-and-fourier-obstructions",
+      "file": "20_triangular_matrix_jumps_and_fourier_obstructions.md",
+      "title": "第二十章　三角矩阵跳跃与缺失频率的有限方程"
+    },
+    {
+      "id": "elementary-matrix-factorizations-and-jump-stability",
+      "file": "21_elementary_matrix_factorizations_and_jump_stability.md",
+      "title": "第二十一章　显式矩阵因式分解与接近失稳时的代价"
+    },
+    {
+      "id": "landweber-spectral-filters-and-early-stopping",
+      "file": "22_landweber_spectral_filters_and_early_stopping.md",
+      "title": "第二十二章　同一个迭代，为什么前几步在降噪，后几步却可能在追噪声"
+    },
+    {
+      "id": "morozov-discrepancy-and-landweber-source-rates",
+      "file": "23_morozov_discrepancy_and_landweber_source_rates.md",
+      "title": "第二十三章　残差到噪声水平就停，能不能不看真解也选好迭代数"
+    },
+    {
+      "id": "mercer-positive-kernels-and-fredholm-series",
+      "file": "24_mercer_positive_kernels_and_fredholm_series.md",
+      "title": "第二十四章　连续的正核为何能从对角线读出全部迹"
+    },
+    {
+      "id": "fredholm-first-minor-and-resolvent-kernel",
+      "file": "25_fredholm_first_minor_and_resolvent_kernel.md",
+      "title": "第二十五章　把 Cramer 公式推广到积分方程，预解核怎样由首余子式写出"
+    },
+    {
+      "id": "carleman-integral-operator-and-mellin-diagonalization",
+      "file": "26_carleman_integral_operator_and_mellin_diagonalization.md",
+      "title": "第二十六章　半轴上的齐次积分核，怎样被 Mellin 变换完全对角化"
+    },
+    {
+      "id": "truncated-carleman-trace-moments-and-eigenvalue-counts",
+      "file": "27_truncated_carleman_trace_moments_and_eigenvalue_counts.md",
+      "title": "第二十七章　把无界半轴切成有限尺度窗，离散特征值怎样重建连续谱"
+    },
+    {
+      "id": "stieltjes-transform-poisson-inversion-and-atoms",
+      "file": "28_stieltjes_transform_poisson_inversion_and_atoms.md",
+      "title": "第二十八章　Stieltjes 变换的虚部，怎样还原真实轴上的质量"
+    },
+    {
+      "id": "hausdorff-moments-and-binomial-measure-reconstruction",
+      "file": "29_hausdorff_moments_and_binomial_measure_reconstruction.md",
+      "title": "第二十九章　一列数何时真的是非负测度的矩：有限差分与二项恢复"
+    },
+    {
+      "id": "power-law-laplace-karamata-tauberian-equivalence",
+      "file": "30_power_law_laplace_karamata_tauberian_equivalence.md",
+      "title": "第三十章　从 Laplace 变换的小参数幂律，能否反推出质量的长程增长"
+    },
+    {
+      "id": "monotone-density-and-generating-function-tauberian-limits",
+      "file": "31_monotone_density_and_generating_function_tauberian_limits.md",
+      "title": "第三十一章　累计增长已经确定，怎样再恢复密度和单项系数的渐近"
+    },
+    {
+      "id": "mittag-leffler-positive-mixtures-and-tail-asymptotics",
+      "file": "32_mittag_leffler_positive_mixtures_and_tail_asymptotics.md",
+      "title": "第三十二章　Mittag–Leffler 松弛为什么是正指数函数的混合"
+    },
+    {
+      "id": "fractional-volterra-positive-forcing-resolvents",
+      "file": "33_fractional_volterra_positive_forcing_resolvents.md",
+      "title": "第三十三章　分数 Volterra 方程的正预解核与强迫响应"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

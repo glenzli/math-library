@@ -1106,3 +1106,731 @@ $$
 未缩放时由第 4 题知 $24,25,35$ 的标签依次是 $2,3,2$。再分别乘两端的因子，得到 $2\cdot1\cdot1=2$、$3\cdot1\cdot4=12$、$2\cdot3\cdot4=24$，完全一致。验证只用正数与端点乘积，没有把这些标签当作平面弦长。
 
 </div>
+
+
+## 第二十二章
+
+<div data-mb-solution="ch22-sol01" data-mb-for="ch22-ex01">
+
+**解。** 此时 $S=3^2+4^2=25$，故 $p=S/q=5$，四条分母 $ad,bc,ab,cd$ 都等于 $12$。由命题 22.1 的两式，
+$$
+\Psi_{AC}=\frac{25}{12}(w_A+w_C-w_B-w_D),\qquad
+\Psi_{BD}=-\Psi_{AC}.
+$$
+所以在两套三角面都合法的部分，换边分界是 $w_A+w_C=w_B+w_D$。四尺度相同当然在这个墙面上；在使第一式为正的一侧保留 $AC$。
+
+</div>
+
+<div data-mb-solution="ch22-sol02" data-mb-for="ch22-ex02">
+
+**解。** 对边 $AB$，从 $C$ 看时两条向量为 $(-3,-4),(0,-4)$；从 $D$ 看为 $(0,-4),(3,-4)$。两组向量的点积均为 $16$，绝对叉积均为 $12$，故两个角的余切都为 $4/3$，半余切权都是 $2/3$。对边 $CD$ 同理；边 $BC,DA$ 的相应余切是 $3/4$，半权为 $3/8$。两条可能的对角线各自的总权为零。按无向边只求和一次，四条外边上的顶点数据差均为 $1$ 或 $-1$，故
+$$
+\xi^{\mathsf T} L\xi=2(2/3)+2(3/8)=25/12 .
+$$
+这两套剖分的权和能量均相同，原因是长方形为共圆情形。
+
+</div>
+
+<div data-mb-solution="ch22-sol03" data-mb-for="ch22-ex03">
+
+**解。** 记 $s=u_B$。$s<0$ 时新剖分不含 $AC$，所以该元为零，左导数为零。$s\ge0$ 时，
+$$
+(L_u)_{AC}=-\frac{e^s-1}{2\sqrt{2e^s-1}}.
+$$
+在零点处，分子为零且右导数为一，分母等于二，故右导数为 $-1/2$。于是角缺失的一阶偏导 $\partial\kappa_A/\partial u_C$ 沿 $u_B$ 轴在零点不可微。若角缺失映射为 $C^2$，这个一阶偏导至少沿所有坐标方向可微，所以此算例确实否定了跨墙的 $C^2$ 性。
+
+</div>
+
+<div data-mb-solution="ch22-sol04" data-mb-for="ch22-ex04">
+
+**解。** 在每个顶点，曲率由每张邻接面的角叠加而来；矩阵的非对角项也是相邻三角面对应的半余切权之和。两块没有共享三角面，因此可把这两类数据都写成两个局部块贡献加网格其他面的贡献。其中任一块翻边，都不改它自己的角和以及外边和内边的矩阵贡献；这是引理 22.2 的局部结论。若两块在一条边相接，那条边收到的是两份各自已经保持不变的贡献。对角项由零行和确定，所以四种选择的全矩阵和角缺失相同。
+
+</div>
+
+<div data-mb-solution="ch22-sol05" data-mb-for="ch22-ex05">
+
+**解。** 保留旧边 $AC$ 时，两侧从 $B,D$ 所见的角余切均为 $(h^2-1)/(2h)$。故旧边总权为 $(h^2-1)/(2h)<0$，相应矩阵元 $L_{AC}=(1-h^2)/(2h)>0$。改用实际边 $BD$ 后，$A,C$ 不同属于一个面，故 $L_{AC}=0$。这里虽是同一平面区域，但是四点不共圆，内部两种离散分片仿射延拓的关系不同；共圆公式中的两对角零权与外边圆周角相等也不再可用。因此同一区域并不能保证同一个余切矩阵。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-sol01" data-mb-for="ch23-ex01">
+
+**解。** 固定 $u_j$ 相当于只考察增量 $\xi_j=0$。若其余坐标构成的向量非零，补入 $\xi_j=0$ 后就不可能为非零的常数向量，所以余切二次型严格正。限制后的二次型矩阵恰是删去第 $j$ 行、第 $j$ 列的主子矩阵，故它正定可逆；此论证墙上仍成立，因为共同矩阵仍是由连通剖分给出且核为常数。若记曲率正确总值为 $S_\kappa$，未直接指定的目标只能是 $S_\kappa-\sum_{i\ne j}\kappa_{*,i}$。邻近 $n-1$ 个目标可用逆函数定理实现，剩下那项自动由总和得到。
+
+</div>
+
+<div data-mb-solution="ch23-sol02" data-mb-for="ch23-ex02">
+
+**解。** 残差 $r=\kappa(u)-\kappa_*$ 的分量和恒为 $-\Delta$，所以
+$$
+|\Delta|=|\boldsymbol 1\cdot r|\le\sqrt{n}\,\|r\|,
+\qquad \|r\|\ge|\Delta|/\sqrt n.
+$$
+若修正向量 $c$ 使目标总和正确，需 $\sum_i c_i=-\Delta$；同一个不等式给 $\|c\|\ge|\Delta|/\sqrt n$，且当且仅当 $c$ 平行于 $\boldsymbol1$ 时取等。故最小修正是从目标每个分量减去 $\Delta/n$。这只排除了总和不符这一障碍；目标是否充分邻近仍须另外判断。
+
+</div>
+
+<div data-mb-solution="ch23-sol03" data-mb-for="ch23-ex03">
+
+**解。** 在 $H_0$ 上 $L(u)$ 的最小特征值至少为 $m$，所以 $\delta=-L(u)^{-1}r$ 给 $\|\delta\|\le\|r\|/m$。因两个端点都在凸球内，整段可用统一估计，且 $r+L(u)\delta=0$。由微积分基本定理，
+$$
+\kappa(u+\delta)-\kappa_*=
+\int_0^1\big(L(u+t\delta)-L(u)\big)\delta\,dt .
+$$
+矩阵差范数至多 $Kt\|\delta\|$，故积分范数至多 $K\|\delta\|^2/2$。不需要知道线段何处过墙，统一 Lipschitz 界已经覆盖了两侧。
+
+</div>
+
+<div data-mb-solution="ch23-sol04" data-mb-for="ch23-ex04">
+
+**解。** 在正半轴 $\kappa=2u+u^2$，在负半轴 $\kappa=2u-u^2$，所以 $\kappa'(u)=2+2|u|$ 在零点连续，但它的左右导数分别为 $-2,2$，不存在第二导数。算得
+$$
+u_{\rm new}=u-\frac{2u+u|u|}{2+2|u|}
+=\frac{u|u|}{2+2|u|}.
+$$
+零点就是目标的解，因此 $\lvert u_{\rm new}\rvert\le |u|^2/2$。这里 $m=2,K=2$，常数 $K/(2m)$ 恰是 $1/2$，说明没有 $C^2$ 的曲率也可以有这样的二次误差。
+
+</div>
+
+<div data-mb-solution="ch23-sol05" data-mb-for="ch23-ex05">
+
+**解。** 令 $e=v-u$、$\phi(t)=E_*(u+te)$。由于 $\nabla E_*=\kappa-\kappa_*$，
+$$
+\phi'(0)=(\kappa(u)-\kappa_*)\cdot e,\qquad \phi''(t)=e^{\mathsf T}L(u+te)e\ge m\|e\|^2 .
+$$
+将二阶导数按权 $1-t$ 积分，得到 $\phi(1)-\phi(0)-\phi'(0)\ge m\|e\|^2/2$。若 $u=u_*$，线性项为零，故每个附近的 $v$ 都满足 $E_*(v)-E_*(u_*)\ge(m/2)\|v-u_*\|^2$；势差小会定量控制参数误差，而不只是说在解处取到局部最小。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章](24_flip_dirichlet_to_neumann_and_green_rank_one.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** $A^{-1}z=(1/2,-1/3)^{\mathsf T}$，故 $\gamma=1/2+1/3=5/6$，$1+d\gamma=6$。由 (24.2)，内部调整量是 $-2A^{-1}z=(-1,\,2/3)^{\mathsf T}$；最小能量差为 $\tfrac12(d/(1+d\gamma))\cdot 2^2=2$。如果内部沿用新剖分的值不许动，直接付 $\tfrac12 d\cdot 2^2=12$。重新平衡抵消了两者间的差值十，但并未消掉全部额外能量。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 此时 $\gamma=2$、$A^{-1}z=z$，所以差矩阵是
+$$
+\frac13
+\begin{pmatrix}
+1&-1\\
+-1&1
+\end{pmatrix}.
+$$
+非对角项确实为负，但对任一载荷 $f=(a,b)$ 比较的柔顺性二次差是 $(a-b)^2/3\ge0$。取 $f=(1,1)$ 得零，取 $f=(1,0)$ 得 $1/3>0$。半正定说的正是第二个判断里的二次型，不是各列元素逐个大于零。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 三个非共线角点值唯一确定平面上的一个仿射函数 $L(x)$，它沿每个边界边是线性的，与任何剖分给出的规定边界插值相同。对任一个待定变化 $w$，其插值在边界三边上恒为零。于是 $\int \nabla L\cdot\nabla w=0$：$\nabla L$ 为常向量，分面散度公式的内部边项抵消，边界项因 $w=0$ 消失。最小化能量的交叉项为零、剩下的变化能为正，故 $L$ 是每个剖分唯一的调和延拓。它在同一个几何域上的能量不随剖分变化，所以所有边值的最小能量相同，$\Lambda_1=\Lambda_0$；等价地，这时 $p=0$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** $z\ne0$ 且 $A$ 正定，故 $\gamma>0$，于是 $d/(1+d\gamma)\to1/\gamma$。记 $q=p^{\mathsf T}g$，极限调整为 $w=-qA^{-1}z/\gamma$，满足 $z^{\mathsf T}w=-q$，恰好实现指定等式。换句话说，有限罚权是愿意部分抵消交点失配；罚权趋无穷时，达到同一个边值的内部校正就会强制完全消掉失配。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 若 $g$ 为常值，其调和延拓在整个网格仍取该常值，所以 $p^{\mathsf T}g=\ell^{\mathsf T}u=0$，因为 $\ell^{\mathsf T}\mathbf1=0$。由 (24.2)，响应差对这组边值为零。一般情况下，两最小能量之差是 $\tfrac12[d/(1+d\gamma)](p^{\mathsf T}g)^2$；$p\ne0$ 时在单位球上用 Cauchy–Schwarz，最大值为 $d\|p\|_2^2/[2(1+d\gamma)]$，恰在 $g=\pm p/\|p\|_2$ 取得。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章](25_global_delaunay_order_and_mesh_mass_counterexample.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 竖直平面投影为一条直线；若四个提升点在这样的平面内，原来有三点共线，矛盾。非竖直平面可写成 $z=\ell(p)$，$\ell$ 仿射。它在抛物面上的截线满足 $|p|^2-\ell(p)=0$，完成平方即为圆的方程。若至少经过三个非共线点，圆的半径严格正且唯一；第四原点若也在其上，就违反不共圆假设。因此四个提升点不会共面。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 记每一步的失配为 $\ell_i^{\mathsf T}u$、系数 $d_i>0$，将 (24.1) 沿路径望远镜相加得
+$$
+K_\mathcal T-K_\mathcal D=\sum_{i=1}^k d_i\ell_i\ell_i^{\mathsf T}.
+$$
+向量 $u$ 的差二次型为 $\sum_i d_i(\ell_i^{\mathsf T}u)^2$。若 $u$ 在核中，二次型为零，故所有 $\ell_i^{\mathsf T}u=0$；反过来这些等式也直接使矩阵作用为零。每组仿射节点数据在任意两对角线交点都给出同一仿射函数值，故一定在核中；但若路径很短，核可以比仿射数据空间大。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 下界来自逐点 Rayleigh 商的比较，因为 $d(\ell^{\mathsf T}u)^2\ge0$。为证上界，取 $K_0,M$ 的前 $j+1$ 个 $M$ 正交特征向量张成的空间 $V$。因为 $\ell^{\mathsf T}u=0$ 只加一个线性约束，$V\cap\ell^\perp$ 至少有 $j$ 维。在其任一 $j$ 维子空间上，$K_1$ 的 Rayleigh 商与 $K_0$ 相同且至多 $\lambda_{j+1}(K_0,M)$；在所有 $j$ 维子空间中再取极小，便得所求上界。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 每个三角形面积 $h$，集中质量在包含两个三角形的对角线端点取 $2h/3$，其它两点取 $h/3$。两个坐标模式的刚度分子仍都是总面积 $2h$。沿 $AC$，横模式的质量分母为 $4h/3$、纵模式为 $2h^3/3$，故特征值为 $3/2$ 和 $3/h^2$；沿 $BD$，分母分别为 $2h/3$ 和 $4h^3/3$，故特征值为 $3$ 和 $3/(2h^2)$。从非法 $BD$ 翻成合法 $AC$ 后，纵模式的特征值上升到原来的两倍，横模式则减半。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 菱形在 $x\in[-1,1]$ 的竖直截宽为 $2h(1-|x|)$，在 $y\in[-h,h]$ 的水平截宽为 $2(1-|y|/h)$。直接积分得
+$$
+\int x^2\,dA=4h\int_0^1 x^2(1-x)\,dx=h/3,\qquad
+\int y^2\,dA=4\int_0^h y^2(1-y/h)\,dy=h^3/3.
+$$
+坐标函数的有限元插值恰为原坐标函数，这两个积分与对角线无关。反射对称性仍使相应的一维子空间不变。因此用刚度分子 $2h$ 除以各自质量，特征值为 $6$ 和 $6/h^2$，两种对角线给同一个答案。这没有证明所有其它模式也不变，仅说明上题的集中质量反例不是由这两个坐标函数的准确 $L^2$ 范数改变造成的。
+
+</div>
+
+## 第二十六章　在顶点把边权配平，再用它把整张网格抬起来
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 把同一仿射式加到每个面，其梯度增加同一个向量，左右梯度差不变，故保持各 $\omega_{ij}$。若应力全零，由（26.1）每一对邻面共有同一仿射式，不仅梯度相同，沿公共边相等也使常数项相同。用对偶图的连通性把这种相等传到所有三角形，得到全局仿射函数；没有这一步只能在各对偶连通分支分别断言同一仿射式。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 对 $A\to C$，左面 $ACD$ 的高度为 $s(y-x)$，右面 $ABC$ 恒零。左减右的梯度是 $(-s,s)=sJ(1,1)$，所以 $\omega_{AC}=s$。由推论 26.2，恰在 $s\ge0$ 时为凸抬升；此时插值也可直接写成 $\max(0,s(y-x))$。$s<0$ 时，在对角线内部取短横截线会看到斜率下降。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 若 $i$ 是该边的内点端点，它的平衡式只剩 $\omega_{ij}(p_j-p_i)=0$。因端点互异且系数非零，它不成立，故不能由连续仿射分片抬升产生。若两端都是边界点，这个应力在任何内点的方程中都不出现，全部平衡式成立。由定理 26.1 总能取得一份连续抬升；只有应力非负时才同时凸。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** $i+b$ 个顶点的高度可全部自由指定，并在每个三角形上唯一线性插值。需模去的全局仿射函数空间维数为三，因为 $P$ 有正面积。因此应力空间维数为 $i+b-3$。设内边数为 $e$、三角形数为 $f$，边界有 $b$ 条边。圆盘的 Euler 公式给 $(i+b)-(e+b)+f=1$，数三角形的边入射给 $3f=2e+b$。解得 $e=3i+b-3$。故平衡线性系统的秩为 $e-(i+b-3)=2i$，与标量方程数相同，因而它们线性独立。$i=0$ 时正是没有方程的情形。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 从 $ABC$ 跨 $AC$ 向左走进 $ACD$，有 $J(C-A)=(-1,3)$，故该面高度为 $-x+3y$。再跨有向边 $AD$ 向左进 $ADE$，跳量为 $2(-2x+2y)$，所以第三面的高度为 $-5x+7y$。在 $D=(2,2)$ 两面均取四；在 $E=(0,2)$ 则取十四。两条边的应力均正，与所得抬升的凸性一致。
+
+</div>
+
+## 第二十七章　给顶点加权，为什么有的点会从剖分里消失
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 平移坐标后，可取长宽为 $l,h>0$ 的矩形 $[0,l]\times[0,h]$。共同权记作 $b$。四点高度均落在 $\ell(x,y)=(lx+hy-b)/2$ 上（在四角有 $x^2=lx,\ y^2=hy$）。任一对角的两面对此仿射式完全一致，故幂中心都是 $(l/2,h/2)$，两中心差与内边应力均为零。两种剖分都满足非严格空幂条件，各面的第四点也在同一幂水平，故严格不等式不能挑出其中一条。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 四点高度依次为 $-s/2,1/2,1,1/2$。沿 $A\to C$，左面的梯度是 $(1/2,(1+s)/2)$，右面的梯度是 $((1+s)/2,1/2)$，差为 $(s/2)J(1,1)$，所以 $\omega_{AC}=s/2$。沿 $B\to D$，左面是 $ABD$，梯度为 $((1+s)/2,(1+s)/2)$；右面 $BCD$ 的梯度是 $(1/2,1/2)$，故差为 $(s/2,s/2)=(-s/2)J(-1,1)$，得 $\omega_{BD}=-s/2$。由定理 27.1，$AC$ 要求 $s\ge0$，$BD$ 要求 $s\le0$；$s=0$ 两者均可。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 减去共同仿射式后，内点高度是 $s=-1-w/2$。沿中心 $(1,1)$ 到右下角 $(2,0)$ 的方向，左面是贴右边界的三角形，其梯度为 $(-s,0)$；右面贴下边界，梯度为 $(0,s)$。差为 $(-s,-s)=(-s)J(1,-1)$，所以应力为 $-s=1+w/2$。其余三根辐条由绕中心的直角旋转得到，旋转保持左右关系并与 $J$ 交换，系数仍相同。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 共权不会改变等幂中心，所以 $c=(1,1)$。到三个原站点的距离平方均为二，共同幂值为 $2-10=-8$。新站点到 $c$ 的距离平方为八，幂值为 $8-b$。它不应低于 $-8$，故空幂条件恰为 $b\le16$。等于十六时新站点与三点等幂，仍满足非严格条件，但不再是只有三个点达到最小。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 各点高度改为 $h_i-\langle v,p_i\rangle-a$，故每个三角形的仿射式都减同一个全局仿射函数，内边应力不变。每张面的梯度减去 $v$，所以幂中心平移为 $c_T-v$。比较各幂距离可以比较 $h_i-\langle x,p_i\rangle$，改权后的对应量为 $h_i-\langle x+v,p_i\rangle-a$，公共常数不影响排序。因此 $x$ 属于改权后的第 $i$ 个幂单元当且仅当 $x+v\in D_i$，新单元为 $D_i-v$，与中心的移动一致。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 三个内点各选一条边；不能有一条边被往两端各选一次，因为这会给二循环。因此合法森林占三条不同的无向边，恰断开原路径的一条边。反过来，四个断口各把两段连到 $A,C$，沿各段向所在根选边给唯一合法森林。在四种等权选法中，从 $u,v,w$ 到 $A$ 的次数分别为三、二、一，所以 $H_u=(3P_A+P_C)/4$、$H_v=(P_A+P_C)/2$、$H_w=(P_A+3P_C)/4$。中间的两个断口使 $(u,w)$ 的根为 $(A,C)$，另两个令根重复。因此行列式为 $\frac12\det\begin{pmatrix}P_A\\ P_C\end{pmatrix}$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 只把每个内点方程的整行乘 $\lambda_i$，并未改变它的解；边界值也不变。每张森林恰从每个内点选一个后继，所以每份 $w(F)$ 都乘同一个 $\prod_{i\in I}\lambda_i$。总权 $Z$ 同乘这个因子，于是归一概率不变，新行列式为 $(\prod_{i\in I}\lambda_i)\det L$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 三种合法根序列 $(A,C),(A,A),(C,C)$ 的权依次为 $\alpha\gamma,\alpha\delta,\beta\gamma$；第四种选法是 $u,v$ 间的二循环。因此
+$$
+\begin{aligned}
+Z&=\alpha\gamma+\alpha\delta+\beta\gamma,\\
+H_u&=\bigl(\alpha(\gamma+\delta)P_A+\beta\gamma P_C\bigr)/Z,\\
+H_v&=\bigl(\alpha\delta P_A+(\alpha+\beta)\gamma P_C\bigr)/Z .
+\end{aligned}
+$$
+只有第一种森林的两个根不相同，故行列式为 $(\alpha\gamma/Z)\det\begin{pmatrix}P_A\\P_C\end{pmatrix}$。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 在任意森林中，每个源顶点只会沿图中的有向路到达一个根。所述 $s$ 个源只有少于 $s$ 个可用根，必有两个源的根相同；行列式项因重复行而为零，求和后仍是零。反例可取唯一有向边 $u\to C,\ v\to A$，各权一。对 $U=(u,v)$，有 $H_u=P_C,H_v=P_A$，故 $\det H_U=-1$；若只记录根集合 $\{A,C\}$，就分不清这个负号。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 对每张森林，若不含 $e$，其权不依赖 $w_e$；若含 $e$，该边权只出现一次，故 $w_e\,\partial w(F)/\partial w_e=w(F)$。有限求和后再除以 $Z$，得到题中的对数导数公式。在例 28.2 的三张等权森林中，只有 $u\to A,\ v\to u$ 这一张含 $v\to u$，概率为 $1/3$。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** $a$ 恰有 $B,C,b,c$ 四个邻点，另外两行由轮换得到。记 $S=p_a+p_b+p_c$，则 $5p_a-S=B+C$，其余两式右边为 $A+C,A+B$。三式相加给 $S=A+B+C$，所以
+$$
+p_a=(A+2B+2C)/5=(2/5,2/5),\qquad
+p_b=(2A+B+2C)/5=(1/5,2/5),\qquad
+p_c=(2A+2B+C)/5=(2/5,1/5).
+$$
+内三角的两条直角边长为 $1/5$，面积 $1/50$。三个内点在该剖分里度数皆为四，没有第十七章要求可以先删除的三邻点内顶点。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 调和行给 $p_v=(A+B)/2$，故面 $ABv$ 的像被压成一条线段。图的拓扑仍给从 $A,B,v$ 到三个不同根的不交路，然而任何用到 $v\to C$ 的森林权都为零；在正权子图上，三点合计只能到 $A,B$ 两根。根行列式仍非负，但已找不到贡献严格正值的森林。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 目标边界沿直线依次经过 $A,B,C$，再经 $D$ 回到 $A$。这仍是简单边界，$B$ 只是在一条边内部多作了一个标记。正序三角 $ACD$ 的面积为一，新增内点的像为 $(2/3,1/3)$，是这三个点的严格凸组合；三个子三角均正向，各面积为 $1/3$。但 $ABC$ 三个像点共线，其内部的分片仿射映射秩不足二，不可能单射。严格凸所排除的正是这种边界三元组虽顺序正确、面积却为零的情况。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 在每个内点，$\sum_j w_{ij}((Ap_i+b)-(Ap_j+b))=A\sum_jw_{ij}(p_i-p_j)=0$，且边界关系符合新数据。由延拓唯一性，这就是新位置。每个面用两条边向量求行列式，得到新的有向面积是旧值乘同一个 $\det A$。若 $\det A<0$，所有面及整个边界的方向同反；新映射是旧同胚后接一个可逆仿射映射，不会产生重叠。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 允许任意选边（含有环）的所有选法的总权是每行权和的乘积，即一，故无环森林的总权满足 $0<Z\le1$。对每张面，用三条不交路径补出至少一张合格森林。它有 $N$ 条选边，每条权至少 $\varepsilon$，故其权不小于 $\varepsilon^N$；根有向面积的两倍至少 $d$。其他项不负，代入 (28.2)，所得有向面积的两倍至少 $d\varepsilon^N/Z\ge d\varepsilon^N$。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 五个内角合为 $5\pi/3$；正绕时回转 $-5\pi/3\equiv\pi/3\pmod{2\pi}$，反绕时为 $-\pi/3$。每次跨边都是等距，合成也等距，因此单位向量回来时仍长一。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 每展开一面都增加 $\pi/3$。六面使第一面副本的坐标轴转过 $2\pi$，从副本读回原标架需转 $-2\pi$，也就是零回转。七面使副本转过 $7\pi/3$，读回时转 $-7\pi/3\equiv-\pi/3$，给一个与正绕方向相反的角偏差。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 正四面体的每个顶点邻接三张等边三角形，角和为 $\pi$，故单顶点缺失和回转都是 $\pi$。相邻两顶点的对偶胞盘并成一个盘；它们的缺失和为 $2\pi$，所以边界路径回转取模后是零。未取模曲率和仍为 $2\pi$，不可由恒等回转误读成零。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 以 $Q$ 表示计算坐标的变化矩阵。若原来进该面的运输为 $P_1$，出去是 $P_2$，换标架后两步分别为 $Q P_1$ 与 $P_2Q^{-1}$，乘积仍是 $P_2P_1$。若该面是闭路的基面，整体回转矩阵从 $P$ 变成 $QPQ^{-1}$；在 $SO(2)$ 中旋转彼此交换，故实际回转角不变。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 总角是 $12(\pi/3)=4\pi$，角缺失为 $-2\pi$，所以回转确为恒等。但小半径 $r$ 的定距圈在各面分别是一段角宽 $\pi/3$ 的半径 $r$ 的弧，合计长 $4\pi r$；如果邻域平坦无锥点，应为 $2\pi r$。回转把整倍的 $2\pi$ 遗忘了，未取模的锥角却仍保留。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 对一条边，平方项展开为 $w(\|u_f\|^2+\|u_g\|^2-2\langle u_f,P_{f\leftarrow g}u_g\rangle)$。从 $f$ 和 $g$ 的两行各取一个对角权 $w$ 和一个负的运输项，因反向运输是伴随，两行合在内积里给出正好这个交叉项。向量坐标换为 $Q_fu_f$ 时，所有比较项也换成 $Q_f$ 乘原差值，范数不变；等价地，$L$ 经块正交矩阵共轭，谱不变。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 树里任意两面间路径唯一。任何基面向量都能沿唯一树路径运输成一个零能量场，故实核维数为二。加边后，零能量场还要满足这条边的匹配，等价于基向量被新的闭路回转固定。非恒等平面旋转只有零不动向量，因此核的实维数变成零。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 四个角为 $-\pi/4,\pi/4,3\pi/4,5\pi/4$，余弦有 $\sqrt2/2$ 和 $-\sqrt2/2$，都出现两次。因此两特征值是 $2w(1-\sqrt2/2)$ 与 $2w(1+\sqrt2/2)$；各有二个独立复模式，即实重数四。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 展开 $2w(1-\cos(\bar\phi/N))=w\bar\phi^2/N^2+O(w\bar\phi^4/N^4)$。当 $\bar\phi=0$，这个最小特征值就是零，且有二个实零模态；只有当 $\bar\phi>0$ 时此最小值才严格正。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 五面一圈时 $\bar\phi=\pi/3$，故最低频为 $2(1-\cos(\pi/15))>0$，没有零模态。六面一圈时回转是恒等，最低频为零，零模态有二个实方向。差异来自整圈接缝是否转动，不来自任一单独的三角面。
+
+</div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 每个顶点有三个角 $\pi/3$，总角为 $\pi$，故 $K_v=\pi$，由 (32.4) 得平均指标 $1/2$。四个顶点的有号曲率和为 $4\pi$，等于拓扑球面的 $2\pi\chi$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 每顶点总角 $4\pi/3$，故角缺失 $2\pi/3$，平均指标为 $1/3$。这比正四面体相应的 $1/2$ 小；正八面体有六个顶点，所以两种球面的平均指标总和仍都为二。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** $--+--+$ 中有两段，各是长度一的链接边，故 Euler 数二、指标 $-1$。$-+-+-+$ 有三个孤立低点，故 Euler 数三、指标 $-2$。全低时满足条件的下部链接是整圆，不应按一段路径计数；Euler 数零、指标 $+1$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 把 $a$ 的方向取为角零，$b$ 的方向为 $\alpha$。投影角 $\varphi$ 要同时落在 $(\pi/2,3\pi/2)$ 和 $(\alpha+\pi/2,\alpha+3\pi/2)$ 模 $2\pi$。对 $0\le\alpha\le\pi$，交叠弧长为 $\pi-\alpha$，故概率如 (32.3)。$\alpha=0$ 是同一个下降要求，概率 $1/2$；$\alpha=\pi$ 则要求投影点积同时正负，不可能，概率零。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 各个三角面内角和为 $\pi$，所以 $\sum_v K_v=2\pi V-\pi F$。闭曲面上每个三角面贡献三条邻边，每条边算两次，即 $3F=2E$，故 $2\pi V-\pi F=2\pi(V-E+F)$。这是把所有顶点加总后的等式，不能给出每个顶点在随机方向下的局部频率关系；那一步必须计算 (32.3)。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 四个可缩分支的约化零次同调有维数三，其他次数为零。由锥粘接，它贡献三个一次相对类，其他相对次数为零。指标是 $1-4=-3$，绝对值为三。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 环面 $g=1$，故 $\mathcal T\ge8\pi$。它的 $\chi$ 为零；若所给方向 $P=3$，则 (33.3) 的绝对指标和为 $2\cdot3-0=6$，不是每个方向均取下界四。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 半平面的边界直线与凸多边形的交集是空集或一段。若确有下降和上升的顶点，直线穿过多边形内部，截出两个边界交点；两交点将多边形边界分成两段，其中只有一段在下降侧。泛型性保证这些交点不恰是链接顶点。所以低点只有一串，指标为零，排除了负指标的鞍点。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 正八面体是凸多面体，对任一泛型方向只有唯一最高、最低处两个 $+1$。六顶点等价，每个固定顶点给正指标的方向概率为 $2/6=1/3$，也等于上一章的平均指标。按 (33.1) 得 $\mathcal T=4\pi$，六个正角缺失每个为 $2\pi/3$，绝对值之和也是 $4\pi$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 极点各贡献 $+1$，其他顶点或为零，或为鞍点，贡献负的重数。由 (32.2)，鞍点重数之和是 $P(u)-\chi(M)$。亏格二时 $\chi=-2$，若 $P=2$，总重数为四，绝对指标和为 $2+4=6$。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 面系数为 $2(ab+bc+ca)$。每个方向有四条棱，外法向相夹 $\pi/2$，故 $M=\frac12\cdot4(a+b+c)\cdot\frac\pi2=\pi(a+b+c)$。每个顶点的外法锥是一个八分球的方向，八份立体角和为 $4\pi$，因此三次系数 $4\pi/3$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 六条棱等长，故 $M=3s\arccos(-1/3)$。四个顶点在对称群作用下等价，所以各得 $\Omega_v=4\pi/4=\pi$。也可由三个相邻正三角面的顶点角各为 $\pi/3$，用角缺失给 $2\pi-\pi=\pi$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 一个外点的最近点若在线段边内部，外向法截是一段长度 $\varepsilon$ 的线段，形成宽条；若在顶点，其法锥是两邻边外法向夹出的扇形，面积为外转角乘 $\varepsilon^2/2$。这些顶点的法向方向弧不重叠地覆盖圆（至多共享端点），总转角 $2\pi$，故二次项为 $\pi\varepsilon^2$。域内角不是这个向外法截的张角，不能用内角去加。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 两块共面的三角形面积之和仍为原四边形面积，新增对角线的两侧法向相同，所以其棱长贡献乘零。拆成两段的真正旧棱仍有相同外夹角，两段长相加恢复原长。在旧棱里插入的点只有原棱的二维法锥，和 $S^2$ 的交只有弧，没有球面面积，故不增加顶点立体角。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 各顶点的三个相交外法半空间相互正交，法锥球截是三个坐标的指定符号区域，即八分之一球。每块体积是 $(1/8)(4\pi\varepsilon^3/3)=\pi\varepsilon^3/6$。系数中的三分之一来自对径向 $r^2$ 积分，并不是球面方向数被分成三块。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 方向上的宽度是 $a|u_1|+b|u_2|+c|u_3|$，因为每个坐标区间对支撑差贡献相应边长乘投影绝对值。三坐标的平均绝对值都是 $1/2$，得 $\overline w=(a+b+c)/2$，所以 $M=\pi(a+b+c)$，与棱的算法相同。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 异号角度占 $2\beta/(2\pi)=\beta/\pi=1/3$。在这条件下，极轴坐标 $s$ 的分布仍在 $[-1,1]$ 均匀，因为条件只依赖方位角。因此投影长度的条件均值是 $L_e(\pi/2)/2=L_e\pi/4$；乘出现概率得平均贡献 $L_e\pi/12$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 逐向宽度不超过包围球的直径 $2R$，故 $M\le2\pi(2R)=4\pi R$。每个正交投影也包含于半径 $R$ 的圆盘，面积至多 $\pi R^2$；乘四得 $A\le4\pi R^2$。两个界来自不同阶的投影量，而不是由多面体的内部体积上界直接推出。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 三对相对面的面积依次为 $ab,bc,ca$；六个外法向的 $|n_f\cdot u|$ 都为 $1/\sqrt3$。在公式中每对的两项与外面的二分之一抵消，得投影面积 $(ab+bc+ca)/\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 由上章，$M=3s\arccos(-1/3)$。所以 $\overline w=\frac{3s}{2\pi}\arccos(-1/3)$，平均投影周长为 $M/2=\tfrac32s\arccos(-1/3)$。这两式利用了全部方向的平均，不要求先判定特定视角得到三边还是四边的轮廓。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 与三个坐标轴法向对应的反向面总面积分别为 $2bc=24,2ac=16,2ab=12$，总表面积 $A=52$。故 $N_P=\operatorname{diag}(24,16,12)$，而
+
+$$
+M_P=\tfrac1{16}\operatorname{diag}(76,68,64)=\operatorname{diag}(19/4,17/4,4).
+$$
+
+$\operatorname{tr}N_P=52$，$\operatorname{tr}M_P=19/4+17/4+4=13=A/4$，与均匀视线所见平均投影面积一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 每个坐标轴的两个反向面各有面积一，故 $N_P=2I_3$。亮度为 $|u_1|+|u_2|+|u_3|$。取 $u=e_1$ 时为一；取 $(e_1+e_2)/\sqrt2$ 时为 $\sqrt2$；取 $(e_1+e_2+e_3)/\sqrt3$ 时为 $\sqrt3$。所以法向矩阵虽为标量阵，亮度函数明显不是常数。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 四个 $f=g$ 项的相关值为 $1/3$，十二个不同面的有序配对相关值同为
+
+$$
+I_0=\frac2{3\pi}\left(\frac{2\sqrt2}{3}+\frac13\arcsin(1/3)\right).
+$$
+
+由 (36.4)，$\mathbb E B_P^2=A_0^2(1/3+3I_0)$，且 $\mathbb E B_P=A_0$，所以
+
+$$
+\operatorname{Var}(B_P)=A_0^2\left(-\frac23+
+\frac2{3\pi}\big(2\sqrt2+\arcsin(1/3)\big)\right).
+$$
+
+该明式来自每一对面的相关面积权重，不是只比较不同面之间的夹角数量。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 对同一法向，均匀单位向量的任一坐标平方平均为 $1/3$。对垂直法向选 $e_1,e_2$，用 $u_3=z$、方位角 $\phi$，得 $\mathbb E(1-z^2)=2/3$，方位平均为 $\frac1{2\pi}\int_0^{2\pi}|\cos\phi\sin\phi|d\phi=1/\pi$，故相关值 $2/(3\pi)$。对 (36.3) 中括号求导，得 $-(\pi/2-\theta)\sin\theta\le0$，所以在 $[0,\pi/2]$ 递减（内点严格下降）。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 长方体总表面积 $2(1+2+2)=10$，同面积立方体边长为 $\sqrt{5/3}$。两者平均亮度均为 $10/4=5/2$，无法区分。长方体 $N_P=\operatorname{diag}(2,4,4)$，立方体 $N_P=(10/3)I_3$；特征值多重集合分别为 $\{2,4,4\}$ 与 $\{10/3,10/3,10/3\}$，不同。由于 (36.2) 可由亮度张量恢复 $N_P$，即使不知两物体朝向，也可区分这对例子。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 折痕平面分别为 $v_1=0,v_2=0,v_3=0$，故无向法线对应 $[e_1],[e_2],[e_3]$。跨平面梯度跳跃分别为 $4e_1,6e_2,10e_3$，得到合并面积 $4,6,10$。投影体由 $2e_1,3e_2,5e_3$ 生成，是边长 $4,6,10$ 的长方体，体积 $240$；用 (37.3) 也是 $8\cdot2\cdot3\cdot5=240$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 在 $n^\perp$ 中取 $v_0$ 不在 $m^\perp$，则从 $v_0-tn$ 到 $v_0+tn$ 的梯度差为 $2an$，恢复合并面积 $2a$。在 $m^\perp$ 的泛型点，按同样方式得到 $2bm$。若改取 $-m$ 作为方向代表，正负侧的顺序互换，梯度差变成 $-2bm$，长度仍为 $2b$，对应平面仍是 $m^\perp$。因此恢复的无向法线类和合并面积都不变。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 四个生成元中任选三组共有四组，三个坐标轴的行列式一，其余三组由两个坐标轴和 $v_4$ 组成，行列式绝对值也都为一。所以 $V=8\cdot4=32$。原体积为八，沿 $v_4$ 的投影面积由平面生成元公式求得 $4\cdot3/\sqrt3=4\sqrt3$，其中每对投影向量的平面行列式绝对值都是 $1/\sqrt3$。线段挤出新增体积 $2\sqrt3\cdot4\sqrt3=24$，总和为三十二。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 正四面体每面面积 $A_0=\sqrt3 s^2/4$。为了令正八面体每面面积为一半，其棱长应为 $s/\sqrt2$。两者总面积分别为 $4A_0$ 与 $8(A_0/2)=4A_0$，均为 $\sqrt3 s^2$。更强的结论来自选定正文中的外法向：对每一个 $[n_i]$，四面体的一张面面积为 $A_0$，八面体的两张面合计也是 $A_0$。把这些无向权代入 $\mathcal B(v)=\tfrac12\sum_i T_i|n_i\cdot v|$，即得每一个方向完全相同的投影面积。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 相同亮度意味着相同一次齐次函数，按梯度跳跃恢复唯一的共同无向法线类及 $T_i$。中心对称保证每法线类上反向两面的面积各为 $T_i/2$，所以两个多面体的完整有向面积法向数据相同。直接应用 Minkowski 多面体唯一性定理，得到二者只差平移。一旦去掉中心对称，就不能把每一份 $T_i$ 强行均分到两个相反法向，正文的正四面体和正八面体给出了同亮度但甚至面数不同的反例。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 法向循环次序已给出，对应有向边向量为 $(0,2),(-5,0),(0,-2),(5,0)$，相加为零。起点取原点，依次顶点为 $(0,0),(0,2),(-5,2),(-5,0)$，由最后一边闭合。它是边长五和二的矩形，面积十、周长十四。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 令第三边长度为 $L$，平衡的两个分量为 $6-3L/5=0$、$8-4L/5=0$，解均给 $L=10$。有向边为 $(0,6),(-8,0),(8,-6)$，构成直角边六、八的三角形，故面积为二十四。也可视为正文例子的整体二倍缩放，其面积乘四。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 闭半圆内存在单位向量 $u$ 使每个内积 $u\cdot n_i\ge0$，由于法向张成平面，至少一个内积严格正。全为正的长度权会使 $\sum_i\ell_i u\cdot n_i>0$，与平衡等式点乘 $u$ 矛盾。若不要求张成，取 $n_1=(1,0),n_2=(-1,0)$、长度都为一，平衡成立；旋转后两条边互相反向，只能得到一段折返线，没有内部。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 按角由小到大，从指定边的法向出发累加，叉积符号由 $\sin(\theta_j-\theta_i)$ 决定，先为正，再可能出现一次零，最后为负。由严格小于 $\pi$ 的相邻角空隙，第一项正、最后一项负；总和为零。因此在正阶段的部分和严格正，而进入负阶段后非完整部分和仍等于剩余负项之和的相反数，也严格正。总和为零只说明闭折线的净位移关系，若不按角排序，负项可以先出现，部分和可能不正，不能推出所有其他顶点在边的一侧。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 四个支撑数依次为 $(0,2,5,0)$，由 (38.4) 得面积 $(2\cdot0+5\cdot2+2\cdot5+5\cdot0)/2=10$。平移 $(7,-3)$ 后，各支撑数分别增加 $7,-3,-7,3$，变为 $(7,-1,-2,3)$；代入得 $(14-5-4+15)/2=10$。负支撑数完全允许，因为原点可以位于多边形外，而平衡使平移贡献总和为零。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 每对法向互为相反向量而面积相同，故其贡献各自相消，整体平衡；三个坐标方向张成三维。设长方体沿三个轴的边长为 $x,y,z$，目标要求 $yz=a,xz=b,xy=c$。取正根求 $x=\sqrt{bc/a}$、$y=\sqrt{ac/b}$、$z=\sqrt{ab/c}$，满足全部方程，所得体积为 $\sqrt{abc}$。由唯一性定理，不存在同数据且不只差平移的其他凸多面体。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 三对支撑数之和分别为沿三轴宽度 $x,y,z$，原约束等价于 $x+y+z=1$ 且宽度皆非负。最大正体积 $xyz$ 由算术几何平均等号取在 $x=y=z=1/3$，其值为 $1/27$。乘子 $\lambda=n V^*=3/27=1/9$，亦与每面面积 $1/9$ 相符。三维缩放因子为 $\lambda^{-1/2}=3$，最终得到边长一、面面积一的立方体。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 加权和为 $2(e_1+e_2+e_3)-2\sqrt3(e_1+e_2+e_3)/\sqrt3=0$，前三法向已张成三维。取 $P=\{x\le0,y\le0,z\le0,x+y+z\ge-2\}$；顶点为原点与三个负坐标轴上距离二的点。三个坐标面各为直角边二、二的三角形，面积二；斜面连接三个负轴顶点，是棱长 $2\sqrt2$ 的等边三角形，其面积 $\sqrt3(2\sqrt2)^2/4=2\sqrt3$，外法向正是 $u_4$。所以它实现全部数据。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 如果指定平面不与多面体相交，则 $A_i(h)=0$，由 (39.3) 直接得 $\partial V/\partial h_i=0$。如果截面只为低于 $n-1$ 维的凸集，其 $n-1$ 维面积也零，导数仍零。最优点的方程为 $A_i(h^*)=\lambda a_i$，其中 $\lambda=n V^*>0,a_i>0$，所以每个面面积都严格为正；这排除了两类情况。这一结论来自最大体积驻点及目标面积正性，而非事先假定每个指定方向都有一个面。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 同面积给 $\sum_i A_i(P)h_i^Q=\sum_i A_i(Q)h_i^Q=nV(Q)$。代入 (39.6) 后除以正数 $nV(Q)^{1/n}$，得 $V(P)^{(n-1)/n}\le V(Q)^{(n-1)/n}$，即 $V(P)\le V(Q)$；互换二者得反向，所以相等。但许多不同形状也有相等体积，仅此条件不够。进一步须用 $V(P+tQ)^{1/n}$ 的凹性及其零点右导数上界，与 Brunn–Minkowski 下界夹成等号，再调用该不等式的等号分类，得到两多面体位似；等体积才将位似比例固定为一。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 此时 $\sin\alpha_i=1,\cot\alpha_i=0$，所以 $L$ 的第 $i$ 行只在两个循环相邻位置取一。长度依次为 $(b+d,a+c,b+d,a+c)$，代入 (40.2) 得 $A=(a+c)(b+d)$。常向量给特征值 $2$；坐标平移向量 $(1,0,-1,0),(0,1,0,-1)$ 给零；交替向量 $(1,-1,1,-1)$ 给 $-2$。于是三种不同的值为 $2,0,-2$，零的重数二。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 此时 $\sin\alpha=\sqrt3/2,\cot\alpha=-1/\sqrt3$，矩阵每个元素均为 $2/\sqrt3$，即 $L=(2/\sqrt3)\mathbf1\mathbf1^{\mathsf T}$。它在常向量上的特征值是 $2\sqrt3$，在两维零和空间上全为零。面积是 $(h_1+h_2+h_3)^2/\sqrt3$，固定平均值后保持不变。两维零和空间恰由两个平移向量张成，所以在正边长区域中，同平均值的所有三角形只差平移；没有其他变分方向。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** $P+tQ$ 的边长为 $a+tc,b+td$，面积展开为 $ab+t(ad+bc)+t^2cd$，故 $B=(ad+bc)/2$。于是 $B^2-A(P)A(Q)=(ad+bc)^2/4-abcd=(ad-bc)^2/4$。正边长保证等号恰为 $a/c=b/d$，即二者位似加平移。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 单个区间长度 $\alpha_i$，两个正弦插值权函数的积分均为 $(1-\cos\alpha_i)/\sin\alpha_i=\tan(\alpha_i/2)$。所以该区间积分为 $(h_i+h_{i+1})\tan(\alpha_i/2)$。汇总后第 $i$ 个系数为 $\tan(\alpha_{i-1}/2)+\tan(\alpha_i/2)$，即 $(L\mathbf1)_i$，所得等式就是 $h^{\mathsf T}L\mathbf1=\int f_h$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** $\alpha=\pi/3$ 时 $L$ 的常向量特征值是 $2/\sqrt3$，频率三的交替向量特征值是 $-2\sqrt3$。因此 $\ell_i=2R/\sqrt3-2\sqrt3\varepsilon(-1)^i$，全正恰为 $|\varepsilon|<R/3$。两向量正交且各自平方范数六，故 $A=\frac12(6\cdot 2R^2/\sqrt3-6\cdot2\sqrt3\varepsilon^2)=2\sqrt3 R^2-6\sqrt3\varepsilon^2$。与相同 $R$ 的切圆正六边形相比，面积损失 $6\sqrt3\varepsilon^2$。周长没有变化，因为交替向量零和。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** $S=3(\tan(\pi/12)+\tan(\pi/4))=3(3-\sqrt3)$。故最大面积为 $p^2/[12(3-\sqrt3)]$，由切圆多边形取得。正六边形有 $S=6\tan(\pi/6)=2\sqrt3$。非均匀情况的 $S$ 严格较大（由严格 Jensen 不等式，因为两种不同角间隙），分母较大，所以正六边形同周长时的面积严格更大。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** $H+H''=R-8\varepsilon\cos3\theta>0$，由正文的切向参数曲线论证，这是严格凸支撑函数。周长 $2\pi R$，由 Fourier 公式得缺失 $2\pi^2(9-1)\varepsilon^2=16\pi^2\varepsilon^2$，故面积 $\pi R^2-4\pi\varepsilon^2$。与圆盘的支撑差只剩 $\varepsilon\cos3\theta$，最大绝对值为 $|\varepsilon|$，所以由 (41.7) 得精确 Hausdorff 距离 $|\varepsilon|$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 由于一次系数为零，(41.8) 中圆盘中心就是原点，所以支撑差的上确界至多 $\sqrt{3D/(8\pi^2)}$，趋零。又对 $r\ge2$ 有 $r^2/(r^2-1)\le4/3$，因而 $\int H'^2=\pi\sum_{r\ge2}r^2(a_r^2+b_r^2)\le 2D/(3\pi)$，亦趋零。这两个收敛结论分别控制最大支撑误差与切向导数的均方误差。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 正方形边长 $2R$，故 $p=8R,A=4R^2,D=(64-16\pi)R^2$。原内切圆盘半径 $R$，同周长圆盘半径 $r=4R/\pi$。正方形的支撑函数 $R(|\cos\theta|+|\sin\theta|)$ 范围是 $[R,\sqrt2R]$，故正方形至原内切圆盘距离 $(\sqrt2-1)R$；至同周长圆盘距离 $\max(4/\pi-1,\sqrt2-4/\pi)R$。因为 $8/\pi>1+\sqrt2$，后一最大值为 $(4/\pi-1)R$。两个同心圆盘彼此的 Hausdorff 距离也等于两半径差 $(4/\pi-1)R$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 望远镜求和 $\sum_{r=2}^N1/(r^2-1)=(1+1/2-1/N-1/(N+1))/2=3/4-1/(2N)-1/[2(N+1)]$。记它为 $s_N$，则同样的加权 Cauchy–Schwarz 给 $d_H(K,B(0,R))\le\sqrt{s_ND/(2\pi^2)}$。有限 $N$ 时 $s_N<3/4$，所以比 (41.8) 的常数小。这里 $H$ 必须是真实凸支撑函数；对任意有限三角多项式，公式不自动赋予凸集几何意义。
+
+</div>

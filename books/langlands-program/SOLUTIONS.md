@@ -2196,3 +2196,568 @@ $$
 附加项是几何级数，在 $\operatorname{Re}s>3/4$ 局部一致收敛，故在 $s=1$ 附近全纯。只有 $\zeta(s)$ 贡献简单极点和留数一。但在 $n=2^j$，$c_n=1+2^{3j/4}$ 可以任意大。因此即使非负系数级数有同样的简单极点和留数，稀疏位置也可承担很大的单项。这个例子并不是说原尖点形式的系数任意，而是说明只用留数这一条读数，不能推出逐点上界。
 
 </div>
+
+
+## 第三十五章
+
+[返回章末习题](35_cusp_paths_and_period_polynomial_relations.md#习题)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解。** $S$ 的分式是 $-1/X$，分母为 $X$；$R$ 的分式是 $(X-1)/X$，分母也是 $X$；而 $R^2=\begin{pmatrix}0&-1\\1&-1\end{pmatrix}$。因此
+$$
+P|S=X^2,\qquad P|R=X^2(X-1)^2,\qquad P|R^2=(X-1)^2.
+$$
+将 $X^2(X-1)^2$ 再作用 $R$，就是
+$$
+X^4\left(\frac{X-1}{X}\right)^2
+\left(\frac{X-1}{X}-1\right)^2=(X-1)^2,
+$$
+与 $P|R^2$ 一致。分式中有时出现零分母，但这里取齐次代入所得的多项式值，例如 $(P|R)(0)=0$、$(P|R^2)(1)=0$，而非先代入分式。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解。** 对 $\gamma=\begin{pmatrix}1&0\\2&1\end{pmatrix}$，(35.1) 将尾部积分换成
+$$
+\int f(z)\big((1-2X)z-X\big)^m\,dz .
+$$
+在 $X=1/2$ 时这正是 $(-1/2)^m f(z)\,dz$；$m$ 偶，所以该常因子亦可写作 $2^{-m}$。如果把 $\gamma$ 改为 $\gamma T^3$，则对给定高度要比较两点 $\gamma(iy)$ 和 $\gamma(3+iy)$ 的原函数值。换回 $z=x+iy$、$0\le x\le3$ 的线段后，长度为 $3$，每个系数的被积值被 $O((1+y)^m e^{-2\pi y})$ 控制，所以差趋于零。这个估计在多项式展开后逐个系数成立，并不只说明 $X=1/2$ 的特值。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解。** $T^{-n}$ 固定 $\infty$，故 $C_f(T^n)=I_f(\infty,\infty;\,\cdot)=0$。又 $C_f(S)=r_f$。先展开 $C_f(T^{-3}S)=r_f$，所以
+$$
+C_f(T^{-3}ST^2)=r_f|T^2=r_f(X+2).
+$$
+由 $(T^{-3}ST^2)^{-1}\infty=-2$，这是从 $-2$ 到 $\infty$ 的积分，按平移应该正是 $r_f|T^2$，与上式一致。另一个字给
+$$
+C_f(ST^2S)=C_f(S)|T^2S+C_f(T^2S)
+=r_f|T^2S+r_f=X^m r_f(2-1/X)+r_f(X).
+$$
+最后同样按多项式解释。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解。** 可取
+$$
+\gamma_1=\begin{pmatrix}1&0\\2&1\end{pmatrix},\qquad
+\gamma_2=\begin{pmatrix}2&1\\3&2\end{pmatrix}.
+$$
+它们的行列式都是一，分别把 $(0,\infty)$ 送到 $(0,1/2)$ 和 $(1/2,2/3)$。由换元 (35.2)，两段分别对应 $r_f|\gamma_1^{-1}$ 和 $r_f|\gamma_2^{-1}$，不是作用原矩阵。由于
+$$
+\gamma_1^{-1}=\begin{pmatrix}1&0\\-2&1\end{pmatrix},
+\qquad
+\gamma_2^{-1}=\begin{pmatrix}2&-1\\-3&2\end{pmatrix},
+$$
+两段同向相加给
+$$
+I_f(0,2/3;X)
+=(1-2X)^m r_f\!\left(\frac{X}{1-2X}\right)
+ +(2-3X)^m r_f\!\left(\frac{2X-1}{2-3X}\right).
+$$
+两项应各自展开成多项式，所以在 $X=1/2,2/3$ 均无极点。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解。** 写 $P=a+bX+cX^2$。$P|S=aX^2-bX+c$，所以第一式给 $c=-a$。对 $P_0=1-X^2$，有
+$$
+P_0|R=X^2-(X-1)^2,\qquad P_0|R^2=(X-1)^2-1,
+$$
+与 $P_0$ 相加为零。对 $X$，两项是 $X|R=X(X-1)$、$X|R^2=1-X$，故 $X+X|R+X|R^2=X^2-X+1\ne0$。第二式因此恰要求 $b=0$，全部解为 $a(1-X^2)$。这里 $m=2$ 对应 $k=4$，第十八章证明 $S_4=0$，所以实际的尖点周期多项式只有零；例如 $1-X^2$ 就是一个形式解而非尖点形式的周期多项式。
+
+</div>
+
+## 第三十六章
+
+[返回章末习题](36_critical_mellin_values_and_delta_period_ratios.md#习题)
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解。** 记 $p_\ell=[X^\ell]r_f$，$\ell=m+1-s$，于是 $s=m-\ell+1$、$k-s=\ell+1$。第一条 Manin 关系给 $p_\ell=-(-1)^{m-\ell}p_{m-\ell}=-(-1)^\ell p_{m-\ell}$，而 (36.1) 给
+$$
+p_\ell=\binom m\ell(-1)^\ell i^s\Lambda(f,s),\qquad
+p_{m-\ell}=\binom m\ell(-1)^\ell i^{k-s}\Lambda(f,k-s).
+$$
+消去二项式系数可得 $\Lambda(f,s)=-(-1)^\ell i^{k-2s}\Lambda(f,k-s)$。代入 $s=k-1-\ell$ 后，因子化成 $i^{-k}=i^k$。这里只有次数 $0,\ldots,m$ 的系数可取，因而只得到有限个整数参数等式；不能拿有限点使用全纯函数的恒等定理。第十四章的 Mellin 反演证明才给任意复参数的等式。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解。** 按命题 36.1 证明中的比值，多项式为
+$$
+4X^9-25X^7+42X^5-25X^3+4X
+=X(X^2-1)^2(4X^2-1)(X^2-4).
+$$
+为核对，先乘 $(4Z-1)(Z-4)=4Z^2-17Z+4$，再乘 $(Z-1)^2$ 得 $4Z^4-25Z^3+42Z^2-25Z+4$，取 $Z=X^2$ 即是。根为 $0,\pm1,\pm\tfrac12,\pm2$，其中 $\pm1$ 各二重。它们限制的是由几个不同临界值拼出的多项式在变量 $X$ 上的零点。$X$ 并非完备函数的复参数 $s$；事实上该处用到的 $\Lambda(\Delta,2),\Lambda(\Delta,4),\Lambda(\Delta,6)$ 都严格正。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解。** 第一关系对偶次数的单项式给 $p_j=-p_{10-j}$，故可用题给三项表示。$\mathcal R(1-X^{10})=0$，可由 $R,R^2$ 的作用直接相消。对 $j=2,4,6,8$，贡献一次项的只有 $X^j|R^2=(X-1)^{10-j}$，其一次项系数为 $-(10-j)$。所以第二、三基多项式的一次项分别为 $-8+2=-6$、$-6+4=-2$。由 $\mathcal R(P)=0$ 得 $-6b-2c=0$，即 $c=-3b$。再取 (36.1) 的两项，
+$$
+-b=[X^8]r_\Delta=-45i\Lambda(\Delta,3),\qquad
+-c=[X^6]r_\Delta=210i\Lambda(\Delta,5).
+$$
+因此 $210\Lambda(\Delta,5)=135\Lambda(\Delta,3)$，除以正的 $\Lambda(\Delta,3)$ 得 $9/14$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解。** 两个商要补回各自不同的 Gamma 因子：
+$$
+\frac{L(\Delta,4)}{L(\Delta,2)}
+=\frac{25}{48}(2\pi)^2\frac{\Gamma(2)}{\Gamma(4)}
+=\frac{25\pi^2}{72},\qquad
+\frac{L(\Delta,6)}{L(\Delta,2)}
+=\frac5{12}(2\pi)^4\frac{\Gamma(2)}{\Gamma(6)}
+=\frac{\pi^4}{18}.
+$$
+这里 $\Gamma(2)=1$、$\Gamma(4)=6$、$\Gamma(6)=120$。在第十四章已证明的 Dirichlet 级数绝对收敛半平面 $\Re(s)>7$，$\Lambda(\Delta,s)$ 是该级数乘无穷因子；再用 Mellin 表达式把它延拓。上面的实正整数处，以 $L(\Delta,s)=(2\pi)^s\Lambda(\Delta,s)/\Gamma(s)$ 取其延拓值，不需要主张原串在 $s=2$ 能够直接逐项相加。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解。** 设 $Q=1-X^{10}$，则 $Q|S=X^{10}-1$、$Q|R=X^{10}-(X-1)^{10}$、$Q|R^2=(X-1)^{10}-1$，两式相消。按 (36.1)，次数 $10$ 和 $0$ 分别读出 $\Lambda(\Delta,1)$ 和 $\Lambda(\Delta,11)$；例如加 $itQ$（$t$ 实）后二者的形式读数都减 $t$，而其他读数都保持不变。因此两条关系容许保持 $\Lambda(\Delta,3)$ 而改变 $\Lambda(\Delta,1)$。但第十八章已证明 $S_{12}$ 仅由 $\Delta$ 张成；固定非零的 $\Lambda(\Delta,3)$ 就固定该形式的倍数。若 $t\ne0$，所得改动不可能来自另一份权十二尖点形式。这显示两条关系可以推比，却不能当作解析来源的充分条件。
+
+</div>
+
+
+## 第三十七章
+
+[返回第三十七章](37_complex_affine_grassmannian_and_a_length_two_quadric.md)
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 在第一图，$L=\mathcal O(e_1+be_2)\oplus\mathcal O(te_2)$；它含 $te_1=t(e_1+be_2)-bte_2$，并且模 $tL_0$ 的像恰是该线。在第二图，取 $\mathcal O(ae_1+e_2)\oplus\mathcal O(te_1)$。当 $b\ne0$ 时 $a=1/b$，两个首向量相差单位 $b$，而两组都含 $tL_0$；同一条模 $t$ 的线只有一个取原像的格，所以给同一个 $L$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 在重叠处 $l'=l/b$，故 $a=1/b$。把第一图的 $l+tu$ 整体除以 $b$，其一次部分为 $(0,c/b)$；在行 $l'$ 方向减去 $(c/b)l'$ 不改变模 $\ell$ 的类，得到 $(-c/b^2,0)$。于是 $c'=-c/b^2$，恰是切向坐标按 $a=1/b$ 求导得到的过渡。$\operatorname{Hom}(\ell,V/\ell)$ 是 $\mathbf P^1$ 的切丛，次数二；这里直接核对了正二而非负二的符号。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 第一格模掉 $t^2L_0$ 后给 $\langle e_1,te_1\rangle$，只有 $p_{13}$ 非零，故点为 $[1:0:0:0]$。而 $tL_0$ 对应 $\langle te_1,te_2\rangle$，只有 $p_{34}$ 非零，给锥顶 $[0:0:0:1]$。第一格的商在 $e_2$ 方向有 $\mathcal O/t^2$，其中 $t$ 作用非零；第二格的商由两个 $\mathcal O/t$ 组成，$t$ 作用为零。这是 $\mathcal O$-模同构不变量，因此不能被 $GL_2(\mathcal O)$ 互换。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 在 $D=1$，唯一方程 $AC-B^2$ 无一次项，所以锥顶的极大理想模平方有独立类 $A,B,C$，切空间三维。非零方程的主理想在三维正则局部环中高度一，故超曲面的局部维数为二。在不变环中，单项式 $u_0^iv_0^j$ 恰在 $i+j$ 偶数时不变；若两指数均为偶数，用 $u_0^2,v_0^2$ 表示，若均为奇数，再乘一个 $u_0v_0$。三生成元有 $B^2=AC$ 的关系；用它将候选商的基写作 $A^a C^b B^\epsilon$、$\epsilon=0,1$，像为两指数都具有奇偶性 $\epsilon$ 的不同单项式，线性独立。因此没有额外关系。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 乘 $t$ 将初等因子的两个指数各加一，$(2,0)$ 变 $(3,1)$，$(1,1)$ 变 $(2,2)$，余长度从二变四。更直接地，$L_0/tL_0$ 长二，$tL_0/tL$ 与 $L_0/L$ 同构，亦长二，总长四。乘 $t$ 在窗口上把原闭包同构到长度四且位于 $tL_0$ 中的这个子闭包；反向除以 $t$，恢复原格。新锥顶为 $t^2L_0$，并未声称所有长度四格都在此子闭包。
+
+</div>
+
+## 第三十八章
+
+[返回第三十八章](38_minuscule_convolution_and_geometric_satake_for_gl2.md)
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 在第一情形，$L_0/L_2$ 由 $e_1$ 的类生成并满足 $t^2=0$，唯一的一维稳定子模由 $te_1$ 生成。所以 $L_1=L_2+tL_0=t\mathcal Oe_1\oplus\mathcal Oe_2$。若 $L_2=tL_0$，则商为 $V=\mathbb C^2$ 且 $t=0$，每条线都稳定。中间格恰为这些线的原像，因此得到完整的 $\mathbf P(V)$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 例外截面选正次数的 $\mathcal O(1)$ 子线，是重言子线到负次数 $\mathcal O(-1)$ 分量的投影为零的地方，故除子类为 $\xi-h$。由射影丛公式，$h^2=0$、$\int_{\mathcal Y}\xi h=1$；丛的第一、第二 Chern 类都为零，所以 $\xi^2=0$。于是
+$$
+ \int_{\mathcal Y}(\xi-h)^2=-2\int_{\mathcal Y}\xi h=-2.
+$$
+若选负次数子线，会得到 $\xi+h$、自交 $+2$；被压缩的是正次数子线，原因是 $L_2/tL_1=tV/t\ell$ 对应商线。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 开层纤维维数零、余维零；锥顶的纤维为一维、余维二，满足等号 $2\dim\pi^{-1}(o)=\operatorname{codim}(o)$，所以是半小而非要求在非开层严格小于的小映射。普通上同调 Poincaré 多项式由射影丛算成 $1+2z^2+z^4$。复形 $R\pi_*\mathbb Q[2]$ 的总超上同调次数 $r$ 是 $\mathcal Y$ 的通常次数 $r+2$；点层只在 $r=0$ 有一维，所以从通常次数二减去一维。交叉上同调多项式遂为 $1+z^2+z^4$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 标准表示两条权线的权为 $u,v$。对称平方由两条基向量的平方和一个对称混合项生成，特征标是 $u^2+uv+v^2$；交替平方只有一个楔积基，特征标 $uv$。相加得 $u^2+2uv+v^2=(u+v)^2$。几何侧 $IC_{Q_2}$ 的总超上同调由上题是三维，点层是一维，合计四维，和两个标准表示的张量平方相符。维数核对并不代替卷积分解的证明。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 商的链环是 $\mathbb{RP}^3$。它每个次数 $0$ 至 $3$ 有一个胞腔，整数胞腔微分在偶数正次数乘 $2$，奇数次数为零。有理系数下乘二可逆，故只有次数零与三各一维。模二时这些微分全部为零，次数 $0,1,2,3$ 均为一维。于是同一个锥顶在不同系数下的局部上同调已不相同，且例外交叉数 $-2$ 在模二中变为零。不能把依赖有理半小分解及其非退化配对的结论直接搬到模二；若要算模二推前，须另外分析。
+
+</div>
+
+
+## 第三十九章
+
+[返回第三十九章](39_jacobian_periods_and_rank_one_local_systems.md)
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** (39.1) 将 $u+\Omega v$ 识别为 $\sum_i u_i a_i+\sum_i v_i b_i$，所以
+$$
+ \overline\chi(u+\Omega v)=2^{u_1}3^{u_2}(-1)^{v_1}5^{v_2}.
+$$
+代入得 $2^2\cdot3^{-1}\cdot(-1)^{-3}\cdot5=-20/3$。这里的整数是相对于一组周期格基的坐标；没有把全纯积分值本身拿来作为幂指数。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 把 (39.2) 拉回 $(w,c):J\to J\times J$，得 $T_c^*L\simeq L\otimes\underline{L_c}$，其中 $\underline{L_c}$ 是以 $L$ 在 $c$ 的纤维为值的常值线。由于这条线的 monodromy 为一，两份局部系统的字符相同。要将右边进一步与 $L$ 明确同构，必须选 $L_c\simeq\mathbb C$；改选另一份标架会乘非零常数。故可以说同构类不变，不能无选择地指定那一个标量同构。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 倍乘在覆盖 $\mathbb C^g$ 上是 $w\mapsto rw$，故格上的基本群同态为 $\lambda\mapsto r\lambda$。拉回字符为
+$$
+ \overline\chi(r\lambda)=\overline\chi(\lambda)^r .
+$$
+因此 $r=-1$ 得对偶线 $L^\vee$，$r=0$ 得以 $L_0$ 为纤维的常值线（此处 $L_0$ 指 $L$ 在环面零点的纤维），$r=2$ 得 $L^{\otimes2}$。用 (39.2) 拉回对角线，也能直接得到最后一个同构。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 按 (39.3) 的等变系数约定，$\alpha_1=1/2$，其他三个数是 $1$。按 $(a_1,b_1,a_2,b_2)$ 排列上链坐标，$\operatorname{im}\delta^0$ 是第一坐标轴；$\delta^1$ 只取第二个坐标乘 $-1/2$，故其核为第二坐标为零。于是 $H^1(X;E)$ 可取 $a_2,b_2$ 所对应坐标的两个类为基。$J$ 的第一个圆因子有非平凡字符，其两项胞腔复形可缩，故 $H^1(J;L)=0$（其余次数也为零）。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 闭的连通有向曲面有一维顶次上同调，或直接从 (39.3) 中所有字符取 $1$ 得 $\dim H^2(X;\mathbb C)=1$。亏格二的 $J$ 实拓扑是四维环面，四个一次生成元的两两外积给 $\binom42=6$ 个独立的二次类。积分只使一维整数同调同构；二次上同调还取决于哪些一次类的杯积非零，以及胞腔怎样附着，所以不要求这两个维数相同。
+
+</div>
+
+## 第四十章
+
+[返回第四十章](40_picard_hecke_eigen_local_systems_and_symmetric_powers.md)
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 令 $e=\sum_i m_i$，修改映射记为 $h:X^r\times\operatorname{Pic}^d(X)\to\operatorname{Pic}^{d+e}(X)$。由除子相加，
+$$
+ j_{d+e}\bigl(M(\textstyle\sum_i m_ip_i)\bigr)
+  =j_d(M)+\sum_i m_i A_0(p_i).
+$$
+将乘法与整数倍乘拉回，得
+$$
+ h^*\mathcal F_{d+e}\simeq
+ \left(\mathop{\boxtimes}_{i=1}^r E^{\otimes m_i}\right)\boxtimes\mathcal F_d .
+$$
+若 $m_i=0$ 给单位常值线，若 $m_i<0$ 则按 $(E^\vee)^{\otimes |m_i|}$ 理解。这与一次删点时出现 $E^\vee$ 的计算一致。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 由 (40.1)，加点底图上的两条路在 Jacobian 的格中相加。点路的格坐标为 $(2,1)$，线丛路为 $(-1,2)$，和为 $(1,3)$。故 monodromy 是 $2^1(-1)^3=-2$。也可按 (40.2) 先算点路的 $2^2(-1)^1=-4$，再乘线丛路的 $2^{-1}(-1)^2=1/2$，得到同样的 $-2$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 沿 $p\mapsto3p$，$a_3$ 的复合是 $3A_0$，拉回为 $E^{\otimes3}$，按题设平凡。沿 $p\mapsto p+2p_0$，$a_3$ 的复合只有一份 $A_0(p)$，因为 $A_0(p_0)=0$，拉回恰是 $E$，非平凡。若 $E^{(3)}$ 本身平凡，第二个拉回也必平凡，故不可能。只考查所有点同时运动的对角线会遗漏移动单个点的字符。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** $\deg K_X=4$，所以 $\deg(K_X\otimes M^{-1})=-1$，没有非零全纯截面。由 Riemann–Roch 得 $h^0(M)=5+1-3=3$，其非零截面模常数形成 $\mathbb P^2$，即有效除子纤维。因为 $E^{(5)}=u_5^*\mathcal F_5$，限制到某条纤维就是以 $\mathcal F_5|_M$ 为值的常值线。仅知纤维维数为二不能证明另一个系统能下降，比如积投影的纤维可以是曲线与 $\mathbf P^1$ 的积，同为二维却可能有非平凡 monodromy；在本题中下降由加法映射的因子分解具体给出。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 记 $c=\mathcal O_X(p_0-p_1)$，则两份常值因子是 $L_{(d+1)c}$ 与 $L_{dc}$。由 (39.2) 有
+$$
+ L_{(d+1)c}\simeq L_c\otimes L_{dc}.
+$$
+而点的 Abel–Jacobi 映射也平移 $c$，故把新的点拉回系统与旧的比较时，多出的正是 $\underline{L_c}$。所以在 (40.2) 左侧多张量 $L_{(d+1)c}$，在右侧分别多张量 $L_c$ 和 $L_{dc}$；它们由上式乘成同一份。这是归一改变而非字符改变，若选了常值线的平凡化，则还应遵守这一乘法关系。
+
+</div>
+
+## 第四十一章
+
+### 双 Jordan 块的完整旗标
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 在第一个商中，分开取 $\bar e_3\mapsto\bar e_2\mapsto0$ 和 $\bar f_2\mapsto\bar f_1\mapsto0$，两链合为一组基，块长 $(2,2)$。在第二个商中，$\bar e_3\mapsto\bar e_2\mapsto\bar e_1\mapsto0$ 是长链，而 $\bar f_2+2\bar e_2\mapsto\bar f_1+2\bar e_1=0$ 是独立的短链。用固定 $e_j$、把 $f_j$ 送到 $f_j+2e_j$ 的可逆线性变换，和 $N$ 交换并把 $\langle f_1\rangle$ 送到新的直线，所以它诱导第二个商与原点商的同型；逆变换的系数是 $-2$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** 先由 $P_{1,1}=1+q$、$P_{2,1}=1+2q$ 得 $P_{2,2}=1+3q+2q^2$；另外 $P_{3,1}=1+3q$。所以
+$$
+ P_{3,2}=P_{2,2}+qP_{3,1}=1+4q+5q^2,\qquad
+ P_{3,3}=(1+q)P_{3,2}=1+5q+9q^2+5q^3.
+$$
+最后一个纤维的 $H^2$ 为五维，最高维分量有五个，复维数都是三。$H^2$ 维数和最高维分量数在这组数字里碰巧相同，两个结论读自不同系数。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 奇数次数为零，Euler 示性数是全部偶数次数维数的和，即 $P_{a,b}(1)$。用式 (41.4) 把相邻项消去，得到
+$$
+   P_{a,b}(1)=\sum_{j=0}^{b}\left(\binom{a+b}{j}-\binom{a+b}{j-1}\right)
+             =\binom{a+b}{b}.
+$$
+$q$ 记录次数的一半，$\left. q^j\right|_{q=-1}=(-1)^j$ 并不是 Euler 和中的 $(-1)^{2j}=1$。例如 $P_{2,1}(-1)=-1$，但真正的 Euler 示性数是 $3$，也等于两条球面各给 $2$ 再扣除共有点的 $1$。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** $a=1$ 时 $N=0$，线任意，纤维就是一条 $\mathbf P^1$。设 $a\ge2$，闭纤维 $\mathcal B_{a-1,1}$ 按归纳由 $a-1$ 条射影直线组成。若第一条线 $\ell$ 不同于 $\langle e_1\rangle$，商 $M/\ell$ 是单块，唯一旗标的第 $i$ 级为 $\ell+\langle e_1,\ldots,e_{i-1}\rangle$。当 $i\ge2$，该空间都等于 $\langle e_1,\ldots,e_{i-1},f_1\rangle$，与 $\ell$ 无关。故整个开部分的闭包含于固定 $F_2,\ldots,F_{a+1}$ 的那一条 $\mathbf P(\ker N)$；反过来，$\ell=\langle e_1\rangle$ 也给合法旗标，故闭包恰为该射影直线。它不是闭纤维中的分量。两部分都已经被这些一维闭不可约子簇覆盖，每一条都是分量，合计 $a$ 条。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 总路径数为 $\binom{a+b}{b}$。若 $b=0$，全都合格。否则，对于首次落到高度 $-1$ 的不合格路径，把直到该步为止的所有上下步交换。反射的前缀原先比上步多一个下步，所以反射后整条路径有 $a+1$ 个上步、$b-1$ 个下步。反过来，这样的任意路径终点高度为 $a-b+2\ge2$，必有第一次到达高度 $+1$；反射该前缀还原原路径。这给出 $\binom{a+b}{b-1}$ 条不合格路径，差值正是 $m(a,b)$。反射论证只给路径集合的基数，并没有给出从一条路径到某个几何不可约分量的映射。
+
+</div>
+
+## 第四十二章
+
+### 迭代格修改的卷积
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 商为 $(\mathcal O/t^2)^2$，乘 $t$ 的 Jordan 类型是 $(2,2)$。把格链反向取商得到 $\mathcal B_{2,2}$，反过来取原像，不遗失中间格。它的复维数为 $2$，全部奇数次数上同调为零，最高维分量数为 $\binom42-\binom41=2$。其 $P(q)=1+3q+2q^2$，因此既在不可约分量数也在有理 Betti 数上不同于一座 $\mathbf P^2$，后者的多项式为 $1+q+q^2$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 当 $w_0\ne0$，在模 $t^2$ 意义下
+$$
+        (w_0+w_1t)^{-1}=w_0^{-1}-w_0^{-2}w_1t.
+$$
+直接相乘，常数项为 $1$，一次项抵消，二次项在商环为零。这是把 $(1,w)$ 乘单位 $w^{-1}$ 后变成 $(w^{-1},1)$ 的换图。取多项式提升 $\widetilde w=w_0+w_1t$，矩阵 $\left(\begin{smallmatrix}1&\widetilde w\\0&1\end{smallmatrix}\right)$ 的第一分量恰是原行作用的提升；所以原核被它送到 $t^2\mathcal O\oplus\mathcal O$，由可逆性知是等号。对 $(3,1)$，末格先除 $t$ 得此循环核，乘回 $t$ 后的标准格是 $t^3\mathcal O\oplus t\mathcal O$。轨道两图各是 $\mathbb A^2$，余维为 $2$，各纤维同型于 $\mathcal B_{3,1}$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 三个类型 $(5,0),(4,1),(3,2)$ 的轨道维数依次为 $5,3,1$，纤维维数依次为 $0,1,2$。最高维分量数是 $1,\ 5-1=4,\ 10-5=5$。于是得到一份 $\operatorname{Sym}^5 V$、四份 $\operatorname{Sym}^3 V\otimes\det$ 和五份 $V\otimes\det^2$。对二维空间，$\dim\operatorname{Sym}^jV=j+1$，故总维数为 $6+4\cdot4+5\cdot2=32=2^5$。行列式扭转是张量上一维表示，不改维数。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 在 $u^6,u^5v,u^4v^2,u^3v^3$ 上总权重数依次是 $1,6,15,20$。最高权 $(6-b,b)$ 的不可约表示从 $u^{6-b}v^b$ 起，每一步增加一个 $v$ 次数；在这四个位置内，该表示出现的每个权均重数一。故逐级相减，得四种类型的重数 $1,5,9,5$。前三种在 $\mathrm{SL}_2$ 上分别成为 $\operatorname{Sym}^6V,\operatorname{Sym}^4V,\operatorname{Sym}^2V$，均非平凡。最后一种有五份 $\det^3$，在 $\mathrm{SL}_2$ 上恰为五份平凡表示。维数复核为 $7+25+27+5=64$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** $\mathcal S_{4,2}$ 维数为 $2$，轨道上所有纤维都为 $\mathcal B_{4,2}$，维数恒为 $2$。真闭代数子簇的光滑部分维数至多为 $1$，因为轨道不可约。若小层是一维，其全空间余维为 $6-1=5$，而两倍纤维维数是 $4<5$；若小层是零维，余维再增到 $6$，同样严格。半小分解只在等号处加项，故小层不会单独贡献；原轨道的稠密开层仍以同一局部系统产生原项。
+
+</div>
+
+## 第四十三章
+
+### 吸引胞腔的一列坐标
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** 要使第二坐标为零，第二个生成元的系数必须为零，故第一轴交是 $t^3\mathcal Oe_1$。投影为 $t^2\mathcal O e_2$，所以 $(i,j)=(3,2)$，余长度为 $5$。减去第一生成元之后，第二坐标对应的规范多项式为 $h=1+2t$。它经 $\lambda(s)$ 作用被换为 $s(1+2t)$，极限为对角格 $(t^3e_1,t^2e_2)$ 所生成的格。初始格的生成矩阵存在单位元且行列式为 $t^5$，故较小的初等指数是零，较大的是五，即类型 $(5,0)$。它与对角极限格的类型 $(3,2)$ 不同。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** 设 $v_t(0)=+\infty$。生成矩阵的全部一阶子式生成的理想是 $(t^i,t^j,h)$，其 $t$ 指数为 $\nu=\min(i,j,v_t(h))$。初等因子形中，这个理想由较小的对角因子生成，故较小指数为 $\nu$；行列式固定为 $t^{i+j}$，所以较大指数为 $i+j-\nu$。对 $(3,2)$ 的三个多项式，分别得到 $(5,0),(3,2),(3,2)$。后两格不同，因为多项式 $t^2$ 与 $0$ 模 $t^3$ 不同，与规范形唯一性矛盾的唯一情形才会是同一个格。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** $i=0,1,2,3$ 时，胞腔维数分别是 $0,1,2,3$，对角格分别由 $(e_1,t^3e_2),(te_1,t^2e_2),(t^2e_1,te_2),(t^3e_1,e_2)$ 生成。每个胞腔给自己的两倍维数那一项一维，闭铺砌保证奇次全部为零，因此只有次数 $0,2,4,6$ 一维。Euler 示性数为 $4$。不能通过把胞腔当作互相独立的拓扑连通分支来得到这些 Betti 数；实际用的是闭开长正合列。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 交换两个坐标向量把原作用共轭为新作用。固定同一个对角格时，先交换到新坐标的指数 $(j,i)$，再用式 (43.2) 生成
+$$
+       \big\langle t^je_2,\ h'(t)e_2+t^ie_1\big\rangle,\qquad \deg h'<j .
+$$
+新作用将 $h'$ 换成 $s h'$，所以吸向原来那一个对角格。原吸引胞腔维数是 $i$，新吸引胞腔维数是 $j$；即使固定点不变，也不必有相同维数。例如 $(i,j)=(2,0)$ 时，原胞腔是一个仿射平面，新胞腔只有该点。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** 对 $r=4$，格属于 $tX_2$ 当且仅当它包含在 $tL_0$ 中：若包含，除以 $t$ 后余长度减二，成为 $X_2$ 的格。规范式 (43.2) 的两生成元都在 $tL_0$ 中，等价于 $i,j\ge1$ 及 $h\equiv0\bmod t$。对 $(1,3)$，$h$ 是常数，只可为零，故交为一点；对 $(2,2)$，$h=h_1t$，得到仿射直线；对 $(0,4)$，第一生成元是 $e_1$，不在 $tL_0$，故交为空。前两个非空交的复维数依次为 $0,1$。
+
+</div>
+
+## 第四十四章
+
+### 格链的字词铺砌与权
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**解 44.1。** 对 AAB，前两步在第一轴指数依次为 $0,1$ 时加上 $c,dt$，故 B 前是 $h=c+dt$。B 乘 $t$ 并模 $t^2$，最后为 $ct$，丢掉 $d$。对 ABA，第一次 A 得 $c$，继而 B 乘 $t$ 并模 $t$，留下零；第二次 A 在指数 $1$ 时加上 $dt$，最后为 $dt$，丢掉 $c$。对 BAA，最初 B 后仍为零，两个 A 依次加 $c,dt$，最后为 $c+dt$，没有丢参数。三种字词各有两维参数，但到末格胞腔的映射不必同型。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**解 44.2。** ABBA 的前缀 A 数为 $(1,1,1,2)$，BAAB 的为 $(0,1,2,2)$；第一项前者较大，第三项前者较小，故不可比。其同时下界须有前缀 A 数逐项不超过 $(0,1,1,2)$，即首字母是 B 且第三位为止只有一个 A 或没有更多。六个候选中只有 BABA、BBAA 满足条件。这个并由每一步 $\alpha_m$ 不超过相应上界的条件切出，故是闭集，即两个主下闭集合各自对应闭集的交。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**解 44.3。** 三个 A 与两个 B 给 $\binom53=10$ 个三维胞腔，故格链常值层普通紧支撑群只在次数 $6$ 非零，维数十。移位 $[5]$ 后，卷积在该吸引胞腔上的超上同调次数是 $6-5=1$。三个类型 $(5,0),(4,1),(3,2)$ 对应 $b=0,1,2$；后两类的非空交分别除以 $t$、$t^2$，得到 $(2,1)$ 的吸引胞腔于 $X_3$、$(1,0)$ 的吸引胞腔于 $X_1$，都在超上同调次数 $1$ 给每份一维。重数分别为 $4,5$，剩下第一类一维。故贡献为 $1+4+5=10$。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**解 44.4。** 闭包是 $t^2X_1$，交非空要求 $i,j\ge2$ 且 $i+j=5$，只有 $(3,2),(2,3)$。在交上除以 $t^2$，分别送到 $X_1$ 的吸引胞腔 $(1,0),(0,1)$。因为 $X_1$ 的交叉上同调复形规范在次数 $-1$ 放常值层，仿射直线平移后只在超上同调次数 $1$ 给一维，点则只在超上同调次数 $-1$ 给一维。这也是定理 44.1 的两端。这个闭包项在卷积中有**五份副本**，但本题对的是一份 $IC$，所以各为一维。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**解 44.5。** 对 AB，A 后参数 $h=c$，B 乘 $t$ 再模 $t$，给末格 $h=0$，故全部这条仿射直线落在同一末格 $tL_0$。对 BA，B 先给 $\langle e_1,te_2\rangle$，A 后末格多项式就是 $h=c$，参数不丢。取 AB 的 $c=0$ 和 BA 的 $c=0$，末格相同，但第一级分别为 $\langle te_1,e_2\rangle$ 与 $\langle e_1,te_2\rangle$，确为不同格链。在 $h=0$ 纤维是一维；任意 $h\ne0$ 时，AB 不可能而 BA 唯一，故纤维维数为零。维数本来就不恒定；式 (44.1) 是从固定字词的两条仿射直线及其闭过滤得到的。
+
+</div>
+
+## 第四十五章　分圆域中的 Frobenius 为什么就是素数的剩余类
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+$6$ 的因子是 $1,2,3,6$，前三个分圆多项式分别为 $X-1,X+1,X^2+X+1$。由分解恒等式，
+$$
+\Phi_6(X)=\frac{X^6-1}{(X-1)(X+1)(X^2+X+1)}
+=\frac{X^3+1}{X+1}=X^2-X+1.
+$$
+取 $\zeta_6=e^{2\pi\mathrm i/6}$、$\zeta_3=e^{2\pi\mathrm i/3}$，有 $\zeta_3=\zeta_6^2$ 且 $\zeta_6=1+\zeta_3$（可直接由复数值核对），故生成的两个域相同。次数核对为 $\varphi(6)=2=\varphi(3)$，与不可约多项式次数一致。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+模八的单位为 $1,3,5,7$，后三者平方均为一，且自身不为一，所以阶为二；$17\bmod8=1$，阶一。因为 $\varphi(8)=4$，对 $p=3,5,7$，分圆多项式各分成两个互异的二次不可约因子，实际素理想数为两个，其各自剩余域分别具有 $3^2=9$、$5^2=25$、$7^2=49$ 个元素。对 $p=17$，则有四个一次因子，四个素理想各自的剩余域为 $\mathbb F_{17}$。这些素数都不整除八，因此不分歧，可以直接使用定理 45.4。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+在模十一中，$3^2=9$、$3^3=27\equiv5$、$3^4=15\equiv4$、$3^5=12\equiv1$。因五为素数且 $3\ne1$，三的阶正好为五。其四个非平凡幂均为五阶元素，因而是 $\overline\Phi_5$ 的四个根：
+$$
+\overline\Phi_5(X)=(X-3)(X-9)(X-5)(X-4)\ \text{于 }\mathbb F_{11}[X].
+$$
+各根互异且乘积两边首一、同次数，故无需再展开即可核对。因 $11\equiv1\bmod5$，定理 45.3 预计四个一次因子，与实际一致。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+模五的二的幂依次为 $1,2,4,3$。所以 $\chi(1)=1,\chi(2)=\mathrm i,\chi(4)=-1,\chi(3)=-\mathrm i$。对所列素数，其模五剩余类为 $2,3,1,4$，故相应的局部因子依次为
+$$
+(1-\mathrm i\,2^{-s})^{-1},\quad
+(1+\mathrm i\,3^{-s})^{-1},\quad
+(1-11^{-s})^{-1},\quad
+(1+19^{-s})^{-1}.
+$$
+从分圆 Galois 角色侧看，同样的列表来自各自算术 Frobenius $\sigma_p$ 的一维特征值。注意第三个和第四个分别取角色值一与负一，不必把所有有限角色值都当作正数。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+未分歧素数的剩余域次数均为 $f_p$，上方素理想数为 $\varphi(N)/f_p$。完全分裂表示有 $\varphi(N)$ 个上方素理想且各自次数一，这等价于 $f_p=1$，也就是单位群中 $p$ 的剩余类为一。只产生一个素理想则当且仅当 $f_p=\varphi(N)$，亦即该剩余类具有整个单位群的阶，生成该群。模八的单位群有四个元素且每个元素平方都为一，故没有阶四的元素。所以虽然存在完全分裂的未分歧素数，但不可能有只产生一个上方素理想的未分歧素数。
+
+</div>
+
+## 第四十六章　Dirichlet 角色在 Fourier 变换下，怎样恢复同一个 L 函数
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+模四的真因子只有一、二，它们的单位群都平凡。角色在单位剩余类一、三上取不同值，所以不经这些群分解，确为本原。$\chi(-1)=\chi(3)=-1$，故 $\epsilon=1$。Gauss 和直接为
+$$
+\tau(\chi)=e^{2\pi\mathrm i/4}-e^{6\pi\mathrm i/4}=2\mathrm i,
+\qquad W(\chi)=2\mathrm i/(\mathrm i\sqrt4)=1.
+$$
+因角色为实，$\bar\chi=\chi$；完备函数为 $(4/\pi)^{(s+1)/2}\Gamma((s+1)/2)L(s,\chi)$，并满足 $\Lambda(s,\chi)=\Lambda(1-s,\chi)$。该计算没有涉及非本原模数的删因子问题。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+在模六的单位群中，一和五分别约化为模三的一和二，而模三非平凡角色在它们上取一和负一，因此给定角色恰经模三约化分解，不本原。计算
+$$
+\tau(\chi)=e^{\pi\mathrm i/3}-e^{5\pi\mathrm i/3}=\mathrm i\sqrt3,
+$$
+$$
+\tau_2(\chi)=e^{2\pi\mathrm i/3}-e^{10\pi\mathrm i/3}
+=\mathrm i\sqrt3.
+$$
+这里 $\chi(2)=0$，却有 $\tau_2(\chi)\ne0$；同时 $|\tau(\chi)|=\sqrt3\ne\sqrt6$。所以本原定理中的两个结论对这一非本原角色均不成立。单位频率换元关系仍有效，但本原性保证的非单位频率消失已经失效。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+令 $a=t/N>0$，$f(x)=e^{-\pi a x^2}$。普通高斯变换为 $\widehat f(\xi)=a^{-1/2}e^{-\pi\xi^2/a}$。对 $\xi$ 求导，一方面
+$$
+\frac{d}{d\xi}\widehat f(\xi)
+=-2\pi\mathrm i\,\widehat{xf}(\xi),
+$$
+另一方面等于 $-2\pi\xi a^{-3/2}e^{-\pi\xi^2/a}$。比较并将两边除以 $-2\pi\mathrm i$，得到
+$$
+\widehat{xf}(\xi)
+=\mathrm i^{-1} a^{-3/2}\xi e^{-\pi\xi^2/a}
+=(-\mathrm i)(N/t)^{3/2}\xi e^{-\pi N\xi^2/t}.
+$$
+指数 $3/2=1/2+\epsilon$，相位 $\mathrm i^{-1}=-\mathrm i$，正合（46.3）的奇情形。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+这里 $\epsilon=1,W=1$ 且 $\bar\chi_3=\chi_3$。从全平面的积分表示（46.7）对 $s$ 求导，在 $s=1/2$ 得
+$$
+\Lambda'(1/2,\chi_3)=\frac14\int_0^\infty
+\theta_{\chi_3}(t)t^{-1/4}\log t\,dt.
+$$
+使用 theta 关系 $\theta_{\chi_3}(t)=t^{-3/2}\theta_{\chi_3}(1/t)$，令 $u=1/t$。$t^{-3/2-1/4}$ 与 $dt=-u^{-2}du$ 合成 $u^{-1/4}$，而 $\log t=-\log u$。调整积分上下端后，右侧恰成为原积分的负值，所以其值为零。指数衰减保证所有微分和换元合法。这个推导不需要 $\Lambda(1/2,\chi_3)$ 非零；它只说明函数在对称中心的一阶导数消失，中心值是否为零是另一问题。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+奇角色的 theta 变换为 $\theta_\chi(t)=W(\chi)t^{-3/2}\theta_{\bar\chi}(1/t)$。在 $\Lambda(s,\chi)$ 的 Mellin 积分中，原指数为 $(s+1)/2-1$，乘 $t^{-3/2}$ 后变为 $(s-4)/2$。令 $u=1/t$，$dt=-u^{-2}du$，合起来指数为 $-(s-4)/2-2=-s/2$，恰等于新参数 $1-s$ 的 $(1-s+1)/2-1$。因此积分匹配 $\Lambda(1-s,\bar\chi)$。
+
+具体地，奇角色的被积 theta 项含一个 $m$ 因子，Gamma 积分把它与 $m^{-(s+1)}$ 合起来才得到 $m^{-s}$，由此 Gamma 参数应为 $(s+1)/2$。若改用 $s/2$，直接将 Mellin 幂换成相应值，则得到的是 $m^{1-s}$ 的级数项，而不是原来的 $m^{-s}$；若只把完备函数的 Gamma 因子替换，函数方程两侧会额外带上两种 Gamma 比值，不能原封不动维持（46.6）的相位公式。
+
+</div>

@@ -1009,31 +1009,31 @@ $$
 
 <div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
 
-此处 \(u=X-Y,\ v=X+Y\)，在对角上 \(v\) 给 \(2x\)。若 \(\operatorname{char}k=2\)，导数为零，所以每一正次群都是二维的 \(A\)，无论 \(a\) 为何。若 \(\operatorname{char}k\ne2\) 且 \(a=0\)，\(2xA=xA\)，且 \(\operatorname{Ann}(2x)=kx\)。故奇次为 \(kx\)、正偶次为 \(A/(x)\cong k\)。若 \(\operatorname{char}k\ne2\) 且 \(a\ne0\)，则 \(x^{-1}=x/a\) 使 \(2x\) 为单位，所有正次群消失。
+此处 $u=X-Y,\ v=X+Y$，在对角上 $v$ 给 $2x$。若 $\operatorname{char}k=2$，导数为零，所以每一正次群都是二维的 $A$，无论 $a$ 为何。若 $\operatorname{char}k\ne2$ 且 $a=0$，$2xA=xA$，且 $\operatorname{Ann}(2x)=kx$。故奇次为 $kx$、正偶次为 $A/(x)\cong k$。若 $\operatorname{char}k\ne2$ 且 $a\ne0$，则 $x^{-1}=x/a$ 使 $2x$ 为单位，所有正次群消失。
 
 </div>
 
 <div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
 
-令 \(g=x^2-1\)，则 \(g^2=0\)，且 \(x^2=1+g\) 可逆（逆为 \(1-g\)），所以 \(x\) 可逆。\(s=4xg\) 的理想等于 \(gA\)，故正偶次为 \(A/gA\cong \mathbb Q[X]/(X^2-1)\)。若某个多项式 \(P\) 的剩余类被 \(g\) 消去，则在 \(\mathbb Q[X]\) 中 \((X^2-1)^2\) 整除 \((X^2-1)P\)，等价于 \(X^2-1\) 整除 \(P\)。故 \(\operatorname{Ann}(s)=gA\)，并且乘 \(g\) 从 \(A/gA\) 到 \(gA\) 是同构。两种正次数均为二维。
+令 $g=x^2-1$，则 $g^2=0$，且 $x^2=1+g$ 可逆（逆为 $1-g$），所以 $x$ 可逆。$s=4xg$ 的理想等于 $gA$，故正偶次为 $A/gA\cong \mathbb Q[X]/(X^2-1)$。若某个多项式 $P$ 的剩余类被 $g$ 消去，则在 $\mathbb Q[X]$ 中 $(X^2-1)^2$ 整除 $(X^2-1)P$，等价于 $X^2-1$ 整除 $P$。故 $\operatorname{Ann}(s)=gA$，并且乘 $g$ 从 $A/gA$ 到 $gA$ 是同构。两种正次数均为二维。
 
 </div>
 
 <div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
 
-特征 \(p\) 下 \(f'(X)=pX^{p-1}=0\)，因此周期上链的每支微分为零，所有次数都等于 \(A\)，维数 \(p\)。若 \(f\) 不可约，\(A\) 是一个域，但它对 \(k\) 是不可分扩张：在代数闭包中 \(X^p-a=(X-\alpha)^p\)。第十四章要求的是 \(k\)-可分性，不是只要求 \(A\) 作为抽象环没有幂零元，因此没有矛盾。
+特征 $p$ 下 $f'(X)=pX^{p-1}=0$，因此周期上链的每支微分为零，所有次数都等于 $A$，维数 $p$。若 $f$ 不可约，$A$ 是一个域，但它对 $k$ 是不可分扩张：在代数闭包中 $X^p-a=(X-\alpha)^p$。第十四章要求的是 $k$-可分性，不是只要求 $A$ 作为抽象环没有幂零元，因此没有矛盾。
 
 </div>
 
 <div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
 
-若 \(D(x)=d\)，则 Leibniz 律逐次给 \(D(x^a)=a x^{a-1}d\)，所以 \(D(P(x))=P'(x)d\)。它能降到商必要地满足 \(f'(x)d=0\)。此条件也是充分的：若 \(P\) 增加 \(fQ\)，则导数增加 \(f'Q+fQ'\)，在 \(A\) 中乘 \(d\) 后为零，因此定义与代表元无关。于是导子由 \(\operatorname{Ann}_A(f'(x))\) 一一给出。交换代数的内导子全为零，又第十四章的一次余循环正是导子，所以与 \(HH^1\) 相符。
+若 $D(x)=d$，则 Leibniz 律逐次给 $D(x^a)=a x^{a-1}d$，所以 $D(P(x))=P'(x)d$。它能降到商必要地满足 $f'(x)d=0$。此条件也是充分的：若 $P$ 增加 $fQ$，则导数增加 $f'Q+fQ'$，在 $A$ 中乘 $d$ 后为零，因此定义与代表元无关。于是导子由 $\operatorname{Ann}_A(f'(x))$ 一一给出。交换代数的内导子全为零，又第十四章的一次余循环正是导子，所以与 $HH^1$ 相符。
 
 </div>
 
 <div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
 
-用右 \(B\)-模 \(A\) 张量 \(P\)，每个 \(A\otimes_B B\cong A\)，微分 \(d_q\) 在奇数阶为 \(0\)，在正偶数阶为乘 \(s=f'(x)\)。因此 \(HH_0=A\)，对 \(r\ge0\) 有 \(HH_{2r+1}=A/sA\)，而对 \(r\ge1\) 有 \(HH_{2r}=\operatorname{Ann}_A(s)\)。与上同调相比，正次数的奇偶角色互换，因为边界来自高一阶，而不是低一阶。张量比较映射及其同伦，也说明这里和标准 bar 链群计算一致。
+用右 $B$-模 $A$ 张量 $P$，每个 $A\otimes_B B\cong A$，微分 $d_q$ 在奇数阶为 $0$，在正偶数阶为乘 $s=f'(x)$。因此 $HH_0=A$，对 $r\ge0$ 有 $HH_{2r+1}=A/sA$，而对 $r\ge1$ 有 $HH_{2r}=\operatorname{Ann}_A(s)$。与上同调相比，正次数的奇偶角色互换，因为边界来自高一阶，而不是低一阶。张量比较映射及其同伦，也说明这里和标准 bar 链群计算一致。
 
 </div>
 
@@ -1041,46 +1041,1499 @@ $$
 
 <div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
 
-由于 \(x^m=\varepsilon b(x)\)，当 \(a+s<m\) 时，两个基单项式的乘法不变；当 \(a+s\ge m\) 时，乘积是 \(\varepsilon x^{a+s-m}b(x)\)。已经带一个 \(\varepsilon\)，所以其中的系数可按 \(x^m=0\) 降到 \(A\)。由此一阶变化是二上链 \(T_b=bT\)。乘一个任意 \(b\in A\) 与左右乘法及 Hochschild 微分相容（因 \(A\) 交换），故它也是余循环。比较映射中只有 \(a=m-1\) 给到 \(T(x^{m-1},x)=1\)，于是 \((T_b\Phi_2)(1)=b\)，其二次类就是 \(b\tau\)。
+由于 $x^m=\varepsilon b(x)$，当 $a+s<m$ 时，两个基单项式的乘法不变；当 $a+s\ge m$ 时，乘积是 $\varepsilon x^{a+s-m}b(x)$。已经带一个 $\varepsilon$，所以其中的系数可按 $x^m=0$ 降到 $A$。由此一阶变化是二上链 $T_b=bT$。乘一个任意 $b\in A$ 与左右乘法及 Hochschild 微分相容（因 $A$ 交换），故它也是余循环。比较映射中只有 $a=m-1$ 给到 $T(x^{m-1},x)=1$，于是 $(T_b\Phi_2)(1)=b$，其二次类就是 $b\tau$。
 
 </div>
 
 <div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
 
-在 \(\Phi_2(1)\) 的第 \(a\) 项，杯积的输出是 \(D(x^a)E(x)x^{m-1-a}=a x^{m-2}de\)。求和得
-\[
+在 $\Phi_2(1)$ 的第 $a$ 项，杯积的输出是 $D(x^a)E(x)x^{m-1-a}=a x^{m-2}de$。求和得
+$$
  [D]\smile[E]=\binom m2 x^{m-2}de\,\tau.
-\]
-此式也含 \(D=E\)。特征二时即使从分次交换得到 \([D]^2=-[D]^2\)，两边本来就相同，不能约去二；上述直接计算显示平方是否为零由 \(\binom m2\) 以及 \(d^2\) 等共同决定。
+$$
+此式也含 $D=E$。特征二时即使从分次交换得到 $[D]^2=-[D]^2$，两边本来就相同，不能约去二；上述直接计算显示平方是否为零由 $\binom m2$ 以及 $d^2$ 等共同决定。
 
 </div>
 
 <div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
 
-特征二时三个 \(m\) 都在 \(k\) 中等于零，所以 \(D(x)=1\) 的类是 \(\eta\)。系数 \(\binom22,\binom42,\binom62\) 在 \(k\) 中分别为 \(1,0,1\)，于是
-\[
+特征二时三个 $m$ 都在 $k$ 中等于零，所以 $D(x)=1$ 的类是 $\eta$。系数 $\binom22,\binom42,\binom62$ 在 $k$ 中分别为 $1,0,1$，于是
+$$
  \eta^2=\tau\ (m=2),\qquad
  \eta^2=0\ (m=4),\qquad
  \eta^2=x^4\tau\ (m=6).
-\]
-第一式中的 \(\tau\) 直接由 \(\eta\) 生成，可消去，得到 \(k[x,\eta]/(x^2)\)。第三式右边的系数 \(x^4\) 不是单位，不能反解 \(\tau\)；例如再模去 \(x\)，仍有非零的二次生成元 \(\tau\) 而 \(\eta^2=0\)，所以次数二不能仅由次数一生成。
+$$
+第一式中的 $\tau$ 直接由 $\eta$ 生成，可消去，得到 $k[x,\eta]/(x^2)$。第三式右边的系数 $x^4$ 不是单位，不能反解 $\tau$；例如再模去 $x$，仍有非零的二次生成元 $\tau$ 而 $\eta^2=0$，所以次数二不能仅由次数一生成。
 
 </div>
 
 <div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
 
-在 \(m\ne0\) 的情形，零次维数 \(m\)，每个正次维数 \(m-1\)，故
-\(H(z)=m+(m-1)z/(1-z)\)。在 \(m=0\) 的情形，每次都是 \(m\) 维，所以 \(H(z)=m/(1-z)\)。后一公式在任意特征整除 \(m\) 时只记录这些维数。例如固定 \(m=6\)，特征二、三均给 \(6/(1-z)\)，但前者 \(\eta^2=x^4\tau\ne0\)，后者 \(\binom62=15=0\) 于 \(k\) 使 \(\eta^2=0\)。
+在 $m\ne0$ 的情形，零次维数 $m$，每个正次维数 $m-1$，故
+$H(z)=m+(m-1)z/(1-z)$。在 $m=0$ 的情形，每次都是 $m$ 维，所以 $H(z)=m/(1-z)$。后一公式在任意特征整除 $m$ 时只记录这些维数。例如固定 $m=6$，特征二、三均给 $6/(1-z)$，但前者 $\eta^2=x^4\tau\ne0$，后者 $\binom62=15=0$ 于 $k$ 使 $\eta^2=0$。
 
 </div>
 
 <div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
 
-任何这样的映射都要送 \(x\) 到 \(y+\varepsilon h(y)\)，其中 \(h\) 可用次数小于 \(m\) 的代表元。计算
-\[
+任何这样的映射都要送 $x$ 到 $y+\varepsilon h(y)$，其中 $h$ 可用次数小于 $m$ 的代表元。计算
+$$
  (y+\varepsilon h)^m-\varepsilon b(y+\varepsilon h)
    =\varepsilon\bigl(c(y)+m y^{m-1}h(y)-b(y)\bigr).
-\]
-由 \(A_c\) 在 \(R\) 上自由，右侧为零当且仅当括号模 \(\varepsilon\) 后在 \(A\) 中为零，也就是 \(b-c=m x^{m-1}h\)。若该条件成立，映射的矩阵模 \(\varepsilon\) 后为单位阵；写成 \(I+\varepsilon M\) 后其逆矩阵是 \(I-\varepsilon M\)，故这是双射的代数同态。反向条件由同一必要等式给出。第 1 题把 \(b,c\) 送到二次类 \(b\tau,c\tau\)，它们相等当且仅当差落在正偶次的系数理想 \((mx^{m-1})\)，正合这个判据。
+$$
+由 $A_c$ 在 $R$ 上自由，右侧为零当且仅当括号模 $\varepsilon$ 后在 $A$ 中为零，也就是 $b-c=m x^{m-1}h$。若该条件成立，映射的矩阵模 $\varepsilon$ 后为单位阵；写成 $I+\varepsilon M$ 后其逆矩阵是 $I-\varepsilon M$，故这是双射的代数同态。反向条件由同一必要等式给出。第 1 题把 $b,c$ 送到二次类 $b\tau,c\tau$，它们相等当且仅当差落在正偶次的系数理想 $(mx^{m-1})$，正合这个判据。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1.** 截面的第一分量恒是恒等，第二分量必须是导子 $d:S\to I$：把乘积展开，$I^2=0$ 正好让乘法条件变成 Leibniz 公式。令 $m=r u+t v$，由左右作用的定义，
+
+$$
+s m-m s=(a-b)r u+(b-a)t v\qquad(s=(a,b)).
+$$
+
+这给任意 $r,t\in k$ 的导子，并在 $(1,0)$ 上取 $r u-t v$。反过来，任一导子满足 $d(1,1)=0$，故由 $d(1,0)$ 唯一确定，并且上式能取遍 $I$。因此全部截面就是 $s\mapsto(s,s m-m s)$。按平方零的共轭公式，$(1,-m)$ 将标准截面变为这个截面；其逆是 $(1,m)$，其中 $1$ 是 $S$ 的单位。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2.** 写 $L(X)=X_{12}E_{11}$，缺陷除去 $\varepsilon$ 后为 $X L(Y)-L(XY)+L(X)Y$。令 $m=\sum_i E_{i1}L(E_{1i})=E_{21}$。把缺陷代入 $h$，第一项平均后仍是 $L(X)$，最后一项是 $mX$；中间由可分元等式变成 $-Xm$。因此若 $X=\begin{pmatrix}a&b\\c&d\end{pmatrix}$，则
+
+$$
+h(X)=\varepsilon\bigl(L(X)-Xm+mX\bigr)
+=\varepsilon\begin{pmatrix}0&0\\a-d&b\end{pmatrix}.
+$$
+
+重新选出的截面是 $\sigma(X)-h(X)=X+\varepsilon(Xm-mX)$，即 $(1-\varepsilon E_{21})X(1+\varepsilon E_{21})$。这个校正未必把线性截面变回预选的常系数截面本身，只保证回到某个代数截面。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3.** 写 $N=U-1$，有 $N^2=abE_{13}$、$N^3=0$，故 $U^{-1}=1-N+N^2$。逐项乘得
+
+$$
+\begin{aligned}
+U E_{11}U^{-1}&=E_{11}-aE_{12}+(ab-c)E_{13},\\
+U E_{22}U^{-1}&=E_{22}+aE_{12}-bE_{23}-abE_{13},\\
+U E_{33}U^{-1}&=E_{33}+bE_{23}+cE_{13}.
+\end{aligned}
+$$
+
+三者仍正交且和为单位，这是共轭保乘法的直接结果。由第二个像的 $(1,2)$ 项得到 $a$，第三个像的 $(2,3)$、$(1,3)$ 项分别给 $b,c$，所以共轭元在本例唯一。每个截面都由这样的共轭得到，因而有限域情形共有 $q^3$ 个。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4.** $J=\varepsilon M_n(k)+\varepsilon^2 M_n(k)$，它幂零且商为半单的 $M_n(k)$，故确为根基；其维数为 $2n^2$。若 $j=\varepsilon X+\varepsilon^2Y$ 与所有常系数矩阵交换，比较两个 $\varepsilon$ 次数的系数，$X,Y$ 都必须与每个矩阵单位交换。先与各 $E_{ii}$ 交换迫使它们为对角矩阵，再与各 $E_{ij}$ 交换迫使对角系数全相同。故稳定子为
+
+$$
+\left\{1+(\lambda\varepsilon+\mu\varepsilon^2)I_n:\ \lambda,\mu\in k\right\}.
+$$
+
+由轨道稳定子公式恰有 $q^{2n^2}/q^2=q^{2(n^2-1)}$ 个截面。每个给定截面的共轭元构成这个稳定子的一个陪集，故共轭元不唯一；特别地，$n=1$ 时截面只有一个，但仍有 $q^2$ 个固定它的共轭元。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5.** 由 Bézout 等式选 $\beta\in k[x]$，使 $\beta F'\equiv1\pmod F$。令 $u=-\beta(x)F(x)$ 于 $D$，则 $u$ 属于平方零理想 $I=(F)/(F^2)$，多项式逐项展开给
+
+$$
+F(x+u)=F(x)+F'(x)u=F(x)\bigl(1-\beta(x)F'(x)\bigr)=0
+\quad\text{于 }D.
+$$
+
+所以把 $S$ 的 $\bar x$ 送到 $x+u$ 给出代数截面。任一截面必须送 $\bar x$ 到 $x+u'$，其中 $u'\in I$ 且 $F'(x)(u'-u)=0$。作用在 $I$ 上的 $F'(x)$ 可逆：其模 $F$ 的逆 $\beta$ 已足够，因为 $I^2=0$。于是 $u'=u$，截面唯一。这里的展开只用平方零与整数系数，不要求基域的特征为零。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1.** 在本例 $M\otimes_C Y=Y$，$Y$ 自动投射。给定的 $\theta$ 为单射，余核为 $k$，也投射。将 $X$ 分成前两个坐标和第三个坐标，前者和 $Y$ 一起给 $V(k^2)\cong (Te_C)^2$，后者给 $U(k)\cong Te_B$。故 $N\cong (Te_C)^2\oplus Te_B$。替换后的 $\theta$ 送第二个标准基向量到零，虽然 $X,Y$ 的维数完全未改，仍因不单射而非投射。这里分块维数不能代替粘合映射的秩。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2.** $V(Q)$ 投射。由命题 24.1 的态射条件，$V(Q)\to U(X)$ 的第二分量为零，第一分量也必须为零，因为源粘合映射是恒等。因此 Ext 长正合列先给
+
+$$
+\operatorname{Ext}^1_T(W(Q),U(X))
+\cong\operatorname{Hom}_T(U(M\otimes_C Q),U(X))
+\cong\operatorname{Hom}_B(M\otimes_C Q,X).
+$$
+
+对 $r\ge2$，用 $V(Q)$ 的高次 Ext 均为零，得
+
+$$
+\operatorname{Ext}^r_T(W(Q),U(X))
+\cong\operatorname{Ext}_T^{r-1}(U(M\otimes_C Q),U(X))
+\cong\operatorname{Ext}_B^{r-1}(M\otimes_C Q,X).
+$$
+
+两条映射来自同一个短正合列和 $U$ 的 Hom 比较，故关于 $X$ 自然。若 $M\otimes_CQ=0$，两处右边一起为零，正与 $W(Q)=V(Q)$ 投射吻合。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3.** $U(X)$ 有用 $U$ 施于 $X$ 的 $B$-投射分解得到的投射分解。对其中每项 $U(P)=(P,0,0)$，送往 $W(Y)=(0,Y,0)$ 的两个分量都必须为零，故整个计算 Ext 的上链复形为零。这也涵盖次数零。若 $B=C=M=k$ 且 $X=Y=k$，交换顺序后练习 24.2 给
+
+$$
+\operatorname{Ext}^1_T(W(k),U(k))
+\cong\operatorname{Hom}_k(k,k)\cong k\ne0.
+$$
+
+两种顺序的差异来自右上角只把第二块送到第一块。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4.** 乘 $\varepsilon$ 在 $B$ 上的像与核都为 $(\varepsilon)$，所以
+
+$$
+\cdots\xrightarrow{\varepsilon}B\xrightarrow{\varepsilon}B\longrightarrow K\longrightarrow0
+$$
+
+是投射分解。应用 $\operatorname{Hom}_B(-,K)$ 后乘 $\varepsilon$ 全变成零，每个次数都有一份 $k$，故 $K$ 的投射维数无穷。通过 $U$ 的 Ext 比较，$\operatorname{pd}_T U(K)=\infty$。另一方面，$V(C)=Te_C$ 投射，非零，维数为零。在 $0\to U(B)\to V(C)\to W(C)\to0$ 中前两项均投射，故 $W(C)$ 的投射维数至多一。其粘合映射为 $B\to0$，不是单射，所以投射维数恰为一。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5.** 张量积按 $C$ 的两个正交坐标幂等元取分量，故 $M\otimes_C Q_1\cong S_2$、$M\otimes_C Q_2\cong S_1$。这两个模均非零，第一项有投射维数一，第二项投射。短正合列与维数移位给 $\operatorname{pd}_T W(Q_1)=2$、$\operatorname{pd}_T W(Q_2)=1$，后者的正性也可由零粘合映射不是单射直接看出。对二次 Ext，练习 24.2 给相应的 $\operatorname{Ext}^1_B(S_2,S_1)$、$\operatorname{Ext}^1_B(S_1,S_1)$。后者为零；前者用 $0\to P_1^2\to P_2\to S_2\to0$ 计算，其零次项 $\operatorname{Hom}_B(P_2,S_1)=0$（第二点幂等元在 $S_1$ 上为零），一次项 $\operatorname{Hom}_B(P_1^2,S_1)\cong k^2$。故所求维数分别为 $2$ 与 $0$。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**练习 25.1 解。** $\det(sA+tB)=(s+3t)^2$，故唯一坏方向为 $[-3:1]$。用 $A$ 识别后，$B-3\mathrm{Id}$ 是非零且平方为零的二阶算子，所以它给一条长度二的 Jordan 链，而不是两条长度一的链。该表示为 $\mathcal R_{3,2}$，不可分解。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**练习 25.2 解。** 组合 $A+B$ 为恒等，而 $\det(sA+tB)=st$ 并非零多项式，所以是正则。按两个坐标轴分开，第一处是 $(1,0)$，即 $\mathcal R_{0,1}$；第二处是 $(0,1)$，即 $\mathcal R_{\infty,1}$。它的两个坏方向分别为 $[0:1]$、$[1:0]$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**练习 25.3 解。** 原 $B=2\mathrm{Id}+N_3$，其中 $N_3^3=0$，故
+$$
+C^{-1}D=\mathrm{Id}-(3\mathrm{Id}+N_3)^{-1}
+=\tfrac23\mathrm{Id}+\tfrac19 N_3-\tfrac1{27}N_3^2.
+$$
+减去标量后是 $N_3$ 乘一个可逆且可交换的因子，平方为 $N_3^2/81\ne0$，立方为零。因此它是一个特征值 $2/3$、长度三的 Jordan 块。这个参数是临时组合读数；原箭标签下仍是参数二。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**练习 25.4 解。** 取同样 $A=\mathrm{Id}_2$，两种 $B$ 分别取 $\lambda\mathrm{Id}_2$ 和 $J_2(\lambda)$。束行列式都为 $(s+\lambda t)^2$，但同构必须给 $B$ 与 $B'$ 的相似，因为 $A$ 都是恒等。而两者减去 $\lambda\mathrm{Id}$ 后的秩分别零和一，不能相似。这也分别是两条长度一的块与一条长度二的块。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**练习 25.5 解。** 每种组合 $(sA+tB)$ 的像都在第一条目标坐标轴内，故行列式恒零。将目标空间分成两个坐标轴，源空间全部与第一条轴配成 $(2,1)$ 的表示，第二条目标轴单独给 $S_2$。若 $(2,1)$ 块再作非平凡直和，因目标只有一维，其中一块的目标必为零。其非零源向量须同时在 $A,B$ 的核内，但两个线性泛函的共同核为零，故不能再分。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**练习 26.1 解。** 第一条箭为恒等，两个顶点的矩阵相同；第二条箭要求它与乘 $z$ 交换。$1$ 的像 $w$ 必满足 $z^2w=0$ 于 $\mathbb C[z]/(z^3)$，故 $w=\alpha z+\beta z^2$。$z$ 的像便是 $\alpha z^2$。因此全部矩阵为 $\begin{pmatrix}0&0\\\alpha&0\\\beta&\alpha\end{pmatrix}$，两个参数任意。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**练习 26.2 解。** 此时 $\mathcal D(f_1,f_2)=(f_1-f_2,\mu f_1-\lambda f_2)$。若都为零，则 $f_1=f_2$ 且 $(\mu-\lambda)f_1=0$，故核零。该映射是二维到二维，故也满射；也可以先由第一式解 $f_2$，再用非零系数 $\mu-\lambda$ 解 $f_1$。因此余核为零，所有扩张分裂。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**练习 26.3 解。** 改变拆法给 $(u,v)$ 加 $(f_1-f_2,\lambda(f_1-f_2))$，故 $v-\lambda u$ 不变。可选 $f_1-f_2=-u$ 先消掉第一箭的小块。第二箭此时为 $\begin{pmatrix}\lambda&v-\lambda u\\0&\lambda\end{pmatrix}$。若差为零则两箭都按分块对角，扩张分裂；若差非零，第二箭减去 $\lambda\mathrm{Id}$ 是非零二阶幂零 Jordan 块，中间同构于 $\mathcal R_{\lambda,2}$。不同非零差的中间表示可同构，但保持两端恒等的扩张类仍由该差区分。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**练习 26.4 解。** 自然商的核为 $(z^h)/(z^{h+k})$，以 $z^h$ 为生成元，同构于 $W=\mathbb C[z]/(z^k)$。令 $e=1$ 为商端生成元的提升，则 $z^he=z^h$ 在这项 $W$ 中等于生成元一，所以类是 $[1]\in W/z^h W$，并不为零，因为 $h,k\ge1$。另一方面，在中间模上 $z$ 的幂零指数为 $h+k$，若分裂则指数只有 $\max(h,k)$，也直接排除分裂。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**练习 26.5 解。** 取 $M=S_1,N=S_2$ 时，$M_1=N_2=\mathbb C$、$M_2=N_1=0$。式（26.2）的两个顶点 Hom 空间都为零，两个箭的空间各一维，所以 $\operatorname{Ext}^1(S_1,S_2)\cong\mathbb C^2$。倒过来 $M=S_2,N=S_1$，每个箭空间都是 $\operatorname{Hom}(0,0)=0$，故 $\operatorname{Ext}^1(S_2,S_1)=0$。扩张中会出现的非对角箭项从商端的源空间去子端的目标空间，恰随原来两条箭从 $1$ 指向 $2$。
+
+</div>
+
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+将 $V$ 写成 $\langle e_1,e_2\rangle\oplus\langle e_3\rangle$，在第一部分识别 $e_1=1,e_2=z$，两条箭就是 $\mathcal P_1$ 的两条箭。第二部分没有源，因而是 $S_2$，整个表示为 $\mathcal P_1\oplus S_2$。合并映射的像只到前两个方向，非满射，不在命题 27.1 的可逆范围内。若仍取核作公式 (27.2)，它看不见被漏掉的 $e_3$ 方向，故不能由商反射恢复整个表示。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+源的基为 $(1,z)$，目标基为 $(1,z,z^2)$。若 $u_1=a_0+a_1z$、$u_2=b_0+b_1z$，合并箭为 $a_0+(a_1+b_0)z+b_1z^2$。在核中必须 $a_0=b_1=0$、$a_1=-b_0$，故核由 $(-z,1)$ 张成。第一条反射箭 $p_2$ 将它送到 $1$，第二条 $-p_1$ 送到 $z$；新目标是旧源，正好以 $1,z$ 为基。于是得到 $\mathcal P_1$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+若此表示不可分解，其维数不是 $S_2$，故合并箭满射，可以用核反射。新维数为 $(2\cdot3-5,3)=(1,3)$，且等价保持不可分解。它也不是 $S_2$，于是它的合并箭还应满射。但合并箭的定义域维数为 $2\cdot1=2<3$，不可能满射，矛盾。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+商去的子空间由四元组 $(-x_1,-x_2,x_0,x_1)$ 构成。它恰是线性泛函 $(a,b,c,d)\mapsto a+d$ 的核：这些四元组均被泛函杀死，且三个参数形成单射，维数与核的三维相等。因而商可识别为 $k$。第一坐标嵌入送 $(u_0,u_1)$ 到 $(u_0,u_1,0,0)$，在商中得到 $u_0$；第二坐标嵌入送到 $(0,0,u_0,u_1)$，在商中得到 $u_1$。所以新箭对是 $(u_0,u_1)\mapsto u_0,u_1$，即 $\mathcal I_1$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+合并满射为 $(u_1,u_2)\mapsto u_1+Tu_2$，核自然写成 $\{(-Tu,u):u\in U\}$。在由第二坐标给出的核与 $U$ 的识别下，$p_2$ 成为 $I$，$-p_1$ 成为 $T$。因此反射后与原来的 $(I,T)$ 同构。它的维数差是零，维数公式也直接给 $(2\dim U-\dim U,\dim U)=(\dim U,\dim U)$，并没有非等维情形中的正数下降量。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+这两个端点简单模的直和使源、目标各是一维，但所有箭都是零；方阵束是 $1\times1$ 零矩阵，行列式恒零。两个多项式核都是 $k[t]$，均有非零常数，所以最小次数都为零。这个表示已经明确拆成两个非零端点简单模，不满足定理中的不可分解假设。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+方程的两行分别是 $x_0+t x_1=0$、$x_1+t x_2=0$。若末坐标为任意多项式 $q(t)$，则解恰是 $q(t)(t^2,-t,1)^\mathsf T$。因此 $(t^2,-t,1)^\mathsf T$ 生成右核；任取非零 $q$，第一坐标的次数恰为 $\deg q+2$，不会与其他坐标抵消。所以所有非零解的次数至少二，不存在次数至多一的非零解。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+用 (28.3) 并置 $b_{-1}=b_{-2}=0$，得到
+$$
+ m_0=1,\quad m_1=3-2=1,\quad
+ m_2=5-2\cdot3+1=0,\quad m_3=8-2\cdot5+3=1.
+$$
+于是 $\mathcal I_0,\mathcal I_1,\mathcal I_3$ 各一份，没有 $\mathcal I_2$。任何 $\mathcal I_r$ 在 $r\ge4$ 时对这四个次数的空间都没有贡献，所以这些值不能排除更长的块。例如加入一个 $\mathcal I_4$ 不改变四个已知读数。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+两表示维数都为 $(3,3)$。在非零方向 $[s:t]$，$\mathcal P_r$ 的箭是乘非零多项式 $s+tz$，因此单射、秩 $r$；$\mathcal I_r$ 的箭是其转置，秩也为 $r$。两份束逐块相加的秩分别是 $1+1=2$ 与 $0+2=2$，故每个方向秩均相同且行列式为零。第一份束的右核最小次数为一（来自 $\mathcal I_1$），第二份为二（来自 $\mathcal I_2$）。常系数换基保持多项式核次数，因此两个表示不同构。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+右核只由 $\mathcal I_0$ 贡献，生成元次数零，所以 $d\ge0$ 时维数为 $d+1$。左核只由 $\mathcal P_1$ 贡献，生成元次数一，故维数为 $\max(0,d)$；正则块不贡献任何一侧的多项式核。矩形两块在任何非零方向的秩各为一与零。正则块的矩阵为 $sI+tJ_2(2)$，行列式 $(s+2t)^2$，一般秩二；当 $[s:t]=[-2:1]$ 时，它是非零标量乘长度二的幂零 Jordan 块，秩一。故一般方向整束秩三，唯有这个射影方向降为二，虽然整束作为四阶方阵的行列式一直为零。
+
+</div>
+
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+同态由次数不超过 $3-1=2$ 的多项式乘法给出，所以基是两端同时乘 $1,z,z^2$ 的三张映射。反向 $\mathcal P_3\to\mathcal P_1$ 要求乘数次数不超过 $1-3=-2$，故只能为零。两端维数为 $(3,4)$ 与 $(1,2)$，欧拉数为 $3\cdot1+4\cdot2-2\cdot3\cdot2=-1$。因此反向扩张空间的一维恰抵掉这个负数。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+在 $\mathcal I_1$ 中两箭分别投第一和第二坐标。把 $\mathcal P_2$ 的两个源像记为 $x_0=(a,b)$、$x_1=(c,d)$，则 (29.1) 只要求 $c=b$，第二端的三个基元依次映到 $a,b,d$。所以像串形如 $(a,b),(b,d)$，任取 $a,b,d$ 都成立，维数三。此方向两维数向量为 $(2,3)$ 与 $(2,1)$，欧拉数是 $4+3-4=3$，因此扩张维数是 $3-3=0$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+源 $\mathcal I_1$ 的两端维数为 $(2,1)$，靶 $\mathcal P_0$ 为 $(0,1)$。在 (29.3) 中变换截面的空间只有第二端同态 $v:k\to k$，维数一；交叉块空间是两份 $\operatorname{Hom}(k^2,k)$，维数四。箭投影为 $A(x,y)=x$、$B(x,y)=y$，靶没有第一端，所以截面改变量是 $(-vA,-vB)$。若二者都为零，$A$ 满射便强迫 $v=0$。因此商空间维数为 $4-1=3$。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+无穷远块的箭为 $(N_2,I)$，其中 $N_2$ 幂零。式 (29.1) 成为 $N_2x_1=x_0$，故末像向量 $x_1$ 任取，得到二维同态空间。反方向由两个矩形族与正则的零同态结论得到 $\operatorname{Hom}(\mathcal R_{\infty,2},\mathcal P_2)=0$。欧拉式以 $(2,2)$ 到 $(2,3)$ 代入给 $4+6-12=-2$，所以反向扩张为二维。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+在两端，$\mathcal P_0$ 的维数为 $(0,1)$，$\mathcal I_0$ 为 $(1,0)$。截面变换空间在两个顶点都为零，两条交叉箭各是 $k\to k$ 的任意标量。故扩张类由 $(a,b)\in k^2$ 唯一决定，零向量给分裂。若只保留中项，其表示为 $(k,k;a,b)$，可独立换两个一维空间的基，对两条箭同时乘同一非零标量；反过来任何同构只能产生这类变换。故非零扩张的中项恰按射影参数 $[a:b]$ 分类，而作为两端已固定的扩张仍以实际向量分类。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$\mathcal P_0,\mathcal P_1^{\oplus2},\mathcal P_2$ 的维数依次是 $(0,1),(2,4),(2,3)$。第一顶点的中项是两份常数，右箭 $(p,q)\mapsto p+zq$ 把两个标量送到线性多项式，显然是同构；第二顶点右箭则从两份线性多项式满射到二次多项式。要让整个序列分裂，须有一份箭图同态 $\mathcal P_2\to\mathcal P_1^{\oplus2}$ 作右逆，不是仅在第一顶点取矩阵的逆。由 (29.2)，这份同态空间为零，故序列不分裂。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+从 $\mathcal P_1$ 到 $\mathcal P_3$ 可乘次数至多二的多项式。将两分量取为分别乘 $1$ 与 $2z+z^2$，再与右箭 $(1,z)$ 复合，所得乘数是 $1+z(2z+z^2)=1+2z^2+z^3$。两分量都满足次数上限，因此给出所需的显式因子分解。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+在 $h=3$ 时，右箭第二分量是 $-z:Q_2\to Q_3$。选 $Q_2\to Q_2$ 的同态为乘 $-1$，再接此分量，就把 $1$ 送到 $z$，所求因子已给出。若只过 $Q_4$，需在 $Q_4$ 中找一个元 $\xi$，模 $z^3$ 为 $z$ 且被 $z^2$ 杀死。但所有此类提升为 $\xi=z+c z^3$，乘 $z^2$ 得 $z^3\ne0$ 于 $Q_4$，不可能。故这个例子确实需要第二分量来实现所述分解。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+此时中项第二分量为零，序列是 $0\to Q_1\xrightarrow{z}Q_2\xrightarrow{\pi_1}Q_1\to0$。一个右逆须把 $1$ 送到模 $z$ 为一的元；但 $Q_1$ 上 $z\cdot1=0$，所以该像必须由 $z$ 杀死。$Q_2$ 中由 $z$ 杀死的元素都是 $z$ 的倍数，模 $z$ 为零，故无右逆。若由 $Q_j$ 来且 $j\ge2$，把在 $Q_1$ 中的 $1$ 的像选其常数代表提升到 $Q_2$；该提升被 $z^j$ 杀掉，因此给 $Q_j\to Q_2$ 的同态，接 $\pi_1$ 即原来的来箭。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+对偶序列为 $0\to\mathcal I_2\to\mathcal I_1^{\oplus2}\to\mathcal I_0\to0$；维数向量依次为 $(3,2),(4,2),(1,0)$，可逐顶点核对。右逆应是一条 $\mathcal I_0\to\mathcal I_1^{\oplus2}$ 的非零同态；由 (29.2) 这空间维数为 $2(0-1+1)_+=0$，所以不存在。对偶将一条到 $\mathcal I_0$ 的非分裂来箭变成出自 $\mathcal P_0$ 的不分裂去箭。原序列的去箭因子分解经其左箭，取对偶后恰变成新序列经其右箭的来箭因子分解。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+由 (31.2)，群代数为 $k[t_1,t_2]/(t_1^3,t_2^3)$。由 (31.3)，层维数多项式为
+$$
+ (1+z+z^2)^2=1+2z+3z^2+2z^3+z^4.
+$$
+故零至四次层依次为 $1,2,3,2,1$，从五次起全零。最高次的唯一非零代表为 $t_1^2t_2^2$，所以根基幂零指数五。维数相加为九，等于群代数维数 $|P|=9$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+设 $t=g-1$。特征二下 $(g-1)^4=g^4-1=0$，同构为 $k[t]/(t^4)$，由维数知 $t^3\ne0$。根基各层零至三次均一维，幂零指数四。因 $g=1+t$，它的逆为 $1+t+t^2+t^3=g^3$，两者相乘为 $1+t^4=1$。又 $(1+t^2)^2=1+t^4=1$，故该元素以自身为逆。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+中心元 $z=r^2$ 阶二，商群中 $\bar r,\bar s$ 均阶二且交换，群阶为四，所以商为 $C_2\times C_2$。对特征二，定理 31.3 给该商群增广理想三次幂零。原群代数的增广理想因此满足 $I_P^3\subseteq(z-1)$。因 $z-1$ 居中心且其平方零，得 $I_P^6=0$。这是严格优于群阶界八的上界；此论证没有计算 $I_P^5$ 是否已为零，不能把六直接当成精确指数。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+群代数的标准基由各群元素组成，因此所有系数为一的 $u$ 非零。其增广是整数 $|P|$ 在 $k$ 中的像，因群非平凡、$p\mid|P|$ 而等于零。对每个 $h\in P$，左乘或右乘 $h$ 都只重排全部群元素，故 $hu=uh=u$，所以 $(h-1)u=u(h-1)=0$。群元素差 $h-1$ 张成增广理想，得 $I_Pu=uI_P=0$。特别地 $u\in I_P$ 给 $u^2=0$；也可以直接按 $u^2=|P|u$ 计算为零。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+写 $a=1+b$，$b\in I_P$。由推论 31.2，$a$ 为单位。设 $|P|=p^d$，定理 31.1 给 $b^{p^d}=0$。因 $1$ 与 $b$ 交换，在特征 $p$ 下反复用二项式公式得
+$$
+ a^{p^d}=(1+b)^{p^d}=1+b^{p^d}=1.
+$$
+故其乘法阶整除 $p^d=|P|$，必为 $p$ 的幂。此结论对任意特征 $p$ 的域成立，并不要求域本身是有限域。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+零次核维数为零，所以相邻核维数的增量为 $3,2,1,0$。这表示共有三条 Jordan 链，其中两条长度至少二、一条长度至少三、无长度至少四。因此恰有一条长度一、一条长度二、一条长度三，模为 $J_1\oplus J_2\oplus J_3$。总维数 $1+2+3=6$，且各块长度不超过群阶五。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+由 (32.1)，同态空间维数为 $\min(4,7)=4$。此时 $q-s=9-4=5$，投射分解交替乘 $t^4,t^5$，正次数 Ext 维数皆为 $\min(4,7,5,2)=2$。也可直接算第一 Ext 的核维数 $\min(7,5)=5$ 减去像维数 $\max(7-4,0)=3$，得二；第二 Ext 的核维数四减去像维数二，亦得二；第三与第一同形。这来自 syzygy 按 $J_4,J_5,J_4$ 的二步重复。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+从右向左（即由靠近 $J_2$ 的箭头起）四个乘法映射依次乘 $t^2,t^3,t^2,t^3$，相邻积 $t^5$ 为零。由 (32.3)，第一组所有正次 Ext 维数为 $\min(2,4,3,1)=1$，第二组为 $\min(2,5,3,0)=0$。直接看用 $\operatorname{Hom}(-,J_5)$ 得到的余链复形也可发现各步正次核恰为上一像：目标为长度五，乘二次的核为三次像，乘三次的核为二次像。零维结果出现在这个具体目标块上，而不是因为源 $J_2$ 投射（它并不投射）。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+在特征三，三与九均被 $p$ 整除，而四不被整除。应用 (32.5) 得
+$$
+ J_2\otimes J_3\simeq J_3\oplus J_3,\quad
+ J_2\otimes J_4\simeq J_3\oplus J_5,\quad
+ J_2\otimes J_9\simeq J_9\oplus J_9.
+$$
+三组总维数分别为六、八、十八，与 $2m$ 一致，且最大块长不超过群阶九。若忽略可整除分支，会把最后一个张量积错误地列出长度十块，不满足 $t^9=0$ 的群阶约束。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+特征二下 $w^2=u^2+v^2+u^2v^2=0$。在基 $1,u,v,uv$ 上，乘 $w$ 分别得到 $u+v+uv,\ uv,\ uv,\ 0$。前两个非零像彼此线性无关，故秩恰二、核维数二。平方零表示所有不可分解链长度最多二，而核维数二表示恰有两条链；总维数四使两条均长二。因此张量积为 $J_2\oplus J_2$，与 $p=2,m=2$ 的整除分支相符。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1** 普通同态由生成元像满足 $t^4v=0$，所以基为 $t^3,t^4,t^5,t^6$（在 $J_7$ 内）。因子分解子空间为 $t^{9-4}J_7=t^5J_7$，其基为 $t^5,t^6$。故稳定基为 $[t^3],[t^4]$，维数二，等于 $\min(4,7,5,2)$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2** 对 $J_2\to J_5$，稳定指数范围为 $3\le i<5$；对 $J_5\to J_2$，范围为 $0\le j<2$，故两个给定态射类非零。复合 $gf$ 的生成元像是在 $J_2$ 内的 $t^3$，它已经为零。$fg$ 的生成元像是在 $J_5$ 内的 $t^3$，普通同态非零；但它属于 $t^{7-5}J_5=t^2J_5$，所以稳定类也为零。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3** 对 $J_3$，稳定端代数为 $k[t]/(t^{\min(3,5)})=k[t]/(t^3)$。对 $J_6$，它为 $k[t]/(t^{\min(6,2)})=k[t]/(t^2)$。后一情形虽然普通端代数是六维，指数二至五的同态都因经投射模分解而在稳定商中消失。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4** $M,N$ 的非投射块都是长度二、三各一个，所以稳定同构；$N'$ 的非投射块却是长度一、四各一个，与二者都不稳定同构。三者维数分别为 $15,5,15$，对五取模都等于零，故总维数模五根本无法区分这些模的稳定类型差异。这里只由定理33.3 所列的非投射块多重集才能正确判断。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5** 生成元送至 $t^{q-s}$ 时像恰为 $(t^{q-s})$，所以商是 $A/(t^{q-s})=J_{q-s}$。因为 $A$ 内射，短正合列 $0\to J_s\to A\to J_{q-s}\to0$ 是一次内射嵌入及其余核。再将 $J_{q-s}$ 嵌入 $A$、像为 $(t^s)$，余核即 $J_s$。反复这两个步骤便形成向上的两步周期；当 $s=q-s$ 时同构类型实际一步就返回。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1** $J_8=J_{q-1}$，定理34.3 给 $J_8\otimes J_4\simeq J_5\oplus A^{\oplus3}$。总维数 $5+3\cdot9=32$，等于 $8\cdot4$；消去自由块后稳定类型为 $J_5=\Omega(J_4)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2** 由 $J_4^*\simeq J_4$，以及定理34.3（$q=5,s=4$），
+
+$$
+J_4\otimes_k J_4^*\simeq J_1\oplus A^{\oplus3}=k\oplus A^{\oplus3}.
+$$
+
+其维数 $1+3\cdot5=16$，与原张量一致。附加项都是投射，故恰满足端平凡定义。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3** $J_2$ 的稳定端同态维数为 $\min(2,5)=2$，故非端平凡。$J_6\oplus A$ 只有长度 $q-1=6$ 的一个非投射块，故端平凡。$J_1\oplus J_1$ 有两个非投射块，稳定端同态维数至少二（实际上四），故非端平凡。$A$ 全为投射，稳定端同态维数零，也非端平凡。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4** 由定理34.3，$J_3\otimes J_1\simeq J_3$、$J_3\otimes J_2\simeq J_2\oplus A$、$J_3\otimes A\simeq A^{\oplus3}$。张量保持有限直和，因此
+
+$$
+J_3\otimes M\simeq J_3\oplus J_2\oplus A^{\oplus4}.
+$$
+
+其维数为 $3+2+16=21=3(1+2+4)$。稳定上留下 $J_3\oplus J_2$，再次乘 $J_3$ 将块长分别切换到一和二，所以回到原稳定类型 $J_1\oplus J_2$；新出现的自由项不影响此结论。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5** 每个非投射块的恒等态射类非零，它们在稳定端同态的不同对角块中线性无关，故 $\dim_k\underline{\operatorname{End}}_A(M)\ge r$。由命题34.4，这等于 $\dim_k\underline{\operatorname{Hom}}_A(k,M\otimes M^*)$。上一章定理33.2 对 $s=1$ 给 $\dim\underline{\operatorname{Hom}}_A(k,J_l)=1$ 当 $l<q$，而 $l=q$ 时为零。因此按 $M\otimes M^*$ 的直和分解，该维数恰是其非投射块总数，故至少为 $r$。这个计数测试对每个长度 $1,\ldots,q-1$ 的块一律贡献一，并未区分块长，所以只能直接读取数量而不是长度。
+
+</div>
+
+## 第三十五章　Cartan 矩阵与 Euler 配对
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+在列模 $M=k^2$ 中，第一坐标直线稳定，其上只由第一个对角元作用，故是 $S_1$；商为 $S_2$。所以 $0\subset k(1,0)^{\mathsf T}\subset M$ 是一条合成列，$v(M)=(1,1)^{\mathsf T}$。事实上 $M\cong P_2$，可把矩阵的第二列看作这个模。
+
+$P_1=S_1$ 无须再分解；$P_2\to S_2$ 的核为 $kE_{12}\cong P_1$，故 $0\to P_1\to P_2\to S_2\to0$ 是一步分解。第一行 Euler 数为 $(1,0)$，第二行为 $(-1,1)$。因而
+
+$$
+C E^{\mathsf T}=
+\begin{pmatrix}1&1\\0&1\end{pmatrix}
+\begin{pmatrix}1&-1\\0&1\end{pmatrix}=I_2.
+$$
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+写两条箭为 $a:1\to2$ 和 $b:2\to3$。三个投射的道路基依次为 $(e_1,a,ba),(e_2,b),(e_3)$，从终点读取 $C$。发送生成元到 $a$ 把 $P_2$ 同构到 $JP_1$，因为像的两个基元是 $a,ba$；发送生成元到 $b$ 把 $P_3$ 同构到 $JP_2$。因此简单模的一步投射关系给出
+
+$$
+C=\begin{pmatrix}1&0&0\\1&1&0\\1&1&1\end{pmatrix},
+\qquad
+E=\begin{pmatrix}1&-1&0\\0&1&-1\\0&0&1\end{pmatrix}.
+$$
+
+对 $S_1$ 的分解只有 $P_1$ 和 $P_2$ 两项，且 $\operatorname{Hom}_A(P_1,S_3)=\operatorname{Hom}_A(P_2,S_3)=0$，所有正次 Ext 因而为零。$P_1$ 中终点为三的道路给的是一个简单因子，而不是一个向 $S_3$ 的非零模映射：向简单模的映射只取决于投射的顶。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+$P_1$ 的基为 $e_1,a,c$，故 $v(P_1)=(1,1,1,0)^{\mathsf T}$。覆盖 $P_1\to S_1$ 的核由 $a,c$ 张成；用 $P_2\oplus P_3$ 送生成元到这两个向量。$P_2$ 的 $b$ 与 $P_3$ 的 $d$ 分别送为 $ba,dc$，均为零，并各自独立张成一份 $P_4$。因而最小分解为
+
+$$
+0\to P_4^{\oplus 2}\to P_2\oplus P_3\to P_1\to S_1\to0.
+$$
+
+两处非平凡的投射项间微分都落在目标的根内，且前面给出的核检查保证正合。Euler 第一行是 $(1,-1,-1,2)$。它与交换菱形的第一行相差一个第四顶点的二次贡献。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+新代数照样用 $P_1$ 三个基元、$P_2$ 两个基元、$P_3$ 一个基元，只是 $P_1$ 的终点三基元从长度二的 $ba$ 换成了新添的单箭 $c:1\to3$。故 $C$ 与习题 35.2 相同。在无关系代数中，$\operatorname{Ext}^1_A(S_1,S_3)$ 与 $\operatorname{Ext}^2_A(S_1,S_3)$ 都为零。新代数里，$JP_1\cong S_2\oplus S_3$；它的投射覆盖 $P_2\oplus P_3$ 的核为 $JP_2\cong S_3=P_3$。最小投射分解的第零、第一、第二项分别为 $P_1,\ P_2\oplus P_3,\ P_3$。取到 $S_3$ 的同态后微分全零，所得一次与二次 Ext 均为一维。二者在交错和里抵消，解释了为什么相同的 Cartan 矩阵没有区分这两种逐次 Ext 数据。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+唯一顶点的幂等元是 $1$，唯一不可分解投射为 $A$，唯一简单模 $S=A/(x)$。因 $\dim_k A=2$，Cartan 矩阵为 $(2)$。若 $S$ 有有限分解，推论 35.2 会强制其整数行列式是 $1$ 或 $-1$，矛盾；即便 $k$ 的特征为二，矩阵尺寸仍是在整数上计数。另一方面，覆盖 $A\to S$ 的核为 $kx$，其中 $x$ 作用为零，所以核又同构于 $S$。反复取投射覆盖始终得到非零的同构核，最小分解不终止。
+
+</div>
+
+## 第三十六章　根平方为零时，回路如何进入 Cartan 行列式
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+沿圈的正方向，从 $j$ 出发在 $0,\ldots,h-1$ 步中恰有一个步数 $d$ 到达顶点 $i$。从起点每一步都只有一条箭可走，故当且仅当 $\ell=d+qh$、$q\ge0$ 时，存在唯一一条满足要求的长度 $\ell$ 的道路。命题 36.1 给出 Ext 维数在这些次数为一，其余为零。生成函数为
+
+$$
+\sum_{q\ge0}z^{d+qh}=\frac{z^d}{1-z^h}.
+$$
+
+唯一的非空互不交回路集合就是整个圈本身，权一，符号 $(-1)^{h-1}$。所以奇数 $h$ 时 $\det C=2$，偶数 $h$ 时 $\det C=0$；当 $h=1$，式子同样给所有非负次数各一维。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+采用终点作行、起点作列，得到 $B=\left(\begin{smallmatrix}0&b\\a&0\end{smallmatrix}\right)$。所以
+
+$$
+F(z)=\frac{1}{1-abz^2}
+\begin{pmatrix}1&bz\\az&1\end{pmatrix},
+\qquad
+\det C=1-ab .
+$$
+
+直接将给出的分子矩阵乘 $I_2-zB$ 得 $(1-abz^2)I_2$，而分母的常数项为一，在 $\mathbb Z[[z]]$ 有逆，故这在整数形式级数矩阵环中是合法的。当 $a=b=1$ 时，$C$ 的两列都等于 $(1,1)^{\mathsf T}$，故秩一。$F(z)$ 的形式逆仍然良定义，但不能将它求值于 $z=-1$，因为此时分母为零且矩阵的对角分子是一。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+从一到二没有长度零的道路。长度 $\ell\ge1$ 时，必先用 $\ell-1$ 次自环，然后用最后一步去二；二是汇点，若早一步去二便无法再走。因此 $\operatorname{Ext}^\ell_A(S_1,S_2)$ 在 $\ell=0$ 为零，在每个 $\ell\ge1$ 都是一维。$B=\left(\begin{smallmatrix}1&0\\1&0\end{smallmatrix}\right)$，故 $C=\left(\begin{smallmatrix}2&0\\1&1\end{smallmatrix}\right)$，$\det C=2$。唯一的非空回路集合为顶点一的自环，也给出贡献一。$S_1$ 可循自环任意久，投射维数无穷；$S_2=P_2$ 已投射，投射维数为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+把顶点一的自环视为一类权二的长度一回路。其余简单回路只有 $1\to2\to1$（权二）与 $2\to3\to2$（权三）：一与三不直接相连，任何含一、三的回路都须重复经过二，不符合互异顶点的条件。两个长度二的回路共用二，自环与第一条共用一；只有自环与第二条可以同时选。故五类互不交集合贡献分别为 $1,2,-2,-3,2\cdot(-3)$，其和为 $-8$。另一方面
+
+$$
+C=\begin{pmatrix}3&1&0\\2&1&3\\0&1&1\end{pmatrix},
+\qquad
+\det C=3(1-3)-2=-8.
+$$
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+每一步有两种自环可选，长度 $\ell$ 的道路有 $2^\ell$ 条，故 $\dim_k\operatorname{Ext}^\ell_A(S,S)=2^\ell$；次数零亦为一维。生成函数为 $1/(1-2z)$，它作为有理函数在 $z=-1$ 的值为 $1/3$，正是唯一 Cartan 条目三的倒数。可是前 $n+1$ 项的普通交错和为
+
+$$
+\sum_{\ell=0}^n (-2)^\ell=\frac{1-(-2)^{n+1}}3 .
+$$
+
+此式绝对值随 $n$ 无界，不能收敛到 $1/3$。有理值可读出逆矩阵，但没有把无限分解变成有限的 Euler 和。
+
+</div>
+
+## 第三十七章　把群作用放进代数，再用平均取一个角
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+四个基元可取 $1,\varepsilon,[s],\varepsilon[s]$，其中 $[s]^2=1,\ \varepsilon^2=0$。乘法规则还给 $[s]\varepsilon=-\varepsilon[s]$。因为特征不是二，$a+b\varepsilon$ 固定当且仅当 $b=0$；所以 $A^G=k$，由命题 37.2，$eBe=ke$。可以直接看到 $\varepsilon$ 的平均为零，故 $e\varepsilon e=0$。
+
+取一维模，$\varepsilon$ 作用为零，$[s]$ 作用为负一。乘法关系确实成立，且平均 $e=(1+[s])/2$ 作用为零。非零模被 $e$ 消掉，故 $BeB$ 不可能包含单位，$e$ 不满。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+定义 $\Phi(a[g])=a u_g\otimes[g]$。乘积的像为
+
+$$
+\Phi\bigl(a u_g b u_g^{-1}[gh]\bigr)
+=a u_g b u_g^{-1}u_{gh}\otimes[gh]
+=a u_g b u_h\otimes[gh],
+$$
+
+与 $\Phi(a[g])\Phi(b[h])$ 相同；单位也映为单位。给定 $c\otimes[g]$，用 $c u_g^{-1}[g]$ 作逆像，两种复合在各基块上都是恒等，故为代数同构。这里用的是 $u_{gh}=u_g u_h$ 和各 $u_g$ 可逆，没有用群阶可除。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+按第 37.3 节，每项 $T_g^N f T_{g^{-1}}^M$ 仍是 $A$ 线性的，平均后还与所有 $T_h$ 相容，因此值域包含于 $\operatorname{Hom}_B(M,N)$。若 $f$ 已是 $B$ 线性，则每个共轭项都等于 $f$，所以平均在该子空间上是恒等；它因而是线性投影。若 $pf=\operatorname{id}_M$，计算 $pT_g^N f T_{g^{-1}}^M$ 时，要把 $p$ 从 $T_g^N$ 的左边移到相应的 $T_g^M$ 的右边，使用的正是 $pT_g^N=T_g^M p$。这个相容式保证每项在 $p$ 下都是恒等映射，故平均后仍是截面。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+增广映射 $\epsilon$ 送 $1,[s]$ 都为一。作为向量空间映射，可以送 $1\in k$ 到 $1\in kG$ 得截面。若有 $kG$ 线性截面，其在 $1\in k$ 上的像记为 $v$，必须满足 $[s]v=v$，因为目标 $k$ 用的是平凡作用。设 $v=a+b[s]$，方程要求 $a=b$，即 $v=a(1+[s])$。但特征二时 $\epsilon(v)=2a=0$，不能等于一。故两个模之间没有所求截面。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+由交换规则，
+$$
+\delta_x e\delta_x=\frac1{|G|}\sum_{g\in G}\delta_x\delta_{gx}[g].
+$$
+自由性使 $gx=x$ 恰在 $g=1$ 时发生；其余项的点幂等元乘积皆为零，所以 $\delta_x e\delta_x=\delta_x/|G|$。乘回可逆的 $|G|$，得每个 $\delta_x\in BeB$。对 $x\in X$ 求和给出单位，因而 $BeB=B$。
+
+</div>
+
+## 第三十八章　群在有限集合上的作用怎样拆成矩阵块
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+两点轨道稳定子平凡，所以四个像依次为 $E_{bb},E_{cc},E_{bc},E_{cb}$。$\delta_b[s]\delta_c[s]$ 的中间点匹配，乘积为 $\delta_b[s^2]=\delta_b[1]$，正对应 $E_{bc}E_{cb}=E_{bb}$。相反，$\delta_b[s]\delta_b[s]$ 的两个中间点是 $c$ 与 $b$，乘积为零，正对应 $E_{bc}E_{bc}=0$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+取基点 $1_G$，可令 $t_x=x$，稳定子平凡，逆公式是 $E_{xy}\mapsto\delta_x[xy^{-1}]$。若将它与 $\delta_z[zw^{-1}]$ 相乘，匹配条件为 $(xy^{-1})z=x$，即 $z=y$。条件失败就得零；条件成立时群标签变为 $(xy^{-1})(yw^{-1})=xw^{-1}$，所以乘积是 $\delta_x[xw^{-1}]$。这逐项对应矩阵单位的乘法。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+左侧向量空间的一组基为 $n|G|$ 个 $\delta_x[g]$；右侧矩阵块有 $n^2$ 个位置，各有 $|H|$ 个群基元，故维数为 $n^2|H|$，二者相等，因为 $|G|=n|H|$。
+
+在 $M_n(kH)$ 中，角 $E_{11}M_n(kH)E_{11}\cong kH$ 是满的：所有对角矩阵单位都由 $E_{i1}E_{11}E_{1i}$ 得到，总和是单位。第八章的满角等价给出的逆函子将 $kH$ 模 $L$ 送到列模 $L^{\oplus n}$，矩阵的各项按原来的 $kH$ 作用乘列。等价保持单射、零对象和同构，所以保持并反映是否存在非零真子模；由此所有有限维简单模都由且仅由有限维简单 $kH$ 模得到，维数分别为 $n\dim_k L$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+若箭从 $y$ 到 $x$，原来在 $(x,y)$ 处的群标签为 $t_x^{-1}g t_y$，改选后变为
+$$
+(t_xr_x)^{-1}g(t_yr_y)=r_x^{-1}(t_x^{-1}g t_y)r_y .
+$$
+令 $R$ 对角线上第 $x$ 项为 $[r_x]$，所以 $R$ 可逆、逆对角元为 $[r_x^{-1}]$。矩阵 $R^{-1}MR$ 的 $(x,y)$ 项正是将原项左乘 $[r_x^{-1}]$、右乘 $[r_y]$。因此后一次同构是前一次同构再复合这一内自同构。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+作用传递，某一点的稳定子 $H$ 是由另两点的对换生成的二元群，故 $B\cong M_3(\mathbb Q H)$。若对换记为 $s$，写 $e_H=(1+[s])/2$，则平均元在该块的各位置均为 $e_H/3$。左、右乘合适的矩阵单位可将任意一个位置的 $e_H/3$ 抽到指定位置，再乘以三，得到该位置的 $e_H$。反过来，由于 $\mathbb Qe_H$ 是 $\mathbb QH$ 的双边理想，平均元生成的双边理想只能落在 $M_3(\mathbb Qe_H)$，所以两者相等。
+
+代数映射 $\mathbb QH\to\mathbb Q$，$[s]\mapsto -1$，是满射，核为 $\mathbb Q(1+[s])=\mathbb Qe_H$。逐项应用该映射给 $M_3(\mathbb QH)\to M_3(\mathbb Q)$ 的满射，核为 $M_3(\mathbb Qe_H)$，所以所求商就是 $M_3(\mathbb Q)$。
+
+</div>
+
+## 第三十九章　部分双射的代数与秩分块
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+秩 $r$ 的变换可先选定义域与像集，各有 $\binom3r$ 种选法，再选 $r!$ 个双射之一。因此四种秩的数量依次为 $1,9,18,6$，总维数 $34$。代数分解是 $k\times M_3(k)\times M_3(kS_2)\times kS_3$。四个矩阵大小依次为 $1,3,3,1$；相应的群代数维数依次为 $1,1,2,6$。例如秩二的因子并不是六阶矩阵：它是三阶的矩阵，每个位置的系数有两维，合计 $3^2\cdot2=18$ 维。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+因为 $[0_X]$ 和任意变换相乘仍是 $[0_X]$，展开后得到 $[u_{ab}u_{cd}]-[0_X]$。若 $b=c$，复合把 $d$ 送到 $a$，得到 $[u_{ad}]-[0_X]$；若 $b\ne c$，复合就是空变换，整个差为零。故令 $F_{ab}=[u_{ab}]-[0_X]$，便有 $F_{ab}F_{cd}=\delta_{bc}F_{ad}$，与行 $a$、列 $b$ 的普通矩阵单位一致。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+按分块同构，$p_r$ 是第 $r$ 个因子的单位、其余因子为零，所以居中、幂等、两两相乘为零，且总和是整个直积的单位。展开 $\lfloor 1_U\rfloor$ 时，仅 $W\subseteq U$ 才贡献 $[1_W]$，其系数为 $(-1)^{r-|W|}$；含 $W$ 的 $r$ 元 $U$ 有 $\binom{n-|W|}{r-|W|}$ 个。因此所求系数为 $(-1)^{r-|W|}\binom{n-|W|}{r-|W|}$。值在 $k$ 中读取。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+部分复合的秩不超过两个因子的各自秩。从左或右乘任意普通基向量，都不会把秩不超过 $r$ 的向量送出 $J_r$，故 $J_r$ 为双边理想。限制的秩只会变小；由正、逆变换均由限制给出，$J_r$ 也由秩不超过 $r$ 的 $\lfloor s\rfloor$ 张成。因此它的直积分量为 $0$ 至 $r$ 各秩的完整因子，商 $J_r/J_{r-1}$ 只剩 $M_{\binom nr}(kS_r)$。$r=0$ 时 $J_0=k[0_X]$、$J_{-1}=0$，商是以 $[0_X]$ 为单位的一维代数 $k$。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+$t(1)=3,t(2)=1$ 都在 $D_s$ 内，$t(4)=2$ 不在，故 $st$ 仅有 $1\mapsto4,2\mapsto2$。于是 $[s][t]=[st]$。但 $D_s=\{1,3\}$ 不等于 $R_t=\{1,2,3\}$，新基乘法给 $\lfloor s\rfloor\lfloor t\rfloor=0$。另一方面，$\lfloor st\rfloor$ 是 $[st]$ 减去上述两个秩一限制再加回 $[0_X]$，其 $[st]$ 项系数为一，不是零。普通复合能完全用到 $s$ 的定义域，只意味着 $D_s\subseteq R_t$；接不上的是 $t$ 剩下的一个像，不满足两集合相等。
+
+</div>
+
+## 第四十章　部分双射怎样作用在子集与置换模上
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+链 $4\to5$ 不进入固定子集，两条循环长度为 $2,1$。平凡迹生成式是 $(1+z^2)(1+z)$，符号迹生成式是 $(1-z^2)(1+z)$。定义域大小为四，所以 $r=2,3,4$ 的线性秩依次为 $\binom42=6,\binom43=4,\binom44=1$。其平凡迹依次为 $1,1,0$，符号迹依次为 $-1,-1,0$。特别是秩四的作用并不是零，但没有一个四元子集保持原状，所以两个迹都为零。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+对 $U=\{u_1<\cdots<u_r\}$，把 $W_U$ 的标准向量送到 $e_{u_1}\wedge\cdots\wedge e_{u_r}$。这两边都是由 $r$ 元子集索引的基，映射可逆。若 $U$ 遇到定义域以外的点，外幂乘积含零因子；否则所得向量把 $s(u_1),\ldots,s(u_r)$ 的次序重排成递增，产生的符号正是局部置换的符号。于是映射逐基向量保持作用。零次外幂为 $k$，对应空子集的恒等作用。
+
+在外幂矩阵中，子集 $U$ 对应的对角元为 $P_s$ 在行列同为 $U$ 上的主子式，因为外积展开的系数由排列交替求和给出。将 $\det(I+zP_s)$ 对列做多线性展开，选了 $zP_s$ 的列集为 $U$ 时，其余列为相应单位向量，只留下同一主子式乘 $z^{|U|}$。因此 $z^r$ 的系数是所有 $r$ 阶主子式之和，即 $\operatorname{tr}(\bigwedge^rP_s)$，从而等于所要求的迹生成式。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+恰好选取三个点的循环并有两种：只选三循环，或同时选长度一与二的循环。平凡迹为 $2$。三循环的符号为 $+1$，一循环和二循环的乘积符号为 $-1$，所以符号迹为 $0$。
+
+在同一个八点集上，取循环 $(1),(2\,3),(4\,5\,6)$。一个例子让 $7,8$ 都没有像，另一个再加 $7\mapsto8$，仍不定义 $8$ 的像。两者循环完全相同，定义域却分别有六、七点。因此在秩三平凡模（或符号模）上线性秩分别为 $\binom63=20$ 与 $\binom73=35$，两个迹各自不变。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+当特征为零或大于 $n$ 时，每个 $r!$ 在 $k$ 中均可逆。在任意 $kS_r$ 模中，若 $L$ 为子模，先取一个线性投影 $\pi$ 到 $L$；将 $g\pi g^{-1}$ 对 $g\in S_r$ 平均，得到保持 $L$ 上恒等、像仍在 $L$ 内的等变投影。这表明每个 $kS_r$ 半单；矩阵因子也半单，因为第 40.2 节的矩阵单位分解将子模及补模逐副本搬运。有限个半单因子的直积仍半单。
+
+反之，若特征为素数 $p\le n$，取 $r=p$，则 $r!=0$ 于 $k$。设增广映射 $\varepsilon:kS_r\to k$ 把每个群基向量送到一，右边是平凡左模。若有模分裂，$1$ 必送到左乘所有群元都固定的元素 $w$，并满足 $\varepsilon(w)=1$。左乘在群元素上正则传递，$w$ 的所有系数必须相等，所以 $w$ 是 $\sum_{g\in S_r}[g]$ 的标量倍数；其增广恒为 $0$，矛盾。故 $kS_r$ 不半单，它的矩阵因子同样不半单，于是全代数不半单。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+由秩公式，$d_j=|D_{s^j}|$。每个循环上的点对所有 $j$ 都在此定义域内，贡献正常数。含 $L$ 个顶点的链可走 $j$ 步的起点数为 $\max(L-j,0)$；$j=0$ 时这也包括链的末端。常数的二阶差为零。对每个 $L$ 单算，若 $L\le j$ 三项均为零；若 $L=j+1$ 得 $1-0+0=1$；若 $L\ge j+2$，三项等差（末项可为零），差为零。因此整个二阶差正数出 $L=j+1$ 的链。迹生成式只看到循环，添加或重组链不改变它；上一题两个部分双射已经给出同迹而异秩的例子。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+四个对角基元与六个严格可比基元给 $\dim A=10,\ \dim J=6$。从 $i$ 到 $j$ 的最长严格链有 $j-i$ 条边；$J^2$ 的基是 $e_{13},e_{14},e_{24}$，$J^3$ 的基是 $e_{14}$，$J^4=0$，故维数为 $3,1,0$。$P_i$ 的基是 $e_{ii},e_{i,i+1},\ldots,e_{i4}$，维数依次为 $4,3,2,1$。任意两个可比较点之间恰有一条盖边道路，于是道路满射没有任何平行道路差，也就是同构。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+从 $x$ 出发可严格到达 $a,b,c,y$；从 $a$ 出发到达 $b,y$；从 $b,c$ 各只到达 $y$。所以 $\dim J=8$。能插入一个中间点的端点对只有 $(x,b),(a,y),(x,y)$，得 $\dim J^2=3$；能插入两个的只有 $(x,y)$，得 $\dim J^3=1$；没有长四的严格链，故 $J^4=0$。只有从 $x$ 到 $y$ 的道路有两个选择，关系是 $(x\to a\to b\to y)-(x\to c\to y)$。两条道路分别有三条、两条盖边，因而在所有盖边均为一次的道路分次下，这个关系并不齐次。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+有 $q+2$ 个对角基元、$2q$ 个盖边基元和一个额外基元 $e_{xy}$，故 $\dim A=3q+3$。$J^2$ 仅由 $e_{xy}$ 张成，$J/J^2$ 由 $2q$ 个盖边的像构成一组基。将经过 $z_i$ 的道路记为 $p_i$。只有从 $x$ 到 $y$ 的端点块有多条道路，该块的核是 $\sum_i c_i=0$ 的系数空间，恰有基 $p_i-p_q$（$1\le i<q$）：任取一组系数和为零的项，用前 $q-1$ 个系数直接展开即可，且这些差线性独立。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+同端点的关系只有 $x\to z_i\to y$ 的复合必须彼此相同，故充要条件是所有 $a_i b_i$ 都等于某个 $c\in k$；$e_{xy}$ 的映射必赋 $c$。如果所有 $a_i,b_i$ 非零，则 $c\ne0$。在 $x$ 点取非零向量 $v$，令 $z_i$ 点基为 $a_i v$（即 $v$ 经过该箭的像），$y$ 点基为 $c v$（经整个路径的像）。这样每条边都把所选基元送到所选基元，正好得到 $P_x$ 的图式。若某条边的标量为零，该边在任何基下仍为零，就无法与全部边为非零的 $P_x$ 同构。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+若 $y=u$，则 $e_{xy}e_{uv}=e_{xv}$ 的像为 $e'_{vx}$；反序乘积为 $e'_{vu}e'_{yx}=e'_{vx}$。若 $y\ne u$，两边同时为零。每个反序区间恰是一个原区间翻转而来，所以该映射双射并反转乘法。盖边 $x\lessdot y$ 变为 $y\lessdot_{\mathrm{op}}x$，反转一条严格链留住边数，因此 $\ell_{P^{\mathrm{op}}}(y,x)=\ell_P(x,y)$，根基幂和各层均按翻转后的端点对应。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+每个 $x<z_i$ 是盖边，故 $\operatorname{Ext}^1(S_x,S_{z_i})=k$。开区间 $(x,y)$ 是 $q$ 个孤立点，增广上链的常数对角嵌入 $k\to k^q$ 给 $\widetilde H^0=k^{q-1}$，其余次数为零；故到 $S_y$ 仅二次有 $k^{q-1}$。到 $S_x$ 的正次全为零。
+
+显式分解为
+$$
+0\longrightarrow P_y^{\oplus(q-1)}
+\longrightarrow \bigoplus_{i=1}^q P_{z_i}
+\longrightarrow P_x\longrightarrow S_x\longrightarrow0.
+$$
+中间映射在第 $i$ 个直和分量左乘 $e_{x,z_i}$。它在各 $z_i$ 点满射，在 $y$ 点是求和 $k^q\to k$，在 $x$ 点没有源；故其像恰是 $P_x\to S_x$ 的核。它自己的核只在 $y$ 点非零，基可取第 $i$ 个分量减第 $q$ 个分量（$i<q$），这就给出左侧映射和正合性。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+顶点是三个单元素子集与三个双元素子集，边只有它们之间的包含。按 $1,12,2,23,3,13,1$ 可走完整个六环，且无额外边。因图连通且有一个独立环，增广上同调只有 $\widetilde H^1=k$，故从空集到全集只有三次 Ext，维数一。若端点差集大小为一，开区间为空，只有一次 Ext 为 $k$。若差集大小为二，开区间为两个不可比的中间子集，只有 $\widetilde H^0=k$，即只有二次 Ext 为 $k$。这些区间都与在差集上选真非空子集的偏序同构，因为可从每个中间集合去掉固定的下端点。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+次数一来自五条盖边：$(x,a),(a,b),(b,y),(x,c),(c,y)$，每对为一维。余下的严格可比对只有 $(x,b),(a,y),(x,y)$。前两者开区间各仅一个点，增广上同调为零；最后一对是边加孤立点，惟有 $\widetilde H^0$ 一维，所以 $\operatorname{Ext}^2(S_x,S_y)=k$。不存在其他正次群。$e_{xy}$ 位于根基第三层，因为两条路径中较长者有三条边；这对端点的最高非零 Ext 次数却是二，且 Mobius 值等于 $(-1)^2\cdot1=1$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+开区间的序复形正是图 $F$，因为每条非平凡链恰是一条从 $U$ 到 $V$ 的边，且没有更长的链。图上零次闭上链是在每个分支上为常数的函数，模掉全局常数后维数为 $c-1$。零次上链维数为 $a$，其微分核维数为 $c$，故像秩为 $a-c$。由于没有二维单纯形，一次上同调就是 $k^b$ 模掉这个像，维数 $b-a+c$。对应的两次 Ext 维数依次是 $c-1$ 与 $b-a+c$，其他次数为零（端点间有中间点）。选一个四环与一条边的不交并，$a=6,b=5,c=2$，便各有一个二次、三次扩张，Euler 值是 $1-1=0$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+每个 $z$ 满足 $x<z<y$ 时，都可分别从 $x$ 走盖边道路到 $z$、再从 $z$ 走到 $y$；接起来是穿过 $z$ 的盖边道路。由唯一性，所有 $z$ 都在同一条链上。开区间空时只贡献次数一；非空时有最大元，序复形是锥，所有增广上同调为零；对 $n\ge2$ 都没有贡献。另一方面，唯一道路意味着没有平行道路差，于是关联代数就是盖边箭图的道路代数。对该道路代数，从 $x$ 出发的非平凡道路按第一条箭分成互不重叠的基，沿每条箭 $x\to z$ 左乘嵌入 $P_z$，这些像的直和便是 $P_x\to S_x$ 的核。因此每个简单模的投射分解至多一步，也给出相同的高次消失。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+若 $y$ 盖住 $x$，开区间为空、秩差为一，只有 $\operatorname{Ext}^{1,1}(S_x,S_y)\cong k$。若 $x<y$ 之间还有点，则开区间是一条非空链，其序复形是一个单纯形，所以约化上同调全消失。其余正次无贡献；零次仅在 $x=y,j=0$ 为 $k$。故所有群都在对角上，关联代数为 Koszul。对非最大点 $x$，记其紧后点为 $y$，则
+$$
+0\longrightarrow P_y(-1)\xrightarrow{\,e_{xy}\cdot-\,}
+P_x\longrightarrow S_x\longrightarrow0 .
+$$
+$P_x\to S_x$ 的核在每个不小于 $y$ 的端点有一维，恰由左乘 $e_{xy}$ 的像给出；其他端点均为零，因此列正合且线性。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+开区间的序复形是 $q$ 个孤立点。增广零次上链为 $k^q$，常数函数的一维对应前一次数的像，所以惟有 $\widetilde H^0$ 的维数是 $q-1$；若 $q=1$ 则也为零。两端的秩差为二，因此恰有 $\operatorname{Ext}^{2,2}(S_{\min},S_{\max})\cong k^{q-1}$，其余次数均无贡献。其他严格可比对全是盖边，仅有 $\operatorname{Ext}^{1,1}$。故不论 $q$ 大小，这个关联代数均为 Koszul。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+六条盖边 $(x,a),(a,b),(b,y),(x,c),(c,d),(d,y)$ 各给一个一维 $(1,1)$ 群。跳两级的可比对 $(x,b),(a,y),(x,d),(c,y)$ 的开区间各只有一个点，约化上同调为零。端点对 $(x,y)$ 的开区间有两条分离的边，因此唯一非零的正次群为一维 $(2,3)$。全图没有其他可比对。两条平行道路只在从 $x$ 到 $y$ 时出现，且长度均为三，它们之差是路径核的一条非零关系。长度二的道路没有同端点的另一条，因而没有任何非零的二次关系能产生这条三次关系。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+乘积偏序的区间是两个坐标的区间配对；区间基元的乘法逐坐标相乘，故其关联代数是两关联代数在 $k$ 上的张量积。乘积中的点简单模也是对应两份点简单模的张量积。取第一题的线性分解（最大点只需零次项），张量为总复形。各项是两个有限投射模的张量，作为相应自由模的直和因子仍投射；域上张量的同调为两份同调的张量，所以只剩零次的目标简单模。总次数 $n$ 的每项来自 $i+j=n$，生成元内部次数也正好 $i+j$，故分解线性。对各个点取直和，就得到零次半单代数的线性分解。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+若 $x<y$ 的秩差为 $d$，只可能有 $\operatorname{Ext}^{d,d}$，所以从 Euler 等式得到
+$$
+\dim\operatorname{Ext}^{d,d}(S_x,S_y)=(-1)^d\mu(x,y).
+$$
+等式右侧必须非负；也可能为零。布尔格从 $\varnothing$ 到任一大小为 $d$ 的子集有一份 $(d,d)$，其余不在同一目标点的分量不贡献给这一个群。因此在从 $S_{\varnothing}$ 开始的极小分解中，第 $d$ 项有 $\binom{3}{d}$ 个不可分解投射直和项，恰为这些不同的目标 $P_U(-d)$。$d=0,1,2,3$ 时依次为 $1,3,3,1$，更高项为空。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+零次四个点的恒等幂等元给维数四。一次箭头为从 $\varnothing$ 到各单点的两条，以及从各单点到 $\{1,2\}$ 的两条，合计维数四。二次只从 $\varnothing$ 到 $\{1,2\}$ 有一份，可取 $\xi_{\{1\},2}\xi_{\varnothing,1}$ 为基，其余同端点道路为它的负：
+$$
+\xi_{\{1\},2}\xi_{\varnothing,1}
++\xi_{\{2\},1}\xi_{\varnothing,2}=0.
+$$
+没有更高次。这里左右各是一条非零复合，而非把两条道路分别杀掉。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+把顺序 $(1,2,3)$ 变为 $(3,2,1)$ 要作奇数次相邻换位，例如三次。每交换两个相邻的添点步骤，就在相应方格用一次 (44.3)，带来一个负号。故反序复合为 $-\xi$，且不为零，因为两条都是相应端点间一维 Ext 的生成元。特征二时 $-\xi=\xi$，但它仍是非零生成元。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+记 $N_U(i)=|\{a\in U:a<i\}|$。先添 $i$ 再添 $j$ 的新系数是 $(-1)^{N_U(i)+N_U(j)+\mathbf1_{i<j}}$；反过来则是 $(-1)^{N_U(i)+N_U(j)+\mathbf1_{j<i}}$。当 $i\ne j$ 时，两系数相差一负号，恰抵消原来 $\xi$ 的负号，所以新方格交换。这没有改变代数，只是给每条一次箭头重新选了基元。定理 44.2 的反交换符号指的是按分次张量选定的 $\xi$，不是说在任何重标之下都不可去掉符号。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+每个可比对 $U\subseteq V$ 给一份次数 $|V\setminus U|$ 的生成元。一个坐标可能同时不在两者、同时在两者，或只在上端，三种选择的权分别为 $1,1,t$。各坐标独立，故多项式为 $(2+t)^n$。对 $B_4$，次数二系数为 $\binom42 2^2=24$；将 $t=1$ 代入得总代数维数 $3^4=81$。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+从 $(1,3,4)$ 先交换后两位给 $(1,4,3)$，再交换前两位给 $(4,1,3)$，恰两次方格改路，符号为正，所以两条复合相同且非零。例如 $\xi_{\{1\},2}\xi_{\varnothing,3}$ 中，右箭的终点是 $\{3\}$，左箭的起点是 $\{1\}$，乘积由于中间幂等元正交而为零。方格关系则比较两条端点各自接得上的路径，二者都是非零类，没有把接不上的路径误判为负号。
+
+</div>
+
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+以 $\epsilon=(0,1^*)$ 表示唯一的对偶基元，则 $(1,0)$ 是单位，$\epsilon^2=0$。故 $T(k)\simeq k[\epsilon]/(\epsilon^2)$，根是 $(\epsilon)$，配对按 $1,\epsilon$ 排列为 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$。$k\times k$ 没有非零幂零元，而此处 $\epsilon\ne0$，故不可能同构。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+两个顶点由 $E_{11},E_{22}$ 给出，非对角的旧角块只有 $e_2Ae_1=kE_{21}$。故
+
+$$
+ C(A)=\begin{pmatrix}1&0\\1&1\end{pmatrix},
+ \qquad C(T(A))=\begin{pmatrix}2&1\\1&2\end{pmatrix}.
+$$
+
+两个不可分解投射都为三维。第 $i$ 个的顶与底均为 $S_i$：顶来自半单商的相应坐标，底由在 $E_{ii}$ 取一、另两个矩阵单位取零的泛函张成。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+令 $\ell$ 提取 $x^{r-1}$ 的系数。该对称乘法配对把 $a\in A$ 送为 $\Theta(a)(b)=\ell(ba)$，是双模同构 $A\to DA$：对偶两侧乘法与 $A$ 的对应乘法相同。故 $a+bt$ 映到 $(a,\Theta(b))$，其中 $t^2=0$，给出代数同构。根对应 $(x,t)$，最高仍非零的总次数为 $r$，由 $x^{r-1}t$ 担当；更高次数不是超过 $x$ 的上限，就是含两个 $t$。因此根首次为零的是第 $r+1$ 次幂。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+取 $F\mapsto(m\mapsto F(m)(1))$。给线性泛函 $\psi\in DM$，反向定义 $F_\psi(m)(b)=\psi(bm)$。对 $c\in B$，$F_\psi(cm)(b)=\psi(bcm)=(cF_\psi(m))(b)$，所以得到左模同态。两个构造互逆，因为 $F(bm)(1)=F(m)(b)$。域上的对偶是正合反变函子，故 $DB$ 作为左模内射。对称配对给 $B\simeq DB$，从而有限自由模及其直和项都内射，特别是有限维投射模。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+在一条有限投射分解中，最左端的投射模也是内射模，所以它进入下一项的单射分裂。去掉这一段后，所得商是投射直和项，分解因此缩短。重复此步，最终得到原模投射。另一方面，$0\oplus DA$ 是 $T(A)$ 的非零幂零理想，故代数不半单；不可能所有简单模都投射，否则有限合成列逐次分裂，连正则模也会半单。于是至少有一个非投射简单模，其投射维数由前一结论必为无穷。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+极大道路是 $ba$、$dc$，从 $1$ 到 $4$，故新增两条不同的 $4\to1$ 箭。$(ba)^* b$ 在 $x$ 上取 $(ba)^*(bx)$，只有 $x=a$ 才给一，故为 $a^*$。但任何 $bx$ 的最后一箭都是 $b$，不可能为 $dc$，所以 $(dc)^*b=0$。这证明两条新增箭不能合并。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+二次关系由本章的泛函计算得到。每条长度三道路或者含至少两个回返箭，乘积为零，或者恰含一个回返箭、两条旧箭。后一种若非零，将要求一条至少含两条旧箭的原道路；但分岔图没有长度二的原道路，所以也为零。商代数至多剩三顶点、四箭和三个二次回路，共十个基元；这些关系都在平凡扩张中成立，而由回返箭构造有满射到维数 $2\cdot5=10$ 的扩张，故满射为同构。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+有 $(\beta b)(x)=\beta(bx)$、$(a\beta)(x)=\beta(xa)$、$(\beta ba)(x)=\beta(bax)$，分别只在 $x=a,b,e_1$ 时为一，故三项为 $a^*,b^*,e_1^*$。其端点方向依次是 $2\to1$、$3\to2$、$1\to1$，恰与原道路的起终点交换。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+用截断 $n$ 圈表示，$R^m$ 的基由长度从 $m$ 到 $n$ 的道路组成；每个长度有 $n$ 个起点。所以 $\dim R^m=n(n-m+1)$ 对 $0\le m\le n+1$ 成立，其中 $R^0=T(A)$；$m>n+1$ 时也是零。由于长度 $n$ 仍有一圈，根的幂零指数为 $n+1$。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+极大道路是 $1\to2$ 和 $e_3$，分别补 $2\to1$ 和顶点 $3$ 上的一条环。全代数按两个分量分成两个代数的直积：连接两个分量的旧乘积与双模作用都为零。前一分量是有向二圈截到长度三，维数 $2\cdot3=6$；后一分量是单环截到长度二，维数二，总维数八。因为 $e_3$ 两端都不可延，其对偶未落入 $J(DA)+(DA)J$，因此是必须添的新环。
+
+</div>
+
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+对矩阵单位 $E_{ij}$，有
+
+$$
+ E_{ab}E_{ij}E_{cd}=\delta_{b i}\delta_{j c}E_{ad}.
+$$
+
+因此相应算子恰把一个基向量 $E_{bc}$ 送到 $E_{ad}$，其余基向量全送零。遍历四个下标即得到 $\operatorname{End}_k(M_n(k))$ 的一组矩阵单位，所以包络映射将一组基送到一组基。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+对 $(x,y)$，两侧乘法的复合仍是坐标逐个乘标量，无法把第一坐标送到第二坐标。反之任意对角算子已经可由一次左乘得到，所以像的维数为二；$\operatorname{End}_k(k^2)$ 的维数为四，映射不可能是同构。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+$\mathbb C$ 是域，故作为实代数是单的，但中心整个等于 $\mathbb C$，大于 $\mathbb R$，所以不是中心单。两侧乘法因可交换而只得到复乘法 $x\mapsto zx$；这些实线性算子形成二维空间，而全部实线性算子是四维。例如复共轭不是某个固定复数的乘法。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+每个非零实四元数 $q$ 都以 $\overline q/(q\overline q)$ 为逆，故是除环，因而单。若 $a+bi+cj+dk$ 同时与 $i,j$ 交换，由 $ij=-ji$ 得 $b=c=d=0$，中心为 $\mathbb R$。包络判据给 $\mathbb H\otimes_{\mathbb R}\mathbb H^{\mathrm{op}}\simeq \operatorname{End}_{\mathbb R}(\mathbb H)\simeq M_4(\mathbb R)$。$\mathbb C$ 是实数域的代数闭包，扩张后为全矩阵代数，复维数四，所以 $\mathbb H\otimes_{\mathbb R}\mathbb C\simeq M_2(\mathbb C)$。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+两边都是中心单，故次数为维数的正平方根。张量积的维数是两个因子维数的乘积，取正平方根给次数相乘。由于 $\deg\mathbb H=2$、$\deg M_3(\mathbb R)=3$，所求次数为六。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+对 $A=B=M_n(k)$，标准嵌入取恒等，另一嵌入取给定自同构，Skolem–Noether 定理给所需可逆矩阵。若由 $u,v$ 共轭得到同一映射，则 $v^{-1}u$ 与所有矩阵交换，故它是非零标量矩阵。反之乘上这样的标量不改共轭。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+$B$ 在 $k^2\otimes k^3$ 上只作用于第一个因子，中心化子为 $I_2\otimes M_3(k)$；对掉两个因子的角色，再得中心化子的中心化子为 $M_2(k)\otimes I_3=B$。两个因子的维数分别为四、九，乘积三十六，正是 $M_6(k)$ 的维数。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+若为含幺嵌入，$k^3$ 可拆成 $E_{11}$ 和 $E_{22}$ 的像，且 $E_{12},E_{21}$ 给这两块间的互逆同构。两块同维，故总维数为偶数，不能是三。若不保持单位，把 $2\times2$ 矩阵放到 $3\times3$ 矩阵左上角、其余填零，即得嵌入；原单位只映到秩二投影，而不是全空间单位，所以前一分拆论证不适用。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+与 $\operatorname{diag}(1,0,0)$ 交换迫使保持第一个坐标和剩余两坐标，而 $B$ 在各块上作标量，没有再加限制。故中心化子是 $k\oplus M_2(k)$ 的块对角代数，维数五。$B$ 的维数为二，张量域空间维数十，目标维数九，且像始终块对角，故不是同构。失败的是 $B$ 的中心单假设：$B\simeq k\times k$，既不单也没有标量中心。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+令 $T$ 与所有左乘交换，则 $T(x)=xT(1)$，所以 $T$ 恰是某个右乘。右乘按复合的次序与四元数乘法相反，故中心化子同构于 $\mathbb H^{\mathrm{op}}$。两个代数 $\mathbb H$ 与 $M_4(\mathbb R)$ 都是中心单，新的含幺嵌入和左乘嵌入可用 Skolem–Noether 比较，给出 $M_4(\mathbb R)$ 中的一个可逆共轭矩阵。
+
+</div>
+
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+$M_3(M_2(k))\simeq M_6(k)\simeq M_2(M_3(k))$，所以两者等价。原代数的维数分别为四和九，故不可能同构。等价比较的是放大后的除代表，不比较矩阵外壳的大小。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+$\dim D=3^2=9$，所以 $\dim A=2^2\cdot9=36$、$\dim B=4^2\cdot9=144$，次数分别为六和十二。两者的指数都是三，且都由 $D$ 代表同一个类；具体地 $M_2(A)\simeq B$。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+若 $A_K\simeq M_r(K)$ 与 $B_K\simeq M_s(K)$，则 $(A\otimes B)_K\simeq M_{rs}(K)$，而 $(A^{\mathrm{op}})_K\simeq M_r(K)^{\mathrm{op}}\simeq M_r(K)$，最后一个同构用转置。反向不成立：取 $A=\mathbb H$、$B=\mathbb H^{\mathrm{op}}$、$K=k=\mathbb R$，其张量积已分裂，但 $A$ 仍是非分裂的除代数。只是两个类在扩张后可以互为逆元，不必各为单位。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+共轭满足 $\overline{ab}=\bar b\bar a$，故 $a\mapsto\bar a^{\mathrm{op}}$ 是到反代数的实代数同构。这给 $\mathbb H\otimes\mathbb H\simeq\mathbb H\otimes\mathbb H^{\mathrm{op}}\simeq\operatorname{End}_{\mathbb R}(\mathbb H)\simeq M_4(\mathbb R)$。其除代表是 $\mathbb R$，指数为一。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+在代数闭域上的每个中心单代数都是全矩阵代数，故等价类只有单位。标量扩张送出的是一个群同态，不要求单射；例如 $\mathbb H$ 在 $\mathbb R$ 上给非单位类，扩张到 $\mathbb C$ 后变为全矩阵代数，像为单位。因此不能从目标群平凡推出原群平凡。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+六不整除四，所以次数四的扩张不可能分裂指数六的 $D$。后一个代数的指数同时整除四和九，故整除一，只能为一，原代数已经分裂。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+$M_2(\mathbb H)$ 的次数是 $2\cdot2=4$，指数是二。对角嵌入的 $\mathbb C$ 次数为二，确实小于四，不能直接把满次数子域命题用于 $A$。但在除代表 $\mathbb H$ 中该子域恰有满次数二，所以 $\mathbb H_\mathbb C\simeq M_2(\mathbb C)$；再取二阶矩阵得到 $A_\mathbb C\simeq M_4(\mathbb C)$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+若 $zi=-iz$，因为 $j^{-1}$ 也与 $i$ 反交换，$(zj^{-1})i=i(zj^{-1})$，所以 $zj^{-1}\in C_D(i)=\mathbb C$。故所有这样的 $z$ 恰在 $\mathbb Cj$ 中。$j^2$ 与 $i$ 交换，属于这个复数子域；又 $j$ 共轭作用在复数子域上将 $i$ 换为 $-i$，并且固定 $j^2$，所以 $j^2$ 必是实数。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+次数为六。实中心除代表只有 $\mathbb R$ 和 $\mathbb H$；若指数一得到 $M_6(\mathbb R)$，若指数二得到 $M_3(\mathbb H)$。两者复化后分别给 $M_6(\mathbb C)$ 和 $M_3(M_2(\mathbb C))\simeq M_6(\mathbb C)$。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+取 $J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$，则 $J^2=-I$，$a+b\mathrm i\mapsto aI+bJ$ 给含幺实域嵌入。其次数二等于 $M_2(\mathbb R)$ 的次数，故复扩张分裂为 $M_2(\mathbb C)$。$\mathbb H$ 中也有 $\mathbb R[i]\simeq\mathbb C$，且也在复扩张后分裂；区别在于 $\mathbb H$ 原来是除代数而 $M_2(\mathbb R)$ 不是，拥有这样的子域并不决定原来的 Brauer 类。
+
+</div>
+
+## 第五十一章题解
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+$n=3$，故 $u^4=au$、$\sigma^3=\operatorname{id}$。先归左括号，
+$$
+ [(l u^2)(m u^2)](z u)
+ =(l\sigma^2(m)a u)(z u)
+ =l\sigma^2(m)\sigma(z)a u^2.
+$$
+先归右括号，$(m u^2)(z u)=m\sigma^2(z)a$，于是
+$$
+ (l u^2)[(m u^2)(z u)]
+ =l\sigma^2(m)\sigma^4(z)a u^2
+ =l\sigma^2(m)\sigma(z)a u^2 .
+$$
+结果完全一致，且总指数五只产生一个 $a$ 进位，剩余 $u^2$。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+由 $ul=\sigma(l)u$ 右乘 $u^{-1}$ 得 $ulu^{-1}=\sigma(l)$，迭代即 $u^i l u^{-i}=\sigma^i(l)$。若 $1\le i<n$ 且 $u^i\in L$，由 $L$ 的交换性可知它对所有 $l$ 的共轭都是恒等，即 $\sigma^i=\operatorname{id}$，与 $\sigma$ 阶为 $n$ 矛盾。更一般地，若 $x=\sum_j l_j u^j$ 与整个 $L$ 交换，则各 $l_j(\sigma^j(m)-m)$ 对所有 $m\in L$ 都为零。对每个 $j>0$ 选 $m$ 使差非零，便得 $l_j=0$，所以 $C_{A(a)}(L)=L$。其中心还要求 $l_0$ 被 $\sigma$ 固定，因此为 $k$。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+取 $b=1+\sqrt2$，则 $N(b)=(1+\sqrt2)(1-\sqrt2)=-1$。以 $1,\sqrt2$ 为有序基，左乘 $\sqrt2$ 与半线性算子 $b\sigma$ 的矩阵分别为
+$$
+ I=\begin{pmatrix}0&2\\1&0\end{pmatrix},
+ \qquad
+ J=\begin{pmatrix}1&-2\\1&-1\end{pmatrix}.
+$$
+这里第一列来自算子作用在 $1$ 上，第二列来自作用在 $\sqrt2$ 上。直接计算 $I^2=2I_2,J^2=-I_2$，并且
+$$
+ JI=\begin{pmatrix}-2&2\\-1&2\end{pmatrix},
+ \qquad
+ IJ=\begin{pmatrix}2&-2\\1&-2\end{pmatrix},
+$$
+所以 $JI=-IJ$。这些正是四元数 $(2,-1)_{\mathbb Q}$ 的定义关系。由范数判据该代数分裂，矩阵表示即为到 $M_2(\mathbb Q)$ 的同构。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+若 $(2,5)_{\mathbb Q}$ 分裂，由范数判据存在有理数 $x,y$ 满足 $x^2-2y^2=5$。清除分母后可写互素的整数三元组
+$$
+ X^2-2Y^2=5Z^2,\qquad Z\ne0.
+$$
+若 $Z$ 为奇数，右边模八为五；左边由 $\{0,1,4\}$ 减去 $\{0,2\}$，只可能为 $0,1,2,4,6,7$，不可能为五。因此 $Z$ 偶。模四右边为零，于是 $X^2-2Y^2\equiv0\pmod4$。若 $X$ 奇，则左边模四只能为一或三，故 $X$ 偶；继而 $2Y^2$ 模四为零，故 $Y$ 偶。三者皆偶与互素矛盾，范数方程无解。故 $(2,5)_{\mathbb Q}$ 不分裂，并由次数二可知它是除代数。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+任一 $a\in k^\times$ 在 $L$ 中被所有 $\sigma^i$ 固定，所以
+$$
+ N_{L/k}(a)=\prod_{i=0}^{3}\sigma^i(a)=a^4.
+$$
+因此参数 $a^4$ 一定是范数，范数判据给 $A(a^4)\simeq M_4(k)$。但范数像是一个乘法子群，从 $a^4$ 属于这个子群不能推出 $a$ 亦属于它；模范数的商群可能有非平凡四阶或二阶元素。故不能由 $A(a^4)$ 的分裂推出一般 $A(a)$ 分裂，必须另行检查 $a$ 自身是否为范数。
+
+</div>
+
+## 第五十二章题解
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+置 $P=(\sqrt d\otimes\sqrt d)/d$，则 $P^2=1\otimes1$，由两个 Galois 坐标映射得到 $\pi_0(P)=1,\pi_1(P)=-1$。因此
+$$
+ e_0=\tfrac12(1\otimes1+P),\qquad
+ e_1=\tfrac12(1\otimes1-P).
+$$
+两元平方等于自身，乘积为零且和为一，分别只有一个坐标非零。因 $u$ 共轭把 $\sqrt d$ 送到 $-\sqrt d$，故 $w=u\otimes1$ 共轭把 $P$ 送到 $-P$，所以 $we_0w^{-1}=e_1,\ we_1w^{-1}=e_0$。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+由矩阵单位规则 $E_{ij}E_{kl}=\delta_{jk}E_{il}$，
+$$
+ E_{12}E_{20}=E_{10},\qquad
+ E_{12}E_{10}=0,\qquad
+ E_{02}E_{20}=E_{00}=e.
+$$
+循环代数各有 $3^2=9$ 维，所以 $C=A(a)\otimes A(b)$ 的维数是 $81$。由 $C\simeq M_3(eCe)$ 的矩阵单位同构，维数为 $9\,\dim_k(eCe)$。因此角代数的维数为九。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+参数范数商群单射到 Brauer 群，所以 $a$ 的类阶为三意味着 $[A(a)]$ 的阶也恰为三。由此 $a^3$ 属于范数像，故次数六的循环代数 $A(a^3)$ 分裂并同构于 $M_6(k)$。而模范数的 $a^2$ 类仍具有三阶（若平方类为单位，则原类的阶同时整除三和二而为一，矛盾），故不属于范数像。于是 $A(a^2)$ 不分裂。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+两个参数 $-3$ 和 $3$ 的比为 $-1=N(1+\sqrt2)$，所以它们在范数商群中的类相同，并且通过将 $j$ 换成 $(1+\sqrt2)j$ 就能把平方参数 $3$ 改为 $-3$，保持与 $\sqrt2$ 的反交换关系。因此 $(2,3)_{\mathbb Q}\simeq(2,-3)_{\mathbb Q}$（上一章已证明它们为除代数）。另一方面，矩阵角乘法公式给
+$$
+ (2,3)_{\mathbb Q}\otimes_{\mathbb Q}(2,3)_{\mathbb Q}
+ \simeq M_2((2,9)_{\mathbb Q}).
+$$
+由于 $9=N(3)$，范数判据给 $(2,9)_{\mathbb Q}\simeq M_2(\mathbb Q)$，故张量积同构于 $M_4(\mathbb Q)$，维数十六。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+在 $L=\mathbb F_3[i]$ 中取 $b=1+i$。由于 $\sigma(i)=-i$、$i^2=-1$，
+$$
+ N(b)=(1+i)(1-i)=1-i^2=2\in\mathbb F_3^\times.
+$$
+因此参数 $2$ 是域范数，范数分裂判据给 $A(2)\simeq M_2(\mathbb F_3)$。也可把实施 $\sigma$ 的代数元素直接表示为 $\mathbb F_3$ 线性算子 $x\mapsto(1+i)\sigma(x)$，它平方正好为标量二，因而给所需的分裂矩阵表示。
+
+</div>
+
+## 第五十三章题解
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+令 $U(v)=P\sigma_0(v)$，则在矩阵上的共轭恰为 $\Phi(X)=UXU^{-1}$。迭代 $n$ 次得到 $\Phi^n(X)=U^n XU^{-n}=X$，因此 $U^n$ 与全部 $L$ 线性矩阵交换。又 $U^n$ 已是 $L$ 线性的，因为 $\sigma^n$ 为恒等。用矩阵单位 $E_{ii}$ 逐个与其交换，知其非对角条目全部为零；再用 $E_{ij}$（$i\ne j$）交换，知任意第 $i,j$ 个对角条目相等。因此 $U^n=aI_m$。$m=1$ 时结论当然成立。最后 $U$ 可逆故 $a\ne0$，并由 $U(aI_m)=\sigma(a)U$ 与 $U^n U=UU^n$ 可知 $\sigma(a)=a$，所以 $a\in k^\times$。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+$A$ 的次数为三，故 $k$ 维数九；对应的循环代数次数为四，$k$ 维数十六。二者在 $V=L^3$ 上给出交换作用，而 $\dim_k V=4\cdot3=12$。本章的定理给
+$$
+ A\otimes_k C(a)\simeq M_{12}(k).
+$$
+其 $k$ 维数为 $12^2=144$，与原张量积维数 $9\cdot16=144$ 一致。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+$U^n$ 的矩阵为 $P\sigma_0(P)\cdots\sigma_0^{n-1}(P)=a I_m$。逐个取行列式，并利用行列式多项式与域自同构相容，得到
+$$
+ a^m=\prod_{j=0}^{n-1}\sigma^j(\det P)=N_{L/k}(\det P).
+$$
+因此模范数商群中 $a^m$ 为单位。另一方面 $a^n=N_{L/k}(a)$ 也是单位陪集，故 $\bar a$ 的阶同时整除 $m,n$。由相对 Brauer 群分类，原类对应 $\overline{a^{-1}}$，它与 $\bar a$ 有相同的阶。因此该 Brauer 类的阶整除 $m,n$。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+$P$ 为实矩阵，故
+$$
+ U^2=P\overline P=P^2=
+ \begin{pmatrix}-1&0\\0&-1\end{pmatrix}.
+$$
+对应周期参数为 $a=-1$，它不是 $\mathbb C/\mathbb R$ 的范数，因为任一非零复数范数为正实数。原相对 Brauer 类对应 $a^{-1}=-1$，正是实四元数 $\mathbb H$ 的非平凡类，而非分裂实矩阵代数的类。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+前一题的行列式论证说明，周期参数 $a$ 的范数陪集阶整除 $m$。同时 $a^n=N(a)$，所以阶也整除 $n$。若 $\gcd(m,n)=1$，此阶只能为一，故 $a$ 是范数，原 Brauer 类 $[A]=[C(a^{-1})]$ 为单位。因此原中心单代数已经分裂。用指数论证亦可：$\operatorname{ind}(A)$ 整除 $\deg A=m$，又整除有限分裂域次数 $n$，故指数一。两个论证都实际使用了次数互素这一条件。
+
+</div>
+
+## 第五十四章题解
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+设固定向量 $v_j$ 在 $k$ 上线性无关，反设存在非平凡 $L$ 线性关系。在所有关系中取非零系数个数最少的一条，重排指标并除以其中一个非零系数，写为
+$$
+ v_1+\sum_{j=2}^r l_jv_j=0.
+$$
+对任意 $g\in\Gamma$ 作用 $U_g$，这些向量均固定，所以得到同样形式但系数成为 $g(l_j)$ 的关系。两式相减得 $\sum_{j=2}^r(g(l_j)-l_j)v_j=0$。此关系若非零，非零项更少而矛盾。故对于所有 $g,j$ 都有 $g(l_j)=l_j$，即各 $l_j\in k$。于是原关系成为非平凡 $k$ 线性关系，与假设矛盾。由此直接得到固定向量的 $k$ 线性无关性蕴含其 $L$ 线性无关性。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+Galois 群为恒等与平方自同构。在特征二中 $T(1)=1+1^2=0$，确实不能用除以群阶的平均。另一方面 $\alpha^2+\alpha+1=0$ 给 $\alpha+\alpha^2=1$，所以 $T(\alpha)=1$。$1$ 被全部域自同构固定，并且是 $V=L$ 的一组单元素 $L$ 基。因此固定向量仍张成 $V$，即使从固定向量自身做未经缩放的求和可能得到零。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+$P\overline P=\operatorname{diag}(i,-1)\operatorname{diag}(-i,-1)=I_2$。给 $Q=\operatorname{diag}(1+i,i)$，两个对角项均非零。计算
+$$
+ \frac{1+i}{1-i}=i,\qquad \frac{i}{-i}=-1,
+$$
+故 $Q\overline Q^{-1}=\operatorname{diag}(i,-1)=P$。等价地，这两列向量恰是半线性算子 $P\sigma_0$ 的固定基。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+取 $U'=b^{-1}U$。由半线性有
+$$
+ (U')^2=b^{-1}\sigma(b)^{-1}U^2
+       =(b\sigma(b))^{-1}aI=I.
+$$
+因此将 Galois 生成元 $\sigma$ 赋予算子 $U'$ 给出真正的半线性 Galois 群作用，单位元赋予恒等。由有限 Galois 向量空间下降定理，固定向量空间 $V^\Gamma=\ker(U'-I)$ 的任意 $k$ 基也构成 $V$ 的 $L$ 基，故 $\dim_k V^\Gamma=\dim_L V$。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+两个方程分别等价于 $P_g g(Q)=Q$、$P_g g(Q')=Q'$。令 $D=Q^{-1}Q'$，则
+$$
+ g(D)=g(Q)^{-1}g(Q')=(P_g^{-1}Q)^{-1}(P_g^{-1}Q')=Q^{-1}Q'=D.
+$$
+因为对所有 $g$ 都成立，$D$ 的条目在 Galois 不动域 $k$ 中；其行列式非零，所以 $D\in\operatorname{GL}_m(k)$。反向若 $D\in\operatorname{GL}_m(k)$，则 $g(D)=D$，因此
+$$
+ (QD)g(QD)^{-1}=QD\,D^{-1}g(Q)^{-1}=Qg(Q)^{-1}=P_g .
+$$
+所以所有解组成对右乘 $\operatorname{GL}_m(k)$ 封闭且传递的集合。
+
+</div>
+
+## 第五十五章题解
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+由定义
+$$
+ (u_g u_h)u_t=\alpha(g,h)\alpha(gh,t)u_{ght}.
+$$
+另一方面，
+$$
+ u_g(u_hu_t)=u_g\alpha(h,t)u_{ht}
+ =g(\alpha(h,t))u_g u_{ht}
+ =g(\alpha(h,t))\alpha(g,ht)u_{ght}.
+$$
+第二步用的就是实施关系 $u_g l=g(l)u_g$。由基元线性无关，结合律当且仅当两侧系数相等。若 $\alpha(h,t)$ 不在 $g$ 的不动域中，那么 $g(\alpha(h,t))$ 与 $\alpha(h,t)$ 不相等，故一般不能省略这一作用。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+归一化迫使所有包含单位指标的取值为一，只剩 $\alpha(\sigma,\sigma)=a\in L^\times$。三元组 $(\sigma,\sigma,\sigma)$ 的上循环方程为
+$$
+ a\cdot\alpha(1,\sigma)=\sigma(a)\cdot\alpha(\sigma,1),
+$$
+即 $\sigma(a)=a$，所以 $a\in k^\times$。反过来任意这样的 $a$ 均满足所有上循环方程：三个非单位指标的情形刚验证，含单位的情形由归一性直接成立。若为上边界 $\alpha=\delta b$，则 $b_1=1$，故 $a=b_\sigma\sigma(b_\sigma)=N_{L/k}(b_\sigma)$。反向若 $a=N(c)$，取 $b_1=1,b_\sigma=c$，其上边界恰给指定的 $\alpha$。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+系数 $\pm1$ 在底域中，故所有 Galois 自同构均固定它们。两侧上循环方程的指数分别为
+$p_1q_2+(p_1+q_1)r_2$ 与 $q_1r_2+p_1(q_2+r_2)$，在 $\mathbb F_2$ 中完全相同，且任一因子为零向量时系数为一，所以是归一化二阶上循环。对 $p=(1,0),q=(0,1)$，
+$$
+ u_pu_q=-u_{(1,1)},\qquad u_qu_p=u_{(1,1)}.
+$$
+特征不为二保证两者不同。但这只能说明代数不交换，不能推出不分裂，因为分裂的全矩阵代数通常也不交换。是否分裂还需判断该上循环是否为带 Galois 作用的上边界。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+由上循环方程在 $(g,g^{-1},g)$ 的特例给 $\alpha(g,g^{-1})=g(\alpha(g^{-1},g))$。所以
+$$
+ \begin{aligned}
+ (\alpha(g^{-1},g)^{-1}u_{g^{-1}})u_g&=1,\\
+ u_g(\alpha(g^{-1},g)^{-1}u_{g^{-1}})
+ &=g(\alpha(g^{-1},g))^{-1}\alpha(g,g^{-1})=1.
+ \end{aligned}
+$$
+这就是 $u_g$ 的双侧逆元。然后由 $u_g l=g(l)u_g$ 右乘该逆，得 $u_g l u_g^{-1}=g(l)$。若 $g\ne1$，存在 $l$ 使 $g(l)\ne l$，所以 $u_g$ 不会与全部 $L$ 元素交换，不在其中心化子中。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+记 $u=u_\sigma$。由 $u^2=\alpha(\sigma,\sigma)u_{\sigma^2}$，继而
+$$
+ u^3=\alpha(\sigma,\sigma)\alpha(\sigma^2,\sigma)u_1
+     =a.
+$$
+两因子非零，所以 $a\in L^\times$。因为 $u^3$ 是 $u$ 的幂，$u$ 与 $u^3=a$ 交换；而实施关系给 $ua=\sigma(a)u$，故 $(a-\sigma(a))u=0$。$u$ 可逆，推出 $a=\sigma(a)$，即 $a\in k^\times$。
+
+</div>
+
+## 第五十六章题解
+
+<div data-mb-solution="ch56-ex01-answer" data-mb-for="ch56-ex01">
+
+对简单张量 $d=x\otimes y$，直接求
+$$
+ \begin{aligned}
+ \pi_t((g\otimes g)d)
+ &=g(x)\,t(g(y))
+ =g(x\, (g^{-1}tg)(y))\\
+ &=g(\pi_{g^{-1}tg}(d)).
+ \end{aligned}
+$$
+两边对 $d$ 都可加，且经底域标量乘法相容，故等式在全部 $D=L\otimes_k L$ 成立。若 $d=e_1$，右边为一当且仅当 $g^{-1}tg=1$，即 $t=1$；其他坐标为零。因此 $(g\otimes g)e_1=e_1$，即使 $G$ 非交换也如此。
+
+</div>
+
+<div data-mb-solution="ch56-ex02-answer" data-mb-for="ch56-ex02">
+
+由实施关系可知 $w_h^{-1}w_k$ 的共轭在 $D$ 上实施 $(h^{-1}k)\otimes\operatorname{id}$，故
+$$
+ (w_h^{-1}w_k)e(w_h^{-1}w_k)^{-1}=e_{h^{-1}k}.
+$$
+若 $h\ne k$，$e$ 与 $e_{h^{-1}k}$ 正交，所以 $e w_h^{-1}w_k e=0$。若 $h=k$，中间乘积就是单位，从而 $e w_h^{-1}w_k e=e$。代入定义得到
+$$
+ E_{gh}E_{kl}=w_g e(w_h^{-1}w_k)e w_l^{-1}
+             =\delta_{h,k}w_g e w_l^{-1}=\delta_{h,k}E_{gl}.
+$$
+这个计算只用 $w_h^{-1}w_k$ 的共轭作用与可逆性；即便 $w_gw_h$ 和 $w_{gh}$ 相差非零 $L$ 系数，结论仍成立，因为该系数不影响它们在 $D$ 上的共轭自同构。
+
+</div>
+
+<div data-mb-solution="ch56-ex03-answer" data-mb-for="ch56-ex03">
+
+若 $[C(\alpha)]=[C(\beta)]$，由乘法公式与逆上循环给 $[C(\alpha\beta^{-1})]=[k]$。于是 $C(\alpha\beta^{-1})$ 分裂，按上边界分裂判据，存在 $b:G\to L^\times$ 使 $\alpha\beta^{-1}=\delta b$。所以 $\alpha=\beta\,\delta b$。在 $C(\beta)$ 中将实施元 $u_g$ 改成 $b_g u_g$，恰实现乘法系数 $\alpha$，从而给从 $C(\alpha)$ 到 $C(\beta)$ 的保单位同构，且固定内部子域 $L$。各个新实施基只是原基乘非零标量，故映射确为线性双射。
+
+</div>
+
+<div data-mb-solution="ch56-ex04-answer" data-mb-for="ch56-ex04">
+
+令 $b_g=\det P_g\in L^\times$，则 $b_1=1$。由于行列式与域自同构相容，对给定矩阵等式取行列式得到
+$$
+ b_g\,g(b_h)=\alpha(g,h)^m\,b_{gh}.
+$$
+所以 $\alpha(g,h)^m=b_g g(b_h)/b_{gh}=(\delta b)(g,h)$，即 $\alpha^m$ 是上边界，故对应的上同调类的阶整除 $m$。原 Brauer 类是 $[C(\alpha^{-1})]$，与 $[C(\alpha)]$ 的阶相同；由二阶上同调分类，其阶也整除 $m$。
+
+</div>
+
+<div data-mb-solution="ch56-ex05-answer" data-mb-for="ch56-ex05">
+
+记 $n=|G|$。对上循环方程
+$\alpha(g,h)\alpha(gh,t)=g(\alpha(h,t))\alpha(g,ht)$
+中的 $t$ 遍历全群求乘积，左边成为 $\alpha(g,h)^n b_{gh}$。右边的首因子乘积为 $g(b_h)$，而 $t\mapsto ht$ 是 $G$ 的双射，所以后因子乘积为 $b_g$。故
+$$
+ \alpha(g,h)^n b_{gh}=g(b_h)b_g,\qquad
+ \alpha^n=\delta b .
+$$
+归一性保证 $b_1=1$，这确为归一化上边界。因此整个相对 Brauer 群的每个元素的阶都整除 $n$。结合前一题，给定被 $L$ 分裂的次数 $m$ 的中心单代数，其类的阶同时整除 $m$ 与 $n$；若二者互素，则类为单位，所以原代数在底域上已经分裂。
 
 </div>

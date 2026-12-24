@@ -1384,3 +1384,269 @@ $$
 **解 26.5。** 在起始角 $\theta_0$ 令 $u(\theta_0)=v(\theta_0)=0$，比较次数仍给 $u'=U$ 与 $v'=(u^2)'+W$。因 $U$ 为 $2\pi$ 周期函数且全圈平均为零，$u(\theta_0+2\pi)=0$，所以 $u^2$ 的边界贡献不论从何处起算都为零。$W$ 也是 $2\pi$ 周期的，故 $\int_{\theta_0}^{\theta_0+2\pi}W=\int_0^{2\pi}W$。这个值就是同一半径坐标下的三次返回系数，结论成立。
 
 </div>
+
+## 第二十七章
+
+[返回第二十七章习题](27_flip_bifurcation_and_signed_cubic_second_iterate.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1。** 直接代入给
+$$
+f_0(f_0(x))=-(-x+x^2)+(-x+x^2)^2=x-2x^3+x^4.
+$$
+因此三次系数为 $-2$，相应的 $C=1$，也与 $a=1,b=0$ 给出的一致。对所给含参数映射，过零乘子正是 $-(1+\mu)$，定理 27.2 适用，所以 $\mu>0$ 一侧有局部小二周期并且吸引，$\mu<0$ 一侧在零附近没有非零二周期。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2。** 令 $x=\sqrt\mu$。此时 $x^3=\mu x$，所以 $f_\mu(x)=-x$；映射是奇函数，故再走一步返回。两点的导数同为 $-(1+\mu)+3\mu=-1+2\mu$，因此两步乘子是
+$$
+(-1+2\mu)^2=1-4\mu+4\mu^2.
+$$
+这里 $a=0,b=1,C=1$，两点恰为 $\pm\sqrt{\mu/C}$，乘子的一阶项也与定理给出的 $1-4\mu$ 相同；在充分小的正 $\mu$ 下，它的模小于一。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3。** 对 $\mu<0$，设 $x=\sqrt{-\mu}$。因 $x^3=-\mu x$，有 $f_\mu(x)=-x$，奇对称使两点互换。两点处的导数是 $-(1+\mu)-3(-\mu)=-1+2\mu$，其绝对值大于一，故两步乘子大于一、轨道排斥。原固定点的导数为 $-(1+\mu)$，对充分小的负 $\mu$ 模小于一，因此吸引。两者在同一侧却有相反稳定性，与 $C=-1$ 的次临界翻转分岔相符。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4。** 两个映射的二次系数均为 $a=2$，所以二次迭代的翻转系数分别为 $C=-3+4=1$ 和 $C=-5+4=-1$。临界二次迭代分别有展开 $x-2x^3+O(x^4)$ 和 $x+2x^3+O(x^4)$。第一个在 $\mu>0$ 出现吸引的小二周期，第二个在 $\mu<0$ 出现排斥的小二周期。符号由 $b+a^2$ 决定，不由同为负号的原三次系数单独决定。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5。** 要求 $f_\mu(x)=-x$ 得 $x(x^4-\mu)=0$。所以当 $\mu>0$，奇对称给出二周期 $\{\mu^{1/4},-\mu^{1/4}\}$。两点处导数同为 $-(1+\mu)+5\mu=-1+4\mu$，两步乘子为 $1-8\mu+16\mu^2$，故在充分小的正参数下吸引。这里 $a=b=0$，定理的非退化假设失败；在临界参数，二次迭代首个非线性项是 $-2x^5$ 而非三次项。平衡一次参数项和五次项，本例给四次根而非平方根。
+
+</div>
+
+## 第二十八章
+
+[返回第二十八章习题](28_rotation_equivariant_map_invariant_circles_and_phase.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1。** 令 $\rho=1$ 得 $s_*=\mu/2$，所以 $r_*=\sqrt{\mu/2}$。径向乘子为 $1+2s_*(-2)=1-2\mu$；圆周转角为 $\theta_0+s_*/2=\theta_0+\mu/4$。改变角速度对 $s$ 的系数只改变最后一个量，既不改变正固定半径，也不改变该半径处的径向乘子。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2。** 正固定半径满足 $s_*=-\mu>0$，所以在负参数一侧出现。若 $0<r<r_*$ 且参数足够小，则 $0<1+\mu+r^2<1$，故半径向内减小并继续小于 $r_*$；其极限只能是零。若 $r>r_*$ 且仍在考虑的局部邻域，则半径增加，离开圆。圆处的乘子 $1+2s_*=1-2\mu>1$，因此排斥；原点的 $1+\mu$ 小于一且近一，故吸引邻近半径。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3。** 两个正参数都给 $s_*=\mu$，径向乘子精确为 $1-2\mu$，模均小于一。圆上的角比是 $1/6+\mu$。当 $\mu=1/30$，该比等于 $1/5$，圆上每点最小周期为五；当 $\mu=\sqrt2/100$，角比无理，圆上没有周期点，所有正向轨道都稠密。看起来同是一个吸引圆，但只靠径向数据无法区分这两种圆上运动。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4。** $\Omega=\theta_0+\beta r_*^2$，故每步的转角偏差满足
+$$
+|\omega(\mu,r_j^2)-\Omega|
+=|\beta||r_j-r_*|(r_j+r_*)
+\le 2R|\beta|q^j|r_0-r_*|.
+$$
+从 $j=0$ 求和给
+$$
+|\Phi-\theta_{\mathrm{init}}|
+\le\frac{2R|\beta|}{1-q}|r_0-r_*|.
+$$
+此处 $\theta_{\mathrm{init}}$ 指初始状态角的实数提升，不必等于转角公式中的常数 $\theta_0$。估计基于一条固定提升；改以相差 $2\pi$ 整数倍的提升，会把双方相位同时平移同一个量。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5。** 两者在 $s=0$ 时的径向因子为 $1+\mu$、角度都为 $\pi/2$，所以在原点的线性化都是复乘法 $z\mapsto(1+\mu)i z$。不变圆同为 $r_*=\sqrt\mu=1/10$。第一模型的圆周转角比恒为 $1/4$，每点有最小周期四；第二模型在该半径角比为 $1/4+\sqrt2/100$，是无理数，故无周期点且各轨道稠密。原点的线性化没有记录角度对半径平方的响应。
+
+</div>
+
+## 第二十九章
+
+[返回本章习题](29_stuart_landau_isochrons_and_asymptotic_phase.md#习题)。
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** $r_*=2$，圈上频率 $\Omega=\omega-\beta\alpha=5-2=3$。式 (29.2) 给 $r(t)^2=4/(1+3 e^{-8t})$。初始相位 $0-\tfrac12\log(1/2)=\tfrac12\log2$，在连续分支上
+$$
+ \theta(t)-3t=\tfrac12\log2+\tfrac12\log(r(t)/2).
+$$
+因 $r(t)\to2$，所得极限是 $\tfrac12\log2$。半径误差趋零，但对着原来在角度零的圈上振子，依旧留下这一笔相位。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 第一初值已经在圈上，相位为零。第二初值 $\log(r/r_*)=1/\beta$，相位为 $-1$ 弧度（模 $2\pi$）。两者的相位都以 $\Omega$ 增加。后一个半径终会回到 $r_*$，其极角相对第一条圈上轨迹趋于 $-1$ 弧度的差，不能靠相同的初始极角互相消掉。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 外推改变相位 $-2\log(11/10)<0$；里推改变相位 $-2\log(9/10)>0$。它们的和为 $-2\log(99/100)>0$，所以不是互为相反数。它们在线性近似中分别为 $-1/5,+1/5$，不对称来自对数的二阶及更高项。这也区分“偶极的两个扰动方向”与“两个精确有限大小的相位改变量”。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** $(g(r)-g(1))/f(r)=-[u+v(r-1)]/\kappa$，在 $r=1$ 连续延为 $-u/\kappa$。从 $1$ 积到 $r$ 后按式 (29.5) 取负，得到
+$$
+ \Theta=\theta+\frac{u}{\kappa}(r-1)+\frac{v}{2\kappa}(r-1)^2 \pmod{2\pi}.
+$$
+沿轨迹直接微分，径向修正的导数为 $-(u+v(r-1))(r-1)$，恰消角速度高于 $\Omega$ 的两项，故 $\dot\Theta=\Omega$。径向解 $r(t)=1+(r(0)-1)e^{-\kappa t}$ 也表明修正最后趋零。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 随便取 $r_j=r_*/j>0$，两列角分别设为 $\theta_j^{(1)}=\beta\log(r_j/r_*)\pmod{2\pi}$ 与 $\theta_j^{(2)}=\theta_j^{(1)}+\pi$。两列点在平面上都趋向原点，但相位分别恒为 $0,\pi$，其圆值 $e^{\mathrm i\Theta}$ 分别趋 $1,-1$，所以不能定义一个共同的连续极限。在正半径区，极角对应的圆值和 $\log r$ 均合法；原点本身是走不到周期圈的平衡点，不在这个相位函数的定义域内。
+
+</div>
+
+## 第三十章
+
+[返回本章习题](30_adjoint_phase_response_and_finite_time_forcing.md#习题)。
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** $\theta=0$ 时 $e_r=(1,0)$、$e_\theta=(0,1)$，所以 $Z=(-1/2,1/2)^{\mathsf T}$。大小均为 $\varepsilon$ 时，向右的推移给 $-\varepsilon/2+O(\varepsilon^2)$，向上的给 $\varepsilon/2+O(\varepsilon^2)$。前者主要改变半径，仍通过后续角速差影响相位；后者在线性阶直接对应切向极角变化。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 径向求导时极基不变，故 $DF\,e_r=f'(r_*)e_r+(g(r_*)+r_*g'(r_*))e_\theta$。切向单位求导对应 $r_*^{-1}\partial_\theta$；因 $f(r_*)=0$，得 $DF\,e_\theta=-g(r_*)e_r$。由 $f'(r_*)=-2\alpha$、$r_*g'(r_*)=-2\beta\alpha$，在移动的极基上
+$$
+ DF=\begin{pmatrix}-2\alpha&-\Omega\\\Omega-2\beta\alpha&0\end{pmatrix}.
+$$
+于是 $DF^{\mathsf T}Z=(\Omega e_r+\beta\Omega e_\theta)/r_*$。而 $\dot e_r=\Omega e_\theta,\ \dot e_\theta=-\Omega e_r$，直接对 $Z=(e_\theta-\beta e_r)/r_*$ 求导正好是该值的相反数。验算时要微分移动的基，不能只看到 $Z$ 的两个极基系数在圈上恒定。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** 令 $Z(0)=(u,v)^{\mathsf T}$，$M^{\mathsf T}Z(0)=Z(0)$ 给 $u/2-v/4=u$，即 $u=-v/2$，第二行自动满足。归一化 $Z(0)^{\mathsf T}2e_2=1$ 给 $v=1/2$，故向量为 $(-1/4,1/2)^{\mathsf T}$。单周期条件只给一维左固定空间，归一化负责确定长度与符号。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** 相位差为零时 $(\sin,\cos)=(0,1)$，系数为 $-\beta T/(2r_*)$；相位差为 $\pi/2$ 时则为 $-T/(2r_*)$。若 $\beta=0$，第一种为零，第二种仍非零，因为输入的横分量和瞬时切向敏感方向在一周上的乘积平均不同。这个比较是对同样长度、同样强度的输入，只改其开始相位。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** $Z(t)\cdot e_x=(-\sin(\Omega t)-\beta\cos(\Omega t))/r_*$。两项在整周积分都为零，故整周一阶系数为零；在前半周，余弦积分仍零，正弦积分是 $2/\Omega$，所以一阶系数为 $-2/(\Omega r_*)$。整周的一阶为零，只说整周相位误差是 $O(\varepsilon^2)$，不能推出真实扰动下严格等于零；扰动轨迹到第二阶已经不再沿原圈同一位置走。
+
+</div>
+
+## 第三十一章
+
+[返回第三十一章习题](31_periodic_averaging_primitives_and_slow_time_errors.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解。** $F_s=sg$、$A=g$，所以 $B=T^{-1}\int_0^T s\,Dg\,g\,ds=(T/2)Dg\,g$；由 (31.3) 得 $C=0$。$B$ 来自沿一阶速度 $\epsilon g$ 走了一小段后，速度已随状态改变；原方程和慢方程本来就是同一个自治方程，不能把这部分位移再加一遍。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解。** 两个时刻的场分别是 $a(s)g,a(r)g$，其交换差是 $a(s)a(r)Dg\,g-a(r)a(s)Dg\,g=0$，故 $C=0$。平均 $A=2g$。记 $\Phi_g(u,v)$ 为 $g$ 的自治流，则原解是
+$$
+    x(t)=\Phi_g\bigl(\epsilon(2t+\sin t),x_0\bigr),
+           \qquad y(t)=\Phi_g(2\epsilon t,x_0).
+$$
+链式法则验证第一个参数时钟的导数为 $\epsilon(2+\cos t)$。当 $t=2\pi n$，额外的 $\epsilon\sin t$ 消失，两种读数精确相等。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解。** 先横移再剪切，从 $(x,z)$ 出发先到 $(x+\epsilon,z)$，再到 $(x+\epsilon,z+\epsilon x+\epsilon^2)$。反序先到 $(x,z+\epsilon x)$，再到 $(x+\epsilon,z+\epsilon x)$。两者一阶平均都是 $A=(1/2,x/2)$，且 $DA\,A=(0,1/4)$。按 (31.2)，正序的 $B=(0,1/2)$，反序的 $B=0$；由于 $T=2$，
+$$
+               C_+=(0,1/4),\qquad C_-=(0,-1/4).
+$$
+也可直接解慢方程：一圈竖直的一阶平均流自身积出 $\epsilon x+\epsilon^2/2$，修正项再加或减 $\epsilon^2/2$，故分别匹配两个精确返回。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解。** 场与状态无关，因此 $A=1$、$B=C=0$，$y(t)=x_0+\epsilon t$。真解多一项 $\epsilon\sin t$；例如在 $t=\pi/2$ 差恰为 $\epsilon$。在第 $n$ 圈内，$F_s=s+\sin s$，故 $W_s=\sin s$。式 (31.6) 给 $\widetilde x(t)=y(t)+\epsilon\sin s=x_0+\epsilon(t+\sin t)$，在这例里精确还原，包括整圈之间的时刻。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解。** 每一步先比较以两种初值走原映射的输出，再加同初值下两种映射的差。得到 $d_{n+1}\le e^{\epsilon LT}d_n+K_1\epsilon^3$。因此
+$$
+   d_n\le e^{\epsilon LTn}(K_0\epsilon^2+nK_1\epsilon^3)
+        \le e^{LH}(K_0+K_1H/T)\epsilon^2 .
+$$
+若初差只有 $O(\epsilon)$，同样递推通常只能给 $O(\epsilon)$，在 $n=0$ 就不能保证 $O(\epsilon^2)$；例如取 $f=0$，初差会原样保持。
+
+</div>
+
+## 第三十二章
+
+[返回第三十二章习题](32_forced_phase_locking_and_return_map_tongues.md#习题)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解。** 固定 $\phi$，以 $\theta=t+\phi$ 代入。第一项的乘积
+$$
+  2A\sin(t+\phi)\cos(t+\psi)
+     =A\sin(2t+\phi+\psi)+A\sin(\phi-\psi)
+$$
+在整周期只剩第二项。新增项 $B\sin(t+\phi)\cos(2t)$ 用乘积化和差可拆成频率 $3$ 与 $-1$ 的正弦，两项整周期平均都为零。因此 $\bar G=\delta+A\sin(\phi-\psi)$。相位延迟平移锁定相位，二倍频项对这一模型的一阶平均不贡献；并不保证其高阶影响为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解。** $\sin\phi=-1/2$ 给 $\phi=-\pi/6$ 与 $7\pi/6$，模 $2\pi$ 计。两处的平均导数分别为 $+\sqrt3 A/2$、$-\sqrt3 A/2$，所以前者排斥、后者吸引。由 (32.2) 及真实根至对应平均根相距 $O(\epsilon)$，
+$$
+       P_\epsilon'=1+\pi\sqrt3 A\epsilon+O(\epsilon^2)
+       \quad\text{或}\quad
+       1-\pi\sqrt3 A\epsilon+O(\epsilon^2)
+$$
+分别对应两根。这里正负号决定的是映射重复应用时的局部稳定性，而不是相位轨道每一刻是否单调靠近。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解。** 慢时间中瞬时速度为 $2A+A\sin\Phi$，最小是 $A>0$。由 (32.5)，一圈耗时 $2\pi/\sqrt{4A^2-A^2}=2\pi/(\sqrt3 A)$，所以平均漂移速度为 $\sqrt3 A$，严格小于 $2A$ 且为正。时间平均速度不是在相位上对速度作算术平均；慢段走得久，故一圈的时长由速度倒数的积分决定。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解。** 临界相位可取 $\phi_*=3\pi/2$。有 $\bar G_\phi=A\cos\phi_*=0$，$\bar G_{\phi\phi}=-A\sin\phi_*=A>0$，确是最小值刚触零。按变量顺序 $(\delta,\phi)$，在 $\epsilon=0$ 的 Jacobian 为
+$$
+      \begin{pmatrix}D_\delta&D_\phi\\
+                     D_{\phi\delta}&D_{\phi\phi}\end{pmatrix}
+        =\begin{pmatrix}1&0\\0&A\end{pmatrix},
+$$
+行列式 $A$ 不为零。因此可同时随 $\epsilon$ 局部解出临界失谐与临界相位；这是边界有光滑修正的证据，不是说修正一定为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解。** 从 $\phi_0$ 出发，$\phi(t)=\phi_0+\epsilon[ct+b(1-\cos t)]$。所以返回映射为 $P_\epsilon(\phi_0)=\phi_0+2\pi\epsilon c$，摆动项完全消失。若 $c\ne0$，它在实数提升上没有固定点，所以按本章的一对一锁定定义不锁定；即使选参数使圆上看起来走完整数圈才回同一点，提升的非零位移也仍表示额外绕圈。一个周期内摆动的大小没有改变这个判断。
+
+</div>

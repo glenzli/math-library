@@ -17,6 +17,20 @@
 8. [只看地面会漏掉种子库：两阶段更新的全局平衡](08_plant_seed_bank_threshold_and_monotone_comparison.md)
 9. [植物与食草动物的闭轨和周期平均](09_plant_grazer_closed_orbits_and_period_averages.md)
 10. [资源受限时的共存阈值与衰减](10_limited_plant_growth_and_grazer_persistence.md)
+11. [植物变多了，食草动物和植物为什么反而更难稳住](11_saturating_grazing_and_local_stability_thresholds.md)
+12. [能证明共存收敛的一段参数区，为什么比局部稳定区窄](12_lyapunov_windows_for_saturating_plant_grazer_models.md)
+13. [同时沿时间与龄期往前走：植物出生更新与 Euler–Lotka 方程](13_continuous_plant_age_transport_and_euler_lotka.md)
+14. [每次清点的总量在变，龄期比例为何能趋稳](14_stable_plant_age_profiles_and_fertility_delays.md)
+15. [普通植物斑块的有限占据链与平均吸收时间](15_finite_plant_patch_occupancy_and_absorption_times.md)
+16. [占据比例的大数近似及不能交换的长时极限](16_plant_patch_density_limits_and_noncommuting_time_limits.md)
+17. [有限片草地组成连通图后，非线性平衡如何确定](17_diffusive_plant_patch_graph_and_logistic_equilibrium.md)
+18. [图拉普拉斯变强时，怎样理解零态阈值与均匀化](18_plant_patch_migration_threshold_and_fast_mixing.md)
+19. [中性 Wright–Fisher 漂变和固定概率](19_neutral_wright_fisher_drift_and_fixation.md)
+20. [中性 Moran 吸收时间与时间尺度](20_neutral_moran_harmonic_absorption_and_time_scales.md)
+21. [向过去追踪等机会抽样：谱系分块与 Kingman 合并极限](21_neutral_sampling_ancestral_partitions_and_kingman_limit.md)
+22. [随机合并树的高度、总枝长与后裔数分布](22_neutral_random_genealogical_trees_and_branch_size_lengths.md)
+23. [中性合并中的随机终止标记与 Ewens 分块分布](23_neutral_marked_coalescence_freezing_and_ewens_partitions.md)
+24. [随机标签分块的数目、大小频率与 Poisson 极限](24_ewens_block_counts_factorial_moments_and_poisson_limits.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -33,3 +47,9 @@
 5. 模型识别与近期生态数学研究
 
 第七章比较单种植物离散增长的饱和与交替反馈；第八章用上下轨道证明带种子库的两阶段非线性全局平衡。
+
+第十一章将饱和摄食的共存阈值与局部失稳阈值分开；第十二章以加权下降量证明全局收敛窗口，并核对边界与散度。
+
+第十五章以有限植物斑块占据链证明吸收时间有限并给精确递推；第十六章区分均值方差修正与确定性方程，建立有限时窗误差和长时极限次序差异。
+
+第十九章建立中性 Wright–Fisher 抽样链、异质度衰减与固定概率；第二十章求中性 Moran 精确调和吸收时间并比较两链的二阶时间尺度。

@@ -31,6 +31,27 @@
 22. [水位上升以后，岛屿和孔洞的平均差怎样算](22_excursion_euler_characteristic_on_flat_torus.md)
 23. [固定高斯水平的共面积长度公式](23_gaussian_level_length_by_conditioned_coarea.md)
 24. [球谐等高线长度与大圆 Crofton 公式](24_spherical_harmonic_level_length_and_great_circle_crofton.md)
+25. [球面的弯曲在超阈集合里留下哪一项](25_spherical_harmonic_excursion_euler_characteristic.md)
+26. [球面上的峰、谷、鞍各有多少，它们出现在哪些高度](26_spherical_harmonic_critical_counts_and_heights.md)
+27. [独立撒下两个点，它们相距很近的概率由什么决定](27_uniform_point_pair_distances_and_boundary_correction.md)
+28. [穿过两个随机内点的直线，为什么格外偏爱长弦](28_pair_selected_chords_and_beta_separation.md)
+29. [随机三角形的面积与 Sylvester 四点问题](29_random_triangles_in_polygons_and_sylvester_four_points.md)
+30. [圆盘随机三角形与面积平方的协方差公式](30_disk_triangle_mean_and_random_simplex_covariance.md)
+31. [高斯单纯形的体积为什么是一串独立长度的积](31_gaussian_simplex_volumes_and_chi_products.md)
+32. [高斯单纯形体积取对数后，为什么只波动到对数尺度](32_log_gaussian_simplex_volume_and_fluctuations.md)
+
+33. [球面中心超平面格与面积偏倚](33_central_hyperplane_chambers_and_cell_bias.md)
+34. [球面脚下格的面积首项与平面 Beta 分布](34_spherical_zero_cell_angles_and_asymptotics.md)
+35. [把高斯点投到一只锥上，最后会落在哪一维的面](35_gaussian_faces_and_conic_intrinsic_volumes.md)
+36. [不必真是子空间，也能用高斯投影量出一个平均维数](36_statistical_dimension_and_face_dimension_variance.md)
+37. [单位球面上一只小球冠，面积怎样区分弧长和弦长](37_spherical_cap_measures_and_short_chords.md)
+38. [从整把随机点里挑出最近的一对，为什么距离尺度会变](38_spherical_closest_pairs_and_poisson_forest_bounds.md)
+
+39. [整张单位球面最大的空帽，为什么比固定中心的最近距离多出一个对数](39_spherical_random_covering_radius_and_empty_caps.md)
+40. [撒点密度不均匀时，最大的几何空洞究竟由哪里决定](40_manifold_random_coverings_density_minimum_and_deterministic_nets.md)
+
+41. [从一个指定位置寻找第几个近邻，为什么出现 Beta 与 Gamma 两种分布](41_manifold_nearest_neighbor_beta_gamma_limits.md)
+42. [用同一批随机样本逼近所有位置，平均最近距离是否也有确定常数](42_random_quantization_distortion_covariance_and_strong_limit.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -49,3 +70,9 @@
 第二十一章由局部高斯回归和面积公式数平面峰、谷与鞍；第二十二章对平坦环面的带符号阈上临界点求欧拉示性数，并区分该期望与最大值越界概率。
 
 第二十三章固定高斯水平，按一个系数用共面积公式取长度；第二十四章求球谐水平长度，用大圆交点复算。
+
+第三十一章先处理共顶点差分的协方差，再用独立正交长度算出高斯单纯形体积的幂矩；第三十二章用对数 Gamma 的累积量求出对数方差和高维正态极限。
+
+第三十九、四十章以球面分离网与空冠负相关给随机覆盖半径的精确对数常数、几乎处处及矩收敛，再推广至紧流形连续密度，确立最小密度主项、零密度支撑差别和确定性网覆盖尺度。
+
+第四十一章用小球质量变换，从 Beta 次序统计得到固定近邻的 Gamma 尺度及全部正阶距离矩；第四十二章以空球重叠控制随机量化的方差，证明平均误差的几乎处处和均方主项。

@@ -139,6 +139,66 @@
       "title": "第二十五章　胖点条件何时独立，何时把一条直线变成固定分量"
     },
     {
+      "id": "arithmetic-genus-and-plane-curve-blowups",
+      "file": "26_arithmetic_genus_and_plane_curve_blowups.md",
+      "title": "第二十六章　算术亏格如何记下吹起删掉的重数"
+    },
+    {
+      "id": "quadratic-cremona-maps-and-curve-degrees",
+      "file": "27_quadratic_cremona_maps_and_curve_degrees.md",
+      "title": "第二十七章　三点吹起怎样实现二次 Cremona 变换"
+    },
+    {
+      "id": "exceptional-powers-and-segre-pushforwards",
+      "file": "28_exceptional_powers_and_segre_pushforwards.md",
+      "title": "第二十八章　吹起一条曲线后，例外除子在哪一幂才留下贡献"
+    },
+    {
+      "id": "rational-maps-multidegrees-and-twisted-cubic-base",
+      "file": "29_rational_maps_multidegrees_and_twisted_cubic_base.md",
+      "title": "第二十九章　有理映射的多次数怎样扣掉基概形"
+    },
+    {
+      "id": "diagonal-chern-classes-and-projective-coincidences",
+      "file": "30_diagonal_chern_classes_and_projective_coincidences.md",
+      "title": "第三十章　两张射影映射在哪里重合"
+    },
+    {
+      "id": "jordan-fixed-point-schemes-and-local-lengths",
+      "file": "31_jordan_fixed_point_schemes_and_local_lengths.md",
+      "title": "第三十一章　一条特征线怎样占掉一个 Jordan 块的长度"
+    },
+    {
+      "id": "koszul-homology-for-regular-zeros-with-redundant-equations",
+      "file": "32_koszul_homology_for_regular_zeros_with_redundant_equations.md",
+      "title": "第三十二章　多写几条方程，Koszul 复形里会留下什么"
+    },
+    {
+      "id": "excess-top-chern-classes-from-blowups",
+      "file": "33_excess_top_chern_classes_from_blowups.md",
+      "title": "第三十三章　正维零处怎样贡献最高 Chern 类"
+    },
+    {
+      "id": "corank-one-degeneracy-and-projective-kernel-lines",
+      "file": "34_corank_one_degeneracy_and_projective_kernel_lines.md",
+      "title": "第三十四章　核线关联与余秩一的退化类"
+    },
+    {
+      "id": "corank-two-degeneracy-and-two-step-flag-pushforward",
+      "file": "35_corank_two_degeneracy_and_two_step_flag_pushforward.md",
+      "title": "第三十五章　核二平面的旗丛推前与 Porteous 行列式"
+    },
+    {
+      "id": "full-flag-pushforward-and-porteous-determinant",
+      "file": "36_full_flag_pushforward_and_porteous_determinant.md",
+      "title": "第三十六章　把核空间的完整旗逐层推回：Porteous 行列式的系数公式"
+    },
+    {
+      "id": "deeper-rank-strata-and-grassmann-incidence-cycles",
+      "file": "37_deeper_rank_strata_and_grassmann_incidence_cycles.md",
+      "title": "第三十七章　核再大一层时，什么时候关联空间仍给正确循环"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

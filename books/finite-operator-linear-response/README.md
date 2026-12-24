@@ -21,6 +21,14 @@
 13. [用两个方向的功样本估计自由能差](13_crooks_bidirectional_likelihood_and_overlap_information.md)
 14. [状态只变一点，什么测量能看得最清楚](14_symmetric_logarithmic_derivative_and_optimal_measurement.md)
 15. [哪些涨落真的能读出一次微小旋转](15_unitary_fisher_skew_information_and_quantum_variance.md)
+16. [每个方向都有最佳测量，为什么不能同时做到](16_multiparameter_sld_information_and_joint_equality.md)
+17. [单量子位的测量，能拿到哪一块矩阵信息](17_qubit_measurement_information_region_and_designs.md)
+18. [Bures 距离与密度矩阵的幅度对齐](18_bures_distance_and_amplitude_alignment.md)
+19. [Bures 的局部度量与单量子位半球](19_bures_sld_metric_and_qubit_hemisphere.md)
+20. [Bures 角距离与任意有限维的最短路径](20_bures_angle_and_aligned_amplitude_geodesics.md)
+21. [Kraus 映射下根保真度与 Bures 距离单调性](21_kraus_maps_and_root_fidelity_monotonicity.md)
+22. [把根保真度写成正矩阵变分式：最优对齐的上下界证书](22_root_fidelity_positive_matrix_variation_and_joint_concavity.md)
+23. [迹距离与根保真度的两条锐界：测量读数和二阶矩阵等号](23_trace_distance_fidelity_inequalities_and_qubit_equalities.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -29,3 +37,7 @@
 各章从所需先修与可检验的例子出发。
 
 前三章建立有限矩阵的 Gibbs 微分和变分原理；第四、五章处理因果响应、脉冲做功、等能级块与涨落耗散。第六章用交换子和正谱矩约束虚频曲线，第七章证明有限展宽谱的色散关系及其保留或失真的频率矩。展宽在这里是数学上的读取参数，不是对封闭系统另加物理衰减。第八章从有限 Gibbs 态的虚时相关得到离散虚频及其零频例外；第九章区分有限谱的精确辨识、差商秩和带误差时的近峰分辨。第十章越过线性近似，证明有限维完全被动性的判据；第十一章用两次能量测量联系功涨落、自由能和相对熵。
+
+第十六章给出多参数 SLD 信息的矩阵上界、共同取等条件及局部协方差；第十七章完全刻画满秩单量子位的局部测量信息区域。
+
+第二十章在最优幅度球面上构造任意有限维的恒速角测地线并区分弦长与路径长度；第二十一章由矩形幅度重叠界证明 Kraus 映射的根保真度单调性及可恢复的等号条件。

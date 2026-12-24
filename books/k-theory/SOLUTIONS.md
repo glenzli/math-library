@@ -1177,3 +1177,332 @@ $$
 **解。** $L$ 和 $1$ 各在两个固定点有一维纤维，因此秩对都是 $(1,1)$。忘却作用后，它们分别是普通重言子线与普通平凡线。在 $K^0(\mathbf P^1)$ 中，$L-1$ 是非零的约化生成元，亦可用它的行列式（重言子线有非零第一 Chern 类）区分两者。固定点秩忘掉了权与拼接如何配合，而普通底空间的整条线丛仍带有这项几何信息。
 
 </div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1。** 环为 $R[L]/((L-1)(L-z)(L-z^2))$，其中 $R=\mathbb Z[z,z^{-1}]$。$N_2(L)=(L-1)(L-z)$ 在前两点的值为零，在最后一点的值为 $(z^2-1)(z^2-z)=z(z-1)^2(z+1)$。新图的两条切向权是 $z^{-2},z^{-1}$，故 Thom 类的原点值为 $(1-z^2)(1-z)=(z-1)^2(z+1)$。两值确实差单位 $z$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2。** 第一层 $a_0=1$。第二层 $a_1=(z^2-1)/(z-1)=z+1$。第三层的剩余量为
+$$
+z^4-1-(z+1)(z^2-1)=(z^2-1)(z^2-z).
+$$
+所以 $a_2=1$。插回 $1+(z+1)(L-1)+(L-1)(L-z)=L^2$，三个限制与题目吻合。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3。** 每个齐次坐标同时乘了公共标量 $\eta(t)$，不会改变射影点，故底作用不变。重言丛的纤维是在环境表示里选出的一条线，环境表示现在张量了角色线 $\mathbb C_\eta$，所以纤维作用也张量该角色，新类为 $\eta L$。新关系为 $\prod_i(\eta L-\eta w_i)=\eta^{n+1}\prod_i(L-w_i)=0$；系数 $\eta^{n+1}$ 是单位，两者等价。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4。** $E_i(w_j)=1$ 当 $i=j$，其余为零。因此其平方、交叉乘积和求和分别有与 $E_i,0,1$ 相同的固定点值。定位后固定点限制是同构，得三组关系。若 $n\ge1$，在原环想要一个只在 $i$ 点为一的类，沿 $i$ 与任意另一点的差就要求某个 $w_i-w_j$ 整除一；但赋值所有角色为一将该差送到零，所以它不是单位。因而这些定位幂等元一般不在整数环中。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5。** 忘却作用把等变平凡丛上的每个角色还原为秩一平凡丛，也把 $L$ 送到普通重言线。于是（24.1）的基变换为 $\mathbb Z[L]/((L-1)^{n+1})$；与第十六章的普通射影空间环及生成元恰好相同，故该映射就是忘却作用。所有固定点处 $L-1$ 的虚秩都是零，但在普通射影空间的环中，$L-1$ 在 $n\ge1$ 时仍是非零元。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1。** 第一份数据正是 $L-1$ 的取值，故可实现。第二份在 $z,t$ 两权之间要求 $t-z$ 整除 $-(z-1)$；若整除，把 $t$ 赋为 $z$ 后右边应为零，但 $1-z\ne0$。因此第二份连必要的边检查都未通过。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2。** 前两值仍为零，故 $a_0=a_1=0$。新第三值为 $(z-1)(z^2-1)$，与 $N_2(z^2)=(z^2-1)z(z-1)$ 只差单位 $z^{-1}$。所以 $a_2=z^{-1}\in R$，代表为 $z^{-1}(L-1)(L-z)$。这次第三步没有遗失重复的因子。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3。** 三个指数点为 $(0,0),(2,0),(0,3)$，不共线，故从任一顶点伸出的两向量都不平行。由第 25.3 节，边因子两两互素；例如 $(2,0)$ 并非本原，不妨碍结论。所有边差在令 $z=t=1$ 时均为零，所以任取两条边，两个理想中的任意和也在该赋值下为零，不可能含一。互素在这里不等于两个理想的和为全环。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4。** 前两项是 $q^2-1,\ q^3-1$，有公共因子 $q-1$。另一方面 $(q^3-1)-q(q^2-1)=q-1$，所以任何公因子都整除 $q-1$，最大公因子正是它（差单位）。第三条是 $t-1$，指数向量 $(0,1)$ 不平行于 $(1,2)$，因此按第 25.3 节分别互素。此例只有在看实际指数方向后才能决定哪些边因子会重复。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5。** 记三权为 $a,b,c$。通分到 $\Delta=(a-b)(a-c)(b-c)$，二次数据的分子为 $a^2(b-c)-b^2(a-c)+c^2(a-b)=\Delta$，一次数据的分子为 $a(b-c)-b(a-c)+c(a-b)=0$。于是分式和分别为一、零，也就是 $x^2$、$x$ 的二次系数。每项分母都有权差，赋值所有角色为一会使分母为零；只可在合并或消去分母得到原整数环的元素后，再做这个赋值。
+
+</div>
+
+## 第二十六章　等变射影线丛的上同调，为什么能由单项式权重读出
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$m=2$ 非负，存活的都是非负指数的齐次二次单项式，且位于上同调次数零。六个单项式与权依次为
+$$
+\begin{array}{c|cccccc}
+\text{monomial}&z_0^2&z_0z_1&z_0z_2&z_1^2&z_1z_2&z_2^2\\
+\text{weight}&1&z^{-1}&z^{-2}&z^{-2}&z^{-3}&z^{-4}
+\end{array}
+$$
+因为线性坐标函数的权是对应坐标线权的逆。所以
+$$
+\chi_T(\mathcal O(2))=
+1+z^{-1}+2z^{-2}+z^{-3}+z^{-4}.
+$$
+其余上同调次数为零；将 $z$ 送到一得到维数六，等于齐次二次多项式空间的普通维数。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$\mathcal O(-3)$ 仅有全负指数 $(-1,-1,-1)$，发生在二次上同调，权为 $w_0w_1w_2=z^3$。所以其特征标为 $z^3$，维数一。$\mathcal O(-4)$ 则有三种全负指数 $(-2,-1,-1),(-1,-2,-1),(-1,-1,-2)$，对应权 $z^3,z^4,z^5$。二次的符号为正，其余次数没有上同调，所以
+$$
+\chi_T(\mathcal O(-4))=z^3+z^4+z^5.
+$$
+普通维数为三，和一般公式中的 $\binom{3}{2}=3$ 一致。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+次数零只有指标集 $\{1\}$；次数一按 $\{0,1\},\{1,2\}$ 排序；次数二只有 $\{0,1,2\}$。根据按序删除的微分式（26.2），得到复形
+$$
+0\longrightarrow\mathbb C
+\xrightarrow{\binom{1}{-1}}\mathbb C^2
+\xrightarrow{(1\ \ 1)}\mathbb C
+\longrightarrow0.
+$$
+第一映射单射，第二映射满射；第二映射的核为 $\{(a,-a):a\in\mathbb C\}$，恰是第一映射的像。因此所有上同调为零。具体单项式的权只作为这一整复形的同一表示权跟随，不改变这项正合性。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+$n=3$。$m=-1$ 处于 $[-3,-1]$，所以所有上同调都为零，Euler 数零。$m=-4$ 恰有唯一的全负指数 $(-1,-1,-1,-1)$；仅 $H^3$ 非零，维数一，Euler 数为负一。$m=-6$ 的全负指数写为 $a_i=-1-e_i$，余下的非负整数和为两，四个变量的组合数 $\binom{5}{3}=10$。因此仅 $H^3$ 维数十，Euler 数为负十。指数群位于次数三，取 Euler 数时符号为负，不能把三者都解释为全局截面维数。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+单项式原权为 $\prod_i w_i^{-a_i}$。改为新权 $\eta w_i$ 后，其权变成 $\eta^{-\sum_i a_i}\prod_i w_i^{-a_i}=\eta^{-m}\prod_i w_i^{-a_i}$。由于 Čech 微分不改变指数，整个复形及各次上同调都整体乘同一角色 $\eta^{-m}$。在非负次数公式中，每个逆权多项式都增加公共因子 $\eta^{-m}$；中间区间各群为零，当然保持；最负区间中 $\prod_i w_i$ 增加因子 $\eta^{n+1}$，而 $h_{-m-n-1}$ 增加 $\eta^{-m-n-1}$，乘积仍为 $\eta^{-m}$。这与重言线权增加 $\eta$、其幂 $L^{-m}$ 增加 $\eta^{-m}$ 的解释一致。
+
+</div>
+
+## 第二十七章　固定点分式怎样精确给出 Euler 特征标与整数配对
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+两个固定点的余切 Euler 因子分别为 $1-z^{-1}$、$1-z$。对三个类分别代入：
+$$
+\begin{aligned}
+\mathcal E(1)&=\frac1{1-z^{-1}}+\frac1{1-z}=1,\\
+\mathcal E(L)&=\frac1{1-z^{-1}}+\frac z{1-z}=0,\\
+\mathcal E(L^{-1})&=\frac1{1-z^{-1}}+\frac{z^{-1}}{1-z}=1+z^{-1}.
+\end{aligned}
+$$
+化成同一分母 $z-1$ 后立即核对各式。由上一章 $\mathcal O(0)$ 仅有一维常数截面，$\mathcal O(-1)$ 各群皆零，$\mathcal O(1)$ 仅有两个坐标函数截面，权分别为一、$z^{-1}$。故三种读数与直接 Čech 计算吻合。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$n=2,m=-5$，故负次数步骤中的 $b=-m-n-1=2$，符号为正，公共权乘积为 $z^3$。由（27.4）的负次数改写并用（27.1），
+$$
+\chi_T(\mathcal O(-5))=z^3 h_2(1,z,z^2)
+=z^3(1+z+2z^2+z^3+z^4).
+$$
+这是一个有限 Laurent 多项式，而非某一项选择展开方向时得到的无限级数。其普通维数为六，吻合上一章全部负指数的顶次上同调计数。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+记 $h_1,h_2$ 为逆权的完全齐次多项式。若 $a_0+a_1L+a_2L^2=0$，分别在第二槽与 $1,L^{-1},L^{-2}$ 配对。由（27.8）得到 $a_0=0$、$a_0h_1+a_1=0$、$a_0h_2+a_1h_1+a_2=0$，逐式给 $a_0=a_1=a_2=0$。这一推导在整数表示环内完成。设全部权为一，三变量 $h_1=3,h_2=6$，矩阵成为
+$$
+\begin{pmatrix}1&3&6\\0&1&3\\0&0&1\end{pmatrix},
+$$
+行列式为一。即使固定点分式在权一处表达出零分母，这个整矩阵仍有限且完美。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+令
+$$
+g_0=1,\qquad g_1=L^{-1}-h_1,\qquad
+g_2=L^{-2}-h_1L^{-1}+(h_1^2-h_2).
+$$
+把它们在 $(1,L^{-1},L^{-2})$ 基下的坐标作列，得到
+$$
+\begin{pmatrix}
+1&-h_1&h_1^2-h_2\\
+0&1&-h_1\\
+0&0&1
+\end{pmatrix}.
+$$
+与（27.8）的三阶矩阵相乘，结果为单位矩阵：第一列不变，第二列的最上项 $-h_1+h_1$ 相消，第三列的最上项 $h_1^2-h_2-h_1^2+h_2$ 与中间项 $-h_1+h_1$ 均相消。因此 $B(L^i,g_j)=\delta_{ij}$。这就是整配对的具体对偶基，没有用任何非单位的逆。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+所有权送一后，若 $m\ge0$，完全齐次多项式数值为 $\binom{n+m}{n}$。若 $-n\le m\le-1$，积 $(m+1)\cdots(m+n)$ 含零因子，广义二项式为零；若 $m\le-n-1$，这 $n$ 个因子皆负，取相反数后相乘为 $(-m-1)\cdots(-m-n)$，故广义二项式为 $(-1)^n\binom{-m-1}{n}$，与（26.6）最后一行一致。$n=3,m=-5$ 时，普通 Euler 数为
+$$
+\binom{-2}{3}=\frac{(-4)(-3)(-2)}{6}=-4,
+$$
+或由 $H^3$ 的维数 $\binom43=4$ 得到负四。所有权为一时，各固定点余切 Euler 因子的每个 $1-w_i/w_j$ 都为零，分式本身不能求值。必须先在分式域中合并并证明结果属于整数表示环，随后才对整 Laurent 结果实施基变换。
+
+</div>
+
+## 第二十八章　射影空间的对角线，为什么会给出整数对偶基
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+由 $L\otimes Q=\det V$ 得 $Q^\vee=L/(w_0w_1)$，这里除法表示与可逆角色 $(w_0w_1)^{-1}$ 张量。因而对角线交错和为 $1\boxtimes1-L\boxtimes L/(w_0w_1)$，$D_1=-L/(w_0w_1)$。环关系给 $L^2=(w_0+w_1)L-w_0w_1$，由 $\mathcal E(L)=0$、$\mathcal E(1)=1$ 得 $\mathcal E(L^2)=-w_0w_1$，于是 $\mathcal E(LD_1)=1$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+由（28.2）知 $D_2=e_2-e_1 L^{-1}+L^{-2}$。记 $h_m$ 为 $V^\vee$ 权的完全齐次多项式，则
+$$
+\begin{aligned}
+\mathcal E(D_2)&=e_2-e_1h_1+h_2=0,\\
+\mathcal E(LD_2)&=e_2\cdot0-e_1+h_1=0,\\
+\mathcal E(L^2D_2)&=e_2\cdot0-e_1\cdot0+1=1 .
+\end{aligned}
+$$
+第一式用 $h_1=e_1$、$h_2=e_1^2-e_2$；其余各项用 $H^*(\mathcal O(-1))=H^*(\mathcal O(-2))=0$ 与非负扭转的读数。这正是第三条整对偶基的三个坐标。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+因为第一条坐标线不等于第二条，截面值 $s$ 在商空间中非零。取一个对偶向量 $\alpha$ 使 $\alpha(s)=1$；若要同伦本身也等变，可将 $\alpha$ 在 $T$ 上平均，因为 $s$ 是固定点纤维中的不动向量，平均后仍满足该等式。令 $H$ 为左乘 $\alpha$ 的外乘算子，则
+$$
+\iota_s H(\xi)+H\iota_s(\xi)=\alpha(s)\xi=\xi.
+$$
+故纤维复形可缩，偶次表示与奇次表示的交错和为零。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+忘权后，$[Q^\vee]=3-L^{-1}$，故 $D_1=L^{-1}-3$。又 $Q$ 秩为二，由行列式序列 $\det Q=L^{-1}$，所以 $D_2=\det Q^\vee=L$。公式（28.2）给的另一个表示是 $3-3L^{-1}+L^{-2}$。乘 $L^2$ 后，它与 $L$ 的差变成 $3L^2-3L+1-L^3=(1-L)^3$，在 $\mathbb{CP}^2$ 的 K 环里为零；因 $L^2$ 可逆，两份表示相等。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+在普通 $\mathbb{CP}^1$ 上 $Q^\vee=L$，故对角线类为 $1\boxtimes1-L\boxtimes L$。沿对角线拉回得 $1-L^2=(1-L)(1+L)=2(1-L)$，因为 $(1-L)^2=0$。Euler 读数为 $2(\mathcal E(1)-\mathcal E(L))=2$。这里拉回的是由向量丛复形表示的 K 类，所以交错求和仍包括零截面上高阶外幂的项；不能把它仅当成结构层的零次普通拉回来算。
+
+</div>
+
+## 第二十九章　一个 Euler 多项式，怎样读回射影空间的整数 K 类
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+在 $-1$ 的零、一次、二次后向差分分别为 $4,\ 4-1=3,\ 4-2\cdot1+0=2$。故 $a=2+3\eta+4\eta^2$，且 $P_a=2B_2+3B_1+4B_0$。读数在这三个位置分别为四、一、零，和原数据一致。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+由（29.3），$P_{\eta^2}=B_1(k)=k+1$，$P_{\eta^3}=B_0(k)=1$；两类都含 $\eta$ 因子，秩为零。两道独立超平面截出一条 $\mathbb{CP}^1$，第三道则只留一个点。它们的结构层 Koszul 交错和分别为 $\eta^2,\eta^3$；扭转到直线上给 $k+1$，扭转到点仍给一。K 秩零的意思是在环境 $\mathbb{CP}^3$ 的一般点上没有剩余秩，不是否认直线或点上有读数。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+$Q=2+\eta$，所以 $P_Q(1)=2B_2(1)+B_1(1)=2\cdot3+2=8$。$L^{-1}=1+\eta+\eta^2$，所以 $P_{L^{-1}}(1)=3+2+1=6$（也就是 $\mathcal O(2)$ 的 Euler 数）。它们在 $k=0$ 时同为三，却分别是秩二和秩一。一般由最高次数项而不是某个单点值读取秩。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+所有这些类都有秩一，且 $\det(1+r\eta^2)$ 是平凡线丛，因为 $\eta^2=1-2L+L^2$ 的虚行列式为 $L^{-2}\otimes L^2$，再取 $r$ 次张量幂仍然平凡（$r<0$ 用对偶）。若有实际秩一丛表示这个类，它与自身行列式相同，所以类必须为 $1$。在整数基里 $\eta^2$ 非零且没有挠，因而 $r=0$；反过来 $r=0$ 由平凡线丛代表。Euler 多项式为 $B_n(k)+rB_{n-2}(k)$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+三个值为 $\binom32=3,\binom22=1,\binom12=0$。后向差分在 $-1$ 为 $3,2,1$，故系数按 $1,\eta,\eta^2$ 的次序排列为 $1,2,3$。由 $\eta^3=0$，$1+2\eta+3\eta^2=(1-\eta)^{-2}=L^{-2}$。它扭上 $L^{-k}$ 给 $\mathcal O(k+2)$，Euler 数为 $\binom{k+4}{2}$，同样覆盖负整数扭转。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** $T_{z^4}=S^4$ 是等距嵌入，核为零，值域补为 $\operatorname{span}(e_0,e_1,e_2,e_3)$，故指数为 $-4$。$T_{z^{-3}}=(S^*)^3$ 把 $e_{n+3}$ 送到 $e_n$，所以满射，核为 $\operatorname{span}(e_0,e_1,e_2)$，指数为 $3$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 先按两个算子的次序作用，若 $n\ge k$，两条路线都得到 $e_{n+j-k}$。若 $n<k$，第一条路线立即把 $e_n$ 丢掉，而直接相乘剩下 $e_{n+j-k}$ 当且仅当 $n+j\ge k$。因此差只在 $\max(0,k-j)\le n<k$ 时非零，像为互异的 $-e_{n+j-k}$，秩为 $\min(j,k)$。反过来先前移再后移，恰按 $n+j\ge k$ 决定是否有输出，因此 $(S^*)^k S^j=T_{z^{j-k}}$，差为零。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** $|a|<1$ 时，符号经 $z-ta$ 与 $z$ 作无零同伦，故指数为 $-1$。算子无核：$a=0$ 时为前移；$a\ne0$ 时从常数项开始递推，$S u=a u$ 迫使各系数为零。余核由 $S^*v=\bar a v$ 给出，向量系数为 $(1,\bar a,\bar a^2,\ldots)$ 的倍数，确实平方可和。$|a|=1$ 时符号在 $z=a$ 为零，依近似核判据不 Fredholm。$|a|>1$ 时 $S-aI=-a(I-S/a)$，由范数收敛的几何级数可求逆，指数为零。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 因子 $z-2$ 经 $t z-2$（$t$ 从一减到零）变到常数 $-2$，因为 $|tz|\le1$。因子 $z-1/3$ 经 $z-t/3$、$z+i/2$ 经 $z+it/2$ 各变到 $z$，始终不取零。因此总绕数为 $0+2+1=3$，指数为 $-3$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 乘积 $T_fT_g$ 与 $T_{fg}$ 相差紧算子，所以它的指数是 $-\operatorname{wind}(fg)=\operatorname{ind}T_f+\operatorname{ind}T_g$。因为取共轭和取倒数都令绕数变号，$T_{\bar f}$、$T_{1/f}$ 的指数同为 $-\operatorname{ind}T_f$。第一项也可由 $T_{\bar f}=T_f^*$ 得到；两算子本身一般不等。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 行列式为 $z$，故虚类为 $\beta$、指数为 $-1$。算子在 $(u,v)$ 上作用为 $(S^2u+v,S^*v)$。若输出为零，$v$ 为常数，而 $S^2u$ 常数与一次系数都为零，因此 $v=u=0$。余核是伴随的核，由 $S^{*2}a=0,a+Sb=0$，得 $a$ 是 $e_1$ 的倍数、$b$ 是 $-e_0$ 的同倍数。将右上角改为零后，核由 $(0,e_0)$ 生成，余核由 $(e_0,0),(e_1,0)$ 生成，两个维数从 $(0,1)$ 变成 $(1,2)$，指数不变。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 压缩为 $(u,v)\mapsto(u+Sv,S^*u+v)$。对任意 $v$，令 $u=-Sv$，则第一项为零，第二项等于 $-S^*Sv+v=0$。这给出一份完整 Hardy 空间大小的核；实际上第一项为零已迫使此形式。算子自伴，故值域的正交补就是同一无限维核，尤其它不可能是 Fredholm。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 原行列式相位走一圈的净增量为 $2\pi d$。现在沿原圆周走 $m$ 圈（$m<0$ 即反向），所以新绕数为 $md$，指数为 $-md$，虚类为 $md\,\beta$。$m=0$ 时 $G_m$ 为恒定可逆矩阵，指数与虚类均为零。$m=-1$ 时拼接整数和指数均取反。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 上界由投影的范数为一和 $K=0$ 得到。对任意 $\zeta$，选单位向量 $v$ 使 $\|G(\zeta)v\|=\|G(\zeta)\|_{\mathrm{op}}$。Poisson 核集中性给 $\|T_G(k_{r,\zeta}v)-k_{r,\zeta}G(\zeta)v\|\to0$；而 $k_{r,\zeta}v$ 弱趋零，故紧算子的输出范数趋零。于是 $\|T_G+K\|\ge\|G(\zeta)\|_{\mathrm{op}}$，对所有 $\zeta$ 取上确界即可。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 写 $v=v_0e_0+Sw$，其中 $w=S^*v$。加秩一项 $K(u,v)=(v_0e_0,0)$ 后，输出为 $(Su+v_0e_0,w)$。由于 $Su\perp e_0$ 且 $S$ 保范数，输出范数平方为 $\|u\|^2+|v_0|^2+\|w\|^2=\|u\|^2+\|v\|^2$。任给输出 $(a,b)$，取 $u=S^*a$、$v=a_0e_0+Sb$ 就能得到它，所以算子满射且酉。
+
+</div>

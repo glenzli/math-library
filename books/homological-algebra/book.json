@@ -144,6 +144,76 @@
       "title": "第二十九章　李括号如何改变上同调的乘积和系数"
     },
     {
+      "id": "cartan-eilenberg-resolutions-and-composite-derived-functors",
+      "file": "30_cartan_eilenberg_resolutions_and_composite_derived_functors.md",
+      "title": "第三十章　两次右导出，怎样成为同一个双复形"
+    },
+    {
+      "id": "group-extension-spectral-sequence-and-five-term-transgression",
+      "file": "31_group_extension_spectral_sequence_and_five_term_transgression.md",
+      "title": "第三十一章　群扩张里的一次类，为什么会被二次微分挡住"
+    },
+    {
+      "id": "hochschild-insertions-and-minimal-a-infinity-coordinates",
+      "file": "32_hochschild_insertions_and_minimal_a_infinity_coordinates.md",
+      "title": "第三十二章　Hochschild 边界怎样消掉一个高阶乘法"
+    },
+    {
+      "id": "a-infinity-arity-extensions-and-hochschild-obstructions",
+      "file": "33_a_infinity_arity_extensions_and_hochschild_obstructions.md",
+      "title": "第三十三章　闭的三元乘法为何还不一定能延拓"
+    },
+    {
+      "id": "pid-chain-smith-blocks-and-homotopy-classification",
+      "file": "34_pid_chain_smith_blocks_and_homotopy_classification.md",
+      "title": "第三十四章　把每条微分放进二项块：主理想整环上的链复形标准形"
+    },
+    {
+      "id": "pid-homotopy-mapping-blocks-and-square-zero-ghosts",
+      "file": "35_pid_homotopy_mapping_blocks_and_square_zero_ghosts.md",
+      "title": "第三十五章　同调不见的映射，还能被下一层看见"
+    },
+    {
+      "id": "finite-filtered-homological-perturbation-lemma",
+      "file": "36_finite_filtered_homological_perturbation_lemma.md",
+      "title": "第三十六章　微分改了一点，怎样继续消去可缩链块"
+    },
+    {
+      "id": "perturbation-zigzags-and-late-spectral-differentials",
+      "file": "37_perturbation_zigzags_and_late_spectral_differentials.md",
+      "title": "第三十七章　每次只降一层，为什么微分要等许多页才出现"
+    },
+    {
+      "id": "triple-massey-cosets-and-formality",
+      "file": "38_triple_massey_cosets_and_formality.md",
+      "title": "第三十八章　两个乘积都为零时，三重 Massey 乘积还记得什么"
+    },
+    {
+      "id": "ternary-homotopy-transfer-and-hochschild-cocycle",
+      "file": "39_ternary_homotopy_transfer_and_hochschild_cocycle.md",
+      "title": "第三十九章　固定求原像的规则，三重乘积怎样变成三元运算"
+    },
+    {
+      "id": "local-minimal-free-resolutions-and-betti-numbers",
+      "file": "40_local_minimal_free_resolutions_and_betti_numbers.md",
+      "title": "第四十章　先消去单位元：局部环的最小自由分解"
+    },
+    {
+      "id": "complete-intersection-tate-resolution-and-betti-series",
+      "file": "41_complete_intersection_tate_resolution_and_betti_series.md",
+      "title": "第四十一章　给 Koszul 关系接上偶次生成元"
+    },
+    {
+      "id": "tate-chain-operators-and-complete-intersection-yoneda-algebra",
+      "file": "42_tate_chain_operators_and_complete_intersection_yoneda_algebra.md",
+      "title": "第四十二章　Tate 分解上的收缩算子怎样给出完全交环的 Yoneda 代数"
+    },
+    {
+      "id": "yoneda-squares-and-intrinsic-quadratic-pencils",
+      "file": "43_yoneda_squares_and_intrinsic_quadratic_pencils.md",
+      "title": "第四十三章　一次类的平方留下了方程中哪些二次型"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md"
     }

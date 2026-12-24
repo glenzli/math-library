@@ -124,6 +124,136 @@
       "title": "第二十二章　对偶把反极变成转置，张量自同构把类群元挑出来"
     },
     {
+      "id": "yetter-drinfield-braiding-and-rank-one-nichols-algebras",
+      "file": "23_yetter_drinfield_braiding_and_rank_one_nichols_algebras.md",
+      "title": "第二十三章　两项交错时多出一个系数：群分次编织与秩一 Nichols 代数"
+    },
+    {
+      "id": "group-bosonization-and-ordinary-skew-primitives",
+      "file": "24_group_bosonization_and_ordinary_skew_primitives.md",
+      "title": "第二十四章　把编织藏到群元素里：玻色化与斜本原元"
+    },
+    {
+      "id": "rank-two-nichols-quantum-linear-spaces",
+      "file": "25_rank_two_nichols_quantum_linear_spaces.md",
+      "title": "第二十五章　双生成元 Nichols 代数与量子线性空间"
+    },
+    {
+      "id": "a-sixteen-dimensional-exterior-bosonization-lifting",
+      "file": "26_a_sixteen_dimensional_exterior_bosonization_lifting.md",
+      "title": "第二十六章　一个十六维提升：改了哪条关系还保留余乘"
+    },
+    {
+      "id": "rooted-forest-cut-hopf-algebra-and-flag-antipodes",
+      "file": "27_rooted_forest_cut_hopf_algebra_and_flag_antipodes.md",
+      "title": "第二十七章　从根向上保留一部分树，其余分枝怎样组成 Hopf 代数"
+    },
+    {
+      "id": "tree-automorphism-weights-and-dual-primitive-envelopes",
+      "file": "28_tree_automorphism_weights_and_dual_primitive_envelopes.md",
+      "title": "第二十八章　剪边与嫁接是对偶的，为什么还差树的对称度"
+    },
+    {
+      "id": "hoffman-block-exponential-and-shuffle-isomorphism",
+      "file": "29_hoffman_block_exponential_and_shuffle_isomorphism.md",
+      "title": "第二十九章　连续字块的指数变换怎样把普通洗牌变成合并洗牌"
+    },
+    {
+      "id": "logarithmic-primitives-and-qsym-polynomial-generators",
+      "file": "30_logarithmic_primitives_and_qsym_polynomial_generators.md",
+      "title": "第三十章　对偶中的对数本原生成元与拟对称函数的多项式结构"
+    },
+    {
+      "id": "permutation-hopf-algebra-shifted-shuffle-and-self-duality",
+      "file": "31_permutation_hopf_algebra_shifted_shuffle_and_self_duality.md",
+      "title": "第三十一章　置换的移位洗牌、切口与自对偶"
+    },
+    {
+      "id": "descent-quotient-and-inverse-descent-dual-classes",
+      "file": "32_descent_quotient_and_inverse_descent_dual_classes.md",
+      "title": "第三十二章　忘掉置换只留下降集，得到怎样的商与对偶"
+    },
+    {
+      "id": "character-universal-property-of-quasisymmetric-functions",
+      "file": "33_character_universal_property_of_quasisymmetric_functions.md",
+      "title": "第三十三章　为什么只选一个特征，就知道整个拟对称函数"
+    },
+    {
+      "id": "odd-characters-and-the-peak-hopf-subalgebra",
+      "file": "34_odd_characters_and_the_peak_hopf_subalgebra.md",
+      "title": "第三十四章　奇特征怎样筛出拟对称函数中的 Fibonacci 子代数"
+    },
+    {
+      "id": "permutation-hopf-free-generators-and-connected-blocks",
+      "file": "35_permutation_hopf_free_generators_and_connected_blocks.md",
+      "title": "第三十五章　为什么移位洗牌代数由连通排列自由生成"
+    },
+    {
+      "id": "permutation-hopf-cofree-coalgebra-and-primitive-dual-basis",
+      "file": "36_permutation_hopf_cofree_coalgebra_and_primitive_dual_basis.md",
+      "title": "第三十六章　把自由乘积取对偶，就得到能直接切块的余乘"
+    },
+    {
+      "id": "binary-search-tree-classes-and-shuffle-products",
+      "file": "37_binary_search_tree_classes_and_shuffle_products.md",
+      "title": "第三十七章　二叉搜索树类和：将不同的置换合成一个树方向"
+    },
+    {
+      "id": "tree-ideal-cuts-and-loday-ronco-hopf-algebra",
+      "file": "38_tree_ideal_cuts_and_loday_ronco_hopf_algebra.md",
+      "title": "第三十八章　二叉树的切口：祖先留在前半，剩下的林怎样洗牌"
+    },
+    {
+      "id": "nilpotent-hall-multiplication-and-flag-counting",
+      "title": "第三十九章　幂零 Hall 代数：把子空间计数变成乘法",
+      "file": "39_nilpotent_hall_multiplication_and_flag_counting.md"
+    },
+    {
+      "id": "hall-simple-subobjects-and-semisimple-polynomial-basis",
+      "title": "第四十章　Hall 的简单子对象：删哪一格、以及怎样得到整系数多项式环",
+      "file": "40_hall_simple_subobjects_and_semisimple_polynomial_basis.md"
+    },
+    {
+      "id": "lyndon-factorization-and-witt-word-counts",
+      "title": "第四十一章　Lyndon 词的唯一分解：把每个词排成一串不可再排的块",
+      "file": "41_lyndon_factorization_and_witt_word_counts.md"
+    },
+    {
+      "id": "free-lie-lyndon-brackets-and-multigraded-witt",
+      "title": "第四十二章　自由 Lie 代数的 Lyndon 括号基：首词怎样控制线性无关",
+      "file": "42_free_lie_lyndon_brackets_and_multigraded_witt.md"
+    },
+    {
+      "id": "primitive-elements-of-tensor-hopf-algebras",
+      "title": "第四十三章　张量 Hopf 代数的原始元：特征怎样改变原始方向",
+      "file": "43_primitive_elements_of_tensor_hopf_algebras.md"
+    },
+    {
+      "id": "restricted-envelopes-and-truncated-pbw",
+      "title": "第四十四章　受限包络的截断 PBW 基：把特征次幂压回 Lie 代数",
+      "file": "44_restricted_envelopes_and_truncated_pbw.md"
+    },
+    {
+      "id": "drinfeld-twists-from-abelian-subgroup-cocycles",
+      "title": "第四十五章　Drinfeld 余乘扭转：交换子群上的余循环如何改变 Hopf 结构",
+      "file": "45_drinfeld_twists_from_abelian_subgroup_cocycles.md"
+    },
+    {
+      "id": "twisted-group-algebra-coalgebra-blocks-and-tensor-equivalence",
+      "title": "第四十六章　十六维扭转群代数的余代数块与张量等价",
+      "file": "46_twisted_group_algebra_coalgebra_blocks_and_tensor_equivalence.md"
+    },
+    {
+      "id": "twisted-triangular-structure-and-symmetric-braiding",
+      "title": "第四十七章　从余乘扭转得到三角结构：不余交换的代数也能有对称的张量编织",
+      "file": "47_twisted_triangular_structure_and_symmetric_braiding.md"
+    },
+    {
+      "id": "dual-hopf-cocycle-multiplication-deformations",
+      "title": "第四十八章　有限对偶中的乘法余循环变形：扭转余乘的镜面公式",
+      "file": "48_dual_hopf_cocycle_multiplication_deformations.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

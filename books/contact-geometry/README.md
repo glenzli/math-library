@@ -27,6 +27,34 @@
 16. [沿分割线变换特征叶，哪些数据不会动](16_fixed_dividing_curves_and_euler_class.md)
 17. [一幅前投影里，交叉与尖点各记了什么账](17_front_crossings_cusps_and_classical_invariants.md)
 18. [局部加上一对尖点，哪些结的不变量一定改变](18_explicit_legendrian_stabilization_and_transverse_numbers.md)
+19. [接触形式在一串环面上旋转，哪条 Reeb 轨道先闭合](19_toric_contact_forms_and_reeb_periods.md)
+20. [一整圈周期 Reeb 轨道，怎样只留下两个](20_explicit_periodic_reeb_family_splitting.md)
+21. [闭测地线旁的两种微扰，怎样变成一张返回矩阵](21_geodesic_reeb_linearization_and_normal_jacobi_fields.md)
+22. [负曲率怎样把一圈扰动分成收缩和伸长](22_curvature_signs_riccati_bounds_and_periodic_multipliers.md)
+23. [不能往上走，为什么绕一圈反而能升高](23_heisenberg_horizontal_curves_and_vertical_distance.md)
+24. [指定平面终点和升高量，为什么最短路不会绕过一整圈](24_heisenberg_geodesic_dido_and_cut_locus.md)
+25. [一束水平圆弧怎样扫出一个四次方体积的球](25_heisenberg_exponential_jacobian_and_ball_volume.md)
+26. [距离的水平梯度指向哪里，球为什么不是普通的凸球](26_heisenberg_distance_eikonal_and_ball_profile.md)
+27. [不同平面的弯曲权重，决定了谁最省力地抬升](27_weighted_heisenberg_models_and_area_calibration.md)
+28. [最快平面先转一圈，割点却不一定在竖轴](28_anisotropic_endpoint_synthesis_and_cut_cone.md)
+29. [端点映射何时丢掉方向，先看最快的转圈平面](29_weighted_exponential_jacobian_and_first_conjugacy.md)
+30. [球的体积不只遵循维数计数，还能积分出精确常数](30_weighted_contact_ball_volume_and_hausdorff_dimension.md)
+31. [让每一页都量面积，再把接触形式接到书脊上](31_contact_forms_supporting_open_books.md)
+32. [回到同一页时，书脊附近已经转了几圈](32_binding_collar_return_times_and_boundary_twists.md)
+
+33. [Legendrian 生成族、纤维临界点与尖点前沿](33_legendrian_generating_families_and_caustics.md)
+34. [生成族差函数、Reeb 弦与 Morse 指标](34_generating_family_difference_and_reeb_chords.md)
+
+35. [一族接触环面缩到中心时，Reeb 场如何穿过坐标奇点](35_radial_contact_tori_and_reeb_slopes.md)
+36. [绕满一整圈的接触形式，怎样造出过旋盘而不改平面场同伦类](36_full_lutz_turn_and_relative_gauss_degree.md)
+37. [接触 Hamilton 流改变体积时，还能不能找到真正守恒的测度](37_contact_hamiltonian_reeb_rescaling_and_invariant_density.md)
+38. [接触 Hamilton 函数恰好为零时，留下的是曲面的特征方向](38_regular_zero_contact_hamiltonian_and_characteristic_graphs.md)
+
+39. [沿接触 Hamilton 流移动一张函数图像，什么时候会失去单值性](39_contact_hamilton_jacobi_and_legendrian_graph_flow.md)
+40. [阻尼能否阻止 Hamilton–Jacobi 图折叠，折叠后如何继续取单值解](40_damped_quadratic_hamilton_jacobi_and_discounted_hopf_lax.md)
+
+41. [一个复多项式的零集切开球面，为什么产生按各坐标权重旋转的 Reeb 流](41_brieskorn_links_weighted_contact_and_reeb_periods.md)
+42. [同一 Reeb 周期可以对应一片流形，怎样精确分辨正常返回与退化方向](42_brieskorn_reeb_fixed_sets_and_morse_bott_return.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -51,3 +79,9 @@
 第十五章从横穿接触流构造凸曲面的分割曲线；第十六章在固定乘积模型中实现特征叶变形，并把接触平面束的 Euler 评价化为两区示性数之差。
 
 第十七章从前投影的交叉和尖点直接算出接触链绕与旋转数；第十八章给出可拼接的双尖点稳定化，并区分普通结型、Legendrian 同位和横截自链绕。
+
+第三十七章证明自治非零 Hamilton 流是重新标定的 Reeb 流及其加权不变体积，给出有限测度回归和正则零层的测度奇异性；第三十八章直接在正则零层识别特征线、奇点与图曲面上的散度及局部无闭叶结论。
+
+第三十九章从接触 Hamilton 流推出喷流图的 Hamilton–Jacobi 方程、投影正则性与焦散；第四十章用阻尼二次模型求精确有效时间、焦散阈值与折扣 Hopf–Lax 半群，并验证缩放延拓的粘性解性质。
+
+第四十一章从加权复零集横截证明 Brieskorn 链的接触形式与显式 Reeb 流，计算坐标支撑的最短周期及两坐标圆分支；第四十二章精确分解固定集、线性返回与 Morse–Bott 清洁性，并计算多重覆盖的首次退化。

@@ -119,6 +119,156 @@
       "title": "第二十一章　同时规定两种数量，前因子由方差还是由面积决定"
     },
     {
+      "id": "permutation-cycle-stick-breaking-and-ranked-limit",
+      "file": "22_permutation_cycle_stick_breaking_and_ranked_limit.md",
+      "title": "第二十二章　长循环的折棒耦合与排序极限"
+    },
+    {
+      "id": "longest-permutation-cycle-and-dickman-delay-law",
+      "file": "23_longest_permutation_cycle_and_dickman_delay_law.md",
+      "title": "第二十三章　最长循环的 Dickman 延迟方程"
+    },
+    {
+      "id": "labelled-involutions-and-poisson-conditioning",
+      "file": "24_labelled_involutions_and_poisson_conditioning.md",
+      "title": "第二十四章　只留单点和成对标签：对合与 Poisson 条件化"
+    },
+    {
+      "id": "involution-fixed-point-parity-local-limits",
+      "file": "25_involution_fixed_point_parity_local_limits.md",
+      "title": "第二十五章　对合的不动点有多少：平方根中心与奇偶格点"
+    },
+    {
+      "id": "bounded-dyck-paths-transfer-and-two-walls",
+      "file": "26_bounded_dyck_paths_transfer_and_two_walls.md",
+      "title": "第二十六章　有界 Dyck 路径：转移矩阵与两道反射墙"
+    },
+    {
+      "id": "dyck-height-scaling-and-theta-distribution",
+      "file": "27_dyck_height_scaling_and_theta_distribution.md",
+      "title": "第二十七章　随机 Dyck 路径的高度尺度与 theta 分布"
+    },
+    {
+      "id": "dyck-area-carlitz-riordan-polynomials-and-exact-mean",
+      "file": "28_dyck_area_carlitz_riordan_polynomials_and_exact_mean.md",
+      "title": "第二十八章　Dyck 路径每多抬高一段，面积生成函数怎样记账"
+    },
+    {
+      "id": "dyck-area-second-moment-and-sharp-variance-scale",
+      "file": "29_dyck_area_second_moment_and_sharp_variance_scale.md",
+      "title": "第二十九章　面积的方差为什么是三次量级，而不是均值的平方根"
+    },
+    {
+      "id": "weighted-motzkin-paths-and-j-fraction-moment-hankel",
+      "file": "30_weighted_motzkin_paths_and_j_fraction_moment_hankel.md",
+      "title": "第三十章　带水平步的路径怎样给出 Jacobi 连分数与矩"
+    },
+    {
+      "id": "jacobi-truncation-gaussian-quadrature-and-pade-exactness",
+      "file": "31_jacobi_truncation_gaussian_quadrature_and_pade_exactness.md",
+      "title": "第三十一章　有限 Jacobi 矩阵为什么给出最高阶的求积与 Padé 近似"
+    },
+    {
+      "id": "random-mapping-cycle-rooted-trees-and-rayleigh-core",
+      "file": "32_random_mapping_cycle_rooted_trees_and_rayleigh_core.md",
+      "title": "第三十二章　随机函数图的循环核心为什么只有平方根量级"
+    },
+    {
+      "id": "random-mapping-components-conditioned-permutations-and-clt",
+      "file": "33_random_mapping_components_conditioned_permutations_and_clt.md",
+      "title": "第三十三章　随机函数的分量数为什么在对数尺度上呈高斯涨落"
+    },
+    {
+      "id": "ewens-permutation-weights-and-small-cycle-limits",
+      "title": "第三十四章　Ewens 置换的循环权重：新开一圈，还是插进原来的一圈",
+      "file": "34_ewens_permutation_weights_and_small_cycle_limits.md"
+    },
+    {
+      "id": "ewens-beta-binomial-stick-breaking-and-power-sums",
+      "title": "第三十五章　Ewens 循环的 Beta 断棒：先拿走一圈，再分剩下的标号",
+      "file": "35_ewens_beta_binomial_stick_breaking_and_power_sums.md"
+    },
+    {
+      "id": "dobinski-bell-numbers-and-poisson-empty-boxes",
+      "title": "第三十六章　Dobiński 公式和空盒：先随机选盒，再得到均匀集合分拆",
+      "file": "36_dobinski_bell_numbers_and_poisson_empty_boxes.md"
+    },
+    {
+      "id": "bell-discrete-saddle-and-partition-block-fluctuations",
+      "title": "第三十七章　Bell 数的离散鞍点：盒数的高斯涨落怎样传给块数",
+      "file": "37_bell_discrete_saddle_and_partition_block_fluctuations.md"
+    },
+    {
+      "id": "bell-uniform-shifts-and-largest-block-scale",
+      "title": "第三十八章　Bell 数的统一移位：分拆的最大块为何约为对数的 $\\,\\mathrm e\\,$ 倍",
+      "file": "38_bell_uniform_shifts_and_largest_block_scale.md"
+    },
+    {
+      "id": "partition-largest-block-lattice-extremes",
+      "title": "第三十九章　最大块的晶格极值：到达临界大小的块数趋于 Poisson",
+      "file": "39_partition_largest_block_lattice_extremes.md"
+    },
+    {
+      "id": "integer-partition-boltzmann-geometric-occupancies",
+      "title": "第四十章　整数分拆的 Boltzmann 模型：先独立选各部件，再锁住总和",
+      "file": "40_integer_partition_boltzmann_geometric_occupancies.md"
+    },
+    {
+      "id": "log-partition-asymptotics-by-tilting-and-monotonicity",
+      "title": "第四十一章　分拆数的对数渐近：不求一个整数点，也能定下指数常数",
+      "file": "41_log_partition_asymptotics_by_tilting_and_monotonicity.md"
+    },
+    {
+      "id": "euler-partition-product-singular-trapezoid-prefactor",
+      "title": "第四十二章　Euler 乘积的奇点与前因子：把零点附近的一格账单单独算",
+      "file": "42_euler_partition_product_singular_trapezoid_prefactor.md"
+    },
+    {
+      "id": "partition-local-limit-and-hardy-ramanujan-asymptotic",
+      "title": "第四十三章　分拆总和的局部极限：从 Fourier 反演找回完整的 Hardy–Ramanujan 常数",
+      "file": "43_partition_local_limit_and_hardy_ramanujan_asymptotic.md"
+    },
+    {
+      "id": "colored-partitions-local-limit-and-small-multiplicities",
+      "title": "第四十四章　彩色分拆的局部极限：把几何占位复制成几层",
+      "file": "44_colored_partitions_local_limit_and_small_multiplicities.md"
+    },
+    {
+      "id": "distinct-partitions-bernoulli-saddle-and-fixed-sizes",
+      "title": "第四十五章　互异部件的 Bernoulli 鞍点：删去重复后，常数怎样改变",
+      "file": "45_distinct_partitions_bernoulli_saddle_and_fixed_sizes.md"
+    },
+    {
+      "id": "integer-partition-largest-part-erdos-lehner",
+      "title": "第四十六章　整数分拆的最大部件：从独立删尾到 Erdős–Lehner 极限",
+      "file": "46_integer_partition_largest_part_erdos_lehner.md"
+    },
+    {
+      "id": "partition-extreme-parts-poisson-and-conditioning-tv",
+      "title": "第四十七章　极端部件的 Poisson 点数：不只最大值，整段尾巴都能保留下来",
+      "file": "47_partition_extreme_parts_poisson_and_conditioning_tv.md"
+    },
+    {
+      "id": "uniform-partition-ferrers-limit-shape",
+      "title": "第四十八章　Ferrers 图的极限形状：从独立重数画出一条确定曲线",
+      "file": "48_uniform_partition_ferrers_limit_shape.md"
+    },
+    {
+      "id": "partition-profile-conditioned-gaussian-fluctuations",
+      "title": "第四十九章　分拆轮廓的条件高斯波动：固定面积会减掉一条协方差方向",
+      "file": "49_partition_profile_conditioned_gaussian_fluctuations.md"
+    },
+    {
+      "id": "partition-small-and-extreme-parts-joint-transfer",
+      "title": "第五十章　让小部件和极端部件一起穿过固定总和",
+      "file": "50_partition_small_and_extreme_parts_joint_transfer.md"
+    },
+    {
+      "id": "partition-largest-part-and-length-asymptotic-independence",
+      "title": "第五十一章　分拆的最长行和最高列：边际相同，极限却彼此独立",
+      "file": "51_partition_largest_part_and_length_asymptotic_independence.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -99,6 +99,56 @@
       "title": "第十七章　椭球上的边界积分怎样算，等积球为什么不能替边"
     },
     {
+      "id": "ellipsoidal-lambert-and-minimax-scale",
+      "file": "18_ellipsoidal_lambert_and_minimax_scale.md",
+      "title": "第十八章　椭球上的保角圆锥：真尺度线应放在哪儿"
+    },
+    {
+      "id": "ellipsoidal-albers-and-minimax-anisotropy",
+      "file": "19_ellipsoidal_albers_and_minimax_anisotropy.md",
+      "title": "第十九章　椭球等积圆锥：斜率也要跟着调"
+    },
+    {
+      "id": "oblique-mercator-and-great-circle-fitting",
+      "file": "20_oblique_mercator_and_great_circle_fitting.md",
+      "title": "第二十章　地物沿斜方向延伸，怎样把保角带转过去"
+    },
+    {
+      "id": "minimax-spherical-belts-and-scale-calibration",
+      "file": "21_minimax_spherical_belts_and_scale_calibration.md",
+      "title": "第二十一章　最坏变形由哪几个点决定，中央比例又该怎样选"
+    },
+    {
+      "id": "cartesian-ellipsoid-normal-height-and-inverse",
+      "file": "22_cartesian_ellipsoid_normal_height_and_inverse.md",
+      "title": "第二十二章　笛卡尔坐标里的椭球足点与法线高"
+    },
+    {
+      "id": "local-east-north-up-and-curvature-sag",
+      "file": "23_local_east_north_up_and_curvature_sag.md",
+      "title": "第二十三章　站心东、北、天与椭球的弓高"
+    },
+    {
+      "id": "spherical-voronoi-normal-cones-and-delaunay-faces",
+      "file": "24_spherical_voronoi_normal_cones_and_delaunay_faces.md",
+      "title": "第二十四章　球面最近点划分为什么与空间凸包互为对偶"
+    },
+    {
+      "id": "spherical-voronoi-area-and-covering-radius",
+      "file": "25_spherical_voronoi_area_and_covering_radius.md",
+      "title": "第二十五章　球面最近点网格的面积和最远空白怎样精确计算"
+    },
+    {
+      "id": "spherical-vector-area-and-centroidal-quantization",
+      "file": "26_spherical_vector_area_and_centroidal_quantization.md",
+      "title": "第二十六章　球面区域的向量面积与代表点的质心改进"
+    },
+    {
+      "id": "weighted-spherical-cells-and-prescribed-area-duality",
+      "file": "27_weighted_spherical_cells_and_prescribed_area_duality.md",
+      "title": "第二十七章　给球面分区预定面积：加权最近胞的凸对偶"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

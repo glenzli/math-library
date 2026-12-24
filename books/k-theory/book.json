@@ -129,6 +129,46 @@
       "title": "第二十三章　射影直线的两个固定点如何夹住一个等变 K 类"
     },
     {
+      "id": "equivariant-projective-space-and-newton-restriction",
+      "file": "24_equivariant_projective_space_and_newton_restriction.md",
+      "title": "第二十四章　射影空间的固定点数据，怎样逐个插回整数 K 环"
+    },
+    {
+      "id": "equivariant-edge-congruences-and-coprime-weights",
+      "file": "25_equivariant_edge_congruences_and_coprime_weights.md",
+      "title": "第二十五章　逐边都能对上，什么时候就能拼成一个等变 K 类"
+    },
+    {
+      "id": "equivariant-projective-line-bundle-cech-cohomology",
+      "file": "26_equivariant_projective_line_bundle_cech_cohomology.md",
+      "title": "第二十六章　等变射影线丛的上同调，为什么能由单项式权重读出"
+    },
+    {
+      "id": "projective-fixed-point-euler-character-and-perfect-pairing",
+      "file": "27_projective_fixed_point_euler_character_and_perfect_pairing.md",
+      "title": "第二十七章　固定点分式怎样精确给出 Euler 特征标与整数配对"
+    },
+    {
+      "id": "projective-diagonal-koszul-and-euler-dual-bases",
+      "file": "28_projective_diagonal_koszul_and_euler_dual_bases.md",
+      "title": "第二十八章　射影空间的对角线，为什么会给出整数对偶基"
+    },
+    {
+      "id": "integer-valued-euler-polynomials-and-finite-differences",
+      "file": "29_integer_valued_euler_polynomials_and_finite_differences.md",
+      "title": "第二十九章　一个 Euler 多项式，怎样读回射影空间的整数 K 类"
+    },
+    {
+      "id": "hardy-toeplitz-operators-and-scalar-winding-index",
+      "file": "30_hardy_toeplitz_operators_and_scalar_winding_index.md",
+      "title": "第三十章　截去负 Fourier 次数后，为什么会留下绕数"
+    },
+    {
+      "id": "matrix-toeplitz-extension-and-sphere-clutching",
+      "file": "31_matrix_toeplitz_extension_and_sphere_clutching.md",
+      "title": "第三十一章　矩阵 Toeplitz 指数怎样记住赤道拼接"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

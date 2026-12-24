@@ -771,3 +771,425 @@ $$
 **练习 15.5 题解。** 若把 $\lambda w^2/(2v^2)$ 越界用于 $w=v$，会估计出 $\lambda/2$，而无换向的精确概率指数代价是 $\lambda$。抛物线只在 $w/v$ 接近零时近似真函数；在前缘，更高阶项不能再忽略，且端点质量具体由无需换向的离散事件给出。
 
 </div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1。** 从正速度状态到负速度状态的单位时间平均概率流是 $a\pi_+$，反向是 $b\pi_-$；平衡使二者相等，再用和为一得到 $(b/(a+b),a/(a+b))$。代入数值，$u=3(1-4)/5=-9/5$，$D=4\cdot9\cdot4/5^3=144/125$，极限方差 $2D=288/125$。偏向负方向是因正速度比负速度更快换走，不是负向速度的绝对值更大。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2。** 记 $C_0=4c^2ab/s^2$。驻定协方差为 $C_0e^{-s|r-v|}$，故
+$$
+\operatorname{Var}X_t=2C_0\int_0^t(t-\tau)e^{-s\tau}\,d\tau
+=2C_0\left(\frac{t}{s}-\frac{1-e^{-st}}{s^2}\right).
+$$
+对称性使平方区域可折成两块三角区域；上式的系数二来自这一步。除以 $t$ 后极限为 $2C_0/s=2D$。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3。** 在（16.3）中常数项和根号项是偶函数，剩下两份相反的一次项，求差为 $dw/c$。数值上 $I(0)=5/2-2=1/2$、$I(c)=4$、$I(-c)=1$。正向前缘代价更大，对应从正速度出发一直没换向的指数衰减更快。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4。** 在 $w=u$ 时，$w/c=-d/s$，且 $s^2-d^2=4ab$，根号为 $2\sqrt{ab}/s$。代入（16.3），得到 $s/2-d^2/(2s)-2ab/s=0$。在 $|w|<c$ 求导两次得
+$$
+I''(w)=\frac{\sqrt{ab}}{c^2(1-(w/c)^2)^{3/2}},
+$$
+故 $I''(u)=s^3/(8c^2ab)=1/(2D)$，中心的二阶代价是 $(w-u)^2/(4D)$。这一值和极限高斯方差一致，但并不单独证明高斯极限。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5。** 指数分布的首次跳跃时间严格为正几乎处处，因而有一段非零时间花在负速度，时间平均不可能恰为 $c$。但对 $t>1$，让粒子在 $[0,1]$ 内跳到正速度，并且直到 $t$ 不再跳，其概率为
+$$
+\int_0^1 b e^{-bv}e^{-a(t-v)}\,dv
+=e^{-at}b\int_0^1e^{(a-b)v}\,dv .
+$$
+这些轨迹的平均速度至少 $c-2c/t$，所以对足够大的 $t$ 落入任何包含 $c$ 的开邻域。该事件保留指数率 $-a$，即使确切端点的原子消失。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1。** 当 $k=0$，$M_k=Q,\ \psi(k)=0$，可取常向量 $h=\mathbf 1$，故 $Q_k=Q$。显式式子给 $r=s/2,\ q=-d/2$，于是 $r-q=a,\ r+q=b$。式（17.4）中指数是零、比值为一，路径律也未改变。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2。** 要使 $u_k=0$，必须 $q=0$，故 $k=d/(2c)$。于是 $r=\sqrt{ab}$，两跳率都为 $\sqrt{ab}$，新链的两边停留时间同律。原链的代价为 $I(0)=s/2-\sqrt{ab}=(\sqrt a-\sqrt b)^2/2$。它在不对称时严格为正，说明零平均速度在原链中不是平常行为。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3。** 令 $q/r=1/2$，联立 $r^2=q^2+ab$ 得 $q=\sqrt{ab}/\sqrt3$、$r=2\sqrt{ab}/\sqrt3$。因此 $a_k=\sqrt{ab}/\sqrt3,\ b_k=\sqrt{3ab}$，平衡正速度概率为 $b_k/(a_k+b_k)=3/4$。因为速度取相反且绝对值相同的两个值，要有正的平均速度，时间份额就应偏向正速度，而不是各占一半。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4。** 原路径密度是 $a e^{-av}e^{-b(t-v)}$，新路径密度是 $a_k e^{-a_kv}e^{-b_k(t-v)}$。比值的跳率部分为 $a_k/a=h_-/h_+$，正是末态负、初态正的因子。两个出发率差分别为 $a_k-a=\psi(k)-kc$、$b_k-b=\psi(k)+kc$。故停留部分的指数是
+$$
+-[\psi(k)-kc]v-[\psi(k)+kc](t-v)
+=-\psi(k)t+kc(2v-t).
+$$
+由于位移 $X_t=cv-c(t-v)$，这个指数正好是式（17.4）的位移部分。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5。** 当 $m=w/c\uparrow1$，式（16.4）给 $k_w\to+\infty$，于是 $q\to+\infty$、$b_{k_w}=r+q\to+\infty$、$a_{k_w}=ab/(r+q)\to0$。每个有限 $k$ 下两跳率严格为正，平衡时负速度仍有正概率，故平均只能严格小于 $c$。原链达到精确的 $X_t/t=c$ 要求全程在正速度，在正方向初态权重为 $\pi_+$ 时事件概率为 $\pi_+e^{-at}$。这份端点概率不等于某一条有限参数的改权链所给的典型值。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+圆上任一点经整圆旋转得到全部点，均匀角度给归一化圆周测度，所以 $Q_{12}f=\int f\,d\sigma_2$，且 $Q_{12}^k=Q_{12}$ 对每个 $k\ge1$。此时总率一，故 (18.2) 化为 $P_tf=e^{-t}f+(1-e^{-t})\int f\,d\sigma_2$。对任意初始测度 $\nu_0$ 作期望可知 $\nu_t=e^{-t}\nu_0+(1-e^{-t})\sigma_2$；也可理解为尚未跳跃与至少跳了一次这两种情形。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+凡选到含 $i$ 的坐标对，旋转后该坐标的角度平均为零，因为正弦、余弦整周期积分均为零；其余坐标对保持 $v_i$。共有 $N-1$ 个含 $i$ 的对，每个在生成元中的率为 $1/(N-1)$，故 $\mathcal L_Nv_i=-v_i$，进而 $\mathbb E v_i(t)=e^{-t}\mathbb E v_i(0)$。总坐标和通常也随跳跃变化，其期望同样衰减；固定的只是平方和，不是第三章物理碰撞中的总动量。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+当 $N=3$，二阶松弛率为 $3/4$，初态平方值为 $(3,0,0)$。故
+$$
+ \mathbb E v_1(t)^2=1+2e^{-3t/4},\qquad
+ \mathbb E v_2(t)^2=\mathbb E v_3(t)^2=1-e^{-3t/4}.
+$$
+总和恒三。初始 $M_4=9$，平衡值 $3N^2/(N+2)=27/5$，四阶率 $5/8$，因此 $\mathbb E M_4(v(t))=27/5+(18/5)e^{-5t/8}$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+Cauchy–Schwarz 给 $N^2=(\sum_i v_i^2)^2\le N\sum_i v_i^4$，故 $M_4/N\ge1$；全部 $|v_i|=1$ 时取等。另一方面 $M_4\le(\sum_i v_i^2)^2=N^2$，所有能量集中在单一坐标时取等，所以 $M_4/N\le N$。对 $N\ge2$，$3N/(N+2)>1$ 且 $3N/(N+2)<N$，所以平衡期望在两界之间。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+令 $f=M_4-3N^2/(N+2)$。其平衡均值为零（由 (18.5) 对不变测度积分），且由练习 18.4 可知 $M_4$ 非常数，所以 $f$ 非零平方可积。式 (18.5) 给 $Kf=(N+2)f/[4(N-1)]$，故其 Rayleigh 商恰为 $(N+2)/(4(N-1))$，由下确界定义有 $0\le g_N\le (N+2)/(4(N-1))$，下界零来自 (18.3)。此例只提供一个上界，尚未控制与常数正交子空间内的全部其他模态，不能由单个特征值证明谱隙恰等于该数。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+代入 (19.2)，指数为零，归一常数为 $\Gamma(3/2)/(\Gamma(1)\sqrt{3\pi})=1/(2\sqrt3)$。故 $V_1$ 在 $[-\sqrt3,\sqrt3]$ 均匀，区间 $[-1,1]$ 的概率为 $1/\sqrt3$。直接积分得到
+$$
+ \mathbb E V_1^2=\frac1{\sqrt3}\int_0^{\sqrt3}x^2 dx=1,\qquad
+ \mathbb E V_1^4=\frac1{\sqrt3}\int_0^{\sqrt3}x^4 dx=\frac95 .
+$$
+后者等于 (19.3) 的 $3N/(N+2)$ 在 $N=3$ 的值。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+此时指数 $(4-2-2)/2=0$，密度常数为 $\Gamma(2)/[\Gamma(1)(4\pi)]=1/(4\pi)$，支撑为半径二的圆盘内部。半径一以内的概率等于面积比 $\pi/(4\pi)=1/4$。因为联合密度的支撑是圆盘而非两个边缘区间的直积，坐标不独立。具体地，每个坐标落在 $(3/2,2)$ 的边缘概率都严格正，但二者同时落在该区间时平方和大于 $9/2>4$，实际联合概率为零。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+$r=3$，第一种分子的双阶乘因子是 $5!!=15$，第二种是 $3!!1!!=3$，故
+$$
+ \mathbb E V_1^6=\frac{15N^2}{(N+2)(N+4)},\qquad
+ \mathbb E V_1^4V_2^2=\frac{3N^2}{(N+2)(N+4)}.
+$$
+固定坐标极限的矩应为独立标准高斯的 $15$ 和 $3\cdot1=3$，直接令 $N$ 趋无穷也恰得这两个数。另由 $\sum_i V_i^2=N$ 乘 $V_1^4$ 并取期望，要求
+$$
+ \mathbb E V_1^6+(N-1)\mathbb E V_1^4V_2^2=N\mathbb E V_1^4 .
+$$
+将两矩代入，左侧为 $3N^2(5+N-1)/[(N+2)(N+4)]=3N^2/(N+2)$，右侧也由四阶矩为 $3N^2/(N+2)$，恒等成立。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+共有 $k$ 项相同方差及 $k(k-1)$ 个有序异坐标协方差项。利用 (19.4) 得
+$$
+ \operatorname{Var}\left(\sum_{i=1}^kV_i^2\right)
+  =\frac{2k(N-1)-2k(k-1)}{N+2}
+  =\frac{2k(N-k)}{N+2}.
+$$
+若 $k=N$，结果零对应总和恒为 $N$。若 $k$ 固定而 $N\to\infty$，结果趋于 $2k$，恰是 $k$ 个独立标准正态平方的和的方差。这说明有限维负相关虽然单对量小，却会在所有坐标求和时消除全部总能量涨落。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+选有界可测函数 $\psi(v)=\mathbf1_{\{|v|\le1\}}$，经验均值正是所求比例。推论 19.4 给其均方收敛于 $\mathbb P(|G_1|\le1)=2\Phi(1)-1$，其中 $\Phi$ 为标准正态分布函数。由 Chebyshev 不等式也有概率收敛。指标函数在两端点不连续，但本章证明用的是总变差收敛；对任意有界可测函数，期望误差仍随总变差距离趋零，所以不需要函数连续。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1 解。** 对 $\varphi(x)=x$，$m_\varphi=0,k_\varphi=\mathbb E G=0$，所以 $\Sigma_\varphi=\operatorname{Var}G=1$。经验速度均值未被能量约束直接固定。对 $\varphi(x)=x^2$，$m_\varphi=1,k_\varphi=2\mathbb E G^2=2$，故
+$$
+ \Sigma_\varphi=\operatorname{Var}(G^2)-2^2/2=2-2=0 .
+$$
+这与能量球上 $A_N(x^2)=N^{-1}\sum_i V_i^2=1$ 恒成立一致，经验平方的中心化涨落甚至在每个有限 $N$ 就为零。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2 解。** $\varphi(x)=x^3$ 时 $m=0$，$k=3\mathbb E G^3=0$（奇数阶矩为零）。标准正态的六阶矩为15，所以 $\operatorname{Var}(G^3)=15$，中心极限为
+$$
+ \sqrt N\,N^{-1}\sum_iV_i^3\xrightarrow{\mathrm d}\mathcal N(0,15).
+$$
+独立标准高斯的经验三阶矩具有相同极限，因为三阶观测与能量方向 $G^2-1$ 的协方差为零。该结果仅说明这个观测的极限方差不变，并不意味整个有限球面样本的联合分布是独立分布。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3 解。** $m=3,k=12$，由 (20.3) 得中心化修正变量
+$$
+ G^4-3-6(G^2-1)=G^4-6G^2+3.
+$$
+其均值为 $3-6+3=0$。平方展开并代入高斯偶次矩，
+$$
+ \mathbb E(G^8-12G^6+42G^4-36G^2+9)
+ =105-180+126-36+9=24.
+$$
+因此能量固定使四阶经验统计的中心极限方差由独立样本的 $\operatorname{Var}(G^4)=96$ 降到24，恰减去了 $k^2/2=72$。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4 解。** 两个观测都是奇函数，均值零，并且乘能量方向 $G^2-1$ 后仍然是奇函数，所以 $k_{\varphi_1}=k_{\varphi_2}=0$。未约束下的协方差分别由 $\mathbb E G^2=1$、$\mathbb E G^6=15$、$\mathbb E G^4=3$ 给出：
+$$
+ \Sigma=\begin{pmatrix}1&3\\3&15\end{pmatrix}.
+$$
+因两观测在能量方向的投影都为零，(20.4) 中的全部修正项都消失。由推论20.2，这是联合中心正态的协方差矩阵。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5 解。** $\varphi(x)=x^2-1+cx^4$ 的标准高斯均值为 $3c$，$k=2+12c$。对任意球面样本，
+$$
+ A_N(\varphi)=N^{-1}\sum_i(V_i^2-1)+cN^{-1}\sum_iV_i^4
+ =cN^{-1}\sum_iV_i^4.
+$$
+因此原观测添加能量中心项不会改变任何一个有限样本的经验均值，中心极限方差为 $24c^2$。也可核对 (20.3) 的修正变量：
+$$
+ \varphi(G)-3c-(1+6c)(G^2-1)
+ =c(G^4-6G^2+3).
+$$
+它的方差同样为 $24c^2$。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1 解。** 各坐标平均为零，对角方差为一，不同坐标协方差为 $-1/(4-1)=-1/3$。因此协方差矩阵为
+$$
+ \begin{pmatrix}
+ 1&-1/3&-1/3&-1/3\\
+ -1/3&1&-1/3&-1/3\\
+ -1/3&-1/3&1&-1/3\\
+ -1/3&-1/3&-1/3&1
+ \end{pmatrix}
+ =\frac43\left(I-\frac14\mathbf1\mathbf1^{\mathsf T}\right).
+$$
+每行的元素和为 $1-3\cdot(1/3)=0$，因此乘全一向量得到零。这正对应总速度恒为零、沿该方向没有涨落；超平面中的三个正交方向的特征值为 $4/3$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2 解。** 对 $\varphi(x)=x$，有 $m=0,l=1,k=0$，故 $\widetilde\Sigma=1-1=0$。对 $\varphi(x)=x^2$，有 $m=1,l=2\mathbb E G=0,k=2\mathbb E G^2=2$，故
+$$
+ \widetilde\Sigma=\operatorname{Var}(G^2)-0-2^2/2=2-2=0.
+$$
+有限样本上，总和固定给 $N^{-1}\sum_i V_i=0$，总平方和固定给 $N^{-1}\sum_iV_i^2=1$，二者的中心化经验观测都恒为零。这印证了两个约束方向的极限方差必须为零。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3 解。** 对立方观测，$m=0,l=3,k=0$，双约束修正变量为 $G^3-3G$。其均值为零，方差为
+$$
+ \mathbb E(G^6-6G^4+9G^2)=15-18+9=6.
+$$
+只固定能量时，因为 $k=0$，能量方向无投影，中心极限方差仍为十五；额外的总速度约束删去 $l^2=9$ 后才得到六。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4 解。** 两个多项式的均值均为零：三阶为奇函数，四阶观测的均值为 $3-6+3=0$。$\varphi_1=G^3-3G$ 与 $G$ 的内积为 $3-3=0$，与 $G^2-1$ 的内积因奇偶性为零。$\varphi_2=G^4-6G^2+3$ 与 $G$ 的内积因奇偶性为零，与 $G^2-1$ 的内积为 $15-7\cdot3+9-3=0$。故双约束对它们没有新增投影项。前两题及第20章习题计算过其方差分别为六和二十四；由于一奇一偶，二者乘积的高斯期望为零。联合中心极限协方差为
+$$
+ \widetilde\Sigma=\operatorname{diag}(6,24).
+$$
+极限正态的两个坐标不相关亦独立，但有限 $N$ 的两经验观测未必独立。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5 解。** $m=\mathbb E(G^2+G^3)=1$；$\varphi'(G)=2G+3G^2$，所以 $l=3$，$k=2$。原方差由奇偶性无交叉协方差，为 $\operatorname{Var}(G^2)+\operatorname{Var}(G^3)=2+15=17$。双约束方差为
+$$
+ 17-3^2-2^2/2=6,
+$$
+而只固定能量时方差为 $17-2^2/2=15$。在两个模型上，经验平方恒为一，所以以极限均值一为中心后只剩经验立方；双约束相对单能量约束额外删除了立方观测在 $G$ 方向上的投影 $3G$，方差因此再减少九。
+
+</div>
+
+## 第二十二章　能量球面的增长维边际及高斯近似的比例极限
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+$N-k=980>2$，由定理直接得
+
+$$
+d_{\rm TV}\le1-\sqrt{980/1000}\exp(-13/5880)
+=1-\sqrt{49/50}\exp(-13/5880).
+$$
+
+此时 $m=k/2=10$，最大点 $t_*=m+1=11$。因 $t=|x|^2/2$，似然比最大值在平方半径为 $22$ 的球面上取得。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+若 $k=\lfloor N^{3/4}\rfloor$，则 $k/N=O(N^{-1/4})$ 且 $(N-k)^{-1}=O(N^{-1})$，显式上界为 $O(N^{-1/4})\to0$。若改为 $k=\lfloor N/2\rfloor$，则 $k/N\to1/2$，上界的首项趋向 $1-1/\sqrt2$ 而非零，已经不能推出收敛。定理22.2 进一步给出真正的极限为两种不同方差正态之间的总变差，严格为正。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+$\lambda=1-\alpha=1/2$。密度比为 $\sqrt2 e^{-z^2/2}$，与一相交时 $z^2=\log2$，所以交点为 $z=\pm\sqrt{\log2}$。较窄的正态在两交点间密度较大，故极限等于
+
+$$
+2\left[\Phi(\sqrt{2\log2})-\Phi(\sqrt{\log2})\right]>0.
+$$
+
+严格不等式来自 $\Phi$ 严格递增。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+记 $B=T/n$，其密度为 $x^{m-1}(1-x)^{b-1}/\mathrm B(m,b)$。利用 $\mathrm B(m,b)=\Gamma(m)\Gamma(b)/\Gamma(m+b)$ 和 Gamma 递推，得
+
+$$
+\mathbb E B=\frac{\mathrm B(m+1,b)}{\mathrm B(m,b)}=\frac mn,\qquad
+\mathbb E B^2=\frac{m(m+1)}{n(n+1)}.
+$$
+
+所以 $\operatorname{Var}B=mb/[n^2(n+1)]$，乘回 $n$ 得 $\mathbb E T=m$、$\operatorname{Var}T=mb/(n+1)$。若 $k=N-\lfloor\sqrt N\rfloor$，则 $b=\lfloor\sqrt N\rfloor/2$、$n=N/2$，从而 $\operatorname{Var}_P(Z_N)=b/(n+1)\sim N^{-1/2}$，而高斯一侧始终为一。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+对非负实数逐点有 $|f-g|=f+g-2\min(f,g)$。积分并使用两密度的总积分均为一，得所需表达式。若 $f\le Mg$ 且 $M\ge1$，则 $f/M\le g$ 也不超过 $f$，故 $\min(f,g)\ge f/M$，积分即得 $d_{\rm TV}\le1-1/M$。
+
+取 $g(x)=1$（$0\le x\le1$），$f(x)=M\mathbf1_{[0,1/M]}(x)$。二者均为概率密度且满足 $f\le Mg$，交集处 $\min(f,g)=1$，其余处为零，故 $\int\min(f,g)=1/M$。等号达到，即单凭比值上界不能给出更小的普遍总变差界。
+
+</div>
+
+## 第二十三章　分块能量的 Dirichlet 分布与向量涨落
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+形状参数为 $(1,2,3)$，总参数为六。由于 $\Gamma(6)=120$、$\Gamma(1)\Gamma(2)\Gamma(3)=2$，密度为
+
+$$
+f(x,y)=60y(1-x-y)^2,\qquad x>0,y>0,x+y<1.
+$$
+
+积分时先固定 $y$，将 $x$ 从零积分到 $1-y$，得到 $60y(1-y)^3/3=20y(1-y)^3$。再对 $0<y<1$ 积分，值为 $20\mathrm B(2,4)=20(1!\,3!)/5!=1$，密度归一。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+均值为 $(2,4,6)$。比例向量 $\beta=(1/6,1/3,1/2)$、系数 $2N^2/(N+2)=144/7$，因此
+
+$$
+\operatorname{Cov}(E)=\frac17
+\begin{pmatrix}
+20&-8&-12\\
+-8&32&-24\\
+-12&-24&36
+\end{pmatrix}.
+$$
+
+三行的和分别为 $20-8-12=0,\ -8+32-24=0,\ -12-24+36=0$，与总能量固定一致。方差 $\operatorname{Var}(E_1-E_2)=(20+32-2(-8))/7=68/7$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+原参数为 $(1,2,1,4)$。令 $W=P_1+P_2$，$Z=P_1/(P_1+P_2)$，$Q=P_3/(P_3+P_4)$。总参数合为 $3,5$，因此
+
+$$
+W\sim\operatorname{Beta}(3,5),\quad
+Z\sim\operatorname{Beta}(1,2),\quad
+Q\sim\operatorname{Beta}(1,4),
+$$
+
+三者由分级独立拆分命题相互独立。$P_1=WZ$，故 $\mathbb EP_1=(3/8)(1/3)=1/8$，也等于第一块的维数除以总维数 $2/16$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+带入 $\beta^*=(1/4,1/4,1/2)$，
+
+$$
+\Sigma=\frac18
+\begin{pmatrix}
+3&-1&-2\\
+-1&3&-2\\
+-2&-2&4
+\end{pmatrix}.
+$$
+
+向量 $(1,1,1)$、$(1,-1,0)$、$(1,1,-2)$ 两两正交，逐一乘上矩阵，得到本征值 $0,1/2,3/4$。零空间是全一方向。前两个块标准化比例差对应向量 $(1,-1,0)$，其极限方差为 $(1/2)\|(1,-1,0)\|^2=1$。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+实际比例满足 $\beta_1(N)=1/2+N^{-1/4}+O(N^{-1})\to1/2$。定理23.4 给出 $\sqrt N(P_1-\beta_1(N))$ 依分布趋于中心方差 $2(1/2)(1/2)=1/2$ 的正态。这个序列因而是紧的。若改以 $1/2$ 为中心，
+
+$$
+\sqrt N(P_1-1/2)
+=\sqrt N(P_1-\beta_1(N))+N^{1/4}+O(N^{-1/2}).
+$$
+
+第一项依概率有界，第二项趋于正无穷，所以其和依概率趋于正无穷。具体地，对任意固定 $M$，事件该和不超过 $M$ 会要求第一项小于一个趋于负无穷的阈值，概率由紧性趋零。由此可知仅有比例收敛不能无条件替换涨落中心。
+
+</div>

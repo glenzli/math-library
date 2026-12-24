@@ -89,6 +89,56 @@
       "title": "第十五章　遮挡盘贴着星边时，减光可以不再按半径平方缩放"
     },
     {
+      "id": "transit-spectral-centroids-and-rotation-parity",
+      "file": "16_transit_spectral_centroids_and_rotation_parity.md",
+      "title": "第十六章　遮住半边自转星盘，为什么谱线中心会向另一侧移"
+    },
+    {
+      "id": "occulted-velocity-averages-and-chord-identifiability",
+      "file": "17_occulted_velocity_averages_and_chord_identifiability.md",
+      "title": "第十七章　遮挡盘会平均速度，一个凌星弦究竟能看清几种自转"
+    },
+    {
+      "id": "finite-source-point-lens-scaling-and-radial-averages",
+      "file": "18_finite_source_point_lens_scaling_and_radial_averages.md",
+      "title": "第十八章　透镜不必正对星心：有限星面的放大曲线"
+    },
+    {
+      "id": "fold-caustic-contact-exponents-and-strip-inversion",
+      "file": "19_fold_caustic_contact_exponents_and_strip_inversion.md",
+      "title": "第十九章　星面碰到折叠焦散，第一缕增光能告诉我们什么"
+    },
+    {
+      "id": "point-lens-image-centroids-and-blended-baselines",
+      "file": "20_point_lens_image_centroids_and_blended_baselines.md",
+      "title": "第二十章　两幅像没分开，为什么星点的位置还是会动"
+    },
+    {
+      "id": "astrometric-ellipses-and-proper-motion-projection",
+      "file": "21_astrometric_ellipses_and_proper_motion_projection.md",
+      "title": "第二十一章　光心画出的椭圆，怎样不被恒星本身的自行盖住"
+    },
+    {
+      "id": "dithered-exposures-and-exact-spectral-alias-blocks",
+      "file": "22_dithered_exposures_and_exact_spectral_alias_blocks.md",
+      "title": "第二十二章　两张星图错半个像素，原本叠在一起的频率能分开吗"
+    },
+    {
+      "id": "dither-variance-optimal-phases-and-calibration",
+      "file": "23_dither_variance_optimal_phases_and_calibration.md",
+      "title": "第二十三章　微移解得开，为什么噪声还可能把它冲掉"
+    },
+    {
+      "id": "unresolved-marked-poisson-star-field-and-psf-covariance",
+      "file": "24_unresolved_marked_poisson_star_field_and_psf_covariance.md",
+      "title": "第二十四章　未分辨随机星源的点扩散图像与亮度协方差"
+    },
+    {
+      "id": "photon-factorial-cumulants-and-surface-brightness-fluctuations",
+      "file": "25_photon_factorial_cumulants_and_surface_brightness_fluctuations.md",
+      "title": "第二十五章　光子阶乘累积量与表面亮度涨落的尺度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

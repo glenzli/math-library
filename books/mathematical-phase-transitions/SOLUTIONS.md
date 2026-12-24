@@ -794,3 +794,395 @@ $$
 均值却会保留移项：$\mathbb E Y_N=J_N\mathbb E X_N+N^{1/6}h_N$。只有 $h_N=0$ 时才是精确的纯比例；本章窗口中这项趋零，但有限 $N$ 时不能将它当成恒等的零。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1。** 把（16.2）中的 $t^2,t^4,t^6$ 换为 $x,x^2,x^3$，再乘 $2/x$，得到（18.1）。一次项系数 $p(1-3p)/12$ 在 $p=1/3$ 为零，其导数 $(1-6p)/12$ 在该点为 $-1/12$。二次项系数在该点为 $-1/1620$，所以 $K_{xx}(1/3,0)=-1/810$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2。** 隐函数定理给根 $x_*=O(\delta)$，故驻点方程中的余项统一为 $O(\delta^2)$，得到 $x_*=(810/12)\delta+O(\delta^2)=(135/2)\delta+O(\delta^2)$。再代入 $K_p(x_*)-p$：一次项给 $(45/8)\delta^2$，二次项给 $-(45/16)\delta^2$，其他项合计 $O(\delta^3)$。相加为 $(45/16)\delta^2+O(\delta^3)$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3。** $\kappa_0=(45/16)\delta^2+O(\delta^3)$。将 $x_*=(135/2)\delta+O(\delta^2)$、$K_p''(x_*)=-1/810+O(\delta)$ 代入 $-2x_*^2K_p''(x_*)$，给 $\kappa_1=(45/4)\delta^2+O(\delta^3)$，故比值趋四。另一方面
+$$
+p^{-1}-J_*=\frac{a_*-p}{pa_*}\sim \frac{405}{16}\delta^2 ,
+$$
+因为 $p,a_*\to1/3$。共存位置与零峰失稳位置二者之差虽小，但在这里有严格的二阶尺度。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4。** 在固定 $p$ 的共存点，三峰非退化，故各有延续的可微驻点分支；邻域之外的势有固定负间隔（并用高斯尾处理无穷远），没有新峰能在足够近的参数处追上。中央分支仍是 $t=0$，峰高常为零；两侧峰因对称同高。在驻点对 $J$ 求峰高导数，$t$ 的导数项消失，剩 $t^2/(2J^2)$，在 $J_*$ 对侧峰严格正。因此左边最大值仍是中央峰，右边由侧峰给出。左右导数分别为 $0$ 和 $t_*^2/(2J_*^2)=m_*^2/2$，跳量主项为 $(15/4)\delta$。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5。** 令 $w=t_0^2>0$。用 $P(t_0)=P'(t_0)=0$ 得 $a/2+bw/4-cw^2/6=0$ 和 $a+bw-cw^2=0$。两式消去 $a$，得 $w=3b/(4c)$、$a=-3b^2/(16c)$。代回有 $P(t)=-(c/6)t^2(t^2-w)^2$，故所找的三峰确为全局最大值。原点曲率大小为 $3b^2/(16c)$，侧峰的二阶导数为 $2w(b-2cw)=-3b^2/(4c)$，所以侧峰曲率大小为中央的四倍。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1。** 固定 $p$ 时三权重是 $B_0/(B_0+2B_1), B_1/(B_0+2B_1), B_1/(B_0+2B_1)$。先取该弱极限、再令 $p\uparrow1/3$，由 $\kappa_1/\kappa_0\to4$ 得 $B_1/B_0\to1/2$，故按原标签的权重趋于 $1/2,1/4,1/4$。但 $m_*\to0$，三个磁化位置最终合并到零，未缩放磁化的最终弱极限是零点单点质量。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2。** 所求条件是 $B_0=2B_1e^{-\eta t_*^2/2}$，故
+$$
+\eta=\frac{2}{t_*^2}\log\frac{2B_1}{B_0}
+=\frac{2}{t_*^2}\log\left(2\sqrt{\frac{\kappa_0}{\kappa_1}}\right).
+$$
+这正令 $b=1$，所以配分比的极限函数在 $z=i(2j+1)\pi$ 有二重零点。这里的等权是中央峰对两个侧峰的合计，不是三峰各占三分之一。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3。** 设 $C=B_1e^{-\eta t_*^2/2}$。正峰与负峰的权重比为 $e^{2\gamma m_*}$（公共分母和 $C$ 抵消）。极限平均磁化为
+$$
+m_*\frac{2C\sinh(\gamma m_*)}{B_0+2C\cosh(\gamma m_*)}.
+$$
+所有分母因子正且 $m_*>0$，所以正场给正的平均磁化，负场给负的平均磁化；无场时两个侧峰互相抵消。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4。** 当 $b=1/2$，$\arccos(-1/2)=2\pi/3$，最靠近零的是 $\gamma=\pm 2\pi i/(3m_*)$。当 $b=2$，实部的绝对值固定为 $\log(2+\sqrt3)/m_*$，而虚部绝对值取最小的 $\pi/m_*$ 给最近的一组四点，分别为
+$$
+\gamma=\frac{\pm\log(2+\sqrt3)\ \pm i\pi}{m_*}
+$$
+（两个符号独立）。第一组全在虚轴，第二组全有非零实部。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5。** 写 $z=i\pi+w$，则 $\cosh z=-\cosh w$。加 $\epsilon$ 时方程化为 $\cosh w=1+\epsilon$，两个邻近根为实的 $w=\pm\operatorname{arcosh}(1+\epsilon)\sim\pm\sqrt{2\epsilon}$，使 $z$ 离开虚轴。减 $\epsilon$ 时化为 $\cosh w=1-\epsilon$，两个根为 $w=\pm i\arccos(1-\epsilon)\sim\pm i\sqrt{2\epsilon}$，仍在虚轴。未加扰动时是二重根。两种一致趋零的改动都可使它分成两个简单根，方向却不同；Rouché 定理只保证总重数为二。
+
+</div>
+
+## 第二十章　偶子图展开与 Ising 两点函数的路径界
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+环的任一顶点至多有两条边可选；若某条边选进偶子图，随后在相邻顶点必须选进其另一条边，传播一圈得到整环。所以 $W_\varnothing=1+t^L$。边界为两给定顶点的边集有两种：长度为 $d$ 的一条弧，以及它在整环中的补弧。确实，从该顶点的一条入射边开始，直到另一端点之前度数必须为偶，选边状态被强制延续。故
+$$
+Z=2^L(\cosh K)^L(1+t^L),\qquad
+\langle\sigma_a\sigma_b\rangle=\frac{t^d+t^{L-d}}{1+t^L}.
+$$
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+对删边 $e$ 的任一侧顶点集 $V_e$，将 $(V,A)$ 的度数在 $V_e$ 上求和。内部边计两次，只有 $e$ 可能恰数一次。因此 $e\in A$ 当且仅当 $|U\cap V_e|$ 为奇数。因 $|U|$ 偶，两侧给出的判断相同，这证明至多有一个 $A$。
+
+按此条件实际选边。检查一个顶点 $z$：删掉 $z$ 后，各条相邻边远离 $z$ 的侧集把 $V\setminus\{z\}$ 分割。故选中的相邻边数模二等于 $|U\setminus\{z\}|$ 的奇偶，也就是 $\mathbf1_{\{z\in U\}}$，证明选出的 $A$ 满足要求。$U=\varnothing$ 时只有空集。在三叶星形树取 $U$ 为全部四点，每条边的叶侧恰含一个点，三边全选，所以平均为三个 $t_e$ 的乘积。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+$K_4$ 的顶点度数至多为三，在偶子图中只能取度数 $0$ 或 $2$，故每个非空分量是一个简单环。四顶点不足以放两个不交的环。三角形由三个顶点决定，有 $\binom43=4$ 个；通过全部四顶点的环按起点与反向去重有 $(4-1)!/2=3$ 个。因此
+$$
+Z=16(\cosh K)^6W(t),\qquad W(t)=1+4t^3+3t^4 .
+$$
+对共同耦合求导时，$\partial_K\log Z=\sum_{\{i,j\}\in E}\langle\sigma_i\sigma_j\rangle$。图与共同权重对所有边对称，六项相同，故每项为
+$$
+t+\frac{(1-t^2)W'(t)}{6W(t)}
+=t+\frac{2t^2(1+t)(1-t^2)}{1+4t^3+3t^4}.
+$$
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+偶子图中空集权重为 $1$，整三角形只含一条负边，权重为 $-t^3$。两点分子一项来自负的直接边，另一项来自绕过第三点的两条正边。因此
+$$
+\langle\sigma_a\sigma_b\rangle=\frac{-t+t^2}{1-t^3}=-\frac{t}{1+t+t^2}<0.
+$$
+分子有抵消，删去对求和范围的限制不再必然使带符号的权重和增大。若把直接边的绝对值 $t$ 当作路径正权下界，就会得到与负相关矛盾的结论。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+同一行内的直路给 $h^d$ 的下界。矩形网格的最大度数至多为四，距离为 $d$，令 $t_*=\max(h,v)$，由（20.3）可取上界
+$$
+\frac{4t_*(3t_*)^{d-1}}{1-3t_*}.
+$$
+它只用局部度数与距离，与矩形顶点数无关。任何两点间路径净向右移动 $d$ 格，水平边至少 $d$ 条；若有竖直绕行，因首尾同高度，至少有两条竖直边。故绕行路权重至多 $h^d v^2 < h^d$，不能改善基于一条路径的这个下界。
+
+</div>
+
+## 第二十一章　环面 Ising 的四个周回扇区与温度对偶
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+完整水平行恰穿水平缝一次，不穿竖直缝，标签为 $(1,0)$；完整竖直列的标签为 $(0,1)$。小格若跨某缝，必经过该方向的两条平行边，奇偶仍为零，所以小格边界及空边集标签都为 $(0,0)$。双扭转的符号是 $(-1)^{h_{\mathrm h}+h_{\mathrm v}}$，依次为 $-1,-1,+1,+1$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+两条相邻的水平缝夹着一列顶点。把这列中所有自旋同时翻转，其他自旋不变。对跨越任一条缝的水平边，恰翻转一个端点，所以 $\sigma_u\sigma_v$ 改号；对列内的竖直边则两个端点都被翻转，乘积不变，列外的边也不变。移动扭转符号恰恰使旧缝、新缝上的耦合各改号一次。因此每条边的 $\eta_e\sigma_u\sigma_v$ 在把自旋和扭转同时按此变换后都不变。自旋翻转是双射，配置权重与配分函数一一对应。竖直方向已有的扭转也不受影响。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+对（21.1）两边乘 $(-1)^{a\cdot h}$，对四个 $a$ 求和。若求和中的原标签为 $k=h$，四项符号全为正；若 $k\ne h$，翻转 $a$ 中与 $h+k$ 的非零坐标对应的位，把四项两两抵消。故
+$$
+W_h=\frac{1}{4 A(K)}\sum_{a\in\{0,1\}^2}(-1)^{a\cdot h}Z_a(K).
+$$
+取 $h=(1,1)$ 得 $(Z_{(0,0)}-Z_{(1,0)}-Z_{(0,1)}+Z_{(1,1)})/(4A(K))$。因四个字符独立，四组带符号读数足以确定四个权重和，但通常不能恢复某一类中单个子图的身份。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+各向同性下，自对偶方程是 $\sinh^2(2K)=1$。$K>0$ 因此 $\sinh(2K)=1$，即 $e^{2K}-e^{-2K}=2$。乘以 $e^{2K}$ 后解二次式，取唯一正根 $e^{2K}=1+\sqrt2$。故
+$$
+K=\tfrac12\log(1+\sqrt2).
+$$
+此时 $C(K)=1$、原对偶图的相同扭转扇区配分函数相等。取（21.5）中 $a=(0,0)$ 的行得 $2Z_{(0,0)}=\sum_b Z_b$，移项即（21.6）。每个有限体积配分函数都是正实指数的非空有限和，都严格为正。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+有限偶子图能拆成不共边的闭合游走：沿还没使用的相邻边走，偶数度保证没有在不同于起点的顶点被迫停下；取一圈出来后余图仍是偶图，反复进行。把每条游走提到无限方格，横、竖位移分别为 $m$ 与 $n$ 的整数倍。相应整数的奇偶等于这条游走对两个缝的穿越奇偶，因为经过缝的顺向、逆向计数之差给整圈数，模二时减法等于加法。
+
+若子图的水平标签为 $1$，至少一条游走有奇数水平圈，故至少有 $m$ 条水平边。竖直标签为 $1$ 同样强制至少 $n$ 条竖直边。要在 $h=(1,0)$ 时以恰好 $m$ 条边达到下界，全部边必须是水平边。每一行在偶度约束下要么整行入选，要么全不选，故正好选择一整行，有 $n$ 种。对竖直扇区同理。因此
+$$
+W_{(1,0)}=n x^m+O(x^{m+1}),\qquad
+W_{(0,1)}=m x^n+O(x^{n+1}).
+$$
+当两位标签均为 $1$，两个方向的边数下界同时成立，而两类边互不相交，所以任何出现的项都至少是 $x^{m+n}$ 次。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+$q=3,Q=2$，所以 $\beta_c=4\log2$，三个非均匀共存点是 $(2/3,1/6,1/6)$ 的三个置换。大、小坐标的比为四，差为 $1/2$，故 $\log b-\log a=\log4=2\log2=\beta_c(b-a)$，恰为约束乘子条件。均匀点自然也满足所有坐标梯度相等。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+$q=4,Q=3$，故 $\beta_c=3\log3$。有序点的大坐标为 $3/4$，其余三个均为 $1/12$。均匀点的平方和为 $1/4$，有序点平方和为 $9/16+3/144=7/12$，差为 $1/3$。由于极限对数配分函数斜率等于平方和的一半，斜率从 $1/8$ 跳到 $7/24$，跳跃值为 $1/6$，与通式 $(q-2)^2/(2q(q-1))$ 一致。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+约束切空间是 $V=\{z:\sum_i z_i=0\}$，非约束 Hessian 为 $\operatorname{diag}(1/x_i-\beta)$。在均匀点各个对角元皆为 $q-\beta$，作为二次型限制给 $(q-\beta)\sum_i z_i^2$。均匀点是驻点，若 $\beta<q$ Hessian 在切空间正定，故由 Taylor 展开为严格局部极小；若 $\beta>q$ 任取非零切向量二次项为负，可沿它小量移动而降低自由能，故不是局部极小。定理 22.4 已给 $\beta_c<q$，所以存在 $\beta_c<\beta<q$ 的区间，在其中均匀点仍局部极小却已经不是全局极小。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+均匀点的熵项为 $-\log 3$，平方和为 $1/3$。有序试向量的熵项为 $(2/3)\log(2/3)+(1/3)\log(1/6)=-\log3+\frac13\log2$，平方和 $4/9+2/36=1/2$。所以有序点减去均匀点的自由能差为 $\frac13\log2-\frac{\beta}{2}(1/2-1/3)=\frac13\log2-\beta/12$，交点 $\beta=4\log2$，即定理 22.4 中的精确温度参数。单凭试向量交点本身还不够证明全局相变，正文所证的极小形状与单参数分支分类补齐了那一步。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+$\beta=0$ 时 $F_0(x)=\sum_i x_i\log x_i$。函数 $s\mapsto s\log s$ 在 $[0,1]$ 上严格凸（内点二阶导数 $1/s>0$，跨零处也由连续性与严格凸弦界得到），故 Jensen 不等式给 $\sum_i x_i\log x_i\ge q(1/q)\log(1/q)=-\log q$，且只在各 $x_i$ 相同时取等。于是唯一极小点为均匀点，(22.3) 极限为 $\log q$。这还可用 $Z_N(0)=q^N$ 直接核对，因为无权重偏置时共有 $q^N$ 个标签序列。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+$q=3,Q=2,\beta_c=4\log2$，故 $D=3-4\log2>0$、$E=6-4\log2>0$。均匀相的坐标 Hessian 行列式为 $3D^2$，每个有序相为 $3DE$。由 (23.6) 无偏置时的概率比 $L_3=\sqrt{2D/E}$；三个有序相权重各为 $L_3/(1+3L_3)$，均匀相权重为 $1/(1+3L_3)$，因 $L_3<1$ 一有序相概率确小于均匀相。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+$q=3$ 时 $\Delta S=(3-2)^2/(3\cdot2)=1/6$。每有序相相对于均匀相权重为 $L_3 e^{\tau/12}$，所以全部三个有序相的合计权重与均匀相相等，当且仅当 $3L_3e^{\tau/12}=1$，即
+$$
+ \tau=-12\log(3L_3),\qquad
+ L_3=\sqrt{\frac{2(3-4\log2)}{6-4\log2}} .
+$$
+这对应 $\beta_N=\beta_c+\tau/N$ 的具体有限样本窗口，而非改变极限临界点 $\beta_c$ 的定义。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+两有序点具有相同的平方和、熵前因子与 Hessian 行列式，所以 $\tau$ 因子以及 $C(v^{(i)})$ 都消去，权重比为 $\exp(h^\mathsf T(v^{(1)}-v^{(2)}))$。在第一个坐标，$v^{(1)}$ 是大分量 $Q/q$，$v^{(2)}$ 是小分量 $1/(qQ)$，差为 $(Q^2-1)/(qQ)=(Q-1)/Q$。故所求比为 $\exp(H(q-2)/(q-1))$。正 $H$ 使颜色一对应有序相的权重更大。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+均匀点的坐标 Hessian 为 $D(I+\mathbf1\mathbf1^\mathsf T)$。由于 $\mathbf1$ 长度平方为 $q-1$，直接相乘验证其逆为
+$$
+ \frac1D\left(I-\frac1q\mathbf1\mathbf1^\mathsf T\right).
+$$
+所以由定理 23.2，这就是前 $q-1$ 个坐标的条件协方差。任何前 $q-1$ 个单独颜色的条件方差为 $(q-1)/(qD)$。最后一个坐标是前 $q-1$ 个涨落取负和，其方差为 $\frac1D((q-1)-(q-1)^2/q)=(q-1)/(qD)$，与所有颜色的对称性一致。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+只比较高斯积分，错误地省掉 $\sqrt{\prod a_i}$ 的分母，会得到比
+$$
+ \sqrt{\frac{\det H_u^{\mathrm{coord}}}
+              {\det H_v^{\mathrm{coord}}}}
+   =\left(\frac D E\right)^{(q-2)/2}.
+$$
+但有限计数向量的多项式系数附带因子 $(\prod a_i)^{-1/2}$。均匀点乘积为 $q^{-q}$，有序点乘积为 $q^{-q}Q^{-(q-2)}$，所以相对熵前因子恰为 $Q^{(q-2)/2}$。乘回它才得到 $(QD/E)^{(q-2)/2}=L_q$。由于 $q\ge3$、$Q>1$，错误比严格偏小，会系统性低估单个有序相相对均匀相的概率。
+
+</div>
+
+## 第二十四章　一维 Potts 环的转移矩阵与精确的颜色对比关联
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$\lambda_0=v+q-1=4$、$\lambda_1=v-1=1$，后一根的重数为二。故
+
+$$
+Z_4=4^4+2\cdot1^4=258,\qquad \theta=1/4.
+$$
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+对比均值为零，且 $s_f^2=(1^2+(-1)^2+0^2)/3=2/3$。分母为 $1+2/256=129/128$。距离一的归一化分子为
+
+$$
+\theta+\theta^3+\theta^4=\tfrac14+\tfrac1{64}+\tfrac1{256}
+=\tfrac{69}{256},
+$$
+
+距离二为 $2\theta^2+\theta^4=2/16+1/256=33/256$。乘 $s_f^2$ 并除以分母，分别得 $23/129$ 和 $11/129$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+此时 $v=1,\theta=0$。两个不同位置的距离 $r$ 取 $1,\ldots,4$，定理分子全部为零，故同色概率为 $1/q=1/3$。在 $K=0$ 时所有 $3^5$ 个构型权重均为一，逐个位置相互独立且均匀地取三种颜色；任意第一个颜色固定后，另一位置同色的概率就是 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+对二色标签 $s_i=\pm1$，同色指标等于 $(1+s_i s_{i+1})/2$，所以 Potts 权重
+
+$$
+e^{K\sum_i(1+s_i s_{i+1})/2}
+=e^{Kn/2}\exp\left(\frac K2\sum_i s_i s_{i+1}\right).
+$$
+
+前一个常数不影响归一概率，因此 Potts 耦合 $K$ 对应 Ising 耦合 $K/2$。二色情形 $s_f^2=1$，$q-2=0$ 且 $\theta=(e^K-1)/(e^K+1)=\tanh(K/2)$，关联公式恰化为 $(\theta^r+\theta^{n-r})/(1+\theta^n)$，与 Ising 环形式一致。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+固定 $K$ 时 $0\le\theta<1$，所以 $\theta^n\to0$ 且 $n\theta^n\to0$。代入平均对比方差的显式公式，得到 $n\operatorname{Var}M_n\to s_f^2(1+\theta)/(1-\theta)$。题设给出 $s_f^2=2/3$、$\theta=1/4$，故极限为
+
+$$
+\frac23\cdot\frac{5/4}{3/4}=\frac{10}9.
+$$
+
+</div>
+
+## 第二十五章　多色闭环的变色边与稀少事件的倾斜 Poisson 极限
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+$a_w=2^w+2(-1)^w$ 对 $w=0,1,2,3,4$ 分别为 $3,0,6,6,18$。由 $\binom4w(1/2)^w a_w$ 得五个未归一化权重依次为 $3,0,9,3,9/8$，总和为 $129/8$。因此概率依次为
+
+$$
+\frac{24}{129},\quad0,\quad\frac{72}{129},
+\quad\frac{24}{129},\quad\frac9{129}.
+$$
+
+均值是 $(2\cdot72+3\cdot24+4\cdot9)/129=252/129=84/43$。用定理25.2 核对，$p=1/2,\theta=1/4$，故均值为 $2(1-1/64)/(1+2/256)=84/43$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+当 $q=2$，$\rho=-1$，权重 $g(w)=1+(-1)^w=2\mathbf1_{\{w\text{ 偶}\}}$。重新归一后的二项基准正是条件于偶数的分布。由第24章，Potts 耦合为 Ising 耦合的两倍 $K=2K_I$，因此 $z=e^{-K}=e^{-2K_I}$，二项参数是 $z/(1+z)$，与 Ising 畴壁参数相同。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+$q=3,\lambda=2$ 给 $c=3,\rho=-1/2$。极限归一分母为 $D=1+2e^{-3}$，前四个倾斜权重 $g(0),g(1),g(2),g(3)$ 分别为 $3,0,3/2,3/4$。故
+
+$$
+\Pr(W_\infty=0)=\frac{3e^{-2}}D,\quad
+\Pr(W_\infty=1)=0,\quad
+\Pr(W_\infty=2)=\frac{3e^{-2}}D,\quad
+\Pr(W_\infty=3)=\frac{e^{-2}}D.
+$$
+
+均值 $2(1-e^{-3})/(1+2e^{-3})$，由阶乘矩公式 $j=1$ 得出。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+$q=4,\lambda=3$，故 $c=4$，而 $s_f^2=(1+1)/4=1/2$。距离比例 $s=1/2$，关联极限为
+
+$$
+\frac12\frac{2e^{-2}+2e^{-4}}{1+3e^{-4}}
+=\frac{e^{-2}+e^{-4}}{1+3e^{-4}}.
+$$
+
+全环平均方差极限为
+
+$$
+\frac12\frac{2(1-e^{-4})/4+2e^{-4}}{1+3e^{-4}}
+=\frac14.
+$$
+
+最后一式因分子整理为 $(1+3e^{-4})/4$ 而得到。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+给定 $w$，所有大小为 $w$ 的边子集均匀，包含某指定边的子集比例为 $\binom{n-1}{w-1}/\binom nw=w/n$；包含两条指定不同边的比例为 $\binom{n-2}{w-2}/\binom nw=w(w-1)/(n(n-1))$（当 $w$ 不足时按零）。记变色指标为 $I_i,I_j$，取总期望得到
+
+$$
+\mathbb EI_i=\frac{\mathbb EW}n,\quad
+\mathbb E[I_iI_j]=\frac{\mathbb E[W(W-1)]}{n(n-1)}.
+$$
+
+令 $D=1+(q-1)\theta^n$。代入定理25.2 的两阶矩，
+
+$$
+\operatorname{Cov}(I_i,I_j)
+=p^2\left[\frac{1+\theta^{n-2}/(q-1)}D
+-\frac{(1-\theta^{n-1})^2}{D^2}\right].
+$$
+
+这一式显式体现了闭环颜色返回约束带来的非独立性。
+
+</div>

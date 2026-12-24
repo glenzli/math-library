@@ -911,3 +911,529 @@ $$
 **解。** 对每个 $n\ge1$，取 $S_n\subset K$ 为单位圆盘的一个有限 $1/n$ 网（存在性由圆盘紧致、取有限个中心在盘内的开球覆盖）。每个 $x\in K$ 距 $S_n$ 至多 $1/n$，而 $S_n$ 内的点都在 $K$，故 Hausdorff 距离趋零。然而每个有限集面积都是零，所以其面积不趋向 $\pi$。对于 $n>1$，$K_{-1/n}$ 是有正半径的小圆盘，不可能包含于有限集 $S_n$。缺少的正是文末夹包含的内侧条件。
 
 </div>
+
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解 20.1。** 六个面总面积为 $2(ab+bc+ca)$。每个尺寸分别出现为四条棱的长度，外折角都为 $\pi/2$，故棱项系数是 $(\pi/4)\cdot4(a+b+c)=\pi(a+b+c)$。把顶点法锥的总立体角 $4\pi$ 代入得
+$$
+\operatorname{vol}(P_t)=abc+2(ab+bc+ca)t+\pi(a+b+c)t^2+\frac{4\pi}{3}t^3.
+$$
+当 $a=b=c$，二次系数退为 $3\pi a$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解 20.2。** 记这四个顶点为 $v_i$。每个 $|v_i|^2=3$，不同顶点有 $v_i\cdot v_j=-1$，所以每条棱长均为 $\sqrt{3+3+2}=2\sqrt2$。与顶点 $v_i$ 相对的面满足 $v_i\cdot x=-1$，多面体处于 $v_i\cdot x\ge-1$ 一侧，故外单位法向为 $-v_i/\sqrt3$。两相邻面的外法向内积为 $-1/3$，其夹角就是截面法楔角，即外折角 $\arccos(-1/3)$。六条棱合计给出二次系数
+$$
+\frac12\cdot 6\cdot 2\sqrt2\,\arccos(-1/3)=6\sqrt2\,\arccos(-1/3).
+$$
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解 20.3。** 到 $P$ 的平方距离可按三个坐标分别最小化：前两坐标都大于一，故最优是各取一；第三坐标已经在区间内，故取 $z$。最近点是 $(1,1,z)$、距离是 $\sqrt{s^2+u^2}$。所求新增区由 $0<z<1$ 与第一象限的半径 $t$ 圆扇区相乘，体积为 $\pi t^2/4$。它与（20.3）中长一、外折角为 $\pi/2$ 的这一条棱的贡献相同。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解 20.4。** 有 $(rP)_t=r(P_{t/r})$，故偏移体积为 $r^3\operatorname{vol}(P_{t/r})$。因此常数、一次、二次、三次系数分别乘 $r^3,r^2,r,1$。从法锥看，体积乘 $r^3$、二维面面积乘 $r^2$、棱长乘 $r$；各外折角与顶点方向的立体角不变。两种计算读出的幂次一一对应。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解 20.5。** 顶部和底部的水平棱各围成一圈，总长 $2L$；每条棱外折角是 $\pi/2$，给二次系数 $\pi L/2$。另有竖棱，长度均为 $h$，外折角等于对应底顶点的平面外角。它们的角和为 $2\pi$，给二次系数 $\pi h$。所以 $t^2$ 的系数为 $\pi L/2+\pi h$。一阶项来自面面积而非角度，两个底面共 $2A$，侧面积为 $Lh$，合计 $2A+Lh$。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解 21.1。** 线段的偏移体由长 $\ell$、半径 $t$ 的圆柱和两个各半球组成，交界处面积为界面、体积不重复。故体积是 $\pi\ell t^2+4\pi t^3/3$。把原点放在线段中心、轴线取垂直方向，支撑函数是 $h_K=(\ell/2)|\cos\theta|$，于是
+$$
+a_2=2\pi\cdot\frac\ell2\int_0^\pi|\cos\theta|\sin\theta\,d\theta=\pi\ell.
+$$
+量到两种方向的投影都取最大值，正是绝对值出现的原因。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解 21.2。** $K_t$ 是同心的半径 $R+t$ 闭球，所以
+$$
+a_0=\frac{4\pi}3R^3,\qquad a_1=4\pi R^2,\qquad a_2=4\pi R.
+$$
+支撑函数为 $h_K(u)=\langle u,v\rangle+R$，其中第一项对球积分为零，第二项积分 $4\pi R$。当 $R=0$，这三个系数均为零，偏移体就是半径为 $t$ 的球。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解 21.3。** 由支撑值定义，在球上沿任一单位方向的最大投影是 $\varepsilon$，所以 $h_{K_\varepsilon}=h_K+\varepsilon$，由（21.3）二次系数增加 $4\pi\varepsilon$。另一种方法是 $(K_\varepsilon)_t=K_{t+\varepsilon}$，把（21.2）中的变量改为 $t+\varepsilon$。贡献给 $t^2$ 的是 $a_2(t+\varepsilon)^2$ 的 $a_2$ 与 $(4\pi/3)(t+\varepsilon)^3$ 的 $4\pi\varepsilon$，两种读法一致。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解 21.4。** 令 $W_j=V_j-(4\pi/3)j^3$，就有 $W_j=a_0+a_1j+a_2j^2$。故
+$$
+a_2=\frac{W_3-2W_2+W_1}{2},\qquad
+a_1=W_2-W_1-3a_2,\qquad a_0=W_1-a_1-a_2 .
+$$
+若直接对 $V_j$ 取二次差分再除以二，立方项还贡献 $(4\pi/3)(27-16+1)/2=8\pi$，会把二次系数高估这一个量。后续反解的一次项和常数项也会跟着改变。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解 21.5。** 取同心的半径 $R$ 与 $R+\varepsilon$ 两闭球，其中 $R>0$ 任取。小球包含于大球，大球最远的点距小球恰是 $\varepsilon$，故 Hausdorff 距离就是 $\varepsilon$。由练习 21.2 的球读数或（21.3），二次项差为 $4\pi(R+\varepsilon)-4\pi R=4\pi\varepsilon$，恰达到（21.4）。因此想统一覆盖所有紧凸集，常数不能小于 $4\pi$。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1** 法向为 $\pm e_1$ 的两面各有面积 $bc$，另外两对分别为 $ca,ab$，故 $b(u)=bc|u_1|+ca|u_2|+ab|u_3|$。每个 $|u_i|$ 的平均是 $1/2$，于是平均投影面积为 $(bc+ca+ab)/2$。单位正方体沿坐标轴的影子面积为 $1$，沿单位方向 $(1,1,1)/\sqrt3$ 的影子面积为 $\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2** 法向为 $v$ 时，投影面积为 $A|\langle u,v\rangle|$，球面积分为 $2\pi A$，故 $a_1=2A$。从切片看，偏移集包括三角形向两侧厚度各为 $s$ 的直柱，体积 $2As$。严格复核不是只用下界：在任一高度 $|z|\le s$，切片恰为原三角形的平面 $\sqrt{s^2-z^2}$ 偏移。由平面引理，其面积为 $A+O(s)$（在整段高度内一致），积分得到 $2As+O(s^2)$，故一次系数恰为直柱的 $2A$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3** 令 $t=\langle u,v\rangle$，投影长度为 $L\sqrt{1-t^2}$，其平面一次周长系数为 $2L\sqrt{1-t^2}$。球面积分为 $2\pi\cdot2L\int_{-1}^1\sqrt{1-t^2}\,dt=2\pi^2 L$，其中最后的积分是半径一的半圆面积 $\pi/2$。除以 $2\pi$ 得 $a_2=\pi L$。空间中直接外扩是半径 $s$、长度 $L$ 的圆柱加两个半球，二次项确为 $\pi Ls^2$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4** 由 $K\subseteq L_\varepsilon$ 及单调性，
+$a_1(K)\le a_1(L_\varepsilon)=a_1(L)+2\varepsilon a_2(L)+4\pi\varepsilon^2$。因 $L\subseteq B_R$，其支撑函数在各方向不超过 $R$，由上一章有 $a_2(L)\le4\pi R$。交换 $K,L$ 后得到两侧界。对同心球 $B_R,B_{R-\varepsilon}$（$0<\varepsilon<R$），距离正好为 $\varepsilon$，而一次系数差由球的面积算得 $8\pi R\varepsilon-4\pi\varepsilon^2$。除以 $\varepsilon$ 再令其趋零，极限恰为 $8\pi R$，所以这一线性常数不能减小。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5** 平移矩形使其中心为原点，并令两条边方向为 $e_1,e_2$。其支撑函数是 $(a/2)|u_1|+(b/2)|u_2|$，球面积分给 $a_2=\pi(a+b)$。平均投影周长系数为 $a_2/2=\pi(a+b)/2$，比原平面矩形周长 $2(a+b)$ 小，二者之比为 $\pi/4$。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1** 两个点质量在方向 $u$ 的核值都是 $|\langle u,v\rangle|$，所以同号相加得到 $2|\langle u,v\rangle|$，异号相减得到零。若 $\mathcal C\delta_v=\mathcal C\delta_w$，在 $u=v$ 处评价得 $1=|\langle v,w\rangle|$。由两个向量都是单位向量，Cauchy–Schwarz 等号要求 $w=v$ 或 $w=-v$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2** 零次给 $\eta_0=2\pi$。偶数乘子公式在 $m=1,2,3$ 处分别给 $\eta_2=\pi/2,\ \eta_4=-\pi/12,\ \eta_6=\pi/32$。直接地，$\int_0^1 t(3t^2-1)/2\,dt=(3/4-1/2)/2=1/8$，故 $\eta_2=4\pi/8=\pi/2$，核对了正号与球面面积因子。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3** 乘子给 $b_*(u)=\pi a+(\pi/4)bL_2(\langle u,e_3\rangle)$。令极轴与赤道读数分别为 $B_{\rm p},B_{\rm e}$。由于 $L_2(1)=1,L_2(0)=-1/2$，有 $B_{\rm p}=\pi a+\pi b/4$、$B_{\rm e}=\pi a-\pi b/8$。因此 $a=(B_{\rm p}+2B_{\rm e})/(3\pi)$，$b=8(B_{\rm p}-B_{\rm e})/(3\pi)$。$L_2(t)$ 的值域为 $[-1/2,1]$，密度随之是一段上的仿射函数，非负恰要求这两端 $a-b/2\ge0,a+b\ge0$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4** Stirling 给 $\binom{2m}{m}/4^m\sim1/\sqrt{\pi m}$，而 $(2m-1)(2m+2)\sim4m^2$，所以 $|\eta_{2m}|\sim\sqrt\pi\,m^{-5/2}$。对任意非零 $Y\in\mathcal H_{2m}$，余弦变换只是乘 $\eta_{2m}$，因而两范数的比值是 $1/|\eta_{2m}|$。令 $m$ 趋于无穷便排除统一常数。这个结论说的是恢复高次数信号时没有无条件的同范数稳定界，而不是偶部不唯一。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5** 正交投影与取负交换，平面反射 $y\mapsto-y$ 保面积，故每个方向都给同一读数。若 $-P=P+a$，则 $P$ 关于 $-a/2$ 中心对称，其四个顶点必须分成两对具有同一中点的点。顶点 $0$ 若与 $e_i$ 配对，另一对 $e_j,e_k$ 的和是 $e_j+e_k$，不等于 $e_i$，所以不存在这样的平移。测度方面，取负把 $\mu_P$ 替换为 $\iota_*\mu_P$，偶部不动而奇部变号；余弦变换完全抹掉了后者。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+取 $A=\prod_{j=2}^d L_j$。投影内部的每条截线都以长度 $L_1$ 穿过盒子，所以 $G(t)=A(L_1-t)_+$。在 $L_1$ 处左导数为 $-A$、右导数为零；两侧之差的大小 $A$ 正是这一集中弦长所占的全部投影体积。在零处的右导数为 $-A$，与沿第一轴观察的投影体积相符。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+高为 $y$ 的平行截线长度由相似比决定，为 $L(1-y/H)$，不依赖顶点横向偏移。若 $0\le t\le L$，超过 $t$ 的弦在投影上占长度 $H(1-t/L)$。因此对正的平移量有
+$$
+G(t)=\frac{HL}{2}(1-t/L)_+^2.
+$$
+均匀取 $y\in[0,H]$ 时，弦长是均匀分布在 $[0,L]$ 的变量，平均为 $L/2$。也可用面积 $HL/2$ 除以投影长度 $H$ 得到同一个平均值。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+从完全脱离的位置往回积分，换元 $s=2R-t$：
+$$
+G(2R-\varepsilon)=\int_0^\varepsilon\sqrt{4Rs-s^2}\,ds
+=\frac43\sqrt R\,\varepsilon^{3/2}+O(\varepsilon^{5/2})
+$$
+（$R>0$ 固定）。被积函数在 $s=0$ 附近等于 $2\sqrt R\,s^{1/2}(1+O(s))$，所以首项的幂次来自弦长尾范围以平方根打开，不是圆片面积本来与长度的平方成正比。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+每对原区间与平移区间的匹配可单独计面积，因为同一边的两个区间不交。对 $t\ge0$，自身配对各给 $(1-t)_+$，从左区间移到右区间的交叠给 $(1-|t-3|)_+$，反向不发生，故
+$$
+G(t)=2(1-t)_++(1-|t-3|)_+ .
+$$
+零处右斜率为 $-2$，而垂直于水平平移方向的投影长度只有一；两个间隔开的区间各从自己的端点失去重叠，不能按一次投影计。$t$ 从二增至三时反而由零升到一，表明凸情形的单调性也失败。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+由 (24.2) 与非负被积函数的积分换序，
+$$
+\int_0^\infty G_u(t)\,dt
+=\int_{u^\perp}\int_0^{\ell_u(y)}(\ell_u(y)-t)\,dt\,dy
+=\frac12\int_{u^\perp}\ell_u(y)^2\,dy .
+$$
+圆片的积分 $\int_{-R}^R4(R^2-y^2)\,dy=16R^3/3$，所以曲线总面积为 $8R^3/3$。均匀投影取样的弦长二阶矩还要除以投影长度 $2R$，结果是 $8R^2/3$。这里并没有按圆片内部的均匀面积去选弦。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+把 (24.1) 的积分变量取相反数，并用重叠函数的偶性，得 $g_{-K}(t)=g_K(-t)=g_K(t)$。若 $-K=K+a$，则映射 $x\mapsto-x-a$ 将 $K$ 送到自身，所以 $K$ 以 $-a/2$ 为中心对称。中心反射应该置换三角形的三个顶点，作为对合，在奇数个顶点上至少固定一个；唯一可能的固定点是对称中心，而它在凸体内部，不可能是顶点。故两者不是平移关系，尽管每方向每距离的重叠都一样。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+这里 $Q=\operatorname{diag}(1/9,1)$、$\sqrt{\det Q}=1/3$。横、纵、四十五度单位方向的二次型值分别为 $1/9,1,5/9$，所以脱离距离依次为 $6,2,6/\sqrt5$，起始斜率绝对值为 $2,6,2\sqrt5$。沿四十五度方向的投影宽度是 $2\sqrt{(9+1)/2}=2\sqrt5$，可直接把单位圆片在线性变换后的投影最大值算出，也等于垂直于该方向移动时的斜率绝对值。它与脱离距离 $6/\sqrt5$ 不同；投影允许最远点离开经过中心的直线，脱离距离只检查那条平移射线。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+由 (25.6)，$Q_{11}=Q_{22}=2$，且 $Q_{12}=3-(2+2)/2=1$。矩阵有两个特征值三和一，对应单位方向 $(1,1)/\sqrt2$ 与 $(1,-1)/\sqrt2$。因此短半轴为 $1/\sqrt3$，方向为四十五度；长半轴为一，方向为负四十五度。面积是单位圆片面积乘 $1/\sqrt{\det Q}$，即 $\pi/\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+居中半边长为 $(a,b)$ 的矩形在单位方向 $v$ 的支撑函数为 $a|v_1|+b|v_2|$，所以两矩形支撑函数差为 $|v_1|+|v_2|/2$。在单位圆上最大为 $\sqrt{1+1/4}=\sqrt5/2$，由 Cauchy–Schwarz 不等式且当 $(|v_1|,|v_2|)=(2,1)/\sqrt5$ 时取等。故该值就是 Hausdorff 距离，而 (25.3) 给最大斜率差 $\sqrt5$。达到最大值的移位方向 $u$ 与对应投影方向 $v$ 垂直，小心不要把两者互换。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+函数 $4/r^2$ 在 $r\ge r_0$ 上的导数绝对值不超过 $8/r_0^3$。令 $d=8\varepsilon/r_0^3$，两对角项误差各至多 $d$，非对角项误差至多 $d+(d+d)/2=2d$。因此
+$$
+\|\widehat Q-Q\|_{\mathrm F}\le \sqrt{10}\,d.
+$$
+若真矩阵的最小特征值严格大于 $\sqrt{10}\,d$，则对任意单位向量 $v$，$v^{\mathsf T}\widehat Qv\ge\lambda_{\min}(Q)-\|\widehat Q-Q\|_{\mathrm F}>0$，由此保证 $\widehat Q$ 正定。该条件只是充分的；个别误差相互抵消时可以容许更粗的观测。
+
+</div>
+
+## 第二十六章　各向同性截弦、长度偏置与点对距离
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+矩形在法向 $n_\theta=(-\sin\theta,\cos\theta)$ 的投影宽度为 $a|\sin\theta|+b|\cos\theta|$。周长 $2(a+b)$，故直线律的角度密度是
+$$
+\frac{a|\sin\theta|+b|\cos\theta|}{2(a+b)},\qquad 0\le\theta<\pi.
+$$
+在 $[0,\pi/4]$ 上两三角函数为正，积分给
+$$
+\frac{a(1-1/\sqrt2)+b/\sqrt2}{2(a+b)}.
+$$
+点律由构造选取均匀方向，密度为 $1/\pi$。即使正方形使所问角区间的概率恰等于 $1/4$，直线律的角密度仍不恒定，这两种方向分布不同。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+圆片的投影区间不依赖方向且为 $[-R,R]$，所以直线律中 $s$ 在此区间均匀。对 $0\le t\le2R$，由 $2\sqrt{R^2-s^2}\ge t$ 得
+$$
+\mathbb P_{\mathrm{line}}(L\ge t)=\sqrt{1-(t/2R)^2}.
+$$
+超过 $2R$ 为零。平均整弦由（26.2）为 $\pi R/2$。点律平均整弦用长度偏置：
+$$
+\mathbb E_{\mathrm{point}} L
+=\frac{\int L^2\,d\Lambda}{\pi A}
+=\frac{\pi\int_{-R}^R 4(R^2-s^2)\,ds}{\pi^2R^2}
+=\frac{16R}{3\pi}.
+$$
+在点律中，一旦给定直线，点在其弦上均匀；从点向固定一端走的距离，其条件平均是该弦的一半。因此所问前向平均是 $8R/(3\pi)$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+展开 $|x-y|^2=|x-c_K|^2+|y-c_K|^2-2\langle x-c_K,y-c_K\rangle$。双积分的最后一项为零，因为 $\int_K(x-c_K)\,dx=0$；前两项分别给 $A I_K$，所以双积分为 $2A I_K$。取（26.3）的 $p=5$，系数为 $10$，得到 $\int L^5d\Lambda=20A I_K$。圆片形心在圆心，极坐标给 $I_K=2\pi\int_0^R r^3dr=\pi R^4/2$，从而 $\int L^5d\Lambda=10\pi^2R^6$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+点律在零弦上没有质量。用（26.2）代入 $1/L$，在正长度弦的积分域中 $L$ 消去，得到 $\mathbb E_{\mathrm{point}}(1/L)=P/(\pi A)<\infty$。有界 $f$ 的 $f(L)/L$ 因而可积，同样使用（26.2）得到
+$$
+\mathbb E_{\mathrm{line}}f(L)=\frac{\mathbb E_{\mathrm{point}}[f(L)/L]}
+{\mathbb E_{\mathrm{point}}(1/L)} .
+$$
+因此不必另知道 $P$ 或 $A$，只需按长度的倒数重新加权并归一化。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+弦长与方向无关，故
+$$
+\int L^3\,d\Lambda
+=8\pi\int_{-R}^R (R^2-s^2)^{3/2}ds
+=8\pi R^4\int_{-\pi/2}^{\pi/2}\cos^4 u\,du
+=3\pi^2R^4 .
+$$
+中间用了 $s=R\sin u$，最后用 $\cos^4 u=(3+4\cos(2u)+\cos(4u))/8$。由于 $A=\pi R^2$，结果恰是 $3A^2$。
+
+</div>
+
+## 第二十七章　沿弦计算分数周长
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+绝对指标差在 $x$、$y$ 分别位于内外两个区域时为一，其余为零。全空间双积分既计 $x$ 内、$y$ 外，也计 $x$ 外、$y$ 内，两部分相等。因此
+$$
+P_\sigma(K)=\tfrac12\int_{\mathbb R^2}\int_{\mathbb R^2}
+\frac{|\mathbf1_K(x)-\mathbf1_K(y)|}{|x-y|^{2+\sigma}}\,dy\,dx .
+$$
+对 $\lambda K$ 同时换 $x=\lambda x'$、$y=\lambda y'$，两个面积元合给 $\lambda^4$，核给 $\lambda^{-2-\sigma}$，指标差还原到 $K$，故总幂次是 $2-\sigma$。弦积分把同一幂次拆成弦长的 $1-\sigma$ 和偏移坐标的一次幂。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+令 $p=1-\sigma$。方向积分给 $\pi$，对 $s$ 作 $s=R v$，再用对称性令 $u=v^2$，有
+$$
+\int L^p\,d\Lambda=\pi R(2R)^p\int_{-1}^1(1-v^2)^{p/2}\,dv
+=\pi R(2R)^p B(1/2,1+p/2).
+$$
+故
+$$
+P_\sigma(B_R)=\frac{2\pi R(2R)^{1-\sigma}}{\sigma(1-\sigma)}
+ B(1/2,(3-\sigma)/2).
+$$
+当 $\sigma\uparrow1$，$B(1/2,1)=2$，把式子乘 $1-\sigma$ 后趋于 $4\pi R=2P$。当 $\sigma\downarrow0$，$B(1/2,3/2)=\pi/2$（可用 $u=\sin^2\theta$ 积分）；乘 $\sigma$ 后趋于 $2\pi^2R^2=2\pi A$。Beta 参数在这两个端点连续，因为被积函数可由相应的可积端点幂一致支配。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+由（27.5），差额等于 $2\int_U\int_V |x-y|^{-2-\sigma}dy\,dx$。对所有点对有 $d\le|x-y|\le D$，而核随距离严格减小，因此
+$$
+2|U||V|D^{-2-\sigma}
+\le P_\sigma(U)+P_\sigma(V)-P_\sigma(U\cup V)
+\le 2|U||V|d^{-2-\sigma}.
+$$
+把其中一块向无穷远平移，因两块有界，最近距离趋于无穷，而面积不变。右界趋于零，故交互差额趋于零，分数周长渐近可加。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+在圆片的直线律下，$s$ 在 $[-R,R]$ 上均匀，$L=2\sqrt{R^2-s^2}$ 不是几乎处处常数。因为 $x^{1-\sigma}$ 在 $(0,\infty)$ 上严格凹，Jensen 上界严格。另一方面，直径下界中用 $L^{-\sigma}\ge (2R)^{-\sigma}$，对 $0<|s|<R$ 严格；只有直线通过圆心即 $s=0$ 的情形给 $L=2R$，偏移坐标上其测度为零。相切直线也只有 $s=\pm R$ 的零测度，不会干扰正长度弦的积分。因此下界同样严格。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+平移至 $I=[0,L]$。对 $x\in(0,L)$，左侧外部积分为 $x^{-\sigma}/\sigma$，右侧为 $(L-x)^{-\sigma}/\sigma$，所以
+$$
+\int_I\int_{\mathbb R\setminus I}|x-y|^{-1-\sigma}\,dy\,dx
+=\frac{2L^{1-\sigma}}{\sigma(1-\sigma)}.
+$$
+平面公式中，固定无取向直线后，径向变量计量原来两个点在弦所在直线上的距离；极坐标的 $r$ 将二维核 $r^{-2-\sigma}$ 化成 $r^{-1-\sigma}$。沿两个方向的径向贡献合并，恰是上面一维内外区间的式子；再对所有直线积分给（27.3）。
+
+</div>
+
+## 第二十八章
+
+[返回第二十八章](28_short_chord_curvature_and_covariogram_corrections.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 把两圆心放在 $x=\pm r/2$，重叠透镜由两块全等圆弓组成，面积为 $4\int_{r/2}^R\sqrt{R^2-s^2}\,ds$。对 $r$ 求导，得到重叠面积的导数 $-2\sqrt{R^2-r^2/4}$，故缺量有
+$$
+\Delta_K'(r)=\sqrt{4R^2-r^2}=2R-\frac{r^2}{4R}+O(r^4/R^3).
+$$
+用零位移的缺量为零积分得 $\Delta_K(r)=2Rr-r^3/(12R)+O(r^5/R^3)$。每个支撑点的曲率都是 $1/R$，所以 (28.3) 的三次系数同样为 $-1/(12R)$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** 椭圆是单位盘按两轴乘 $a,b$ 所得，面积乘 $ab$，所述方向的平移长在单位盘问题中变为 $r/a$。依上一题，
+$$
+\Delta_K(r e_1)=ab\left(2r/a-\frac{r^3}{12a^3}+O(r^5/a^5)\right)
+=2br-\frac{b}{12a^2}r^3+O(r^5)
+$$
+（这里固定 $a,b$）。支撑点是 $(0,\pm b)$，在它们处以水平坐标 $x$ 写向内深度，$b-b\sqrt{1-x^2/a^2}=b x^2/(2a^2)+O(x^4)$，曲率各为 $b/a^2$。代 (28.3) 得相同的系数。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 足够小的 $r$ 可同时满足所有方向的两条位移限制。在半圆中 $|\cos\theta|$ 与 $|\sin\theta|$ 各积分为二，$|\cos\theta\sin\theta|$ 的积分是一，因而
+$$
+\int_0^\pi \Delta_K(ru_\theta)\,d\theta=2(a+b)r-r^2 .
+$$
+沿矩形边时两轴位移有一个为零，所以没有乘积项；但这些角度在方向测度下为零，绝大多数方向有严格正的 $|u_1u_2|$，修正符号又相同，不会相消。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** 中心对称将两个法向相反的支撑点互换并保留曲率，所以若记实验输出为 $C(n)=\lim_{r\downarrow0}(r w(n)-\Delta_K(ru))/r^3$，则 $\kappa(n)=12C(n)$。以外法向角 $\theta$ 作为曲线参数，令 $n(\theta)=(\cos\theta,\sin\theta)$；按逆时针的边界定向，$p'(\theta)=n(\theta)^\perp/\kappa(n(\theta))$，其中垂线方向是逆时针旋转九十度。这条导数已知，积分后只差 $p(0)$，即一个整体平移。方向已标记，若不旋转实验坐标则不另差一个旋转角。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 将 $(r/\lambda)$ 代入原式后乘 $\lambda^2$，一次系数乘 $\lambda$、三次系数乘 $\lambda^{-1}$，同时新的投影宽度与曲率分别也按这两个因子改变。方向平均后周长乘 $\lambda$；曲率平方乘 $\lambda^{-2}$、弧长元乘 $\lambda$，故 $\int\kappa^2\,d\ell$ 总乘 $\lambda^{-1}$，与三次系数一致。
+
+</div>
+
+## 第二十九章
+
+[返回第二十九章](29_gaussian_heat_loss_and_corner_corrections.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** 在沿边方向把一维核积分为一，每单位边长只剩法向积分 $\int_{x>0}\int_{y<0}g_t(x-y)\,dy\,dx$。令 $s=x-y>0$，给定 $s$ 时 $x$ 可走的区间是 $(0,s)$，所以此量为
+$$
+\int_0^\infty s\,g_t(s)\,ds=\sqrt{t/\pi}.
+$$
+这等于 (29.2) 对每单位周长的首项；过程只积分跨边点对，没有对两个无限热量做减法。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 圆片周长 $2\pi R$，曲率平方积分 $2\pi/R$，因此
+$$
+H_{D_R}(t)=2\sqrt\pi\,R\sqrt t-\frac{\sqrt\pi}{2R}t^{3/2}+O(t^{5/2}).
+$$
+在 (29.1) 的双积分令两点都除以 $\lambda$，两张面积元共乘 $\lambda^4$，而 $G_t(\lambda z)=\lambda^{-2}G_{t/\lambda^2}(z)$，所以得到 $\lambda^2H_K(t/\lambda^2)$。它给出的两个新系数分别乘 $\lambda$ 和 $\lambda^{-1}$，正如把 $R$ 直接换成 $\lambda R$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 两轴的一维核时间分别是 $d_xt,d_yt$，故剩余热量为 $I_a(d_xt)I_b(d_yt)$。将两份一维展开相乘再用初始热量 $ab$ 相减，得
+$$
+H_K(t)=\frac{2(b\sqrt{d_x}+a\sqrt{d_y})}{\sqrt\pi}\sqrt t
+-\frac{4\sqrt{d_xd_y}}{\pi}t
++O\big(\sqrt t\,e^{-c/t}\big),
+\quad c=\min\{a^2/(4d_x),b^2/(4d_y)\}.
+$$
+较快的横向扩散主要漏经两条竖边，所以它乘的是 $b$，不是 $a$。第二项来自两个方向的交叉，因而取扩散系数的几何平均。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** 跨集合点对有 $|x-y|\le D$，故由核的单调性，其差额至少为
+$$
+\frac{|U|\,|V|}{2\pi t}e^{-D^2/(4t)}>0.
+$$
+原来的上界以最小间距 $d$ 替换这里的 $D$。两边都是指数小量，对任意固定幂次 $t^\alpha$，上界除以它仍趋零；严格为正与不在任何代数项里出现没有冲突。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 记 $I=\int_{\partial K}\kappa^2\,d\ell$。$2H_K(t)-H_K(4t)$ 中的周长项抵消，余下 $6I t^{3/2}/(4\sqrt\pi)+O(t^{5/2})$，故可取
+$$
+I_t=\frac{2\sqrt\pi}{3}\frac{2H_K(t)-H_K(4t)}{t^{3/2}}=I+O(t).
+$$
+对矩形，式 (29.3) 给组合后首先留下 $8t/\pi$，于是 $I_t$ 以 $16/(3\sqrt\pi)\,t^{-1/2}$ 的主阶发散。这样直接把带角的图形当光滑测曲率，得到的就不是一个稳定的有限边界积分。
+
+</div>
+
+## 第三十章　圆盘中值与规则轮廓的曲率位移
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+非常值仿射函数以圆心值作阈时，等值线过中心，中心反射互换两侧且保面积，因此该阈给中位数；常值情形的下中位数也就是这个常数。对于严格递增连续的 $\psi$，$\{\psi(u)\le\psi(m)\}=\{u\le m\}$，所以满足一半面积的排序位置不变而灰度读数变为 $\psi(m)$。在有唯一中位数时，这正是 $M_r(\psi\circ u)=\psi(M_r u)$；这一步不使用导数，也不要求 $\psi$ 是线性的。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+对 $y+c x^2$，原点梯度竖直且是单位长度，沿切向的二阶导数为 $2c$，所以（30.3）给 $M_r u(0)=c r^2/3+O(r^3)$。直接用水平线 $y=m-cx^2$ 代入截面积，也得到半面积差的首项 $2rm-2cr^3/3$。对 $u=x^2+y^2$，下阈值 $m\in[0,r^2]$ 在盘内对应半径 $\sqrt m$ 的小盘，其面积 $\pi m$，故中位数精确是 $r^2/2$。后一函数在原点没有指定的法向与切向，不能套规则点的展开。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+将最高点移到原点，图函数是 $h(x)=\sqrt{R^2-x^2}-R=-x^2/(2R)+O(x^4)$，故外向曲率为 $1/R$。式（30.1）给外向位移 $-r^2/(6R)+O(r^3)$。由于平面曲率运动的外向速度为 $-1/R$，这与时间步长 $r^2/6$ 的曲率运动首项吻合。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+在无截断部分计算整个对称区间的积分时，$b\int_{-r}^r x^3\,dx=0$，保留下来的精确项是 $-2rs-\kappa r^3/3$。当 $|s|=O(r^2)$，撤去截断的误差仅在总长度 $O(r^3)$ 的小条带里，每点误差 $O(r^2)$，所以总误差 $O(r^5)$。半面积根满足 $2rs_r=-\kappa r^3/3+O(r^5)$，除以 $2r$ 得 $s_r=-\kappa r^2/6+O(r^4)$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+把圆盘移到原点再除以 $r$，面积比例变为单位盘中满足 $x\ge-s,\ y\ge-s$ 的比例，只依赖 $s$。当 $s=0$ 为四分之一，$s=1$ 为一。比例随 $s$ 连续；若 $0\le s_1<s_2\le1$，竖带 $-s_2<x<-s_1$ 内可以取一小块在盘中且 $y>0$ 的开片，这部分在新位置新增、原来不含。故中间严格递增，有唯一 $s_\star$ 达半盘。中心移动的长度是 $\sqrt2\,s_\star r$，与 $r$ 同阶；角点没有可代入（30.1）的光滑曲率。
+
+</div>
+
+## 第三十一章　Gaussian 阈值步与面积校正
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+切向积分为一，故距离为 $s$ 的点的热温度是 $\Phi(-s/\sqrt{2t})$。精确阈值位置是 $s_t=-\sqrt{2t}\,\Phi^{-1}(1/2+\ell\sqrt t)$。在 $1/2$ 处逆函数的一阶导为 $\sqrt{2\pi}$，又因 $\Phi$ 关于零点的偏差为奇函数，反函数展开没有二阶项。故 $s_t=-2\sqrt\pi\,\ell t+O(t^2)$。尤其 $\ell=0$ 时直边完全不动。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+圆周上 $\kappa=1/R$、$P=2\pi R$，所以半阈值一步的面积差是 $-2\pi t+O(t^{3/2})$。热核与初始圆盘都旋转不变，所得阈值区域也旋转不变；定理 31.1 又保证新边界只有原圆的单值法向图，故必是同心圆。若精确匹配原面积，新半径必须仍为 $R$，因此这一步确实没有移动。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+两个分支各向总曲率贡献 $2\pi$，总长为 $2\pi(R_1+R_2)$，所以 $\bar\kappa=2/(R_1+R_2)$。有 $1/R_1>\bar\kappa>1/R_2$。由（31.4），小圆位移首项是 $t(\bar\kappa-1/R_1)<0$，往内；大圆位移首项是 $t(\bar\kappa-1/R_2)>0$，往外。这两个首项在各自圆周积分后的和恰为零，并不要求每一个圆的面积单独保持。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+在最高点移去高度 $b$ 后，局部图为 $h(x)=b\sqrt{1-x^2/a^2}-b=-b x^2/(2a^2)+O(x^4)$，所以 $\kappa=b/a^2$。圆盘多数步的位移为 $-b r^2/(6a^2)+O(r^3)$，而热半阈值步是 $-b t/a^2+O(t^{3/2})$。选择 $t=r^2/6$ 时两者同时具有相同的首项与 $O(r^3)$ 误差量级；这不意味着有限步的结果完全相同。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+将局部图展开为 $h(\xi)=-\kappa\xi^2/2+c_3\xi^3+O(\xi^4)$。$\xi=\sqrt{2t}\,Z$ 时，三次项的期望为零，因为标准正态关于零对称且 $\mathbb E Z^3=0$。若只在固定小区间用展开，区间外的 Gaussian 矩尾误差是指数小，仍有 $\mathbb E h(\sqrt{2t}\,Z)=-\kappa t+O(t^2)$。除以 $\sqrt{2t}$ 后误差为 $O(t^{3/2})$。$\Phi$ 展开的三次余项的期望本来也被 $O(t^{3/2})$ 控制，因此（31.3）整体达到这一精度。令它等于阈值后再乘 $2\sqrt{\pi t}$，位移误差相应为 $O(t^2)$。
+
+</div>

@@ -988,3 +988,322 @@ $$
 这对任意 $E$ 都成立，因此是所述的矩阵二次型界。它不用把有限填球近似误认为已经取等。
 
 </div>
+
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 此时通量为常量倍的 $\xi+\nabla\phi_\xi$，胞方程就是 $\phi_\xi$ 的周期齐次 Laplace 方程；平均零条件给 $\phi_\xi=0$、$g_\xi=0$。平均通量为 $a_0(1+\epsilon c)\xi$，故张量是 $a_0(1+\epsilon c)I$。在公式（18.1）里 $\Gamma(c\xi)=0$，所以 $W=0$，给同样的答案。$\|b\|_\infty=|c|$ 可以为正，但纹理的方差为零；常数改动只改变参考材料值，不需要梯度去适应任何空间起伏。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 非零频率为 $\pm(1,1)$，各有系数 $1/2$，故
+$$
+B_2=\frac12\frac{(1,1)^{\mathsf T}(1,1)}2
+=\frac14\begin{pmatrix}1&1\\1&1\end{pmatrix}.
+$$
+$W\xi=bP_k\xi$，所以 $B_3$ 是 $\int b^3$ 乘同一投影；而单余弦的三次平均为零，故 $B_3=0$。取 $\xi=(1,-1)^{\mathsf T}$ 有 $P_k\xi=0$，由（18.1）它恰达到算术平均。另一主方向 $(1,1)^{\mathsf T}$ 投影非零，二阶修正特征值为 $1/2$，且（18.1）的严格正逆说明在每个允许的非零 $\epsilon$ 下，这一方向确实低于算术平均，而不只是形式系数为负。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 直接提取常数因子，得 $\widetilde a_0=a_0(1+\epsilon\bar b)$、$\widetilde\epsilon=\epsilon/(1+\epsilon\bar b)$。$\Gamma$ 抛弃常数，所以中心化前后的 $W$ 一样，$B_2$ 也一样。以未中心化的表示，二阶修正为 $-a_0\epsilon^2 B_2$；用中心化表示，它写成
+$$
+-\widetilde a_0\widetilde\epsilon^2 B_2
+=-\frac{a_0\epsilon^2}{1+\epsilon\bar b}\,B_2
+=-a_0\epsilon^2B_2+O(\epsilon^3).
+$$
+因 $\epsilon\to0$ 时两种表示都可作级数，所以二阶相同，三阶则要同时考虑这个分母的展开与中心化后的 $B_3$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 代入（18.2），
+$$
+\|R_4\|\le \frac{(1/8)^4\cdot4}{1-(1/8)\cdot2}=\frac1{768}.
+$$
+三阶为零只说明 $W^*T W=0$，一般并不说明下一个系数 $W^*T^2W$ 为零。甚至 $W^*T^2W=(TW)^*(TW)$ 可以严格非零，尽管 $W^*TW$ 因改变符号而相消。若想得到五阶而不是四阶的余量，必须再利用一个额外的零系数或采用显式四阶校正。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 除了常数项，$b$ 的各频率都沿 $e_1$。于是 $W e_1=(b-\bar b)e_1$，其余方向的 $W e_j=0$。由（18.3），法向的 $B_2$ 为 $\int(b-\bar b)^2$，法向的 $B_3$ 为 $\int b(b-\bar b)^2$。将 $b=\bar b+(b-\bar b)$ 代入后一式，得到中心三阶矩与 $\bar b\operatorname{Var}(b)$ 之和。因此选择的参考导率若不吸收均值，三阶读数也混入均值与方差的乘积。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 两个非零频率是 $(1,1),(-1,-1)$ 各权 $1/4$；二者的方向二倍角皆给 $e^{2i\theta}=i$，所以 $M_2=i/2$，方差为 $1/2$。由（19.1），
+$$
+B_2=\frac14\begin{pmatrix}1&1\\1&1\end{pmatrix}
+$$
+两特征值为 $1/2$、$0$；零特征方向 $(1,-1)^{\mathsf T}$ 与纹理变化的频率方向垂直，没有二阶修正。其余一条主方向平行于 $(1,1)^{\mathsf T}$，修正最大。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 频率在两条坐标轴上各有两个，权均为 $1/4$，所以总方差为一。$x_1$ 轴的两项二倍角指数都为一，$x_2$ 轴的都为负一，因此 $M_2=0$，$B_2=I/2$。将纹理平移 $(1/2,1/2)$ 后，两项余弦都变号，故平移不变性给 $A_\epsilon^*=A_{-\epsilon}^*$。在小反差下的收敛展开为偶函数，特别没有 $\epsilon^3$ 项；这里无需逐项计算立方积。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 每个坐标取平移 $1/2$ 时，一次余弦变号、二次余弦不变，故再乘负号就从 $f_+$ 得 $f_-$，两个坐标同理。平移是周期胞的测度保持变换，故平移纹理不改有效张量。在导率表示中把 $b$ 换成 $-b$ 等价于把 $\epsilon$ 换成 $-\epsilon$，所以
+$$
+A_{-,\epsilon}^*=A_{+,-\epsilon}^*.
+$$
+上一章的 Neumann 级数在小反差开区间内绝对收敛。把它在 $\epsilon$ 与 $-\epsilon$ 的两值相减，每个偶次项精确抵消，一阶因均值零而消失，三阶给 $\tfrac32 a_0\epsilon^3 I$，剩下的奇次项从五阶开始且其尾和由几何级数界控制。因此差的余项可写 $O(\epsilon^5)$，但每一份张量自身的四阶项不必为零。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 每一正、负频率对的平方权各为 $1/4$，合起来给一项余弦乘 $1/2$；两条轴分别有一次与二次谐波。故共同函数为
+$$
+\mathcal C_{b_\pm}(y)=\tfrac12\bigl(\cos(2\pi y_1)+\cos(4\pi y_1)+
+\cos(2\pi y_2)+\cos(4\pi y_2)\bigr).
+$$
+在零点各余弦为一，读数是二，恰为平均零材料的方差。其有效二阶矩阵是 $I$，迹也等于二；这说明相关函数与二阶量的吻合不需要读出二次谐波的正负号。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 两份无量纲有效标量的差为 $(3/2)\epsilon^3$ 加两份余项之差，所以从下方估计为
+$$
+\left(\frac32-\frac{64\epsilon}{1-4\epsilon}\right)\epsilon^3.
+$$
+在给定区间，$64\epsilon/(1-4\epsilon)\le (1/2)/(31/32)=16/31$。故两份有效标量之差至少为 $(61/62)\epsilon^3>0$，这里完全不需假设四阶项之间会额外抵消。若要比较真实导率值，还需乘上公共的 $a_0>0$。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+平行系数为 $\langle a\rangle=(1+4)/2=5/2$；法向系数为 $\langle a^{-1/2}\rangle^{-2}=(3/4)^{-2}=16/9$。当 $m=1$ 时，$J=a_\perp=16/9$，两层梯度由 $a t^2=J$ 分别得 $t_1=4/3$ 与 $t_2=2/3$。二者平均正好是一，且在系数四的层里梯度较小，但共同的通量仍为 $16/9$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+在纯法向问题中取试函数 $t\equiv m$，得到 $W(m,0)\le\langle a\rangle |m|^p/p$。若 $m\ne0$ 且取等，这个试函数就是严格凸问题的唯一最优梯度；它的通量 $a(y)|m|^{p-2}m$ 必依 (20.3) 在各层相同，故 $a$ 几乎处处为常量。反过来，$a$ 为常量时 $t=m$ 当然满足均值和恒通量条件，所以两种系数相同。$m=0$ 时能量总是零，不检验材料是否分层。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+$p=2$ 时 (20.3) 化为 $a(y)t(y)=J$，与平行分量无关。因此 $J=a_{\rm H}m$、$t=a_{\rm H}m/a(y)$。代入 (20.2) 得
+$$
+W(m,\xi')=\tfrac12 a_{\rm H}m^2+\tfrac12\langle a\rangle|\xi'|^2.
+$$
+平均通量的完整向量是 $(a_{\rm H}m,\langle a\rangle\xi')$。没有交叉项源于这里的层内材料是标量、范数平方可加；若换成一般各向异性矩阵，不应省略第十四章所处理的层向耦合项。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+切向长度 $s=2$，$p=3$，调和均值是 $a_{\rm H}=[(1+1/4)/2]^{-1}=8/5$。由 (20.5)，实际增量为 $(8/5)m^2+O(m^4)$。若把纯方向能量直接相加，增量反而会被算成 $(16/27)|m|^3$，在零点处的二次项为零；真实系统在平行背景上已有非零法向微分响应，所以这两个预测在小 $m$ 下相差一个主阶。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+先取 $m>0$，二层的梯度比例为 $t_{\rm hard}/t_{\rm soft}=(a/A)^{1/(p-1)}$。因 $\theta t_{\rm soft}+(1-\theta)t_{\rm hard}=m$，极限分别是 $m/\theta$ 与零，通量趋于 $a(m/\theta)^{p-1}$。因此 $a_\perp\to a\theta^{1-p}$。若 $m<0$，把两层梯度与通量同时反号，有效系数不变。相比之下，平行系数为 $\theta a+(1-\theta)A$，趋于无穷；同一个材料的两个方向可以有完全不同的高对比极限。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+共轭指数为 $p'=3/2$，系数为 $a^*=a^{-1/2}$，即 $1,1/2$。因此共轭层沿切向的能量是
+$$
+\frac{\langle a^*\rangle}{3/2}|J|^{3/2}
+=\frac12|J|^{3/2}.
+$$
+原材料法向能量是 $(16/9)|m|^3/3$，其标量共轭由 (21.1) 给 $(16/9)^{-1/2}|J|^{3/2}/(3/2)=|J|^{3/2}/2$，一致。取法向通量 $J\mathbf e_1$ 时，$R^{-1}$ 将它送到负切向，而此处能量关于梯度为偶函数，所以符号不改变数值。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+平均是 $(c,d)$，可取零均值势
+$$
+\psi(x,y)=\frac{\sin(2\pi x)+\cos(2\pi y)}{2\pi}.
+$$
+其梯度为 $(\cos(2\pi x),-\sin(2\pi y))$，所以 $R\nabla\psi=(-\partial_y\psi,\partial_x\psi)=(\sin(2\pi y),\cos(2\pi x))$。这同时验算了逆旋转在 (21.4) 的方向：将该通量去平均再用 $R^{-1}$，才回到普通梯度。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+周期正确子梯度平均为零，Jensen 给 $\int a_0|\xi+\nabla\varphi|^p/p\ge a_0|\xi|^p/p$，以 $\varphi=0$ 取到。共轭则为 $a_0^{-1/(p-1)}|J|^{p'}/p'$，可由把取上确界的 $\xi$ 选在与 $J$ 同一方向上直接算出。右边只依赖 $|J|$，$R^{-1}$ 保持这一长度，故在均匀标量材料里看不出方向旋转。分层材料的两轴能量不等时，漏掉旋转会选错系数。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+前章给法向通量 $J=(16/9,0)$ 与法向有效系数 $16/9$，所以 $W(1,0)=16/27$。用练习 21.1 的共轭切向能量，
+$$
+W^*(J)=\tfrac12(16/9)^{3/2}=\tfrac12(4/3)^3=32/27 .
+$$
+两者和为 $48/27=16/9=J\cdot\xi$。这里不是某一对宏观变量刚好碰巧取等：层内梯度 $4/3,2/3$ 代入各自的三次功率律都得到同一个 $16/9$，所以局部的 Fenchel 等号逐层成立。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+若逐点 $F\le G$，则 $J\cdot \xi-F(\xi)\ge J\cdot\xi-G(\xi)$；在同一组 $\xi$ 上取上确界，所以 $F^*\ge G^*$。因而
+$$
+\frac{\beta^{-1/(p-1)}}{p'}|J|^{p'}
+\ \le\ W^*(J)\ \le\
+\frac{\alpha^{-1/(p-1)}}{p'}|J|^{p'} .
+$$
+大的原能量给任何备选 $\xi$ 较大的成本，导致共轭的最佳净值更小。这一反序是取共轭产生的，不依赖层状几何或二维旋转。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1 解。** 平均导率 $(1+3)/2=2$。差值在前半段为 $-1$，后半段为 $1$，积分给出
+$$
+ P(r)=\begin{cases}-r,&0\le r\le1/2,\\
+ r-1,&1/2\le r\le1.
+ \end{cases}
+$$
+两段在 $1/2$ 相接，端点 $0,1$ 都为零，故可周期延拓，$C=1/2$。$3\varepsilon/4$ 跨越前半周期及后半周期的一半，真实时钟为 $\varepsilon/2+3\varepsilon/4=5\varepsilon/4$。平均时钟为 $2\cdot3\varepsilon/4=3\varepsilon/2$；二者差为 $-\varepsilon/4=\varepsilon P(3/4)$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2 解。** 正弦项在一周期积分为零，平均导率为二，并且
+$$
+ P(r)=\frac{1-\cos(2\pi r)}{2\pi},
+ \qquad C=1/\pi .
+$$
+原函数非负，在半周期达到最大值。由 (22.2)，$t=\varepsilon/2$ 时真实时钟是 $\varepsilon+\varepsilon/\pi$。余弦只含波数 $\pm1$ 的两模态，它们有相同的乘子，因此
+$$
+ u_\varepsilon(\varepsilon/2,x)
+ =e^{-4\pi^2(\varepsilon+\varepsilon/\pi)}\cos(2\pi x).
+$$
+平均模型在该时刻则乘 $e^{-4\pi^2\varepsilon}$，不要求两者完全相等。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3 解。** 定理22.2 取 $s=1$ 得
+$$
+ \sup_{t\ge0}\|(S_\varepsilon(t)-S_0(t))f\|_2
+ \le(C\varepsilon)^{1/2}\|\nabla f\|_2 .
+$$
+取 $s=2$ 得相应上界 $C\varepsilon\|\Delta f\|_2$。这两项分别是初值固定时的 $O(\sqrt\varepsilon)$ 与 $O(\varepsilon)$ 上界；常数依赖初值的相应 Sobolev 半范数。常数初值只有零频，扩散乘子在零频恒为一，故两次演化都保持原初值，误差恰为零。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4 解。** 在 $t_j=\varepsilon_j/4<\varepsilon_j/2$ 内真实导率一直为一，故单频 $j$ 的指数为
+$$
+ 4\pi^2j^2 t_j
+ =4\pi^2j^2\frac1{16\pi^2j^2}=1/4.
+$$
+平均导率二使指数变成 $1/2$。归一化复指数的模态差范数为 $e^{-1/4}-e^{-1/2}$。实余弦 $\sqrt2\cos(2\pi jx)$ 具有范数一，同时包含正、负两个波数；两个波数的平方相同，均乘同一个实衰减因子，所以误差范数仍为上述正数。反例不依赖复值初态。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5 解。** 从时刻 $s$ 出发，波数 $k$ 的乘子是
+$$
+ \exp\left(-4\pi^2 k^{\mathsf T}
+ \left[\int_s^t A(a/\varepsilon)da\right]k\right).
+$$
+时钟积分等于 $(t-s)\bar A+\varepsilon[P(t/\varepsilon)-P(s/\varepsilon)]$。若 $t-s=\ell\varepsilon$、$\ell$ 是非负整数，则两个 $P$ 的自变量相差整数，原函数的周期性使二者相等，不论起始相位如何。积分恰等于 $(t-s)\bar A$，所以整周期长度的演化与平均热演化一致。这里利用的是所有 Fourier 模态的标量积分时钟，并不要求从零相位开始。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1 解。** 两矩阵对角且交换，平均为 $\bar H=\operatorname{diag}(2,3)$。整周期的精确演化是
+$$
+ e^{-(\varepsilon/2)H_2}e^{-(\varepsilon/2)H_1}
+ =\operatorname{diag}(e^{-2\varepsilon},e^{-3\varepsilon})
+ =e^{-\varepsilon\bar H}.
+$$
+到 $t=3\varepsilon/4$ 则先经历 $\varepsilon/2$ 的 $H_1$、再经历 $\varepsilon/4$ 的 $H_2$。第一坐标的衰减指数是 $\varepsilon/2+3\varepsilon/4=5\varepsilon/4$，第二坐标是 $2\varepsilon+\varepsilon/2=5\varepsilon/2$，所以两个乘子分别为 $e^{-5\varepsilon/4},e^{-5\varepsilon/2}$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2 解。** 令 $E=H_1-H_2$，则前半周期 $H-\bar H=E/2$，后半周期为 $-E/2$，积分得到
+$$
+ Q(r)=\begin{cases}(r/2)E,&0\le r\le1/2,\\
+ ((1-r)/2)E,&1/2\le r\le1.
+ \end{cases}
+$$
+最大系数在 $r=1/2$ 取到，故 $D=\|E\|_{\rm op}/4$。对于例23.4，
+$$
+ E=\frac12\begin{pmatrix}1&-1\\-1&-1\end{pmatrix},\qquad
+ E^2=\frac12I.
+$$
+它是 Hermitian 矩阵，特征值的模均为 $1/\sqrt2$，故 $D=1/(4\sqrt2)$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3 解。** 交换顺序后，新的单周期矩阵为 $U'=e^{-hH_1}e^{-hH_2}=U^{\mathsf T}$，因为两因子都是实对称矩阵。于是
+$$
+ U'=\frac12\begin{pmatrix}
+ p(1+p)&p(p-1)\\p-1&1+p
+ \end{pmatrix},
+ \qquad
+ U'-U=\frac{(1-p)^2}{2}\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+$$
+当 $h>0$ 时 $p<1$，差非零；其大小是单周期的顺序效应。平均矩阵仍为 $(H_1+H_2)/2$，不受这次时间顺序调整影响。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4 解。** 原 $H_1,H_2$ 都是投影，特征值为零、一。各加 $\rho I$ 后谱界为 $\mu=\rho,M=\rho+1$。由于平均矩阵也同样加 $\rho I$，振荡差、原函数与常数 $D$ 均不变，仍为 $1/(4\sqrt2)$。代入 (23.4)，全时间统一误差满足
+$$
+ \sup_{t\ge0}\|x_\varepsilon(t)-\bar x(t)\|
+ \le\frac{\varepsilon}{4\sqrt2}
+ \left(1+\frac{2(\rho+1)}{\mathrm e\rho}\right)\|x_0\|.
+$$
+$\rho>0$ 保证严格耗散；当 $\rho$ 趋零时此上界可能变大，并不等价于实际误差发散。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5 解。** 记一周期精确演化为 $U$、平均演化为 $V$，二者范数均不超过一，且 $\|U-V\|\le K\varepsilon^2$。由于周期从同相位重复，整周期时刻的演化分别为 $U^\ell,V^\ell$。对任意非交换矩阵，恒有望远镜恒等式
+$$
+ U^\ell-V^\ell
+ =\sum_{j=0}^{\ell-1}U^{\ell-1-j}(U-V)V^j
+$$
+（$\ell=0$ 时误差为零），把每项展开得到相邻两项依次相消。取算子范数，利用压缩性得
+$$
+ \|U^\ell-V^\ell\|\le\ell K\varepsilon^2\le KT\varepsilon.
+$$
+证明没有交换任何因子；即使一个周期内存在非交换差，固定有限时间的累计误差仍被快周期尺度控制。
+
+</div>

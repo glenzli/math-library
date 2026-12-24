@@ -24,6 +24,18 @@
 15. [类时圆轨、稳定内缘与近圆轨道进动](15_schwarzschild_timelike_circles_isco_and_apsidal_shift.md)
 16. [Schwarzschild 弱场光偏折与冲击参数](16_schwarzschild_weak_light_deflection_and_impact_parameter.md)
 17. [近光子球散射的对数偏折](17_near_photon_sphere_logarithmic_deflection.md)
+18. [一束光的截面怎样变小，什么时候必然聚焦](18_null_jacobi_screen_and_optical_focusing.md)
+19. [宇宙在膨胀时，同一束光有几种距离](19_flrw_redshift_and_cosmological_distance_relations.md)
+20. [再看一遍同一个共动源，红移会朝哪个方向变](20_comoving_redshift_drift_and_cosmographic_coefficients.md)
+21. [对同一个源连续观测，为什么三种距离漂移得不一样](21_distance_drift_and_same_source_experiments.md)
+22. [同一次闪光为什么能先后出现在两处](22_thin_lens_fermat_potential_and_point_mass_delays.md)
+23. [像的位置不动，透镜的质量还能怎样变](23_projected_lens_density_and_mass_sheet_degeneracy.md)
+24. [一点外部剪切怎样把爱因斯坦环展开成四尖焦散](24_point_lens_with_external_shear_and_astroid_caustic.md)
+25. [三幅像在尖点附近会合时，哪些量放大、哪些量缩小](25_cusp_fermat_reduction_signed_magnification_and_delay.md)
+26. [两幅像还分得开吗：折叠焦散的 Airy 条纹](26_wave_optics_fold_airy_and_morse_phase.md)
+27. [三幅像如何一起干涉：尖点的 Pearcey 图样](27_wave_optics_cusp_pearcey_and_finite_source.md)
+28. [点质量透镜的精确波解：一整圈驻点如何成像](28_exact_point_lens_wave_amplification_and_einstein_ring.md)
+29. [有限源怎样磨平环纹，质量片怎样改写频率](29_finite_source_wave_magnification_and_mass_sheet_scaling.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -36,3 +48,5 @@
 第十章补上非共线换系的空间轴，第十一章区分旋转钟的实测到达时差与局部同步绕圈的时间缺口。
 
 第十六章用固定端点积分推出弱场偏折至二阶；第十七章分离近光子球的对数奇异与有限部分，比较最近半径和冲击参数。
+
+第二十章区分同源红移漂移与固定时刻的运动学展开；第二十一章沿同一共动源计算距离、角宽与光度通量的时间漂移。

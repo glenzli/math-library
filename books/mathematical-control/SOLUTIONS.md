@@ -753,3 +753,154 @@ $$
 **解。** 保留两个状态，整块删去 $0.4$ 和 $0.1$，定理给 $2(0.4+0.1)=1$，满足要求。若只保留一个状态，定理给 $2(2+0.4+0.1)=5$，不能据它保证 $1.01$。因此最小有证书的阶数为二；这不是断定一阶的实际误差必定大于 $1.01$。
 
 </div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1。** 当 $D=0$，固定 $x$ 并沿任一方向取 $u=tv$，矩阵二次型相对 $t$ 只有线性项 $2t\,x^T(PB-C^T)v$。若有某对 $x,v$ 使其系数非零，取相应符号的充分大 $t$ 即使二次型为正。故 $PB=C^T$。此时只剩 $x^T(A^TP+PA)x$，要求它非正恰是该状态矩阵半负定。两个条件代回也立即得到（15.1）。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2。** 当前 $A=-2,B=1,C=-1,D=1$，所以 $S=2$，条件（15.2）为 $-4P+(P+1)^2/2\le0$，即 $P^2-6P+1\le0$。所有解为 $P\in[3-2\sqrt2,3+2\sqrt2]$，两端都为正。传递函数 $1-(s+2)^{-1}=(s+1)/(s+2)$。若去掉输出的 $u$，则 $S=0$，核条件要求 $P=-1$，不符合非负储能，所以不再存在该证书。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3。** 此时 $A=0,B=C=1,D=0$，取 $P=1$ 得 $\mathcal M(P)=0$。传递函数为 $1/s$；若 $s=\alpha+i\omega$、$\alpha>0$，其实部为 $\alpha/(\alpha^2+\omega^2)>0$。但零输入时 $x(t)=x(0)$ 并不衰减，状态矩阵有零特征值，故不是指数稳定。无源允许非耗散的储能，而非必须主动泄去它。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4。** 此例 $S=\operatorname{diag}(2,0)$，所以核条件看 $L$ 的第二项。若 $C=(1,3)^T$，它强制 $P=3$，这时第一项是 $P-1=2$，剩余条件为 $-6+2^2/2=-4\le0$，可行。若 $C=(10,1)^T$，必有 $P=1$，剩余条件为 $-2+(-9)^2/2>0$，不可行。若忽略核条件，第二种情形甚至可取 $P=10$ 使含 $S^+$ 的式子单独成立，但沿第二个输入方向有无二次约束的线性交叉项，会违反整个块不等式。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5。** 零初态的输入只驱动 $x_2$，输出也只读取 $x_2$，所以 $G(s)=1/(s+1)$，在右半平面的实部为正。如有 $P\succ0$，取第一坐标向量 $e_1$ 且 $u=0$，则 $e_1^T(A^TP+PA)e_1=2e_1^TPe_1>0$，矛盾。取 $P=\operatorname{diag}(0,1)$ 则 $PB=C^T$ 且 $A^TP+PA=\operatorname{diag}(0,-2)$，给出一个半正定证书。它恰不测量隐藏的不稳定状态。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1。** $Q_r=5$、$W_r=(2,3,0)^T/5$，故 $R_r=W_r^TW_r=(4+9)/25=13/25$。因 $J_r=0$，状态系数为 $-R_rQ_r=-13/5$。储能 $V_{\rm red}=5z^2/2$ 的导数是 $(5z)(-13z/5)=-13z^2=-(26/5)V_{\rm red}$，与 $Q_r^{1/2}R_rQ_r^{1/2}=13/5$ 所给的衰减率完全相符。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2。** 原 $A=\begin{pmatrix}0&1\\-1&-1\end{pmatrix}$，故 $G(s)=e_1^T(sI-A)^{-1}e_1=(s+1)/(s^2+s+1)$。低维 $A_r=0,B_r=1,Q_r=1$，传递函数 $G_r(s)=1/s$。它的储能 $z^2/2$ 在零输入时恒定，输入时导数等于 $u\,y_r$，故仍无源。但是它留下了零极点，零输入不衰减，常值非零输入甚至可令输出无界；不能把保无源等同于保稳定。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3。** 原矩阵 $A=(J-R)Q=\begin{pmatrix}-1&12\\-3&-4\end{pmatrix}$，$AV_r=(11,-7)^T/\sqrt2$。普通投影得到 $V_r^T AV_r=(11-7)/2=2>0$。能量投影给 $Q_r=5/2$、$W_r=(2,8)^T/(5\sqrt2)$，所以 $W_r^T AV_r=(22-56)/10=-17/5<0$。即使原矩阵有严格耗散，选错测试内积仍可能使降阶矩阵不稳定。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4。** 基底换成 $V_rT$ 后，$Q_r'=T^TQ_rT$，而 $W_r'=Q V_rT(Q_r')^{-1}=W_rT^{-T}$。所以 $A_r'=T^{-1}A_rT,\ B_r'=T^{-1}B_r,\ C_r'=C_rT$，直通项不变。代入 $D+C_r'(sI-A_r')^{-1}B_r'$，两个 $T$ 与逆矩阵中的因子全部相消，仍给 $D+C_r(sI-A_r)^{-1}B_r$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5。** 取任意常量输入 $u$，原稳态为 $x_*=-A^{-1}Bu$。按假设写 $x_*=V_r z_*$。将 $A V_r z_*+Bu=0$ 左乘 $W_r^T$ 得 $A_r z_*+B_r u=0$，因低维 $A_r$ 可逆，这就是唯一低维稳态。输出 $C_rz_*+Du=CV_rz_*+Du=Cx_*+Du$，所以两者零频增益相同。一般频率的稳态响应涉及 $(sI-A)^{-1}B$，并不由 $A^{-1}B$ 的像空间条件纳入试探空间。
+
+</div>
+
+## 第十七章　持续参考信号与输出调节方程
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+$S=0_{2\times2}$，$P=(0,1)$，$Q=(-1,0)$，$A=-a,B=b,C=1,D=0$。零误差先给 $\Pi=(1,0)$；再由 $0=-a\Pi+b\Gamma+P$ 得 $\Gamma=(a/b,-1/b)$。取 $F=\Gamma+k_0\Pi$，输入等于 $-k_0(x-r)+(a r-d)/b$。状态误差就是 $e=x-r$，直接相减得 $e(t)=e(0)e^{-(a+bk_0)t}$，对任意误差初值，当且仅当 $a+bk_0>0$ 时都指数衰减。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+$C=1,D=0,Q=(-1,0),P=0$，零误差迫使 $\Pi=(1,0)$。因此 $\Pi S=(0,-\omega)$，运动方程给
+$$
+\Gamma=(a/b,-\omega/b).
+$$
+在理想轨迹上，$b\Gamma w=a r-\omega w_2=a r+\dot r$。若只补 $a r$，当状态恰好等于 $r$ 时其导数会变成零，不能跟着正在变化的参考。加上反馈 $-k_0(x-r)$ 且令 $a+bk_0>0$，便保持所需稳定性。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+有 $A=-1,B=1,C=1,D=-1,P=0,Q=-1,S=0$，所以
+$$
+\mathcal R(0)=\begin{pmatrix}1&-1\\1&-1\end{pmatrix},\qquad
+(Pv,-Qv)^{\mathsf T}=(0,v)^{\mathsf T}.
+$$
+在非零参考方向上，两个相同行的输出却要求不同值，故不相容。原方程还直接给 $\dot x=-e-r$。若 $e(t)\to0$，则 $\dot x(t)\to-r\ne0$，从某时起导数同号且绝对值有正下界，积分得到 $x$ 无界。因此问题不仅是没选对一个反馈增益。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+此时 $S=\begin{pmatrix}0&1\\0&0\end{pmatrix}$，由输出式有 $\Pi=(1,0)$，再由 $\Pi S=(0,1)$ 得 $\Gamma=(a/b,1/b)$。令 $u=(a w_1+w_2)/b-k_0(x-w_1)$，则 $\dot e=-(a+bk_0)e$，选 $a+bk_0>0$ 即可。理想轨迹上 $w(t)=(I+tS)w(0)$。若 $Z(I+tS)w(0)\to0$ 对所有初值成立，则对每个初值这一关于 $t$ 的一次多项式每个系数都为零；特别常数项为 $Z w(0)$，故 $Z=0$。这解开了本题的 Jordan 块，并非直接援引可对角化的假设。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+实际状态满足 $\dot x=-(a+bk_0+\epsilon)x+(a+bk_0)r$，稳定条件是 $a+bk_0+\epsilon>0$。所以平衡温度及其误差为
+$$
+x_*=\frac{a+bk_0}{a+bk_0+\epsilon}r,\qquad
+e_*=-\frac{\epsilon r}{a+bk_0+\epsilon}.
+$$
+只要 $r\ne0$ 且参数误差非零，误差通常不为零。稳定只说明状态趋向某个平衡；是否调节，另外要检查这个平衡是不是参考值。
+
+</div>
+
+## 第十八章　积分跟踪的零频秩与鲁棒平衡
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+齐次矩阵是 $\begin{pmatrix}-(a+1)&-2\\1&0\end{pmatrix}$，$a=2$ 时特征多项式 $\lambda^2+3\lambda+2=(\lambda+1)(\lambda+2)$。平衡有 $x_*=r=3$，且 $0=-3x_*-2z_*+1$，故 $z_*=-4$。当 $a=3$，特征式变为 $\lambda^2+4\lambda+2$，两根 $-2\pm\sqrt2$ 仍负；平衡仍有 $x_*=3$，现在 $z_*=-11/2$。积分状态自己换了补偿量，而稳态温差仍为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+齐次矩阵的迹为 $-(\alpha+\varepsilon)$、行列式为 $\alpha\varepsilon+\beta$，所以两根实部为负：若根实则和负积正，若共轭则实部为迹的一半。平衡时 $x_*-r=\varepsilon z_*$，代入第一式得
+$$
+z_*=\frac{d-\alpha r}{\beta+\alpha\varepsilon},\qquad
+e_*=\frac{\varepsilon(d-\alpha r)}{\beta+\alpha\varepsilon}.
+$$
+固定 $\varepsilon>0$ 时若 $d\ne\alpha r$，泄漏要求平衡时有非零的误差来维持 $z_*$，故不再精确调节。令 $\varepsilon$ 趋零时该误差趋零，且在 $\varepsilon=0$ 的积分系统中平衡误差恰为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+扩充矩阵为 $A_a=\begin{pmatrix}-1&0\\1&0\end{pmatrix}$ 和 $B_a=(1,-1)^{\mathsf T}$。行向量 $(1,1)$ 满足 $(1,1)A_a=0$ 且 $(1,1)B_a=0$，因此在任何状态反馈下都仍是零左特征方向。直接相加两个微分式得到 $\frac d{dt}(x+z)=-r$；所以 $x(t)+z(t)=x(0)+z(0)-rt$。当 $r\ne0$ 时不可能两状态都收敛到有限平衡。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+虽然控制器状态可以任意多，$D-CA^{-1}B$ 是 $2\times1$ 矩阵，其像至多一维。因此 $(D-CA^{-1}B)H(\ker F)$ 不可能是 $\mathbb R^2$，违反（18.4）。再看全状态积分扩充，零频矩阵有 $n+2$ 行却只有 $n+1$ 列，不能满行秩，也无法稳定这两个自由误差方向。本题针对任意二维参考；若所给全部参考限制在单一直线，维数反例本身就不排除跟踪。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+平衡时 $z_*=e_*/a_c$，$x_*=u_*=-(b_c/a_c+k_c)e_*$。用 $e_*=x_*-r$ 得
+$$
+e_*=-\frac{r}{1+k_c+b_c/a_c}.
+$$
+分母非零，因为齐次闭环 Hurwitz 时平衡线性方程可逆；也可直接由其行列式 $a_c(1+k_c)+b_c$ 验证。非零 $r$ 因而不可能零误差。若允许单独读入参考，取 $u=r$（或 $u=r-k_0(x-r)$ 且 $1+k_0>0$），则 $\dot e=-(1+k_0)e$（第一种对应 $k_0=0$）且不需要积分状态。这并不属于命题 18.4 只读误差的结构。
+
+</div>

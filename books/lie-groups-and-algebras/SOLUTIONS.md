@@ -1083,31 +1083,31 @@ $$
 
 <div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
 
-由矩阵单位轨道计数，\(\dim\mathcal U=\binom{4+3-1}{3}=20\)。若 \(\sum_\sigma a_\sigma P_\sigma=0\)，限制到那三个仅在一个位置放 \(e_2\)、其余放 \(e_1\) 的基张量。把该位置从 \(i\) 送到 \(j\) 的恰有两个置换；若一个是 \(\sigma\)，另一个就是 \(\sigma\tau\)，其中 \(\tau\) 交换除 \(i\) 外的两个位置。相应矩阵元为零给出 \(a_{\sigma\tau}=-a_\sigma\)。当 \(i\) 遍历三个位置，这对任意对换 \(\tau\) 成立，故由所有对换生成 \(S_3\)，必 \(a_\sigma=\operatorname{sgn}(\sigma)a_1\)。而带符号总和确实为零，因为每个三位置基张量必重复一个基向量。关系空间一维，\(\dim\mathcal S=5\)。
+由矩阵单位轨道计数，$\dim\mathcal U=\binom{4+3-1}{3}=20$。若 $\sum_\sigma a_\sigma P_\sigma=0$，限制到那三个仅在一个位置放 $e_2$、其余放 $e_1$ 的基张量。把该位置从 $i$ 送到 $j$ 的恰有两个置换；若一个是 $\sigma$，另一个就是 $\sigma\tau$，其中 $\tau$ 交换除 $i$ 外的两个位置。相应矩阵元为零给出 $a_{\sigma\tau}=-a_\sigma$。当 $i$ 遍历三个位置，这对任意对换 $\tau$ 成立，故由所有对换生成 $S_3$，必 $a_\sigma=\operatorname{sgn}(\sigma)a_1$。而带符号总和确实为零，因为每个三位置基张量必重复一个基向量。关系空间一维，$\dim\mathcal S=5$。
 
 </div>
 
 <div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
 
-对称块的基由 \(e_i\otimes e_i\) 与 \(e_i\otimes e_j+e_j\otimes e_i\)（\(i<j\)）组成，维数 \(n(n+1)/2\)；交替块用 \(e_i\otimes e_j-e_j\otimes e_i\)（\(i<j\)），维数 \(n(n-1)/2\)。当 \(n=2\)，交替块由 \(e_1\otimes e_2-e_2\otimes e_1\) 张成；施加 \(U^{\otimes2}\) 后，\(e_1\otimes e_2\) 的系数为 \(U_{11}U_{22}-U_{12}U_{21}=\det U\)，而其余系数由交替性定下。因此它是一维行列式表示。
+对称块的基由 $e_i\otimes e_i$ 与 $e_i\otimes e_j+e_j\otimes e_i$（$i<j$）组成，维数 $n(n+1)/2$；交替块用 $e_i\otimes e_j-e_j\otimes e_i$（$i<j$），维数 $n(n-1)/2$。当 $n=2$，交替块由 $e_1\otimes e_2-e_2\otimes e_1$ 张成；施加 $U^{\otimes2}$ 后，$e_1\otimes e_2$ 的系数为 $U_{11}U_{22}-U_{12}U_{21}=\det U$，而其余系数由交替性定下。因此它是一维行列式表示。
 
 </div>
 
 <div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
 
-对任一 \(U\in\mathrm U(n)\)，取模为一的 \(z\) 使 \(z^n=\det U\)，则 \(S=z^{-1}U\in\mathrm{SU}(n)\)，且 \(U^{\otimes r}=z^r S^{\otimes r}\)。乘标量不影响能否交换，而且酉群每个张量算子已在特殊酉群的复线性张成中。两群的张成与交换代数遂相同。可是被一个算子族逐点固定与被其每个元素的任意标量倍固定不同。具体地，在 \(r=n\)，非零全交替张量 \(\sum_{\sigma\in S_n}\operatorname{sgn}(\sigma)e_{\sigma(1)}\otimes\cdots\otimes e_{\sigma(n)}\) 被 \(U^{\otimes n}\) 乘 \(\det U\)，由展开行列式可见。因此它被特殊酉群固定，却不被一般酉矩阵固定。
+对任一 $U\in\mathrm U(n)$，取模为一的 $z$ 使 $z^n=\det U$，则 $S=z^{-1}U\in\mathrm{SU}(n)$，且 $U^{\otimes r}=z^r S^{\otimes r}$。乘标量不影响能否交换，而且酉群每个张量算子已在特殊酉群的复线性张成中。两群的张成与交换代数遂相同。可是被一个算子族逐点固定与被其每个元素的任意标量倍固定不同。具体地，在 $r=n$，非零全交替张量 $\sum_{\sigma\in S_n}\operatorname{sgn}(\sigma)e_{\sigma(1)}\otimes\cdots\otimes e_{\sigma(n)}$ 被 $U^{\otimes n}$ 乘 $\det U$，由展开行列式可见。因此它被特殊酉群固定，却不被一般酉矩阵固定。
 
 </div>
 
 <div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
 
-两个子空间分别为 \((\bigwedge^2 V)\otimes V\) 和 \(V\otimes(\bigwedge^2 V)\) 在张量空间中的像，均为二维；按第 2 题 \(\bigwedge^2 V\) 带行列式作用，所以两块的表示都是 \(\det\otimes V\)。交集的向量被 \((12),(23)\) 都乘 \(-1\)。这两个对换生成 \(S_3\)，故这样的向量全交替；但在两个基向量的三重张量中，各基张量总有重复，交替张量必为零。于是两块之和为直和，维数 \(4\)。两块分别与全对称空间正交，因为各自和全对称空间属于某次自伴翻转的相反特征值。全对称空间由按 \(e_2\) 出现次数 \(0,1,2,3\) 形成的四个轨道和张成，维数 \(4\)，它的正交补正好就是这一直和。
+两个子空间分别为 $(\bigwedge^2 V)\otimes V$ 和 $V\otimes(\bigwedge^2 V)$ 在张量空间中的像，均为二维；按第 2 题 $\bigwedge^2 V$ 带行列式作用，所以两块的表示都是 $\det\otimes V$。交集的向量被 $(12),(23)$ 都乘 $-1$。这两个对换生成 $S_3$，故这样的向量全交替；但在两个基向量的三重张量中，各基张量总有重复，交替张量必为零。于是两块之和为直和，维数 $4$。两块分别与全对称空间正交，因为各自和全对称空间属于某次自伴翻转的相反特征值。全对称空间由按 $e_2$ 出现次数 $0,1,2,3$ 形成的四个轨道和张成，维数 $4$，它的正交补正好就是这一直和。
 
 </div>
 
 <div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
 
-固定前 \(r-1\) 个输入基向量，补末位置 \(e_u\) 后作置换，然后取与末位置 \(e_u\) 的内积，对 \(u=1,\ldots,n\) 求和。若 \(r\) 不动，则每个 \(u\) 存活，对前面已实施 \(P_{\widehat\sigma}\)，所以得到 \(nP_{\widehat\sigma}\)。若 \(r\) 非不动点，设 \(\sigma(a)=r,\ \sigma(r)=b\)，其中 \(a,b\le r-1\)。输出末位置是原位置 \(a\) 的基向量，所以只有与它相同的那个 \(u\) 存活。此 \(e_u\) 已被送到位置 \(b\)，恰相当于删去 \(r\) 后把原来的 \(a\) 直接送到 \(b\)，其余移动不变，得到 \(P_{\widehat\sigma}\)。
+固定前 $r-1$ 个输入基向量，补末位置 $e_u$ 后作置换，然后取与末位置 $e_u$ 的内积，对 $u=1,\ldots,n$ 求和。若 $r$ 不动，则每个 $u$ 存活，对前面已实施 $P_{\widehat\sigma}$，所以得到 $nP_{\widehat\sigma}$。若 $r$ 非不动点，设 $\sigma(a)=r,\ \sigma(r)=b$，其中 $a,b\le r-1$。输出末位置是原位置 $a$ 的基向量，所以只有与它相同的那个 $u$ 存活。此 $e_u$ 已被送到位置 $b$，恰相当于删去 $r$ 后把原来的 $a$ 直接送到 $b$，其余移动不变，得到 $P_{\widehat\sigma}$。
 
 </div>
 
@@ -1115,43 +1115,297 @@ $$
 
 <div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
 
-对第一式，\(\mathbf i=\mathbf j=(1,1)\)，故两个行置换都保留；\(\mathbf a=\mathbf b=(1,2)\) 使列端只保留恒等。取 \(G^{-1}\) 第一列的两项相加，得 \((1-1/n)/(n^2-1)=1/[n(n+1)]\)。对第二式，行和列都为 \((1,2)\)，两端都只保留恒等，得 \(1/(n^2-1)\)。同理，若同一列而不同行，矩 \(1/[n(n+1)]\) 不变，这时是两个列置换与一个行置换。
+对第一式，$\mathbf i=\mathbf j=(1,1)$，故两个行置换都保留；$\mathbf a=\mathbf b=(1,2)$ 使列端只保留恒等。取 $G^{-1}$ 第一列的两项相加，得 $(1-1/n)/(n^2-1)=1/[n(n+1)]$。对第二式，行和列都为 $(1,2)$，两端都只保留恒等，得 $1/(n^2-1)$。同理，若同一列而不同行，矩 $1/[n(n+1)]$ 不变，这时是两个列置换与一个行置换。
 
 </div>
 
 <div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
 
-第一、二行正交给 \(\sum_{a=1}^n U_{1a}\overline{U_{2a}}=0\)。乘 \(U_{22}\overline{U_{12}}\) 并取期望，\(a=2\) 的项是 \(1/[n(n+1)]\)。所有 \(a\ne2\) 的项在置换非第 2 列后，均与 \(a=1\) 项同值，因此
-\[
+第一、二行正交给 $\sum_{a=1}^n U_{1a}\overline{U_{2a}}=0$。乘 $U_{22}\overline{U_{12}}$ 并取期望，$a=2$ 的项是 $1/[n(n+1)]$。所有 $a\ne2$ 的项在置换非第 2 列后，均与 $a=1$ 项同值，因此
+$$
  0=\frac{1}{n(n+1)}+(n-1)\mathbb E[U_{11}U_{22}\overline{U_{12}}\overline{U_{21}}],
-\]
-得到所求 \(-1/[n(n^2-1)]\)。
+$$
+得到所求 $-1/[n(n^2-1)]$。
 
 </div>
 
 <div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
 
-令 \(N=r!\)，\(G={\bf1}{\bf1}^\mathsf T\)，在全一列方向的唯一非零特征值是 \(N\)。相应正交投影为 \({\bf1}{\bf1}^\mathsf T/N\)，所以 \(G^\dagger={\bf1}{\bf1}^\mathsf T/N^2\)。两个端点都只含索引 \(1\)，所有 \(\delta\) 都为 1，双重和有 \(N^2\) 项，各等于 \(1/N^2\)，得到 1。
+令 $N=r!$，$G={\bf1}{\bf1}^\mathsf T$，在全一列方向的唯一非零特征值是 $N$。相应正交投影为 ${\bf1}{\bf1}^\mathsf T/N$，所以 $G^\dagger={\bf1}{\bf1}^\mathsf T/N^2$。两个端点都只含索引 $1$，所有 $\delta$ 都为 1，双重和有 $N^2$ 项，各等于 $1/N^2$，得到 1。
 
 </div>
 
 <div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
 
-令 \(u\) 为六维全一列，\(v_\sigma=\operatorname{sgn}(\sigma)\)。两列正交，平方范数都为 \(6\)。记相应投影为 \(P=u u^\mathsf T/6\)、\(Q=v v^\mathsf T/6\)。Gram 的对角元为 \(8\)；相对置换是对换时为 \(4\)，是三循环时为 \(2\)。不同位置的相对置换奇偶性由 \(v_\sigma v_\tau\) 给出，于是逐项核对得
-\[
+令 $u$ 为六维全一列，$v_\sigma=\operatorname{sgn}(\sigma)$。两列正交，平方范数都为 $6$。记相应投影为 $P=u u^\mathsf T/6$、$Q=v v^\mathsf T/6$。Gram 的对角元为 $8$；相对置换是对换时为 $4$，是三循环时为 $2$。不同位置的相对置换奇偶性由 $v_\sigma v_\tau$ 给出，于是逐项核对得
+$$
  G=6I+18P-6Q.
-\]
-在 \(\operatorname{im}P,\operatorname{im}Q,\operatorname{im}(I-P-Q)\) 上分别为 \(24,0,6\)，所以 \(G^\dagger=P/24+(I-P-Q)/6\)。取四组长度为 \(3\) 的全 \(1\) 索引，相应两列都为 \(u\)，故该矩等于 \(u^\mathsf T G^\dagger u=6/24=1/4\)。
+$$
+在 $\operatorname{im}P,\operatorname{im}Q,\operatorname{im}(I-P-Q)$ 上分别为 $24,0,6$，所以 $G^\dagger=P/24+(I-P-Q)/6$。取四组长度为 $3$ 的全 $1$ 索引，相应两列都为 $u$，故该矩等于 $u^\mathsf T G^\dagger u=6/24=1/4$。
 
 </div>
 
 <div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
 
-每一行之和为 \(F_r(n)=\sum_{\sigma\in S_r}n^{c(\sigma)}\)。从 \(S_r\) 的置换添入 \(r+1\) 时，可以把它单独写成新循环，多一个因子 \(n\)；也可以插在已有 \(r\) 个字母之一的后面，循环总数不变。这些操作可由删去新字母唯一逆转，所以 \(F_{r+1}(n)=(n+r)F_r(n)\)，而 \(F_1(n)=n\)。全一列是 \(G\) 的特征向量，特征值 \(F_r(n)>0\)，无论其他特征值中有无零，都有 \(G^\dagger{\bf1}={\bf1}/F_r(n)\)。四组全 \(1\) 索引代入积分公式，得到
-\[
+每一行之和为 $F_r(n)=\sum_{\sigma\in S_r}n^{c(\sigma)}$。从 $S_r$ 的置换添入 $r+1$ 时，可以把它单独写成新循环，多一个因子 $n$；也可以插在已有 $r$ 个字母之一的后面，循环总数不变。这些操作可由删去新字母唯一逆转，所以 $F_{r+1}(n)=(n+r)F_r(n)$，而 $F_1(n)=n$。全一列是 $G$ 的特征向量，特征值 $F_r(n)>0$，无论其他特征值中有无零，都有 $G^\dagger{\bf1}={\bf1}/F_r(n)$。四组全 $1$ 索引代入积分公式，得到
+$$
  \mathbb E|U_{11}|^{2r}
   =\frac{r!}{F_r(n)}
   =\frac{r!}{n(n+1)\cdots(n+r-1)}.
-\]
+$$
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解。** $U=e^{i\theta}$，其角切向量由 $X=i$ 给出，$-\operatorname{Re}(i^2)=1$，即度量为 $d\theta^2$。空乘积 $W=1$，$\rho_1=0$，$\delta=e^{i\rho_1\theta}=1$。所以 $L_{\mathrm{rad}}=\partial_\theta^2$ 且 $\Delta e^{im\theta}=-m^2 e^{im\theta}$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解。** 由 $\partial_{\theta_1}=(\partial_a+\partial_b)/2$、$\partial_{\theta_2}=(\partial_a-\partial_b)/2$，二次项为 $\tfrac12(\partial_a^2+\partial_b^2)$，余切项为 $\cot b\,\partial_b$。此时 $\rho=(1/2,-1/2)$，$|\rho|^2=1/2$，$\delta=2i\sin b$。它与 $a$ 无关，所以 $\Delta_\theta\delta=\tfrac12\partial_b^2\delta=-\delta/2$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解。** 记 $z_j=e^{i\theta_j}$。对 $f=\sum_j z_j$，平直二次微分给 $-f$。在一对正则角 $j,k$ 上，$i(z_j-z_k)\cot((\theta_j-\theta_k)/2)=-(z_j+z_k)$，因为 $z_j-z_k=2i e^{i(\theta_j+\theta_k)/2}\sin((\theta_j-\theta_k)/2)$。每个 $z_j$ 在所有配对中出现 $n-1$ 次，故 $L_{\mathrm{rad}}f=-f-(n-1)f=-nf$。等式两边作为群上的函数光滑，所以碰撞点也成立。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解。** 对角限制为 $f=e^{im\sum_j\theta_j}$，对每个角的一阶导数都是 $imf$，所以每个 $(\partial_{\theta_j}-\partial_{\theta_k})f=0$。平直二阶微分之和是 $-nm^2 f$；径向结论由光滑性延到全群。这个函数只看总角，不看任何差角，因而不受差角方向的漂移项影响。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解。** 写 $a=(\theta_j+\theta_k)/2$、$b=(\theta_j-\theta_k)/2$。$f=\sum_l\cos\theta_l$ 给 $\partial_{\theta_j}f-\partial_{\theta_k}f=-\sin(a+b)+\sin(a-b)=-2\cos a\sin b$。乘以 $\cot b$ 等于 $-2\cos a\cos b=-(\cos\theta_j+\cos\theta_k)$，右式没有除法，且是周期的。故两角在圆周相撞到角 $\theta$ 时，该项趋于 $-2\cos\theta$；用其他角度提升计算也一样。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解。** 给 $\lambda$ 每项加 $q$ 等于从分子行列式的第 $j$ 行提出 $e^{iq\theta_j}$，所以新特征标是 $(\det U)^q\chi_\lambda(U)$。平方差为
+$$
+E_{\lambda+q(1,\ldots,1)}-E_\lambda
+=2q\sum_j(\lambda_j+\rho_j)+nq^2
+=2q\sum_j\lambda_j+nq^2.
+$$
+$\sum_j\rho_j=0$，但 $\sum_j\lambda_j$ 随起始中心权变化，故即使固定 $q$，增量也不总相同，甚至可以为负，例如从 $\lambda=(1,\ldots,1)$ 用 $q=-1$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解。** 令 $k=k_t^{(1/2)}$。行列式等于
+$$
+k(\theta_1-\varphi_1)k(\theta_2-\varphi_2)
+-k(\theta_1-\varphi_2)k(\theta_2-\varphi_1).
+$$
+$\theta_1$ 加 $2\pi$ 后，第一行两项都变号；$\delta(\theta)=2i\sin((\theta_1-\theta_2)/2)$ 也变号，商不变。反之，若用整数频率，分子不会随单角的整圈移动而变号，而分母会。不能用分子恒零来挽救这种替换：取 $\theta=\varphi=(0,\pi)$，整数频率的行列式为 $k_t^{(0)}(0)^2-k_t^{(0)}(\pi)^2>0$，因为两个量的差与和分别是正的奇频和、偶频和乘二。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解。** 绝对一致收敛允许先展开两个级数再积分。由 $\int \overline{\chi_\lambda(V)}\chi_\mu(V)\,dV=\mathbf 1_{\lambda=\mu}$，积分只剩
+$$
+\sum_\lambda e^{-(s+t)E_\lambda}\chi_\lambda(U)\overline{\chi_\lambda(W)}
+=K_{s+t}(U,W).
+$$
+当 $W=\mathrm{Id}$，$\chi_\lambda(\mathrm{Id})$ 是矩阵表示的实正整数维数，因此 $K_t(U,\mathrm{Id})$ 中 $\chi_\lambda(U)$ 的系数是 $e^{-tE_\lambda}\dim V_\lambda$。一般的类核不直接给每项多乘维数，这里来自第二个变量取单位元。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解。** 若 $\lambda$ 非零且所有坐标等于 $q$，则 $E_\lambda=nq^2\ge n$，$q=\pm1$ 取等。否则存在 $k$ 使 $\lambda_k-\lambda_{k+1}\ge1$。任何 $i\le k<j$ 都对（21.2）的成对和至少贡献一，故该和至少 $k(n-k)\ge n-1$；平方和至少为一。因此非零频率的衰减率均至少为 $n$，包括 $n=1$ 的常列情形。零均值即 $\chi_0$ 系数为零，余项的平方模逐个乘 $e^{-2tE_\lambda}$。Parseval 得算子范数不超过 $e^{-tn}$，在特征标 $\lambda=(1,\ldots,1)$ 上达到。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解。** 分子行列式两项共带有 $e^{ima}$，取差后为 $2i e^{ima}\sin((m+1)b)$；分母是 $2i\sin b$。$a$ 方向算子 $\tfrac12\partial_a^2$ 的衰减率为 $m^2/2$。对 $b$ 方向，设 $g(b)=\sin((m+1)b)/\sin b$，则
+$$
+\left(\tfrac12\partial_b^2+\cot b\,\partial_b\right)g
+=\frac{(\sin b\,g)''+\sin b\,g}{2\sin b}
+=-\frac{(m+1)^2-1}{2}g .
+$$
+因此总衰减率为 $m^2/2+\big((m+1)^2-1\big)/2=m(m+1)$，也等于 $|(m+1/2,-1/2)|^2-|(1/2,-1/2)|^2$。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+取平面的标准正交基 $u,v$ 和轴上的单位向量 $a$。基 $u\wedge a,v\wedge a$ 上，$t^{-1}$ 固定 $a$ 而在原平面按 $-\theta$ 旋转，故所求矩阵是
+$$
+ R(-\theta)-I=
+  \begin{pmatrix}\cos\theta-1&\sin\theta\\
+                 -\sin\theta&\cos\theta-1\end{pmatrix}.
+$$
+其行列式为 $(\cos\theta-1)^2+\sin^2\theta=2(1-\cos\theta)$，即单位圆上该角与零角之间的弦长平方。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+$\mathfrak{so}(5)$ 的实维数为 $\binom52=10$，其中两个平面各自的面积元给 $\mathfrak t$ 的二维。两个平面的交叉楔积给四个实维数，每个平面与固定轴又各给两个；所以 Jacobian 的共轭方向共八维。两角余弦为 $0,1/2$，配对因子由 (22.5) 为 $4(0-1/2)^2=1$；轴因子为 $2(1-0)=2$ 与 $2(1-1/2)=1$。总乘积为 $2$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+全部代表是 $(s\alpha,t\beta)$ 和 $(t\beta,s\alpha)$，其中 $s,t$ 各自取 $\pm1$，共有八个。每一组翻转都能补偿固定轴的定向，与原矩阵保向共轭。没有其它代表，因为一般位置时实旋转平面由共轭特征值对唯一给出。若两组 $Q_1,Q_2$ 把同一个 $t$ 都送到 $g$，则 $Q_2^{-1}Q_1$ 与 $t$ 交换。其中心化子是 $T$，因此 $Q_1 T=Q_2 T$，不是两个不同的商坐标。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+由密度直接积分，
+$$
+ \Pr(\varphi>\pi/2)=\frac1\pi[\varphi-\sin\varphi]_{\pi/2}^\pi
+                  =\frac12+\frac1\pi.
+$$
+若 $x=\cos\varphi$，迹为 $1+2x$。把带权平均写为按 $[0,\pi]$ 均匀角平均 $(1+2x)^2(1-x)=1+3x-4x^3$。两个奇次项的平均因角关于 $\pi/2$ 对称而为零，故迹平方的平均恰是 $1$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+$m=2$ 时 (22.6) 相对于独立余弦的乘积测度，密度为 $2(X-Y)^2(1-X)(1-Y)$。展开括号。$\mathbb E(X-Y)^2=1$，乘 $-X-Y$ 的部分为总奇次数而期望为零，乘 $XY$ 的部分是
+$$
+ \mathbb E[X^3Y+XY^3-2X^2Y^2]=-2(1/2)^2=-1/2 .
+$$
+所以质量为 $2(1-1/2)=1$。两个余弦的独立性只用于参考测度，乘上该密度后的联合分布并不独立。
+
+</div>
+
+[返回第二十二章习题](22_odd_special_orthogonal_weyl_density.md#习题)
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+两个矩阵的指标分别是 $4\sin a\sin b=\sqrt6$ 与 $-4\sin a\sin b=-\sqrt6$。两值的不同已足以证明它们不是保向共轭。第一矩阵的同类角对为 $(a,b),(b,a),(-a,-b),(-b,-a)$。这是两个平面顺序乘上两种偶变号选择；只把一个角变号的代表属于另一个类。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+记 $X,Y$ 为两个独立的均匀角余弦。$\operatorname{tr}g=2(X+Y)$，根据 (23.5) 要在参考乘积测度下平均
+$$
+ 4(X+Y)^2(X-Y)^2=4(X^4+Y^4-2X^2Y^2).
+$$
+均匀角下 $\mathbb EX^2=1/2$，由 $\cos^4\theta=(3+4\cos2\theta+\cos4\theta)/8$ 有 $\mathbb EX^4=3/8$。利用独立性，答案为 $4(2\cdot3/8-2(1/2)^2)=1$。一次或奇次余弦矩从来没有进入这个积。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+选 $\det S=-1$ 的正交 $S$，令 $g'=SgS^\mathsf T$。这是 $G$ 上的群自同构，故推前的 Haar 概率测度仍是自身。共轭保持完整的多重特征值，因而 $F$ 不变；而 $g'-(g')^\mathsf T=S(g-g^\mathsf T)S^\mathsf T$，由 (23.2) 知 Pfaffian 变号。函数有界可积，换元后积分等于自己的负数，必为零。这里没有把矩阵取负，也没有要求 $F$ 对取负或对转置有何对称性。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+从 (22.6) 除以 (23.5)，共同的 Vandermonde 平方与反平方根因子相消。在共同密度不为零的地方，常数比为 $2^{m(m-1)-(m-1)^2}=2^{m-1}$，余下 $\prod_p(1-x_p)$，所以
+$$
+ \mathbb E_{\mathrm B}[F]
+ =2^{m-1}\,\mathbb E_{\mathrm D}\Bigl[F\prod_{p=1}^m(1-x_p)\Bigr].
+$$
+两密度在对角重合的点都为零，是 Lebesgue 零测集，不影响此式。取 $F=1$ 就得到 $\mathbb E_{\mathrm D}\prod_p(1-x_p)=2^{1-m}$。如果误把两个旋转群的重数设为相同，连常数函数都不能归一。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+在 $\mathrm{SO}(2)$ 中，角度 $\theta$ 均匀采样于 $[0,2\pi)$，迹为 $2\cos\theta$。于是迹平方平均为 $4/(2\pi)\int_0^{2\pi}\cos^2\theta\,d\theta=2$。$\mathrm{SO}(4)$ 的计算依靠两张不同旋转平面的相互作用，密度中出现 $(X-Y)^2$；$\mathrm{SO}(2)$ 只有一张平面，不能使用这份加权，答案也相应不同。
+
+</div>
+
+[返回第二十三章习题](23_even_special_orthogonal_weyl_orientation_and_pfaffian.md#习题)
+
+## 第二十四章　紧辛群的 Weyl 密度
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+交换条件要求 $U=\left(\begin{smallmatrix}a&b\\-\bar b&\bar a\end{smallmatrix}\right)$，酉条件等价于 $|a|^2+|b|^2=1$，这时行列式正好为一。反过来，任意特殊酉二阶矩阵由其一个单位列和与之正交且指定行列式的第二列唯一确定；写第一列为 $(a,-\bar b)$，此第二列必须为 $(b,\bar a)$，故同属该集合。其两个特征值互为共轭，选上半圆的那一个为 $e^{\mathrm i\theta}$，便有 $\theta\in[0,\pi]$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+$A_{12}$ 的旋转角为 $-\pi/3$，$B_{12}$ 的为 $\pi$，两个 $B$ 对角参数分别为 $2\pi/3,4\pi/3$。每个因子 $|1-e^{\mathrm i\varphi}|^2=2-2\cos\varphi$，四个值依次为 $1,4,3,3$，乘积为 $36$。另有两个对角 $A$ 方向是环面本身，不在这四个平面中。总实维数为 $2+4\cdot2=10$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+行列式 $\sin\theta_1\sin(2\theta_2)-\sin(2\theta_1)\sin\theta_2$ 等于 $2\sin\theta_1\sin\theta_2(\cos\theta_2-\cos\theta_1)$。代入 (24.3)，密度为
+$$
+ \frac8{\pi^2}\sin^2\theta_1\sin^2\theta_2(\cos\theta_2-\cos\theta_1)^2 .
+$$
+换 $x_a=\cos\theta_a$ 后为 $(8/\pi^2)(x_2-x_1)^2\sqrt{1-x_1^2}\sqrt{1-x_2^2}$。两角下行列式平方的积分为 $2!(\pi/2)^2$，由两正弦的正交性直接算得；乘原式常数 $2/\pi^2$ 为一。坐标换元保积分，因此两个密度均归一化。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+单角密度为 $(2/\pi)\sin^2\theta$，故 $x\in[-1,1]$ 的密度为 $(2/\pi)\sqrt{1-x^2}$。迹是 $2x$，均值因奇对称为零。二阶矩用 $x=\sin u$ 计算：$\int_{-1}^1x^2\sqrt{1-x^2}\,dx=\int_{-\pi/2}^{\pi/2}\sin^2u\cos^2u\,du=\pi/8$，故 $\mathbb E[(2x)^2]=(8/\pi)(\pi/8)=1$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+对于 $(\theta,\theta)$，只有角差为零的 $A_{12}$ 平面整体不动；两个倍角以及角和 $2\theta$ 都不是 $2\pi$ 的倍数。固定 Lie 代数是原有两环面实方向加上这一个实二维平面，维数四。对于 $(0,\theta)$，角差、角和及 $2\theta$ 都非零模 $2\pi$，但第一对的 $B_{11}$ 角为零，同样多两个实方向，中心化子亦为四维。这些情况的共轭方向比一般位置少两个自由度，所以 (24.2) 的一个因子为零；其角参数本身也位于低维片上，不贡献整维体积。
+
+</div>
+
+## 第二十五章　紧辛群的正弦投影与迹协方差
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+$n=2$ 时，偶数且不超过四的次数才有均值负一，故依次为 $0,-1,0,-1,0,0$。方差依式 (25.4) 为 $1,2,2,3,4,4$。在 $m\ge5=2n+1$ 后，两项都计满 $n$：对每个 $1\le r\le n$，$r+m$ 和 $m-r$ 均在低频投影之外，且为不同频率，各贡献一个平方范数。所以饱和值为 $2n=4$，不是只数了一个频移分支的 $n$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+在 $(m,\ell)=(1,5)$ 时，唯一可能重合的基指标是 $r=2$，公共频率 $3$ 仍在投影之内，故协方差零。对 $(2,6)$，仍是 $r=2$，但公共频率为四；短指数的 $+\phi_4$ 与长指数的 $-\phi_4$ 都留下，故为负一。对 $(3,7)$ 同理，公共频率五，也为负一。对 $(2,5)$，两指数差为三，要求 $r=3/2$，没有这样的整数基指标，因此无重合，协方差为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+设 $\theta$ 密度为 $(1-\cos2\theta)/\pi$。对正整数 $k$，余弦正交给 $\mathbb E\cos(k\theta)=-1/2$ 若 $k=2$，其余为零。故 $T_1,T_3$ 均值为零，$T_2$ 均值为负一。$T_m^2=2+2\cos(2m\theta)$，故 $T_1$ 的二阶矩一、方差一，$T_2$ 的二阶矩二、方差也是一。$T_1 T_3=2\cos(2\theta)+2\cos(4\theta)$，期望为负一；因两个均值均零，协方差正是负一。这里没有调用投影公式。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+固定 $r$ 时 $\sin^2(rx)=r^2x^2+O(r^4x^4)$。对有限个 $r$ 求和，得到 $K_n(x,x)=(2/\pi)\sum_{r=1}^n r^2 x^2+O_n(x^4)$。由 $\sum r^2=n(n+1)(2n+1)/6$，再对 $[0,\epsilon]$ 积分，结论为
+$$
+ \mathbb E N_\epsilon=\frac{n(n+1)(2n+1)}{9\pi}\epsilon^3+O_n(\epsilon^5).
+$$
+线性项为零来自两倍角端点的共同正弦零点。此误差常数依赖 $n$，所以不能不加控制地同时让 $n\to\infty$。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+每个 $\sin^2(rx)$ 关于 $x=\pi/2$ 对称，且归一化的 $\phi_r$ 范数平方为一，所以 $K_n$ 在前半区间的积分为 $n/2$。令 $C_{rs}=\int_0^{\pi/2}\phi_r(x)\phi_s(x)\,dx$；用 (25.2) 对指示函数，因其平方是自己，方差等于 $\operatorname{tr}C-\operatorname{tr}C^2$。在 $n=2$，两对角项为 $1/2$，非对角项由积化和差积分为
+$$
+ C_{12}=\frac1\pi\int_0^{\pi/2}(\cos x-\cos 3x)\,dx=\frac4{3\pi}.
+$$
+于是 $\operatorname{tr}C=1$，$\operatorname{tr}C^2=1/2+32/(9\pi^2)$，方差为 $1/2-32/(9\pi^2)$。
 
 </div>

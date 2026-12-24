@@ -25,6 +25,10 @@
 17. [闭合驱动围出的面积，如何变成 Lie 括号漂移](17_signed_areas_lie_brackets_and_stroboscopic_cancellation.md)
 18. [有限时间出发，与在固定阈值离开，分别改动多少延迟](18_dynamic_fold_finite_entry_and_threshold_asymptotics.md)
 19. [扫过折叠时，哪些小余项不会挪走首项延迟](19_fold_delay_under_small_nonautonomous_remainders.md)
+20. [同宿分离有多少，先沿旧轨道记一笔能量账](20_homoclinic_splitting_and_melnikov_first_variation.md)
+21. [Duffing 分界线上，阻尼和周期推力哪一项占上风](21_duffing_separatrix_integrals_and_transverse_homoclinic.md)
+22. [单摆周期的小振幅展开与分界对数渐近](22_pendulum_period_small_amplitude_and_separatrix_asymptotics.md)
+23. [慢变谐振子的作用量与长时间相位近似](23_slow_harmonic_oscillator_action_and_uniform_phase_approximation.md)
 
 [习题解答](SOLUTIONS.md)
 

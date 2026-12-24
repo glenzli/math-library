@@ -934,3 +934,1011 @@ $$
 恰与分块估计的两项同阶。这个方向没有使用局部下界，只用平滑上界与热演化能量恒等式。
 
 </div>
+
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1** 平方长度为 $a^2+ab+b^2=((a+b)^2+a^2+b^2)/2$，其值是正整数，故至少一。于是任意两个不同的 $h\mathcal L$ 格点相距至少 $h$。以球内各格点为心放半径 $h/2$ 的开圆盘，它们互不相交并全在以 $x$ 为心、半径 $(\rho+1/2)h$ 的球内。两份面积相比得数目至多 $(2\rho+1)^2$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2** 令 $h=2^{-m}$。只取第零子胞元的三角形是 $hT$，除距离原点恰为 $h$ 的其他两角外全在开球内。任一不同的小三角为 $h(T+a p_1+b p_2)$，其中 $a,b$ 为非负整数且不全为零，这是相似映射依次迭代的平移公式。该三角的点都可写为 $h[(a+u)p_1+(b+v)p_2]$，$u,v\ge0$。平方长度是 $h^2[(a+u)^2+(a+u)(b+v)+(b+v)^2]$，随两坐标非减且在 $u=v=0$ 时已至少 $h^2$，故这些三角不进入开球。去掉的边界角点质量零，所求质量恰为 $3^{-m}$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3** 若 (18.3) 的常数写作 $c_0,C_0$，则
+$$
+ B_K\bigl(x,(u/C_0)^{1/\beta}\bigr)
+ \subset B_R(x,u)
+ \subset B_K\bigl(x,(u/c_0)^{1/\beta}\bigr).
+$$
+对足够小的 $u$，两边半径均不超过一，可以应用 (18.2)。两边质量都与 $u^{d_f/\beta}$ 同阶，故中间球质量也同阶。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4** 取含 $x$ 的尺度 $h\asymp r$ 的胞元，用支撑距 $x$ 不超过 $2h<r$ 的平顶函数，能量至多 $C h^{-\beta}\le C' r^{-\beta}$，且分别在 $x,y$ 取一和零；给最小能量的上界。反向对任何候选函数，由电阻定义有 $1=|f(x)-f(y)|^2\le R(x,y)E(f)\le C r^\beta E(f)$，所以 $E(f)\ge C^{-1}r^{-\beta}$。最小值确实取到，可用第六章的电阻表示函数按两端值正规化。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5** 设曲线为 $\gamma:[0,1]\to K$、起终点之间欧氏距离 $r>0$。函数 $s\mapsto|\gamma(s)-\gamma(0)|$ 连续，从零到 $r$，为每个 $j$ 取首次达到 $jr/N$ 的时刻 $s_j$；这些时刻严格递增。相邻欧氏点距至少为 $r/N$，因为到固定起点的距离相差 $r/N$。因此电阻分段长度和至少为 $cN(r/N)^\beta=c r^\beta N^{1-\beta}\to\infty$。命题 18.4 控制的是欧氏弧长，而 $\beta<1$ 的电阻距离在小尺度把长度的相对比例放大了。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1** 将总路径按弧长均分，最大一段至多 $Ar/N$。要求它不超过 $\gamma(t/N)^{1/d_w}$，即
+$$
+ N^{1-1/d_w}\ge (A/\gamma) r/t^{1/d_w}.
+$$
+因此可以取 $N$ 为常数倍 $(r^{d_w}/t)^{1/(d_w-1)}$ 向上取整、至少一。当 $r/t^{1/d_w}$ 充分小时，第一步本身就在窗口内；当这个比很大时，分段次数正按上述幂次增大。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2** 所需不等式为 $C r^\beta N^{-\beta}\le c t^{1-\alpha}N^{-(1-\alpha)}$。由于 $\beta=d_w(1-\alpha)>1-\alpha$，它等价于
+$$
+ N^{\beta-(1-\alpha)}\ge(C/c)r^\beta/t^{1-\alpha}.
+$$
+两边取 $1/(1-\alpha)$ 次幂，得到 $N^{d_w-1}\ge(C/c)^{1/(1-\alpha)}r^{d_w}/t$。再取 $1/(d_w-1)$ 次幂，正是所报分段量级。这个推导要求链已具有 $N^{-\beta}$ 的电阻步距，不能假设电阻空间有欧氏意义下的有限弧长参数。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3** 垫片直径为一，取 $t=1$，(19.3) 给对所有 $x,y$ 的 $p_1(x,y)\ge c e^{-C}=:c_*$。对 $t>1$，半群给
+$$
+ p_t(x,y)=\int_Kp_1(x,z)p_{t-1}(z,y)\,d\mu(z)\ge c_*\int_Kp_{t-1}(z,y)\,d\mu(z)=c_*.
+$$
+最后用核对称和质量保持。这个时间段的守恒把短时间统一正值延续下去，不能把短时的幂次因子当作长期衰减预测。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4** 代入后，指数中的非负量为 $t^{(\kappa d_w-1)/(d_w-1)}$。若 $\kappa>1/d_w$，它趋零，若等号则恒为一；这两种情况下指数因子不会把下界压小到零。若 $\kappa<1/d_w$，该量发散，指数因子下界趋零。因为 (19.3) 只是一条单向界，这个判定不单独给出远处的真实衰减率。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5** 设 $s=t/N$。两端积分点各偏离中心至多 $\rho$，于是它们的距离不超过 $\eta s^{1/d_w}/2+2\rho$。取 $\rho\le\eta s^{1/d_w}/4$ 即可；若统一要求球半径不超过一，还可以把常数另缩小。球质量下界是常数乘 $\rho^{d_f}$，采用上述尺度时为常数乘 $s^\alpha$。$N$ 个核给 $s^{-N\alpha}$，$N-1$ 个球给 $s^{(N-1)\alpha}$，剩下 $s^{-\alpha}$。如果每球再减半，使用同样的球质量界会将证明给出的下界多乘 $2^{-d_f(N-1)}$；这是一个每步固定的代价，不改变指数幂次。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1** 左端是 $2\cdot3^{-2}+2\cdot3^{-4}=20/81$，右端加 $1/81$ 得 $21/81$。这个地址前缀左右各选两次，所以
+$$
+ \mu_p(C_{0202})=(1/4)^2(3/4)^2=9/256.
+$$
+由引理 20.1，球半径为 $1/81$ 时，对该柱集内任意球心质量都等于 $9/256$，包括区间端点。对数商为 $\log(256/9)/(4\log3)$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2** 前者的零频率是 $1/2$，后者是 $1$。两点的局部维数分别为
+$$
+ a_{1/4}(1/2)=\frac{\log4}{\log3}-\frac12,\qquad
+ a_{1/4}(1)=\frac{\log4}{\log3}.
+$$
+全零地址是 $0$，对应较大指数。若 $x$ 是交替地址对应的点，则质量比 $\mu_p(B(0,r))/\mu_p(B(x,r))$ 的对数除以 $\log r$ 趋于 $1/2$。因此前者相对于后者趋于零，即 $0$ 处的质量小尺度衰减更快。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3** 写 $d=\log2/\log3$，自然半径上的质量是 $2^{-n}=(3^{-n})^d$。若 $3^{-(n+1)}<r\le3^{-n}$，则 $r^d$ 与 $\mu_{1/2}(B(x,r))$ 均在 $[2^{-(n+1)},2^{-n}]$ 内，前者按半径幂次夹逼，后者由球的包含关系夹逼。故
+$$
+ \tfrac12 r^d\le\mu_{1/2}(B(x,r))\le 2r^d.
+$$
+取对数后，多出的有界常数除以 $\log r$ 趋零。这个证明只看地址长度，因为同一长度的所有柱集质量都相同。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4** 两个平方权重分别是 $1/16$ 和 $9/16$，故
+$$
+ Z_n(2)=(5/8)^n,\qquad
+ \tau_{1/4}(2)=\frac{\log(8/5)}{\log3},\qquad
+ p_2=\frac{1/16}{(1+9)/16}=\frac1{10}.
+$$
+平方之前两支的左、右质量比是 $1:3$；平方之后是 $1:9$。归一化不改变这项比值，因此左支的份额下降。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5** 设 $L_m=2^{2^m}$，前 $m-1$ 块的总长度是 $S_{m-1}$。当 $m\ge2$，
+$$
+ \frac{S_{m-1}}{L_m}\le(m-1)\,2^{2^{m-1}-2^m}
+                   =(m-1)\,2^{-2^{m-1}}\longrightarrow0.
+$$
+若第 $m$ 块全零，块末零频率至少为 $L_m/(S_{m-1}+L_m)\to1$；若全二，块末零频率至多为 $S_{m-1}/(S_{m-1}+L_m)\to0$。当 $p\ne1/2$ 时，(20.3) 在这两列自然半径上的比值分别趋于不同的 $a_p(1)$ 与 $a_p(0)$，所以局部维数不存在；当 $p=1/2$ 时所有柱集质量仅依赖位数，20.3 题的球估计给出局部维数 $\log2/\log3$。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1** 定理 21.2 给 $\dim_HE_{1/2}=H(1/2)/\log3=\log2/\log3=\dim_H C$。对 $\mu_p$，零频率几乎处处等于 $p$，所以在 $p\ne1/2$ 时，和全测集 $E_p$ 不相交的 $E_{1/2}$ 必为零测集。Hausdorff 维数看用小集合覆盖所需的代价；$\mu_p$ 的概率看指定的非均匀质量分配。两者不度量同一件事。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2** 由上一题组的计算，$p_2=1/10$，而 $p\ne1/2$ 时 $q\mapsto p_q$ 严格单调，故 $q=2$ 是唯一极小点。代入两项的对数式得
+$$
+ \begin{aligned}
+ 2a_{1/4}(1/10)-\tau_{1/4}(2)
+ &=\frac{2\log4-(9/5)\log3-\log(8/5)}{\log3}\\
+ &=\frac{\log10-(9/10)\log9}{\log3}
+  =\frac{H(1/10)}{\log3}.
+ \end{aligned}
+$$
+最后一步用 $H(1/10)=-(1/10)\log(1/10)-(9/10)\log(9/10)$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3** 对正整数集合的每个子集 $S$，令地址的第 $2^j$ 位在 $j\in S$ 时为 $0$，其余所有位为 $2$。在前 $n$ 位中，零的个数不超过 $\lfloor\log_2n\rfloor$，故零频率趋于零。不同的 $S$ 至少在一个可选位置上给出不同数字，而 $C$ 内这样的地址唯一。这样将正整数集合的幂集单射到 $E_0$ 中，证明它不可数。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4** 由推论 21.3，所求最小值由 $E_p$ 达到。$p=1/4$ 时有
+$$
+ \frac{H(1/4)}{\log3}=\frac{\log4}{\log3}-\frac34,\qquad
+ \dim_H C-\frac{H(1/4)}{\log3}=\frac34-\frac{\log2}{\log3}>0.
+$$
+正号也可由 $2^4<3^3$ 直接验证。若 $p=1/2$，$H(p)=\log2$，每个全质量 Borel 集的维数都等于支集维数，差为零。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5** 写 $m=|w|$，定义 $T_w(x)=\ell_w+3^{-m}x$。这在地址前粘上 $w$，所以它是从 $C$ 到 $C_w$ 的双射。如果原地址前 $n$ 位的零个数是 $k_n$，粘上后的前 $n+m$ 位有 $k(w)+k_n$ 个零。两者零频率之差绝对值至多为 $m/(n+m)$，故频率极限是否存在及其值都不受粘贴影响。于是 $T_w(E_\theta)=E_\theta\cap C_w$。覆盖在 $T_w$ 下将直径乘 $3^{-m}$，逆变换乘 $3^m$，二者不改变 Hausdorff 维数。推理不需要 $\theta$ 位于开区间。
+
+</div>
+
+## 第二十二章
+
+### 累计分叉密度和临界测度
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解 22.1。** 将 $n=5q+r$，$0\le r<5$。每个完整周期恰两次分叉，余下 $r$ 层贡献 $\min(r,2)$，所以
+$$
+S_n=2q+\min(r,2)=2n/5+O(1).
+$$
+因此密度趋于 $2/5$，由定理 22.2 三个全局维数都等于
+$$
+s=\frac{2\log2}{5\log3}.
+$$
+由于 $S_n-2n/5$ 有界，临界覆盖代价 $2^{S_n}3^{-ns}=2^{S_n-2n/5}$ 从上下由正的常数夹住。按正文 §22.3 的均匀柱集质量估计和覆盖论证，$\mathcal H^s(E_b)$ 有严格正的下界及有限上界。这里不仅知道维数相同，还知道临界代价不会随层数崩到零或无限增大。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解 22.2。** 前 $n$ 个正整数中恰有 $\lfloor\sqrt n\rfloor$ 个完全平方数，故 $S_n=\lfloor\sqrt n\rfloor$，密度趋于零，Hausdorff、下盒和上盒维数都为零。但自由层依然无穷多：任一无限零一序列可以依次指定第 $1^2,2^2,3^2,\ldots$ 层上的允许数字为零或二，其余层填零。此构造是单射，因为若两个序列首次在第 $k$ 个自由层不同，相应点位于不同的第 $k^2$ 层分离柱集。无限零一序列不可数，故集合不可数。均匀分叉概率的每个柱集质量为 $2^{-\lfloor\sqrt n\rfloor}$，趋于零；一单点包含于地址的每个前缀柱集中，故其质量只能为零。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解 22.3。** 令 $T_j=\sum_{i=1}^{j}L_i$ 为第 $j$ 块的结束层，$T_0=0$。由 $L_j=2^{2^j}$，
+$$
+\frac{T_{j-1}}{L_j}\le (j-1)\frac{L_{j-1}}{L_j}
+=(j-1)2^{-2^{j-1}}\longrightarrow0.
+$$
+在奇数 $j$ 处，最后一块全自由，故 $S_{T_j}\ge L_j$，从而 $S_{T_j}/T_j\ge L_j/(T_{j-1}+L_j)\to1$。在偶数 $j$ 处最后一块全强制，故 $S_{T_j}\le T_{j-1}$，比例至多 $T_{j-1}/(T_{j-1}+L_j)\to0$。由于一切累计密度均在零与一之间，其下极限恰为零，上极限恰为一。因此 Hausdorff 与下盒维数都是零，而上盒维数为 $d_0=\log2/\log3$。即使某些阶段几乎像完整 Cantor 集一样，任意稀疏的大尺度子列仍足以降低 Hausdorff 维数。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解 22.4。** 规定 $b_n=S_n-S_{n-1}$。因为 $0<\theta<1$，非取整量 $\theta n$ 每步严格增加却小于一，故取整后的每步增量恰为零或一，并且 $S_0=0$，所以它正是合法分叉序列的累计和。由
+$$
+-1<S_n-\theta n\le0
+$$
+可知密度趋于 $\theta$，三个全局维数都为 $s=d_0\theta$。又偏差有界，正文临界测度判据给 $0<\mathcal H^s(E_b)<\infty$。这里可按层精确选择分叉使累计误差不到一次分叉，不要求分叉序列真的具有固定周期；$\theta$ 为无理数时同一构造仍成立。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解 22.5。** 非取整序列的每步差为
+$$
+\frac12\pm\frac{\sqrt{n+1}-\sqrt n}{4}.
+$$
+由于 $0<\sqrt{n+1}-\sqrt n\le1$，两个差值都在 $[1/4,3/4]$ 内，故取整后的每步差只能为零或一。从零层的累计值零开始，即构造出两个合法分叉序列。二者密度都趋于一半，所以三个维数皆为 $s=d_0/2$。但是
+$$
+S_n^- -n/2\to-\infty,\qquad
+S_n^+ -n/2\to+\infty.
+$$
+在负号构造中，临界覆盖代价 $2^{S_n^- -n/2}$ 趋零，故 $\mathcal H^s(E_{b^-})=0$。在正号构造中，若某球半径满足 $3^{-(n+1)}<r\le3^{-n}$，其质量至多
+$$
+3^{1+s}2^{-(S_n^+-n/2)}r^s .
+$$
+前面的系数随 $n$ 趋零且与球心无关。因此对于任意 $M>0$，所有足够细的覆盖的球质量均可用 $r^s/M$ 的倍数控制，覆盖代价至少为 $M$ 乘固定的正数。令 $M$ 任意大即可证明 $\mathcal H^s(E_{b^+})=\infty$。密度的一半仅决定指数，正负的次线性偏差却决定临界测度的不同命运。
+
+</div>
+
+## 第二十三章
+
+### 尺度块密度与局部放大
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解 23.1。** 任取起点与长度 $k=7q+r$（$0\le r<7$）。由于序列以七为周期，从任意起点开始的连续七层都恰有两自由层，所以整个块的自由层数为 $2q+c$，其中 $0\le c\le r$。它与 $2k/7=2q+2r/7$ 的差是 $c-2r/7$，绝对值至多七，不依赖起点或长度。故累计密度趋于 $2/7$，而最大与最小块密度也都趋于 $2/7$。由两个定理，Hausdorff、下盒、上盒、Assouad、下维数全部等于 $2d_0/7$。这不是对所有同密度序列都成立，而是使用了周期性给出的统一块误差界。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解 23.2。** 到前 $n$ 层为止，任何已经开始的自由块都满足 $j\le n^{1/3}$，故
+$$
+0\le S_n\le\sum_{1\le j\le n^{1/3}}j=O(n^{2/3}).
+$$
+累计密度趋零，所以全局三个维数均为零。对每个长度 $k$，取任意 $j\ge k$ 的自由块，其中有长度 $k$ 的全一子块，因此 $A_k=k$。相邻自由块之间的强制层数为
+$$
+(j+1)^3-(j^3+j)=3j^2+2j+1,
+$$
+趋于无限，故每个长度 $k$ 都能找到全零窗口，所以 $B_k=0$。定理 23.2 给 $\dim_A=d_0$、$\dim_L=0$。全局上自由层越来越罕见，但局部一旦进入足够长的自由块，仍可放大出完整分叉的行为。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解 23.3。** 新累计数为 $\widetilde S_n=n-S_n$，由上一题 $\widetilde S_n/n\to1$，故三个全局维数都为 $d_0$。任一长度 $k$ 的新窗口计数为
+$$
+k-(S_{n+k}-S_n),
+$$
+所以新最大块数 $\widetilde A_k=k-B_k=k$，新最小块数 $\widetilde B_k=k-A_k=0$。于是 $\dim_A=d_0$，而 $\dim_L=0$。主时间线上几乎全部层都自由，使 Hausdorff 维数达到完整三分 Cantor 集的大小；不过原来稀少而很长的自由块变成了越来越长的强制块，任何正的局部下维数指数都会在这些窗口失败。所以二者所衡量的是不同尺度条件，没有矛盾。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解 23.4。** 记误差 $e_n=S_n-\theta n$，则
+$$
+S_{n+k}-S_n=\theta k+(e_{n+k}-e_n),
+\qquad |e_{n+k}-e_n|\le2C.
+$$
+因此所有累计与窗口的平均密度均趋于 $\theta$，而且窗口收敛对起点一致；两章维数公式给全部五种维数为 $s=d_0\theta$。
+
+对球质量，令 $3^{-(n+1)}<r\le3^{-n}$。球最多相交三个第 $n$ 层柱集，因此
+$$
+\mu(B(x,r))\le3\,2^{-S_n}
+\le3^{1+s}2^C r^s .
+$$
+另一方面包含 $x$ 的第 $n+1$ 层柱集直径至多 $3^{-(n+1)}<r$，完全在球内，故
+$$
+\mu(B(x,r))\ge2^{-S_{n+1}}
+\ge 2^{-C}3^{-(n+1)s}
+\ge 2^{-C}3^{-s}r^s .
+$$
+上下界的常数不依赖 $x,r$，也适用于 $n=0$ 的大尺度。这是均匀幂次球质量的一个显式例子，常称为 Ahlfors 正则的质量估计。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解 23.5。** 对每个长度 $n$，取块起点零，就有 $B_n\le S_n\le A_n$。两侧比值分别趋于 $b_*,a$，故
+$$
+b_*\le\liminf_{n\to\infty}S_n/n
+\le\limsup_{n\to\infty}S_n/n\le a.
+$$
+乘 $d_0$ 并代入两章的精确公式即给全部所需不等式。正文 §23.4 的构造是在奇层自由、偶层强制的底稿中，于第 $j^3$ 层插入长 $j$ 的全自由或全强制块，且两种各出现任意长的块。到前 $n$ 层改变的密度是 $O(n^{-1/3})$，因此 Hausdorff、下盒、上盒维数同为 $d_0/2$；两种任意长的纯块又强制 $A_k=k,B_k=0$，所以 $\dim_L=0,\dim_A=d_0$。它恰实现所需的严格不等式
+$$
+0<d_0/2=d_0/2=d_0/2<d_0.
+$$
+其中相等的三个数对应三种全局维数，最左和最右分别对应下维数与 Assouad 维数。
+
+</div>
+
+## 第二十四章　有限状态图导向 Cantor 集的维数与路径计数
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+特征方程为 $\lambda^2-\lambda-1=0$，正 Perron 根 $\rho=(1+\sqrt5)/2$。取 $v=(\rho,1)^\mathsf T$，则 $Av=(\rho+1,\rho)^\mathsf T=\rho v$，确为正本征向量。等收缩比维数公式给出
+
+$$
+s=\frac{\log((1+\sqrt5)/2)}{\log3}.
+$$
+
+所有两个起点的 Hausdorff 和盒维数均为这个值。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+从 $(P_1(0),P_2(0))=(1,1)$ 开始，每步用 $A$ 左乘。依次得到
+
+$$
+(1,1),\ (2,1),\ (3,2),\ (5,3),\ (8,5).
+$$
+
+从第一状态出发的路径数为 $1,2,3,5,8$。其增长率为黄金比 $\rho<2$，因为走到第二状态后下一步只有一个可选边，而不能任意二选一。粗界 $2^n$ 是合法上界，却未反映状态约束。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+使用 $v_1=\rho,v_2=1$，有
+
+$$
+p_{1\to1}=1/\rho,\qquad p_{1\to2}=1/\rho^2,\qquad
+p_{2\to1}=1.
+$$
+
+前两个概率和为一，由 $\rho^2=\rho+1$ 可验。路径 $1\to2\to1$ 的概率为 $\rho^{-2}\cdot1=\rho^{-2}$。柱质量公式给 $v_1/(\rho^2 v_1)=\rho^{-2}$，吻合。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+矩阵平方为 $2\operatorname{Id}$，本征值为 $\sqrt2,-\sqrt2$，Perron 根 $\rho=\sqrt2$，可取正本征向量 $(\sqrt2,1)^\mathsf T$。维数为 $\log\sqrt2/\log4=1/4$。虽归一化矩阵幂在偶数奇数之间会交替，但逐坐标有 $v/v_+\le\mathbf1\le v/v_-$，乘非负矩阵幂仍给出路径数的上下界常数倍 $\rho^n$。这一证明不需要幂的收敛，因此周期不构成障碍。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+每个状态只有一条出边，所以从给定起点只存在一条无限路径；它的嵌套柱区间长度为 $r^n\to0$，故极限集只有唯一一点。邻接矩阵每行和为一，$A\mathbf1=\mathbf1$，正本征向量说明 Perron 根为一，公式给 $s=\log1/\log(1/r)=0$。单点的 Hausdorff 零维测度按定义等于一，符合 $0<\mathcal H^0<\infty$ 的陈述。
+
+</div>
+
+## 第二十五章　非等比图导向分形的加权压力与停止柱
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+加权矩阵是单标量 $M(s)=3^{-s}+9^{-s}$，临界方程 $3^{-s}+9^{-s}=1$。令 $x=3^{-s}$，则 $x+x^2=1$，唯一正根 $x=(\sqrt5-1)/2$。几何维数为
+
+$$
+s_*=\frac{\log((1+\sqrt5)/2)}{\log3}.
+$$
+
+正本征向量可取一，所以两条边的概率分别为 $x,x^2$，它们依临界方程相加为一。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+写 $x=3^{-s_*}$，$x+x^2=1$。取 $v=(x,x^2)^\mathsf T$，因矩阵第一行相乘得到 $x(x+x^2)=x$，第二行得到 $x^2(x+x^2)=x^2$，确有 $M(s_*)v=v$。四条边的概率分别为
+
+$$
+p_{11}=x,\quad p_{12}=x^2,\qquad
+p_{21}=x,\quad p_{22}=x^2.
+$$
+
+例如 $p_{21}=x^2 v_1/v_2=x$。由 $x+x^2=1$，两行出边概率分别归一。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+此时 $M(s)=\begin{pmatrix}x&x^2\\x^2&0\end{pmatrix}$，令特征值为一，得
+
+$$
+\det(\operatorname{Id}-M(s))=1-x-x^4=0.
+$$
+
+函数 $x+x^4$ 在 $[0,1]$ 严格增长，从零到二，所以有唯一根 $x_*\in(0,1)$。在此根处，向量 $(1,x_*^2)^\mathsf T$ 严格为正且是特征值一的本征向量，故由 Perron 性质一确为谱半径，根的确是临界值。代入 $x=1/2$ 时 $x+x^4=1/2+1/16=9/16<1$，所以 $x_*>1/2$。因 $s_*=-\log x_*/\log3$，得 $s_*<\log2/\log3$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+由粗夹界
+
+$$
+\frac{\log2}{\log9}\le s_*\le\frac{\log2}{\log3}.
+$$
+
+用谱半径二作为整体路径增长率并假定所有收缩比都是 $1/3$，等价于将加权矩阵上界取为 $3^{-s}A$。实际某些收缩比可能更小，从而真实谱半径不超过这个上界；临界根可以提前到达。因此只按较大收缩比处理给的是上界，而非一般的精确维数。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+按停止规则，父柱长度大于 $\varepsilon$，最后一步比例不小于 $1/5$，所以每个停止柱长度 $r_w$ 满足
+
+$$
+\frac1{100}<r_w\le\frac1{20}.
+$$
+
+Perron 向量全相等时每柱质量正好为 $r_w^{1/2}$，故它大于 $1/10$ 而不超过 $1/\sqrt{20}$。全部停止柱概率总和为一，若柱数为 $M$，便有 $M/\sqrt{20}\ge1$、$M/10<1$，即 $\sqrt{20}\le M<10$。作为整数，柱数至少五、至多九。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解 26.1。** $\alpha=1/2$、$M=2$、$N=5$。所以 $W_2=5\cdot2=10$，$W_3=5\cdot2^2=20$，$W_4=5^2\cdot2^2=100$。盒维数是 $\log_3 2+\log_9(5/2)=\tfrac12\log_3 10$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解 26.2。** 这里 $\ell(k)=\lfloor k/2\rfloor$，$W_k=8^\ell2^{k-\ell}=2^{k+2\ell}$。偶数 $k$ 得 $2^{2k}$，奇数 $k$ 得 $2^{2k-1}$；相差一个常因子而不是不同指数，除以 $k\log 2$ 取对数极限都为 $2$。事实上编码像是整张单位方纸。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解 26.3。** $M=1$、$N=r$，(26.2) 给出 $\dim_{\rm B}K=\log r/\log n$。若唯一列号为 $i$，所有点的横坐标都是 $\sum_{j\ge1}i/m^j=i/(m-1)$；于是地毯是这条竖线上的一个允许行数字集，横向没有选择。$r=1$ 时它缩成一个点，公式给出零。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解 26.4。** 级别 $k=2$ 有 $\ell=1$，只记录第一格的行号。在第一格为 $(0,0)$ 时，第二步列取 $0,1$ 得左下角 $(0,0),(1/4,0)$；在第一格为 $(0,1)$ 时得 $(0,1/4),(1/4,1/4)$；在第一格为 $(1,1)$ 时得 $(1/2,1/4),(3/4,1/4)$。每个矩形边长都是 $1/4$。贴边只会让一个见证点落到相邻数块里；半径 $1/4$ 的球仍只触及固定数目的格矩形，覆盖数下界至多损失常倍。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解 26.5。** 两者 $N=6$。两列版本的盒维数是 $\log_3 2+\log_9 3=\log_3 2+1/2$；三列版本为 $1+\log_9 2=1+\frac12\log_3 2$。后者比前者大 $\frac12(1-\log_3 2)>0$。所以同样总格数，若更多非空列参与，等尺度覆盖数可以变大。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解 27.1。** 分列的幂权是 $1^{1/2},4^{1/2}$，所以列概率是 $(1/3,2/3)$。单格列的格质量为 $1/3$；四格列的每格质量为 $(2/3)/4=1/6$。后一列得到 $2/3$ 而非 $4/5$。Hausdorff 维数 $\log_3(1+2)=1$，盒维数 $\tfrac12\log_3 10>1$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解 27.2。** 各列等概率，每列内也等概率，故 $\mu(Q_k)=M^{-k}r^{-\ell(k)}$。用 $m^{-ks_*}=M^{-k}r^{-\alpha k}$，二者之比是 $r^{\alpha k-\ell(k)}\in[1,r]$。任意小球都是某级柱集，因而质量被半径的 $s_*$ 次幂的固定倍数控制，质量分布法给 $\mathcal H^{s_*}(\Sigma)>0$。另一方面用整层柱集覆盖，总代价至多
+$$
+M^k r^{\ell(k)}m^{-ks_*}=r^{\ell(k)-\alpha k}\le1.
+$$
+令 $k\to\infty$ 得到有限性。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解 27.3。** 此时 $q=(1/5,4/5)$，列内条件分布仍均匀，$\alpha=1/2$。分子为 $H(q)+(2/5)\log4=\log5-(2/5)\log4$，故局部指数是它除以 $\log2$。最优列分布应为 $p=(1/3,2/3)$，指数 $\log_2 3$；上节给出的相对熵差在 $q\ne p$ 时严格为正，故等概率选格的指数严格偏低。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解 27.4。** 取 $k=2\cdot4^r$，到 $k$ 为止的一共有 $\sum_{j=0}^r4^j=(4^{r+1}-1)/3$ 个一，而到 $k/2=4^r$ 为止只有 $(4^r-1)/3$ 个一，故 $A_k\to2/3$、$A_{k/2}\to1/3$。取 $k=4^{r+1}$，一的总数与前一种 $k$ 相同，平均趋于 $1/3$；但 $k/2=2\cdot4^r$ 的平均趋于 $2/3$。所以差值沿两条子列分别趋于 $1/3$ 和 $-1/3$，后一条已否定用 $\liminf$ 的版本。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解 27.5。** 两种分配的 $(M,N)$ 都是 $(2,6)$，盒维数一样。Hausdorff 维数的对数内分别为 $1+\sqrt5$ 与 $2\sqrt3$。因 $(1+\sqrt5)^2=6+2\sqrt5<12=(2\sqrt3)^2$，第一种维数更低；第二种的等列格数恰使 Jensen 等号成立，Hausdorff 维数达到其盒维数。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** $M=2,N=5,\alpha=1/2$，故 $a=\ell(4)=2$。若 $l=6$，则 $b=3,\gamma=0$，只补第 $3$ 层的行号，后裔数为 $2^2\cdot4=16$。若 $l=10$，则 $b=5,\gamma=1$，在老列上补第 $3,4$ 层的行号，第 $5$ 层两种数字一起选，其余新层只选列。后裔数为 $2^6(5/2)\cdot4\cdot1=640$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 每段中凡有新的行号，就有 $s$ 种选择，包括新选列的层；新的列号有 $M$ 种。所以每个窗口的后裔数都是 $M^{l-k}s^{b-a}$，只依赖两级，不依赖窗口。上下两个局部指数都为 $\log M/\log m+\log s/\log n$；全局盒公式里 $N/M=s$，也完全一样。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 由 $l\le(k+k/\alpha)/2$ 得 $\ell(l)\le\alpha l\le(1+\alpha)k/2<k$；同时 $l-k=(\alpha^{-1}-1)k/2+O(1)\to\infty$，故比值 $m^{l-k}$ 可以任意大。在此区间里补的每个行号都落入已固定列号，故全取最密或最疏列分别达到两界。若 $l-k$ 有界，换一个指数产生的比例至多常倍，不能排除它仍是统一覆盖指数。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 上局部维数为 $\log_3 2+\log_9 4=2\log_3 2$，下局部维数为 $\log_3 2+\log_9 1=\log_3 2$。盒维数是 $\log_3 2+\log_9(5/2)$，故介于两者之间且两侧均为严格不等。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 唯一列号不提供选择。粗窗口已冻结 $\ell(k)$ 个行号，细窗口恰再冻结 $\ell(l)-\ell(k)$ 个，每个新行位置可取 $r_0$ 种。因此后裔数是 $r_0^{\ell(l)-\ell(k)}$，两局部指数均为 $\log r_0/\log n$，这也包括 $r_0=1$ 的单点。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 列 $0,2$ 之间空一列，第二列的相邻允许行间隔二，第一列只有一行，所以满足分离条件。由第 28 章，上下局部维数分别是 $2\log_3 2$、$\log_3 2$；由第 26、27 章，盒维数是 $\tfrac12\log_3 10$，Hausdorff 维数是 $\log_3(1+\sqrt4)=1$。双 Lipschitz 对应保证这里的两个局部维数也成立于欧氏图形。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** $\alpha=1/2$，故 $1/4$ 位于平台之前。式 (29.1) 的系数 $\vartheta(1-\alpha)/(1-\vartheta)=1/6$，上谱为 $\tfrac12\log_3 10+\tfrac16\log_3(8/5)$，下谱为 $\tfrac12\log_3 10+\tfrac16\log_3(2/5)$。两列格数不等，所以两个谱值都未到达相应平台。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 当 $\vartheta=3/4$ 时，$b=\ell(l)=\alpha k/\vartheta+O(1)=(2/3)k+O(1)$，最终小于 $k$。所以细窗口需补的行号全部属于粗窗口已固定的列，不再出现同时开放新行和新列的阶段；可以一直选最大列或最小列。于是上下指数就是第 28 章的极端列公式，即分别为 $2\log_3 2$ 和 $\log_3 2$。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 令列号依次为 $1,0,0,\ldots$ 与 $0,1,1,\ldots$，行号均为零。两种二进制展开都给 $x=1/2$，故都编码为 $(1/2,0)$。但序列在第一级就分开，距离为正。列号 $0,1$ 之间没有空档，当位差正能被所有后续位抵消，所以双 Lipschitz 的下界证明在这里失效。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 第一段的混合系数 $\vartheta(1-\alpha)/(1-\vartheta)$ 在 $\vartheta=\alpha$ 等于 $\alpha$，代回恰得到平台公式；在 $\vartheta\downarrow0$ 时系数趋零，回到 $s_{\rm B}$。若 $N_+=N_-$，两种极端与平均同值，整谱恒定；反之，只要列格数不全相同，严格有 $N_-<N/M<N_+$，所以两谱在临界点之前各有非零变化。
+
+</div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** $a=(1/4)^2+(3/4)^2=5/8$，$d_2=\log(8/5)/\log3$，且 $1/27=3^{-3}$，故近距离概率为 $a^3=125/512$。恰共有前三位还要第四位分歧，概率为 $(1-a)a^3=375/4096$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** $a=p\cdot p+(1-p)(1-p)$ 是两个权重由其本身加权的平均，故不超过 $p_{\max}$；而 $a=1/2+2(p-1/2)^2\ge1/2$。取倒数、再取对数，给所需两边。上界当且仅当 $p=1/2$，这时两个不等式同时取等。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 首位不同，两点距离至少 $1/3$，不能贡献 $0<r\le1/3$ 的开距离事件。首位相同的概率为 $a$，条件距离是两个新的独立样本距离除以三，所以 $C(r)=a C(3r)$。迭代得 $C(3^{-k})=a^k C(1)$；距离等于一的两个端点事件概率零，$C(1)=1$。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 设 $u=a3^s\ne1$，则
+$$
+I_{s,n}=(1-a)B_s\,\frac{1-u^n}{1-u}+u^n .
+$$
+若 $s>d_2$，$u>1$，除以 $u^n$ 后第一项趋于 $(1-a)B_s/(u-1)$，加上尾项的一，极限为 $1+(1-a)B_s/(u-1)$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 共有 $k$ 位时，两点在长度 $\rho^k$ 的父区间中，但处在分开的两端，中间空隙 $(1-2\rho)\rho^k$。故 $|X-Y|^{-s}$ 在该事件上介于 $\rho^{-ks}$ 与 $(1-2\rho)^{-s}\rho^{-ks}$。乘上共有位数概率 $(1-a)a^k$ 后求和，有限当且仅当 $a\rho^{-s}<1$，即 $s<\log(1/a)/\log(1/\rho)$；等号时正下界的层和发散。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 两样本都等于零，故 $D(h)=\mathbb E(h-|X-Y|)_+=h$。减去光滑背景的平移差只在范数上产生 $O(h)$，不改变主阶 $\sqrt h$，所以 (31.4) 的小尺度积分比较于 $\int_0^1h^{-2s}dh$，有限恰在 $s<1/2$。Cantor 测度的 $d_2>0$，平方误差阶从 $h$ 提高到 $h^{1+d_2}$，阈值因此更高。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** $a=1/2$，所以 $D(1)=3/5$，用 (31.2) 得 $D(1/9)=(1/6)^2(3/5)=1/60$。阈值为 $\tfrac12(1+\log 2/\log3)$，严格小于才属于相应的 $H^s$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** $a=5/8$，所以 $D(1)=(13/8)/(19/8)=13/19$，$D(3^{-k})=(13/19)(5/24)^k$。等权情形的倍率 $1/6$ 小于 $5/24$，因此等权时误差随分辨率提高而消失得更快。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 在足够小的正平移上，$\|\Delta_h f\|_2^2$ 被两个正的常数倍 $h^{1+d_2}$ 夹住；而 $2s=1+d_2$，所以积分密度被两个相应常数倍 $1/h$ 夹住。截断积分介于两个常数倍 $\log h_0+N\log3$ 之间，故随 $N$ 线性增长，也就是随截断尺度倒数对数增长。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** $H-\widetilde H$ 光滑紧支撑，平移差范数至多 $|h|\|(H-\widetilde H)'\|_2$；大平移再用两倍函数范数作界，故它属于每个 $0<s<1$ 的 $H^s$。加减它不改变成员资格。反之，未减背景的 $F$ 在半条实线上恒为一，已经不是实线的 $L^2$ 函数，更不可能是定义 (31.4) 中的 $H^s$ 成员。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 闭球是与 $x$ 的前 $n$ 位完全相同的柱，质量 $2^{-n}$。再从其中除去还和 $x$ 的下一位相同的子柱，剩下与 $x$ 恰共享 $n$ 位的球壳，质量 $2^{-n-1}$。若 $x,y$ 在同一长度 $j$ 的柱、$y,z$ 在同一长度 $k$ 的柱，那么三者至少同属长度 $\min(j,k)$ 的柱；转换成距离给 $d(x,z)\le\max(d(x,y),d(y,z))$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** $\alpha=1$ 时 $q=2$，故 $\lambda_n=\tfrac32\,2^n-\tfrac12$；$\alpha=2$ 时 $q=4$，故 $\lambda_n=\tfrac76\,4^n-\tfrac16$。两者在 $n=0$ 都为一；一般 (32.2) 的远层和在 $n=0$ 为空，局部分叉贡献为 $q^0=1$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 只有一个点在该柱内、另一个在外时才贡献；双积分两种顺序抵消前面的二分之一。对于柱内的 $x$，外部正是 $m<k$ 的球壳，故能量为 $2^{-k-1}\sum_{m<k}q^m$。Haar 展开中除常数外，只有该柱的祖先 $w$（长度 $0,\ldots,k-1$）有非零系数，绝对值为 $2^{|w|/2-k}$；其它柱要么不相交，要么位于该柱内而均值为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 第 $j$ 位的符号函数在长度 $j-1$ 的所有柱上恰属于 Haar 第 $j-1$ 层，并有 $L^2$ 范数一；不同 $j$ 互相正交。因此能量是 $\sum_j\lambda_{j-1}|c_j|^2$，收敛当且仅当 $\sum_j2^{\alpha j}|c_j|^2$ 收敛。代入几何系数，要求 $\alpha-2\beta<0$，即 $\beta>\alpha/2$；等号时每项同阶而发散。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 阈值以下共有 $1+2+\cdots+2^n=2^{n+1}-1$ 个正谱计数。因为 $\lambda_n\asymp q^n=2^{\alpha n}$，并且相邻两特征值保持有界的乘法比，$N(\Lambda)\asymp\Lambda^{1/\alpha}$。这给幂阶，不能直接把阶跃计数写成一个无振荡的精确常数倍。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 三式依次为 $1-a_0$，$1+a_0-2a_1$，以及 $1+a_0+2a_1-4a_2$。它们分别是 $w_0$、$w_0+2w_1$、$w_0+2w_1+4w_2$，各概率权重非负，故有负号的代数表达并不会让热核变负。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 望远镜求和给 $\mathbb P(N_t\ge n)=\sum_{j\ge n}(a_{j-1}(t)-a_j(t))=a_{n-1}(t)$。独立的两次采样算子复合时，前缀平均满足 $E_iE_j=E_{\min(i,j)}$，因为先保留两段前缀中的较短者已忘掉其余信息。因此有效深度是独立 $N_s,N_t$ 的较小值；它在 $n$ 以上的尾概率为 $a_{n-1}(s)a_{n-1}(t)=a_{n-1}(s+t)$，恰是 $N_{s+t}$ 的分布。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 这里 $q=2$、$\lambda_0=1,\lambda_1=5/2$。代入 $p_t=1+e^{-t}-2e^{-5t/2}$，得到 $p_t=4t-\tfrac{23}{4}t^2+O(t^3)$。距离是 $1/2$，所以核值 $d^{-1-\alpha}=(1/2)^{-2}=4$，与一次项一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 写 $\lambda_n=cq^n-b$、$b=1/[2(q-1)]$，并在对角线和式里换 $j=n-N$。由于 $q^{N/\alpha}=2^N$，结果为
+$$
+s^{1/\alpha}e^{b t_N}\sum_{j\ge-N}2^j e^{-csq^j}.
+$$
+负方向尾可由 $\sum_{j<0}2^j$ 控制，正方向由超指数项保证收敛，故可令 $N\to\infty$。将 $s$ 换成 $qs$ 时，在和式中平移 $j$ 一位，因 $q^{1/\alpha}=2$ 正与这一位的 $2$ 抵消，故 $\Phi(qs)=\Phi(s)$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 令 $R=t^{1/\alpha}$，选整数 $k$ 使 $2^{-k}\le R<2^{-k+1}$。所取闭球是长度 $k$ 的柱，质量 $2^{-k}>R/2$。在这个球内，$d(x,y)\le R$，故 $t\,d(x,y)^{-1-\alpha}\ge tR^{-1-\alpha}=t^{-1/\alpha}$，下界 (33.4) 使核至少为 $c\,t^{-1/\alpha}$；对角线亦然。积上球质量，概率至少为 $c/2$。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** $q=2$ 时 $\lambda_n=(3\cdot2^n-1)/2$，所以
+$$
+K_N=1+\sum_{n<N}\frac{2^{n+1}}{3\cdot2^n+1}.
+$$
+被加项趋于 $2/3$，由 Cesàro 平均得 $K_N/N\to2/3$，因此 $K_N^{-1}\sim3/(2N)$。临界点容量为零，但不再是随深度指数衰减。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 因 $\lambda_n\ge4^n$，有 $2^n/(1+\lambda_n)\le2^{-n}$。故 $K_\infty\le1+\sum_{n\ge0}2^{-n}=3$，同时 $K_\infty\ge1$。尾部 $K_\infty-K_N\le\sum_{n\ge N}2^{-n}=2^{1-N}$，于是点容量至少 $1/3$ 为正；柱极小者的评价代表以指数速度在平方能量范数意义下逼近点代表。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** $\lambda_0=1$，所以 $K_1=1+1/2=3/2$，容量为 $2/3$。唯一第零层 Haar 波形在两个半空间分别取正负一。$k_1(\cdot,x)$ 在包含 $x$ 的半柱上取 $3/2$，在另一半上取 $1/2$；故极小者 $k_1/K_1$ 在两柱分别取一、$1/3$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 从 $R_m-R_{m+1}$ 的级数中消去全部 $n>m+1$ 的项，得到 $4\cdot2^m(1/\lambda_m-1/\lambda_{m+1})>0$。若 $x,z$ 的共有前缀有 $i$ 位、$z,y$ 有 $j$ 位，则 $x,y$ 至少共有 $\min(i,j)$ 位；因 $m\mapsto R_m$ 严格递减，得 $R(x,y)\le\max(R(x,z),R(z,y))$，同点情形也直接成立。一般 Hilbert 空间距离的平方甚至不一定满足普通三角不等式，这里的强三角性来自前缀和该模型中严格单调的谱公式。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 对共有前缀长度 $m$ 固定的异点，取深度 $M>m$：
+$$
+g_M=\sum_{|w|<M}\frac{h_w(x)-h_w(y)}{\lambda_{|w|}}h_w.
+$$
+它的能量等于 $\mathcal E(g_M)=R^{(M)}$，即 (34.4) 截断到 $n<M$ 的值；而点差 $g_M(x)-g_M(y)$ 也等于 $R^{(M)}$。由于 $\alpha\le1$，其尾和发散。取 $f_M=g_M/\sqrt{R^{(M)}}$，便有能量一，而 $|f_M(x)-f_M(y)|=\sqrt{R^{(M)}}\to\infty$。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 常载荷的自由预解是常函数一，它与每个细层 Haar 波形均正交，故 (35.2) 的末项为零；又 $\langle1,k_N\rangle_2=1$。因此 $R_{1,N}1=1-k_N/K_N$，总积分为 $1-1/K_N$。在 $N=1$ 时，由练习 34.3，$k_1$ 两块的值为 $3/2,1/2$，所以目标柱上预解为零，另一柱为 $2/3$；总积分是 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** $R_{1,x}-R_1$ 是将 $g$ 送到 $-k_x\langle g,k_x\rangle_2/K_\infty$ 的秩一算子，其二次型为 $-|\langle g,k_x\rangle_2|^2/K_\infty$，是负半定的。由 Cauchy–Schwarz，算子范数为 $\|k_x\|_2^2/K_\infty$，取 $g=k_x/\|k_x\|_2$ 即达。评价代表给 $k_x(x)=K_\infty$，也给 $(R_1 g)(x)=\langle g,k_x\rangle_2$，故 (35.3) 在 $x$ 处恰为零。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 记该波形为 $h_w$，其自由预解为 $h_w/(1+\lambda_n)$。$k_N$ 只含粗层，所以载荷与其正交，不论支撑在哪一柱内，$u_N^{\rm av}$ 都仍是自由预解。若 $w$ 延伸目标前缀 $x|N$，则完整钉柱要删除这个波形，$R_{1,N}g=0$；若支撑在目标柱之外，完整约束也不影响它。前一种波形虽然在整块目标柱内平均为零，却未在该块内恒为零，所以平均约束确实无法清掉这类振荡。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** $\lambda_n\asymp2^n$ 使 $J_N$ 的加项至多为常数倍 $2^{-n}$，故它收敛到正有限的 $J_\infty$；练习 34.1 给 $K_N\sim(2/3)N$。平均修正的 $L^2$ 范数是 $J_N/K_N\asymp N^{-1}$，细层删除的范数是 $(1+\lambda_N)^{-1}\asymp2^{-N}$。因两个修正正交，完整差的范数为两者最大值，仍为 $N^{-1}$ 阶。而从 $L^2$ 到能量空间的范数为其平方根，故为 $N^{-1/2}$ 阶。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 现在 $\lambda_n\asymp2^{n/2}$，所以 $J_N$ 每项与一同阶，$J_N\asymp N$；$K_N$ 每项与 $2^{n/2}$ 同阶，故 $K_N\asymp 2^{N/2}$。平均修正的范数为 $N2^{-N/2}$ 阶，而细项删除的范数为 $2^{-N/2}$ 阶，因此完整预解差的 $L^2$ 范数为 $N2^{-N/2}$ 阶，仍趋零。这里发生的是评价代表的 $L^2$ 平方范数由有界变为逐层累加发散的临界；到 $\alpha=1$ 才是 $K_N$ 由发散穿过到有限进而点容量变正的临界，两者使用的谱权重不同。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 当 $\alpha=1$ 时 $\lambda_0=1,\lambda_1=5/2$，于是 $K_2=1+1/2+4/7=29/14$，且 $g_0=1-1/2=1/2$、$g_1=1+1/2-4/7=13/14$。兄弟柱 $00,01$ 的容量为 $2/(K_2+g_1)=2/3$，正好是父柱的容量。远离柱 $00,10$ 共前缀长度零，容量为 $2/(K_2+g_0)=7/9$。相同单柱容量下，兄弟柱共用更多粗层贡献，固定它们的联合代价较小。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 按上一题结果，
+
+$$
+G=\frac1{14}\begin{pmatrix}29&13&7\\13&29&7\\7&7&29\end{pmatrix}.
+$$
+
+前两个柱对称，设权重为 $c_1=c_2=u$、$c_3=v$。方程 $G\boldsymbol c=\mathbf1$ 即 $3u+v/2=1$、$u+29v/14=1$。解得 $u=11/40$、$v=7/20$，皆为正；容量为 $2u+v=9/10$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 全部等深柱平均评价之和等于 $2^N$ 倍全空间平均，即 $\sum_i k_i=2^N\mathbf1$ 在 $\mathcal E_1$ 中成立。故对每个 $j$，$\sum_iG_{ji}=\langle k_j,2^N\mathbf1\rangle_{\mathcal E_1}=2^N$，于是 $G^{-1}\mathbf1=2^{-N}\mathbf1$。式 (36.2) 给容量 $2^N 2^{-N}=1$，极小函数正是常数一。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 两柱公共前缀长度零，故 $G_{12}=G_{21}=1/2$；$K_1=3/2$，$K_2=3/2+2/(1+\lambda_1)$，其中 $\lambda_1=2^\alpha+1/2$。于是 $G=\begin{pmatrix}3/2&1/2\\1/2&K_2\end{pmatrix}$，容量
+
+$$
+\mathbf1^{\mathsf T}G^{-1}\mathbf1=
+\frac{K_2+1/2}{3K_2/2-1/4}.
+$$
+
+两个评价代表虽涉及不同的 Haar 层数，但彼此在对方柱中恒定，又由不交柱的指示函数证明评价独立，因此确定公式不需要深度相等。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 深度充分大后四个柱互不相交且共同前缀长度固定，故 $G_N=K_N I_4+B$ 且 $B$ 不随 $N$ 变化。在 $\alpha\le1$ 时 $K_N\to\infty$，由逆矩阵的收敛 Neumann 级数有 $K_NG_N^{-1}\to I_4$。所以联合容量乘 $K_N$ 后趋于 $\mathbf1^{\mathsf T}\mathbf1=4$，而单柱容量为 $K_N^{-1}$，得所求比值。有限深度非对角元仍非零且为正，故联合容量不能简单作单柱容量的四倍；渐近式只表示这些固定的相互作用相对于发散的对角项逐渐变小。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 全部自由时和式中没有固定层，容量倒数为一，故整个空间容量为一。没有自由位时 $b_n=0$、所有层固定，容量倒数为 $1+\sum_{n\ge0}2^n/(1+\lambda_n)=K_\infty$，这与第 34 章的点容量一致，在 $\alpha>1$ 时为正，在 $\alpha\le1$ 时为零。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 固定位是奇数位 $n+1=2j+1$，故 $n=2j$、$b_{2j}=j$，精确级数为
+
+$$
+\operatorname{cap}_1(F_B)^{-1}
+=1+\sum_{j\ge0}\frac{2^j}{1+\lambda_{2j}}.
+$$
+
+由 $\lambda_{2j}\asymp2^{2\alpha j}$，级数收敛当且仅当 $1-2\alpha<0$，即 $\alpha>1/2$。等号时非零项与正常数同阶，发散。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** $b_n/n\to2/3$，故维数 $d=2/3$，临界为 $\alpha=1/3$。第 $3j$ 位固定（$j\ge1$）对应 $n=3j-1$，此时累计自由数 $b_{3j-1}=2j$，所以级数项为 $2^{j-1}/(1+\lambda_{3j-1})$，与 $2^{(1-3\alpha)j}$ 同阶。临界 $\alpha=1/3$ 时项不趋零，故容量为零；严格大于临界才有正容量。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 对 $\gamma=1$ 和 $\gamma=2$，取 $n$ 足够大后 $b_n=\lfloor 2n/3+\gamma\log_2(n+2)\rfloor$，相邻差是零或一。用一个适当长度的有限前缀安排初始累计自由数，再按差值决定以后各位是否自由。两集合的 $b_n/n$ 均趋于 $2/3$，所以 Hausdorff 维数均为 $2/3$；占用柱总原测度 $2^{b_n-n}$ 均趋零，故原测度为零。因 $\alpha+d=1$，固定层的贡献分别与 $(n+2)^{-1}$、$(n+2)^{-2}$ 同阶。固定层渐近密度为 $1/3$，前者发散、后者收敛；第一集合容量零，第二容量正。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 取第 $N$ 层的最优概率测度 $\nu_N$，它只需满足该层占用柱的最优质量，不保证是更细一层的最优解。若容量为正，各级最小截断能量有共同有限上界 $L=\operatorname{cap}_1(F)^{-1}$。由紧集概率测度的弱紧性选收敛子列 $\nu_{N_j}\to\nu_*$。对固定 $M$，测试函数是有限个支撑于开闭柱的连续 Haar 波形 $h_w$（$|w|<M$）及常数一，其积分在弱收敛下逐项收敛，所以 $\mathcal I_M(\nu_*)=\lim_j\mathcal I_M(\nu_{N_j})\le L$。取全部 $M$ 上确界得 $\mathcal I(\nu_*)\le L$；由每层最小值的极限又有反向不等式，故 $\nu_*$ 达到全层能量最小值，而不需要原最优测度随层级一致。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 对 $\theta=4\pi\xi/3^n$，绝对值平方为 $(1-p)^2+p^2+2p(1-p)\cos\theta=1-4p(1-p)\sin^2(\theta/2)$。在 $\xi=1$ 时，若 $p\ne1/2$，$4p(1-p)<1$ 故严格正；若 $p=1/2$，零值需 $4=(2j+1)3^n$，不可能。又因 $3^{-n}$ 衰减，远端因子绝对值平方距一的差是 $O(3^{-2n})$，乘积绝对值严格正。$p=0$ 时 $X=0$，$\mu_0=\delta_0$；$p=1$ 时 $X=\sum2/3^n=1$，$\mu_1=\delta_1$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 代入 $\xi=3^m/2$，前 $m$ 项的相位 $4\pi\xi/3^n=2\pi3^{m-n}$ 是整圈，因子一，后面剩下频率 $1/2$ 的所有因子。从上题，$p\ne1/2$ 时皆非零；$p=1/2$ 的余弦因子为 $\cos(\pi/3^n)$，也不为零，且尾部趋一的差可和。故 $\widehat\mu_p(1/2)\ne0$，共振精确成立。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 在 Cantor 集上 $\sin^2(\pi(x-1/2))\ge1/4$，所以 $F_N(x)\le4/N$。其常数项为一，其余系数的绝对值之和为 $2\sum_{k=1}^{N-1}(1-k/N)=N-1$。故
+$$
+\max_{1\le k<N}|\widehat\nu(k3^m)|
+\ge\frac{1-4/N}{N-1}=\frac{N-4}{N(N-1)}.
+$$
+$N=7$ 给 $3/42=1/14$，$N=8$ 给 $4/56=1/14$。两种核在这个估计中均给同一常数，前者只需检测六个频率。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 第 $n$ 层任意三进制柱质量为 $3^{-n}$，正是其长度。这些柱生成 Borel 集，端点零测度，所以分布等于均匀测度。积分 Fourier 变换得 $(1-e^{-2\pi i\xi})/(2\pi i\xi)$（$\xi=0$ 为一）。数字乘积的第 $m+1$ 因子在 $\xi=3^m$ 时恰为 $(1+e^{-2\pi i/3}+e^{-4\pi i/3})/3=0$；这与上一章中只留零、二的乘积因子的非零性有根本区别。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 取被避开的开弧中心 $a$，将其长度适当缩小使它半长为 $0<\eta<1/2$。对 $x\in E$，圆周距离 $d(x,a)\ge\eta$，于是平移核 $F_N(x-a)$ 的值至多 $1/[N\sin^2(\pi\eta)]$。取整数 $N$ 使此值不超过 $1/2$。令 $\nu_m$ 为乘 $b^m$ 模一的推前，归纳知支撑仍在 $E$。核的常数项为一、非零频率系数绝对值之和为 $N-1$，故至少有一个 $1\le k\le N-1$ 满足 $|\widehat\nu_m(k)|\ge1/[2(N-1)]$。使用 $\widehat\nu_m(k)=\widehat\nu(kb^m)$，可取 $K=N-1,c=1/[2(N-1)]$，完全与测度和 $m$ 无关。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 由 (39.2)，$I_{101}$ 质量 $(1/2)(1/4)(1/2)=1/16$，$I_{010}$ 质量 $(1/4)(1/2)(1/4)=1/32$，$I_{111}$ 质量 $(1/2)^3=1/8$。总质量是 $(w_0+w_1+w_2)^3=1$，因为所有 27 个词各出现一次。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** $0222$ 的质量 $(1/4)^4=1/256$，$1000$ 的质量 $(1/2)(1/4)^3=1/128$，比为二。任意相邻词的共同前缀不变，末尾的二和零互换，而它们权重相同。惟一变化的非尾部数字由零变一或由一变二，故新旧比恰为二或二分之一。球半径一个柱长，除了所在柱最多再遇到左右各一柱，零测度端点不影响；两份邻柱各至多是所在柱质量的两倍，故上界五倍。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** $-\sum w_j\log w_j=-2(1/4)\log(1/4)-(1/2)\log(1/2)=3\log2/2$，除以 $\log3$ 即 $d=3\log2/(2\log3)$。$d<1$ 等价于 $\log8<\log9$，显然成立。若 $\sigma$ 为 $2Z$ 的分布，则 $\sigma(B(2x,r))=\rho(B(x,r/2))$。分母 $\log r$ 和 $\log(r/2)$ 之比趋于一，所以几乎处处有同一局部维数 $d$，不会因尺度整体改变而变成一。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 截断后缀为 $A_{m+1}/3+A_{m+2}/9$。偶数 $m$ 对应数字对 $(A_1,A_2),(A_3,A_4),\ldots$，奇数 $m$ 对应 $(A_2,A_3),(A_4,A_5),\ldots$；每个系列内部数字对互不重叠，故独立同分布（两个系列之间不必独立）。强大数定律各给同一截断期望。后缀尾差至多 $k/9$，指数函数对实参数的 Lipschitz 常数为 $2\pi$，故截断期望与 $\widehat\mu(1)^k$ 的绝对差至多 $2\pi k/9$。这仍不为零的误差上界，必须将块长度 $L$ 任意提高再令它趋于无穷，才能得到完整后缀的精确极限。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 每个 $a_{j,n}$ 改为概率 $p$ 的独立 Bernoulli 变量；$(A_n)$ 仍独立同分布，取值范围与后缀估计 (39.8) 完全相同。重复分块强大数定律得到时均指数的极限 $\widehat\mu_p(1)^k\ne0$，后者由上一章证明。Lebesgue 几乎处处的时间平均仍为零，因此存在零长度 Borel 集承载卷积全部质量，纯奇异。因为 $0<p<1$，两种 Cantor 数字的任一有限词概率均正，支撑是整个 $C$；二次及以后支持恰为 $[0,k]$ 的同一集合相加归纳仍成立。偏置后还需另行处理相邻柱的长串进位权重，不能直接套用本章的二次卷积局部维数数值。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 向量长为五，故概率 $(2/\pi)\arcsin(1/2)=1/3$，确实不超过线性界 $1/2$。旋转向量只平移方向角坐标，模 $\pi$ 的均匀分布不变，仍为 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 由于 $0<\cos u\le1$ 在积分开区间内成立，$\cos^{-s}u\ge1$，故 $C_s\ge1$。当 $s\uparrow1$，积分核单调趋向 $\sec u$；令 $v=\pi/2-u$，$\cos u=\sin v\le v$，从而极限积分支配发散的 $\int_0^{1/2}dv/v$，由单调收敛得到趋于无穷。扩张后点对距离乘 $\lvert a\rvert$，由推前定义立即有 $I_s((a\cdot)_*\lambda)=\lvert a\rvert^{-s}I_s(\lambda)$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** Markov 不等式给 $\lambda(U_s^\lambda>2J)\le J/(2J)=1/2$（非零概率且能量有限必有 $J>0$）。任意开球 $B(c,r)$ 若遇到 $A$，取交点 $x$，球包含于 $B(x,2r)$，其质量至多 $2J(2r)^s$。若一组球覆盖 $A$，舍去未遇到 $A$ 的球并用可数次可加性上界，得到 $1/2\le 2^{s+1}J\sum_i r_i^s$，即 $\sum_i r_i^s\ge1/(2^{s+2}J)$。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 单点情形卷积为 $k_\delta$，范数平方为 $2\delta/(4\delta^2)=1/(2\delta)$。两点等质量时卷积为两窗口的平均。每个窗口自身的积分平方为 $1/(2\delta)$，交积为 $(2\delta-a)_+/(4\delta^2)$，故范数平方是
+$$
+\frac1{4\delta}+\frac{(2\delta-a)_+}{8\delta^2}
+=\begin{cases}
+(4\delta-a)/(8\delta^2),&a<2\delta,\\
+1/(4\delta),&a\ge2\delta.
+\end{cases}
+$$
+固定 $a>0$ 并让 $\delta\downarrow0$，仍发散。原子质量使逆距离核在具有正乘积测度的对角点为无穷，故 $I_1$ 不可能有限；不满足该结论的前提。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 在密度存在的满方向测度集合上，若 $\mathcal L^1(\pi_\theta K)<b$，则由 (40.9) 必有 $\|f_\theta\|_2^2>1/b$。投影长度关于方向可测：紧投影到每个方向的 Hausdorff 距离随方向连续，开厚化长度可以用连续距离函数的指示积分测量，再令厚度趋零得到长度。Markov 不等式与 (40.8) 给方向概率不超过 $bI_1(\mu)$，同时不超过一。仅由方向测度估计无法保证每个方向，例如本章四角积的坐标轴投影就是长度零。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** $\pi_0(x,y)=x$。当 $\delta<\min(t,1-t)$，窄带测度对 $g$ 的读数为 $(2\delta)^{-1}\int_{t-\delta}^{t+\delta}\int_0^1 g(x,y)\,dy\,dx$。在紧正方形上的一致连续性给极限 $\int_0^1g(t,y)\,dy$，即竖直纤维上的均匀单位长度测度，总质量一。若 $t<0$，当 $\delta<-t$ 时带和正方形无交，总质量零，弱极限为零。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** 交区间长度 $(2\delta-a)_+$，每份归一化为 $(2\delta)^{-1}$，所以加权平均为 $(2\delta-a)_+/(4\delta^2)$。它被 $(2\delta)^{-1}\mathbf1_{a<2\delta}$ 控制，对 $a=\lvert\pi_\theta(v)\rvert$ 的方向积分至多 $\min(1,2\delta/\lvert v\rvert)/(2\delta)\le\lvert v\rvert^{-1}$。错误地把每份带测度再乘 $(2\delta)^{-1}$，点对权重会整体多乘 $(2\delta)^{-2}$，所获界不再与 $\delta$ 无关；在练习 41.1 正方形例子内，原带质量为一而错误带质量趋于无穷，也不能弱收敛到有限切片测度。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 按两个坐标的次序分半，并令 $r=x-y$，有
+$$
+I_s(\lambda)=2\int_0^1\int_0^x (x-y)^{-s}dy\,dx
+=\frac2{1-s}\int_0^1x^{1-s}dx
+=\frac2{(1-s)(2-s)}.
+$$
+$s\ge1$ 时，每个 $x>0$ 的内积分发散，故总能量无穷。它的实际切片维数是一；所有 $s<1$ 的有限能量证明可任意逼近这一维数，但不能承诺端点能量 $I_1$ 有限。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 上界 $\int G_j\le1/j$ 不是可和上界，不能从 Tonelli 得出 $\sum_jG_j$ 几乎处处有限（例如 $G_j=j^{-1}\mathbf1_{[0,1]}$ 就不成立）。不过取子列 $j=2^k$，有 $\sum_k\int G_{2^k}\le\sum_k2^{-k}<\infty$，可推出 $G_{2^k}(t)\to0$ 几乎处处。子列对应覆盖直径仍趋零，足以证明 $\mathcal H^{u-1}$ 为零。最后对可数 $u>d$ 取极限仍得维数上界。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 上一章已证明 $C+C=[0,2]$，所以对角投影为 $[0,\sqrt2]$，长度为 $\sqrt2$。截距零要求 $x+y=0$，只能得 $(0,0)$；截距 $\sqrt2$ 要求 $x+y=2$，只能得 $(1,1)$；两者维数均为零。截距 $1/\sqrt2$ 要求 $x+y=1$，由 $1-C=C$ 知切片是 $\{(x,1-x):x\in C\}$，放大 $\sqrt2$ 的相似像，维数 $\log2/\log3$，严格大于 $d-1=\log4/\log3-1$。此对角方向的投影概率由二次卷积放缩得到，是纯奇异测度，并不满足 (41.7) 要求的典型方向密度前提；也不能从投影长度推得每个截距的纤维维数。
+
+</div>

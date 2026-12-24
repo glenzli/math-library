@@ -21,6 +21,16 @@
 13. [有场景概率以后，怎样控制最坏一段尾巴](13_finite_scenario_cvar_and_recourse.md)
 14. [确定性批量、零库存订货与区间动态规划](14_deterministic_lot_sizing_and_inventory_intervals.md)
 15. [随机需求的临界分位数与有限期基库存策略](15_newsvendor_quantiles_and_base_stock_policies.md)
+16. [每订一次都要付固定费，为什么只差一点不值得立刻补货](16_fixed_order_fees_and_k_convex_thresholds.md)
+17. [明天的订货费也算进去，为什么今天仍然有两道库存线](17_finite_horizon_stochastic_sS_inventory_policies.md)
+18. [把相邻两件工作换一换，哪些单机排序真的最优](18_single_machine_smith_ratios_and_due_date_exchange.md)
+19. [同一段时间到底塞得下多少工作：可抢占截止期的过载证书](19_preemptive_edf_and_overloaded_interval_certificates.md)
+20. [补货和库位都有上限时，什么时候真的会断货](20_capacitated_inventory_interval_feasibility.md)
+21. [每次下单有固定费，库存递推怎样少做一整层枚举](21_fixed_setup_inventory_and_sliding_window_dp.md)
+22. [两机流水、关键前缀与 Johnson 排序](22_two_machine_flow_shop_and_johnson_exchange.md)
+23. [三机流水、对角化条件与最优间隙证书](23_three_machine_flow_shop_diagonal_reduction_and_gap.md)
+24. [相同并行机的列表贪心与 LPT 近似界](24_identical_parallel_machine_list_scheduling_and_sharp_bound.md)
+25. [双机划分的精确子集和递推与舍入近似](25_two_machine_partition_dynamic_programming_and_rounding.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -31,3 +41,13 @@
 第六章在第三章强对偶的基础上分析值函数与价格切换，第七章处理有界整数模型的分支定界及取整割。后续可并读《网络流优化》，再考察排队与随机决策、多目标优化。
 
 第八章用资源价格生成块线性规划的候选列，第九章分别用可行性与成本证据生成主问题的约束行。第十章证明耦合资源的拉格朗日价格精确界定哪一个凸化问题；第十一章从超额量更新价格，并用平均与可行混合恢复凸化原问题的近似方案。
+
+第十六章以有向 K 凸性证明一次固定费订货阈值；第十七章保持这一结构并回溯有限期随机库存策略。
+
+第十八章用相邻交换证明单机加权完工与最大延误的两条不同排序；第十九章证明可抢占 EDF 的精确区间过载判据并给出流量见证。
+
+第二十章用连续日段给出带容量库存的可行性证书；第二十一章把固定开单费保留在整数递推里，并用滑动窗口合并重复比较。
+
+第二十二章用关键前缀和相邻交换证明两道工序的 Johnson 排序；第二十三章用两处分界写出三道工序的最长链，给出可退化为两机排序的条件与间隙证书。
+
+第二十四章从最后完工工作和大小件交换证明相同并行机列表贪心锐界及 LPT 近似界；第二十五章用子集和可达表给双机最优证书，缩放舍入后得到有相对误差保证的完全多项式近似。

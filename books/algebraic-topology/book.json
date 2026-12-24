@@ -175,6 +175,76 @@
       "title": "第三十二章　透镜空间的整数挠元和模二杯平方"
     },
     {
+      "id": "alexander-whitney-and-simplicial-shuffle-maps",
+      "file": "33_alexander_whitney_and_simplicial_shuffle_maps.md",
+      "title": "第三十三章　一个积单纯形怎样切开，两条链又怎样洗牌"
+    },
+    {
+      "id": "eilenberg-zilber-homotopy-and-graded-commutativity",
+      "file": "34_eilenberg_zilber_homotopy_and_graded_commutativity.md",
+      "title": "第三十四章　给折线与对角线填出一份自然链同伦"
+    },
+    {
+      "id": "simplicial-cocycle-models-and-cohomology-representability",
+      "file": "35_simplicial_cocycle_models_and_cohomology_representability.md",
+      "title": "第三十五章　一份余循环为什么可以看成一张单纯映射"
+    },
+    {
+      "id": "cochain-fibrations-and-explicit-coboundary-torsors",
+      "file": "36_cochain_fibrations_and_explicit_coboundary_torsors.md",
+      "title": "第三十六章　每个单纯形都能提升，为什么整个空间未必有截面"
+    },
+    {
+      "id": "two-stage-postnikov-models-and-loop-transport",
+      "file": "37_two_stage_postnikov_models_and_loop_transport.md",
+      "title": "第三十七章　底图绕一圈，为什么会改变上层提升"
+    },
+    {
+      "id": "cup-square-postnikov-lifts-and-secondary-labels",
+      "file": "38_cup_square_postnikov_lifts_and_secondary_labels.md",
+      "title": "第三十八章　杯平方怎样把整数提升标签合并"
+    },
+    {
+      "id": "mapping-torus-relative-homology-and-wang-sequence",
+      "file": "39_mapping_torus_relative_homology_and_wang_sequence.md",
+      "title": "第三十九章　映射环面的相对同调与 Wang 正合列"
+    },
+    {
+      "id": "torus-bundle-integral-homology-and-cyclic-covers",
+      "file": "40_torus_bundle_integral_homology_and_cyclic_covers.md",
+      "title": "第四十章　环面束的整同调与底圆循环覆盖"
+    },
+    {
+      "id": "borsuk-ulam-projective-cup-powers-and-antipodal-covers",
+      "file": "41_borsuk_ulam_projective_cup_powers_and_antipodal_covers.md",
+      "title": "第四十一章　为什么球面的两个对径点一定会被某些观测混在一起"
+    },
+    {
+      "id": "ham-sandwich-hyperplanes-and-discrete-bisections",
+      "file": "42_ham_sandwich_hyperplanes_and_discrete_bisections.md",
+      "title": "第四十二章　一张平面能否同时把几个不同的分布切成一半"
+    },
+    {
+      "id": "ls-category-cup-length-and-categorical-covers",
+      "file": "43_ls_category_cup_length_and_categorical_covers.md",
+      "title": "第四十三章　一个空间至少要分成几块才能各自收缩"
+    },
+    {
+      "id": "topological-complexity-zero-divisor-cups-and-spheres",
+      "file": "44_topological_complexity_zero_divisor_cups_and_spheres.md",
+      "title": "第四十四章　给起点和终点选一条路，为什么球面有奇偶之分"
+    },
+    {
+      "id": "loop-sphere-path-fibration-and-integral-homology",
+      "file": "45_loop_sphere_path_fibration_and_integral_homology.md",
+      "title": "第四十五章　总空间什么也没留下，球面的圈空间却每隔几维留下一个生成元"
+    },
+    {
+      "id": "loop-sphere-cup-products-and-divided-powers",
+      "file": "46_loop_sphere_cup_products_and_divided_powers.md",
+      "title": "第四十六章　每个次数只有一个生成元，整数杯积为什么仍不是幂运算"
+    },
+    {
       "id": "solutions",
       "title": "习题解答",
       "file": "SOLUTIONS.md"

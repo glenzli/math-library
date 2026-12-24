@@ -1088,3 +1088,379 @@ $$
 **解 20.5。** 由一、二阶累积量公式，$Y_t\sim\mu_t$ 有 $\mathbb E Y_t=t\gamma$、$\operatorname{Var}(Y_t)=t\tau(\mathbb R)$，故 $\mathbb E Y_t^2=t\tau(\mathbb R)+t^2\gamma^2\to0$。对任意 $\varepsilon>0$，Markov 不等式给 $\mu_t(|x|\ge\varepsilon)\le\mathbb E Y_t^2/\varepsilon^2\to0$；这就给在零点的弱收敛（可对有界连续测试函数在小邻域和补集分别估计）。对于每个 $t>0$，$t^{-1}$ 倍的方差为 $\tau(\mathbb R)$，即生成测度的总质量，而不是均值参数 $\gamma$。
 
 </div>
+
+## 第二十一章
+
+[返回章末习题](21_typed_fock_trees_and_vector_dyson_equation.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+方程 $ag^2-zg+1=0$ 给 $(z\pm\sqrt{z^2-4a})/(2a)$，以平方根在虚轴远端满足 $\sqrt{z^2-4a}/z\to1$ 为约定。减号的解近似 $1/z$；加号近似 $z/a$，在上半虚轴虚部为正，不能是根测度的柯西变换。由递推 $m_{k+1}=a\sum_{j=0}^k m_jm_{k-j}$，得到 $m_1=a$、$m_2=2a^2$、$m_3=5a^3$、$m_4=14a^4$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+根型二只有单节点，所以 $\mu_2=\delta_0$、$g_2=1/z$。根型一长出唯一的子节点二，边振幅为 $\sqrt a$，此后不能再生长；两点邻接阵 $\begin{pmatrix}0&\sqrt a\\\sqrt a&0\end{pmatrix}$ 的本征值为 $\pm\sqrt a$，根向量在两本征方向各有一半平方投影。因此 $\mu_1=\tfrac12(\delta_{\sqrt a}+\delta_{-\sqrt a})$，$g_1=z/(z^2-a)$，也正是 (21.2) 的值。$S$ 只管节点如何生子，实际树上的退回边由伴随给出，所以邻接阵自伴与 $s_{12}\ne s_{21}$ 不冲突。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+(21.3) 在 $k=0$ 给 $m_{\alpha,1}=r_\alpha$；在 $k=1$ 有两种首次回返时刻，给 $m_{\alpha,2}=\sum_\beta s_{\alpha\beta}(r_\alpha+r_\beta)=r_\alpha^2+\sum_\beta s_{\alpha\beta}r_\beta$。指定矩阵两个行和都是三，因此二阶矩均为三，四阶矩均为 $3^2+3\cdot3=18$。生成树的类型不同不妨碍这些根矩相同。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+先由双模性质移出最外两项：因为最右的 $M_{b_2}$ 作用于入射根向量，最左的 $M_{b_0}$ 在根系数被读出时只作用于同一根，得到 $b_0\,E_B(HM_{b_1}H)\,b_2$。中间类型为 $\beta$ 的子节点给权 $s_{\alpha\beta}$，其中 $M_{b_1}$ 读 $b_{1,\beta}$。故第 $\alpha$ 坐标为 $b_{0,\alpha}b_{2,\alpha}\sum_\beta s_{\alpha\beta}b_{1,\beta}$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+从根走到深度 $N+1$ 至少走 $N+1$ 步，再回来至少同样多步。所以长度严格小于 $2N+2$ 的闭游走全在截断树中，而且边振幅不变，故次数 $0,1,\ldots,2N+1$ 的矩完全相同。所有奇次矩不论截断与否本来也都零。若存在通向深度 $N+1$ 的正权路径，则沿路径来回的长度 $2N+2$ 游走权为正，故一般不能保证下一偶次矩仍相同。
+
+</div>
+
+## 第二十二章
+
+[返回章末习题](22_alternating_jacobi_links_spectral_gap_and_boundary_atom.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+$\ell=(1-2)^2=1$，$u=(1+2)^2=9$，所以两种根的开谱带都是 $(-3,-1)\cup(1,3)$（支撑闭包包含端点）。第一型根另有零点原子 $1-1/4=3/4$，第二型根没有。第一条边在第一型振幅为一，在第二型振幅为二，所以从根出发只走两步并回来的权分别为 $1$ 与 $4$，即两份根谱的二阶矩。较弱首边所处的第一型确是带原子的那一种。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+两式此时相同，(21.2) 合为 $g=1/(z-a g)$，取负虚部的解 $g=(z-\sqrt{z^2-4a})/(2a)$（平方根在无穷远近似 $z$）。在 (22.2) 中 $\ell=0$，对 $0<|x|<2\sqrt a$ 可消去分子分母的 $|x|$，得到 $\sqrt{4a-x^2}/(2\pi a)$；延拓到 $x=0$ 给普通半圆密度。原子公式给 $(1-a/a)_+=0$，两带在零点相接，不再有正宽的内谱隙。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+末节点是偶数 $2m$，最后一行只要求前一奇坐标为零，这已经由根起递推得到；故零空间始终是一维，向量的偶坐标为 $(-\sqrt{a/b})^j\psi_0$（$0\le j\le m$），其余为零。根处原子就是归一化后的根坐标平方，即 $\left(\sum_{j=0}^{m}(a/b)^j\right)^{-1}$。若 $a<b$，级数收敛为 $1/(1-a/b)$，概率趋于 $1-a/b$；若 $a=b$，质量为 $1/(m+1)$；若 $a>b$，分母随 $m$ 指数增长，质量也趋于零。单顶点 $m=0$ 给质量一。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+由 $zg_1-a g_1g_2=1$ 与 $zg_2-b g_1g_2=1$ 可知两式都等于 $g_1g_2/z$。密度公式给 $f_1/f_2=a/b$，故离开零点两测度之比也是 $a:b$。第一、第二总连续质量分别是 $1-(1-a/b)_+=\min(1,a/b)$ 和 $\min(1,b/a)$；它们满足同一比例。只要 $a\ne b$，小的那一份余下的质量就是零点原子。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+记第一、第二型的 $2k$ 阶矩为 $u_k,v_k$。初值 $u_0=v_0=1$，递推是 $u_{k+1}=a\sum_{j=0}^k v_j u_{k-j}$，$v_{k+1}=b\sum_{j=0}^k u_j v_{k-j}$。所以 $u_1=a,v_1=b$，$u_2=a(a+b),v_2=b(a+b)$，继而 $u_3=a[u_2+bu_1+v_2]=a(a^2+3ab+b^2)$。平方谱的 $k$ 次矩正是原谱的 $2k$ 次矩，因而所求前三项就是 $u_1,u_2,u_3$。
+
+</div>
+
+## 第二十三章　自由差商、共轭变量与原子障碍
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+差商为 $x^3+x^2y+xy^2+y^3-x-y$，代入 $y=x$ 得 $4x^3-2x$。令 $m_j=\int x^j\,d\mu(x)$，双积分各乘幂项分开，因而
+$$
+\int \xi_\mu(x)(x^4-x^2)\,d\mu(x)=2m_3+2m_1m_2-2m_1.
+$$
+若测度关于原点对称，则 $m_1=m_3=0$，结果为零。只知道均值为零还不够，第三矩未必也为零。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+中心半圆有 $m_1=m_3=m_5=0$、$m_2=v$、$m_4=2v^2$。在 $x^3$ 测试中，左边是 $m_4/v=2v$，右边由三个差商项给 $m_2+m_1^2+m_2=2v$；在 $x^4$ 测试中，左边是 $m_5/v=0$，右边 $2m_3+2m_1m_2=0$。仿射公式给 $\xi_Y=-X/(3v)=(Y-2)/(9v)$，其平方均值为 $1/(9v)$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+方差与信息的积是 $(1/4)\cdot4=1$，由等号定理可知分布是均值 $2$、方差 $1/4$ 的半圆，共轭变量为 $4(x-2)$。中心四阶矩为 $2(1/4)^2=1/8$，中心奇数矩为零。以 $x=2+(x-2)$ 展开四次方，得原点四阶矩
+$$
+2^4+6\cdot 2^2\cdot\frac14+\frac18=\frac{177}{8}.
+$$
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+取 $p(x)=(x-a)(x-b)^2$。它在两个支撑点都为零，故任何代表函数给出的左端都为零。两个非对角点上的差商也为零，但 $p'(a)=(a-b)^2$ 而 $p'(b)=0$。右端即 $w^2(a-b)^2>0$。这和（23.1）矛盾，也表明在含原子的分布上，对角线的导数值不可删除。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+设 $\mu(dx)=dx/2$。在 $|x-y|>\epsilon$ 上，将第二项交换 $x,y$ 后，两项相同，所以截断积分等于
+$$
+2\int p(x)\left[\int_{|x-y|>\epsilon}\frac{d\mu(y)}{x-y}\right]d\mu(x).
+$$
+对 $-1<x<1$，逐段积分可知中括号乘二等于
+$$
+\log\max(1+x,\epsilon)-\log\max(1-x,\epsilon).
+$$
+当 $\epsilon\downarrow0$，它趋于 $\log((1+x)/(1-x))$。对 $0<\epsilon<1$，绝对值受 $|\log(1+x)|+|\log(1-x)|$ 支配，该量可积。原截断差商也受多项式在区间上的导数上界支配，且对角线没有质量。两边取极限表明 $\xi_\mu(x)=\log((1+x)/(1-x))$。端点附近仅有对数奇性，有限性可由 $\int_0^1|\log u|^2du=\int_0^\infty s^2e^{-s}ds<\infty$ 核对。这个共轭变量不是 $x$ 的常数倍（例如其导数 $2/(1-x^2)$ 非常数），故不达到等号。
+
+</div>
+
+## 第二十四章　自由和的投影、Stam 不等式与半圆平滑
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+在形式表达式 $(X+Y)(X+Y)(X+Y)$ 的每个位置，只有选取该位置的 $X$ 才有导数；删掉它以后，前后所有位置仍可以独立选 $X$ 或 $Y$。所以
+$$
+\partial_X(S^3)=1\otimes S^2+S\otimes S+S^2\otimes1.
+$$
+由引理 24.1 取双迹，得到 $\tau(\xi_X S^3)=2\tau(S^2)+\tau(S)^2$。推论 24.2 说明用 $\xi_S$ 作同一测试也给相同数值。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+在 $\alpha+\beta=1$ 下需最小化 $2\alpha^2+3\beta^2$。把 $\beta=1-\alpha$ 代入，配方得 $5(\alpha-3/5)^2+6/5$，故最优的是 $\alpha=3/5,\beta=2/5$，上界为 $\Phi(X+Y)\le6/5$。若达到它，Stam 不等式取等，两变量各为半圆，均值不由信息确定。它们的方差分别是 $1/2$ 和 $1/3$；此时总和的方差 $5/6$ 也核对了信息 $6/5$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+$\operatorname{Var}(X)=1$，于是
+$$
+\frac1{1+t}\le\Phi(X+G_t)\le\frac1t.
+$$
+虽然 $X$ 有原子，但上界已证明和的共轭变量存在。记 $S=X+G_t$。四次展开中，只出现一个任意种类字母的混合项都因迹的循环性和该字母中心化而没贡献。两个字母各出现两次的六项中，两项交替次序由自由性为零，其余四项经循环移项都是 $\tau(X^2G_t^2)=\tau(X^2)\tau(G_t^2)=t$。因此
+$$
+\tau(S^4)=1+4t+2t^2.
+$$
+若 $S$ 为中心半圆，其第四矩应是 $2(1+t)^2=2+4t+2t^2$，与实际差一。故 $S$ 不是半圆，Cramér–Rao 等号不能取到，下界严格。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+若 $ab\ne0$，$aX$ 与 $bY$ 生成的多项式代数未变，仍自由。先用 Stam，再用仿射信息公式，
+$$
+\Phi(aX+bY)^{-1}\ge\Phi(aX)^{-1}+\Phi(bY)^{-1}
+=a^2\Phi(X)^{-1}+b^2\Phi(Y)^{-1}.
+$$
+此时达到等号当且仅当 $aX,bY$ 都是半圆，也即原来两变量都是半圆。若 $a=0$、$b\ne0$，公式本身就是 $\Phi(bY)^{-1}=b^2\Phi(Y)^{-1}$，恒为等号，对 $X,Y$ 都不添分布形状约束。$b=0$ 同理。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+由（24.5）取倒数，得 $t\le\Phi(X+G_t)^{-1}\le t+\operatorname{Var}(X)$，所以 $J(t)$ 被夹在所要求的区间内。若 $0<s<t$，令一个方差 $t-s$ 的半圆增量与 $X,G_s$ 所在代数自由。$G_s+G_{t-s}$ 仍是方差 $t$ 的半圆，且和 $X$ 自由，因此它产生相同的 $X+G_t$ 分布。两份相加输入 $X+G_s$ 和 $G_{t-s}$ 都有有限信息且自由。由 Stam，
+$$
+\Phi(X+G_t)^{-1}\ge\Phi(X+G_s)^{-1}+(t-s).
+$$
+两边减 $t$ 就是 $J(t)\ge J(s)$。整个论证没有要求 $X$ 本身有共轭变量。
+
+</div>
+
+## 第二十五章　词的相乘，为什么会从两端消去相配的张量
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+直接用（25.1），
+$$
+W(h,k)=s(h)s(k)-\langle h,k\rangle I,
+$$
+$$
+W(h,k,l)=s(h)s(k)s(l)
+-\langle k,l\rangle s(h)-\langle h,k\rangle s(l).
+$$
+首尾的两字母之间还有一个字母，不可能从右往左作用时跨过它，直接湮灭被它盖住的向量。具体核对三次多项式的真空向量：先作用 $s(k)s(l)$，得到 $k\otimes l+\langle k,l\rangle\Omega$；再作用 $s(h)$，得到 $h\otimes k\otimes l$ 及两个一次项 $\langle h,k\rangle l+\langle k,l\rangle h$。从原式减去这两个一次项就已经只剩三阶张量，不需要首尾配对。由真空分离性，这也唯一确定了算子。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+第一对词的接缝是 $e_2,e_2$，内积一；下一对是 $e_1,e_1$，仍为一。因此
+$$
+W(e_1,e_2)W(e_2,e_1)
+=W(e_1,e_2,e_2,e_1)+W(e_1,e_1)+I,
+$$
+取迹只剩常数一。第二对词的接缝是 $e_2,e_1$，内积零，所以所有正次数收缩都为零，
+$$
+W(e_1,e_2)W(e_1,e_2)=W(e_1,e_2,e_1,e_2),
+$$
+其迹为零。两者长度相同却有不同的常数部分，关键在于接缝方向及内积。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+由正规次序取伴随并反转次序，$a^\ast=b$、$b^\ast=a$。各对应张量长度相等，且 $e_1,e_2$ 正交归一，故
+$$
+\tau(a^\ast a)=\tau(b^\ast b)=1,\qquad
+\tau(a^\ast b)=
+\langle e_1\otimes e_2,e_2\otimes e_1\rangle=0.
+$$
+另一方面，$\tau(ab)=\tau(aa^\ast)=\tau(a^\ast a)=1$。迹平方内积含伴随，而普通乘积取迹没有这一层；两者配对的张量次序不同。不能因为长度相同，就把 $W(e_1,e_2)$ 和 $W(e_2,e_1)$ 识别成同一个向量。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+由 $W_0=I,W_1=X$ 与递推 $W_n=XW_{n-1}-W_{n-2}$，
+$$
+W_2=X^2-I,\qquad W_3=X^3-2X,\qquad
+W_4=X^4-3X^2+I.
+$$
+所以 $X^2=W_2+W_0$、$X^3=W_3+2W_1$。因 $e$ 为单位向量，每个 $W_n$ 的平方范数等于一，不同等级互相正交。$X$ 自伴，故
+$$
+\tau(X^4)=\|X^2\|_2^2=1+1=2,\qquad
+\tau(X^6)=\|X^3\|_2^2=1+4=5.
+$$
+与从半圆 Catalan 矩得到的结果一致。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+正交性使 $XY=W(e_1,e_2)$、$YX=W(e_2,e_1)$。根据第二题的两种乘法，$\tau(XYXY)=0$ 而 $\tau(XY^2X)=1$。同理交换 $X,Y$ 可得 $\tau(YXYX)=0$、$\tau(YX^2Y)=1$。因此将最后的平方保持原顺序展开，
+$$
+\tau((XY+YX)^2)=0+1+1+0=2.
+$$
+若误把 $XY=YX$，就既不能得到交替词的零迹，也无法解释两个混合项的非零贡献。
+
+</div>
+
+## 第二十六章　用一份独立半圆噪声，将每个张量等级按幂次缩小
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+用上章的单变量递推，将幂转成 Wick 等级。$X^3=W_3+2W_1$，故
+$$
+T_\rho(X^3)=\rho^3X^3+2\rho(1-\rho^2)X.
+$$
+又 $X^4=W_4+3W_2+2I$，所以
+$$
+T_\rho(X^4)=\rho^4X^4+3(\rho^2-\rho^4)X^2
++(2-3\rho^2+\rho^4)I.
+$$
+第一式取迹为零，因为 $X$ 和 $X^3$ 都是奇数阶中心半圆矩。第二式用 $\tau(X^4)=2,\tau(X^2)=1$ 取迹，得 $2\rho^4+3(\rho^2-\rho^4)+2-3\rho^2+\rho^4=2$。这核对了保迹性。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+由 $X=W_1$ 与 $X^2=W_2+I$，
+$$
+T_\rho(X^2)-T_\rho(X)^2=(1-\rho^2)I.
+$$
+参数范围为 $0\le\rho\le1$，因此差为非负标量算子，且恰在 $\rho=1$ 时为零。这是保单位完全正映射的平方不等式在具体变量上的实例。对于 $\rho<1$，这个反例足以排除乘法保持性；$\rho=1$ 时由（26.4）确实为恒等同态。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+写 $W_{i_1\cdots i_n}=W(e_{i_1},\ldots,e_{i_n})$。因为向量正交，$XY=W_{12}$、$XYX=W_{121}$，后一式也可直接由（25.1）核对。由接缝乘法，$XY^2X=W_{12}W_{21}=W_{1221}+W_{11}+I$。于是
+$$
+T_\rho(XY)=\rho^2XY,\qquad
+T_\rho(XYX)=\rho^3XYX,
+$$
+$$
+T_\rho(XY^2X)=\rho^4W_{1221}+\rho^2W_{11}+I
+=\rho^4XY^2X+(\rho^2-\rho^4)X^2+(1-\rho^2)I.
+$$
+最后取 $\rho=0$，得 $T_0(XY^2X)=I$，正等于它的迹乘单位。后两项体现长度四的原始词含有低阶成分。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+三个 Wick 张量范数为一且等级分别为一、二、三，因此中心化元素
+$$
+a=2W(e_1)+3W(e_1,e_2)-W(e_2,e_2,e_2)
+$$
+满足
+$$
+\|S_t(a)\|_2^2=4e^{-2t}+9e^{-4t}+e^{-6t}.
+$$
+在 $t=0$ 的右导数为 $-8-36-6=-50$，故按能量定义 $\mathcal E(a)=25$。原方差为 $14$，严格小于能量；其差 $11$ 也可以逐项算成 $9(2-1)+(3-1)=11$。由于二次、三次部分均非零，对任意 $t>0$，$\|S_t(a)\|_2^2<14e^{-2t}$，而在 $t=0$ 这一衰减界取等。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+设 $\xi$ 长度 $n$、$\eta$ 长度 $m$。先用（26.3）再用（25.6），
+$$
+\tau(W(\xi)^\ast T_\rho(W(\eta)))
+=\rho^m\delta_{n,m}\langle \xi,\eta\rangle.
+$$
+只有同一等级的内积可能非零，届时 $m=n$，且 $\rho^n$ 是实数，因此该式也等于 $\tau(T_\rho(W(\xi))^\ast W(\eta))$。由线性张成证明自伴性。两个参数的变换在每级只是乘实标量，故乘法可交换，并由迹平方连续性延拓。最后把中心化 $b$ 分解为有限个等级 $b=\sum_{n\ge1}W(\zeta_n)$。等式 $S_t(b)=e^{-2t}b$ 逐个正交投影，得到 $(e^{-nt}-e^{-2t})\zeta_n=0$。由于 $t>0$ 时这些因子只在 $n=2$ 为零，故 $b$ 只有二次等级（零元素也满足）。反向代入（26.3）即可核对。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+$p=4$ 时 $m_1=1$、$m_2=\binom82/7=4$、$m_3=\binom{12}3/10=22$、$m_4=\binom{16}4/13=140$，故方差 $m_2-m_1^2=3$。累积量公式此时等于三叉树计数，前三项为 $1,\binom62/5=3,\binom93/7=12$。它们不是矩列 $1,4,22,\ldots$，因为矩还含非交叉分拆中多块累积量的乘积。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$p=3$ 的累积量为 $\kappa_1=1,\kappa_2=2,\kappa_3=5$（二叉树计数）。由非交叉分拆得 $m_1=\kappa_1=1$、$m_2=\kappa_2+\kappa_1^2=3$、$m_3=\kappa_3+3\kappa_2\kappa_1+\kappa_1^3=5+6+1=12$。代入 (27.2) 的矩式分别为 $1,3,12$，一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+取 $q=3,r=2,n=3$，式 (27.3) 给 $\frac{2}{11}\binom{11}{3}=30$。三叉树内部顶点数零到三的计数为 $(1,1,3,12)$；两树分配内部顶点数可为 $(0,3),(1,2),(2,1),(3,0)$。相应乘积数之和为 $1\cdot12+1\cdot3+3\cdot1+12\cdot1=30$，完全吻合。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+$p=3$ 给 $K_3=27/4$，半径 $4/27$；$p=4$ 给 $K_4=256/27$，半径 $27/256$。根据 (27.2) 的 Stirling 渐近，有 $\lim m_n^{1/n}=K_p$。若概率测度的支撑最大值严格小于 $K_p$，所有矩的 $n$ 次根均不超过那个较小值，矛盾。反过来若支撑大于此值，任何介于两者间的正数以上区间都有正质量，使矩根极限必须大于 $K_p$，也矛盾。故这是支撑右端点的精确值。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+由实际非负测度的积分，$0\le W(-t)\le1$。代入 (27.6) 得 $W(-t)^3=t(1-W(-t))\le t$，故 $W(-t)\le t^{1/3}\to0$。另一方面由 $\int t/(t+x)\,d\mu_3(x)$ 的支配收敛，极限等于零点原子质量，故该质量为零。无原子只是单点质量为零，与附近连续密度是否有界并不等价，例如可积密度在零附近按 $x^{-1/2}$ 增大仍无原子。要判断本测度的实际边缘行为，仍需分析其 Cauchy 变换在正实轴边界上的分支。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+$p=2$ 时 $\sin2\phi=2\sin\phi\cos\phi$，故 $X=4\cos^2\phi$、$R=2\cos\phi$。用 $f_2(X)=R\sin\phi/(\pi X)$ 消去 $\phi$，得到 $f_2(x)=\sqrt{(4-x)/x}/(2\pi)$。当 $x\downarrow0$，它等价于 $1/(\pi\sqrt x)$，正符合 $\sin(\pi/2)/\pi=1/\pi$。当 $x\uparrow4$，等价于 $\sqrt{4-x}/(4\pi)$；此时 $w_*=2$，$F''(w_*)=2$，第二个常数为 $\sqrt{2/2}/(4\pi)=1/(4\pi)$，一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+此处 $\sin3\phi=1$、$\sin2\phi=\sqrt3/2$、$\sin\phi=1/2$，故 $X=1/((1/2)(3/4))=8/3$、$R=2/\sqrt3$。所以 $w=1-i/\sqrt3$，而 $w^3=-8i/(3\sqrt3)$、$w-1=-i/\sqrt3$，相除恰得 $8/3$。密度为
+$$
+ \frac{R\sin\phi}{\pi X}=\frac{3}{8\pi\sqrt3}.
+$$
+这个根的虚部为负，确为上半平面 Cauchy 变换的边界所确定的根。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+$p=3$ 时 $K=27/4$、$w_*=3/2$，$F''(w_*)=2^3(3/2)^2=18$。所以零端渐近为 $(\sqrt3/(2\pi))x^{-2/3}$；右端为 $\frac1{\pi(27/4)}\sqrt{2/18}\sqrt{27/4-x}=\frac{4}{81\pi}\sqrt{27/4-x}$。后一个常数来自非退化临界点的平方根展开，前一个来自 $w\to0$ 时有理方程的 $p$ 次主导项。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+由零端无原子及绝对连续性，
+$$
+ \mu_p([0,\varepsilon])=\int_0^\varepsilon f_p(x)\,dx .
+$$
+给定任意相对误差 $\delta>0$，在充分小的正 $x$ 上，(28.7) 将密度夹在 $(1-\delta)c x^{1/p-1}$ 和 $(1+\delta)c x^{1/p-1}$ 之间，$c=\sin(\pi/p)/\pi>0$。积分后夹在相应的 $(1\mp\delta)pc\varepsilon^{1/p}$ 之间。令 $\delta\to0$ 得渐近。三份自由泊松对应 $p=4$，指数是 $1/4$，不是 $1/3$（密度本身的零端指数为 $-3/4$）。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+由右端无原子，闭区间的质量等于从 $K-\varepsilon$ 到 $K$ 的密度积分。令 $s=K-x$，则被积函数在小 $s>0$ 上等价于 $C\sqrt s$。与上一题相同的任意相对误差夹逼给 $\int_0^\varepsilon f_p(K-s)\,ds\sim C\int_0^\varepsilon\sqrt s\,ds=\frac23 C\varepsilon^{3/2}$。若 $K$ 处存在正原子，闭区间质量还需加上固定正原子质量，极限不趋零，上述渐近就会失败。故无原子的验证不能省略。
+
+</div>

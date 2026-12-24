@@ -89,6 +89,46 @@
       "title": "第十五章　用复频谱区分正反朝向，再把位移放回来"
     },
     {
+      "id": "pixel-quantization-and-gaussian-localization-information",
+      "file": "16_pixel_quantization_and_gaussian_localization_information.md",
+      "title": "第十六章　一个光点落进像素后，丢掉了多少定位信息"
+    },
+    {
+      "id": "dithered-poisson-exposures-and-nuisance-information",
+      "file": "17_dithered_poisson_exposures_and_nuisance_information.md",
+      "title": "第十七章　多拍几次小位移，哪些信息能拼起来"
+    },
+    {
+      "id": "edge-spread-projections-and-directional-mtf",
+      "file": "18_edge_spread_projections_and_directional_mtf.md",
+      "title": "第十八章　拍一条直边，为什么能测出一个方向的清晰度"
+    },
+    {
+      "id": "slanted-edge-sampling-and-difference-transfer",
+      "file": "19_slanted_edge_sampling_and_difference_transfer.md",
+      "title": "第十九章　把直边斜着拍：子像素相位、差分与混叠"
+    },
+    {
+      "id": "bayer-mosaic-modulation-and-color-band-separation",
+      "file": "20_bayer_mosaic_modulation_and_color_band_separation.md",
+      "title": "第二十章　一张 Bayer 原始图里，三个颜色放在哪些频带"
+    },
+    {
+      "id": "bayer-color-aliasing-noise-and-residual-diagnostics",
+      "file": "21_bayer_color_aliasing_noise_and_residual_diagnostics.md",
+      "title": "第二十一章　彩色伪影来自哪里：频带重叠与噪声可以分开算"
+    },
+    {
+      "id": "pixel-overlap-conservative-remapping-and-composition-loss",
+      "file": "22_pixel_overlap_conservative_remapping_and_composition_loss.md",
+      "title": "第二十二章　像素重叠积分、守恒重采样与复合损失"
+    },
+    {
+      "id": "piecewise-linear-pixel-reconstruction-and-exact-remapping",
+      "file": "23_piecewise_linear_pixel_reconstruction_and_exact_remapping.md",
+      "title": "第二十三章　像素内部的分片线性重建与精确再积分"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

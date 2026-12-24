@@ -22,6 +22,14 @@
 14. [固定温度为什么会跳过一段能量](14_massieu_duality_and_missing_canonical_energies.md)
 15. [有限热体的可逆最大功](15_finite_thermal_reservoirs_and_maximum_work.md)
 16. [相对环境的可用功与熵产](16_exergy_and_lost_work_against_an_environment.md)
+17. [三种以上的组分，怎样画出共存切平面](17_multicomponent_convexification_and_tangent_planes.md)
+18. [三元混合在小扰动下稳定，为什么仍可能分相](18_symmetric_ternary_stability_and_global_demixing.md)
+19. [内部结构锁住和放开，量到的热容为什么不同](19_relaxed_heat_capacity_and_constrained_schur_complement.md)
+20. [周期加热时，慢下来的热容去哪了](20_complex_heat_capacity_and_relaxation_spectrum.md)
+21. [较小的液滴为什么需要较高的蒸气压](21_capillary_chemical_shift_and_critical_droplet.md)
+22. [有限蒸气里，能留下的液滴何时成为最省能的状态](22_finite_vapor_reservoir_and_droplet_thresholds.md)
+23. [同一股蒸气贴着平壁成核，为什么能少花一部分能量](23_spherical_cap_young_balance_and_heterogeneous_barrier.md)
+24. [接触线也要付费时，小液滴还能不能贴住墙](24_contact_line_tension_and_droplet_detachment_thresholds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -36,3 +44,5 @@
 第九、十章转向组成可变的体相，从化学势和理想混合出发，推导正规溶液的公切共存、局部失稳和亚稳区。第十一章建立单一反应方向的理想混合物平衡，分析温压效应；第十二章以详细平衡为条件证明多个反应的自由能耗散和正平衡唯一性。
 
 第十五章以定总熵的能量极小给出有限热体最大功；第十六章引入固定环境，计算可用功、熵产损失及排量功。
+
+第十七章证明多组分相平衡的凸化、相数界与化学势支撑面；第十八章在对称溶液中分开全局凸性、局部稳定与三元试验分相。

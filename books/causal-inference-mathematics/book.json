@@ -134,6 +134,76 @@
       "title": "第二十四章　同样多的配对，为什么一个检验更经得住偏向"
     },
     {
+      "id": "average-treatment-pathwise-derivative-and-efficiency",
+      "file": "25_average_treatment_pathwise_derivative_and_efficiency.md",
+      "title": "第二十五章　平均处理效应的影响函数与精度界"
+    },
+    {
+      "id": "cross-fitted-orthogonal-score-and-variance",
+      "file": "26_cross_fitted_orthogonal_score_and_variance.md",
+      "title": "第二十六章　轮流留出一折：正交分数如何用上全部样本"
+    },
+    {
+      "id": "conditional-vs-marginal-mediator-policies",
+      "file": "27_conditional_vs_marginal_mediator_policies.md",
+      "title": "第二十七章　处理改了中间状态，还能从另一组借一条中介规则吗"
+    },
+    {
+      "id": "conditional-mediator-policy-influence-function",
+      "file": "28_conditional_mediator_policy_influence_function.md",
+      "title": "第二十八章　两组都要提供信息，估计中介规则该补哪些残差"
+    },
+    {
+      "id": "individual-effect-distribution-and-sharp-transport-bounds",
+      "file": "29_individual_effect_distribution_and_sharp_transport_bounds.md",
+      "title": "第二十九章　随机分组能看见两张成绩表，却不能把同一人的两条结果配上"
+    },
+    {
+      "id": "stratified-effect-quantiles-and-rank-assumptions",
+      "file": "30_stratified_effect_quantiles_and_rank_assumptions.md",
+      "title": "第三十章　能按基线分组就先分组，不要把同名分位数当作同一个人"
+    },
+    {
+      "id": "overlap-weights-and-partialling-out-target",
+      "file": "31_overlap_weights_and_partialling_out_target.md",
+      "title": "第三十一章　残差回归比较的，是哪一部分单位"
+    },
+    {
+      "id": "overlap-influence-and-cross-fitted-residual-ratio",
+      "file": "32_overlap_influence_and_cross_fitted_residual_ratio.md",
+      "title": "第三十二章　重叠目标随配置规律改变时，残差估计怎样校正"
+    },
+    {
+      "id": "omitted-variable-projection-and-partial-r-squared",
+      "file": "33_omitted_variable_projection_and_partial_r_squared.md",
+      "title": "第三十三章　漏掉一列数据，回归系数到底能动多少"
+    },
+    {
+      "id": "sharp-t-statistic-sensitivity-and-robustness-value",
+      "file": "34_sharp_t_statistic_sensitivity_and_robustness_value.md",
+      "title": "第三十四章　系数还没归零，检验为什么已经不同了"
+    },
+    {
+      "id": "sharp-regression-discontinuity-local-linear-identification",
+      "file": "35_sharp_regression_discontinuity_local_linear_identification.md",
+      "title": "第三十五章　当处理规则在一条界线上突然变化，怎样从两边读数识别局部效应"
+    },
+    {
+      "id": "fuzzy-regression-discontinuity-local-compliance-and-fieller",
+      "file": "36_fuzzy_regression_discontinuity_local_compliance_and_fieller.md",
+      "title": "第三十六章　门槛只改变使用概率时，弱断点为何需要不同的比值区间"
+    },
+    {
+      "id": "propensity-balancing-scores-and-coarsening-bias",
+      "file": "37_propensity_balancing_scores_and_coarsening_bias.md",
+      "title": "第三十七章　倾向分数的平衡性质与粗化偏差"
+    },
+    {
+      "id": "propensity-weight-calibration-and-balance-certificates",
+      "file": "38_propensity_weight_calibration_and_balance_certificates.md",
+      "title": "第三十八章　倾向权重的校准与平衡误差证书"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

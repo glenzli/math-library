@@ -703,3 +703,362 @@ $$
 $V(u_{\rm TM,0}-u_{\rm TE,0})\to b-(2/3)b=\pi/6$。
 
 </div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**14.1。** 左包层衰减解为 $U(0)e^{q_Lz}$，故在零处的导数向右增加，等于 $q_LU(0)$；右包层是 $U(d)e^{-q_R(z-d)}$，在 $d$ 处的导数等于 $-q_RU(d)$。将这两个导数各乘相应 $w_i$，再除芯层的 $w_c$，给 $U'(0)=\eta_Lq_LU(0)$ 和 $U'(d)=-\eta_Rq_RU(d)$。符号来自两个半直线的衰减方向，不是把同一个 Robin 条件机械复制到两端。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**14.2。** 此时 $p_0=\sqrt5,\ q_0=\sqrt3$。所以
+$$
+d_{\rm TE,0}^*=\frac{\arctan\sqrt{3/5}}{\sqrt5},\qquad
+d_{\rm TM,0}^*=\frac{\arctan(9\sqrt{3/5})}{\sqrt5}.
+$$
+$\sqrt{3/5}<1<9\sqrt{3/5}$，故给定厚度 $d=\pi/(4\sqrt5)$ 介于两种截止之间。又 $dp_0=\pi/4$ 远小于下一阶的阈值 $\pi+\theta_*$，所以有一个 TE 基模，TM 为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**14.3。** 包层相同则 $q_0=0$、$\theta_*=0$，条件是 $j\pi<dp_0$，计数 $\lceil dp_0/\pi\rceil$。写芯层半厚为 $a=d/2$，旧归一化量 $V=ap_0$，这正是 $\lceil2V/\pi\rceil$。在 $dp_0=\pi$ 时只许 $j=0$；刚超过 $\pi$ 后，$j=1$ 也严格满足不等式，因此有两个。截止相等时不能把左尾或右尾的常值延伸误计为导模。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**14.4。** 两角满足 $0<\theta_*^{\rm TE}<\theta_*^{\rm TM}<\pi/2$，因此 $\bigl(dp_0-\theta_*^{\rm TE}\bigr)/\pi$ 比对应的 TM 值大但差小于 $1/2$。两数的上取整至多差一，取与零的最大值也不会增加差距。TE 的阈值较低，模式数不会少于 TM。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**14.5。** 对 $\beta^2=9$，有 $p=\sqrt3,\ q_L=1,\ q_R=\sqrt6$，故 $d=(2\pi+\arctan(1/\sqrt3)+\arctan\sqrt2)/\sqrt3=(2\pi+\pi/6+\arctan\sqrt2)/\sqrt3$。相位式已经给出允许区间内的第 $2$ 阶根，故由定理 14.2 有 $d>d_2^*$。截止厚度随 $j$ 严格递增，所以 $j=0,1$ 两支也都已经存在。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**15.1。** 此例 $p_0^2=5$，TE 的 $\eta_L=1$，TM 的 $\eta_L=9/4$，所以 $\delta/s$ 的极限分别为 $5$ 和 $20/9$。在相同小 $s$ 下，TM 的左侧衰减速率更小，尾巴更长。对各偏振而言，左侧速率 $\delta$ 又比右侧 $q_R$ 小，后者趋于正的 $\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**15.2。** 对称时 $\theta_L=\theta_R=\arctan(\eta\delta/p)$，且 $d_j^*=j\pi/p_0$。在相位式中展开，$p_0s=2\eta\delta/p_0+O(\delta^2)$，故 $\delta/s\to p_0^2/(2\eta)$，恰是固定非对称斜率的一半。固定 $q_0>0$ 时 $q_R-q_0=\delta^2/(\sqrt{q_0^2+\delta^2}+q_0)$ 的二次界含 $1/q_0$；$q_0=0$ 时这个差直接等于 $\delta$。因此相位右端的余项在材料变对称时不保持统一的二次界。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**15.3。** 用左端值为一的振幅作基准，固定非对称下其平方范数等于 $1/(2\delta)+O(1)$，其中有界项来自芯层和右侧。要将该范数归一，须乘 $\bigl(1/(2\delta)+O(1)\bigr)^{-1/2}\sim\sqrt{2\delta}$，这就是新的 $|U(0)|$。尽管边界幅度趋零，左尾长度却按 $1/\delta$ 增长，故左尾占总平方范数的比值反而趋一。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**15.4。** 移项得 $\sqrt{1+u^2}=1+\xi-u$，平方后消去 $u^2$，得 $u=[(1+\xi)^2-1]/[2(1+\xi)]$；该解非负，且移项右端也为正，因此没有平方产生的多余根。写成 $u=\tfrac12[(1+\xi)-(1+\xi)^{-1}]$。小 $\xi$ 下 $u=\xi-\xi^2/2+O(\xi^3)$；大 $\xi$ 下 $u=\xi/2+1/2-1/(2\xi)+O(\xi^{-2})$。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**15.5。** $\xi=1$ 给 $u=(4-1)/4=3/4$，所以 $\delta/q_0\to3/4$、$q_R/q_0\to\sqrt{1+(3/4)^2}=5/4$。左尾占比趋于 $(5/4)/(5/4+3/4)=5/8$，在固定非对称时的一和完全对称时的二分之一之间。它描述的是两种尾长的竞争，不是把左右材料参数简单平均。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+$\rho=(2-6)/(2+6)=-1/2$，$\tau=12/8=3/2$。在界面原点，两核距离都是 $h$。上方给 $Q(1+\rho)/(4\pi\varepsilon_1h)=Q/(16\pi\varepsilon_0h)$，下方给 $Q\tau/(4\pi\varepsilon_2h)$，同样为这个值。同时 $1-\rho=\tau$，传向量也接起来。力由 (16.3) 得 $F_z=-Q^2/(64\pi\varepsilon_0h^2)$，沿着向下的方向指向介电界面。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+$\rho\to-1$，故 $\phi_1$ 趋于
+$$
+\frac{Q}{4\pi\varepsilon_1}\left(\frac1{|x-a|}-\frac1{|x-a^*|}\right),
+$$
+界面值为零，反应能趋于 $-Q^2/(16\pi\varepsilon_1h)$。虽然 $\tau Q\to2Q$，下方势的实际系数 $\tau Q/(4\pi\varepsilon_2)$ 趋零。这个源的形式位置还在下半空间之外，因此不能把趋于 $2Q$ 的计算系数解释为材料内新增了两倍真电荷。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+$\rho=(1-1/3)/(1+1/3)=1/2$，力为 $Q^2/(32\pi\varepsilon_1h^2)>0$（$Q\ne0$），即离开界面。反应能是 $Q^2/(32\pi\varepsilon_1 h)$，随 $h$ 增加而减小，所以 $-\partial_h U_{\rm r}=Q^2/(32\pi\varepsilon_1h^2)$。即使 $Q$ 为负，镜像与它同号，两个电场因子相乘后仍是推开。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+两点间距离为 $D=\sqrt{L^2+(h+d)^2}$。上方为源时下区势是
+$$
+\frac1{4\pi\varepsilon_2D}
+\frac{2\varepsilon_2}{\varepsilon_1+\varepsilon_2}
+=\frac1{2\pi(\varepsilon_1+\varepsilon_2)D}.
+$$
+交换时，上区的延拓权重与介电常数中的二分别改成一；二者仍相消，得同一个值。单独比较两种 $\tau$ 会发现它们不同，真正对称的是带上 $1/\varepsilon$ 后的势核。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+两电荷至对方镜像的距离都为 $D=\sqrt{L^2+4h^2}$。$Q_1$ 乘 $Q_2$ 镜像在其位置的势给 $\rho Q_1Q_2/(4\pi\varepsilon_1D)$，反过来同样。把这两份加在一起再乘整体的二分之一，交叉项是
+$$
+U_{{\rm r},12}=\frac{\rho Q_1Q_2}{4\pi\varepsilon_1\sqrt{L^2+4h^2}}.
+$$
+各电荷自己的镜像项只有一份，仍各自带上充电过程的二分之一；真源与真源的直接势不在本项里。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+对每个 $k>0$，$d\downarrow0$ 时 $\tanh(kd)\to0$，所以 $\mathcal R\to\rho_{13}$；$d\to\infty$ 时 $\tanh(kd)\to1$，所以 $\mathcal R\to\rho_{12}$。被积函数以 $k e^{-2kh}$ 控制，积分得到
+$$
+F_z\ \longrightarrow\ \frac{Q^2}{16\pi\varepsilon_1h^2}
+\begin{cases}\rho_{13}, & d\downarrow0,\\ \rho_{12}, & d\to\infty.\end{cases}
+$$
+$k=0$ 时有限厚度与任意大厚度的输入比例仍等于底材介电率，但单个 $k$ 对这道逆变换积分不贡献，不能主宰厚膜在固定电荷高度下的极限。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+若 $\varepsilon_2=\varepsilon_3$，则 $\rho_{23}=0$，反射系数恒为 $\rho_{12}$。唯一镜像在 $-h$，权重为 $\rho_{12}Q$，力为 $Q^2\rho_{12}/(16\pi\varepsilon_1h^2)$。若 $\varepsilon_1=\varepsilon_2$，则 $\rho_{12}=0$，只余 $\rho_{23}e^{-2kd}$，镜像在 $-h-2d$、电荷为 $\rho_{23}Q$。此时 $\int k e^{-2k(h+d)}\,dk=1/(4(h+d)^2)$，故 $F_z=Q^2\rho_{23}/(16\pi\varepsilon_1(h+d)^2)$，相当于界面就是下移到 $-d$ 的那一道。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+首镜像在 $-h$，系数 $1/3$。第二个在 $-h-2d$，系数 $(1-1/9)(-1/2)=-4/9$；公比 $-\rho_{12}\rho_{23}=1/6$，故第三个在 $-h-4d$，系数 $-2/27$。无限列总系数为
+$$
+\frac13+\frac{-4/9}{1-1/6}=-\frac15.
+$$
+另一方面 $\rho_{13}=(\rho_{12}+\rho_{23})/(1+\rho_{12}\rho_{23})=-1/5$，恰等于 $k=0$ 的有效反射。前三个甚至不必同号，不能只凭最靠近的一个判断远处的力。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+$\rho_{12}=1/3$、$\rho_{13}=-1/3$、$\rho_{23}=-3/5$。故 (17.5) 随 $h$ 严格递减，近处为正、远处为负，零点存在且唯一。若把电荷从零点向上移一小段，$F_z<0$ 会把它朝下拉回；向下移一小段，$F_z>0$ 会把它向上推回。故在竖直方向上是回复力。水平方向没有类似结论，模型的平移对称性甚至使整个平面上的同一高度都无水平力。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+$\varepsilon_1=\varepsilon_3$ 给 $\rho_{23}=-\rho$，所以反射系数为 $\rho(1-e^{-2kd})/(1-\rho^2 e^{-2kd})$。当 $k\downarrow0$，
+$$
+\mathcal R(k)=\frac{2d\rho}{1-\rho^2}k+O(k^2).
+$$
+且 $|\mathcal R(k)|\le 2d|\rho|k/(1-\rho^2)$，可对 (17.5) 乘 $h$ 后使用支配收敛。因 $\int_0^\infty u^2e^{-u}\,du=2$，最终
+$$
+\lim_{h\to\infty}h^3F_z(h)=\frac{Q^2 d\rho}{8\pi\varepsilon_1(1-\rho^2)}.
+$$
+若 $\rho=0$，所有介质一样，力恒为零；否则远处的首项是三次倒数，而不是通常单界面的二次倒数。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 令 $\chi_s=0$，则 (18.1) 为 $Q/(Sk)$，(18.2) 中间式的核与 $t$ 无关，只剩 $\varphi(r)=Q/(2\pi S r)$。两侧材料同为 $\varepsilon$ 时 $S=2\varepsilon$，因此得到 $Q/(4\pi\varepsilon r)$。虽作二维横向变换，电通量仍分到三维空间的两个半空间；正是两侧的通量分别贡献 $\varepsilon k$ 才恢复普通三维系数。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 对每个波数，用有片的乘子除以同波数的无片乘子，得 $1/(1+r_0k)$。所以两个归一化振幅分别是 $1/(1+r_0k)$ 与 $1/(1+2r_0k)$。当 $kr_0=1$ 时，是 $1/2$ 和 $1/3$；后者相对于它自己的无片值被压低得更多。不同波数无片时已有不同的 $1/k$ 势响应，不能拿两条有片势直接比较来替代这个归一化。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 从正核提出 $1/r$，令 $x=(r_0t/r)^2$。在 $x\geq0$ 上，$(1+x)^{-1/2}=1-x/2+3x^2/8+R_3(x)$，其三阶导数模至多 $15/8$，因而 $|R_3(x)|\leq5x^3/16$。用指数权矩 $\int_0^\infty t^2e^{-t}dt=2$、$\int_0^\infty t^4e^{-t}dt=24$，得到
+$$
+\varphi(r)=\frac{Q}{2\pi S r}
+  \left[1-\frac{r_0^2}{r^2}+9\frac{r_0^4}{r^4}
+                 +O\left(\frac{r_0^6}{r^6}\right)\right].
+$$
+括号余项的绝对值可取 $225(r_0/r)^6$，来自六次矩 $720$。这给逐项积分的控制，不要求每个 $t$ 上的 $x$ 都小。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 在 $r>0$ 的紧子区间，径向导数可由积分中的指数因子支配，故
+$$
+E_r(r)=\frac{Q}{2\pi S}\int_0^\infty
+              \frac{e^{-t}r}{(r^2+r_0^2t^2)^{3/2}}\,dt .
+$$
+近处代 $t=(r/r_0)u$，变成 $Q/(2\pi\chi_s r)$ 乘 $\int_0^\infty e^{-(r/r_0)u}(1+u^2)^{-3/2}du$。积分由可积函数 $(1+u^2)^{-3/2}$ 支配，极限为一。远处直接提出 $r^{-2}$，用 $e^{-t}$ 支配剩余积分，也得到积分趋一；所以远处是 $Q/(2\pi S r^2)$。正电荷的径向场为正，负电荷的符号反过来。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 束缚面电荷的变换为 $-\xi^{\mathsf T}C\xi\,\widehat\varphi$，故
+$$
+\widehat\varphi=\frac{\widehat\sigma}
+ {S|\xi|+\chi_1\xi_1^2+\chi_2\xi_2^2}.
+$$
+沿 $x_1$ 与 $x_2$ 波矢方向，分别能读出长度 $\chi_1/S$ 与 $\chi_2/S$。一般单位方向 $e$ 的相应长度是 $e^{\mathsf T}Ce/S$；要对所有方向相同，比较轴向立即得到必要条件 $\chi_1=\chi_2$，此时该张量是标量倍的单位阵，也恰好充分。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 当三个介电率都等于 $\varepsilon$ 时，(19.1) 分式约去 $1+\tanh(kh/2)$，每侧都有 $D_i=\varepsilon k$。于是 $\widehat\varphi_h=Q/(2\varepsilon k)$；用二维角平均与 $\int_0^\infty J_0(kr)dk=1/r$（Abel 解释），得到 $\varphi_h=Q/(4\pi\varepsilon r)$，与 $h$ 无关。这里两界面两边的材料一样，没有实际的反射或界面电荷改动。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 当介电率固定，任何固定 $k>0$ 上 $\tanh(kh/2)\to0$，故 $D_i\to\varepsilon_i k$；中心面势趋 $Q/[(\varepsilon_++\varepsilon_-)k]$。第十八章的 $\chi_s k^2$ 必须由 $\varepsilon_f h$ 保持非零极限才能在方程中留下。这条路径的 $\varepsilon_f h\to0$，因此只剩有点电荷的普通介电界面，而没有片内极化引起的额外波数因子。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 当 $r\to\infty$，$r/\sqrt{r^2+n^2h^2}\to1$，且这个比值不超过一，可用 $p_h^n$ 的几何和支配。故
+$$
+\lim_{r\to\infty}rG_h(r)
+=\frac{1}{4\pi\varepsilon_f}\frac{1+p_h}{1-p_h}
+=\frac{1}{4\pi\varepsilon_e}.
+$$
+当 $r\downarrow0$ 时，同一个比值对每个 $n\geq1$ 趋零，同样可以逐项取极限，只有真源项保留，极限为 $1/(4\pi\varepsilon_f)$。极近处强度由膜本身决定，远处总镜像权重与环境介质的库仑系数匹配。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 对固定 $\varrho>0$，(18.3) 给 $2\pi\chi_s G_{\rm sheet}(h\varrho)-\log(r_0/h)\to\log(2/\varrho)-\gamma_{\rm E}$。所以所求差值极限为
+$$
+\mathcal C(\varrho)-\log(2/\varrho)+\gamma_{\rm E}.
+$$
+当 $\varrho\to\infty$，由 (19.5) 的大尺度式，这个差是 $O(\varrho^{-2})$。当 $\varrho\downarrow0$，它等于 $1/(2\varrho)+\log(\varrho/2)+\gamma_{\rm E}+O(\varrho^2)$，主项仍是有限薄膜的 $1/(2\varrho)$。所以“取很薄”不足以让外层对数式在最核心处一致，同时令观察距离缩到厚度下面会看到另一个极限。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 对称薄片的 Fourier 核是 $(2\varepsilon_e k+\chi_s k^2)^{-1}$。用 (19.3) 除以此核，在 $k=K/h$ 得
+$$
+\frac{\widehat G_h(K/h)}{\widehat G_{\rm sheet}(K/h)}=
+\left(\frac{\varepsilon_e h}{\chi_s}+\frac K2\right)
+             \frac{1+p_h e^{-K}}{1-p_h e^{-K}}
+\longrightarrow\frac K2\coth\!\left(\frac K2\right).
+$$
+极限对每个 $K>0$ 严格大于一，$K\downarrow0$ 时才趋一；$K\to\infty$ 时按 $K/2$ 增长。这是把波长也一起压到厚度尺度后得到的非平凡比值，(19.2) 只追踪固定波数，不能控制这样的变化。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 令两介电率均为 $\varepsilon$。本题没有面极化时，(20.1) 化为
+$$
+\widehat G(k)=\frac{1}{\varepsilon k(1+\coth(kd))}
+              =\frac{1-e^{-2kd}}{2\varepsilon k}.
+$$
+第一项是单位真源，第二项是置于距片 $2d$ 处的异号镜像。逐项 Abel 反演得
+$$
+G(r)=\frac{1}{4\pi\varepsilon}
+ \left(\frac1r-\frac1{\sqrt{r^2+4d^2}}\right)
+ \sim \frac{d^2}{2\pi\varepsilon r^3}.
+$$
+边值问题在 $\chi_s=0$ 时仍成立；只是型空间中不再有一个独立的正权迹分量，$\chi_s^{-1}$ 也不再有限。此时应由直接镜像或适用于边界迹泛函的展开得到结果。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 取 $e=(0,\chi_s^{-1})$。用在第二分量上带权 $\chi_s$ 的 Hilbert 内积，$\langle (u,u(0)),e\rangle=u(0)$，故片面单位加载正由它表示。其范数平方为 $\chi_s|\chi_s^{-1}|^2=1/\chi_s$，谱定理给同样的总质量。另一方面 $k^2\widehat G(k)\to1/\chi_s$，因为 (20.1) 的两个半空间通量项在高波数只线性增长。将谱式乘 $k^2$，因 $k^2/(k^2+\ell)$ 单调升到一，由单调收敛可独立读出总质量。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** (20.4) 的系数为 $\varepsilon_+d^2/(2\pi\varepsilon_-^2)$。上侧乘二给分子乘二，下侧乘三给分母乘九，所以新系数是旧系数的 $2/9$。在低谱密度中，$\varepsilon_+\sqrt\ell$ 是开放介质的耗散型复边界值产生的分子，底侧电容则是在 $\ell=0$ 的实通量分母 $a=\varepsilon_-/d$；取倒数的虚部使它平方进入首阶。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 被积函数非负，可先把 $u$ 积掉。对幂次 $j=2,4$，结果是 $\Gamma(j+1)\int_0^\infty \operatorname{sech}^{j+1}t\,dt$。令 $v=\tanh t$，后者化为 $\int_0^1(1-v^2)^{(j-1)/2}dv$。$j=2$ 时为四分之一单位圆面积 $\pi/4$，乘 $2!=2$ 得 $\pi/2$；$j=4$ 时取 $v=\sin\theta$ 后是 $\int_0^{\pi/2}\cos^4\theta\,d\theta=3\pi/16$，乘 $4!=24$ 得 $9\pi/2$。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 令 $a=\varepsilon_-/d$、$B=\chi_s+\varepsilon_-d/3$。反演式的实分母主部为 $a-B\ell+O(\ell^2)$，平方加上 $\varepsilon_+^2\ell$ 得 $a^2+(\varepsilon_+^2-2aB)\ell+O(\ell^2)$。于是
+$$
+\rho(\ell)=\frac{\varepsilon_+}{\pi a^2}\sqrt\ell
+ \left[1+\frac{2aB-\varepsilon_+^2}{a^2}\ell+O(\ell^2)\right].
+$$
+依 (20.3) 换元并用上一题的四次矩，得到
+$$
+G(r)=\frac{\varepsilon_+}{2\pi a^2 r^3}
+ \left[1+\frac{9(2aB-\varepsilon_+^2)}{a^2 r^2}
+             +O(r^{-4})\right].
+$$
+令 $\varepsilon_\pm=\varepsilon$ 并把系数中的 $\chi_s$ 送到零，括号内修正为 $-3d^2/r^2$。单镜像精确式的差直接展开为 $2d^2/r^3-6d^4/r^5+O(r^{-7})$，归一到同一主项恰为这一比例。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 在 $[-d,d]$ 上，偶的 Dirichlet 本征函数是 $\cos(t_n z)$，$t_n=(n+\tfrac12)\pi/d$、$n\geq0$；奇函数在界面为零。以材料权重归一化后，偶函数除以 $\sqrt{\varepsilon d}$，所以谱权重是 $1/(\varepsilon d)$。中心处的区间 Green 函数展开给 $\widehat G(k)=\sum_{n\geq0}[\varepsilon d(k^2+t_n^2)]^{-1}$，对每个固定 $k$ 绝对收敛。二维反演后每项是 $K_0(rt_n)/(2\pi\varepsilon d)$。当 $r$ 大时，$t_n$ 以等差递增，余项的指数尾由几何级数控制；因此
+$$
+G(r)\sim\frac1{2\pi\varepsilon d}\sqrt{\frac{\pi}{2t_0r}}\,e^{-t_0r},
+\qquad t_0=\frac{\pi}{2d}.
+$$
+这里谱权重的无穷和不有限，却不妨碍相应预解核和远处场收敛。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 对称时方程是 $\chi_s t_1\tan(t_1d)=2\varepsilon$。在 $0<t_1d<\pi/2$，$t\tan(td)$ 对 $t$ 严格递增，所以 $\chi_s$ 越大，满足等式的 $t_1$ 越小。$\chi_s\downarrow0$ 时右侧固定而左侧非 $\chi_s$ 的因子必须发散，故 $t_1\to\pi/(2d)$；$\chi_s\to\infty$ 时根趋零，展开正切得 $\chi_s d\,t_1^2\sim2\varepsilon$。对应的极化最强时衰减长度按 $\sqrt{\chi_s d/(2\varepsilon)}$ 增长。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 对每个固定 $k>0$，$\coth(kd_+)\to1$，因此 (21.1) 回到开放上半空间的 (20.1)。第一根总在 $t_1<\pi/d_+$，故 $t_1\to0$，任何与 $d_+$ 无关的统一正指数率都不可能由这条谱公式推出。有限区间的远尾来自一个单独的最小根；开放上半空间后变成从零开始的连续谱。固定 $k>0$ 看不到不一致性正发生的极低波数，不能把这两种远距离极限互换。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 奇对称模态的界面值 $u(0)=0$，故 (21.2) 的权重为零；在上侧 $u(z)$ 正比 $\sin(t z)$，接地给 $td=n\pi$，$n=1,2,\ldots$。下侧用同一全局奇函数，其全局导数在界面左右相同，所以 $-\varepsilon u_z(0^+)+\varepsilon u_z(0^-)=0$。这正是片面值为零时的跳跃条件。它们确实存在，不能据“片上读不到”说它们不属于纵向谱。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 由 $K_0(u)=\int_0^\infty e^{-u\cosh t}dt$ 与非负换序，$\int_0^\infty uK_0(u)du=\int_0^\infty\operatorname{sech}^2t\,dt=1$。于是
+$$
+\int_{\mathbb R^2}G\,d^2x_\parallel
+  =\sum_j\frac{w_j}{\ell_j}
+  =\widehat G(0)
+  =\frac1{\varepsilon_+/d_++\varepsilon_-/d_-}.
+$$
+第一步用了径向测度 $2\pi r\,dr$，正好约去 (21.2) 的 $2\pi$。对均匀面电荷，片内没有切向势梯度，所以不激发 $\chi_s$ 对应的极化；两个平板到接地的电容仍按并联相加。
+
+</div>

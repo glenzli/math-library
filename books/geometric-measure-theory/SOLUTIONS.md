@@ -1487,3 +1487,594 @@ $$
 因此 $\operatorname{div}M=0$ 离开原点，内球面通量的 $O(\epsilon)$ 界使这一抵消继续成立于分布意义。沿 $r_j=e^{-(2j+1)}$ 放大时，原半径 $r_j|x|$ 的对数比新半径对数少奇整数，正好把 A、B 在每个环带互换；重量不变，故这列自始就是同一个换类后的 varifold。新旧确实不同：在避开固定轴的一小块 A 区域里，以紧支撑位置截断乘 $\langle \pi_S u(x),u(x)\rangle^2$ 作连续测试，A 类的方向平均是 $(1+0)/2=1/2$，B 类平均却为 $1/4$。因此两条放大尺度列给同一重量、不同方向分布。
 
 </div>
+
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 由（28.1），合向量为 $(w_1-3,w_2-4,0)$，因此只有 $w_1=3,w_2=4$ 时驻定。以书脊上的点为球心，三个带权半圆盘在半径 $r$ 的球内总面积为 $(3+4+5)\pi r^2/2$，除以 $\pi r^2$ 得密度 $6$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 权重满足严格三角不等式，平衡构形存在。式（28.2）依次给
+$$
+u_1\cdot u_2=\frac{16-4-9}{12}=\frac14,\quad
+u_1\cdot u_3=\frac{9-4-16}{16}=-\frac{11}{16},\quad
+u_2\cdot u_3=\frac{4-9-16}{24}=-\frac78 .
+$$
+其中仅第一项为正，故第一对之间为锐角；另两对为钝角。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 在 $L^\perp$ 取正交坐标，把 $(1,1,1),(1,-1,-1),(-1,1,-1),(-1,-1,1)$ 各除以 $\sqrt3$。每个坐标恰有两个正号、两个负号，所以向量和为零，等权时驻定。任两向量有一个同号坐标、两个异号坐标，内积为 $(1-1-1)/3=-1/3$，没有反向对。若单位等权为 $w$，每个球中每页占半个带权球，所以书脊密度是 $2w$；重数为一时是 $2$。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 最大的权重 $5$ 恰等于另外两者之和。若 $2u_1+3u_2=-5u_3$，两边取长度后在三角不等式中必等号，而 $2,3>0$ 意味着 $u_1=u_2$，不允许三方向互异。给前两页取正向边界、第三页取负向边界，即 $2+3-5=0$，可使 $\partial T=0$。例如用 $u_1=(1,0),u_2=(0,1),u_3=(-1,0)$，三者互异，合向量为 $(-3,3)$。取 $X$ 为这个向量乘在书脊上积分为正的非负光滑函数，则（28.1）严格为负；该有向边界为零的例子不驻定。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 对非零长度的一条边 $[a,b]$，令 $u=(b-a)/|b-a|$。切向散度沿弧长恰为 $\frac{d}{dt}(X(a+tu)\cdot u)$。积分后得到 $X(b)\cdot u-X(a)\cdot u$，也就是两个端点各贡献 $-X$ 与该端指向边内方向的点积。乘权并逐边合并，第一变分是
+$$
+-\sum_{v\in U}X(v)\cdot\sum_{e\ni v}w_e u_{v,e}.
+$$
+这里 $u_{v,e}$ 指向边的另一端，$U$ 外的点不贡献，因为测试场紧支撑于 $U$ 并可用零延拓。若每个合向量为零，所有变分都为零。反过来，若某个顶点合向量非零，取小球仅支撑在这个顶点附近，不包含其他顶点，使 $X$ 在该点等于合向量，就得到严格负的变分值。零长度边若作为抽象记号使用，重量为零且不定义单位方向，应在这个检验中删去。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 设圆心为 $o$。取 $f_i=(p_i-o)/R$，三个等距单位向量彼此相隔 $120^\circ$，其和为零，每一个子集和长度至多为一（两项和是剩下一项的负号）。于是引理 29.2 的下界为
+$$
+\sum_i f_i\cdot p_i=\sum_i f_i\cdot(p_i-o)=3R .
+$$
+从 $o$ 到三个顶点各画一条半径便给出长 $3R$ 的网络，达到下界。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** $p_1$ 处两条边长均为一，夹角恰好 $120^\circ$。由定理 29.3，最短网络取 $q_*=p_1$，两条非零边长合计为 $2$。取 $f_2=p_2,\ f_3=p_3,\ f_1=-(p_2+p_3)$。$|p_2+p_3|^2=1+1+2(-1/2)=1$，所以各 $f_i$ 都是单位向量，且和为零；所有切边约束满足。由于 $p_1=0$，端点下界为 $0+|p_2|^2+|p_3|^2=2$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 若公共结点为 $q$，由三角不等式两对反向端点分别给
+$$
+|q-p_1|+|q-p_3|\ge2,\qquad |q-p_2|+|q-p_4|\ge2 .
+$$
+等号各要求 $q$ 落在对应的闭对角线段上。两个线段仅交于中心，所以长度至少 $4$，且仅中心达到。不限定分组的最优用两个不同结点和中间的一条边，超出了这个四边一结点的可行类。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 记 $d=(1,1)/\sqrt2$、$b=(1,-1)/\sqrt2$，则 $q=t_*d$ 且另一结点在 $-t_*d$。向该结点的方向为 $-d$。向 $p_1,p_2$ 的位移分别是 $d/\sqrt6+b/\sqrt2$ 与 $d/\sqrt6-b/\sqrt2$，长度均为 $\sqrt{2/3}$。所以三个单位方向为
+$$
+-d,\quad \tfrac12d+\tfrac{\sqrt3}{2}b,\quad \tfrac12d-\tfrac{\sqrt3}{2}b.
+$$
+$|d|=|b|=1$ 且 $d\cdot b=0$，任两者内积为 $-1/2$，即相夹 $120^\circ$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 任取保持端点集合的正交变换 $Q$，令置换 $\pi$ 由 $Qp_i=p_{\pi(i)}$ 给出。新分配 $g_i=Q f_{\pi^{-1}(i)}$ 仍可行，因为子集和对应旧的某一子集和经 $Q$ 作用；且
+$$
+\sum_i g_i\cdot p_i=\sum_i Qf_{\pi^{-1}(i)}\cdot Qp_{\pi^{-1}(i)}
+=\sum_j f_j\cdot p_j .
+$$
+对八个正方形对称操作平均，借范数的凸性保留各子集约束，并保持下界值。平均后的向量组关于所有对称操作等变。固定 $p_1$ 的轴反射要求首个向量平行于 $p_1$；利用四分之一转动，整组必形如 $g_i=c p_i$，其中 $c\in\mathbb R$。相邻两点的约束给 $\sqrt2|c|\le1$，故下界 $4c\le2\sqrt2$。反过来取 $c=1/\sqrt2$：单点与三点子集的和长度是 $1/\sqrt2$，相反两点和为零，相邻两点和长度为一，空集和全集都是零。故为可行分配且达到 $2\sqrt2$。这个通用下界小于实际最短长度，说明要得到精确值还需要利用树的分组信息，而非只对所有可能切边施加一个共同证书。
+
+</div>
+
+## 第三十章
+
+[返回第三十章](30_wirtinger_calibrations_and_complex_currents.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** $Je_{x_1}=e_{y_1}$，与第二基向量配对为 $\cos t$。故正取等是 $t\equiv0\pmod{2\pi}$，反取等是 $t\equiv\pi\pmod{2\pi}$，为零是 $t\equiv\pi/2\pmod\pi$。后两种情况分别改变了复定向、或完全拿掉了第二方向的 $Je_{x_1}$ 分量。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 两对使用互不相交的复坐标组，故所有交叉的 $\omega$ 配对都为零。每对内部读数分别为 $\cos\alpha,\cos\beta$，楔积平方中两项互换的系数恰抵消除数二，所以读数为 $\cos\alpha\cos\beta$。绝对值取一要求两余弦各为 $\pm1$；正取等时符号相同，反取等时符号相反。这正对应两个复方向都保留后，整体定向是否为复定向。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** 图的面积密度为 $1+|a|^2m^2|z|^{2m-2}$，积分给
+$$
+\operatorname{Area}=\pi R^2+\pi m |a|^2 R^{2m}.
+$$
+图取复定向，$\omega$ 在每个切面读出该面积。若紧支竞争流有相同的有向边界，以 $\omega=d\alpha$ 做 (30.1) 的公共测试，竞争流的质量至少是上述数值，即使竞争流既不光滑也不是一张图。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** 非零点由两坐标相除读回 $z$，所以推前在每个非零点保持单重。参数面积密度为 $m^2|z|^{2m-2}+(m+1)^2|z|^{2m}$，质量为 $\pi m R^{2m}+\pi(m+1)R^{2m+2}$。环境小球边界对应参数半径 $\rho$，满足 $r^2=\rho^{2m}+\rho^{2m+2}$，故
+$$
+\frac{\mathbf M(F_\#[D_R]\llcorner B_r)}{\pi r^2}
+=\frac{m+(m+1)\rho^2}{1+\rho^2}\longrightarrow m .
+$$
+这里 $r$ 足够小，参数圆未碰到 $R$ 的外边界。非零处的复定向又给逐点校准，因此即使原点的密度大于一也不妨碍质量最小。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** 设 $T$ 为整个环面的积分流，$\mathbf M(T)=T(\omega)=1$，且 $\partial T=0=\partial0$。不过 $\omega$ 不是恰当形式，否则它在无边界环面上的积分应为零。等价地，$T$ 与零流不代表同一个同调类：若 $T=\partial R$，则 $T(\omega)=R(d\omega)=0$，矛盾。故缺的是两者求值相等的依据，不能从闭性加同边界直接跳到恰当校准的结论。
+
+</div>
+
+## 第三十一章
+
+[返回第三十一章](31_special_lagrangian_phase_and_gradient_graphs.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解。** 第一个 Hessian 的复行列式为 $(1+\mathrm i)(1-\mathrm i)=2$，所以面积密度二、相位零，校准形式为 $\operatorname{Re}\Omega$。第二个为 $(1+\mathrm i)^2=2\mathrm i$，面积密度还是二，但相位为 $\pi/2$，校准形式是 $\operatorname{Re}(-\mathrm i\Omega)=\operatorname{Im}\Omega$。只量面积无法区分这两种相位。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解。** 计算
+$$
+(1+2\mathrm i)^2(1+4\mathrm i/3)=(-3+4\mathrm i)(1+4\mathrm i/3)=-25/3.
+$$
+虚部确实为零，实部却为负。三项 $\arctan$ 都正且和小于 $3\pi/2$，所以这个实角和为 $\pi$，不是零。按梯度图既定的 $x$ 定向，校准形式是 $\phi_\pi=-\operatorname{Re}\Omega$，它给正读数 $25/3$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解。** 此函数调和，Hessian 的条目为 $(m-1)\operatorname{Re}z^{m-2}$、$-(m-1)\operatorname{Im}z^{m-2}$ 和相反的对角值，故两特征值是 $\pm(m-1)|z|^{m-2}$。由梯度图第一基本形式 $I+(D^2u)^2$ 得面积密度为 $1+(m-1)^2|z|^{2m-4}$，所以总面积
+$$
+\pi R^2+\pi(m-1)R^{2m-2}.
+$$
+调和性使相位为零，通过 $\operatorname{Re}\Omega$ 的校准得到同有向边界最小性。这份积分是通过梯度图度量算出的，并未假定它是复图。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解。** 此时 $(I+A^2)^{-1}=\operatorname{diag}(1/2,1/5)$，故沿给定 $H$ 的变化为 $1/2-2/5=1/10$；非对角项处于一阶迹的非对角位置，虽不改变这一阶结果，却不表示可在整个过程中忽略。对任意半正定 $B$，系数界给
+$$
+\frac15\operatorname{tr}B\le D\Theta(A)[B]\le\frac12\operatorname{tr}B .
+$$
+在此例的两个对角方向取秩一 $B$ 可分别达到两个界。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解。** 两种做法的列都是彼此复正交的单位向量，所以给拉格朗日平面。第一种的复行列式是 $(e^{\mathrm i\theta/n})^n=e^{\mathrm i\theta}$，第二种是 $e^{\mathrm i\theta}\cdot 1^{n-1}$，按自然列定向，两者都被 $\phi_\theta$ 校准。它们若不同，也只说明取等的平面通常不唯一；要证明同边界填充不唯一，还需要两份不同的紧支积分流具有完全相同的有向边界，两个不同平面本身并没有提供这一点。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1** 取两条带的单位法向量 $n,n'$，以 $n\cdot x$、$n'\cdot x$ 作线性坐标。夹角的正弦绝对值是 $1/2$，而像中的两个区间各长 $\delta$，所以交面积为
+$$
+ \frac{\delta^2}{1/2}=2\delta^2.
+$$
+移动两条带只改变两个区间的起点，不改变其乘积矩形的面积，线性坐标的行列式也保持。截成有限管则又加了沿管长的限制，交的平行四边形可能被切掉一部分，甚至两有限管相距很远而没有交，所以 $2\delta^2$ 只是上界。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2** 对每条固定方向，第 $k$ 个最近的其他方向至少相距 $kK\delta/2$。由 (32.1)，该管与其他管的交面积和不超过 $C(\delta/K)\sum_{k=1}^{N-1}1/k$。加上单管面积 $\delta$，再对 $N$ 条求和，可得
+$$
+ \int m^2\le C N\delta\left(1+\frac{1+\log N}{K}\right),
+ \qquad m=\sum_i\boldsymbol 1_{T_i}.
+$$
+$\int m=N\delta$ 不变，因此 $(\int m)^2\le|\bigcup T_i|\int m^2$ 给所求。增大方向间距只降低非对角的交叠项，不能去掉对角的单管面积项。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3** 对所有保留部分 $S_i$ 求和，至少有 $N/2$ 项不小于 $\delta/4$，故 $\sum_i|S_i|\ge N\delta/8$。直接在 (32.3) 取 $a=1/8$，得到
+$$
+ \left|\bigcup_i S_i\right|
+ \ge \frac{c\,N\delta}{64(1+\log N)} .
+$$
+没有使用哪一条管保留了多少，只使用总一次积分；原来整管的平方积分仍可同时作为所有这些部分的上界。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4** 从 $D$ 逐次选出一组极大的 $\delta$ 分离方向，数目为 $N$。极大性给用 $N$ 个角半径 $\delta$ 的弧盖住 $D$，故由外测度定义 $m\le 2N\delta$。同时整个圆周长 $\pi$，分离性给 $N\le C/\delta$。对所选各方向做整管并集估计，
+$$
+ |E_\delta|\ge \frac{c m}{1+\log(1/\delta)} .
+$$
+将半径 $\delta$ 的覆盖球放大一倍后盖住 $E_\delta$，于是仍有 $N_\delta(E)\ge c' m/[\delta^2(1+\log(1/\delta))]$。结合平面格网给的上界，盒维数的上下极限皆为 $2$；整个过程只用了 $m$ 作为外测度，没有要求可测性。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5** 有理点集在单位方形稠密，故其任意正半径邻域都包含单位方形。把它的一组半径 $\delta$ 覆盖球加倍即盖住该邻域，所以至少需要 $1/(4\pi\delta^2)$ 个球；常规格网又给 $C\delta^{-2}$ 个球的上界，盒维数为 $2$。但它可数，枚举成 $p_1,p_2,\ldots$。任给 $s>0$、$\rho,\epsilon>0$，用以 $p_j$ 为心、半径至多 $\min\{\rho,(\epsilon 2^{-j})^{1/s}\}$ 的球盖住它，便有 $\sum_j r_j^s\le\epsilon$，故 $s$-Hausdorff 测度为零。单尺度覆盖成本会把稠密点与其闭包近似看成同一物；允许半径按点缩小后就看见它们不同。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1** 用引理 33.1，$m\le C a^{-2}n_\delta\delta^2\log(2/\delta)$，移项得
+$$
+ n_\delta\ge c\,\frac{m a^2}{\delta^2\log(2/\delta)} .
+$$
+若整条单位线段被覆盖，交的长度为一，可直接取 $a=1$；反之若只知道一小段被覆盖，不能把 $a$ 取成一。有限方向族的外测度为零时，这一项不产生正下界。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2** 由于 $p>1$，可令 $c_p$ 使 $\sum_{k\ge1}a_k<1$，于是每条单位线段仍在某一层超过该层阈值。引理 33.1 的 $a_k^{-2}$ 现在给 $(k+1)^{2p}$，角分离的对数再给 $k+1$；(33.2) 的多项式指数于是由 $5$ 改为 $2p+1$。对任一 $s<2$，$(k+1)^{2p+1}2^{-k(2-s)}$ 仍趋于零，对应尾部上确界也趋于零，故 $s$-代价仍必发散，结论不变。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3** 令 $b_k=(k+1)^5 2^{-k(2-s)}$，则
+$$
+ \frac{b_{k+1}}{b_k}
+   =\left(1+\frac1{k+1}\right)^5 2^{-(2-s)}
+   \le \exp\left(\frac5{k+1}-(2-s)\log 2\right).
+$$
+因此只要 $k_0+1\ge 5/[(2-s)\log 2]$，从 $k_0$ 起 $b_k$ 不增，上确界就是 $b_{k_0}$。由 (33.3) 并对覆盖求下确界，得到最大半径 $2^{-k_0}$ 的 $s$-代价至少
+$$
+ c_s\,m\,\frac{2^{k_0(2-s)}}{(k_0+1)^5}.
+$$
+指数项压过分母的幂，因此该定量界同样证明代价趋于无穷。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4** 在每个方向的原线段中截取长度恰为 $\ell_0$ 的一段。整个平面按 $1/\ell_0$ 缩放后，方向不变，各段长度成为 $1$，而方向外测度也没变，故缩放像由定理 33.2 具有 Hausdorff 维数 $2$。球半径在这一相似变换下只乘同一常数，每个 $s$-代价亦只乘常数 $\ell_0^{-s}$，因此原集有相同维数。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5** 将有限方向表中的每个单位线段都从原点出发，取有限条的并 $E$（方向表假设非空）。对每个 $s>1$，一条长为一的线段可由 $O(\delta^{-1})$ 个半径 $\delta$ 的球盖住，有限并的 $s$-代价至多 $C\delta^{s-1}\to0$，故维数不超过一。反过来任选其中一条线段，把任意球覆盖投影到它的直线上：投影区间总长度至少为 $1$，所以 $\sum_j r_j\ge1/2$。当 $s<1$ 且 $r_j\le\rho$ 时，$\sum_j r_j^s\ge\rho^{s-1}/2\to\infty$，故维数至少一。有限方向表的圆弧外测度为零，缺少定理 33.2 的方向量假设。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+配对量为 $z\in[0,2]$，总代价 $5+(\lambda-2)z$。当 $\lambda<2$，唯一最优配对量为 $2$，范数是 $1+2\lambda$；当 $\lambda>2$，唯一最优是 $z=0$，范数为 $5$。当 $\lambda=2$，整个区间 $[0,2]$ 内的配对量都同价，范数为 $5$。阈值以下仍有一个未配的正质量，解释了第一段的常数项 $1$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+四对距离依次为 $1,10,3,6$，只有 $0$ 和 $1$ 的距离严格小于二，所以最优方案在这一对用满一单位，其余不搬。得到代价 $1+2=3$。可令 $\varphi(0)=1,\ \varphi(1)=0,\ \varphi(4)=1,\ \varphi(10)=-1$，在四点间线性插值，两端常值延拓。各段斜率绝对值都不超过一，范围在 $[-1,1]$，且 $T(\varphi)=1+1-0-(-1)=3$。配对的上界与这个测试下界一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+最近的一对是 $3/5$ 至 $2/5$，距离 $1/5$；选掉它就只剩 $0$ 至 $9/10$，总代价 $1/5+9/10=11/10$。另一配对是 $0$ 至 $2/5$、$3/5$ 至 $9/10$，总代价为 $2/5+3/10=7/10$。给四个依次排列的点 $0,2/5,3/5,9/10$ 指定 $\varphi$ 值 $1,3/5,3/5,3/10$，线性插值并作常值延拓。斜率依次为 $-1,0,-1$，且值域合格，于是 $T(\varphi)=1+3/5-3/5-3/10=7/10$。故第二个配对最优，贪心配对非最优。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+对 $2/5$ 和 $3/5$ 的配对量记为 $z_1,z_2$，约束是非负且 $z_1+z_2\le1$。单位节省依次为 $2-2/5=8/5$ 和 $2-3/5=7/5$，都正，但前者严格较大。因此节省的最大值为 $8/5$，且只能在 $z_1=1,z_2=0$ 达到。总成本为 $3-8/5=7/5$；第二对虽有潜在节省，仍输给竞争同一份正质量的另一对。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+每个固定配对的代价关于 $\lambda$ 为仿射，斜率 $\sum |x_i-y_j|z_{ij}\ge0$。故所有这些函数的下确界仍非减且凹。又对每个 $\lambda$ 都在同一紧的多面体上取线性目标最优，可选在它的一个极点上达到；多面体极点有限，因而这个下确界是有限个仿射函数的最小值，分段仿射。$x\mapsto tx$ 保留质量与行列容量，只把每个距离乘 $t$，所以所有配对成本刚好把 $\lambda$ 换成 $\lambda t$。由最小值公式得 $\mathcal F_\lambda((D_t)_\#T)=\mathcal F_{\lambda t}(T)$。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+总质量为零，支集在长度一的区间内，符合累计公式条件。对 $0<t<1$，$F(t)=t-1$，因此 $\mathcal F_1(T)=\int_0^1(1-t)\,dt=1/2$。对每个 $x\in[0,1]$，取从 $0$ 指向 $x$ 的有向线段流，用 $dx$ 平均。所得 $S$ 的边界为 $\int_0^1([x]-[0])\,dx=T$，质量至多 $\int_0^1x\,dx=1/2$。取 $R=0$ 即达到下界，故质量恰为这个值；方向反过来会给 $-T$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+任一源点和目标点的距离都至少为 $a-1>2/\lambda$。若部分耦合质量为 $z$，成本至少
+$$
+3-2z+\lambda(a-1)z=3+(\lambda(a-1)-2)z .
+$$
+括号严格正，故任何 $z>0$ 都比零计划成本 $3$ 大。只有质量零的正测度是零测度，所以最优部分耦合唯一，且平坦范数是 $3$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+$F$ 在 $(0,9),(9,19/2),(19/2,20)$ 上依次为 $1,2,1$，在区间外为零，故 $\int |F|=9+2(1/2)+(20-19/2)=41/2$。然而唯一距离小于二的正负对是 $9$ 与 $19/2$，距离 $1/2$；把两点用满一单位，剩 $0$ 与 $20$ 各一单位不搬，所以真实值为 $1/2+2=5/2$。按位置排序的配对距离是 $19/2$ 和 $11$，即使分别截断为二，也只给成本 $4$。真正的最优方案优先利用另一对短距离，故在长区间内不能把未截断的排序公式直接截断使用。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+假定某个子列的平坦范数始终大于等于 $\eta>0$，由 (35.2) 选各自满足 $|\varphi_j|\le1,\operatorname{Lip}(\varphi_j)\le\lambda$ 的最优函数。限制到紧集 $K$ 后，这些函数一致有界且等度连续；由 Arzelà–Ascoli 再取子列，使 $\varphi_j\to\varphi$ 一致。极限保持原有的两个约束，可延拓到整个空间作为连续测试函数，必要时乘一个在 $K$ 上恒一的紧支截断。于是
+$$
+|(T_j-T)(\varphi_j)|
+\le |(T_j-T)(\varphi)|+
+(\mathbf M(T_j)+\mathbf M(T))\|\varphi_j-\varphi\|_{\infty,K}\longrightarrow0.
+$$
+第一项由弱收敛，第二项由质量界及一致收敛，这与其始终大于等于 $\eta$ 矛盾。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+令 $T=T^+-T^-$ 为 Jordan 分解，总质量分别为 $A,B$，共同支集直径至多 $D$。每个部分耦合至多搬 $m=\min(A,B)$，故其剩余费用至少 $|A-B|$；若两份质量都非零，用缩放的乘积测度 $(m/(AB))T^+\otimes T^-$ 作计划，便运满 $m$，运输费至多 $\lambda Dm$。若某一边质量为零，本来就只能不搬。所以 $\lambda\downarrow0$ 时范数夹在 $|A-B|$ 与 $|A-B|+\lambda Dm$ 之间，得到首个极限。
+
+另一端总有 $\mathcal F_\lambda(T)\le\mathbf M(T)$。对任意 $\eta>0$，在正负测度互不相交的承载集中用内正则性各取紧子集 $K_+,K_-$，正负未取质量各少于 $\eta$。两集合若非空，距离 $\delta>0$，可取
+$$
+\varphi(x)=\max\bigl(-1,\ 1-2\,\operatorname{dist}(x,K_+)/\delta\bigr).
+$$
+它在 $K_+$ 上为一、在 $K_-$ 上为负一，且当 $\lambda\ge2/\delta$ 时合法，因此给下界 $A+B-4\eta$，其中每份遗漏质量导致的最坏损失是其两倍。若某集合为空，用另一方的常符号函数即可得到同样的下界。让 $\eta\downarrow0$ 得第二个极限。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 平面曲线的伸缩率为 $1+t\kappa$，故双侧积分保留常数项，两侧面积为 $2\varepsilon L$。正侧面积为 $\varepsilon L+(\varepsilon^2/2)\int_M\kappa\,ds$，负侧为 $\varepsilon L-(\varepsilon^2/2)\int_M\kappa\,ds$。两者之差就是 $\varepsilon^2\int_M\kappa\,ds$，交换法向时差取反。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 对 $\varepsilon<R$，体积差为
+$$
+\frac{4\pi}{3}\big((R+\varepsilon)^3-(R-\varepsilon)^3\big)
+=8\pi R^2\varepsilon+\frac{8\pi}{3}\varepsilon^3.
+$$
+另一方面球面积为 $4\pi R^2$，两个主曲率各为 $1/R$，故 $\int_M\kappa_1\kappa_2\,dA=4\pi$。代入 (36.1) 对称积分得到完全相同的一次与三次系数。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 写 $H=\kappa_1+\kappa_2$、$K=\kappa_1\kappa_2$，则
+$$
+V_+=A\varepsilon+\frac{\varepsilon^2}{2}\int_M H\,dA+\frac{\varepsilon^3}{3}\int_M K\,dA,\qquad
+V_-=A\varepsilon-\frac{\varepsilon^2}{2}\int_M H\,dA+\frac{\varepsilon^3}{3}\int_M K\,dA.
+$$
+换法向使两主曲率同时变号，$H$ 变号但 $K$ 不变；所以二次系数换号，一次和三次保持。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 以 $\Phi_t$ 表示映射 $x\mapsto x+t\nu(x)$。按 (36.2)，$K_t\circ\Phi_t=K/((1+t\kappa_1)(1+t\kappa_2))$。与此同时，法向映射的切向 Jacobian 给 $\Phi_t^*(dA_t)=(1+t\kappa_1)(1+t\kappa_2)\,dA$，短管范围内每个因子均为正。乘积严格抵消，故 $\Phi_t^*(K_t\,dA_t)=K\,dA$。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 面积元乘以 $s^m$，各主曲率除以 $s$，故 $j$ 次基本对称曲率积分乘以 $s^{m-j}$。同一项在 $s^{m+1}|U_{\varepsilon/s}(M)|$ 中则乘以 $s^{m+1}(\varepsilon/s)^{j+1}/\varepsilon^{j+1}=s^{m-j}$，恰与直接计算一致。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 面积总和为 $4\pi(R_1^2+R_2^2)$，两个球面各有 Euler 示性数二，总和为四。由 (37.1) 得
+$$
+8\pi(R_1^2+R_2^2)\varepsilon+\frac{16\pi}{3}\varepsilon^3.
+$$
+短管互不相交时，也可将两个球面的外球减内球所得体积再相加，三次系数恰为每个分支的 $8\pi/3$ 相加。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 亏格二有 $\chi=2-4=-2$，差为 $-(8\pi/3)\varepsilon^3$。这是相对于 $2A\varepsilon$ 的三次亏量，不是整个体积；足够小的 $\varepsilon$ 下正一次项占主导。另一方面距离条件给 $U_{\varepsilon_1}\subseteq U_{\varepsilon_2}$（$\varepsilon_1\le\varepsilon_2$），体积必不减；在法坐标有效时还可从积分的正 Jacobian 直接读出这一点，不能把多项式随意延到很大厚度。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 在柱坐标的一个半平面截面，曲面由中心 $(R,0)$、半径 $r$ 的圆给出。因 $r+\varepsilon<R$，取到最近曲面点时可选相同方位角，距离变成截面内到该圆的平面距离。于是薄管截面为内外半径 $r-\varepsilon,r+\varepsilon$ 的环带。面积是 $4\pi r\varepsilon$，其相对 $\rho=R$ 的一阶矩由中心对称为零。积分 $2\pi\rho$ 即体积 $2\pi R\cdot4\pi r\varepsilon=8\pi^2Rr\varepsilon$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 写 $V(\varepsilon)=2A\varepsilon+B\varepsilon^3$、$B=(4\pi/3)\chi(M)$。则 $V(2\varepsilon)-2V(\varepsilon)=6B\varepsilon^3$，而 $8V(\varepsilon)-V(2\varepsilon)=12A\varepsilon$。因此
+$$
+\chi(M)=\frac{V(2\varepsilon)-2V(\varepsilon)}{8\pi\varepsilon^3},
+\qquad A=\frac{8V(\varepsilon)-V(2\varepsilon)}{12\varepsilon}.
+$$
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 取 $\varepsilon=3R/4$。对每个单球面，$\varepsilon<R$，其短管是半径 $R\pm\varepsilon$ 两球之间的壳，公式仍适用。两个中心的中点距每个中心都是 $3R/2$，因而距两个球面均为 $R/2<\varepsilon$，以它为中心的足够小开球也在两管交内。交集有正体积，故把单管体积相加会重复计算它，不能得到并集体积。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 上界来自每层 $4^n$ 个直径 $\sqrt2\,4^{-n}$ 的方格，代价恰为 $\sqrt2$。对任意直径 $d<1$ 的覆叠集，取其中一点为心，放进半径任意略大于 $d$ 的球，由球增长上界得它的 $\mu$ 外测度至多 $100d$。单点的质量由令球半径趋零得零，故 $d=0$ 也成立。将任意覆盖的各项相加，$1=\mu(K)\le100\sum d$，取下确界和极限即可。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 第 $n$ 层区间覆盖的 $s$ 次方代价为 $2^n4^{-ns}$，当 $s>1/2$ 趋零。反向取每个第 $n$ 层区间质量 $2^{-n}$ 的等权概率。给定长 $r$ 区间，选 $4^{-n}\le r<4^{1-n}$，它只碰到至多六个长 $4^{-n}$ 的同层网格区间，质量至多 $6\cdot2^{-n}\le6 r^{1/2}$。任何小直径覆盖的 $1/2$ 次方代价故至少 $1/6$，维数等于 $1/2$ 且相应测度为正。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 对 Lipschitz 曲线 $\gamma$，令 $E=\gamma^{-1}(A\times B)$，逐坐标在 $E$ 上用面积公式，两个积分都为零。若 $A,B$ 未指定 Borel 性，可先用包含它们的 Borel 零测集代替，让参数原像可测。于是可测原像上的两个坐标导数都几乎处处为零，再用向量值面积公式得到交集的长度为零。用到的只是两个投影长度都为零，并没有使用自相似。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 单位法向 $n=(n_1,n_2)$ 下的正方形宽度为 $\ell(|n_1|+|n_2|)\ge\ell$，故某角离过 $z$ 的直线至少 $\ell/2$。角上的两层后代边长为 $\ell/16$，每点离该角至多 $\sqrt2\ell/16<\ell/4$，故都离 $L$ 大于 $\ell/4$，且均在以 $z$ 为心、半径 $2\ell$ 的球内。双锥里允许的线距最多为 $2\ell/8=\ell/4$，所以后代全部在锥外。其长度至少为 $(\ell/16)/100$；除半径 $2\ell$ 即得常数 $1/3200$。两层足够，因为所需直径小于 $\ell/4$，而 $\sqrt2/16<1/4$。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** $C$ 是实线零测集，任何连通子集若含不同两点，就必须包含两点之间的正长度区间，矛盾。因此到 $K$ 的连续路径，其两个坐标各给 $C$ 的连通子集，只能恒定。反过来，在实线上删去一个总长度小于一的稠密开集，剩下的闭集可无非恒定路径，却仍有正长度并包含在一条直线中；作为平面子集，它并非纯不可整流。路径的存在和与曲线交集的测度是不同条件。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 因为 $C+2C=[0,3]$，交换两项再除二得 $C+C/2=[0,3/2]$。投影方向的单位向量为 $(1,1/2)/\sqrt{1+1/4}$，所以实际长度为 $(3/2)/(\sqrt5/2)=3/\sqrt5$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 按第一位分组，段值分别为 $\{0,1,5,6\}$、$\{4,5,9,10\}$、$\{20,21,25,26\}$、$\{24,25,29,30\}$。只有 $5$ 与 $25$ 各重复一次，所以不同值只有十四个。以两位为一块，得到维数上界 $\log14/\log16<1$；这只是上界，不需假设更深层没有碰撞。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 将 $C$ 的前 $k$ 个数字拆出，
+$$
+4^kC=P_k+C,\qquad
+P_k=\left\{3\sum_{j=1}^k \varepsilon_j4^{k-j}:\varepsilon_j\in\{0,1\}\right\}.
+$$
+所以 $C+4^kC$ 是 $C+C$ 的有限个平移的并。后者的数字只为 $0,3,6$，归一后每位只有三种选择，故长度为零。有限并不改变零测性，单位向量归一也不改变这个结论。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 取 $p=5,q=6$，数字集是 $\{0,5,6,11\}$，模四分别为 $0,1,2,3$。命题 39.1 给 $T_D$ 的长度至少一，而 (39.1) 加上单位方向的归一化，给投影长度至少 $3/\sqrt{61}$。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 可取 $q_m=2\cdot3^m$，并在 $\lambda q_m$ 附近选 $p_m\equiv1$ 或 $5\pmod6$ 的正整数。相邻允许整数的差至多四，所以在 $m$ 足够大时可选 $|p_m-\lambda q_m|\le3$。于是 $p_m/q_m\to\lambda$，且 $q_m\equiv2\pmod4$、$p_m$ 奇、二者互素。每个这样的斜率给正长度投影，但这一构造只产生可数个有理方向。可数集的角度测度为零，密度说明每个区间有点，并不估计这个区间里点集占的测度。
+
+</div>
+
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 对 $h>0$，两个长度 $L$ 的区间之差的总长度为 $2\min(h,L)$。正负 $h$ 的积分一样，故
+$$
+[\mathbf1_E]_{s,1}=4\left(\int_0^L h^{-s}\,dh+L\int_L^\infty h^{-1-s}\,dh\right)
+=\frac{4L^{1-s}}{s(1-s)}.
+$$
+分数周长为一半。于是 $(1-s)P_s(E)\to2$，而一维的 $\omega_0=1$、区间 $P(E)=2$，恰与 (40.4) 一致。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 两条竖边的法向为 $\pm e_1$、各长 $b$，两条横边的法向为 $\pm e_2$、各长 $a$。所以方向变差是 $2b|\theta_1|+2a|\theta_2|$。两坐标绝对值各在整圆上的积分为四，故方向积分为 $8(a+b)=4P(E)=\kappa_2 P(E)$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 使用 $2\|u\|_1$ 的平移差上界，得到尾项至多
+$$
+2|S^{d-1}|\|u\|_1(1-s)\int_R^\infty r^{-1-s}\,dr
+=2|S^{d-1}|\|u\|_1(1-s)R^{-s}/s.
+$$
+固定 $R>0$ 时它趋零；小尺度测度的总质量 $(1-s)\int_0^R r^{-s}dr=R^{1-s}$ 趋于一，并依然集中到零，因此不改变极限。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 尾项把 $|S^{d-1}|$ 换为 $\|w\|_1$ 仍趋于零，短尺度差商由 $|Du|(\mathbb R^d)$ 控制，故可用 $w\,d\theta$ 作支配积分。极限为
+$$
+\int_{\mathbb R^d}\left(\int_{S^{d-1}}w(\theta)|\theta\cdot\nu(x)|\,d\theta\right)d|Du|(x).
+$$
+内层一般依赖方向 $\nu(x)$，不再是对所有法向相同的常数。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 对 $W^{1,1}$，沿线的微积分公式在 $L^1$ 中给出 $\Delta_{r\theta}u/r=\int_0^1\partial_\theta u(\cdot+tr\theta)\,dt$（也可先对平滑近似用公式再取 $W^{1,1}$ 极限）。$L^1$ 平移连续性使右侧趋于 $\partial_\theta u$。对 $\mathbf1_{(0,1)}$，差商两段集中在端点附近，几乎处处趋于零，但 $L^1$ 范数恒为二（当 $r<1$）；所以不可能强收敛到任何 $L^1$ 函数。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 在 $r<1$，用 $\|\Delta_{r\theta}w\|_1\le r|D_\theta w|$，径向归一化积分等于一。再对 $\theta$ 积分给 $\kappa_d|Dw|$。在 $r\ge1$ 用差范数不超过 $2\|w\|_1$，径向归一化积分给 $(1-s)/s$，故产生 (41.3) 的次项。$s\ge1/2$ 时 $(1-s)/s\le1$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** 卷积后的差记为 $z_j$。由 (41.2)，$\|z_j\|_1\to0$ 且 $\|\nabla z_j\|_1\to0$，因为固定 $\rho_\delta$ 的导数有有限 $L^1$ 范数。此时 $z_j$ 已在 $W^{1,1}$，可应用 (41.3)，两个上界都趋零。因此无须假设 $u_j$ 或 $u$ 本来就在 $BV$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 由 (41.4) 对指示函数的应用，
+$$
+\liminf_j (1-s_j)P_{s_j}(E_j)\ge\omega_{d-1}P(E).
+$$
+因为 $G_s(\mathbf1_E)=2(1-s)P_s(E)$，从函数下界换到集合下界时两侧都要除以二，故 $\kappa_d$ 变为 $\omega_{d-1}$。若 $E$ 有限周长，取 $E_j=E$，由 (40.4) 正好恢复这一值。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 平移不改变核中的点差或体积。按练习 40.1，长度一的区间有 $(1-s_j)P_{s_j}(E_j)=2/s_j\to2$。不同 $j$ 的区间互不相交（端点可忽略），故两个指示函数的 $L^1$ 距离恒为二，任何子列都不是 Cauchy 列。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 各区间长度为 $2^{-k}/4$ 且彼此分开，总测度有限。对前 $N$ 个区间的两端，可在互不相交的小邻域选总幅度不超过一的光滑测试函数，分别取分布导数符号，其他端点均不在支撑内。每个端点贡献一，故周长至少 $2N$，随 $N$ 任意增大而无穷。若归一化能量存在有限下极限，§41.1 会推出该指示函数属于 $BV$，矛盾。所以极限为 $+\infty$。
+
+</div>

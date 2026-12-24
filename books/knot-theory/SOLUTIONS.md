@@ -974,3 +974,823 @@ $$
 **解。** $\sin((n+1)\pi/5)$ 在 $n=0,1,2,3$ 均非零，在 $n=4$ 首次为零，所以 $\Delta_4=0$，此前无零迹。求 $P_4$ 时需要的分母是 $\Delta_3$，不为零；下一步求 $P_5$ 时要除以 $\Delta_4$，不能直接照做。$P_4$ 的闭迹确是零，但单位图的系数仍是 $1$，而专门化后的图基仍线性独立，所以 $P_4$ 不等于零。这不声称只由分母零便排除了另行构造 $P_5$ 的所有可能。
 
 </div>
+
+
+## 第二十一章
+
+<div data-mb-solution="ch21-sol01" data-mb-for="ch21-ex01">
+
+**解。** 从 $1$ 出发，$\Delta(1)=1\otimes X+X\otimes1$，接 $m$ 后两个项都变成 $X$，所以 $m\Delta(1)=2X$，再接 $\Delta$ 得 $2X\otimes X$。从 $X$ 出发，第一次分成 $X\otimes X$，乘积为零，最终也为零。另一条式子对 $\Delta(1)$ 先作 $1_V\otimes\Delta$，得到
+$$
+1\otimes X\otimes X+X\otimes1\otimes X+X\otimes X\otimes1 .
+$$
+前两项经 $m\otimes1_V$ 都变成 $X\otimes X$，第三项为零；对 $\Delta(X)$ 则得到三个 $X$ 的张量再相乘为零。这与（21.1）一致。系数二出现于两个不同的基张量经合并落到同一基向量时。
+
+</div>
+
+<div data-mb-solution="ch21-sol02" data-mb-for="ch21-ex02">
+
+**解。** 在原状态令 $a=\sum_{\ell<i}s_\ell,\ b=\sum_{\ell<j}s_\ell$。先改 $i$ 再改 $j$ 的指数和是 $a+(b+1)$，因为改 $i$ 后刚新增的一计入第 $j$ 位前缀。先改 $j$ 再改 $i$ 的指数和是 $b+a$，因为第 $j$ 位不会进入 $i$ 的前缀。这两个和差一；原状态其他位的任何改变都只同时改变 $a,b$ 在两条路径各出现一次的共同部分，所以相对符号不依赖它们。
+
+</div>
+
+<div data-mb-solution="ch21-sol03" data-mb-for="ch21-ex03">
+
+**解。** 两条未加符号的路径均是 $m\Delta$，在 $1$ 上给 $2X$，在 $X$ 上给零。用（21.2）时两条路径的符号相反，故贡献在两个基上都为零，整个方块对 $d^2$ 无贡献。若 4 条边全取正，在 $1$ 上会得到 $2X+2X=4X$，在 $X$ 上仍为零；整数系数下 $4X\ne0$，因此这个错误定义一般不能给复形。
+
+</div>
+
+<div data-mb-solution="ch21-sol04" data-mb-for="ch21-ex04">
+
+**解。** 没有交叉就只有唯一状态，群 $V^{\otimes k}$ 位于共链次数零，没有微分也没有扭数移位。选恰有 $r$ 个 $X$，其余为 $1$ 的基，量子次数为 $(k-r)-r=k-2r$，共有 $\binom{k}{r}$ 个。因此欧拉多项式为 $(q+q^{-1})^k$。代换 $q=-A^{-2}$ 得 $\delta^k$，而无交叉 $k$ 圆的 $\mathcal J(A)=\langle D\rangle=\delta^{k-1}$，多乘的恰是未约化的单圆因子 $\delta$。
+
+</div>
+
+<div data-mb-solution="ch21-sol05" data-mb-for="ch21-ex05">
+
+**解。** 因为 $q=-A^{-2}$，原式三个偶次幂改写为 $q^2+q^6-q^8$。再乘 $\delta=q+q^{-1}$，得到
+$$
+\chi_q(D)=(q+q^{-1})(q^2+q^6-q^8)=q+q^3+q^5-q^9 .
+$$
+欧拉多项式只对每一量子次数的整数秩交错求和，非零的挠群秩为零。即使没有挠元，同一个量子次数中不同奇偶共链层的同调也可在这份交错和中抵消。因此这个多项式本身不能解出同调群。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-sol01" data-mb-for="ch22-ex01">
+
+**解。** 无交叉原圆为次数 $i=0$ 的 $V$，量子次数为 $1,-1$。正卷的原始复形为 $(V\otimes V)\to V\{1\}$，$m$ 满射，故只有高度零的核，两个基是 $1\otimes X-X\otimes1,\ X\otimes X$，次数是 $0,-2$。扭数归一添加 $n_+=1$，得量子次数 $1,-1$ 与共链次数零。负卷的原始复形为 $V\to(V\otimes V)\{1\}$，$\Delta$ 单射，故只有高度一的商，代表 $1\otimes1,X\otimes1$ 在加上状态移位后次数为 $3,1$。令 $n_-=1$ 后共链减一、量子减二，也回到 $i=0,j=1,-1$。
+
+</div>
+
+<div data-mb-solution="ch22-sol02" data-mb-for="ch22-ex02">
+
+**解。** 从 $v=1$ 出发，先乘 $X$ 再分开得 $\Delta(X)=X\otimes X$。先分开得到 $1\otimes X+X\otimes1$，在左边因子乘 $X$，第一项成为 $X\otimes X$、第二项为零；在右边乘 $X$ 时作用刚好交换，结果相同。从 $v=X$ 出发，先乘 $X$ 得零；先分开得到 $X\otimes X$，任一因子乘 $X$ 也为零。因此旧边保留标记乘法，核参数 $b\mapsto b\otimes X-Xb\otimes1$ 与旧边交换。否则只在某个状态下看见核，不能保证沿旧边从这个核送到下一个状态的同一分解里。
+
+</div>
+
+<div data-mb-solution="ch22-sol03" data-mb-for="ch22-ex03">
+
+**解。** 第零层有两圆，移位二，分次秩为 $q^4+2q^2+1$。第一层两个单圆状态，每个移位三，总秩多项式为 $2q^4+2q^2$。第二层两圆，移位四，给 $q^6+2q^4+q^2$。交错相加为
+$$
+(q^4+2q^2+1)-(2q^4+2q^2)+(q^6+2q^4+q^2)
+=1+q^2+q^4+q^6 .
+$$
+这恰是（22.2）同调的分次秩，因为剩下的同调全在偶层。链层的消去可发生在 $j=2$ 或 $j=4$：这两个次数里中间层都有向量，可以与零层或二层的相应向量相消；$j=0$ 与 $j=6$ 则各只在一层出现。
+
+</div>
+
+<div data-mb-solution="ch22-sol04" data-mb-for="ch22-ex04">
+
+**解。** 每个状态增加同一个独立圆，且每条边沿该圆的因子恒等，交叉数与所有符号均不变。新复形就是旧复形张量 $V$（新因子共链次数零）。以 $1,X$ 为自由基后，这是旧复形在量子次数分别移 $+1,-1$ 的直和，所以双次数同调也作同样的两份直和，不出现额外的 Tor 项。原正 Hopf 图只有共链层零与二，每层秩二；加圆后仍只有这两层，但各秩四，总秩八。欧拉多项式乘 $q+q^{-1}$，得到 $q^{-1}+2q+2q^3+2q^5+q^7$。
+
+</div>
+
+<div data-mb-solution="ch22-sol05" data-mb-for="ch22-ex05">
+
+**解。** $\Delta V$ 由 $1\otimes X+X\otimes1$、$X\otimes X$ 生成，和由 $1\otimes1,X\otimes1$ 生成的子群直和构成 $V\otimes V$，故 $\operatorname{coker}\Delta\cong\mathbb Z^2$。而 $m\Delta$ 的像是 $2\mathbb Z X$，所以 $V/\operatorname{im}(m\Delta)\cong\mathbb Z\oplus\mathbb Z/2$。在（22.2）末层，微分的像是 $\operatorname{im}\Delta$，并不是 $m\Delta$ 的像；整个二步复合为零，是两条路径带相反的符号相消。只盯着某一种局部复合中的系数二，会用错要求商的子群。
+
+</div>
+
+
+## 第二十三章
+
+[返回章末习题](23_lee_deformation_and_orientation_survivors.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解 23.1。** 对 $e_\sigma$，先分开得 $2\sigma e_\sigma\otimes e_\sigma$，再合并得 $2\sigma e_\sigma$。用 $1=e_++e_-$ 与 $X=e_+-e_-$，可得复合在 $1$ 上给 $2X$，在 $X$ 上给 $2\cdot 1$。在原基直接算也是这样：$\Delta_{\mathrm L}(X)=X\otimes X+1\otimes1$，两项分别乘出一。原复形没有第二项，且原来的 $X^2=0$，所以原复合在 $X$ 上为零。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解 23.2。** 四端全同色有两份，两种平滑皆可。两色各占两端时，有六份；若一种颜色的两端相邻，这两端的选法有四种，另一色也相邻，每份只有一种平滑能同色连接。余下两份是颜色交替、同色端对顶，若连同色就要穿过盘内另一条弧，故没有一种平滑可用。三端对一端有 $2\cdot4=8$ 份，独色端无合适对象，也全部不可用。故三类计数分别是 $2,4,10$，总和十六。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解 23.3。** 由前缀符号，$00$ 到两中间状态都取正号，$10$ 到 $11$ 取负号，$01$ 到 $11$ 取正号。故链为
+$$
+\mathbb Q\xrightarrow{\ t\mapsto(t,t)\ }\mathbb Q^2
+\xrightarrow{\ (a,b)\mapsto -a+b\ }\mathbb Q.
+$$
+第一箭头单射，第二箭头满射，其核正是对角直线、恰为第一箭头的像，因此三个次数同调都为零。若某些固定的前缀比特先另带常符号，也能把它吸收到各状态的基，或者直接使用命题 23.1 的带符号逆，不影响结论。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解 23.4。** 保持原来的状态顺序，微分变成 $(m_{\mathrm L},m_{\mathrm L})$ 与 $(a,b)\mapsto\Delta_{\mathrm L}(-a+b)$。乘法满射（例如 $1\cdot a=a$），而 $\Delta_{\mathrm L}$ 将两个幂等元分别乘非零系数送到两个不同张量基，故单射。左端核维数 $4-2=2$，中间核恰是对角，是第一箭头的像；右端商维数 $4-2=2$。所以 $H^0,H^2$ 各为二维，$H^1=0$。按着色定理，对照原图，两种分支方向同时维持或同时反向给 $00$；只反转一支则给 $11$，两处各有两个方向选择，吻合代数。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解 23.5。** 每个状态多一个未参与任何鞍点的圆，对应一个 $A$ 因子；每条边在新因子上都为恒等，故新复形是旧复形与集中在共链次数零的 $A$ 的张量。取 $A$ 的两只基，看成旧复形的两份直和，即知共链次数不变、每处同调维数加倍。原图为正 Hopf 时，仍只在 $0,2$ 两层非零，但各为四维，总维数八。新圆还可独立翻转方向，这与新图有三个分支、着色总数 $2^3$ 一致。
+
+</div>
+
+## 第二十四章
+
+[返回章末习题](24_lee_filtration_basepoint_and_positive_knot_gradings.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解 24.1。** 复形仅有共链次数零，微分为零。$p\le-1$ 时 $F^pH$ 是两维；$p=0,1$ 时只剩 $1$ 的一维张成；$p\ge2$ 时为零。故以每条非零方向能到的最高层记跳跃，是 $-1,1$。基点算子满足 $P(1)=X$、$P(X)=1$，按 $1,X$ 排列的矩阵是
+$$
+\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+$$
+类 $[1]$ 被送到 $[X]$，滤过恰从 $1$ 降至 $-1$；反向同样可以确实提高二次。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解 24.2。** 若一个状态有 $k$ 个圆、高度 $r$，它每个张量因子的原基次数均为奇数，因此 $j\equiv k+r+n_+\pmod2$。改变一个平滑，高度加一，圆数变动一（合并减一、分开加一），故该奇偶性在整个立方体上相同。选保向状态时 $k=b$ 为 Seifert 圆数，$r=n_-$，于是 $j\equiv b+n_++n_-\equiv b-n\pmod2$。Seifert 曲面由 $b$ 张盘接 $n$ 条带；作为纽结的一边界连通定向曲面，其欧拉示性数奇数，所以两份滤过跳跃都是奇数。两数相差二，平均值即为偶数。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解 24.3。** 全零状态是两个圆，每个单独的 $1$ 平滑都把它们合并；三条出边的符号也都是正。故共链次数零的核是 $m_{\mathrm L}:A\otimes A\to A$ 的核。它满射，以下两只独立向量都乘成零，因而给核的基：
+$$
+1\otimes X-X\otimes1,\qquad X\otimes X-1\otimes1.
+$$
+量子移位为 $3$；第一只的每项都在三次，第二只在一次和五次各有一项。只有去掉第二只后，一次项才完全消失，因为第一只并不含这项；不可能再消掉第一只的所有三次项。因此跳跃是 $1,3$。没有负共链次数的边界能改动这一计算。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解 24.4。** 二股辫的每层交换两股，奇数层的闭包为一个分支；保向的全零平滑是两个平行闭圆。故 $n=2h+1,b=2$，两个跳跃是 $2h-1,2h+1$，平均为 $2h$。Seifert 曲面的亏格 $(n-b+1)/2=h$ 给四维上界，而 Rasmussen 的外引估计给下界 $|s(K)|/2=h$，故光滑切片亏格为 $h$。偶数层交换的合成是恒等置换，闭包有两个分支，Lee 同调有四个方向；定理 24.1 的两维滤过论证与纽结的切片亏格公式不能直接移用。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解 24.5。** 展开 $(d+\Phi)^2$ 得 $d^2+d\Phi+\Phi d+\Phi^2$。对任一量子齐次输入，这三部分分别落在原次数、原次数加四、原次数加八，属于不同分次直和项。因此分别为零，得到 $d^2=0$、$d\Phi+\Phi d=0$、$\Phi^2=0$。滤过的伴随分次在第 $p$ 层只取 $F^pC/F^{p+1}C$，而 $\Phi$ 把这一层的代表送入 $F^{p+4}C\subseteq F^{p+1}C$，故只剩 $d$。但先取同调还是先取伴随分次并不自动交换：一只 $d$-闭的齐次链可能有 $\Phi$ 的高次障碍，未必能添加更高次项将它修成真正 $d_{\mathrm L}$-闭代表。忘掉这些障碍就不能比较最终维数。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_finite_quandles_and_markov_stabilization_of_colourings.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** $B(a,b)=(b,a)$，逆也同样。因此入口向量固定当且仅当每个端点置换循环上颜色相同，每个循环独立有 $q$ 种选择。闭合后沿辫股及同位置连接恰沿一个置换循环走完一分量，所以 $k$ 个循环对应 $k$ 分量，得 $q^k$。$\sigma_1\sigma_2$ 的置换是三循环，有 $q$ 种；$\sigma_1^2$ 的置换为恒等，有 $q^3$ 种，其中未参加交叉的第三股也独立选色。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 九个有序颜色对包含三个同色对和六个异色对。前者全是 $B$ 的固定点，后者分成两个长度三的循环。$B^m$ 保留原循环中的点当且仅当其循环长度整除 $m$，对负 $m$ 及零也成立。于是 $3\mid m$ 时有九种，否则三种。指定四个指数的数依序是 $3,3,9,9$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 所有 $R_b$ 都是翻色置换，因此可逆。$(a*b)*c=1-(1-a)=a$，而 $(a*c)*(b*c)=1-(1-a)=a$，自分配成立。但 $a*a=1-a\ne a$，不满足幂等。单股恒等辫有两个固定颜色；正稳定后 $B(a,b)=(b,1-a)$，固定需 $a=b$ 且 $a=1-a$，在两颜色中无解，所以计数为零。两闭包同为平凡结，故 rack 的辫关系本身不能保证普通未加框架的链环着色不变量。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 任意双射 $C$ 满足 $Cx=x$ 当且仅当 $C^{-1}x=x$。逆辫的传播正是逆双射，因此固定集合相同。二股辫镜像把 $\sigma_1^m$ 换成 $\sigma_1^{-m}$，两数一定相同；这不代表二股辫的两种手性必同痕。一般辫词镜像将每个生成元换逆但保持它们的次序，逆辫则还要反转词的次序。非交换置换下两种操作未必等价，所以先前的固定点证明不足以推出一般镜像结论。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 直积上的幂等、右平移双射及自分配逐坐标从两因子得到。将 $(Q_1\times Q_2)^n$ 按坐标重排为 $Q_1^n\times Q_2^n$ 后，传播映射是因子传播映射的直积，故固定点集合直积，基数相乘。三叶结是单分量，第一因子有九色法，第二因子有二色法，共 $9\cdot2=18$。Hopf 链环可用 $\sigma_1^2$ 闭包，由第二题第一因子有三色法；第二因子在两个分量独立取色有四种，共 $3\cdot4=12$。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章习题](26_alexander_quandle_colourings_of_two_and_three_strand_braids.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** $-t=5$，连续幂模七为 $5,4,6,2,3,1$，所以阶为六。因为 $t\ne-1$，按式 (26.4) 仅六次整倍数出现额外自由差，指定指数的计数为 $7,7,7,49$。若 $t=3$，$S_3(-3)=1-3+9=7=0$，故三次时计数为 $49$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** $s=m$，最大公因数依次是 $18,2,6,9$，故颜色数分别为 $324,36,108,162$。每次都包含十八个不同常值着色，非恒定数相应为 $306,18,90,144$。恒等二股辫的两个分量可各自任意选颜色，故第一数也等于 $18^2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** $e=t(t-2)d=8d=3d$ 于 $F_5$，所以全部入口是 $(a,a+d,a+4d)$，其中 $a,d$ 任取，共二十五种。指定 $a=1,d=2$ 时入口 $(1,3,4)$。因 $t^{-1}=4$、$1-t=2$ 于 $F_5$，按照矩阵 (26.1)，四次传播为
+$$
+ (1,3,4)\xmapsto{\sigma_1}(3,0,4)
+ \xmapsto{\sigma_2^{-1}}(3,1,0)
+ \xmapsto{\sigma_1}(1,4,0)
+ \xmapsto{\sigma_2^{-1}}(1,3,4).
+$$
+每步均按模五计算，末端确实回到原入口。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 在 $F_2$ 仅 $t=1$，两只二次式均非零，两数都是二。在 $F_3$，$t=1,2$ 下两数（按三叶、八字）分别为 $(3,3),(9,3)$。在 $F_5$，$t=1,2,3,4$ 下分别为 $(5,5),(5,5),(5,5),(5,25)$。这可将各 $t$ 代回两只二次式或逐个乘矩阵核对。两式相减为 $2t$；若都为零且 $t\ne0$，域的特征必为二，此时两式同为 $t^2+t+1$。例如在 $F_4=F_2[\omega]/(\omega^2+\omega+1)$，$t=\omega$ 或 $\omega+1$ 均使两式同时为零，计数同为十六。因此在奇特征域不能同时突变，但特征二的扩域可以。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** $t=1$ 时 $a*b=a$，是完全平凡颜色运算，交叉仅交换两股。单数扭转闭合要求两色相同；偶数扭转允许任意两色；故着色数分别为 $q,q^2$（与域特征无关）。一般辫产生入口端点置换，固定向量在每个循环内恒定，故为 $q^k$，$k$ 为分量数。为说明商后多计，在特征二取 $t=1$ 且一次交叉；坐标 $(a,d)$ 中作用为 $(a+d,d)$。常值线是 $d=0$，商后仅剩 $d$，该作用恒等，所以所有差都是商固定点。然而原闭合还要求 $a+d=a$，即 $d=0$，非零差并不产生固定向量。这个例子明确说明必须额外检查常值方向上的闭合方程。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+总有 $q(0)=0$ 和 $q(e+f)=q(e)+q(f)+1$。四组 $(0,0),(0,1),(1,0),(1,1)$ 的取零向量集合依次是 $\{0,e,f\}$、$\{0,e,e+f\}$、$\{0,f,e+f\}$、$\{0\}$。对 $(1,0)$ 可取 $e'=f,\ f'=e+f$；这两个非零向量都取零，且 $b(f,e+f)=1$，确为双曲基，而不只是任意两个零向量。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+在原顺序 $(e_1,f_1,e_2,f_2)$ 写向量为 $(a,b_1,c,d)$。与 $u=e_1+e_2$ 正交要求 $b_1+d=0$；与 $w=f_1+u$ 也正交就再加 $a=0$。故补平面由 $e_2$ 和 $f_1+f_2$ 张成。$q(e_2)=1$，$q(f_1+f_2)=0$，两者配对为 $1$，所以 $e'=f_1+f_2$ 与 $f'=e_2+f_1+f_2$ 都取零且成一组辛基。也可完全不换基来计数：原来的两个各向异性平面各有一个取零向量和三个取一向量，$q(x_1+x_2)$ 为零恰是两值相同，故有 $1\cdot1+3\cdot3=10$ 个。这同时核对了两块双曲平面应有的零向量总数。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+两个细化相减时，(27.2) 的极化项相消，差函数对加法可加；在 $\mathbb F_2$ 上这已足够推出线性。由 $b$ 的非退化性，线性函数唯一形如 $b(v,-)$，反之相加任一该函数都不改变极化项。由 (27.2)，
+$$
+q_v(x)=q(x+v)+q(v).
+$$
+平移 $x\mapsto x+v$ 只是对求和项重排，故 $S(q_v)=(-1)^{q(v)}S(q)$，并有 $\operatorname{Arf}(q_v)=\operatorname{Arf}(q)+q(v)$。令 $r=\operatorname{Arf}(q)$。使新值为零的那些 $v$ 满足 $q(v)=r$；若 $r=0$，数的是取零向量，若 $r=1$，数的是取一向量，代 (27.6) 两种情况都给 $(2^{2g}+2^g)/2$。剩下新值为一的有 $(2^{2g}-2^g)/2$ 个。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+若 $q$ 在 Lagrange 子空间 $S$ 上为零，每个陪集 $x+S$ 对求和的贡献是
+$$
+(-1)^{q(x)}\sum_{s\in S}(-1)^{b(x,s)}.
+$$
+若 $x\notin S^\perp$，选 $s_0\in S$ 使 $b(x,s_0)=1$，便能将 $s$ 与 $s+s_0$ 两两抵消。由非退化性有 $\dim S^\perp=2g-\dim S=g$，而 $S$ 等方意味着 $S\subseteq S^\perp$，故二者相等。仅零陪集有贡献，为 $2^g$，所以由公式 (27.5) 有 $\operatorname{Arf}(q)=0$。反过来，定理 27.2 说明 Arf 值零时全部可拆成双曲平面，取各平面的第一个基向量张成 $S$；跨平面正交，这些向量的任何线性组合都取零。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+两个差块 $V_i-V_i^{\mathsf T}$ 都是 $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，行列式均为 $1$，故整交形式幺模，所列基模二是辛基。第一个块的对角比特为 $(1,1)$，第二个为 $(0,1)$。所以 $q(e_1+f_1+f_2)=(1+1+1)+1=0$ 于 $\mathbb F_2$；跨块交数为零，只有 $e_1,f_1$ 之间贡献交叉项。Arf 值为 $1\cdot1+0\cdot1=1$；式 (27.6) 给 $(16-4)/2=6$ 个取零向量。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+这组基的交数为 $(m+1)-m=1$，且 $q_V(e)=a\bmod2,\ q_V(f)=c\bmod2$，故 $\operatorname{Arf}(q_V)\equiv ac\bmod2$。$B=\begin{pmatrix}2a&2m+1\\2m+1&2c\end{pmatrix}$，整行列式是 $4ac-(2m+1)^2$。由于 $(2m+1)^2=1+4m(m+1)$ 而 $m(m+1)$ 偶，模八恒为 $1$。于是 $(2,3)$ 给 $\det B\equiv7$、Arf 为 $0$；$(1,3)$ 给 $\det B\equiv3$、Arf 为 $1$。这里写的是有符号行列式余数，取绝对值后的余数还可能反号。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$V-V^{\mathsf T}$ 在两个对角块各为 $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，非对角块为零。模二对角值依次为 $1,1,1,0$，所以 Arf 值是 $1\cdot1+1\cdot0=1$。对称矩阵的块为
+$$
+E=\begin{pmatrix}2&1\\1&2\end{pmatrix},\qquad
+C=\begin{pmatrix}2&0\\2&2\end{pmatrix},\qquad
+D=\begin{pmatrix}2&1\\1&0\end{pmatrix}.
+$$
+模八下 $E^{-1}=\begin{pmatrix}6&5\\5&6\end{pmatrix}$，直接乘得 $C^{\mathsf T}E^{-1}C=\begin{pmatrix}0&4\\4&0\end{pmatrix}$。因而 $D'\equiv\begin{pmatrix}2&5\\5&0\end{pmatrix}$；对角保持 $2,0$，唯两对称非对角元从 $1$ 变为 $5$。最后 $\det B\equiv3(-25)\equiv5\pmod8$，正合 $g=2$、Arf 为一的公式。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+四个群阶的余数为 $3,3,7,1$；按 (28.4) 所求依次为 $1,1,0,0$。做边界连通和时 Seifert 矩阵块直和，二层覆盖的同调呈示也是块直和，所以前两者合并后的群阶为 $3\cdot11=33$。把前两者的二次细化直和得到 Arf 值 $1+1=0$ 于 $\mathbb F_2$；从群阶复查，$33\equiv1\pmod8$ 的确也给零值。一般只知道群阶的乘积，并不足以重构整系数群的分解。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+前 $g$ 个基向量模二仍独立，而且 $v$ 在其张成空间上为零。所以该空间对于 $b$ 等方，维数为 $g$，且 $q_V$ 在其上为零。练习 27.4 给 Arf 值零。写 $S=P+Q^{\mathsf T}$，则 $B=\begin{pmatrix}0&S\\S^{\mathsf T}&R+R^{\mathsf T}\end{pmatrix}$。整块交换上下两组 $g$ 行，符号为 $(-1)^{g^2}=(-1)^g$，得到对角块为 $S^{\mathsf T}$ 与 $S$ 的块上三角矩阵，故
+$$
+\det B=(-1)^g(\det S)^2 .
+$$
+因模二有 $B\equiv V-V^{\mathsf T}$，其行列式奇，$\det S$ 亦奇。反例取 $V_0=\begin{pmatrix}1&1\\0&2\end{pmatrix}$，整交形式幺模且 $q$ 的对角比特为 $(1,0)$，故 Arf 为零；$|\det(V_0+V_0^{\mathsf T})|=7$ 不是平方。整数换基造成合同变换，行列式乘 $\det(P_0)^2=1$，所以无法通过整数换基得到所要求的零块。这里的反例只要给出矩阵，不需要识别具体结。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+第一式的奇次系数和为 $-2$，第二式为 $1$，故 Arf 值依次为 $0,1$。直接代入 $-1$，第一式取 $4+2+3=9$，第二式取 $2-2-3=-3$，分别模八为 $1,5$，再次得到 $0,1$。令 $f$ 为第二式，则 $f(1)=1,\ f'(1)=0$，且 $f''(1)/2=2^2+1^2=5$。乘 $t^2$ 后
+$$
+\frac12(t^2f)''(1)=f(1)+2f'(1)+\frac12f''(1)=6 .
+$$
+奇偶从一变成零。乘单项式没有改变 Alexander 多项式的未归一化等价类，却丢失对称归一化；这说明半二阶导数公式不能直接在任意代表上使用。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 芯线正向通过子午盘一次，所以 $w=1$。去掉芯的管以后，$Y$ 是 $S^1\times S^1\times[0,1]$。其中一圆是子午线，链接同态取一；另一圆是经线，同态取零。因此 $\widetilde Y$ 同胚于 $\mathbb R\times S^1\times[0,1]$，一次同调由经线圈生成。外边界的展开圆柱包含这一经线圈，故对 $\operatorname{im}H_1(\widetilde T)$ 取商后为零。伴随项作用是 $s=t$，所以本例只剩 $A_K$。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 将 $t^3$ 代入伴随结多项式，得
+$$
+\Delta_{P(K)}(t)\doteq(t^2-t+1)(t^6-3t^3+1).
+$$
+两因子的首末项不为零，故跨度为 $2+6=8$。$t=-1$ 时第一因子得三，第二因子得五，绝对值为十五。任何 Laurent 单位在 $-1$ 处的绝对值都是一，所以答案不依赖所选代表。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 代入 $t=-1$ 后，若 $w$ 偶，$(-1)^w=1$，伴随项的绝对值是 $|\Delta_K(1)|=1$，所以 $d(P(K))=d(P(U))$。若 $w$ 奇，伴随项在 $-1$ 取值，故 $d(P(K))=d(P(U))d(K)$。$w=0$ 时也正是第一式，与零绕数的模消去一致。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 映射 $(y,c)\mapsto[y+ca]$ 将 $(a,-1)$ 与 $(b,0)$ 都送到零，故下降到拼接商。逆映射取 $[y]\mapsto[(y,0)]$，它在加上任何倍数的 $b$ 后不变。两个方向复合时，唯一要检查的是 $[(y,c)]=[(y+ca,0)]$，两者差为 $c(-a,1)$，正属关系子模。零绕数说的是限制的链接同态取零，所以原像是由整个覆盖变换群标号的平凡副本，而不是空集。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 先用外层的绕数 $w$ 把 $\Delta_{Q(K)}$ 的变量替换为 $t^w$，再将内层公式代进去，得
+$$
+\Delta_{P(Q(K))}(t)\doteq
+\Delta_{P(U)}(t)\Delta_{Q(U)}(t^w)\Delta_K(t^{wv}).
+$$
+若 $v=0$，第三因子变成单位 $\Delta_K(1)$，原伴随结不再提供非单位因子。第二因子仍可能非平凡；只有当又有 $w=0$，或 $Q(U)$ 的多项式本就平凡等情形时，它才不提供额外因子。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 由 (30.1)，商式可化为 $(t^5+1)/(t+1)=t^4-t^3+t^2-t+1$，跨度四给 $g\ge2$。用两个平滑盘和五条带构造的连通曲面，边界是一个结，Euler 数为 $2-5=-3$，所以给 $g\le2$。两者合起来得亏格二。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 一次边界行是 $(t^4-1,t^3-1)$，核的生成列为 $(1+t+t^2,\,-1-t-t^2-t^3)^{\mathsf T}$。二次边界列是 $(1+t^4+t^8,\,-1-t^3-t^6-t^9)^{\mathsf T}$。将第一分量除以核生成元的第一分量，或两列直接相乘核对，得到商 $t^6-t^5+t^3-t+1$；以它乘核生成元的第二分量也恰给二次边界列的第二分量。因此它是一个 Alexander 多项式代表。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** $T(3,2)$ 与三叶环面结只是交换了环面的两方向，所以两因子给
+$$
+\Delta_{C_{3,2}(K)}(t)\doteq(t^2-t+1)(t^6-t^3+1).
+$$
+跨度是八，故亏格至少四。三叶结的亏格为一，(30.2) 的曲面上界为 $3\cdot1+(3-1)(2-1)/2=4$，故亏格恰为四。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** $T(p,1)$ 是无结，(30.1) 也给图样多项式一。所以 $\Delta_{C_{p,1}(K)}(t)\doteq\Delta_K(t^p)$，而 (30.2) 变成
+$$
+\tfrac p2\operatorname{span}\Delta_K\le g(C_{p,1}(K))\le p\,g(K).
+$$
+对 $p\ge1$，代入 $t^p$ 不会把不同幂次合并。因此若原多项式不是 Laurent 单位，代入后的多项式也不是单位，无结所具有的多项式一不可能与它等价。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 每次旋转单位给 $5-1=4$ 处交叉，两次给八处。五个盘接八条带，删轴前 Euler 数为 $5-8=-3$；再删去五个穿轴小盘，Euler 数为 $-8$。相对曲面有六条边界，用 $-8=2-2g-6$ 得 $g=2$。每张外侧伴随曲面的 Euler 数为 $1-2\cdot2=-3$，五张相加并与相对曲面粘合得 $-23$；剩一条边界，所以亏格为十二。这是构造所得曲面的亏格；只有另有足够的下界时才可断言最小亏格等于十二。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 统一正缩放不改变法化后的切方向，只改变在原曲线上用来走它的弧长参数；单位切向曲线的长度不变。旋转在球面上是等距，自然保长度。反向走原曲线时，$T$ 的走向反过来，同时其像由对径等距 $T\mapsto -T$ 送过去，长度仍相同。就高度而言，正缩放将各高度同乘一个正数，反向参数不改变峰的数目；物体旋转则是将 $u$ 作同一个逆旋转来比较高度，保持了球面平均。故三种情况下高度计数也给同一结论。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 非垂直于圆平面的方向给一个非零的正弦型高度，每绕一次有一个峰，因而一共 $r$ 个。垂直方向只在球面上占零测度，所以 $\mathcal K=2\pi r$。另一方面，切向量按同方向在单位大圆走 $r$ 圈，长度也为 $2\pi r$。作为浸入，它的某些空间点有多次访问；Crofton 计数用的是参数点，不能把这些访问合并。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 高度是 $a u_1\cos t+b u_2\sin t$。若 $(u_1,u_2)\ne(0,0)$，它是正振幅的相移余弦，每周期有一个非退化极大和一个非退化极小；只有两个垂直于椭圆平面的方向给常函数。故 $m(u)=1$ 几乎处处，(31.1) 给总曲率 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 局部投影面积因子为 $|\partial_su\cdot T|=|u\cdot T'|$，这一点只用 $\partial_\phi u$ 与 $T$ 是 $u$ 处的一组单位正交切向量。若 $T'=0$，$\partial_su$ 在 $T$ 方向没有分量，仅可能平行于 $\partial_\phi u$，故面积因子为零。换法标架只在同一个法圆上改变 $\phi$ 的起点或方向，保持该圈的角测度；即使新起点依赖 $s$，它在 $\partial_su$ 中附加的 $\partial_\phi u$ 方向分量也不改变面积因子。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 均匀方向下有 $\mathbb E m\ge(1-p)b+p(b+1)=b+p$，因为非正则方向是零测集。代入 (31.1) 得 $\mathcal K(\gamma)\ge2\pi(b+p)$。若 $p>0$，此界严格大于只用所有方向下界所得的 $2\pi b$。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 高度的平面分量非零。对可微的凸边界，切线是支撑线，所以高度的临界点必在支撑高度的最大或最小值处。严格凸性使每条支撑线在边界上只接触一点，因此极大、极小各一个；所取方向正则，二者非退化。命题 32.1 的水平线段圆盘于是给出无结（在这个例子里，实际上这些线段就是平面凸盘的各水平截线）。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 由于 $2+\cos(2t)>0$，可由空间位置读取纵向角 $3t$（模 $2\pi$）；又可从 $(\sqrt{x^2+y^2}-2,z)$ 读取子午角 $2t$（模 $2\pi$）。若两点重合，则参数差乘三和乘二都属于 $2\pi\mathbb Z$，互素性使参数差本身属于 $2\pi\mathbb Z$。纵向角速度非零且半径正，故参数化为浸入，紧定义域上的单射给嵌入。$z' = 2\cos(2t)$，极大点恰为 $t=\pi/4,5\pi/4$，$z''=-4\sin(2t)$ 在二点均为 $-4$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 在每个高度临界点，方程 $h_{u}'(s)=0$ 对 $s$ 的导数非零；隐函数定理使它在附近方向各延续为唯一临界点，二阶导数的符号保持不变。取这些不交小邻域以后，圆周剩下的紧部分上 $|h'_u|$ 有正下界，故小扰动也不会新增临界点。因此极大点数在方向的小邻域内恒定。非平凡结在所有正则方向至少两峰，给定的三峰正则方向带来一块正面积的三峰邻域。由练习 31.5 得这个嵌入的总曲率严格大于 $4\pi$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 极小点附近取 Morse 参数 $\tau$ 使高度 $z=m+\tau^2$，令 $u=z-m$。同样定义偶平均 $c(u)$ 与奇差商 $d(u)$，圆盘写成 $c(u)+w\,d(u)$，$u\ge w^2$。$c(u)$ 的高度为 $m+u$，所以 $c'(0)$ 的竖直分量为一；$d(0)=\gamma'(0)$ 的竖直分量为零但向量非零。用边界坐标 $(v,w)$，$u=v+w^2$、$v\ge0$，于 $(0,0)$ 的两偏导正为 $c'(0),d(0)$，线性无关。这是光滑的边界圆盘图。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 第二条圆与 $z=0$ 平面只交于 $(3/2,0,0)$ 与 $(1/2,0,0)$，两者均不在第一条圆上，所以分支不交。用第一条圆所围的标准圆盘求链接数：只有 $(1/2,0,0)$ 在盘内，且第二分支于此有非零竖直导数，故是一个横截交，绝对链接数为一。两个分支各是平面圆，故各自总曲率为 $2\pi$，总和 $4\pi$。桥数界中的“非平凡单结”是对单个连通闭线的结型说的；本例两个分支单独都是无结，非平凡性来自它们互相链接。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 两点的位移向量都在公共平面内，两个切向量的叉积垂直于平面，因此三重积恒为零。两支相离，分母又不退化，所以链接积分为零，即使它们画在同一平面上呈现内外套叠也是如此。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 交换分支时位移与叉积同时变号，三重积不变；交换两个积分变量又只是在两参数圆上重新扫描，故链接数相同。只反向一条曲线时，改变量回原曲线后仅有一根切向反号，链接数变号；两支都反向则两个符号相抵，链接数保持。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 镜射的线性部是行列式为 $-1$ 的正交矩阵。分母保持，分子的三重积乘该行列式而变号，故整个 Gauss 积分变号。等价地，方向图后复合了球面的一个反向自同胚，其度乘 $-1$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 平移在差向量中消掉，并不影响切向量。缩放因子 $\lambda>0$ 使位移和两根切向量各乘 $\lambda$，所以分子乘 $\lambda^3$；分母同乘 $\lambda^3$。用相同的参数圆变量，二者完全抵消。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 第二条圆在 $t=0,\pi$ 时穿过 $z=0$，横坐标分别是 $a+1,a-1$。对 $a>0$，第一点总在单位盘外；若 $0<a<2$，第二点在单位盘内且正向 $z$ 穿过，故链接数 $+1$。若 $a>2$，两点都在盘外，链接数为零。$a=2$ 时第二点正落在单位盘边界 $(1,0,0)$，即两条曲线相交，方向图没有定义。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 位移与切向都在圆的平面里，三重积为零，故 $\operatorname{Wr}=0$。内向法向的导数仍在平面内，而 $T\times U$ 垂直于平面，故 $\operatorname{Tw}=0$。初始自链接数为零，也可由两条同心平面圆直接检查。补转 $k$ 圈后，$\operatorname{Wr}$ 不变，$\operatorname{Tw}$ 与 $\operatorname{Lk}$ 各变为 $k$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 主项中 $U(s)\cdot(T(s)\times T'(s))$ 只依赖基点 $s$；剩下 $(h^2+\varepsilon^2)^{-3/2}$ 为偶函数，所以乘 $h$ 后在 $(-\delta,\delta)$ 上积分恰为零。$\varepsilon^2/(h^2+\varepsilon^2)^{3/2}$ 的一个原函数是 $h/\sqrt{h^2+\varepsilon^2}$，给出正文的极限二。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 反向后，$T$ 和法向的弧长导数 $U'$ 同时变号，故扭转密度相应不变；换回积分变量后 $\operatorname{Tw}$ 相同。盘绕中的两根切向量同时变号，叉积不变，故 $\operatorname{Wr}$ 相同。两条推离曲线也同时反向，链接数由上一章保持；这同样可由两个实量不变推出。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 局部扭转速度增加 $\beta'(s)$，它可以随 $s$ 非零。但 $\beta$ 为实值周期函数，整圈积分 $\int_0^L\beta'(s)ds=0$，所以 $\operatorname{Tw}$ 不变。中心线不改，$\operatorname{Wr}$ 不变；按 (34.2) 或扭转指数为零的框架判据，$\operatorname{Lk}$ 亦不变。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** $\operatorname{Wr}=2-3/4=5/4$。补转 $-2$ 圈后扭转为 $3/4-2=-5/4$，盘绕仍为 $5/4$，合成的新链接数为零。这也等于在旧链接整数 $2$ 上加框架相对扭转数 $-2$。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 在 $U_{m-1}$ 的任一分支上加一个小卷。正、负卷都经第一 Reidemeister 移动回到同一个平凡链环，定向平滑却分出另一个小圈，给 $U_m$。所以 $z\nabla_{U_m}=0$，从而 $\nabla_{U_m}=0$。若 $L$ 至少有三个分支，任一交叉的平滑最多把分支数减一，故平滑图仍至少两分支，其常数项为零。由 (35.1)，一次项在任何交叉变换下不变；变成平凡链环后该项为零，原图也为零。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 初值为 $\nabla_{L_0}=0$、$\nabla_{L_1}=1$。逐次用 $\nabla_{L_n}=\nabla_{L_{n-2}}+z\nabla_{L_{n-1}}$ 给出
+$$
+0,\quad 1,\quad z,\quad 1+z^2,\quad 2z+z^3,\quad 1+3z^2+z^4 .
+$$
+其中 $L_2$ 的一次项核对了正 Hopf 链环的链接数一，$L_5$ 的二次项核对了 $1+2=3$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 两次由负改正，按 (35.4) 的增量分别为 $-2,1$，总增量为 $-1$。终点无结的 $a_2=0$，所以原结的系数为一。镜像不改这个偶次系数，按 (35.5)，原结与其镜像的连通和具有 $a_2=2$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 定义候选不变量 $F_L(z)=(-1)^{m(L)-1}\nabla_L(-z)$。在任一 skein 三图中，$L_+,L_-$ 同有 $m$ 分支，$L_0$ 有 $m+1$ 或 $m-1$ 分支。因此 $F_{L_+}-F_{L_-}=(-1)^{m-1}(-z)\nabla_{L_0}(-z)=zF_{L_0}$，且无结取一。由唯一性 $F_L=\nabla_L$。对结取 $m=1$，得到多项式为偶函数，全部奇次系数为零。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 因 $z^2=t+t^{-1}-2$，故 $3-t-t^{-1}=1-z^2$，于是 $a_2=-1$。正三叶结的二次系数为一，所以这里恰为相反值；它也不能是三叶结的镜像，因为镜像保持 $a_2$。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 先平滑 $A$，两个 $B$ 端点落在两个不同圈上，所以再平滑 $B$ 把它们接回一个。先平滑 $B$ 完全对称，最终同样只有一分支。不管顺序，(36.2) 中 $z^2$ 后的常数项是一，所以 $a_2$ 的二阶差分为一。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 先平滑 $A$ 后，两个 $B$ 端点仍在同一分支；再平滑把那一支拆开，得到三分支链环，其 Conway 常数项为零。另一条路线是把拥有相邻端点的某根弦实现成局部小卷，不论另一双点如何解开，小卷的两个解都可消去，差分按对抵消。由于 $a_2$ 的阶至多二，二阶值仅看弦图，所以这个小卷计算适用于原图。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 将六个端点依次编号 $0$ 到 $5$。全平滑时，从某个入端到达后，沿其匹配端点的出弧继续前进；匹配端点为 $j+3\bmod6$，再沿一条弧到下一入端给 $j+4\bmod6$。这个置换有两个三循环，故全平滑图有两个分支。按 (36.2)，$a_4$ 的三阶差分等于平滑链环 Conway 的一次项；由 (35.3)，它正是两分支的有向链接数。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 取 $G=\mathbb F_2$，归一条件令常数为零。交错弦读数只能是一或零，所以只有零不变量与 $a_2\bmod2$。后者在交错弦图的二阶差分仍为一，并未因模二而消失，故不是阶至多一的不变量。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 若 $v(U_1)=0$，由 (36.4) 它就是 $a_2w$，而 $a_2$ 在连通和下相加。反过来，若 $v$ 可加，由 $U_1\# U_1=U_1$ 得 $v(U_1)=v(U_1)+v(U_1)$。在任何阿贝尔群中两边加上 $-v(U_1)$ 就得 $v(U_1)=0$；无需除以二，群是否有挠元不影响论证。
+
+</div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 首先从零层沿 $x^{-1}$ 到负一层，贡献 $-t^{-1}e_x$；再沿 $y$ 走到零层，贡献 $t^{-1}e_y$；最后沿 $x$ 走到一层，贡献 $e_x$。因此投影导数是 $1-t^{-1}$、$t^{-1}$，其和等于一，与提升最后到一层一致。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 关系词的导数列为 $(1-t,t-1)^{\mathsf T}$，而闭链子模以 $e_x-e_y$ 为基。该列等于 $(1-t)(e_x-e_y)$，因此 $H_1$ 的 $\Lambda$ 模为 $\Lambda/(t-1)$。这也符合群 $\mathbb Z^2$ 的链接同态之核为 $\mathbb Z$、层移共轭作用平凡。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** $y^2$ 提升后先贡献 $(1+t)e_y$，到二层。此后的两步 $x^{-1}$ 依次贡献 $-te_x,-e_x$，回到零层。两坐标和为零，列等于 $-(t+1)(e_x-e_y)$。因此一次模为 $\Lambda/(t+1)$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 由 $\overline r=1$ 和乘积式，
+$$
+\overline{\partial_j(u r u^{-1})}
+=\overline{\partial_j u}+t^{\phi(u)}\overline{\partial_j r}
++t^{\phi(u)}\overline{\partial_j u^{-1}}
+=t^{\phi(u)}\overline{\partial_j r}.
+$$
+首末项由逆元公式相消。又 $\overline{\partial_j r^{-1}}=-\overline r^{-1}\,\overline{\partial_j r}=-\overline{\partial_j r}$。各情形都只乘一个单位，不改变关系子模。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** $\epsilon=1$ 时 $u$ 的两次贡献为 $1-t$，$v$ 从一层出发给 $t$，末字母 $w^{-1}$ 从一层到零层给 $-1$。$\epsilon=-1$ 时 $u$ 首步到负一层贡献 $-t^{-1}$，稍后从零层沿正向经过给 $1$；$v$ 的贡献为 $t^{-1}$，末步仍为 $-1$。统一写成 $(1-t^\epsilon,t^\epsilon,-1)$，总和为零。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 逆块为
+$$
+\begin{pmatrix}0&t^{-1}\\1&1-t^{-1}\end{pmatrix},
+$$
+与原块相乘得单位矩阵。两块的每列和均为一，且对两坐标 $(t^{i-1},t^i)^{\mathsf T}$ 作用都给相同列：正块的首坐标是 $(1-t)t^{i-1}+t^i=t^{i-1}$，次项为 $t^i$；逆块首项是 $t^{-1}t^i$，次项为 $t^{i-1}+(1-t^{-1})t^i=t^i$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 约化作用是 $(-t)^5=-t^5$，故多项式代表是
+$$
+(1+t^5)/(1+t)=1-t+t^2-t^3+t^4.
+$$
+在 $t=1$ 时取值为一，这里不需要另选符号。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 两正生成元在指定基下分别给
+$$
+P=\begin{pmatrix}1-t&1\\t&0\end{pmatrix},\qquad
+U=\begin{pmatrix}1&0\\-1&-t\end{pmatrix}.
+$$
+所以 $M=PU^{-1}$ 有行列式一、迹 $\tau=1-t-t^{-1}$。二维矩阵满足 $\operatorname{tr}(M^2)=\tau^2-2$，故
+$$
+\det(I-M^2)=4-\tau^2=(1+t+t^{-1})(3-t-t^{-1}).
+$$
+辫的末端置换是一个三循环的平方，仍为三循环，故闭包是结。除以 $1+t+t^2$ 后得到 $t^{-1}(3-t-t^{-1})$，去掉单位可取 $3-t-t^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 约化乘数为 $(-t)^{-3}=-t^{-3}$，所以 (38.2) 给 $(1+t^{-3})/(1+t)=t^{-3}(1-t+t^2)$。它与上一章三叶结的正辫代表相差单位 $t^{-3}$。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 用练习 38.3 的 $P,U$，可得 $PU=\begin{pmatrix}-t&-t\\t&0\end{pmatrix}$，迹为 $-t$，行列式为 $t^2$。故 $\det(I-PU)=1+t+t^2$。末端置换为三循环，适用 (38.2)，商为一。未经除法的行列式在 $\Lambda$ 中不是单位，不能与正确多项式只差 $\pm t^k$；分母去掉的是实质因子。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** $D=1+t(t-1)$，故 $(t-1)(-t)=1-D$，在 $\Lambda/(D)$ 中乘 $-t$ 正是乘 $t-1$ 的逆。这一运算只用 Laurent 整系数元素，没有引进 $1/(t-1)$ 作为环中新的元素。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 第二列关系 $e_1+(t-1)e_2=0$ 的 $e_1$ 系数为一，可将 $e_1$ 消去。第一列变为 $-(t-1)^2e_2-te_2=-De_2$。这两条原始关系列无别的生成关系，消元后的全部关系恰为 $(D)$。由 $B$ 的两项读数为 $\mathcal B(e_1,e_2)=[-(t-1)/D]$、$\mathcal B(e_2,e_1)=[t(t-1)/D]$；将前者的 $t$ 换为 $t^{-1}$，并用 $D(t^{-1})=t^{-2}D(t)$，给 $t(t-1)/D$，恰等于后者的代表。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 此时 $\widehat V=\begin{pmatrix}c&1\\0&0\end{pmatrix}$、$\widehat M=\begin{pmatrix}c(1-t)&1\\-t&0\end{pmatrix}$，行列式为 $t$，是 Laurent 单位。其逆矩阵为 $\begin{pmatrix}0&-t^{-1}\\1&c(1-t)t^{-1}\end{pmatrix}$，所有条目均在 $\Lambda$ 中；故余核零，且乘 $(t-1)$ 后仍为 Laurent 整系数，分式商配对也零。这是最小的扩增一致性检查。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 反向后 $M_{\rm rev}=M^{\mathsf T}=-t\bar M$，所以 $(x\mapsto\bar x)$ 在余核中为共轭线性双射。$B_{\rm rev}=B^{\mathsf T}=\bar B$，因而 $\mathcal B_{\rm rev}([\bar x],[\bar y])=\overline{\mathcal B([x],[y])}$。镜像采用 $-V^{\mathsf T}$，多一个整体负号，使该式右边成为 $-\overline{\mathcal B([x],[y])}$。两种操作并非同一个。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 独立取商得 $A/(t+1)A=\mathbb Z/3$，因为 $D(-1)=3$。式 (39.4) 分母在负一处不为零，求值为 $1/3$ 模整数。Laurent 整系数项在负一处为整数，而对循环系数取商产生的关系（乘 $D$ 或 $t+1$）分别使分式配对求值增加整数或零。所以在 $\mathbb Z/3$ 上得到 $(a,b)\mapsto ab/3\bmod\mathbb Z$，取 $b=1$ 即知任何非零 $a$ 的读数非零；它是非退化的。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 第一基向量张成整直和因子，且矩阵左上元素零，故代谢。取 $f=p-qt$，则
+$$
+\Delta(t)=f(t)f(t^{-1})=p^2+q^2-pq(t+t^{-1}),\qquad
+\Delta(-1)=(p+q)^2 .
+$$
+条件 $p-q=\pm1$ 保证 $\Delta(1)=1$ 以及负一处为奇数平方。$r$ 完全不出现在这个表达式中，任何整数 $r$ 都不影响多项式。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 有 $F=2-t,G=1-2t,C=3(1-t)$，左端模为 $\Lambda/(1-2t)$，右端为 $\Lambda/(2-t)$。式 (40.4) 给 $M^{-1}$ 下右元素为零、下左为 $(2-t)^{-1}$。因此后一个生成元张成子模内配对为零；与此子模全部元素正交的对象 $[(x,y)]$ 必满足 $(t-1)x/(2-t)\in\Lambda$。在 $\Lambda/(2-t)$ 中 $t-1=1$，于是 $x\in(2-t)\Lambda$。减掉相应第二关系列，剩一个代表 $(0,y')$。反向包含已由下右零块给出，故子模等于自己的正交补。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 对角子群 $L=\{(x,x):x\in\mathbb Z^n\}$ 与 $\{(0,y):y\in\mathbb Z^n\}$ 的交为零、和为全部 $\mathbb Z^{2n}$（分解 $(a,b)=(a,a)+(0,b-a)$）。$((x,x),(y,y))$ 的双线性读数是 $x^{\mathsf T}Vy-x^{\mathsf T}Vy=0$。三叶结的 $V_T$ 两对角均为 $-1$，交换两个基向量把上三角的一变为下三角的一，恰得到 $V_T^{\mathsf T}$。镜像矩阵 $-V_T^{\mathsf T}$ 因此与 $-V_T$ 合同，和结 $T\#T^{\rm mir}$ 可取 $V_T\oplus(-V_T)$，为代谢型。而 $T\#T$ 签名为 $-4$，由第 40.4 节不能代数 slice，尽管多项式也具有范数分解。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 将空间分成正、负、零三个正交特征子空间。全零的 $g$ 维子空间投到正与零的直和是单射，因为投影为零的非零向量只含负分量，与全零矛盾。因此 $g\le p+z$，同理 $g\le q+z$。用 $2g=p+q+z$ 可分别化为 $q-p\le z$ 和 $p-q\le z$，即 $\lvert p-q\rvert\le z$。当 $\omega\ne1$ 且 $\Delta_K(\omega)\ne0$ 时 $H_\omega$ 非退化，$z=0$，签名必为零。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 范数分解首先给 $\Delta(-1)=1-4a=f(-1)^2$。反之若 $1-4a$ 为平方，它必为某奇数平方 $(2n+1)^2$，可取 $n\ge0$，于是 $a=-n(n+1)$。取 $f=(n+1)-nt$，直接相乘得所给 $\Delta$，且 $f(1)=1$；$a=0$ 时取 $f=1$。依次代入得到 $9,13,25,-3$，故 $a=-2,-6$ 通过，$a=-3,1$ 不通过。这只判定该多项式族的整系数范数分解，不能从通过推出相应结一定代数 slice，更不能推出几何 slice。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 最小阶是一，原对角项分别为零和二阶，不能直接用后二阶作主元。取常基第一列 $(1,1)^{\mathsf T}$、第二列 $(1,-1)^{\mathsf T}$，所得矩阵为 $\begin{pmatrix}2s+s^2&-s^2\\-s^2&-2s+s^2\end{pmatrix}$。第一项阶一且首系数正。第二 Schur 补等于这个矩阵的行列式除第一项，即 $-4s^2/(2s+s^2)=-4s/(2+s)$，阶一且首系数负。分别乘解析单位平方根作合同，得到 $\operatorname{diag}(s,-s)$。根重数二、零指标二，两侧均一正一负而签名零，根处签名也为零；两个奇阶方向的跳精确相消。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** 正阶指数为 $2,2,3$，所以行列式消失阶 $2+2+3=7$，零指标三。根处唯一非零项为 $-1$，签名 $\sigma_0=-1$。正侧符号 $(-,+,-,+)$，签名零；负侧符号 $(-,+,-,-)$，签名负二。因此 $\sigma_+-\sigma_-=2$，两侧平均 $-1$，正好等于根处，这是因为两个偶阶方向符号相反并相消。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 由 (41.4)，三个消失阶排序后是 $(0,2,3)$，故零指标二、行列式重数五。只有指数三的方向为奇数阶，所以跳的绝对值恰二；但它可能归一为 $+s^3$ 或 $-s^3$，因此跳符号不能确定。例如对角形式 $\operatorname{diag}(1,s^2,\pm s^3)$ 的全部这些子式阶相同，却有相反跳变符号。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 第一种有三份三叶结单根与一份镜像单根，故根重数和零指标均四。左侧零，右侧 $-6+2=-4$，根处 $-3+1=-2$。第二种两份与两份镜像仍有相同根重数及零指标四，但左右及根处签名都为零。它们的局部指数同样全部为一，差异只在正负符号如何分配。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 行列式消失阶为全部正阶指数之和二，零指标一迫使只有一个正阶且其指数为二。它是偶阶，依 (41.5) 两侧签名之差为零。若该项取 $\varepsilon=+1$，两侧都较根处签名多一；若 $\varepsilon=-1$，两侧都较根处少一。因此根处与共同两侧读数的差恰可能为正一或负一，不能由两侧无跳就断言根处也不变。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** $H^{-1}=M^{-1}(1-\overline t)^{-1}$，所以 $B=(t-1)(1-\overline t)H^{-1}$。在单位圆上 $t\overline t=1$，乘积展开为 $t+\overline t-2=-\rho$。当 $t(0)=\omega_0\ne1$，$\rho(0)=|1-\omega_0|^2>0$，故 $\rho^{-1/2}$ 具有零点非零的解析芽，并可在 $R/(s^k)$ 上乘作为可逆自同构。原来的整 Laurent 环只有特定单位（例如 $\pm t^n$），一般不包含 $\rho^{-1/2}$，所以这里的归一化是局部解析的，不能未经证明声称原整配对同样可作这种换基。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 每个长度 $e$ 的循环分量恰向 $W_e$ 贡献一个复维度，其他层贡献零。因此 $\dim W_1=1,\dim W_3=2,\dim W_4=1$，其余 $W_k$ 均零。由局部对角化，根重数是 $1+3+3+4=11$，零指标为四，分别等于消失阶总和及正阶分量数。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 剩余系数直接给 $b_1=(+1)$、$b_3=\operatorname{diag}(1,-1)$、$b_4=(+1)$，故其签名分别为 $1,0,1$。从 (42.7) 读出 $\sigma_+-\sigma_-=-2(1+0)=-2$，而 (42.8) 给 $\sigma_0-(\sigma_-+\sigma_+)/2=1$。没有给定单位方向的背景签名，所以不能单由这些剩余形式计算两侧签名的绝对值。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 根重数一使只有一个正阶分量且长度一，故 $\dim W_1=1$，余层全零。由 $\sigma_+-\sigma_-=-2$ 与 (42.7)，得 $\operatorname{sign} b_1=+1$，是一维正定剩余形式。镜像跳变 $+2$，同样的根重数和零指标，但 $b_1$ 一维负定。这里配对的符号和实际跳变的符号相反来自 (42.1) 的负号。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** 只有偶次层 $W_2$、$W_4$ 非零，因此 (42.7) 的奇层和为空，$\sigma_+=\sigma_-$。但根处读数与共同两侧读数的差为 $\operatorname{sign}b_2+\operatorname{sign}b_4$。循环长度和个数只确定两层维数，不确定它们的正负惯性。例如单个长度二分量若剩余形式正定则差正一，负定则差负一；两层符号也可能互相抵消。因此仅凭模层长度不能保证根处等于两侧。
+
+</div>

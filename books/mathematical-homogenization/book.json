@@ -99,6 +99,36 @@
       "title": "第十七章　把一个球包上一层，怎样让外面的温度场毫无察觉"
     },
     {
+      "id": "weak-contrast-expansion-and-corrector-resolvent",
+      "file": "18_weak_contrast_expansion_and_corrector_resolvent.md",
+      "title": "第十八章　材料差异很小时，哪一阶开始看见纹理"
+    },
+    {
+      "id": "fourier-angular-moments-and-equal-covariance-counterexample",
+      "file": "19_fourier_angular_moments_and_equal_covariance_counterexample.md",
+      "title": "第十九章　两张材料图的相关函数完全相同，有效导率还会不同吗"
+    },
+    {
+      "id": "power-law-laminates-and-tangent-response",
+      "file": "20_power_law_laminates_and_tangent_response.md",
+      "title": "第二十章　材料不再按比例导通，分层的算术平均和调和平均还剩什么"
+    },
+    {
+      "id": "planar-nonlinear-flux-duality-and-conjugation",
+      "file": "21_planar_nonlinear_flux_duality_and_conjugation.md",
+      "title": "第二十一章　把周期通量转九十度，非线性胞问题还能互相核对吗"
+    },
+    {
+      "id": "fast-time-periodic-heat-and-fourier-clock",
+      "file": "22_fast_time_periodic_heat_and_fourier_clock.md",
+      "title": "第二十二章　材料导率只在快时间中变化，为什么有效导率变成算术平均"
+    },
+    {
+      "id": "noncommuting-dissipative-matrix-averaging-and-order",
+      "file": "23_noncommuting_dissipative_matrix_averaging_and_order.md",
+      "title": "第二十三章　时间切换的算子不交换，平均方程还能可靠描述慢演化吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

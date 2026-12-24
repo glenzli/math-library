@@ -109,6 +109,76 @@
       "title": "第十九章　同样的平均撞墙次数，为什么混响不一定一样长"
     },
     {
+      "id": "room-mode-bracketing-and-volume-laws",
+      "file": "20_room_mode_bracketing_and_volume_laws.md",
+      "title": "第二十章　不是矩形的房间，怎样数高频驻波"
+    },
+    {
+      "id": "signed-surface-terms-and-rectangular-heat-traces",
+      "file": "21_signed_surface_terms_and_rectangular_heat_traces.md",
+      "title": "第二十一章　热迹怎样分辨硬墙、软墙与棱角"
+    },
+    {
+      "id": "robin-end-conditions-and-exact-phase-quantization",
+      "file": "22_robin_end_conditions_and_exact_phase_quantization.md",
+      "title": "第二十二章　介于硬端与零压端之间，Robin 端点怎样移动波数"
+    },
+    {
+      "id": "robin-heat-traces-and-weighted-wall-corrections",
+      "file": "23_robin_heat_traces_and_weighted_wall_corrections.md",
+      "title": "第二十三章　热迹里有限墙系数出现在哪一项"
+    },
+    {
+      "id": "waveguide-cutoffs-and-modal-power",
+      "file": "24_waveguide_cutoffs_and_modal_power.md",
+      "title": "第二十四章　声管允许振动，却不让每一种横向图案走远"
+    },
+    {
+      "id": "waveguide-mode-matching-and-evanescent-slab",
+      "file": "25_waveguide_mode_matching_and_evanescent_slab.md",
+      "title": "第二十五章　一个衰减区没有行波，为什么夹在中间仍能透声"
+    },
+    {
+      "id": "baffled-apertures-and-far-field-directivity",
+      "file": "26_baffled_apertures_and_far_field_directivity.md",
+      "title": "第二十六章　同一只扬声器，为什么正面与侧面听起来不同"
+    },
+    {
+      "id": "circular-piston-radiation-impedance",
+      "file": "27_circular_piston_radiation_impedance.md",
+      "title": "第二十七章　圆形振膜摇动的空气，哪些把功率带走"
+    },
+    {
+      "id": "viscous-slit-admittance-and-wall-layer",
+      "file": "28_viscous_slit_admittance_and_wall_layer.md",
+      "title": "第二十八章　窄缝里的空气并不一起走，黏性怎样改写轴向阻抗"
+    },
+    {
+      "id": "thermoviscous-slit-compressibility-and-dispersion",
+      "file": "29_thermoviscous_slit_compressibility_and_dispersion.md",
+      "title": "第二十九章　窄缝里的声速和衰减，为什么不能只改一个黏度参数"
+    },
+    {
+      "id": "cross-sectional-resolvent-and-hydraulic-moments",
+      "file": "30_cross_sectional_resolvent_and_hydraulic_moments.md",
+      "title": "第三十章　换一个截面，哪些横向模态会进入管道阻抗"
+    },
+    {
+      "id": "circular-duct-and-thermoviscous-perimeter-law",
+      "file": "31_circular_duct_and_thermoviscous_perimeter_law.md",
+      "title": "第三十一章　圆管能精确算，薄壁层却先看周长"
+    },
+    {
+      "id": "rectangular-heat-content-and-acoustic-corner-term",
+      "file": "32_rectangular_heat_content_and_acoustic_corner_term.md",
+      "title": "第三十二章　矩形声管的角点，会在阻抗里留下什么"
+    },
+    {
+      "id": "causal-pipe-admittance-and-passive-reduced-memory",
+      "file": "33_causal_pipe_admittance_and_passive_reduced_memory.md",
+      "title": "第三十三章　压力脉冲过后，截面还记得多久"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

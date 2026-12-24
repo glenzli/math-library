@@ -1318,3 +1318,449 @@ $$
 **解。** 实维数二时度量为 Kähler，且由练习 25.2 的理由，$\eta$ 调和；共轭与 $\Delta_d$ 交换，所以 $\bar\eta$ 也调和。$\eta\wedge\bar\eta$ 在 $\eta$ 的零点为零，在 $\eta$ 非零的点不为零（局部非零的 $(1,0)$ 方向与其共轭线性独立）。如果它调和，Hodge 星将它变成调和函数，即连通紧曲面上的常数，矛盾。定理 25.3 的两箭头使用的是 $\ker d^c$ 和 $d^c$ 上同调，未使用调和形式作为一个乘法封闭的子空间，所以没有冲突。
 
 </div>
+
+
+
+## 第二十六章
+
+[返回章末习题](26_harmonic_lefschetz_strings_and_hard_lefschetz.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解 26.1。** 每个 $\Lambda\omega_j=1$，故 $\Lambda\alpha=0$。利用 $\omega_j^2=0$ 及各 $\omega_j$ 互相交换，
+$$
+L\alpha=\omega_3\wedge(\omega_1-\omega_2),\qquad L^2\alpha=0 .
+$$
+原来两项是不同的单位外积基向量，故 $\|\alpha\|^2=2$；$L\alpha$ 的两项也是不同的单位外积基向量，故 $\|L\alpha\|^2=2$。此处 $n=3,k=2$，式 (26.3) 在 $j=1$ 给系数 $n-k=1$，两者一致。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解 26.2。** 当 $p+q=k\le n$ 时，依 (26.4)，$\mathcal H^{p,q}$ 的非原始各项就是 $L$ 从 $\mathcal H^{p-1,q-1}$ 送来的那些串分量。把后一空间放到次数 $k-2$，其每个非零分量再乘一次 $L$ 都未到串尾，因源次数小于 $n$，故 $L$ 在这一空间单射。因此取维数得所给的差；若 $p=0$ 或 $q=0$，下一个双次数不存在，全部调和形式都是原始项。
+
+在高于中间次数的情形，原始空间已由 (26.3) 证明为零，且同一次 $L$ 不保证在源双次数单射。例如在平直复二环面上，$(p,q)=(2,2)$ 的差等于 $h^{2,2}-h^{1,1}=1-4=-3$，显然不是一个维数。这也可看作从四维 $(1,1)$ 空间乘到一维顶次所发生的维数损失。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解 26.3。** 调和形式可取常值系数，故复维数为 $\dim_{\mathbb C}\mathcal H^k=\binom6k$。低于或等于中间次数时，$P^k$ 是 $L\mathcal H^{k-2}$ 的正交补，后者同 $\mathcal H^{k-2}$ 等维；负次数视为零。于是从 $\mathcal H^0,\ldots,\mathcal H^3$ 的维数 $1,6,15,20$ 得
+$$
+\dim P^0=1,\quad \dim P^1=6,\quad \dim P^2=14,\quad \dim P^3=14.
+$$
+次数四只能从最低次数为二的串乘一次，或从最低次数为零的串乘两次，故 $\mathcal H^4=L P^2\oplus L^2P^0$。同理 $\mathcal H^5=L^2P^1$、$\mathcal H^6=L^3P^0$。这些维数为 $15,6,1$，符合六维环面的外积计数。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解 26.4。** 各因子只有一项二次面积类且自身平方为零；乘积公式给三次积 $abc\ne0$。源用 $a,b,c$ 为基、目标用 $ab,ac,bc$ 为基，矩阵为
+$$
+\begin{pmatrix}2&1&0\\3&0&1\\0&3&2\end{pmatrix}.
+$$
+它的行列式为 $-12$，所以也是硬 Lefschetz 在本例中的显式核对。对 $\alpha=x a+y b+z c$，$n=3,k=2$，原始条件为 $L^2\alpha=0$。因为 $[\omega]^2=4ab+6ac+12bc$，得到 $12x+6y+4z=0$，或 $6x+3y+2z=0$。原始二次类因而是一个二维子空间。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解 26.5。** 逐次乘 (26.3) 的系数，得
+$$
+\frac{\|L^j\alpha\|^2}{\|\alpha\|^2}
+=j!\frac{(n-k)!}{(n-k-j)!}.
+$$
+再固定 (26.5) 的源次数 $k$，考虑源分量 $L^jP^{k-2j}$。原始最低次数现在是 $k-2j$，所以整串的最后位置为 $m=n-k+2j$（最低位置编号为零）。映射 $L^{n-k}$ 将位置 $j$ 送到 $j+n-k$。用 (26.2) 再逆向作用 $\Lambda^{n-k}$，总系数为
+$$
+\prod_{s=j+1}^{j+n-k}s(m-s+1)
+=\left(\frac{(j+n-k)!}{j!}\right)^2 .
+$$
+因此在相应目标分量上将 $\Lambda^{n-k}$ 乘 $(j!/(j+n-k)!)^2$ 就是逆。$k=n$ 时乘积为空，得系数一，确实还原恒等。
+
+</div>
+
+## 第二十七章
+
+[返回章末习题](27_kahler_surface_hodge_star_and_intersection_signature.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解 27.1。** 体积形式为 $e_1 f_1 e_2 f_2$，此处仍以并排写楔积。$e_1 e_2 f_1 f_2$ 要交换中间两项一次才回到体积形式，故 $*(e_1 e_2)=-f_1 f_2$。$e_1 f_2 f_1 e_2$ 移动 $f_2$ 两次归位，所以 $*(e_1 f_2)=f_1 e_2$，再由 $*^2=1$ 得 $*(f_1 e_2)=e_1 f_2$。两个单项式各自平方为零，且二次之间交换无号。因此
+$$
+(e_1 e_2-f_1 f_2)^2=-2e_1 e_2 f_1 f_2=2\,\mathrm{dvol},\qquad
+(e_1 f_2-f_1 e_2)^2=-2e_1 f_2 f_1 e_2=-2\,\mathrm{dvol}.
+$$
+这分别是自对偶方向和反自对偶方向应有的符号。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解 27.2。** 用周期为一的四个标准坐标余标架，选择三个基对
+$$
+(e_1 f_1,\ e_2 f_2),\qquad (e_1 e_2,\ -f_1 f_2),\qquad
+(e_1 f_2,\ f_1 e_2).
+$$
+它们的自平方均为零，但每对中两项的乘积等于归一体积形式，积分为 $1$。跨对相乘有重复坐标，均为零。因此每块都是给出的双曲矩阵，各有一个正方向和一个负方向，整体为 $(3,3)$。平直复二环面的 $h^{2,0}=1$、$h^{1,1}=4$；由 (27.4) 得 $(1+2,4-1)=(3,3)$，与算出的交叉矩阵一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解 27.3。** 每条曲面的 $h^{1,0}=h^{0,1}$ 为本身亏格，$h^{0,0}=h^{1,1}=1$。乘积度量下，两因子的调和形式的外积仍调和：$d$ 和其伴随按因子的次数符号分两项，展开 Laplace 算子时跨因子的项反交换消去，故总 Laplace 是两个因子 Laplace 之和。de Rham Künneth 给这些外积在上同调上是基，便可按双次数计数。$(2,0)$ 只能由两份 $(1,0)$ 相乘，故 $h^{2,0}=gh$。$(1,1)$ 来自两份单因子面积类，以及 $(1,0)\times(0,1)$ 或 $(0,1)\times(1,0)$，总数 $2+2gh$。所以 (27.4) 给 $(1+2gh,1+2gh)$。若 $g=0$ 或 $h=0$，额外的交叉一次分量消失，签名仍是完整的 $(1,1)$，不是正定。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解 27.4。** 已知 $Q(a,a)=Q(b,b)=0$、$Q(a,b)=1$，所以 $Q(c,w)=sv+tu$、$Q(c,c)=2st$、$Q(w,w)=2uv$。两边之差为
+$$
+(sv+tu)^2-(2st)(2uv)=(sv-tu)^2 .
+$$
+因为 $u,v$ 都正，等号等价于 $s/u=t/v$，即 $c$ 为 $w$ 的倍数。$u a-v b$ 与 $w$ 的交数为零且非零，故张成原始方向；其平方为 $-2uv<0$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解 27.5。** $Q(w,w)=1-\varepsilon^2>0$。一般元 $a h+b e$ 与 $w$ 的交数为 $a+\varepsilon b$，故原始线可取 $\varepsilon h-e$ 张成，其平方为 $\varepsilon^2-1<0$。类 $h+e$ 的平方为零，它却与 $h$ 相交为 $1$，并不属于交叉型的核。事实上交叉矩阵 $\operatorname{diag}(1,-1)$ 的行列式为 $-1$，所以整个型非退化。非零平方零方向只是正负贡献相抵，并不是一个与所有类都正交的方向。
+
+</div>
+
+## 第二十八章
+
+[返回第二十八章](28_hodge_green_forms_and_boundary_conditions.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** $df=dx_1$ 长度恒为一，所以体能量是 $\pi R^2$。在圆周角为 $\theta$ 的点，$f=R\cos\theta$、$\partial_\nu f=\cos\theta$、$dS=R\,d\theta$，故
+$$
+\int_{\partial M}f\partial_\nu f\,dS=R^2\int_0^{2\pi}\cos^2\theta\,d\theta=\pi R^2.
+$$
+函数情形的 (28.2) 是能量**减去**这个边界项，恰给零；不作边界条件时，$\Delta_H f=0$ 并不排除正的体能量。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** $\star(f\operatorname{vol}_g)=f$。由星交换绝对和相对，顶阶绝对对应函数相对，故要求 $f|_{\partial M}=0$；顶阶相对对应函数绝对，故要求 $\partial_\nu f=0$。也可直接核对：顶阶形式的切迹总为零，法迹是 $f$ 乘边界体积形式；其余微分在边界上的切迹正是带固定负号的 $\partial_\nu f$ 乘边界体积形式。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 端点处法向分别为 $-\partial_s,+\partial_s$，$d\alpha=a'(s)\,ds\wedge d\theta$，$\delta\alpha=-b'(s)$。故绝对条件在两端给 $b=0,a'=0$，相对条件给 $a=0,b'=0$。令 $\Delta_H\alpha=0$，可直接得 $a''=b''=0$；或从能量推出 $a'=b'=0$。因此绝对解为常数乘 $d\theta$，相对解为常数乘 $ds$。两种解经过星互换。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** $\log r$ 谐调，故 $dr/r=d\log r$ 闭且余闭，沿圆周的切迹为零，是相对调和。平面定向为 $dr\wedge(r\,d\theta)$，所以 $\star dr=r\,d\theta$，得到 $\star(dr/r)=d\theta$。星交换边界条件，故 $d\theta$ 为绝对调和；也可直接核对径向法迹为零。反向用 $\star d\theta=-dr/r$ 也一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 用 (28.1) 对 $(f,\alpha)$，有 $(df,\alpha)_M=(f,\delta\alpha)_M+\int_{\partial M}\langle f_T,\alpha_N\rangle\,dS$，两项分别由余闭和绝对法迹为零消失，这里的边界写法是切迹与法迹的内积。对 $\gamma=\star\alpha$，它是相对调和；若 $G$ 是任意光滑 $n-k+1$ 形式，则 (28.1) 对 $(\gamma,G)$ 给 $(\gamma,\delta G)_M=(d\gamma,G)_M-\int\langle\gamma_T,G_N\rangle=0$。这里消失的是相对切迹，不能把 $\gamma$ 的法迹误设为零。
+
+</div>
+
+## 第二十九章
+
+[返回第二十九章](29_planar_harmonic_forms_and_capacitance_periods.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** $|\nabla u_1|=1/(r\log(b/a))$，故
+$$
+\|du_1\|_2^2=\frac{2\pi}{\log(b/a)^2}\int_a^b\frac{dr}{r}
+=\frac{2\pi}{\log(b/a)}>0.
+$$
+$\star du_1=-d\theta/\log(b/a)$，内圈顺时针给 $+2\pi/\log(b/a)$，外圈逆时针给 $-2\pi/\log(b/a)$。总和是零，也应由 Stokes 和 $d\star du_1=0$ 得到。内圈的正周期等于同一个正的能量读数。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 逆矩阵为 $\frac1{11}\begin{pmatrix}3&1\\1&4\end{pmatrix}$，所以 $c=C^{-1}p=(5/11,9/11)^{\mathsf T}$，调和代表由 $5\star du_1/11+9\star du_2/11$ 给出。能量为 $p^{\mathsf T}c=(5+18)/11=23/11$，不是把各孔的周期分别除以对角元再平方，因为非对角耦合也参与读数。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 全矩阵仍为梯度的 Gram 矩阵。由 $\sum_{i=0}^r u_i=1$，对每个固定 $j$ 都有 $\sum_i(\nabla u_j,\nabla u_i)=0$。若电位向量在核内，其势的梯度能量为零，在连通域上只剩常数；各分量的边界电位也都等于这个常数。反向，所有电位相同确实生成常数势。因此核恰是一维常量方向。固定外圈为零后这一方向只剩零，于是剩余内圈矩阵正定。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** $d(x_1)$ 在任何闭路上的周期为零，$-d\theta/(2\pi)$ 的内圈周期为一，故两者叠加仍为一。第二项的范数平方为面积 $\pi(b^2-a^2)$；绝对调和代表的第一项范数平方为 $\log(b/a)/(2\pi)$。它们由 (29.4) 的正交性相加，所以总能量是
+$$
+\frac{\log(b/a)}{2\pi}+\pi(b^2-a^2).
+$$
+在周期固定为一的条件下，可以去掉 $d(x_1)$ 以及它占用的第二笔能量，而不能去掉第一笔。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 在 $\lambda\Omega$ 上令 $\widetilde u_i(x)=u_i(x/\lambda)$，它仍调和并带原来的边界值。对内积积分，两个梯度共同乘 $\lambda^{-2}$，两个面积坐标的 Jacobian 为 $\lambda^2$，二者抵消，所以每个 $C_{ji}$ 不变。或按通量看，外法向方向不变，法向导数乘 $\lambda^{-1}$，边界弧长乘 $\lambda$，同样抵消。这个不变性用到平面维数二。
+
+</div>
+
+## 第三十章
+
+[返回第三十章](30_conformal_capacity_of_eccentric_annuli.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** 由 (30.1) 得 $\alpha+\beta=9$、$\alpha\beta=9$，所以
+$$
+\alpha=\frac{9-3\sqrt5}{2},\qquad \beta=\frac{9+3\sqrt5}{2}.
+$$
+前者约为 $1.146$，位于以 $1$ 为心、半径一的内盘；后者大于外半径三。又 $(R^2+a^2-d^2)/(2Ra)=3/2$，故 $\ell=\log((3+\sqrt5)/2)$，容量为 $2\pi/\log((3+\sqrt5)/2)$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 置 $\ell_0=\log(R/a)>0$，则 $\cosh\ell=\cosh\ell_0-d^2/(2Ra)$，从 $\sinh\ell_0=(R^2-a^2)/(2Ra)$ 得
+$$
+\ell=\ell_0-\frac{d^2}{R^2-a^2}+O(d^4),\qquad
+\mathcal C(d)=\frac{2\pi}{\ell_0}
++\frac{2\pi d^2}{(R^2-a^2)\ell_0^2}
++O(d^4).
+$$
+左右平移内圆的两种构型由反射联系，能量不变；公式也只含 $d^2$，所以没有一次项。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** 对 $\cosh\ell=(R^2+a^2-d^2)/(2Ra)$ 求导得 $\ell'=-d/(Ra\sinh\ell)$，于是
+$$
+\mathcal C'(d)=\frac{2\pi d}{Ra\,\ell^2\sinh\ell}>0 .
+$$
+记 $c=(R-a)/(Ra)$，则窄隙下 $\ell\sim\sqrt{2c\varepsilon}$、$\sinh\ell\sim\ell$、$d/(Ra)\to c$，故
+$$
+\mathcal C'(d)\sim\frac{\pi}{2}
+\sqrt{\frac{2Ra}{R-a}}\,\varepsilon^{-3/2}.
+$$
+这里先对精确式求导再取极限，没有未经检查地逐项微分一个只知渐近等价的式子。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** $\log|\Phi(z)|=\log|z-\alpha|-\log|z-\beta|$，两点都离开实际域，因此每一项在域内调和。外、内圈取值分别为 $\log r_+,\log r_-$，故 $u=(\log r_+-\log|\Phi|)/\ell$ 恰取零、一。在同心域内 $u_w(r)=\log(r_+/r)/\ell$，内圆的外法向朝向圆心，所以 $\partial_\nu u_w=1/(r_-\ell)$；乘该圈周长 $2\pi r_-$ 得 $2\pi/\ell$。共形变换下法向导数的伸缩因子与弧长因子相消，故原域内圈的总通量同为这一容量。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** 反演把 $|z|=r_+$ 送成 $|w|=1/r_+$ 的内圈，把 $|z|=r_-$ 送成 $|w|=1/r_-$ 的外圈；两圈标签交换。拉回不改 Dirichlet 能量，而将电位取 $1-u$ 也不改，所以容量相同。从半径看，新对数比为 $\log[(1/r_-)/(1/r_+)]=\log(r_+/r_-)$，直接代圆环公式也得到相同容量。
+
+</div>
+
+## 第三十一章
+
+[返回第三十一章](31_near_contact_gap_and_capacity_asymptotics.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解。** 设底面为 $y=0$。$u=y/\varepsilon$ 调和，上下取值正确，左右两侧的法向导数为零。每条竖切线上的能量为 $\int_0^\varepsilon 1/\varepsilon^2\,dy=1/\varepsilon$，横向导数处处为零，故总能量 $2l/\varepsilon$ 达到切片下界。在整个固定宽度都只有 $\varepsilon$ 的厚度时，发散为 $\varepsilon^{-1}$；二次缝只有宽约 $\sqrt\varepsilon$ 的部分保持这么薄，所以领先阶改为 $\varepsilon^{-1/2}$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解。** 取 $x$ 为公共切向，在内切的一侧，以同一个法线坐标读取两条圆。外圆读数为 $R-x^2/(2R)+O(x^4)$，内圆为 $R-\varepsilon-x^2/(2a)+O(x^4)$。所以上减下得
+$$
+\delta_\varepsilon(x)=\varepsilon+\frac12(1/a-1/R)x^2+O(x^4).
+$$
+由 (31.4) 得领先项 $\pi\sqrt{2Ra/((R-a)\varepsilon)}$，与 (30.3) 同。两弧向同一个方向弯，所以此处取曲率之差，不能照抄两外侧圆盘相近时的曲率之和。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解。** (31.2) 的横向能量密度不超过常数乘 $x^6/(\varepsilon+\alpha x^4)$，从而在固定内盒有界。切片证明仍给容量等于 $\int_{-l}^{l}(\varepsilon+\alpha x^4)^{-1}\,dx+O(1)$。令 $x=(\varepsilon/\alpha)^{1/4}s$，得到
+$$
+\mathcal C(\Omega_\varepsilon)
+=\frac{\pi}{\sqrt2\,\alpha^{1/4}}\varepsilon^{-3/4}+O(1).
+$$
+系数来自 $\int_{\mathbb R}(1+s^4)^{-1}\,ds=\pi/\sqrt2$：在正半轴用换元 $s\mapsto1/s$ 可把原积分写成 $(1+s^2)/(1+s^4)$ 的积分的一半，再将后者写成 $1/(s^2+\sqrt2s+1)$ 与 $1/(s^2-\sqrt2s+1)$ 的和的一半，配方积分即可。将缩放后的有限积分补到全实线，只多一个有界原尺度尾项，因为该尾在 $|s|>R$ 时是 $O(R^{-3})$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解。** 改进的余项使倒数之差至多为常数乘
+$$
+\frac{x^4+\varepsilon x^2}{(\varepsilon+x^2)^2}
+=\frac{x^2}{\varepsilon+x^2}\le1.
+$$
+所以在固定宽度内积分误差统一有界，不再有三次误差造成的对数估计。又 (31.3) 的横向和缝外拼接误差均是 $O(1)$，而二次积分与全实线值 $\pi/\sqrt{\alpha\varepsilon}$ 只差一个有界尾，故总加性误差为 $O(1)$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解。** 两个窄缝的竖切片互不重叠，能量下界直接加起来。上界在两处分别用线性候选，各自用互不相交的截断和其余地方的全局候选拼接；各自的横向误差和接缝外能量有界。因此
+$$
+\mathcal C(\Omega_\varepsilon)
+=\frac{\pi}{\sqrt{\varepsilon}}\left(
+\frac1{\sqrt{c_1\alpha_1}}+\frac1{\sqrt{c_2\alpha_2}}\right)
++O(1+|\log\varepsilon|).
+$$
+两条窄路都独立连接同样的两个电位，每一处单独承受完整的单位电位差，因此是并联能量相加；串联才会分配电位差并出现倒数相加。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 两个一形式因子在迹里交错，故 $\operatorname{tr}(A\wedge A)=-\operatorname{tr}(A\wedge A)=0$。但若取 $A=E_{12}\,dx+E_{21}\,dy$，其中 $E_{ij}$ 是矩阵单位，则 $A\wedge A=(E_{11}-E_{22})\,dx\wedge dy$，不是零矩阵。只是它的两个对角系数相加为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** $dF=dA\wedge A-A\wedge dA$；另外 $AF=A\wedge dA+A^3$、$FA=dA\wedge A+A^3$。三项在 $dF+AF-FA$ 中恰好相消。$k=1$ 时传递原始形式就是 $\operatorname{tr}(B)$，因为 $F_t^0=I$。也可直接由 $\operatorname{tr}(A^2)=0$ 得 $\operatorname{tr}F=d\operatorname{tr}A$ 在任一局部标架中成立；做差后 $\operatorname{tr}(B)$ 能在全局拼合。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 用直和联络，曲率块对角为 $F=\operatorname{diag}(F_1,F_2)$。每个 $F_j$ 都拉回自一个二维因子，所以 $F_1^2=F_2^2=0$，得 $\operatorname{tr}(F^2)=0$。但 $(\operatorname{tr}F)^2=(F_1+F_2)^2=2F_1\wedge F_2$，积分为 $2(\int_{S^2}F_1)(\int_{S^2}F_2)\ne0$。取迹后做平方会保留不同块之间的交叉项，先做矩阵平方再取迹则不会。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 北极附近令 $r=\sin\theta$，则 $(\cos\theta-1)d\varphi=-r^2d\varphi/(1+\cos\theta)$，而 $r^2d\varphi=x\,dy-y\,dx$ 是光滑一形式；分母在北极不为零。南极附近用 $(\cos\theta+1)d\varphi=r^2d\varphi/(1-\cos\theta)$，同理光滑。重叠处 $A_S-A_N=im\,d\varphi$，所以可取 $g=e^{im\varphi}$。全局曲率为 $-im\sin\theta\,d\theta\wedge d\varphi/2$，故按球面外向定向，$i\int_{S^2}F/(2\pi)=m$，等于过渡函数绕数。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 矩阵 $aI$ 与系数矩阵可交换，楔积上 $Aa+aA=0$，且 $a^2=0$，故 $F'=F+da\,I$。于是
+$$
+\operatorname{tr}(F'^2)-\operatorname{tr}(F^2)
+=2 da\wedge\operatorname{tr}F+s\,da\wedge da
+=d\bigl(2a\wedge\operatorname{tr}F+s,a\wedge da\bigr).
+$$
+最后一步用 $\operatorname{tr}F$ 闭合。所写原始形式中的两项均为全局形式。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 外微分展开 $d(A^3)=dA\wedge A^2-A\wedge dA\wedge A+A^2\wedge dA$。取迹时，第二项的最后一个 $A$ 跨过前面的次数 $1+2=3$，又给一个负号；第三项将次数二的 $dA$ 移到最前无符号，所以共给三倍同一项。循环移动一个 $A$ 穿过其他三个给 $\operatorname{tr}(A^4)=-\operatorname{tr}(A^4)=0$。最终
+$$
+d\operatorname{CS}(A)=\operatorname{tr}(dA\wedge dA)+2\operatorname{tr}(dA\wedge A^2)
+=\operatorname{tr}(F^2).
+$$
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 可取 $i=\operatorname{diag}(i,-i)$、$j=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$、$k=ij$。三者互相反交换且 $ijk=-I$。所以楔积评价在 $(i,j,k)$ 上，六种排列的交错符号各与矩阵换序的符号相消，合为 $6\operatorname{tr}(-I)=-12$。恒等 $g$ 的纯换框联络为 $\vartheta$，$\operatorname{CS}(\vartheta)=4\nu$，积分为 $8\pi^2$，归一差为一。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 单位四元数逆映射是 $(a,b,c,d)\mapsto(a,-b,-c,-d)$，在单位元切空间的导数是 $-I_3$，所以在该点反转所定定向。它是连通球面上的微分同胚，定向符号处处相同，故度数为 $-1$。由 (33.5)，归一积分差为 $-1$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 在北侧边界定向下，(33.6) 给归一积分为 $-2$。若把赤道暂改用反定向，$g$ 的度数也改为 $-2$；但 Stokes 仍以真正的北半球边界定向为准，因而用新的赤道参数写 (33.6) 时，右端前的负号要相应更换。四球面没有改定向，曲率积分仍为 $-2$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 设延拓为 $\widetilde g:B^4\to SU(2)$。单位三球的体积形式 $\nu$ 闭合，故 $\int_{S^3}g^*\nu=\int_{B^4}d(\widetilde g^*\nu)=0$。由 (33.3) 或 (33.5)，归一积分差为零。但 (33.3) 允许非零的点态差，例如总积分为零的精确项，或者延拓且度数零、但在小邻域内仍有非零 Jacobian 的换框映射。积分为零不是三形式相等。
+
+</div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 写坐标 $(x,y,z)$，则
+$$
+\Theta=\frac{x\,dy\wedge dz-y\,dx\wedge dz+z\,dx\wedge dy}
+ {4\pi(x^2+y^2+z^2)^{3/2}}.
+$$
+半径为 $R$ 的球面由径向投影等向地映到单位球面（外向法向在正倍缩放下不变），故拉回归一面积形式积分为一。也可把上式在 $R e$ 的切向代入：分子、分母的尺度 $R^3$ 在参数拉回中相消。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 交点符号之和为二。$q=2$ 时，$D$ 的负列有两条，$(−1)^q=1$，所以 $\ell=2$；当 $q=1$ 时只倒转一条列，故 $\ell=-2$。两次用的都是 $a-b$ 的方向约定。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** $p=1,q=2,n=4$ 时 $pq+n=6$，交换不变号。$p=2,q=2,n=5$ 时 $pq+n=9$，交换变号。两种情形中，交换因子的乘积取向都没有变号，但球面反向映射的度分别为正、负。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 将球中的每个 $a$ 沿线段收向球心，始终与 $B$ 分离。方向图同伦于 $(a,b)\mapsto(a_0-b)/|a_0-b|$，它仅依赖 $b$；球面的 $(n-1)$ 次形式经这种映射拉回为零，因为 $q<n-1$。同伦不改度，故原链接度为零。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 新方向图是原图再复合球面反向，故整个积分乘 $(-1)^n$，不是乘固定的负一。新差映射在交点的导数列为 $[-DF,DB]$，其符号是 $(-1)^{p+1}\epsilon$。因 $p+1=n-q$，这个因子等于 $(-1)^n(-1)^q$，与整体积分的变化一致。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 法盘给正相交，$q=1$，故 (35.3) 的积分为 $-1$。反转 $B$ 的定向使纤维积分的形式 $\alpha_B$ 变号，而经圆定向此处不动，所以积分改为 $+1$。若同时改法盘定向以保持正相交，就还会反转经圆定向。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 经球积分矩阵为 $(-1)^q I$。因此系数列为 $(-1)^q(2,-3)^{\mathsf T}$，即
+$$
+[\eta]=(-1)^q(2[\alpha_{B_1}]-3[\alpha_{B_2}]).
+$$
+对偶所给的维数保证无另一个所有经球积分为零却非零的独立类。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 单位盘只包含左交点，按定义符号正，且 $q=2$，所以周期为一。半径二时还包含右交点。圆球在左、右极点的外向法向分别为 $-e_{x_1}$ 与 $+e_{x_1}$，当 $B$ 的定向沿球面保持时，两个切基相对同一组 $y$ 轴的定向必相反；这使相交符号互为相反数，周期为零。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 带号和为 $1+1-1=1$。按 (35.4)，$q$ 偶时跳跃为 $+1$，$q$ 奇时为 $-1$。这个符号由选定的差向量与乘积取向决定，不是把穿越次数取绝对值所得。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** $B$ 紧时，在远处 $|x-b|\ge|x|/2$。由 (34.1) 的行列式界，$n-1$ 个单位向量上的核值至多为 $|x-b|^{1-n}/|S^{n-1}|$（拉回的切向向量来自 $x$ 与 $-b$，长度不变）。沿 $B$ 积分后得到 $C_B|x|^{1-n}$ 的范数界。但小经球上的积分仍为 $(-1)^q\ne0$，所以衰减与补空间上的非恰当性完全可以同时成立。
+
+</div>

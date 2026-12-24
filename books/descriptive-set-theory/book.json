@@ -139,6 +139,156 @@
       "title": "第二十五章　把开集越套越小，胜负为何由稀疏集决定"
     },
     {
+      "id": "baire-one-functions-and-closed-separators",
+      "file": "26_baire_one_functions_and_closed_separators.md",
+      "title": "第二十六章　闭集能否拼出一列逐点逼近的连续函数"
+    },
+    {
+      "id": "oscillation-derivatives-and-countable-depth",
+      "file": "27_oscillation_derivatives_and_countable_depth.md",
+      "title": "第二十七章　删掉这一层小振荡后，还要等多少轮"
+    },
+    {
+      "id": "cantor-bendixson-kernels-and-compact-rank-realization",
+      "file": "28_cantor_bendixson_kernels_and_compact_rank_realization.md",
+      "title": "第二十八章　把孤立点一层层去掉，一个闭集什么时候露出完美核"
+    },
+    {
+      "id": "countable-compact-spaces-and-ordinal-normal-form",
+      "file": "29_countable_compact_spaces_and_ordinal_normal_form.md",
+      "title": "第二十九章　可数紧空间的最后一层怎样决定整个序数形状"
+    },
+    {
+      "id": "continuous-images-and-compact-scattered-ranks",
+      "file": "30_continuous_images_and_compact_scattered_ranks.md",
+      "title": "第三十章　把一个可数紧空间压成另一个，哪些导集必须保住"
+    },
+    {
+      "id": "product-derivatives-and-natural-sums",
+      "file": "31_product_derivatives_and_natural_sums.md",
+      "title": "第三十一章　两个空间做乘积，点秩按哪种加法相加"
+    },
+    {
+      "id": "closed-equivalence-relations-and-compact-quotients",
+      "file": "32_closed_equivalence_relations_and_compact_quotients.md",
+      "title": "第三十二章　合并一批点以后，哪些商空间仍然可以用距离描述"
+    },
+    {
+      "id": "borel-class-codes-and-canonical-selectors",
+      "file": "33_borel_class_codes_and_canonical_selectors.md",
+      "title": "第三十三章　每类都闭时，怎样从开集命中得到同一张身份证"
+    },
+    {
+      "id": "discrepancy-derivatives-and-delta-two-sets",
+      "file": "34_discrepancy_derivatives_and_delta_two_sets.md",
+      "title": "第三十四章　给两种颜色留够空隙，什么时候能用一个简单的集合隔开"
+    },
+    {
+      "id": "hausdorff-difference-hierarchy-and-alternating-open-layers",
+      "file": "35_hausdorff_difference_hierarchy_and_alternating_open_layers.md",
+      "title": "第三十五章　开集的交替差，怎样排成一列可数的层"
+    },
+    {
+      "id": "polish-group-orbits-and-borel-transporters",
+      "file": "36_polish_group_orbits_and_borel_transporters.md",
+      "title": "第三十六章　只锁定一个起点，怎样给它的每个可达点选出群元"
+    },
+    {
+      "id": "open-orbit-maps-and-g-delta-orbits",
+      "file": "37_open_orbit_maps_and_g_delta_orbits.md",
+      "title": "第三十七章　当轨道上的点只移动一点，群元也能只移动一点吗"
+    },
+    {
+      "id": "vaught-transforms-and-invariant-separation",
+      "file": "38_vaught_transforms_and_invariant_separation.md",
+      "title": "第三十八章　要沿轨道读一个集合，遇见一次还是遇见很多次"
+    },
+    {
+      "id": "equivariant-polish-refinements-for-countable-actions",
+      "file": "39_equivariant_polish_refinements_for_countable_actions.md",
+      "title": "第三十九章　怎样细化一个拓扑，让所有群元真的都连续"
+    },
+    {
+      "id": "baire-envelopes-and-suslin-operations",
+      "file": "40_baire_envelopes_and_suslin_operations.md",
+      "title": "第四十章　投影以后不一定还是 Borel，为什么仍有 Baire 性质"
+    },
+    {
+      "id": "pettis-differences-and-polish-homomorphisms",
+      "file": "41_pettis_differences_and_polish_homomorphisms.md",
+      "title": "第四十一章　一个能识别开集的群同态，为什么已经连续"
+    },
+    {
+      "id": "countable-ranges-and-permutation-orbits",
+      "file": "42_countable_ranges_and_permutation_orbits.md",
+      "title": "第四十二章　两份无限名单，去掉顺序和重复后还是同一份吗"
+    },
+    {
+      "id": "range-equality-sections-and-borel-completeness",
+      "file": "43_range_equality_sections_and_borel_completeness.md",
+      "title": "第四十三章　连参照名单都固定，为什么还要到 Borel 第三层"
+    },
+    {
+      "id": "logic-topology-and-local-relabeling-tests",
+      "file": "44_logic_topology_and_local_relabeling_tests.md",
+      "title": "第四十四章　从带编号的结构，怎样读出不依赖剩余编号的局部条件"
+    },
+    {
+      "id": "invariant-borel-classes-and-infinitary-formulas",
+      "file": "45_invariant_borel_classes_and_infinitary_formulas.md",
+      "title": "第四十五章　一个不随重新编号改变的 Borel 类，能否写成公式"
+    },
+    {
+      "id": "lower-semicontinuous-submeasures-and-f-sigma-ideals",
+      "file": "46_lower_semicontinuous_submeasures_and_f_sigma_ideals.md",
+      "title": "第四十六章　怎样给一个小集合家族加上闭的费用刻度"
+    },
+    {
+      "id": "exhaustive-ideals-and-density-zero",
+      "file": "47_exhaustive_ideals_and_density_zero.md",
+      "title": "第四十七章　总量有界，为什么尾巴还不一定消失"
+    },
+    {
+      "id": "borel-relations-with-bounded-finite-sections",
+      "file": "48_borel_relations_with_bounded_finite_sections.md",
+      "title": "第四十八章　每条截面至多有几项时，怎样给它们排出 Borel 名单"
+    },
+    {
+      "id": "countable-borel-equivalence-and-borel-involutions",
+      "file": "49_countable_borel_equivalence_and_borel_involutions.md",
+      "title": "第四十九章　可数等价类如何分解成一组会互换的 Borel 动作"
+    },
+    {
+      "id": "ellentuck-open-sets-and-finite-stem-decisions",
+      "file": "50_ellentuck_open_sets_and_finite_stem_decisions.md",
+      "title": "第五十章　不改已选的开头，仍能把无限子集排成同色"
+    },
+    {
+      "id": "ellentuck-baire-property-and-ramsey-null-sets",
+      "file": "51_ellentuck_baire_property_and_ramsey_null_sets.md",
+      "title": "第五十一章　在正确的拓扑中，稀薄集可以一次全部绕开"
+    },
+    {
+      "id": "wijsman-distance-codes-and-polish-hyperspaces",
+      "file": "52_wijsman_distance_codes_and_polish_hyperspaces.md",
+      "title": "第五十二章　只记一列距离，怎样确定这真来自某个非空闭集"
+    },
+    {
+      "id": "compact-hyperspaces-hausdorff-vietoris-and-operations",
+      "file": "53_compact_hyperspaces_hausdorff_vietoris_and_operations.md",
+      "title": "第五十三章　逐点距离在收敛，整块闭集的形状是否也在收敛"
+    },
+    {
+      "id": "sequence-convergence-sets-and-discrete-boundaries",
+      "file": "54_sequence_convergence_sets_and_discrete_boundaries.md",
+      "title": "第五十四章　检验一列点是否收敛，需要多少层 Borel 条件"
+    },
+    {
+      "id": "summability-and-conditional-series-complete-tests",
+      "file": "55_summability_and_conditional_series_complete_tests.md",
+      "title": "第五十五章　绝对可和与条件收敛，甚至能在趋零序列中区分不同层次"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -888,3 +888,541 @@ $$
 **练习 21.5 解答。** 仍以 $Y$ 超过 $(1+\zeta)\log k$ 给下界、低于 $(1-\zeta)\log k$ 的部分给忽略指数上界。乘 $(\log k)^\alpha$ 后，$e^{-k^\zeta}$ 那项消失，下上极限分别被 $d^\alpha/(1+\zeta)^\alpha$、$d^\alpha/(1-\zeta)^\alpha$ 夹住。令 $\zeta\downarrow0$，得 $r(k)\sim d^\alpha/(\log k)^\alpha$。$\alpha>1$ 时 Berman 乘积趋零，$\alpha=1$ 时临界常数为 $d$，$0<\alpha<1$ 时乘积发散，本章定理未给这个区域的极限。
 
 </div>
+
+
+## 第二十二章
+
+[返回本章](22_heavy_tail_pareto_ar_tail_process.md)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+$E Z_t=\int_0^\infty\Pr(Z_t>u)\,du$ 的 $[1,\infty)$ 部分为 $\int_1^\infty u^{-1/2}\,du=\infty$。另一方面 $\Pr(Z_{t-j}>a^{-j/2})=a^{\alpha j/2}$ 可求和，所以除了有限项，$a^jZ_{t-j}\le a^{j/2}$，即使全体冲击没有均值也给出几乎必然的收敛。此时 $r=(1/4)^{1/2}=1/2$、$\sqrt a=1/2$、$a^{\alpha/2}=1/\sqrt2$，所以可取 $K=\sqrt2/(1-1/\sqrt2)=2+2\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+各项越界的概率为 $wr^j$。一项和为 $w/(1-r)$；两项交和为
+$$
+ w^2\sum_{i<j}r^{i+j}={w^2r\over(1-r)(1-r^2)}.
+$$
+三项交和不超过 $w^3(\sum_j r^j)^3/6$。两项 Bonferroni 给下界，三项给上界，先做有限并再取极限，故
+$$
+ \Pr(M_0>u)={w\over1-r}-{w^2r\over(1-r)(1-r^2)}+O(w^3).
+$$
+定理 22.2 只把和超过而最大项未超过的概率控制为 $o(w)$，它仍可能比 $w^2$ 大或有同阶贡献，因而此展开不能直接转给 $X_0$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+$r=1/2$。$Y_{-1}=2Y\,1_{\{J\ge1\}}$，而 $Y_1=Y/2$。过去超过 $1$ 或 $2$ 都等价于 $J\ge1$（$Y>1$ 几乎必然），概率均为 $1/2$。将来超过 $1$ 需 $Y>2$，概率 $1/2$；超过 $2$ 需 $Y>4$，概率 $1/4$。四个阈值处对应的极限变量没有点质量，因此条件联合弱收敛给所列事件概率收敛。按题目顺序为 $1/2,1/2,1/2,1/4$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+在条件极限中 $Y_0=Y\ge1$，所以以当前值相除是连续映射；得到 $(Y_{-1}/Y,Y_1/Y)=(a^{-1}1_{\{J\ge1\}},a)$。它以概率 $1-r$ 取 $(0,a)$，以概率 $r$ 取 $(a^{-1},a)$。前一坐标非零时说明主导冲击最迟在上一期已经发生；后一坐标无论年龄怎样，极限都显示同一衰减率 $a$，不能单凭它读年龄。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+相邻条件越界概率极限为 $r=a^\alpha$。因此 $a=(1/9)^{1/2}=1/3$，$c_a=1/(1-1/9)=9/8$。极限年龄 $J$ 的尾为 $\Pr(J\ge k)=r^k$，所以至少两期的概率是 $1/81$。边际与条件概率合用定出衰减参数，边际指数本身做不到。
+
+</div>
+
+## 第二十三章
+
+[返回本章](23_pareto_ar_geometric_clusters_and_poisson_counts.md)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+$r=(1/2)^2=1/4$，$\theta=3/4$，簇率 $\lambda=(3/4)\cdot4=3$。总数为零需要无簇，概率 $e^{-3}$；总数为一需要恰有一簇且大小为一，概率 $3e^{-3}(3/4)=(9/4)e^{-3}$。均值为 $\lambda/\theta=4$，方差为 $\lambda E L^2=3(1+1/4)/(3/4)^2=20/3$。均值为四时，独立到达的极端冲击期望只有三次。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+给定 $K=j$，$k$ 写成 $j$ 个有序正整数和有 $\binom{k-1}{j-1}$ 种，每种的概率为 $\theta^j r^{k-j}$。因此
+$$
+ \Pr(S=k)=e^{-\lambda}\sum_{j=1}^k{\lambda^j\over j!}\binom{k-1}{j-1}\theta^j r^{k-j}.
+$$
+$k=2$ 时，一簇大小二给 $e^{-\lambda}\lambda\theta r$；两簇各大小一给 $e^{-\lambda}\lambda^2\theta^2/2$。$k=0$ 对应无簇，概率是 $e^{-\lambda}$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+入窗贡献的期望为 $\sum_{t=1}^n \sum_{i\le0}p_n r^{t-i}=(p_n/(1-r))\sum_{t=1}^n r^t=p_n r(1-r^n)/(1-r)^2$。出窗均值为 $\sum_{i=1}^n \sum_{t>n}p_n r^{t-i}=(p_n/(1-r))\sum_{i=1}^n r^{n+1-i}$，值相同。虽然预期的有符号边缘差为零，两个事件并不相同；例如索引 $\le0$ 没进窗的事件有正概率，且与末时刻冲击超到 $u_n/a$ 独立，后者使其有至少一项出窗。故不能逐路径抵消。可用两者均值之和控制绝对边界误差。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+两段长比例为 $s,1-s$，各段计数零当且仅当其极限簇数为零，故所求概率为
+$$
+ e^{-\theta\tau s}\big(1-e^{-\theta\tau(1-s)}\big).
+$$
+原来同一次冲击有可能跨过切口，所以不能直接把原计数当成独立。推论 23.3 的比较将整簇分配给其真正到达的段，跨切口的贡献误差概率趋于零；分段后所依赖的冲击索引不交，所以可以用独立极限取乘积。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+$\theta=1/2$。按冲击抽取时 $\Pr(L=2)=\theta r=1/4$，平均 $1/\theta=2$。按越界时刻抽取时 $\Pr(J+L=2)=2\theta^2r=1/4$，这一格概率碰巧相同（这里长度二恰等于原均值），但总体分布不同。$E(J+L)=r/\theta+1/\theta=3$；也可用大小偏置的公式 $E L^2/E L=3$。例如两种视角下大小一的概率分别为 $1/2$ 和 $1/4$，差别就显出来了。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+取 $\Gamma(1/2)=\sqrt\pi$，得到 $\mathbb E e^{-sZ}=\exp(-\sqrt{\pi s})$。峰值不超过四的概率为 $\exp(-4^{-1/2})=e^{-1/2}$。两个独立副本之和的 Laplace 指数加倍，而 $4Z$ 将 $s$ 变成 $4s$ 后也让指数加倍；故和同分布于 $4Z$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+在 $M\le m$ 下，$(0,m]$ 里的泊松点分布不变。对各有限强度带求复合 Poisson 均值、方差并让下端趋零，得到均值 $\int_0^m x\,\nu(dx)=\alpha m^{1-\alpha}/(1-\alpha)$，方差 $\int_0^m x^2\nu(dx)=\alpha m^{2-\alpha}/(2-\alpha)$。它们都是有限的，因为已排除任意大的点；不作此排除时，$\int_1^\infty x\,\nu(dx)=\infty$，靠远端的大点使 $\mathbb EZ$ 发散。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+由命题 24.2，$\mathbb ER=2$，$\operatorname{Var}(R)=1/3+1=4/3$。若 $U=M^{-\alpha}=2$，则在相对高度表上条件点强度乘了二；$R-1$ 的均值是 $2\alpha/(1-\alpha)=2$，方差为 $2\alpha/(2-\alpha)=2/3$。故 $R$ 的条件均值为三，条件方差为 $2/3$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+给定 $M=m$、$U=m^{-\alpha}$，除最高点外没有相对高度大于 $v$ 的点，其概率是 $\exp[-U\int_v^1\alpha z^{-\alpha-1}dz]=\exp[-U(v^{-\alpha}-1)]$。再用 $U$ 的率一指数密度积分得 $1/(1+v^{-\alpha}-1)=v^\alpha$。两高点的比值分布不是两次独立极大值比值的分布，因为它们来自同一张泊松点表。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+取 $h=y^{3/4}$。若两数中较小者至多 $h$ 而总和大于 $y$，则较大者必超过 $y-h$；若较小者也大于 $h$，事件概率由独立性等于 $h^{-2\alpha}=o(y^{-\alpha})$。所以最大值越过 $y$ 的概率下界与最大值越过 $y-h$ 的概率加这项的上界夹住总和的尾概率。两个最大值尾概率都同阶并渐近于 $2y^{-\alpha}$，比值结论成立。这里固定样本数为二，只观察很远的尾部；本章的联合极限则令样本数增长，在典型最大值尺度上看总量，另外几项大点不能忽略。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+$a_n=n^{2/3}$，积分 $b_n=(3/2)\int_{n^{-2/3}}^1 x^{-3/2}dx=3(n^{1/3}-1)$。原 Pareto 均值为三，全均值中心是 $n\cdot3/a_n=3n^{1/3}$，比 $b_n$ 大三。因此 $((S_n-3n)/a_n,M_n/a_n)\Rightarrow(L-3,M)$，不是加上三。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+$\Pr(M\le1/2)=e^{-2}$。在条件事件内，均值为 $\int_1^{1/2}x^{-1}dx=-\log2$，方差为 $\int_0^{1/2}1\,dx=1/2$。若把补偿上限也换成 $1/2$，小点和的条件均值恰被新补偿扣完，所得均值会变成零；这相当于偷偷移动了原来的条件分布。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+保留高于一的点、以及 $(\varepsilon,1]$ 的点减其平均。$L-L_\varepsilon$ 只剩 $\varepsilon$ 以下的中心化小点，均值零，方差 $(3/2)\int_0^\varepsilon x^{-1/2}dx=3\sqrt\varepsilon$。Chebyshev 给出越过 $0.1$ 的概率至多 $300\sqrt\varepsilon$，要求它不超过 $0.05$，只需 $\varepsilon\le(1/6000)^2=1/36{,}000{,}000$。这只是一个二阶矩保证，不是最小可用截断。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+当 $\alpha=1$ 时 $\nu(dx)=x^{-2}dx$。在 $\psi(at)$ 中令 $y=ax$，得到 $a\int_0^\infty(e^{ity}-1-ity{\bf1}_{y\le a})y^{-2}dy$。与 $a\psi(t)$ 相减留下 $-iat\int_1^a dy/y=-iat\log a$，公式对 $a<1$ 也按有向积分成立。$k$ 个副本之和的指数为 $k\psi(t)=\psi(kt)+itk\log k$，所以和同分布于 $kL+k\log k$。若把这个平移忘掉，在临界指数上便不能验证稳定关系。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+全均值中心变量为 $L-3$。给定 $M\le1$，它的条件均值为 $-3$，方差三。给定 $M\le4$ 时，$L$ 的条件均值为 $\tfrac32\int_1^4 x^{-3/2}dx=3/2$，故 $L-3$ 的均值为 $-3/2$，方差为 $3\sqrt4=6$。两个条件事件都有正概率，且条件矩有限而不同，已经排除了独立性；独立的话两个条件分布都要等于同一个边际分布。
+
+</div>
+
+
+## 第二十六章
+
+[返回本章](26_brown_resnick_spectral_tilt_and_variogram.md)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$n$ 个副本最大再除以 $n$ 的联合概率是 $\exp[-nV(nx)]$，负一次齐次性给 $nV(nx)=V(x)$，因而保持原律。单点中位数满足 $e^{-1/x}=1/2$，所以 $x=1/\log2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$g=\sigma^2 h$，极端系数为 $2\Phi(\sigma\sqrt h/2)$，尾依赖系数为 $2[1-\Phi(\sigma\sqrt h/2)]$。展开 $\Phi(z)=1/2+z/\sqrt{2\pi}+o(z)$，极端系数超过一的首项为 $\sigma\sqrt h/\sqrt{2\pi}$。以上使用的是未除二的增量方差。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$W(t)-W(s)=(t-s)^\top G$，所以 $g=\|t-s\|^2$。当距离趋于无穷，$g\to\infty$，两个正态分布函数的参数均趋于正无穷，于是二元指数趋于 $1/x+1/y$，分布趋于两个单位 Fréchet 的乘积律。谱标记中共用少量高斯坐标，并不使不同地点的最终赢家必须来自同一个 Poisson 事件。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+以地点一为锚，另外两个相对差值方差都为一，而它们的协方差应为 $(1+1-9)/2=-7/2$。绝对值超过一，与 Cauchy–Schwarz 矛盾。也可用随机变量 $L^2$ 范数三角不等式：两段长度均一，第三段不可能长为三。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+若 $x<y$，$\log(y/x)>0$，第一项的高斯参数趋于正无穷，第二项趋于负无穷，指数极限 $1/x$。若 $x>y$，两项角色交换，得 $1/y$。总之为 $1/\min(x,y)$，与同一个单位 Fréchet 变量同时放在两地点的完全同步律相符。
+
+</div>
+
+## 第二十七章
+
+[返回本章](27_extreme_anchor_and_conditional_spectral_process.md)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+锚点零时增量方差为一和四，均值 $(-1/2,-2)$；协方差对角元 $1,4$，非对角元 $(1+4-3)/2=1$。锚点一时增量方差是一和三，均值 $(-1/2,-3/2)$，两邻点相隔四，协方差 $(1+3-4)/2=0$，在联合高斯律下因此独立。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$F=e^G$，其中 $G\sim N(-g/2,g)$。$\Pr(F\le1)=\Phi(\sqrt g/2)$，且 $\mathbb E(F;F>1)=\Phi(\sqrt g/2)$：乘 $e^G$ 会将高斯均值改为 $g/2$，归一常数恰为一。因此 $\mathbb E(F-1)_+=\Phi(\sqrt g/2)-\Phi(-\sqrt g/2)=2\Phi(\sqrt g/2)-1$。目标条件概率为 $\Phi(\sqrt g/2)\exp[-(2\Phi(\sqrt g/2)-1)/r]$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+极限邻点超过 $u$ 对应 $PF>1$。给定 $F$，其概率为 $\min(1,F)$，边界等号没有质量，因为 $P$ 独立且连续。沿用上题的倾斜，$\mathbb E\min(1,F)=\Pr(F\ge1)+\mathbb E(F;F<1)=2\Phi(-\sqrt g/2)$，等于 $2-2\Phi(\sqrt g/2)$。若 $g=0$，$F=1$ 恒定，直接得到一，也与连续极限一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+获胜事件在邻点的高度为 $rf$。独立的剩余谱点中，某一标记 $F'$ 会超过它当且仅当其高度在 $(rf/F',r)$ 中。因此总违例强度是 $r^{-1}\mathbb E_{\mathsf Q_s}(F'/f-1)_+$，所求概率是此数取负指数。即使 $r$ 相同，邻点谱比 $f$ 较小就会降低本场高度，并增大竞争强度；应由两者共同决定。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+两种条件律在联合阈值处之差为 $\mathsf Q_s(B\le1)(1-e^{-v/r})$，其中 $v=\mathbb E_{\mathsf Q_s}(B-1)_+$。它非负且不超过 $v/r$，而 $v\le \sum_j \mathbb E_{\mathsf Q_s}F(t_j)/z_j\le d/\varepsilon$。故统一差界为 $d/(r\varepsilon)$，固定邻点数和正的阈值下界时为 $O(1/r)$。
+
+</div>
+
+
+## 第二十八章
+
+[返回本章](28_generalized_pareto_scores_and_information.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+给 $t\ge0$，由换元的单调性，$E>t$ 等价于 $Y>(\sigma/\xi)(e^{\xi t}-1)$，右门槛在原支持内。代生存函数，概率是 $(e^{\xi t})^{-1/\xi}=e^{-t}$。当 $Y\uparrow-\sigma/\xi$，$1+\xi Y/\sigma\downarrow0$，其对数趋负无穷，再除以负的 $\xi$ 就给 $E\to+\infty$。因此有有限端点的超越量仍映为无界指数变量。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$\xi=0$ 时 $S_\sigma=(E-1)/\sigma$，$S_\xi=E^2/2-E$。率一指数有 $E_{\!P}E^k=k!$。故
+$$
+ E_{\!P}S_\xi^2=\tfrac14\cdot24-6+2=2,\qquad
+ E_{\!P}S_\sigma S_\xi
+     =\frac{(1/2)\cdot6-(3/2)\cdot2+1}{\sigma}
+     =1/\sigma .
+$$
+并且二者的均值都为零，故正是信息矩阵在零形状时的对应项。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+若尺度已知，形状信息就是 $I_{\xi\xi}=2/[(1+\xi)(1+2\xi)]$；尺度未知时应扣去形状得分向尺度得分的投影方差 $I_{\sigma\xi}^2/I_{\sigma\sigma}$。剩
+$$
+ \frac{2}{(1+\xi)(1+2\xi)}
+       -\frac1{(1+\xi)^2(1+2\xi)}
+      =\frac1{(1+\xi)^2}.
+$$
+在给定的所有有限正则参数处，交叉项 $I_{\sigma\xi}$ 严格正，因此这两种信息严格不同。忽略未知尺度相当于省略了这笔投影损失。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+四个端点依次为 $5\sigma/2,\ 2\sigma,\ 5\sigma/3,\ \sigma$。在 $-2/5$ 时由（28.3）得尺度得分二阶矩 $5/\sigma^2$；在 $-1/2$、$-3/5$ 时，$e^{-2\xi E}$ 的期望发散且系数非零，所以该矩无限。最后 $\xi=-1$ 时是均匀密度，支持内部的导数恒 $-1/\sigma$，二阶矩 $1/\sigma^2$ 却有非零均值。更深的原因是移动尺度时端点外的一条长度正比于变化量的新区间含一阶概率质量，不能用内部平方根的二阶误差代替。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+对数尺度得分为 $S_\eta=\sigma S_\sigma$，所以它与 $S_\xi$ 的相关系数为
+$$
+ \frac{1/[(1+\xi)(1+2\xi)]}
+    {\sqrt{[1/(1+2\xi)]\,[2/((1+\xi)(1+2\xi))]}}
+     =\frac1{\sqrt{2(1+\xi)}} .
+$$
+它在 $\xi\downarrow-1/2$ 时趋于一。单独看两种得分的二阶矩都会发散，但形状得分扣除尺度方向后还剩有限的信息，正是例题里的 $1/(1+\xi)^2$。相关趋一不表示在边界本身仍有有限的二维得分矩阵。
+
+</div>
+
+## 第二十九章
+
+[返回本章](29_finite_pareto_endpoint_hellinger_and_resolution.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+均匀密度仅在 $[0,b]$ 的交集贡献亲和度，所以 $\rho=\int_0^b[b\cdot b(1+\delta)]^{-1/2}\,dx=(1+\delta)^{-1/2}$。从而 $H^2=2[1-(1+\delta)^{-1/2}]\sim\delta$。定理中 $a=(\kappa-1)/2=0$，积分项恒零，$C_1=1$，精确相合。这也是只看一次观测是否出了旧支持即可取得正确量级的一个例子。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+用 $H^2\sim\tfrac12\delta_n^2\log(1/\delta_n)$。当 $\delta_n=n^{-1/2}$，$nH^2\sim\tfrac14\log n\to\infty$；当 $\delta_n=(n\log n)^{-1/2}$，$nH^2\to1/4$；当 $\delta_n=n^{-1/2}/\log n$ 时 $nH^2\sim1/(4\log n)\to0$。中间情形的乘积亲和度趋 $e^{-1/8}$，可从本文两式得到总变差的正下界 $1-e^{-1/8}$ 与上界 $\sqrt{2(1-e^{-1/8})}$，但并不确定一个精确的总变差极限数。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+在 $0<x<n^{1/\kappa}$ 时，每个读数不超过 $b(1-x/n^{1/\kappa})$ 的概率是 $1-x^\kappa/n$，独立相乘即给最大值公式。故缩放后的正差值极限生存函数为 $e^{-x^\kappa}$（$x\ge0$）；$\kappa=1$ 时即率一指数。$\kappa=3$ 时最大值的误差尺度是 $n^{-1/3}$，比两点区分的 $n^{-1/2}$ 慢。观察最大值当然能提供端点信息，却没有全部用到密度在旧支持内的变化。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+$X/b$ 的密度是 $\kappa(1-x)^{\kappa-1}$（$0<x<1$），由 Beta 积分均值 $1/(\kappa+1)$、方差 $\kappa/[(\kappa+1)^2(\kappa+2)]$。因此 $\widehat b$ 无偏且 $\operatorname{Var}(\widehat b)=b^2\kappa/[n(\kappa+2)]$。在 $\kappa>2$ 时，这比信息逆多
+$$
+ \frac{b^2}{n}\left[\frac{\kappa}{\kappa+2}-\frac{\kappa-2}{\kappa}\right]
+    =\frac{4b^2}{n\kappa(\kappa+2)}>0 .
+$$
+样本均值可以在该区间达到正确的速率，但它没有达到对应的信息常数。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+将小端点 $b(1-\delta)$ 当作旧端点，原来的 $b$ 当作新端点；总距离对交换两律不变。比例移动是 $\delta'=b/[b(1-\delta)]-1=\delta/(1-\delta)>0$，且 $\delta'/\delta\to1$。因此 $\delta'^\kappa$、$\delta'^2$ 分别与 $\delta^\kappa$、$\delta^2$ 渐近相同，临界项还用 $\log(1/\delta')/\log(1/\delta)\to1$。三个首项连同系数均不变，只是原式中出现新增密度的那一薄段如今落在另一份分布的支持内。
+
+</div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+在二地点情形 $\theta(D)=1.3$，且 $\theta(\{i\})=1$。由（30.4）得到两个单点权重 $w_{\{1\}}=w_{\{2\}}=1.3-1=0.3$，再由总权重和为 $1.3$ 得 $w_{\{1,2\}}=0.7$。三个权重非负，且每个地点的相关权重和为一，故确为可实现的系数表。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+由（30.5），下端为 $\max(1.8,3(1.8)-3)=2.4$，上端为 $2(1.8)-1=2.6$。取 $\theta_{123}=2.6$，三个单点权重都为 $2.6-1.8=0.8$，三个双点权重都为 $2(1.8)-2.6-1=0$，三点权重为 $2.6+3-5.4=0.2$。每点所含权重之和为一。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+对每个非空 $A$，设 $g_A(S)=1_{\{A\cap S\ne\varnothing\}}$。若它不同时与 $S,T$ 相交，不等式 $g_A(S)+g_A(T)\ge g_A(S\cup T)+g_A(S\cap T)$ 取等号；若同时相交，左侧为二，右侧至多二。乘以非负权重求和即得次模性。如果 $S,T$ 不相交，$\theta(S\cap T)=0$，而 $g_A(S)+g_A(T)-g_A(S\cup T)$ 正好等于 $A$ 同时与两集合相交的指示函数，因此所问差值是覆盖两集合各至少一处的权重总量。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+（30.5）的下界至少为 $\theta_{23}=1.6$，上界不超过 $\theta_{12}+\theta_{13}-1=1.2$。下界高于上界，不存在可行的 $\theta_{123}$。这些双点值各自都位于 $[1,2]$，但不能由同一个三地点极值模型同时实现。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+全部权重总和等于 $\theta(D)=1$；对每个地点 $i$，包含它的权重和也等于单点系数一。二者之差 $\sum_{A:i\notin A}w_A=0$，由非负性，所有不包含 $i$ 的权重均为零。对所有 $i$ 应用该结论，唯一可能的非零权重即 $w_D=1$。同一门槛下，整体未超概率和任一地点未超概率相等，故某处未超但别处越界的事件概率为零。越界集合只有空集与全体集合两种具有正概率的模式。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+由独立性，两处都超越 $u$ 的概率为 $(1-e^{-1/u})^2=u^{-2}+O(u^{-3})$，因为单点越界概率为 $u^{-1}+O(u^{-2})$。乘以 $u$ 后趋零，故双点覆盖权重为零；这与独立模型只有两个单点权重各一的表示一致。有限门槛下两个独立地点仍有正概率共同越界。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+完全同步时所有地点共享同一个随机变量，所以只要至少一处越界，三处都越界，条件概率恰为一。独立模型下条件概率为 $(1-e^{-1/u})^3/(1-e^{-3/u})$，分子渐近 $u^{-3}$、分母渐近 $3/u$，因此条件概率渐近 $1/(3u^2)$ 并趋零。独立模型的全体集合权重为零，符合（31.3）。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+对 $u_n=n^{2/5}$，有 $u_n\to\infty$、$n/u_n=n^{3/5}\to\infty$、$n/u_n^3=n^{-1/5}\to0$，均成立。权重的一阶偏差是 $O(n^{-2/5})$，典型正态波动尺度为 $\sqrt{u_n/n}=n^{-3/10}$，偏差更小。对 $u_n=n^{9/10}$，三个条件也成立，因为 $n/u_n=n^{1/10}\to\infty$、$n/u_n^3=n^{-17/10}\to0$，但预期越界数增长明显慢，误差标准差仅按 $n^{-1/20}$ 下降。满足定理条件并不意味所有合法阈值的方差表现相同。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+单点系数都为一，联合地点系数为 $3/2$，所以（31.5）的两个边缘方差为 $u^2(e^{1/u}-1)=4(e^{1/2}-1)$。协方差为 $4(e^{(1+1-3/2)/2}-1)=4(e^{1/4}-1)$。两估计共享同一组向量观测，不应将其协方差设成零；若已知单位边际并直接在计算中固定单点系数为一，则这些单点参数本身不再估计，也不再有对应的抽样波动。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+合法权重为 $(1-c,1-c,c)$，故平方距离为 $(0.2-c)^2+(0.6-c)^2+(c-0.5)^2$。该严格凸二次函数的最小点是三个中心 $0.2,0.6,0.5$ 的平均值 $c=(0.2+0.6+0.5)/3=13/30$，位于合法区间 $[0,1]$ 内。于是最近可行权重为 $(17/30,17/30,13/30)$，两单点边际归一条件都恰好满足。
+
+</div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+$Q(u)=u$，所以 $b_r=\int_0^1u^{r+1}du=1/(r+2)$，前三依次为 $1/2,1/3,1/4$。$\ell_1=1/2$、$\ell_2=2/3-1/2=1/6$、$\ell_3=6/4-6/3+1/2=0$，故 $\tau_3=0$。虽然支持有界且对称，不必由此推断它属于 GEV 族。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+由定理 32.5 的 Gumbel 公式，$\ell_1=2\gamma$，$\ell_2=2\log2$，$\ell_3=2(2\log3-3\log2)$。比率为 $2\log3/\log2-3$（约 $0.170$），尺度二在比率中抵消。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$\xi=1/2$ 时分位表达含 $V^{-1/2}$，一阶积分在零附近可积，但平方的 $V^{-1}$ 不可积，故均值存在、方差无限。用 $\Gamma(1/2)=\sqrt\pi$，
+$$
+ \ell_1=\mu+2\sigma(\sqrt\pi-1),\quad
+ \ell_2=2\sigma\sqrt\pi(\sqrt2-1),\quad
+ \tau_3=2\frac{\sqrt3-1}{\sqrt2-1}-3.
+$$
+这些 L 矩仍然有限，因为只需一阶绝对矩。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+Gumbel 的 $\tau_3(0)=2\log3/\log2-3>0$，因为 $3^2=9>2^3=8$。定理 32.6 证明该函数严格递增、左端极限 $-1$，所以零偏度对应唯一负形状。例题 32.8 给 $\tau_3(-1)=-1/3<0$，故根在 $(-1,0)$。每次取中点，若偏度为正则保留左半区，否则保留右半区；凭连续严格单调，二分区间长度趋零，唯一根被夹出。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+$\tau_3=-1/3$，由例题 32.8 及严格单调性，唯一形状为 $\xi=-1$。此时 $\ell_2=\sigma/2=3$ 得 $\sigma=6$，$\ell_1=\mu=8$，有限上端点 $\mu+\sigma=14$。第三项自动为 $-\sigma/6=-1$，恰与给定矩一致。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+$n=3$，$\hat b_0=(1+2+5)/3=8/3$、$\hat b_1=(0\cdot1+1\cdot2+2\cdot5)/6=2$、$\hat b_2=5/3$。故 $\hat\ell_1=8/3$、$\hat\ell_2=4-8/3=4/3$、$\hat\ell_3=10-12+8/3=2/3$，偏度为 $1/2$。成对核给 $(|2-1|+|5-1|+|5-2|)/6=4/3$；三样本核 $(5-2\cdot2+1)/3=2/3$，两者一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+例题 33.7 给 $\psi_0(x)=x-1/2$、$\psi_1(x)=x^2/2-1/6$。逐项积分：
+$$
+ \int_0^1(x-1/2)^2dx=1/12,\quad
+ \int_0^1(x^2/2-1/6)^2dx=1/45,\quad
+ \int_0^1(x-1/2)(x^2/2-1/6)dx=1/24.
+$$
+所以两维协方差矩阵为 $\begin{pmatrix}1/12&1/24\\1/24&1/45\end{pmatrix}$。这里是乘 $\sqrt n$ 后的极限协方差，原估计协方差近似需再除以 $n$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$\tau_3=0,\ell_2=1/6$。由例题 33.7，$\psi_2=(2+x^3)/3-3/4=x^3/3-1/12$，故 $\phi_3=6\psi_2-6\psi_1+\psi_0=2x^3-3x^2+x$。平方积分为
+$$
+ \int_0^1(2x^3-3x^2+x)^2\,dx
+ =4/7-12/6+13/5-6/4+1/3=1/210.
+$$
+比率的一阶主项是 $\phi_3/\ell_2=6\phi_3$，故根号尺度渐近方差 $36/210=6/35$。此处只是 L 偏度推断，没有假定该均匀总体是 GEV。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+$\xi=3/4<1$，绝对一阶矩存在，所以定理 33.4 保证三个样本 L 矩及矩匹配参数一致。但 $2\xi=3/2>1$，由指数变量的小值幂积分看，$X$ 的二阶矩发散；定理 33.5 需要平方可积核，不能直接套用，也不能据一致性断言正常根号速度和高斯置信区间。需另研究重尾投影或别的估计规则。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+变换为 $y=2x+10$，排序不变。按照（33.1）或（33.2），$\hat b_r$ 变为 $2\hat b_r+10/(r+1)$。代入三个线性组合得到 $\hat\ell_1\mapsto2\hat\ell_1+10$、$\hat\ell_2\mapsto2\hat\ell_2$、$\hat\ell_3\mapsto2\hat\ell_3$，所以 $\hat\tau_3$ 不变。按唯一恢复公式，$\hat\xi$ 不变、$\hat\sigma$ 乘二、$\hat\mu$ 变为 $2\hat\mu+10$。这正是 GEV 分位函数作同一正仿射变换的参数关系。
+
+</div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+三个间距为 $E_j=j\log(X_{(n-j+1)}/X_{(n-j)})$（$j=1,2,3$）。由定理 34.1，它们独立同分布为均值 $\gamma$ 的指数变量。门槛的基准对数为 $\sum_{j=4}^n E_j/j$，由独立间距结构也独立于前三个间距。取指数并乘 $x_0$ 不改变此独立性。由（34.2），$H_3=(E_1+E_2+E_3)/3$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+由（34.3），$\operatorname{Var}(H_{10})=4/10=2/5$，$\operatorname{Var}(H_{40})=4/40=1/10$，协方差 $1/10$，相关系数 $\sqrt{10/40}=1/2$。差的方差为 $2/5+1/10-2(1/10)=3/10$。不能只将两方差直接相加。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+由（34.4），$H_1/H_5=5U$，其中 $U\sim\operatorname{Beta}(1,4)$，其生存函数为 $(1-u)^4$（$0\le u\le1$）。因此所求概率为 $\mathbb P(U>2/5)=(3/5)^4=81/625$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$(S_1/S_3,S_2/S_3)$ 与两个独立均匀变量的升序最小、最大值同分布。最小值大于 $1/4$ 且最大值小于 $3/4$ 恰是两个原变量都落入区间 $(1/4,3/4)$。故所求概率为 $(1/2)^2=1/4$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+沿用 $S=E_1+E_2,U=E_1/S$。若 $U<1/2$，估计为 $SU$；否则为 $S/2$。$S,U$ 独立，$\mathbb E S=2\gamma$，$U$ 均匀。因此
+
+$$
+ \mathbb E H_{\rm selected}
+ =2\gamma\left(\int_0^{1/2}u\,du+
+                \int_{1/2}^1\tfrac12\,du\right)
+ =2\gamma(1/8+1/4)=3\gamma/4.
+$$
+
+此次选择产生下偏，即使被选的每个候选在固定门槛时都无偏。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+单间距似然比为 $(1/2)e^E$。候选真速率为二时新间距密度 $2e^{-2e}$（$e>0$），且与前面的间距独立，故其条件期望为 $\int_0^\infty(1/2)e^e\,2e^{-2e}\,de=\int_0^\infty e^{-e}\,de=1$。即使比值可以很大，其条件平均仍恰为一。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+代入（35.1），$\Gamma(k+a)=\Gamma(3)=2$，$\Gamma(a)=1$，因此
+
+$$
+ M_2(1)=\frac{2e^3}{4^3}=\frac{e^3}{32}.
+$$
+
+它小于一，更小于当前阈值 $1/\alpha=10$，因此候选速率一仍属于 $C_2^\lambda$（对应候选尾指数一也仍属于 $C_2^\gamma$）。这里检查的是当前集合，而非之前所有集合的交集。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+由（35.2），导数为 $2-4/\lambda_0$，二阶导数为 $4/\lambda_0^2>0$，故最小点为 $\lambda_0=2$。这恰是指数样本的似然最大点，所以每个替代速率相对于它的似然比不超过一，混合也不超过一。由于 $\alpha<1$，阈值严格大于一，故该点必在当前置信集合内。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+两个速率集合的交集为 $(1,2)$，对应尾指数为 $(1/2,1)$。单独先取倒数则两尾指数集合为 $(1/2,2)$ 与 $(1/3,1)$，交集仍为 $(1/2,1)$。正数倒数映射是一一对应，故其像与集合交运算可交换。若两个集合由同一置信序列在同时好事件上构造，交集仍包含真值，因而保持原全路径覆盖保证；若它们仅是各自孤立的置信区间，就不能直接得到这一结论。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+可积鞅的固定线性组合仍为鞅，平均后非负且初值一。因此由定理 35.3，对它仍有全路径越界概率不超过 $\alpha$。若使用最大值，则其全路径越界事件是两个单独越界事件的并。由并集上界，其概率最多为 $\min(1,2\alpha)$，不能从两条单独上界直接得到 $\alpha$。若使用更严格阈值 $2/\alpha$，分别应用单个鞅的界后可以重新获得总错误概率不超过 $\alpha$。
+
+</div>

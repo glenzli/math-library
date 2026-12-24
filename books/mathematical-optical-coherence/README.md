@@ -22,6 +22,14 @@
 14. [从随机曝光到光子计数：几何模与泊松极限](14_photocount_generating_functions_and_split_detectors.md)
 15. [相干位移、总曝光与带符号协方差](15_displaced_gaussian_energy_and_signed_intensity_covariances.md)
 16. [位移光计数的极点与本底歧义](16_displaced_photocount_poles_and_background_aliases.md)
+17. [哪一些光计数分布，根本不可能来自随机泊松曝光](17_mixed_poisson_moment_tests_and_count_law_characterization.md)
+18. [纯损失与暗计数，怎样改变混合泊松的判断](18_thinning_dark_counts_and_factorial_witnesses.md)
+19. [两条闭合相位共用一条基线，误差就不独立](19_correlated_closure_phase_noise_and_profiled_likelihood.md)
+20. [闭合振幅为什么通常要四条边，而不是一只三角形](20_closure_amplitudes_unsigned_incidence_and_gauge.md)
+21. [三点相干圆盘与闭合相位可行域](21_triangle_coherence_disk_and_closure_phase_feasibility.md)
+22. [树状相干的最大行列式补全与稀疏逆矩阵](22_tree_coherence_completion_and_sparse_inverse.md)
+23. [相交相干团块的拼接、行列式和逆矩阵](23_clique_separator_coherence_completion_and_sparse_precision.md)
+24. [四点闭环的相干圆盘交集与闭合相位](24_four_cycle_coherence_disk_intersection_and_closure_phase.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -32,3 +40,7 @@
 先掌握复振幅的平均与可见度，再比较频谱造成的时间相干和光源形状造成的空间相干。第四章用相干矩阵整理多点观测；第五章区分复振幅与强度的成像传递，第六章用高斯四阶矩解释强度相关和曝光平均。第七章用闭环乘积区分光路相位和源相位，第八章从高斯六阶矩读出三路强度中的闭合信息及其符号限制。第九、十章从有限矩阵转到连续相干算子，计算 Gaussian–Schell 光斑的首模占比及有效模态数。
 
 第十五章加入确定相干振幅并计算各路曝光协方差；第十六章用极点分开随机模态与相干能量，标出未知计数本底的歧义。
+
+第十九章用基线协方差核对闭合相位与消去台站误差的加权拟合；第二十章用无符号关联矩阵刻画闭合振幅、二分分量和奇环组合。
+
+第二十一章推导第三条相干边的精确可行圆盘与闭合相位锐界；第二十二章证明树状边资料的唯一最大行列式补全及其局部逆矩阵。

@@ -139,6 +139,56 @@
       "title": "第二十五章　双微分势与紧 Kähler 流形的形式性"
     },
     {
+      "id": "harmonic-lefschetz-strings-and-hard-lefschetz",
+      "file": "26_harmonic_lefschetz_strings_and_hard_lefschetz.md",
+      "title": "第二十六章　为什么乘一幂 Kähler 类能跨过中间次数"
+    },
+    {
+      "id": "kahler-surface-hodge-star-and-intersection-signature",
+      "file": "27_kahler_surface_hodge_star_and_intersection_signature.md",
+      "title": "第二十七章　正的 Kähler 方向和负的原始方向"
+    },
+    {
+      "id": "hodge-green-forms-and-boundary-conditions",
+      "file": "28_hodge_green_forms_and_boundary_conditions.md",
+      "title": "第二十八章　有边界时，哪两种条件能让 Hodge 能量不从边沿漏走"
+    },
+    {
+      "id": "planar-harmonic-forms-and-capacitance-periods",
+      "file": "29_planar_harmonic_forms_and_capacitance_periods.md",
+      "title": "第二十九章　给每个孔通一个电位，能否读出所有调和环流"
+    },
+    {
+      "id": "conformal-capacity-of-eccentric-annuli",
+      "file": "30_conformal_capacity_of_eccentric_annuli.md",
+      "title": "第三十章　把环形区域的孔往边上挪，容量为什么会变大"
+    },
+    {
+      "id": "near-contact-gap-and-capacity-asymptotics",
+      "file": "31_near_contact_gap_and_capacity_asymptotics.md",
+      "title": "第三十一章　两条边界快碰到时，漏过窄缝的能量有多少"
+    },
+    {
+      "id": "chern-weil-curvature-traces-and-transgression",
+      "file": "32_chern_weil_curvature_traces_and_transgression.md",
+      "title": "第三十二章　联络可以换，曲率的迹怎么还代表同一个类"
+    },
+    {
+      "id": "chern-simons-gauge-change-and-su2-degree",
+      "file": "33_chern_simons_gauge_change_and_su2_degree.md",
+      "title": "第三十三章　同为平坦联络，三维的 Chern–Simons 积分为什么能差一个整数"
+    },
+    {
+      "id": "angular-linking-degrees-and-transverse-fillings",
+      "file": "34_angular_linking_degrees_and_transverse_fillings.md",
+      "title": "第三十四章　两张互不相碰的子流形，怎样用方向图的度数读出链接"
+    },
+    {
+      "id": "linking-forms-by-fiber-integration-and-meridians",
+      "file": "35_linking_forms_by_fiber_integration_and_meridians.md",
+      "title": "第三十五章　沿一张子流形做纤维积分，怎样得到其补空间里的链接形式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

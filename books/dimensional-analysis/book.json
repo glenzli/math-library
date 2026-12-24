@@ -89,6 +89,46 @@
       "title": "第十五章　振幅会反过来调频：弱 Duffing 响应的三条支路"
     },
     {
+      "id": "internal-resonance-and-two-mode-averaging",
+      "file": "16_internal_resonance_and_two_mode_averaging.md",
+      "title": "第十六章　两只自由振子恰成倍频，快振动为什么还能慢慢传递能量"
+    },
+    {
+      "id": "modal-exchange-turning-points-and-detuning-limits",
+      "file": "17_modal_exchange_turning_points_and_detuning_limits.md",
+      "title": "第十七章　能量搬到另一支时，什么时候搬得完，什么时候会折回来"
+    },
+    {
+      "id": "dynamic-saddle-node-scaling-and-airy-delay",
+      "file": "18_dynamic_saddle_node_scaling_and_airy_delay.md",
+      "title": "第十八章　慢扫鞍结的尺度与 Airy 延迟"
+    },
+    {
+      "id": "finite-entry-airy-selection-and-threshold-exit",
+      "file": "19_finite_entry_airy_selection_and_threshold_exit.md",
+      "title": "第十九章　有限初值如何选中 Airy 支，有限阈值何时跨过"
+    },
+    {
+      "id": "discrete-scaling-and-log-periodic-corrections",
+      "file": "20_discrete_scaling_and_log_periodic_corrections.md",
+      "title": "第二十章　若规律只在某个固定缩放倍率下重现，还能断言它是纯幂律吗"
+    },
+    {
+      "id": "regular-variation-and-integral-scaling-thresholds",
+      "file": "21_regular_variation_and_integral_scaling_thresholds.md",
+      "title": "第二十一章　响应只有渐近幂律比例，累积量的指数还能怎样推导"
+    },
+    {
+      "id": "regular-variation-inverse-scales-and-composition",
+      "file": "22_regular_variation_inverse_scales_and_composition.md",
+      "title": "第二十二章　由目标响应反求尺度：正则变动的反函数与复合律"
+    },
+    {
+      "id": "regular-variation-convolution-beta-and-laplace-abelian",
+      "file": "23_regular_variation_convolution_beta_and_laplace_abelian.md",
+      "title": "第二十三章　两个渐近响应的卷积与 Laplace 变换常数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

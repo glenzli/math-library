@@ -109,6 +109,126 @@
       "title": "第十九章　用一串逐层变小的球面读完四点上同调"
     },
     {
+      "id": "centered-gram-shape-orbits-and-orientation",
+      "file": "20_centered_gram_shape_orbits_and_orientation.md",
+      "title": "第二十章　点云去掉位置和大小后，什么数据能确定形状"
+    },
+    {
+      "id": "orthogonal-procrustes-shape-metric-and-complex-quotient",
+      "file": "21_orthogonal_procrustes_shape_metric_and_complex_quotient.md",
+      "title": "第二十一章　最合适的整体对齐能有多近，镜像要多花多少代价"
+    },
+    {
+      "id": "horizontal-shape-geodesics-and-collision-avoidance",
+      "file": "22_horizontal_shape_geodesics_and_collision_avoidance.md",
+      "title": "第二十二章　两个平面形状之间，最短的变化会不会穿过碰撞"
+    },
+    {
+      "id": "unlabeled-triangle-shape-sphere-and-cone-points",
+      "file": "23_unlabeled_triangle_shape_sphere_and_cone_points.md",
+      "title": "第二十三章　不记三角形的顶点编号，形状球上会出现哪些尖点"
+    },
+    {
+      "id": "four-planar-shapes-and-collision-line-arrangement",
+      "file": "24_four_planar_shapes_and_collision_line_arrangement.md",
+      "title": "第二十四章　四个平面点的形状，删碰撞后还剩多少洞"
+    },
+    {
+      "id": "unlabeled-four-shapes-and-local-orbifold-types",
+      "file": "25_unlabeled_four_shapes_and_local_orbifold_types.md",
+      "title": "第二十五章　忘掉四个标签后，哪些形状真的留下锥点"
+    },
+    {
+      "id": "normalized-planar-shapes-and-integral-cohomology",
+      "file": "26_normalized_planar_shapes_and_integral_cohomology.md",
+      "title": "第二十六章　固定两枚标记以后，平面形状还剩多少种绕行"
+    },
+    {
+      "id": "rotation-strata-and-prime-order-shape-links",
+      "file": "27_rotation_strata_and_prime_order_shape_links.md",
+      "title": "第二十七章　有旋转对称的形状，附近究竟是不是普通空间"
+    },
+    {
+      "id": "spherical-two-point-configuration-and-deleted-product",
+      "file": "28_spherical_two_point_configuration_and_deleted_product.md",
+      "title": "第二十八章　球面上的两点一起挪，忘掉先后为什么得到射影空间"
+    },
+    {
+      "id": "diagonal-thom-gysin-and-two-point-cohomology",
+      "file": "29_diagonal_thom_gysin_and_two_point_cohomology.md",
+      "title": "第二十九章　从流形的平方删掉对角线，会在哪些上同调里增加关系"
+    },
+    {
+      "id": "projective-pairs-and-equivariant-polar-retraction",
+      "file": "30_projective_pairs_and_equivariant_polar_retraction.md",
+      "title": "第三十章　把两条射影直线正交化时，为什么不必先选第一条"
+    },
+    {
+      "id": "projective-two-point-braid-groups-from-stiefel-covers",
+      "file": "31_projective_two_point_braid_groups_from_stiefel_covers.md",
+      "title": "第三十一章　射影平面的双点辫群为什么比高维时大一倍"
+    },
+    {
+      "id": "two-hard-disks-rectangular-displacement-retraction",
+      "file": "32_two_hard_disks_rectangular_displacement_retraction.md",
+      "title": "第三十二章　两个有体积的圆盘，为什么在长方框里可能有四块构型空间"
+    },
+    {
+      "id": "hard-disk-strip-chambers-and-exchange-threshold",
+      "file": "33_hard_disk_strip_chambers_and_exchange_threshold.md",
+      "title": "第三十三章　狭长框里许多圆盘排成一列，多宽才允许交换次序"
+    },
+    {
+      "id": "star-graph-two-particles-and-bipartite-double-cover",
+      "file": "34_star_graph_two_particles_and_bipartite_double_cover.md",
+      "title": "第三十四章　一根树枝都没有闭路，两枚粒子为什么还能换位"
+    },
+    {
+      "id": "star-graph-clearance-threshold-and-long-arms",
+      "file": "35_star_graph_clearance_threshold_and_long_arms.md",
+      "title": "第三十五章　要求两枚粒子留出间距，几条足够长的枝才允许交换"
+    },
+    {
+      "id": "two-particle-graph-discretization-and-euler-count",
+      "file": "36_two_particle_graph_discretization_and_euler_count.md",
+      "title": "第三十六章　图上两点的连续移动，怎样缩成有限个方格而不丢失换位"
+    },
+    {
+      "id": "tree-two-particle-collapse-and-braid-rank",
+      "file": "37_tree_two_particle_collapse_and_braid_rank.md",
+      "title": "第三十七章　树上的两枚粒子，每处岔路贡献多少独立的绕行"
+    },
+    {
+      "id": "star-graph-many-particles-and-good-cover-nerve",
+      "file": "38_star_graph_many_particles_and_good_cover_nerve.md",
+      "title": "第三十八章　星形树上的许多粒子，为什么仍能把构型空间画成一张图"
+    },
+    {
+      "id": "star-graph-ordered-cover-and-pure-braid-rank",
+      "file": "39_star_graph_ordered_cover_and_pure_braid_rank.md",
+      "title": "第三十九章　给星形树上的粒子逐个编号，闭路还能换出哪些排列"
+    },
+    {
+      "id": "graph-configuration-cube-complexes-and-flag-links",
+      "file": "40_graph_configuration_cube_complexes_and_flag_links.md",
+      "title": "第四十章　图上的许多粒子同时移动，构型立方体为什么具有非正曲率"
+    },
+    {
+      "id": "graph-braid-raag-embedding-and-independent-exchange-loops",
+      "file": "41_graph_braid_raag_embedding_and_independent_exchange_loops.md",
+      "title": "第四十一章　用底图的边给移动写字母，怎样识别独立的粒子交换闭路"
+    },
+    {
+      "id": "graph-configuration-cells-matching-and-euler-polynomial",
+      "file": "42_graph_configuration_cells_matching_and_euler_polynomial.md",
+      "title": "第四十二章　同时移动的粒子占据互不相交的边，怎样用匹配多项式数构型空间的欧拉特征"
+    },
+    {
+      "id": "graph-configuration-long-corridors-and-euler-series",
+      "file": "43_graph_configuration_long_corridors_and_euler_series.md",
+      "title": "第四十三章　每条图边拉长成为足够长的走廊后，构型的欧拉特征为什么只看顶点度数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

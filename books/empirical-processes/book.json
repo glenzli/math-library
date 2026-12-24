@@ -104,6 +104,66 @@
       "title": "第十八章　坐标数随样本增长时，怎样同时校准最大的误差"
     },
     {
+      "id": "indexed-hoeffding-projection-and-degenerate-tails",
+      "file": "19_indexed_hoeffding_projection_and_degenerate_tails.md",
+      "title": "第十九章　同一条记录被反复配对，哪些误差还算独立"
+    },
+    {
+      "id": "u-quantile-inversion-and-degenerate-limits",
+      "file": "20_u_quantile_inversion_and_degenerate_limits.md",
+      "title": "第二十章　从成对读数取分位数，何时不是平方根速度"
+    },
+    {
+      "id": "empirical-wasserstein-on-the-line-and-heavy-tails",
+      "file": "21_empirical_wasserstein_on_the_line_and_heavy_tails.md",
+      "title": "第二十一章　一维经验分布的搬运距离，尾部怎样拖慢收敛"
+    },
+    {
+      "id": "dyadic-empirical-transport-and-dimension-rates",
+      "file": "22_dyadic_empirical_transport_and_dimension_rates.md",
+      "title": "第二十二章　把样本装进多尺度格子：高维经验搬运的维数代价"
+    },
+    {
+      "id": "m-dependent-empirical-clt-and-block-covariance",
+      "file": "23_m_dependent_empirical_clt_and_block_covariance.md",
+      "title": "第二十三章　相邻读数有关，整段均值的误差会多多少"
+    },
+    {
+      "id": "block-multiplier-and-moving-block-bootstrap",
+      "file": "24_block_multiplier_and_moving_block_bootstrap.md",
+      "title": "第二十四章　让重抽保留短期相依，怎样给多个阈值校准"
+    },
+    {
+      "id": "uniform-empirical-process-with-finite-dependence",
+      "file": "25_uniform_empirical_process_with_finite_dependence.md",
+      "title": "第二十五章　短程相依下，整条经验分布如何波动"
+    },
+    {
+      "id": "dependent-quantile-curve-and-inverted-bands",
+      "file": "26_dependent_quantile_curve_and_inverted_bands.md",
+      "title": "第二十六章　把相依分布的误差反演成整条分位线"
+    },
+    {
+      "id": "uniform-order-statistic-spacings-and-maximum-gap",
+      "file": "27_uniform_order_statistic_spacings_and_maximum_gap.md",
+      "title": "第二十七章　次序统计量之间的间距与最大空档"
+    },
+    {
+      "id": "greenwood-statistic-and-local-density-alternatives",
+      "file": "28_greenwood_statistic_and_local_density_alternatives.md",
+      "title": "第二十八章　平方间距、Greenwood 统计量与局部密度差异"
+    },
+    {
+      "id": "kernel-mean-discrepancy-and-gaussian-fourier-identification",
+      "file": "29_kernel_mean_discrepancy_and_gaussian_fourier_identification.md",
+      "title": "第二十九章　把两个经验分布比较成函数均值，核距离究竟能识别什么"
+    },
+    {
+      "id": "paired-kernel-mean-u-statistic-and-sign-randomization",
+      "file": "30_paired_kernel_mean_u_statistic_and_sign_randomization.md",
+      "title": "第三十章　核均值二次统计量什么时候退化，怎样用交换配对来检验"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

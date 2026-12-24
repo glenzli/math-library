@@ -826,3 +826,429 @@ $$
 **解。** $L_x=2\pi$ 时可以取 $k=1$、$\ell=0$，其 $s=1$ 落在习题 16.1 的增长区间。$L_x=\pi$ 时，所有非零纵向波数的模都不小于 $2$，所以 $s\ge4$，没有可增长的纵向模态。两种情况下两层位涡梯度都异号，因为 $|\beta|<2F|U|$；可见这个条件保证连续平面里能找到某个波数，但不保证指定周期域里有那个波数。
 
 </div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1。** $|m|^2=5,\ \mu=7,\ B=5+2=7$，故 $\omega=1(1-7/7)=0$。用 $k=A=1$ 代入（17.5），得 $\psi^*=-\sin(x+2y)/(7r)$。振幅为 $1/(7r)$，与地形的余弦相差四分之一周；这里的负号等价于正振幅乘 $\cos(x+2y+\pi/2)$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2。** $k=\ell=1,\ \mu=3,\ B=4,\ \omega=-1/3$。稳态的余弦系数为 $kU/(\mu\omega)=-1$，即 $\psi^*=-\cos(x+y)$。从零开始须加回初值为 $\cos(x+y)$ 的无阻尼齐次波，得
+$$
+\psi(x,y,t)=-\cos(x+y)+\cos(x+y+t/3).
+$$
+齐次部分的振幅恒为一，并一直改变相位，所以并不趋于定常解。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3。** 这些地形模态的 $k=0$，因此 $\omega_m=0$ 但 $ikU h_m/\mu_m=0$。对应方程只是 $\dot\psi_m=-r\psi_m$。从零出发保持为零；若初值非零，$r>0$ 时衰减，$r=0$ 时维持初值。发生受迫共振还需要右侧确实有驱动，只有零频不够。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4。** 两方向为 $2\pi$ 周期时，$k,\ell$ 都是整数，且 $k^2+\ell^2=5,k\ne0$。故波矢是 $(\pm1,\pm2)$ 与 $(\pm2,\pm1)$，符号独立选择，共八个。$x$ 周期为 $\pi$ 时，只能取偶数 $k$，剩下 $(\pm2,\pm1)$ 四个。它们只是可共振的波矢；地形 Fourier 系数不为零时才真的受迫。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5。** 两个波矢的平方半径均为五，$\mu=7,\omega=0$，所以 $\psi_t=h_x/7$。写 $\theta_1=x+2y,\theta_2=2x+y$，从零出发为
+$$
+\psi=-\frac t7(\sin\theta_1+2a\sin\theta_2).
+$$
+因为两个模态同 $\mu$，$q=-7\psi$，故 $J(\psi,q)=0$。但是 $\psi$ 不是 $h$ 的同一个常数倍；直接求导给 $J(\psi,h)=(3at/7)(2\cos\theta_2\sin\theta_1-\cos\theta_1\sin\theta_2)$，通常不为零。该解因此不能只凭等半径就称为含地形的完整非线性解。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1。** 对（17.5）求 $x$ 导数并乘 $A\cos\theta$，混合项平均为零，$\cos^2\theta$ 的平均为 $1/2$，故
+$$
+F_{\rm top}^*=-\frac{rk^2UA^2}{2\mu(r^2+\omega^2)}.
+$$
+另一方面 $q=-\mu\psi$，所以 $\mathcal E_*=(\mu/2)\langle(\psi^*)^2\rangle=k^2U^2A^2/[4\mu(r^2+\omega^2)]$。从而 $-U F_{\rm top}^*=2r\mathcal E_*$，输入与耗散平衡；这里 $U>0$，形阻取非正号。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2。** 对 $\cos x$，$k=1,\mu=1,\omega=0$；对应的两份 Fourier 系数都是 $1/2$，由（18.2）给 $1/(2r)$。对 $\cos(2x)$，$k=2,\mu=4,\omega=2(1-1/4)=3/2$，同样合并两份系数，得到 $r/[2(r^2+9/4)]$。第一项为 $1/r$ 阶，第二项为 $r$ 阶并趋于零。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3。** 共振时从零起步的系数是稳态系数乘 $1-e^{-rt}$，故能量比是 $(1-e^{-rt})^2$。振幅到一半要求 $e^{-rt}=1/2$，时间为 $\log 2/r$。固定 $t$ 时，振幅有有限的线性增长极限，能量也有限；阻尼耗散是 $2r\mathcal E(t)$，因此趋零而不是像已经到稳态的 $2r\mathcal E_*$ 那样增长。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4。** 全部积分为 $2\arctan(W/r)\to\pi$。若 $\delta\ge W$，剩余为零；若 $0<\delta<W$，其大小至多为 $2r\int_\delta^W\omega^{-2}\,d\omega=2r(1/\delta-1/W)\le 2r/\delta$。所以固定距离之外的频率不贡献极限面积。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5。** 因 $\omega^2/(r^2+\omega^2)=1-r^2/(r^2+\omega^2)$，积分是 $2r-2r^2\arctan(1/r)=2r+O(r^2)$。核的共振峰正乘上在零处以二次消失的权密度，极限权重 $\pi g(0)$ 为零；剩下的是量级 $r$ 的带外与过渡区共同贡献，不能拿峰高本身来估算。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+$\delta=1$、$m=1+i$，所以 $V(z)=(1-i)e^{(1+i)z}$。在表面是 $V(0)=1-i$；在 $z=-\pi/4$ 处是 $-\sqrt2\,i\,e^{-\pi/4}$。积分为 $M_S=2/(2i)=-i$。在该深度，表面向右四十五度的朝向再旋转四十五度，恰与输运同向；但输运依赖所有深度，量纲还比速度多一因子长度，因而不能把这个深度的读数当成净输运。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+方程、边界条件对旧解取复共轭后，恰为新方程及条件，因为 $T=2$ 是实数，而 $if$ 的共轭是 $-if$。唯一性给 $V_{\rm new}(z)=\overline{V_{\rm old}(z)}$。因此新表面速度为 $1+i$，新输运为 $i$；相对于沿东西的风，横向分量反号，东西分量及衰减深度不变。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+$V'(z)=T e^{mz}/(\rho\nu)$，所以耗散密度与 $e^{2z/\delta}$ 成正比。从 $-\infty$ 到 $-d$ 的积分与从 $-\infty$ 到零的积分之比是 $e^{-2d/\delta}$。取 $d=\delta\log 2$，比例是 $1/4$。练习 19.1 的总耗散为 $(4)\int_{-\infty}^0e^{2z}\,dz=2$，风对表面做功为 $\operatorname{Re}(2(1+i))=2$，两种算法一致。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+由 $\cosh w=1+w^2/2+w^4/24+O(w^6)$ 展开其倒数，得 $1-1/\cosh w=w^2/2-5w^4/24+O(w^6)$。代入 $w=mH$、$m^2=if/\nu$，整理成
+$$
+M_H=\frac{TH^2}{2\rho\nu}
+-\frac{5if\,TH^4}{24\rho\nu^2}+O(H^6).
+$$
+向东时 $T>0$ 为实数，$H^2$ 项纯实，沿东；第一项向南的分量是负虚部 $-5fTH^4/(24\rho\nu^2)$。浅层不是把半空间输运简单缩短，而是连方向也改了。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+在底面 $V_B(0)=-U_0$，与外流 $U_0$ 相加为零；在 $z>0$ 总速度为 $U_0(1-e^{-mz})$。底面作用在流体上的切应力为 $-\rho\nu U_0(1+i)/\delta$，有向西和向南分量。输运 $M_B=-(\delta/2)U_0+i(\delta/2)U_0$，有向西和向北分量。横向应力与横向输运不在同一侧，这不矛盾：首先底面牵引包含外法向符号，其次深度积分还受科氏力的转向约束。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+$\boldsymbol M_S=(0,-\tau_0\cos(ky)/(\rho f))$，所以 $w_S=(k\tau_0/(\rho f))\sin(ky)$。在 $0<y<\pi/k$ 上升，在 $\pi/k<y<2\pi/k$ 下沉，端点处为零。一个周期中正负面积相抵，也可由 $w_S=\partial_y(M_S)_y$ 及输运在两端相同看出；乘上任意固定纵向长度后，净竖直流量仍为零。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+$\boldsymbol M_S=(0,-\tau_0/(\rho f(y)))$，故
+$$
+w_S=\partial_y\!\left(-\frac{\tau_0}{\rho f(y)}\right)
+=\frac{\beta\tau_0}{\rho f(y)^2}>0.
+$$
+这不是风应力本身的旋度项，而是空间变化的 $f$ 让相同应力驱动的输运不同。只要不跨进推导失效的 $f=0$ 区域，平方分母不会使这个由东风与正 $\beta$ 共同决定的符号翻转。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+由 (20.1)，$w_S=\alpha/(\rho f)$ 为常数，面积积分是 $\alpha LW/(\rho f)$。沿逆时针边界的环量中，水平两边因 $dy=0$ 不贡献，左边因 $x=0$ 不贡献；右边从 $y=0$ 走向 $W$，贡献 $\int_0^W\alpha L/(\rho f)\,dy$，恰为同一值。若走反向，环量符号反转，不能在保持面法向朝上的同时改用反向边界。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+横向散度为零，涡度是 $\zeta_g=\Omega-(-\Omega)=2\Omega$，所以 $w_B=s\delta\Omega$。令这一刚体旋转型局部流动的初始涡度为 $2\Omega_0$，(20.5) 在无风且 $\beta=0$ 时给 $\dot\zeta=-r\zeta$，因此 $\zeta(t)=2\Omega_0e^{-rt}$。南北交换 $f_0$ 的符号时，同一涡度对应的 $w_B$ 反号，但乘到它前面的 $f_0$ 也反号，所以保持同一 $|f_0|$ 时衰减率不变。刚体旋转用作局部例子，不把它当成全平面有限能量解。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+空间因子为 $e^{ikx}$，故 $\widehat\psi=-\widehat\zeta/k^2$，把 (20.5) 写成 $\partial_t\widehat\zeta+(r-i\beta/k)\widehat\zeta=f_0A/H$。当 $(r,\beta)\ne(0,0)$ 时，这个非零波数的定常振幅为
+$$
+\widehat\zeta=\frac{f_0 A/H}{r-i\beta/k}.
+$$
+有阻尼且 $\beta=0$ 时振幅为正实数，涡度与外部上升速度同相。若 $r=0$ 而 $\beta\ne0$，定常振幅为纯虚数，余弦风驱动的定常涡度为相差四分之一周期的正弦型；无阻尼时一般初态还可带不衰减的自由波，不能保证向该定常解收敛。若两者同时为零，右端为非零常数，振幅线性增长，不存在定常解。
+
+</div>
+
+## 第二十一章
+
+[返回第二十一章](21_sverdrup_interior_transport_and_basin_compatibility.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 东、西边的外法向分别为 $e_x,-e_x$，法向速度分别为 $-\psi_y,\psi_y$；南、北边的外法向分别为 $-e_y,e_y$，法向速度分别为 $-\psi_x,\psi_x$。各边法向速度为零，就要求 $\psi$ 在该边的切向导数为零，因而在每条边上是常数。角点处连续，使两条相邻边的常数相同；四个角顺次连接，故全边界只有一个常数。将流函数减去此常数不改速度。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 无摩擦时 $\beta\psi_x=F_0\sin(\pi y/B)$，用 $\psi(L,y)=0$ 得
+$$
+\psi_{\rm in}(x,y)=\frac{F_0}{\beta}(x-L)\sin(\pi y/B).
+$$
+因此 $\int_0^L v\,dx=(F_0L/\beta)\sin(\pi y/B)>0$ 对所有内纬线成立。要把全盆净输运作成零，还缺少 $-(F_0L/\beta)\sin(\pi y/B)$ 的额外输运；在固定厚度 $H$ 的模型里，两个输运值同时再乘 $H$。无摩擦内区方程本身容不下这份返回量。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** $\cos(2\pi x/L)$ 经过整个 $x$ 区间恰有一周期，积分为零，所以满足 (21.4)。由东边值积分得
+$$
+\psi_{\rm in}(x,y)=\frac{F_0L}{2\pi\beta}
+      \sin(2\pi x/L)\sin(\pi y/B).
+$$
+第一正弦因子在 $x=0,L$ 为零，第二个在 $y=0,B$ 为零，所以四边全满足。该风型在同一纬线上已有正、负的输运部分互相抵消，不必由西边界额外补齐净输运。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 对几乎每个固定 $x$ 的截面，$\psi(x,\cdot)$ 有零边值，所以 $\|\psi\|_2\le (B/\pi)\|\partial_y\psi\|_2\le (B/\pi)\|\nabla\psi\|_2$。由 (21.5) 与 Cauchy–Schwarz，$r\|\nabla\psi\|_2^2\le (B/\pi)\|F\|_2\|\nabla\psi\|_2$。若后一个梯度范数为零，不等式已成立；否则可除去它，得到题设估计。这个上界随 $r\downarrow0$ 发散，未证明一致有界；不能据此将有摩擦的解直接传到无摩擦的边界条件。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 记 $w=\psi_1-\psi_2$。减去两弱方程后，以 $w$ 作测试函数，得到 $a_r(w,w)=-\int_\Omega(F_1-F_2)w$。偏移项 $\int w_x w$ 为零，因为 $w$ 两侧均取零，故左边正好为 $r\|\nabla w\|_2^2$。若风型相同，右边为零，且 $r>0$，于是 $w$ 梯度为零、边值为零，$w=0$。这直接说明不存在同一风型的两份不同解。
+
+</div>
+
+## 第二十二章
+
+[返回第二十二章](22_stommel_western_boundary_layer_and_dissipation.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 令 $\widetilde X(x')=X(L-x')$，则 $X'=-\widetilde X'$、$X''=\widetilde X''$，变换后参数从 $\beta<0$ 变成 $-\beta>0$。由于风源与 $x$ 无关，右端不变，两端仍取零。因此快变层位于新坐标的 $x'=0$，亦即原坐标的东岸 $x=L$，其厚度尺度为 $r/(-\beta)=r/|\beta|$。这只是给定模型反号后的数学结果，并不附加海洋中 $\beta$ 必须实际反号的假设。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 因 $v=\psi_x$，积分正好是 $\psi_r(c\delta,y)-\psi_r(0,y)=X_r(c\delta)\sin(ky)$。由 (22.3)，其极限为 $-A(1-e^{-c})\sin(ky)$。西岸总的补偿量为 $-A\sin(ky)$，所以达到一半要求 $1-e^{-c}=1/2$，即 $c=\log2$。对应原来坐标的离岸距离是约 $\delta\log2$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 从 (21.5) 出发，因 $X_r$ 一致有界且向 $(F_0/\beta)(x-L)$ 逐点收敛（$x=0$ 除外），
+$$
+-\int_\Omega F\psi_r
+\longrightarrow
+-\frac{F_0^2}{\beta}
+\left(\int_0^L(x-L)\,dx\right)
+\left(\int_0^B\sin^2(ky)\,dy\right)
+=\frac{F_0^2L^2B}{4\beta}.
+$$
+若将 $\psi_{\rm in}$ 直接代入 $r\int|\nabla\psi|^2$，梯度平方有固定的有限积分，乘 $r$ 后趋于零。原模型的极限不是把内区剖面代进二次耗散就能得到：西岸窄层梯度较大，逐点取得的内区极限漏掉了这部分梯度能量。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 对 $x\ge a_0>0$，由定理 22.1，$X_r,X_r'$ 都一致有界，因此该子区内 $r|\nabla\psi_r|^2$ 的总积分趋于零。对连续权重 $\varphi=x/L$，式 (22.5) 右端只读取 $\varphi(0,y)=0$，所以加权耗散极限也为零。总体耗散非零与这两项并不冲突：耗散集中到了两个统计都不给权或不给范围的西岸。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 对任意固定正 $r$，西岸边值为零，故先让 $x$ 趋于零再让 $r$ 趋于零，结果是零。若先固定 $x>0$ 取小摩擦极限，则 $\psi_r\to(F_0/\beta)(x-L)\sin(ky)$；再让 $x$ 向西岸趋零，得到非零的 $-A\sin(ky)$。失掉的是西岸的零流函数条件，内区极限已经保留了东岸条件；补足西岸的那段快变化只有在同时放大 $x/\delta$ 时才留在极限里。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章](23_munk_lateral_viscosity_and_two_boundary_layers.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 特征式为 $\lambda(\nu_h\lambda^3-\beta)=0$。当 $\beta>0$，非零根为 $1/\delta$ 和 $(-1/2\pm\mathrm i\sqrt3/2)/\delta$。正实根的模式可写成 $e^{(x-L)/\delta}$，从东往西衰减；一对负实部的根给 $e^{-x/(2\delta)}$ 乘正弦、余弦，从西往东衰减。将 $x$ 换成 $L-x$，四阶导数不变、一阶导数反号，相当于把 $\beta$ 反号。因风源与 $x$ 无关，两边的修正角色互换，长度尺度为 $(\nu_h/|\beta|)^{1/3}$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 乘 $X$ 后在 $[0,L]$ 积分。两次分部积分给
+$$
+\int_0^L X X''''\,dx
+ =[X X'''-X'X'']_0^L+\int_0^L (X'')^2\,dx .
+$$
+漂移项为 $-\beta[X^2]_0^L/2$。边值 $X=0$ 消去漂移项和乘 $X'''$ 的项，边值 $X'=0$ 再消去乘 $X''$ 的项，剩下 $\nu_h\int(X'')^2=0$。因此 $X$ 是仿射函数，零端值迫使它为零。这显示四个条件与四阶问题相容，而不是将四个条件硬塞给上一章的二阶问题。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 为抵消内区在西端的 $-aL$，余弦系数在极限中必须为 $P=aL$。可是只用 $P e^{-\xi/2}\cos(\gamma\xi)$ 时，其在 $\xi=0$ 的缩放导数为 $-P/2$，不等于零（若 $F_0\ne0$）。加入 $Q e^{-\xi/2}\sin(\gamma\xi)$ 后，它并不改变在零点的值，却使导数多出 $\gamma Q$。令 $-P/2+\gamma Q=0$，得到 $Q=P/(2\gamma)=aL/\sqrt3$，正是需要的第二种独立西层修正。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 当 $x=L-\delta\eta$，线性项是 $-a\delta\eta$，东层是 $E_\delta e^{-\eta}$，而西层连同其导数都按 $e^{-L/(2\delta)}$ 消失（在固定 $\eta$ 下）。由 (23.4)，$C_\delta/\delta\to a$、$E_\delta/\delta\to-a$，所以
+$$
+\frac{X(L-\delta\eta)}{\delta}\to a(1-\eta-e^{-\eta}),\qquad
+X'(L-\delta\eta)\to a(1-e^{-\eta}).
+$$
+速度在岸上仍为零，离开东层后回到 $a$；这里没有一股量级为 $1/\delta$ 的东岸回流。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 周期带的边界由两个不相连的圆周组成。无穿岸只要求两个边界分量上的流函数分别为常数，没有一个角点把它们的常数连起来。若东岸值减西岸值为 $J$，则对每个 $y$，$\int_0^L v(x,y)\,dx=\psi(L,y)-\psi(0,y)=J$，再乘定深厚度便是相应的输运。本章额外选 $J=0$，为了比较没有外加贯通流量的关合风驱回流；它不是由周期条件本身推出的。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章](24_munk_return_jet_and_viscous_dissipation.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 指数因子永不为零；括号首次为零时，$\gamma\xi$ 在第二象限并满足 $\tan(\gamma\xi)=-\sqrt3$，故 $\gamma\xi=2\pi/3$，即 $\xi=4\pi/(3\sqrt3)$。靠岸累积输运为 $X(\delta\xi)-X(0)$，极限是 $A(f(\xi)-1)$。在 $f$ 从零转负以后，这个累积值在方向不变时具有比 $-A$ 更大的绝对值；后续反向波瓣才把净回流量调回 $-A$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 用 $\sin^2 t=(1-\cos(2t))/2$，有
+$$
+\int_0^\infty (f')^2\,d\xi
+=\frac23\left(1-\frac{1}{1+4\gamma^2}\right)=\frac12,
+$$
+其中 $\int_0^\infty e^{-\xi}\cos(2\gamma\xi)\,d\xi=1/(1+4\gamma^2)$。这个数恰与 $\int (f'')^2$ 相同，但两份密度不相同，例如 $f'(0)=0$ 而 $f''(0)=-1$。底摩擦作用在一阶导数，水平黏性作用在二阶导数；极限平方积分中的同一个数，不足以把有限尺度的两种域内耗散等同起来。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 东层的二阶导数是 $E_\delta\delta^{-2}e^{(x-L)/\delta}$，故贡献精确为
+$$
+\nu_h B E_\delta^2\delta^{-4}\,\frac{\delta}{2}(1-e^{-2L/\delta})
+=\frac{\beta B E_\delta^2}{2}(1-e^{-2L/\delta}).
+$$
+因为 $E_\delta=O(\delta)$，这一项是 $O(\delta^2)$。东层能改变有限的速度，是一阶导数带来 $\delta^{-1}$ 的放大；它的流函数幅度本来就小，按黏性权重算二阶耗散时仍不足以保留有限总量。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 底摩擦的缩放速度为 $-Ae^{-\xi}$，岸上已经达到最大模 $|A|$。水平黏性给 $Af'$，岸上为零，最大模为 $|A|e^{-\pi/(3\sqrt3)}$，离岸位置为 $\delta\,2\pi/(3\sqrt3)$。两者采用同一 $\delta$ 后，实际速度的共同换算因子是 $1/\delta$，所以相对峰值和峰位的差别仍在；宽度相同并不意味着流速剖面相同。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 令 $D_0=\beta BA^2/2$。三个权重在西端的值分别为 $1,0,1$，由 (24.4) 得三个极限依次为 $D_0,0,D_0$。总量极限只说明最后留下多少；第二个权重几乎处处为正，却在岸边为零，因而它读到零，表明非零总量没有均匀留在海盆内，而是集中到西端。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章](25_mixed_western_layers_and_root_transition.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 由导数为零有 $\mu=3k^2$，代入三次式给 $-2k^3=1$，即 $k=-2^{-1/3}$，于是 $\mu=3\cdot 2^{-2/3}$。实系数三次式没有二次项，第三个根是 $-2k=2^{2/3}=p_*$。前两个相等的根从西向东衰减，第三个从东向西衰减；$\mu=3/\sqrt[3]{4}$ 正是 (25.5)。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** $\mu=0$ 时 $p=1$，故 $\alpha=1/2$、$\kappa=\sqrt3/2$。于是
+$$
+f(t)=e^{-t/2}\left(\cos(\sqrt3 t/2)+\frac1{\sqrt3}\sin(\sqrt3 t/2)\right),
+$$
+与第二十四章相同。第一瓣的速度在 $t=\pi/\kappa=2\pi/\sqrt3$ 变号，此时 $f=-e^{-\pi/\sqrt3}$，所以累计回流超过最终净量的比例为 $e^{-\pi/\sqrt3}$。前者是以 $\delta$ 为单位的离岸距离，后者是以净输运为单位的无量纲比例；速度反号时累计量恰取首个峰，但峰位并不是峰幅。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 在 $0<t<\pi/\kappa$，$|f'|$ 正比于 $e^{-\alpha t}\sin(\kappa t)$。求导可知极值满足 $\kappa\cos(\kappa t)=\alpha\sin(\kappa t)$，在这一区间恰有一个解
+$$
+t_{\rm pk}=\frac{\arctan(\kappa/\alpha)}{\kappa}.
+$$
+其两端速度均为零，故唯一内极值为峰。$p\uparrow p_*$ 时 $\arctan(\kappa/\alpha)\sim\kappa/\alpha$，于是峰位趋于 $1/\alpha_*=2/p_*$。重根剖面的 $|f'|$ 正比于 $t e^{-\alpha_*t}$，该函数恰在 $1/\alpha_*$ 取峰。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 由 $\kappa^2=1/p-p^2/4$ 和 $\mu=p^2-1/p$ 计算
+$$
+\frac{d\kappa^2}{d\mu}
+=\frac{-p^{-2}-p/2}{2p+p^{-2}}
+\ \longrightarrow\ -\frac13
+$$
+（最后一步用 $p_*^3=4$）。因此 $\kappa^2\sim(\mu_*-\mu)/3$，首个反号点满足 $t\sim\pi\sqrt{3/(\mu_*-\mu)}$。超量比例为 $e^{-\alpha\pi/\kappa}$，其对数是 $-(\sqrt3\alpha_*\pi+o(1))/\sqrt{\mu_*-\mu}$；除以任意固定正幂后的对数仍趋于负无穷，因为同一变量的对数发散慢于它的负半次幂。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 从有限盆系统第四式得 $E/\delta\to -a/p$，第三式得 $C/\delta\to a/p$，因为西层及其导数在 $t=R$ 的衰减快于 $\delta$。在 $x=L-\delta\eta_E$ 同样可忽略西层，即
+$$
+\frac{X(L-\delta\eta_E)}{\delta}\longrightarrow
+-a\eta_E+\frac ap(1-e^{-p\eta_E}),\qquad
+X'(L-\delta\eta_E)\longrightarrow a(1-e^{-p\eta_E}).
+$$
+这两个极限在 $\eta_E=0$ 都是零。东层幅度虽只有 $O(\delta)$，求导却带来 $1/\delta$，故它能让切向速度从内区斜率 $a$ 调整到零。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章](26_mixed_dissipation_and_no_slip_crossover.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 在有非零风源的情形，由 (26.2) 要求 $p^{-3}=1/2$，故 $p=\sqrt[3]2$ 且 $\mu=p^2-1/p=2^{-1/3}$。因 $\beta=\nu_h=1$，$\delta=1$，故 $r=\mu=2^{-1/3}$。此时 $p^3=2<4$，仍为共轭复根，速度有反向波瓣；要到 $p^3=4$、摩擦已占四分之三时才消失。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 代入 $\varphi(x)=x/L$ 得 $\varphi(0)=0$，所以两个仪器各自的极限都是零。取没有衰减的常权重 $\varphi\equiv1$ 时，两量之和却是 $\beta BA^2/2$，若 $A\ne0$ 就为正。区别在于第一个权重刚好在耗散集中到的西边界处不响应，不能用它推断有没有耗散。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 记 $K=bc/(b-c)$，微分 (26.3) 给
+$$
+\frac{\mu}{b}f''(v/b)=\mu K\left(\frac cb e^{-(c/b)v}-e^{-v}\right).
+$$
+其中 $\mu K\to1$、$c/b\to0$，第一项在整个 $v\ge0$ 都绝对不超过 $c/b$，故特别在任意有界区间一致趋于 $-e^{-v}$。在 $v=0$，(25.3) 直接给 $f''(0)=-1/p$，乘 $\mu/b$ 得 $-\mu/(bp)\to-1$，与极限相符。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** $p=2$ 时 $\mu=4-1/2=7/2$。由 $b+c=2$、$bc=1/2$ 得 $b=1+1/\sqrt2$、$c=1-1/\sqrt2$，从而
+$$
+t_{\rm pk}=\frac{\log(3+2\sqrt2)}{\sqrt2}\approx1.24645,\qquad
+u_{\rm pk}=\frac27t_{\rm pk}\approx0.35613,\qquad
+v_{\rm pk}=(1+1/\sqrt2)t_{\rm pk}\approx2.12782.
+$$
+三者都是同一个物理位置 $x_{\rm pk}=\delta t_{\rm pk}$ 的不同读数，分别按黏性宽度、纯摩擦宽度及快层宽度换算。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 按 (26.4)，在每个 $u>0$ 有 $d_\mu(u)\to2e^{-2u}$。因为 $b>c$，式 (26.3) 中 $e^{-c\mu u}-e^{-b\mu u}$ 为非负且不超过 $e^{-c\mu u}$。充分大的 $\mu$ 满足 $\mu c\ge1/2$、$\mu bc/(b-c)$ 有界，故有可积控制 $d_\mu(u)\le C e^{-u}$。对差值用支配收敛得 $L^1$ 极限。另一方面，直接换元给 $\int_0^\infty d_\mu(u)\,du=2\mu I_1=\mu/p^2=1-p^{-3}<1$，少掉的一份正是水平黏性耗散，而不是归一化错误。
+
+</div>

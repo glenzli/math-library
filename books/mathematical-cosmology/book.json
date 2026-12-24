@@ -89,6 +89,46 @@
       "title": "第十五章　沿视线的功率变强了，哪些角模态能读出增长"
     },
     {
+      "id": "born-lensing-convergence-shear-and-mass-sheet",
+      "file": "16_born_lensing_convergence_shear_and_mass_sheet.md",
+      "title": "第十六章　光路略弯以后，一小块天区怎样改变形状"
+    },
+    {
+      "id": "source-distance-volterra-inversion-and-noise",
+      "file": "17_source_distance_volterra_inversion_and_noise.md",
+      "title": "第十七章　换一批更远的背景源，能把透镜放回哪一层"
+    },
+    {
+      "id": "spherical-dust-collapse-and-linear-threshold",
+      "file": "18_spherical_dust_collapse_and_linear_threshold.md",
+      "title": "第十八章　一片球形过密区何时掉头，以及线性理论如何给它记一个阈值"
+    },
+    {
+      "id": "sharp-k-excursion-sets-and-first-crossing-mass-function",
+      "file": "19_sharp_k_excursion_sets_and_first_crossing_mass_function.md",
+      "title": "第十九章　换着平滑尺度看同一片天，第一次跨过塌缩线才算谁的质量"
+    },
+    {
+      "id": "conditional-first-crossings-and-surviving-density",
+      "file": "20_conditional_first_crossings_and_surviving_density.md",
+      "title": "第二十章　知道大尺度的密度以后，怎样继续计算小尺度首次越障"
+    },
+    {
+      "id": "affine-moving-barriers-and-defective-first-passage",
+      "file": "21_affine_moving_barriers_and_defective_first_passage.md",
+      "title": "第二十一章　当障碍随尺度升高，为什么总越障概率可能少于一"
+    },
+    {
+      "id": "brownian-bridge-linear-barrier-conditioned-survival",
+      "file": "22_brownian_bridge_linear_barrier_conditioned_survival.md",
+      "title": "第二十二章　条件于轨道端点后，布朗桥会不会碰到线性障碍"
+    },
+    {
+      "id": "piecewise-affine-barrier-kernel-and-smooth-boundary-brackets",
+      "file": "23_piecewise_affine_barrier_kernel_and_smooth_boundary_brackets.md",
+      "title": "第二十三章　分段线性障碍的核乘积与光滑边界的可计算夹界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

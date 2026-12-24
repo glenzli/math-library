@@ -23,6 +23,37 @@
 14. [中间轴为什么不稳：看清离散步的迹](14_middle_axis_and_discrete_trace_stability.md)
 15. [辛预后处理、修正 Hamilton 量与轨道平均障碍](15_symplectic_processing_and_orbit_average_obstructions.md)
 16. [正时间四阶分裂、力梯度补偿及加工版本](16_forward_force_gradient_fourth_order_steps.md)
+17. [纯漂移与纯踢步，全向前为何卡在二阶](17_positive_splitting_order_barrier_and_staircase_defect.md)
+18. [已知振动频率时，三次剪切可以走到精确位置](18_exact_oscillator_shears_and_mode_dependent_steps.md)
+19. [每个作用量都保住了，相位还会走错吗](19_action_preserving_symplectic_twists_and_phase_drift.md)
+20. [径向 AVF 保住每个作用量，什么时候仍是辛步](20_radial_average_vector_field_actions_and_phase_curl.md)
+21. [用 Cayley 正交变换构造二阶等谱中点步](21_cayley_orthogonal_isospectral_midpoint_and_second_order.md)
+22. [等谱双交换子步怎样同时保留精确的单调量](22_centered_double_bracket_step_exact_energy_gain_and_convergence.md)
+23. [Kahan 二次极化、修正能量和带权体积](23_kahan_polarization_hamiltonian_and_measure.md)
+24. [Euler 刚体的 Kahan 步与两张修正二次曲面](24_kahan_euler_top_and_modified_quadrics.md)
+25. [中点方程只解到一个容差，辛性还剩多少](25_implicit_midpoint_residual_and_symplectic_defect.md)
+26. [中点方程只迭代几轮，振幅为什么会系统地变大或变小](26_finite_picard_iterations_and_oscillator_energy_drift.md)
+27. [磁项究竟该沿整条边积分，还是只看中点](27_magnetic_variational_edge_integrals_and_gauge_invariance.md)
+28. [常磁场下，离散圆能保半径，却仍会走慢一点](28_uniform_magnetic_cayley_motion_and_electric_kicks.md)
+29. [归一化以后再取中点，为什么球面上的面积没变](29_spherical_midpoint_and_area_identity.md)
+30. [几个球面一起取中点，哪些交换量真的不会漂移](30_coupled_spherical_midpoint_and_spin_momentum.md)
+31. [有阻尼时不再保辛，怎样让形式仍按正确比例缩小](31_damping_splitting_and_conformal_symplectic_forms.md)
+32. [面积收缩以后振幅未必收缩，阻尼振子怎样看出界限](32_damped_oscillator_trace_test_and_phase_threshold.md)
+
+33. [普通 Runge–Kutta 步走完了，再调整整一步的长度能保住什么](33_relaxation_runge_kutta_quadratic_invariants_and_effective_time.md)
+34. [守恒曲面不再是二次曲面，标量松弛还能不能找到正确的根](34_relaxation_strictly_convex_invariants_and_time_grid.md)
+
+35. [线性一步只有少许辛亏损，能否直接把它修到辛群上](35_symplectic_polar_correction_and_reversibility.md)
+36. [每一点的 Jacobian 都修成辛矩阵，为什么还得重新找一张映射](36_nonlinear_symplectic_defect_and_local_moser_correction.md)
+
+37. [位置与动量用不同的 Runge–Kutta 表，怎样仍精确保辛](37_partitioned_runge_kutta_and_symplectic_conjugate_tableaux.md)
+38. [原方程已经离散成一步，反向灵敏度为什么不能另选一张表](38_runge_kutta_discrete_adjoint_and_cotangent_lift.md)
+
+39. [任意多个 Gauss 配点为什么既精确保辛，又能将端点精度加倍](39_general_gauss_collocation_symplecticity_and_superconvergence.md)
+40. [Gauss 配点的有理稳定函数为什么近似指数，而且振子走过的角度仍差一点](40_gauss_pade_stability_and_oscillator_phase_lag.md)
+
+41. [把 Hamilton 向量场投影到少数多项式上，为什么多取求积点就能精确守能](41_legendre_projected_line_integral_and_polynomial_energy.md)
+42. [守能投影法有更多求积节点，为什么线性稳定函数却没有变](42_projected_runge_kutta_rank_stability_and_symplectic_defect.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -33,3 +64,19 @@
 第 3 章由子流拼接推导一阶、二阶及辛性；第 4 章通过有限阶修正量给出速度 Verlet 的条件性长时能量估计，并区分能量与相位误差。第 5 章给出二阶对称步的四阶三段组合，第 6 章用离散梯度得到另一种精确保能量而通常不辛的方法。第 7 章由离散作用量推出辛形式与动量守恒，第 8 章把它用到正则完整约束及 RATTLE。第 9 章从二次守恒量得到辛 Runge–Kutta 条件，第 10 章用两阶段 Gauss 配点把全向量场的四阶精度、振子相位和线性稳定性分开检验。
 
 第十一章计算状态变步对原辛形式的偏差，第十二章用附加的物理钟与共轭动量实现重参数化，并区分原空间和扩展空间的几何结论。
+
+第二十三章借助 Jacobian 与三阶 Taylor 项得到 Kahan 步的带权体积和精确修正能量；第二十四章独立推导 Euler 刚体的有理二次积分，比较原始守恒量与修正量。
+
+第二十五章区分中点残差的值与导数，并写出后者造成的精确辛亏损；第二十六章在归一化振子上计算固定轮数迭代的能量漂移和反步误差。
+
+第二十七章把磁项沿边精确积分，得到规范不变的变分步和带磁辛形式；第二十八章在平面常磁场中读出 Cayley 转角、精确圆心、相位误差以及与势能子步的对称组合。
+
+第三十三章由二次守恒项明确计算松弛标量，并区分名义时刻与实际时刻的精度；第三十四章以凸函数沿线的二阶曲率证明非二次守恒根的存在，再处理多约束限制和实际时间全局误差。
+
+第三十五章用辛伴随的解析平方根建立线性辛群回缩并证明反演相容性与局部误差；第三十六章从逐点 Jacobian 修正的不可积反例出发，用闭亏损形式的径向原形式及局部 Moser 流给出真正的非线性修正。
+
+第三十七章按阶段展开辛亏损，推导分区 Runge–Kutta 辛共轭表及 Lobatto 配对的二阶、反步性质；第三十八章从原阶段线性化得到任意表的精确离散伴随，并识别为协切提升，区分连续伴随直接离散与原数值步真实导数。
+
+第三十九、四十章由 Gauss 正交求积证明任意阶段 Gauss 配点的精确辛性、对称性及端点2s阶收敛，并独立证明左半平面阶段可逆、Padé稳定函数及振子精确模长与相位滞后首项。
+
+第四十一章将 Legendre 投影与 Gauss 积分节点数分离，证明多项式 Hamilton 守能、一般能量误差及端点超收敛；第四十二章给出低秩阶段表、与 Gauss 一致的线性稳定函数和显式秩二辛条件缺失，构造非线性守能非保辛反例。

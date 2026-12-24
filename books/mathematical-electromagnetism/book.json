@@ -79,6 +79,46 @@
       "title": "第十三章　TM 模：界面权重、交错次序与截止渐近"
     },
     {
+      "id": "asymmetric-dielectric-slabs-phase-count-and-cutoffs",
+      "file": "14_asymmetric_dielectric_slabs_phase_count_and_cutoffs.md",
+      "title": "第十四章　上下包层不是同一种介质，最薄的导模还存在吗"
+    },
+    {
+      "id": "asymmetric-slab-cutoff-and-symmetry-crossover",
+      "file": "15_asymmetric_slab_cutoff_and_symmetry_crossover.md",
+      "title": "第十五章　接近截止时，哪一边的光场尾巴占了多数"
+    },
+    {
+      "id": "planar-dielectric-image-charges-and-reaction-energy",
+      "file": "16_planar_dielectric_image_charges_and_reaction_energy.md",
+      "title": "第十六章　介电界面明明没有自由电荷，点电荷为何还会受力"
+    },
+    {
+      "id": "finite-dielectric-film-reflection-and-image-series",
+      "file": "17_finite_dielectric_film_reflection_and_image_series.md",
+      "title": "第十七章　两道介电界面夹成薄层，镜像为什么变成一整列"
+    },
+    {
+      "id": "polarizable-sheet-and-logarithmic-screening",
+      "file": "18_polarizable_sheet_and_logarithmic_screening.md",
+      "title": "第十八章　可极化介电片上的点电荷：近处为什么是对数势"
+    },
+    {
+      "id": "thin-dielectric-film-sheet-limit-and-core-crossover",
+      "file": "19_thin_dielectric_film_sheet_limit_and_core_crossover.md",
+      "title": "第十九章　真实薄膜会在多近的地方重新变成三维库仑场"
+    },
+    {
+      "id": "single-ground-plane-continuum-and-dipolar-tail",
+      "file": "20_single_ground_plane_continuum_and_dipolar_tail.md",
+      "title": "第二十章　一侧接地之后，为什么远处的电势变成偶极尾"
+    },
+    {
+      "id": "two-ground-planes-discrete-screening-and-k0-modes",
+      "file": "21_two_ground_planes_discrete_screening_and_k0_modes.md",
+      "title": "第二十一章　两侧都接地，为什么低谱缺口把远处变成指数尾"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

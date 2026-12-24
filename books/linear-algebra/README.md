@@ -31,6 +31,112 @@
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
+23. [矩阵的大小能开平方，却不一定能平方](23_loewner_order_fractional_powers_and_parallel_sum.md)
+24. [两张正定矩阵之间，什么才是几何平均](24_positive_matrix_geometric_means_and_block_order.md)
+25. [把两项向中间挪：优序与双随机混合](25_majorization_and_doubly_stochastic_mixing.md)
+26. [知道特征值，哪些对角线仍然可以改](26_schur_horn_diagonals_and_projection_equality.md)
+27. [两组子空间的夹角，要分几条方向来量](27_principal_angles_and_two_projection_blocks.md)
+28. [轮流投影为何会靠近交集，以及怎样少投几轮](28_alternating_projections_and_optimal_relaxation.md)
+29. [弦图、Gram 拼接与半正定补全](29_chordal_graphs_and_positive_semidefinite_completion.md)
+30. [最大行列式补全与逆矩阵的零](30_maximum_determinant_completion_and_inverse_zeros.md)
+31. [数值域的二阶椭圆与 Toeplitz–Hausdorff 凸性](31_numerical_range_ellipses_and_toeplitz_hausdorff.md)
+32. [非正规瞬态增长与预解、伪谱](32_nonnormal_transient_growth_and_resolvent_pseudospectra.md)
+33. [正元素矩阵为何只有一个占优势的正特征方向](33_positive_matrices_perron_eigenvectors_and_collatz_wielandt.md)
+34. [非负不可约矩阵的周期怎样决定外围谱与矩阵幂极限](34_irreducible_nonnegative_matrices_periods_and_cyclic_limits.md)
+35. [极小极大原理、交错及 Weyl 谱界](35_courant_fischer_weyl_and_hermitian_interlacing.md)
+36. [任意维数的逆压缩谱](36_inverse_compression_spectra_and_nested_subspaces.md)
+37. [分块消元与 Schur 补：消去一部分变量后还剩什么](37_block_elimination_and_generalized_schur_complements.md)
+38. [矩阵的低秩修改：用一个小矩阵判断可逆性、行列式与解集](38_low_rank_determinants_and_small_system_updates.md)
+39. [交换算子的共同特征基与联合谱投影](39_commuting_operators_and_joint_spectral_projections.md)
+40. [正定度量下的广义特征值：同时合同对角化](40_definite_generalized_eigenvalues_and_joint_congruence.md)
+41. [交替双线性型与成对基：为什么反对称矩阵的秩总是偶数](41_alternating_forms_and_symplectic_bases.md)
+42. [Pfaffian：反对称行列式为何是一个平方](42_pfaffians_and_skew_block_elimination.md)
+43. [Gershgorin 圆盘：从逐行误差估计定位矩阵的特征值](43_gershgorin_disks_and_diagonal_scaling.md)
+44. [改变坐标长度如何逼近谱半径：矩阵幂的增长与收敛](44_adapted_matrix_norms_and_spectral_radius.md)
+45. [矩阵指数：从幂级数到 Jordan 块和常系数方程](45_matrix_exponentials_and_constant_linear_systems.md)
+46. [矩阵对数：幂零尾项、指数分支与唯一性](46_matrix_logarithms_and_branch_uniqueness.md)
+47. [与给定矩阵交换的所有矩阵：从 Jordan 链逐块计算](47_matrix_commutants_and_jordan_intertwiners.md)
+48. [双交换子定理：为什么与所有对称变换都交换就只剩矩阵多项式](48_single_matrix_bicommutant_and_cyclic_criterion.md)
+49. [Sylvester 方程：两个矩阵之间的谱分离如何决定唯一解](49_sylvester_equations_and_spectral_separation.md)
+50. [交换子方程的可解性：迹条件、循环矩阵与逐对角线恢复](50_commutator_equations_and_trace_criteria.md)
+51. [斜投影与互补子空间：同一个像为什么会有不同的投影](51_oblique_projections_and_complementary_subspaces.md)
+52. [投影的代数运算：交、并与联合分量什么时候可以直接从矩阵读出来](52_commuting_idempotents_and_joint_decompositions.md)
+53. [复合映射的秩与满秩分解：经过中间空间时会损失多少维](53_rank_of_compositions_and_factorizations.md)
+54. [对偶空间与湮灭子：用线性测量描述子空间与商空间](54_dual_spaces_and_annihilators.md)
+55. [商空间与三个同构定理：忽略一个子空间后剩下什么](55_quotient_spaces_and_isomorphism_theorems.md)
+56. [正合列与分裂：核与像如何组成一条可追踪的信息链](56_exact_sequences_and_splittings.md)
+57. [仿射子空间与重心坐标：不指定原点也能进行线性计算](57_affine_subspaces_and_barycentric_coordinates.md)
+58. [凸包与有限维分离：非负重心坐标怎样控制线段与距离](58_convex_hulls_and_finite_dimensional_separation.md)
+59. [凸集的最近点投影：为什么改变输入不会被放大](59_convex_projection_and_distance_estimates.md)
+60. [有限凸多胞体的顶点与支撑面：哪些点其实是冗余的](60_finite_polytopes_and_supporting_faces.md)
+61. [Gram 矩阵与等距实现：知道所有两两内积，能恢复多少几何信息](61_gram_matrices_and_isometric_realizations.md)
+62. [Cholesky 分解与正定枢轴：把正矩阵拆成唯一的三角因子](62_cholesky_factorization_and_positive_pivots.md)
+63. [加权最小二乘与度量最短解：误差空间和参数空间可以使用不同的尺子](63_weighted_least_squares_and_metric_minimum_norm.md)
+64. [等式约束下的最小二乘：从可行子空间到乘子方程](64_equality_constrained_least_squares_and_kkt.md)
+65. [矩阵条件数与奇异边界：为什么有的线性方程对数据特别敏感](65_matrix_condition_numbers_and_distance_to_singularity.md)
+66. [线性方程的扰动与残差：一个近似解究竟离真解多远](66_linear_system_perturbations_and_residual_bounds.md)
+67. [实空间的复化与共轭不变子空间：复数计算结果什么时候能返回实空间](67_complexification_and_conjugation_invariant_subspaces.md)
+68. [复空间的实化与实线性映射：怎样分开复线性和共轭线性作用](68_realification_and_real_linear_complex_maps.md)
+69. [Vandermonde 矩阵与多项式插值：为什么不同节点能决定唯一多项式](69_vandermonde_and_polynomial_interpolation.md)
+70. [Hermite 插值与合流 Vandermonde 矩阵：在节点上同时指定值和导数](70_hermite_interpolation_and_confluent_vandermonde.md)
+71. [有限差分与二项式基：等距节点上的多项式怎样逐阶降次](71_finite_differences_and_binomial_basis.md)
+72. [正交多项式与三项递推：如何在多项式空间中构造一组适合内积的基](72_orthogonal_polynomials_and_three_term_recurrence.md)
+73. [高斯求积与正权重](73_gaussian_quadrature_and_positive_weights.md)
+74. [多项式正交投影与有限维最小二乘](74_polynomial_orthogonal_projection_and_least_squares.md)
+75. [Cauchy 矩阵与行列式](75_cauchy_matrices_and_determinants.md)
+76. [指定极点的有理插值与多阶评价](76_rational_interpolation_with_fixed_poles.md)
+77. [非正定正交补与根空间](77_indefinite_orthogonality_and_radicals.md)
+78. [实对称型的 Witt 分解与全迷向子空间](78_real_witt_decomposition_and_null_subspaces.md)
+79. [非退化对称型下的伴随算子](79_adjoints_for_nondegenerate_symmetric_forms.md)
+80. [实非退化型的等距与反射](80_indefinite_isometries_and_reflections.md)
+81. [离散 Fourier 矩阵与循环矩阵的对角化](81_fourier_matrices_and_circulant_diagonalization.md)
+82. [多项式卷积与循环矩阵嵌入](82_polynomial_convolution_and_circulant_embeddings.md)
+83. [Fitting 分解与秩的稳定](83_fitting_decomposition_and_rank_stabilization.md)
+84. [Drazin 逆与群逆](84_drazin_inverse_and_group_inverse.md)
+85. [Givens 旋转、Householder 反射与 QR 消元](85_givens_rotations_householder_and_qr.md)
+86. [正交群的路径与 Cayley 变换](86_orthogonal_group_paths_and_cayley_transform.md)
+87. [复对称矩阵的 Takagi 分解](87_takagi_factorization_of_complex_symmetric_matrices.md)
+88. [复反对称矩阵的酉合同与奇异值成对](88_unitary_congruence_of_complex_skew_matrices.md)
+89. [正则矩阵束与射影广义特征值](89_regular_matrix_pencils_and_projective_eigenvalues.md)
+90. [正则矩阵束的 Fitting 化简](90_fitting_reduction_of_regular_matrix_pencils.md)
+91. [结构秩与二分图匹配](91_structural_rank_and_bipartite_matchings.md)
+92. [全幺模矩阵与整数顶点](92_total_unimodularity_and_integral_vertices.md)
+93. [图关联矩阵的秩、循环与割空间](93_graph_incidence_cycle_and_cut_spaces.md)
+94. [加权图 Laplacian 与矩阵树定理](94_weighted_graph_laplacian_and_matrix_tree.md)
+95. [离散 Dirichlet 问题与 Schur 补](95_discrete_dirichlet_problem_and_schur_complement.md)
+96. [图 Laplacian 伪逆与有效电阻](96_graph_laplacian_pseudoinverse_and_effective_resistance.md)
+97. [图的代数连通度与 Rayleigh 估计](97_graph_algebraic_connectivity_and_rayleigh_bounds.md)
+98. [归一化 Laplacian 与可逆随机游走](98_normalized_laplacian_and_reversible_random_walks.md)
+99. [图余面积公式与阈值扫割](99_graph_coarea_and_sweep_cuts.md)
+100. [有限加权图的 Cheeger 不等式](100_finite_graph_cheeger_inequality.md)
+101. [Schur 逐项积与正性保持](101_schur_products_and_positive_diagonal_multipliers.md)
+102. [逐项函数的正性与 Gaussian Gram 核](102_entrywise_positive_functions_and_gaussian_gram_kernels.md)
+103. [欧氏距离矩阵与中心化 Gram 重建](103_euclidean_distance_matrices_and_centered_gram.md)
+104. [条件负定型与指数核](104_conditionally_negative_type_and_exponential_kernels.md)
+105. [主成分与中心化数据的最优投影](105_principal_components_and_centered_data_projections.md)
+106. [正交 Procrustes 问题与刚性对齐](106_orthogonal_procrustes_and_rigid_alignment.md)
+107. [列主元 QR 与秩揭示](107_column_pivoted_qr_and_rank_revelation.md)
+108. [矩阵骨架分解与最大体积子式](108_skeleton_decomposition_and_maximum_volume_minors.md)
+109. [总体最小二乘与最小值是否达到](109_total_least_squares_and_attainment.md)
+110. [岭正则化与奇异值滤波](110_ridge_regularization_and_singular_value_filters.md)
+111. [广义 Tikhonov 正则化与共同核](111_generalized_tikhonov_and_common_kernels.md)
+112. [正则参数路径与端点极限](112_regularization_path_and_limiting_problems.md)
+113. [Hankel 矩阵的秩与指数型递推](113_hankel_rank_and_exponential_recurrences.md)
+114. [Prony 重建与有限数据可辨识性](114_prony_reconstruction_and_identifiability.md)
+115. [重复根递推与二项式序列基](115_repeated_root_recurrences_and_binomial_sequences.md)
+116. [有理生成函数与最小递推阶数](116_rational_generating_functions_and_minimal_recurrences.md)
+117. [收缩矩阵的缺陷空间与酉补全](117_defect_spaces_and_unitary_completions.md)
+118. [有限步幂压缩与最小酉扩张维数](118_finite_horizon_unitary_dilations.md)
+119. [有限框架与典范对偶](119_finite_frames_and_canonical_duals.md)
+120. [Parseval 框架与正交投影](120_parseval_frames_and_orthogonal_projections.md)
+121. [框架的扰动与稳定性](121_frame_perturbation_and_stability_bounds.md)
+122. [框架删去向量与杠杆值](122_frame_deletion_and_leverage_scores.md)
+123. [幂迭代与移位逆迭代](123_power_iteration_and_shift_invert.md)
+124. [实对称矩阵的 Jacobi 特征值法](124_symmetric_jacobi_eigenvalue_method.md)
+125. [正交子空间迭代与 Ritz 值](125_subspace_iteration_and_ritz_values.md)
+126. [正定矩阵的 QR 迭代](126_positive_definite_qr_iteration.md)
+127. [Krylov 子空间与 Arnoldi 过程](127_krylov_spaces_and_arnoldi_process.md)
+128. [Hermitian Lanczos 与矩匹配](128_hermitian_lanczos_and_moment_matching.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -47,3 +153,101 @@
 5. 续册：矩阵分析、数值线性代数
 
 第二十一章按谱块推导矩阵函数的差商导数与 Frobenius 稳定性；第二十二章用 Sylvester 方程建立平方根的一阶响应、二次余量和零谱处的半阶界。
+
+第二十三章用逆反序、分数幂积分和最小分摊建立正矩阵序；第二十四章从块半正定刻画过渡到加权几何平均。
+
+第三十一章以二阶椭圆证明数值域凸性并计算支持函数；第三十二章从 Hermitian 部分刻画初始瞬态增长，用预解界和 Jordan 块区分能量增长与谱扰动。
+
+第三十五章从子空间极小极大建立压缩交错、Weyl 特征值界和低秩位置界；第三十六章由压缩多项式与嵌套超平面证明任意维数的逆压缩谱条件。
+
+第三十七章由分块消元、Schur 补及值域条件处理线性方程、惯性与奇异半正定主块；第三十八章以 Sylvester 行列式恒等式和低维系统给出低秩修改的行列式、核、逆与全部方程解。
+
+第三十九章用交换性与谱投影构造共同特征基、联合谱和同时上三角化；第四十章由正定度量变换证明广义谱定理、极小极大及多二次型同时合同对角化的判据。
+
+第四十一章以交替型配对消元证明偶数秩、半维各向同性扩张与辛基补齐；第四十二章从外积推导 Pfaffian 的合同、平方和块消元恒等式。
+
+第四十三章按最大坐标和根的连续计数证明 Gershgorin 圆盘、隔离组及对角缩放；第四十四章以适配诱导范数证明矩阵谱半径公式、幂与几何级数收敛。
+
+第四十五章由矩阵幂级数推出指数恒等式、Jordan 块及常系数线性方程；第四十六章以幂零级数反向构造复矩阵对数、主分支唯一性及实对数条件。
+
+第四十七章按 Jordan 块交织方程计算交换子代数维数；第四十八章用链长截断相容与多项式中国剩余定理证明单矩阵双交换子定理及循环性等价刻画。
+
+第四十九章由差谱、Jordan 块的有限逆和迹对偶刻画 Sylvester 方程；第五十章用交换子代数建立完整迹相容条件，并给出单 Jordan 块逐副对角线的构造解法。
+
+第五十一章用指定的互补子空间构造斜投影，并精确解释范数与最小距离的关系；第五十二章讨论交换幂等算子的联合分解、乘积判据与近邻投影的秩和相似性。
+
+第五十三章从像与核的重叠刻画复合秩、秩界的可实现性和最小满秩分解；第五十四章以对偶基与湮灭子建立像核、和交及子空间商空间的对偶对应。
+
+第五十五章从陪集的向量运算建立商空间、三个同构定理及不变子空间诱导算子；第五十六章从像核关系建立短正合列、分裂及其参数、交错维数与短正合交换图同构判据。
+
+第五十七章从仿射子空间导出仿射包、重心坐标、增广秩与插值；第五十八章建立有限凸组合与单纯形、Carathéodory 降支持定理以及闭凸集最近点和外点严格分离。
+
+第五十九章由投影变分判据建立坚定非扩张、残差平方界与平方距离的精确一阶估计；第六十章刻画有限凸包极点、最小生成集、支撑面与支撑函数半空间恢复。
+
+第六十一章从 Gram 矩阵恢复向量组秩、最小实现和等距同构，并证明 Gram 行列式界；第六十二章用正定 Schur 补建立 Cholesky 正枢轴、前导主子式、LDL 与 QR 关系及半正定零列规范。
+
+第六十三章用正定加权内积与参数度量扩展最小二乘及伪逆最短解，并区分半正定权；第六十四章由约束零空间、变分判据与乘子方程刻画等式约束最小二乘及块矩阵可逆性。
+
+第六十五章从奇异值建立条件数、最坏相对扰动和最近奇异矩阵刻画；第六十六章以逆矩阵级数、同时扰动、残差双向界和秩一最小后向扰动区分数值误差的不同含义。
+
+第六十七章从实空间复化建立核像秩、共轭不变子空间下降与实特征基判据；第六十八章从复空间实化建立复结构交换、块矩阵秩范数行列式及实线性映射的两种线性类型分解。
+
+第六十九章从多项式评价建立 Vandermonde 行列式、Lagrange 基、Newton 增量与差商；第七十章推广到 Hermite 多阶导数评价、显式插值基和重复节点合流 Vandermonde 行列式。
+
+第七十一章从降次有限差分与二项式基建立等距插值、无限多项式序列刻画及离散求和；第七十二章用积分 Gram 矩阵构造首一正交多项式、三项递推、实根位置及三对角谱关系。
+
+第七十三章用正交多项式的根构造高斯求积并证明正权重、最优精确次数与唯一性；第七十四章建立积分和离散多项式投影、正规方程及高斯求积准确再现投影的次数条件。
+
+第七十五章用公共分母和 Vandermonde 评价分解构造 Cauchy 行列式、满秩子式和显式插值逆；第七十六章建立指定极点重复倒数基、部分分式及普通和多阶评价的秩和唯一性。
+
+第七十七章由根空间、正交补维数和限制型非退化条件刻画正交直和与投影；第七十八章用双曲平面构造实对称型 Witt 分解、全迷向子空间最大维数及任意全迷向子空间的扩张。
+
+第七十九章从非退化配对和对偶映射建立伴随、核像及自伴投影，区分非正定型和欧氏谱定理；第八十章构造不定型等距和非迷向反射，并用归纳证明实线性等距的反射分解上界。
+
+第八十一章用单位根几何级数建立 Fourier 矩阵幺正性、循环移位与交换矩阵共同对角化；第八十二章从多项式商环区分普通和循环卷积、补零长度和矩形 Toeplitz 循环嵌入。
+
+第八十三章从幂的稳定核像和秩链建立 Fitting 分解及多项式投影；第八十四章用稳定像上的逆定义 Drazin 逆、证明代数唯一性和群逆判据，并区分 Moore–Penrose 伪逆。
+
+第八十五章以 Givens 旋转和 Householder 反射构造矩形 QR 正交消元；第八十六章用旋转分解刻画实正交群连通分支及 Cayley 变换的反对称参数、逆公式和稠密性。
+
+第八十七章用反线性对合与正半定谱建立复对称矩阵 Takagi 分解；第八十八章用反线性平方为负恒等时的正交对构造复反对称酉合同标准块与奇异值成对规律。
+
+第八十九章由齐次行列式建立正则矩阵束射影广义特征值及移位倒数关系；第九十章以稳定核像分解有限和无穷远块，刻画无穷远几何/代数重数与移位无关子空间。
+
+第九十一章从位置模式和行列式构造二分图匹配、结构秩与 Hall 亏量；第九十二章由列展开证明有向关联矩阵全幺模，再利用顶点列独立性和 Cramer 法则刻画整数顶点保证。
+
+第九十三章从图关联矩阵刻画分支连通性、循环/割空间正交分解及生成森林基本循环基；第九十四章由加权图 Laplacian 能量与 Cauchy–Binet 公式建立矩阵树定理和删根正定性。
+
+第九十五章由正权图 Laplacian 建立离散 Dirichlet 解、最大原理和边界 Schur 补；第九十六章利用 Laplacian 伪逆建立有效电阻的两个能量变分、权重单调性及树路径显式公式。
+
+第九十七章从 Rayleigh 商建立代数连通度、割上界与边权谱单调性；第九十八章由度数归一化证明 Laplacian 谱区间、二分图端点判据及可逆懒惰随机游走的谱收敛。
+
+第九十九章从图余面积和体积恒等式建立阈值扫割及平方能量估计；第一百章通过加权Rayleigh商、特征向量正部和扫割完整证明有限加权图 Cheeger 不等式。
+
+第一百零一章从张量 Gram 表示建立 Schur 积正性、秩上界与正定逐项乘子；第一百零二章用非负级数证明逐项函数的正性保持，以平方根反例区分谱函数，并建立互异点 Gaussian Gram 矩阵严格正定性。
+
+第一百零三章从双重中心化建立欧氏平方距离矩阵的正半定判据、最小实现维数及等距刚性；第一百零四章证明条件负型与全参数指数核正性的等价，包含四环反例和负型组合性质。
+
+第一百零五章由迹优化和中心化协方差建立主成分最优投影、谱隙唯一性及数据 Gram 对偶；第一百零六章通过 SVD 求正交 Procrustes 对齐、定向旋转修正的精确代价与质心平移公式。
+
+第一百零七章从最大剩余残差构造列主元QR、精确秩判断及误差上界；第一百零八章以可逆交叉子矩阵建立骨架分解、Schur补残差及最大体积插值系数界。
+
+第一百零九章用增广最小奇异方向刻画总体最小二乘的最优修正、下确界及有限可达性；第一百一十章建立岭正则唯一正规方程、奇异值响应、右端稳定界与最小范数伪逆极限。
+
+第一百一十一章以增广最小二乘、共同核和坐标变换建立广义 Tikhonov 正则化；第一百一十二章用最优性比较和有界子列论证建立参数路径单调性、残差约束最优及两个端点极限。
+
+第一百一十三章以 Vandermonde 分解确定简单指数节点序列的 Hankel 秩与最低阶递推；第一百一十四章由两倍节点数样本建立 Prony 重建的相容性和可辨识判据及不足样本反例。
+
+第一百一十五章从前向移位构造含重复与零根的二项式递推序列基；第一百一十六章以形式生成函数给出约分后最小递推阶数和零根重数的精确判据。
+
+第一百一十七章由缺陷秩刻画收缩矩阵最小一步酉补全维数并给出显式双空间补全；第一百一十八章以坐标延迟和成对正交损失方向建立有限步酉扩张最小维数及多项式范数估计。
+
+第一百一十九章从框架算子建立生成判据、最优界、典范对偶最小范数系数和全部对偶公式；第一百二十章证明 Parseval 归一化及 Gram 正交投影表征、互补框架和正交基投影表示。
+
+第一百二十一章量化有限框架的扰动界、到非框架的精确距离及典范对偶变化；第一百二十二章由归一化子 Gram 矩阵建立删列生成性的充要判据、杠杆值与逆算子更新。
+
+第一百二十三章由正交谱展开推导幂迭代与移位逆迭代角度收敛、Rayleigh 商误差及残差证书；第一百二十四章证明实对称 Jacobi 旋转的非对角能量精确下降与全局收敛。
+
+第一百二十五章由图映射建立正交子空间迭代的精确投影误差与二阶 Ritz 谱界；第一百二十六章证明正定 QR 迭代与嵌套子空间等价及明确初始条件下的排序对角收敛。
+
+第一百二十七章由 Krylov 空间增长建立 Arnoldi 上 Hessenberg 关系、精确停止与多项式向量表示；第一百二十八章由自伴结构推导 Lanczos 三项递推、Ritz 残差与最高二倍减一次的矩匹配。

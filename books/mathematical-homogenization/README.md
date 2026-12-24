@@ -24,6 +24,12 @@
 15. [把通量转九十度，棋盘的有效导率就能算出来](15_planar_flux_duality_and_self_dual_checkerboards.md)
 16. [两相极化与 Hashin–Shtrikman 界](16_two_phase_polarization_and_hashin_shtrikman_bounds.md)
 17. [中性包覆球与准确的有效导热系数](17_neutral_coated_balls_and_exact_effective_conductivity.md)
+18. [材料差异很小时，哪一阶开始看见纹理](18_weak_contrast_expansion_and_corrector_resolvent.md)
+19. [两张材料图的相关函数完全相同，有效导率还会不同吗](19_fourier_angular_moments_and_equal_covariance_counterexample.md)
+20. [材料不再按比例导通，分层的算术平均和调和平均还剩什么](20_power_law_laminates_and_tangent_response.md)
+21. [把周期通量转九十度，非线性胞问题还能互相核对吗](21_planar_nonlinear_flux_duality_and_conjugation.md)
+22. [快时间周期热扩散与 Fourier 时钟](22_fast_time_periodic_heat_and_fourier_clock.md)
+23. [非交换耗散矩阵的时间平均与顺序效应](23_noncommuting_dissipative_matrix_averaging_and_order.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -36,3 +42,5 @@
 第十二章从稳态逆算子出发重建瞬态冷却与初层；第十三章进一步估计起始温度及持续热源的误差。
 
 第十六章用极化场和梯度投影求两相导热迹的上下界；第十七章逐球匹配温度与通量，构造取到两个界的周期材料。
+
+第二十二章用共同 Fourier 模态证明快时间周期热扩散的算术平均并分析高频初层；第二十三章证明非交换耗散矩阵的定量平均与单周期顺序差。

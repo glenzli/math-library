@@ -119,6 +119,76 @@
       "title": "第二十一章　相关只有对数倒数那么小，远处的极值为什么仍会一起抬高"
     },
     {
+      "id": "heavy-tail-pareto-ar-tail-process",
+      "file": "22_heavy_tail_pareto_ar_tail_process.md",
+      "title": "第二十二章　一次重尾冲击，能在有无穷记忆的序列里留下多久"
+    },
+    {
+      "id": "pareto-ar-geometric-clusters-and-poisson-counts",
+      "file": "23_pareto_ar_geometric_clusters_and_poisson_counts.md",
+      "title": "第二十三章　整段越界怎样从独立冲击长成几何大小的簇"
+    },
+    {
+      "id": "pareto-positive-stable-sum-and-maximum",
+      "file": "24_pareto_positive_stable_sum_and_maximum.md",
+      "title": "第二十四章　最猛烈的一次与整段总量，怎样用同一张极值图来算"
+    },
+    {
+      "id": "compensated-stable-sums-with-maximum",
+      "file": "25_compensated_stable_sums_with_maximum.md",
+      "title": "第二十五章　很小的跳也会累积，为什么要先扣掉它们的平均"
+    },
+    {
+      "id": "brown-resnick-spectral-tilt-and-variogram",
+      "file": "26_brown_resnick_spectral_tilt_and_variogram.md",
+      "title": "第二十六章　用高斯差分刻画空间极端，为什么极大值还能平移"
+    },
+    {
+      "id": "extreme-anchor-and-conditional-spectral-process",
+      "file": "27_extreme_anchor_and_conditional_spectral_process.md",
+      "title": "第二十七章　已知一处冲到极端，周围那一片怎样变"
+    },
+    {
+      "id": "generalized-pareto-scores-and-information",
+      "file": "28_generalized_pareto_scores_and_information.md",
+      "title": "第二十八章　广义 Pareto 的形状和尺度，怎样在信息矩阵里缠在一起"
+    },
+    {
+      "id": "finite-pareto-endpoint-hellinger-and-resolution",
+      "file": "29_finite_pareto_endpoint_hellinger_and_resolution.md",
+      "title": "第二十九章　有限尾端点能辨认到什么精度"
+    },
+    {
+      "id": "extremal-coefficient-set-functions-and-mobius-weights",
+      "file": "30_extremal_coefficient_set_functions_and_mobius_weights.md",
+      "title": "第三十章　同时知道许多地方的极端系数，怎样判断它们能否来自同一场极值"
+    },
+    {
+      "id": "extreme-exceedance-patterns-and-joint-inference",
+      "file": "31_extreme_exceedance_patterns_and_joint_inference.md",
+      "title": "第三十一章　只记录各地点是否共同越界，怎样估计极端的覆盖权重"
+    },
+    {
+      "id": "gev-probability-weighted-moments-and-l-moment-identification",
+      "file": "32_gev_probability_weighted_moments_and_l_moment_identification.md",
+      "title": "第三十二章　广义极值分布的概率加权矩与 L 矩识别"
+    },
+    {
+      "id": "sample-l-moments-u-statistics-and-gev-inference",
+      "file": "33_sample_l_moments_u_statistics_and_gev_inference.md",
+      "title": "第三十三章　样本 L 矩、U 统计量与 GEV 参数推断"
+    },
+    {
+      "id": "exponential-spacings-and-joint-hill-path",
+      "file": "34_exponential_spacings_and_joint_hill_path.md",
+      "title": "第三十四章　一条 Hill 曲线的各个点为什么并不是独立估计"
+    },
+    {
+      "id": "anytime-pareto-tail-index-confidence-sequences",
+      "file": "35_anytime_pareto_tail_index_confidence_sequences.md",
+      "title": "第三十五章　从最极端的排序间距开始，何时停止仍能保证覆盖"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

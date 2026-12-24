@@ -799,3 +799,460 @@ $$
 若没有折射率反差，设两层同折射率 $n$，两张矩阵相乘等于同一个介质中相位相加的传输矩阵；当总相位为 $\pi$ 时 $M=-I$，所以 $D=0$。这时尽管特征根重合，分母的模不随层数变化，因而没有 $N^{-2}$ 的衰减。这说明带边的非平凡 Jordan 项是必要原因。
 
 </div>
+
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** 此时 $\eta=2$，所以 $\zeta=2^{4}=16$。当 $\phi=0$，全堆叠矩阵是 $I$，故 $\mathcal T=1$、$R=0$。当 $\phi=\pi/2$，由（15.1）
+$$
+\mathcal T=\frac{4}{(16+1/16)^2}=\frac{1024}{66049},
+\qquad R=1-\mathcal T=\frac{65025}{66049}.
+$$
+改变的是缺陷的相位条件，不是两面镜各自在外观上变成了另一种材料。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 在中心相位，总矩阵去掉公共正负号后仍为 $\operatorname{diag}(a,a^{-1})$，$a=\eta^{N_{\rm R}-N_{\rm L}}$。右侧出射向量 $(1,n_s)^{\mathsf T}$ 因而在入口产生导纳 $Y=n_s/a^2$。反射系数为零等价于 $Y=n_0$，也就是
+$$
+\frac{n_s}{n_0}=a^2=\eta^{2(N_{\rm R}-N_{\rm L})}.
+$$
+能流守恒保证零反射就是功率全透，即使两端的电场振幅不相同。给定左边多一对和 $\eta=2$，所需比值为 $2^{-2}=1/4$。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 交换层序后，从缺陷向左用 $\mathrm{LH}$ 的右到左矩阵，磁轴有倍率 $-\eta^{-1}$；从缺陷向右用 $\mathrm{HL}$ 矩阵的逆，磁轴也有倍率 $-\eta^{-1}$。两侧衰减的方向改为磁轴。缺陷将 $(0,H)^{\mathsf T}$ 送到 $(-i H\sin\phi/n_{\rm d},H\cos\phi)^{\mathsf T}$，它在磁轴上仍恰好要求 $\sin\phi=0$。有限对称镜在该相位依旧全透；从右侧外介质回到缺陷右端时，现在电分量乘 $\eta^{-N}$ 而磁分量乘 $\eta^N$，故被增强的是归一化磁场，模为 $n_0\eta^N$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 在正文层序的衰减支上，向右每跨一对，电分量乘 $-\eta^{-1}$。所以第 $j$ 个界面的振幅模为 $\eta^{-j}$，从零开始的平方和为
+$$
+\sum_{j=0}^{\infty}\eta^{-2j}
+=\frac{1}{1-\eta^{-2}}.
+$$
+同一个固定起始振幅下，$\eta$ 越靠近一，越需要走许多层对振幅才显著下降，平方和也发散至无穷。这是在等效界面上的离散读数；实际能量体积分还含每层厚度和层内部的场，不能把上述数值本身直接当成体积分。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 选 $n_{\rm d}=n_0\eta^{-2N}$，就有 $Q=n_0$，全积等于外介质中一段相位为 $\phi$ 的均匀传播矩阵。因其导纳正好匹配外介质，任何 $\phi$ 都没有反射。选择 $\nu\ne\nu_0$ 时，每张镜层矩阵也改变；两边镜在一般频率不再是互逆的对角倍率。由 $Q=n_0$ 得到的透射等价，不能越出推导时固定镜相位的条件。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 直接用 $K_0=M(n_{\rm d},\phi)$，得到
+$$
+G_0(h)=\frac{n_{\rm d}-n_0^2/n_{\rm d}}{2n_0}\sin(m\pi+2mh),
+\quad
+G_0'(0)=(-1)^m m\left(\frac{n_{\rm d}}{n_0}-\frac{n_0}{n_{\rm d}}\right).
+$$
+在（16.2）取 $N=0$ 时，括号里的两个镜项均为零，缺陷导数正给同一结果。若 $n_{\rm d}=n_0$，$G_0$ 恒为零，所有频率全透，没有降到绝对半高 $1/2$ 的点，也没有这个意义的半高宽。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** 给定数据中 $\eta=2$，式（16.3）给 $\kappa=(1+2/(2-1))/1=3$。故
+$$
+\frac{\Delta\nu_{1/2}}{\nu_0}\sim\frac{4}{3\pi}\,4^{-N}.
+$$
+对相同材料和同一个缺陷，两边各增加一对将 $N$ 变成 $N+1$，因此相邻两个完整宽度的比值趋于 $1/4$。这个比例是高镜对数下的渐近读数，不是对任意小 $N$ 都成立的等式。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 若频扫中另调厚度使 $\phi$ 恒等于 $m\pi$，则缺陷矩阵的导数为零，（16.2）只留下镜项，其归一化的失配斜率常数为
+$$
+\kappa_{\rm mir}=\frac{n_{\rm H}n_{\rm L}}{n_0(n_{\rm H}-n_{\rm L})}.
+$$
+若保持镜矩阵在中心的对角值不变，则只剩缺陷项，相应常数为 $\kappa_{\rm def}=m n_{\rm d}/n_0$。固定各层厚度的真实频扫同时含两项，故 $\kappa=\kappa_{\rm mir}+\kappa_{\rm def}$，两项均严格正。对同一个大 $N$，拿其中任一项单独猜（16.5）都会把中心峰估得过宽。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 由（16.4），当 $x=1/\kappa$ 时极限为 $1/(1+1)=1/2$；当 $x=2/\kappa$ 时极限为 $1/(1+4)=1/5$。给定非零频偏相当于固定某个 $h\ne0$，它的缩放坐标却是 $x=\eta^{2N}h$，会离开任何有界区间。证明中的 Taylor 余量也只在那种收缩区间有足够小的界。所以不能用局部线形代替固定频偏处的整份镜层传输计算。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 代入 $x=\eta^{2N}h$ 后，左式成为 $\int_{-R}^R\mathcal T_N(\eta^{-2N}x)\,dx$。一致收敛允许将极限移入积分，得到
+$$
+\int_{-R}^R\frac{dx}{1+\kappa^2 x^2}
+=\frac{2}{\kappa}\arctan(\kappa R).
+$$
+实际光频的窗口是 $\nu_0\pm(2\nu_0/\pi)R\eta^{-2N}$，积分变量满足 $d\nu=(2\nu_0/\pi)dh$，所以结果还需乘 $2\nu_0/\pi$。这里 $R$ 先固定，不从局部结论直接推出整个频谱的总透射面积。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+固定 Jones 向量给 $S_0=1+1/4=5/4$、$S_1=1-1/4=3/4$、$S_2=0$、$S_3=2\operatorname{Im}(i/2)=1$。偏振向量长度是 $\sqrt{9/16+1}=5/4$，故偏振度一，虽是椭圆而非线偏振，它仍完全偏振。两个圆分析器的强度由 (17.4) 得 $9/8$ 与 $1/8$，其和为总强度 $5/4$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+混合光的 $J$ 是对角矩阵，对角值为 $3/5,2/5$。确定场的 $J$ 有相同对角值，但两个非对角元是 $\sqrt6/5$；因此横、竖偏振片读不到这次差异。四十五度处，混合矩阵的读数为 $1/2$，确定场则为 $1/2+\sqrt6/5$。不同的是两分量的乘积统计，不是各自强度。由此也可算出两者偏振度分别为 $1/5$ 与一。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+入射的四元组为 $(1,0,1,0)$。相位延迟后 $E$ 成为 $(1,i)^{\mathsf T}/\sqrt2$，出射四元组为 $(1,0,0,1)$。故两个圆分析器分别读一和零，而任意线分析器都读 $1/2$。总强度仍是一，偏振度仍是一；相位片只把可在线角度扫描中看到的相干项移到了圆分析方向。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+两种相位平均给 $\mathbb E e^{i\phi}=\cos(\pi/3)=1/2$。相干矩阵的对角元各为 $1/2$，两个非对角元各为 $1/4$。得到 $S_0=1$、$\boldsymbol S=(0,1/2,0)$，故偏振度为 $1/2$。较小特征值为 $1/4$，最多可扣出的不偏振矩阵为 $(1/4)I$，其总强度为 $1/2$。每次单独的场都完全偏振，统计平均却可只部分偏振。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+$ I(a_\alpha)=1+\tfrac12(\cos2\alpha+\sin2\alpha)$。括号最大为 $\sqrt2$、最小为 $-\sqrt2$，故读数区间为 $[1-\sqrt2/2,1+\sqrt2/2]$，取 $\alpha=\pi/8$ 即达最大。偏振向量长度为 $\sqrt2$，不偏振部分总强度为 $2-\sqrt2$，不是最暗读数 $1-\sqrt2/2$；单个线分析器只通过不偏振强度的一半。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+取四顶点次序为 $(+++),(+--),(-+-),(--+)$，每个符号位的绝对值是 $1/\sqrt3$。前两个读数为 $1+1/(2\sqrt3)$，后两个为 $1-1/(2\sqrt3)$。于是总和为四，(18.2) 取一半给二。向量和中共有的一项因 $\sum n_j=0$ 消失，只剩 $\frac12\sum_j n_jn_j^{\mathsf T}e_1=\frac23e_1$，再乘 $3/2$ 还原偏振向量 $e_1$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+任何线分析器都令 $n_3=0$；正负四十五度增加的是对 $S_2$ 的相反读数，不是 $S_3$。把负四十五度替换成 $a_+$ 后，令各读数为 $I_H,I_V,I_D,I_C$，反演式为
+$$
+S_0=I_H+I_V,\qquad S_1=I_H-I_V,\qquad
+S_2=2I_D-I_H-I_V,\qquad S_3=2I_C-I_H-I_V.
+$$
+横、竖先给总强度和它们的差，斜线与圆读数分别在扣除总强度以后给两个余下分量。四个分析向量此时仿射无关。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+第一分量的误差是 $e_H-e_V$，后两项是 $2e_D-e_H-e_V$ 和 $2e_C-e_H-e_V$。两种横竖误差分别抵消了第一行与后两行的协方差，但后两行共用同一份负的总强度误差。因此协方差为
+$$
+\sigma^2
+\begin{pmatrix}
+2&0&0\\0&6&2\\0&2&6
+\end{pmatrix}.
+$$
+其特征值为 $2\sigma^2,4\sigma^2,8\sigma^2$，最大在后两坐标同向的误差组合上，显著大于四面体的 $3\sigma^2$。这说明满秩并没有保证每个方向都同样稳定。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+无约束结果在物理锥外，因为 $r=2>b=1$。由 (18.3) 的一元最优解，$t=(3b+r)/4=5/4$，$\boldsymbol s=(0,0,5/4)$。平方误差为 $(1/4)^2+\frac13(3/4)^2=1/4$。若总强度固定为一，只能将 $\boldsymbol s$ 截到 $(0,0,1)$，误差为 $1/3$。联合投影保留原始偏振方向，但把总强度稍提高，从而更好解释四个观测读数。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+$|a^\dagger b|^2=\operatorname{tr}(aa^\dagger bb^\dagger)$，将两个投影分别写成 $(I+\sum_j n_jL_j)/2$，用迹正交性便得 $(1+n_a\cdot n_b)/2$。不同四面体点内积为 $-1/3$，故两分析器的强度重叠是 $1/3$，不是零。给定的 $n$ 可取
+$$
+a_x=\sqrt{(1+1/\sqrt3)/2},\qquad
+a_y=\frac{1+i}{2\sqrt3\,a_x}.
+$$
+两分量平方和为一，且 $2\overline a_x a_y=(1+i)/\sqrt3$、$|a_x|^2-|a_y|^2=1/\sqrt3$，从而确为所求分析状态。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+$A=5/8$、$B=3/8$。不偏振入射为 $(1,0,0,0)$，输出是 $(5/8,3/8,0,0)$，偏振度 $3/5$。若要 $S'_1=0$，取 $S_1=-B/A=-3/5$；这仍在物理锥中，且 $S'_2=S'_3=0$。此时 $S'_0=5/8-(3/8)(3/5)=2/5$，输出完全不偏振。两个例子都没有更换元件，改变的是入射的横竖强度比例。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+输出场为 $(1,i/2)^{\mathsf T}/\sqrt2$。由强度和相干项得到 $(S'_0,S'_1,S'_2,S'_3)=(5/8,3/8,0,1/2)$，故 $\|\boldsymbol S'\|=\sqrt{9/64+1/4}=5/8$，偏振度仍为一。相位调到圆分析通道后，横竖强度还不相等，所以输出不是圆偏振；它是完全的椭圆偏振。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+$\eta_1=\log2$、$\eta_2=-\frac12\log2$，相加为 $\frac12\log2$。实际幅值矩阵 $D_2D_1$ 的两个值为 $1/\sqrt2,1/2$，强度透过比分别为 $1/2,1/4$。不偏振输入在两轴各放一半强度，出射总强度是 $(1/2+1/4)/2=3/8$，Stokes 差强度是 $(1/2-1/4)/2=1/8$，偏振度为 $1/3$。只知道对数比例的和可以求偏振度，但若没有两个幅值的共同尺度，就不能求透过总强度。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+$J'=aa^\dagger Jaa^\dagger=(a^\dagger J a)\,aa^\dagger$，所以输出强度为该分析器的读数 $a^\dagger J a$，只要非零，就完全沿 $a$ 偏振。总强度为 $S_0$ 的不偏振光有 $J=S_0 I/2$，输出 $S_0/2$、偏振度一。若完全沿与 $a$ 垂直的方向入射，则 $a^\dagger J a=0$，输出全无，不能再为零强度定义归一化偏振度。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+透过率极值分别是两个奇异值的平方，故奇异值为 $0.9,0.3$。行列式因子 $|\det K|^2=0.81\cdot0.09=0.0729$。不偏振光经两条主轴后的差强度与总强度之比为 $(0.81-0.09)/(0.81+0.09)=0.8$；随后若有酉变换，只会转动这个偏振方向，不改偏振度。因此这些标量可由强度极值确定，绝对朝向则仍需要偏振测量。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+相位因子平均为 $(e^{i\pi/3}+e^{-i\pi/3})/2=1/2$，故 $(S'_2,S'_3)=(1/2,0)$，其余两项 $S'_0=2,S'_1=1$ 不变。偏振度为 $\sqrt{1+1/4}/2=\sqrt5/4$，低于入射偏振度 $\sqrt2/2$。没有被缩短的是沿相位主轴的 $S_1$，不是每个方向一起跌了一半。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+单位竖偏振有 $J=e_2e_2^\dagger$。两种 Jones 变换只在竖向场上给 $+1$ 或 $-1$ 的公共相位，所以各自的输出相干矩阵都等于 $J$，非相干平均也等于 $J$，保持单位强度。平均 Jones 矩阵为 $\operatorname{diag}(1,0)$，乘竖向输入会得到零。这个零是先平均振幅造成的相消，在给定的强度平均模型中不存在。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+按基 $e_1\otimes e_1,e_1\otimes e_2,e_2\otimes e_1,e_2\otimes e_2$，负方向是 $v=(0,1,-1,0)^{\mathsf T}/\sqrt2$。转置的块矩阵交换第二、第三个基向量而固定第一、第四个，故 $\mathcal C_\Phi v=-v$，二次型 $v^\dagger\mathcal C_\Phi v=-1$。这不是对某个输入相干矩阵单独取二次型；它同时把四个矩阵单位的响应组合起来，检验这些响应是否共同来自同一组振幅分支。单独对 $J\succeq0$ 作转置确实仍半正定。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+$t=1/2$ 时单位分支概率 $5/8$，其余各 $1/8$；$t=-1/3$ 时单位分支概率零，三个 $L_j$ 各 $1/3$。对 $t=-1/2$，$\|\boldsymbol S'\|=\|\boldsymbol S\|/2\le S_0$，单束光始终通过物理锥检查；但块矩阵在 $v$ 方向特征值 $(1+3t)/2=-1/4$。因此不可能按这样的非相干 Jones 分支实现，即使单独检查任一输入的输出都找不到负强度。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+以四面体向量 $n_j$ 写输入列 $S_{\rm in}^{(j)}=(1,n_j^{\mathsf T})^{\mathsf T}$，四列组成可逆矩阵 $U$。每份输出的四读数用 (18.2) 还原，组成输出列矩阵 $V$，则 Mueller 矩阵为 $VU^{-1}$。理想横偏振片先把第 $j$ 份输入变成总强度 $(1+n_{j1})/2$ 的横偏振；第 $i$ 个分析器再通过其中 $(1+n_{i1})/2$。所以
+$$
+I_{ij}=\frac{(1+n_{i1})(1+n_{j1})}{4},\qquad
+M=\frac12
+\begin{pmatrix}
+1&1&0&0\\1&1&0&0\\0&0&0&0\\0&0&0&0
+\end{pmatrix}.
+$$
+把 $M$ 作用在任一输入列后，前两项相同且正好是横分量强度，后两项为零，与直接算得的输出一致。
+
+</div>
+
+## 第二十一章
+
+[返回第二十一章习题](21_lossless_jones_rotations_and_composed_waveplates.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 第一条轴的 Stokes 向量是 $(\cos(\pi/2),\sin(\pi/2),0)=e_2$，水平线偏振对应 $e_1$。正转 $\pi/2$ 后，式 (21.3) 只留下叉积，即 $e_2\times e_1=-e_3$。总强度仍为一，故输出四元组为 $(1,0,0,-1)$。按照 (17.4)，正、负圆分析器的强度分别为 $0,1$。如果把垂直轴的附加相位改成负 $\pi/2$，这两个读数才会交换；不能换一个符号约定而不动圆分析器的标签。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 顺序 $1$ 再 $2$，第一片的固定轴就是入射 $e_1$，所以不动；随后绕 $e_2$ 的正四分之一转送到 $-e_3$。顺序 $2$ 再 $1$，先到 $-e_3$，然后 $e_1\times(-e_3)=e_2$。两结果不同。对半角参数，$c_1=c_2=1/\sqrt2$，$b_1=e_1/\sqrt2,b_2=e_2/\sqrt2$。故两次合成的 $c$ 都是 $1/2$，而
+$$
+ b_{2,1}=(e_1+e_2-e_3)/2,\qquad b_{1,2}=(e_1+e_2+e_3)/2 .
+$$
+两个向量都长 $\sqrt3/2$，差别正来自叉积的符号；相同延迟量不意味着相同转轴。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 半波片给 $U_1=-iL_1,U_2=-iL_2$，故 $U_2U_1=-L_2L_1=iL_3$，而 $U_1U_2=-L_1L_2=-iL_3$。共轭作用中两个负号抵消，所以确为同一偏振球转动，等价于 $U(e_3,\pi)$。它将 $e_1,e_2$ 变成 $-e_1,-e_2$，保持 $e_3$。这就是叉积非零仍不能仅凭光强区分两个次序的情形。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 记对应转动为 $R,R'$。既然 $Re_1=R'e_1$、$Re_2=R'e_2$，又因为它们均保取向，
+$$
+ Re_3=(Re_1)\times(Re_2)=(R'e_1)\times(R'e_2)=R'e_3.
+$$
+它们在一组基底上相同，故 $R=R'$，由定理 21.2 得 Jones 矩阵要么相同要么差一个负号。但 $e_1,-e_1$ 只告知同一条轴向；例如单位矩阵与 $U(e_1,\pi/2)$ 都让这两束输入原样通过，却会对 $e_2$ 输出不同。测量两次的关键在于输入方向不能共线。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 两块半波片的等效圆轴转角是 $2\gamma$，而偏振球轴差 $\gamma=2(\alpha_2-\alpha_1)$。取第一块机械轴角 $\alpha_1=0$，第二块 $\alpha_2=\pi/8$，顺序即为所需；式 (21.4) 也给 $(c,b)=(-1/\sqrt2,-e_3/\sqrt2)$，与 $(1/\sqrt2,e_3/\sqrt2)$ 的作用一致。若单片是线波片，其偏振球轴位于赤道且固定其轴上的非零向量；绕 $e_3$ 正转 $\pi/2$ 的所有固定向量都在 $e_3$ 轴上，没有任何非零赤道固定向量。故不可能由这样的单片实现。
+
+</div>
+
+## 第二十二章
+
+[返回第二十二章习题](22_polarization_triangle_and_pancharatnam_phase.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 三个内积依次为 $1/\sqrt2,(1-i)/2,1/\sqrt2$，所以 $B=(1-i)/4$，$\Gamma=-\pi/4$。三点为 $e_1,e_2,-e_3$，在以其和为方向的开半球内；其短弧围出球面八分之一，大小为 $4\pi/8=\pi/2$，方向由负的三重积判为负。面积的一半与所算相角一致。交换 $b,c$ 使三对强度和最终单臂透过率不变，$B$ 取共轭，相角反转。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 首、次、末因子分别乘 $e^{i(\beta-\alpha)},e^{i(\gamma-\beta)},e^{i(\alpha-\gamma)}$；三者乘积是 $1$，所以 $B$ 不改。给定的例子第一对正交，$a^\dagger b=0$，另外两个因子是 $1/\sqrt2$。零的复振幅不携带可定的角度；相应分析链的出射强度为零，和参考臂叠加时交叉项也为零，不能用任意一个“零相位”替它补出三边和。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 线态的复内积是实数 $\cos(\alpha-\beta)$。第一组的乘积是 $(\sqrt3/2)^2(1/2)=3/8$，相角为 $0$；第二组是 $(1/2)^2(-1/2)=-1/8$，相角为 $\pi$。两组在偏振球上都位于赤道，故式 (22.2) 的虚部确实为零。相角还要看实部的符号，不能从“虚部为零”推出零相角。第二组的赤道角为 $0,2\pi/3,4\pi/3$，三点之和为零，不可能被同一个开半球包含，故也没有违背小三角形公式的条件。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 由例 22.2，$B=(1+i)/4$。顺序 $b,c,a$ 的复场为 $(1-i)a/4$，顺序 $c,b,a$ 为 $(1+i)a/4$；单臂强度同为 $1/8$。与 $ia/2$ 同相干叠加后，两场分别成为 $(1+i)a/4$、$(1+3i)a/4$，强度为 $1/8$、$5/8$，因此可分辨。这不是偏振分析器让一个次序多透了光，而是参考相位让两个反向相角产生了不同干涉项。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 小圆上系数 $\sin^2(\theta_0/2)$ 恒定，故
+$$
+ \oint\omega=2\pi\sin^2(\theta_0/2)=\pi(1-\cos\theta_0).
+$$
+$\theta_0=\pi/3$ 时为 $\pi/2$。将圆等分成 $m$ 段，角增量 $\Delta=2\pi/m$。按本章的光滑 Jones 代表，相邻内积一律为 $1-p+p e^{i\Delta}$，其中 $p=\sin^2(\theta_0/2)$。当 $\Delta\to0$ 时，它是 $1+i p\Delta+O(\Delta^2)$；靠近 $1$ 的连续相角因此为 $p\Delta+O(\Delta^2)$。对足够密的划分，每条短大圆弧都在开半球内，它的积分就是这个相角。相加给 $m p\Delta+O(m\Delta^2)=2\pi p+O(1/m)$，恰趋于小圆积分，而不是把每边主值的跳变误积成额外相位。
+
+</div>
+
+## 第二十三章　圆环瞳孔的重叠几何与归一化反差差异
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+圆环透光面积为 $\pi(1^2-(1/2)^2)=3\pi/4$，满圆孔面积为 $\pi$，比例为 $3/4$。归一化函数在位移零处为一，因为被积平方的积分就是其归一化分母。截止位移由外径决定，等于二；虽然中央面积被遮掉，外圆之间在接近这个位移时仍能出现正重叠。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+满圆孔重叠面积为
+
+$$
+I_1(3/2)=2\arccos(3/4)-\frac34\sqrt{4-9/4}
+=2\arccos(3/4)-\frac{3\sqrt7}8.
+$$
+
+故 $H_{\rm full}=(2\arccos(3/4)-3\sqrt7/8)/\pi>0$。此时 $d=R+a=3/2<2R$，交叉项及内盘项均为零，圆环归一化分母为满圆孔的 $3/4$，所以 $H_{\rm ann}/H_{\rm full}=4/3>1$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+满圆孔右导数为 $-2/\pi$；圆环的导数为 $-2/[\pi(1-1/3)]=-3/\pi$。斜率绝对值比为 $(3/\pi)/(2/\pi)=3/2$。两者都从零位移处的值一开始下降，圆环在充分小的非零位移上下降更快。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+$d=0,1$ 时小圆完全处于大圆内（$d=1$ 时内切），交面积均为 $\pi$；$d=3$ 时外切，交面积为零。$d=2$ 时公共弦横坐标
+
+$$
+c=\frac{2^2+2^2-1^2}{2\cdot2}=\frac74.
+$$
+
+从小圆中心沿左向到弦的有向距离为 $d-c=1/4$，交集面积为 $G_2(7/4)+G_1(1/4)$，其中 $G$ 按正文公式计算。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+逐点有 $0\le P_{\rm ann}(x)\le\mathbf1_{D_R}(x)$，因此两相移因子的乘积也不超过满圆孔乘积。积分给出
+
+$$
+\pi(R^2-a^2)H_{\rm ann}(d)\le\pi R^2 H_{\rm full}(d).
+$$
+
+在 $R+a\le d<2R$ 时两重叠实际上相同；只因归一化分母 $\pi(R^2-a^2)$ 更小，圆环的归一化 MTF 才更大。这说明归一化反差的提高并不等价于绝对透过或重叠量的增大，二者可同时成立。
+
+</div>
+
+## 第二十四章　光瞳相位差方差与小像差时的传递函数
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+位移 $\boldsymbol d=(d_1,d_2)$ 时，
+
+$$
+\varphi(x,y)-\varphi(x+d_1,y+d_2)=-b_1d_1-b_2d_2,
+$$
+
+与重叠位置无关。因此在重叠为正时
+
+$$
+H_\varepsilon/H_0=e^{-\mathrm i\varepsilon(b_1d_1+b_2d_2)}.
+$$
+
+模为一，MTF 完全不变，而相位因子一般不是一，会改变条纹相位。这正对应像面点响应的平移而非形状改变。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+均值为零，方差为 $a^2$。期望为
+
+$$
+\mathbb E e^{\mathrm i\varepsilon D}
+=\tfrac12 e^{\mathrm i\varepsilon a}+\tfrac12e^{-\mathrm i\varepsilon a}
+=\cos(\varepsilon a).
+$$
+
+精确 MTF 比值是 $|\cos(\varepsilon a)|$；在原点附近余弦为正，展开为 $1-\varepsilon^2 a^2/2+O(\varepsilon^4)$。例如取 $\varepsilon=\pi/(2a)$，比值为零；虽然重叠权仍为正，但两个复数贡献完全抵消。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+重叠宽度为 $L-d=1$，中心关于坐标 $x+d/2$ 对称。相位差 $D=-2(x+1/2)$ 均匀分布在 $[-1,1]$，其方差为 $1/3$。精确 MTF 比值
+
+$$
+|\operatorname{sinc}(\varepsilon\beta d(L-d))|
+=|\sin\varepsilon/\varepsilon|,
+$$
+
+零点取一。在原点附近 sinc 为正，Taylor 展开为 $1-\varepsilon^2/6+O(\varepsilon^4)$，也正是方差公式给出的结果。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+整瞳的横向均匀变量 $x\in[-L/2,L/2]$，其二、四阶矩分别为 $L^2/12,L^4/80$。因此
+
+$$
+\mathbb E_\nu\varphi=\frac{\beta L^2}{12},\quad
+\operatorname{Var}_\nu\varphi
+=\beta^2\left(\frac{L^4}{80}-\frac{L^4}{144}\right)
+=\frac{\beta^2L^4}{180}.
+$$
+
+中心强度比为 $1-\varepsilon^2\beta^2L^4/180+O(\varepsilon^4)$。这不是某固定非零位移下的重叠相位差方差；两者的平均区域不同。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+中心归一化复振幅为
+
+$$
+\frac34 e^{0}+\frac14e^{\mathrm i\pi}
+=\frac34-\frac14=\frac12,
+$$
+
+所以中心强度比为 $1/4$。这个精确值依赖的是两个区域的振幅积分比 $3:1$。只有在振幅均匀或已有权重等价依据时，几何面积比才可以代替振幅积分比；否则单凭区域面积不能确定这一归一化中心强度。
+
+</div>

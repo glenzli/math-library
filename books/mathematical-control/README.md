@@ -20,6 +20,10 @@
 12. [怎样给阶梯输入的能量除上正确的步长](12_held_input_gramian_and_energy_convergence.md)
 13. [从过去输入到将来读数：Hankel 奇异值和平衡实现](13_input_output_hankel_and_balanced_realizations.md)
 14. [平衡截断的保持稳定与能量误差界](14_balanced_truncation_stability_and_energy_bound.md)
+15. [输出有直通项时，怎样用一个矩阵验证无源](15_feedthrough_passivity_and_positive_real_certificate.md)
+16. [按储能的尺子投影，降阶后才不会凭空生能](16_energy_metric_projection_for_passive_systems.md)
+17. [持续参考信号与输出调节方程](17_output_regulator_equations_and_persistent_reference_modes.md)
+18. [积分跟踪的零频秩与鲁棒平衡](18_integral_tracking_zero_frequency_and_robust_equilibria.md)
 
 [习题解答](SOLUTIONS.md)
 

@@ -22,6 +22,14 @@
 14. [近心点的一阶进动，怎样从平均势读出](14_first_order_apsidal_shift_from_averaged_central_perturbations.md)
 15. [中心构型与固定惯量的形状极值](15_central_configurations_and_fixed_inertia_shapes.md)
 16. [Kepler 同形运动与径向碰撞尺度](16_kepler_homographic_orbits_and_radial_collapse.md)
+17. [把天体排成一列，每种顺序有几个中心构型](17_ordered_collinear_central_configurations_and_euler_polynomial.md)
+18. [把总碰撞放到边界上，形状方程还能继续读](18_radial_blowup_and_collision_shape_dynamics.md)
+19. [中心构型旁边的扰动，究竟向内还是向外发展](19_collision_restpoint_shape_hessians_and_equilateral_modes.md)
+20. [共线碰撞的形状方向并不等价，转动还要另外剔除](20_collinear_collision_modes_and_angular_momentum_reduction.md)
+21. [把三体的完整形状铺在球上，直接读出三条边的引力势](21_equal_mass_shape_sphere_and_exact_potential.md)
+22. [形状球上的三处通道，在同一个势值一起打通](22_shape_potential_sublevel_topology_and_euler_necks.md)
+23. [在固定角动量下，哪些大小和形状还能同时出现](23_nonzero_momentum_amended_potential_and_hill_regions.md)
+24. [没有总角动量，三角形也能在一次形变循环后转过角度](24_mechanical_connection_and_reconstructed_shape_phase.md)
 
 [习题解答](SOLUTIONS.md)
 

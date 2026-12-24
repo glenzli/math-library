@@ -24,6 +24,14 @@
 15. [极弱外场怎样切换两相，也怎样拉近配分零点](15_two_phase_field_window_and_first_partition_zeros.md)
 16. [允许单个自旋取零以后，磁化能够突然跳起来](16_spin_one_mean_field_continuous_and_discontinuous_onset.md)
 17. [六次涨落窗口里，二次、四次和微弱外场怎样同时留下](17_tricritical_window_and_sextic_magnetization_limits.md)
+18. [三临界点旁边，共存曲线怎样弯出去](18_spin_one_coexistence_curve_and_three_well_curvatures.md)
+19. [三峰共存时，有限系统把概率分给谁](19_three_well_laplace_weights_and_field_zeros.md)
+20. [偶子图展开与 Ising 两点函数的路径界](20_ising_even_subgraphs_sources_and_path_bounds.md)
+21. [环面 Ising 的四个周回扇区与温度对偶](21_ising_torus_twists_and_four_sector_duality.md)
+22. [多色平均场 Potts 模型中的一阶转变为什么恰在这个温度](22_mean_field_potts_exact_first_order_coexistence.md)
+23. [Potts 共存的有限样本权重：各个极小点并非等概率](23_potts_coexistence_laplace_weights_and_gaussian_fluctuations.md)
+24. [一维 Potts 环的转移矩阵与精确的颜色对比关联](24_potts_ring_transfer_matrix_and_exact_contrast_correlations.md)
+25. [多色闭环的变色边与稀少事件的倾斜 Poisson 极限](25_potts_ring_domain_wall_counts_and_tilted_poisson_limit.md)
 
 [习题解答](SOLUTIONS.md)
 

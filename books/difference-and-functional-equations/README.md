@@ -25,6 +25,14 @@
 17. [只改一个端点，两份频率怎样确定整条链](17_boundary_rank_one_perturbation_and_two_spectra_inverse.md)
 18. [Fréchet 差分与广义多项式](18_frechet_differences_and_generalized_polynomials.md)
 19. [Hyers 稳定性、二进尺度与临界指数](19_hyers_stability_dyadic_scales_and_critical_exponent.md)
+20. [余弦的加法公式如何逼出一个微分方程](20_dalembert_cosine_automatic_regularity_and_wilson.md)
+21. [几维空间的余弦，为什么只沿一个方向变化](21_multivariate_cosines_rank_one_and_torus.md)
+22. [知道所有平行四边形的平方差，就能找回双线性形式](22_quadratic_functional_equation_and_parallelogram_polarization.md)
+23. [只在垂直方向相加，为什么仍能决定函数的全部形状](23_orthogonally_additive_functions_and_radial_decomposition.md)
+24. [有限维平移空间与指数多项式](24_finite_translation_spaces_and_exponential_polynomials.md)
+25. [采样混叠、最低递推及 Hankel 秩](25_sampled_exponentials_aliasing_and_exact_hankel_rank.md)
+26. [Abel 坐标与实参数迭代](26_abel_coordinates_and_fractional_interval_iterations.md)
+27. [归一化迭代与 Schröder 共轭](27_schroeder_conjugacy_by_normalized_iterations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -37,3 +45,11 @@
 第十四章用离散正基态重写路径能量和谱隙；第十五章用带符号的能量分解核查各阶本征向量的节点数。
 
 第十八章从等步高阶差推出混合差与广义多项式；第十九章计算近似加法的二进稳定性，并给出线性误差的反例。
+
+第二十章证明可测余弦方程的自动正则性并求 Wilson 伴随解；第二十一章用 Hessian 秩一限制多变量频率与环面周期。
+
+第二十二章从二次函数方程极化出对称双加映射并刻画内积范数；第二十三章通过奇偶分解与正交平面坐标，求出正交可加函数的线性、径向二次部分。
+
+第二十四章证明有限维连续平移空间的自动光滑性及指数多项式分类；第二十五章分析等距采样的混叠，证明最小递推和 Hankel 精确秩并计算系数恢复。
+
+第二十六章以基本轨道区间拼接 Abel 坐标和实参数迭代，区分不同迭代根；第二十七章以归一化轨道及统一导数乘积证明吸引固定点的规范 Schröder 共轭。

@@ -129,6 +129,286 @@
       "title": "第二十三章　矩形互补配对与 Grassmann 流形的度"
     },
     {
+      "id": "padded-specht-character-polynomials-and-pieri",
+      "file": "24_padded_specht_character_polynomials_and_pieri.md",
+      "title": "第二十四章　首行越填越长，特征标怎样留在同一份多项式里"
+    },
+    {
+      "id": "cycle-factorial-moments-and-stable-kronecker",
+      "file": "25_cycle_factorial_moments_and_stable_kronecker.md",
+      "title": "第二十五章　循环阶乘矩与稳定 Kronecker 重数"
+    },
+    {
+      "id": "chromatic-symmetric-functions-and-weighted-contraction",
+      "file": "26_chromatic_symmetric_functions_and_weighted_contraction.md",
+      "title": "第二十六章　着色对称函数：不只问有多少种着色"
+    },
+    {
+      "id": "acyclic-orientations-and-quasisymmetric-reciprocity",
+      "file": "27_acyclic_orientations_and_quasisymmetric_reciprocity.md",
+      "title": "第二十七章　把着色的不等号放松：无圈定向和拟对称互反"
+    },
+    {
+      "id": "q-lucas-and-subset-cyclic-sieving",
+      "file": "28_q_lucas_and_subset_cyclic_sieving.md",
+      "title": "第二十八章　将计数多项式代入单位根：q-Lucas 公式与子集循环筛"
+    },
+    {
+      "id": "fixed-content-necklaces-and-orbit-residue-polynomials",
+      "file": "29_fixed_content_necklaces_and_orbit_residue_polynomials.md",
+      "title": "第二十九章　固定颜色数的项链：周期、轨道与次数余数"
+    },
+    {
+      "id": "rectangle-rowmotion-and-stanley-thomas-rotation",
+      "file": "30_rectangle_rowmotion_and_stanley_thomas_rotation.md",
+      "title": "第三十章　矩形行运动与 Stanley–Thomas 旋转字"
+    },
+    {
+      "id": "rowmotion-window-complements-and-rectangle-homomesy",
+      "file": "31_rowmotion_window_complements_and_rectangle_homomesy.md",
+      "title": "第三十一章　窗口互补与矩形轨道上的同均性"
+    },
+    {
+      "id": "product-of-chains-and-symmetric-rank-decompositions",
+      "file": "32_product_of_chains_and_symmetric_rank_decompositions.md",
+      "title": "第三十二章　有限链乘积的对称链分解与秩多项式"
+    },
+    {
+      "id": "boolean-bracket-matching-and-ballot-chain-multiplicities",
+      "file": "33_boolean_bracket_matching_and_ballot_chain_multiplicities.md",
+      "title": "第三十三章　布尔格的括号匹配、起始词与 ballot 枚举"
+    },
+    {
+      "id": "boolean-up-down-strings-and-inclusion-ranks",
+      "file": "34_boolean_up_down_strings_and_inclusion_ranks.md",
+      "title": "第三十四章　布尔格的升降分解与包含矩阵"
+    },
+    {
+      "id": "johnson-graph-spectra-and-intersection-matrices",
+      "file": "35_johnson_graph_spectra_and_intersection_matrices.md",
+      "title": "第三十五章　Johnson 图的谱与子集交叠矩阵"
+    },
+    {
+      "id": "hall-littlewood-cauchy-kernel-and-dual-bases",
+      "file": "36_hall_littlewood_cauchy_kernel_and_dual_bases.md",
+      "title": "第三十六章　变形的 Cauchy 核与 Hall–Littlewood 单行函数"
+    },
+    {
+      "id": "vertex-operators-and-two-row-raising",
+      "file": "37_vertex_operators_and_two_row_raising.md",
+      "title": "第三十七章　两行之间的次数怎样由顶点算子转移"
+    },
+    {
+      "id": "subspace-up-down-strings-and-inclusion-ranks",
+      "file": "38_subspace_up_down_strings_and_inclusion_ranks.md",
+      "title": "第三十八章　子空间格的升降链与包含矩阵的秩"
+    },
+    {
+      "id": "grassmann-graph-spectrum-and-distance-counts",
+      "file": "39_grassmann_graph_spectrum_and_distance_counts.md",
+      "title": "第三十九章　Grassmann 图的谱与距离层"
+    },
+    {
+      "id": "two-row-promotion-and-noncrossing-matching-rotation",
+      "file": "40_two_row_promotion_and_noncrossing_matching_rotation.md",
+      "title": "第四十章　两行标准杨表的提升，其实是在转一圈圆弦"
+    },
+    {
+      "id": "promotion-fixed-points-and-catalan-cyclic-sieving",
+      "file": "41_promotion_fixed_points_and_catalan_cyclic_sieving.md",
+      "title": "第四十一章　旋转后有几张表不变：两行矩形的 Catalan 循环筛"
+    },
+    {
+      "id": "zero-hecke-sorting-basis-and-simple-modules",
+      "file": "42_zero_hecke_sorting_basis_and_simple_modules.md",
+      "title": "第四十二章　0-Hecke 代数：把一串局部排序动作当成乘法"
+    },
+    {
+      "id": "zero-hecke-poset-modules-and-quasisymmetric-characteristics",
+      "file": "43_zero_hecke_poset_modules_and_quasisymmetric_characteristics.md",
+      "title": "第四十三章　线性扩张怎样变成 0-Hecke 模的拟对称特征"
+    },
+    {
+      "id": "path-chromatic-symmetric-functions-in-elementary-basis",
+      "file": "44_path_chromatic_symmetric_functions_in_elementary_basis.md",
+      "title": "第四十四章　路径的着色对称函数：从连续段看见初等正性"
+    },
+    {
+      "id": "cycle-chromatic-symmetric-functions-and-marked-cuts",
+      "file": "45_cycle_chromatic_symmetric_functions_and_marked_cuts.md",
+      "title": "第四十五章　圈的着色对称函数：给一道切口作标记"
+    },
+    {
+      "id": "ballot-subsets-and-integral-bier-bases",
+      "title": "第四十六章　选票子集怎样给出布尔格的整系数基",
+      "file": "46_ballot_subsets_and_integral_bier_bases.md"
+    },
+    {
+      "id": "wilson-inclusion-diagonal-and-modular-rank",
+      "title": "第四十七章　包含矩阵的整对角形与有限特征中的降秩",
+      "file": "47_wilson_inclusion_diagonal_and_modular_rank.md"
+    },
+    {
+      "id": "noncrossing-partitions-root-blocks-and-narayana-numbers",
+      "title": "第四十八章　非交叉分拆：含一的那个块如何分出 Narayana 数",
+      "file": "48_noncrossing_partitions_root_blocks_and_narayana_numbers.md"
+    },
+    {
+      "id": "kreweras-complement-chord-regions-and-rotation",
+      "title": "第四十九章　Kreweras 补：在旧弦之间再塞进一份非交叉分拆",
+      "file": "49_kreweras_complement_chord_regions_and_rotation.md"
+    },
+    {
+      "id": "absolute-permutation-order-and-noncrossing-geodesics",
+      "title": "第五十章　置换的绝对序：从一个长圈剪出所有非交叉分拆",
+      "file": "50_absolute_permutation_order_and_noncrossing_geodesics.md"
+    },
+    {
+      "id": "permutation-kreweras-complement-and-rank-reversal",
+      "title": "第五十一章　从置换读 Kreweras 补：下一个标签为何先走前驱",
+      "file": "51_permutation_kreweras_complement_and_rank_reversal.md"
+    },
+    {
+      "id": "flag-adjacency-and-generic-hecke-multiplication",
+      "title": "第五十二章　从有限域全旗得到 Hecke 乘法：一个方向特殊，其余都一样",
+      "file": "52_flag_adjacency_and_generic_hecke_multiplication.md"
+    },
+    {
+      "id": "hecke-bar-involution-and-r-polynomial-recursion",
+      "title": "第五十三章　Hecke 代数的条对合：把一面旗的回程写成 R 多项式",
+      "file": "53_hecke_bar_involution_and_r_polynomial_recursion.md"
+    },
+    {
+      "id": "hecke-normalization-and-bar-canonical-basis",
+      "title": "第五十四章　Hecke 的规范基：为什么只保留负幂就能唯一修正",
+      "file": "54_hecke_normalization_and_bar_canonical_basis.md"
+    },
+    {
+      "id": "canonical-hecke-products-and-mu-coefficients",
+      "title": "第五十五章　规范 Hecke 基的乘法：哪些常数项必须扣回去",
+      "file": "55_canonical_hecke_products_and_mu_coefficients.md"
+    },
+    {
+      "id": "knuth-moves-and-tableau-row-words",
+      "title": "第五十六章　Knuth 局部交换：把插入过程改写成换三项的字",
+      "file": "56_knuth_moves_and_tableau_row_words.md"
+    },
+    {
+      "id": "greene-disjoint-subsequences-and-shape-recovery",
+      "title": "第五十七章　Greene 的分组子序列：为什么整张杨图都能从原字读出",
+      "file": "57_greene_disjoint_subsequences_and_shape_recovery.md"
+    },
+    {
+      "id": "hook-walk-and-uniform-standard-tableaux",
+      "title": "第五十八章　钩游走：只看当前格的钩，为什么能均匀生成标准表",
+      "file": "58_hook_walk_and_uniform_standard_tableaux.md"
+    },
+    {
+      "id": "weighted-hook-walk-and-conditional-jump-traces",
+      "title": "第五十九章　加权钩游走：知道终点以后，哪些行列会被访问",
+      "file": "59_weighted_hook_walk_and_conditional_jump_traces.md"
+    },
+    {
+      "id": "young-lattice-differential-poset-and-normal-ordering",
+      "file": "60_young_lattice_differential_poset_and_normal_ordering.md",
+      "title": "第六十章　Young 格的微分偏序：添一格与删一格为什么差一个单位"
+    },
+    {
+      "id": "oscillating-tableaux-heisenberg-counts-and-partial-matchings",
+      "file": "61_oscillating_tableaux_heisenberg_counts_and_partial_matchings.md",
+      "title": "第六十一章　振荡杨表：添删路径与部分匹配之间的精确双射"
+    },
+    {
+      "id": "plancherel-growth-down-up-chain-and-exact-spectrum",
+      "file": "62_plancherel_growth_down_up_chain_and_exact_spectrum.md",
+      "title": "第六十二章　Plancherel 增长与 Young 格下上链的精确谱"
+    },
+    {
+      "id": "stirling-down-up-mixture-and-coupon-mixing-bound",
+      "file": "63_stirling_down_up_mixture_and_coupon_mixing_bound.md",
+      "title": "第六十三章　Stirling 展开与收集券混合：下上链的转移幂为什么会出现重新随机化"
+    },
+    {
+      "id": "young-content-transition-measure-and-corner-cauchy-transform",
+      "file": "64_young_content_transition_measure_and_corner_cauchy_transform.md",
+      "title": "第六十四章　杨图角格的内容转移测度：有理函数的留数就是添格概率"
+    },
+    {
+      "id": "plancherel-content-martingales-and-exact-variances",
+      "file": "65_plancherel_content_martingales_and_exact_variances.md",
+      "title": "第六十五章　Plancherel 增长中的内容鞅：全图内容和及平方和的精确波动"
+    },
+    {
+      "id": "plancherel-addable-content-fixed-even-moment-bounds",
+      "file": "66_plancherel_addable_content_fixed_even_moment_bounds.md",
+      "title": "第六十六章　新增格内容的任意固定偶阶矩：不用极限形状也能控制大跳步"
+    },
+    {
+      "id": "content-martingale-joint-gaussian-limit-characteristic-proof",
+      "file": "67_content_martingale_joint_gaussian_limit_characteristic_proof.md",
+      "title": "第六十七章　内容和与平方内容和的联合高斯极限：条件特征函数的直接证明"
+    },
+    {
+      "id": "plancherel-content-moment-induction-and-catalan-limits",
+      "file": "68_plancherel_content_moment_induction_and_catalan_limits.md",
+      "title": "第六十八章　归一化内容矩的逐阶极限：Catalan 数如何从边界转移式中出现"
+    },
+    {
+      "id": "semicircle-transition-measure-and-empirical-content-mixture",
+      "file": "69_semicircle_transition_measure_and_empirical_content_mixture.md",
+      "title": "第六十九章　半圆转移测度与全格内容分布：两种测度为什么不一样"
+    },
+    {
+      "id": "plancherel-russian-profile-uniform-limit-shape",
+      "file": "70_plancherel_russian_profile_uniform_limit_shape.md",
+      "title": "第七十章　从内容密度恢复 Young 图边界：Plancherel 形状的一致极限"
+    },
+    {
+      "id": "young-shape-area-bulk-row-limits-and-edge-boundary",
+      "file": "71_young_shape_area_bulk_row_limits_and_edge_boundary.md",
+      "title": "第七十一章　回到普通行列坐标：内部行长极限、面积收敛与最长行的边界问题"
+    },
+    {
+      "id": "poissonized-plancherel-gessel-toeplitz-determinant",
+      "file": "72_poissonized_plancherel_gessel_toeplitz_determinant.md",
+      "title": "第七十二章　Poisson 化的 Plancherel 分布：最长行分布的精确 Toeplitz 行列式"
+    },
+    {
+      "id": "finite-row-plancherel-projection-determinantal-process",
+      "file": "73_finite_row_plancherel_projection_determinantal_process.md",
+      "title": "第七十三章　有限行 Plancherel 的正交投影点过程：从子行列式平方读出相关函数"
+    },
+    {
+      "id": "infinite-plancherel-projection-discrete-bessel-kernel",
+      "file": "74_infinite_plancherel_projection_discrete_bessel_kernel.md",
+      "title": "第七十四章　去掉行数限制：双边移位算子的离散 Bessel 投影核"
+    },
+    {
+      "id": "bessel-tail-depoissonization-and-longest-row-constant",
+      "file": "75_bessel_tail_depoissonization_and_longest_row_constant.md",
+      "title": "第七十五章　从离散 Bessel 核控制最右粒子：最长行的精确常数二"
+    },
+    {
+      "id": "bessel-turning-point-airy-kernel-and-uniform-envelope",
+      "file": "76_bessel_turning_point_airy_kernel_and_uniform_envelope.md",
+      "title": "第七十六章　Bessel 转折点的 Airy 核：为什么边缘波动尺度是立方根"
+    },
+    {
+      "id": "airy-fredholm-edge-limit-and-depoissonization",
+      "file": "77_airy_fredholm_edge_limit_and_depoissonization.md",
+      "title": "第七十七章　Airy Fredholm 行列式的边缘极限：从 Poisson 化回到固定秩"
+    },
+    {
+      "id": "airy-transform-trace-class-and-positive-fredholm-determinant",
+      "file": "78_airy_transform_trace_class_and_positive_fredholm_determinant.md",
+      "title": "第七十八章　Airy 变换与半线压缩：为什么边缘 Fredholm 行列式处处为正"
+    },
+    {
+      "id": "airy-resolvent-painleve-two-and-fredholm-log-derivative",
+      "file": "79_airy_resolvent_painleve_two_and_fredholm_log_derivative.md",
+      "title": "第七十九章　从 Airy 预解算子到 Painlevé II：Tracy–Widom 分布的非线性方程"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -981,3 +981,559 @@ $$
 **解。** 一个平凡系数闭链 $\omega$ 在商模中乘 $\overline m_1$，可提升为 $\omega\otimes m_1$。公式 (29.1) 对它给 $(d_0\omega)\otimes m_1+(a\wedge\omega)\otimes m_0$，前项为零，故连接映射为左乘 $[a]$。在一次，$[a]$ 的像为零，$[b]$ 的像 $[a\wedge b]$ 也因 $dc=-a\wedge b$ 为零。从二次到三次，$[a\wedge c]$ 的像为零，而 $[b\wedge c]$ 的像为非零的 $[a\wedge b\wedge c]$，因此后一个连接映射满且秩一。
 
 </div>
+
+## 第三十章
+
+[返回章末习题](30_cartan_eilenberg_resolutions_and_composite_derived_functors.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 马蹄引理对分解每个次数给一个直和，故逐项确实分裂。若在复形范畴中有分裂，即中间分解到右分解的投影有链映射截面，对它们取 $H^0$ 就会得到原来的满射 $\mathbb Z/4\to\mathbb Z/2$ 的截面。这是不可能的：右边非零元的所有提升都是模四奇数，阶为四；而一个群同态必须把阶为二的元素送到阶整除二的元素。故逐项分裂不能替换为复形分裂。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 若 $F$ 正合，则 $R^qF=0$ 对 $q>0$，故只留 $q=0$ 的一行，所有 $d_r$（$r\ge2$）因负次数或零行消失。总次数 $n$ 唯一的滤过商就是 $R^nG(F(A))$，得到 $R^n(GF)(A)\cong R^nG(F(A))$。若 $G$ 正合，则 $R^pG=0$ 对 $p>0$，只留 $p=0$ 的一列；同理得到 $R^n(GF)(A)\cong G(R^nF(A))$。两种情况均无附加的扩张问题，因为每个总次数只含一层。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 写左伴随为 $L:\mathcal B\to\mathcal A$，令 $I$ 为 $\mathcal A$ 中的注入对象。对单态 $B'\hookrightarrow B$ 和箭头 $B'\to F(I)$，由伴随得到 $L(B')\to I$。正合性保证 $L(B')\hookrightarrow L(B)$ 仍是单态，注入性给延拓 $L(B)\to I$。再用伴随回到 $\mathcal B$，便得到所需延拓 $B\to F(I)$。所以 $F(I)$ 注入；计算任何左正合 $G$ 的高阶导出时，注入对象可用只有零次一项的分解，故 $R^{p>0}G(F(I))=0$。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 横向先取上同调时，$p=1$ 的 $c\mapsto b$ 为恒等，因此该列消失；只有 $(0,1)$ 的 $[a]$ 与 $(2,0)$ 的 $[z]$ 留在 $E_1$，且 $d_1=0$。总微分为 $Da=-b$、$Dc=b+m z$，所以 $a+c$ 在保持 $p=0$ 领头项不变的前提下消去 $p=1$ 的边界，并有 $D(a+c)=m z$。故 $d_2([a])=m[z]$。复形只在总次数一、二有项；稳定页只有 $(2,0)$ 的 $\mathbb Z/m$，故 $H^1=0$、$H^2=\mathbb Z/m$。把总微分按基 $(a,c)$ 到 $(b,z)$ 写出，矩阵为
+$$
+\begin{pmatrix}-1&1\\0&m\end{pmatrix}.
+$$
+第一行可消去，剩乘 $m$，直接验证核与余核。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 增广 $K^q\hookrightarrow J^{0,q}$ 与横向微分交换，且其像被纵向微分杀掉。应用 $G$ 后仍如此，给出从 $GK^\bullet$ 到总复形的链映射；由定理的另一种读法，它诱导总上同调的识别。边缘映射先在总闭元上只保留 $p=0$ 项，再取横向上同调。若闭元来自 $G(Z^nK)$，其增广在 $G(Z^{0,n})$ 中，水平取类就是整条分解的商箭头到 $G(W^{0,n})$。由于 $G$ 左正合，$G(H^n(K))$ 正是 $G(W^{0,n})$ 的纵向零次循环；该箭头因此就是 $G(Z^nK\to H^n(K))$。换一个 $GK$ 的闭元代表只加由 $B^nK$ 产生的边界，其像为零，故公式在上同调上良定义。
+
+</div>
+
+## 第三十一章
+
+[返回章末习题](31_group_extension_spectral_sequence_and_five_term_transgression.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 对 $Q$-模，平均算子为 $x\mapsto |Q|^{-1}\sum_{q\in Q}qx$，像在不变量中。若一个满射目标中的 $y$ 由 $Q$ 固定，先任取提升 $x$，平均后的 $x$ 仍映到 $y$，故取不变量保持满射；左正合性本来成立，因此它正合。$H^p(Q,L)=0$ 对 $p>0$。所以谱序列只留 $p=0$ 列，每个总次数只有一层，得到 $H^n(E,M)\cong H^n(N,M)^Q$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 用 $|N|^{-1}\sum_{n\in N}n$ 同样可以将固定元的任意提升改成 $N$-固定提升，故取 $N$ 不变量正合。它的值本来是 $Q$-模，在模范畴中检验短正合只需检验底层箭头；平均得到的满射足以证明 $F$ 正合。于是 $H^q(N,M)=0$ 对 $q>0$，只留 $q=0$ 一行，得到 $H^n(E,M)\cong H^n(Q,M^N)$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 平凡系数下 $H^1$ 正是同态到 $\mathbb F_p$ 的加法群。若 $E=C_{p^3}=\langle t\rangle$，核 $N=\langle t^p\rangle$；对任意同态 $\phi$，$\phi(t^p)=p\phi(t)=0$，所以限制零。在分裂积中，任意 $\psi:N\to\mathbb F_p$ 均可与第一坐标投影复合，得到延拓，故限制满。于是由五项正合列，前者的 $d_2$ 单射且两边一维，后者的 $d_2$ 为零。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 行、列均按 $0,1,2$ 排列，进位表为
+$$
+\begin{pmatrix}
+0&0&0\\
+0&0&1\\
+0&1&1
+\end{pmatrix}.
+$$
+若是 $(\delta u)(a,b)=u(b)-u((a+b)_3)+u(a)$，在中间列上求和：第一项给 $3u(1)=0$，后两项因 $a\mapsto(a+1)_3$ 为置换而相消。但进位表的中间列之和为 $1$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 因 $p$ 为奇数，$|Q|=2$ 在 $\mathbb F_p$ 中可逆，依练习 31.1，只需取 $H^1(C_p,k)$ 的 $C_2$ 不变量。对一次同态 $\phi$，求逆把其生成元的值从 $\phi(t)$ 送到 $\phi(t^{-1})=-\phi(t)$；唯一固定值为零。故 $H^1(E,k)=0$。第二页第一下标大于零的列已经全部为零；特别没有从一次不变量出发的非零传递。消失发生在取商群不变量那一步。
+
+</div>
+
+
+
+## 第三十二章
+
+[返回章末习题](32_hochschild_insertions_and_minimal_a_infinity_coordinates.md#习题)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 复合的线性部分恒等，二元部分 $F_2+G_2$ 必须为零，故 $G_2=-F_2$。元数三的 $(FG)_3$ 由四种分块给
+$$
+F_3+F_2(G_2,1)+F_2(1,G_2)+G_3 .
+$$
+它必须为零，所以 $G_3=-F_3+F_2(F_2,1)+F_2(1,F_2)$。由于这些坐标分量次数全为零，分块不另生换位符号。反向的 $(GF)_3$ 是 $G_3+G_2(F_2,1)+G_2(1,F_2)+F_3$，代入后同样全部抵消。二元部分 $G_2+F_2$ 也为零，符合恒等映射在元数大于一处的投影。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 未平移前各输入次数为零，所以它们移入 $W$ 后次数为 $-1$。二上链的移位映射 $c$ 为次数一；在 $b_2\circ c$ 中第二个插入要越过一个 $sa$，所以相差负号。$c\circ b_2$ 同样如此。两映射均为奇次，交换子取加法。去掉输出的 $s$，所得四项为
+$$
+q(a,b)c_0-aq(b,c_0)+q(ab,c_0)-q(a,bc_0),
+$$
+其中用 $c_0$ 表示第三个元素，以免与二上链的移位映射混淆。这正是通常 Hochschild 微分的负号。若 $q(a,b)=ab$，代入后出现两份 $(ab)c_0$ 与负的两份 $a(bc_0)$，由结合律相消，故它是闭上链。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** $h$ 的次数为零，因为 $sx$ 的次数是 $-1$，$su$ 的次数是 $-2$。对题给三元组，$b_2$ 先作用所得 $x^2$ 和 $xy$ 都为零；而先作用 $h$ 仅前两个输入有贡献。于是
+$$
+(\delta h)(sx,sx,sy)=b_2(su,sy)=-s(uy),
+$$
+因 $uy$ 在该代数中非零，所以这一读数确实非零。令 $F_1=1,F_2=h$，其它分量为零，构成余代数同构 $F$。定义 $B=F^{-1}b_2F$，它的平方为零。用 $FB=b_2F$ 的元数三公式，得到 $b_3=\delta h$。因此这个结构的上述三元读数不为零，但 $F$ 与严格二元结构直接同构；非零读数在此只是一个非零边界。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 若 $F$ 是同构，则 $B'=FBF^{-1}$。因 $F^{-1}$ 不增长词长，而 $B$ 在长度小于 $r$ 上全为零，$B'$ 在这些长度上也全为零。对正好长度 $r$ 的词，$F^{-1}$ 的所有非线性分量都只会给更短的词，经过 $B$ 后全部消失。留下的部分是对各输入分别作用 $F_1^{-1}$，再施 $b_r$；结果长度一，最后的 $F$ 只作用 $F_1$。故 $b'_r=F_1 b_r(F_1^{-1})^{\otimes r}$。它不可能为零，因为 $F_1$ 可逆。不必限制任何低阶坐标分量，原因正是连原二元项也为零，低阶坐标改变没有可与之组合的低阶运算。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 最小结构的一元微分为零，故在线性项处“上同调同构”就是分次向量空间同构。元数二的 $FB=B'F$ 给 $F_1 b_2=b'_2(F_1\otimes F_1)$。将目标空间用 $F_1^{-1}$ 识别回源空间，并逐输出和全部输入相应地运输其分量，即可把 $b'_2$ 换成 $b_2$；同时式 (32.1) 的插入在这种零次线性换元下不改变，所以 Hochschild 微分和类空间也已被同一识别搬回。运输后的态射是线性项为恒等的 $\widetilde F$。应用 (32.4) 在 $r=3$ 的结论，三元差恰是 $-\delta\widetilde F_2$，故两个类相同。先由元数二建立识别，是比较元数三的前提。
+
+</div>
+
+## 第三十三章
+
+[返回章末习题](33_a_infinity_arity_extensions_and_hochschild_obstructions.md#习题)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 若先做元数 $j$ 的操作、再做元数 $i$ 的操作并投到长度一，所需输入数是 $i+j-1$。元数四只有 $(i,j)=(2,3),(3,2)$，故是 $\delta b_3$。元数五有 $(2,4),(3,3),(4,2)$，故为 $\delta b_4+b_3\circ b_3$。元数六有 $(2,5),(3,4),(4,3),(5,2)$，所得式确为 $\delta b_5+b_3\circ b_4+b_4\circ b_3$。若 $\delta b_3=0$，作为余导子的交换子 $b_2 b_3+b_3 b_2$ 整体为零，因为它只有元数四的长度一分量。于是 $b_2 b_3^2=-b_3 b_2 b_3=b_3^2 b_2$；将这个等式投到元数六的长度一项，得到 $\delta(b_3\circ b_3)=0$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 在 $x^{\otimes5}$ 上皆为次数零的前缀，所以三个插入位置都不另带号。内层产生的 $y$ 依次在外层的第一、第二、第三位，故 $b_3\circ b_3$ 的值为 $(A+B+C)z$。对其它基词，若有 $z$，它不是任何非零内层输入的一部分，且若留在外层仍使该外层项为零。若有 $y$ 且内层不接触它，内层的非零运算要么产生额外的 $y$，要么产生 $z$；外层两种都不接受。若内层接触原有的 $y$ 并且非零，内层输出为 $z$，外层还是零。因此这个平方分量只要在全 $x$ 上检查即可。
+
+由 $b_2=0$，四元方程无任何可用于修正的项，故有延拓必有 $A+B+C=0$。在此条件下 $b_3\circ b_3$ 全为零，$b_3$ 的平方作为余导子也全为零，所以令各更高项为零便得到延拓。以上推导在特征二仍适用，因为三项没有预设的异号。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** $n$ 个输入的总次数是 $-n$，若一次映射 $b_n$ 非零，输出次数 $1-n$ 必为 $-1$，因此 $n=2$。同理，$F_j$ 次数零，如果非零，输出次数 $-j$ 只能是 $-1$，故 $j=1$。去平移后向量空间集中在次数零，$b_2^2=0$ 的长度一分量就是普通结合律：作用在第二位置须跨过一个次数 $-1$ 的元素，故所得两个括号式的号相反。态射条件退成线性项保持乘法，可逆时就是通常的结合代数同构，仍不要求单位条件。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 由 $F$ 的可逆性，所求结构就是 $B=F^{-1}b_2F$。在三个输入上，左端 $FB$ 投到长度一给 $b_3+h\circ b_2$；右端给 $b_2(h,1)+b_2(1,h)$，故 $b_3=\delta h$。在四个输入上，左端仍只有两种可见的输出长度，给 $b_4+h\circ b_3$；右边要先拼成两个块，且每块长度不超过二，只可能是 $(2,2)$，给 $b_2(h,h)$。于是
+$$
+b_4=b_2(h,h)-h\circ b_3 .
+$$
+最后 $B^2=F^{-1}b_2^2F=0$，把此式投到元数五就是 $\delta b_4+b_3\circ b_3=0$。这里四元补偿不靠猜测，而由同一次换坐标的四输入分块确定。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 所给映射次数确为一；含次数一输入的词若再升一次，就不可能落到 $W^0$ 或 $W^1$，所以次数本身迫使其它基词上为零。任何非零内层运算的输出都在 $W^1$，因而外层一定为零，即 $b_3\circ b_3=0$。于是不用更高项就得到平方零的余导子。当 $b_2=0$ 时 $\delta=0$，所以 $\mathcal H(3,1)$ 就是 $C_3^1$，在 $W^0,W^1$ 都非零时确有非零的 $\operatorname{Hom}((W^0)^{\otimes3},W^1)$。例 33.2 额外有 $W^2$，允许一次输出在 $W^1$ 之后再被送入 $W^2$；本题不允许这个嵌套，故其延拓结果不同。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1** $d_1$ 的核由 $v=(-2,1)^{\mathsf T}$ 生成，像为 $3\mathbb Z$；取 $u=(1,0)^{\mathsf T}$，它是像生成元 $3$ 的提升。$v,u$ 的行列式是 $-1$，确为整数基。此时 $d_2(1)=5v$，而 $d_1(v)=0,d_1(u)=3$，所以两块为 $P_1(5)$ 和 $P_0(3)$。得 $H_1=\mathbb Z/5,H_0=\mathbb Z/3$，其余次数为零。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2** 无环时，标准形不能有自由单项，也不能有非单位的二项块；故全是单位二项块，逐块用逆微分收缩即可。反例中 $2\mathbb Z$ 是末箭头的核，首箭头单射且末箭头满射，所以在三次均正合。若有收缩，则次数零的同伦条件要求从 $\mathbb Z/2$ 到 $\mathbb Z$ 的提升 $h$ 满足 $q_2h=\mathrm{id}$，但从挠模到无挠的 $\mathbb Z$ 的任何同态均为零。故不可缩。这里的最终链模不自由，不能应用定理。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3** 所求代表为 $F_0\oplus P_0(6)\oplus P_1(4)$。次数零链模由自由单项与 $P_0(6)$ 的下层组成，秩二；次数一由 $P_0(6)$ 的上层与 $P_1(4)$ 的下层组成，秩二；次数二只有 $P_1(4)$ 的上层，秩一。由推论 34.3 可以同时达到这些最小秩，且再加的单位块只会增加其所在的相邻两次秩。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4** 第一个块在两次非零的链模秩都是一，第二个都是二，故不存在链复形同构。第二个复形的二阶矩阵 $\operatorname{diag}(3,4)$ 的一阶子式最大公因数为 $1$、二阶行列式为 $12$，所以 Smith 形为 $\operatorname{diag}(1,12)$。这给链同构 $P_0(3)\oplus P_0(4)\cong P_0(1)\oplus P_0(12)$。去掉可缩的单位块后两者同伦等价，且零次同调都为 $\mathbb Z/12$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5** 总次数 $2,1,0$ 的链模分别为 $\mathbb Z,\mathbb Z^2,\mathbb Z$。次数一先取「第一因子在上层」的向量、再取「第二因子在上层」的向量。依张量微分的符号，$d_2=(-b,a)^{\mathsf T}$、$d_1=(a,b)$，故乘积为零。令 $g=\gcd(a,b)$，Bézout 给 $d_1$ 的像是 $g\mathbb Z$，核由 $(-b/g,a/g)^{\mathsf T}$ 生成，因为 $a/g,b/g$ 互素。$d_2$ 将 $1$ 送入此生成元的 $g$ 倍，且它非零，所以 $H_2=0$、$H_1=\mathbb Z/g$、$H_0=\mathbb Z/g$。$g=1$ 时两个挠群都为零。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1** 同次块有映射群 $(\mathbb Z/9)[6]$，恰是余类 $0,3,6$ 组成的 $\mathbb Z/3$，生成者为下层系数 $3$、上层系数 $2$（$9\cdot2=6\cdot3$）。它确实把同调类 $1\bmod6$ 送到 $3\bmod9$。邻次块的映射群为 $\mathbb Z/(6,9)=\mathbb Z/3$，生成者在源上层到目标下层的唯一重叠位置取系数 $1$。后者因源和目标同调在不同次数，所有同调映射均零。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2** $f$ 满足 $3\cdot2=6\cdot1$。复合 $gf$ 在源上层的系数是 $1\cdot2=2$，即 $[P_0(6),F_1]_{\mathrm h}\cong\mathbb Z/6$ 中的非零类；它仍在同调上为零。第二对映射中，第一箭头将次数一的源上层送入中间块的下层（次数一），第二箭头只在中间块的上层（次数二）非零，故复合在链级已是零。两条各自的同伦类是相邻次数的 $\mathbb Z/2$ 生成者，并不各自为零。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3** $F_2\to F_2$ 给 $\mathbb Z$，$P_1(4)\to P_1(6)$ 给 $(\mathbb Z/6)[4]\cong\mathbb Z/2$，$P_1(4)\to F_2$ 给 $\mathbb Z/4$，而 $F_2\to P_1(6)$ 为零，因为目标上层没有闭链。所以总群为 $\mathbb Z\oplus\mathbb Z/2\oplus\mathbb Z/4$。前两份分别是次数二自由同调和次数一挠同调上的映射；最后一份从挠块跨到相邻自由单项，同调完全检测不到。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4** 将一个上链写成 $(u,v)\in G^2$，上边界仍为 $(aG,0)$，故 $H^1(C;G)=(G/aG)\oplus G$。$T^*$ 把 $(\bar u,v)$ 送到 $(\bar u+\bar v,v)$。若 $G/aG$ 非零，选 $v$ 在其中的像非零，则 $v$ 的任何提升都被剪切移动，故不可能有对它相容的分裂；若 $G/aG=0$，$T^*$ 本身恒等，本例无此障碍。取 $a=4$，$\mathbb Z/6$ 的 $G/4G\cong\mathbb Z/2$，故有障碍；有理数域作为群满足 $4\mathbb Q=\mathbb Q$，所以没有。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5** 定理 35.2 给 $g^2=0$ 于同伦范畴，因此 $(1+g)(1-g)=1-g^2=1$，反过来同样成立。对给定剪切，$g=T-1$ 由 $P_0(2)\to F_1$ 中的类 $1\bmod2$ 给出，故非零而 $2g=0$ 于同伦范畴。于是 $T^2=1$ 于同伦范畴且 $T\ne1$，阶为二。实际链映射上 $g^2$ 已为零，但 $T^m$ 送 $x$ 到 $x+my$，在整数自由链模中对任何正整数 $m$ 都不等于 $x$，故实际链自同构阶为无穷。
+
+</div>
+
+## 第三十六章
+
+### 有限过滤的基本扰动引理
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** $i$ 将小复形的基 $w$ 送到同名元素；$p$ 保留 $w$，杀掉 $u,v$。取 $h(v)=u/2$、$h(u)=h(w)=0$。则 $dh+hd$ 在 $v$ 上是 $d(u/2)=v$，在 $u$ 上是 $h(2v)=u$，在 $w$ 上是零，恰为 $1-ip$。$pi$ 为一，$h$ 的像在 $p$ 的核里，且 $h$ 杀掉 $i$ 的像和自己的像，故三项边条件都成立。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** $h$ 不升过滤而 $\delta$ 每次至少下降一级，故两个复合每施一次都将 $F_j$ 送入 $F_{j-1}$。从 $F_N$ 施 $N+1$ 次落入 $F_{-1}=0$，于是
+$$
+        A=\sum_{j=0}^N(-1)^j(\delta h)^j\delta
+         =\sum_{j=0}^N(-1)^j\delta(h\delta)^j .
+$$
+当 $j=N$ 时该项也为零，可再省去，但所写的和已是合法截断。每个非零项至少有一次 $\delta$，所以 $A$ 本身严格降过滤。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 原精简对的 $h(v_1)=u_1$，所以 $I(u_0)=u_0-2u_1$；仅有一次直接项 $11v_0$ 和一次补偿项 $-2\cdot3 v_0$，小微分为 $5v_0$。原矩阵若以 $(v_1,v_0)$ 为行基，两个列是 $(2,11)$、$(1,3)$；将第一列减去两倍第二列得到 $(0,5)$。这正是原复形在同一个代表下的像，给出独立核对。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 展开 $HI=(h-hAh)(i-hAi)$，四项依次是 $hi$、$-h^2Ai$、$-hAhi$、$hAh^2Ai$。第一与第三项用 $hi=0$，其余两项用 $h^2=0$，故全为零。再展开 $(h-hAh)^2$，每项含相邻的 $h^2$，同样全为零。这里没有用 $ph=0$；要验证 $PH=0$ 时才换用那一条。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 令 $C$ 在次数 $2,1,0$ 各有一个基向量 $w_2,w_1,w_0$，分别放在过滤 $2,1,0$。设 $\delta w_2=w_1,\delta w_1=w_0,\delta w_0=0$，这确实严格降过滤，却有 $\delta^2w_2=w_0\ne0$。因为没有要消去的块，$A=\delta,D_K=\delta$，所以候选法不能凭过滤下降就造出微分。不能删除的临界条件是 $(d+\delta)^2=0$。
+
+</div>
+
+## 第三十七章
+
+### 折线路径与推迟的谱序列微分
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 由 $c_1=-2$，修正代表为 $u_0-2u_1$，其像是 $-6v_2$。$E^1$ 只在过滤二的总次数一和过滤零的总次数零各有一份 $\mathbb Z$，故 $d_1=0$；$d_2$ 是乘 $-6$。缩减复形为 $\mathbb Z\xrightarrow{-6}\mathbb Z$，因此 $H_1=0$、$H_0=\mathbb Z/6$，与页上核和余核一致。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** $c_1=-a$、$c_2=(-1)^2a\cdot0=0$，故 $I(u_0)=u_0-a u_1$。第三个系数 $c$ 改变 $D u_2$，但这条从 $u_0$ 出发的折线在第二步被截断，所以 $D_K=0$。次数一留下 $[u_0-a u_1]$，次数零留下 $[v_3]$，分别生成一份 $R$；这是链同伦缩减的内容，不要求 $a,c$ 可逆。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** $h\delta u=a+2b$，再用 $\delta$ 得 $2v+2v=4v$，小微分是 $-4v$。同样，$D(u-a-2b)=(A+2B)-(A+2v)-2(B+v)=-4v$。在正特征域里它为零恰当特征为二；在特征零或其它正特征时，两条路相加没有消失。尽管某一条路的符号可能单独重要，这个例子中二者方向同号。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 系数依次为 $1,-3,-6,6$，代表是 $u_0-3u_1-6u_2+6u_3$，其像为 $30v_4$。$d_1,d_2,d_3$ 均无可能目标；在 $\mathbb Q$ 上 $d_4$ 乘 $30$ 是同构，消去两类。在特征五的域里最后一步给零，$d_4=0$，更高页也无可能微分，两类保留。这里需要逐段保留负号，因为第二个系数本身为负，和两次折返的符号共同给 $c_2=-6$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 取 $K=C,i=p=1,h=0$，式 (36.5) 只剩 $p\delta i=\delta$，即一次扰动。但是 $u$ 的过滤指标为二、$v$ 的指标为零，故这个映射下降两层。$E^1$ 的下一层没有目标，$d_1=0$，而 $d_2[u]=[v]$。因此一次扰动并不等于一页跨度；只有全部扰动都恰下一层时，二者才按本章折线的方式对应。
+
+</div>
+
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+此时 $u,v$ 都是二次元，闭元为 $uc-av$，次数为四。$d(uc)=abc$，$d(av)=abc$，由于 $|a|=2$，后者没有额外负号。现在 $z$ 是一次元，$d(bz)=-b\,dz$，所以保持 $u$，换 $v'=v-bz$ 正好满足 $dv'=b(c+dz)$。新旧式的差是 $u\,dz+abz$，而 $|u|=2$ 给出 $d(uz)=(du)z+u\,dz=abz+u\,dz$，恰为所求边界。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+两个乘积分别为 $[a][bt]=[abt]$ 和 $[b][at]=-[abt]$。$abt$ 是唯一的三次外积基元，$d$ 在二次空间为零，所以这两个类都不为零。对三重乘积，$ba=-ab$、$ab=dt$，可选 $u=-t$、$v=t$。由于第一输入为一次，公式为 $(-t)b+bt=2bt$。不定项由一次类的两个乘积组成，均为零；$bt$ 不是二次边界（后者由 $ab$ 张成），且域是 $\mathbb Q$，故陪集恰为 $\{2[bt]\}$，不含零。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+一次闭类由 $[a],[b],[e]$ 张成，唯一的二次边界方向仍是 $ab$。所需两原像可继续取 $u=t$、$v=-t$，给出 $-2[at]$。两侧的歧义分别是 $H^1[a]$ 和 $[a]H^1$；$a^2=0$、$ab$ 是边界，只有 $[ae]$ 或其负号留下。因此
+$$
+\langle[a],[b],[a]\rangle=-2[at]+\mathbb Q\cdot[ae].
+$$
+$at,ae$ 都闭合，且任何非平凡线性组合都不在 $dA^1=\mathbb Q\cdot ab$ 内，故两类线性独立。这个陪集仍不含零。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+在源中没有二次空间，故陪集为 $\{0\}$。在靶中仍可取 $u=v=0$ 得到零，但也可取 $u=0,\ v=e$：两个待求原像的乘积都是零，且 $de=0$，于是 (38.1) 为 $ae$。靶中二次空间由 $ae$ 张成且没有边界，不定项 $H^1[a]+[a]H^1$ 恰好覆盖这一维空间。逐点取像只有零，严格小于靶的陪集 $\mathbb Q\cdot[ae]$。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+取 $u=xb$，利用 $db=0$ 得 $du=(dx)b=ab$。此时 $uc-(-1)^pav=xbc-(-1)^p(dx)v=(-1)^{p+1}d(xv)$，所以至少一种选择给零类。任意改动 $u$ 可多出一个闭类右乘 $\gamma$，这不必是零。例如在零微分的 $\Lambda_{\mathbb Q}(a,e)$ 中，取 $(0,[e],[e])$，第三输入 $e$ 与中间输入 $e$ 相乘为零。取 $u=v=0$ 给零；取 $u=a$、$v=0$ 则给非零类 $[ae]$。因此「含零」仅说明一种合法选择，没有消除歧义。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+在有序外积基 $1,a,b,t,ab,at,bt,abt$ 上，唯一非零的微分是 $dt=ab$；例如 $d(at)=-aab=0$，其他含 $t$ 的高次项同样有重复因子。按定义唯一非零的 $h$ 是 $h(ab)=t$，所以 $dh+hd$ 固定 $ab$（由 $dh$）与 $t$（由 $hd$），而消去 $1,a,b,at,bt,abt$。另一方面 $i\pi$ 在代表元六项上是恒等，在 $ab$（边界）与 $t$（非闭补空间）上为零。因此 $1-i\pi$ 的逐基元值恰与 $dh+hd$ 一致，固定的基元正是 $t,ab$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+记 $\alpha=[a]$、$\beta=[b]$。三个输入都是一次，所以相邻乘积在 $H$ 中均为零，且 (39.3) 的第二项取加号。已知 $U(\beta,\alpha)=-t$，而 $U(\alpha,\alpha)=U(\beta,\beta)=0$。因此 $T(\beta,\alpha,\alpha)=(-t)a=at$，$T(\beta,\beta,\alpha)=b(-t)=-bt$，取类分别为 $[at]$ 和 $-[bt]$。两个结果在不同的上同调基方向，不能由「固定输入再统一补一个符号」得到。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+仍记 $\alpha=[a]$、$\beta=[b]$。三个中间项的相邻积为 $\alpha^2,\alpha\beta,\beta^2$，全是零。$m_3(\alpha,\beta,\beta)=[tb]=-[bt]$，故左侧项是 $-\alpha(-[bt])=[abt]$；右侧项是 $m_3(\alpha,\alpha,\beta)\beta=[at]\beta=-[abt]$。这两个非零类抵消，其余三项各自为零。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+记 $\alpha=[a]$、$\eta=[at]$、$\beta=[b]$。因为 $db=0$，只在 $(\alpha,\alpha)$ 上加 $b$ 不改变 (39.2) 的微分等式，而 $S(\alpha,\alpha)=\beta$。在三元组 $(\alpha,\alpha,\eta)$ 上，相邻上同调积 $\alpha^2$、$\alpha\eta$ 都为零，且 $U'(\alpha,\eta)=U(\alpha,\eta)=0$，因为 $a\cdot at=0$。式 (39.3) 的改变量就是 $b(at)=-abt$。独立用 (39.7) 算，只有末项 $S(\alpha,\alpha)\eta=\beta\eta=-[abt]$ 可留下，故差确等于 $-(bS)(\alpha,\alpha,\eta)$。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+输入 $\beta,\alpha,\beta$ 的所有相邻积为零，所以 $(bS)(\beta,\alpha,\beta)$ 的中间两项为零。$S(\alpha,\beta),S(\beta,\alpha)$ 是一次类，因为两次输入之和减去一次仍是一次；外侧两项于是都是两个一次类的乘积，也为零。这个计算对每个 $S$ 都成立，与其他输入的值无关。而 $m_3(\beta,\alpha,\beta)=2[bt]\ne0$，所以不可能等于这种边界在该输入的取值。
+
+</div>
+
+## 第四十章　局部环的最小自由分解
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+第二行减去 $y$ 倍第一行，再使第二列减去 $x$ 倍第一列，矩阵变为 $\operatorname{diag}(1,x^2)$。两个操作可逆，故分成单位块和乘 $x^2$ 的块。因 $k[[x,y]]$ 是整环，$x^2$ 的乘法无核；再接余核增广就得到自由分解。余核为 $R/(x^2)$，余下二项的微分落在 $\mathfrak m=(x,y)$，故 $\beta_0=\beta_1=1$，其余为零。原两个秩二项不能直接读成两个 Betti 数二。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+在 $\mathbb Z/16$ 中，乘 $2$ 的核是 $(8)$，乘 $8$ 的核是 $(2)$，二者分别是另一条乘法的像。增广的核为 $(2)$。所以 $d_n$ 在奇数次是乘 $2$，偶数次是乘 $8$，每次秩一。两种系数都在极大理想 $(2)$ 内；约化到 $R/(2)$ 后所有微分均零，故每个 $\operatorname{Tor}_n^R(M,R/(2))$ 都是一维 $\mathbb F_2$-空间，包括次数零。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+对第一直和项只用次数零的 $R$。对后两个 $k$ 各用正文的乘 $x$ 分解，直和后 $F_0=R^3$、$F_n=R^2$ 对每个 $n\ge1$，而 $d_1(a,b)=(0,xa,xb)$；高次的 $d_n$ 为 $x$ 倍恒等。每个分块各自正合，条目又全在 $(x)$，故 $\beta_0=3,\ \beta_n=2$（$n\ge1$）。第一关系模是 $0\oplus (x)\oplus(x)$。乘 $x$ 把 $k$ 同构到 $(x)$（乘法不依赖代表，因为 $x^2=0$），故它同构于 $k^2$。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+若 $ua+vb=0$，模掉 $u$ 后有 $v\bar b=0$ 于整环 $k[[v]]$，故 $b=uw$。代回并消去非零因子 $u$，得 $a=-vw$。因此 $w\mapsto(-vw,uw)$ 的像恰是核，而且该箭头单射。接上行矩阵和增广，得到长度二的最小自由分解，因为 $u,v$ 都在极大理想内。其 $\beta_2=1$，任一长度一的自由分解都将给出 $\operatorname{Tor}_2^R(k,k)=0$，故不存在这种较短分解。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+设两次分别乘 $a_1,a_0$。交换方块给 $t^3a_1=a_0t^3$，因 $R$ 是整环，$a_1=a_0$。它提升恒等恰当该公共系数为 $1+t^3b$，$b\in R$ 任意，且总是单位。若第二个公共系数为 $1+t^3c$，取从 $F_0$ 到 $F_1$ 的同伦分量为乘 $b-c$。在次数零，$dh$ 为乘 $t^3(b-c)$；在次数一，$hd$ 为同一个乘法，于是等于所需的两个差值。最小对象唯一到同构，并非每个提升用同一个链映射。
+
+</div>
+
+## 第四十一章　完全交的 Tate 分解与 Betti 级数
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+令一次基为 $\xi_x,\xi_y,\xi_z$，取 $\partial\gamma^{[1]}=x^2\xi_x$，这里变量都表示到 $R$ 的像。次数二的基为 $\xi_x\xi_y,\xi_x\xi_z,\xi_y\xi_z,\gamma^{[1]}$；四列分别为
+$$
+ (-y,x,0)^\mathsf T,\quad(-z,0,x)^\mathsf T,\quad
+ (0,-z,y)^\mathsf T,\quad(x^2,0,0)^\mathsf T .
+$$
+乘行 $D_1=(x,y,z)$ 得前三列零，最后一列为 $x^3=0$。这里 $e=3,c=1$，故级数为 $(1+t)^2/(1-t)$；次数零到五依次为 $1,3,4,4,4,4$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+写 $\gamma_x,\gamma_y$ 分别对应两方程，省略它们的除幂一上标。次数三只有 $\xi_x\gamma_x,\xi_y\gamma_x,\xi_x\gamma_y,\xi_y\gamma_y$。由有符号公式，微分依次为
+$$
+ x\gamma_x,\qquad y\gamma_x+x\xi_x\xi_y,\qquad
+ x\gamma_y-y^2\xi_x\xi_y,\qquad y\gamma_y .
+$$
+对第一与第四列再取微分，分别为 $x^2\xi_x=0$、$y^3\xi_y=0$。对第二列得到 $xy\xi_x+x(x\xi_y-y\xi_x)=0$；对第三列得到 $xy^2\xi_y-y^2(x\xi_y-y\xi_x)=0$。因而四列满足链条件，且四项整齐地给出 $\beta_3=4$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+此时 $\bar x=0$，但方程 $x=1\cdot x$ 给出 $z_1=\xi_x$。把自由复形看成 $K_R(y)$ 与单变量复形（由 $\xi_x,\gamma$ 生成）的张量积，后者微分为 $\gamma^{[r]}\mapsto \xi_x\gamma^{[r-1]}$、$\xi_x\gamma^{[r-1]}\mapsto0$，即次数零的 $R$ 加上所有 $r\ge1$ 的单位块。与 $K_R(y)$ 张量后，出现两层单位枢轴：一层是每对原符号，另一层是它们乘 $\xi_y$ 后的两个符号，系数 $-1$。在这两个枢轴处的单位消元把对应的四项全消去；等价地，先在单变量复形收缩，再以张量符号延拓收缩。剩下 $R\xrightarrow{y}R\to k$。因此 $\beta_0=\beta_1=1,\ \beta_2=0$，不可按未消元的自由秩计数。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+置 $a=\xi_x\xi_y$，有 $\partial a=x\xi_y-y\xi_x=z'_1-z_1$。在除幂零时取恒等，对 $r\ge1$ 令
+$$
+ \Phi(u\gamma'^{[r]})=u\bigl(\gamma^{[r]}+a\gamma^{[r-1]}\bigr)
+$$
+并按 $R$-线性延拓。两次计算都保留 Koszul 前缀 $u$ 的莱布尼茨符号，故只需核对 $u=1$。右侧微分为 $(z_1+\partial a)\gamma^{[r-1]}+az_1\gamma^{[r-2]}$；第一系数为 $z'_1$，且 $az_1=az'_1=0$，因为外代数只来自两个一次生成元。$r=1$ 时最后项不出现。因此 $D\Phi=\Phi D'$。这个映射在各固定次数按除幂次数是恒等加严格降层项，因而可逆；它在次数零是恒等，也与增广相容。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+极大理想 $\mathfrak m=(x,y)$ 满足 $\mathfrak m^2=0$，故第一关系模 $\mathfrak m$ 是两个 $k$ 的直和。对 $k^r$ 的最小满射 $R^r\to k^r$，核为 $\mathfrak m^r\simeq k^{2r}$。归纳得第 $n$ 层要覆盖的模为 $k^{2^n}$，故 $\beta_n=2^n$。若拿 $\beta_1=2,\beta_2=4$ 拟合公式，会得到 $e=2,c=3$；公式次数三的系数应为 $\binom 23+2\cdot3=6$，真实值是 $8$，差二。数出最初两项并不能给出正则列呈示；事实上若满足推论的呈示条件，所有系数都应遵守其公式，第三次即否定了这种呈示。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 令 $U$ 为唯一除幂降算子。选 $a_x=y,a_y=0$，所以 $b_{xy}=1$，其他 $b$ 为零；校正给
+$$
+ A_x=C_x-E_yU,\qquad A_y=C_y .
+$$
+由 $C_x^2=E_y^2=C_y^2=0$ 以及 $C_xE_y+E_yC_x=0$，有 $A_x^2=A_y^2=0$。再用 $C_xC_y+C_yC_x=0$ 及 $C_yE_y+E_yC_y=1$，得到 $A_xA_y+A_yA_x=-U$。一次类在目标次数一处的比较提升取 $-A_i$，因此
+$$
+ \alpha_x\alpha_y+\alpha_y\alpha_x
+ =[-\pi(A_xA_y+A_yA_x)]=[\pi U]=\theta.
+$$
+$\theta$ 在二次除幂生成元上取一，因此非零。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 取 $a_x=x,a_y=y^2$，进一步分解的非零系数是 $b_{xx}=1,b_{yy}=y$，只第一个在剩余域中非零。故三个生成元 $\alpha_x,\alpha_y,\theta$ 的全部关系是
+$$
+ \theta\alpha_x=\alpha_x\theta,\quad
+ \theta\alpha_y=\alpha_y\theta,\quad
+ \alpha_x^2=\theta,\quad \alpha_y^2=0,\quad
+ \alpha_x\alpha_y+\alpha_y\alpha_x=0.
+$$
+由定理 42.2，度零只有 $1$，度 $2m$（$m\ge1$）基为 $\theta^m,\alpha_x\alpha_y\theta^{m-1}$；度 $2m+1$（$m\ge0$）基为 $\alpha_x\theta^m,\alpha_y\theta^m$。因此正次数维数一律为二，度三基为 $\alpha_x\theta,\alpha_y\theta$。这也与 Betti 级数 $(1+t)/(1-t)$ 一致。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 可取 $a_x=x+y,a_y=y$，因而 $b_{xx}=b_{xy}=b_{yy}=1,b_{yx}=0$。由平方及混合关系，
+$$
+ \alpha_x^2=\theta,\quad \alpha_y^2=\theta,\quad
+ \alpha_x\alpha_y+\alpha_y\alpha_x=\theta.
+$$
+所以 $(\alpha_x+\alpha_y)^2=\theta+\theta+\theta=\theta$ 在特征二仍非零。若只在反交换式里令两个指标相等，左侧为 $2\alpha_x^2=0$，右侧也为零，无法决定平方。引理 42.1 的直接平方关系未除以二，故保留了这条信息。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** $x^2$ 是幂级数整环中的非零因子，模掉 $x^2$ 后，以 $1,x$ 为基在 $k[[y]]$ 上自由，乘 $y^3$ 仍是单射，故两者构成正则列。令 $\theta_1,\theta_2$ 分别对应 $x^2,y^3$，则
+$$
+ \alpha_x^2=\theta_1,\quad \alpha_y^2=0,\quad
+ \alpha_x\alpha_y+\alpha_y\alpha_x=0,
+$$
+且两个二次生成元都中心并相互交换。度四恰有下列五个基元素：
+$$
+ \theta_1^2,\ \theta_1\theta_2,\ \theta_2^2,\
+ \alpha_x\alpha_y\theta_1,\ \alpha_x\alpha_y\theta_2 .
+$$
+它们由定理 42.2 的有序基给出，确实线性无关；特别 $\alpha_x^4=(\alpha_x^2)^2=\theta_1^2$ 是非零的基元素。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** 现有 $a_x=0,a_y=x$，唯一非零 $b$ 为 $b_{yx}=1$。于是
+$$
+ A_x=C_x,\qquad A_y=C_y-E_xU .
+$$
+两算子平方仍为零，反交换式仍是 $-U$，其中非零项来自 $C_xE_x+E_xC_x=I$。因此对应一次类平方为零，混合反交换积为 $\theta$。其实两种拆分的外一次基的对偶元相同，二次类由各自除幂塔的第一项给出；定理 42.2 证明每种呈示都无其他关系。这里唯一改变的是 $b_{xy},b_{yx}$ 的分配，而混合系数和 $b_{xy}+b_{yx}$ 始终为一。故两种拆分产生同一个抽象保次数拼接代数，而不必声称其底层链算子逐项相等。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** 第一二次型等于 $(x+y)^2$，矩阵秩一；第二形 $x^2+y^2$ 秩二；第三方程的二次部分为零，秩零。它们都是同一个二变量正则局部环中的非零元素，故给超曲面正则列，且 $e=2,c=1$ 相同。依定理 43.2 与代数闭域的二次型分类，三个 Yoneda 代数两两不保次数同构。由命题 43.1，各自 $\dim T_0$ 为 $1,1,0$，仅能分辨第三个与前两个，无法区分前两者。前两者的平方映射具有不同的二次型秩，才实现剩余区分。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** 两组第一项均为非零因子 $x^2$；商 $k[[x,y]]/(x^2)$ 是 $k[[y]]$ 上秩二自由模。乘 $y^3$ 或 $y^2$ 都是单射，所以第二项仍非零因子。第一组二次部分是 $x^2,0$，独立数一；第二组是 $x^2,y^2$，独立数二。因此两组 $\dim T_0$ 分别为一、二，定理 43.2 的必要条件不满足。它们的 $e,c$ 同为二，Betti 级数同为 $(1+t)^2/(1-t^2)^2=1/(1-t)^2$，各次维数相同并不保证乘法相同。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** 模掉第一项 $x^2$ 后，第二项成为 $y^3$，根据上题自由模论证仍是非零因子。二次部分为 $x^2,x^2$，所以
+$$
+ q_{\mathcal E}(a\alpha_x+b\alpha_y)=a^2(\theta_1+\theta_2),\quad
+ T_0=k(\theta_1+\theta_2).
+$$
+取新的二次基 $\tau_1=\theta_1+\theta_2,\ \tau_2=\theta_2$，这个换基在任意域都可逆（矩阵行列式为一）。关系变成 $\alpha_x^2=\tau_1,\alpha_y^2=0,\alpha_x\alpha_y+\alpha_y\alpha_x=0$。这就是题 43.2 第一组的呈示，把 $\tau_j$ 与那组的 $\theta_j$ 对应，保次数同构。实际上两组原方程也生成同一个理想，由第二项减去第一项直接看出；此次计算明确说明了改方程基怎样重新命名二次生成元。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 两形都为秩二，且 $T_0$ 均为一维。对第一形，$q(a\alpha_x+b\alpha_y)=(a^2+b^2)\theta$，当且仅当 $a=b=0$ 时为零。第二形 $q'(a\alpha'_x+b\alpha'_y)=(a^2-b^2)\theta'$，例如 $\alpha'_x+\alpha'_y$ 非零但平方为零。若有 (43.3) 的线性同构，它必须把平方为零的向量集合双射，尤其把非零向量仍送非零；这在两种形式间不可能。因此两个保次数代数不同构。二次生成元乘任何非零实标量均不改变其零集合，所以论证完全不依赖选择的 $\theta$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** 在特征二，第一平方映射是 $(a^2+b^2)\theta$，第二平方映射是 $ab\theta'$。两者均有一维非零像张成：第一取 $a=1,b=0$，第二取 $a=b=1$。但第一形极化恒为零，因为 $(a+a')^2=a^2+(a')^2$，第二形极化为 $(ab'+a'b)\theta'$，它在两个坐标基向量上取 $\theta'\ne0$。任何满足 (43.3) 的等价都须把极化等价地送到极化，不可能将零映射送到非零映射。因此两 Yoneda 代数不保次数同构。第一形的平方映射本身非零而极化零，说明仅知极化丢失了纯平方系数。
+
+</div>

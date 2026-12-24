@@ -94,6 +94,96 @@
       "title": "第十六章　允许接缝跳动以后，为什么均方误差仍能多好一阶"
     },
     {
+      "id": "hybrid-rt0-skeleton-and-local-schur-complement",
+      "file": "17_hybrid_rt0_skeleton_and_local_schur_complement.md",
+      "title": "第十七章　先逐格解通量，只把边界势留到全局"
+    },
+    {
+      "id": "floating-neumann-components-and-subdomain-condensation",
+      "file": "18_floating_neumann_components_and_subdomain_condensation.md",
+      "title": "第十八章　没有固定势的分区，先得核对总通量"
+    },
+    {
+      "id": "symmetric-nitsche-dirichlet-and-dual-error",
+      "file": "19_symmetric_nitsche_dirichlet_and_dual_error.md",
+      "title": "第十九章　不删边界自由度，怎样仍把位移贴到给定边值上"
+    },
+    {
+      "id": "parameter-robust-robin-nitsche-and-boundary-limits",
+      "file": "20_parameter_robust_robin_nitsche_and_boundary_limits.md",
+      "title": "第二十章　边界从给定温度变成给定通量，离散式怎样平稳过渡"
+    },
+    {
+      "id": "reentrant-corner-and-quasiuniform-fe-error",
+      "file": "21_reentrant_corner_and_quasiuniform_fe_error.md",
+      "title": "第二十一章　同样大小的三角形，为什么在凹角处会少掉一阶"
+    },
+    {
+      "id": "radial-grading-and-sharp-energy-error",
+      "file": "22_radial_grading_and_sharp_energy_error.md",
+      "title": "第二十二章　沿凹角逐层加密，哪里开始恢复一阶精度"
+    },
+    {
+      "id": "overlapping-schwarz-energy-and-strip-modes",
+      "file": "23_overlapping_schwarz_energy_and_strip_modes.md",
+      "title": "第二十三章　两块网格为什么需要重叠：Schwarz 修正怎样传走误差"
+    },
+    {
+      "id": "robin-transmission-and-optimized-schwarz",
+      "file": "24_robin_transmission_and_optimized_schwarz.md",
+      "title": "第二十四章　不重叠也能传误差，但需要说清法向通量"
+    },
+    {
+      "id": "conforming-eigenvalue-minmax-and-ritz-error",
+      "file": "25_conforming_eigenvalue_minmax_and_ritz_error.md",
+      "title": "第二十五章　有限元算出的频率，为什么从上方接近真实频率"
+    },
+    {
+      "id": "mass-lumping-and-uniform-string-spectrum",
+      "file": "26_mass_lumping_and_uniform_string_spectrum.md",
+      "title": "第二十六章　把质量搬到节点上之后，振型的频谱怎样改变"
+    },
+    {
+      "id": "projection-constants-and-certified-eigenvalue-lower-bounds",
+      "file": "27_projection_constants_and_certified_eigenvalue_lower_bounds.md",
+      "title": "第二十七章　怎样把有限元特征值的上界变成可证明的夹逼"
+    },
+    {
+      "id": "equilibrated-eigen-residuals-and-gap-enclosures",
+      "file": "28_equilibrated_eigen_residuals_and_gap_enclosures.md",
+      "title": "第二十八章　用通量残差和谱间隙缩窄首特征值区间"
+    },
+    {
+      "id": "eigenvalue-cluster-residuals-and-certified-multiplicity",
+      "file": "29_eigenvalue_cluster_residuals_and_certified_multiplicity.md",
+      "title": "第二十九章　特征值靠得太近时，应当验证整个谱空间"
+    },
+    {
+      "id": "cluster-polar-alignment-and-quadratic-ritz-errors",
+      "file": "30_cluster_polar_alignment_and_quadratic_ritz_errors.md",
+      "title": "第三十章　整个模态空间对齐以后，簇内谱误差为何是二次的"
+    },
+    {
+      "id": "legendre-endpoint-trace-and-sharp-p-inverse-scales",
+      "file": "31_legendre_endpoint_trace_and_sharp_p_inverse_scales.md",
+      "title": "第三十一章　提高多项式次数后，端点与导数的逆估计会变坏多少"
+    },
+    {
+      "id": "tensor-product-trace-and-hp-sipdg-penalties",
+      "file": "32_tensor_product_trace_and_hp_sipdg_penalties.md",
+      "title": "第三十二章　矩形高阶不连续单元的惩罚参数，如何同时随长度和次数变化"
+    },
+    {
+      "id": "integrated-legendre-projection-and-endpoint-preservation",
+      "file": "33_integrated_legendre_projection_and_endpoint_preservation.md",
+      "title": "第三十三章　积分 Legendre 投影怎样同时保留两个端点"
+    },
+    {
+      "id": "weighted-legendre-tail-and-hp-ritz-approximation",
+      "file": "34_weighted_legendre_tail_and_hp_ritz_approximation.md",
+      "title": "第三十四章　加权 Legendre 尾项界与一维 hp Ritz 逼近"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

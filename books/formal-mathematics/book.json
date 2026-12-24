@@ -104,6 +104,66 @@
       "title": "第十八章　求解器报了一个最优值，你凭什么能检查它"
     },
     {
+      "id": "rational-positive-semidefinite-and-negative-witness-certificates",
+      "file": "19_rational_positive_semidefinite_and_negative_witness_certificates.md",
+      "title": "第十九章　一个矩阵的二次型总非负，要交什么证据"
+    },
+    {
+      "id": "univariate-interval-sum-of-squares-and-rational-gram-certificates",
+      "file": "20_univariate_interval_sum_of_squares_and_rational_gram_certificates.md",
+      "title": "第二十章　怎样用有限平方和证明整个区间非负"
+    },
+    {
+      "id": "signed-remainder-sturm-count-certificates",
+      "file": "21_signed_remainder_sturm_count_certificates.md",
+      "title": "第二十一章　区间里究竟有几个根：带符号余式链的精确证书"
+    },
+    {
+      "id": "real-algebraic-root-identity-and-sign-certificates",
+      "file": "22_real_algebraic_root_identity_and_sign_certificates.md",
+      "title": "第二十二章　用两个有理端点指明一个实代数数，能检查它的等式与符号吗"
+    },
+    {
+      "id": "sturm-tarski-queries-and-signed-root-sums",
+      "file": "23_sturm_tarski_queries_and_signed_root_sums.md",
+      "title": "第二十三章　不先列出根，能数出哪些根上的函数值为正吗"
+    },
+    {
+      "id": "finite-sign-tables-and-univariate-certificates",
+      "file": "24_finite_sign_tables_and_univariate_certificates.md",
+      "title": "第二十四章　把几个符号条件放在一起，怎样证明同一个根满足它们"
+    },
+    {
+      "id": "multivariate-gram-certificates-and-motzkin-non-sos",
+      "file": "25_multivariate_gram_certificates_and_motzkin_non_sos.md",
+      "title": "第二十五章　在多变量上，平方和证书为什么有真实的表达边界"
+    },
+    {
+      "id": "tensor-bernstein-positivity-and-degree-certificates",
+      "file": "26_tensor_bernstein_positivity_and_degree_certificates.md",
+      "title": "第二十六章　盒子上的严格正性，怎样用一张有限有理系数表完整认证"
+    },
+    {
+      "id": "polynomial-ideal-membership-and-grobner-certificates",
+      "file": "27_polynomial_ideal_membership_and_grobner_certificates.md",
+      "title": "第二十七章　多项式等式是已知方程的推论吗，怎样交出正反两侧的证书"
+    },
+    {
+      "id": "finite-quotient-normal-forms-and-multiplication-matrices",
+      "file": "28_finite_quotient_normal_forms_and_multiplication_matrices.md",
+      "title": "第二十八章　无穷多个多项式余式怎样压缩成一个有限商代数"
+    },
+    {
+      "id": "bipartite-matching-and-vertex-cover-certificates",
+      "file": "29_bipartite_matching_and_vertex_cover_certificates.md",
+      "title": "第二十九章　怎样核对一份最大匹配，而不用重跑搜索"
+    },
+    {
+      "id": "minimum-cost-assignment-and-potential-certificates",
+      "file": "30_minimum_cost_assignment_and_potential_certificates.md",
+      "title": "第三十章　把所有人都配上以后，怎样证明总费用最低"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"
@@ -117,6 +177,76 @@
       "id": "lean-review",
       "file": "LEAN_REVIEW.md",
       "title": "形式化校核记录"
+    },
+    {
+      "id": "krylov-and-minimal-polynomial-certificates",
+      "file": "31_krylov_and_minimal_polynomial_certificates.md",
+      "title": "第三十一章　证明一个矩阵多项式能消去容易，证明次数不能更低怎么办"
+    },
+    {
+      "id": "polynomial-projectors-and-crt-certificates",
+      "file": "32_polynomial_projectors_and_crt_certificates.md",
+      "title": "第三十二章　不换基也能验证矩阵真的分成了几块"
+    },
+    {
+      "id": "while-semantics-and-hoare-invariant-certificates",
+      "file": "33_while_semantics_and_hoare_invariant_certificates.md",
+      "title": "第三十三章　循环做多少次还不知道，为什么能先检查结果"
+    },
+    {
+      "id": "weakest-preconditions-and-total-loop-certificates",
+      "file": "34_weakest_preconditions_and_total_loop_certificates.md",
+      "title": "第三十四章　同一个循环，为什么部分正确看最大不动点，终止却看最小不动点"
+    },
+    {
+      "id": "laplacian-cofactors-and-spanning-tree-certificates",
+      "file": "35_laplacian_cofactors_and_spanning_tree_certificates.md",
+      "title": "第三十五章　删掉拉普拉斯矩阵的一行一列，为什么数到了生成树"
+    },
+    {
+      "id": "effective-resistance-and-two-forest-certificates",
+      "file": "36_effective_resistance_and_two_forest_certificates.md",
+      "title": "第三十六章　给单位流出具证书，再把电阻写成两棵树的比值"
+    },
+    {
+      "id": "strong-component-two-tree-and-order-certificates",
+      "file": "37_strong_component_two_tree_and_order_certificates.md",
+      "title": "第三十七章　不重跑原搜索，怎样核验一份强连通分量划分"
+    },
+    {
+      "id": "directed-reachability-table-and-cut-certificates",
+      "file": "38_directed_reachability_table_and_cut_certificates.md",
+      "title": "第三十八章　怎样证一条路走得到，也怎样证它确实走不到"
+    },
+    {
+      "id": "markov-hitting-probability-and-residual-certificates",
+      "file": "39_markov_hitting_probability_and_residual_certificates.md",
+      "title": "第三十九章　命中概率的方程解出来以后，怎样确认它真是概率"
+    },
+    {
+      "id": "conditioned-hitting-rewards-and-doob-transform-certificates",
+      "file": "40_conditioned_hitting_rewards_and_doob_transform_certificates.md",
+      "title": "第四十章　目标有时永远到不了，成功条件下的耗时怎样计算"
+    },
+    {
+      "id": "integer-linear-systems-and-smith-certificates",
+      "file": "41_integer_linear_systems_and_smith_certificates.md",
+      "title": "第四十一章　整数线性方程不能只做有理消元，怎样核验有解或无解"
+    },
+    {
+      "id": "modular-linear-systems-and-solution-counts",
+      "file": "42_modular_linear_systems_and_solution_counts.md",
+      "title": "第四十二章　模数下的线性方程，到底有多少个真正不同的解"
+    },
+    {
+      "id": "rational-congruence-and-inertia-certificates",
+      "file": "43_rational_congruence_and_inertia_certificates.md",
+      "title": "第四十三章　不算任何近似特征值，也可以核对二次型的正负惯性数"
+    },
+    {
+      "id": "shifted-inertia-and-generalized-eigenvalue-certificates",
+      "file": "44_shifted_inertia_and_generalized_eigenvalue_certificates.md",
+      "title": "第四十四章　把有理阈值从矩阵中减掉，就能核对它两侧有几个特征值"
     },
     {
       "id": "solutions",

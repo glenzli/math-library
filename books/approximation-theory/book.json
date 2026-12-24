@@ -114,6 +114,56 @@
       "title": "第二十章　局部平均会压低噪声，修正曲率为什么得付出一点代价"
     },
     {
+      "id": "cardinal-cubic-interpolation-and-exponential-inverse",
+      "file": "21_cardinal_cubic_interpolation_and_exponential_inverse.md",
+      "title": "第二十一章　三次样条要穿过每个点，系数还能只改近处吗"
+    },
+    {
+      "id": "exact-cubic-lebesgue-function-and-order-four-accuracy",
+      "file": "22_exact_cubic_lebesgue_function_and_order_four_accuracy.md",
+      "title": "第二十二章　三次样条的真实过冲可不可以精确算"
+    },
+    {
+      "id": "bernstein-shape-and-simultaneous-derivative-convergence",
+      "file": "23_bernstein_shape_and_simultaneous_derivative_convergence.md",
+      "title": "第二十三章　正权平均为什么不会抹掉单调性和凸性"
+    },
+    {
+      "id": "bernstein-bias-saturation-and-signed-extrapolation",
+      "file": "24_bernstein_bias_saturation_and_signed_extrapolation.md",
+      "title": "第二十四章　正权逼近有一个速度天花板，消掉首项又会失去什么"
+    },
+    {
+      "id": "legendre-projection-and-christoffel-kernel",
+      "file": "25_legendre_projection_and_christoffel_kernel.md",
+      "title": "第二十五章　Legendre 核把整组正交多项式收进一个公式"
+    },
+    {
+      "id": "gauss-lobatto-endpoint-quadrature-and-signed-error",
+      "file": "26_gauss_lobatto_endpoint_quadrature_and_signed_error.md",
+      "title": "第二十六章　把两个端点留在表里：Gauss–Lobatto 正权求积"
+    },
+    {
+      "id": "point-mass-uvarov-updates-and-reproducing-kernels",
+      "file": "27_point_mass_uvarov_updates_and_reproducing_kernels.md",
+      "title": "第二十七章　在一个点上加权，为什么只需改动再生核的一列"
+    },
+    {
+      "id": "christoffel-linear-weight-and-interlacing",
+      "file": "28_christoffel_linear_weight_and_interlacing.md",
+      "title": "第二十八章　给区间一侧更多权重，正交多项式的零点怎样移动"
+    },
+    {
+      "id": "strong-unicity-and-alternation-certificates",
+      "file": "29_strong_unicity_and_alternation_certificates.md",
+      "title": "第二十九章　交错不只能证明唯一，还能量出离最佳多项式多远"
+    },
+    {
+      "id": "single-remez-exchange-and-reference-stability",
+      "file": "30_single_remez_exchange_and_reference_stability.md",
+      "title": "第三十章　每次换掉一个参考点，怎样逼近整区间的最佳误差"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"
@@ -122,6 +172,286 @@
       "id": "sources",
       "file": "SOURCES.md",
       "title": "研究资料与来源"
+    },
+    {
+      "id": "kolmogorov-widths-of-ellipsoids-and-coordinate-hulls",
+      "file": "31_kolmogorov_widths_of_ellipsoids_and_coordinate_hulls.md",
+      "title": "第三十一章　不是逼近一个函数，而是选一个能容纳整族函数的空间"
+    },
+    {
+      "id": "weak-greedy-reduced-spaces-and-width-decay-rates",
+      "file": "32_weak_greedy_reduced_spaces_and_width_decay_rates.md",
+      "title": "第三十二章　每次加入最难逼近的一点，长期能追上最优多快"
+    },
+    {
+      "id": "defect-sensitive-rational-minimax-and-alternation",
+      "file": "33_defect_sensitive_rational_minimax_and_alternation.md",
+      "title": "第三十三章　有理函数的最佳一致误差为什么有时不需要那么多交错点"
+    },
+    {
+      "id": "positive-denominator-certificates-and-rational-grid-minimax",
+      "file": "34_positive_denominator_certificates_and_rational_grid_minimax.md",
+      "title": "第三十四章　怎样在有限网格上寻找有理逼近，又不把分母接近零误当成精度"
+    },
+    {
+      "id": "fekete-points-and-chebyshev-constants",
+      "file": "35_fekete_points_and_chebyshev_constants.md",
+      "title": "第三十五章　一个紧集的最佳首一多项式，如何由彼此最远的采样点决定"
+    },
+    {
+      "id": "logarithmic-capacity-and-discrete-energy-limits",
+      "file": "36_logarithmic_capacity_and_discrete_energy_limits.md",
+      "title": "第三十六章　Fekete 点变得越来越多时，极值会分布成怎样的测度"
+    },
+    {
+      "id": "korovkin-positive-operators-and-moment-tests",
+      "file": "37_korovkin_positive_operators_and_moment_tests.md",
+      "title": "第三十七章　只测试三个函数，何时就足以证明所有连续函数的逼近"
+    },
+    {
+      "id": "moment-asymptotics-and-kantorovich-saturation",
+      "file": "38_moment_asymptotics_and_kantorovich_saturation.md",
+      "title": "第三十八章　正算子的极限偏差由漂移、方差和尾部共同决定"
+    },
+    {
+      "id": "higher-order-moduli-and-jackson-kernel-differences",
+      "file": "39_higher_order_moduli_and_jackson_kernel_differences.md",
+      "title": "第三十九章　高阶差分模量与 Jackson 核中的多项抵消"
+    },
+    {
+      "id": "dyadic-inverse-approximation-and-cosine-moduli",
+      "file": "40_dyadic_inverse_approximation_and_cosine_moduli.md",
+      "title": "第四十章　从最优逼近误差返回高阶模量：二进逆定理"
+    },
+    {
+      "id": "nonuniform-trigonometric-sampling-and-maximal-gap",
+      "file": "41_nonuniform_trigonometric_sampling_and_maximal_gap.md",
+      "title": "第四十一章　非均匀采样怎样稳定：最大空隙与三角多项式的能量"
+    },
+    {
+      "id": "sampling-least-squares-jitter-and-missing-nodes",
+      "file": "42_sampling_least_squares_jitter_and_missing_nodes.md",
+      "title": "第四十二章　采样误差怎样进入最小二乘：抖动、缺点与条件数"
+    },
+    {
+      "id": "chebyshev-strong-uniqueness-and-projection-stability",
+      "file": "43_chebyshev_strong_uniqueness_and_projection_stability.md",
+      "title": "第四十三章　强唯一性的最优常数：从峰值集合到有限顶点"
+    },
+    {
+      "id": "directional-best-approximation-error-and-contact-sets",
+      "file": "44_directional_best_approximation_error_and_contact_sets.md",
+      "title": "第四十四章　改一点数据时，最佳误差和系数先往哪变"
+    },
+    {
+      "id": "bernstein-ellipses-and-polynomial-growth",
+      "file": "45_bernstein_ellipses_and_polynomial_growth.md",
+      "title": "第四十五章　Bernstein 椭圆与多项式在区间外的增长"
+    },
+    {
+      "id": "geometric-approximation-and-analytic-continuation",
+      "file": "46_geometric_approximation_and_analytic_continuation.md",
+      "title": "第四十六章　几何逼近与解析延拓：两种说法为什么等价"
+    },
+    {
+      "id": "measurable-norming-sets-and-polya-sublevels",
+      "file": "47_measurable_norming_sets_and_polya_sublevels.md",
+      "title": "第四十七章　可测定范集与首一多项式的锐子水平界"
+    },
+    {
+      "id": "polynomial-negative-moments-and-partial-data-norms",
+      "file": "48_polynomial_negative_moments_and_partial_data_norms.md",
+      "title": "第四十八章　多项式小值的负阶矩与缺失数据稳定性"
+    },
+    {
+      "id": "hermite-fejer-interpolation-at-chebyshev-nodes",
+      "file": "49_hermite_fejer_interpolation_at_chebyshev_nodes.md",
+      "title": "第四十九章　Chebyshev 节点上的正 Hermite–Fejér 插值"
+    },
+    {
+      "id": "hermite-fejer-oscillatory-bias-and-saturation",
+      "file": "50_hermite_fejer_oscillatory_bias_and_saturation.md",
+      "title": "第五十章　Hermite–Fejér 的振荡偏差与饱和"
+    },
+    {
+      "id": "szasz-mirakjan-poisson-approximation-and-local-bias",
+      "file": "51_szasz_mirakjan_poisson_approximation_and_local_bias.md",
+      "title": "第五十一章　Szász–Mirakjan 算子与 Poisson 局部逼近"
+    },
+    {
+      "id": "baskakov-geometric-sampling-and-weighted-norms",
+      "file": "52_baskakov_geometric_sampling_and_weighted_norms.md",
+      "title": "第五十二章　Baskakov 几何采样与加权误差"
+    },
+    {
+      "id": "trigonometric-nikolskii-inequalities-and-sharpness",
+      "file": "53_trigonometric_nikolskii_inequalities_and_sharpness.md",
+      "title": "第五十三章　三角多项式的 Nikol'skii 范数不等式与锐性"
+    },
+    {
+      "id": "algebraic-nikolskii-inequalities-and-endpoint-scaling",
+      "file": "54_algebraic_nikolskii_inequalities_and_endpoint_scaling.md",
+      "title": "第五十四章　代数多项式的 Nikol'skii 不等式与端点尺度"
+    },
+    {
+      "id": "newman-rational-approximation-to-absolute-value",
+      "file": "55_newman_rational_approximation_to_absolute_value.md",
+      "title": "第五十五章　Newman 有理逼近：怎样以几何节点逼近绝对值"
+    },
+    {
+      "id": "logarithmic-integral-lower-bound-for-corner-approximation",
+      "file": "56_logarithmic_integral_lower_bound_for_corner_approximation.md",
+      "title": "第五十六章　对数积分给尖角有理逼近的根指数下界"
+    },
+    {
+      "id": "simplex-bernstein-multinomial-and-uniform-bias",
+      "file": "57_simplex_bernstein_multinomial_and_uniform_bias.md",
+      "title": "第五十七章　单纯形 Bernstein 多项式与多项分布偏差"
+    },
+    {
+      "id": "simplex-bernstein-derivative-approximation-and-shape-limits",
+      "file": "58_simplex_bernstein_derivative_approximation_and_shape_limits.md",
+      "title": "第五十八章　单纯形 Bernstein 的导数逼近与保形边界"
+    },
+    {
+      "id": "polya-positive-coefficients-on-simplex",
+      "file": "59_polya_positive_coefficients_on_simplex.md",
+      "title": "第五十九章　单纯形上的 Pólya 正系数证书"
+    },
+    {
+      "id": "simplex-bernstein-subdivision-and-range-certificates",
+      "file": "60_simplex_bernstein_subdivision_and_range_certificates.md",
+      "title": "第六十章　单纯形 Bernstein 细分与全域取值区间"
+    },
+    {
+      "id": "dyadic-leja-sequences-on-unit-disk",
+      "file": "61_dyadic_leja_sequences_on_unit_disk.md",
+      "title": "第六十一章　单位圆盘的二进 Leja 序列"
+    },
+    {
+      "id": "leja-analytic-interpolation-and-completed-block-stability",
+      "file": "62_leja_analytic_interpolation_and_completed_block_stability.md",
+      "title": "第六十二章　Leja 解析插值及完整块的稳定性"
+    },
+    {
+      "id": "leja-prefix-complement-and-lebesgue-bound",
+      "file": "63_leja_prefix_complement_and_lebesgue_bound.md",
+      "title": "第六十三章　二进 Leja 任意前缀的补节点与 Lebesgue 界"
+    },
+    {
+      "id": "leja-extended-disk-and-derivative-error",
+      "file": "64_leja_extended_disk_and_derivative_error.md",
+      "title": "第六十四章　Leja 插值的外部圆盘误差与导数恢复"
+    },
+    {
+      "id": "circle-sampling-taylor-aliasing-and-noise",
+      "file": "65_circle_sampling_taylor_aliasing_and_noise.md",
+      "title": "第六十五章　圆周采样的 Taylor 系数混叠与噪声放大"
+    },
+    {
+      "id": "conditional-analytic-continuation-and-minimax-rate",
+      "file": "66_conditional_analytic_continuation_and_minimax_rate.md",
+      "title": "第六十六章　条件稳定的解析延拓与最坏误差数量级"
+    },
+    {
+      "id": "periodic-analytic-strip-trapezoidal-and-spectral-sampling",
+      "file": "67_periodic_analytic_strip_trapezoidal_and_spectral_sampling.md",
+      "title": "第六十七章　周期解析带的指数梯形公式与双边频谱采样"
+    },
+    {
+      "id": "two-sided-strip-continuation-finite-sampling-minimax",
+      "file": "68_two_sided_strip_continuation_finite_sampling_minimax.md",
+      "title": "第六十八章　双边解析带延拓的有限采样最坏误差"
+    },
+    {
+      "id": "analytic-real-axis-differentiation-and-noise-minimax",
+      "file": "69_analytic_real_axis_differentiation_and_noise_minimax.md",
+      "title": "第六十九章　周期解析函数的实轴数值微分与噪声最坏误差"
+    },
+    {
+      "id": "tensor-analytic-trapezoidal-minimax-and-anisotropic-budget",
+      "file": "70_tensor_analytic_trapezoidal_minimax_and_anisotropic_budget.md",
+      "title": "第七十章　多维周期解析求积的最坏误差与各向异性采样预算"
+    },
+    {
+      "id": "smolyak-sparse-trapezoidal-mixed-fourier-error",
+      "file": "71_smolyak_sparse_trapezoidal_mixed_fourier_error.md",
+      "title": "第七十一章　混合 Fourier 衰减与 Smolyak 稀疏梯形求积"
+    },
+    {
+      "id": "sparse-trapezoidal-sharpness-noise-and-budget",
+      "file": "72_sparse_trapezoidal_sharpness_noise_and_budget.md",
+      "title": "第七十二章　稀疏梯形求积的锐性、组合式与噪声预算"
+    },
+    {
+      "id": "anisotropic-smolyak-critical-directions-and-sharp-error",
+      "file": "73_anisotropic_smolyak_critical_directions_and_sharp_error.md",
+      "title": "第七十三章　各向异性稀疏求积的临界方向与误差锐性"
+    },
+    {
+      "id": "weighted-sparse-combination-boundary-and-noise",
+      "file": "74_weighted_sparse_combination_boundary_and_noise.md",
+      "title": "第七十四章　加权稀疏组合式、边界层计数与点噪声"
+    },
+    {
+      "id": "sparse-trapezoidal-exact-node-weights-and-total-variation",
+      "file": "75_sparse_trapezoidal_exact_node_weights_and_total_variation.md",
+      "title": "第七十五章　稀疏梯形规则的合并节点权重与精确总变差"
+    },
+    {
+      "id": "sparse-trapezoidal-independent-noise-variance-asymptotics",
+      "file": "76_sparse_trapezoidal_independent_noise_variance_asymptotics.md",
+      "title": "第七十六章　稀疏梯形规则在独立点噪声下的方差渐近"
+    },
+    {
+      "id": "integer-weight-sparse-grid-merged-weights-total-variation",
+      "file": "77_integer_weight_sparse_grid_merged_weights_total_variation.md",
+      "title": "第七十七章　整数加权稀疏网格的合并权重与确定噪声渐近"
+    },
+    {
+      "id": "integer-weight-sparse-grid-independent-noise-periodic-variance",
+      "file": "78_integer_weight_sparse_grid_independent_noise_periodic_variance.md",
+      "title": "第七十八章　整数各向异性稀疏规则的独立噪声方差与周期常数"
+    },
+    {
+      "id": "periodic-rank-one-lattice-shift-and-exact-errors",
+      "file": "79_periodic_rank_one_lattice_shift_and_exact_errors.md",
+      "title": "第七十九章 周期秩一格点求积与随机平移精确误差"
+    },
+    {
+      "id": "prime-lattice-fractional-power-selection-and-randomization",
+      "file": "80_prime_lattice_fractional_power_selection_and_randomization.md",
+      "title": "第八十章 素数秩一格点的分数幂选择与随机化比较"
+    },
+    {
+      "id": "weighted-lattice-component-by-component-and-dimension-bounds",
+      "file": "81_weighted_lattice_component_by_component_and_dimension_bounds.md",
+      "title": "第八十一章 加权秩一格点的逐分量构造与维数无关误差界"
+    },
+    {
+      "id": "fast-component-by-component-fft-and-certified-kernel-errors",
+      "file": "82_fast_component_by_component_fft_and_certified_kernel_errors.md",
+      "title": "第八十二章 快速逐分量格点构造：循环相关、FFT 与核误差证书"
+    },
+    {
+      "id": "random-prime-good-lattice-shift-and-randomized-rate",
+      "file": "83_random_prime_good_lattice_shift_and_randomized_rate.md",
+      "title": "第八十三章 随机素数好格点与近最优随机化求积率"
+    },
+    {
+      "id": "periodic-sobolev-sampling-lower-bounds-with-disjoint-bumps",
+      "file": "84_periodic_sobolev_sampling_lower_bounds_with_disjoint_bumps.md",
+      "title": "第八十四章 周期 Sobolev 求积的确定性与随机自适应采样下界"
+    },
+    {
+      "id": "frolov-admissible-algebraic-lattice-and-poisson-cubature",
+      "file": "85_frolov_admissible_algebraic_lattice_and_poisson_cubature.md",
+      "title": "第八十五章 Frolov 代数容许格与对偶 Poisson 求积"
+    },
+    {
+      "id": "frolov-mixed-sobolev-cubature-error-and-bessel-sampling",
+      "file": "86_frolov_mixed_sobolev_cubature_error_and_bessel_sampling.md",
+      "title": "第八十六章 Frolov 混合 Sobolev 求积误差与分离频率 Bessel 估计"
     },
     {
       "id": "solutions",

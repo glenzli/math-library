@@ -28,6 +28,13 @@ Tor。第四至六章分别用卷二的 solid 张量、解析环与 Fréchet 提
 与第五章的 Dirac 余纤维。若先读几何部分，可按
 第七章的 pro-étale 比较、附录 E 的凝聚基本群例子、第八章的六函子构造顺序阅读。
 
+## 逆极限与完备化
+
+- [第九章：可数塔为什么不只剩一个逆极限](09_derived_inverse_limits_of_countable_towers.md)
+- [第十章：两条整数塔，哪条得到完备化](10_p_adic_completion_and_limit_obstructions.md)
+
+第九章用差映射的核与余核计算可数塔；第十章比较有限余数类塔和逐层乘法塔，分别读出完备化与一阶障碍。
+
 ## 附录
 
 - 形式化与证明义务见[附录 A](A_formalization_blueprints.md)与

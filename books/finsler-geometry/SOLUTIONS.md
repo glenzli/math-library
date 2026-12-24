@@ -1153,3 +1153,836 @@ $$
 **解。** 两个相反方向的 $S_\mu$ 都非负，所以它们的偶部非负；该偶部和 HT 密度计算出的相同。用局部欧氏坐标和定理 19.3 证明里的正系数公式，得到 $D^2\psi(x)[v,v]\ge0$ 对所有 $v$ 成立，故 Hessian 半正定，$\Delta\psi\ge0$。在平坦环面上用平坦体积积分，周期边界项抵消（也可直接用散度定理），所以 $\int \Delta\psi=0$。非负连续函数积分为零即恒为零；半正定 Hessian 的迹为零迫使 Hessian 恒为零。于是提升的周期函数是仿射函数，而它的线性部分在全秩周期格上必须为零，所以 $\psi$ 是常数。常数函数确也满足要求，取平坦体积密度即可。
 
 </div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+若 $y\ge x$，沿任意路径 $F_z(\dot z)\ge\dot z$，因此长度至少为 $y-x$，单调上行达到它。若 $y<x$，使用 $F_z(\dot z)\ge-\dot z/z$，单调下行取等，故距离为 $\log(x/y)$。所以从 $x$ 出发的闭球为
+
+$$
+ [xe^{-R},x+R].
+$$
+
+它在 $(0,\infty)$ 中紧，由正向 Hopf–Rinow 得正向完备。反向闭球是 $(0,\infty)\cap[x-R,xe^R]$；当 $R\ge x$ 时趋近端点 $0$ 的点列没有在此流形中收敛的子列，所以反向不完备。也可直接看到反度量朝零的长度有限。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+将全局下界沿任意路径积分得 $d(p,q)\ge a|p-q|$，即使反转两端也是如此。故正向 Cauchy 序列也是欧氏 Cauchy 序列：对任意两个大下标，按较小到较大使用条件即可控制对称的欧氏距离。其欧氏极限属于 $\mathbb R^n$，也就是流形拓扑的极限。由定理得正向完备；反度量的同一全局下界给反向完备。局部上界保证欧氏拓扑和有向距离拓扑一致，无需在整个非紧流形上统一。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+第一段长 $h(1+\beta)$，第二段长 $h$，总计 $h(2+\beta)$。从 $-he_1$ 到 $he_2$ 的直线位移是 $h(e_1+e_2)$，长度为 $h(\sqrt2+\beta)$。故后者少 $h(2-\sqrt2)>0$。两条路径的 $\beta v_1$ 项积分都是 $\beta$ 乘相同的横向净位移，因此差值只来自欧氏长度。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+若从参数 $s$ 到 $t$ 的子段并未达到 $d(\gamma(s),\gamma(t))$，由下确界定义可选一条严格更短的同向路径代替这一段，把起终点保持不变。整体长度严格下降，与原路径最短冲突。若翻转此子段，积分中的速度会变为相反向量，长度不必相同，竞争路径也属于另一个有向端点问题。因此这个代替论证只保证原有方向。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+若固定中心 $p$ 的所有闭球紧，则 $\overline B^+(q,R)\subseteq\overline B^+(p,d(p,q)+R)$ 由三角不等式成立。前者在流形拓扑中闭，因此是后者的紧闭子集。只有一个小球紧远远不够：例如欧氏度量的开区间 $(0,1)$ 中，中心 $1/2$ 半径 $1/4$ 的闭球紧，但单位速测地线可以在有限时间到达不属于流形的端点。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+当 $y>p$ 时 $d(p,y)=2(y-p)$，因为单调向右达到由 $F(v)\ge2v$ 给出的下界。所以 $dr_y=2\,dy$，而起点微分为 $dl_p=-2\,dp$。切空间的单位球是区间 $[-1,1/2]$，故对协向量 $2$ 的线性函数，其最大值为 $1$，对协向量 $-2$ 则为 $2$。于是 $F^*(dr_y)=1,F^*(-dr_y)=2$，而正确的起点方程为 $F^*(-dl_p)=1$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+前章距离公式给 $l(p)=q-p$ 当 $p<q$，以及 $l(p)=\log(p/q)$ 当 $p>q$。所以 $dl_p$ 的坐标系数分别为 $-1$ 和 $1/p$。基点 $p$ 的切单位球是 $[-p,1]$，对协向量系数 $1$ 取最大值是在 $v=1$ 上给一，对系数 $-1/p$ 则是在 $v=-p$ 上给一。恰好这两个系数分别是上述两个 $dl_p$ 的负值。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+单位圆球面上从北极沿大圆走到南极的距离为 $\pi$。将沿同一大圆的时间写作 $\pi+s$，对 $|s|$ 很小，连到北极的较短大圆弧长度为 $\min(\pi+s,\pi-s)=\pi-|s|$。这个沿光滑曲线的复合函数在 $s=0$ 的左、右导数分别为 $1,-1$，故原距离函数在南极不可微。这里到南极的最短段可以沿不同经线，终点速度不唯一。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+取 $u(x)=\min(x,2-x)$。它在 $[0,2]$ 连续非负，$u(0)=0$，除 $x=1$ 外的导数为 $1$ 或 $-1$，所以几乎处处满足 $|u'|=1$。但从 $0$ 出发的距离是 $x$，例如 $u(3/2)=1/2$ 而距离为 $3/2$。所以只要求起点为零、非负和几乎处处 eikonal 方程，不能给出距离函数的唯一性；还需适当的全局选择或额外条件。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+由对偶范数定义与正齐次性，对任意有向速度 $v$ 都有 $du_x(v)\le F_x(v)$。沿从 $p$ 到 $q$ 的任一分段光滑路径积分，有 $u(q)-u(p)\le L_F(\gamma)$；再取下确界给 $d(p,q)$。交换端点得到 $u(p)-u(q)\le d(q,p)$，所以
+
+$$
+ -d(q,p)\le u(q)-u(p)\le d(p,q).
+$$
+
+这并未在同一个 $d(p,q)$ 上给出绝对值界：交换端点时，所用路径的方向改变了。
+
+</div>
+
+## 第二十二章
+
+[返回第二十二章](22_cut_time_and_maxwell_points.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 对非零端点差 $q-p$，取一个在该向量处达到范数的支撑协向量 $\ell$，其余向量满足 $\ell(v)\le F(v)$。于是任意连接曲线的长度至少为 $\int\ell(\dot\gamma)\,dt=\ell(q-p)=F(q-p)$；直段正好取到此值。这一论证固定的是位移 $q-p$，不需要把它和 $p-q$ 的范数相等。课中的测地线方程对这种常系数范数也直接给常速直线：能量动量守恒，强凸 Legendre 映射在非零速度上单射，速度遂为常数。取 $q=p+t\xi$，便有 $d(p,q)=F(t\xi)=t$ 对所有 $t\ge0$ 成立。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 从原点到商空间给定点的最短距离，是到该点的全部平面提升中最短的欧氏距离。沿原测地线的平面提升是 $(tu_1,tu_2)$；长度平方的最小化，在两个坐标上分开选择周期整数。原提升在每个坐标都位于最近的区间，当且仅当 $|tu_i|\le L_i/2$ 对两坐标成立。所以
+$$
+\tau(u)=\min\left\{\frac{L_1}{2|u_1|},\frac{L_2}{2|u_2|}\right\},
+$$
+其中零分量的对应项按无穷大处理。若两条半周期界在同一时刻满足，两个坐标各有两个最近的提升值，组合成四个不同的平面端点；四条连接直段都等长，投影后仍有不同的起始速度，故正好四条最短段。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 单位速大圆从北极走 $\pi R$ 到南极，之前的大圆短弧都最短；再往前，沿同一大圆反方向的弧会更短。所以割时为 $\pi R$，割点是南极；从北极出发的所有大圆方向都能用相同长度到达它。把北极视为三维空间的向量 $p$，写
+$$
+\exp_p(v)=\cos(|v|/R)p+R\sin(|v|/R)\frac{v}{|v|}.
+$$
+在 $|v|=\pi R$ 的切向量圆周上，$\exp_p$ 恒为 $-p$，所以指数微分消去这条圆周的非零切向量，不可逆。多条最短段和共轭在这个例子里同时出现。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 两端点之差是 $\varepsilon(u+v)$。由 $\langle u,v\rangle=\cos\alpha$，直弦长度为 $\varepsilon\sqrt{2+2\cos\alpha}=2\varepsilon\cos(\alpha/2)$。因此省出的距离是 $2\varepsilon(1-\cos(\alpha/2))>0$。在掉头的极端 $\alpha=\pi$，端点重合而直弦长度为零，公式仍成立。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 固定任意 $t>\tau(\xi)$，有 $d(p,\gamma_\xi(t))<t$。测地流连续使 $\gamma_{\xi_j}(t)\to\gamma_\xi(t)$，而距离连续，所以对充分大的 $j$ 仍有 $d(p,\gamma_{\xi_j}(t))<t$。若割时不小于 $t$，初始区间结论会使时刻 $t$ 仍最短，矛盾。因此最终 $\tau(\xi_j)<t$，从而 $\limsup_j\tau(\xi_j)\le t$。让 $t$ 从右趋于 $\tau(\xi)$ 即得所需的不等式；它只控制上极限。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章](23_finite_distance_branches_and_randers_cylinder.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 有 $b_1-b_2=2x-y^2$，所以相等曲线是 $x=y^2/2$。左侧 $b_1<b_2$，右侧 $b_2<b_1$。原点的两支微分分别为 $dx,-dx$；沿 $w=(w_x,w_y)$ 的右导数是 $\min\{w_x,-w_x\}=-|w_x|$，也能直接把 $x=t w_x,y=t w_y$ 代入再令 $t\downarrow0$ 得到。它在方向上不是线性的，故原点不可微。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 此时 (23.4) 给 $x_{\rm cut}\equiv a=L/2$，两个最近提升的水平位移是 $a,-a$，到达长度均为 $\sqrt{a^2+z^2}$。在取 $a$ 为经度代表的局部坐标中，左侧取第一支 $\sqrt{x^2+z^2}$，右侧取第二支 $\sqrt{(x-L)^2+z^2}$。故两侧导数分别为 $a/\sqrt{a^2+z^2}$ 和 $-a/\sqrt{a^2+z^2}$，一个正一个负，不可微。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 有 $a=1$、$D=\sqrt{1+(9/4)/(3/4)}=2$，故 $x_{\rm cut}\equiv1-(1/2)2=0\pmod2$。中点 $m=-1$，相邻两个提升位移是 $m-a=-2$、$m+a=0$。由 (23.2)，相应长度为 $\sqrt{4+9/4}-1=3/2$ 与 $3/2$，因为前者有一个负的线性项，才会和另一条欧氏距离较短的路径打平。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 把曲线倒过来走，对应的反度量为 $F^{\rm rev}(u,v)=F(-u,-v)=\sqrt{u^2+v^2}-\beta u$。因此在 (23.4) 中改用 $-\beta$ 得反向割迹 $x_{\rm rev}(z)\equiv a+\beta D$。由于 $2a=L$，这也就是 $-x_{\rm cut}(z)\pmod L$。在 $z=0$ 处两者经度相差 $2a\beta=L\beta$；当 $0<|\beta|<1$ 时差不是 $L$ 的整数倍，所以正反向割点并不重合。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 取连续代表 $x_c(z)=a-\beta\sqrt{a^2+z^2/(1-\beta^2)}$。这是 $z$ 的偶函数，$x_c'(0)=0$，且 $x_c''(0)=-\beta/[a(1-\beta^2)]$。若 $\beta\ne0$，首项偏移为二次；若 $\beta=0$，整支恒定。另一方面在 $z=0$ 附近的经度区间 $0<x<L$ 内，距离等于 $\min\{(1+\beta)x,(1-\beta)(L-x)\}$。当 $x\to x_c(0)$ 从左侧来，斜率是 $1+\beta$；从右侧来，斜率是 $\beta-1$。前一对计算量的是割迹位置随高度怎样变，后一对计算固定高度横穿割迹时距离怎样变；割迹本身光滑与距离跨割迹不可微可以同时成立。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章](24_terminal_barriers_and_distance_differentiability.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 有 $|a|=|q|-\varepsilon$、$|q-a|=\varepsilon$，所以 $B_a(q)=|q|$，三角不等式给 $B_a(x)\ge|x|$。它在 $q$ 的梯度为 $(q-a)/|q-a|=q/|q|$。对任意 $x\ne a$，设 $e=(x-a)/|x-a|$，Hessian 为 $(I-e e^{\mathsf T})/|x-a|$，算子范数不超过 $1/|x-a|$。若 $|x-q|\le\varepsilon/2$，则 $|x-a|\ge\varepsilon/2$，故一致的上界是 $2/\varepsilon$。在二维及以上，$q$ 处垂直于 $e$ 的二阶导为 $1/\varepsilon$；不能任意把末段缩短并期待二阶常数不变。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 选在中点 $q$ 取得最小值的下标 $i$。由 $f(q)=f_i(q)$ 且 $f(q\pm h)\le f_i(q\pm h)$，
+$$
+f(q+h)+f(q-h)-2f(q)
+\le f_i(q+h)+f_i(q-h)-2f_i(q)
+\le C|h|^2 .
+$$
+最后一步在沿 $h$ 的线段上积分二阶导数即可。半凹不要求处处可微，例如两支 $x$ 与 $-x$ 的 Hessian 都是零，它们的最小值 $-|x|$ 在原点有折角。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** (24.3) 分别给 $\min_{\alpha}\alpha(h)+o(|h|)$ 与 $\min_{\alpha}\alpha(-h)+o(|h|)$。后一个最小值等于 $-\max_\alpha\alpha(h)$，因此
+$$
+r(y+h)+r(y-h)-2r(y)
+=-\bigl(\max_{\alpha\in\mathcal P(y)}\alpha(h)-
+         \min_{\alpha\in\mathcal P(y)}\alpha(h)\bigr)+o(|h|).
+$$
+括号是同一位移方向上的动量读数跨度，非负。若在固定方向确有跨度，中心二阶差就已经有严格负的一阶项；这与只控制其上界的半凹估计相容。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 指数坐标中 $|h|$ 就是南极到附近点的短大圆距离。该点到北极的球心角与到南极的球心角之和为 $\pi$，所以 $r(h)=\pi R-|h|$。北极到南极的最短半大圆涵盖南极的所有单位终端速度，欧氏化的切度量将它们的动量识别为所有单位协向量。对给定 $h$，最小读数为 $-|h|$，由与 $h$ 反向的单位协向量取到。因此定理中的展开在本例无余项，也显示有无穷多最短段时仍可使用动量公式。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 假设存在微分 $\lambda$。对位移 $tw$ 用动量 $\alpha_2$ 对应的上支撑，除以 $t>0$ 后取极限，得 $\lambda(w)\le\alpha_2(w)$。对位移 $-tw$ 用动量 $\alpha_1$ 对应的上支撑，得到 $-\lambda(w)\le-\alpha_1(w)$，即 $\lambda(w)\ge\alpha_1(w)$。这与 $\alpha_1(w)>\alpha_2(w)$ 矛盾。额外的最短段只会提供更多上支撑，不会解除这两个不等式的冲突。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章](25_supergradients_and_viscosity_eikonal.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 在 $z=0$ 的正向割点，两条最短段分别沿水平正、负方向到达，终端动量为 $(1+\beta)\,dx$ 和 $(\beta-1)\,dx$。故 $D^*r$ 由这两个端点组成，$D^+r=\{\lambda\,dx:\beta-1\le\lambda\le1+\beta\}$。对偶范数只测水平分量：若 $F(u,v)\le1$，因 $\sqrt{u^2+v^2}\ge|u|$，则 $-1/(1-\beta)\le u\le1/(1+\beta)$，且取 $v=0$ 可达到两个端点。于是
+$$
+F^*(\lambda\,dx)=\max\{\lambda/(1+\beta),-\lambda/(1-\beta)\}.
+$$
+在所给上微分区间内，两项均不超过 $1$，所以任意上测试都过次解条件；两端点仍各自读出单位动量。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 四个最近提升为 $(\pm L/2,\pm L/2)$，对应终端动量为 $(\pm1/\sqrt2,\pm1/\sqrt2)$，正负可独立选。凸包是方形 $[-1/\sqrt2,1/\sqrt2]^2$。四条路线都有单位终端速度，除此之外没有最短提升，所以可达梯度只含这四个顶点。中心 $(0,0)$ 是四个动量的平均，属于上微分，却不是可达梯度。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 记三份光滑上支撑为 $B_1,B_2,B_3$，都在所问终点贴住 $r$。取 $\phi=(B_1+B_2+B_3)/3$，其值仍不小于 $r$ 且在终点等于 $r$。梯度是三条已知动量的等权平均，即零。零协向量的对偶范数是零，而单位速最短段的动量对偶范数必为 $1$，所以这个梯度不能来自任意一条这样的到达路，不取决于是否还有其他最短路线。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 对 $u=1+|x|$，常函数 $1$ 从下面接触原点，导数为零，不满足超解所需的 $|\phi'(0)|\ge1$，故不是黏性解。对 $v=1-|x|$，从上面接触的导数 $\lambda$ 由右侧不等式得 $\lambda\ge-1$，由左侧不等式得 $\lambda\le1$，所以均满足次解条件。从下面接触会使右侧要求 $\lambda\le-1$、左侧要求 $\lambda\ge1$，无可能，因此超解条件在原点自动满足。离开原点两函数都光滑且满足方程，所以 $v$ 是该小区间的黏性解，而 $u$ 不是。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 对 $x>0$，朝 $0$ 的位移为负，按 $-v$ 计费得到 $\ell(x)=x$；对 $x<0$，位移为正，按 $2v$ 计费得到 $\ell(x)=-2x$。单位速度区间为 $[-1,1/2]$，故 $F^*(\lambda)=\max\{-\lambda,\lambda/2\}$。当 $x>0$ 时，$F^*(-\ell')=F^*(-1)=1$，但 $F^*(\ell')=F^*(1)=1/2$；当 $x<0$ 时，$F^*(-\ell')=F^*(2)=1$，但 $F^*(\ell')=F^*(-2)=2$。负号正是固定终点时需要的。
+
+</div>
+
+## 第二十六章　平面范数的余弦反演与正的方向权
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+令 $\phi(\theta)=\sqrt{a^2\cos^2\theta+b^2\sin^2\theta}$。在旋转基 $u_\theta,u_\theta^\perp$ 中，能量 Hessian 仍有行列式 $a^2b^2$；由（26.2）其行列式也是 $\phi^3(\phi+\phi'')$，因为矩阵为
+$$
+\begin{pmatrix}\phi^2&\phi\phi'\\
+\phi\phi'&(\phi')^2+\phi(\phi+\phi'')
+\end{pmatrix}.
+$$
+移过直角后，$\cos^2(\alpha-\pi/2)=\sin^2\alpha$，所以
+$$
+w(\alpha)=\frac{a^2b^2}{4(a^2\sin^2\alpha+b^2\cos^2\alpha)^{3/2}}.
+$$
+当 $a=b$ 时它恒为 $a/4$，积分恢复 $a|v|$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+计算得 $\phi+\phi''=1-(4m^2-1)c\cos(2m\theta)$，最小为 $1-(4m^2-1)|c|$。引理 26.1 给严格条件 $|c|<1/(4m^2-1)$。当取等时，（26.3）的权重连续非负且平均为 $1/4$，所以积分确为范数，$\phi$ 本身也处处正；但有若干角度使 Hessian 退化。当 $|c|$ 更大时，$\phi+\phi''$ 某处为负，沿该角度的横向切线，$F$ 的二阶导数为负，因此连凸性也没有。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+在恒等式（26.4）中代入 $w(\alpha)=\cos(2m\alpha)$ 并使用 $\cos(2m(\theta+\pi/2))=(-1)^m\cos(2m\theta)$。于是
+$$
+C(\cos(2m\cdot))(\theta)=\frac{4(-1)^m}{1-4m^2}\cos(2m\theta).
+$$
+正弦的移位乘子相同，所以把右侧余弦换成正弦即得第二式；两式的唯一性来自 $q''+q=0$ 没有非零 $\pi$ 周期解。常数的全周积分给 $C1=4$。若 $w(\alpha+\pi)=-w(\alpha)$，两对向部分逐项抵消，说明不限制对称性便有不可见的核。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+余弦变换恒等式给 $\phi+\phi''=4\cos^2\theta=2+2\cos 2\theta$，所以 $\phi=2-\tfrac23\cos 2\theta$。最小读数为 $4/3$，故非零量的读数严格正。恰在 $\theta=\pi/2$ 模 $\pi$，$\phi+\phi''=0$ 且 $\phi'=0$，于是（26.2）的横向 $b$ 项完全失去正性。$w$ 在一个开角区间为正，保证了三角不等式和非退化；显式角函数又给非零速度处光滑，二者都不要求能量 Hessian 处处正定。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+余切球由三个线段 $[-(1,0),(1,0)]$、$[-(0,1),(0,1)]$ 与 $[-(1,1),(1,1)]$ 相加。它是八组端点和的凸包：这些和除两次出现的原点外依次给
+$$
+(2,2),(0,2),(-2,0),(-2,-2),(0,-2),(2,0).
+$$
+原点是相反点的中点；其余六点依次围成严格转折的多边形，均为顶点。在 $v=(1,0)$ 处沿第二坐标方向求一侧导数：$F(1,s)=2+s+|s|$ 对 $|s|<1$ 成立，左右导数分别为零、二，故在该非零点不可微。
+
+</div>
+
+## 第二十七章　正的直线权与平面射影尺的反向刻画
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+在 $x=(r,0)$，加权因子为 $(1+\lambda r^2\cos^2\alpha)/4$。径向速度 $e_1$ 的积分用 $\int_0^{2\pi}|\cos\alpha|^3d\alpha=4\int_0^{\pi/2}\cos^3\alpha\,d\alpha=8/3$，得到 $1+2\lambda r^2/3$。切向速度 $e_2$ 的二次项用 $\int_0^{2\pi}|\sin\alpha|\cos^2\alpha\,d\alpha=4/3$，得到 $1+\lambda r^2/3$。从原点沿径向直段积分，由命题 27.1 得
+$$
+d_\rho(0,(r,0))=\int_0^r(1+2\lambda s^2/3)\,ds=r+2\lambda r^3/9.
+$$
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+拆成常权 $1/4$ 与非负权 $\lambda t^2/4$。两部分的路径长度可分开相加。常权部分是欧氏长度，折线比直段长 $2\sqrt{a^2+h^2}-2a$。对于非负权部分，虽然允许在 $t=0$ 处为零，命题 27.1 的总变差下界并不需要严格正性；直段仍在每个方向达到那个下界，故折线在这一部分不可能更短。两部分相加即得所需；下界在 $h\ne0$ 时严格正。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+取 $A_j=\partial_{x_j}A$，则
+$$
+F_{x_1v_2}-F_{x_2v_1}=(A_1v_2-A_2v_1)/|v|.
+$$
+若射影平直，这对每个非零速度都为零。分别取 $v=e_1,e_2$，得 $A_2=A_1=0$；沿域内任意直段积分即知 $A$ 为常数。反面是欧氏尺的常数倍。在给定点速度，$A_1=2,A_2=0,v_2=1$，整个差恰为二，因此不是直段测地的尺度。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+对 $\theta$ 微分两次，二阶谐波乘 $-4$，所以
+$$
+w(x,\alpha)=\tfrac14\bigl[1+3\kappa(x_1+x_1\cos2\alpha+x_2\sin2\alpha)\bigr]
+=\tfrac14\bigl[1+6\kappa\cos\alpha\,(u_\alpha\cdot x)\bigr].
+$$
+因此 $\rho(\alpha,t)=\tfrac14(1+6\kappa t\cos\alpha)$，它满足 $(\alpha,t)$ 换成 $(\alpha+\pi,-t)$ 时不变。圆盘内 $|t|<1$，故严格正；反演也保证原角函数确是一把强凸尺。由直段最短及 $x\mapsto\phi_x(\theta)$ 为仿射函数，沿直段的平均读数等于中点读数，故
+$$
+d_\rho(x,y)=L\bigl[1+\kappa(3m_1+m_1\cos2\theta+m_2\sin2\theta)\bigr].
+$$
+若两点重合，则直接取距离零，无需挑一个方向。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+任一路径的路长等于其欧氏长度加 $b$ 乘第一坐标的端点差，后一项与路线无关。欧氏长度由直段最小化，故这把尺也一样；$|b|<1$ 确保读数正（强凸也见第一章的 Randers 例子）。两程分别为 $1+b$、$1-b$，不等。而（27.2）的截距内积分取绝对值，交换两端距离完全不变。故这种非可逆射影尺不在正的无向直线权模型之内。
+
+</div>
+
+## 第二十八章　用超平面测长，为什么同一面要数两次
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+各对 $\pm e_j$ 的投影绝对值都是 $|v_j|$，故 $F_\nu(v)=\sum_j a_j|v_j|$，端点距离为 $\sum_j a_j|y_j-x_j|$。如果所有 $a_j>0$，非零向量至少一项非零，因而是范数。若 $a_j=0$，非零的 $e_j$ 读数为零，不再是范数。恰有一个权重为零时，两端距离为零当且仅当 $y-x$ 沿这根零权坐标轴。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+记 $J(u)=-u$。对任意无向超平面 Borel 集 $E$，由 $H(-u,s)=H(u,-s)$ 可得
+$$
+\int\!\!\int \mathbf 1_E(H(u,s))\,ds\,d(J_*\nu)(u)
+=\int\!\!\int \mathbf 1_E(H(u,-s))\,ds\,d\nu(u).
+$$
+右边将 $s$ 换成 $-s$ 后，就是原推前对 $E$ 的测度，因此平均不改变它。在 $e_1$ 单独放单位质量时，各平行平面的截距已经用 $s\in\mathbb R$ 走完一次；平均后是两支各半的量，两支之和仍为一。由此分隔直段的权是 $|v_1|$，再除以二会少算一半。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+在 $0<s<1$，$t=\pm\sqrt{s}$ 都在参数区间内部，且导数 $2t\ne0$，带重数为二；在 $1<s<4$ 只剩 $+\sqrt{s}$，带重数为一；在 $s>4$ 则为零。负截距无原像，边界和切触截距不影响积分。两法向若采用偶分配则给相同读数，合计权一，故长度为 $2\cdot 1+(4-1)=5$。只计曾经过的面会只读到区间 $[0,4]$ 的长度四，漏掉了折返贡献的一。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+位移是 $(3,4,0)$，欧氏长度为五。由正文的球面积分归一化，$F_{2\sigma_2}$ 是欧氏范数，所以分隔权为五。往返中每个严格分隔两点的超平面都横截两次，其他超平面除端点截距等零测度情况外都不被横截。故带重数为十；把往返整段只按碰到的面去重，才仍是五。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+对每个 $u$，令 $g(t)=\langle\gamma(t),u\rangle$，$P=\int\max(g',0)$、$Q=\int\max(-g',0)$。投影总变差是 $P+Q$，投影端点差的绝对值是 $|P-Q|$，相等当且仅当 $P=0$ 或 $Q=0$。对分段 $C^1$ 函数，导数几乎处处同号，借助每段的微积分基本定理就等价于整个参数区间上的单调性。各方向的差为非负可测函数，方向积分为零当且仅当该差在 $\nu$ 几乎处处为零。对 $\ell^1$ 范数，所检查的方向只有坐标轴；折线 $(0,0)\to(1,0)\to(1,1)$ 的两个坐标都单调，长度二，恰为两端距离。
+
+</div>
+
+## 第二十九章　看对偶球的一个面，判断能不能用正权测长
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+对偶球是盒子 $[-2,2]\times[-1,1]\times[-3,3]$，因为它是三根加权坐标线段的和。朝 $e_1$ 的支撑面是 $\{2\}\times[-1,1]\times[-3,3]$，赤道上保留第二、第三坐标线段，面中心是 $(2,0,0)$。朝 $(0,1,1)$ 等价于其单位化方向，赤道只保留第一坐标线段，面为 $[-2,2]\times\{1\}\times\{3\}$，中心为 $(0,1,3)$。两种中心都来自非赤道质量的带符号向量和。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+令 $u_\pm=(1,\pm1)/\sqrt{2}$，各法向对的总质量取 $1/\sqrt{2}$（两端各半），则
+$$
+F_\nu(x,y)=\tfrac12\bigl(|x+y|+|x-y|\bigr)=\max(|x|,|y|).
+$$
+最后一个等式可令 $|x|\ge|y|$，两项 $x\pm y$ 同号或一项为零，和就是 $2|x|$；交换二变量覆盖其余情形。对 $d\ge3$，对偶球是 $\operatorname{conv}\{\pm e_i:1\le i\le d\}$。法向 $(1,1,1,0,\ldots,0)$ 的支撑面恰由 $e_1,e_2,e_3$ 张成，其他顶点的读数小于一；这是非中心对称的三角形，违反（29.4）。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+若 $\nu$ 为总质量 $\pi/2$ 的均匀角测度，则 $F_\nu(e_1)=\tfrac14\int_0^{2\pi}|\cos\theta|\,d\theta=1$，再由旋转不变性得 $F_\nu=\|\,\cdot\,\|_2$，对偶球即单位圆盘。任何弧上点到本弧中点的角距离不大于 $\pi/m$，欧氏距离也不大于 $\pi/m$。偶数 $m$ 保证中点成反向对。对每个单位向量，投影绝对值在移动这些质量时至多改变 $(\pi/m)(\pi/2)=\pi^2/(2m)$；取支撑函数的最大差得到所需 Hausdorff 距离界。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+三个方向可取 $e_1,e_2,(1,1)/\sqrt{2}$，各法向对总权依次为 $1,1,\sqrt{2}$。它们表示的凸体是三条线段之和，故是多胞体；任何其他表示也依命题 29.4 只需考察有限支撑。$F$ 分别在 $x=0$、$y=0$、$x+y=0$ 的非原点处不光滑，因为每点恰有对应的一个绝对值项在变号。有限方向表示在所有投影严格非零的开集内都是局部线性的，所以这三条线各必须是某一个法向的垂直线。没有一种法向对可以给出两条不同的线，因此最少需要三组。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+赤道部分按习题 29.3 的归一化给 $\sqrt{x^2+y^2}$；两极部分给 $|z|$。对偶球为平面单位圆盘加竖直线段 $[-e_3,e_3]$，即实心圆柱。对 $e_3$，赤道测度全部留在 $\nu_0$ 中，两个极点给 $x_{e_3}=e_3$；面是高度一处的整张圆盘。对 $e_1$，两极恰在 $\{u:u_1=0\}$，平面赤道与该条件相交的两点没有连续质量。由圆内反射对称性和 $e_1$ 方向积分为一，$x_{e_1}=e_1$，故面为 $e_1+[-e_3,e_3]$。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 对实向量 $u,v$，有 $\max(u+v)\le\max u+\max v$、$\min(u+v)\ge\min u+\min v$，故 $\operatorname{osc}(u+v)\le\operatorname{osc}(u)+\operatorname{osc}(v)$。把 $\log x-\log z$ 拆成 $(\log x-\log y)+(\log y-\log z)$，再除以二，得三角不等式。振幅为零当且仅当对数之差是常向量，即 $x=cy$、$c>0$。所以不同射线距离为正，同一射线上的不同向量可能距离为零。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 两行的原始比值是 $4,1/4$，故 $R(A)=16$，像直径为 $\log4$，最佳系数为 $(4-1)/(4+1)=3/5$。在 $u_1=u_2$ 处，微分的两行分别为 $(4/5,1/5)$ 和 $(1/5,4/5)$。故输出两分量之差是输入两分量之差的 $3/5$，这里微分正好达到上界。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 若最大交比为一，由互换两列会取倒数可知，每个交比都必须为一。这等价于 $a_{ik}/a_{jk}$ 对列 $k$ 恒定，故任意两行成比例；正矩阵非零，秩恰为一。反过来，正的秩一矩阵各行成比例，交比均为一。每个交比的分子与分母都恰包含相同的两行因子和两列因子，称量时它们全部相消，故正的行列缩放保持最大交比。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 取 $q=(1/5,4/5)$，$p=(4/5,1/5)$，比值是 $4,1/4$，且其在 $q$ 下的均值为一。全变差为 $(|3/5|+|-3/5|)/2=3/5$。极端比值之比为 $B=16$，(30.1) 给 $(\sqrt{16}-1)/(\sqrt{16}+1)=3/5$，所以取等。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 连用两个全局收缩式，$d_{\rm H}(BAx,BAy)\le\tau(B)d_{\rm H}(Ax,Ay)\le\tau(B)\tau(A)d_{\rm H}(x,y)$。由于 $\tau(BA)$ 是最佳常数，这就给出所求。对 $A=B=\begin{pmatrix}4&1\\1&4\end{pmatrix}$，有 $BA=\begin{pmatrix}17&8\\8&17\end{pmatrix}$，其交比极值是 $(17/8)^2$，故 $\tau(BA)=(17-8)/(17+8)=9/25=\tau(A)^2$。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** $\|x-y\|_1\le\|x\|_1+\|y\|_1=2$。另一方面，令 $d=d_{\rm H}(x,y)$，比值的最小与最大之间夹着一，最大与最小之比为 $e^{2d}$，故 $e^{-2d}\le x_i/y_i\le e^{2d}$。由 $1-e^{-2d}\le e^{2d}-1$，有 $\|x-y\|_1=\sum_i y_i|x_i/y_i-1|\le e^{2d}-1$。代入 (31.2)，得到
+$$
+\|T^r x-v\|_1\le \min\{2,\exp(2\tau(A)^r d_{\rm H}(x,v))-1\}.
+$$
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** $Ax=(1+3s,4-3s)$，坐标和为五，故 $s_{r+1}=(1+3s_r)/5$。不动坐标为 $1/2$，所以 $s_r-1/2=(3/5)^r(s_0-1/2)$。沿 $(1,1)$ 与 $(1,-1)$ 的特征值分别为五与三，谱比恰为 $3/5$，同最佳射影收缩率一致。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 特征方程为 $\zeta^2-\zeta-1=0$，正根 $\phi=(1+\sqrt5)/2$ 给正方向 $(\phi,1)$；另一根为 $(1-\sqrt5)/2=-1/\phi$，所以谱比为 $\phi^{-2}=(3-\sqrt5)/2$。矩阵平方的最大交比是二，故两步系数为 $(\sqrt2-1)/(\sqrt2+1)=(\sqrt2-1)^2$，平方根为 $\sqrt2-1$。由 $(\sqrt5+2\sqrt2)^2=13+4\sqrt{10}>25$，可知 $\sqrt5+2\sqrt2>5$，亦即 $(3-\sqrt5)/2<\sqrt2-1$。这里射影估计较宽，并非处处等于次主谱比。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 恒等矩阵固定每条正射线，归一不动点不唯一。交换矩阵在开线段上唯一不动点是 $(1/2,1/2)$，但任何不同于它的点 $(s,1-s)$ 都与 $(1-s,s)$ 交替，不会收敛。两个例子的任意正整数次幂都仍有零元，不能使用命题 31.3 的正幂假设。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 若 $A^\mathsf T w=\lambda' w$，则 $w^\mathsf TAv=\lambda w^\mathsf T v=\lambda' w^\mathsf T v$，而 $w^\mathsf T v>0$，所以 $\lambda'=\lambda$。记 $y=D_v^{-1}x$，在 $B=\lambda^{-1}D_v^{-1}AD_v$ 下迭代时，权 $\pi_i=w_i v_i/(w^\mathsf T v)$ 的均值由 $\pi^\mathsf T B=\pi^\mathsf T$ 保持。由 (31.4)，$B^ry$ 的振幅至多 $\tau(A)^r\operatorname{osc}(y)$；各分量因此都趋向它们保持不变的加权均值 $\pi^\mathsf T y=w^\mathsf T x/(w^\mathsf T v)$。最后乘回 $D_v$ 就得题意极限。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 两份非空且不交的名单只能分别为单元集，归一后的偏移都为零。若 $I=\{1\},J=\{2\}$，函数为 $(x_1-x_2)/2$，对应第二重心坐标为一的端点；名单互换时函数为 $(x_2-x_1)/2$，对应第一坐标为一的端点。它们分别来自对数相对坐标朝两端发散。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 充分大的 $t$ 下最小坐标是零、最大坐标是 $t$。有限低偏移是 $u_1=0,u_2=2$，有限高偏移是 $v_3=3,v_4=0$。所以
+$$
+h(x)=\tfrac12\bigl(\max(x_1,x_2-2)+\max(-x_3-3,-x_4)\bigr).
+$$
+两个参数值之差形如 $(0,0,t-s,t-s)$，范数是 $|t-s|/2$，速度是 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 两条射线的最高坐标总是第一项，它在 softmax 中指数地压过另外两项，故欧氏极限都是 $(1,0,0)$。第一条射线的最低名单是 $\{2\}$，给 $h_1=(x_2-x_1)/2$；第二条最低名单为 $\{3\}$，给 $h_2=(x_3-x_1)/2$。例如取 $x=(0,1,-1)$，第一份为 $1/2$，第二份为 $-1/2$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 对 $ta$，某个低偏移保持有限当且仅当 $a_i=\min a$，在该条件下它恒为零；高偏移同理对应 $a_j=\max a$ 且恒为零。所以只会出现两组偏移全零的视界函数。反过来，给两非空不交名单，令 $a_i=0$ 在 $I$ 上、$a_j=1$ 在 $J$ 上，其余取 $1/2$，便实现零偏移数据。当 $m\ge3$ 可以让一份名单有两个坐标并带不同偏移，依正文它仍来自某条仿射射线，却不能来自从原点出发的直线射线。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 四个读数取负号成为 $u_i+v_j$ 的两行 $(0,3),(2,5)$。取每行最小值得 $u=(0,2)$，取每列最小值得 $v=(0,3)$。对应函数为 $\tfrac12(\max(x_1,x_2-2)+\max(-x_3,-x_4-3))$。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 两份差为 $u-u'=(-1,2)$ 与 $v-v'=(3,-1)$，所以 $H(\xi,\eta)=(2+3)/2=5/2$。反向差为 $(1,-2)$ 与 $(-3,1)$，故 $H(\eta,\xi)=(1+1)/2=1$。相加得 $\delta=7/2$，也等于 $(3+4)/2$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 删第一项留下 $I'=\{2\}$，新偏移为零，从 $\xi$ 走向这一份图所需代价为 $3/2$。删第二项留下 $I'=\{1\}$，代价为零。两个方向相反时，第一份图要求重新找回已删的坐标，包含条件不成立，代价都是无穷。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** $I,J$ 都是单元集时有 $3\cdot2=6$ 种，偏移唯一，各是点。若一份有两项，另一份只能是剩余的单元集，选它有三种，再选哪份名单单元有两种，所以另有六条直线。对本题固定名单，对称距离是
+$$
+\tfrac12|(u_1-u'_1)-(u_2-u'_2)|=|s-s'|,
+$$
+因为高偏移块只有一个编号。给任意 $s$，取 $u_1=\max(2s,0)$、$u_2=\max(-2s,0)$ 就实现它，故坐标覆盖整条实线。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 在 $h(x-a)$ 中，低偏移先变为 $u_i+a_i$，高偏移先变为 $v_j-a_j$。分别减去各自块内的最小值，就是减掉 $h(-a)$ 后的归一数据；有限名单不变。对相同名单的两份函数作相同操作，差值只会在每块上加一个共同常量，故幅度及 (33.3) 不变。名单不同时距离本来无穷，平移后仍无穷。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 若右边至少一项无穷，不等式自动成立。否则三份函数的低名单依次嵌套 $I''\subset I'\subset I$，高名单也一样。于 $i\in I''$ 有 $u_i-u''_i=(u_i-u'_i)+(u'_i-u''_i)$；分别以 $I'$ 和 $I''$ 上的最大值控制两项，高偏移同理，代入 (33.2) 即得三角不等式。但有向代价可能不对称、可能为无穷，甚至一向为零而两张图不同（练习 33.2），所以不是通常的度量。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 对每个单位法向，$F(J\nu)=1$，故 $\varphi=1$，Wulff 体为欧氏单位圆盘。$\kappa_\varphi=1/(h+h'')$ 是欧氏曲率。半径 $R$ 的圆有 $h=R$，所以 $\dot A=R\int f\,d\theta$、$\dot P=\int f\,d\theta$，即 $\dot P=\dot A/R$，与圆上常曲率 $1/R$ 一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** $\varphi+\varphi''=1-3\varepsilon\cos2\theta>0$，这是 Wulff 体的曲率半径。面积为
+$$
+\tfrac12\int(1+\varepsilon\cos2\theta)(1-3\varepsilon\cos2\theta)\,d\theta
+=\pi-\tfrac32\pi\varepsilon^2.
+$$
+对 $h=\lambda\varphi$，曲率半径乘 $\lambda$，故 $\kappa_\varphi=1/\lambda$ 处处相同。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 逆时针减顺时针的权差为 $\varphi(\theta)-\varphi(\theta+\pi)=2\varepsilon\cos3\theta$。曲率半径是 $1-8t\cos3\theta$，故周长之差为
+$$
+2\varepsilon\int_0^{2\pi}\cos3\theta(1-8t\cos3\theta)\,d\theta
+=-16\pi\varepsilon t.
+$$
+常线性速度代价在法向上只产生一次谐波，与任何曲率半径配对都为零；这里是不被这种平移解释的三次谐波。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 在半径 $R$ 的圆上，$\kappa_\varphi=(1-3\varepsilon\cos2\theta)/R$ 不恒定，已可判定不是驻点。显式取 $f=\varepsilon\cos2\theta$，面积导数为零，而周长导数为 $\varepsilon\int\cos2\theta(1-3\varepsilon\cos2\theta)\,d\theta=-3\pi\varepsilon^2<0$。可用文中的整体缩放把面积精确固定，不改变这项导数。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 面积为二次型，所以
+$$
+A(h+tf)=A(h)+t\int f(h+h'')\,d\theta+t^2 A(f)
+       =A(h)+t^2A(f),
+$$
+其中 $A(f)=\tfrac12\int(f^2-f'^2)$ 只是二次型值，不必是某个凸体面积。缩放因子 $[1+t^2A(f)/A(h)]^{-1/2}=1-t^2 A(f)/(2A(h))+O(t^4)$。因一阶项确为零，初始法向速度不被改动。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 此时 $A_W=\pi$、$\lambda=h_0$、$q=0$；去掉常数和一次平移后剩 $g_-$。用三角函数正交性，$E(g_-,g_-)=\frac\pi2\sum_{k\ge2}(k^2-1)(c_k^2+d_k^2)$，所以
+$$
+P^2-4\pi A=2\pi^2\sum_{k\ge2}(k^2-1)(c_k^2+d_k^2).
+$$
+常数缩放与一次平移都不贡献亏量；真正改变形状的最低频率 $k=2$ 已有正权。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 指定频率在 $\varphi$ 中缺失，故 $\mathcal B(\cos k\theta,\varphi)=0$。于是 $\lambda=1$，且 $g=t\cos k\theta$。它的能量为 $\pi(k^2-1)t^2/2$，均值为零，因此 $\Delta=2\pi A_W(k^2-1)t^2$。这不是仅有二阶主项；在该支撑函数族内公式恰为二次。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 取 $g_-^*=\varphi_-$ 及 $g_0^*=E(\varphi_-,\varphi_-)/(\pi\varphi_0)$，令 $g^*=g_0^*+g_-^*$。则 $\mathcal B(g^*,\varphi)=0$，而 (35.2) 的 Cauchy–Schwarz 取等。用 $h_t=\varphi+t g^*$，取足够小的非零 $t$ 时，$h_t+h_t''>0$，它确是光滑正曲率凸体的支撑函数。由于配对为零，$\lambda=1$，归一后的偏差为 $t g^*$，故 (35.3) 下界取等。这也核对了该能量控制常数在这样的支撑变形中不能普遍提高。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 由积分平均，$|g_0|\le(2\pi)^{-1/2}\|g\|_2$。再将 $\|g\|_\infty\le |g_0|+\sqrt{2\pi}\|g'\|_2$ 的两项用 Cauchy–Schwarz 合并，得到
+$$
+\|g\|_\infty\le
+\sqrt{\left(2\pi+\frac1{2\pi}\right)
+\left(\tfrac{10}3+2q^2\right)
+\frac{\Delta}{4A_W(1-q^2)}}.
+$$
+支撑函数逐向相差至多 $r$ 时，$K$ 包含于对方加半径 $r$ 的圆盘，且对方同样包含于 $K$ 加该圆盘；这是 Hausdorff 距离不超过 $r$。取上式的 $r$ 即得结论。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** $\pi$ 周期的 $\varphi$ 只含偶频，故 $\cos3\theta$ 不与它配对；一次项也不配对。于是 $\lambda=2$，配平体为 $2W$ 平移 $(a,b)$，剩下 $g=t\cos3\theta$。由练习 35.2 的同一计算，$\Delta=16\pi A_Wt^2$，两体支撑距离恰为 $|t|$。可见长度亏量的平方根与支撑距离在这个族上同阶。
+
+</div>
+
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 两个正向坐标商为 $1/4,2$，故 $M(x/y)=2$；反向为 $4,1/2$，$M(y/x)=4$。所以 $d_T=\log4,\ d_H=\tfrac12\log8$。平衡两对数等价于 $2/c=4c$，唯一正解 $c_{\rm opt}=1/\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 同射线两点 $rx,sx$ 的距离为 $|\log(r/s)|$；正齐次使它们送到 $rF(x),sF(x)$，仍取相同距离。Hilbert 把这一方向的伸缩识别成同一点，射线内的距离本就为零，因此它的严格收缩只需比较不同射线。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 设 $e^{-r}X\le Y\le e^r X$，其中 $r=d_T(X,Y)\ge0$。$C\ge0$ 给 $e^{-r}C\le C\le e^r C$，逐边相加便得 $e^{-r}(X+C)\le Y+C\le e^r(X+C)$，所以不扩大距离。关键是相加的矩阵自己在闭锥里；不能对任意对称 $C$ 作同样推断。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** $W=\begin{pmatrix}3/2&1/\sqrt2\\1/\sqrt2&2\end{pmatrix}$，迹 $7/2$、行列式 $5/2$，故特征值为 $1,5/2$，距为 $\log(5/2)$。取逆是等距，故逆矩阵对的距离也相同；不必逐项求逆再做一次特征值计算。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 将 $e^{-r}x\le y\le e^r x$ 送入 $F$，由保序和 $\alpha$ 次齐次得到 $e^{-\alpha r}F(x)\le F(y)\le e^{\alpha r}F(x)$，所以距离至多乘 $\alpha$。若 $\alpha=0$，对任一对内点两像的距离都为零，$F$ 在锥内部必为常值。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** $W=\operatorname{diag}(4,1/9)$，故 $\gamma(t)=\operatorname{diag}(4^t,9^{1-t})$，总长度为 $\max(\log4,\log9)=\log9$。中点是 $\operatorname{diag}(2,3)$。特征值四严格介于 $1/9$ 与九之间，故标准中点不是唯一中点。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** $r=\log2$，第一坐标的两界恰在二相遇，所以 $Z_{11}=2$。半正定矩阵 $2I-Z$ 的第一对角元为零，故消去第一坐标向量，迫使 $Z_{12}=Z_{21}=0$。第二坐标两组约束都是 $1/2\le Z_{22}\le2$，所以全部中点正是 $\operatorname{diag}(2,z)$，$z$ 在这个闭区间。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** $D=\log4$、$r=\log2$。第一坐标由 $e^{-r}W$ 的下界、$e^rI$ 的上界夹成二；第二坐标由 $e^{-r}I$ 的下界、$e^rW$ 的上界夹成 $1/2$。在第一坐标对半正定差矩阵 $2I-Z$ 取等即可使非对角项为零，所以唯一中点是 $\operatorname{diag}(2,1/2)$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 该线段速度是
+$$
+\max\left(\frac3{1+3t},\frac{3/4}{1-3t/4}\right).
+$$
+两项在 $t=1/2$ 相等，之前第一项大，之后第二项大。两段积分各得 $\log(5/2)$，总长 $2\log(5/2)=\log(25/4)$，严格超过最短长 $\log4$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 极端谱条件成立时，任一匀速测地线的半程点必须等于标准中点。在标准曲线上任选不同的 $s,t$，两点比矩阵的特征值是原特征值的 $(t-s)$ 次幂，仍满足对应区间的极端谱条件（必要时交换端点）。反复在半区间应用中点唯一性，所有二进有理参数处的点都确定，再由连续性得到整条测地线。若有不同中点，将到该中点的两条标准测地段拼起来，总长度正等于端点距离。按统一速度参数化后，任意子段也必须最短，否则可以替换它缩短整条路线，所以得到另一条匀速测地线。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 反范数为 $\ell^1$；这里 $|[x,y]|=5$，$N_{\mathrm a}(y)=3$，故最小距离为 $5/3$。取 $t=-1/3$ 时向量为 $(5/3,5/3)$，两坐标的最大绝对值正好为 $5/3$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** $\ell^4$ 范数在非零点处的梯度方向是 $(x_1^3,x_2^3)$。在 $x$ 处与 $y$ 的内积为 $8-8=0$，故 $x\perp_N y$；在 $y$ 处梯度方向 $(512,-1)$ 与 $x$ 的内积为 $510\ne0$，故反向不正交。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 新单位球是 $\lambda^{-1}K$，而面积泛函另乘 $b$，所以 $N'_{\mathrm a}=(b/\lambda)N_{\mathrm a}$。若 $N_{\mathrm a}=cN$，代入 $N=N'/\lambda$，得 $N'_{\mathrm a}=(bc/\lambda^2)N'$。因此对任意固定的径向缩放，都可相应选择面积尺度使比例变为一。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 按 $A=\operatorname{diag}(2,3)$，反范数为 $N/6$。例如取 $x=(1,1)$、$y=(9,-4)$，在 $N$ 的内积下 $4\cdot9+9\cdot(-4)=0$，因此双向垂直；而欧氏内积为 $9-4=5$，不为零。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 沿 $y$ 平移 $x$ 后第二坐标仍为一，故不可能使 $\ell^\infty$ 长度小于一；把 $y$ 沿 $x$ 平移 $-1/2$，得到 $(1/2,-1/2)$，使原长度一变成 $1/2$。在 $\ell^1$ 中，$\|y+t x\|_1=|1+t|+|t|\ge1$，所以 $y\perp_{\ell^1} x$，与 $\ell^\infty$ 正交的反向箭头一致。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 同号给 $N(1,1)=2^{1/4}$，异号给 $N(-1,1)=2^{3/4}$，乘积为二，等于 $|[(1,1),(-1,1)]|$。因该范数已自反极，(38.2) 的右侧就是两长度的乘积，故这对矢量确实双向 Birkhoff 正交。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 第一象限方格的正极是 $u+v\le1$ 的三角形；在第二象限放进去后，得到 $N(x,y)=\max(|x|,|y|,|x-y|)$。正文从第一象限三角形出发，额外限制在同号象限，给 $|x+y|$。两六边形由反转一个坐标轴互换。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 对 $u,v\ge0$，线性函数 $ux+vy$ 的最大值在 $(1,s)$ 或 $(s,1)$ 取得，因为这两点逐坐标支配剩余顶点。因此约束是 $u+sv\le1$、$su+v\le1$，另有 $u,v\ge0$。当 $s\downarrow0$，约束趋于单位方格；$s\uparrow1$ 时，两者合成 $u+v\le1$ 的三角形。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 用 $e_1,e_2$，平行四边形恒等式右侧应为 $2N(e_1)^2+2N(e_2)^2=4$。实际左侧为 $2^{2/p}+2^{2/p'}$；两项乘积是 $2^2=4$，且 $p\ne2$ 时不同，所以算术–几何平均不等式使其严格大于四。于是该范数不来自任何内积，同时 $K=K_{\mathrm a}$ 仍保证正交对称。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 中心椭圆可写作 $x^{\mathsf T}Ax=1$，$A$ 对称正定。令 $x=(\cos\theta,\sin\theta)$，左边是常数与 $\cos2\theta,\sin2\theta$ 的线性组合；在一个开区间恒为一，三项系数必须使它在整圆恒为一，从而 $A=I$。正文单位球含这样的圆弧，但在扰动区非圆，故不是椭圆；内积范数进一步作任意线性坐标变换时单位球仍是椭圆，并不能把这个反例变成内积范数。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 收缩是奇次数导子，但 $d\alpha$ 为偶数次形式，因此 $\iota_Y(d\alpha)^n$ 的 $n$ 个求和项符号一致，都为 $\alpha\wedge(d\alpha)^{n-1}$。径向场 $Y$ 在单位余切球上满足 $Y(F^*)=F^*=1$，正向指向外部，故其收缩辛定向体积所得的边界形式具有正确正向。底边界那一面只能有 $n-1$ 个独立底方向，$\alpha$ 含一个底微分而每个 $d\alpha$ 含一个底微分，合计 $n$ 个，故其限制必为零。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 对固定 $\xi$，函数 $p_r\mapsto H(\xi,p_r)$ 严格凸，交区间里有内部点使其小于 $1/2$，故左端导数严格负、右端严格正。Hamilton 方程法向底速度为 $\dot r=H_{p_r}$，右端入口、左端出口。由于 $r=0$ 的切向微分 $dr=0$，入口截面上 $\alpha=\sum_{i<n}\xi_i dx'^i$；通量为 $|(d\alpha)^{n-1}|=(n-1)!|d\xi\,dx'|$。收缩 Reeb 场得到的整个 Jacobian 已被此形式记录，不需再乘一个所选辅助欧氏速度因子。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 此时 $\operatorname{Vol}_{HT}(M)=\omega_nR^n$，边界 HT 体积为 $n\omega_nR^{n-1}$。代入得 $\bar\tau=(\omega_n/\omega_{n-1})R$。$n=2$ 用 $\omega_2=\pi,\omega_1=2$ 得 $\pi R/2$；$n=3$ 用 $\omega_3=4\pi/3,\omega_2=\pi$ 得 $4R/3$。注意所平均的是归一化入口通量而非均匀选择一对边界端点。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 常值范数下从 $x$ 到 $y$ 的直线长为 $|y-x|+b\cdot(y-x)$，反向为 $|y-x|-b\cdot(y-x)$，若点积非零则二者不同。由 (7.4)，余切球只是欧氏余切球平移，故内部 HT 体积不变；边界诱导范数也只是加上 $b$ 向切空间的限制一形式，边界 HT 体积同样不变。于是 (40.7) 给与原欧氏域相同的平均穿越时间。另外严格凸有界域使从内部穿过的直线有限横截进入、离开，适用 Santaló 假设。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 流盒只覆盖所有可从严格入口在首次出口之前到达的内点状态集合 $U\subset S^*M$，所以左端应为 $\int_U g\,d\lambda$。若其补集具有正测度 $a=\lambda(S^*M\setminus U)>0$，取 $g=1$ 得 $\int_{\Gamma_-}\tau\,d\eta=n!\omega_n\operatorname{Vol}_{HT}(M)-a$，不能再用整体体积直接替代。若另有论证证明 $a=0$，原等式才可恢复。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 外微分为 $-\sum_{i,j}D_{x^ix^j}dx^j\wedge dx^i-\sum_{i,j}D_{x^iy^j}dy^j\wedge dx^i$，第一项的对称系数配反对称楔积，成对相消。若 $x=x(u),y=y(v)$，混合矩阵变为 $(D_ux)^{\mathsf T}D_{xy}(D_vy)$，因为两坐标变换分别只依赖自己的变量。其行列式绝对值乘 $|\det D_ux\det D_vy|$，恰与积分密度的换元一致，故 (41.3) 不依赖坐标。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** 在 $\delta\in(0,2\pi)$ 上，先求 $\partial_\varphi D=R\cos(\delta/2)$，再求 $\partial_\theta\partial_\varphi D=R\sin(\delta/2)/2$。乘原距离得 $R^2\sin^2(\delta/2)$。其关于 $\delta$ 在 $0$ 到 $2\pi$ 的积分为 $\pi R^2$，关于 $\theta$ 再乘 $2\pi$，最终除以 $2\pi$ 得面积 $\pi R^2$。无向弦只计一次且原积分对称，就会少掉一半，得到 $\pi R^2/2$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 任意 $x,y$ 之间的曲线 $F'$ 长度等于原长度加 $f(y)-f(x)$，对所有曲线取最小，边界距离同样加这一势差。边界 $f$ 常值时势差为零。故 (41.4) 给相同 HT 体积，也可由余切球按 $df$ 平移独立得出。比如欧氏半径 $R$ 圆盘取 $f(x)=\epsilon(R^2-|x|^2)$，其中 $0<2|\epsilon|R<1$，则 $F'(v)=|v|+df_x(v)$ 为光滑强凸 Randers 度量，边界 $f=0$，最短的无参数轨迹仍为直线，穿越端点参数依然光滑且唯一（切向入口协向量只平移 $df|_{T\partial M}$，此处为零）；故满足简单性条件。但是内部 $df=-2\epsilon x\cdot dx$ 在非中心处不为零，度量并不逐点相同。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 常数放缩下每条曲线长度乘 $c$，所以 $D'=cD$、$D'_{xy}=cD_{xy}$。在 (41.4) 中距离因子乘 $c$，混合行列式乘 $c^{n-1}$，故体积总倍率 $c^n$。另一方面 $F'^*=F^*/c$，单位余切球为原球经协向量乘 $c$，每个 $n$ 维纤维体积乘 $c^n$，和上述结果完全一致。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 对入口切向变化 $w$，有 $D\mathcal S(w)=D\phi_\tau(w)+R(\mathcal S(\zeta))\,d\tau(w)$。应用 $\phi_\tau^*\alpha=\alpha$、$\alpha(R)=1$，给 $\mathcal S^*\alpha_+(w)=\alpha_-(w)+d\tau(w)$，取外微分即保 $d\alpha$ 与其 $(n-1)$ 次楔积的正密度。入、出射通量推到底点的密度相同（各自都来自相同的边界对偶球），于是 $\int[f(y)-f(x)]d\eta=0$。势差的混合 Hessian 为零，所以新距离在 (41.4) 中通量密度与旧距离相同；其距离项之差积分为零，所得整体体积不变。这一证明只用有向流的通量不变性，没有用反向弦的距离相等。
+
+</div>

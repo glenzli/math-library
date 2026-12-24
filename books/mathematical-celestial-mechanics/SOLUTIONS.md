@@ -901,3 +901,344 @@ $$
 正是同一运动的重标。由于 $I_{a'}=c^2I_a$、$h'=h/c^2$、$e'=e/c^2$，两个总量 $I_{a'}h'$ 与 $I_{a'}e'$ 分别等于原值。改变形状的取尺，不会改变物理轨道。
 
 </div>
+
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**习题 17.1 解。** 令 $L=x_2-x_1>0$，$M=m_1+m_2$。质心条件解得 $x_1=-m_2L/M,\ x_2=m_1L/M$。正向于第二点的第一点加速度为 $Gm_2/L^2$，而 $-\lambda x_1=\lambda m_2 L/M$；相等要求 $L^3=GM/\lambda$。第二点的加速度为 $-Gm_1/L^2$，用同一 $L$ 代入恰为 $-\lambda m_1L/M=-\lambda x_2$。因此该正根给两条方程同时成立的位置。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**习题 17.2 解。** 将原构型反射并交换两个等质量端点，得到仍在原顺序、并具有同样 $\lambda$ 的解。由唯一性，必有 $x_1=-x_3$、$x_2=-x_2=0$。因此质心即中点。代入 $(-a,0,a)$，中点受两端引力抵消；左端的向右加速度为
+$$
+\frac{GM}{a^2}+\frac{Gm}{(2a)^2},
+$$
+它应等于 $\lambda a$。由此 $\lambda=G(M+m/4)/a^3$，右端因对称满足同一方程。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**习题 17.3 解。** 记（17.3）的右边为 $P(s)$。按正文三份质量分别乘的式子，在 $s=1$ 得 $P(1)=7m_1-7m_3=-21$；在 $s=2$ 得
+$$
+P(2)=104m_1+63m_2-19m_3=208+189-95=302.
+$$
+连续性给区间内有根，命题 17.2 的唯一性说明这就是原间距比。将原构型整条反射，并按新顺序从左到右读出 $5,3,2$，原来的第二段成为第一段、第一段成为第二段，所以比值变成 $1/s$。反射保持中心构型方程，这个倒数就是新顺序的唯一正根。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**习题 17.4 解。** 原加速度的每项为 $G m_j(x_j-x_i)/|x_j-x_i|^3$。质量乘 $\gamma$、坐标乘 $a=\gamma^{1/3}$ 后，每项乘 $\gamma/a^2=a$，所以新加速度是原先的 $a$ 倍，正好仍为 $-\lambda(a x_i)$。正缩放不改排列，且 $\sum_i(\gamma m_i)(a x_i)=\gamma a\sum_i m_i x_i=0$。新数据下的唯一性表明没有第二个同顺序的构型。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**习题 17.5 解。** 四质量相等，变换 $(x_1,x_2,x_3,x_4)\mapsto(-x_4,-x_3,-x_2,-x_1)$ 保持质量、原顺序与系数 $\lambda$。按定理 17.1 它一定固定唯一构型，故两对位置互为相反数。若等间距，正缩放后可写成 $(-3/2,-1/2,1/2,3/2)$。左端的加速度除以 $Gm$ 为 $1+1/4+1/9=49/36$，第二点的左右近邻相消，只余向最右端的 $1/4$。因而两点为满足中心方程所需的 $\lambda/(Gm)$ 分别是 $49/54$ 与 $1/2$。它们不同，所以等间距形状不是中心构型。反射对称只决定哪对位置互相对应，不决定相邻间距全部相等。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**习题 18.1 解。** 对 $\tilde q$ 求两次导数会乘上 $a(a^{-3/2})^2=a^{-2}$，而力的负二次齐次性也给相同系数，所以牛顿方程不变。比较对应时刻 $\tilde t=a^{3/2} t$，有 $\tilde r=ar$、$\tilde s=s$、$d\tilde r/d\tilde t=a^{-1/2}\dot r$ 与 $d\tilde s/d\tilde t=a^{-3/2}\dot s$。由定义 $\tilde v=v,\ \tilde w=w$。另外
+$$
+d\tilde\tau=\frac{d\tilde t}{\tilde r^{3/2}}=\frac{dt}{r^{3/2}}=d\tau,
+$$
+所以新时间只可能差起点常数。绝对大小留在 $r$，没有留在 $(s,v,w)$ 或这把新时间尺里。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**习题 18.2 解。** 因 $\nabla_S U(s)=0$，$w=0,\ s=\mathrm{const}$ 的子系统保持不变。能量给 $v^2/2=U(s)-|\mathcal E|r$，所以 $r$ 至多为 $U(s)/|\mathcal E|$，在该值恰有 $v=0$。对保持同形的解，式（18.1）与能量式还给 $v'=\mathcal E r$，故在这个转折点 $v'=-U(s)<0$。越过转折点前一小段时间，$v>0$ 因而 $r'>0$；之后 $v<0$ 因而 $r'<0$。这说明到达最大尺度的解不是在该尺度静止，而是径向折返。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**习题 18.3 解。** 由 $\dot q=r^{-1/2}(v s+w)$，每项 $q_i\wedge\dot q_i=r^{1/2}s_i\wedge(vs_i+w_i)=r^{1/2}s_i\wedge w_i$，得所述角动量式。对边界前的原方程求导，$\dot q_i\wedge\dot q_i=0$，各对引力的力矩之和正比于 $(q_i-q_j)\wedge(q_j-q_i)=0$，因此 $\mathcal L$ 保存。若在 $r\to0$ 时形状离任何碰撞对有统一正下界，$U(s)$ 有界；有限能量与（18.2）使 $\|w\|_m$ 有界。各项 $s_i,w_i$ 也由质量范数控制，所以右端因 $r^{1/2}\to0$ 而趋零。守恒迫使 $\mathcal L$ 一开始就为零。这一步用了形状远离碰撞子集，以便由能量控制归一化速度。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**习题 18.4 解。** 非平衡轨迹的 $v$ 在每个非退化的时间段上严格增加，所以两端极限满足 $v_+>v_-$。当两端都向内，$v_\pm=-\sqrt{2U(s_\pm)}$，右端根号前为负号，故 $U(s_+)<U(s_-)$。两端都向外时，$v_\pm=+\sqrt{2U(s_\pm)}$，根号前为正，因此 $U(s_+)>U(s_-)$。如果首尾是不同号，就不能用这两种同号比较直接给出势值次序。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**习题 18.5 解。** 在给定排列、质心为零的直线内，第十七章给唯一的中心构型模正缩放；规定质量长度 $\|s\|_m=1$ 后，得到唯一的形状 $s_* $。前向轨迹的预紧性使至少有一个极限点，定理 18.2 使每个极限点只可能是 $(s_*,\pm\sqrt{2U(s_*)},0)$。而 $v$ 单调有界，只有一个极限值，故两个符号至多有一个能出现。若轨迹没有收敛到这个唯一可能的点，就会有一列充分晚的状态与该点保持正距离；紧性再取子列，将得到另一个极限点，矛盾。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+令 $b=\|h\|_m>0$，大圆 $s(t)=\cos(bt)s_*+\sin(bt)h/b$ 保持单位范数。其初速度为 $h$，初加速度为 $-b^2s_*$。普通链式法则给
+$$
+(U(s(t)))''\big|_{t=0}
+=D^2U(s_*)[h,h]-b^2\langle\nabla_m U(s_*),s_*\rangle_m
+=D^2U(s_*)[h,h]+b^2U(s_*),
+$$
+最后用中心构型的球面梯度为零与齐次微分关系 $\langle\nabla_m U,s_*\rangle_m=-U(s_*)$。另外每个整体旋转都是球面的等距变换且保 $U$，所以球面梯度在整条旋转平衡点曲线上为零；对这条零梯度曲线取协变导数得到 $\mathcal H(Js_*)=0$。这证明的是整个向量落在核内，不只是某个二次型取零。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+此时方程为 $\mu^2-2\mu-\kappa=0$。若 $\kappa=3$，根为 $3,-1$，一增一衰；若 $\kappa=-1$，多项式为 $(\mu-1)^2$，两根重合，形状坐标通解为 $(C_1+C_2\tau)e^\tau$，其速度由对 $\tau$ 求导得到；若 $\kappa=-2$，根为 $1\pm\mathrm i$，实解由 $e^\tau\cos\tau$ 和 $e^\tau\sin\tau$ 张成。后两种虽然 Hessian 均为负，却是反阻尼条件下的增长解。只有第三种呈真正的复指数。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+记这两个矩阵为 $A_1,A_2$。它们均无迹对称且平方为 $I_2$，故由 $\sum_i s_i s_i^{\mathsf T}=I_2/2$，每组位移的平方范数为 $\operatorname{tr}(A_j^{\mathsf T}A_j)/2=1$。交叉内积为 $\operatorname{tr}(A_1^{\mathsf T}A_2)/2=0$。在定理 19.1 的参数中，它们分别是 $(a,b)=(1,0),(0,1)$，所以两个 Hessian 二次型均为 $9/2$，混合项为零。两种几何方向并不同，但这份二次能量不区分它们。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+球面切空间的 Hessian 谱是 $0,9/2,9/2$，向内速度为 $-\sqrt6$。零模态按 (19.2) 给指数 $0,\sqrt6/2$（各一次），两份非零模态各给 $(\sqrt6+\sqrt{78})/4$ 与 $(\sqrt6-\sqrt{78})/4$，所以这两根各重复两次。合计六个线性指数：零一维，正三维，负二维。固定能量但允许尺度离开零时，(19.1) 仅增加 $\delta r'=v_*\delta r$ 的指数 $-\sqrt6$。$\delta v$ 由能量微分依附于 $\delta r$，不再算一个独立自由度。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+在零能同形轨迹中，$s=s_*$、$w=0$，向内分支有 $v=v_*<0$ 恒定。于是 $r(\tau)=C e^{v_*\tau}$，其中 $C>0$。换时关系给
+$$
+t_c-t(\tau)=\int_\tau^\infty C^{3/2}e^{(3v_*/2)u}\,du
+=-\frac{2C^{3/2}}{3v_*}e^{(3v_*/2)\tau}.
+$$
+故 $e^{\mu\tau}$ 与 $(t_c-t)^{2\mu/(3v_*)}$ 只差与时间无关的非零因子（实正变量的幂用实对数定义）。当 $\operatorname{Re}\mu<0$ 时，幂的实部为正，因为 $v_*<0$，所以线性扰动趋零；增长指数则会给负幂。这只是沿同形背景的线性变量的换时。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+从 (20.1) 与 $\|Js\|_m=1$ 得 $\mathcal J^2\leq r\|w\|_m^2$。定能关系给 $\|w\|_m^2\leq2(U(s)+r\mathcal E)\leq2(M+|\mathcal E|)$，因为此时 $r\leq1$。因此
+$$
+r\geq\frac{\mathcal J^2}{2(M+|\mathcal E|)}>0 .
+$$
+正分母来自正的引力势上界 $M$。该下界对所述区域的轨迹成立；若形状接近内部碰撞使 $U(s)$ 不再有同一个有限上界，就不能用这一固定正数阻止 $r$ 变小。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+在两条相邻边上的位移差分别为 $\pm(3/\sqrt6)(c\,e_x+d\,e_y)$，外端之间则为零。由于原连线沿 $e_x$，(19.4) 的每条相邻边二次贡献是 $(3/2)(2c^2-d^2)/a^3$。加两条再加球面修正 $U(s_*)(c^2+d^2)$，结果是
+$$
+\langle h,\mathcal H h\rangle=\frac{29c^2-7d^2}{\sqrt2}.
+$$
+初始输入的纵横内积为零，原势二阶项的混合偏导也因平行与垂直分解消失，所以没有 $cd$ 项。非零且二次型为零时必有 $c\ne0$，而 $d/c=\pm\sqrt{29/7}$。这些斜向位移不在 Hessian 的核内：两个非零特征值相消只说二次型取零。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+$\ell(s,w)=\langle Js,w\rangle_m$ 的一阶变分为 $\langle J\xi,w_*\rangle_m+\langle Js_*,\eta\rangle_m$；因 $w_*=0$，只剩后项。因此限制 $\ell=0$ 等价于在线性速度中除去 $\eta$ 沿 $Js_*$ 的分量。旋转商则让相差整体转角的形状成为同一点，所以除去 $\xi$ 沿 $Js_*$ 的分量。前者是速度约束，后者是坐标等价，两个步骤独立。在旋转方向的二维块中，零指数是旋转位置自由，$-v_*/2$ 指数是旋转速度自由；只有两步都完成才不会把它们当成内部形状模式。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+约化的正三角形向内平衡点有两个非旋转 Hessian 正特征值，每个给一负一正，故稳定和不稳定实维数为 $(2,2)$。共线向内点的纵向模式给一个负根和一个正根，横向为实部正的复根对，故为 $(1,3)$；换成向外时复根实部负，纵向仍一正一负，得到 $(3,1)$。加入固定能量流形的额外尺度模式时，向内的 $v_*<0$ 增加一个稳定方向，向外的 $v_*>0$ 增加一个不稳定方向，所以三个计数分别变成 $(3,2),(2,3),(3,2)$。这些是线性谱的计数，非线性稳定流形的全局走向未由此决定。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+写 $v_*=-\sqrt{5\sqrt2}$，横向复指数有实部 $-v_*/4>0$ 与虚部绝对值 $\omega=\sqrt{51\sqrt2}/4$。由练习 19.5，$\tau=\frac{2}{3v_*}\log(t_c-t)+c$（常数 $c$ 与选择的时间起点有关）。故线性振幅的实幂指数为 $2(-v_*/4)/(3v_*)=-1/6$，而相位关于 $\log(t_c-t)$ 的频率绝对值为
+$$
+\frac{2\omega}{3|v_*|}
+=\frac16\sqrt{\frac{51}{5}} .
+$$
+例如一份横向实解可写为 $A(t_c-t)^{-1/6}\cos[(\sqrt{51/5}/6)\log(t_c-t)+\phi]$，其中 $A,\phi$ 为常数。这一振幅在背景坍缩时反而增长，一旦超出小扰动范围，线性近似不再保证原方程的行为。因此它不能证明任意共线碰撞都会呈这种趋近振动，更不证明带非零横向初扰动的轨迹仍然走向同一碰撞点。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+代入 (21.2) 给 $(X,Y,Z)=(0,0,1)$，(21.3) 给 $d_{12}^2=2,d_{13}^2=d_{23}^2=1/2$。由逆变换三点分别为 $-1/\sqrt2,1/\sqrt2,0$，故标签三在中间，标签一、二为外端。势为 $1/\sqrt2+2\sqrt2=5/\sqrt2$，与先前共线中心构型的读数一致。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+$\bar\xi\eta=\pm\mathrm i/2$，而两坐标模长相同，故 $(X,Y,Z)=(0,\pm1,0)$。三平方边长都是一，势都是三；由 (21.4) 有向面积分别为 $\sqrt3/4,-\sqrt3/4$。整体平面旋转保持 $\bar\xi\eta$ 不变，也保持有向面积符号；两个形状因此不同。它们虽是镜像，镜像本身不在这里的允许相似变换内。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+若 $1+n_i\cdot p=0$ 且 $|p|\leq1$，Cauchy–Schwarz 取等强制 $p=-n_i$。按 $12,13,23$ 的顺序，三处盘面是
+$$
+(0,-1),\qquad(-\sqrt3/2,1/2),\qquad(\sqrt3/2,1/2).
+$$
+球面还原时 $Y=0$，故三像点在同一赤道上，彼此单位球内积为 $-1/2$。完整形状球距离为 $\tfrac12\arccos(-1/2)=\pi/3$。这些点在真正的无碰撞空间已删去，所给距离只是完整球面或其完备化的读数。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+利用 $(1+x)^{-1/2}=1-x/2+3x^2/8+O(x^3)$，令 $x=n_i\cdot p$ 再求和；线性项由三个 $n_i$ 之和为零抵消。二次项为
+$$
+\frac38\sum_i(n_i\cdot p)^2
+=\frac38\cdot\frac32|p|^2=\frac9{16}|p|^2.
+$$
+故极点附近 $\Phi=3+\frac9{16}|p|^2+O(|p|^3)$，作为普通单位球坐标，其 Hessian 是 $9/8$ 倍恒等。若用质量度量的单位切坐标 $h$，则 $p=2h+o(|h|)$，二次项变为 $9|h|^2/4$，Hessian 对应系数为 $9/2$。注意 Hessian 有二次泰勒系数的二倍。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+两个极点在普通单位球上互为反点，角距离为 $\pi$，而形状距离是最优整体旋转的 $S^3$ 距离，由命题 21.1 必取一半，得到 $\pi/2$。任一赤道点与极点的单位球内积为零，角距离为 $\pi/2$，所以完整形状球距离为 $\pi/4$。直接使用普通单位球的角距离会恰好多计一倍，也不符合上一题检验的局部质量 Hessian 尺度。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+全局势最小值为三。$c=2.99$ 时没有任何形状；$c=3$ 时只有 $Y=\pm1$ 两个不同正三角形极点，各自为一个点。$c=3.1$ 时满足 $3<3.1<5/\sqrt2$，盘面低势区含原点附近、有内部且为凸闭盘，但还未触及赤道，所以 $\mathcal S_{3.1}$ 为分别围绕两个极点的两个互不相交闭盘。一个分支为点与一个分支为二维盘不能因连通分支计数相同就等同。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+$p=n_{13}$ 时，对应 $d_{13}^2=1+n_{13}\cdot n_{13}=2$，而 $d_{12}^2=d_{23}^2=1-1/2=1/2$。势为 $5/\sqrt2$，标签二处于中点。沿该半径 $\Phi(t n_{13})$ 在 $t>0$ 严格增，由 (21.6) 的正二阶导及原点一阶零导得到。当 $t$ 从一略减，形状球的 $Y$ 变成 $\pm\sqrt{1-t^2}$，既可进入上半球也可进入下半球，并且势减小。这不与赤道上该点是局部最小值矛盾，因为所用变形不再留在赤道。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+三方向内积为 $t,-t/2,-t/2$，所以
+$$
+\Phi(t n_{12})=(1+t)^{-1/2}+2(1-t/2)^{-1/2},
+\qquad
+\frac{d\Phi}{dt}=\frac12\left[(1-t/2)^{-3/2}-(1+t)^{-3/2}\right].
+$$
+当 $0<t\leq1$，括号正，故函数严格增，终值为 $5/\sqrt2$。朝反方向，三个长度平方为 $1-t,1+t/2,1+t/2$，在 $t\uparrow1$ 时第一项趋零，势趋无穷。也就是同一条过原点的直径两端一端为 Euler 门槛，另一端为二体碰撞，两者不应混淆。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+每份闭盘 Euler 数均为一。$c=c_E$ 时两份盘的交由三个孤立点组成，Euler 数为三；故并集为 $1+1-3=-1$。当 $c>c_E$，交集为三条闭弧，各自收缩到一点，仍有 Euler 数三，计算得相同的 $-1$。然而在首个值中，三个粘点各有附近去心区域分成两片的局部模型，不可能同胚于一个普通实二维开盘或闭半盘（这些去心邻域连通）。第二个值的弧内和弧端粘合则分别产生普通内点和边界点。Euler 数记录粗略拓扑总量，不能自动排除局部奇点。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+由 (18.2) 得 $v^2+\|w\|_m^2=2(U-r)$，所以在给定尺度，允许形状满足 $U\geq r$。当 $r=2<3$，除三个碰撞点以外全部球面允许，连通。$r=3.2$ 介于两个门槛之间，去掉围绕正、反取向极点的两份开低势盘；球面剩下一个两边界圆的连通区域，再删三个碰撞点后仍连通。$r=4>5/\sqrt2$，低势区为一个三边界曲面，补侧的高势区由三个闭盘构成，三盘各去掉其内的碰撞点，故有三个互不相接分支。低势集合在中间阶段反而有两个分支、在最后阶段则是一个分支，所以不能将它的分支数直接当作运动可能形状的分支数。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+正三角形的势为 $U=3$，$e=1$、$\mathcal J^2=1$。二次式为 $r^2-3r+1/2$，两根
+$$
+r_-=\frac{3-\sqrt7}2,\qquad r_+=\frac{3+\sqrt7}2,\qquad
+r_-r_+=\frac12.
+$$
+在根处总能量恰等于修正势。由 (23.1) 的能量分解，剩余动能 $\frac12\dot r^2+\frac{r^2}{2}\|\dot s_h\|_m^2$ 必为零，两项又都非负，故径向和内部形状速度都须零。此刻可有整体转动；整条轨迹是否保持该尺度则还需动力学条件。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+允许形状满足 $U\geq\sqrt2|\mathcal J|$。当 $|\mathcal J|=2$，门槛 $2\sqrt2<3$，整个无碰撞形状球允许，连通。第二种门槛为 $12\sqrt2/5$，平方 $288/25$ 落在 $9$ 与 $25/2$ 之间，故排除两个不相交低势盘的内部，高势区域还保持一个连通分支（碰撞点仍删去）。第三种门槛 $3\sqrt2$ 的平方 $18>25/2$，超过三个 Euler 门槛，允许形状被划为三个相互隔离的区域。两次跨过的地形势阈值相同，这里改变的是角动量造成的能量门槛。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+由 (23.5) 将分母提出 $U$：
+$$
+r_-=\frac{\mathcal J^2}{U[1+\sqrt{1-2e\mathcal J^2/U^2}]}
+\sim \frac{\mathcal J^2}{2U}.
+$$
+所以当形状越来越接近内部碰撞，势无界，下根可以任意接近零。若势保持有界才有第二十章的正尺度下界。这个允许位置计算不足以排除形状退化与尺度缩小同时发生的动力学轨迹；要证明更一般的总碰撞约束，还需要针对引力奇点的具体动力学估计。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+正三角形的 $U_*=3$；代入 (23.6) 得 $r_*=4/3$、$\omega_*=2/(4/3)^2=9/8$、$\mathcal E_*=-9/8$。等间距共线形状的势为 $5/\sqrt2$，于是
+$$
+r_*=\frac{4\sqrt2}{5},\qquad
+\omega_*=\frac{2}{32/25}=\frac{25}{16},\qquad
+\mathcal E_*=-\frac{25/2}{8}=-\frac{25}{16}.
+$$
+两个角动量相同，角速度不同；因为需要维持相对平衡的尺度取决于形状的势。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+在径向平衡点，$V_{\mathcal J,rr}=3\mathcal J^2/r_*^4-2U_*/r_*^3=\mathcal J^2/r_*^4$，因此尺度方向一维为正。形状部分是 $-\mathcal H/r_*$；正三角形的两个形状 Hessian 特征值都为 $9/2$，所以修正势形状部分两维均为负，合计一正两负。共线形状的两个特征值为 $29/\sqrt2,-7/\sqrt2$，修正势使两者符号反转，合计二正一负。交叉块与 $\nabla_S U$ 成正比，在中心构型处为零。以上是修正势的静态二次型，完整方程还有下一章的线性速度联络项，不能直接套只含势的稳定判据。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$A_N=\frac12(1-\cos\theta)d\phi$。在零角动量时，净角为 $-\int A_N$，故所给圈产生
+$$
+\Delta\Psi\equiv -\pi(1-\sqrt2/2)\pmod{2\pi}.
+$$
+北极帽面积由 $\int_0^{2\pi}\int_0^{\pi/4}\sin t\,dt\,d\phi$ 算出为 $2\pi(1-\sqrt2/2)$，其负一半正好给同一读数。此圆的 $Z=\sqrt2/2$ 不是三个碰撞点的 $Z$ 坐标，故整个运动学回路避开删点。它不要求是某个力学初值的解。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+此时 $\cos\theta=-\sqrt3/2$。北侧读数为 $-\pi(1+\sqrt3/2)$，而南侧因为 $A_S=-\tfrac12(1+\cos\theta)d\phi$，给 $+\pi(1-\sqrt3/2)$。后者减前者恰为 $2\pi$，所以两读数表示同一个物理净转角。南、北图的相位差为 $\phi$；沿一整圈方位角增加 $2\pi$，正是两局部角值差的来源。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+由 (24.5)，动态项是 $\mathcal J T/r_0^2$，几何项是 $-\Omega/2$，所以
+$$
+\Delta\Psi\equiv\mathcal J T/r_0^2-\Omega/2\pmod{2\pi}.
+$$
+几何项由形状回路的一形式积分得到；只要保留回路方向与走行次数，改变参数化速度并不改变这个线积分或有向球面面积。动态项则一般随耗时改变。零角动量是两项中特别简单的一种情况，并不意味着回路本身没有转动效果。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+把 (24.6) 写成 $\mathcal R=T_{\rm sh}-V_{\mathcal J}+\mathcal J A(\dot x)$，其中 $T_{\rm sh}=\dot r^2/2+(r^2/8)(\dot\theta^2+\sin^2\theta\dot\phi^2)$ 对速度是二次齐次，而 $A(\dot x)$ 是一次齐次。Euler 齐次公式给速度与导数之和为 $2T_{\rm sh}+\mathcal J A(\dot x)$。相减后得到守恒能量
+$$
+E_{\mathcal R}=\frac12\dot r^2+\frac{r^2}{8}(\dot\theta^2+\sin^2\theta\,\dot\phi^2)
++\frac{\mathcal J^2}{2r^2}-\frac{U}{r}.
+$$
+一次项完全消掉，结果与 (23.1) 的原力学能量相符，并且不依赖使用的局部联络图。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+北侧线性项为 $\mathcal J a(\theta)\dot\phi$，其中 $a(\theta)=(1-\cos\theta)/2$。按 Euler–Lagrange 方程，将该项贡献移到不含它的动力学方程右侧，$\theta$ 方向因位置偏导增加 $\mathcal J a'(\theta)\dot\phi$，$\phi$ 方向因动量时间导数增加而在右侧为 $-\mathcal J a'(\theta)\dot\theta$。两份附加力即
+$$
+(f_\theta,f_\phi)=\frac{\mathcal J}2\sin\theta\,(\dot\phi,-\dot\theta).
+$$
+累加瞬时功率 $f_\theta\dot\theta+f_\phi\dot\phi=0$。这说明联络速度项可以改变形状加速度方向，却不直接改变总能量；仅用修正势判断完整线性稳定时忽略的，正是这种力。
+
+</div>

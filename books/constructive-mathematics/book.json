@@ -99,6 +99,166 @@
       "title": "第十七章　没有全尾模数，也能找到一段稳定窗口"
     },
     {
+      "id": "decidable-binary-trees-and-noncomputable-paths",
+      "file": "18_decidable_binary_trees_and_noncomputable_paths.md",
+      "title": "第十八章　每一级都找得到分支，为什么还走不出一条无限路"
+    },
+    {
+      "id": "intermediate-value-path-coding-and-nonuniform-roots",
+      "file": "19_intermediate_value_path_coding_and_nonuniform_roots.md",
+      "title": "第十九章　介值定理找得到零点，能否交给同一个算法"
+    },
+    {
+      "id": "decidable-cantor-bars-and-finite-coverage-certificates",
+      "file": "20_decidable_cantor_bars_and_finite_coverage_certificates.md",
+      "title": "第二十章　每条路都会撞到一块挡板，能否找到一个统一的深度"
+    },
+    {
+      "id": "total-prefix-controllers-and-uniform-output-moduli",
+      "file": "21_total_prefix_controllers_and_uniform_output_moduli.md",
+      "title": "第二十一章　把每次读完才知道的前缀，变成统一的读数模数"
+    },
+    {
+      "id": "finite-hausdorff-nets-and-located-compact-distances",
+      "file": "22_finite_hausdorff_nets_and_located_compact_distances.md",
+      "title": "第二十二章　有限点网不必落在紧集内，也能给出紧集的距离"
+    },
+    {
+      "id": "quantitatively-regular-intersections-of-compact-sets",
+      "file": "23_quantitatively_regular_intersections_of_compact_sets.md",
+      "title": "第二十三章　两个紧集都能计算，交集为什么仍要额外条件"
+    },
+    {
+      "id": "uniformly-continuous-images-and-external-net-errors",
+      "file": "24_uniformly_continuous_images_and_external_net_errors.md",
+      "title": "第二十四章　紧集的像不用逐点画出来，也能逐层给出精度证书"
+    },
+    {
+      "id": "compact-injective-maps-and-inverse-separation-certificates",
+      "file": "25_compact_injective_maps_and_inverse_separation_certificates.md",
+      "title": "第二十五章　唯一的原像怎样被有限距离表锁定"
+    },
+    {
+      "id": "constructive-ifs-distance-and-hausdorff-certificates",
+      "file": "26_constructive_ifs_distance_and_hausdorff_certificates.md",
+      "title": "第二十六章　反复缩小一组图形，怎样把无限层极限变成有限距离证书"
+    },
+    {
+      "id": "separated-cantor-covering-counts-and-perturbation-budgets",
+      "file": "27_separated_cantor_covering_counts_and_perturbation_budgets.md",
+      "title": "第二十七章　分离的 Cantor 集可以怎样用有限见证认证覆盖复杂度"
+    },
+    {
+      "id": "recurrent-net-codes-and-effective-subsequences",
+      "file": "28_recurrent_net_codes_and_effective_subsequences.md",
+      "title": "第二十八章　有限网能找到相近的几项，何时还能选出一条有效子列"
+    },
+    {
+      "id": "tail-cutoffs-and-located-cluster-sets",
+      "file": "29_tail_cutoffs_and_located_cluster_sets.md",
+      "title": "第二十九章　要计算整列的聚点集，还缺哪些尾部证书"
+    },
+    {
+      "id": "sperner-labels-and-certified-approximate-fixed-points",
+      "file": "30_sperner_labels_and_certified_approximate_fixed_points.md",
+      "title": "第三十章　三角形上怎样只用带误差读数找到近似不动点"
+    },
+    {
+      "id": "fixed-point-selection-and-residual-separation",
+      "file": "31_fixed_point_selection_and_residual_separation.md",
+      "title": "第三十一章　残差小还不够，怎样认证一个不动点的位置"
+    },
+    {
+      "id": "multivalued-reductions-and-discrete-choice-limits",
+      "file": "32_multivalued_reductions_and_discrete_choice_limits.md",
+      "title": "第三十二章　允许任选一个解，为什么比指定一个答案更像一种资源"
+    },
+    {
+      "id": "parallel-finite-choice-and-weak-konig",
+      "file": "33_parallel_finite_choice_and_weak_konig.md",
+      "title": "第三十三章　把所有岔口先列出来，能不能一次选出一条无限路"
+    },
+    {
+      "id": "connected-interval-choice-and-intermediate-value",
+      "file": "34_connected_interval_choice_and_intermediate_value.md",
+      "title": "第三十四章　只知道哪些地方不能选，能否从一段闭区间里选一点"
+    },
+    {
+      "id": "ivt-strict-bounds-and-parallel-packing",
+      "file": "35_ivt_strict_bounds_and_parallel_packing.md",
+      "title": "第三十五章　一次求零点不是万能选路，为什么一排求零点却可以"
+    },
+    {
+      "id": "effective-baire-intersections-and-ball-certificates",
+      "file": "36_effective_baire_intersections_and_ball_certificates.md",
+      "title": "第三十六章　每个稠密开条件都能靠近，怎样同时给出一个可计算点"
+    },
+    {
+      "id": "weak-genericity-and-effective-null-tests",
+      "file": "37_weak_genericity_and_effective_null_tests.md",
+      "title": "第三十七章　逐项能计算的稠密开集，为什么不能把它们全部按程序列出来"
+    },
+    {
+      "id": "certified-approximate-linear-extension",
+      "file": "38_certified_approximate_linear_extension.md",
+      "title": "第三十八章　只多一个坐标，怎样给线性延拓一份有限的误差证书"
+    },
+    {
+      "id": "exact-norm-extension-and-sign-selection",
+      "file": "39_exact_norm_extension_and_sign_selection.md",
+      "title": "第三十九章　精确不增范数，为何在二维也得选边"
+    },
+    {
+      "id": "continuous-vector-fields-and-euler-residual-certificates",
+      "file": "40_continuous_vector_fields_and_euler_residual_certificates.md",
+      "title": "第四十章　没有 Lipschitz 条件，也能画出有误差保证的轨道"
+    },
+    {
+      "id": "peano-compactness-and-stability-of-approximate-paths",
+      "file": "41_peano_compactness_and_stability_of_approximate_paths.md",
+      "title": "第四十一章　从小残差到精确轨道，紧性究竟补上了什么"
+    },
+    {
+      "id": "frozen-jacobian-and-local-inverse-certificates",
+      "file": "42_frozen_jacobian_and_local_inverse_certificates.md",
+      "title": "第四十二章　冻结一张雅可比，怎样给逆映射划出可核对的范围"
+    },
+    {
+      "id": "parametric-implicit-branches-and-sensitivity-certificates",
+      "file": "43_parametric_implicit_branches_and_sensitivity_certificates.md",
+      "title": "第四十三章　参数变了，怎样量出那条隐函数到底移动多少"
+    },
+    {
+      "id": "common-moduli-and-finite-net-dini-certificates",
+      "file": "44_common_moduli_and_finite_net_dini_certificates.md",
+      "title": "第四十四章　误差逐点降下来，怎样让整张网格一起过关"
+    },
+    {
+      "id": "decidable-cover-trees-and-constructive-dini",
+      "file": "45_decidable_cover_trees_and_constructive_dini.md",
+      "title": "第四十五章　某一格已经足够小，怎样把这些格拼成全局证书"
+    },
+    {
+      "id": "finite-cone-approximations-and-lipschitz-extension-data",
+      "file": "46_finite_cone_approximations_and_lipschitz_extension_data.md",
+      "title": "第四十六章　把有限读数变成锥形屋顶，就能开始延拓一条曲线"
+    },
+    {
+      "id": "constructive-uniform-extension-by-residual-series",
+      "file": "47_constructive_uniform_extension_by_residual_series.md",
+      "title": "第四十七章　每次只修一半的余差，最后能不能得到精确延拓"
+    },
+    {
+      "id": "tensor-bernstein-approximation-and-anisotropic-error",
+      "file": "48_tensor_bernstein_approximation_and_anisotropic_error.md",
+      "title": "第四十八章　多维多项式近似，可以分别决定每个坐标的采样密度"
+    },
+    {
+      "id": "quantitative-finite-feature-stone-weierstrass",
+      "file": "49_quantitative_finite_feature_stone_weierstrass.md",
+      "title": "第四十九章　只要有限个特征能分辨所需精度，就可以用它们写出逼近多项式"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

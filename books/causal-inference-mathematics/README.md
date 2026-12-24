@@ -31,6 +31,20 @@
 22. [一边用结果桥，一边用行动桥，错一边会怎样](22_proxy_treatment_bridge_and_double_robustness.md)
 23. [配好的两台机器，仍可能有不同的被选机会](23_matched_pair_hidden_assignment_sensitivity.md)
 24. [同样多的配对，为什么一个检验更经得住偏向](24_design_sensitivity_of_signed_scores.md)
+25. [平均处理效应的影响函数与精度界](25_average_treatment_pathwise_derivative_and_efficiency.md)
+26. [轮流留出一折：正交分数如何用上全部样本](26_cross_fitted_orthogonal_score_and_variance.md)
+27. [处理改了中间状态，还能从另一组借一条中介规则吗](27_conditional_vs_marginal_mediator_policies.md)
+28. [两组都要提供信息，估计中介规则该补哪些残差](28_conditional_mediator_policy_influence_function.md)
+29. [随机分组能看见两张成绩表，却不能把同一人的两条结果配上](29_individual_effect_distribution_and_sharp_transport_bounds.md)
+30. [能按基线分组就先分组，不要把同名分位数当作同一个人](30_stratified_effect_quantiles_and_rank_assumptions.md)
+31. [残差回归比较的，是哪一部分单位](31_overlap_weights_and_partialling_out_target.md)
+32. [重叠目标随配置规律改变时，残差估计怎样校正](32_overlap_influence_and_cross_fitted_residual_ratio.md)
+33. [漏掉一列数据，回归系数到底能动多少](33_omitted_variable_projection_and_partial_r_squared.md)
+34. [系数还没归零，检验为什么已经不同了](34_sharp_t_statistic_sensitivity_and_robustness_value.md)
+35. [当处理规则在一条界线上突然变化，怎样从两边读数识别局部效应](35_sharp_regression_discontinuity_local_linear_identification.md)
+36. [门槛只改变使用概率时，弱断点为何需要不同的比值区间](36_fuzzy_regression_discontinuity_local_compliance_and_fieller.md)
+37. [倾向分数的平衡性质与粗化偏差](37_propensity_balancing_scores_and_coarsening_bias.md)
+38. [倾向权重的校准与平衡误差证书](38_propensity_weight_calibration_and_balance_certificates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -53,3 +67,17 @@
 第二十一章从代理秩条件与结果桥识别潜在均值，核对桥非唯一及失秩边界。第二十二章构造行动桥和增广矩，精确写出两支桥都不准时的乘积误差。
 
 第二十三章把组内隐藏分配赔率的限制转化为精确的加权符号尾概率，区分尖锐常数效应和平均效应。第二十四章比较符号、符号秩与固定权重规则的设计敏感度，并在权重独立同分布的情形给出分界处的功效。
+
+第二十五、二十六章扩展第五章的单次分割：从观测律的路径导数推出平均处理效应的影响函数及规则渐近线性精度界，再用整折交叉拟合、乘积误差和可估方差达到相应的一阶极限。
+
+第二十七章在有处理后共同原因时区分按现状态借用与边际重抽两种中介规则，证明支持条件、分解顺序和协方差缺口。第二十八章用有限条件表的路径导数推导四块有效影响函数、借用规则的独立误差来源和有限表推断。
+
+第二十九章以有限运输割推导个体效应分布的点态锐界，区别跳点及多阈值的同时可达性。第三十章保留观测基线，给分层锐界与可达分位端点，并区分分位差、共同秩假设和凸差损失的极端配对。
+
+第三十一章用重叠权重明确配置比较的人群与常斜率残差回归的目标，区分残差方差和总体效果。第三十二章推导重叠目标的典范影响函数、配置概率平方偏差和交叉拟合推断，并比较已知与未知配置规律。
+
+第三十三章以两个条件投影定量分析遗漏列的偏差，证明遗漏块界、等号条件及只给部分 R² 上界时的锐区间。第三十四章分开系数偏差、常规标准误与自由度，计算点稳健值和矩形约束下最不利的 t 统计量，给出最坏结果强度在内部的例子。
+
+第三十五、三十六章明确确定断点的潜在均值连续性识别与局部线性边界偏差方差及联合正态；再建立概率断点的局部服从者效应、共享两跳跃的协方差与弱分母极限/线性对比反演置信集合。
+
+第三十七章以有限协变量模型证明二元倾向平衡充要条件、可辨性及粗化的条件协方差偏差和区间宽度界。第三十八章刻画归一化目标权重唯一性、总变差最坏偏差、有限特征校准与结果残差的增强证书。

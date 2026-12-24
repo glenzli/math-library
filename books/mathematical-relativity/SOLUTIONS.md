@@ -1015,3 +1015,519 @@ $$
 由已知临界渐近行为，$r\to3M$；其间 $\dot\varphi=\ell/r^2$ 最终有正下界，所以 $\varphi\to+\infty$。$\kappa(3M)=1$，光滑性给 $|\kappa(r)-1|\le C\rho$，且靠近时 $\kappa(r)\ge1/2$。微分不等式先给 $\rho(\varphi)\le C_1 e^{-\varphi/2}$，于是 $1-\kappa(r(\varphi))$ 对 $\varphi$ 绝对可积。再用 $(\log\rho+\varphi)'=1-\kappa(r(\varphi))$，知 $\log\rho+\varphi$ 有有限实数极限。取指数就得 $\rho e^\varphi$ 趋向严格正的有限常数；该常数与方位角零点的选择有关。
 
 </div>
+
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 平直意味着 $\mathcal R=0$，所以 $A''=0$。初值给 $A(\lambda)=\lambda I$，在 $\lambda>0$ 时 $D=\lambda$、$\theta=2/\lambda$。虽然初顶点的两个坐标位移都为零，随后两列立即线性张开，且 $\det A=\lambda^2$ 在正仿射时间不再为零。膨胀始终为正，也不是定理 18.3 要求的初始收拢。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** $\det A=(1-a\lambda)(1-b\lambda)$，较早的正零点是 $1/a$。在零处 $B=\operatorname{diag}(-a,-b)$，故 $\theta(0)=-(a+b)$，定理给上界 $2/(a+b)$，因 $a>b$，它严格大于 $1/a$。初剪切是 $\operatorname{diag}((b-a)/2,(a-b)/2)$，范数平方为 $(a-b)^2/2>0$。所以即使 Ricci 为零，半径尺度也已经满足 $D''(0)<0$，它落在初切线下方并比初切线更早到达零。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** $A(0)=I$、$B(0)=-aI+bJ$，于是 $\theta(0)=-2a<0$，但
+$$
+\det A=(1-a\lambda)^2+b^2\lambda^2>0 .
+$$
+它对实 $\lambda$ 始终正，因为两项不能同时为零。初 Wronskian 为 $A'(0)-A'(0)^{\mathsf T}=2bJ\ne0$，随后保持这一值。该束不是无旋束；不能像式（18.2）那样将 $B$ 的迹平方分解为纯膨胀加非负剪切。因此这个例子没有违反聚焦定理的前提。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 共同顶点初值与矩阵方程的唯一性给 $A=fI$，$f''+Kf=0$、$f(0)=0,f'(0)=1$。若 $K>0$，$f=\sin(\sqrt K\,\lambda)/\sqrt K$，$D=|f|$，第一个正零点在 $\pi/\sqrt K$。若 $K=0$，$f=\lambda$，正时间没有第二个零点。若 $K<0$，$f=\sinh(\sqrt{-K}\,\lambda)/\sqrt{-K}$，在正时间严格正，也无首焦点。三种情形都从同样的速度尺度离开顶点，区别只在横向曲率。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** 保持同一 $A$ 函数沿光线的读数，有 $d/d\widetilde\lambda=c^{-1}d/d\lambda$。因此 $\widetilde B=B/c$、$\widetilde\theta=\theta/c$。新的切向为 $\widetilde k=k/c$，曲率算子含两次 $k$，故 $\widetilde{\mathcal R}=\mathcal R/c^2$。界给的剩余新参数长度是 $2/|\widetilde\theta_0|=2c/|\theta_0|$，恰是旧参数长度乘 $c$，所以描述的是同一个沿光线的位置。$\det A$ 的零点也只换了其坐标名称。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 规模因子恒定，故 $1+z=1$ 且 $\chi=(t_o-t_s)/a_0$。平坦情形的 $S_0(\chi)=\chi$，故 $D_A=D_L=t_o-t_s$。正曲率情形 $S_1(\chi)=\sin\chi$，所以 $D_A=D_L=a_0\sin((t_o-t_s)/a_0)$，此式在所给路线范围内适用。$\chi=\pi$ 是共动球面的反点，所有发出的径向方向再次收束到同一点，给零截面；穿过它之后不能继续将这份有单条主像的径向面积计算直接当作单条无焦路线。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 这里 $a_o=1$、$H(t)=2/(3t)$，并由 $1+z=(t_o/t_s)^{2/3}$ 得 $H(z)=H_o(1+z)^{3/2}$。积分得到
+$$
+D_A(z)=\frac{2}{H_o(1+z)}\big(1-(1+z)^{-1/2}\big).
+$$
+令 $x=\sqrt{1+z}>1$，括号连同分母合为 $x^{-2}-x^{-3}$。它对 $x$ 的导数为 $(3-2x)/x^4$，故最大在 $x=3/2$，也就是 $z=5/4$。小物体在同一视线横截方向上的视角线尺度正比于物体尺寸除以 $D_A$，故固定尺寸的物体在那里看起来最小，而不是最大。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 红移为 $1+z=t_o/t_s$，而 $\chi=\int_{t_s}^{t_o}dt/t=\log(1+z)$。所以
+$$
+D_A=t_s\sinh(\log(1+z))
+=\frac{t_o}{2}\left(1-(1+z)^{-2}\right).
+$$
+由于 $\ddot a=0$ 且 $\dot a^2+K=1-1=0$，（19.3）的右侧为零；无剪切时即读到 $\operatorname{Ric}(k,k)=0$。红移来自比较不同共动观测者对同一光线的频率，取决于在发射和接收两端的尺度比。曲率聚焦则是沿光线的横向 Jacobi 效应；一个不为零，不会迫使另一个也不为零。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** $a_o=1$，故 $\chi(z)=z/H$，
+$$
+D_A=\frac{z}{H(1+z)},\qquad D_L=\frac{z(1+z)}{H}.
+$$
+当 $z\to\infty$，$D_A$ 趋于 $1/H$，而 $D_L$ 按 $z^2/H$ 增长。这里 $\ddot a/a=H^2$、$\dot a^2/a^2=H^2$ 且 $K=0$，代入（19.3）得 $D_A''=0$，撇是仿射导数。这与 $D_A$ 作为红移的函数有渐近上界并不矛盾：红移不是仿射参数，且从观测点往过去的这个图内，仿射参数可以只走有限范围。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 计算 $D_A=aS_K(\chi)$ 的仿射导数，得（19.3）的第一式 $D_A'=\omega(S_K'-\dot a\,S_K)$。在观测点 $\chi=0$，$S_K(0)=0,S_K'(0)=1$，故 $D_A'=\omega_o$。整条路线换一个正仿射尺度，会给 $\omega_s,\omega_o$ 乘同一个常数，而它们的比值不变。$\chi_s$ 来自同样两个时刻的光程积分，$a_s,a_o$ 不变；因此 $D_A$ 与 $D_L$ 都不变，只是写成新仿射坐标的斜率改变了。
+
+</div>
+
+## 第二十章
+
+[返回第二十章习题](20_comoving_redshift_drift_and_cosmographic_coefficients.md#习题)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 对 $a\propto t^p$，有 $q=(1-p)/p$。$p=2/3$ 时 $q_o=1/2$，$G/H_o=(1+z)-(1+z)^{3/2}<0$，一次项为 $-z/2$。$p=2$ 时 $q_o=-1/2$，$G/H_o=(1+z)-(1+z)^{1/2}>0$，一次项为 $z/2$。两次展开都给 $G/H_o=-q_o z+O(z^2)$。同样在膨胀、同样有正红移，漂移的方向却隔着 $p=1$ 反转。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 对固定 $\chi_s$，积分给
+$$
+ \chi_s=\frac{e^{-Ht_s}-e^{-Ht_o}}{H},\qquad
+ 1+z=e^{Ht_o}e^{-Ht_s}=1+H\chi_s e^{Ht_o}.
+$$
+故 $z=H\chi_s e^{Ht_o}$，固定 $\chi_s$ 有 $\mathcal D_o z=Hz$、$\mathcal D_o^2z=H^2z$。式 (20.1) 中 $H_o=H_s=H$，也给 $(1+z)H-H=Hz$；式 (20.2) 中两个 $\dot H$ 都为零，余下同样是 $H^2z$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 光路给 $\chi_s=\int_{t_s}^{t_o}dt/t=\log(t_o/t_s)$。因此 $1+z=t_o/t_s=e^{\chi_s}$，固定 $\chi_s>0$ 时这是一个大于一的常数。发射时刻会随接收时刻后移，但两者保持相同的比例，所以年年接到的谱线有同一个红移，漂移为零。它与静态模型中红移本身为零不同。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 令 $X=1+z>1$。因为 $H_o>0$，零漂移等价于 $X^2=(X^3+2)/3$。整理因式分解为
+$$
+                   X^3-3X^2+2=(X-1)(X^2-2X-2)=0 .
+$$
+非平凡正根是 $X=1+\sqrt3$，即 $z=\sqrt3$；另一个二次根 $1-\sqrt3<0$ 不在物理范围。比较时两量皆正，故漂移符号是 $-(X-1)(X^2-2X-2)$ 的符号。所以 $0<z<\sqrt3$ 为正，$z>\sqrt3$ 为负。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 将已知一次系数与 $-q_o$ 比较，得 $q_o=-1/4$。二次系数满足 $-\tfrac12(j_o-q_o^2)=-3/8$，所以 $j_o=3/4+1/16=13/16$。这些系数比较的是同一接收时刻的一族源：对每个共动源先测随接收时间的红移漂移，再按各源在这个时刻的红移标号。不是将同一源的红移关于时间连求一、二阶导数来直接读这两个数。
+
+</div>
+
+## 第二十一章
+
+[返回第二十一章习题](21_distance_drift_and_same_source_experiments.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 式 (20.1) 给 $\mathcal D_o z=2H_o-3H_o=-H_o$。三种距离的对数漂移依次为
+$$
+        \mathcal D_o\log D_A=\tfrac32H_o,\quad
+        \mathcal D_o\log D_M=H_o,\quad
+        \mathcal D_o\log D_L=\tfrac12H_o .
+$$
+对恒定本征总光度，通量正比于 $D_L^{-2}$，故 $\mathcal D_o\log\mathcal F=-H_o<0$。源在变暗，但谱线红移值在减小；两者不是同一个观测量。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 幂律关系给 $H_s/(1+z)=H_o\sqrt{1+z}$。故 $\mathcal D_o\log\mathcal F=-2H_o(2-\sqrt{1+z})$，在 $z=3$ 为零。$z<3$ 时为负、会变暗；$z>3$ 时为正、会变亮。角直径距离的对数漂移却是 $H_o\sqrt{1+z}$，两侧始终为正。这里一阶通量漂移为零不是说整个光度距离曲线对红移也取驻值，因为求导时固定的是同一源。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 对物理长度恒定的尺，$d\log\ell_s/dt_s=0$，所以 $\mathcal D_o\log\vartheta=-H_s/(1+z)<0$。共动长度恒定时 $\ell_s$ 与 $a_s$ 同比例，故 $d\log\ell_s/dt_s=H_s$，角宽漂移恰为零。只要把两把尺在某次发射的物理长度选成相同，那么该次的 $\vartheta=\ell_s/D_A$ 就相同；漂移还依赖之后的尺自身如何变长，不能由瞬时角宽推出。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 用 (21.4) 得 $H_o=2\gamma-\gamma/2=3\gamma/2$，$H_s=2(1+z)\gamma$。光度距离的对数漂移为 $H_o+\mathcal D_o z/(1+z)=3\gamma/2-\gamma/2=\gamma$，也可用 $2H_o-H_s/(1+z)=3\gamma-2\gamma$ 核对。瞬时红移的具体读数是将发射端的尺度率还原到其时钟单位时所需的因子，不能省略。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 令 $X=1+z=1+H\chi_s e^{Ht_o}$，上章积分给 $a_s=e^{Ht_o}/X$。平直时 $S_K(\chi_s)=\chi_s$，所以
+$$
+           D_A=\frac{\chi_s e^{Ht_o}}{X},\qquad
+           D_L=\chi_s e^{Ht_o}X .
+$$
+因为 $\mathcal D_o X=H(X-1)$，两者的对数导数分别是 $H-H(X-1)/X=H/X$、$H+H(X-1)/X=2H-H/X$。在该模型 $H_s=H_o=H$，恰核对 (21.2)；虽然 $H$ 常数，两个距离仍随观测时钟以不同速率改变。
+
+</div>
+
+## 第二十二章
+
+[返回第二十二章](22_thin_lens_fermat_potential_and_point_mass_delays.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 在相同弧长参数下，第一条的 $\int\Phi\,d\ell$ 更小。旅行时间的一阶校正为 $-2c^{-3}\int\Phi\,d\ell$，所以第一条走得更久。给整个势加常量 $C$ 时，(22.3) 的积分被积函数中两个 $C$ 逐点相消；这项相对观测不读势的零点。完整度量下整个时间坐标的归一化另有约定，本题只比较统一约定下的一阶势延迟。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 直接对 $\log|\theta|$ 求梯度，得 $\nabla\psi=\theta_E^2\theta/|\theta|^2$，模为 $\theta_E^2/|\theta|$。除以 $D_{ds}/D_s$，物理偏折角的模就是 $4GM/(c^2D_d|\theta|)=4GM/(c^2\rho)$。把第十六章的几何单位质量读作 $GM/c^2$，并在弱场中取入射冲击参数的一阶近似 $\rho$，便与 $4M/b$ 一致；此处系数不包含那一章的二阶校正。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** $s=5/2$，故 $x_+=2$、$x_-=-1/2$。外像 Hessian 在径向和切向分别为 $5/4,3/4$，内像为 $5,-3$。由 (22.5)，归一化时差是 $15/8+\log 4$。还可直接代入 $\phi_y$ 检查：两几何项分别为 $1/8$（外像）和 $2$（内像），对数差则为 $\log 4$，晚像确为内像。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 取共线坐标；对 $\phi_u(x_\pm(u))$ 求导时，含 $x_\pm'$ 的项被驻点条件消掉，余项为 $u-x_\pm$。晚像减早像的导数于是为 $x_+-x_-=s$。归一化时差在 $u=0$ 的极限为零，所以它等于 $\int_0^u\sqrt{v^2+4}\,dv$。展开根号并积分给
+$$
+2u+\frac{u^3}{12}-\frac{u^5}{320}+O(u^7).
+$$
+这里根号在 $v=0$ 附近是偶函数，积分后没有偶次项。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** $y=0$ 的驻点方程为 $(1-|x|^{-2})x=0$；屏幕原点不在定义域内，所以驻点恰为 $|x|=1$。每个驻点的径向本征值为 $2$，沿圆周的切向本征值为零，Hessian 秩为一。像到源的局部映射在切向没有一阶变化，局部逆函数条件失败；不能把 $1/\det D^2\phi_0$ 当作一个普通有限面积比例。有限源或有限角分辨率需另建模型。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章](23_projected_lens_density_and_mass_sheet_degeneracy.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 盘内 $m(r)=Kr^2$，盘外 $m(r)=KR^2$，故由 (23.2) 积分为
+$$
+\psi(r)=
+\begin{cases}
+K(r^2-R^2)/2,&0\le r\le R,\\
+KR^2\log(r/R),&r\ge R.
+\end{cases}
+$$
+在 $R$ 两式均为零，径向导数两侧均为 $KR$。密度在盘缘跳变并不使一阶偏折出现跳变。盘内不同位置之间的势差和整张均匀片相同；盘外的偏折按 $1/r$ 变，不能当成常面密度的线性偏折。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 换元直接积分给 $m(r)=2\kappa_0\sigma^2(1-e^{-r^2/(2\sigma^2)})$。还可以从平均式
+$$
+\frac{m(r)}{r^2}=2\int_0^1\kappa(rt)t\,dt
+$$
+看出：对每个固定的 $t>0$，被积函数随 $r$ 严格减小；平均值从 $r\downarrow0$ 的 $\kappa_0$ 连续降至无穷远的零。由 (23.2) 切向系数为零当且仅当平均值等于一，故正半径解唯一的充要条件是 $\kappa_0>1$；$\kappa_0=1$ 只给原点处的极限值。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 对 $\psi$ 的系数连乘，等于 $\lambda_2\lambda_1$；二次项系数是 $\lambda_2(1-\lambda_1)+(1-\lambda_2)=1-\lambda_2\lambda_1$。因此两个操作恰合成参数为 $\lambda_2\lambda_1$ 的同类变换；源角面积乘 $(\lambda_2\lambda_1)^2$，两像势差乘 $\lambda_2\lambda_1$。取 $\lambda_2=1/\lambda_1$ 就在代数上撤回原操作；中间模型是否处处非负是另一项物理约束。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 旧时差为 $20\cdot0.12=2.4$ 天，新费马势差为 $(4/5)\cdot0.12=0.096$。若保持原距离因子，新时差是 $1.92$ 天；若保持原时差，则取新因子 $20/(4/5)=25$ 天。任何同一非临界像的带符号面积放大率由旧值乘 $1/(4/5)^2=25/16$，而不更改其正负号。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 两个源面的物理要求分别为
+$$
+\Sigma'=\lambda_1\Sigma+(1-\lambda_1)\Sigma_{{\rm crit},1}
+=\lambda_2\Sigma+(1-\lambda_2)\Sigma_{{\rm crit},2}.
+$$
+选择两个 $\Sigma$ 值不同的位置并相减，可消去常数项，得到 $\lambda_1=\lambda_2=\lambda$。代回任一位置后，由 $\Sigma_{{\rm crit},1}\ne\Sigma_{{\rm crit},2}$ 可知 $1-\lambda=0$。这个论证只排除了在共用区域同时精确满足两套质量片等式的修改；它没有排除满足不同约束的质量重分布、不同视场造成的不足信息，或观测误差下近似成立的退化。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章](24_point_lens_with_external_shear_and_astroid_caustic.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** $a=2/3,b=4/3$。横轴上的临界半径为 $1/\sqrt b=\sqrt3/2$，竖轴为 $1/\sqrt a=\sqrt{3/2}$。将四个临界点代入 (24.1)，得到源平面的尖点集合
+$$
+\left\{(\pm1/\sqrt3,0),\ (0,\pm\sqrt{2/3})\right\}.
+$$
+临界半径量的是像点到透镜的距离；尖点位置是同一个像点经过非恒等映射后读得的源位。即使两面坐标都用 $\theta_E$ 归一化，也没有要求两者的半径相等。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 轴上像满足 $2x_1^2-x_1-3=0$，故是 $(3/2,0)$、$(-1,0)$。它们的 $s$ 分别为 $4/9,1$，都小于 $b=4/3$，故 $a+s,b-s$ 都为正，均是极小像。离轴像在 $r^2=1/b=3/4$ 上，同时 $x_1=-u/(2\gamma)=-1/2$，得到
+$$
+(x_1,x_2)=(-1/2,\pm1/\sqrt2).
+$$
+代入 $\det DF_\gamma=-4\gamma b(x_2/r)^2<0$，这两个都是鞍像。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 若一个坐标非零，(24.1) 的对应系数必须为零。因 $a\ne b$，两坐标不能同时非零；四个解为 $(\pm1/\sqrt a,0)$ 和 $(0,\pm1/\sqrt b)$。横轴像的行列式是 $(2a)(b-a)=4a\gamma$；竖轴像的行列式是 $(a-b)(2b)=-4b\gamma$。带符号放大率之和由此为
+$$
+\frac{2}{4a\gamma}-\frac{2}{4b\gamma}=\frac{1}{ab}=\frac{1}{1-\gamma^2}.
+$$
+实际光通量应将像的面积大小（无符号）相加，鞍像的负号只记录局部朝向翻转，因此不能把它们的通量从其他像中扣掉。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** $\varphi=\pi/4$ 时 $\cos(2\varphi)=0$，故 $s_\gamma=\sqrt{1-\gamma^2}$；临界半径 $(1-\gamma^2)^{-1/4}$ 趋于一。因 $s_\gamma=1+O(\gamma^2)$，有 $(a-s_\gamma)/(2\gamma)\to-1/2$、$(b-s_\gamma)/(2\gamma)\to1/2$。于是源坐标除以 $2\gamma$ 的极限是 $(-1/(2\sqrt2),1/(2\sqrt2))$，即 (24.3) 在这个角度的读数。没有缩放的焦散源坐标则趋于原点，而像面临界半径仍趋于一。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** $\gamma=1$ 时 $a=0,b=2$，由 (24.1) 有 $F_1(R,0)=(-1/R,0)$。源点序列连同极限可包含在一个紧集中，但这些原像的半径 $R$ 无界，故不能用上一证明的同一有界环域收拢紧集上的原像。从这里能推出的是那一步紧性以及相应的像数推广不再适用；具体源可能仍有像，例如 $F_1(1,0)=(-1,0)$。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章](25_cusp_fermat_reduction_signed_magnification_and_delay.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** $P(q)=q(q^2-4)$，所以 $q=-2,0,2$；由 $p=u-q^2/2$ 得 $p=-6,-4,-6$。相对中间像的费马势，用 $q^4/4-2q^2$ 计算，为 $-4,0,-4$，两个外像同时到达。行列式 $P'(q)=3q^2-4$ 在外侧为 $8$，中间为 $-4$，所以带符号放大率为 $1/8,-1/4,1/8$，相加为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 在 $\varepsilon=0$ 有 $P(q)=q^3-3q+2=(q-1)^2(q+2)$，会合的是 $q=1$ 上的二重根。$\varepsilon>0$ 时两个近根为 $1\pm\sqrt{\varepsilon/3}+O(\varepsilon)$，间距主阶为 $2\sqrt{\varepsilon/3}$。由 (25.7)，势差的绝对值为 $4\varepsilon^{3/2}/(3\sqrt3)+O(\varepsilon^2)$。当 $\varepsilon<0$ 时，$v=-2+\varepsilon<-2$，超出三根区间 $-2<v<2$，只剩一个实像。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 当 $|z|$ 足够大时，
+$$
+\frac{1}{z-q_i}=z^{-1}+q_i z^{-2}+q_i^2 z^{-3}+O(z^{-4}).
+$$
+而 $1/P(z)=z^{-3}+O(z^{-5})$。比较 (25.5) 的 $z^{-2},z^{-3}$ 两项，分别得到 $\sum_iq_i\mathcal M(q_i)=0$ 和 $\sum_iq_i^2\mathcal M(q_i)=1$。若有重根，公式的简单部分分式就需替换，这组推导没有在重根上逐项定义放大率。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 在 $y_2=0$ 下，除去轴上的解 $q=0$，三次主部给 $q^2\sim-d/(\gamma\sqrt b)$，故一对离轴像出现于 $d<0$，即向焦散内部移动。精确公式是
+$$
+q^2=\frac1b-\frac{(u_0+d)^2}{4\gamma^2}
+   =-\frac{d}{\gamma\sqrt b}-\frac{d^2}{4\gamma^2}.
+$$
+它验证了非零根的一阶尺度。$\gamma=0$ 时三次项系数 $-\gamma b^2$ 为零，尖点本身也随剪切消失；不能把除以该系数后的主部当成在 $\gamma=0$ 仍成立的模型。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 取 $q=hz$，驻点方程变成 $h^3(z^3-Az-B)=0$。设三个不同实根为 $z_i$，则 $q_i=h z_i$ 且 $p_i=h^2(-A-z_i^2/2)$。由 (25.3)，$\mathcal M_i=h^{-2}/(3z_i^2-A)$。在 (25.2) 代入缩放后，$W$ 等于
+$$
+h^4\left(\frac{z^4}{4}-\frac{Az^2}{2}-Bz-\frac{A^2}{2}\right).
+$$
+任意两像的势差恰是 $h^4$ 乘两个固定括号值之差；若括号值相等（例如 $B=0$ 的两个外像），势差恒为零，不能宣称每一对都具有严格非零的四次主项。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 令 $z=x-y$，二维复高斯积分（或极坐标直接积分）给 $\int_{\mathbb R^2}e^{-(\eta-\mathrm i w/2)|z|^2}\,d^2z=\pi/(\eta-\mathrm i w/2)$。所以
+$$
+F_\eta=\frac{w}{2\mathrm i(\eta-\mathrm i w/2)}
+       =\frac{w}{w+2\mathrm i\eta}\longrightarrow1.
+$$
+这一步检查了前因子的相角，不只是检查 $|F|$。未加衰减时原积分不绝对可积，不能把积分的异相性忽略掉。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 写 $D=4\beta^{3/2}/3>0$。$t_+$ 的两个 Hessian 方向均正，$m_+=0$，势为 $T_0-D/2$；$t_-$ 有一个负方向，$m_-=1$，势为 $T_0+D/2$。两绝对几何振幅均为 $C=(2\lambda\sqrt\beta)^{-1/2}$。故强度为
+$$
+C^2|e^{-\mathrm i wD/2}-\mathrm i e^{\mathrm i wD/2}|^2
+   =\frac{1+\sin(wD)}{\lambda\sqrt\beta}.
+$$
+相对相角是 $wD-\pi/2$；等于 $2\pi n$ 时亮，相差 $\pi$ 时暗（$n$ 为整数）。这些条纹是固定非退化几何像近似的结果；到折叠过渡区需改用 (26.4)。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** $w$ 与频率成正比。维持同量阶的 $\sigma=w^{2/3}\beta$，则源坐标宽度乘 $8^{-2/3}=1/4$。中心 Airy 值固定不为零，复振幅的模乘 $8^{1/6}=\sqrt2$，强度乘 $8^{1/3}=2$。一个是窄条中的局部点值，一个是位置宽度，二者都不能直接替代在全源面或所有像上的总积分。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 相位在 $t$ 方向的导数为 $t^2+b\geq b>0$。对紧支光滑振幅，用 $(\mathrm i w(t^2+b))^{-1}\partial_t$ 把导数从指数转到振幅上；每次积分都没有端点贡献，且固定 $b$ 时各阶出现的分母在支集上有界。因此任意做 $N+1$ 次，乘上 $w$ 的前因子后为 $O(w^{-N})$。若 $b=w^{-2/3}$，分母的下界退化，所得常数不能与 $w$ 无关；实际上 $\sigma=-1$ 落在 (26.4) 的 Airy 过渡区，并不是这个固定暗侧极限。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 令 $\phi$ 为与 $w$ 无关的 Morse 相位。对交叉项的因子，有
+$$
+\frac1{2B}\int_{w_0-B}^{w_0+B}e^{\mathrm i(w\Delta\mathcal T+\phi)}dw
+=e^{\mathrm i(w_0\Delta\mathcal T+\phi)}
+  \frac{\sin(B\Delta\mathcal T)}{B\Delta\mathcal T}.
+$$
+第一个正零点是 $B=\pi/|\Delta\mathcal T|$。此时完整带宽 $2B$ 等于单频扫描的一整条条纹周期；平均掉的是交叉项，不是两像各自的平均强度。实际通带非平顶或像振幅随频率明显变化时，须用实际权重重新积分。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 同时解 $\epsilon t^3+ut-v=0$ 与 $3\epsilon t^2+u=0$，得 $(u,v)=(-3\epsilon t^2,-2\epsilon t^3)$。把三次式乘以 $\epsilon$ 归一化后，它的判别式为 $-4(\epsilon u)^3-27v^2$。三不同实根恰对应 $\epsilon u<0,\ |v|<2(-\epsilon u/3)^{3/2}$。所以正四次项时尖点朝 $u<0$ 开口，负四次项时朝 $u>0$ 开口；$v=0$ 仍是两个朝向的对称轴。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** Gamma 积分给 $\mathcal P_-(0,0)=\Gamma(1/4)e^{-\mathrm i\pi/8}/\sqrt2$，相角 $-\pi/8$。$\lambda=2$ 使非临界 Gaussian 位相为 $+\pi/4$，(26.1) 的 $1/\mathrm i$ 再带来 $-\pi/2$，所以扣除公共传播相位后，复振幅主相角为 $-3\pi/8$（模 $2\pi$）。强度主项为 $\Gamma(1/4)^2 w^{1/2}/(8\pi)$。直接把负四次型换成正四次型而不变复相位，会得出不对的相干叠加。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 在对称截断区间内令 $s\mapsto-s$，四次与二次项不变，线性项换号；取极限即得 $B$ 的偶对称性。实参数下对 $\mathcal P_+(-A,-B)$ 整体取共轭，所有相位系数变号，正好得 $\mathcal P_-(A,B)$，故二者模相等，复值通常不相同。与远处额外像相加要用复振幅，还包含 $T_0$ 和非临界方向的公共相角；先求模会消去它们，无法再复原交叉项。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 令 $t=t_0+h$，除常量后的相位为 $-\Delta v\,h+t_0h^3+h^4/4$。代 $h=(3wt_0)^{-1/3}s$，其乘 $w$ 后为
+$$
+\frac{s^3}{3}-\sigma s+
+\frac{s^4}{4\cdot 3^{4/3}(wt_0^4)^{1/3}},
+\qquad \sigma=\frac{w^{2/3}\Delta v}{(3t_0)^{1/3}}.
+$$
+在有界 $s,\sigma$ 上，$wt_0^4\gg1$ 才足以把最后一项当成小校正。它解释了为什么固定折叠点可以用 Airy 变量，而 $t_0$ 与频率同时逼近尖端时不一定可以。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 固定缩放坐标中的源族形状时，$u,v$ 的宽度分别乘 $2^{-1/2}$ 与 $2^{-3/4}$，面积乘 $2^{-5/4}$。要保持归一化总亮度，$S_w$ 的密度前因子必须乘 $2^{5/4}$。若改成固定单位面积亮度，例如 $S_w=I_0p(w^{1/2}u,w^{3/4}v)$ 且 $I_0$ 不随频率变，则固定缩放窗内的面积是 $O(w^{-5/4})$，点强度是 $O(w^{1/2})$，其局部总强度至多 $O(w^{-3/4})$。若缩放亮度与非零的 Pearcey 强度相交且 $a_0\ne0$，(27.6) 给同阶非零首项。不是把这个窗口的衍射缩放延伸到其它像或整个固定大小的源。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 减去 $T_{\min}(y)$ 相当于在整个积分中提出 $e^{-\mathrm i w T_{\min}(y)}$，它的模为一。故对准峰与任何单一源点的总相干强度不变；两条路径都获得同一个相角改动，路径之间的相位差与条纹也不变。若要比较不同源点的复振幅，不能任意当所有源点的这个公共因子都相同。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** $x$ 为实数，$\Gamma(1-\mathrm i x)$ 是 $\Gamma(1+\mathrm i x)$ 的共轭。反射公式给 $\Gamma(\mathrm i x)\Gamma(1-\mathrm i x)=\pi/(\mathrm i\sinh(\pi x))$；将左边第一因子乘 $\mathrm i x$ 并用递推式得所求恒等式，$x=0$ 用连续极限。对准时取 $x=w/2$ 并乘 (28.2) 指数的模平方 $e^{\pi w/2}$，得到 (28.3)。当 $w\downarrow0$，$1-e^{-\pi w}=\pi w-(\pi w)^2/2+O(w^3)$，故 $|F|^2=1+\pi w/2+O(w^2)$；当 $w\to\infty$，分母趋一，$|F|^2\sim\pi w$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 置 $a=\mathrm i w/2$、$z=\mathrm iwy^2/2$。零阶和一阶级数项是 $1+az=1-w^2y^2/4$。当 $|a|\leq1$ 时，$|(a)_n|\leq |a|\,n!$（$n\geq1$），故 $n\geq2$ 的和绝对值不超过 $|a|\sum_{n\geq2}|z|^n/n!=O_y(w^3)$。又 $\Gamma(1-\mathrm i w/2)\to1$，$\pi w/4\to0$，$w\log(w/2)\to0$，故指数前因子也趋一。虽然对数自身趋向负无穷，它前面的 $w$ 使相位并不发散。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** 限制在第一近轴条纹的缩放下，暗环的源面无量纲半径趋近 $j_{0,1}/w$ 的尺度；若以物理角表示，就是爱因斯坦角乘 $j_{0,1}/w$。在 $y=j_{0,1}/w$，(28.4) 给 $w^{-1}|F|^2\to0$，所以强度为 $o(w)$，比对准点的 $O(w)$ 主峰小一个渐近阶。这里的极限零点不自动是有限频率的复振幅精确零点，有限频率修正可以留下残余亮度。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** $\sqrt{y^2+4}=2+y^2/4+O(y^4)$ 且零点的到达势差为零，所以 $\Delta\mathcal T=2y+y^3/12+O(y^5)$。取 $y=s/w$，当 $s$ 固定，$w\Delta\mathcal T=2s+s^3/(12w^2)+O_s(w^{-4})$。Bessel 远离中心的渐近强度正比于 $\cos^2(s-\pi/4)$，交叉因子是 $\cos(2s-\pi/2)$；其中 $2s$ 即两像时差相位，$-\pi/2$ 为相对 Morse 相位。要比较这个振荡，应在归一化函数中再考察大 $s$，不能忽视两个极限的次序。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** 小 $R$ 时 $J_0=1-R^2/4+O(R^4)$，$J_1=R/2+O(R^3)$，所以右端为 $\pi[1-R^2/4+O(R^4)]$。大 $R$ 时令 $\vartheta=R-\pi/4$，则 $J_0=\sqrt{2/(\pi R)}\cos\vartheta+O(R^{-3/2})$，$J_1=\sqrt{2/(\pi R)}\sin\vartheta+O(R^{-3/2})$。二者平方相加，$\cos^2\vartheta+\sin^2\vartheta=1$，故为 $2/R+O(R^{-2})$。这样在积分强度中，单个点源的首阶振荡零点被径向平均掉了。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 代 $R=j_{0,1}$，极限 $w^{-1}\overline\mu_{\rm wave}$ 为 $\pi J_1(j_{0,1})^2>0$。理由是 $J_0'=-J_1$；若在正半径上 $J_0$ 与 $J_1$ 同时零，则 $J_0$ 在其二阶 Bessel 方程中的值与导数同为零，局部唯一性迫使是恒零解，与 $J_0(0)=1$ 冲突。暗的是圆边上那一圈归一化点源，平均时还包含较亮的内盘。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 新源置于 $\lambda y$。直接展开，
+$$
+\tfrac12|x-\lambda y|^2-\tfrac{1-\lambda}{2}|x|^2
+    =\tfrac\lambda2|x-y|^2+\tfrac{\lambda^2-\lambda}{2}|y|^2.
+$$
+对 $x-y$ 加平移的 Abel 衰减因子，二次积分为 $\pi/(\eta-\mathrm i w\lambda/2)$；移去正则化后乘 (26.1) 的前因子给 $\lambda^{-1}e^{\mathrm i w C_\lambda(y)}$。若使用像面零点的衰减因子，完成平方产生的附加因子在 Abel 极限也趋向一，可从带线性项的 Gaussian 配方直接核对。于是振幅的模放大 $3/2$，强度放大 $9/4$，像位仍在 $x=y$。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** 若 $T_*$ 固定，变换后原波谱被采样在 $\lambda w$；相对条纹周期在实际频率单位里除以 $\lambda$，另有强度乘 $\lambda^{-2}$ 与相位加 $w C_\lambda(y)$。若令新的 $w'=2\pi\nu T_*/\lambda=w/\lambda$，则 $\lambda w'=w$，谱的形状恢复原样，但复振幅仍乘
+$$
+\lambda^{-1}e^{2\pi\mathrm i\nu (T_*/\lambda) C_\lambda(y)}.
+$$
+整体振幅需要独立本征幅度（或未放大通量）才能辨认，线性相位相当于整体到达时刻，需要绝对时标才与任意选择的发射时刻区分。时间刻度未知时，不能把未观测到频谱横轴变化直接解读为 $\lambda=1$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** 用 (29.4) 的强度等式，在平均中令 $y'=\lambda y$，二维面积元乘 $\lambda^2$，恰好与 $S_\lambda(\lambda y)=\lambda^{-2}S(y)$ 抵消。因此
+$$
+\int S_\lambda(y')|F_\lambda(w,y')|^2 d^2y'
+   =\lambda^{-2}\int S(y)|F(\lambda w,y)|^2d^2y.
+$$
+若源角直径及其角密度固定，换元后的权是 $\lambda^2 S(\lambda y)$ 而不再是 $S(y)$，入射剖面在变换中也改变响应，不能只把原平均的频率改名就结束。是否能据此唯一确定质量片仍依赖已知亮度剖面、频段、时间尺度与其它模型参数。
+
+</div>

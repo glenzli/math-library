@@ -23,6 +23,13 @@ This volume puts the first three to work in concrete calculations. Read Chapter 
 
 Chapter 8 first compares a homotopy equalizer with a Čech totalization using a two-point cover. It then returns to the Ext and Tor resolution of Chapter 3 and the Dirac cofiber of Chapter 5. For the geometry, proceed from the pro-étale comparison in Chapter 7 to the example of a condensed fundamental group in Appendix E, then to the six operations in Chapter 8.
 
+## Inverse limits and completion
+
+- [Chapter 9: Why countable towers have a second limit invariant](09_derived_inverse_limits_of_countable_towers.md)
+- [Chapter 10: Two towers of integers, only one completion](10_p_adic_completion_and_limit_obstructions.md)
+
+Chapter 9 computes countable towers using the kernel and cokernel of a difference map. Chapter 10 compares the residue and multiplication towers, separating completion from the first-degree obstruction.
+
 ## Appendices
 
 - For formalization and proof obligations, see [Appendix A](A_formalization_blueprints.md) and

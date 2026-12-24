@@ -1053,3 +1053,267 @@ $$
 这是从一个内层取样点开始、用较松的平方项下界得到的单侧保证，既不是从真实极点回推的时间，也没有匹配的另一侧估计。余项还会改变开始下降的时刻，故不能从这一上界读取精确的 $-\varepsilon/D$ 次阶系数。
 
 </div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1。** 若 $\nabla H(z_h(t_0))=0$，未扰动向量场在该点为零，过该点的恒轨道与 $z_h$ 有相同初值；常微分方程解的唯一性会迫使 $z_h$ 恒定，矛盾。$J\nabla H(z_0)$ 与 $\nabla H(z_0)$ 垂直且都非零，故指定线段横截轨道。沿该线用向量 $\nabla H(z_0)$ 求方向导数，$H$ 的导数为 $|\nabla H(z_0)|^2>0$，因此它可作局部坐标。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2。** $F=-\gamma y^2$，所以 $M=-\gamma\int_{\mathbb R}y_h(t)^2\,dt<0$。非平凡力学同宿轨道不可能 $y_h\equiv0$，积分又有限且严格为正。符号与相位无关，有一致的负界，故定理 20.1 排除继续该同宿段得到的两支在所考察截面相交；不能只凭这个积分排除未被纳入的其他全局回返。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3。** 因 $J^T=-J$，沿旧轨道
+$$
+\nabla H(z_h)\cdot J\nabla K(z_h)
+=-\nabla K(z_h)\cdot J\nabla H(z_h)
+=-\frac d{dt}K(z_h(t)).
+$$
+两端都趋同一个 $p$，所以积分是 $-[K(p)-K(p)]=0$，没有相位依赖。一阶函数恒零，没有简单根，故这一判据本身不给出横截相交。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4。** $F=Ay_h(t)\cos(\omega(t+s))$。展开余弦加法公式后，含 $\cos(\omega t)$ 的积分因 $y_h$ 为奇而为零，剩下
+$$
+M(s)=-A\sin(\omega s)\int_{\mathbb R}\dot x_h(t)\sin(\omega t)\,dt
+=A\omega\sin(\omega s)\int_{\mathbb R}x_h(t)\cos(\omega t)\,dt .
+$$
+最后一步分部积分，边界项由 $x_h(t)\to0$ 消去。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5。** 在新积分中令 $u=t+\tau$，得到 $\widetilde M(s)=\int F(z_h(u),u+s-\tau)\,du=M(s-\tau)$。函数的根整体平移 $\tau$，根的导数不变。因而简单性和是否有这样的局部横截根都与轨道计时起点无关。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1。** 设 $u=\operatorname{sech}t,\ v=\tanh t$，有 $u'=-uv,\ v'=u^2,\ u^2+v^2=1$。于是 $x_h''=\sqrt2u(v^2-u^2)=\sqrt2u(1-2u^2)=x_h-x_h^3$。代入能量得 $H=u^2v^2-u^2+u^4=0$，且 $(x_h,y_h)$ 两端都趋零。未扰动方程在 $(x,y)\mapsto(-x,-y)$ 下保持不变，故负环即正环两分量同时取负。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2。** 耗散的能量项是 $-\gamma y_h^2$，翻转 $y_h$ 不改变它。外力能量项 $Ay_h\cos(\omega(t+s))$ 则整体反号。因此去掉推力后两支的 $M$ 都为 $-4\gamma/3<0$，对全部相位均离零有正距离；充分小非零扰动下，继续的主截面分支不相交。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3。** 记 $C=4\gamma/(3\sqrt2\pi)$、$c=\pi/2$，则门槛是 $C\cosh(c\omega)/\omega$。小频率时为 $C/\omega$ 的主项，大频率时为 $Ce^{c\omega}/(2\omega)$ 的主项。对其对数求导得 $c\tanh(c\omega)-1/\omega$；置 $v=c\omega$，驻点满足 $v\tanh v=1$。左边在正半轴严格递增，从零到无穷，所以恰有一个解；导数在其前负、后正，故这是唯一最小点。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4。** 只需把（21.2）的相位换为 $\theta=\omega s+\varphi$。当 $A=2A_{\rm crit}$，正环满足 $\sin\theta=1/2$，即 $\theta=\pi/6,5\pi/6$（模 $2\pi$）；负环满足 $\sin\theta=-1/2$，即 $\theta=7\pi/6,11\pi/6$。对应 $s=(\theta-\varphi)/\omega$（模 $T=2\pi/\omega$）。这四个相位上的 $\cos\theta$ 都非零，故每个根都是简单根。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5。** 两支函数为 $\pm A\sqrt2\pi\omega\sin(\omega s)/\cosh(\pi\omega/2)$，根为 $s=0,T/2$（模 $T$），在两个根处余弦为 $\pm1$，根皆简单。于是对小的非零扰动，两支均有相应的横截同宿交点。驱动可写成来自 $K(x,y,t)=-Ax\cos(\omega t)$ 的时间依赖 Hamiltonian 向量场，但不再自治。沿旧轨道求 $K$ 的完整时间导数时还要加 $\partial_t K$，故不能用两端 $K$ 相消来推出这个 Melnikov 函数为零。
+
+</div>
+
+## 第二十二章　单摆周期的小振幅展开与分界对数渐近
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+线性极限周期为 $\pi$，到四阶的近似为
+
+$$
+T_2=\pi\left(1+\frac1{16}+\frac9{1024}\right)=\frac{1097\pi}{1024}.
+$$
+
+归一化余项上界为 $k^6/(1-k^2)=(1/64)/(3/4)=1/48$。因为所有遗漏项为正，绝对周期误差满足 $0\le T-T_2\le\pi/48$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+记 $I_n$ 为 $\sin^{2n}$ 的积分。将 $\sin^{2n-1}v$ 与 $\sin v\,dv$ 分部积分，端点项为零，得
+
+$$
+I_n=(2n-1)(I_{n-1}-I_n),\qquad I_n=\frac{2n-1}{2n}I_{n-1}.
+$$
+
+从 $I_0=\pi/2$ 起，
+
+$$
+I_1=\pi/4,\quad I_2=3\pi/16,\quad I_3=5\pi/32,\quad I_4=35\pi/256.
+$$
+
+二项系数 $b_3=5/16,\ b_4=35/128$，乘积分的归一化系数 $2I_n/\pi=b_n$ 后得到 $25/256$ 与 $1225/16384$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+正弦展开给出
+
+$$
+k=A/2-A^3/48+O(A^5),\quad
+k^2=A^2/4-A^4/48+O(A^6),\quad
+k^4=A^4/16+O(A^6).
+$$
+
+代入 $1+k^2/4+9k^4/64+O(k^6)$，
+
+$$
+1+\frac{A^2}{16}+\left(-\frac1{192}+\frac9{1024}\right)A^4+O(A^6)
+=1+\frac{A^2}{16}+\frac{11A^4}{3072}+O(A^6).
+$$
+
+如果直接用 $k=A/2$，二阶项正确，但四阶项会错写为 $9/1024$，遗漏了 $-1/192$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+令 $u=\sin v$，则 $du=\cos v\,dv$，被积式化为 $(1-\cos v)/\sin v=\tan(v/2)$。原积分为
+
+$$
+[-2\log\cos(v/2)]_0^{\pi/2}=\log2.
+$$
+
+基准积分 $\operatorname{arsinh}(1/\delta)=\log(2/\delta)+o(1)$，而真积分 $K(k)=\log(4/\delta)+o(1)$。乘以周期因子 $4/\omega$，遗漏有限常数使真实周期与基准近似之差趋于 $4\log2/\omega$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+能量缺口缩为 $\Delta/16$，其平方根缩为原来的 $1/4$。两次周期的差为
+
+$$
+\frac4\omega\left[
+\log\frac{4\sqrt2\omega}{\sqrt{\Delta/16}}
+-\log\frac{4\sqrt2\omega}{\sqrt\Delta}+o(1)\right]
+=\frac4\omega\log4+o(1).
+$$
+
+故后一次周期比前一次长的时间趋于 $(8/\omega)\log2$。固定角振幅时 $k$ 不变，周期恰为 $4K(k)/\omega$，所以频率从 $\omega$ 加倍到 $2\omega$ 会使周期精确减半。
+
+</div>
+
+## 第二十三章　慢变谐振子的作用量与长时间相位近似
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+将 $I=(X^2+Y^2)/2$ 求导，
+
+$$
+\dot I=X(\omega Y+aX)+Y(-\omega X-aY)=a(X^2-Y^2).
+$$
+
+另外
+
+$$
+(XY)'=X(-\omega X-aY)+Y(\omega Y+aX)=\omega(Y^2-X^2).
+$$
+
+常频时 $\dot\omega=0$，所以 $a=0$，第一个等式给出 $\dot I=0$，作用量精确守恒；能量 $E=\omega_0 I$ 同样守恒。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+这里 $\Omega'=1$，故
+
+$$
+A_0=\sup_{[0,1]}\frac1{2(1+s)}=\tfrac12,\quad
+\rho(s)=\frac1{2(1+s)^2},\quad
+\rho'(s)=-\frac1{(1+s)^3}.
+$$
+
+所以 $B_0=1/2,B_1=1,M=e$。代入定理，
+
+$$
+|I(t)-I(0)|\le\varepsilon I(0)\left[\frac{e+1}{2}+e\right]
+=\frac{3e+1}{2}\varepsilon I(0),\qquad 0\le t\le1/\varepsilon.
+$$
+
+Gronwall 粗界仅给 $e^{-1}I(0)\le I(t)\le eI(0)$，只证明作用量不至于无界，不证明误差随 $\varepsilon$ 消失；小误差来自积分抵消。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+实际频率 $\omega=\omega_0e^{\kappa\varepsilon t}$，相位为
+
+$$
+\Phi(t)=\frac{\omega_0}{\kappa\varepsilon}(e^{\kappa\varepsilon t}-1).
+$$
+
+初始归一化位置为 $X_0=\sqrt{\omega_0}q_0$，速度归一化值为零。因此
+
+$$
+q_{\rm app}(t)=q_0e^{-\kappa\varepsilon t/2}\cos\Phi(t),\qquad
+p_{\rm app}(t)=-\omega_0q_0 e^{\kappa\varepsilon t/2}\sin\Phi(t).
+$$
+
+定理保证与真实解的归一化误差为 $O(\varepsilon\sqrt{\omega_0}|q_0|)$。若 $q_0\ne0$，初始能量非零，则
+
+$$
+\frac{E(S/\varepsilon)}{E(0)}
+=\frac{\Omega(S)}{\Omega(0)}\frac{I(S/\varepsilon)}{I(0)}
+=e^{\kappa S}(1+O(\varepsilon)).
+$$
+
+若 $q_0=0$，解恒为零，能量比没有定义。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+这里 $F=(1+\varepsilon t)^{-1/2}$，于是
+
+$$
+\dot F=-\frac{\varepsilon}{2}(1+\varepsilon t)^{-3/2},\qquad
+\ddot F=\frac{3\varepsilon^2}{4}(1+\varepsilon t)^{-5/2}.
+$$
+
+所以
+
+$$
+\ddot q_{\rm app}+\omega^2 q_{\rm app}
+=\frac{3\varepsilon^2}{4(1+\varepsilon t)^2}q_{\rm app}.
+$$
+
+由于 $\omega(0)=1,\ a(0)=\varepsilon/2$，初始速度为 $p_0-\varepsilon q_0/2$。残差为二阶，却已经有一阶初始速度偏差，且积分时间可以达到 $1/\varepsilon$ 量级。因而仅知残差的量级不能给出二阶统一误差。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+实际频率为 $\omega=\omega_0/(1+\varepsilon t)^2$，故
+
+$$
+F=(1+\varepsilon t)/\sqrt{\omega_0},\qquad
+\ddot F=0,\qquad
+\Phi(t)=\frac{\omega_0t}{1+\varepsilon t}.
+$$
+
+又有 $2\dot F\omega+F\dot\omega=0$，残差公式给出 $F(A\cos\Phi+B\sin\Phi)$ 为精确解。由 $q(0)=A/\sqrt{\omega_0}=q_0$，得 $A=\sqrt{\omega_0}q_0$。初始速度
+
+$$
+p_0=\frac{\varepsilon A}{\sqrt{\omega_0}}
++\sqrt{\omega_0}B
+$$
+
+给出 $B=(p_0-\varepsilon q_0)/\sqrt{\omega_0}$。与第三节相比，$A=X_0$ 不变，$B=Y_0-\varepsilon q_0/\sqrt{\omega_0}$，相差一阶慢变修正。
+
+</div>

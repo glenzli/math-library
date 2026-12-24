@@ -719,3 +719,431 @@ $$
 **练习 15.5 题解。** 整盘估计是 $\pi I_*a p^2/F_0$，真实首项只有其一半，故估计除以真实值趋于二。均匀盘的 $a=1,b=c=0,F_0=\pi I_*$；在 $s=0$ 处代入曲率项给 $\delta_p=p^2/2-p^3/(3\pi)+o(p^3)$。负号符合向内弯曲的圆边在切线内侧减少了重叠。
 
 </div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**解。** 以全盘线权重为一，未挡一阶矩是 $U/2-U/2=0$。从正速度那半去掉权重 $f$，余下的一阶矩为 $-fU$，零阶矩为 $1-f$。所以质心差是 $-fU/(1-f)$；当 $f=1/10,U=4$，为 $-4/9$。$-fU$ 只算了余下权重的一阶矩，还没有按余下线强度归一。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**解。** $\|c\|=\sqrt{13}/6$，故 $\|c\|+p=\sqrt{13}/6+1/5<1$，两点均完全入盘。系数为 $p^2/(1-p^2)=1/24$。$a_xt+a_yb$ 在正负两位置为 $5/6,-13/6$，所以 $\Delta v(1/2)=-5/144,\ \Delta v(-1/2)=13/144$。以正半弦为准，奇部是两读数之差的一半 $-1/16$，偶部是两读数之和的一半 $1/36$，对应 (16.3) 的两个独立贡献。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**解。** 中心弦坐标 $(t,0)$ 使 (16.2) 中 $a_yc_y$ 恒等于零，所以任意 $a_y$ 在这条弦上给相同结果。均匀亮度全入时只测到 $-t\,a_xp^2/(1-p^2)$。例如 $(p,a_x)=(1/2,3)$ 与 $(1/3,8)$ 都让比例 $a_xp^2/(1-p^2)=1$，在两者共同全入的段上速度均为 $-t$。若另测出均匀模型的全入深度 $p^2$（与线权匹配的通量口径），就能取回 $p$、分开比例；这仍不能仅靠中心弦取回 $a_y$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**解。** 每点换元 $s=\nu-v(\mathbf z)$ 后，一阶线矩成为 $I(\mathbf z)[v(\mathbf z)+c_0(\mathbf z)]$。所以仍用 (16.1)，但把速度场与全盘均值一起换成 $v+c_0$ 的对应量。设 $\bar c_{0,D}=F_0^{-1}\int_D I c_0$，额外项为
+$$
+-\frac{\int_{\Omega(c)}I(c_0-\bar c_{0,D})}{F_0-B(c)}.
+$$
+当 $B>0$ 时，它为零恰在被挡区的加权 $c_0$ 平均等于全盘平均；特别地 $c_0$ 空间恒定时总抵消。没有线权被挡时也为零，不需要定义一个零权重的局部平均。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**解。** 若 $(x,y)\in\Omega(c)$ 且 $x<0$，则 $(-x,y)$ 仍在星盘中，且 $(-x-s)^2+y^2<(x-s)^2+y^2$，所以也在遮挡盘内。径向亮度在两点相同，横向矩成对抵消，未配对的点都非负，故 $M_x\ge0$。最简单的等号情形是 $s>1+p$，无相交。甚至可取 $s=0.1,p=0.3$，亮度只在半径 $\le0.15$ 的中心小盘和半径 $\ge0.5$ 的外环为正。中心小盘全被遮、外环完全未遮，故 $0<B<F_0$ 但被挡位置矩是对称小盘的零矩。仅知遮挡中心不在原点不能保证矩非零。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**解。** 用 $\mathbf z=c+\xi$，在半径 $p$ 的均匀小圆盘上 $\mathsf A|\xi|^2=p^2/2$、$\mathsf A[(c\cdot\xi)(a\cdot\xi)]=(p^2/4)a\cdot c$，含奇次数的项为零。故
+$$
+\mathsf A_p I=I(c)-\lambda p^2/2,\qquad
+\mathsf A_p(Iv)=[I(c)-\lambda p^2]\,v(c).
+$$
+精确比值是 $v(c)[I(c)-\lambda p^2]/[I(c)-\lambda p^2/2]$，二阶项为 $-\lambda p^2v(c)/(2I(c))$。从 (17.1) 看，速度的 Laplacian 为零，$\nabla I=-2\lambda c$、$\nabla v=a$，给出同一个修正。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**解。** 全盘均匀时 $\bar v_0=2\int_0^1 r^3dr=1/2$。将位置写成 $c+\xi$ 后，线性混合项平均为零，$\mathsf A|\xi|^2=p^2/2$，所以 $\bar v_{\rm occ}=|c|^2+p^2/2$。速度 Laplacian 为 $4$，(17.1) 的修正恰是 $p^2/2$，不含亮度梯度。若 $c=0$，被挡区平均速度 $p^2/2<1/2$，移走的是低于全盘均值的部分，故观测质心向更大的速度移动；由 (16.1) 代入可得正偏移 $p^2/2$。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**解。** $k_1=1/100$、$k_2=13/50$，差为 $1/4$。两斜率差 $\gamma_2-\gamma_1=1/2$，因此 $d=2$，$a=\gamma_1-2/100=3$。若改为 $(a,d)=(151/50,0)$，第一弦的斜率仍完全等于 $151/50$，它们在这条弦上不能分辨；第二弦的斜率会变成 $151/50$ 而非 $88/25$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**解。** 若误差分别为 $e_1,e_2$，则 $\widehat d-d=(e_2-e_1)/(k_2-k_1)$。上界为 $(1/100+1/100)/(1/4)=2/25$。取 $e_1=-1/100,e_2=1/100$ 就达到正的上界，取相反符号达到负的。若两条弦只是 $b$ 与 $-b$ 且 $p$ 相同，$k_2-k_1=0$，两斜率校准成同一个组合；即使误差趋零也没有独立的第二条式，不能靠继续降低误差辨认 $d$。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**解。** 实际归一化坐标的遮挡域为 $\xi^2+\zeta^2\le1$ 且 $\xi\le-(p/2)(\xi^2+\zeta^2)$，因为 $(1+p\xi)^2+p^2\zeta^2\le1$。其示性函数几乎处处趋于左半圆盘的示性函数，区域面积趋于 $\pi/2>0$。均匀亮度下，$(\bar v_{\rm occ}-1)/p$ 是 $\xi$ 在该归一区域中的平均，由有界收敛得
+$$
+\frac{\int_{-1}^0 2\xi\sqrt{1-\xi^2}\,d\xi}{\pi/2}
+=\frac{-2/3}{\pi/2}=-\frac4{3\pi}.
+$$
+所以实际修正是非零的 $p$ 一阶项。整盘内区的 $\xi$ 矩因左右对称会为零，星边切掉一侧后对称不再成立；不是把内区 $p^2$ 公式多保留几项就能修好。
+
+</div>
+
+## 第十八章
+
+[返回第十八章习题](18_finite_source_point_lens_scaling_and_radial_averages.md#习题)
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1。** 由
+$$
+sA(s)=(1+s^2/2)(1+s^2/4)^{-1/2}
+=(1+s^2/2)(1-s^2/8+O(s^4)),
+$$
+得 $sA(s)=1+3s^2/8+O(s^4)$。取 $s=\rho|v+w|$，非零距离处 $\rho A(s)$ 的首项是 $|v+w|^{-1}$。它在单位盘上的奇点局部可积，且有界面亮度积分总质量为一，给有限正数 $\mathcal A_q(v)$。如果不乘 $\rho$，式（18.1）的首项就是 $\rho^{-1}\mathcal A_q(v)$，因而在该缩放情形下趋于无穷。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2。** 极坐标中，总质量 $2\pi(2/\pi)\int_0^1 r(1-r^2)\,dr=4(1/2-1/4)=1$。在 $v=0$ 时，被积核中的 $1/r$ 抵消面积元的径向 $r$，所以 $\mathcal A_q(0)=4(1-1/3)=8/3$。径向二阶矩为 $4\int_0^1 r^3(1-r^2)\,dr=4(1/4-1/6)=1/3$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3。** 由第三章，$A$ 随距离严格下降，且远处趋于一，所以 $K_\rho(z)=A(\rho|z|)-1$ 是非负径向不增核。它在零处形如 $1/(\rho|z|)$，与有界 $q$ 相乘后的局部积分有限；其任一正超水平集是以零为中心的有界圆盘（边界是否包含不影响面积）。对 $q$ 和 $K_\rho$ 作超水平分解，与命题 18.3 一样，卷积可写成盘交叠面积的积分，故随两中心距不增。再加回 $\int_Dq=1$ 不影响单调性。减去一把恒定基线从核中剥离，使每个正水平的几何贡献都是有界圆盘，而无须处理底部无限范围。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4。** 均匀星盘的径向二阶矩为 $2\int_0^1 r^3\,dr=1/2$，所以 $S^{-3}$ 的系数为 $1/8$。练习 18.2 的亮度向中心集中，其二阶矩为 $1/3$，系数变成 $1/12$。中心峰恰向相反方向变化：从均匀盘的 $2$ 增到该盘的 $8/3$。中心核按 $1/r$ 加权强调内侧，远心首修正却由二阶矩强调外侧，所以二者不该作同方向推断。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5。** 正对准均匀盘的精确值为
+$$
+\frac{\sqrt{\rho^2+4}}{\rho}=\frac2\rho+\frac{\rho}{4}+O(\rho^3).
+$$
+由式（18.2），首项系数为 $\mathcal A_q(0)=2$，次项系数是 $(3/8)R_q(0)$。均匀盘的 $R_q(0)=2\int_0^1 r^2\,dr=2/3$，所以次项确为 $(3/8)(2/3)\rho=\rho/4$，与精确面积法相合。
+
+</div>
+
+## 第十九章
+
+[返回第十九章习题](19_fold_caustic_contact_exponents_and_strip_inversion.md#习题)
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1。** 当 $s>0$，两个像 $y=\sqrt s$ 和 $y=-\sqrt s$ 的 Jacobian 行列式分别为 $2\sqrt s,-2\sqrt s$。在每个分支，像面积与源面积的有符号比取其倒数，即 $\pm1/(2\sqrt s)$。负号表示朝向反转，并不扣除光量；已假定两像强度相加，故真实和为 $1/(2\sqrt s)+1/(2\sqrt s)=s^{-1/2}$。$s<0$ 时这对分支不存在，不贡献这部分通量。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2。** 对 $\nu=1$，横向常数 $C_1=(2/\pi)\int_{-1}^1(1-\xi^2)\,d\xi=8/(3\pi)$，故 $g_1(z)=\frac{8}{3\pi}(1-z^2)^{3/2}$。边缘令 $z=1-r$，则主项为 $\frac{8}{3\pi}2^{3/2}r^{3/2}$。在命题 19.1 中，$\mathrm B(5/2,1/2)=3\pi/8$（取 $t=\sin^2\theta$ 后积分 $2\sin^4\theta$）。所以首项是 $2\sqrt2\,\varepsilon^2$，余项为 $O(\varepsilon^3)$。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3。** 直接积分得到 $H(v)=\frac12\int_0^v(v-t)^{-1/2}\,dt=\sqrt v$。再积分一次，
+$$
+\int_0^v\frac{\sqrt s}{\sqrt{v-s}}\,ds
+=v\,\mathrm B(3/2,1/2)=\frac{\pi v}{2}.
+$$
+这等于 $\pi\int_0^v(1/2)\,dt$，除以 $\pi$ 再求导，条带恢复为 $1/2$。这只是检验 Abel 核与归一常数的人工剖面，不要求它等于均匀圆盘的条带。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4。** 均匀盘的 $g$ 为偶函数、总质量为一，法向二阶矩 $\int z^2g(z)\,dz$ 是径向二阶矩的一半，即 $1/4$。令 $t=1/u$，对 $(1+tz)^{-1/2}$ 展开，偶性使一次和三次项积分消失，二次项为 $(3/8)t^2\int z^2g(z)\,dz=3t^2/32$。因 $|z|\le1$，对 $|t|\le1/2$ 的四阶余项可统一积分。还原 $u^{-1/2}$，得
+$$
+\Phi_q(u)=u^{-1/2}+\frac{3}{32}u^{-5/2}+O(u^{-9/2}).
+$$
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5。** 在相同缩放偏移 $v$，小源点透镜放大首项 $\mathcal A_q(v)/\rho$ 在半径增至四倍后变成原来的四分之一。在相同缩放偏移 $u$，局部折叠的一对像贡献 $K\Phi_q(u)/\sqrt\rho$ 变为原来的一半（若 $\Phi_q(u)=0$，两者仍是零）。但保持物理偏离不变、改变星面半径，会改变该偏离除以半径所得的 $v$ 或 $u$，从而同时改变两个曲线函数的取值。比较不得只拿幂系数而忘了两处固定的变量不同。
+
+</div>
+
+## 第二十章
+
+[返回本章习题](20_point_lens_image_centroids_and_blended_baselines.md#习题)。
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** $u=3/2$ 给 $\sqrt{u^2+4}=5/2$，所以 $x_+=2,\ x_-=-1/2$。$A=(17/4)/(15/4)=17/15$，于是 $\mu_+=16/15,\ \mu_-=1/15$，两者都为正。其通量光心为
+$$
+ x_c=\frac{(16/15)2+(1/15)(-1/2)}{17/15}=\frac{63}{34}.
+$$
+相对未偏折的 $3/2=51/34$，无量纲偏移为 $12/34=6/17$，和 $u/(u^2+2)=(3/2)/(17/4)$ 一致；乘 $\theta_E$ 才得到角偏移。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** $u/(u^2+2)=1/3$ 等价于 $u^2-3u+2=0$，所以 $u=1$ 或 $2$，并非只有一个反解。$A(1)=3/\sqrt5$，$A(2)=6/(2\sqrt8)=3/(2\sqrt2)$，两者严格不同。光度测得真实总放大率时，能用这两个候选值排除一个；若观测混光占比未知，需要先处理 (20.3) 所对应的通量基线。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 把 $(u^2+2)-u\sqrt{u^2+4}$ 乘以它的共轭代数式，有 $(u^2+2)^2-u^2(u^2+4)=4$。因此
+$$
+ A(u)-1=\frac{4}{u\sqrt{u^2+4}\,(u^2+2+u\sqrt{u^2+4})}
+   \ \sim\ \frac2{u^4}.
+$$
+而 $\delta/\theta_E=u/(u^2+2)\sim1/u$。这是相对通量与相对角度各自的衰减率；绝对角度还要乘 $\theta_E$，并与位置测量误差比较。光度的绝对噪声尺度不同，不能从幂律直接判定哪种观测必更精确。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 两种情形仍有 $w=17/32,w_0=1/2$，因此增亮带来的权重改变量为 $1/32$，第一项始终是 $(17/32)(6/17)\theta_E=3\theta_E/16$。中心重合时第二项零，观测偏移就是 $3\theta_E/16$。若混光中心领先源 $2\theta_E$，则沿偏移方向的有号差为 $\theta_s-\theta_b=-2\theta_E$，第二项为 $-\theta_E/16$，故净偏移是 $\theta_E/8$。相同混光通量仅因位置不同，就给不同的偏移曲线。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 在透镜沿源方向的坐标中，$\theta_s-\theta_b=u\theta_E=\theta_E$，未混光偏移为 $\theta_E/3$。$F_b=F_s$ 给 $w_0=1/2$，$A=3/\sqrt5$ 给 $w=3/(3+\sqrt5)>1/2$。所以净偏移为
+$$
+ \theta_E\left(\frac{w}{3}+w-\frac12\right)
+ =\theta_E\left(\frac4{3+\sqrt5}-\frac12\right).
+$$
+第二项来源于星光增亮以后在原未偏折位置权重提升，而发光透镜中心不在这个位置；忽略它就会只留下 $w\theta_E/3$。
+
+</div>
+
+## 第二十一章
+
+[返回本章习题](21_astrometric_ellipses_and_proper_motion_projection.md#习题)。
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** $u_0=1$，故 $w=\sqrt3$，$a=\theta_E/(2\sqrt3)$、$b=\theta_E/6$，中心 $(0,\theta_E/6)$。偏移量大小在 $|\boldsymbol u|=\sqrt2$ 最大，解 $\xi^2+1=2$ 得 $\xi=\pm1$，即 $t=t_0\pm t_E$，峰值为 $\theta_E/(2\sqrt2)$。最近时刻处是 $\theta_E/3$，还小于这个值。横向极值另外在 $\xi=\pm\sqrt3$，不与偏移量峰同时。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** $u_0=2$ 给 $w=\sqrt6$，$a=\theta_E/(2\sqrt6)$、$b=\theta_E/6$。由于 $u\ge2>\sqrt2$，偏移量 $u/(u^2+2)$ 在整个可访问范围里随 $u$ 下降，峰在最近时刻 $\xi=0$，为 $\theta_E/3$。但 $D_x=\theta_E\xi/(\xi^2+6)$ 的极值在 $\xi=\pm\sqrt6$，此时只是横坐标达到 $\pm a$，和偏移量极值不同。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** $u_0=0$ 时只有横向模板 $\xi/(\xi^2+2)$，在三原时刻恰匹配直线 $\xi/3$。这条直线由原三个样点唯一确定，故相应模板可完全移进自行，$Pf=0$。新增时刻仍不能辨识，必须让 $\xi/(\xi^2+2)=\xi/3$。若 $\xi=0$ 当然相等；否则消 $\xi$ 得 $\xi^2+2=3$，只可能 $\xi=\pm1$。故题设外的任一新样点都能打破精确简并，但若新时刻极靠近原三点，留下的信号可以很小，不保证统计精度高。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 横模板是 $(-1/4,0,1/4)$，剔除一次项后全零。纵模板是 $(1/4,1/3,1/4)$，是偶向量，先前同时间一次列正交；剔除均值 $5/18$ 后为 $(-1/36,1/18,-1/36)$。其平方和为 $1/216$，故 (21.4) 的信息系数是 $1/(216\sigma^2)$，估计方差 $216\sigma^2$。若纵读数按早中晚记 $y_-,y_0,y_+$，对比
+$$
+y_0-(y_-+y_+)/2
+$$
+消掉常量和一次项，模板对比为 $1/12$，因此估计是这对比乘 $12$。其方差 $12^2(1+1/4+1/4)\sigma^2$ 给同样结果。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 当 $D_L=D_S/2$ 时，几何因子 $(D_S-D_L)/(D_LD_S)=1/D_S$；当 $D_L=D_S/3$ 时，则为 $2/D_S$。同一 $\theta_E$ 要求质量与几何因子的乘积不变，所以第二个透镜的质量是第一个的一半。两者相对角速度大小均为 $\theta_E/t_E$，相同角速度并不能补出未知几何距离。同样的两个观测量容许不同质量，另一个距离或视差约束才可解这个简并。
+
+</div>
+
+## 第二十二章
+
+[返回第二十二章](22_dithered_exposures_and_exact_spectral_alias_blocks.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 两个频率对 $6$ 都余 $1$，别频指标分别为 $0,1$。记 $b_0=H_1c_1$、$b_1=H_7c_7$。按 (22.2) 去掉基准相位后，$\tau=0$ 时读到 $b_0+b_1$；$\tau=1/2$ 时第二项乘 $e^{\pi\mathrm i}=-1$，读到 $b_0-b_1$。将二读数相加除以二，得到 $b_0$；相减除以二得到 $b_1$。最后分别除以已知且非零的开口因子，才得到原系数。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 三张图的相位为 $j/3$，$j=0,1,2$。中心一共是 $(3n+j)/(3N)$，而每个整数 $0\le k<3N$ 都能唯一写成 $3n+j$。所以中心确实填满了这张均匀网格。但每个读数仍是宽度 $1/N$ 的像素平均 $f_\Delta$ 在相应中心的值，不是原亮度 $f$ 在中心的点值，也不是用宽度 $1/(3N)$ 重新积过的亮度。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 两开口都保留 $H_0=1$。当 $\Delta=1/N$，$H_N=\operatorname{sinc}(1)=0$，$H_{2N}=\operatorname{sinc}(2)=0$。当 $\Delta=1/(2N)$，$H_N=\operatorname{sinc}(1/2)=2/\pi$，$H_{2N}=\operatorname{sinc}(1)=0$。所以变窄后，频率 $N$ 只要再用足够相位分开就有可能恢复；频率 $2N$ 仍在开口的精确零点上。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 第一列恒是 $1$，第二列是 $e^{2\pi\mathrm i3\tau_j}$；在三个给定相位都等于 $1$，两列重合。若改用 $0,1/6$，第二列读数依次是 $1,-1$，第一列仍是 $1,1$，内积为零。可用和、差分别恢复两项。这说明未知数个数和曝光数都看过以后，还要核对这些别频指标在所用相位上会不会再次重合。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 余数类 $2$ 中的频率为 $-4,2,8$，别频指标 $-1,0,1$；余数类 $3$ 中为 $-3,3$，别频指标 $-1,0$。余数类 $2$ 已需要至少三张，且所给频带只有十七个连续整数，模 $6$ 的任一余数类最多出现三次。各组的别频指标连续，所以三张等距相位在每一组的列都正交，已足以恢复全带。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章](23_dither_variance_optimal_phases_and_calibration.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 两列分别为 $(1,1)^{\mathsf T}$ 和 $(1,e^{2\pi\mathrm i\tau})^{\mathsf T}$。Gram 矩阵对角元均为 $2$，非对角元模为 $|1+e^{2\pi\mathrm i\tau}|=2|\cos(\pi\tau)|$，故两个特征值是 $2\pm2|\cos(\pi\tau)|$。半像素微移给两个特征值都为 $2$，最坏方差为 $1/2$；四分之一像素给 $2\pm\sqrt2$，最坏方差为 $1/(2-\sqrt2)>1/2$。两套相位都可解，但后者区分两列更费精度。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 半像素设计时 $A^*A=2I$，且 $\Gamma=s^2 I$，因此 $B^* W B=(2/s^2)\operatorname{diag}(1,1/25)$。第一系数方差为 $s^2/2$，第二为 $25s^2/2$，第二是第一的 $25$ 倍。正交消除了别频系数的误差耦合，但开口较弱的那一项在反卷积时仍需要放大。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 令 $\omega=e^{2\pi\mathrm i/3}$。信息矩阵的两个对角元均为 $6$，上三角非对角元为 $1+2\omega+3\omega^2=-3/2-\mathrm i\sqrt3/2$，下三角取共轭。该元模为 $\sqrt3$，故最小特征值为 $6-\sqrt3$，最大方向方差是 $1/(6-\sqrt3)$。若三张精度都为 $2$，非对角元为 $2(1+\omega+\omega^2)=0$，最大方向方差降到 $1/6$。总精度相同，但前一组权重不足以使等距相位在加权内积下正交。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 记 $\theta=2\pi(1+r/N)\epsilon$。按名义位置去相位后，两份读数是 $d_0=b_1$ 与 $d_1=-e^{\mathrm i\theta}b_1$；用名义的和除以二估计第一列，得到
+$$
+\widehat b_0=\tfrac12(1-e^{\mathrm i\theta})b_1
+=-\mathrm i\pi(1+r/N)\epsilon\,b_1+O(|b_1|\epsilon^2).
+$$
+真正的 $b_0$ 为零，而估计的模为 $|b_1||\sin(\theta/2)|$。因此相对位置误差会把第二列的读数漏进原本应当抵消的第一列。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 当所有位置误差相同时，实际数据矩阵是 $A D_\epsilon$，其中 $D_\epsilon$ 的第 $\ell$ 个对角元为 $e^{2\pi\mathrm i(r/N+\ell)\epsilon}$。因为 $A^\dagger A=I$，名义逆解给 $\widehat b=D_\epsilon b$，只有各列自己的相位变动，并无不同列相加。若 $H_k\ne0$，再除以开口乘子，仍是原系数各自乘 $e^{2\pi\mathrm i k\epsilon/N}$；这等于重建了坐标统一平移后的 $f(x+\epsilon/N)$，而不是找到了正确的绝对位置。
+
+</div>
+
+## 第二十四章　未分辨随机星源的点扩散图像与亮度协方差
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+星源数 $N\sim\operatorname{Poisson}(16)$，总通量为 $3N$。因此总均值为 $48$，方差 $9\operatorname{Var}N=9\cdot16=144$。视场平均亮度是 $3N/8$，方差为 $144/64=9/4$。直接使用定理24.2 的零模公式也给出 $\lambda m_2/A=2\cdot9/8=9/4$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+$m_1=(1+3)/2=2$，$m_2=(1^2+3^2)/2=5$，通量方差 $m_2-m_1^2=1$。点扩散函数在其支撑内等于二，故 $\|h\|_2^2=4\cdot(1/2)=2$。于是点亮度均值为 $\lambda m_1=10$，方差为 $\lambda m_2\|h\|_2^2=5\cdot5\cdot2=50$。若错用通量方差一，便会得到 $5\cdot1\cdot2=10$，遗漏由 Poisson 星源数及位置的随机性产生的方差。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+单位正方形内 $h=1$，在其他位置为零。两个支撑的横方向重叠长为 $1-1/4=3/4$，纵方向为 $1-1/2=1/2$，面积重叠为 $3/8$。因此 $\int h(v)h(v+\xi)\,dv=3/8$，协方差就是 $C_I(\xi)=3\lambda m_2/8$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+归一化均匀函数的频谱只有零模 $\widehat h(0)=1/A$，其余模为零。图像零模的方差为 $\lambda m_2/A$，其他频率的功率均为零。即使两像素区域不重叠，它们的响应也分别恒为 $d/A,e/A$。故
+
+$$
+\operatorname{Cov}(J_D,J_E)=\lambda m_2\int_\mathbb T(de/A^2)\,du
+=\frac{\lambda m_2de}{A}.
+$$
+
+此时两像素通量是整个视场总通量的固定比例，具有共同变化的来源。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+两指标函数的平方积分分别为 $u,v$，乘积积分为 $w$，故协方差矩阵为
+
+$$
+\lambda m_2\begin{pmatrix}u&w\\w&v\end{pmatrix},
+$$
+
+相关系数 $w/\sqrt{uv}$。若交集零测，两区域的星源数是独立 Poisson 变量：给定全场总数，其分类属于多项分布，联合概率生成函数为 $\exp(\lambda u(z_1-1)+\lambda v(z_2-1))$，分解成两个边缘概率生成函数。给定各区域的星源数，其通量标记也相互独立，故两个标记通量和独立。这里独立性不只来自协方差为零，更来自 Poisson 分类和标记独立的具体假设。
+
+</div>
+
+## 第二十五章　光子阶乘累积量与表面亮度涨落的尺度
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+面积一指标函数的任意正整数次幂积分都是一，标记矩为 $m_r=3^r$。源场平均 $J$ 的总体均值为 $2\cdot3=6$，方差 $2\cdot9=18$。计数的总体均值为 $4(6+1)=28$，方差
+
+$$
+\operatorname{Var}(C)=28+4^2\cdot18=316.
+$$
+
+二阶阶乘累积量为 $316-28=288$。三阶由定理25.2 得 $2\cdot27\cdot4^3=3456$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+不同曝光条件独立，因此原计数混合协方差仅来自共同源场，
+
+$$
+\operatorname{Cov}(C_1,C_2)=2\cdot5\cdot18=180.
+$$
+
+计数率之间的协方差是 $180/(2\cdot5)=18$。率差方差扣除了同一源场的共同涨落，仅剩条件光子项：
+
+$$
+\operatorname{Var}(Z_1-Z_2)=(6+1)(1/2+1/5)=49/10.
+$$
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+三响应函数乘积是三者共同交集的指标，积分为 $w$。固定星源通量二给 $m_3=8$，而曝光时间乘积是 $2\cdot3\cdot4=24$。因此三阶混合阶乘累积量为 $\lambda\cdot 8\cdot24\cdot w=192\lambda w$。若共同交集为空，则 $w=0$，该量为零。两两交集仍可产生非零二阶混合累积量，故三阶量为零也不意味着三通道全部独立。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+两个模型均有面积为一的指标响应，故 $\int f=\int f^2=1$。模型甲的平均通量为 $2\cdot2=4$，方差为 $2\cdot4=8$，方差均值比为二。模型乙的平均通量也是 $4\cdot1=4$，但方差为 $4\cdot1=4$，比值为一。因此平均亮度相同却有不同二阶涨落：更少但更亮的星源会带来较大的通量方差。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+条件模型给出
+
+$$
+\mathbb EJ=40/5-2=6,\qquad
+\operatorname{Var}(J)=(160-40)/5^2=24/5.
+$$
+
+方差均值比是 $(24/5)/6=4/5$。如果另一通道得到同样的比值且已知空间响应因子为 $1/4$，则由第25.4节公式可反推出其通量矩比
+
+$$
+m_2/m_1=(4/5)/(1/4)=16/5.
+$$
+
+这只是该响应和 Poisson 星源模型假设下的总体矩关系，不给出单个星源的通量值。
+
+</div>

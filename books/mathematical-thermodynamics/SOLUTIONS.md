@@ -895,3 +895,389 @@ $$
 等号仅在 $x=1$。对膨胀和压缩都一样：压缩时总功为负，但环境压强为压缩实际提供的那份参考功更大，留下的有用份额仍非负。这与 (16.3) 在 $\Delta U=0,\ S_{\mathrm{gen}}=0$ 且 $\Delta S=nR\log(V_f/V_i)$ 时完全一致。
 
 </div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+由 $\theta_i=4\bar x_i-1$，三个份额依次为 $1/2,1/4,1/4$，它们的重心正是题给组成。三相各自接触 $\ell=0$，所以总能量为零且达到全局下界。要用两相也得零，两个正份额点都必须各是其二次井的零点；但任意两个 $v_i$ 的线段不能包含这个重心，因为它在三角形内部而不在任一边上，故不能只用两相取得。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+令 $\delta=(-1,-1,-1,3)$。这四个量相加为零，按题给组成加权后也为零，故将权变为 $(1/4,1/4,1/4,1/4)+t\delta$ 保持原平均组成。前三项能量为 $1$、最后为 $0$ 时，能量变化为 $-3t$，应取 $t>0$；取 $t=1/4$ 可将前几相去掉而仍保持同一组成。若最后一项也是 $1$，任意许可的 $t$ 都不改总能量，因为变化仅是份额重新配给。此时同样可取 $t=1/4$ 删除冗余的正份额。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+沿切向 $e_i-x$，
+$$
+ Dg(x)[e_i-x]=2c\,x\cdot(e_i-x)=2c(x_i-|x|^2).
+$$
+所以 (17.2) 给 $\mu_i=g_0+2cx_i-c|x|^2$。对组分乘相应摩尔份额再求和，$\sum_i x_i\mu_i=g_0+2c|x|^2-c|x|^2=g(x)$，与广延性一致。沿单形切向求导已经包含了约束 $\sum_i x_i=1$，不能只取自由空间中的第 $i$ 个分量导数充作 $\mu_i$。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+在 $x\in[0,1]$ 取 $g_1(x)=(x-1/4)^2,\ g_2(x)=(x-3/4)^2$，共同水平切线是 $\ell=0$，分别在 $1/4,3/4$ 接触且始终位于两曲线之下。总组成取 $1/2$，两接触相等权混配的能量为零。若还可选择第三相 $g_3(x)=-1$，单独取第三相、组成 $1/2$，就能达到 $-1$。旧切线不再是所有候选相的全局下界，所以公切只对两个已画出的相成立，不是全局共存的证明。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+总组成等于零，任何正份额所对应的 $x$ 都必须是零，所以 $G(0)=g(0)=0$。若有限斜率直线从下方接触，它必须形如 $\ell(x)=a x$，在每个正 $x$ 上有 $a x\le-\sqrt x$，即 $a\le-1/\sqrt x$。当 $x\downarrow0$，后者无下界，矛盾。$x=0$ 是单形边界而非相对内点，正是命题反方向排除的情形；这里的支撑可以是竖直的，不一定能写成有限斜率的能量下界。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+有 $\sum_i u_i^2=2$，$\sum_i u_i^2/x_i=4/(1-\epsilon)$。故 (18.2) 的二阶型是
+$$
+ \kappa\left(\frac4{1-\epsilon}-5\right),
+$$
+在 $0<\epsilon<1/5$ 时严格为负，在 $\epsilon=1/5$ 时为零，其余较大 $\epsilon$ 下为正。等比例中心对所有切向都有 $(3-5/2)\kappa |u|^2=\kappa|u|^2/2$，此方向的值为 $\kappa>0$。所以远靠二元边的局部曲率下降，并不表示等比例的中心也在同一方向失稳。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+关于 $t=0$ 展开，熵部分为
+$$
+ (1/2+t)\log(1/2+t)+(1/2-t)\log(1/2-t)
+ =-\log2+2t^2+\frac43t^4+O(t^6).
+$$
+奇次项和由交换两个组分完全消去，四次系数也可直接从 $(x\log x)^{(4)}=2/x^3$ 得到。相互作用项是 $\chi(1/4-t^2)$，在 $\chi=2\kappa$ 时恰抵消二次项。因此能量相对中心的首项为 $4\kappa t^4/3>0$，中心仍是严格局部极小，只是不能用正二阶下界刻画。二元允许的方向只有 $(a,-a)$，从未出现三阶和不为零的情形。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+中心的切向 Hessian 为 $(3-29/10)\kappa|u|^2=\kappa|u|^2/10$，严格为正。三份富集配方等权混合保持中心总组成，能量相对均相低
+$$
+ g(v)-g(x^\circ)=\kappa\left(\frac{\log2}{3}-\frac{29}{120}\right)<0.
+$$
+例如由 $e^{7/10}>1+7/10+(7/10)^2/2+(7/10)^3/6>2$ 得 $\log2<7/10<29/40$。所以它确实是一份全局上更好的竞争方案；并不要求先知道真正共存相的组成。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+令 $\theta_i$ 为富含第 $i$ 个组分的相的份额。每个坐标的混配值为 $\bar x_i=1/6+\theta_i/2$，于是
+$$
+ (\theta_1,\theta_2,\theta_3)
+ =(2\cdot 5/12-1/3,\ 2/3-1/3,\ 1/2-1/3)
+ =(1/2,1/3,1/6).
+$$
+全部非负且和为一，证明这个配方可行。它只是给最小能量一个上界；若另有不同组成的若干相能更低，就不最优。第十七章的全局支撑平面才可把可行方案变成证书。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+线性函数的二阶导数为零，故不改变切向 Hessian；其加减也不改变函数是否凸。在任意指定重心的混配中，
+$$
+ \sum_j\theta_j\sum_i c_i x_i^{(j)}=\sum_i c_i\bar x_i,
+$$
+是与方案无关的常量，所以不改两方案的能量差。若把单相函数本身看作可自由改变全局组成的函数，中心却不一定仍是局部极小：当 $c_i\ne c_j$ 时，沿 $e_i-e_j$ 的新一阶导数是 $c_i-c_j\ne0$，可选反号方向降低能量。对此点要区分单相函数的未约束局部驻点与固定总组成的分相比较，后者中的所有线性项仍精确抵消。
+
+</div>
+
+## 第十九章
+
+[返回第十九章](19_relaxed_heat_capacity_and_constrained_schur_complement.md#习题)
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** 对内部坐标求导，有 $F_z=b\theta+kz$，所以 $z_*=-b\theta/k$。冻结时取 $z=0$，由 $-T_0F_{TT}$ 得 $C_{\mathrm{fr}}=c$。将平衡 $z_*$ 代回，多出的项为 $-b^2\theta^2/(2k)$，所以 $C_{\mathrm{rel}}=c+T_0b^2/k$。直接消元的增量与 (19.1) 一致，且 $z_*'(T_0)=-b/k$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 无约束时，容量增量除以 $T_0$ 为 $b_1^2/k_1+b_2^2/k_2$；固定总量时为 $(b_1-b_2)^2/(k_1+k_2)$。前者减去后者，通分得
+$$
+\frac{(k_2 b_1+k_1 b_2)^2}{k_1 k_2(k_1+k_2)}\ge0 .
+$$
+取等当且仅当 $b_1/k_1+b_2/k_2=0$，也就是无约束响应的两个坐标增量之和本来就是零。这时总量约束没有排掉最优方向。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** $K_0=I$ 时 (19.2) 右边是 $b_0$ 在允许子空间上正交投影的平方长度。三个投影依次为 $(0,0,0)$、$(1,0,0)$、$(1,2,0)$，所以容量增量依次为 $0,T_0,5T_0$。第一种允许内部改变第三坐标，但这一方向不和温度耦合，所以并没有增量。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** 以 $y$ 为变量时，链式法则给 $K'=R^{\mathsf T}KR$、$b'=R^{\mathsf T}b$。因 $R$ 可逆，$(K')^{-1}=R^{-1}K^{-1}R^{-\mathsf T}$，故
+$$
+(b')^{\mathsf T}(K')^{-1}b'
+=b^{\mathsf T}R R^{-1}K^{-1}R^{-\mathsf T}R^{\mathsf T}b
+=b^{\mathsf T}K^{-1}b.
+$$
+温度变化时固定 $y$ 等价于固定 $x$，所以冻结项也不变；同一物理操作没有因选坐标不同而改变。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 支路斜率为 $(-b_1/\delta,-b_2)^{\mathsf T}$，增量为 $T_0(b_1^2/\delta+b_2^2)$。若 $b_1=0$，变软方向没有被温度推到，斜率和增量均保持有限；若 $b_1\ne0$，第一分量斜率的模与增量都发散。当 $\delta=0$，$K$ 不再可逆，隐函数定理失去前提。此时由更高阶能量项决定分支或响应，不能在逆矩阵公式里直接除以零。
+
+</div>
+
+## 第二十章
+
+[返回第二十章](20_complex_heat_capacity_and_relaxation_spectrum.md#习题)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 变换后 $A=mk=\lambda$，$d=\sqrt m\,b$，所以
+$$
+C(\omega)=C_{\mathrm{fr}}+\frac{T_0b^2/k}{1+\mathrm i\omega/(mk)}.
+$$
+零频与高频的差为 $\Delta C=T_0b^2/k$，就是单坐标的静态 Schur 增量。损耗为 $\Delta C\,t/(1+t^2)$，其中 $t=\omega/(mk)$；其导数的符号随 $1-t^2$ 变化，因此峰在 $\omega=mk$，高度 $\Delta C/2$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 将两项分别按 (20.4) 代入，结果为
+$$
+C_{\mathrm{loss}}(1)=\left(\tfrac12+\tfrac4{17}\right)\Delta=\tfrac{25}{34}\Delta,\quad
+C_{\mathrm{loss}}(2)=\left(\tfrac25+\tfrac25\right)\Delta=\tfrac45\Delta,\quad
+C_{\mathrm{loss}}(4)=\tfrac{25}{34}\Delta .
+$$
+两个单项各在自己的衰减率处达到峰值，但另一项同时也随频率变化；两处各自的峰位上，总和都比中间的某一点小。要确定总峰，要对整个和作比较，而不是只看两个单项峰的位置。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** $A$ 是对角矩阵，$d=M^{1/2}b$ 的第二分量为零，故 (20.2) 中第二坐标不贡献任何项，改变它的衰减率不会改变 $C(\omega)$。但独立于温度驱动的第二坐标仍满足 $\dot x_2=-M_{22}K_{22}x_2$，非零初始扰动会指数衰减。看不到它不等于它没有动力学。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 写 $\theta=\operatorname{Re}(\Theta e^{\mathrm i\omega t})$，解 $\dot y=-mk\,y-\sqrt m\,b\theta$ 得 $\widehat y=-\sqrt m\,b\Theta/(mk+\mathrm i\omega)$。对时间求导，并作一次周期平均，得到
+$$
+\overline{\dot y^2}=\frac{\omega^2 m b^2\Theta^2}{2[(mk)^2+\omega^2]}.
+$$
+由 (20.2) 同一模型的损耗为 $C_{\mathrm{loss}}(\omega)=T_0 m b^2\omega/[(mk)^2+\omega^2]$，乘 $\omega\Theta^2/(2T_0)$ 正好与刚算出的平均耗散相同。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 逐项除以 $\omega$ 后积分，有
+$$
+\int_{\omega_1}^{\omega_2}C_{\mathrm{loss}}(\omega)\,\frac{d\omega}{\omega}
+=\sum_\lambda\Delta C_\lambda
+\left[\arctan(\omega_2/\lambda)-\arctan(\omega_1/\lambda)\right].
+$$
+括号在给定有限频带中严格小于 $\pi/2$；若温度耦合非零，则至少有一个正权重，所以总积分严格小于完整谱积分。谱段两端漏掉的是仍非负的贡献，不能在无外推或补测时用部分面积直接等同于冻结与放松容量之差。
+
+</div>
+
+## 第二十一章
+
+[返回第二十一章](21_capillary_chemical_shift_and_critical_droplet.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 机械平衡要求 $p_\ell-p_v=2\sigma/R=3/50$，而两线性支路的差为 $9(\mu-\mu_0)$，故 $\mu-\mu_0=1/150$。于是蒸气压增量为 $1/150$，液体压增量为 $10/150=1/15$。两者相减恰为 $9/150=3/50$；蒸气压升高，并没有和液压同幅升高。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 设 $w=2\sigma/R$ 和 $t=\mu_R-\mu_0$，则 $w=At+Bt^2/2+O(t^3)$。由 $A>0$ 得 $t=w/A+O(w^2)$，代到二次项中再解一次，
+$$
+t=\frac{w}{A}-\frac{B}{2A^3}w^2+O(w^3)
+=\frac{2\sigma}{AR}-\frac{2B\sigma^2}{A^3R^2}+O(R^{-3}).
+$$
+所以 $B>0$ 时修正往下、$B<0$ 时往上，$B=0$ 时这一阶修正为零；这里的 $B$ 是两支路压强二阶导数的差，而不是任一相单独的压缩性。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 除去 $R=0$ 后，$\Omega=0$ 等价于 $\sigma-\Delta p R/3=0$，故 $R_0=3\sigma/\Delta p=\tfrac32 R_*$。在 $R_*<R<R_0$，自由能相对于全蒸气仍正，但 $\Omega'(R)=4\pi R(2\sigma-\Delta p R)<0$；由于系统已经站在能垒右侧，进一步增大半径是下降方向。这和比较当前位置是否已经低于全蒸气是两个问题。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** $\cos\theta$ 是一阶球谐，本征值为 $2$，故 (21.6) 给零。$(3\cos^2\theta-1)/2$ 是二阶轴对称球谐，本征值为 $6$；其单位球面平方积分为
+$$
+2\pi\int_{-1}^1 \left(\frac{3z^2-1}{2}\right)^2\,dz=\frac{4\pi}{5}.
+$$
+所以二阶变分为 $\sigma(6-2)4\pi/5=16\pi\sigma/5>0$。两种形变在一阶都不改变体积，但平移自由度与真正拉长成椭球的方向，具有不同的二阶代价。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 令 $C=(36\pi)^{1/3}$。等滴的总面积是 $k\,C(v/k)^{2/3}=k^{1/3}Cv^{2/3}$，为单滴的 $k^{1/3}$ 倍。若各滴体积为 $v_i$，记 $w_i=v_i/v$，则 $0\le w_i\le1$、$\sum_iw_i=1$，所以 $\sum_i w_i^{2/3}\ge\sum_iw_i=1$。乘 $Cv^{2/3}$ 即得所需不等式；只要有两份以上非零，就严格大于单滴面积。结论只比较这类球滴的面积，没有把位置熵或动力过程算进去。
+
+</div>
+
+## 第二十二章
+
+[返回第二十二章](22_finite_vapor_reservoir_and_droplet_thresholds.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 有 $f_v''(n)=k_BT/n$，故
+$$
+G''(v)=\frac{(n_\ell-n_v(v))^2 k_BT}{(\mathcal V-v)n_v(v)},\qquad
+K=\frac{(n_\ell-n_0)^2 k_BT}{\mathcal V n_0}.
+$$
+若粗略把剩余蒸气仍放满 $\mathcal V$，其密度变成 $(N-n_\ell v)/\mathcal V$，蒸气能对 $v$ 的导数只给 $-n_\ell\mu_v$，漏掉了 (22.1) 推出的 $+p_v$：这是容积少掉一份的贡献。该近似的 $K$ 也会误用 $n_\ell^2$ 代替 $(n_\ell-n_0)^2$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** $v_c=1$，所以 $D_{\rm loc}=4$；$v_{\rm eq}=3^{3/4}$，所以 $D_{\rm eq}=2\cdot 3^{3/4}\approx4.5590$。由于 $4<9/2<2\cdot3^{3/4}$（后一个不等式可把正数除以二再取四次方验证），有一个局部稳定液滴，另有一个较小的极大点；但大的局部最小仍具有正的自由能差，不能赢过全蒸气。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 把 $b v^{-1/3}+Kv-D$ 视为 $v,K$ 的函数，在 $(v_0,0)$ 的 $v$ 偏导是 $-D/(3v_0)$，不为零；$K$ 偏导是 $v_0$。由隐函数定理，局部分支的导数是 $3v_0^2/D$，于是
+$$
+v_-(K)=v_0+\frac{3v_0^2}{D}K+O(K^2).
+$$
+根仍在随 $K\downarrow0$ 发散的 $v_c$ 左侧，故确是小体积分支。$K>0$ 的耗竭抵消部分凝结驱动力；要再次达到边际平衡，表面项必须比原来更小，也就是把临界核的体积稍向上推。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 记 $c_2=g''(v_c)=4K/(3v_c)>0$，令 $h=\sqrt{2\eta/c_2}$。在 $v=v_c+t$ 展开 $g(v)=D_{\rm loc}+c_2t^2/2+O(t^3)$，两根于是有 $t_\pm=\pm h+O(h^2)$：令 $t=h z$，在 $h=0$ 时满足 $z^2=1$，这两个根在缩放方程中都是简单根。对于新 $D$，积分 $\mathcal F_D'(v)=g(v)-D$ 给
+$$
+\mathcal F_D(v_c+t)-\mathcal F_D(v_c)=-\eta t+\tfrac{c_2}{6}t^3+O(t^4).
+$$
+代入两根并相减，小根极大值减大根极小值为
+$$
+\frac43\eta h+O(h^4)
+=\frac43\sqrt{\frac{2}{c_2}}\,\eta^{3/2}+O(\eta^2).
+$$
+这个正量不是从 $v=0$ 出发需要爬过的整段能垒，而是刚出现的两个驻点之间的能差。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 正驻点满足 $D=\alpha S_d v^{\alpha-1}+Kv$。在它还是全蒸气等能点时，代入能量得 $(1-\alpha)S_d v^\alpha=Kv^2/2$，即 $Kv=2(1-\alpha)S_d v^{\alpha-1}$。其二阶导数为 $K-\alpha(1-\alpha)S_d v^{\alpha-2}=(1-\alpha/2)K>0$，所以所选的确是局部极小点。比例为
+$$
+\frac{Kv}{D}=\frac{2(1-\alpha)}{2-\alpha}=\frac{2}{d+1}.
+$$
+同时 $v^{2-\alpha}=2(1-\alpha)S_d/K$，若 $S_d$ 固定且 $K$ 与 $\mathcal V^{-1}$ 成正比，则 $v$ 与 $\mathcal V^{d/(d+1)}$ 成正比。在 $d=3$ 时分别给出 $1/2$ 和 $3/4$，与正文一致。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章](23_spherical_cap_young_balance_and_heterogeneous_barrier.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** $\chi=\cos60^\circ=1/2$，所以 $H(\chi)=(1/2)^2(5/2)=5/8$，$\omega=5/32$。临界曲率半径和平面外的自由球一样，故球冠在该曲率下的体积比与能垒比都为 $5/32$。接触圆半径为 $R\sqrt{1-\chi^2}=R\sqrt3/2$，所以第三个比例是 $\sqrt3/2$，不是用体积比开三次根。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 两块壁面对的是同一个 $D$ 和 $\sigma$，临界曲率半径均为 $2\sigma/D$。两参数给出的形状系数分别为 $1/2$、$5/32$，所以第二块壁面的临界体积和能垒都是第一块的 $(5/32)/(1/2)=5/16$。第二块壁面上更易润湿，但形成临界核并不意味着它的球面更弯；减少的是同一支撑球上留下的那块球冠。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** $dc/d\theta=-\sin\theta$、$d^2c/d\theta^2=-\cos\theta$。用二阶链式法则，因 $E_c(\chi)=0$，在 $\theta=\theta_Y$ 只剩
+$$
+\frac{d^2 E}{d\theta^2}\bigg|_{\theta_Y}
+=E_{cc}(\chi)\sin^2\theta_Y
+=\frac{2\pi\sigma R(\chi)^2}{2+\chi}(1-\chi^2)>0 .
+$$
+与以 $c$ 为坐标的答案只相差非零的坐标变换平方；在端点 $\theta=0,\pi$，这个因子为零，不能未经检查照搬同一非退化论证。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** $\theta\downarrow0$ 时，$1-\cos\theta=\theta^2/2+O(\theta^4)$，$2+\cos\theta=3+O(\theta^2)$，故 $\omega=3\theta^4/16+O(\theta^6)$。又 $H(x)+H(-x)=4$，因此 $1-\omega(\cos\theta)=\omega(-\cos\theta)=\omega(\cos(\pi-\theta))$。在 $\theta\uparrow\pi$ 即得 $1-\omega=3(\pi-\theta)^4/16+O((\pi-\theta)^6)$。两端的首项都是四次，不是对角度线性开合。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 由 (23.6)，第二十二章的表面系数 $S$ 变成 $S\omega^{1/3}$，所以 $b=2S/3$ 也乘 $\omega^{1/3}$。固定 $K$ 时 $v_{\rm eq}=(b/K)^{3/4}$，故新等能体积乘 $\omega^{1/4}$；$D_{\rm eq}=2Kv_{\rm eq}$ 给同样的比例。这是在固定粒子库的耗竭下比较选出来的体积，不是先固定一个曲率半径再把自由球裁成球冠，后者才会直接乘 $\omega$。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章](24_contact_line_tension_and_droplet_detachment_thresholds.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** $B_\chi'(\chi)=-A(\chi)\ne0$，所以 (24.2) 的较大根近 $\chi$ 的反解为
+$$
+c_+-\chi=-\frac{\lambda}{A(\chi)}+O(\lambda^2)
+       =-\frac{\tau}{\sigma R_v A(\chi)}+O(R_v^{-2}).
+$$
+角度是反余弦，故 $\theta_+-\theta_Y=\tau/[\sigma R_v A(\chi)\sqrt{1-\chi^2}]+O(R_v^{-2})>0$ 对充分大的液滴成立。$A(\chi)$ 只由壁面的 Young 角确定，所以固定其它参数时首阶不足随体积的负三分之一次幂消失。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 在 $c=-1+\epsilon$，$H(c)=4-3\epsilon^2+\epsilon^3$，故 $R/R_v=1+O(\epsilon^2)$。因此 $A(c)=\sqrt{2\epsilon}+O(\epsilon^{3/2})$。不用线张力时，(23.3) 的固定体积面积导数在该端点有界，所以表面能改变是 $O(\epsilon)$。合起来
+$$
+e_\lambda(c)-e_\lambda(-1)=\frac{\lambda}{2}\sqrt{2\epsilon}+O(\epsilon).
+$$
+对固定正 $\lambda$，首项占优，给局部极小。它只比较某个很小的邻域；有限接触的另一个极小点仍可在更远处拥有较低的能量。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 代入 $U(-1/2)=-1/2+(3/4)(3/2)=5/8$，而 $U(c)=\chi$ 的解唯一，这就是 $c_{\rm loc}$。此处 $H=(3/2)^3=27/8$，于是 $A=2^{2/3}/\sqrt3$，所以
+$$
+\lambda_{\rm loc}=(5/8+1/2)\frac{2^{2/3}}{\sqrt3}
+=\frac{9}{8}\frac{2^{2/3}}{\sqrt3}.
+$$
+它不是全局阈值：到这里内点的极小与极大已经合并，而定理 24.2 给出的等能交叉发生在严格更小的 $\lambda$。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 中性壁半球有 $R/R_v=A(0)=2^{1/3}$，且零线能下界面能比为 $2^{-1/3}$。保留半球形状时，等能条件为
+$$
+2^{-1/3}+\tfrac12\lambda\,2^{1/3}=1,
+\qquad \lambda_{\rm trial}=2^{2/3}-2^{1/3}>0 .
+$$
+在这个线能值和 $c=0$ 处，(24.1) 的导数严格为正；把 $c$ 稍微往负方向移即可继续降低能量，得到比无接触球更省能的球冠。因此全局等能尚未到达，$\lambda_{\rm eq}>\lambda_{\rm trial}$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 固定 $\sigma,\chi$ 时，两个无量纲阈值由同一个固定的曲线 $B_\chi$ 和能量比确定，不随 $\tau$ 改变。式 (24.4) 中两体积阈值均与 $\tau^3$ 成正比，故翻倍后都乘 $8$。比值为
+$$
+\frac{v_{\rm eq}}{v_{\rm loc}}
+=\left(\frac{\lambda_{\rm loc}}{\lambda_{\rm eq}}\right)^3>1 .
+$$
+它只依赖给定的 Young 角；局部附着与全局偏好在不同的液滴尺寸上发生，在此模型中不会被同时翻倍的线能合并成同一个阈值。
+
+</div>

@@ -1174,3 +1174,425 @@ $$
 所以整个行程并无能量相对误差 $O(\varepsilon)$ 的估计；终点能量回来，是频率和近似守恒的作用量在终点同时回到初值附近。
 
 </div>
+
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**习题 19.1 解。** 共用频率 $\omega$ 时，两段恰是同一组常系数流的不同时间；用正弦、余弦和角公式相乘，得到 $P=M(\omega,\tau_1+\tau_2)$，相位为 $\alpha+\beta$。若其为 $m\pi$，正弦为零、余弦为 $(-1)^m$，故 $P=(-1)^m I$。这属于定理 19.1 的重根而无非零幂零项的情况，不会有线性增长。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**习题 19.2 解。** 两段均转四分之一圈，一周期矩阵为 $P=-\operatorname{diag}(1/2,2)$，周期 $T=3\pi/4$。增长轴为 $x=0$，物理时间的指数为 $\log2/T=4\log2/(3\pi)$。每回到周期起点，频率已降回一且位移为零，能量为速度平方的一半，所以每周期乘四。升频时状态为 $(p,0)$，频率平方由一变四，式（19.2）给增加 $3p^2/2$；降频时 $x=0$，不改变能量，因而能量增加全部发生在升频的一瞬间。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**习题 19.3 解。** 同相位时
+$$
+\tau_P=1-\frac{2+\eta+\eta^{-1}}2\sin^2\alpha .
+$$
+它至多是一，所以双曲只可能为 $\tau_P<-1$，即
+$$
+\sin^2\alpha>\frac{4}{2+\eta+\eta^{-1}}=\frac{4\eta}{(\eta+1)^2}.
+$$
+$\eta>1$ 时这一阈值严格小于一，而在 $\alpha=\pi/2$ 左边读数正好是一，由连续性它附近有一段严格开不稳定区间。$\eta=1$ 只会使阈值退到一，没有这一段开区间。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**习题 19.4 解。** 写两段矩阵并相乘，
+$$
+P=
+\begin{pmatrix}3/5&2/5\\-8/5&3/5\end{pmatrix}
+\begin{pmatrix}0&1\\-1&0\end{pmatrix}
+=\begin{pmatrix}-2/5&3/5\\-3/5&-8/5\end{pmatrix}.
+$$
+迹为 $-2$、行列式为一，故两个根都是 $-1$；但是 $N=P+I=(3/5)\begin{pmatrix}1&1\\-1&-1\end{pmatrix}$ 非零且 $N^2=0$。取 $v=(1,0)^{\mathsf T}$，则 $Nv=(3/5,-3/5)^{\mathsf T}\ne0$。由 $P^n v=(-1)^n(v-nNv)$，其端点范数按 $n$ 线性增长。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**习题 19.5 解。** 令 $d=-1-\tau_P>0$，用欧氏算子范数时，任一二维矩阵 $B$ 有 $|\operatorname{tr}B|/2\le\|B\|$。若近似系数与原系数的积分差小于 $d e^{-CT}$（$C$ 按（19.3）统一控制二者），就有两块半迹的差小于 $d$，故新的半迹仍严格小于 $-1$，因行列式仍为一而保持双曲。若原先 $\tau_P=-1$，距离分界的余量就是零；这样的连续性界只能将新半迹限制在 $-1$ 附近，不能选出它在哪一侧。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**习题 20.1 解。** 此时频率常数为 $\sqrt{1+\epsilon\delta}$，故一周期矩阵是 $M(\sqrt{1+\epsilon\delta},\pi)$。其乘子为 $e^{\pm i\pi\sqrt{1+\epsilon\delta}}$，所有解有界。若 $\delta\ne0$ 且 $\epsilon>0$ 充分小，频率在一附近却不等于一，因此两乘子不同且为非实共轭，和定理 20.2 的严格带外判定一致。当 $\delta=0$，精确矩阵是 $-I$，没有线性增长；靠这个特殊点不能推断其他一阶分界点都如此。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**习题 20.2 解。** $H=-(\pi q/2)\begin{pmatrix}0&1\\1&0\end{pmatrix}$，故 $(1,-1)^{\mathsf T}$ 对应 $\pi q/2$，$(1,1)^{\mathsf T}$ 对应 $-\pi q/2$。小 $\epsilon$ 时增长特征向量趋于前者，而按 $s$ 计的增长指数为 $\epsilon q/2+O(\epsilon^2)$，因为每圈时间为 $\pi$。若 $q<0$，两个特征值交换，增长轴趋于 $(1,1)^{\mathsf T}$；指数首项变为 $\epsilon |q|/2$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**习题 20.3 解。** 令原方程的基本矩阵为 $\Phi(s)$，归一 $\Phi(0)=I$。由系数的周期性与解的唯一性，$\Phi(s+\pi)=\Phi(s)\Phi(\pi)$。将起点移到 $s_0=\varphi/2$ 的一周期矩阵为
+$$
+\Phi(s_0+\pi)\Phi(s_0)^{-1}
+=\Phi(s_0)\Phi(\pi)\Phi(s_0)^{-1}.
+$$
+从该起点以原尺度重新数时间，就把余弦相位改成 $\varphi$。这两个一周期矩阵共轭，所以特征值及是否具有非平凡 Jordan 项都不变，尽管在初始坐标里写出的增长方向可以转动。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**习题 20.4 解。** 写 $\Omega/(2\omega_0)=1+\epsilon\eta/(2\omega_0)$，则缩放后的失谐首项为 $\delta=-\eta/\omega_0$，周期幅度首项为 $q_0$。所以严格带内条件为 $|\eta|<\omega_0|q_0|$；若严格反过来，则在带外。在带内，时间尺度因子 $ds/dt=\Omega/2=\omega_0+O(\epsilon)$，故增长指数为
+$$
+\gamma_t=\frac{\epsilon}{2}\sqrt{\omega_0^2q_0^2-\eta^2}+O(\epsilon^2).
+$$
+这是一阶的严格区间判定；若 $|\eta|=\omega_0|q_0|$，该估计不决定边界类型。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**习题 20.5 解。** 指数矩阵的生成元 $B_\pm=\epsilon H_0+\epsilon^2J_\pm$ 的迹为零，故 $\det(-\exp B_\pm)=\exp(\operatorname{tr}B_\pm)=1$；指数的 Taylor 式给 $-P_\pm=I+\epsilon H_0+O(\epsilon^2)$。但是
+$$
+B_\pm^2=\pm\epsilon^3 I.
+$$
+$B_+$ 的特征值为 $\pm\epsilon^{3/2}$，故 $P_+$ 的两根模分别为 $e^{\epsilon^{3/2}},e^{-\epsilon^{3/2}}$，是双曲型。$B_-$ 的特征值为 $\pm i\epsilon^{3/2}$，充分小的正 $\epsilon$ 下指数给出不实的共轭单位根，$P_-$ 是椭圆型。这里用相同的一阶幂零项，却由第二阶扰动的符号给出了两种结果；所以在共振的一阶分界上必须追踪更高阶的贡献。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+取两条初始状态构成单位阵的解，写 $W(t)=x_1x_2'-x_2x_1'$。求导后只余 $x_1x_2''-x_2x_1''$，刚度项抵消，阻尼项是 $-2\gamma W$。所以 $W(T)=e^{-2G}W(0)=e^{-2G}$，另一方面这恰是 $\det M_x$。若 $G=-1/3$，两个乘子模的乘积为 $e^{2/3}$，故较大的模至少是 $e^{1/3}>1$。这是每周期起码的谱增长，不要求知道刚度如何变化。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+换成 $y$ 后刚度恰为零，通解为 $y=A+Bt$，于是
+$$
+x(t)=(A+Bt)e^{-\gamma t}.
+$$
+对任何 $T>0$，$M_y=\begin{pmatrix}1&T\\0&1\end{pmatrix}$，有一维特征空间和 Jordan 块。原方程的乘子都为 $e^{-\gamma T}<1$；连续解中最多多出一个 $t$ 因子。比如对 $t\ge0$，$(1+t)e^{-\gamma t}$ 可被某常数乘 $e^{-\gamma t/2}$ 控制，所以状态仍指数衰减。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+两个段落长度是 $\pi/2$ 与 $\pi/4$，故 $T=3\pi/4$。去阻尼矩阵的乘子是 $-1/2,-2$，由 $e^{-\gamma T}2=1$ 得临界 $\gamma=4\log2/(3\pi)$。此时统一缩放因子为 $1/2$，原乘子是 $-1/4,-1$。后者只每周期反号，不是指数衰减；前者有严格的幅度损失。二者相异，所以临界处没有 Jordan 块。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+按选定刚度，(21.1) 的系数为常量 $\Omega_0^2$，故 $T=2\pi/\nu$ 时的去阻尼乘子为 $e^{\pm i\Omega_0T}$。积分余弦项一周为零，$G=\gamma_0T$，所以物理乘子为 $e^{-\gamma_0T\pm i\Omega_0T}$。当 $\gamma_0>0$ 时全衰减，$\gamma_0=0$ 时全有界（即使两乘子合并也只是旋转到 $\pm I$），$\gamma_0<0$ 时有增长，实际上每个非零实解的周期状态都随 $e^{-\gamma_0T}$ 的幂增长，至多乘一个有界且逆也有界的周期旋转因子。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+$I$ 和 $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ 都有行列式一、迹二；前者的幂全是 $I$，后者的第 $k$ 次幂右上角为 $k$。$G=0$ 时指数缩放未改变这种区别；固定 $G>0$ 时两者的幂再乘 $e^{-kG}$（固定相似变换只改变范数常数），就都指数衰减。后一个仍可能有短时间的剪切放大，但不决定长期的 Floquet 稳定性。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+$\delta=0$ 使 $d=0$，所以增长的一阶条件为 $|q|/(4\omega_0)>g$，临界 $|q|=4\omega_0g$。题给值有 $a=(6/5)/8=3/20$，$g=2/20$，故 $\Gamma_{\max}(\epsilon)=\epsilon/20+o(\epsilon)$。这个结果刻画小 $\epsilon$ 的增长率，并不等于有限调制幅度下的精确乘子对数。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+$a=1$，严格增长条件为 $(\delta/2)^2<1-9/16=7/16$，也就是 $|\delta|<\sqrt7/2$。当 $\delta=1$，$d=1/2$，增长率为 $\epsilon(\sqrt3/2-3/4)+o(\epsilon)>0$。当 $\delta=2$，$d=1$，无阻尼一阶特征值合并，但物理指数为 $-3\epsilon/4+o(\epsilon)$，故小幅度下严格衰减。这里无阻尼根合并的边界不是耗散和泵入相抵的边界。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+该例 $a=d=1$，慢矩阵为 $\begin{pmatrix}0&-2\\0&0\end{pmatrix}$。两个特征值都为零，且矩阵本身不是零。有限 $\epsilon$ 时高阶修正可能移动这对根，不能从一阶特征值为零推得真实周期矩阵为 $\pm I$。若 $g>0$，去阻尼的指数为 $o(\epsilon)$，而阻尼恰减 $\epsilon g$，故仍衰减；若 $g=0$，这一项也没有了，需要算更高阶才知道是有界、临界或增长。这个限制是对一阶判据而言，不是说给定方程无法另行分析。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+相位改变等价于把未改相位的系数的时间原点移到 $t_0=\phi/(2\Omega)$。设 $\Phi(t)$ 为原状态从零出发的基本矩阵，$T=\pi/\Omega$。系数周期性和解的唯一性给 $\Phi(t+T)=\Phi(t)\Phi(T)$。从 $t_0$ 出发的一周期矩阵于是为
+$$
+\Phi(t_0+T)\Phi(t_0)^{-1}
+=\Phi(t_0)\Phi(T)\Phi(t_0)^{-1}.
+$$
+它与原矩阵相似，两个精确乘子都不变。随之改变的是在新时刻测到的特征向量，也就是增长模对新的初相的要求。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+$d=0$ 时，(22.3) 的非对角元都为 $-a$。特征向量 $(1,-1)^{\mathsf T}$ 的慢率为 $+a$，$(1,1)^{\mathsf T}$ 的慢率为 $-a$。因 $R(0)=I$，前者在领先阶给 $y_\tau/y=-1$，后者为 $+1$。由 $x_t=\Omega y_\tau-\epsilon g y$ 在 $t=0$ 换回物理状态，速位比分别趋于 $-\omega_0$ 与 $+\omega_0$。两个一阶根相异，故小 $\epsilon$ 的实际 Floquet 特征线趋于这两条线；阻尼使两指数分别为 $\epsilon(a-g)+o(\epsilon)$ 与 $-\epsilon(a+g)+o(\epsilon)$。初态可含两种相位，甚至恰在实际衰减线上而不含增长分量，所以谱增长不能解释成每个初相都纯沿增长模演化。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1** $\nu=\sqrt{9-5}=2$，$\omega_+=5,\omega_-=1$。由 $A_++A_-=1$、$5A_++A_-=0$，得 $A_+=-1/4,A_-=5/4$。模态能量给
+$$
+ E=2\left(5\cdot\frac1{16}-\frac{25}{16}\right)=-\frac52,
+$$
+与初态的倒置势能相同。另一方面 $z'(0)+i\Omega z(0)=3i$，而 $|z(0)|=1$，代入 (23.4) 得 $P=(9+4)/2=13/2>0$。两个守恒量的符号确实不同。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2** 临界时 $w''=0$。由 $w(0)=0,w'(0)=1$ 得 $w=t$，所以 $z(t)=te^{-i\Omega t}$、$|z(t)|=|t|$。又 $z'(t)=(1-i\Omega t)e^{-i\Omega t}$，故 $|\dot z|^2-\kappa|z|^2=1+\Omega^2 t^2-\kappa t^2=1$，原能量一直为 $1/2$。频率共合时有额外的乘 $t$ 的解；任意缩小这条解的初值，仍能在足够长时间后离开固定小邻域。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3** 当 $\sigma=\sqrt{\kappa-\Omega^2}$，由 $z=e^{(\sigma-i\Omega)t}$ 得 $|z'|^2=(\sigma^2+\Omega^2)|z|^2=\kappa|z|^2$，故 $E=0$，而半径随 $e^{\sigma t}$ 增长。能量是动能与倒置势能的相减；在这条轨道上两者大小同步增长并相消。因此守恒值为零并不控制位置或速度的大小。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4** 实形式为 $L=x\dot y-y\dot x+\Omega(x^2+y^2)$。由 $\ddot x=2\Omega\dot y+\kappa x$、$\ddot y=-2\Omega\dot x+\kappa y$，
+$$
+ \frac{d}{dt}(x\dot y-y\dot x)=x\ddot y-y\ddot x
+       =-2\Omega(x\dot x+y\dot y).
+$$
+这与 $\Omega|q|^2$ 的导数抵消。对频率 $\omega$ 的纯圆模，$\operatorname{Im}(\overline z z')=-\omega|z|^2$，故 $L=(\Omega-\omega)|z|^2$。快模为 $-\nu|A_+|^2<0$，慢模为 $\nu|A_-|^2>0$。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5** 若有周期 $T>0$，比较 $z(t+T)$ 与 $z(t)$。不同频率的两个指数函数线性无关（在 $t=0$ 对原函数和导数同时列式即可），且两振幅非零，故 $e^{-i\omega_+T}=e^{-i\omega_-T}=1$。因此频率比为整数比。若 $\omega_+/\omega_-=p/q$ 且 $p,q$ 互素，最小共同整圈数就是 $(p,q)$，对应 $T=2\pi p/\omega_+=2\pi q/\omega_-$。取 $\Omega=2,\kappa=1$，频率比 $(2+\sqrt3)/(2-\sqrt3)=7+4\sqrt3$ 无理，只要两模都非零，解有界却没有正周期。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** $\nu=2,\omega_-=1,\omega_+=5$。代入 (24.3)，得
+$$
+ \lambda_{\mathrm{slow}}=-i+\tfrac14d+O(d^2),\qquad
+ \lambda_{\mathrm{fast}}=-5i-\tfrac54d+O(d^2).
+$$
+慢模的实部对小正 $d$ 为正，对应原来的负能量圆模放大；快模则衰减。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 判别式为 $(d+2i\Omega)^2+4\kappa=d^2+4i\Omega d$。对小正 $d$，取实部为正的平方根有
+$$
+ \sqrt{d^2+4i\Omega d}=(1+i)\sqrt{2\Omega d}+O(d^{3/2}).
+$$
+所以增长根的实部是 $\sqrt{\Omega d/2}-d/2+O(d^{3/2})$，首阶为 $\sqrt{\Omega d/2}$。$d=0$ 时两根合并成重根，简单根求导用到的分母为零；平方根分裂而非一次漂移正是由此产生。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 两条线性方程的特征矩阵是
+$$
+ \begin{pmatrix}
+ \lambda^2+d_1\lambda-\kappa & -2\Omega\lambda\\
+ 2\Omega\lambda & \lambda^2+d_2\lambda-\kappa
+ \end{pmatrix}.
+$$
+行列式为 $(\lambda^2-\kappa)^2+(d_1+d_2)\lambda(\lambda^2-\kappa)+(d_1d_2+4\Omega^2)\lambda^2$。由 $\lambda^3$ 系数，四根实部的和为 $-(d_1+d_2)<0$。定理 24.3 已证明有两个实部正、两个实部负；负和只表示负实部的总绝对量盖过正实部总量，不要求每一根都衰减。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 在复化状态上定义 $E_+=\tfrac12(|\dot q|^2+k|q|^2)$，计算导数时取内积的实部，斜对称 $J$ 项仍不贡献，故 $\dot E_+=-\dot q^*D\dot q$。若 $q=e^{\lambda t}u$、$u\ne0$ 是某个模，则
+$$
+ 2\operatorname{Re}\lambda\,E_+(t)
+   =-|\lambda|^2e^{2\operatorname{Re}\lambda t}u^*Du .
+$$
+$\lambda=0$ 不可能，因为它给出 $ku=0$。又 $D$ 正定且 $E_+(t)>0$，所以上式右边严格负，推出 $\operatorname{Re}\lambda<0$。倒置势模型没有这一正定性。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 两个矩阵的迹都是 $2$，由 (24.6)，从慢根出发，对 $\varepsilon$ 的共同首阶漂移为 $\omega_-/(2\nu)$，向右。可是 $\det D_1=0$、$\det D_2=1$。替换为 $\varepsilon D_i$ 后，第二个四次式比第一个多 $\varepsilon^2\lambda^2$，故对 $\varepsilon>0$ 二者是不同的首一多项式，根的多重集合不可能相同。事实上若一根共用，作差会要求 $\lambda=0$，而任一多项式的常数项都是 $\kappa^2>0$，两式没有共同根。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 球面度量给 $T=(\dot\theta^2+\sin^2\theta\,\dot\phi^2)/2$，势能是 $\cos\theta$。故 $p_\theta=\dot\theta$、$p_\phi=\sin^2\theta\,\dot\phi$，Legendre 变换得到 (25.1)。同时 $q_1=\sin\theta\cos\phi$、$q_2=\sin\theta\sin\phi$，直接计算 $q_1\dot q_2-q_2\dot q_1=\sin^2\theta\,\dot\phi$。左边是在整个球面切丛上定义的竖直角动量，不需要选经度；在极点它为零，尽管 $\phi$ 在那里没有定义。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 当 $x_*=-1/2$，(25.2) 得 $j^2=(3/4)^2/(1/2)=9/8$，所以 $j=3/(2\sqrt2)$、$E_*=1/4$。式 (25.5) 给 $\omega_{\rm nut}=\sqrt{7/2}$、$\omega_\phi=\sqrt2$。小振动周期趋向 $2\pi/\sqrt{7/2}$，乘绕轴角速度得到转角趋向 $4\pi/\sqrt7$。它不是两个整数频率之前默认的整圈。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 令 $x=-1+\delta$，$0<\delta\ll1$。明写 $j^2=(2\delta-\delta^2)^2/(1-\delta)=4\delta^2+O(\delta^4)$，所以 $\delta=|j|/2+O(|j|^3)$。能量公式展开为 $E_*=-1+2\delta+O(\delta^2)$，故 $E_*=-1+|j|+O(j^2)$。它是可达能量的下边界在向下静止状态附近的形状，不是向上直立状态 $(0,1)$ 的内部奇点。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** $P(x)$ 只依赖 $j^2$，故转向点、周期 $T$ 和作用量 $I$ 对 $j\mapsto-j$ 不变。但 $\Delta\phi$ 的积分外面带一个 $j$，所以方位转角取相反号；在 $j>0$ 时它严格正。在固定能量下，(25.4) 因而给 $\partial_j I=-\Delta\phi/(2\pi)<0$，只要仍在正则可达区间。这说明两种相反绕向可以共享一个经向作用量值，并不意味着该值对正角动量单调增加。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 南端写 $x=-1+\delta_-$，则 $P=4(E+1)\delta_- - j^2+O(\delta_-^2)$，因而 $x_-+1=j^2/[4(E+1)]+O(j^4)$。另一端写 $x=E-\delta_+$，得 $P=2(1-E^2)\delta_+-j^2+O(\delta_+^2)$，所以 $E-x_+=j^2/[2(1-E^2)]+O(j^4)$。两次展开用的是 $j=0$ 时的简单根。$x_+$ 靠近非极点 $E$，其中 $1-x^2$ 保持正下界；南端却离极点只有 $j^2$ 的量级，转角积分中的额外 $(1-x^2)^{-1}$ 可抵消积分外的小 $j$，留下有限的符号敏感贡献。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 写 $q=(u-v)/\sqrt2$、$p=(u+v)/\sqrt2$，逐分量算得 $dq_i\wedge dp_i=du_i\wedge dv_i$，故变换正则。两个函数 $K_1=u\cdot v$、$K_2=u_1v_2-u_2v_1$ 生成的线性流分别为
+$$
+(\dot u,\dot v)=(u,-v),\qquad
+(\dot u,\dot v)=(R_{\pi/2}u,R_{\pi/2}v),
+$$
+其中 $R_{\pi/2}$ 是逆时针转 $90$ 度的线性算子。在第二个流下内积 $K_1$ 不变，故 Poisson 括号为零；也可见第一流的两个互逆伸缩保留 $K_2$。$K_2$ 是角动量 $J$ 在这些坐标里的式子，生成全局转动圈。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 在主积分取 $s=j^2(1+t^2)$、$t\geq0$，则
+$$
+j\int_{j^2}^{s_0}\frac{ds}{s\sqrt{s-j^2}}
+=2\,\operatorname{sgn}(j)\int_0^{\sqrt{s_0-j^2}/|j|}
+                 \frac{dt}{1+t^2}
+=2\,\operatorname{sgn}(j)\arctan\left(\frac{\sqrt{s_0-j^2}}{|j|}\right).
+$$
+在北极取 $E=1$ 时，$U(\delta)=2\delta^2(2-\delta)$，线性首项消失。此时最近距离由 $\delta^2$ 与 $j^2$ 平衡，换元的导数在极点趋零；原来按 $E-1$ 固定正数给出的误差界不统一，不能直接套两处极点各半圈的证明。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 反向输送把 (26.2) 取逆，得 $\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)$。同向绕两次则平方，得 $\left(\begin{smallmatrix}1&-2\\0&1\end{smallmatrix}\right)$，即 $\alpha$ 不变、$\beta_+\mapsto\beta_+-2\alpha$。作用量是正则一形式的归一化圈积分，线性作用于同调类，所以经向标签由 $I$ 变为 $I-2j$。这是比较同一个环面上两套圈的标号，不是给同一摆动增加两次真的绕轴运动。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 轴两侧的 $I$ 连续极限相同，因为 $j=0$ 处附加项为零；但要求导数也粘好就要 $+b(E)+n=-b(E)$，即 $n=-2b(E)$。当 $-1<E<1$ 时 $n=-1$，当 $E>1$ 时 $n=-2$。同一个整数不能同时取这两个值。分别在一条穿轴小邻域可以选光滑的圈作用量，故障出在要把这些选择绕整数圈闭合，而不是出在所有轴值都不正则。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 上侧从正到负时 $\beta_+\mapsto\beta_--2\alpha$；第二次在同一类能量上从负到正，规则取逆，$\beta_-\mapsto\beta_++2\alpha$。合起来基底原样返回，总矩阵是恒等。相比 (26.2) 同样穿轴两次，但这里没有把临界值夹在两个不同区间的跨越之间。真正的不变量是绕临界值的有向圈数，而不是坐标图上的穿轴次数。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 展开 $P=2x^3-2Ex^2-2x+(2E-j^2)$。所以三根之和是 $E$，两两乘积和是 $-1$。令 $x_-=-1+s$、$U=x_++x_3=2+h-s$，则 $x_+x_3=-1-x_-U$，故
+$$
+(x_3-x_+)^2=U^2-4x_+x_3=(U-2)^2+4sU.
+$$
+由 $P(-1+s)=0$ 得 $s=j^2/[4(2+h)]+O(j^4)$，所以 $4sU=j^2+O(j^4)$，而 $(U-2)^2=(h-s)^2=h^2+O(|h|j^2+j^4)$。因此误差为 $O(D^3)$，相对于首项 $D^2$ 至多是 $O(D)$；即使 $j$ 非常小，也有不消失的 $h^2$ 一同计入首项。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** $j=0$ 时三根是 $-1,1,E$。当 $h<0$ 且靠近零，顺序为 $(-1,E,1)$，所以 $\Delta=-h$、$x_3-x_-=2$；当 $h>0$，顺序为 $(-1,1,E)$，所以 $\Delta=h$、$x_3-x_-=2+h$。两边都有 $k'^2=\Delta/(x_3-x_-)\sim |h|/2$，周期前因子趋二，得
+$$
+T=\log(32/|h|)+O(|h|\log(1/|h|)).
+$$
+换序发生在两枚北端根，但互补模数只看它们的无向间距，故两边的对数系数为一、加法常数都是 $\log32$，这里仍是纬向周期而不是任意绕行定义。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 此路径 $D=j$、$\Theta=\pi/2$。故 $T\sim\log(32/j)$，$\Delta\phi\to3\pi/2$。两种角速度的主项分别是
+$$
+\frac{2\pi}{\log(32/j)},\qquad
+\frac{3\pi}{2\log(32/j)}.
+$$
+第二个除以第一个趋 $3/4$。平均角速度的趋零不是方位角停止变化，而是有限转角分布到一个越来越长的周期里。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 两条路上 $D=2j$，周期都有 $T=\log(16/j)+O(j\log(1/j))$。正斜率路径的 $\Theta=\pi/6$，所以转角趋 $11\pi/6$；反向路径的 $\Theta=5\pi/6$，转角趋 $7\pi/6$。两者共享相同的模长尺度却留下不同的方向信息，因此不能用周期一致来断定两条路径的转角也一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 用 $v=\sqrt{(\delta-A)/(\delta+B)}$，反解得 $\delta=(A+Bv^2)/(1-v^2)$。求导为 $2(A+B)v/(1-v^2)^2$，而平方根为 $(A+B)v/(1-v^2)$，故原积分化为
+$$
+\int_0^1\frac{2\,dv}{A+Bv^2}
+=\frac{2}{\sqrt{AB}}\arctan\sqrt{B/A}.
+$$
+令 $\Theta'$ 为给定向量从正横轴量起的角，其正弦、余弦分别是 $2\sqrt{AB}/(A+B)$、$(B-A)/(A+B)$，所以 $\tan(\Theta'/2)=\sqrt{A/B}$，结论为 $2\arctan\sqrt{B/A}=\pi-\Theta'$。这个写法用乘积 $AB$ 和差 $B-A$ 保留两个尺度；当 $A$ 比 $B$ 小很多时，不需对两个近似数相减以还原小根。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解。** 此时 $P=2(1+x)(1-x)^2$，所以 $I=(\sqrt2/\pi)\int_{-1}^1(1+x)^{-1/2}dx=4/\pi$。南端的平方根逆幂可积，北端的被积函数有有限极限。周期则积 $1/\sqrt P$，北端按 $1/[2(1-x)]$ 发散。这是同一个多项式进入两个不同权重的具体结果，不意味相空间闭轨道的积分面积也无穷大。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解。** 在 $j>0$，$\partial_h\log D=h/D^2$、$\partial_j\log D=j/D^2$，而 $\partial_h\Theta=-j/D^2$、$\partial_j\Theta=h/D^2$。所以 $L_h=\log(32/D)+1-(h^2+j^2)/D^2=\log(32/D)$，$L_j=-hj/D^2+\Theta-2\pi+jh/D^2=\Theta-2\pi$。于是
+$$
+\partial_j L_h=-j/D^2=\partial_h L_j.
+$$
+如果单独把转角中 $\Theta$ 的符号翻转，$L_j$ 中的 $\Theta$ 符号也随之翻转，右边成为 $+j/D^2$，与左边不再相等，因而不能是同一个作用量的两条导数。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解。** 固定 $h<0$、$j\to0$ 时 $\Theta\to\pi$，故 $L_j/(2\pi)$ 在正侧趋 $-1/2$、负侧趋 $+1/2$，要在负侧加 $-j$ 才能与正侧同斜率。当 $h>0$，$\Theta\to0$，斜率改成正侧 $-1$、负侧 $+1$，故负侧须加 $-2j$。这样从首阶奇异公式读出的两个整数，和命题 26.1 由精确的转角轴限得到的圈修正一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解。** 当 $h=0$，$\Theta=\pi/2$、$D=|j|$，从 (28.3) 得 $I=4/\pi-\tfrac34|j|+O(j^2\log(1/|j|))$。但取 $\partial_h I$ 是固定非零 $j$ 再挪动能量，由 (25.4)、(27.2) 它等于 $(2\pi)^{-1}\log(32/|j|)+O(|j|\log(1/|j|))$，故发散。前者只记一条参数切线上的函数值，不含垂直于该路径的导数信息；两式并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解。** 由 $\zeta=r\sin t+\mathrm i r\cos t=\mathrm i r e^{-\mathrm i t}$，连续辐角从 $\pi/2$ 走到 $\pi/2-2\pi$，即在复平面转了一个负圈。分支对数改变量为 $-2\pi\mathrm i$，因此 (28.4) 中的实部变化为 $\operatorname{Re}(2\pi\mathrm i\zeta)=-2\pi j$。除以 $2\pi$ 后，作用量的整数偏移是 $-j$，与底图逆时针而同调圈变为 $\beta-\alpha$ 的约定相符。
+
+</div>

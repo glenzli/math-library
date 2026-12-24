@@ -22,6 +22,14 @@
 13. [两倍频率调弹簧，什么时候振幅会长大](13_parametric_resonance_and_floquet_multipliers.md)
 14. [近共振直接受迫、相位滞后与长期响应](14_direct_forcing_near_resonance_and_phase_lag.md)
 15. [弱 Duffing 非线性的振幅曲线、稳定支与周期折叠](15_duffing_amplitude_curve_and_periodic_folds.md)
+16. [两只自由振子恰成倍频，快振动为什么还能慢慢传递能量](16_internal_resonance_and_two_mode_averaging.md)
+17. [能量搬到另一支时，什么时候搬得完，什么时候会折回来](17_modal_exchange_turning_points_and_detuning_limits.md)
+18. [慢扫鞍结的尺度与 Airy 延迟](18_dynamic_saddle_node_scaling_and_airy_delay.md)
+19. [有限初值如何选中 Airy 支，有限阈值何时跨过](19_finite_entry_airy_selection_and_threshold_exit.md)
+20. [离散尺度协变与对数周期修正](20_discrete_scaling_and_log_periodic_corrections.md)
+21. [正则变动及积分尺度的临界指数](21_regular_variation_and_integral_scaling_thresholds.md)
+22. [由目标响应反求尺度：正则变动的反函数与复合律](22_regular_variation_inverse_scales_and_composition.md)
+23. [两个渐近响应的卷积与 Laplace 变换常数](23_regular_variation_convolution_beta_and_laplace_abelian.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -32,3 +40,7 @@
 第三、四章可以连读：从线性扩散的高斯剖面过渡到非线性扩散的有限前沿；第五章从稳态输运与出口条件得到另一个长度尺度。第六章处理局部速度控制的非退化出口层，第七章比较退化出口和内部转向处的 Gaussian 或高阶尾积分。后续可结合复合近似与数值网格分辨率讨论更复杂的边界。
 
 第八章以最大值原理控制双边界层复合误差；第九章把指数尾部阈值转化为分层网格转接点，并分清插值误差和离散求解误差。
+
+第十六章平均出二比一内部共振的慢方程；第十七章用两条守恒量解释模态交换的转向、双根耗时和失谐上限。
+
+第二十章辨别连续尺度协变、离散尺度及对数周期修正；第二十一章以正则变动统一渐近响应与积分尺度的临界指数。

@@ -114,6 +114,46 @@
       "title": "第二十章　怎样用一份正谱测度记下自由卷积半群"
     },
     {
+      "id": "typed-fock-trees-and-vector-dyson-equation",
+      "file": "21_typed_fock_trees_and_vector_dyson_equation.md",
+      "title": "第二十一章　多型树的根测度与向量 Dyson 方程"
+    },
+    {
+      "id": "alternating-jacobi-links-spectral-gap-and-boundary-atom",
+      "file": "22_alternating_jacobi_links_spectral_gap_and_boundary_atom.md",
+      "title": "第二十二章　两种边权交替时，谱隙和边界原子从哪里来"
+    },
+    {
+      "id": "free-difference-quotients-conjugate-variables-and-atoms",
+      "file": "23_free_difference_quotients_conjugate_variables_and_atoms.md",
+      "title": "第二十三章　自由差商、共轭变量与原子障碍"
+    },
+    {
+      "id": "free-stam-projection-and-semicircular-smoothing",
+      "file": "24_free_stam_projection_and_semicircular_smoothing.md",
+      "title": "第二十四章　自由和的投影、Stam 不等式与半圆平滑"
+    },
+    {
+      "id": "semicircular-fock-wick-words-and-contractions",
+      "file": "25_semicircular_fock_wick_words_and_contractions.md",
+      "title": "第二十五章　词的相乘，为什么会从两端消去相配的张量"
+    },
+    {
+      "id": "free-mehler-semigroup-and-chaos-spectral-gap",
+      "file": "26_free_mehler_semigroup_and_chaos_spectral_gap.md",
+      "title": "第二十六章　用一份独立半圆噪声，将每个张量等级按幂次缩小"
+    },
+    {
+      "id": "fuss-catalan-multiplicative-powers-and-moment-growth",
+      "file": "27_fuss_catalan_multiplicative_powers_and_moment_growth.md",
+      "title": "第二十七章　参数一自由泊松的多次乘法卷积与 Fuss–Catalan 矩"
+    },
+    {
+      "id": "fuss-catalan-trigonometric-density-and-edge-asymptotics",
+      "file": "28_fuss_catalan_trigonometric_density_and_edge_asymptotics.md",
+      "title": "第二十八章　Fuss–Catalan 密度的三角参数与两种谱边缘"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

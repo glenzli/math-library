@@ -1044,3 +1044,187 @@ $$
 **习题 17.5 解。** 取半径 $\epsilon$ 的光滑非负单位质量径向隆起 $g_\epsilon$，其第一矩为零，二阶矩 $m_\epsilon\le\epsilon^2$。将它平移到题中各中心，再乘给定质量 $c_j$ 后相加。总质量为 $1+1-4-4+7=1$。二阶矩是 $\sum_j c_j(|x_j|^2+m_\epsilon)=8-8+m_\epsilon\to0$，因为平移产生的交叉项积分为零。可是可取一个固定光滑测试函数，在 $2e_1$ 附近恒为一，在其余四个中心附近恒为零。对充分小的 $\epsilon$，它读到的值恰是 $1$，而对原点的点质量读到 $0$。这说明符号抵消可以使二阶读数很小，却不意味着集中。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+对任意方向 $h$，先对模长的平方求导，得到
+$$
+ DK(w)[h]=\frac{1}{2\pi|w|^2}Jh-\frac{w\cdot h}{\pi|w|^4}Jw
+ =\frac{1}{2\pi|w|^2}J(I-2ee^{\mathsf T})h,\qquad e=w/|w|.
+$$
+右侧两个矩阵因子都正交，所以算子范数恰为 $1/(2\pi|w|^2)$。在 (18.1) 规定的连线内 $|w|\ge d/2$，就得到 $L=2/(\pi d^2)$。但例如点 $w$ 与 $-w$ 远离原点，它们的线段经过原点；不能只核对两端的导数，再假定整条线段有同一个界。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+代入 $d=2$ 得 $L=1/(2\pi)$，而 $G=4\pi$，故 $4LG=8$。各团均方误差至多 $\epsilon^2 e^{8t}$。因为 $\mathbf 1_{\{|x-z_i|\ge r\}}\le |x-z_i|^2/r^2$，相应的质量不超过 $\min\{1,\epsilon^2e^{8t}/r^2\}$。对 Lipschitz 常数为 $1$ 的观测，误差是平均的一次距离所控制，至多 $\epsilon e^{4t}$，不是把均方上界原样代进去。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+对 $\Gamma_i b_i$ 求导，得 $\Gamma_i\sum_j\Gamma_j\iint K(x-y)\,d\mu_i(x)d\mu_j(y)$。对 $j=i$，交换 $x,y$ 使同一个积分变号，故结果为零；对 $j\ne i$，相应的有序 $\,(i,j)$ 与 $\,(j,i)$ 两项在交换变量后也互为相反数。因此每一对的贡献严格抵消，有 $\frac d{dt}\sum_i\Gamma_i b_i=0$。关键是 $K(-w)=-K(w)$，乘积 $\Gamma_i\Gamma_j$ 总是对称，与强度符号无关。两团越近时各项可能大，但不改这一代数抵消。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+记两个独立隆起样本的差为 $\xi$，则 $|\xi|\le2\epsilon^3$。第一团关于零点的均方至多 $\epsilon^6+\epsilon^2(1+\epsilon^2+\epsilon^3)^2$，第二团关于 $e_1$ 的均方至多 $\epsilon^6$，均趋于零。远对的核为 $K(-e_1+\xi)$，与 $K(-e_1)$ 的差一致为 $O(\epsilon^3)$，因为这一区域始终远离零。近对的核为 $K(\epsilon^2e_1+\xi)$。对 $\epsilon\le1/4$，其自 $\epsilon^2e_1$ 起的连线都距零至少 $\epsilon^2/2$，故差的范数不超过 $[2/(\pi\epsilon^4)]2\epsilon^3=4/(\pi\epsilon)$。乘上这个近对的质量 $\epsilon^2$，才得到 $O(\epsilon)$ 的总误差。于是光滑平均核值与第 18.3 节的原子结果 $\epsilon^2 e_2/(2\pi)$ 相差 $O(\epsilon)$，极限仍是零。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+在 $|w|\le\delta/2$ 内令 $K_\delta=0$。在转换环带内，导数的两项由 $|\chi'|\delta^{-1}|K(w)|$ 与 $|\chi|\|DK(w)\|$ 控制，两者分别为 $O(\delta^{-2})$；在外侧确切等于 $DK$，同样有该界。故 $K_\delta$ 在整个平面光滑且 Lipschitz 常数至多 $C_\chi \delta^{-2}$。给定相应修正方程的正则解时，分团自己的核仍用 $K$，原自诱发抵消完整保留；估计不同团时把全局的 $K_\delta$ Lipschitz 界代入原证明，无需支撑分离。但原始互诱的 $K$ 不具有此全局界，且 $C_\chi\delta^{-2}$ 随 $\delta\downarrow0$ 发散，所以这不能直接推出未截断方程的同样结论。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+第一团的质心为 $d_0$，第二团的质心为零，且 $q_1=a^2,q_2=0$。平均两个核值为
+$$
+ C_{12}=\frac{\mathrm i}{2\pi}\frac12\left(\frac1{d_0+a}+\frac1{d_0-a}\right)
+ =\frac{\mathrm i}{2\pi}\frac{d_0}{d_0^2-a^2}.
+$$
+故当 $a\to0$、$d_0$ 固定时，偏差为 $\mathrm i a^2/(2\pi d_0^3)+O(a^4)$，正是 (19.4) 的二阶项。奇次项全部消失来自这两点的中心对称性，不是一般仅有零均值时的结论。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+四个位移的平方分别为 $a^2,a^2,-a^2,-a^2$，故其平均 $q_1=0$。沿实轴两点的倒数和是 $2d_0/(d_0^2-a^2)$；沿垂直方向两点用共轭后的倒数，和为 $2d_0/(d_0^2+a^2)$。合在一起有
+$$
+ C_{12}=\frac{\mathrm i}{2\pi}\frac{d_0^3}{d_0^4-a^4}
+ =K(d_0)+\frac{\mathrm i a^4}{2\pi d_0^5}+O(a^8).
+$$
+由于 $0<a<d_0$，精确偏差不为零，首项为四次。这份离散测度只有四重旋转对称，并不是对任意转角都不变。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+同时绕原点旋转时，$\Delta$ 变为 $e^{\mathrm i\theta}\Delta$，而 $q_i$ 变为 $e^{2\mathrm i\theta}q_i$。故 (19.4) 二阶项的分子获得 $e^{-2\mathrm i\theta}$，分母获得 $e^{-3\mathrm i\theta}$；二者相除，结果是乘 $e^{\mathrm i\theta}$，与速度本身的旋转一致。若只旋转第一团而固定两质心，$q_1$ 乘 $e^{\mathrm i\pi}=-1$，$\Delta,q_2$ 均不变。第一团的四极贡献改变符号；当整项还含第二团的四极时，总和不一定整体变号。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+两团绕质心圆对称，且 $r_1+r_2<d_0$，所以整个互相平均的核值恰等于质心间的点值。由 (19.1) 得
+$$
+ \dot b_1=-\frac{\Gamma_2}{2\pi d_0}e_2,\qquad
+ \dot b_2=\frac{\Gamma_1}{2\pi d_0}e_2.
+$$
+当 $\Gamma_2=-\Gamma_1$，两速度相同。半径只用于保证几何级数一致收敛；由于所有正阶复矩随后都被角向平均消掉，结果的常数项只剩质心间距离。但实际流动可以拉伸圆盘，这一瞬间的等式不是两团永久平移的证明。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+因 $q_1=q_2=0$，(19.4) 中二阶修正消失。对所有支撑点均有 $|W|\le2\epsilon$，故 $|C_{ij}-K(b_i-b_j)|\le64\epsilon^3/(\pi d^4)$。像定理 19.1 一样将质心间点值与参考点的点值比较，得到 $\max_i|\dot b_i-\dot z_i|\le 2LG R+64G\epsilon^3/(\pi d^4)$；结合 $R(0)=0$ 与积分型 Grönwall，
+$$
+ R(t)\le \frac{32\epsilon^3}{\pi L d^4}(e^{2LGt}-1).
+$$
+每个时刻的输入项都要使用当下的 $q_i$；若只在初时为零，外部速度中的方向差异可能立即产生非零的二阶矩差，后续便不能再用三阶余项替换全部误差。
+
+</div>
+
+## 第二十章　线性 Couette 的无黏阻尼
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1** 链式法则给
+$$
+ \partial_y\omega(t,x,y)
+ =(\partial_y\omega_{\mathrm{in}}-t\partial_x\omega_{\mathrm{in}})(x-ty,y).
+$$
+剪切是面积保持变换，所以除以 $t$ 后，范数等于 $\|t^{-1}\partial_y\omega_{\mathrm{in}}-\partial_x\omega_{\mathrm{in}}\|_2$，它因首项趋零而趋于 $\|\partial_x\omega_{\mathrm{in}}\|_2$。由此可以同时有涡量范数守恒、速度衰减、梯度增长。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2** $u=(v(y),0)$ 散度为零，扰动涡量为 $-v'(y)$，只依赖 $y$，所以仅含 $k=0$。它满足 $\partial_t\omega+y\partial_x\omega=0$ 且保持不动；直接在动量方程也有 $y\partial_xu=0$、$u_2=0$，可取常压力。因此 $u$ 的 $L^2$ 范数恒为 $\|v\|_2>0$，不符合均值零子空间的阻尼结论。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3** 将动量方程与 $u$ 点乘后积分。压力项的积分由散度为零及边界条件消失；剪切项 $y\partial_x(|u|^2/2)$ 的积分由 $x$ 周期性消失。剩下
+$$
+ \frac{\mathrm d}{\mathrm dt}\tfrac12\|u\|_2^2
+       =-\int u_1u_2 .
+$$
+右边来自扰动与背景剪切的交换，不是梯度平方。由 (20.2)，单个模态的交叉项 Fourier 乘子为 $-k\eta/(k^2+\eta^2)^2$，可因谱支撑选择在 $k\eta>0$ 或 $k\eta<0$ 而变符号；同时加入共轭模态保持实值，不改变该乘子的符号。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4** 对 $k=1$、$|\zeta-t_*|\le1$，初始时的平方增益不超过 $1/(1+(t_*-1)^2)$，在 $t_*$ 时分母为 $1+(\zeta-t_*)^2\le2$，平方增益至少为 $1/2$。共轭模态的分母完全相同。由于两次积分使用同一份非零初始涡量频谱，逐点增益的比值下界也给出积分比值下界 $(1+(t_*-1)^2)/2$。这不是黏性的逆转，而是暂态频率向低处对齐。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5** 对两个活跃模态都有 $k^2=4$，故 (20.4) 的右端等于 $\|\omega_{\mathrm{in}}\|_2^2/4$。取平方根，
+$$
+ \lim_{t\to\infty}t\|u_1(t)\|_2
+ =\lim_{t\to\infty}t^2\|u_2(t)\|_2
+ =\tfrac12\|\omega_{\mathrm{in}}\|_2.
+$$
+两个极限系数相同并不表示衰减阶相同，纵向分量多一个 $t^{-1}$ 因子。
+
+</div>
+
+## 第二十一章　Couette 剪切增强耗散
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1** 展开积分为 $t\zeta^2-kt^2\zeta+k^2t^3/3$。对 $\zeta$ 求导 $2t\zeta-kt^2$，故最小在 $\zeta=kt/2$，代回给 $k^2t^3/12$。此时路径 $\zeta-ks$ 在 $s=t/2$ 过零，正负两半互相平衡；若只要求末端为零，选 $\zeta=kt$，积分反而为 $k^2t^3/3$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2** 对 $t>0$，该比值是
+$$
+ \frac{k^2t+t\zeta^2-kt^2\zeta+k^2t^3/3}{k^2t^3}
+   =\frac13+\frac1{t^2}-\frac{\zeta}{kt}
+                         +\frac{\zeta^2}{k^2t^2}.
+$$
+对固定 $k\ne0$，后三项在 $|\zeta|\le R$ 上一致趋零。最坏算子范数要求把频带中心 $\zeta$ 选在 $kt/2$ 附近，随 $t$ 走到无穷，不属于这里固定的频带。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3** 所有乘子模不超过一，故算子范数至多一。在 $k=0$ 上剪切项消失，乘子为 $e^{-\nu\eta^2 t}$。取归一化的频谱全支撑在 $k=0,|\eta|\le\varepsilon$，则输出范数至少为 $e^{-\nu\varepsilon^2t}$；对固定 $t$ 令 $\varepsilon\downarrow0$ 得到下界一。这说明没有均值零限定时，不可能给出严格小于一的统一 $L^2$ 衰减因子。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4** 令 $z=\nu r^3/12$，于是 $\mathrm dr=(12/\nu)^{1/3}z^{-2/3}\,\mathrm dz/3$，所以
+$$
+ \int_0^\infty e^{-\nu r^3/12}\,\mathrm dr
+        =\frac{12^{1/3}}3\Gamma(1/3)\nu^{-1/3}.
+$$
+用这个积分界给所有 Duhamel 时刻的输入贡献统一上界，确实是 $\nu^{-1/3}F_*$ 的量级；删去线性时间的衰减项，只让积分上界变大。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5** 路径变为 $\eta(s)=\zeta-\alpha k s$，配方给
+$$
+ \int_0^t(\zeta-\alpha ks)^2\,\mathrm ds
+   =t(\zeta-\alpha kt/2)^2+\alpha^2 k^2t^3/12.
+$$
+和定理 21.1 同样最小化，得到范数 $\exp[-\nu(t+\alpha^2t^3/12)]$。当 $\alpha=0$，固定衰减时标为 $\nu^{-1}$。若 $\alpha$ 固定非零并令 $\nu$ 趋零，则三次项先起主导作用，时标为 $(\nu\alpha^2)^{-1/3}$（常数 $12$ 只改变具体目标的倍数）。若 $\alpha$ 也随 $\nu$ 变化，不能把固定非零的渐近结论无条件照搬，要重新比较指数中的两项。
+
+</div>

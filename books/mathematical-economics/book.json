@@ -109,6 +109,36 @@
       "title": "第十九章　现有合同拼不出的交付，可以有不止一个无套利价格"
     },
     {
+      "id": "superhedging-linear-duality-and-boundary-certificates",
+      "file": "20_superhedging_linear_duality_and_boundary_certificates.md",
+      "title": "第二十章　覆盖一份新交付，为什么对应无套利区间的上端"
+    },
+    {
+      "id": "bid-ask-cones-and-positive-shadow-state-prices",
+      "file": "21_bid_ask_cones_and_positive_shadow_state_prices.md",
+      "title": "第二十一章　买价和卖价不同时，状态价格躲在什么位置"
+    },
+    {
+      "id": "single-parameter-auctions-and-payment-envelopes",
+      "file": "22_single_parameter_auctions_and_payment_envelopes.md",
+      "title": "第二十二章　单参数拍卖的分配单调性与支付恒等式"
+    },
+    {
+      "id": "regular-virtual-values-and-optimal-single-item-auctions",
+      "file": "23_regular_virtual_values_and_optimal_single_item_auctions.md",
+      "title": "第二十三章　正则虚拟值与最优单物拍卖"
+    },
+    {
+      "id": "quantile-revenue-curves-and-concave-envelopes",
+      "file": "24_quantile_revenue_curves_and_concave_envelopes.md",
+      "title": "第二十四章　规定恰好卖出一半时，为什么两个标价能赢过一个"
+    },
+    {
+      "id": "ironed-virtual-values-and-optimal-auctions",
+      "file": "25_ironed_virtual_values_and_optimal_auctions.md",
+      "title": "第二十五章　把虚拟值熨平以后，为什么同一段估值不能再偷偷分先后"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

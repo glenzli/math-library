@@ -973,3 +973,544 @@ $$
 列举的两族基元证明没有其他关系。模二时这条分次交换律不强制平方为零，才需要额外的模四提升检验。
 
 </div>
+
+
+
+## 第三十三章
+
+[返回章末习题](33_alexander_whitney_and_simplicial_shuffle_maps.md#习题)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 写 $P_{ij}=(i,j)$。正三角形的边界为 $[P_{10},P_{11}]-[P_{00},P_{11}]+[P_{00},P_{10}]$，负三角形的边界为 $-[P_{01},P_{11}]+[P_{00},P_{11}]-[P_{00},P_{01}]$。相加后两条对角边取消；两根竖边之差是 $S((x[1]-x[0])\otimes y)$，先取右边而后左边。两根横边是 $-S(x\otimes(y[1]-y[0]))$，先负顶边再正底边。故与张量边界的公式完全一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 三条路依次是 $\mathrm{HHV},\mathrm{HVH},\mathrm{VHH}$，逆序数分别为 $0,1,2$，符号是 $+,-,+$。顶点序依次为
+$$
+\begin{aligned}
+&(0,0),(1,0),(2,0),(2,1),\\
+&(0,0),(1,0),(1,1),(2,1),\\
+&(0,0),(0,1),(1,1),(2,1).
+\end{aligned}
+$$
+第一条在位置二切开，前段只读第一因子的三顶点，后段只读第二因子的两顶点，保留原张量。若换其它切点，横步落入后段或纵步落入前段，就产生一个退化因子。对第二及第三条，至少有一个纵步先于某个横步，不可能在一个切点两侧分别只留下横步、只留下纵步，故没有非零的张量项。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 正三角形的两个投影是 $(s_1x,s_0y)$，负三角形的是 $(s_0x,s_1y)$。在切点零和二分别相减，留下
+$$
+x[0]\otimes(s_0y-s_1y)+(s_1x-s_0x)\otimes y[1].
+$$
+切点一除正项 $x\otimes y$ 外，还有负项 $-s_0(x[0])\otimes s_0(y[1])$，来自先纵后横那条路。未正规化的链中这些是实际的张量，并不统一为零。商掉退化项后，每个额外张量至少有一个退化因子，恰好全部消失，剩下的才是 $x\otimes y$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 对 $(x,y,z)$ 的度数 $n$，先把 $z$ 作为右因子切在 $j$，再从前段切 $x$ 在 $i$，可得
+$$
+\sum_{0\le i\le j\le n}x[0,\ldots,i]\otimes y[i,\ldots,j]\otimes z[j,\ldots,n].
+$$
+若先从左侧切出 $x$，再在后段切开 $y$ 与 $z$，仍由同一对切点 $i,j$ 控制，也给完全相同的式子。不做任何张量因子的换位，所以这里没有额外符号。将 $x=y=z$ 后，这就是三重对角的链切取。三份上链依次求值，只有它们所规定的分段维数保留；两种括号对应恰好同一式，故杯积结合，不需要先取上同调。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 一个 $n$ 单纯形对可写成 $(x,v_n)$，其中 $v_n$ 是顶点 $v$ 在度 $n$ 的常值单纯形。若 $x$ 退化为某个 $s_i$ 的像，则 $v_n$ 也是该 $s_i$ 的像，所以这对退化；反之，整对退化必使 $x$ 退化。边界从不改变标号 $v$，故正规链为 $\bigoplus_{v\in D_0}N(X)$。与之相符，$N(D)$ 只在度零有自由模 $R[D_0]$。式 (33.1) 只能保留 $p=n$ 的项 $x\otimes v$；(33.2) 只能有全横步的那一条路，送它回 $(x,v_n)$。所以本例两边复合均严格为恒等。
+
+</div>
+
+## 第三十四章
+
+[返回章末习题](34_eilenberg_zilber_homotopy_and_graded_commutativity.md#习题)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 写 $o=(0,0),u=(0,1),v=(1,1)$。对 $o$，$c(o)=[o,o]=0$，而 $o-\iota\epsilon(o)=0$；对 $v$，$\partial c(v)=v-o$，恰是右边。对 $[u,v]$，有
+$$
+\partial c[u,v]=[u,v]-[o,v]+[o,u],\qquad
+c\partial[u,v]=[o,v]-[o,u],
+$$
+相加得原边。若保持最小元的保序映射把首点也送到最小元，那么在目标先加最小元会得到重复；源先加再逐点映射同样得到这一对重复。若原链自身在目标合并其它相邻点，两边仍同为退化。因此正规化不会破坏公式的相容性。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 用例 34.3 的普遍填充值 $-[(0,0),(0,1),(1,1)]$。表示纵边时，第一坐标恒为 $0$，目标三顶点为 $(0,0),(0,1),(0,1)$，所以是退化项。表示所给横边时，第二坐标恒为 $1$，目标三顶点为 $(0,1),(0,1),(1,1)$，也退化。故两条边的 $H_1$ 都为零。一般的退化对同时经由 $\sigma_i$ 缩小两个标准因子，所以它的表示映射携带一个保持最小元的格点满射。该满射在正规化中杀掉 $u_n$；由已构造的低度自然性也杀掉 $z_n$，再与 $c$ 交换便杀掉 $cz_n$。这解释了为什么填充从未把零链偷偷变成非零链。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 给三因子的坐标步标上 $1,2,3$。若先洗牌前两组，再把其结果与第三组洗牌，则一个最终步词唯一分解成两步：删掉全部 $3$ 得前两组的步词；将 $1,2$ 合记为一组，则读出与 $3$ 的洗牌。若先做后两组也有同样的唯一分解。因此两种结合顺序枚举同一批路径。第一次的符号数一组内部的逆序，第二次的符号数此组与外组的逆序；总数就是大编号步先于小编号步的对数，不依赖分组。因此映射结合，连符号也严格相同。
+
+只交换两个因子时，第一组有 $p$ 步、第二组有 $q$ 步；每一对跨组步在交换标号前后恰有一次计为逆序，因此新旧逆序数相加为 $pq$，符号之比为 $(-1)^{pq}$。总次数 $p+q$ 不数跨组的配对，不能给出这个方向号。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 商 $K$ 有一个非退化顶点 $v$ 和一个非退化边 $e$；边的两个面都等于 $v$，故正规边界为零。更高单纯形皆退化，因为标准一单纯形的更高单纯形均经向 $[1]$ 的满射得到，取商不会让它们脱离退化像。于是张量复形在度 $0,1,2$ 各为 $\mathbb Z,\mathbb Z^2,\mathbb Z$，微分全零；其它度为零。由定理 34.2 这些就是 $K\times K$ 的同调群。
+
+顶部的生成循环可取 $S(e\otimes e)$，即横纵洗牌的二单纯形减纵横洗牌的二单纯形。它是循环且不可能为边界，因为 $A$ 送它到非零的 $e\otimes e$，而目标张量边界为零。交换因素把两份洗牌互换，因此使生成元乘 $-1$；这也正是 $(-1)^{1\cdot1}$ 的情形。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 令 $f$ 在双次数 $(1,1)$ 按 $a\otimes b$ 取值，记
+$$
+\lambda=fA\kappa_*H\Delta_* .
+$$
+这是一次上链，因为 $H$ 升一次而 $f$ 在总次数二上求值。式 (34.5) 与 $\kappa\Delta=\Delta$ 给
+$$
+a\smile b+b\smile a
+=fA\kappa_*H\Delta_*\partial
+=\delta\lambda ,
+$$
+其中另一项由 $f\partial=0$ 消失，$\delta\lambda=\lambda\partial$。特征二时 $-1=1$，分次交换的符号不再区分奇偶；但等式仍仅说两个杯积的差为余边界，并没有变成逐上链相等。比如在标准二单纯形上取模二闭一次上链 $a,b$，在三条边 $01,12,02$ 上分别取 $(1,0,1)$ 和 $(0,1,1)$；各自在三角形的边界上求值为零。按前后段杯积，$a\smile b$ 在三角形上取 $1$，$b\smile a$ 却取 $0$。这正显示上链读数与上同调类必须分开。
+
+</div>
+
+
+## 第三十五章
+
+[返回章末习题](35_simplicial_cocycle_models_and_cohomology_representability.md#习题)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解。** 一个 $2$-单纯形是给三条边的数 $(c_{01},c_{02},c_{12})$，且
+$$
+c_{12}-c_{02}+c_{01}=0.
+$$
+因此 $c_{02}=c_{01}+c_{12}$。面 $d_0$ 删除顶点零，取值 $c_{12}$；$d_1$ 取 $c_{02}$；$d_2$ 取 $c_{01}$。边如果由一个顶点退化而来，它的上链值由 $\Delta^0$ 拉回，正规化一次链中没有对应基元，所以值为零。三条非退化边只有满二单纯形那条交错边界关系。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解。** 缺面 $d_1\Delta^2$ 是边 $02$。设其值为 $c$，满面上的余循环条件为 $b-c+a=0$，故 $c=a+b$。这给一个实际的上链延拓并保证其在满面上余边界为零，因而是余循环。唯一性是因为未知值的系数 $-1$ 可逆，而不是因为任意次数的角标填充都唯一。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解。** $S^2$ 的正规化链只有一个基顶点与一个二次生成元，微分为零。故 $H^1(S^2;A)=0$、$H^2(S^2;A)=A$；若固定基点，一、二次的答案不变。由 (35.4)，两类映射的同伦类分别为零群与 $A$。给定 $a$，在唯一非退化二单纯形取上链值 $a$，在退化单纯形照规定取零；没有非退化三单纯形，故它是余循环。将这份余循环限制到每个标准单纯形，按 (35.2) 就得到代表 $a$ 的映射。两份不同的 $a$ 之差不可能是余边界，因为没有非退化一次单纯形。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解。** 绝对正规化上链在次数零是 $A^2$、次数一是 $A$，而 $\delta(b_0,b_1)=b_1-b_0$，为满射，故 $H^1(\Delta^1;A)=0$。相对端点时次数零的上链为零，次数一仍是 $A$，所以 $H^1(\Delta^1,\partial\Delta^1;A)=A$。边值 $a$ 在绝对意义是 $(0,a)$ 的余边界，可以用柱体证明给出到零的同伦。若固定两端，就只能取两端都为零的零次上链，不能产生非零 $a$。故同一张映射的相对同伦类非零。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解。** 洗牌先走第一方向再走第二方向，给正号三角 $[00,10,11]$；先走第二方向再走第一方向，给负号三角 $[00,01,11]$。$P$ 额外乘 $(-1)^1$，因此
+$$
+P([0,1])=-[00,10,11]+[00,01,11].
+$$
+逐面取边界得到 $[01,11]-[00,10]+[00,01]-[10,11]$，两份对角边抵消。另一方面 $P(\partial[0,1])=[10,11]-[00,01]$，因为次数零的棱柱就是相应顶点的竖边。两式相加正是上边 $[01,11]$ 减下边 $[00,10]$，核对了端点次序和符号。
+
+</div>
+
+## 第三十六章
+
+[返回章末习题](36_cochain_fibrations_and_explicit_coboundary_torsors.md#习题)
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解。** 一层的全零次上链是给两个顶点赋值 $(b_0,b_1)$，取余边界给唯一非退化边的值 $b_1-b_0$。核是 $b_0=b_1$ 的对角线，等于该层的 $K(A,0)$。给定边值 $a$，所有提升都是 $(t,t+a)$，其中 $t\in A$ 任取；给对角线同时加同一元素，便在所有这类提升之间自由传递。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解。** $X$ 的唯一顶点上有三个提升，标作 $0,1,2$。若边的起点提升值是 $t$，余边界条件要求终点为 $t+1$，故在基底唯一的非退化边上方的三条箭头依次是 $0\to1,\ 1\to2,\ 2\to0$。一个单纯截面必须给基底顶点选一个提升 $t$，再给那条边选起终点同为 $t$ 的提升，但表中没有。上链的说法相同：只有一个顶点，任一零次上链在那条自环上的余边界为零，不可能等于 $1$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解。** 在标准 $\Delta^2$ 上，可令 $b_{01}=b_{02}=0,b_{12}=a$，其余边界为 $b_{12}-b_{02}+b_{01}=a$。但在 $X$ 中这三条边都被商成退化边，任一正规化一次上链在这三边必须取零。因此不存在从该局部提升下降的全局上链，且不存在其他全局一次上链能产生非零 $z$。这与每个标准单纯形都能局部提升相容，只是不能同时匹配全部边界识别。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解。** 记两种平移为 $T_\eta,T_{\eta'}$。在目标挠子上，$T_{\eta'}T_\eta^{-1}$ 向每个提升加 $\eta'-\eta$ 的相应拉回。它是余循环，因为两次余边界相同。若两侧都有截面，目标的截面同伦类是一个自由传递的 $H^n(X;A)$-挠子，因此两种同构在这些类上的作用相同，恰当 $[\eta'-\eta]=0$，即其差是余边界。若差是非零余边界，两种映射仍未必逐单纯形相等，只是对同伦类的平移相同。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解。** 边界只有一次基元，所以给定的边值自动满足边界上的方程。相对正规化链只有满二单纯形的一个基元，故 $H^2(X,Y;A)\cong A$，且没有次数一的相对上链能改动该值。用任意上链延拓，它在三边的值仍是题给的数，因此障碍值是
+$$
+a-(b_{12}-b_{02}+b_{01}).
+$$
+若为零，那三项本身已经给一个全 $\Delta^2$ 的一次上链并满足满面方程；若非零，就没有可供添补的相对一次上链，故不能填充。
+
+</div>
+
+
+## 第三十七章
+
+[返回第三十七章](37_two_stage_postnikov_models_and_loop_transport.md)
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 若 $k=0$，拉回在每个单纯形上就是选一份底单纯形和一份 $m$ 次余循环，限制与退化都逐分量进行，故 $T_0=K(A,n)\times K(B,m)$。于是 $[X,T_0]\cong H^n(X;A)\times H^m(X;B)$。从 (37.4) 看，任何 $f$ 均有提升 $b=0$，每一条回路的 $F^*k$ 又都为零，故 $D_{f,0}=0$。第二个坐标直接由所选提升 $b$ 的上同调类给出，而 $b=0$ 提供不需额外选择的起点。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 令 $z=F^*k$。对棱柱恒等式应用闭上链 $z$，得 $\delta(zP)=f_1^*k-f_0^*k$。两份提升上链 $b,\widetilde b$ 的差 $c$ 为余循环，且在起端为零。于是对 $c$ 用同一恒等式，末端限制为 $\delta(cP)$，是余边界。两份提升的末端因此在相同底图 $f_1$ 上同伦，虽然在链层不必完全相同。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** $2\le n<m$，所以 $H^n(S^m;A)=0$，底图都同伦到零。零底图的任一回路认同两端后给 $\overline F:S^m\times S^1\to K$。由于 $H^n(S^m\times S^1;A)=0$，该图同样零同伦；故 $\overline F^*k=\delta\mu$ 可以取一个柱体认同后的原像。将 $\mu$ 拉回柱体，其两端相同；棱柱恒等式给 $(F^*k)P=-\delta(\mu_{\rm cyl}P)$，传递为零。零底图有提升 $b=0$，所以以它为起点，(37.4) 把 $[S^m,T_k]$ 识别为 $H^m(S^m;B)\cong B$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 若 $|c|=q$，张量微分给
+$$
+ \partial Q(c)=\mathrm{sh}(\partial c\otimes[0,1,2])
+   +(-1)^q\mathrm{sh}\bigl(c\otimes([1,2]-[0,2]+[0,1])\bigr).
+$$
+第一项是 $Q(\partial c)$，其余三个正是 $P_{12}-P_{02}+P_{01}$；中间缺面带负号是因为删去顶点 $1$。令 $L=G^*k$，则 $L\partial Q=0$，所以 $L(P_{12}-P_{02}+P_{01})=-\delta(LQ)$。取上同调后，第 $02$ 边的传递等于第 $01$ 与 $12$ 边的传递之和。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 在每个单纯形 $\sigma:\Delta^r\to K$ 上，将提升 $b$ 换成 $b+\sigma^*\eta$；它的余边界由 $\sigma^*k$ 变成 $\sigma^*(k+\delta\eta)$。拉回限制与此加法交换，反向再减去 $\sigma^*\eta$，所以是纤维上的单纯同构。沿一个回路，换 $k$ 只给 (37.2) 多出 $(\delta F^*\eta)P$，由棱柱恒等式为
+$$
+ \iota_1^*F^*\eta-\iota_0^*F^*\eta-\delta((F^*\eta)P)
+   =-\delta((F^*\eta)P).
+$$
+首尾同为 $f$，首两项抵消，故两种传递类相同。
+
+</div>
+
+## 第三十八章
+
+[返回第三十八章](38_cup_square_postnikov_lifts_and_secondary_labels.md)
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** $H^2(S^2\vee S^3;\mathbb Z)\cong\mathbb Z$，而 $H^4=0$，所以每个整数底类都可提升。$H^1=0$，故任何回路的圆方向一次分量都是零，(38.2) 不做识别。每个底类上的纤维是 $H^3\cong\mathbb Z$ 的挠子；选一个提升以后得到整数标签，但选择之外没有统一固定的零类。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** $p=0$ 时位移子群为零，纤维按全体整数标号。$p=3$ 时位移子群为 $6\mathbb Z$，例如 $0,6$ 对固定底图代表两个不同提升类，但绕一次对应圆生成元的回路即可在总空间同伦类中识别它们（换回路向取相反位移）。$p=-3$ 位移子群仍为 $6\mathbb Z$，同样六类；只是同方向回路的位移反号，不会改变最终的等价关系。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 四次上同调为零，所有 $a$ 均可提升。取 $\xi=b_1e_1+b_2e_2+b_3e_3$，则按一次类的反交换律，
+$$
+ a\smile\xi=(p b_3-q b_2+r b_1)e_1e_2e_3.
+$$
+整数线性组合形成 $\gcd(p,q,r)\mathbb Z$，全零时取最大公因数为零。因此纤维是 $\mathbb Z/(2\gcd(p,q,r))\mathbb Z$ 的挠子，约定模零为 $\mathbb Z$。这里三个系数的最大公因数而非它们的平方和决定可识别的标签。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 记 $h$ 为 $H^2(\mathbb{CP}^2;\mathbb Z)$ 的超平面生成元，$h^2$ 生成四次上同调。因此 $(ph)^2=p^2h^2$ 仅在 $p=0$ 时为零，别的底类没有提升。对 $a=0$，第三次上同调为零，所以唯一的非空纤维只有一个类。这里由障碍排除非零底类，不是回路把不同底类合并。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 余循环表示、圆的两项链分解与棱柱传递都适用于 $\mathbb F_2$ 系数。仍写 $z=a\times1+\xi\times\sigma$；其平方的交叉项现在是 $2(a\smile\xi)\times\sigma=0$，而 $\sigma^2=0$，故没有圆方向分量，所有回路的传递为零。对 $X=S^2\times S^2$，两生成元 $\alpha,\beta$ 各自平方为零，且交叉项系数二消失，所以四个底类全部满足障碍条件。$H^3(X;\mathbb F_2)=0$，故每个底类各有唯一提升类。
+
+</div>
+
+## 第三十九章　映射环面的相对同调与 Wang 正合列
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+球面只有 $H_0,H_2$ 非零，各为 $\mathbb Z$。在零次差映射是零，在二次则是乘 $-4$，于是 $H_0(T_f)=H_1(T_f)=\mathbb Z$，$H_2(T_f)=\mathbb Z/4\mathbb Z$，$H_3(T_f)=0$，更高次也为零。二次没有来自 $H_1(S^2)$ 的那一项，故 $j_*$ 就是从 $\mathbb Z$ 到这个商的自然投影；基本类精确变为四阶。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+整系数下，反射在一次取负号，$D_1=-2$，故 $H_1=\mathbb Z\oplus\mathbb Z/2\mathbb Z$，$H_2=\ker(-2)=0$。用 $\mathbb F_2$ 时，$-2$ 变成零，一次纤维群全是余核，也是核，因此 $H_1=\mathbb F_2^2,\ H_2=\mathbb F_2$。两种系数下 $H_0$ 都是系数环本身，因为空间连通；三次以上为零。变化的是一次差映射，而非零次。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+取三个圆类为 $a_1,a_2,a_3$。差映射的像由 $a_2-a_1,a_3-a_2,a_1-a_3$ 生成，余核只保留一份共同类且没有挠；核恰为 $\mathbb Z(a_1+a_2+a_3)$。由（39.1），$\delta$ 将 $H_2(T_f)$ 同构到这条对角整数直线。$H_1(T_f)\cong\mathbb Z^2$，一份来自共同的纤维类，一份来自固定楔点截面。零次为 $\mathbb Z$，三次以上为零。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+零次差映射给关系 $b-a,c-b,a-c,a-d,0$，故余核由 $\{a,b,c,d\}$ 的共同类及 $e$ 类自由生成。要在核内，$d$ 的系数必须为零，因为没有顶点送到 $d$；然后 $a,b,c$ 的系数必须相等，而 $e$ 的系数任意。于是 $H_0(T_f)\cong H_1(T_f)\cong\mathbb Z^2$，一次群由 $a+b+c$ 与 $e$ 通过连接识别。每点的参数柱是一条有向边：前三条构成一圈，$d$ 附上一条树枝，$e$ 单独成另一圈，直接看也得到两个分支和两个圈。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+$p$ 次循环仍由 $z,x^\uparrow$ 生成，来自 $w,y^\uparrow$ 的关系变为 $mz=0$、$kz-mx^\uparrow=0$。关系矩阵的条目最大公因数为 $g=\gcd(m,k)$，行列式绝对值为 $m^2$，所以 $H_p(T_f)\cong\mathbb Z/g\mathbb Z\oplus\mathbb Z/(m^2/g)\mathbb Z$。短列的两端仍各为 $\mathbb Z/m\mathbb Z$。若 $m\mid k$，第二个关系等价于 $mx^\uparrow=0$，$x^\uparrow$ 可选作商群生成元的提升并给分裂。若 $m\nmid k$，不变因子 $m^2/g>m$，中间群有阶超过 $m$ 的元素，不可能是两端的直和。
+
+</div>
+
+## 第四十章　环面束的整同调与底圆循环覆盖
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+差矩阵的两列为 $(-1,1)$ 和 $(-1,-1)$，所以 $e_2=e_1$ 且 $2e_1=0$。其行列式为二，故这条剩余类确为二阶，整核为零。又 $\det A=1$，所以（40.3）在零到三次分别给 $\mathbb Z,\ \mathbb Z\oplus\mathbb Z/2\mathbb Z,\ \mathbb Z,\ \mathbb Z$，以上皆零。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+差矩阵在 $e_1$ 上为零、在 $e_2$ 上为 $-2$，余核为 $\mathbb Z\oplus\mathbb Z/2\mathbb Z$，核为 $\mathbb Z e_1$。又 $\det A-1=-2$，故 $H_0=\mathbb Z,\ H_1=\mathbb Z^2\oplus\mathbb Z/2\mathbb Z,\ H_2=\mathbb Z\oplus\mathbb Z/2\mathbb Z,\ H_3=0$，更高为零。环面内部送定向不翻转，贴合一周恰翻一次；所以从总空间基本群读出翻转与否，等于底圆绕行次数模二。对应的连通二重覆盖正是拉回底圆的二重覆盖。它的拼接矩阵 $A^2$ 是恒等，故覆盖空间是三环面。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$A-\mathrm{id}$ 的像是 $3\mathbb Z e_1$，而 $A^2-\mathrm{id}$ 的像是 $6\mathbb Z e_1$。下面的群由 $e_1$（三阶）、$e_2,t_A$（自由）直和，上面的群由 $e_1$（六阶）、$e_2,t_{A^2}$（自由）直和。压回将两条纤维坐标送到同名类，且 $t_{A^2}\mapsto2t_A$。传递用 $\mathrm{id}+A$，故 $e_1\mapsto2e_1$、$e_2\mapsto3e_1+2e_2$，并 $t_A\mapsto t_{A^2}$。自由坐标在压回时没有核；六阶坐标模三恰留下由 $3e_1$ 生成的二阶核。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+直接相乘得 $A^3=\left(\begin{smallmatrix}13&8\\8&5\end{smallmatrix}\right)$，所以差矩阵是 $\left(\begin{smallmatrix}12&8\\8&4\end{smallmatrix}\right)$。行列式是 $-16$，条目最大公因数是四，两个不变因子均为四。于是 $H_1=\mathbb Z\oplus(\mathbb Z/4\mathbb Z)^2$。纤维挠子群含十六个类，但每个类的阶整除四，不能是十六阶循环群。差矩阵满秩，$\det A^3=1$，故 $H_2=\mathbb Z$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+两者迹都是六，行列式都是一。$A-\mathrm{id}=\left(\begin{smallmatrix}4&2\\2&0\end{smallmatrix}\right)$、$B-\mathrm{id}=\left(\begin{smallmatrix}5&-1\\1&-1\end{smallmatrix}\right)$，行列式均为 $-4$，特别是两者都没有一次纤维不变方向。由（40.3）两者零至三次的有理 Betti 数都是 $(1,1,1,1)$。但前一个差矩阵条目最大公因数为二，挠子群是 $(\mathbb Z/2\mathbb Z)^2$；后一个最大公因数为一，挠子群是 $\mathbb Z/4\mathbb Z$。这两群不等构，因为只有后一个包含四阶元素。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**41.1** 设 $x(\theta)=(\cos\theta,\sin\theta)$，定义连续实函数 $h(\theta)=f(x(\theta))-f(x(\theta+\pi))$。因为 $x(\theta+2\pi)=x(\theta)$，有 $h(\theta+\pi)=-h(\theta)$。若 $h(0)=0$ 已得到所求；否则 $h(0),h(\pi)$ 异号，由介值定理，某 $0<\theta<\pi$ 有 $h(\theta)=0$。这就是 $f$ 在两对径点处相等的结论。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**41.2** 假设奇映射存在，下降为 $\bar g:\mathbb{RP}^2\to\mathbb{RP}^1$。沿一条从 $x$ 到 $-x$ 的球面路径提升，目标端点同样翻转，因此 $\bar g^*u_1=u_2$，其中两者都是对应射影空间的非零一次类。然而 $u_1^2=0$，由杯积自然性必有
+$$
+ u_2^2=(\bar g^*u_1)^2=\bar g^*(u_1^2)=0.
+$$
+在 $\mathbb{RP}^2$ 中该平方是非零二次类，矛盾。仅凭两者的一次群相同不能得到矛盾，平方这项关系才区分它们。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**41.3** 任一连续映射 $f:S^n\to\mathbb R^n$ 都有某个对径点对 $x,-x$ 读数相同。球面上 $x\ne -x$，故此映射不单射。反过来把 $S^n$ 当作 $\mathbb R^{n+1}$ 的单位球面，包含映射 $x\mapsto x$ 就是连续单射。后一目标的维数是 $n+1$ 而不是 $n$，该映射的所有对径点当然有不同读数，正说明定理的维数条件不可省。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**41.4** 定义向量读数 $f(x)=(a(x),b(x),0)\in\mathbb R^3$。对 $S^3$ 到 $\mathbb R^3$ 应用 Borsuk–Ulam 定理，得某个 $x$ 使 $f(x)=f(-x)$，逐坐标便同时有 $a(x)=a(-x)$ 与 $b(x)=b(-x)$。若只分别考察一个实函数，至多保证其对径差有某个零点；两个函数各自的零点可能由不同点见证。向量打包后所得的一个共同零点才完成问题。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**41.5** 将这些向量记为 $v_1,\ldots,v_{n+2}$。集合 $C_i$ 由有限个闭条件 $x\cdot(v_i-v_j)\ge0$ 给出，故在球面上闭；有限个内积必有最大值，所以构成覆盖。若同一 $C_i$ 包含 $x,-x$，则 $x\cdot v_i$ 同时是所有 $x\cdot v_j$ 的最大值和最小值，故它们全等于某个 $c$。又 $\sum_jv_j=0$，所以 $(n+2)c=0$、$c=0$。前 $n+1$ 个 $v_j$ 是标准基，于是 $x$ 的所有坐标都为零，违反 $x\in S^n$。所以没有一个集合含这样一对点。这个多加一集的覆盖说明推论 41.4 的集合数上界是尖锐的。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**42.1** 写总质量为 $M>0$、分布函数为 $G(t)=\mu((-\infty,t])$。由于没有原子，任一 $t$ 的左、右极限均等于 $G(t)$，因此 $G$ 连续。有限性还给 $G(t)\to0$ 当 $t\to-\infty$，以及 $G(t)\to M$ 当 $t\to+\infty$，故对某个有限 $t_0$ 有 $G(t_0)=M/2$。单点的质量为零，于是 $\mu((-\infty,t_0))=\mu((t_0,\infty))=M/2$。这里只需要左右极限，不需要分布从某个有限位置起就完全消失。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**42.2** 一条经过圆心的直线，由绕圆心的半转将两开半圆盘互换，均匀面积相同，而直线本身面积零。反过来若一直线不经圆心，先取平行且过圆心的直线；将其移到原直线位置时，向移动的一侧截去的质量少了两线之间的一段正面积带（若移出圆盘，该侧质量直接降到零）。因此过圆心是均匀圆盘被严格平分的必要且充分条件。对两个不同圆心，唯一经过二者的直线就是连接它们的直线，恰为共同严格平分线。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**42.3** 取竖直直线 $x_1=0$。对每组点，它的左侧有一个、右侧有一个、直线上还有一个。因此两组都满足严格两侧点数至多 $\lfloor3/2\rfloor=1$，是共同弱平分线。若直线不经过任何一点，对任一组而言左右两侧的点数都是整数且和恰为三，不可能相等；所以不仅不能同时做到，对单独一组也早已不可能。此例位于边界上的点不可强行算作一侧的半个点。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**42.4** 在 $\mathbb R^d$ 选 $d+1$ 个仿射无关的球心 $0,e_1,\ldots,e_d$，分别取任意正半径的球内均匀体积测度。对于任一均匀球，过球心的超平面 由中心对称确实平分；不经过球心则和平行的过心超平面之间有严格正体积的球段，直到截到球外时一侧体积为零。因此任一严格二分超平面必须经过该球心。
+
+若公用平面为 $\{x:u\cdot x=t\}$，经过 $0$ 给 $t=0$，再经过每个 $e_j$ 给 $u_j=0$，所以 $u=0$，不是超平面。矛盾；该组测度不存在共同严格二分。这说明 $d$ 个测度的维数限制具有实际几何内容。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**42.5** 设原子测度为 $\delta_p$。若超平面不经过 $p$，便有一侧质量一、另一侧质量零；若经过 $p$，两个开半空间的质量都为零。不可能都是 $1/2$。这恰违反定理 42.1 所需的所有超平面质量为零条件。不过任选经过 $p$ 的超平面，两个严格开半空间内的点数都是零，均不超过 $\lfloor1/2\rfloor=0$，因此完全满足定理 42.2 的离散弱平分。这解释了两个定理为何不是在有原子情形下彼此矛盾。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** 有限树可反复把悬挂边缩到连接处，直到一点，故范畴数是一。若图有圈，取一棵生成树，至少有一条树外边。树外边加上树中连接它两端的唯一路径形成一个整的一次循环；它非零，因为图没有二维胞腔，而该循环在这条边的系数是 $\pm1$。等价地，对这条边取值一、其余边取值零的胞腔一次上链，在这条循环上取值 $\pm1$，给出非零的 $H^1$ 类。故范畴数至少二。有限一维复形的维数上界给至多二。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** $u^n\ne0$ 把范畴数的下界升到 $n+1$，因为它有 $n$ 个正次数因子，而不是 $2n$ 个。另一方面，$n+1$ 个复仿射开集 $z_i\ne0$ 覆盖 $\mathbb{CP}^n$，各可用比值 $z_j/z_i$ 与 $\mathbb C^n$ 认同，因此可缩。范畴数正好为 $n+1$。实维数上界只能给至多 $2n+1$，$n\ge1$ 时不如仿射图覆盖锋利；$n=0$ 时空间是一点。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** 若二维复形 $Y$ 支配 $T^3$，则命题 43.1 和维数上界给 $4=\operatorname{cat}(T^3)\le\operatorname{cat}(Y)\le3$，矛盾。另一方面，令 $f:T^2\to T^3$ 为 $f(x,y)=(x,y,1)$，$g:T^3\to T^2$ 为 $g(x,y,z)=(x,y)$，则 $gf=\operatorname{id}_{T^2}$，所以 $T^2$ 确实由 $T^3$ 支配。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 每个因子的顶类拉回后，$m$ 项杯积是积空间的顶次生成元（由自由的胞腔同调与跨因子的叉积得到），所以范畴数至少为 $m+1$。在第 $j$ 个球面选两两不同的 $p_{j,1},\ldots,p_{j,m+1}$。取第 $i$ 个开集为 $\prod_j(S^{n_j}\setminus\{p_{j,i}\})$，它是若干欧氏空间的积，内部可缩。对任一元组 $(x_j)$，每个 $x_j$ 至多排除一个索引，$m$ 个坐标至多排除 $m$ 个索引，必还落入一块开集。于是恰需 $m+1$ 块。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** 在每个球面上分别选两个不同于楔点的点，第一块从两球各删第一个点，第二块从两球各删第二个点。商拓扑下这两块都开且覆盖：其在每个球面上的原像分别是开穿孔球，楔点两边都在。用立体投影把每个穿孔球认成欧氏空间，并平移坐标使楔点对应原点；径向同伦在全过程固定楔点，可拼成每块的收缩。把楔和收回其中一个球面的映射有一个包含作为截面，故该球面的非零顶类拉回也非零，范畴数至少二。楔和因而是二，而上一题的两球面之积为三。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**解 44.1。** 设 $H(x,0)=x,H(x,1)=gf(x)$。对 $Y\times Y$ 中的任一带规则 $s_i$ 的开集 $V_i$，取其在 $f\times f$ 下的原像。规则分成三段：先用 $H(x,\cdot)$ 把 $x$ 连到 $gf(x)$，再用 $g(s_i(f(x),f(y),\cdot))$ 把 $gf(x)$ 连到 $gf(y)$，最后逆走 $H(y,\cdot)$ 连到 $y$，各占三分之一参数。所有拼接点两侧的取值相等，所以规则连续，且不增加开集块数。这也说明同伦等价时两边的拓扑复杂度相等。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**解 44.2。** 由作为空间的同胚，$\operatorname{cat}(\mathrm{SO}(3))=\operatorname{cat}(\mathbb{RP}^3)=4$，后一式可用模二三次杯幂和四张坐标开集求出。拓扑群结构用在命题 44.2：对相对旋转 $x^{-1}y$ 规划，再把整条路径左乘 $x$，得到 $\mathrm{TC}(\mathrm{SO}(3))=4$。只知道一般空间的范畴数，不能自动把它识别为拓扑复杂度。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**解 44.3。** 令 $v(z_1,z_2)=(iz_1,iz_2)$。它与原向量的实欧氏内积为零且长度为一，故是全局的单位切场。第一段由 $x$ 和 $v(x)$ 张成的平面半圆从 $x$ 到 $-x$；第二段 $g(-x,y,t)$ 的分母在 $y=x$ 且 $t=1/2$ 时为零，而该块已排除 $y=x$。排除的对角点对全部属于 $U_0$（单位球面上 $x\ne-x$），因此两块仍覆盖。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**解 44.4。** 偶数维下 $z^2=-2u_1u_2$，$u_1u_2$ 在整数、模二或奇素数系数下都是相应的顶次生成元。整数中 $-2$ 非零，模奇素数中也非零，都给三块下界；模二中这个特定平方为零，无法用它取得三块下界。某个系数环的障碍检验没有检出，并不构成两块规则的构造；整数下界依旧排除了两块。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**解 44.5。** 记 $a_i,b_i$ 是由第 $i$ 个 $X$ 因子拉回的类。因为 $a_i^2=b_i^2=0$ 且全是偶次，有 $z_a^2=-2a_1a_2$、$z_b^2=-2b_1b_2$。二式相乘再交换中间两因子不带负号，得到
+$$
+z_a^2z_b^2=4a_1b_1a_2b_2\ne0.
+$$
+这里 $a_1b_1a_2b_2$ 是四个二球面积的整顶次生成元。四个因子 $z_a,z_a,z_b,z_b$ 在对角线上均为零，故 $\mathrm{TC}(S^2\times S^2)\ge5$。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**解 45.1。** 此处 $n-1=1$，所以每个 $q\ge0$ 的整同调均为 $\mathbb Z$。独立地，$\pi_1(\Omega S^2)=\pi_2(S^2)=\mathbb Z$，故连通圈空间的 $H_1$ 是该群的阿贝尔化，仍为 $\mathbb Z$。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**解 45.2。** $n-1=2$，故 $q=0,2,4,6$ 对应 $H_q=H^q=\mathbb Z$，$q=1,3,5$ 对应零。普遍系数公式的扩张项来自 $\operatorname{Ext}^1_{\mathbb Z}(H_{q-1},\mathbb Z)$，而所有同调群均是自由的，所以这些项一律为零。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**解 45.3。** $d_4$ 的三条箭头分别为 $(4,0)\to(0,3)$、$(4,3)\to(0,6)$、$(4,6)\to(0,9)$，每一条从一份 $\mathbb Z$ 到另一份 $\mathbb Z$ 且为同构。继续所有较高格都如此移位，所以稳定时只剩 $(0,0)$ 的 $\mathbb Z$；特别地第三条箭头的目标不要因为出了画出的高度就丢掉。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**解 45.4。** 生成元的纤维次数依次为 $k(n-1)=4k$。由微分自然性，乘数依次是 $(-2)^k$，所以在题给四次上分别为 $1,-2,4,-8$。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**解 45.5。** $S^1$ 不单连通，$\Omega S^1$ 也不连通，不能沿用上文的两列常系数推论。把每条回路升到从 $0$ 出发的实路径，它的终点是绕数 $j\in\mathbb Z$。固定 $j$ 的路径空间是从 $0$ 到 $j$ 的连续实路径的凸仿射空间，可沿线性插值缩到直线 $t\mapsto jt$。故有一份可缩分量对应每个整数，$H_0=\bigoplus_{j\in\mathbb Z}\mathbb Z$，高次同调都为零。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**解 46.1。** $n=3$ 时用普通二项式系数，得 $a_1^2=2a_2$、$a_2a_3=\binom52a_5=10a_5$、$a_1^5=5!a_5=120a_5$。仅用 $a_1$ 生成的子环在 $a_2$ 的次数中只有 $2\mathbb Z a_2$，因此已经漏掉 $a_2$。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**解 46.2。** 此时 $m=1$，下标正是次数。两个奇层相乘给 $a_1^2=0$（次数二）及 $a_3a_5=0$（次数八）。两个第二维的偶层相乘给 $a_2^2=2a_4$（次数四）；而 $a_1a_4=a_5$（次数五），因为 (46.2) 的系数是 $\binom20=1$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**解 46.3。** 整系数关系为 $a_1^p=p!a_p$，模 $p$ 后系数消失，故 $\overline a_1^{\,p}=0$。另一边，整同调自由，普遍系数公式给模 $p$ 的相应次数仍有一份 $\mathbb F_p$；整生成元的约化 $\overline a_p$ 正是它的生成元。用 $\overline a_1$ 单独生成的环在这次数只能给零，不能生成该类。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**解 46.4。** 奇维球面时，$a_1^k=k!a_k$，在 $\mathbb Q$ 中 $k!$ 可逆，所以环就是次数 $n-1$ 的多项式环 $\mathbb Q[a_1]$。偶维球面时保持 $a_1^2=0$，用 $a_2^r=r!a_{2r}$ 得到全部偶层，再乘 $a_1$ 得到奇层，故是 $\Lambda_{\mathbb Q}(a_1)\otimes\mathbb Q[a_2]$，次数分别为 $n-1,2(n-1)$。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**解 46.5。** 在 $a_0$ 上乘数为一。设 $(\Omega f)^*a_{k-1}=d^{k-1}a_{k-1}$，由微分自然性得到
+$$
+d_n\bigl((\Omega f)^*a_k\bigr)
+=f^*x\,(\Omega f)^*a_{k-1}
+=d^k x a_{k-1}.
+$$
+$d_n$ 从相应纤维格到目标格是同构，故 $(\Omega f)^*a_k=d^k a_k$，归纳成立。若 $d=-1$，偶下标层保号、奇下标层变号。
+
+</div>

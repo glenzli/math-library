@@ -119,6 +119,236 @@
       "title": "第二十一章　Eulerian 多项式的正系数还有什么结构"
     },
     {
+      "id": "monomial-polarization-and-regular-specialization",
+      "file": "22_monomial_polarization_and_regular_specialization.md",
+      "title": "第二十二章　把幂拆成平方自由变量，而不改变 Betti 数"
+    },
+    {
+      "id": "lcm-lattice-intervals-and-monomial-betti-numbers",
+      "file": "23_lcm_lattice_intervals_and_monomial_betti_numbers.md",
+      "title": "第二十三章　最小公倍式格：从一个标签下方读出多少关系"
+    },
+    {
+      "id": "eagon-reiner-linearity-and-depth-duality",
+      "file": "24_eagon_reiner_linearity_and_depth_duality.md",
+      "title": "第二十四章　用对偶的局部链接判定线性分解"
+    },
+    {
+      "id": "componentwise-linearity-and-pure-skeleta",
+      "file": "25_componentwise_linearity_and_pure_skeleta.md",
+      "title": "第二十五章　不同维数的面，能否各自给出线性分解"
+    },
+    {
+      "id": "graph-cover-ideals-symbolic-powers-and-bipartite-layers",
+      "file": "26_graph_cover_ideals_symbolic_powers_and_bipartite_layers.md",
+      "title": "第二十六章　每条边都要覆盖几次：图的覆盖理想与符号幂"
+    },
+    {
+      "id": "fractional-vertex-covers-and-symbolic-initial-degrees",
+      "file": "27_fractional_vertex_covers_and_symbolic_initial_degrees.md",
+      "title": "第二十七章　允许半个顶点时，符号幂的次数怎样变化"
+    },
+    {
+      "id": "multigraded-canonical-module-and-relative-face-cycles",
+      "file": "28_multigraded_canonical_module_and_relative_face_cycles.md",
+      "title": "第二十八章　典范模不只数局部维数，还要知道面怎样相接"
+    },
+    {
+      "id": "homology-ball-interior-face-module-and-h-reciprocity",
+      "file": "29_homology_ball_interior_face_module_and_h_reciprocity.md",
+      "title": "第二十九章　有边界的同调球，内面的理想就是典范模"
+    },
+    {
+      "id": "balanced-face-rings-and-colored-parameters",
+      "file": "30_balanced_face_rings_and_colored_parameters.md",
+      "title": "第三十章　平衡面环与按颜色取线性参数"
+    },
+    {
+      "id": "color-selection-and-complementary-flag-h",
+      "file": "31_color_selection_and_complementary_flag_h.md",
+      "title": "第三十一章　选色子复形与互补旗标数"
+    },
+    {
+      "id": "hibi-rings-chain-straightening-and-hilbert-numerator",
+      "file": "32_hibi_rings_chain_straightening_and_hilbert_numerator.md",
+      "title": "第三十二章　把序理想的交并变成单项式的整理规则"
+    },
+    {
+      "id": "hibi-interior-modules-purity-and-palindromic-h-vectors",
+      "file": "33_hibi_interior_modules_purity_and_palindromic_h_vectors.md",
+      "title": "第三十三章　所有极大链等长，才有共同的内点平移"
+    },
+    {
+      "id": "monomial-complete-intersection-lefschetz-strings",
+      "file": "34_monomial_complete_intersection_lefschetz_strings.md",
+      "title": "第三十四章　单项式完全交中的升降算子与 Lefschetz 链"
+    },
+    {
+      "id": "binary-lefschetz-binomial-determinants-in-positive-characteristic",
+      "file": "35_binary_lefschetz_binomial_determinants_in_positive_characteristic.md",
+      "title": "第三十五章　二变量 Lefschetz 矩阵的二项式行列式与有限特征"
+    },
+    {
+      "id": "bipartite-edge-rings-and-chordless-cycle-relations",
+      "file": "36_bipartite_edge_rings_and_chordless_cycle_relations.md",
+      "title": "第三十六章　二部图的边环为什么由无弦偶环给出关系"
+    },
+    {
+      "id": "ferrers-edge-ring-groebner-bases-and-hilbert-series",
+      "file": "37_ferrers_edge_ring_groebner_bases_and_hilbert_series.md",
+      "title": "第三十七章　Ferrers 边环怎样排序，怎样数标准乘积"
+    },
+    {
+      "id": "symbolic-cover-algebras-and-degree-two-generators",
+      "file": "38_symbolic_cover_algebras_and_degree_two_generators.md",
+      "title": "第三十八章　图的符号覆盖代数为什么只需生成到二次"
+    },
+    {
+      "id": "odd-cycle-cover-containments-and-resurgence",
+      "file": "39_odd_cycle_cover_containments_and_resurgence.md",
+      "title": "第三十九章　奇圈的符号幂什么时候真正落入普通幂"
+    },
+    {
+      "id": "polymatroidal-ideals-and-reverse-lex-colons",
+      "file": "40_polymatroidal_ideals_and_reverse_lex_colons.md",
+      "title": "第四十章　多拟阵单项式理想：一次交换怎样给出线性商"
+    },
+    {
+      "id": "products-and-linear-powers-of-polymatroidal-ideals",
+      "file": "41_products_and_linear_powers_of_polymatroidal_ideals.md",
+      "title": "第四十一章　多拟阵理想的乘积和幂：如何计算整条 Betti 斜线"
+    },
+    {
+      "id": "macaulay-inverse-systems-and-artinian-gorenstein-duality",
+      "file": "42_macaulay_inverse_systems_and_artinian_gorenstein_duality.md",
+      "title": "第四十二章　Macaulay 逆系统：用一个多项式读出 Artin Gorenstein 商环"
+    },
+    {
+      "id": "apolarity-and-binary-waring-ranks",
+      "file": "43_apolarity_and_binary_waring_ranks.md",
+      "title": "第四十三章　配极与二元幂和秩：为什么矩阵秩有时候只给一半答案"
+    },
+    {
+      "id": "pure-two-variable-resolutions-and-koszul-duality",
+      "title": "第四十四章　二变量纯分解：Hilbert 分子的约束和 Koszul 对偶",
+      "file": "44_pure_two_variable_resolutions_and_koszul_duality.md"
+    },
+    {
+      "id": "staircase-pure-betti-decompositions-and-length-bounds",
+      "title": "第四十五章　阶梯 Betti 表的纯分解：间距、面积和尖锐长度界",
+      "file": "45_staircase_pure_betti_decompositions_and_length_bounds.md"
+    },
+    {
+      "id": "kruskal-katona-colex-shadows-and-compressions",
+      "title": "第四十六章　Kruskal–Katona 定理：把等大集合排列成最小的影",
+      "file": "46_kruskal_katona_colex_shadows_and_compressions.md"
+    },
+    {
+      "id": "iterated-shadows-and-face-vector-realization",
+      "title": "第四十七章　多层影与面数向量：哪些局部计数可以真的拼成复形",
+      "file": "47_iterated_shadows_and_face_vector_realization.md"
+    },
+    {
+      "id": "integral-homology-torsion-and-characteristic-dependent-betti",
+      "title": "第四十八章　为什么改变底域特征会多出 Betti 数：整数同调的挠元不会平白消失",
+      "file": "48_integral_homology_torsion_and_characteristic_dependent_betti.md"
+    },
+    {
+      "id": "six-vertex-projective-plane-face-ring-and-betti-jump",
+      "title": "第四十九章　六个顶点的实射影平面：把特征二的 Betti 跳变从头算出来",
+      "file": "49_six_vertex_projective_plane_face_ring_and_betti_jump.md"
+    },
+    {
+      "id": "explicit-simplicial-moore-complexes-and-integral-torsion",
+      "title": "第五十章　任意整数阶的挠同调：用两个环和一张锥面造出 Moore 复形",
+      "file": "50_explicit_simplicial_moore_complexes_and_integral_torsion.md"
+    },
+    {
+      "id": "flag-subdivision-suspension-and-beta-jumps",
+      "title": "第五十一章　二次面理想中的特征跳变：取重心细分和悬挂",
+      "file": "51_flag_subdivision_suspension_and_beta_jumps.md"
+    },
+    {
+      "id": "moore-complexes-proper-subcomplexes-and-exact-betti-defect",
+      "title": "第五十二章　把特征跳变锁在完整顶点集：自由边传播与精确 Betti 差",
+      "file": "52_moore_complexes_proper_subcomplexes_and_exact_betti_defect.md"
+    },
+    {
+      "id": "moore-flag-links-depth-and-suspension-defect",
+      "title": "第五十三章　从链接、深度到悬挂的 Betti 差多项式",
+      "file": "53_moore_flag_links_depth_and_suspension_defect.md"
+    },
+    {
+      "id": "private-variable-tor-splitting-and-leaf-edge-recurrence",
+      "title": "第五十四章　私有变量怎样使 Tor 映射消失：叶边的完整 Betti 递推",
+      "file": "54_private_variable_tor_splitting_and_leaf_edge_recurrence.md"
+    },
+    {
+      "id": "path-edge-ring-betti-generating-function-and-closed-form",
+      "title": "第五十五章　路径图边理想的 Betti 闭式：从叶边递推到有理生成函数",
+      "file": "55_path_edge_ring_betti_generating_function_and_closed_form.md"
+    },
+    {
+      "id": "forest-depth-independent-domination-and-minimal-vertex-covers",
+      "title": "第五十六章　森林商环的深度等于最小极大独立集的大小",
+      "file": "56_forest_depth_independent_domination_and_minimal_vertex_covers.md"
+    },
+    {
+      "id": "well-covered-forests-pendant-perfect-matchings-and-cm",
+      "title": "第五十七章　哪些森林是 Cohen–Macaulay 的：每条匹配边都有一个叶端点",
+      "file": "57_well_covered_forests_pendant_perfect_matchings_and_cm.md"
+    },
+    {
+      "id": "whiskered-graph-face-rings-and-explicit-free-basis",
+      "title": "第五十八章　给任意图的每个顶点加一片叶子：显式自由基与 Cohen–Macaulay 性质",
+      "file": "58_whiskered_graph_face_rings_and_explicit_free_basis.md"
+    },
+    {
+      "id": "whiskered-graph-socle-last-betti-and-levelness",
+      "title": "第五十九章　加叶图面环的末端 Betti 数：极大独立集就是 Artinian 约化的底座",
+      "file": "59_whiskered_graph_socle_last_betti_and_levelness.md"
+    },
+    {
+      "id": "clique-whiskering-and-betti-invariant-artinian-reduction",
+      "title": "第六十章　一个新点替代一整个团的配对：团分割加叶与 Betti 不变量",
+      "file": "60_clique_whiskering_and_betti_invariant_artinian_reduction.md"
+    },
+    {
+      "id": "partial-clique-whiskering-residual-rings-and-depth",
+      "title": "第六十一章　只给部分顶点加叶：从剩余诱导子图精确计算深度",
+      "file": "61_partial_clique_whiskering_residual_rings_and_depth.md"
+    },
+    {
+      "id": "artinian-graph-algebra-multigraded-koszul-residual-formula",
+      "title": "第六十二章　Artinian 图代数的多分次 Koszul 公式：双次数变量如何删去邻域",
+      "file": "62_artinian_graph_algebra_multigraded_koszul_residual_formula.md"
+    },
+    {
+      "id": "whiskered-betti-sum-and-characteristic-sensitive-cm-examples",
+      "title": "第六十三章　加叶图的全部 Betti 求和与具有特征跳变的 Cohen–Macaulay 环",
+      "file": "63_whiskered_betti_sum_and_characteristic_sensitive_cm_examples.md"
+    },
+    {
+      "id": "quadratic-monomial-rings-coordinate-koszul-filtration",
+      "title": "第六十四章　二次单项式环的坐标过滤：为什么系数域的分解永远线性",
+      "file": "64_quadratic_monomial_rings_coordinate_koszul_filtration.md"
+    },
+    {
+      "id": "signed-trace-algebra-quadratic-dual-and-clique-reciprocal",
+      "title": "第六十五章　图代数的二次对偶：带符号可交换词与独立集多项式的倒数",
+      "file": "65_signed_trace_algebra_quadratic_dual_and_clique_reciprocal.md"
+    },
+    {
+      "id": "diagonal-bar-ext-algebra-and-quadratic-dual",
+      "title": "第六十六章　为什么二次对偶就是 Koszul 代数的 Ext 代数",
+      "file": "66_diagonal_bar_ext_algebra_and_quadratic_dual.md"
+    },
+    {
+      "id": "koszul-trace-resolution-explicit-differentials",
+      "title": "第六十七章　用迹类作自由生成元：从对偶关系写出显式极小分解",
+      "file": "67_koszul_trace_resolution_explicit_differentials.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

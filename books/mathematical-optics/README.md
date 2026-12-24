@@ -21,6 +21,16 @@
 12. [用一层薄膜消掉两面反光：四分之一波增透](12_quarter_wave_antireflection_and_detuning.md)
 13. [把透明薄膜叠起来，怎么反而做成镜子](13_multilayer_transfer_and_quarter_wave_bragg_mirrors.md)
 14. [布拉格镜挡住哪些频率，禁带边缘又怎样衰减](14_bloch_stop_bands_and_finite_stack_attenuation.md)
+15. [两面布拉格镜之间，为什么反而能透过一个频率](15_mirror_symmetric_defects_and_localized_center_modes.md)
+16. [扫的是整个频率时，缺陷峰有多窄](16_defect_resonance_frequency_line_shape_and_width.md)
+17. [两束光通过直线偏振片都一样亮，怎么还会不一样](17_polarization_coherency_and_stokes_geometry.md)
+18. [只测四次亮度，怎么把偏振的四个数分清](18_tetrahedral_polarimetry_and_noise_projection.md)
+19. [一块透光片为什么可能改变偏振度，却不能磨掉纯态的偏振](19_jones_mueller_determinants_and_diattenuation.md)
+20. [不同光路的读数叠在一起，真实的退偏振如何认出来](20_incoherent_mueller_mixtures_and_positivity_tests.md)
+21. [把无损偏振元件读成转动：波片的顺序为什么重要](21_lossless_jones_rotations_and_composed_waveplates.md)
+22. [绕过三种偏振后，干涉条纹为何移位](22_polarization_triangle_and_pancharatnam_phase.md)
+23. [圆环瞳孔的重叠几何与归一化反差差异](23_annular_pupil_overlap_and_normalized_contrast_tradeoff.md)
+24. [光瞳相位差方差与小像差时的传递函数](24_pupil_phase_variance_and_small_aberration_transfer.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -31,3 +41,5 @@
 第五、六章分别补足近轴矩阵与标量衍射；第七、八章定量区分非相干光学传递、有限像素面积和离散采样。第九章从 Maxwell 切向条件推导 Fresnel 振幅，第十章区分 Brewster 消反射和全反射的倏逝能流。后续可将瞳孔相位像差、部分相干及偏振进一步纳入成像模型。
 
 第十一章把相干平片的多程反射算成透射谱，区分半高宽与相位平均；第十二章在两侧不同的单层膜上证明零反射条件，再辨认相位与膜料失配。
+
+第二十一章从复矩阵导出偏振球转动与波片的合成轴；第二十二章把三个偏振态之间的相角连接到球面三角形与干涉读数。

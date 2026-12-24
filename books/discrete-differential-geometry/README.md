@@ -28,6 +28,29 @@
 19. [想要一组角缺失，怎样从半径里找回来](19_circle_packing_curvature_energy_and_flow.md)
 20. [哪些边一起伸缩，才算是同一次顶点变形](20_length_cross_ratios_and_discrete_conformal_classes.md)
 21. [旧对角线走到哪一步，才能无缝换成新对角线](21_delaunay_walls_and_ptolemy_flips.md)
+22. [换掉共圆四边形的对角线，曲率导数会不会跳](22_curvature_and_cotangent_continuity_across_a_delaunay_flip.md)
+23. [目标曲率刚好跨过翻边墙，局部求解还管用吗](23_local_curvature_inverse_and_newton_across_a_flip.md)
+24. [网格只翻一条边，为什么整张边界响应只改一个方向](24_flip_dirichlet_to_neumann_and_green_rank_one.md)
+25. [Delaunay 网格让刚度更小，为什么第一非零频率反而可能更大](25_global_delaunay_order_and_mesh_mass_counterexample.md)
+26. [在顶点把边权配平，再用它把整张网格抬起来](26_maxwell_cremona_stresses_and_convex_liftings.md)
+27. [给顶点加权，为什么有的点会从剖分里消失](27_weighted_delaunay_power_cells_and_stress_certificates.md)
+28. [怎样用有根森林计算调和坐标的行列式](28_rooted_forest_harmonic_coordinate_determinants.md)
+29. [让三个根的次序阻止整张圆盘翻面](29_convex_disk_tutte_embedding_via_root_paths.md)
+30. [沿三角面送一根箭头，绕顶点回来为什么会转一个角缺失](30_mesh_parallel_transport_and_angle_defect_holonomy.md)
+31. [箭头绕一圈对不上，连接 Laplace 算子的零频就会消失](31_connection_laplacian_and_twisted_cycle_spectrum.md)
+32. [把多面曲面从各个方向看一遍，平均高度指标为什么是角缺失](32_polyhedral_height_indices_and_angle_defect_averages.md)
+33. [曲面多一个把手，为什么平均绝对曲率至少多出一份](33_polyhedral_total_absolute_curvature_and_extrema.md)
+34. [把多面体向外加厚，为什么面、棱和顶点分担不同次数](34_convex_polyhedral_offsets_and_normal_cones.md)
+35. [沿所有方向看轮廓，怎样从平面周长认回棱上的弯曲](35_silhouette_edges_and_mean_width_projection.md)
+
+36. [从不同方向看到的面积，除了平均值还能读出哪些曲面几何](36_polyhedral_brightness_tensor_and_projection_variance.md)
+37. [若得到每个方向的投影面积，究竟可以反推出哪些面](37_projection_zonotope_and_antipodal_area_reconstruction.md)
+
+38. [只给凸多边形的各边法向和长度，怎样把整条边界重新画出来](38_planar_polygon_normal_measure_and_minkowski_reconstruction.md)
+39. [高维凸多面体的面积法向数据，如何从一个最大体积问题重建](39_polytope_minkowski_variational_existence_and_uniqueness.md)
+
+40. [只沿固定法向移动多边形的边，面积的二次型为什么只有一个正方向](40_polygon_support_matrix_and_mixed_area_signature.md)
+41. [多边形周长固定时，面积缺失怎样量出它离圆有多远](41_support_fourier_isoperimetric_deficit_and_polygon_limits.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -48,3 +71,15 @@
 第十八章从三圆外切与内切半径计算角缺失的正权雅可比；第十九章证明曲率势的尺度模刚性、顶点子集界与有解情形的流收敛。
 
 第二十章通过内边交比拼接顶点缩放，并区分代数相容与非退化度量；第二十一章在逆尺度里定位 Delaunay 等号，证明 Ptolemy 翻边的几何条件和代数五边形关系。
+
+第二十六章以对偶图上的仿射跳量证明内边应力与网格抬升的对应。第二十七章把凸性判据用于带权幂图，区分对偶段退化与站点被抬升隐藏。
+
+第二十八章用消块与行展开得到调和坐标的有根森林行列式；第二十九章用不交根路径给一般三角圆盘的正权重心映射逐面证明非退化与保向。
+
+第三十章沿对偶路径运输面向量，并把顶点回转与角缺失对应；第三十一章用闭路回转判断连接算子的核，并在均匀一圈上算出扭转频率。
+
+第三十六章由投影亮度的方向张量恢复面法向二阶面积矩，并计算绝对余弦相关及精确方差；第三十七章将亮度化为投影 zonotope 的支撑函数，由梯度跳跃反演反向合并面积、求投影体体积，并用四面体和八面体给出不可辨识反例。
+
+第三十八章以法向排序和平衡叉积证明有向边长数据的平面 Minkowski 重建；第三十九章通过支撑半空间体积导数、约束最大体积与 Brunn–Minkowski 等号建立高维多面体的存在与平移唯一性。
+
+第四十、四十一章用固定法向支撑矩阵的惯性建立混合面积不等式和切圆多边形的最优性，再由圆周支撑函数的 Fourier 展开计算等周缺失与 Hausdorff 距离界。

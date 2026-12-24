@@ -99,6 +99,26 @@
       "title": "第十七章　自己转得很快的涡团，为什么仍能跟着一条中心轨道走"
     },
     {
+      "id": "separated-vortex-blobs-and-the-point-vortex-limit",
+      "file": "18_separated_vortex_blobs_and_the_point_vortex_limit.md",
+      "title": "第十八章　分开的涡团怎样同时跟住点涡"
+    },
+    {
+      "id": "vortex-centroid-quadrupoles-and-second-order-accuracy",
+      "file": "19_vortex_centroid_quadrupoles_and_second_order_accuracy.md",
+      "title": "第十九章　涡团的质心为什么比最外层粒子更像点涡"
+    },
+    {
+      "id": "linear-couette-inviscid-damping-and-orr-mixing",
+      "file": "20_linear_couette_inviscid_damping_and_orr_mixing.md",
+      "title": "第二十章　涡量一个单位也没少，速度扰动为何会逐渐安静"
+    },
+    {
+      "id": "couette-enhanced-dissipation-and-exact-semigroup",
+      "file": "21_couette_enhanced_dissipation_and_exact_semigroup.md",
+      "title": "第二十一章　加上一点黏性后，剪切让涡量在哪个时标上真的变小"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

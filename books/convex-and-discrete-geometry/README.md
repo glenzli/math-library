@@ -35,6 +35,22 @@
 23. [组标签不许变，删掉多少点还能留下公共交集](23_tolerant_tverberg_and_line_threshold.md)
 24. [数完顶点和棱，还有哪些面的数目已经被决定](24_dehn_sommerville_and_spherical_links.md)
 25. [把顶点放在矩曲线上，哪些点会合成一个面](25_cyclic_polytopes_and_gale_evenness.md)
+26. [给平面上的点加权，哪些点会在剖分中消失](26_power_diagrams_lower_subdivisions_and_hidden_sites.md)
+27. [用每条对角线的折差给正则剖分定坐标](27_regular_triangulation_cones_of_convex_polygons.md)
+28. [面积向量把多边形的三角剖分收进一个多胞体](28_gkz_area_vectors_and_polygon_secondary_polytope.md)
+29. [结合多胞体的每个面对应固定的一组对角线](29_associahedron_face_products_and_trees.md)
+30. [线段和多面体的面，怎样藏在超平面排列里](30_zonotope_faces_and_hyperplane_arrangements.md)
+31. [把一条线段接上去，逐层算出线段和的体积](31_zonotope_extrusion_steiner_and_gram_volumes.md)
+32. [仿射超平面不再共点，怎样用有限域算出排列多项式](32_affine_hyperplane_arrangements_and_finite_field_counts.md)
+33. [室数代入负一，有界室为什么还要看排列的秩](33_affine_arrangement_bounded_regions_and_recession_cones.md)
+34. [格点线段和 Ehrhart 计数与删除收缩](34_lattice_zonotope_ehrhart_fiber_deletion_contraction.md)
+35. [格点线段和相对内部互反与指数](35_lattice_zonotope_interior_reciprocity_and_indices.md)
+36. [图的入度如何排成一座格点多面体](36_graphical_zonotope_indegrees_and_cycle_reversals.md)
+37. [森林怎样数出入度格点，桥又怎样认出最早的内部格点](37_graphical_zonotope_forest_counts_and_codegree.md)
+38. [把极变换的原点放在哪里，极体积才最小](38_polar_volume_variation_and_santalo_point.md)
+39. [怎样让体积与极体积相乘以后，不再偏爱任何坐标轴](39_affine_volume_products_of_simplices_and_parallelotopes.md)
+40. [扩展 Catalan 排列与圆间隙计数](40_extended_catalan_arrangements_and_circular_gaps.md)
+41. [扩展 Shi 排列与循环下降](41_extended_shi_arrangements_and_cyclic_descents.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -55,3 +71,13 @@
 第二十二章以分块提升和彩色 Carathéodory 定理证明 Tverberg 分组并核查锐性；第二十三章以一般批次上界和直线切口判据求出一维耐删分组的精确门槛。
 
 第二十四章由链环的局部 Euler 公式证明 Dehn–Sommerville 对称；第二十五章以矩曲线、Gale 偶性与邻性求循环多胞体全部面数。
+
+第二十六章把幂图译成抬升下凸包，计算内点显隐的权重门槛；第二十七章用边折差给凸多边形的正则剖分锥写出独立坐标，并计算跨墙时何处换对角线。
+
+第三十二章将中央排列的删限扩展到仿射排列并用有限域计数；第三十三章使用衰退锥和共同方向商，证明总室数与相对有界室数的两个代值公式。
+
+第三十四章用闭格点纤维的删除收缩及独立集指数乘法构造格点线段和 Ehrhart 多项式；第三十五章区分同秩与增秩的开纤维递推，证明相对内部互反及边界系数奇偶筛选。
+
+第三十六章以切割不等式和反转有向圈辨认图线段和的入度向量；第三十七章用森林饱和和强连通定向分别数格点与确定最早的内部格点。
+
+第三十八章以极体积的严格凸性求出 Santaló 点；第三十九章用重心坐标直接计算单纯形，并比较三种仿射族的体积积。

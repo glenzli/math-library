@@ -314,6 +314,105 @@ The last isomorphism sends $(u_{00},u_{01},u_{10},u_{11})$ to $(u_{00},u_{11},u_
 
 </div>
 
+### Chapter 9
+
+[Return to the chapter exercises](09_derived_inverse_limits_of_countable_towers.md#exercises)
+
+<div data-mb-solution="v4-9-1-answer" data-mb-for="v4-9-1">
+
+**Solution 9.1.** The difference equations are $x_n-x_{n+1}=b_n$. Take any $x_0$ and then set $x_{n+1}=x_n-b_n$ to solve for every $b$. The difference map is surjective, with zero cokernel. The homogeneous equations require all coordinates to agree; taking coordinate zero identifies the kernel with $M$. Hence the ordinary inverse limit is $M$ and the first derived one is zero by Theorem 9.2.
+
+</div>
+
+<div data-mb-solution="v4-9-2-answer" data-mb-for="v4-9-2">
+
+**Solution 9.2.** In (9.1) each $u_n$ is zero, so the difference map is $\operatorname{id}_{P(A)}$. Its kernel and cokernel both vanish. A compatible sequence must have each coordinate equal to zero, the image of the next under the zero map. Every error sequence is its own solution. Thus the two inverse-limit invariants vanish even if every level is nonzero.
+
+</div>
+
+<div data-mb-solution="v4-9-3-answer" data-mb-for="v4-9-3">
+
+**Solution 9.3.** At level $2$ the inclusion is
+
+$$
+a\longmapsto (u_0u_1(a),u_1(a),a)\in A_0\times A_1\times A_2.
+$$
+
+Projection to level one gives $(u_0u_1(a),u_1(a))$. Applying $u_1$ in the original tower and then embedding at level one gives the same $(u_0u_1(a),u_1(a))$. Thus the square commutes. A section of the projection $B(A)_2\to B(A)_1$ is $(b,c)\mapsto(b,c,0)$. It is a morphism, but it need not produce a section for the original $u_1$. This is the point of the larger tower.
+
+</div>
+
+<div data-mb-solution="v4-9-4-answer" data-mb-for="v4-9-4">
+
+**Solution 9.4.** Given $a_m\in A_m(E)$, first use the transitions to specify all $a_i\ (i<m)$. For $n\ge m$, surjectivity of $A_{n+1}(E)\to A_n(E)$ allows successive choices lifting $a_n$ to $a_{n+1}$. The resulting sequence is compatible and has the prescribed coordinate at level $m$. Evaluation at an extremally disconnected test is exact, so the needed maps of groups are surjective. We choose elements only at the fixed $E$, not a system of lifts natural in every test. No section in the condensed category is needed.
+
+</div>
+
+<div data-mb-solution="v4-9-5-answer" data-mb-for="v4-9-5">
+
+**Solution 9.5.** For the first $N$ equations, start with $x_N=0$ and use $x_n=b_n+2x_{n+1}$ backward, producing an integer solution. A solution of the whole sequence would satisfy
+
+$$
+x_0\equiv\sum_{0\le n<N}2^n b_n=\frac{2^N-1}{3}\pmod{2^N}\quad(N\ \text{even}).
+$$
+
+Thus the integer $3x_0+1$ is divisible by arbitrarily large even powers of two and must be zero. But no integer $x_0$ can make $3x_0+1$ zero. The obstruction lies in the cokernel of the infinite difference map, not in failure of a finite truncation.
+
+</div>
+
+### Chapter 10
+
+[Return to the chapter exercises](10_p_adic_completion_and_limit_obstructions.md#exercises)
+
+<div data-mb-solution="v4-10-1-answer" data-mb-for="v4-10-1">
+
+**Solution 10.1.** The geometric series in $\mathbb Z_3$ sums to $2/(1-3^2)=-1/4$. The denominator $4$ is not divisible by three, so the fraction lies in the completion but not in the ordinary integers. This gives a nonzero class in $\mathbb Z_3/\mathbb Z$. A removable error would have sum equal to the ordinary integer at coordinate zero of its solution by (10.3), a contradiction.
+
+</div>
+
+<div data-mb-solution="v4-10-2-answer" data-mb-for="v4-10-2">
+
+**Solution 10.2.** Take $x_n=0$ for $n>N$, and otherwise define
+
+$$
+x_n=\sum_{j=n}^{N}p^{j-n}b_j .
+$$
+
+On subtracting the subsequent value times the transition, all terms from $j=n+1$ to $N$ cancel, leaving $b_n$, so $d_Ax=b$. Above $N$ both sides are zero. The formula also works for continuous integer-valued functions because it uses only finite sums.
+
+</div>
+
+<div data-mb-solution="v4-10-3-answer" data-mb-for="v4-10-3">
+
+**Solution 10.3.** A discrete pair is extremally disconnected, so evaluation and quotient give $(\mathbb Z_p/\mathbb Z)^2$ coordinatewise. The first sum is zero and the second is $1/(1-p^2)$, giving obstruction $(0,\,1/(1-p^2)+\mathbb Z)$. If continuous integer-valued functions removed the error, restriction to the second point would give an ordinary integer solution and require $1/(1-p^2)$ to be an ordinary integer, a contradiction.
+
+</div>
+
+<div data-mb-solution="v4-10-4-answer" data-mb-for="v4-10-4">
+
+**Solution 10.4.** The inclusion at level $n$ is multiplication by $p^n$. Moving along a transition of $A$ by multiplying by $p$ and then including gives the same map at level $n+1$ by multiplying by $p^{n+1}$ and then using the identity transition. The quotient transition is reduction. For a compatible residue sequence $v$, choose continuous integer lifts $b_n$ on an extremally disconnected test object. Then $b_n-b_{n+1}$ is divisible by $p^n$, so (9.2) gives the error sequence
+
+$$
+a_n=(b_n-b_{n+1})/p^n,\qquad
+\sum_{n=0}^{N-1}p^n a_n=b_0-b_N.
+$$
+
+Since $b_N$ agrees modulo $p^N$ with $v$, the sequence $b_N$ converges to $v$ in the completed integers. Thus the connecting map yields $b_0-v$, which is $-v+\underline{\mathbb Z}$ in the quotient. Changing the lifts changes only an integer term or an image of the difference map, leaving the quotient class unchanged. The minus sign comes from the direction chosen for the difference map.
+
+</div>
+
+<div data-mb-solution="v4-10-5-answer" data-mb-for="v4-10-5">
+
+**Solution 10.5.** If $\gcd(p,m)=1$, multiplication by $p$ is an automorphism of the finite group, so coordinate zero determines the compatible sequence uniquely and the inverse limit is $\underline{\mathbb Z/m\mathbb Z}$. The transitions are surjective, so the first derived inverse limit vanishes. If $m=p^r$, the compatibility relations imply $x_n=p^r x_{n+r}=0$ and all coordinates vanish, so the ordinary limit is zero. For any prescribed error sequence take
+
+$$
+x_n=\sum_{j=0}^{r-1}p^j b_{n+j}.
+$$
+
+Subtracting adjacent values gives $x_n-px_{n+1}=b_n-p^r b_{n+r}=b_n$, so the difference map is still surjective and the first derived limit is zero. The same finite sums work for continuous functions at all condensed evaluations.
+
+</div>
+
 ## Detecting the zero condensed spectrum
 
 By [Chapter 8, Corollary 8.1.4](08_catalogue_and_open_problems.md), restriction to extremally disconnected test objects recovers a hypercomplete condensed spectrum. In this model $(\pi_n E)(P)=\pi_n(E(P))$. If all homotopy sheaves vanish then every $E(P)$ is zero, and the equivalence gives $E\simeq0$.

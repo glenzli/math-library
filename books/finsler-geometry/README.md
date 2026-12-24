@@ -27,6 +27,29 @@
 17. [如果水流只把整张地图等距搬动，怎样把最短路搬回来](17_killing_navigation_exact_reachability_and_cut_times.md)
 18. [沿同一条测地线，方向体积为何还会改变](18_distortion_s_curvature_and_volume_change.md)
 19. [测地路线都是直线，体积沿它走也一定不变吗](19_projective_s_curvature_funk_and_exact_randers.md)
+20. [正向 Hopf–Rinow 与全局最短测地线](20_forward_hopf_rinow_and_global_minimizers.md)
+21. [有向距离的微分、eikonal 方程与最短方向](21_distance_differential_eikonal_and_minimizing_directions.md)
+22. [一条测地线能继续走，却在哪一步不再最短](22_cut_time_and_maxwell_points.md)
+23. [最短路在两份光滑时间表之间换班](23_finite_distance_branches_and_randers_cylinder.md)
+24. [只看最短路线的末段，也能认出距离的导数](24_terminal_barriers_and_distance_differentiability.md)
+25. [割迹上的折痕，怎样满足 eikonal 方程](25_supergradients_and_viscosity_eikonal.md)
+26. [平面范数的余弦反演与正的方向权](26_planar_cosine_transform_and_positive_line_weights.md)
+27. [正的直线权与平面射影尺的反向刻画](27_crofton_line_metrics_and_the_planar_hamel_converse.md)
+28. [用超平面测长，为什么同一面要数两次](28_translation_invariant_hyperplane_lengths_and_crossings.md)
+29. [看对偶球的一个面，判断能不能用正权测长](29_zonoids_dual_balls_and_positive_hyperplane_obstructions.md)
+30. [正矩阵能把两条射线拉近多少](30_hilbert_projective_diameter_and_birkhoff_contraction.md)
+31. [射影收缩怎样同时给出幂迭代速度和谱隙](31_positive_matrix_iteration_and_projective_spectral_gap.md)
+32. [都朝同一个单纯形顶点走，为什么无穷远的读数可以不同](32_simplex_hilbert_horofunctions_and_busemann_rays.md)
+33. [两张无穷远的距离图，何时相差有限的一段绕行](33_simplex_horofunction_detour_parts_and_supports.md)
+34. [把走路的尺换掉，等面积的最优轮廓为什么也要换](34_minkowski_perimeter_and_wulff_curvature.md)
+35. [各向异性周长多出来的部分，怎样约束轮廓的偏差](35_anisotropic_isoperimetric_fourier_deficit_and_stability.md)
+36. [不仅比较方向，还比较大小：有序锥中的 Thompson 距离](36_thompson_order_metric_and_projective_scaling.md)
+37. [正定矩阵的几何平均总是中点，什么时候它是唯一中点](37_positive_matrix_thompson_geodesics_and_midpoint_uniqueness.md)
+38. [范数里的垂直为什么有方向，怎样用面积把它反过来](38_birkhoff_orthogonality_and_planar_antinorm.md)
+39. [拿一个象限决定另一个，怎样造出不是椭圆的对称正交](39_radon_norms_by_quadrant_bipolarity.md)
+
+40. [把经过内部的每条测地线改从入射边界计数，体积怎样守恒](40_finsler_santalo_formula_and_boundary_covector_flux.md)
+41. [只知道边界两点的距离，怎样用混合 Hessian 算出整体体积](41_boundary_distance_mixed_hessian_and_holmes_thompson_volume.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -47,3 +70,11 @@
 第十六、十七章从平移速度球建立 Zermelo 与 Randers 数据的双向公式，再借助 Killing 等距流证明定时可达集与唯一到达方程。
 
 第十八章从测地喷流和相空间守恒求 $S$-曲率；第十九章比较 Funk、Klein 两种直线路线模型，再用换密度的偶部障碍判定欧氏恰当 Randers 扰动。
+
+第二十六至二十九章从平面方向权走到高维超平面交点计数。平移不变的非负权对应由线段逼近的对偶球，其支撑面结构解释了三维中何时不能沿用平面结论。
+
+第三十章从对数单纯形和概率行差导出正矩阵的最佳 Hilbert 收缩率；第三十一章用完备射影距离求唯一正方向，估计归一迭代、非主谱与本原矩阵的多步收缩。
+
+第三十四章把允许不对称的平面 Minkowski 周长转成法向权并识别 Wulff 驻点；第三十五章从混合面积的 Fourier 二次型得到全局亏量与支撑函数稳定性。
+
+第四十章由正则接触体积、入射流盒及切向协向量通量证明 Finsler Santaló 公式与平均穿越时间；第四十一章通过有序边界距离的混合 Hessian 恢复 HT 体积，区分度量刚性与边界势差不变性。

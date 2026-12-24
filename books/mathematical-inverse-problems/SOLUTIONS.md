@@ -1018,3 +1018,324 @@ $$
 可逆变换不损失数据，每种原规则与一个变换后规则对应，故定理 17.3 的常数也原样适用。在题给数值中，$\Sigma^{-1}B=(1/3,1/3)^{\mathsf T}$，所以风险为 $(1+2/3)^{-1}=3/5$，原坐标的权重为 $(1/5,1/5)^{\mathsf T}$。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1。** 因 $|sn_\theta+ut_\theta|^2=s^2+u^2$，投影是 $\sqrt{2\pi}\,e^{-s^2/2}$，和方向无关。一维变换为 $2\pi e^{-\sigma^2/2}$，所以 $(\Lambda p)(\theta,0)=\int_{\mathbb R}|\sigma|e^{-\sigma^2/2}\,d\sigma=2$。式（18.2）给 $f(0)=\pi\cdot2/(2\pi)=1$，与原式一致。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2。** 分解 $a=(a\cdot n_\theta)n_\theta+(a\cdot t_\theta)t_\theta$。投影中把 $u$ 改为 $u-a\cdot t_\theta$，得到 $Rf_a(\theta,s)=Rf(\theta,s-a\cdot n_\theta)$。对 $s$ 变换得到因子 $e^{-i\sigma a\cdot n_\theta}$；二维平移因子 $e^{-ia\cdot\xi}$ 在 $\xi=\sigma n_\theta$ 上正好就是它。这里平移在积分线切向上的分量只重新标记了积分变量。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3。** 当 $|s|\le R$，满足 $s^2+u^2\le R^2$ 的 $u$ 区间长度是 $2\sqrt{R^2-s^2}$；否则长度零。投影对 $s$ 的积分为
+$$
+\int_{-R}^R 2\sqrt{R^2-s^2}\,ds
+=2R^2\int_{-\pi/2}^{\pi/2}\cos^2 t\,dt=\pi R^2 .
+$$
+这是坐标变换后对示性函数的双重积分；该函数可积即可，无须光滑，更无须满足 Schwartz 条件。不能仅据此套用正文针对光滑图像的逐点反演式。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4。** 二维 Plancherel 在频域给 $(2\pi)^{-2}\int|\xi|^{2\beta}|\widehat f(\xi)|^2d\xi$。换为 $(\theta,\sigma)$ 后，幂次因面积元加一，得到 $|\sigma|^{2\beta+1}|\widehat p(\theta,\sigma)|^2$。最后一维 Plancherel 给
+$$
+\||D|^\beta f\|_2^2
+=\frac1{2\pi}\int_0^\pi \|\Lambda^{\beta+1/2}p(\theta,\cdot)\|_2^2\,d\theta .
+$$
+需要读出的是 $\beta+1/2$ 阶的一维投影滤波范数。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5。** 令两项上界 $A T^{-\alpha}$ 与 $\delta T^{1/2}/\sqrt{2\pi}$ 相等，得 $T=(\sqrt{2\pi}A/\delta)^{2/(2\alpha+1)}$。把它代入两项的和得到误差界
+$$
+2A^{1/(2\alpha+1)}
+\left(\frac{\delta}{\sqrt{2\pi}}\right)^{2\alpha/(2\alpha+1)} .
+$$
+这里的配平是便于明确得出幂次的选择，并没有声称取到最坏误差的最优常数。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1。** 取 $f(x_1,x_2)=a(x_1)b'(x_2)$。非零紧支撑的 $b$ 不会是常数，故 $b'\not\equiv0$，$f$ 非零。沿法向 $(1,0)$ 的投影是 $a(s)\int_{\mathbb R} b'(u)\,du=0$。这说明纵向变化可以全部抵消，即使函数并非处处为零。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2。** 取 $f(x_1,x_2)=a'(x_1)b'(x_2)$。沿任一坐标轴方向积分都含一个全直线导数，数据为零。但沿 $n=(1,1)/\sqrt2$ 的投影，其一维傅里叶变换为
+$$
+-\tfrac{\sigma^2}{2}\widehat a(\sigma/\sqrt2)\widehat b(\sigma/\sqrt2).
+$$
+因为 $\widehat a(0)=\int a>0$、$\widehat b(0)=\int b>0$，连续性保证当 $\sigma$ 非零但足够小时，两个因子仍非零。此方向的投影不可能恒零。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3。** 在其中一球内取非零实非负光滑紧支撑函数 $\rho$，设 $\widehat f(\xi)=\rho(\xi)+\rho(-\xi)$。这是非零实偶函数，所以逆变换 $f$ 实值且为 Schwartz 函数。各观测径向线与频率支撑不交，切片公式使其每个观测投影的一维傅里叶变换都为零。所得 $f$ 不可能紧支撑；若紧支撑，则可对 $\widehat f$ 沿复直线使用命题 19.1 的同一解析论证，从它在频域支撑之外的开集为零推出到处为零。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4。** $v\cdot t_\theta=\cos\theta\ge\cos\alpha>0$，可取 $c=\cos\alpha$。设 $M_N=\max_{j=0,\ldots,N}\|\partial_1^j\partial_2^{N-j}\phi\|_\infty$。将方向导数按二项式展开，得到绝对值上界 $(|\sin\theta|+|\cos\theta|)^N M_N\le 2^{N/2}M_N$。任何积分线在支撑球内长至多 $2R$，这样
+$$
+|Rf_k(\theta,s)|\le 2R\,2^{N/2}M_N(k\cos\alpha)^{-N},
+$$
+同时 $|s|>R$ 时值为零。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5。** 取 $f_k^\pm=\phi(1\pm\cos(kv\cdot x))$，两者都非负且支撑在同一球内。以 $R\phi$ 为共同的带噪数据；所需数据误差分别是 $-Rf_k$ 和 $+Rf_k$，两者范数均可因增大 $k$ 而小于 $\delta$。但 $\|f_k^+-f_k^-\|_2=2\|f_k\|_2\to\sqrt2\|\phi\|_2>0$。例如可对每个 $\delta$ 都挑到使二者差大于 $\|\phi\|_2$ 的 $k$。由三角不等式，任何仅根据共同数据给出的单一重建，对至少一幅图像有大于 $\|\phi\|_2/2$ 的误差。
+
+</div>
+
+## 第二十章　圆盘上的脊多项式与 Chebyshev 投影
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+写 $x_1=s\cos\theta-u\sin\theta$。沿对称弦积掉 $u$ 项，得 $2sb(s)\cos\theta$。$x_1$ 关于第一坐标反射变号，故对常数正交；用 $U_1(s)=2s$、$x_1(n_\theta)=\cos\theta$ 也得到同式。对第二个多项式，
+$$
+x_1^2-x_2^2=(s^2-u^2)\cos(2\theta)-2su\sin(2\theta),
+$$
+所以积分为 $\tfrac23 b(s)(4s^2-1)\cos(2\theta)$。它与常数正交，因为换 $x_1,x_2$ 使之变号；与每个线性项正交，因为整体反射 $x\mapsto-x$ 保持它而让线性项变号。边界值为 $\cos(2\theta)$，$U_2(s)=4s^2-1$，和（20.2）相符。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+三个候选是
+$$
+Z_{2,0}=2(x_1^2+x_2^2)-1,\qquad
+Z_{2,\pm2}=(x_1\pm i x_2)^2.
+$$
+全都与一次项正交（整体反射）；后两个与常数正交（角频率非零），第一个常数积分为 $\pi\int_0^1(2t-1)dt=0$，其中 $t=|x|^2$。因而都在 $V_2$，又分别有边界值 $1,e^{2i\theta},e^{-2i\theta}$，由推论 20.3 的唯一性即知它们等于所求。第一个平方范数是 $\pi\int_0^1(2t-1)^2dt=\pi/3$；后两个模平方均为 $|x|^4$，积分为 $\pi\int_0^1t^2dt=\pi/3$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+有 $p=\tfrac12 Z_{2,0}-\tfrac12 Z_{0,0}$，其中 $Z_{0,0}=1$。用（20.2）分别投影，
+$$
+Rp(\theta,s)=\tfrac13 b(s)(4s^2-1)-b(s)=-\tfrac43 b(s)^3.
+$$
+当 $|s|<1$ 时此值非零。两个次数层的边界读数虽互相抵消，但它们各自的偏移轮廓不同，不能在投影中相消。公式（20.2）只适用于一个次数层，不能按普通总次数直接套在这个混合多项式上。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+公式（20.4）给
+$$
+p=\frac14\bigl(2Q_{3,0}-Q_{3,\pi/2}+3Q_{3,3\pi/4}\bigr).
+$$
+这三支脊是 $\alpha_j=\pi j/4$ 给出的正交基子集，每支平方范数为 $\pi$。故所求平方范数为 $\pi(2^2+(-1)^2+3^2)/16=7\pi/8$。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+令 $t=|x|^2$。与任意三次以下单项式求内积，可以先把该单项式沿圆周方向平均。度数为奇数的平均为零；偶数部分的平均只可能是常数或常数倍的 $t$。而
+$$
+\int_0^1(6t^2-6t+1)dt=0,\qquad
+\int_0^1t(6t^2-6t+1)dt=0.
+$$
+所以候选在 $V_4$ 中，且圆周值为一，因此是 $Z_{4,0}$。再用（20.2）与递推得
+$$
+RZ_{4,0}(\theta,s)=\tfrac25 b(s)(16s^4-12s^2+1),
+$$
+只依赖 $s$，与径向对称性相符。
+
+</div>
+
+## 第二十一章　圆盘 Radon 的奇异值与最优次数截断
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+$g_{3,1}$ 满足频率奇偶且 $|1|\le3$，属于可见空间。$g_{2,4}$ 虽奇偶正确却 $|4|>2$，与整个值域闭包正交。因此 $y$ 不在闭包内，到闭包的距离是 $\|2g_{2,4}\|_Y=2$。由 $\sigma_3=\sqrt{\pi/2}$，唯一拟合其可见部分的输入为 $\sqrt{2/\pi}\,f_{3,1}$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+第 $d$ 层有 $d+1$ 个方向，故截断保留 $(N+1)(N+2)/2$ 维。按重数排列时，$s_j=\sigma_d$ 对应的索引段为
+$$
+\frac{d(d+1)}2<j\le\frac{(d+1)(d+2)}2.
+$$
+因此 $d+1$ 与 $\sqrt j$ 同阶，而 $\sigma_d$ 与 $(d+1)^{-1/2}$ 同阶，所以 $s_j\asymp j^{-1/4}$。按度数报告和按单个奇异值索引报告，指数不同正是因为重数增长。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+这些 $g_{d,d}$ 都是允许方向，且相互正交归一；$Y$ 中收敛等价于 $\sum_d(d+1)^{-2\gamma}<\infty$，即 $\gamma>1/2$。要进值域，按（21.3）还要除以 $\sigma_d$，于是输入平方系数之和为 $(2\pi)^{-1}\sum_d(d+1)^{1-2\gamma}$。这恰在 $\gamma>1$ 时有限。端点 $\gamma=1/2$ 在输出空间已发散；$\gamma=1$ 时数据在值域闭包，但其逆系数仍发散。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+$\sigma_1=\sqrt\pi$，所以截断噪声的最坏范数为 $1/4$，先验尾部的最坏范数为 $1/3$，二者正交。由（21.4）最坏范数为 $\sqrt{1/16+1/9}=5/12$。取 $f=\tfrac13 f_{2,0}$ 与 $e=(\sqrt\pi/4)g_{1,1}$；前者恰用完先验预算且被截去，后者恰用完噪声预算并被反演成 $\tfrac14f_{1,1}$。误差的两项正交，因此这个上界被达到。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+取与角度无关的 $e(s)=(1-s^2)^{-1/4}$。无权范数平方为 $\pi\int_{-1}^1(1-s^2)^{-1/2}ds=\pi^2$。但加权范数平方需积分 $\pi(1-s^2)^{-1}$，端点处发散。将它截为 $e_\varepsilon=e\,\mathbf1_{\{|s|\le1-\varepsilon\}}$，无权范数始终不超过 $\pi$，而加权范数平方等于
+$$
+\pi\int_{-1+\varepsilon}^{1-\varepsilon}\frac{ds}{1-s^2}
+=\pi\log\frac{2-\varepsilon}{\varepsilon}\ \longrightarrow\ \infty.
+$$
+这些噪声都在偏移上为偶，故范数换算失效与半圈的方向选择无关。
+
+</div>
+
+## 第二十二章　稀疏凸正则化、软阈值与可核查对偶证书
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+第一坐标阈值 $\alpha/\sigma=1/2$，故 $x_1=(3-1/2)/2=5/4$；第二坐标数据绝对值小于阈值一，第三坐标数据绝对值小于阈值二，二者均为零；第四坐标系数为零，最优也是零。故
+
+$$
+x^\star=(5/4,0,0,0),\qquad r=(1/2,-1/2,1,10).
+$$
+
+计算 $A^\mathsf Tr=(1,-1/2,1/2,0)$，第一坐标等于 $\alpha$ 乘正号，后三坐标的绝对值均不超过一，满足最优判据。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+$A^\mathsf Ty=(2,3)^\mathsf T$，其无穷范数为三。零向量最优的充要条件是 $\alpha\ge3$。由于任意两个最优点必须有相同的预测 $Ax$（平方损失严格凸于预测），所以最优预测只能为零。这里 $A$ 还具有非零行列式 $-1$，本身单射，所以最优向量也是唯一的零向量。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+令 $s=x_1+x_2$，则 $\|x\|_1\ge|s|$，且每个 $s$ 都可选取例如 $(s,0)$ 达到等号。原问题可先最小化
+
+$$
+\tfrac12(s-3)^2+|s|.
+$$
+
+软阈值给出唯一最优 $s=2$，相应值为 $1/2+2=5/2$。若 $s=2>0$，绝对值三角不等式取等当且仅当 $x_1,x_2$ 均非负。因此述及的非负线段恰好是全部最优解。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+对该点，残差 $r=y-Ax^\star=(1,-1/2)^\mathsf T$，并且
+
+$$
+A^\mathsf Tr=(1,-1/2,1/2)^\mathsf T.
+$$
+
+第一坐标非零且符号正；第二、三坐标均为零且对应绝对相关为 $1/2<1$。所以这是最小解；其支撑仅为第一列，该列非零故单射，严格支撑证书还保证唯一。取对偶点 $u=r$，原值为
+
+$$
+F(x^\star)=\frac12(1+1/4)+2=\frac{21}8.
+$$
+
+对偶值为
+
+$$
+D(u)=3+\frac14-\frac12(1+1/4)=\frac{21}8,
+$$
+
+故间隙为零。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+候选的残差 $y-A\widetilde x=(2,-1/2)^\mathsf T$，故原目标值 $F(\widetilde x)=\tfrac12(4+1/4)+1=25/8$。第四题对偶证书值仍为 $21/8$，间隙为 $4/8=1/2$。
+
+也可直接用间隙恒等式：平方项 $\tfrac12\|(2,-1/2)-(1,-1/2)\|^2=1/2$，而 $\|\widetilde x\|_1-\widetilde x^\mathsf TA^\mathsf Tu=1-1=0$。对偶值不超过最优值，所以原候选离最优的目标值差不超过 $1/2$；这里第四题证书已达到最优，故该差实际上恰为 $1/2$。
+
+</div>
+
+## 第二十三章　凸 Bregman 误差、源条件与稀疏支撑的定量稳定
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+直接展开内积，
+
+$$
+\begin{aligned}
+D_{x^\dagger}^J(x,x^\dagger)
+&=\tfrac12\|x\|^2-\tfrac12\|x^\dagger\|^2-\langle x^\dagger,x-x^\dagger\rangle\\
+&=\tfrac12\|x-x^\dagger\|^2.
+\end{aligned}
+$$
+
+若还满足源条件 $x^\dagger=A^*w$，取 $\alpha=c\delta$，定理23.1 给出
+
+$$
+\|x_\alpha^\delta-x^\dagger\|
+\le\sqrt{2\delta(1/(2c)+W+cW^2/2)}.
+$$
+
+因此所得普通范数上界为 $O(\sqrt\delta)$；它并不单凭这一界保证 $O(\delta)$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+Bregman 界由三项相加，
+
+$$
+\frac{\delta^2}{2\alpha}+W\delta+\frac{\alpha W^2}{2}
+=\frac1{400}+\frac3{100}+\frac9{100}=\frac{49}{400}.
+$$
+
+残差界为 $\delta+2\alpha W=1/100+6/50=13/100$。即 Bregman 误差不超过 $0.1225$、残差不超过 $0.13$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+取 $w=1$，则 $p=A^\mathsf Tw=(1,0)\in\partial\|x^\dagger\|_1$。支撑为第一坐标，支撑外 $p_2=0$，可取 $\gamma=0$。$A_S$ 非零标量一，故单射。由软阈值，
+
+$$
+x_\alpha^\delta=(1+\varepsilon-\delta,\,0),
+$$
+
+因为 $1+\varepsilon-\delta\ge1-2\delta>0$。普通误差 $\|x_\alpha^\delta-x^\dagger\|_2=|\varepsilon-\delta|\le2\delta$，而 Bregman 误差恰为 $|1+\varepsilon-\delta|-(1+\varepsilon-\delta)=0$。这显示 Bregman 误差为零不意味着普通向量没有误差。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+取 $w=1$，得 $A^\mathsf Tw=(1,1)\in\partial\|x^\dagger\|_1$。支撑是全部两个坐标，$A_S$ 的核含 $(1,-1)$，故不单射。
+
+令 $s=x_1+x_2$，和前章相同，先最小化 $\tfrac12(s-2)^2+\alpha|s|$ 得 $s=2-\alpha>0$。取 $x_\alpha=(2-\alpha,0)$，其分量非负且和为这个最优 $s$，绝对值三角不等式取等，故它是原问题最小者。Bregman 误差为
+
+$$
+\|x_\alpha\|_1-\|x^\dagger\|_1-(1,1)\cdot(x_\alpha-x^\dagger)
+=(2-\alpha)-2+\alpha=0.
+$$
+
+普通误差为 $\sqrt{(1-\alpha)^2+1}$，趋于 $\sqrt2$ 而非零。这表明若缺少支撑上的单射性，源条件与 Bregman 收敛并不足以控制普通范数误差。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+令 $\alpha=\delta$，$W=2$，则 $B_\alpha=\delta/2+2\delta+2\delta=(9/2)\delta$。定理中的残差组合项为 $(2\delta+2\delta W)/\sigma_S=6\delta$；支撑外组合项为 $(1+\kappa/\sigma_S) B_\alpha/(1-\gamma)=2(9\delta/2)/(1/2)=18\delta$。所以普通误差至多 $24\delta$。若要求误差严格小于 $1/10$，充分条件是 $\delta<1/240$（并且 $\delta>0$）；这样任一真解非零坐标的绝对变化小于其绝对值，故不能改变符号。
+
+</div>

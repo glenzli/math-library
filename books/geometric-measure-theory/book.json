@@ -149,6 +149,76 @@
       "title": "第二十七章　不断放大驻定薄片，什么意义下真的得到一个锥"
     },
     {
+      "id": "half-plane-junctions-and-force-balance",
+      "file": "28_half_plane_junctions_and_force_balance.md",
+      "title": "第二十八章　共用一条边的薄片，怎样在边上达到平衡"
+    },
+    {
+      "id": "calibrated-steiner-trees-and-crossings",
+      "file": "29_calibrated_steiner_trees_and_crossings.md",
+      "title": "第二十九章　三个端点的最短连线，以及为什么十字结点可以拆开"
+    },
+    {
+      "id": "wirtinger-calibrations-and-complex-currents",
+      "file": "30_wirtinger_calibrations_and_complex_currents.md",
+      "title": "第三十章　为什么一张复曲面能给自己证明面积最小"
+    },
+    {
+      "id": "special-lagrangian-phase-and-gradient-graphs",
+      "file": "31_special_lagrangian_phase_and_gradient_graphs.md",
+      "title": "第三十一章　同是拉格朗日图，为什么还要检查一个相位"
+    },
+    {
+      "id": "planar-kakeya-tube-overlaps-and-minkowski-dimension",
+      "file": "32_planar_kakeya_tube_overlaps_and_minkowski_dimension.md",
+      "title": "第三十二章　方向各不相同的细管，能挤进多小的面积"
+    },
+    {
+      "id": "multiscale-kakeya-coverings-and-hausdorff-dimension",
+      "file": "33_multiscale_kakeya_coverings_and_hausdorff_dimension.md",
+      "title": "第三十三章　每个方向留下一截，也足以得到 Hausdorff 维数"
+    },
+    {
+      "id": "atomic-flat-norm-and-partial-transport",
+      "file": "34_atomic_flat_norm_and_partial_transport.md",
+      "title": "第三十四章　点质量是搬过去，还是留在原地"
+    },
+    {
+      "id": "measure-flat-norm-duality-and-cumulative-formula",
+      "file": "35_measure_flat_norm_duality_and_cumulative_formula.md",
+      "title": "第三十五章　连续的点质量如何搬运，一维又如何只看累计差"
+    },
+    {
+      "id": "smooth-normal-tubes-and-curvature-polynomial",
+      "file": "36_smooth_normal_tubes_and_curvature_polynomial.md",
+      "title": "第三十六章　沿两侧包住一张光滑面，管的体积为什么是精确多项式"
+    },
+    {
+      "id": "surface-tube-volume-and-gauss-bonnet",
+      "file": "37_surface_tube_volume_and_gauss_bonnet.md",
+      "title": "第三十七章　用两种厚度包一张闭曲面，怎样从体积差读出 Euler 示性数"
+    },
+    {
+      "id": "four-corner-cantor-pure-unrectifiability-and-cone-escape",
+      "file": "38_four_corner_cantor_pure_unrectifiability_and_cone_escape.md",
+      "title": "第三十八章　四角 Cantor 集有一维长度，为什么哪里都没有切线"
+    },
+    {
+      "id": "four-corner-exceptional-rational-projections-and-digit-collisions",
+      "file": "39_four_corner_exceptional_rational_projections_and_digit_collisions.md",
+      "title": "第三十九章　同一个四角集，有的投影是零，有的却铺满一段"
+    },
+    {
+      "id": "bv-translation-and-fractional-perimeter-limit",
+      "file": "40_bv_translation_and_fractional_perimeter_limit.md",
+      "title": "第四十章　把集合平移一小步，非局部周长怎样收回到普通周长"
+    },
+    {
+      "id": "fractional-variation-converse-and-gamma-convergence",
+      "file": "41_fractional_variation_converse_and_gamma_convergence.md",
+      "title": "第四十一章　只有分数阶差分的界，能否反推出总变差并保住极小化下界"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

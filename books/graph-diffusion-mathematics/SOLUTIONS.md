@@ -1102,42 +1102,42 @@ $$
 
 <div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
 
-写 \(b=e^{-2t}\ge0\)。\(n=1\) 时 \(P(+1)=(1+b)/2\)，相应均匀概率为 \(1/2\)，故距离为 \(b/2\)。\(n=2\) 时 \((+,+)\) 的概率为 \((1+b)^2/4\)，两个不同号状态各为 \((1-b^2)/4\)，\((-,-)\) 为 \((1-b)^2/4\)。后三项均不超过 \(1/4\)，因此距离恰是 \((+,+)\) 上的正差，即 \((2b+b^2)/4\)。这两个小例都不需要取极限或近似。
+写 $b=e^{-2t}\ge0$。$n=1$ 时 $P(+1)=(1+b)/2$，相应均匀概率为 $1/2$，故距离为 $b/2$。$n=2$ 时 $(+,+)$ 的概率为 $(1+b)^2/4$，两个不同号状态各为 $(1-b^2)/4$，$(-,-)$ 为 $(1-b)^2/4$。后三项均不超过 $1/4$，因此距离恰是 $(+,+)$ 上的正差，即 $(2b+b^2)/4$。这两个小例都不需要取极限或近似。
 
 </div>
 
 <div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
 
-\(\chi_S\chi_T=\chi_{S\triangle T}\)，而在 \(\pi_n\) 下非空积中每个符号独立、均值为零，所以其平均为零；空积为一。这给出 \(2^n\) 个正交归一函数。展开 \(\prod_i(1+b x_i)\)，在 \(\chi_S\) 上的系数正是 \(b^{|S|}\)。减去常数项 \(1\) 后，由平方范数的正交和，
-\[
+$\chi_S\chi_T=\chi_{S\triangle T}$，而在 $\pi_n$ 下非空积中每个符号独立、均值为零，所以其平均为零；空积为一。这给出 $2^n$ 个正交归一函数。展开 $\prod_i(1+b x_i)$，在 $\chi_S$ 上的系数正是 $b^{|S|}$。减去常数项 $1$ 后，由平方范数的正交和，
+$$
  \mathbb E_{\pi_n}(R_{n,t}-1)^2=\sum_{S\ne\varnothing}b^{2|S|}
         =(1+b^2)^n-1.
-\]
-也可以从 \(\mathcal L\chi_S=-2|S|\chi_S\) 直接看出这些系数的指数衰减。
+$$
+也可以从 $\mathcal L\chi_S=-2|S|\chi_S$ 直接看出这些系数的指数衰减。
 
 </div>
 
 <div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
 
-在 \(t=\tfrac14\log n+s\) 时，每位偏置 \(e^{-2s}/\sqrt n\to0\)。不过坐标和的均值相对其均匀标准差仍有 \(nb/\sqrt n=e^{-2s}\)，是非零的固定量，因此整个分布仍可在常数概率层面被区分。时间再加 \(\Delta\)，这个标准化均值乘 \(e^{-2\Delta}\)，剖面参数也按此变化。给定 \(\delta=2\Phi(1)-1\)，令 \(e^{-2s}/2=1\)，得 \(s=-\tfrac12\log2\)，所以 \(t_\mathrm{mix}^{(n)}(\delta)=\tfrac14\log n-\tfrac12\log2+o(1)\)。
+在 $t=\tfrac14\log n+s$ 时，每位偏置 $e^{-2s}/\sqrt n\to0$。不过坐标和的均值相对其均匀标准差仍有 $nb/\sqrt n=e^{-2s}$，是非零的固定量，因此整个分布仍可在常数概率层面被区分。时间再加 $\Delta$，这个标准化均值乘 $e^{-2\Delta}$，剖面参数也按此变化。给定 $\delta=2\Phi(1)-1$，令 $e^{-2s}/2=1$，得 $s=-\tfrac12\log2$，所以 $t_\mathrm{mix}^{(n)}(\delta)=\tfrac14\log n-\tfrac12\log2+o(1)$。
 
 </div>
 
 <div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
 
-总速率一的生成元是原生成元除以 \(n\)，等同于每个位以速率 \(1/n\) 独立翻转（泊松时钟按选中的坐标分流也给这个结论）。由 Walsh 基，最小正衰减率为 \(2/n\)。其时刻 \(t\) 的分布对应原模型时刻 \(t/n\)，所以固定阈值下混合时刻为
-\[
+总速率一的生成元是原生成元除以 $n$，等同于每个位以速率 $1/n$ 独立翻转（泊松时钟按选中的坐标分流也给这个结论）。由 Walsh 基，最小正衰减率为 $2/n$。其时刻 $t$ 的分布对应原模型时刻 $t/n$，所以固定阈值下混合时刻为
+$$
  \frac n4\log n-\frac n2\log\!\left(2\Phi^{-1}\!\left(\tfrac{1+\delta}{2}\right)\right)+o(n).
-\]
-谱隙倒数只是 \(n/2\)；还需知道偏置能在 \(n\) 个方向上累积，才知道多出的 \(\log n\) 以及窗口形状。
+$$
+谱隙倒数只是 $n/2$；还需知道偏置能在 $n$ 个方向上累积，才知道多出的 $\log n$ 以及窗口形状。
 
 </div>
 
 <div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
 
-其余 \(n-k\) 位原已独立均匀，之后仍是独立均匀，和前 \(k\) 位保持独立。若 \(Q\) 是这部分的共同分布，则
-\(\|P\otimes Q-\pi\otimes Q\|_{\rm TV}=\tfrac12\sum_{x,y}|P(x)-\pi(x)|Q(y)=\|P-\pi\|_{\rm TV}\)。
-于是距离就是 \(k\) 维坐标链的距离。若 \(k=\lfloor\sqrt n\rfloor\)，中心 \(\tfrac14\log k=\tfrac18\log n+o(1)\)；系数为 \(1/8\)，而不是全固定时的 \(1/4\)。
+其余 $n-k$ 位原已独立均匀，之后仍是独立均匀，和前 $k$ 位保持独立。若 $Q$ 是这部分的共同分布，则
+$\|P\otimes Q-\pi\otimes Q\|_{\rm TV}=\tfrac12\sum_{x,y}|P(x)-\pi(x)|Q(y)=\|P-\pi\|_{\rm TV}$。
+于是距离就是 $k$ 维坐标链的距离。若 $k=\lfloor\sqrt n\rfloor$，中心 $\tfrac14\log k=\tfrac18\log n+o(1)$；系数为 $1/8$，而不是全固定时的 $1/4$。
 
 </div>
 
@@ -1145,47 +1145,463 @@ $$
 
 <div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
 
-有偏与均匀分布在这一位上的全变差等于 \(a/2\)，乘上其余坐标的共同分布不会改变距离。若硬用高斯剖面，则给
-\[
+有偏与均匀分布在这一位上的全变差等于 $a/2$，乘上其余坐标的共同分布不会改变距离。若硬用高斯剖面，则给
+$$
  2\Phi(a/2)-1=2\int_0^{a/2}\varphi(u)\,du
    \le a/\sqrt{2\pi}<a/2 .
-\]
-实际距离更大。这一族满足 \(S_n\to a^2\)，但最大单坐标偏置始终为 \(a\)，没有趋零，故不满足临界定理的小偏置假设。
+$$
+实际距离更大。这一族满足 $S_n\to a^2$，但最大单坐标偏置始终为 $a$，没有趋零，故不满足临界定理的小偏置假设。
 
 </div>
 
 <div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
 
-第一批中心系数 \(1/(4c_1)=1/8\)，第二批系数 \(\gamma/(4c_2)=1/8\)，所以 \(t=(1/8)\log n+s\) 时 \(S_n(t)\to e^{-8s}+e^{-4s}\)。全变差极限是
-\(2\Phi(\sqrt{e^{-8s}+e^{-4s}}/2)-1\)。若指数换为 \(1/3\)，第二批中心系数变为 \(1/12<1/8\)，全体中心仍为 \((1/8)\log n\)，但窗口中第二批总偏置平方量降为 \(n^{-1/6}e^{-4s}(1+o(1))\)，消失。此时极限为 \(2\Phi(e^{-4s}/2)-1\)。
+第一批中心系数 $1/(4c_1)=1/8$，第二批系数 $\gamma/(4c_2)=1/8$，所以 $t=(1/8)\log n+s$ 时 $S_n(t)\to e^{-8s}+e^{-4s}$。全变差极限是
+$2\Phi(\sqrt{e^{-8s}+e^{-4s}}/2)-1$。若指数换为 $1/3$，第二批中心系数变为 $1/12<1/8$，全体中心仍为 $(1/8)\log n$，但窗口中第二批总偏置平方量降为 $n^{-1/6}e^{-4s}(1+o(1))$，消失。此时极限为 $2\Phi(e^{-4s}/2)-1$。
 
 </div>
 
 <div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
 
-把平方根密度按坐标因子相乘，再在 \(\pi_n\) 下独立取期望，得到
-\[
+把平方根密度按坐标因子相乘，再在 $\pi_n$ 下独立取期望，得到
+$$
  \mathcal A(P_n,\pi_n)
   =\prod_i\frac{\sqrt{1+b_{n,i}}+\sqrt{1-b_{n,i}}}{2}.
-\]
-单因子对小 \(b\) 为 \(1-b^2/8+O(b^4)\)，因为奇次项相消。取对数求和，得
-\(\log\mathcal A=-S_n/8+O(S_n\max_i b_{n,i}^2)\)。因此极限为 \(e^{-\rho^2/8}\)。它与全变差同由总偏置控制，却不是同一个数值曲线。
+$$
+单因子对小 $b$ 为 $1-b^2/8+O(b^4)$，因为奇次项相消。取对数求和，得
+$\log\mathcal A=-S_n/8+O(S_n\max_i b_{n,i}^2)$。因此极限为 $e^{-\rho^2/8}$。它与全变差同由总偏置控制，却不是同一个数值曲线。
 
 </div>
 
 <div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
 
 单个位相对均匀分布的熵为
-\[
+$$
  d(b)=\frac{1+b}{2}\log(1+b)+\frac{1-b}{2}\log(1-b)
      =\frac12 b^2+O(b^4).
-\]
-例如 \(d'(b)=\operatorname{artanh}(b)=b+O(b^3)\)，且 \(d(0)=0\)，积分得展开。乘积分布的对数密度是单坐标对数密度之和，期望线性给 \(D(P_n\Vert\pi_n)=\sum_i d(b_{n,i})=\frac12S_n+O(S_n\max_i b_{n,i}^2)\)，故趋于 \(\rho^2/2\)。
+$$
+例如 $d'(b)=\operatorname{artanh}(b)=b+O(b^3)$，且 $d(0)=0$，积分得展开。乘积分布的对数密度是单坐标对数密度之和，期望线性给 $D(P_n\Vert\pi_n)=\sum_i d(b_{n,i})=\frac12S_n+O(S_n\max_i b_{n,i}^2)$，故趋于 $\rho^2/2$。
 
 </div>
 
 <div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
 
-取一个均匀符号 \(Y\)，令 \(x_i=Y\) 对 \(i=1,\ldots,n\)。每个边缘均匀，所以所有偏置为零，但联合分布只把概率各 \(1/2\) 放在全 \(+1\) 与全 \(-1\) 两个点。均匀乘积在这个二点集合上的概率为 \(2^{1-n}\)，其余点在相关分布下权为零。逐点的正差恰在二点集上，所以全变差为 \(1-2^{1-n}\to1\)。这说明独立性不能仅由边缘均匀取代。
+取一个均匀符号 $Y$，令 $x_i=Y$ 对 $i=1,\ldots,n$。每个边缘均匀，所以所有偏置为零，但联合分布只把概率各 $1/2$ 放在全 $+1$ 与全 $-1$ 两个点。均匀乘积在这个二点集合上的概率为 $2^{1-n}$，其余点在相关分布下权为零。逐点的正差恰在二点集上，所以全变差为 $1-2^{1-n}\to1$。这说明独立性不能仅由边缘均匀取代。
+
+</div>
+
+## 第二十一章　分离距离与强平稳刷新
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1** 只有左块能覆盖第一位，只有右块能覆盖第三位，故完全覆盖当且仅当两个时钟都至少响一次。第二位任一块一响就已刷新，并不添加独立等待。由独立的两个首次时间，
+$$
+ \operatorname{sep}_x(t)=1-(1-e^{-at})(1-e^{-bt})
+                       =e^{-at}+e^{-bt}-e^{-(a+b)t}.
+$$
+三坐标的未刷新事件不是独立事件；这里能相乘的是两块的首次响钟事件。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2** 若全局时钟已响，立刻完成覆盖；若它未响，则须两个不交块都响了。于是
+$$
+ \operatorname{sep}_x(t)=e^{-ct}\bigl(e^{-at}+e^{-bt}-e^{-(a+b)t}\bigr).
+$$
+积分非负尾概率，得 $\mathbb E\tau=(a+c)^{-1}+(b+c)^{-1}-(a+b+c)^{-1}$。这不等于先给两个子块加上速率 $c$ 后再把两个刷新时刻当独立；同一份全局时钟同时驱动二者。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3** 一次更新后，两位的边缘各自公平，但整体只在 $00,11$ 上各有一半概率，$01,10$ 都没有质量。所以独立公平乘积律不被这次更新保持；从任意起点多次刷新也不会改变刷新后的这种完全相关。定理 21.2 的条件“同块中的抽签也是乘积律”被删除了，故从“各坐标已被更新”不能推出“停止位置服从乘积平稳律”。共同的时钟索引无妨，共同的抽签值则另当别论。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4** 单坐标未刷新是所有包含它的块的时钟均未响，概率 $e^{-t\rho_i}$。并事件的概率至少为最大单项概率，至多为单项之和与一中较小者，结合 (21.4) 即得不等式。若只有一只全局钟，完全覆盖的首时刻就是它第一次响起，分离距离 $e^{-\lambda t}$。若各自有一只独立速率 $\lambda$ 的单坐标钟，分离距离为 $1-(1-e^{-\lambda t})^m$。两种模型的每个坐标边缘速率相同，差别完全由覆盖事件的相关性造成。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5** $X_1=0$ 的概率为一半，此时停止位置为零；在另一半样本，第二步之后几乎必然最终出现一，于是停止位置为一。因此 $X_\tau$ 公平，边际分布平稳。然而 $\tau=1$ 时停止位置必为零，$\tau>1$ 时必为一，显然不独立。它不是强平稳停时，不能将条件在停步编号上的位置律替换成 $\pi$。
+
+</div>
+
+## 第二十二章　生灭链吸收对偶与分离谱表
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1** 平稳概率是 $\pi_0=d/(u+d)$、$\pi_1=u/(u+d)$，故 $H_0=\pi_0,H_1=1$。由 (22.1)，$u_0^*=d/H_0=u+d$，另一个状态吸收，所以尾概率是 $e^{-(u+d)t}$。原链从 $0$ 到 $1$ 的概率为 $\pi_1(1-e^{-(u+d)t})$，相应比值为 $1-e^{-(u+d)t}$，小于在状态 $0$ 的比值，得到同一分离距离。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2** 原链平稳律均匀，故 $H_0=1/3,H_1=2/3,H_2=1$，给 $u_0^*=2,u_1^*=3/2,d_1^*=1/2$，状态 $2$ 吸收。原来的 $-Q$ 对角为 $1,2,1$，相邻非对角为 $-1$，其三个独立向量 $(1,1,1),(1,0,-1),(1,-2,1)$ 的本征值分别为 $0,1,3$。因此吸收时间是速率一和三的独立指数和，密度为 $\tfrac32(e^{-t}-e^{-3t})$。积分其尾得
+$$
+ \operatorname{sep}_0(t)=\frac{3e^{-t}-e^{-3t}}{2}.
+$$
+这个分布表达式不否定吸收链路径在状态一可返回零。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3** 均匀平稳律给 $H_i=(i+1)/(N+1)$。对 $0\le i<N$ 有 $u_i^*=(i+2)/(i+1)$、$d_i^*=i/(i+1)$（$i=0$ 时后者为零）。原链内部的上、下跳率相同；对偶内部净向右漂移为 $u_i^*-d_i^*=2/(i+1)>0$。这不是原链突然失去可逆性，而是新的状态代表一个越来越长的平稳前缀，吸收时才是完整的平稳律。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4** 由调和级数的积分比较，$\mu_N=\sum_{j=1}^Nj^{-1}=\log N+O(1)$。$v_N=\sum_{j=1}^N j^{-2}$ 有界且至少为一，故为常数量阶。于是 $\sqrt{v_N}/\mu_N\to0$，有分离突降，中心在 $\mu_N$、亦即 $\log N+O(1)$。这里从谱表就得到相对时间突降；若要计算窗口内完整剖面，通常还需利用指数和的具体分布。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5** 记 $E_{j_N}$ 为该速率的指数等待。所有等待非负，故
+$$
+ \operatorname{sep}_0(a\mu_N)=\mathbb P\left(\sum_j E_j>a\mu_N\right)
+ \ge\mathbb P(E_{j_N}>a\mu_N)=e^{-a\mu_N\lambda_{j_N}}\ge e^{-a/c}.
+$$
+它阻止在 $a\mu_N$ 时分离趋于零，因此与 (22.4) 所定义的以 $\mu_N$ 为中心的突降不相容。这一证明只用端点起步的分离尾式，而没有在一般起点上套用。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章](23_dynamic_boundary_response_and_thermal_memory.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 记 $W=w_a+w_b$、$\lambda=W/c$，内部方程为 $c\dot u_o+Wu_o=w_a$，初值为零。所以 $u_o(t)=(w_a/W)(1-e^{-\lambda t})$。两个净通量按外向内部的方向读数，分别为
+$$
+j_a(t)=w_a\left(1-\frac{w_a}{W}(1-e^{-\lambda t})\right),\qquad
+j_b(t)=-\frac{w_bw_a}{W}(1-e^{-\lambda t}).
+$$
+刚加热时，$a$ 送出 $w_a$，$b$ 读到零；稳态时分别趋于 $w_aw_b/W$ 和 $-w_aw_b/W$，和串联系数相同。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 甲在 $T+t$ 时已经加热了 $T+t$，乙只加热了 $t$。由上一题，两实验内点温度差（甲减乙）为 $(w_a/W)e^{-\lambda t}(1-e^{-\lambda T})>0$。两实验当前 $g_a$ 相同，故甲的向内通量较小，定量地
+$$
+j_a^{(1)}(T+t)-j_a^{(2)}(T+t)
+=-\frac{w_a^2}{W}e^{-\lambda t}(1-e^{-\lambda T}).
+$$
+此差随 $t$ 衰减，但在有限时间内仍保留不同加热历史的影响。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** $g=0$ 时 $q(t)=e^{-tA}q(0)$，而二次存储量为 $\|q(t)\|^2/2$。时间导数是 $-q(t)^{\mathsf T}Aq(t)$；因 $e^{-tA}$ 在有限时间可逆，非零初态在任意有限时间仍非零，导数严格负。又因 $A$ 的所有特征值为正，$q(t)$ 衰减到零。边界温度固定为零不等于通量为零：例如上题仅有一个初温为正的内点而两边界温度为零，$j_a=-w_a u_o(t)$、$j_b=-w_b u_o(t)$ 都非零，热量正在从内点流出。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 记 $W=w_a+w_b$、$z=(w_a,w_b)^{\mathsf T}$，则
+$$
+S(s)=\operatorname{diag}(w_a,w_b)-\frac{zz^{\mathsf T}}{W+cs},\qquad
+S(0)=\frac{w_aw_b}{W}\begin{pmatrix}1&-1\\-1&1\end{pmatrix}.
+$$
+前一式的高频极限为 $\operatorname{diag}(w_a,w_b)$，行和为 $w_a,w_b$；静态矩阵的行和都是零。对于当前正在升温的内部点，$j_a+j_b=w_a g_a+w_b g_b-Wu_o=c\dot u_o$ 被用于储热，所以不能再要求每一时刻的边界通量和为零。高频极限只是很快的边界变化下，内点温度响应相对较小。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 控制器供热为 $J=j_B+M_B\dot g$；后一项是边界自身的温度变化所用的通量。用 (23.4) 再加 $g^{\mathsf T}M_B\dot g$，得到
+$$
+g^{\mathsf T}J
+=\tfrac12\frac{d}{dt}(u_I^{\mathsf T}M_Iu_I+g^{\mathsf T}M_Bg)+u^{\mathsf T}Lu.
+$$
+零初值时在频率域多出 $sM_B$，其二次型实部为 $(\operatorname{Re}s)\,g^*M_Bg\ge0$，因为 $\operatorname{Re}s\ge0$。原来的 $S(s)$ 已通过同一非负性测试，所以总算子 $S(s)+sM_B$ 也通过。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章](24_visible_thermal_modes_and_effective_capacity.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 令 $W=w_a+w_b$、$z=(w_a,w_b)^{\mathsf T}$。调和温度是 $(w_a g_a+w_b g_b)/W$，故 $H=z^{\mathsf T}/W$、$C_{\mathrm{eff}}=c\,zz^{\mathsf T}/W^2$。它的两个非对角元均为正：任一端子改变温度，都会改变同一个内部热容量中的温度。可见率只有 $\lambda_*=W/c$。用上一章的 $S(s)=\operatorname{diag}(w_a,w_b)-zz^{\mathsf T}/(W+cs)$ 或只含一个模式的 (24.5)，都得到余项恰为 $s^2C_{\mathrm{eff}}/(\lambda_*+s)$。定理的上界在本例取等。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 由 $S(s)=2ws/(s+w/c)$，令 $s=0$ 得 $S_0=0$，再求原点导数得 $S'(0)=2w/(w/c)=2c$，刚好是两个内点的热容量之和。静态时，一个端子的温度可将整张连通图带到相同温度，无边温差，故稳态响应恒为零，而与内部有多少热容量或如何分配都无关。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 因两内部点彼此没有边，$A=\operatorname{diag}(w/c_1,w/c_2)$，$G=(w/\sqrt{c_1},w/\sqrt{c_2})^{\mathsf T}$。两个率 $\lambda_i=w/c_i$ 互异，特征投影分别取一个坐标，故边界权重为 $w^2/c_1,w^2/c_2$，都严格正。因此
+$$
+S(s)=2w-\frac{w^2/c_1}{s+w/c_1}-\frac{w^2/c_2}{s+w/c_2}
+$$
+有两个不同的简单极点。两热容量相等时，这两率才重合并合成一个极点。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 逐项求导得到
+$$
+S'(s)=\sum_\lambda\frac{W_\lambda}{(\lambda+s)^2}\succeq0,\qquad
+S''(s)=-2\sum_\lambda\frac{W_\lambda}{(\lambda+s)^3}\preceq0.
+$$
+又有 $g^{\mathsf T}W_\lambda g=\|P_\lambda Gg\|^2$，这些平方和等于 $\|Gg\|^2>0$。因此至少某一个对方向 $g$ 的模式权重严格正，所有分母又保持严格正。所以这一方向上的标量响应 $g^{\mathsf T}S(s)g$ 具有严格正的一阶导数和严格负的二阶导数，确实严格递增且严格凹。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** $g=0$ 时 $q(t)=e^{-tA}q(0)$、$j_a(t)=-G^{\mathsf T}q(t)$。若 $q(0)=(1,-1)^{\mathsf T}$，它按 $e^{-(w+2h)t/c}$ 衰减，且始终与 $G$ 正交，所以端子读数恒为零，即使内部状态起初并不为零。若初态是 $(1,1)^{\mathsf T}$，则按 $e^{-wt/c}$ 衰减，通量为 $-(2w/\sqrt c)e^{-wt/c}$。这是一个可见模式，外露端子读得到从内部向外的净热流。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章习题](25_half_line_thermal_admittance_and_square_root_memory.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 此时特征方程除以 $\kappa$ 后是 $r^2-3r+1=0$。小根 $r=(3-\sqrt5)/2$，故
+$$
+           Y_\infty=\frac{\kappa(\sqrt5-1)}2,\qquad
+           U_2/B=r^2=\frac{7-3\sqrt5}{2}.
+$$
+大根 $(3+\sqrt5)/2$ 大于一，非零倍数会使变换后的温度序列在远处无限增大，和有界序列空间的解不相容；它与小根的和也无法抵消这种增长。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 有理化特征根给
+$$
+ r(s)=\frac{2\kappa}{s+2\kappa+\sqrt{s(s+4\kappa)}}.
+$$
+当 $s\to\infty$，分母为 $2s+O(1)$，因此 $r(s)=\kappa/s+O(s^{-2})$，再乘入 $\kappa(1-r)$ 给所求展开。高频时 $U_1/B\to0$，左端温度变化几乎完全落在第一条热导边上，流量比不超过并接近这条边的热导 $\kappa$，不是所有热容量同时跟着边界升降。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 由正弦平方的积分，
+$$
+      g_1(0)=\frac2\pi\int_0^\pi\sin^2\theta\,d\theta=1.
+$$
+从 $j_{\rm step}(t)=\kappa-\kappa^2\int_0^t g_1(v)\,dv$ 可知初值为 $\kappa$、右导数为 $-\kappa^2$。直接看热平衡，$u_0(0+)=1$，而 $u_1(0)=u_2(0)=0$，因此 $\dot u_1(0+)=\kappa$。边界在阶跃之后是常数，$j'(0+)=-\kappa\dot u_1(0+)=-\kappa^2$，一致。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 线性性给 $j(t)=b_*j_{\rm step}(t)$。令 $C=b_*\sqrt{\kappa/\pi}$。由尾渐近，对任意 $\epsilon>0$，足够大的 $t$ 上有 $(1-\epsilon)C/\sqrt t\le j(t)\le(1+\epsilon)C/\sqrt t$。从一个固定的大时刻积到 $T$，再除以 $2C\sqrt T$，两界分别趋于 $1-\epsilon$ 和 $1+\epsilon$；初段的有限积分除以 $\sqrt T$ 消失，从而得到 $\int_0^T j\sim2C\sqrt T$。瞬时趋零不等于可积：这里的 $t^{-1/2}$ 尾仍不断累积输入。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 对每个 $s>0$ 可在积分下求导，得
+$$
+ Y'_\infty(s)=\int\frac{\lambda}{(s+\lambda)^2}\nu(d\lambda)>0,\qquad
+ Y''_\infty(s)=-2\int\frac{\lambda}{(s+\lambda)^3}\nu(d\lambda)<0 .
+$$
+显式求导则给 $Y'_\infty(s)=(s+2\kappa)/(2\sqrt{s(s+4\kappa)})-1/2$。因此当 $s\downarrow0$，$Y'_\infty(s)\sim\sqrt\kappa/(2\sqrt s)$；趋于无穷的斜率正与导纳本身的平方根首项一致，不能当成一个有限的热容量系数。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章习题](26_finite_heat_chain_boundaries_and_diffusive_crossover.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 固定远端时 $U_2=0$，内点平衡给 $(s+2\kappa)U_1=\kappa B$，所以
+$$
+        Y_D=\kappa\frac{s+\kappa}{s+2\kappa}.
+$$
+绝热时 $U_2=U_1$，故 $(s+\kappa)U_1=\kappa B$，以及 $Y_I=\kappa s/(s+\kappa)$。前者在 $s=0$ 取 $\kappa/2$（两条边串联），后者是 $s+O(s^2)$（只有一个单位热容量）。这不仅核对值，也核对了 $N+1$ 与 $N+1/2$ 的两套边界计数。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 用 $r=e^{-a}\in(0,1)$ 改写两组解。固定端的第一内点响应系数为
+$$
+     r-\frac{r^{2M_D-1}(1-r^2)}{1-r^{2M_D}}<r,
+$$
+绝热端为
+$$
+     r+\frac{r^{2M_I-1}(1-r^2)}{1+r^{2M_I}}>r.
+$$
+半线响应系数是 $r$。热流导纳用 $\kappa$ 乘一减系数，所以小温度响应对应大流入，便有 $Y_D>Y_\infty>Y_I$。固定 $s>0$ 时 $r$ 固定，两个误差分别与 $\kappa(1-r^2)r^{2M_D-1}$、$\kappa(1-r^2)r^{2M_I-1}$ 渐近等价，都是随离散长度指数衰减。这里不能把指数率当作与低频无关的常数。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 稳态的二阶差分为零，所以温度对节点编号仿射。固定端以 $u_0=b_*,u_{N+1}=0$ 确定 $u_n=b_*(1-n/(N+1))$，左端热流为 $\kappa b_* /(N+1)$。绝热端要求最后两个值相同，令斜率为零，因而所有内点温度都等于 $b_*$，左端热流为零。绝热链无论有多少点，静态传热都为零；必须看升温总热量或在小正频率上看斜率，才能区分不同总容量。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 当长度固定，
+$$
+ \frac{Y_D}{Y_\infty}\sim\frac{\sqrt\kappa}{(N+1)\sqrt{s}},\qquad
+ \frac{Y_I}{Y_\infty}\sim N\sqrt{\frac{s}{\kappa}}.
+$$
+前者趋于无穷，后者趋于零。若先固定 $s>0$ 把长度送到无穷，则式 (26.4) 使两个比值都趋于一。这个不交换的是**相对响应的极限**；不能据此声称不缩放的导纳值在两重极限下也得出两个不同数。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 写 $x=\sqrt z$。$x\downarrow0$ 时 $\tanh x=x+O(x^3)$，所以绝热函数 $x\tanh x=z+O(z^2)$。而 $\coth x=x^{-1}+O(x)$，固定端函数 $x\coth x=1+O(z)$。当 $x\to\infty$，两双曲因子都趋于一，故两条曲线除以半线极限 $\sqrt z$ 后都趋于一。$z=1$ 时的比值分别是 $\coth1>1$、$\tanh1<1$；差距正落在有限远端开始可见的尺度。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1 解。** 各坐标 $X_t^{(j)}=N_j^+(t)-N_j^-(t)$ 是两个独立 $\operatorname{Poisson}(\kappa t)$ 变量之差。由独立性及 Poisson 生成函数，
+$$
+ \mathbb E e^{i\theta\cdot X_t}
+ =\prod_{j=1}^d
+   e^{\kappa t(e^{i\theta_j}-1)}
+   e^{\kappa t(e^{-i\theta_j}-1)}
+ =e^{-2\kappa t\sum_j(1-\cos\theta_j)}.
+$$
+各分量均值为 $\kappa t-\kappa t=0$，方差为 $\kappa t+\kappa t=2\kappa t$，不同坐标独立故协方差为零，矩阵为 $2\kappa t I_d$。总跳跃计数由 $2d$ 个速率 $\kappa$ 的 Poisson 过程相加，因此速率为 $2d\kappa$；单坐标只依赖两个方向，所以它的方差率是 $2\kappa$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2 解。** 由独立平稳增量，$X_{s+t}-X_s$ 与 $X_s$ 独立，且分布与 $X_t$ 相同。因此条件化于 $X_s=y$ 得
+$$
+ p_{s+t}(x)=\sum_y \Pr(X_s=y)\Pr(X_{s+t}-X_s=x-y)
+            =\sum_y p_s(y)p_t(x-y).
+$$
+取 $s=t$、$x=0$，再用正负 Poisson 过程对称性 $p_t(-y)=p_t(y)$，得到
+$$
+ p_{2t}(0)=\sum_y p_t(y)p_t(-y)=\sum_y p_t(y)^2 .
+$$
+右侧非负且有限，因为 $p_t(y)\le1$、总概率为一。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3 解。** 跳跃总数为 $\operatorname{Poisson}(2d\kappa t)$，没有跳跃的概率为 $e^{-2d\kappa t}=1-2d\kappa t+O(t^2)$。一次跳跃不可能留在原点，而至少两次的总概率为 $O(t^2)$，所以
+$$
+ p_t(0)=1-2d\kappa t+O(t^2).
+$$
+若只有一次跳跃并且向 $e_1$，概率为 $\kappa t e^{-2d\kappa t}$；其余到达 $e_1$ 的事件均至少需要两次跳跃，故 $p_t(e_1)=\kappa t+O(t^2)$。定理27.2 仅描述 $t\to\infty$ 时的高斯型近似，而且高斯主项在原点随 $t\downarrow0$ 会发散，而真实原点概率趋一，不能将此大时间结果外推至零时间。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4 解。** 分子、分母同时乘 $t^{d/2}$。由统一局部极限，
+$$
+ \lim_{t\to\infty}t^{d/2}p_t(x_t)
+ =(4\pi\kappa)^{-d/2}e^{-|v|^2/(4\kappa)},\qquad
+ \lim_{t\to\infty}t^{d/2}p_t(0)=(4\pi\kappa)^{-d/2}>0 .
+$$
+所以原比例趋于 $e^{-|v|^2/(4\kappa)}$。若 $x_t/\sqrt t$ 无界，可以取某些时刻使高斯主项趋零。式 (27.7) 只给统一绝对误差趋零，除以一个也趋于零的主项后，无法控制所得相对误差。因此仅凭此式不能断言尾部统一相对近似。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5 解。** 用 $d=2$、$\kappa_1=1,\kappa_2=4$ 代入各向异性的常数，
+$$
+ p_t(0)\sim(4\pi t)^{-1/2}(16\pi t)^{-1/2}
+          =\frac1{8\pi t}.
+$$
+缩放坐标 $X_t/\sqrt t$ 的协方差为 $\operatorname{diag}(2,8)$。在缩放变量 $(v_1,v_2)$ 中，高斯等密度曲线满足 $v_1^2/4+v_2^2/16=c$，其中任取 $c>0$。两坐标方向的半轴长分别为 $2\sqrt c$ 与 $4\sqrt c$，因此第二轴与第一轴长之比为 $2:1$。这也与扩散标准差之比 $\sqrt8/\sqrt2=2$ 一致。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1 解。** 此题包含初始访问，故 $N\ge1$。强 Markov 性给 $N$ 的尾概率为 $(3/4)^{m-1}$，因此
+$$
+ \Pr(N\ge4)=(3/4)^3=\frac{27}{64},\qquad
+ \mathbb EN=\sum_{m=1}^\infty(3/4)^{m-1}=4 .
+$$
+利用每次独立驻留的均值 $1/6$，平均原点总占据时间为 $(1/6)\mathbb EN=2/3$。注意最后一个数是时间期望，和访问次数的单位不同。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2 解。** 所有 Poisson 跳跃过程全部加速 $b$ 倍，故 $p_t^{(b\kappa)}(0)=p_{bt}^{(\kappa)}(0)$。在质量 Green 的定义中令 $u=bt$，得到
+$$
+ G_\mu^{(b\kappa)}(0)=\int_0^\infty e^{-\mu t}p_{bt}^{(\kappa)}(0)dt
+ =\frac1b\int_0^\infty e^{-(\mu/b)u}p_u^{(\kappa)}(0)du
+ =\frac1bG_{\mu/b}^{(\kappa)}(0).
+$$
+这仅改变驻留时间，不改变每次跳跃的方向分布，所以嵌入离散链不变，回返概率完全不变。若直接令 $\mu\downarrow0$，总占据时间期望也按 $1/b$ 缩放，包括两边都为无穷的情况。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3 解。** 精确公式给
+$$
+ G_2(0)=\frac1{\sqrt{2(2+4)}}=\frac1{2\sqrt3}.
+$$
+当 $\mu\downarrow0$ 时，$\mu+4\sim4$，故 $G_\mu(0)\sim1/(2\sqrt\mu)$。当 $\mu\to\infty$ 时，
+$$
+ G_\mu(0)=\frac1{\mu\sqrt{1+4/\mu}}\sim\frac1\mu .
+$$
+小质量放大长时间占据，因复返而无界；大质量只能观察非常短的时间，此时主要仍在原点，所以主项正好是杀死时间的均值。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4 解。** 由 (27.8)，$p_t(0)\sim(8\pi t)^{-1}$。令 $C=1/(8\pi)$，对任意 $\varepsilon\in(0,C)$ 选择固定 $T_0$，使 $t\ge T_0$ 时 $(C-\varepsilon)/t\le p_t(0)\le(C+\varepsilon)/t$。积分得
+$$
+ (C-\varepsilon)\log(T/T_0)
+ \le\int_{T_0}^T p_t(0)dt
+ \le(C+\varepsilon)\log(T/T_0).
+$$
+加回有限的起始积分、除以 $\log T$，令 $T\to\infty$ 后再令 $\varepsilon\downarrow0$，得 $\int_0^T p_t(0)dt\sim(8\pi)^{-1}\log T$。相比之下 (28.5) 给 $G_\mu(0)\sim(8\pi)^{-1}\log(1/\mu)$，两者的系数完全相同，因为同一段约 $1/t$ 的长时间尾被两种截断方式读出。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5 解。** 令 $\kappa=1$，平方根项的系数为
+$$
+ 2\sqrt\pi(4\pi)^{-3/2}=\frac1{4\pi}.
+$$
+故
+$$
+ G_0(0)-G_\mu(0)\sim\frac{\sqrt\mu}{4\pi}.
+$$
+按右差商定义，
+$$
+ \frac{G_\mu(0)-G_0(0)}{\mu}
+ \sim -\frac1{4\pi\sqrt\mu}\longrightarrow-\infty .
+$$
+因此虽然 $G_0(0)$ 有限，函数在零质量处却没有有限的右导数。这和三维原点热核的时间尾 $t^{-3/2}$ 有直接联系：占据积分可积，但乘以时间 $t$ 后不再可积。
 
 </div>

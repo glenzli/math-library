@@ -119,6 +119,106 @@
       "file": "21_delaunay_walls_and_ptolemy_flips.md"
     },
     {
+      "id": "curvature-and-cotangent-continuity-across-a-delaunay-flip",
+      "file": "22_curvature_and_cotangent_continuity_across_a_delaunay_flip.md",
+      "title": "第二十二章　换掉共圆四边形的对角线，曲率导数会不会跳"
+    },
+    {
+      "id": "local-curvature-inverse-and-newton-across-a-flip",
+      "file": "23_local_curvature_inverse_and_newton_across_a_flip.md",
+      "title": "第二十三章　目标曲率刚好跨过翻边墙，局部求解还管用吗"
+    },
+    {
+      "id": "flip-dirichlet-to-neumann-and-green-rank-one",
+      "file": "24_flip_dirichlet_to_neumann_and_green_rank_one.md",
+      "title": "第二十四章　网格只翻一条边，为什么整张边界响应只改一个方向"
+    },
+    {
+      "id": "global-delaunay-order-and-mesh-mass-counterexample",
+      "file": "25_global_delaunay_order_and_mesh_mass_counterexample.md",
+      "title": "第二十五章　Delaunay 网格让刚度更小，为什么第一非零频率反而可能更大"
+    },
+    {
+      "id": "maxwell-cremona-stresses-and-convex-liftings",
+      "file": "26_maxwell_cremona_stresses_and_convex_liftings.md",
+      "title": "第二十六章　在顶点把边权配平，再用它把整张网格抬起来"
+    },
+    {
+      "id": "weighted-delaunay-power-cells-and-stress-certificates",
+      "file": "27_weighted_delaunay_power_cells_and_stress_certificates.md",
+      "title": "第二十七章　给顶点加权，为什么有的点会从剖分里消失"
+    },
+    {
+      "id": "rooted-forest-harmonic-coordinate-determinants",
+      "file": "28_rooted_forest_harmonic_coordinate_determinants.md",
+      "title": "第二十八章　怎样用有根森林计算调和坐标的行列式"
+    },
+    {
+      "id": "convex-disk-tutte-embedding-via-root-paths",
+      "file": "29_convex_disk_tutte_embedding_via_root_paths.md",
+      "title": "第二十九章　让三个根的次序阻止整张圆盘翻面"
+    },
+    {
+      "id": "mesh-parallel-transport-and-angle-defect-holonomy",
+      "file": "30_mesh_parallel_transport_and_angle_defect_holonomy.md",
+      "title": "第三十章　沿三角面送一根箭头，绕顶点回来为什么会转一个角缺失"
+    },
+    {
+      "id": "connection-laplacian-and-twisted-cycle-spectrum",
+      "file": "31_connection_laplacian_and_twisted_cycle_spectrum.md",
+      "title": "第三十一章　箭头绕一圈对不上，连接 Laplace 算子的零频就会消失"
+    },
+    {
+      "id": "polyhedral-height-indices-and-angle-defect-averages",
+      "file": "32_polyhedral_height_indices_and_angle_defect_averages.md",
+      "title": "第三十二章　把多面曲面从各个方向看一遍，平均高度指标为什么是角缺失"
+    },
+    {
+      "id": "polyhedral-total-absolute-curvature-and-extrema",
+      "file": "33_polyhedral_total_absolute_curvature_and_extrema.md",
+      "title": "第三十三章　曲面多一个把手，为什么平均绝对曲率至少多出一份"
+    },
+    {
+      "id": "convex-polyhedral-offsets-and-normal-cones",
+      "file": "34_convex_polyhedral_offsets_and_normal_cones.md",
+      "title": "第三十四章　把多面体向外加厚，为什么面、棱和顶点分担不同次数"
+    },
+    {
+      "id": "silhouette-edges-and-mean-width-projection",
+      "file": "35_silhouette_edges_and_mean_width_projection.md",
+      "title": "第三十五章　沿所有方向看轮廓，怎样从平面周长认回棱上的弯曲"
+    },
+    {
+      "id": "polyhedral-brightness-tensor-and-projection-variance",
+      "file": "36_polyhedral_brightness_tensor_and_projection_variance.md",
+      "title": "第三十六章　从不同方向看到的面积，除了平均值还能读出哪些曲面几何"
+    },
+    {
+      "id": "projection-zonotope-and-antipodal-area-reconstruction",
+      "file": "37_projection_zonotope_and_antipodal_area_reconstruction.md",
+      "title": "第三十七章　若得到每个方向的投影面积，究竟可以反推出哪些面"
+    },
+    {
+      "id": "planar-polygon-normal-measure-and-minkowski-reconstruction",
+      "file": "38_planar_polygon_normal_measure_and_minkowski_reconstruction.md",
+      "title": "第三十八章　只给凸多边形的各边法向和长度，怎样把整条边界重新画出来"
+    },
+    {
+      "id": "polytope-minkowski-variational-existence-and-uniqueness",
+      "file": "39_polytope_minkowski_variational_existence_and_uniqueness.md",
+      "title": "第三十九章　高维凸多面体的面积法向数据，如何从一个最大体积问题重建"
+    },
+    {
+      "id": "polygon-support-matrix-and-mixed-area-signature",
+      "file": "40_polygon_support_matrix_and_mixed_area_signature.md",
+      "title": "第四十章　只沿固定法向移动多边形的边，面积的二次型为什么只有一个正方向"
+    },
+    {
+      "id": "support-fourier-isoperimetric-deficit-and-polygon-limits",
+      "file": "41_support_fourier_isoperimetric_deficit_and_polygon_limits.md",
+      "title": "第四十一章　多边形周长固定时，面积缺失怎样量出它离圆有多远"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -114,6 +114,136 @@
       "title": "第二十章　Wu 公式：从对角线读出切丛与自交奇偶"
     },
     {
+      "id": "signature-pontryagin-and-surface-chern-numbers",
+      "file": "21_signature_pontryagin_and_surface_chern_numbers.md",
+      "title": "第二十一章　四维相交的正负，怎样从一个 Pontryagin 数读出"
+    },
+    {
+      "id": "complex-surface-blowup-and-exceptional-class",
+      "file": "22_complex_surface_blowup_and_exceptional_class.md",
+      "title": "第二十二章　拿一个复射影直线换掉一点，哪些特征数会变"
+    },
+    {
+      "id": "chern-numbers-of-complete-intersections",
+      "file": "23_chern_numbers_of_complete_intersections.md",
+      "title": "第二十三章　多条方程相交以后，切丛与陈数怎样改变"
+    },
+    {
+      "id": "branched-double-covers-and-chern-numbers",
+      "file": "24_branched_double_covers_and_chern_numbers.md",
+      "title": "第二十四章　双覆盖的分支曲线怎样改变特征数"
+    },
+    {
+      "id": "todd-classes-hirzebruch-riemann-roch",
+      "file": "25_todd_classes_hirzebruch_riemann_roch.md",
+      "title": "第二十五章　Todd 类与 Hirzebruch–Riemann–Roch 公式"
+    },
+    {
+      "id": "surface-riemann-roch-and-complete-intersection-hilbert-polynomials",
+      "file": "26_surface_riemann_roch_and_complete_intersection_hilbert_polynomials.md",
+      "title": "第二十六章　曲面 Riemann–Roch 与完全交的 Hilbert 多项式"
+    },
+    {
+      "id": "ahat-todd-and-spin-surface-signatures",
+      "file": "27_ahat_todd_and_spin_surface_signatures.md",
+      "title": "第二十七章　A-hat 类、Todd 类与复自旋曲面的符号整性"
+    },
+    {
+      "id": "eight-dimensional-signature-and-ahat-numbers",
+      "file": "28_eight_dimensional_signature_and_ahat_numbers.md",
+      "title": "第二十八章　八维符号公式与 A-hat 特征数"
+    },
+    {
+      "id": "hirzebruch-chi-y-genus-and-specializations",
+      "file": "29_hirzebruch_chi_y_genus_and_specializations.md",
+      "title": "第二十九章　Hirzebruch 的 chi-y 属与特征数特化"
+    },
+    {
+      "id": "chi-y-genus-low-dimensions-and-projective-spaces",
+      "file": "30_chi_y_genus_low_dimensions_and_projective_spaces.md",
+      "title": "第三十章　低维 chi-y 多项式与射影空间的精确计算"
+    },
+    {
+      "id": "chern-classes-of-exterior-and-symmetric-powers",
+      "file": "31_chern_classes_of_exterior_and_symmetric_powers.md",
+      "title": "第三十一章　外幂、对称幂的第一和第二 Chern 类"
+    },
+    {
+      "id": "adams-operations-and-chern-character-weights",
+      "file": "32_adams_operations_and_chern_character_weights.md",
+      "title": "第三十二章　Adams 运算与 Chern 特征的次数权重"
+    },
+    {
+      "id": "tensor-discriminants-and-twisting-invariance",
+      "file": "33_tensor_discriminants_and_twisting_invariance.md",
+      "title": "第三十三章　张量积判别式、自对偶 End 丛与线丛扭转"
+    },
+    {
+      "id": "rr-euler-pairing-and-mukai-vectors",
+      "file": "34_rr_euler_pairing_and_mukai_vectors.md",
+      "title": "第三十四章　曲面 Riemann–Roch 的 Euler 配对与 Mukai 向量"
+    },
+    {
+      "id": "rank-one-degeneracy-loci-projective-incidence",
+      "file": "35_rank_one_degeneracy_loci_projective_incidence.md",
+      "title": "第三十五章　降秩一的退化集 与射影关联空间"
+    },
+    {
+      "id": "rank-two-degeneracy-loci-grassmann-incidence",
+      "file": "36_rank_two_degeneracy_loci_grassmann_incidence.md",
+      "title": "第三十六章　降秩二的 Grassmann 关联与 Chern 行列式"
+    },
+    {
+      "id": "general-transverse-degeneracy-flag-determinant",
+      "file": "37_general_transverse_degeneracy_flag_determinant.md",
+      "title": "第三十七章　固定核维数的退化类与一般旗丛行列式"
+    },
+    {
+      "id": "binomial-degeneracy-counts-and-determinant-products",
+      "file": "38_binomial_degeneracy_counts_and_determinant_products.md",
+      "title": "第三十八章　线性形式矩阵的二项式退化计数与行列式乘积"
+    },
+    {
+      "id": "clean-zero-sets-and-excess-chern-class",
+      "file": "39_clean_zero_sets_and_excess_chern_class.md",
+      "title": "第三十九章　干净零点集与超额 Chern 类"
+    },
+    {
+      "id": "clean-intersection-and-excess-normal-bundle",
+      "file": "40_clean_intersection_and_excess_normal_bundle.md",
+      "title": "第四十章　干净相交的超额法丛与交乘积"
+    },
+    {
+      "id": "diagonal-class-and-lefschetz-cohomological-trace",
+      "file": "41_diagonal_class_and_lefschetz_cohomological_trace.md",
+      "title": "第四十一章　对角线对偶类与 Lefschetz 上同调迹"
+    },
+    {
+      "id": "fixed-point-local-indices-and-projective-torus-counts",
+      "file": "42_fixed_point_local_indices_and_projective_torus_counts.md",
+      "title": "第四十二章　局部不动点指数与射影空间、环面计数"
+    },
+    {
+      "id": "finite-cover-transfer-and-characteristic-numbers",
+      "file": "43_finite_cover_transfer_and_characteristic_numbers.md",
+      "title": "第四十三章　有限覆盖的上同调转移与特征数"
+    },
+    {
+      "id": "finite-cover-induced-bundles-and-chern-character",
+      "file": "44_finite_cover_induced_bundles_and_chern_character.md",
+      "title": "第四十四章　有限覆盖的诱导丛与 Chern 特征转移"
+    },
+    {
+      "id": "lens-spaces-integral-gysin-and-flat-line-classes",
+      "file": "45_lens_spaces_integral_gysin_and_flat_line_classes.md",
+      "title": "第四十五章　透镜空间的整数 Gysin 计算与平坦线丛"
+    },
+    {
+      "id": "lens-space-stable-tangent-and-weighted-line-classes",
+      "file": "46_lens_space_stable_tangent_and_weighted_line_classes.md",
+      "title": "第四十六章　透镜空间的稳定切丛与带权线丛计算"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

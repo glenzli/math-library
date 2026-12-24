@@ -28,6 +28,10 @@
 20. [没有一轮恰好均衡，为什么平均成本仍可能受控](20_coarse_correlation_and_no_regret_congestion_cost.md)
 21. [哪种策略此刻更有利，整个人群就会走向哪个状态吗](21_replicator_dynamics_and_symmetric_potentials.md)
 22. [时均策略逼近零和均衡，眼前状态却仍可能转圈](22_zero_sum_replicator_averages_and_cycles.md)
+23. [可合理化：严格混合支配与删除顺序](23_rationalizability_and_strict_mixed_dominance.md)
+24. [颤抖手完美性：微小失误怎样筛掉边界均衡](24_trembling_hand_perfection_and_admissibility.md)
+25. [开局抽整张计划，能换成临场分别抽签吗](25_perfect_recall_and_kuhn_behavioral_equivalence.md)
+26. [不必把纯策略一张张列出，怎样精确解双人零和树](26_zero_sum_sequence_form_and_dual_certificates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -42,3 +46,5 @@
 第十七章将标量极小极大推进到向量收益的 Blackwell 可逼近性；第十八章用平稳动作流量控制交换后悔，并获得相关均衡的有限样本误差界。
 
 第二十一章区分复制子静止点、Nash 均衡与对称势，并在切向严格负定时证明全支持收敛。第二十二章对零和双群体给时均间隙、守恒与周期，并展示向内点均衡回拉怎样改变最后状态。
+
+第二十五章用自己的行动前缀证明 Kuhn 实现等价，并以遗忘反例区分边缘与联合；第二十六章用局部流量和线性对偶精确夹住双人零和树的均衡值。

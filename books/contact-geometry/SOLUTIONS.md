@@ -950,3 +950,925 @@ $$
 **解。** 每一步的普通同位由 §18.2 给出，故所有结果都有原来的普通结型。做 $k$ 次负稳定化后，$\operatorname{tb}=\operatorname{tb}(\gamma)-k$、$\operatorname{rot}=\operatorname{rot}(\gamma)-k$。不同 $k$ 的 $\operatorname{tb}$ 不同，排除了 Legendrian 同位。两者之差恰保持为 $\operatorname{tb}(\gamma)-\operatorname{rot}(\gamma)$，就是这些正横截推开的自链绕数。自链绕相等是横截同位的必要条件，本题的这个不变量计算并没有证明它们横截同位。
 
 </div>
+
+
+## 第十九章
+
+<div data-mb-solution="ch19-sol01" data-mb-for="ch19-ex01">
+
+**解。** 令 $\theta_*=\arctan(4/3)\in(0,\pi/2)$。在 $\alpha_2$ 上 Reeb 方向的角度是 $4\pi z$，速度长度为一。要正向沿 $(3,4)$，需 $4\pi z=\theta_*\pmod{2\pi}$，故模一恰有两个高度
+$$
+z=\frac{\theta_*}{4\pi},\qquad z=\frac{\theta_*}{4\pi}+\frac12.
+$$
+原始对的长度为五，故最小正周期为五。对 $(-3,-4)$，所需方向角改为 $\theta_*+\pi$，两个高度分别往上加 $1/4$，周期仍为五。方向反了，闭轨道所在的层也换了。
+
+</div>
+
+<div data-mb-solution="ch19-sol02" data-mb-for="ch19-ex02">
+
+**解。** 直接算 $D=(a\cos)(2\pi b\cos)-(-2\pi a\sin)(b\sin)=2\pi ab>0$，故为接触形式。令 $\vartheta=2\pi z$，则
+$$
+H_{p,q}=ap\cos\vartheta+bq\sin\vartheta.
+$$
+这个非零正弦函数在一周内恰有一处正极大和一处负极小；（19.3）挑出正极大，所以周期是 $\sqrt{(ap)^2+(bq)^2}$。原始整数对只描述绕行方向，每一坐标的权重由接触形式给出；权重不都是一时，不能用绕行向量自身的欧氏长度代替周期。
+
+</div>
+
+<div data-mb-solution="ch19-sol03" data-mb-for="ch19-ex03">
+
+**解。** 两个高度都满足 $\rho'=0$，所以只剩式（19.2）的第一项。$z=0$ 时 $\rho=3,\theta=0$，得 $R=(1/3)\partial_x$，按 $(1,0)$ 绕行，周期三。$z=1/2$ 时 $\rho=1,\theta=\pi$，得 $R=-\partial_x$，按 $(-1,0)$ 绕行，周期一。虽然以无向斜率看都是平行于 $x$ 轴，它们的有向绕行和实际周期都不同。
+
+</div>
+
+<div data-mb-solution="ch19-sol04" data-mb-for="ch19-ex04">
+
+**解。** 对 $\alpha_n$ 有 $D=2\pi n$，故接触体积密度是 $2\pi|n|\,|dx\,dy\,dz|$；坐标基本块体积为一，总接触体积为 $2\pi|n|$。乘常数 $c>0$ 后楔积变成 $c^2\alpha_n\wedge d\alpha_n$，体积乘 $c^2$。新 Reeb 场是 $R_n/c$，因它满足新的两条定义方程，故每条闭轨道的几何路径不变，但走一圈用时乘 $c$。
+
+</div>
+
+<div data-mb-solution="ch19-sol05" data-mb-for="ch19-ex05">
+
+**解。** 每次往流动方向回到 $x=0$，需要时间 $1/|R_x|$，$y$ 按无理数 $\beta=R_y/|R_x|$ 作圆周平移。给任意整数 $M>1$，将 $0,\beta,\ldots,M\beta$ 的小数部分放入 $M$ 个长度 $1/M$ 的区间，鸽巢原理给某个正整数 $j$ 使 $j\beta$ 与整数差一个非零有符号数 $\delta$，且 $|\delta|<1/M$。从同一初相位按 $j$ 步为一组向前迭代，前 $\lfloor1/|\delta|\rfloor+1$ 个点沿正向或反向形成间隔不超过 $|\delta|$ 的网，故整个向前轨迹在截面圆中稠密。给任意目标 $x$，可从截面出发按流动方向经过一个固定时间达到这一坐标；这只给截面上的 $y$ 加同一个量。因此轨道在每个固定 $x$ 的圆上都可任意逼近每个 $y$，于是它在整个二维环面中稠密。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-sol01" data-mb-for="ch20-ex01">
+
+**解。** 写分子 $V=\partial_x-F_z\partial_y+F_y\partial_z$。把它缩并到 $F_y\,dy\wedge dx+F_z\,dz\wedge dx+dz\wedge dy$：$dx$ 系数为 $F_y(-F_z)+F_zF_y=0$，$dy$ 系数为 $-F_y+F_y=0$，$dz$ 系数为 $-F_z-(-F_z)=0$。再算 $\alpha_\epsilon(V)=F-zF_z=D$，故除以 $D$ 获得 Reeb 场。另一方面，用截面时间 $x$ 沿轨道对 $F$ 求导，得到 $F_y(-F_z)+F_zF_y=0$，所以截面流的每条轨迹留在某一条 $F$ 的等值线上。
+
+</div>
+
+<div data-mb-solution="ch20-sol02" data-mb-for="ch20-ex02">
+
+**解。** $\epsilon=0$ 时返回值为 $(y+\sigma z,z)$。由于 $|\sigma z|<1$，返回要求的整数只能是零，故全体闭轨道正好是每个 $y$ 对应的 $z=0$ 圈。在那一层 $D=1$，一周的 Reeb 周期为一。导数为 $\begin{pmatrix}1&\sigma\\0&1\end{pmatrix}$，特征值一的代数重数为二，其特征空间由 $\partial_y$ 张成，因为 $\sigma>0$。这既反映了整圈固定点的切方向，也表明尽管有剪切，每条闭轨道仍然退化。
+
+</div>
+
+<div data-mb-solution="ch20-sol03" data-mb-for="ch20-ex03">
+
+**解。** 两个定点分别在 $y=0$、$y=1/2$。它们的周期是 $1+1/16=17/16$ 和 $1-1/16=15/16$。乘子中 $\sqrt{\sigma\epsilon}=1/4$，故第一条的乘子是 $\exp(\pm i\pi/2)=\pm i$，第二条是 $\exp(\pm \pi/2)$。前者的乘子在单位圆且不实，为椭圆型；后者为双曲型。因此周期较长的是椭圆型。
+
+</div>
+
+<div data-mb-solution="ch20-sol04" data-mb-for="ch20-ex04">
+
+**解。** 若 $x$ 增加 $k$ 后返回，$y$ 提升的整数变化绝对值小于 $k\sigma d<1$，故变化为零；于是提升和其导数都是周期 $k$。记 $\bar y=k^{-1}\int_0^k y\,dx$，以与定理 20.2 相同的分部积分得到
+$$
+\int_0^k|y'|^2\le \sigma(2\pi)^2\epsilon \int_0^k|y-\bar y|^2 .
+$$
+周期 $k$ 的零均值 Poincaré 下界系数为 $(2\pi/k)^2$，所以 $k^2\sigma\epsilon<1$ 时 $y$ 必为常数。由（20.2）只能是 $z=0$ 和 $y=0$ 或 $1/2$。这些轨道本身在 $x$ 增加一时已闭合，故此处走过的是原轨道的 $k$ 次覆盖。
+
+</div>
+
+<div data-mb-solution="ch20-sol05" data-mb-for="ch20-ex05">
+
+**解。** 此时 $D=1+\epsilon V+\sigma z^2/2>0$，截面系统为 $y'=\sigma z,\ z'=\epsilon V'(y)$。对一次回返，由 $\sigma d<1$ 可将 $y$ 作周期一的实提升。用 Lipschitz 界 $\epsilon\|V''\|_\infty$ 重做分部积分，
+$$
+\int_0^1 |y'|^2 \le \sigma\epsilon\|V''\|_\infty\int_0^1|y-\bar y|^2
+<(2\pi)^2\int_0^1 |y-\bar y|^2
+$$
+若右端的均方不为零，就与 Poincaré 不等式矛盾。因此只有常值解，即 $z=0$、$V'(y)=0$，没有额外的一次回返轨道。每个这样的定点的 Reeb 周期为 $1+\epsilon V(y)$。在非退化临界点，截面向量场线性化的特征值平方为 $\sigma\epsilon V''(y)$；极小点给一正一负实特征值，时间一乘子正实互逆且非一，为双曲型。极大点给纯虚特征值 $\pm i\sqrt{-\sigma\epsilon V''(y)}$，其虚部模严格介于零和 $\pi$，所以时间一乘子非实且在单位圆，为椭圆型。退化临界点可能也给出轨道，但不属于这里的非退化计数。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解。** 两条基变化可取 $\Xi$ 为 $(Y,Z)=((0,1),(0,0))$，$\widetilde\Xi$ 为 $((0,0),(0,1))$。都满足 $g(v,Y)=g(v,Z)=0$。用 $d\alpha=\sum_i dp_i\wedge dq^i$，在这两个向量上的值是 $0-g((0,1),(0,1))=-1$，所以次序 $(a,b)$ 下形式确为 $db\wedge da$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解。** 沿测地线 $T$ 平行，且 $R(\mathcal Y,T)T$ 与 $T$ 正交，故 $u(t)=g(\mathcal Y,T)$ 满足 $u''=0$。单位速条件在 $s$ 上求导给 $0=g(\nabla_s\partial_t\gamma_s,T)=g(\nabla_t\mathcal Y,T)=u'$。因此 $u$ 是常数。将原测地线换成 $\gamma(t+su)$ 的变分场恰为 $uT$，所以这一分量就是沿轨道的时间平移；接触平面要求 $u(0)=0$，恰去掉它。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解。** 曲率为零，法方程给 $y(L)=a+Lb,y'(L)=b$，故 $M_\gamma=\begin{pmatrix}1&L\\0&1\end{pmatrix}$。乘子一出现，轨道退化。但有零起值的法解只能写成 $y(t)=bt$，在另一正时刻也为零便强制 $b=0$。切向 Jacobi 分量为仿射函数，若两端也为零就恒零。因此没有任意正长度的共轭端点。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解。** 走 $k$ 圈的矩阵是 $M_\gamma^k$，因为每圈回到同一点与同一接触标架。乘子为 $e^{\pm ik\theta}$，所以退化当且仅当 $k\theta\in 2\pi\mathbb Z$。若 $\theta/(2\pi)$ 无理则任何正整数遍历都不退化；若它为既约比 $r/s$，第一次退化在 $k=s$。实双曲情形的乘子为 $\lambda^k,\lambda^{-k}$，绝对值分别大于一、小于一，所以无论原来的实根正负都不退化。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解。** 周期性使 $\Phi(t+L)$ 与 $\Phi(t)\Phi(L)$ 都解同一矩阵方程 $Z'=\begin{pmatrix}0&1\\-\kappa(t)&0\end{pmatrix}Z$，且在 $t=0$ 同值 $\Phi(L)$，故二者相等。由 $t_0$ 到 $t_0+L$ 的传播是 $\Phi(t_0+L)\Phi(t_0)^{-1}$；代入即得 $\Phi(t_0)\Phi(L)\Phi(t_0)^{-1}$。它与原一圈矩阵相似，故迹和特征值均相等。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**练习 22.1 解。** 在（22.1）中 $k=2$，两乘子为 $e^{2L},e^{-2L}$。可从解 $y=e^{2t}$ 和 $y=e^{-2t}$ 直接读特征方向 $(1,2),(1,-2)$，其斜率比分别为常数 $2,-2$。伸长方向积分为 $\int_0^L2\,dt=2L=\log(e^{2L})$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**练习 22.2 解。** 写 $f(r)=\cos(kr)$。Christoffel 符号中的 $\Gamma^r_{ss}=-ff'$、$\Gamma^s_{rs}=f'/f$ 由度量直接求出。因 $f'(0)=0$、$f(0)=1$，$(0,s=t)$ 是单位速测地线，走 $L$ 闭合。用上述符号算 $R(\partial_r,\partial_s)\partial_s=-ff''\partial_r$，具体为 $\nabla_r(-ff'\partial_r)-\nabla_s((f'/f)\partial_s)$，两项中的 $(f')^2$ 消去。因此高斯曲率为 $-f''/f=k^2$。$kL=\pi$ 给 $\Phi(L)=-\mathrm{Id}$，没有乘子一，所以一圈非退化；然而 $y(t)=\sin(kt)$ 在两端为零，端点共轭。第二圈才有 $(-\mathrm{Id})^2=\mathrm{Id}$ 的周期退化。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**练习 22.3 解。** 最后一段的矩阵在左边，令 $C=\cosh(ks),S=\sinh(ks)$，总矩阵为
+$$
+\begin{pmatrix}1&t\\0&1\end{pmatrix}
+\begin{pmatrix}C&S/k\\kS&C\end{pmatrix}
+=\begin{pmatrix}C+tkS&S/k+tC\\kS&C\end{pmatrix}.
+$$
+总迹为 $2C+tkS>2$，而两因子行列式都为一，所以总矩阵行列式一、大根大于一且小根正而小于一。实际的平坦一段没有单独产生双曲性，却不会把已有的双曲性抵消。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**练习 22.4 解。** 把 $z'=A-z^2$ 在一圈积分，因 $z(L)=z(0)$ 得 $\int_0^L z^2=\int_0^L A$。再用 Cauchy–Schwarz，
+$$
+\frac{\log\mu}{L}=\frac1L\int_0^L z
+\le\sqrt{\frac1L\int_0^L z^2}
+=\sqrt{\frac1L\int_0^L A}.
+$$
+由于 $z>0$，等号恰在 $z$ 恒常，而方程此时要求 $A=z^2$ 恒常。反过来，当 $A>0$ 恒常，伸长方向是指数解，斜率比恒定，确取等。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**练习 22.5 解。** 对反向系数 $A(-t)$ 用伸长构造，得到 $w>0$ 且 $w(t+L)=\nu w(t)$、$a\le w'/w\le b$，其中 $\nu>1$。令 $y(t)=w(-t)$，则 $y''(t)=A(t)y(t)$、$y>0$，且 $y'/y=-w'(-t)/w(-t)$ 位于 $[-b,-a]$。一圈有 $y(t+L)=\nu^{-1}y(t)$，导数也同乘这个数，因此这是原矩阵的小乘子。行列式一及原大乘子 $\mu$ 说明 $\nu^{-1}=\mu^{-1}$。
+
+</div>
+
+## 第二十三章
+
+[返回第二十三章](23_heisenberg_horizontal_curves_and_vertical_distance.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 记 $A=(a,0,0)$、$B=(0,b,0)$。先乘 $AB=(a,b,ab/2)$，再乘 $A^{-1}=(-a,0,0)$，横坐标归零，高度再增加 $ab/2$，得 $(0,b,ab)$；最后乘 $B^{-1}$ 得 $(0,0,ab)$。这四次左平移的对应水平路径在平面沿四条边绕矩形一圈，有向面积为 $ab$；平面位移抵消而高度不抵消。交换绕行的顺序会改面积符号。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 不论高度怎样，水平长度都等于投影曲线的长度，因此至少是平面两点间的直线距离 $|q|$。沿直线 $p(t)=tq$ 时 $p\wedge\dot p=0$，高度始终零，这个下界达到。当 $q\ne0$，若 $\int|\dot p|=|\int\dot p|$，由积分三角不等式的取等条件，$\dot p$ 必几乎处处是 $q$ 的非负倍数；故投影沿固定线段不回头。参数速度可改，几何路径不另有弯曲解。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 正方形边长 $\sqrt z$，一圈周长 $4\sqrt z$，升高确为 $z$。单圈圆最短长 $\sqrt{4\pi z}=2\sqrt{\pi z}$，所以正方形与最短路的长度比是 $2/\sqrt\pi>1$。两种候选达成同一有向面积，但角并不能节约水平长度。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 先用起点的逆元 $(-1,0,0)$ 左平移终点，得
+$$
+(-1,0,0)\cdot(1,1,1/2)=(0,1,0)
+$$
+因为群乘的额外高度恰为 $-1/2$。所以距离等于从原点沿 $y$ 轴走一段单位长度，即一。若只取三维坐标差，则误把这个本来是水平直走的路径当成还需额外升高的路径。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 伸缩 $\delta_\lambda$ 把单位距离球送到半径 $\lambda$ 的球，其坐标 Jacobian 为 $\lambda\cdot\lambda\cdot\lambda^2=\lambda^4$，所以 $|B_\lambda|=\lambda^4|B_1|$。由 (23.3) 及平面位移下界，单位球落在 $|q|<1,\ |z|<1/4$ 的有限体积区域中；由上界 $|q|+\sqrt{4\pi|z|}$，它又包含 $|q|<1/3,\ |z|<1/(36\pi)$ 的正体积区域。故系数有限且严格为正。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章](24_heisenberg_geodesic_dido_and_cut_locus.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 在 (24.3)，$F(\pi)=\pi/[4(1-\cos\pi)]=\pi/8$，由单调性转角只能为 $\pi$。弧长是 $r\pi/2$，即半径 $r/2$ 的半圆周长。返回直弦时面积积分为零（直弦延长线过原点），所以开弧本身给出的面积恰为半圆面积 $\tfrac12\pi(r/2)^2=\pi r^2/8$，与高度一致。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 写 $s=z/r^2$。由 $F(\theta)=\theta/12+O(\theta^3)$ 反解 $\theta=12s+O(s^3)$。弧长因子有 $\theta/(2\sin(\theta/2))=1+\theta^2/24+O(\theta^4)$，在零附近是偶函数。因此
+$$
+d_{\rm CC}=r+\frac{6z^2}{r^3}+O\left(\frac{z^4}{r^7}\right).
+$$
+高度改号只会反转转角，长度不变，故没有带符号的一次修正。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 左乘 $(p,w)^{-1}=(-p,-w)$ 后，终点为 $(q-p,z-w-\tfrac12p\wedge q)$。在题给两点中 $p\wedge q=1$，新平面位移为 $(-1,1)$、新高度为 $-1/2$。因 $r>0$ 且 (24.3) 的 $F$ 为严格递增的奇函数，最短弧的转角为负。直接看原高度差是零，反而会错误地选一条直线。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 令 $\theta=2\pi$，由 (24.2) 得 $r=0$ 且 $z=v^2/(4\pi)$，所以 $v=\sqrt{4\pi z}$，在时间区间长度为一时速度就是全程长度，恰等于 (23.4)。初速度的单位方向可取任意圆周角；除去同一角的整圈重写，每个方向给一条不同的基于原点、逆时针的平面圆和相应的水平提升。因此有一个圆周族的最短路径，不只两条。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 反射使 $\alpha$ 整体变成 $-\alpha$，所以允许的水平切方向不变，只是投影图形被反射，欧氏长度仍相同。$x\,dy-y\,dx$ 变负，故面积与高度变号；平面反射也使角速度相对原定向变号，转角变成 $-\theta$。代 (24.3) 左右边都取负，而长度公式只含绝对值。因此在固定平面半径下 $z$ 和 $-z$ 有同样距离；若还要固定平面端点的方向，可在反射后旋转回来，旋转不改高度或长度。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章](25_heisenberg_exponential_jacobian_and_ball_volume.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 由指数与正弦的展开，复作用 $A=1+\mathrm i\theta/2+O(\theta^2)$，而 $C=\theta/12+O(\theta^3)$。在 $\theta=0$，当 $v$ 变化时水平导数是恒等、竖直导数为零；当 $\theta$ 变化时两份导数分别为平面的 $\mathrm iv/2$ 与高度的 $|v|^2/12$。这是块上三角的导数矩阵，行列式为 $|v|^2/12$，恰是 $J(0)=1/12$ 所给的结果。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 此处 $A(2\pi)=0,A'(2\pi)=1/(2\pi)$，而 $C(2\pi)=1/(4\pi),C'(2\pi)=-1/(4\pi^2)$。因此
+$$
+D\operatorname{Exp}(\delta v,0)
+=\bigl(0,\langle v,\delta v\rangle/(2\pi)\bigr),\qquad
+D\operatorname{Exp}(0,\delta\theta)
+=\left(v\,\delta\theta/(2\pi),-\frac{|v|^2}{4\pi^2}\delta\theta\right).
+$$
+总核由 $\delta\theta=0,\ \delta v\perp v$ 给出，正是只旋转初速度而不变速度大小的方向。竖轴上同一个终点的所有同向单圈最短路就是这样成族出现的。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 去掉零测度竖轴，参数联合密度相对于 $d\rho\,d\beta\,d\theta$ 正比于 $\rho^3J(\theta)$，且三变量范围分别为 $(0,1)$、一个整圆与 $(-2\pi,2\pi)$，没有相互限制。因此归一化常数逐项分解，$\rho$ 与 $\theta$ 独立，且
+$$
+\mathbb P(\rho\le a)=\frac{\int_0^a\rho^3\,d\rho}{\int_0^1\rho^3\,d\rho}=a^4.
+$$
+方位角也独立且均匀；该结论是指球内体积采样，而不是在参数盘内随便均匀抽一个初速度再将它推到球内。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 由 $\cos\pi=-1,\sin\pi=0$，有 $J(\pi)=4/\pi^4$。写 $N(t)=2(1-\cos t)-t\sin t$，在 $2\pi$ 有 $N=0,\ N'=-2\pi$。所以
+$$
+J(t)=\frac{2\pi-t}{(2\pi)^3}+O\bigl((2\pi-t)^2\bigr)
+\qquad(t\uparrow2\pi).
+$$
+这是简单零点；乘上非零速度平方后，端点映射行列式也按一阶趋零。行列式的零点阶与导数的核维数概念不同，本例两者恰都为一。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 距离伸缩使半径 $a\le R$ 的球的体积占比为 $(a/R)^4$，常数自动相消。因此距离的密度在 $(0,R)$ 为 $4a^3/R^4$；均值和二阶矩分别为
+$$
+\int_0^R a\frac{4a^3}{R^4}\,da=\frac{4R}{5},\qquad
+\int_0^R a^2\frac{4a^3}{R^4}\,da=\frac{2R^2}{3}.
+$$
+只使用齐次体积指数便可得这两个统计量，不必知道单位球横竖的精确轮廓。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章](26_heisenberg_distance_eikonal_and_ball_profile.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** $z=0$ 时 $\theta=0,D=r$，所以 $D_r=1,D_z=0$。由 $F'(0)=1/12$，固定 $r$ 有 $\partial_z\theta=12/r^2$，代 $D_z=\theta/D$ 得 $D_{zz}=12/r^3$。第二十四章已经算得 $D=r+6z^2/r^3+O(z^4/r^7)$，它的二阶系数给同样的读数。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 此时 $D=\pi r/2$，故 $D_r=0,D_z=2/r$。水平导数向量为 $\nabla_qD+(D_z/2)J_{\!p}q=J_{\!p}q/r$，恰为切向的单位向量。它没有平面径向分量，但是沿着接触平面中的两条允许方向移动时，高度也跟随变化，竖直导数由此参与水平程函式。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 最高圈上可取 $(2/\pi,0,1/(2\pi))$ 和 $(-2/\pi,0,1/(2\pi))$。两点各自距离一，而中点是 $(0,0,1/(2\pi))$，由垂直距离式得到 $\sqrt{4\pi/(2\pi)}=\sqrt2>1$。所以连接这两点的欧氏线段不全在闭距离球内。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 令 $\eta=2\pi-\theta$。有 $r=R\eta/(2\pi)+O(\eta^2)$，而 $z_+(r)=R^2/(4\pi)+R^2\eta/(4\pi^2)+O(\eta^2)$，故右斜率为 $R/(2\pi)$。沿上边界 $D=R$，偏轴处隐式求导给 $z_+'(r)=-D_r/D_z=-R\cos(\theta/2)/\theta$，趋轴时 $\theta\to2\pi$，又得 $R/(2\pi)$。斜率为正，和欧氏球的凸圆顶轮廓不同。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 在 $0<\theta<2\pi$，终点平面方向是初速度方向加 $\theta/2$，末端速度则是初方向加 $\theta$。所以 $(XD,YD)$ 是角 $\varphi+\theta/2$ 的平面单位向量。从固定 $z>0$ 处向轴趋近时 $\theta\to2\pi$，该单位向量趋向 $-(\cos\varphi,\sin\varphi)$，随进入方位改变。其在进入的径向方向上的投影恒趋于 $-1$，正好是 (26.4) 的右方向导数；不同方位的极限不拼成一个线性微分。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+在权重为二的平面，物理面积只须为 $\pi/4$，故单圈半径为 $1/2$、周长为 $\pi$。在权重为一的平面则要面积 $\pi/2$，半径为 $1/\sqrt2$、周长为 $\sqrt2\,\pi$。每一张单用的最优圆都由引理 27.1 的等号保证，不能另用更短形状完成相同面积。在可同时用两张平面的模型中，(27.5) 给 $D^2=4\pi(\pi/2)/2=\pi^2$，由第一张平面单独达到。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+所有最快平面以正向 $2\pi$ 转角走一圈，第三平面静止。定理 27.1 要求 $|v_1|^2+|v_2|^2=4\pi(3\pi)/3=4\pi^2$。于是第一组可取 $v_1=(2\pi,0)$、$v_2=v_3=0$。第二组可取 $v_1=v_2=(\sqrt2\,\pi,0)$、$v_3=0$。后一组在每张平面贡献 $3(2\pi^2)/(4\pi)=3\pi/2$ 的高度；两者合成长度都是 $2\pi$，虽分别出现一圈和两圈，二维投影的周长不应直接相加。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+单位半径的单圈用单位时间参数化，故 $E_0=(2\pi)^2/2=2\pi^2$、$A_0=\pi$。放在第一平面时 $E_0-\lambda\beta_1A_0=2\pi^2-\pi\cdot2\pi=0$，放在第二平面时为 $2\pi^2-\pi\cdot\pi=\pi^2$。若第一圈反向，能量不变，$A_0$ 变成 $-\pi$，二次贡献变为 $4\pi^2$。因此临界零代价只发生在权重最大的平面，且须同时满足方向的要求。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+反射每张平面改变有向面积的符号，却不改变速度模长；令竖坐标也反号后，约束两侧都乘 $-1$，所以这是等距变换。将 $q$ 乘 $c$，速度乘 $c$，右侧每项是位置与速度的乘积，因而乘 $c^2$。配合将 $z$ 乘 $c^2$，可行路径一一对应，长度乘 $c$（逆变换用比例 $1/c$），故距离也乘 $c$。若把权重都乘 $b$，配合 $z\mapsto bz$、保持 $q$ 和速度不动即可；特别地 $D_{b\beta}(q,bz)=D_\beta(q,z)$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+同高度使 $A(p+w)-A(p)=0$，所以能量差就是 (27.4) 左端。第一平面的系数 $1-|\lambda|\beta_1/(2\pi)=1-1/2=1/2$，第二平面的系数 $1-|\lambda|\beta_2/(2\pi)=1-1/6=5/6$。保持各平面的单独下界，可得 $\tfrac12E_0(w_1)+\tfrac56E_0(w_2)$，这不小于 $E(w)/2$。只动第二平面时直接由该项得到 $5E(w)/6$ 的下界；这是一条对所有给定同高度扰动都成立的估计，不宣称每个固定 $p$ 都有扰动能取等。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+$\Lambda=2\pi/2=\pi$，而慢平面的临界转角是 $\pi$。因此 $Z_*=r^2F(\pi)=\pi r^2/8$，边界在 $z=\pm\pi r^2/8$。当 $|z|>Z_*$ 时，慢平面速度平方固定为 $r^2/s(\pi)^2=\pi^2r^2/4$；最快平面的是 $2\pi(|z|-\pi r^2/8)$。两者相加给 $D^2=2\pi|z|$，所以距离是 $\sqrt{2\pi|z|}$。最快平面初速度方向任意而模长正且固定，解族是一维圆；在两条边界上这个圆收缩到一点，尽管 $r>0$ 时仍是偏轴割点。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+快平面端点非零，需解 $z=3\cdot 4 F(3\lambda)$。$F(\pi)=\pi/8$ 给右端 $12\pi/8=3\pi/2$，故由单调性 $\lambda=\pi/3$，两个平面的方程转角分别为 $\pi$ 与 $\pi/3$。第二个坐标端点为零且 $s(\pi/3)>0$，故实际速度为零，不描出一段圆。第一平面要求 $|v_1|=2/s(\pi)=\pi$，所以距离为 $\pi$。此时 $\lambda<2\pi/3$，是严格比较区间，任何在第二平面添加的非零圈都不能仍是同端点同高度的最短解。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+首次割时 $T=2\pi/(2|\lambda_0|)=\pi$。改成单位时间，慢平面初速度模长为 $\pi a$，转角为 $\pi$，所以弦长为 $s(\pi)\pi a=2a$，高度为 $C(\pi)(\pi a)^2=\pi a^2/2$。第一平面不动，因而条件恰是 $z=Z_*=\pi(2a)^2/8$，不是高于阈值。定理 28.1 说在此处只有一个恒速最短解；推论 28.1 又说延长后失去最短性。决定停止的是最快平面允许的比较阈值，即使当前路在该平面速度恰好为零也一样。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+全等时 $M$ 包含全部平面，$Z_*=S_*=0$，最快平面全为零等价于 $q=0$。由推论 28.1，割点是 $q=0,z\ne0$。若 $q\ne0$，(28.3) 的高度方程是 $z/(B\|q\|^2)=F(\lambda B)$，且 $D=\|q\|/s(\lambda B)$，与同一个半角函数控制的一平面情形一致。对竖直非零端点，所有 $2n$ 个实水平初速度坐标组成模长固定且非零的一组，解族为 $S^{2n-1}$。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+由于 $z>0$，解有 $\lambda>0$。固定 $\lambda$ 时，较小的 $\varepsilon$ 会减少 $2\varepsilon^2 F(2\lambda)$；单调反解故随 $\varepsilon$ 减小而令 $\lambda$ 增大。若极限小于 $\pi$，快平面的高度趋零，慢平面最多给 $Z_*=\pi r^2/8<z$，矛盾。令 $\delta=\pi-\lambda\to0^+$，由 (28.1) 得 $F(2\lambda)\sim \pi/(4\delta^2)$；慢平面的高度趋于 $Z_*$，所以
+$$
+2\varepsilon^2F(2\lambda)\longrightarrow z-Z_*,
+\qquad
+\frac{\delta}{\varepsilon}\longrightarrow
+\sqrt{\frac{\pi}{2(z-Z_*)}}.
+$$
+又 $s(2\lambda)\sim \delta/\pi$，$e^{-\mathrm i\lambda}\to-1$，反解 $v_1=\varepsilon e^{-\mathrm i\lambda}/s(2\lambda)$ 即趋于 $-\sqrt{2\pi(z-Z_*)}$。把短弦乘 $e^{\mathrm i\varphi}$ 不改变方程中的弦长及乘子，只使这个极限初速度同乘 $e^{\mathrm i\varphi}$，所以各方位等价地选出了临界解族的不同成员。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+由 $A_j(\lambda)=1+\mathrm i\beta_j\lambda/2+O(\lambda^2)$，$C(\theta)=\theta/12+O(\theta^3)$，在 $\lambda=0$ 处有
+$$
+\delta q_j=\delta v_j+\tfrac12\beta_j Jv_j\,\delta\lambda,\qquad
+\delta z=\left(\sum_j\beta_j^2|v_j|^2/12\right)\delta\lambda .
+$$
+高度在固定乘子零处不依赖初速，故偏导对速度没有分量。这是块上三角矩阵，水平恒等块的行列式为一。因此给定两平面的值为 $(9\cdot4+1)/12=37/12$，与高度的具体初速度方向无关。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+这里 $m=1,n=2$，临界角是正向一圈。有 $v_1=(1,0)$ 时，按定理 29.1 余秩为一，秩是四；核要求乘子及慢速度变化都为零，$\delta v_1$ 垂直于 $(1,0)$，故形如 $(0,c)$。改成 $v_1=0,v_2\ne0$ 后，临界余秩变成二、秩为三；$\delta v_1$ 可以是任意二维向量，其他输入微分仍须零。这直接区分了球面微分核与半径为零的速度块退化。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+$n=3,m=2$，最快速度块是实四维向量，慢平面贡献两个实方向。最快速度非零时，乘子还贡献一个快弦方向，沿最快速度的改变贡献一个高度方向，故秩为 $2+1+1=4$，定义域维数七，余秩三。等高度、保持慢速度固定的最短路族是具有固定正半径的 $S^3$。在最快速度向量 $v_M$ 处，切空间由 $\langle v_M,\delta v_M\rangle=0$ 给出，正好是定理 29.1 算出的核。维数相符并非巧合：沿该族转动的参数处处映到同一个端点。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+所有转角都是 $\theta=B\lambda$，故乘积共给 $s(\theta)^{2n}$，求和给 $B^2s(\theta)^2F'(\theta)\|v\|^2$。合在一起是 $B^2s(\theta)^{2n+2}F'(\theta)\|v\|^2$。当 $\Lambda=2\pi/B$、$\delta=\Lambda-\lambda$ 时，$s(\theta)\sim\delta/\Lambda$，所以由 $F'(\theta)\sim 2\pi/(B^3\delta^3)$ 得
+$$
+\det D\operatorname{Exp}\sim
+\frac{\|v\|^2}{\Lambda^{2n+1}}\,\delta^{2n-1}.
+$$
+这里没有任何慢平面，非零 $v$ 必使首个系数为正；当 $n=1$ 时退回一阶零点。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+$\Lambda=\pi$，慢转角在临界处为 $\pi$，$s(\pi)=2/\pi$，由 $F'(\theta)$ 的求导式得 $F'(\pi)=1/4$。所以 $P_L=4/\pi^2$，当 $v_1=0$ 时，括号内慢项的极限为 $(4/\pi^2)(1/4)a^2=a^2/\pi^2$，由 (29.4) 得
+$$
+\det D\operatorname{Exp}\sim \frac{4a^2}{\pi^6}\delta^2.
+$$
+若 $|v_1|=b>0$ 固定，最快项改为领先项，(29.4) 第一行给
+$\det D\operatorname{Exp}\sim (4b^2/\pi^5)\delta$。即使慢速度仍非零，它产生的二阶项也不能改变这里的一阶读数。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+四维普通球体积为 $\omega_4R^4=\pi^2R^4/2$（例如按两张圆盘的相对半径积分可得）。其单位球面的面积为 $4\omega_4=2\pi^2$。把两平面互换时不改普通球的体积测度，所以每个二维速度块在径向平方的积分中恰占一半。故
+$$
+\int_{\|v\|<R}|v_1|^2dv
+=\tfrac12\,2\pi^2\int_0^R \rho^5\,d\rho
+=\frac{\pi^2R^6}{6}
+=\frac{\omega_4 R^6}{3}.
+$$
+这就是 (30.1) 在 $n=2$ 时的 $n+1=3$ 分母。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+全等权重使被积函数为 $n B^2s(\theta)^{2n+2}F'(\theta)$；这里与单个速度项不同，求过速度块积分后须将 $n$ 项都加上。用 $d\lambda=d\theta/B$ 得
+$$
+|B_R|=\frac{n\omega_{2n}B R^{2n+2}}{n+1}
+\int_{-2\pi}^{2\pi}s(\theta)^{2n+2}F'(\theta)\,d\theta .
+$$
+在 $n=1$ 时，该积分的偶性和 $\omega_2=\pi$ 给 $B\pi R^4\int_0^{2\pi}s^4F'\,d\theta$。用 (25.3) 算过的三维系数即为 $B R^4[1/12+(\pi/6)\operatorname{Si}(2\pi)]$；若 $B=1$ 正是原坐标常数，其余情况只把竖坐标伸长。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+由右侧估计，取 $|q|<R/2$ 与 $|z|<\beta_*R^2/(16\pi)$，其距离小于 $R/2+R/2=R$。由左侧估计，球内必有 $|q|<R$ 与 $|z|<\beta_*R^2/2$。两个直积的 Lebesgue 体积分别是水平普通球体积乘高度区间长度，故
+$$
+\frac{\omega_{2n}\beta_*}{2^{2n}\,8\pi}R^{2n+2}
+\leq |B_R|
+\leq \omega_{2n}\beta_*R^{2n+2}.
+$$
+上下界都显式保留最大权重，并不要求知道慢权重的具体比例；要算精确常数则仍须 (30.1)。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+$n=2$ 给 $Q_{\!H}=6$，故密度为 $6r^5/R^6$（$0<r<R$）。于是
+$$
+\mathbb E[\rho]=\frac67R,\qquad
+\mathbb E[\rho^2]=\frac68R^2=\frac34R^2 .
+$$
+用同一分布，$\mathbb P(\rho>0.9R)=1-(9/10)^6=0.468559$。在半径相同的 Euclidean 球里指数应由普通维数给出；这里必须使用 CC 体积的六次方。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+把 $v=\rho\xi$ 代入 (29.2)，行列式正好带一个 $\rho^2$，其他因子为
+$$
+G(\xi,\lambda)=
+\left(\prod_j s(\theta_j)^2\right)
+\sum_j\beta_j^2s(\theta_j)^2F'(\theta_j)|\xi_j|^2 .
+$$
+普通速度极坐标的体积元还有 $\rho^{2n-1}$，故球内的参数分布密度与 $\rho^{2n+1}G(\xi,\lambda)$ 成比例。径向区间 $(0,R)$ 与其他变量的范围是直积，归一化后密度分解成两个因子的乘积，得到所求独立性。对于 $\beta=(2,1)$，在 $\lambda=0$ 的连续切片上，$G=(4|\xi_1|^2+|\xi_2|^2)/12$。它在单位球面上一张平面占满时等于 $1/3$，另一张占满时只等于 $1/12$，且邻近方向也连续不同，故该切片不是球面均匀分布。径向独立没有强制角向等权。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+时间末端的坐标 $(x,2\pi)$ 被识别至 $(\varphi(x),0)$。起始处页内形式是 $\beta$，转回末端坐标对切向的拉回就是 $\varphi^*\beta$，正合 (31.2)。接缝的时间坐标只相差一个常数，故 $dt$ 一致；两端的小时间邻域中 $\beta_t$ 都恒定，所有高阶时间导数也匹配。因为 $\varphi$ 保页定向，$d_\Sigma(\varphi^*\beta)=\varphi^*d_\Sigma\beta$ 与 $d_\Sigma\beta$ 均为正面积形式。在定向二维切平面上，将两者写成同一个正面积元的正倍数；任意 $[0,1]$ 内凸系数给出的新倍数仍严格正。两倍数无需相等，也就是说不要求 $\varphi^*d_\Sigma\beta=d_\Sigma\beta$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+有 $d_\Sigma\beta_t=dx\wedge dy$、$\dot\beta_t=\epsilon\chi'(t)dy$。对 $Y_t=a\partial_x+b\partial_y$，收缩是 $a\,dy-b\,dx$，故 $Y_t=-\epsilon\chi'(t)\partial_x$。它在 $\beta_t$ 下取零值，所以
+$$
+R_N=K^{-1}(\partial_t-\epsilon\chi'(t)\partial_x).
+$$
+也可直接验证 $d\alpha_N=(dx+\epsilon\chi'(t)dt)\wedge dy$，上式的向量处于其核中且 $\alpha_N$ 读数为一。按页角而不是实际时间参数化，有 $dx/dt=-\epsilon\chi'(t)$，所以 $x(t)=x(0)-\epsilon(\chi(t)-\chi(0))$。出现漂移是因为全空间微分含有 $dt\wedge\dot\beta_t$，不是页的面积发生改变。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$f'=-4r,\ g'=10r$，故 $fg'-gf'=30r$，接触体积在 $r>0$ 为 $30r\,dt\wedge d\vartheta\wedge dr$。直角坐标中 $\alpha_B=(3-2r^2)d\vartheta+5(x\,dy-y\,dx)$，所以在书脊处 $\alpha_B\wedge d\alpha_B=30\,d\vartheta\wedge dx\wedge dy$，非零。式 (31.7) 在穿孔邻域给 $R_B=\frac13\partial_\vartheta+\frac{2}{15}\partial_t$。系数中的 $g'/D$ 与 $-f'/D$ 各有有限常数极限，且 $\partial_t=-y\partial_x+x\partial_y$ 作为向量场光滑并在中心为零。因此 $R_B$ 光滑延拓，书脊上为 $\frac13\partial_\vartheta$；这不等于说极坐标一形式 $dt$ 也光滑。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+在书脊附近写 $w=re^{it},z=\sqrt{1-r^2}e^{i\vartheta}$，于是 $f=1-r^2,g=r^2$。当 $r>0$ 时接触系数 $fg'-gf'=2r$；直角延拓在书脊的体积是 $2d\vartheta\wedge d(\operatorname{Re}w)\wedge d(\operatorname{Im}w)$。书脊沿 $\vartheta$ 正向，$\alpha$ 在该圆上等于 $d\vartheta$。在 $w\ne0$ 的全页上令 $z=x+iy$ 为圆盘坐标、$t=\arg w$，则 $\alpha=x\,dy-y\,dx+(1-x^2-y^2)dt$，其页内外微分是 $2dx\wedge dy$。直接展开还得 $\alpha\wedge d\alpha=2dt\wedge dx\wedge dy$，所以在 $z=0$ 那里也接触。近书脊由 (31.7) 给 $R=\partial_\vartheta+\partial_t$，其延拓在书脊上为 $\partial_\vartheta$，故该轨道最小正周期是 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+固定 $\vartheta$，在圆盘半径 $r$ 的一圈上，$f(r)d\vartheta$ 的积分为零，$Kdt$ 的积分恒为 $2\pi K$。若有光滑延拓，其相对于局部直角坐标中固定平滑度量的范数在小闭邻域内有统一上界 $C$；半径 $r$ 的圆周长是 $O(r)$，故一形式的积分绝对值至多 $O(Cr)\to0$，矛盾。平方半径因子正是使圆周周期趋零的修改，且 $r^2dt=x\,dy-y\,dx$ 连同其导数真的光滑。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+先写 $R=a\partial_r+u\partial_\vartheta+v\partial_t$。收缩 $d\alpha_B=f'dr\wedge d\vartheta+g'dr\wedge dt$ 得 $a f'd\vartheta+a g'dt-(f'u+g'v)dr$。因 $f'<0$，其为零先给 $a=0$，再给 $f'u+g'v=0$。联立 $fu+gv=1$，解得 $u=g'/D,\ v=-f'/D$。因此翻过一页角周期 $2\pi$ 需要实际时间 $2\pi/v=2\pi D/(-f')$，期间 $\vartheta$ 改变 $u(2\pi/v)=2\pi g'/(-f')$。除非 $v=1$，这段时间不是页角的增量本身。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+比例 $B/A=3/2$，故实际角增量为 $3\pi$、取模后为 $\pi$，首次回页时间为 $2\pi\cdot4\cdot(3/2)=12\pi$。半径不为零时，必须经过两次返回才同时使页角和 $\vartheta$ 恢复，故最小正周期 $24\pi$；这期间沿书脊角方向共绕三圈。书脊自身的周期是 $2\pi f_0=8\pi$，所以上述周期是它的三倍，而首次回页时间是它的 $3/2$ 倍。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$\varphi^*\beta=\beta$ 使 $\beta_t=\beta$、$\dot\beta_t=0$，因此 $Y_t=0$、$R_N=K^{-1}\partial_t$。页内坐标在 $0\le t\le2\pi$ 不变，走完后用粘合送到 $\varphi(x)$，所以 $\mathscr P_N=\varphi$，实际时间 $2\pi K$。添入领圈的场还由 $f,g$ 决定，时间是 (32.2) 中的 $\tau_B$，只在外接缝处被要求等于 $2\pi K$，在近书脊可以改为 $2\pi f_0 B/A$，一般不同。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+两模型实际回返在两端都固定，因为外端 $\Delta=0$，内端的 $2\pi$ 或 $4\pi$ 取模也为零。取从外端走向书脊端的径向弧，把外端的角提升定为零。两映射下，弧在内端的角提升分别到达 $2\pi$ 与 $4\pi$，即沿书脊角分别绕一圈与两圈。若两映射存在相对边界同位，径向弧的两个像就存在端点固定的同伦；其角提升的终点应连续而一直落在离散的 $2\pi\mathbb Z$ 内，必须保持不变。因这里的终点不同，故不能相对边界同位。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+由 (31.6)，两个角分别积分为 $2\pi$，所以添入部分的体积为
+$$
+(2\pi)^2\int_0^1(fg'-gf')\,dr
+=(2\pi)^2\left([fg]_0^1-2\int_0^1 g f'\,dr\right).
+$$
+$g(0)=0,f(1)=1,g(1)=K$，故端点项为 $K$。在领圈中取远离实际两端、满足 $g'>0$ 的一小段（近核心模型的任意正半径小闭段即可），在其中取非负且不恒零的光滑内支函数 $\eta$。改 $g$ 为 $g+\epsilon\eta$，令 $\epsilon>0$ 充分小以保证 $g'\ge0$ 且仍为正所需的量；$f$ 不变，(31.6) 仍正。端点模型不变，但体积的变化是 $-2(2\pi)^2\epsilon\int_0^1f'\eta\,dr>0$，因为 $f'<0$。所以端点数据不足以固定体积。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** $\partial_\xi S=h(q)+\xi$，唯一纤维临界点是 $\xi=-h(q)$，且 $S_{\xi\xi}=1$。代入得 $f=g-h^2/2$，因此生成 $j^1f=(q,dg-h\,dh,g-h^2/2)$。直接从 $\partial_q S=dg+\xi\,dh$ 代入也得到同样斜率。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** $\partial_\xi S=q$，其对 $(q,\xi)$ 的导数是 $(1,0)$，满秩一。临界集为 $q=0$，提升为 $(0,\xi,0)$，是固定底点和高度的完整余切纤维。其 $p$ 坐标随 $\xi$ 变化，提升为浸入；底图却恒为 $q=0$，丢掉了唯一的一维。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 纤维临界方程是 $\xi^3+q=0$，且其对 $q$ 的偏导恒为一。代入得
+$$
+(q,p,z)=(-\xi^3,\xi,-3\xi^4/4).
+$$
+前沿 $(-\xi^3,-3\xi^4/4)$ 在原点的两个坐标导数都为零；但 $p$ 的导数恒一，所以完整提升在原点不失秩。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** $\partial_\xi S=\xi(\xi^2-q)$，其全导数在原点的两个分量 $-\xi$、$3\xi^2-q$ 都为零，不满足满秩一的条件。临界集是直线 $\xi=0$ 和抛物线 $q=\xi^2$ 的并，两者在原点具有不同切线，不能共处于一个局部一维光滑子流形。这不同于上一题的光滑参数曲线仅在前沿投影处失去秩。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 写 $\xi=\eta+q$。新纤维临界条件为 $(\eta+q)^2-q=0$，正是 $\xi^2=q$。以 $\eta$ 固定求 $q$ 偏导，得到 $(\eta+q)^2-(\eta+q)-q$，在临界集上化为 $-\xi$；高度是 $\xi^3/3-q\xi=-2\xi^3/3$。故新的纤维坐标只是 $\eta=\xi-q$，而完整提升仍是原来的 $(q,p,z)$。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 同一 $q$ 上斜率相同等价于 $d(f_1-f_0)(q)=0$；若还满足 $f_1(q)-f_0(q)>0$，从 $j^1f_0$ 沿 $\partial_z$ 走这段时间就到 $j^1f_1$。若临界值为负，$f_1$ 图在该点的高度比 $f_0$ 图低，不给这个方向的正时长弦，却给一条从 $j^1f_1$ 到 $j^1f_0$ 的正向弦，作用量是该差值的绝对值。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 在 $(q,\xi,\xi)$，两份纤维导数都因 $\Sigma_S$ 的定义而为零，底点偏导的两项相同并相减为零，故它是临界点，$\mathcal D$ 也正好为零。若 $\dim Q>0$，这条对角副本是正维光滑流形。临界函数的梯度沿整个副本为零，求切向导数便看出 Hessian 消掉其切向，因此这些临界点非孤立且不是 Morse 临界点。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 差函数变成 $3+\cos q-\xi^2/2-\eta^2/2$，临界点的纤维变量仍均为零。两弦在 $q=0,\pi$，作用量分别为四和二。底点的 Hessian 分别为 $-1$ 与一，新添两份都是负方向，所以两处的原始 Morse 指标分别为三和二。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** $-B_0$ 的负方向只有对应 $B_0$ 的正特征值一的那一份，指标一。$B_1$ 有两个负特征值，指标二。加上底面的二，得到总指标 $2+1+2=5$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 差函数为 $\mathcal D(q,\xi)=\xi^3/3-q\xi+q$。两偏导是 $1-\xi$ 与 $\xi^2-q$，故唯一临界点为 $(q,\xi)=(1,1)$，对应同底点、相同斜率 $-1$ 的两端。临界值 $1/3>0$，给一条正向弦。该点 Hessian 是
+$$
+\begin{pmatrix}0&-1\\-1&2\end{pmatrix}.
+$$
+行列式为 $-1$，两个实特征值异号，故指标为一。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 在核心，$\alpha=F(0)dz$。因 $d\rho$ 与 $x\,dy-y\,dx$ 在核心都为零，只剩 $d\alpha=2G(0)dx\wedge dy$，所以系数是 $2F(0)G(0)$。当 $F=G=1$ 时为二，然而 $W(r)=2r$ 在零点消失；这个零点只是把直角坐标的面积改写为极坐标时产生的因子 $r$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** $F(\rho)=1-\rho/2+O(\rho^2)$，$G(0)=1$，由 (35.2) 得 $A(0)=1$、$B(0)=1/2$。核心的周期为 $L$，横向返回角是 $L/2$。在 $L=2\pi$ 时旋转半圈，导数为 $-I$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 在 $r=\pi/2$，有 $W=\pi/2,\ g'=1,\ f'=-1$，故 $A=B=2/\pi$。两个方向周期均是 $2\pi$，沿 $(1,1)$ 绕行的最短时间为 $\pi^2$。在 $r=\pi$，$W=\pi,\ g'=-\pi,\ f'=0$，故 $A=-1,\ B=0$，沿纵向负方向绕行一次，最短周期为 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 对第一个模型，
+$$
+2\pi L\int_0^a(r+\sin r\cos r)\,dr=\pi L(a^2+\sin^2a).
+$$
+标准形式有 $W=2r$，所以其体积是 $2\pi La^2$。两者在 $a\downarrow0$ 的主项相同，因为核心的直角坐标密度都等于二。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 此处 $W=f(r_*)g'(r_*)>0$，所以两个因子非零并同号。$\alpha=f(r_*)\,dz$，核恰是子午盘的切平面，边缘当然是 Legendrian。式 (35.2) 给出纵向速度 $g'/W=1/f(r_*)$；尽管轴向速度非零，角向分量 $-f'/W$ 不必为零。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 写出 $(f_k',g_k')=a'(\cos\beta_k,\sin\beta_k)+a\beta_k'(-\sin\beta_k,\cos\beta_k)$。前一项与系数向量共线，不贡献行列式；后一项贡献 $a^2\beta_k'$。将 $\beta_0'=2r/(1+r^4)$ 代入即得 (36.2)。再除以 $r$ 得直角坐标密度 $2+2\pi k(1+r^4)\chi'(r)/r$。在核心邻域 $\chi$ 恒为零，形式等于 $dz+x\,dy-y\,dx$，密度恒为二，根本无需在 $r=0$ 除以 $r$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 角度依次为 $\pi,2\pi,3\pi,4\pi$；严格递增保证每一层只出现一次。此处 $f_k=(-1)^m a$，纵向速度由练习 35.5 为 $(-1)^m/a$，符号依次为负、正、负、正。不能据此断言这些层的角向速度都为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 设 $\vartheta=\theta+\pi/2$。两个坐标切向量为 $b_k'(\cos b_k\cos\vartheta,\cos b_k\sin\vartheta,-\sin b_k)$ 与 $(-\sin b_k\sin\vartheta,\sin b_k\cos\vartheta,0)$。其叉积与 $n_k$ 作内积得 $b_k'\sin b_k$。第一次零层满足 $f_k<0$，所以边缘法向为南极，中心是北极，积分归一值为 $(1-(-1))/2=1$。外侧法向再转回，与标准形式的外边界一致；整盘与标准盘之差是零，并不要求内盘积分也为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 核心处仍是标准形式；对 $r>0$，$a^2\beta_t'=2r+2\pi t(1+r^4)\chi'>0$。但外边界附近 $\chi=1$，系数在那里旋转角 $2\pi t$。要与原余定向平面场相同，系数必须是原向量的正倍数；在固定振幅下这只发生在整数 $t$。尤其 $t=1/2$ 时虽是同一个无向核，余定向已反转，路径不符合相对边界条件。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 立柱边界上的侧面映射只依赖 $\theta$，故其二维面积拉回为零。整个球面映射的次数就是两个盘带符号的积分之差，也等于粘合球的次数。若存在相对边界同伦，它就是整个柱体内的延拓，球面映射必零同伦、次数零；反过来次数零使球面映射零同伦，沿半径填充这个三维球，即得所需延拓。$n_k,n_j$ 的中心与外边界法向相同，(36.4) 的差为零，因此任意两者都相对外边界同伦。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** $H=-a$ 为常数，$dH=R_\alpha(H)=0$，故 $X_H=-a R_\alpha$。$\beta=\alpha/a$ 的 Reeb 场为 $aR_\alpha$，所以 $X_H=-R_\beta$。原流严格保 $\alpha$，普通体积乘子恒为一；不变加权体积为 $a^{-(n+1)}\alpha\wedge(d\alpha)^n$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 由 (4.7)，$H_x=H_y=0,H_z=e^z$，故 $X_H=e^z(y\partial_y+\partial_z)$。能量满足 $\dot H=H^2$，所以 $H(t)=H(0)/(1-tH(0))$，在 $t<1/H(0)$ 的最大正向时间内成立；$z(t)=\log H(t)$在该有限时刻趋于正无穷，因此这个非紧模型的流不完备。加权不变体积为 $e^{-2z}dz\wedge dx\wedge dy$，普通体积的变化恰与权重抵消。这说明处处正的 Hamilton 还须结合合适的完备性与有限测度条件才能导出全局回归。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 由 (37.1) 与接触形式拉回公式，正拉回乘子 $H(\phi_T(x))/H(x)=3$，故 $\phi_T^*\alpha=3\alpha$ 在该点，普通体积乘子为 $3^{n+1}$。加权因子在终点变为 $(3|H(x)|)^{-(n+1)}$，乘普通体积的拉回乘子恰回到 $|H(x)|^{-(n+1)}$，总补偿精确。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 此处 $n=1$，加权质量为 $\int_\varepsilon^1z^{-2}dz=\varepsilon^{-1}-1$，而普通体积为 $1-\varepsilon$。截断趋近正则零层时，普通体积保持有界，加权体积却发散，因此不能从局部保存式推出此零层附近存在有限归一化的同一测度。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 闭流形保证自治光滑场完备，$H$ 不为零结合紧性保证加权体积有限且有处处正的密度。在维数至少三时，周期轨道没有内部，若开盆非空，可取其中一个与轨道闭集有正距离的小开球；它测度为正，但趋向周期轨道的点不可能无限返回此球，违反时间一映射的 Poincaré 回归。若 $H$ 具有正则零集，靠近零层的加权质量发散，即使原流完备也不再由同样的有限测度证明邻接零层的非零分支回归；局部不变性本身仍成立。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 零层 $z=0$，图函数为零，故 (38.4) 给 $Y=y\partial_y$，在整个图上对应 $X_H=y\partial_y$。奇点集为 $y=0$ 的整条 $x$ 轴，其他轨迹保持 $x$ 常数，$y(t)=e^t y(0)$ 且不改变符号。$dH=dz$ 处处非零，零层正则。但在 $y=z=0$ 处 $\alpha=dz$，恰有 $T\Sigma=\ker\alpha$，所以 $X_H$ 消失，并不意味着零层有奇点。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 由 $f_y=y,f_x=x$ 得 $\dot x=y,\ \dot y=y-x$，矩阵为 $\begin{pmatrix}0&1\\-1&1\end{pmatrix}$，迹一、行列式一。特征值 $(1\pm i\sqrt3)/2$ 的实部为正，原点是孤立螺旋源，逆向流则为螺旋汇。散度为 $0+1=1$，与 (38.5) 一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 第一例 $\dot x=y,\dot y=y+x$，矩阵迹一、行列式 $-1$，具有一正一负特征值，原点为鞍点。第二例 $\dot x=x/2,\dot y=y/2$，矩阵为 $I_2/2$，行列式 $1/4$，有重复正特征值 $1/2$，原点是各方向均匀膨胀的源。虽然特征值重合，但它不为零，线性场可逆，核为零，故没有整条奇点集。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 原平面场为 $Y=f_y\partial_x+(y-f_x)\partial_y$，由 (38.3)，新场为 $\widehat Y=e^xY$。积函数的散度公式给
+
+$$
+\operatorname{div}\widehat Y=e^x\operatorname{div}Y+e^xY(x)
+=e^x(1+f_y).
+$$
+
+它不必恒正，但 $e^x$ 处处正，所以新旧场有完全相同的有向特征轨迹，只改变行走速度。若新场存在闭的非恒定轨迹，其紧闭轨迹上正因子有正下界与有限上界，原场沿同一曲线也在有限时间完成一圈，违反 38.4。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 维数五意味着 $n=2$，正则零层四维，接触空间也是四维；非零限制 $dH|_\xi$ 的核 $D$ 是三维。非退化辛形式 $d\alpha|_\xi$ 的超平面 $D$ 的辛正交补一维且包含于 $D$，故 $\dim\ker(d\alpha|_D)=1$。三维的 $D$ 是全部同时切于零层与接触平面的允许方向，而其中的唯一退化线才是 $X_H$ 的方向；不能把前者误当作一维流线。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 在一个底变量时，$d\alpha=dq\wedge dp$。若 $X=a\partial_q+b\partial_p+c\partial_z$，则 $\iota_Xd\alpha=a\,dp-b\,dq$，右端 $H_z\alpha-dH=-(H_q+pH_z)dq-H_pdp$。因此 $a=-H_p,b=H_q+pH_z$。再由 $\alpha(X)=c-pa=H$ 得 $c=H-pH_p$。多变量时对每个 $dq_i,dp_i$ 逐项匹配，第三分量用 $\sum_i p_i a_i$，直接得到 (39.1)。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 此时 (39.2) 为 $u_t=a(t)u+b(t)$。令 $A(t)=\int_0^t a(s)\,ds$，乘积分因子 $e^{-A(t)}$ 后得
+$$
+u(t,q)=e^{A(t)}\left[u_0(q)+\int_0^t e^{-A(s)}b(s)\,ds\right].
+$$
+空间求导给 $p=e^{A(t)}du_0(q)$；底速度 $-H_p=0$，动量方程 $\dot p=a(t)p$，高度方程 $\dot z=a(t)z+b(t)$ 均与此解符合，故图保持单值。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 初始梯度为 $-a$，由 (39.3) 得
+$$
+q_t(a)=(1-t)a,\qquad p_t(a)=-a,\qquad z_t(a)=\tfrac12(t-1)a^2.
+$$
+首次正的奇异投影时间为一，在所有 $a$ 上 $dq_t/da=1-t$ 都变成零。此时 $q_1=z_1=0$、$p_1=-a$，完整 Legendrian 为 $(0,-a,0)$，导数 $(0,-1,0)$ 非零，所以仍是光滑浸入（事实上嵌入）。它只是整条图变成了不能以底点作坐标的竖直曲线。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 底投影 $q_t:T^n\to T^n$ 在各点微分可逆，所以是局部微分同胚；因定义域紧，像同时开闭且非空，覆盖整个连通环面，且为有限层覆盖。它通过原接触流的底投影与恒等同伦，故有符号拓扑度为一，连通定义域的局部定向号恒定，只可能是正一层。故 $q_t$ 为整体微分同胚。利用逆参数化和 Legendrian 条件 $dz=p\,dq$，高度函数光滑且动量为其导数，即全局单值喷流图。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 特征系给 $\dot q=v(t),\dot p=0,\dot z=0$，因为 $H-p\cdot H_p=-v\cdot p+p\cdot v=0$。令 $V(t)=\int_0^t v(s)\,ds$，则 $q_t(a)=a+V(t)$、$p_t=du_0(a),z_t=u_0(a)$。因此 $u(t,q)=u_0(q-V(t))$，也直接满足 $u_t=-v(t)\cdot d_qu$。底投影始终为环面平移，全局可逆，故不会出现焦散。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 第一式给 $p_t=e^{-\lambda t}p_0$，积分 $\dot q=p_t$ 得 $q_t=a+(1-e^{-\lambda t})p_0/\lambda$。乘高度方程以 $e^{\lambda t}$，得 $(e^{\lambda t}z_t)'=e^{-\lambda t}|p_0|^2/2$，积分得 $z_t=e^{-\lambda t}[u_0(a)+(1-e^{-\lambda t})|p_0|^2/(2\lambda)]$。因此有效时间 $\tau(t)=(1-e^{-\lambda t})/\lambda$，随时间从零增加但永远小于 $1/\lambda$，只有 $t\to\infty$ 才达到该上界。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** $u_0''(a)=-2\cos(2\pi a)$，所以 $K=2$。若 $\lambda=1<K$，(40.4) 给首次图投影奇异时间 $t_*=-\log(1-1/2)=\log2$。若 $\lambda=2=K$，每个有限时刻 $\tau(t)=(1-e^{-2t})/2<1/2$，投影微分严格可逆，焦散阈值只在无限远逼近，不会在有限时间发生。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 最小化函数为 $c a^2/2+(q-a)^2/(2\tau)$，导数为 $ca+(a-q)/\tau$，故唯一极小点 $a=q/(1+c\tau)$。代回得 $Q_\tau u_0=cq^2/[2(1+c\tau)]$；折扣解为 $u(t,q)=e^{-\lambda t}cq^2/[2(1+c\tau(t))]$。令 $b(t)=e^{-\lambda t}c/(1+c\tau(t))$，由 $\tau'=e^{-\lambda t}$ 得 $b'=-\lambda b-b^2$。又 $u=bq^2/2$、$u_q=bq$，故 $u_t+u_q^2/2+\lambda u=q^2(b'+b^2+\lambda b)/2=0$，直接核对了方程。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 对常函数 $c$，最小值在 $a=q$ 时为 $c$，故 $Q_\tau c=c$、$S_t c=e^{-\lambda t}c$；对 $d$ 同理。所以 $\|S_t c-S_t d\|_\infty=e^{-\lambda t}|c-d|$，当 $c\ne d$ 时收缩界恰达到，不能一般再减小系数。复合时常数仍为常数，$S_sS_t c=e^{-\lambda s}e^{-\lambda t}c=S_{s+t}c$，核对半群关系。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 对覆盖空间上的平移向量 $d$，把候选统一平移（取 $q+d$ 的候选为 $a+d$），二次项保持不变，而 $f(a+d)-f(a)$ 绝对值不超过 $L|d|$，所以 $|Q_\tau f(q+d)-Q_\tau f(q)|\le L|d|$，取环面的最短提升即得同一 Lipschitz 界。动态规划一步的最小点 $b_h$ 与候选 $q$ 比较有 $v(\tau-h,b_h)+|q-b_h|^2/(2h)\le v(\tau-h,q)$；右左两函数值之差不超过 $L|q-b_h|$，故除去非零距离（为零时结论显然）得 $|q-b_h|\le2Lh$。此界保证真实最小点随 $h\downarrow0$ 落在测试接触点的邻域且差商有界，因而下接触的不等式适用于它，并能抽取有限的极限特征速度。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** $1^2=1$，$(e^{i\pi/3})^3=e^{i\pi}=-1$，最后一项零，故 $F=0$。沿加权流，各坐标乘正因子 $e^{t/a_j}$，不会引入或消除零坐标，且多项式整体乘 $e^t$ 仍为零。该点归一化后的支撑为权重二、三，故最短周期 $\pi\operatorname{lcm}(2,3)=6\pi$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** $d(x\,dy-y\,dx)=2dx\wedge dy$，所以 $d\alpha=\sum_j a_jdx_j\wedge dy_j$。在 $R$ 上的 $dx_j,dy_j$ 读数分别为 $-2y_j/a_j,2x_j/a_j$，代入 $\alpha$ 得各项 $\lvert z_j\rvert^2$，总和为一。收缩第 $j$ 项得 $-2(y_jdy_j+x_jdx_j)$，求和即 $-d\rho$。若形式翻倍为 $2\alpha$，原来 $R$ 的读数变为二，不再满足 Reeb 归一化；改为 $R/2$，对新形式的读数仍为一，且收缩新外微分仍在链切空间为零，故 Reeb 场改成 $R/2$。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 最大公因数二，故两圆；最小公倍数三十，周期 $30\pi$。第一角绕五圈、第二角绕三圈。再加入权重十五，$\operatorname{lcm}(6,10,15)=30$，因此全支撑点的最短周期仍为 $30\pi$，虽加入了坐标但统一周期没有增大。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** $N=4$，实维数 $2N-3=5$。任何非空支撑均只含权重三，且至少两个，所以最小公倍数必为三，各点最短正周期皆 $3\pi$。若有 $0<T<3\pi$ 的周期，则任一非零坐标需 $T/(3\pi)$ 为正整数，矛盾。支撑的差异不能改变相同权重的最小公倍数。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** $\sum_j z_j^2=0$ 的实、虚部分别是 $\|x\|^2-\|y\|^2=0$、$2x\cdot y=0$。加上 $\|x\|^2+\|y\|^2=1$，得两向量正交且各长 $1/\sqrt2$。映射 $z\mapsto(\sqrt2 x,\sqrt2 y)=(u,v)$ 是到有序正交单位二标架的光滑双射，逆为 $(u,v)\mapsto(u+iv)/\sqrt2$。因所有权重二，Reeb 流乘 $e^{it}$，二标架变为 $(u\cos t-v\sin t,u\sin t+v\cos t)$，即在自身张成的有向平面内转动，周期 $2\pi$。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** $q=6$ 时 $I=\{1,2\}$，维数一，非退化；$q=12$ 时 $I=\{1,2,3\}$，维数三，退化；$q=15$ 时 $I=\{2,4\}$，维数一，非退化；$q=60$ 时四个权重都整除，维数五，退化。$T/\pi=7/2$ 不可能为正整数，因此 $I$ 为空、无轨道返回。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** $T_0=6\pi$，第三坐标相位角 $2T/5$。第 $2$ 次为 $e^{\pm 24\pi i/5}=e^{\pm4\pi i/5}$，非退化；第 $5$ 次时间为 $30\pi$，所有权重整除 $q=30$，故固定集是三维整张链，接触返回在二维空间上恒等，两个特征值均一，退化；第 $6$ 次为 $e^{\pm72\pi i/5}=e^{\pm2\pi i/5}$，非退化。这里简单周期最小，但退化只由实际覆盖时间决定。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** $q=2$ 时只有两份权重二满足条件，固定集是一维两坐标链；最大公因数二给两条圆分支。各圆自身的接触空间是零维，原链的接触返回由另外两份权重三的复平面组成，实维数四。每份旋转的 $\det(I_2-R)=4\sin^2(2\pi/3)=3$，乘积九。$q=6$ 时全四个坐标均进入固定集，即整张五维链；固定集接触空间实维数四，返回恒等，完整 $\det(\mathrm{id}-P_T)=0$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 由 (42.1)，非空固定集本身是 $m=\lvert I(T)\rvert$ 个坐标的 Brieskorn 链，维数 $2m-3$，其限制一形式是接触形式，故限制 $d\alpha$ 的核为一维 Reeb 方向，秩即 $2m-4$。若某 $j\in I(T)$ 恰有 $z_j=0$，则由 $a_j\ge2$，(42.2) 的约束对该坐标变化都不敏感，该坐标的整个复方向位于 $T_z\mathcal N_T$（甚至在 $\xi_{T,z}$ 中），导数相位仍为一。不是补方向；只有不属于 $I(T)$ 的坐标才给补方向。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** 权重四、六的最小公倍数十二，周期 $12\pi$，首次退化覆盖次数 $9/\gcd(9,12)=3$；权重四、九的最小公倍数三十六，$36\pi$，因六整除三十六，第一次就退化；权重六、九的最小公倍数十八，$18\pi$，首次退化覆盖次数 $4/\gcd(4,18)=2$。$q=12$ 与 $q=18$ 均只有相应两指标进入固定集，维数一；$q=36$ 三个指标全进入，维数三。在 $q=36$ 的固定集，之前周期 $12\pi,18\pi$ 的轨道以三次、二次覆盖返回，所以完整固定集不等同于全部轨道具有最短周期 $36\pi$ 的集合。
+
+</div>

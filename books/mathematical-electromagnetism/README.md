@@ -20,6 +20,14 @@
 11. [把场与通量各转九十度：平面棋盘的精确有效值](11_planar_reciprocal_duality_and_checkerboards.md)
 12. [高折射率薄层怎样把光留在中间](12_symmetric_dielectric_slab_te_modes_and_cutoff_count.md)
 13. [TM 模：界面权重、交错次序与截止渐近](13_tm_slab_boundary_weights_and_cutoff_asymptotics.md)
+14. [上下包层不是同一种介质，最薄的导模还存在吗](14_asymmetric_dielectric_slabs_phase_count_and_cutoffs.md)
+15. [接近截止时，哪一边的光场尾巴占了多数](15_asymmetric_slab_cutoff_and_symmetry_crossover.md)
+16. [介电界面明明没有自由电荷，点电荷为何还会受力](16_planar_dielectric_image_charges_and_reaction_energy.md)
+17. [两道介电界面夹成薄层，镜像为什么变成一整列](17_finite_dielectric_film_reflection_and_image_series.md)
+18. [可极化介电片上的点电荷：近处为什么是对数势](18_polarizable_sheet_and_logarithmic_screening.md)
+19. [真实薄膜会在多近的地方重新变成三维库仑场](19_thin_dielectric_film_sheet_limit_and_core_crossover.md)
+20. [一侧接地之后，为什么远处的电势变成偶极尾](20_single_ground_plane_continuum_and_dipolar_tail.md)
+21. [两侧都接地，为什么低谱缺口把远处变成指数尾](21_two_ground_planes_discrete_screening_and_k0_modes.md)
 
 [习题解答](SOLUTIONS.md)
 
