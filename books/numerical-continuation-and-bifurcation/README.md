@@ -23,6 +23,12 @@
 15. [圆上每步转得不一样，平均转速为何仍存在](15_circle_rotation_numbers_and_frequency_locking.md)
 16. [有理锁频舌的相位曲线与共振平均](16_rational_resonance_tongues_and_fourier_averages.md)
 17. [锁频边缘的离散瓶颈与平方根律](17_locking_edge_bottlenecks_and_rotation_scaling.md)
+18. [给锁频相位一点噪声，怎样从定常密度读出转速](18_noisy_phase_stationary_current_and_mobility.md)
+19. [噪声穿过二次瓶颈时，转速为何出现三分之一次方](19_diffusive_bottleneck_and_crossover_scaling.md)
+20. [双反射模态竞争与混合振幅分岔](20_two_mode_reflection_competition_and_mixed_branches.md)
+21. [竞争振幅的全局吸引及对称分界线](21_competition_amplitude_global_convergence_and_separatrix.md)
+22. [后验收缩半径根证书](22_a_posteriori_contraction_radius_root_certificates.md)
+23. [参数预测管与折叠增广认证](23_parametric_predictor_tubes_and_validated_fold_charts.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -33,3 +39,7 @@
 先用第五章认识折点处沿支延拓，再用第六章区分真正的分支切换；第七章加入反射对称和线性谱条件。
 
 第八章把轨道的相位条件与横向回归乘子分开，并给出周期灵敏度；第九章推导多段匹配的精确消元，区分缩短局部传播和改善整个数值系统。第十章通过截面返回增广方程定位周期轨道折叠；第十一章从两次复合证明标量翻转，并区分平面自治流和可发生倍周期的映射。
+
+第二十章从双反射三次振幅模型导出混合支、局部稳定性和平方根分支参数化；第二十一章证明正象限共存全局吸引及对称强竞争的精确分界。
+
+第二十二章建立后验收缩半径与根位置、导数逆的验证证书；第二十三章用统一参数管及增广折叠图验证整段解支，并区分重叠与同根证书。

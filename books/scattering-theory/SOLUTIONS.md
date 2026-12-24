@@ -646,3 +646,295 @@ $(1-T^2)P''-2T P'+m(m+1)P=0$。设非零多项式解的次数为 $d$，比较最
 **解。** 奇相位是半整数倍 $\pi$，故 $\chi_{\rm D}=1$，$\pi N_{\rm D}+\pi/2=3\pi/2$ 给 $N_{\rm D}=1$。于是无偶阈值态，$\pi N_{\rm N}-\pi/2=3\pi/2$ 给 $N_{\rm N}=2$。两指数都为 $-1$，$t(0+)=-1$。只知道透射率为 $1$ 既看不出 $t$ 的正负，也看不出相位走了多少整圈；带归一化的连续相位才保留这部分信息。
 
 </div>
+
+## 第十四章
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解。** $a$ 实值，故 $\mathcal T(a)=-i\int aa'/\int a^2=0$，因为被积项是 $(a^2)'/2$。入射传播相位为 $-kL$，出射相位为 $kL+\pi$，得
+$$
+\mathcal T(A_{\rm in})=-\left\langle\frac L{2k}\right\rangle_a,\qquad
+\mathcal T(A^0_{\rm out})=\left\langle\frac L{2k}\right\rangle_a.
+$$
+它们相差 $\langle L/k\rangle_a$，就是自由往返时间的能量平均。相对反射延迟比较的是出射信号与自由出射信号；在本题它们完全相同，所以为零。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解。** 此处 $s(k)/(-1)=e^{i\beta E}$，相位的能量导数是常数 $\beta$，故质心公式直接给相对延迟 $\beta$。同样，$e^{i\beta E}e^{-iEt}=e^{-iE(t-\beta)}$，所以整个出射信号就是 $g^0_{\rm out}(t-\beta)$，模平方的时间质心右移 $\beta$。这里不仅质心移动，整个信号都严格平移；任意非线性能量相位则不必如此。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解。** $\delta'(k)=\gamma/(\gamma^2+k^2)$，故 $\tau(E)=\gamma/[\sqrt E(\gamma^2+E)]>0$。按 (14.2)，两处的往返质心差（$L_2$ 的结果减去 $L_1$ 的）为
+$$
+(L_2-L_1)\left\langle \frac1k\right\rangle_a .
+$$
+这是多出的自由往返路程的平均时间；在各处分别扣去对应的自由参考，散射引起的相对延迟相同。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解。** $x=x'+d$ 使原波成为 $e^{-ikd}e^{-ikx'}+s(k)e^{ikd}e^{ikx'}$。整体乘 $e^{ikd}$ 将新入射系数归一，得 $s'(k)=e^{2ikd}s(k)$，这里 $s'$ 表示新系数而非导数。若只替换它，其相位能量导数多 $d/k$，就会在往返或相对延迟中假多出 $\langle d/k\rangle_a$。完整换坐标时 $L'=L-d$ 使传播项少 $d/k$；在相对比较里，自由反射系数也同时多出 $2kd$，故自由差分一样消去这项。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解。** 取 $\epsilon<E_0$，换元 $E=E_0+\epsilon z$，相对延迟为
+$$
+\frac{\int |b(z)|^2\tau(E_0+\epsilon z)\,dz}{\int |b(z)|^2\,dz}.
+$$
+Taylor 展开的一阶项是 $\epsilon z\,\tau'(E_0)$，被偶权重积分为零。其余项的绝对值至多 $K\epsilon^2 z^2/2$，而 $|z|\le1$，故所求偏差至多 $K\epsilon^2/2$。这个精度变好依赖对称的能量权重，不是说任意窄频包都有二阶精度。
+
+</div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解。** $\int_0^R\sin^2(kx)\,dx=R/2-\sin(2kR)/(4k)$，乘以 $2/k$ 得 $\mathcal D_R^0=R/k-\sin(2kR)/(2k^2)$。代入 $\Theta=kR$ 的 (15.2)，两项 $R/k$ 及两项正弦恰相消，故 $\tau=0$。自由解在半线上也是一对反向平面波的叠加，局部强度有驻波起伏；只有当端点正弦偶然为零时，区间积分才与 $R/k$ 相等。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解。** 由 $e^{-ika}+s(k)e^{ika}=0$ 得 $s(k)=-e^{-2ika}$，所以 $\delta=-ka$、$\tau=-a/k$。实际区间的站立波为 $u(x,k)=\sin(k(x-a))$。积分得
+$$
+\mathcal D_{[a,R]}=\frac{R-a}{k}-\frac{\sin(2k(R-a))}{2k^2}.
+$$
+因为 $\Theta=kR+\delta=k(R-a)$，把此量代入 $\mathcal D_{[a,R]}-R/k+\sin(2\Theta)/(2k^2)$ 即得 $-a/k$。在此恒等式中 Wronskian 的下端移到 $a$ 后仍为零；不能把不存在的 $0<x<a$ 区间算进停留量。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解。** 在原点，$\dot u'(0)=\gamma\dot u(0)$，所以 $W(u,\dot u)(0)=u(0)\gamma\dot u(0)-\gamma u(0)\dot u(0)=0$。零势下 $u(x,k)=\sin(kx+\delta)$，代 Robin 条件给 $k\cos\delta=\gamma\sin\delta$，可选 $\delta=\arctan(k/\gamma)$（模 $\pi$）。以自由 Dirichlet 壁为参考，$\tau=\gamma/[k(\gamma^2+k^2)]$。以相同的 Robin 自由壁为参考时，这条相位曲线同时出现在待比较信号和参考信号里，差为零；边界条件不同本身就可产生不同的参考时间。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解。** 令 $\kappa=\sqrt{V_0-k^2}>0$。内区 Dirichlet 解与 $\sinh(\kappa x)$ 成比例，所以在 $R_0$ 的对数导数是 $\kappa\coth(\kappa R_0)$。外侧为 $k\cot(kR_0+\delta)$。匹配给
+$$
+\tan(kR_0+\delta)=\frac{k}{\kappa}\tanh(\kappa R_0).
+$$
+取靠近零的相位分支，$\kappa=\sqrt{V_0}+O(k^2)$，从而
+$$
+\delta(k)=-\ell k+O(k^3),\qquad
+\ell=R_0-\frac{\tanh(R_0\sqrt{V_0})}{\sqrt{V_0}}>0 .
+$$
+严格正性由 $\tanh z<z$（$z>0$）得到。相位的显式 $\arctan$ 表达在零附近奇解析，故可逐项微分，$\tau=\delta'(k)/k=-\ell/k+O(k)$，主项为负。它是相对于自由原点壁的时间读数，不是停留量变负。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解。** 中间是自由区，直接积分站立波强度得
+$$
+\mathcal D_{R_2}-\mathcal D_{R_1}
+=\frac{R_2-R_1}{k}
+-\frac{\sin(2kR_2+2\delta)-\sin(2kR_1+2\delta)}{2k^2}.
+$$
+代入 (15.2) 的两项之差，线性项与端点正弦差各自抵消，故左边的相对延迟完全不变。对粗下界 $-R/k-1/(2k^2)$，$k$ 固定时 $R$ 越小界越高，故 $R_1$ 较强；带相位的较精确下界则另含观察半径处的正弦项。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1** 自由胞元把相对于左端的行波振幅换成相对于右端的振幅，分别乘 $e^{ika}$、$e^{-ika}$。因此
+$$
+ M=\begin{pmatrix}e^{ika}&0\\0&e^{-ika}\end{pmatrix},\qquad
+ \Delta=\cos(ka),\qquad \beta=0.
+$$
+由 (16.2)，所有 $N$ 的透射率为 $1$。当 $ka$ 为 $\pi$ 的整数倍时，$M=\pm I$，不存在反射分量；尽管 $|U_{N-1}(\Delta)|=N$，乘上 $\beta$ 仍为零。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2** 此时 $\Delta=\operatorname{Re}\alpha=0=\cos(\pi/2)$，且 $|\beta|^2=1$，故
+$$
+ T_N=\frac{1}{1+\sin^2(N\pi/2)}
+ =\begin{cases}1,&N\text{ even},\\[2pt]1/2,&N\text{ odd}.\end{cases}
+$$
+单胞 $N=1$ 有反射，偶数胞元的总转移矩阵左下角却为零。叠加的是振幅而不是单胞透射概率，多个胞元的返回波可以相消。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3** 由 $\Delta=-1$、$U_{N-1}(-1)=(-1)^{N-1}N$，左下角是 $2(-1)^{N-1}N$。所以 $T_N=(1+4N^2)^{-1}$，而 $N^2/(1+4N^2)\to1/4$。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4** $\cosh(\log2)=5/4$、$\sinh(\log2)=3/4$，故 $\xi=\log2$，(16.2) 与双曲公式给
+$$
+ T_N=\frac{1}{1+\sinh^2(N\log2)}=\frac{1}{\cosh^2(N\log2)}.
+$$
+$N=3$ 时 $\cosh(3\log2)=(8+1/8)/2=65/16$，故 $T_3=256/4225$。由 $\cosh(N\log2)=(2^N+2^{-N})/2$，得 $N^{-1}\log T_N\to-2\log2$。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5** 因 $U_0(\Delta)=1$、$U_1(\Delta)=2\Delta$，有 $|\beta|^2=T_1^{-1}-1$，所以
+$$
+ T_2=\frac{1}{1+4\Delta^2(T_1^{-1}-1)}.
+$$
+若单胞有反射，则 $T_1^{-1}-1>0$。将 $T_2^{-1}$ 与 $T_1^{-1}$ 比较，知 $|\Delta|<1/2$ 时更透，等于 $1/2$ 时一样，大于 $1/2$ 时更不透。若单胞本已全透，二者都等于 $1$。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1** 令 $x=ka=3\pi/4$，则 $\eta/x=1$，且 $\cos x=-\sin x$，故 $\Delta=0$。特征方程是 $\rho^2+1=0$，乘子为 $i,-i$。同时 $\lambda/(2k)=\eta/x=1$，在 (17.6) 中取 $\theta=\pi/2$，得到偶数 $N$ 的透射率 $1$、奇数 $N$ 的透射率 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2** $\eta=\pi/2$，最低带从 $d_0$ 开始，方程是 $d_0\tan(d_0/2)=\pi/2$。代入 $d_0=\pi/2$ 成立，单调性保证唯一，所以最低带的 $x$ 区间是 $[\pi/2,\pi]$。换成波数为 $[\pi/(2a),\pi/a]$，两端能量为 $\pi^2/(4a^2)$ 和 $\pi^2/a^2$。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3** 在 $ka=n\pi$ 处，$F_k(a)=(-1)^nI$。点跳跃矩阵相乘时斜率增量合并，$J_\lambda^N=J_{N\lambda}$，因此
+$$
+ P(k)^N=(-1)^{nN}J_{N\lambda}.
+$$
+前面的整体符号不改变透射率，第三章的单接点结果给 $T_N=(1+N^2\lambda^2/(4k^2))^{-1}$。另一方面 $\Delta=(-1)^n$，而 $U_{N-1}(\Delta)^2=N^2$，代入 (17.6) 得同一值。合并的只是在这个波数的定态转移，不宣称原来相隔 $a$ 的接点在所有波数都可合并。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4** 方程左端在任何与 $\pi$ 留正距离的区间内有界，故 $\eta\to\infty$ 时根只能趋 $\pi$。记 $s_n=\pi-d_n$，把 (17.3) 写成 $\eta=((n+1)\pi-s_n)\cot(s_n/2)$。由 $s_n\cot(s_n/2)\to2$，得 $\eta s_n\to2(n+1)\pi$。第 $n$ 条允许带能量宽度为
+$$
+ \frac{((n+1)\pi)^2-((n+1)\pi-s_n)^2}{a^2}
+ =\frac{2(n+1)\pi s_n-s_n^2}{a^2},
+$$
+乘 $\eta$ 后趋 $4(n+1)^2\pi^2/a^2$，因为 $\eta s_n^2\to0$。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5** 由方程左端的严格增加和在零处连续，$\eta\downarrow0$ 时 $d_n\downarrow0$。若 $n=0$，$(0+d_0)\tan(d_0/2)\sim d_0^2/2$，因而 $d_0\sim\sqrt{2\eta}$，最低阈值能量 $d_0^2/a^2\sim2\eta/a^2=\lambda/a$。若 $n\ge1$ 固定，$(n\pi+d_n)\tan(d_n/2)\sim n\pi d_n/2$，故 $d_n\sim2\eta/(n\pi)$。该带隙的能量宽度为 $(2n\pi d_n+d_n^2)/a^2\sim4\eta/a^2=2\lambda/a$。两种宽度以能量计都是 $\lambda$ 的一阶量，但系数不同。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1** 对 $x\in[j,j+1]$，绝对连续性和 Cauchy–Schwarz 给 $|u(j)|\le |u(x)|+(\int_j^{j+1}|u'|^2)^{1/2}$。平方后使用 $(a+b)^2\le2a^2+2b^2$，在一整个单位区间积分，再对 $j$ 求和，即得到所述界。故 $\mathfrak q(u,u)+\|u\|^2\le(1+2\lambda)\|u\|_{H^1}^2$，而 $\lambda>0$ 又保证左侧至少为 $\|u\|_{H^1}^2$，两个范数等价。$H^1$ 完备，所以型是闭的。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2** 在截断恒为一的 $[-R,R]$ 上，至少包含 $2\lfloor R/a\rfloor$ 个互不重叠的完整单胞。由每胞平方积分相同，
+
+$$
+\|u_R\|_2^2\ge2\lfloor R/a\rfloor m_\psi
+\ge \frac{m_\psi}{a}R\qquad(R\ge2a).
+$$
+
+故可以取 $c=\sqrt{m_\psi/a}$，之后对残差归一化时便有分母按 $\sqrt R$ 增长。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3** 若 Wronskian 为 $W=\psi_1\psi_2'-\psi_1'\psi_2$，跨越格点后两函数连续，导数分别增加 $\lambda\psi_1,\lambda\psi_2$，所以
+
+$$
+W^+-W^-=\lambda\psi_1\psi_2-\lambda\psi_1\psi_2=0.
+$$
+
+不同 Bloch 乘子对应单胞矩阵不同特征值的两个特征向量，故边界状态向量 $(\psi,\psi')$ 线性无关。二者的行列式就是 Wronskian，因而非零；由跨格点及区间内不变性，它在全线均非零。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4** 所给两解的 Wronskian 为 $W=-2\kappa$，故按定理18.3 的乘积公式，
+
+$$
+G_E(x,y)=\frac{e^{-\kappa|x-y|}}{2\kappa}.
+$$
+
+在 $x=y$ 左右的一阶导数分别为 $1/2,-1/2$，所以跳跃为 $-1$。由于自由算子为负二阶导数，它在分布中恰给正的单位点质量，这核对了核的前置正号。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5** $|R_E f(x)|\le C(e^{-\kappa|\cdot|}*|f|)(x)$，指数函数的 $L^1$ 范数为 $2/\kappa$。故 $\|R_E f\|_2\le(2C/\kappa)\|f\|_2$，即算子范数不超过 $2C/\kappa$。接近带边时 Bloch 乘子的模可能趋于一，$\kappa=-a^{-1}\log|\rho_+|$ 趋于零，而且核常数也不保证有界，所以这里的估计不提供带边的预解存在性。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1** 此时 $\eta/x=1$，且 $\cos(3\pi/4)=-\sqrt2/2$、$\sin(3\pi/4)=\sqrt2/2$，故 $f_0=0$，能量确处第一带内部。$n=0,a=1$ 给 $\mathcal N(E)=\arccos0/\pi=1/2$。五个单胞的离散相位为 $2\pi j/5$，满足 $\cos\theta_j\ge0$ 的恰是 $j=0,1,4$，故 $\mathcal N_5(E)=3/5$。差值 $1/10$ 不超过通用误差 $2/5$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2** 四个相位为 $0,\pi/2,\pi,3\pi/2$。偶数带满足 $f_n=\cos\theta$，而 $f_n$ 随能量由一降至负一，故最低能量相位零、最高能量相位 $\pi$，两者各是一重；居中半迹零对应 $\pi/2,3\pi/2$，为二重。奇数带满足 $f_n=-\cos\theta$，两个带边相位对换，最低为 $\pi$、最高为零，仍各一重；居中两个相位不变，重数二。每带相加都是四。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3** 开隙内没有新的特征值，之前的 $0,\ldots,n$ 共 $n+1$ 条完整谱带各贡献 $N$ 个态。因此
+
+$$
+\mathcal N_N(E)=\frac{(n+1)N}{Na}=\frac{n+1}{a},
+\qquad\mathcal N(E)=\frac{n+1}{a}.
+$$
+
+有限环只在部分谱带的相位截取上发生整数取整误差，这里全部计完整谱带，故不存在该项误差。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4** 在谱带中 $v=f_n(a\sqrt E-n\pi)$ 严格从一降到负一，且 $|D'(E)|dE=-dv$。故
+
+$$
+\int_{L_n}^{U_n} g(E)\,dE
+=\frac1{\pi a}\int_{-1}^1\frac{dv}{\sqrt{1-v^2}}
+=\frac1a.
+$$
+
+最后一积分可取 $v=\cos\theta$ 得 $\pi$。两端的原积分奇性为 $|E-E_*|^{-1/2}$，指数大于 $-1$，故都可积。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5** $\eta=\lambda a/2=1$，$U_0=(\pi/2)^2=\pi^2/4$，能量导数模为 $|D'(U_0)|=\eta/(2U_0)=2/\pi^2$。代入推论19.4，
+
+$$
+g(E)\sim\frac1{2\pi}\sqrt{\frac1{\pi^2}}\,(U_0-E)^{-1/2}
+=\frac1{2\pi^2}(U_0-E)^{-1/2}.
+$$
+
+这里微分量为能量，若直接把波数判别式的导数当成能量导数会给错误的前置常数。
+
+</div>

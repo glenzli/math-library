@@ -33,6 +33,18 @@
 24. [从分布误差带反读分位数，何时还能得到一根短区间](24_quantile_inversion_and_order_statistic_intervals.md)
 25. [估计能适应粗细，区间为什么不能总跟着缩短](25_honest_density_intervals_and_adaptation_limits.md)
 26. [偏差如果能在相邻尺度上看见，就可以给它留位置](26_adaptive_density_intervals_with_detectable_bias.md)
+27. [在边界拟合一条直线，怎样恰好消掉曲率偏差](27_local_polynomial_boundary_bias_correction.md)
+28. [已经把偏差减掉，置信区间为什么反而太窄](28_bias_corrected_uncertainty_and_equivalent_variance.md)
+29. [保序回归怎样从累积和读出立方根极限](29_isotonic_switch_and_chernoff_limit.md)
+30. [不用估斜率，也能给单调回归画出置信区间](30_honest_multiscale_isotonic_intervals.md)
+31. [微弱信号散在一块里，是否值得整块留下](31_gaussian_block_threshold_and_oracle_bound.md)
+32. [不知道光滑阶，也能把平方风险配到合适尺度](32_multiscale_block_threshold_and_sobolev_adaptation.md)
+33. [两条加性回归曲线交替更新，为什么有时很慢](33_additive_regression_backfitting_and_maximal_correlation.md)
+34. [高斯加性模型里，哪些曲线最难彼此分开](34_gaussian_additive_regression_hermite_modes.md)
+35. [局部曲线能估出斜率和曲率，但边界处需要怎样的权重](35_local_polynomial_derivative_equivalent_kernels.md)
+36. [导数估计的最优误差阶怎样由曲线光滑度决定](36_fixed_design_derivative_holder_minimax_rates.md)
+37. [不同坐标方向的光滑程度不同时，点估计怎样选择尺度](37_anisotropic_holder_pointwise_regression_minimax.md)
+38. [加性回归的点估计怎样避免同时在所有方向上找邻居](38_additive_regression_pointwise_rates_and_centered_weights.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -59,3 +71,15 @@
 第二十三章用逆变换把经验分布的统一偏差化成均匀样本，比较有限网格、DKW 与连续零假设的精确 KS 排序积分。第二十四章反演同时分位带，并从秩的二项规律给固定分位的精确区间及原子/平台边界。
 
 第二十五章把两点总变差方法用于统一覆盖的点值区间，表明即使在平坦密度上也无法无条件缩到较光滑类的长度。第二十六章在相邻尺度能显示偏差时构造有限样本自适应的点态区间，并直接控制平均长度。
+
+第二十七章在单侧固定网格上用多项式精确再现构造局部线性曲率修正，并证明同带宽时它等于局部二次截距。第二十八章给修正权的真正方差、可执行估计和点态覆盖，量化沿用旧标准误带来的覆盖损失。
+
+第二十九章用累积折线的右端极小值证明等距高斯保序回归在正斜率点的立方根极限，算清布朗运动的定标常数。第三十章把单调性变成左右多尺度置信界，区分正斜率、局部平台和边界的可辨精度。
+
+第三十一章从高斯块的已知能量基准推导硬块阈值风险，给假保留预算与孤立尖峰反例。第三十二章按层分块统一控制余项，在二次光滑椭球上给不知道光滑阶的风险上界及单层符号下界。
+
+第三十三章用条件投影与两函数空间的最大相关证明加性最优分解、回代速率，并构造无公共方向但总和不闭的反例。第三十四章在高斯设计中证明 Hermite 完整性和条件平均公式，逐模式解加性正规方程、计算敏感性与交互近似误差。
+
+第三十五、三十六章在固定等距设计中推导局部多项式导数权重、矩再现及 Taylor 偏差方差首项，比较内点与边界斜率；建立 Hölder 导数统一均方风险并由局部扰动两点论证证明极小极大幂次达到。
+
+第三十七章建立均匀随机设计下逐方向Hölder类的矩形带宽风险及局部凸起minimax下界；第三十八章证明独立设计加性回归的中心化权重正交性与单方向最粗糙指数速率，并说明结构误设的偏差。

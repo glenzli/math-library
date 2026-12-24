@@ -30,6 +30,31 @@
 19. [只量去远处的距离差，怎样认回一条无穷远射线](19_busemann_functions_and_visual_limits.md)
 20. [一个等距变换把点移得最少，是否真的有一条轴](20_isometry_displacement_and_axial_criterion.md)
 21. [所有最短位移的点，怎样排成一束平行轴](21_minset_splitting_and_centralizer_actions.md)
+22. [一组可交换的轴，怎样长成一个平坦环面](22_flat_torus_theorem_by_minset_induction.md)
+23. [从平移长度重建平坦部分，但不要把横截面也算进去](23_translation_gram_matrices_and_hyperbolic_limits.md)
+24. [没有坐标和梯度，也能做一次近端最小化](24_cat_zero_resolvents_and_four_point_pairings.md)
+25. [一次一次做近端更新，会收敛到哪里](25_cat_zero_proximal_iteration_and_moreau_envelopes.md)
+26. [没有紧球时，用什么代替强收敛](26_cat_zero_delta_convergence_and_fejer.md)
+27. [轮流满足两个凸约束，会找到它们的交集吗](27_cat_zero_alternating_projections_and_regularity.md)
+28. [只有一阶矩时的 CAT(0) 重心与相对方差](28_cat_zero_first_moment_barycenters_and_renormalized_variance.md)
+29. [递推度量平均与重心强大数律](29_inductive_metric_means_and_barycenter_strong_laws.md)
+
+30. [欧氏度量锥和两种测地线](30_euclidean_cone_metric_and_geodesic_chords.md)
+31. [CAT(0) 锥与 CAT(1) 方向空间](31_cat_zero_cones_and_cat_one_links.md)
+32. [把两座欧氏锥相乘，方向为什么要用球面联结](32_spherical_joins_from_products_of_euclidean_cones.md)
+33. [两棵树放在一起，为什么它们的 Tits 边界反而连通](33_cat_zero_product_visual_angular_and_tree_tits_boundaries.md)
+
+34. [向着同一个无穷远点走，距离函数的局部导数是多少](34_busemann_basepoint_cocycles_first_variation_and_horoballs.md)
+35. [无穷远的角究竟是从哪里量到的](35_cat_zero_angular_boundary_asymptotic_distance_and_busemann_slopes.md)
+
+36. [把多个无穷远方向加权相加，怎样判断势函数有没有最低点](36_weighted_busemann_slopes_coercivity_and_tree_medians.md)
+37. [在双曲空间里，边界方向的加权重心什么时候唯一存在](37_hyperbolic_busemann_hessian_and_boundary_barycenter.md)
+
+38. [边界质量不再是几个点，双曲空间的重心判据还能保留吗](38_hyperbolic_boundary_measures_weak_continuity_and_critical_atoms.md)
+39. [边界圆上的一个任意同胚，怎样用重心自然地延拓到双曲圆盘](39_disk_visual_measures_and_conformal_barycentric_extension.md)
+
+40. [高维双曲空间的视觉测度怎样变化，边界重心映射的导数如何写成矩阵](40_high_dimensional_visual_measures_and_barycentric_differential.md)
+41. [重心映射的体积为什么不能增加，达到等号时怎样恢复整个等距映射](41_barycentric_jacobian_inequality_and_equivariant_rigidity.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -48,3 +73,13 @@
 第十八章直接验证单点粘合保留 CAT(0) 比较，并区分有限组装与无限星形的紧性。第十九章从有限长度的误差界建立 Busemann 函数，并在闭有界紧的空间中识别视觉方向与归一化远点距离。
 
 第二十章区分下确位移和稳定长度，从最小点构造轴线并证明共紧适当作用的半单性；第二十一章将最小集拆成平行轴与横截面，并确定中心化子的作用。
+
+第三十二章把欧氏锥乘积读成球面联结，并求联结中的短弧；第三十三章用因子分速拆开视觉边界、Busemann 函数和角距，再完整算出两树乘积的 Tits 边界。
+
+第三十四章把 Busemann 函数跨基点配准并证明方向一阶变分与极限球精确投影；第三十五章证明所有起点的角距等于远端比较角极限，同时读出射线相离速率和 Busemann 长期斜率。
+
+第三十六章以全部无穷远角斜率给出加权 Busemann 势的强制性判据及树上分支质量中值；第三十七章在 Lorentz 模型推导双曲 Busemann Hessian，分类有限边界测度的重心、临界下确界与无界情形。
+
+第三十八章扩展双曲边界重心到一般概率测度，证明统一小帽质量强制性、临界半原子的对数尾判据与弱连续性；第三十九章通过圆盘视觉测度推前及重心构造共形自然延拓，证明内部光滑与边界连续。
+
+第四十、四十一章从 Lorentz 零向量计算高维视觉密度及重心映射的协方差微分，证明三维以上的精确体积 Jacobian 界、单点等号刚性和给定边界共轭时闭双曲流形的等距刚性。

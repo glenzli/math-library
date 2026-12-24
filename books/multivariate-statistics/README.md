@@ -31,6 +31,18 @@
 21. [最大的典型相关多大才算异常：实 Jacobi 根](21_real_jacobi_roots_and_largest_root_test.md)
 22. [高斯数据缺了几列，怎样不把猜中的补值当真](22_gaussian_missing_coordinates_and_em.md)
 23. [两列从不同时出现，相关性真的可以从算法里补出来吗](23_coobservation_graph_and_missing_information.md)
+24. [图形 Lasso 的协方差盒与精确分块](24_graphical_lasso_duality_and_exact_blocks.md)
+25. [逐列反解精度矩阵：CLIME 的误差与选边](25_clime_precision_error_and_support.md)
+26. [两条主轴的强度越靠越近，还能把第一条指出来吗](26_weak_pca_direction_and_local_gap.md)
+27. [谱簇整体很稳，里面的特征值却怎样裂开](27_gaussian_spectral_cluster_splitting_test.md)
+28. [几支仪表一起偏，是共同因素还是每支自己的误差](28_one_factor_identification_and_tetrad_constraints.md)
+29. [样本协方差的交叉乘积不可能恰好相同，偏差多大才算异常](29_tetrad_covariance_wald_and_local_alternatives.md)
+30. [消去共同预测变量后，样本偏相关该与什么分布比较](30_exact_sample_partial_correlation_and_conditional_t.md)
+31. [多个零相关检验为什么在环路上不再独立](31_null_correlation_forests_triangles_and_determinants.md)
+32. [逆 Wishart 散布的方向枢轴与无偏精度估计](32_inverse_wishart_directional_pivots_and_mean.md)
+33. [熵损失下的协方差估计与三角收缩](33_entropy_loss_and_triangular_covariance_estimators.md)
+34. [只知道相互重叠的协方差子块，怎样补成一个完整高斯模型](34_gaussian_separator_conditional_independence_and_covariance_completion.md)
+35. [可分解高斯图为什么只需要计算局部团的似然](35_decomposable_gaussian_clique_tree_and_exact_mle.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -51,3 +63,15 @@
 第二十章从独立高斯块的投影推出典型相关的零谱、强制满分及精确 Wilks 乘积；第二十一章对两份散布作矩阵和谱的坐标变换，得到实 Jacobi 密度及有限最大根校准。
 
 第二十二章用高斯条件协方差处理任意坐标缺失，区分可忽略的缺失机制并严证 EM 更新。第二十三章用共同观察图刻画可识别条目，再从 Louis 恒等式推出 EM 局部缺失信息率。
+
+第二十四、二十五章把高斯精度图从总体关系落到估计：先证明图形 Lasso 在奇异样本协方差下仍可求、如何从协方差盒精确分块，再用 CLIME 的列约束把逐元素误差转成阈值选边和谱误差。
+
+第二十六章在二维高斯局部谱间隔下精确求首轴与样本间隔联合极限，并用两点亲和度证明弱识别。第二十七章将隔离谱簇的高斯随机裂分、跨簇投影波动和迹零方向检验分离，给出局部非中心卡方。
+
+第二十八章以三锚点识别单因子载荷，区分四指标积差、符号和专属误差方差约束。第二十九章推导不冗余锚残差的联合抽样协方差、Wald自由度与局部替代效应。
+
+第三十、三十一章将高斯条件相关落实到有限样本的剩余空间：由旋转给出精确 Student/Beta 零分布与非中心 Student 混合的置信反演，再比较森林边上的独立性、三角依赖和整体相关矩阵行列式的独立 Beta 乘积分布。
+
+第三十二章由Schur补与高斯旋转证明逆Wishart固定方向的精确逆卡方枢轴、置信区间、无偏修正及两种矩门槛。第三十三章由Bartlett三角分解推导协方差熵损失的最佳标量和逐列三角改进、置换平均的凸性风险以及精度目标最优标量。
+
+第三十四章证明两高斯局部模型共享分隔组时的正定最大行列式补全、条件独立及精度拼接；第三十五章由运行交集团序列推导全局团/分隔集行列式和密度、精度显式公式及唯一高斯图最大似然估计。

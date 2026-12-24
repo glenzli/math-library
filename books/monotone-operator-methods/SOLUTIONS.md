@@ -1008,3 +1008,812 @@ $$
 两个界都来自同一个最小位移指标：没有分开挑两步，因此是可同时读出的证书。
 
 </div>
+
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**练习 20.1 解。** 若 $(x_i,u_i)\in\operatorname{gra}N_C$，则 $x_i,x_{i+1}\in C$，所以每一项 $\langle u_i,x_{i+1}-x_i\rangle$ 已经不大于零，直接给循环单调性。令 $\iota_C$ 在 $C$ 上为零、在 $C$ 外为 $+\infty$。它闭适当且凸；在 $x\in C$ 时，次梯度不等式在 $C$ 内恰是法锥不等式，在 $C$ 外自动成立。故 $N_C=\partial\iota_C$，由推论 20.3 为极大循环单调，并且由次微分的极大单调性也不会有普通单调扩张。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**练习 20.2 解。** $G(x)=\max\{0,x-1,-x-1\}$ 在原点为零，在 $1$ 有次梯度 $1$，在 $-1$ 有次梯度 $-1$，在 $0$ 有次梯度零。这给出包含所给图的一个次微分，故图确实循环单调。路径构造的最小性给 $F\le G$；另一方面长度零路径给 $F\ge0$，从原点经过 $1$ 或 $-1$ 再到 $x$ 的两条路径分别给 $F\ge x-1$ 与 $F\ge -x-1$。故 $F=G$。函数 $x^2/2$ 也在零点归一化并逐一实现给定斜率，但它与 $G$ 不同，说明三点只限制了次微分的一部分。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**练习 20.3 解。** 对 $h=x-y$，$\langle Ah,h\rangle=\|h\|^2+\langle Rh,h\rangle=\|h\|^2$，故强单调常数恰为一。令 $\theta=2\pi/m$，连续顶点满足 $x_{i+1}=\cos\theta\,x_i+\sin\theta\,R x_i$。因 $x_i,Rx_i$ 正交且范数一，逐边累积量是
+$$
+\langle (I+R)x_i,x_{i+1}-x_i\rangle=\cos\theta-1+\sin\theta .
+$$
+故左侧总值为 $m(\cos\theta-1+\sin\theta)$。取 $m=6$，这等于 $3(\sqrt3-1)>0$，违反循环单调性。增加一份严格的正对称部分虽保证强单调，却不能取消绕闭路的旋转贡献。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**练习 20.4 解。** 原矩阵对称，顺序主子式为 $2$ 与 $5$，故正定。命题 20.4 给循环单调性；梯度势为
+$$
+F(x_1,x_2)=\tfrac12(2x_1^2+2x_1x_2+3x_2^2).
+$$
+积分 $\int_0^1\langle A(tx),x\rangle\,dt$ 表明在零点归一化后它唯一。换号后的矩阵不对称，但 $\langle A h,h\rangle=2h_1^2+3h_2^2\ge2\|h\|^2$，仍强单调；因为不自伴，按命题 20.4 失去循环单调性，也不可能仍是凸可微函数的梯度。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**练习 20.5 解。** 对每个 $\lambda>0$，次微分图相等给 $\operatorname{prox}_{\lambda f}=\operatorname{prox}_{\lambda g}$。由第 8 章，$f_\lambda$ 与 $g_\lambda$ 的梯度相同，故差在连通的全空间为常数 $c_\lambda$（可沿任意线段积分）。取一个共同的近端点 $p$，它位于两个函数的有效域内。用 $p$ 来读这份常数且令 $\lambda\downarrow0$，由第 8 章的点态恢复可知 $c_\lambda\to c=f(p)-g(p)$。对每个 $x$，从 $f_\lambda(x)=g_\lambda(x)+c_\lambda$ 再取极限，得到 $f(x)=g(x)+c$，包括 $g(x)=+\infty$ 的情形。这要求两份完整次微分图相等；第 20.2 题只要求它们都包含三个给定图点。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**练习 21.1 解。** 三个特征值分别为 $1/2,0,1$，位移为 $(1,2,-1)$。由式（21.7），可取
+$$
+f(p)=\tfrac12p_1^2-2p_1+p_3+\iota_{\{p_2=2\}}(p).
+$$
+加入 $\tfrac12\|p-x\|^2$ 后，第二坐标固定为二；第一坐标的导数为 $2p_1-2-x_1$，第三坐标的导数为 $1+p_3-x_3$。使导数为零给 $p_1=x_1/2+1$、$p_3=x_3-1$，加上第二坐标正是 $T$。平方项使这个子问题的解唯一。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**练习 21.2 解。** 写 $h=x-y$，有 $h\perp Rh$ 且 $\|Rh\|=\|h\|$。因此
+$$
+\|Th\|^2=(1/4+1/16)\|h\|^2=\tfrac5{16}\|h\|^2,\qquad
+\langle Th,h\rangle=\tfrac12\|h\|^2 .
+$$
+所以它牢固非扩张，甚至对非零 $h$ 严格满足式（21.2）。然而 Jacobian 是常矩阵 $\tfrac12 I+\tfrac14 R$，由于 $R^\top=-R$ 且 $R\ne0$，它不对称。定理 21.2 因此排除近端表示。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**练习 21.3 解。** 取 $f(p)=|p|$，其在正、负半轴的次微分分别为 $\{1\}$、$\{-1\}$，在原点为 $[-1,1]$。若 $x>1$，$p=x-1>0$ 且 $x-p=1$；若 $x<-1$，$p=x+1<0$ 且 $x-p=-1$；若 $|x|\le1$，$p=0$ 且 $x-p=x\in[-1,1]$。三种情形都符合 $x-p\in\partial f(p)$，故恰得到 $T$，并不需要在拐点使用 Jacobian。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**练习 21.4 解。** $T'(x)=1/(1+x^2)\in(0,1]$，一维中对称性自动成立，故它可作近端映射。反求目标时，对 $|p|<\pi/2$ 有 $x=\tan p$，想要 $f'(p)=\tan p-p$。积分取
+$$
+f(p)=-\log\cos p-\tfrac12 p^2\quad (|p|<\pi/2),
+$$
+并在其余点取 $+\infty$。有效域内 $f''(p)=\tan^2 p\ge0$，到两端函数趋于 $+\infty$，故延拓闭适当且凸。对任意实 $x$，$p=\arctan x$ 位于有效域且 $f'(p)=x-p$，于是近端条件成立。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**练习 21.5 解。** $D(I-T)=I-D T$ 仍对称，特征值从 $\tau$ 变为 $1-\tau$，因此仍在 $[0,1]$。若 $p=\operatorname{prox}_f(x)$，置 $u=x-p$。由 $u\in\partial f(p)$ 和第 9 章的共轭次梯度关系，$p\in\partial f^*(u)$。因为 $p=x-u$，近端刻画给 $u=\operatorname{prox}_{f^*}(x)$，从而得到公式，不必假设可微。对题给截断映射，$f=\iota_{[-1,1]}$，因为近端步就是往区间的最近点投影。其共轭为 $f^*(u)=\sup_{|p|\le1}up=|u|$。于是 $x-T(x)=\operatorname{sgn}(x)\max\{|x|-1,0\}$，与第 21.3 题算出的近端映射吻合。
+
+</div>
+
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1** 令 $p=J_hx$、$q=J_hy$，则 $(x-p)/h\in Ap$、$(y-q)/h\in Aq$。强单调给
+$$
+ \langle x-y,p-q\rangle\ge(1+hm)\|p-q\|^2.
+$$
+用 Cauchy–Schwarz 并在 $p\ne q$ 时约去一次距离，得到所需界；相等时不等式平凡。将 $h=t/n$ 的每步界相乘再取极限，$(1+tm/n)^{-n}\to e^{-mt}$，得到半群指数收缩。此论证对闭包内的初值仍成立，因为乘积极限已经扩展到那里。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2** $J_h=(1+ch)^{-1}I$，乘积给 $S(t)=e^{-ct}I$。令 $d=ct\ge0$，由 $0\le x-\log(1+x)\le x^2/2$，
+$$
+ 0\le d-n\log(1+d/n)\le d^2/(2n).
+$$
+将 $(1+d/n)^{-n}$ 写成 $e^{-d}$ 乘这个小非负指数的指数函数，得差为 $O_d(n^{-1})$。一般估计 (22.4) 只承诺 $O(n^{-1/2})$ 上界，不要求每个例子都达到这个阶；标量线性算子在这里实际更快。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3** $\langle Rx,x\rangle=0$，因而 $A$ 单调。$(I+h\omega R)^{-1}=(I-h\omega R)/(1+h^2\omega^2)$，全定义，故由 Minty 得极大性。用复数识别平面，这次更新乘 $(1+ih\omega)^{-1}$，所以长度比为 $(1+h^2\omega^2)^{-1/2}$，角度为 $-\arctan(h\omega)$。取 $h=t/n$，总长度比的对数为 $-\tfrac n2\log(1+t^2\omega^2/n^2)\to0$，总角度趋于 $-t\omega$。故连续流是保长度的顺时针旋转，离散一步的衰减不是原流的耗散。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4** 对固定的 $(y,b)\in\operatorname{graph}A$，有 $\langle a_j-b,x_j-y\rangle\ge0$。将 $x_j-y$ 拆为 $x-y$ 和 $x_j-x$；第一项用弱收敛，第二项大小至多 $\|a_j-b\|\|x_j-x\|\to0$，因为弱收敛序列有界。于是极限 $(x,a)$ 与任一图点均单调相容，由极大性在图内。若两边都弱收敛，第二项的估计不再趋零。在 $\ell^2$ 中两边同时取 $e_j\rightharpoonup0$，内积恒为一而极限的内积是零，说明弱—弱配对不能照该方法过极限。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5** 预解关系 $x-p\in h(1+N_C(p))$ 等同于 $x-h-p\in N_C(p)$，所以 $p=P_C(x-h)=\max(0,x-h)$，也验证了满射判据所用的全定义性。对 $x_0\in C$，$n$ 次等宽步得 $\max(0,x_0-nh)$，所以 $S(t)x_0=\max(0,x_0-t)$。当 $x_0>0$，它在 $t=x_0$ 左导数为 $-1$、右导数为零，不可微。抵达以后 $u=0,u'=0$；而 $N_C(0)=(-\infty,0]$，取其中的 $-1$ 即可使 $0\in1+N_C(0)$，故图关系在后段成立。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1** 在 $u>0$ 时，$u'=-(u+\gamma)$，解为 $(x_0+\gamma)e^{-t}-\gamma$；首次到零时间为 $t_*=\log(1+x_0/\gamma)$。以后留在零点，因为 $0\in\partial f(0)=[-\gamma,\gamma]$。因此轨道是 $\big((x_0+\gamma)e^{-t}-\gamma\big)_+$。在 $t<t_*$，$d f(u(t))/dt=(u+\gamma)u'=-(u+\gamma)^2=-|u'|^2$。到达后的能量和速度都为零；单个折点不妨碍绝对连续的积分恒等式。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2** $u'=-mu$，所以 $u(t)=e^{-mt}x_0$。到零点的距离等于 $e^{-mt}\|x_0\|$，目标误差等于 $e^{-2mt}m\|x_0\|^2/2$，两条指数估计均取等。对 $s\le t$，
+$$
+ \int_s^t\|u'(r)\|^2\,dr
+ =m^2\|x_0\|^2\int_s^t e^{-2mr}\,dr
+ =\tfrac m2\|x_0\|^2(e^{-2ms}-e^{-2mt}),
+$$
+正好等于两时刻目标之差。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3** 最小点满足 $B^{\mathsf T}(Bx_*-y)=0$；在有限维，先将 $y$ 正交投影到 $\operatorname{ran}B$ 即可得到这样的点。设 $w=u-x_*$，则 $w'=-B^{\mathsf T}B w$，所以 $w(t)=e^{-tB^{\mathsf T}B}(x_0-x_*)$。谱分解中所有正特征值方向衰减，零空间为 $\ker B$ 且该分量不变。因此极限为 $x_*+P_{\ker B}(x_0-x_*)$。全部最小点构成 $x_*+\ker B$，这个式子正是仿射集合上的正交投影；当初值在核方向有所偏移时，它不等于先选的 $x_*$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4** 对 $x\in V$，$\partial f(x)=c+V^\perp$：只需在 $V$ 内比较，该比较要求次梯度与 $c$ 的差与 $V$ 正交。轨道留在 $V$ 时，$-u'$ 必属于 $V$，从图上唯一选到 $P_Vc$，故 $u(t)=x_0-tP_Vc$。其能量为 $\langle c,x_0\rangle-t\|P_Vc\|^2$，正好以恒定速度平方消耗。若 $P_Vc\ne0$，沿着该轨道目标趋于负无穷，没有最小点，所以 (23.3) 无从应用。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5** 最小点为零，初始距离为一。梯度为 $x/(2T)$，Lipschitz 常数至多 $1/2$。轨道 $u(t)=e^{-t/(2T)}$，故在时刻 $T$，
+$$
+ f_T(u(T))-\min f_T=\frac{1}{4eT}.
+$$
+这给固定距离和统一上界内一族问题的 $1/T$ 量级下界，因而不能仅靠这些控制量获得对全族都更快的阶。对每一个固定 $T$ 的函数，若让实际运行时间继续趋于无穷，它仍有自己的指数率；这与比较不同函数、观察时刻也随之变化的结论不矛盾。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 预解为 $R_h^{(j)}x=x/(1+h\alpha_j)$，半群为 $S_j(t)x=e^{-t\alpha_j}x$，极限同理。因为 $\alpha_j,\alpha\ge0$，对任意 $t\in[0,T]$，
+$$
+ \|e^{-t\alpha_j}x_j-e^{-t\alpha}x\|
+ \le \|x_j-x\|+T|\alpha_j-\alpha|\|x\|.
+$$
+第二项来自指数函数关于参数的导数绝对值不超过 $t$；因此在整个时间区间同一个误差界成立。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 令 $P_jx=\langle e_j,x\rangle e_j$。只有第 $j$ 个坐标改变：
+$$
+   R_h^{(j)}=I-\frac{h n_j}{1+h n_j}P_j,\qquad
+   S_j(t)=I-(1-e^{-t n_j})P_j .
+$$
+从任何固定 $x\in\ell^2$ 出发，两项差分别有上界 $|\langle e_j,x\rangle|$，半群估计还对时间一致，所以都趋零。但 $P_j$ 的算子范数为 $1$，并在 $e_j$ 上取等。因此 $\|S_j(t)-I\|=1-e^{-t n_j}\to1$ 对每个固定 $t>0$ 成立；这点上不是算子范数收敛。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 先用 (24.1) 知道 $R_{1/k}x\to x$。每个固定 $k$ 又有 $R_{1/k}^{(j)}x\to R_{1/k}x$；选一列严格递增的阈值 $N_k$，使得 $j\ge N_k$ 时距离不超过 $1/k$。在 $N_k\le j<N_{k+1}$ 取 $x_j=R_{1/k}^{(j)}x$（有限前缀取任一正尺度的预解）。每个输出属于对应算子定义域，且 $\|x_j-x\|\le 1/k+\|R_{1/k}x-x\|\to0$。不存在某个固定点必须同时属于两个算子定义域的要求。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 记 $K=\lceil T/h\rceil$。式 (24.3) 的逐步比较给两条折线每个对应节点的误差至多 $\|x_j-x\|+K\eta$，线段内的误差是端点差的凸组合所控制，所以同样成立。两份统一速度界用于 (22.4)，各付出 $2M\sqrt{Th}$。合并得
+$$
+    \sup_{0\le t\le T}\|S_j(t)x_j-S(t)x\|
+                \le \|x_j-x\|+K\eta+4M\sqrt{Th}.
+$$
+误差并非只加一次：在最坏估计中，每次更新都可能引入同方向的偏差。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 若 $x\in\operatorname{dom}F$，记 $y_h=J_h^F x$。有 $(x-y_h)/h\in\partial F(y_h)$，故 $y_h\in\operatorname{dom}\partial F$。设 $F(z)\ge b+\langle c,z\rangle$，记 $r_h=\|x-y_h\|$。将 $x$ 当作近端目标的候选，得
+$$
+  \frac{r_h^2}{2h}\le F(x)-b-\langle c,x\rangle+\|c\|r_h
+       \le F(x)-b-\langle c,x\rangle+\frac{r_h^2}{4h}+h\|c\|^2 .
+$$
+所以 $y_h\to x$。这证明 $\operatorname{dom}F\subset\overline{\operatorname{dom}\partial F}$；反向闭包包含来自 $\operatorname{dom}\partial F\subset\operatorname{dom}F$。已知定义域上的轨道收缩，因此对闭包内初值取强逼近就得到唯一的连续延拓轨道。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 乘 $u'+mu=f$ 以 $e^{mt}$，积分后得到题中式。取实数初值 $x\ge y$，外力差 $f-g\ge0$ 几乎处处；例如 $x=1,y=0$、$f=1,g=0$。两条轨道之差等于 $e^{-mt}(x-y)$ 加非负的加权积分，故取绝对值时没有抵消，比较式在全部时间取等。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 无约束轨迹三段分别为 $1-2t$、$t-2$、$-2(t-2)$。保持最大历史缺口，得到
+$$
+\begin{array}{c|c|c}
+ \text{时段}& u(t)& r(t)\\ \hline
+ [0,1/2]&1-2t&0\\
+ [1/2,1]&0&2t-1\\
+ [1,2]&t-1&1\\
+ [2,5/2]&5-2t&1\\
+ [5/2,3]&0&2t-4
+\end{array}
+$$
+端点值一致。墙施加非零反力时 $r'>0$，这出现在 $(1/2,1)$ 和 $(5/2,3)$；其余时段虽可能保留先前累计的 $r$，但没有新增反力。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 零外力解一直为零。第一种脉冲解为 $j\min(t,j^{-2})$，最大距离为 $1/j$，故一致趋零，虽然 $\|f_j\|_\infty=j$。第二种的脉冲解为 $j\min(t,j^{-1})$，最大距离恒为 $1$。对每个固定 $t>0$ 解趋于 $1$，而初值一直为零；逐点极限不连续，不可能是该区间上的一致极限。可积误差的范数第一种为 $1/j$，第二种为 $1$，正好解释区别。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 将坐标减去各自墙的位置，使两条轨道都遵守同一个 $N_{[0,\infty)}$。用 (25.3) 再把墙位置加回，所得一致误差不超过
+$$
+    |b_j-b|+|(x_j-b_j)-(x-b)|+\|f_j-f\|_{L^1}.
+$$
+也可从 (25.5) 得到更紧的界：若 $F(t)=\int_0^t f$，原坐标的解等于 $x+F(t)$ 与 $b+\max_{0\le s\le t}\int_s^t f$ 两者的较大值。两项分别改变不超过 $|x_j-x|+\|f_j-f\|_{L^1}$ 和 $|b_j-b|+\|f_j-f\|_{L^1}$，于是可用二者的最大值。法锥预解为投影 $w\mapsto \max(w,b_j)$，与极限投影的差在每个输入处至多 $|b_j-b|$；配上初值和外力的收敛，即核对推论 25.2 的条件。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 从时间 $t_0$ 重新比较两条轨道。之后外力相同，故 (25.4) 给
+$$
+ \|u(t)-v(t)\|\le e^{-m(t-t_0)}\|u(t_0)-v(t_0)\|.
+$$
+这一重起点论证对温和解也成立：分段常值拼接能在 $t_0$ 分段后照做，再让外力的 $L^1$ 和轨道的一致极限传递这一性质。若只取 $m=0$，只能保证不增；例如 $A=0$ 且 $t_0$ 以后两份外力相同，轨道已有的非零差保持不变。
+
+</div>
+
+## 第二十六章
+
+[返回本章](26_minimal_displacement_and_nonexpansive_orbit_drift.md)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** 对任意 $x,y$，$Tx-Ty=x-y$，所以牢固非扩张不等式取等号：
+$$
+ \|Tx-Ty\|^2=\langle Tx-Ty,x-y\rangle .
+$$
+而 $D(x)=x-Tx=b$ 对全部 $x$ 成立，故位移闭值域只有 $\{b\}$，最小位移向量 $v=b$。递推给 $T^nx=x-nb$，从而
+$$
+ \frac{x-T^nx}{n}=b,\qquad T^nx-T^{n+1}x=b .
+$$
+两种极限从第一步起已经精确成立。若 $b=0$，$T$ 是恒等映射，每一点皆不动点；若 $b\ne0$，则 $x=Tx$ 不可能。这是确定的线性漂移情形。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** 由于 $Tx-Ty=-(x-y)$，距离恰好保持，故 $T$ 非扩张。对不同 $x,y$，牢固非扩张不等式会要求 $\|x-y\|^2\le-\|x-y\|^2$，显然不成立。位移 $D(x)=2x$ 的值域为整个 $H$，所以 $v=0$。对于 $x\ne0$，
+$$
+ T^nx=(-1)^n x,\qquad
+ \frac{x-T^nx}{n}=\frac{1-(-1)^n}{n}x\to0 .
+$$
+但单步位移为 $T^nx-T^{n+1}x=2(-1)^nx$，在两个不同向量之间往复，不收敛。该例恰好区分定理 26.3 的一般非扩张结论和定理 26.4 的牢固非扩张结论。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** 解 $p=\alpha p+b$ 得唯一不动点 $p=b/(1-\alpha)$。递推式 $T(x)-p=\alpha(x-p)$ 给
+$$
+ T^nx=p+\alpha^n(x-p).
+$$
+故 $D(T^nx)=(1-\alpha)\alpha^n(x-p)\to0$，平均位移亦趋零。因为 $D(p)=0$，最小位移向量是零。又 $Tx-Ty=\alpha(x-y)$，牢固非扩张条件等价于 $\alpha^2\le\alpha$，确实成立。
+
+当 $\alpha=1$，$T(x)=x+b$，变为平移。此时 $v=-b$，$T^nx=x+nb$；若 $b\ne0$ 则没有不动点且线性逃逸，若 $b=0$ 则每一点不动。即使所有 $\alpha<1$ 的参数实例都有解，当参数趋近临界值一时，最终系统的固定点存在性仍可能改变。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 因为 $P_S a=a$ 对任意 $a\in S$ 成立，所以有不动点，$v=0$。投影是幂等的，即 $T^nx=P_Sx$ 对全部 $n\ge1$。因而 $D(T^nx)=0$ 对 $n\ge1$ 成立。两条轨道的位移差只有 $n=0$ 的一项可能不为零，其平方和为
+$$
+ \sum_{n=0}^\infty\|D(T^nx)-D(T^ny)\|^2
+ =\|(x-P_Sx)-(y-P_Sy)\|^2 .
+$$
+由正交投影的牢固非扩张等价式，该数不超过
+$$
+ \|x-y\|^2-\|P_Sx-P_Sy\|^2\le\|x-y\|^2 .
+$$
+这就是望远镜能量界的直接特例；若两个点的投影恰好相同，且两点不同，则级数界取等号。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** 由命题 26.5，$x_n\to+\infty$。置 $z_n=e^{x_n}$ 得到
+$$
+ z_{n+1}-z_n
+ =\frac{z_n}{1+z_n}
+   \frac{e^{1/(1+z_n)}-1}{1/(1+z_n)}.
+$$
+两因子均趋于一，所以差分趋于一。按望远镜求和，
+$$
+ \frac{z_n}{n}=\frac{z_0}{n}
+ +\frac1n\sum_{j=0}^{n-1}(z_{j+1}-z_j)\longrightarrow1 .
+$$
+取对数即得 $x_n-\log n=\log(z_n/n)\to0$。残差 $\|D(x_n)\|=1/(1+z_n)\to0$，所以这些状态确实给出精度不断提高的近似不动点序列；然而状态自身趋于无穷，其没有有限范数极限，也不可能找到真正的不动点。近似残差收敛与状态收敛是两件不同的事。
+
+</div>
+
+## 第二十七章
+
+[返回本章](27_inconsistent_douglas_rachford_gap_and_bounded_shadows.md)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** 对平面坐标 $(s,t)$，
+$$
+ P_A(s,t)=(s,0),\quad R_A(s,t)=(s,-t),
+ \quad P_B R_A(s,t)=(s,h).
+$$
+因此
+$$
+ T(s,t)=(s,t)-(s,0)+(s,h)=(s,t+h).
+$$
+从初值 $x_0=(s_0,t_0)$ 出发，$x_n=(s_0,t_0+nh)$；两组影点恒为 $a_n=(s_0,0)$、$b_n=(s_0,h)$。几何间隙闭集为 $A-B=\mathbb R\times\{-h\}$，故距原点最近的向量为 $v_{AB}=(0,-h)$。所有单步位移恰为该向量，而轨道 $x_n/n$ 趋于 $(0,h)=-v_{AB}$。内部状态线性逃逸，但两个影点始终已经是一对最优点，因为任何横坐标相同的点对都实现距离 $h$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 对单点集合，$P_Ax=a$、$P_Bx=b$ 与输入无关，因此
+$$
+ R_A x=2a-x,\qquad R_B R_Ax=2b-(2a-x)=x+2(b-a).
+$$
+平均后 $Tx=x+b-a$，故 $x_n=x_0+n(b-a)$。值域 $\operatorname{ran}(I-T)=\{a-b\}$，与差集 $A-B$ 恰相同。唯一最近点对就是 $(a,b)$，两组影点从一开始便固定于它们。最小间隙长度为 $\|a-b\|>0$，内部轨道按照 $-v=b-a$ 的方向线性逃逸；这再次说明不能把内部状态的有界性当作影点解成功的必要条件。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** $A$ 是闭线性子空间。函数 $s\mapsto e^{-s}$ 连续且二阶导数 $e^{-s}>0$，故它的上图 $B$ 是闭凸集。它要求纵坐标至少为正的 $e^{-s}$，故与 $A$ 无交。对任意实 $s$，点对 $(s,0),(s,e^{-s})$ 属于相应集合，距离为 $e^{-s}\to0$ 当 $s\to+\infty$，所以 $\delta=0$。若距离取到零，则两个点重合，给出交点，矛盾。于是最小间隙不取到，但 $v_{AB}=0$。
+
+推论 27.3 给 $a_n-b_n\to0$ 以及 $x_n/n\to0$；它没有给出 $x_n$ 的有界性。推论 27.5 给
+$$
+ \|a_n\|\to\infty,\qquad\|b_n\|\to\infty .
+$$
+因此虽有间隙趋零，却不存在一个恢复到有限位置的最近点对。若内部状态有有界子列，则投影非扩张和 $P_B R_A$ 非扩张会使对应影点也有界，矛盾；所以内部状态也没有有界子列，只是其平均线性速度为零。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** 对 $x=(s,t)$，$a(x)=(s,0)$ 而 $b(x)=(0,h)$。因而
+$$
+ T(s,t)=(s,t)-(s,0)+(0,h)=(0,t+h).
+$$
+从初值 $(s_0,t_0)$ 出发，第一步以后 $x_n=(0,t_0+nh)$（$n\ge1$）。第一组影点为 $a_0=(s_0,0)$，而 $a_n=(0,0)$ 对 $n\ge1$；第二组影点始终为 $(0,h)$。距离 $\|(s,0)-(0,h)\|=\sqrt{s^2+h^2}$ 显然在 $s=0$ 唯一最小，因此最近点对唯一，并且两组影点最迟一步后就精确达到它。内部轨道线性逃逸，间隙向量在第一步后已经等于 $(0,-h)$，为最小位移向量。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 试探点对给目标值上界
+$$
+ C=(21/10)^2+(1/100)\cdot10
+   =\frac{451}{100}.
+$$
+于是 $C-\delta^2=51/100$。定理 27.2 的投影平方估计给
+$$
+ \|(a_\epsilon-b_\epsilon)-v_{AB}\|
+ \le \frac{\sqrt{51}}{10}.
+$$
+两组点的附加位移误差满足
+$$
+ \|P_B(R_A x_\epsilon)-b_\epsilon\|
+ \le \sqrt{5\epsilon(C-\delta^2)}
+ =\frac{\sqrt{255}}{100}.
+$$
+由位移恒等式与三角不等式，
+$$
+ \|(I-T)x_\epsilon-v_{AB}\|
+ \le\frac{\sqrt{51}}{10}+\frac{\sqrt{255}}{100}.
+$$
+这些是对精确正则化最小点及其构造的位移的确定上界。若只知道某个候选点对达到了同样的目标值，并不等于该候选满足正则化问题的一阶法锥条件，因此不能随意将上述构造用于未经最优性核验的点对。
+
+</div>
+
+## 第二十八章
+
+[返回本章](28_resolvent_averages_and_inverse_duality.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1** 两个预解分别为 $J_1x=x/2$、$J_2x=x/4$，所以平均映射为
+$$
+ Jx=\frac12\cdot\frac x2+\frac12\cdot\frac x4=\frac{3x}{8}.
+$$
+逆映射为乘以 $8/3$；由 (28.1) 得 $R=J^{-1}-I=(5/3)I$。直接算子平均却是 $(I+3I)/2=2I$，其预解为 $x/3$，不同于 $3x/8$。平均前做不做预解，给出的关系一般不同。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2** 法锥关系的预解是单点投影，两个映射分别恒为零和四。平均映射恒为 $(1/4)0+(3/4)4=3$。由逆图构造
+$$
+ \operatorname{gra}R=\{(3,(x-3)/\gamma):x\in\mathbb R\}=\{3\}\times\mathbb R.
+$$
+它是单点 $\{3\}$ 的法锥关系，定义域为 $\{3\}$，在三处取值为整个实直线，零点集为 $\{3\}$。然而两个原关系的零点集互不相交，所以这个零点是折中位置而非公共零点。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3** 由定理 28.4，
+$$
+ \theta=\frac12\cdot1+\frac12\cdot\frac14=\frac58,
+ \qquad\mu_{\mathrm{eff}}=\theta^{-1}-1=\frac35.
+$$
+所以可保证预解平均至少为 $3/5$-强单调关系。即使第一个输入没有正强单调常数，另一个输入的正强单调性仍能使平均关系严格强单调。该下界可由 $A_1=0,A_2=3I$ 达到。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4** 原关系的逆分别为 $I$ 与 $(1/3)I$，其预解乘数分别为 $1/2$、$3/4$。平均预解的乘数为 $5/8$，所恢复的关系乘数为 $8/5-1=3/5$。第一题已知原平均关系为 $(5/3)I$，其逆恰为 $(3/5)I$。二者一致，验证了互逆尺度的反演公式，在本题中两个步尺度均为一。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5** 对非空闭凸集，法锥关系的零点集是集合自身，预解等于正交投影，因而 $\operatorname{Fix}P_{C_i}=C_i$。取某个 $p\in\cap_i C_i$。若 $z=\sum_i\lambda_iP_{C_i}z$，应用定理 28.3 的平方距离不等式，
+$$
+ \sum_i\lambda_i\|z-P_{C_i}z\|^2\le0.
+$$
+各权重严格正，故 $z=P_{C_i}z$ 对所有 $i$ 成立，亦即 $z$ 属于交集；反向显然。整个构造只依赖集合投影和法锥图的单调性，不需要集合指示函数可微（在边界它一般不连续可微）。
+
+</div>
+
+## 第二十九章
+
+[返回本章](29_proximal_averages_envelopes_and_conjugate_duality.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1** 两个二次函数的系数分别为一和三。由例 29.4 的公式，
+$$
+ a_{\mathrm{eff}}=\left(\frac12\cdot\frac12+\frac12\cdot\frac14\right)^{-1}-1=\frac53 .
+$$
+故 $p_1(x)=5x^2/6$，其近端映射为 $x/(1+5/3)=3x/8$。直接函数平均等于 $x^2$，其近端映射为 $x/(1+2)=x/3$，所以直接函数平均并不保持近端映射的平均。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2** 两个单点的重心为一、加权方差为一。由例 29.5，
+$$
+ p_1(x)=\delta_{\{1\}}(x)+\frac12,\quad
+ e_1p_1(x)=\frac12+\frac{(x-1)^2}{2},\quad
+ \operatorname{prox}_{p_1}(x)=1.
+$$
+两个原 Moreau 包络分别为 $x^2/2$ 与 $(x-2)^2/2$，其平均为
+$$
+ \frac{x^2+(x-2)^2}{4}=\frac12+\frac{(x-1)^2}{2},
+$$
+恰等于平均函数的包络。指示函数的加法常数不影响最近点，但包络会精确记录它。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3** $p_1$ 只在一点一具有有限值 $1/2$，其共轭直接为 $p_1^*(y)=y-1/2$。两个原指示函数的共轭分别为 $g_1(y)=0$ 与 $g_2(y)=2y$。用 (29.1)，令 $y_1=y+h,y_2=y-h$ 保持等权重心，
+$$
+ p_1(g_1,g_2)(y)=\inf_h\left(y-h+\frac{h^2}{2}\right)=y-\frac12.
+$$
+最小值在 $h=1$ 达到，确实与共轭完全相等。若忽略方差惩罚的极小值所得常数，只保留线性项 $y$，就会给出相同近端映射但错误的函数。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4** 若所有函数均为 $f$，由凸性，任意摆在重心约束上的候选满足 $\sum_i\lambda_i f(x_i)\ge f(x)$，而二次罚项非负。取全部 $x_i=x$ 足以达到 $f(x)$，故 $p_\gamma=f$，包含 $f(x)=+\infty$ 的情况。若各输入分别加上常数 $c_i$，变分表达式的目标对所有候选统一增加 $\sum_i\lambda_i c_i$，因此近端平均也恰增加此常数，近端映射不变。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5** 对平移后的函数令 $z=y+a_i$，
+$$
+ \operatorname{prox}_{\gamma f_i}(x)
+ =a_i+\arg\min_y[f(y)+q_\gamma(y-(x-a_i))]
+ =a_i+\operatorname{prox}_{\gamma f}(x-a_i).
+$$
+由平均公式，
+$$
+ \operatorname{prox}_{\gamma p_\gamma}(x)=
+ \sum_i\lambda_i a_i+
+ \sum_i\lambda_i\operatorname{prox}_{\gamma f}(x-a_i).
+$$
+若 $f=\delta_{\{0\}}$，原近端映射恒为零，于是平均近端映射恒为 $\sum_i\lambda_i a_i$，与单点指示函数的重心公式一致。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1** 有 $h(0)=h'(0)=0$，$h(1)=3/4$，$h'(1)=2$。所以
+$$
+ D_h(1,0)=3/4,\qquad D_h(0,1)=-3/4+2=5/4 .
+$$
+两者均为正但不相等。因此 Bregman 距离一般不具备通常距离的对称性质。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2** 因为 $h(2)=6$，按定义有
+$$
+ D_h(2,0)=6,\quad D_h(2,1)=6-3/4-2=13/4,\quad
+ D_h(1,0)=3/4.
+$$
+所以三点恒等式左侧为 $6-13/4-3/4=2$。右侧为 $(h'(1)-h'(0))(2-1)=2$。二者完全相等。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3** 由于梯度分别为 $Mu$ 与 $Bu$，广义预解式化为
+$$
+ Mx-My=\gamma By\quad\Longleftrightarrow\quad
+ (M+\gamma B)y=Mx .
+$$
+矩阵 $M+\gamma B$ 对称正定：任取非零向量，它在 $M$ 上有严格正的二次型，在 $\gamma B$ 上有非负二次型，因此可逆。所求映射为 $y=(M+\gamma B)^{-1}Mx$。当 $M=I$ 时即普通二次近端映射。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4** 上界为 $L/m=5/2$。这一上界不保证欧氏非扩张性；实际上可以构造反例。取欧氏范数，$h(u)=u^TMu/2$，$M=\operatorname{diag}(2,5)$，以及单调线性关系
+$$
+ A=\begin{bmatrix}0&-1\\1&0\end{bmatrix}.
+$$
+因 $A$ 反对称，对任意 $v$ 都有 $v^TAv=0$，故单调性成立。取 $\gamma=1$，得到
+$$
+ J_A^h=(M+A)^{-1}M=\frac1{11}
+ \begin{bmatrix}10&5\\-2&10\end{bmatrix}.
+$$
+将单位向量 $e_2$ 映成 $(5,10)^T/11$，范数为 $\sqrt{125}/11>1$。又 $J_A^h(0)=0$，因此这个广义预解确实不是欧氏非扩张映射。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5** 由定理 30.5 证明中的望远镜和，且强凸常数为二，
+$$
+ \sum_{k=0}^{N-1}\|x_{k+1}-x_k\|^2
+ \le\sum_{k=0}^{N-1}D_h(x_{k+1},x_k)\le9 .
+$$
+至少一个平方步差不超过平均值 $9/N$，故最小步差范数至多为 $3/\sqrt N$。该结论并不要求所有前 $N$ 步都具有如此小的步差。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1** 因为 $D_h(u,x)=(u-x)^2/2$，且 $\nabla h$ 为恒等映射，无约束最优条件为 $x_{k+1}-x_k+\eta_k g_k=0$，即普通次梯度步
+$$
+ x_{k+1}=x_k-\eta_k g_k .
+$$
+三点不等式化为
+$$
+ \eta_k g_k(x_{k+1}-z)
+ \le\tfrac12(z-x_k)^2-\tfrac12(z-x_{k+1})^2
+      -\tfrac12(x_{k+1}-x_k)^2.
+$$
+此时实际上取等号，因为无约束的方向最优条件是等式。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2** 按常步长公式代入，有
+$$
+ \eta=\frac{\sqrt{2\cdot2\cdot8}}{4\sqrt{100}}
+ =\frac{\sqrt2}{10}.
+$$
+相应平均误差上界为
+$$
+ G\sqrt{\frac{2D_h(z,x_0)}{mN}}
+ =4\sqrt{\frac{16}{200}}=\frac{4\sqrt2}{5}.
+$$
+注意平均点按照定理 31.2 使用的是各次迭代起点 $x_0,\ldots,x_{N-1}$，而非最后点。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3** 因 $f=3h$，它的一阶线性化误差严格等于三倍的 $D_h$，所以可同时取 $L=\mu=3$。事实上对不同点 $D_h>0$，因此最小相对光滑常数和最大相对强凸常数都为三。无约束更新为
+$$
+ h'(y)=h'(x)-\tfrac13 f'(x)=h'(x)-h'(x)=0.
+$$
+因 $h'(y)=y+y^3$ 在实线上仅在零点为零，唯一更新是 $y=0$，它也是 $f$ 的唯一极小点。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4** 因 $1-\eta\mu=4/5$，推论 31.4 给出
+$$
+ D_h(z,x_N)\le10(4/5)^N .
+$$
+再用 $2/m=1$ 可得 $\|x_N-z\|^2\le10(4/5)^N$，即范数误差至多 $\sqrt{10}(4/5)^{N/2}$。这里相对强凸控制的是 Bregman 距离，而平方范数保证来自参照函数的普通强凸性。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5** 未归一化权重为 $(1/2,(1/2)e^{-\log2})=(1/2,1/4)$，故 $Z=3/4$，更新 $y=(2/3,1/3)$。由等价熵目标公式，最小目标值为
+$$
+ -\log Z=\log(4/3).
+$$
+也可以直接代入：线性项为 $(\log2)/3$，熵项为 $\tfrac23\log(4/3)+\tfrac13\log(2/3)$，总和恰为 $\log(4/3)$。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1 解。** 对 $z_*\in[0,1]$，变分不等式为 $(z_*+1)(z-z_*)\ge0$ 对一切 $z\in[0,1]$ 成立。因 $z_*+1>0$，取 $z=0$ 即得 $z_*\le0$，而 $z_*\in[0,1]$，故只能为零。代入 $z_*=0$ 确实满足任意 $z\ge0$ 的不等式，且 $F(0)=1\ne0$。
+
+投影为 $P_{[0,1]}(w)=\min(1,\max(0,w))$。当 $x=1,\gamma=1/2$，
+$$
+ y=P_{[0,1]}(1-\tfrac12(2))=0,\qquad
+ x^+=P_{[0,1]}(1-\tfrac12(1))=\tfrac12.
+$$
+注意 $y$ 恰为解点，却不代表此次正式更新必须等于解点；第二步仍从旧点 $x$ 出发。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2 解。** 旋转 $J$ 的 Lipschitz 常数为一，又 $C$ 是全空间，投影为恒等。试探与正式更新依次为
+$$
+ y=x-\tfrac12Jx=(1,-1/2),\qquad
+ x^+=x-\tfrac12 Jy=(3/4,-1/2).
+$$
+所以平方范数为 $(3/4)^2+(1/2)^2=13/16$。与原点解比较，左侧内积 $2\gamma\langle Jy,y\rangle=0$。两个步差平方分别为 $\|x-y\|^2=1/4$ 与 $\|y-x^+\|^2=1/16$，所以 (32.4) 的右侧为
+$$
+ 1-\frac{13}{16}-\frac12\left(\frac14+\frac1{16}\right)
+ =\frac1{32}\ge0 .
+$$
+这核对了该下降界；实际距离平方下降 $3/16$ 略大于被保证的 $5/32$，故这里估计并未恰好取等。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3 解。** 因 $x_0\in C$ 且 $\operatorname{diam}(C)\le3$，有 $\sup_{z\in C}\|x_0-z\|^2\le9$。取 $\gamma=1/4$，满足 $0<\gamma\le1/L=1/2$。由 (32.8)，当 $N=200$，
+$$
+       G_{\mathrm M}(\bar y_{200})
+          \le\frac9{2(1/4)(200)}
+          =\frac9{100}.
+$$
+此处 $\bar y_{200}$ 是前两百个试探点的平均，而不是末次正式更新点。这是定理目前给出精确含义的有限步保证。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4 解。** 强单调常数 $\mu=1$、Lipschitz 常数 $L=2$、步长 $\gamma=1/4$，所以
+$$
+ a=1-\gamma L=\tfrac12,\qquad
+ b=2\gamma\mu=\tfrac12,\qquad
+ \frac{ab}{a+b}=\tfrac14.
+$$
+由 (32.9)，$\|x^+-z_*\|^2\le(3/4)\|x-z_*\|^2$。迭代 $k$ 次得到 $\|x_k-z_*\|^2\le(3/4)^k\|x_0-z_*\|^2$；对两侧非负数开平方即
+$$
+             \|x_k-z_*\|\le(\sqrt3/2)^k\|x_0-z_*\|.
+$$
+这是由给定两个算子常数统一推导的收缩上界，并非每个满足条件的算子都达到该因子。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5 解。** 若 $u$ 是变分不等式解，则 $\langle F(u),z-u\rangle\ge0$ 对所有 $z\in C$ 成立。单调性给
+$$
+ \langle F(z),z-u\rangle\ge\langle F(u),z-u\rangle\ge0,
+$$
+所以每项 $\langle F(z),u-z\rangle\le0$，并且取 $z=u$ 可达零，故 $G_{\mathrm M}(u)=0$。
+
+反过来，若 Minty 间隙为零，则任意测试点 $z$ 均有 $\langle F(z),u-z\rangle\le0$。给任意 $v\in C$，由凸性，$z_t=u+t(v-u)\in C$ 对 $0<t\le1$ 成立。代入 Minty 不等式得到
+$$
+ -t\langle F(z_t),v-u\rangle\le0
+ \quad\Longrightarrow\quad
+       \langle F(z_t),v-u\rangle\ge0.
+$$
+令 $t\downarrow0$，由 $F$ 连续及 $z_t\to u$ 得 $\langle F(u),v-u\rangle\ge0$。因 $v$ 任意，$u$ 是 (32.1) 的解。这一步使用了可行线段的存在性和场的连续性。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1 解。** 对 $h(x)=\|x\|_2^2/2$，Bregman 距离为 $D_h(u,x)=\|u-x\|_2^2/2$。将近端目标配平方，
+$$
+ \gamma\langle\xi,u\rangle+\tfrac12\|u-x\|_2^2
+   =\tfrac12\|u-(x-\gamma\xi)\|_2^2
+      +\gamma\langle\xi,x\rangle-\tfrac{\gamma^2}2\|\xi\|_2^2 .
+$$
+最后两项与优化变量 $u$ 无关，所以 (33.2) 的极小点是 $P_C(x-\gamma\xi)$。于是镜像外梯度的两次近端式 (33.4) 恰成为 $y=P_C(x-\gamma F(x))$ 与 $x^+=P_C(x-\gamma F(y))$，和 (32.3) 完全相同。正是因为第二次仍使用旧基准 $x$，此对应才能成立。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2 解。** 有 $H^{-1/2}=\operatorname{diag}(1/2,1)$、$M=\operatorname{diag}(8,2)$，因此
+$$
+ H^{-1/2}MH^{-1/2}
+       =\operatorname{diag}(2,2),\qquad L_H=2 .
+$$
+由命题33.1 可取 $L_{\mathrm r}=2$，定理33.2 的一步不等式允许 $0<\gamma\le1/2$。普通 Euclid 范数下，$L=\|M\|_2=8$，相同 Lipschitz 型条件只直接保证 $0<\gamma\le1/8$。新的度量对不同方向作了尺度调整；还要注意它同时改变 $D_h(z,x_0)$ 的大小，不能仅凭允许步长增大就断言完整误差界更小。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3 解。** $\varphi(u,v)=uv$ 对应 $F(u,v)=(v,-u)$，是等距旋转的线性算子，Euclid Lipschitz 常数为一且单调。起点 $x_0=(1,0)$，故
+$$
+ \Omega_h=\max_{(s,t)\in[-1,1]^2}
+              \frac{(s-1)^2+t^2}{2}
+          =\frac{4+1}{2}=\frac52 .
+$$
+步长 $1/2\le1/L=1$，因此推论33.4 给上界 $\Omega_h/(\gamma N)=5/N$。另一方面，
+$$
+ \max_{t\in[-1,1]}\bar u_Nt=|\bar u_N|,\qquad
+ \min_{s\in[-1,1]}s\bar v_N=-|\bar v_N|.
+$$
+所以真实鞍点间隙正为 $|\bar u_N|+|\bar v_N|$，从而它不超过 $5/N$。这一界作用在平均试探点，是该有限二维鞍点问题的明确函数值保证。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4 解。** 已知 $L_{\mathrm r}=3$、$\gamma=1/6\le1/3$，所以 (33.6) 的余量系数 $1-\gamma L_{\mathrm r}=1-3/6=1/2$。对两项 $D_h(y,x)$ 和 $D_h(x^+,y)$ 均保留了负的二分之一倍。由 (33.8)，
+$$
+        G_{\mathrm M}(\bar y_{300})
+          \le\frac2{(1/6)\cdot300}
+          =\frac1{25}.
+$$
+这一步的平均间隙估计可以丢弃非正余量项，但其正系数在研究迭代点的相对位移时是有额外价值的。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5 解。** 一步不等式的左侧正是 $\gamma\langle F(y_k),y_k-z\rangle$。单调性可把场读数改到同一个固定测试点 $z$，
+$$
+     \gamma\langle F(z),y_k-z\rangle
+       \le\gamma\langle F(y_k),y_k-z\rangle.
+$$
+将其用 $D_h(z,x_k)-D_h(z,x_{k+1})$ 估计、求和产生望远镜消去：
+$$
+ \gamma\left\langle F(z),\sum_{k=0}^{N-1}(y_k-z)\right\rangle
+        \le D_h(z,x_0)-D_h(z,x_N)\le\Omega_h.
+$$
+除以 $\gamma N$ 就得到 $G_{\mathrm M}(\bar y_N)\le\Omega_h/(\gamma N)$。左侧累加的是各试探点相对测试点的位移，而非正式更新点 $x_N$ 的位移，无法仅凭恒等式替换成最后点的间隙。若需要最后点的同样速率，必须另行建立如直接残差控制、强单调收缩或其它最后点估计，不能从这个平均间隙证书直接宣称。
+
+</div>

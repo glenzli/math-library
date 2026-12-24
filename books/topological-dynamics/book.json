@@ -124,6 +124,86 @@
       "title": "第二十二章　旋转参数怎样约束移位上的全部自映射"
     },
     {
+      "id": "skew-shift-and-uniform-quadratic-equidistribution",
+      "file": "23_skew_shift_and_uniform_quadratic_equidistribution.md",
+      "title": "第二十三章　环面上每一步都加上当前位置，为什么仍能均匀遍历"
+    },
+    {
+      "id": "skew-shift-fourier-spectrum-and-distality",
+      "file": "24_skew_shift_fourier_spectrum_and_distality.md",
+      "title": "第二十四章　同一个斜移，底圆有特征值而纤维像双边移位"
+    },
+    {
+      "id": "weighted-shift-pressure-and-markov-equilibria",
+      "file": "25_weighted_shift_pressure_and_markov_equilibria.md",
+      "title": "第二十五章　转移不再等价时，最大熵变成最大压力"
+    },
+    {
+      "id": "pressure-curvature-and-martingale-variance",
+      "file": "26_pressure_curvature_and_martingale_variance.md",
+      "title": "第二十六章　压力的曲率是把边界波动除掉后的方差"
+    },
+    {
+      "id": "ellis-enveloping-semigroups-and-minimal-idempotents",
+      "file": "27_ellis_enveloping_semigroups_and_minimal_idempotents.md",
+      "title": "第二十七章　把所有迭代的极限收在一起，还剩哪一侧连续"
+    },
+    {
+      "id": "distality-and-auslander-ellis-recurrence",
+      "file": "28_distality_and_auslander_ellis_recurrence.md",
+      "title": "第二十八章　什么时候每个包络元素都可逆，什么时候能选到一致回返点"
+    },
+    {
+      "id": "inverse-limit-odometers-and-cylinder-spectrum",
+      "file": "29_inverse_limit_odometers_and_cylinder_spectrum.md",
+      "title": "第二十九章　永远还能进一位的计数器，怎样在每一级都均匀巡回"
+    },
+    {
+      "id": "dyadic-toeplitz-skeleton-and-split-odometer-fibers",
+      "file": "30_dyadic_toeplitz_skeleton_and_split_odometer_fibers.md",
+      "title": "第三十章　每一格都有周期，却找不到整条序列的共同周期"
+    },
+    {
+      "id": "cellular-automata-sliding-blocks-and-de-bruijn-images",
+      "file": "31_cellular_automata_sliding_blocks_and_de_bruijn_images.md",
+      "title": "第三十一章　无限的符号行，为什么常能用有限窗口更新"
+    },
+    {
+      "id": "one-dimensional-garden-of-eden-and-block-balance",
+      "file": "32_one_dimensional_garden_of_eden_and_block_balance.md",
+      "title": "第三十二章　局部有信息消失，整条输出就一定缺一块吗"
+    },
+    {
+      "id": "thue-morse-autocorrelations-and-riesz-products",
+      "file": "33_thue_morse_autocorrelations_and_riesz_products.md",
+      "title": "第三十三章　翻转每一个奇数位，怎样写出 Thue–Morse 的谱"
+    },
+    {
+      "id": "thue-morse-singular-continuity-by-dyadic-averages",
+      "file": "34_thue_morse_singular_continuity_by_dyadic_averages.md",
+      "title": "第三十四章　相关不趋零的谱，怎样既没有原子又没有密度"
+    },
+    {
+      "id": "rotation-three-gap-theorem-from-neighbors",
+      "file": "35_rotation_three_gap_theorem_from_neighbors.md",
+      "title": "第三十五章　只找原点两侧的邻点，就能算出无理旋转的全部间隔"
+    },
+    {
+      "id": "sturmian-factor-frequencies-from-circle-gaps",
+      "file": "36_sturmian_factor_frequencies_from_circle_gaps.md",
+      "title": "第三十六章　Sturmian 词的频率为什么最多只有三个值"
+    },
+    {
+      "id": "hyperbolic-toral-characters-mixing-and-periodic-points",
+      "file": "37_hyperbolic_toral_characters_mixing_and_periodic_points.md",
+      "title": "第三十七章　双曲环面自同构怎样混合，固定点却为何能精确计数"
+    },
+    {
+      "id": "toral-bowen-ball-volume-and-entropy",
+      "file": "38_toral_bowen_ball_volume_and_entropy.md",
+      "title": "第三十八章　轨道前若干步都走得很近，Bowen 球会被压缩到多小"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

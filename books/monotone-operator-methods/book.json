@@ -109,6 +109,76 @@
       "title": "第十九章　没有把近端步算到全精度，怎样仍能保证每次推进"
     },
     {
+      "id": "cyclic-monotonicity-and-rockafellar-potentials",
+      "file": "20_cyclic_monotonicity_and_rockafellar_potentials.md",
+      "title": "第二十章　绕一圈检查单调算子能否来自凸势"
+    },
+    {
+      "id": "smooth-proximal-maps-and-symmetric-jacobians",
+      "file": "21_smooth_proximal_maps_and_symmetric_jacobians.md",
+      "title": "第二十一章　牢固非扩张的更新，何时真是一条近端映射"
+    },
+    {
+      "id": "nonlinear-contraction-semigroups-from-implicit-euler",
+      "file": "22_nonlinear_contraction_semigroups_from_implicit_euler.md",
+      "title": "第二十二章　一次预解步怎样连成一条连续的收缩轨道"
+    },
+    {
+      "id": "subgradient-flow-evi-and-energy-bounds",
+      "file": "23_subgradient_flow_evi_and_energy_bounds.md",
+      "title": "第二十三章　凸势的连续下降，为什么能同时量出速度和剩余误差"
+    },
+    {
+      "id": "resolvent-limits-and-nonlinear-semigroup-stability",
+      "file": "24_resolvent_limits_and_nonlinear_semigroup_stability.md",
+      "title": "第二十四章　只检查一道隐式方程，为什么整条轨道也会收敛"
+    },
+    {
+      "id": "forced-monotone-evolution-and-l1-stability",
+      "file": "25_forced_monotone_evolution_and_l1_stability.md",
+      "title": "第二十五章　外力一直在变，为什么只需算它的总误差"
+    },
+    {
+      "id": "minimal-displacement-and-nonexpansive-orbit-drift",
+      "file": "26_minimal_displacement_and_nonexpansive_orbit_drift.md",
+      "title": "第二十六章　没有不动点时，迭代仍会走出哪一个确定的平均方向"
+    },
+    {
+      "id": "inconsistent-douglas-rachford-gap-and-bounded-shadows",
+      "file": "27_inconsistent_douglas_rachford_gap_and_bounded_shadows.md",
+      "title": "第二十七章　两组凸约束根本不相交，分裂迭代还能恢复最近的一对点吗"
+    },
+    {
+      "id": "resolvent-averages-and-inverse-duality",
+      "file": "28_resolvent_averages_and_inverse_duality.md",
+      "title": "第二十八章　平均预解算子，而不是直接平均原来的单调图"
+    },
+    {
+      "id": "proximal-averages-envelopes-and-conjugate-duality",
+      "file": "29_proximal_averages_envelopes_and_conjugate_duality.md",
+      "title": "第二十九章　让多个近端映射的平均真正对应一个凸函数"
+    },
+    {
+      "id": "bregman-three-point-and-generalized-resolvents",
+      "file": "30_bregman_three_point_and_generalized_resolvents.md",
+      "title": "第三十章　Bregman 距离的三点恒等式与广义预解映射"
+    },
+    {
+      "id": "mirror-descent-and-relative-smoothness",
+      "file": "31_mirror_descent_and_relative_smoothness.md",
+      "title": "第三十一章　镜像下降、相对光滑性与 Bregman 收敛率"
+    },
+    {
+      "id": "projected-extragradient-fejer-and-minty-gap",
+      "file": "32_projected_extragradient_fejer_and_minty_gap.md",
+      "title": "第三十二章　两次投影为何能让约束内的单调场共享一个距离下降式"
+    },
+    {
+      "id": "bregman-mirror-prox-relative-lipschitz-and-saddle-gap",
+      "file": "33_bregman_mirror_prox_relative_lipschitz_and_saddle_gap.md",
+      "title": "第三十三章　把外梯度的欧氏距离换成 Bregman 距离，间隙预算还能保留下来吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

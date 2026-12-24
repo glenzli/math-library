@@ -1010,3 +1010,600 @@ $t\downarrow0$ 时它趋于一，$t\to\infty$ 时趋于零。故不能用一个�
 这一轮用 $W^N=BD/0.5,W^R=B/0.5$。比例估计的影响量为 $B(D-0.4)/0.5$，方差 $0.4(0.6)/0.5=0.48$。直接加权的影响量为 $BD/0.5-0.4$，方差 $0.4/0.5-0.4^2=0.64$。前者按实际观察到的人数标准化，后者用全样本数及给定保留率；当实际观察数不是期望数时，两者一般不相等。
 
 </div>
+
+## 第二十一章
+
+[返回本章](21_stationary_prevalence_length_bias_and_ages.md)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+在时点零工作，恰等于启用时刻在 $(-\tau,0)$ 内，所以总数为 $\operatorname{Pois}(\nu\tau)$。给定快照中的寿命为 $\tau$，年龄 $A$ 在 $(0,\tau)$ 均匀，而 $R=\tau-A$，也均匀且平均 $\tau/2$。两者由同一随机年龄完全决定而非独立；例如 $A>\tau/2$ 时必有 $R<\tau/2$。原寿命恰为常数，所以快照没有改变总寿命本身，但仍改变了采样起点。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+新机平均寿命为 $m=2$。长度加权后，寿命一的概率为 $(1/2)/2=1/4$，寿命三的概率为 $(3/2)/2=3/4$，于是 $E_{\rm pre}T=5/2$。给定寿命，年龄的均值是寿命的一半，所以 $E_{\rm pre}A=5/4$。逆长度加权的分母为 $(1/4)/1+(3/4)/3=1/2$，分子为 $(3/4)/3=1/4$，比值回到 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+$m=1/\lambda$，故 $f(a+r)/m=\lambda^2 e^{-\lambda(a+r)}$，两变量独立且均为率 $\lambda$ 的指数律。对于 $h(t)=1_{\{t\le x\}}$、$0<x<\infty$，真均值 $\psi=1-e^{-\lambda x}$ 介于零和一。当 $t\downarrow0$ 时 $h(t)-\psi=1-\psi>0$，而 $f(t)$ 趋向 $\lambda>0$，故 $E_F[(h(T)-\psi)^2/T]$ 在零附近按 $1/t$ 发散。尽管比值估计一致，却不满足这里的有限方差平方根中心极限定理。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+$f_A(0+)=2$ 给 $m=1/2$。$S(a)=m f_A(a)=1-a$ 对 $0<a<1$；在 $a\ge1$ 时尾函数为零，而在零点由右连续性取 $S(0)=1$，所以新机寿命是 $(0,1)$ 上均匀分布。$E_FT^2=1/3$，代入（21.2）得 $E_{\rm pre}R=1/3$；或者因 $R$ 与 $A$ 同分布，直接积分 $\int_0^1 2a(1-a)\,da$ 也得 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+新机密度为 $\alpha t^{-\alpha-1}$、$m=\alpha/(\alpha-1)$；乘上 $t/m$ 得快照寿命密度 $(\alpha-1)t^{-\alpha}$。其尾是 $t^{-(\alpha-1)}$，指数小于一，故完整寿命均值已无穷，条件年龄均值又是完整寿命的一半，所以快照年龄均值也无穷。另一方面新机律下 $T\ge1$，任何阈值指示的 $(h(T)-\psi)^2/T\le1$，所以（21.4）的方差有限。大寿命导致的年龄重尾和逆长度估计的方差由不同的矩控制。
+
+</div>
+
+## 第二十二章
+
+[返回本章](22_prevalent_cohort_censoring_and_pooled_weights.md)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+快照寿命概率是 $1/4,3/4$。固定随访两年，$\kappa(1)=1$、$\kappa(3)=2/3$，故完整概率为 $1/4+(3/4)(2/3)=3/4$。完整且寿命三的概率是 $1/2$，所以在完整记录中占 $(1/2)/(3/4)=2/3$。给完整记录按 $1/\min(T,2)$ 加权，寿命一、三的贡献则为 $1/4$ 与 $(1/2)/2=1/4$，归一后各一半，回到新机总体。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+$f(2)=\lambda e^{-2\lambda}$、$S(1)=e^{-\lambda}$、$m=1/\lambda$。在故障记录下，条件因子 $f(2)/S(1)=\lambda e^{-\lambda}$，联合因子 $f(2)/m=\lambda^2 e^{-2\lambda}$。若一年后终止跟踪而未故障，分子换成 $S(2)$，条件因子是 $e^{-\lambda}$，联合因子是 $\lambda e^{-2\lambda}$。两次联合因子和条件因子之间的比都为年龄密度 $S(1)/m=\lambda e^{-\lambda}$，不随终止类型改变。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+几乎必然 $R>0$，故 $G_A(R)=c$，对所有有正概率的寿命 $\kappa(t)=c$。两个完整记录权重都是 $1/(cT)$，以相同方式进入样本比值。相对全随访的方差 $m E_F[(h-\psi)^2/T]$，此时变为它的 $1/c$ 倍。原因是二阶矩中权重被平方，使用完整记录的概率只抵消其中一个 $1/c$，并不是两个都抵消。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+若完整，则 $T-A\le\rho A$，即 $A\ge T/(1+\rho)$。在给定 $T=t$ 的快照中，年龄均匀于 $(0,t)$，故 $\kappa(t)=\rho/(1+\rho)$ 与寿命无关。这里已在快照中的设备不会因总寿命长而更可能完整；但它的入快照机会仍随总寿命增加。完整记录权重为 $(1+\rho)/(\rho T)$，而在 $A<T/(1+\rho)$ 的年龄段，$G_A(R)=0$，逐年龄正性失败。年龄平均后仍有正的 $\kappa(t)$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+对总寿命为 $t$ 的设备，能看到故障当且仅当 $A\ge H$，而 $A$ 给定 $T=t$ 均匀。因此 $\kappa(t)=(1-H/t)_+$。当 $t\le H$，不可能出现该寿命的完整记录，单凭（22.5）的完整记录权重不能给此范围补量。可是年龄本身仍然按快照抽样并全部被记录：[第二十一章](21_stationary_prevalence_length_bias_and_ages.md)表明由准确的边缘年龄密度和它在零的右极限就能识别原寿命律。这个例子堵住的是一种估计式，不必然把整个观察实验变成不可识别。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+在三个单位区间 $(0,1],(1,2],(2,3]$，风险数分别为 $4,3,1$，且直到时刻三都不为零。由条件均值式，条件期望为 $3$。三段的聚合计数相互独立，分别为 Poisson$(4)$、Poisson$(3)$、Poisson$(1)$；按相应的 $1/4,1/3,1$ 加权，方差为 $4/16+3/9+1=19/12$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+$g(u)=1$ 在第一段、$g(u)=1/2$ 在第二段（端点不影响积分）。Poisson 部分是 $1+2=3$。对于双重积分，只有当两个积分变量同在第二段时，$g$ 在较早者处为 $1/2$；该小正方形面积为一，余下面积三的被积值为一。于是第二项是 $(1/2)(2+3)=5/2$，合计 $V(2,2)=11/2$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+正确的单设备计数方差为 $3+(2/3)3^2=9$，故正确大样本标准误为 $3/\sqrt n$。只算 Poisson 部分会用 $\sqrt{3/n}$，是正确值的 $1/\sqrt3$。遗漏的是同一台设备共享倍数在多次故障之间留下的相关项。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+前一单位时间内两台都在，均值贡献为一。余下两单位时间至少一台还在的概率为 $1-(1/2)^2=3/4$，故 $\mathbb E\widehat\Lambda_2(3)=1+2(3/4)=5/2$。真实目标为 $3$；丢掉的 $1/2$ 来自两台都在时刻一退出的概率 $1/4$，乘以后两单位时间。本来只要有一台覆盖，给定删失时间后的分母校正就没有偏差。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+无删失，$V(1,3)=\Lambda(1)+v\Lambda(1)\Lambda(3)=2+(1/4)2\cdot6=5$。两个不交增量之间没有公共的 Poisson 计数，只有共同倍数一项，等于 $v\Lambda(1)(\Lambda(3)-\Lambda(1))=(1/4)2\cdot4=2$。也可用 $V(1,3)-V(1,1)=5-[2+(1/4)2^2]=2$；差掉的三单位协方差贡献来自包含在 $N(3)$ 中的 $N(1)$ 自身。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+后验的形状、速率分别为 $2+4=6$、$2+3=5$，故均值为 $6/5$。下一段的条件计数均值是 $d\,\mathbb E[Z\mid\mathcal F_t]=12/5$。给定 $Z$ 的不发生概率为 $e^{-2Z}$，积分给 $(5/(5+2))^6=(5/7)^6$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+此时 $\Lambda(1)=2$，无条件零次概率 $(1+2)^{-1}=1/3$；边际计数方差 $2+2^2=6$。首件风险在时刻一为 $2/(1+2)=2/3$，因为只在仍无故障者里计算。整队设备的平均重复事件率则仍是 $\lambda(1)=2$，不是只在零次子群的强度。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+共享倍数方差 $1/4$，故次数协方差为 $(1/4)\cdot1\cdot2=1/2$。给定前窗次数为三，Gamma 后验为 $\operatorname{Gamma}(7,5)$；基准量为二的后窗条件平均次数为 $2\cdot7/5=14/5$，大于无条件平均值二。前窗事件时刻在已知总数后不再影响这一步的倍数后验。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+基准率恒定，给定两次后两个未排序时刻是独立 $\operatorname{Unif}(0,3)$，排序后在三角区 $0<t_1<t_2<3$ 上的密度为 $2/9$，区域外为零。没有一次落在最后一单位窗的概率是 $(2/3)^2=4/9$，故至少一次为 $5/9$。这个值不含 Gamma 参数，也不含未知强度的整体倍数。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+按 (24.7)，单个未排序时刻落在 $w=1$ 的条件概率是 $p(\beta)=e^\beta/(2+e^\beta)$。这是六个条件同分布时刻中四个落入该部分，得 $\hat p=4/6$，所以 $e^{\hat\beta}=2\hat p/(1-\hat p)=4$。由 (24.8) 或 Bernoulli 计数的 Hessian，估计处的信息量为 $6\hat p(1-\hat p)=4/3$。两个区间的暴露时长不同，所以不能直接把事件次数比 $4/2=2$ 当作强度比。
+
+</div>
+
+
+## 第二十五章
+
+[返回本章](25_dependent_censoring_sharp_bounds.md)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+从 $t=1$ 到三，观测故障累计分别为 $0.2,0.4,0.5$，严格在该时点之前的删失累计为 $0.1,0.3,0.4$。所以三个区间是 $[0.7,0.8],[0.3,0.6],[0.1,0.5]$。还要计入 $S(0)=1$，同时求和得到平均寿命范围 $[2.1,2.9]$。两端由各删失组统一取最早与最晚值实现。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+三个候选值都通过上题的逐点界。但 $f_2=S(1)-S(2)=0.15<d_2=0.20$，意味着第二天真实故障比已经观测到的还少，不可能。第一天 $f_1=0.25$，扣除已知的 $0.20$，所需 $0.05$ 可以由 $q_0=0.10$ 提供，故这个障碍确实最先出现在第二天。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+候选质量依次为 $0.25,0.30,0.25,0.20$，未知新增质量是 $0.05,0.10,0.15,0.20$。第一天从 $q_0$ 拿 $0.05$；第二天取 $q_0$ 剩下 $0.05$ 和 $q_1$ 的 $0.05$；第三天取 $q_1$ 剩下 $0.15$；第四天合并 $q_2,q_3$，各取 $0.10$。这些分配都严格晚于原来的删失时点，满足原观测。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+这里 $(T-2)_+=\mathbf 1\{T>2\}+\mathbf 1\{T>3\}$，两条极端曲线同时达到边界，给区间 $[0.3+0.1,0.6+0.5]=[0.4,1.1]$。$c=0,1$ 的设备最早情形在两天后没有任何贡献，最晚贡献二；$c=2$ 组的贡献从一到二；$c=3$ 组必贡献二。宽度为 $2(q_0+q_1)+q_2=0.7$。这里 $T=4$ 是观察期后的合并档，目标也只在这个时间尺度上解释。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+删失只说明 $T\ge C$，所以允许的最早时点为 $\max(1,c)$，最晚仍为 $H+1$。对 $t\ge1$，前者不晚于 $t$ 当且仅当 $c\le t$。界变为 $[1-\sum_{u\le t}d_u-\sum_{c\le t}q_c,\ 1-\sum_{u\le t}d_u]$。相较原规则，时点 $t$ 当天删失的整份质量也进入未知区间。令删失记录保持 $C=c$，已观察故障取 $C=u+1$，即可实现这两端；兼容的观测表在 $u=H$ 没有这类严格早于删失的故障记录。
+
+</div>
+
+## 第二十六章
+
+[返回本章](26_post_censor_hazard_odds_sensitivity.md)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$S_\eta(2)=3/10+(1/10)(1-g_1)(1-g_2)+(1/5)(1-g_2)$。倍率 $1/2$ 时 $g_1=1/8,g_2=1/4$，代入得 $33/64$；一时用乘积得 $7/15$；二时 $g_1=4/11,g_2=4/7$，代入得 $159/385$。后两值一大一小夹住 $0.45$。正的 $q_1$ 和严格介于零与一的 $h_2$ 保证它在正倍数上连续且严格下降，因此穿越恰好一次。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$A_0(2)$ 由两个留存因子 $7/11,3/5$ 相乘，$A_1(2)=3/4$。加回原本已知正常的质量，得到 $3/10+(1/10)(7/11)(3/5)+(1/5)(3/4)=537/1100$。$S(2)$ 只需活过第二天；以后的条件风险只决定第二天之后的质量分配，不改变这个事件的概率。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+仅 $c=0$ 组能影响第一天的汇总。基准时 $g_1=h_1=2/9$，故导数为 $-(1/10)(7/9)(2/9)=-7/405$。参数 $\theta$ 是共同赔率倍数的对数；这个导数衡量其小幅移动对生存概率的影响，并非把某个故障概率直接加一。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+观测中后半批至少正常到第一天，前半批在开始即删失，故 $S(1)$ 无约束范围为 $[1/2,1]$。参照 $R_1=1/2,h_1=0$；有限正倍率下 $G(0,\eta)=0$，这一假设强制全部提前删失者也正常到第一天，模型只有 $S(1)=1$。把零赔率扩大任意倍仍是零，不能覆盖前半批都在第一天故障的合法分配。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+独立地生成 $T,C$。令 $T$ 具有逐期风险率 $2/9,2/5,1/2$，剩余寿命放在四；令 $C$ 取 $0,1,2,3$，概率为 $1/10,9/35,3/14,3/7$。这些数可由先设 $\Pr(C=0)=q_0$，再在 $u$ 天仍在跟踪且未故障的设备上，以 $q_u/(R_u-d_u)$ 的条件概率结束跟踪得到。直接核算，$\Pr(T=u,C\ge u)=d_u$，而 $\Pr(T>c,C=c)=q_c$。接着把 $T=1$ 且 $C>1$ 的潜在删失时点都改成 $C=1$，其它记录不动。这些设备的观测仍是 $(U,\Delta)=(1,1)$。改变之后，$\Pr(C>1\mid T=1)=0$，而 $T=2,C>1$ 仍有正质量，所以 $C,T$ 相关，寿命边际却原封不动。
+
+</div>
+
+
+## 第二十七章
+
+[返回本章](27_weighted_logrank_and_local_time_varying_hazards.md)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解 27.1。** 该时刻 $p=8/20=2/5$。贡献为 $2(I-p)$，$I$ 以概率 $2/5$ 为一，以 $3/5$ 为零，故两个可能贡献为 $6/5,-4/5$。瞬时条件均值为零，方差为 $2^2(2/5)(3/5)=24/25$。这里概率基于同风险下同一瞬时风险集内的组别，不是前期累计故障数的比例。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解 27.2。** $e^{-s}=5/8$、$e^{-\tau}=1/4$。前段积分是 $(1-5/8)/4=3/32$，后段为 $(5/8-1/4)/4=3/32$。常值权重的均值抵消，标准化偏移零；早段权重得偏移 $(3c/32)/\sqrt{3/32}=c\sqrt{3/32}$；早正晚负的分子为 $2(3c/32)$，分母为 $\sqrt{2(3/32)}$，偏移 $c\sqrt{3/16}$。最后一个符号必须事先写入权重规则，不能因后来看到晚段方向相反才改。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解 27.3。** 因 $w\ge0$，$\int wha\le\int wh_+a\le\sqrt{\int w^2a}\sqrt{\int h_+^2a}$。取 $w=h_+$ 时第一步在 $h<0$ 的位置因 $w=0$ 成等式，第二步也取等。允许有符号权重时用 $w=h$，负方向会和负权重相乘为正的信息，所以上界包含整个 $\int h^2a$，而非只有正片段。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解 27.4。** $y_0(t)=e^{-t}/2$，$y_1(t)=e^{-(1+r)t}/2$。于是
+$$
+p(t)=\frac{e^{-rt}}{1+e^{-rt}},\qquad
+a(t)=\frac{e^{-t}e^{-rt}}{2(1+e^{-rt})}.
+$$
+对 $t>0$，$p(t)<1/2$，故每次故障仍来自第 1 组的基准机会小于初始对半比例。用 $1/2$ 代替会在第 1 组制造负的补偿偏移，即使两组真实的故障风险完全相同。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解 27.5。** $h$ 为常数时，式 (27.6) 在 $w$ 和 $h$ 比例时取等；按检出方向选 $w=\operatorname{sgn}(b)$ 已够，标准化偏移为 $|b|\sqrt{\int_0^\tau a} $。若同一符号常权重限于时窗 $I$，偏移变为 $|b|\sqrt{\int_I a}$，因此相对损失是乘 $\sqrt{(\int_Ia)/(\int_0^\tau a)}$。这比较的是信息比例，不是把时钟长度比率直接开方；删失与风险集改变会移动信息到不同时间。
+
+</div>
+
+## 第二十八章
+
+[返回本章](28_joint_weighted_logrank_calibration_and_predictable_weights.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 给定数据，式 (28.2) 中所有权重和风险集都是常数，不同故障的乘子独立且方差为一。所以仅相同 $\ell$ 的项留在交叉协方差里，得到 $n^{-1}\sum_\ell w_{i,n}(t_\ell)w_{j,n}(t_\ell)p_n(t_\ell)(1-p_n(t_\ell))$，这就是式 (28.1)。若每个权重独立用一套乘子，任意 $i\ne j$ 的交叉协方差会变成零，只有真正不重叠等特殊情况才正确。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 时窗不重叠使 $\int w_1w_2a=0$，极限是两个独立标准正态。分别用 $5\%$ 临界值时，两个都不拒绝的概率是 $.95^2$，所以错误总体拒绝率为 $1-.95^2=.0975$。正确的共同临界值 $c$ 满足 $\Phi(c)^2=.95$，即 $c=\Phi^{-1}(\sqrt{.95})$。实际权重若重叠就不能照搬这个独立公式，应使用其联合相关矩阵。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 相同权重的标准化分数相同，最大值仍为 $Z$，单侧 $1-\alpha$ 临界值是 $\Phi^{-1}(1-\alpha)$。若权重相反，最大值为 $\max(Z,-Z)=|Z|$，临界值是 $\Phi^{-1}(1-\alpha/2)$。两种情形相关矩阵都只有一维秩，但各分量边缘连续，最大值也连续；联合校准不必靠求逆制造一套不存在的独立坐标。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 三权重分别为 $1,\hat S_n(t-),1-\hat S_n(t-)$。由积分对权重的线性，第一分数恒等于第二、三分数之和。因此其未标准化协方差矩阵有零方向 $(1,-1,-1)$，标准化后也不满秩（零方向需随尺度变换）。只要待使用的各分数极限方差为正，仍能按命题 28.2 校准；该命题允许相关矩阵奇异。若某个时窗实质没有信息而方差为零，就不应把该权重当有可标准化的分数。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 设每窗信息 $J=3/32$，$b=c\sqrt J>0$。两个窗分数极限分别为 $N(b,1),N(-b,1)$，因时窗不重叠而独立。令 $q=\Phi^{-1}(\sqrt{1-\alpha})$，联合单侧功效为 $1-\Phi(q-b)\Phi(q+b)$。若偏差方向事先已知而用早加晚减，分子均值 $2cJ$、方差 $2J$，标准化偏移为 $\sqrt2\,b$。后一结果来自合并两段同向证据，并不能反过来证明看完结果再挑符号也会守住同一误报率。
+
+</div>
+
+
+## 第二十九章
+
+[返回本章](29_aalen_additive_hazards_and_cumulative_coefficients.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+令 $Y_\bullet=\sum_iY_i$、$N_\bullet=\sum_iN_i$、$g(u)=E Y_i(u)$。$A_n=Y_\bullet/n$、$A=g$，所以 $\widehat B=\int dN_\bullet/Y_\bullet$（零风险集不加）。$H=g\beta$，故 $V(t)=\int_0^t\beta(u)/g(u)\,du$，而 $\widehat V=n\int_0^t dN_\bullet/Y_\bullet^2$。这正是 Nelson–Aalen 累计风险及其 $\sqrt n$ 尺度的方差估计，最后的 $n$ 不能去掉，除非同时改回未缩放的方差。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+原组曲线的影响量分别由组零、组一的事件鞅贡献，组间没有共同跳，故极限交叉协方差为零。组内人数虽随机，但第一阶展开后的交叉鞅协方差照样为零。将 $(\widehat\Lambda_0,\widehat\Lambda_1)$ 线性变成 $(\widehat\Lambda_0,\widehat\Lambda_1-\widehat\Lambda_0)$，相应的协方差为
+$$
+ \begin{pmatrix}V_0&-V_0\\-V_0&V_0+V_1\end{pmatrix}.
+$$
+这里组间差和参考组截距共用了同一份组零曲线，所以它们不是独立的。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+未按 $n$ 标准化的 Gram 矩阵为 $nA_n=\begin{pmatrix}20&12\\12&12\end{pmatrix}$，逆为 $\frac1{96}\begin{pmatrix}12&-12\\-12&20\end{pmatrix}$。一次组零事件的列为 $(1,0)^{\mathsf T}$，乘后得到 $(1/8,-1/8)^{\mathsf T}$；一次组一事件乘 $(1,1)^{\mathsf T}$ 给 $(0,1/12)^{\mathsf T}$。将这两个增量分别投影回各组，可以直接核对只有故障所在的那条组累计风险增加。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+写 $\beta=(\beta_0,\beta_1,\beta_2)^{\mathsf T}$，则风险只含 $\beta_0+X(\beta_1+2\beta_2)$。若 $X$ 有变化，则可辨斜率组合为 $\beta_1+2\beta_2$；任意函数 $\delta(t)$ 加入扰动 $(0,-2\delta,\delta)$ 完全不改变风险，也不改变同一删失模型下观察记录的分布。$A(u)$ 有相应的零方向 $(0,-2,1)^{\mathsf T}$，增加重复设备也不会恢复这种结构缺失。可以删去重复列改用可辨参数，不应为两条原系数分别报告有意义的估计。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+无删失时 $P(Y_i(u)=1\mid Z_i)=S_0(u)=e^{-\Lambda_0(u)}$，故 $A=S_0K$、$H=\lambda_0S_0K$。代入夹心给
+$$
+ V(t)=K^{-1}\int_0^t \lambda_0(u)e^{\Lambda_0(u)}\,du
+     =K^{-1}\bigl(e^{\Lambda_0(t)}-1\bigr).
+$$
+最后一步用绝对连续函数的链式法则。全组一样的真实风险不意味着估计斜率没有波动；斜率方向的波动由 $K^{-1}$ 中对应的元素决定。
+
+</div>
+
+## 第三十章
+
+[返回本章](30_additive_hazard_survival_rmst_and_monotone_projection.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+当 $a>0$，$\mathcal R(\tau)=(1-e^{-a\tau})/a$，$Q(u)=(e^{-au}-e^{-a\tau})/a$；当 $a=0$，两者分别为 $\tau$ 与 $\tau-u$，也是上述式子向零的连续极限。若在 $u$ 给累计风险加小跳步 $\delta$ 并在此后始终保留，则存活率在 $t\ge u$ 乘 $e^{-\delta}$，受限均值改变量为 $(e^{-\delta}-1)Q(u)\sim-\delta Q(u)$。较早的 $u$ 有较大的剩余面积，影响绝对值更大。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+以 $Q_a(u)=\int_u^\tau S_a(t)\,dt$ 表示各组尾段。极限方差为
+$$
+ \int_0^\tau Q_1(u)^2\,dV_1(u)+\int_0^\tau Q_0(u)^2\,dV_0(u).
+$$
+这是因为两条组累计风险的极限没有交叉协方差。共享回归系数时，两组预测的协方差一般为 $z_0^{\mathsf T}V(s\wedge t)z_1$（累计风险尺度），于是必须保留（30.2）权重中的交叉项，而不是把两组当独立算两遍。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+两个极限分别是 $-S_z(\tau)z^{\mathsf T}G(\tau)$ 与 $-\int_0^\tau S_z(t)z^{\mathsf T}G(t)\,dt$。两负号相消，协方差为 $S_z(\tau)\int_0^\tau S_z(t)z^{\mathsf T}V(t)z\,dt$。再展开 $V(t)$ 并交换积分次序，等于
+$$
+ S_z(\tau)\int_0^\tau Q_z(u)z^{\mathsf T}\,dV(u)\,z.
+$$
+因 $S_z,Q_z$ 非负且 $V$ 的增量半正定，结果非负；只有波动在这一配置方向确实没有贡献时，才可能在整个所积区间上消失。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+对 $w=1,2$，$Y(u)$ 保持为一有概率 $e^{-awu}>0$，风险 $aw$ 为正。它们对 $H(u)$ 的贡献是两个严格正权重乘相应的外积 $z_1z_1^{\mathsf T}$、$z_2z_2^{\mathsf T}$，其中 $z_1=(1,1)^{\mathsf T},z_2=(1,2)^{\mathsf T}$；两方向独立，故对任何非零投影都至少有一个正平方项。于是截距极限 $G_0(t)$ 在 $t>0$ 方差严格正，原极限以概率 $1/2$ 为负。修正后的极限 $\sup_{s\le t}G_0(s)$ 至少为 $G_0(0)=0$，必不取负值，所以不可能是同一分布。它以至少 $1/2$ 概率为正（只看 $G_0(t)>0$），也不是恒零。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+在 $\hat L_z$ 与真曲线一致接近的高概率事件上，原始与修正曲线都在一个固定有界范围内，作指数换算时有统一的 Lipschitz 常数。故二者受限均值之差的绝对值至多 $C\tau\|\hat L_z^\uparrow-\hat L_z\|_\infty=o_p(n^{-1/2})$，不会动摇已有的极限。若真曲线有平台，例题 30.5 已给出运行最大变换的一阶非线性；例如原极限在某个内部时间为负时，连续性会让最大值与原值在一小段时间内保持差别，积分尺度也不能只凭一致性宣布不变。
+
+</div>
+
+
+## 第三十一章
+
+[返回本章](31_risk_set_likelihood_martingale_and_joint_confidence.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+第二轮的在险概率为 $\Pr(T\ge2)\Pr(C\ge2)=(4/5)(1/2)=2/5$。当轮观测到故障的概率为 $\Pr(T=2)\Pr(C\ge2)=(3/10)(1/2)=3/20$，所以当轮条件风险为 $(3/20)/(2/5)=3/8$。若 $C=2$ 且该设备直到第二轮仍未坏，本轮的故障依然可以观察；恰在第二轮故障与删失同刻时也记为故障。因此它应当进入风险集，而不是先从分母删掉。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+记 $I_{r,d}$ 为（31.4）的积分。$I_{r,0}=\int_0^1(1-u)^r\,du=1/(r+1)$。当 $d\ge1$，以 $u^d$ 为待微分项、$(1-u)^{r-d}$ 为待积分项，两端乘积均为零，得到 $I_{r,d}=d I_{r,d-1}/(r-d+1)$。依次递推，
+$$
+ I_{r,d}=\frac1{r+1}\frac{d!}{r(r-1)\cdots(r-d+1)}
+         =\frac{d!(r-d)!}{(r+1)!}.
+$$
+这也包括 $d=r$。再乘条件二项式系数，混合后的每个故障数概率为 $1/(r+1)$，加起来正好是一。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+三个候选参数项均为 $(1/2)^2=1/4$，混合积分依次为 $1/3,1/6,1/3$。故 $M_j$ 依次为 $4/3,2/3,4/3$，真条件概率分别为 $1/4,1/2,1/4$。乘权相加得 $1/3+1/3+1/3=1$。单次比值允许大于一，保证来自按真律平均后的条件期望，而不是要求每次都小于一。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+$q_j=0$ 为真时必有 $D_j=0$，所以分母为一，均匀混合分子 $m(4,0)=1/5$，即本轮比值确定为 $1/5$。与内部真值的条件期望一相比，它只需要不超过一；混合律赋给其它故障数的质量在这个边界真律下不会被取到。如果观测有一个故障，零风险候选不可能生成该记录，按照定义比值记为无穷，候选被排除。这不影响零风险为真时的覆盖，因为后一数据事件的概率是零。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+将定理 31.2 中的门槛取 $20$，即 $\alpha=1/20$。若 $q_*$ 为真，任何一轮首次达到门槛的事件都包含在 $\{\max_{k\le J}E_k(q_*)\ge20\}$ 内，其概率至多为 $1/20$。对其它可观测停止规则 $\sigma\le J$，若停止时排除了真实风险表，则 $E_\sigma(q_{\rm true})$ 已达到所用门槛，仍必在对应的全程越界事件中。依赖其它读数选择停止轮次并不让这个事件变大到超过原来的全程界；前提是所用比值的混合规则仍按事前条件构造，而不是观察故障数后改变混合。
+
+</div>
+
+## 第三十二章
+
+[返回本章](32_joint_likelihood_survival_bands_and_quantile_inversion.md)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+$\widehat h=1/4$，$\ell=(1/4)(3/4)^3=27/256$，均匀混合积分为 $m=1/20$。故 $c_\alpha=\log10+\log(135/64)=\log(675/32)$。在 $\widehat h$ 的相对熵为零，因此域必包含它。边界风险零无法解释一次故障，风险一无法解释三个未坏记录；二者的相对熵均为无穷，故不可能在这个有限代价域内。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+经验风险同为 $1/3$。最小存活时的下界为 $\max\{1/(6\cdot2/3),1/(3\cdot2/3)\}=1/2$。在 $\lambda>1/2$ 上，第二轮（32.2）的分母 $1-1/(3\lambda)$ 小于第一轮的 $1-1/(6\lambda)$，所以第二轮风险更大。最大存活时分母改成 $1+1/(3\lambda)$ 和 $1+1/(6\lambda)$，第二轮反而更小。两种极值各自有一个满足同一预算的乘子，不能预先断定两个数值相同。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+风险集空则故障数为零，任一候选风险的单轮参数项都是一，混合分子也是一。因此对应的似然损失恒为零，不占用前面各轮已有的代价预算。固定前缀的存活概率 $s$，改变最后一轮风险 $q_J\in[0,1]$ 得 $S_J=s(1-q_J)$，可以实现整个 $[0,s]$。不能因为空风险集没有故障，就把真实危险率确定为零；无记录和观测了稳定运行是两件事。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+目标概率为 $1/2$ 时，事件 $\widehat F_1\ge1/2$ 的概率趋向一半，因为中心正态极限非退化且在零没有原子；取值严格在下方也有同样的极限概率。而 $\widehat F_2\ge1/2$ 的概率趋向一。故经验中位轮次落在一、二的极限概率各为一半，而真正的下中位轮次是一。若目标改成 $3/5$，第一轮在它下方、第二轮在它上方，二者均有严格概率间距，一致性给估计的第二轮概率趋一。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+$p=2/5$ 时，累计带上端首次跨线在第二轮，下端首次跨线在第三轮，所以区间为 $[2,3]$。$p=7/10$ 时，上端在第三轮首次跨线，而下端在窗内从未达到目标，得到 $[3,+\infty]$（无穷表示没有有效的窗内右界）。两项同时成立于原来完整累计带覆盖的同一事件；（32.3）在该事件上对所有概率阈值都成立，故看到带以后再指定想读的阈值不扣减这项已有的联合覆盖概率。
+
+</div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+基准是率一的指数寿命，其中位数为 $\log2$、平均为一。由命题 33.1，新中位数为 $3\log2$，平均为三，而风险恒为原来的 $1/3$，所以在每个年龄的风险比均为 $1/3$。这也是形状 $k=1$ 的 Weibull 特例。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$H_0(t)=\log(1+t^2)$，风险为 $2t/(1+t^2)$。新累计风险为 $\log(1+t^2/4)$，风险为 $2t/(4+t^2)$。因此正时间处的比值为 $(1+t^2)/(4+t^2)$，它随 $t>0$ 严格增长；趋于零附近的 $1/4$，并在远期趋于一。故寿命分位点按两倍移动不意味着比例风险成立。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+对 Weibull 模型，比例风险倍数 $a^{-k}=4$。取正数解得 $a=1/2$，所以对数时间系数（两组虚拟变量从零变一）为 $-\log2$。由命题 33.1，所有分位点及有限的平均寿命均减半。Weibull 的正阶矩有限，因为其尾部按 $\exp(-ct^k)$ 衰减。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+第一条失效贡献密度 $2c e^{-c}$，第二条删失贡献生存概率 $e^{-4c}$，总似然为 $2c e^{-5c}$。对数似然为 $\log2+\log c-5c$，其导数 $1/c-5$ 在 $c=1/5$ 为零，二阶导数为 $-1/c^2<0$；在零和无穷的边界对数似然都趋负无穷，故唯一最大似然估计为 $1/5$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+令 $g(u)=\log H_0(e^u)-\log H_0(1)$。由两个尺度关系及其逆，存在常数 $a,b$ 使对任何 $u$ 都有 $g(u+\log2)-g(u)=a$、$g(u+\log3)-g(u)=b$。故对 $s=m\log2+n\log3$（$m,n$ 为整数），$g(u+s)-g(u)=ma+nb=g(s)$，最后一步取 $u=0$。因为 $\log2/\log3$ 无理（否则某个正整数幂 $2^p=3^q$，矛盾），该加法子群稠密。连续性给任意实 $s$ 的 $g(u+s)=g(u)+g(s)$。于是 $g(u)=ku$，严格递增给 $k>0$，即 $H_0(t)=H_0(1)t^k$。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$W_g(1)=1+2+4=7,d_g=2$，故尺度估计为 $2/7$。组内三个权重为 $1/7,2/7,4/7$。于是
+
+$$
+ \bar z_g(1)=\frac{2\log 2+4\log4}{7}
+ =\frac{10\log2}{7}.
+$$
+
+$d_g\bar z_g=20\log2/7$，在（34.4）中以减项出现。即使最后一个零件没有失效，它仍贡献权重与尺度估计的分母。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+A 组的最大对数时间为 $\log2$，失效也在该时刻，组贡献 $B_A=\log2-\log2=0$。B 组最大对数时间为 $\log3$，唯一失效在时间一，故 $B_B=\log3-0=\log3$。两者总和严格正，而且每组都有一个真实失效，定理 34.3 保证唯一有限正形状最大值及唯一各组尺度估计。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+设有 $D>0$ 次失效。各失效均在组内最大时刻二，因此 $S=D\log2$，且 $m=\log2$，所以 $B=Dm-S=0$。由定理 34.3，$\ell_p'(k)\ge D/k>0$ 且 $\ell_p(k)\to+\infty$。严格增加的函数在闭区间 $[1/10,10]$ 的唯一最大点为十，因而这样的约束程序返回上界 $k=10$；这只是人为限制的最大值，并非原模型的无约束最大似然估计。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$W(1)=1+2=3,d=2$，尺度估计 $2/3$。两个对数时间为 $0,\log2$，权重为 $1/3,2/3$。所以 $\bar z=(2/3)\log2$，且 $v=(2/3)(\log2)^2-(4/9)(\log2)^2=(2/9)(\log2)^2$。代入（34.6），形状信息是
+
+$$
+ \frac2{1^2}+2\cdot\frac29(\log2)^2
+ =2+\frac49(\log2)^2.
+$$
+
+这是在给定 $k=1$ 且已剖面尺度时的曲率，并不声称这个 $k$ 本身是最大似然估计。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+新对数时间 $z_{gi}'=z_{gi}+\log m_g^*$，故 $S'=S+\sum_g d_g\log m_g^*$，且 新单位下的 $\widetilde W_g(k)$ 等于 $(m_g^*)^k W_g(k)$。代入（34.3），只有 $(k-1)\sum_g d_g\log m_g^*-\sum_g d_g k\log m_g^*=-\sum_g d_g\log m_g^*$ 的差值，与 $k$ 无关。由（34.2），给定形状的尺度转换是 $\widehat\lambda'_g(k)=(m_g^*)^{-k}\widehat\lambda_g(k)$。因此形状的最大似然解保持不变。
+
+</div>
+
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+总速率为 $\eta=2+3=5$，真实完成类型概率 $p=2/5$。所以观测时间均值 $1/5$。由观测时刻与类型的独立性，
+
+$$
+ P(U>1,\Delta=1)=e^{-5}\cdot(2/5).
+$$
+
+若仅观察到等待时间而没有类型信息，就无法在两个时钟间分配速率五。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$n=5,D=2,S=4$，故最大似然估计分别为 $\widehat\alpha=2/4=1/2$、$\widehat\beta=(5-2)/4=3/4$。乘以无偏修正因子 $(5-1)/5=4/5$，得 $\widetilde\alpha=2/5,\widetilde\beta=3/5$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+此时 $\eta=2,p=1/2$，$D\sim\operatorname{Binomial}(3,1/2)$，$\mathbb ED^2=3$，$\mathbb E[D(3-D)]=3/2$；$S\sim\operatorname{Gamma}(3,2)$ 与 $D$ 独立，$\mathbb ES^{-2}=4/(2\cdot1)=2$。因此
+
+$$
+ \mathbb E\widetilde\alpha^2=(2/3)^2\cdot3\cdot2=8/3,
+ \quad\operatorname{Var}(\widetilde\alpha)=8/3-1=5/3.
+$$
+
+同理 $\mathbb E(\widetilde\alpha\widetilde\beta)=(2/3)^2(3/2)2=4/3$，故协方差为 $4/3-1=1/3$。二者都吻合（35.5）。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+$n=6,D=0$，似然中关于 $p$ 的部分是 $(1-p)^6$，在 $p\in(0,1)$ 上严格递减。总速率部分仍在 $\widehat\eta=6/S>0$ 最大。若模型严格要求 $\alpha,\beta>0$，则 $p=0$ 不合法，故只有当 $p\downarrow0$ 的似然上确界而没有正参数中的最大值。若允许零速率的闭包，最大值在 $\widehat\alpha=0,\widehat\beta=6/S$ 达到。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+两估计量相加，$\widetilde\eta=(n-1)/S$。利用 Gamma 反幂矩，$\mathbb E\widetilde\eta=\eta$，$\mathbb E\widetilde\eta^2=(n-1)\eta^2/(n-2)$。于是 $\operatorname{Var}(\widetilde\eta)=((n-1)/(n-2)-1)\eta^2=\eta^2/(n-2)$，只在 $n>2$ 时二阶反幂矩有限。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+完成个体的暴露量之和为 $1+2+4=7$，未完成的两个个体各贡献末时刻四，所以 $S_3=7+2\cdot4=15$。似然最大估计 $\widehat\alpha=r/S_r=3/15=1/5$，无偏修正为 $(r-1)/S_r=2/15$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+由（36.3），$S_4\sim\operatorname{Gamma}(4,2)$，均值 $4/2=2$，方差 $4/2^2=1$。无偏速率估计的方差由推论 36.3 为 $2^2/(4-2)=2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+给定 $D=2$，剩余的一个记录暴露时间为一。由（36.5），总暴露量 $S\overset d=1+Y_1+Y_2$，其中 $Y_1,Y_2$ 独立且密度为 $\alpha e^{-\alpha y}/(1-e^{-\alpha})$，$0<y<1$。因而 $1<S<3$ 几乎必然。非退化 Gamma 分布的支撑是整个 $(0,\infty)$，两个分布的支撑不同，不能相同。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+$p=1-e^{-\log2}=1/2$，故 $\mathbb ED=np=5$，$\mathbb ES=np/\alpha=5$。条件截断指数均值 $\mu_c=1-c e^{-c}/p=1-\log2$，故（36.6）给
+
+$$
+ \operatorname{Cov}(D,S)=10(1/2)(1/2)(1-2\log2)
+ =\frac52(1-2\log2)<0.
+$$
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+由（36.8），定时删失的速率估计渐近标准差为 $\alpha/\sqrt{np}$。无删失时 $p=1$，完整指数样本的速率估计渐近标准差为 $\alpha/\sqrt n$（同样可用独立指数和的中心极限定理与倒数的 Delta 方法得）。所以比例为 $p^{-1/2}=(1-e^{-\alpha c})^{-1/2}>1$。当 $c\to\infty$ 时，$p\to1$，该比例趋向一，这反映删失在该极限中消失。这里比较的是固定参数下的渐近方差尺度，并非有限样本分布相等。
+
+</div>

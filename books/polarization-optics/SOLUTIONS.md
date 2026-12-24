@@ -721,3 +721,416 @@ $$
 **解。** 全为零时是恒等，分支数一。恰有一个 $\nu_j>0$ 时，其因子的两个系数均严格正，故分支数二。若至少有两个正速率，各选相应的两种轴 $j,k$，其因子乘积分别以正权重包含 $\mathrm{Id},\mathcal C_j,\mathcal C_k,\mathcal C_j\mathcal C_k$；最后一项等于第三轴的半转共轭，矩阵公共相位不影响共轭。若再乘第三因子，其恒等项权重严格正，四种分支仍全有正权重。第十三章的秩判据说明此时最少四支。
 
 </div>
+
+## 第十五章
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+$d=(2,3,4)$ 三个主值均非负，且最大值 $4$ 不超过 $2+3=5$，所以生成元允许任意给定的 $\omega$。由 $\nu_i=(\operatorname{tr}D-2d_i)/4$ 得三速率为 $5/4,3/4,1/4$。在前两坐标上，$\Omega$ 的块为 $\bigl(\begin{smallmatrix}0&-\omega\\\omega&0\end{smallmatrix}\bigr)$，而 $D$ 的块为 $\operatorname{diag}(2,3)$，直接相乘相减得
+$$
+ [\Omega,D]_{\{1,2\}}=\begin{pmatrix}0&-\omega\\-\omega&0\end{pmatrix}.
+$$
+因此这两个部分不交换，不能只按长期独立的两次作用来理解总指数。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+因为 $\Omega=0$，每个 $e^{-tD}$ 的对角是 $(e^{-t},e^{-t},e^{-3t})$，三值绝对值均不超过一，所以是单位球的收缩。可第十四章的必要条件在第三项要求 $e^{-3t}\ge e^{-t}e^{-t}=e^{-2t}$；对任何 $t>0$ 都不成立。这正对应速率 $3>1+1$，故「不放大 Stokes 模长」比「是无损旋转的合法混合」弱。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+$D$ 在轴 $n$ 上主值为零，在垂面上为 $d$，故 $(\operatorname{tr}D/2)I-D=d\,nn^{\mathsf T}$，秩为一。式 (15.1) 给绕 $n$ 的半转速率为 $d/2$，一个轴就足够。$\Omega$ 保持轴和垂面，并只在垂面上转动，而 $D$ 在这两个子空间上分别为标量，因此二者交换，在任意厚度都可直接写 $e^{t(\Omega-D)}=e^{t\Omega}e^{-tD}$。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+迹为 $6$，故矩阵 $(\operatorname{tr}D/2)I-D$ 的主值为 $(2,1,0)$，秩为 $2$。由于每根轴只贡献 (15.1) 中的一个秩一项，少于两个轴必不够。沿前两主轴取 $\nu_1=1$、$\nu_2=1/2$，第三轴取零。此时 (15.1) 的各对角恰为 $2,1,0$，所以这两根轴实现了最小数目。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+将 $P^n-Q^n$ 展成 $\sum_{k=0}^{n-1} P^{n-1-k}(P-Q)Q^k$；相邻两项望远镜相消，这个恒等式不要求 $P$ 与 $Q$ 交换。在题设下 $\|P_h\|,\|Q_h\|\le1$，故每项范数不超过 $Ch^2$，总和不超过 $nCh^2=Ct^2/n$。若 $\Omega$ 与 $D$ 交换，两个指数直接可合并，所以 $P_h=Q_h$ 且误差恒为零。
+
+</div>
+
+## 第十六章
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+$\det T=(e^{-1/5})^3=e^{-3/5}$，因此 $\gamma=-\frac13\log\det T=1/5$。归一后是绕第三轴转 $\pi/3$ 的旋转，全部转速由 (16.2) 得 $\omega=\pi/3+2\pi k$（$k$ 整数）。限制 $|\omega|<\pi$ 后，只有 $k=0$ 合格，转速是 $\pi/3$。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+厚度 $2,3$ 上相同，要求 $2\Delta\omega$ 和 $3\Delta\omega$ 都属于 $2\pi\mathbb Z$。二者相减知 $\Delta\omega\in2\pi\mathbb Z$，反之该条件也足够，因此最小正差是 $2\pi$。厚度 $2$ 与 $2\sqrt2$ 的比例无理，按定理 16.3 不能有非零差值。也可直接看若两相位都是整数圈，两个非零圈数之比就等于厚度比，产生矛盾。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+三值正且互异。较小值刚好有 $\lambda_1=21/50=(3/5)(7/10)=\lambda_2\lambda_3$；另外两条乘积不等式严格成立。因此正交对角观测可以连续实现。令 $d_i=-\log\lambda_i$，则 $d_1=d_2+d_3>0$，于是 $\nu_1=(d_2+d_3-d_1)/4=0$，而 $\nu_2=d_3/2>0,\ \nu_3=d_2/2>0$。注意「第一轴半转速率为零」不等于「第一轴不退偏」；第一轴的分量可被别的轴的半转衰减。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+矩阵仍上三角，特征值依然是 $-1,-2,-5/2$，任一给定厚度的指数特征值也没变。新的对称衰减矩阵的前两坐标对角为 $1,2$，两非对角为 $-1$，主值是 $(3\pm\sqrt5)/2$，第三主值仍为 $5/2$。三主值都为正，最大值 $(3+\sqrt5)/2<11/4=\operatorname{tr}D/2$，判据通过。例 16.2 与此题的候选有同样的谱，生成元判定却相反；困难在于非正交特征向量下的对称部分，不只是取三个特征值的对数。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+取转速 $2\pi k$，第一片固定是恒等；第二片的旋转角是 $2\pi k\sqrt2$。对任意大整数 $M$，把 $0,\sqrt2,\ldots,M\sqrt2$ 的小数部分放入 $M$ 等分小区间，至少两项落在同一小区间，故某个非零整数 $k$ 使 $k\sqrt2$ 到整数的距离至多 $1/M$。因为 $\sqrt2$ 无理，任何固定有限集合的非零 $k$ 都有严格正的最小距离，所以找到的合格 $|k|$ 可任意大。第二片矩阵与恒等的范数之差不超过对应的小转角绝对值，即 $2\pi/M$。没有一个非零 $k$ 使第二片恰好相等，因此这是带任意小误差时的不稳定，不是精确唯一性的反例。
+
+</div>
+
+## 第十七章　从 Mueller 矩阵剥离二向衰减
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+这里 $c=4/5$，$L_d=\operatorname{diag}(4/5,1,4/5)$。因此
+$$
+D(d)=
+\begin{pmatrix}
+1&0&3/5&0\\
+0&4/5&0&0\\
+3/5&0&1&0\\
+0&0&0&4/5
+\end{pmatrix}.
+$$
+对 $S=(5,0,-3,0)^{\mathsf T}$，直接作用得 $D(d)S=(16/5,0,0,0)^{\mathsf T}$。由 $1-\lVert d\rVert^2=16/25$，逆矩阵是 $25D(-d)/16$，给出
+$$
+D(d)^{-1}S=(85/8,0,-75/8,0)^{\mathsf T}.
+$$
+用原矩阵乘回，第一坐标为 $85/8-(3/5)(75/8)=5$，第三坐标为 $(3/5)(85/8)-75/8=-3$，其余为零，确实回到 $S$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+由 $\widetilde M=N D(d)$ 得 $p=(3/10,1/4,0)^{\mathsf T}$，以及
+$$
+m=q d^{\mathsf T}+\tfrac12 L_d
+=\begin{pmatrix}1/2&0&0\\3/20&2/5&0\\0&0&2/5\end{pmatrix}.
+$$
+这给出 $md=(3/10,9/100,0)^{\mathsf T}$，所以 $p-md=(0,4/25,0)^{\mathsf T}$。又有
+$$
+m-pd^{\mathsf T}=\operatorname{diag}(8/25,2/5,2/5),\qquad
+(m-pd^{\mathsf T})L_d=(8/25)I_3.
+$$
+两个结果分别除以 $1-\lVert d\rVert^2=16/25$，得到 $p_{\mathrm{res}}=(0,1/4,0)^{\mathsf T}$ 和 $T=I_3/2$。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+不能透出非零光。因为 $2\mu=\operatorname{tr}(\sum_a K_a^\dagger K_a)=\sum_a\operatorname{tr}(K_a^\dagger K_a)$，右端是各矩阵元素的模平方和。它一旦是零，所有分支都为零，故所有输入的输出都为零。
+
+任意实矩阵则未必如此。例如把 $(S_0,S_1,S_2,S_3)$ 送到 $(S_1,0,0,0)$，其 $00$ 元为零，但当输入有 $S_1>0$ 时输出总强度为正；换成相反的输入偏振方向就得到负强度，这正暴露了它不满足物理假设。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+首行告诉我们 $S'_0=\mu(S_0+S_1)$。在 Stokes 锥中，$S_1=-S_0$ 时必有 $S_2=S_3=0$，因为 $\lVert\boldsymbol S\rVert^2\le S_0^2$；反过来这些条件也确实使输出强度为零。因此全部无输出输入为射线 $(S_0,-S_0,0,0)^{\mathsf T}$，$S_0\ge0$。这也包括零输入。
+
+对于任意两个透光输入，由（17.5）输出分别是正实数倍的同一个 $\rho$，强度读数可以不同。各自除以自己的总强度后，都还原到 $\rho$，所以归一化 Stokes 向量不会因输入不同而改变。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+若 $0<\delta<1$，取坐标把第一空间轴对准 $d$。在该空间轴与强度坐标组成的二维平面里，$D(d)$ 的矩阵为 $\begin{pmatrix}1&\delta\\\delta&1\end{pmatrix}$，特征值是 $1+\delta,1-\delta$；其余两个特征值是 $c=\sqrt{(1+\delta)(1-\delta)}$，位于两者之间。矩阵对称正定，故欧氏谱条件数就是
+$$
+\kappa_2(D(d))=\frac{1+\delta}{1-\delta}.
+$$
+$d=0$ 时矩阵是恒等，这一式仍给 $1$。另外两个给定数值为 $4$ 和 $199$。接近 $\delta=1$ 时，弱轴方向的逆倍率 $1/(1-\delta)$ 很大，逆乘会放大测量误差在这一方向上的分量；因子可逆不等于求出的剩余项可靠。
+
+</div>
+
+## 第十八章　退偏与相位延迟的带符号极分解
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+$TT^{\mathsf T}=\operatorname{diag}(1/4,1/4,1/16)$，$\det T=1/16>0$。由正定平方根得
+$$
+P=\operatorname{diag}(1/2,1/2,1/4),\qquad
+R=\begin{pmatrix}0&-1&0\\1&0&0\\0&0&1\end{pmatrix}.
+$$
+它把第一轴的正向转到第二轴的正向，是绕第三轴右手转 $\pi/2$。为实现 $P$，按 $9/16,3/16,3/16,1/16$ 依次混合恒等及绕第一、第二、第三轴的半周转动。三个坐标上的有符号权重和分别为
+$$
+(9+3-3-1)/16=1/2,\quad
+(9-3+3-1)/16=1/2,\quad
+(9-3-3+1)/16=1/4.
+$$
+这与 $P$ 完全相同，且四个权重都非负、和为 $1$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+在第 $j$ 轴上的有符号均值为 $2w_j-1$，因为只有绕本轴转的分支给正号。代入权重得
+$$
+T=\operatorname{diag}(-1/5,-3/10,-1/2).
+$$
+它的行列式为负，正平方根是 $\operatorname{diag}(1/5,3/10,1/2)$，所以按约定 $P=T,R=I_3$。若正定矩阵 $P_+$ 与 $R_+\in SO(3)$ 相乘，则行列式为 $\det(P_+)\det(R_+)=\det(P_+)>0$，不可能等于此 $T$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+$TT^{\mathsf T}=\operatorname{diag}(1/4,1/4,0)$，所以 $P=\operatorname{diag}(1/2,1/2,0)$。$PR=T$ 要求 $R$ 的前两行是 $(0,1,0)$ 和 $(1,0,0)$。第三行必须与二者都正交且为单位向量，因此只有 $(0,0,\pm1)$ 两种候选。前两行互换了第一、第二轴，带一个负行列式；要令整个矩阵保取向，第三行应选负号：
+$$
+R=\begin{pmatrix}0&1&0\\1&0&0\\0&0&-1\end{pmatrix}.
+$$
+$T$ 的第三列本来全为零，无法从该列的信号直接读出第三轴的负号，负号来自已确定的两方向和 $\det R=1$ 的约束。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+$P=(TT^{\mathsf T})^{1/2}=\operatorname{diag}(0,0,1)$。对任意实数 $\theta$，取
+$$
+R_\theta=\begin{pmatrix}
+\cos\theta&-\sin\theta&0\\
+\sin\theta&\cos\theta&0\\
+0&0&1
+\end{pmatrix}.
+$$
+$P R_\theta$ 抹掉了前两行，只保留第三行 $(0,0,1)$，因而恒等于 $T$。反向地，若 $PR=T$ 且 $R\in SO(3)$，其第三行只能是 $(0,0,1)$，正交性与行列式为 $1$ 迫使左上二维块是平面旋转，故这正好给出全部歧义。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+先令原态通过旋转 $R$，再取一半此态、一半偏振向量为 $e_1/2$ 的固定态。加权作用为
+$$
+\boldsymbol s\longmapsto \tfrac12 R\boldsymbol s
++\tfrac12(e_1/2)=q+T\boldsymbol s .
+$$
+旋转由幺正 Jones 作用实现，固定态替换也有第十一章给出的分支，并且两个作用都保持强度，所以该混合合法。由于 $T=R/2$，正定平方根是 $P=I_3/2$。对于无偏振球心，先延迟后退偏给出 $q=e_1/4$；先退偏后延迟则给出 $Rq=e_2/4$。两者只在强度上相同，输出偏振方向不同。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1 解。** 两等权相位因子的平均为
+$$
+ \Gamma=e^{\mathrm i\phi_0}\cos(\pi/3)=\tfrac12 e^{\mathrm i\phi_0}.
+$$
+输入 $s_1=0$、$s_2+\mathrm i s_3=1$，所以输出为
+$$
+ \bar s=(0,\tfrac12\cos\phi_0,\tfrac12\sin\phi_0),\qquad
+ |\bar s|=1/2.
+$$
+每个频率处的偏振度仍为一，而两个方向不同的相干矩阵平均后偏振度减为一半。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2 解。** 高斯谱的横向幅度缩减因子为 $|\Gamma|=|\chi(\tau)|=e^{-\sigma^2\tau^2/2}$。令其等于 $1/2$ 并取自然对数，
+$$
+ -\sigma^2\tau^2/2=-\log2
+ \quad\Longleftrightarrow\quad
+ |\tau|\sigma=\sqrt{2\log2}.
+$$
+该条件与中心相位 $\phi_0$ 无关，因为中心相位只旋转平均横向向量而不改变其模。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3 解。** 矩形谱的因子为 $\chi(\tau)=\sin(\tau\Delta)/(\tau\Delta)$，非零正 $\tau$ 的零点恰在 $\tau\Delta=j\pi$（正整数 $j$）。所以最小正零点为
+$$
+ \tau=\pi/\Delta.
+$$
+此时 $\Gamma=0$，横向分量 $(s_2,s_3)$ 平均后为零，但固定轴分量保持 $\bar s_1=s_1$，故输出偏振度为 $|s_1|$，并不总等于零。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4 解。** 原输入的模平方为 $9/25+16/25=1$，是纯偏振。由 (19.3)，平均输出偏振度平方为
+$$
+ |\bar s|^2=(3/5)^2+(1/2)^2(4/5)^2
+ =\frac9{25}+\frac4{25}=\frac{13}{25}.
+$$
+因此偏振度为 $\sqrt{13}/5<1$，是部分偏振。这里只给定了 $|\Gamma|$，足够确定偏振度，但具体横向分量的方向还需要知道 $\Gamma$ 的相位。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5 解。** 当 $\Gamma=0$，由式 (19.2)，$\bar s=(s_1,0,0)$。若输入为 $s=(1,0,0)$，输出仍为 $(1,0,0)$，偏振度一，完全保留纯偏振。若输入为 $s=(0,1,0)$，输出为 $(0,0,0)$，对应归一化相干矩阵 $I/2$、完全不偏振。因为去偏只影响垂直于固定延迟轴的横向分量，两种输入分别平行和垂直于该轴，所以不矛盾。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1 解。** 旋转在中心的导数向量为 $v_1=\alpha e\times n$。由于 $n\perp e$ 且两者都是单位向量，$|v_1|^2=\alpha^2$。均匀谱给 $m_2=1/3,m_3=0$，故定理20.2 得
+$$
+ 1-P_h^2=\alpha^2 h^2/3+O(h^4).
+$$
+又 $P_h\to1$，展开 $1-P_h=(1-P_h^2)/(1+P_h)$，便有
+$$
+ 1-P_h=\alpha^2h^2/6+O(h^4).
+$$
+后式余项之所以仍为四次，是因为 $1-P_h=O(h^2)$，分母 $1+P_h=2+O(h^2)$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2 解。** 任何绕固定轴 $e$ 的空间旋转都把 $e$ 映成其自身，所以无论频率、谱宽或相位延迟为何，只要旋转轴仍固定，$Y_h(\xi)=R(\omega_0+h\xi)e=e$ 恒成立。平均向量为 $\bar s_h=e$，偏振度 $P_h=1$。方差恒等式 (20.1) 两边均为零。这一结论是精确的，不需要将 $h$ 取小或使用局部二阶近似。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3 解。** 固定轴转角为 $\beta(\omega-\omega_0)^2$，中心处角度和一阶角导数均为零，因此 $v_1=0$，二阶方向导数为 $v_2=2\beta e\times n$。输入 $n\perp e$，故 $|v_2|^2=4\beta^2$。代入 $m_2=1/3,m_4=1/5$ 得
+$$
+ 1-P_h^2=\frac{h^4}4(1/5-1/9)4\beta^2+O(h^5)
+ =\frac4{45}\beta^2h^4+O(h^5).
+$$
+偏振度本身的损失为
+$$
+ 1-P_h=\frac2{45}\beta^2h^4+O(h^5).
+$$
+若 $\beta=0$ 则变换处处为恒等，这两个四次系数自然消失。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4 解。** 在两点谱 $\xi=\pm1$ 上，$\xi^2=1$ 恒成立，所以 $m_2=m_4=1$，$m_4-m_2^2=0$。如果 $v_1=0$，(20.3) 的四次项因而消失。对固定轴二次角度 $\beta(\omega-\omega_0)^2$，两个实际频率 $\omega_0\pm h$ 的旋转角均等于 $\beta h^2$，输出方向完全相同。故平均向量仍是一个单位旋转向量，$P_h=1$ 对所有在模型范围内的 $h$ 成立；这比仅知道四次系数为零更强。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5 解。** 由 (20.5)，$R_1(\omega_0)=I$，所以总导数轴为 $a=e_1+e_2$、模平方为二。若输入 $n=(e_1+e_2)/\sqrt2$，则 $a\times n=0$，一阶输出方向导数消失；当谱满足定理的光滑性及矩假设时，平方偏振度损失没有二次项，至多四次量级。对 $n=e_3$，有 $a\cdot n=0$，故 $|v_1|^2=|a|^2=2$，(20.2) 的二次项为 $2m_2h^2$。只要谱有正方差，这项就非零。因此同一组组合旋转的窄带去偏强弱明显依赖输入方向，不能仅由两段旋转导数的大小决定。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1 解。** 矩阵 $T_1=\left(\begin{smallmatrix}1&c_1\\\bar c_1&1\end{smallmatrix}\right)$ 的特征方程为 $(1-\lambda)^2-|c_1|^2=0$，故本征值为 $1+r,1-r$，均非负。选节点 $z_1=e^{\mathrm i\theta},z_2=-e^{\mathrm i\theta}$，权重 $w_1=(1+r)/2,w_2=(1-r)/2$，则权重非负且总和为一，且
+$$
+ w_1z_1+w_2z_2=(w_1-w_2)e^{\mathrm i\theta}=re^{\mathrm i\theta}=c_1 .
+$$
+当 $r=1$ 时后一权重为零，剩单点；当 $r=0$ 时可任取 $\theta$，一阶矩始终为零而相位分布未必相同。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2 解。** 因 $c_1^2=-1/4,\ |c_1|^2=1/4$，由 (21.4) 得 $c_2$ 必满足
+$$
+ |c_2+1/4|\le3/4 .
+$$
+圆盘中心为 $-1/4$，半径 $3/4$。若 $c_2=1$，则左边等于 $5/4$，大于 $3/4$，故不相容。尽管 $|c_1|=1/2$、$|c_2|=1$ 都不超过一，但各阶读数分别可实现，并不说明它们能由同一概率相位分布同时实现。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3 解。** 这里 $c_2-c_1^2=-1/2-1/4=-3/4$，模为 $3/4=1-|c_1|^2$，所以恰取等。方向角可取 $\theta=\pi/2$，命题21.3 说明两个节点位于过实点 $1/2$ 的竖直直线与单位圆的交点，即
+$$
+ z_\pm=\frac12\pm\frac{\sqrt3}2\mathrm i .
+$$
+因为均值的虚部为零，两节点权重必须各为 $1/2$。核对一阶矩 $(z_++z_-)/2=1/2$；二阶矩为两节点平方实部的平均，即 $1/4-3/4=-1/2$。因此该分布符合两阶读数。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4 解。** 若 $c_1=c_2=0$ 且 $c_0=1$，则 $T_2=I_3$，严格正定。令 $\zeta=e^{2\pi\mathrm i/3}$，等权取节点 $1,\zeta,\zeta^2$，或等权取节点 $e^{\pi\mathrm i/3},e^{\pi\mathrm i/3}\zeta,e^{\pi\mathrm i/3}\zeta^2$。第一份测度的一阶和二阶矩分别为
+$$
+ \frac{1+\zeta+\zeta^2}3=0,\qquad
+ \frac{1+\zeta^2+\zeta^4}3=0.
+$$
+第二份的两阶矩仅分别多乘旋转因子 $e^{\pi\mathrm i/3}$、$e^{2\pi\mathrm i/3}$，仍为零。但节点集合不同，所以两份概率相位分布不同。正定性认证相容，并不认证唯一。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5 解。** 由联合圆盘约束和三角不等式，
+$$
+ |c_2|\le|c_2-c_1^2|+|c_1|^2
+       \le1-|c_1|^2+|c_1|^2=1 .
+$$
+但逆推不成立。例如 $c_1=1/2,c_2=-1$，两者的模均不超过一，而 $|c_2-c_1^2|=5/4>3/4$，违反 (21.4)。因此相对每一阶单独检查模值只是联合矩相容性的必要条件。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1 解。** 矩阵为
+$$
+ T_2=\begin{pmatrix}1&0&-1\\0&1&0\\-1&0&1\end{pmatrix}.
+$$
+它的本征值为 $0,1,2$，所以正半定、秩为二。此时 $T_{r-1}=I_2$，(22.3) 给 $(q_0,q_1)^T=(1,0)^T$，故 $Q(z)=z^2+1$ 的零点为 $\mathrm i,-\mathrm i$。权重之和为一，且一阶矩为 $\mathrm i(w_1-w_2)=0$，故各为 $1/2$。二阶矩核对为 $-1$。由定理22.2，这个概率相位分布唯一。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2 解。** 直接从节点的不同幂求和，得到
+$$
+ c_1=\frac14+\frac{\mathrm i}{4},\qquad
+ c_2=\frac12,\qquad
+ c_3=\frac14-\frac{\mathrm i}{4}.
+$$
+三个节点的首一消去多项式为
+$$
+ Q(z)=(z-1)(z-\mathrm i)(z+1)
+      =(z^2-1)(z-\mathrm i)
+      =z^3-\mathrm i z^2-z+\mathrm i .
+$$
+三节点正权且互异，所以取 $N=3$ 时 $T_3$ 的秩为三，小于矩阵维数四。给定零阶到三阶矩即可以按照定理22.2 唯一反演出这个相位分布；其任何另一份实现也必须集中在 $Q$ 的零点上，并具有同样的三项权重。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3 解。** 假定 $N\ge1$。由定理21.1，秩一时至少存在一个至多单节点的实现，而总质量为一迫使它恰为 $\delta_z$，$|z|=1$。所以 $c_1=z$、$c_k=z^k=c_1^k$，且由定理22.2 实现唯一。$|c_1|=1$ 是必须得到的性质，不需要再作为独立假设；也可以从 $T_1$ 作为 $T_N$ 的主子矩阵具有秩一看出，$\det T_1=1-|c_1|^2=0$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4 解。** 由 $N^2\varepsilon^2/2=16\cdot10^{-4}/2$，得
+$$
+ \max_{0\le k\le4}|\cos(k\varepsilon)-1|\le0.0008 .
+$$
+两节点分布有两个互异单位圆节点和正权，故 $\operatorname{rank}T_4=2$；单点分布有 $\operatorname{rank}T_4=1$。如果观测每阶矩允许至少 $0.0008$ 的绝对误差，则单点分布和该两节点准确矩数据的每阶差都在误差范围内，因此在没有其他约束时不能排除单点模型。这说明精确秩判断和带噪数据的节点数辨识属于不同问题。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5 解。** 因 $e^{2\mathrm i\omega}$ 的周期为 $\pi$，两份非负频率上的概率谱测度可取
+$$
+ \mu_A=\tfrac12\delta_0+\tfrac12\delta_{\pi/2},
+ \qquad
+ \mu_B=\tfrac12\delta_{\pi}+\tfrac12\delta_{3\pi/2}.
+$$
+它们映射到单位圆上都得到 $\tfrac12\delta_1+\tfrac12\delta_{-1}$，所以所有整数阶相位矩共同满足 $c_{2j}=1,c_{2j+1}=0$。频率谱本身却不同。若预先约束频率位于半开区间 $[0,\pi)$，则相位映射在这一区间内一一对应，此时 $1$ 的唯一原像为零，$-1$ 的唯一原像为 $\pi/2$，只能恢复 $\mu_A$。
+
+</div>

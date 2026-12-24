@@ -819,3 +819,335 @@ $$
 另一方面，在 (17.1) 中可以取 $u=0,v=c$，因 $|a|=1$，有 $M=ac$；(17.3) 再乘中间类次数的符号 $(-1)^1$，恰得到 $-s[ac]$。因此转移后的三元运算保留了普通上同调乘法在这两对相邻输入上都读不出的信息。
 
 </div>
+
+## 第十八章
+
+[返回章末习题](18_poisson_operad_and_partition_normal_forms.md#习题)
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+三个单点块给 $abc$，没有括号。任选一个二点块给 $\{a,b\}c,\ \{a,c\}b,\ \{b,c\}a$，各一个括号。三点成一块，最后输入固定为 $c$，得到 $\{a,\{b,c\}\}$ 与 $\{b,\{a,c\}\}$，各两个括号。没有其他分割或块内排列，共六项。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+对第一式在两个变量各用一次导子规则，得到 $bd\{a,c\}+bc\{a,d\}+ad\{b,c\}+ac\{b,d\}$。每项的二点块已让较大标签在末端。对第二式，先写 $\{a,b\}\{c,d\}+c\{\{a,b\},d\}$，第二项内用 Jacobi 得 $\{\{a,b\},d\}=\{a,\{b,d\}\}-\{b,\{a,d\}\}$，两个新括号以 $d$ 结尾。因此正规展开是 $\{a,b\}\{c,d\}+c\{a,\{b,d\}\}-c\{b,\{a,d\}\}$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+块型 $1+1+1+1$ 给唯一零括号项；$2+1+1$ 选一对，有 $\binom42=6$ 个一括号项。$2+2$ 有三种分成两对的方式，每种一项；$3+1$ 有四种单点选择，每组三点给 $2!$ 项，因此二括号共 $3+8=11$。单一四点块给 $3!=6$ 个三括号项。合计 $1+6+11+6=24$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+唯一可能贡献是从左挑 $u$ 右挑 $v$ 或反过来。前者有 $ad$ 对、代为 $v$，后者有 $bc$ 对、代为 $-v$，所以当 $a+c\ge1$ 时得 $(ad-bc)u^{a+c-1}v^{b+d}$；当 $a=c=0$ 时两个函数只含 $v$，括号为零。若 $f$ 在中心，先由 $\{u,f\}=v\partial_v f=0$ 得 $f$ 与 $v$ 无关，再由 $\{v,f\}=-v\partial_u f=0$ 得 $f$ 是常数。这里用多项式环无零因子且底域特征零。反之常数的括号均为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+标准括号满足双导子与反对称性；其 Jacobi 循环和是命题 18.1 验证过的三导子，只需在 $p,q$ 上检查，此时内部一次括号只可能为 $0,\pm1$，外部括号均零，故它确是 Poisson 括号。由自由映射，$\{u,v\}$ 的像为 $1$，因而题式像为 $\{pq,p\}=p\{q,p\}=-p$。自由代数中 $\{u,v\}$ 是普通括号元素，不必也未规定它等于单位；这次求值碰巧把它送到了目标环的常数 $1$，目标并未要求映射保一。
+
+</div>
+
+## 第十九章
+
+[返回章末习题](19_commutator_filtration_and_poisson_rees_operad.md#习题)
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+沿 $zyx\to yzx\to yxz\to xyz$ 每次换一个相邻对，三个差分别为 $[z,y]_{\mathrm a}x,\ y[z,x]_{\mathrm a},\ [y,x]_{\mathrm a}z$。相加是原差，每项属于 $D^1$。在第一层，乘积已可交换，取 (19.1) 的逆得到 $x\{z,y\}+y\{z,x\}+z\{y,x\}$。若要升序块内基，可把三个括号分别反向并加负号。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+原式有一层交换子，插入的式子也有一层，故得 $[ab,[u,v]_{\mathrm a}]_{\mathrm a}\in D^2$。按交换子的 Leibniz 展开是 $a[b,[u,v]_{\mathrm a}]_{\mathrm a}+[a,[u,v]_{\mathrm a}]_{\mathrm a}b$。在第二层翻成 $a\{b,\{u,v\}\}+b\{a,\{u,v\}\}$，分别是三点块与单点块的积。按 $a<b<u<v$ 取序时，两个三点块已把最大标签 $v$ 放在末端，都是选定的基元。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+前章得四元各商维数依次为 $1,6,11,6$。从最深层起累加，$D^4=0$，$\dim D^3=6$、$\dim D^2=17$、$\dim D^1=23$、$\dim D^0=24$。原空间内不同写法可以互换，例如在二元中 $[x,y]_{\mathrm a}=xy-yx$，左边恰一个交换子，右边是只用普通乘积的表达式之差。因此按节点数得到的原空间张成可能相交，天然分次在取了 $D^q/D^{q+1}$ 后才出现。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+换位送 $m$ 到 $m-h\beta$，送 $\beta$ 到 $-\beta$，按列坐标的矩阵为 $\begin{pmatrix}1&0\\-h&-1\end{pmatrix}$。在 $h=0$ 时是 $\operatorname{diag}(1,-1)$，分别是交换乘积、反对称括号。在 $h=1$ 时取值给 $(xy,xy-yx)$，它们是结合二元词的另一组基；换位作用仍为矩阵的专化，等价于把两个结合词 $xy,yx$ 互换。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+结合词基为 $xy,yx$，故非零交换二元运算一定形如 $m(x,y)=c(xy+yx)$，其中 $c\ne0$。它的结合差为 $m(m(x,y),z)-m(x,m(y,z))=c^2(yxz+zxy-xzy-yzx)$。四个不同词线性无关，且各系数非零，故不满足结合律。若有对称 Operad 同构，它必把 Poisson 的非零交换结合乘积送到这样的非零交换结合乘积，矛盾。因此逐元数相等或关联分次同构都不是原 Operad 的同构。
+
+</div>
+
+## 第二十章　根树嫁接与自由 pre-Lie
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+令 $r_3$ 为三顶点链，$f_3$ 为根有两个叶子的三顶点树。将 $p$ 接在 $q$ 的根上得 $f_3$，接在叶上得 $r_3$，故 $p\triangleright q=f_3+r_3$。而 $q$ 接到单点 $p$ 只有一种位置，给 $r_3$，所以 $q\triangleright p=r_3$。交换相减得到 $[p,q]=f_3$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+$(x\triangleright y)\triangleright z$ 只有一条链：根 $z$，孩子 $y$，其孩子 $x$。而 $x\triangleright(y\triangleright z)$ 有两项，第一项是同一条链（$x$ 接在 $y$ 上），第二项是根 $z$ 各接一个孩子 $x,y$ 的分叉树（$x$ 接在 $z$ 上）。因此 $A(x,y,z)$ 等于负的后一棵树。由于两孩子无先后顺序，交换 $x,y$ 不改变这棵树，结论成立。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+结合性给 $M_2(x,y;z)=y(xz)-(yx)z=0$；这里两种写法只是先算内部还是先算左乘。若 $M_j=0$ 对某个 $j\ge2$ 成立，则 (20.3) 的每一项都含该零运算，故 $M_{j+1}=0$。递归求值时，任何有至少两个孩子的顶点都通过某个 $M_j$、$j\ge2$ 求值，得到零；其祖先的多线性求值将零逐层传到根，因此整棵树映为零。不分叉链只使用 $M_1(x;z)=x\triangleright z=xz$，其求值是各顶点赋值按从叶到根顺序相乘。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+三元结合差为 $(fg')h'-f(gh')'=-fgh''$，它对 $f,g$ 对称，因此是左 pre-Lie 乘法。主张 $M_j(f_1,\dots,f_j;g)=(\prod_i f_i)g^{(j)}$。由 $j=0$ 开始归纳，把右式代入 (20.3)，额外左乘给 $f(\prod_i f_i)'g^{(j)}+f(\prod_i f_i)g^{(j+1)}$，而所减的 $j$ 个项恰好是前部分按乘积法则拆开的项。所以只剩后一项，归纳成立。题中两个孩子都是单点，故值为 $s\cdot s^2\,(s^3)''=6s^4$。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+三顶点只有链与根接两叶。四顶点按根的孩子数分：一孩子时下方可接三顶点的链或两叶树，共两种；二孩子时只能一个单叶加一条二顶点链，一种；三孩子时全为单叶，一种。因此总共四种。对 $p\triangleright f$，接在根得到根接三叶的树；接在任一已有叶上都得到根有两个孩子（一单叶、一二顶点链）的同构类型，故后者系数二。在特征二时双重项消失，只剩三叶树。这正说明嫁接必须保留位置重数，不能随意按同构类去重。
+
+</div>
+
+## 第二十一章　根树 operad 的替换与计数
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+每个结果根为 $r$、保留 $s\to r$。另外两条边 $a,b$ 的父顶点各可独立取 $r$ 或 $s$，四种组合为 $(r,r),(r,s),(s,r),(s,s)$（这里第一分量是 $a$ 的父，第二分量是 $b$ 的父）。在标号数据中可以直接回读这两个父顶点，所以四棵树彼此不同。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+先内部替换时，旧孩子 $t$ 任选接到 $h_0$ 或 $h_1$，有二种；最终内部树有三个顶点，外部两个叶各任选一个作父顶点，有 $3^2$ 种，共 $2\cdot3^2=18$ 项。先外部替换时，若两个叶中有 $k$ 个接到 $w$（其余接 $t$），有 $\binom2k$ 种选择；替换 $w$ 时，这 $k$ 个叶连同原来的 $t$ 共 $k+1$ 个孩子，各有二种新位置。因此总数 $\sum_{k=0}^2\binom2k2^{k+1}=2(1+2)^2=18$。每一最终标号树可回读 $t$ 的父顶点以及 $a,b$ 的最终父顶点，这与两过程的一一对应完全一致。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+记 $C_{xy}$ 为根 $z$、边 $x\to y,y\to z$ 的链，$C_{yx}$ 为根 $z$、边 $y\to x,x\to z$ 的链，$F$ 为根 $z$、边 $x\to z,y\to z$ 的分叉。替换规则给四个括号词依次为 $C_{xy}$、$C_{xy}+F$、$C_{yx}$、$C_{yx}+F$。代入 (21.1) 所带的正负号得 $C_{xy}-(C_{xy}+F)-C_{yx}+(C_{yx}+F)=0$。两条链由内部接入产生，两个相同分叉因孩子无序而相消。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+开始最小叶是一，记录邻点三并删去一；接着最小叶是二，再记录三；此时余链为 $3-4-5$，删最小叶三并记录四。故码为 $(3,3,4)$，根标签四单独保存。解码时第一次未出现在剩余码中的最小标签是一，连 $1-3$；第二次为二，连 $2-3$；码只剩四时最小缺失标签三，连 $3-4$；最后连 $4-5$，恢复原边集。另指定根四即恢复原根树。维数依式 (21.2) 前的计数结论为 $4^3=64,5^4=625,6^5=7776$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+码长为三，若根有 $j$ 个孩子，标签一出现 $j-1$ 次。其余位置可任选其他四个标签。所以四类数依次是 $4^3=64$、$\binom31 4^2=48$、$\binom32 4=12$、$\binom33=1$。合计 $64+48+12+1=125$，恰等于任意普通五标签树数 $5^3$；根已固定故没有再乘五。如让根也变化，数量为 $625$，与五元 operad 维数吻合。
+
+</div>
+
+## 第二十二章　把结合乘法分成左右两半，为什么自由对象变成平面二叉树
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+由 $Y=\mid\vee\mid$，$L=Y\vee\mid$，$R=\mid\vee Y$，分别代入左右递推：
+$$
+Y\prec L=\mid\vee L=C,\qquad
+Y\succ L=(Y*Y)\vee\mid=P+Q,
+$$
+$$
+Y\prec R=\mid\vee R=D,\qquad
+Y\succ R=(Y*\mid)\vee Y=B.
+$$
+因 $Y*Y=L+R$，求和得到 $Y*(Y*Y)=P+Q+B+C+D$。和正文通过另一种括号计算的五棵树一致。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+第一条左边为 $(Y\prec Y)\prec Y=R\prec Y=C+D$；右边 $Y\prec(Y*Y)=Y\prec(L+R)=C+D$。第二条左边 $(Y\succ Y)\prec Y=L\prec Y=B$，右边 $Y\succ(Y\prec Y)=Y\succ R=B$。第三条左边 $(Y*Y)\succ Y=(L+R)\succ Y=P+Q$，右边 $Y\succ(Y\succ Y)=Y\succ L=P+Q$。这三个核对分别保留了左右树贡献，比仅核对两个总和相等提供更多关系信息。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+可直接读出每棵树：
+$$
+P=(Y\succ Y)\succ Y,\qquad
+Q=(Y\prec Y)\succ Y,\qquad
+B=(Y\succ Y)\prec Y,
+$$
+$$
+C=Y\prec(Y\succ Y),\qquad
+D=Y\prec(Y\prec Y).
+$$
+逐项用（22.3）核对：前两式分别是 $L\vee\mid$、$R\vee\mid$，第三式是 $Y\vee Y$，后两式是 $\mid\vee L$、$\mid\vee R$。因此五棵基树都被实际的三输入运算表达式生成。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+因为 $a\prec b=ab$、$a\succ b=0$，$a*b=ab$，所以第一条退化为普通结合律，第二、第三条两边都是零，三个关系成立。指定自由生成元到 $1\in k$。由上一题的表达式，$P,Q,B,C$ 各含有一个 $\succ$，在这个目标代数中该运算恒为零，所以它们的像都是零。$D=Y\prec(Y\prec Y)$ 的像为 $1(1\cdot1)=1$。例如 $P$ 是非零基树而其像为零，因此自由泛性质给出唯一同态，并未承诺此同态单射。这里目标代数中的元素一应与自由构造中外添的形式单位区分开来。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+从 $c_0=1$ 出发，
+$$
+\begin{aligned}
+c_1&=1,\\
+c_2&=1+1=2,\\
+c_3&=2+1+2=5,\\
+c_4&=5+2+2+5=14,\\
+c_5&=14+5+4+5+14=42.
+\end{aligned}
+$$
+五次树的根占一个内部顶点，若左子树有两个内部点，右子树也有两个，所以组合数为 $c_2c_2=4$。每个五次树有五个带标签的内部顶点，可以各自独立选三种，因此总数为 $42\cdot3^5=10206$。这一计数保留左右次序，不除以任何根树自同构数。
+
+</div>
+
+## 第二十三章　洗牌与积分中的左右乘法，怎样产生 pre-Lie 结构
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+保持原位置的编号，在长四的结果里选第一词 $ab$ 所占的两个位置。若选 $(1,2),(1,3),(1,4)$，分别得到 $abac,aabc,aacb$。这三项的首字母来自第一词，故
+$$
+ab\prec ac=abac+aabc+aacb.
+$$
+另三种位置 $(2,3),(2,4),(3,4)$ 分别给 $aabc,aacb,acab$，首字母来自第二词，故
+$$
+ab\succ ac=aabc+aacb+acab.
+$$
+总和为 $abac+2aabc+2aacb+acab$，同名 $a$ 忘掉来源后仍保留系数二。六个带来源的选择与 $\binom42=6$ 一致。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+$R(t^q)=t^{q+1}/(q+1)$。先算 $f\prec g=t^2/2$，再算
+$$
+(f\prec g)\prec h=(t^2/2)(t^3/3)=t^5/6.
+$$
+另一方面 $g*h=gR(h)+R(g)h=t^4/3+t^4/2=5t^4/6$。所以
+$$
+f\prec(g*h)=R(5t^4/6)=t^5/6 .
+$$
+二者直接相等，核对了三条关系中的第一条。积分的分母既反映了原次数，也反映求积累次，因此不能将 $\prec$ 当成普通乘法。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+交换性使 $a\succ b=R(a)b=bR(a)=b\prec a$。因此（23.5）给 $a\triangleright b=a\succ b-b\prec a=0$。总乘法却是 $a*b=aR(b)+R(a)b$，两项相加而非相消。例如取实多项式积分算子，$f=1,g=t$ 时 $f*g=t^2/2+t^2=3t^2/2$，显然非零。这区分了由同一对半运算得到的总结合结构与诱导 pre-Lie 结构。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+$R(B)=tE_{12}$、$R(C)=tE_{21}$，矩阵乘法给 $E_{12}E_{21}=E_{11}$、$E_{21}E_{12}=E_{22}$。由（23.7），
+$$
+B\triangleright C=t(E_{11}-E_{22}),\qquad
+C\triangleright B=t(E_{22}-E_{11}).
+$$
+而由（23.3），$B*C=2tE_{11}$、$C*B=2tE_{22}$，所以
+$$
+B*C-C*B=2t(E_{11}-E_{22})
+=B\triangleright C-C\triangleright B.
+$$
+此例保留了矩阵相乘的顺序，因而不同于上一题的交换代数。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+先有 $Y\triangleright Y=L-R$。利用前章已算的六种低次乘法，
+$$
+L\triangleright Y=P-C,\qquad R\triangleright Y=Q-D.
+$$
+故 $(Y\triangleright Y)\triangleright Y=P-Q-C+D$。反方向，
+$$
+Y\triangleright L=P+Q-B,\qquad
+Y\triangleright R=B-C-D,
+$$
+从而 $Y\triangleright(Y\triangleright Y)=P+Q-2B+C+D$。两者之差为 $2(B-Q-C)$。在特征不为二的域上，$B,Q,C$ 是不同基树，故差非零；特征二时此特定差变为零。左 pre-Lie 关系只要求结合差关于前两个输入对称，在本题前两输入就是同一个 $Y$，该关系没有要求结合差为零。因此不结合的计算与定理 23.4 并不冲突。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** $f$ 元数二、移动次数一，$g$ 元数三、移动次数二，所以 $f\circ g=f\circ_0g+f\circ_1g$，两项指数分别为零和二；所得元数四、移动次数三。零元 $a$ 移动次数 $-1$，故 $g\circ a=g\circ_0a-g\circ_1a+g\circ_2a$，从原三输入中用固定元素占一个位置，剩元数二、移动次数一。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 零次上链 $a$ 闭合就是 $xa-ax=0$ 对所有 $x$，没有负次边界，所以为中心。一次上链 $D$ 闭合等价于 $xD(y)-D(xy)+D(x)y=0$，即 Leibniz 规则；零次边界 $x\mapsto xa-ax$ 是内导子的负号版本，生成同一子空间。若 $D,E$ 都是导子，展开 $D(E(xy))-E(D(xy))$：混合的 $D(x)E(y)$ 和 $E(x)D(y)$ 两对项相消，剩下 $[D,E](x)y+x[D,E](y)$，故普通交换子仍是导子。这与移动次数零的分次括号一致。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** $\nu$ 的移动次数一，故 $[\nu,\nu]=2(\nu\circ_0\nu-\nu\circ_1\nu)$，在 $(x,y,z)$ 处等于 $2(\nu(\nu(x,y),z)-\nu(x,\nu(y,z)))$。特征零时二可逆，括号为零恰等价结合。若特征二，该反对称化对自身永远是零，哪怕结合差非零；因此只根据这个括号方程不能推出结合律，而 $\nu\circ\nu=0$ 仍然是结合律的直接表达。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** $(bh)(1,1)=0$；$(bh)(1,x)=h(x)-h(x)+h(1)x=0$，$(bh)(x,1)$ 同为零；$(bh)(x,x)=2x$，所以换基后 $x\cdot'_s x=2s x$。也可直接算 $T(x)=x+s$，其原乘积为 $2sx$，再用 $T^{-1}(x)=x-s$，因 $s^2=0$ 结果仍为 $2sx$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 二次系数为 $[\mu,g]+f\circ f$，故 $dg=-f\circ f$，亦即 $bg=f\circ f=\tfrac12[f,f]$（$g$ 的通常次数二，$b=-d$）。由于 $df=0$，由 (24.5) $d[f,f]=0$，故通常三次微分也为零。对该 $f$，其值总是标量乘单位 $1$，且任意含 $1$ 的参数使 $f$ 为零，所以两项 $f(f(a,b),c)$、$f(a,f(b,c))$ 都为零，$[f,f]=0$。因而 $g=0$ 已满足二次结合方程。这只表明所给具体 $f$ 的二次障碍消失；一般闭上链能否延长取决于所给闭三次上链是否为边界。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 一次运算只可插入一次，所以 $D\circ E=DE$。由 Leibniz 规则，
+$$
+ DE(ab)=DE(a)b+E(a)D(b)+D(a)E(b)+aDE(b).
+$$
+代入 $b(DE)(a,b)=aDE(b)-DE(ab)+DE(a)b$，得 $b(DE)=-(D\smile E+E\smile D)$。二者为闭一次上链，移动次数皆零，通常次数皆一；$(-1)^{m(n-1)}=1$、$(-1)^{mn}=-1$，并且 $d=b$ 对一次上链，故与 (25.3) 完全一致。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 在 $a\otimes b\otimes c\in B_1$ 上，$\partial_1$ 给 $ab\otimes c-a\otimes bc$，增广后得 $(ab)c-a(bc)=0$。而 $\partial_2s_1(a\otimes b\otimes c)$ 给
+$$
+ a\otimes b\otimes c-1\otimes ab\otimes c+1\otimes a\otimes bc,
+$$
+$s_0\partial_1$ 正好给 $1\otimes ab\otimes c-1\otimes a\otimes bc$，和为原张量。次数二的微分平方也可在 $a\otimes b\otimes c\otimes d$ 上逐项看出：$\partial_2$ 先给 $ab\otimes c\otimes d-a\otimes bc\otimes d+a\otimes b\otimes cd$，再施 $\partial_1$ 的六项按 $(ab)c=a(bc)$、$(bc)d=b(cd)$ 和同一 $ab\otimes cd$ 分别成对抵消。对中间单位，只有两条相邻乘积可能去掉它，且分别是乘单位到左边与到右边，输出相同、符号相反；其余乘积保留中间单位，故子空间在微分下闭合，商复形的微分确实良定义。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** $HH^0$ 的基是 $1,\xi$（原元素 $1,x$）；$HH^1,HH^2,HH^3$ 分别以 $u,v,uv$ 为基。其正规化代表在唯一的非单位输入元组 $(x),(x,x),(x,x,x)$ 上依次值为 $x,1,x$，其他含单位的输入为零。令正规化一次上链 $h(x)=1/2,h(1)=0$，则 $(bh)(x,x)=xh(x)+h(x)x=x$，与 $\xi\smile v$ 在唯一非单位输入上的值相同；两者正规化，故全上链相等。如此明确给出 $\xi v=0$ 的边界见证。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** $u$ 移动次数零、$v$ 移动次数一。$u\circ v$ 在 $(x,x)$ 处为 $u(1)=0$；$v\circ u$ 两个槽的符号皆正，值为 $v(x,x)+v(x,x)=2$，且其他含单位输入为零，所以 $[u,v]=-2v$，通常次数二。$\xi$ 的代表为零元 $x$，无可代入槽，$[u,\xi]=u(x)=x=\xi$，通常次数零。$[v,v]=2v\circ v$，在两个插入位置中 $v$ 内部的输出均是单位的倍数，外部正规化 $v$ 随即为零，故 $[v,v]=0$，通常次数三。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 正规化子复形的比较证明未使用特征零，式 (25.5) 也直接来自通常微分。当 $2=0$，所有正规化微分均为零，所以每一非负次数的上同调都是二维的 $A$，而不是奇数次 $kx$、偶数次 $A/kx$。令 $z$ 为正规化一次上链在 $x$ 处值为 $1$ 的类，杯积给 $z^m(x,\ldots,x)=1$，$xz^m$ 取值 $x$；两者在每次独立，乘积就是系数代数的乘法。因此环为 $k[\xi,z]/(\xi^2)$，次数分别为零、一。这里 $z^2$ 非零，分次交换符号在特征二下本来就是正号，不能用特征零时除以二的论证强迫它消失。
+
+</div>

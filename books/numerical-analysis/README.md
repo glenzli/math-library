@@ -24,6 +24,83 @@
 16. [二次驻相、Fresnel 拟合与误差边界](16_stationary_phase_and_fresnel_fitted_quadrature.md)
 17. [每个方向都能细分，为什么不必把所有方向同时细分](17_smolyak_sparse_grids_and_mixed_error.md)
 18. [只有某几条轴难算，怎样把采样预算留给它们](18_anisotropic_sparse_grids_and_budget_rates.md)
+19. [自适应 Simpson：两次答案很近，什么时候才能停](19_certified_adaptive_simpson_and_error_indicators.md)
+20. [只取有限个样点，积分误差能小到什么程度](20_quadrature_information_bounds_and_lipschitz_minimax.md)
+21. [加法树、舍入路径与加权深度](21_summation_tree_rounding_and_weighted_depth.md)
+22. [FastTwoSum 的精确尾差与补偿树](22_error_free_two_sum_and_compensated_trees.md)
+
+23. [余弦节点上的正权求积](23_clenshaw_curtis_positive_weights_and_chebyshev_aliases.md)
+24. [Clenshaw–Curtis 的混叠误差和嵌套诊断](24_clenshaw_curtis_alias_error_rates_and_nested_diagnostics.md)
+
+25. [Gauss–Radau、Lobatto 与有符号余项](25_gauss_radau_lobatto_and_signed_remainders.md)
+26. [Gauss–Kronrod 嵌套、节点外逸与误差诊断](26_gauss_kronrod_nesting_and_node_escape.md)
+
+27. [差商的分母趋于零时，如何读出真正的导数信息](27_hermite_genocchi_divided_differences_and_confluence.md)
+28. [一个求积公式究竟有多坏：Peano 核与锐导数误差](28_peano_kernels_and_sharp_derivative_error_bounds.md)
+
+29. [任意节点差分的矩条件，以及误差首项何时自动消失](29_arbitrary_node_derivative_weights_and_superconvergence.md)
+30. [有界噪声下的中心差分：不仅有上界，而且有精确下界](30_noisy_central_differences_and_sharp_minimax_steps.md)
+
+31. [割线法为何超线性，试位法为何会卡在一端](31_secant_convergence_and_false_position_stagnation.md)
+32. [逆插值提出试点，二分预算守住最坏情形](32_inverse_interpolation_and_certified_bisection_budgets.md)
+
+33. [用三个迭代值消去线性误差：Aitken 加速](33_aitken_differences_and_perturbation_guards.md)
+34. [Steffensen：不求导数的局部二阶校正](34_steffensen_derivative_free_steps_and_inexact_values.md)
+
+35. [重根附近：Newton 的误差为何只线性下降](35_multiple_root_newton_corrections_and_perturbation.md)
+36. [Halley 步：三阶局部修正与分母保护](36_halley_cubic_error_and_safeguarded_steps.md)
+37. [区间 Newton：抓住所有根，再证明其中一定有根](37_interval_newton_and_certified_scalar_roots.md)
+38. [残差小还不够：用收缩证明非线性方程组有解](38_residual_contraction_certificates_for_nonlinear_systems.md)
+39. [当正向递推偏离目标，反着算为什么能找回小解](39_recessive_recurrences_and_miller_backward_normalization.md)
+40. [只递推 Bessel 函数的正比值：怎样给连分式加上证书](40_positive_bessel_ratios_and_certified_continued_fractions.md)
+41. [Horner 求值很稳定，为什么仍会丢掉相对精度](41_horner_rounding_and_polynomial_conditioning.md)
+42. [区间 Horner 为什么会变宽，又怎样认证多项式的符号](42_interval_polynomial_evaluation_and_certified_signs.md)
+43. [Padé 逼近：系数匹配、缺失与误差证书](43_pade_coefficient_matching_and_residual_certificates.md)
+44. [Stieltjes 型 Padé 逼近与 Gauss–Radau 夹逼](44_stieltjes_pade_and_gauss_radau_bounds.md)
+45. [Floater–Hormann 有理插值：为什么实轴上没有极点](45_floater_hormann_partial_fractions_and_real_pole_exclusion.md)
+46. [无极点之后：插值误差、对数条件数和求值检查](46_floater_hormann_error_and_logarithmic_conditioning.md)
+47. [Sturm 链：不求出根也能精确数出实根](47_sturm_sequences_and_exact_real_root_counts.md)
+48. [Bernstein–Descartes 隔离：分割区间时怎样更新根证书](48_bernstein_descartes_subdivision_for_real_roots.md)
+49. [无误差乘积分解与补偿 Horner](49_error_free_products_and_compensated_horner.md)
+50. [Horner 的运行时证书：什么时候可以确认舍入](50_horner_dynamic_error_and_rounding_certificates.md)
+51. [第五十一章　复步长求导与分量舍入误差](51_complex_step_differentiation_and_roundoff_models.md)
+52. [第五十二章　圆周取样提取 Taylor 系数与混叠界](52_cauchy_coefficient_sampling_aliasing_and_radius.md)
+53. [第五十三章　Clenshaw 递推与 Chebyshev 系数残差](53_clenshaw_evaluation_and_chebyshev_residuals.md)
+54. [第五十四章　Reinsch 的端点递推与残差过滤](54_reinsch_near_endpoint_recursions_and_error_filters.md)
+55. [第五十五章　凸函数求积的中点、梯形与割线证书](55_convex_quadrature_midpoint_trapezoid_and_slope_certificates.md)
+56. [第五十六章　凸数据的支持线包络与最优积分区间](56_convex_sample_envelopes_and_optimal_integral_bounds.md)
+57. [第五十七章　Rouché 圆盘证书与复根聚簇](57_rouche_taylor_disk_certificates_and_root_clusters.md)
+58. [第五十八章　Weierstrass 残差圆盘与连通根簇的计数](58_weierstrass_residual_disks_and_component_root_counts.md)
+59. [第五十九章　Durand–Kerner 同步多项式根迭代](59_durand_kerner_simultaneous_root_refinement.md)
+60. [第六十章　Aberth–Ehrlich 迭代的相互校正与三阶收敛](60_aberth_ehrlich_cubic_root_refinement.md)
+61. [第六十一章　线性方程组的分量后向误差证书](61_componentwise_backward_error_for_linear_systems.md)
+62. [第六十二章　迭代修正的收缩证书与残差精度](62_iterative_refinement_contraction_and_residual_accuracy.md)
+63. [第六十三章　Skeel 分量条件数与行尺度不变性](63_skeel_componentwise_condition_numbers_and_scaling.md)
+64. [第六十四章　加权最大范数下的收缩与向量误差包围](64_weighted_max_norm_contraction_and_vector_error_bounds.md)
+65. [第六十五章　区间线性系统的残差包围与统一可逆性](65_interval_linear_systems_and_residual_inclusions.md)
+66. [第六十六章　非线性 Krawczyk 箱与半径多项式证书](66_nonlinear_krawczyk_boxes_and_radius_certificates.md)
+67. [第六十七章　Poincaré–Miranda 面符号证书与多变量零点存在性](67_poincare_miranda_face_sign_existence_certificates.md)
+68. [第六十八章　区间排除与紧域内全部零点的有限覆盖证书](68_interval_exclusion_and_finite_global_root_covers.md)
+69. [第六十九章　区间分支定界与全局最小值的有限误差证书](69_interval_branch_and_bound_global_minimum_certificates.md)
+70. [第七十章　箱约束最小化的面梯度、Hessian 与唯一性证书](70_box_constrained_gradient_faces_and_hessian_minimum_certificates.md)
+71. [第七十一章　约束最小化的对偶下界与残差认证](71_constrained_minimization_dual_lower_bounds_and_residual_certificates.md)
+72. [第七十二章　活动集 KKT 方程与切向 Hessian 验证](72_active_set_kkt_systems_and_tangent_hessian_validation.md)
+73. [第七十三章　投影梯度的全局收缩与后验残差证书](73_projected_gradient_contraction_and_residual_certificates.md)
+74. [第七十四章　箱约束投影梯度的有限活动集识别](74_box_projected_gradient_finite_active_identification.md)
+75. [第七十五章　复合凸优化的近端梯度、残差与收敛率](75_proximal_gradient_composite_certificates_and_rates.md)
+76. [第七十六章　加速近端梯度 FISTA 的势函数与二次收敛阶](76_accelerated_proximal_gradient_fista_potential.md)
+77. [第七十七章　单调加速近端梯度的接受点与势函数](77_monotone_fista_accepted_iterates_and_potential.md)
+78. [第七十八章　二次增长下的周期重启加速与后验残差证书](78_restarted_acceleration_quadratic_growth_and_residual_certificates.md)
+79. [第七十九章　近端梯度的局部二次上界检验与回溯步长](79_proximal_gradient_backtracking_local_majorization.md)
+80. [第八十章　可变步长单调加速近端梯度的加权势函数](80_variable_step_monotone_acceleration_weighted_potential.md)
+81. [第八十一章 不精确近端梯度的次梯度残差与误差预算](81_inexact_proximal_gradient_subgradient_and_error_budget.md)
+82. [第八十二章 不精确变步长加速的扰动势函数](82_inexact_variable_step_acceleration_perturbed_potential.md)
+83. [第八十三章 原对偶混合梯度的度量近端点与间隙界](83_primal_dual_hybrid_gradient_metric_prox_and_gap.md)
+84. [第八十四章 Douglas–Rachford 分裂：反射近端算子与残差收敛](84_douglas_rachford_splitting_firm_nonexpansive_and_residual.md)
+85. [第八十五章 一致性 ADMM、对偶 Douglas–Rachford 等价与残差](85_consensus_admm_dual_douglas_rachford_and_residuals.md)
+86. [第八十六章 ADMM 的遍历鞍点差、可行性与目标误差证书](86_admm_ergodic_saddle_gap_and_feasibility_certificates.md)
+87. [第八十七章 Korpelevich 额外梯度法、单调变分不等式及遍历差](87_korpelevich_extragradient_monotone_vi_gap_and_rates.md)
+88. [第八十八章 Tseng 前向–后向–前向法及单调复合包含](88_tseng_forward_backward_forward_monotone_composite_inclusions.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -40,3 +117,75 @@
 5. 可复现实验与前沿科学计算
 
 第十七章由嵌套梯形层差推导 Smolyak 的误差与出生节点数，第十八章把各轴混合光滑阶转成加权截断和采样预算界。
+
+第十九章把自适应 Simpson 的差值诊断与有导数界的误差证书分开；第二十章给出确定性积分采样的精确 Lipschitz 最坏误差及光滑类下界。
+
+第二十一章沿求和树量出逐项舍入，区分误差与输入相消；第二十二章用精确尾差保存局部损失，并给出平衡补偿树的二阶舍入界。
+
+第二十三章用离散余弦变换建立 Clenshaw–Curtis 正权和频率折回；第二十四章从系数衰减得到误差率，并指出嵌套差值不能单独当作误差证书。
+
+第二十五章以改权正交和 Hermite 余项构造 Radau、Lobatto 的正权、精确次数及有方向的误差；第二十六章从嵌套正交方程算出 Gauss–Kronrod 小公式，并以正权测度的节点外逸区分嵌套设计与误差证书。
+
+第二十七章以 Hermite–Genocchi 单纯形导数积分统一差商的合流、Hermite 插值、节点稳定性和带重数余项。
+
+第二十八章从 Taylor 积分证明一般 Peano 核表示与导数半范数锐误差，比较符号固定和变号的求积核。
+
+第二十九章推导任意节点差分的矩系统、节点多项式超收敛条件与对称消去；第三十章建立含确定性有界噪声的一阶两点、二阶三点差分精确 minimax 误差和最优步长。
+
+第三十一章用两步误差式推得割线法的黄金比例阶，并解释试位法端点冻结；第三十二章把逆插值试点限制在预算允许的范围内，证明只有连续递增假设时二分的最坏求值界。
+
+第三十三章推导 Aitken 变换的几何误差消去和带噪分母证书；第三十四章用割线误差解释 Steffensen 校正的局部二阶、特定尺度的三阶首项及不精确求值的限制。
+
+第三十五章比较重根 Newton 的两种校正及根对函数扰动的敏感度；第三十六章推导 Halley 的三阶首项，并用分母检查和异号夹逼分开全局保证。
+
+第三十七章用区间 Newton 同时认证标量根和缩小包围；第三十八章由预条件残差、导数包围与收缩证明方程组的局部存在唯一性。
+
+第三十九章分析最小解的递推方向和 Miller 反推归一；第四十章用修正 Bessel 相邻阶正比值给连分式提供区间证书。
+
+第四十一章将 Horner 舍入归到系数扰动并区分两个条件数；第四十二章证明区间 Horner 的线性宽度界，再用中心和重写认证符号。
+
+第四十三章将 Padé 匹配化为系数方程并划清残差证书的适用范围；第四十四章用正矩构造 Gaussian 与含零端点的 Radau 界，给出有理估计的误差方向。
+
+第四十五章由三段符号与部分分式得到 Floater–Hormann 的无实极点插值；第四十六章证明误差阶、等距条件数的对数阶与稳定求值条件。
+
+第四十七章用 Sturm 负余式链精确实根计数；第四十八章用 Bernstein–Descartes 变号和细分给出可终止的实根隔离。
+
+第四十九章分解乘积及和的精确尾差，得到补偿 Horner 的二阶误差；第五十章用动态尾差和舍入中点分开符号、忠实舍入与正确舍入。
+
+第五十一章比较复步长求导的截断误差与虚部分量舍入；第五十二章用圆周投影提取 Taylor 系数，区分高阶混叠与取样噪声。
+
+第五十三章建立 Clenshaw 反向求值的精确残差公式；第五十四章用 Reinsch 差量递推抑制端点附近的部分舍入残差。
+
+第五十五章以凸性控制中点与梯形夹界，用割线差分配求积预算；第五十六章将最优积分区间化为有限支持斜率的凹优化。
+
+第五十七章用 Taylor 项支配和 Rouché 定理认证复根及聚簇；第五十八章由 Weierstrass 校正量和同伦给出全局圆盘覆盖与连通簇根数。
+
+第五十九章证明 Durand–Kerner 同步迭代的局部二阶收敛并由根数圆盘给出可检查的入口；第六十章用对数导数的相互校正建立 Aberth–Ehrlich 三阶邻域及误差公式。
+
+第六十一章构造线性方程分量后向误差的锐证书与前向界；第六十二章以近似逆收缩、后验校正和舍入误差地板刻画迭代修正。
+
+第六十三章用 Skeel 分量条件数导出有限相对扰动前向界；第六十四章以加权最大范数和非负比较矩阵构造收缩及向量误差包围。
+
+第六十五章构造区间线性系统的残差包围与统一可逆证书；第六十六章验证非线性 Krawczyk 箱及半径多项式。
+
+第六十七章建立 Poincaré–Miranda 面符号存在证书；第六十八章论证区间排除和紧域全部零点有限覆盖证书。
+
+第六十九章用区间分支定界认证全局最小值及停止误差；第七十章建立箱约束面梯度排除及 Hessian 最小点唯一性证书。
+
+第七十一章建立约束最小化的拉格朗日对偶下界及残差证书；第七十二章由活动集局部坐标推导 KKT、切向二阶充分性和区间根认证。
+
+第七十三章建立投影梯度全局收缩、距离残差与更新点目标误差证书；第七十四章证明箱约束严格互补下有限活动识别及后验分类。
+
+第七十五章建立复合凸目标近端梯度及一步不等式、收敛率与残差证书；第七十六章证明 FISTA 加速势函数及迭代次数倒数平方误差。
+
+第七十七章用接受点与候选点的修正外推证明单调 FISTA 的全局率；第七十八章由二次增长证明周期重启几何收敛及后验残差证书。
+
+第七十九章由局部上界验收建立回溯近端梯度与实际步长率；第八十章用步长加权参数恒等式证明可变步长单调加速势函数及平方根步长和收敛率。
+
+第八十一章建立不精确近端梯度的次梯度残差预算与收敛；第八十二章以扰动势函数控制变步长单调加速及误差调度。
+
+第八十三章以度量近端点建立原对偶混合梯度收敛及平均间隙；第八十四章以坚定非扩张与反射证明 Douglas–Rachford 分裂的残差与线性收敛率。
+
+第八十五章建立一致性 ADMM 与对偶 DRS 的等价和分裂残差率；第八十六章建立遍历鞍点差和可行、目标误差证书。
+
+第八十七章建立 Korpelevich 额外梯度法的单调变分不等式残差及遍历差；第八十八章建立 Tseng 前向–后向–前向复合包含分裂。

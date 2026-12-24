@@ -830,3 +830,332 @@ $$
 令 $b_2=B-b_1$，对括号求导得 $-1/b_1^2+(3/2)/(B-b_1)^2$。二阶导为正且导数在两端一负一正，唯一极小处 $b_2/b_1=\sqrt{3/2}$，最小值为 $\sigma^2(1+\sqrt{3/2})^2/B$。若 $\sigma=0$，任何分配的方差项都为零。若 $\sigma>0$ 且 $B$ 是至少为二的整数，令 $b_1$ 在 $1$ 与 $B-1$ 之间，比较连续极小点相邻的两个可行整数（越界则取最近边界），选方差常数较小的一对；离开两侧相邻整数后目标只会增大。
 
 </div>
+
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1** 在 $x=ry$ 下，$\nabla u_r(y)=r^{-1}\nabla u(x)$，体积元为 $dy=r^{-d}dx$，故平方梯度项乘 $r^{-d-2}$。线性项中的 $u_r$ 本身乘 $r^{-2}$，同样得到 $r^{-d-2}$。球面积元换元为 $r^{-(d-1)}dS_x$，同时 $u_r^2$ 乘 $r^{-4}$，得到 $r^{-d-3}$。再缩放的函数是 $\rho^{-2}u_r(\rho y)=\rho^{-2}r^{-2}u(r\rho y)=u_{\rho r}(y)$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2** 设 $\nabla u$ 在一个小球内的 Lipschitz 常数为 $K$。因 $\nabla u(0)=0$，有 $|\nabla u(x)|\le K|x|$；从零点沿线段积分再得 $|u(x)|\le K|x|^2/2$。对 $w_r(y)=r^{-1}u(ry)$，在任一固定 $B_L$ 上，$|w_r(y)|\le KrL^2/2$，且 $|\nabla_yw_r(y)|=|\nabla u(ry)|\le KrL$，故在 $C^1$ 趋零。二次尺度上，非退化下界给 $r^{-2}\sup_{B_r}u\ge1/(2d)$；放大子列在闭单位球上一致收敛，因此不能趋向零。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3** 球的坐标对称性给每个对角矩相同，且非对角矩由反射为零。极坐标给 $\int_{B_1}|y|^2\,dy=|S|/(d+2)=d|B_1|/(d+2)$，平均到 $d$ 个坐标得所求。于是 $\int_{B_1}P_A=\tfrac12\operatorname{tr}A\,|B_1|/(d+2)=|B_1|/[2(d+2)]$。转动半空间法向成坐标轴，$(y\cdot\nu)^2$ 在正负半球贡献相同，所以 $Q_\nu$ 的积分是该多项式积分的一半。能量只看迹而不是秩。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4** $H$ 调和三次齐次，且 $|H(y)|\le|y|^3$，故在 $0<|y|<1/(8|\epsilon|)$ 有 $u(y)\ge |y|^2/8>0$。零集只含原点、$\Delta u=1$，所以方程成立。$u_r=P+\epsilon rH$。展开 (18.2)，一次交叉项由 $\Delta P=1$、$\partial_\nu P=2P$ 抵消。二次差为
+$$
+ \epsilon^2r^2\left(\int_{B_1}|\nabla H|^2-2\int_S H^2\right).
+$$
+调和性与三次齐次性给 $\int_{B_1}|\nabla H|^2=\int_SH\partial_\nu H=3\int_SH^2$。因此能量差正是 $\epsilon^2r^2\int_S H^2$。这里 $H$ 在单位圆上为 $\cos3\theta$，积分为 $\pi$。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5** 该积分等于 $(W(2r,u)-W(r,u))/2$，两项趋向同一个有限极限，所以差趋零。取 $b(t)=\sin(\log(-\log t))$，定义于 $0<t<e^{-1}$。它在 $t\downarrow0$ 的不同子列分别取 $1$、$-1$，不收敛，却满足 $|t b'(t)|\le1/|\log t|$。对小 $r$，所给积分至多 $(\log2)/|\log(2r)|^2\to0$。这说明只知道相邻固定倍数尺度上的平方变化小，不能直接排除累积变化。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1** 用 $r^2\cos2\theta=y_1^2-y_2^2$、$r^2\sin2\theta=2y_1y_2$，得到
+$$
+ A=\begin{pmatrix}1/2+2c&2s\\2s&1/2-2c\end{pmatrix},\qquad
+ \lambda_\pm=1/2\pm2\sqrt{c^2+s^2}.
+$$
+若 $\sqrt{c^2+s^2}<1/4$，则 $a>0$ 且两特征值都正；等于 $1/4$，则 $a$ 恰有零点，低特征值为零、高特征值为一，故秩一。超过阈值后 $a$ 在部分角度为负，不可能是障碍模型。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2** 记 $D=A-B$，则 $u_r=P_A$，所以 $M_{P_B}=\tfrac14\int_S(y^{\mathsf T}Dy)^2\,dS$ 与 $r$ 无关。对角化 $D$。记 $b=\int_Sy_1^2y_2^2$；用 $45^\circ$ 转动和反射消去奇项，得到 $\int_Sy_1^4=3b$。积分 $\bigl(\sum_i y_i^2\bigr)^2=1$ 得 $b=|S|/[d(d+2)]$。展开对角平方后得到
+$$
+ M_{P_B}=\frac{|S|}{4d(d+2)}
+       \bigl[(\operatorname{tr}D)^2+2\operatorname{tr}(D^2)\bigr]
+       =\frac{|S|\,\operatorname{tr}(D^2)}{2d(d+2)} .
+$$
+若 $A\ne B$，该正数说明 $P_B$ 根本不是一个放大极限；唯一性推论没有要求任一同能量候选都可达。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3** 由 (18.6)，能量差为 $-|B_1|/[4(d+2)]$。接触半球内 $P$ 的积分恰为全单位球积分的一半，即 $|B_1|/[4(d+2)]$。两项抵消，(19.3) 给 $M_P'=0$；直接看也一样，因为 $u_r=u$，所以到 $P$ 的平方距离在每个半径都相同。尽管总导数为零，能量差这一部分却严格为负，不能把括号中的各项单独断为非负。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4** 若 $A$ 正定，设最低特征值 $\mu>0$。在单位球面 $P_A\ge\mu/2$，而 $u_r\to P_A$ 一致，故小半径下 $u(r\theta)=r^2u_r(\theta)\ge r^2\mu/4$ 对全部 $\theta$ 成立。这证明去心球里没有接触点。对 $d\ge2$，取 $P(y)=y_d^2/2$，其秩一，零集是 $y_d=0$，包含直线。$\Delta P=1$ 处处，而接触超平面测度零，因此等式 (18.1) 几乎处处成立。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5** $|B_1|=\pi$、$d+2=4$，故半空间刻度 $\pi/16$、多项式刻度 $\pi/8$。第一个否定只需定理 18.2：同一点所有放大极限的刻度是同一个 $W_0$，两类无法混用。第二个否定不能只靠刻度，因为所有迹为一的正半定二次型的刻度相同；必须对已知的那个 $P_A$ 使用 Monneau 距离，证明其他放大极限与其在单位球面一致，再凭二次齐次得到矩阵相同。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1** 半空间只约束第一坐标，因此投影保持其他坐标，第一坐标改为 $\max\{x_{i,1},a(t_{i+1})\}$。在各节点递推得到 $x_{i,1}=\max\{x_{0,1}, a(t_1),\ldots,a(t_i)\}$。固定时刻 $t$，任一 $s\in[0,t]$ 都可用其前一个采样点近似，$a$ 值误差至多 $Lh$；而折线和左节点的差亦不超过 $Lh$。因此
+$$
+ x_1(t)=\max\{x_{0,1},\max_{0\le s\le t}a(s)\},
+ \qquad x_j(t)=x_{0,j}\ (j\ge2).
+$$
+约束边界扫过才需挪动的原则在此成为只记录新高。$a$ 回落时，以往扫到的位置仍合法，逐步投影不会把点往回拉。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2** 记 $P_V,P_{V^\perp}$ 为正交分量投影。仿射集可以写为 $V+P_{V^\perp}b(t)$，其投影为
+$$
+ P_{C(t)}z=P_Vz+P_{V^\perp}b(t).
+$$
+因此离散递推保持 $P_Vx_i=P_Vx_0$，并在每个节点都将正交部分赋值为 $P_{V^\perp}b(t_i)$。连续曲线 $x(t)=P_Vx_0+P_{V^\perp}b(t)$ 有相同节点值、合法初值且处处可行。它的速度在 $V^\perp$ 内，而该空间也是这仿射集在每点的法向锥；故它满足 (20.2)，由唯一性即为真解。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3** 几乎处处，取 $z=P_{C(t)}y(t)$，由 $y(t)\in D(t)$ 得 $\|z-y(t)\|\le\epsilon$。法向条件给 $\langle\dot x,x-z\rangle\le0$，因此
+$$
+ \langle\dot x,x-y\rangle\le\|\dot x\|\epsilon\le L_C\epsilon .
+$$
+反向取 $w=P_{D(t)}x(t)$，可得 $\langle\dot y,y-x\rangle\le L_D\epsilon$。将两式相加，左边恰为 $\frac12(\|x-y\|^2)'$。积分并保留初值项，即得所求界。$\epsilon=0$ 时，它正好化为同一约束下的距离不增。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4** 对 $x=c+u\in C+u$，取另一集中的对应点 $c+v$，距离就是 $\|u-v\|$。反向也可这样配对，给出上界。若 $C$ 为中心 $c_0$、半径 $R$ 的闭球，且 $u\ne v$，令 $e=(u-v)/\|u-v\|$，取 $x=c_0+u+Re$。它与另一球心的距离为 $R+\|u-v\|$，故到球的距离为 $\|u-v\|$，上界达到。$u=v$ 时两侧都零。若 $C=\mathbb R(1,0)\subseteq\mathbb R^2$，对不同的 $u,v$ 只要 $u-v$ 沿水平方向，则直线平移后还是同一条，Hausdorff 距离为零。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5** 若曲线连续，其在 $t=1$ 的值必须是 $[-1,0]$ 中左极限，又必须属于 $[1,2]$，这两个条件不相容。离散过程在 $1$ 之前一直保持初值 $0$，在第一个 $t_i\ge1$ 的节点变成 $1$。跨跳点时无论步长多小，投影仍跳 $1$，所以由 Hausdorff Lipschitz 假设推得的单步估计 $\|x_{i+1}-x_i\|\le L(t_{i+1}-t_i)$ 不可能对一个固定的 $L$ 成立；折线也不能保持统一速度界。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1** 逐段用两种单调公式。首段终值 $\max(0,3-1)=2$；第二段为 $\min(2,1+1)=2$；第三段为 $\min(2,-2+1)=-1$；第四段为 $\max(-1,0-1)=-1$。故节点上两输出是
+$$
+ y=(0,2,2,-1,-1),\qquad z=(0,1,-1,-1,1).
+$$
+每段的 $y$ 单调，因此总变差为 $2+0+3+0=5$。由 (21.3)，总功为 $(1^2-0^2)/2+5=11/2$。输入虽回到零，$y$ 却从 $0$ 变成 $-1$，$z$ 亦不同；其中 $1/2$ 是储能改变，不是滑移耗散。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2** 初值 $-1$ 合法。上行至 $3$ 时 $y=\max(-1,3-2)=1$；回到零时 $y=\min(1,0+2)=1$。故首圈只有上行移动，从 $-1$ 到 $1$，滑移耗散为 $r\operatorname{Var}(y)=2\cdot2=4$。初末 $z$ 分别为 $1,-1$，储能碰巧相同，故首圈的总功也为 $4$；但内部状态未闭合。以后 $1$ 属于 $[3-2,0+2]=[1,2]$，该区间包含于整圈任意时刻的可行区，$y$ 保持 $1$，变差和每圈耗散均为零。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3** 当 $R<r$，各瞬间可行区的交是 $[R-r,-R+r]$，稳定的 $y$ 位于其中且不动，故变差和功均零。$R=r$ 时交只剩零，稳定后还是不动。若 $R>r$，稳定初值位于左端输入 $-R$ 的区间上端，等于 $-R+r$；随输入升至 $R$，$y$ 到达 $R-r$。再回到 $-R$ 时回到 $-R+r$。每段位移的绝对值为 $2(R-r)$，故总变差是 $4(R-r)$，稳定功是 $4r(R-r)$。三种情形合写为 $4r\max(R-r,0)$。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4** 任一时刻，两个约束的左、右端点的差均至多 $\|u-\widetilde u\|_\infty+|r-\widetilde r|$。取 $\epsilon$ 为题目右侧；裁剪函数的单调性和平移式仍保证每步误差不超过 $\epsilon$，折线极限也如此。要看取等，取同一上升输入 $u(t)=\widetilde u(t)=t$（$0\le t\le4$），两个阈值为 $1,2$，且初值都为零。输出依次为 $\max(0,t-1)$、$\max(0,t-2)$，所以在 $t\ge2$ 时差恰为 $1$，达到界。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5** 对同一输入的积分对输出线性。上一题给每个阈值 $r$ 的功 $4r(R-r)_+$，其中 $t_+=\max(t,0)$，所以
+$$
+ \oint (2z_1+z_2)\,du
+   =8(R-1)_++8(R-2)_+.
+$$
+对于 $R<1$ 无滑移，斜率零；$1<R<2$ 只有第一套滑移，斜率 $8$；$R>2$ 两套都滑移，斜率 $16$。这样由两个分量开始滑移的临界振幅，直接读出功曲线的两个折点。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 盒约束按坐标分解：第一坐标在 $t=1/3$ 达 $+1$，第二坐标在 $t=1/2$ 达 $+2$，接触后各 stop 分量保持相应上阈值。因此 $z(1)=(1,2)$、$y(1)=(2,2)$。两 play 坐标各从零单调增至二，由盒支撑函数给耗散 $1\cdot2+2\cdot2=6$。储能变化为 $(1^2+2^2)/2=5/2$，总功 $17/2$，也等于分别对两条截断路径积分之和。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 输入差为常向量，故速度差几乎处处为零；初值也相同，由 (22.3) 两 stop 的距离至多零，所以 $z=\widetilde z$。若 $\widetilde u=u+c$，则 $\widetilde y=\widetilde u-\widetilde z=y+c$，速度和总变差相同。耗散 $\int h_K(\dot y)$ 完全相同，输入整体平移不增加耗散。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** $q_0=-1,a=1,v=1$，前方球面坐标 $q_*=\sqrt3$，故 $t_*=\sqrt3+1$；接触点 $(\sqrt3,1)$，此前在线段中有 $\dot y=0$。由 $s_*=\sqrt3/2$，滑移速度右极限为 $v s_* z(t_*)/r=(3/4,\sqrt3/4)$。它沿球面的外法向，且与接触后的切向 stop 速度相加恰为 $(1,0)$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 初始已在切向接触点，故 $t_*=0,s_*=0,r=v=1$。式 (22.5) 给 $z(t)=(\tanh t,\operatorname{sech}t)$。在 $t=\log3$，由 $\cosh(\log3)=(3+1/3)/2=5/3$、$\sinh(\log3)=4/3$ 得 $z=(4/5,3/5)$。耗散 $\log\cosh(\log3)=\log(5/3)$，且始终在单位球面，储能不变，因此这同时为该时间段功积分。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 连续状态 $z(1)=(\tanh1,\operatorname{sech}1)$，两坐标并不相等。一步离散 stop 是 $P_K(z(0)+u(1)-u(0))=P_K(1,1)=(1,1)/\sqrt2$，两坐标相同。由 $\sinh1>1$（从零到一积分 $\cosh t>1$ 可得），$\tanh1$ 比 $\operatorname{sech}1$ 大，两者确实不同。单次终点投影只给追赶过程的离散近似；直线路径下球面的切向演化仍有贡献，不能套用标量单调输入的单步截断性质。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** $\cos\phi=1/\sqrt2$，故 $\phi=\pi/4$；$a=\sqrt{2-1}=1$，play 半径与速度范数都是一。周期为 $2\pi$，一圈功 $2\pi r a=2\pi$。初始 $z_*(0)=(1/\sqrt2,1/\sqrt2)$、$u(0)=(\sqrt2,0)$，故 $y_*(0)=(1/\sqrt2,-1/\sqrt2)$，其范数恰为一。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 全部周期 play 状态常值 $c$ 满足 $\|c\|\le r-R=1$，各自 stop 路径为 $z(t)=2e(\omega t)-c$，它们的整个圆周都在半径三的约束内。一圈耗散为零。一般初值由 (23.4)，$\int_0^\infty\|\dot y\|\le\|y(0)\|^2/(2(3-2))=\|y(0)\|^2/2$，尾变差趋零，故 $y(t)$ 收敛于某常值。每个固定相位上的周期时刻可行性传至极限，得到极限范数不超过一，与周期常值范围相符。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** $\nu=\omega\sqrt{R^2-r^2}=2$，故衰减指数率 $\nu/(2r)=1$。周期为 $2\pi$，在 $t=2\pi j$ 处由 (23.7) 距离不超过 $e^{-2\pi j}\|z(0)-z_*(0)\|$。两初态均在单位圆盘中，距离至多二，故有与具体初态无关的上界 $2e^{-2\pi j}$。这是一条距离上界而非声称任一初态必然精确按该速率衰减。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 仍令 $\phi=\arccos(r/R)>0$、$a=\sqrt{R^2-r^2}$。顺时针时取 $z_*(t)=r e(-\omega t-\phi)$，即相对于输入半径的角差为 $-\phi$。记 $n=e(-\omega t-\phi)$，此时 $e(-\omega t)=\cos\phi\,n+\sin\phi\,Jn$，故 $\dot u=-R\omega J e(-\omega t)=R\omega\sin\phi\,n-R\omega\cos\phi\,Jn$，$\dot z_*=-r\omega Jn$。相减得到 $\dot y_*=\omega a n$，仍为非负系数外法向。功率 $\langle z_*,\dot u\rangle=r\omega a>0$，一圈功同为 $2\pi r a$，旋转方向翻转不导致耗散变负。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** $W(r+\epsilon)=2\pi r\sqrt{2r\epsilon+\epsilon^2}\sim 2\pi r\sqrt{2r}\,\epsilon^{1/2}$。对 $R>r$ 求导得 $W'(R)=2\pi r R/\sqrt{R^2-r^2}$，所以当 $\epsilon\downarrow0$ 有 $W'(r+\epsilon)\sim2\pi r^2/\sqrt{2r\epsilon}$，趋于正无穷；阈值左边功恒零。标量往返在阈值上方为 $4r\epsilon$，其右导数恒为 $4r$，起始量级线性。大振幅时圆形功比振幅为 $2\pi r\sqrt{1-r^2/R^2}\to2\pi r$，标量比值为 $4r(1-r/R)\to4r$。这给出了小、大振幅的两个不同振幅标度关系。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 从 $y_a=1/2$ 开始，上升到四的状态为 $\max(1/2,3)=3$；降到二的状态为 $\min(3,3)=3$；最终到五为 $\max(3,4)=4$。直接从零上升到五则为 $\max(1/2,4)=4$，故中间的 $4\to2$ 回环片段不改变最终状态，且有 $0\le2\le4\le5$ 确保定理24.3 可用。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 第一次到三有 $y=\max(3,2)=3$，退到负一时 $y=\min(3,0)=0$，再到三有 $y=\max(0,2)=2$。因此两次到达三的状态不同。本例中回退低点 $-1$ 小于来路起点二，缺少 $a\le c$ 的嵌套条件，故不能使用回返点恢复定理。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 输入最大值三、最小值零，所以公共交集下端 $L=3-2=1$，上端 $H=0+2=2$。定理24.1 给任意 $y_0\in[-1,3]$，
+
+$$
+y_N=P_{[1,2]}(y_0)=\min(2,\max(1,y_0)).
+$$
+
+范围三小于 $2r=4$，交区间非单点，因此没有完全遗忘初态，例如初态一和二会分别保持不变。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 第一历史的状态为 $0\to2\to-2\to-1$，第二历史的状态为 $0\to-2\to2\to1$。终点分别为 $-1,1$。两历史的输入范围都是六，大于 $2r=2$，所以每份历史本身已忘掉初态；但最后一次大幅运动的方向不同，历史次序改变仍会改变末态。对初值不敏感与对输入顺序不敏感不是同一性质。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 带回环历史的状态为 $0\to4\to3\to4\to5$，直接历史的状态为 $0\to5$，终态均为五。两者首尾 $z$ 分别为零、一，所以储能改变同为 $1/2$。第一历史内部状态总变差为 $4+1+1+1=7$，第二历史为五。由功分解，两输入功分别为 $15/2,11/2$，差二。被擦除小回环 $5\to2\to5$ 的振幅为三，闭合功由定理24.2 为 $2(3-2)=2$，与计算完全一致。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 初次加载曲线为
+
+$$
+F(s)=2\min(s,1)+3\min(s,2)=
+\begin{cases}5s,&0\le s\le1,\\2+3s,&1<s\le2,\\8,&s>2.\end{cases}
+$$
+
+周期功为
+
+$$
+D(\Delta)=4(\Delta-2)_++12(\Delta-4)_+
+=\begin{cases}0,&0\le\Delta\le2,\\
+4\Delta-8,&2<\Delta\le4,\\16\Delta-56,&\Delta>4.\end{cases}
+$$
+
+故 $D(3)=4,D(5)=24$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 三段连续衔接，斜率依次三、二、零，非负且非增，因此连续凹非减，零点值零、零点右导数有限、无穷端右导数为零，恰满足定理25.2。右导数在阈值一处从三降至二，在阈值三处从二降至零，故原谱为 $\delta_1+2\delta_3$。代回 $F_\mu(s)=\min(s,1)+2\min(s,3)$ 可逐段核验。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 若 $0\le s\le R$，
+
+$$
+F(s)=R^{-1}\left(\int_0^s r\,dr+\int_s^R s\,dr\right)
+=s-\frac{s^2}{2R},
+$$
+
+超过 $R$ 后为 $R/2$。左段导数 $1-s/R$ 在 $R$ 处变为零，与右段相接。对周期功令 $b=\min(R,\Delta/2)$，有
+
+$$
+D(\Delta)=\frac1R\int_0^b2r(\Delta-2r)\,dr
+=\frac{\Delta b^2-\frac43 b^3}{R}.
+$$
+
+所以当 $\Delta\le2R$ 为 $\Delta^3/(12R)$，更大时为 $R\Delta-4R^2/3$。在分界点 $2R$ 两值均为 $2R^2/3$，导数分别为左侧 $\Delta^2/(4R)$ 与右侧 $R$，在此也都是 $R$。连续谱没有单个阈值的斜率跳跃。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 功曲线在 $\Delta=2$ 和 $6$ 处分别有斜率跳量二和十二，所以阈值分别为一和三。定理25.3 给质量为对应跳量除以两倍阈值，依次为 $2/2=1$ 与 $12/6=2$。各开区间内斜率恒定，故没有其他阈值质量，$\mu=\delta_1+2\delta_3$。代回积分公式恰为题中功曲线。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 取 $\mu_\varepsilon=\delta_\varepsilon$ 与 $\mu_0=0$，两者总质量差为一。第25.5节已经证明区间上的曲线一致距离至多 $2\varepsilon L$，该量随 $\varepsilon\downarrow0$ 趋零。因此若所述函数存在，选 $\eta=2\varepsilon L$ 就会迫使 $1\le\omega(2\varepsilon L)$ 对所有正 $\varepsilon$ 成立，与右端趋零矛盾。故这类无条件统一逆稳定估计不存在。
+
+</div>

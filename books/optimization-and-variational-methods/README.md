@@ -26,9 +26,17 @@
 18. [快慢材料轮流排开，为什么取倒数再平均](18_one_dimensional_periodic_homogenization.md)
 19. [一个球怎样给非凸二次式提供全局证书](19_quadratic_trust_region_global_certificate.md)
 20. [乘子降到谱的端点时，还差多少半径](20_trust_region_secular_equation_and_hard_case.md)
+21. [三次正则模型的全局证书与谱端点](21_cubic_regularization_global_certificate_and_hard_case.md)
+22. [三次 Newton 步如何同时检查梯度和负曲率](22_cubic_newton_second_order_complexity_and_inexact_steps.md)
+23. [能量的极限允许弱收敛，近端点为什么会强收敛](23_mosco_convergence_and_strong_proximal_response.md)
+24. [从近端点的响应倒推整份能量，还缺哪个常数](24_attouch_converse_and_moreau_normalization.md)
 
 - [近年研究导读](FRONTIER.md)
 - [研究资料与来源](SOURCES.md)
+25. [Ekeland 变分原理与近驻点](25_ekeland_variational_principle_and_small_slopes.md)
+26. [山路形变与 Palais–Smale 紧性](26_mountain_pass_deformation_and_palais_smale.md)
+27. [梯度不等式与连续有限长度](27_gradient_inequality_continuous_finite_length_and_rates.md)
+28. [充分下降及相对误差的离散有限长度](28_descent_relative_error_and_discrete_gradient_inequality.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -47,3 +55,11 @@
 第十五章用位置紧性和凸斜率能量的弱下半连续性证明直接法；第十六章通过可核实的斜率混合，找到一维双阱能量的精确弱弛豫。
 
 第十七章用下界、恢复序列与共同紧性刻画变分极限；第十八章用可核验的周期通量和微观斜率算出一维有效导热系数。
+
+第二十一章推导三次正则模型的移位谱证书、自洽步长与最优值敏感性；第二十二章用同一个步长控制真实目标下降、梯度和负曲率，并给出近似求解的容错预算。
+
+第二十三章用弱下界和强恢复刻画 Mosco 收敛，解释近端点为何强收敛；第二十四章借助 Moreau 包络，把一个尺度的近端响应和一个高度基准变回能量的完整变分极限。
+
+第二十五章以闭的下降集合证明 Ekeland 原理，区分近极小、近驻点和完备性；第二十六章以能量带形变构造山路近临界点，再单独处理 Palais–Smale 紧性。
+
+第二十七章以幂次梯度不等式控制梯度流有限长度及三类时间速率；第二十八章结合充分下降与相对误差证明离散迭代有限长度、驻点收敛和能量及位置速率。

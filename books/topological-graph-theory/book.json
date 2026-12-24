@@ -119,6 +119,166 @@
       "title": "第二十一章　筹码层数为什么能用 Tutte 多项式整张数出来"
     },
     {
+      "id": "transfer-currents-and-spanning-tree-edge-laws",
+      "file": "22_transfer_currents_and_spanning_tree_edge_laws.md",
+      "title": "第二十二章　知道一条边的概率，怎样再数同时出现的几条边"
+    },
+    {
+      "id": "spanning-tree-conditioning-and-weight-response",
+      "file": "23_spanning_tree_conditioning_and_weight_response.md",
+      "title": "第二十三章　钉住一条边，或者只给它多一点权"
+    },
+    {
+      "id": "surface-harmonic-currents-and-weighted-hodge",
+      "file": "24_surface_harmonic_currents_and_weighted_hodge.md",
+      "title": "第二十四章　闭曲面上的环流怎样选一个最省能量的代表"
+    },
+    {
+      "id": "dual-hodge-star-and-period-energy-response",
+      "file": "25_dual_hodge_star_and_period_energy_response.md",
+      "title": "第二十五章　穿过同一条边的对偶流，怎样把能量矩阵翻成逆矩阵"
+    },
+    {
+      "id": "voltage-graph-lifts-and-branched-surface-covers",
+      "file": "26_voltage_graph_lifts_and_branched_surface_covers.md",
+      "title": "第二十六章　给边端加一个标签，数出覆盖曲面的面"
+    },
+    {
+      "id": "even-complete-bipartite-quadrangulations-and-dual-colors",
+      "file": "27_even_complete_bipartite_quadrangulations_and_dual_colors.md",
+      "title": "第二十七章　偶数完全二分图的四边面与双色对偶"
+    },
+    {
+      "id": "partial-duals-and-boundary-component-genus",
+      "file": "28_partial_duals_and_boundary_component_genus.md",
+      "title": "第二十八章　只把一部分边作对偶，曲面会增加几个把手"
+    },
+    {
+      "id": "planar-partial-duals-and-monochromatic-cycles",
+      "file": "29_planar_partial_duals_and_monochromatic_cycles.md",
+      "title": "第二十九章　平面部分对偶何时还在平面上"
+    },
+    {
+      "id": "nowhere-zero-flows-and-tutte-evaluation",
+      "file": "30_nowhere_zero_flows_and_tutte_evaluation.md",
+      "title": "第三十章　无零流：从树上的守恒到 Tutte 代值"
+    },
+    {
+      "id": "planar-dual-colorings-and-flow-potentials",
+      "file": "31_planar_dual_colorings_and_flow_potentials.md",
+      "title": "第三十一章　给平面图的面着色，怎样得到边上的无零流"
+    },
+    {
+      "id": "signed-dual-incidence-and-orientability",
+      "file": "32_signed_dual_incidence_and_orientability.md",
+      "title": "第三十二章　把面边界当成对偶关联矩阵，为什么有些边留下一个二"
+    },
+    {
+      "id": "signed-incidence-minors-and-surface-torsion",
+      "file": "33_signed_incidence_minors_and_surface_torsion.md",
+      "title": "第三十三章　有符号对偶的行列式为何只冒出二的幂，曲面里又只留下一个二"
+    },
+    {
+      "id": "graph-divisors-and-root-reduced-representatives",
+      "title": "第三十四章　图除子的根约化：为什么债务可以集中在一个点上判断",
+      "file": "34_graph_divisors_and_root_reduced_representatives.md"
+    },
+    {
+      "id": "graph-riemann-roch-and-ordered-obstructions",
+      "title": "第三十五章　图的 Riemann–Roch：把两种发筹障碍配成一对",
+      "file": "35_graph_riemann_roch_and_ordered_obstructions.md"
+    },
+    {
+      "id": "harmonic-graph-morphisms-and-divisor-transfer",
+      "title": "第三十六章　图的调和态射：除子怎样沿纤维推过去、拉回来",
+      "file": "36_harmonic_graph_morphisms_and_divisor_transfer.md"
+    },
+    {
+      "id": "graph-riemann-hurwitz-and-divisorial-gonality",
+      "title": "第三十七章　图的 Riemann–Hurwitz：分歧如何改动典范除子与秩",
+      "file": "37_graph_riemann_hurwitz_and_divisorial_gonality.md"
+    },
+    {
+      "id": "twisted-ribbon-bouquets-diagonal-interlacement-and-euler-genus",
+      "file": "38_twisted_ribbon_bouquets_diagonal_interlacement_and_euler_genus.md",
+      "title": "第三十八章　带子半扭一下，为什么只需要改交错矩阵的对角"
+    },
+    {
+      "id": "euler-circuit-transitions-and-extended-circuit-nullity",
+      "file": "39_euler_circuit_transitions_and_extended_circuit_nullity.md",
+      "title": "第三十九章　四价图每个口子换一次线，最后会有多少圈"
+    },
+    {
+      "id": "binary-bicycles-and-critical-group-two-torsion",
+      "title": "第四十章　二元圈割交叠：为什么生成树的奇偶由一份零空间决定",
+      "file": "40_binary_bicycles_and_critical_group_two_torsion.md"
+    },
+    {
+      "id": "tutte-minus-one-and-binary-characteristic-gauss-sum",
+      "title": "第四十一章　Tutte 多项式在负一处：哪些偶圈能抵消，哪些会留下",
+      "file": "41_tutte_minus_one_and_binary_characteristic_gauss_sum.md"
+    },
+    {
+      "id": "critical-group-monodromy-pairing-and-resistance",
+      "title": "第四十二章　临界群的配对：一次电势计算为什么留下一个分数",
+      "file": "42_critical_group_monodromy_pairing_and_resistance.md"
+    },
+    {
+      "id": "integral-cycle-cut-discriminants-and-planar-anti-isometry",
+      "title": "第四十三章　圈格与割格的判别配对：平面对偶保留群，却把分数变号",
+      "file": "43_integral_cycle_cut_discriminants_and_planar_anti_isometry.md"
+    },
+    {
+      "id": "complete-bipartite-critical-groups-and-resistances",
+      "title": "第四十四章　完全二分图的临界群：把同一侧的顶点相减",
+      "file": "44_complete_bipartite_critical_groups_and_resistances.md"
+    },
+    {
+      "id": "cut-vertex-orthogonal-splitting-and-cactus-pairings",
+      "title": "第四十五章　割点把临界群正交拆开，却不一定缩短两点间的电阻",
+      "file": "45_cut_vertex_orthogonal_splitting_and_cactus_pairings.md"
+    },
+    {
+      "id": "critical-group-prime-nullspace-and-first-lifting-obstruction",
+      "title": "第四十六章　模素数的零空间：哪些解能提升到模素数平方",
+      "file": "46_critical_group_prime_nullspace_and_first_lifting_obstruction.md"
+    },
+    {
+      "id": "liftable-nullspaces-and-higher-prime-pairings",
+      "title": "第四十七章　逐层提升零空间：用高阶配对分辨每一个素数幂",
+      "file": "47_liftable_nullspaces_and_higher_prime_pairings.md"
+    },
+    {
+      "id": "uniform-edge-subdivision-and-critical-group-extensions",
+      "title": "第四十八章　每条边都细分成若干段：旧临界群怎样嵌进新临界群",
+      "file": "48_uniform_edge_subdivision_and_critical_group_extensions.md"
+    },
+    {
+      "id": "single-edge-subdivision-and-prime-rank-jumps",
+      "title": "第四十九章　仅拉长一条边：临界群在一个素数上的秩怎样跳变",
+      "file": "49_single_edge_subdivision_and_prime_rank_jumps.md"
+    },
+    {
+      "id": "all-minors-matrix-tree-and-forest-matching-signs",
+      "title": "第五十章　带符号的全子式矩阵树定理：不同根集合怎样在森林中配对",
+      "file": "50_all_minors_matrix_tree_and_forest_matching_signs.md"
+    },
+    {
+      "id": "boundary-response-minors-and-noncrossing-groves",
+      "title": "第五十一章　圆盘边界的响应矩阵与非交叉森林：Schur 补的子式为什么非负",
+      "file": "51_boundary_response_minors_and_noncrossing_groves.md"
+    },
+    {
+      "id": "boundary-schur-reductions-and-resistance-metric",
+      "title": "第五十二章　局部星形消元与边界电阻度量：Schur 补保存了什么",
+      "file": "52_boundary_schur_reductions_and_resistance_metric.md"
+    },
+    {
+      "id": "four-point-tree-metrics-and-leaf-reconstruction",
+      "title": "第五十三章　加性树度量的四点条件与叶端重建：什么时候边界数据能恢复整棵树",
+      "file": "53_four_point_tree_metrics_and_leaf_reconstruction.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

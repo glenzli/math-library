@@ -24,6 +24,18 @@
 16. [从相邻帧的相位差估计局部音高](16_phase_differences_and_local_pitch_frequency.md)
 17. [基频谱线缺了，自相关还能认出多长的周期](17_missing_fundamental_and_autocorrelation_period.md)
 18. [倒谱怎样把重复间隔同平滑包络分开](18_real_cepstrum_and_harmonic_envelopes.md)
+19. [把一段声音拉长时，怎样不把每个音也压低](19_phase_vocoder_hop_changes_and_pure_tone_exactness.md)
+20. [多只乐音共用一帧，为什么要分开传播相位](20_coherent_frequency_masks_and_overlap_error_bounds.md)
+21. [一帧里有哪些音：从非负功率模板到活动音证书](21_polyphonic_power_templates_and_support_certificates.md)
+22. [这一帧真的起了新音吗：系数序列的总变差](22_temporally_fused_voicing_and_onset_thresholds.md)
+23. [敲出来的几下，够不够确定一张等距拍格](23_beat_grid_aliases_and_bounded_timing_certificates.md)
+24. [拍速渐变时，节拍为什么不能逐个选最响的起音](24_beat_path_dynamic_programming_and_meter_phase.md)
+25. [圆周平衡节奏与机械词的分类](25_balanced_cyclic_rhythms_and_mechanical_words.md)
+26. [Euclid 间隔递推与循环节奏频谱](26_euclidean_gap_recursion_and_cyclic_rhythm_spectrum.md)
+27. [大、小三和弦上的两种二面体群作用](27_triadic_contextual_involutions_and_dual_dihedral_actions.md)
+28. [共同音和弦图的最短路径与 Fourier 谱](28_triadic_plr_graph_distances_and_fourier_spectrum.md)
+29. [加权三和弦游走：奇偶约束与惰性混合的精确谱](29_weighted_triadic_walks_parity_and_lazy_spectral_mixing.md)
+30. [加权三和弦图的生成树多项式与边型出现概率](30_weighted_triadic_spanning_trees_and_edge_inclusion_polynomial.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -36,3 +48,11 @@
 第九章用循环自相关说明音程向量保留及丢失的信息；第十章将音级配对变成圆边上的净流，从中位数读出最小代价。
 
 第十三章把同一旋律的两次录音按时间重排；第十四章区别重复配帧与真实漏音、加音，并把演奏速度限制放进对齐。
+
+第十九章以分析和合成帧距的差验证纯音保调；第二十章按频带锁定相位，用独立泄漏与窗口覆盖估计合成误差。
+
+第二十一章用功率模板逐帧解释和弦，区分拟合唯一与活动音唯一；第二十二章在帧间用总变差代价检验起音和融合阈值。
+
+第二十三章区分等距拍格的倍速歧义、编号与容差，并给出可行拍距证书；第二十四章在局部拍距连续的约束下精确找候选路径，再独立核对小节起拍相位。
+
+第二十五章用窗口计数与前缀偏差分类圆周平衡节奏，并证明全部尺度的整数方差最优；第二十六章由相邻起音导出 Euclid 递推，以及离散频率和循环相关的精确公式。

@@ -99,6 +99,116 @@
       "title": "第十七章　残差一路变小，为什么含噪最小二乘反而会越算越坏"
     },
     {
+      "id": "secular-equations-and-rank-one-eigenvalue-updates",
+      "file": "18_secular_equations_and_rank_one_eigenvalue_updates.md",
+      "title": "第十八章　加一条弹簧后，怎样从旧频谱读出新频谱"
+    },
+    {
+      "id": "tridiagonal-divide-conquer-and-eigenbasis-certificates",
+      "file": "19_tridiagonal_divide_conquer_and_eigenbasis_certificates.md",
+      "title": "第十九章　把三对角矩阵切成两半，再把全部振型接回来"
+    },
+    {
+      "id": "positive-matrix-perron-lines-and-projective-certificates",
+      "file": "20_positive_matrix_perron_lines_and_projective_certificates.md",
+      "title": "第二十章　正矩阵的幂迭代，怎样知道自己已经够接近"
+    },
+    {
+      "id": "primitive-power-iteration-cycles-and-lazy-shifts",
+      "file": "21_primitive_power_iteration_cycles_and_lazy_shifts.md",
+      "title": "第二十一章　矩阵有零元素时，幂迭代会停在循环里吗"
+    },
+    {
+      "id": "total-least-squares-projective-attainment-and-shifted-equations",
+      "file": "22_total_least_squares_projective_attainment_and_shifted_equations.md",
+      "title": "第二十二章　全最小二乘：最小奇异方向何时给出有限解"
+    },
+    {
+      "id": "scaled-total-least-squares-and-ordinary-limit",
+      "file": "23_scaled_total_least_squares_and_ordinary_limit.md",
+      "title": "第二十三章　行列缩放、全最小二乘的普通极限与扰动裕量"
+    },
+    {
+      "id": "flexible-gmres-and-variable-right-preconditioning",
+      "file": "24_flexible_gmres_and_variable_right_preconditioning.md",
+      "title": "第二十四章　每一步换一个预条件器，GMRES 仍在最小化什么"
+    },
+    {
+      "id": "inexact-krylov-products-and-certified-residual-gaps",
+      "file": "25_inexact_krylov_products_and_certified_residual_gaps.md",
+      "title": "第二十五章　小最小二乘说残差已为零，原方程还剩多少误差"
+    },
+    {
+      "id": "full-memory-anderson-and-gmres-stagnation",
+      "file": "26_full_memory_anderson_and_gmres_stagnation.md",
+      "title": "第二十六章　把过去的迭代混在一起，为什么会走到 GMRES 的搜索空间"
+    },
+    {
+      "id": "regularized-anderson-and-true-residual-safeguards",
+      "file": "27_regularized_anderson_and_true_residual_safeguards.md",
+      "title": "第二十七章　残差列相消以后，怎样确认新点真的更靠近不动点"
+    },
+    {
+      "id": "gaussian-randomized-range-and-frobenius-error",
+      "file": "28_gaussian_randomized_range_and_frobenius_error.md",
+      "title": "第二十八章　用少量高斯方向，怎样找到矩阵主要的值域"
+    },
+    {
+      "id": "randomized-power-iterations-and-gap-bounds",
+      "file": "29_randomized_power_iterations_and_gap_bounds.md",
+      "title": "第二十九章　把小奇异值多压几次：随机幂迭代的利弊"
+    },
+    {
+      "id": "gaussian-subspace-embeddings-and-sketch-least-squares",
+      "file": "30_gaussian_subspace_embeddings_and_sketch_least_squares.md",
+      "title": "第三十章　随机压缩行数，怎样保住最小二乘的整个残差空间"
+    },
+    {
+      "id": "independent-random-residual-estimation-and-confidence",
+      "file": "31_independent_random_residual_estimation_and_confidence.md",
+      "title": "第三十一章　误差矩阵很大，也可以独立地检查是否达标"
+    },
+    {
+      "id": "row-leverage-sampling-and-gram-concentration",
+      "file": "32_row_leverage_sampling_and_gram_concentration.md",
+      "title": "第三十二章　不是所有的行都同样重要：杠杆分数与随机抽行"
+    },
+    {
+      "id": "ridge-leverage-and-regularized-spectral-approximation",
+      "file": "33_ridge_leverage_and_regularized_spectral_approximation.md",
+      "title": "第三十三章　正则化后还有多少重要方向：岭杠杆分数"
+    },
+    {
+      "id": "nystrom-psd-approximation-and-schur-complements",
+      "file": "34_nystrom_psd_approximation_and_schur_complements.md",
+      "title": "第三十四章　只读一些列，怎样重建一个半正定矩阵"
+    },
+    {
+      "id": "pivoted-cholesky-and-random-trace-decay",
+      "file": "35_pivoted_cholesky_and_random_trace_decay.md",
+      "title": "第三十五章　从残差里重新选一列：主元 Cholesky 与随机迹衰减"
+    },
+    {
+      "id": "maximum-volume-cross-interpolation",
+      "file": "36_maximum_volume_cross_interpolation.md",
+      "title": "第三十六章　一般矩阵怎样用少量交叉行列作插值"
+    },
+    {
+      "id": "cur-optimal-core-and-two-sided-projection",
+      "file": "37_cur_optimal_core_and_two_sided_projection.md",
+      "title": "第三十七章　选定行列以后，连接核心不一定要插值"
+    },
+    {
+      "id": "symmetric-qr-iteration-and-flag-convergence",
+      "file": "38_symmetric_qr_iteration_and_flag_convergence.md",
+      "title": "第三十八章　从矩阵幂到正交旗标：对称正定矩阵的 QR 迭代"
+    },
+    {
+      "id": "shifted-qr-polynomial-filters-and-deflation",
+      "file": "39_shifted_qr_polynomial_filters_and_deflation.md",
+      "title": "第三十九章　移位的多项式滤波和对称三对角矩阵的精确分离"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -129,6 +129,166 @@
       "title": "第二十三章　变量恰好用一次，为什么代入只会让式子变短"
     },
     {
+      "id": "additive-linear-rules-and-cut-elimination",
+      "file": "24_additive_linear_rules_and_cut_elimination.md",
+      "title": "第二十四章　加法分支为什么可以共用前提而不许复制资源"
+    },
+    {
+      "id": "positive-linear-formulas-and-resource-supports",
+      "file": "25_positive_linear_formulas_and_resource_supports.md",
+      "title": "第二十五章　用可选资源束精确计算正线性相继式"
+    },
+    {
+      "id": "exponentials-and-two-zone-linear-sequents",
+      "file": "26_exponentials_and_two_zone_linear_sequents.md",
+      "title": "第二十六章　可重用前提为什么要单独放一边"
+    },
+    {
+      "id": "intuitionistic-embedding-and-linear-resource-countermodels",
+      "file": "27_intuitionistic_embedding_and_linear_resource_countermodels.md",
+      "title": "第二十七章　哪些直觉主义推导要在分支上加叹号"
+    },
+    {
+      "id": "multiplicative-proof-structures-and-switching-trees",
+      "file": "28_multiplicative_proof_structures_and_switching_trees.md",
+      "title": "第二十八章　把乘法证明画成图：同一组原子怎样接成不同的证明结构"
+    },
+    {
+      "id": "proof-net-sequentialization-with-at-most-one-par",
+      "file": "29_proof_net_sequentialization_with_at_most_one_par.md",
+      "title": "第二十九章　从切换树找回推导：唯一的 par 怎样决定分割点"
+    },
+    {
+      "id": "switching-trees-and-exchange-dependencies",
+      "file": "30_switching_trees_and_exchange_dependencies.md",
+      "title": "第三十章　不用逐张画图，怎样检查所有乘法切换都是树"
+    },
+    {
+      "id": "cut-elimination-and-boundary-wiring",
+      "file": "31_cut_elimination_and_boundary_wiring.md",
+      "title": "第三十一章　切掉两棵对偶公式，最后哪些原子会接在一起"
+    },
+    {
+      "id": "unit-free-proof-net-category-and-tensor",
+      "file": "32_unit_free_proof_net_category_and_tensor.md",
+      "title": "第三十二章　把证明网当作映射，怎样计算复合和张量"
+    },
+    {
+      "id": "boundary-currying-and-multiplicative-duality",
+      "file": "33_boundary_currying_and_multiplicative_duality.md",
+      "title": "第三十三章　把一个输入挪进输出，为什么只是改接边界"
+    },
+    {
+      "id": "lambek-ordered-contexts-and-residuated-models",
+      "file": "34_lambek_ordered_contexts_and_residuated_models.md",
+      "title": "第三十四章　输入从左边用还是右边用，为什么要分成两种蕴涵"
+    },
+    {
+      "id": "lambek-cut-elimination-and-finite-proof-search",
+      "file": "35_lambek_cut_elimination_and_finite_proof_search.md",
+      "title": "第三十五章　消切时不能挪动队列，怎样仍有有限的证明搜索"
+    },
+    {
+      "id": "normal-modal-rules-and-loeb-frames",
+      "file": "36_normal_modal_rules_and_loeb_frames.md",
+      "title": "第三十六章　怎样用一个最靠后的反例解释 Löb 公理"
+    },
+    {
+      "id": "gl-finite-types-and-countermodel-bounds",
+      "file": "37_gl_finite_types_and_countermodel_bounds.md",
+      "title": "第三十七章　每往后走一次多留一只方框，怎样做出有限反模型"
+    },
+    {
+      "id": "guarded-modal-substitution-and-box-fixed-points",
+      "file": "38_guarded_modal_substitution_and_box_fixed_points.md",
+      "title": "第三十八章　把自己藏到方框之后，怎样解开一条自指公式"
+    },
+    {
+      "id": "simultaneous-elimination-and-gl-fixed-point-theorem",
+      "file": "39_simultaneous_elimination_and_gl_fixed_point_theorem.md",
+      "title": "第三十九章　几条方程互相调用，怎样消掉所有有守卫的自指"
+    },
+    {
+      "id": "hereditary-bases-and-goodstein-descent",
+      "file": "40_hereditary_bases_and_goodstein_descent.md",
+      "title": "第四十章　自然数越算越大，什么量却每次都下降"
+    },
+    {
+      "id": "fundamental-sequences-and-hardy-control",
+      "file": "41_fundamental_sequences_and_hardy_control.md",
+      "title": "第四十一章　从极限序数往下走，究竟该往哪一级走"
+    },
+    {
+      "id": "finite-type-recursion-and-numeric-representation",
+      "file": "42_finite_type_recursion_and_numeric_representation.md",
+      "title": "第四十二章　递归不只计算一个数，还可以逐层计算一个函数"
+    },
+    {
+      "id": "system-t-reducibility-and-strong-normalization",
+      "file": "43_system_t_reducibility_and_strong_normalization.md",
+      "title": "第四十三章　为什么可以在任意位置化简，计算却总会结束"
+    },
+    {
+      "id": "diagonal-lemma-and-rosser-independence",
+      "file": "44_diagonal_lemma_and_rosser_independence.md",
+      "title": "第四十四章　把公式的编号代回去，怎样得到真正的自指"
+    },
+    {
+      "id": "arithmetic-loeb-and-second-incompleteness",
+      "file": "45_arithmetic_loeb_and_second_incompleteness.md",
+      "title": "第四十五章　理论若证明“可证就真”，自己必须先证明什么"
+    },
+    {
+      "id": "type-abstraction-erasure-and-subject-reduction",
+      "file": "46_type_abstraction_erasure_and_subject_reduction.md",
+      "title": "第四十六章　给类型也设变量，化简还会保住原来的型吗"
+    },
+    {
+      "id": "system-f-reducibility-candidates-and-strong-normalization",
+      "file": "47_system_f_reducibility_candidates_and_strong_normalization.md",
+      "title": "第四十七章　类型可以代入自身，为什么规约还是会停"
+    },
+    {
+      "id": "system-f-church-data-and-closed-normal-forms",
+      "file": "48_system_f_church_data_and_closed_normal_forms.md",
+      "title": "第四十八章　没有布尔常量和自然数，闭合项还能剩下几种样子"
+    },
+    {
+      "id": "syntactic-relational-parametricity-and-free-theorems",
+      "file": "49_syntactic_relational_parametricity_and_free_theorems.md",
+      "title": "第四十九章　不拆开函数体，能从一个多态型推出多少等式"
+    },
+    {
+      "id": "kripke-evaluation-and-readback-of-open-terms",
+      "file": "50_kripke_evaluation_and_readback_of_open_terms.md",
+      "title": "第五十章　不寻找第一个红项，先求值再读回开项"
+    },
+    {
+      "id": "nbe-logical-relations-and-beta-eta-decision",
+      "file": "51_nbe_logical_relations_and_beta_eta_decision.md",
+      "title": "第五十一章　读回形状不够，还要证明它与原开项完全等价"
+    },
+    {
+      "id": "omega-formula-trees-and-standard-arithmetic-truth",
+      "file": "52_omega_formula_trees_and_standard_arithmetic_truth.md",
+      "title": "第五十二章　让全称量词拥有可数多个前提，算术真理和证明如何相遇"
+    },
+    {
+      "id": "persistent-sequents-and-recursive-omega-search",
+      "file": "53_persistent_sequents_and_recursive_omega_search.md",
+      "title": "第五十三章　不必猜哪一支为真，经典搜索仍能构造递归的无穷树"
+    },
+    {
+      "id": "polarity-sensitive-propositional-interpolation",
+      "file": "54_polarity_sensitive_propositional_interpolation.md",
+      "title": "第五十四章　不仅遗忘变量，还要遗忘某些变量的使用方向"
+    },
+    {
+      "id": "resolution-interpolation-and-monotone-circuits",
+      "file": "55_resolution_interpolation_and_monotone_circuits.md",
+      "title": "第五十五章　从归结反证抽取插值电路：证明中的每一步究竟贡献什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

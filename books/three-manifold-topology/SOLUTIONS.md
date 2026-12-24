@@ -862,3 +862,908 @@ $$
 **解。** 所给总度为 $2$，但绝对值之和至少为 $4$，式（18.3）给 $\chi_-\ge4(2g-2)>x_M(\phi)=2(2g-2)$。一般说，若两步都取等，三角不等式取等要求所有非零投影度同号，号与总度一致；若总度为零，则所有分支的度都必须为零。前一步取等要求每一分支分别耗费恰好的 $\max\{-\chi(S_i),0\}=(2g-2)|D_i|$，因为各分支的差都非负。不计度的分支因而只能是球面或环面；非零度分支的属应为 $1+(g-1)|D_i|$。这是相对于度不等式取等的判断，并不声称任意这样的分支能嵌入实现指定同调类。
 
 </div>
+
+
+## 第二十章
+
+[返回章末习题](20_framed_link_fillings_and_integral_linking_matrices.md#习题)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解 20.1。** 整关系矩阵为 $Q=\operatorname{diag}(2,3,0)$，故三条子午元分别给 $\mathbb Z/2,\mathbb Z/3,\mathbb Z$，没有混合关系，于是
+$$
+H_1(M)\simeq \mathbb Z/2\oplus\mathbb Z/3\oplus\mathbb Z.
+$$
+保留最后一条自由生成元表明矩阵非满秩，$Q^{-1}$ 不存在。第八章的挠配对仍有定义，但本题不能把整个 $3\times3$ 关系矩阵硬套进逆矩阵公式，也不能由两两链环数都是零推出链环本身就是分离的。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解 20.2。** $Q=\begin{pmatrix}3&1\\1&-2\end{pmatrix}$。第一列关系给 $u_2=-3u_1$，代入第二条 $u_1-2u_2=0$ 得 $7u_1=0$。因 $|\det Q|=7$，$u_1$ 正是七阶生成元。矩阵求逆得
+$$
+-Q^{-1}=\frac17
+\begin{pmatrix}-2&-1\\-1&3\end{pmatrix}.
+$$
+所以两个自配对依次为 $-2/7$、$3/7$。按倍数关系计算，$\ell(u_2,u_2)=9\ell(u_1,u_1)=-18/7\equiv3/7$；混合项也给 $-3(-2/7)=6/7\equiv-1/7$，两项均核对无误。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解 20.3。** 令 $\epsilon_i\in\{\pm1\}$ 记录是否反向，置 $E_\epsilon=\operatorname{diag}(\epsilon_1,\ldots,\epsilon_m)$。反向时与分支同向的 $\lambda_i$ 和须与分支正链环的 $\mu_i$ 均乘 $\epsilon_i$，所以整数斜率 $n_i\mu_i+\lambda_i$ 只整体乘 $\epsilon_i$，没有改变实际填充。链环数 $\ell_{ij}$ 乘 $\epsilon_i\epsilon_j$，对角 $n_i$ 不变。因此 $Q'=E_\epsilon Q E_\epsilon$，非奇异时 $-(Q')^{-1}=E_\epsilon(-Q^{-1})E_\epsilon$。同一个实际同调类从旧列 $u$ 换到新列 $E_\epsilon u$，另一列也同样换基；代入矩阵后四个符号矩阵两两抵消，故配对不变。即使 $Q$ 奇异，整关系商的换基同构也仍成立。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解 20.4。** $Q=\begin{pmatrix}4&2\\2&4\end{pmatrix}$。令 $x=u_1,\ y=u_2+2u_1$，这是整可逆换基。原关系 $4u_1+2u_2=0$、$2u_1+4u_2=0$ 变为 $2y=0$、$4y-6x=0$，等价于独立的 $6x=0$、$2y=0$。故为 $\mathbb Z/6\oplus\mathbb Z/2$，按不变因子升序为 $2,6$。原子午基中的配对矩阵为
+$$
+-Q^{-1}=\frac1{12}\begin{pmatrix}-4&2\\2&-4\end{pmatrix}.
+$$
+代入 $x=(1,0)^{\mathsf T}$、$y=(2,1)^{\mathsf T}$，得 $\ell(x,x)=-1/3$、$\ell(x,y)=-1/2$、$\ell(y,y)=-1\equiv0$，由对称性即得全部。直和表示的是群，配对在这组生成元中并非正交直和。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解 20.5。** 二次交矩阵为 $Q=\begin{pmatrix}1&1\\1&1\end{pmatrix}$，其像是由 $(1,1)^{\mathsf T}$ 张成的本原秩一子群，故 $H_1(M)\cong\mathbb Z$，可取 $u_1$ 为生成元。又 $H_1(W)=0$、$H_0(W)$ 自由，整系数普遍系数给 $H^1(W)=0$，由 Poincaré–Lefschetz 对偶得 $H_3(W,M)=0$。所以 $(W,M)$ 的长正合列给
+$$
+0\to H_2(M)\to H_2(W)\xrightarrow{Q}H_2(W,M).
+$$
+$H_2(M)$ 注入后恰是由 $(1,-1)^{\mathsf T}$ 张成的整数核，即两张有向二次基曲面之差对应的类来自边界。此处「核」说明边界的二次类来源，并不是一个可以用有理逆矩阵求配对的方向。
+
+</div>
+
+## 第二十一章
+
+[返回章末习题](21_rational_link_surgery_and_meridian_linking_form.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解 21.1。** 一分支的整数关系都是 $7u=0$，故两群同为 $\mathbb Z/7$；有理矩阵分别是 $[7/3]$、$[7/2]$，所以指定子午元的自配对为 $-3/7$ 与 $-2/7$。若保定向同胚把第一个子午元送到第二个的 $a$ 倍，须有 $3\equiv2a^2\pmod7$。但 $3/2\equiv5\pmod7$，非零平方剩余只有 $1,2,4$，故排除保定向同胚。反定向时后一配对变号，条件是 $3\equiv-2a^2\pmod7$；此时 $-3/2\equiv2$ 是平方，故配对不再给阻碍。满足这一条件仅说明在配对层面相容，不能由此推出给定的两个填充确有反定向同胚。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解 21.2。** 取第 $i$ 条斜率给第 $i$ 列，有
+$$
+A=\begin{pmatrix}3/2&1\\1&2\end{pmatrix},\qquad
+AD=\begin{pmatrix}3&1\\2&2\end{pmatrix}.
+$$
+第二条关系给 $u_1=-2u_2$，代入第一条给 $-4u_2=0$，且 $|\det(AD)|=4$，故 $u_2$ 是循环四阶生成元。$A$ 的行列式为 $2$，其逆的右下元为 $(3/2)/2=3/4$，所以 $\ell(u_2,u_2)=-3/4$。若把 $q_1=2$ 错乘到整矩阵的第一行，就不是从第一条斜率来的关系，不能用其结果替代这些子午坐标计算。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解 21.3。** 此时
+$$
+A=\begin{pmatrix}2&1\\1&1/2\end{pmatrix},\qquad
+AD=\begin{pmatrix}2&2\\1&1\end{pmatrix}.
+$$
+两列同为 $(2,1)^{\mathsf T}$，等价于唯一关系 $u_2=-2u_1$，故 $H_1(M)\cong\mathbb Z$。$\det A=2\cdot(1/2)-1=0$，不存在 $A^{-1}$，不能套用 (21.2)；本题一次同调的挠子群本身为零。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解 21.4。** 形式上把 $(6,2)$ 当作一条整关系，会写出 $\mathbb Z/6$，且有理矩阵是 $[3]$，由逆矩阵猜出的形式为
+$$
+([u],[v])\longmapsto -uv/3\pmod{\mathbb Z}.
+$$
+它模 $6$ 虽然良定义（改变 $6$ 的倍数只加整数），但若取 $v=1$，便知左核恰是 $u$ 为 $3$ 的倍数，即 $\{[0],[3]\}$；它不是非奇异的挠链环配对。实际简单斜率必须是本原的，将 $(6,2)$ 约成 $(3,1)$ 后得整关系 $3u=0$、$H_1(M)=\mathbb Z/3$，子午元自配对仍是 $-1/3$，但在正确的循环群上已非奇异。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解 21.5。** 中间分支按子午填充等于把原先取走的管重新装回；因此其余填充发生在只删去第 $1,3$ 分支的外部，且 $u_2=0$。这时两个分支的两两链环数是 $0$，故
+$$
+A=\operatorname{diag}(5/2,-3/2),\qquad AD=\operatorname{diag}(5,-3).
+$$
+一次同调为 $\mathbb Z/5\oplus\mathbb Z/3$，子午基的配对是对角矩阵 $\operatorname{diag}(-2/5,\,2/3)\bmod\mathbb Z$。不用知道剩余两分支是否是分离链环，就可由链环数得到这些不变量。若保留了 $q_2=0$ 的那一列在整方程中，可直接用 $u_2=0$ 消元；但有理矩阵要写 $p_2/q_2$，不能让分母为零。应先做还原或在整数关系中消元。
+
+</div>
+
+
+## 第二十二章
+
+[返回章末习题](22_acyclic_based_complexes_and_reidemeister_torsion.md#习题)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解 22.1。** 边界矩阵可逆，链复形无同调。把 $C_1$ 标准基的像作 $B_0$ 基，可得第零次行列式为 $6$、第一次为 $1$，因而挠量为 $1/6$。将 $C_1$ 的第一基向量加倍，会把边界矩阵第一列加倍，或者按基变换公式在度一乘 $2^{-1}$，故新的挠量是 $1/12$。同调未变，变的是指定基。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解 22.2。** $d_1d_2=6-6=0$，两张非零边界的秩均为一，故链无同调。取 $b_1=(2,3)$，其提升是 $C_2$ 的标准基。若选 $b_0=1$，可用 $(1/3,0)$ 提升；$C_1$ 的比较行列式为 $-1$，其余两个为 $1$，所以挠量为 $-1$。若改选 $b_0=2$，可用 $(0,-1)$ 提升；第零次比较行列式是 $2$，第一次是 $-2$，第二次仍是 $1$。交替乘积 $2^{-1}(-2)=-1$，确与第一选择相同。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解 22.3。** 把每个 $b_i$ 和对应的提升都向上移一度。它们相对于随链群移动的指定基的比较矩阵保持不变，但指数 $(-1)^{i+1}$ 变成 $(-1)^{i+2}$，所以每个因子都取倒数。题目特意保留边界矩阵原样；若换成带边界负号的常用平移约定，还需相应调整提升，得到的额外改变至多是可单独跟踪的符号。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解 22.4。** 一次边界经特征求值为 $i-1$，故挠量为 $(i-1)^{-1}=(-1-i)/2$，模长为 $1/\sqrt2$。把边的提升平移两步会把指定的一次基乘 $i^2=-1$，因而挠量乘 $(-1)^{-1}=-1$。这不改变模长；在除去 $\pm\chi(G)$ 的挠量类里也不改变结果。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解 22.5。** 写旧的零次基为 $c_0$。由 $d^2e=-df+3d c_1=-df+6c_0$ 得 $df=6c_0$。取 $f'=f-3c_1$，便有 $df'=0,de=-f'$，基变化行列式为一。新增部分是边界为 $-1$ 的两项链，挠量变化至多一符号。若按指定一次基 $(c_1,f)$ 计算，取 $b_0=2c_0$ 由 $c_1$ 提升，$b_1=3c_1-f$ 由 $e$ 提升，则一次比较行列式是 $1$，其余比较行列式是 $2,1$，交替乘积仍为 $1/2$。符号核对要和选定的胞腔排序放在一起。
+
+</div>
+
+## 第二十三章
+
+[返回章末习题](23_lens_space_join_cells_and_reidemeister_torsion.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解 23.1。** $2$ 模 $5$ 的逆元为 $3$，故 $\partial_1=t-1$、$\partial_2=1+t+t^2+t^3+t^4$、$\partial_3=t^3-1$。在 $\eta$ 处，轨道和为零而两个奇数次边界非零，挠量为 $[(\eta-1)(\eta^3-1)]^{-1}$ 的类。若反而取 $t=1$，则边界分别为 $0,5,0$，得到普通同调 $H_0=H_3=\mathbb Z$、$H_1=\mathbb Z/5$、$H_2=0$。普通整数链不无同调，不能把它代入本章的挠量定义；它同时忘掉了 $q=2$ 这项选择。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解 23.2。** 设 $rq\equiv1\bmod p$。若改用 $q'=r$，它的逆元为 $q$。将原来的特征值 $\eta$ 改标为 $\eta^r$，则新分母是 $(\eta^r-1)((\eta^r)^q-1)=(\eta^r-1)(\eta-1)$，与原式相同。因 $r$ 可逆，该变换对非平凡特征是置换。若 $q'=-q$，其逆元为 $-r$，而
+$$
+\eta^{-r}-1=-\eta^{-r}(\eta^r-1).
+$$
+因 $|\eta^{-r}|=1$，所以同一个特征的分母模长就不变。两种情况都得到同一个无序模长表，但这些计算本身只证明某项不变量相同。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解 23.3。** 记 $\zeta=e^{2\pi i/p}$，由
+$$
+\frac{z^p-1}{z-1}=\prod_{a=1}^{p-1}(z-\zeta^a)
+$$
+在 $z=1$ 的取值得 $\prod_{a=1}^{p-1}|1-\zeta^a|=p$。乘 $r$ 在非零模 $p$ 剩余类上是置换，即使 $p$ 合数也是如此。故式 (23.2) 的分母全部相乘为 $p^2$，挠量模长之积为 $p^{-2}$。这个积只依赖 $p$，所以 $L(7,1),L(7,2)$ 在此粗化下相同；它们的完整多重集却已由最大项区分。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解 23.4。** $3$ 模 $7$ 的逆元是 $5$。乘 $5$ 在按正负配对的三个指标上作循环 $1\to2\to3\to1$，故分母无序表为 $s_1s_2,s_2s_3,s_3s_1$。它与 $q=2$ 相同，与 $q=1$ 不同。挠量模长相同并不自行给出同胚。这里可直接构造：交换 $S^3$ 的两个复坐标，把权 $(1,2)$ 变成 $(2,1)$；以 $\zeta^2$ 重选生成元即为 $(1,4)$，再对第二坐标作复共轭得到 $(1,-4)=(1,3)\bmod 7$。两步坐标变换都在球面上给出同胚，因而下降为两个轨道商的同胚；不需要声称它保定向。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解 23.5。** 在模长相等的交界环面，原两个角度以 $\mathbb Z^2$ 为周期，取商还识别平移 $(1/p,q/p)$，故目标周期格就是题中的格。第一实心环面围绕 $z_2=0$ 的核心，第二坐标角度绕一周给其子午线 $\mu_1=(0,1)$；绕核心一次的经线可取 $\lambda_1=(1/p,q/p)$。这两向量确为边界的一组基，因为另一整周期 $(1,0)=p\lambda_1-q\mu_1$。第二实心环面的核心是 $z_1=0$，其子午线就是这个第一角度整圈。粘合后 $\mu_1$ 被第一实心环面杀掉，第二子午线关系成为 $p\lambda_1=0$。经第二章的属一粘合计算，这正给 $H_1=\mathbb Z/p$，独立核对了普通胞腔求值的结果。
+
+</div>
+
+## 第二十四章　绕底圆越来越多次，挠同调的大小怎样增长
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$a=3$，递推给 $u_4=47,u_5=123$，$u_6=3\cdot123-47=322$，$u_7=3\cdot322-123=843$。故 $\tau_6=320,\tau_7=841$。直接相乘，
+$$
+A^2-I=\begin{pmatrix}4&3\\3&1\end{pmatrix},
+\qquad A^3-I=\begin{pmatrix}12&8\\8&4\end{pmatrix}.
+$$
+前一矩阵行列式为负五、元素最大公因数一，所以 $G_2\simeq\mathbb Z/5$。后一行列式为负十六、元素最大公因数四，故其两个 Smith 因子都是四，$G_3\simeq(\mathbb Z/4)^2$。这些例子核对了递推给出的两个阶五和十六，并提供了递推没有直接给出的群结构。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+令 $N=\begin{pmatrix}0&3\\0&0\end{pmatrix}$，则 $N^2=0$、$A=-I+N$。当 $m$ 奇数，$B_m=-2I+mN=\begin{pmatrix}-2&3m\\0&-2\end{pmatrix}$，行列式四且最大公因数 $\gcd(2,3m)=1$，故 $G_m\simeq\mathbb Z/4$。当 $m$ 偶数，$B_m=-mN$，只有一个非零元素 $-3m$，于是 $G_m\simeq\mathbb Z\oplus\mathbb Z/(3m)$。具体 $m=1,2,3,4$ 时依次为 $\mathbb Z/4$、$\mathbb Z\oplus\mathbb Z/6$、$\mathbb Z/4$、$\mathbb Z\oplus\mathbb Z/12$。再添底圆自由因子才是完整一次同调。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+$A^2=-I,A^3=-A,A^4=I$。当 $m$ 余一或三时，$A^m-I$ 行列式二、元素最大公因数一，故 $G_m=\mathbb Z/2$、$b_m=1,\tau_m=2$。当 $m$ 余二，$A^m-I=-2I$，所以 $G_m=(\mathbb Z/2)^2$、$b_m=1,\tau_m=4$。当 $m$ 被四整除，$A^m-I=0$，得到 $G_m=\mathbb Z^2$、$b_m=3,\tau_m=1$。最后一种是两个自由纤维方向都留下来，挠子群平凡，而不是一个含零个元素的群。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+第一箭头把 $[v]\in G_m$ 变为 $[P_{m,q}v]\in G_n$，再投回 $G_m$ 得 $[P_{m,q}v]$。由于在 $G_m$ 中 $A^m$ 的作用为恒等，每一项 $A^{jm}v$ 都与 $v$ 同类，故该值为 $q[v]$。但另一顺序是在 $G_n$ 上求 $[P_{m,q}v]$，只知 $A^n$ 为恒等，通常不知 $A^m$ 为恒等，所以不能逐项换成 $v$。反例为迹三的标准矩阵、$m=1,q=2$：$G_1$ 平凡而 $G_2=\mathbb Z/5$，从 $G_2$ 投到 $G_1$ 再嵌回是零映射；乘二却是非零映射。这也说明两份整余群中的关系要分别核查。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+$\lambda$ 为实数，由（24.5）得
+$$
+\left|\frac{\tau_m}{|\lambda|^m}-1\right|
+=|(1-\lambda^{-m})^2-1|
+=|-2\lambda^{-m}+\lambda^{-2m}|
+\le2|\lambda|^{-m}+|\lambda|^{-2m}.
+$$
+若 $\lambda<-1$，奇数 $m$ 时 $\lambda^{-m}<0$，故 $1-\lambda^{-m}>1$，平方大于一；偶数 $m$ 时 $0<\lambda^{-m}<1$，故平方小于一。两种都逼近一，但可能从不同侧接近。
+
+</div>
+
+## 第二十五章　无限循环覆盖只差一圈，为什么要用 Laurent 多项式记同调
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+矩阵的两列给 $te_1=e_1$、$te_2=2e_1+e_2$，这就是 $tI-A$ 的两列关系。从第一式得 $t^{-1}e_1=e_1$，第二式左乘 $t^{-1}$ 整理得 $t^{-1}e_2=e_2-2e_1$。迭代正向作用得 $t^3e_1=e_1,t^3e_2=6e_1+e_2$。所以令 $t^3=1$ 后恰添关系 $6e_1=0$；没有针对 $e_2$ 的新关系，因为 $A^3-I$ 的像正是 $6\mathbb Z e_1$。周期商为 $\mathbb Z\oplus\mathbb Z/6$，添上底圆自由方向，$H_1(T_{f^3};\mathbb Z)=\mathbb Z^2\oplus\mathbb Z/6$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+$\Delta_f(t)=(t+1)^{2g}$。当 $m$ 偶数，$A^m-I=0$，所以一次同调为 $\mathbb Z^{2g+1}$。当 $m$ 奇数，$A^m-I=-2I_{2g}$，一次同调为 $\mathbb Z\oplus(\mathbb Z/2)^{2g}$。若 $g>0$，乘积（25.6）仅当单位根列表包含负一即 $m$ 偶数时为零；奇数次的绝对值为 $2^{2g}$，核对挠阶。若 $g=0$，曲面一次同调为零，空行列式 $\Delta_f(t)=1$，乘积永不为零，两种情况的覆盖同调都只是 $\mathbb Z$。这避免将空谱误作有负一特征值。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+$\Delta_f(t)=t^2+1$，特征值为 $\mathrm{i},-\mathrm{i}$，各几何重数一。$m=1$ 时乘积仅在 $1$ 求值，为二；无相符特征值，$b_1=1$。$m=2$ 时乘积为 $\Delta_f(1)\Delta_f(-1)=4$，仍无单位根相符，$b_1=1$。$m=4$ 时单位根包括 $\mathrm{i}$ 和 $-\mathrm{i}$，乘积为零，而这两个相符特征值各贡献一维，故 $b_1=1+1+1=3$。在后一情形不能用零乘积当挠阶；直接知 $A^4=I$，所以没有挠元（除零类）。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+二者特征多项式均为 $(t-1)^2$。对 $A$，有 $A^m-I=0$，故周期商为 $\mathbb Z^2$。对 $B$，设 $N=B-I$，则 $N^2=0$，$B^m-I=mN=\begin{pmatrix}0&4m\\0&0\end{pmatrix}$，所以周期商为 $\mathbb Z\oplus\mathbb Z/(4m)$。两个覆盖一次同调的自由秩分别是三与二。虽然单位根一的代数重数都是二，$A-I$ 的核维数为二而 $B-I$ 的核维数只有一；（25.7）读取的是这些几何重数，不是多项式的重根次数。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+按直和矩阵取行列式，
+$$
+\Delta_f(t)=(t^2-3t+1)(t+1)^2=t^4-t^3-4t^2-t+1.
+$$
+周期商是两个整数二阶余核的直和。对于 $A$，前三次分别为平凡群、$\mathbb Z/5$、$(\mathbb Z/4)^2$（由第二十四章算式）。对于 $C$，奇数次 $C^m-I=-2I$，余核 $(\mathbb Z/2)^2$；偶数次为零矩阵，余核 $\mathbb Z^2$。添上底圆方向后，三次覆盖的一次同调分别为
+$$
+\mathbb Z\oplus(\mathbb Z/2)^2,\qquad
+\mathbb Z^3\oplus\mathbb Z/5,\qquad
+\mathbb Z\oplus(\mathbb Z/4)^2\oplus(\mathbb Z/2)^2.
+$$
+故自由秩依次为一、三、一，有限挠阶依次为四、五、六十四。第二次覆盖的全行列式为零，但仍有五阶挠子群，因为两个辛平面中只有一个出现了秩损失。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+这里 $H^1(F)=0$，$H^0(F)$ 与 $H^2(F)$ 各为 $\mathbb Z$，单值变换在后二者上均为恒等。由 (26.2)，$H^1(Y)=\mathbb Z\theta$，且限制 $H^2(Y)\to H^2(F)$ 是同构，故 $H^2(Y)=\mathbb Z\sigma$，其中 $\langle i^*\sigma,[F]\rangle=1$ 确定符号。流形连通、闭而定向，故 $H^0(Y)\cong H^3(Y)\cong\mathbb Z$。由纤维对偶公式 (26.3)，
+$$
+\langle\theta\smile\sigma,[Y]\rangle
+=\langle i^*\sigma,[F]\rangle=1.
+$$
+纤维邻域、帽积和两张积图均无需全空间有一条由不动基点构造的闭路；若需验证 $\theta$ 本原，跨柱取普通路径即可。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$A-I=\begin{pmatrix}-1&-1\\1&-1\end{pmatrix}$ 的行列式为 $2$，含有单位项，故核为零，余核为 $\mathbb Z/2$。于是四次上同调群依次为 $\mathbb Z,\mathbb Z\theta,\mathbb Z\sigma\oplus\mathbb Z/2,\mathbb Z\mu$；取 $\sigma$ 限制至纤维为正生成元，取 $\langle\mu,[Y]\rangle=1$。底圆类 $\theta$ 的平方为零；与任意二次挠类 $\tau$ 相乘落到无挠的 $H^3$，所以 $\theta\smile\tau=0$。纤维对偶给 $\theta\smile\sigma=\mu$。除此之外，所有正次数类的乘积由线性和交换律从这条式子得到，次数超过三的则全部为零。例如 $\theta\smile(n\sigma+\epsilon\tau)=n\mu$，与 $\sigma$ 的提升选择无关。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$NL=4\mathbb Zu$，且 $i^*x=2u$。其陪集 $[2u]$ 非零且两倍在 $NL$ 中，故由 (26.5) 和乘积同态性，$\theta\smile x$ 的阶为 $2$。所有一次类限制都形如 $nu$，交数 $\omega(2u,nu)=0$，故 $(\theta\smile x)\smile H^1(Y)=0$，因为三次上同调由在基本类上的取值决定。也可从 $H^3(Y)$ 无挠直接看到这点。一类的阶为 $2$ 说的是它在二次群中非零；与一次类的配对只看到二次群的自由部分。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+若 $p_m$ 为源空间投影，底圆上的交换关系是 $p q_m=d_m p_m$，其中 $d_m$ 为正向度数 $m$ 的圆周覆盖。故 $q_m^*\theta=p_m^*d_m^*\eta=m\theta_m$。用全空间度数直接计算，$q_{m*}[T_{f^m}]=m[T_f]$，所以所求配对为 $m\omega(a,b)$。另一条路线是限制到同一个带的内部一个纤维，$q_m$ 在这张纤维上恒等，因而 $q_m^*\tilde a,q_m^*\tilde b$ 分别提升 $a,b$ 到 $T_{f^m}$；再用 $m\theta_m$ 和 (26.4)，也得 $m\omega(a,b)$。取 $A=-I$ 和 $m=2$ 时原空间的 $K$ 为零，所有一次类拉回后都限制为零；而双覆盖的 $\ker(A^2-I)$ 是整个 $\mathbb Z^2$，可以取一对交数为 $1$ 的纤维类产生非零三重配对。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+固定 $\gamma$ 并从任意提升 $x$ 中减去 $\langle x,[\gamma]\rangle\theta$，所得仍提升 $a$，且在 $\gamma$ 上取值零。其他初始提升形如 $x+n\theta$，减去的系数也随之加 $n$，所以所得唯一。唯一性与加法兼容，得到分裂 $s_\gamma$。
+
+任意另一分裂 $s$ 都唯一形如 $s(a)=s_\gamma(a)+\lambda(a)\theta$，其中 $\lambda:K\to\mathbb Z$ 为同态。由于 $L/K\cong NL$ 自由，群包含 $K\subset L$ 分裂，故 $-\lambda$ 可延拓到 $L$ 上的整数值同态。一次整上同调和一次整同调的对偶将这个延拓写成 $a\mapsto\langle a,\beta\rangle$，其中 $\beta\in H_1(F)$。选表示 $\beta$ 的纤维闭路并选交接基点（若原基点不在这张纤维内可先沿路径换基点），与 $\gamma$ 串联得 $\gamma'$。底圆绕数仍为 $1$，而
+$$
+\langle s(a),[\gamma']\rangle
+=\lambda(a)+\langle a,\beta\rangle=0 .
+$$
+由唯一性 $s=s_{\gamma'}$，这就穷尽所有可能分裂。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+$K=\mathbb Zu_1\oplus\mathbb Zu_2$，两基向量分属不同辛平面而相互正交，故 $R=K$。整数像是 $4\mathbb Zu_1\oplus6\mathbb Zu_2$，全在 $K$ 内，因此
+$$
+R/(K\cap NL)\cong\mathbb Z/4\oplus\mathbb Z/6.
+$$
+$a$ 的两个分量余类各有阶 $2$，故其底圆乘积有阶 $2$；$b$ 的两个余类分别有阶 $4,6$，故其底圆乘积有阶 $\operatorname{lcm}(4,6)=12$。这两个类都在任何三重配对中消失，但有不同的整数阶，不能靠实数或有理数运算恢复。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$K=\mathbb Zu_1\oplus\mathbb Zv_1\oplus\mathbb Zu_2$，$NL=5\mathbb Zu_2$，所以有理根基为 $\mathbb Qu_2$，且限制形式的非退化部分是第一块，秩为二。$L/NL=\mathbb Z^3\oplus\mathbb Z/5$。经曲面对偶这就是一次同调的纤维商，再加底圆生成元得到 $H_1(T_f)\cong\mathbb Z^4\oplus\mathbb Z/5$。第一块配对值是 $\omega(u_1,v_1)=1$，故相应三重杯积在基本类上取 $1$；$u_2$ 的陪集有阶 $5$，故相应二次杯积有阶 $5$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+有限和在左乘 $A$ 后循环换位，所以 $AP=P$，表明像在 $\ker N$ 中；在 $\ker N$ 上每项为恒等，故 $P$ 在那里是恒等。另一方面 $PN=(A^m-I)/m=0$，即 $P$ 把 $\operatorname{im}N$ 消去。因此两空间的交必为零，由 (27.2) 有 $R=0$。推论 27.2 说明底圆乘积的像没有非零挠类，这并非说整个 $H^2$ 没有挠。例如环面上 $A=-I$ 的平方是恒等，$NL=2\mathbb Z^2$，由 (26.2) 得 $H^2(T_f)\cong\mathbb Z\oplus(\mathbb Z/2)^2$；此时 $K=0$，这些挠类均不是 $\theta$ 与一次类的乘积。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+四列分别为 $e_1,\ e_1+e_2,\ e_3-e_4,\ e_4+e_1+e_2$。第一、第三列配对为 $1$；第二、第四列配对也为 $1$；第一与第二、第一与第四、第二与第三的配对均为零，第三与第四的配对为 $-1+1=0$。故列间配对和原基完全相同，$A$ 保辛。减去恒等后
+$$
+Ne_1=0,\quad Ne_2=e_1,\quad Ne_3=-e_4,\quad Ne_4=e_1+e_2.
+$$
+像在有理和整数下均由 $e_1,e_2,e_4$ 张成，核为第一坐标线。因此 $d=1$，且 $N^2e_1=N^2e_2=0$，$N^2e_3=-e_1-e_2$、$N^2e_4=e_1$ 独立，得 $d_2=2$。从 $e_3$ 起沿链依次变为 $-e_4,-e_1-e_2,-e_1,0$，前三次及起点独立，链长度为四。根基是 $\mathbb Qe_1$，其整数点已经包含在整数像内；余核只余 $\mathbb Ze_3$，没有挠。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+写 $V_0=\begin{pmatrix}1&0\\1&1\end{pmatrix}$。$UV_0^{-1}U=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，其平方为 $-I_2$，所以 $-I_2$ 和 $(-I_2)U_{-1}=\begin{pmatrix}-1&1\\0&-1\end{pmatrix}$ 都由把手上的扭转实现。$U_4,U_1$ 分别为四次和一次剪切，同样可实现。
+
+前一个新块减恒等得 $\begin{pmatrix}-2&1\\0&-2\end{pmatrix}$，行列式为 $4$ 且有单位项，因此余核为 $\mathbb Z/4$；第一把手乘恒等的余核为 $\mathbb Z^2$。后一矩阵减恒等后，两块余核分别为 $\mathbb Z\oplus\mathbb Z/4$ 与 $\mathbb Z$。故两种 $H_1$ 都是 $\mathbb Z^3\oplus\mathbb Z/4$，包括同一底圆秩一。前者固定辛平面给 $\theta$ 和两提升的三重配对值 $1$，后者的两个固定向量相互正交，给值零。两个 $H^1$ 的秩都为三。一次类平方虽然只由交换律推出其两倍为零，但再乘一次类后，结果落到 $H^3=\mathbb Z$，必为零。因此三重形式仍是交替的，分别由一个基三元组的值 $1$ 和 $0$ 确定，两种上同调环不能同构。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 代 $z=i$，得 $z_0=i$、$z_1=(1+i)/2$、$z_2=1+i$。其主辐角分别为 $\pi/2,\pi/4,\pi/4$，和为 $\pi$，每个角分别出现在对应的两条相对边。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 原次序的交比是 $2i/(1+i)=1+i$。新次序中，分子为 $(1-(1+i))(0-2)=2i$，分母为 $(1-2)(0-(1+i))=1+i$，所以仍是 $1+i$。这正是保持形状的相对边互换。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 有
+$$
+\frac1{1-z}=\frac{1-x+iy}{(1-x)^2+y^2},
+\qquad
+\frac{z-1}{z}
+=1-\frac{x}{x^2+y^2}+i\frac{y}{x^2+y^2}.
+$$
+两者虚部均为正。直接乘为 $z(z-1)/(z(1-z))=-1$。这里三角形三个角的解释将主辐角和固定为 $\pi$，并非只知道模 $2\pi$ 的和。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 六个形状的积为 $e^{2\pi i}=1$，二面角和为 $2\pi$，是普通的边邻域。十二个的积也为一，但二面角和是 $4\pi$。沿轴虽然没有位移，法向截面却走了两圈，所以不是普通双曲边。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 总角度为 $6(\pi/3)=2\pi$，积为 $2^6e^{2\pi i}=64$。回返作用使轴上高度 $t$ 变为 $64t$，沿向上的轴的有向位移为 $\int_t^{64t}ds/s=\log64$。角度填满圆周，但是回来的不是原轴点，因而普通边的条件不成立。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 对称关系给 $x-1=-y$、$y-1=-x$。在 $h=1$ 时 $x/y=(-3+4i)/5$，故 $s_1=s_3=(-3+4i)/5$，而 $s_2=(y/x)^2=(-7+24i)/25$。三者虚部正；中间形状是首形状的逆平方，所以乘积为一。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 旧块 $(a,b,c,d)$ 沿第一对顶点 $ab$ 的形状是 $x$。在旧块 $(a,c,b,e)$ 中共有同一外边 $ab$，但它现在连接第零和第二顶点；相应形状按 (28.2) 是 $1/(1-(1-y))=1/y$。积为 $x/y$，与新块 $(a,b,e,d)$ 在 $ab$ 处的形状相同。另两只新块分别缺少 $a$ 或 $b$，不参加这条边的外角合成。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 因 $y=\bar x$ 且 $\arg x=\theta\in(0,\pi/2)$，有 $s_1=s_3=e^{2i\theta}$、$s_2=e^{-4i\theta}$。首末两项总在上半平面。中间一项的虚部是 $-\sin(4\theta)$，在 $4\theta\in(0,2\pi)$ 内为正，当且仅当 $4\theta\in(\pi,2\pi)$。于是 $\theta>\pi/4$ 等价于 $h>1/2$，和测地半圆穿过底面内部的判据一致。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 此时 $\theta=\pi/3$，有 $x=1-y=e^{i\pi/3}$ 和 $e^{-4\pi i/3}=e^{2\pi i/3}$，三个新形状都是 $e^{2\pi i/3}$。代入 (29.2) 得等式。四面体非退化，其体积为正，所以一块旧块是新块体积的 $3/2$ 倍。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 此时 $\theta=\pi/4$，三个形状依次为 $i,-1,i$。形状 $-1$ 为实数，意味着该块的四理想点都在一张测地平面上，体积为零；不是正向三维理想四面体。尽管 $i(-1)i=1$，边的公式中已经缺少了正向非退化楔形的前提，代数积不能替代这一前提。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 三条邻边所在竖直面在平面投影上分别通过 $0,1,z$ 的相应两点，故截面正是这个欧氏三角形缩尺 $1/Y$。三边长是 $1/Y,|z|/Y,|1-z|/Y$。底边 $01$ 原长为一，原三角形高为 $\operatorname{Im}z$，故截面积为 $\operatorname{Im}z/(2Y^2)$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 线段映到高度 $2Y$ 的水平面，坐标向量在平面旋转 $90^\circ$ 并放大二倍。若原坐标长度为 $\ell$，双曲截面长度是 $\ell/Y$；新坐标长度为 $2\ell$，新的双曲截面长度是 $2\ell/(2Y)=\ell/Y$，不变。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 从第一块 $Y$ 开始，第二块 $2Y$、第三块 $6Y$，沿最后一步回到 $(1/6)6Y=Y$，故配齐。若最后改为 $1/5$，回返高度成为 $6Y/5$；无论怎样统一缩放 $Y>0$，回返倍数总是 $6/5$，所以不存在三个相容高度。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 横向每一方向的长度倍数都是 $e^{-s_0}$，故面积为 $Ae^{-2s_0}$，尾部体积为 $\int_{s_0}^\infty Ae^{-2s}ds=(A/2)e^{-2s_0}$。沿任一路径，长度元至少为 $|ds|$，从 $s_0$ 走到 $S$ 已至少 $S-s_0$；让 $S\to\infty$ 就是无限长度。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 固定点满足 $(1-a)z=b$，所以 $a\ne1$ 时唯一固定点是 $z=b/(1-a)$。万能覆盖的非恒等甲板变换不能固定任何点，否则由提升唯一性它就处处是恒等。又因平坦定向环面的甲板变换保持取向，平面等距的线性部分只能是这样的复数 $a$，故只剩 $a=1$ 的平移。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** $\widehat L^2=p^2+q^2$，阈值要求和不超过二。非零本原整数对按整体变号选代表，就是 $(1,0),(0,1),(1,1),(1,-1)$，前两个长度一，后两个长度 $\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 对 $(u,v+u)$，$\tau'=\tau+1$，新坐标为 $(p-q,q)$，分子分母都不改。对 $(v,-u)$，$\tau'=-1/\tau$，新坐标为 $(q,-p)$。这时 $p'+q'\tau'=q+p/\tau=(p+q\tau)/\tau$，且 $\operatorname{Im}\tau'=\operatorname{Im}\tau/|\tau|^2$，相同的因子在比中抵消。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** $\widehat L^2=p^2/4+4q^2$。若 $q=0$，本原性要求 $p=\pm1$；若 $q=\pm1$，达到阈值需要 $p=0$；若 $|q|\ge2$ 已经超出。只有 $(1,0),(0,1)$ 两种斜率。$2u,3u,4u$ 是同一方向上重复绕行的向量，不是新的本原方向。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 取边长 $s$，面积 $s^2\sin(\pi/3)=1$ 给 $s=\sqrt{2/\sqrt3}$。格向量平方长度为 $s^2(p^2+pq+q^2)$，所以最短条件为 $p^2+pq+q^2=1$。因左侧又是 $(p+q/2)^2+3q^2/4$，只需检查 $q=0,\pm1$。解按整体变号恰给 $(1,0),(0,1),(1,-1)$ 三条不带方向的斜率。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 按单位面积格的基本域估计，带方向的非零点数为 $\pi R^2+O_{\Lambda_0}(R+1)$，按整体变号配对后主项为 $\pi R^2/2$。本原对的主项为 $3R^2/\pi$，两者相除趋于 $6/\pi^2$。最短的少数对可能和该比例差得很多，此结论只关于 $R\to\infty$。
+
+</div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** $f_-$ 送到 $f_+$，即右列 $(0,1)$ 保持纤维，最小交数零。虽然第一列带有四份 $f_+$，这只是截面方向的扭转，不改变纤维圆。式 (32.2) 的交集是无限循环中心，可用接缝内共同的 $f_+$ 作为生成元。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 交换粘合将 $f_-$ 送到 $s_+$，两斜率为 $(1,0)$ 和 $(0,1)$。公共接缝群是 $\mathbb Z^2$，这里一个子群只占第一坐标、另一个只占第二坐标，交只有零，即群的单位。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 行列式 $1-2=-1$，两纤维斜率为 $(2,1)$ 和 $(0,1)$，最小交数是二。由 §32.3，当 $b=2\ne0$ 时，没有非平凡元素中央化某个有限指数子群；正常无限循环群的生成元必中央化保持它正向的指数至多二子群，所以这样的正常子群不存在。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 若一个约化词 $w$ 不是 $x$ 的幂，可写为 $x^r v x^s$，其中 $v$ 非空、首尾都不是 $x^{\pm1}$。则 $w x^2 w^{-1}=x^r v x^2 v^{-1}x^{-r}$ 约化后仍含 $v$ 的非 $x^{\pm1}$ 字母，不可能等于 $x^2$。所以与 $x^2$ 交换的 $w$ 必为 $x$ 的幂。同理，与 $y^3$ 交换使它为 $y$ 的幂，两条件合起来只有单位。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 若 $gA_-g^{-1}=A_-$，则 $g$ 把 $A_-$ 在陪集树上的固定点全体送到其自身。这个固定点只有 $A_-$，故 $g$ 固定该顶点，属于顶点稳定子 $A_-$。反向包含显然。论证需要唯一固定点；接缝群单射给出 事先所需的子群识别，却不足以单独取代这一步。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 由 (33.2)，自由秩为 $2+4=6$，另有 $\mathbb Z/5\mathbb Z$，接缝像就是这五阶项。关系为 $[f_-]=-4[f_+]=[f_+]$，后一个等号按五取模。因 $b=1\ne0$，基本群的中心平凡，不能把这条五阶同调类当成中心元。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** $A_0$ 的行列式是 $-1$，$A_1$ 的是 $7-8=-1$。两者 $c=4$，自由秩均为两块把手数之和，余下都是 $\mathbb Z/4\mathbb Z$。但 $A_0$ 有 $b=0$，基本群中心为 $\mathbb Z$；$A_1$ 有 $b=2$，中心平凡。同胚会诱导基本群同构，而同构必保中心，所以不可能同胚。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 交换矩阵给 $c=1,d=0$，故 (33.1) 使 $[f_+]=[f_-]=0$。在基本群中，接缝 $\mathbb Z^2$ 注入，两纤维分别是该群的两个原始方向，当然都是无限阶。消失发生在交换化以后，因此并不造成环面上的零伦圈或压缩盘。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 因行列式负一，有 $A^{-1}=\begin{pmatrix}-d&b\\c&-a\end{pmatrix}$。两条非对角项仍是 $b,c$，故纤维交数和环面像的同调阶不变。反向关系给 $[f_+]=-a[f_-]$，而原式给 $[f_-]=d[f_+]$，合并后 $[f_+]=-ad[f_+]$；由于 $ad-bc=-1$，差额只是 $bc[f_+]=0$。当 $c=0$，两系数精确地互为逆，不必取模。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** $c=0,d=1$，故两边界纤维在同调中相等，并生成最后一项自由 $\mathbb Z$。但 $b=3$，所以中心平凡，也没有正常无限循环子群。这个自由同调类只记录交换化后有一个额外生成元，不给未交换化的群规定一个全局纤维子群；原来的两斜率事实上相交三次，不能直接拼接成同一圈纤维。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 绕边界的回路对应绕单分支点一圈，故两层交换，边界原像连成一条圆。覆盖的 Euler 示性数为 $2\chi(D^2)-1=1$。连通可定向、一个边界圈、Euler 数为一，故曲面是圆盘。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** $\bar v=(0,1)$，所以 $(0,0)$ 与 $(0,1)$ 配对、$(1,0)$ 与 $(1,1)$ 配对。$v'$ 有同一模二方向，端点配对一模一样；但两个原始整数向量不互为正负，环面的整斜率不同，粘合时不能只按端点配对合并。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 取补列 $(1,1)$，行列式 $3\cdot1-2\cdot1=1$；取补列 $(-1,-1)$，行列式为 $-1$。两者都与半转交换、都把第一坐标方向送到 $(3,2)$，因此下降后给出对应斜率的标记；区别是是否保环面的定向。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 对 $z$，先半转后平移给 $-z+a$，相反次序给 $-z-a$，在环面上相等恰当且仅当 $2a\in\mathbb Z^2$。这时平移会同时给四标点的所有模二标号加上同一个 $2a\bmod2$，所以每对的差不变。四分之一的非二阶平移不能这样下降。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 周期为 $2((2,3/2)-(1/2,0))=(3,3)$，模二差是 $(1,1)$；端点环面代表分别是 $(1/2,0)$ 与 $(0,1/2)$，在四点标记中为 $(1,0),(0,1)$。但 $(3,3)$ 非原始；因此这样的平面提升轨迹虽然可以是一条路径，却不能来自题设那种内部无标点、嵌入枕形球的弧。模二端点数据单独看不出这个嵌入障碍。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 第一组 $p$ 偶，故底链环有两个组件；覆盖的一阶同调为 $\mathbb Z/6$，$a$ 的自配对为 $-5/6=1/6\bmod\mathbb Z$。第二组 $p$ 奇，是一个底结；覆盖同调为 $\mathbb Z/7$，自配对为 $-2/7=5/7\bmod\mathbb Z$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 代入 $\ell_B=\ell'_B-km_B$，斜率成为 $(q-kp)m_B+p\ell'_B$，故 $q$ 改为 $q-kp$。芯圆类没有改变，因为 $m_B$ 在 $B$ 中为零；新分数 $-(q-kp)/p=-q/p+k$ 与原分数模整数相同。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** $(1,3)$ 的覆盖是 $S^3$，底链环一个组件；$(0,1)$ 的覆盖是 $S^1\times S^2$，底链环有两个组件。后一情形的芯圆类无限阶，不在挠子群中，也没有一个非零正倍数可用二维链填住，故不能把它代入 $-q/p$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 从 $(0,0)$ 出发先走第一侧到 $(1,0)$，再走第二侧到 $(0,1)$，回第一侧到 $(1,1)$，最后走第二侧回 $(0,0)$。四点都在同一个四步循环上，因此闭链环只有一个组件，不是两个二步圈。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 两者对原选生成元读出的是 $-1/7$ 与 $-2/7$，但改变生成元允许把分子乘单位平方。在模七中 $2=3^2$，所以第一份用三倍生成元时读数为 $-9/7=-2/7\bmod\mathbb Z$，两份配对同构。因此这一不变量不能区分它们；只有配对不等价才能推出无保向同胚，配对相同本身不给完整分类。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 盘的第一同调为零，故两份包含矩阵都是空矩阵，覆盖 Alexander 模是零模。其第零 Fitting 理想正是单位理想（不需额外关系即可呈示零模），与约定的空行列式一相符。于是 Alexander 多项式取一；若约定为零，便错误地把零模读成具有非平凡自由部分的呈示。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 链接数在两个循环变量中双线性，且推离与取整数和相容，故 $V'=P^{\mathsf T}VP$。于是新呈示矩阵为 $P^{\mathsf T}(tV-V^{\mathsf T})P$；因 $\det P=\pm1$，取行列式前后相差 $(\det P)^2=1$。因此单纯换基甚至不需要另乘 $t$ 的单位幂。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** $V-V^{\mathsf T}=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$，而 $tV-V^{\mathsf T}=\begin{pmatrix}t-1&-1\\t&t-1\end{pmatrix}$。故 $\Delta(t)=(t-1)^2+t=t^2-t+1$，在 $1,-1$ 两点的值分别为一、三。且 $t^2\Delta(t^{-1})=1-t+t^2=\Delta(t)$，核对了互反关系。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 令 $s=t-1$，矩阵为 $\begin{pmatrix}as&bs-1\\(b+1)s+1&cs\end{pmatrix}$。两个非对角项相乘为 $b(b+1)s^2-s-1$，所以行列式为 $(ac-b(b+1))s^2+s+1$，即所给式子。在 $t=-1$ 时等于 $4(ac-b(b+1))-1$，恒为奇数。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 呈示矩阵为 $\begin{pmatrix}0&-1\\t&0\end{pmatrix}$，行列式 $t$ 本身就是 Laurent 单位，故可正规化为多项式一。多项式按最大指数减最小指数定义的不随单位幂改变的次数为零，而该曲面第一同调秩二。这表明矩阵大小给次数上限，却不保证最高和最低项实际上都非零；也不能从多项式一断言这一份所选曲面必为盘。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** $V+V^{\mathsf T}=\begin{pmatrix}2&1\\1&2\end{pmatrix}$ 的行列式为三，而全部一阶子式的最大公因数是一，故 Smith 因子为 $1,3$。由 (37.3)，$H_1(\Sigma_2(K);\mathbb Z)\cong\mathbb Z/3$；单位因子对应零循环因子，不另产生自由部分。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** $\det\begin{pmatrix}t-1&-1\\t&1-t\end{pmatrix}=-t^2+3t-1$，代 $t=-1$ 得负五。对称矩阵为 $\begin{pmatrix}2&1\\1&-2\end{pmatrix}$，行列式负五且矩阵中有单位一，Smith 因子为 $1,5$。因而一阶同调为 $\mathbb Z/5$。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** $\Delta=t^2-t+1$。在三次单位根 $1,\zeta,\zeta^2$ 中，第一值为一；对另两根用 $\zeta^2+\zeta+1=0$ 得 $\Delta(\zeta)=-2\zeta$、$\Delta(\zeta^2)=-2\zeta^2$，乘积为四，故三重时一阶同调有限且阶四。六次单位根中恰有两个是多项式的根，它们是本原六次根。相应二阶矩阵有常数非对角项 $-1$，秩恰一，故两个根各给核维数一，其他四根给零核维。由 (37.4) 得自由秩二；乘积为零只反映行列式消失，不是一个有限群的阶数，也未说明挠部分为何物。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 对称矩阵是 $\begin{pmatrix}6&3\\3&6\end{pmatrix}$，行列式为二十七，全部一阶子式的最大公因数为三，故第二 Smith 因子为 $27/3=9$。一阶同调是 $\mathbb Z/3\oplus\mathbb Z/9$，并非循环群。$\Delta(-1)$ 的绝对值只给出二十七这一阶数，单凭这一数不能决定群的指数或各 Smith 因子。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 对任意 $n$ 次单位根，$\pm\zeta^j$ 均非零且模长一，所以 (37.4) 给自由秩零，(37.5) 给有限群阶一，即 $H_1=0$。但一阶整数同调只记录基本群的交换化；其消失并不自动证明基本群平凡。这个计算尚不能当作三维球面判据。若能再证明闭连通三流形的基本群平凡，才可使用三维 Poincaré 定理得球面；这里没有提供这一步。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 令 $s=t-1$，商环满足 $s^{p^k}=0$。若 $f=f_0+sg$、$f_0\in\mathbb F_p^\times$，其逆元为
+
+$$
+f_0^{-1}\sum_{j=0}^{p^k-1}(-f_0^{-1}sg)^j,
+$$
+
+乘回去时只剩一份幂零项的高次幂，恰为零。Seifert 呈示矩阵的行列式在 $t=1$ 的值是 $\Delta(1)=1$，所以符合非零常数条件并可逆。通过伴随矩阵除以此单位行列式即可给出矩阵的逆元。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 模二只有相关不可约二次因子 $t^2+t+1$，其根阶为三，Smith 指数一。因此只要 $n$ 的奇数部分能被三整除，就贡献二维，否则零。列出的层数依次为 $3,4,6,9,12$，其奇数部分为 $3,1,3,9,3$，模二维数分别为 $2,0,2,2,2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 模三相关因子为 $t+1$、指数二。若除去 $3^k$ 的部分为偶数，贡献 $\min(2,3^k)$，否则零。因此 $n=2,6,8,9,18$ 的维数依次为 $1,2,1,0,2$。$2$ 与 $6$ 的与三互素部分同为二，但前者的局部商只含一次 $t+1$，后者由于 Frobenius 含 $(t+1)^3$，使呈示矩阵的整个二次因子都保留下来。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 呈示矩阵仍含单位 $-1$，故模五 Smith 形为 $(1,\overline\Delta)$。此时 $\Delta(t)=-t^2+3t-1$，模五为 $-(t+1)^2$。相关一次因子根为 $-1$，只在与五互素部分为偶数时出现，贡献 $\min(2,5^k)$。故 $n=2,4,5,10$ 的模五维数分别为 $1,1,0,2$。其中五重覆盖的结论与素数幂一般定理一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 当 $n=m$，$k=0$，截断指数上限一，所以两列表分别贡献 $2(1+1)=4$ 与 $2(0+1)=2$ 维。$n=3m$ 时截断指数上限三，分别贡献 $2(2+2)=8$ 与 $2(0+3)=6$ 维。两者行列式中的 $f$ 次数都是四，但各项分配不同，故截断后的维数不同。这是需保留初等因子的具体理由。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 递推 $S_0=2,S_1=3,S_n=3S_{n-1}-S_{n-2}$ 得到
+
+$$
+S_2=7,\quad S_3=18,\quad S_4=47,\quad S_5=123,\quad S_6=322.
+$$
+
+群阶为 $S_n-2$，所以第五、六重覆盖的群阶分别是 $121,320$。递推保留整数精度，无需求代数根的近似值。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 依据 $\gcd(6,n)$，$n=4,6,9,10,15$ 对应的公因子为 $2,6,3,2,3$。当公因子二时 $d=3$，贡献 $\Phi_3(1)^{\varphi(6)/\varphi(3)}=3$；为三时 $d=2$，贡献 $\Phi_2(1)^2=4$。第六重时公因子六而 $d=1$，积为零，呈示矩阵退化，一阶同调非有限。故依次为 $3,\text{非有限},4,3,4$，不能把第六重的零结果式当成挠群的阶。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** $\varphi(12)=4$。对于 $n=2,3,4,6,8,12$，$d=12/\gcd(12,n)$ 分别为 $6,4,3,2,3,1$。$d=6$ 时 $\Phi_6(1)=1$；$d=4$ 与 $d=3$ 的 Euler 函数均为二，贡献分别是 $2^2=4$ 与 $3^2=9$；$d=2$ 时 $\varphi(2)=1$，贡献 $2^4=16$；$d=1$ 时结果式为零。因此列表为 $1,4,9,16,9,0$。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 二次多项式根为 $\rho=(3+\sqrt5)/2$、$\rho^{-1}$，而另一因子为 $\Phi_6$。若 $6\nmid n$，阶为
+
+$$
+\big(\rho^n+\rho^{-n}-2\big)
+\begin{cases}
+1,&\gcd(n,6)=1,\\
+3,&\gcd(n,6)=2,\\
+4,&\gcd(n,6)=3.
+\end{cases}
+$$
+
+最后一因子在有限的正整数间取值，故沿非退化层的 $n^{-1}\log|H_1|$ 极限为 $\log\rho$。当六整除 $n$ 时 $\Phi_6$ 的因子产生零行列式，覆盖有正自由秩；此时要用完整呈示的核和整数 Smith 形，不能套有限群阶的乘积式。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 任何 $n$ 次单位根 $\zeta$ 满足 $|\zeta^k|=1$，乘上 $t^k$ 或符号只会改变单位根积的相位而不会改变模长。附加的零根在 $M(P)$ 中只贡献 $\max(1,0)=1$，负号也不改首系数绝对值。整数多项式非零首系数的绝对值至少一；若另一根的模大于一，$M(P)>1$，所以无单位圆根假设下的指数增长率 $\log M(P)>0$。次数只计根的数量，不测其模长与首系数；例如 $t^2-3t+1$ 与 $t^2-4t+1$ 同为二次且无单位圆根，但最大根不同，因而 Mahler 测度及增长率不同。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** $9\lambda(x,y)=\lambda(9x,y)=0$，同样 $25\lambda(x,y)=0$。因 $9,25$ 互素，取它们的整数线性组合为一，直接得 $\lambda(x,y)=0$。同理所有不同主要部分正交；若某主要部分中元素与该部分皆正交，也自动与其他主要部分正交，故与全群正交。整体非奇异使元素为零，于是每一主要部分配对单射到其对偶，由两群基数相同即为非奇异。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 取新基 $u=e_1+e_2,\ v=e_1-e_2$，换基矩阵行列式 $-2$ 在模二十五下为单位。$u$ 的自配对分子二、$v$ 的自配对分子负二，彼此配对零，得到 $\operatorname{diag}(2,-2)/25$。行列式分子为 $-4$，在模五下为一，是平方；由 (40.1) 与 $I_2$ 合同。这里不必假设非零元素二自身为平方；成对的非平方块可以合同消去。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 模七的非零平方为 $1,2,4$。第一份行列式分子二为平方，第二份分子三非平方，故不合同。二维代谢条件为行列式平方类等于 $-1=6$ 的非平方类，所以第二份代谢，第一份不代谢。对第二份，向量 $(2,1)$ 的自配对分子 $4+3=7$ 模七为零，非零向量生成一阶七的全零子群；其阶为总群阶四十九的平方根，故为代谢子群。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 秩四，$m=2$，故 (40.3) 要求平方类 $(-1)^2=1$，$I_4$ 行列式为一，通过。显式取 $u=(1,1,1,0)$、$v=(0,1,-1,1)$，模三有 $u^{\mathsf T}u=v^{\mathsf T}v=3=0$、$u^{\mathsf T}v=1-1=0$。首尾坐标知线性无关，生成九阶全零子群，即代谢子群。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 若有代谢子群，则其阶平方是 $p^k$，所以 $k$ 必为偶数。若 $k=2j$，取 $p^jT$，其两个元素配对是分母 $p^{2j}$ 约掉后为整数的类，故全零，阶 $p^j$ 正是总阶的平方根。一般有限阿贝尔群的任一子群都按素数主要部分分解（取各素数分量可通过整倍数投影实现）；配对又在不同素数部分正交，于是 $L^\perp$ 也逐素数分解。$L=L^\perp$ 恰等价于每个主要分量为代谢子群；反向由它们的直和实现。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 若已在子群 $L'$ 上定义字符，加入元素 $v$，令 $m$ 为 $v+L'$ 在商中的阶，取 $\zeta\in\mathbb Q/\mathbb Z$ 满足 $m\zeta=\chi(mv)$（乘整数 $m$ 为满射）。在 $L'+\langle v\rangle$ 上置 $\chi'(w+jv)=\chi(w)+j\zeta$。不同表示之差的 $j$ 是 $m$ 的倍数，相应 $\chi(w)$ 的变化正被 $m\zeta$ 抵消，故良定义。有限步扩展到全群。对 (41.4)，杀掉 $K$ 的字符先定义在 $T/K$，经同构视作 $\operatorname{im}i_*$ 上的字符，按上述方法延拓到 $H_1(W)$。反向拉回自然杀掉核，故像恰为 $K$ 的消去子群。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** 取生成元自配对为 $a/n^2$（$\gcd(a,n)=1$），对 $nu,nv$ 的配对为 $auv$ 模整数，即零。$nT$ 阶为 $n$，是总阶的平方根，由 (40.2) 即等于自身正交补。第 41.3 节只从围填推出这份代谢条件，未证明反向，因此无法凭其通过判定实际存在有理同调球。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 设 $Y$ 的自配对分子为单位 $a\bmod7$。$Y\#Y$ 的秩二行列式分子为 $a^2$，平方类正，而 $-1=6$ 在模七下非平方，故由 (40.3)、(41.5) 不能围填。$Y\#(-Y)$ 的分子为 $a,-a$，子群由 $(1,1)$ 生成，自配对零，且阶七，障碍通过。改为五后，$-1=4$ 为平方，$a^2$ 的平方类恰与 $-1$ 一致，所以同向连通和的链环障碍也通过；例如全零生成元 $(2,1)$ 的分子为 $a(4+1)=0\bmod5$。这不推出围填存在。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 从 $Y$ 挖去一个开三球，得到 $Y^\circ$。由 Mayer–Vietoris，$H_1(Y^\circ;\mathbb Z)\cong H_1(Y;\mathbb Z)$；有理系数下 $H_3(Y)\to H_2(S^2)$ 的边缘映射将基本类映到边界球面生成元（局部定向），故为同构，连同其他同调段得到 $Y^\circ$ 有理同调为点。令 $W=Y^\circ\times[0,1]$ 并圆滑角部，则 $W$ 有理同调为点，边界是 $Y\#(-Y)$。两端包含到积空间后均同伦于对同一 $Y^\circ$ 的识别，故在忽略取向的同调标号下，边界 $T\oplus T\to H_1(W)=T$ 的映射为 $(u,v)\mapsto u+v$，核为 $\{(u,-u)\}$。此反对角子群对配对 $\lambda_Y\oplus(-\lambda_Y)$ 全零且大小为 $|T|$，正是 (41.5) 的代谢子群。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 总群阶 $5^4=25^2$，满足第一道平方检验。但固定群为四维 $\mathbb F_5$ 空间，秩四对应 $m=2$，代谢要求行列式分子平方类为 $(-1)^2=1$。指定矩阵的行列式分子为二，而模五非零平方只有一、四，故非平方。由 (40.3) 无代谢子群，由 (41.5) 不能作为有理同调四球的边界。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 尾递推 $p_5=0,p_4=1,p_3=4,p_2=2\cdot4-1=7,p_1=3\cdot7-4=17$，负连分数 $17/7$。交矩阵负定，签名 $-3$，边界同调 $\mathbb Z/17$，首生成元自配对 $7/17$。由 (42.6) 第一列 $-(7,4,1)^T/17$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 首权重 $\lceil13/5\rceil=3$，余数 $3\cdot5-13=2$，下一分数 $5/2$；其次权重三，余数 $3\cdot2-5=1$，下一分数 $2/1$ 终止。故表示为 $[3,3,2]^-$。尾递推从一、零开始得到 $2,5,13$，核对分子十三、分母五。边界群 $\mathbb Z/13$，首生成元的自配对 $5/13$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 尾数为 $p_5=1,p_4=2,p_3=3,p_2=4,p_1=5$，逆矩阵第一列 $-(4,3,2,1)^T/5$。由关系得 $u_2=2u_1,u_3=3u_1,u_4=4u_1$，群阶五。末生成元自配对 $(4)^2(4/5)=64/5\equiv4/5$，因为 $4^2\equiv1\bmod5$。末元的倍数四在模五可逆，故它也是生成元；对于任意其他生成元，自配对一般要乘对应倍数的平方，不必总相同。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 四丛沿树逐步可缩交拼接，所以 $H_1=H_3=0,H_2=\mathbb Z^4$。中心列序放在首，矩阵为
+$$
+Q=\begin{pmatrix}
+-2&1&1&1\\
+1&-2&0&0\\
+1&0&-2&0\\
+1&0&0&-2
+\end{pmatrix}.
+$$
+将中心行分别加半个叶行来消去非对角元，得到中心左上元 $-2+3/2=-1/2$，下三行不变，行列式为 $(-1/2)(-2)^3=4$。边界一次同调有限阶四，因此有理同调与 $S^3$ 相同。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** 权重为一时递推 $p_i=p_{i+1}-p_{i+2}$，不能保证 $p_i>p_{i+1}$，所以正定与负连分数分母非零的证明都失去保障。链 $(1,1)$ 的尾递推 $p_3=1,p_2=1,p_1=0$，$Q=\left(\begin{smallmatrix}-1&1\\1&-1\end{smallmatrix}\right)$ 行列式零、秩一，边界一次同调自由秩一。整关系 $u_2=u_1$ 还说明此例没有额外挠元。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** 单臂分数 $2/1,3/1,5/1$，故 $e=3-1/2-1/3-1/5=59/30$。正系数使矩阵负定，秩四、签名负四，边界群总阶 $(2\cdot3\cdot5)(59/30)=59$。$L=30$，中心阶亦为 $59$，因此中心生成 $\mathbb Z/59$ 整群，自配对 $30/59$。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** $e=2-3/2=1/2$，全群阶 $8/2=4$，$L=2$，中心阶一故中心类为零；自配对 $2\equiv0$。整关系 $2u_i=u_0$、$u_1+u_2+u_3=2u_0$。由于中心类已知为零，剩下三阶二生成元满足和为零，消去一个即 $(\mathbb Z/2)^2$。中心类本身为零，自配对零当然一致；非奇异性要求若一个类与所有类配对为零则该类为零，不要求每个非零类的自配对都非零。中心不生成群不意味着完整配对退化。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** $e=1-4/2=-1$，中心 Schur 块正，四臂块负，所以惯性指数 $(1,4,0)$，签名 $-3$，非负定情形。边界群阶 $16$，中心阶 $\operatorname{lcm}(2,2,2,2)|-1|=2$。总交矩阵非奇异，虽不负定，仍能使用逆矩阵配对公式。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 由中心 $b=2$ 增到三，$e$ 从零变为一，臂仍为四个 $-2$。故新的边界群有限，总阶 $1\cdot2^4=16$，自由秩零，中心阶 $2\cdot1=2$。且 $e>0$，整个五阶交矩阵负定；所以只改中心权重由负二为负三，确实就从半负定变成负定。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** 负连分数 $[2,3]^-=5/3$、$[3,2]^-=5/2$，所以 $e=2-3/5-2/5=1$。全群阶二十五，$L=5$ 故中心阶五、自配对 $1\equiv0\bmod1$。这些数据只证明中心不生成全群，不足以由这条判据推出全群非循环：抽象循环群 $\mathbb Z/25$ 也有阶五元素，并且例如标准配对 $xy/25$ 中元素五的自配对为一模一即零。其实本例恰有两条臂，整个星形图是线性链，按从一条臂末端到另一端的顺序写作 $(3,2,2,3,2)$，负连分数为 $25/11$。由第四十二章的链结论，实际整个群确为 $\mathbb Z/25$，首端生成元自配对 $11/25$。这额外使用了线性链的完整整关系，而非中心类阶的单独数据。
+
+</div>

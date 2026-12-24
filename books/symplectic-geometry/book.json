@@ -129,6 +129,96 @@
       "title": "第二十三章　整仿射坐标的转换与环面 monodromy"
     },
     {
+      "id": "cotangent-lattice-quotients-and-basic-twists",
+      "file": "24_cotangent_lattice_quotients_and_basic_twists.md",
+      "title": "第二十四章　为每条环面找到原点，什么时候还能把它们摆成 Lagrange 截面"
+    },
+    {
+      "id": "torus-bundle-curvature-and-global-section-obstructions",
+      "file": "25_torus_bundle_curvature_and_global_section_obstructions.md",
+      "title": "第二十五章　环面丛的曲率：有时没有截面，有时连指定的辛形式也不存在"
+    },
+    {
+      "id": "compact-hamiltonian-action-and-calabi-homomorphism",
+      "file": "26_compact_hamiltonian_action_and_calabi_homomorphism.md",
+      "title": "第二十六章　紧支撑 Hamilton 流的端点作用与 Calabi 同态"
+    },
+    {
+      "id": "strict-contact-lifts-and-circle-period-obstructions",
+      "file": "27_strict_contact_lifts_and_circle_period_obstructions.md",
+      "title": "第二十七章　严格接触提升与圆纤维的周期障碍"
+    },
+    {
+      "id": "symplectic-cut-and-toric-corner-blow-up",
+      "file": "28_symplectic_cut_and_toric_corner_blow_up.md",
+      "title": "第二十八章　剪掉动量图的一角，为什么会多出一张球面"
+    },
+    {
+      "id": "multiple-toric-corner-cuts-and-edge-limits",
+      "file": "29_multiple_toric_corner_cuts_and_edge_limits.md",
+      "title": "第二十九章　同一条边两端的切割要共享长度"
+    },
+    {
+      "id": "linear-lefschetz-strings-and-primitive-forms",
+      "file": "30_linear_lefschetz_strings_and_primitive_forms.md",
+      "title": "第三十章　反复楔乘同一个辛形式，为什么低次形式能与高次形式一一对应"
+    },
+    {
+      "id": "kodaira-thurston-and-failure-of-hard-lefschetz",
+      "file": "31_kodaira_thurston_and_failure_of_hard_lefschetz.md",
+      "title": "第三十一章　逐点楔乘没有核，为什么全局上同调还是会丢掉一个方向"
+    },
+    {
+      "id": "regular-circle-reduction-and-linear-form-classes",
+      "file": "32_regular_circle_reduction_and_linear_form_classes.md",
+      "title": "第三十二章　换一个正则水平值，约化辛形式为何只沿一条直线变化"
+    },
+    {
+      "id": "projective-circle-volume-density-and-walls",
+      "file": "33_projective_circle_volume_density_and_walls.md",
+      "title": "第三十三章　把射影平面的动量三角形斜着切，体积密度为何只在墙上折弯"
+    },
+    {
+      "id": "lagrangian-triple-signature-and-graph-congruence",
+      "file": "34_lagrangian_triple_signature_and_graph_congruence.md",
+      "title": "第三十四章　三张 Lagrange 平面之间的关系，怎样变成一个二次型"
+    },
+    {
+      "id": "lagrangian-signature-cocycle-and-relative-maslov-index",
+      "file": "35_lagrangian_signature_cocycle_and_relative_maslov_index.md",
+      "title": "第三十五章　换几张图坐标，为什么 Maslov 的穿越计数仍相同"
+    },
+    {
+      "id": "half-endpoint-maslov-and-conley-zehnder-crossings",
+      "file": "36_half_endpoint_maslov_and_conley_zehnder_crossings.md",
+      "title": "第三十六章　辛路径从恒等矩阵出发，为什么起点的穿越只能记一半"
+    },
+    {
+      "id": "symplectic-cayley-charts-and-conley-zehnder-parity",
+      "file": "37_symplectic_cayley_charts_and_conley_zehnder_parity.md",
+      "title": "第三十七章　只要路径远离特征值负一，怎样从终点的 Cayley 矩阵读取指标"
+    },
+    {
+      "id": "torus-midpoint-generating-forms-and-flux",
+      "file": "38_torus_midpoint_generating_forms_and_flux.md",
+      "title": "第三十八章　近恒等的辛变换，为什么可以用中点上的闭一形式来表示"
+    },
+    {
+      "id": "small-hamiltonian-torus-fixed-points-and-cz-index",
+      "file": "39_small_hamiltonian_torus_fixed_points_and_cz_index.md",
+      "title": "第三十九章　小 Hamilton 变换为何至少有这么多不动点，它们的辛指标怎样从 Hessian 读出"
+    },
+    {
+      "id": "mixed-generating-functions-and-broken-torus-action",
+      "file": "40_mixed_generating_functions_and_broken_torus_action.md",
+      "title": "第四十章　把很大的 Hamilton 变换切成小段，怎样把闭合轨道变成一个有限维临界点问题"
+    },
+    {
+      "id": "quadratic-at-infinity-morse-and-global-torus-arnold-bound",
+      "file": "41_quadratic_at_infinity_morse_and_global_torus_arnold_bound.md",
+      "title": "第四十一章　作用量虽然没有最低点，为什么仍能强迫环面 Hamilton 变换有许多不动点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

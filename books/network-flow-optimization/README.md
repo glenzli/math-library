@@ -24,6 +24,18 @@
 16. [把奇割补进去，分数匹配就能拆成真匹配](16_odd_cut_perfect_matching_and_matching_polytopes.md)
 17. [极大缺额集、因子临界分量与最大匹配计数](17_maximal_barriers_and_factor_critical_components.md)
 18. [从分量交错路得到 Gallai–Edmonds 规范分解](18_gallai_edmonds_from_alternating_component_paths.md)
+19. [把每条边写成变量，矩阵秩就能认出最大匹配](19_tutte_matrix_rank_and_perfect_matchings.md)
+20. [平面图的定向让每一份完全匹配同号](20_planar_pfaffian_orientations_and_dimer_counts.md)
+21. [只算一次逆矩阵，怎样读出几条指定边的联动](21_weighted_dimer_inclusion_and_pfaffian_minor_identities.md)
+22. [二部匹配的行列式，怎样随已知的一条边而更新](22_bipartite_dimer_determinants_and_conditioning.md)
+23. [多米诺铺法为什么能记成一张整数高度图](23_domino_signed_edges_and_height_reconstruction.md)
+24. [一次翻转只动一个高度：两种铺法最少翻几次](24_domino_flip_height_lattice_and_exact_distance.md)
+25. [多米诺轮廓转移及窄矩形递推](25_domino_profile_transfer_and_thin_rectangle_counts.md)
+26. [矩形格图 Pfaffian 与正弦谱乘积](26_rectangular_grid_pfaffian_and_sine_spectral_product.md)
+27. [第二十七章　全幺模的子行符号判据：不列举行列式，改做正负配平](27_total_unimodularity_and_row_sign_balancing.md)
+28. [第二十八章　连续一与区间装填：时间表为什么不需要分数任务](28_consecutive_ones_and_weighted_interval_packing.md)
+29. [第二十九章　全对偶整数性：在最优面的紧约束中寻找整数证书](29_total_dual_integrality_and_face_hilbert_bases.md)
+30. [第三十章　多拟阵的盒约束：怎样把贪心解翻译成整数对偶](30_box_tdi_polymatroids_and_greedy_dual_lifting.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -36,3 +48,7 @@
 第九章从残量图读出全部最小割；第十章在单调容量参数下，把嵌套源侧及最优值折点连起来。
 
 第十一章从最小割读出二部匹配的 Hall 缺额及最小覆盖，第十二章用偏序的两份副本构造最少链与最大反链。
+
+第二十三章把多米诺配对写成格边增量并从整数高度反推铺法；第二十四章用高度格证明局部翻转的精确最短距离及三点中位铺法。
+
+第二十五章由轮廓有限状态建立矩形多米诺精确转移及窄矩形递推；第二十六章以奇向定向和反交换平方分离证明矩形格图 Pfaffian 的正弦谱乘积，并复核加权与薄矩形公式。

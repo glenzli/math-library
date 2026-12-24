@@ -94,6 +94,36 @@
       "title": "第十六章　从系数变号数出真根：Bernstein 实根隔离"
     },
     {
+      "id": "rouche-root-disks-and-uniform-coefficient-certificates",
+      "file": "17_rouche_root_disks_and_uniform_coefficient_certificates.md",
+      "title": "第十七章　不用先求出根：圆盘内的复根计数"
+    },
+    {
+      "id": "bernstein-boundary-enclosures-and-polygon-winding",
+      "file": "18_bernstein_boundary_enclosures_and_polygon_winding.md",
+      "title": "第十八章　边界不必是圆：用 Bernstein 围栏认证绕数"
+    },
+    {
+      "id": "poincare-miranda-face-sign-root-certificates",
+      "file": "19_poincare_miranda_face_sign_root_certificates.md",
+      "title": "第十九章　每对盒面符号相反，怎样证明盒里真有一个根"
+    },
+    {
+      "id": "symmetric-jacobian-bounds-and-unique-root-residuals",
+      "file": "20_symmetric_jacobian_bounds_and_unique_root_residuals.md",
+      "title": "第二十章　盒里有根以后，怎样确定没有第二根"
+    },
+    {
+      "id": "verified-parameter-tubes-and-tangent-predictors",
+      "file": "21_verified_parameter_tubes_and_tangent_predictors.md",
+      "title": "第二十一章　不只验一个根：怎样把整个参数区间围进一根管"
+    },
+    {
+      "id": "gluing-certified-branches-and-bordered-folds",
+      "file": "22_gluing_certified_branches_and_bordered_folds.md",
+      "title": "第二十二章　两根验证管怎么接成一支解，折点该换哪一个参数"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -33,6 +33,16 @@
 27. [同样是秩 p，为什么 μₚ 与常值循环群的上同调不同](27_diagonalizable_stabilizers_and_modular_classifying_cohomology.md)
 28. [射影直线的对角线为何只需要两个线丛](28_projective_line_diagonal_and_two_line_bundle_resolution.md)
 29. [两条箭头怎样编码射影直线的相干层](29_kronecker_modules_and_projective_line_derived_equivalence.md)
+30. [从射影平面的两个对角方程得到三列分解](30_projective_plane_diagonal_and_beilinson_filtration.md)
+31. [射影平面的三组顶点和不能漏掉的二步关系](31_beilinson_quiver_and_projective_plane_derived_equivalence.md)
+32. [在一族射影直线上，怎样把两块层重新粘起来](32_relative_diagonal_and_rank_two_projective_bundles.md)
+33. [在 Hirzebruch 曲面上，哪个系数迫使一条截线留下](33_hirzebruch_surface_cohomology_and_exceptional_blocks.md)
+34. [把平面一点吹起后，哪一份层是新增的](34_point_blowup_pushforward_and_exceptional_sheaf.md)
+35. [把点层拉回来，就能补齐例外曲线](35_point_blowup_koszul_pullback_and_semiorthogonal_decomposition.md)
+36. [穿孔处延拓一份局部系统，哪一种不多添一个点层](36_punctured_disk_perverse_stalks_and_intermediate_extension.md)
+37. [结点的两条分支怎样改变交叉上同调](37_nodal_normalization_intersection_cohomology_and_ramified_pushforward.md)
+38. [把绕行矩阵变回规范的对数联络](38_logarithmic_disk_connections_and_canonical_extensions.md)
+39. [对数 de Rham 复形的哪一部分是中间延拓](39_logarithmic_de_rham_comparison_and_middle_extension.md)
 
 [习题解答](SOLUTIONS.md)逐题给出计算与论证。用 [阅读清单](book.json) 打开本册，可在题面与解答之间往返。
 
@@ -49,6 +59,16 @@
 第二十六章用 Reynolds 平均计算有限仿射商栈的直像、投影公式与下降边界；第二十七章在正特征并排比较对角化稳定子与常值循环群，计算两者分类栈的导出不变量。
 
 第二十八章分解射影直线的对角线，用两条线丛恢复任意相干层；第二十九章把这两个生成对象变成有两条箭头的有限模，并逐步证明导出等价。
+
+第三十章用两个局部方程构造射影平面对角线的 Koszul 分解，并沿投影求三列 Beilinson 过滤；第三十一章从箭头交换关系写出任意有限模的两步投射分解，证明射影平面的导出等价并算出新的二阶扩张。
+
+第三十二章用秩二射影丛相对对角线证明两块半正交分解；第三十三章在 Hirzebruch 曲面上逐项计算线丛上同调、固定分量和四条生成线丛的扩张。
+
+第三十四章在两张仿射图中计算吹起推前与例外对象；第三十五章用点层的 Koszul 拉回和支撑滤过证明射影平面单点吹起的半正交分解。
+
+第三十六章从穿孔圆盘的单值化算出反常层的茎、余茎和中间延拓；第三十七章用它计算结点曲线的交叉上同调，并区分有限分歧推前在不同系数下的分裂。
+
+第三十八章用谱条带与收敛换标架证明圆盘上的规范对数延拓；第三十九章用级数与环路积分证明对数 de Rham 比较，并从留数条件实算中间延拓。
 
 ## 阅读入口
 

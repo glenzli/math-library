@@ -26,6 +26,19 @@
 17. [同一个圆分成几段，为什么结点能改、接缝的速度却要算](17_nurbs_homogeneous_insertion_and_circle_joins.md)
 18. [升阶不改贝塞尔曲线，两端的高阶导数又能各自指定吗](18_bezier_degree_elevation_and_endpoint_jets.md)
 19. [两片贝塞尔曲面共用一条边，什么时候不会留下折痕](19_bezier_patch_seams_and_geometric_continuity.md)
+20. [怎样从一次次插结看出样条配点矩阵的符号](20_spline_collocation_total_nonnegativity_from_insertion.md)
+21. [样条不添符号起伏，为什么求回系数时却怕交错噪声](21_variation_diminishing_and_alternating_residual_certificates.md)
+22. [精确删结与局部兼容条件](22_exact_knot_removal_and_local_compatibility.md)
+23. [近似删结的最优控制点误差与曲线证书](23_approximate_knot_removal_and_uniform_curve_certificates.md)
+24. [弯曲刚度变了，接缝处该连续的是哪个量](24_variable_stiffness_splines_and_moment_transmission.md)
+25. [给插值样条加张力，三次曲线怎样变成折线](25_tension_splines_and_the_piecewise_linear_limit.md)
+26. [折线已经是凸的，为什么三次样条还可能接不出来](26_convex_cubic_hermite_and_slope_interval_propagation.md)
+27. [允许补一个结点时，哪些凸数据终于能光滑地接上](27_convex_c1_interpolation_with_one_local_knot.md)
+
+28. [二维薄板样条的双调和核与条件正定](28_thin_plate_splines_biharmonic_energy_and_conditional_positivity.md)
+29. [薄板样条的平滑谱、仿射再现与留一误差](29_thin_plate_smoothing_affine_modes_and_leave_one_out.md)
+30. [均匀 B 样条导数与系数差分惩罚](30_cardinal_bspline_derivatives_and_coefficient_difference_penalties.md)
+31. [周期 P 样条的配点谱与惩罚尺度](31_periodic_pspline_collocation_symbols_and_penalty_scaling.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -40,3 +53,15 @@
 第十四章从贝塞尔控制点做不改形状的细分与弦误差估计；第十五章用 Bernstein 系数的变号和升阶核查交点。
 
 第十六、十七章从正权重有理贝塞尔得到精确圆弧，再用齐次插结构造整圆 NURBS，并分别检查几何接缝与参数速度。
+
+第二十章用保形插结证明低次样条配点全非负；第二十一章区分正向变差缩减、逆向交错残差最坏界和特定点值证书。
+
+第二十二章从一次插结的像刻画精确删结；第二十三章用局部相容残差构造最优控制点改动与整段曲线的误差担保。
+
+第二十六章为原结点下的保凸三次插值传播可行斜率范围；第二十七章判定何时能凸且一阶光滑地连接数据，并给出每区间至多一额外结点的构造。
+
+第二十八章由二维双调和基本解及低阶矩消去构造有限能量核，证明全空间配对、条件正定与薄板最小弯曲插值。
+
+第二十九章通过能量正交恢复二维平滑样条的有限系统，分离仿射与非仿射谱，精确计算有效自由度、误差取舍及留一预测。
+
+第三十章由 Cardinal 卷积和差分恒等式区分系数平方惩罚、导数积分及边界；第三十一章用周期配点与差分的共同 Fourier 基求精确拟合增益、零模及固定空间频率的惩罚尺度。

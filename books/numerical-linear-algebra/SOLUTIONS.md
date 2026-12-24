@@ -1150,3 +1150,1203 @@ $$
 这是因方向随数据变化产生的差，和固定子空间的证明并不矛盾。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**解。** 更新矩阵是 $\begin{pmatrix}0&2\\2&6\end{pmatrix}$，特征方程 $\lambda^2-6\lambda-4=0$，根为 $3\pm\sqrt{13}$。小根 $\lambda=3-\sqrt{13}$ 在 $(-1,2)$。按 (18.4) 的方向是 $\bigl(1/(-1-\lambda),2/(2-\lambda)\bigr)^\mathsf T$；其第一分量非零，由无残差方程的第一行，归一到第一分量为 $2$ 即得 $(2,\lambda)^\mathsf T$。直接相乘得到 $(2\lambda,4+6\lambda)^\mathsf T=(2\lambda,\lambda^2)^\mathsf T$，与要求吻合。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**解。** 旧 $1$ 空间内只有 $z$ 的方向被更新，得到 $1+25\rho$，其余两个 $1$ 不动；第四坐标的 $4$ 也不动。因此重数变化只发生在 $1+25\rho=4$，即 $\rho=3/25$。一组所求特征向量是
+$$
+(-4,3,0,0)^\mathsf T/5,\quad e_3,\quad
+(3,4,0,0)^\mathsf T/5,\quad e_4 .
+$$
+前两者特征值为 $1$，后两者为 $4$。同组单位向量内积 $(-4)3+3\cdot4=0$，各组其余内积也为零，故这是正交单位基。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**解。** 由严格交错 $0<\tau<2$。代入 $f(1+\tau)=0$ 得
+$$
+\tau=\frac{\varepsilon^2}{1+1/(2-\tau)}
+=\varepsilon^2\frac{2-\tau}{3-\tau}.
+$$
+因 $\tau>0$，右端比例小于 $2/3$，故 $\tau<2\varepsilon^2/3\le2/3$。于是 $2-\tau>4/3$，上式第一种分母小于 $1+3/4=7/4$，给 $\tau>4\varepsilon^2/7$，强于所求弱不等式。上界同时证明 $\tau\to0$，故比例 $(2-\tau)/(3-\tau)$ 趋于 $2/3$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**解。** 这里 $f(t)=1-1/t+1/(2-t)$，所以 $f(1/2)=-1/3$、$f(3/4)=7/15$，符号相反，且区间中没有极点。$f(3/5)=1/21$。两极点到区间的最大距离为 $3/4,3/2$，故 $m_{[a,b]}=16/9+4/9=20/9$，小根距 $3/5$ 不超过 $3/140$。另有 $w(3/5)=(-5/3,5/7)^\mathsf T$、$\|w\|_2=5\sqrt{58}/21$，因此归一化残差为 $1/(5\sqrt{29})$。它先保证至少一个特征值与所取标值的距离不超过该数；本例可再排除离 $3/5$ 超过 $7/5$ 的大根，故也能指向小根，但它较导数界宽。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**解。** $-S$ 是在旧谱 $-2,0$ 上做正更新，且两方向均活跃。其根分别在 $(-2,0)$ 与 $(0,2]$；翻回后 $S$ 的小根在 $[-2,0)$，大根在 $(0,2)$。直接用 $S=\begin{pmatrix}-1&-1\\-1&1\end{pmatrix}$ 求特征方程 $\lambda^2-2=0$，得到 $\pm\sqrt2$。改用 $z=(0,1)^\mathsf T$ 且 $\rho=-2$ 时，$S=\operatorname{diag}(0,0)$。零分量意味着旧 $0$ 方向不活跃，不再满足严格交错的非零分量条件。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**解。** $\rho=2,\ s=1$，故 $T_L=(0)$、$T_R=\begin{pmatrix}3&1\\1&5\end{pmatrix}$。其三个旧极点按序为 $0,\,4-\sqrt2,\,4+\sqrt2$。在右块上若某非零特征向量首分量为零，第一行的非零副对角元强迫第二分量也为零，矛盾。左一维权重也非零，于是新根分别在
+$$
+(0,4-\sqrt2),\quad(4-\sqrt2,4+\sqrt2),\quad
+(4+\sqrt2,8+\sqrt2].
+$$
+旧迹为 $8$；回补增加 $\rho\|v\|_2^2=4$，故新迹为 $12$，与直接加 $2+5+5$ 一样。上界中的 $4$ 也就是这个秩一更新的谱范数。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**解。** 此时左块为 $\begin{pmatrix}1&-1\\-1&1\end{pmatrix}$、右块为 $(0)$；在左侧单位零模、左侧单位高频模、右侧原坐标的次序下，接缝 $e_2-e_3$ 的分量分别为 $1/\sqrt2,-1/\sqrt2,-1$。所以零极点总权重平方 $1/2+1=3/2$，极点 $2$ 的权重平方为 $1/2$，和正文相同。活跃根仍为 $1,3$，还有一个留下的零。直接相乘可核对
+$$
+T(1,1,1)^\mathsf T=0,\quad
+T(1,0,-1)^\mathsf T=(1,0,-1)^\mathsf T,\quad
+T(1,-2,1)^\mathsf T=3(1,-2,1)^\mathsf T.
+$$
+这三方向的内积两两为零，对应完整的正交特征基。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**解。** 保留 $z'=(3,0)^\mathsf T$，于是 (19.3) 的右端为
+$$
+\frac2{25}\bigl(\sqrt{9+1/625}+3\bigr)
+ <\frac2{25}(3.01+3)=0.4808<\frac12.
+$$
+不需要假设 $D$ 的谱有间隔。可是 $M=\operatorname{diag}(0,\varepsilon)$ 与 $N=\operatorname{diag}(\varepsilon,0)$ 的距离为 $\varepsilon$，各自的最小特征值仍都是 $0$，对应方向却分别是 $e_1,e_2$。可令 $\varepsilon$ 任意小；如果低谱间隔也一起缩小，绝对扰动小不足以证明单个方向接近。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**解。** $R=\operatorname{diag}(0,-101/5000)$，且 $d=(101/100)^2-1=201/10000$，故可取
+$$
+h=1-\sqrt{9799/10000}.
+$$
+当 $c=0$，两范数之和为 $4+201/50=401/50$；当 $c=5/2$ 时变为 $3/2+76/50=151/50$。两个保证值分别是 $101/5000+(401/50)h$ 与 $101/5000+(151/50)h$，约为 $0.10121$、$0.05070$；同样的残差与正交误差，平移后的保证较紧。直接读出真实同编号误差是 $0$ 与 $1/50$，两种保证都保守。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**解。** 令 $\widehat Q=(e_1,e_1)$、$\widehat\Lambda=\operatorname{diag}(0,0)$。两列单位且每列均满足 $Te_1=0$，但真实谱还有 $4$。此时 $\widehat Q^\mathsf T\widehat Q=\begin{pmatrix}1&1\\1&1\end{pmatrix}$，故 $I-\widehat Q^\mathsf T\widehat Q$ 的谱为 $-1,1$，谱范数是 $1$，未过正交关。把第二列改为 $e_2$、对应标值改为 $4$，有 $\widehat Q=I$ 及 $R=0$，(19.4) 的误差界为零。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1。** $A(1,1)^{\mathsf T}=3(1,1)^{\mathsf T}$，故主特征值为三。$A(2,1)=(5,4)$，在 $x$ 的两个比值为 $5/2,4$，区间 $[5/2,4]$。下一步 $A(5,4)=(14,13)$，得区间 $[14/5,13/4]$，确实变窄且仍含三。元素最大二、最小一，所以射影收缩上界 $q=1/2$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2。** $Ax=u(v^{\mathsf T}x)$，对正 $x$ 后一个因子严格正，所以一轮后就落在 $[u]$。$Au=(v^{\mathsf T}u)u$，故特征值 $\lambda=v^{\mathsf T}u>0$。除这条线外，矩阵的像没有其他方向；实际射影距离是一轮变零。若 $u,v$ 的坐标不全相等，$a_-/a_+$ 一般小于一，所以 (20.2) 的统一估计会留出并不需要的余量。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3。** 右方向为 $u=(1,1)$，因行和为五；左方向 $w=(2,1)$ 满足 $A^{\mathsf T}w=5w$，共同值为五。对 $x=(1,2)$，$Ax=(6,8)$，比值为 $6,4$，区间 $[4,6]$。左权重 $w_ix_i$ 恰都是二，故 $5=(2\cdot6+2\cdot4)/(2+2)$。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4。** 令 $a=\min_i x_i/u_i,b=\max_i x_i/u_i$。由权重 $u_i$ 加权后的比值均值为 $\sum_i x_i=1$，故 $a\le1\le b$。又 $b/a=e^{d_H(x,u)}\le e^h$，于是 $a\ge b e^{-h}\ge e^{-h}$、$b\le a e^h\le e^h$。因此每个 $|x_i-u_i|\le u_i(e^h-1)$（负偏差最多 $1-e^{-h}\le e^h-1$），加总得 $\|x-u\|_1\le e^h-1$。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5。** 用 $(1,1)$ 与 $(1,-1)$ 作基，两个特征值为 $1+\varepsilon$ 与 $1-\varepsilon$。若初始 $x=(a,b)>0$，和归一化后第 $m$ 次的坐标差为
+$$
+\frac{a-b}{a+b}\left(\frac{1-\varepsilon}{1+\varepsilon}\right)^m.
+$$
+因此非平衡初值方向误差的精确谱倍率是 $(1-\varepsilon)/(1+\varepsilon)$；(20.2) 的一般射影上界是 $1-\varepsilon$。两者度量不同，不过接近固定线时对数比值与坐标差同阶；这也显示通用上界不必尖锐。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1。** $A(2,1)^{\mathsf T}=2(2,1)^{\mathsf T}$，主正线为 $(2,1)$。起点归一为 $(1/2,1/2)$，一轮为 $(4/5,1/5)$，因为 $A^2=4I$，下轮回到起点。对 $(1,1)$ 两行比值为 $4,1$；对 $(4,1)$ 两行比值为 $1,4$。故区间一直是 $[1,4]$，虽然包含 $\lambda=2$，并不缩成一点。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2。** $A$ 左下和右上皆正但右下为零，平方 $A^2=\begin{pmatrix}2&1\\1&1\end{pmatrix}$ 严格正，所以最小 $k=2$。平方的元素极值为二和一，故 $d_H(A^m x,u)\le2^{-\lfloor m/2\rfloor}d_H(x,u)$。特征方程 $\lambda^2-\lambda-1=0$，正根 $\lambda=(1+\sqrt5)/2$，其正向量可取 $(\lambda,1)$，因为 $\lambda+1=\lambda^2$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3。** 原来的特征值 $2,-2$，平移后的模比是 $|\tau-2|/(\tau+2)$，最小零在 $\tau=2$ 达到。这时 $B=\begin{pmatrix}2&4\\1&2\end{pmatrix}=(2,1)^{\mathsf T}(1,2)$，其像就是主线，正初值的倍率不会为零。另一方面若取很大 $\tau$，该模比反而接近一。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4。** $P^3=I$，$B$ 还缺一批非对角元素，但 $B^2=\tau^2I+2\tau P+P^2$ 三项的支撑共同覆盖所有元素且系数正，故最小阶为二。令 $\omega=e^{2\pi i/3}$，特征值为 $\tau+1,\tau+\omega,\tau+\bar\omega$。模比平方为
+$$
+\frac{\tau^2-\tau+1}{(\tau+1)^2}=1-\frac{3\tau}{(\tau+1)^2}.
+$$
+由 $(\tau+1)^2\ge4\tau$ 知在 $\tau=1$ 取最小平方 $1/4$，故最佳模比是 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5。** $A+\tau I$ 始终为对角，所有幂也没有非对角项，所以不本原。对 $x_0=(x_1,x_2)>0$，$(A+\tau I)^m x_0=((2+\tau)^m x_1,(1+\tau)^m x_2)$，归一射线趋向边界线 $\mathbb R e_1$，而非严格正线。原矩阵在任意正向量上的行比值恒为二和一，区间 $[1,2]$ 不缩；平移后区间是 $[1+\tau,2+\tau]$，减 $\tau$ 仍不缩。失效的是严格正主线的存在和正射线收敛读数，不是谱半径二的计算。
+
+</div>
+
+## 第二十二章　全最小二乘：最小奇异方向何时给出有限解
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+$C^{\mathsf T}C=\begin{pmatrix}4&2\\2&2\end{pmatrix}$，特征值为 $3\pm\sqrt5$。因此 $\lambda=3-\sqrt5<4=\underline\sigma(A)^2$，解唯一：
+$$
+x=\frac{2}{4-\lambda}=\frac{\sqrt5-1}{2}.
+$$
+最小代价是 $\sqrt{3-\sqrt5}$。由（22.2），最佳数据校正为 $-(2x-1,-1)^{\mathsf T}(x,-1)/(1+x^2)$。这里最小代价不是原未改数据上的 $\|Ax-b\|$，而是联合数据校正的范数。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+对标量 $x$，固定后的平方代价为 $(x^2+\gamma^2)/(1+x^2)=1+(\gamma^2-1)/(1+x^2)$。$\gamma<1$ 时分子修正为负，最小值为 $\gamma^2$，唯一在 $x=0$ 取到；$\gamma=1$ 时恒等于一，每个实数都是解；$\gamma>1$ 时始终大于一，但 $x_j=j$ 趋无穷时趋向一。最后一种情形就是最低奇异方向的最后一坐标为零。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+若相容，取一个解并令 $E=0$ 即达到代价零，非负性保证不能再小；任何代价为零的解必须有 $E=0$，故也满足原方程。题给矩阵的方程只要求 $x_1+x_2=2$，所以全部有限解是 $(t,2-t)$，$t\in\mathbb R$，最小改动恒为零。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+$H=\operatorname{diag}(1,4)$、$c=(0,2)^{\mathsf T}$、$d=7/3$。在候选值 $\lambda=1$ 上，$S=\operatorname{diag}(0,3)$，$c$ 在其像内，且
+$$
+d-1-c^{\mathsf T}S^\dagger c=7/3-1-4/3=0 .
+$$
+完成平方或者直接将第二、三坐标组成的块写成秩一正半定矩阵，知 $C^{\mathsf T}C-I$ 半正定；第一基向量又在核内，证实最小特征值是一。有限解为 $S^\dagger c+\ker S=\{(t,2/3):t\in\mathbb R\}$。最低特征空间虽含末坐标零的向量，也含末坐标非零的方向，所以不是不取到的情形。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+此时 $H=9,c=3,d=5$，故 $\phi(t)=5-t-9/(9-t)$。有 $\phi(3)=1/2>0,\phi(4)=-4/5<0$，且 $t<9$ 时导数严格负，因而该段有唯一根。乘以 $9-t$ 得 $t^2-14t+36=0$，位于该段的根为 $\lambda=7-\sqrt{13}$。消去首块时 $H-t$ 始终正，所以此根对应最低特征值。系数为 $x=3/(9-\lambda)=3/(2+\sqrt{13})$。
+
+</div>
+
+## 第二十三章　行列缩放、全最小二乘的普通极限与扰动裕量
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+缩放增广阵为 $\operatorname{diag}(\sqrt\alpha,2)$，最小平方代价是 $\min(\alpha,4)$。若 $\alpha<4$，唯一的最低方向沿第一轴，末坐标零，没有有限解；下确界代价 $\sqrt\alpha$ 可由 $|x|\to\infty$ 逼近。若 $\alpha=4$，全平面都是最低特征空间，所有有限系数都达到代价二。若 $\alpha>4$，唯一最低方向是第二轴，归一化给 $x=0$，代价二。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+普通解为 $x_{\rm LS}=1$，残差平方 $r_*^2=4$。当 $\alpha=8$，缩放 Gram 矩阵是 $\begin{pmatrix}8&\sqrt8\\ \sqrt8&5\end{pmatrix}$，迹十三、行列式三十二，故 $\rho_8=(13-\sqrt{41})/2$。移位方程 $(1-\rho_8/8)x_8=1$ 给 $x_8=16/(3+\sqrt{41})$。它介于一与二之间，符合界 $|x_8-1|\le4/(8-4)=1$。一阶极限是 $\alpha(x_\alpha-1)\to4$，因为 $A^{\mathsf T}A=1$ 且 $r_*^2=4$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+缩放数据为 $C'=\begin{pmatrix}1&1\\2&6\end{pmatrix}$，因此 Gram 主块五、交叉项十三、末项三十七。迹四十二、行列式十六，最小特征值为 $21-5\sqrt{17}<5$，是最佳加权平方代价。没有列缩放，系数可直接从 $(5-\lambda)x=13$ 得
+$$
+x=\frac{13}{5\sqrt{17}-16}.
+$$
+这里加权范数的平方把第二行计为原平方误差的四倍；否则不是题设的行变换。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+Gram 矩阵为 $\begin{pmatrix}1&t\\ t&4+t^2\end{pmatrix}$。若 $t\ne0$，在 $1$ 处移位后的行列式为 $-t^2<0$，故最小特征值 $\lambda_t<1$。由严格间隔解唯一，且 $x_t=t/(1-\lambda_t)$。特征方程给 $(1-\lambda_t)(4+t^2-\lambda_t)=t^2$，所以 $t x_t=4+t^2-\lambda_t$。由对称矩阵最小 Rayleigh 商的连续性，$\lambda_t\to1$，因此 $t x_t\to3$。代价 $\sqrt{\lambda_t}$ 连续趋向一，但 $t=0$ 时最低方向末坐标为零；有限系数依赖将该坐标除到负一，故可爆大而代价不爆大。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+原最小奇异值分别为 $a=2,s=1$，解 $x=0$。取 $\varepsilon=1/10$，有 $2\varepsilon=1/5<a-s$，所以一切满足该误差界的数据都有唯一有限解。代入（23.3），分母为 $(1-1/5)\cdot3=12/5$，分子为 $(1/10)(2+1+1/10)=31/100$，故
+$$
+\|\widetilde x-x\|_2\le\frac{31}{240}.
+$$
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 固定 $B$ 时，$Z_k=B V_k$，每次参与正交化的列是 $A z_j=AB v_j$。故 (24.1) 化为 $AB V_k=V_{k+1}\overline H_k$，正是固定算子 $AB$ 的 Arnoldi 关系。求小问题后，
+$$
+                      x_k=x_0+Z_k y_k=x_0+B(V_k y_k).
+$$
+固定矩阵的线性允许把它提出整串求和；可变 $B_j$ 则必须保留 $Z_k$ 或至少保留每一步原方向的准确重建办法。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 第一步 $v_1=e_1,z_1=e_1+e_2$ 给 $\overline H_1=(1,1)^{\mathsf T}$ 和 $v_2=e_2$。第二步 $z_2=e_1+e_2$，没有第三个方向，且
+$$
+                  H_2=\begin{pmatrix}1&1\\1&1\end{pmatrix}.
+$$
+平方残差为 $(1-y_1-y_2)^2+(y_1+y_2)^2$，当且仅当 $y_1+y_2=1/2$ 取得最小值。系数有一整条直线，不过对每个这样的系数，$Z_2y=(e_1+e_2)/2$。原坐标候选唯一，残差是 $(e_1-e_2)/2$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** $\beta=\sqrt2$，$v_1=(1,1)^{\mathsf T}/\sqrt2$，$z_1=(1/2,1)^{\mathsf T}/\sqrt2$；乘 $A$ 得 $(1,3)^{\mathsf T}/\sqrt2$。投影余量就是 $v_2=(-1,1)^{\mathsf T}/\sqrt2$，故第一列是 $(2,1)^{\mathsf T}$。第二步 $z_2=(-1,1/3)^{\mathsf T}/\sqrt2$、$A z_2=(-2,1)^{\mathsf T}/\sqrt2$，于是
+$$
+                  H_2=\begin{pmatrix}2&-1/2\\1&3/2\end{pmatrix},\qquad
+                  (y_1,y_2)=\frac{\sqrt2}{7}(3,-2).
+$$
+第二步无第三个方向，但 $H_2$ 非奇异。原候选为 $(1/2,1/3)^{\mathsf T}$，代回恰得 $(1,1)^{\mathsf T}$，所以这次确是幸运停步。第一步的系数为 $2\sqrt2/5$，候选 $(1/5,2/5)^{\mathsf T}$，残差非零。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 第一步在原残差空间里求 $\min_y\|\beta v_1-yw\|_2$。正交投影给 $y=\beta\langle v_1,w\rangle/\|w\|_2^2$，从勾股分解得到题中根式。若已有 $\|v_1-w\|\le\rho$，只用候选 $y=\beta$ 就使残差达到至多 $\beta\rho$；最小二乘的选择不会比它差。不必知道精确的预条件逆才能用这个保证。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 真正的条件是 $r_k\perp A\operatorname{range}Z_k$，即正交于在残差空间中能被消掉的方向。24.3 的第一步残差为 $r_1=(3/5,-1/5)^{\mathsf T}$。它与 $A z_1=(1,3)^{\mathsf T}/\sqrt2$ 的内积为零，而与 $z_1=(1/2,1)^{\mathsf T}/\sqrt2$ 的内积是 $1/(10\sqrt2)\ne0$。即使搜索空间只有一维，两种正交也不同。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 小问题用的是乘积 $1-\epsilon$，所以取 $y=1/(1-\epsilon)$ 时报告残差为零。真残差 $1-y=-\epsilon/(1-\epsilon)$，长度正等于 $\epsilon|y|$，(25.2) 仍取等。误差向量的符号翻转只使真残差转向另一侧，并没有让范数证书变松。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 两份列误差绝对预算之和为 $10^{-3}(3+4)=0.007$，故真残差长度在 $[0,0.009]$。若两列误差正交，则 $E y$ 的范数等于 $10^{-3}\sqrt{3^2+4^2}=0.005$；由同一双向三角不等式，改进区间为 $[0,0.007]$。这里不必再假定 $E y$ 与 $Vg$ 有何夹角；在已经给出的信息下只改进了误差向量自身的界。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** $r=(1/5,0)^{\mathsf T}$，分母为 $2\cdot(2/5)+1=9/5$，故 $\eta_*=1/9$。取 $\Delta A=\operatorname{diag}(2/9,0)$、$\Delta b=(-1/9,0)^{\mathsf T}$。两者的相对预算都恰为 $1/9$，而 $(A+\Delta A)x=((20/9)(2/5),0)^{\mathsf T}=(8/9,0)^{\mathsf T}=b+\Delta b$，确实达到。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** $D=0.0005$。由 (25.4)，下界是 $0.012\sqrt{0.99}-0.0005$，约为 $0.011440$；上界是 $0.012\sqrt{1.01}+0.0005$，约为 $0.012560$。上界低于 $0.013$，故第一容差可以验收。下界已高于 $0.011$，第二容差则确定不合格，不只是「暂未核实」。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 逆矩阵的两行分别是 $(1/2,-1/2)$ 与 $(0,1)$，故 $|y_1|\le3/\sqrt2$、$|y_2|\le3$。令每一项 $\epsilon_j|y_j|$ 至多 $\tau/2$，可取 $\epsilon_1=\tau\sqrt2/6$、$\epsilon_2=\tau/6$，于是两列加起来不超过 $\tau$。若从实际解直接得到更小的 $|y_j|$，可以回算出更紧的间隙，但不能在没有该读数时就把它计入保证。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** $r_0=(b-1)x_0+c\ne0$，故 $x_1=x_0+\beta r_0$ 与 $x_0$ 不同。这两个点的仿射张成就是 $\mathbb R$。残差 $c-(1-b)y$ 在 $y=c/(1-b)$ 处恰为零，所以 $y_1=c/(1-b)$，推进时没有可加的残差，$x_2=y_1$。$\lvert b\rvert<1$ 是基本迭代的压缩条件，不是这里两点混合求根的条件。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** $y_0=x_0=0$，$x_1=\beta e_1$。在第一条仿射线上 $r(te_1)=e_1-te_2$，其最小点 $t=0$，故 $y_1=0$，推进又给 $x_2=\beta e_1$。而 $\mathcal K_2=\mathbb R^2$，故 $g_2=A^{-1}c=-e_2$。$x_1$ 的残差范数为 $\sqrt{1+\beta^2}>1$，不像 $g_1=y_1=0$ 有第一步搜索线上的最小范数 $1$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** $x_1=(1,1)^{\mathsf T}$。令 $y=t(1,1)^{\mathsf T}$，残差平方为 $(1-t)^2+(1-3t)^2$，在 $t=2/5$ 处取最小。所以
+$$
+ y_1=(2/5,2/5)^{\mathsf T},\qquad
+ r(y_1)=(3/5,-1/5)^{\mathsf T},\qquad
+ x_2=(1,1/5)^{\mathsf T}.
+$$
+$x_0=0,x_1,x_2$ 生成整个平面，故 $y_2=A^{-1}c=(1,1/3)^{\mathsf T}$。在第一步附加的 Krylov 方向所给出的 GMRES 近似是 $y_1$，不是 $x_1$ 或 $x_2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 设 $s_k\ne0$，因 $A$ 可逆，$A s_k\ne0$。沿线的残差平方是一个二次函数，其最优
+$$
+ t_*=\frac{s_k^{\mathsf T}A s_k}{\|A s_k\|_2^2}
+$$
+给出 $\|s_k\|_2^2-(s_k^{\mathsf T}A s_k)^2/\|A s_k\|_2^2$。用 $s_k^{\mathsf T}A s_k\ge\gamma\|s_k\|_2^2$ 和 $\|A s_k\|_2\le\|A\|_2\|s_k\|_2$，这一最小值不超过 $(1-\gamma^2/\|A\|_2^2)\|s_k\|_2^2$。下一步 GMRES 还在包含该直线的空间内作最小化，只会进一步降低。若当前残差已为零，结论直接成立。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** $x_1=e_2$；沿 $y=(0,t)^{\mathsf T}$ 的残差为 $(t,1-t)^{\mathsf T}$，所以 $y_1=(0,1/2)^{\mathsf T}$，其残差范数为 $1/\sqrt2$。推进得到 $x_2=(1/2,1)^{\mathsf T}$，映射到 $G(x_2)=(1,1)^{\mathsf T}$，故 $\|r(x_2)\|_2=1/2$。也可用 (26.2) 直接核对 $r(x_2)=B r(y_1)$。残差最小化和映射推进是不同动作，在这个例子中推进还进一步改变了残差的方向和大小。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** 两列残差为 $1+\rho,\rho-1$。设 $-1$ 的权重为 $\alpha$，则 $\widehat r=\rho-1+2\alpha=0$ 给 $\alpha=(1-\rho)/2$，$1-\alpha=(1+\rho)/2$。于是 $y=-\alpha+(1-\alpha)=\rho$，而 $z=\alpha G(-1)+(1-\alpha)G(1)=\rho$。由于 $G(y)=\rho^2$，它不等于 $z$；实际残差是 $r(z)=\rho^2-\rho$。故相消发生在残差列上，而不是新点的不动点判据上。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 记 $\alpha_1=t$。目标是
+$$
+ (3t-1)^2+2\bigl(t^2+(1-t)^2\bigr).
+$$
+导数为 $6(3t-1)+4(2t-1)=26t-10$，二阶导数为正，故最优 $t=5/13$、$\alpha_2=8/13$，拟合残差为 $3t-1=2/13$。无正则时取 $t=1/3$ 可使拟合残差精确为零；加正则后选择更接近均匀的系数，主动允许一点非零残差以减小系数范数。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** $\omega=\max(4/5,1/2)=4/5$，且由误差关系残差要除以 $1-\rho=1/5$，故保证的误差上界是 $\frac12(4/5)^k$。要求不超过 $10^{-5}$，需要
+$$
+ k\ge\frac{\log(2\cdot10^{-5})}{\log(4/5)},
+$$
+取最小整数得 $49$ 步。并非每步都通过候选检查；未通过时退回基本步，理论上只保证以 $4/5$ 的因子缩小残差，所以不能统一用 $1/2$ 计算。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** $y=x$，利用 $\sin(x-t)+\sin(x+t)=2\sin x\cos t$，得到
+$$
+ G(y)-z=b\sin x(1-\cos t).
+$$
+绝对值不超过 $|b|t^2/2$，因为 $1-\cos t\le t^2/2$。另一方面 $|G''(x)|=|b\sin x|\le|b|$，所以可取 $L=|b|$。两个等权历史点的平方距离带权和等于 $t^2$，与 (27.6) 的二次项一致。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 历史的映射值是 $0.9,0.95$，故 $z=-3(0.9)+4(0.95)=1.1$，在定义域之外。按规则直接拒绝，不对 $1.1$ 求 $G$。下一点采用 $G(0.9)=0.95$。真实残差从 $0.95-0.9=0.05$ 变为 $G(0.95)-0.95=0.975-0.95=0.025$，恰按压缩因子 $1/2$ 减半。
+
+</div>
+
+## 第二十八章
+
+[返回本章](28_gaussian_randomized_range_and_frobenius_error.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1** 秩至多 $k$ 意味着 $\Sigma_2=0$。由确定性误差式，$\|(I-P)A\|_F^2\le0$，故 $PA=A$，即 $A$ 的每一列都属于 $Y$ 的值域。另一方面 $Y=A\Omega$ 的每一列也都在 $A$ 的值域内，所以两个值域完全相同。$Q^TA$ 此时秩不超过 $k$，截断 SVD 不丢弃任何正奇异值，故 $\widehat A=Q(Q^TA)_k=QQ^TA=A$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2** 代入 $k/(p-1)=10/5=2$ 与 $\tau_k^2=4$，得到平均平方误差上界 $(1+2)\cdot4=12$。记指定的误差范数为 $R$，由 $\mathbb E R^2\le12$，Markov 不等式给
+$$
+ \mathbb P(R>\sqrt{240})\le\frac{12}{240}=0.05 .
+$$
+所以以至少 $0.95$ 的概率 $R\le\sqrt{240}$。这是一条保守的保证，不代表通常的误差接近 $\sqrt{240}$，也不把期望平方误差上界当作每一次试验的确定性误差上界。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3** 当 $\ell=k+1$ 时，引理中的投影余维为 $d=\ell-k+1=2$。$\chi_2^2$ 的密度为 $\tfrac12 e^{-x/2}$，其逆的期望为
+$$
+ \int_0^\infty\frac{e^{-x/2}}{2x}\,dx=\infty
+$$
+（在零附近对数发散）。因此 $\mathbb E\|\Omega_1^\dagger\|_F^2=\infty$，定理 28.1 中用伪逆控制随机误差的上界可能没有有限期望，不能照搬定理 28.3 的公式。实际投影范数误差始终有 $\|(I-P)A\|_F\le\|A\|_F$，因为 $I-P$ 是收缩投影，所以其期望平方仍有限。本例只是显示所用的分析上界在欠超采样时会失去有效性，不表示算法本身出现无穷误差。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4** 样本向量是 $Y=(\varepsilon,\eta)^T$。取它的单位正交补
+$$
+ v=\frac{(-\eta,\varepsilon)^T}{\sqrt{\varepsilon^2+\eta^2}},
+$$
+则 $I-P=vv^T$，残差矩阵秩一，因此谱范数与 Frobenius 范数都等于行向量 $v^TA$ 的 Euclidean 范数。直接计算，
+$$
+ \|(I-P)A\|_2^2=\|(I-P)A\|_F^2
+        =\frac{\eta^2+\varepsilon^2\eta^2}{\varepsilon^2+\eta^2}.
+$$
+当 $\varepsilon\downarrow0$ 时，误差范数趋于 $1$，而最佳秩一近似的尾奇异值为 $\eta<1$。可见 $\Omega_1=\varepsilon$ 即使一直满行秩，其伪逆 $1/\varepsilon$ 的恶化也可能使测试方向接近完全错失主要值域。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5** 列空间包含在 $Q$ 的任意候选矩阵可写成 $QB$，由 $Q$ 列正交归一，$\operatorname{rank}(QB)=\operatorname{rank}B$。将差分解为 $A-QB=(I-QQ^T)A+Q(Q^TA-B)$，两部分列方向相互正交，故
+$$
+ \|A-QB\|_F^2=\|(I-QQ^T)A\|_F^2+\|Q^TA-B\|_F^2.
+$$
+第一项固定，第二项由 $Q^TA$ 的截断 SVD 在秩至多 $k$ 的约束下达到最小，由此得最优性。例如取 $Q=I_2$、$A=\operatorname{diag}(1,2)$、$k=1$。若只保留 $Q$ 的第一列做投影，误差为 $2$；而压缩矩阵就是 $A$，保留其最大奇异值所在第二个方向，误差为 $1$。候选值域包含重要方向并不意味着它们已按重要性顺序排列。
+
+</div>
+
+## 第二十九章
+
+[返回本章](29_randomized_power_iterations_and_gap_bounds.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1** 幂化测试方向为 $Y_q=(1,\eta^{2q+1})^T$。其单位正交补为 $v_q=(-\eta^{2q+1},1)^T/\sqrt{1+\eta^{4q+2}}$。由于残差为 $v_qv_q^T A$，有
+$$
+ \|(I-P_q)A\|_2^2=\|v_q^T A\|_2^2
+       =\frac{\eta^{4q+2}+\eta^2}{1+\eta^{4q+2}} .
+$$
+当 $q\to\infty$，因 $0<\eta<1$，高次幂趋于零，误差平方趋于 $\eta^2$，即最佳秩一谱误差平方。没有幂迭代时，额外误差来自测试方向的斜置；幂次数增大时，图子空间的尾坐标 $\eta^{2q+1}$ 趋零。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2** 若 $A=I_n$，则 $(AA^T)^qA=I_n$，故 $Y_q=\Omega$，其值域不随 $q$ 改变。因该值域维数为 $\ell<n$，正交补非零，投影 $I-P_q$ 的谱范数恰为一，所以 $\|(I-P_q)A\|_2=1$ 对所有 $q$ 成立。这已经是严格降秩时能得到的最小谱误差，因为全体奇异值均为一。若 $\Omega_1$ 满行秩以满足定理 29.4 的假设，它给上界 $(1+\|\Omega_2\Omega_1^\dagger\|_2^2)^{1/(4q+2)}$，始终至少为一，且随 $q\to\infty$ 趋近一。上界收紧不代表真实误差需要下降。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3** 在给定测试质量下，无间隙谱误差界为 $\sigma_{k+1}10^{1/(4q+2)}$。要使其不超过 $1.1\sigma_{k+1}$（$\sigma_{k+1}>0$ 可以消去），需
+$$
+ 4q+2\ge\frac{\log 10}{\log 1.1},\qquad
+ q\ge \frac14\left(\frac{\log10}{\log1.1}-2\right).
+$$
+因此最小满足该上界要求的整数为 $q=6$；例如 $1.1^{22}<10<1.1^{26}$，排除了 $q=5$ 并核对了 $q=6$。这个次数是从给定的保守上界推得，实际误差可能更早达到目标。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4** 尾平方和 $\tau_k^2=(n-k)b^2$，而精细式中的两项分别为 $(n-k)b^{4q+2}$ 及 $k a^{-4q}$。因此上界为
+$$
+ (n-k)b^2+\frac{k(n-k)}{p-1}b^2 \left(\frac ba\right)^{4q}.
+$$
+此例因两块内部的奇异值分别相同，精细上界与简化谱间隙上界恰好一致。$q$ 每增加一，第二项恰乘 $(b/a)^4<1$；第一项保持不变。它反映了即使近似到最好的秩 $k$ 子空间，其余 $n-k$ 个奇异方向的 Frobenius 误差也仍然存在。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5** 初始 $Q_0$ 的值域为 $\operatorname{ran}(A\Omega)=\operatorname{ran}Y_0$。若归纳已知 $\operatorname{ran}Q_{j-1}=\operatorname{ran}Y_{j-1}$，则
+$$
+ \operatorname{ran}W_j=A^T\operatorname{ran}Y_{j-1},
+ \qquad
+ \operatorname{ran}Q_j=A\operatorname{ran}W_j
+                    =AA^T\operatorname{ran}Y_{j-1}
+                    =\operatorname{ran}Y_j.
+$$
+因此在精确算术下，逐步正交化只更换基而不改变目标值域。构造初始 $Q_0$ 需要一次 $A$ 的块乘法；每个后续迭代先做 $A^TQ_{j-1}$，再做 $AW_j$，故总共使用 $q+1$ 次 $A$ 与 $q$ 次 $A^T$，合计 $2q+1$ 次。如果还需要压缩矩阵，可再应用一次 $A^T$ 到 $Q_q$，转置所得 $A^TQ_q$ 即为 $Q_q^T A$。上述计数把一次块乘法作为单位，不把它等同于单根向量的乘法成本。
+
+</div>
+
+## 第三十章
+
+[返回本章](30_gaussian_subspace_embeddings_and_sketch_least_squares.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1** 第 $i$ 个输出分量 $\langle S_{i,:},u\rangle$ 是独立的均值为零、方差为 $\|u\|_2^2/s$ 的高斯变量。因此
+$$
+ \|Su\|_2^2\ \stackrel{\mathrm d}=\frac{\|u\|_2^2}{s}
+           \sum_{i=1}^s Z_i^2,\qquad Z_i\sim N(0,1)\text{ 独立}.
+$$
+每个 $Z_i^2$ 的期望为一、方差为二，由独立性，
+$$
+ \mathbb E\|Su\|_2^2=\|u\|_2^2,\qquad
+ \operatorname{Var}(\|Su\|_2^2)=\frac{2\|u\|_2^4}{s}.
+$$
+平方长度是无偏的，但这里并没有声称长度本身是无偏的。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2** 半径 $a$ 的网点数至多 $(1+2/a)^d$，同时对称误差矩阵的范数至多网点上绝对二次型的最大值除以 $1-2a$。因此只需让每个网点的长度平方误差不超过 $\varepsilon(1-2a)$。由单方向尾界及并集估计，失败概率为
+$$
+ 2(1+2/a)^d\exp\left(-s\varepsilon^2(1-2a)^2/8\right).
+$$
+使它至多为 $\delta$ 的显式充分条件是
+$$
+ s\ge \frac{8}{\varepsilon^2(1-2a)^2}
+             \left(d\log(1+2/a)+\log(2/\delta)\right).
+$$
+取 $a=1/4$ 时，$(1-2a)^2=1/4$ 且 $1+2/a=9$，恰好恢复定理的 $32\varepsilon^{-2}(d\log9+\log(2/\delta))$。网更密会增加网点数，但也减轻由网点延到全方向时的误差放大。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3** 原问题残差 $Ax-b=(x,-1)^T$，其平方范数为 $x^2+1$，在 $x_*=0$ 取得最小值一。但压缩残差为 $S(Ax-b)=x-M$，所以压缩问题在 $\widehat x=M$ 达到零残差。此时原问题的残差范数变成 $\sqrt{1+M^2}$，可随 $|M|\to\infty$ 任意增大。另一方面，对任何原列空间向量 $(t,0)^T$，其压缩为 $t$，长度完全相等。出问题的正是有 $b$ 方向参与的残差空间幾何；在原列空间上保长并不能保证压缩最小二乘解的质量。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4** 有 $\varepsilon/(1-\varepsilon)=1/9$。代入预测误差界，
+$$
+ \|A(\widehat x-x_*)\|_2\le\frac29.
+$$
+利用原残差的正交性，原问题残差范数满足
+$$
+ \|A\widehat x-b\|_2
+ \le 2\sqrt{1+\frac1{81}}=\frac{2\sqrt{82}}9 .
+$$
+最后系数误差由最小奇异值控制，
+$$
+ \|\widehat x-x_*\|_2\le\frac{2/9}{0.01}=\frac{200}{9}.
+$$
+因此即使预测量和残差相对稳定，原矩阵病态方向上的系数误差仍可能得到较宽的统一界。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5** 由推论中的平方范数上下界，$\varepsilon=1/3$ 时所有奇异值 $\sigma$ 满足
+$$
+ \sqrt{\frac1{1+\varepsilon}}=\frac{\sqrt3}{2}
+       \le \sigma(AR^{-1})\le
+       \sqrt{\frac1{1-\varepsilon}}=\sqrt{\frac32}.
+$$
+于是条件数 $\kappa_2(AR^{-1})\le\sqrt2$。该结论作用于换坐标后的矩阵 $AR^{-1}$，不限制 $R$ 本身的条件数。例如取 $A=\operatorname{diag}(1,\mu)$，$0<\mu<1$，及精确嵌入 $S=I$，则压缩 QR 可取 $R=A$（对角元正）。$AR^{-1}=I$ 的条件数为一，而 $A$ 自身条件数 $1/\mu$ 可任意大。
+
+</div>
+
+## 第三十一章
+
+[返回本章](31_independent_random_residual_estimation_and_confidence.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1** 设唯一正奇异值为 $\sigma>0$。则 $F^2=\sigma^2$、$V=\sigma^4$，所以 $r_{\mathrm{eff}}=1$，估计量的相对方差为 $2/s$。若有 $r$ 个彼此相等的正奇异值 $\sigma$，则 $F^2=r\sigma^2$、$V=r\sigma^4$，有效数量 $r_{\mathrm{eff}}=r$，相对方差为 $2/(sr)$。因此在相同的总体误差能量和样本数下，能量均摊于较多独立方向时，单个向量探针已经对多方向作了平方和平均；相较于能量集中在一个方向的情况，读数相对方差更小。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2** 通用样本数充分条件给
+$$
+ s\ge\frac8{0.2^2}\log(2/0.05)=200\log40.
+$$
+右边介于 $737$ 和 $738$ 之间，所以取 $s=738$。若实际平方能量读数为 $10$，则以至少 $0.95$ 的置信覆盖概率报告区间
+$$
+ F^2\in\left[\frac{10}{1.2},\frac{10}{0.8}\right]
+      =\left[\frac{25}{3},\frac{25}{2}\right],\qquad
+ F\in\left[\frac5{\sqrt3},\frac5{\sqrt2}\right].
+$$
+这不把实际读数当作真实平方误差的精确值；覆盖概率是指重复独立抽样时所构造区间具有的保证。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3** $s=4$、$\delta=1/16$ 给 $\delta^{1/s}=1/2$，因此 $a=\tfrac12\sqrt{\pi/2}$。以至少 $15/16$ 的概率，
+$$
+ \|E\|_2\le 2\sqrt{\frac2\pi}\max_{1\le j\le4}\|Eg_j\|_2 .
+$$
+同时对每个非零探针，算子范数定义给 $\|Eg_j\|_2/\|g_j\|_2\le\|E\|_2$，在已观察的四个比值中取最大者即得到确定性的下界。两边合起来就是一个覆盖概率至少 $15/16$ 的谱范数区间。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4** 在原探针的张成空间的正交补中选单位向量 $v$，并选单位输出向量 $u$，构造 $E=uv^T$。它只有一个正奇异值一，其余全零，因此 $\|E\|_2=\|E\|_F=1$。原探针均满足 $v^Tg_j=0$，故用它们读出的误差全部为零；这种构造在查看探针后才确定 $E$，违反了独立性条件。若接下来使用与原探针和候选矩阵独立的一批新高斯探针 $g_j'$，条件在于已经确定的 $u,v$ 时，每个 $v^Tg'_j$ 都是标准一维高斯。因此
+$$
+ \mathbb E\left[\frac1s\sum_{j=1}^s\|Eg'_j\|_2^2
+                 \ \middle|\ E,\text{原探针}\right]=1=\|E\|_F^2 .
+$$
+再取全期望亦为一，新的独立抽样恢复了所要求的无偏性。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5** 对第 $j$ 次检查，给平方残差区间和谱上界分别分配失败预算 $\delta_j=\delta/2^{j+1}$。每轮使用与过去信息独立的新探针（一轮内两种检查可以共用独立于候选的那批探针，并不要求两个结果之间独立）。由命题 31.4 的条件概率控制，加上并集界，出现任何一条失败结论的概率至多
+$$
+ \sum_{j=1}^\infty 2\,\frac{\delta}{2^{j+1}}=\delta .
+$$
+故在概率至少 $1-\delta$ 的同一个成功事件上，所有实际进行的检查都满足各自保证。在此事件上，无论按什么依赖过去读数的规则选择停止时刻，只要该时刻的候选已用新探针正式检查，接受它便不可能违反对应的保证。因此并非必须提前固定迭代轮数；关键是每轮按新抽样条件化并维持总预算。
+
+</div>
+
+## 第三十二章
+
+[返回本章](32_row_leverage_sampling_and_gram_concentration.md)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1** 由两列标准正交向量得到
+$$
+ P=\begin{pmatrix}1/2&1/2&0\\1/2&1/2&0\\0&0&1\end{pmatrix}.
+$$
+其对角元就是杠杆分数 $(1/2,1/2,1)$，所以精确杠杆概率为 $(1/4,1/4,1/2)$。按行范数平方抽样则给 $(1,1,\eta^2)/(2+\eta^2)$。独立抽取 $s$ 次时第三行一次也没出现的概率为
+$$
+ \left(1-\frac{\eta^2}{2+\eta^2}\right)^s
+ =\left(\frac{2}{2+\eta^2}\right)^s.
+$$
+当 $\eta\downarrow0$ 且样本数固定时，该概率趋于一。对精确杠杆概率则始终为 $2^{-s}$，这说明基底尺度小不等同于列空间贡献小。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2** 两个杠杆分数都为一。第一种权重的 $R=2$，命题 32.2 给
+$$
+ \mathbb E\|G-I_2\|_F^2=(2+2-2)/s=2/s.
+$$
+而第二种权重的 $R=4$，其均方误差为
+$$
+ (4+4/3-2)/s=\frac{10}{3s}.
+$$
+所以要达到同一均方误差上限，第二种权重的充分样本数（未取整前）为第一种的 $5/3$ 倍。若以定理 32.3 的谱集中充分条件为准，样本上界参数中的 $R$ 则增加到两倍。这两种误差尺度的影响不必相同。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3** 因为 $\sum_i\ell_i=d$，最大分数至少为 $d/m$；又有每个 $\ell_i\le1$，故 $1\le\mu\le m/d$。均匀概率下
+$$
+ R=m\max_i\ell_i=\mu d.
+$$
+由定理 32.3，取
+$$
+ s\ge3\mu d\varepsilon^{-2}\log(2d/\delta)
+$$
+即可。若精确以杠杆分数抽样，则 $R=d$，对应的充分样本量为 $3d\varepsilon^{-2}\log(2d/\delta)$。可见均匀抽样相对这一保证多出相干性因子 $\mu$；当所有行杠杆分数相等时两种抽样恰为同一种方案。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4** 对任意标量 $x$，$\|Ax\|_2^2=2x^2=\|SAx\|_2^2$，所以长度保持完全精确。原目标函数为
+$$
+ \|Ax-b\|_2^2=(x-1)^2+(x+1)^2=2x^2+2.
+$$
+原极小点为 $x_*=0$，其原残差范数为 $\sqrt2$。压缩目标为 $2(x-1)^2$，极小点是 $\widehat x=1$；它在原目标中的残差为 $A\widehat x-b=(0,2)^T$，范数为二。虽然列空间没有损失，压缩却只保留了右端项的一部分，两个不同的最优点因此出现。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5** 这里 $p_i=1/d$，而 $G$ 是对角矩阵，第 $i$ 个对角元为 $dN_i/s$，其中 $N_i$ 是指标 $i$ 出现的次数。若 $1\le s<d$，至少一个指标没出现，于是 $G$ 有零特征值，$\|G-I_d\|_2\ge1$。即使样本量更大，遗漏任一事先指定的方向（例如第一列）的概率仍为 $(1-1/d)^s$。对任何 $0<\varepsilon<1$，这种遗漏必导致谱界失败。所以
+$$
+ \mathbb P(\|G-I_d\|_2>\varepsilon)\ge(1-1/d)^s.
+$$
+若想让失败概率至多 $\delta$，必要条件是 $(1-1/d)^s\le\delta$，即
+$$
+ s\ge\frac{\log\delta}{\log(1-1/d)} .
+$$
+两个对数均负，除以负分母时不等号反向。这里并不声称该样本量足以避免所有可能的错误；只看一个遗漏事件就已经得到必要下界，还需要控制其他方向及被重复采样的次数。
+
+</div>
+
+## 第三十三章
+
+[返回本章](33_ridge_leverage_and_regularized_spectral_approximation.md)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**33.1** 有 $H=\operatorname{diag}(10,2,1)$。因此
+$$
+ B=\operatorname{diag}(9/10,1/2,0),\quad
+ \tau=(9/10,1/2,0),\quad d_\lambda=7/5 .
+$$
+精确岭杠杆抽样概率为 $(9/14,5/14,0)$。不加正则的列空间为前两个坐标方向，杠杆分数是 $(1,1,0)$，精确概率是 $(1/2,1/2,0)$。这一正则化尺度使较大奇异值对应的第一行具有相对更高的抽样概率。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**33.2** 直接求特征值平方和，得
+$$
+ \operatorname{tr}B^2=(9/10)^2+(1/2)^2=53/50.
+$$
+故最优均方误差由命题 33.2 给出
+$$
+ \mathbb E\|\widehat B-B\|_F^2
+ =\frac{(7/5)^2-53/50}{s}=\frac{9}{10s}.
+$$
+如果原矩阵秩为一，$B$ 只有一个非零特征值 $d_\lambda$，故 $\operatorname{tr}B^2=d_\lambda^2$，代入精确式得到零均方误差。非负误差量期望为零意味着 $\widehat B=B$ 几乎必然。也可以从构造看出所有非零 $v_i$ 指向同一条直线，而 $p_i=\|v_i\|_2^2/d_\lambda$ 正好使各次秩一矩阵贡献相同。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**33.3** 原正则化矩阵为 $H=\operatorname{diag}(101,1.01)$，而近似矩阵是 $\widehat H=\operatorname{diag}(101,1)$。故
+$$
+ E=H^{-1/2}(\widehat H-H)H^{-1/2}
+ =\operatorname{diag}(0,-1/101).
+$$
+它的谱范数 $1/101$ 小于 $0.01$。相反，无正则时原 Gram 数据项是 $\operatorname{diag}(100,0.01)$，而近似项完全失去了第二个方向。对第二个坐标单位向量，原平方长度为 $0.01$，近似平方长度为零，相对误差为一。两种结果没有冲突，误差是针对不同二次型计算的。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**33.4** 两个解满足 $x_\lambda=c/h$ 与 $\widehat x=c/((1-\varepsilon)h)$，因而
+$$
+ \|\widehat x-x_\lambda\|_H
+ =\sqrt h\left|\frac{\varepsilon}{1-\varepsilon}\frac ch\right|
+ =\frac{\varepsilon}{1-\varepsilon}\|x_\lambda\|_H .
+$$
+右端项误差为零，所以取等。为保证正则项没有被改变，选 $0<\lambda<(1-\varepsilon)h$，定义原平方数据项为 $h-\lambda>0$、近似平方数据项为 $(1-\varepsilon)h-\lambda>0$，则两者分别加上 $\lambda$ 后就是所要求的矩阵。这个构造确实可以在两行一列实矩阵中实现：选 $0<a_1^2<(1-\varepsilon)h-\lambda$，其余平方 $a_2^2=h-\lambda-a_1^2>0$，选 $p_1=a_1^2/((1-\varepsilon)h-\lambda)\in(0,1)$。于是抽到第一行时的重标度平方为所要求的近似数据项。独立保留原右端项 $c$ 即可得到上述取等情形。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**33.5** 近似概率给 $R\le d_\lambda/\beta=20$。将定理 33.3 的概率前置因子改为 $2d$（限制到行空间），所需充分样本界为
+$$
+ s\ge\frac{8\cdot20}{3(1/4)^2}\log(200/0.01)
+   =\frac{2560}{3}\log 20000.
+$$
+计算后向上取整得到 $s=8451$。若使用精确无正则杠杆权重，定理 32.3 给
+$$
+ s\ge\frac{3\cdot100}{(1/4)^2}\log20000
+ =4800\log20000,
+$$
+向上取整为 $47537$。两种充分界不是同一个目标：后一种保持原矩阵所有非零奇异方向上的相对长度，前一种保持正则化后的二次型，允许对原本被正则化掩盖的弱方向有更大的相对数据误差。不能将数值的比例直接看作两个算法解决同一无正则问题的实际加速倍数。
+
+</div>
+
+## 第三十四章
+
+[返回本章](34_nystrom_psd_approximation_and_schur_complements.md)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1** 令 $\mathbf1=(1,1,1)^T$，则 $K=\mathbf1\mathbf1^T+e_3e_3^T$，故 $K$ 半正定。选前两列后
+$$
+ W=\begin{pmatrix}1&1\\1&1\end{pmatrix},\qquad
+ C=\begin{pmatrix}1&1\\1&1\\1&1\end{pmatrix}.
+$$
+$W$ 沿 $(1,1)^T$ 有特征值二，另一特征值为零。所以 $W^\dagger=W/4$。代入求得
+$$
+ N_J=\mathbf1\mathbf1^T,\qquad R_J=e_3e_3^T .
+$$
+所选列只有一个独立方向，$N_J$ 的秩为一，剩余的一个未被选取的独立方向让残差也具有秩一。$W$ 奇异并不意味着应当放弃这次近似，只需要正确保留其非零特征方向。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2** 这里 $W=(2)$、$C=(2,1)^T$，所以
+$$
+ N_J=\begin{pmatrix}2&1\\1&1/2\end{pmatrix},
+ \qquad K-N_J=\begin{pmatrix}0&0\\0&3/2\end{pmatrix}.
+$$
+可直接取 $M=K$，它半正定且当然插值第一列，而 $M-N_J$ 半正定且非零，故在 Loewner 序意义下严格大于 $N_J$。另一方面，令 $\widetilde M=N_J/2$，则 $0\preceq\widetilde M\preceq N_J\preceq K$，且它的像空间恰为 $C$ 的张成空间，但第一列仅为原第一列的一半，不构成精确插值。因此两种极值的可行域不同。注意任何精确插值的 $M$ 都不能使 $M-N_J$ 严格正定，因为其第一列与第一行必为零。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3** 写 $F=K^{1/2}E$，$P$ 投影到 $\operatorname{ran}F$。原残差满足
+$$
+ (R_J)_{ii}=\|(I-P)K^{1/2}e_i\|_2^2.
+$$
+故此对角元为零，恰好等价于新平方根列已处于原平方根列空间中。这时扩大指标集合并不改变投影，因而保持同一个 Nyström 矩阵。若其不为零，新增正交投影方向在 $\operatorname{ran}K^{1/2}$ 内（平方根列空间及新列均在此空间内）。该空间上的 $K^{1/2}$ 单射，所以新方向对应的投影增量合同变换后不为零，近似严格改变。
+
+最后，由 $K^{1/2}$ 在 $\operatorname{ran}K^{1/2}$ 上单射，$K^{1/2}e_i\in\operatorname{ran}F$ 当且仅当
+$$
+ Ke_i\in\operatorname{ran}(K^{1/2}F)=\operatorname{ran}(KE).
+$$
+这正是原第 $i$ 列已在所选原始列张成空间中的条件。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4** 选择第一列得到 $N_J=\operatorname{diag}(4,0,0)$、$R_J=\operatorname{diag}(0,1,1/2)$。因此
+$$
+ H=\operatorname{diag}(17/4,5/4,3/4),\quad
+ M=\operatorname{diag}(17/4,1/4,1/4).
+$$
+预处理后的矩阵为
+$$
+ M^{-1/2}HM^{-1/2}=\operatorname{diag}(1,5,3).
+$$
+实际谱条件数是五。定理 34.4 的迹证书为
+$$
+ 1+\frac{\operatorname{tr}R_J}{\lambda}
+ =1+\frac{3/2}{1/4}=7,
+$$
+仍是可靠上界而比实际值保守。若进一步知道 $\|R_J\|_2=1$，该定理的谱范数版本恰好给出五。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5** 单列情况下 $L=u$、$L^TL=\|u\|_2^2$，代入公式得
+$$
+ M^{-1}y=\frac1\lambda
+       \left(y-\frac{u^Ty}{\lambda+\|u\|_2^2}u\right).
+$$
+若 $y\perp u$，第二项为零，故 $M^{-1}y=y/\lambda$。若 $y=cu$，则
+$$
+ M^{-1}y=\frac{cu}{\lambda+\|u\|_2^2}.
+$$
+因此低秩因子增加的是其像空间方向上的正特征值；正则项保证其他所有方向仍有特征值 $\lambda>0$，即使低秩矩阵本身奇异，预处理器也没有不可逆方向。反过来，如果 $\lambda$ 过小，残差相对尺度可能很大，实际预处理的改善仍需检查。
+
+</div>
+
+## 第三十五章
+
+[返回本章](35_pivoted_cholesky_and_random_trace_decay.md)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1** 原矩阵的顺序主子式为 $2,3,4$，所以严格正定。选择第一列时
+$$
+ w_1=(\sqrt2,1/\sqrt2,0)^T,\qquad
+ R_1=\begin{pmatrix}0&0&0\\0&3/2&1\\0&1&2\end{pmatrix}.
+$$
+此时第二个对角元 $3/2>0$，故可选第二列，得到
+$$
+ w_2=(0,\sqrt{3/2},\sqrt{2/3})^T,\qquad
+ R_2=\operatorname{diag}(0,0,4/3).
+$$
+三个阶段的迹依次为 $6,7/2,4/3$。第一次下降为 $5/2$，等于 $\|w_1\|_2^2=2+1/2$；第二次下降为 $13/6$，等于 $\|w_2\|_2^2=3/2+2/3$。剩余矩阵为秩一，再选第三列将使其完全为零，这和前两步各减少一个秩的结构一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2** 残差迹为四，所以三个指标的概率为 $(3/4,1/4,0)$。选择第一列后得到 $\operatorname{diag}(0,1,0)$，选择第二列后得到 $\operatorname{diag}(3,0,0)$。因此下一步的期望迹是
+$$
+ \frac34\cdot1+\frac14\cdot3=\frac32.
+$$
+一般公式给 $t-\operatorname{tr}R^2/t=4-(9+1)/4=3/2$，二者一致。矩阵的条件期望也可直接求得 $(3/4)\operatorname{diag}(0,1,0)+(1/4)\operatorname{diag}(3,0,0)=\operatorname{diag}(3/4,3/4,0)$，等于 $R-R^2/4$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3** 因为 $P^2=P$，$R^2=\alpha R$。对于任何正对角元，
+$$
+ \frac{(R^2)_{ii}}{R_{ii}}=\alpha .
+$$
+故迹下降为 $\alpha$，而原迹为 $\alpha d$，相对下降为 $1/d$。更进一步，取 $q=Pe_i/\sqrt{P_{ii}}$，这个单位向量属于 $\operatorname{ran}P$。更新矩阵就是
+$$
+ R'=\alpha(P-qq^T),
+$$
+其中 $P-qq^T$ 是秩 $d-1$ 的正交投影。于是同一结构被逐步保持，每一步都使迹减少 $\alpha$，直到 $d$ 个正主元后残差为零。这也说明对投影倍数这一特殊类别，虽不同主元的概率可能不同，但每一步的迹下降完全不随机。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4** 给定参数使 $2\tau=4$、$t_0-2\tau=16$。定理的迹上界为
+$$
+ t_k\le4+16(3/4)^k .
+$$
+确保右边不超过五，需要 $(3/4)^k\le1/16$，即
+$$
+ k\ge\frac{\log(1/16)}{\log(3/4)}\approx9.64.
+$$
+所以由这一充分条件可取十步，而九步的这条上界尚未达到目标。实际运行可以更快。如果原矩阵实际秩小于十，在精确算术下正主元消去会更早达到零残差；按约定此后残差仍为零，故无需强行进行没有正主元的更新。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5** 因为 $R_k\succeq0$，$\|R_k\|_2\le\operatorname{tr}R_k$。若 $a>0$，应用 Markov 不等式，
+$$
+ \mathbb P\bigl(\|R_k\|_2>a/\delta\bigr)
+ \le\mathbb P\bigl(\operatorname{tr}R_k>a/\delta\bigr)\le\delta .
+$$
+若 $a=0$，非负随机迹的期望为零意味着 $R_k=0$ 几乎必然。若已经取得该次运行残差的真实对角元 $d_i$，则有确定性的界
+$$
+ \|R_k\|_2\le\operatorname{tr}R_k=\sum_i d_i.
+$$
+它不依赖概率模型或失败概率；检查到这一确定性上界达到目标后即可停止。在浮点运算中，必须对残差对角元的计算误差作相应核验，不能仅依赖理想精确算术下的非负性。
+
+</div>
+
+## 第三十六章
+
+[返回本章](36_maximum_volume_cross_interpolation.md)
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**36.1** 一阶子块的体积就是对应元素绝对值，最大值为六，位置在第一行第三列。故
+$$
+ W=(6),\quad C=(6,3,-3)^T,\quad R=(2,4,6),
+$$
+以及
+$$
+ X=(1,1/2,-1/2)^T,\quad Z=(1/3,2/3,1).
+$$
+两组插值系数的绝对值都至多为一。计算外积得到
+$$
+ XWZ=\begin{pmatrix}2&4&6\\1&2&3\\-1&-2&-3\end{pmatrix}
+ =A.
+$$
+原矩阵只有一个线性独立的列方向，所以也可以由命题 36.1 直接看出这一阶交叉分解必为精确分解。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**36.2** 选左上角的元素二（也达到最大体积），得到
+$$
+ \widehat A=
+ \begin{pmatrix}2\\1\end{pmatrix}
+ \frac12(2,1)=\begin{pmatrix}2&1\\1&1/2\end{pmatrix},
+ \qquad A-\widehat A=\operatorname{diag}(0,3/2).
+$$
+故残差秩为一，逐元素误差为 $3/2$。原矩阵的特征值三和一均为正，亦为奇异值，因而 $\sigma_2(A)=1$。定理 36.3 的上界是 $(1+1)\sigma_2(A)=2$，大于实际的 $3/2$。选定的行列均被精确重构，但秩二矩阵的全部元素无法用这一阶交叉分解精确恢复。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**36.3** 初始子块只有 $W=(1)$。仅换行得到元素零，仅换列也得到元素零。二者都不能增大体积；若同时替换行列，则选到元素 $M$，才是全局最大体积。此时 $C=(1,0)^T$、$R=(1,0)$，两个插值系数分别是 $(1,0)^T$ 与 $(1,0)$，都不超过一，而
+$$
+ \widehat A=\operatorname{diag}(1,0),\quad A-\widehat A=\operatorname{diag}(0,M).
+$$
+原矩阵的第二奇异值为一，当 $M>2$ 时，这种选择的误差 $M$ 已超过全局最大体积情形的界 $2\sigma_2(A)=2$。它不构成定理的反例，因为 $W$ 并不满足 $\gamma=1$ 的全局前提；它实际满足 $\gamma=M$ 的近最大体积保证。这个例子也说明仅凭局部交换系数都不超过一，不能推断全局误差逼近最佳低秩误差。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**36.4** 至少一半体积给出 $\gamma=2$。从插值系数的块估计，
+$$
+ \|X\|_2\le\sqrt{1+4\cdot3(8-3)}=\sqrt{61},\qquad
+ \|Z\|_2\le\sqrt{1+4\cdot3(12-3)}=\sqrt{109}.
+$$
+逐元素误差界是 $2(3+1)\sigma_4(A)=8\sigma_4(A)$。当第四奇异值为 $0.01$ 时得到 $0.08$。若还需要 Frobenius 界，可利用只有未选行列间的误差可能非零，其项数最多为 $(8-3)(12-3)=45$，故该范数至多为 $0.08\sqrt{45}$。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**36.5** 对角矩阵的非零行列式要求选定的两个行指标等于两个列指标且都为非零对角元所在位置。故只有选前两行前两列时有非零体积 $\epsilon$。此时 $\operatorname{rank}A=2$，命题 36.1 给 $\widehat A=A$，误差全零。插值系数为
+$$
+ X=\begin{pmatrix}1&0\\0&1\\0&0\end{pmatrix},\qquad Z=X^T.
+$$
+它们的谱范数均为一，但 $W=\operatorname{diag}(1,\epsilon)$ 的谱条件数是 $1/\epsilon$。当 $\epsilon\downarrow0$，条件数及逆矩阵范数均发散，而系数范数保持为一、交叉分解的精确算术误差始终为零。因此最大体积原理控制的是相对于该矩阵的选块质量，不是对小主块的绝对最小奇异值下限。
+
+</div>
+
+## 第三十七章
+
+[返回本章](37_cur_optimal_core_and_two_sided_projection.md)
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**37.1** 插值核心与最优核心分别为 $1/2$ 与 $14/25$。对应近似矩阵为
+$$
+ \widehat A_I=\frac12\begin{pmatrix}4&2\\2&1\end{pmatrix},
+ \qquad \widehat A_*=\frac{14}{25}\begin{pmatrix}4&2\\2&1\end{pmatrix}.
+$$
+因为插值仅留下右下角的误差 $3/2$，所以 $\|A-\widehat A_I\|_F^2=9/4$。最优矩阵是 Frobenius 正交投影，故
+$$
+ \|A-\widehat A_*\|_F^2=\|A\|_F^2-\|\widehat A_*\|_F^2
+ =10-\frac{196}{25}=\frac{54}{25}.
+$$
+两个核心相差 $14/25-1/2=3/50$，外积 $CR$ 的 Frobenius 范数平方为 $25$，所以
+$$
+ \|\widehat A_*-\widehat A_I\|_F^2
+ =25(3/50)^2=\frac9{100}=\frac94-\frac{54}{25}.
+$$
+恰好等于插值型近似相对全局 Frobenius 最优矩阵的多余误差平方。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**37.2** 第一种选法给 $P=\operatorname{diag}(1,1,0)$、$Q=\operatorname{diag}(1,0,1)$，故 $PAQ=\operatorname{diag}(3,0,0)$。列侧单独损失对角元一，行侧单独损失对角元二，两个方向不同。因此
+$$
+ e_C^2=1,\quad e_R^2=4,\quad e_\cap^2=0,\quad e_*^2=5.
+$$
+这实现了命题的误差上界。第二种选法让 $Q=P$，故 $PAQ=\operatorname{diag}(3,2,0)$。列侧与行侧都只损失最后的对角元一，所以
+$$
+ e_C^2=e_R^2=e_\cap^2=e_*^2=1.
+$$
+这里实现下界。若直接把两种单侧误差平方相加，第二个例子就把同一损失重复计算了两次；精确的双侧公式通过减去共同损失避免这种问题。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**37.3** 写 $\mathbf1=(1,1)^T$，则 $C=R=A=\mathbf1\mathbf1^T$。其列、行两个空间都是 $\operatorname{span}\mathbf1$，故 $PAQ=A$。对任意 $2\times2$ 核心 $U$，
+$$
+ CUR=(\mathbf1^TU\mathbf1)\mathbf1\mathbf1^T.
+$$
+从而全部最优核心恰为四个元素之和为一的矩阵。Cauchy–Schwarz 给
+$$
+ 1=(\mathbf1^TU\mathbf1)^2\le4\|U\|_F^2,
+$$
+等号当且仅当四个元素都相等。因此范数最小的核心是 $U_*=(1/4)\mathbf1\mathbf1^T$、$\|U_*\|_F=1/2$。与伪逆公式一致，因为 $A^\dagger=A/4$，所以 $C^\dagger A R^\dagger=A^3/16=A/4$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**37.4** 对任意标量 $x$，有 $\|S(e_1x)\|_2^2=x^2=\|e_1x\|_2^2$；同样成立于右侧 $T$。于是 $B=D=(1)$，两个核心基均被压缩精确保长。但是
+$$
+ Z_*=e_1^TAe_1=1,\qquad
+ SAT^T=(1,1)\begin{pmatrix}1&0\\0&1\end{pmatrix}(1,1)^T=2.
+$$
+压缩问题的目标是 $(2-Z)^2$，故 $\widehat Z=2$。原残差 $E=\operatorname{diag}(0,1)$，而 $B^TSET^TD=1$。在定理 37.3 中，分母恰为一，分子也为一，故该界精确达到 $|\widehat Z-Z_*|=1$。原残差在两个子空间以外，但经过双侧压缩混入核心方向，因此长度保持本身不足以解决残差耦合问题。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**37.5** 分母下界为 $0.8\cdot0.9=0.72$。若将耦合量记为 $g=\|B^TSET^TD\|_F$，则定理 37.3 给
+$$
+ \|\widehat Z-Z_*\|_F\le g/0.72 .
+$$
+由命题 37.2 的正交误差关系，总重构误差平方等于 $4+\|\widehat Z-Z_*\|_F^2$，因而不超过 $4+(g/0.72)^2$。希望这个充分上界不超过五，需要 $(g/0.72)^2\le1$，即 $g\le0.72$。这不是说超过该耦合值一定失败，而是只用题设的分母下界时，该预算就已足以保证目标。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**38.1** 第一列的范数为 $\sqrt5$，取 $q_1=(2,1)^T/\sqrt5$、$q_2=(-1,2)^T/\sqrt5$，于是
+$$
+ Q=\frac1{\sqrt5}\begin{bmatrix}2&-1\\1&2\end{bmatrix},
+ \qquad R=Q^TA=
+ \frac1{\sqrt5}\begin{bmatrix}5&4\\0&3\end{bmatrix}.
+$$
+$R$ 的对角为正。交换因子得到
+$$
+ A_1=RQ=\frac15\begin{bmatrix}14&3\\3&6\end{bmatrix}.
+$$
+迹为四，行列式为 $(14\cdot6-9)/25=3$，与 $A$ 一致。非对角元素由一降为 $3/5$，且第一个对角值更接近主特征值三。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**38.2** 由定理 38.1，$S_{k,1}$ 由 $A^ke_1$ 张成：
+$$
+ A^ke_1=\frac{4^kv_1+v_2}{\sqrt2}.
+$$
+所以其与主方向的夹角正切为 $4^{-k}$。图坐标在一维情形恰为该值，因此投影距离由引理 38.3 得到
+$$
+ \frac{4^{-k}}{\sqrt{1+4^{-2k}}}.
+$$
+它趋于零，且至多为 $4^{-k}$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**38.3** 因 $A$ 本来就是正对角上三角矩阵，正对角 QR 为 $Q=I,R=A$，每次交换仍得 $A$。按降序选特征基 $v_1=e_2,v_2=e_1$，则在 $j=1$ 时
+$$
+ W_1=v_1^Te_1=e_2^Te_1=0.
+$$
+虽然最大特征值与另一个特征值之间有严格间隙，但初始第一列对主特征空间的投影为零，因而不能直接使用有序收敛定理。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**38.4** 在 $j=2$ 时 $\Lambda_1=5I_2$，$\Lambda_2=2$。若 $W_1$ 可逆，命题 38.2 给出
+$$
+ G_{k,2}=(2/5)^kW_2W_1^{-1}.
+$$
+于是投影距离趋于零，二维子空间趋于 $\ker(A-5I)$。但该空间上的算子是五倍单位阵，任意正交基都是同一特征值的特征基，因此谱间隙只区分二维空间和其外方向。它不能区分空间内部两根单独的特征方向；更不能据此指明某个预先选定的特征基。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**38.5** 定理 38.4 的上界为
+$$
+ 2\cdot5\cdot3\,(1/2)^k=30\cdot2^{-k}.
+$$
+若希望上界不超过 $0.01$，就须 $2^k\ge3000$。因 $2^{11}=2048<3000$ 而 $2^{12}=4096\ge3000$，最小认证步数为十二。这个数是保证，而不一定是特定矩阵实际达到该误差所需的最小步数。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**39.1** 多项式为 $p_2(t)=t(t-2)$，其三个值依次为
+$$
+ p_2(5)=15,\qquad p_2(4)=8,\qquad p_2(1)=-1 .
+$$
+欲提取第一特征方向时，分子是 $\max(8,1)=8$，分母是十五，比值为 $8/15$；欲提取前二维空间时，分子是一，分母为 $\min(15,8)=8$，比值为 $1/8$。注意最后一个多项式值为负，但子空间界使用绝对值。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**39.2** $T-\mu I$ 的两列都为 $(1,1)^T$，所以取
+$$
+ Q=\frac1{\sqrt2}\begin{bmatrix}1&-1\\1&1\end{bmatrix},
+ \qquad
+ R=\begin{bmatrix}\sqrt2&\sqrt2\\0&0\end{bmatrix}.
+$$
+直接相乘可验证 $QR=T-I$，而
+$$
+ RQ+I=\begin{bmatrix}2&0\\0&0\end{bmatrix}+I
+ =\begin{bmatrix}3&0\\0&1\end{bmatrix}.
+$$
+精确移位一成为孤立的末尾对角值，另一特征值三也随之完全分离。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**39.3** 写 $(T-\lambda I)x=0$。第一行给出 $b_1x_2=(\lambda-a_1)x_1$；第 $i$ 行（$1<i<d$）给出
+$$
+ x_{i+1}=\frac{(\lambda-a_i)x_i-b_{i-1}x_{i-1}}{b_i}.
+$$
+分母均非零，故给定 $x_1$ 就决定全部分量。若 $x_1=0$，递推给出全部分量为零。因此非零特征向量必有非零第一分量，每个特征空间至多一维。作为特征值必有非零特征向量，故恰一维。实对称矩阵可正交对角化，几何重数等于代数重数，所以代数重数也是一。$d=1$ 的情形直接成立。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**39.4** 分离前后按非降顺序排列的第 $i$ 个特征值之差不超过 $|b|=0.003$，这是所有有序特征值共同的绝对误差保证。同时由残差界，至少有一个原特征值落在
+$$
+ [2-0.003,2+0.003]=[1.997,2.003].
+$$
+该区间可能含多个原特征值；若未给定额外谱间隙，不能凭这两条数据断定其中某个特征向量的唯一性或准确方向。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**39.5** 由于初始两个特征坐标的绝对值相等，固定移位后夹角正切就是滤波比的 $k$ 次幂。无移位时为 $4^{-k}$，要求 $4^k\ge10^5$。$4^8=65536$ 而 $4^9=262144$，故需要九步。移位 $0.9$ 时为 $31^{-k}$，要求 $31^k\ge10^5$。$31^3=29791$ 而 $31^4=923521$，故需要四步。这个比较在精确算术及题给初始坐标下成立，不能代替有限精度误差分析。
+
+</div>

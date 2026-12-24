@@ -160,6 +160,56 @@
       "title": "第二十九章　两条箭头怎样编码射影直线的相干层"
     },
     {
+      "id": "projective-plane-diagonal-and-beilinson-filtration",
+      "file": "30_projective_plane_diagonal_and_beilinson_filtration.md",
+      "title": "第三十章　从射影平面的两个对角方程得到三列分解"
+    },
+    {
+      "id": "beilinson-quiver-and-projective-plane-derived-equivalence",
+      "file": "31_beilinson_quiver_and_projective_plane_derived_equivalence.md",
+      "title": "第三十一章　射影平面的三组顶点和不能漏掉的二步关系"
+    },
+    {
+      "id": "relative-diagonal-and-rank-two-projective-bundles",
+      "file": "32_relative_diagonal_and_rank_two_projective_bundles.md",
+      "title": "第三十二章　在一族射影直线上，怎样把两块层重新粘起来"
+    },
+    {
+      "id": "hirzebruch-surface-cohomology-and-exceptional-blocks",
+      "file": "33_hirzebruch_surface_cohomology_and_exceptional_blocks.md",
+      "title": "第三十三章　在 Hirzebruch 曲面上，哪个系数迫使一条截线留下"
+    },
+    {
+      "id": "point-blowup-pushforward-and-exceptional-sheaf",
+      "file": "34_point_blowup_pushforward_and_exceptional_sheaf.md",
+      "title": "第三十四章　把平面一点吹起后，哪一份层是新增的"
+    },
+    {
+      "id": "point-blowup-koszul-pullback-and-semiorthogonal-decomposition",
+      "file": "35_point_blowup_koszul_pullback_and_semiorthogonal_decomposition.md",
+      "title": "第三十五章　把点层拉回来，就能补齐例外曲线"
+    },
+    {
+      "id": "punctured-disk-perverse-stalks-and-intermediate-extension",
+      "file": "36_punctured_disk_perverse_stalks_and_intermediate_extension.md",
+      "title": "第三十六章　穿孔处延拓一份局部系统，哪一种不多添一个点层"
+    },
+    {
+      "id": "nodal-normalization-intersection-cohomology-and-ramified-pushforward",
+      "file": "37_nodal_normalization_intersection_cohomology_and_ramified_pushforward.md",
+      "title": "第三十七章　结点的两条分支怎样改变交叉上同调"
+    },
+    {
+      "id": "logarithmic-disk-connections-and-canonical-extensions",
+      "file": "38_logarithmic_disk_connections_and_canonical_extensions.md",
+      "title": "第三十八章　把绕行矩阵变回规范的对数联络"
+    },
+    {
+      "id": "logarithmic-de-rham-comparison-and-middle-extension",
+      "file": "39_logarithmic_de_rham_comparison_and_middle_extension.md",
+      "title": "第三十九章　对数 de Rham 复形的哪一部分是中间延拓"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

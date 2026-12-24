@@ -134,6 +134,66 @@
       "title": "第二十四章　方差没有报出来时，怎样得到看得见的均值区间"
     },
     {
+      "id": "quantile-regression-check-loss-and-dual",
+      "file": "25_quantile_regression_check_loss_and_dual.md",
+      "title": "第二十五章　不拟合平均值时，怎样找出一条分位线"
+    },
+    {
+      "id": "quantile-regression-fixed-design-sandwich-limit",
+      "file": "26_quantile_regression_fixed_design_sandwich_limit.md",
+      "title": "第二十六章　折线损失不能求二阶导，分位线的误差条从哪里来"
+    },
+    {
+      "id": "gaussian-covariance-contamination-modulus",
+      "file": "27_gaussian_covariance_contamination_modulus.md",
+      "title": "第二十七章　全变差给高斯协方差留下多大的污染歧义"
+    },
+    {
+      "id": "robust-gaussian-covariance-from-directional-medians",
+      "file": "28_robust_gaussian_covariance_from_directional_medians.md",
+      "title": "第二十八章　用各方向绝对投影的中位数恢复协方差"
+    },
+    {
+      "id": "exact-median-intervals-under-replacements",
+      "file": "29_exact_median_intervals_under_replacements.md",
+      "title": "第二十九章　允许几条读数被替换，怎样给中位数作精确区间"
+    },
+    {
+      "id": "strong-contamination-median-rates-and-honesty",
+      "file": "30_strong_contamination_median_rates_and_honesty.md",
+      "title": "第三十章　即使数据看起来干净，诚实区间为何仍有宽度"
+    },
+    {
+      "id": "huber-contamination-clipped-likelihood-ratio",
+      "file": "31_huber_contamination_clipped_likelihood_ratio.md",
+      "title": "第三十一章　少量测量值来自任意分布，怎样比较两种总体模型"
+    },
+    {
+      "id": "symmetric-gaussian-robust-testing-affinity-exponent",
+      "file": "32_symmetric_gaussian_robust_testing_affinity_exponent.md",
+      "title": "第三十二章　对称正态位置比较的最坏误差，每多一次测量能缩小多少"
+    },
+    {
+      "id": "trimmed-mean-winsor-projection-and-influence",
+      "file": "33_trimmed_mean_winsor_projection_and_influence.md",
+      "title": "第三十三章　截尾均值的温莎化投影、极限分布与影响函数"
+    },
+    {
+      "id": "trimmed-mean-finite-variance-replacement-bounds",
+      "file": "34_trimmed_mean_finite_variance_replacement_bounds.md",
+      "title": "第三十四章　有限方差与任意替换下截尾均值的误差界"
+    },
+    {
+      "id": "pairwise-distance-quantile-scale-and-influence",
+      "file": "35_pairwise_distance_quantile_scale_and_influence.md",
+      "title": "第三十五章　用成对距离的分位点估计尺度，不必先猜出分布中心"
+    },
+    {
+      "id": "pairwise-scale-exact-implosion-explosion-and-quartile",
+      "file": "36_pairwise_scale_exact_implosion_explosion_and_quartile.md",
+      "title": "第三十六章　成对距离尺度何时爆炸或塌缩，为什么四分位点特别稳健"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

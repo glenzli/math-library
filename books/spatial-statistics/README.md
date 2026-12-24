@@ -26,6 +26,20 @@
 18. [把空间方程放上网格，为什么精度只连附近的点](18_periodic_spde_grid_and_sparse_precision.md)
 19. [地图上的点是扎堆，还是窗口把邻居切掉了](19_pair_correlation_k_and_translation_edges.md)
 20. [相同的点对曲线，能不能来自不同的成簇方式](20_neyman_scott_clusters_beyond_pair_statistics.md)
+21. [点密度的对数起伏，怎样留在点对和三点里](21_log_gaussian_cox_factorial_densities.md)
+22. [看到一个点，会怎样改写周围的强度地图](22_log_gaussian_cox_palm_and_window_likelihood.md)
+23. [检测点本身有偏时，怎样估整幅区域的平均值](23_preferential_spatial_sampling_and_noisy_marks.md)
+24. [没有采样的位置也能提供信息：坐标和读数的联合似然](24_joint_location_mark_likelihood_and_empty_cells.md)
+25. [协方差只保留近邻，预测精度会损失多少](25_covariance_tapering_and_true_prediction_risk.md)
+26. [给模型和数据都加渐消，估计方程才对准真值](26_double_taper_scores_and_replicate_inference.md)
+27. [同时估计行和列的协方差，交替求解为什么会收敛](27_matrix_normal_flip_flop_and_geodesic_uniqueness.md)
+28. [两张小协方差表真够用吗](28_gaussian_covariance_separability_likelihood_test.md)
+29. [几种空间读数一起变化，怎样保证整份协方差都合法](29_multivariate_covariance_and_linear_coregionalization.md)
+30. [知道另一种空间读数，什么时候并不会改善原来的预测](30_cokriging_collocation_and_conditional_information.md)
+31. [方向变异函数怎样决定协方差的椭球形状](31_geometric_anisotropy_and_directional_variograms.md)
+32. [有重复空间场时，怎样估计方向矩阵并作模型检验](32_replicated_gaussian_variograms_and_anisotropy_inference.md)
+33. [有序高斯条件投影与稀疏近似](33_ordered_gaussian_conditional_projection_and_kl.md)
+34. [稀疏高斯预测与邻域选择的边际收益](34_sparse_gaussian_prediction_and_neighbor_selection.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -40,3 +54,17 @@
 第十七章用白噪声方程推导 Matérn 谱、点方差和均方导数；第十八章建立周期差分网络的噪声尺度、有限邻域精度和点协方差极限。
 
 第十九章建立点过程的点对相关与 $K$ 函数，说明平移边缘校正如何补偿可见面积、何时无法校正。第二十章拆分 Poisson 簇的同簇与异簇点对，证明相同二阶曲线可以对应不同的三点成团规律。
+
+第二十一章用高斯指数矩得到随机强度点图的各阶产物密度，区分同窗过度离散与跨窗负联系，并解释模型内可辨识不等于任意混合的矩决定。第二十二章从条件 Poisson 公式推导多点 Palm 的高斯均值平移，区分点事件、空窗与完整地图似然。
+
+第二十三章明确区分面积平均与优先采样的典型带标记点平均，推导无噪与高斯噪声下的强度反加权及条件方差。第二十四章给出带空网格的联合后验、强凸众数与采样强度基线的边际分数及 EM 更新。
+
+第二十五章从局部支撑的核构造保持正定的协方差渐消，分解真实 Kriging 风险的模型与数值误差。第二十六章给出单双渐消的总体差异、双渐消的可辨条件和独立复测下的夹心方差。
+
+第二十七章对重复观察的高斯空间网格建立可分协方差似然，证明尺度归一、正样本散布下的唯一性与交替更新收敛。第二十八章从对数协方差切空间与偏迹投影推导可分性似然比、卡方自由度和局部替代的非中心参数。
+
+第二十九、三十章建立多变量协方差的联合半正定性、线性共区域化及滞后不对称反例；证明可分模型完整同站点协同克里金的精确抵消，并计算异站、含噪及多尺度成分时的条件方差增益。
+
+第三十一、三十二章刻画几何各向异性的二次型形状可辨识、短滞后方向尺度及噪声限制；由独立重复高斯场的增量平方协方差推导方向距离加权估计和额外方向的卡方拟合检验。
+
+第三十三章证明有序稀疏高斯条件因子的正定联合构造、前向 KL 投影与方差比误差；第三十四章精确分离观测和目标 KL，计算邻域预测均方与条件相关收益，并给信息互补反例及多目标联合校准。

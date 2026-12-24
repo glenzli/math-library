@@ -139,6 +139,96 @@
       "title": "第二十五章　循环覆盖的本征线丛与迹配对"
     },
     {
+      "id": "schottky-doubles-of-bordered-surfaces",
+      "file": "26_schottky_doubles_of_bordered_surfaces.md",
+      "title": "第二十六章　沿边界缝两张半面：Schottky 双面"
+    },
+    {
+      "id": "proper-disk-maps-and-boundary-ramification",
+      "file": "27_proper_disk_maps_and_boundary_ramification.md",
+      "title": "第二十七章　圆盘映射的边界次数与内部总分歧"
+    },
+    {
+      "id": "clifford-inequality-and-special-divisors",
+      "file": "28_clifford_inequality_and_special_divisors.md",
+      "title": "第二十八章　缺少独立条件的除子，截面也不能长得任意快"
+    },
+    {
+      "id": "basepoint-free-pencil-trick-and-multiplication-defects",
+      "file": "29_basepoint_free_pencil_trick_and_multiplication_defects.md",
+      "title": "第二十九章　两条没有共同零点的截面，怎样算出所有乘法关系"
+    },
+    {
+      "id": "symmetric-products-and-abel-jacobi-jet-differential",
+      "file": "30_symmetric_products_and_abel_jacobi_jet_differential.md",
+      "title": "第三十章　重合的点仍有独立方向：对称积和 Abel–Jacobi 的高阶取值"
+    },
+    {
+      "id": "picard-first-order-deformations-and-petri-tangent-spaces",
+      "file": "31_picard_first_order_deformations_and_petri_tangent_spaces.md",
+      "title": "第三十一章　让线丛动一个无穷小量：Petri 乘法与特殊除子切空间"
+    },
+    {
+      "id": "automorphism-groups-and-hurwitz-bound",
+      "file": "32_automorphism_groups_and_hurwitz_bound.md",
+      "title": "第三十二章　高亏格曲面的对称怎么数，为什么上界里是八十四"
+    },
+    {
+      "id": "prime-order-actions-and-branch-signatures",
+      "file": "33_prime_order_actions_and_branch_signatures.md",
+      "title": "第三十三章　素数阶对称能固定多少点，为什么只固定一个点总是不行"
+    },
+    {
+      "id": "poincare-metric-and-schwarz-pick-on-quotients",
+      "file": "34_poincare_metric_and_schwarz_pick_on_quotients.md",
+      "title": "第三十四章　圆盘边缘为何在无穷远，全纯映射又为何只能缩短"
+    },
+    {
+      "id": "hyperbolic-cusps-and-annular-core-geodesics",
+      "file": "35_hyperbolic_cusps_and_annular_core_geodesics.md",
+      "title": "第三十五章　缩小圆环的内圈，什么时候短闭曲线变成双曲尖点"
+    },
+    {
+      "id": "hyperbolic-fermi-cylinders-and-collar-modulus",
+      "file": "36_hyperbolic_fermi_cylinders_and_collar_modulus.md",
+      "title": "第三十六章　沿双曲测地线量出法向距离，怎样算出领圈的共形模数"
+    },
+    {
+      "id": "simple-geodesic-collars-from-axis-trace-bounds",
+      "file": "37_simple_geodesic_collars_from_axis_trace_bounds.md",
+      "title": "第三十七章　一条简单闭测地线，为什么能自带一条宽领圈"
+    },
+    {
+      "id": "right-hyperbolic-hexagons-from-lorentz-normals",
+      "file": "38_right_hyperbolic_hexagons_from_lorentz_normals.md",
+      "title": "第三十八章　任意三个正长度，怎样定下一个双曲直角六边形"
+    },
+    {
+      "id": "hyperbolic-pairs-of-pants-and-geodesic-gluing",
+      "file": "39_hyperbolic_pairs_of_pants_and_geodesic_gluing.md",
+      "title": "第三十九章　三条闭测地线的长度，怎样决定一条双曲裤子的接缝"
+    },
+    {
+      "id": "one-holed-torus-twist-and-crossing-length",
+      "file": "40_one_holed_torus_twist_and_crossing_length.md",
+      "title": "第四十章　把双曲裤子的两条同长边缝起来，穿过缝线的测地线会增长多少"
+    },
+    {
+      "id": "fricke-trace-relation-and-twist-reconstruction",
+      "file": "41_fricke_trace_relation_and_twist_reconstruction.md",
+      "title": "第四十一章　三条闭测地线的迹为什么满足一个三次方程，怎样反解扭转量"
+    },
+    {
+      "id": "extremal-length-annulus-and-flat-torus",
+      "file": "42_extremal_length_annulus_and_flat_torus.md",
+      "title": "第四十二章　共形类没有固定的长度单位，如何从整个曲线族读出确定的长度比"
+    },
+    {
+      "id": "marked-torus-optimal-quasiconformal-distortion",
+      "file": "43_marked_torus_optimal_quasiconformal_distortion.md",
+      "title": "第四十三章　两个标记环面互相变形，最小可能的局部伸缩比为什么由仿射映射达到"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

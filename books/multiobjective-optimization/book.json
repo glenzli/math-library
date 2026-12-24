@@ -89,6 +89,46 @@
       "title": "第十五章　共同改善缺口与凸问题的迭代速率"
     },
     {
+      "id": "composite-common-proximal-gradient",
+      "file": "16_composite_common_proximal_gradient.md",
+      "title": "第十六章　目标有折角或硬约束时，也能一起走一步吗"
+    },
+    {
+      "id": "composite-merit-gap-and-proximal-convergence",
+      "file": "17_composite_merit_gap_and_proximal_convergence.md",
+      "title": "第十七章　带折角的目标，怎样给最后一步一个缺口"
+    },
+    {
+      "id": "weight-sensitivity-and-scalarized-value-hessians",
+      "file": "18_weight_sensitivity_and_scalarized_value_hessians.md",
+      "title": "第十八章　权重挪一点，最优决策与最优值各怎样动"
+    },
+    {
+      "id": "smooth-biobjective-pareto-front-slopes-and-curvature",
+      "file": "19_smooth_biobjective_pareto_front_slopes_and_curvature.md",
+      "title": "第十九章　两个目标的光滑前沿，斜率只看权重，曲率却不是"
+    },
+    {
+      "id": "polyhedral-active-face-weight-sensitivity",
+      "file": "20_polyhedral_active_face_weight_sensitivity.md",
+      "title": "第二十章　最优点贴着多面体的面时，权重变化怎样传到决策"
+    },
+    {
+      "id": "critical-cone-directional-pareto-sensitivity",
+      "file": "21_critical_cone_directional_pareto_sensitivity.md",
+      "title": "第二十一章　贴住的面松开时：用临界锥给出一侧导数"
+    },
+    {
+      "id": "weighted-nash-bargaining-and-proportional-fairness",
+      "file": "22_weighted_nash_bargaining_and_proportional_fairness.md",
+      "title": "第二十二章　如果关心的是相对改善，哪一个 Pareto 点能同时得到正权支撑"
+    },
+    {
+      "id": "power-fairness-and-max-min-limit-bounds",
+      "file": "23_power_fairness_and_max_min_limit_bounds.md",
+      "title": "第二十三章　越来越重视小分量时，离最大最小改善还有多少差距"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

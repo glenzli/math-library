@@ -99,6 +99,36 @@
       "title": "第十七章　走出锁频区间，为什么转速只按平方根抬升"
     },
     {
+      "id": "noisy-phase-stationary-current-and-mobility",
+      "file": "18_noisy_phase_stationary_current_and_mobility.md",
+      "title": "第十八章　给锁频相位一点噪声，怎样从定常密度读出转速"
+    },
+    {
+      "id": "diffusive-bottleneck-and-crossover-scaling",
+      "file": "19_diffusive_bottleneck_and_crossover_scaling.md",
+      "title": "第十九章　噪声穿过二次瓶颈时，转速为何出现三分之一次方"
+    },
+    {
+      "id": "two-mode-reflection-competition-and-mixed-branches",
+      "file": "20_two_mode_reflection_competition_and_mixed_branches.md",
+      "title": "第二十章　两个反射对称的失稳模态，何时能共同出现"
+    },
+    {
+      "id": "competition-amplitude-global-convergence-and-separatrix",
+      "file": "21_competition_amplitude_global_convergence_and_separatrix.md",
+      "title": "第二十一章　两种模式都能增长，初始条件怎样决定最终留下谁"
+    },
+    {
+      "id": "a-posteriori-contraction-radius-root-certificates",
+      "file": "22_a_posteriori_contraction_radius_root_certificates.md",
+      "title": "第二十二章　数值解的残差很小，怎样证明附近确有唯一的真根"
+    },
+    {
+      "id": "parametric-predictor-tubes-and-validated-fold-charts",
+      "file": "23_parametric_predictor_tubes_and_validated_fold_charts.md",
+      "title": "第二十三章　参数预测管如何验证跨越折点的整段解支"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -23,6 +23,14 @@
 15. [只保留每个元数的顶循环：结合性的最小分解](15_minimal_a_infinity_model_from_colored_trees.md)
 16. [张量余代数上的同伦转移](16_tensor_coalgebra_homotopy_transfer_and_minimal_models.md)
 17. [三重 Massey 积与非形式性](17_triple_massey_products_and_nonformality.md)
+18. [Poisson 运算：先在各块做李括号，再把它们相乘](18_poisson_operad_and_partition_normal_forms.md)
+19. [把交换子单独记账：从结合运算到 Poisson 运算](19_commutator_filtration_and_poisson_rees_operad.md)
+20. [把一棵树接到另一棵树上，为什么只产生一种结合差](20_rooted_tree_grafting_and_free_prelie_algebras.md)
+21. [替换一个根树顶点，为什么必须把孩子重新分配](21_labelled_rooted_tree_operad_substitution_and_dimension.md)
+22. [把结合乘法分成左右两半，为什么自由对象变成平面二叉树](22_dendriform_free_planar_binary_trees.md)
+23. [洗牌与积分中的左右乘法，怎样产生 pre-Lie 结构](23_half_shuffle_rota_baxter_and_induced_prelie.md)
+24. [插入改变元数：Hochschild 上链的有符号乘法与 Lie 括号](24_operadic_signed_insertions_and_hochschild_lie_bracket.md)
+25. [Hochschild 杯积的同伦交换与双数代数上同调环](25_hochschild_cup_homotopy_and_dual_number_ring.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -37,3 +45,5 @@
 第十二、十三章用两色边建立自由 bar–cobar 模型及其求值拟同构；第十四章将结合 Operad 的 bar 复形辨认为不交叉对角线的增广链，第十五章从每个元数的顶循环抽出 $A_\infty$ 最小模型，并计算四元符号与过滤比较。
 
 第十六章逐元数构造上同调上的最小同伦代数；第十七章用三重 Massey 余类读出边界填充，并给出非形式外代数。
+
+第十八、十九章连接 Poisson 运算与结合代数的交换子过滤；第二十、二十一章构造根树的自由 pre-Lie 代数和 operad。第二十二、二十三章进一步分裂结合乘法，构造平面二叉树的自由 dendriform 代数、半洗牌与积分的 Rota–Baxter 实例，并证明其诱导的左 pre-Lie 恒等式。

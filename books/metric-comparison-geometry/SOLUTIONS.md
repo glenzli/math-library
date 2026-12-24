@@ -1113,3 +1113,724 @@ $$
 **解。** 从中心化子到实数的平移量映射是同态，像含 $L>0$ 因为 $g$ 自己在中心化子中。选轴上一点 $x_0$，任一平移量绝对值不超过 $R$ 的元素，都把 $\{x_0\}$ 送入轴上的长度 $2R$ 的闭线段。线段为紧集，适当性给这样的元素只有有限个。这同时说明像在任一有界区间内有限，故是离散子群，以及平移量零的核有限。非零离散子群都有最小正元 $b_0$，任一元素用除以 $b_0$ 的余数可知它属于 $b_0\mathbb Z$。若 $\Gamma$ 无挠，有限核只能平凡，于是中心化子同构于 $b_0\mathbb Z$，是无穷循环群。
 
 </div>
+
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解 22.1。** 取 $x\in\operatorname{Fix}(g)$。由可交换性，$g$ 将 $\operatorname{Fix}(f)$ 送回自身；后者是非空闭凸集。令 $p=P_{\operatorname{Fix}(f)}x$，则 $gp=P_{\operatorname{Fix}(f)}gx=P_{\operatorname{Fix}(f)}x=p$。因此 $p$ 同时被 $f,g$ 固定。这里用的是不变闭凸集上的最近点唯一性，不涉及离散群对紧集的相交次数。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解 22.2。** 每个元素都是实平移，位移恒为 $|m+\sqrt2\,n|$，处处取得，下确界无逃逸。因为 $\sqrt2$ 无理，只有 $(m,n)=(0,0)$ 给零平移，所以作用忠实。取任意正整数 $n$、$m=-\lfloor\sqrt2\,n\rfloor$，则 $\{0\}$ 的像在紧区间 $[0,1]$，而这些群元素互异且有无穷多。故作用不适当。半单性和忠实性都不能代替适当性；没有它，这个二秩群就可在一条线中作用。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解 22.3。** $g,h$ 可交换，$g^a h^b$ 在前两个坐标平移 $(a,b)$，第三个坐标在 $a+b$ 为奇数时翻转，为偶数时不变。由前两坐标，只有 $a=b=0$ 给恒等；若两个紧集有平移交点，其前两坐标的投影有界，因此只允许有限多个整数对 $(a,b)$，作用适当。$g$ 的位移平方为 $1+(1-2z)^2$，故 $\operatorname{Min}(g)=\{z=1/2\}$；$gh$ 的第三坐标不变，所以 $\operatorname{Min}(gh)=X$。所有元素在中间平面取最小，且整个群的最小集包含于 $\operatorname{Min}(g)$，于是共同最小集恰为 $\{z=1/2\}$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解 22.4。** $\operatorname{Min}(g)$ 是全平面，用第一坐标作实轴、第二坐标作横截面。轴上的 $g$ 平移长度为 $2$；$h$ 沿轴平移 $1$，并在横截面平移 $3$。故商群的横截面平移格为 $3\mathbb Z$，而原群在平面上的平移格由 $(2,0),(1,3)$ 生成。可取顶点 $(0,0),(2,0),(1,3),(3,3)$ 的平行四边形，按对应边识别得到环面。其面积为 $|\det((2,0),(1,3))|=6$，同轴长度 $2$ 乘横截距离 $3$ 一致。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解 22.5。** 一个方向显然：全体元素取交包含的点必同时最小化每个生成元。反过来对秩归纳，秩零无约束，秩一由定理 22.3 的轴上平移结论得成立。对更高秩，给定 $x$ 同时最小化 $g_i$，先写 $x=(t,y)\in\operatorname{Min}(g_1)$。由（22.2）及限制后不改最小值，$y$ 同时最小化 $\kappa_{g_i}$（$i=2,\ldots,k$）。这些是商群的一组整数基的作用，且横截面作用符合归纳假设，所以 $y$ 最小化全部 $\kappa_{\bar a}$。再由（22.2）可知 $x$ 最小化全部 $a\in A$。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解 23.1。** 由（23.2），
+$$
+G=\begin{pmatrix}4&2\\2&9\end{pmatrix}
+$$
+因为交叉项为 $(17-4-9)/2=2$。余弦是 $2/(2\cdot3)=1/3$；反向合成的平方长度为 $4+9-4=9$，故长度为 $3$。面积是 $\sqrt{36-4}=4\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解 23.2。** 以列记录新基，$U=\begin{pmatrix}1&0\\1&1\end{pmatrix}$，所以
+$$
+G'=U^{\mathsf T}GU=\begin{pmatrix}18&9\\9&5\end{pmatrix}.
+$$
+$g_1=h_1h_2^{-1}$，平方长度按新基为 $18-2\cdot9+5=5$，和原来一样。$\det G'=90-81=9$，新旧面积都是 $3$，这也可由 $\det U=1$ 直接推出。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解 23.3。** 若 $a$ 是 $m$ 的倍数，$R^a$ 恒等，故 $D_{g_1^a g_2^b}^2=a^2+b^2$ 处处成立，最小集为全空间。否则 $R^a$ 是非平凡平面旋转，仅固定原点，最小集为 $\mathbb R^2\times\{0\}$。$g_1$ 的稳定长度为 $1$，$g_1^m$ 为 $m$，符合齐次性；最小集却由一层变成整个空间。若只保留幂次长度，就看不到后一幂把旋转阻碍消去了。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解 23.4。** 三个边段的等距像是环境中的测地段。取底边中点，它到另外两边的欧氏垂距均为 $\sqrt3 L/4$，两垂足都在对应边段上。因为映射保持实心三角形内的每一对点之间距离，在环境取到两边的距离下确界也是这个值。由 $\delta$-薄有 $\sqrt3 L/4\le\delta$。$\delta=0$ 时，除了退化的 $L=0$，没有这样的等距嵌入。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解 23.5。** 在 $X/A$，两像距离是 $\inf_{m,n\in\mathbb Z}\sqrt{(1+2m)^2+n^2}=1$：第一坐标为奇整数，且 $m=n=0$ 已达长度一。在 $X/\Gamma$，可用平移 $(-1,0)$ 将第二点移到第一点，所以两像相同、距离为零。不变平坦层与整个空间对同一个群做下确界时保留距离；对更大的群增加了可比较的像，这个等距断言就不能直接转用。
+
+</div>
+
+## 第二十四章
+
+[返回第二十四章](24_cat_zero_resolvents_and_four_point_pairings.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 在 $C$ 外，子问题值为 $+\infty$；在 $C$ 内，唯一需比较的是 $d(x,y)^2/(2\lambda)$，故 $y=J_\lambda x$ 就是最近点 $P_Cx$，不依赖 $\lambda$。令 $z\in C$，(24.1) 两个函数值都是零，乘 $2\lambda$ 后得 $d(x,y)^2+d(y,z)^2\le d(x,z)^2$，正是第十二章的投影勾股不等式。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 在 $y>0$，目标导数为 $1+(y-x)/\lambda$，驻点 $x-\lambda$ 在 $x>\lambda$ 时有效。在 $y<0$，导数为 $-1+(y-x)/\lambda$，驻点 $x+\lambda$ 在 $x<-\lambda$ 时有效。若 $-\lambda\le x\le\lambda$，原点的左导数非正、右导数非负，故最小点在零。合起来
+$$
+J_\lambda x=\operatorname{sgn}(x)\max\{|x|-\lambda,0\}.
+$$
+阈值两处由两种写法都得到零，没有歧义。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 子问题是 $-uy+(y-x)^2/(2\lambda)$。配方给
+$$
+\Phi_x(y)=\frac{(y-x-\lambda u)^2}{2\lambda}-ux-\frac{\lambda u^2}{2}.
+$$
+因此近端点为 $x+\lambda u$，最小值为 $-ux-\lambda u^2/2$。原目标仍沿正方向无下界；能达到最小值的是带二次惩罚的目标，不是没有惩罚的那一个。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 三个不同端点两两距离为 $2$。代入定义，
+$$
+Q(o,a;o,b)=\tfrac12(1+1-0-4)=-1,\qquad
+Q(a,b;a,c)=\tfrac12(4+4-0-4)=2.
+$$
+第一组两段长度乘积为 $1$，绝对值取等；第二组乘积为 $4$，不等式严格。虽然配对由四个距离计算，它保持了方向翻转变号的性质，却不要求三脚树能放进同一个欧氏内积空间而保留这些距离。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 记 $D=d(p,x)$。对候选点 $y$，设 $s=d(p,y)$，则 $d(x,y)\ge|D-s|$，所以子问题至少为 $\mu s^2/2+(D-s)^2/(2\lambda)$。右侧在 $s=D/(1+\mu\lambda)$ 处最小且 $0\le s\le D$。沿 $[p,x]$ 选择距 $p$ 正好 $s$ 的点时，三角不等式取等，故该候选就是唯一近端点。由于 $J_\lambda p=p$，比较 $x$ 和 $p$ 的更新给
+$d(J_\lambda x,J_\lambda p)=d(x,p)/(1+\mu\lambda)$，证明此收缩因子在该目标中真能取到。
+
+</div>
+
+## 第二十五章
+
+[返回第二十五章](25_cat_zero_proximal_iteration_and_moreau_envelopes.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解。** 每步保持位置符号不反转，并把绝对值减少 $\lambda$，直到不够再减时跳到零。由上一章公式迭代，
+$$
+x_n=\operatorname{sgn}(x_0)\max\{|x_0|-n\lambda,0\}.
+$$
+首次到达零的步数是 $\lceil |x_0|/\lambda\rceil$；若 $x_0=0$，就是第零步。一般函数值上界不能预告这种有限步现象，因为它只保留了最通用的距离差。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解。** 有
+$$
+\sum_{n=0}^{N-1}\lambda_n=\lambda\sum_{j=1}^N\frac1j
+\ge\lambda\int_1^{N+1}\frac{dt}{t}
+=\lambda\log(N+1).
+$$
+故 $f(x_N)-f_*\le d(x_0,p)^2/[2\lambda\log(N+1)]$。它也趋零，但保证的量级只有 $1/\log N$；同样名义参数下，固定 $\lambda$ 的分母是 $2\lambda N$，上界更快降低。这里是在比较两份普适保证，不是断言每个具体目标都恰以这个速率下降。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解。** 令 $D=d(x,p)$、$s=d(y,p)$。则子问题的下界是 $s+(D-s)^2/(2\lambda)$，在 $s\ge0$ 上由 $s=\max\{D-\lambda,0\}$ 最小化。因 $s\le D$，选 $[p,x]$ 上相应一点就使 $d(x,y)=D-s$，达到这个下界。每一步沿原测地线朝 $p$ 走 $\lambda$，或在剩余距离不足时直接到达。因此固定步长也恰在 $\lceil d(x_0,p)/\lambda\rceil$ 步到站，实线绝对值只是 $p=0$ 的特例。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解。** 若 $|x|\le\lambda$，近端点为零，包络为 $x^2/(2\lambda)$。若 $|x|\ge\lambda$，近端点的绝对值为 $|x|-\lambda$，距 $x$ 恰为 $\lambda$，故包络为 $|x|-\lambda+\lambda/2=|x|-\lambda/2$。在 $x=\pm\lambda$ 两式均为 $\lambda/2$；内段导数是 $x/\lambda$，外段导数为 $\operatorname{sgn}(x)$，在接合点分别一致为 $+1,-1$。本例于是把原点处的折角改成一个可微的抛物线段。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解。** 最小化只能在 $C$ 内进行，最小点为投影，所以 $f_\lambda(x)=d(x,C)^2/(2\lambda)$。若 $x\in C$，每个 $\lambda$ 都给零；若 $x\notin C$，因 $C$ 是闭集，有 $d(x,C)>0$，故 $\lambda\downarrow0$ 时该值发散到 $+\infty$。虽然每一个固定正 $\lambda$ 的包络值有限，极限仍准确恢复原指示函数在集外的无穷值。
+
+</div>
+
+## 第二十六章
+
+[返回第二十六章](26_cat_zero_delta_convergence_and_fejer.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 全列的上极限是 $\max\{d(z,a),d(z,b)\}$。它至少为 $d(a,b)/2=3$，沿 $[a,b]$ 在中点取到三；中心唯一。奇项子列只取 $a$，中心为 $a$、半径为零；偶项只取 $b$，中心为 $b$、半径为零；取原下标 $1,4,5,8,9,12,\ldots$ 则两点都还出现无穷多次，半径三且中心是中点。全序列有一个中心，但这些子列的中心不一致，故不 $\Delta$-收敛。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 对任意 $z\in\ell^2$，
+$$
+\|p+e_n-z\|^2=1+\|p-z\|^2+2\operatorname{Re}\langle e_n,p-z\rangle .
+$$
+最后一项趋零，因为平方可和数列的分量趋零，沿任一子列也是如此。故各子列的平方半径函数同为 $1+\|p-z\|^2$，半径一、中心 $p$。不同的 $x_n$ 之间距离恒为 $\sqrt2$，所以没有 Cauchy 子列，当然也没有范数收敛子列。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 取下标使 $d(x_{n_k},C)\to0$，用 $y_k=P_Cx_{n_k}$。对任意外部测试点 $z$，两列对它的距离差不超过 $d(y_k,x_{n_k})\to0$，所以共享中心 $p$。倘若 $p\notin C$，投影勾股不等式使 $P_Cp$ 对整条 $\boldsymbol y$ 的上极限距离平方减去至少 $d(p,P_Cp)^2>0$，矛盾。取 $C=\{0\}\subset\ell^2$，令偶项为零、奇项为不同标准基向量，则每条子列的弱极限都是零（各内积趋零），所以 $\Delta$-极限也是零，而到 $C$ 的距离上极限是一。这也解释了为什么证明只需选择一条距离趋零的子列。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 到 $F$ 唯一点的距离恒为二，因此 Fejér 条件满足。全列只在相距四的两点之间交替，最小包围半径是二，中心是原点。奇项和偶项是两个常值子列，其 $\Delta$-极限分别为两个端点，都不在 $F$。失败的是所有 $\Delta$-收敛子列的极限须在 $F$ 的条件，不能把全列中心已经在 $F$ 当成替代条件。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 各坐标分别最小化 $2^{-j}|y_j|^2/2+|y_j-x_j|^2/(2\lambda)$，得到第 $n$ 步 $x_{n,j}=(1+\lambda\,2^{-j})^{-n}x_{0,j}$。每个有限坐标的因子趋零，余下坐标的平方和始终不超过初值尾和；先截断到尾和足够小，再让 $n$ 增大，即有 $\|x_n\|\to0$。但若取 $x_0=e_j$，单步范数比就是 $(1+\lambda 2^{-j})^{-1}$，随 $j$ 趋无穷而趋于一，总能超过任何给定的 $q<1$。连续、凸、仅有一个最小点没有给统一的强凸下界。
+
+</div>
+
+## 第二十七章
+
+[返回第二十七章](27_cat_zero_alternating_projections_and_regularity.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** $B$ 的单位方向是 $(1/2,\sqrt3/2)$，$(4,0)$ 在这个单位向量上的投影系数是二，所以 $b_0=(1,\sqrt3)$，再投到 $A$ 得 $x_1=(1,0)$。在水平轴上此操作每次将坐标乘 $1/4$，因此 $d(x_n,C)=4(1/4)^n$。沿 $A$，$\kappa=2/\sqrt3$，(27.3) 给 $d(x_n,C)\le4(1/2)^n$。两种因子不同，但都是每次同时从同一个 $x_n$ 起算，不是中间点和终点的记号混淆。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 交集是第二射线上半径至多一的线段。若 $x\in A$ 在第一射线，去 $B$ 中任何不是 $o$ 的点都必须先过 $o$，再多走一段；所以 $P_Bx=o\in C$。若 $x$ 在第二射线上半径为 $r\le2$，则投影为第二射线上半径 $\min\{r,1\}$ 的点，已在 $C$。在两种情形中，再投到 $A$ 不会移动；且在 $A$ 上 $d(x,B)=d(x,C)$，正是 $\kappa=1$ 的误差界。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 投影到 $B$ 挑一个边界点 $(u,|u|^3)$，目标是 $(u-s_n)^2+u^6$。它严格凸，导数等于零给 $s_n=u+3u^5$；对 $s_n>0$ 唯一解满足 $0<u<s_n$。投回 $A$ 后 $s_{n+1}=u$，单调取极限得 $s_n\to0$。于是
+$$
+\frac1{s_{n+1}^4}-\frac1{s_n^4}
+=u^{-4}\bigl[1-(1+3u^4)^{-4}\bigr]\longrightarrow 12 .
+$$
+这是实函数 $(1+t)^{-4}$ 在 $t=0$ 的一阶展开。将差从零到 $n-1$ 累加并除以 $n$，极限为十二，得到 $n^{1/4}s_n\to12^{-1/4}$。这里交集只有原点，故水平坐标 $s_n$ 就是距离。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 两集合都是闭线性子空间，各坐标投影独立，投影后的平方和不超过原平方和，保证逐坐标公式给出的点确实属于空间。若初始的水平坐标为 $a_j$，第 $n$ 轮得到 $a_j\cos^{2n}\theta_j$。每个固定 $j$ 的因子趋零，尾项平方和不超过 $\sum_{j>J}|a_j|^2$；用有限坐标加小尾项推出强收敛。反之，任何给定 $n$，取足够大的 $j$ 再以第 $j$ 个水平单位向量为初值，距离剩余比例 $\cos^{2n}\theta_j$ 任意接近一。因此不存在对所有初值适用、随 $n$ 趋零的统一距离比例上界，更不必说统一的几何率。对该常用初值，$d(x,C)=1$、$d(x,B)=\sin\theta_j$，其比值无界，排除有限的 $\kappa$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 对任意 $(s,t)$，先投到 $(s,1)$，再投到 $(s,0)$。所以复合映射的不动点集是整个 $A$，并不等于空交集。若 $x_0=(s,0)$，则 $x_n=(s,0)$、$b_n=(s,1)$，每个半步的距离都是一；这是停在一对最近点而非同一个可行点。定理要求存在共同点 $p$ 才能在 (27.1) 同时作两次比较，在本例没有这样的 $p$。
+
+</div>
+
+## 第二十八章　只有一阶矩时的 CAT(0) 重心与相对方差
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+质量之和是 $3\sum_{j\ge1}4^{-j}=1$。一阶矩为 $3\sum_{j\ge1}2^{-j}=3$，二阶矩却是 $3\sum_{j\ge1}1=+\infty$。取 $o=0$，单个被积差为 $(z-2^j)^2-(2^j)^2=z^2-2z\,2^j$，其积分是 $z^2-6z$，唯一最小点为三。因此重心有限，尽管任一点处的未减平方能量都为无穷。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+先在积分内部展开，得 $E_0(z)=z^2-2zm$，以及 $E_a(z)=z^2-a^2-2(z-a)m$。两者之差为 $-a^2+2am$，不含 $z$。展开用到的是 $Y$ 的一次矩，$Y^2$ 在逐点差里已完全相消。两个表达式都在 $z=m$ 唯一达到最小，所以重心不随参照点而换坐标。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+对 $x,y$，取它们在 $C$ 的投影 $p,q$。因为 $C$ 凸，$p$ 到 $q$ 的比例点 $p_t$ 仍在 $C$；若 $x_t$ 是 $x$ 到 $y$ 的比例点，测地线距离的凸性给
+$$
+d(x_t,C)\le d(x_t,p_t)\le(1-t)d(x,p)+td(y,q).
+$$
+所以到 $C$ 的距离测地凸。它也是一 Lipschitz 的，并由到任意固定 $c\in C$ 的距离控制，故一阶矩足以使其可积。用定理 28.3 即得所求。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+到 $z_0$ 的距离测地凸，指数函数 $s\mapsto e^{\lambda s}$ 凸且递增，所以 $x\mapsto e^{\lambda d(x,z_0)}$ 仍为凸函数。条件保证它可积；用 Jensen 后取对数、再除以 $\lambda$，得到
+$$
+d(b_\mu,z_0)\le
+\lambda^{-1}\log\!\left(\int_X e^{\lambda d(x,z_0)}\,\mu(dx)\right).
+$$
+这里不需要先证明 $\mu$ 的平方能量有限。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+实线上重心等于均值，所以平移 $t$ 后，重心恰平移 $t$。命题 28.2 给 $|t|\le W_1(\mu,\nu)$。反过来把每个 $x$ 与 $x+t$ 配对，直接得到一个成本为 $|t|$ 的耦合，故 $W_1(\mu,\nu)\le |t|$，两界相合；没有使用最优耦合的一般存在性。
+
+</div>
+
+## 第二十九章　递推度量平均与重心强大数律
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+在实线上，（29.1）变成 $n S_n=(n-1)S_{n-1}+X_n$，归纳给 $S_n=n^{-1}\sum_{i=1}^n X_i$。设均值为 $m$，各中心化样本的均值为零、方差为 $\sigma^2$。独立性使 $\mathbb E[(X_i-m)(X_j-m)]=0$（$i\ne j$），所以 $\mathbb E(S_n-m)^2=\sigma^2/n$。因此（29.3）推出的上界在实线上就能取等，不能在同一假设下把一般的均方阶改好。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+用（29.2）比较两列，除了第 $k$ 项外其余距离为零，故最终平均的距离至多 $d(x,y)/n$。在实线上，换一个数据使样本和恰变为 $y-x$，平均之差就是 $(y-x)/n$。取绝对值给等号，对任意位置 $k$ 都成立。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+任意两个不同端点的中点都是共同顶点 $o$。顺序 $(a,b,c)$ 的第三步从 $o$ 朝 $c$ 走三分之一，顺序 $(a,c,b)$ 则朝 $b$ 走三分之一。两个点位于不同树腿，故距离是 $1/3+1/3=2/3$。经验分布等权放在三个端点上，置换三条腿是保持分布的等距映射。唯一重心必须被所有这些置换固定，故恰为 $o$。这三个量在有限样本上并不相同。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+由均方界与 Markov 不等式，$\Pr(d(S_n,b_\mu)>1/2)\le (9/n)/(1/4)=36/n$。取 $n\ge720$ 时右端至多 $0.05$。然而 $\sum_n36/n$ 发散，即使把大于一的项截到一也一样；所以这个上界不能直接满足 Borel–Cantelli 的可求和条件。改用 $n=k^2$ 才得到可求和列，然后还需用逐步估计填补两次检查之间的空隙。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+一阶矩和重心为三，而二阶矩为无穷。由定理 29.3，两种平均几乎必然都趋向三（在实线上它们其实都等于算术平均）。任何固定 $n$ 下，样本非负，所以均值 $S_n\ge X_1/n$。在 $X_1\ge6n$ 这个事件上，$S_n-3\ge X_1/(2n)$。该事件上 $X_1^2$ 的积分仍为无穷，因去掉的只是有限个较小值，故 $\mathbb E(S_n-3)^2=+\infty$。这与几乎必然收敛不矛盾。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 把半径为 $r$、方向为 $\alpha$ 的锥点送到 $(r\cos\alpha,r\sin\alpha)$，把锥尖送到原点。每个象限点都能写成这样的极坐标。任意两方向之差至多 $\pi/2$，不会被截断；由余弦定理两点距离等于 (30.1)，所以映射等距。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 令时刻为 $u$。在 $0\le u\le3$ 沿 $x$ 射线，半径 $3-u$；在 $3\le u\le5$ 沿 $y$ 射线，半径 $u-3$，$u=3$ 是锥尖。时刻 $1$ 在 $x$ 方向、半径二，时刻 $4$ 在 $y$ 方向、半径一。两方向夹角被截断到 $\pi$，距离为二加一等于三，也等于两个时刻的差。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 在展开扇形里，两端欧氏向量为 $R(1,0)$、$R(\cos c,\sin c)$。其平均向量的长度是 $R\cos(c/2)$，角为 $c/2$，故方向是基空间所选最短测地线的中点。完整弦长 $2R\sin(c/2)$，中点至两端各为 $R\sin(c/2)$。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 将 $rx$ 送到欧氏向量 $r x$。这是到 $\mathbb R^n$ 的双射（全部零半径都在锥尖），且球面测地距离不超过 $\pi$，满足 $\cos d_Y(x,y)=x\cdot y$。故 (30.1) 是 $\|rx-sy\|^2$。反足时 $y=-x$，差向量是 $(r+s)x$，所以距离相加，直线经过原点。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 利用 (30.1) 的改写
+$$
+d_C(r x,s y)^2=(r-s)^2+4rs\sin^2\!\bigl(\theta(x,y)/2\bigr).
+$$
+设 $Y$ 完备且 $r_nx_n$ 为锥 Cauchy 列，则半径是 Cauchy 列，趋于 $r\ge0$。若 $r=0$，点列趋锥尖；若 $r>0$，后段 $r_n$ 一致离零有隙，上式强制 $\theta(x_n,x_m)\to0$，因此 $d_Y(x_n,x_m)\to0$。由完备性有 $x_n\to x$，上式再证明锥点趋 $rx$。反之，若 $Y$ 有 Cauchy 列 $(x_n)$，则单位半径锥点 $1x_n$ 为锥 Cauchy 列。锥完备时极限的半径仍为一，写作 $1x$；同一式子先给 $\theta(x_n,x)\to0$，再给 $d_Y(x_n,x)\to0$。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 置 $a=b=c=\pi/3$、$t=c/2$。(31.1) 右侧为 $2\sin(\pi/6)\cos(\pi/3)/\sin(\pi/3)=1/\sqrt3$。所以距离不超过 $\arccos(1/\sqrt3)$，且单位球面的同边长三角形恰达到此值。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 此时 $a+b+c=13\pi/6>2\pi$。在 $t=c/2$，两权相同且各为 $1/(2\cos(c/2))$，故右侧为 $\cos(5\pi/6)/\cos(\pi/4)=-\sqrt6/2$。它小于 $-1$，所以任何截断距离的余弦都已经满足不等式；不能从这一比较逼出对边中点与 $z$ 的距离严格小于 $\pi$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** $p,q$ 相距三，中点仍在 $x$ 方向，半径 $1/2$。由余弦公式，$d_C(v,p)^2=7$、$d_C(v,q)^2=1$，中点到 $v$ 的平方距离为 $1+(1/2)^2-2(1/2)\cos(2\pi/3)=7/4$。右端为 $(7+1)/2-9/4=7/4$，恰好相等。这正是 $\cos(2\pi/3)+\cos(\pi/3)=0$ 的边界情况。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 若 $L\ge2\pi$，任何周长小于 $2\pi$ 的测地三角形，其三条圆弧的并都不能覆盖整圆。这个连通并集可以切开摊成一个区间，三角形的各边就是区间里的直段，最长边不足 $\pi$。在球面上用同长度的小于半圈的大圆弧比较，各边点的区间距离相同，故圆为 CAT(1)，由定理 31.2，锥为 CAT(0)。若 $L<2\pi$，在圆上选相对的两点 $x,y$，两条半圆弧都有长度 $L/2<\pi$。从 $1x$ 到 $1y$ 可分别沿两条弧的扇形走弦，两条弦的中点方向不同，且半径都为 $\cos(L/4)>0$，所以是不同测地线。CAT(0) 测地线唯一，故此时不是 CAT(0)。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 区间内每个周长小于 $2\pi$ 的三角形退化到一截长度小于 $\pi$ 的区间，可以在同长度的球面大圆弧上作退化对照，比较距离相等。这使区间为 CAT(1)，从而锥为 CAT(0)。两个单位半径点的方向在区间中相距 $\beta>\pi$，所以锥距离等于二，测地线可过锥尖。若把扇形嵌平面再直接量环境中的直线，两点只相距 $2\sin(\beta/2)<2$；这条直线穿过扇形没有覆盖的角度，不应拿作锥的距离。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 向量 $(\cos\theta\,a,\sin\theta\,b)$ 的平方范数为一。两这样的向量的内积为 $\cos\theta\cos\phi(a\cdot a')+\sin\theta\sin\phi(b\cdot b')$，恰是 (32.1) 的右端，因此保球面角距。对任意单位向量 $(u,v)$，令 $\cos\theta=\|u\|,\sin\theta=\|v\|$，在非零分量中以单位化后的向量作方向，即可找到原像。若 $u$ 或 $v$ 为零，相应方向无需确定，正是联结在两端的识别。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 以两个 $A$ 点作两极，三个 $B$ 点作赤道上三个顶点。每一对 $(a,b)$ 之间有一段 $\theta\in[0,\pi/2]$，在两端分别接到 $a,b$，段内距离是两角度差。由此有六条长度 $\pi/2$ 的边，即 $K_{2,3}$。走某个赤道顶点从一极到另一极，共走 $\pi$，恰是两极的角距。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** $A$ 项余弦为一，$B$ 项为负一，所以总余弦为 $\cos^2(\pi/6)-\sin^2(\pi/6)=1/2$，距离 $\pi/3$。分别沿各自的边，从第一个点退到同一个 $A$ 端 $a$，再前进到第二个点。两个长度都是 $\pi/6$，总和达到该距离。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 对 $P_j=[a_j,b_j,\theta_j]$ 和端点 $a=[a,b,0]$，(32.1) 给 $\cos d_J(P_j,a)=\cos\theta_j\cos d_A(a_j,a)$，完全不含 $b_j$。若 $\theta_j\to0,d_A(a_j,a)\to0$，右端趋一，距离趋零。反过来乘积趋一，且第一因子在 $[0,1]$、第二因子在 $[-1,1]$，故最终二者都为正且均趋一；从而两角度都趋零。即使有些 $P_j$ 恰位于端点，按识别约定该公式仍有效。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 到任一 $A$ 端 $a'$ 的距离余弦为 $\cos\theta\cos d_A(a,a')$。当 $\theta<\pi/2$，前一因子为正，最大值 $\cos\theta$ 只在 $a'=a$ 取到，所以最小距离为 $\theta$ 且最近点唯一。$\theta=\pi/2$ 时所有 $A$ 端距该点均为 $\pi/2$，只有在 $A$ 本身只含一点时才唯一。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 因子内两对方向都相同，所以余弦为 $(3/5)(5/13)+(4/5)(12/13)=63/65$，也就是两个欧氏单位向量的内积。这两个速度向量不相同，同步距离是它们的差向量范数乘 $t$，会无界增长，所以视觉方向不同。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 平方距离是 $t^2-2t(3x/5-4y/5)+x^2+y^2$。开方减 $t$，用平方差除以开方加 $t$ 得极限 $-3x/5+4y/5$。另一方面，实线向正无穷的 Busemann 函数是 $-x$，向负无穷的是 $y$；按 $3/5,4/5$ 加权同样得到 $-3x/5+4y/5$。符号由方向决定，因子速度本身都非负。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 写 $P=[a,b,\pi/6]$，$Q=[a',b',\pi/3]$，且 $a\ne a',b\ne b'$。角距为 $\pi-|\pi/6-\pi/3|=5\pi/6$，由定理 33.2 也是 Tits 距离。较短路线从 $P$ 先到 $a$（长 $\pi/6$），经中间边到 $b'$（长 $\pi/2$），再到 $Q$（长 $\pi/6$）。反过来经 $b$ 和 $a'$ 要走 $7\pi/6$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 两点共享 $A$ 端 $a$，沿两条边经 $a$ 的路线长 $\theta+\phi$，并达到由 (33.3) 给出的角距。单独在第二棵树内，$b,b'$ 的角距为 $\pi$ 且角拓扑离散，所以其 Tits 距离为 $+\infty$。乘积里的路线离开了纯 $B$ 方向，借助第一棵树的方向连接；即使 $\theta=\phi=\pi/2$，也可用长度 $\pi$ 走过这个新方向。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** $A$ 侧顶点是 $(1,0),(-1,0)$，$B$ 侧是 $(0,1),(0,-1)$。一条异侧边取对应符号的 $(\pm\cos\theta,\pm\sin\theta)$，在固定象限内沿单位圆走 $\pi/2$。拼合四段得到周长 $2\pi$ 的圆，最短路正是两弧中较短的一段。相对端点的角距为 $\pi$，内在圆弧距离也为 $\pi$；这与单独直线只有两个孤立方向时的无限 Tits 距离不同。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 由 $|x-Ru|^2=R^2-2R(u\cdot x)+|x|^2$，开方减 $R$ 后趋于 $-u\cdot x$，故 $b_\xi(x_1,x_2)=-(3x_1+4x_2)/5$。$H_{-5}$ 是 $u\cdot x\ge5$ 的闭半平面，原点距该集五，投影是 $5u=(3,4)$，也符合 (34.4)。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 若 $R>\ell$，从 $p$ 到 $c(R)$ 先走到分叉点 $c(\ell)$ 再向远处走，故距离为 $(s-\ell)+(R-\ell)$，减 $R$ 给 $b_\xi(p)=s-2\ell$。要到达 $H_a$ 就从 $p$ 沿这条通向 $\xi$ 的路走长度 $s-2\ell-a$。若该长度不超过 $s-\ell$，投影在从 $p$ 返回分叉点的那段上；超过时则走完该段，再继续在 $c$ 上前进剩余距离。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 由 (34.3) 初始右导数为 $-\cos(2\pi/3)=1/2$，函数向上增加而非下降。若沿夹角为 $\pi/2$ 的欧氏直线走，方向处处相同且垂直于目标方向，Busemann 函数就是该方向的负线性投影，因此一直保持出发点处的值。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 归一函数 $b_\xi(x)=-u\cdot x$。因 $Au=u$ 且 $A$ 正交，也有 $A^{\mathsf T}u=u$，故 $b_\xi(gx)-b_\xi(x)=-u\cdot v$，给出角色 $\beta_\xi(g)=-u\cdot v$。取 $A=I$，$v$ 为一个与 $u$ 正交的非零向量，便有 $\beta_\xi(g)=0$ 而等距为无固定点的非零平移。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 从归一点向上走的单位速射线为 $(0,e^R)$。双曲距离公式给
+$$
+\cosh d((x,y),(0,e^R))=\frac{x^2+y^2+e^{2R}}{2ye^R}
+\sim\frac{e^R}{2y}.
+$$
+当自变量趋于无穷时 $\operatorname{arcosh}z=\log(2z)+o(1)$，因此距离减去 $R$ 趋于 $-\log y$。水平平移不改变 $y$，角色恒为零，但方程 $x+1=x$ 不成立，所以没有固定点。其位移下确界仍为零（在越来越高的水平线走单位长度，双曲路径长 $1/y$），说明角色与固定点存在性是不同的问题。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 余弦定理给距离平方等于 $t^2+t^2-2t^2/3=4t^2/3$，所以距离比为 $2/\sqrt3$。第一方向的 Busemann 函数是沿第一单位向量的负投影，第二方向每单位长的投影为 $1/3$，所以长期斜率是 $-1/3$。这恰是 (35.2) 的两份读数。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** $t<7$ 时两个末端完全重合，距离零，第一射线的 Busemann 值为 $-t$。$t>7$ 时它们距分叉点各为 $t-7$，故两点距离 $2(t-7)$；沿第二射线读第一方向的 Busemann 值为 $t-14$。长期距离比趋二，长期斜率趋一，角距为 $\pi$。在根处两条射线共用一个起始开段，小参数下两点完全相同，所以 Alexandrov 角为零。这不是全局角距离的定义所要求的所有起点上确界。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 以 $c_o,d_o,c_p,d_p$ 记两对射线。三角不等式双向应用得
+$$
+\left|\frac{d(c_o(t),d_o(t))}{t}-\frac{d(c_p(t),d_p(t))}{t}\right|
+\le\frac{D_1+D_2}{t}.
+$$
+右侧趋零，故两个等参数的比较角通过公式 $\cos B_t=1-d(c(t),d(t))^2/(2t^2)$ 也具有同一余弦极限。在 $[0,\pi]$ 上余弦单射，两角极限相同。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 第一因子两末端不同且速度 $3/5$，距离比趋 $6/5$；第二因子同向同速，比值趋零。平方和乘积距离给整体比值 $6/5$。所以角距余弦为 $1-(6/5)^2/2=7/25$，长期 Busemann 斜率 $-7/25$。用 (33.3) 也得到 $\cos\angle=(3/5)^2\cos\pi+(4/5)^2\cos0=-9/25+16/25=7/25$。用 (33.2) 的 Busemann 权重分别乘因子射线的分速，斜率为 $(3/5)(3/5)-(4/5)(4/5)=-7/25$，与此一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 每个固定参数区间 $[0,T]$，只要 $n\ge T$ 两射线便在此区间完全一致，故视觉收敛。但对每个有限 $n$，两射线指向不同末端，从分叉点看角为 $\pi$，角距离始终没有变小。等时距离比为 $2(t-n)_+/t$（$t>0$）。先固定 $t$ 让 $n\to\infty$，比值为零，再令 $t$ 远去仍为零；先固定 $n$ 让 $t\to\infty$，比值趋二，再使 $n$ 增大仍为二。两次极限不交换，正是视觉拓扑和角度量不同的一个具体见证。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 设第一方向为 $u$，另一方向为 $-u$，则 $b_u(x)=-u\cdot x,b_{-u}(x)=u\cdot x$。权重二、一时 $F(x)=-u\cdot x$，沿单位方向 $v$ 的长期斜率 $-u\cdot v$，特别沿 $u$ 为 $-1$，故势无下界。若两权相等，两个 Busemann 函数严格相消，势为常数，整个平面都是极小点但没有强制性。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 总权 $W=9$，离中心走上第 $i$ 枝距离 $t$ 时，该端 Busemann 值为 $-t$、其他端为 $t$，故三枝势分别为 $t,3t,5t$。中心唯一最小。若第一权重变为五，总权十，三枝的势分别是 $0,4t,6t$，第一枝整条连同中心均为极小点，其余两枝的非中心点都不是极小点。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 总权四。两结点间任一点，两侧各指向两个端，质量都是二；在结点处向两条枝各质量一、向另一结点质量二，均不超过半权。由 (36.3) 该闭段均为极小点。离开该段进入任一枝后，反向分支质量三，故不再满足平衡条件；沿该枝朝其无穷端的斜率为 $4-2\cdot1=2$，离开所属结点距离 $t$ 后势相对极小值增长 $2t$。所以极小集恰是长度为 $L$ 的闭段。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 令 $d=d(o,x)\ge5$，取测地段上距 $o$ 为五的点 $y$。给定包含关系意味着 $F(y)>2$。由测地凸性 $F(y)\le(1-5/d)F(o)+(5/d)F(x)=5F(x)/d$，所以 $F(x)>2d/5$。特别 $F$ 至少按 $2d/5$ 线性增长。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 树上从任意根到三个异端的射线，其与第一条射线的公共前缀都是有限长。沿第一射线跨过其中最远的分叉点后，向前的分支质量为 $w_1=W/2$，向后的分支包含其余两端，质量也为 $W/2$，没有别的正质量分支。由 (36.3) 后半射线全为极小点。若基点尚未走过这些分叉点，某个共同前进分支可能同时含第一端和另一端，质量超过半权；那一段的势仍可沿重分支下降。因此不能保证从任意基点出发时整个第一端射线已经最小。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 三个 $L$ 分别是 $\cosh r-\sinh r=e^{-r}$、$\cosh r+\sinh r=e^r$、$\cosh r$，所以 Busemann 值为 $-r,r,\log\cosh r$。相等权重时沿这条坐标测地线的势为 $\log\cosh r$，在 $r=0$ 取得沿线最小值零；但这只比较该条测地线，并不能推出是整个双曲面的最小点。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 基点切空间为 $\mathbb R^2$，三个梯度分别为 $-u,-v,-w$，和为 $(0,-1)$。Hessian 等于 $3I_2-(uu^{\mathsf T}+vv^{\mathsf T}+ww^{\mathsf T})=\operatorname{diag}(1,2)$。梯度非零，故基点不是重心；虽然上一题证明该点在一条测地线上极小，仍存在其他下降方向。三权各自小于半总权，所以另一点处存在唯一全局重心。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 此时 $D=1-1/2=1/2$，式 (37.4) 给 $b_u+b_v\ge\log(1/4)$，且达到该值恰当且仅当 $x_\perp=0$。这就是由两个未来零向量张成的 Lorentz 二维平面与双曲面相交所得的完整测地线，连接这两个边界点。因此全部极小点是此线，最小值为 $-\log4$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 总权四，第一端恰为半权，势为两个配对和 $(b_1+b_2)+(b_1+b_3)$。每对单位方向内积为 $-1/2$，故 (37.4) 给下界 $2\log(3/4)$；沿第一端射线时两项都趋于 $\log(3/4)$，可知下确界就是该值。两条连接第一端与另两端的双曲测地线不相交，因而两份下界无法在有限点同时取等。沿第一射线的长期斜率 $W-2w_1=4-4=0$，说明不强制，但并不表示势沿线恒定。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 总权 $a+3$。若 $0<a<3$，权 $a<(a+3)/2$，其余单权也严格小于半总权，故势强制且至少三方向保证严格凸，有唯一重心。若 $a=3$，第一权恰为一半，其余三个方向互异，由临界分析知道存在有限下确界却不达到。若 $a>3$，第一权大于半总权，沿第一方向势趋负无穷。这里不同双曲异端之间的长期斜率贡献均为一，相同端点为负一，所以这些存在性分类只由权重和端点是否互异决定；具体方向位置仍会改变重心坐标以及势的下确界数值。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 无原子意味着单点质量全零，显然满足严格半权条件；第 38.2 节的紧性推论例如可取 $a=1/4$，存在统一小帽半径使所有帽质量不超过它。旋转不变概率测度的势严格凸且唯一有重心，在基点 $o$ 的梯度等于 $-\int u\,d\mu(u)=0$，由球面对称性消失，所以重心恰为 $o$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 代入 (38.3)，$F_\mu(c_v(t))\ge(1-1/2)t+\log((1/2)^2/4)=t/2-\log16$。若 $x$ 为重心，$F_\mu(x)\le F_\mu(o)=0$，故 $d(o,x)/2-\log16\le0$，即 $d(o,x)\le2\log16=8\log2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 其余权重和 $\sum_{j\ge1}2^{-j-1}=1/2$，临界对数积分为 $\sum_j2^{-j-1}\log[(1-\cos(e^{-2^j}))/2]$，由 $1-\cos t\le t^2/2$，每项不大于 $-1$，所以发散至负无穷。第 38.3 节的单调收敛公式表明势沿 $u_0$ 射线的下确界就是该积分，因而无下界。但任意有限点 $x$ 上，所有 $b_u(x)$ 的绝对值不超过 $d(o,x)$，概率积分 $F_\mu(x)$ 有限，两者并不矛盾。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 极限无原子，严格半权条件成立。第 38.4 节通过有限帽覆盖及弱收敛的闭集上极限不等式，给充分大的 $\mu_j$ 一致的严格半权帽质量上界，因而每个原子质量也都少于半。应用 (38.3) 得它们各自有唯一、且位于共同紧球中的重心。势在该紧球一致收敛，任何子列极限必为极限测度的重心；唯一性使全列收敛。证明不依赖每个 $\mu_j$ 是连续测度还是离散测度。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 临界点为 $u_0$，由 (38.4) 等于下确界。与 $-u_0$ 对应的对数项为 $\log((1-(-1))/2)=0$，与 $v$ 对应为 $\log((1-0)/2)=-\log2$。故下确界为 $-\frac14\log2$。另外半质量分布于两个不同端点，非单个与 $u_0$ 成对的端点，所以该值只能沿 $u_0$ 的射线接近，不能在有限点达到。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 当 $z=0$ 时，$P_0(u)=1$，所以 $\mu_0=\sigma$ 为均匀边界概率测度。旋转不变性与重心唯一给 $\operatorname{bar}(\mu_0)=0$。对任意 $z$，取 $g(0)=z$，则 $\mu_z=g_*\mu_0$，由等距自然性得到 $\operatorname{bar}(\mu_z)=g(0)=z$。这个结果也说明恒等边界映射的重心延拓恰为恒等。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** $h=a|_{S^1}$，故 $h_*\mu_z=\mu_{a(z)}$，由前一题求得 $E_h(z)=\operatorname{bar}(\mu_{a(z)})=a(z)=(z+r)/(1+rz)$。这一解来自视觉测度的等距推前和平移基点自然性，无需对势逐项积分或重新解梯度方程。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 若 $|z_j-u_0|\le\eta/2$，则在 $|u-u_0|\ge\eta$ 的区域有 $|u-z_j|\ge\eta/2$，所以 $P_{z_j}(u)\le4(1-|z_j|^2)/\eta^2$。乘均匀测度的质量至多一，得该区域的 $\mu_{z_j}$ 质量不超过同一上界。因为 $|z_j|\to1$，它趋零。总质量仍为一，结合连续测试函数在小邻域内接近其于 $u_0$ 的值，便得到弱收敛到点质量。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 假设重心有有界子列，抽取趋向有限点 $x$ 的子列。由梯度对有限点和边界方向共同连续，重心的梯度积分零条件取极限将给 $\nabla b_{v_0}(x)=0$，但其范数恒为一，故不可能有有界子列，重心距基点趋无穷。若其方向始终离 $v_0$ 至少某个正距离，则在 $v_0$ 的固定小帽内质量最终至少为 $3/4$，此帽全部远离重心射线的方向，所以其 Busemann 值均至少为射线长度加一个统一常数，其他方向至少为负射线长度。因此势至少为半射线长度加常数，趋于正无穷；这与重心的势值不大于基点势零的极小性质矛盾。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 边界交换关系可写为 $h=R^{-1}\circ h\circ R$，利用 (39.4) 得 $E_h=R^{-1}\circ E_h\circ R$。代入圆盘中心 $R(0)=0$，知 $E_h(0)$ 为 $R$ 的圆盘内部不动点，而非平凡三分之一周旋转只固定中心，故 $E_h(0)=0$。这只确定中心位置，不能证明整个延拓是旋转。例如边界映射角度 $\theta\mapsto\theta+\epsilon\sin3\theta$（$0<|\epsilon|<1/3$）严格单调并与 $R$ 交换，却不是旋转；因为延拓在边界恰等于它，整个延拓也不可能是某个旋转。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** $-\langle x,\ell_\xi\rangle_L=\cosh s-\xi_1\sinh s$，所以 $d\mu_x/d\sigma=(\cosh s-\xi_1\sinh s)^{-(n-1)}$。$\xi=e_1$ 时分母是 $e^{-s}$，密度 $e^{(n-1)s}$；$\xi=-e_1$ 时密度 $e^{-(n-1)s}$。二者比值为 $e^{2(n-1)s}$，可见沿位移方向的视觉密度较大（$s>0$ 时）。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 若 $i\ne j$，将第 $i$ 坐标反号保持球测度而使乘积变号，故积分为零。各对角积分由排列坐标相等，而 $\sum_i\xi_i^2=1$，所以每个等于 $1/n$。任意 $x$ 的视觉方向分布在其切空间同样均匀，故 $\int U_x\,d\mu_x=0$。代入 (40.4)，导数总质量为 $-(n-1)\langle\int U_x\,d\mu_x,v\rangle=0$，与概率质量恒定一致。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 自然性给 $y=a(x)$，又由 Busemann 函数跨坐标只差常数，目标梯度 $V_y(\xi)=da_x U_x(\xi)$。因此 $H=da_x(I/n)(da_x)^*=I/n$，并有 $C=da_x(I/n)=da_x/n$。代入 $dF=(n-1)(I-I/n)^{-1}(da/n)$，得 $dF=da$。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** (40.8) 给 $\|C^*w\|^2\le w_1^2/6+(w_2^2+w_3^2)/12$。$\det H=1/32$，故由行列式界 $|\det C|\le \sqrt{1/32}/3^{3/2}=1/(12\sqrt6)$。这一估计不需要确定 $C$ 的具体条目。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 若单位特征向量 $w$ 的特征值是一，则 $\int(1-\langle V_y,w\rangle^2)d\mu_x=0$。被积项非负，于是几乎处处 $|\langle V_y,w\rangle|=1$；两个向量都是单位向量，只能 $V_y=\pm w$。边界方向与目标单位切向量一一对应，故推前测度只集中在两个相反边界点上。但同胚推前的视觉测度无原子且全支撑，绝不可能有此浓缩。相同的全支撑论证也排除特征值零。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 分子 $\sqrt{1/32}=1/(4\sqrt2)$，分母 $(1/2)(3/4)^2=9/32$，故 $G=4\sqrt2/9$。均匀点的 $G=3\sqrt3/8$ 严格较大（两者平方分别为 $32/81$ 与 $27/64$）。代入 (40.9)，Jacobian 上界为 $(8/3^{3/2})(4\sqrt2/9)=32\sqrt6/81<1$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** 直接代入得到
+
+$$
+G=\frac{\sqrt{1-s}}{(1-s/(n-1))^{n-1}}
+  \frac{s^{(n-3)/2}}{(n-1)^{(n-1)/2}}
+\sim\frac{s^{(n-3)/2}}{(n-1)^{(n-1)/2}}.
+$$
+
+$n=2$ 时约 $s^{-1/2}$ 发散；$n=3$ 时趋于 $1/2$；$n=4$ 时约 $s^{1/2}/(3\sqrt3)$ 趋零。这一等分例正好达到正文给靠近顶点时主项的算术几何平均估计。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** $O=nC$ 满足 $OO^*=I$，在同维切空间中是正交映射。由单位长度和 $\operatorname{tr}(O^*C)=1$，得 $\int\|V_y-OU_x\|^2=2-2=0$。被积函数非负且连续、测度全支撑，故对所有边界方向为零，即 $V_y=OU_x$。这只对边界方向的连续性和矩阵二阶矩作计算，没有使用 $h$ 的边界导数。它指定一个双曲等距映射的全边界作用，故重心延拓来自该等距映射。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 由映射度公式，$|d|\operatorname{Vol}(N)=|\int_M\overline F^*(d\operatorname{vol}_N)|\le\int_M|\operatorname{Jac}\overline F|\le\operatorname{Vol}(M)$，得到 $\operatorname{Vol}(M)\ge|d|\operatorname{Vol}(N)$。不等式若严格，并不给等距刚性；若它取等且映射满足本章的边界重心和等变条件，则处处 Jacobian 绝对值一，覆盖上的映射为等距，下降的映射至少为局部等距。要断言全局一一等距还需 $|d|=1$ 或相应的群同构条件。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 若原度量分别为 $g_X,g_Y$，新度量为 $g'_X=\kappa_X^{-2}g_X,g'_Y=\kappa_Y^{-2}g_Y$。由于是常数缩放，测地线方向及其归一化均匀视觉概率测度不变；目标 Busemann 势整体乘 $\kappa_Y^{-1}>0$，重心极小点也不变。体积形式分别乘 $\kappa_X^{-n},\kappa_Y^{-n}$，所以新 Jacobian 的绝对值为 $(\kappa_X/\kappa_Y)^n$ 倍原值。对 $n\ge3$，上界即 $(\kappa_X/\kappa_Y)^n$；两空间缩放相同时仍为一。
+
+</div>

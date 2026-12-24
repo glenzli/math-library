@@ -159,6 +159,116 @@
       "title": "第二十九章　忙时像一段平路，空闲时才有拉回的漂移"
     },
     {
+      "id": "erlang-a-stationarity-and-tagged-abandonment",
+      "file": "30_erlang_a_stationarity_and_tagged_abandonment.md",
+      "title": "第三十章　排队的人会放弃，怎样算眼前这一位等不等得及"
+    },
+    {
+      "id": "erlang-a-qed-stationary-limit-and-abandonment-scale",
+      "file": "31_erlang_a_qed_stationary_limit_and_abandonment_scale.md",
+      "title": "第三十一章　大排队系统有了放弃，为什么排队常见却很少退出"
+    },
+    {
+      "id": "markov-modulated-single-server-stability",
+      "file": "32_markov_modulated_single_server_stability.md",
+      "title": "第三十二章　排队速率随环境切换时，怎样判断系统还能清空"
+    },
+    {
+      "id": "queue-excursions-and-matrix-geometric-tails",
+      "file": "33_queue_excursions_and_matrix_geometric_tails.md",
+      "title": "第三十三章　一层一层记停留时间，求随机环境队列的矩阵几何尾"
+    },
+    {
+      "id": "repeated-vacations-and-equilibrium-residual-workload",
+      "file": "34_repeated_vacations_and_equilibrium_residual_workload.md",
+      "title": "第三十四章　清空后反复休假，等待为什么多一个余寿"
+    },
+    {
+      "id": "single-vacation-idle-atom-and-waiting-decomposition",
+      "file": "35_single_vacation_idle_atom_and_waiting_decomposition.md",
+      "title": "第三十五章　每次只休一次，额外等待为何有零点质量"
+    },
+    {
+      "id": "batch-arrival-workload-and-typical-customer",
+      "file": "36_batch_arrival_workload_and_typical_customer.md",
+      "title": "第三十六章　一批同时来到，排得最长的是谁"
+    },
+    {
+      "id": "correlated-batch-marks-and-intra-batch-order",
+      "file": "37_correlated_batch_marks_and_intra_batch_order.md",
+      "title": "第三十七章　同批工时彼此关联，批内怎样排序更快"
+    },
+    {
+      "id": "shortest-of-sampled-queues-fluid-limit",
+      "file": "38_shortest_of_sampled_queues_fluid_limit.md",
+      "title": "第三十八章　每个新任务只看几条队伍，怎样写出整个系统的变化"
+    },
+    {
+      "id": "shortest-of-choices-stationary-double-exponential-tail",
+      "file": "39_shortest_of_choices_stationary_double_exponential_tail.md",
+      "title": "第三十九章　多看一条队为何压低长尾，平稳极限又能不能直接读出来"
+    },
+    {
+      "id": "finite-buffer-eigenvalues-and-relaxation",
+      "file": "40_finite_buffer_eigenvalues_and_relaxation.md",
+      "title": "第四十章　有限候位的队列，多久才忘掉最初的人数"
+    },
+    {
+      "id": "near-critical-finite-buffer-reflected-heat-kernel",
+      "file": "41_near_critical_finite_buffer_reflected_heat_kernel.md",
+      "title": "第四十一章　接近满负载时，有限队列怎样变成两端反射"
+    },
+    {
+      "id": "queue-occupation-poisson-equation-and-exact-variance",
+      "file": "42_queue_occupation_poisson_equation_and_exact_variance.md",
+      "title": "第四十二章　队列停留时间的误差，怎样沿着每条边累加"
+    },
+    {
+      "id": "diffusive-occupation-variance-and-boundary-regulators",
+      "file": "43_diffusive_occupation_variance_and_boundary_regulators.md",
+      "title": "第四十三章　人数波动和边界推力，可以用同一条积分来算"
+    },
+    {
+      "id": "nonstationary-infinite-server-occupancy-and-departures",
+      "file": "44_nonstationary_infinite_server_occupancy_and_departures.md",
+      "title": "第四十四章　到达率不断变化时，无限服务系统会在什么时候达到最忙"
+    },
+    {
+      "id": "cox-infinite-servers-and-telegraph-beta-poisson",
+      "file": "45_cox_infinite_servers_and_telegraph_beta_poisson.md",
+      "title": "第四十五章　随机环境不断切换，到达波动为什么不再只是 Poisson 噪声"
+    },
+    {
+      "id": "multi-resource-loss-network-product-form-and-blocking",
+      "file": "46_multi_resource_loss_network_product_form_and_blocking.md",
+      "title": "第四十六章　共享多种资源的损失网络与乘积平稳律"
+    },
+    {
+      "id": "single-resource-loss-recursion-and-critical-scaling",
+      "file": "47_single_resource_loss_recursion_and_critical_scaling.md",
+      "title": "第四十七章　单资源多需求损失网络的递推与临界容量缩放"
+    },
+    {
+      "id": "fork-join-shared-arrivals-and-workload-dependence",
+      "file": "48_fork_join_shared_arrivals_and_workload_dependence.md",
+      "title": "第四十八章　并行队列共享到达时，为什么各条支路的等待不是独立的"
+    },
+    {
+      "id": "quenched-workload-tail-and-many-parallel-queues",
+      "file": "49_quenched_workload_tail_and_many_parallel_queues.md",
+      "title": "第四十九章　共享到达的许多支路，最大工作量到底按什么尺度增长"
+    },
+    {
+      "id": "fcfs-distributional-little-and-departure-counts",
+      "file": "50_fcfs_distributional_little_and_departure_counts.md",
+      "title": "第五十章　先来先服务队列的分布 Little 恒等式"
+    },
+    {
+      "id": "mg1-compound-geometric-occupancy-and-heavy-traffic",
+      "file": "51_mg1_compound_geometric_occupancy_and_heavy_traffic.md",
+      "title": "第五十一章　M/G/1 队长的复合几何表示与重交通极限"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

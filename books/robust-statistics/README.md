@@ -32,6 +32,18 @@
 22. [半径没有方差，也能给形状画误差条吗](22_angular_likelihood_and_tyler_limits.md)
 23. [少数读数特别大，为什么对数得分仍能找均值](23_catoni_log_score_and_mean_deviations.md)
 24. [方差没有报出来时，怎样得到看得见的均值区间](24_paired_kurtosis_pilot_and_unknown_scale.md)
+25. [不拟合平均值时，怎样找出一条分位线](25_quantile_regression_check_loss_and_dual.md)
+26. [折线损失不能求二阶导，分位线的误差条从哪里来](26_quantile_regression_fixed_design_sandwich_limit.md)
+27. [全变差给高斯协方差留下多大的污染歧义](27_gaussian_covariance_contamination_modulus.md)
+28. [用各方向绝对投影的中位数恢复协方差](28_robust_gaussian_covariance_from_directional_medians.md)
+29. [允许几条读数被替换，怎样给中位数作精确区间](29_exact_median_intervals_under_replacements.md)
+30. [即使数据看起来干净，诚实区间为何仍有宽度](30_strong_contamination_median_rates_and_honesty.md)
+31. [少量测量值来自任意分布，怎样比较两种总体模型](31_huber_contamination_clipped_likelihood_ratio.md)
+32. [对称正态位置比较的最坏误差，每多一次测量能缩小多少](32_symmetric_gaussian_robust_testing_affinity_exponent.md)
+33. [截尾均值的温莎化投影、极限分布与影响函数](33_trimmed_mean_winsor_projection_and_influence.md)
+34. [有限方差与任意替换下截尾均值的误差界](34_trimmed_mean_finite_variance_replacement_bounds.md)
+35. [用成对距离的分位点估计尺度，不必先猜出分布中心](35_pairwise_distance_quantile_scale_and_influence.md)
+36. [成对距离尺度何时爆炸或塌缩，为什么四分位点特别稳健](36_pairwise_scale_exact_implosion_explosion_and_quartile.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -52,3 +64,15 @@
 第二十一章把椭圆形状与半径分开，证明 Tyler 估计的严格子空间条件与迭代收敛；第二十二章从球角似然及球面四阶矩推出固定维度的渐近分布和局部影响。
 
 第二十三章用对数得分的两条指数包络证明有限方差下的均值偏差界。第二十四章先证明未知且不受控方差下诚实区间的不可能性，再用已知峰度、配对方差先导和独立分样本得到可报告的区间。
+
+第二十五章由分位损失、有限线性规划与对偶得分解释分位回归、并列和高杠杆。第二十六章用 Knight 恒等式及凸函数局部一致性证明固定设计异方差分位回归的三明治极限，并用零密度例说明正态近似的边界。
+
+第二十七、二十八章分别处理居中高斯协方差的两个问题：计算混合污染下精确的总体歧义直径，再为有限样本的任意整行替换给出方向中位数夹逼，并说明怎样把夹逼变成一张正定矩阵。
+
+第二十九章用秩交错和二项计数给出有限替换下中位数区间的精确最坏覆盖与长度边界。第三十章以经验分布界及位置耦合证明两项误差尺度和诚实区间在无替换数据上的长度下界。
+
+第三十一、三十二章从混合污染邻域的相交与分离，构造正规化最不利密度及截断乘积的精确稳健检验；对反射对称正态位置模型直接计算亲和度，并自含证明最坏错误和的精确指数与两个污染边界。
+
+第三十三章以固定温莎化比较和随机截尾边界错位项证明固定比例截尾均值的根号极限、方差一致估计及有界单点影响。第三十四章通过尾数集中、固定截平偏差和 Bernstein 界证明有限方差普通均值对所有允许替换的非渐近误差，再以两点不可分辨构造给污染平方根门槛。
+
+第三十五章研究成对距离分位数尺度的正态归一化、Hoeffding投影与分位CLT及影响函数；第三十六章精确推导互异样本中距离次序尺度的爆炸/塌缩所需替换次数及四分位次序的有限样本和渐近双向崩溃最优性。

@@ -164,6 +164,56 @@
       "title": "第二十八章　把所有小组合都平均，为什么首阶误差可能突然消失"
     },
     {
+      "id": "canonical-u-statistics-hilbert-schmidt-limit",
+      "file": "29_canonical_u_statistics_hilbert_schmidt_limit.md",
+      "title": "第二十九章　有限秩以外，退化 U 统计量怎样得到谱极限"
+    },
+    {
+      "id": "gaussian-multiplier-calibration-of-canonical-u-statistics",
+      "file": "30_gaussian_multiplier_calibration_of_canonical_u_statistics.md",
+      "title": "第三十章　保留配对结构的高斯乘子校准"
+    },
+    {
+      "id": "berry-esseen-smoothing-and-uniform-normal-error",
+      "file": "31_berry_esseen_smoothing_and_uniform_normal_error.md",
+      "title": "第三十一章　样本均值接近正态之后，还要问整条分布差多少"
+    },
+    {
+      "id": "binomial-moderate-deviations-and-relative-tail-error",
+      "file": "32_binomial_moderate_deviations_and_relative_tail_error.md",
+      "title": "第三十二章　二项尾概率已经很小，正态还能算对它的倍数吗"
+    },
+    {
+      "id": "lattice-local-limit-and-exact-count-probabilities",
+      "file": "33_lattice_local_limit_and_exact_count_probabilities.md",
+      "title": "第三十三章　一个格点的概率怎样从正态曲线读出"
+    },
+    {
+      "id": "binomial-lattice-edgeworth-and-continuity-correction",
+      "file": "34_binomial_lattice_edgeworth_and_continuity_correction.md",
+      "title": "第三十四章　二项累计概率中的半格与偏斜"
+    },
+    {
+      "id": "empirical-likelihood-for-the-mean",
+      "file": "35_empirical_likelihood_for_the_mean.md",
+      "title": "第三十五章　不指定总体密度，怎样直接比较某个候选均值的似然"
+    },
+    {
+      "id": "empirical-likelihood-linear-moments-and-overidentification",
+      "file": "36_empirical_likelihood_linear_moments_and_overidentification.md",
+      "title": "第三十六章　一组总体矩共同约束参数时，剩下的似然差为什么能检验模型"
+    },
+    {
+      "id": "quantile-empirical-likelihood-and-exact-rank-inversion",
+      "file": "37_quantile_empirical_likelihood_and_exact_rank_inversion.md",
+      "title": "第三十七章　分位数经验似然与精确秩区间"
+    },
+    {
+      "id": "joint-quantile-empirical-likelihood-and-multinomial-cells",
+      "file": "38_joint_quantile_empirical_likelihood_and_multinomial_cells.md",
+      "title": "第三十八章　联合分位数经验似然与多项概率格子"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -109,6 +109,126 @@
       "title": "第十九章　同一种乘积锥，为什么要到七维才挡得住负扰动"
     },
     {
+      "id": "free-boundary-second-variation-and-equatorial-disk-index",
+      "file": "20_free_boundary_second_variation_and_equatorial_disk_index.md",
+      "title": "第二十章　边界可以沿球面滑动，二阶变分多算哪一项"
+    },
+    {
+      "id": "critical-catenoid-index-and-jacobi-modes",
+      "file": "21_critical_catenoid_index_and_jacobi_modes.md",
+      "title": "第二十一章　临界悬链面有几个可以降面积的方向"
+    },
+    {
+      "id": "capillary-first-variation-and-young-angle",
+      "file": "22_capillary_first_variation_and_young_angle.md",
+      "title": "第二十二章　液滴的边界可以沿桌面滑动，接触角由谁决定"
+    },
+    {
+      "id": "spherical-cap-energy-and-volume-scaling",
+      "file": "23_spherical_cap_energy_and_volume_scaling.md",
+      "title": "第二十三章　液滴的体积已定，哪一个球冠在这一族里最省能"
+    },
+    {
+      "id": "minkowski-offset-and-support-integral",
+      "file": "24_minkowski_offset_and_support_integral.md",
+      "title": "第二十四章　用什么样的外壳量面积，答案取决于边界法向"
+    },
+    {
+      "id": "sharp-half-space-capillary-isoperimetry",
+      "file": "25_sharp_half_space_capillary_isoperimetry.md",
+      "title": "第二十五章　不限于球冠时，液滴的最低表面能怎样算"
+    },
+    {
+      "id": "chemical-steps-and-unilateral-contact-variation",
+      "file": "26_chemical_steps_and_unilateral_contact_variation.md",
+      "title": "第二十六章　同一条接触线，前进和后退为什么不是同一个代价"
+    },
+    {
+      "id": "circular-patch-and-pinned-volume-window",
+      "file": "27_circular_patch_and_pinned_volume_window.md",
+      "title": "第二十七章　圆形涂层能把液滴钉住多大一段体积"
+    },
+    {
+      "id": "rotational-cmc-profiles-and-unduloid-period",
+      "file": "28_rotational_cmc_profiles_and_unduloid_period.md",
+      "title": "第二十八章　定平均曲率的管子为什么会一段段鼓起来"
+    },
+    {
+      "id": "periodic-cylinder-volume-constraint-and-stability",
+      "file": "29_periodic_cylinder_volume_constraint_and_stability.md",
+      "title": "第二十九章　周期圆柱何时能在同一体积下降低面积"
+    },
+    {
+      "id": "bjorling-analytic-data-and-minimal-germs",
+      "file": "30_bjorling_analytic_data_and_minimal_germs.md",
+      "title": "第三十章　给一条空间曲线和法向，怎样把极小曲面从它两侧展开"
+    },
+    {
+      "id": "bjorling-periods-flux-and-schwarz-reflection",
+      "file": "31_bjorling_periods_flux_and_schwarz_reflection.md",
+      "title": "第三十一章　沿闭曲线走一圈，为什么极小曲面合上了而共轭面没有"
+    },
+    {
+      "id": "scherk-separated-minimal-graph-and-flux",
+      "file": "32_scherk_separated_minimal_graph_and_flux.md",
+      "title": "第三十二章　从可分离极小图面得到 Scherk 曲面"
+    },
+    {
+      "id": "scherk-period-lattices-and-four-ends",
+      "file": "33_scherk_period_lattices_and_four_ends.md",
+      "title": "第三十三章　Scherk 曲面的两种周期商为什么有不同的端数"
+    },
+    {
+      "id": "spherical-normal-variation-and-clifford-index",
+      "file": "34_spherical_normal_variation_and_clifford_index.md",
+      "title": "第三十四章　球面中的法向变分，为什么 Clifford 环面有五个不稳定方向"
+    },
+    {
+      "id": "lawson-ruled-surfaces-and-fourier-mode-reduction",
+      "file": "35_lawson_ruled_surfaces_and_fourier_mode_reduction.md",
+      "title": "第三十五章　两组不同转速的圆，怎样扫出球面中的极小曲面"
+    },
+    {
+      "id": "simons-identity-and-trace-free-kato-gain",
+      "file": "36_simons_identity_and_trace_free_kato_gain.md",
+      "title": "第三十六章　第二基本形式的方程里，为什么能多留一份梯度"
+    },
+    {
+      "id": "stable-curvature-integrability-and-volume-growth",
+      "file": "37_stable_curvature_integrability_and_volume_growth.md",
+      "title": "第三十七章　稳定性怎样把曲率积分推高到能压住体积增长"
+    },
+    {
+      "id": "positive-jacobi-functions-and-stable-ends",
+      "file": "38_positive_jacobi_functions_and_stable_ends.md",
+      "title": "第三十八章　一个处处为正的 Jacobi 解，怎样决定稳定性及曲面的无穷远"
+    },
+    {
+      "id": "helicoid-index-and-screw-periodic-quotient",
+      "file": "39_helicoid_index_and_screw_periodic_quotient.md",
+      "title": "第三十九章　螺旋面为什么会有无限多的负方向，而螺旋周期商只有有限个"
+    },
+    {
+      "id": "willmore-inversion-identity-and-multiplicity-bound",
+      "file": "40_willmore_inversion_identity_and_multiplicity_bound.md",
+      "title": "第四十章　将曲面关于一点反演，Willmore 能量为什么差四倍圆周率的整数倍"
+    },
+    {
+      "id": "inverted-minimal-ends-and-quantized-willmore-energy",
+      "file": "41_inverted_minimal_ends_and_quantized_willmore_energy.md",
+      "title": "第四十一章　极小曲面无穷远的每个端反演回来，为什么会贡献整数倍四倍圆周率"
+    },
+    {
+      "id": "minimal-maximal-graph-calabi-duality-and-periods",
+      "file": "42_minimal_maximal_graph_calabi_duality_and_periods.md",
+      "title": "第四十二章　欧氏极小图的通量转过九十度，为什么成为 Lorentz 极大图的高度梯度"
+    },
+    {
+      "id": "calabi-graph-convex-duality-boundary-flux-and-linearization",
+      "file": "43_calabi_graph_convex_duality_boundary_flux_and_linearization.md",
+      "title": "第四十三章　同一份极小图的面积可以变成对偶最大化问题，边界通量也一并转换"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

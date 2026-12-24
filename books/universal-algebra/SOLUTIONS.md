@@ -1065,3 +1065,889 @@ $$
 **练习 22.5 题解。** 核同余在推论 22.3 里对应保留集合 $J$；满射的像同构于 $J$ 子积。$J=\varnothing$ 时像平凡；若 $|J|\ge2$，其中任一坐标的投影核都是既非相等又非全关系的同余，像不简单。所以恰保留一个坐标，满射就是该坐标投影接上其商到像的同构。检验加和函数 $g$，取三输入 $a=(0,0),b=(1,1),c=(0,1)$。两个坐标中 $a$ 与 $b$ 都不同，故逐坐标 $t(a,b,c)=a$，其 $g$ 值为 $0$。但 $t(g(a),g(b),g(c))=t(0,0,1)=1$，不保持基本运算。
 
 </div>
+
+## 第二十三章
+
+[返回章末习题](23_abelian_malcev_algebras_and_affine_modules.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+新加法为 $x+_3 y=x-3+y$（模七）。故 $5+_3 6=8\equiv1$；$5$ 的新逆元为 $p(3,5,3)=1$，因为 $5+_3 1=3$。平移 $\tau(x)=x+3$ 把旧零送到三，且 $\tau(x)+_3\tau(y)=x+3-3+y+3=\tau(x+y)$，反向平移 $-3$ 即其逆，所以是真正的群同构。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+加法、负元以及参数都是加法群上的仿射运算，故它们生成的多项式满足项条件；$p=x-y+z$ 可直接写出。再加上乘法不妨碍写 $p$，却可以选 $t(x,y)=xy$，让上行 $x=0$、下行 $x=1$，两列为 $y=0,2$。上行两值都是零，下行两值是零和二，不相等。可见同一个底层加法群并不决定项条件阿贝尔性，它还取决于语言含有哪些运算。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+在模五算术下，用 $p(a,b,c)=a-b+c$ 得
+
+$$
+t(x,y)=(2x+3y+4)-(2y+3x+4)+(2x+4)=x+y+4.
+$$
+
+所以 $t(x,y)-t(x,y')=y-y'$，不依赖于 $x$。两者相同恰在 $y=y'$；选某些特殊的 $x$ 不会改变等号的成立。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+记 $q(x,y,z)=c+\alpha(x)+\beta(y)+\gamma(z)$。令 $x=y=z=0$ 得 $c=0$；在第一个恒等式取 $y=0$ 得 $\alpha=\mathrm{id}$，再取 $x=0$ 得 $\beta+\gamma=0$。此时 $\gamma$ 不必是恒等，例如投影 $q(x,y,z)=x$ 也合前一个等式。若再加 $q(y,y,x)=x$，取 $y=0$ 得 $\gamma=\mathrm{id}$，故 $\beta=-\mathrm{id}$。于是 $q=x-y+z=p$。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+没有基本运算时，每个多项式只可能是一个投影或常值。若投影取纵向输入，它在每一行的两列都相等；若投影取横向输入，两列是否相等完全由那两个横向值决定，与行无关；常值情形当然成立。这证明项条件。三元投影到第一坐标会违反 $p(y,y,x)=x$，投影到第三坐标会违反 $p(x,y,y)=x$，投影到第二坐标两式都可能失效；常值也无法在至少二元素上还原任意 $x$。所以没有 Malcev 多项式，特别不能把这个代数多项式等价于任何模，因为模总有三元差多项式。
+
+</div>
+
+## 第二十四章
+
+[返回章末习题](24_affine_congruences_homomorphisms_and_monoliths.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+纯三元差的保零系数是整数倍作用，故生成子模是差生成的加法子群。$2-8=-6\equiv6$ 张成 $\{0,6\}$，于是同余是按模六认同，商为 $\mathbb Z/6$ 的三元差代数。加入 $1-5=-4$ 后，两差在模十二中张成所有偶数（因 $\gcd(12,6,4)=2$）。这一次按模二认同，商为 $\mathbb Z/2$ 的三元差代数。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+子模须为 $J$ 不变的 $\mathbb F_2$ 子空间。除了零和全空间，候选是三条线 $\mathbb F_2e_1,\mathbb F_2e_2,\mathbb F_2(e_1+e_2)$。头尾两条的非零向量均送到 $e_2$，不在线内；中间一条送到零，故恰三层 $\{0\}\subset\mathbb F_2 e_2\subset M$。$e_1$ 与零认同会要求 $J(e_1)=e_2$ 也与零认同，所以生成全同余；$e_2$ 与零只生成中间层。中间层是唯一极小非零层，故代数次直不可约。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+三元差同态必形如 $h(x)=ax+b$，因为 $\mathbb F_5$ 的加法群由一生成，每个加法群自同态为乘一个标量。保持 $u$ 需要 $2ax+a+b=2ax+2b+1$，即 $b=a-1$。因此五个自同态依次用 $a\in\mathbb F_5$ 给出，$a=0$ 是常值 $-1$；四个 $a\ne0$ 的映射双射，为自同构。去掉 $u$ 后，$a\ne0$ 和 $b$ 可独立选，得到 $4\cdot5=20$ 个自同构。这里不是线性部分变多，而是平移自由了。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+令 $s(x_1,x_2)=(x_2,x_1)$，它是加法群的双射并固定零，故 $s(x-y+z)=s(x)-s(y)+s(z)$，自身也是逆同态。在纯三元差语言中，带参数的一元多项式由变元和常值出发，经加、减系数得到 $x\mapsto ax+b$，其中每个输入坐标共享同一个 $a\in\mathbb F_3$。若这样的多项式等于 $s$，则代 $x=0$ 得 $b=0$，但 $s(e_1)=e_2$ 不是 $e_1$ 的标量倍，矛盾。模表示匹配的是可用标量运算与常元写出的多项式，不是把所有模的线性映射都变成标量；这两个对象被区分才能得到正确结论。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+两底层都是三维 $\mathbb F_3$ 向量空间，故加法群同构。因为素数域上的标量已由反复相加给出，保 $z$ 的子群就是对 $z$ 不变的线性子空间。对 $A$ 它们构成链 $0\subset (z^2)\subset(z)\subset A$，最小非零层 $(z^2)$ 使 $A$ 次直不可约。对 $B$，子模 $\mathbb F_3 z\oplus0$ 与 $0\oplus\mathbb F_3$ 都非零且相交为零；两者都被 $z$ 杀掉。因此没有最小非零子模，$B$ 不是次直不可约。单凭加法群的同构看不到这个区别。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1.** 若 $a\,R\,b$，将 $(a,a,b)$ 和 $(a,b,b)$ 逐坐标比较，第一、第三坐标自反，中间坐标用 $a\,R\,b$，所以
+
+$$
+b=p(a,a,b)\ R\ p(a,b,b)=a.
+$$
+
+得到对称。若 $a\,R\,b\,R\,c$，则 $(a,b,b)$ 逐坐标关系到 $(b,b,c)$：首、尾用两条给定关系，中间自反。因此
+
+$$
+a=p(a,b,b)\ R\ p(b,b,c)=c,
+$$
+
+得到传递。两个论证各只用一次项相容性，却用了不同的输入组。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2.** 取 $u=p(a,b,c)$、$v=q(b,c,d)$。由 $a=p(a,b,b)$，沿 $b\,\beta\,c$ 换第三输入，得 $a\,\beta\,u$。中段可拆成两条 $\alpha$ 步，中间用项等式连接：
+
+$$
+u\ \alpha\ p(b,b,c)=q(b,c,c)\ \alpha\ q(b,c,d)=v.
+$$
+
+这里第一步换首输入 $a\,\alpha\,b$，第二步换尾输入 $c\,\alpha\,d$，所以合成仍是 $\alpha$。最后沿 $b\,\beta\,c$ 改 $v$ 的首输入，得到 $q(c,c,d)=d$，故 $v\,\beta\,d$。于是 $a\,\beta\,u\,\alpha\,v\,\beta\,d$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3.** $P$ 有以 $\alpha$ 开头与以 $\beta$ 开头的两个表达式。若在左边接 $\alpha$，用以 $\alpha$ 开头的表达式，头两个相同因子合并为一个，因为 $\alpha\circ\alpha=\alpha$；所以 $\alpha\circ P=P$。同理 $\beta\circ P=P$。两种交替表达式的末因子也分别是两种颜色，故右边接任一种同余同样不变。从任一长 $n$ 的交替积右接正确的两个颜色，因每接一步都仍为 $P$，得到题设两式。这个论证只用表达式的换序与同余的传递、自反，不需要重新构造更多项。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4.** 设一个 $k$ 元运算 $f$ 要应用到 $k$ 对传递闭包中的元素。逐对选一条有限 $R$ 路径；取这 $k$ 条长度的最大值，借助 $R$ 自反在各自终点补足同长。逐步按坐标应用 $f$，得到两输出之间的 $R$ 路径。$k$ 有限保证这个最大长度存在；常量运算则给出同一个元素和自己之间的自反对。于是传递闭包相容。它本来已自反、传递，若还对称就成等价关系，故是同余；任一包含 $R$ 的同余因传递都包含一切 $R$ 路径，所以它最小。不假设对称时，闭包一般还只是相容预序。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5.** 能推出。$n-1\ge1$；借助自反步，有 $R\subseteq R^{n-1}$。若后者对称，则
+
+$$
+R^{-1}\subseteq(R^{n-1})^{-1}=R^{n-1}.
+$$
+
+这个论证对类中所有代数与关系同样成立，所以定理 25.2 的逆向给 $n$ 步可置换。反向也成立：若类本来 $n$ 步可置换，推论 25.3 使 $R^{n-1}$ 就成为最小包含同余，不只对称，而且自动传递。这里必须对整个类中的关系作假设，而非只测某一个代数上的某个关系。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1.** 三元素集合的划分只有相等关系、全关系，以及三个二块划分。前两者总是同余，$\alpha,\beta$ 已由两个坐标投影给出。对 $\gamma=\{\{a,c\},\{b\}\}$，两组三元输入 $(a,b,c)$、$(c,b,c)$ 逐坐标 $\gamma$ 等价。由定义计算 $p(a,b,c)$ 的左、右输出均为零，故值是 $a$；$p(c,b,c)$ 左输出为零而右输出为一，故值是 $b$。$a,b$ 不在同一个 $\gamma$ 块，排除了最后一个划分。故同余恰有四条。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2.** 从 $a$ 或 $b$ 先走 $\alpha$ 都可以在 $a,b$ 中选起点，再走 $\beta$ 所及的并为整个 $A$。从 $c$ 先走 $\alpha$ 只能留在 $c$，再走 $\beta$ 只到 $b,c$。所以 $R$ 只缺 $(c,a)$ 一对。该对却能通过 $c\,R\,b\,R\,a$ 补出，已有的对能补一个自反步，故 $R^2=A^2$。相容性来自复合：若多组输入对各有一个通过 $\alpha,\beta$ 的中间点，对这些中间点应用同一运算，所得点就见证输出对也在 $\alpha\circ\beta$。故 $R$ 自反相容但不对称，不可能已经是同余；两步得到全关系，这就是它的同余闭包。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3.** 两个划分分别为 $(01)(23)(4)$ 与 $(0)(12)(34)$，括号表示同余块。对于相距至多三格的任意两点，沿链单调走的最短路径本来就是交替的；至多在前面补一步，再在后面补到四步，就可任选首色。这些对都在两个四步积内。只剩相距四格的 $(0,4),(4,0)$。从 $0$ 到 $4$ 要一路向右、首步必须 $\alpha$；从 $4$ 到 $0$ 要一路向左、首步必须 $\beta$。故 $(\alpha,\beta)_4$ 仅漏 $(4,0)$，$(\beta,\alpha)_4$ 仅漏 $(0,4)$。五步可在必要时先作一个自反步再走全程，并在剩余位置补齐，所以两个五步积都是全关系。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4.** 假设此偏序为 $R$。它自反、相容，且传递，所以 $R^k=R$ 对所有 $k\ge1$。若所处等式类有某个有限换序步数 $n\ge2$，定理 25.2 会给 $R^{-1}\subseteq R^{n-1}=R$。这迫使偏序对称，与两个严格可比元素矛盾。对二元素半格，$0<1$，若 $x\le x'$、$y\le y'$，则 $\min(x,y)\le\min(x',y')$：若左边为零自动成立，若左边为一，两原输入和两新输入全为一。故偏序确被交运算保持，不能在包含该半格的等式类里找到统一有限步数。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5.** 两因子都在所给等式类中，直积也在其中，故同一组 $p,q$ 提供三步换序。设 $\pi:\mathbf A\times\mathbf D\to\mathbf A$ 为第一投影，取 $\alpha'=(\pi\times\pi)^{-1}(\alpha)$、$\beta'=(\pi\times\pi)^{-1}(\beta)$；它们是同余。任取 $d\in D$，有
+
+$$
+(a,d)\ \alpha'\ (b,d)\ \beta'\ (c,d).
+$$
+
+若可以先走 $\beta'$ 再走 $\alpha'$，则中间点投影到某个 $x\in A$，满足 $a\,\beta\,x\,\alpha\,c$。这已被命题 26.1 排除（实际 $a$ 的 $\beta$ 块只有 $a$ 本身），故二步换序失败。这一拉回论证不要求第二因子有任何特定常量或同余。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+在三元输入上，只有两个一时恰有一个二元乘积取一；三个一时三个乘积都为一，模二和仍为一。故多数函数为 $xy\oplus xz\oplus yz$，由 (27.1) 的唯一性即其标准形。它保持零及一、单调，且将全部输入反转就将“至少两个一”变为“至多一个一”，故自对偶。又 $\partial_x\partial_y f=1$ 恒成立，故不仿射；属于 $T_0,T_1,M,D$，不属于 $L$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+设输入三坐标为 $x,y,z$。逐系数用 (27.1)：空项与 $x$ 系数为零，$y,z$ 系数均一；对 $xy$ 的四个输入值模二和为一，对 $xz$ 的四个输入值模二和为零，对 $yz$ 的四个输入值模二和为一；全部八个值模二和为零。因此
+$$
+ f=y\oplus z\oplus xy\oplus yz .
+$$
+它保持零，但 $f(111)=0$，不保持一。输入 $010\le110$，输出由一变零，故非单调。互补输入 $000,111$ 输出同为零，故非自对偶。$xy$ 的系数为一，故非仿射。五类中只属于 $T_0$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+标准形中恰有 $xyz,xz$ 两项同时含 $x,z$，删去它们后 $\partial_x\partial_z f=y\oplus1$。取 $y=0$ 即差分一，对应的二元限制为 $xz\oplus1$，不是仿射函数。若反取 $y=1$，则两个二次项相消、两个常数项也相消，得到全零函数；这再次说明应当选择使混合差分非零的固定赋值。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+任意 $x\le y$ 可通过有限次将 $x$ 中需要变化的零坐标单独改成一，逐步走到 $y$。若函数在每一步都不下降，连起来就得到 $f(x)\le f(y)$；反过来若函数单调，每个相邻步当然不下降。故只需这些相邻输入。若函数非单调，存在 $x\le y$ 但 $f(x)=1,f(y)=0$，沿上述链至少有一步输出从一变零。固定这一步未改变的所有坐标，保留唯一变化的输入为 $t$，所得一元函数在 $t=0$ 时为一、在 $t=1$ 时为零，正是 $\neg t$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+保持零恰当 $b=0$；保持一恰当 $b\oplus c\oplus d=1$。将两个输入都反转，即以 $1\oplus x,1\oplus y$ 代入，输出总是原值再模二加 $c\oplus d$，所以自对偶恰当 $c\oplus d=1$。单调的情形包括 $c=d=0$ 的任意常数、$b=0$ 且 $c,d$ 恰有一个为一的投影；若仅有一个系数一而 $b=1$，就是该输入的否定，非单调；若两系数都一，无论 $b$ 如何，都会出现一次相邻输入的下降。取 $f=x\oplus y$，它保持零，但非单调且非自对偶，满足题意。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+与非函数在全零取一、全一取零，故分别违背 $T_0,T_1$；从 $01$ 到 $11$ 输出由一变零，故非单调。互补输入 $01,10$ 的输出同为一，故非自对偶；标准形非零二次项 $xy$ 违背仿射。于是由判别完整。直接构造为 $\neg x=N(x,x)$、$xy=N(N(x,y),N(x,y))$。进一步 $N(x,\neg x)=1$ 是不依赖输入的常值一，将它取反得零。故用投影与同一运算复合已生成引理 28.1 所需的全部函数。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+由 $O(x,x)=\neg x$ 得否定，$O(x,\neg x)=0$ 得常值零，再将其取反得常值一。又 $x\lor y=O(O(x,y),O(x,y))$，因此二元合取可由 De Morgan 式 $xy=\neg(\neg x\lor\neg y)$ 构造。所有构造中只用了原始的或非以及它的复合，故由引理 28.1 函数完全。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+多数函数与否定都是自对偶函数，故其生成族包含于 $D$，不可能生成常值函数，因而不完整。添上常值零后，由否定可得常值一。取多数函数并固定其第三个输入为零，恰有 $\operatorname{maj}(x,y,0)=xy$，因为至少两个一时两个自由输入都需为一。现在常数、否定与合取全部得到，因引理 28.1 函数完全。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+常值一和异或给 $\neg x=x\oplus1$、$0=1\oplus1$，原函数族已有合取，因而完整。删去异或，只剩合取和常值一，均单调，包含于 $M$。删去合取，只剩异或与常值一，均仿射，包含于 $L$。删去常值一，只剩异或和合取，均保持零，包含于 $T_0$。这三类是真子克隆，故每个删除都会破坏完整性。本题只主张该函数族相对于这三项的包含极小性，并不主张所有完整函数族都必须包含三个生成函数。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+用投影把第三个参数取为第一个参数，即 $f(x,y,x)=1\oplus xy=N(x,y)$。练习 28.1 已证明单个与非函数能生成所有布尔函数，因此原来的三元运算单独就足够，不需要另添否定。忽略输入与取重复输入都属于克隆对投影与复合的封闭操作；一个函数具有较大的形式元数，不意味着它必真正依赖每个输入，也不妨碍通过投影恢复其实际依赖的低元数运算。
+
+</div>
+
+## 第二十九章　有限集合的 Pol–Inv Galois 对应与评价表分离
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+若 $x_1\le y_1,x_2\le y_2$，布尔合取是取最小值、析取是取最大值，两者均逐参数单调，故 $x_1\wedge x_2\le y_1\wedge y_2$ 以及 $x_1\vee x_2\le y_1\vee y_2$。这说明保持序关系。对取反，取关系元组 $(0,1)\in R_\le$，逐坐标取反得到 $(1,0)\notin R_\le$，给出明确否证。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+取两个输入关系元组都为 $(0,1)$，逐坐标模二求和得 $(0\oplus0,1\oplus1)=(0,0)$，不在相异关系中。若输入元数为奇数 $n$，任意 $n$ 个相异元组对应一份输入 $x$ 和它的逐位补 $\bar x$。有
+
+$$
+\bigoplus_{i=1}^n(1-x_i)=
+(n\bmod2)\oplus\bigoplus_{i=1}^n x_i
+=1\oplus\bigoplus_{i=1}^n x_i,
+$$
+
+所以两个输出恰互补，仍相异。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+两个二元投影的评价向量分别是 $(0,0,1,1)$ 与 $(0,1,0,1)$，故
+
+$$
+R_{\mathcal C,2}=\{(0,0,1,1),(0,1,0,1)\}.
+$$
+
+逐坐标合取这两个关系元组得 $(0,0,0,1)$，不在集合中。因此合取不保持这个关系；另一方面投影运算始终选回输入关系元组之一，保持关系，所以这是合法分离证据。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+任意非空变量集合的合取，在两个变量上只能是第一投影、第二投影或二者的合取。故评价关系为
+
+$$
+R=\{(0,0,1,1),(0,1,0,1),(0,0,0,1)\}.
+$$
+
+该运算族对复合封闭，因为合取的合取仍是非空变量集合的合取，所以定理29.2 的构造保证它的全部正元数运算保持关系。将前两个投影向量逐坐标析取得 $(0,1,1,1)$，不在 $R$ 中，故析取不属于该克隆。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+若 $R$ 被 $\mathcal F_2$ 的全部运算保持，当然也被其子族 $\mathcal F_1$ 全部运算保持，得到第一个包含。若两族的不变关系相同，对两边应用 $\operatorname{Pol}$，由有限评价表的对应式，分别恢复 $\langle\mathcal F_1\rangle$、$\langle\mathcal F_2\rangle$，故生成克隆相同。反过来若生成克隆相同，由 $\operatorname{Inv}(\langle\mathcal F_i\rangle)=\operatorname{Inv}(\mathcal F_i)$，两原运算族的不变关系也相同。
+
+</div>
+
+## 第三十章　原始正定义、有限多态运算与关系的可定义性
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+第一式要求存在两条依次衔接的 $T$ 关系边。唯一能衔接的是 $0\to1\to2$，故第一个关系为 $\{(0,2)\}$。第二式要求 $x,y$ 都是同一 $z$ 的 $T$ 后继。$z=0$ 的唯一后继为一，$z=1$ 的唯一后继为二，$z=2$ 无后继，所以第二个关系为 $\{(1,1),(2,2)\}$。两者都是合取与存在量词定义出来的关系。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+等式可直接用原子 $x=y$，也可用 $(x\le y)\wedge(y\le x)$ 定义。全二元关系可由 $(x=x)\wedge(y=y)$ 定义。常值一的一元运算将任意序关系元组送到 $(1,1)$，故保持 $\le$。却把一元关系 $\{0\}$ 的元组零送到一，破坏该关系。由定理30.1，所有可由 $\le$ pp 定义的关系应被这个运算保持，因此 $\{0\}$ 不可定义。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+若两输入关系元组为 $(a,a),(b,b)$，逐坐标析取得 $(a\vee b,a\vee b)$，仍满足等式；对一元关系 $\{0\}$，只有输入零、零，输出零；对 $\{1\}$，只有输入一、一，输出一。故析取保持全部基本关系。但目标关系中 $(0,1),(1,0)$ 两元组逐坐标析取得 $(1,1)$，它不在目标关系中。由保持性传播定理，目标关系不能 pp 定义。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+以 $(0,0),(1,1)$ 为两行，两个输出列均为 $c=(0,1)$。全部评价变量为 $z_{00},z_{01},z_{10},z_{11}$。基本关系为序关系，因此在两列 $a,b$ 满足逐坐标 $a\le b$ 时加入 $z_a\le z_b$。除自反及传递即得的约束外，需要检查的四条覆盖关系为
+
+$$
+z_{00}\le z_{01},\quad z_{00}\le z_{10},\quad
+z_{01}\le z_{11},\quad z_{10}\le z_{11}.
+$$
+
+输出连接为 $x=z_{01},y=z_{01}$，所以任何满足公式的元组都满足 $x=y$。反过来若 $x=y=b$（$b$ 是零或一），取四个评价变量全部等于 $b$，四条约束均成立，输出连接也成立。因此构造正好定义对角关系 $R$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+把一元公式中的自由变量 $x$ 和所有存在变量都赋成基集中的某个固定元素 $a$。此时每个等式原子都成立，任意有限合取也成立，存在变量已有见证。因此实际上每个 $a$ 都满足这样的公式，当然无法得到空一元关系。
+
+另一方面，因为运算元数为正，空关系没有足够的输入元组用于任何保持测试，所有运算都自动保持空关系。于是若不给语言加入恒假或其他能够定义空关系的结构，完整 pp–多态运算等式会在空目标关系处失败。本章允许恒假原子 $\bot$，于是例如 $x=x\wedge\bot$ 精确地定义空一元关系；对任意非空目标关系，反向构造本身并不需要使用恒假原子。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$60=2^2\cdot3\cdot5$。若因子涉及两个不同素数，可以把分属不同素数部分用最小公倍数并起来，所以不并不可约；只有一个素因子的非单位素数幂不能由两项更短的幂并成。因此并不可约元为 $2,4,3,5$，唯一不同点之间的可比关系是 $2<4$。$12$ 的下集为 $\{2,4,3\}$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+反链的每个子集都向下闭，故有 $2^m$ 个理想，非空主下集都是单点，相互不可比。链的理想只能是开头某段，允许空段，故有 $m+1$ 个；主下集是所有非空初段，按长度成一条 $m$ 点链。用并不可约元恢复的正是原来的两种偏序。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+每个中间元正下方只有 $0$，所以不是两个严格较小元的并。可是 $a\le b\vee c=1$，但 $a\le b$、$a\le c$ 都不成立。因为 $\Phi(b)=\{b\}$、$\Phi(c)=\{c\}$，它们的并是 $\{b,c\}$，而 $\Phi(b\vee c)=\Phi(1)=\{a,b,c\}$，故不保并。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+包含 $b$ 或 $c$ 的成员都同时包含 $a$，故 $a\preceq b,a\preceq c$。成员 $\{a\}$ 反驳逆向，成员 $\{a,b\}$ 反驳 $c\preceq b$，成员 $\{a,c\}$ 反驳 $b\preceq c$。所以 $b,c$ 不可比，没有两个不同坐标被绑定。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+此族恰要求前两位相同，对任意三个成员取多数后前两位仍相同，第三位不受约束，故封闭。第一、第二位必须绑成一个类，第三位自成一类。按一步改一位，只能在 $000,001$ 之间或 $110,111$ 之间走；从一组到另一组必须同时改前两位，故图是两个不连通的边。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+三坐标都不同，距离三。最短路必须逐个删除 $b,a$ 并添加 $c$，删 $b$ 要先于删 $a$，而添 $c$ 可放在任一位置。因此三条路是
+$\{a,b\}\to\{a,b,c\}\to\{a,c\}\to\{c\}$、
+$\{a,b\}\to\{a\}\to\{a,c\}\to\{c\}$、
+$\{a,b\}\to\{a\}\to\varnothing\to\{c\}$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+$a$ 在前两点中出现，$b,c$ 各只出现一次，中值为 $\{a\}$。前两点的区间是从交 $\{a\}$ 到并 $P$；其余两对的区间分别是从空理想到 $\{a,b\}$、到 $\{a,c\}$。后两区间的公共理想最多为 $\{a\}$，还需包含前一区间的下端 $\{a\}$，故共同点唯一。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+不凸。$\{a,b\}$ 与 $\{a,c\}$ 距离二，经由它们的并 $\{a,b,c\}$ 也是一条长度二的合法路，但该并不在给定族中。虽然走交集 $\{a\}$ 会留在族中，凸性要求所有最短路都留下。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+三个下端的并为 $\{a,c\}$，三个上端的交也为 $\{a,c\}$，故公共部分只有该理想。它本身同时证明三对区间各有交点；若只从成对比较出发，每个下端都包含于任一上端，也核对了判据。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+含 $b$ 必含 $a$，再排除 $c$，只剩一个理想 $\{a,b\}$，单点当然凸。其补集含 $\{a\}$ 和 $P=\{a,b,c\}$，而 $\{a\}\to\{a,b\}\to P$ 是最短路并经过被挖掉的点，因此补集不凸。它不是凸半空间。
+
+</div>
+
+## 第 33 章　Day 项与同余模性
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+若 $\beta,\gamma$ 置换，则 $\beta\circ\gamma$ 是同余：自反、兼容来自两个因子；对称来自逆关系等于 $\gamma\circ\beta=\beta\circ\gamma$；传递来自中间两关系换序后分别并成一步。复合包含 $\beta,\gamma$，故等于 $\beta\vee\gamma$。当 $\gamma\le\alpha$ 且 $x\,\alpha\,y$、$x\,\beta\,z\,\gamma\,y$ 时，$z\,\alpha\,y$，所以也有 $x\,\alpha\,z$。从而 $x\,(\alpha\wedge\beta)\,z\,\gamma\,y$，即 $(x,y)\in(\alpha\wedge\beta)\vee\gamma$。这给模律所需的反向包含，另一包含由格的单调性立即得到。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+置 $m_0=x$、$m_1=M(x,y,u)$、$m_2=M(x,z,u)$、$m_3=u$。四项分别代入 $(x,y,y,x)$ 后，两端是 $x$，中间两项都是 $M(x,y,x)=x$。偶数步 $0$ 在 $(x,x,z,z)$ 上比较 $x$ 与 $M(x,x,z)=x$；偶数步 $2$ 在同一组输入上比较 $M(x,z,z)=z$ 与 $z$。奇数步 $1$ 的输入是 $(x,y,y,u)$，中间两项均为 $M(x,y,u)$。这已逐条核完。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+在 $m_i(x,y,y,x)\approx x$ 中令 $y=x$，就得到四个输入全同的等式。若只有一项，它同时是首项 $x$ 与末项 $u$，强迫 $x\approx u$。若只有两项，唯一一步是偶数步 $0$，在 $(x,x,z,z)$ 上强迫首项值 $x$ 等于末项值 $z$。两种恒等式都在任一含两个不同元素的代数上失败，故所述等式类不能有这么短的项列。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+令 $\theta=\operatorname{Cg}((x,u),(y,z))$，并以 $\pi:\mathbf F(x,y,z,u)\to\mathbf F(x,y)$ 表示题设代换。显然 $\theta\le\ker\pi$，所以 $\pi$ 诱导商到二生成元自由代数的同态 $\bar\pi$。反向以 $x\mapsto[x]_\theta$、$y\mapsto[y]_\theta$ 定义自由同态 $\iota$。$\bar\pi\iota$ 在 $x,y$ 上是恒等；$\iota\bar\pi$ 在 $[x]_\theta,[y]_\theta$ 上是恒等，且这两类同时代表了 $[u]_\theta,[z]_\theta$。由于这些类生成商代数，两复合均恒等。于是 $\bar\pi$ 注入，得 $\ker\pi=\theta$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+$j=0$ 的关系只有一个 $\beta$ 步。将第 $j$ 层的交替字串左右各放一次，在中间插一个 $\gamma$，恰把 $\beta$ 步数从 $2^j$ 变为 $2^{j+1}$，$\gamma$ 步数从 $2^j-1$ 变为 $2(2^j-1)+1=2^{j+1}-1$。左右子串都是以 $\beta$ 收尾和开头，故整个长串仍交替。五个 $\beta$ 步可放进 $j=3$ 的八个 $\beta$ 步，把最后三对 $\gamma$ 步与 $\beta$ 步都设为自反步；换句话说，以相同末点把字串补足即可。
+
+</div>
+
+## 第 34 章　同余移位与模格的区间换位
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+由横边知 $b-a,d-c\in A$，故 $(d-c)-(b-a)\in A$。另一方面，竖边给 $d-b,c-a\in B$，相减同样得到 $(d-c)-(b-a)=(d-b)-(c-a)\in B$。所以这个差属于 $A\cap B\subseteq C$，这里用了题设包含。上横边的 $b-a$ 已在 $C$ 中，加回此差得到 $d-c\in C$，即下横边也被同余 $C$ 连住。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+$s\wedge t=\langle e_2\rangle$，$s\vee t$ 是整个三维空间 $V$。区间 $[\langle e_2\rangle,t]$ 只有线与二维平面自己的两个端点；区间 $[s,V]$ 也只有平面与全空间。$\Phi$ 把那条线送到 $s$，把 $t$ 送到 $V$；反向以 $t$ 求交还原。底到各点的链长是维数，故 $h(s\vee t)+h(s\wedge t)=3+1=4=2+2=h(s)+h(t)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+取 $s=c,t=b$。交为 $0$、并为 $1$，于是 $[s\wedge t,t]=[0,b]=\{0,a,b\}$ 有三个元素，而 $[s,s\vee t]=[c,1]=\{c,1\}$ 只有两个，不可能同构。两条底到顶的极大链是 $0<a<b<1$ 与 $0<c<1$，长度分别为三和二；这也直接展示了缺少模律时长度定理会失败。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+从 $1$ 先走 $\beta$，可以到 $1$ 或 $2$；这两个点分别位于 $\alpha$ 的 $\{0,1\}$ 与 $\{2\}$ 中，故接着走 $\alpha$ 可命中所有点。但这只观察起点 $1$。起点为 $0$ 时，有 $0\,\alpha\,1\,\beta\,2$，而从 $0$ 先走 $\beta$ 只能留在 $0$，再走 $\alpha$ 也只能到 $\{0,1\}$，不能到 $2$。所以两种复合关系不相等，$\alpha,\beta$ 并不置换。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+可直接看到模性：若正规子群 $C\subseteq A$，则 $(BC)\cap A=(B\cap A)C$，因为对 $bc\in A$ 有 $b=(bc)c^{-1}\in B\cap A$；另一边显然包含于左边。正规子群的格并为子群乘积，交为集合交，所以这就是所需的模律。有限性让正规子群格满足长度定理，故两条极大正规子群链都从底到顶，步数相同。
+
+对 $C_6$，一条链是 $1<C_2<C_6$，其相邻商依次为 $C_2,C_3$；另一条是 $1<C_3<C_6$，其相邻商依次为 $C_3,C_2$。中间不能再插正规子群，步数同为二，但商群顺序交换了。
+
+</div>
+
+## 第 35 章　有限分配格的同余与擦除标签
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+四个下集依次为 $\varnothing,\{p\},\{p,q\},\{p,q,r\}$。擦除 $q$ 后，它们依次限制到 $\varnothing,\{p\},\{p\},\{p,r\}$。因为剩下的诱导偏序仍有 $p<r$，商为三元素链。三个商类分别是只含 $\varnothing$ 的块、含 $\{p\},\{p,q\}$ 的块，以及只含 $\{p,q,r\}$ 的块。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+仅擦除 $a$ 时，剩下的是反链 $\{b,c\}$，下集格为四元素布尔格。原来的两个不同下集 $\{a,b\},\{a,c\}$ 限制后分别为 $\{b\},\{c\}$，所以它们不被识别。原偏序中 $a$ 为两者共有前驱，却不使这两个后继坐标绑定。擦除 $\{b,c\}$ 时只剩 $a$，其下集 $\varnothing,\{a\}$ 给二元素链；所有非空下集都含 $a$，因此它们合为一类。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+两下集的对称差为 $\{b,c\}$，故生成同余就是擦除这两个标签，但保留 $a$。商有两块：只含 $\varnothing$ 的块，以及 $\{\{a\},\{a,b\},\{a,c\},\{a,b,c\}\}$。空集和 $\{a\}$ 对剩余标签的记录不同，所以不是同一类。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+同余与擦除集合的对应是包含序同构，故交是 $\ker r_{S\cap T}$，格并是 $\ker r_{S\cup T}$。在三元素链 $0<a<1$ 中，擦除第一步的标签给块 $\{0,a\},\{1\}$，擦除第二步的标签给块 $\{0\},\{a,1\}$。两个关系逐对取并后有 $0$ 与 $a$、$a$ 与 $1$，却没有 $0$ 与 $1$，所以不传递。同余格的并必须补上 $0$ 与 $1$，成为全关系。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+保留哪些 $k$ 个点可任意选，而不同选择留下不同的核，因为可测试每条带此标签的覆盖边。因此共有 $\binom nk$ 个核。例取 $P$ 中 $a<b,a<c$，保留 $\{a,b\}$ 时商是二点链的三个下集；保留 $\{b,c\}$ 时商是二点反链的四个下集。同为 $k=2$，商格大小并不相同。
+
+</div>
+
+## 第 36 章　有限 Birkhoff 对偶的映射部分
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+按 $P$ 的四个下集 $\varnothing,\{a\},\{a,b\},\{a,b,c\}$ 的顺序，逆像分别是 $\varnothing,\{u\},\{u\},\{u,v\}$。这覆盖 $Q$ 的全部三个下集，所以 $g^*$ 满射；$\{a\}$ 与 $\{a,b\}$ 同像，故它不是单射。与一般判据一致：$g$ 是序嵌入，但漏掉了 $b$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$P$ 的下集 $ \varnothing,\{a\},\{a,b\}$ 给出 $\varnothing,\{u\},\{u,v\}$，缺少 $\{v\}$。原因是若输入下集含 $g(v)=b$，也必须含 $g(u)=a$。在 $Q$ 中 $u,v$ 不可比，$\{v\}$ 原先完全合法。注入 $g$ 不把两个点等同，却额外制造了一个顺序关系，所以它不是序嵌入，$g^*$ 不能满出。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+若所有像都为 $Q$，两像的交并仍是 $Q$，所以常值映射保两种二元运算，也保最大元。但源格的最小元 $\varnothing$ 被送到非空的 $Q$，违反了保最小元的要求；任意点映射的逆像都把空集送到空集。因此不是定理中的反向表示。这个反例不依赖 $P$ 是否为空。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+把二元素格看作一个单点偏序的下集格。反向保序映射从那个单点选一个 $p\in P$，于是逆像为空或为单点，正对应 $p$ 不在或在输入下集。对给定的 $P$，可测试 $a,b,c$ 三个坐标。\(\{a\}\) 把 $a$ 测试分别与 $b,c$ 测试区分；\(\{a,b\}\) 把 $b$ 与 $c$ 区分。因此三者确实互异，且没有别的有界格同态。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+保序映射 $Q\to P$ 等价于在 $1,\ldots,m$ 中选一个长 $n$ 的非降序列。令各值的重数为 $c_1,\ldots,c_m$，那么 $\sum_i c_i=n$、各 $c_i\ge0$；每组重数唯一决定序列。隔板计数给 $\binom{n+m-1}{n}$ 个，等于全部有界格同态数。
+
+格同态满射时，反向映射要是序嵌入；对链即要求序列严格递增，故选择 $n$ 个不同的值有 $\binom mn$ 种。格同态单射时，反向映射要满出每个值，即所有 $c_i\ge1$，故将 $n$ 分成 $m$ 个正整数有 $\binom{n-1}{m-1}$ 种。约定无法选取时相应二项系数为零，包含 $n>m$ 的满射情形及 $n<m$ 的单射情形。
+
+</div>
+
+## 第 37 章　有限 Heyting 蕴涵与双重否定
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+$I\setminus J=\{b\}$，它的向上闭包是 $\{b,c\}$，故 $I\Rightarrow J=\{a\}$。反方向的差集 $J\setminus I$ 为空，没有任何反例点，故 $J\Rightarrow I=P$。前一方向需排除的不只是 $b$ 本身，还包括在它上方的 $c$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+在反链中任何子集都是下集，且向上闭包不改变集合。因此 $I\Rightarrow J=P\setminus(I\setminus J)=(P\setminus I)\cup J$，特别地 $\neg I=P\setminus I$。两次取补恢复 $I$，而 $I\cup\neg I=P$，这两条都是普通集合代数的恒等式。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+全部下集是 $\varnothing,\{a\},\{b\},\{a,b\},P$。用最小点记录计算，双重否定的值依次为 $\varnothing,\{a\},\{b\},P,P$。因此 $j(\{a\}\cup\{b\})=P$，而 $j(\{a\})\cup j(\{b\})=\{a,b\}$，所以不保原来的并。多出的 $c$ 要同时检测两点，只有合并后才被补入。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+由伴随关系，$I\cap(I\Rightarrow J)\subseteq J$，又显然包含于 $I$，故整个集合包含于 $I\cap J$。反向，取 $K=I\cap J$，有 $K\cap I=K\subseteq J$；伴随关系给 $K\subseteq I\Rightarrow J$，所以 $K\subseteq I\cap(I\Rightarrow J)$。直接看下集公式也一样：若 $x\in I\cap J$，因 $J$ 向下闭，$x$ 以下没有 $I\setminus J$ 的点，故 $x$ 不会被向上排除。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+对每个 $x$，$x\in j(I)$ 正好要求 $x$ 下方的所有最小点都在 $I$ 中。令 $x$ 遍历最小点就看出 $j(I)=P$ 必须含全体最小点；这个条件也立即足以使一切 $x$ 进入 $j(I)$。若漏掉最小点 $m$，则 $m$ 不在 $\uparrow I$，所以 $m\in\neg I$；若所有最小点都在 $I$，每个 $x$ 下方有某个这样的点，故 $\uparrow I=P$，即 $\neg I=\varnothing$。唯一最小点的情形中，每个非空下集都含该点，恰好所有非空下集满足这些等价条件。
+
+</div>
+
+## 第 38 章　保蕴涵的回溯条件与布尔商
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+把单点记为 $q$。映到 $a$ 时，$g(\downarrow q)=\{a\}=\downarrow a$，所以保蕴涵；映到 $b$ 时，只看到 $\{b\}$，没有看到 $a$，所以不保。具体地，当 $g(q)=b$、$I=\{a\},J=\varnothing$ 时，$I\Rightarrow J=\varnothing$，故 $g^{-1}(I\Rightarrow J)=\varnothing$。而两个逆像 $g^{-1}(I),g^{-1}(J)$ 都为空，空集蕴涵空集在单点偏序的下集格中是全体 $\{q\}$，得到不同的结果。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+$q_0,q_1$ 的下方像都恰是 $\{p_0\}$，$q_2$ 的下方像是 $\{p_0,p_1\}$。它们分别等于各像点的主下集，故回溯成立。$g$ 满出两个目标点，其逆像映射为单射；但 $q_0,q_1$ 在同一个纤维中，逆像永远同时包含二者或同时不包含二者，所以不能得到 $Q$ 的下集 $\{q_0\}$。因此 $g^*$ 不满射。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+可保留的集合恰是向下闭的集合，依次为 $\varnothing,\{a\},\{a,b\},\{a,c\},P$，所以有五个不同的 Heyting 同余。底层分配格可随意选择保留三点的某些点，不要求下闭，故有 $2^3=8$ 个同余。比如仅保留 $b$ 时，底层格商有效，但漏掉了 $b$ 下方的 $a$，不能保蕴涵。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+目标 $M=\{a,b\}$ 的四个下集为 $\varnothing,\{a\},\{b\},\{a,b\}$。前三个纤维各只有同名的下集；最后一个纤维包含 $\{a,b\}$ 与 $P=\{a,b,c\}$。故这对是唯一一对不同下集拥有同一个双重否定值，且两者的双重否定都是 $P$。从每个像值回到最小点记录即可验证其余纤维不能合并。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+以一个目标偏序点代表二元素布尔格。有界格同态由这个单点选一个 $p\in P$ 得到，所以有 $|P|$ 种；每一种都因保上下端而同时命中二元素。该单点的下方像只有 $\{p\}$，故保蕴涵当且仅当 $\downarrow p=\{p\}$，亦即 $p$ 是最小点。题设唯一最小点因此给恰好一种满 Heyting 同态。
+
+</div>
+
+## 第 39 章　Heyting 同余与滤子
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+全部滤子为 $\{1\}$、$\{a,1\}$ 和全体。第一个由 $1$ 生成，$1\wedge x=x$，所以核是相等。第二个由 $a$ 生成，$a\wedge0=0$，且 $a\wedge a=a\wedge1=a$，故块为 $\{0\}$ 与 $\{a,1\}$。全体由 $0$ 生成，和 $0$ 求交恒等于 $0$，所以它对应全同余。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+主滤子 $\uparrow U$ 的两元素局部相等条件是 $I\cap U=J\cap U$，即在保留子集 $U$ 上有完全相同的成员记录。商是区间 $[0,U]=2^U$，商映射 $I\mapsto I\cap U$。商中的否定是相对于 $U$ 取补，因此 $\neg_U(I\cap U)=U\setminus(I\cap U)=U\cap\neg I$，也直接看到限制保持布尔运算。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+同余要识别每一对，就要求对应滤子包含每个 $e_i=(a_i\Rightarrow b_i)\wedge(b_i\Rightarrow a_i)$。包含所有 $e_i$ 的滤子，必包含它们的交 $u=\bigwedge_i e_i$，进而包含 $\uparrow u$；后者自己已是含全部 $e_i$ 的滤子。由包含序同构，最小同余的 $1$ 类就是 $\uparrow u$，故 $u$ 是所求生成元。若无指定点对，空交为 $1$，就得到相等同余。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+两个蕴涵分别删除 $\uparrow(I\setminus J)$ 与 $\uparrow(J\setminus I)$，取交就是删去二者之并，所以
+
+$$
+ e(I,J)=P\setminus\uparrow(I\triangle J).
+$$
+
+若 $I,J$ 在 $U$ 中有不同的点，$U$ 就遇到 $I\triangle J$，因而不能包含于 $e(I,J)$。反过来，若记录一致却有 $u\in U\cap\uparrow(I\triangle J)$，则下方某个对称差点也在向下闭的 $U$ 里，矛盾。于是 $U\subseteq e(I,J)$ 恰等于 $U\cap I=U\cap J$。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+余有限集同向上闭，有限交的补为有限并，仍有限，所以是滤子。若它由一个集合 $U$ 生成，则 $U$ 要包含于每个余有限集，特别要包含于每个 $\mathbb N\setminus\{n\}$，故 $U=\varnothing$。但空集不是余有限集，这与生成元属于滤子矛盾，所以非主。布尔代数中的元素 $e(I,J)$ 是 $\mathbb N\setminus(I\triangle J)$，故 $I\sim_F J$ 当且仅当两者只有有限多个点不同。
+
+</div>
+
+## 第 40 章　素滤子谱与 Heyting 表示
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+由于 $a\vee\neg a=1\in F$，由素性至少一者在 $F$。若两者都在，则交 $0$ 在 $F$，与真滤子矛盾。若有 $F\subsetneq G$，取 $a\in G\setminus F$，则 $\neg a\in F\subseteq G$，与 $G$ 不能同时含 $a,\neg a$ 矛盾。因此不同素滤子在包含序中不可比。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+链上的真滤子 $F_1=\{1\}$、$F_a=\{a,1\}$ 都是素滤子：两个元素的并总是其中较大者，若并在滤子中，已有一个输入在。谱为 $F_1\subsetneq F_a$ 两点链，$\widehat a=\{F_a\}$、$\widehat0=\varnothing$。每个谱点上方都含 $F_a$，因此每个点都遇到一个属于 $\widehat a$ 不属于 $\widehat0$ 的扩张。于是 $\widehat a\Rightarrow\widehat0=\varnothing$，与链中 $\neg a=0$ 一致。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$F_p$ 是真滤子，因为包含指定点的性质对交封闭、向上闭且不含空集；两个下集的并含 $p$ 时至少一个含 $p$，故素。反过来，有限格上的素滤子有最小成员 $I_0$（取其中全部成员之交），它不是空集。若 $I_0$ 是两个严格更小下集的并，由素性有一个更小者也在滤子里，矛盾。故 $I_0$ 并不可约，只能是某个 $\downarrow p$，整个滤子恰是 $F_p$。
+
+有 $F_p\subseteq F_q$ 当且仅当 $q\le p$：充分性来自下集条件，必要性用 $I=\downarrow p$ 测试。因而谱是 $P$ 的反序，谱的上集恰对应 $P$ 的下集；$I$ 的像 $\widehat I=\{F_p:p\in I\}$ 就实现了相应上集，故满射。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+若 $a$ 有限，则 $\widehat a$ 是 $a$ 中各点所对应的点滤子的有限集合，不含 $F_\infty$。反之任何这样的有限集合都可这么得到。若 $a$ 余有限，则 $\widehat a$ 含 $F_\infty$，并含除有限多个外的全部点滤子；每个这种集合也由对应的余有限集给出。两类已经列全。例如 $\{F_\infty\}$ 不在其中，只含偶数对应点滤子且不含 $F_\infty$ 的上集也不在其中。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+令 $b=0$ 应用蕴涵表示。因为真滤子均不含 $0$，条件变为每个扩张 $F$ 的素滤子都不含 $a$，即不存在题设扩张。三元素链上取 $F_1=\{1\}$，它不含 $a$；而 $F_a=\{a,1\}$ 是它的一个含 $a$ 的扩张，故 $F_1$ 也不含 $\neg a$。未加入前件与已经断定其否定，是两件不同的事。
+
+</div>
+
+## 第 41 章　Priestley 谱的拓扑与开闭上集
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+若 $F\ne G$，可取一个只在其中一个滤子里的元素 $a$。$U_a$ 与 $\Sigma(A)\setminus U_a$ 是不交的开集，分别含接受 $a$ 与拒绝 $a$ 的那个滤子，因此给一对邻域。若 $F\nsubseteq G$，取 $a\in F\setminus G$，则 $U_a\times(\Sigma(A)\setminus U_a)$ 含 $(F,G)$。这个矩形中任一对 $(H,K)$ 都有 $a\in H\setminus K$，所以不可能 $H\subseteq K$，确与偏序关系不相交。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+谱为二点链 $F_1=\{1\}\subsetneq F_a=\{a,1\}$，且 $U_a=\{F_a\}$、$U_0=\varnothing$，所以 $\downarrow(U_a\setminus U_0)$ 为全谱。代数中 $a\Rightarrow0=0$，因为链中任何非零元素同 $a$ 求交仍非零。蕴涵公式给 $\Sigma(A)\setminus U_{a\Rightarrow0}=\Sigma(A)\setminus U_0=\Sigma(A)$，结果相同。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+$U_{\{n\}}=\{F_n\}$，所以每个普通点孤立。若基元 $U_a\setminus U_b$ 含 $F_\infty$，$a$ 必为余有限集，$b$ 为有限集；该基元含 $F_\infty$ 和 $a\setminus b$ 中的全部普通点，只漏掉有限多个普通点。逆向，给任何有限的遗漏点集 $S$，$U_{\mathbb N\setminus S}$ 就是含 $F_\infty$ 并只漏掉 $S$ 的邻域。因此题述恰为其开邻域。
+
+如果开闭集含 $F_\infty$，它包含除有限个以外的普通点，补为有限孤立点集，确实开闭；若它不含 $F_\infty$，其补必须是上述邻域，所以它只含有限多个普通点。这两种情形列出全部开闭集合。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+记 $e=(1,0),f=(0,1)$。$e\vee f=(1,1)$ 而 $e\wedge f=(0,0)$，所以素滤子必含恰好一个。若素滤子 $H$ 含 $e$，则 $(a,b)\in H$ 当且仅当 $(a,0)\in H$：前一方向与 $e$ 求交，反向用向上闭性。令 $G=\{a:(a,0)\in H\}$，直接用格运算检验它是 $A$ 的素滤子，且 $H$ 正是投影到 $A$ 后取 $G$ 的逆像。反过来任一 $A$ 的素滤子这样给含 $e$ 的一个素滤子。$f$ 的情形对称，对应 $B$ 的谱。
+
+两部分分别是 $U_e,U_f$，均开闭，跨两部分的滤子也不可能相互包含。在第一部分，$U_{(a,b)}$ 的切片对应 $A$ 谱的 $U_a$，故此对应保基本开集且为同胚；第二部分同理。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+若 $x\ne y$，反对称性保证 $x\nleq y$ 或 $y\nleq x$ 至少一个成立。相应的 Priestley 分离给含一个点不含另一个的开闭上集，故记录不可能相同。这个分离性质不要求任意开集向上闭；比如取二点链 $p<q$ 的离散拓扑，它是 Priestley 空间，开集 $\{p\}$ 却不是上集。开闭上集的补也必须作为开集考虑，补通常是下集。
+
+</div>
+
+## 第 42 章　Esakia 对偶与素滤子提升
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+有限离散空间紧且 Hausdorff，任何集合开闭。若 $x\nleq y$，主上集 $\uparrow x$ 含 $x$ 不含 $y$，所以满足 Priestley 分离；所有集合的向下闭包也开闭，故是 Esakia 空间。它的开闭上集就是所有上集，将顺序倒过来即为反序偏序的所有下集。「没有上方反例」也变成「没有下方反例」，故蕴涵公式恰转为有限下集的 $P\setminus\uparrow(I\setminus J)$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+设唯一的源点为 $x$ 且 $g(x)=p$。离散拓扑下自动连续，单点定义域也自动保序。但 $g(\uparrow x)=\{p\}$，不含 $\uparrow p$ 里的 $q$，故不能提升。由于两个目标点上方都有反例 $q\in U\setminus V$，$U\Rightarrow V=\varnothing$，其逆像为空。与此相对，$g^{-1}(U)=g^{-1}(V)=\varnothing$，源端的空集蕴涵空集等于全体 $\{x\}$。两者不同。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+设 $g:X\to Y$、$h:Y\to Z$。连续性与保序性在复合下保持，并且
+
+$$
+ (h\circ g)(\uparrow x)=h(g(\uparrow x))=h(\uparrow g(x))=\uparrow h(g(x)).
+$$
+
+也可逐步挑选原像：在 $h(g(x))$ 上方给一个指定点，先用 $h$ 的条件提升到 $g(x)$ 上方，再用 $g$ 的条件提升到 $x$ 上方。对 $Z$ 的开闭上集 $W$，$(h\circ g)^{-1}(W)=g^{-1}(h^{-1}(W))$，故拉回的复合方向相反，即 $(h\circ g)^*=g^*\circ h^*$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+若 $G=\pi^{-1}(H)$，则每个 $u\in F_0$ 的商像都是 $1$，必在素滤子 $H$ 中，所以 $F_0\subseteq G$。反过来，设 $G$ 含 $F_0$。若 $a\sim_{F_0}b$，取见证 $u\in F_0$ 使 $u\wedge a=u\wedge b$。从 $a\in G$ 可得 $u\wedge a\in G$，再由等式和向上闭性得 $b\in G$；反向同理。因此 $G$ 是整个商类的并，可定义 $H$ 为所有以某个 $G$ 元素为代表的商类，不依赖选择代表。
+
+$H$ 含顶、不含底，并对交封闭。要验向上闭，若 $[a]\in H$ 且 $[a]\le[b]$，则 $[a\wedge b]=[a]$，所以 $a\wedge b\in G$，进而 $b\in G$。若 $[a]\vee[b]\in H$，则 $a\vee b\in G$，素性迫使其中一者在 $G$，故 $H$ 为素滤子，且其逆像正是 $G$。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+商映射 $\pi$ 满射，两个不同的商素滤子必在某个商元素上有不同记录，该元素可选原代数代表，因此它们的逆像素滤子也不同。谱映射由一般构造连续，且定义域紧、值域 Hausdorff，所以它为到自己像的同胚。由上一题，这个像为
+
+$$
+ \{G:F_0\subseteq G\}=\bigcap_{u\in F_0}U_u,
+$$
+
+是闭上集。若 $F_0=\uparrow u$，滤子 $G$ 含 $F_0$ 当且仅当含 $u$，像就等于 $U_u$，它按谱拓扑的定义同时是开集与闭集。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**43.1** $x=1_0$ 位于低层、$y=0_1$ 位于高层，两个二元运算的目标都是指标并 $1$。先转运 $x$ 得 $1_1$，而 $y$ 保持 $0_1$；所以 $x\land y=0_1$、$x\lor y=1_1$。再算 $x\lor(x\land y)$ 时，第二个参数已经是 $0_1$，第一个仍从低层转运到 $1_1$，结果为 $1_1$。三次运算都在高层，且最后结果没有回到低层 $1_0$。这也从另一个吸收律看到变量虽可在纤维中被吸收，其所在指标却不会在和中消失。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**43.2** 结合律的两边变量集均为 $\{x,y,z\}$；交换律两边均为 $\{x,y\}$；幂等律 $x*x\approx x$ 均为 $\{x\}$。式 $x*(x*y)\approx x*y$ 两边也都用 $\{x,y\}$，虽 $x$ 的出现次数不同，仍是正则式。这四条在每层成立时，由定理 43.2 保留。格吸收律左侧用 $\{x,y\}$，右侧只用 $\{x\}$，不正则；若指标半格有多层，给 $y$ 更高的指标即使两边分属两层，吸收律必失败。若整个指标仅有一个点，原纤维的吸收当然仍成立，这不与多层的结论矛盾。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**43.3** 正则式由命题 43.1 在共同的目标层中直接使用原恒等式，故对任意系统保留。反过来，对非正则式取只出现在一边的变量 $x$，指标只用 $0<1$，每个 $A_i$ 只有一个元素 $a_i$。单点代数满足任何同签名恒等式，层间也有唯一同态。把 $x$ 赋为 $a_1$，其余变量赋为 $a_0$。含 $x$ 的那一项目标层为 $1$，取值 $a_1$；另一项因不含 $x$ 且无常元，目标层为 $0$，取值 $a_0$。两点不同，所以这是所有纤维都成立、和却不成立的反例，不需要任何复杂的纤维运算。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**43.4** 固定输入 $a_\ell\in A_{i_\ell}$ 及源目标层 $j=\bigvee_\ell i_\ell$。由 $\phi$ 保并，目标和中的计算层是 $\phi(j)=\bigvee_\ell\phi(i_\ell)$。在源中先算再取 $h$，得到
+$$
+h_j\bigl(f^{A_j}((p_{i_\ell j}(a_\ell))_{\ell=1}^r)\bigr)
+=f^{B_{\phi(j)}}((h_j p_{i_\ell j}(a_\ell))_{\ell=1}^r).
+$$
+这里由 $h_j$ 同态将其移入运算。逐槽代入 $h_jp_{i_\ell j}=q_{\phi(i_\ell),\phi(j)}h_{i_\ell}$，恰为先取 $h$ 再在目标和里计算 $f$ 的定义。所有输入与输出的纤维均已明确，因此即便 $\phi$ 合并不同指标，逐纤维映射也仍是同态。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**43.5** 指标投影 $\pi$ 对任意元素只取其唯一所在指标，故 $\pi(a)=\pi(b)$ 当且仅当二者在同一纤维。若两组输入逐槽同层，则由基本运算定义两组结果的层都是这些相同指标的并。所以核等价关系与每个运算都相容，成为同余。把每个纤维全识别为一点以后，商运算由输入各指标作并，正得到指标半格上对应的同签名代数。因所有纤维非空，$\pi$ 满射；若全为单点，$\pi$ 也单射，因而为该同签名代数的同构。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**44.1** 若 $a\cdot b=a\vee b$，P1–P3 来自半格律。$a\sim b$ 要求 $a\vee b=a$ 且 $a\vee b=b$，所以只可能 $a=b$；各纤维是单点，指标半格同构于原半格。若探针为左投影，所有乘积都返回第一个元素，故 P1–P3 同样成立，但是对任意 $a,b$ 都有 $a\cdot b=a$ 及 $b\cdot a=b$，所以等价关系为全集上的普遍关系，只有一个纤维，商半格是单点。这两个极端说明不是幂等性本身决定了纤维，决定性条件是一对有向探针比较同时不动。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**44.2** 用结合律拆除括号，P3 在首因子固定为 $b$ 时允许交换后面的 $a,b'$。故 $(b\cdot a)\cdot(b'\cdot a')=b\cdot b'\cdot a\cdot a'=b\cdot a$，其中依次用了 $b\cdot b'=b$ 及 $a\cdot a'=a$。反过来 $(b'\cdot a')\cdot(b\cdot a)=b'\cdot b\cdot a'\cdot a=b'\cdot a'$，使用反向的两条同层等式。于是两结果互相探测都不变，正是等价关系。这里每次交换的两个因子都位于第一个固定因子之后；不能由这些式子推出 $b\cdot a=a\cdot b$ 的原代数交换律。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**44.3** $a=1_0$ 在低层，$b=0_1,b'=1_1$ 都在高层；无论第二元素在高层取哪一个，它与低层的指标并均为 $1$。故 $a\cdot b=a\cdot b'=p_{01}(1_0)=1_1$。若以 $b$ 为被转运的首元素，则指标并仍为高层，但 $b$ 本来就在那里，所以 $b\cdot a=p_{11}(0_1)=0_1$。两结果不同，并没有违反 P3：P3 只允许之后的指标指定次序交换，而首元素正是探针需要保留的值。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**44.4** 最大值在二点链上幂等、结合且交换，故 P1、P2、P3 都成立。对于一元 $f(x)=1$，P4 左侧是 $f(a)\cdot b=\max(1,b)=1$，右侧也是 $f(a\cdot b)=1$，故成立。但 P5 要求 $b\cdot f(a)=b\cdot a$，取 $a=b=0$，左为 $1$、右为 $0$，不相等。由命题 44.1，最大值探针的纤维是两个单点；其中 $\{0\}$ 不对一元 $f$ 封闭。故 P1–P4 已够恢复一个指标半格，却不足以保证各指标的纤维是原签名中的子代数，Płonka 分解所需的下一步在此失败。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**44.5** 项 $t(x,y)=x\land(x\lor y)$ 的语法实际使用了两个变量，虽每个格纤维都有吸收律 $t(x,y)\approx x$。对 $a\in A_i,b\in A_j$，命题 43.1 将两者送入 $A_{i\vee j}$，其中应用吸收律，结果为 $p_{i,i\vee j}(a)$。这恰是正文标准探针，因此满足 P1–P5，恢复出的纤维也正好是原来的纤维。固定 $i\le j$ 并任选 $b\in A_j$，恢复转运的值为 $a\cdot b=p_{i,i\vee j}(a)=p_{ij}(a)$，逐个元素相等。不只是恢复到正确指标，也恢复了正确的目标层元素。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1** 左边 $(x*y)*(z*w)=(x+y+z+w)/4$，右边 $(x*z)*(y*w)=(x+z+y+w)/4$，由有理数加法可交换，两边相同。结合律却失败：$(0*0)*2=0*2=1$，而 $0*(0*2)=0*1=1/2$。若有单位元 $e$，从 $x*e=x$ 得 $(x+e)/2=x$，即 $e=x$ 对所有有理数 $x$ 均成立，显然矛盾。所以平均运算拥有矩阵交换性质，却因缺统一单位元而不受定理 45.3 的交换结合结论约束。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2** 交换条件 $h(g(x))=g(h(x))$ 就是 $h(x+1)=h(x)+1$ 对所有整数 $x$ 成立。置 $c=h(0)$，对非负整数归纳得到 $h(x)=x+c$；把同一等式改写为 $h(x)=h(x+1)-1$，再向负数方向递推，得到全部整数上的同一公式。反过来任意固定整数 $c$ 的平移显然满足交换条件。对 $h(x)=2x$ 则 $h(g(x))=2x+2$，$g(h(x))=2x+1$，两者处处不同，故不属于这个一元中心化族。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3** 与加法交换等价于 $g:A\times A\to A$ 为交换群的同态。因为 $(x,y)=(x,0)+(0,y)$，所以 $g(x,y)=g(x,0)+g(0,y)$。令 $u(x)=g(x,0)$、$v(y)=g(0,y)$，由群同态限制到两坐标子群知 $u,v$ 均为同态。反向取任何两个同态之和，直接用它们可加性与原群交换律可见 $g$ 对乘积群的加法保持，故与加法交换。唯一性也直接来自将一个坐标置零：两个同态在零处均取零，因此任一个这种表示都必须有 $u(x)=g(x,0),v(y)=g(0,y)$。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4** 对 $\min$ 的中项式，两边都取四个输入的最小值；对 $\max$ 则都取最大值，故各自满足。取输入表 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$。先按行取最大值得 $1,1$，再取最小值得一；先按列取最小值得 $0,0$，再取最大值得零。因此 $\min\not\perp\max$。推论 45.2 要求每两个基本运算都交换，包括相异基本运算之间的矩阵关系；这里虽分别自交换，跨运算条件却失败，不能推出共同生成的项克隆为 entropic。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5** $(x*y)*(z*w)=x*z=x$，右边 $(x*z)*(y*w)=x*y=x$，故中项律成立。若有左单位元 $e$，则 $e*x=e$ 按定义，而单位元要求该值为 $x$ 对所有 $x$ 成立，这仅在单元素集合可能。左除方程 $a*x=b$ 的左端总为 $a$，故 $b\ne a$ 时无解，$b=a$ 时每个 $x$ 都是解而不唯一。它甚至不满足交换律，因为不同 $x,y$ 给 $x*y=x\ne y=y*x$。所以丢掉单位元假设确实可以让中项运算不再具有交换幺半群结构。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1** 方程 $x*y=z$ 等价于 $2x+3y+1=z$。已知 $y,z$ 时，因二的模五逆为三，唯一 $x=3(z-3y-1)$；已知 $x,z$ 时三的逆为二，唯一 $y=2(z-2x-1)$。所以是拟群。乘二和乘三是加法群的可逆自同构且彼此交换，按定理 46.1 满足中项律；也可直接展开两边，常量及中间系数分别一致。若有两侧单位元 $e$，则需 $2e+3x+1=x$ 对所有 $x$ 成立。分别令 $x=0,1$，相减得 $3=1$ 模五，矛盾。故原拟群没有两侧单位元。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2** 因原运算是算术平均，$a*b=0*0=0$，且 $\alpha(x)=x*0=x/2,\ \beta(y)=0*y=y/2$。两逆均为乘二。因此按构造的新运算为 $\alpha^{-1}(x)*\beta^{-1}(y)=(2x+2y)/2=x+y$，恰是通常的有理数加法。归一化时 $\alpha(0)=\beta(0)=0$，所以 $\varphi(x)=x/2,\ \psi(x)=x/2,\ c_0=0$。两自同构相等，自然交换，恢复原运算正是把两输入分别除以二再相加。新交换群结构有零单位元，与原平均运算没有共同单位元的结论不冲突。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3** 由表示公式，$x*x=\varphi(x)+\psi(x)+c_0$。若对所有 $x$ 都等于 $x$，先令 $x=0$ 得 $0=0+0+c_0$，故 $c_0=0$；再对任意 $x$ 消去该常量，得到 $\varphi(x)+\psi(x)=x$。反过来这两项等式代回仿射公式立即给 $x*x=x$。这将原拟群的幂等律转成交换群上两个自同构的逐点和等于恒等。它不表示两自同构各自等于恒等，例如有理数上的两个除以二之和就恰为恒等。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4** 展开结合律的两边：
+$$
+\begin{aligned}
+(x*y)*z&=\varphi^2(x)+\varphi\psi(y)+\varphi(c_0)+\psi(z)+c_0,\\
+x*(y*z)&=\varphi(x)+\psi\varphi(y)+\psi^2(z)+\psi(c_0)+c_0.
+\end{aligned}
+$$
+若恒等，固定 $y=z=0$ 并把一般 $x$ 的等式减去 $x=0$ 的等式，得 $\varphi^2(x)=\varphi(x)$，由自同构的逆知 $\varphi=\mathrm{id}$。同理固定 $x=y=0$ 再比较 $z$ 与零得 $\psi=\mathrm{id}$。反向若两者恒等，则 $x*y=x+y+c_0$，两种结合方式均为 $x+y+z+2c_0$，故结合。取 $e=-c_0$，则 $x*e=e*x=x$，即原运算单位元。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5** 两个线性变换均可逆（各自平方就是恒等），故对固定输入和输出可以使用另一变换的逆，唯一恢复另一输入，确为拟群。两者不交换：取 $v=(1,0)$，有 $\varphi\psi(v)=(0,1)$，而 $\psi\varphi(v)=(1,1)$。对中项律取四个输入 $x=z=w=0,y=v$。左边 $(x*y)*(z*w)=\varphi\psi(v)=(0,1)$，因为原常量为零；右边 $(x*z)*(y*w)=\psi\varphi(v)=(1,1)$。左右不同，所以单有交换群上的两个可逆线性变换还不足以保证中项律，必须有它们彼此交换这一额外条件。
+
+</div>

@@ -154,6 +154,246 @@
       "title": "第二十八章　可定义函数为什么只能有限次折返"
     },
     {
+      "id": "strong-minimality-uniform-finiteness-and-exchange",
+      "file": "29_strong_minimality_uniform_finiteness_and_exchange.md",
+      "title": "第二十九章　有限或余有限怎样逼出代数闭包的交换律"
+    },
+    {
+      "id": "strongly-minimal-bases-and-uncountable-categoricity",
+      "file": "30_strongly_minimal_bases_and_uncountable_categoricity.md",
+      "title": "第三十章　给定一组基，什么时候就认出了整个模型"
+    },
+    {
+      "id": "modular-pregeometries-and-affine-localization",
+      "file": "31_modular_pregeometries_and_affine_localization.md",
+      "title": "第三十一章　命名一个原点以后，平行线丢掉的维数回来了吗"
+    },
+    {
+      "id": "field-geometry-and-line-incidence-defect",
+      "file": "32_field_geometry_and_line_incidence_defect.md",
+      "title": "第三十二章　一条直线和它的一般点为何少算出一维"
+    },
+    {
+      "id": "morley-rank-and-degree-of-constructible-sets",
+      "file": "33_morley_rank_and_degree_of_constructible_sets.md",
+      "title": "第三十三章　构造集能被无限细分几次"
+    },
+    {
+      "id": "generic-types-and-failures-of-definable-choice",
+      "file": "34_generic_types_and_failures_of_definable_choice.md",
+      "title": "第三十四章　泛型落在哪一片，为什么不能从每对根里挑一个"
+    },
+    {
+      "id": "finite-equivalence-towers-types-and-morley-rank",
+      "file": "35_finite_equivalence_towers_types_and_morley_rank.md",
+      "title": "第三十五章　等价类套上几层，秩就多出几层"
+    },
+    {
+      "id": "infinite-equivalence-towers-stability-spectrum-and-dividing",
+      "file": "36_infinite_equivalence_towers_stability_spectrum_and_dividing.md",
+      "title": "第三十六章　每层都有限可看，为什么仍有太多完整类型"
+    },
+    {
+      "id": "finite-satisfiability-and-external-trace-ultrafilters",
+      "file": "37_finite_satisfiability_and_external_trace_ultrafilters.md",
+      "title": "第三十七章　全局类型怎样把有限见证留在旧模型里"
+    },
+    {
+      "id": "invariant-type-products-morley-sequences-and-cut-order",
+      "file": "38_invariant_type_products_morley_sequences_and_cut_order.md",
+      "title": "第三十八章　不变类型的乘积有顺序，Morley 序列也记得这个顺序"
+    },
+    {
+      "id": "stable-formula-types-and-finite-boolean-definitions",
+      "file": "39_stable_formula_types_and_finite_boolean_definitions.md",
+      "title": "第三十九章　不会无限排成阶梯的公式，为什么能用有限样本定义类型"
+    },
+    {
+      "id": "order-property-cuts-and-the-stability-cardinal-criterion",
+      "file": "40_order_property_cuts_and_the_stability_cardinal_criterion.md",
+      "title": "第四十章　从有限序表到超过模型大小的类型：切口的作用"
+    },
+    {
+      "id": "finite-ef-games-and-exact-linear-order-thresholds",
+      "file": "41_finite_ef_games_and_exact_linear_order_thresholds.md",
+      "title": "第四十一章　有限线序的长短，多少轮才追得出来"
+    },
+    {
+      "id": "bounded-degree-hanf-locality-and-graph-connectivity",
+      "file": "42_bounded_degree_hanf_locality_and_graph_connectivity.md",
+      "title": "第四十二章　数清每种邻域，为何仍不知道整张图是否连通"
+    },
+    {
+      "id": "finite-relational-homomorphisms-cores-and-conjunctive-sentences",
+      "file": "43_finite_relational_homomorphisms_cores_and_conjunctive_sentences.md",
+      "title": "第四十三章　只保留正关系时，有限结构可以缩到多小"
+    },
+    {
+      "id": "tree-decomposition-tables-and-finite-constraint-gluing",
+      "file": "44_tree_decomposition_tables_and_finite_constraint_gluing.md",
+      "title": "第四十四章　小袋里的局部见证，什么时候可以拼成一个全局赋值"
+    },
+    {
+      "id": "existential-pebble-games-and-local-consistency",
+      "file": "45_existential_pebble_games_and_local_consistency.md",
+      "title": "第四十五章　手上只留几枚卵石，能检验多少个同态条件"
+    },
+    {
+      "id": "bounded-width-homomorphism-obstructions",
+      "file": "46_bounded_width_homomorphism_obstructions.md",
+      "title": "第四十六章　卵石博弈失败时，怎样交出一份低树宽反证"
+    },
+    {
+      "id": "homomorphism-counts-and-finite-reconstruction",
+      "file": "47_homomorphism_counts_and_finite_reconstruction.md",
+      "title": "第四十七章　只问有多少个同态，何时足以重建整个有限结构"
+    },
+    {
+      "id": "modular-hom-counts-and-prime-reductions",
+      "file": "48_modular_hom_counts_and_prime_reductions.md",
+      "title": "第四十八章　把同态数只按素数取余，还能认出哪个结构"
+    },
+    {
+      "id": "color-refinement-and-two-variable-counting",
+      "file": "49_color_refinement_and_two_variable_counting.md",
+      "title": "第四十九章　两个变量能数邻居，却未必能数出一个三角形"
+    },
+    {
+      "id": "fractional-graph-isomorphisms-and-tree-hom-counts",
+      "file": "50_fractional_graph_isomorphisms_and_tree_hom_counts.md",
+      "title": "第五十章　树试验和一张分数矩阵，为什么看见同一套颜色"
+    },
+    {
+      "id": "metric-ultraproducts-and-continuous-los",
+      "file": "51_metric_ultraproducts_and_continuous_los.md",
+      "title": "第五十一章　当公式可以取小数，超积里怎样读出它的值"
+    },
+    {
+      "id": "metric-completeness-and-approximate-compactness",
+      "file": "52_metric_completeness_and_approximate_compactness.md",
+      "title": "第五十二章　每条要求都能逼近，怎样让它们在同一模型里精确成立"
+    },
+    {
+      "id": "definable-quotients-and-canonical-parameters",
+      "file": "53_definable_quotients_and_canonical_parameters.md",
+      "title": "第五十三章　参数换了，为什么它描述的对象没有换"
+    },
+    {
+      "id": "dense-orders-minimal-supports-and-tagged-codes",
+      "file": "54_dense_orders_minimal_supports_and_tagged_codes.md",
+      "title": "第五十四章　稠密线序里，哪些参数真的非留不可"
+    },
+    {
+      "id": "random-graph-extension-cells-and-indivisibility",
+      "file": "55_random_graph_extension_cells_and_indivisibility.md",
+      "title": "第五十五章　给随机图的顶点涂上有限种颜色，会不会毁掉所有副本"
+    },
+    {
+      "id": "henson-cells-and-clique-budget",
+      "file": "56_henson_cells_and_clique_budget.md",
+      "title": "第五十六章　固定共同邻居以后，Henson 图里还剩多少团空间"
+    },
+    {
+      "id": "graph-valuations-and-partial-automorphism-extension",
+      "file": "57_graph_valuations_and_partial_automorphism_extension.md",
+      "title": "第五十七章　有限图的局部对称，怎样放进一张仍然有限的图"
+    },
+    {
+      "id": "coherent-graph-lifts-and-locally-finite-symmetries",
+      "file": "58_coherent_graph_lifts_and_locally_finite_symmetries.md",
+      "title": "第五十八章　局部对称的延拓，能不能和复合走同一条路"
+    },
+    {
+      "id": "atomless-boolean-algebras-and-cell-splitting",
+      "file": "59_atomless_boolean_algebras_and_cell_splitting.md",
+      "title": "第五十九章　无原子布尔代数里，存在量词只问每块能不能切"
+    },
+    {
+      "id": "atomic-boolean-algebras-and-threshold-elimination",
+      "file": "60_atomic_boolean_algebras_and_threshold_elimination.md",
+      "title": "第六十章　原子不能分，但有限阈值仍能决定怎样分"
+    },
+    {
+      "id": "vector-spaces-quantifier-elimination",
+      "file": "61_vector_spaces_quantifier_elimination.md",
+      "title": "第六十一章　一个被量化的向量，能被几条线性式卡住"
+    },
+    {
+      "id": "vector-spaces-scalar-sort-and-dimension",
+      "file": "62_vector_spaces_scalar_sort_and_dimension.md",
+      "title": "第六十二章　为什么能算线性组合，却未必能说“线性无关”"
+    },
+    {
+      "id": "presburger-quantifier-elimination-and-residue-tests",
+      "file": "63_presburger_quantifier_elimination_and_residue_tests.md",
+      "title": "第六十三章　只剩加法时，怎样把一个整数存在量词化成有限余数测试"
+    },
+    {
+      "id": "presburger-periodic-sets-and-affine-functions",
+      "file": "64_presburger_periodic_sets_and_affine_functions.md",
+      "title": "第六十四章　只用整数加法，为什么远处只剩余数和直线"
+    },
+    {
+      "id": "ehrenfeucht-one-cut-three-countable-models",
+      "file": "65_ehrenfeucht_one_cut_three_countable_models.md",
+      "title": "第六十五章　一列常量没有说尽的上方，还能添进几种模型"
+    },
+    {
+      "id": "two-sided-named-cuts-and-six-countable-models",
+      "file": "66_two_sided_named_cuts_and_six_countable_models.md",
+      "title": "第六十六章　两边都在逼近，一个中间带能给出六种可数模型"
+    },
+    {
+      "id": "generic-partial-order-and-free-amalgamation",
+      "file": "67_generic_partial_order_and_free_amalgamation.md",
+      "title": "第六十七章　把两个有限偏序接起来，只添哪些被迫的比较"
+    },
+    {
+      "id": "generic-partial-order-types-and-quantifier-elimination",
+      "file": "68_generic_partial_order_types_and_quantifier_elimination.md",
+      "title": "第六十八章　只写完有限比较表，就能决定泛型偏序的公式"
+    },
+    {
+      "id": "generic-multi-orders-and-independent-cut-extensions",
+      "file": "69_generic_multi_orders_and_independent_cut_extensions.md",
+      "title": "第六十九章　一个新点能不能同时落在几套线序的不同间隙"
+    },
+    {
+      "id": "multi-order-type-counts-and-vc-trace-bounds",
+      "file": "70_multi_order_type_counts_and_vc_trace_bounds.md",
+      "title": "第七十章　间隙有多少种，不等于能把样本任意分成多少种"
+    },
+    {
+      "id": "rational-metric-amalgamation-and-urysohn-extensions",
+      "file": "71_rational_metric_amalgamation_and_urysohn_extensions.md",
+      "title": "第七十一章　有限张距离表如何拼成一间容得下所有有理距离的空间"
+    },
+    {
+      "id": "real-distance-extensions-and-urysohn-completion",
+      "file": "72_real_distance_extensions_and_urysohn_completion.md",
+      "title": "第七十二章　有理距离逐渐精确，为什么完备化能容纳任意实值要求"
+    },
+    {
+      "id": "paired-metric-amalgamation-and-orbit-distance",
+      "file": "73_paired_metric_amalgamation_and_orbit_distance.md",
+      "title": "第七十三章　两张距离表差一点，能否让对应的点全部只移动一点"
+    },
+    {
+      "id": "bounded-urysohn-sphere-and-quantifier-elimination",
+      "file": "74_bounded_urysohn_sphere_and_quantifier_elimination.md",
+      "title": "第七十四章　当所有距离都限制在一以内，公式还能依赖超出距离表的信息吗"
+    },
+    {
+      "id": "rational-probability-algebras-and-linear-elimination",
+      "file": "75_rational_probability_algebras_and_linear_elimination.md",
+      "title": "第七十五章　带有有理测度的布尔代数：把存在量词变成有限线性约束"
+    },
+    {
+      "id": "completed-probability-algebras-and-partition-orbits",
+      "file": "76_completed_probability_algebras_and_partition_orbits.md",
+      "title": "第七十六章　从有理切分到完备概率代数：有限分割的精确轨道距离"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

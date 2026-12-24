@@ -975,3 +975,463 @@ $$
 实数 $w>0$ 时由 $u=wy^4$ 得，双方在右半平面全纯，故同式延拓，分支在正实轴取正。取 $w=1-it$，有 $w^{-1/4}=e^{i\pi/8}t^{-1/4}(1+O(t^{-1}))$。乘 $\int b(x)\,dx$ 后首项系数为 $\Gamma(1/4)e^{i\pi/8}\int b/2$，非零。余维仍是一，但真正平衡的法向距离现在是 $t^{-1/4}$ 而不是 $t^{-1/2}$。
 
 </div>
+
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1** 核关于零为偶函数。因而 $J_\sigma(z)=G_\sigma/2+\int_0^z e^{i\sigma u^2/2}\,du$，加上反号参数正好消掉两个有向积分。将有限截断积分取共轭再令截断远端趋于无穷，得 $J_{-1}(z)=\overline{J_1(z)}$。两参数之差是 $\int_w^z e^{i\sigma u^2/2}\,du$，绝对值至多 $|z-w|$，无需限制在一个有界窗内。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2** 在 (18.4) 取 $s=0$，Fresnel 首项乘 $a(0)=0$，第二项是 $-a'(0)/(i\sigma\lambda)$。因此 $\lambda I_\sigma(\lambda,0)\to i\sigma a'(0)$。这个极限非零，所以若只留下按 $\lambda^{-1/2}$ 的零首项，则误差确有 $\lambda^{-1}$ 级，不可能被 $O(\lambda^{-3/2})$ 吸收。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3** 置 $v=x^2/2$，$dv=x\,dx$。原式为
+$$
+ \int_0^\infty e^{-(1-i\sigma\lambda)v}\,dv
+   =(1-i\sigma\lambda)^{-1}
+   =i\sigma\lambda^{-1}+O(\lambda^{-2}).
+$$
+该例的 $a'(0)=1$，所以精确计算给出的相位与端点项的系数一致。这是单独求得的绝对收敛积分，并未将定理扩展到任意非紧支撑振幅。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4** 记 $W=e^{i\sigma\lambda(x-s)^2/2}$。由 $W'=i\sigma\lambda(x-s)W$，
+$$
+ I_\sigma(\lambda,s)=
+ \frac{a(0)W(0)}{i\sigma\lambda s}
+ -\frac1{i\sigma\lambda}\int_0^\infty W(x)\left(\frac{a(x)}{x-s}\right)'dx.
+$$
+因为 $s<0$ 固定，$x-s\ge |s|$，商的导数光滑紧支撑；对剩下积分再次分部，新的端点项及积分都是 $O_s(\lambda^{-1})$，外面已有一个 $\lambda^{-1}$。因此总余项为 $O_s(\lambda^{-2})$。这里的常数由 $1/|s|$ 的幂控制，靠近端点会变坏；它不能替代同时处理 $s=0$ 的一致估计。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5** 写 $x=c+y$，得到原来的半轴模型，振幅 $a_c(y)=a(c+y)$、驻点参数 $s-c=z/\sqrt\lambda$。应用 (18.5) 得
+$$
+ \lambda^{-1/2}a(c)J_\sigma(z)
+ +\lambda^{-1}a'(c)\left[zJ_\sigma(z)-\frac{e^{i\sigma z^2/2}}{i\sigma}\right]
+ +O_{a,M}(\lambda^{-3/2}),
+$$
+其中余项还允许依赖 $c$ 所在的固定紧区间。平移不增加振幅导数的上确界，且这一族 $a_c$ 的支撑具有同一个有界包络；定理证明中的同一截断窗和同一批上界因此可对全族采用。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1** 当 $p=-3,q=0$，三次式为 $x(x^2-3)$，根为 $0,\pm\sqrt3$，对应 $\phi''=3x^2-3$ 的值分别是 $-3,6,6$。当 $q=2$，分解为 $(x-1)^2(x+2)$，二重根 $1$ 处为零，单根 $-2$ 处是 $9$。当 $q=3$，局部极大、极小分别为 $5,1$，均为正；故只有左段的一个实根，且为单根。任意双根位置 $w$ 满足 (19.2)，而 $\phi'''(w)=6w$，等于零只能使 $w=0$，于是 $p=q=0$ 是三重根情形。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2** 被积函数恰是 $i^{-1}(e^{iu^4/4})'$，所以截到 $L$ 得
+$$
+ \int_0^L u^3e^{iu^4/4}\,du=\frac{e^{iL^4/4}-1}{i}.
+$$
+取 $L=(8\pi n)^{1/4}$ 和 $L=(8\pi n+4\pi)^{1/4}$，分别得到零和 $2i$。故正半轴无反常极限。对称窗上振幅是奇的、相位核是偶的，积分恒零，那是两端同步抵消，不是每端有极限。引理 19.1 断言的是更强的分别收敛。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3** 变换 $u\mapsto-u$ 将相位的线性参数变号，振幅多出 $(-1)^k$；由于两半轴各自收敛，这个替换在全线反常积分合法。于是 $M_1(X,0)=0$。当 $h(0)=0$ 且 $Y=0$，(19.5) 的两项都消掉，只剩在 $X$ 有界时的一致 $O(\lambda^{-3/4})$。若 $h$ 为奇函数且 $q=0$，则原式有偶相位核和奇的紧支撑振幅，积分对任意 $\lambda,p$ 都恒等于零。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4** 正半轴置 $v=u^4/4$，因子 $u^2du$ 变成 $4^{-1/4}v^{-1/4}dv$。先乘阻尼 $e^{-\eta v}$，得到 $4^{-1/4}\Gamma(3/4)(\eta-i)^{-3/4}$。分部积分时的端点项按 $R^{-1/4}$ 衰减，导数绝对值为常数乘 $v^{-5/4}$，故去阻尼合法。两半轴相同，得
+$$
+ M_2(0,0)=\sqrt2\,\Gamma(3/4)e^{3i\pi/8}.
+$$
+因此 $\partial_X\mathcal P(0,0)=(i/2)\sqrt2\,\Gamma(3/4)e^{3i\pi/8}$，而 $\partial_Y^2\mathcal P(0,0)=-\sqrt2\,\Gamma(3/4)e^{3i\pi/8}$，两者恰相差乘子 $2i$。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5** 加上 $\eta$ 只为相位增加 $\eta(w+v)$，减去新常数后为 $w v^3+v^4/4+\eta v$。令三次相位在乘 $\lambda$ 后为一的量级，得 $|v|\asymp(\lambda|w|)^{-1/3}$；在同一宽度上线性项要求 $|\eta|\asymp \lambda^{-2/3}|w|^{1/3}$。四次项的量级是 $\lambda^{-1/3}|w|^{-4/3}$，当 $|w|\asymp\lambda^{-1/4}$ 才达到一。此时 $|p|=3|w|^2\asymp\lambda^{-1/2}$，$|q|=2|w|^3\asymp\lambda^{-3/4}$，连同所算的 $|\eta|\asymp\lambda^{-3/4}$ 一起给出尖点窗口。尺度比较说明该保留哪些项，不代替定理中的尾部误差估计。
+
+</div>
+
+## 第二十章　Weyl 中点核与 Wigner 协变
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1** 乘积 $h_0(q+v/2)h_0(q-v/2)=\pi^{-1/2}e^{-q^2-v^2/4}$，所以
+$$
+ W(h_0,h_0)(q,\xi)=2e^{-q^2-\xi^2}.
+$$
+由 $\int e^{-\xi^2}\,\mathrm d\xi=\sqrt{\pi}$，对频率积分并除 $2\pi$ 得 $\pi^{-1/2}e^{-q^2}=|h_0(q)|^2$，单位质量也与 $\|h_0\|_2=1$ 相符。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2** 在 $(q,\xi)=(0,0)$，实奇性给 $f(v/2)\overline{f(-v/2)}=-|f(v/2)|^2$，因此积分为 $-2\|f\|_2^2<0$。但 (20.4) 的两个边缘仍分别为 $|f(q)|^2$ 与 $|(\mathcal F f)(\xi)|^2$，均非负。这是负值与两个正确的物理边缘可以同时成立的例子。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3** 矩阵分别为
+$$
+ S_b D_s=\begin{pmatrix}s&0\\bs&s^{-1}\end{pmatrix},\qquad
+ D_s S_b=\begin{pmatrix}s&0\\b/s&s^{-1}\end{pmatrix}.
+$$
+相同当且仅当 $b=0$ 或 $s=1$（因 $s>0$）。函数上，两个算子共有 $s^{-1/2}f(x/s)$，其前面的相位分别是 $e^{ibx^2/2}$ 与 $e^{ibx^2/(2s^2)}$；只有同样条件才能对所有 $x$ 一致。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4** 核为 $h(x)\overline{g(y)}$。令 $x=q+v/2,y=q-v/2$，Fourier 反演把 (20.1) 对应的符号写为
+$$
+ a(q,\xi)=\int e^{-iv\xi}h(q+v/2)\overline{g(q-v/2)}\,\mathrm dv
+          =W(h,g)(q,\xi).
+$$
+直接从核得 $\|T\|_{\mathrm{HS}}=\|h\|_2\|g\|_2$；由 (20.4) 对 $a$ 算得的符号范数为 $\sqrt{2\pi}\|h\|_2\|g\|_2$，正好满足同一归一化。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5** 两份位置整体减去 $b$，相位相减后乘 $e^{i\eta v}$，故 $W(Uf,Ug)(q,\xi)=W(f,g)(q-b,\xi-\eta)$。由 (20.3) 换变量，得到
+$$
+ U^*\operatorname{Op}^{w}(a)U=\operatorname{Op}^{w}(a(q+b,\xi+\eta)).
+$$
+它保相空间面积，但除 $b=\eta=0$ 外不固定原点，是仿射平移而非线性映射。
+
+</div>
+
+## 第二十一章　振子 Mehler 核与精确 Egorov
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1** 取 $t=\pi/2$ 时 $\sin t=1,\cos t=0$，(21.2) 的核为 $e^{-i\pi/4}(2\pi)^{-1/2}e^{-ixy}$，所以 $U(\pi/2)=e^{-i\pi/4}\mathcal F$。Fourier 变换四次等于 $I$，前因子四次为 $e^{-i\pi}=-1$，所以四次复合为 $-I$，八次为 $I$。不是变换的核把波形翻错了，而是波函数留下了相空间不记录的相位。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2** 对习题 20.1 的高斯做缩放，或直接积分，得 $W(f_\kappa,f_\kappa)=2e^{-\kappa x^2-\xi^2/\kappa}$。它除以 $2\pi$ 是均值零的二维高斯密度，位置和频率的方差为 $1/(2\kappa)$ 与 $\kappa/2$，交叉矩为零。旋转后位置等于旧坐标 $x\cos t+\xi\sin t$，故由 Wigner 的位置边缘，
+$$
+ \int x^2|U(t)f_\kappa(x)|^2\,\mathrm dx
+    =\frac{\cos^2 t}{2\kappa}+\frac{\kappa\sin^2 t}{2}.
+$$
+$\kappa=1$ 时原来的相空间高斯是圆对称的，旋转不改变它，二阶矩恒为 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3** 由 (20.2) 或习题 20.5，原图是 $2e^{-(x-b)^2-(\xi-\eta)^2}$。式 (21.5) 令其中心转到
+$$
+ R_t(b,\eta)=(b\cos t+\eta\sin t,-b\sin t+\eta\cos t).
+$$
+它的等值线原本是圆，所以形状和幅值都不变。对任意实常数 $\gamma$，将输出乘 $e^{i\gamma}$ 后两份波函数的相位相消，Wigner 图完全一样，因而中心与形状不能给出整体相位。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4** 由习题 21.1，左边等于 $\mathcal F^{-1}\varphi(X)\mathcal F$，因为两个常相位互相抵消。这恰是乘频率函数的 Fourier 乘子：
+$$
+ \varphi(D)f=\mathcal F^{-1}\bigl(\varphi(\xi)(\mathcal F f)(\xi)\bigr).
+$$
+在这里 $\varphi$ 有界，所以两边都是 $L^2$ 上有界算子。推导没有假设与 $\xi$ 无关的 $\varphi(x)$ 在整个相空间快速递减。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5** 令 $f_n=\langle f,h_n\rangle$，由 (21.1) 两个时刻输出的差的平方范数为
+$$
+ \sum_{n\ge0}|e^{-it(n+1/2)}-e^{-i\pi(n+1/2)}|^2|f_n|^2.
+$$
+每个固定项趋零，全部由 $4|f_n|^2$ 这个可和序列控制，故差趋零。又 $e^{-i\pi(n+1/2)}=e^{-i\pi/2}(-1)^n$；Hermite 函数在反射下恰乘 $(-1)^n$，因此极限为 $e^{-i\pi/2}f(-x)$。整个结论用的是 $L^2$ 强极限，不是把奇异点逐点代入核。
+
+</div>
+
+## 第二十二章
+
+[返回本章](22_husimi_positivity_and_semiclassical_measures.md)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1** 两个高斯位置中心分别为 $q_0,q$。配对里组合二次距离后，以 $(q+q_0)/2$ 为新中心，得到位置因子 $e^{-|q-q_0|^2/(4h)}$。在这个中心处的 Fourier 相位频率为 $(p_0-p)/h$，归一化高斯积分的模再给出 $e^{-|p-p_0|^2/(4h)}$。剩余相位模为一。因此
+$$
+ |\langle\phi_{z_0}^h,\phi_z^h\rangle|^2=e^{-|z-z_0|^2/(2h)} .
+$$
+乘以 $(2\pi h)^{-d}$ 后正好是 $2d$ 维正态密度，均值 $z_0$，协方差矩阵 $h I_{2d}$。换成 $z=z_0+\sqrt h\,Z$，其中 $Z$ 服从标准高斯，给出对所有有界连续测试的收敛，所以弱极限是 $\delta_{z_0}$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2** 对任意 $R>0$，当 $|z_h|>R$ 时，上题的高斯表示给出
+$$
+ \mu_h^{u_h}(\{|z|\le R\})\le
+ \mathbb P\!\left(|Z|\ge (|z_h|-R)/\sqrt h\right)\longrightarrow 0 .
+$$
+若 $a$ 是 Schwartz 函数，可先选大 $R$ 使球外 $|a|$ 任意小，再用球内质量趋零，得到 $\int a\,d\mu_h^{u_h}\to0$。Weyl 测试的差额是 $O(h)$，故也是零。每个测度总质量仍为一，只是不给任何固定紧集留下质量；常数函数 $1$ 不在 $C_0(\mathbb R^{2d})$，局部测试收敛并不隐含总质量收敛。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3** 由题 22.1，两原波包配对的模是 $e^{-|z_1-z_2|^2/(4h)}$，故归一化分母的平方趋于 $|\alpha|^2+|\beta|^2>0$。Husimi 展开中的对角两项分别收敛到 $|\alpha|^2\delta_{z_1}$、$|\beta|^2\delta_{z_2}$。对交叉测度，以题 22.1 的模界估计其全变差：
+$$
+\begin{aligned}
+ &2|\alpha\beta|(2\pi h)^{-d}
+ \int e^{-(|z-z_1|^2+|z-z_2|^2)/(4h)}\,dz\\
+ &\qquad\qquad =2|\alpha\beta|e^{-|z_1-z_2|^2/(8h)} .
+\end{aligned}
+$$
+等号来自以 $(z_1+z_2)/2$ 配方，剩余是归一化高斯。因此归一化后的极限是
+$$
+ \frac{|\alpha|^2\delta_{z_1}+|\beta|^2\delta_{z_2}}{|\alpha|^2+|\beta|^2}.
+$$
+对固定分离的包络，极限不读出系数相位；若间距随 $h$ 缩到 $\sqrt h$ 尺度，刚才的交叉项上界就不保证消失。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4** 以普通 Fourier 变量 $\kappa$ 写出反 Wick 和 Weyl 的系数差，在一阶后剩下
+$$
+ \widehat a(\kappa)\left(e^{-h|\kappa|^2/4}-1+h|\kappa|^2/4\right).
+$$
+$\widehat{\Delta_{q,p}a}=-|\kappa|^2\widehat a(\kappa)$ 给出展开的一阶项。对 $s\ge0$，由二阶积分余项 $e^{-s}-1+s=\int_0^s(s-t)e^{-t}\,dt$ 可知其值在 $0$ 和 $s^2/2$ 之间。平面波 Weyl 算子酉，故余项在算子范数下不超过
+$$
+ \frac{h^2}{32(2\pi)^{2d}}\int |\kappa|^4|\widehat a(\kappa)|\,d\kappa .
+$$
+积分有限，所求展开成立。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5** 动量边缘等于密度 $|\mathcal F_hu|^2$ 与 $\rho_h$ 的卷积，两者质量为一。因此可把它表示成独立的 Fourier 动量随机变量 $P$ 与中心在零、高斯协方差为 $(h/2)I_d$ 的随机变量之和。均值保留 $\int p|\mathcal F_hu(p)|^2\,dp=\langle P_hu,u\rangle$，第一个等号的积分由有限二阶矩保证。投影到任一单位向量 $e$ 后，两部分仍独立、方差相加，故多出 $h/2$。若 $|x|u\in L^2$，换用位置边缘 $\rho_h*|u|^2$，位置均值为 $\int x|u(x)|^2\,dx$，每个单位方向的额外方差同为 $h/2$。
+
+</div>
+
+## 第二十三章
+
+[返回本章](23_oscillator_quasimodes_and_invariant_wigner_measures.md)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1** 用 $m=(x+y)/2,r=x-y$ 表示中点及相对坐标。在核上，左右乘位置势后取平均，因子为 $(|x|^2+|y|^2)/4=|m|^2/2+|r|^2/8$。因为 $\Delta_p e^{ir\cdot p/h}=-|r|^2 e^{ir\cdot p/h}/h^2$，将 $\Delta_p$ 从相位通过两次分部积分转给测试符号，得到
+$$
+ \tfrac12\left(\tfrac{|x|^2}{2}A_h+A_h\tfrac{|x|^2}{2}\right)
+ =\operatorname{Op}_h^w\left(\tfrac{|q|^2}{2}a-\tfrac{h^2}{8}\Delta_p a\right).
+$$
+只乘第 $j$ 个坐标平方的一半时，因子换成 $m_j^2/2+r_j^2/8$，所以符号为 $(q_j^2/2)a-(h^2/8)\partial_{p_j}^2a$。位置修正只需要在动量积分中移导数，没有从中点坐标取得任何新导数。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2** $P=hs$，而密度 $g_n$ 的 $s$ 均值、方差都是 $n+1$，所以 $\mathbb E P=h(n+1)$、$\operatorname{Var}(P)=h^2(n+1)$。相对于本征值 $\lambda_h=h(n+\tfrac12)$，均值恰多 $h/2$。若 $\varepsilon>h/2$，事件 $|P-\lambda_h|>\varepsilon$ 蕴含 $|P-\mathbb EP|>\varepsilon-h/2$，因此
+$$
+ \mathbb P(|P-\lambda_h|>\varepsilon)
+ \le \frac{h^2(n+1)}{(\varepsilon-h/2)^2}.
+$$
+固定 $\varepsilon$ 时，分子是 $h(h(n+\tfrac12)+h/2)=O(h)$，所以上界趋零。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3** 记 $r=\sqrt{2E}$。角均匀时，位置是 $r\cos\theta$；每个 $-r<x<r$ 有两支原像，每支的绝对导数为 $\sqrt{r^2-x^2}$，所以边缘密度为
+$$
+ \frac{1_{(-r,r)}(x)}{\pi\sqrt{r^2-x^2}} .
+$$
+端点没有原子：各自只有一个角原像。证明实际位置分布的收敛时，对任意 $f\in C_c(\mathbb R)$，Husimi 测试 $f(q)$ 虽不是相空间的紧支函数，但可用相空间大球截断；误差由统一二阶矩尾界控制。因而 $\int f(q)\,d\mu_h^{u_h}\to\int f(q)\,d\mu$。而此积分又是 $\int(f*\rho_h)(x)|u_h(x)|^2dx$，与直接测试 $f$ 的差至多 $\|f*\rho_h-f\|_\infty\to0$。最后实际位置分布也因统一二阶矩有紧性，所以在 $C_c$ 上的收敛提升到对所有有界连续函数的弱收敛。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4** 共同相位乘在全部 Husimi 系数上，取模平方后严格抵消。相对相位只作用在 $n+1$ 项；利用 $\langle u_{n,h},\phi_z^h\rangle$ 的角依赖 $e^{-in\theta}$，交叉项乘子从 $\cos\theta$ 变为 $\cos(\theta-\varphi)$。径向估计不变，极限角密度为 $(1+\cos(\theta-\varphi))/(2\pi)$。将第一矩定义为 $\int e^{i\theta}\,d\mu_\theta$，则
+$$
+ \int_0^{2\pi}e^{i\theta}\frac{1+\cos(\theta-\varphi)}{2\pi}\,d\theta
+ =\frac{e^{i\varphi}}{2}.
+$$
+即使两项能量差趋零，改变其相对相位仍可在同一个能量圆上改变测度。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5** 对 $n\to\infty$ 取 $h^{(n)}=E/(n+1)$。第一列取 $u_{n,h^{(n)}}(x_1)u_{0,h^{(n)}}(x_2)$，第二列交换两个坐标。两列都是本征值 $h^{(n)}(n+1)=E$ 的单位本征态。探针为两个一维探针的张量积，故两列的 Husimi 测度分别为对应的一维 Husimi 因子的乘积。激发坐标的测度由本章径向公式趋于能量为 $E$ 的圆上的均匀测度；基态坐标由上一章的单包公式趋于原点的 Dirac 测度。乘积测度的收敛可先对分离的连续紧支测试验证，再用紧性和这些测试在紧集上的均匀逼近推广。两列极限分别支撑在只激发第一及只激发第二坐标的不同圆上。尽管两者都在同一个总能量壳并对 $R_t$ 不变，极限并不相同。
+
+</div>
+
+## 第二十四章
+
+[返回本章](24_weyl_moyal_products_and_fourier_moment_commutators.md)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 在约定的斜对称式下，
+$$
+ \sigma(k,l)=1\cdot(-1)-2\cdot3=-7,\qquad k+l=(1,4).
+$$
+因此
+$$
+ V_h(k)V_h(l)=e^{-7ih/2}V_h(1,4),\qquad
+ V_h(l)V_h(k)=e^{7ih/2}V_h(1,4).
+$$
+二者相减得 $-2i\sin(7h/2)V_h(1,4)$。由群律以及酉性，第一个乘积的逆为 $e^{7ih/2}V_h(-1,-4)$，第二个的逆为 $e^{-7ih/2}V_h(-1,-4)$；依次应用公式 $V_h(k)^*=V_h(-k)$ 也得到同样的结果。例如第一个的逆是 $V_h(-l)V_h(-k)$，斜对称式取值为 $\sigma(-l,-k)=7$，正好给出所列相位。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 由有限一阶矩和主导收敛，
+$$
+ \nabla_z a(z)=\int ik e^{ik\cdot z}\,d\nu(k),
+$$
+所以向量积分三角不等式给 $|\nabla_z a(z)|\le\int|k|\,d|\nu|(k)=M_1(a)$。指定余弦的频率测度是 $(\delta_{(3,4)}+\delta_{(-3,-4)})/2$，两个频率长度都是五，故
+$$
+ M_0=1,\qquad M_1=5,\qquad M_3=125 .
+$$
+而实际梯度为 $-(3,4)\sin(3x+4\xi)$，其欧氏大小的上确界恰为五。这核对了矩定义中的绝对变差及归一化，也表明一阶梯度界可达到等号。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 令 $\varepsilon,\delta\in\{-1,1\}$，余弦的每份测度由两个权为 $1/2$ 的点质量表示，对应 $k=(\varepsilon,0),l=(0,\delta)$。于是 $\sigma(k,l)=-\varepsilon\delta$；括号的对应系数为 $\varepsilon\delta$，缩放交换子的系数为 $(2/h)\varepsilon\delta\sin(h/2)$。逐项求和即
+$$
+ \frac ih[A_h(\cos x),A_h(\cos\xi)]
+ =\frac{2\sin(h/2)}h A_h(-\sin x\sin\xi).
+$$
+因为 $\{\cos x,\cos\xi\}=-\sin x\sin\xi$，括号符号的 Fourier 零阶矩至多为一；由 $|\sin t-t|\le|t|^3/6$，右端相对 $A_h(-\sin x\sin\xi)$ 的误差范数不超过 $h^2/24$，也正是三阶矩界（两个三阶矩均为一）所给的结果。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 相空间维数为二，按本章 Fourier 变换约定，
+$$
+ \widehat a(k)=2\pi e^{-|k|^2/2},\qquad
+ d\nu(k)=(2\pi)^{-1}e^{-|k|^2/2}\,dk .
+$$
+换成极坐标并做 $s=r^2/2$ 的换元，
+$$
+ M_m=\int_0^\infty r^{m+1}e^{-r^2/2}\,dr
+ =2^{m/2}\Gamma(1+m/2).
+$$
+于是 $M_0=1,M_1=\sqrt{\pi/2},M_2=2,M_3=3\sqrt{\pi/2}$。对于具有相同矩的第二符号，乘积二阶界的系数为 $M_2(a)M_2(b)/8=4/8=1/2$，故误差至多 $h^2/2$。缩放交换子差的系数为
+$$
+ \frac{M_3(a)M_3(b)}{24}=\frac{9\pi/2}{24}=\frac{3\pi}{16},
+$$
+故该差至多 $(3\pi/16)h^2$。这里没有声称该第二符号必产生等号；若它就是 $a$，交换子反而为零。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 第一种括号 $(V_h(k)V_h(l))V_h(m)$ 的相位指数是
+$$
+ \frac{ih}{2}\bigl(\sigma(k,l)+\sigma(k+l,m)\bigr)
+ =\frac{ih}{2}\bigl(\sigma(k,l)+\sigma(k,m)+\sigma(l,m)\bigr).
+$$
+第二种括号 $V_h(k)(V_h(l)V_h(m))$ 的相位指数为 $ih(\sigma(l,m)+\sigma(k,l+m))/2$，由双线性恰相同。末端算子均为 $V_h(k+l+m)$。若交换最前两频率，只有 $\sigma(k,l)$ 变成 $-\sigma(k,l)$，其他两项交换位置但和不变，故新乘积比原乘积多一因子 $e^{-ih\sigma(k,l)}$。因末端算子酉，完全不变当且仅当 $h\sigma(k,l)\in2\pi\mathbb Z$，其中包含 $\sigma(k,l)=0$ 的情况。
+
+</div>
+
+## 第二十五章
+
+[返回本章](25_bounded_egorov_and_invariant_semiclassical_measures.md)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 初值在 $[-1,1]^2$，当 $|t|\le1$ 时，曲线 $(x+t,\xi)$ 位于 $[-2,2]\times[-1,1]$，始终在 $\chi$ 恒为一的矩形内部。此处 $p=\xi$，故 $X_p=(1,0)$；所列曲线满足 Hamilton 方程，由唯一性，
+$$
+ \Phi_t(x,\xi)=(x+t,\xi),\qquad a_t(x,\xi)=(x+t)^2 .
+$$
+在这些初值附近的同样内部区域，关于 $x$ 微分为 $2(x+t)$。于是
+$$
+ \{p,a_t\}=\partial_\xi p\,\partial_x a_t
+            -\partial_x p\,\partial_\xi a_t
+          =2(x+t)=\frac{d}{dt}a_t .
+$$
+符号方向为沿流向前复合，不是 $(x-t)^2$；后者对应相反时间。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 定理的误差界代入三阶矩的已知估计，成为
+$$
+ \begin{aligned}
+ &\|U_h(t)^*A_h(a)U_h(t)-A_h(a_t)\|\\
+ &\le\frac{3h^2}{24}\int_0^{|t|}5e^{2s}\,ds
+ =\frac5{16}h^2(e^{2|t|}-1).
+ \end{aligned}
+$$
+因此对 $|t|\le T$ 的统一界为 $5h^2(e^{2T}-1)/16$。固定 $T$ 时是二阶误差。如果让 $T$ 无界增长，不能直接把括号里的因素视为固定常数，必须重新考察增长速度。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** $p$ 在自己支撑之外为零，所以 $a$ 在那里也为零；它是光滑紧支撑符号。链式法则给
+$$
+ \{p,a\}=\rho'(p)\{p,p\}=0 .
+$$
+故 $p$ 和 $a$ 都沿 $X_p$ 的流保持不变，$a_t=a$。定理 24.4 应用于两个符号而括号为零，给
+$$
+ \|[P_h,A_h(a)]\|
+ \le\frac{h^3}{24}M_3(p)M_3(a).
+$$
+这只控制非交换项的小量，不推出它为零。一般而言，将经典复合函数 $\rho(p)$ 作 Weyl 量子化，并不由定义等同于把同一个函数通过算子泛函演算作用在 $P_h$ 上；后者才必与 $P_h$ 精确交换。经典恒等式本身不能代替该算子恒等式的证明。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 由定理 25.4 中的比较公式，
+$$
+ \|U_h(t)u_h-e^{-itE_h/h}u_h\|_2\le |t|h^{1/2}.
+$$
+两个向量均归一化，因此其经过 $A_h(a)$ 的二次型之差至多 $2\|A_h(a)\|$ 乘以上述距离；而总体相位抵消。再利用 Egorov 误差，
+$$
+ \begin{aligned}
+ &|\langle A_h(a_t)u_h,u_h\rangle-\langle A_h(a)u_h,u_h\rangle|\\
+ &\le2M_0(a)|t|h^{1/2}
+ +\frac{h^2M_3(p)}{24}\int_0^{|t|}
+ M_3(a_{\operatorname{sgn}(t)s})\,ds .
+ \end{aligned}
+$$
+对每个固定 $t$ 两项均趋零，因此任意半经典测度对该流不变。要进一步说它位于某个特定能量壳，需要另有 $E_h$ 收敛的假设；题设的不变性界并不依赖于这个额外假设。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 将 $d=2,N=3$ 代入命题 25.5 的限制核估计，得到
+$$
+ C h^{-2}(1+2(h^{-1}-R-1)/h)^{-3}
+ =O(h^{2\cdot3-2})=O(h^4).
+$$
+这当然是 $o(h)$，所以取测试符号为 $p$ 即得到足够小的准模残差。对任意紧空间支撑的测试符号，同样的估计给二次型趋零，故极限测度为零。归一化状态序列在每个 $h$ 上都具有质量一；但是紧支撑测试函数不能看到越来越远的平移位置，而弱极限的定义并没有要求序列的质量在一个共同紧集内。零能量壳包括 $p$ 支撑之外的无穷远区域，因而状态与极限测度的质量差并不矛盾。
+
+</div>

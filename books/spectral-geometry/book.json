@@ -124,6 +124,106 @@
       "title": "第二十二章　模长怎样看见扩散，却看不见绕行的相位"
     },
     {
+      "id": "thin-product-spectral-bands-and-heat-crossover",
+      "file": "23_thin_product_spectral_bands_and_heat_crossover.md",
+      "title": "第二十三章　越压越薄的矩形，在哪些时间里还是二维的"
+    },
+    {
+      "id": "weighted-neumann-limit-in-variable-thickness-strips",
+      "file": "24_weighted_neumann_limit_in_variable_thickness_strips.md",
+      "title": "第二十四章　薄条带的厚度不均匀，降到一维后为什么还留着权重"
+    },
+    {
+      "id": "second-dirichlet-shape-variation-and-reduced-resolvent",
+      "file": "25_second_dirichlet_shape_variation_and_reduced_resolvent.md",
+      "title": "第二十五章　一阶都没变，振膜为什么仍能在二阶变调"
+    },
+    {
+      "id": "degenerate-second-order-spectral-splitting",
+      "file": "26_degenerate_second_order_spectral_splitting.md",
+      "title": "第二十六章　一阶斜率全相同，共用的频率还能在二阶分开吗"
+    },
+    {
+      "id": "robin-boundary-penalty-and-dirichlet-limit",
+      "file": "27_robin_boundary_penalty_and_dirichlet_limit.md",
+      "title": "第二十七章　Robin 边界罚项与 Dirichlet 极限"
+    },
+    {
+      "id": "attractive-robin-boundary-modes-and-interval-splitting",
+      "file": "28_attractive_robin_boundary_modes_and_interval_splitting.md",
+      "title": "第二十八章　吸引型 Robin 边界层与区间的双峰分裂"
+    },
+    {
+      "id": "interval-resolvent-trace-and-normalized-spectral-product",
+      "file": "29_interval_resolvent_trace_and_normalized_spectral_product.md",
+      "title": "第二十九章　区间的全部振动频率怎样组成一个有限的谱乘积"
+    },
+    {
+      "id": "dirichlet-cut-green-correction-and-determinant-gluing",
+      "file": "30_dirichlet_cut_green_correction_and_determinant_gluing.md",
+      "title": "第三十章　在区间中间加一处切口，为何只少掉一项预解响应"
+    },
+    {
+      "id": "equi-length-metric-graphs-and-kirchhoff-spectra",
+      "file": "31_equi_length_metric_graphs_and_kirchhoff_spectra.md",
+      "title": "第三十一章　等长的边把一张连续图变成怎样的矩阵谱"
+    },
+    {
+      "id": "metric-graph-scattering-and-closed-walk-determinants",
+      "file": "32_metric_graph_scattering_and_closed_walk_determinants.md",
+      "title": "第三十二章　边长各不相同时，怎样用往返的波读出谱"
+    },
+    {
+      "id": "metric-graph-vertex-forms-and-interlacing",
+      "file": "33_metric_graph_vertex_forms_and_interlacing.md",
+      "title": "第三十三章　在图上固定或粘住一个顶点，为什么每两条频率间只插进一条"
+    },
+    {
+      "id": "metric-graph-vertex-dirichlet-to-neumann-and-bound-states",
+      "file": "34_metric_graph_vertex_dirichlet_to_neumann_and_bound_states.md",
+      "title": "第三十四章　强吸引的顶点只留下一个负模态，衰减尺度为何由顶点度数决定"
+    },
+    {
+      "id": "dihedral-wedge-heat-kernels-and-image-sums",
+      "file": "35_dihedral_wedge_heat_kernels_and_image_sums.md",
+      "title": "第三十五章　把热源沿两面墙照镜子，为什么有些角里只需有限张镜像"
+    },
+    {
+      "id": "wedge-corner-heat-trace-and-reflection-perimeter",
+      "file": "36_wedge_corner_heat_trace_and_reflection_perimeter.md",
+      "title": "第三十六章　热迹的角点常数，来自旋转镜像而不是墙的总长"
+    },
+    {
+      "id": "disk-mobius-balance-and-weinstock-equality",
+      "file": "37_disk_mobius_balance_and_weinstock_equality.md",
+      "title": "第三十七章　把圆盘边界质量摆正，第一 Steklov 特征值为何不超过圆"
+    },
+    {
+      "id": "annular-steklov-modes-and-balanced-maximum",
+      "file": "38_annular_steklov_modes_and_balanced_maximum.md",
+      "title": "第三十八章　圆环的两条边可以同动也可以反动，哪一个振型最先出现"
+    },
+    {
+      "id": "weighted-disk-steklov-mode-splitting",
+      "file": "39_weighted_disk_steklov_mode_splitting.md",
+      "title": "第三十九章　圆盘边界质量多一点、少一点，哪两种等频振型先分开"
+    },
+    {
+      "id": "oscillatory-boundary-weights-and-steklov-homogenization",
+      "file": "40_oscillatory_boundary_weights_and_steklov_homogenization.md",
+      "title": "第四十章　边界质量越来越快地振荡，低频振型为何只看见它的平均值"
+    },
+    {
+      "id": "sunada-almost-conjugacy-and-fano-plane-quotients",
+      "file": "41_sunada_almost_conjugacy_and_fano_plane_quotients.md",
+      "title": "第四十一章　两群不同的对称识别，为什么能留下完全一样的频谱"
+    },
+    {
+      "id": "fano-incidence-unitary-transplantation-and-form-spectra",
+      "file": "42_fano_incidence_unitary_transplantation_and_form_spectra.md",
+      "title": "第四十二章　七点与七条线之间的一张关联矩阵，怎样把振型整个搬到另一曲面"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

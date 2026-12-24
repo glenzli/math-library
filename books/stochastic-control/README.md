@@ -27,6 +27,14 @@
 
 19. [资源有限时，怎样给最优策略开一张价格证书](19_constrained_discounted_occupations_and_prices.md)
 20. [有几条资源限制，才需要在哪几个状态投硬币](20_sparse_randomization_and_policy_mixtures.md)
+21. [短期超支可以忘掉，长期平均资源怎样入账](21_constrained_average_occupations_unichain.md)
+22. [折扣越来越慢时，刚好用光的额度会卡在哪里](22_vanishing_discount_resource_constraints.md)
+23. [有限时段的线性二次调节，可从终点倒推](23_finite_horizon_lq_and_riccati_identity.md)
+24. [只见到带噪读数，最优滤波和调节还能分开吗](24_kalman_filter_and_lqg_separation.md)
+25. [不收固定开单费时，为什么总能补到一条库存线](25_finite_inventory_convex_base_stock.md)
+26. [有了固定开单费，为什么一条线变成两条](26_fixed_setup_inventory_and_k_convexity.md)
+27. [只控制总成本的上尾，为什么要记住过去的账](27_static_expected_shortfall_and_precommitment.md)
+28. [每一步都重新看尾部，会得到什么策略](28_nested_expected_shortfall_and_rectangular_risk.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -41,3 +49,11 @@
 第十五章用统一 Poisson 时钟把有限状态连续时间控制换成折现 Bellman 方程，再对所有可预测策略验证最优。第十六章在共同转移质量条件下分开单位时间平均成本与状态偏差，并从折现值分别取出两个极限。
 
 第十九章以占用表处理期望折扣的多资源约束，给 Bellman 价格与互补差额证书；第二十章证明极点随机化的支撑界及同一张表的开局确定策略混合，并区分逐路径约束。
+
+第二十一章以鞅流量与单闭类归一化处理逐路径、期望两种长期资源约束，给平均成本价格与随机化计数。第二十二章统一估计定常表与折扣表的距离，用严格平均余量或递减放宽预算作逼近，并给边界预算的折扣不可行反例。
+
+第二十三章从完全平方推出有限时域 Riccati 递推和任意策略的精确代价差，区分风险中性与输入限制。第二十四章在自适应控制下证明卡尔曼误差协方差确定，给出 LQG 分离、部分观测代价与控制影响观测的反例。
+
+第二十五章从有限期库存 Bellman 方程推出凸价值、容量内的补货线与末期分位准则，区分短视和跨期策略。第二十六章证明固定开单费下有向 $K$-凸性闭合与 $(s,S)$ 阈值最优，并给出容量约束的反例。
+
+第二十七章在有限控制树中证明含原子的上尾均值、阈值预承诺与累计成本状态，并构造事后改选反例。第二十八章推导嵌套上尾均值的时间一致倒推与逐阶段矩形概率歧义，给出它和静态尾风险不能普遍排序的实例。

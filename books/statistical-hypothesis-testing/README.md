@@ -33,6 +33,18 @@
 23. [检验互相依赖，为什么换一种证据仍能按时报告](23_e_lond_optional_reporting_and_async_tests.md)
 24. [保留组内比较，再合并多个精确检验](24_stratified_conditional_exact_odds_tests.md)
 25. [逐层收数据，证据什么时候可以上报](25_stratified_conditional_likelihood_e_processes.md)
+26. [整条分布差多少：CvM 与 Anderson–Darling](26_cvm_and_anderson_darling_empirical_bridge.md)
+27. [先拟合正态参数，检验的参考分布为何改变](27_fitted_normal_projected_bridge_and_monte_carlo.md)
+28. [只比较两组均值，为什么不能光把标签打乱](28_unequal_variance_studentized_permutation.md)
+29. [平均处理效应为零，不等于每个人都没有效应](29_weak_null_randomization_and_neyman_variance.md)
+30. [先看一组对照分数怎样翻符号，再从大到小选出发现](30_knockoff_signs_and_reverse_stopping_fdr.md)
+31. [给每列随机特征造一个可交换的对照，而不克隆它的预测价值](31_model_x_knockoffs_and_gaussian_companions.md)
+32. [闭合检验如何给任意发现集合的真发现下界](32_closed_tests_and_simultaneous_true_discovery_bounds.md)
+33. [Simes 局部检验与有序候选集合的快速计算](33_simes_local_tests_and_ranked_discovery_shortcuts.md)
+34. [秩和检验究竟是在比较什么，并列值又会怎样改变方差](34_rank_sum_ties_and_probability_index_inference.md)
+35. [配对差的符号秩检验利用了什么样的对称性](35_signed_rank_conditional_signs_and_walsh_averages.md)
+36. [等效检验的交并原则与置信区间](36_equivalence_intersection_union_and_confidence_intervals.md)
+37. [对称高斯等效检验的精确校准与最优功效](37_exact_symmetric_gaussian_equivalence_test.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -57,3 +69,15 @@
 第二十二章区分在线 LOND 的条件有效与边际有效，给任意依赖的调和修正。第二十三章以 e 值作逐项账本，处理任意报告时点、异步完成和自适应分配证据预算。
 
 第二十四章以逐层条件化消去基础成功率，用多项式卷积计算共同赔率的精确检验，区分逐层上界与相似最优。第二十五章在保留信息顺序时把条件似然比乘成可选停时证据，反演为共同效应下界并说明异质平均零假设的反例。
+
+第二十六、二十七章给连续分布拟合优度检验的两种出发点：简单原假设下的积分统计量、布朗桥谱与端点控制；正态位置—尺度经同批样本拟合后的投影极限和有限样本重拟合校准。
+
+第二十八章沿独立两样本展示未学生化置换的方差错配，给出有限总体中央极限定理的使用条件和每次重算分母的修复。第二十九章切换到有限总体随机实验，证明真实指派方差和弱零假设下学生化置换的保守性，并区分尖锐原假设的有限样本精确性。
+
+第三十章从零分数独立公平符号和逆停时证明 knockoff+ 的有限样本错误发现控制。第三十一章推导 Model-X 的真实零交换与高斯配对抽样，区分条件零假设、有效构造和特征律错定。
+
+第三十二章利用全体真零的单一交集检验，推出任意事后查询集合的同步真发现下界及 Bonferroni 局部计数捷径。第三十三章证明独立真零下 Simes 水平，构造有序候选的精确化简并给任意依赖反例，区分数值增强和概率保证。
+
+第三十四章推导Mann–Whitney概率优势、并列秩和精确标签方差及一般分布两样本投影推断，区分同分布与弱比较原假设。第三十五章以条件公平符号证明符号秩精确检验、并列修正与条件CLT，利用Walsh平均刻画对称性和中位数假设的差异。
+
+第三十六章以交并检验证明等效 TOST 水平，给 Z/Student 区间、精确功效及有限样本保守性。第三十七章直接校准对称高斯容差边界，用折叠正态单调似然比证明符号不变 UMP 和对称替代对的最大最小功效。

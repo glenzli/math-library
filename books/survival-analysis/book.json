@@ -114,6 +114,86 @@
       "title": "第二十章　竞争事件已经看见，为什么后来还要打折计数"
     },
     {
+      "id": "stationary-prevalence-length-bias-and-ages",
+      "file": "21_stationary_prevalence_length_bias_and_ages.md",
+      "title": "第二十一章　只看现在还在工作的设备，寿命为何被拉长了"
+    },
+    {
+      "id": "prevalent-cohort-censoring-and-pooled-weights",
+      "file": "22_prevalent_cohort_censoring_and_pooled_weights.md",
+      "title": "第二十二章　从已运行的设备开始随访，没等到故障怎样补权"
+    },
+    {
+      "id": "recurrent-mean-counts-and-cluster-variance",
+      "file": "23_recurrent_mean_counts_and_cluster_variance.md",
+      "title": "第二十三章　重复故障不能去重：累计均值与设备内方差"
+    },
+    {
+      "id": "gamma-frailty-posterior-and-conditional-event-times",
+      "file": "24_gamma_frailty_posterior_and_conditional_event_times.md",
+      "title": "第二十四章　同一台设备反复出问题：共享脆弱性与时间条件似然"
+    },
+    {
+      "id": "dependent-censoring-sharp-bounds",
+      "file": "25_dependent_censoring_sharp_bounds.md",
+      "title": "第二十五章　随访断了，哪些寿命结论还能由数据决定"
+    },
+    {
+      "id": "post-censor-hazard-odds-sensitivity",
+      "file": "26_post_censor_hazard_odds_sensitivity.md",
+      "title": "第二十六章　失访后的故障率要偏多少，结论才会改写"
+    },
+    {
+      "id": "weighted-logrank-and-local-time-varying-hazards",
+      "file": "27_weighted_logrank_and_local_time_varying_hazards.md",
+      "title": "第二十七章　前期更容易故障、后期反倒更稳，怎样让检验看见它"
+    },
+    {
+      "id": "joint-weighted-logrank-calibration-and-predictable-weights",
+      "file": "28_joint_weighted_logrank_calibration_and_predictable_weights.md",
+      "title": "第二十八章　同时看早、中、晚三个分数，不能只把最显眼的一个当作单次检验"
+    },
+    {
+      "id": "aalen-additive-hazards-and-cumulative-coefficients",
+      "file": "29_aalen_additive_hazards_and_cumulative_coefficients.md",
+      "title": "第二十九章　用风险集的局部回归估计累计加性效应"
+    },
+    {
+      "id": "additive-hazard-survival-rmst-and-monotone-projection",
+      "file": "30_additive_hazard_survival_rmst_and_monotone_projection.md",
+      "title": "第三十章　从累计风险读出使用时间，还需要把预测拉回单调吗"
+    },
+    {
+      "id": "risk-set-likelihood-martingale-and-joint-confidence",
+      "file": "31_risk_set_likelihood_martingale_and_joint_confidence.md",
+      "title": "第三十一章　风险集随记录缩小，还能不能给整张风险表作置信域"
+    },
+    {
+      "id": "joint-likelihood-survival-bands-and-quantile-inversion",
+      "file": "32_joint_likelihood_survival_bands_and_quantile_inversion.md",
+      "title": "第三十二章　把同一份联合置信域变成存活带和分位区间"
+    },
+    {
+      "id": "accelerated-failure-time-and-weibull-characterization",
+      "file": "33_accelerated_failure_time_and_weibull_characterization.md",
+      "title": "第三十三章　加速失效时间与比例风险何时描述同一个模型"
+    },
+    {
+      "id": "grouped-weibull-shape-profile-and-existence",
+      "file": "34_grouped_weibull_shape_profile_and_existence.md",
+      "title": "第三十四章　分组 Weibull 似然的形状剖面与有限最大值"
+    },
+    {
+      "id": "exponential-random-censoring-and-exact-competing-clock",
+      "file": "35_exponential_random_censoring_and_exact_competing_clock.md",
+      "title": "第三十五章　指数随机删失的竞争时钟与精确推断"
+    },
+    {
+      "id": "exponential-type-one-and-type-two-censoring",
+      "file": "36_exponential_type_one_and_type_two_censoring.md",
+      "title": "第三十六章　指数等待的定时删失与定数删失"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

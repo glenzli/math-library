@@ -94,6 +94,36 @@
       "title": "第十六章　路径信息与有限时间热力学不确定性界"
     },
     {
+      "id": "reversible-entropy-dissipation-and-modified-log-sobolev",
+      "file": "17_reversible_entropy_dissipation_and_modified_log_sobolev.md",
+      "title": "第十七章　可逆跃迁链的相对熵怎样得到定量下降率"
+    },
+    {
+      "id": "modified-log-sobolev-tensorization-and-two-state-constant",
+      "file": "18_modified_log_sobolev_tensorization_and_two_state_constant.md",
+      "title": "第十八章　独立子系统的熵衰减为什么可以保留最慢速率"
+    },
+    {
+      "id": "entropy-comparison-under-measure-and-conductance-changes",
+      "file": "19_entropy_comparison_under_measure_and_conductance_changes.md",
+      "title": "第十九章　平衡权重和跃迁电导变化后，熵衰减常数怎样比较"
+    },
+    {
+      "id": "path-comparison-limits-and-square-root-entropy-bounds",
+      "file": "20_path_comparison_limits_and_square_root_entropy_bounds.md",
+      "title": "第二十章　缺一条边时，为什么不能直接把熵耗散沿替代路径相加"
+    },
+    {
+      "id": "time-dependent-reversible-generators-and-entropy-contraction",
+      "file": "21_time_dependent_reversible_generators_and_entropy_contraction.md",
+      "title": "第二十一章　速率随时间变化时，熵收缩怎样沿整段时间积累"
+    },
+    {
+      "id": "moving-equilibrium-entropy-tracking-and-lag-bounds",
+      "file": "22_moving_equilibrium_entropy_tracking_and_lag_bounds.md",
+      "title": "第二十二章　平衡分布本身在移动时，系统与它的距离如何控制"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

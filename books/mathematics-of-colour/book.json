@@ -89,6 +89,46 @@
       "title": "第十五章　为什么先取幂再平均，可能更接近实际印样"
     },
     {
+      "id": "three-ink-overlap-bounds-and-spectral-interactions",
+      "file": "16_three_ink_overlap_bounds_and_spectral_interactions.md",
+      "title": "第十六章　两两叠印面积都一样，三墨同叠还能差多少"
+    },
+    {
+      "id": "periodic-registration-pair-and-triple-mask-correlations",
+      "file": "17_periodic_registration_pair_and_triple_mask_correlations.md",
+      "title": "第十七章　网点错开以后，重叠怎样从掩膜频谱读出"
+    },
+    {
+      "id": "multiple-illuminants-and-spectral-identifiability",
+      "file": "18_multiple_illuminants_and_spectral_identifiability.md",
+      "title": "第十八章　换几盏灯再拍，哪些光谱成分就能分开"
+    },
+    {
+      "id": "illumination-exposure-design-and-noise-models",
+      "file": "19_illumination_exposure_design_and_noise_models.md",
+      "title": "第十九章　总曝光时间固定，怎样把灯照在最缺信息的地方"
+    },
+    {
+      "id": "fluorescent-bispectral-matrices-and-power-units",
+      "file": "20_fluorescent_bispectral_matrices_and_power_units.md",
+      "title": "第二十章　纸面发出较长波的光，反射率为什么不再是一列数"
+    },
+    {
+      "id": "fluorescent-reabsorption-paths-and-energy-accounting",
+      "file": "21_fluorescent_reabsorption_paths_and_energy_accounting.md",
+      "title": "第二十一章　发出来的荧光又被吸收，怎样把每一轮的去向算清"
+    },
+    {
+      "id": "continuous-reflectance-zonoid-support-faces-and-discretization",
+      "file": "22_continuous_reflectance_zonoid_support_faces_and_discretization.md",
+      "title": "第二十二章　连续光谱反射率怎样确定物体色立体的边界"
+    },
+    {
+      "id": "object-colour-solid-volume-and-conditional-optimal-spectral-bands",
+      "file": "23_object_colour_solid_volume_and_conditional_optimal_spectral_bands.md",
+      "title": "第二十三章　物体色立体的体积与最优反射带的条件"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

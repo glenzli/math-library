@@ -24,6 +24,14 @@
 15. [不知道 Lipschitz 常数时，怎样让试探自己决定步长](15_backtracking_extragradient_for_continuous_maps.md)
 16. [把外梯度的尺换成 Bregman 距离，哪一步仍能相消](16_bregman_mirror_prox_and_entropy_game_gaps.md)
 17. [两次带噪查询，为什么还要给最坏对手另记一本账](17_stochastic_mirror_prox_and_uniform_gap_certificates.md)
+18. [障碍边界的 Weiss 单调能量与二次放大](18_obstacle_weiss_monotonicity_and_homogeneous_blowups.md)
+19. [平面轮廓与多项式放大极限的唯一性](19_obstacle_monneau_uniqueness_and_planar_models.md)
+20. [Moreau 扫掠过程与追赶投影](20_moreau_sweeping_process_and_projection_catching_up.md)
+21. [标量 play、stop 与迟滞回线面积](21_scalar_play_stop_and_hysteresis_loop_area.md)
+22. [向量 play 与 stop：支撑函数耗散和球形约束下的直线加载](22_vector_play_stop_support_dissipation_and_ball_loading.md)
+23. [圆形输入让球面 stop 持续转动：周期相位与耗散的锐阈值](23_ball_stop_circular_periodic_response_and_contraction.md)
+24. [标量 play 的嵌套回返记忆、擦除与初值遗忘](24_scalar_play_nested_reversal_wiping_and_return_point_memory.md)
+25. [正 stop 谱叠加：凹加载曲线与闭回线耗散谱](25_positive_stop_superposition_loading_curves_and_work_spectra.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -34,3 +42,7 @@
 第二章从闭凸投影建立强单调问题的存在性与误差估计；第三章通过外梯度处理无强单调性的情形。第四、五章处理一维障碍与节点离散。第六、七章引入多维弱障碍解、反力和惩罚误差；第八、九章给出接触区的反力密度和自由边界的二次增长与非退化。离散残量和主动集是后续主题。
 
 第十章从离散互补式检查主动集并给出扰动半径；第十一章把可行位移与反力组成平方间隙和误差证书。
+
+第十八章从固定球上的形变导出 Weiss 单调公式，证明放大极限二次齐次；第十九章分类平面轮廓，以 Monneau 距离固定奇异轮廓的矩阵，并得到接触集密度结论。
+
+第二十章比较两套追赶投影网格，证明移动凸约束下的扫掠过程及一致误差界；第二十一章计算标量 play、stop 的剪裁、储能和稳定回线功。

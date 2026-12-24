@@ -21,6 +21,14 @@
 13. [温度趋零而窗口变长，哪一种方差先占上风](13_low_temperature_fermi_number_variance_crossover.md)
 14. [四维盒为什么多出一个对数，却回到高斯涨落](14_four_dimensional_bose_logarithmic_gaussian_fluctuations.md)
 15. [五维以上的方差密度与正则凝聚窗口](15_high_dimensional_bose_gaussian_condensate_windows.md)
+16. [固定费米子总数后，少数能级还能当成独立的吗](16_canonical_fermi_conditioning_and_local_limit.md)
+17. [看的是一大片能级时，总数约束删掉哪一份涨落](17_fermi_block_fluctuations_under_fixed_number.md)
+18. [玻色配分和中的排列循环与固定总数](18_bose_permutation_cycles_and_conditioned_poisson_partition.md)
+19. [热玻色气体换到位置基后为何产生同向涨落](19_thermal_bose_coherent_mixture_and_permanental_counts.md)
+20. [等能固定数玻色态与复球面积混合](20_uniform_symmetric_bose_states_and_sphere_mixtures.md)
+21. [加权正则玻色积态混合与粒子约化](21_weighted_canonical_bose_product_mixtures_and_reductions.md)
+22. [正则费米初等对称函数与负协方差](22_canonical_fermi_elementary_symmetric_negative_covariance.md)
+23. [正则费米嵌套耦合与负关联](23_canonical_fermi_nested_coupling_and_negative_association.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -33,3 +41,7 @@
 第八章从模式占据构造位置观测的行列式核，第九章计算零温费米海的区间数涨落，并区分线性项与边界项。
 
 第十章证明三维周期盒正则凝聚的非高斯涨落，第十一章读出有限盒临界窗口的截断极限及其矩。
+
+第二十章证明等能固定数玻色态的球面纯积混合及占据涨落；第二十一章推导有限温加权正则态积混合、粒子约化和模式分块计数。
+
+第二十二章用初等对称系数严格对数凹性推导正则费米占据的有限负协方差；第二十三章从嵌套耦合和分块条件化证明不相交块的负关联。

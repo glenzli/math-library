@@ -23,6 +23,10 @@
 15. [旋转双层潮波、惯性门槛与能量传播](15_rotating_two_layer_internal_tide_and_propagation_threshold.md)
 16. [起伏海底怎样把水平潮流变成向上的内潮](16_internal_tide_conversion_over_small_topography.md)
 17. [内波照到斜坡时，为什么不能像镜面一样反射](17_plane_slope_reflection_and_criticality.md)
+18. [一条内波绕海盆一圈，为什么能离邻线更近](18_internal_wave_trapezoid_ray_returns.md)
+19. [越聚越窄的内波束，在哪里被黏性截住](19_viscous_internal_wave_spectrum_and_cubic_cutoff.md)
+20. [单频潮流椭圆与正反旋转分解](20_tidal_current_ellipse_and_rotary_decomposition.md)
+21. [阻尼与旋转受迫的潮流响应及能量](21_damped_rotating_tidal_velocity_and_rotary_resonance.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -35,3 +39,7 @@
 第八章区分变截面处的水位与能流，第九章让口门水位由外海入射和反射共同决定，并分清水道损失与辐射阻尼。
 
 第十章把可辨识与有限窗口中的分辨能力拆开；第十一章比较观测时刻的精度分配，并检查拟合背景后哪些信息仍在。
+
+第十八章从相位匹配推出梯形盆地的四段回归与聚焦；第十九章将弱黏性与几何压缩化为可迭代的三次截止频谱。
+
+第二十章用矩阵和复旋转分量推导单频潮流椭圆的几何、协方差与转向；第二十一章比较阻尼旋转线性受迫的正反响应、瞬态和周期能量。

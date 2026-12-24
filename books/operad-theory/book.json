@@ -99,6 +99,46 @@
       "title": "第十七章　两边乘积都是零，三项组合还能留下什么"
     },
     {
+      "id": "poisson-operad-and-partition-normal-forms",
+      "file": "18_poisson_operad_and_partition_normal_forms.md",
+      "title": "第十八章　Poisson 运算：先在各块做李括号，再把它们相乘"
+    },
+    {
+      "id": "commutator-filtration-and-poisson-rees-operad",
+      "file": "19_commutator_filtration_and_poisson_rees_operad.md",
+      "title": "第十九章　把交换子单独记账：从结合运算到 Poisson 运算"
+    },
+    {
+      "id": "rooted-tree-grafting-and-free-prelie-algebras",
+      "file": "20_rooted_tree_grafting_and_free_prelie_algebras.md",
+      "title": "第二十章　把一棵树接到另一棵树上，为什么只产生一种结合差"
+    },
+    {
+      "id": "labelled-rooted-tree-operad-substitution-and-dimension",
+      "file": "21_labelled_rooted_tree_operad_substitution_and_dimension.md",
+      "title": "第二十一章　替换一个根树顶点，为什么必须把孩子重新分配"
+    },
+    {
+      "id": "dendriform-free-planar-binary-trees",
+      "file": "22_dendriform_free_planar_binary_trees.md",
+      "title": "第二十二章　把结合乘法分成左右两半，为什么自由对象变成平面二叉树"
+    },
+    {
+      "id": "half-shuffle-rota-baxter-and-induced-prelie",
+      "file": "23_half_shuffle_rota_baxter_and_induced_prelie.md",
+      "title": "第二十三章　洗牌与积分中的左右乘法，怎样产生 pre-Lie 结构"
+    },
+    {
+      "id": "operadic-signed-insertions-and-hochschild-lie-bracket",
+      "file": "24_operadic_signed_insertions_and_hochschild_lie_bracket.md",
+      "title": "第二十四章　插入改变元数：Hochschild 上链的有符号乘法与 Lie 括号"
+    },
+    {
+      "id": "hochschild-cup-homotopy-and-dual-number-ring",
+      "file": "25_hochschild_cup_homotopy_and_dual_number_ring.md",
+      "title": "第二十五章　Hochschild 杯积的同伦交换与双数代数上同调环"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

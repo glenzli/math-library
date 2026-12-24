@@ -104,6 +104,86 @@
       "title": "第十八章　保留一条旧轨迹，怎样用粒子做出精确的 Gibbs 更新"
     },
     {
+      "id": "rare-gaussian-tail-importance-sampling",
+      "file": "19_rare_gaussian_tail_importance_sampling.md",
+      "title": "第十九章　高斯尾概率几乎抽不到，怎样让一条模拟带回信息"
+    },
+    {
+      "id": "union-rare-event-conditional-mixtures",
+      "file": "20_union_rare_event_conditional_mixtures.md",
+      "title": "第二十章　可能有多种超标，怎样抽中至少一种又不重复计数"
+    },
+    {
+      "id": "annealed-importance-weights-and-reverse-paths",
+      "file": "21_annealed_importance_weights_and_reverse_paths.md",
+      "title": "第二十一章　经过一串中间模型，怎样把归一化常数乘回来"
+    },
+    {
+      "id": "fully-refreshed-annealing-and-thermodynamic-length",
+      "file": "22_fully_refreshed_annealing_and_thermodynamic_length.md",
+      "title": "第二十二章　每一步都能重新混匀时，中间模型怎么摆才省方差"
+    },
+    {
+      "id": "hamiltonian-monte-carlo-and-reversible-proposals",
+      "file": "23_hamiltonian_monte_carlo_and_reversible_proposals.md",
+      "title": "第二十三章　用动量提案移动远一点：跳蛙法与精确接受率"
+    },
+    {
+      "id": "gaussian-leapfrog-stability-and-hmc-scaling",
+      "file": "24_gaussian_leapfrog_stability_and_hmc_scaling.md",
+      "title": "第二十四章　把高斯 HMC 算到底：稳定、共振与维数步长"
+    },
+    {
+      "id": "lagged-markov-coupling-and-unbiased-estimators",
+      "file": "25_lagged_markov_coupling_and_unbiased_estimators.md",
+      "title": "第二十五章　两条链错开一步相遇，怎样精确消掉初值偏差"
+    },
+    {
+      "id": "averaged-coupling-corrections-and-cost-clt",
+      "file": "26_averaged_coupling_corrections_and_cost_clt.md",
+      "title": "第二十六章　把耦合修正摊进时间平均，再计算工作预算"
+    },
+    {
+      "id": "latin-hypercube-exact-covariance-anova",
+      "file": "27_latin_hypercube_exact_covariance_anova.md",
+      "title": "第二十七章　拉丁超立方为什么优先消掉一维波动"
+    },
+    {
+      "id": "latin-hypercube-additive-rates-and-cartesian-strata",
+      "file": "28_latin_hypercube_additive_rates_and_cartesian_strata.md",
+      "title": "第二十八章　光滑函数的分层速度，取决于是否有交互作用"
+    },
+    {
+      "id": "dyadic-hammersley-nets-and-discrepancy",
+      "file": "29_dyadic_hammersley_nets_and_discrepancy.md",
+      "title": "第二十九章　二进制位反转点网与矩形差异度"
+    },
+    {
+      "id": "random-digital-shifts-and-exact-walsh-variance",
+      "file": "30_random_digital_shifts_and_exact_walsh_variance.md",
+      "title": "第三十章　随机数字平移与 Walsh 谱的精确方差"
+    },
+    {
+      "id": "pilot-stratified-neyman-allocation-and-risk-ratios",
+      "file": "31_pilot_stratified_neyman_allocation_and_risk_ratios.md",
+      "title": "第三十一章　分层模拟的最佳抽样比例未知，先做多少试验才合适"
+    },
+    {
+      "id": "adaptive-stratified-sample-recycling-and-bias",
+      "file": "32_adaptive_stratified_sample_recycling_and_bias.md",
+      "title": "第三十二章　预试验样本能否重新计入正式均值，取决于哪些信息决定了配置"
+    },
+    {
+      "id": "gaussian-estimated-control-variates-exact-risk",
+      "file": "33_gaussian_estimated_control_variates_exact_risk.md",
+      "title": "第三十三章　高斯线性控制变量的同样本拟合与精确风险"
+    },
+    {
+      "id": "cross-fitted-control-variates-bias-and-variance",
+      "file": "34_cross_fitted_control_variates_bias_and_variance.md",
+      "title": "第三十四章　交叉拟合控制变量的无偏性与风险"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

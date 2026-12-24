@@ -1300,3 +1300,737 @@ $$
 若覆盖连通、$A_j$ 自身平凡，则 $A_j$ 的常值截面会在 (25.2) 中给出覆盖上的一个非零全纯函数且角色为 $\zeta^j\ne1$，与紧连通曲面上所有全纯函数都是常值矛盾。因此它是非平凡的挠线丛，$h^0(A_j)=0$；由 (25.7) 该微分角色维数是 $h-1$。
 
 </div>
+
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**练习 26.1 解。** $\chi(X)=2-2\cdot2-3=-5$，双面沿三个示性数为零的圆粘合，所以 $\chi(DX)=2\chi(X)=-10$。由 $2-2g(DX)=-10$ 得 $g(DX)=6$。对合的固定集就是三个边界圆，补集是两份原曲面的内部，恰有两个连通分量。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**练习 26.2 解。** 在第一份盘的球坐标 $w=z$ 上 $F(w)=w^m$。第二份用 $w=1/\bar z$，按单位圆反射的定义 $F(w)=1/\bar z^{\,m}=w^m$，故整个球上仍是同一有理函数。第二份中心为 $w=\infty$，局部坐标 $u=1/w$ 给 $F=u^{-m}$，所以阶为 $-m$，即一个 $m$ 阶极点。它恰与第一份中心的 $m$ 阶零点相互对应。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**练习 26.3 解。** $r=e^{-\pi}$ 时 $L=\log(1/r)=\pi$，故两个周期可取 $2\pi$ 和 $2\pi i$。固定方程为 $\xi+\bar\xi\in2\pi\mathbb Z+2\pi i\mathbb Z$。左边为 $2\operatorname{Re}\xi$，所以 $\operatorname{Re}\xi$ 必为 $\pi$ 的整数倍；模 $2\pi$ 的实周期后只剩两种实部 $0,\pi$。每一种实部的虚部模 $2\pi i$ 给一个圆，并且没有其它固定点。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**练习 26.4 解。** 无极点时，$\operatorname{Im} f$ 在整个圆盘上调和，连续接到边界零值，双侧最大值原理给 $\operatorname{Im} f=0$。全纯函数若取值全在实轴，由开映射定理只能恒定。带极点的例子为 $f(z)=z+1/z$，在 $z=0$ 有一阶极点，在 $z=e^{it}$ 上为 $2\cos t$，有限且实。在第二份坐标 $w=1/\bar z$ 上，按实边值反射取 $\overline{f(z)}=\bar z+1/\bar z=1/w+w$，与第一份同式，所以球上的延拓是 $F(w)=w+1/w$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**练习 26.5 解。** 令 $\tau=\tfrac12+i$。有 $\bar\tau=1-\tau$，故共轭将晶格送回自身，且平方为恒等。固定点满足 $z-\bar z=m+n\tau$。取实部给 $m+n/2=0$，所以 $n$ 为偶数；取虚部给 $\operatorname{Im}z=n/2$，即虚部为整数。加减 $\tau$ 可把所有这些水平线移到虚部零，再模实周期一，得到一个固定圆。固定圆的补集的每点都能移到条带 $0<\operatorname{Im}z<1$，这个条带连通，故其在环面上的像连通。定理 26.2 中交换对合的固定集补集恰有两个分量，所以此对合不能是那种交换对合。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**练习 27.1 解。** $f'(z)=m z^{m-1}$，当 $m>1$ 时唯一的内部临界点是零，临界重数 $m-1$；$m=1$ 时无临界点。边界辐角增长 $m$ 倍，故 $d_F=m$。式（27.1）中 $g=0,b=1$，同样给总分歧 $m-1$。双面映射为 $w^m$，另一可能分歧点是无穷远，在源、靶各取倒数坐标又化为 $u\mapsto u^m$，贡献同样的 $m-1$。对 $m=1$ 两处都无分歧。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**练习 27.2 解。** 直接求导得
+$$
+f'(z)=\frac{z[-2az^2+(3+a^2)z-2a]}{(1-az)^2}.
+$$
+零点 $z=0$ 是简单的，因为方括号在零不消失。另求 $2az^2-(3+a^2)z+2a=0$；它在零为正，在一处为 $4a-3-a^2<0$，故有一根在 $(0,1)$。两根的积为一，所以另一根为其倒数而大于一；二者不同，且分母在盘内不为零。于是内部正好有两个简单临界点。$f$ 是三个 Blaschke 因子的积（零有重数二），故 $d_F=3$；圆盘的公式给内部总分歧 $3-1=2$，与直接计算相合。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**练习 27.3 解。** 双面的亏格是 $2\cdot1+2-1=3$，映射的次数为边界度数和 $1+2=3$。所以内部总分歧为 $3+2\cdot1+2-2=5$。这论证给的是各临界点的重数之和。局部次数最多为三，非零贡献是 $1$ 或 $2$，所以可推出临界点个数必在三到五之间；但仅从这个总量及上界不能断定贡献如何分配，更不能由此断言每一种分配都可由映射实现。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**练习 27.4 解。** 对 $\zeta=e^{it}$，令 $\phi_a(\zeta)=e^{i\psi(t)}$ 取局部连续辐角，则
+$$
+\psi'(t)=\frac{\zeta\phi_a'(\zeta)}{\phi_a(\zeta)}
+=\frac{\zeta(1-a^2)}{(1-a\zeta)(\zeta-a)}
+=\frac{1-a^2}{|\zeta-a|^2}>0.
+$$
+最后一步用 $(1-a\zeta)=\zeta\overline{\zeta-a}$。角速度处处正说明边界正向、局部次数一；也可从导数 $\phi_a'(\zeta)=(1-a^2)/(1-a\zeta)^2$ 不为零直接得到无边界分歧。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**练习 27.5 解。** 写 $B_a(z)=(z-a)/(1-az)$。实参数给 $B_a(1/\bar z)=(1-a\bar z)/(\bar z-a)=1/\overline{B_a(z)}$；对分子 $z$ 也有同样形式，故商 $F=z/B_a$ 满足 $F(1/\bar z)=1/\overline F(z)$，在零极点处由亚纯性延续等式。对 $0<x<a$，$F(x)=x(1-ax)/(x-a)<0$。令 $F(x)=-1$，得 $a x^2-2x+a=0$，较小根为
+$$
+x=\frac{1-\sqrt{1-a^2}}{a}=\frac{a}{1+\sqrt{1-a^2}}\in(0,a).
+$$
+所以一个内部实点已经映到单位圆，确实违反了命题要求的原像等式。
+
+</div>
+
+## 第二十八章
+
+### 特殊除子的维数界
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 假设 $\ell(D)=4$；Riemann–Roch 给
+$$
+\ell(D)-\ell(K-D)=4+1-5=0.
+$$
+故剩余空间也得有四维，两空间都非零。引理 28.1 说明乘积张成空间至少有 $4+4-1=7$ 维；但其中每个函数属于 $\mathcal L(K)$，其维数只有五，矛盾。等价地，Clifford 界为 $\ell(D)\le1+4/2=3$。即使声称的意思是「至少四维」而非恰好四维，也会因乘积维数更大而得到同一矛盾。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** Riemann–Roch 给 $\ell(K-D)=\ell(D)+g-3\ge g-1\ge1$。因此适用 Clifford 界，得到 $\ell(D)\le2$，结合假设恰为二。若 $D$ 有基点 $p$，则 $\ell(D-[p])=2$。对次数一除子 $D'=D-[p]$，Riemann–Roch 给 $\ell(K-D')=\ell(D')+g-2=g\ge2$，从而再次应用 Clifford 界得到 $\ell(D')\le1+1/2<2$，矛盾。所以无基点。两条基函数都非零，射影映射 $[f_0:f_1]$ 在归一化后有定义，并且不可能恒定（否则两函数成比例）。由第十二章的超平面截痕公式，任一点的拉回除子次数为 $\deg D=2$，就是该非恒定球面映射的次数。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 这里 $K=2F$，$y$ 在每个无穷远点的极点阶为四，而 $x$ 为一。根据式 (28.3) 前的偶奇分解和极点界，具体列得：
+
+- $m=0$：$1$，一维。
+- $m=1$：$1,x$，二维。
+- $m=2$：$1,x,x^2$，三维。
+- $m=3$：$1,x,x^2,x^3$，四维。
+- $m=4$：$1,x,x^2,x^3,x^4,y$，六维。
+- $m=5$：$1,x,x^2,x^3,x^4,x^5,y,xy$，八维。
+
+这些列出的基向量互相独立，因为奇偶两部分相分且各部分多项式基独立。剩余空间为 $\mathcal L((2-m)F)$，在 $m=0,1,2$ 时依次三、二、一维，在 $m\ge3$ 时是零。因此只有 $m=0,1,2$ 是本章定理的等号实例；$m=3$ 虽有 $\ell(3F)=4=1+\deg(3F)/2$，但已经不特殊。$m=4,5$ 则维数分别超过对应形式右端五、六，正说明不可将特殊假设删去。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 设 $d=\deg D$，且 $\ell(D)=1+d/2$。若 $p$ 是基点，由第十二章的维数判据，$\ell(D-[p])=\ell(D)>0$。由于 $\mathcal L(K-D)\subseteq\mathcal L(K-D+[p])$，新的剩余空间仍非零。应用 Clifford 界即得
+$$
+1+d/2=\ell(D-[p])\le1+(d-1)/2,
+$$
+矛盾。因此 $D$ 无基点。剩余除子本身两侧空间也非零，而且 Riemann–Roch 给
+$$
+\ell(K-D)=\ell(D)-d-1+g=g-d/2
+=1+\deg(K-D)/2 .
+$$
+它同样达到等号，所以把刚才的基点论证用于 $K-D$，也不可能有基点。这里仅证明一个达到等号时的必要条件，而非完整的等号分类。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 因 $g=4,d=3$，Riemann–Roch 给 $\ell(D)=\ell(K-D)\ge2$，而 Clifford 给 $\ell(D)\le1+3/2=5/2$，整数维数只能为二。剩余除子也为次数三、维数二。若 $D$ 有基点 $p$，$D-[p]$ 是次数二且维数二的除子；按练习 28.2 会给出次数二的球面映射，与非超椭圆假设矛盾。同理 $K-D$ 无基点。分别以两空间的任一基构造第十二章的射影映射，均非恒定、无基点，并且各自次数为三，得到两条三重球面映射。这里没有推出二者必不相同；在除子类相同的情形两线性系可以对应同一映射，选基只会改变目标射影坐标。
+
+</div>
+
+## 第二十九章
+
+### 无基点乘法的核与缺口
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** $a=4,b=2$ 时，$\ell(E-D)=\ell(-2[\infty])=0$。源空间维数 $2\ell(E)=2\cdot3=6$，目标维数 $\ell(6[\infty])=7$，故秩六、余核一。直接相乘得到单项式
+$$
+1,z,z^2,z^4,z^5,z^6,
+$$
+遗漏 $z^3$。若 $b=3$，核维数仍为零（差除子次数为负一），源空间维数八，目标维数八；此时两组次数是 $0,1,2,3$ 与 $4,5,6,7$，恰好无缝接起，没有遗漏，乘法为同构。可见不是必需 $b\ge a$，差一仍然能满射。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 由 $\ell(K)=5$，源空间维数十。Riemann–Roch 给 $\ell(K-D)=g-1-d+\ell(D)=4-3+2=3$，定理 29.1 说明核恰三维。目标维数 $\ell(K+D)=g-1+d=7$，因为剩余除子 $-D$ 为负次数，没有非零截面。由秩零度定理，像维数 $10-3=7$，故余核为零，乘法满射。这一步只用了已知的完整笔束维数和负次数消失；并没有需要另外判断若干任意除子是否特殊。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** $e\ge 2g+d-1$ 保证 $\deg(E-D)\ge2g-1$，同时 $\deg E$、$\deg(E+D)$ 也严格超过 $2g-2$。三项都可以直接用非特殊次数公式，于是
+$$
+\ell(E-D)=e-d+1-g,\quad
+\ell(E)=e+1-g,\quad
+\ell(E+D)=e+d+1-g.
+$$
+核由第一项给出。像维数为
+$$
+2(e+1-g)-(e-d+1-g)=e+d+1-g,
+$$
+恰满目标，故余核为零。需要的只是 $W$ 的维数为二并无共同零点；不要求整个 $\mathcal L(D)$ 恰好只有两条基向量。这个范围是便于验算的充分次数条件，不是说在较小次数上一定无法满射。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 由于 $E=D$，核由 $\mathcal L(0)=\mathbb C$ 给出，恰为一维。源是二维空间的张量平方，维数四，所以像恰三维。所有乘积已由 $f_0^2,f_0f_1,f_1^2$ 张成，故这三个生成元必线性独立；也可直接从非恒定亚纯函数 $f_1/f_0$ 不可能满足非零的二次常系数多项式看出。对于 $g\ge2$ 的超椭圆曲面，$D=F$ 时完整空间基为 $1,x$，由式 (28.3) 有 $\ell(2F)=3$，所以 $1,x,x^2$ 恰给全部目标方向，乘法在这个次数上满射。其他曲面或别的笔束未必如此，核的确定本身不承诺目标维数只有三。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** $E=2F$ 的完整空间基为 $1,x,x^2$。源的六个基张量可取
+$$
+1\otimes1,\ 1\otimes x,\ 1\otimes x^2,\quad
+x^2\otimes1,\ x^2\otimes x,\ x^2\otimes x^2.
+$$
+它们的乘积依次为 $1,x,x^2,x^2,x^3,x^4$，故秩五，单一独立关系为 $1\otimes x^2-x^2\otimes1$。这也和定理给 $\ell(E-D)=\ell(0)=1$ 一致。目标 $\mathcal L(4F)$ 基为 $1,x,x^2,x^3,x^4,y$，余核由 $y$ 的类张成，维数一。式 (29.6) 的结果是 $\ell(D)-2=3-2=1$，吻合。将这些函数乘上典范微分 $dx/y$ 之后，缺口便表现为不能由现有乘积生成的 $dx$。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 取原函数 $F(z)=z+z^2/2$。若两根为 $z_1,z_2$，则 $z_1+z_2=-c_1$、$z_1z_2=c_2$，故
+$$
+ F(z_1)+F(z_2)=-c_1+\tfrac12(c_1^2-2c_2)
+   =-c_1-c_2+\tfrac12c_1^2 .
+$$
+在零系数处导数是 $-\dot c_1-\dot c_2$。式 (30.5) 右侧恰为 $-\dot c_1f_0-\dot c_2f_1$，其中 $f_0=f_1=1$，完全一致。特别，即使根在原点重合，$c_2$ 的变化也可被一阶导数读到。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 切向主部为 $-v_1z^{-1}-v_2z^{-2}-v_3z^{-3}$，与微分作乘积后，留数恰是
+$$
+ -A v_1-B v_2-C v_3.
+$$
+对三条微分，设对应前三系数依次为 $(A_i,B_i,C_i)$，$1\le i\le3$。三条配对线性函数在系数空间上独立，当且仅当
+$$
+ \det\begin{pmatrix}A_1&B_1&C_1\\A_2&B_2&C_2\\A_3&B_3&C_3\end{pmatrix}\ne0.
+$$
+这也是它们在同一点的二阶 Taylor 截断空间中独立的条件。系数矩阵是截断喷流的完整取值，而非仅在 $p$ 处求三个函数值。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 普通点取 $z=x-x(p)$，两微分的前两个系数为 $(h_0,h_1)$ 与 $(x(p)h_0,x(p)h_1+h_0)$，$h_0\ne0$。行列式 $h_0^2$ 非零，故秩二，核维数零，(30.6) 给 $\ell(D)=1$。分歧点取 $x=x(p)+z^2$，两微分的前两系数是 $(h_0,h_1)$ 和 $(x(p)h_0,x(p)h_1)$，因此秩一，核维数一，$\ell(D)=2$。二重覆盖在分歧值 $x(p)$ 的计重数纤维恰为 $2[p]$，它与所有普通纤维线性等价。覆盖值稍离此分歧值时，两根在 $z$ 坐标中从方程 $z^2-t=0$ 分开，局部 $c_1=0,c_2=-t$。这是非零的一阶变分，且在同一 Abel–Jacobi 纤维内，故生成核。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** $K-D$ 的次数为零。次数零线丛的非零全纯截面若存在，零除子次数为零，所以处处不消失，从而线丛平凡；反方向平凡线丛的常数截面空间恰一维。因此 $\ell(K-D)=1$ 当且仅当 $K-D$ 为主除子，否则为零。由 (30.6)，前一种情况秩 $g-1$，后一种秩 $g$，正好给所求临界条件。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** $\ell(D)=1$ 时 (30.6) 给导数秩 $d$，因此作为 $\mathbb C^d\to\mathbb C^g$ 的局部全纯坐标映射导数单射。选取 $d$ 个目标局部坐标使相应微分子矩阵可逆，由全纯逆函数定理，这些坐标足以在某个源邻域唯一辨认其点，剩余目标坐标是它们的全纯函数；所以在此邻域为嵌入。证明适用于多重除子，因为系数坐标在该点仍是光滑局部坐标。有序积到对称积的商映射在根重合处的导数可能不单射，故有序加点映射的微分可以降秩。这不影响无序空间的嵌入性质。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 平凡线丛的转移函数可取全部为一，截面 $1$ 的局部坐标为常数一。其一阶变分必须满足
+$$
+ u_i-u_j=a_{ij}.
+$$
+这正说 $a$ 为 Čech 余边界，等价于 $\xi=0$；若余边界则选对应的 $u_i$ 即可提升。因此 $\Phi_L$ 把 $\xi$ 送到以 $1$ 评估后得到的 $\xi$ 自身，核为零。这里 $h^0(L)=1=r+1$，故由 (31.6)，$W_0^0$ 的行列式切空间为零。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 令 $s$ 为唯一方向的非零截面，则 Petri 映射可以辨认为乘 $s$ 从 $H^0(K\otimes L^{-1})$ 到 $H^0(K)$。若 $s\eta$ 恒零，在 $s$ 不为零的非空开集有 $\eta=0$；全纯性及连通性给 $\eta$ 恒零，因此 $\mu_L$ 单射。由 Riemann–Roch，$h^0(K\otimes L^{-1})=g-d$，代入 (31.8) 得切维数 $d$。这一单射论证只用非零截面在某开集不消失，不要求它的零除子是无重的；所以即使重除子，仍与第三十章的切秩公式一致。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 代入 (31.10)，有
+$$
+ \dim T_{[L]} W_3^1=6-5-2+h^0(K\otimes L^{-2})
+ =-1+h^0(K\otimes L^{-2}).
+$$
+左端是线性空间维数，非负，故残余线丛至少有一个截面。其次数为 $2g-2-2d=8-6=2$。若存在两条独立截面，则它们的商给一个非恒定亚纯函数，极点总阶不超过二（极点只能来自分母截面的零除子，公零点只会降低总阶）。它诱导到球面的次数一或二映射，次数一使曲面为球面，次数二使之超椭圆，两者均与假设矛盾。故该截面空间恰为一维，切空间维数为零。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 残余线丛 $K\otimes L^{-2}$ 次数为 $2\cdot4-2-2\cdot3=0$，故其截面空间只有在它平凡时维数一，否则维数零。因为 $2d-g-2=6-4-2=0$，式 (31.10) 给
+$$
+ \dim T_{[L]} W_3^1=
+ \begin{cases}
+ 1,&K\simeq L^{\otimes2},\\
+ 0,&K\not\simeq L^{\otimes2}.
+ \end{cases}
+$$
+切维数一并不自动说明存在实际全纯一参数线丛族：它只证明一阶秩条件允许该方向，没有证明高阶条件可继续求解。即使一阶切线为一维，行列式轨迹也可能在此点是孤立的非约化点。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 对 $L=\mathcal O(F)$，$h^0(L)=2$。在 $W_2^0$ 中秩界只要求至少一个截面，实际秩比界低一，所以相关子式的一阶变化全零，切空间为完整 $H^1(X,\mathcal O_X)$，维数 $g$。但在 $W_2^1$ 中恰处于秩界，(31.10) 给
+$$
+ \dim T_{[L]}W_2^1
+ =4-g-2+h^0((g-3)F)=4-g-2+(g-2)=0 .
+$$
+同一 $[L]$ 在两个不同秩条件中自然有不同切空间。前者的集合是有效次数二除子 Abel–Jacobi 的像，源对称积维数为二，像局部维数至多二（由紧源上的全纯映射的适当性及解析像定理）。$g\ge3$，故前者的行列式切维数 $g$ 严格大于其集合维数。这个结论并不将较大切空间解释为实际有 $g$ 参数的有效线丛族。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 这里 $\delta=1-1/2-1/3-1/8=1/24$。故 (32.1) 给 $|G|=24(2g-2)=48(g-1)$，严格小于 $84(g-1)$。分歧阶八比等号情形的七大，反倒使 $\delta$ 增大，因而固定 $g$ 时允许的群阶更小。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 记 $N=84(g-1)$。三个值的原像个数依次为 $N/2,N/3,N/7$，对应点的分歧贡献为 $1,2,6$。所以总贡献是
+$$
+N\left(\tfrac12+\tfrac23+\tfrac67\right)=\frac{85N}{42}.
+$$
+商亏格为零，Riemann–Hurwitz 给 $2g-2=-2N+85N/42=N/42$，与 $N=84(g-1)$ 一致。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 四点时 $\delta=2-\sum_{i=1}^4 1/m_i$。四个阶全二给零，不容许；至少一项阶不小于三，所以倒数和至多 $3/2+1/3=11/6$。因此 $\delta\ge1/6$，且等号需要 $(2,2,2,3)$。由 (32.1) 得 $|G|\le6(2g-2)=12(g-1)$。这是只用这类分歧阶得到的数值界，不断言每个亏格都能实现等号资料。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 归纳得 $f^{\circ m}(z)=z+ma z^k+O(z^{k+1})$。若在 $m$ 次时成立，再将该式代入 $f$：新加的一项是 $a(z+O(z^k))^k=a z^k+O(z^{k+1})$，所以系数确实加一份 $a$。在复数域任何正整数 $m$ 都有 $ma\ne0$，故没有正次迭代能成为恒等芽。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 自由作用没有分歧，(32.1) 变为 $g-1=|G|(h-1)$。因 $g\ge2$，商亏格 $h\ge2$；于是 $h-1$ 是正整数，得整除性与不等式。$g=8$ 时 $g-1=7$，由公式只可能取阶一或七；非平凡候选的商亏格为二。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 取 $g=3,p=2$，得 $r=8-4h$。于是 $(h,r)$ 只能是 $(0,8),(1,4),(2,0)$。前两种都有正偶数分歧值，可给每个穿孔单值变换一；后一种有商亏格二且无分歧，可从把手基本群映到 $\mathbb Z/2$。命题 33.1 逐项保证可构造，源亏格由同一方程确为三。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** $h=0,p=5$ 时 $2g-2=-10+4r$，即 $g=2r-4$。若 $r=3$，$g=2$，例如用 $(1,1,3)$；若 $r=4$，$g=4$，例如用 $(1,4,1,4)$。两组在 $\mathbb Z/5$ 中都非零且和为零，并且至少一个非零元素生成全群，得到连通循环覆盖。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 代入得到 $2g-2=3(2-2)+2=2$，所以整数公式给 $g=2$。然而穿孔环的单值变换必须非零，它却是 (33.2) 中唯一的一项，不能同时等于零。把手环的交换子在循环群中也不能替它抵消。因此这个配额符合 Euler 数，却没有相容的换页。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 无分歧时 $g-1=p(h-1)$，代入 $g=4,p=3$ 得 $h=2$。在任意亏格二的目标上，把一个把手环送到 $\mathbb Z/3$ 的一，其他三个把手环送到零。全部交换子关系自动满足，这个满射给连通正则三重覆盖。拉回复结构后，甲板变换给自由三阶全纯作用，源的亏格为四。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 若原生成元为 $\tau$，三条实际的换页为 $\tau,\tau,\tau^3$。改以 $\sigma=\tau^3$ 为生成元，则 $\sigma^2=\tau^6=\tau$、$\sigma=\tau^3$，所以同一组换页记成 $(2,2,1)$。这两组都满足和为零，改变的是对同一个甲板群的编号，不是覆盖映射。由 $2g-2=-10+3\cdot4=2$，源亏格为二。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 竖直路长为 $\int_{y_1}^{y_2}dy/y=\log(y_2/y_1)$。对任意路径，长度至少是 $\int |dy|/y$，而后者至少为 $|\int dy/y|=\log(y_2/y_1)$。横向运动只会增大第一个积分的不等式，不能抵消所需的竖向变化。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 在 $z$ 处，对任一非零切向量，长度比是
+$$
+\frac{|a|(1-|z|^2)}{1-|a|^2|z|^2}.
+$$
+对 $u=|z|^2$，分式 $(1-u)/(1-|a|^2u)$ 的导数为 $(|a|^2-1)/(1-|a|^2u)^2<0$。故全局最大值在 $z=0$ 取得，等于 $|a|<1$，没有任何切向等号。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 令 $G=\varphi_{F(z)}\circ F\circ\varphi_z^{-1}$，则 $G(0)=0$。对 $u=\varphi_z(w)\ne0$，Schwarz 引理给 $|G(u)|\le|u|$；按 (34.1)，距离取等当且仅当模取等。由 Schwarz 引理的非零点等号情形，$G$ 为旋转，故 $F$ 是圆盘自同构。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 代入 $C(v)=(v-i)/(v+i)$ 并约去分式分母，(34.1) 中的模变成 $\tau=|z-w|/|z-\bar w|$。因为 $|z-\bar w|^2-|z-w|^2=4\operatorname{Im}z\,\operatorname{Im}w$，有
+$$
+\cosh(2\operatorname{artanh}\tau)
+=\frac{1+\tau^2}{1-\tau^2}
+=1+\frac{|z-w|^2}{2\operatorname{Im}z\,\operatorname{Im}w}.
+$$
+商中可以把 $x'+iy$ 换成 $x'+j+iy$，$j\in\mathbb Z$。令 $\delta=\operatorname{dist}(x-x',\mathbb Z)$，按 (34.2) 最小横距就是 $\delta$，所求为 $\operatorname{arcosh}(1+\delta^2/(2y^2))$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 切向取等推出全纯不分歧覆盖。由 Euler 示性数乘次数，$d=(g(X)-1)/(g(Y)-1)=(5-1)/(3-1)=2$。面积也按次数乘二，因为度量由覆盖拉回，每个可均匀覆盖的小片出现两份。若 $g(X)=4$ 则算出 $3/2$，不是整数，因而给定亏格下不可能在任何非零切向量取等。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 周长 $2\pi/T$，内侧面积 $2\pi\int_T^\infty t^{-2}dt=2\pi/T$。从 $T$ 到 $2T$ 的径向路长 $\int_T^{2T}dt/t=\log2$，由长度下界 $\int |dt|/t$ 已知这是两圈之间距离。$T\to\infty$ 时前两项趋于零，第三项保持 $\log2$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 面积的密度是 $\lambda_L(t)^2\,dt\,d\theta$，所以
+$$
+\operatorname{area}(a<t<b)=\frac{2\pi^2}{L}
+  \left(\cot(\pi a/L)-\cot(\pi b/L)\right).
+$$
+当 $b\uparrow L$，第二个余切趋于负无穷，故面积发散。尖点则以 $2\pi/t^2$ 在 $t\to\infty$ 的可积为特征，任何 $t>a>0$ 的尾面积有限。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** $L=2\pi$，中圈 $t=\pi$ 的欧氏半径为 $e^{-\pi}$。由命题 35.1，核心长 $2\pi^2/(2\pi)=\pi$；绕两圈的最短长是 $2\pi$。模数 $L/(2\pi)=1$，公式 $\pi/\operatorname{mod}(A_\rho)$ 的确给 $\pi$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 在原点附近 $\sin x=x-x^3/6+O(x^5)$，所以 $x/\sin x=1+x^2/6+O(x^4)$。令 $x=\pi t/L$，在固定区间上可用同一 Taylor 余项界，故
+$$
+\lambda_L(t)=\frac1t+\frac{\pi^2 t}{6L^2}+O(L^{-4}).
+$$
+因此差为一致 $O(L^{-2})$，乘 $L^2$ 后一致趋向 $\pi^2 t/6$。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 新坐标 $q=\exp(2\pi i w/c)$ 将平移一步识别掉，且 $(2\pi/c)\operatorname{Im}w=\log(1/|q|)$、$|dq|=(2\pi/c)|q||dw|$，故度量仍为 $|dq|/(|q|\log(1/|q|))$。也可直接用上半平面的等距伸缩 $w\mapsto w/c$，把该平移共轭到步长为一的平移。仍只有一个边界固定点，不可能保持一条两端不同的测地线，因此不会产生核心闭测地线。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** $X_r=(\sinh r\cosh s,\sinh r\sinh s,\cosh r)$，$X_s=(\cosh r\sinh s,\cosh r\cosh s,0)$。代 Lorentz 型分别得 $|X_r|^2=1$、$|X_s|^2=\cosh^2r$、$\langle X_r,X_s\rangle=0$。路径速度范数至少为 $|\dot r|$，从 $(s,r)$ 到轴要让 $r$ 变到零，任一路线长度至少 $|r|$；固定 $s$ 直走达到这个值。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** $\sinh w=1$、$\cosh w=\sqrt2$，所以面积为 $2\ell$，两边界各长 $\sqrt2\ell$。共形高度差为 $2\arctan1=\pi/2$，因此模数为 $\pi/(2\ell)$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 差为
+$$
+\frac{\pi-2\arctan(\sinh w)}{\ell}
+=\frac{2}{\ell}\arctan\frac1{\sinh w}.
+$$
+当 $w\to\infty$，$1/\sinh w=2e^{-w}+O(e^{-3w})$，$\arctan z=z+O(z^3)$，所以差为 $4e^{-w}/\ell+O(e^{-3w}/\ell)$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 相交角的正弦为 $1/2$，而 $\sinh w=1$。所以横穿长度为 $2\operatorname{arsinh}2$。正交穿越的长度为 $2w=2\operatorname{arsinh}1$，严格更短。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 由 (36.2)，长度
+$$
+\int\sqrt{\dot r^2+\cosh^2r\,\dot s^2}\,dt
+\ge\int |\dot r|\,dt\ge2w.
+$$
+等号要求 $\dot s=0$ 几乎处处，且 $r$ 不倒退，因此路线只是固定轴坐标的一条法向段，重参数化不改变长度。路线若跨周期边界，可以先把 $s$ 沿路径提升到实线，判定相同。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 令 $C=\cosh(d/2)$、$S=\sinh(d/2)$。$AGA^{-1}$ 的两个非对角项为 $e^\ell S$ 与 $e^{-\ell}S$，而 $G^{-1}$ 在非对角项换号。于是积的迹为 $2C^2-(e^\ell+e^{-\ell})S^2=2[1-2\sinh^2(\ell/2)S^2]$。若 $\ell=2\operatorname{arsinh}1$，(37.2) 给 $\sinh(d/2)\ge1$，即 $d\ge2\operatorname{arsinh}1$，由 $\cosh d=1+2\sinh^2(d/2)$ 又得 $\cosh d\ge3$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** $g^{-1}h(z)=z+e^{-\ell}b$，再共轭给 $z+e^{-(n+1)\ell}b$。因 $b\ne0$，每一项都不恒等；但它们在 Möbius 变换群中收敛于恒等元。离散子群中恒等元必须孤立，所以这种共端点而不同轴的情形不可能发生。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 若两个带内点投到同一点，则其中一个是另一个经某覆盖变换 $\gamma$ 的像。若 $\gamma$ 保持该轴，轴稳定子取商时已将两点识别，不能算新重叠；若 $\gamma$ 不保持该轴，它把同一宽度的带移到另一提升的带。轴间距至少 $2w(\ell)$，而两带半宽之和更小，所以两带不相交，排除了第二种。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 先用 $\sinh(\ell/2)=\ell/2+\ell^3/48+O(\ell^5)$ 得
+$$
+A_\ell=4-\ell^2/6+O(\ell^4).
+$$
+由 $2\arctan(1/x)=\pi-2\arctan x$（$x>0$）及 $\arctan x=x-x^3/3+O(x^5)$，得到
+$$
+m_\ell=\frac\pi\ell-1+\frac{\ell^2}{24}+O(\ell^4).
+$$
+最后，$\operatorname{arsinh}z=\log(2z)+O(z^{-2})$ 在 $z\to\infty$ 时成立，取 $z=1/\sinh(\ell/2)$ 即得 $w(\ell)=\log(4/\ell)+O(\ell^2)$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 把穿过领圈的每一段抬到该轴的一条带。横截核心的提升测地线与轴只交一次，且有 $\sinh r(t)=\sin\eta\sinh(t-t_0)$，故在穿过该交点的连通带段内由一侧界走到另一侧界。每个交点对应参数圆上不同的连通带段，每段至少长 $2w(\ell)$。对不重叠的段求和得所需下界。若没有证明每个交点独占一段，直接相加可能把同一段长度数了几次，便只能得单次下界而不能乘 $N$。
+
+</div>
+
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 行列式为 $1-2^2-3^2-4^2-2\cdot2\cdot3\cdot4=-76$。Gram 矩阵实对称，行列式为负而迹为正三，不能是三个负特征值，故恰一负两正，这是所需的 Lorentz 签名。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 记 $C=C_{ij}$、$S=S_{ij}$。$n_j+Cn_i$ 的平方为 $1-2C^2+C^2=1-C^2=-S^2$，所以除以 $S$ 后平方为 $-1$。两垂足分子内积为 $-C+C+C-C^3=-CS^2$，故垂足内积为 $-C$，距离为 $\operatorname{arcosh}C=x_{ij}$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 设 $q=\cosh a>1$，则 $\cosh x=(q+q^2)/(q^2-1)=q/(q-1)$。要求 $x=a$ 等价于 $q=q/(q-1)$，解得 $q=2$，所以唯一的所求长度是 $a=\operatorname{arcosh}2$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 对 (38.3) 的 $a_i$ 求导，得
+$$
+\frac{\partial x_{jk}}{\partial a_i}
+=\frac{\sinh a_i}{\sinh x_{jk}\,\sinh a_j\,\sinh a_k}>0.
+$$
+三边都正，分母非零，因此对边增长使这条接缝严格增长。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 拆开右侧为 $\cosh a_i/(\sinh a_j\sinh a_k)+\coth a_j\,\coth a_k$。前项趋零，后项趋 $\coth a_k>1$，故 $x_{jk}\to\operatorname{arcosh}(\coth a_k)$，是有限正数；增长的分子与分母中都有 $a_j$ 引起的同阶指数项。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 六边形交替边中留下三条；每条在两块中各有一份，对应端点分别被相邻接缝识别，于是两段接成一个圆，共三个。Euler 数是两块盘贡献的二减去三条公共区间贡献的三，即 $-1$。每块六边形面积 $4\pi-6(\pi/2)=\pi$，边界线段无面积，所以面积相加给 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 由 $a=L/2$，(39.2) 给 $\cosh x=(2/a^2)(1+O(a^2))$。所以 $x=\log(4/a^2)+O(a^2)=2\log(4/L)+O(L^2)$。第三十七章给半领圈宽 $w(L)=\log(4/L)+O(L^2)$，因此这里 $x-2w(L)=O(L^2)$。这是多边形长度与领圈界的比较，不等于在任意曲面中断言它们的边沿处处相接。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 反定向的三次粘接保持整体可定向，并把所有边界消掉，所得曲面连通。每条粘合圆 Euler 数零，所以总 Euler 数为 $-1-1=-2$；闭定向曲面因此亏格二。面积相加得 $4\pi$，并与闭曲面的 Gauss–Bonnet $\operatorname{area}=-2\pi\chi$ 一致。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 令第一侧全局坐标为 $(t,q)=(r,s)$，第二侧为 $(t,q)=(-r',\tau-s')$。在边界上由 (39.3) 两边的 $q$ 一致。每一侧的度量都成为 $dt^2+\cosh^2 t\,dq^2$，因为反射坐标只让微分变号且 $\cosh$ 为偶函数。$\tau$ 是常数，求微分时消失，所以不影响跨缝局部表达式。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 两块六边形分别有同一套三条接缝边，因此它们在三条交替边长度固定的条件下全等，另一组三对边长分别相同。原来的每条闭边界正由一对这样的边组成，故各占一半。这个证明以给定所述接缝切分为假设；单凭全等性并不证明任意一条裤子都具备这样的切分。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 裤子有 Euler 数 $-1$；自粘两边是沿圆的粘合，Euler 数不变，且剩下第三条边界。由 $2-2g-1=-1$ 得 $g=1$。面积为原两块直角六边形面积之和 $2\pi$（粘合圆是面积零集），也由 Gauss–Bonnet 对曲率负一及测地边界得 $-\operatorname{Area}=2\pi\chi=-2\pi$。滑动量只改变边界点的配对，不改局部度量、这些面积或拓扑量。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 由 $\cosh^2(d/2)=(\cosh d+1)/2$，代入 (40.1) 得 $[\cosh(b/2)+\cosh\ell]/[2\sinh^2(\ell/2)]$，再用 $\cosh(b/2)+1=2\cosh^2(b/4)$、$\cosh\ell=1+2\sinh^2(\ell/2)$，即 $C^2=1+\cosh^2(b/4)/\sinh^2(\ell/2)$。固定 $b$ 时 $\sinh(\ell/2)=\ell/2+O(\ell^3)$，故 $C=2\cosh(b/4)/\ell\,(1+O(\ell^2))$，又 $d=2\operatorname{arcosh}C=2\log(2C)+O(C^{-2})$，所以
+$$
+d=2\log(1/\ell)+2\log(4\cosh(b/4))+O(\ell^2).
+$$
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 利用 $(\operatorname{arcosh}x)'=(x^2-1)^{-1/2}$，第一次求导得 $C\sinh(s/2)/\sqrt{C^2\cosh^2(s/2)-1}$。平方后分母平方比分子平方大 $C^2-1>0$，故绝对值小于一。再次求导并用 $\cosh^2-\sinh^2=1$，得 (40.5) 的第二式，其分子、分母均正。$L''(0)=C/(2\sqrt{C^2-1})$，而 $L$ 是偶光滑函数，所以
+$$
+L(s)=2\operatorname{arcosh}C+\frac{C}{4\sqrt{C^2-1}}s^2+O(s^4).
+$$
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 边界弧长参数模 $\ell$ 定义，所以增加 $\ell$ 后识别相同。按标记 holonomy，零滑动的矩阵 $B_0$ 被改为 $B_\ell=B_0 A_\ell$；其长度满足 $\cosh(L(\ell)/2)=C\cosh(\ell/2)>C=\cosh(d/2)$，故 $L(\ell)>d$。这不是同一条未标记曲线的长度变化，而是同一几何中追踪了经过一整圈 Dehn 扭转的新闭路类。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 当 $s\to+\infty$，$X=C\cosh(s/2)=Ce^{s/2}(1+e^{-s})/2$。$\operatorname{arcosh}X=\log(X+\sqrt{X^2-1})=\log(2X)+O(X^{-2})$。所以 $L(s)=s+2\log C+2\log(1+e^{-s})+O(e^{-s})=s+2\log C+O(e^{-s})$。由偶性 $L(s)=L(-s)$，负无穷时把 $s$ 换为 $|s|$ 得相同常数和 $O(e^{-|s|})$ 的误差。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** $A^{-1}=xI-A$、$B^{-1}=yI-B$，代入交换子迹后四项为 $xyz,-x(yz-x),-y(xz-y),z^2-2$；相加得 $x^2+y^2+z^2-xyz-2$。这一推导只用矩阵行列式一，所以任给实二阶行列式一矩阵，无论它们生成离散群还是稠密子群，恒等式都成立。例如两个同轴平移的有向长度之比为无理数，所生成的轴上平移群不离散，但同样满足该式。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** $x^2+y^2+z^2-xyz=9+16+16-48=-7$，所以 (41.3) 给 $b=4\operatorname{arsinh}(\sqrt7/2)>0$。$\ell=2\operatorname{arcosh}(3/2)>0$。而 $y=z$ 意味着 $\cosh t=\cosh(t+a)$，$a=\ell/2>0$；实数下惟有 $t=-(t+a)$，即 $t=-a/2$，所以 $s=-\ell/2$。三个迹皆大于二，由第 41.3 节的逆向实现论证确实是所构造的曲面。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 式 (41.2) 给 $y=2C\cosh t\ge2C$。若 $y>2C$，则 $\sinh t=\pm\sqrt{y^2/(4C^2)-1}$，所以
+$$
+z=\cosh a\,y\ \pm\ \sinh a\sqrt{y^2-4C^2}.
+$$
+正号对应 $t>0$、负号对应 $t<0$，因 $\sinh a>0$ 两根不同，正号的 $z$ 较大。$y=2C$ 时惟有 $t=0$，两根合并，即零扭转。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 若 $(x',y',z')=(x,z,xz-y)$，解出 $(x,y,z)=(x',x'y'-z',y')$，即所述反变换。代入正变换的三次式为 $x^2+z^2+(xz-y)^2-xz(xz-y)=x^2+y^2+z^2-xyz$，故保持不变量；逆变换当然同样保持。从每步的两个后坐标看 $y_{k+1}=xy_k-y_{k-1}$（$k\ge1$），初值为 $y_0=y,y_1=z$。这也可从 $\cosh(t+ka)$ 的二阶加法递推直接得到。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 令 $c=x/2>1$、$a=\operatorname{arcosh}c>0$，则 $\sinh^2a=c^2-1$。由 (41.3) 重排：
+$$
+(z-cy)^2-\sinh^2a\,y^2
+=-4c^2-4\sinh^2(b/4)
+=-4C^2\sinh^2a .
+$$
+两边除以 $4C^2\sinh^2a$，得到 $v^2-u^2=-1$，且 $u=y/(2C)>0$。取 $t=\operatorname{arsinh}v$ 即 $u=\cosh t$，再由 $v$ 的定义给 $z=2C(\cosh a\cosh t+\sinh a\sinh t)=2C\cosh(t+a)$。令 $\ell=2a,s=2t$，自粘边长 $(\ell,\ell,b)$ 的双曲裤子便按上一章构造给一洞环面，其三迹与指定值一致。这一实现只用了正长度及明示的粘合构造，而不只是形式矩阵恒等式。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** 横向绕圈的极值长度 $L/H=3$，纵向连接为 $H/L=1/3$。背景度量乘四表示长度元乘二、面积元乘四，可相应把任意密度除二，两种加权测量完全不变；也可直接看两个长度尺度同时乘二，比值不变。因此极值长度不改变。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 模数 $\log(e^{4\pi})/(2\pi)=2$，故连接族极值长度二，绕圈族为 $1/2$。指定密度面积 $\int_0^{2\pi}\int_1^{e^{4\pi}}dr\,d\theta/r=8\pi^2$；径向穿过的最短加权长为 $4\pi$（任一路径的 $\log r$ 总变化至少该值），绕一圈最短加权长为 $2\pi$（角坐标提升的净变要达到 $2\pi$）。二者长度平方除面积分别为二、$1/2$，达到已证明的上界。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 公式给 $E(m,n)=(m^2+4n^2)/2$。四个指定斜率分别为 $1/2,2,5/2,4$。任意非零整数对，若 $n\ne0$ 则 $m^2+4n^2\ge4$，若 $n=0$ 则 $m^2\ge1$。故最小值 $1/2$ 在 $(\pm1,0)$ 达到（它们当然本原）。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** $y=1/E_1=2$，$x=\frac y2(E_3-E_1-E_2)=1$，故 $\tau=1+2i$。再次代入得到 $|1|^2/2=1/2$、$|1+2i|^2/2=5/2$、$|2+2i|^2/2=4$，与三个读数全部一致，故这组数据相容。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** 令 $l$ 为受限族最短加权长度，在几乎每个 $a<y<b$ 的水平圆上用 Cauchy–Schwarz，再按宽度 $b-a$ 积分，有 $(b-a)l^2\le L\int_a^b\int_0^L\rho^2\,dx\,dy\le LA_\rho$，故上界 $L/(b-a)$。选密度在该开带内恒一、其他地方为零（边界处读数无关）。所有合法曲线都在带内，最短绕圈长 $L$，总加权面积 $L(b-a)$，达到上界。此密度为可允许的 Borel 密度，不要求处处正。因曲线族变小且 $b-a<H$，极值长度新值增大，正符合单调性。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**解 43.1。** $A$ 固定实轴、竖直轴放大三，矩阵 $\operatorname{diag}(1,3)$，奇异值三和一，$K=3$，距离 $\frac12\log3$。竖直斜率 $(0,1)$ 在源环面极值长度 $1$，目标环面为三，故比值三，达到最优下界；横向比值则为三分之一。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**解 43.2。** $A=\operatorname{diag}(1,1/2)$，奇异值一与二分之一，所以 $K=2$。横向斜率极值长度从 $1/2$ 变为一，比值二；竖直从二变为一，比值二分之一。因此本例达到上确界的是横向而不是竖直；它由最大的奇异值方向而非复坐标的固定名称决定。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**解 43.3。** $A^TA=\left(\begin{smallmatrix}1&1\\1&2\end{smallmatrix}\right)$，特征方程 $\lambda^2-3\lambda+1=0$，根为 $(3\pm\sqrt5)/2$。面积行列式一，所以奇异值比等于较大特征值 $(3+\sqrt5)/2$。斜率 $(1,1)$ 的源向量 $(1,1)$，目标向量 $(2,1)$，两面积都一，极值长度由二变为五，比值 $5/2$，严格小于 $(3+\sqrt5)/2$。真正的最大 Rayleigh 商方向在此无理由必须是某条给定的简单格斜率，所有格方向的稠密逼近才给尖锐下界。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**解 43.4。** 对可逆实矩阵 $A,B$，单位向量上 $\|BAx\|\le s_1(B)s_1(A)$，并且 $\|BAx\|\ge s_2(B)s_2(A)$，故奇异值比不超过两比之积。作用于每点导数 $Dg_{f(x)}Df_x$ 并取上确界得到所需。给定三个标记环面，组合两个最优仿射保持标记映射仍保持标记，最优伸缩不大于此复合的伸缩比，再用上界与对数化积为和，得 $\frac12\log K_{\min}(T_1,T_3)\le\frac12\log K_{\min}(T_1,T_2)+\frac12\log K_{\min}(T_2,T_3)$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**解 43.5。** 共形微分同胚的 $K=1$，于是最优下界 (43.5) 和 (43.3) 迫使 $|\sigma-\tau|=0$。另由共形不变性，保持标记的 $f$ 对每个斜率保留极值长度，特别 $(1,0),(0,1),(1,1)$ 的三个读数完全相同；上一章的重建公式于是给 $\tau=\sigma$。取消标记后，$f$ 可以将这些曲线分别送到别的本原斜率，故不能再比较同名读数；例如 $\tau=i,\sigma=i+1$ 对应同一格、未标记共形映射可为恒等，而同名基方向已被改变。
+
+</div>

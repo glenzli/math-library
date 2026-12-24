@@ -104,6 +104,66 @@
       "title": "第十八章　谁可能在某个最大匹配里被留下"
     },
     {
+      "id": "tutte-matrix-rank-and-perfect-matchings",
+      "file": "19_tutte_matrix_rank_and_perfect_matchings.md",
+      "title": "第十九章　把每条边写成变量，矩阵秩就能认出最大匹配"
+    },
+    {
+      "id": "planar-pfaffian-orientations-and-dimer-counts",
+      "file": "20_planar_pfaffian_orientations_and_dimer_counts.md",
+      "title": "第二十章　平面图的定向让每一份完全匹配同号"
+    },
+    {
+      "id": "weighted-dimer-inclusion-and-pfaffian-minor-identities",
+      "file": "21_weighted_dimer_inclusion_and_pfaffian_minor_identities.md",
+      "title": "第二十一章　只算一次逆矩阵，怎样读出几条指定边的联动"
+    },
+    {
+      "id": "bipartite-dimer-determinants-and-conditioning",
+      "file": "22_bipartite_dimer_determinants_and_conditioning.md",
+      "title": "第二十二章　二部匹配的行列式，怎样随已知的一条边而更新"
+    },
+    {
+      "id": "domino-signed-edges-and-height-reconstruction",
+      "file": "23_domino_signed_edges_and_height_reconstruction.md",
+      "title": "第二十三章　多米诺铺法为什么能记成一张整数高度图"
+    },
+    {
+      "id": "domino-flip-height-lattice-and-exact-distance",
+      "file": "24_domino_flip_height_lattice_and_exact_distance.md",
+      "title": "第二十四章　一次翻转只动一个高度：两种铺法最少翻几次"
+    },
+    {
+      "id": "domino-profile-transfer-and-thin-rectangle-counts",
+      "file": "25_domino_profile_transfer_and_thin_rectangle_counts.md",
+      "title": "第二十五章　多米诺铺法逐列计数时，为何只需记住当前的一条轮廓"
+    },
+    {
+      "id": "rectangular-grid-pfaffian-and-sine-spectral-product",
+      "file": "26_rectangular_grid_pfaffian_and_sine_spectral_product.md",
+      "title": "第二十六章　整个矩形的多米诺铺法为什么等于一串正弦频谱的乘积"
+    },
+    {
+      "id": "total-unimodularity-and-row-sign-balancing",
+      "title": "第二十七章　全幺模的子行符号判据：不列举行列式，改做正负配平",
+      "file": "27_total_unimodularity_and_row_sign_balancing.md"
+    },
+    {
+      "id": "consecutive-ones-and-weighted-interval-packing",
+      "title": "第二十八章　连续一与区间装填：时间表为什么不需要分数任务",
+      "file": "28_consecutive_ones_and_weighted_interval_packing.md"
+    },
+    {
+      "id": "total-dual-integrality-and-face-hilbert-bases",
+      "title": "第二十九章　全对偶整数性：在最优面的紧约束中寻找整数证书",
+      "file": "29_total_dual_integrality_and_face_hilbert_bases.md"
+    },
+    {
+      "id": "box-tdi-polymatroids-and-greedy-dual-lifting",
+      "title": "第三十章　多拟阵的盒约束：怎样把贪心解翻译成整数对偶",
+      "file": "30_box_tdi_polymatroids_and_greedy_dual_lifting.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -23,6 +23,12 @@
 14. [一个能量矩阵，怎样认证所有时刻的衰减](14_lyapunov_residuals_and_uniform_decay_certificates.md)
 15. [Bernstein 凸包围栏与细分二阶收紧](15_bernstein_convex_hull_and_subdivision_bounds.md)
 16. [开区间 Descartes 变号与有理实根隔离](16_bernstein_descartes_and_rational_root_isolation.md)
+17. [圆周优项与复根的统一误差证书](17_rouche_root_disks_and_uniform_coefficient_certificates.md)
+18. [Bernstein 半平面围栏与多边形绕数](18_bernstein_boundary_enclosures_and_polygon_winding.md)
+19. [每对盒面符号相反，怎样证明盒里真有一个根](19_poincare_miranda_face_sign_root_certificates.md)
+20. [盒里有根以后，怎样确定没有第二根](20_symmetric_jacobian_bounds_and_unique_root_residuals.md)
+21. [不只验一个根：怎样把整个参数区间围进一根管](21_verified_parameter_tubes_and_tangent_predictors.md)
+22. [两根验证管怎么接成一支解，折点该换哪一个参数](22_gluing_certified_branches_and_bordered_folds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -35,3 +41,9 @@
 第九章改为认证整个谱团的子空间与 Ritz 谱；第十章在先验证质量矩阵正定后，利用移位惯性认证广义特征值数目。
 
 第十一章用加权坐标和逐分量传播围住线性解；第十二章分开估计每次修正的运算误差与最后一次可独立核对的残差。
+
+第十七章用严格的圆周比较认证复根与系数扰动；第十八章用 Bernstein 半平面围栏和有向交叉数认证多边形内部根数。
+
+第十九章用 Poincaré–Miranda 盒面符号和区间细分认证多元根的存在；第二十章用 Jacobian 对称下界认证唯一性和残差距离界。
+
+第二十一章验证带参数的整根解管与切线预测误差；第二十二章以重叠根证据接起分支，并通过增广坐标跨过参数折点。

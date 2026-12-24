@@ -30,6 +30,14 @@
 21. [有限维逼近怎样定义 Leray–Schauder 度](21_leray_schauder_degree_by_finite_dimensional_reduction.md)
 22. [单核约化与局部分岔](22_simple_kernel_reduction_and_local_bifurcation.md)
 23. [奇对称、叉形分岔与 Dirichlet 模态](23_odd_symmetry_pitchfork_and_dirichlet_modes.md)
+24. [奇数个谱方向翻转时，零解附近为什么会出现新解](24_local_degree_and_odd_multiplicity_bifurcation.md)
+25. [小球里的负度，怎样在外面逼出非零解](25_annular_degree_and_nontrivial_solution_accounting.md)
+26. [有限覆盖、闭凸包与非紧性](26_kuratowski_noncompactness_and_nested_compactness.md)
+27. [Darbo 不动点与近似解的紧性](27_darbo_fixed_points_and_approximate_compactness.md)
+28. [渐近中心与非扩张不动点](28_asymptotic_centers_and_nonexpansive_fixed_points.md)
+29. [渐近非扩张与共同固定点](29_asymptotically_nonexpansive_and_commuting_fixed_points.md)
+30. [轨道一直在转，为什么平均仍会靠近不动点](30_nonlinear_cesaro_means_and_uniform_shift_limits.md)
+31. [每一步带小误差，或把步数换成连续时间，平均还能留下什么](31_stable_ergodic_means_for_almost_orbits_and_semigroups.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -48,3 +56,11 @@
 第二十章用正则零点的行列式符号构造 Brouwer 度；第二十一章通过紧像的有限维逼近构造 Leray–Schauder 度，并用一族移动投影说明为何同伦需要联合紧性。
 
 第二十二章用值域与核分解将单核分岔归约到标量横截；第二十三章从奇对称三次投影判断开口，并计算 Dirichlet 正弦模态修正。
+
+第二十四章由局部度的奇重谱跨越证明非零解积累；第二十五章将外球和内球的度合并成非零解、符号相消与解对的证书。
+
+第二十六章用有限直径覆盖测量非紧性，并证明闭凸包不变性和递减集交定理；第二十七章用 Darbo 定理处理收缩加紧扰动，并用残差紧性区分严格收缩与不扩张。
+
+第二十八章用一致凸性取出有界轨道的渐近中心，第二十九章把同一方法扩展到长步扩张趋零，并构造可交换映射族的共同固定点。
+
+第三十章以窗口方差和标量极限证明非线性 Cesàro 弱平均，说明选择映射不必等于投影；第三十一章给出近似轨道的尾误差判据及非扩张半群时间平均。

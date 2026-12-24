@@ -1272,3 +1272,785 @@ $$
 因此 $\Omega$ 可逆。它与所有 $\gamma(w_i)$ 交换且它们生成 $\operatorname{End}(S)$，所以只能是某个非零标量乘恒等；标量性来自交换关系，不是从平方等式额外选一个根。对给定有序基，乘积本身已规定具体的标量。
 
 </div>
+
+
+## 第二十六章
+
+[返回章末习题](26_even_clifford_blocks_and_middle_exterior_power.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解 26.1。** 对三元指标 $\{1,2,3\}$，取外部指标 $4$，把 $\gamma(w_4)$ 穿过三个因子会换号，所以它的共轭使命题中的三次单项式变号。对二元指标 $\{1,2\}$，取内部指标 $1$，只穿过另一个因子而得到同样的负号。又因为 $\gamma(w_j)^{-1}=2\gamma(w_j)$，有
+$$
+\Gamma_{\{2,3\}}^{-1}=-4\Gamma_{\{2,3\}},\qquad
+\Gamma_{\{1,2\}}\Gamma_{\{2,3\}}^{-1}=-2\Gamma_{\{1,3\}}.
+$$
+后者无迹，可再用第一指标的共轭检验。因此所求混乘迹为零。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解 26.2。** 因两组拼接 $(1,2,3,4)$ 与 $(3,4,1,2)$ 的符号都为正，$*w_{12}=w_{34}$、$*w_{34}=w_{12}$。此处 $n=2$，$i^{n^2}=i^4=1$，故 $\star_c=*$。因此和的本征值为 $+1$、差的本征值为 $-1$。二次是偶数，Clifford 算子保持原奇偶；用式 (26.1) 的右乘特征值读出，前者在 $\operatorname{End}(S^+)$ 中，后者在 $\operatorname{End}(S^-)$ 中。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解 26.3。** $V$ 的维数为 $6$，两份半自旋模各维数 $4$。同号两块需偶数次数，而中间次数 $3$ 为奇，所以
+$$
+\operatorname{End}(S^\pm)\simeq \bigwedge^0 V\oplus\bigwedge^2 V ,
+$$
+各维数 $1+15=16$。交叉块需奇数次数，按来源取中间半块：
+$$
+\operatorname{Hom}(S^+,S^-)\simeq\bigwedge^1V\oplus(\bigwedge^3 V)_+,\qquad
+\operatorname{Hom}(S^-,S^+)\simeq\bigwedge^1V\oplus(\bigwedge^3 V)_- .
+$$
+两个中间半块各维数 $20/2=10$，交叉块各维数 $6+10=16$。特别是从负到正应取 $\star_c$ 的负本征空间，尽管目标是正半自旋模。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解 26.4。** 令 $A=q_j(\xi)$ 与 $\Pi_\sigma=(I+\sigma C)/2$。偶次使 $A$ 保持半自旋奇偶，且该限制的迹等于 $\operatorname{tr}(A\Pi_\sigma)$。它由全空间上 $A$ 与 $AC$ 的迹线性组合而成；前者在正次数 $j$，由 (26.2) 后者在正次数 $2n-j$。所以引理 26.1 让两个迹都为零。反之，顶次基外积映到 $\Omega=i^{-n}2^{-n}C$，其在两半上的限制是相反的非零标量，各自迹不为零；两半维数相同，正负两迹在整个 $S$ 上抵消。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解 26.5。** 按 $1,u_1,u_2,u_1\wedge u_2$ 为序，$\Pi_+$ 保留第一个和最后一个向量，并杀掉中间的两个。$\gamma(u_1)=\varepsilon(u_1)$，所以 $\gamma(u_1)\Pi_+$ 将 $1$ 送到 $u_1$，其余三个送到零（特别是再重复楔乘 $u_1$ 得零）。$\gamma(\xi_1)=\iota(\xi_1)$，其与 $\Pi_+$ 的复合只将 $u_1\wedge u_2$ 送到 $u_2$，因为删除第一个因子的符号为正；其余三个均送到零。故两个算子都只从 $S^+$ 出发，像均在 $S^-$，两个非零像的系数都为 $+1$。
+
+</div>
+
+## 第二十七章
+
+[返回章末习题](27_type_d4_triality_and_three_eight_dimensional_modules.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解 27.1。** 令 $T$ 为对权的变换，它将 $(\omega_1,\omega_3,\omega_4)$ 按此序循环，固定 $\omega_2$。用 $e_1=\omega_1,\ e_2=\omega_2-\omega_1,\ e_3=\omega_3+\omega_4-\omega_2,\ e_4=\omega_4-\omega_3$ 得
+$$
+T=\frac12\begin{pmatrix}
+1&1&1&1\\
+1&1&-1&-1\\
+1&-1&1&-1\\
+-1&1&1&-1
+\end{pmatrix}.
+$$
+各列相减或相加，得到 $T\alpha_1=\alpha_3,\ T\alpha_2=\alpha_2,\ T\alpha_3=\alpha_4,\ T\alpha_4=\alpha_1$。简单根成基，所以这也再核对了阶为三。交换坐标并改符号的矩阵将每个 $e_j$ 送到某个 $\pm e_k$，而这里 $Te_1$ 有四个非零半整数坐标，故不是这种矩阵。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解 27.2。** 记该自然模等距变换为 $J$。它互换最后一组各向同性基向量，因 $b(u_4,\xi_4)=1$ 且两者自身平方均为零，确为等距；$J^2=I$。共轭 $\psi(X)=JXJ^{-1}$ 使 $H_4$ 变号而保持 $H_1,H_2,H_3$，所以对权作用为 $e_4\mapsto-e_4$，即 $\alpha_3,\alpha_4$ 互换而另外两根不动。它保存正根系，故扭转后最高权 $\omega_3,\omega_4$ 互换，交换 $S^-$ 与 $S^+$。自然模保持同构不仅因为最高权 $\omega_1$ 不动，也因为扭转的作用本身就是用 $J$ 在 $V$ 上共轭所得。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解 27.3。** 自然模的权为 $\pm e_k$，故 $B_V(H_i,H_j)=2\delta_{ij}$：$i=j$ 时有两个非零平方项，$i\ne j$ 时每个权最多只在一个坐标非零。半自旋模每条权的第 $i$ 坐标为 $\pm1/2$，共有八条，所以对角项为 $8/4=2$。若 $i\ne j$，指定这两个占用符号以后，其余两位置按既定整体奇偶恰有两种选择，故四种符号的乘积项互相抵消，非对角项为零。
+
+各 $B_M$ 对括号不变，可由矩阵迹看出；其差 $D$ 在 Cartan 上已为零。不变性使不同权空间之间的配对只有权和为零时可能非零（用任意 Cartan 元做迹的伴随推移）；Cartan 与任何根空间的配对也为零。对一对反根向量，
+$$
+0=D([X_\alpha,X_{-\alpha}],H)
+  =D(X_\alpha,[X_{-\alpha},H])
+  =\alpha(H)D(X_\alpha,X_{-\alpha}).
+$$
+取 $\alpha(H)\ne0$，知这最后一种也消失。根空间与 Cartan 张成整个李代数，所以这三种形式确相同。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解 27.4。** 张量与内部同态的伴随给所求空间同构于 $\operatorname{Hom}_{\mathfrak g}(V,\operatorname{Hom}(S^+,S^-))$。按定理 26.2，在 $n=4$ 时内部同态为 $V\oplus\bigwedge^3V$。先证没有从 $\bigwedge^3V$ 到 $V$ 的非零等变映射：在正交归一基上，任选两个位置同时变号，是某个坐标平面旋转的指数，所以等变映射必须与它交换。三元楔积基向量 $w_J$ 与输出基向量 $w_l$ 的符号特征由指标集 $J$ 和 $\{l\}$ 决定。二者对称差大小为 $2$ 或 $4$；选择对称差内一个指标、外一个指标同时变号，两特征相反，故这一输出系数必须为零。对每个 $J,l$ 均如此。
+
+由 $b$ 及其诱导的外幂配对，$V,\bigwedge^3V$ 自对偶，转置也给 $\operatorname{Hom}_{\mathfrak g}(V,\bigwedge^3V)=0$。于是只剩 $\operatorname{End}_{\mathfrak g}(V)\simeq\mathbb C$（Schur 引理）。Clifford 乘法等变，并将 $u_1\otimes1$ 送到非零的 $u_1\in S^-$，所以恰张成该一维空间。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解 27.5。** 简单根可取 $\alpha_i=e_i-e_{i+1}$（$1\le i\le n-1$）及 $\alpha_n=e_{n-1}+e_n$。分支节点为 $\alpha_{n-2}$，左右两条短臂各是一条边，第三条沿编号回到 $\alpha_1$，长度为 $n-3$。当 $n\ge5$ 时，第三条更长，任何图自同构都必须保持它，不能循环三臂。独立地，自然模维数为 $2n$，每个半自旋模维数为 $2^{n-1}$。在 $n=5$ 时 $16>10$，随后半自旋维数每增加一级翻倍、自然模只增加 $2$，所以所有 $n\ge5$ 均不相等。扭转不改变向量空间维数，因而也排除了轮换这三种表示的李代数自同构。
+
+</div>
+
+
+## 第二十八章
+
+[返回章末习题](28_type_a_harish_chandra_isomorphism.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 由 $ef=fe+h$ 得 $\pi(\Omega)=h^2/2+h$，故读在最高权上是 $a^2/2+a=((a+1)^2-1)/2$。若以 $s$ 记移过的坐标 $s=a+1$，那么 $\gamma(\Omega)(s)=(s^2-1)/2$。普通反射作用在 $s$ 上，送 $s$ 到 $-s$；换回 $a$ 就是 $a\mapsto-a-2$。反之，$a$ 与 $-a$ 的原投影值之差是 $2a$，不恒为零，例如 $a=1$ 即不同。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 两个单根的 Dynkin 坐标分别是 $(2,-1),(-1,2)$，而 $\rho$ 的坐标为 $(1,1)$。因此
+$$
+s_1\mathbin{\cdot}(a,b)=(-a-2,\ a+b+1),\qquad
+s_2\mathbin{\cdot}(a,b)=(a+b+1,\ -b-2).
+$$
+前一式从原权减 $(a+1)\alpha_1$，后一式减 $(b+1)\alpha_2$。取 $(a,b)=(2,1)$ 分别得到 $(-4,4)$ 和 $(4,-3)$，对应的非零最高权向量分别是 $f_1^3v_\lambda$、$f_2^2v_\lambda$。两次计算都从同一个原最高权向量出发，并不是对已经反射的权再用原来的幂数。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 在三阶迹零坐标中 $\rho=(1,0,-1)$，故 $\lambda+\rho=(3,-1,-2)$、$\mu+\rho=(-1,3,-2)$。两者由置换交换头两个坐标，中心特征相同。若两个 Verma 模同构，则每个最高权都是另一模的一个权，即 $\lambda-\mu$、$\mu-\lambda$ 都是非负整数系数的单根和。由于单根线性独立，这是不可能的，除非 $\lambda=\mu$。本题两权明显不相等，因此中心特征相同不意味着同构。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 展开 $e_2(t)^2$，其平方项之和是题目所给表达式，交叉项之和是 $2e_1(t)e_3(t)$。故在迹零超平面上所需多项式就是 $e_2(t)^2$。记 $e_2(X)$ 为矩阵特征多项式中的第二初等对称系数，则 $e_2(X)^2$ 是相应的具体共轭不变量。它的对称化给一个 PBW 次数为四的中心元，平移投影的最高次部分是所求表达式。事实上这里必有低阶项：此中心元作用在平凡表示上为零（所有四次乘积都杀死它），但最高次部分在 $\lambda+\rho=\rho=(1,0,-1)$ 处的值是 $1$。因此最高次部分不可能已经是全部。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 经 $\gamma$ 把同态搬到多项式代数 $\mathbb C[e_2,\ldots,e_n]$，得到各生成元的值 $c_2,\ldots,c_n$。取多项式
+$$
+z^n+\sum_{j=2}^n(-1)^j c_j z^{n-j}
+$$
+的全部根，按任意顺序排列为 $\nu$。根和为零且 $e_j(\nu)=c_j$，故给定同态就是在 $\nu$ 处对 $\gamma$ 的像求值。令 $\lambda=\nu-\rho$，命题 28.1 表明这就是 $M(\lambda)$ 的中心特征。要得到同一个同态，计算出的多项式必须相同，进而根的多重集相同；所以全部可取的权恰为 $w\nu-\rho$，其中 $w\in S_n$。
+
+</div>
+
+## 第二十九章
+
+[返回章末习题](29_quadratic_cubic_casimirs_and_central_character_calculations.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 两权分别给 $(A,B)=(3,1),(1,3)$。二次式都是 $\frac23(9+3+1)-2=20/3$。三次式第一种是 $(3-1)(6+1)(3+2)/9=70/9$，第二种交换 $A,B$，只改变首因子符号而交换其他两因子，所以为 $-70/9$。故二次读数无法区分，三次读数可以。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 当两项读数皆零，式 (29.4) 给 $z^3-z=z(z-1)(z+1)$。取三根排序，逐项减 $\rho=(1,0,-1)$ 后，把相邻坐标之差写成 Dynkin 坐标，所得六个权为
+$$
+(0,0),\ (-2,1),\ (1,-2),\ (-3,0),\ (0,-3),\ (-2,-2).
+$$
+例如排序 $(0,1,-1)$ 的相邻差是 $(-1,2)$，减去 $\rho$ 的 Dynkin 坐标 $(1,1)$ 得 $(-2,1)$。六项仅 $(0,0)$ 的两个坐标都是非负整数，所以只有它为支配整权。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 此时 $A=0,B=3$，故 $\Omega$ 的读数是 $\tfrac23\cdot 9-2=4$，$C_3$ 的读数是 $(-3)\cdot3\cdot6/9=-6$。重建多项式为 $z^3-3z+2=(z-1)^2(z+2)$。移过的坐标多重集为 $\{1,1,-2\}$，恰有两根相同，只有 $3$ 种不同排列；对应的 Dynkin 坐标是 $(-1,2),(2,-4),(-4,-1)$。这里少掉三种，不是 Weyl 群缩小，而是有一个非平凡置换固定了移过的权。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 支配整时 $A,B$ 都是正整数，所以 $2A+B$ 与 $A+2B$ 均严格为正。三次式为零恰好要求 $A-B=0$，等价于 $a=b$。三阶自然基下的对偶最高权是 $-w_0\lambda$，其两个 Dynkin 坐标正好互换，故这个条件正是对偶不改最高权。离开支配区间，另外两因子也可能为零。例如 $(a,b)=(0,-3)$ 给 $(A,B)=(1,-2)$，有 $2A+B=0$ 却 $a\ne b$。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 两组移过的相邻差分别为 $(7,2,7)$、$(3,8,3)$，减去 $\rho$ 的 Dynkin 坐标 $(1,1,1)$ 得 $(6,1,6)$、$(2,7,2)$。两组坐标均成正负对，故 $p_3=0$。平方和分别为 $2(64+1)$、$2(49+16)$，同是 $130$。四阶的 $\rho=(3/2,1/2,-1/2,-3/2)$ 的平方和为 $5$，故二次读数均为 $125$。但是 $p_4$ 分别为 $2(4096+1)=8194$ 与 $2(2401+256)=5314$。第二十八章保证 $p_4$ 是某个中心元的完整平移投影：先对称化 $\operatorname{tr}(X^4)$，再用降次补偿去掉投影的低次部分。这个中心元区分两者；仅凭最高符号不应直接把它认作未作修正的四次对称化。
+
+</div>
+
+
+## 第三十章
+
+[返回章末习题](30_rank_one_category_o_quiver_and_morita_presentation.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** 由 $ba=0$，$a^2,b^2$ 又因端点不合而为零，所以两条箭头相乘只可能留下 $ab$。$ab$ 与 $a,b,ab$ 的任何再乘积都为零：端点不合时直接为零，其余含有 $ba$。故 $J^2=\mathbb C ab\ne0$，$J^3=0$。对易于 $e_+$ 及 $e_-$ 意味着送各直和分量回自身，因此消掉两条混合方向 $a,b$，元素只能为 $\lambda e_++\eta e_-+\nu ab$。左乘、右乘 $a$ 分别给 $\eta a,\lambda a$，所以中心元素必须有 $\lambda=\eta$；此时也对易于 $b$，且 $ab$ 本身与两个幂等元和两条箭头都对易。故中心是 $\mathbb C(e_++e_-)\oplus\mathbb C ab$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 对 $P_+$，正顶点由 $\operatorname{id}_{P_+}$ 张成，负顶点由 $b$ 张成。右乘 $a$ 时 $ba=0$，右乘 $b$ 时 $\operatorname{id}_{P_+} b=b$，故 $u=0,v=1$。对 $P_-$，正顶点由 $a$ 张成，负顶点依次以 $e_-,ab$ 为基。计算 $e_-a=a$、$(ab)a=0$、$ab=ab$（最后一次是正顶点基 $a$ 右乘 $b$），故
+$$
+u=\begin{pmatrix}1&0\end{pmatrix},
+\qquad
+v=\begin{pmatrix}0\\1\end{pmatrix}.
+$$
+因此 $uv=0$，但 $vu$ 把第一条负顶点基向量送到第二条，并不为零。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** 两个顶点都一维时，标量 $u,v$ 的乘积为零，故至少一条箭头为零。若两条都零，就是两个简单右模的直和，对应 $L_+\oplus L_-$。若 $u=0,v\ne0$，缩放负顶点基可令 $v=1$，这是练习 30.2 中的 $\mathsf F(P_+)$；负顶点构成子模 $L_-$，商为 $L_+$。若 $u\ne0,v=0$，可令 $u=1$，正顶点成为子模，商为负顶点。具体地，$\mathsf F(a i(L_-))$ 是 $\mathsf F(P_-)$ 负顶点中的 $\mathbb Cab$：把 $P_-\to L_-$ 的 $q$ 复合 $a i$，就是 $ab$。商去它以后保留负顶点的 $e_-$ 和正顶点的 $a$，$u(e_-)=a$ 而 $v(a)=ab$ 已消失，故对应 $P_-/a i(L_-)$。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** $J$ 是双边理想，因为与顶点或任何路径相乘仍落在箭头及正长度路径的张成中。对非零简单右模 $V$，$VJ$ 是子模，因此为零或为 $V$。若为 $V$，则 $V=VJ^3=0$，矛盾，所以 $J$ 作用为零。商 $E/J$ 由两个正交且和为单位的幂等元张成，同构于 $\mathbb C\times\mathbb C$。任何该商的右模按两个幂等元直和分解；简单时恰有一部分非零且只可是一维，否则任一非零真子空间都是子模。因此恰有两个简单模，对应每个顶点单独取一维。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** 给正顶点基 $p_1,p_2$，负顶点基 $n_1,n_2,n_3$。映射只把 $n_1$ 送到 $p_1$，再把 $p_1$ 送到 $n_2$，其余相应基向量均送零。特别地 $u(v(p_1))=u(n_2)=0$，另一个正顶点基向量也被 $uv$ 杀掉。取 $(\mathbb C p_1,\operatorname{span}\{n_1,n_2\})$，其箭头矩阵就是练习 30.2 的 $\mathsf F(P_-)$；另外两个箭头不连通的直和分量 $(\mathbb C p_2,0)$、$(0,\mathbb C n_3)$ 分别是两个简单模。故所得对象对应 $P_-\oplus L_+\oplus L_-$。
+
+</div>
+
+## 第三十一章
+
+[返回章末习题](31_rank_one_category_o_projective_resolutions_and_yoneda_products.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解。** 在 $\mathsf F(P_+)$ 的正、负顶点用 $\operatorname{id}_{P_+},b$，在 $\mathsf F(P_-)$ 的正、负顶点用 $a$ 与 $(e_-,ab)$。后复合 $a$ 在正顶点是恒等系数，在负顶点把 $b$ 送到 $ab$，故 $a_+=1$、$a_-=(0,1)^{\mathsf T}$。后复合 $b$ 在正顶点把 $a$ 送到零，在负顶点把 $e_-$ 送到 $b$、把 $ab$ 送到零，故 $b_+=0$、$b_-=(1,0)$。两个分量复合皆零；$\ker b$ 的正顶点是全部一维，负顶点是第二条坐标线，正好分别是 $a$ 的两个像。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解。** $\operatorname{Hom}(P_+,P_+)=\mathbb C\operatorname{id}_{P_+}$，$\operatorname{Hom}(P_-,P_+)=\mathbb Cb$。对 $L_-$ 作源，差映射 $a^\ast$ 送 $b$ 到 $ba=0$，所以零次由 $b$ 给类（一开始把 $b$ 沿 $q$ 下降即为 $i:L_-\to P_+$），一次由 $\operatorname{id}_{P_+}$ 给类，其余全零。对 $L_+$ 作源，第一差映射将 $\operatorname{id}_{P_+}$ 送到 $b$，是同构；第二差映射仍为零，故只在二次有一维，由最后的 $\operatorname{id}_{P_+}$ 给类。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解。** 两个 Hom 分别用 $\mathbb Ca$ 与 $\mathbb Ce_-\oplus\mathbb C ab$ 表示。预复合 $a$ 给 $(s,t)\mapsto s$，预复合 $b$ 给 $r\mapsto(0,r)$，因为 $(ab)a=0$、$ab$ 是非零回路。以 $L_-$ 为源，零次的核是一维，由 $ab$ 给出，一次为零；以 $L_+$ 为源，三项复形正合，各次皆零。更高项从消解长度也为零。于是两种简单源的 $\operatorname{Ext}^1(-,P_-)$ 都为零，由长度归纳对任意源仍为零。给定单态射 $X\hookrightarrow Y$ 与 $X\to P_-$，沿此箭头推送 $0\to X\to Y\to Y/X\to0$，所得以 $P_-$ 为核的扩张为零，故有回缩到 $P_-$ 的箭头。把它与 $Y$ 到推送中间对象的箭头复合，即给所需延拓，因此 $P_-$ 内射。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解。** 由 $ab=a i q$，它的像是 $a i(L_-)$，核是 $\ker q=a(P_+)$，故
+$$
+0\to P_+\xrightarrow a P_-\xrightarrow{ab}P_-\to N\to0
+$$
+正合且各项投射。靶为 $L_+$ 时，前两份 $P_-$ 的 Hom 都为零，最末 $P_+$ 的 Hom 一维，故 $\operatorname{Ext}^2(N,L_+)\cong\mathbb C$。靶为 $L_-$ 时，前两项 Hom 都是由 $q$ 生成的一维空间，差映射预复合 $ab$ 后为 $q a i q=0$；第三项 Hom 为零，故 $\operatorname{Ext}^1(N,L_-)\cong\mathbb C$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解。** 顶点依次记为两个简单模的恒等，度一箭头为 $\alpha:+\to-$、$\beta:-\to+$。乘法按先右后左，命题 31.3 给 $\alpha\beta=0$、$\beta\alpha\ne0$。余下度二只有这条回路，长度大于二的路径均含 $\alpha\beta$，故这就是全部关系，维数为五。端代数 $E$ 的关系 $ba=0$ 落在正顶点，Ext 的关系 $\alpha\beta=0$ 落在负顶点。若固定两个顶点，非零箭头分别只能送到同方向箭头的非零倍数，会将 $ba$ 送到非零的 $\beta\alpha$，所以不可能。交换顶点并令 $a\mapsto\beta,b\mapsto\alpha$，就把关系和非零回路都对齐，且保持路径长度分次，得到同构。
+
+</div>
+
+
+## 第三十二章
+
+[返回第三十二章](32_contravariant_forms_and_all_mixed_root_singular_vectors.md)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 因为 $\tau(x)=e_1$，配对就是 $e_1^j x^j v$ 的最高权系数。一次作用乘 $j(A-j+1)$ 并降幂一次，逐次做得
+$$
+ S_\lambda(x^jv,x^jv)=j!\prod_{\ell=0}^{j-1}(A-\ell).
+$$
+若 $j>0$，零点恰为 $A=0,\ldots,j-1$；$j=0$ 则配对为一。权差 $(j,0)$ 的 PBW 单项式若含 $y$ 或 $z$ 就会有正的第二权差，所以只能是 $x^j$，不能靠第二条同权路径抵消。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 先作用 $e_1$ 得 $e_1xyv=(A+1)yv$、$e_1zv=-yv$，再作用 $e_2$ 分别得 $(A+1)Bv,-Bv$。另 $\tau(z)=E_{13}$，$[E_{13},z]=h_1+h_2$，故
+$$
+ G=\begin{pmatrix}B(A+1)&-B\\-B&A+B\end{pmatrix},
+ \qquad \det G=AB(A+B+1).
+$$
+单看 $e_1,e_2$ 同时取核，所得奇异条件只有 $A+B+1=0$。但 $A=0$ 时，$xv$ 已经是上一层的奇异向量，其后裔 $yxv=(xy+z)v$ 在本层；$B=0$ 时类似，$yv$ 的后裔 $xyv$ 在本层。这些真子模中的后裔未必在本层本身就是奇异向量，仍必须在反变形式的核中，所以多出 $A,B$ 两因子。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** (32.3) 的系数为 $1,1,-1/4$，故 $w_2=(x^2y^2+xzy-z^2/4)v$。由 (32.2)，三项在 $e_1$ 下分别给 $xy^2v$、$(-xy^2-zy/2)v$、$zyv/2$，相加为零。三项在 $e_2$ 下分别给 $-x^2yv$、$(x^2y+xz/2)v$、$-xzv/2$，同样为零。$A=-1/2$、$B=1/2$ 都不是非负整数，故两个单根链没有奇异向量，出现的是纯混合根抵消。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 当 $A=-1$，对 $j\ge1$，下降乘积 $(A+1)_{\underline j}$ 含零，所以 $w_m=x^m(y^mv)$；因 $B=m-1$，这是第二根奇异向量的后裔。若 $A=m-1$，由 $yx^a=x^a y+a x^{a-1}z$ 及 $z$ 的中心性，对 $c$ 归纳得
+$$
+ y^c x^a=\sum_{j=0}^{\min(a,c)}
+  \binom cj a_{\underline j} x^{a-j}z^j y^{c-j}.
+$$
+归纳一步是将 $y$ 越过 $x^{a-j}$，两组系数用 Pascal 恒等式合并。取 $c=a=m$ 即是 (32.3)，故 $w_m=y^m(x^mv)$；第一根的奇异向量是 $x^mv$。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 对角元在转置下不变，所以反变性已经迫使 $S(v,b)=0$ 对每个非最高权的权向量 $b$ 成立；再用归一 $S(v,v)=1$，可知 $S(v,-)$ 只能取最高权系数。把任意 $uv$ 中的 $u$ 转到右侧便得到 (32.1)，所以形式唯一。在 $(A,B)=(0,-1)$ 时，前题矩阵变为 $\left(\begin{smallmatrix}-1&1\\1&-1\end{smallmatrix}\right)$，根基由 $xyv+zv=yxv$ 张成。它恰是 $xv$ 的一个 $y$ 后裔，已落在第一根的真子模中；不能按两条相遇的直线把它重复算作两个独立向量。
+
+</div>
+
+## 第三十三章
+
+[返回第三十三章](33_rank_two_shapovalov_determinant_and_reducibility.md)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** $C_{2,1}=(2!\,0!\,1!)(1!\,1!\,0!)=2$。第一根有 $m=1,2$ 两项，指数分别是 $P(1,1)=2,P(0,1)=1$；第二根只有 $m=1$，指数 $P(2,0)=1$。混合根只有 $m=1$，指数为 $P(1,0)=1$，故
+$$
+ D_{2,1}=2A^2(A-1)B(A+B+1).
+$$
+沿 $A=0$，$xv$ 生成的 Verma 子模在权差 $(2,1)$ 有两条独立后裔，具体是再下降权差 $(1,1)$ 的两条 PBW 路径，所以这一线至少贡献二；次数比较证明不会再多。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 权空间维数 $P(3,3)=4$。$A+B=0$ 恰是混合根 $m=2$ 的直线，第一、第二根因非整数而不出现，也不在混合根 $m=1,3$ 的直线上。$w_2$ 的子模在目标权处有 $P(1,1)=2$ 个独立向量，因此核至少二维。沿横截方向，(33.2) 的消失阶数正好二，若核有三维则用引理 33.1 的一变量证明得到至少三阶，矛盾。故根基二维，秩为二。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 此层行列式为 $AB(A+B+1)$，路径上等于 $t(-1+t)(2t)$，所以在零处消失二阶。而 $t=0$ 的矩阵为 $\left(\begin{smallmatrix}-1&1\\1&-1\end{smallmatrix}\right)$，只有一条核方向 $(1,1)$。两条因子直线同时命中并不保证它们带来不同的核向量：这个例子里混合奇异线恰是简单根子模的后裔。从一变量角度看，一个核方向的恢复也可以要到二阶，消失阶数只给核维数上界。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 三个 PBW 三元组为 $(3,0,2),(2,1,1),(1,2,0)$，阶乘积是 $12\cdot2\cdot2=48$。其中第一根、第二根与混合根的总次数分别为 $3+2+1=6$、$2+1+0=3$、$0+1+2=3$，所以最高齐次部是 $48A^6 B^3(A+B)^3$。从 (33.2) 算指数也依次是 $3+2+1=6$、$2+1=3$、$2+1=3$。每个基元长度为 $5,4,3$，加起来同样是最高齐次部的总次数 $12$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 由于 $A,B$ 非整数，唯一可出现的因子来自 $A+B+2=m$。若 $p<m$ 或 $q<m$，该权没有相应后裔，且行列式在该点非零。若 $p,q\ge m$，$w_m$ 的子模贡献 $P(p-m,q-m)$ 维核；由这一条线横切的行列式消失阶数，核不能更大。因此各权的根基都恰等于该 Verma 子模在相应权的部分。商模的重数是
+$$
+ P(p,q)-P(p-m,q-m)=\min\{m,\min(p,q)+1\}
+ \qquad(p,q\ge0).
+$$
+右式在原权空间维数小于 $m$ 时与它相同，达到 $m$ 后便固定为 $m$；它没有将深处权空间误作一律一维。
+
+</div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+三个指数依次为 $0,2,5$。$J^0$ 为全三维；$J^1,J^2$ 由后两个基元张成，均为二维；$J^3,J^4,J^5$ 只保留末基元，均为一维；$J^6=0$。所以正层维数之和为 $2+2+1+1+1=7$，与 $\det\mathcal G=t^7$ 的赋值吻合。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+减第一行于第二行，再把第二列减去第一列，得到 $\operatorname{diag}(t,t^3)$，故指数是 $1,3$，$J^2,J^3$ 都是一维。凭原坐标求方向时，对向量 $(a(t),b(t))$，两个配对是 $t(a+b)$ 和 $t(a+b)+t^3b$。它们要被 $t^2$ 整除，必须有 $a(0)+b(0)=0$。而 $(1,-1)$ 的两个配对分别为 $0,-t^3$，直接给出三阶的提升。因此两级都是特殊纤维中由 $(1,-1)$ 张成的同一条线，$J^4=0$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+式 (34.3) 中只有 $\ell=3$ 可使因子消失，且该因子是 $t^2$。当 $n=3$ 时因子只到 $\ell=2$，指数为零；$n=4$、$n=8$ 都恰有这一因子，指数各是二。于是 $J^1=J^2$ 恰为 $f^4v$ 开始的链，$J^3=0$。不可约商是 $J^0/J^1$，基为 $v,fv,f^2v,f^3v$ 的四个类；它同样等于 $J^0/J^2$，不是 $J^1/J^2$，后者在此例为零。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+令 $e_1,e_2,e_3$ 为两矩阵所用的标准基。两者在 $J^1$ 均给出 $\langle e_2,e_3\rangle$，且 $J^4$ 都为零。对于指数 $0,1,3$ 的第一个模型，$J^2=J^3=\langle e_3\rangle$。对于指数 $0,2,2$ 的第二个模型，$J^2=\langle e_2,e_3\rangle$、$J^3=0$。它们的正层维数和同为四，却有不同的中间层，因此行列式与特殊纤维矩阵合在一起仍不确定过滤。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+使用引理 34.1 中将格配对对角化的左右两组基。将其基变换矩阵中的级数同样替换为 $t=\phi(s)$，行列式单位仍为单位，且约化到 $s=0$ 的基变换，正是原来约化到 $t=0$ 的基变换。左基中第 $i$ 个基元的配对指数由 $\nu_i$ 变为 $\operatorname{ord}_s\phi(s)^{\nu_i}=e\nu_i$。故新第 $j$ 层由 $e\nu_i\ge j$ 的旧特殊基元张成；这等价于 $\nu_i\ge \lceil j/e\rceil$，就是旧层的定义。$j=0$ 时两侧仍是整个特殊纤维。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+三个读数分别是 $A_0+1=0$、$B_0+1=0$、$A_0+B_0+2=0$，没有一个为正整数。行列式 (33.2) 的因子只从根次数 $m=1$ 起计，因而没有哪一个因子的常数项为零。每一权的行列式在 $t=0$ 都是单位；由 (35.1) 所有正层重数之和为零，故 $J^1$ 及以后各层都为零。三个读数为零并不是三条已存在的奇异线相会，因为这里没有读数为零的奇异线。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$(p,q)=(2,1)$ 给 $P(2,1)=2$，这整个二重权空间都在 $J^1$，因为特殊纤维的简单商是平凡模。根读数为 $(1,1,2)$，故 (35.1) 的三个贡献为 $P(1,1)=2$、$P(2,0)=1$ 和 $P(0,-1)=0$，总和三。两个指数都至少一，总和为三，只能是 $1,2$。于是 $\dim J^1_\beta=2$，$\dim J^2_\beta=1$，$J^3_\beta=0$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+在 (35.3) 代入 $A=B=t$，先将第零列加上二倍第一列，得列向量
+$$
+ G(t)(1,2,0)^\mathsf T=(4t^2(t^2-1),\,2t^2,\,-4t^2)^\mathsf T .
+$$
+它并不被 $t^3$ 整除。再减去 $t$ 倍第二列，得到
+$$
+ G(t)(1,2,-t)^\mathsf T=(4t^3(t-1),\,4t^3,\,-8t^3)^\mathsf T .
+$$
+矩阵对称，故这个列向量逐项至少三阶就是左配对也至少三阶。这次减法没有改变参数为零处的向量，却得到合法的三阶提升，故约化的 $q_0+2q_1$ 在 $J^3_\beta$ 中。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+两个简单根读数 $3/2,1/2$ 均非整数，只有混合根读数 $2$ 对行列式有贡献。在 $4\theta$ 处，权空间维数为 $P(4,4)=5$；混合根奇异向量 $w_2$ 的子模在此有 $P(2,2)=3$ 个独立方向。横截时行列式赋值为三，且 $J^1_\beta$ 含这三维，因此 $J^1_\beta$ 恰为它，$J^2_\beta=0$。
+
+弯曲路径满足 $A+B=t^2$，故混合根因子赋值变为二，其指数仍为三，合计六。特殊纤维未改，$J^1_\beta$ 仍是同一个三维空间。按 (32.3) 取参数版 $w_2(t)$，其系数是 $A$ 的多项式，$e_1$ 杀掉它，$e_2$ 的所有系数都含 $A+B$。因此模 $t^2$ 时它被正根代数杀掉。在它自己的权上，任一 PBW 负根基元转置后是正次数的正根单项式，从而与 $w_2(t)$ 的配对模 $t^2$ 为零；异权自动正交。反变性又使其各个负根后裔同样零配对模 $t^2$。三个独立的特殊化方向因此都在 $J^2_\beta$。总赋值六已经由两层三维用尽，所以 $J^2_\beta=J^1_\beta$ 且 $J^3_\beta=0$。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+读数依次为 $2,1,3$，三个最高权下移量分别为 $2\alpha_1,\alpha_2,3\theta$。因此在同一权下降量 $(3,3)$，三个贡献依次为 $P(1,3)=2,\ P(3,2)=3,\ P(0,0)=1$，其和为六。这是各过滤层的重数**相加**，同一方向在多层出现时要多算。原 Verma 模的这一个权空间自身只有 $P(3,3)=4$ 维，三个特征标在这一权贡献六维，不可能是它的任何一个子模（尤其 $J^1$）中的直和分解。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 标准矩阵为
+$$
+ E=\begin{pmatrix}0&1\\0&0\end{pmatrix},\quad
+ F=\begin{pmatrix}0&0\\1&0\end{pmatrix},\quad
+ H=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+$$
+迹配对使 $E,F,H$ 的对偶分别为 $F,E,H/2$。自然模上的 Casimir 是
+$$
+ EF+FE+H^2/2=I+I/2=(3/2)I,
+$$
+和最高权标签一的标量 $1\cdot3/2$ 一致。由于 $b(E)=(2,0)^t,b(F)=(0,1)^t,b(H)=(1,-2)^t$，有
+$$
+ \sum_i\rho(T_i)b(T^i)
+   =E b(F)+F b(E)+\tfrac12 H b(H)
+   =(1,0)^t+(0,2)^t+(1/2,1)^t=(3/2)v.
+$$
+乘 $C_V^{-1}=(2/3)I$ 后得到恰好是 $v$ 本身，符合 (36.6)。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 伴随作用为 $\rho(x)y=[x,y]$。对线性映射 $D$，一次闭链条件是
+$$
+ (dD)(x,y)=[x,Dy]-[y,Dx]-D[x,y]=0.
+$$
+右端正是导子恒等式的差。伴随模没有不变向量，因为中心为零（若矩阵与全部迹零对角元和非对角矩阵单位交换，则它是标量迹零矩阵，只能为零）。由第六章伴随模 Casimir 的标量为 $2n$（亦可把第六章练习 6.5 的公式限制在迹零矩阵上）。故 (36.6) 给
+$$
+ u=\frac1{2n}\sum_i[T_i,D(T^i)],\qquad D(x)=[x,u].
+$$
+所以按常见内导子记号 $D=\operatorname{ad}_{-u}$。这给出内导子对应矩阵的一条明确计算公式，不仅是存在性。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 平凡二维直和上的 Casimir 为零；$\operatorname{Sym}^3(\mathbb C^2)$ 的最高权标签为三，所以 Casimir 为 $3(3+2)/2=15/2$。非平凡部分的全部上同调由定理 36.2 消去。平凡部分为两个标量复形的直和，由本章计算，$\mathfrak{sl}_2$ 的标量上同调仅在次数零和三各有一维。因此 $H^0,H^3$ 各为二维，其他次数（含一、二及大于三）全为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** $\chi$ 对后两个自变量交错，是括号的反对称性；对第一、二变量，$B(y,[x,z])=B([y,x],z)=-B([x,y],z)=-B(x,[y,z])$，故全部交错。对 $x,y,z,w$，由 (36.1) 平凡系数微分的六项及 $B$ 的对称性，
+$$
+ \begin{aligned}
+ d\chi(x,y,z,w)
+ =-2\big(&B([x,y],[z,w])-B([x,z],[y,w])\\
+         &+B([x,w],[y,z])\big).
+ \end{aligned}
+$$
+括号内由不变性等于
+$$
+ B(x,[y,[z,w]]-[z,[y,w]]+[w,[y,z]])=0
+$$
+（Jacobi 恒等式）。所以 $\chi$ 闭合。对迹零矩阵中左上二阶块的 $\mathfrak{sl}_2$，限制的三次形式满足 $\chi(H,E,F)=\operatorname{tr}(H^2)=2\ne0$。三次标量上同调在 $\mathfrak{sl}_2$ 中为一维且没有非零三次余边界，所以此限制不是余边界。限制上链保持微分；假如 $\chi$ 在 $\mathfrak{sl}_n$ 上是余边界，其限制也必为余边界，矛盾。故 $[\chi]\ne0$。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 这里只有一个基 $x$，也以 $x$ 为 $B$ 的对偶，所以 $C_V=\rho(x)^2=0$。上链只有两个非零次数，其微分
+$$
+ \mathbb C^2\xrightarrow{N}\mathbb C^2,\qquad
+ N=\begin{pmatrix}0&1\\0&0\end{pmatrix}.
+$$
+因此 $H^0=\ker N=\mathbb Ce_1$，$H^1=\mathbb C^2/N\mathbb C^2$ 由 $e_2$ 的类生成。$s:C^1\to C^0$ 也由 $N$ 表示，在两个次数上的 $ds+sd$ 于是都是 $N^2=0=C_V$，定理不失效；只是 Casimir 不可逆，无法归一化成收缩同伦。这显示非退化配对本身不足以保证所有系数的上同调消失。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 取 $\lambda:\mathfrak{sl}_2\to\mathbb C$ 满足
+$$
+ \lambda(H)=-3,\quad \lambda(E)=-2,\quad \lambda(F)=-3.
+$$
+那么 $d\lambda(E,F)=-\lambda(H)=3$，$d\lambda(H,E)=-2\lambda(E)=4$，$d\lambda(H,F)=2\lambda(F)=-6$，故 $d\lambda=c$。在由给定 $c$ 产生的模型中标准线性截面为 $s(x)=(x,0)$；改为 $s-\lambda$（把 $\lambda(x)$ 看作中心分量）后括号缺陷为 $c-d\lambda=0$。因此裂开截面在 $E,F,H$ 上分别为 $(E,2),(F,3),(H,3)$。任何另一裂开截面与其差为平凡系数的一次闭链，而这只能为零（$\mathfrak{sl}_2$ 完满），故截面唯一。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 由 $dt(x,y)=x\,t(y)-y\,t(x)-t([x,y])$，并用 $E e_1=0,F e_1=e_2,H e_1=e_1$，得到
+$$
+ \begin{aligned}
+ dt(E,F)&=-F e_1-t(H)=-e_2,\\
+ dt(H,E)&=H e_1-t(2E)=-e_1,\\
+ dt(H,F)&=H t(F)-F t(H)-t(-2F)=0 .
+ \end{aligned}
+$$
+给定扩张的缺陷是 $c=dt$，把截面 $s(x)=(x,0)$ 改成 $s'(x)=(x,-t(x))$，缺陷由 (37.4) 变为零。这给裂开截面 $s'(E)=(E,-e_1),s'(F)=(F,0),s'(H)=(H,0)$。例如 $[s'(E),s'(F)]_c=(H,F e_1-e_2)=(H,0)=s'(H)$，其余两对同理由缺陷为零保证。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** $b(E)=2e_1,b(F)=e_2,b(H)=e_1-2e_2$。因此截面分别给
+$$
+ (E,2e_1),\quad(F,e_2),\quad(H,e_1-2e_2).
+$$
+这是零次向量 $u$ 的余边界 $b=du$，所以一次闭合，确为 Lie 代数截面。令 $w=-e_1-2e_2$，则 $F_w(x,v)=(x,v-xw)$，标准截面 $(x,0)$ 的像恰为 $(x,xu)$，即前述截面。由于自然模没有非零不变向量，实现该次映射的 $w$ 唯一。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 交换 Lie 代数与平凡系数的上链微分恒为零，所以给定交错型 $c$ 是闭链，且因 $c(e_1,e_2)=1$ 非零，它绝不可能是余边界。由定理 37.3，扩张不裂开。若令 $z$ 为一维理想的基向量，提升 $e_1,e_2$ 后的唯一非零基础括号为 $[e_1,e_2]=z$，而 $z$ 中心，这正是三维 Heisenberg Lie 代数。Whitehead 引理的商代数要求为复半单（本章证明了 $\mathfrak{sl}_n$），此处非零交换代数不满足条件，所以不矛盾。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 由定理 37.2 的二次消失与定理 37.3，至少存在一个 Lie 代数截面。固定它以识别半直积，所有截面与它的差恰是一阶闭链。一次消失给
+$$
+ Z^1(\mathfrak g,V)=B^1(\mathfrak g,V)
+  =\{x\mapsto\rho(x)u:u\in V\}.
+$$
+右侧是线性映射 $V\to C^1(\mathfrak g,V)$ 的像，核为不变向量空间，故维数为 $m-q$。在固定一个截面之后，截面集合成为该线性空间的仿射平移。任意 $F_w$ 对所选截面的变化为 $x\mapsto-\rho(x)w$，故恰在 $w\in V^\mathfrak g$ 时固定该截面。于是从理想中来的这些自同构的作用是传递的，稳定条件与不变向量空间完全一致。
+
+</div>
+
+## 第三十八章　矩形中的分拆怎样数出 sl₂ 的对称复合
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+$m=1$ 时，可用的分拆只含一个部分，$r=0,\ldots,d$ 每次恰有一个（$r=0$ 为空分拆）。$d=1$ 时，分拆只有一行行相同的单格，$r=0,\ldots,m$ 也各一个。因此在非负权区间只有 $r=0$ 的差为一。两个分解分别是 $V_d$ 与 $V_m$；若 $m=0$，只有空积和权零，得到 $V_0$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+最高权为八，只需看 $r=0,1,2,3,4$。每个部分至多二，且此时最多不超过四个部分，所以分拆个数依次为 $1,1,2,2,3$，对应可用零个、一个或两个二的选择。差依次为 $1,0,1,0,1$，故分解为 $V_8\oplus V_4\oplus V_0$。维数为 $9+5+1=15$，也等于三维空间的四次对称幂维数 $\binom64=15$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+对称平方公式在 $d=3$ 时给 $V_6\oplus V_2$，维数七加三为十。$V_3$ 的权为 $3,1,-1,-3$，外平方用不同基元两两配对，权依次为 $4,2,0,0,-2,-4$。其中权 $4,2,0,-2,-4$ 各一份构成 $V_4$ 的权列，剩一个零权，故外平方是 $V_4\oplus V_0$，维数五加一为六。两份总维数十六，与张量平方维数一致。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+Hermite 互易给 $\operatorname{Sym}^5(V_2)\cong\operatorname{Sym}^2(V_5)$。用对称平方公式取 $j=0,1,2$，直接得到 $V_{10}\oplus V_6\oplus V_2$，维数为 $11+7+3=21$。原来的模是三维空间的五次对称幂，维数 $\binom75=21$；换过来是六维空间的二次对称幂，维数 $\binom72=21$。这避免逐个构造原来五个因子的权基。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+在次数 $m$ 中最高权为 $2m$，零最高权的重数要取 $r=m$ 的差。对 $r=m,m-1$，每部分至多二、长度至多 $m$ 的分拆数为 $\lfloor r/2\rfloor+1$，所以差在 $m$ 偶数时为一，奇数时为零，常数层也为一。令 $\delta=v_0v_2-v_1^2$。因为 $ev_0=0,ev_1=v_0,ev_2=2v_1$，有 $e\delta=2v_0v_1-2v_1v_0=0$；用 $fv_0=2v_1,fv_1=v_2,fv_2=0$ 同样得到 $f\delta=0$。两项权都为零，故 $h$ 也杀掉 $\delta$。每个 $\delta^j$ 非零（这些 $v_i$ 是独立生成元），恰张成次数 $2j$ 的唯一不变方向，故不变量环为 $\mathbb C[\delta]$。
+
+</div>
+
+## 第三十九章　二元形式的显式最高向量与对合微分
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+$r$ 可取零或一。最高向量依次为 $x_1x_2^2$（权三）和 $(x_1y_2-y_1x_2)x_2$（权一）。由显式构造分别生成 $V_3,V_1$，所以是 $V_3\oplus V_1$。两分量维数四、二，和为六，与 $2\cdot3$ 一致。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+因为第一因子 $x^2$ 不含 $y$，每次只剩用第一组 $x$ 与第二组 $y$ 求导的项。第一次给 $2x\cdot3y^2=6xy^2$，是三次形式；第二次给 $2\cdot6y=12y$，是一次形式。相应目标最高权为 $2+3-2=3$ 与 $2+3-4=1$。算出的向量本身不必是最高向量，例如 $xy^2$ 只是三次模中的一个权向量。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+三个分量 $V_4,V_2,V_0$ 分别对应 $r=0,1,2$。交换作用在这三份上依次为 $+1,-1,+1$，故对称部分为 $V_4\oplus V_0$，反对称部分为 $V_2$。由于第一因子 $x^2$ 不含 $y$，$\mathcal T_2(x^2,y^2)=2\cdot2=4$；换因子会令 $\Omega$ 变号，但平方不变，所以这个二阶算子对称。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+$e(x_1y_2)=x_1x_2=e(y_1x_2)$，$f(x_1y_2)=y_1y_2=f(y_1x_2)$，而两项都具有总权零，所以三个算子都杀掉 $D$。因此 $f^N$ 只作用在 $x_1^{a-r}x_2^{b-r}$ 上。在 $f^N$ 的二项式展开中，除非第一组导数取 $a-r$ 次、第二组取 $b-r$ 次，否则某组导数会超过其 $x$ 指数。唯一存留项的系数是 $\binom{N}{a-r}(a-r)!(b-r)!=N!$，给出题设向量，确为非零。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+展开
+$$
+D^2=x_1^2y_2^2-2x_1y_1x_2y_2+y_1^2x_2^2.
+$$
+在 $\Omega^2$ 中，平方的两端分别对首尾两项各贡献四，中间混合偏导的系数 $-2$ 乘 $D^2$ 中间项的系数 $-2$ 也贡献四；其他配对全部为零。所以总数是十二，亦等于 $(2!)^2\binom32=12$。若只拿一个纯单项式 $x_1^2y_2^2$ 作输入，只有一种偏导项存留，只得四；它不是所选嵌入下的最高向量 $D^2$。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+$\beta=(3,-1,-2)=3\alpha_1+2\alpha_2$。按依次使用 $\alpha_1,\alpha_2,\alpha_1+\alpha_2$ 的份数记录，三种方案是 $(3,2,0),(2,1,1),(1,0,2)$。第二个向量 $(1,2,-2)$ 的坐标和为 $1$，而每一条正根的坐标和都为零，非负整数和也必为零，所以没有分拆。只看首、末坐标的符号未先保证它在根格中，不能用 (40.3) 判非零。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+平移权为 $\lambda+\rho=(d+2,1,0)$、$\mu+\rho=(a+2,b+1,c)$。因 $a+2\ge2$，第一坐标必取 $d+2$；第三坐标可以取零，且当 $c\ge1$ 时也可以取一。第一种是恒等置换，$s=d-a=b+c$、$t=c$，故贡献 $c+1$。第二种是交换后两坐标，$s=b+c$、$t=c-1$，故贡献为 $-c$；若 $c=0$，该项没有贡献。这两个情形都得到总重数一。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+$\lambda+\rho=(6,3,0)$。对 $(2,2,2)$，平移后为 $(4,3,2)$。第一坐标必须至少为四，迫使取六；末坐标必须至多为二，迫使取零。故只有恒等项，$s=6-4=2,\ t=2-0=2$，得重数三。对 $(4,2,0)$ 本身，平移后为 $(6,3,0)$，首、末筛同样只给恒等项。这次减差为零，$K_3(0)=1$，得最高权重数一。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+若总和不同，两项都不在根格中，故重数为零。若 $u+v=a+b$，唯一正根是 $\varepsilon_1-\varepsilon_2$，其非负整数倍的分拆数均为一。恒等项的根系数是 $(a+1)-(u+1)=a-u$；换位项的根系数是 $b-(u+1)=b-u-1$，带负号。所以重数为 $\mathbf1_{u\le a}-\mathbf1_{u\le b-1}$，在整区间 $b\le u\le a$ 内为一，余处为零。因已固定总和，$v$ 由 $u$ 决定。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+设 $\delta=(1,\ldots,1)$，每个 $w$ 都固定 $\delta$，所以
+$$
+w(\lambda+c\delta+\rho)-(\mu+c\delta+\rho)
+=w(\lambda+\rho)-(\mu+\rho).
+$$
+各项的符号与分拆数分别不变。表示上，乘 $\det^c$ 会把每个对角权都加上 $c\delta$，也把最高权增加同一向量；张量乘的是一维表示，权空间维数并不改变。这正是公式所显示的平移不变性。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+加格时只允许 $i=1,3$，所以
+$$
+L_{(2,2,0,0)}\otimes E
+\cong L_{(3,2,0,0)}\oplus L_{(2,2,1,0)}.
+$$
+第二、第四坐标的前一坐标与它相等，加一后撞到平移权的墙。减格时只允许 $i=2,4$，所以
+$$
+L_{(2,2,0,0)}\otimes E^*
+\cong L_{(2,1,0,0)}\oplus L_{(2,2,0,-1)}.
+$$
+第一、第三坐标和后一坐标相等，减一的项恰被删去。末尾变成负数不会被删去，因为这里允许所有弱递减的整权。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+$\rho=(1,0)$，$L_{(3,0)}$ 的权为 $(3,0),(2,1),(1,2),(0,3)$。加 $\lambda+\rho=(1,0)$ 后依次为 $(4,0),(3,1),(2,2),(1,3)$。前两项给 $L_{(3,0)},L_{(2,1)}$；第三项坐标相同，消失；最后一项排成 $(3,1)$ 需要单换位，故给 $L_{(2,1)}$ 一个负贡献。两份关于 $(2,1)$ 的贡献相消，只剩 $L_{(3,0)}$，与平凡表示张量的结果吻合。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+以 $E=L_{(1,0,0)}$ 为起点，加一格允许第一、第二坐标，得 $E\otimes E\cong L_{(2,0,0)}\oplus L_{(1,1,0)}$，分别为对称平方的六维和交替平方的三维。减一格允许第一、第三坐标，得 $E\otimes E^*\cong L_{(0,0,0)}\oplus L_{(1,0,-1)}$。这是标量的一维与无迹矩阵的八维，两个分解的总维数均为九。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+由加格式，$L_{(2,0,0)}\otimes E$ 有 $(3,0,0),(2,1,0)$ 两项。前者减格给 $(2,0,0),(3,0,-1)$，后者减格给 $(1,1,0),(2,0,0),(2,1,-1)$。由 $E\otimes E^*=1\oplus A$，需扣去一份 $(2,0,0)$，所以最终是四项
+$$
+L_{(2,0,0)}\oplus L_{(3,0,-1)}
+\oplus L_{(1,1,0)}\oplus L_{(2,1,-1)}.
+$$
+对差权 $(a,b)=(\lambda_1-\lambda_2,\lambda_2-\lambda_3)$，A₂ 的 Weyl 维数是 $(a+1)(b+1)(a+b+2)/2$；四项依次为 $6,24,3,15$，合计 $48=6\cdot8$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+配对 $(w,v)\mapsto w\wedge v$ 将 $\bigwedge^2E$ 与 $E$ 非退化地配到 $\det E$，给所述等变同构。因此先对 $L_\lambda$ 用对偶逐格式减一个 $\varepsilon_i$，再整体加 $(1,1,1)$，正好是在其余两个不同坐标上各加一。允许的充要条件仍是结果为优势权（整体平移不改变这条比较条件）。对 $\lambda=(1,1,0)$，减格允许第二、第三坐标，分别得到 $(1,0,0)$ 和 $(1,1,-1)$；加上 $(1,1,1)$ 后，张量成分为 $L_{(2,1,1)}\oplus L_{(2,2,0)}$，维数分别为三和六。
+
+</div>
+
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+三个相邻差为 $2,0,3$。故 $\mathcal L_\lambda=(\det F_1^\vee)^2\otimes(\det F_3^\vee)^3\otimes\det V$。其中 $F_2$ 的 Plücker 因子指数为零，常值行列式因子来自 $\lambda_4=-1$。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+两个权对应的最高权模分别是 $V$ 与 $\bigwedge^{n-1} V$，所以截面是 $V^\vee$ 与 $\bigwedge^{n-1}V^\vee$。第二个权同时加三时，$\mathcal L_\lambda$ 另张上常值线 $(\det V)^{-3}$，全局截面就扭转成 $\bigwedge^{n-1}V^\vee\otimes(\det V)^{-3}$；底层几何线丛没有变化。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+六个余切方向的权是所有 $\varepsilon_i-\varepsilon_j$，$i<j$，相加得 $(3,1,-1,-3)$。因此簇维数为六，且 $K_X=\mathcal L_{(-3,-1,1,3)}$。加上这组纤维字符对应的 $\kappa$，得支配权加正项 $\lambda+\kappa=(5,3,1,-1)$，三个 Plücker 指数均为二，所以所需的另一个因子确实丰沛。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+若有非零零次截面，完全可约性给一个不可约子模 $W$。标准旗标取值构造会给出 $W^\vee$ 中权为 $(1,0,1)$ 且被上三角幺幂群固定的非零向量。它必须是一个最高权向量，但第二坐标零小于第三坐标一，不是支配权，矛盾。此论证只排除零次截面，尚未判断更高次。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+给定权已经支配，故只有零次，截面最高权为 $(-\lambda_4,-\lambda_3,-\lambda_2,-\lambda_1)=(0,-1,-1,-3)$。可用原模的 $\lambda$ 计算维数，因为对偶不改维数。依次取对 $(1,2),(1,3),(1,4),(2,3),(2,4),(3,4)$，因子为 $3,2,2,1,3/2,2$，积为 $36$。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+$t=(1,2,3,-1)$，可先换第一对，也可先换第二对：
+
+$$
+ \begin{aligned}
+ (1,2,3,-1)&\to(2,1,3,-1)\to(2,3,1,-1)\to(3,2,1,-1),\\
+ (1,2,3,-1)&\to(1,3,2,-1)\to(3,1,2,-1)\to(3,2,1,-1).
+ \end{aligned}
+$$
+
+两条路径都做了三次严格倒序交换。终点减去 $\rho$ 得 $\mu=(0,0,0,-1)$，故唯一非零上同调在三次，其最高权为 $(1,0,0,0)$，是自然四维表示。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+三个起始相对次数为 $-3,1,1$。加 $\rho$ 得 $t=(1,3,1,-1)$，交换第一、第二项是合法负次反射，得到 $(3,1,1,-1)$。此时第二、第三项相等，对应第二个相对次数为 $-1$，直接像全零，所以新权上同调全零，也就推出原权全零。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+典范丛的指标是 $(-3,-1,1,3)$，加 $\rho$ 得 $(0,1,2,3)$。六对全倒序，排序得 $(3,2,1,0)$，减 $\rho$ 后为零。因此只在第六次有一维平凡表示。由 Serre 对偶，它与 $H^0(X,\mathcal O_X)$ 对偶，正是同一个平凡模；其它次数与 $\mathcal O_X$ 的正次对应，确为零。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+$t'=(4,3,1,-1)$，六个因子按字典序的指标对分别为 $1,3/2,5/3,2,2,2$，积为 $20$。因初始倒序次数一，Euler 特征是 $-20$。直接用 $t=(3,4,1,-1)$ 的六个因子得 $-1,1,4/3,3,5/2,2$，积同样为 $-20$。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+平移后的 $t$ 比原来的每项小二，重复关系和严格倒序全不变，所以消失与非零次数都不变。排序后的支配权也各减二；对应的对偶最高权各加二，即把原表示张上 $(\det V)^2$，维数不变。无排序 Euler 乘积只依赖各坐标之差，因而无法记住这个共同平移造成的中心字符变化。
+
+</div>

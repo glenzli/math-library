@@ -30,6 +30,18 @@
 21. [同一张泊松点图，哪些波动会比另一些忘得更快](21_poisson_chaos_and_add_one_energy.md)
 22. [原有点会排斥新点，怎样写出加点强度](22_finite_gibbs_papangelou_and_gnz_identity.md)
 23. [不算整张点图的归一常数，也能估局部排斥](23_point_process_pseudolikelihood_and_dummy_score.md)
+24. [强制插入一条短边，会在原点图上多添几条](24_poisson_close_pair_insertion_and_stein_bound.md)
+25. [很多距离共享端点，为何最短的几对仍像泊松到达](25_shortest_distances_and_poisson_order_limits.md)
+26. [用添加与删除动态保持 Gibbs 点图](26_spatial_gibbs_birth_death_reversibility.md)
+27. [共享同一批提议，点图差异何时会消失](27_common_proposal_disagreement_contraction.md)
+28. [旧脉冲有时促进、有时抑制，怎样构造一个不会乱长的点过程](28_signed_nonlinear_hawkes_and_shared_poisson_clock.md)
+29. [一段旧记录留下的影响，会不会很久以后再带来新的不同](29_nonlinear_hawkes_memory_resolvent_and_future_coupling.md)
+30. [只存每段的事件数，究竟丢掉哪些统计信息](30_poisson_event_likelihood_and_binning_information.md)
+31. [计数格应该在哪里切得更密](31_poisson_high_resolution_optimal_time_bins.md)
+32. [点的位置各自随机移动，两张泊松点图之间还剩什么联系](32_joint_displaced_poisson_marginals_and_cross_covariance.md)
+33. [许多独立扩散粒子怎样保持泊松平衡并忘掉局部波动](33_stationary_poisson_diffusion_and_fourier_correlations.md)
+34. [Poisson–Voronoi 典型胞的体积矩](34_poisson_voronoi_palm_cell_volume_moments.md)
+35. [Poisson–Voronoi 零胞与体积偏倚](35_poisson_voronoi_zero_cell_and_length_bias.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -48,3 +60,15 @@
 第二十章用可逆的泊松稀释补点半群和 Mecke 对称能量式证明 Poincaré 界；第二十一章在有限强度下以指数生成函数构造全部正交混沌，计算半群衰减及添点能量的阶数权重。
 
 第二十二章以 Poisson 参考构造有限斥性 Gibbs 点图，用加点相容性和 GNZ 公式控制阶乘矩。第二十三章从同一等式推出伪似然与独立虚拟点得分的无偏性、凹性和密集虚拟点的条件均方极限。
+
+第二十四章通过二阶 Mecke 强制插入一条短边，计算精确方差并给出有限窗的 Poisson 总变差误差。第二十五章用匹配与重叠图分类推导多距离窗的 Poisson 过程极限与最短距离次序，继而区分真实边界和固定点数的影响。
+
+第二十六、二十七章把有限窗口的 Gibbs 点图接到时间演化：由加删点等式证明空间过程可逆，再用公共提议与共同寿命估计差异数、混合速度和稳定平均。
+
+第二十八章用公共泊松候选构造允许有符号记忆的非线性 Hawkes 过程并证明有限强度平稳唯一。第二十九章由差异卷积和加权矩定量比较整段未来时间表，区别瞬时记忆和多次传播。
+
+第三十章比较 Poisson 精确到达时刻和分格计数的似然、充分性与信息损失，分开计数和位置相对熵。第三十一章由格内得分变化推导高分辨率二次总损失与立方根格点规则，并在正权重情形证明任意划分的渐近最优性。
+
+第三十二章从配对标记泊松测度推导随机位移的边缘强度、跨图协方差和共享计数条件分布。第三十三章在保守独立扩散的泊松平衡下建立半群两时协方差、Fourier 模衰减和时间平均方差，区分随机总粒子数与局部空间波动。
+
+第三十四章由 Palm 加点及空球并集精确积分典型 Voronoi 胞体积矩、强度缩放与无维数依赖指数尾。第三十五章以 Mecke 公式建立零胞体积偏倚、胞内位置联合分布和一维 Gamma 长度及独立均匀相位。

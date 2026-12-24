@@ -144,6 +144,66 @@
       "title": "第二十六章　偏差如果能在相邻尺度上看见，就可以给它留位置"
     },
     {
+      "id": "local-polynomial-boundary-bias-correction",
+      "file": "27_local_polynomial_boundary_bias_correction.md",
+      "title": "第二十七章　在边界拟合一条直线，怎样恰好消掉曲率偏差"
+    },
+    {
+      "id": "bias-corrected-uncertainty-and-equivalent-variance",
+      "file": "28_bias_corrected_uncertainty_and_equivalent_variance.md",
+      "title": "第二十八章　已经把偏差减掉，置信区间为什么反而太窄"
+    },
+    {
+      "id": "isotonic-switch-and-chernoff-limit",
+      "file": "29_isotonic_switch_and_chernoff_limit.md",
+      "title": "第二十九章　保序回归怎样从累积和读出立方根极限"
+    },
+    {
+      "id": "honest-multiscale-isotonic-intervals",
+      "file": "30_honest_multiscale_isotonic_intervals.md",
+      "title": "第三十章　不用估斜率，也能给单调回归画出置信区间"
+    },
+    {
+      "id": "gaussian-block-threshold-and-oracle-bound",
+      "file": "31_gaussian_block_threshold_and_oracle_bound.md",
+      "title": "第三十一章　微弱信号散在一块里，是否值得整块留下"
+    },
+    {
+      "id": "multiscale-block-threshold-and-sobolev-adaptation",
+      "file": "32_multiscale_block_threshold_and_sobolev_adaptation.md",
+      "title": "第三十二章　不知道光滑阶，也能把平方风险配到合适尺度"
+    },
+    {
+      "id": "additive-regression-backfitting-and-maximal-correlation",
+      "file": "33_additive_regression_backfitting_and_maximal_correlation.md",
+      "title": "第三十三章　两条加性回归曲线交替更新，为什么有时很慢"
+    },
+    {
+      "id": "gaussian-additive-regression-hermite-modes",
+      "file": "34_gaussian_additive_regression_hermite_modes.md",
+      "title": "第三十四章　高斯加性模型里，哪些曲线最难彼此分开"
+    },
+    {
+      "id": "local-polynomial-derivative-equivalent-kernels",
+      "file": "35_local_polynomial_derivative_equivalent_kernels.md",
+      "title": "第三十五章　局部曲线能估出斜率和曲率，但边界处需要怎样的权重"
+    },
+    {
+      "id": "fixed-design-derivative-holder-minimax-rates",
+      "file": "36_fixed_design_derivative_holder_minimax_rates.md",
+      "title": "第三十六章　导数估计的最优误差阶怎样由曲线光滑度决定"
+    },
+    {
+      "id": "anisotropic-holder-pointwise-regression-minimax",
+      "file": "37_anisotropic_holder_pointwise_regression_minimax.md",
+      "title": "第三十七章　不同坐标方向的光滑程度不同时，点估计怎样选择尺度"
+    },
+    {
+      "id": "additive-regression-pointwise-rates-and-centered-weights",
+      "file": "38_additive_regression_pointwise_rates_and_centered_weights.md",
+      "title": "第三十八章　加性回归的点估计怎样避免同时在所有方向上找邻居"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

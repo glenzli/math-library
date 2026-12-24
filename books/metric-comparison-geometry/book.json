@@ -119,6 +119,106 @@
       "file": "21_minset_splitting_and_centralizer_actions.md"
     },
     {
+      "id": "flat-torus-theorem-by-minset-induction",
+      "file": "22_flat_torus_theorem_by_minset_induction.md",
+      "title": "第二十二章　一组可交换的轴，怎样长成一个平坦环面"
+    },
+    {
+      "id": "translation-gram-matrices-and-hyperbolic-limits",
+      "file": "23_translation_gram_matrices_and_hyperbolic_limits.md",
+      "title": "第二十三章　从平移长度重建平坦部分，但不要把横截面也算进去"
+    },
+    {
+      "id": "cat-zero-resolvents-and-four-point-pairings",
+      "file": "24_cat_zero_resolvents_and_four_point_pairings.md",
+      "title": "第二十四章　没有坐标和梯度，也能做一次近端最小化"
+    },
+    {
+      "id": "cat-zero-proximal-iteration-and-moreau-envelopes",
+      "file": "25_cat_zero_proximal_iteration_and_moreau_envelopes.md",
+      "title": "第二十五章　一次一次做近端更新，会收敛到哪里"
+    },
+    {
+      "id": "cat-zero-delta-convergence-and-fejer",
+      "file": "26_cat_zero_delta_convergence_and_fejer.md",
+      "title": "第二十六章　没有紧球时，用什么代替强收敛"
+    },
+    {
+      "id": "cat-zero-alternating-projections-and-regularity",
+      "file": "27_cat_zero_alternating_projections_and_regularity.md",
+      "title": "第二十七章　轮流满足两个凸约束，会找到它们的交集吗"
+    },
+    {
+      "id": "cat-zero-first-moment-barycenters-and-renormalized-variance",
+      "file": "28_cat_zero_first_moment_barycenters_and_renormalized_variance.md",
+      "title": "第二十八章　只有一阶矩时的 CAT(0) 重心与相对方差"
+    },
+    {
+      "id": "inductive-metric-means-and-barycenter-strong-laws",
+      "file": "29_inductive_metric_means_and_barycenter_strong_laws.md",
+      "title": "第二十九章　递推度量平均与重心强大数律"
+    },
+    {
+      "id": "euclidean-cone-metric-and-geodesic-chords",
+      "file": "30_euclidean_cone_metric_and_geodesic_chords.md",
+      "title": "第三十章　给方向加上长度，什么时候最短路反而要经过锥尖"
+    },
+    {
+      "id": "cat-zero-cones-and-cat-one-links",
+      "file": "31_cat_zero_cones_and_cat_one_links.md",
+      "title": "第三十一章　锥尖的曲率，为什么要看方向空间的球面三角形"
+    },
+    {
+      "id": "spherical-joins-from-products-of-euclidean-cones",
+      "file": "32_spherical_joins_from_products_of_euclidean_cones.md",
+      "title": "第三十二章　把两座欧氏锥相乘，方向为什么要用球面联结"
+    },
+    {
+      "id": "cat-zero-product-visual-angular-and-tree-tits-boundaries",
+      "file": "33_cat_zero_product_visual_angular_and_tree_tits_boundaries.md",
+      "title": "第三十三章　两棵树放在一起，为什么它们的 Tits 边界反而连通"
+    },
+    {
+      "id": "busemann-basepoint-cocycles-first-variation-and-horoballs",
+      "file": "34_busemann_basepoint_cocycles_first_variation_and_horoballs.md",
+      "title": "第三十四章　向着同一个无穷远点走，距离函数的局部导数是多少"
+    },
+    {
+      "id": "cat-zero-angular-boundary-asymptotic-distance-and-busemann-slopes",
+      "file": "35_cat_zero_angular_boundary_asymptotic_distance_and_busemann_slopes.md",
+      "title": "第三十五章　无穷远的角究竟是从哪里量到的"
+    },
+    {
+      "id": "weighted-busemann-slopes-coercivity-and-tree-medians",
+      "file": "36_weighted_busemann_slopes_coercivity_and_tree_medians.md",
+      "title": "第三十六章　把多个无穷远方向加权相加，怎样判断势函数有没有最低点"
+    },
+    {
+      "id": "hyperbolic-busemann-hessian-and-boundary-barycenter",
+      "file": "37_hyperbolic_busemann_hessian_and_boundary_barycenter.md",
+      "title": "第三十七章　在双曲空间里，边界方向的加权重心什么时候唯一存在"
+    },
+    {
+      "id": "hyperbolic-boundary-measures-weak-continuity-and-critical-atoms",
+      "file": "38_hyperbolic_boundary_measures_weak_continuity_and_critical_atoms.md",
+      "title": "第三十八章　边界质量不再是几个点，双曲空间的重心判据还能保留吗"
+    },
+    {
+      "id": "disk-visual-measures-and-conformal-barycentric-extension",
+      "file": "39_disk_visual_measures_and_conformal_barycentric_extension.md",
+      "title": "第三十九章　边界圆上的一个任意同胚，怎样用重心自然地延拓到双曲圆盘"
+    },
+    {
+      "id": "high-dimensional-visual-measures-and-barycentric-differential",
+      "file": "40_high_dimensional_visual_measures_and_barycentric_differential.md",
+      "title": "第四十章　高维双曲空间的视觉测度怎样变化，边界重心映射的导数如何写成矩阵"
+    },
+    {
+      "id": "barycentric-jacobian-inequality-and-equivariant-rigidity",
+      "file": "41_barycentric_jacobian_inequality_and_equivariant_rigidity.md",
+      "title": "第四十一章　重心映射的体积为什么不能增加，达到等号时怎样恢复整个等距映射"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

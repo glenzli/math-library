@@ -109,6 +109,116 @@
       "file": "19_log_symplectic_surface_moser_and_deformations.md"
     },
     {
+      "id": "formal-poisson-linearization-and-cohomological-obstruction",
+      "file": "20_formal_poisson_linearization_and_cohomological_obstruction.md",
+      "title": "第二十章　Poisson 括号的形式线性化与同调障碍"
+    },
+    {
+      "id": "poisson-linearization-surfaces-and-semisimple-germs",
+      "file": "21_poisson_linearization_surfaces_and_semisimple_germs.md",
+      "title": "第二十一章　曲面上的实际线性化与半单形式线性化"
+    },
+    {
+      "id": "poisson-pencils-and-lenard-chains",
+      "file": "22_poisson_pencils_and_lenard_chains.md",
+      "title": "第二十二章　两个 Poisson 括号怎样给出同一串守恒量"
+    },
+    {
+      "id": "recursion-torsion-and-darboux-nijenhuis-coordinates",
+      "file": "23_recursion_torsion_and_darboux_nijenhuis_coordinates.md",
+      "title": "第二十三章　一对相容括号何时会把坐标分成独立的平面"
+    },
+    {
+      "id": "multiplicative-poisson-tensors-and-lie-bialgebra-integration",
+      "file": "24_multiplicative_poisson_tensors_and_lie_bialgebra_integration.md",
+      "title": "第二十四章　乘法把双向量场压缩到单位元"
+    },
+    {
+      "id": "coboundary-poisson-lie-tensors-and-sl2-leaves",
+      "file": "25_coboundary_poisson_lie_tensors_and_sl2_leaves.md",
+      "title": "第二十五章　一个固定双向量何时生成群上的括号"
+    },
+    {
+      "id": "manin-triples-and-lie-bialgebra-double",
+      "file": "26_manin_triples_and_lie_bialgebra_double.md",
+      "title": "第二十六章　Lie 双代数的 Drinfeld 双与 Manin 三元组"
+    },
+    {
+      "id": "triangular-r-matrices-as-cotangent-lagrangian-graphs",
+      "file": "27_triangular_r_matrices_as_cotangent_lagrangian_graphs.md",
+      "title": "第二十七章　三角 r 矩阵为何恰好给余切代数中的拉格朗日图"
+    },
+    {
+      "id": "isolated-elliptic-poisson-zero-and-log-area",
+      "file": "28_isolated_elliptic_poisson_zero_and_log_area.md",
+      "title": "第二十八章　孤立二次零点为何只留下一个面积系数"
+    },
+    {
+      "id": "radial-poisson-singularities-and-log-residue",
+      "file": "29_radial_poisson_singularities_and_log_residue.md",
+      "title": "第二十九章　更高阶的孤立零点为什么仍保留一个对数项"
+    },
+    {
+      "id": "higher-order-poisson-zero-circles-and-angular-normal-form",
+      "file": "30_higher_order_poisson_zero_circles_and_angular_normal_form.md",
+      "title": "第三十章　高阶零圈附近，可以先把沿圈的面积均匀分开"
+    },
+    {
+      "id": "poisson-zero-circle-log-period-and-collar-classification",
+      "file": "31_poisson_zero_circle_log_period_and_collar_classification.md",
+      "title": "第三十一章　把整条切口挪歪，零圈的对数周期仍不会动"
+    },
+    {
+      "id": "sl2-lie-poisson-leaves-and-nilpotent-cone",
+      "file": "32_sl2_lie_poisson_leaves_and_nilpotent_cone.md",
+      "title": "第三十二章　三维线性 Poisson 空间里，为什么只剩一个零维叶"
+    },
+    {
+      "id": "sl2-cotangent-incidence-resolution",
+      "file": "33_sl2_cotangent_incidence_resolution.md",
+      "title": "第三十三章　记下幂零矩阵的像线，锥尖为什么变成一条射影直线"
+    },
+    {
+      "id": "rotation-gram-cone-and-sl2-poisson-bracket",
+      "file": "34_rotation_gram_cone_and_sl2_poisson_bracket.md",
+      "title": "第三十四章　擦去位置和动量的共同方向，为什么只剩一个 Gram 锥"
+    },
+    {
+      "id": "radial-dynamics-and-zero-angular-momentum-leaf",
+      "file": "35_radial_dynamics_and_zero_angular_momentum_leaf.md",
+      "title": "第三十五章　径向坐标进不了中心，零角动量的辛叶怎样穿过去"
+    },
+    {
+      "id": "sl2-bivector-quotient-and-regular-dual-pair",
+      "file": "36_sl2_bivector_quotient_and_regular_dual_pair.md",
+      "title": "第三十六章　若保留有向角动量而擦去两根基向量，得到另一边的泊松商"
+    },
+    {
+      "id": "fixed-gram-reduction-and-oriented-quadric",
+      "file": "37_fixed_gram_reduction_and_oriented_quadric.md",
+      "title": "第三十七章　锁定 Gram 数据后，剩余的圆周自由度怎样变成一张复二次曲面"
+    },
+    {
+      "id": "heisenberg-polynomial-poisson-cohomology",
+      "file": "38_heisenberg_polynomial_poisson_cohomology.md",
+      "title": "第三十八章　Heisenberg 线性泊松括号的零平面，怎样留下全部多项式上同调"
+    },
+    {
+      "id": "heisenberg-poisson-deformations-and-quadratic-obstruction",
+      "file": "39_heisenberg_poisson_deformations_and_quadratic_obstruction.md",
+      "title": "第三十九章　给 Heisenberg 括号加一阶变形，为什么有的能继续、有的在二阶就被阻断"
+    },
+    {
+      "id": "so3-poisson-cohomology-by-compact-group-averaging",
+      "file": "40_so3_poisson_cohomology_by_compact_group_averaging.md",
+      "title": "第四十章　把所有旋转平均一遍，球面线性 Poisson 括号的上同调为什么变得很少"
+    },
+    {
+      "id": "rotation-invariant-poisson-radial-maps-and-leaf-area",
+      "file": "41_rotation_invariant_poisson_radial_maps_and_leaf_area.md",
+      "title": "第四十一章　旋转不变的非线性 Poisson 括号能否实际化为线性，球面叶面积留下什么全局障碍"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -28,6 +28,13 @@
 19. [多圆盘的最大值尺怎样限制全纯自同构](19_polydisk_metrics_and_origin_fixing_automorphisms.md)
 20. [Laurent 系数为何会把多圆环的缺口填上](20_global_laurent_series_and_logarithmic_convex_extension.md)
 21. [对数凸的圆环域，边界为什么不能再填](21_reinhardt_holomorphic_hulls_and_boundary_obstructions.md)
+22. [Bochner–Martinelli 通量与全纯边界表示](22_bochner_martinelli_boundary_formula.md)
+23. [Poisson–Szegő 核和球自同构下的边界平均](23_poisson_szego_kernel_and_invariant_boundary_means.md)
+
+24. [加权基本恒等式与全空间 Hörmander 解估计](24_weighted_dbar_basic_identity_and_hormander_solvability.md)
+25. [Gaussian Fock 核与最小范数解](25_gaussian_fock_kernel_and_canonical_dbar_solution.md)
+26. [局部函数在重叠处有差，怎样补成全空间的解](26_global_smooth_dbar_and_additive_cousin_gluing.md)
+27. [过渡函数不能直接取对数，怎样拼出全纯的非零截面](27_radial_transport_and_multiplicative_cousin_gluing.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -44,3 +51,9 @@
 第十六章确定多圆盘的 Hardy 系数和环面边界值；第十七章计算球面权重与两域的 Szegő 核，并对照体积归一的 Bergman 范数。
 
 第二十章把局部多圆环的 Laurent 系数粘成全局级数，并由模长的对数凸包读出共同延拓域；第二十一章计算环面对称紧集的全纯凸包，再用整数逼近实支撑方向构造不可延拓函数。
+
+第二十二章以复系数通量和 Stokes 公式得到 Bochner–Martinelli 表示；第二十三章用球面 Jacobian 推导 Poisson–Szegő 正权，并区分它与实 Laplace 的边界平均。
+
+第二十四章从带权伴随和 Levi 交换子得到全空间 Hörmander 解估计，并交代共同图范数的逼近；第二十五章用 Gaussian 单项式算出 Fock 再生核和整函数系数形式的精确最小解。
+
+第二十六章用可加权的球壳控制得到全空间光滑解，再解决加法 Cousin 问题；第二十七章用径向平行搬运造出光滑非零截面，校正为全纯截面，实现已相容的局部零除子。

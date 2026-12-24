@@ -139,6 +139,66 @@
       "title": "第二十五章　逐层收数据，证据什么时候可以上报"
     },
     {
+      "id": "cvm-and-anderson-darling-empirical-bridge",
+      "file": "26_cvm_and_anderson_darling_empirical_bridge.md",
+      "title": "第二十六章　整条分布差多少：CvM 与 Anderson–Darling"
+    },
+    {
+      "id": "fitted-normal-projected-bridge-and-monte-carlo",
+      "file": "27_fitted_normal_projected_bridge_and_monte_carlo.md",
+      "title": "第二十七章　先拟合正态参数，检验的参考分布为何改变"
+    },
+    {
+      "id": "unequal-variance-studentized-permutation",
+      "file": "28_unequal_variance_studentized_permutation.md",
+      "title": "第二十八章　只比较两组均值，为什么不能光把标签打乱"
+    },
+    {
+      "id": "weak-null-randomization-and-neyman-variance",
+      "file": "29_weak_null_randomization_and_neyman_variance.md",
+      "title": "第二十九章　平均处理效应为零，不等于每个人都没有效应"
+    },
+    {
+      "id": "knockoff-signs-and-reverse-stopping-fdr",
+      "file": "30_knockoff_signs_and_reverse_stopping_fdr.md",
+      "title": "第三十章　先看一组对照分数怎样翻符号，再从大到小选出发现"
+    },
+    {
+      "id": "model-x-knockoffs-and-gaussian-companions",
+      "file": "31_model_x_knockoffs_and_gaussian_companions.md",
+      "title": "第三十一章　给每列随机特征造一个可交换的对照，而不克隆它的预测价值"
+    },
+    {
+      "id": "closed-tests-and-simultaneous-true-discovery-bounds",
+      "file": "32_closed_tests_and_simultaneous_true_discovery_bounds.md",
+      "title": "第三十二章　闭合检验如何给任意发现集合的真发现下界"
+    },
+    {
+      "id": "simes-local-tests-and-ranked-discovery-shortcuts",
+      "file": "33_simes_local_tests_and_ranked_discovery_shortcuts.md",
+      "title": "第三十三章　Simes 局部检验与有序候选集合的快速计算"
+    },
+    {
+      "id": "rank-sum-ties-and-probability-index-inference",
+      "file": "34_rank_sum_ties_and_probability_index_inference.md",
+      "title": "第三十四章　秩和检验究竟是在比较什么，并列值又会怎样改变方差"
+    },
+    {
+      "id": "signed-rank-conditional-signs-and-walsh-averages",
+      "file": "35_signed_rank_conditional_signs_and_walsh_averages.md",
+      "title": "第三十五章　配对差的符号秩检验利用了什么样的对称性"
+    },
+    {
+      "id": "equivalence-intersection-union-and-confidence-intervals",
+      "file": "36_equivalence_intersection_union_and_confidence_intervals.md",
+      "title": "第三十六章　等效检验的交并原则与置信区间"
+    },
+    {
+      "id": "exact-symmetric-gaussian-equivalence-test",
+      "file": "37_exact_symmetric_gaussian_equivalence_test.md",
+      "title": "第三十七章　对称高斯等效检验的精确校准与最优功效"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

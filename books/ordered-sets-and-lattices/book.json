@@ -119,6 +119,46 @@
       "title": "第二十一章　从格的最小零件读出 Möbius 数"
     },
     {
+      "id": "boolean-completions-and-extremally-disconnected-stone-spaces",
+      "file": "22_boolean_completions_and_extremally_disconnected_stone_spaces.md",
+      "title": "第二十二章　布尔完备化与 Stone 空间的极端不连通"
+    },
+    {
+      "id": "gleason-covers-and-compact-projective-spaces",
+      "file": "23_gleason_covers_and_compact_projective_spaces.md",
+      "title": "第二十三章　Gleason 覆盖与紧 Hausdorff 空间的投射性"
+    },
+    {
+      "id": "join-semidistributivity-and-canonical-lower-cover-labels",
+      "file": "24_join_semidistributivity_and_canonical_lower_cover_labels.md",
+      "title": "第二十四章　并半分配格的规范分解，由下覆盖逐个读出"
+    },
+    {
+      "id": "kappa-pairing-and-flag-canonical-join-complex",
+      "file": "25_kappa_pairing_and_flag_canonical_join_complex.md",
+      "title": "第二十五章　κ 配对：为什么两两相容就能合成规范并"
+    },
+    {
+      "id": "permutation-weak-order-and-inversion-closures",
+      "file": "26_permutation_weak_order_and_inversion_closures.md",
+      "title": "第二十六章　排列的弱序：增加逆序，却不能任意加一对"
+    },
+    {
+      "id": "tamari-rotations-and-weak-order-prefix-quotient",
+      "file": "27_tamari_rotations_and_weak_order_prefix_quotient.md",
+      "title": "第二十七章　给二叉树转一次，就能从弱序得到 Tamari 格"
+    },
+    {
+      "id": "cover-forcing-and-finite-congruence-lattices",
+      "file": "28_cover_forcing_and_finite_congruence_lattices.md",
+      "title": "第二十八章　沿着覆盖边追踪有限格的同余"
+    },
+    {
+      "id": "interval-doubling-and-its-congruence-kernel",
+      "file": "29_interval_doubling_and_its_congruence_kernel.md",
+      "title": "第二十九章　把一个区间加倍，但只多出一个原子同余"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"
@@ -127,6 +167,186 @@
       "id": "sources",
       "file": "SOURCES.md",
       "title": "研究资料与来源"
+    },
+    {
+      "id": "finite-order-complexes-and-quillen-lower-fibers",
+      "file": "30_finite_order_complexes_and_quillen_lower_fibers.md",
+      "title": "第三十章　有限偏序的下纤维，怎样决定整个序复形的同伦类型"
+    },
+    {
+      "id": "finite-subcomplex-nerves-and-dowker-relations",
+      "file": "31_finite_subcomplex_nerves_and_dowker_relations.md",
+      "title": "第三十一章　交叠记录与关系表，为什么能保留空间的形状"
+    },
+    {
+      "id": "lawson-coordinates-and-finite-upper-bound-covers",
+      "file": "32_lawson_coordinates_and_finite_upper_bound_covers.md",
+      "title": "第三十二章　Lawson 坐标与共同上界的有限检验"
+    },
+    {
+      "id": "scott-spectrality-and-compact-open-prime-filters",
+      "file": "33_scott_spectrality_and_compact_open_prime_filters.md",
+      "title": "第三十三章　Scott 谱空间与紧开集的素滤子"
+    },
+    {
+      "id": "order-dimension-critical-pairs-and-alternating-cycles",
+      "file": "34_order_dimension_critical_pairs_and_alternating_cycles.md",
+      "title": "第三十四章　几份全排序才能把原来的偏序拼回来"
+    },
+    {
+      "id": "interval-orders-and-shift-graph-dimension-bound",
+      "file": "35_interval_orders_and_shift_graph_dimension_bound.md",
+      "title": "第三十五章　一条直线上的区间，为什么仍能有任意大的偏序维数"
+    },
+    {
+      "id": "dilworth-mirsky-and-chain-decomposition",
+      "file": "36_dilworth_mirsky_and_chain_decomposition.md",
+      "title": "第三十六章　互相无法比较的点有多少，就需要多少条链"
+    },
+    {
+      "id": "normalized-matching-and-q-strong-sperner",
+      "file": "37_normalized_matching_and_q_strong_sperner.md",
+      "title": "第三十七章　每个等级都均匀取一点，就能控制跨等级选点的总量"
+    },
+    {
+      "id": "eulerian-posets-and-flag-dehn-sommerville",
+      "file": "38_eulerian_posets_and_flag_dehn_sommerville.md",
+      "title": "第三十八章　Eulerian 区间如何限制跨等级的链数"
+    },
+    {
+      "id": "cayley-parity-and-integral-cd-index",
+      "file": "39_cayley_parity_and_integral_cd_index.md",
+      "title": "第三十九章　为什么 Eulerian 偏序的旗数可以只用 c 和 d"
+    },
+    {
+      "id": "attribute-closure-and-lectic-enumeration",
+      "file": "40_attribute_closure_and_lectic_enumeration.md",
+      "title": "第四十章　属性闭包怎样逐个列出，而不跳过任何一个"
+    },
+    {
+      "id": "pseudo-intents-and-minimum-implication-bases",
+      "file": "41_pseudo_intents_and_minimum_implication_bases.md",
+      "title": "第四十一章　有些不完整的记录各自需要一条规则"
+    },
+    {
+      "id": "pyramid-flag-chains-and-cd-derivation",
+      "file": "42_pyramid_flag_chains_and_cd_derivation.md",
+      "title": "第四十二章　添一个棱锥尖顶，旗链怎样增长"
+    },
+    {
+      "id": "prism-flag-chains-and-cd-recursions",
+      "file": "43_prism_flag_chains_and_cd_recursions.md",
+      "title": "第四十三章　棱柱的两层底面怎样改变旗链递推"
+    },
+    {
+      "id": "anti-exchange-and-unique-extreme-generators",
+      "file": "44_anti_exchange_and_unique_extreme_generators.md",
+      "title": "第四十四章　反交换怎样让一个闭集只剩一副不可替换的骨架"
+    },
+    {
+      "id": "antimatroids-and-accessible-growth",
+      "file": "45_antimatroids_and_accessible_growth.md",
+      "title": "第四十五章　把闭集逐点删去，换一面就是可以继续的生长次序"
+    },
+    {
+      "id": "downset-quantales-and-ordered-multiplication",
+      "file": "46_downset_quantales_and_ordered_multiplication.md",
+      "title": "第四十六章　添齐所有并以后，左乘和右乘还认得原来的次序吗"
+    },
+    {
+      "id": "macneille-nuclei-and-residual-completion",
+      "file": "47_macneille_nuclei_and_residual_completion.md",
+      "title": "第四十七章　先补全上下界，再乘起来，什么时候仍然算得对"
+    },
+    {
+      "id": "coherent-frames-and-compact-generators",
+      "file": "48_coherent_frames_and_compact_generators.md",
+      "title": "第四十八章　知道全部紧元，能不能恢复整个框架"
+    },
+    {
+      "id": "finitary-nuclei-and-distributive-lattice-quotients",
+      "file": "49_finitary_nuclei_and_distributive_lattice_quotients.md",
+      "title": "第四十九章　哪些框架商只要在紧元上列出等式"
+    },
+    {
+      "id": "quantale-matrices-and-path-elimination",
+      "file": "50_quantale_matrices_and_path_elimination.md",
+      "title": "第五十章　路径的代价可以相加，路径上的标签却不能倒过来乘"
+    },
+    {
+      "id": "directed-path-infima-and-three-way-certificates",
+      "file": "51_directed_path_infima_and_three_way_certificates.md",
+      "title": "第五十一章　一条路有最小代价、根本走不到，还是可以无限降价"
+    },
+    {
+      "id": "prime-filter-upsets-and-canonical-extension",
+      "file": "52_prime_filter_upsets_and_canonical_extension.md",
+      "title": "第五十二章　把分配格补全时，怎样保住有限证据"
+    },
+    {
+      "id": "canonical-extensions-of-join-operators-and-relations",
+      "file": "53_canonical_extensions_of_join_operators_and_relations.md",
+      "title": "第五十三章　给一个保并算子补全，怎样看成素滤子之间的箭头"
+    },
+    {
+      "id": "formal-balls-and-metric-completeness",
+      "file": "54_formal_balls_and_metric_completeness.md",
+      "title": "第五十四章　把中心和误差一起排序，完备性变成什么"
+    },
+    {
+      "id": "formal-ball-way-below-and-scott-topology",
+      "file": "55_formal_ball_way_below_and_scott_topology.md",
+      "title": "第五十五章　留出严格误差，为什么正好对应可在有向图里提前确认"
+    },
+    {
+      "id": "finite-choices-and-egli-milner-order",
+      "file": "56_finite_choices_and_egli_milner_order.md",
+      "title": "第五十六章　有好几个可能结果时，哪一次选择算是改进"
+    },
+    {
+      "id": "ordered-semilattices-and-ideal-powerdomains",
+      "file": "57_ordered_semilattices_and_ideal_powerdomains.md",
+      "title": "第五十七章　有限备选怎样长成能取有向极限的半格"
+    },
+    {
+      "id": "symmetric-chain-partitions-of-products",
+      "file": "58_symmetric_chain_partitions_of_products.md",
+      "title": "第五十八章　把长方形一层层剥开，能不能让每条链都经过中间"
+    },
+    {
+      "id": "boolean-bracket-matching-and-explicit-symmetric-chains",
+      "file": "59_boolean_bracket_matching_and_explicit_symmetric_chains.md",
+      "title": "第五十九章　不必把布尔格全列出来，括号配对就能找到自己的链"
+    },
+    {
+      "id": "el-labelings-and-descent-shellings",
+      "file": "60_el_labelings_and_descent_shellings.md",
+      "title": "第六十章　只看饱和链的下降位置，怎样读出整个区间"
+    },
+    {
+      "id": "partition-lattice-merge-labels-and-mobius",
+      "file": "61_partition_lattice_merge_labels_and_mobius.md",
+      "title": "第六十一章　每次合并只记消失的块首，能数清多少条链"
+    },
+    {
+      "id": "finite-upset-valuations-and-stochastic-order",
+      "file": "62_finite_upset_valuations_and_stochastic_order.md",
+      "title": "第六十二章　只知道各个上集的质量，能不能恢复每个点的概率"
+    },
+    {
+      "id": "monotone-coupling-and-augmenting-path-certificates",
+      "file": "63_monotone_coupling_and_augmenting_path_certificates.md",
+      "title": "第六十三章　上集质量全部比较通过，真的能把随机点一一送向更大处吗"
+    },
+    {
+      "id": "finite-alexandrov-spaces-and-map-zigzags",
+      "file": "64_finite_alexandrov_spaces_and_map_zigzags.md",
+      "title": "第六十四章　有限拓扑空间的连续性与同伦，怎样变成偏序计算"
+    },
+    {
+      "id": "beat-point-cores-and-fixed-point-invariance",
+      "file": "65_beat_point_cores_and_fixed_point_invariance.md",
+      "title": "第六十五章　删到无法再删的有限空间核心，及其固定点性质"
     },
     {
       "id": "solutions",

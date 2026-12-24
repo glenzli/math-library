@@ -104,6 +104,126 @@
       "file": "18_wasserstein_diagram_completion_and_total_persistence.md"
     },
     {
+      "id": "countable-landscape-norms-and-sharp-interpolation",
+      "file": "19_countable_landscape_norms_and_sharp_interpolation.md",
+      "title": "第十九章　可数条形码的地景，哪一阶总高度才能控制积分误差"
+    },
+    {
+      "id": "landscape-reconstruction-and-mean-nonidentifiability",
+      "file": "20_landscape_reconstruction_and_mean_nonidentifiability.md",
+      "title": "第二十章　整张地景能找回条形码，均值却能藏住不同的样本规律"
+    },
+    {
+      "id": "persistence-images-gaussian-l1-stability",
+      "file": "21_persistence_images_gaussian_l1_stability.md",
+      "title": "第二十一章　把持久点涂成高斯斑点，像素值能稳定到什么程度"
+    },
+    {
+      "id": "gaussian-persistence-surfaces-and-pixel-nonidentifiability",
+      "file": "22_gaussian_persistence_surfaces_and_pixel_nonidentifiability.md",
+      "title": "第二十二章　整张高斯曲面还记得持久图，有限像素却一定会丢掉什么"
+    },
+    {
+      "id": "persistence-surfaces-l2-kernels-and-metric-stability",
+      "file": "23_persistence_surfaces_l2_kernels_and_metric_stability.md",
+      "title": "第二十三章　两张高斯持久曲面相乘，怎样不用像素就算出相似度"
+    },
+    {
+      "id": "outer-gaussian-kernels-and-finite-diagram-law-mmd",
+      "file": "24_outer_gaussian_kernels_and_finite_diagram_law_mmd.md",
+      "title": "第二十四章　平均曲面相同，怎样用外层高斯核区分有限分布"
+    },
+    {
+      "id": "euler-characteristic-height-scans-and-lower-links",
+      "file": "25_euler_characteristic_height_scans_and_lower_links.md",
+      "title": "第二十五章　用高度扫过一个形状，只记欧拉特征"
+    },
+    {
+      "id": "euler-transform-spherical-inversion-and-direction-limits",
+      "file": "26_euler_transform_spherical_inversion_and_direction_limits.md",
+      "title": "第二十六章　把各方向的欧拉扫描合起来，恢复形状上的每个点"
+    },
+    {
+      "id": "bounded-point-clouds-and-finite-direction-reconstruction",
+      "file": "27_bounded_point_clouds_and_finite_direction_reconstruction.md",
+      "title": "第二十七章　知道最多有多少点，有限个方向就能把它们找齐"
+    },
+    {
+      "id": "projection-errors-hausdorff-and-bottleneck-matching",
+      "file": "28_projection_errors_hausdorff_and_bottleneck_matching.md",
+      "title": "第二十八章　投影只错一点，点的位置与配对各能错多远"
+    },
+    {
+      "id": "persistent-alexander-duality-and-complement-components",
+      "file": "29_persistent_alexander_duality_and_complement_components.md",
+      "title": "第二十九章　一个孔后来裂成两个，持久映射究竟记下了什么"
+    },
+    {
+      "id": "cocircular-offsets-angular-gaps-and-exact-barcodes",
+      "file": "30_cocircular_offsets_angular_gaps_and_exact_barcodes.md",
+      "title": "第三十章　把点放在同一个圆上，哪个角间隔决定孔的诞生"
+    },
+    {
+      "id": "filtered-chain-normal-form-and-synchronous-products",
+      "file": "31_filtered_chain_normal_form_and_synchronous_products.md",
+      "title": "第三十一章　滤过链为什么能拆成两格，乘积的条带又怎样相交"
+    },
+    {
+      "id": "sum-filtered-products-and-shifted-tor-bars",
+      "file": "32_sum_filtered_products_and_shifted_tor_bars.md",
+      "title": "第三十二章　给两端分配同一个总预算，乘积为什么会多出更高一度的条带"
+    },
+    {
+      "id": "persistent-laplacian-and-harmonic-representatives",
+      "file": "33_persistent_laplacian_and_harmonic_representatives.md",
+      "title": "第三十三章　允许在后一个时刻填洞，哪个调和方向还留在原处"
+    },
+    {
+      "id": "persistent-laplacian-schur-complement-and-kron-reduction",
+      "file": "34_persistent_laplacian_schur_complement_and_kron_reduction.md",
+      "title": "第三十四章　让外部坐标先自己调好，旧网格上才出现正确的算子"
+    },
+    {
+      "id": "extended-persistence-absolute-relative-bridge-and-cycles",
+      "file": "35_extended_persistence_absolute_relative_bridge_and_cycles.md",
+      "title": "第三十五章　永不死亡的环，怎样也能配到一个有限高度"
+    },
+    {
+      "id": "extended-persistence-interleavings-and-endpoint-stability",
+      "file": "36_extended_persistence_interleavings_and_endpoint_stability.md",
+      "title": "第三十六章　高度表每处都只错一点，扩展条带会移动多远"
+    },
+    {
+      "id": "single-linkage-ultrametrics-and-zero-barcodes",
+      "file": "37_single_linkage_ultrametrics_and_zero_barcodes.md",
+      "title": "第三十七章　从零维条带读聚类合并，为什么只需一棵最小生成树"
+    },
+    {
+      "id": "ultrametric-correspondence-stability-and-chebyshev-fit",
+      "file": "38_ultrametric_correspondence_stability_and_chebyshev_fit.md",
+      "title": "第三十八章　把距离改成层级距离，最坏误差到底能压到多小"
+    },
+    {
+      "id": "elementary-filtered-chain-cancellation-and-zero-gap",
+      "file": "39_elementary_filtered_chain_cancellation_and_zero_gap.md",
+      "title": "第三十九章　滤过边界矩阵中一对生成元能否直接消去"
+    },
+    {
+      "id": "positive-gap-chain-cancellation-and-shifted-interleavings",
+      "file": "40_positive_gap_chain_cancellation_and_shifted_interleavings.md",
+      "title": "第四十章　消去一对出生时刻不同的基元，误差可以控制到多大"
+    },
+    {
+      "id": "dowker-relation-complexes-and-persistent-duality",
+      "file": "41_dowker_relation_complexes_and_persistent_duality.md",
+      "title": "第四十一章　同一张对象与见证的关系表，从两边建立拓扑为何得到相同持久条带"
+    },
+    {
+      "id": "dowker-correspondence-interleavings-and-witness-sampling",
+      "file": "42_dowker_correspondence_interleavings_and_witness_sampling.md",
+      "title": "第四十二章　当对象和见证都换了一批，关系持久图怎样用共同对应控制误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

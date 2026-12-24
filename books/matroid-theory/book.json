@@ -119,6 +119,226 @@
       "title": "第二十一章　热带线性空间：找到不会被排除的元素"
     },
     {
+      "id": "orlik-solomon-algebra-and-nbc-flag-pairing",
+      "file": "22_orlik_solomon_algebra_and_nbc_flag_pairing.md",
+      "title": "第二十二章　Orlik–Solomon 代数：断圈怎样从计数变成一组基"
+    },
+    {
+      "id": "orlik-solomon-deletion-contraction-and-log-residues",
+      "file": "23_orlik_solomon_deletion_contraction_and_log_residues.md",
+      "title": "第二十三章　删去一个超平面，从留数读出收缩后的关系"
+    },
+    {
+      "id": "cyclic-flat-rank-reconstruction-and-axioms",
+      "file": "24_cyclic_flat_rank_reconstruction_and_axioms.md",
+      "title": "第二十四章　哪些闭集真正携带相依关系：循环闭集"
+    },
+    {
+      "id": "tutte-convolution-on-cyclic-flats",
+      "file": "25_tutte_convolution_on_cyclic_flats.md",
+      "title": "第二十五章　Tutte 卷积只在循环闭集上取值"
+    },
+    {
+      "id": "binary-matroids-circuit-cocircuit-parity",
+      "file": "26_binary_matroids_circuit_cocircuit_parity.md",
+      "title": "第二十六章　回路和余回路总是偶交吗：辨认二元拟阵"
+    },
+    {
+      "id": "binary-ternary-regular-matroids-and-non-fano",
+      "file": "27_binary_ternary_regular_matroids_and_non_fano.md",
+      "title": "第二十七章　二元和三元同时可表示，为什么所有域都能表示"
+    },
+    {
+      "id": "rank-three-matroid-chow-ring-and-degree",
+      "file": "28_rank_three_matroid_chow_ring_and_degree.md",
+      "title": "第二十八章　只看点和直线，怎样算出秩三拟阵的 Chow 环"
+    },
+    {
+      "id": "rank-three-hodge-pairing-and-characteristic-log-concavity",
+      "file": "29_rank_three_hodge_pairing_and_characteristic_log_concavity.md",
+      "title": "第二十九章　度数配对为何恰好给出特征系数的对数凹差"
+    },
+    {
+      "id": "matroid-independence-lex-shelling-and-top-homology",
+      "file": "30_matroid_independence_lex_shelling_and_top_homology.md",
+      "title": "第三十章　把拟阵的基按字典序排列，独立复形的同调就能算出来"
+    },
+    {
+      "id": "broken-circuit-recursive-shelling-and-beta-invariant",
+      "file": "31_broken_circuit_recursive_shelling_and_beta_invariant.md",
+      "title": "第三十一章　断圈复形的壳排序与约化的 beta 不变量"
+    },
+    {
+      "id": "real-vector-signed-circuits-and-strict-separation",
+      "file": "32_real_vector_signed_circuits_and_strict_separation.md",
+      "title": "第三十二章　线性相依还能留下方向：实有向拟阵的带符号回路"
+    },
+    {
+      "id": "realizable-covectors-zonotope-faces-and-tope-distance",
+      "file": "33_realizable_covectors_zonotope_faces_and_tope_distance.md",
+      "title": "第三十三章　符号协向量怎样成为带状多面体的面与区域图"
+    },
+    {
+      "id": "principal-extensions-and-generic-vectors",
+      "file": "34_principal_extensions_and_generic_vectors.md",
+      "title": "第三十四章　给一个闭集添入一般位置的元素"
+    },
+    {
+      "id": "matroid-truncation-and-characteristic-coefficients",
+      "file": "35_matroid_truncation_and_characteristic_coefficients.md",
+      "title": "第三十五章　截断拟阵时，哪些闭集与特征系数还留着"
+    },
+    {
+      "id": "circuit-hyperplane-relaxations-and-tutte-change",
+      "file": "36_circuit_hyperplane_relaxations_and_tutte_change.md",
+      "title": "第三十六章　只让一个回路成为基：放宽怎样改变 Tutte 多项式"
+    },
+    {
+      "id": "sparse-paving-matroids-and-tutte-counts",
+      "file": "37_sparse_paving_matroids_and_tutte_counts.md",
+      "title": "第三十七章　禁止若干基：稀疏铺砌拟阵与 Tutte 计数"
+    },
+    {
+      "id": "transversal-matroids-and-lattice-path-bases",
+      "file": "38_transversal_matroids_and_lattice_path_bases.md",
+      "title": "第三十八章　用配对构造横截拟阵与格路径拟阵"
+    },
+    {
+      "id": "lattice-path-tutte-polynomials-from-boundary-contacts",
+      "file": "39_lattice_path_tutte_polynomials_from_boundary_contacts.md",
+      "title": "第三十九章　数路径贴边的步子，算出 Tutte 多项式"
+    },
+    {
+      "id": "signed-graph-switching-and-frame-matroids",
+      "file": "40_signed_graph_switching_and_frame_matroids.md",
+      "title": "第四十章　符号图切换与框架拟阵"
+    },
+    {
+      "id": "signed-laplacians-and-cycle-rooted-forests",
+      "file": "41_signed_laplacians_and_cycle_rooted_forests.md",
+      "title": "第四十一章　符号 Laplacian 如何数有根树与负环森林"
+    },
+    {
+      "id": "fundamental-graphs-and-matroid-connectivity",
+      "file": "42_fundamental_graphs_and_matroid_connectivity.md",
+      "title": "第四十二章　只看一个基的交换，怎样找全拟阵连通分量"
+    },
+    {
+      "id": "matroid-two-sums-rank-and-tutte-boundary-states",
+      "file": "43_matroid_two_sums_rank_and_tutte_boundary_states.md",
+      "title": "第四十三章　两个拟阵共借一个元素时，怎样拼基和 Tutte 多项式"
+    },
+    {
+      "id": "supersolvable-matroids-and-broken-circuit-factorization",
+      "file": "44_supersolvable_matroids_and_broken_circuit_factorization.md",
+      "title": "第四十四章　一条模平坦链，怎样把特征多项式逐层拆成一次因子"
+    },
+    {
+      "id": "modular-flats-and-chordal-graphic-matroids",
+      "file": "45_modular_flats_and_chordal_graphic_matroids.md",
+      "title": "第四十五章　弦图的消去顺序怎样变成图拟阵里的模链"
+    },
+    {
+      "id": "polymatroid-greedy-vertices-and-tight-exchange",
+      "file": "46_polymatroid_greedy_vertices_and_tight_exchange.md",
+      "title": "第四十六章　多拟阵：每一格能放不止一个时，贪心还成立吗"
+    },
+    {
+      "id": "integral-polymatroid-matroid-lifts-and-decomposition",
+      "file": "47_integral_polymatroid_matroid_lifts_and_decomposition.md",
+      "title": "第四十七章　整数多拟阵：把每一份资源拆成带标签的副本"
+    },
+    {
+      "id": "multiaffine-stability-and-real-rayleigh-differences",
+      "file": "48_multiaffine_stability_and_real_rayleigh_differences.md",
+      "title": "第四十八章　多重仿射实稳定性：两变量的差为什么够用"
+    },
+    {
+      "id": "stable-basis-polynomials-minors-two-sums-and-fano",
+      "file": "49_stable_basis_polynomials_minors_two_sums_and_fano.md",
+      "title": "第四十九章　稳定的基多项式：取次拟阵、做二和，再看 Fano 障碍"
+    },
+    {
+      "id": "directed-linkages-and-vertex-separator-ranks",
+      "title": "第五十章　有向链接与点割：可以同时把多少个起点送到目标集",
+      "file": "50_directed_linkages_and_vertex_separator_ranks.md"
+    },
+    {
+      "id": "strict-gammoids-and-transversal-duality",
+      "title": "第五十一章　严格路拟阵与横截对偶：补集决定给谁指定下一个点",
+      "file": "51_strict_gammoids_and_transversal_duality.md"
+    },
+    {
+      "id": "principal-partitions-and-parametric-rank-deficits",
+      "title": "第五十二章　拟阵的主分划：给每个元素加同一价格，稠密部分依次出现",
+      "file": "52_principal_partitions_and_parametric_rank_deficits.md"
+    },
+    {
+      "id": "minimum-norm-bases-and-leximin-marginals",
+      "title": "第五十三章　最小范数基与词典序公平：主分划为何给出同一份配额",
+      "file": "53_minimum_norm_bases_and_leximin_marginals.md"
+    },
+    {
+      "id": "ingleton-rank-inequality-and-intersection-equality",
+      "title": "第五十四章　Ingleton 秩不等式：为什么线性表示的秩还要满足额外关系",
+      "file": "54_ingleton_rank_inequality_and_intersection_equality.md"
+    },
+    {
+      "id": "vamos-sparse-paving-nonrepresentability-and-polynomials",
+      "title": "第五十五章　Vámos 拟阵：只禁五个四元素基，便排除一切向量空间表示",
+      "file": "55_vamos_sparse_paving_nonrepresentability_and_polynomials.md"
+    },
+    {
+      "id": "pappus-collinearity-and-nonpappus-matroid",
+      "title": "第五十六章　Pappus 的三点为什么一定共线：放宽一条线就破坏向量表示",
+      "file": "56_pappus_collinearity_and_nonpappus_matroid.md"
+    },
+    {
+      "id": "desargues-configuration-and-nondesargues-matroid",
+      "title": "第五十七章　Desargues 配置：同一透视中心为何强迫三个对应边交点共线",
+      "file": "57_desargues_configuration_and_nondesargues_matroid.md"
+    },
+    {
+      "id": "projective-geometry-matroids-force-field-embeddings",
+      "title": "第五十八章　有限射影几何的表示：怎样用共线关系强迫整个底域进入另一个域",
+      "file": "58_projective_geometry_matroids_force_field_embeddings.md"
+    },
+    {
+      "id": "affine-plane-order-three-and-hesse-representability",
+      "title": "第五十九章　删去无穷远直线后：九点仿射平面为什么可以在复数域实现",
+      "file": "59_affine_plane_order_three_and_hesse_representability.md"
+    },
+    {
+      "id": "rank-three-dowling-geometries-and-characteristic-polynomials",
+      "title": "第六十章　给三角形的边标上群元素：Dowling 几何怎样从群乘法长成拟阵",
+      "file": "60_rank_three_dowling_geometries_and_characteristic_polynomials.md"
+    },
+    {
+      "id": "dowling-representation-forces-multiplicative-group-embeddings",
+      "title": "第六十一章　Dowling 几何能否表示：三条边的坐标怎样恢复整个群乘法",
+      "file": "61_dowling_representation_forces_multiplicative_group_embeddings.md"
+    },
+    {
+      "id": "dowling-lattices-labelled-partitions-and-gain-join",
+      "title": "第六十二章　从三条边推广到任意个顶点：Dowling 格的标签分拆与并操作",
+      "file": "62_dowling_lattices_labelled_partitions_and_gain_join.md"
+    },
+    {
+      "id": "dowling-characteristic-factorization-by-free-group-colours",
+      "title": "第六十三章　自由群颜色的计数：一般 Dowling 格的特征多项式为何逐层因式分解",
+      "file": "63_dowling_characteristic_factorization_by_free_group_colours.md"
+    },
+    {
+      "id": "gain-graph-frame-matroids-rank-and-circuits",
+      "title": "第六十四章　一般群增益图的框架拟阵：平衡圈、两圈套索与最小相依",
+      "file": "64_gain_graph_frame_matroids_rank_and_circuits.md"
+    },
+    {
+      "id": "unitary-gain-incidence-and-cycle-rooted-determinants",
+      "title": "第六十五章　酉增益关联矩阵：为什么非平衡圈留下一个 $1-g$ 的行列式因子",
+      "file": "65_unitary_gain_incidence_and_cycle_rooted_determinants.md"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

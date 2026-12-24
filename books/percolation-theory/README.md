@@ -25,6 +25,12 @@
 15. [把一个大簇拆成树图，为什么能压住体积的长尾](15_tree_diagrams_and_exponential_cluster_volume.md)
 16. [边不再独立时，连通事件为什么仍会互相促进](16_random_cluster_fkg_and_monotone_boundary_comparison.md)
 17. [开边换成对偶闭边以后，簇的权重怎样一起换](17_planar_random_cluster_duality_and_self_dual_parameters.md)
+18. [给每个随机簇涂上正负号，就得到一张 Ising 自旋图](18_edwards_sokal_ising_cluster_coupling.md)
+19. [把两份随机整数流叠在一起，自旋相关为何出现平方](19_random_current_switching_and_four_point_sign.md)
+20. [随机簇删除收缩与 Tutte 多项式](20_random_cluster_deletion_contraction_and_tutte.md)
+21. [随机簇的生成树极限与有效电阻](21_random_cluster_spanning_tree_limit_and_effective_resistance.md)
+22. [随机簇怎样退化为无根森林：双参数的不同尺度](22_random_cluster_scaling_and_unrooted_spanning_forests.md)
+23. [每片树指定一个根以后，Laplacian 行列式还能数什么](23_rooted_forest_determinant_and_joint_inclusion_law.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -41,3 +47,5 @@
 第十二章从有限对偶和接头概率拼接不同比例的矩形；第十三章在独立尺度上构造闭对偶环，给单臂概率的粗幂界、临界无穷簇判定，并与第七章合得方格阈值恰为二分之一。
 
 第十四章证明递增事件的 BK 不交见证界，拆分关键边并用有限盒判据证明临界易感性发散及逆线性下界；第十五章由无根三度树图控制簇体积的所有矩，并导出亚临界体积指数尾。
+
+第二十章按开闭边分组建立随机簇删除收缩及 Tutte 配分坐标；第二十一章用双参数最低幂选择生成树，从加权矩阵树公式得到有效电阻边际及两边非正协方差。

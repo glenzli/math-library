@@ -104,6 +104,66 @@
       "title": "第十八章　倒谱怎样把重复间隔同平滑包络分开"
     },
     {
+      "id": "phase-vocoder-hop-changes-and-pure-tone-exactness",
+      "file": "19_phase_vocoder_hop_changes_and_pure_tone_exactness.md",
+      "title": "第十九章　把一段声音拉长时，怎样不把每个音也压低"
+    },
+    {
+      "id": "coherent-frequency-masks-and-overlap-error-bounds",
+      "file": "20_coherent_frequency_masks_and_overlap_error_bounds.md",
+      "title": "第二十章　多只乐音共用一帧，为什么要分开传播相位"
+    },
+    {
+      "id": "polyphonic-power-templates-and-support-certificates",
+      "file": "21_polyphonic_power_templates_and_support_certificates.md",
+      "title": "第二十一章　一帧里有哪些音：从非负功率模板到活动音证书"
+    },
+    {
+      "id": "temporally-fused-voicing-and-onset-thresholds",
+      "file": "22_temporally_fused_voicing_and_onset_thresholds.md",
+      "title": "第二十二章　这一帧真的起了新音吗：系数序列的总变差"
+    },
+    {
+      "id": "beat-grid-aliases-and-bounded-timing-certificates",
+      "file": "23_beat_grid_aliases_and_bounded_timing_certificates.md",
+      "title": "第二十三章　敲出来的几下，够不够确定一张等距拍格"
+    },
+    {
+      "id": "beat-path-dynamic-programming-and-meter-phase",
+      "file": "24_beat_path_dynamic_programming_and_meter_phase.md",
+      "title": "第二十四章　拍速渐变时，节拍为什么不能逐个选最响的起音"
+    },
+    {
+      "id": "balanced-cyclic-rhythms-and-mechanical-words",
+      "file": "25_balanced_cyclic_rhythms_and_mechanical_words.md",
+      "title": "第二十五章　把几个击打均匀散到一圈里，究竟怎样算均匀"
+    },
+    {
+      "id": "euclidean-gap-recursion-and-cyclic-rhythm-spectrum",
+      "file": "26_euclidean_gap_recursion_and_cyclic_rhythm_spectrum.md",
+      "title": "第二十六章　节奏里的长短间隔如何递归，频谱又显示什么"
+    },
+    {
+      "id": "triadic-contextual-involutions-and-dual-dihedral-actions",
+      "file": "27_triadic_contextual_involutions_and_dual_dihedral_actions.md",
+      "title": "第二十七章　大、小三和弦上的两种二面体群作用"
+    },
+    {
+      "id": "triadic-plr-graph-distances-and-fourier-spectrum",
+      "file": "28_triadic_plr_graph_distances_and_fourier_spectrum.md",
+      "title": "第二十八章　共同音和弦图的最短路径与 Fourier 谱"
+    },
+    {
+      "id": "weighted-triadic-walks-parity-and-lazy-spectral-mixing",
+      "file": "29_weighted_triadic_walks_parity_and_lazy_spectral_mixing.md",
+      "title": "第二十九章　加权三和弦游走：奇偶约束与惰性混合的精确谱"
+    },
+    {
+      "id": "weighted-triadic-spanning-trees-and-edge-inclusion-polynomial",
+      "file": "30_weighted_triadic_spanning_trees_and_edge_inclusion_polynomial.md",
+      "title": "第三十章　加权三和弦图的生成树多项式与边型出现概率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

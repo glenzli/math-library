@@ -114,6 +114,76 @@
       "title": "第二十章　相同的点对曲线，能不能来自不同的成簇方式"
     },
     {
+      "id": "log-gaussian-cox-factorial-densities",
+      "file": "21_log_gaussian_cox_factorial_densities.md",
+      "title": "第二十一章　点密度的对数起伏，怎样留在点对和三点里"
+    },
+    {
+      "id": "log-gaussian-cox-palm-and-window-likelihood",
+      "file": "22_log_gaussian_cox_palm_and_window_likelihood.md",
+      "title": "第二十二章　看到一个点，会怎样改写周围的强度地图"
+    },
+    {
+      "id": "preferential-spatial-sampling-and-noisy-marks",
+      "file": "23_preferential_spatial_sampling_and_noisy_marks.md",
+      "title": "第二十三章　检测点本身有偏时，怎样估整幅区域的平均值"
+    },
+    {
+      "id": "joint-location-mark-likelihood-and-empty-cells",
+      "file": "24_joint_location_mark_likelihood_and_empty_cells.md",
+      "title": "第二十四章　没有采样的位置也能提供信息：坐标和读数的联合似然"
+    },
+    {
+      "id": "covariance-tapering-and-true-prediction-risk",
+      "file": "25_covariance_tapering_and_true_prediction_risk.md",
+      "title": "第二十五章　协方差只保留近邻，预测精度会损失多少"
+    },
+    {
+      "id": "double-taper-scores-and-replicate-inference",
+      "file": "26_double_taper_scores_and_replicate_inference.md",
+      "title": "第二十六章　给模型和数据都加渐消，估计方程才对准真值"
+    },
+    {
+      "id": "matrix-normal-flip-flop-and-geodesic-uniqueness",
+      "file": "27_matrix_normal_flip_flop_and_geodesic_uniqueness.md",
+      "title": "第二十七章　同时估计行和列的协方差，交替求解为什么会收敛"
+    },
+    {
+      "id": "gaussian-covariance-separability-likelihood-test",
+      "file": "28_gaussian_covariance_separability_likelihood_test.md",
+      "title": "第二十八章　两张小协方差表真够用吗"
+    },
+    {
+      "id": "multivariate-covariance-and-linear-coregionalization",
+      "file": "29_multivariate_covariance_and_linear_coregionalization.md",
+      "title": "第二十九章　几种空间读数一起变化，怎样保证整份协方差都合法"
+    },
+    {
+      "id": "cokriging-collocation-and-conditional-information",
+      "file": "30_cokriging_collocation_and_conditional_information.md",
+      "title": "第三十章　知道另一种空间读数，什么时候并不会改善原来的预测"
+    },
+    {
+      "id": "geometric-anisotropy-and-directional-variograms",
+      "file": "31_geometric_anisotropy_and_directional_variograms.md",
+      "title": "第三十一章　方向变异函数怎样决定协方差的椭球形状"
+    },
+    {
+      "id": "replicated-gaussian-variograms-and-anisotropy-inference",
+      "file": "32_replicated_gaussian_variograms_and_anisotropy_inference.md",
+      "title": "第三十二章　有重复空间场时，怎样估计方向矩阵并作模型检验"
+    },
+    {
+      "id": "ordered-gaussian-conditional-projection-and-kl",
+      "file": "33_ordered_gaussian_conditional_projection_and_kl.md",
+      "title": "第三十三章　有序高斯条件投影与稀疏近似"
+    },
+    {
+      "id": "sparse-gaussian-prediction-and-neighbor-selection",
+      "file": "34_sparse_gaussian_prediction_and_neighbor_selection.md",
+      "title": "第三十四章　稀疏高斯预测与邻域选择的边际收益"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -99,6 +99,36 @@
       "title": "第十七章　开边换成对偶闭边以后，簇的权重怎样一起换"
     },
     {
+      "id": "edwards-sokal-ising-cluster-coupling",
+      "file": "18_edwards_sokal_ising_cluster_coupling.md",
+      "title": "第十八章　给每个随机簇涂上正负号，就得到一张 Ising 自旋图"
+    },
+    {
+      "id": "random-current-switching-and-four-point-sign",
+      "file": "19_random_current_switching_and_four_point_sign.md",
+      "title": "第十九章　把两份随机整数流叠在一起，自旋相关为何出现平方"
+    },
+    {
+      "id": "random-cluster-deletion-contraction-and-tutte",
+      "file": "20_random_cluster_deletion_contraction_and_tutte.md",
+      "title": "第二十章　删去一条边与把它收缩，为什么能递推随机簇的全部权重"
+    },
+    {
+      "id": "random-cluster-spanning-tree-limit-and-effective-resistance",
+      "file": "21_random_cluster_spanning_tree_limit_and_effective_resistance.md",
+      "title": "第二十一章　正好选出生成树的权重极限，为什么会出现有效电阻"
+    },
+    {
+      "id": "random-cluster-scaling-and-unrooted-spanning-forests",
+      "file": "22_random_cluster_scaling_and_unrooted_spanning_forests.md",
+      "title": "第二十二章　随机簇怎样退化为无根森林：双参数的不同尺度"
+    },
+    {
+      "id": "rooted-forest-determinant-and-joint-inclusion-law",
+      "file": "23_rooted_forest_determinant_and_joint_inclusion_law.md",
+      "title": "第二十三章　每片树指定一个根以后，Laplacian 行列式还能数什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

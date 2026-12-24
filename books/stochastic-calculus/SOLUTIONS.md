@@ -1287,3 +1287,383 @@ $$
 由反射原理 (23.1) 给 $\Pr(L_t\ge\ell)=2\Pr(B_t\ge\ell)=2\Phi(-\ell/\sqrt t)$ 对 $\ell>0$ 成立。因此 $L_t\overset d=|N(0,t)|$，积分折半正态密度得 $\mathbb EL_t=\sqrt{2t/\pi}$。然而 $L_t$ 的整条路径非减，而 $|B_t|$ 有严格正概率在某两个确定时刻之间下降，例如 $B_1\in(1,2)$ 且 $B_2\in(0,1/2)$ 的事件有正概率。固定时刻的分布相同并未确定这些跨时刻的联合分布。
 
 </div>
+
+
+## 第二十四章
+
+[返回本章](24_malliavin_derivative_and_gaussian_duality.md)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$D_k F=2aB_T$，$D_kG=a$，故左边 $E[GD_kF]=2aT$。联合高斯给 $E[B_T W(k)]=a$，且除去 $W(k)$ 的线性预测 $(a/T)B_T$ 后剩余中心变量与 $B_T$ 独立。因此 $E[B_T^3W(k)]=(a/T)E B_T^4=3aT$。右边 $(3aT)-a E B_T^2=2aT$，与左边相等。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+若 $F\in\mathbb D^{1,2}$，用柱函数逼近即可把 (24.1) 对此 $F$ 与固定柱函数 $G$ 传到极限。令 $G=g(B_T)$、$k=1_{[0,T]}$，则 $W(k)=B_T$、$D_kG=Tg'(B_T)$。记方差 $T$ 的中心高斯密度为 $\phi_T$。右边为
+$$
+ \int_0^\infty [xg(x)-Tg'(x)]\phi_T(x)\,dx
+   =-T\int_0^\infty(g\phi_T)'(x)\,dx
+   =T\phi_T(0)g(0)
+$$
+当 $g$ 有紧支撑。取同一个光滑紧支撑函数的缩放 $g_\epsilon$，满足 $g_\epsilon(0)=1$、支撑缩到零、且一致有界，则 $\|g_\epsilon(B_T)\|_2\to0$。左边的绝对值不超过 $\|D_kF\|_2\|g_\epsilon(B_T)\|_2\to0$，右边保持正数 $T\phi_T(0)$，矛盾。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+用 $f_\epsilon(u,v)=(u+v+\sqrt{(u-v)^2+\epsilon^2})/2$。它与 $\max(u,v)$ 一致相差至多 $\epsilon/2$。它对 $u,v$ 的导数分别为 $\tfrac12(1+(u-v)/\sqrt{(u-v)^2+\epsilon^2})$、$\tfrac12(1-(u-v)/\sqrt{(u-v)^2+\epsilon^2})$。由于 $B_t-B_s$ 是方差 $t-s>0$ 的正态，二者相等事件概率为零；极限导数为
+$$
+ D_r\max(B_s,B_t)=1_{\{B_s>B_t\}}\,1_{[0,s]}(r)
+                +1_{\{B_t>B_s\}}\,1_{[0,t]}(r).
+$$
+偏导在 $[0,1]$ 内，故有界收敛给导数的平方范数收敛，闭包定义给出所求。相等事件上的版本取值不影响导数。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+$D_r\sin B_T=\cos B_T1_{[0,T]}(r)$。正态特征函数给 $E\cos(2B_T)=e^{-2T}$，且 $E\sin B_T=0$，故导数能量为 $T(1+e^{-2T})/2$、方差为 $(1-e^{-2T})/2$。两者之比为 $T/\tanh T>1$：$\tanh(0)=0$ 且 $t>0$ 时导数 $\cosh(t)^{-2}<1$。所以能量界严格大于该方差。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+对 $\int B_tdt$ 的 Riemann 和，导数是对应的 $\sum 1_{[0,t]}(r)\,\Delta t$，于 $H$ 中趋于 $T-r$。同时原 Riemann 和就是这些确定方向的 $W$ 值，由等距趋于 $W(r\mapsto T-r)$。因此 $A=\int_0^T(T-r)\,dB_r$、$D_r A=T-r$。两种平方量都等于 $\int_0^T(T-r)^2dr=T^3/3$，这里导数本身确定，未损失任何适应成分。
+
+</div>
+
+## 第二十五章
+
+[返回本章](25_clark_ocone_adapted_gradient_representation.md)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+$EF=3T^2$，$D_tF=4B_T^3$。把 $B_T=B_t+Z$ 展开，独立的 $Z$ 中心正态、方差 $T-t$，给 $E[B_T^3\mid\mathcal F_t]=B_t^3+3(T-t)B_t$，故 $\psi_t=4(B_t^3+3(T-t)B_t)$。高斯八阶矩是 $105T^4$，所以 $\operatorname{Var}(F)=(105-9)T^4=96T^4$。该值也等于适应系数的积分能量。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+$D_tF=B_T1_{\{t\le s\}}+B_s$ 对 $t\le T$。若 $t\le s$，两读数的当前条件期望均为 $B_t$，所以 $\psi_t=2B_t$；若 $t>s$，$D_tF$ 只剩已经观察到的 $B_s$，故 $\psi_t=B_s$。等距给 $\operatorname{Var}(F)=4\int_0^s t\,dt+\int_s^T s\,dt=sT+s^2$。若在后段也写 $2B_t$，就把对已经固定的早期读数的导数仍当作存在，并错误地换成新的读数。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+由未来独立增量，$M_t=\Phi(B_t/\sqrt{T-t})$。该函数的时间导数与半个空间二阶导相消，故在任意截止 $t<T$ 的区间用 Itô，得到
+$$
+ M_t=\tfrac12+\int_0^t \frac{\phi(B_r/\sqrt{T-r})}{\sqrt{T-r}}\,dB_r .
+$$
+平方后取期望，标准正态积分给 $E\psi_r^2=1/(2\pi\sqrt{(T-r)(T+r)})$，于是积分为 $\arcsin(1)/(2\pi)=1/4$。因此积分可由等距延到 $T$。另一方面 $B_T\ne0$ 几乎必然，连续性给 $M_t\to1_{\{B_T>0\}}$，且 $M_t$ 有界，故于 $L^2$ 也收敛。传入积分等式即可。这一证明不是把该指标硬放进 Malliavin 导数域。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+上一章给 $D_r F=2\int_r^T B_t\,dt$。由条件 Fubini 与 $E[B_t\mid\mathcal F_r]=B_r$ 对 $t\ge r$，$\psi_r=2(T-r)B_r$，故
+$$
+ \operatorname{Var}(F)=4\int_0^T (T-r)^2r\,dr=T^4/3 .
+$$
+另用协方差 $\min(t,s)$ 得导数能量
+$$
+ 4\int_0^T\int_r^T\int_r^T\min(t,s)\,dt\,ds\,dr
+ =4\int_0^T\int_0^T\min(t,s)^2\,dt\,ds=2T^4/3 .
+$$
+因此本例方差恰好是导数能量的一半；未适应的导数分量也占另一半。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+对 $f(x)=e^{x-\|h\|^2/2}$ 乘一个光滑截断 $\chi(x/m)$，其中 $\chi=1$ 于 $[-1,1]$、有紧支撑且有界。$f(W(h))$ 与其一阶导均平方可积（高斯的任意实指数矩有限），主项由支配收敛逼近；截断额外导数由 $m^{-1}\|\chi'\|_\infty |f(W(h))|\|h\|$ 控制并趋零。因此 $F\in\mathbb D^{1,2}$、$D_tF=h(t)F$。独立的未来积分因子为均值一的指数，故
+$$
+ \psi_t=h(t)\exp\left(\int_0^t h(r)\,dB_r-\tfrac12\int_0^t h(r)^2\,dr\right).
+$$
+Itô 公式直接验证相同指数过程的微分是 $\psi_t\,dB_t$；二次变差项与显式的负半方差项正好抵消。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+由 $c_+=4,c_-=1$ 得 $u_0=1/2$。右导数是 $-\sqrt8(1/2-1/4)=-1/\sqrt2$，左导数是 $\sqrt2(1/2-1)=-1/\sqrt2$。在指定点，$e^{x\sqrt2}=1/2$，所以 $u(x)=1-(1/2)(1/2)=3/4$。当 $x\to-\infty$ 时指数项消失，也就是只按负侧费率 $1$ 折算的极限。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+令 $\Theta$ 在 $[0,\pi/2]$ 上均匀，由密度换元可把 $A_t^+/t$ 写成与 $\sin^2\Theta=(1-\cos(2\Theta))/2$ 同律。余弦在 $[0,\pi]$ 均匀角度下的均值为零，平方均值为 $1/2$。因此正占据均值 $t/2$、方差 $t^2/8$。固定窗下 $A_t^-=t-A_t^+$，协方差为 $-t^2/8$；独立指数窗下两项独立且有有限二阶矩，协方差为零。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+条件于观察时长后 $\mathbb E_xe^{-aA_T^+}=q\,u(x)$，其中 (26.2) 要取 $c_+=q+a,c_-=q$。当 $a\to\infty$，$u_0\to0$，故对 $x<0$ 有 $q\,u(x)\to1-e^{x\sqrt{2q}}$。另一方面 $e^{-aA_T^+}$ 有界收敛至 $\mathbf1_{\{A_T^+=0\}}$，所以这就是所求概率。负起点越远，时钟响前没积累任何正时间的机会越高。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+条件于 $T=t$，布朗缩放使 $U$ 的律恒为反正弦，与 $t$ 无关，故条件律和边际律相同，得到独立性。也可直接看证明中 $U$ 与 $v=X+Y=T$ 的联合密度分解。事件 $A_T^+>A_T^-$ 等价于 $U>1/2$，由对称性和无原子其概率为 $1/2$。指数时钟的 $\mathbb P(T>2/q)=e^{-2}$，故交事件为 $e^{-2}/2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+$F(3/4)=\frac2\pi\arcsin(\sqrt3/2)=2/3$，而 $F(1/4)=1/3$，故所求概率为 $1/3$。若误用独立抛硬币，大数律会把比例集中到 $1/2$，使预测概率趋于 $1$，这误差不会因为观察时间点变密而消失。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+较短的弧为 $[3/4,7/8)$，较长的弧是 $[3/4,1)\cup[0,1/4)$，交长为 $1/8$。扣除桥的终点分量后协方差是 $1/8-(1/8)(1/2)=1/16$，而不是取未受闭合约束的布朗协方差 $1/8$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+桥的占据时间是 $T$ 乘均匀变量，故方差为 $T^2/12$，超 $4T/5$ 的概率为 $1/5$。普通布朗运动的方差为 $T^2/8$，超界概率 $1-F(4/5)=\frac2\pi\arcsin(1/\sqrt5)$，约 $0.295$。二者期望虽同为 $T/2$，在某一侧待很久的概率并不一样。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+将每个小区间的桥增量写成普通布朗增量减去 $B_1/m$。前者独立同分布，减去共同样本均值后仍交换不变，且总和为零。任意两个不同格点之差有正方差，因此以概率一无平手；用命题 27.3 得离散均匀计数。桥连续，$\mathbf1_{\{b_t>0\}}$ 的不连续点只能落在 $\{b_t=0\}$。各内点 $b_t$ 有密度，故由 Tonelli，零点集时间长度几乎必然为零。于是指标函数几乎必然 Riemann 可积，均匀网格的左端点和收敛到积分。有限均匀表的比例分布也弱收敛到 $[0,1]$ 上均匀律。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+条件于总和零，六条含两个向上步的路径等概率。对 $\texttt{++--},\texttt{+-+-},\texttt{+--+},\texttt{-++-},\texttt{-+-+},\texttt{--++}$，正值计数依次为 $3,2,1,1,0,0$。故 $0,1,2,3$ 的概率依次为 $1/3,1/3,1/6,1/6$。有高度重复，例如 $\texttt{+-+-}$ 的四个被观察高度为 $0,1,0,1$；在随机切口处选中两个同高度的顶点时严格较高数相同。循环不变性本身没有坏，坏的是无平手。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+将 $a=d=0,\ell=1,z=1$ 代入 (27.4)，得最高高度超过 $1$ 的概率 $e^{-2}$；连续性保证不用再区分等号。振幅 $D$ 至少是 $\max b$（因为桥端点为零，$\min b\le0$），所以 $D>1$ 的概率为正。最高点时刻 $M$ 与振幅独立且均匀，故给定 $D>1$ 后落入所给区间的概率仍为 $1/4$。反射比较碰线和不碰线的端点密度，回答的是高度；循环变换保留振幅、平移的是时刻，回答后一问。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+环域公式给 $(\log4-\log2)/(\log4-\log1)=1/2$。若不设置外球，令 $b\uparrow\infty$，这个比值趋于一；所以半径一最终会被到达，却不表示原点也会被访问。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+三维用 $f_3(r)=1/r$，先到一的概率为 $(1/4-1/2)/(1/4-1)=1/3$。没有外球限制时，最终到半径一的概率是 $1/2$；其中允许先越到四、后来再返回一，这部分不属于前一个事件。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+五维的命中概率为 $(a/r)^3$，所以 $a=1,r=3$ 时为 $1/27$；$a=1/10$ 时为 $(1/30)^3=1/27000$，恰缩为千分之一。指数是 $d-2$，不是球体积的维数指数 $d$。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+对变换取对数，在零点的一阶导为 $-(r^2+dt)$，二阶导为 $2dt^2+4r^2t$，分别是均值的负和方差。因此 $r=0,d=3$ 给均值 $3t$、方差 $6t^2$，与三项各自的均值 $t$、方差 $2t^2$ 直接相加一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+(28.2) 通过对绝对值使用远离零的 Itô 公式得到，只能用到下一次碰零前。一维零点会被碰到，而绝对值在零处不光滑，Tanaka 公式补上了保持非负的局部时。平方函数在零点的导数和二阶导数都良好，可以直接全时使用 Itô 公式；其随机噪声系数 $2\sqrt Q$ 在零处也为零。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+要算 $\int_0^\infty y[g_t(y-x)-g_t(y+x)]\,dy$。第二项令 $z=-y$，由 $g_t$ 是偶函数，它正好补成第一项在 $z<0$ 的带符号积分。合起来为 $\int_{\mathbb R} z g_t(z-x)\,dz=x$。除以 $x$ 后，$q_t$ 的质量为一。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+普通布朗从二起步，先到一而不是四的概率是 $(4-2)/(4-1)=2/3$。在该事件上，停后的权重为终点一除以初值二，所以变换后为 $(1/2)(2/3)=1/3$。若将两端出界时刻记为 $\zeta$，先在事件 $\{\zeta\le t,\tau_1<\tau_4\}$ 上使用时刻 $t$ 的密度，再对停止信息取条件期望，权重即为 $D_\zeta$。出界前位置在 $[1,4]$，可令窗口 $t$ 趋于无穷。数值和三维环域公式一致。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+Rayleigh 极限密度为 $y e^{-y^2/(2T)}/T$，令 $v=y^2/(2T)$ 可知 $v$ 是均值一的指数，故平方均值为 $2T$。三维半径从零出发时，平方是三个方差为 $T$ 的正态坐标平方之和，均值为 $3T$。两个极限都有有限平方均值而均值不同，故不是同一个分布。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+$D_u=X_{u\wedge\tau_0}/x$，因为触零后停值是零。停止后的标准布朗位置在有限时域仍是可积鞅，所以 $\mathbb E_x[D_t\mid\mathcal F_s]=D_s$。用 $D_t$ 在长窗口重加权，再只保留短窗口事件，得到的概率正好等于直接用 $D_s$ 重加权所得概率；不同窗口因此拼成同一条路径律。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+两种终点密度分别是 $p_s^+(x,y)/S_s(x)$ 与 $yp_s^+(x,y)/x$，后一律相对前一律的密度比是 $yS_s(x)/x$。它随 $y$ 成正比并且平均为一，因存活到 $s$ 的终点均值为 $x/S_s(x)$。继续要求远期存活时，较大的正位置得到更多权重，而不是仅仅取消已经触零的路径。
+
+</div>
+
+
+## 第三十章
+
+[返回本章](30_euler_maruyama_strong_error_and_sharpness.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+系数固定为一、不含漂移时，插值积分就是原布朗运动 $W_t$，真实与数值路径相同。若二者使用独立布朗运动，终点差为两个独立 $N(0,T)$ 的差，均方误差为 $2T$，完全不随步长缩小。单独看两条终点的分布仍相同，这正说明分布近不等于同路径误差小。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+真解为 $e^{-aT}x_0+\sigma\int_0^T e^{-a(T-s)}dW_s$；欧拉解为 $(1-ah)^N x_0+\sigma\sum_{k=0}^{N-1}(1-ah)^{N-1-k}\Delta W_k$。当 $h$ 足够小时，$\log(1-ah)=-ah+O(h^2)$，对 $0\le j\le N$ 得 $(1-ah)^j=e^{-ajh}+O_T(h)$，且对一段 $s\in[t_k,t_{k+1})$，$T-s$ 与 $(N-1-k)h$ 相差不超过 $h$。所以确定项误差为 $O(h)$，随机积分的核差一致为 $O(h)$；Itô 等距给均方 $O(h^2)$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+总二次变差 $\sum_k(\Delta W_k)^2$ 同分布于 $h\chi_N^2$，故误差与 $(h/2)(\chi_N^2-N)$ 同分布，均方根 $\sqrt{Th/2}=T/\sqrt{2N}$。要不超过 $\delta$，需 $N\ge T^2/(2\delta^2)$，且至少一步。把容差减半要求大约四倍的步数，整数取整除外。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+证明中只用 $s-\eta(s)\le h$，换成 $h_*$ 保留所有矩与 Gronwall 估计。锐例的独立括号变为 $(\Delta W_k)^2-h_k$，各方差 $2h_k^2$，故终点均方为 $\tfrac12\sum_k h_k^2$。和为固定的 $T$、共 $N$ 段时，Cauchy–Schwarz 给 $\sum_kh_k^2\ge T^2/N$，均匀才取等。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+若两个阈值事件的指示量不同，则 $|X_T-c|\le\varepsilon$ 或 $|X_T-\widetilde Y_T|>\varepsilon$。第一事件在密度上界 $M$ 下概率至多 $2M\varepsilon$，第二个由 Markov 和 30.1 至多 $Ch/\varepsilon^2$。取 $\varepsilon=h^{1/3}$ 即得。指示函数在 $c$ 跳跃，误差很小也可能改变取值，不能直接用 Lipschitz 常数。
+
+</div>
+
+## 第三十一章
+
+[返回本章](31_scalar_milstein_and_missing_levy_area.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$\mathbb E(\Delta W)^2=h$，四阶矩 $3h^2$，故中心平方的均值零、方差 $2h^2$。乘上 $\Delta W$ 后期望由标准高斯奇数矩为零。它们并不独立：中心平方是 $\Delta W$ 的非恒定可测函数，若又独立，便须与自身独立，和其正方差矛盾。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+乘数为 $1+\mu h+\sigma\Delta W+\tfrac12\sigma^2[(\Delta W)^2-h]$。真解乘数是 $\exp[(\mu-\sigma^2/2)h+\sigma\Delta W]$，保留常数、一次布朗增量、一次 $h$ 和二次布朗增量，恰同前式。混合的 $h\Delta W$ 以及布朗增量三次项的均方根属于更高量级 $O(h^{3/2})$；这里核对的是局部展开，不是将有界系数定理照搬到线性乘性噪声。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$\sigma'=0$ 让修正为零。所以在有界光滑漂移、常数扩散的这一更窄类上，欧拉在网格点的均方根误差至多 $C_T h$。上一章只给全局 Lipschitz 下通用的半阶上界，最坏例子的扩散并非常数；特殊类更快不矛盾。且这里只直接得到网格点估计，不是全程最大误差结论。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+两个局部布朗分量的交叉二次变差为零，故乘积公式给 $I_k+I_{21}=\Delta W^1_k\Delta W^2_k$。差的一半便是 $I_k-\Delta W^1_k\Delta W^2_k/2$。由命题 31.3，它给定端点均值零、无条件二阶矩 $h^2/4$。可计算的是对称和，失去的是反对称部分。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+把 $h/q$ 视作现在可见的步长，应用命题 31.3，最小均方为 $T(h/q)/4$，而最小均方根是 $(T/(4q))^{1/2}h^{1/2}$。固定 $q$ 只减常数，仍是半阶。要仅凭细分网格把这个下界降到 $O(h^2)$ 的均方，需要 $q$ 至少与 $1/h$ 同阶；这不是在宏步内增加固定次数的小采样就能做到的。
+
+</div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+$2b/a=1$，因此 $\rho(x)=e^x/2$，归一化密度为 $\pi(x)=e^x/(e-1)$。$a\pi=2e^x/(e-1)$ 的导数仍是 $2e^x/(e-1)$，恰等于 $2b\pi$。正漂移使不变密度向右端增加。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+$b=0$ 使指数积分为一，故 $\rho(x)=1/(1+x)$。积分为 $\log2$，所以 $\pi(x)=1/[(1+x)\log2]$。位置依赖的扩散系数使不变密度与 $a$ 成反比；零漂移不意味着不变密度均匀。此时 $a\pi$ 常数，恰满足零通量条件 $(a\pi)'=0$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+平衡平均 $\pi(f)=\int_0^1 x^2dx=1/3$。所以 $g=x^2-1/3$，累积函数 $F(x)=(x^3-x)/3$。取 $u'(x)=2(x^3-x)/3$，再积分得 $u(x)=x^4/6-x^2/3$。检验 $u'(0)=u'(1)=0$，且 $\frac12 u''=x^2-1/3$，符合方程。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+$u(x)=x$ 的导数在两端都为一，而二阶导数为零，故（32.2）的边界项为 $K_t^0-K_t^1$。完整有限变差部分包括 $\int_0^t b(X_s)ds+K_t^0-K_t^1$，不只是内部算子贡献。因为 $u$ 不满足 Neumann 条件，反射推动不会消失。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+取（32.5）中 $v=u$，由于 $Lu=0$，得 $0=-\frac12\int_0^1 a(x)\pi(x)(u'(x))^2dx$。其中 $a\pi$ 严格正且 $u'$ 连续，所以 $u'$ 必须处处为零，否则某个开区间会给严格正积分。因此 $u$ 为常数。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+常数扩散系数且零漂移时不变密度仍为一。观测的中心化累积 $F=(x^2-x)/2$，由（33.2），
+
+$$
+ v_f=4\int_0^1\frac{(x^2-x)^2/4}{A}\,dx
+ =\frac1{30A}.
+$$
+
+与 $A=1$ 时相比乘 $1/A$，即扩散系数平方增大使该位置时间平均的长时波动系数减小。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+由第三十二章练习 32.3，$u'=2(x^3-x)/3$。因此方差
+
+$$
+ v_f=\frac49\int_0^1(x^3-x)^2\,dx
+ =\frac49\left(\frac17-\frac25+\frac13\right)
+ =\frac{32}{945}.
+$$
+
+极限中心为平衡均值 $1/3$，这与线性位置观测的方差 $1/30$ 不同。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+两个累积函数分别是 $\sin(\pi_{\rm c}x)/\pi_{\rm c}$ 与 $\sin(2\pi_{\rm c}x)/(2\pi_{\rm c})$，由例题 33.3，方差分别为 $2/\pi_{\rm c}^2$ 与 $1/(2\pi_{\rm c}^2)$。交叉协方差由公式为 $4\int_0^1F_1F_2\,dx$，两正弦频率在 $[0,1]$ 上正交，故为零。联合极限为两坐标独立的中心正态。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+上一章练习 32.2 得 $\pi(x)=1/[(1+x)\log2]$，因此 $a\pi=1/\log2$ 在区间上恒定。由（33.4），两推动速率同为 $1/(2\log2)$，差为零。平衡平均漂移 $\pi(b)=0$，符合两端推动差等于平均内部漂移的恒等式。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+设 $f$ 的渐近方差为 $v>0$，严格正来自非恒定性。第二个观测中心化后恰为第一个的三倍，所以对应累积函数和 Poisson 解导数也都是三倍。因此极限协方差矩阵为
+
+$$
+ v\begin{pmatrix}1&3\\3&9\end{pmatrix}.
+$$
+
+它等于 $v(1,3)^\top(1,3)$，秩一。事实上每个有限时间的两个中心化时间平均也严格满足第二个为第一个的三倍，两者没有独立的涨落方向。
+
+</div>

@@ -99,6 +99,46 @@
       "title": "第十七章　驻点连成一片，为什么只按法向维数衰减"
     },
     {
+      "id": "endpoint-stationary-phase-and-fresnel-transition",
+      "file": "18_endpoint_stationary_phase_and_fresnel_transition.md",
+      "title": "第十八章　驻点穿过积分端点时，半个 Fresnel 积分怎样接上内外两侧"
+    },
+    {
+      "id": "quartic-cusp-and-pearcey-transition",
+      "file": "19_quartic_cusp_and_pearcey_transition.md",
+      "title": "第十九章　三个驻点怎样碰在一起：四次相位与 Pearcey 过渡"
+    },
+    {
+      "id": "weyl-wigner-and-linear-symplectic-covariance",
+      "file": "20_weyl_wigner_and_linear_symplectic_covariance.md",
+      "title": "第二十章　把核放在两点正中间，位置和频率怎样一起变换"
+    },
+    {
+      "id": "oscillator-mehler-kernel-and-exact-egorov",
+      "file": "21_oscillator_mehler_kernel_and_exact_egorov.md",
+      "title": "第二十一章　振子在相空间转一圈，为什么波函数仍会多一个负号"
+    },
+    {
+      "id": "husimi-positivity-and-semiclassical-measures",
+      "file": "22_husimi_positivity_and_semiclassical_measures.md",
+      "title": "第二十二章　给 Wigner 图加一层高斯，怎样得到真正的概率"
+    },
+    {
+      "id": "oscillator-quasimodes-and-invariant-wigner-measures",
+      "file": "23_oscillator_quasimodes_and_invariant_wigner_measures.md",
+      "title": "第二十三章　能量落在一条圆上，为什么还不一定均匀"
+    },
+    {
+      "id": "weyl-moyal-products-and-fourier-moment-commutators",
+      "file": "24_weyl_moyal_products_and_fourier_moment_commutators.md",
+      "title": "第二十四章　两次中点量子化怎样合成，交换次序留下多大的余项"
+    },
+    {
+      "id": "bounded-egorov-and-invariant-semiclassical-measures",
+      "file": "25_bounded_egorov_and_invariant_semiclassical_measures.md",
+      "title": "第二十五章　经典流是非线性的，量子化后的读数还会跟着它走吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -1575,3 +1575,330 @@ $x$ 只能回到 $a$，所以经 $x$ 的一段只在迹链里增加 $a$ 的自�
 逐条迹路径上，在命中 $B$ 之前每个 $Y_k$ 都位于 $U\setminus B$，所以每项片段均值都在该集合的最小和最大值之间。求和取期望即得两个夹界。以 $b$ 为目标时只有 $a$ 可在到达前出现，两个界同为 $6(4/3)=8$；改以 $a$ 为目标，两界同为 $6(5/3)=10$。统一乘 $1/\pi(U)=3/2$ 却在两个方向都给九，一个偏大、一个偏小；它没有保持停时前的状态构成。
 
 </div>
+
+## 第二十九章
+
+[返回本章](29_empirical_occupation_and_flow_large_deviations.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+五条边各出现一次：$N_{01}=N_{12}=N_{21}=N_{10}=N_{02}=1$。零态出二、入一，散度 $+1/T$；一态出入各二，散度零；二态出一、入二，散度 $-1/T$。正的是初态，负的是末态，与流出减流入的约定一致。如果改成流入减流出，端点符号也须同时换掉。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+在目标占用下，$b_{01}=(1/2)2=1$，$b_{10}=(1/2)1=1/2$，故
+$$
+ I=\Phi(4/5,1)+\Phi(4/5,1/2)
+   =\tfrac45\log(32/25)-\tfrac1{10}.
+$$
+用于把这份读数变成普通情况的两条新跳率都等于 $(4/5)/(1/2)=8/5$；这里目标流已经固定，构造的是实现它的跳率，而不是对目标占用单独进行流最小化。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+流入与流出的边每点各只有一条，平衡迫使所有流相等，设为 $k$。记 $b_i=\mu(i)q_i>0$，目标代价是 $\sum_i\Phi(k,b_i)$。对 $k>0$ 求导是 $m\log k-\sum_i\log b_i$，二阶导为 $m/k>0$；故最小点 $k_*=(\prod_i b_i)^{1/m}$。此时所有对数项之和为零，最小速率是 $\sum_i b_i-mk_*$。若某个 $b_i=0$，有限速率只允许该边流零，平衡迫使环上全部为零，速率是 $\sum_i b_i$；也和几何平均置零后的公式相同。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+各 $\Phi$ 非负，且为零恰在 $k_{ij}=\mu(i)q_{ij}$。在这组流上，零散度正是 $\mu Q=0$，由不可约性等价于 $\mu=\pi$。反过来把 $\mu=\pi$、$k=\pi(i)q_{ij}$ 代入，每项都为零。对三态等速单向环，$\pi$ 均匀，若公共跳率为 $a>0$，顺向流都是 $a/3$，逆向边不存在、视为零。各站进出平衡，但逐对方向不相等；若强行要求逐对相等便会错误排除原链的典型流。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+$k=0$ 时每条边的代价是 $\mu(j)q_{j\ell}$，只有从 $i$ 出发的边有贡献，所以 $I(\delta_i,0)=q_i$。从 $i$ 出发，在时间 $T$ 内一直不跳的概率恰是 $e^{-Tq_i}$，确与此速率相合。从别处出发，目标 $\mu_T=\delta_i$ 本身概率为零，因为第一次停留时间几乎必然严格正；这不反驳大偏差下界，它针对的是包含目标的开邻域，允许在初期用有界时间沿可达路径走到 $i$，再在后续几乎全程留在 $i$。
+
+</div>
+
+## 第三十章
+
+[返回本章](30_reversible_occupation_rate_and_reward_spectrum.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+在状态 $1$ 的目标占用 $x=1/2$ 时，代价 $J(1/2)=(1-1/\sqrt2)^2=3/2-\sqrt2$。端点 $x=0$ 与 $x=1$ 分别给 $2$ 与 $1$；只有 $2(1-x)=x$ 时两平方根相同，得 $x=2/3$ 的零代价。这也是长期平稳时在状态 $1$ 的占用比例。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+两边跳率各自对称，所以 $\pi=(1/3,1/3,1/3)$。第一条边两向的最优流为 $\sqrt{(1/4)(1/2)}=1/\sqrt8$，第二条边因为率为二，两向流均为 $2/\sqrt8$。能量是
+$$
+ (1+2)(\sqrt{1/2}-\sqrt{1/4})^2=3(1/\sqrt2-1/2)^2.
+$$
+若 $\mu=\delta_1$，所有流均为零，退出率为 $1+2=3$，所以速率是三。用（30.1）也可从两条跨零边依次得到一与二。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+对每条有边的 $\{i,j\}$，均有 $b_{ij},b_{ji}>0$，要在（30.2）的求和上取得总上界，则各边的 AM–GM 均须取等号。条件是 $b_{ij}u_j/u_i=b_{ji}u_i/u_j$，即 $u_j/u_i=\sqrt{\rho_j/\rho_i}$。图连通，沿任一路径相乘，得到 $u_i=C\sqrt{\rho_i}$ 对全部 $i$ 成立，$C>0$。反过来这些向量的确使每边等号成立；整向量统一缩放不改比值，但不同状态各自缩放若不相同，就会破坏至少一条边的等号。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+倾斜矩阵为 $\begin{pmatrix}-a&a\\ b&s-b\end{pmatrix}$，迹 $s-a-b$，行列式 $-as$。解二次特征方程得到较大根
+$$
+ \Lambda(s)=\tfrac12\left[s-a-b+\sqrt{(s+a-b)^2+4ab}\right].
+$$
+故 $\Lambda'(0)=\tfrac12[1+(a-b)/(a+b)]=a/(a+b)$，是平稳时状态 $1$ 的占用率，也就是平稳平均报酬。再求导得 $\Lambda''(0)=2ab/(a+b)^3$，正性反映瞬时收益不是常数。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+由 $\sqrt{1+\varepsilon z_i}=1+\varepsilon z_i/2+O(\varepsilon^2)$，有限图上可同时控制所有余项，代入（30.1）得
+$$
+ J(\mu_\varepsilon)=\frac{\varepsilon^2}{4}
+       \sum_{\{i,j\}}c_{ij}(z_i-z_j)^2+O(\varepsilon^3).
+$$
+系数为零恰在每条边上 $z_i=z_j$；图连通便是全体坐标相同，且 $\sum_i\pi(i)z_i=0$ 迫使该常数为零。因此非零方向的二次系数严格正。这里边是无向只数一次，若改写为对有序双向边求和则系数还须另除以二。
+
+</div>
+
+
+## 第三十一章
+
+[返回本章](31_joint_jump_reward_covariance_and_central_limit.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+平稳律为 $(1/3,2/3)$。带符号跳数是 $X_T-X_0$，本身只改首尾，故 $m=2/3$ 也可由 $\pi g$ 算出。具体地 $g_0=2$、$g_1=0$，在状态零处的方程给 $2(h_1-h_0)=-(2-2/3)$，即 $h_1-h_0=-2/3$，状态一处也满足。修正后两条边各记 $1/3,-1/3$，各边平稳流率为 $2/3$，故长期方差率为 $2(2/3)(1/3)^2=4/27$，与只记占用时间一致。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+记 $s=a+b$。$\pi=(b,a)/s$，两笔的均值率分别为 $a/s$ 与 $2ab/s$。两笔 Poisson 解从零到一的差分别是 $1/s$ 与 $(b-a)/s$。占用账的两条修正跳权为 $1/s,-1/s$；跳数账的两条为 $2b/s,2a/s$。共用的边流率 $ab/s$ 给
+$$
+ \Sigma_{11}=\frac{2ab}{s^3},\qquad
+ \Sigma_{12}=\frac{2ab(b-a)}{s^3},\qquad
+ \Sigma_{22}=\frac{4ab(a^2+b^2)}{s^3}.
+$$
+所以 $b>a$ 时交叉项为正，$a>b$ 时为负，等速时为零。若停在状态一而该处切出速率更高，时间账与跳数账在长尺度上便有正的共同波动。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+记 $q_i=1,2,3$，三条边流必须相等。取 $S=\sum_i1/q_i=11/6$，则 $\pi_i=1/(Sq_i)$ 且 $\pi_i q_i=1/S$。跳数均值率为 $m=3/S=18/11$。方程在第 $i$ 站给 $q_i[1+h_{i+1}-h_i]=m$，故修正跳权为 $m/q_i$，三个势差和为零（下标模三）。于是长期方差率为
+$$
+ \frac1S\sum_i(m/q_i)^2=\frac{2646}{1331}.
+$$
+完整圈数就是 $\lfloor N_T/3\rfloor$，与 $N_T/3$ 只差有界误差。均值率除以三得 $6/11$，方差率除以九得 $294/1331$。作为另一核对，一圈的耗时是三个独立指数时间之和，均值 $11/6$、方差 $49/36$；更新计数方差常数为二者的 $\operatorname{Var}/(\operatorname{mean})^3$，结果相同。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+新账 $A_T'=A_T+Tc+\phi_{X_T}-\phi_{X_0}$。新漂移为 $g'=g+c+Q\phi$，故 $m'=m+c$（$\pi Q=0$）。归一化 Poisson 解改为 $h'=h-\phi+\sum_i\pi_i\phi_i$，满足 $\pi h'=0$ 和 $Qh'=-(g'-m')$。边上的新势差正好抵消新增的边权，因而 $\eta'=\eta$，$\Sigma'=\Sigma$，鞅部分完全相同。向量各坐标用同一个状态链，所以此结论同时保持交叉项。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+令 $n=|S|$、$e=|E|$。线性方向由任意的状态系数 $r$ 与边系数 $w$ 指定。零方向按命题 31.4 是一维常数状态系数与所有边势差。势函数映到边势差的核是常数（由强连通性），像维数为 $n-1$。两类系数在不相交的坐标块，故联合核维数为 $1+(n-1)=n$，在 $n+e$ 维观测里秩为 $e$。常数占用方向来自总占用时间恒为 $T$；固定节点的流出减流入是该节点在起点的指示减终点的指示。所有节点的进出差合计恒零，其余 $n-1$ 条独立，恰与势差维数一致。
+
+</div>
+
+## 第三十二章
+
+[返回本章](32_finite_chain_reward_moderate_deviations.md)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+等速时每次等待独立同为 $\mathrm{Exp}(\lambda)$，所以 $N_T$ 为参数 $\lambda T$ 的 Poisson 变量，$\Lambda(s)=\lambda(e^s-1)$，与初态无关。扣掉 $\lambda T$ 后用（32.5）的原定义，
+$$
+ L_T(\theta)=\lambda\frac{e^{\varepsilon_T\theta}-1-\varepsilon_T\theta}{\varepsilon_T^2}
+   =\frac{\lambda\theta^2}{2}+\frac{\lambda\theta^3}{6}T^{-1/3}+O(T^{-2/3})
+$$
+对每个固定 $\theta$ 成立。非零的 $\theta$ 有 $T^{-1/3}$ 的三次修正；$\theta=0$ 时整式恒零，无须称其修正非零。指数速度是 $T^{1/3}$，而原偏移尺度是 $T^{2/3}$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+令 $D_\theta$ 的对角元为 $e^{\theta^{\mathsf T}\phi_i}$。对 $i\ne j$，$(D_\theta^{-1}K_\theta D_\theta)_{ij}=q_{ij}e^{\theta^{\mathsf T}(w_{ij}+\phi_j-\phi_i)}$，而相似对角元不变。加状态常数给
+$$
+ K_\theta'=D_\theta^{-1}K_\theta D_\theta+(\theta^{\mathsf T}c)I .
+$$
+所以局部特征值只平移 $\theta^{\mathsf T}c$，恰与 $m'=m+c$ 的中心化相消。Hessian 及其中间尺度的速率不变；这也与原路径只多固定线性项及有界端点差相符。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+二维协方差为 $\operatorname{diag}(3,0)$：Poisson 总跳数的方差率为三，净跳数是端点差。速率在 $(x,0)$ 处为 $x^2/6$，在第二坐标非零处为无穷。将第一方向的门槛取 $z=2$，得到 $\lim_{T\to\infty}T^{-1/2}\log P(N_T-3T\ge 2T^{3/4})=-2/3$。净跳数绝对值至多为一，所以超过等同尺度的正门槛最终不可能，概率为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+令 $y=\lambda+z$。对 Poisson 总跳数用正倾斜参数 $s$，Markov 界的最佳指数成本为 $\sup_{s\ge0}\{s y-\lambda(e^s-1)\}$，最优 $s=\log(y/\lambda)>0$。为见这是精确对数率，以 $k=\lceil yT\rceil$ 的单点概率作下界，用 $\log(k!)=k\log k-k+O(\log k)$ 可得到同一指数。因此固定偏差成本为
+$$
+ J(z)=(\lambda+z)\log(1+z/\lambda)-z .
+$$
+$J(0)=J'(0)=0$，而 $J''(z)=1/(\lambda+z)<1/\lambda$ 对 $z>0$，两次积分得 $J(z)<z^2/(2\lambda)$。另一方面，$\varepsilon_T=T^{-1/2}$ 会使 $b_T=1$，不是增长的指数速度；$Z_T$ 直接有中心极限下的正态非平凡尾，不能用（32.5）后的高速度集中论证替代。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+写有限成本向量为 $x=\Sigma^{1/2}y$，取 $y$ 在像空间内，故此表示唯一。成本为 $\|y\|^2/2$，线性约束为 $y^{\mathsf T}\Sigma^{1/2}u=z$。达到最小范数必须且只须 $y$ 与 $\Sigma^{1/2}u$ 同向，比例由约束确定。所求为
+$$
+ x_*=\frac{z\Sigma u}{u^{\mathsf T}\Sigma u},\qquad
+ I(x_*)=\frac{z^2}{2u^{\mathsf T}\Sigma u}.
+$$
+数值例中分母为三，$x_*=(2,1,0)^{\mathsf T}$，代价 $3/2$。第三坐标分不到偏差，因为它不在像空间；前两项按各自方差率 $2:1$ 分摊。
+
+</div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+令 $u=T/2$。由（33.2），两个状态的分子分别是 $P_u(0,0)P_u(0,1)$ 与 $P_u(0,1)P_u(1,1)$。对称链有 $P_u(0,0)=P_u(1,1)$，两分子相等且两概率之和为一。因此各自概率均为 $1/2$，即使原链在时刻 $u$ 的无条件分布并不均匀。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+终点为零时 $h_t(0)=(1+e^{-4\tau})/2$、$h_t(1)=(1-e^{-4\tau})/2$。由（33.3）得到
+$$
+ q_{01}^{\rm br}=2\frac{1-e^{-4\tau}}{1+e^{-4\tau}},
+ \qquad q_{10}^{\rm br}=2\frac{1+e^{-4\tau}}{1-e^{-4\tau}} .
+$$
+当 $\tau\to0$，前者与 $4\tau$ 渐近相等并趋零，后者与 $1/\tau$ 渐近相等并趋于无穷。这和终点为一的例题恰好交换两个方向。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+在（33.4）取 $m=0$，$(M^0)_{ij}=1_{\{i=j\}}$。所以若 $i=j$，概率为 $e^{-\omega T}/P_T(i,i)$；若 $i\ne j$，概率为零，因为没有任何时钟更新就不可能改变状态。$N=0$ 是没有任何实际跳转的充分条件，却非必要条件，因为某些时钟更新可能保持原状态。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+给定 $N=1$ 与不同端点，唯一一次离散更新必为 $i\to j$，所以也是实际跳转。时钟位置由（33.4）的条件时间生成法知在 $[0,T]$ 上均匀。但是若 $q_{ij}=0$，则 $M_{ij}=0$，不同端点不能只靠一次更新连起来，事件 $N=1,X_T=j$ 概率为零。此时不能报告在这一零概率条件事件上的实际跳转时间分布；仍需至少足够多的时钟更新才能连接两状态。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+对（33.5）分子中的 $b$ 求和得到 $(M^{m-l})_{aj}$，正好等于分母，故每行和为一。在给定可完成端点条件的当前状态下，下一状态只有当它在剩余 $m-l-1$ 步内有正概率到达 $j$ 时才会被选中（否则分子为零）。由归纳保持这种可达性，最后一次更新后剩余步数为零，此时 $(M^0)_{bj}>0$ 当且仅当 $b=j$，故必到指定终点。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+（34.1）中状态零的分子为 $\int_0^T P_t(0,0)P_{T-t}(0,1)\,dt$。把变量替换为 $T-t$，得到 $\int_0^T P_{T-t}(0,0)P_t(0,1)\,dt$。由于对称链 $P_{T-t}(0,0)=P_{T-t}(1,1)$，恰是状态一的分子。两分母相同，所以期望占用时间相等；又逐路径满足 $O_0+O_1=T$，故它们各为 $T/2$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+共同参数 $\lambda$ 同时改变 $q_{01}$ 和 $q_{10}$。将（34.4）两项相加，记 $N=N_{01}+N_{10}$，并利用 $O_0+O_1=T$，得
+$$
+ \frac{d}{d\lambda}\log P_T(0,0)=\frac{\mathbb EN}{\lambda}-T.
+$$
+而给定转移概率的直接导数为 $-2Te^{-2\lambda T}/(1+e^{-2\lambda T})$。整理得 $\mathbb EN=\lambda T(1-e^{-2\lambda T})/(1+e^{-2\lambda T})=\lambda T\tanh(\lambda T)$，期望小于原过程无条件跳数均值 $\lambda T$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+$P_T(0,1)=(1-e^{-2\lambda T})/2$，其对数导数为 $2Te^{-2\lambda T}/(1-e^{-2\lambda T})$。沿用上一题的共同速率得分，得到 $\mathbb EN=\lambda T\coth(\lambda T)$。又每条路径满足 $N_{01}-N_{10}=1$，所以两条件期望分别为 $(\lambda T\coth(\lambda T)+1)/2$ 和 $(\lambda T\coth(\lambda T)-1)/2$。这是由两个线性方程唯一确定的。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+自由更新时 $q_{12}^{\rm new}=2/5$、$q_{13}^{\rm new}=3/5$、$q_{11}^{\rm new}=-(2/5+3/5)=-1$。若约束两速率相同为 $q>0$，该行的期望完整目标变为 $(2+3)\log q-2\cdot5 q$，求导为 $5/q-10$，唯一最大值在 $q=1/2$。约束下两离开速率均为一半，对角率仍为负一。不能在有约束的参数空间中直接使用逐边自由更新。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+链式求导给 $\partial q_{ab}/\partial\beta_{ab}=q_{ab}$，故
+$$
+ \partial_{\beta_{ab}}\log P_T(i,j)
+ =\mathbb E_{i,j}^T N_{ab}-q_{ab}\mathbb E_{i,j}^T O_a .
+$$
+在全部观测区间求和时有同样公式，其中条件期望必须按求导点的生成元计算。EM 的一次 M 步令 $q_{ab}^{\rm new}\overline O_a=\overline N_{ab}$，这些带横线的统计量却来自旧参数。它只是让旧条件目标在新参数下的自由边得分为零，不意味着新生成元下重新计算的桥期望仍满足相同等式；只有当更新达到固定点（内部正参数、自由允许边的条件下），才能据此推出观察似然在这些方向上的得分为零。
+
+</div>
+
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+平稳概率 $\pi_1=b/(a+b)$、$\pi_2=a/(a+b)$，满足 $\pi_1a=\pi_2b$，所以详细平衡成立，链必可逆。中心化空间一维，$L=-Q$ 在该空间的唯一特征值为 $a+b$，故 $L^{-1}f=f/(a+b)$。由（35.2），$\sigma_Q^2(f)=2\|f\|_\pi^2/(a+b)$；在两状态下不存在非零的反自伴随中心化旋转。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$\sigma_Q^2(f)=2s\|f\|_\pi^2/(s^2+a^2)=2(3)(2)/(9+1)=6/5$；对称化方差 $2\|f\|^2_\pi/s=4/3$。二者比率 $(6/5)/(4/3)=9/10$，严格减少十分之一，与 $s^2/(s^2+a^2)$ 相同。这是在保持对称部分固定的情况下比较。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+若 $D=0$，则 $T=S-DS^{-1}D=S$，配方给上确界 $\langle f,S^{-1}f\rangle_\pi$，最优点 $u=S^{-1}f$。若 $DS^{-1}f=0$，此同一 $u$ 满足 $Tu=Su-DS^{-1}Du=f$，所以它也是非可逆变分问题唯一最优点，额外惩罚为零；两方差相等。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+对非零中心化 $f$，$h=S^{-1/2}f\ne0$。$I-K^2=I+K^*K$ 正定且有限维，所以其逆严格正定。由（35.3），$\sigma_Q^2(f)=2\langle h,(I-K^2)^{-1}h\rangle_\pi>0$。固定合法有限链的反对称部分是有限算子，逆因子的所有特征值仍严格正；可以减少方差，但不能把非零方向完全消掉。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+取 $D=\left(\begin{smallmatrix}0&-1&0\\1&0&0\\0&0&0\end{smallmatrix}\right)$，$S=I$，于是 $K=D$。等号条件是 $Df=0$，恰为 $f=(0,0,z)$，第三维不受环流作用。若前两维至少一项非零，它们在 $K^*K$ 特征值一的子空间上，按（35.3）方差严格下降。这个算子例用于检验条件，尚未声称该三维块一定来自某个具体合法链。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$j=1,\omega=\pi/2$，所以 $s=2(1-0)=2$、$a=2$。余弦函数的均匀平方范数 $\|f\|_\pi^2=1/2$。由（36.5），长期方差为 $2s\|f\|^2/(s^2+\alpha^2a^2)=2/[4(1+\alpha^2)]$。三种参数依次给 $1/2,2/5,1/4$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$f$ 是 $j=n/2$ 模式，$\omega=\pi$，$s=2c,a=0$，平方范数一。方差为 $2s/s^2=1/c$，与 $\alpha$ 无关。沿两个方向跳一步都把交替符号变为其相反数，因此总跳转速率决定该模式的衰减，偏向不创造额外相位。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+对 $j=1$ 余弦，平方范数 $1/2$。对称链方差为 $1/s_1=1/[c(1-\cos(2\pi/n))]\sim n^2/(2c\pi^2)$。单向链方差为 $s_1/(s_1^2+a_1^2)=1/(2c)$，因为分母 $2c^2(1-\cos\omega_1)$。所以前者按 $n^2$ 增长，后者恒定，尽管（36.7）的平方范数衰减完全相同。比率等于 $\sin^2(\pi/n)$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+最小正 $s_j$ 为 $1-\cos(2\pi/6)=1/2$。最坏 $L^2$ 收缩因子是 $e^{-t/2}$，由最低频模式达到。公式（36.7）中偏向只进入复相位，故将 $\alpha$ 从零变成一不改变此因子。这个结论本身不保证所有全变差混合曲线相同。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+按（36.2），方差表达式为 $2[1+2/(1+4\alpha^2)+3/(1+9\alpha^2)]$。$\alpha=0$ 时是十二；$\alpha=1$ 时为 $2(1+2/5+3/10)=17/5$；$\alpha=2$ 时为 $2(1+2/17+3/37)=1508/629$（约 $2.40$）。最后一个是抽象算子表达式的数值；若相应生成元有负非对角跳转率，则不是合法 Markov 链，不能把它报告成实际链的长期方差。公式的代数定义域与合法链的统计意义必须区分。
+
+</div>

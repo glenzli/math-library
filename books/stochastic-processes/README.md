@@ -37,6 +37,14 @@
 26. [知道后来发生什么，能怎样修正先前的判断](26_wonham_innovations_and_backward_smoothing.md)
 27. [离开一个区域前，该从哪一扇门开始计时](27_set_capacity_and_equilibrium_occupation.md)
 28. [只记回到几座站的时刻，距离不变，走的时间却变了](28_trace_chains_schur_complements_and_clocks.md)
+29. [一条长路径走得反常，停留与跳转分别付多少代价](29_empirical_occupation_and_flow_large_deviations.md)
+30. [只看各站停了多久，可逆链怎样把跳转消掉](30_reversible_occupation_rate_and_reward_spectrum.md)
+31. [停留和跳转同时记账，怎样算出波动](31_joint_jump_reward_covariance_and_central_limit.md)
+32. [越过平方根的远尾，何时仍由同一份方差支配](32_finite_chain_reward_moderate_deviations.md)
+33. [只知道一条连续时间链的两端，怎样补出中间的随机路径](33_finite_ctmc_endpoint_bridges_and_exact_uniformization.md)
+34. [没有记录中间跳转，怎样估计停留时间和跳转率](34_bridge_occupation_jump_counts_and_transition_scores.md)
+35. [非可逆连续时间链的时间平均方差与对称化](35_nonreversible_chain_additive_variance_symmetrization.md)
+36. [环流的强弱、方向频率与混合速度的区别](36_circulation_strength_and_cycle_variance_modes.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -59,3 +67,11 @@
 第二十五章在连续布朗观测下用参考漂移似然、Zakai 方程与逐路径正权重递推；第二十六章用 Wonham 创新区分实时滤波、后向平滑和没有后续读数时的预测。
 
 第二十七章用集合电势和杀死 Green 矩阵求容量、平衡起点与停止前占用。第二十八章给出迹链的 Schur 补、归一容量换算和状态依赖时钟，区分顺序保持与耗时保持。
+
+第二十九章用替换有限链的跳率证明停留比例与经验流的大偏差原理，显式处理守恒约束和零占用边界。第三十章在可逆情形消去经验流，得到平方根 Dirichlet 代价与长期报酬的倾斜谱表示。
+
+第三十一章把连续时间有限链的状态报酬和跳权合成一个 Poisson 修正鞅，求联合极限与零方向。第三十二章对跳权倾斜矩阵求 Hessian，再证明比平方根更远、比线性更近的偏差速率，明确奇异协方差的像空间。
+
+第三十三、三十四章对有限连续时间链建立给定端点的时变桥、严格条件统一时钟及尾截断界；由桥占用和实际跳转积分得到转移矩阵方向导数，并推导间隔状态观测的EM生成元更新和观察似然单调性。
+
+第三十五章由对称能量与逆生成元证明非可逆有限链的长期加法方差公式、保持对称化下的减方差与严格等号条件及变分式。第三十六章在合法反对称扰动族证明强度单调公式，以环形链Fourier模式核对精确方差、低频缩放及平方混合率不变。

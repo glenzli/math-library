@@ -99,6 +99,56 @@
       "title": "第十七章　不严格压缩时，取平均怎样把残差降下去"
     },
     {
+      "id": "alternating-subspace-projections-and-sharp-angle-rates",
+      "file": "18_alternating_subspace_projections_and_sharp_angle_rates.md",
+      "title": "第十八章　交替投影有多快：先把交集方向剥掉"
+    },
+    {
+      "id": "inconsistent-affine-projections-and-gap-certificates",
+      "file": "19_inconsistent_affine_projections_and_gap_certificates.md",
+      "title": "第十九章　两组约束不相容时，投影在逼近哪一对点"
+    },
+    {
+      "id": "rearrangement-and-exchange-inequality-certificates",
+      "file": "20_rearrangement_and_exchange_inequality_certificates.md",
+      "title": "第二十章　交换两个位置，怎样证明已经找到了全局最佳配对"
+    },
+    {
+      "id": "majorization-hinge-functions-and-karamata",
+      "file": "21_majorization_hinge_functions_and_karamata.md",
+      "title": "第二十一章　比较前几项的总和，如何同时控制所有凸函数"
+    },
+    {
+      "id": "constructive-majorization-and-birkhoff-decomposition",
+      "file": "22_constructive_majorization_and_birkhoff_decomposition.md",
+      "title": "第二十二章　知道一列数更加均匀，怎样构造平均化过程的证书"
+    },
+    {
+      "id": "schur-horn-diagonal-and-spectrum-certificates",
+      "file": "23_schur_horn_diagonal_and_spectrum_certificates.md",
+      "title": "第二十三章　只规定矩阵的谱和对角线，什么时候能同时做到"
+    },
+    {
+      "id": "ky-fan-variational-trace-and-spectral-gap-deficit",
+      "file": "24_ky_fan_variational_trace_and_spectral_gap_deficit.md",
+      "title": "第二十四章　选出最优子空间：最大迹变分与谱隙亏量"
+    },
+    {
+      "id": "singular-value-trace-inequality-and-best-low-rank-proofs",
+      "file": "25_singular_value_trace_inequality_and_best_low_rank_proofs.md",
+      "title": "第二十五章　奇异值迹不等式与低秩逼近的最优证书"
+    },
+    {
+      "id": "symmetric-convex-singular-value-functions",
+      "file": "26_symmetric_convex_singular_value_functions.md",
+      "title": "第二十六章　把向量上的凸函数搬到奇异值上，如何写出最优性证书"
+    },
+    {
+      "id": "singular-value-thresholding-and-matrix-projections",
+      "file": "27_singular_value_thresholding_and_matrix_projections.md",
+      "title": "第二十七章　矩阵的最优阈值，怎样用一个残差当场验出来"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

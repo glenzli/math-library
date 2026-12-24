@@ -99,6 +99,36 @@
       "title": "第十七章　如何用一个半正定块保证椭球里的所有扰动"
     },
     {
+      "id": "operator-norm-robust-regression-and-dual-witnesses",
+      "file": "18_operator_norm_robust_regression_and_dual_witnesses.md",
+      "title": "第十八章　整张观测矩阵可能有误差，为什么代价变成一个范数"
+    },
+    {
+      "id": "budgeted-response-errors-and-ordered-residual-penalties",
+      "file": "19_budgeted_response_errors_and_ordered_residual_penalties.md",
+      "title": "第十九章　只有少数读数可能失准，最坏误差会落在哪些位置"
+    },
+    {
+      "id": "independent-scenario-validation-and-exact-binomial-bounds",
+      "file": "20_independent_scenario_validation_and_exact_binomial_bounds.md",
+      "title": "第二十章　独立测试没有一次违反，可以把风险说到多低"
+    },
+    {
+      "id": "helly-scenario-compression-and-distribution-free-bounds",
+      "file": "21_helly_scenario_compression_and_distribution_free_bounds.md",
+      "title": "第二十一章　凸情景训练并非没有保证：哪些少数情景足以重放解"
+    },
+    {
+      "id": "one-dimensional-wasserstein-monotone-quantile-couplings",
+      "file": "22_one_dimensional_wasserstein_monotone_quantile_couplings.md",
+      "title": "第二十二章　一维分布搬运为什么按分位数从低到高配对最便宜"
+    },
+    {
+      "id": "wasserstein-spectral-functionals-and-tail-mean-exact-bounds",
+      "file": "23_wasserstein_spectral_functionals_and_tail_mean_exact_bounds.md",
+      "title": "第二十三章　一维分布可在 Wasserstein 球内变动时，尾部读数究竟能增加多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

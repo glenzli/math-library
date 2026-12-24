@@ -916,3 +916,394 @@ $$
 **解。** 对任意 $X$，迹的循环性给 $\operatorname{tr}(\mathcal B_1 X)=\operatorname{tr}(RX)$，故 $c(u)=\operatorname{tr}(R\,\Phi_u(\mathcal B_1\rho_*))$。向下单计数时 $R=\alpha|1\rangle\langle1|$，而 $\mathcal B_1\rho_*=(\alpha\beta/r)|0\rangle\langle0|$。两投影正交，得 $c(0)=0$；另一方面 $\operatorname{tr}(\rho_*R^2)=\alpha^2\beta/r>0$。$R$ 读出瞬时速率，$\mathcal B_1$ 还将状态更新为事件后的状态；把后者换成 $R$ 的算符乘法就丢掉了更新。
 
 </div>
+
+
+## 第十四章
+
+[返回章末习题](14_purification_and_maximal_overlap.md#习题)
+
+<div data-mb-solution="ch14-ex01-answer" data-mb-for="ch14-ex01">
+
+**解 14.1。** 秩是 $3$，由偏迹矩阵 $AA^\dagger$ 的秩不能超过 $A$ 的列数，环境维数至少为 $3$。在三维环境取正交基 $f_1,f_2,f_3$，令
+$$
+\psi=\sqrt{1/2}\,e_1\otimes f_1+\sqrt{1/3}\,e_2\otimes f_2+\sqrt{1/6}\,e_3\otimes f_3.
+$$
+取偏迹后，各交叉项均乘上 $\langle f_j,f_i\rangle=0$，对角项权重正是 $1/2,1/3,1/6$；第四系统方向没有系数。若将 $f_1,f_2$ 同时换成 $\cos\theta\,f_1+\sin\theta\,f_2$、$-\sin\theta\,f_1+\cos\theta\,f_2$，新环境组仍正交归一，计算逐项相同。因而该维数已足够，且旋转改变联合向量而不改变系统密度矩阵。
+
+</div>
+
+<div data-mb-solution="ch14-ex02-answer" data-mb-for="ch14-ex02">
+
+**解 14.2。** 两个系统密度矩阵均秩一，任何纯化分别为 $u\otimes f$、$v\otimes g$，$f,g$ 是同一环境中的单位向量；这也可由式 (14.1) 的秩一情形读出。于是纯化重叠的模为
+$$
+|\langle u,v\rangle|\,|\langle f,g\rangle|=\tfrac1{\sqrt2}|\langle f,g\rangle|\le\tfrac1{\sqrt2}.
+$$
+取 $f=g$ 即达到，故 $F=1/\sqrt2$。环境向量不平行时反会降低重叠；改变环境不可能增加系统内积的模。
+
+</div>
+
+<div data-mb-solution="ch14-ex03-answer" data-mb-for="ch14-ex03">
+
+**解 14.3。** 由 $U=2^{-1/2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}$ 得
+$$
+\sigma=\begin{pmatrix}1/2&1/4\\1/4&1/2\end{pmatrix}.
+$$
+若 $s_1,s_2$ 为 $M=\sqrt\rho\sqrt\sigma$ 的奇异值，则 $s_1^2+s_2^2=\operatorname{tr}(M^\dagger M)=\operatorname{tr}(\rho\sigma)=1/2$，且 $s_1s_2=|\det M|=\sqrt{\det\rho\det\sigma}=3/16$。故
+$$
+F^2=(s_1+s_2)^2=\tfrac12+2\cdot\tfrac{3}{16}=\tfrac78,
+\qquad F=\sqrt{\tfrac78}.
+$$
+行列式因子来自两个密度矩阵的正平方根，不是 $\det\rho\,\det\sigma$ 本身。
+
+</div>
+
+<div data-mb-solution="ch14-ex04-answer" data-mb-for="ch14-ex04">
+
+**解 14.4。** 取环境正交基 $f_1,f_2$，令
+$$
+\psi=(e_1\otimes f_1+e_2\otimes f_2)/\sqrt2,\qquad
+\varphi=(e_3\otimes f_1+e_2\otimes f_2)/\sqrt2.
+$$
+按公式 (14.1) 取偏迹得到题给两状态。联合内积只有系统 $e_2$ 方向贡献，为 $1/2$，而共同对角基中 $\sqrt\rho\sqrt\sigma=\operatorname{diag}(0,1/2,0)$，故 $F=1/2$，所构造者到达最大值。若反而把 $\varphi$ 中两个环境方向对调，则在 $e_2$ 方向两环境向量正交，联合内积变为零，尽管两份偏迹都不改变。
+
+</div>
+
+<div data-mb-solution="ch14-ex05-answer" data-mb-for="ch14-ex05">
+
+**解 14.5。** 联合向量的内积是 $(1-1)/2=0$，两个联合纯态的保真度为零。每个向量的外积取第二因子偏迹时，两条对角项都留下，交叉项因第二因子基向量正交而消失，所以两份输出均为 $I/2$。其正平方根乘积是 $I/2$，迹范数为 $1$。于是对偏迹通道，输出保真度 $1$ 严格大于输入的 $0$；这不是单靠恒保内积的等距变换所能看到的。
+
+</div>
+
+## 第十五章
+
+[返回章末习题](15_trace_distance_and_fidelity_bounds.md#习题)
+
+<div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
+
+**解 15.1。** 纯态公式给 $F=|\langle u,v\rangle|=3/5$，$D=\sqrt{1-F^2}=4/5$。写 $\rho=|u\rangle\langle u|$、$\sigma=|v\rangle\langle v|$，以 $E$ 的结果判为 $\rho$，则正确概率是 $\tfrac12\operatorname{tr}(E\rho)+\tfrac12\operatorname{tr}((I-E)\sigma)=\tfrac12(1+\operatorname{tr}(E(\rho-\sigma)))$。命题 15.1 给最大值 $9/10$。这里
+$$
+X=\rho-\sigma=\tfrac1{25}\begin{pmatrix}16&12i\\-12i&-16\end{pmatrix},
+\qquad E=\tfrac12(I+5X/4)=\tfrac1{10}\begin{pmatrix}9&3i\\-3i&1\end{pmatrix}.
+$$
+$X$ 的两个特征值是 $\pm4/5$，故 $E$ 是正谱投影，在相应的两条方向上特征值恰为 $1,0$；这个效应确实达到最大值。
+
+</div>
+
+<div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
+
+**解 15.2。** 第一对的差矩阵为 $\operatorname{diag}(0,a,-a)$，两个正平方根的乘积为 $\operatorname{diag}(1-a,0,0)$，故 $D=a$、$F=1-a$，这使 $D=1-F$。第二对的差矩阵为 $\operatorname{diag}(2p-1,1-2p)$，平方根乘积的两个对角元都是 $\sqrt{p(1-p)}$。于是
+$$
+D=|2p-1|,\quad F=2\sqrt{p(1-p)},\quad 1-F^2=(2p-1)^2.
+$$
+故 $D=\sqrt{1-F^2}$，包括 $p=1/2$ 和 $p=0,1$。当 $0<p<1$ 且 $p\ne1/2$ 时，第二对是不相同的满秩混态，上界取等并非纯态独有。
+
+</div>
+
+<div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
+
+**解 15.3。** 写 $\mathcal H_+,\mathcal H_-,\mathcal H_0$ 为 $X$ 的正、负、零谱子空间，$X_+,X_-$ 为正负部分。等号成立当且仅当
+$$
+\operatorname{tr}((I-E)X_+)=0,\qquad \operatorname{tr}(EX_-)=0.
+$$
+这两项各自非负。第一项用正谱特征基展开为正特征值乘以 $\langle u,(I-E)u\rangle$ 的和，所以每个此类 $u$ 被 $(I-E)^{1/2}$ 湮灭，从而 $Eu=u$。对第二项同理，$E$ 在负谱方向取零。由于 $E$ 自伴，$E$ 保持两者的正交补 $\mathcal H_0$，没有联系这些块的非对角项。因此所有最大化效应恰为 $I_{\mathcal H_+}\oplus 0_{\mathcal H_-}\oplus E_0$，其中 $E_0$ 是 $\mathcal H_0$ 上的任意效应；这类效应代回也确实取等号。若 $X=0$，所有效应都可取。
+
+</div>
+
+<div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
+
+**解 15.4。** 令 $Z=\operatorname{diag}(1,-1)$。酉共轭 $Z\rho Z^\dagger$ 保持对角元，将两个非对角元换号，所以所求通道是
+$$
+\Phi_t(\rho)=\tfrac{1+t}{2}\rho+\tfrac{1-t}{2}Z\rho Z^\dagger .
+$$
+两系数非负、和为一。又因 $Z|+\rangle=|-\rangle$、$Z|-\rangle=|+\rangle$，两输出在同一 $\{|+\rangle,|-\rangle\}$ 基中的权重分别为 $((1+t)/2,(1-t)/2)$ 及其交换。因此 $D=t$，$F=2\sqrt{(1+t)(1-t)/4}=\sqrt{1-t^2}$。$t=1$ 时保留原本的正交性，$t=0$ 时两输出完全相同。
+
+</div>
+
+<div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
+
+**解 15.5。** 正确概率为
+$$
+p\operatorname{tr}(E\rho)+(1-p)\operatorname{tr}((I-E)\sigma)
+=(1-p)+\operatorname{tr}(EX).
+$$
+即使 $X$ 不再迹零，正负分解仍给 $\max_E\operatorname{tr}(EX)=\operatorname{tr}X_+$，由正谱投影达到。由 $\operatorname{tr}X=2p-1$ 以及 $\operatorname{tr}X_+=(\|X\|_1+\operatorname{tr}X)/2$，所求为 $(1+\|X\|_1)/2$。当 $\rho=\sigma$，有 $X=(2p-1)\rho$ 及 $\|X\|_1=|2p-1|$，最高正确概率退为 $\max(p,1-p)$，也就是不做测量、始终猜出现机会更高的状态所能达到的数。
+
+</div>
+
+## 第十六章　Choi 支撑面和量子通道的极端点
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+Choi 秩一意味着最小表示只有 $K$，保迹等式给 $K^\dagger K=I$，所以 $K$ 是等距嵌入。唯一一个乘积 $I$ 非零，满足定理 16.3。比如
+$$
+K=\begin{pmatrix}1&0\\0&0\\0&1\end{pmatrix}
+$$
+把 $\mathbb C^2$ 等距送进 $\mathbb C^3$ 的第一和第三坐标，但 $KK^\dagger=\operatorname{diag}(1,0,1)\ne I_3$，不能是幺正矩阵。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+Choi 支撑是 $S=\operatorname{span}\{|00\rangle,|11\rangle\}$，并且在这组有序基下原矩阵为 $I_2$。任一支撑于此的自伴矩阵取输出偏迹后只保留两个对角元，因此最小面中的矩阵恰为
+$$
+\begin{pmatrix}1&c\\\overline c&1\end{pmatrix},\qquad |c|\le1.
+$$
+这是一个复平面上的闭圆盘。边界 $c=e^{i\theta}$ 给秩一矩阵，等于 $w w^\dagger$，其中 $w=|00\rangle+\overline c\,|11\rangle$。相应的通道是由 $\operatorname{diag}(1,\overline c)$ 作幺正共轭。特别地，$c=1,-1$ 对应恒等和 $Z$ 共轭；它们的中点 $c=0$ 就是完全去相干。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+$p=0$ 时只剩恒等通道，Choi 秩一。$p>0$ 时两算符独立，四个乘积为
+$$
+\operatorname{diag}(1,1-p),\quad
+p\,|1\rangle\langle1|,\quad
+\sqrt p\,|0\rangle\langle1|,\quad
+\sqrt p\,|1\rangle\langle0|.
+$$
+前两项独立张成对角部分，后两项分别占据不同非对角方向，所以即使 $p=1$ 也线性独立。整段参数都是极端通道。$p=1$ 时输出固定为 $\operatorname{tr}(A)|0\rangle\langle0|$，不可逆，却恰是例 16.4 的纯态制备；凸集合的极端性与逆映射的存在没有蕴含关系。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+支撑上全部自伴矩阵构成实维数 $3^2=9$ 的空间。输出偏迹的像属于 $2\times2$ 自伴矩阵空间，实维数至多四，所以核至少有 $9-4=5$ 维。取这个核内的任意 $H$；当它的算符范数小于 $C$ 在支撑上的最小特征值时，$C+H$ 仍正且保迹。因此整个核的小开球都留在最小面内，而不仅是事先挑出的五条线。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+取 $B=\operatorname{diag}(1,-1)$。两列都等于 $w=\operatorname{vec}(I)/\sqrt2$，故 $WBW^\dagger=w w^\dagger-w w^\dagger=0$，输出偏迹当然也为零。这个核来自列的冗余，不能给出 $C$ 本身的非零扰动。用一列 $K=I$ 后，唯一乘积 $I$ 独立，结论仍是恒等通道为极端点。
+
+</div>
+
+## 第十七章　量子位的幺正混合和高维反对称反例
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+把三个对角元放入（17.1），得到 $(p_0,p_x,p_y,p_z)=(2/5,2/5,1/5,0)$。因此只需恒等、$\sigma_x$ 与 $\sigma_y$ 的共轭，分别给所列权重。正权的三个 Choi 向量彼此正交，Choi 秩恰为三；每个幺正共轭的 Choi 秩是一，所以任何幺正混合都至少需要三项。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+Bloch 球的像不出单位球恰当且仅当 $|t|\le1$，因为最大坐标伸缩就是 $|t|$。而（17.1）给
+$$
+(p_0,p_x,p_y,p_z)=((1+2t)/4,\ 1/4,\ 1/4,\ (1-2t)/4).
+$$
+四数非负等价于 $|t|\le1/2$，该区间严格窄于只要求单系统上正的范围。在 $t=\pm1/2$ 时恰有一项为零、其余三项为正，Choi 秩为三。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+$T$ 是先乘 $D=\operatorname{diag}(1/2,1/2,0)$，再绕第三轴正向转九十度。前者的权重为 $(1/2,1/4,1/4,0)$。取 $U=\exp(-i\pi\sigma_z/4)$ 实现该旋转，所求映射就是
+$$
+\tfrac12\operatorname{Ad}_{U}
++\tfrac14\operatorname{Ad}_{U\sigma_x}
++\tfrac14\operatorname{Ad}_{U\sigma_y}.
+$$
+这里给旋转选定了正负号：它把第一轴送向第二轴、把第二轴送向第一轴的反向。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+三个完全匹配是 $(12,34)$、$(13,24)$、$(14,23)$。对每组 $(ij,kl)$ 用 $U_{+}=B_{ij}+B_{kl}$ 与 $U_{-}=B_{ij}-B_{kl}$。两矩阵都幺正，在两个块作用为带符号的旋转；平均两份共轭恰保留本匹配的两个同块项。再对三组平均，就给每一对的 Kraus 项系数 $1/3$，正是 $\Psi_4$。共六份，各占 $1/6$。其 Choi 支撑等于六维反对称空间，任何少于六个秩一 Choi 矩阵的和都不够。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+先用 $\operatorname{tr}\Psi_d(A)=\operatorname{tr}A$ 并再算一次转置，得到
+$$
+\Psi_d^2(A)=\frac{A+(d-2)\operatorname{tr}(A)I_d}{(d-1)^2}.
+$$
+写 $\mathcal D(A)=\operatorname{tr}(A)I_d/d$。它本身是幺正混合：先平均所有对角 $\pm1$ 符号共轭以消去非对角元，再平均所有坐标排列共轭，使每个对角位置等于原迹除以 $d$。先后两次有限混合等于对幺正乘积的一次有限混合。上式是 $\tfrac1{(d-1)^2}\operatorname{id}+\bigl(1-\tfrac1{(d-1)^2}\bigr)\mathcal D$，因为 $d(d-2)=(d-1)^2-1$。两权非负且和为一，故结论对所有 $d\ge2$ 成立。
+
+</div>
+
+## 第十八章　相对熵与 Gibbs 变分
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+$\rho$ 是纯态，故 $\operatorname{tr}\rho\log\rho=0$。因 $\sigma$ 正定，$D(\rho\Vert\sigma)=-v^\dagger(\log\sigma)v=-(\log(3/4)+\log(1/4))/2=\tfrac12\log(16/3)$。反向时 $\sigma$ 支撑是整个二维空间，而 $\rho$ 只有一维支撑，不包含，故 $D(\sigma\Vert\rho)=+\infty$。这示范两参数的不同方向会产生完全不同的值。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+设两纯态为 $\rho_1,\rho_2$，在对应基中混合态对角为 $p,1-p$。各纯态熵零，且 $D(\rho_1\Vert\bar\rho)=-\log p$，$D(\rho_2\Vert\bar\rho)=-\log(1-p)$。代入 (18.4) 得 $S(\bar\rho)=-p\log p-(1-p)\log(1-p)$。此函数对 $p$ 的导数为 $\log((1-p)/p)$，二阶导数负，故唯一最大点 $p=1/2$，最大值 $\log2$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+对第二因子取偏迹，纯态投影的交叉项 $|00\rangle\langle11|$ 与其共轭都消失（第二因子的交叠为零），留下 $\rho_A=I_2/2$，同理 $\rho_B=I_2/2$。联合态纯，$S(\rho_{AB})=0$，两个边缘的熵各为 $\log2$。乘积边缘是 $I_4/4$，故 $D(\rho_{AB}\Vert I_4/4)=\log4-S(\rho_{AB})=2\log2$，与左侧 $2\log2$ 吻合且严格大于零。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+记 $X=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$，$Z_0=\operatorname{diag}(1,-1)$。令 $a=\log(\sqrt3/4)$、$b=\tfrac12\log3$，则 $\log\sigma+H=aI+bZ_0+hX$。由于 $X^2=Z_0^2=I,XZ_0+Z_0X=0$，矩阵 $B=bZ_0+hX$ 平方为 $r^2I$，$r=\sqrt{b^2+h^2}$。将指数幂级数奇偶项分开，得到 $e^{aI+B}=e^a(\cosh r\, I+(\sinh r/r)B)$。故迹是 $2e^a\cosh r$，变分最大值为 $a+\log(2\cosh r)$，唯一最大者
+$$
+ \tau=\frac12\left(I+\frac{\tanh r}{r}(bZ_0+hX)\right).
+$$
+当 $h\ne0$ 时它一般不是对角矩阵，仍服从原 Gibbs 公式。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+选 $\beta=\Delta^{-1}\log((1-q)/q)$，允许正负，然后 $\tau=e^{-\beta E}/\operatorname{tr}e^{-\beta E}=\operatorname{diag}(1-q,q)$，满足给定平均能量。对所有同平均能量的态，变分原则给 $S(\rho)-\beta q\Delta\le S(\tau)-\beta q\Delta$，等号只有 $\rho=\tau$。所以最大熵为 $-(1-q)\log(1-q)-q\log q$，唯一达到者正是该对角态。$q>1/2$ 时参数 $\beta$ 为负，没有影响有限维指数与变分结论。
+
+</div>
+
+## 第十九章　联合凸性、数据处理与强子可加性
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+压缩 $V^\dagger A V=2$，故其逆为 $1/2$；$A^{-1}=\tfrac13\left(\begin{smallmatrix}2&-1\\-1&2\end{smallmatrix}\right)$，压缩逆得 $2/3>1/2$。原矩阵特征值为一和三，对应方向 $(1,-1)/\sqrt2,(1,1)/\sqrt2$。第一坐标向量在两个方向上的平方权都为 $1/2$，故 $V^\dagger(-\log A)V=-\tfrac12\log3$。而 $-\log(V^\dagger AV)=-\log2<-\tfrac12\log3$，因为 $4>3$。两处严格方向均与引理一致。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+记 $\tau=\mathcal E(\rho)$。若某对角元素为零，半正定性意味着其对应基向量在 $\rho$ 的核中，所以 $\operatorname{supp}\rho\subseteq\operatorname{supp}\tau$。在该支撑上，$\log\tau$ 对角，于是 $\operatorname{tr}(\rho\log\tau)=\operatorname{tr}(\tau\log\tau)$（逐对角元素相同），得到所需恒等式。题中 $\tau=I_2/2$，而 $\rho$ 的特征值是 $1/2+c,1/2-c$，所以差为
+$$
+ \log2+(1/2+c)\log(1/2+c)+(1/2-c)\log(1/2-c).
+$$
+按定理 18.1，等号 $\rho=\tau$ 恰为 $c=0$，端点处的零对数项按零处理。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+偏迹前相对熵为 $D(\rho_A\Vert\sigma_A)+D(\rho_B\Vert\sigma_B)$，偏迹后为 $D(\rho_A\Vert\sigma_A)$。因均有限，损失正好是 $D(\rho_B\Vert\sigma_B)$，非负且恰在被舍弃的两因子态完全相同时为零。这是乘积态的完整等号条件，不声称覆盖一般纠缠联合态的等号情形。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+联合态纯，故 $S(ABC)=0$。取一因子偏迹后，两个交叉项消失，$\rho_{AB}$ 与 $\rho_{BC}$ 都是两正交纯基向量 $|00\rangle,|11\rangle$ 的等权混合，其非零特征值各为 $1/2,1/2$，故两个熵各为 $\log2$。$B$ 的态为 $I_2/2$，熵也是 $\log2$。因此左侧 $2\log2$、右侧 $\log2$，差 $\log2>0$，不等式严格。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+映射 $\Phi(M)=\sum_j\operatorname{tr}(P_jM)|j\rangle\langle j|$ 是完全正且保迹的：对每个投影空间取一组正交基 $u_{j,b}$，取 Kraus 矩阵 $K_{j,b}=|j\rangle u_{j,b}^\dagger$；于是 $\sum K_{j,b}^\dagger K_{j,b}=\sum P_j=I$，展开得该映射。其两个输出是对角概率矩阵，故 (19.4) 变为 $\sum_{j:p_j>0}p_j\log(p_j/q_j)\le D(\rho\Vert\sigma)$。如果某项 $q_j=0<p_j$，左侧为正无穷，定理迫使原对的相对熵也无穷。若 $p_j=q_j=0$，该项不参与求和。这保持了支撑约定，而不是尝试给 $\log0$ 一个有限数值。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1 解。** Hadamard 基中每个向量在标准基的两个坐标的模平方都是 $1/2$，故 $c=1/2$。标准基测量得分布 $(u,1-u)$，记 $h(u)=-u\log u-(1-u)\log(1-u)$，则 $H(X)=h(u)$。在 Hadamard 基，两概率均为 $u/2+(1-u)/2=1/2$，故 $H(Z)=\log2$。原态的本征值为 $u,1-u$，所以 $S(\rho)=h(u)$。于是
+$$
+ H(X)+H(Z)=h(u)+\log2=S(\rho)-\log c.
+$$
+包括端点纯态 $u=0,1$，最大重叠界均取等号。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2 解。** $\cos^2(\pi/6)=3/4$，$\sin^2(\pi/6)=1/4$，故 $c=3/4$。输入是纯态 $x_1$，所以 $S(\rho)=H(X)=0$，最大重叠界为 $-\log(3/4)=\log(4/3)$。实际另一个基测量的两个概率为 $3/4,1/4$，因此
+$$
+ H(X)+H(Z)=-\tfrac34\log(3/4)-\tfrac14\log(1/4)
+ =\log(4/3)+\tfrac14\log3.
+$$
+最后一项严格为正，故不等式严格。这里实际非零结果概率不全相等，不能把最不意外的单个结果的负对数当成整个分布的熵。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3 解。** Fourier 基与标准基互无偏，$c=1/3$。原态对角，$H(X)=S(\rho)=\frac12\log2+\frac13\log3+\frac16\log6$。每个 Fourier 基结果概率为原三个权重之和乘 $1/3$，故 $H(Z)=\log3$。实际熵和为
+$$
+ \log3+\tfrac12\log2+\tfrac13\log3+\tfrac16\log6
+ =S(\rho)+\log3.
+$$
+恰达到 (20.4) 的下界。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4 解。** 标准基读数概率是 $(1/2,1/2)$。Hadamard 两向量分别是该矩阵的特征向量，本征值为 $1/2+3/10=4/5$ 和 $1/2-3/10=1/5$。所以
+$$
+ H(X)=\log2,\qquad
+ H(Z)=S(\rho)=-\tfrac45\log(4/5)-\tfrac15\log(1/5).
+$$
+两基最大重叠 $c=1/2$，熵和为 $S(\rho)+\log2$，恰达到下界。这是 Z 基对角而 X 基非对角的取等例，说明取等并不必须要求 X 基中的相干项为零。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5 解。** 对任意固定 $i$，根据正交基完备性，
+$$
+ \sum_{j=1}^d|\langle z_j|x_i\rangle|^2=1.
+$$
+这 $d$ 个非负数的平均值为 $1/d$，其中最大值至少为 $1/d$，而全局最大值 $c$ 不小于任何一列最大值，故 $c\ge1/d$。若 $c=1/d$，则每一列的每一项都不超过其平均值，而总和仍为一；如果任何一项严格小于 $1/d$，就使列总和严格小于一。因此每一项均等于 $1/d$，两基互无偏。反过来，互无偏定义本身给出 $c=1/d$。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1 解。** 对乘积态，去相干只作用在 A 上，$\rho_{XB}=\mathcal X(\rho_A)\otimes\rho_B$。张量积的特征值为两个因子特征值的所有乘积，故其熵等于两个因子熵之和；即时得到
+$$
+ H(X|B)=S(\mathcal X(\rho_A))+S(\rho_B)-S(\rho_B)=H(X).
+$$
+同理 $H(Z|B)=H(Z)$。此外 $S(A|B)=S(\rho_A)+S(\rho_B)-S(\rho_B)=S(\rho_A)$。所以 (21.2) 退化为 $H(X)+H(Z)\ge S(\rho_A)-\log c$，与第20章的最大重叠界一致。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2 解。** 联合纯态 $|\Phi\rangle=(|00\rangle+|11\rangle)/\sqrt2$，标准基的两种测量结果各概率一半，B 对应归一化条件态为 $|0\rangle,|1\rangle$。Hadamard 基的两个结果同样各概率一半，其对应 B 条件态为 $(|0\rangle+|1\rangle)/\sqrt2$ 和 $(|0\rangle-|1\rangle)/\sqrt2$。四个列出的条件态各为纯态，熵均零；B 边缘为 $I/2$，熵为 $\log2$。所以由 (21.1)，两个条件熵均为 $\log2+0-\log2=0$。联合态纯，$S(A|B)=-\log2$，两基 $c=1/2$，所以 (21.2) 右端也为零，恰取等号。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3 解。** 联合态为 $\tfrac12|00\rangle\langle00|+\tfrac12|11\rangle\langle11|$。标准基的读数各概率一半，B 条件态为 $|0\rangle\langle0|$ 与 $|1\rangle\langle1|$，故 $H(X|B)=\log2-\log2=0$。Hadamard 读数也各概率一半，但是每个未归一化 B 块为 $I/4$，归一化后都等于 $I/2$。于是
+$$
+ H(Z|B)=\log2+\log2-\log2=\log2.
+$$
+联合熵与 B 边缘熵均为 $\log2$，故 $S(A|B)=0$。左端熵和为 $\log2$，右端 $0-\log(1/2)=\log2$，仍取等号。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4 解。** B 边缘为 $\operatorname{diag}(p,1-p)$，记其熵为 $h(p)$。标准基测量的读数概率为 $p,1-p$，条件 B 态是两种标准基纯态，故 $H(X|B)=h(p)+0-h(p)=0$。量子联合态纯，所以 $S(A|B)=-h(p)$。若 A 测量 Hadamard 基，两种结果概率各为一半，B 的归一化条件向量分别为
+$$
+ \sqrt p|0\rangle+\sqrt{1-p}|1\rangle,\qquad
+ \sqrt p|0\rangle-\sqrt{1-p}|1\rangle .
+$$
+它们均为纯态（一般不正交），故 $H(Z|B)=\log2-h(p)$。总条件熵和为 $\log2-h(p)$，而 $c=1/2$，定理的右端同样为 $-h(p)+\log2$。因此不只最大纠缠情形，任何这样的 Schmidt 基与 Hadamard 基组合都达到条件熵界。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5 解。** 在 B 标记的正交基中，联合态的各块为 $p_b\rho_A^b$，所以按分块谱计算有
+$$
+ S(\rho_{AB})=H(p_b)+\sum_b p_b S(\rho_A^b),\qquad
+ S(\rho_B)=H(p_b).
+$$
+同样，测 X 后各 B 块为 $p_b\mathcal X(\rho_A^b)$，故
+$$
+ S(\rho_{XB})=H(p_b)+\sum_b p_b H(X;\rho_A^b).
+$$
+相减即给所需两个式子；Z 的条件读数熵也按同样方法加权。对每个 $b$ 应用 (20.3) 的最大重叠界
+$$
+ H(X;\rho_A^b)+H(Z;\rho_A^b)\ge S(\rho_A^b)-\log c.
+$$
+再乘 $p_b$ 求和，用概率和为一得到 $H(X|B)+H(Z|B)\ge S(A|B)-\log c$。此直接平均法依赖 B 的标记正交且整个联合态块对角，不能替代任意量子关联情形的算子证明。
+
+</div>

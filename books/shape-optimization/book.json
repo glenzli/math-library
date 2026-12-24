@@ -99,6 +99,126 @@
       "title": "第十七章　保持面积，怎样让两种频率一升一降"
     },
     {
+      "id": "hadamard-steklov-boundary-mass-and-clusters",
+      "file": "18_hadamard_steklov_boundary_mass_and_clusters.md",
+      "title": "第十八章　Steklov 的质量在边界上，域导数要多算哪一项"
+    },
+    {
+      "id": "steklov-disk-fourier-splitting-and-perimeter-normalization",
+      "file": "19_steklov_disk_fourier_splitting_and_perimeter_normalization.md",
+      "title": "第十九章　圆盘的重频率只看边界的哪一个 Fourier 模"
+    },
+    {
+      "id": "conformal-coefficients-and-exact-torsion",
+      "file": "20_conformal_coefficients_and_exact_torsion.md",
+      "title": "第二十章　不解网格：怎样从共形映射的系数算出扭转刚度"
+    },
+    {
+      "id": "torsion-disk-second-variation-and-fourier-modes",
+      "file": "21_torsion_disk_second_variation_and_fourier_modes.md",
+      "title": "第二十一章　圆盘真的变形了，二阶亏量会记住哪一种波纹"
+    },
+    {
+      "id": "annular-torsion-exact-formula-and-equal-area-deficit",
+      "file": "22_annular_torsion_exact_formula_and_equal_area_deficit.md",
+      "title": "第二十二章　圆环的扭转刚度、等面积亏量与小孔尺度"
+    },
+    {
+      "id": "small-dirichlet-hole-capacity-and-torsion-loss",
+      "file": "23_small_dirichlet_hole_capacity_and_torsion_loss.md",
+      "title": "第二十三章　平面小孔的相对容量与扭转刚度损失"
+    },
+    {
+      "id": "rectangular-torsion-fourier-end-correction-and-thin-limit",
+      "file": "24_rectangular_torsion_fourier_end_correction_and_thin_limit.md",
+      "title": "第二十四章　矩形的精确扭转泛函与薄条两端修正"
+    },
+    {
+      "id": "variable-thin-strip-torsion-and-variational-endpoint-error",
+      "file": "25_variable_thin_strip_torsion_and_variational_endpoint_error.md",
+      "title": "第二十五章　变宽薄域的截面变分上界与端点误差"
+    },
+    {
+      "id": "dirichlet-ground-state-and-small-hole-capacity",
+      "file": "26_dirichlet_ground_state_and_small_hole_capacity.md",
+      "title": "第二十六章　挖去一个小圆，为什么最低振动频率会按对数变化"
+    },
+    {
+      "id": "colliding-planar-holes-and-capacity-coefficients",
+      "file": "27_colliding_planar_holes_and_capacity_coefficients.md",
+      "title": "第二十七章　两个小孔越靠越近，为什么振幅调整不能各算一份"
+    },
+    {
+      "id": "serrin-torsion-rigidity-by-p-function",
+      "file": "28_serrin_torsion_rigidity_by_p_function.md",
+      "title": "第二十八章　扭转问题的边界通量处处一样，为什么域必是球"
+    },
+    {
+      "id": "quantitative-torsion-hessian-deficit-from-boundary-flux",
+      "file": "29_quantitative_torsion_hessian_deficit_from_boundary_flux.md",
+      "title": "第二十九章　边界通量略有起伏时，内部离球的 Hessian 还有多远"
+    },
+    {
+      "id": "robin-torsion-and-steklov-boundary-resolvent",
+      "file": "30_robin_torsion_and_steklov_boundary_resolvent.md",
+      "title": "第三十章　边界从固定变成有弹性，扭转刚度怎样分出一串谱项"
+    },
+    {
+      "id": "annular-robin-torsion-and-small-hole-crossover",
+      "file": "31_annular_robin_torsion_and_small_hole_crossover.md",
+      "title": "第三十一章　给小孔也加 Robin 条件，何时能看见 Dirichlet 的对数损失"
+    },
+    {
+      "id": "distance-web-torsion-and-inner-perimeter-lower-bound",
+      "file": "32_distance_web_torsion_and_inner_perimeter_lower_bound.md",
+      "title": "第三十二章　只量离边界多远，也能造出扭转刚度的下界"
+    },
+    {
+      "id": "torsion-inradius-bounds-and-tangential-polygon-profiles",
+      "file": "33_torsion_inradius_bounds_and_tangential_polygon_profiles.md",
+      "title": "第三十三章　只知道内切半径，哪些扭转刚度界仍然精确到常数"
+    },
+    {
+      "id": "robin-first-eigenvalue-neumann-perturbation",
+      "file": "34_robin_first_eigenvalue_neumann_perturbation.md",
+      "title": "第三十四章　自由边界刚刚加上一点约束，最低频率由什么决定"
+    },
+    {
+      "id": "robin-spectral-parameter-concavity-and-dirichlet-limit",
+      "file": "35_robin_spectral_parameter_concavity_and_dirichlet_limit.md",
+      "title": "第三十五章　持续增大 Robin 边界的代价，最低频率为何逐渐接近固定边界"
+    },
+    {
+      "id": "attractive-robin-interval-splitting-and-corner-modes",
+      "file": "36_attractive_robin_interval_splitting_and_corner_modes.md",
+      "title": "第三十六章　当 Robin 边界开始吸引，两个端点和一个尖角能产生多低的特征值"
+    },
+    {
+      "id": "attractive-robin-smooth-boundary-curvature-asymptotics",
+      "file": "37_attractive_robin_smooth_boundary_curvature_asymptotics.md",
+      "title": "第三十七章　光滑边界的强吸引模式，为什么下一项读的是最大曲率"
+    },
+    {
+      "id": "robin-hadamard-shape-derivative-and-scaling",
+      "file": "38_robin_hadamard_shape_derivative_and_scaling.md",
+      "title": "第三十八章　把 Robin 边界移一点，边界上的弹性项也要怎样变"
+    },
+    {
+      "id": "robin-disk-constrained-hessian-and-angular-multipliers",
+      "file": "39_robin_disk_constrained_hessian_and_angular_multipliers.md",
+      "title": "第三十九章　圆盘边界出现波纹时，Robin 首特征值的二阶代价是多少"
+    },
+    {
+      "id": "dirichlet-disk-constrained-hessian-and-bessel-multipliers",
+      "file": "40_dirichlet_disk_constrained_hessian_and_bessel_multipliers.md",
+      "title": "第四十章　圆盘的首 Dirichlet 特征值在等面积变化下怎样产生精确的 Fourier 二阶代价"
+    },
+    {
+      "id": "scale-invariant-eigenvalue-torsion-product-and-hessian-cancellation",
+      "file": "41_scale_invariant_eigenvalue_torsion_product_and_hessian_cancellation.md",
+      "title": "第四十一章　把最低特征值乘上扭转刚度的平方根，高频的二阶罚分为什么几乎相消"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

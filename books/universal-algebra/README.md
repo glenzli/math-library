@@ -28,6 +28,30 @@
 20. [为什么环中的混合项不会像模中的那样消失](20_term_condition_commutators_for_rings_and_modules.md)
 21. [一条三元项怎样同时管住同余分配和置换](21_pixley_terms_and_arithmetical_congruences.md)
 22. [判别子怎样把有限代数拆成独立的简单坐标](22_discriminator_algebras_and_finite_free_products.md)
+23. [阿贝尔 Malcev 代数的运算为什么是仿射的](23_abelian_malcev_algebras_and_affine_modules.md)
+24. [仿射代数的同余是子模，同态还要说明把原点放哪](24_affine_congruences_homomorphisms_and_monoliths.md)
+25. [同余路径不必两步换序：Hagemann–Mitschke 项](25_hagemann_mitschke_terms_and_bounded_relation_closure.md)
+26. [确实要到第三步，以及没有统一上界时是什么样](26_three_permutability_and_sharp_finite_chain_obstructions.md)
+27. [布尔运算的代数标准形与五类封闭性质](27_boolean_algebraic_normal_form_and_five_closed_classes.md)
+28. [Post 完整性判别：为什么五个障碍已经足够](28_post_functional_completeness_and_maximal_boolean_clones.md)
+29. [有限集合的 Pol–Inv Galois 对应与评价表分离](29_finite_clone_pol_inv_galois_and_evaluation_relation.md)
+30. [原始正定义、有限多态运算与关系的可定义性](30_primitive_positive_definitions_and_finite_polymorphism_duality.md)
+31. [有限分配格的序理想表示与坐标预序](31_finite_distributive_lattices_join_irreducibles_and_ideals.md)
+32. [理想图的中值、凸半空间与 Helly 性](32_ideal_graph_medians_convexity_and_helly.md)
+33. [Day 项与同余模性：把绕远的同余路径拉回指定块内](33_day_terms_and_congruence_modularity.md)
+34. [移位、区间换位与长度：模律能搬动什么](34_shifting_lemma_and_modular_interval_transposition.md)
+35. [有限分配格的同余：把哪些坐标忘掉才算一个商](35_distributive_lattice_congruences_and_erased_labels.md)
+36. [有限 Birkhoff 对偶：格同态为什么沿反方向取逆像](36_finite_birkhoff_duality_and_bounded_lattice_maps.md)
+37. [有限 Heyting 代数的蕴涵：从一个反例点追到上方所有点](37_finite_heyting_implication_and_double_negation.md)
+38. [保蕴涵的反向映射：每一个下方状态都得有原像](38_heyting_back_condition_and_boolean_quotients.md)
+39. [Heyting 同余与滤子：相等可以由同一份条件见证](39_heyting_congruence_filters_and_local_witnesses.md)
+40. [素滤子谱与蕴涵表示：找不到证明时，怎样找到一个延伸反例](40_prime_filter_spectra_and_heyting_representation.md)
+41. [Priestley 谱拓扑：并非每个上集都能用有限条件认出](41_priestley_topology_and_clopen_upsets.md)
+42. [Esakia 对偶：保蕴涵的映射必须能提升反例](42_esakia_duality_and_prime_filter_lifting.md)
+43. [先把参数送到同一层，再看看哪些恒等式还能保住](43_plonka_sums_and_regular_term_identities.md)
+44. [不用预先知道哪一层，怎样从一个二元运算复原半格和](44_partition_functions_and_semilattice_decomposition.md)
+45. [运算交换、中心化克隆与中项律](45_commuting_operations_and_medial_identity.md)
+46. [中项拟群与 Toyoda–Bruck 仿射表示](46_medial_quasigroups_and_affine_toyoda_bruck.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -40,3 +64,7 @@
 第十三章从有限求值表建立运算侧的 Pol–Inv 刻画；第十四章把关系侧的共同不变量用合取和存在量词精确定义。
 
 第十五章用有限正图和超积证明拟簇的表示定理；第十六章用相对同余描述 Horn 前提何时使商折叠，并构造拟簇中的自由与呈示代数。
+
+第四十三章追踪 Płonka 和的变量所在层，精确区分正则与非正则恒等式；第四十四章由划分函数恢复纤维、并半格与逐层转运，验证完整分解。
+
+第四十五章以矩形输入表建立运算交换、中心化克隆及 Eckmann–Hilton 单位元退化；第四十六章用明确左右平移证明中项拟群的交换群同位化与 Toyoda–Bruck 仿射表示。

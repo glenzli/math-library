@@ -20,7 +20,7 @@ $$
 
 ## 27.2　对能走到的所有路取最短长度
 
-**定理 27.2（Birkhoff–Kakutani 的左不变度量）。** 对 \(x,y\in G\)，令
+**定理 27.2（Birkhoff–Kakutani 的左不变度量）。** 对 $x,y\in G$，令
 $$
 d_L(x,y)=
 \inf\left\{\sum_{i=1}^m w(g_i):g_1\cdots g_m=x^{-1}y,\ m<\infty\right\},

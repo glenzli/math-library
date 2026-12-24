@@ -99,6 +99,96 @@
       "title": "第十七章　把多支曲线全拆开，缺口如何在分叉处结账"
     },
     {
+      "id": "plane-curve-polar-intersections-and-milnor-number",
+      "file": "18_plane_curve_polar_intersections_and_milnor_number.md",
+      "title": "第十八章　沿极曲线求导，怎样从交数读出 Milnor 数"
+    },
+    {
+      "id": "trace-discriminants-and-the-plane-curve-milnor-formula",
+      "file": "19_trace_discriminants_and_the_plane_curve_milnor_formula.md",
+      "title": "第十九章　一个迹矩阵怎样把正规化的缺口加倍"
+    },
+    {
+      "id": "convergent-puiseux-from-punctured-disk-monodromy",
+      "file": "20_convergent_puiseux_from_punctured_disk_monodromy.md",
+      "title": "第二十章　绕穿孔圆盘一圈，找出真正的解析曲支"
+    },
+    {
+      "id": "puiseux-characteristic-gcd-and-root-contacts",
+      "file": "21_puiseux_characteristic_gcd_and_root_contacts.md",
+      "title": "第二十一章　特征指数：根差哪一阶第一次不相等"
+    },
+    {
+      "id": "plane-brieskorn-milnor-fibers-and-bipartite-spines",
+      "file": "22_plane_brieskorn_milnor_fibers_and_bipartite_spines.md",
+      "title": "第二十二章　把平面奇点的光滑纤维压到一张二部图"
+    },
+    {
+      "id": "integral-milnor-monodromy-and-characteristic-polynomial",
+      "file": "23_integral_milnor_monodromy_and_characteristic_polynomial.md",
+      "title": "第二十三章　让平滑值绕一次零点，二部图上的环怎样移动"
+    },
+    {
+      "id": "brieskorn-milnor-fiber-joins-and-topology",
+      "file": "24_brieskorn_milnor_fiber_joins_and_topology.md",
+      "title": "第二十四章　用单纯形上的根连接读出高维 Milnor 纤维"
+    },
+    {
+      "id": "brieskorn-tensor-monodromy-and-character-formula",
+      "file": "25_brieskorn_tensor_monodromy_and_character_formula.md",
+      "title": "第二十五章　整数张量上的回归映射与奇点链环的同调"
+    },
+    {
+      "id": "brieskorn-integral-coinvariants-and-coprime-blocks",
+      "file": "26_brieskorn_integral_coinvariants_and_coprime_blocks.md",
+      "title": "第二十六章　把根的循环移位写成整数多项式"
+    },
+    {
+      "id": "fermat-links-as-circle-bundles-and-integral-torsion",
+      "file": "27_fermat_links_as_circle_bundles_and_integral_torsion.md",
+      "title": "第二十七章　同次数的链环，怎样在圆周纤维里留下挠元"
+    },
+    {
+      "id": "resolution-blocks-and-milnor-monodromy-zeta",
+      "file": "28_resolution_blocks_and_milnor_monodromy_zeta.md",
+      "title": "第二十八章　从消解图上读出 Milnor 纤维的回归迹"
+    },
+    {
+      "id": "resolution-zeta-for-cusps-and-tangent-branches",
+      "file": "29_resolution_zeta_for_cusps_and_tangent_branches.md",
+      "title": "第二十九章　尖点与相切曲支怎样在消解后留下回归"
+    },
+    {
+      "id": "weighted-cones-and-analytic-integrability-thresholds",
+      "file": "30_weighted_cones_and_analytic_integrability_thresholds.md",
+      "title": "第三十章　奇点附近的负幂积分，在什么指数上开始发散"
+    },
+    {
+      "id": "monomial-ideals-and-newton-diagonal-threshold",
+      "file": "31_monomial_ideals_and_newton_diagonal_threshold.md",
+      "title": "第三十一章　不许单项式相消时，Newton 图的对角线怎样给出阈值"
+    },
+    {
+      "id": "swallowtail-quartic-discriminant-and-real-critical-points",
+      "file": "32_swallowtail_quartic_discriminant_and_real_critical_points.md",
+      "title": "第三十二章　四个临界点的相遇，为什么在参数中画出燕尾"
+    },
+    {
+      "id": "quintic-equal-critical-values-and-maxwell-surfaces",
+      "file": "33_quintic_equal_critical_values_and_maxwell_surfaces.md",
+      "title": "第三十三章　两个局部极小值等高，为什么还要看第五个根"
+    },
+    {
+      "id": "elliptic-umbilic-deltoid-and-regular-fibers",
+      "file": "34_elliptic_umbilic_deltoid_and_regular_fibers.md",
+      "title": "第三十四章　椭圆脐点的退化参数，为什么围出一条三尖线"
+    },
+    {
+      "id": "hyperbolic-umbilic-cusp-and-quartic-fibers",
+      "file": "35_hyperbolic_umbilic_cusp_and_quartic_fibers.md",
+      "title": "第三十五章　双曲脐点的两段临界曲线，何时能让四个驻点同时存在"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -22,6 +22,12 @@
 14. [有限链的消失折扣与首达时间展开](14_irreducible_chains_and_vanishing_discount.md)
 15. [后验状态的最优停止与线性上包络](15_belief_state_stopping_and_piecewise_linear_values.md)
 16. [贝叶斯二元序贯判断与停止阈值](16_bayesian_binary_sequential_tests_and_thresholds.md)
+17. [同分布的候选项，为什么一个分位阈值已不止一半](17_iid_prophet_quantile_and_sharp_two_draws.md)
+18. [把到达顺序打乱，怎样让接受阈值随时钟下降](18_random_order_prophet_and_clock_threshold.md)
+19. [查看一个候选项要付成本，先打开哪一盒](19_inspection_costs_and_pandora_reservation_values.md)
+20. [查看也会带来线索：相关盒子与次数约束](20_dependent_search_and_inspection_budgets.md)
+21. [有漂移又要折扣，换一个坐标仍能用弦找停止边界](21_diffusion_harmonic_coordinates_and_concave_majorants.md)
+22. [读数越高越容易回落，值得等到哪一条线](22_ou_stopping_threshold_and_discount_comparison.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -34,3 +40,9 @@
 第十一章把剩余名额加入停止状态，第十二章把鞅上界推广到按名额计的多次选择。
 
 第十五章把部分观测停止问题写成后验状态递推与有限线性上包络；第十六章在正采样成本下证明二元贝叶斯判断的双阈值及无限视野最优停时。
+
+第十七章对同分布候选用原子随机化校准单阈值，证明有限样本保底并给出两次观察的最优锐常数。第十八章将均匀置换嵌入独立到达时钟，分解基价与超额，得到适用于异分布候选的指数下降阈值。
+
+第十九章用超额抵销证明独立盒子的保留值规则与截顶最大值公式。第二十章用有限隐状态写出相关搜索的后验递推及信息价值，并用同边际反例、单次检查反例分清独立性和无限制检查机会的作用。
+
+第二十一章用两条有界折扣调和鞅构造变换弦与全体停时上界，证明正则有界扩散的贴合条件。第二十二章从均值回归模型的积分求首达折扣，验算全局阈值、严格折扣比较和小折扣极限。

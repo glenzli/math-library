@@ -21,6 +21,14 @@
 13. [每步都下降，离 Pareto 临界点还有多远](13_common_armijo_descent_and_stationarity_certificates.md)
 14. [凸目标的共同下降与全列收敛](14_convex_common_descent_and_full_sequence_convergence.md)
 15. [共同改善缺口与凸问题的迭代速率](15_multiobjective_merit_gap_and_convergence_rates.md)
+16. [目标有折角或硬约束时，也能一起走一步吗](16_composite_common_proximal_gradient.md)
+17. [带折角的目标，怎样给最后一步一个缺口](17_composite_merit_gap_and_proximal_convergence.md)
+18. [权重挪一点，最优决策与最优值各怎样动](18_weight_sensitivity_and_scalarized_value_hessians.md)
+19. [两个目标的光滑前沿，斜率只看权重，曲率却不是](19_smooth_biobjective_pareto_front_slopes_and_curvature.md)
+20. [最优点贴着多面体的面时，权重变化怎样传到决策](20_polyhedral_active_face_weight_sensitivity.md)
+21. [贴住的面松开时：用临界锥给出一侧导数](21_critical_cone_directional_pareto_sensitivity.md)
+22. [加权 Nash 谈判与比例公平](22_weighted_nash_bargaining_and_proportional_fairness.md)
+23. [幂公平及最大最小极限界](23_power_fairness_and_max_min_limit_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -35,3 +43,9 @@
 第十章在端点已保留时把超体积损失变成分割代价，第十一章证明最优损失常数和平方根斜率密度。
 
 第十二章用梯度凸包找共同下降方向，第十三章给出回溯步长、残差界和近似梯度证书。
+
+第十六章在不同非光滑项与硬约束下建立共同近端步；第十七章用三点不等式建立最后步缺口、全列收敛和强凸几何界。
+
+第二十章把权重灵敏度计算限制到稳定活跃面的切空间，并重算值函数曲率；第二十一章用临界锥推导折点的单侧导数与二阶值展开。
+
+第二十二章证明加权 Nash 乘积与比例公平正权支撑，计算截顶资源分配；第二十三章推导幂效用与对数衔接、最大最小极限和有限参数误差界。

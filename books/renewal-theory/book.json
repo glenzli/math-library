@@ -109,6 +109,86 @@
       "title": "第十九章　平均等待时间无穷以后，一段时间里还能更新几次"
     },
     {
+      "id": "infinite-mean-age-residual-and-arcsine-law",
+      "file": "20_infinite_mean_age_residual_and_arcsine_law.md",
+      "title": "第二十章　无穷平均等待下，观测时刻落在长区间的哪里"
+    },
+    {
+      "id": "renewal-aging-and-two-time-mark-correlations",
+      "file": "21_renewal_aging_and_two_time_mark_correlations.md",
+      "title": "第二十一章　相同的等待长度，为什么在很晚以后显得更短"
+    },
+    {
+      "id": "stationary-renewal-point-spectra",
+      "file": "22_stationary_renewal_point_spectra.md",
+      "title": "第二十二章　只记下每次响铃的时刻，频谱会记住哪些等待规律"
+    },
+    {
+      "id": "alternating-renewal-occupancy-spectra",
+      "file": "23_alternating_renewal_occupancy_spectra.md",
+      "title": "第二十三章　设备开着还是关着，和切换的那一刻是两份频谱"
+    },
+    {
+      "id": "residual-semigroup-minorization-and-total-variation",
+      "file": "24_residual_semigroup_minorization_and_total_variation.md",
+      "title": "第二十四章　余寿的分布形状接近，不代表所有事件的概率都接近"
+    },
+    {
+      "id": "renewal-coupling-exponential-moments-and-return-attempts",
+      "file": "25_renewal_coupling_exponential_moments_and_return_attempts.md",
+      "title": "第二十五章　余寿可能很长，先等回到一起能切换的范围再尝试对齐"
+    },
+    {
+      "id": "heavy-alternating-renewal-occupation-limit",
+      "file": "26_heavy_alternating_renewal_occupation_limit.md",
+      "title": "第二十六章　交替等待没有均值时，时间比例还会不会稳定"
+    },
+    {
+      "id": "lamperti-density-and-occupation-asymmetry",
+      "file": "27_lamperti_density_and_occupation_asymmetry.md",
+      "title": "第二十七章　同一个幂指数，也可以有很不对称的占用图"
+    },
+    {
+      "id": "heavy-tail-renewal-mean-second-order",
+      "file": "28_heavy_tail_renewal_mean_second_order.md",
+      "title": "第二十八章　平均等待有限，更新次数的平均还会多出一笔长尾偏差"
+    },
+    {
+      "id": "heavy-tail-renewal-count-variance-and-stable-scale",
+      "file": "29_heavy_tail_renewal_count_variance_and_stable_scale.md",
+      "title": "第二十九章　长尾更新的均方波动，为何比典型波动尺度还大"
+    },
+    {
+      "id": "independent-marked-renewal-covariance-and-noise",
+      "file": "30_independent_marked_renewal_covariance_and_noise.md",
+      "title": "第三十章　每次响铃的力度也随机变化，频谱中会添上哪一份波动"
+    },
+    {
+      "id": "exponential-renewal-shot-noise-and-memory-limits",
+      "file": "31_exponential_renewal_shot_noise_and_memory_limits.md",
+      "title": "第三十一章　每次响铃留下逐渐衰减的记忆，长期波动取决于哪些间隔矩"
+    },
+    {
+      "id": "bounded-renewal-counts-and-cramer-inversion",
+      "file": "32_bounded_renewal_counts_and_cramer_inversion.md",
+      "title": "第三十二章　有界等待时间的更新计数与 Cramér 大偏差反演"
+    },
+    {
+      "id": "bounded-cycle-rewards-and-exponential-clock-tilts",
+      "file": "33_bounded_cycle_rewards_and_exponential_clock_tilts.md",
+      "title": "第三十三章　有界再生周期报酬的指数时钟与联合倾斜"
+    },
+    {
+      "id": "dependent-cycle-discounted-reward-moments",
+      "file": "34_dependent_cycle_discounted_reward_moments.md",
+      "title": "第三十四章　相关周期报酬的折现矩与长期方差"
+    },
+    {
+      "id": "stationary-discounted-reward-and-length-bias",
+      "file": "35_stationary_discounted_reward_and_length_bias.md",
+      "title": "第三十五章　平稳观察的折现报酬与长度偏倚"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

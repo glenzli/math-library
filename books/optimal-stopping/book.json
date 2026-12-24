@@ -94,6 +94,36 @@
       "title": "第十六章　多看一条信号要付费，后验走到哪里就该下结论"
     },
     {
+      "id": "iid-prophet-quantile-and-sharp-two-draws",
+      "file": "17_iid_prophet_quantile_and_sharp_two_draws.md",
+      "title": "第十七章　同分布的候选项，为什么一个分位阈值已不止一半"
+    },
+    {
+      "id": "random-order-prophet-and-clock-threshold",
+      "file": "18_random_order_prophet_and_clock_threshold.md",
+      "title": "第十八章　把到达顺序打乱，怎样让接受阈值随时钟下降"
+    },
+    {
+      "id": "inspection-costs-and-pandora-reservation-values",
+      "file": "19_inspection_costs_and_pandora_reservation_values.md",
+      "title": "第十九章　查看一个候选项要付成本，先打开哪一盒"
+    },
+    {
+      "id": "dependent-search-and-inspection-budgets",
+      "file": "20_dependent_search_and_inspection_budgets.md",
+      "title": "第二十章　查看也会带来线索：相关盒子与次数约束"
+    },
+    {
+      "id": "diffusion-harmonic-coordinates-and-concave-majorants",
+      "file": "21_diffusion_harmonic_coordinates_and_concave_majorants.md",
+      "title": "第二十一章　有漂移又要折扣，换一个坐标仍能用弦找停止边界"
+    },
+    {
+      "id": "ou-stopping-threshold-and-discount-comparison",
+      "file": "22_ou_stopping_threshold_and_discount_comparison.md",
+      "title": "第二十二章　读数越高越容易回落，值得等到哪一条线"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

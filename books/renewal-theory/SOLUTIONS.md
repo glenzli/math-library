@@ -1044,3 +1044,691 @@ $$
 $\mathbb EY>0$ 且 $Y$ 非常数（$Z$ 连续、正且非退化），因此比值严格为正。若每段乘同一个尺度 $d>0$，新计数等于旧计数在时刻 $t/d$ 的值，故上述比值的长期极限不变。计数归一后的均值尺度确实变化，但这种相对波动不依赖整体时间单位。
 
 </div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1。** $v=0$ 对应 $S_0=0$，即从启动到 $t$ 尚未发生一次真正更新，年龄为 $t$，下一次是 $X_1$。对 $t\ge1$，因而 $\Pr(A_t/t=1)=\Pr(X_1>t)=t^{-\alpha}$。这个点质量随 $t$ 趋零，不在极限年龄分布中留下端点原子。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2。** $\alpha=1/2$ 给 $f_A(a)=1/[\pi\sqrt{a(1-a)}]$。令 $a=\sin^2 u$，得累积分布为 $(2/\pi)\arcsin\sqrt a$（$0\le a\le1$）。一般情形 $A$ 是参数 $(1-\alpha,\alpha)$ 的 Beta 分布，均值为 $1-\alpha$，可由两个 Beta 积分的比值核对。又 $0\le A_t/t\le1$，弱收敛即可搬运均值，故 $\lim\mathbb E(A_t/t)=1-\alpha$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3。** 从余寿密度得到
+$$
+\mathbb ER^q=c_\alpha\int_0^\infty\frac{b^{q-\alpha}}{1+b}\,db .
+$$
+在零点对所有 $q\ge0$ 可积；无穷远相当于 $b^{q-\alpha-1}$，故有限恰在 $q<\alpha$。此时置 $v=b/(1+b)$，积分为 $c_\alpha B(q+1-\alpha,\alpha-q)$。当 $q=\alpha$ 时尾部是 $b^{-1}$ 量级，也发散。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4。** 对 $0<a<1$，联合密度除以年龄密度再积分，得 $\Pr(R>b\mid A=a)=(a/(a+b))^\alpha$。取 $b=ar$，得到 $\Pr(R/A>r\mid A=a)=(1+r)^{-\alpha}$，对 $a$ 没有依赖。这证明比例与年龄独立，但余寿本身是该比例乘年龄；固定绝对余寿阈值 $b>0$ 时，条件尾随 $a$ 严格增加，所以 $R$ 和 $A$ 不独立。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5。** 对 $y\ge1$、充分大 $t$，由（20.1）得
+$$
+\Pr(R_t/t>y)\le U([0,t])\overline F(ty)\le C y^{-\alpha}.
+$$
+第二项用了 $C_\alpha t^{-\alpha} U([0,t])=\nu_t([0,1])$ 一致有界，这可以由该区间上 $e^{-v}\ge e^{-1}$ 和缩放测度的 Laplace 变换核对。于是 $q<\alpha$ 时，尾积公式在 $M\ge1$ 处给 $\mathbb E[(R_t/t)^q\mathbf1_{\{R_t/t>M\}}]\le C' M^{q-\alpha}$。由弱收敛加一致尾控制可搬运该阶矩。若 $q\ge\alpha$，对任意固定 $t>0$，事件 $X_1>t(1+y)$ 使第一次等待仍未结束，且 $R_t/t>y$。充分大 $y$ 时这给下界 $t^{-\alpha}(1+y)^{-\alpha}$，所以该阶矩在每个有限 $t$ 已发散。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1。** $\alpha=1/2$ 时 $c_\alpha=1/\pi$。置 $b=u^2$，则 $b^{-1/2}db/(1+b)=2du/(1+u^2)$，故积分从 $\sqrt\theta$ 到无穷，值为 $(2/\pi)(\pi/2-\arctan\sqrt\theta)=(2/\pi)\arctan(1/\sqrt\theta)$。在 $\theta=1$ 为 $(2/\pi)(\pi/4)=1/2$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2。** 因 $\int_0^\infty f_R(b)db=1$，小 $\theta$ 有 $1-H_\alpha(\theta)=c_\alpha\int_0^\theta b^{-\alpha}/(1+b)\,db$。在此区间 $1/(1+b)$ 位于 $1/(1+\theta)$ 与一之间，故主项 $c_\alpha\theta^{1-\alpha}/(1-\alpha)$。大 $\theta$ 时，在 $b\ge\theta$ 上 $b/(1+b)$ 一致趋一；以 $b^{-\alpha-1}$ 为比较，得到 $H_\alpha(\theta)\sim(c_\alpha/\alpha)\theta^{-\alpha}$。两端用到不同的指数，因为一个量靠近零，另一个量在余寿远尾。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3。** 若两时刻在同轮，只抽了一个标签，两个值同为一的条件概率为 $p$；若分属不同轮，条件概率为 $p^2$。故极限是 $p^2+p(1-p)H_\alpha(\theta)$。固定间隔 $\ell$ 时，同轮概率趋一，极限改为 $p^2+p(1-p)=p$；这并不改变每个观测时刻单独为一的概率。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4。** 写三个标签为 $z_0,z_1,z_2$，其值为 $\pm1$，则全相同的示性函数恰是 $(1+z_0z_1+z_0z_2+z_1z_2)/4$。标签均值零、方差一，所以三对乘积期望恰分别为各对的同轮概率。第一对的比例为 $\theta$，第一和第三为 $\theta+\eta$，后两个以较早的 $(1+\theta)t$ 为年龄，其比例为 $\eta/(1+\theta)$。故所求极限为
+$$
+\frac{1+H_\alpha(\theta)+H_\alpha(\theta+\eta)+H_\alpha(\eta/(1+\theta))}{4}.
+$$
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5。** 取 $0<\varepsilon<\theta$。对足够大 $t$，有 $(\theta-\varepsilon)t\le\ell(t)\le(\theta+\varepsilon)t$。同轮概率随间隔递减，因此极限下、上界分别是 $H_\alpha(\theta+\varepsilon)$ 和 $H_\alpha(\theta-\varepsilon)$。因（21.1）密度积分给连续的 $H_\alpha$，再令 $\varepsilon\downarrow0$ 得结论。固定参数的逐点收敛不自动控制随尺寸移动的参数；这里的夹逼才补上这一步。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+$n$ 段此类指数时间的和有密度 $r^nt^{n-1}e^{-rt}/(n-1)!$，由卷积归纳也可验证。逐项相加给 $u(t)=r e^{-rt}\sum_{k\ge0}(rt)^k/k!=r$。故 $\lambda=r$、$C=r\,\delta_0$，只有同一个事件的配对贡献。把两个窗的示性函数代入 (22.2)，协方差是 $r$ 乘窗口交集的长度；若两窗不交，则协方差为零。谱为常数 $r$，与 $\operatorname{Var}X/\mu^3=(1/r^2)/(1/r)^3=r$ 相符。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+$\widehat f(z)=r^2/(r+z)^2$，因此更新密度的变换是
+$$
+\frac{\widehat f(z)}{1-\widehat f(z)}=\frac{r^2}{z(z+2r)}
+=\frac r2\left(\frac1z-\frac1{z+2r}\right).
+$$
+由此 $u(t)=(r/2)(1-e^{-2rt})$，$\lambda=r/2$。偶核的指数部分作傅里叶变换得
+$$
+S_N(\omega)=\frac r2\left(1-\frac{2r^2}{4r^2+\omega^2}\right).
+$$
+零频为 $r/4$，也等于 $(2/r^2)/(2/r)^3$。与同均值的指数等待相比，$S_N(0)$ 恰降到其一半；事件率本身仍为 $r/2$，两个高频极限相同。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+时间按 $c$ 拉长后，$\lambda_c=\lambda/c$、$\phi_c(\omega)=\phi(c\omega)$，代入 (22.3) 得 $S_{N,c}(\omega)=S_N(c\omega)/c$。原密度差可积时，新的 $u_c(t)-\lambda_c=(u(t/c)-\lambda)/c$ 同样可积，公式也延伸到零频。以 $r=4,c=2$ 代入，原零频为一、原高频为二，新两值分别为 $1/2$ 和一。这还可由新均值为一、新间隔方差为 $1/2$ 直接算回。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+左右事件差只能是 $a$ 的整数倍；每个固定序号差给强度 $\lambda=1/a$，同点也计一次。因此中心化协方差测度是
+$$
+C(dr)=\frac1a\sum_{k\in\mathbb Z}\delta_{ka}(dr)-\frac1{a^2}\,dr .
+$$
+间隔本身没有密度，且 $\phi(2\pi k/a)=1$，不能在这些频率将公式中的 $1-\phi$ 放到分母。这里还不存在可积的更新密度差。长度 $T$ 的计数只在 $\lfloor T/a\rfloor$ 与 $\lceil T/a\rceil$ 两个相邻整数之间变化，所以方差至多 $1/4$；除以 $T$ 趋零，并不意味着协方差测度的傅里叶变换是一张处处为零的连续谱。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+相差 $t$ 的两个长度为 $h$ 的窗，交叠长度是 $(h-|t|)_+$。由练习 22.1，协方差是 $\lambda(h-|t|)_+$。取傅里叶变换，先在 $t\ge0$ 积分并乘二，得到 $\omega\ne0$ 时
+$$
+S_Y(\omega)=2\lambda\int_0^h(h-t)\cos(\omega t)\,dt
+=\frac{2\lambda(1-\cos(\omega h))}{\omega^2}.
+$$
+零频为三角形协方差的总面积 $\lambda h^2$。窗口重叠制造了相关性，即使瞬时时间分辨下的事件计数谱原本为平谱。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+$m_A=1/\alpha$、$m_B=1/\beta$，所以 $p=\beta/(\alpha+\beta)$。又 $a(z)=\alpha/(\alpha+z)$、$b(z)=\beta/(\beta+z)$，从而 (23.2) 中的分式 $(1-a)(1-b)/(1-ab)=z/(z+\alpha+\beta)$。换入 $M=(\alpha+\beta)/(\alpha\beta)$，合并后
+$$
+\widetilde C_Y(z)=\frac{p(1-p)}{z+\alpha+\beta},\qquad
+S_Y(\omega)=\frac{2p(1-p)(\alpha+\beta)}{(\alpha+\beta)^2+\omega^2}.
+$$
+因而 $C_Y(t)=p(1-p)e^{-(\alpha+\beta)|t|}$，零频为 $2\alpha\beta/(\alpha+\beta)^3$。代入 (23.4) 的 $\operatorname{Var}A=1/\alpha^2$、$\operatorname{Var}B=1/\beta^2$ 得同一值。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+$a=b=r^2/(r+z)^2$，相应的分式缩为 $(1-a)/(1+a)=z(z+2r)/(z^2+2rz+2r^2)$。用 $p=1/2$、$M=4/r$ 代入 (23.2)，消掉 $1/z$ 项后得
+$$
+\widetilde C_Y(z)=\frac{z+r}{4((z+r)^2+r^2)}.
+$$
+反演得到 $C_Y(t)=e^{-rt}\cos(rt)/4$。取 $2\operatorname{Re}\widetilde C_Y(i\omega)$，得
+$$
+S_Y(\omega)=\frac{r(\omega^2+2r^2)}{2(\omega^4+4r^4)},
+\qquad S_Y(0)=\frac1{4r}.
+$$
+均值相同的单段指数模型应取 $\alpha=\beta=r/2$，其零频为 $1/(2r)$，高频乘 $\omega^2$ 的极限仍同为 $r/2$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+$m_A=1,m_B=2$，故 $p=1/3$。把 $a(z)=1/(1+z)$、$b(z)=1/(1+z)^2$ 代入，得分式 $z(z+2)/(z^2+3z+3)$，以及
+$$
+\widetilde C_Y(z)=\frac{2z+3}{9(z^2+3z+3)}.
+$$
+反演为 $(2/9)e^{-3t/2}\cos(\sqrt3\,t/2)$，所以协方差绝对可积。于是 $S_Y(0)=2\widetilde C_Y(0)=2/9$。另一核对是方差分别为一和二，(23.4) 的分子为 $4\cdot1+1\cdot2=6$，分母为 $3^3=27$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+随机相位只平移周期轨道，$Y(t+M)=Y(t)$ 几乎处处，$M=a+b$。所以协方差以 $M$ 为周期，且在每个整周期的时差处等于 $p(1-p)>0$。短小的时差只会在开、关边界附近改变 $Y$，其概率随时差趋零，所以协方差在整周期附近连续，形成重复的非零面积，绝不绝对可积。另一方面，中心化的一个完整周期积分为零。任一长度 $T$ 的窗口可划去整数个完整周期，剩下不足 $M$ 的片段，其中心化开机时间绝对值不超过 $M$，所以方差至多 $M^2$，除以 $T$ 仍趋零。不能因此套用连续谱公式。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+两种均值相同，换过后占用率依旧是 $1/2$。互换两种时长相当于把开关标签对调，平稳过程变成 $1-Y$，因此协方差完全相同；(23.3) 对 $a,b$ 也本来对称。例如取率一的指数时间和率二的两段指数时间和，均值都为一，方差却分别为一与 $1/2$。把两者分别用作开、关再换过来，任何频率看到的占用谱一样，开机时间的方差却由一变为 $1/2$。这不是多看几个频点可以消除的差别；应记录转移方向或各段时长。
+
+</div>
+
+
+## 第二十四章
+
+[返回本章](24_residual_semigroup_minorization_and_total_variation.md)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解 24.1。** 均值是 $3/2$。$0<r<1$ 时 $\overline F(r)=1$，密度为 $2/3$；$1\le r\le2$ 时 $\overline F(r)=2-r$，密度为 $2(2-r)/3$。其余位置无质量。故 $\Pr_{\rm eq}(R_0>1)=\int_1^2 2(2-r)dr/3=1/3$，也等于 $\mathbb E(X-1)_+/\mu$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解 24.2。** 从更新日开始，更新时刻为 $nd$，严格余寿是 $d-(t\bmod d)$。因此其律按不同固定相位可以分别恒为 $\delta_d$ 与 $\delta_{d/2}$，不可能有同一个弱极限。式 (24.1) 给 $(0,d)$ 上的均匀分布；若初始相位均匀，继续倒数再跨过 $d$ 重置相当于圆周平移，仍均匀。因此有不变分布与从确定相位出发不收敛不矛盾。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解 24.3。** 若 $y\in(0,1/2)$、$0<r\le2$，目标和 $s=T+y-r$ 在 $[5,7.5]$ 内，平均长度 $s/4$ 在 $[1.25,1.875]$ 内。前 3 段各限制在长 $1/16$ 的给定小区间；使总和恰好为 $s$ 的第四段与平均值最多差 $3/32$，因此也落在 $[1,2]$。卷积密度在目标和处至少为 $(1/16)^3$。$J$ 长 $1/2$，故可取 $\epsilon=(1/2)(1/16)^3=1/8192$。这是结构上明确的下界，并非实际最优重合概率。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解 24.4。** 取 $A=\bigcup_{j=1}^\infty A_j$，其中 $A_j$ 是例 24.2 给整数 $t=j$ 的可能取值集。可数个可数集之并仍可数，平稳密度在 $A$ 上给概率零，而任一整数时刻给它概率一。弱收敛只保证平稳概率不落在边界上的连续集合的概率收敛，不能要求任意可数的 Borel 集也满足同样收敛。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解 24.5。** 对 $0<\delta<1$，取 $n=\lceil\log(\delta)/\log(1-\epsilon)\rceil+1$，等 $nT$ 就有 $(1-\epsilon)^n<\delta$。成功时从此后的全部更新点都一致，因而一周的任何共同函数、各小窗甚至整张时间表一并有同一失败事件。若分别给每个小窗界再相加，会丢掉它们由同一次对齐同时成立这一事实。
+
+</div>
+
+## 第二十五章
+
+[返回本章](25_renewal_coupling_exponential_moments_and_return_attempts.md)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解 25.1。** $\mathbb E e^{X/2}=e^{1/2}\int_0^\infty e^{-u/2}du=2e^{1/2}$。由于 $a_0=1$，可取 $q=e^{-1/2}$、$B=2\mathbb E e^{X/2}=4e^{1/2}$。小区域外 $qW+2B\le(q+2B/K)W$，取 $K\ge4B/(1-q)$ 且 $K>2$，便使 $2B/K\le(1-q)/2$，即得到所需 $\rho W$。上界偏大不影响存在性，较小的漂移估计可减少等待尝试的范围。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解 25.2。** $\mu=2$，$\mathbb E e^{\eta X}=e^\eta/(1-\eta)$。因此
+$$
+\mathbb E_{\rm eq} e^{\eta R_0}
+=\frac{e^\eta/(1-\eta)-1}{2\eta}.
+$$
+积分式的来源是 $\int_0^X e^{\eta r}dr=(e^{\eta X}-1)/\eta$ 再除以均值。利用 $e^\eta/(1-\eta)=1+2\eta+O(\eta^2)$，在 $\eta\downarrow0$ 时结果趋于一，与零次指数矩一致。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解 25.3。** 取十六次方，$A_{1/16}^{16}=8(3/4)^{15}$。而 $(3/4)^8=6561/65536<1/8$，再乘 $(3/4)^7<1$，可知 $A_{1/16}<1$。若用 $\delta=1$，从这两个常数只得到失败指数乘子至多 $D_1=8$，它超过一；尽管失败本身概率小于一，但长失败时间指数上可能很大，直接取最大指数没有给几何求和所需的收缩。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解 25.4。** 对初态的联合律积分式 (25.3)，并利用 $(W/2)^\delta\le1+W$，得到对齐时间的 $\gamma$ 阶指数矩至多 $C(1+\int e^{\eta r}\nu(dr)+\int e^{\eta s}\nu'(ds))$。所以两侧在 $t$ 的全变差至多此常数再乘 $\gamma^{-\lfloor t/\Delta\rfloor}$。控制只使用了初始两个边缘的一阶指数矩，允许它们相关；选独立初态只是一个易取的共同构造。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解 25.5。** 首次更新之后每轮长度至多二，余寿永远不会大于二。首次更新之前 $R_t=R_0-t$，故事件 $\{R_t>2\}$ 恰等于 $\{R_0>t+2\}$，概率是 $(t+3)^{-\alpha}$。平稳余寿律支持在 $(0,2]$，所以此事件本身给出全变差的同一个下界。任何固定正指数衰减的上界终将小于这一下界，故不能从后续长度有指数矩推出这样一个重尾初始化的指数混合。
+
+</div>
+
+
+## 第二十六章
+
+[返回本章](26_heavy_alternating_renewal_occupation_limit.md)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$\phi_+(s)=e^{-as}$、$\phi_-(s)=e^{-bs}$，两边的一阶亏损分别为 $as,bs$。在（26.1）中使 $u=\xi s$，分子趋于 $a+b$，分母除以 $s$ 趋于 $a(1+\xi)+b$，故 $sF_+(s,\xi s)\to(a+b)/[a(1+\xi)+b]$。每个完成的周期长 $a+b$、正占用 $a$，而剩余不完整周期的时长至多 $a+b$，所以固定时刻正占用比例趋于 $a/(a+b)$。将率一指数乘这个比例的 Laplace 变换正是上式。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+耦合时让延迟后的轨迹就是无延迟过程的整条轨迹。$t\ge R$ 时，占用差的绝对值至多一项前段贡献 $R$ 加删掉后段 $[t-R,t]$ 的至多 $R$，也就是 $2R$。由于 $R<\infty$ 几乎处处，$t<R$ 对每条路径只在有限观察期内发生。故两比例差几乎处处趋零，弱极限相同。这里不要求延迟有有限期望；要紧的是它本身不是随观察时长同步增长的一列延迟。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+由（26.3）对应的单边公式，$1-\phi_+(s)\sim2\Gamma(2/3)s^{1/3}$，$1-\phi_-(s)\sim\Gamma(1/3)s^{2/3}$。故负段亏损除以正段亏损趋零，且概率尾更重的是正段。推论 26.3 给 $O(t)/t\to1$ 依概率。即使每个完成周期里负段与正段各出现一次，占用比例也不必各是一半。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+$sO(E_s)\le sE_s$ 以率一指数控制了各阶矩，故其第 $k$ 阶矩趋于 $k!4^{-k}$。设 $f_k(t)=E O(t)^k$，则这一结论正是 $s^{k+1}\int e^{-st}f_k(t)dt\to k!4^{-k}$。由于 $f_k$ 不减且 $f_k(t)\le t^k$，按定理 26.2 的缩放子列论证，变换极限与唯一连续候选函数 $x^k4^{-k}$ 相同，得比例第 $k$ 阶矩 $E[(O(t)/t)^k]$ 趋于 $4^{-k}$。对一、二阶即可得平方距离到 $1/4$ 趋零，故依概率趋向 $1/4$。单调性用于抽出缩放矩函数的子列并把变换识别提升到指定的 $x=1$；只知一个沿指数时钟混合的极限不能直接这样做。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+记 $\phi(s)=E e^{-sV_k}$。在首周期中若仍在正段，积分贡献 $(1-\phi(s+u))/(s+u)$；若已到负段但周期未完，贡献 $[\phi(s+u)-\phi(2s+u)]/s$。若已完成一周期，则完整周期因子是 $\phi(2s+u)$。由此
+$$
+ F(s,u)=\frac{(1-\phi(s+u))/(s+u)+[\phi(s+u)-\phi(2s+u)]/s}
+                {1-\phi(2s+u)}.
+$$
+用 $1-\phi(s)$ 的正则变化，把 $u$ 换成 $\xi s$，得到 $sF(s,\xi s)\to1-\xi(1+\xi)^{\alpha-1}/(2+\xi)^\alpha$。指数时钟变量始终由率一指数支配，因此变换极限所决定的首矩等于该式在零处负导数，即 $2^{-\alpha}$（可先用紧性认定子列，所有极限同变换，再由一致可积取矩）。再对 $f_1(t)=E O(t)$ 用同一单调去时钟论证，给固定时刻比例期望极限 $2^{-\alpha}$。独立且同尾时该均值为 $1/2$；在这里 $2^{-\alpha}>1/2$。两段完全相依使首段占用经常先于同长度的后一段被看到。
+
+</div>
+
+## 第二十七章
+
+[返回本章](27_lamperti_density_and_occupation_asymmetry.md)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+$\alpha=1/2$ 时（27.2）为 $c_+c_-/[\pi\sqrt r(c_+^2+c_-^2 r)]$。令 $y=\sqrt r$，其积分给
+$$
+ P(R\le r)=\frac2\pi\arctan\left(\frac{c_-}{c_+}\sqrt r\right).
+$$
+$W\le1/2$ 等价于 $R\le1$，故答案为 $2\arctan(1/2)/\pi<1/2$。较大的正状态尾常数把比例往一侧推；只有 $c_+=c_-$ 时这条分位门槛才给一半概率。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+在 $x\downarrow0$，（27.3）分母趋于 $c_+^2$，密度渐近 $(\sin(\pi\alpha)/\pi)(c_-/c_+)x^{\alpha-1}$。在 $x\uparrow1$ 则反向交换，分母趋于 $c_-^2$。积分小区间得
+$$
+ P(W\le\varepsilon)\sim
+    \frac{\sin(\pi\alpha)}{\pi\alpha}\frac{c_-}{c_+}\varepsilon^\alpha,\qquad
+ P(W\ge1-\varepsilon)\sim
+    \frac{\sin(\pi\alpha)}{\pi\alpha}\frac{c_+}{c_-}\varepsilon^\alpha.
+$$
+故左尾除右尾趋于 $(c_-/c_+)^2$。两者的幂次相同，不妨碍端点出现几率相差很大。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+$p=2/3$。当 $\alpha=1/3$ 时正占用比例的均值 $2/3$、方差 $(1-1/3)(2/3)(1/3)=4/27$。改为 $\alpha=2/3$ 且保持同一 $p$，均值不变，方差为 $(1-2/3)(2/3)(1/3)=2/27$，即减半。尾部常数之比控制中心偏向，指数控制同一中心附近的残余随机性。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+写 $\vartheta=\pi\alpha\in(0,\pi)$、$v=c_-r^\alpha/c_+$。由（27.2）换元后，
+$$
+ f_R(r)\,dr=\frac{\sin\vartheta}{\vartheta}
+              \frac{dv}{(v+\cos\vartheta)^2+\sin^2\vartheta}.
+$$
+以主值 $\arctan$ 积分，从零到当前 $v$ 得
+$$
+ F_R(r)=\frac1\vartheta\left[
+     \arctan\frac{v+\cos\vartheta}{\sin\vartheta}
+       -\left(\frac\pi2-\vartheta\right)\right].
+$$
+下端常数使用 $\arctan(\cot\vartheta)=\pi/2-\vartheta$；$v\to\infty$ 时第一项趋向 $\pi/2$，所以总质量为一。若等尺度且 $\alpha=1/2$，$v=\sqrt r$；代入 $r=x/(1-x)$ 后，$\arctan\sqrt{x/(1-x)}=\arcsin\sqrt x$，正给经典反正弦分布函数。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+由（27.4），若 $0<p<1$ 且 $0<v<p(1-p)$，便有唯一的 $\alpha=1-v/[p(1-p)]\in(0,1)$ 与 $c_+/c_-=p/(1-p)$。超出这个范围不符合本章两侧均重且同指数的假设；等号可能是边界极限而非模型内部参数。同时把 $c_+,c_-$ 乘一个常量 $b>0$，两正稳定变量的尺度都乘 $b^{1/\alpha}$，比例不变；也可直接看（27.3）的分子与分母都乘 $b^2$。因此单凭比例无法分别识别两个尾部常数。
+
+</div>
+
+
+## 第二十八章
+
+[返回本章](28_heavy_tail_renewal_mean_second_order.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+由尾概率积分，$\mu=\int_0^1 1\,du+\int_1^\infty u^{-3/2}du=1+2=3$。对 $t\ge1$，$g(t)=\int_t^\infty u^{-3/2}du=2t^{-1/2}$。因此 $t g(t)=2\sqrt t$，$\gamma=1/2$。定理 28.2 给严格剩余时间的期望首项 $t g(t)/(\mu\gamma)=(4/3)\sqrt t$，再除以 $\mu$（常数负一低阶），得到均值偏差 $(4/9)\sqrt t$。这也直接核对一般公式里的两个分母。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+新均值为 $a\mu$，新尾概率为 $\overline F(t/a)\sim c a^\alpha t^{-\alpha}L(t)$（慢变性使 $L(t/a)/L(t)\to1$）。所以（28.2）的系数乘 $a^\alpha/a^2=a^{-\gamma}$。从计数定义，原来同一列寿命若全部乘 $a$，得到 $N_a(t)=N(t/a)$，故 $\mathbb E N_a(t)-t/(a\mu)=\mathbb EN(t/a)-(t/a)/\mu$，其首项确是原偏差系数乘 $a^{-\gamma}t^\gamma L(t)$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+平均寿命为 $\mu=\sum_{k=0}^\infty\Pr(X>k)=\sum_{k=1}^\infty k^{-\alpha}$，有限。对实数 $t\ge0$，$\overline F(t)=(\lfloor t\rfloor+1)^{-\alpha}\sim t^{-\alpha}$，故可取 $c=1,L(t)=1$。由（28.2），均值偏差首项为 $t^{2-\alpha}/[\mu^2(\alpha-1)(2-\alpha)]$，同时适用于整数 $t=n$ 和任意实数 $t\to\infty$。整数寿命导致固定窗口观察存在相位影响，然而这个不断增长的二阶主项并不要求固定窗口先有非格点极限。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+$\alpha=2$ 时 $g(t)=\int_t^\infty u^{-2}du=1/t$（$t\ge1$）；$\int_1^t g(u)du=\log t$。此时 $\gamma=0$，$t g(t)=1$，既不趋于无穷，也不能将积分近似为 $t g(t)/\gamma$。此前用 $0<\gamma<1$ 使端点截断贡献按 $\delta^\gamma$ 趋零，这个控制在边界消失。虽能直接看到一个对数积分，仍须另建相应的更新卷积极限才能得到边界计数的准确修正，不能把分母为零的公式当成结论。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+取 $\alpha=7/4$、$c=2$、$\gamma=1/4$、$L(t)=(\log t)^{-1}$。代入（28.2）得
+$$
+ \mathbb EN(t)-t/\mu\sim
+ \frac{32}{3\mu^2}\frac{t^{1/4}}{\log t}.
+$$
+任意正幂增长最终都快于对数，所以这一首项仍趋于无穷。慢变因子没有把有限均值修正变回常数，但会改变其精确速度。
+
+</div>
+
+## 第二十九章
+
+[返回本章](29_heavy_tail_renewal_count_variance_and_stable_scale.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+此时 $\mu=3,c=1,L=1,\gamma=1/2,1+\gamma=3/2$。方差首项系数为 $2/[27(1/2)(3/2)]=8/81$，所以标准差渐近于 $(2\sqrt2/9)t^{3/4}$。第十八章以稳定极限给典型分布波动的时间幂 $1/\alpha=2/3$；$3/4>2/3$，说明少量罕见长等待对平方误差的额外贡献不能由典型的稳定尺度描述。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+若错误地包含零时刻，新增原点单位质量的贡献正好为 $2m(t-0)=2m(t)$。正确阶乘矩由 $\mathcal U_+=\mathcal U-\delta_0$ 积分；原点是假想的第一次更新，不是 $N(t)$ 中实际被计数的一次更新时间。新增项是 $O(t)$，而（29.3）中的方差首项与 $t a(t)$ 同阶且 $a(t)\to\infty$，故这一错误不会改变所求的主项。但会使有限时间的精确二阶恒等式失真。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+新的尾系数为 $c a^\alpha$、新平均寿命为 $a\mu$，由（29.3）知方差系数乘 $a^\alpha/a^3=a^{-(3-\alpha)}$。同样利用精确关系 $N_a(t)=N(t/a)$，方差为原来在时间 $t/a$ 处的方差，将慢变函数 $L(t/a)$ 换成渐近相同的 $L(t)$ 后，得到完全相同的比例。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+标准 Pareto 有 $L=1$，且（29.3）的系数严格正，故
+$$
+ \operatorname{Var}\!\left(\frac{N(t)-\mathbb EN(t)}{t^{1/\alpha}}\right)
+ \sim \frac{2}{\mu^3(2-\alpha)(3-\alpha)}
+        t^{\,3-\alpha-2/\alpha}.
+$$
+指数 $3-\alpha-2/\alpha=(\alpha-1)(2-\alpha)/\alpha>0$，因而归一方差趋向无穷。这同时允许依分布收敛到一个稳定律；两句话没有矛盾，因为该尺度的平方族不是一致可积的。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+平方误差的精确定义给
+$$
+ \mathbb E[(N(t)-t/\mu)^2]
+ =\operatorname{Var}N(t)+[\mathbb EN(t)-t/\mu]^2 .
+$$
+均值偏差为 $r(t)\sim a(t)$，故差为 $a(t)^2[1+o(1)]$。而真实方差与 $t a(t)$ 同阶，所以两者之比同阶于 $a(t)/t\to0$。从而在当前区间，两种中心下二阶量的首阶系数相同，但这并非因为均值偏差有界；它同样趋于无穷，只是平方仍比方差主项低一阶。
+
+</div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+单点强度给均值 $\lambda m T=3\cdot2\cdot4=24$。由（30.5），方差为 $m^2\operatorname{Var}N+\lambda vT=4\cdot20+3\cdot5\cdot4=140$。前八十来自动作时钟中的计数波动，后六十来自独立标记的强弱波动。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+$m=0,v=1$ 时（30.1）的第一项消失，两个时窗交叠长度为一，故协方差为 $\lambda$。计算只需要知道事件强度 $\lambda=1/\mu$，不需要间隔的其它分布信息；如果连均值也未知，当然无法给出强度的数值。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+$\lambda=1/2$，$\sigma_X^2=1$，$m^2=9,v=2$。由（30.4），零频值为 $(1/2)2+9/2^3=17/8$，高频极限为 $\lambda(m^2+v)=(9+2)/2=11/2$。两频端差异来自更新间隔的规律，高频处只留下各次标记自身的平方贡献。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+窗口长度为 $a/4$，平稳初相均匀，所以每个窗口以 $1/4$ 概率有一个事件，以 $3/4$ 概率没有。相差整一个周期的两个窗口，是否出现事件完全同步；在有事件时公平符号取 $\pm1$，不会为零。因此两个标记和同时为零的概率为 $3/4$，但它们各自为零的概率之积为 $(3/4)^2=9/16$，不相等。虽然由（30.1）二者协方差为零，仍不独立。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+窗口读数均值为零，由窗口的交叠长度知其方差为 $\lambda vb$、时间差 $h$ 的自协方差为 $\lambda v(b-|h|)_+$。这一自协方差可积，不需要原时钟有连续频谱，也能对读数定义连续谱。零频值即自协方差的全实线积分，等于 $2\lambda v\int_0^b(b-h)\,dh=\lambda v b^2$。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$\lambda=4,m=2,\mathbb EM^2=4+3=7,\beta=2$。均值为 $\lambda m/\beta=4$。Poisson 时钟的不同事件相关项恰抵消，所以方差为 $\lambda\mathbb EM^2/(2\beta)=7$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+间隔为两个独立指数变量之和，故 $f_\beta=(r/(r+\beta))^2$、$\lambda=r/2$，以及 $f_\beta/(1-f_\beta)=r^2/[\beta(2r+\beta)]$。代入（31.3）并化简：
+$$
+ \operatorname{Var}(Y_\beta)
+ =\frac r{4\beta}+\frac{r^3}{2\beta^2(2r+\beta)}
+  -\frac{r^2}{4\beta^2}
+ =\frac{r(r+\beta)}{4\beta(2r+\beta)} .
+$$
+乘 $\beta$ 后让它趋零，得到 $r/8$。本间隔律有 $\mu=2/r,\sigma_X^2=2/r^2$，恒定标记令 $v=0,m=1$；（31.5）的右边也是 $(r/4)(1/2)=r/8$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+在例题 31.3 的公式取 $z=\beta a$，有
+$$
+ \operatorname{Var}(Y_\beta)=
+ \frac{1+e^{-z}}{2z(1-e^{-z})}-\frac1{z^2}
+ =\frac1{2z}\coth(z/2)-\frac1{z^2}.
+$$
+由 $\sinh(w)=w+w^3/6+O(w^5)$ 和 $\cosh(w)=1+w^2/2+O(w^4)$，得到 $\coth(w)=1/w+w/3+O(w^3)$。所以方差为 $1/12+O(z^2)$，极限是 $1/12$。虽然乘 $\beta$ 后极限为零，其本身并不趋零。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+由（31.6），方差为 $\lambda v/(2\beta)=3\cdot2/(2\cdot4)=3/4$。相隔 $1/4$ 时，协方差为 $(3/4)e^{-4(1/4)}=3/(4e)$。无论具体更新间隔是指数、恒定还是其它具有该有限均值的分布，只要独立标记满足条件，结果都相同。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+两个极限都必须相同，因为（31.4）只用同一强度和同一标记二阶矩，（31.5）再加入同一间隔方差。有限 $\beta$ 时却还依赖 $f_\beta$。例如第一种间隔等概率取 $1,3$，第二种分别以 $1/3,1/2,1/6$ 概率取 $1,2,4$；两者均值为二、方差为一。取 $\beta=\log2$，第一种变换值是 $5/16=30/96$，第二种是 $1/6+1/8+1/96=29/96$。若标记恒为一，（31.3）的第二项不同，故方差不同。只有在 $m=0$ 等特别情形下，该变换项消失，固定 $\beta$ 的方差才必相同。
+
+</div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+累计时刻为 $0,2,3,6,8$。所以 $N(1)=0,N(2)=1,N(3)=2,N(5)=2$。例如 $t=3,k=2$ 时 $S_2=3$，因此 $S_2\le t$ 且 $N(t)\ge2$，但 $S_2>t$ 是假。把第二式误写成 $S_k\ge t$，会在恰好完成时错误地断定计数小于 $k$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+$r=3/5<2/3$，等待均值阈值为 $1/r=5/3$，即 Bernoulli 成功比例 $u=2/3$。由（32.6）得对数概率每时刻趋于
+$$
+ -\frac35\left[\frac23\log(4/3)+\frac13\log(2/3)\right].
+$$
+括号内为严格正的相对熵，表示更新数相对通常速率降低时，需要等待均值偏大。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+令 $u=(x-1)/2\in(0,1)$，其为等待取三的样本比例，原成功率是 $1-p$。对数矩母函数 $\Lambda(\theta)=\theta+\log(p+(1-p)e^{2\theta})$，最优倾斜满足 $(1-p)e^{2\theta}/[p+(1-p)e^{2\theta}]=u$。故
+$$
+ I(x)=u\log\frac{u}{1-p}+(1-u)\log\frac{1-u}{p}.
+$$
+计数的内部速率 $1/3<r<1$，将 $u$ 换为 $(1/r-1)/2$ 并乘 $r$，得到 $J(r)$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+$\mu=3/2,\sigma_X^2=1/4$。式（32.7）给 $(3/2)^3/[2(1/4)]=27/4$，故 $J(r)=\frac{27}{4}(r-2/3)^2+o((r-2/3)^2)$。中心极限方差常数为 $(1/4)/(27/8)=2/27$，其倒数的一半确为 $27/4$。二次率只是平均速率附近的局部近似。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+整数 $n$ 时 $N(n)\ge n$ 等价于 $S_n\le n$。每段至少一，故要求前 $n$ 段全取一，概率 $2^{-n}$，指数 $-\log2$。若 $t$ 非整数，$\lceil t\rceil>t$，事件 $N(t)\ge t$ 要求 $S_{\lceil t\rceil}\le t$，但左边至少 $\lceil t\rceil$，因此概率为零。这个例子说明边界内部速率结论不能直接扩到端点。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+根方程为 $e^{-2\lambda}(1+e^\theta)/2=1$，所以 $\lambda(\theta)=\frac12\log((1+e^\theta)/2)$。导数 $\lambda'(0)=1/4$，二阶导数 $\lambda''(0)=1/8$。每两单位时间才完成一个 Bernoulli 周期，因此每真实时间单位的对数矩母函数、均值与中心曲率都是每周期的一半。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$\mathbb ER=1/2$，除以 $\mathbb EX=3/2$ 得 $\rho=1/3$。两个可能的 $R-\rho X$ 为 $-1/3,1/3$，平方均值 $1/9$，故（33.2）在零参数处给 $\lambda''(0)=(1/9)/(3/2)=2/27$。倘若错误地只用报酬方差再除以平均等待，会得到 $1/6$，忽略了报酬与时间的联合变化。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$\lambda'(\theta)=pe^\theta/(1-p+pe^\theta)$。令其等于 $1/2$、$p=1/3$，得 $e^\theta=2$，即 $\theta=\log2$。代入共轭，
+$$
+ I_R(1/2)=\tfrac12\log(3/2)+\tfrac12\log(3/4)
+ =\tfrac12\log(9/8)>0 .
+$$
+故（33.4）给报酬率在 $1/2$ 附近小窗口的局部对数概率指数为该值的相反数。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+$R=3X$，所以（33.1）左侧为 $\mathbb E\exp[(3\theta-\lambda)X]$，因 $X>0$，恰为一时必有 $\lambda=3\theta$。共轭为 $\sup_\theta\theta(r-3)$，当 $r=3$ 是零，否则无穷大。又 $A(t)=3S_{N(t)}$ 且 $0\le t-S_{N(t)}<X_{N(t)+1}\le b$，故 $A(t)/t$ 与三的差不超过 $3b/t$，任何与三保持固定正距离的速率窗口在充分大 $t$ 后不可能出现。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+根方程 $e^\theta(e^{-\lambda}+e^{-2\lambda})/2=1$。令 $z=e^{-\lambda}>0$，即 $z^2+z=2e^{-\theta}$，唯一正根
+$$
+ z=\frac{-1+\sqrt{1+8e^{-\theta}}}{2},\qquad
+ \lambda(\theta)=-\log z.
+$$
+$\theta=0$ 时 $z=1$，所以 $\lambda(0)=0$。由（33.2）的均值比，$\lambda'(0)=1/(3/2)=2/3$；亦可微分二次方程得到相同值。
+
+</div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+每段折现系数 $q=1/2$。由例题 34.6，均值为 $2q/(1-q)=2$；方差为 $3q^2/(1-q^2)=1$。故二阶矩为 $1+2^2=5$。也可直接按独立报酬和的线性均值及平方权重求方差。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+$A_d=(1/2)(1/2+1/4)=3/8$，$B_d=(1/2)(1/2-1/4)=1/8$。由（34.2），$m_d=(1/8)/(5/8)=1/5$。错误独立假设会把 $B_d$ 写成 $A_d\mathbb ER=0$，推出 $m_d=0$。实际正报酬更早到达，折现后具有更大的绝对权重。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+$q=1/2,p=1/3$，例题 34.6 给协方差 $6qp/(1-qp)=6/5$。两个边缘方差分别为 $6(1/4)/(3/4)=2$ 和 $6(1/9)/(8/9)=3/4$。相关系数因此是
+
+$$
+ \frac{6/5}{\sqrt{2(3/4)}}=\frac{2\sqrt6}{5}.
+$$
+
+它小于一：两个折现率虽作用于同一条报酬序列，权重序列并不成比例。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+逐段折现项为
+
+$$
+ e^{-dS_n}R_n=c[e^{-dS_{n-1}}-e^{-dS_n}],
+$$
+
+于是前 $N$ 项的和为 $c(1-e^{-dS_N})$。由于 $S_N\ge Na$，第二项趋零，不依赖任何随机平均。故每条满足长度条件的路径都给 $Y_d=c$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+$\mu=2$，$\rho=\mathbb ER/\mu=1/2$；由（34.5），第一极限为 $1/2$。净周期创新 $R-\rho X$ 等概率取 $1/2,-1/2$，二阶矩为 $1/4$。由（34.6）的同折现率特例，第二极限为 $(1/4)/(2\cdot2)=1/16$。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$\mu=(1+3)/2=2$。长度偏倚把长段概率变为 $(3/2)/2=3/4$，短段概率为 $1/4$。所以 $\mathbb EB=(1/4)1+(3/4)5=4$；各段的均匀余寿均值是其长度的一半，故 $\mathbb EL=(1/4)(1/2)+(3/4)(3/2)=5/4$。后一结果也由 $\mathbb EX^2/(2\mu)=5/4$ 得到。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$A_d=(1/2)(1/2+1/8)=5/16$，$B_d=(1/2)(1/2+5/8)=9/16$。因此 $m_d=9/11$。由（35.2），
+
+$$
+ a_d=\frac{11}{32d},\qquad b_d=\frac{39}{32d}.
+$$
+
+于是 $b_d+a_dm_d=48/(32d)=3/(2d)$；直接计算 $\rho=\mathbb ER/\mu=3/2$，恰好与 $\rho/d$ 一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+更新点出发时每周期支付一，时钟也固定，因而整个和为常数 $m_d=(1/2)/(1-1/2)=1$。平稳时 $L$ 均匀于 $[0,1]$，$Y_d^*=2e^{-dL}$。其均值是 $2(1-e^{-d})/d=1/d$，二阶矩是 $4(1-e^{-2d})/(2d)=3/(2d)$。故方差为 $3/(2d)-1/d^2$（代入 $d=\log2$）。这来自随机余寿，而不是随机报酬。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+独立且中心化给每个 $B_d=0,m_d=0$，$C_s=vA_s$。令 $s=d+e$；由（34.3），$\mathbb E(Y_dY_e)=vA_s/(1-A_s)$。平稳均值为零，而（35.2）给 $c_s=v(1-A_s)/(\mu s)$ 和 $a_s=(1-A_s)/(\mu s)$。将它们代入（35.4），得到
+
+$$
+ \operatorname{Cov}(Y_d^*,Y_e^*)=\frac{v(1-A_s)}{\mu s}
+   +\frac{vA_s}{\mu s}=\frac{v}{\mu(d+e)}.
+$$
+
+取 $e=d$，就是所求平稳方差。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+$\rho=c$，净周期创新 $R-\rho X$ 恒为零，故由（35.6），$d\operatorname{Var}(Y_d^*)\to0$。为得到更强的有界结论，用周期长度有界做一致 Taylor 展开：
+
+$$
+ 1-A_d=d\mu+O(d^2),\quad B_d=c\mu+O(d),
+ \quad m_d=c/d+O(1).
+$$
+
+于是 $Q_dR-(1-Q_d)m_d=cX+O(d)-(dX+O(d^2))(c/d+O(1))=O(d)$，余项对全部周期取值一致成立。由（34.4），$\operatorname{Var}(Y_d)=O(d^2)/(1-A_{2d})=O(d)$。另一方面，（35.4）后的首段条件均值 $H_d$ 满足 $|H_d-m_d|\le K+b|dm_d|$，对小 $d$ 一致有界。由（35.5），平稳方差至多是 $O(d)$ 的原始方差加一个常数上界，故一致有界。
+
+</div>

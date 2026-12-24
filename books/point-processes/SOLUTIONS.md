@@ -1235,3 +1235,481 @@ $$
 固定图上的伪得分是 $2-\int_W3\,du=-1$。均值与它相差 $3/(m+3)$，方差也趋于零，故本例直接给出条件均方收敛。固定 $m$ 时对虚拟点而言仍有一个近似误差；说真参数处联合得分无偏，是对实际图也取平均的另一条结论。
 
 </div>
+
+## 第二十四章
+
+[返回本章](24_poisson_close_pair_insertion_and_stein_bound.md)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$V=100$、$s=\pi/400$，故 $m=\lambda^2 Vs/2=\pi/2$，$2\lambda s=\pi/100$。方差为 $(\pi/2)(1+\pi/100)$，而总变差上界为 $(\pi/2)(\pi/100)=\pi^2/200$。后一个数在本模型里也恰等于方差的超额，但作为总变差上界，控制的是任意事件的概率差。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+两半径 $r$ 的邻域各长 $2r$，交集长 $2r-u$，对称差长 $2u$（$r<L/4$ 排除了绕圆另一侧的重叠）。设 $A$ 是对称差中的原图点数，$B$ 是交集中的数，则条件于插入位置，$A\sim\operatorname{Pois}(2\lambda u)$、$B\sim\operatorname{Pois}(\lambda(2r-u))$，由不交区域而独立。额外边数是 $A+2B$，条件均值 $4\lambda r$，方差 $2\lambda u+4\lambda(2r-u)=\lambda(8r-2u)$。不能把两个邻域的计数误认为独立而少算共享近邻。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+令
+$$
+ r_L=\left(\frac{2m_0}{\lambda^2 v_d L^d}\right)^{1/d}.
+$$
+则 $s=2m_0/(\lambda^2 L^d)$，总变差界 $2m_0\lambda s=4m_0^2/(\lambda L^d)$。它不超过 $1/100$ 的充分条件是 $L^d\ge400m_0^2/\lambda$。此外为使用普通欧氏球的体积公式，半径还必须满足 $r_L<L/2$，等价于 $L^{2d}>2^{d+1}m_0/(\lambda^2v_d)$；两项都核对后这些有限窗公式才可直接用。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+对 $x\in[r,L-r]$，候选第二端的长为 $2r$；两端被剪去的面积各为 $r^2/2$（以首端位置积分）。所以有序有效对的 Lebesgue 体积为 $2Lr-r^2$，均值 $m=\lambda^2(Lr-r^2/2)$。插入位置应在满足 $|x-y|\le r$ 的有序位置对上联合均匀；首端边缘密度与其被截断的邻域长度成正比，不能仍用全窗均匀。每个新端的平均新增旧邻边最多 $2\lambda r$，故同样的 Stein 比较给 $d_{\rm TV}\le4m\lambda r$。这里用的是线段的精确均值，不是环面均值。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+设 $p=\Pr(W>0)$。条件非空的均值是 $m/p$，大小偏置的均值是 $E W^2/m$。由 Cauchy–Schwarz，$(EW)^2=(E[W1_{\{W>0\}}])^2\le p E W^2$，得大小偏置的均值至少同样大；等号要求 $W$ 在 $\{W>0\}$ 上恒定。这里恰有两个点且两点距离小于 $r$ 的事件概率为正，产生 $W=1$；恰有三个点且都在一只半径小于 $r/2$ 的球中也有正概率，产生 $W=3$。所以不恒定，比较严格。
+
+</div>
+
+## 第二十五章
+
+[返回本章](25_shortest_distances_and_poisson_order_limits.md)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+$d=2$、$v_2=\pi$、$V=L^2$，所以缩放因子是 $\lambda L\sqrt{\pi/2}$。缩放后的极限尾概率为 $e^{-z^2}$，中位数满足 $e^{-z^2}=1/2$，即 $\sqrt{\log2}$。因为极限分布在中位数两侧连续且严格单调，任取稍小或稍大的固定 $z$，相应分布函数会终究落在 $1/2$ 的两侧，将任意中位数夹在其中。因此实际最短边中位数为 $\sqrt{2\log2/\pi}/(\lambda L)$ 乘 $1+o(1)$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+所问同 $(0,1]$ 恰有一条边且 $(1,2]$ 没有边。联合极限为两个独立参数一的 Poisson 计数，故极限概率是 $e^{-1}\cdot e^{-1}=e^{-2}$。第三条缩放边超过 $u$ 等价于 $(0,u]$ 的计数至多二，由（25.2）得 $e^{-u}(1+u+u^2/2)$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+三角形的 $v=3,c=1$，上界阶为 $V^{2-3}=V^{-1}$；四点单链则是 $v=4,c=1$，上界阶为 $V^{-2}$。在一维圆周固定根点，用其为原点写另外两个短边位移为 $y,z\in[-r,r]$。由 $r<L/4$，第三条边短等价于欧氏差 $|y-z|\le r$：回绕另一侧不会更近到 $r$ 内。正方形面积 $4r^2$，扣掉两个边长 $r$ 的直角三角形，得 $3r^2$。根点可遍历长度 $V=L$，有序三份积分为 $\lambda^3 V\,3r^2$；一个无序三角形对应六种顶点编号，故精确均值为 $\lambda^3 V r^2/2$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+若刻度定义为 $J=c_LD^d$，只要区间右端对应半径小于 $L/2$，每个无序样本对落入长度刻度 $(a,b]$ 的概率是球壳体积除以环面体积，即 $v_d(b-a)/(c_L V)$。乘上 $\binom{N_L}2$，选
+$$
+ c_L=\frac{N_L(N_L-1)v_d}{2V}
+$$
+即可使均值恰为 $b-a$。它除以（25.1）的系数等于 $N_L(N_L-1)/(\lambda^2 V^2)\to1$。固定点数与随机点数可用不同的有限样本校准，但这里的极限相同。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+记实际均值 $m_L$。首端位置任意时球体积不超过环面的 $s$，在 $[r,L-r]^d$ 内时完整等于 $s$。因此 $m_0(1-2r/L)^d\le m_L\le m_0$，得到 $0\le(m_0-m_L)/m_0\le 2dr/L$（$2r/L\le1$）。固定 $m_0$ 使 $r^d$ 与 $L^{-d}$ 同阶，即 $r$ 与 $L^{-1}$ 同阶，边界项上界是 $O(L^{-2})$。插边的 Stein 证明在立方体仍成立，只把新点联合分布改为有效点对上的均匀律；两个新邻域体积均不超过 $s$，故使用实际均值 $m_L$ 时 Poisson 总变差界是 $O(L^{-d})$。这些只是误差上界；$d>2$ 时前一个上界可以比后一个下降得更慢，不能随意在很细的有限窗比较中把实际均值换成环面均值。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+初始每点以 $e^{-t}$ 的概率独立留到时刻 $t$。在时刻 $s\in[0,t]$ 到达的 Poisson 新点以 $e^{-(t-s)}$ 的概率存活，经独立稀释和时间叠加得到与初始余点独立的 Poisson 图，强度为 $z\int_0^t e^{-(t-s)}\,ds\,dx=z(1-e^{-t})\,dx$。若初始就是强度 $z$ 的 Poisson，初始余点也是 Poisson，强度 $ze^{-t}$；叠加后仍为强度 $z$，与 (26.1) 中的权重 $z^{|\eta|}$ 对应。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+空图以总速率 $z|\Lambda|$ 变为单点图，单点图以速率一变空。平衡流给占用概率 $z|\Lambda|/(1+z|\Lambda|)$。从空图接受的点在窗口里均匀，寿命与位置无关，所以稳态条件于占用的位置仍均匀。这也可从 (26.1) 在单点上的权重恒为 $z$ 直接读出。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+参考 Poisson 在两窗上的限制相互独立，权重在无跨窗相互作用时分解成 $w_1(\eta\cap\Lambda_1)w_2(\eta\cap\Lambda_2)$，归一化也随之分解。动态图在每窗只读本窗状态，Poisson 提议及寿命独立；确定性初图在两窗没有随机依赖，所以两窗动态独立。若初图随机且两部分相关，仅有独立提议不保证从起点开始两窗独立。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+$p_t'=2(1-p_t)-p_t=2-3p_t$，$p_0=0$，故 $p_t=(2/3)(1-e^{-3t})$，亦是该情形的平均点数。无排斥从空图出发平均点数为 $2(1-e^{-t})$；限制只接受空窗中的新点在公共提议下保证点集包含于无排斥情形。两者的平稳均值分别为 $2/3$ 与 $2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+加点只能在原图为空时把 $F$ 从一变成零，平方差积分为 $z|\Lambda|$，故期望是 $z|\Lambda| e^{-z|\Lambda|}$。在空态，生成算子给 $LF(\varnothing)=-z|\Lambda|$；有点时虽然可能跳到空态，乘上的 $F$ 已经为零。第二条路也得到同一个值。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+禁区在窗口内部最多长 $2/5$，且能达到（如中心在 $1/2$），故 $q=(3/2)(2/5)=3/5$。式 (27.3) 给 $d_{\rm TV}\le(3+3/2)e^{-(2/5)t}$。令此界不超过 $0.05$，得到 $t\ge(5/2)\log90$，约为 $11.25$ 个单位寿命时间。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+积分对每个位置都是 $V$，故 $q=zV>1$；耦合的充分条件失效。点数的一阶方程给 $p_t-p_*=(p_0-p_*)e^{-(1+zV)t}$，其中 $p_*=zV/(1+zV)$。从确定单点 $x$ 起步，该点未死的概率为 $e^{-t}$；余下占用态的位置均匀，因为它由某次空窗接受产生且寿命独立于位置。将初始点未死的质量换为同量均匀位置，只改变至多 $e^{-t}$ 的全变差；此后只剩空、占用的质量差 $|p_t-p_*|$。故全变差至多 $e^{-t}+|1-p_*|e^{-(1+zV)t}$，仍指数趋零。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+影响因子是 $(1-e^{-\beta})\mathbf1\{\|x\|\le R\}$，所以 $q\le z(1-e^{-\beta})v_R$；接近窗口边界实际积分可能更小。$\beta=\log2$ 给因子 $1/2$，完全禁止给因子一，在相同几何下前者恰为后者的半个积分及半个 $q$。这比较的是充分界使用的影响量，不是说真实混合速度精确加倍。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+无排斥时两图接收全部共同提议，所以不再产生差异。初始各差异点只有独立的单位速率死亡时钟，期望活到时刻 $t$ 的个数为 $e^{-t}D(\eta_0,\zeta_0)$。由于 $q=0$，这是 (27.2) 的等号情形。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+从空图的全变差界是 $2e^{-(3/4)t}$，故 $t\ge(4/3)\log200$ 即可。平稳时间平均的方差界正比于 $1/T$，所以把观察时长 $T$ 加倍就将该界减半。前者控制一个时刻的分布偏离稳态，后者控制已在稳态下整段相关读数的平均波动；一次长等待和一段长观测解决不同问题。
+
+</div>
+
+
+## 第二十八章
+
+[返回本章](28_signed_nonlinear_hawkes_and_shared_poisson_clock.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 正核的输入非负，故 $\lambda=b+\int h(t-s)N(ds)$ 恰是线性的。平稳计数的期望测度为 $\bar\lambda\,dt$，积分期望于是得到 $\bar\lambda=b+m\bar\lambda$，即 $b/(1-m)$。有饱和时响应不再和输入的线性和相等，期望也不能从内部直接取出；如果上限 $M<b/(1-m)$，等式甚至被 $\bar\lambda\le M$ 直接排除。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 标签 $0<z\le2$ 的候选两份都接受，计数为 $\operatorname{Pois}(2T)$；标签 $2<z\le5$ 的候选仅第二份接受，计数为 $\operatorname{Pois}(3T)$。两个确定不交的区域中泊松计数独立。若强度随机且读取过去，当前的两个条带仍不重叠，故没有同时的共享与不一致计数，并有各自的可预测补偿（共享强度为 $\min(\lambda,\tilde\lambda)$，差异强度为 $|\lambda-\tilde\lambda|$）；整窗计数不保证是固定参数 Poisson 或相互独立，因为未来带高可由早段两种计数改变。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 写 $u_j(t)=\mathbb E N_{t\wedge\tau_j}$。对停住的计数取期望，给 $u_j(t)\le At+B\int_0^t u_j(s)ds$，因为仍在开始到停住之间的强度被 $A+B N_{s\wedge\tau_j}$ 控制。若 $B>0$，标量比较给 $u_j(t)\le A(e^{Bt}-1)/B$；若 $B=0$，直接得 $At$。在 $\tau_j\le t$ 时已完成 $j$ 个点，故 $\Pr(\tau_j\le t)\le u_j(t)/j\to0$，从而任意固定有限 $t$ 前不会爆炸。用整数 $t$ 的可数并集覆盖所有有限时间。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 由式 (28.4)，从第 4 轮之后所有相邻强度差的期望之和至多
+$$
+\sum_{k=4}^\infty e_k\le \frac{e_0m^4}{1-m}\le\frac{64}{1875}.
+$$
+三角不等式及 $L^1$ 极限给同一个 $\mathbb E|\lambda-\lambda^{(4)}|$ 上界。两份共用候选测度，所以五时间单位内不同点数期望最多 $5(64/1875)=64/375$；有任何不同的概率不大于此数。这个概率不是断言两份强度在每时每刻都靠得一样近。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 正、负片的面积分别为 $A,-A$，净值为零，但 $\int|h|=2A$，因 $L=1$，有 $m=2A$。当 $A\ge1/2$，只说明定理 28.2 的这一项充分条件不成立；既没有证明饱和响应下不稳定，也没有给出其他稳定机制的判断。若直接用净值，不是对核与历史绝对差的有效上界。
+
+</div>
+
+## 第二十九章
+
+[返回本章](29_nonlinear_hawkes_memory_resolvent_and_future_coupling.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 若 $k^{*j}(t)=\alpha^j e^{-\beta t}t^{j-1}/(j-1)!$，则与 $k$ 再卷积，指数因子在积分内乘成 $e^{-\beta t}$，剩下 $\alpha^{j+1}\int_0^t s^{j-1}ds/(j-1)!=\alpha^{j+1}t^j/j!$。由初项归纳即得。$\alpha=1/2,\beta=1$ 时 $\alpha/(\beta-\alpha)=1$，故所求概率至多 $e^{-T/2}$。这个概率界来自不一致点数的期望，不需要它们独立。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 对 $0<\kappa<\beta$，$m_w=\int_0^\infty\alpha e^{-(\beta-\kappa)u}du=\alpha/(\beta-\kappa)$。平稳历史误差为 $\bar\lambda\alpha e^{-\beta t}/\beta$，所以 $B_w=\bar\lambda\alpha/(\beta(\beta-\kappa))$。要 $m_w<1$，即 $0<\kappa<\beta-\alpha$，代式 (29.3) 就给任意这样 $\kappa$ 的指数时间表界。极限值 $\kappa=\beta-\alpha$ 时这一加权上界的分母为零，不能取端点。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** $m=c/v<1$。任取 $0<p<v-1$，$\int (1+u)^{p+1}k(u)du<\infty$；因此选择足够小的 $\varepsilon$ 后，$w=(1+\varepsilon t)^p$ 使 $m_w<1$。由式 (29.4) 换序，$B_w=\bar\lambda\int k(u)\int_0^u w(t)dt\,du$，里层积分的增长比 $w(u)$ 多一阶，至多常数乘 $(1+u)^{p+1}$。于是 $B_w$ 有限，而式 (29.3) 中 $1/w(T)=O(T^{-p})$。这里多一阶来自把整段平稳旧史的尾影响积分进来，不是核只要做 $p$ 阶加权传播就够。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 令 $A=\mathbf1_E$（过去事件）、$B=\mathbf1_F$（未来事件），$B'$ 是同一未来规则在独立过去副本上的值。$\mathbb P(E\cap F)-\mathbb P(E)\mathbb P(F)=\mathbb E[A(B-B')]$，因指示差恒不超过一，绝对值至多两张未来时间表不同的概率，再由式 (29.3) 受 $B_w/((1-m_w)w(T))$ 控制，其中 $B_w$ 用两份历史的误差（最多为式 (29.4) 对应值的两倍）。第二份过去独立使 $B'$ 不读取 $E$ 里已有的随机信息。共享零后的候选不破坏这一点，因为这些候选本来独立于两份过去，同时使两份未来有可能对齐。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 取 $w\equiv1$，式 (29.3) 给出 $\int_0^\infty d\le(\int b)/(1-m)<\infty$。由窄带计数，这正控制全部正时间内差异计数的期望；非负扩展整数变量若以正概率等于无穷，其期望便是无穷，故几乎必然只有有限多个点不同。另外 $\int_T^\infty d(t)dt\to0$，提供最终能对齐的概率结论，但普通可积函数的尾可以任意慢，不自动产生指数上界。为证指数衰减需要另验加权传播和历史项。
+
+</div>
+
+
+## 第三十章
+
+[返回本章](30_poisson_event_likelihood_and_binning_information.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+令 $F=\int_0^T f(t)\,dt$。给全窗总数，位置密度为 $f(t)/F$，与 $\theta$ 无关，所以总数充分。它为参数 $\theta F$ 的 Poisson 变量；得分是 $n/\theta-F$，方差为 $\theta F/\theta^2=F/\theta$。用完整记录核对，$s_\theta(t)=1/\theta$ 在整个窗恒定，式（30.3）给相同结果且位置损失为零。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+设 $c=e^\alpha$。完整信息用 $s=(1,t)^{\mathsf T}$ 积分，总数信息用格内平均 $(1,1/2)^{\mathsf T}$，分别为
+$$
+ c\begin{pmatrix}1&1/2\\1/2&1/3\end{pmatrix},
+ \qquad
+ c\begin{pmatrix}1&1/2\\1/2&1/4\end{pmatrix}.
+$$
+截距未知时，要从斜率得分中除去对截距得分的正交投影，所得方差为 $I_{\beta\beta}-I_{\beta\alpha}^2/I_{\alpha\alpha}$。完整记录给 $c/12$，而总数给零。后者两个得分恰为比例 $1:1/2$，一次样本总数的均值方向并无另一个线性独立变化。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+两个强度全窗积分都为一，所以总数同为 $\operatorname{Pois}(1)$，相对熵为零。完整记录中 $\int(\lambda-\nu)=0$，故
+$$
+ D(P_\lambda\|P_\nu)
+  =\tfrac12\left[(1+\delta)\log\frac{1+\delta}{1-\delta}
+             +(1-\delta)\log\frac{1-\delta}{1+\delta}\right]
+  =\delta\log\frac{1+\delta}{1-\delta}>0 .
+$$
+全窗平均数相等时，损失在本例完全来自（30.4）的格内位置分布。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+$s_\theta(t)=1+2\theta t/(1+\theta^2t)$，在 $\theta=0$ 时恒为一，故信息损失为零，完整与格计数的信息都为一。但位置密度为 $(1+\theta^2t)/(1+\theta^2/2)$，当 $\theta\ne0$ 时随时间变化，而在 $\theta=0$ 时是均匀的。给定总数为一就能看到条件位置律改变，按命题 30.1 总数不充分。这个反例并非因为零点信息本来就是零。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+写 $u=\Lambda(A)$、$v=\Lambda(B)$、$s_A=\bar s_A$、$s_B=\bar s_B$。旧格平均为 $(u s_A+v s_B)/(u+v)$，格计数信息的差即
+$$
+ u s_As_A^{\mathsf T}+v s_Bs_B^{\mathsf T}
+ -\frac{(u s_A+v s_B)(u s_A+v s_B)^{\mathsf T}}{u+v}
+ =\frac{uv}{u+v}(s_A-s_B)(s_A-s_B)^{\mathsf T}.
+$$
+所以秩至多一，当且仅当两新格的平均得分不同才有秩一。即使在旧格内某些时刻的得分不同，如果 A、B 的平均恰相同，这一次拆分仍不增加信息。
+
+</div>
+
+## 第三十一章
+
+[返回本章](31_poisson_high_resolution_optimal_time_bins.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+零参数时 $\lambda=1$、$s(t)=t$。每格条件位置均匀，$s$ 方差是长度平方除以十二，所以总损失精确为 $\sum_J h_J^3/12$。两格在 $0.3$ 分开的损失是 $(0.3^3+0.7^3)/12=37/1200$，中点切割则是 $1/48$，更小。对任意 $m$，固定 $\sum h_J=1$，由三次函数严格凸性，$\sum h_J^3\ge1/m^2$，仅在等长时取等，因此均匀网格是有限 $m$ 下的精确最优。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+$g_*(t)=e^t/(e-1)$，其积分到 $t_j$ 为 $(e^{t_j}-1)/(e-1)=j/m$，即 $t_j=\log[1+(e-1)j/m]$。由（31.4），最优 $m^2$ 损失限为 $(e-1)^3/12$。均匀格取 $g=1$，限为 $\int_0^1 e^{3t}\,dt/12=(e^3-1)/36$。$e^t$ 不是常数，故 Hölder 等号条件排除均匀格达到同一系数。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$s(t)=t^2$，故 $a(t)=4t^2$。理想密度归一后为 $(5/3)t^{2/3}$，在零点为零，不满足定理对固定设计密度的严格正下界。以 $g_\eta(t)=(4^{1/3}t^{2/3}+\eta)/\int_0^1(4^{1/3}u^{2/3}+\eta)\,du$，每个固定 $\eta>0$ 都可用（31.3），再令 $\eta\downarrow0$。下确界是 $\bigl[4^{1/3}(3/5)\bigr]^3/12=9/125$。交换次序可能引入随 $m$ 变坏的最小密度，不能只凭固定密度的高分辨率证明声称误差仍统一。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+截距得分坐标恒为一，故完整与分格的截距信息同为 $\int\lambda$；交叉信息，对完整是 $\int t\lambda(t)\,dt$，对分格是 $\sum_J\Lambda(J)\bar t_J$，两者相等。两种观察下的斜率有效信息都是斜率信息 $I_{\beta\beta}$ 减去 $I_{\beta\alpha}^2/I_{\alpha\alpha}$，这个投影扣项相同，故两者的差恰等于直接看斜率的格内协方差损失。未知截距影响可达到的绝对信息，但没有另加格内损失。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+零点 $\lambda=1$，$s(t)=(t,t^2)^{\mathsf T}$。取（31.3）的迹得权重 $\|s'(t)\|^2=1+4t^2$，故最优正密度与 $(1+4t^2)^{1/3}$ 成比例。只看第一个坐标时，权重恒为一，最优正密度是均匀的。两种权重都处处为正，Hölder 的取等密度在归一化后都是唯一的；因非恒定密度不等于均匀密度，不能用同一正连续密度同时达到两项下确界。方向选择在这里真正影响网格，而不是一种无关的描述方式。
+
+</div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+由位移强度公式（32.2），终点 $b$ 强度为 $2(1/2)+3(1/3)=2$，其计数服从均值二的 Poisson 分布。由（32.4），起点 $x_1$ 与终点 $b$ 的计数协方差等于配对强度 $2(1/2)=1$；因为只有从 $x_1$ 转移至 $b$ 的共同点对同时贡献两个计数。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+两窗方差分别为三、四，协方差为二，故相关系数为 $2/\sqrt{12}=1/\sqrt3$。命题 32.3 给联合空窗概率为 $\exp(-3-4+2)=e^{-5}$，大于各边缘空窗概率的乘积 $e^{-7}$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+由（32.5），条件终点计数是独立 $\operatorname{Bin}(3,2/3)$ 与 $\operatorname{Pois}(4-2)$ 的和。条件均值为 $3(2/3)+2=4$，条件方差为 $3(2/3)(1/3)+2=8/3$。其方差小于无条件泊松方差四，因为部分共享的起点计数已固定。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+终点计数是两个独立 Bernoulli 变量之和。计数为零、一、二的概率分别是 $(3/4)(1/2)=3/8$、$(1/4)(1/2)+(3/4)(1/2)=1/2$、$(1/4)(1/2)=1/8$。均值 $3/4$，方差 $ (1/4)(3/4)+(1/2)(1/2)=7/16$。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+这里 $Pg(x)=\mu(g)/\Lambda=0$，故（32.4）给跨图协方差为零。两张整图却有同一个随机总数 $N$；若二者独立，两个总数应独立，但协方差 $\operatorname{Var}N=\Lambda>0$ 与此矛盾。特定零均值统计量无相关不意味着所依赖的完整随机对象独立。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+每个时刻的总数都是初始 $N$，故无条件协方差 $\operatorname{Cov}(N,N)=\operatorname{Var}N=\Lambda$。条件于 $N=n$，两个总数都固定为 $n$，协方差为零；这也由（33.2）中的 $n(1-1)=0$ 得到。区别来自是否把随机的全局守恒量视为已知。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$\sin(3x)$ 的均值零、平方均值 $1/2$，对应非零波数的平方为九。由（33.4），对滞后 $u\ge0$，两时协方差为 $6(1/2)e^{-2\cdot9 u}=3e^{-18u}$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$f$ 的零模式能量为一，$\cos x$ 两个非零模式的总能量为 $1/2$。由（33.5），
+
+$$
+ \operatorname{Var}(Y_T)
+ =4+\frac{4(T-1+e^{-T})}{T^2}.
+$$
+
+由定理 33.5，$Y_T\to N$（在 $L^2$ 中），所以随机总数方差四在极限仍在。减去 $N$ 后，平方误差的期望是非零模式的方差项，乘 $T$ 后趋于四，也可用（33.6）计算为 $2\cdot4\cdot(1/2)/1=4$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+对任意 $u\ge0$，$P_u g=e^{-Du}\cos x$，而均匀测度下 $\int\sin x\cos x\,d\pi=0$。故（33.1）给所求协方差为零。但整张点图的总数仍完全相同、具有正方差 $\Lambda$，两张图不独立。这里零协方差来自特定空间模式的正交性。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+由于 $\pi(f)=0$，零模式不出现。对 $a>0$，由 $e^{-aT}\le1$ 得 $J_T(a)\le2/(aT)$，而非零波数满足 $D|k|^2\ge D$，因此（33.5）给
+
+$$
+ \operatorname{Var}(Y_T)\le \frac{2\Lambda}{DT}\sum_{k\ne0}|\widehat f_k|^2
+ =\frac{2\Lambda}{DT}\|f\|_{L^2(\pi)}^2.
+$$
+
+对一般平方可积 $f$，先取有界的零均值截断逼近，方差界表明时间平均对 $L^2(\pi)$ 是连续映射；故可在 $L^2$ 极限下定义并保持相同界。
+
+</div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+二维球的体积为 $\pi r^2$，单位强度下单点归属概率由（34.1）为 $e^{-\pi r^2}$。用极坐标积分算面积期望：
+
+$$
+ \mathbb E^0V=2\pi\int_0^\infty r e^{-\pi r^2}\,dr
+ =\int_0^\infty e^{-u}\,du=1.
+$$
+
+其中换元 $u=\pi r^2$。单位强度每单位面积的平均生成点数为一；上式精确核对典型生成点胞的平均面积为一。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+由（34.2）和（34.5）的二阶情形，$\operatorname{Var}^0(V)=\mathbb E^0V^2-(1/\lambda)^2\le 2/\lambda^2-1/\lambda^2=1/\lambda^2$。空间位置放大 $\lambda^{1/d}$ 后强度变为一、体积放大 $\lambda$ 倍，由命题 34.3 得 $\lambda V_\lambda$ 与单位强度典型体积同分布，故强度不再影响该尺度化变量的分布。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+第一对点的空球是 $(0,3/2)$ 和 $(-1,0)$，并集长度 $5/2$，所以两者同属零点生成胞的概率为 $e^{-2(5/2)}=e^{-5}$。第二对点位于同侧，对应区间 $(0,3/2)$ 与 $(0,1)$ 嵌套，并集长度 $3/2$，故联合概率为 $e^{-3}$。嵌套事件与分属两半轴的独立空区间事件不同。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+取 $x=4$，式（34.7）给 $P^0(\lambda V\ge4)\le4e^{-3}$，约为 $0.1991$。仅用平均体积 $\mathbb EV=1/\lambda$ 的 Markov 不等式，界为 $(1/\lambda)/(4/\lambda)=1/4$。在此阈值上，指数矩界更小。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+$V=(L+R)/2$，其中独立指数变量 $L,R$ 有 $\mathbb EL^j=j!/\lambda^j$。展开立方并按独立性取矩：
+
+$$
+ \mathbb E^0V^3=\frac{6+3\cdot2+3\cdot2+6}{8\lambda^3}
+ =\frac3{\lambda^3}.
+$$
+
+通用界（34.5）取 $k=3$ 为 $6/\lambda^3$，一维真实值是其一半。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+由（35.5），典型胞 $V\sim\operatorname{Gamma}(2,4)$，零胞 $W\sim\operatorname{Gamma}(3,4)$，后一参数为速率。典型胞均值 $2/4=1/2$、方差 $2/16=1/8$；零胞均值 $3/4$、方差 $3/16$。零胞平均尺寸为典型胞的 $3/2$ 倍。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+由（35.1），$\mathbb EW=\lambda\mathbb E^0V^2$，且 $\mathbb E^0V=1/\lambda$。因此
+
+$$
+ \mathbb EW-\mathbb E^0V
+ =\lambda[\mathbb E^0V^2-(\mathbb E^0V)^2]
+ =\lambda\operatorname{Var}^0(V).
+$$
+
+若 $\sqrt{\operatorname{Var}^0(V)}/\mathbb E^0V=c$，则方差为 $c^2/\lambda^2$，从而 $\mathbb EW=(1+c^2)/\lambda$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+条件在最近点位于右边的事件 $D_+<D_-$ 上，最小距离 $D=D_+$ 仍为速率 $2\lambda$ 的指数变量。设 $E=D_--D_+$，则
+
+$$
+ P(E>r|D=d,D_+<D_-)=e^{-\lambda r},\qquad r\ge0,
+$$
+
+由左侧独立指数变量在已超过 $d$ 条件下的无记忆性得到。右侧表达式不依赖 $d$，故 $E$ 与 $D$ 独立，$E$ 为速率 $\lambda$ 的指数变量。左侧最近点距离本身为 $D+E$，与最近距离 $D$ 并不独立。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+速率二的形状三 Gamma 尾在 $x=1$ 时为 $e^{-2}(1+2+2^2/2)=5e^{-2}$；形状二 Gamma 尾为 $e^{-2}(1+2)=3e^{-2}$。两式可分别通过积分密度 $(2^3/2)x^2e^{-2x}$ 和 $4xe^{-2x}$，逐次分部积分得到。于是零胞的长度超过一的概率严格更高。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+相对位置 $U$ 在 $[0,1]$ 均匀且独立于 $W$，故 $D_L=UW,D_R=(1-U)W$。由（35.5），$\mathbb EW=3/(2\lambda)$、$\mathbb EW^2=3/\lambda^2$。又 $\mathbb EU=1/2$、$\mathbb E[U(1-U)]=\int_0^1u(1-u)\,du=1/6$，所以
+
+$$
+ \mathbb ED_L=\frac3{4\lambda},\qquad
+ \mathbb E(D_LD_R)=\frac1{2\lambda^2}.
+$$
+
+</div>

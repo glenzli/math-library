@@ -1023,3 +1023,396 @@ $$
 **习题 17.5 解。** 瞬时谱 $S(q)=\Theta/(AB|q|^4)$。在给定曝光处若 $r\tau\gg1$，再乘的时间因子等价于 $2/(r\tau)$。局部回复的 $r=\mu_0 B|q|^4$，故已曝光谱按 $|q|^{-8}$；守恒迁移的 $r=\mu_0 B|q|^6$，故按 $|q|^{-10}$。两种情况静态能量相同，但已曝光斜率相差两个幂次，这部分来自迁移率，所以未知时间响应时不能把已曝光谱的高频幂直接当成刚度的幂。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**习题 18.1 解。** 新球半径为 $R_\varepsilon=R(1+\varepsilon c)>0$。两主曲率为 $1/R_\varepsilon$，面积为 $4\pi R_\varepsilon^2$，故
+$$
+E=\frac{\kappa}{2}\frac4{R_\varepsilon^2}\,4\pi R_\varepsilon^2
+=8\pi\kappa .
+$$
+另一方面面积差精确为 $8\pi R^2 c\varepsilon+4\pi R^2c^2\varepsilon^2$。若自由改变半径但要支付 $\sigma A$，这项差通常非零；若体积固定则纯半径变化根本不是可行变形。这三种“没有代价”“有代价”“不允许”说的是不同模型。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**习题 18.2 解。** 单位球上 $\nabla u=a-(a\cdot n)n$。沿单位切向 $v$ 在环境空间求导，得到 $-(a\cdot v)n-u v$；再投影到切空间，法向项消失，所以 $\nabla_v\nabla u=-u v$，即 $\nabla^2u=-ug$。它的无迹部分为零，由 (18.2) 得 $\mathring S_\varepsilon=O(\varepsilon^2)$。代入 (18.1) 的平方，超额为 $O(\varepsilon^4)$，并不声称一定恰好四阶。整体平移速度为常向量 $Ra$，在半径 $R$ 的原球上的法向速度是 $R(a\cdot n)$，与径向变形的速度相同；平移的切向部分只改参数。实际平移路径与该径向图从二阶开始可不同。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**习题 18.3 解。** 对轴对称函数令 $z=n_3$，球面积分为 $2\pi\int_{-1}^1 dz$。因此
+$$
+\int_{S^2}P_2^2\,d\omega=\frac{2\pi}{4}\int_{-1}^1(9z^4-6z^2+1)\,dz=\frac{4\pi}5 .
+$$
+轴对称 Laplacian 为 $\frac{d}{dz}[(1-z^2)\frac{d}{dz}]$，代 $P_2' =3z$ 得 $\Delta P_2=3-9z^2=-6P_2$，故它全在 $\ell=2$ 模空间。式 (18.3) 的二次系数为 $\kappa(6)(6-2)(4\pi/5)/2=48\pi\kappa/5$。若误把 $P_2$ 视为单位归一，将漏掉 $4\pi/5$。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**习题 18.4 解。** 两项分别有 $\lambda_2=6,\lambda_3=12$。它们在 $L^2$ 中正交，$\Delta$ 也使各项仍在各自空间，所以二次式没有 $ab$ 交叉项。二次系数为
+$$
+\frac\kappa2(24a^2+120b^2)=12\kappa a^2+60\kappa b^2.
+$$
+固定 $a^2+b^2=1$ 时此式等于 $12\kappa+48\kappa b^2$，最小在 $b=0,a=\pm1$；固定此两种方向的强度总和时，较短波的 $\ell=3$ 模更贵。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**习题 18.5 解。** 对 $\ell\ge2$，$\lambda_\ell\ge6$，于是 $\lambda_\ell-2\ge(2/3)\lambda_\ell$，且恰在 $\ell=2$ 取等。逐模代入二次系数，得
+$$
+\frac{\kappa}{2}\sum_{\ell,m}\lambda_\ell(\lambda_\ell-2)|u_{\ell m}|^2
+\ge\frac{\kappa}{3}\sum_{\ell,m}\lambda_\ell^2 |u_{\ell m}|^2
+=\frac{\kappa}{3}\|\Delta u\|_2^2 .
+$$
+任一非零的纯 $\ell=2$ 模使该界取等，故常数不能增大。排除 $\ell=1$ 很关键，否则该方向的左侧为零而 Laplacian 范数正。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**习题 19.1 解。** 归一化给 $\overline{u^2}=a^2/(4\pi)$。由 (19.1) 的立方平均，
+$$
+s_\varepsilon=1-\frac{a^2}{4\pi}\varepsilon^2+O(\varepsilon^3).
+$$
+用 $\lambda_2=6$，面积差为 $\tfrac12R^2(6-2)a^2\varepsilon^2+O(\varepsilon^3)=2R^2a^2\varepsilon^2+O(\varepsilon^3)$。张力部分的能量差因此是 $2\sigma R^2a^2\varepsilon^2+O(\varepsilon^3)$。若忘记体积缩放，面积公式的 $-\int u^2$ 会变成 $+\int u^2$，恰在这里多出 $2R^2a^2\varepsilon^2$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**习题 19.2 解。** 对 $\ell\ge2$，$\lambda_\ell-2$ 为正且 $\lambda_\ell$ 随 $\ell$ 递增，所以所有 $Q_\ell>0$ 等价于最小的括号 $6\kappa+\sigma R^2>0$。在等号处，$\ell=2$ 的 $2\ell+1=5$ 个实模同时系数为零，而 $\ell\ge3$ 的系数仍为正。负一点时 $\ell=2$ 已有负二次方向；恰在零处沿这些方向的下一笔能量来自高阶变形与约束项，二次理论没有给它的符号，因此不能据此决定非线性稳定性。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**习题 19.3 解。** 零张力给 $Q_2=24\kappa,\ Q_3=120\kappa$，故一个 $\ell=2$ 系数的方差相对于一个 $\ell=3$ 系数为 $5$ 倍。全阶贡献还要数实模的个数；两者分别有五和七个正交坐标，故比值改为 $5\cdot5/7=25/7$。同一个波数阶有多个互相独立的方向，因此“每个方向的方差”和“整阶的总均方”并不相同。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**习题 19.4 解。** 写 $H_n=\sum_{j=1}^n j^{-1}$。由逐项分解 $(2\ell+1)/(\ell(\ell+1))=1/\ell+1/(\ell+1)$，
+$$
+\mathbb E\,\Delta A^{(2)}
+=\frac{k_{\mathrm B}TR^2}{2\kappa}
+ \left(H_L+H_{L+1}-\frac52\right).
+$$
+括号中减去的是 $H_1+H_2=1+3/2$。两个调和数各有 $\log L$ 的首项，故总对数系数是 $k_{\mathrm B}TR^2/\kappa$，与通式一致。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**习题 19.5 解。** 令 $S_\ell(n)=\sum_{m=-\ell}^{\ell}Y_{\ell m}(n)^2$。给单位球作任一旋转，把这套基中的函数逐个与该旋转复合，得到同空间的另一套正交归一基；两个基的点值向量经正交矩阵相连，故平方和不变。旋转可把任意方向送到任意另一方向，所以 $S_\ell$ 是常数。积分后是 $2\ell+1$，又球面积为 $4\pi$，从而 $S_\ell=(2\ell+1)/(4\pi)$。独立零均值模相加时没有交叉方差，故
+$$
+\operatorname{Var}\left(\sum_{\ell=2}^L\sum_m w_{\ell m}Y_{\ell m}(n)\right)
+=\frac{k_{\mathrm B}T}{4\pi}\sum_{\ell=2}^L\frac{2\ell+1}{Q_\ell},
+$$
+恰等于球面平均并与 $n$ 无关。若按实际有量纲径向高度来报，则还需乘 $R^2$。
+
+</div>
+
+## 第二十章
+
+[返回第二十章](20_planar_diffusive_growth_and_capillary_cutoffs.md#习题)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** 半空间速率为 $\sigma(q)=2q(3-q^2)$，故非零不稳定带为 $0<q<\sqrt3$，在截止波数恰为零。求导得 $\sigma'(q)=6-6q^2$，它在 $q=1$ 的两侧由正转负，所以最大增长率为 $\sigma(1)=4$。此处默认横向波数连续可选，周期约束下未必有 $q=1$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 新的平界面在 $h$，还是 $c(h)=c_*$，上端 $c(H)=c_*+GH$。调和解在一维必为直线，斜率为 $GH/(H-h)$，所以相对于以 $DG/\rho_*$ 移动的参考平面有
+$$
+\dot h=\frac D{\rho_*}\left(\frac{GH}{H-h}-G\right)
+      =\frac{DGh}{\rho_*(H-h)}.
+$$
+零点附近为 $DGh/(\rho_*H)+O(h^2)$，正是 $\sigma_H(0)$。这个均匀模式之所以可以变化，是因为外库和参考平面保持间距，而不是实际平界面始终和外库保持同一个间距。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 背景斜率定为 $G$ 后，外端扰动满足 $\widehat w'(H)=0$。对于正波数，
+$$
+\widehat w(z)=\widehat w(0)\frac{\cosh(q(H-z))}{\cosh(qH)},\qquad
+\widehat w'(0)=-q\tanh(qH)\widehat w(0).
+$$
+增长率因此是 $(D/\rho_*)q\tanh(qH)(G-\Gamma q^2)$。$q=0$ 的延拓是常数，斜率扰动为零，均匀移位保持不变；$q\downarrow0$ 时若 $G\ne0$，首项为 $(D/\rho_*)GHq^2$，若 $G=0$ 则首项为 $-(D/\rho_*)\Gamma Hq^4$。固定浓度库的非零常数阶长波驱动不能搬到固定通量库来。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 表示为 $e^{\mathrm inx}$ 时 $q=|n|$。$0<|n|<\sqrt5$ 给 $n=\pm1,\pm2$，对应增长率分别为 $4,2$，因此周期盒内最快是 $q=1$。连续模型的最优点为 $\sqrt{5/3}$，介于一和二；它无须也不能被当成这个盒的可用 Fourier 模式。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 用 $\cosh x=1+x^2/2+x^4/24+O(x^6)$ 与 $\sinh x/x=1+x^2/6+x^4/120+O(x^6)$ 相除，得 $x\coth x=1+x^2/3-x^4/45+O(x^6)$。于是
+$$
+F(x)=(3-x^2)x\coth x=3-\frac25x^4+O(x^6).
+$$
+二次项抵消，但由正文的单调性，任何正 $x$ 仍严格低于零点；此时的降低是四次起步，与 $\alpha<3$ 时严格负的二次项不同。
+
+</div>
+
+## 第二十一章
+
+[返回第二十一章](21_two_sided_diffusion_and_interface_kinetics.md#习题)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 通量差式给参考速度 $V_0=2\cdot3-1\cdot(-1)=7$。同厚度使两侧的延拓系数同为 $n(q)$，所以 $\sigma(q)=n(q)(5-3q^2)/(1+3\beta n(q))$。不稳定带为 $0<q<\sqrt{5/3}$，任意非负 $\beta$ 的分母都为正，只改变速率不会改变阈值。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** 令 $D_s=D_++D_-$，半空间的非零波数有 $L(q)=D_s q$，故
+$$
+\sigma(q)=-\frac{\Gamma D_s q^3}{\rho_*+\beta D_s q}.
+$$
+若 $\beta>0$，交叉波数为 $q_\times=\rho_*/(\beta D_s)$。当 $q\ll q_\times$，常数项主导，$\sigma(q)\sim-\Gamma D_s q^3/\rho_*$；当 $q\gg q_\times$，线性项主导，$\sigma(q)\sim-\Gamma q^2/\beta$。没有 $\beta$ 时便没有这种交叉。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 两层取相同扩散系数 $D$ 和厚度 $H$，取任意 $g>0$。第一组 $G_+=G_-=g$；第二组 $G_+=G_-=-g$。两组平面速度同为零，而第一组的增长率符号同于 $g-\Gamma q^2$，故足够小的正波数不稳定。第二组符号同于 $-g-\Gamma q^2$，对每个正波数都负。若横向方向限定为固定周期，第一组还须取 $g$ 足够大，保证至少一个正波数落在不稳定带内。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 令 $\sigma_n=-\Gamma n^2/(\rho_*/L(n)+\beta)$。两个有符号 Fourier 模式同速，因此 $h(x,t)=Ae^{\sigma_nt}\cos(nx)$，且
+$$
+\mathcal E(t)=\frac{\pi\Gamma n^2 A^2}{2}e^{2\sigma_nt},\qquad
+\frac{d\mathcal E}{dt}=\pi\Gamma n^2 A^2\sigma_n e^{2\sigma_nt}.
+$$
+用 $\int_0^{2\pi}|\partial_th|^2\,dx=\pi A^2\sigma_n^2e^{2\sigma_nt}$ 合并两个 Fourier 模式，则 (21.4) 右边是 $-(\rho_*/L(n)+\beta)\pi A^2\sigma_n^2e^{2\sigma_nt}$，由 $\sigma_n$ 定义与左边正好相等。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 零波数时两侧权重依次为 $1,1/2$，所以背景分子为 $1-3/4=1/4$，$L(0)=3/2$，故 $\sigma(0)=(1/4)/(1+3/2)=1/10>0$。短波时两侧权重均趋近 $q$，此时的有效背景梯度 $\bigl[D_+n_+G_++D_-n_-G_-\bigr]/L(q)$ 趋于 $(1-3/2)/2=-1/4$；曲率项还会额外稳定短波。普通平均只在这里的短波极限才是背景答案，给长波却连符号都算错。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 协方差为 $4I_3/3$，平方长度均值四、四阶径向矩 $(5\cdot16-8)/3=24$，平方长度方差 $24-4^2=8$。均方根长度为二，但由 Cauchy–Schwarz $\mathbb E S_4\le\sqrt{\mathbb E S_4^2}=2$，等号仅当 $S_4$ 几乎处处为常数。其平方长度方差八非零，故长度非恒定，严格不等；均方根不是平均长度。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 由 (22.5)，
+$$
+ \mathbb E S_2=\int_0^{2\ell}\frac{s^2}{2\ell^2}ds=\frac{4\ell}3,\qquad
+ \mathbb E S_2^2=\int_0^{2\ell}\frac{s^3}{2\ell^2}ds=2\ell^2.
+$$
+$\Pr(S_2\ge\ell)=1-\ell^2/(4\ell^2)=3/4$。平方长度均值与一般公式完全一致。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 第一段密度积分为 $\int_0^\ell r^2/(2\ell^3)dr=1/6$。平方长度均值分段积分：
+$$
+ \int_0^\ell\frac{r^4}{2\ell^3}dr
+  +\int_\ell^{3\ell}\frac{r^3(3\ell-r)}{4\ell^3}dr
+   =\frac{\ell^2}{10}+\frac{29\ell^2}{10}=3\ell^2 .
+$$
+这与直接向量矩计算 (22.3) 相符。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 令 $W_N=S_N^2/(N\ell^2)$，则 $\mathbb EW_N=1$、$\mathbb E W_N^2=(5N^2-2N)/(3N^2)=5/3-2/(3N)$。极限向量有三个独立均值零、方差 $1/3$ 的 Gaussian 分量，每个平方均值 $1/3$、第四矩 $3(1/3)^2=1/3$。故长度平方均值一、二阶矩为 $3(1/3)+2\binom32(1/3)^2=5/3$。有限 $N$ 精确矩的极限与这两数一致；这里由独立计算矩得出，而非误用弱收敛自动推出任意高阶矩收敛。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 投影均匀于 $[-1,1]$，故第四矩为 $\frac12\int_{-1}^1t^4dt=1/5$，二阶矩 $1/3$、奇次矩为零。令对应坐标为 $V=\ell\sum_{i=1}^N T_i$，展开四次方：只有一个指标出现四次、或两个指标各出现两次的项有非零期望，因此
+$$
+ \mathbb E V^4=\ell^4\left(\frac N5+6\binom N2\frac19\right)
+   =\ell^4\left(\frac N5+\frac{N(N-1)}3\right).
+$$
+方差为 $N\ell^2/3$，所以归一化第四矩为此式除以 $(N\ell^2/3)^2$，即 $3-6/(5N)\to3$。与标准 Gaussian 的第四矩吻合。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 用 $\log(1+y)=y-y^2/2+O(y^3)$，得 $G(x)=x^2/6+(1/120-1/72)x^4+O(x^6)=x^2/6-x^4/180+O(x^6)$。解析微分得 $m=x/3-x^3/45+O(x^5)$。设逆函数 $x=3m+c m^3+O(m^5)$，代回得三次系数 $c/3-27/45=0$，故 $c=9/5$。由 $I'(m)=x(m)$ 和 $I(0)=0$ 积分得 $I(m)=3m^2/2+9m^4/20+O(m^6)$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** $m=\coth1-1$，纵方差 $v=1-\sinh^{-2}1$，两横方差各 $m=\coth1-1$；三方向方差之和为 $v+2m=2\coth1-1-\sinh^{-2}1$。由 $\coth^2 1=1+\sinh^{-2}1$，$1-m^2=1-(\coth1-1)^2=2\coth1-\coth^2 1$，恰等于之前所得的值。也可由单位方向 $\|U\|^2=1$、均值 $me$ 的方差迹直接核对。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** $x=\beta F\ell=1$。令 $m_1=\coth1-1$、$v_1=1-\sinh^{-2}1$。由 (23.5) 和 (23.8)，平均纵向投影为 $N\ell m_1=10m_1$，纵方差 $N\ell^2 v_1=20v_1$，任一横坐标方差 $N\ell^2 m_1=20m_1$；均值对力的导数为 $\beta N\ell^2v_1=20v_1$。这些量是同一个恒定偏置系综的数学统计值，均值与涨落使用同一无量纲参数。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** $1-m=1/x-2/(e^{2x}-1)$。当 $m\uparrow1$，由严格单调对应知 $x\to\infty$，乘 $x$ 得 $x(1-m)=1-2x/(e^{2x}-1)\to1$，即逆函数所求渐近。又 $I=x(m-1)+\log(2x)-\log(1-e^{-2x})$，第一项趋 $-1$、末项趋零，而 $\log(2x)=\log(2/(1-m))+o(1)$，故 $I=\log(2/(1-m))-1+o(1)$。低力时逆力近似 $3m$ 是有限斜率的线性函数，接近 $m=1$ 则趋无穷，故不能在这一边界区继续使用低力近似。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** $G$ 偶，令 $x$ 换成 $-x$ 可得 $\sup_x(-xm-G(x))=\sup_x(xm-G(x))$，故 $I(-m)=I(m)$。对 $m>0$，其逆参数 $x(m)>0$，由 $I'(m)=x(m)$ 知严格增加。原无偏置投影平均的两种相反值 $m,-m$ 在 (23.11) 下指数代价均为 $I(m)$，没有偏向某个方向。零伸长时最优 $x(0)=0$，$G(0)=0$，故 $I(0)=0$；原均值就是零，落在固定小零中心窗口的概率趋一，符合零指数代价。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1 解。** 令 $k_1=2\pi/L$，则 $v=\cos(k_1x)$ 具有零平均，积分半角公式得 $\|v\|_2^2=L/2$。解 $-p_v''=v$ 的零平均函数为 $p_v=v/k_1^2$。因此
+$$
+ \|v\|_{-1}^2=\int_0^L p_v v\,dx=\frac{L}{2k_1^2}.
+$$
+故 $\|v\|_2^2=k_1^2\|v\|_{-1}^2$，最小非零波数模式正好达到所用 Fourier 不等式的等号。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2 解。** 利用 $\cos^3 x=(3\cos x+\cos3x)/4$，向 $V_1$ 正交投影后去掉第三次谐波，得到 $P_1(u^3)=(3a^3/4)\cos x$。又 $u_{xx}=-a\cos x$，所以
+$$
+ \dot a=M\left[(\varepsilon^{-1}-\varepsilon)a
+          -\frac{3a^3}{4\varepsilon}\right].
+$$
+令右边为零，当 $0<\varepsilon<1$ 时，除 $a=0$ 外还有
+$$
+ a=\pm\sqrt{\frac43(1-\varepsilon^2)} .
+$$
+这两个非零振幅是该余弦有限模式空间中的驻点；并不意味着它们也是未截断双阱相场方程的精确驻剖面，因为完整立方项还产生第三次谐波。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3 解。** 若 $u(t)$ 有正周期 $T$，则 $u(T)=u(0)$、能量也相等。由 (24.3) 在一个周期积分，
+$$
+ 0=E_\varepsilon(u(T))-E_\varepsilon(u(0))
+ =-\frac1M\int_0^T\|\dot u(t)\|_{-1}^2dt .
+$$
+被积函数非负且连续，所以速度范数在整个区间均为零。由内积正定性 $\dot u(t)=0$，故 $u$ 恒定于某驻点；后续周期重复也没有任何运动。因此不存在非恒定周期轨道。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4 解。** $k_1=2\pi/L=2$。当 $\varepsilon=1$ 时，$\varepsilon^2k_1^2=4>1$，所以短盒强凸条件成立，并有
+$$
+ \kappa=k_1^2(\varepsilon k_1^2-\varepsilon^{-1})=4(4-1)=12.
+$$
+由于 $M=2$，(24.5) 给全局收缩界
+$$
+ \|u(t)-m\|_{-1}\le e^{-24t}\|u(0)-m\|_{-1}.
+$$
+这对任意有限模式、任意给定可行平均值的初态均成立。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5 解。** 令 $h(t)$ 为一系列互不相交的三角形尖峰之和：第 $n$ 个尖峰中心位于整数 $n\ge1$，高度一、半宽 $2^{-n-2}$，中间线性升降，尖峰之外取零。它连续且非负，每个尖峰的面积等于半宽，所以总积分为
+$$
+ \int_0^\infty h(t)dt=\sum_{n=1}^\infty 2^{-n-2}=\frac14<\infty .
+$$
+但 $h(n)=1$ 对每个 $n$ 成立，故不趋零。这些尖峰变得越来越窄，函数不是在整个半轴上一致连续。命题24.2 的 $h(t)=\|\dot u(t)\|_{-1}^2$ 由于有限维轨道有界、向量场及其导数有界而具有一致连续性；因此每次达到固定正高度时，必在一个统一长度区间保持一定正高度，不能像该反例一样把峰宽缩到零。结合可积性才可推出趋零。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1 解。** 由 $P_1(b^3\cos^3x)=(3b^3/4)\cos x$，且 $\partial_{xx}\cos x=-\cos x$，(25.1) 化为
+$$
+ \frac{b-a}{h}=-M\left[\varepsilon b+
+             \varepsilon^{-1}(3b^3/4-a)\right].
+$$
+整理为
+$$
+ (1+hM\varepsilon)b+\frac{3hM}{4\varepsilon}b^3
+ =(1+hM/\varepsilon)a .
+$$
+左侧对 $b$ 的导数恒为 $1+hM\varepsilon+9hMb^2/(4\varepsilon)>0$，且在 $b\to\pm\infty$ 时分别趋于正负无穷。因此对每个 $a$ 右侧实数都有唯一实根。这是定理25.1 在此单模式上的直接代数核对。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2 解。** 若有长度为 $p\ge1$ 的周期序列，$u^{j+p}=u^j$，则相应能量相同。沿这个周期对 (25.3) 求和并去掉其他非正项，有
+$$
+ 0=E_\varepsilon(u^{j+p})-E_\varepsilon(u^j)
+ \le-\frac1{Mh}\sum_{\ell=j}^{j+p-1}\|d^\ell\|_{-1}^2\le0.
+$$
+因此所有这些步差均为零，序列恒定。若某一步能量恰不变，则 (25.3) 立即给 $u^{j+1}=u^j$。将其代入 (25.1) 表明该状态是精确格式的不动点；由于每个旧状态的一步新状态唯一，后续从同一状态出发仍只能得到自己，故以后保持不变。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3 解。** 参数代入 (25.4) 得
+$$
+ g_1(k)=\frac{1+2k^2}{1+k^4/2}.
+$$
+$k=1$ 时为 $3/(3/2)=2>1$，是增长模态；$k=2$ 时为 $9/9=1$，是中性模态；$k=3$ 时为 $19/(83/2)=38/83<1$ 且为正，是衰减模态。其符号正好对应 $\varepsilon^2k^2-1=k^2/4-1$ 的负、零、正三种情况。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4 解。** 此时 $3m^2=1$，故对于非零波数恒有 $\varepsilon^2k^2+3m^2-1=\varepsilon^2k^2>0$。由命题25.3 所有非零模态均有 $0<g_h(k)<1$。令固定非零波数且 $h\to\infty$，从分式分子、分母各取线性于 $h$ 的首项，
+$$
+ \lim_{h\to\infty}g_h(k)
+ =\frac{k^2/\varepsilon}{k^2(\varepsilon k^2+1/\varepsilon)}
+ =\frac1{1+\varepsilon^2k^2}.
+$$
+它严格介于零和一之间。需要区别按单步衰减和按单位时间的速率：步长无限大时，这个单步因子的对数除以步长反而趋零。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5 解。** 连续指数由 (9.3) 为 $\lambda(k)=-k^2(k^2-1)=-4(4-1)=-12$，是严格稳定模态。显式 Euler 线性因子是 $1+h\lambda=1-3=-2$，其模为二，大于一，导致离散振幅交替符号地增长。凸分裂的因子则由 (25.4) 为
+$$
+ \frac{1+(1/4)4}{1+(1/4)4\cdot4}
+ =\frac25 ,
+$$
+模小于一，保持衰减。显式 Euler 对负实指数的绝对稳定性要求 $|1+h\lambda|\le1$，即 $0\le h\le2/|lambda|$；本题步长 $1/4>2/12=1/6$，超过线性稳定区间。凸分裂没有这一符号失稳，但其大步长实际衰减率仍不必等于连续方程的精确速率。
+
+</div>

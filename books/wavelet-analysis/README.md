@@ -24,6 +24,18 @@
 16. [给细尺度加权，能测全局光滑，也能看见一个尖点](16_continuous_wavelet_sobolev_energy_and_local_cusps.md)
 17. [粗带与细带都可再分，怎样剪树才仍是一组基](17_wavelet_packet_trees_and_orthogonal_prunings.md)
 18. [怎样在一棵小波包树里挑出最省的一组基](18_best_basis_dynamic_programs_and_hard_budgets.md)
+19. [频段可以重叠，为什么小波系数还能恰好保能量](19_bandlimited_dyadic_parseval_wavelet_frames.md)
+20. [采样位置有一点漂移，小波还能不能稳定重建](20_wavelet_translation_jitter_and_stable_reconstruction.md)
+21. [小波阈值的 Stein 风险估计](21_stein_risk_for_wavelet_thresholds.md)
+22. [分组 James–Stein 与正部收缩](22_block_james_stein_and_positive_part_shrinkage.md)
+23. [取整后仍可逆的五三提升](23_integer_lifting_five_three_and_rounding_offsets.md)
+24. [整数提升的尖锐逆误差与多层预算](24_integer_lifting_sharp_inverse_error_and_multilevel_budgets.md)
+
+25. [带限非紧框架的精确界与规范对偶](25_nontight_bandlimited_wavelet_frames_and_canonical_duals.md)
+26. [有限系数删除的 Gram 判据与校正逆](26_finite_frame_coefficient_deletions_and_gram_certificates.md)
+
+27. [不只分解低频：小波包的正交树与多种可选基](27_haar_wavelet_packets_and_orthogonal_basis_trees.md)
+28. [在小波包树上寻找最佳基：可加成本与严格预算](28_best_basis_dynamic_programming_and_leaf_budgets.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -32,3 +44,15 @@
 各章从所需先修与可检验的例子出发。
 
 第五章区分周期边界与真实接缝，给出正交变换的最佳少项逼近。第六章在有限高斯观测中分析软硬阈值和误差；第七、八章从四抽头权构造连续尺度函数、实线正交小波基和定量逼近。这是一个固定四抽头系统的证明，不代替一般滤波器收敛与正则性理论。第九章回到 Haar 系统识别跳变与网格位相，第十章用 Haar 层能量等价刻画半阶以下的分数 Sobolev 正则性。第十一章通过重排平方尾和刻画最佳少项逼近与弱序列界；第十二章用消失矩和边缘盒计数解释一维分片光滑与高维张量边缘的不同速率。
+
+第十九章以频域平方分割构造离散 Parseval 小波框架；第二十章给出不同平移微扰下的稳定界和已知位置的重建迭代。
+
+第二十一章用高斯分部积分得到固定阈值的风险读数，区分阈值选择与跳跃修正；第二十二章转向固定分组收缩，计算 James–Stein 风险及正部改进。
+
+第二十五章以尺度平方和精确读出带限小波框架界，构造无需改变伸缩平移方式的规范对偶，证明冗余系数的最小范数和规范拟合误差。
+
+第二十六章用被删原子的有限 Gram 矩阵及有限秩逆刻画精确恢复，对带限二进框架区分任意有限删除的可行性与连续多删的稳定下界退化。
+
+第二十七章从有限 Haar 正交拆分构造包树、完整剪枝基、Walsh 末层及全词典冗余。
+
+第二十八章以可加成本动态规划证明最佳小波包基、叶预算精确求解、罚参数局限和保留系数预算联合优化。

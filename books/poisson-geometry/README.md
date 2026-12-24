@@ -26,6 +26,31 @@
 17. [奇异层的余留如何记录周期与返回映射](17_log_residue_cohomology_and_cosymplectic_mapping_torus.md)
 18. [允许多向量穿过奇异层，为什么不会多出上同调](18_log_poisson_cohomology_and_normal_quotient.md)
 19. [奇异圈的位置固定后，曲面上的对数辛形式还剩哪些差别](19_log_symplectic_surface_moser_and_deformations.md)
+20. [Poisson 括号的形式线性化与同调障碍](20_formal_poisson_linearization_and_cohomological_obstruction.md)
+21. [曲面上的实际线性化与半单形式线性化](21_poisson_linearization_surfaces_and_semisimple_germs.md)
+22. [两个 Poisson 括号怎样给出同一串守恒量](22_poisson_pencils_and_lenard_chains.md)
+23. [一对相容括号何时会把坐标分成独立的平面](23_recursion_torsion_and_darboux_nijenhuis_coordinates.md)
+24. [乘法把双向量场压缩到单位元](24_multiplicative_poisson_tensors_and_lie_bialgebra_integration.md)
+25. [一个固定双向量何时生成群上的括号](25_coboundary_poisson_lie_tensors_and_sl2_leaves.md)
+26. [Lie 双代数的 Drinfeld 双与 Manin 三元组](26_manin_triples_and_lie_bialgebra_double.md)
+27. [三角 r 矩阵为何恰好给余切代数中的拉格朗日图](27_triangular_r_matrices_as_cotangent_lagrangian_graphs.md)
+28. [孤立二次零点为何只留下一个面积系数](28_isolated_elliptic_poisson_zero_and_log_area.md)
+29. [更高阶的孤立零点为什么仍保留一个对数项](29_radial_poisson_singularities_and_log_residue.md)
+30. [高阶零圈附近，可以先把沿圈的面积均匀分开](30_higher_order_poisson_zero_circles_and_angular_normal_form.md)
+31. [把整条切口挪歪，零圈的对数周期仍不会动](31_poisson_zero_circle_log_period_and_collar_classification.md)
+32. [三维线性 Poisson 空间里，为什么只剩一个零维叶](32_sl2_lie_poisson_leaves_and_nilpotent_cone.md)
+33. [记下幂零矩阵的像线，锥尖为什么变成一条射影直线](33_sl2_cotangent_incidence_resolution.md)
+34. [擦去位置和动量的共同方向，为什么只剩一个 Gram 锥](34_rotation_gram_cone_and_sl2_poisson_bracket.md)
+35. [径向坐标进不了中心，零角动量的辛叶怎样穿过去](35_radial_dynamics_and_zero_angular_momentum_leaf.md)
+
+36. [若保留有向角动量而擦去两根基向量，得到另一边的泊松商](36_sl2_bivector_quotient_and_regular_dual_pair.md)
+37. [锁定 Gram 数据后，剩余的圆周自由度怎样变成一张复二次曲面](37_fixed_gram_reduction_and_oriented_quadric.md)
+
+38. [Heisenberg 线性泊松括号的零平面，怎样留下全部多项式上同调](38_heisenberg_polynomial_poisson_cohomology.md)
+39. [给 Heisenberg 括号加一阶变形，为什么有的能继续、有的在二阶就被阻断](39_heisenberg_poisson_deformations_and_quadratic_obstruction.md)
+
+40. [把所有旋转平均一遍，球面线性 Poisson 括号的上同调为什么变得很少](40_so3_poisson_cohomology_by_compact_group_averaging.md)
+41. [旋转不变的非线性 Poisson 括号能否实际化为线性，球面叶面积留下什么全局障碍](41_rotation_invariant_poisson_radial_maps_and_leaf_area.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -48,3 +73,9 @@
 第十六章以法向换基及相对 Moser 构造证明对数辛标准形；第十七章分离余留上同调，并用余留的周期区分辛返回映射和稠密叶。
 
 第十八章以余留收缩消去普通复形的法向商；第十九章用闭曲面的余留周期、剩余面积和固定奇异集 Moser 流分类。
+
+第三十六章把非零简单双向量认作列间 SL(2,R) 的商，证明它与正定 Gram 商的正则辛对偶关系；第三十七章在定 Gram 水平上除去圆周核，识别有向二平面辛叶为缩放 Fubini–Study 形式的复二次曲面并计算其辛体积。
+
+第三十八章以 Heisenberg 多项式余链复形和显式原函数求各阶上同调、齐次维数；第三十九章计算零平面两层势的参数二阶 Jacobi 障碍、精确无障碍族与秩零集合的非线性化实例。
+
+第四十、四十一章以紧连通旋转群的显式平均同伦计算 SO(3) 线性泊松的多项式及光滑上同调环，并分类旋转不变括号、构造原点实际线性化及用球面叶面积判定径向环带的全局泊松同构。

@@ -144,6 +144,56 @@
       "title": "第二十六章　无理旋转为何只容许一份迹，有理旋转为何留下矩阵商"
     },
     {
+      "id": "six-term-k-theory-and-toeplitz-defect-index",
+      "file": "27_six_term_k_theory_and_toeplitz_defect_index.md",
+      "title": "第二十七章　位移的两个缺陷怎样进入 K 理论的六项列"
+    },
+    {
+      "id": "pimsner-voiculescu-toeplitz-extension-and-rotation-k-groups",
+      "file": "28_pimsner_voiculescu_toeplitz_extension_and_rotation_k_groups.md",
+      "title": "第二十八章　交叉积的 Toeplitz 扩张与旋转代数的 K 群"
+    },
+    {
+      "id": "finite-graph-cstar-algebras-and-gauge-core",
+      "file": "29_finite_graph_cstar_algebras_and_gauge_core.md",
+      "title": "第二十九章　沿一条图的路径，怎样拼出矩阵核"
+    },
+    {
+      "id": "graph-toeplitz-defects-and-integer-k-groups",
+      "file": "30_graph_toeplitz_defects_and_integer_k_groups.md",
+      "title": "第三十章　顶点还没有走出第一步，怎样进入 K 群"
+    },
+    {
+      "id": "graph-gauge-invariant-ideals-and-saturated-hereditary-sets",
+      "file": "31_graph_gauge_invariant_ideals_and_saturated_hereditary_sets.md",
+      "title": "第三十一章　在图算子代数里删去顶点，为什么还会迫使别的顶点消失"
+    },
+    {
+      "id": "graph-kms-vertex-eigenvectors-and-faithful-quotients",
+      "file": "32_graph_kms_vertex_eigenvectors_and_faithful_quotients.md",
+      "title": "第三十二章　图上的 KMS 态，为什么只用一列顶点权重就能写完"
+    },
+    {
+      "id": "graph-condition-l-aperiodic-path-compression-and-uniqueness",
+      "file": "33_graph_condition_l_aperiodic_path_compression_and_uniqueness.md",
+      "title": "第三十三章　给路径添同一条尾巴，怎样消掉所有长度差"
+    },
+    {
+      "id": "finite-graph-cofinality-simplicity-and-properly-infinite-corners",
+      "file": "34_finite_graph_cofinality_simplicity_and_properly_infinite_corners.md",
+      "title": "第三十四章　图代数何时简单，怎样在正元下面找到真无限投影"
+    },
+    {
+      "id": "matrix-factor-jones-projection-and-finite-index",
+      "file": "35_matrix_factor_jones_projection_and_finite_index.md",
+      "title": "第三十五章　矩阵因子的基本构造：把条件期望当作投影"
+    },
+    {
+      "id": "finite-matrix-jones-tower-and-temperley-lieb-relations",
+      "file": "36_finite_matrix_jones_tower_and_temperley_lieb_relations.md",
+      "title": "第三十六章　Jones 塔里，相邻的投影为何会相互压缩"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

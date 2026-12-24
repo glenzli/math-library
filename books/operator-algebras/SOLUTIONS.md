@@ -1429,3 +1429,456 @@ $$
 **解。** 非零含幺有限维表示中，$U_0,V_0$ 都是某个正维数 $r$ 上的幺正矩阵，且 $U_0V_0=\lambda V_0U_0$。取行列式得 $\det U_0\det V_0=\lambda^r\det V_0\det U_0$。两个行列式非零，所以 $\lambda^r=1$，与无理性矛盾。若表示不含幺，其单位像是一个投影，表示在该投影的像上成为含幺，在正交补上全零；非零表示仍给出正维数含幺表示，故同样不可能。
 
 </div>
+
+
+## 第二十七章
+
+[返回章末习题](27_six_term_k_theory_and_toeplitz_defect_index.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解 27.1。** 由 $(S^*)^mS^m=1$ 和 $(S^*)^nS^n=1$，
+$$
+v^*v=S^n(S^*)^n,\qquad vv^*=S^m(S^*)^m.
+$$
+这两个投影分别只保留坐标从 $n$、从 $m$ 开始的部分。若 $\{e_j\}_{j\ge0}$ 是标准正交基，$1-v^*v$ 投到 $\operatorname{span}\{e_0,\ldots,e_{n-1}\}$，$1-vv^*$ 投到 $\operatorname{span}\{e_0,\ldots,e_{m-1}\}$；指标为零时对应零空间。两个秩是 $n,m$。符号有 $\sigma(S^*)=\bar z$，故 $\sigma(v)=z^{m-n}$。缺陷公式给
+$$
+\partial_1[z^{m-n}]=(n-m)[P_0].
+$$
+这里绕数是 $m-n$，指标是它的负值，不应把两个缺陷的次序倒过来。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解 27.2。** 两个正交投影 $p$ 与 $1-p$ 消去所有交叉项，所以
+$$
+v^*v=p\otimes1+(1-p)\otimes1=1,\qquad
+vv^*=p\otimes SS^*+(1-p)\otimes1.
+$$
+商符号是 $zp+1-p$；它在 $p$ 的像上乘 $z$，在其正交补上是单位，故为酉。其初始缺陷为零，值域缺陷恰是 $p\otimes P_0$，秩为 $r$。在矩阵稳定化识别 $K_0(M_k(\mathcal K))\cong K_0(\mathcal K)$ 下，边界为 $-r[P_0]$。也可以用行列式核对：商酉绕数为 $r$，所以边界为负的 $r$ 倍。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解 27.3。** 取 $h_t=(1-t)h+tp_1$，其中 $0\le t\le 1$。每个 $h_t$ 自伴，故 $u_t=\exp(2\pi i h_t)$ 是酉；范数连续性来自有界区间上指数幂级数的一致收敛。商映射始终给 $q(h_t)=p$，而 $\exp(2\pi i p)=1+(e^{2\pi i}-1)p=1$，所以 $u_t-1\in M_k(J)$。两端分别为 $\exp(2\pi i h)$ 与 $\exp(2\pi i p_1)=1$，于是给出所求的理想加幺中的零同伦。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解 27.4。** 对投影 $p$、酉 $u$，矩阵放大后的 $s(p)$、$s(u)$ 分别已经是同类的提升。投影的指数是单位，酉的两个缺陷均为零，故 $\partial_0=\partial_1=0$。六项列现在分别缩成
+$$
+0\to K_j(J)\xrightarrow{i_*}K_j(D)\xrightarrow{q_*}K_j(Q)\to0 .
+$$
+因 $q_*s_*=\mathrm{id}$，任意 $x$ 可唯一写成 $i_*(y)+s_*(q_*x)$：相减后进到 $\ker q_*=\operatorname{im}i_*$，并用 $i_*$ 的单射性得唯一性。这证明直和分裂。Toeplitz 扩张却有 $\partial_1[z]=-[P_0]\ne0$，所以不存在这种截面。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解 27.5。** $P_m$ 是从第 $m$ 项起的坐标投影，故 $1-P_m$ 在紧理想中秩为 $m$，给 $m[P_0]$。在 $\mathcal T$ 中，$S^m$ 的初始投影是 $1$、值域投影是 $P_m$，所以 $[P_m]=[1]$。又因为 $P_m$ 与 $1-P_m$ 正交且相加为 $1$，故 $[1-P_m]=[1]-[P_m]=0$。前一个等式的等价算子 $S^m$ 不属于紧理想，不能在那里借它消掉紧投影；两种答案正对应包含映射 $i_*$ 为零。
+
+</div>
+
+## 第二十八章
+
+[返回章末习题](28_pimsner_voiculescu_toeplitz_extension_and_rotation_k_groups.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 左乘 $v$ 时，$S E_{ij}=E_{i+1,j}$，同时第一因子左乘 $U$，使左指数从 $i$ 变到 $i+1$，所以
+$$
+v\Theta(a\otimes E_{ij})=\Theta(a\otimes E_{i+1,j}).
+$$
+右乘 $S^*$ 将 $E_{ij}$ 变成 $E_{i,j+1}$，第一因子右乘 $U^*$，其右指数从 $-j$ 变成 $-(j+1)$，故
+$$
+\Theta(a\otimes E_{ij})v^*=\Theta(a\otimes E_{i,j+1}).
+$$
+右乘 $S$ 是反向移动右坐标：在 $j\ge1$ 时为 $E_{i,j-1}$，而右指数变为 $-j+1$；当 $j=0$ 时，值域中不含 $e_0$ 的 $S$ 使 $E_{i0}S=0$。所以
+$$
+\Theta(a\otimes E_{ij})v=
+\begin{cases}
+\Theta(a\otimes E_{i,j-1}),&j\ge1,\\
+0,&j=0.
+\end{cases}
+$$
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** $K_0(A)=\mathbb Z^4$ 的标准基是四个坐标投影，$K_1(A)=0$。设 $C$ 是循环置换矩阵，则 $1-C^{-1}$ 的核是常向量 $\mathbb Z\cdot(1,1,1,1)$。像由相邻坐标向量的差生成，正是坐标和为零的整数向量：例如任一 $x$ 若 $\sum_{k=1}^4 x_k=0$，可写成 $\sum_{k=1}^3 x_k(e_k-e_4)$，每个 $e_k-e_4$ 又由相邻差相加得到。余核以坐标和识别为 $\mathbb Z$，于是六项列给
+$$
+K_0(B)=\mathbb Z,\qquad
+\partial_1:K_1(B)\cong\mathbb Z\cdot(1,1,1,1).
+$$
+单位从 $A$ 的四坐标全一投影来，其坐标和是 $4$，故 $[1_B]=4$（以任一坐标投影的像作生成元）。$U$ 的提升 $v$ 为等距，值域缺陷为角单位，故 $\partial_1[U]=-(1,1,1,1)$，实现酉本身也生成 $K_1(B)$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 反射固定单位，作用在 $K_0(C(\mathbb T))$ 上为恒等；它把坐标酉 $z$ 变为 $\bar z$，作用在 $K_1$ 上为负恒等。故两个比较映射分别为 $0$ 与乘 $2$。$K_1(A)$ 上乘 $2$ 的核为零；正合性给 $K_0(B)\cong\mathbb Z$，由单位生成。另有
+$$
+0\to\mathbb Z/2\mathbb Z\to K_1(B)\xrightarrow{\partial_1}\mathbb Z\to0 .
+$$
+左项由底代数的 $[z]$ 给出，其阶恰为 $2$，不是零。实现酉的提升仍有角单位作值域缺陷，故 $\partial_1[U]=-1$；取 $-[U]$ 为右端生成元的提升可直接分裂。于是 $K_1(B)=\mathbb Z/2\mathbb Z\oplus\mathbb Z$，前者为坐标酉方向，后者为实现酉方向。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 作用为恒等时比较映射全为零，因此正合性给
+$$
+0\to K_i(A)\xrightarrow{\iota_*}K_i(B)\xrightarrow{\partial_i}K_{1-i}(A)\to0,\qquad i=0,1 .
+$$
+这里 $\partial_i$ 依前章定义分别是指数与指标边界。因 $1_A a1_A^*=a$，以 $A$ 上的恒等表示与实现酉 $1_A$ 组成共变对，交叉积普适性给出 $r:B\to A$，满足 $r\iota=\mathrm{id}_A$。每个 $x\in K_i(B)$ 分解为 $\iota_*r_*(x)+(x-\iota_*r_*(x))$，第二项在 $\ker r_*$ 中，且两项交集为零。从 $\ker r_*$ 到 $K_{1-i}(A)$ 的边界是同构：核落在 $\operatorname{im}\iota_*$，与 $\ker r_*$ 交为零；任一右端元素取 $x$ 提升后可减去 $\iota_*r_*(x)$，不改边界且落入所需核。结论无需假设任何 K 群无挠或自由。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 分别用两个分量上的单位和坐标酉确定两个 $\mathbb Z^2$ 基。$K_0$ 上的 $\alpha_*$ 是交换，$K_1$ 上则把 $(a,b)$ 送到 $(b,-a)$，因为只有从第一分量送入第二分量的坐标酉被反射。相应比较矩阵是
+$$
+I-\alpha_{*,0}^{-1}=
+\begin{pmatrix}1&-1\\-1&1\end{pmatrix},
+\qquad
+I-\alpha_{*,1}^{-1}=
+\begin{pmatrix}1&1\\-1&1\end{pmatrix}.
+$$
+第一矩阵的核为对角线，余核由和映射给 $\mathbb Z$。第二矩阵行列式为 $2$，核为零；它的像为坐标和偶数的向量，因为输出 $(a+b,-a+b)$ 的和为 $2b$，反解 $a=(u-v)/2$、$b=(u+v)/2$ 当且仅当输入同奇偶时为整数。所以其余核为 $\mathbb Z/2\mathbb Z$。六项列给 $K_0(B)\cong\mathbb Z$，单位类来自 $(1,1)$，在和生成元下为 $2$。同时有 $0\to\mathbb Z/2\mathbb Z\to K_1(B)\to\mathbb Z\to0$；右端为秩一自由群，序列分裂，故 $K_1(B)\cong\mathbb Z\oplus\mathbb Z/2\mathbb Z$。具体可用 $-[U]$ 提升对角生成元，因为角单位的两分量全一，给 $\partial_1[U]=-(1,1)$。
+
+</div>
+
+
+## 第二十九章
+
+[返回章末习题](29_finite_graph_cstar_algebras_and_gauge_core.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 长 $n$ 的路径就是从 $d$ 个字母中取的 $n$ 位词，有 $d^n$ 只且同止于唯一顶点，所以 $B_n=M_{d^n}(\mathbb C)$，包括 $B_0=\mathbb C$。每只矩阵单位 $E_{\mu,\nu}$ 在下一层成为 $\sum_{a=1}^d E_{\mu a,\nu a}$。若把末字母放在张量乘积第二位置，这就是 $x\mapsto x\otimes I_d$；若按最后一字母分块，则是同一矩阵重复的 $d$ 份对角块。这恰是单顶点 Cuntz 规范固定代数的递增结构。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 长度零时每个终点各有本身一条路径，计数是 $(1,1)$。每次向后添边，要把原先的列计数乘 $A^{\mathsf T}$；故长度一是 $(2,1)$，长度二是 $(3,2)$。三个有限层为 $\mathbb C^2$、$M_2(\mathbb C)\oplus\mathbb C$、$M_3(\mathbb C)\oplus M_2(\mathbb C)$。从第一顶点止的旧 $M_2$ 由两条出边各嵌入一次，分别为新 $M_3$ 内的二阶角和新 $M_2$ 的整个块。另一个旧标量块只因第二顶点有一条边去第一顶点，进入新 $M_3$ 剩下的一阶角。两个旧角在同一个新目标块里仍互相正交。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** $a$ 是 $acb$ 的前缀，消掉后 $S_a^*S_{acb}=S_{cb}$。另两条 $aba,acb$ 在第二条边已不同，消掉首边 $a$ 后用 $S_b^*S_c=0$，所以 $S_{aba}^*S_{acb}=0$。最后
+$$
+S_aS_a^*=S_a p_w S_a^*
+=S_{ab}S_{ab}^*+S_{ac}S_{ac}^*,
+$$
+故所求差是 $S_{ac}S_{ac}^*$。这里要展开的是 $p_w$，因为 $w$ 是 $a$ 的终点，不是它的起点。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 记 $a:v\to w$，$b:w\to w$。$B_0=\mathbb C p_v\oplus\mathbb C p_w$。长度一的两路都终止在 $w$，因此 $B_1=M_2$，其两个对角单位恰为 $S_aS_a^*=p_v$ 与 $S_bS_b^*=p_w$。以后每个长度 $n\ge1$ 仍只有 $a b^{n-1}$、$b^n$ 两条路径，都止于 $w$；末端相同且只有 $b$ 可接，因此各层之间是一个 $M_2$ 的同构。固定代数恰为 $M_2$。消失的是“有正长路径止于 $v$”的独立块，而不是 $v$ 的投影；后者在下一层已经成为 $w$ 块中一只基投影。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 自环算子是单位酉，因此图代数是 $C(\mathbb T)$，顶点投影为常函数一，在 $1$ 处取值仍为一。但任一复线性 $*$-自同构 $\mathbb C\to\mathbb C$ 都固定一，因而是恒等。若能交织，作用于坐标函数 $u$ 就有 $\pi(\gamma_z(u))=\pi(zu)=z$，而像端作用给 $\beta_z(\pi(u))=\beta_z(1)=1$，矛盾于非平凡的 $z$。同时 $u-1$ 非零却被该表示杀掉，明确见到缺少规范条件时不忠实。
+
+</div>
+
+## 第三十章
+
+[返回章末习题](30_graph_toeplitz_defects_and_integer_k_groups.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 比较映射在唯一坐标上乘 $1-d$。若 $d=1$，它是零，所以 $K_0=K_1=\mathbb Z$，单位类是 $K_0$ 的正生成元，和 $C(\mathbb T)$ 一致。若 $d=2$，该乘法为 $-1$，核和余核都零，单位类也为零。若 $d>2$，核零而余核为 $\mathbb Z/(d-1)$，单位类是整数一的像，阶恰好为 $d-1$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 矩阵为
+$$
+I-A^{\mathsf T}=\begin{pmatrix}-2&-2\\-1&-2\end{pmatrix}.
+$$
+第一顶点发出三条边回到自己、一条到第二顶点，所以由一份第一顶点缺陷得到 $e_1-3e_1-e_2=-2e_1-e_2$，恰是第一列；不是原矩阵取第一列去数发边。两列的关系相减给 $e_2=0$，剩 $2e_1=0$，所以余核是 $\mathbb Z/2$ 且单位类 $e_1+e_2$ 为生成元。矩阵行列式为二，整数核为零，即 $K_1=0$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 写 $B=I-A^{\mathsf T}=-2\begin{pmatrix}2&1\\1&2\end{pmatrix}$。在括号内先对换两行，继以第二行减第一行的两倍，再以第二列减第一列的两倍，得 $\operatorname{diag}(1,-3)$。对 $B$ 作同样操作、再调对角正号，即得 $\operatorname{diag}(2,6)$。核为零，余核为 $\mathbb Z/2\oplus\mathbb Z/6$。直接在原坐标检验 $[1]$：若 $m(1,1)^{\mathsf T}=Bz$，因 $B(1,1)^{\mathsf T}=-6(1,1)^{\mathsf T}$ 且 $B$ 可逆，唯一有理解是 $z=-(m/6)(1,1)^{\mathsf T}$。它为整数向量恰当且仅当 $6$ 整除 $m$，所以单位类的阶为六。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 按 $(v,w)$ 排列，$I-A^{\mathsf T}=\begin{pmatrix}1&0\\-1&0\end{pmatrix}$，余核是 $\mathbb Z$ 且 $e_v=e_w$，单位类为两倍生成元；核同为 $\mathbb Z$，由 $(0,1)^{\mathsf T}$ 生成。设 $z$ 为圆周坐标，把 $p_v,p_w$ 送到两只对角矩阵单位，边 $v\to w$ 送 $e_{vw}$，自环送 $z e_{ww}$。这些满足图关系，并经常矩阵和循环坐标生成 $M_2(C(\mathbb T))$。对 $u\in\mathbb T$，用 $\operatorname{diag}(u,1)$ 共轭再将自变量 $z$ 换为 $uz$，正好在两只边上都乘 $u$，故由规范唯一性表示忠实。此模型中单位是秩二，两个顶点均为秩一；$K_1$ 由 $\operatorname{diag}(1,z)$ 的绕数一给出，与整数公式相合。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** $A=[3]$ 给 $K_0=\mathbb Z/2$，$K_1=0$，单位类是一的像。$B=\begin{pmatrix}1&2\\1&2\end{pmatrix}$ 的比较矩阵是 $\begin{pmatrix}0&-1\\-2&-1\end{pmatrix}$。两列关系为 $2e_2=0$ 和 $e_1+e_2=0$，故同样 $K_0=\mathbb Z/2$、$K_1=0$，但现在单位 $e_1+e_2$ 已在关系中为零。由 $R^{\mathsf T}$ 得的同构将第一图的一送到 $(1,2)^{\mathsf T}$ 的类，恰是第二图的非零元；不送到其单位类。实际上任何带单位代数同构都会在 $K_0$ 上保单位类，两边一个非零一个为零，故不存在这样的同构。这个推论不需要用 K 群对一般图代数作分类。
+
+</div>
+
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+若遗传集含 $v$，它必须含两个后继，因此是全体顶点。若不含 $v$，可任选两个 $w_i$ 的子集；但两者都选时，饱和性又迫使 $v$ 加入。所以饱和遗传集恰为 $\varnothing,\{w_1\},\{w_2\},V$。两个理想的交仍规范不变，其顶点集是两顶点集的交，即空集，所以理想交为零。两理想的闭和含两个 $w_i$ 的投影，因而由 $v$ 的出边关系也含 $p_v$，于是含全部单位元，闭和为全代数。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+删去 $w$ 及关联边后，只剩 $v$ 与单个自环 $a$，商同构于 $C(\mathbb T)$。每条 $a^j b$ 的终点是 $w$，有 $S_{a^j b}S_{a^j b}^*=S_{a^j b}p_wS_{a^j b}^*$，故在 $I_H$ 中。另一方面，$p_v$ 在删点商中是非零单位，不在 $I_H$。这一例中即便有无限多条通向理想的路径，也没有把保留自环的起点删掉。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+在强连通图中，从任一顶点都可走到每一个其他顶点。遗传集若非空，取其中一点沿路径传播就得到整个顶点集；因此只有空集与全体两个饱和遗传集，规范不变理想只能是零与全代数。单顶点单自环的图强连通，其代数是 $C(\mathbb T)$，在点 $1$ 的取值核是非零真理想。它不规范不变，故不与上面的结论冲突。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+记坐标函数为 $u(t)=t$，取 $f=u-1$。它在 $1$ 处为零，故属于所考察的理想。但 $\gamma_{-1}(f)=-u-1$，在 $1$ 处的值为 $-2$，不在该理想中。顶点投影是常数一，它在 $1$ 处的值为一而非零，所以此理想的顶点读数是空集。零理想也给空顶点集，正说明缺少规范不变性时顶点读数不再是单射。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+记原生成理想为 $J$。各生成投影规范固定，故 $J$ 规范不变；$H_J$ 饱和遗传且包含 $S$，因此包含 $S$ 的最小饱和遗传闭包 $H$。另一方面 $I_H$ 包含 $S$ 的全部投影，故 $J\subseteq I_H$，所以 $H_J\subseteq H_{I_H}=H$。两边给 $H_J=H$，分类定理遂给 $J=I_H$。也可直接看出 $J$ 在每一步传播中包含新顶点投影，因此包含由 $H$ 生成的理想。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+唯一顶点权重必须为一，邻接方程是 $d=e^\beta$，即 $\beta=\log d$。长度 $n$ 的路径投影等于同一路径配对，按 (32.2) 取值 $e^{-n\log d}=d^{-n}$；不同的两条等长路径给非对角项，取值零。这与该层共 $d^n$ 条路径且总投影为一相容。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+写 $\rho=(1+\sqrt5)/2$，则第一、第二顶点权重为 $m_1=\rho/(\rho+1)$ 与 $m_2=1/(\rho+1)$。二步路径回到第一顶点，所以它的权为 $\rho^{-2}m_1=1/(\rho(\rho+1))$。第一顶点发出的两条边分别终止于第一、第二顶点，它们的权为 $\rho^{-1}m_1$ 与 $\rho^{-1}m_2$，总和 $\rho^{-1}(m_1+m_2)=\rho^{-1}$。利用 $\rho^2=\rho+1$ 知这恰等于 $m_1$，与顶点关系相符。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+记权为 $(x,y)$、$\lambda=e^\beta$。方程是 $2x+y=\lambda x$、$2y=\lambda y$。若 $y>0$，第二式给 $\lambda=2$，第一式就逼 $y=0$，矛盾。故 $y=0$、$x=1$，第一式仍给 $\lambda=2$。在 $\beta=\log 2$ 有唯一规范 KMS 态，其零顶点集为第二顶点，零理想是由这个顶点投影生成的理想。删去第二顶点和两者之间的边后留下第一顶点的两个环，商是 $\mathcal O_2$；正权证书表明该态在此商忠实。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+邻接矩阵是 $\operatorname{diag}(d_1,d_2)$。若 $d_1\ne d_2$，非负归一特征向量只有 $(1,0)$、$(0,1)$，分别在逆温 $\log d_1,\log d_2$ 给唯一的规范 KMS 态；零顶点集分别是另一个顶点。若 $d_1=d_2=d$，唯一逆温为 $\log d$，权可以为任意 $(p,1-p)$（$0\le p\le1$）。因此态族是一条线段：内部两权都正，零顶点集为空；两个端点分别杀掉一个顶点。不会两权同时为零，因为态必须归一。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+在交换代数上任意态都是迹，故当 $\beta=0$ 时圆周一点的取值态满足 KMS 条件。取 $1$ 点为例，$\phi(u)=1$，但 $\phi(\gamma_{-1}(u))=-1$，所以它不规范不变。若态规范不变，每个非零整数 $n$ 的 $u^n$ 都在旋转下乘一个可以不是一的系数，故期望必须为零；单位的期望为一。三角多项式稠密，恰由这些矩确定态，而 Haar 积分满足它们。因而规范不变者恰为 Haar 态，取值态是省去该假设后额外出现的例子。
+
+</div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+取 $\lambda=a^D b$。若长度 $d\le D$ 的闭路 $c$ 在前 $d$ 位含 $b$，则 $c\lambda$ 已在那一位与 $\lambda$ 不同。否则 $c=a^d$，此时 $c\lambda=a^{D+d}b$ 的第 $D+1$ 位是 $a$，而 $\lambda$ 的这一位是 $b$。所以无论 $c$ 怎样选，$\lambda$ 都不是 $c\lambda$ 的前缀。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+从 $w$ 出发只能走 $ccc\cdots$，从 $v$ 出发则只能走 $xccc\cdots$。这两条路径都存在，故两个顶点投影分别是非零的一维投影。无限路径表示中的 $S_c$ 只作用在第一条路径上，且前添 $c$ 后还是同一条路径，所以 $S_c=p_w$ 在这个表示中成立。在原代数中，$S_c$ 受规范作用乘 $z$，而非零的 $p_w$ 保持不变，二者不能相等。于是 $S_c-p_w$ 是一个被表示杀掉的非零元。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+右边先压，$S_{aa}S_a^*Q=S_{aab}S_{ab}^*$。左压需要 $ab$ 和 $aab$ 前缀相容，但第二个字母分别为 $b,a$，所以 $QS_{aa}S_a^*Q=0$。另一方面 $S_aS_a^*$ 是以 $a$ 开头的路径投影，$Q$ 对应以 $ab$ 开头的更小投影，故 $QS_aS_a^*Q=Q$。后者是等长块留下的对角矩阵单位。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+没有边从 $w$ 回到 $v$，所以任何简单圈只能是 $w$ 的两个自环之一；每个环都以另一个环为出口，因此满足 (L)。两个顶点都有无限路径：从 $w$ 在环中继续，从 $v$ 先沿 $x$ 到 $w$ 再继续，故无限路径表示保留两个顶点投影。由定理 33.3 即知表示忠实。这一结论不需要检查其像是否带一个合适的圆周作用。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+从 $v$ 出发，可永远走 $a$，或先走 $j$ 次 $a$（$j\ge0$），然后走 $b$ 再永远走 $c$。因此全体是 $a^\infty$ 和 $a^jbc^\infty$。后一类的前缀 $a^jb$ 已经唯一规定后续，故都是开单点；前者不是开单点，因为任意长的 $a$ 前缀以后仍可离开。它们全都终究周期，虽有无穷多条却没有引理所需的路径。这里 $w$ 的圈无出口，恰好允许终究周期路径成为开单点，破坏了 Baire 论证的前提。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+两个自环都在唯一终端分量 $\{w\}$，并互为出口。由两项判据知共尾与 (L) 均成立。由 $v$ 的唯一出边关系，$S_eS_e^*=p_v$，而 $S_e^*S_e=p_w$。所以 $p_v,p_w,S_e,S_e^*$ 分别作 $e_{11},e_{22},e_{12},e_{21}$，给一组和为单位的二阶矩阵单位。以 $e_{i2}a_{ij}e_{2j}$ 拼装，得到 $C^*(E)\cong M_2(p_wC^*(E)p_w)$，逆识别由取各角 $e_{2i}(\cdot)e_{j2}$ 给出。在 $w$ 起始的路径只能走两个环，因此这个角由两个自环生成，满足以 $p_w$ 为单位的 Cuntz 关系；保留顶点并与规范作用相容，故它同构于 $\mathcal O_2$。整图代数于是是 $M_2(\mathcal O_2)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+此时 $v$ 的自环以通向 $w$ 的边为出口，$w$ 的两环仍互为出口，所以 (L) 没有失效。失效的是共尾：$w$ 无法回到 $v$ 自环给出的那条无限路径。集合 $\{w\}$ 遗传，且饱和，因为 $v$ 有一条自环通向集合外。删去 $\{w\}$ 后留下 $v$ 的单环，所以存在非零真理想且其商是 $C(\mathbb T)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+从 $w$ 返回 $w$ 的两条所求路径可取 $c$ 与 $ba$；首边 $c,b$ 不同。$S_c,S_{ba}$ 的初始投影都是 $p_w$，值域正交且不超过 $p_w$。由于 $a$ 是 $v$ 的唯一出边，$S_a S_a^*=p_v$ 且 $S_a^*S_a=p_w$。因此 $T_1=S_a S_c S_a^*$、$T_2=S_a S_{ba}S_a^*$ 都以 $p_v$ 为初始投影，且其值域是原来两值域经 $S_a$ 共轭的投影，仍正交并落在 $p_v$ 下。这样得到两个与 $p_v$ 等价的正交子投影。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+每个顶点都在同一个强连通的圈上，可达任何给定无限路径上的顶点，故共尾。沿圈每个顶点只有指定的一条出边，没有出口，所以不满足 (L)。利用例 29.3，代数为 $M_m(C(\mathbb T))$。矩阵值函数在 $1$ 处取值的核是非零真理想；每个顶点在该识别下是常数对角矩阵单位，取值后不为零，故没有杀掉任何顶点投影。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+在 $qAq$ 的谱中，$qaq$ 的最小值至少为 $\varepsilon$，故逆平方根存在，且 $(qaq)^{-1}\le\varepsilon^{-1}q$。对 $x=a^{1/2}q(qaq)^{-1/2}$ 计算
+$$
+ x^*x=(qaq)^{-1/2}qaq(qaq)^{-1/2}=q.
+$$
+于是 $xx^*$ 是投影，与 $q$ 经 $x$ 等价；又
+$$
+ xx^*=a^{1/2}q(qaq)^{-1}q a^{1/2}
+ \le\varepsilon^{-1} a^{1/2}q a^{1/2}
+ \le\varepsilon^{-1}a.
+$$
+因此只要遗传子代数含 $a$，它也含正元 $xx^*$，即使 $q$ 本身不在那里。这把在外部矩阵块找到的投影类型，搬到了指定的遗传子代数里。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1** 这里 $12=3r$，故重数 $r=4$；按矩阵单位的酉同构，可把包含写为 $M_3\otimes I_4\subset M_3\otimes M_4$。迹内积下 $L^2(M_4,\tau_4)$ 的维数为 $16$，定理 35.1 得
+$$
+ M_1\cong M_3\otimes M_{16}\cong M_{48},\qquad
+ \tau_1(e_N)=1/16 .
+$$
+也可直接看秩：在 $M_3\otimes M_{16}$ 的标准矩阵表示里，$e_N=I_3\otimes P$ 的秩为 $3$，归一化迹为 $3/48=1/16$。迹指数是 $16$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2** 取任意输入 $z$，将 $e_Nz$ 写作 $S\otimes I_r$。中间左乘得到 $AS\otimes E_{12}$ 或 $AS\otimes E_{11}$；末次投影只取第二项的归一化迹。因为 $\tau_r(E_{12})=0$ 且 $\tau_r(E_{11})=1/r$，
+$$
+ e_N L_{A\otimes E_{12}}e_N=0,\qquad
+ e_N L_{A\otimes E_{11}}e_N=\frac{1}{r}\,L_{A\otimes I_r}e_N .
+$$
+两个矩阵单位在通常空间中同为秩一，却只有对角的那个留得下；由 (35.2) 也可立即看出这种区别来自迹而非秩。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3** $f_{21}=f_{12}^*$。公式 (35.5) 给 $T(z)=f_{12}\langle f_{12},z\rangle$，且 $\langle f_{12},f_{12}\rangle=\tau_2(2E_{22})=1$。故 $T$ 是到一维空间 $\mathbb C f_{12}$ 的正交投影，核是它在 $L^2(M_2,\tau_2)$ 中的正交补，例如由 $f_{11},f_{21},f_{22}$ 张成。归一化迹是在四维矩阵代数上取，等于 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4** $X,Y,Z$ 都自伴，平方为 $I_2$，迹为零；两两乘积是第三个乘上 $\pm i$，仍然迹零。因此 $B_0=I_2,B_1=X,B_2=Y,B_3=Z$ 在 $\tau_2$ 内积下正交归一。四者恰与 $M_2$ 的维数相同，故任意末因子 $C$ 都可写作 $\sum_jB_j\tau_2(B_j^*C)$。对简单张量应用此式再线性延伸，令 $u_j=I_d\otimes B_j$ 得
+$$
+ \sum_{j=0}^3u_jE_N(u_j^*x)=x,\qquad
+ \sum_{j=0}^3L_{u_j}e_N L_{u_j^*}=I_H.
+$$
+每个 $u_j$ 都酉，故 $\sum_j u_j u_j^*=4I_M$，等于矩阵单位形式的 $r^2 I_M$。两组基的各项不同，但都是末因子迹内积的单位分解。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5** 两个例子的 $r$ 都是 $3$，基本构造的迹指数皆为 $9$。正元比较的最佳常数分别为 $1/3$ 和 $1/6$，故相应 Pimsner–Popa 指数分别是 $3,6$。在第二例，选前两个第二因子基向量 $b_1,b_2$ 与第一因子的标准基 $a_1,a_2$，令
+$$
+ v=\frac{a_1\otimes b_1+a_2\otimes b_2}{\sqrt2}.
+$$
+交叉项的第二因子迹为零，两个对角项归一化后各给 $a_j a_j^*/6$；因此 $E_N(vv^*)=I_M/6$。在向量 $v$ 上检验 $E_N(vv^*)-cvv^*$ 的二次型为 $1/6-c$，故任一 $c>1/6$ 都失败。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**36.1** 在所给顺序下，$\Omega$ 的列坐标为 $2^{-1/2}(1,0,0,1)^\mathsf T$，故
+$$
+ P=\frac12
+ \begin{pmatrix}
+  1&0&0&1\\
+  0&0&0&0\\
+  0&0&0&0\\
+  1&0&0&1
+ \end{pmatrix}.
+$$
+对 $\Omega\otimes\eta_2$ 展开前两因子的两个项，第一项的末两因子为 $\eta_1\otimes\eta_2$，被投成零；第二项的末两因子为 $\eta_2\otimes\eta_2$，被投成 $\Omega/\sqrt2$。第一因子的展开系数也是 $1/\sqrt2$，所以结果为 $\eta_2\otimes\Omega/2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**36.2** 简记 $P_0=P_{12},Q_0=P_{23}$。$P_0Q_0$ 的像包含在 $\operatorname{ran}P_0$，而在这一像空间上，$P_0Q_0=P_0Q_0P_0=r^{-2}I$。因此以 $\operatorname{ran}P_0$ 与其正交补分块，该乘积是对角块 $r^{-2}I$、$0$ 的上块三角矩阵。两块的维数分别是 $r$ 和 $r^3-r$，对 $r>1$ 都非零，故两特征值都出现，且无其他特征值。若两个投影交换，乘积也是正交投影，只可能有特征值 $0,1$，与 $0<r^{-2}<1$ 矛盾。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**36.3** 逐次对只出现一次的末投影用 (36.5)：
+$$
+ \tau_3(e_0e_1e_2)=r^{-2}\tau_2(e_0e_1)
+                 =r^{-4}\tau_1(e_0)=r^{-6}.
+$$
+另一词的两份 $e_2$ 中间夹着 $e_1$。由 (36.3)，$e_0e_2e_1e_2=r^{-2}e_0e_2$，然后
+$$
+ \tau_3(e_0e_2e_1e_2)=r^{-2}\tau_3(e_0e_2)
+   =r^{-4}\tau_2(e_0)=r^{-6}.
+$$
+最后一步用了归一化迹在塔上的相容性。此处中间三项只贡献一次压缩标量并保留一个投影，不能当成彼此独立的三个末投影。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**36.4** 不同对使用互不相交的因子，所以各投影两两交换。置换张量因子可把乘积写成 $m$ 个秩一投影与 $p-2m$ 个 $r$ 阶单位的张量积。其秩为
+$$
+ 1^{m}r^{p-2m}=r^{p-2m},\qquad
+ \tau=r^{-p}r^{p-2m}=r^{-2m}.
+$$
+这里的乘积本身仍为投影，和上一题的相邻乘积不同；后者一般既不对易也不是投影。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**36.5** 令 $P_0=P_{12},Q_0=P_{23}$。若 $x$ 属于两者的像，则 $P_0Q_0P_0x=x$，但 (36.3) 又给 $r^{-2}x$，故 $x=0$。令 $B=(P_0-Q_0)^2=P_0+Q_0-P_0Q_0-Q_0P_0$，则
+$$
+ BP_0=P_0-P_0Q_0P_0=(1-r^{-2})P_0,\qquad
+ BQ_0=(1-r^{-2})Q_0.
+$$
+所以 $B$ 在两像之和上是 $1-r^{-2}$ 乘单位，在其正交补上为零；此和的维数是 $2r$。由差算子自伴，其范数平方等于 $B$ 的范数，从而 $\|P_{12}-P_{23}\|=\sqrt{1-r^{-2}}$。
+
+</div>

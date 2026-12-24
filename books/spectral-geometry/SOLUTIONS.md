@@ -1293,3 +1293,871 @@ $$
 若 $\lambda_0(A)>0$，右端趋零。普通热迹总含常数模给的一项 $1$，所以取 $t$ 足够大时，磁热迹严格更小。
 
 </div>
+
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 第一横向激发为 $\epsilon^{-2}(\pi/a)^2=16\pi^2$。横向基模的谱为 $(m\pi/2)^2$，从 $m=0$ 开始；低于阈值正是 $m=0,\ldots,7$ 八个值。恰在阈值时，既有横向基模与 $m=8$ 的组合，也有横向第一激发与 $m=0$ 的组合。没有更高横向支能够进入这个能量，所以重数恰为二。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 长向常数模能量为零；横向最低模由 $n=1$ 给能量 $\pi^2/\epsilon^2$，它就是原算子的最低能量。减去后，第一支纯横向激发由 $n=2$ 给出，能隙为 $(4\pi^2-\pi^2)/\epsilon^2=3\pi^2/\epsilon^2$。因此式（23.2）给
+$$
+\big\|(A_\epsilon+I)^{-1}-J(H_\parallel+I)^{-1}J^*\big\|
+\le \frac{1}{1+3\pi^2/\epsilon^2}.
+$$
+本例长向有零模，故这也是正交补上实际最大预解算子特征值；原能量最低并不是横向常数函数。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 在横向基模子空间，两份热算子相同；在正交补上，比较算子为零，而全算子的热特征值不超过 $e^{-tg/\epsilon^2}$。故差的算子范数至多这个量。算子范数只读最大的剩余热特征值；热迹差则把所有剩余模式相加，在乘积情形恰等于
+$$
+Z_\parallel(t)\big(\widehat Z_\perp(t/\epsilon^2)-1\big).
+$$
+于是它还带有长方向的热迹，以及横向高阶指数的求和，不能拿单个最大特征值直接代替总迹。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 横向 Neumann 的基模 $n=0$，第一激发差为 $\pi^2$，故 $\widehat Z_\perp(\sigma)-1\sim e^{-\pi^2\sigma}$。横向 Dirichlet 的基模 $n=1$，第一激发差为 $3\pi^2$，故对应差为 $e^{-3\pi^2\sigma}$ 的首项。两种横向基模各自都只有一个，减去基能后这支都贡献相同的常数 $1$。所以大 $\sigma$ 时（23.4）都以 $L/\sqrt{4\pi\sigma}$ 为主项，只是趋向主项的指数速度不同。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 取 $\epsilon$ 足够小使 $\epsilon^{-2}g>E$，谱窗口内只有横向基模。长方向的序号满足 $m\le L\sqrt E/\pi$，所以 Neumann 时计数为 $1+\lfloor L\sqrt E/\pi\rfloor$（包含零模），Dirichlet 时为 $\lfloor L\sqrt E/\pi\rfloor$。等号允许进入同一窗口，这正是取下整的原因。若横向取 Dirichlet 而未减去基能，原谱的下界为 $\pi^2/(\epsilon^2 a^2)$，终将超过固定 $E$，故此时原窗口的计数为零。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解。** 物理条带上的函数为 $U(x,y)=v(x)/\sqrt\epsilon$。故
+$$
+\int_{\Omega_\epsilon}|U|^2=\int_0^L\frac{|v(x)|^2}{\epsilon}\epsilon h(x)\,dx=\int_0^L h(x)|v(x)|^2\,dx.
+$$
+因为 $U_y=0$、$U_x=v'/\sqrt\epsilon$，能量同理为 $\int_0^L h(x)|v'(x)|^2\,dx$。若丢掉 $h$，则在相同幅度或相同导数下，宽和窄的截面被算成同样的质量或同样的能量；这改变了 Rayleigh 比值，因而不能简单用普通区间 Laplace 谱代替。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解。** 对非零 $v$，分子与分母分别用 $h_{\min},h_{\max}$ 上下夹住，得
+$$
+\frac{h_{\min}}{h_{\max}}
+\frac{\int|v'|^2}{\int|v|^2}
+\le\frac{\int h|v'|^2}{\int h|v|^2}
+\le
+\frac{h_{\max}}{h_{\min}}
+\frac{\int|v'|^2}{\int|v|^2}.
+$$
+两端使用同一个形式域 $H^1(0,L)$。对每个固定的 $k+1$ 维子空间取上确界，再对这些子空间取下确界，就分别得到两个有效谱界。不必假定两种算子的特征函数在两个内积下都是同一组正交基。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解。** 令 $\alpha=c/2\ne0$。对 $w$ 解 $-w''+\alpha^2w=\nu w$，在两端都要求 $w'=\alpha w$。若 $\nu>\alpha^2$，设 $k=\sqrt{\nu-\alpha^2}$，则 $w=A\cos(kx)+B\sin(kx)$，左端给 $kB=\alpha A$。代入右端得 $-A(k+\alpha^2/k)\sin(kL)=0$，故非零解需要 $k=n\pi/L,\ n\ge1$。若 $\nu=\alpha^2$，则 $w=A+Bx$，两端给 $B=\alpha A=\alpha(A+BL)$，推出 $B=0$、$A=0$。若 $0\le\nu<\alpha^2$，设 $\rho=\sqrt{\alpha^2-\nu}>0$；解为 $A\cosh(\rho x)+B\sinh(\rho x)$，左端给 $\rho B=\alpha A$，右端给
+$$
+A(\rho-\alpha^2/\rho)\sinh(\rho L)=0 .
+$$
+非零解必须 $\rho=|\alpha|$，即 $\nu=0$，此时 $w$ 是 $e^{\alpha x}$ 的倍数。因此全谱为 $0$ 和 $\alpha^2+(n\pi/L)^2,\ n\ge1$；原本的零模仍保留，不是被常势抬高。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解。** 归一化意味着 $\|u\|_h=1$，特征函数能量为 $q_\epsilon(u)=\lambda_{k,\epsilon}$。用（24.2）的第一式与上界 $\lambda_{k,\epsilon}\le\nu_k$，得
+$$
+\|u-v\|_h^2\le\frac{\epsilon^2 h_{\max}^2}{\pi^2}\lambda_{k,\epsilon}
+\le\frac{\epsilon^2 h_{\max}^2}{\pi^2}\nu_k .
+$$
+取平方根得结果。$k=0$ 时 $\nu_0=0$，故 $u=v$ 几乎处处，确实没有横向变化；而 $q_\epsilon(u)=0$ 还使 $v'$ 为零，所以它是整个连通条带上的常数模。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解。** 乘上 $b$ 后，算子表达式变成 $-(bh)^{-1}(bhv')'=-h^{-1}(hv')'$；范数和能量都乘 $b$，故边界条件、Rayleigh 比值、有效谱都不变。新的 $h_{\max}$ 和 $\|h'\|_\infty$ 各乘 $b$，所以（24.3）中的两处 $\epsilon^2$ 误差项整体乘 $b^2$。而物理区域 $\{0<y<\epsilon bh(x)\}$ 正是旧形状将 $\epsilon$ 换成 $b\epsilon$，它应产生完全相同的误差重标。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解 25.1。** 在 $d$ 维，$a_t=(1+t)^{d-2}a_0$、$b_t=(1+t)^d b_0$，故
+$$
+ a_1=(d-2)a_0,\quad a_2=\frac{(d-2)(d-3)}2a_0,\quad
+ b_1=db_0,\quad b_2=\frac{d(d-1)}2b_0 .
+$$
+因为 $a_0(u,u_j)=\lambda b_0(u,u_j)$ 且 $u$ 与 $u_j$ 正交，所有 $j\ne k$ 的 $Q_1$ 矩阵元都为零。一阶系数为 $-2\lambda$，$Q_2(u,u)=(-2d+3)\lambda$，用 (25.2) 得 $c=(-2d+3)\lambda+2d\lambda=3\lambda$。它与 $(1+t)^{-2}\lambda$ 的系数相同，因此 $\lambda''(0)=6\lambda$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解 25.2。** 对 $b_t(u(t),u(t))=1$ 微分，有 $2b_0(w,u)+b_1(u,u)=0$，所以 $w$ 比固定投影规范的解多 $-\tfrac12b_1(u,u)u$。不先置 $b_0(w,u)=0$ 地展开二阶方程，得到
+$$
+ c=Q_2(u,u)-\ell b_1(u,u)+Q_1(w,u)-\ell b_0(w,u).
+$$
+对 $w$ 所加的任意倍数 $\alpha u$，最后两项改变量为 $\alpha[Q_1(u,u)-\ell b_0(u,u)]=0$。振型导数的规范不同，特征值曲率相同。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解 25.3。** 直线近似的加速度为零，真实旋转的加速度为 $W=J^2x=-x$。于是在固定域展开里，真实旋转减直线近似的 $\lambda''(0)$，等于速度 $-x$ 的一阶导数。速度 $-x$ 使区域整体以 $1-t$ 缩放，$\lambda'(0)=+2\lambda$。真实旋转保持原谱，二阶导数为零，推出直线近似的二阶导数为 $-2\lambda$。差异来自路径二阶，而不是两者的一阶约化预解不同。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解 25.4。** 此处 $a_2=b_1=b_2=0$。基态 $u$ 对应 $\lambda_1$，所有其余分母为正，且
+$$
+ \lambda_1''(0)=-2\sum_{j\ge2}
+             \frac{|\langle Wu,u_j\rangle_{L^2}|^2}{\lambda_j-\lambda_1}\le0.
+$$
+等号成立恰在 $Wu$ 与所有其他模态正交，即 $Wu$ 等于某个常数乘 $u$。连通域上基态的正代表在内部严格正，因此 $W$ 必几乎处处等于该常数。反过来常数势只是把整张谱线性平移，二阶项确为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解 25.5。** 目标 $2$ 的一阶系数为 $M_{22}=0$。旧模态 $1,4$ 分别给分母 $-1,2$，而直接二阶项为零，所以
+$$
+ c=-\frac{a^2}{1-2}-\frac{b^2}{4-2}=a^2-\frac{b^2}{2}.
+$$
+例如 $(a,b)=(1,0)$ 时 $c=1$，$(0,1)$ 时 $c=-1/2$，$(1,\sqrt2)$ 时为零。最后一组不是两个耦合分别消失，而是不同号的分母造成抵消。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解 26.1。** 记 $B=\pi^2/L^2$。分离变量后，指标 $(p,q)$ 的本征值为 $B[p^2/(1+\gamma t+at^2)^2+q^2/(1+\gamma t+bt^2)^2]$。用
+$$
+ (1+\gamma t+ct^2)^{-2}
+    =1-2\gamma t+(3\gamma^2-2c)t^2+O(|t|^3)
+$$
+得簇的共同一阶系数为 $-10\gamma B$，二阶系数为 $B(15\gamma^2-8a-2b)$ 和 $B(15\gamma^2-2a-8b)$。当且仅当 $a\ne b$ 有二阶分裂，且间隙的领先项为 $6B|a-b|t^2$。这是直接可分离模型，不需要对有角边界套用光滑的形状积分。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解 26.2。** 两个基向量的一步邻居分别为 $\{n-1,n+1\}$ 与 $\{-n-1,-n+1\}$。当 $n\ge2$，这两组互不相交，所以不存在两步之间的公共中间态，二阶的非对角项为零。对角分母由平方差得 $1-2n$、$1+2n$，故
+$$
+ S=\left(\frac1{2n-1}-\frac1{2n+1}\right)I_2
+   =\frac{2}{4n^2-1}I_2 .
+$$
+理论给两条谱之差为 $O(|t|^3)$，没有二阶分裂；仅从本次二阶计算不能断定三阶或更高阶一定也不分裂，更不能断定对非零 $t$ 的谱仍重合。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解 26.3。** 向上加一的 Fourier 步长带相位 $e^{-i\phi}$，向下减一带 $e^{i\phi}$。回到自己走的是相反两步，乘积为一。由 $e_{-1}$ 经 $e_0$ 到 $e_1$ 则走两次向上，乘积为 $e^{-2i\phi}$，故
+$$
+ S(\phi)=\begin{pmatrix}2/3&e^{-2i\phi}\\ e^{2i\phi}&2/3\end{pmatrix}.
+$$
+对角相位矩阵 $\operatorname{diag}(e^{-i\phi},e^{i\phi})$ 将 $\phi=0$ 的矩阵共轭为此矩阵，故二阶系数不变。高的一支由 $\cos(x-\phi)$ 引出，低的一支由 $\sin(x-\phi)$ 引出；这也是整个圆周平移共轭的结果。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解 26.4。** 一阶型为 $Q_1=(\mu-\lambda\rho)b_0+Q$，故共同一阶系数为 $\widehat\mu=\mu-\lambda\rho$。在簇外模式的分子中，$b_0$ 的交叉项为零，因而约化预解只看 $Q$。又 $Q_2=A_2$，所以
+$$
+ \widehat S_{ij}=A_2(u_i,u_j)-\rho\widehat\mu\,\delta_{ij}
+       -\sum_{\lambda_r\ne\lambda}
+                   \frac{Q(u_i,v_r)Q(u_j,v_r)}{\lambda_r-\lambda}.
+$$
+在固定 $A_2,Q$ 的情况下，$-\rho\widehat\mu I$ 给每个二阶系数加同一数，不改变它们的间距。也能直接把方程除以 $1+\rho t$ 检查这个标量项；约化耦合仍来自簇外。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解 26.5。** 四维压缩中，$e_1,e_{-1}$ 只能分别通过 $e_2,e_{-2}$ 回到自己，所以 $S=-I_2/3$，两条二阶系数都是 $-1/3$。五维压缩把 $e_0$ 也加入，恢复二阶矩阵的所有单位耦合项，故系数为 $-1/3,5/3$。二阶需要的所有簇外中间态都必须一步可达；从目标簇一步可达的只有 $e_{-2},e_0,e_2$，全在后一压缩里。更远模式并未被证明对高阶也完全无关。
+
+</div>
+
+## 第二十七章　Robin 边界罚项与 Dirichlet 极限
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+以归一化常值 $|\Omega|^{-1/2}$ 作试探，得到 $\lambda_1(\beta)\le \beta|\partial\Omega|/|\Omega|$。对归一基态 $u_\beta$，梯度平方范数不超过这个上界，故趋于零。由连通有界区域的 Poincaré 不等式，$u_\beta$ 与自身均值的 $H^1$ 差趋于零。可把均值选为实非负（乘一个常相位），归一化便使均值趋于 $|\Omega|^{-1/2}$。迹连续性所以给 $\|\gamma u_\beta\|^2\to|\partial\Omega|/|\Omega|$。而 $\lambda_1(\beta)/\beta\ge\|\gamma u_\beta\|^2$；与试探上界夹逼即得。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+小 $\beta$ 时 $k\to0$，$k\tan(ka)=a k^2+O(k^4)$，因而 $\lambda_1(\beta)=k^2=\beta/a+O(\beta^2)$。大 $\beta$ 时令 $\delta=\pi/2-ka$，方程给 $\beta a=(\pi/2-\delta)\cot\delta=\pi/(2\delta)-1+O(\delta)$，故 $\delta=\pi/(2a\beta)+O(\beta^{-2})$。代入平方得
+$$
+\lambda_1(\beta)=\frac{\pi^2}{4a^2}-\frac{\pi^2}{2a^3\beta}+O(\beta^{-2}).
+$$
+这与从 Dirichlet 值下方逼近相符；若用区间总长 $2a$ 表示，小参数首项是 $2\beta/(2a)$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+将原区域试探函数 $u$ 变成 $u_s(x)=u(x/s)$。平方质量乘 $s^d$，梯度能量乘 $s^{d-2}$，边界平方质量乘 $s^{d-1}$，故其在新区域、参数 $\beta$ 下的 Rayleigh 商，正是旧区域、参数 $s\beta$ 的商乘 $s^{-2}$。这样的变量变换给两边所有试验子空间的一一对应，由极小极大得 $\lambda_k^{\,s\Omega}(\beta)=s^{-2}\lambda_k^\Omega(s\beta)$。因此保持几何相似后的无量纲边界强度需要保持长度乘 $\beta$ 不变。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+在 $E_k$ 用 $L^2$ 正交归一的本征基展开 $u=\sum_{i\le k}c_i u_i$。弱本征方程让形式矩阵对角，故
+$$
+\beta\|\gamma u\|^2\le q_\beta[u]=\sum_{i\le k}\lambda_i(\beta)|c_i|^2
+\le \lambda_k^D\sum_{i\le k}|c_i|^2
+=\lambda_k^D\|u\|^2.
+$$
+开平方即得，且这个界不依赖在重特征空间里选哪一个正交基。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+右端 Neumann 由 $u(x)=\cos(k(L-x))$ 自动满足。左端外法向是负坐标方向，因此 $-k\sin(kL)+\beta\cos(kL)=0$，即 $k\tan(kL)=\beta$。正罚项消去零模态；从 $0<kL<\pi/2$ 内的严格单调性得到最小正根。它随 $\beta\to\infty$ 趋于 $\pi/(2L)$，所以能量趋于 $\pi^2/(4L^2)$。若两端都变 Dirichlet，第一能量是 $\pi^2/L^2$，相差四倍，因为一面仍能保留非零的边界值。
+
+</div>
+
+## 第二十八章　吸引型 Robin 边界层与区间的双峰分裂
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+对 $u\in H^1(0,\infty)$，$|u|^2$ 的导数可积，且 $|u|^2$ 本身可积，所以无穷远的极限存在且为零。展开平方并积分得
+$$
+\int_0^\infty |u'+\alpha u|^2
+=\int_0^\infty|u'|^2-\alpha|u(0)|^2+\alpha^2\int_0^\infty|u|^2.
+$$
+平方项非负，取 $u'+\alpha u=0$ 即达下界；归一的正解为 $u(x)=\sqrt{2\alpha}\,e^{-\alpha x}$。并且 $-u'(0)=\alpha u(0)$，符合左端外法向与吸引符号。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+偶负模态在三个情形都存在；奇负模态只在 $\alpha a=2$ 存在，故负特征值数依次为一、一、二。临界 $\alpha a=1$ 时，解零能量方程得 $u(x)=c+dx$。将两端条件写成 $d=\alpha(c+da)$、$-d=\alpha(c-da)$，相加得 $c=0$，而 $d$ 可取任意常数。所以 $u(x)=x$ 给零模态，零特征值单重。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+负能量写成 $-\kappa^2$ 后，满足右端 Dirichlet 的非零解与 $\sinh(\kappa(L-x))$ 成比例。左端条件 $-u'(0)=\alpha u(0)$ 化成 $\kappa\coth(\kappa L)=\alpha$；左端严格递增且极限从 $1/L$ 到无穷，故恰在 $\alpha>1/L$ 时有一个负根。它满足 $\alpha-\kappa=(\alpha+\kappa)e^{-2L\kappa}$。先用 $\kappa\ge\alpha-1/L$ 得 $\alpha-\kappa=O(\alpha e^{-2L\alpha})$，代回指数再展开，得到 $\kappa=\alpha-2\alpha e^{-2L\alpha}+O(\alpha^2 e^{-4L\alpha})$。因此能量为 $-\alpha^2+4\alpha^2 e^{-2L\alpha}+O(\alpha^3 e^{-4L\alpha})$，从上方趋近半直线的主项。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+固定除第 $j$ 个坐标以外的各坐标，将梯度的第 $j$ 项和该坐标的两张端面迹合在一起，正是一个区间 Robin 形式。沿其余坐标积分，就有下界 $\lambda_1^{(0,L_j)}(-\alpha)\|u\|^2$。对各 $j$ 相加即得总下界。反过来，取各个归一区间基态的乘积，算出的各项能量恰好分别达到这几个下界，所以最低能量是它们之和。每项由（28.2）是 $-\alpha^2+o(\alpha^2)$，总前导量是 $-d\alpha^2$，并非光滑域的 $-\alpha^2$（在 $d>1$ 时）。角点处能同时沿多个方向局域，这与逐方向的计算一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+未归一化的函数可写成 $w_\pm(x)=e^{-\kappa(a-x)}\pm e^{-\kappa(a+x)}$。两个平方项积分之和是 $(1-e^{-4a\kappa})/\kappa$，交叉项是 $\pm4a e^{-2a\kappa}$，所以 $\|w_\pm\|_2^2\sim1/\kappa$。在题给区间中，两个到端点的距离至少均为 $\delta$；用 $|z_1\pm z_2|^2\le2(|z_1|^2+|z_2|^2)$ 后分别积分，质量上界是 $2e^{-2\kappa\delta}/\kappa$。除以归一化所用的平方范数，就得到 $O(e^{-2\kappa\delta})$，对两种奇偶性都成立。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1 解。** 令 $k=\sqrt\mu$。当 $k\to0$ 时，$\sinh(ks)=ks+O(k^3)$ 对固定有限 $s$ 成立，故
+$$
+ G_{L,\mu}(x,y)\longrightarrow
+ \frac{x_<(L-x_>)}L .
+$$
+零质量核的对角线为 $x(L-x)/L$。由 (29.4) 的迹与对角线积分关系，
+$$
+ T_L(0)=\frac1L\int_0^L (Lx-x^2)dx
+       =\frac1L\left(\frac{L^3}2-\frac{L^3}3\right)
+       =\frac{L^2}6 .
+$$
+这一结果发生在两端 Dirichlet 情形，因首本征值严格为正，零质量预解有定义。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2 解。** 对 $L=\pi$，谱值为 $\lambda_n=n^2$。在 $\mu=1$ 时 $k=1$，定理29.2 给
+$$
+ \sum_{n\ge1}\frac1{n^2+1}
+ =\frac{\pi\coth\pi-1}{2}.
+$$
+定理29.3 的归一化谱乘积则给
+$$
+ \prod_{n\ge1}\left(1+\frac1{n^2}\right)
+       =\frac{\sinh\pi}{\pi}.
+$$
+二者一个是所有预解本征值的和，另一个是加质量前后各谱值的比的乘积，联系在于前者是后者对质量取对数后的导数，而非后者本身的导数。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3 解。** 利用精确式及 $\sinh(kL)=e^{kL}(1-e^{-2kL})/2$，
+$$
+ \log\Delta_L(\mu)
+ =kL-\log(2kL)+\log(1-e^{-2kL})
+ =kL-\log(2kL)+o(1).
+$$
+换回 $k=\sqrt\mu$ 得所求式。另一方面 $\coth(kL)=1+O(e^{-2kL})$，由 (29.5)
+$$
+ T_L(\mu)=\frac L{2k}-\frac1{2k^2}+O(e^{-2kL}/k),
+$$
+故首项为 $L/(2\sqrt\mu)$。这里直接使用精确迹公式，而不是对上一个 $o(1)$ 项不加条件地微分。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4 解。** 对每个 $n$，长度由 $L$ 改为 $bL$ 后，谱值满足 $\lambda_n(bL)=b^{-2}\lambda_n(L)$。故逐项有
+$$
+ 1+\frac{\mu}{\lambda_n(bL)}
+   =1+\frac{b^2\mu}{\lambda_n(L)},
+ \qquad
+ \frac1{\lambda_n(bL)+\mu}
+   =\frac{b^2}{\lambda_n(L)+b^2\mu}.
+$$
+第一式取收敛无穷积给 $\Delta_{bL}(\mu)=\Delta_L(b^2\mu)$；第二式求收敛级数给 $T_{bL}(\mu)=b^2T_L(b^2\mu)$。若用双曲函数闭式核对，同样是无量纲参数 $\sqrt\mu\,L$ 被保留并按长度缩放。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5 解。** Neumann 正谱与 Dirichlet 正谱相同，但零模要另乘质量比。从 (29.10) 得
+$$
+ \frac41\frac{\sinh2/2}{\sinh1}
+    =\frac{2\sinh2}{\sinh1}=4\cosh1 .
+$$
+取对数后对 $\mu$ 微分，固定参考质量 $\nu$，结果为 Neumann 全预解迹 (29.9)。代入 $\mu=4$、$k=2$、$L=1$ 得
+$$
+ \frac14\coth2+\frac18 .
+$$
+若错误地删去零模，前一乘积会少四倍，后一迹会少 $1/4$。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**30.1 解。** 当两边长度均为 $a$ 时，$d_\mu=2k\coth(ka)$，$d_0=2/a$。因此由 (30.5)
+$$
+       \frac{\Delta_{2a}(\mu)}{\Delta_a(\mu)^2}
+        =ka\coth(ka).
+$$
+独立地代入上一章的 $\Delta_L$，得
+$$
+ \frac{\sinh(2ka)/(2ka)}{[\sinh(ka)/(ka)]^2}
+ =\frac{ka\,2\sinh(ka)\cosh(ka)}{2\sinh^2(ka)}
+ =ka\coth(ka).
+$$
+两种路径完全一致，且 $k\downarrow0$ 时结果趋一，符合归一化。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**30.2 解。** 两段的齐次线性函数为 $w_0(x)=x$ 在 $0\le x\le1$ 时，而 $w_0(x)=2-x$ 在 $1\le x\le2$ 时。因而
+$$
+ \|w_0\|_{L^2}^2=\int_0^1x^2dx+\int_1^2(2-x)^2dx=\frac23.
+$$
+又 $d_0=1+1=2$，由 (30.3)，迹差为 $(2/3)/2=1/3$。用定理29.2 的零质量迹公式独立计算，
+$$
+        T_2(0)-2T_1(0)=\frac{2^2}6-\frac26=\frac13.
+$$
+这说明整个无限维迹差在此次切口中恰由一个界面函数贡献。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**30.3 解。** 三段长度均为一，所以
+$$
+ M_0=\begin{pmatrix}2&-1\\-1&2\end{pmatrix},
+ \qquad\det M_0=3 .
+$$
+取 $W_0$ 的两列为两个线性帽函数：每列在所属内部节点为一、其他节点为零，支撑在与所属节点相邻的两段。每列平方积分为 $2/3$，相邻帽函数只在中间一段同时非零，内积为 $\int_0^1x(1-x)dx=1/6$。由证明中 $M_\mu'=W_\mu^*W_\mu$ 及 $w_\mu$ 向线性函数的连续极限，得到
+$$
+ M'_0=\begin{pmatrix}2/3&1/6\\1/6&2/3\end{pmatrix}
+$$
+作为右极限。因 $M_0^{-1}=\frac13\begin{pmatrix}2&1\\1&2\end{pmatrix}$，
+$$
+ \operatorname{tr}(M_0^{-1}M'_0)
+ =2\left(\frac23\cdot\frac23+\frac13\cdot\frac16\right)=1.
+$$
+原区间与三小段的零质量迹差直接为 $3^2/6-3/6=1$，与界面矩阵的迹完全一致。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**30.4 解。** 由 (30.6)，
+$$
+ M_\mu=k\begin{pmatrix}
+ 2\coth k&-1/\sinh k\\
+ -1/\sinh k&2\coth k
+ \end{pmatrix}.
+$$
+故 $\det M_\mu=k^2(4\coth^2 k-\sinh^{-2}k)=k^2(4+3/\sinh^2 k)$，其中用了 $\coth^2 k=1+\sinh^{-2}k$。从 (30.7) 及 $\det M_0=3$ 得
+$$
+ \frac{\Delta_3(\mu)}{\Delta_1(\mu)^3}
+  =\frac{k^2}3\left(4+\frac3{\sinh^2 k}\right).
+$$
+独立地用三倍角公式 $\sinh(3k)=3\sinh k+4\sinh^3 k$，
+$$
+ \frac{\sinh(3k)/(3k)}{[\sinh k/k]^3}
+ =\frac{k^2}3\,\frac{\sinh(3k)}{\sinh^3 k}
+ =\frac{k^2}3\left(\frac3{\sinh^2 k}+4\right),
+$$
+得到同一结果。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**30.5 解。** 每段长度 $\ell_j$ 为固定正数，因此当 $k\to\infty$ 时，$\coth(k\ell_j)\to1$ 而 $1/\sinh(k\ell_j)\to0$。于是由 (30.6)，
+$$
+ \frac{(M_\mu)_{ii}}{2k}\to1,\qquad
+ \frac{(M_\mu)_{i,i+1}}{2k}\to0.
+$$
+其他非对角元恒零，固定有限维数内得到 $M_\mu/(2k)\to I_m$。行列式连续，于是 $\det M_\mu/(2k)^m\to1$。由拼接公式，
+$$
+ \frac{\Delta_L(\mu)}{\prod_j\Delta_{\ell_j}(\mu)}
+    \sim\frac{(2k)^m}{\det M_0}
+    =\frac{(2\sqrt\mu)^m}{\det M_0}.
+$$
+这个主项要求切口数目和各个正长度固定；如果某段长度同时趋零，双曲函数的极限就未必统一成立。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 用同一个坐标顺次经过整条路径。每个内顶点处，若左端区间在此结束，则左侧向边内导数为全局左导数的负值，右侧则为全局右导数。Kirchhoff 条件恰为左右导数相同，连续条件给函数值相同，两侧连成一个 $H^2$ 函数；路径两端的度一条件为 Neumann。因此波数为 $j\pi/(n\ell)$、$j=0,1,\ldots$，每个为单重。编号顶点 $h=0,\ldots,n$，取 $x_h=\cos(j\pi h/n)$。内点平均由和角公式给 $\cos(j\pi/n)x_h$；在端点 $h=0,n$，同一等式利用 $\sin(j\pi)=0$ 也成立。$0\le j\le n$ 给 $n+1$ 个不同的矩阵特征值，已是全部。路径为树且为二部图，整数半波由 (31.3) 给重数 $(n)-(n+1)+2=1$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 若中心值为 $c$、叶值为 $x_1,\dots,x_d$，平均算子把中心送到 $d^{-1}\sum_j x_j$，把每片叶送到 $c$。因此 $+1$ 和 $-1$ 各为单重，分别由同值与中心、叶相反的值给出。中心为零且叶值的和为零的空间给特征值零，重数 $d-1$。所以非例外波数恰为 $k=(j+1/2)\pi/\ell$（$j\ge0$），重数 $d-1$；整数半波 $k=j\pi/\ell$（$j\ge1$）在二部树上各为单重。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 三角形的邻接矩阵为 $J_3-I_3$，除以度数二以后，谱为 $1,-1/2,-1/2$。因此普通波数满足 $\cos(k\ell)=-1/2$，即为 $2\pi n/(3\ell)$，其中 $n$ 为不被三整除的正整数，各重二。此图非二部，且 $|E|=|V|=3$；偶数半波有重数二，恰对应 $n$ 是三的正倍数，奇数半波的重数为零。合并后，所有正波数都是 $2\pi n/(3\ell)$、各重二，零单重，符合圆上的正弦和余弦模式。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 图有五个顶点、六条边，且两个奇循环都使交替顶点条件不可能非零，故奇数半波的重数为 $6-5=1$。把两个三角形分别从公共顶点出发循环定向，按走过的三条边分别赋值 $(1,-1,1)$ 与 $(-1,1,-1)$ 给系数 $b_e$。由于 $\epsilon=-1$，每条边在两端的系数同号。非公共顶点相邻两项互消，公共顶点收到 $2$ 与 $-2$，总和为零。取 $x=0$，这些正弦振幅给一支非零模式。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 对同一个能量式，所有端点为零的形式域包含在 Kirchhoff 形式域内，后者又包含在各边独立的 $H^1$ 的直和内。由极小极大原理，形式域扩大使同序本征值只降不升，因此 Dirichlet 的计数不大于 $N(k)$，而 Neumann 的计数不小于 $N(k)$。一条边上的 Dirichlet 波数为 $j\pi/\ell_e$、$j\ge1$，至多 $k$ 的个数为 $\lfloor k\ell_e/\pi\rfloor$。Neumann 另多 $j=0$ 一个，对各边相加即得两界，且 $k$ 恰为某个波数时按题意计入。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 将唯一来波的幅度取一，(32.2) 给反射系数 $2/3-1=-1/3$，两条向别的边的透射系数各为 $2/3$。模平方和为 $1/9+4/9+4/9=1$。一般地 $S_v$ 是对常向量不动、对其正交补取负的反射，故正交；反边矩阵 $R$ 是置换矩阵，实 $k$ 时 $T(k)$ 是模一对角矩阵。所以 $S\,T(k)R$ 为酉矩阵。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 度一顶点的散射系数是一，故
+$$
+U(k)=e^{ik\ell}\begin{pmatrix}0&1\\1&0\end{pmatrix},
+\qquad \det(I-U(k))=1-e^{2ik\ell}.
+$$
+矩阵的奇次幂非对角，迹为零；第 $2j$ 次幂是 $e^{2ijk\ell}I$，迹为 $2e^{2ijk\ell}$。上半平面中将偶次项代入 (32.4)，得到 $\sum_{j\ge1}e^{2ijk\ell}/j=-\log(1-e^{2ik\ell})$，与直接行列式一致。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 度二时反射系数为零、向另一条边的透射系数为一，因此每个方向的振幅只沿循环顺序前进。两个方向各得一个带相位的循环置换块。每块的 $\det(I-U)$ 只有两个非零选择：全取对角的一，或全取循环的相位积，带总负号。故每块的因子是 $1-e^{ik\sum_e\ell_e}=1-e^{ikL_0}$，两块相乘得平方。插入度二顶点只将一个相位拆成两个相乘，并不改变循环相位积。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 在 $U(0)$ 的定点方程里，$C_b=A_{\bar b}$。对任一边，$A_b+A_{\bar b}$ 是两个端点共有的值，故在连通图上由同一个常数 $c$ 给出。选边方向并取 $j_e=A_b-A_{\bar b}$，形式通量条件是首点记 $j_e$、末点记 $-j_e$，各点求和为零。通常关联矩阵的秩为 $|V|-1$，故这些环流有 $|E|-|V|+1$ 个自由度；加上 $c$ 得所求。相反，在 (32.1) 中代入零时，两指数都等于一，反对称振幅不改变边函数。这些环流不是非零的零能振型，真正的零本征空间仍只含常数。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 初始有向边有 $|\mathcal B|$ 个，每步至多 $d_{\max}$ 个后继。一条长 $n$ 的闭游走的散射系数的模至多一，相位的模至多 $e^{-n\ell_{\min}\operatorname{Im}k}$，所以所有绝对项之和不超过 $\sum_{n\ge1}|\mathcal B|(d_{\max}e^{-\ell_{\min}\operatorname{Im}k})^n/n$，在假设下收敛。若原始游走有 $n_0$ 步、总长度 $L$、散射乘积 $a$，其第 $r$ 次重复有 $rn_0$ 步。迹中有 $n_0$ 个不同的循环起点代表，不是 $rn_0$ 个，因为隔 $n_0$ 步重启得到同一个有序边列。因此 (32.4) 中该重复的净系数为 $1/r$，总贡献为 $\sum_{r\ge1}(ae^{ikL})^r/r=-\log(1-ae^{ikL})$，取和 (32.4) 一致的分支。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** $\alpha=0$ 时两端均为 Neumann，第一、第二谱值是 $0$、$(\pi/L)^2$。Dirichlet 型在 $v$ 取零, 另一端 Neumann，最低波数是 $\pi/(2L)$，故最低谱值 $(\pi/(2L))^2$ 在这两端值之间。两种边界的零特征函数结构也不同：只有双 Neumann 才保留非零常函数。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 粘前为双 Neumann 区间，前三个谱值是 $0,(\pi/L)^2,(2\pi/L)^2$，第四个是 $(3\pi/L)^2$。粘后是一条长度 $L$ 的圆周，自环顶点的连续与通量条件恰为周期的值与导数条件。第一谱值仍为零，第二、第三均为 $(2\pi/L)^2$。第二落在粘前第二至第三之间并取上端，第三落在粘前第三至第四之间并取下端。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 对常函数一，梯度项为零，Rayleigh 商是 $\alpha/|\Gamma|<0$，其中 $|\Gamma|$ 是总边长。任意二维候选子空间与零迹定义域至少有一维交，交上的梯度能量非负，所以第二谱值不能为负。若零迹型首项为零，其对应的单位特征函数逐边常值，由图的连通性和顶点连续性为全图同一个常数；在 $v$ 为零使它全零，与归一化矛盾。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 取自环坐标 $s\in[0,L]$，设 $u(s)=\sin(2\pi n s/L)$，$n=1,2,\ldots$。两端取值均为零，从 $v$ 沿这条边进入的两份导数分别为 $u'(0)=2\pi n/L$、$-u'(L)=-2\pi n/L$，和为零。因而它对任意 $\alpha$ 都满足顶点条件，谱值为 $(2\pi n/L)^2$。若顶点另接其他边，在那些边上一律取零也仍满足全部条件。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 一维 $H^1$ 函数可取绝对连续代表。对任意 $x\in[0,L]$，
+$$
+|u(0)|^2\le |u(x)|^2+2\int_0^L|u'||u|.
+$$
+在 $x$ 上平均并用 Cauchy–Schwarz、Young，第二项不超过 $\eta\|u'\|_2^2+\eta^{-1}\|u\|_2^2$，第一项平均为 $L^{-1}\|u\|_2^2$，正是所求。自环的每个端点都可单独用该区间坐标或反向坐标作同一估计，不需要它们是图上的不同顶点。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 在正谱预解点，归一解是 $w(s)=\cos(k(L-s))/\cos(kL)$，因为 $w(0)=1$ 且 $w'(L)=0$。从零端进入的导数给 $m(k^2)=k\tan(kL)$。若 $\lambda=-\kappa^2$，归一解换成 $w(s)=\cosh(\kappa(L-s))/\cosh(\kappa L)$，导数给 $m(-\kappa^2)=-\kappa\tanh(\kappa L)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 若 $\cos(kL)\ne0$，中心值归一到一后每条边都与上题相同，$m(k^2)=dk\tan(kL)$，故可见谱方程为 $dk\tan(kL)=\alpha$。若 $\cos(kL)=0$，每边写 $a_e\cos(ks)+b_e\sin(ks)$，外端的 Neumann 条件强迫 $a_e=0$，即中心值零。每条边的中心外出导数为 $kb_e$，故顶点条件是 $\sum_e b_e=0$。参数空间维数 $d-1$，是对任意 $\alpha$ 保留的模式。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 由于 $m'(\lambda)>0$，可在该点用反函数定理对分支求导，得 $d\lambda/d\alpha=1/m'(\lambda)=1/\|w_\lambda\|_2^2$。而 $u=w_\lambda/\|w_\lambda\|_2$ 可取为单位特征函数，$w_\lambda(v)=1$，所以右端就是 $|u(v)|^2$。若单位选相反符号也不改变平方。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 条件是 $w(0)=w(L)=1$，故 $w(s)=\cosh(\kappa(s-L/2))/\cosh(\kappa L/2)$。两份外出导数为 $w'(0)$ 与 $-w'(L)$，各等于 $-\kappa\tanh(\kappa L/2)$，所以 $m(-\kappa^2)=-2\kappa\tanh(\kappa L/2)$。当 $\alpha\to-\infty$，方程 $|\alpha|=2\kappa\tanh(\kappa L/2)$ 力迫 $\kappa\to\infty$，进而 $|\alpha|/(2\kappa)\to1$，负谱值首项为 $-\alpha^2/4$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 两个函数分别是 $\cosh(\kappa(\ell-s))/\cosh(\kappa\ell)$ 和 $\sinh(\kappa(\ell-s))/\sinh(\kappa\ell)$。在输入端都取值一，且都满足 $u''=\kappa^2u$；远端分别满足导数为零或函数为零。因此与任意可行零边界变分的能量交叉项为零，证实为极小者。能量又等于 $[u u']_0^\ell=-u'(0)$，代入分别得到 $\kappa\tanh(\kappa\ell)$ 和 $\kappa\coth(\kappa\ell)$。当 $\kappa\to\infty$，两双曲函数均与一相差 $O(e^{-2\kappa\ell})$，把 (34.4) 两端相应展开便得结论。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 两面墙是坐标轴，群元素独立翻转两个坐标的符号。写一维高斯为 $g_t$，则 $G_t(x-y)=g_t(x_1-y_1)g_t(x_2-y_2)$。Dirichlet 镜像的符号是两次坐标符号的积，四项展开正好等于 $\prod_{i=1}^2[g_t(x_i-y_i)-g_t(x_i+y_i)]$；Neumann 四项均为正，给同样的因式乘积，只把两处减法改为加法。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 旋转角依次为 $0,2\pi/3,4\pi/3$，镜轴角为 $0,\pi/3,2\pi/3$（镜轴只需模 $\pi$ 读取）。Dirichlet 的三个旋转符号全正、三个反射符号全负。Neumann 六项全正。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 若 $S$ 是任一壁的反射，$G_t(Sx-gy)=G_t(x-S^{-1}gy)$，把群变量改成 $S^{-1}g$ 后，(35.1) 表明 $K_\chi(t;Sx,y)=\chi(S)K_\chi(t;x,y)$。在壁上 $Sx=x$，奇函数取零；偶函数在固定壁点的法向导数由镜射变号，故只能是零。两面壁由同一论证处理。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 逐项将 $x$ 换成 $g^{-1}x$，则积分域成为 $g^{-1}W_\alpha$，被积函数是 $G_t(x-y)$；这些域拼出除边界零测集以外的整个平面，故 Neumann 积分为平面上的高斯总质量一。Dirichlet 的反射扇区带负号，而每个开扇区的高斯积分严格为正，带号和比全正的和严格小，没有守恒。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 在第一象限用习题 35.1 的因式，$x=y=(a,b)$ 时
+$$
+K_{\rm D}(t;x,x)=\frac{(1-e^{-a^2/t})(1-e^{-b^2/t})}{4\pi t}.
+$$
+固定 $t>0$ 和 $b>0$，$a\downarrow0$ 时第一因子趋零，直接看到 $x_1=0$ 墙的零值（Dirichlet）条件。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 依次取 $m=2,3,4$，得到 $1/16,1/9,5/32$。表达式为 $(m-1/m)/24$，随 $m$ 严格增大，而 $m$ 增大意味着角度减小；因此在这些角度族内，角越小常数越大。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 对 $\alpha=\pi/3$，$j=1,2$ 时 $\sin^2(j\alpha)=3/4$。每项的极限为 $\alpha/(8\pi\cdot(3/4))=1/18$，两项合计 $1/9$，正是公式 $(3^2-1)/(24\cdot3)$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 在上半平面，反射边界为 $y=0$，对角反射像衰减为 $e^{-y^2/t}$。在半圆内积掉横坐标所得宽度就是 $2\sqrt{R^2-y^2}$，故仍是 (36.1)，Dirichlet 取负、Neumann 取正。原像只给面积主项；没有非恒等旋转，反射项本身又无常数阶，因此没有角点项。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 区间长度 $a$ 的 Dirichlet 热迹小时间为 $a/\sqrt{4\pi t}-1/2$ 加指数小项（允许乘固定幂次），长度 $b$ 同理。两者相乘得到
+$$
+T_{\rm rect}(t)
+=\frac{ab}{4\pi t}-\frac{2(a+b)}{8\sqrt{\pi t}}+\frac14+o(1).
+$$
+所以面积、真实周长系数与楔域核的预测相合，常数 $1/4$ 正是四个直角各 $1/16$ 的和。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 在镜像和的积分中置 $x=\sqrt t\,z$，$dx=t\,dz$ 正好抵消 $1/t$ 的热核因子，所有镜像指数只含 $z$，截取区也成为固定的 $|z|<c$，故整个积分不依赖 $t$。但 (36.2) 中 $R$ 固定，$R/\sqrt t$ 趋于无穷；这里它恒为 $c$。例如旋转项中的 $1-e^{-R^2\sin^2(j\alpha)/t}$ 此时是一个不趋于一的常数，固定半径的余项估计不能混用。
+
+</div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 常权时对每个 $k\ge1$，两调和模式 $r^k\cos k\theta,r^k\sin k\theta$ 在边界的向外导数等于 $k$ 倍本身，故特征值 $k/c$、实重数二。常数给零；边界 Fourier 展开完备且能量按频率分开，所以没有遗漏。第一正值 $1/c$ 乘 $L=2\pi c$ 得 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** $|\psi_a'(e^{i\theta})|=(1-a^2)/(1-2a\cos\theta+a^2)$，乘 $c$ 即得权。换到边界角 $\alpha=\arg\psi_a(e^{i\theta})$，有 $d\alpha=|\psi_a'|d\theta$，所以积分化成 $c\int_0^{2\pi}e^{i\alpha}\,d\alpha=0$，除以正常数 $L$ 仍为零。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** $\zeta\mapsto-\zeta$ 是转半圈，不是复共轭。$\zeta=e^{i\theta}$ 绕一周时，$-\zeta=e^{i(\theta+\pi)}$ 仍正向绕一周，绕数为一。若权的第一 Fourier 系数不为零，$F(0)$ 就不为零，例如 $w=1+\epsilon\cos\theta$ 且 $0<|\epsilon|<1$。绕数论证保证根可以在圆盘别处出现，不会要求质量原本就平衡。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 因权不含第一谐波，两个坐标的边界加权平均均为零。它们的能量均为 $\pi$，分母分别为 $\pi(1+\epsilon/2)$ 与 $\pi(1-\epsilon/2)$。这里用到 $\cos^2\theta=(1+\cos2\theta)/2$、$\sin^2\theta=(1-\cos2\theta)/2$。取分母较大的试函数，得上界 $(1+|\epsilon|/2)^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 共形映射 $z\mapsto Rz$ 保 Dirichlet 能量，且边界质量拉回为常权 $R$。因此第一正值 $1/R$，周长为 $2\pi R$，周长归一化值仍是 $2\pi$。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 径向非零模式必须满足 $w_-A_-+w_+A_+=0$，可以选 $A=(w_+,-w_-)^{\mathsf T}$。线性插值导数为 $-(w_-+w_+)/(2T)$，故向外导数为 $(w_-+w_+)(1,-1)^{\mathsf T}/(2T)$。而 $WA=w_-w_+(1,-1)^{\mathsf T}$，所以广义特征值正是 (38.2)。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 令 $g_0$ 为给定端值的方程 $g_0''=k^2g_0$ 的解。分部积分给能量 $[g_0g_0']_{-T}^T=A^{\mathsf T}D_k A$。任何其他可行函数为 $g_0+h$ 且 $h$ 两端为零；能量交叉项分部积分后为零，差额是 $\int((h')^2+k^2h^2)\,dt\ge0$。让较大频率的极小函数作较小频率的试验，降下 $(k_{\rm large}^2-k_{\rm small}^2)\int g^2\,dt>0$，故极小能量也随频率严格增大。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** $1\tanh1<1$；$e^3>5$ 使 $\tanh(3/2)>2/3$，故 $(3/2)\tanh(3/2)>1$。乘积严格递增，夹住唯一临界值。$T\downarrow0$ 时由 $\tanh T=T+O(T^3)$ 知 (38.3) 主项为 $4\pi T$；$T\to\infty$ 时最小项最终是 $1/T$，值为 $4\pi/T$。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** $\coth(\log3)=5/4$、$\operatorname{csch}(\log3)=3/4$，所以
+$$
+\det(D_1-\sigma W)=1-\frac{15}4\sigma+2\sigma^2.
+$$
+两根为 $(15\pm\sqrt{97})/16$。径向差动值为 $3/(2\log3)>1$，而角向的较小根至多 $1/3$（取同值端向量的 Rayleigh 商已等于 $1/3$）。因此第一正值是 $(15-\sqrt{97})/16$，正弦与余弦各出现一次。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 临界式为 $T_0=\coth T_0$，故 $\cosh^2T_0+T_0^2=T_0^2\cosh^2T_0$，未缩放边界点的半径为 $T_0\cosh T_0$。缩放因子为 $1/(T_0\cosh T_0)$。原柱坐标的边界长度元为 $\cosh T_0\,d\theta$，所以两边的缩放后权均为 $1/T_0$。用 (38.3) 或径向差动值可得 $\sigma_1=1$。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** $k=2m$，故 (39.4) 给 $\sigma_{\cos}=2-\varepsilon+O(\varepsilon^2)$、$\sigma_{\sin}=2+\varepsilon+O(\varepsilon^2)$。对充分小的正 $\varepsilon$，余弦分支严格较低，因为二者之差的主项为 $2\varepsilon>0$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** $k=m=3$，(39.7) 给 $\sigma_{\cos}=3+3\varepsilon^2/4+O(\varepsilon^3)$，$\sigma_{\sin}=3-3\varepsilon^2/4+O(\varepsilon^3)$。两个到达频率 $+3$、$-3$ 的模可经共同中间模零相互耦合，分母 $|0|-3=-3$，故有效矩阵的非对角元为 $-9/[4(-3)]=3/4$。丢掉平直 Fourier 常值模就会漏掉这一项；正本征函数只要求加权边界均值为零，不要求平直均值为零。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** $m=2$ 时系数的公共前因子为 $-1$。对 $k=3$，分母分别为三及 $|2-3|-2=-1$，所以 $c_{2,3}=-(1/3-1)=2/3$；对 $k=5$，分母为五及一，故 $c_{2,5}=-(1/5+1)=-6/5$。两种 $k$ 都不整除 $2m=4$，所以正负频率属于不同剩余类，复共轭交换，充分小幅度下两支在各自问题中完全相等。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** $k=2\ne6=2m$，一阶系数零；(39.6) 中两分母 $2$、$|3-2|-3=-2$ 倒数相消，故二阶系数也零。不过 $2\mid 6$，正负频率属于同一剩余类，余弦与正弦没有不同剩余类保护。只能从前两阶计算得到两支均为 $3+O(\varepsilon^3)$，不能凭这一事实证明完全等谱。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** $\rho_r$ 是 $\phi_r$ 的边界弧长伸缩率。共形不变的 Dirichlet 能量及边界换元使加权商与均匀商在 $f=g\circ\phi_r$ 的一一对应下相等，因此极小极大值全部相同。对应频率 $m$ 的实本征函数边界值为 $\operatorname{Re}(\phi_r(e^{i\theta})^m)$ 与 $\operatorname{Im}(\phi_r(e^{i\theta})^m)$；它们由均匀权的两本征函数复合得到，也可对能量型和质量型双线性配对换元验证。$m=1$ 时，$2r\cos\theta$ 的二阶贡献分别为 $+r^2,-r^2$，$2r^2\cos2\theta$ 的一阶贡献分别为 $-r^2,+r^2$，都抵消为零。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** 若 $f_n\ne0$ 且 $f_{n+N}\ne0$，必须同时有 $|n|\le M$ 与 $|n+N|\le M$，从而 $N\le2M$，矛盾。故 (40.1) 的每项都零。但是 $\rho_N f$ 通常含 $n\pm N$ 的高频，$\Lambda f$ 仍只含原来频率，所以这些测试函数一般并不满足精确加权本征方程。质量型在某个试验子空间恰不改变，只给该子空间的 Rayleigh 商，不代表算子保持这一子空间。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** $\delta_N=(1/2)\sqrt{2/800}=1/40$。第一正均匀值 $\lambda_1=1$，所以 $\delta_N(\lambda_1+1)=1/20<1$，上界适用。代入 (40.3) 得 $20/21\le\sigma_{800,1}\le20/19$，仅凭这一通用估计并未给出更精确的下降方向。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** $N-m-m(1+|a|)=20-2-3=15>0$，故 (40.5) 给下降至多 $4(1/4)/(2\cdot15)=1/30$，即 $2-1/30\le\sigma\le2$。由 (40.6) 的首项近似为 $2-4(1/4)/(2\cdot20)=79/40$；这不是有限 $N$ 的精确频率，仍有高阶余项。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 复共轭将 $e^{in\theta}$ 送到 $e^{-in\theta}$，因 $N>2m>0$，两个剩余类彼此不同。$\Lambda$ 的 Fourier 系数 $|n|$ 对变号不变，而密度是实值函数，故共轭与广义本征方程相容；共轭也是可逆等距（反线性）映射，两个子空间的能量及质量值完全相同。由 Rayleigh 商的极小极大原理或直接变换本征函数，两谱全同，特别第一值严格相等。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** $N>2m$ 时 (39.6) 为 $-m^2[1/N+1/(N-2m)]/4=-m^2/(2N)+O_m(N^{-2})$，乘小幅度平方后正与 (40.6) 的首项趋同。固定 $m=1,a=1/3$，(40.6) 给双频率 $1-1/(18N)+O(N^{-2})$。第 39 章控制的是在每个固定 $N$ 下幅度趋零，余项 $O(\varepsilon^3)$ 的常数可依赖 $N$，且固定幅度时它未明确随 $N$ 衰减。因此必须像第 40.4 节那样独立控制高频预解及余项，才有这条固定幅度的渐近式。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 平均的平方为 $|H|^{-2}\sum_{h,k}\rho(hk)$，因每个元素出现 $|H|$ 次，恰为原平均。又幺正性使 $\rho(h)^*=\rho(h^{-1})$，在群中取逆只重排求和，所以平均自伴。平均的像被每个 $H$ 元素固定（左乘重排），而任一不变向量被平均保持，故为所述正交投影。有限维正交投影的迹就是像维数，因此重数为字符平均。一般群表示中的各矩阵不要求可交换，故无需同时对角化；上述论证完全依赖群乘法和幺正性。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** $aH$ 固定等价于 $a^{-1}ga\in H$；每个符合条件的陪集恰带来 $|H|$ 个满足该条件的 $a$。对每个属于 $\mathcal C(g)\cap H$ 的共轭值，送到它的 $a$ 数为 $|Z_G(g)|$（两个代表之左商中心化 $g$）。计数相除即 (41.3)。反推时先由单位元的置换迹 $[G:H]=[G:K]$ 得 $|H|=|K|$，否则 (41.3) 只保证各共轭类所占的比例相同；已知分母一样后即可得到实际数量相同。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** $g-I=E_{12}$ 的秩一，核维二，因此点集的固定向量有 $2^2-1=3$ 个；转置秩一样，线集也固定三条。对三循环 $h$，固定向量恰为三坐标相同的向量，核维一，非零仅 $(1,1,1)$，所以点集固定一个点；其转置为反方向三循环，固定空间仍维一，所以线集也固定一条。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 首个基向量可选七个，第二个不能在首向量的一维张成内，有 $8-2=6$ 个选择；第三个不能在前两者的二维张成内，有 $8-4=4$ 个选择。总数 $7\cdot6\cdot4=168$。若固定首向量，则仅剩六乘四等于 24 种选择。若规定一个二维平面 $L_0$ 被保持，选它的一组固定基作为原基前两个向量，其像在 $L_0$ 内依次有 $3,2$ 种独立选择，第三个补基向量可任取平面外任一向量（四种），故同样 $3\cdot2\cdot4=24$。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 对正规子群，若它与某个共轭类有非空交，则包含该整个共轭类。几乎共轭要求每类交数相同，所以对所有共轭类两者包含情况一致，得 $H=K$。单是大小相同不足以保证：在 $C_2\times C_2$ 中两个不同的二阶因子子群都正规同阶，但非平凡元素不同；群为阿贝尔，所以其共轭类各只有一个元素，两子群自然不几乎共轭。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**解 42.1。** $(B^{\mathsf T}B)_{pq}$ 数包含 $p,q$ 的共同平面。$p=q$ 有三个平面，$p\ne q$ 时两非零向量线性独立，唯一平面为二者张成。故 Gram 矩阵为 $2I+J$，特征值九（常数）、二（零均值）。计算
+$$
+(2I+J)(\tfrac12 I-\tfrac1{18}J)=I
+$$
+利用 $J^2=7J$；再右乘 $B^{\mathsf T}$ 并用 $JB^{\mathsf T}=3J$，给 (42.3)，因 $B$ 可逆，这确是双侧逆。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**解 42.2。** 写 $v=v_0+v_\perp$，$v_0=P_0v$、$v_\perp=(I-P_0)v$。由 Gram 矩阵，$\|Bv_0\|=3\|v_0\|$、$\|Bv_\perp\|=\sqrt2\|v_\perp\|$，两像正交。故 $Uv=B(v_0/3+v_\perp/\sqrt2)$ 的范数平方为 $\|v_0\|^2+\|v_\perp\|^2=\|v\|^2$。每行三个一使 $Bv_0=3v_0$（按两个七标签空间的常数向量识别），所以归一化后保持常数不变。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**解 42.3。** 对每个 $g$，
+$$
+\widetilde f_{gL}=\sum_{p\in gL} f_p
+=\sum_{q\in L}f_{gq}
+=\rho(g)\sum_{q\in L}f_q=\rho(g)\widetilde f_L.
+$$
+若基线标签 $L_0$ 处的函数为零，则传递性与上式使全部线分量为零。应用 $B^{-1}$ 恢复全部点分量即皆为零，故基点 $p_0$ 的原函数为零。下降操作因此不会把非零的原振型送成零。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**解 42.4。** 设原商函数为 $f$，其提升在 $X$ 的范数平方为 $|H|\|f\|_{X/H}^2$；七分量族的范数平方为此量的七倍。$U$ 保持七分量总范数，而线分量的范数又全部一致且新商覆盖次数为 $|K|=|H|$，故下降后原商、新商范数相同。若七分量零均值，$B^{\mathsf T}B=2I+J$ 在这部分等于 $2I$（同样作用于以 $L^2(X)$ 向量为分量的直和），所以普通 $B$ 使整个族范数乘 $\sqrt2$，下降后新商的范数也乘 $\sqrt2$。常数族则乘三，普通 $B$ 不是幺正移植。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**解 42.5。** $V$ 不变意味着 $V\,\rho(g)f=\rho(g)(Vf)$，而 $\Delta$ 本来等距不变，故 $\Delta+V$ 与所有群作用交换。按点标签形成七分量，$B$ 或 $U$ 的常数系数求和也交换该算子的逐分量作用，所获线标签族下降后就满足对应的 $\Delta+V$ 特征方程。若 $V$ 并不满足不变性，第一步交换关系已失败，甚至可能不下降到相应商面，因此不能照搬。微分形式上的外微分 $d$ 与拉回交换，又与固定矩阵的有限求和交换，故每次移植都和 $d$ 相容，给不同次数间自然的复形同构；再由等距作用和伴随可得到 Hodge Laplace 的谱相容性。
+
+</div>

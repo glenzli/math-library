@@ -89,6 +89,46 @@
       "title": "第十五章　五维以上的方差密度与正则凝聚窗口"
     },
     {
+      "id": "canonical-fermi-conditioning-and-local-limit",
+      "file": "16_canonical_fermi_conditioning_and_local_limit.md",
+      "title": "第十六章　固定费米子总数后，少数能级还能当成独立的吗"
+    },
+    {
+      "id": "fermi-block-fluctuations-under-fixed-number",
+      "file": "17_fermi_block_fluctuations_under_fixed_number.md",
+      "title": "第十七章　看的是一大片能级时，总数约束删掉哪一份涨落"
+    },
+    {
+      "id": "bose-permutation-cycles-and-conditioned-poisson-partition",
+      "file": "18_bose_permutation_cycles_and_conditioned_poisson_partition.md",
+      "title": "第十八章　玻色配分和中的排列循环与固定总数"
+    },
+    {
+      "id": "thermal-bose-coherent-mixture-and-permanental-counts",
+      "file": "19_thermal_bose_coherent_mixture_and_permanental_counts.md",
+      "title": "第十九章　热玻色气体换到位置基后为何产生同向涨落"
+    },
+    {
+      "id": "uniform-symmetric-bose-states-and-sphere-mixtures",
+      "file": "20_uniform_symmetric_bose_states_and_sphere_mixtures.md",
+      "title": "第二十章　固定数目的玻色粒子，为什么均匀分布并不等于各粒子独立选择模式"
+    },
+    {
+      "id": "weighted-canonical-bose-product-mixtures-and-reductions",
+      "file": "21_weighted_canonical_bose_product_mixtures_and_reductions.md",
+      "title": "第二十一章　模式能量不相等，固定粒子数的玻色态怎样仍写成球面积态混合"
+    },
+    {
+      "id": "canonical-fermi-elementary-symmetric-negative-covariance",
+      "file": "22_canonical_fermi_elementary_symmetric_negative_covariance.md",
+      "title": "第二十二章　固定数费米粒子的两个占据，为何在任意正权下精确反相关"
+    },
+    {
+      "id": "canonical-fermi-nested-coupling-and-negative-association",
+      "file": "23_canonical_fermi_nested_coupling_and_negative_association.md",
+      "title": "第二十三章　增加一个固定粒子时能否只增不减，块占据为何也具有负关联"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

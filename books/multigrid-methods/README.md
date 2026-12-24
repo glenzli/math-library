@@ -19,6 +19,14 @@
 11. [只在一个方向变粗，能否得到统一的 V 循环](11_semicoarsening_and_uniform_block_vcycles.md)
 12. [加性子空间校正的稳定分解与谱界](12_additive_subspace_correction_and_stable_decomposition.md)
 13. [乘法子空间校正的收缩恒等式](13_multiplicative_subspace_correction_and_exact_contraction.md)
+14. [几次平滑一起设计，为什么比反复用同一步更快](14_chebyshev_smoothing_and_certified_spectral_windows.md)
+15. [低谱有一截不在粗空间，会给两网格留下多少误差](15_coarse_space_angles_and_polynomial_two_grid_certificates.md)
+16. [粗网格把哪两条波纹看成同一条](16_periodic_poisson_alias_pairs_and_exact_coarse_symbols.md)
+17. [周期两网格的一轮误差，为什么恰好剩九分之一](17_weighted_jacobi_two_grid_exact_factor_and_many_sweeps.md)
+18. [调和帽函数的全层次能量正交](18_hierarchical_harmonic_hats_and_energy_orthogonality.md)
+19. [加权链的格林矩阵、行列式与分层协方差](19_weighted_chain_green_kernel_and_hierarchical_covariances.md)
+20. [图聚合加权近似与两网格收缩](20_graph_aggregation_weak_approximation_and_two_grid_convergence.md)
+21. [谱聚合自适应特征方向与高对比度证书](21_adaptive_aggregate_eigenmodes_and_contrast_independent_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -31,3 +39,9 @@
 第八章把调和消去从一维链推广到一般接地图；第九章用能量比较验证粗矩阵删边、块近似与延拓误差。第十章讨论矩形各向异性网格的松弛盲点与整行改进；第十一章证明半粗化及块松弛 V 循环的统一收缩。
 
 第十二章把加性校正的逆能量写成最小稳定分解；第十三章借三角因子精确求出顺序乘法校正的收缩量。
+
+第十四章用连续谱窗上的切比雪夫极小极大多项式设计平滑；第十五章叠合低谱粗空间角给对称两网格及预条件谱证书。
+
+第十八章在累积阻力坐标上构造所有层的正交调和帽函数，得到精确能量截断误差；第十九章从层次基推出逆矩阵、行列式和格林核，再解释高斯二次型中的独立偏差与节点协方差。
+
+第二十章用块内加权路径常数证明粗空间逼近性和对称两网格收缩；第二十一章用局部广义特征方向建立不依赖权重对比度的收缩及预条件证书。

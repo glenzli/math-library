@@ -29,6 +29,16 @@
 21. [幂律跳跃怎样变成分数阶的热方程](21_stable_generator_and_fractional_heat.md)
 22. [按累计波动而不是秒数，给连续鞅换一只钟](22_continuous_martingale_quadratic_variation_clock.md)
 23. [局部时走一格，现实中要等多久](23_inverse_brownian_local_time_and_stable_subordinator.md)
+24. [挪动整条布朗路径，怎样给终值求导](24_malliavin_derivative_and_gaussian_duality.md)
+25. [终值可以依赖未来，为什么积分系数不用未来](25_clark_ocone_adapted_gradient_representation.md)
+26. [布朗运动在正半轴待多久：两只时钟给出的反正弦律](26_brownian_positive_occupation_and_arcsine_law.md)
+27. [把布朗桥转一个圈：占据时间等于随机秩](27_brownian_bridge_cyclic_ranks_and_occupation.md)
+28. [多维布朗运动的半径、平方半径与零边界](28_bessel_radii_squared_diffusions_and_boundary.md)
+29. [三维 Bessel 半径为何是长期保持正值的布朗路径](29_bes3_doob_transform_and_positive_conditioning.md)
+30. [随机欧拉法怎样沿同一条布朗路径逼近](30_euler_maruyama_strong_error_and_sharpness.md)
+31. [补上平方增量以后，为什么还可能缺一块面积](31_scalar_milstein_and_missing_levy_area.md)
+32. [有反射边界的扩散，怎样直接求平衡密度和时间平均](32_reflected_diffusion_invariant_density_and_neumann_poisson.md)
+33. [反射扩散的时间平均怎样波动，边界推动又有多快](33_reflected_diffusion_occupation_clt_and_regulator_rates.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -47,3 +57,13 @@
 第二十章从有限跳跃截断严证无限活动 Lévy 的 Itô 公式、强生成元及补偿阈值换算。第二十一章从对称跳型读出分数 Laplace 符号、稳定密度和分数热方程的指定类唯一性。
 
 第二十二章以二次变差的右反时间和有界指数鞅证明连续鞅的布朗表示，区分随机时钟与独立时钟。第二十三章将布朗逆局部时化成首达时，证明独立增量并从 Poisson 跳和读出稳定指数及矩阈值。
+
+第二十四章从确定的布朗方向构造 Malliavin 导数，用高斯分部积分证明可闭并给路径平方积分与指标反例。第二十五章由条件热积分推导 Clark–Ocone 的适应投影和方差公式，区分路径导数与一般平方可积鞅表示。
+
+第二十六章拼接两侧带罚率的常微分方程，得指数观察时钟下独立的两个 Gamma 时间，并推出固定时长反正弦律。第二十七章用布朗桥循环不变性证明占据比例均匀，给出有限环的平手反例，并区分峰值时刻、峰高和振幅。
+
+第二十八、二十九章用多维布朗半径构造整数维 Bessel 过程，利用调和环域计算撞击和零边界，再由杀死热核、径向密度与条件概率精确连接三维半径和长期保持正值的一维布朗运动。
+
+第三十章用同一布朗驱动的插值、二阶最大估计和 Gronwall 证明 Euler–Maruyama 强半阶，并给精确锐例。第三十一章以局部条件均值和方差证明标量 Milstein 强一阶，再用双布朗积分的条件投影给仅看网格增量的信息下界。
+
+第三十二章求正则区间反射扩散的零通量密度及Neumann Poisson方程，并由实际占据误差论证唯一不变分布。第三十三章由鞅时钟求任意初值的时间平均CLT、显式渐近方差/协方差和两端推动的长期增长率。

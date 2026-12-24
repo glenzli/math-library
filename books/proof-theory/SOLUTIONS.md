@@ -1110,3 +1110,1150 @@ $$
 **习题 23.5 解。** 可令 $x:A,z:A$，则 $\langle x,z\rangle:A\otimes A$。若用一个新的 $w:A$ 代入 $x$，两个分支分别使用 $w$、$z$，上下文 $w:A,z:A$ 合法。若改用 $z$ 自己代入，得到 $\langle z,z\rangle$；自由名字 $z$ 变成两次，不能由同一个只含一次声明的上下文来类型化。这里不是代入的捕获问题（没有绑定），而是两份上下文有共同名字，违背线性应用或组对分割的必要条件。
 
 </div>
+
+
+
+## 第二十四章
+
+[返回章末习题](24_additive_linear_rules_and_cut_elimination.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解 24.1。** 将两份 $p\vdash p$ 作为 $\&R$ 的输入，得到 $p\vdash p\mathbin{\&}p$；用 $p\vdash p$ 作 $\&L_1$ 的输入，得到 $p\mathbin{\&}p\vdash p$。若 $p\vdash p\otimes p$ 在新系统可证，则由推论 24.2 的保守性，老的乘法系统也可证明它。然而原乘法系统的资源平衡条件在这里要求 $e_p=2e_p$，不成立。这是对仅含旧公式的结论先作保守性回退之后的反证，不是把旧的资源计数增加给所有含加法的证明。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解 24.2。** 第一棵树以 $p\vdash p$ 开始，用 $\oplus R_1$ 得 $p\vdash p\oplus q$。第二棵树的左分支由 $p\vdash p$ 用 $\oplus R_2$ 得 $p\vdash q\oplus p$，右分支由 $q\vdash q$ 用 $\oplus R_1$ 得 $q\vdash q\oplus p$；再以 $\oplus L$ 合并。原切的两边均以 $p\oplus q$ 为主公式。第一棵树已明示选择 $p$，所以只保持第二棵树的左分支，将初始式 $p\vdash p$ 与它沿 $p$ 切合。这个切直接返回左分支，得到无切 $p\vdash q\oplus p$。丢弃的是用于另一种输入选择的备用论证，不是当前前件里的一份 $q$。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解 24.3。** 记 $P$ 为将两份初始式 $p\vdash p$、$q\vdash q$ 用张量右组合的证明。第二棵树的共享两支是 $p\otimes q\vdash q\otimes p$ 及 $p\otimes q\vdash p\otimes q$。切越过 $\&R$ 后，对前一支用 $P$ 得 $p,q\vdash q\otimes p$；可先拆主切，再以 $q\vdash q,p\vdash p$ 作张量右。后一支以初始式为输入，切去时直接回到 $P$，得到 $p,q\vdash p\otimes q$。因此重新用 $\&R$ 得
+$$
+p,q\vdash(q\otimes p)\mathbin{\&}(p\otimes q).
+$$
+$\&R$ 的两份证据共享的是同一个上下文，不把这两份上下文相加。虽然 $P$ 的树可在两个分支里各写一遍，结论中仍是 $p,q$ 各一次。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解 24.4。** $0\vdash p$ 由 $0L$，$p\vdash p$ 由初始式，二者用 $\oplus L$ 得 $0\oplus p\vdash p$。由 $p\vdash p$ 用 $\oplus R_2$ 即 $p\vdash0\oplus p$。对 $\top\vdash p$，后件原子没有右引入；前件 $\top$ 又没有左引入，而它不是初始式或 $0L$ 的结论，故不可证。$p\vdash0$ 也不是初始式，其原子前件没有左引入，且没有 $0R$，故不可证。$\top R$ 只让目标 $\top$ 无需证明，$0L$ 只让已经含不可能资源 $0$ 的分支无需证明；两条都不能替普通原子做同样操作。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解 24.5。** 无切树的末规则只能是 $\&R$ 或 $\oplus L$。若是 $\&R$，则必须有 $p\oplus q\vdash p$；该式的唯一末规则为 $\oplus L$，其中一支要证 $q\vdash p$，对于不同原子不可能。若最后是 $\oplus L$，则其中一支要证 $p\vdash p\mathbin{\&}q$；该式只能以 $\&R$ 收尾，又要证 $p\vdash q$，同样不可能。由切消去，不存在别的含切证明挽救任何一支。
+
+</div>
+
+## 第二十五章
+
+[返回章末习题](25_positive_linear_formulas_and_resource_supports.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解 25.1。** 两因子各选 $p$ 或 $q$，四种组合的束为 $2e_p,e_p+e_q,e_q+e_p,2e_q$。中间两束相同，故正规形可写为
+$$
+(p\otimes p)\oplus\bigl((p\otimes q)\oplus(q\otimes q)\bigr).
+$$
+$p\oplus q$ 的束只有 $e_p,e_q$，次数总和为一；原公式的每束次数总和为二。$p\otimes q$ 则只有中间的束，缺少两份同类原子的两个束。故三者皆非相互可证。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解 25.2。** 源支撑为 $\{e_p+e_r,e_q+e_r\}$，目标支撑还含 $e_r$。即使某些原子重名，$e_r$ 也只是一个总次数为一的束，不属于只含总次数二的源支撑。所以恰有源到目标的方向可证。倒推时先用 $\otimes L$，得到 $p\oplus q,r$；再用 $\oplus L$ 得 $p,r$ 和 $q,r$ 两分支。前者由两个初始式作 $\otimes R$ 得 $p\otimes r$，选最外析取的第一支。后者同样得 $q\otimes r$，先选内侧析取 $q\otimes r\oplus r$ 的第一支，再选最外析取的第二支。逆向的缺项正是 $e_r$。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解 25.3。** $p\oplus0$ 的支撑为 $\{e_p\}$，$q\oplus1$ 的支撑为 $\{e_q,\mathbf 0\}$，所以正规形是 $(p\otimes q)\oplus p$。空前件仅有 $\mathbf 0$，不在该集合，故第一式不可证。对于 $p$ 的前件，用初始式选择第一因子的 $p$，另一边取空上下文并用 $1R$ 后选择第二因子的 $1$ 支，再以 $\otimes R$ 合并。对 $p,q$ 的前件，各分到一边，分别以初始式选择 $p$ 支和 $q$ 支，最后作 $\otimes R$。后两个方向都具有无切证明。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解 25.4。** 若 $n$ 个二选一位置中选择 $p$ 的有 $k$ 个，得到 $k e_p+(n-k)e_q$。从 $k=0$ 到 $n$ 的每个值都能实现，并且由于 $p,q$ 不同，所得束两两不同，故只有 $n+1$ 个束。虽然表达式的选支路径仍有 $2^n$ 条，它们中许多只改变了哪几个位置选 $p$，没有改变 $p$ 的个数。例 25.4 的每个位置用不同的两种原子，所以没有这种合并。定理 25.1 只看确实出现的束，不看一个束出现过多少次。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解 25.5。** 两份 $p\vdash p$ 作为 $\&R$ 的前提就得到 $p\vdash p\mathbin{\&}p$，但它们是同一个前件面对两种要求的准备，并非同时输出两份 $p$。若 $p\mathbin{\&}q\vdash p\otimes q$ 可无切证明，末步若为 $\&L_i$，则需要用单个原子证明 $p\otimes q$，由正片段资源判据不可能；若为 $\otimes R$，这一个带 $\&$ 的前提只能交给一边，另一边要从空前件证明原子，同样不可能。
+
+若末式为 $p\otimes q\vdash p\mathbin{\&}q$，以 $\&R$ 结束须从 $p\otimes q$ 分别得 $p$ 和 $q$，这两式都因多出一份资源而不满足正片段判据；以 $\otimes L$ 结束则先得到 $p,q\vdash p\mathbin{\&}q$，该式只能用 $\&R$，同样有两份不成立的正片段前提。故这些相继式无切不可证，切消去表明一般也不可证。这里正片段判据只用在真正没有 $\&$ 的子问题上，不能替含 $\&$ 的整个相继式决定可证性。
+
+</div>
+
+
+## 第二十六章
+
+[返回章末习题](26_exponentials_and_two_zone_linear_sequents.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解。** 令可重用区为 $\{p\}$。对每份初始式 $p;p\vdash p$ 用一次 $\mathrm{Copy}$，得两份 $p;\varnothing\vdash p$。张量右规则把空线性区与空线性区相加，并共享同一个可重用区，得到 $p;\varnothing\vdash p\otimes p$。单区中从两份 $p\vdash p$ 得 $p,p\vdash p\otimes p$，用两次 $D_!$ 得 $!p,!p\vdash p\otimes p$，再以 $C_!$ 合为一份 $!p$。前者显式共享许可区，后者在两个子证明都用完之后用受限收缩归并许可。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解。** 从带可重用上下文的初始式 $p;q\vdash q$ 开始。用一次 $!L$，在结论中保留 $p$ 仍属于可重用区，得到 $p;!p,q\vdash q$；这个位置的 $!L$ 前提仍然只需要 $\{p\}\cup\{p\}=\{p\}$。第二次 $!L$ 把最后一份许可移出该区，得 $\varnothing;!p,!p,q\vdash q$。单区平写后先从 $q\vdash q$ 用一次 $W_!$ 得 $!p,q\vdash q$（这是初始式中可重用背景的平写），保留许可的那步 $!L$ 再给一次 $W_!$，移走最后一份许可的那步不改变平写式。若把 $!p$ 换成 $p$，既不能用 $!L$ 把普通资源移回许可区，也不能在单区对 $p$ 用 $W_!$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解。** 取初始式 $!A\vdash !A$。它的前件是完整的叹号前提，可用 $!R$ 得 $!A\vdash !!A$。仍从这个初始式出发，取 $D_!$ 的公式为 $!A$，把前件的 $!A$ 改成 $!!A$ 且后件不变，得 $!!A\vdash !A$。虽然两个独立相继式都成立，但第一次提升时真实前件是 $!A$ 而不是 $A$。由没有叹号的原子初始式不能按这个规则直接得到它的提升。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解。** 将第一份证明用 $!R$ 得 $\Gamma;\varnothing\vdash !B$；将第二份用 $!L$ 得 $\Gamma;\Delta,!B\vdash C$。沿 $!B$ 做切，得到 $\Gamma;\Delta\vdash C$。取 $\Gamma=\{p,p\multimap q\}$。对带此背景的 $p,q$ 各自的初始式做 $\multimap L$，得 $\Gamma;p,p\multimap q\vdash q$；将两次线性出现各用一次 $\mathrm{Copy}$ 消去，得 $\Gamma;\varnothing\vdash q$。另在 $\Gamma\cup\{q\}$ 中用两次 $\mathrm{Copy}$ 取到两份空线性区的 $q$，张量右规则给 $\Gamma\cup\{q\};\varnothing\vdash q\otimes q$。应用刚证明的替换规则即得目标。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解。** 在可重用区 $\{p,q\}$ 里，分别从初始式用 $\mathrm{Copy}$ 取到空线性区的 $p$ 和 $q$，用 $\otimes R$ 得 $\{p,q\};\varnothing\vdash p\otimes q$。这时才用 $!R$，因为整个线性区为空。然后先将 $q$ 用 $!L$ 移到线性区，得 $p;!q\vdash !(p\otimes q)$；再将 $p$ 移出，得 $\varnothing;!p,!q\vdash !(p\otimes q)$。最后用 $\otimes L$ 把这两次线性出现合成一份 $!p\otimes !q$，再平写即题给相继式。提升没有直接作用在仍含一份线性张量资源的步骤上。
+
+</div>
+
+## 第二十七章
+
+[返回章末习题](27_intuitionistic_embedding_and_linear_resource_countermodels.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解。** 翻译是 $!p\multimap(!q\multimap p)$。由初始式 $\{p,q\};p\vdash p$ 和 $\mathrm{Copy}$ 得 $\{p,q\};\varnothing\vdash p$。对 $q$ 用 $!L$、再作 $\multimap R$，得到 $\{p\};\varnothing\vdash !q\multimap p$。对 $p$ 做同样两步，得到 $\varnothing;\varnothing\vdash !p\multimap(!q\multimap p)$。最里层 $q$ 处在可重用区，本来只是可选许可，不需要产生一次线性取用。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解。** 写 $D=!p\oplus !q$、$E=!q\oplus !p$，翻译是 $!D\multimap E$。可重用背景取 $\{D\}$。两支由初始式 $D;!p\vdash !p$、$D;!q\vdash !q$ 分别用 $\oplus R_2$、$\oplus R_1$ 得 $D;!p\vdash E$、$D;!q\vdash E$。线性前件的不同部分恰好是所选分支对应的 $!p$、$!q$，共同部分为空。用 $\oplus L$ 得 $D;D\vdash E$，再由 $\mathrm{Copy}$ 得 $D;\varnothing\vdash E$。最后 $!L$ 移出许可给 $\varnothing;!D\vdash E$，$\multimap R$ 给空前件的翻译。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解。** 第一条读作 $\{1\}+\{1\}=\{2\}\subseteq\{1\}$，第二条读成 $\{1\}\subseteq\{1\}+\{1\}=\{2\}$，均不成立。因此既不能总丢弃一份普通前提，也不能总把一份普通前提同时交给张量两边。若提升不检查前件，便能对初始式 $p\vdash p$ 直接做提升，得到 $p\vdash !p$，而该赋值下读成 $\{1\}\subseteq\varnothing$。所以这个改动确实破坏模型可靠性。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解。** 记 $P=\{1,3\}$、$Q=\{2,4,6\}$。要使 $k+P\subseteq Q$，必须同时有 $k\in Q-1=\{1,3,5\}$、$k\in Q-3=\{-1,1,3\}$，即 $k\in\{1,3\}$。所以 $P\Rightarrow Q=\{1,3\}$，且 $P+(P\Rightarrow Q)=\{2,4,6\}=Q$，所需包含成立。在系统内，用 $p\vdash p$、$q\vdash q$ 作一次 $\multimap L$ 得 $p,p\multimap q\vdash q$，再作一次 $\otimes L$ 把前件两项合成 $p\otimes(p\multimap q)$。这份证明不依赖本题的特定集合值。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解。** 取 $P=\{1\}$、$Q=\{-1\}$。$P+Q=\{0\}$，所以 $!(P+Q)=\{0\}$；然而 $!P=!Q=\varnothing$，故 $!P+!Q=\varnothing$。于是反方向要求的包含 $\{0\}\subseteq\varnothing$ 不成立。两标签相互抵消，可以使合成资源通过提升的集合测试；它们各自不能参与这一许可。第二十六章给出的正方向仍成立，因为来自两份已有许可的推导可以在空线性区构造后提升。
+
+</div>
+
+## 第二十八章
+
+### 乘法证明结构与切换
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 取 $\vdash p^\perp,p$ 与 $\vdash q^\perp,q$，以 $p,q$ 为主公式用张量规则。图的顶点是 $p^\perp,p,T,q,q^\perp$，其中 $T$ 是张量顶点；边为公理边 $p^\perp-p,q-q^\perp$ 及子边 $p-T,T-q$。它正是按上述次序的五顶点路径，连通无圈。此结构没有 par，所以没有要删的子边。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 令张量内部的正负叶为 $p_1,p_1^\perp$，外部为 $p_2,p_2^\perp$。同号编号内的匹配是两条公理边 $(p_1,p_1^\perp),(p_2,p_2^\perp)$，前一条和两条张量子边组成三角，后一条独立。交叉匹配 $(p_1,p_2^\perp),(p_2,p_1^\perp)$ 则把两个外部顶点各挂到一条张量子边的末端，得到树。两者均为五顶点、四边，且两条公理边都连同名对偶原子；如果去掉出现编号，就丢失了区别这两个图的信息。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 代入 $k=4,c=3$，式 (28.2) 给 $t=3,u=2$。顶点数为 $8+3+2=13$，切换边数为 $4+6+2=12$。这些数不充分。例如取三个结论
+$$
+   p\otimes p^\perp,\quad
+        (p\otimes q)\wp q^\perp,\quad
+        (p^\perp\otimes r)\wp r^\perp .
+$$
+让第一个结论内部的两个叶互相匹配，余下的 $p$ 与 $p^\perp$ 配对，$q,r$ 各与其对偶配对。这具有正好上述数字，但第一个结论内的张量、公理三角在任意切换中都不被删掉。所以数字吻合并不消除圈。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 未切换图是三个顶点 $P,p,p^\perp$ 的三角形，$P$ 是 par 根。两种切换分别只保留 $P-p$ 或 $P-p^\perp$ 的子边，公理边 $p-p^\perp$ 始终保留，得到两条三顶点路径。从公理 $\vdash p,p^\perp$ 用一次 par 规则，正是增加根顶点 $P$ 的步骤；进入同一前提的两个公式不需要被分成两份证明。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 自然匹配只有两条互不相交的公理边，无圈而不连通。若有式 (28.1) 的推导，其自然图必须是树；任何允许的匹配在这个结论上都只能把同名对偶原子相接，故不存在推导。因此只要求无圈会把这个没有推导的结构误判为正确。以后若改变逻辑规则，例如允许 Mix，可能改变图判据，但不能在同一个系统里无理由省去连通性。
+
+</div>
+
+## 第二十九章
+
+### 切换树的有限序列化
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 以 $P$ 为 par 顶点、$T$ 为张量根。唯一圈为 $P-p-p^\perp-P$。边 $T-P$ 连接这个圈和其余顶点，因而是桥；边 $T-q$ 及公理边 $q-q^\perp$ 也是桥。删去 $T$ 后，一边是 $\vdash p\wp p^\perp$，由 $p$ 的公理经 par 得到；另一边是 $\vdash q,q^\perp$ 的公理。最后合并主公式 $p\wp p^\perp$ 与 $q$，把 $q^\perp$ 留在上下文，即恢复指定结构。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 唯一圈为 $T-P-p-p^\perp-T$，其中 $T$ 是结论张量根，$P$ 是 par 顶点。删 $P-p$ 边后这个圈被打开，$P-q-q^\perp$ 仍连在主体上，结果是树。反之删 $P-q$ 边，独立的 $q-q^\perp$ 被切走，而主体中的四边圈仍在，所以结果既不连通也不无圈。只看第一张图会放过第二种切换中的障碍。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 一种最后规则引入 $p\otimes q$，前提为 $\vdash p,p^\perp\otimes r,r^\perp$ 与 $\vdash q,q^\perp$；第一份由 $p,r$ 的公理经张量引入 $p^\perp\otimes r$。另一种最后规则引入 $p^\perp\otimes r$，前提为 $\vdash p^\perp,p\otimes q,q^\perp$ 与 $\vdash r,r^\perp$；第一份由 $p,q$ 的公理经张量引入 $p\otimes q$。两份推导都恰用了同名原子的同一匹配，只调换了两个可独立选择的分割顺序。这显示序列化未必唯一。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 结论 par 根删去，留下 $\vdash p\otimes q,p^\perp,q^\perp$，两条公理经张量即得这一结论。重新做 par 时，合并 $p\otimes q$ 与 $p^\perp$，把 $q^\perp$ 留在上下文。对每个原切换，par 根只是挂在 $p\otimes q$ 或 $p^\perp$ 的新叶；原输入图本来是一棵树，添一叶仍是树。这与恢复的推导一致。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 对末规则归纳即可。公理无圈；par 添一叶不造圈；张量的新顶点用两条边连接两份互不相交的前提图中的两个顶点，不可能闭合成圈；Mix 则完全不添边，只取图的无交并。故任一切换无圈。把 $p,q$ 的两份公理用一次 Mix 合起来，得到 $\vdash p,p^\perp,q,q^\perp$，它的图是两条孤立公理边，不连通。这个论证给了新规则下的必要性及一个例子，不证明反向序列化。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** $ac$ 的树路径由 $ab,bc$ 组成，$bd$ 的树路径由 $bc,cd$ 组成。按基顺序 $(ab,bc,cd)$，两列分别是 $(1,1,0)^{\mathsf T}$ 与 $(0,1,1)^{\mathsf T}$；限制到被换边的坐标 $(ab,cd)$，得到二阶单位阵。换后保留边 $bc$，另有 $ac,bd$，组成路径 $a-c-b-d$。各交换路径只含自己的被换边而不含另一项，所以此例中同时交换也不会互相破坏。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** $a$ 到 $y$ 的树路径为 $a-b-c-d-y$，$d$ 到 $x$ 的树路径为 $d-c-b-a-x$；两条路都经过 $ab,cd$，所以 $M$ 的四个条目全为 $1$。对角线条目保证单换成功，非对角线给出 $1\to2\to1$ 的二圈。两项都换时，先删 $ab,cd$，留下 $\{x,a\},\{b,c\},\{d,y\}$ 三个连通分支，再加 $ay,dx$；两条新边都只接首、末分支，中间的 $\{b,c\}$ 仍断开，另四点沿 $x-a-y-d-x$ 成圈。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 非对角线对应的箭头恰是 $1\to2\to3\to1$，没有二圈。任何单项主子矩阵是 $[1]$；任意两个指标中最多留一条箭头，对应的二阶矩阵可把指标重排成对角为 $1$ 的三角阵，均可逆。全选时，每一行恰有两个 $1$，故在 $\mathbb F_2$ 上，$M(1,1,1)^{\mathsf T}=0$，矩阵奇异。因而最小失败集合是 $\{1,2,3\}$。这个例子体现了三项成圈时，单项和成对的交换检查都可能漏掉失败。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 首先只看每个 par 及其两片叶：保留左子边，加上同组两片叶的公理边，得到三顶点路径。外层张量根用两条边接起这两条路径，于是基准图为树。每条备选边连接所属 par 到同组的右叶，在基准树中由本组左子边及本组公理边到达；不经过另一组 par 的边。所以 $M$ 是二阶单位阵，依赖图无箭头，四个主子矩阵（包括空矩阵）通过检验。也可以直接看到每组无论保留哪一边，都仍是一条三顶点路径。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 按定理 30.3 的同一矩阵论证，所求就是三顶点标号有向无环图数。对每对不同顶点去掉双向箭头的情形，则该对可无边、向其中一个方向连边或向另一个方向连边，一共三种。三对独立选择给 $3^3=27$ 个无二圈图。这样的三顶点图若还有圈，只能是经过全部三点的有向三圈。三对全部选边且形成有向三圈恰有两个方向，所以所求为 $27-2=25$。矩阵的非对角条目逐一对应箭头，因而计数没有再除以重排指标的倍数。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 记两份出现为 $p_1,p_1^\perp$ 和 $p_2,p_2^\perp$。切 $p_1,p_2^\perp$ 后，图是路径 $p_1^\perp-p_1-p_2^\perp-p_2$，两个端点仍为外部结论。删去两内点后，用公理边连接 $p_1^\perp$ 与 $p_2$。若反在同一份公理的正负两端之间加切，那两个顶点间的公理边和切边都是常保留边；它们是两条不同的边，合成长度二的圈，不论图的其余部分如何都不会得到树。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 给第一份张量的叶加下标 $L$，第二份张量的叶加下标 $R$。第一份的公理边把 $p_L$ 接到外部叶 $p_L^\perp$，把 $q_L$ 接到 $q_L^\perp$；第二份同样配对，但 $p_R^\perp,q_R^\perp$ 现在在 par 底下。拆去第一份张量根及第二份 par 根，留下原子切 $p_L-p_R^\perp$、$q_L-q_R^\perp$。前者的公理伙伴是 $p_L^\perp$ 与第二份张量的 $p_R$ 叶，后者是 $q_L^\perp$ 与其 $q_R$ 叶。因此最终的结论是左份两个负原子和右份的 $p_R\otimes q_R$，公理边为 $p_L^\perp-p_R$、$q_L^\perp-q_R$。两个原子切的四个内端彼此不同，先消哪一个都得到同样的两条边。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 设张量根是 $t$。原图每次切换都保留 $ta,tb$ 与公理边 $ab$，所以总含三角形 $t-a-b-t$。此外若 par 向 $c$ 保留子边，$d,d'$ 的公理边成为独立分支；另一选择时同样会留下 $c,c'$。改写后，删两旧根，新切为 $ac,bd$，其余三条公理边不变。此时没有 par，唯一切换就是路径
+$$
+ c'-c-a-b-d-d'.
+$$
+它是一棵树。因此这个局部改写能把一个不正确的结构变为正确结构；原结构正确推出改写后正确，不能反推原结构正确。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 对 $A$ 的二元联结词个数归纳。原子时就是一条公理边。若 $A=A_1\otimes A_2$，按归纳，两对 $A_i,A_i^\perp$ 按叶位置相配，各自的任一切换都是树。加新的张量根，用两条边接起这两棵树，然后加对偶 par 根；无论 par 保留哪一边，都只添一片叶，仍是树。若 $A$ 顶层是 par，交换 $A$ 和其对偶的角色即可，因为对偶是对合，左右叶位置不变。
+
+切接后，原来结构的 $A$ 中每片叶 $x$，经叶切边到恒等结构的 $A^\perp$ 中同位置的叶，再经恒等结构中的公理边到新的 $A$ 中同位置的叶 $x_{\rm new}$。因此原本的任何公理边都只会在落入旧 $A$ 的端点上接长一段；若两个端点都在旧 $A$，两端都如此延长。辅助图的路径端点判据正好把这些端点换成新的 $A$ 叶，不改变其余配对。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 没有 par，图只有一张，是路径
+$$
+ p_1^\perp-p_1-p_2^\perp-p_2-p_3^\perp-p_3-p_4^\perp-p_4 .
+$$
+相邻边交替为公理边和切边，路径两端是仅有的外部叶。先从左消切，依次合成公理边 $p_1^\perp-p_2$、$p_1^\perp-p_3$、$p_1^\perp-p_4$；先从右消切，依次合成 $p_3^\perp-p_4$、$p_2^\perp-p_4$、$p_1^\perp-p_4$。中间的匹配不同，最后均将 $p_1^\perp$ 与 $p_4$ 配对，和直接读取原路径两端一致。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 输入为 $p^\perp\wp p^\perp$，输出为 $p\otimes p$。将输入左叶配输出右叶、输入右叶配输出左叶。在任一切换中，两个输入叶分别由公理边接到输出张量的两片叶；输入 par 根又只接其一，所以图连通且无圈。这个配对与左接左、右接右的恒等网不同。两份交换网复合时，从外部输入左叶出发，先到第一份输出右叶，经叶切边到第二份输入右叶，最后到第二份输出左叶；右叶同理回到右叶。因此平方恰为恒等网。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** $A^\perp$ 是恰有 $n$ 片负叶的全 par 树，$A$ 是恰有 $n$ 片正叶的全张量树。任何公理匹配就是两组叶位置之间的双射，故至多有 $n!$ 种。对任一种双射，切换后的输入树是若干路径的无交并，每条路径恰以一片原子叶为下端：每个内部 par 顶点保留一条子边，且每个顶点至多有一条父边。每条路径于是恰由一条对应的公理边接到输出张量树上，结果是一棵树。所以所有 $n!$ 种均正确。复合时沿叶切边把第一份输出的第 $i$ 个位置接到第二份输入的第 $i$ 个位置。若先用置换 $\sigma$、再用 $\tau$，图的路径从 $i$ 依次经过 $\sigma(i)$、$\tau(\sigma(i))$，故配对为 $\tau\circ\sigma$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 把输入对偶树中的 $p^\perp,q^\perp,r^\perp$ 分别接到输出树中的 $p,q,r$，反向也用同名字的对偶叶相配。两方向的输入对偶树都是全 par，输出树都是全张量；切换后的输入每一分支恰有一片负叶，按上一题的同一理由由一条公理边接上输出树，因此两个网都正确。两方向复合后，每个外部原子沿接口按同名字回到原位置，外部公理配对就是恒等。这表明两个对象同构；公式树一棵先把 $p,q$ 结合，另一棵先把 $q,r$ 结合，仍然不是同一个对象。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** $p\to p$ 的结论为 $p^\perp,p$，恰有一对对偶叶，唯一的匹配是一条公理边，当然是树。$p\to p^\perp$ 的结论为 $p^\perp,p^\perp$，两片叶都为负；$p^\perp\to p$ 的结论为 $p,p$，两片叶都为正。后两者连要求的同名异号配对都不存在，所以映射数都是零，无需做任何切换树检验。第一种虽然得到一个匹配，这里仍检查了它的单边图确实是树。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 若有此网，其输入为 $r^\perp\wp I^\perp$、输出为 $r$。由于 $I^\perp$ 中不含名字 $r$，输入中的 $r^\perp$ 只能和输出中的 $r$ 配对。去掉输入 par 根后，留下这条独立公理边与非空的 $I^\perp$ 部分；后者与前者没有公理边相通。加回输入 par 根时，任一切换只保留一条子边，所以它接不上两个分支，不可能得到连通树。若 $I$ 是一个张量单位，至少必须有从 $r\otimes I$ 到 $r$ 的单位同构，因此不存在这样的单位对象。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 原恒等网的两个结论是 $p^\perp\wp q^\perp$ 与 $p\otimes q$。去掉第一棵树的 par 根，将 $q^\perp$ 与第二棵树包成新的 par 结论，得到外部结论
+$$
+ p^\perp,\qquad q^\perp\wp(p\otimes q).
+$$
+公理边仍分别将外部 $p^\perp$ 接到输出张量的 $p$ 叶，将 par 左叶 $q^\perp$ 接到输出张量的 $q$ 叶。逆操作移去输出 par 根，再把 $p^\perp,q^\perp$ 用 par 包回原输入树；叶位置与配对均完全恢复，所以又是原恒等网。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 求值的源是 $(p^\perp\wp q)\otimes p$，靶是 $q$。故它的结论为
+$$
+ (p\otimes q^\perp)\wp p^\perp,\qquad q .
+$$
+第一棵树中的 $p$ 接同一棵树的 $p^\perp$，第一棵树中的 $q^\perp$ 接第二棵树的外部 $q$。这是由 $1_{p^\perp\wp q}$ 的网去掉输出 par 根、再把输出中的 $p^\perp$ 与旧输入对偶树 $p\otimes q^\perp$ 包为一个输入 par 所得；恒等网正确，删去切换叶及添一片切换叶都保树，故求值网正确。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 第一次把 $(A\otimes B)\otimes D$ 视为 $(A\otimes B)$ 与 $D$ 的张量，故先移出 $D$，得到 $(A\otimes B)\to D^\perp\wp C$。第二次移出 $B$，得到
+$$
+ A\to B^\perp\wp(D^\perp\wp C).
+$$
+对最初输入对偶树，第一步只删去包着 $(A^\perp\wp B^\perp),D^\perp$ 的外层 par 根；第二步再删去包着 $A^\perp,B^\perp$ 的 par 根。每一步只是给输出新添一个 par，最后外围次序为 $B^\perp$、$D^\perp$、$C$。四棵原树 $A^\perp,B^\perp,D^\perp,C$ 内部的叶位置没有移动到别的原树，原公理匹配完全保留。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 去掉原输入 par 后，还有三棵边界树 $p^\perp,q^\perp,C$，其中 $C=p\otimes q$。这时 $q^\perp$ 已经经公理边接到 $C$ 的 $q$ 叶，后者通过子边接到 $C$ 根。若添加新的张量根 $t$，同时用两条边连到 $q^\perp$ 和 $C$ 根，就得到圈
+$$
+ t-q^\perp-q-C-t .
+$$
+张量的两条子边在每次切换中都保留，因而该圈不能被切换删去。正确的 par 包装只留两边中的一边，才能在原树上添一叶而不造圈。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 按定义，$\Lambda(\operatorname{ev}_{B,C})=1_{B\multimap C}$。以 $u=f$，对 $\operatorname{ev}_{B,C}$ 用 (33.3) 关于输入的等式，得到
+$$
+ \Lambda(\operatorname{ev}_{B,C}\circ(f\otimes1_B))
+    =1_{B\multimap C}\circ f=f .
+$$
+这证明给出的网有指定的柯里化。如果另一个网也有同一个柯里化，按 (33.2) 的双射，二者必须是同一个元素；也可对等式两边同时作逆包装，直接恢复同一原子匹配与原边界。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**34.1** 语言都是单点，故 (34.6) 中各全称条件只检查一个字。$aw=ab$ 的唯一解是 $w=b$，得 $A\backslash C=\{b\}$；$wb=ab$ 的唯一解为 $w=a$，得 $C/B=\{a\}$。$bw=ab$ 的首字母不符，故 $B\backslash C=\varnothing$；$wa=ab$ 的尾字母不符，故 $C/A=\varnothing$。取空字时，拼接结果分别只剩 $a$ 或 $b$，不会等于 $ab$，所以空字不进入任何一个答案。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**34.2** 两个无切推导为
+$$
+ \frac{A\Rightarrow A\quad B\Rightarrow B}{A,A\backslash B\Rightarrow B}\ \backslash L,
+ \qquad
+ \frac{A\Rightarrow A\quad B\Rightarrow B}{B/A,A\Rightarrow B}\ /L .
+$$
+现在取语言解释 $A=\{a\}$、$B=\{ab\}$，其中 $a\ne b$。左除是 $A\backslash B=\{b\}$，故 $A,A\backslash B$ 的上下文解释为 $\{ab\}$，而 $A\backslash B,A$ 的解释为 $\{ba\}$，不包含于 $B$。由可靠性，交换后那条相继式不能导出。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**34.3** 对任意候选 $x$，第一式由
+$$
+ x\le(a\cdot b)\backslash c
+ \ \Longleftrightarrow\ a\cdot(b\cdot x)\le c
+ \ \Longleftrightarrow\ b\cdot x\le a\backslash c
+ \ \Longleftrightarrow\ x\le b\backslash(a\backslash c)
+$$
+得到。第二式则走
+$$
+ x\le c/(a\cdot b)
+ \ \Longleftrightarrow\ (x\cdot a)\cdot b\le c
+ \ \Longleftrightarrow\ x\cdot a\le c/b
+ \ \Longleftrightarrow\ x\le(c/b)/a .
+$$
+相同下界集给同一元素。这些恒等式在每个模型中成立，因此两边朝任一方向写成相继式都有效，由代数完备性得可导。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**34.4** 先用 $B\Rightarrow B$、$C\Rightarrow C$ 证明 $B,C\Rightarrow B\cdot C$，再与 $A\Rightarrow A$ 用乘积右，得 $A,B,C\Rightarrow A\cdot(B\cdot C)$。分两次在左边依次打包 $A,B$ 与 $A\cdot B,C$，得到所求的相继式。反向先从 $A,B,C$ 在右边依次构造 $A\cdot B$、$(A\cdot B)\cdot C$；在左边先打包 $B,C$，再打包 $A,B\cdot C$。这两份推导均无切，且从头到尾的三个原始输入依次为 $A,B,C$。如果按别的次序排列，字母语言模型能以拼接字区分，故结合律不能替换为交换律。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**34.5** 削弱可用前提 $A\Rightarrow A$ 反驳：在其后添入 $B$ 得 $A,B\Rightarrow A$，解释 $A=\{a\}$、$B=\{b\}$ 时成了 $\{ab\}\subseteq\{a\}$，不成立。收缩可用两个恒等经 $\cdot R$ 得到的 $A,A\Rightarrow A\cdot A$ 反驳。若收缩掉一个 $A$，就会得到 $A\Rightarrow A\cdot A$，在 $A=\{a\}$ 的解释下要求 $\{a\}\subseteq\{aa\}$，也不成立。两个前提都有实际推导，可靠性因此排除了这两种规则对所有推导的普遍适用性。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**35.1** 从 $\Gamma,A\Rightarrow B$ 用 $/R$ 得 $\Gamma\Rightarrow B/A$。另用 $/L$ 合成两份右前提，得 $\Delta,B/A,\Lambda,\Theta\Rightarrow C$。对 $B/A$ 切割，结果是 $\Delta,\Gamma,\Lambda,\Theta\Rightarrow C$。消切时先用 $\Lambda\Rightarrow A$ 切入 $\Gamma,A\Rightarrow B$ 最右的 $A$，得 $\Gamma,\Lambda\Rightarrow B$；再把这份证明切入 $\Delta,B,\Theta\Rightarrow C$，得同一结论。新切公式依次是 $A$、$B$，都比 $B/A$ 小，且 $\Lambda$ 没有被插到 $\Gamma$ 之前。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**35.2** 原来的右结论是 $\Delta,\Lambda,F,\Omega,A\backslash B,\Theta\Rightarrow C$，指定出现并非主要公式 $A\backslash B$。上移后，先将 $\Xi\Rightarrow F$ 切入参数前提 $\Lambda,F,\Omega\Rightarrow A$，得到 $\Lambda,\Xi,\Omega\Rightarrow A$。另一前提 $\Delta,B,\Theta\Rightarrow C$ 保持不变。以新参数前提重做 $\backslash L$，得 $\Delta,\Lambda,\Xi,\Omega,A\backslash B,\Theta\Rightarrow C$。这仍把参数整段留在左除公式前方，且只替换指定的那个 $F$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**35.3** $A\Rightarrow A$ 是恒等，由 $/R$ 可得 $\Rightarrow A/A$。对另一式，空前提且后件顶层是右除，反向只可用 $/R$，得到 $A\Rightarrow A\backslash A$。左侧的原子不可拆，右侧只可用 $\backslash R$，得 $A,A\Rightarrow A$。它不是恒等，也没有可用的无切规则，所以搜索失败。作为语义复核，取 $A=\{a\}$，则 $A\backslash A$ 只含空字。没有字 $w$ 使 $wa$ 为空字，故 $(A\backslash A)/A=\varnothing$，而空前提所表示的单位不包含于它。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**35.4** 必要性用语言模型：把相继式中每个不同的原子解释为一个不同字母的单字语言，$1$ 解释为仅含空字的语言。两边的解释各含恰一个字，按乘积给出的次序拼接。若相继式成立，单点语言包含只能是两个字相同；这是对整个可含除法和切割的演算的可靠性，故额外猜切公式也不能改变必要条件。
+
+充分性从两边的共同原子串出发。按右边公式树的括号把原子串分段：每个原子由相应的恒等给出，单位子树使用空段和 $1R$，每个乘积子树用 $\cdot R$ 拼其两段。于是展开后的前提可导出指定后件。再按原来的左边公式树，在原先单位出现处用 $1L$ 插入单位，按树逐层用 $\cdot L$ 打包相邻两个输入，就恢复原前提。所有步骤无切，没有改变原子出现的先后。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**35.5** 由 $A\Rightarrow A$ 与 $B\Rightarrow B$ 用 $\backslash L$ 得 $A,A\backslash B\Rightarrow B$，再与一份 $A\Rightarrow A$ 用 $\cdot R$，得到 $A,A\backslash B,A\Rightarrow B\cdot A$。对于另一顺序，取 $A=\{a\}$、$B=\{ab\}$，则 $A\backslash B=\{b\}$。正确次序的前提乘积给字 $aba$；新次序将第二个 $A$ 移到左除之前，给字 $aab$。后件 $B\cdot A$ 的值仅含 $aba$，所以第二个相继式不成立，由可靠性不可导。虽然两边各使用相同数量的输入，位置本身就是资源条件。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**36.1** 对经典定理 $A\land B\to A$、$A\land B\to B$ 分别必然化，再用方框分配，得 $\Box(A\land B)\to\Box A$、$\Box(A\land B)\to\Box B$，合在一起给正向。反向使用经典定理 $A\to(B\to A\land B)$，在必然化后用两次分配，得到 $\Box A\to(\Box B\to\Box(A\land B))$。所必然化的都是已经证明的蕴涵，并没有从“某处假设 $A$”推出 $\Box A$。多项合取反复用二元式，空合取则是 $\top$；$\Box\top$ 由必然化直接是定理，故与 $\top$ 等价。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**36.2** 唯一世界没有后继，所有形如 $\Box C$ 的公式都空真。所以 $\Box p$ 真，$\Box(\Box p\to p)$ 亦真。可是 $p$ 假，从而 $\Box p\to p$ 假。Löb 实例的前件和后件分别是 $\Box(\Box p\to p)$ 和 $\Box p$，两者均真，故实例真。这个一世界模型满足有限传递反自反条件，直接展示了 Löb 有效与局部反省式 $\Box p\to p$ 无效可以同时发生。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**36.3** 令 $p$ 只在 $y$ 真。在 $x$ 的唯一后继 $y$ 上 $p$ 真，故 $x\models\Box p$；但 $y$ 的后继 $z$ 不满足 $p$，故 $y\not\models\Box p$，从而 $x\not\models\Box\Box p$。对 $A=p$，$y$ 满足 $\Box p\to p$（结论本身为真），所以在 $x$ Löb 实例的前件真，而它的后件 $\Box p$ 也真，不是反例。
+
+事实上不必换赋值，只需换实例：令 $B=p\land\Box p$。$B$ 在 $y$ 假，因为其方框项假；$B$ 在 $z$ 也假，因为 $p$ 在 $z$ 假。因此 $y\not\models\Box B$，$y\models\Box B\to B$；根 $x$ 遂满足 $\Box(\Box B\to B)$ 而不满足 $\Box B$。模式 $4$ 的语法推导用到的是适当的 Löb 实例（在命题 36.1 中正是 $B$），并不声称 $A=p$ 的一个实例足够判定整套公理。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**36.4** 把 $p$ 在所有自然数世界都设为假。每个世界 $n$ 都有后继 $n+1$，所以 $\Box p$ 在处处为假，而 $\Box p\to p$ 在处处为真。于是每个 $n$ 都满足 $\Box(\Box p\to p)$，不满足其结论 $\Box p$，Löb 实例在所有世界都失败。失败的原因是：给定任一个反例后继 $v$，总还有反例后继 $v+1$，定理 36.2 要选的最靠后反例根本不存在。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**36.5** 取根 $r$，对每个 $m\ge1$ 加入一条含 $m$ 个点的独立臂，点记为 $(m,0),\ldots,(m,m-1)$。根可达每条臂的所有点；同一臂只按下标从小到大可达；不同臂之间不可达。这样的 $R$ 传递且反自反。从 $r$ 开始一旦选了臂 $m$，以后永远在这条有限臂内，因此没有无限路径。但对每个固定 $n$ 可选臂 $m=n$，从根走 $n$ 步，所以 $r\models\Diamond^n\top$。“每个 $n$ 都有一个可用的有限见证”允许见证臂随 $n$ 变化，无法拼成一条共同的无限路径。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**37.1** 给当前一致族 $\Gamma$ 和准备判断的公式 $A$。若 $\Gamma\cup\{A\}$ 与 $\Gamma\cup\{\neg A\}$ 都不一致，便有定理 $\bigwedge\Gamma\to\neg A$ 与 $\bigwedge\Gamma\to A$，由经典命题推理可推出 $\neg\bigwedge\Gamma$，矛盾。所以每一步都可补一个仍一致的号。给定公式集有限，逐个补完即可。若集合还含 $\neg A$，对它的正号要求 $\neg A$ 成立，负号则要求 $\neg\neg A$ 成立；一致性排除了 $A$ 与 $\neg A$ 同时为真，也排除了 $A$ 与 $\neg A$ 同时为假。故补出的记录符合布尔否定，不会有两个冲突的判断。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**37.2** 对每个固定 $i$，由 $\Box A_i$ 和模式 $4$ 得 $\Box\Box A_i$，用题 36.1 的方框保合取性得 $\Box(A_i\land\Box A_i)$。再对全部 $i$ 合并这些方框，得到 $\Box\bigwedge_i(A_i\land\Box A_i)$。若 $k=0$，目标为 $\Box\top$，是对定理 $\top$ 必然化。引理 37.1 中，$A_i$ 逐一枚举旧型中已有的方框 $\Box C$ 的内部 $C$；前提是旧型已记录为真的各个 $\Box C$，不是把后继世界的局部事实 $C$ 直接必然化。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**37.3** 取 $wRv$ 这唯一一条边，令 $p$ 在两世界都假。末端 $v$ 无后继，故其 $p,\Box p,\Box\Box p$ 依次为假、真、真。根 $w$ 上 $p$ 假；因为 $v$ 上 $p$ 假，$w$ 上 $\Box p$ 假；因为 $v$ 上 $\Box p$ 真，$w$ 上 $\Box\Box p$ 真。因此 $\Box\Box p\to\Box p$ 在根反驳。框架传递且反自反，可靠性说明该式不是 $\mathrm{GL}$ 定理。反方向是已证明的模式 $4$，在根恰以前件 $\Box p$ 为假而成立，并不冲突。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**37.4** 若 $w$ 没有后继，两个方框都真；若有唯一后继 $v$，$p$ 在那里真或假，分别保证第一个或第二个方框真。若某个 $w$ 有两个不同后继，给一个赋 $p$ 真、另一个赋 $p$ 假，则根上两个方框都假。所以给定框架上有效恰对应这个后继数条件。取三点叉形 $wRu,wRv$ 且两叶都无后继，用刚才的混合赋值可得反例，关系传递且反自反。在只含两个世界的反自反关系中，每点最多可达另一个世界，不可能出现两个不同后继，因此三点已最小。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**37.5** 每个树结点记住原模型中它复制的世界。对每个有待检查的假方框，从其原世界选一个真正反驳内部公式的原后继，复制为一个孩子。沿树边，原型的正方框集严格增大，故最长路径至多 $b$ 条边；每结点最多有 $b$ 个不同的假方框，因而每层最多 $b^\ell$ 点，总数至多 $1+b+\cdots+b^b$，$b=0$ 时只有根。
+
+以严格祖先关系作可达，树框架传递且反自反。对任一树结点和 $S$ 中公式按构造归纳：原子继承原世界的赋值，布尔步骤不变。原世界为真的方框，其内部公式在树中所有严格后代均真，因为原关系传递，每一个复制后代对应一个原后继；原世界为假的方框则具有一个特意保留的孩子反驳它。故所有子公式与原世界一致，根仍反驳 $F$。若只用直接孩子关系，这套逐项真值比较在这里仍可做，但一个有两代后代的结点并不直接可达孙结点，框架便可能不传递，不再保证是 $\mathrm{GL}$ 的有限框架。取严格祖先关系正是为了同时保住框架类别和真值。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**38.1** 取 $B=q$、$C=\bot$，令 $q$ 在 $w$ 真、在 $v$ 假。于是在 $w$ 的唯一严格后继 $v$ 上，两式都假；在 $w$ 上却一真一假。取 $A(p)=p\lor\Box p$，在 $w$ 两个替换中的方框项均假，因为唯一后继上的内容都假，而未被方框守卫的第一项仍分别取真与假。所以 $A(B)$ 在 $w$ 真，$A(C)$ 在 $w$ 假。只比较严格后继掩盖了这一处直接查询当前世界的出现。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**38.2** 取 $A(p)=p\to q$，得候选 $\Box(\top\to q)$，在 $\mathrm{GL}$ 中等价于 $B=\Box q$。末端 $u$ 上 $B$ 真，方程的右端 $\Box(B\to q)$ 也因没有后继而真。在 $v$，$u$ 反驳 $q$，所以 $B$ 假；在它的后继 $u$ 上 $B$ 真而 $q$ 假，使 $B\to q$ 假，故方程右端也假。根 $w$ 有同一个严格后继 $u$，因此同样反驳方程两端。这里 $\top\to q$ 的化简发生在方框里，不是把某一点上的假设 $q$ 当作可必然化的定理。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**38.3** 若 $A(p)=p$，任一不含 $p$ 的公式 $B$ 都满足可证等价式 $B\leftrightarrow B$，所以解存在却不唯一；例如 $\top$、$\bot$ 在无后继的单世界框架上不同值，不能证明相互等价。若 $A(p)=\neg p$，任何候选 $B$ 都要求 $B\leftrightarrow\neg B$ 可证。无后继的单世界是有限传递反自反框架；在唯一一点上，$B$ 必有一个布尔真值，而不管是哪一个，$\neg B$ 都取相反值。因此等价式被反驳，不可能是定理，故无解。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**38.4** 取 $B=\bot$。没有世界满足 $\bot$，所以任何世界都不满足 $\Diamond\bot$；由完备性 $\mathrm{GL}\vdash\bot\leftrightarrow\Diamond\bot$。写成 $\neg\Box\neg p$ 后，$p$ 有方框守卫，命题 38.3 给唯一性。也可直接看计算：在末端，$\Diamond p$ 因无后继而假，所以任何解在那里必须取假；若一个世界的所有后继都已取假，该世界也没有满足 $p$ 的后继，故也只能取假。按余下高度反推，全部世界的唯一答案就是假。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**38.5** 令 $q$ 在 $v$ 真、在 $u$ 假，根上赋值随意。由 (38.1) 得 $B=\Box(\top\land q)$，即 $\Box q$。根 $w$ 的唯一后继是 $v$，因此 $w\models B$；但 $v$ 的后继 $u$ 反驳 $q$，所以 $v\not\models B$。于是 $v$ 不满足 $B\land q$，根反驳 $\Box(B\land q)$，不动点等价式失败。证明 38.2 的正向曾从“$A(\top)$ 在 $w$ 的所有后继上成立”进一步推到“$B$ 在每个后继的生成锥内成立”；这里 $u$ 是 $v$ 的后继，却不是 $w$ 的后继，恰好阻断这一步。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**39.1** 固定 $a$ 时，$b\leftrightarrow\Box\neg a$ 已经不含右侧的 $b$，所以直接得到 $D_b(a)=\Box\neg a$。填回首式，成为 $a\leftrightarrow\Box\neg\Box\neg a$。用定理 38.2，把最外方框的内部的 $a$ 暂换成 $\top$，得到 $B_a=\Box\neg\Box\bot$。又对 $p\leftrightarrow\Box\neg p$，定理 38.2 的解正是 $\Box\bot$，并证明 $\Box\bot\leftrightarrow\Box\neg\Box\bot$。故 $B_a$ 可化为 $\Box\bot$；再将其代入 $D_b$，$B_b=\Box\neg B_a$ 也可化为 $\Box\neg\Box\bot$，从而同为 $\Box\bot$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**39.2** 以 $z$ 代替 $\Box(p\lor q)$，得 $E(z,q)=\neg z$。槽方程为 $z\leftrightarrow\Box(\neg z\lor q)$；由定理 38.2 得槽解 $\Box(\neg\top\lor q)$，等价于 $\Box q$，故整体解 $B=\neg\Box q$。在两点链的末端，$\Box q$ 真，故 $B$ 假，且 $\neg\Box(B\lor q)$ 也因无后继而假。根的唯一后继使 $q$、$B$ 都假，所以 $\Box q$ 假而 $B$ 真；$\Box(B\lor q)$ 也假，故右端真。两点上的方程都成立。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**39.3** 以 $x,y$ 分别代替两只最外方框，则 $E(x,y)=x\land\neg y$，槽方程为
+$$
+ x\leftrightarrow\Box((x\land\neg y)\to q),\qquad
+ y\leftrightarrow\Box((x\land\neg y)\land r).
+$$
+固定 $x$，将 $y$ 暂换成 $\top$，第二式给槽解 $\Box((x\land\neg\top)\land r)$，化为 $\Box\bot$。回填第一条后再把 $x$ 暂换成 $\top$，得 $\Box((\top\land\neg\Box\bot)\to q)$，化为 $\Box(\Box\bot\lor q)$。所以整体解为 $B=\Box(\Box\bot\lor q)\land\neg\Box\bot$。参数 $r$ 并未凭空忽略：它只在第二个槽里与恒假项合取，于是经这个有证明的消元步骤确实从公式上消失。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**39.4** 若把被替换的方框也写成旧字母 $q$，框架式就成为 $q\lor q$，与 $q$ 同值；再把这个 $q$ 整个当未知槽，原来的外部信息已经混到槽里。误操作把槽方程读成 $q\leftrightarrow\Box(q\land q)$，于是候选为 $\Box\top$，即 $\top$。取只有 $wRv$ 的两点框架，让外部参数 $q$ 在两点均假。根 $w$ 上 $\Box q$ 因其后继 $v$ 使 $q$ 假而为假，故正确候选 $q\lor\Box q$ 在根为假，而 $\top$ 为真。选取新字母不是记号洁癖，而是在句法上保留原本不允许由解算器改变的外部参数。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**39.5** 在每个 $A_i$ 的公式树上，标记最外面那些包含任意未知变量的方框出现，跨全组用不同的新槽变量统一编号 $z_j$。由守卫条件这些位置覆盖全部未知变量的出现，替换各处整框后得到只含槽变量和外部参数的 $E_i(\bar z,\bar q)$。若第 $j$ 个标记框内部是 $C_j(\bar p,\bar q)$，令其槽满足
+$$
+ z_j\leftrightarrow\Box C_j(E_1(\bar z,\bar q),\ldots,E_m(\bar z,\bar q),\bar q).
+$$
+这组方程均以方框开头，由命题 39.1 得槽解 $\bar D$。取 $B_i=E_i(\bar D,\bar q)$，由这些槽等价式换回各标记框，恰好得到 $\mathrm{GL}\vdash B_i\leftrightarrow A_i(\bar B,\bar q)$。
+
+若有两组解，在任一有限传递反自反模型中按剩余高度共同归纳各分量。严格后继上所有分量都已同值时，按引理 38.1 逐个替换未知变量对应的候选，在当前点不改变 $A_i$ 的值；因为每个未知变量都受守卫限制。两组方程于是强迫当前点上的各分量同值。末端没有严格后继，初始步骤也成立。因此两组解在每个框架处处同值，完备性给每对分量的可证等价。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**40.1** 底二的遗传表达是 $4=2^{2^1}$，所以换到三是 $3^{3^1}=27$，减一得 $26$。旧序数值是 $\omega^\omega$；底三表示 $26=2\cdot3^2+2\cdot3+2$，新序数值为 $\omega^2\cdot2+\omega\cdot2+2$，其中序数正规形把系数写在各幂的右边；最高指数从 $\omega$ 降到 $2$。若把原来的指数 $2$ 不展开，只写 $3^2-1=8$，算的是另一种换底，不是引理 40.1 所说的保遗传树的变换。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**40.2** 底三下 $5=3+2$，换到四减一仍是 $5=4+1$；下一步变成底五下的 $5=5^1$；再换到六减一又得 $5$，但它在底六里只是一个数字。于是整数列为 $5,5,5,5,4,3,2,1,0$。四个相等自然数分别被读为 $\omega+2,\omega+1,\omega,5$，最后四个非零正整数已经小于各自底数，就依次读为 $4,3,2,1$。整数相同不表示正规树相同，比较时要记住每项使用的底。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**40.3** 底三下 $26=2\cdot3^2+2\cdot3+2$ 的指数 $2,1,0$ 已是一位数字，而 $27=3^{3^1}$ 的指数 $3$ 也要展开。换到四分别为 $2\cdot4^2+2\cdot4+2=42$ 和 $4^{4^1}=256$，换到 $\omega$ 分别为 $\omega^2\cdot2+\omega\cdot2+2$ 和 $\omega^\omega$。最高指数比较决定大小：在底四下是 $2<4$，在序数下一样由 $2<\omega$ 决定，低位系数再大也不能补过最高位。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**40.4** 底数相同就有 $L_{b,b}(m)=m$，非零一步等于 $m\mapsto m-1$；严格下降由 $o_b$ 的严格单调性保证。若跳到大底数 $c>b$，换底可以把整数变得极大，但由 (40.3)，$o_c(L_{b,c}(m))=o_b(m)$。这一步尚未使所用的序数测量发生变化；然后固定 $c$ 再减一，$o_c$ 的严格单调性给下降。证明不需比较两种底下裸整数值的大小，也不要求 $c=b+1$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**40.5** 当 $0<m_t<b_t$ 时，遗传表达只是这一位数字乘以 $b_t^0$，没有正指数项；任何向上的换底都保持其值。所以一步后为 $m_t-1<b_{t+1}$，不变的个位数条件继续适用，直至零。还需恰好 $m_t$ 次非零步。题 40.1 起点为 $m_0=4$、$b_0=2$，不满足 $m_0<b_0$，并且首步须换一棵非平凡的指数树，实际输出 $26$ 而非 $3$。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**41.1** 末项是三个 $\omega^2$，只拿走一个后得 $\gamma=\omega^3\cdot2+\omega^2\cdot2$，取 $\beta=2=1+1$。所以
+$$
+ \lambda[n]=\omega^3\cdot2+\omega^2\cdot2+\omega n .
+$$
+其上确界在最后左加部分后再加一个 $\omega^2$，正好是 $\lambda$。若错误地删去整个末项，就会选 $\omega^3\cdot2+\omega n$，上确界为 $\omega^3\cdot2+\omega^2$，严格早于原值 $\omega^3\cdot2+\omega^2\cdot3$。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**41.2** 对 $\omega^{\omega+1}$，末指数是后继 $\omega+1$，前身为 $\omega$，且有限前缀 $\gamma=0$，故第 $n$ 项是 $\omega^\omega n$。对 $\omega^{\omega^2}$，末指数 $\omega^2$ 是极限；先算 $(\omega^2)[n]=\omega n$，再升回外层，得 $\omega^{\omega n}$。第一种换的是最末幂的有限系数；第二种换的是整个指数内部的深度，故不能对两式机械使用一个去幂动作。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**41.3** 第一个先把三个后继步消掉，得到 $H_\omega(7)=14$；在到达 $\omega$ 时读数已由 $4$ 变到 $7$，再取第 $7$ 项，从序数 $7$ 开始纯走后继步。第二个先消一个后继步，成为 $H_{\omega\cdot2}(5)=20$。最后一个从初始状态就取 $(\omega^2)[4]=\omega\cdot4$，读数仍为 $4$，输出 $H_{\omega\cdot4}(4)=4\cdot2^4=64$。不同的触发位置说明不能把所有极限步一开始都用相同的自然数指标。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**41.4** 每走一个后继步，读数恰加一；每走一个极限步，读数不动；最后读出 $H_\alpha(n)$。因此后继次数正等于读数的增量 $H_\alpha(n)-n$。从 $(\omega,2)$ 开始先按 $\omega[2]=2$ 走到 $(2,2)$，然后走到 $(1,3)$、$(0,4)$。前一步是极限步，后两步是后继步；总共三步，而 $H_\omega(2)-2=4-2=2$ 只数后两步。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**41.5** 固定 $n\ge1$，令 $\alpha=n+1$、$\beta=\omega$。虽 $\alpha<\beta$，却由 (41.4) 得 $H_\alpha(n)=2n+1>2n=H_\beta(n)$。原因是 $\beta$ 的极限换层只取第 $n$ 项 $\omega[n]=n$，它已经落在 $\alpha$ 的下面。即使两种流程后来使用同一递归规则、读数也相同，较大的进入序数仍可能在下一次极限换层时越过另一个进入序数；输出比较不能只看第一步后的序数大小。
+
+</div>
+
+## 第四十二章
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+**42.1** 记 $C_k=R_{\mathsf N}(\bar2,D,\bar k)$。每个 $k>0$ 都有根步 $C_k\to D\,\overline{k-1}\,C_{k-1}$：前一指标是第一槽，递归项是第二槽。先化简两个应用的 β 步，第一槽被忽略，第二槽进入 $S$，得 $C_k\to^* S(C_{k-1})$。依次在后继内部这样走，得到 $S(S(S(C_0)))$；最后零规则使 $C_0\to\bar2$，总体为 $\bar5$。可见即使位于后继之下，内部仍允许化简。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+**42.2** 取 $M=\lambda m^{\mathsf N}.\lambda n^{\mathsf N}.R_{\mathsf N}(0,\lambda i^{\mathsf N}.\lambda r^{\mathsf N}.A(r,m),n)$，其中 $A(r,m)$ 表示把闭加法项依次应用到 $r,m$。$m$ 由最外层绑定，内层每轮固定；零步给 $0$，后继步在前一结果 $r$ 上加一个固定 $m$。由第二输入归纳，$M(\bar m,\bar n)$ 化到 $mn$ 的数字（这里逗号写法简记连续应用）。以 $m=3$ 为例，$n=0,1,2$ 的读数依次是 $0,3,6$。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+**42.3** 取 $P=\lambda n^{\mathsf N}.R_{\mathsf N}(0,\lambda i^{\mathsf N}.\lambda r^{\mathsf N}.i,n)$。零步回 $0$；后继步得到步项应用到前一指标 $i$ 和递归调用，两个 β 步把调用丢掉，返回 $i$。再取 $\lambda m^{\mathsf N}.\lambda n^{\mathsf N}.R_{\mathsf N}(m,\lambda i^{\mathsf N}.\lambda r^{\mathsf N}.P\,r,n)$。这里第二个递归器每步使用的是旧结果 $r$，不是指标 $i$。从 $2$ 作四次截断前驱，读数依次为 $1,0,0,0$，所以结果为 $\bar0$。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+**42.4** 取 $\lambda f^{A\to A}.\lambda x^A.\lambda n^{\mathsf N}.R_A(x,\lambda i^{\mathsf N}.\lambda r^A.f\,r,n)$；在后一槽拿到的是 $A$ 型的旧状态，若 $A$ 本身是函数型，仍整个交回。具体取 $g_0=\lambda k^{\mathsf N}.0$，$f=\lambda g^B.\lambda k^{\mathsf N}.S(g\,k)$。零步给 $g_0$，第一轮给正规项 $\lambda k^{\mathsf N}.S(0)$，第二轮得到 $\lambda k^{\mathsf N}.S(S(0))$。对任一自然数输入读出 $2$，不是把迭代指标 $2$ 误当作函数的唯一输入。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+**42.5** 先算 $a_1(0)=a_0(1)=2$，而 $a_1(n+1)=a_1(n)+1$，归纳得 $a_1(n)=n+2$。再算 $a_2(0)=a_1(1)=3$，且 $a_2(n+1)=a_2(n)+2$，故 $a_2(n)=2n+3$。这两条公式是在各自固定了第一输入后求出整条数列；外层步要把不断变化的内层旧值作为输入调用上一行，例如 $a_2(n+1)$ 要在 $a_2(n)$ 处求整个 $a_1$。只存 $a_1(0)$ 的数字 $2$ 不能执行这次求值。
+
+</div>
+
+## 第四十三章
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+**43.1** $S(u)$ 没有根化简，任何链都只在 $u$ 的位置化简；反之，$u$ 的任意链也可逐步加同一个外壳 $S$。所以两边的可能链长完全一样。若下标在内部作一步 $t\to t'$，由最长链的定义有 $\ell(t')<\ell(t)$，与另两参数相加便第一分量变小，无需比较项大小。若在后继根规则中递归调用较小下标 $u$，则 $S(u)$ 与 $u$ 的链长相同，第一分量不变；此时靠 $|u|<|S(u)|$ 令第二分量下降。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+**43.2** 简记 $M=\lambda a^{\mathsf N}.\lambda b^{\mathsf N}.a$；可先换名使抽象里的绑定变量不与 $u,u'$ 的自由变量冲突。于是在两个不同参数位置依次走 $M\,u\,u\to M\,u'\,u\to M\,u'\,u'$。这两步都由应用的内部上下文规则允许，没有一步需要先收缩 $M$ 的应用。若先作一次 β，反而改变了要比较的项形状；这里证明的是在原代入后的各复制位置重现同一步，而不是比较两边完整求值。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+**43.3** 以代入记号 $[-/x]$ 表示把 $x$ 替成同类型的某项，设 $z',s',t'$ 分别是三参数代入后的项。代入后的左边仍为 $R_A(z',s',S(t'))$，由后继规则一步到 $s'\,t'\,(R_A(z',s',t'))$，正是先展开再同时在全部原位置代入的右边。若红项在某个抽象里，且代入项的自由名字与该抽象绑定名相同，要先把绑定名及它绑定的出现统一换成新名，再代入；否则原来自由的名字会在右边（也会在左边）被意外捕获。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+**43.4** 取自由变量 $x:\mathsf N$，项 $R_{\mathsf N}(0,\lambda i^{\mathsf N}.\lambda r^{\mathsf N}.S(r),x)$ 是 $\mathsf N$ 型，且所有参数内也没有能走的步。其根下标是变量，不是 $0$，也不是 $S(u)$，所以根步不能走；故为正规项，却不是数字。闭项论证中排除正规递归器的关键是其下标当时也是**闭**的，大小归纳可以用到它；此处自由变量 $x$ 已破坏那个前提，不能引用闭项外形作反证。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+**43.5** 记 $C=\lambda r^{\mathsf N}.0$。三步路线为 $B_2\to(s\,\bar1)B_1\to C B_1\to0$。长路线先作同样两步到 $C B_1$，但不立即作根 β，转而在参数里按 $B_1\to(s\,\bar0)B_0\to C B_0\to0$ 走三步，最后 $C\,0\to0$，共六步。第一条丢了整个 $B_1$，第二条真的算了它（但仍丢掉最里面的 $B_0$）。两条都是合法的完整化简，目标数字相同，步数不必相同。
+
+</div>
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+**44.1** $h$ 是外部开公式 $H(u)$ 的编号；$\bar h$ 是内部算术的项，用它替换 $u$ 得到句子 $G=H(\bar h)$。$d(h)$ 是对外部编号 $h$ 执行此代换以后得到的句子编号，因此 $d(h)=\#G$。$\ulcorner G\urcorner$ 则是这个后一个编号的内部数码 $\overline{d(h)}$。公式 $H$ 仍有指定自由位置，而 $G$ 已经封闭，二者的语法不同，不能不经 $d$ 就把原来的开公式编号拿来当作闭句的编号。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+**44.2** $\mathrm{PA}$ 证明每个数不是零就是某个数的后继。若 $p\le\bar2$ 且非零，写 $p=S(q)$，则 $q\le\bar1$；若 $q$ 非零，又写 $q=S(r)$，得 $r\le\bar0$，所以 $r=0$。于是 $p$ 只能取 $\bar0,\bar1,\bar2$。对三种情况，等号替换可把对应的 $\neg P(\bar i)$ 用到变量 $p$ 上，得有界全称式。这没有处理任何 $p>\bar2$；例如 $P(p)$ 取 $p=\bar3$ 时，三个反证都成立而无界结论为假。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+**44.3** 对角等价加经典否定给 $T\vdash\neg G\to\operatorname{Prov}_T(\ulcorner G\urcorner)$，所以假设会使 $T$ 证明右边的 $\Sigma_1$ 句。由一致性，$G$ 没有实际证明，否则可在理论内核验标准证明码以推出可证性，与 $G$ 自己断言的否定冲突。故这条 $\Sigma_1$ 句在标准自然数中为假。从“不可能证明 $G$”到“不可能证明 $\neg G$”，靠的正是排除所有此类假 $\Sigma_1$ 定理，而不能只诉诸前一个一致性论证。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+**44.4** 可成立，但要移动边界。若有 $R$ 的证明编号 $n$，就核验 $q<n$ 的全部候选都不是 $\neg R$ 的证明，代入 $p=\bar n$ 后矛盾；$n=0$ 时需核验的区间为空。若有 $\neg R$ 的证明编号 $m$，它只能为 $p>\bar m$ 提供证据 $q=\bar m$，不能用于 $p=\bar m$。因此把有限检查增到全部 $p\le\bar m$，一致性确保这些都不是 $R$ 的证明。二部分（不超过 $m$ 与大于 $m$）再一起覆盖所有候选。严格不等号不改变结论，但不能原样照用上一章的边界拆分。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+**44.5** 以 $F(x)=\neg\operatorname{Tr}(x)$ 造句子 $G$，使 $T\vdash G\leftrightarrow\neg\operatorname{Tr}(\ulcorner G\urcorner)$。$G$ 是同一算术语言的句子，故假设还给出 $T\vdash G\leftrightarrow\operatorname{Tr}(\ulcorner G\urcorner)$。合并便有一个命题等价于自己的否定：从正向可得其不成立，反向又推出其成立，导致矛盾。若把真值谓词仅放在扩充的另一语言中，却只允许它作用于原来不含该谓词的句子，那么这个 $G$ 不必落在假设范围内，不是这里反证的情形。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+**45.1** 第一桥从 $T\vdash L\to(\Box L\to A)$，用导出条件 1 装入方框，再用条件 2 得 $T\vdash\Box L\to\Box(\Box L\to A)$。第二桥是条件 2 对句子 $\Box L$ 与 $A$ 的实例：$T\vdash\Box(\Box L\to A)\to(\Box\Box L\to\Box A)$。第三桥是条件 3：$T\vdash\Box L\to\Box\Box L$。由同一个 $\Box L$ 可以触发前两项需要的前提，故不用假设 $\Box A\to A$ 就得到 $\Box L\to\Box A$。假设是在下一步才用来消去 $A$ 上的方框。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+**45.2** 若 $T\vdash A$，则命题逻辑从已证明的结论可推出它在任何前提下都成立，特别是 $T\vdash\Box A\to A$，这里不必先有一份 $\Box A$ 的证明。Löb 的反向说明，$T\vdash\Box A\to A$ 当且仅当 $T\vdash A$。前者是一个固定算术句子在 $T$ 内可证明的断言；“若有一份标准证明则 $A$ 真”是理论外关于 $\mathbb N$ 的条件，可能仅仅因没有实际证明而空真。两者使用的对象和量词不同。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+**45.3** 因 $T\vdash\bot\to G$，条件 1、2 给 $T\vdash\Box\bot\to\Box G$，得 $T\vdash\neg\Box G\to\operatorname{Con}(T)$。另一向，从固定点取 $T\vdash G\to\neg\Box G$，条件 1、2 给 $T\vdash\Box G\to\Box(\neg\Box G)$。条件 3 又给 $T\vdash\Box G\to\Box\Box G$。把否定写成通往 $\bot$ 的蕴涵，对这两份盒内断言用条件 2，就得 $T\vdash\Box G\to\Box\bot$，对换否定即 $\operatorname{Con}(T)\to\neg\Box G$。最后用 $G\leftrightarrow\neg\Box G$ 代回得到双向。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+**45.4** 若加入 $\neg\operatorname{Con}(T)$ 后矛盾，演绎定理使 $T$ 证明 $\neg\operatorname{Con}(T)\to\bot$，经典命题推理使 $T$ 证明 $\operatorname{Con}(T)$，违背第二不完备。由此得到扩张的一致性，再用一阶完备性取得模型。模型因扩张公理满足 $\exists p\,\operatorname{Prf}_T(p,\ulcorner\bot\urcorner)$。但每个标准 $n$ 都经外部有限检查不合格，且 $\mathrm{PA}$ 证明这一负实例；模型满足这些逐项定理，故没有某个 $\bar n$ 能指到见证。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+**45.5** 经典一阶逻辑给出 $T$ 中排中律实例 $R\lor\neg R$ 的有限证明，见证 $\Box(R\lor\neg R)$ 在标准 $\mathbb N$ 真。Rosser 定理在一致性下排除两个单独句子的实际证明，所以 $\Box R\lor\Box\neg R$ 在标准 $\mathbb N$ 假。这使所述蕴涵在标准模型里失效。如果 $\mathbb N$ 是 $T$ 的模型，则由可靠性它不可在 $T$ 中证明；任意一致的 $T$ 不必以 $\mathbb N$ 为模型，因此不能用同一次标准真值计算直接得到所有这类理论的不可证性。
+
+</div>
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+**46.1** 在 $x:X,y:Y$ 下，函数体 $x$ 具有类型 $X$。依次抽象 $y,x$，得到 $Y\to X$ 和 $X\to(Y\to X)$；此时已无项自由变量，先抽象 $Y$ 后抽象 $X$，故 $K:\forall X.\forall Y.(X\to(Y\to X))$。应用到 $A,B$ 两次，结果为 $A\to(B\to A)$。化简先把 $A$ 代进 $\Lambda Y.\lambda x:X.\lambda y:Y.x$（若必要先重命名 $Y$），再把 $B$ 代入，得到 $\lambda x:A.\lambda y:B.x$。两个类型实参都已进入正确的标注位置。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+**46.2** 不能用引入规则去抽象环境中已经自由使用的 $X$；$x:X$ 不是一份对任意新类型都给出的声明。若把同名的新束缚理解为在语法上可用的影蔽，先将它改成新鲜的 $Y$。在 $X,Y;x:X$ 下，体仍是 $x:X$，其声明不含自由的 $Y$；因此在外部上下文 $X;x:X$ 下得 $\Lambda Y.x:\forall Y.X$。这个量词没有绑定结果中的 $X$。它是常返回原有 $x$ 的多态项，不是从每种类型无条件得到该型元素的项。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+**46.3** 先把 $D$ 中束缚的 $Y$ 改名为不等于 $X,Y$ 的新变量 $Z$，得到 $\forall Z.(X\to Z)$。现在代换自由的 $X$，得到 $\forall Z.(Y\to Z)$，其自由类型变量恰为 $\{Y\}$。如果不改名就写 $\forall Y.(Y\to Y)$，两个 $Y$ 都被量词束缚，原来想代入的自由变量也被错误捕获，所得类型没有任何自由变量。束缚改名必保自由变量集合，故这两个结果甚至不是仅差束缚名字的同一个类型。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+**46.4** 项 $(I[A])a$ 由 $I[A]:A\to A$ 和 $a:A$ 得整体类型 $A$。先在函数位置作类型规约得到 $(\lambda x:A.x)a$，其中函数和整个项仍分别有型 $A\to A$ 和 $A$；擦除前后都是 $(\lambda x.x)a$。接着用项规约得到 $a:A$，将同一个 $\beta$ 步看在擦除上也从 $(\lambda x.x)a$ 到 $a$。这说明擦除会略去类型实例化一步；它不会把实际的项替换也略掉。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+**46.5** 因 $S:P\to P$ 与 $I:P$，应用 $S\,I$ 良构，结果为 $P$。先收缩外侧项红式得到 $I[P]\,I$；再在函数位置实例化得到 $(\lambda x:P.x)I$；最后收缩应用得到 $I$。这是正规式，因为两个抽象内仅有变量。若尝试 $S\,S$，右边的 $S$ 有型 $P\to P$ 而非要求的 $P$；其定型规则末端是项抽象，类型也不可能变为以全称量词开头的 $P$。两个实参在类型上的资格不同，无矛盾。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+**47.1** 对 $\Omega$ 作根规约，结果又是 $\Omega$（可许束缚改名），可无限重复。因此 $\Omega\notin\mathsf{SN}$。全集 $\mathcal U$ 包含它，而在 $\mathcal U$ 内全体零份集合的交是 $\mathcal U$，故这一空交不是候选集。另取 $s=\lambda x.x\,x$。它没有任何红式，所以强正规，但 $s\,s=\Omega$。这说明即使函数和某个实参分别强正规，它们的拼接也未必如此；箭头候选要看对指定候选域中的每个实参的实际应用，不能只检查函数本身。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+**47.2** 任取 $u\in R$，根红式 $(\lambda x.x)u$ 的根收缩正是 $u$，已属于 $R$。函数体 $x$ 无可规约位置，而 $u\in R$ 保证 $u\in\mathsf{SN}$，所以引理 47.2 可用：若先在实参中规约，后继仍属 $R$，并可用该实参的较小高度继续。于是整个应用也在 $R$，由定义得 $\lambda x.x\in R\Rightarrow R$。光说根红式可以收缩，只说明存在一条步，不能核对收缩结果的候选归属和实参内部的规约。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+**47.3** 若 $x$ 在 $s$ 没有自由出现，则 $s[u/x]=s[u'/x]=s$，其候选归属无需再证，下降来自实参步。若 $x$ 自由出现两次，先把第一份代入的 $u$ 改为 $u'$，再把第二份改掉；这两处原本来自不同变量叶，故互不遮蔽。逐步使用候选集对规约封闭，得到 $s[u'/x]\in R$。反例取 $s=y$ 且 $x\ne y$，$u=\Omega$。根收缩为变量 $y$，但 $(\lambda x.y)\Omega$ 可在实参内部一直走，故原项不强正规。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+**47.4** 固定 $\rho$ 与 $Q$，置 $S=\llbracket Q\rrbracket_\rho$。右式的解释遍历 $Y$ 槽，固定 $X$ 槽为 $S$，因此是 $\bigcap_{R\in\mathfrak C}(S\Rightarrow R)$。把自由的 $X$ 先代为 $Q$，得到 $\forall Y.(Q\to Y)$。在每个 $\rho[Y\mapsto R]$ 下，$Q$ 的解释仍是 $S$，因为没有自由的 $Y$；第二个槽的被解释变量 $Y$ 取值 $R$。所以它也给出同一交集。若 $Q$ 含自由的 $Y$，直接代入不合法，必须先给该量词另取新名字。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+**47.5** $I[P]\,I$ 先作类型规约成为 $(\lambda x:P.x)I$，再作项规约成为 $I$。前两项的擦除都是 $(\lambda x.x)(\lambda x.x)$，第一步在擦除中不动；第三项擦除为 $\lambda x.x$，第二步擦除为相应的无类型 $\beta$ 步。若只作类型规约，每步删除两个被计数的节点，且类型代入不新增这种节点。因此至多能作 $\lfloor(2m+1)/2\rfloor=m$ 步；节点中没有能形成红式的一对时还可以提前停。
+
+</div>
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+**48.1** 假设有这个型的闭合项。强正规化给一个正规结果，保型性使它仍有型 $\forall X.X$。最外层只能是 $\Lambda X$，因为没有自由项变量可作头部，而项抽象得到的是箭头。体型为原子 $X$，不能是任一种抽象，也依然没有项变量可作头，矛盾。若没有先把项规约成正规形，原项的外部还可能是一个暂时可规约的应用，单凭一开始没有自由变量不能逐外形排除它。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+**48.2** 按类型先写 $\Lambda X.\lambda x:X.\lambda y:X$。在已经引入 $x,y$ 处，所需体型仍是 $X\to X$；两个可用头变量都只有原子型 $X$，既不能应用，又不能直接充当箭头型结果，因此必须再加 $\lambda z:X$。此后体型为 $X$，只能用变量头，$x,y,z$ 各自可选且不能再应用。所以三个正规式就是 $\Lambda X.\lambda x:X.\lambda y:X.\lambda z:X$ 后接 $x$、$y$、$z$ 三者之一，忽略束缚改名，无其他外形。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+**48.3** 短式在 $f$ 后不再作项抽象，长写 $\overline{1}$ 的体则是 $\lambda x:X.f\,x$。二者都没有项红式和类型红式，但作为有限语法树显然不同；对一个新鲜的 $x$ 作 $\eta$ 展开，正将短式的 $f$ 改成长式。给定 $A$ 后，短式应用到 $h$ 先规约为 $h$，再应用到 $a$ 得 $h\,a$；长式应用到 $h$ 得 $\lambda x:A.h\,x$，再给 $a$ 后也规约到 $h\,a$。外形不同不影响实际的单次迭代。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+**48.4** 在共同前缀 $\Lambda X.\lambda F:(X\to X)\to X$ 后，可分别接 $F(\lambda x:X.x)$ 与 $F(\lambda x:X.F(\lambda y:X.y))$。两份实参都是 $X\to X$：第一份的体是 $x:X$，第二份的体是以恒等函数为实参而产出 $X$ 的 $F$ 应用。每次发生的应用都以变量 $F$ 作头，未将一个抽象放在函数位置，故都已正规。第二份多了一次 $F$ 应用，有不同语法。正是 $F$ 的箭头域为 $X\to X$，才许可拿一个抽象当实参。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+**48.5** 两个参数都取型 $\mathsf N$。给定内部的 $X,f:X\to X,x:X$，有 $n[X]f:X\to X$，所以 $n[X]f\,x:X$，再作为 $m[X]f$ 的输入仍得 $X$。抽象回来，结果为 $\mathsf N$。代入 $\overline{2},\overline{1}$ 后，在体内先算 $\overline{1}[X]f\,x\to^{*} f\,x$，再用 $\overline{2}[X]f$ 应用到它，得到 $f(f(f\,x))$。因此闭合结果的长写正规式为 $\Lambda X.\lambda f:X\to X.\lambda x:X.f(f(f\,x))=\overline{3}$。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+**49.1** 箭头关系要求“每一对相关输入有一对相关输出”。若输入关系为空，没有输入对要检查，因此任意已存在的两个合型函数类都满足条件，即便输出关系也空。这里并不保证两边都有函数类，只说对已有的类没有进一步的限制。若输入关系非空，可取其中一对 $(a,b)$；相关的函数 $(f,g)$ 就必须有 $(f\,a,g\,b)$ 落进输出关系。如果输出关系为空，这件事不可能，因而没有任何函数对相关。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+**49.2** 假设有闭合项 $p:\forall X.X$。基本引理使 $(p,p)$ 相关。取任一闭合类型 $U$，例如 $\forall Y.(Y\to Y)$，在全称测试的两侧都用 $U$，关系则选 $R=\varnothing\subseteq\mathsf T(U)\times\mathsf T(U)$。按照全称关系定义就必须有 $([p[U]],[p[U]])\in R$，矛盾。左右类型相同并不把允许的关系收窄到恒等关系；正好可以用空关系来检验这种根本没有输入就试图制造一个 $X$ 的项。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+**49.3** 取 $R_h=\{([a],[h\,a]):[a]\in\mathsf T(U)\}$，以它在两侧分别实例化 $b$ 到 $U,V$。基本引理使所得的 $b[U],b[V]$ 在 $R_h$ 解释的双箭头型下相关。先用 $(x,h\,x)$ 检查外层箭头，再用 $(y,h\,y)$ 检查内层箭头，得到 $(b[U]\,x\,y,\ b[V]\,(h\,x)\,(h\,y))\in R_h$。图关系规定右项类必须等于把 $h$ 应用到左项的结果类，恰给所求等式。整个证明没有判断 $b$ 实际选择哪个输入。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+**49.4** 长写项实例化并应用后分别为 $f^k a$、$g^k(h\,a)$。初始 $k=0$ 时，两边都是 $[h\,a]$。若 $[h(f^k a)]=[g^k(h\,a)]$，把交换假设用在闭合中间值 $f^k a$，得 $[h(f^{k+1}a)]=[g(h(f^k a))]$。应用对项类等价的相容性允许在 $g$ 的参数处使用归纳式，故后者等于 $[g^{k+1}(h\,a)]$。每一步都应使用当前迭代的中间值；只核对一次原始实参 $a$ 不足以支持归纳。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+**49.5** 若有闭合项 $a:U$，用其与 $v$ 的图关系那一对测试。恒返回的定义给 $[h(f\,a)]=[v]$，所以必要条件为 $[g\,v]=[v]$。反向若这一条件成立，对任意 $a$ 同样有 $[h(f\,a)]=[v]=[g(h\,a)]$，故箭头对相关。这个核验对 $f$ 的行为没增加额外要求。若 $\mathsf T(U)$ 为空，根本没有哪对输入可测试，因此任何已有的合型函数对都相关，不对 $g$ 在 $v$ 处的值作限制。
+
+</div>
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+**50.1** 在源上下文长度为 $2$ 时，绑定后的新变量占层号 $2$。在目标上下文长度为 $3$，提升 $\rho^+$ 使原层号 $0,1$ 分别去 $1,2$，并专门把源新层号 $2$ 送到目标新层号 $3$。原项正文的 $x_1$ 是旧函数，因而变为 $x_2$；正文的 $x_2$ 却是源绑定变量，按照新槽规则变为 $x_3$。所以重命名结果为 $\lambda_o(x_2\,x_3)$。这里源层号 $2$ 与目标层号 $2$ 意义不同，不能把同一个数值当成同一变量。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+**50.2** 箭头向右结合，先读回域为 $o$ 的首个箭头，创建层号 $1$，把 $r_o(x_1)$ 送入原语义函数。由于它是反射的未知头，应用只留下中立项 $x_0x_1$ 的反射，类型仍为 $o\to o$。第二次读回在新上下文再创建层号 $2$，传入 $r_o(x_2)$；旧头与它已有的参数沿嵌入保持原层号，故得到基型中立项 $(x_0x_1)x_2$。加回两层绑定符，答案是 $\lambda_o\lambda_o((x_0x_1)x_2)$。每次新槽都由该次开始时的上下文长度决定。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+**50.3** 在标准环境，$x_0$ 是未知函数的反射，$x_1$ 是基型中立变量。应用左边的绑定闭包，以恒等嵌入进入同一世界，并把 $r_o(x_1)$ 放在环境末尾当作正文的 $x_2$。第一次（内层）调用 $x_0$ 只能把头和已读参数记录成 $x_0x_1$；第二次仍然是未知头，产生 $x_0(x_0x_1)$。因此正文算完即可丢弃输入绑定的额外环境槽，输出基型语法仍只使用原来的 $x_0,x_1$。两次调用的头都不是闭包正文已知的绑定项，不能发生 β 计算。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+**50.4** 固定 $\psi:\Gamma\hookrightarrow\Gamma'$、$\theta:\Gamma'\hookrightarrow\Gamma''$，再测试任意 $\rho:\Gamma''\hookrightarrow\Delta$ 与 $a\in V_A(\Delta)$。先后转运的值是 $v((\rho\theta)\psi,a)$，一次沿复合转运的值是 $v(\rho(\theta\psi),a)$，结合律让它们相同。恒等转运同样把 $\rho$ 换成 $\rho\,\mathrm{id}$，不改变结果。对 $W^\psi v$ 的自然性，固定 $\rho':\Gamma'\hookrightarrow\Delta$ 以及 $\chi:\Delta\hookrightarrow E$，从 $v$ 的要求得
+$$
+W_B^\chi v(\rho'\psi,a)=v(\chi\rho'\psi,W_A^\chi a),
+$$
+正好是包装后的自然性。所有输出的比较都在余域的当前测试世界中进行。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+**50.5** 老变量 $x_1$ 的值可以属于原环境，但它不是追加的第 $2$ 槽。用它试函数会得到 $x_0x_1$；随后添加绑定只产生 $\lambda_o(x_0x_1)$，正文仍不读绑定参数。正确做法在新环境用 $x_2$ 测试，读回 $\lambda_o(x_0x_2)$。取 $o=\{0,1\}$ 的函数解释，令 $x_0$ 为恒等函数，原变量 $x_1$ 为 $0$。把新参数取 $1$，错误的项返回 $0$，正确项返回 $1$，说明把旧槽拿来试不能近似替代 η 的鲜变量条件。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+**51.1** 外层应用把 $g$ 设为 $\lambda z.z$ 的语义闭包。于是求出的箭头值无论运输到哪个扩展世界，在给出参数 $a$ 后都把这个恒等闭包应用两次；每次只按变量规则返回所给参数，因此最终返回 $a$。读回这一箭头时，闭上下文中的首个新增层号是 $0$，测试参数取 $r_o(x_0)$，读回正文就是 $x_0$。正规形为 $\lambda_o x_0$。这里不需要预先将整个函数语法复制到两处，只需要用相同闭包处理两次语义值。
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+**51.2** 对 $f=x_0$，标准值为 $r_{o\to o}(x_0)$，读回用第 $1$ 槽鲜变量，得 $\lambda_o(x_0x_1)$。原来已带绑定的表达式在任意未来嵌入 $\rho$ 及参数 $a$ 下，从弱化环境取得 $W^\rho v$（其中 $v$ 是 $f$ 的值），然后于该未来世界用恒等嵌入应用。恰由 $(W^\rho v)(\mathrm{id},a)=v(\rho,a)$，整族的值与没有外层绑定时一致，故读回同一个 $\lambda_o(x_0x_1)$。此处同值指所有未来世界的同值，并非只对现在环境做了一次试算。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+**51.3** 从空上下文先放第 $0$ 槽，再放第 $1$ 槽，因此两个项分别是 $\lambda_o\lambda_o x_0$ 与 $\lambda_o\lambda_o x_1$。两者已经是箭头型长正规形，正文在基型上各为中立变量。定理 51.4 的回读保持它们原样，于是判等只须比较两个不同的整数层号，结论是不等价。给绑定变量改名字可以改变打印的字母，却不能把“返回第一个参数”改成“返回第二个参数”；在层号语法里，前一种改动根本不改变语法树。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+**51.4** 在进入源项的外层绑定时，源新变量由第 $1$ 槽送到目标新增的第 $2$ 槽。代入源函数的 $\lambda_o x_1$ 原本在长度 $2$ 的目标上下文里，所以它自己的绑定槽原是 $2$；沿外层绑定弱化以后，内层绑定槽变为 $3$，但原自由第 $1$ 槽不动。得到 $\lambda_o((\lambda_o x_1)x_2)$，其中括号里的绑定并未使用其第 $3$ 槽。内层 β 计算把它应用于外层参数 $x_2$，仍返回自由的 $x_1$，故正规结果为 $\lambda_o x_1$，而非把它改成返回第 $2$ 槽。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+**51.5** 若存在 $\varnothing\vdash t:o$，正确性给同上下文同类型的正规式。在基型这一定是中立项。对中立项语法归纳：变量的头是自己，应用 $e\,n$ 的头仍是 $e$ 的头，故任何有限中立项都有一个处于最左端的合法变量。空上下文没有这样的变量，矛盾。这里即使参数中的 λ 可以引入局部变量，它也不会给最外层的中立头增加槽位。若外部上下文已有一个 $o$ 型变量 $x_0$，它本身就是合法的基型中立项兼正规项，说明空上下文假设实际在最后一步用到了。
+
+</div>
+
+## 第五十二章
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+**52.1** 根用 $\omega$ 规则，对每个编号 $n\in\mathbb N$ 产生以 $\exists m\,(m=\bar n+1)$ 为标签的子证明。在其存在节点指定数值见证 $m=n+1$，得到文字叶 $\overline{n+1}=\bar n+1$，它在标准自然数结构里必为真。于是每条分支恰有两条边，树高度为二，虽然第一层无穷分叉。输入根或某个数字编号即可有限计算对应公式与见证，且存在节点之后只允许指定的唯一叶地址。因此完整地址以及标签、规则的返回程序都全停机，这是一棵递归树。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+**52.2** 若存在这样的树，首个存在节点就必须指定某个自然数 $m=k$。其全称子节点需要所有实例 $n\le\bar k$，但编号 $n=k+1$ 的分支是闭文字 $\overline{k+1}\le\bar k$，在标准自然数模型中为假，按规则不能成为证明叶。这个失败对于每一个有限自然数见证 $k$ 都成立，因此没有任何首步选择允许完成树。注意这不是“见证还没搜索到”，而是对任意可能见证都能构造一个明确的失败全称分支。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+**52.3** 从零编号时，对 $0,1,\ldots,K-1$ 各文字 $n<K$ 均为真，编号 $K$ 是首次失败，文字为 $K<K$。根若使用 $\omega$ 规则，就必须同时给出所有自然数编号的子证明，第 $K$ 项缺失已经让整棵树不合法。对于任意预定的有限检查数 $N$，取 $K\ge N$，就能让前 $N$ 个分支全部通过但全称公式仍为假。因此在不附加统一数学证明的前提下，样本数量增加并没有替代对全部分支的要求。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+**52.4** 在根全称节点按索引 $n$ 进入存在子树；从 $m=0$ 开始，逐个精确计算整数平方并与 $n$ 比较，首个满足条件的 $m$ 作为见证。因为当 $n\ge1$ 时 $m=n$ 必有 $n^2\ge n$，而 $n=0$ 时 $m=0$ 已通过，所以最多尝试 $n+1$ 个整数（含零）就会成功并返回文字证明。这份保守界足以作为程序全停机的证据，不必先计算实数平方根或其最小整数上界。由此所有索引的子树都能递归产生。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+**52.5** 对任意全称索引 $e$，先问停机 oracle 该程序在自己编号作为输入时是否停止。若答案为是，选择析取左侧，并普通地按步数 $t=0,1,\ldots$ 模拟直到 $H(e,t)$ 成立，再记录这一有限见证；oracle 的肯定答案保证搜索停止。若答案为否，选择右侧，给任意全称索引 $t$ 都可普通有限模拟验证 $\neg H(e,t)$，因此每个子树也能读出。其他地址解析只需有限语法计算。结果是相对于该 oracle 的递归证明树，并不是没有 oracle 的普通递归树，所以与命题 52.2 完全不矛盾。
+
+</div>
+
+## 第五十三章
+
+<div data-mb-solution="ch53-ex01-answer" data-mb-for="ch53-ex01">
+
+**53.1** 若 $\Gamma$ 真，则由于两前提都保留全部 $\Gamma$，它们也都真。反过来若 $\Gamma$ 假，由两个前提同时真分别推出 $B$ 真和 $C$ 真，从而 $B\land C$ 真；但这个合取本就在 $\Gamma$ 中，会使 $\Gamma$ 真而矛盾。因此前提同时为真恰等价于结论真。证明用到的是后件列表的析取语义以及旧合取仍在列表中，而非假定 $\Gamma$ 的每个公式均真。保留旧公式不仅不破坏规则的正确性，还允许搜索后续需要的其他兼容任务。
+
+</div>
+
+<div data-mb-solution="ch53-ex02-answer" data-mb-for="ch53-ex02">
+
+**53.2** 队列起初只有这一存在公式的任务，计数器为零。依次处理得到见证 $n=0,1,2,3$，追加的文字分别是 $0=3,1=3,2=3,3=3$。前三个文字是假，不能成为公理；不过存在任务每次仍重排回队尾，所以搜索不会因为前三次失败而错误结束。第四次添加 $3=3$ 后，下一节点的真文字检查发现该公理，停止。旧存在公式和先前的假文字都仍在列表中，但相继式只需其中一个公式为真，故那些假文字不影响成为正确的公理叶。
+
+</div>
+
+<div data-mb-solution="ch53-ex03-answer" data-mb-for="ch53-ex03">
+
+**53.3** 析取规则一次加入两个公式 $\exists n\,(n=2)$ 与 $\forall n\,(n\ne2)$，无需选择真侧。存在任务先用 $n=0$，加入假文字 $0=2$ 并把计数器一重新排队。全称任务选择编号二的孩子，加入假文字 $2\ne2$。随后存在任务分别尝试 $n=1$ 与 $n=2$，前一文字 $1=2$ 假，后一文字 $2=2$ 真，于是公理检查成功。所有原公式仍保留，因此即使选择了全称公式的反例实例，也不会消除正在寻找存在见证的另一个任务。这正是此搜索不必在析取节点决定真侧的原因。
+
+</div>
+
+<div data-mb-solution="ch53-ex04-answer" data-mb-for="ch53-ex04">
+
+**53.4** 根在全称规则下有每个自然数 $n$ 的子树。该子树开始时唯一待展开的新存在任务为 $\exists m\,(m=\bar n)$，依序尝试 $m=0,1,\ldots,n$，在第 $n+1$ 次尝试得到真文字并成为公理。连同首个全称展开，这条分支恰需要 $n+2$ 条边；每个固定 $n$ 给有限长度，但其集合无任何统一的有限上界。所有分支最终停止，因此整树仍良基。单公式系统若事先选出见证 $m=n$ 可将高度压到二，这里无上界的是规定的规范逐次搜索，而不是所有可能的证明。
+
+</div>
+
+<div data-mb-solution="ch53-ex05-answer" data-mb-for="ch53-ex05">
+
+**53.5** 首次全称展开选择 $n=0$，留下存在公式 $\exists m\,((m=0)\land(m<0))$，它为假。存在任务每次用当前计数器 $m=0,1,\ldots$ 添加一个假合取；每当该合取任务得到处理，选向 $m<0$ 的孩子。这一文字无论见证自然数为何都为假。原全称、存在及所有保留下来的合取亦为假，所以从不出现真文字。存在任务一直重新排队且公平运行，故队列无法结束，并得到一条无穷路径。这条路径上每个局部规则均可有限核验，但它见证树不良基，因而整树不能成为合法证明。递归性仅保证能计算各有限地址的信息，不提供全树终止的证书。
+
+</div>
+
+## 第五十四章
+
+<div data-mb-solution="ch54-ex01-answer" data-mb-for="ch54-ex01">
+
+**54.1** $P(A)=\{p,r\},N(A)=\{r\}$；$P(B)=\{p\},N(B)=\{q\}$。故 $P_*=\{p\},N_*=\varnothing$，允许文字只有 $p$。左式因 $r\lor\neg r$ 恒真等价于 $p$，每份满足 $A$ 的赋值都令 $p=1$。因此所有合取支 $T_v$ 均为 $p$，析取得 $I_{\rm D}=p$。左式蕴含它，它又蕴含 $p\lor\neg q$。
+
+</div>
+
+<div data-mb-solution="ch54-ex02-answer" data-mb-for="ch54-ex02">
+
+**54.2** 在 $A$ 真时 $p=q=1$，所以右式由其左析取 $p$ 保证为真。两边正极性集合为 $P(A)=\{p,q\},P(B)=\{p\}$，负极性集合为 $N(A)=\varnothing,N(B)=\{q\}$。故允许文字为 $p$，虽 $q$ 是共同变量，却仅在左正出现、右负出现，其正负方向均不能作为共有方向使用。插值式可直接取 $I=p$，而任何允许出现的文字都无法涉及 $q$。
+
+</div>
+
+<div data-mb-solution="ch54-ex03-answer" data-mb-for="ch54-ex03">
+
+**54.3** 若 $A$ 可满足且 $B$ 非恒真，可分别取 $v(A)=1,w(B)=0$。引理 54.2 会给一个允许的区分文字，但允许集为空，这直接矛盾。故必有 $A$ 无满足赋值或 $B$ 无反赋值。第一种情形取 $I=\bot$，有 $A\models\bot\models B$；第二种取 $I=\top$，有 $A\models\top\models B$。若两种同时成立，任一常元都可作插值。
+
+</div>
+
+<div data-mb-solution="ch54-ex04-answer" data-mb-for="ch54-ex04">
+
+**54.4** 允许文字为 $p,q$。左式只有赋值 $(1,1)$ 满足，产生唯一合取支 $p\land q$，故 $I_{\rm D}=p\land q$。右式只有 $(0,0)$ 反驳，产生唯一析取支 $p\lor q$，故 $I_{\rm C}=p\lor q$。例如赋值 $(1,0)$ 使前者假后者真，因此不等价。取 $I=p$，得到 $p\land q\models p\models p\lor q$；在 $(1,0)$ 和 $(0,1)$ 分别见证两次蕴含的反向都不成立。
+
+</div>
+
+<div data-mb-solution="ch54-ex05-answer" data-mb-for="ch54-ex05">
+
+**54.5** 左式等价于 $\neg p$，其正极性为 $\{r\}$，负极性为 $\{p,r\}$；右式正极性为 $\{q\}$，负极性为 $\{p\}$。允许文字仅 $\neg p$。左边的每个满足赋值令 $p=0$，相应合取支均为 $\neg p$，故 $I_{\rm D}=\neg p$；右边每份反赋值令 $p=1,q=0$，相应析取支亦仅 $\neg p$，故 $I_{\rm C}=\neg p$。此式只负出现 $p$，将 $p$ 从 $1$ 降至 $0$ 不降低公式真值，即恰是对变量 $p$ 的反单调性。
+
+</div>
+
+## 第五十五章
+
+<div data-mb-solution="ch55-ex01-answer" data-mb-for="ch55-ex01">
+
+**55.1** 两个左输入子句标注均 $\bot$，右输入 $\neg p$ 标注 $\top$。首先在 $y$ 上对 $y,\neg y\lor p$ 归结得到 $p$，因 $y\in Y$ 标注
+$$
+I_p=\bot\lor\bot=\bot .
+$$
+然后在共同枢轴 $p$ 上将 $p,\neg p$ 归结为空，得 $I_\square=(\neg p\land\bot)\lor(p\land\top)=p$。左式令 $y$ 真并要求 $\neg y\lor p$ 真，故必须 $p$ 真；右式直接令 $p$ 假，故 $p$ 是准确的分离函数。
+
+</div>
+
+<div data-mb-solution="ch55-ex02-answer" data-mb-for="ch55-ex02">
+
+**55.2** 左输入 $p\lor q$ 标注 $\bot$，两个右输入 $\neg p,\neg q$ 各标注 $\top$。在共同枢轴 $p$ 对左输入与 $\neg p$ 归结出 $q$，单调标注 $I_q=\bot\lor(p\land\top)=p$。再对 $q,\neg q$ 归结出空子句，得
+$$
+I_\square=I_q\lor(q\land\top)=p\lor q .
+$$
+所得式与左式相同，在右式的唯一共同变量赋值 $(p,q)=(0,0)$ 下为假，符合分离要求，并且只使用正共同变量。
+
+</div>
+
+<div data-mb-solution="ch55-ex03-answer" data-mb-for="ch55-ex03">
+
+**55.3** 正枢轴前提 $p$ 是右输入，$I_1=\top$；负枢轴前提 $\neg p$ 是左输入，$I_2=\bot$。一般标注为
+$$
+(\neg p\land\top)\lor(p\land\bot)=\neg p,
+$$
+正确。若强行按单调规则计算，则 $I_1\lor(p\land I_2)=\top$。它虽然由左式蕴含，却不满足 $B\models\neg I_\square$，因为 $B$ 在 $p=1$ 时真而 $\neg\top$ 假。事实上单调规则中的叶子不变量已经失败：左输入 $\neg p$ 的正向左投影为空，标注又是假，所以 $A$ 不蕴含其析取。题例违背了定理 55.3 的两侧极性假设。
+
+</div>
+
+<div data-mb-solution="ch55-ex04-answer" data-mb-for="ch55-ex04">
+
+**55.4** 一般抽取的二元门至多 $8+5+3\cdot4=25$ 道，共同变量的输入否定最多三道。满足单调极性时，二元门至多 $8+5+2\cdot4=21$ 道，没有否定门。父节点在有向无环证明图中可以同时有多个子节点，这些子节点引用父标注已经建立的同一个电路输出，不需要复制父子电路内部的门。因此这些界按归结节点出现次数计算，而非按展开后的公式树计数。
+
+</div>
+
+<div data-mb-solution="ch55-ex05-answer" data-mb-for="ch55-ex05">
+
+**55.5** 两个左子句在 $y$ 上归结得 $p$，标注 $\bot\lor\bot=\bot$；两个右子句在 $z$ 上归结得 $\neg p$，标注 $\top\land\top=\top$。第三次归结在 $p$ 上得到空子句。一般标注
+$$
+(\neg p\land\bot)\lor(p\land\top)
+$$
+化简为 $p$；单调标注 $\bot\lor(p\land\top)$ 同样化简为 $p$。左式因 $y,\neg y$ 不可能同时真而蕴含 $p$，右式因 $z,\neg z$ 不可能同时真而蕴含 $\neg p$。故两种分离函数语义相同且正确，单调表达式还省去了输入否定与一个合取。
+
+</div>

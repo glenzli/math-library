@@ -21,6 +21,14 @@
 13. [一次查询和两次查询，各要付多少后悔量](13_one_and_two_query_regret.md)
 14. [只看见所选方案的损失，怎样给其他方案更新权重](14_finite_bandit_exponential_weights_and_importance.md)
 15. [不知道哪一项略好，为什么要付探索代价](15_bandit_information_lower_bound.md)
+16. [指数凹损失、在线 Newton 与对数行列式](16_exp_concave_online_newton_and_log_determinant.md)
+17. [满矩阵 AdaGrad 和有效梯度秩](17_full_matrix_adagrad_and_effective_gradient_rank.md)
+18. [在线到批量的风险与鞅置信界](18_online_to_batch_risk_and_martingale_confidence.md)
+19. [强凸风险控制方差及快速风险界](19_curvature_self_bounding_variance_and_fast_risk_rates.md)
+20. [不预知比较范围的标量混合势与后悔界](20_parameter_free_scalar_mixture_potential_and_regret.md)
+21. [二阶混合势及坐标自适应凸后悔](21_second_order_mixture_potential_and_coordinate_adaptation.md)
+22. [延迟反馈并行线程及块下界](22_delayed_feedback_parallel_learners_and_block_lower_bound.md)
+23. [到达序梯度更新与累积重叠界](23_arrival_order_gradient_updates_and_overlap_delay_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -31,3 +39,11 @@
 第六章用 Bregman 散度统一欧氏投影与负熵更新，允许一般凸损失；第七章把步幅交给逐坐标梯度平方和，区分实际损失与证明上界。第八章把比较对象改为可移动的路径，并给出上界和分块下界；第九章用乐观双投影把预测误差与路径长度分开记账。
 
 第十二、十三章只允许测量函数值，区分球面和球内平均、一次和两次反馈，再把试探和内缩的代价分开记账。
+
+第十六章用指数凹的方向曲率证明在线 Newton 的对数后悔界；第十七章在一般凸损失下用满矩阵平方根度量追踪真正出现的梯度方向。
+
+第十八章用过去可测的输出与有界鞅差将在线后悔转为期望及高概率总体风险界；第十九章由总体强凸风险控制条件方差，吸收随机误差并得到对数后悔对应的快速风险界。
+
+第二十章证明标量正乘积混合势到任意时域及比较对象的后悔界；第二十一章保留实际反馈平方和，建立二阶分区指数势界及分坐标自适应凸后悔。
+
+第二十二章以轮询或自适应线程处理延迟全梯度，并给出匹配阶数的块下界；第二十三章按实际到达顺序处理梯度，用精确回合重叠数控制累积延迟后悔。

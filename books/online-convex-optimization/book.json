@@ -89,6 +89,46 @@
       "title": "第十五章　不知道哪一项略好，为什么要付探索代价"
     },
     {
+      "id": "exp-concave-online-newton-and-log-determinant",
+      "file": "16_exp_concave_online_newton_and_log_determinant.md",
+      "title": "第十六章　同一方向不必反复交学费：指数凹损失下的在线 Newton 法"
+    },
+    {
+      "id": "full-matrix-adagrad-and-effective-gradient-rank",
+      "file": "17_full_matrix_adagrad_and_effective_gradient_rank.md",
+      "title": "第十七章　梯度不沿坐标轴时：满矩阵 AdaGrad 怎样记方向的账"
+    },
+    {
+      "id": "online-to-batch-risk-and-martingale-confidence",
+      "file": "18_online_to_batch_risk_and_martingale_confidence.md",
+      "title": "第十八章　逐轮损失的比较，怎样变成对新样本的风险保证"
+    },
+    {
+      "id": "curvature-self-bounding-variance-and-fast-risk-rates",
+      "file": "19_curvature_self_bounding_variance_and_fast_risk_rates.md",
+      "title": "第十九章　风险本身有曲率时，随机误差为什么能随偏差一起缩小"
+    },
+    {
+      "id": "parameter-free-scalar-mixture-potential-and-regret",
+      "file": "20_parameter_free_scalar_mixture_potential_and_regret.md",
+      "title": "第二十章　比较对象的范围未知，能否不给在线算法事先指定步长"
+    },
+    {
+      "id": "second-order-mixture-potential-and-coordinate-adaptation",
+      "file": "21_second_order_mixture_potential_and_coordinate_adaptation.md",
+      "title": "第二十一章　实际反馈很小或很多坐标不动时，后悔界怎样自动缩短"
+    },
+    {
+      "id": "delayed-feedback-parallel-learners-and-block-lower-bound",
+      "file": "22_delayed_feedback_parallel_learners_and_block_lower_bound.md",
+      "title": "第二十二章　反馈要隔几个回合才到，在线梯度还能怎样保证后悔量"
+    },
+    {
+      "id": "arrival-order-gradient-updates-and-overlap-delay-bounds",
+      "file": "23_arrival_order_gradient_updates_and_overlap_delay_bounds.md",
+      "title": "第二十三章　按梯度实际到达顺序更新，后悔能否只随累积延迟增加"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -32,6 +32,16 @@
 24. [词空间的 Gibbs 态与 Cuntz 的临界逆温](24_cuntz_toeplitz_kms_and_gibbs_critical_temperature.md)
 25. [整数交叉积：看见常数项，怎样找回整个算子](25_integer_crossed_products_and_fejer_coefficients.md)
 26. [无理旋转为何只容许一份迹，有理旋转为何留下矩阵商](26_rotation_algebras_simplicity_traces_and_matrix_images.md)
+27. [位移的两个缺陷怎样进入 K 理论的六项列](27_six_term_k_theory_and_toeplitz_defect_index.md)
+28. [交叉积的 Toeplitz 扩张与旋转代数的 K 群](28_pimsner_voiculescu_toeplitz_extension_and_rotation_k_groups.md)
+29. [沿一条图的路径，怎样拼出矩阵核](29_finite_graph_cstar_algebras_and_gauge_core.md)
+30. [顶点还没有走出第一步，怎样进入 K 群](30_graph_toeplitz_defects_and_integer_k_groups.md)
+31. [在图算子代数里删去顶点，为什么还会迫使别的顶点消失](31_graph_gauge_invariant_ideals_and_saturated_hereditary_sets.md)
+32. [图上的 KMS 态，为什么只用一列顶点权重就能写完](32_graph_kms_vertex_eigenvectors_and_faithful_quotients.md)
+33. [给路径添同一条尾巴，怎样消掉所有长度差](33_graph_condition_l_aperiodic_path_compression_and_uniqueness.md)
+34. [图代数何时简单，怎样在正元下面找到真无限投影](34_finite_graph_cofinality_simplicity_and_properly_infinite_corners.md)
+35. [矩阵因子的 Jones 投影、基本构造与指数](35_matrix_factor_jones_projection_and_finite_index.md)
+36. [矩阵 Jones 塔与 Temperley–Lieb 关系](36_finite_matrix_jones_tower_and_temperley_lieb_relations.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -50,3 +60,13 @@
 第二十三章用标记词压缩消去不同词长度的项，证明 Cuntz 代数简单且纯无限；第二十四章分类规范动力学的 KMS 态，算出词空间 Gibbs 态及其降到 Cuntz 商的临界温度。
 
 第二十五章由协变表示构造整数交叉积，用圆周平均与 Fejér 和恢复元素；第二十六章对比无理旋转的简单性与唯一迹、有理旋转的有限矩阵商。
+
+第二十七章把位移的两个缺陷投影读成六项正合列中的指标，计算 Toeplitz 代数；第二十八章构造交叉积的 Toeplitz 扩张，识别 Pimsner–Voiculescu 比较映射并求旋转代数的两个 K 群。
+
+第二十九章从有限路径拼出图算子代数的矩阵核并证明规范唯一性；第三十章在有限路径空间中定位各顶点的真空缺陷，由六项正合列得到整数矩阵的核、余核及单位元类。
+
+第三十一章把规范不变理想识别成饱和遗传删点；第三十二章用矩阵核和顶点邻接方程分类图代数的规范 KMS 态，并找出每个态忠实所在的删点商。
+
+第三十三章用非周期路径压缩证明有出口条件下的 Cuntz–Krieger 唯一性；第三十四章给出有限无汇图代数的简单性判据，并在任一非零遗传子代数中构造真无限投影。
+
+第三十五章从迹正交投影求矩阵因子的基本构造及两种指数；第三十六章将迭代写成张量塔，逐个坐标验证 Temperley–Lieb 关系与 Markov 迹递推。

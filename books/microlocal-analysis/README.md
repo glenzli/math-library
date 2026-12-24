@@ -23,6 +23,16 @@
 15. [把椭圆方程倒过来，剩下的误差能压到多低](15_finite_elliptic_parametrices_and_local_regularity.md)
 16. [一个鞍点同时向上和向下弯，振荡留下什么](16_multidimensional_stationary_phase.md)
 17. [驻点连成一片，为什么只按法向维数衰减](17_morse_bott_clean_stationary_phase.md)
+18. [驻点穿过端点与不完整 Fresnel 过渡](18_endpoint_stationary_phase_and_fresnel_transition.md)
+19. [四次尖点与 Pearcey 过渡](19_quartic_cusp_and_pearcey_transition.md)
+20. [Weyl 中点核与线性辛协变](20_weyl_wigner_and_linear_symplectic_covariance.md)
+21. [振子 Mehler 核与精确旋转](21_oscillator_mehler_kernel_and_exact_egorov.md)
+
+22. [Husimi 正测量与半经典 Wigner 测度](22_husimi_positivity_and_semiclassical_measures.md)
+23. [振子准模的能量壳与旋转不变性](23_oscillator_quasimodes_and_invariant_wigner_measures.md)
+
+24. [Weyl–Moyal 乘积与 Fourier 矩交换子界](24_weyl_moyal_products_and_fourier_moment_commutators.md)
+25. [有界 Egorov、准模的能量壳及不变测度](25_bounded_egorov_and_invariant_semiclassical_measures.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -35,3 +45,13 @@
 第十四章用右乘系数的 Fourier 卷积给出有限符号合成和交换子余项；第十五章逐阶构造左椭圆参数子，并用嵌套窗证明光滑变系数方程的内部 Sobolev 正则性。
 
 第十六章从带符号的二次相位推到多维驻相；第十七章沿临界集积分，把衰减幂次与相位系数归给非退化的法向方向。
+
+第十八章给出驻点穿过硬端点的两项一致展开；第十九章从三根的尖点边界推出两种参数缩放，并证明四次 Pearcey 振荡和矩的统一尾界。
+
+第二十章以中点核与 Wigner 函数证明三种线性辛操作的精确协变；第二十一章用 Hermite 生成函数核验 Mehler 核，并分清相空间旋转与波函数整体相位。
+
+第二十二章从相干态的高斯探针得到正 Husimi 测度和 Weyl 读数的误差界；第二十三章区分振子准模的能量定位与旋转不变性，并用相邻本征值的叠加核对临界残差。
+
+第二十四章以 Weyl 平面波的斜对称相位建立有限 Fourier 测度符号的结合乘积，证明交换子的三阶矩二次余项及常数锐性。
+
+第二十五章通过有限时间的经典矩预算与 Duhamel 积分证明有界光滑 Hamilton 量的 Egorov 关系，区分准模能量定位、流不变性与质量逃逸。

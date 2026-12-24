@@ -1231,3 +1231,343 @@ $$
 这里 $\int\sin^3x\,dx=4/3$（积分限为 $0,\pi$），而 $\int\sin^2x\,dx=\pi/2$。斜率不为零，小正振幅和小负振幅给出相反符号的 $\lambda$；它们不再同处参数一侧，也不会一般在同一参数值配成正负两个解。
 
 </div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$0<\lambda<1$ 时无负因子，$m=0$，度为 $+1$；$1<\lambda<3$ 时前两个取负而最后一个仍为正，$m=2$，度仍为 $+1$；$\lambda>3$ 时三个取负，$m=3$，度为 $-1$。$\lambda=1$ 的交叉重数为二，奇重定理不决定；$\lambda=3$ 对应 $1/3$ 的一重谱点，必有非零解积累到该参数的零解。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+若 $\|K\|>0$，取 $|\lambda-\lambda_*|\le c/(2\|K\|)$ 并留在所考察的正参数区间。由
+$$
+ \|(I-\lambda K)u\|\ge \|(I-\lambda_*K)u\|-|\lambda-\lambda_*|\|K\|\|u\|
+ \ge(c/2)\|u\|.
+$$
+若 $K=0$，线性下界本就不依赖参数。把参数窗取成紧区间，一致小余项给共同半径，在其中 $\|N(\lambda,u)\|\le(c/4)\|u\|$。故对每个非零 $u$，$\|F_\lambda(u)\|\ge(c/4)\|u\|>0$，这个小球对整个参数窗通用。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+两模型的原点线性化均为 $(1-\lambda)I_2$，在 $\lambda\ne1$ 时行列式为 $(1-\lambda)^2>0$，故两侧度均为 $+1$。旋转模型的方程与 $u$ 取内积给 $(1-\lambda)|u|^2=0$；若 $u\ne0$，必有 $\lambda=1$，但 $|u|^2Ru$ 不能为零，故实际没有非零解。径向模型则归为 $(1-\lambda+|u|^2)u=0$，所以 $\lambda>1$ 时恰有半径 $\sqrt{\lambda-1}$ 的非零圆周，$\lambda\le1$ 时无非零解。两非线性项的模长都为 $|u|^3$，对原点是小余项，而在有限维有界集上连续且有界，在这里像相对紧。故不同现象不是出于破坏假设，而是偶重跨越不能强制变号。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+$\lambda\kappa>1$ 等价于 $j<\lambda$。当 $\lambda=5/2$，合格的是 $j=1,2$，故 $m=2$、度 $+1$。当 $\lambda=7/2$，再添 $j=3$，故 $m=3$、度 $-1$。若只截前两个，第三特征因子 $1-7/6=-1/6$ 被错误替成正的恒等因子；这样的截断不满足命题证明中在正交补上 $\|\lambda K(I-P)\|<1$ 的条件，更不能建立无边界碰撞的线性同伦。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+方程 $u(1-\lambda+u^2)=0$ 的非零解是 $\pm\sqrt{\lambda-1}$，在 $\lambda>1$ 出现并向 $(1,0)$ 积累。换成 $u(1-\lambda-u^2)=0$ 后，非零解变为 $\pm\sqrt{1-\lambda}$，在 $\lambda<1$ 出现。两式的线性化和局部度跨越完全相同，都是一重特征值使度变号。奇重定理保证的「非零解积累在该点」两者都有，而出现侧别由三次项的符号决定。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+整个给定参数范围有 $1-\lambda\ge-3/2$ 且 $1-\lambda/2\ge-3/2$。由 $x^4+y^4\ge(x^2+y^2)^2/2$，球面上的配对至少为 $-\tfrac32R^2+\tfrac12 R^4$，故可统一取 $R=2$。在 $\lambda=3/2$，第一坐标为零或 $\pm1/\sqrt2$，第二坐标只能为零；三个解都在大球内。只有一个线性方向负，零解局部度是 $-1$，球壳度是 $1-(-1)=2$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+此时第一坐标为 $0,\pm\sqrt{3/2}$，第二坐标为 $0,\pm1/2$，共九种组合。对某一坐标，零点处该导数因子为负，而取对应非零值时导数是原负系数的 $-2$ 倍，严格为正。故一个坐标非零另一个为零的四点指数为 $-1$，两个都非零的四点指数为 $+1$。原点两个导数因子都负，局部指数 $+1$；总和 $-4+4+1=1$，与外球度相符。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+设 $\beta=1-\lambda/2>0$。除第一坐标外的线性系数均至少为 $\beta$，第二坐标的四次项非负。所以在球面上
+$$
+ \langle F_\lambda(u),u\rangle
+ \ge u_1^4-\frac{\lambda}{2}u_1^2+\beta R^2
+ \ge-\frac{\lambda^2}{16}+\beta R^2 .
+$$
+选 $R^2>\lambda^2/(16\beta)$ 即朝外。所有 $j\ge3$ 的坐标只有线性项 $1-\lambda/j>0$，故解的这些坐标全零；第二坐标的线性系数正且三次同号，也只能为零。第一坐标为 $0,\pm\sqrt{\lambda-1}$，所以解与二维模型完全相同。无限维尾部只是保留正方向，不进入非零根，也不添符号。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+共同外半径可取二，因为 $\langle F_\lambda(u),u\rangle=u^4+(1-\lambda)u^2\ge16-4>0$ 当 $|u|=2$ 且 $\lambda\le2$。零解的导数 $1-\lambda<0$，所以每个参数的球壳均有非零解。然而所有非零解恰是 $\pm\sqrt{\lambda-1}$，当 $\lambda\downarrow1$ 时范数趋于零。给定任一正下界 $d$，取 $1<\lambda<\min\{2,1+d^2\}$ 即违反该界。这不矛盾，因为局部排除非零解的小球半径依赖参数。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+在靠近 $+1$ 的小区间里，除零点外函数为正，两个区间端点同号为正；守住这两个端点，直线同伦到一个恒正函数不经过边界零点，故局部度为零。同理靠近 $-1$ 的小区间两端都负，也有度零。原点处导数为一、局部度 $+1$，外围总度仍为一。两个非零零点的导数都是零，穿过时不变号；所以它们并非两个非退化指数的 $+1$ 或 $-1$，而是两个局部度为零的退化零点。
+
+</div>
+
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** 单调性给下界。若 $d>\max(\alpha(A),\alpha(B))$，两集合各能用有限个直径至多 $d$ 的块覆盖，合并两族便覆盖 $A\cup B$。令 $d$ 下降到右边，得等式。对可数并，在 $\ell^2$ 里取紧单点集 $\{e_j\}$，各自的刻度均为零；它们的并中不同向量距离为 $\sqrt2$，直径小于 $\sqrt2$ 的块至多装一个，故非紧性为 $\sqrt2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** 由和集不等式 $\alpha(A+K)\le\alpha(A)+\alpha(K)=\alpha(A)$。固定 $k\in K$ 得 $A+k\subset A+K$，用平移不变性给反向不等式。对第二问，设 $E=\{a_j:j\ge1\}$、$G=\{a_j+r_j:j\ge1\}$、$R=\{r_j:j\ge1\}$。残差序列收敛到零，$\overline R$ 紧。虽然加法只沿同一指标，仍有 $G\subset E+R$ 及 $E\subset G-R$，两个方向各用一次和集不等式便得等式。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** 平均点 $m^{-1}\sum_{j=1}^m e_j$ 在凸包内，范数 $m^{-1/2}\to0$，故 $0\in D$。但 $\{e_j\}$ 已不全有界，包含它的 $D$ 不紧，且由 (26.3) 有 $\alpha(D)=\sqrt2$。对球半径刻度，$D$ 在闭单位球内，因为单位球闭凸且包含 $A$；任意半径大于一的球可单独覆盖。另一方面，$\chi(D)\ge\chi(A)=1$，故 $\chi(D)=1$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 若 $x_j=k_j+u_j\to x$，其中 $k_j\in K$、$\|u_j\|\le1/n$，取子列使 $k_j\to k\in K$，则相同子列的 $u_j\to x-k$ 仍在闭球，证明 $D_n$ 闭。由第 26.2 题的和集等式，$\alpha(D_n)=\alpha(\overline B(0,1/n))\le2/n$。每个 $x\in D_n$ 与构成它的 $k\in K$ 相距至多 $1/n$，故若 $x$ 属于所有 $D_n$，则 $d(x,K)=0$，闭性给 $x\in K$；反向包含显然。取 $X=\ell^2$、$K=[0,e_1]$，每个 $D_n$ 都包含 $\{e_j/n:j\ge1\}$，点间距为 $\sqrt2/n$，故每一层都不紧，交集却是一条线段。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** 单位球面与有限个坐标泛函的零空间均闭，故每个 $C_n$ 闭；范数恒一保证有界，$e_n\in C_n$ 保证非空。每升一个指标只是多令一个坐标为零，故递减。公共点的所有坐标都为零，与范数为一矛盾。每个 $C_n$ 包含整个 $\{e_j:j\ge n\}$，不同向量相距 $\sqrt2$，故 $\alpha(C_n)\ge\sqrt2$，绝不趋零。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** $\|T(x)\|\le a+b\le1$；右移是等距，所以 $aU$ 的 Lipschitz 常数为 $a$，常值平移的像紧。推论 27.2 得到 $q=a$ 可行。固定点逐坐标满足 $x_1=b$ 及 $x_j=ax_{j-1}$，因此唯一候选是 $x=(b,ab,a^2b,\ldots)$。其范数为 $b/\sqrt{1-a^2}\le(1-a)/\sqrt{1-a^2}\le1$，而递推保证它确为解。$T(e_j)=ae_{j+1}+be_1$ 两两相距 $a\sqrt2$，故像不相对紧。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 推论已给 $q=1/2$。反向取 $A=\{e_j:j\ge2\}$；$\alpha(A)=\sqrt2$，且 $T(A)=\{e_{j+1}/2:j\ge2\}$ 的 $\alpha$ 为 $\sqrt2/2$，所以任何统一常数均不小于 $1/2$。选 (27.2) 的两个真解 $u=0$ 和 $v=(1/2,1/4,\ldots)$，令序列在它们之间交替。残差恒零，聚点恰为这两个真解，距解集恒零；定理没有在可能多解时宣称序列只能有一个极限。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** 由 $|\sin|\le1$，$\|Tf\|_\infty\le1$。积分部分的所有函数绝对值至多 $1/2$、Lipschitz 常数至多 $1/2$，故由 Arzelà–Ascoli 相对紧；它关于 $f$ 连续，因为 $\sin(4u)$ 的 Lipschitz 常数至多四。线性部分的常数为 $1/2$，所以 (27.1) 成立。比较常函数 $f(t)=u>0$ 与零函数，在 $t=1$ 处输出差为 $u/2+\sin(4u)/2$，除以 $u$ 后趋于 $5/2>1$；故不逐点压缩。不动点方程化为 $f(t)=\int_0^t\sin(4f(s))\,ds$，因此 $f'(t)=\sin(4f(t)),\ f(0)=0$。右端是全局 Lipschitz，初值解唯一，零函数满足方程，故不动点正是零。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** 若下确界为零，则能在远集中选取 $x_n$ 使 $\|x_n-Tx_n\|<1/n$。定理 27.3 给 $d(x_n,F)\to0$，与固定下界 $\varepsilon$ 矛盾。若 $Yy=y$，则 $\|y-Ty\|=\|Yy-Ty\|\le\sup_C\|Y-T\|$。在给定的严格阈值下，这个残差不可能来自远集中的点，所以 $d(y,F)<\varepsilon$。这里不需要 $Y$ 也满足 Darbo 的条件，只需要这个不动点已经存在。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 对任意 $z\in\ell^2$，先截断为前 $k$ 个坐标的向量 $z^{[k]}$。固定 $k$ 时，$\langle x^{(N)},z^{[k]}\rangle$ 随 $N\to\infty$ 趋零，而
+$$
+ |\langle x^{(N)},z-z^{[k]}\rangle|\le\|z-z^{[k]}\|\longrightarrow0
+ \quad(k\to\infty)
+$$
+对 $N$ 一致成立，得弱收敛。对 $M<N$，内积为 $\sqrt{M/N}$，所以距离为 $\sqrt{2-2\sqrt{M/N}}$。固定截面 $\operatorname{span}(e_1,\ldots,e_k)$ 中，$Ue_k=e_{k+1}$ 出了截面；要得到截面自映射还需投影或另改最后一坐标，那已不是原映射。
+
+</div>
+
+## 第二十八章　渐近中心与有界轨道
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1** 对 $x=(u,v)$，两个子列重复出现，故 $r(x)=\max(|u+1|,|u-1|,|v|)=\max(1+|u|,|v|)$。最小值为一；取到它要求 $u=0$ 且 $|v|\le1$。故渐近中心是一整段竖直线，不是唯一点。这个范数不是一致凸范数，所以与定理 28.1 无矛盾。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2** 取两项平方距离的最大值得
+$$
+ r(x)^2=\|a\|^2+\|x\|^2+2|\langle a,x\rangle|.
+$$
+故中心唯一为零，半径 $\|a\|$。去掉最后一项后恰留下 $r(0)^2+\|x-0\|^2$，所以 (28.2) 成立；当 $x\perp a$ 时达到等号。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3** 对 $z_0\ne0$，有 $z_j=(-1)^jz_0$；用上题得到中心零且最小半径 $\|z_0\|$。相邻两项互为负号，故 $\|z_{j+1}-z_j\|=2\|z_0\|$，始终不为零。找到固定中心的证明不要求原映射的未经平均迭代自行安静下来。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4** 轨道为 $e_1,e_2,\ldots$，不同项间距 $\sqrt2$，所以没有 Cauchy 子列，也没有强收敛子列。对任意 $x=(x_j)\in\ell^2$，有 $x_j\to0$，从
+$$
+ \|e_j-x\|^2=1+\|x\|^2-2\operatorname{Re}x_j
+$$
+得到 $r(x)^2=1+\|x\|^2$（实空间去掉实部记号）。故最小半径一且只有 $x=0$ 取到。这条有界轨道本身弱趋零，但半径公式并不需要先使用弱收敛定理。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5** 逐项相减并取上极限，得两套半径函数满足 $|r(x)-r'(x)|\le\varepsilon$。于是
+$$
+ r(c')\le r'(c')+\varepsilon
+        \le r'(c)+\varepsilon\le r_*+2\varepsilon.
+$$
+由 (28.2)，$\|c'-c\|^2\le r(c')^2-r_*^2\le(r_*+2\varepsilon)^2-r_*^2=4r_*\varepsilon+4\varepsilon^2$。再取平方根得所需结论。
+
+</div>
+
+## 第二十九章　渐近非扩张与共同不动点
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**29.1** 若取 $(0,1)$ 与 $(0,0)$，输入距离一、输出距离二，所以并非非扩张；而任意两点的输出距离至多两倍输入距离，故可取 $k_1=2$。$T^2$ 恒为零，其后仍为零，故对 $n\ge2$ 取 $k_n=1$。固定点必须满足 $y=0$、$x=2y=0$，所以只有原点。每条轨道第二步以后都到原点，删去有限前缀不改变半径函数，中心为原点、半径零。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**29.2** 由第二条 (29.3)，
+$$
+ \|T^n c-c\|\le
+ \sqrt{2r_*d/(n+1)^2+d^2/(n+1)^4}
+ \le \frac{\sqrt{2r_*d+d^2}}{n+1}.
+$$
+这控制的是从渐近中心出发的长次幂；确定 $Tc=c$ 后，该中心的轨道其实恒定。上界的用途是证明这一点，不是为原来用于定义中心的轨道给出收敛速率。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**29.3** 令 $T(x)=-1$、$S(x)=1$。它们都把任意两点距离变成零，故非扩张；各自固定集合分别是 $\{-1\}$ 和 $\{1\}$，交集空。$TS(x)=-1$、$ST(x)=1$，故不交换。这里若先将范围限制到某一个的固定集合，另一个就把它整个送出，被破坏的正是共同固定点证明中的不变性。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**29.4** 每个 $Ux$ 都在 $C$ 内，故它们的平均 $c$ 属于 $C$。对任意 $V\in G$，左乘 $U\mapsto VU$ 是 $G$ 的双射，故
+$$
+ Vc=\frac1{|G|}\sum_{U\in G}VUx
+      =\frac1{|G|}\sum_{U\in G}Ux=c.
+$$
+不要求交换，因为用的是有限群的乘积封闭与乘法重排。一般的有限非扩张映射族既未必组成群，也未必保持平均，所以并不能用这份更短的证明。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**29.5** 因 $C_k\subset C_j$ 对 $k\ge j$，$x_k\in C_j$。投影不等式 $\operatorname{Re}\langle 0-x_j,x_k-x_j\rangle\le0$ 给 $\|x_k-x_j\|^2\le\|x_k\|^2-\|x_j\|^2$。平方范数右端由单调有界数列的差给出，故 $(x_j)$ 是 Cauchy。每个固定的 $C_i$ 包含后续所有 $x_j$，闭性给极限 $x$ 在其内。对任何 $y\in\bigcap_j C_j$ 都有 $\|x_j\|\le\|y\|$，取极限得 $\|x\|\le\|y\|$。故 $x$ 是整个交集的最小范数点，由 Hilbert 投影唯一性也是唯一的。
+
+</div>
+
+## 第三十章
+
+[返回第三十章习题](30_nonlinear_cesaro_means_and_uniform_shift_limits.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** $x_j=(-1)^jx_0$。$N$ 为偶数时在窗口中两两抵消，$y_{N,k}=0$、残差为零。$N$ 为奇数时剩下首项的符号，
+$$
+         y_{N,k}=\frac{(-1)^k}{N}x_0,\qquad
+         \|Ty_{N,k}-y_{N,k}\|=\frac{2}{N}\|x_0\|.
+$$
+所以所有移动窗口都在范数中平均到零，而 $x_0\ne0$ 时原轨道在 $x_0,-x_0$ 之间来回，不收敛。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 用 $x_j-p$ 替换每项，不改变两平均之差。若 $\ell\le N$，两窗口中的 $N-\ell$ 个公有项抵消，只剩两端各 $\ell$ 项，每项范数至多 $R$，故上界是 $2R\ell/N$。若 $\ell>N$，直接以两均值到 $p$ 的距离各至多 $R$，得上界 $2R$。当 $\ell$ 随 $N$ 一起长到与 $N$ 同阶或更大时，这个界不再趋零。故定理 30.2 要对任意窗口另证明残差一致趋零，并用标量平均辨认极限。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** 设索引从零开始。任意窗口里小于 $M$ 的索引最多 $\min(M,N)$ 个，这些项每项误差至多 $B$，其余每项至多 $\epsilon$，所以
+$$
+     \left|\frac1N\sum_{j=k}^{k+N-1}a_j-a\right|
+          \le B\min(M,N)/N+\epsilon .
+$$
+给定误差要求，先由原序列收敛固定一个足够小的 $\epsilon$ 和相应的 $M$，再令 $N$ 足够大；这个上界不依赖 $k$，从而得到起点一致性。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** 首项为 $-b$，其余均为 $b$，故 $y_{N,0}=b(N-2)/N$，$Qx_0=b$。固定集为 $[0,\infty)$；$x_0=-b$ 到其中一点 $q$ 的距离是 $b+q$，所以唯一最近点是 $q=0$，距离 $b$。选择 $Qx_0=b$ 的距离却是 $2b$。均值学习的是原轨道长时间停留在哪里，不是另行最小化到出发点的距离。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** 由线性、$Tp=p$ 和初值表示，
+$$
+ T^j x_0=p+T^jv-T^{j+1}v,\qquad
+ y_{N,k}-p=\frac{T^k v-T^{k+N} v}{N}.
+$$
+每个幂的算子范数至多一，故右侧范数不超过 $2\|v\|/N$，与窗口起点无关。这里用的是 $x_0-p$ 在 $I-T$ 的实际像中，有一个有限范数的原像 $v$；仅知道它在像的闭包中，并不能用某个固定 $v$ 获得这个明确系数。
+
+</div>
+
+## 第三十一章
+
+[返回第三十一章习题](31_stable_ergodic_means_for_almost_orbits_and_semigroups.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解。** 直接代入可核对
+$$
+    u_n=(-1)^n(u_0-1/3)+(1/3)2^{-n}.
+$$
+因为 $e_n=2^{-n-1}$，从第 $m$ 步起的误差尾和为 $2^{-m}$，由引理 31.1 得 $\eta_m\le2^{-m}$。对显式解平均，交替项和的绝对值至多一倍系数 $|u_0-1/3|$，几何项和至多 $2/3$，再除以 $N$，于是平均趋于零。除非交替系数消失，否则这是均值收敛而非原序列收敛。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解。** $|u_n|\le1$，且
+$$
+ |u_{n+1}-u_n|\le|\log(n+2)-\log(n+1)|\le1/(n+1).
+$$
+记 $f(x)=\sin(\log x)$，则 $|f'(x)|\le1/x$。在各单位区间比较左端和积分，误差总量至多 $1+\sum_{j=1}^{N-1}1/j=O(\log N)$。而
+$$
+  \int_1^N f(x)\,dx
+             =\tfrac12 N(\sin\log N-\cos\log N)+\tfrac12 .
+$$
+所以窗口从头平均是 $\tfrac12(\sin\log N-\cos\log N)+O((1+\log N)/N)$。取 $N$ 接近 $e^{2\pi k+3\pi/4}$ 和 $e^{2\pi k+7\pi/4}$ 的两个整数子列，两主项分别趋于 $\sqrt{2}/2$ 和 $-\sqrt{2}/2$；取整造成的对数误差趋零。故平均没有极限，本地残差小且有界仍不够。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解。** 直接积分得
+$$
+        Y_L=\frac{e^{iL}-1}{iL}x,\qquad
+        \|Y_L\|\le 2\|x\|/L .
+$$
+因 $S(s)Y_L-Y_L=(e^{is}-1)Y_L$，所以残差精确等于 $2|\sin(s/2)|\,\|Y_L\|$，当 $Y_L=0$ 时两边也同为零。这里线性与旋转的代数结构给出了比通用方差上界更快的 $1/L$ 衰减。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解。** 若要求对所有 $t$ 固定，则第二坐标必须为零，共同固定集是 $\{(a,0):a\in\mathbb R\}$。轨道均值为 $(a,b(1-e^{-L})/L)$，故趋向 $(a,0)$，误差范数至多 $|b|/L$。第一坐标原样保留；平均收敛到固定集内一点和“所有轨道都受到指向原点的收缩”是两回事。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解。** 令 $d(t)=\|u(t)-S(t)x\|\to0$。由半群与非扩张，
+$$
+ \|u(t+r)-S(r)u(t)\|
+     \le d(t+r)+\|S(r)S(t)x-S(r)u(t)\|
+     \le d(t+r)+d(t).
+$$
+对 $r$ 取上确界，右侧趋零。两条时间均值的范数差至多 $L^{-1}\int_0^L d(t)\,dt$；$d$ 连续，开头任一固定时间段的积分有限，余下部分一致地小，故这个平均趋零。准确轨道均值的弱极限由定理 31.4 已知，从而两者具有同一个弱极限。
+
+</div>

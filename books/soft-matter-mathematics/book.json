@@ -99,6 +99,46 @@
       "title": "第十七章　两张静态谱一样的膜，长曝光下为什么看起来不一样"
     },
     {
+      "id": "spherical-membrane-bending-and-shape-modes",
+      "file": "18_spherical_membrane_bending_and_shape_modes.md",
+      "title": "第十八章　球形膜上的鼓包，为什么低阶不一定耗弯曲能"
+    },
+    {
+      "id": "fixed-volume-vesicle-tension-and-thermal-spectra",
+      "file": "19_fixed_volume_vesicle_tension_and_thermal_spectra.md",
+      "title": "第十九章　体积不变的球形膜，张力会压住哪些热涨落"
+    },
+    {
+      "id": "planar-diffusive-growth-and-capillary-cutoffs",
+      "file": "20_planar_diffusive_growth_and_capillary_cutoffs.md",
+      "title": "第二十章　扩散喂养一张平界面时，哪道波纹会先长大"
+    },
+    {
+      "id": "two-sided-diffusion-and-interface-kinetics",
+      "file": "21_two_sided_diffusion_and_interface_kinetics.md",
+      "title": "第二十一章　扩散区有两侧时，界面自己的迟滞还能改变什么"
+    },
+    {
+      "id": "freely-jointed-chain-spherical-steps-and-exact-endpoint-law",
+      "file": "22_freely_jointed_chain_spherical_steps_and_exact_endpoint_law.md",
+      "title": "第二十二章　自由铰接链的端到端分布：球面随机步的精确几何"
+    },
+    {
+      "id": "langevin-tilting-and-entropic-force-extension",
+      "file": "23_langevin_tilting_and_entropic_force_extension.md",
+      "title": "第二十三章　球面方向的 Langevin 倾斜：理想链的有限伸长与熵弹性"
+    },
+    {
+      "id": "periodic-phase-field-galerkin-gradient-flow",
+      "file": "24_periodic_phase_field_galerkin_gradient_flow.md",
+      "title": "第二十四章　周期相场投到有限个 Fourier 模后，能量下降能保证什么"
+    },
+    {
+      "id": "mass-preserving-convex-splitting-and-spinodal-amplification",
+      "file": "25_mass_preserving_convex_splitting_and_spinodal_amplification.md",
+      "title": "第二十五章　怎样离散时间才既保质量又降能量，并且不抹掉真正的初始失稳"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

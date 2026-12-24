@@ -1145,3 +1145,313 @@ $$
 **解 21.5。** 写 $\omega=q_1q_2$，取 $F_q(z)=1/(1-z_1z_2/\omega)$。因为域内 $|z_1z_2/\omega|<1$，分母不为零；在路径 $(r q_1,q_2)$ 上，$r\uparrow1$ 时值为 $1/(1-r)$，故不能延拓过 $q$。同一边界上的点 $(-q_1,q_2)$ 使分母成为 $2$，因此原分式在此点邻域已全纯。逐点障碍依赖边界点的相位，不能用这个单个几何级数挡住整条边界；推论 21.4 用可数个稠密条件另造一个函数才做到这一点。
 
 </div>
+
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**练习 22.1 解。** 令 $w=\zeta-z$。在一维，$W_z=(\partial_x+i\partial_y)/w$，故
+$$
+\frac1{2\pi}\iota_{W_z}(dx\wedge dy)
+=\frac{dy-i\,dx}{2\pi w}
+=\frac{d\zeta}{2\pi i(\zeta-z)}.
+$$
+又 $W_z(f)=2\partial_{\bar\zeta}f/(\zeta-z)$，所以式（22.3）中被减去的体积项为 $\pi^{-1}\int_\Omega \partial_{\bar\zeta}f(\zeta)(\zeta-z)^{-1}\,dx\,dy$。这给出边界 Cauchy 项减去体积 Cauchy–Green 项。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**练习 22.2 解。** 在边界 $f=1$，且 $\beta_0=d\sigma_S$，故边界项等于一。因为 $\partial_{\bar\zeta_j}f=\zeta_j$，分子 $\sum_j\bar\zeta_j\zeta_j=|\zeta|^2$。体积项用极坐标化为
+$$
+\frac{2}{\omega_{2d-1}}\int_{\mathbb B^d}|\zeta|^{2-2d}\,dV
+=2\int_0^1 r^{2-2d}r^{2d-1}\,dr=1 .
+$$
+两者相减为零，恰为 $f(0)$。若误加体积项就会得到二而不是零。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**练习 22.3 解。** 当核的内部点选在球心 $a$，径向部分在 $\partial B(a,R)$ 上的外流密度为 $R^{1-2d}$，旋转部分切向不贡献。所以式（22.3）在全纯情形成为
+$$
+f(a)=\frac1{\omega_{2d-1}R^{2d-1}}\int_{\partial B(a,R)}f(\zeta)\,dS(\zeta).
+$$
+若 $f(a+w)=Q(w)$，$Q$ 是次数 $m>0$ 的全纯齐次多项式，则旋转 $w\mapsto e^{it}w$ 保持球面测度，且把 $Q(w)$ 乘以 $e^{imt}$。选择一个使因子不等于一的角度，积分只能为零。这也等于 $Q(0)$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**练习 22.4 解。** 全纯部分 $\zeta_2$ 由式（22.3）精确重现为 $z_2$。对共轭部分，由命题 22.3 得 $2M(\bar\zeta_1)(z)=2(d-1)\bar z_1/d+O(|z|^2)$。所以合起来自身无常数项，一阶项为 $z_2+2(d-1)\bar z_1/d$，不是复线性的。一方面 $S$ 核重现全纯单项式，另一方面 $\bar\zeta_1$ 与全纯单项式闭张成正交，因此 Szegő 投影只保留 $z_2$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**练习 22.5 解。** 对一个半径 $s$ 的球面，用它自己的外法向：若 $|z|<s$，去掉以 $z$ 为中心的小球后应用引理 22.1 与 Stokes，球面通量为一；若 $|z|>s$，核在整球上闭且无奇点，故通量为零。环域的边界积分等于外球通量减去内球通量。若 $|z|<r$，结果是 $1-1=0$；若 $r<|z|<R$，结果是 $1-0=1$。在内球面上，环域的外法向指向空洞，即小球自身外法向的反向。若错把内球面的通量加上，第一种情形会给出二，与核在整环域闭合矛盾。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**练习 23.1 解。** 在单位圆，$1-z\bar\zeta=(\zeta-z)\bar\zeta$，模为 $|\zeta-z|$，故 $P_S(z,\zeta)=(1-|z|^2)/|\zeta-z|^2$。这里面积测度已概率归一化，所以刚好是圆盘实 Poisson 密度的概率测度版本。命题 23.1 直接给全纯的 $\zeta^m$ 延拓为 $z^m$，共轭项延拓为 $\bar z^m$；$m=0$ 两者都为常数一。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**练习 23.2 解。** 当 $a=r e_1$，核对后 $d-1$ 个坐标的酉变换不变，因此各 $|\zeta_j|^2$（$j\ge2$）的期望相等。又球面上 $\sum_j|\zeta_j|^2=1$，所以
+$$
+\mathcal P_S(|\zeta_2|^2)(r e_1)
+=\frac{1-\mathcal P_S(|\zeta_1|^2)(r e_1)}{d-1}
+=\frac1d-\frac{r^2}{d+1}+O(r^4).
+$$
+而实调和延拓 $|z_2|^2+(1-|z|^2)/d$ 在 $r e_1$ 为 $(1-r^2)/d$。其二次系数 $-1/d$ 与所求的 $-1/(d+1)$ 不同。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**练习 23.3 解。** 命题 23.1 对每个全纯坐标给 $\mathbb E\,\zeta_j=z_j$，所以 $\mathbb E\,\zeta=z$。由于 $|\zeta|^2=1$，展开平方得到
+$$
+\mathbb E|\zeta-z|^2
+=1-2\operatorname{Re}\langle \mathbb E\,\zeta,z\rangle+|z|^2
+=1-|z|^2.
+$$
+对任意 $t>0$，Markov 不等式给概率不超过 $\min\{1,(1-|z|^2)/t^2\}$。这以二阶矩的形式量化了边界测量向 $z$ 附近集中的程度。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**练习 23.4 解。** 由式（23.2），$\lambda_a(e_1)=(1+r)/(1-r)$，$\lambda_a(-e_1)=(1-r)/(1+r)$。按式（23.3），两份面积 Jacobian 分别是这两个值的 $d$ 次方。第一坐标公式直接给 $\Phi_a(e_1)=-e_1$、$\Phi_a(-e_1)=e_1$。换面积的链式法则作用于 $\Phi_a\circ\Phi_a=I$，所以两个 Jacobian 的积必须为一；上面的计算确实满足。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**练习 23.5 解。** 记 $J_{\partial}\Psi$ 为球面面积 Jacobian。对任意连续 $h$，将协变性用于 $g=h\circ\Psi^{-1}$，得到 $\mathcal P_S h(a)=\mathcal P_S(h\circ\Psi^{-1})(\Psi(a))$。右侧积分令 $\eta=\Psi(\zeta)$，所以
+$$
+\int h(\zeta)P_S(a,\zeta)\,d\sigma_S(\zeta)
+=\int h(\zeta)P_S(\Psi(a),\Psi(\zeta))J_{\partial}\Psi(\zeta)\,d\sigma_S(\zeta).
+$$
+两个密度都连续，若它们在某点不同，就可选择支撑在该点附近的连续非负 $h$，使两边积分严格不同。故两个密度处处相等。这里自同构由酉映射和显式 $\Phi_a$ 合成，保证其边界延拓及 Jacobian 都有定义。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 分别对 $x,y$ 分部积分，复线性组合给
+$$
+ \int (\partial_{\bar z}u)\bar v e^{-\phi}dV
+ =-\int u\,\partial_{\bar z}(\bar v e^{-\phi})\,dV
+ =\int u\,\overline{(-\partial_z v+\phi_z v)}\,e^{-\phi}dV.
+$$
+这里 $\partial_{\bar z}\bar v$ 是 $\partial_z v$ 的共轭，且 $\phi$ 实值；所以 $D^*=-\partial_z+\phi_z$。当 $\phi=\alpha|z|^2$，$\phi_z=\alpha\bar z$。应用乘积法则，$[D,D^*]v=\alpha D(\bar z)v=\alpha v$；因 $D=\frac12(\partial_x+i\partial_y)$，$D(\bar z)=1$，没有多余的因子二。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 这两个右端的系数都是多项式，乘 Gaussian 后都平方可积。第一个却有 $Sf=d\bar z_2\wedge d\bar z_1\ne0$，故若 $Tu=f$，就与分布意义的 $STu=0$ 矛盾。第二个的系数 $z_2$ 全纯，故解可取 $u=\bar z_1 z_2$：只对 $\bar z_1$ 的偏导给出 $z_2$，其他均为零，且此多项式也随 Gaussian 权平方可积。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 先用 $\partial_z|z|^2=\bar z$、$\partial_z|z|^4=2z\bar z^2$，再取 $\partial_{\bar z}$，得到 $A_\phi=a+4b|z|^2$。一维的 $(0,1)$ 形式已经顶阶，$Sf=0$ 自动成立。平方可积 $g$ 对应的估计为
+$$
+ \|u\|_\phi^2\le\int_{\mathbb C}
+          \frac{|g(z)|^2}{a+4b|z|^2}
+                         e^{-a|z|^2-b|z|^4}\,dV(z)
+               \le a^{-1}\|g\|_\phi^2.
+$$
+若 $g$ 不是加权空间的零元素，则它在一个正测度集合上非零，而 $a+4b|z|^2>a$ 在除零点外成立，所以这两个上界量之间严格不等。这里比较的是估计给的上界，不声称第一个上界一定达到。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 复 Hessian 是对角矩阵 $\operatorname{diag}(\alpha_j)$，所以逆曲率积分是 $\sum_j\alpha_j^{-1}\|f_j\|_\phi^2$。取 $f=d\bar z_\ell$ 时，$u=\bar z_\ell$ 满足 $Tu=f$。一维 Gaussian 积分给
+$$
+ \|f_\ell\|_\phi^2=\prod_{j=1}^n\frac{\pi}{\alpha_j},
+ \qquad
+ \|\bar z_\ell\|_\phi^2=
+        \frac1{\alpha_\ell}\prod_{j=1}^n\frac{\pi}{\alpha_j}.
+$$
+这里第 $\ell$ 个坐标利用 $\int |z|^2 e^{-\alpha_\ell|z|^2}dV=\pi/\alpha_\ell^2$；整项恰等于对应的上界。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 因为 $2\Re h=h+\bar h$，$h$ 全纯、$\bar h$ 反全纯，所以两者的所有混合导数 $\partial_{\bar z_k}\partial_{z_j}$ 均为零，Levi 算子不变。定义 $Uu=e^{-h}u$，其范数满足
+$$
+ \|Uu\|_{\phi}^{\,2}
+ =\int |u|^2 |e^{-h}|^2 e^{-\phi}\,dV
+ =\|u\|_{\phi+2\Re h}^{\,2}.
+$$
+乘 $e^h$ 是逆映射，所以是酉等距。对每个系数，乘子 $e^{-h}$ 光滑且全纯，分布乘积法则给 $\bar\partial(e^{-h}u)=e^{-h}\bar\partial u$；此式也保留弱定义域，因为相应两个加权范数由等距映射对应。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** $K_\alpha(\cdot,w)\in\mathcal F_\alpha^2$，故 $\langle P_\alpha g,K_\alpha(\cdot,w)\rangle_\phi=\langle g,K_\alpha(\cdot,w)\rangle_\phi$；左边再生为 $(P_\alpha g)(w)$。若此值为一，Cauchy–Schwarz 给 $\|g\|_\phi\ge K_\alpha(w,w)^{-1/2}$，取 $g=K_\alpha(\cdot,w)/K_\alpha(w,w)$ 正好达到；且等号迫使 $g$ 与此核向量成比例，所以这是唯一的最小范数选择。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** $z^m\bar z^k$ 与 $z^\ell$ 的内积由角积分判为零，除非 $m=k+\ell$。若 $m<k$，所有非负 $\ell$ 的系数都是零，所以投影为零。若 $m\ge k$，只有 $\ell=m-k$ 可出现，且
+$$
+ \frac{\langle z^m\bar z^k,z^{m-k}\rangle_\phi}
+      {\|z^{m-k}\|_\phi^2}
+  =\frac{\pi m!\alpha^{-m-1}}{\pi(m-k)!\alpha^{-(m-k)-1}}
+  =\frac{m!}{(m-k)!\alpha^k}.
+$$
+所以投影是此系数乘 $z^{m-k}$。当 $k=0$ 恢复原全纯多项式。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 由 (25.2)，$u(z)=a(z\bar z-\alpha^{-1})+b\bar z$。整函数系数中的常项和一次项正交，故
+$$
+ \|u\|_\phi^2=\alpha^{-1}\|az+b\|_\phi^2
+             =\pi\left(\frac{|a|^2}{\alpha^3}+\frac{|b|^2}{\alpha^2}\right).
+$$
+$az\bar z$ 的 Fock 投影只有零次项 $a/\alpha$，减去它不改变 $\bar\partial$。但整个 $az\bar z$ 的 $\bar\partial$ 是 $az\,d\bar z$，删整个项会改变真实右端，不能这么做。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 先对整多项式取
+$$
+ u=\sum_j\left(\bar z_j p_j-\alpha_j^{-1}\partial_{z_j}p_j\right),
+ \qquad
+ q=\sum_j\alpha_j^{-1}p_j\,d\bar z_j.
+$$
+此时 $Tu=f$、$u=T^*q$，故 $u$ 正交于 $\ker T$。由 $\|u\|_\phi^2=\langle u,T^*q\rangle_\phi=\langle f,q\rangle_\phi$，得到精确范数 $\sum_j\alpha_j^{-1}\|p_j\|_\phi^2$。一般整函数系数可先以各坐标的伸缩 $z_j\mapsto\sqrt{\alpha_j}z_j$ 将权重化成标准 Gaussian，故仍可用多项式作平方范数逼近。对逼近差用刚得的范数等式，解在平方空间中收敛；闭性给原方程，正交性给最小范数。伸缩后的点值估计又给紧集上一致收敛及导数一致收敛，所以写下的点态和仍有意义。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 被积指数可以写成
+$$
+       -\alpha|z|^2+2\Re\Bigl(\sum_j\xi_j z_j\Bigr)
+       =-\alpha\left|z-\frac{\bar\xi}{\alpha}\right|^2
+                                  +\frac{|\xi|^2}{\alpha}.
+$$
+因此平移积分给 $\|p\|_\phi^2=(\pi/\alpha)^n e^{|\xi|^2/\alpha}$。因为 $\partial_{z_\ell}p=\xi_\ell p$，(25.2) 给
+$$
+ u(z)=\left(\bar z_\ell-\frac{\xi_\ell}{\alpha}\right)p(z),\qquad
+ \|u\|_\phi^2=\alpha^{-1}(\pi/\alpha)^n e^{|\xi|^2/\alpha}.
+$$
+直接看配方后的 Gaussian，括号中的平方正是第 $\ell$ 个坐标相对其中心的平方距离，平均值是 $1/\alpha$，也核对了这个范数因子。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+取任意 $\lambda>0$，令 $\phi(z)=\lambda |z|^2$。由于指数衰减强于有限次幂增长，
+$$
+ \int_{\mathbb C^n}|a|^2 e^{-\lambda |z|^2}\,dV
+ \le C^2\int_{\mathbb C^n}(1+|z|)^{2m}e^{-\lambda |z|^2}\,dV<\infty.
+$$
+最后一项可沿实 $2n$ 维的球坐标检验：径向积分只多出 $r^{2n-1}$，仍被 Gaussian 支配。Levi 矩阵为 $\lambda I$，所以估计中的右端至多是 $\lambda^{-1}$ 乘上述积分，可直接求解。任意增长输入时不能保证这个积分有限，命题 26.1 因而需要逐壳选择权的大小；局部光滑化本身不变。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+取 $h_0=(e^{z_2}-1)/z_1^3$、$h_1=z_1^2z_2$，两项在各自的图上全纯，直接相减得要求的差值。所有解为 $h_0+G|_{U_0}$、$h_1+G|_{U_1}$，其中 $G$ 为任意整函数。因为差值相减为零，任意另一解与这一显式解的差能全纯粘成 $G$。不必令含负幂的一项越过 $z_1=0$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+两组解相减后在所有重叠处一致，定义全空间整函数 $G$。如 $G$ 在某个非空开图上恒为零，由恒等原理和全空间连通性，$G$ 处处为零。若只在一点 $a$ 为零，可以给每张图加上同一个 $G(z)=z_1-a_1$；这样不改差值也不改该点，却在其它点改变解。所以一点相等不够。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+把等式乘上 $z_1^{p-1}z_2^{q-1}$ 再在乘积圆周上积分。这两个额外幂均非负，故先积分 $h_1$ 的第二变量或 $h_2$ 的第一变量时，仍在相应圆盘上全纯，积分都是零。右边变成 $1/(z_1z_2)$，归一化积分为一，矛盾。原来未加权的积分只读 $z_1^{-1}z_2^{-1}$ 的系数；只要 $p$ 或 $q$ 不等于一，它本身读不到题给的单项式，需要挪动读取位置。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+取一族小多圆盘 $U_i$ 覆盖 $D$，每张图都可用局部正合性为 $a$ 找一个光滑解 $v_i$。在重叠处 $f_{ij}=v_i-v_j$ 满足 $\bar\partial f_{ij}=0$，因此全纯；在三重交集上的加法关系由差的代数消去成立。按题设取全纯 $h_i$ 使 $h_i-h_j=f_{ij}$。这时 $v_i-h_i$ 在各重叠上一致，故粘成全局光滑 $u$，且 $\bar\partial u=a$。所以两种全局问题的联系不只是从有解的方程推出可拼接，反向也成立。
+
+</div>
+
+[返回第二十六章习题](26_global_smooth_dbar_and_additive_cousin_gluing.md#习题)
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+在 $U_0$ 取 $h_0=z_1^m$，在 $U_1$ 取 $h_1=1$。即使 $m<0$，$U_0$ 已经去掉 $z_1=0$，所以 $h_0$ 仍全纯且不零。若在重叠处有 $z_1^m=e^A$，沿固定其它坐标的圆周应有
+$$
+ 0=\oint dA=\oint m\,\frac{dz_1}{z_1}=2\pi i\,m,
+$$
+与 $m\ne0$ 矛盾。解的存在与单个过渡函数能否取对数，是这里两个不同的问题。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+因为 $g$ 处处非零，$d(dg/g)=-g^{-2}dg\wedge dg=0$，故对 (27.3) 取外微分给 $d\omega_i=d\omega_j$。从定义又得到
+$$
+ d\omega_i=-\sum_\nu d\rho_\nu\wedge\frac{dg_{i,i(\nu)}}{g_{i,i(\nu)}} .
+$$
+例如在一维用 $g_{01}=z$，选 $\rho_1=\rho_1(r)$，使它在原点附近为一、接近单位圆前为零。令 $\rho_0=1-\rho_1$。则过渡环带上 $\omega_0=-\rho_1\,dz/z$，所以 $d\omega_0=-i\rho'_1(r)\,dr\wedge d\theta$，可非零。沿某条固定径向线段搬运只解一维初值问题，指数积分公式始终适用；不需要不同路径产生同一结果。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+局部方程满足恒等式 $F_0=e^{z_1}F_1$，所以可取 $g_{01}=e^{z_1}$，并用 $h_0=e^{z_1},h_1=1$ 解拼接（反向过渡是 $e^{-z_1}$）。于是 $F=F_0/e^{z_1}=F_1=z_1^2z_2$。即使在 $z_1=0$ 或 $z_2=0$，分母也是处处非零的 $h_i$，没有除零；过渡函数由给定的全纯恒等式确定，不必在零点上先用 $F_0/F_1$ 作定义。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+写 $dH/H=\sum_j a_j(z)dz_j$。它全纯且闭，故 $\partial_k a_j=\partial_j a_k$。取 $C$ 使 $e^C=H(0)$，令
+$$
+ A(z)=C+\int_0^1\sum_j z_j a_j(tz)\,dt .
+$$
+参数积分在紧集上一致，且可逐变量微分；用闭性，
+$$
+ \partial_k A(z)=\int_0^1\left(a_k(tz)+t\sum_j z_j\partial_j a_k(tz)\right)dt
+        =[t a_k(tz)]_{0}^{1}=a_k(z).
+$$
+所以 $d(e^{-A}H)=0$，且原点值为一；由连通性得 $H=e^A$。这条径向线段和积分都在 $\mathbb C^n$ 内；在穿孔重叠上，朝原点收缩会离开区域，闭的一形式也可能有非零圆周周期，正如 $dz_1/z_1$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+记两组非零拼接解为 $h_i,h'_i$。在重叠处 $h_i/h'_i=(g_{ij}h_j)/(g_{ij}h'_j)=h_j/h'_j$，所以这些比值粘成整且处处非零的 $H$。逐张图有
+$$
+ F'=\frac{F_i}{h'_i}=\frac{h_i}{h'_i}\,\frac{F_i}{h_i}=H F .
+$$
+这里没有除以可能为零的 $F$。由上一题 $H=e^A$，即得结论；该等式在所有零点处也成立。
+
+</div>
+
+[返回第二十七章习题](27_radial_transport_and_multiplicative_cousin_gluing.md#习题)

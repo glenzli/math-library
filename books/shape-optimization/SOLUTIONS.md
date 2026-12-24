@@ -980,3 +980,1098 @@ $$
 **17.5。** 在 $L^2([0,2\pi],d\theta)$ 中，$\cos(2\nu\theta)$ 与 $\sin(2\nu\theta)$ 正交，平方范数都为 $\pi$。所以 $v$ 在它们的张成空间上的投影平方范数为 $(I_c^2+I_s^2)/\pi$，不超过 $\int v^2=\pi R^2$，等号恰为 $v$ 本来就在这个空间中。由命题 17.3，最大的斜率间隔为 $2\lambda$。取等的速度正是 $R\cos(2\nu\theta-\varphi)$（任意相位 $\varphi$），其平均确实为零。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**习题 18.1 解。** 设长度倍率为 $s=1+pt$。在二维，梯度缩 $s^{-1}$、体积元乘 $s^2$，所以拉回后的 $a_t=a_0$；边界长度乘 $s$，故 $b_t=s b_0$。弱方程中的特征值于是乘 $s^{-1}$，整簇的斜率都为 $-p\sigma$。更直接地，由 $a'_0-\sigma b'_0$ 在边界正交归一基上即 $-p\sigma I$，得
+$$
+\int_{\partial\Omega}p(x\cdot n)
+(\nabla_\tau u_i\cdot\nabla_\tau u_j-\sigma^2u_i u_j-\sigma H u_i u_j)\,ds
+=-p\sigma\,\delta_{ij}.
+$$
+不只是对角线为 $-p\sigma$，同一归一基中的交叉项也为零。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**习题 18.2 解。** 平移场 $V=w$ 的导数矩阵与全散度皆零，切向散度也为零，因此 (18.2) 的两个导数都为零。把 $h=w\cdot n$ 代入 (18.3) 可得对任意常向量 $w$
+$$
+\int_{\partial\Omega}(w\cdot n)
+(\nabla_\tau u_i\cdot\nabla_\tau u_j-\sigma^2u_i u_j-\sigma H u_i u_j)\,ds=0 .
+$$
+虽然平移包含非零的法向与切向分量，沿边界的纯换参数部分已经在两个弱形式之间抵消。若只把其中一条切向导数另当作谱变化，就会破坏平移所需的恒等式。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**习题 18.3 解。** 若 $\sigma=0$，在弱式中取 $v=u$ 得 $\int_\Omega|\nabla u|^2=0$，故连通域内 $u$ 常数；反过来常数直接满足。代入 (18.3) 时 $\nabla_\tau u=0$、$\sigma=0$，故零簇的形状斜率为零。设 $K_t$ 为证明中的紧算子，在特征值换元 $\kappa=(1+\sigma)^{-1}$ 下，零 Steklov 特征值对应正数 $\kappa=1$ 而非紧算子的零谱点；它是重数一的孤立点，可以用相同压缩。加上的边界质量正使常数也有有限的正范数。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**习题 18.4 解。** 由 $\partial_\tau=R^{-1}\partial_\theta$，该切向场的切向散度为 $2\cos(2\theta)/R$，法向速度为零。边界上 $u^2=\cos^2\theta/(\pi R)$，故
+$$
+b'_0(u,u)=\frac2{\pi R}\int_0^{2\pi}\cos(2\theta)\cos^2\theta\,d\theta
+=\frac1R .
+$$
+这里 $\sigma=1/R$。上一节边界通量计算在 $h=0$ 时给 $a'_0(u,u)=-\sigma\int V_\tau\cdot\nabla_\tau(u^2)=\sigma b'_0(u,u)=1/R^2$。因此 $a'_0-\sigma b'_0=0$；变化来自共同搬运下测试函数的参数化，域谱的一阶项并没有改变。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**习题 18.5 解。** 对 $t>0$ 逐项使用 $\sigma+t\mu_j+O(t^2)$；$t<0$ 仅将 $\mu_j$ 的排列反转。相加或相乘时排列不起作用，因此
+$$
+\sum_{j=1}^m\sigma_j(t)=m\sigma+t\operatorname{tr}M+O(t^2),\qquad
+\prod_{j=1}^m\sigma_j(t)=\sigma^m+t\sigma^{m-1}\operatorname{tr}M+O(t^2).
+$$
+两式的线性系数在两侧相同，就是各自的导数。单个有序位置可能在 $t$ 的两侧跟随不同的一阶分支，和与乘积则不会区分这些排列。这是簇的对称函数可微，不是说每个编号都可微。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**习题 19.1 解。** $\bar h=R a_0,\ a_4=R a,\ b_4=R b$，其余所需系数为零。故
+$$
+M_2=-\frac{2a_0}{R}I_2-\frac5R\begin{pmatrix}a&b\\b&-a\end{pmatrix}.
+$$
+两项展开分别为 $2/R-2a_0 t/R-(5/R)\sqrt{a^2+b^2}|t|+O(t^2)$ 和把绝对值项改正号的式子。在 $m=1$ 簇需要的是频率二，但它不存在；两项同为 $1/R-a_0t/R+O(t^2)$，只发生共同的一阶移动。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**习题 19.2 解。** $\bar h=a_4=0,\ b_4=b$，故 $M_2=\begin{pmatrix}0&-5b\\-5b&0\end{pmatrix}$。向量 $(1,1)/\sqrt2$ 的特征值为 $-5b$，向量 $(1,-1)/\sqrt2$ 的特征值为 $+5b$，对应归一函数 $(u_c+u_s)/\sqrt2$ 与 $(u_c-u_s)/\sqrt2$。当 $t>0$，前者给较小支路的一阶方向；$t<0$ 时有序位置相反。这里说的是原子空间的分裂组合，不是说边界变形后的振型在所有点仍等于这些原函数。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**习题 19.3 解。** 这个 $h$ 只有频率一、无平均，因此每个双簇用到的平均和频率 $2m$ 系数都为零；所有分裂斜率为零。写 $w=(a,b)$、$e_\theta=(\cos\theta,\sin\theta)$，平移后的圆沿该射线满足 $|r e_\theta-tw|^2=R^2$，正的交点为
+$$
+r=t h(\theta)+\sqrt{R^2-t^2(\|w\|^2-h(\theta)^2)}
+=R+t h(\theta)-\frac{t^2}{2R}(\|w\|^2-h(\theta)^2)+O(t^4).
+$$
+当 $w\ne0$，该二阶项不是恒零，所以只作 $R+t h$ 是同一份一阶速度，但不是同一个精确变形。真正的平移保整个谱；径向图的一阶零斜率不能预言它的更高阶。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**习题 19.4 解。** 设 $\lambda=m/R$。从 (19.2) 获得簇和在零处的导数 $-2m\bar h/R^2$、积的导数 $\lambda(-2m\bar h/R^2)$；共同的 $|t|$ 项相消。又 $P'(0)/P(0)=\bar h/R$，所以
+$$
+\begin{aligned}
+\frac{(P(\sigma_-+\sigma_+))'(0)}{P_0}
+&=(\bar h/R)\,2\lambda-2m\bar h/R^2=0,\\
+\frac{(P^2\sigma_-\sigma_+)'(0)}{P_0^2}
+&=2(\bar h/R)\lambda^2-\lambda\,2m\bar h/R^2=0 .
+\end{aligned}
+$$
+个别排序项可能换了支路、只有单侧斜率；两项的和与积是簇的对称量，不依赖一阶支路被怎样排序，故它们的双侧导数存在。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**习题 19.5 解。** 在内积 $\pi^{-1}\int uv$ 中，$\cos(2m\theta)$、$\sin(2m\theta)$ 是两个正交单位向量。$h$ 在其张成空间的投影的范数平方是 $a_{2m}^2+b_{2m}^2$，由正交分解不超过 $h$ 范数平方，故 $\rho_m\le1$。两有序右斜率之差是 $2K_m\rho_m$，最大值为
+$$
+2K_m=\frac{m(2m+1)}{R^2}.
+$$
+取等要求范数用满且没有正交余项，所以且仅所以 $h=a\cos(2m\theta)+b\sin(2m\theta)$、$a^2+b^2=1$。这些函数自动零平均。这里最大化的是对给定形状的小扰动产生的一阶差，不是把任意有限扰动也变成最优。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**解。** $\phi^2=a^2+2abz+b^2z^2$，所以第一项是 $\pi|ab|^2/4+\pi|b|^4/8$。边界相关的唯一正频率为 $d_1=b\overline a$，贡献第二项的 $\pi|ab|^2/4$。两者相减只留 $\pi|b|^4/8$，恰为半径 $|b|$ 的圆盘，不论 $a$ 在哪里。若漏掉调和校正，会把平移错判成刚度增加。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**解。** 映射扰动的差分至多为 $(2|\alpha|+3|\beta|)|z-w|$，故题设确保该映射单叶并且 $\phi'$ 不消失。面积为 $\pi(1+2\alpha^2+3\beta^2)$。非恒定的平方系数按次数 $2,3,4,5,6$ 排列为 $1,2\alpha,\alpha^2+2\beta,2\alpha\beta,\beta^2$；正频率的边界相关为 $d_1=\alpha(1+\beta)$、$d_2=\beta$。代入 (20.2) 得
+$$
+\mathcal T=\frac{\pi}{16}
+ [2+8\alpha^2+8\beta^2+4\alpha^4+8\alpha^2\beta+
+                       16\alpha^2\beta^2+6\beta^4].
+$$
+同面积圆盘的刚度为 $\tfrac{\pi}{8}(1+2\alpha^2+3\beta^2)^2$。取其比值，二阶展开是 $1-2\beta^2+O((|\alpha|+|\beta|)^3)$；$\alpha^2$ 的二阶贡献抵消，不代表纯 $\alpha$ 方向对有限形状没有影响。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**解。** 预复合旋转使 $a_n$ 乘 $e^{\mathrm i n\theta_0}$，于是平方系数 $c_n$ 乘同样的相位，$d_k$ 乘 $e^{\mathrm i k\theta_0}$。模平方和均不变，面积也不变；同一圆盘参数的旋转仅是重参数化。像域上乘 $s e^{\mathrm i\theta_0}$ 则使面积系数的模平方乘 $s^2$、$c_n$ 的模平方乘 $s^4$（还带无关的公共旋转），且 $d_k$ 本身乘 $s^2$。故对刚度，两项分别乘 $s^4$；以 $s=1$ 就是纯旋转不变性。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**解。** 令 $m=1$，(20.3) 的分子是 $1+4\varepsilon^2+2\varepsilon^4$，分母是 $1+4\varepsilon^2+4\varepsilon^4$。归一化亏量恰为 $2\varepsilon^4/(1+2\varepsilon^2)^2$，首项 $2\varepsilon^4$；未归一化的首项是 $\pi R^4\varepsilon^4/4$。只要非零的 $\varepsilon$ 满足单叶条件，亏量就严格正。等号唯一性要求的是完整的刚度之差为零，并不要求它从二阶就开始严格。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**解。** 设轴向单位长度压力降为 $G$、动力黏度为 $\mu$。稳态速度满足 $-\Delta U=G/\mu$，无滑移给边界零值，故 $U=(G/\mu)u$，体积流量为 $(G/\mu)\mathcal T$。本题 $3|\varepsilon|=3/5<1$，可用 (20.3)。代 $m=2,\varepsilon=1/5$ 得比值 $(728/625)/(784/625)=13/14$，即同一压力梯度下波纹截面的流量为圆截面的 $13/14$。若坚持同一体积流量，则波纹截面的压力梯度须为圆盘的 $14/13$，不是再乘 $13/14$。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**解。** 未修正的面积是 $\pi R^2(1+\varepsilon^2\langle f^2\rangle)$。用 $\sqrt{1+\varepsilon^2\langle f^2\rangle}$ 除半径，每个实际面积就严格为 $\pi R^2$。新极径展开为
+$$
+r_\varepsilon=R[1+\varepsilon f-\tfrac12\varepsilon^2\langle f^2\rangle+O(\varepsilon^3)].
+$$
+修正因子的首项在二阶，且与 $\theta$ 无关；因此一阶的 $f$ 完全没变，二阶均值刚好满足 (21.2)。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**解。** $\int_0^{2\pi}\cos^2 2\theta=\int_0^{2\pi}\sin^2 3\theta=\pi$，交叉积分为零。两个权重分别是 $2-1=1$、$3-1=2$，所以 (21.3) 的亏量为 $(9\pi R^4/4)\varepsilon^2+O(\varepsilon^3)$。原轮廓的平方积分为 $5\pi$，与 $f_{\rm alt}=\sqrt5\cos2\theta$ 相同，但后者全用权重一，亏量成为 $(5\pi R^4/4)\varepsilon^2+O(\varepsilon^3)$。均方相同并不足以得到相同的形状效用。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**解。** 圆方程是 $r^2-2\varepsilon Rr\cos\theta+\varepsilon^2R^2=R^2$。取正根
+$$
+r=R[\varepsilon\cos\theta+\sqrt{1-\varepsilon^2\sin^2\theta}]
+ =R[1+\varepsilon\cos\theta-\tfrac12\varepsilon^2\sin^2\theta+O(\varepsilon^4)] .
+$$
+所以 $f=\cos\theta$, $g=-\sin^2\theta/2$，其平均为 $0,-1/4$，与 $\langle f^2\rangle=1/2$ 匹配。$f$ 只有 $\pm1$ 频率，刚度二阶亏量为零；实际上几何只作平移，所有阶的刚度变化均为零。这里精确的平移比任选一个拥有相同 $f$ 的支路约束更强。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**解。** 取 $g=0$ 时，$\int_{B_R}u_2=(R^2/2)\int u_2(R)$ 中的 $R^2 f^2/4$ 不再被 $g$ 抵消，因此比严格等面积的二次系数多出 $(R^4/8)\int f^2$。具体是
+$$
+\mathcal T(\Omega_\varepsilon)=\frac{\pi R^4}{8}
+  +\varepsilon^2\frac{R^4}{4}\int f\left(\tfrac32-|D|\right)f\,d\theta
+  +O(\varepsilon^3).
+$$
+对 $\cos2\theta$，二次变化为 $-\pi R^4\varepsilon^2/8$，只有严格等面积变化 $-\pi R^4\varepsilon^2/4$ 的一半。这不是不同的 Hessian 算法给了矛盾答案：路径的面积本来就相差二阶。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**解。** 用 $\tau$ 参数化单位圆，像点是 $s e^{\mathrm i\tau}(1+\varepsilon e^{\mathrm i m\tau})$。像极角满足 $\theta=\tau+\varepsilon\sin m\tau+O(\varepsilon^2)$，故 $\tau=\theta-\varepsilon\sin m\theta+O(\varepsilon^2)$。该点的模是 $s[1+\varepsilon\cos m\tau+\tfrac12\varepsilon^2\sin^2 m\tau+O(\varepsilon^3)]$。又 $s/R=1-(m+1)\varepsilon^2/2+O(\varepsilon^4)$，代回即得 $f(\theta)=\cos m\theta$ 与 $g(\theta)=(m+1/2)\sin^2 m\theta-(m+1)/2$。于是 (21.3) 给亏量 $(\pi R^4/4)(m-1)\varepsilon^2+O(\varepsilon^3)$。按 $\pi R^4/8$ 归一化，系数为 $2(m-1)$，与 (20.3) 的精确展开相同。
+
+</div>
+
+## 第二十二章　圆环的扭转刚度、等面积亏量与小孔尺度
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+这里 $L=\log2,D_2=3$，解为
+
+$$
+u(r)=\frac{4-r^2}{4}-\frac{3}{4\log2}\log(2/r),\qquad 1\le r\le2.
+$$
+
+驻点半径 $r_*=\sqrt{3/(2\log2)}$，它介于 $1,2$，由导数符号变化知此圆周取得最大值。刚度为
+
+$$
+\mathcal T=\frac\pi8\left(15-\frac9{\log2}\right).
+$$
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+当 $1<t<z$ 时，严格有 $1/z<1/t<1$。积分得
+
+$$
+1-\frac1z=\frac{z-1}{z}<\int_1^z\frac{dt}{t}=\log z<z-1.
+$$
+
+取 $z=R^2/a^2$，于是 $2L=\log z$。由 $\log z<z-1$，得 $a^2<D_2/(2L)$；由 $\log z>1-1/z$，得 $D_2/(2L)<R^2$。开平方即得 $a<r_*<R$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+由 $u'(r)=-r/2+D_2/(4Lr)$，得
+
+$$
+2\pi\int_a^R r |u'|^2\,dr
+=2\pi\int_a^R\left(\frac{r^3}{4}-\frac{D_2r}{4L}
++\frac{D_2^2}{16L^2r}\right)dr.
+$$
+
+依次积分，三项为 $\pi(R^4-a^4)/8$、$-\pi D_2^2/(4L)$ 与 $\pi D_2^2/(8L)$，相加为
+
+$$
+\frac\pi8\left(R^4-a^4-\frac{D_2^2}{L}\right),
+$$
+
+正好等于独立对 $u$ 本身积分所得到的刚度值。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+等面积圆盘半径为 $\sqrt{D_2}$，其刚度 $\pi D_2^2/8$。比较闭式可得
+
+$$
+\mathcal T(B_{\sqrt{D_2}})-\mathcal T(\Omega_{a,R})
+=\frac{\pi D_2}{8L}(D_2-2a^2L).
+$$
+
+由第二题的对数上界，括号严格为正。固定 $R$，并令 $a\to0$，将亏量乘 $L$，得到 $\pi D_2(D_2-2a^2L)/8\to\pi R^4/8$，其中 $a^2L\to0$。同样的极限对原圆盘亏量成立，因此两者均等价于 $\pi R^4/(8L)$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+记 $\tau=h/R$。Taylor 展开后
+
+$$
+\begin{aligned}
+\frac{D_2^2}{L R^4}
+&=(4\tau^2-4\tau^3+\tau^4)
+(\tau^{-1}-1/2-\tau/12+O(\tau^2))\\
+&=4\tau-6\tau^2+\frac83\tau^3+O(\tau^4),
+\end{aligned}
+$$
+
+而 $(R^4-a^4)/R^4=4\tau-6\tau^2+4\tau^3+O(\tau^4)$。两式相减再乘 $\pi R^4/8$，给出 $\mathcal T=\pi R h^3/6+O(h^4)$，所求极限为 $\pi R/6$。
+
+等面积圆盘刚度为 $\pi(2Rh-h^2)^2/8=\pi R^2 h^2/2+O(h^3)$，所以归一化比为
+
+$$
+\frac{\mathcal T(\Omega_{R-h,R})}{\mathcal T(B_{\sqrt{D_2}})}
+=\frac h{3R}+O((h/R)^2)\longrightarrow0.
+$$
+
+</div>
+
+## 第二十三章　平面小孔的相对容量与扭转刚度损失
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+径向导数 $h'(r)=-1/(r\log(R/a))$，所以
+
+$$
+2\pi\int_a^R r|h'(r)|^2dr
+=\frac{2\pi}{\log(R/a)^2}\int_a^R\frac{dr}{r}
+=\frac{2\pi}{\log(R/a)}.
+$$
+
+孔内梯度为零，所以这就是整个外域的能量。外半径换为 $R^2/a$ 后，对数分母成为 $\log(R^2/a^2)=2\log(R/a)$，故容量恰减半。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+容量对外域包含关系反向单调，故
+
+$$
+\frac{2\pi}{\log(4/a)}\le\operatorname{cap}_\Omega(K_a)
+\le\frac{2\pi}{\log(1/a)}.
+$$
+
+两边乘 $\log(1/a)$，下界为 $2\pi\log(1/a)/[\log(1/a)+\log4]\to2\pi$，上界恰为 $2\pi$。夹逼得所求极限为 $2\pi$。这一结论只用两个包络圆盘，不要求外域本身圆形。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+原圆盘的解为 $u(x)=(R^2-|x|^2)/4$，故
+
+$$
+U=u(x_0)=\frac{R^2(1-\lambda^2)}4,\qquad
+2\pi U^2=\frac{\pi R^4(1-\lambda^2)^2}8.
+$$
+
+由于 $\lambda<1$ 固定，可以将任意固定的适当参考尺度换成 $R$ 而不改变对数首项，所以亏量等价于 $\pi R^4(1-\lambda^2)^2/[8\log(R/a)]$。与中心小孔相比，系数比为 $(1-\lambda^2)^2$。$\lambda=1/2$ 时该比为 $9/16$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+取任意紧支于 $\Omega_a$ 的光滑测试函数 $\varphi$，向孔内零延拓后是原域可用的测试函数且在孔内为零。因此由两域弱方程相减，
+
+$$
+\int_{\Omega_a}\nabla w_a\cdot\nabla\varphi
+=\int_{\Omega_a}\varphi-\int_{\Omega_a}\varphi=0,
+$$
+
+即 $\Delta w_a=0$ 于 $\Omega_a$ 的分布意义下；调和正则性给出内部调和函数。原扭转函数限制到穿孔域，仍满足内部 Poisson 方程与原外边界零值，却不满足内圆边界零值：该内圆位于原域内部，$u>0$。因此它一般不在穿孔区域的 $H_0^1$ 空间内，不能充当带新零边界条件的弱解；必须减去调和校正。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+穿孔面积为 $A_0-\pi a^2$。放大倍数
+
+$$
+r_a=\sqrt{\frac{A_0}{A_0-\pi a^2}},\qquad
+r_a^4=(1-\pi a^2/A_0)^{-2}=1+O(a^2).
+$$
+
+由平面刚度四次缩放规律，补偿后的刚度为 $r_a^4\mathcal T(\Omega_a)$。原域刚度与之差可写为
+
+$$
+\mathcal T(\Omega)-\mathcal T(\Omega_a)
+-(r_a^4-1)\mathcal T(\Omega_a).
+$$
+
+最后一项为 $O(a^2)$，因为包含单调性给 $\mathcal T(\Omega_a)\le\mathcal T(\Omega)$。定理23.3 的首项为正的常数乘 $1/\log(R_-/a)$，且 $a^2\log(R_-/a)\to0$。故面积缩放修正不改变对数首项，等面积刚度亏量也等价于 $2\pi u(x_0)^2/\log(R_-/a)$。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** $h=1$ 给 $k_0=\pi/2,k_1=3\pi/2$。系数为 $a_0=2/(\pi/2)^3=16/\pi^3$，$a_1=-2/(3\pi/2)^3=-16/(27\pi^3)$。交替因子来自积分 $\int_{-1}^1\cos(k_n y)dy=2\sin k_n/k_n=2(-1)^n/k_n$，而两次分部积分只贡献正的波数平方因子。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 各级数项严格为正，所以仅保留 $n=0$ 给
+
+$$
+D(L,h)\ge\frac{256h^4}{\pi^5}\tanh(\pi L/(4h))>0.
+$$
+
+每个双曲正切严格小于一，故 $D(L,h)<C_0h^4$，其中 $C_0=248\zeta(5)/\pi^5$。由第24.4节的指数界，$0<C_0-D/h^4\le2C_0e^{-\pi L/(2h)}$，当长宽比增大时趋零，故上界的相对误差趋零。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 将 $h=b/2$ 代入：$(2/3)Lh^3=Lb^3/12$，$256h^4=16b^4$，而 $(2n+1)\pi L/(4h)=(2n+1)\pi L/(2b)$。因此
+
+$$
+\mathcal T(R_{L,b/2})=\frac{Lb^3}{12}-\frac{16b^4}{\pi^5}\sum_{n\ge0}
+\frac{\tanh((2n+1)\pi L/(2b))}{(2n+1)^5}.
+$$
+
+同时取 $L\mapsto rL,b\mapsto rb$，比值 $L/b$ 不变，而主项 $Lb^3$ 与修正项的外因子 $b^4$ 都乘 $r^4$，符合第八章的缩放律。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 由 $\sinh t\cosh t-t>0$，$\tanh(t)/t$ 在正轴严格递减；取 $t=k_nL/2$，每个 $\tanh(k_nL/2)/L$ 都严格递减。各级数系数为正，任意 $L_2>L_1>0$ 可逐项比较共同收敛的级数，至少第一项严格，所以 $D(L,h)/L$ 严格递减。因 $\mathcal T/L=2h^3/3-D/L$，前者严格递增；又 $D<C_0h^4$ 与 $L$ 无关，故极限为 $2h^3/3$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 将 $D(L,h)/h^4\to C_0$ 与带形主项比较，得到
+
+$$
+\frac{D(L,h)}{(2/3)Lh^3}\sim \frac{3C_0}{2}\frac hL
+=\frac{372\zeta(5)}{\pi^5}\frac hL.
+$$
+
+相对亏损在长宽比增大时趋零。若保持 $L/h$ 固定、两坐标同时缩放，$D$ 与带形主项都按缩放因子的四次方变化，因此相对亏损完全不变，不存在这种长条趋近过程。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** $H=h_0$，$\int h^3h'^2=0$，所以
+
+$$
+0\le \frac23L\varepsilon^3h_0^3-\mathcal T(\Omega_\varepsilon)
+\le\left(\frac49h_0^3+\frac{16}{15}h_0^5\right)\varepsilon^4.
+$$
+
+上一章矩形公式在实际半宽 $\varepsilon h_0$ 时给出亏损 $\sim C_0\varepsilon^4h_0^4$。因此这个上界虽不试图取得精确常数，但给出相同的四次尺度。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 由多项式直接积分或 Beta 积分得 $\int_0^1 x^3(1-x)^3dx=1/140$。又 $h'=1-2x$，
+
+$$
+\begin{aligned}
+\int_0^1 h^3h'^2dx
+&=\int_0^1 x^3(1-x)^3(1-4x+4x^2)dx\\
+&=1/140-4/280+4/504=1/1260.
+\end{aligned}
+$$
+
+故 $S_\varepsilon=\varepsilon^3/210$，而 $S_\varepsilon-\mathcal T\le\varepsilon^5/630$。这里两端轮廓值为零，故可以调用五次误差界。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** $\int_0^1(1+x)^3dx=15/4$，所以 $S_\varepsilon=(5/2)\varepsilon^3$。$H=2$ 且 $h'=1$，故 $\int h^3h'^2=15/4$。当 $0<\varepsilon\le1/2$，取 $\delta=\varepsilon$ 得
+
+$$
+0\le \frac52\varepsilon^3-\mathcal T(\Omega_\varepsilon)
+\le\left(\frac{32}9+\frac{512}{15}\right)\varepsilon^4
++15\varepsilon^5 .
+$$
+
+两个正端点意味着不能直接使用定理25.3；主项仍是截面积分，但余项含四次端点尺度。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 两轮廓的积分均为一，所以域面积均为 $2\varepsilon$。展开立方：余弦的一次、三次项在整周期平均为零，平方项平均为 $1/2$，故 $\int_0^1 h_2^3dx=1+3\cdot(1/4)\cdot(1/2)=11/8$。常轮廓的立方积分为一，主响应分别为 $\frac23\varepsilon^3$ 与 $\frac{11}{12}\varepsilon^3$。第二个严格更大，故在充分小的 $\varepsilon$ 下其泛函也严格更大，但这只比较这两个固定轮廓的薄域，不表示对给定任意面积形状的普遍最优性。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 换元 $t=\pi x$ 得 $\int_0^1\sin^3(\pi x)dx=4/(3\pi)$，且 $h'(x)=\pi\cos(\pi x)$，所以
+
+$$
+\int_0^1h^3h'^2dx
+=\pi\int_0^\pi\sin^3t\cos^2t\,dt
+=\pi\int_{-1}^1(v^2-v^4)dv
+=\frac{4\pi}{15}.
+$$
+
+用定理25.3 夹住泛函：
+
+$$
+\frac8{9\pi}\varepsilon^3-\frac{8\pi}{15}\varepsilon^5
+\le\mathcal T(\Omega_\varepsilon)
+\le\frac8{9\pi}\varepsilon^3 .
+$$
+
+小 $\varepsilon$ 时两端的五次差相对于三次主项趋零。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**解 26.1。** 取 $r=|x-x_0|$，截断 $\chi_\delta$ 在 $r\le\delta$ 为一，在 $r\ge\sqrt\delta$ 为零，中间等于 $\log(\sqrt\delta/r)/\log(\sqrt\delta/\delta)$。极坐标积分给
+$$
+\int|\nabla\chi_\delta|^2
+=\frac{2\pi}{\log(\sqrt\delta/\delta)}
+=\frac{4\pi}{|\log\delta|}.
+$$
+扣掉 $\varphi\chi_\delta$ 后所得函数在 $B(x_0,\delta)$ 内为零。被扣项的 $L^2$ 范数不超过 $\|\varphi\|_\infty\sqrt{\pi\delta}$。梯度按乘积法则分为两项：$\chi_\delta\nabla\varphi$ 的 $L^2$ 范数不超过 $\|\nabla\varphi\|_\infty\sqrt{\pi\delta}$；$\varphi\nabla\chi_\delta$ 的范数不超过 $\|\varphi\|_\infty\sqrt{4\pi/|\log\delta|}$。三项皆趋零。对每个 $\delta$ 在支撑内作半径足够小的平滑卷积，还可得到光滑且避开 $x_0$ 的逼近。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**解 26.2。** 取第二个极小者 $h_2$。$h_2+\psi$ 在孔内等于 $f_1$，于是 $\sqrt{F_1}\le\|\nabla(h_2+\psi)\|_2\le\sqrt{F_2}+\|\nabla\psi\|_2$。从第一个极小者 $h_1$ 减去 $\psi$，同理得 $\sqrt{F_2}\le\sqrt{F_1}+\|\nabla\psi\|_2$。两式相合即为所需绝对值界。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**解 26.3。** 正方形上的 Dirichlet 正弦乘积模式有特征值 $m^2+n^2$，$m,n$ 为正整数，故最低值为二。因为 $\int_0^\pi\sin^2x\,dx=\pi/2$，归一化首振型是 $u(x,y)=(2/\pi)\sin x\sin y$。其中心值为 $2/\pi$，乘进 $2\pi u(x_0)^2$ 得 $8/\pi$。具体为 $\lambda_1(\Omega\setminus K_\varepsilon)=2+8/(\pi|\log\varepsilon|)+o(|\log\varepsilon|^{-1})$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**解 26.4。** 若 $\psi$ 为任一单位第二特征函数，则 $\psi\perp u$，且 $Q_\lambda(\psi)/\int|\nabla\psi|^2=(\lambda_2-\lambda)/\lambda_2$。因此 (26.3) 的常数达到，不能再提高。又由 $\int|\nabla z_\varepsilon|^2\ge\lambda_2\|z_\varepsilon\|_2^2$，有 $\delta_\varepsilon=Q_\lambda(z_\varepsilon)\ge(\lambda_2-\lambda)\|z_\varepsilon\|_2^2$；归一化和正交分解给 $\|z_\varepsilon\|_2^2=1-a_\varepsilon^2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**解 26.5。** 在 $tx$ 处写 $v_t(tx)=v(x)$，则梯度乘 $t^{-1}$、面积乘 $t^2$，所以 $\operatorname{cap}_{t\Omega}(tK)=\operatorname{cap}_{\Omega}(K)$。若 $u$ 归一化，则 $u_t(tx)=t^{-1}u(x)$ 保持其 $L^2$ 范数为一；Rayleigh 商给 $\lambda_1(t\Omega)=t^{-2}\lambda_1(\Omega)$，穿孔区域同理。因而振型平方乘容量的首项也乘 $t^{-2}$。对固定 $t$，$\log(t\varepsilon)$ 与 $\log\varepsilon$ 只差常数。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解 27.1。** 在极坐标写 $\int_a^b\int_0^{2\pi}(|\partial_r v|^2+r^{-2}|\partial_\theta v|^2)r\,d\theta\,dr$。丢掉角导数项，Jensen 给至少 $2\pi\int_a^b r|M'|^2\,dr$。写 $B-A=\int_a^b \sqrt r\,M'(r)\,r^{-1/2}\,dr$，Cauchy–Schwarz 给 $|B-A|^2\le \log(b/a)\int_a^b r|M'|^2\,dr$。函数
+$$
+v(r)=A+(B-A)\frac{\log(r/a)}{\log(b/a)}
+$$
+使各步均达到等号。凡不几乎处处径向的 $H^1$ 函数，其角导数平方的积分为正，因而不能达到等号。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解 27.2。** 令 $A=4\pi/L_{\mathrm{i}}$、$B=2\pi/L_{\mathrm{o}}$，则 $A(1-t)^2+Bt^2=(A+B)(t-A/(A+B))^2+AB/(A+B)$。故最优点就是 $2L_{\mathrm{o}}/(L_{\mathrm{i}}+2L_{\mathrm{o}})$，最小值为 $4\pi/(L_{\mathrm{i}}+2L_{\mathrm{o}})$。在 $\alpha=1/3$ 时，$L_{\mathrm{i}}/L\to2/3,L_{\mathrm{o}}/L\to1/3$，最优点趋于 $1/2$，且 $L$ 倍最小能量趋 $3\pi$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解 27.3。** 在固定内点 $x_1,x_2$ 取两只闭圆盘 $B(x_i,R_i)$ 互不相交且包含在 $\Omega$ 内。每只圆盘上的单孔对数截断加起来是试函数，给上界 $C_\varepsilon\le\sum_i2\pi/\log(R_i/\varepsilon)=O(L^{-1})$。极小函数由全域 Poincaré 得 $H^1$ 范数 $O(L^{-1/2})$，由固定圆盘的迹定理知两个外圈均值 $m_i$ 都为 $O(L^{-1/2})$。所以 (27.4) 给至少 $\sum_i2\pi(1-m_i)^2/\log(R_i/\varepsilon)$ 的能量。乘 $L$ 后，上下界都是趋于 $4\pi$ 的量。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解 27.4。** 并集含其中一只半径 $\varepsilon$ 的闭圆盘，并包含在以中点 $x_0$ 为中心、半径 $(1+c/2)\varepsilon$ 的闭圆盘内。扩大内孔会缩小容量可行集，从而使容量增大。对外加大区域则使容量减小。固定小 $R_-$ 令 $B(x_0,R_-)\subset\Omega$，另取足够大的固定 $R_+$ 令 $B(x_+,R_+)$ 包含 $\Omega$（对小 $\varepsilon$ 一致成立）。上下分别可用 $2\pi/\log(R_-/((1+c/2)\varepsilon))$ 和 $2\pi/\log(R_+/\varepsilon)$ 夹住。乘 $L$ 后，两者皆趋于 $2\pi$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解 27.5。** 中心振幅平方是 $4/\pi^2$。由 (27.1)，当 $\alpha=1/2$ 时容量首项系数为 $8\pi/3$，再乘上中心振幅平方，得
+$$
+\lambda_1(\Omega\setminus K_\varepsilon)-2
+=\frac{32}{3\pi|\log\varepsilon|}+o(|\log\varepsilon|^{-1}).
+$$
+单孔系数是 $8/\pi$，双孔的系数是它的 $4/3$ 倍。这个数大于一但小于二，共同外环解释了它为什么没有翻倍。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 写 $r=|x-x_0|$，单位球体积记作 $\omega_n$。则 $u=(R^2-r^2)/(2n)$，$q=R/n$，$P=r^2/n^2+(R^2-r^2)/n^2=R^2/n^2$。球坐标给 $\int u=\omega_n R^{n+2}/[n(n+2)]$。在 (28.3) 取 $a=x_0$，右侧为 $(R/n)^2R\cdot n\omega_n R^{n-1}=\omega_n R^{n+2}/n$，恰与左侧相等。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 分别以 $a=0$ 和 $a=v$ 使用 (28.3)，两左侧相同，相减得 $v\cdot\int_{\partial\Omega}q^2\nu\,dS=0$。因 $v$ 可遍历所有向量，所述向量积分为零。这使用的是 Pohozaev 恒等式，并没有要求 $q$ 常值。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 在每个连通分支上单独应用定理 28.1，得到球。由于球的边界通量等于半径除以 $n$，若整个边界共用一个常通量，所有球的半径都必须相同。反过来，两只闭球彼此相离且半径相同，分别取各球的扭转解就满足所有方程和同一常通量，却不是单个球。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 第九章给刚度的一阶导数为 $\int_{\partial\Omega}q^2 v\,dS$，一阶等面积要求 $\int_{\partial\Omega}v\,dS=0$。取 $v=q^2-\overline{q^2}$（上横线为边界平均）并沿法向延拓：导数即 $\int_{\partial\Omega}(q^2-\overline{q^2})^2\,dS$，必为零。故 $q^2$ 常值，由定理 28.1 域为圆盘。若只检查一个方向，得到的只是 $q^2$ 与一个均值为零的函数正交，不能据此说 $q^2$ 本身是常数。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 令 $C=(2/a^2+2/b^2)^{-1}$，解为 $C(1-x^2/a^2-y^2/b^2)$。在 $(\pm a,0)$ 通量为 $2C/a$，在 $(0,\pm b)$ 为 $2C/b$，因为梯度在这些点沿内法向。若 $a\ne b$，两值不等。二次解本身只说明 Hessian 恒定，超定条件要求它还沿各方向完全等向。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 任何 $h$ 的一致误差至少是 $\max(|m-h|,|M-h|)\ge(M-m)/2$，中点达到下界。把 $a$ 改为 $a+v$ 时，(29.1) 右端改变 $v\cdot\int_{\partial\Omega}(q^2-h)\nu/n$。第一项的积分由练习 28.2 为零，第二项由散度定理 $\int\nu=0$ 为零，故整条等式不依赖 $a$。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 平方后的值域包含于 $[Q^2(1-\varepsilon)^2,Q^2(1+\varepsilon)^2]$，半宽是 $2\varepsilon Q^2$，故实际的最优误差 $\delta\le2\varepsilon Q^2$。星形支撑条件下，用 $\int q=|\Omega|$ 及 $\int (x-a)\cdot\nu/n=|\Omega|$，(29.1) 给 $W\le\delta|\Omega|\le2\varepsilon Q^2|\Omega|$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 在参数点 $(a\cos t,b\sin t)$，外单位法向为 $(\cos t/a,\sin t/b)/\sqrt G$。故 $q=2C\sqrt G$、$x\cdot\nu=1/\sqrt G$、$ds=ab\sqrt G\,dt$。代入 (29.1) 得
+$$
+2W=ab\left(8C^3\int_0^{2\pi}G^2\,dt-2C^2\int_0^{2\pi}G\,dt\right).
+$$
+三角平均给 $\int G=\pi(A+B)$、$\int G^2=\pi[3(A^2+B^2)+2AB]/4$。又 $2C(A+B)=1$，整理得 $2W=2\pi ab C^3(A-B)^2$，与 (29.5) 一致。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 代入 $ab=R^2$、$C=R^2/(4\cosh 2t)$ 与 $A-B=-2\sinh(2t)/R^2$，得到
+$$
+W=\frac{\pi R^4}{16\cosh 2t}\tanh^2(2t)
+  =\frac{\pi R^4}{4}t^2+O(t^4).
+$$
+由于 $q^2=4C^2G$，其最大最小值在两种轴端达到，所以 $\delta=2C^2|A-B|=R^2|\sinh(2t)|/(4\cosh^2(2t))=R^2|t|/2+O(|t|^3)$。可见这个例子中亏量为二次，单用振幅的粗上界只给一次控制；两者不应混成等阶结论。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** $D^2v=H$，在 $B(x_0,r/2)$ 中由 (29.4) 得 $\|D^2v\|_{\mathrm{op}}\le |H|\le M_r$，其中 $M_r=(2nW/(r^2|B(0,r/2)|))^{1/2}$。沿 $[x_0,x]$ 用一维 Taylor 积分余项，
+$$
+|v(x)-L(x)|\le\frac12 M_r|x-x_0|^2.
+$$
+这是一张内球上二次模型的误差估计，并不要求给整条边界拟合球面。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 在 $\beta$ 的任意紧正区间上，导数各项分别可由固定倍数的 $|q_j|^2$ 控制，可逐项求导。结果是
+$$
+T_\beta'=-\sum_j\frac{|q_j|^2}{(\beta+\sigma_j)^2},\qquad
+T_\beta''=2\sum_j\frac{|q_j|^2}{(\beta+\sigma_j)^3}.
+$$
+$q_0=A/\sqrt P$ 非零，故第一个严格负而第二个严格正。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 设 $y=sx$，取 $U(y)=s^2u_{s\beta,\Omega}(x)$，则 $-\Delta_yU=1$、$\partial_{\nu_y}U+\beta U=s(\partial_{\nu_x}u_{s\beta,\Omega}+s\beta\,u_{s\beta,\Omega})=0$。于是 $T_\beta(s\Omega)=s^{n+2}T_{s\beta}(\Omega)$。左边常数项为 $s^{2n}A^2/(\beta s^{n-1}P)=s^{n+1}A^2/(\beta P)$，和右边 $s^{n+2}A^2/(s\beta P)$ 相同。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 径向函数 $u_\beta(r)=(R^2-r^2)/(2n)+R/(n\beta)$ 解方程；边界外法导数为 $-R/n$，所以 $q$ 为常数。积分径向二次函数，得到
+$$
+T_\beta=|B_R|\left(\frac{R^2}{n(n+2)}+\frac{R}{n\beta}\right).
+$$
+由于 $|\partial B_R|=n|B_R|/R$，后一项正等于 (30.2) 的 $A^2/(\beta P)$，所有正频率投影都为零。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 记 $q_\perp=q-(A/P)$。除去常数项后，谱和为 $\sum_{j\ge1}|q_j|^2/(\beta+\sigma_j)$，小于等于 $\|q_\perp\|^2/(\beta+\sigma_1)$。等号恰在所有 $\sigma_j>\sigma_1$ 的系数为零时成立；也包括 $q_\perp=0$，而不是要求只有一个一维模态。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 有限极限为 $L_0=T_D+\sum_{j\ge1}|q_j|^2/\sigma_j$。两者之差等于 $\sum_{j\ge1}\beta |q_j|^2/[\sigma_j(\beta+\sigma_j)]$，在 $0$ 与 $\beta\|q-A/P\|^2/\sigma_1^2$ 之间。每项随 $\beta\downarrow0$ 减小；若通量确非常数，这确是从严格下方逼近。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 这时 $C=3/(4\log2)$，所以 $q_a=3/(4\log2)-1/2$，$q_b=1-3/(8\log2)$，特征值为 $3/(2\log2)$。总通量 $2\pi(q_a+2q_b)=3\pi=A$；且 $P=6\pi$，常数模项为 $(3\pi)^2/(6\pi\beta)=3\pi/(2\beta)$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 方括号项贡献 $\pi b^2 a/(2\beta)+O(a^2)$，而 $M-R$ 由 (31.3) 贡献 $\pi b^3a/2+O(a^2 L)$。最后 $R\beta/(\beta+\sigma_{\mathrm{rad}})$ 用 $R=\pi b^4/(8L)+O(a)$ 与 $\sigma_{\mathrm{rad}}^{-1}=aL(1+O(a))$ 化为 $\pi\beta b^4a/8+O(a^2L)$。$\pi a^4/8$ 更小。三项相加的一次系数
+$$
+\frac{\pi b^2}{2\beta}+\frac{\pi b^3}{2}+\frac{\pi\beta b^4}{8}
+=2\pi\beta\left(\frac{b^2}{4}+\frac{b}{2\beta}\right)^2.
+$$
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** $\sigma\to\infty$，故相应的 $\beta/\sigma$ 依次趋于 $0,1,\infty$；三种 $\beta$ 在足够小的孔下都有正下界。于是 (31.5) 给比例 $0,\tfrac12,1$。三个例子皆有 $\beta\to\infty$，但只有第三个在小孔对数首阶上完全达到 Dirichlet。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 由 (31.1)，$q_a-q_b=(a+b)(C/(ab)-1/2)$，所以只需证明 $(b^2-a^2)/(2ab)>L$。令 $b/a=e^L$，左边化为 $\sinh L$；因 $\cosh L>1$ 对 $L>0$ 成立，积分得到 $\sinh L>L$。故通量不等而 $Q>0$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** $v$ 在两条圆周上的边界积分都为零，是可用试验函数。它的 Dirichlet 能量为 $\pi(b^2-a^2)=3\pi$，而边界平方积分为 $\pi(a^3+b^3)=9\pi$，故首值至多 $1/3$。径向频率为 $3/(2\log2)>1/3$。这正说明 (31.2) 的简化是由载荷的径向对称性带来的，而不是说整个边界谱只剩两个值。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** $A(t)=\pi(R-t)^2$、$P(t)=2\pi(R-t)$，故 $\phi_*'(t)=(R-t)/2$、$\phi_*(t)=(2Rt-t^2)/4$。因圆盘上 $d(x)=R-|x|$，试函数就是 $(R^2-|x|^2)/4$，满足原 Poisson 方程及零边界。距离最大值 $W=\int_0^R \pi(R-t)^3/2\,dt=\pi R^4/8$，等于 $\mathcal T$。面积周长下界为 $(\pi R^2)^3/(3(2\pi R)^2)=\pi R^4/12$，是真值的 $2/3$。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 内层仍为正方形，边长 $2(r-t)$，故 $A(t)=4(r-t)^2$、$P(t)=8(r-t)$。比值 $(r-t)/2$ 与圆盘一致，最佳函数剖面仍是 $(2rt-t^2)/4$，而 $W=\int_0^r2(r-t)^3dt=r^4/2$。在一个仅离某条边最近的开区域内，$d(x)$ 为单位梯度的仿射函数，因此 $-\Delta\phi_*(d)=-\phi_*''(d)=1/2$，并非所需常载荷一。就算暂不考虑两条最近边相交的折痕，距离试函数也已不是真实解。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 由 $A=ab$、$P=2(a+b)$ 得下界 $a^3b^3/[12(a+b)^2]$。将每个短边截面视为长度 $b$ 的区间，最优一维刚度 $b^3/12$，对长边积分再忽略非负的纵向梯度能量，得到真正刚度的上界 $ab^3/12$。二界之比 $a^2/(a+b)^2$，在 $a=9b$ 时为 $81/100$，细长极限趋一。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 放大后内切半径为 $\lambda r$，内平行面积、周长分别为 $A_\lambda(t)=\lambda^2 A(t/\lambda)$、$P_\lambda(t)=\lambda P(t/\lambda)$。于是 $\phi_{\lambda,*}'(t)=\lambda\phi_*'(t/\lambda)$，初值为零故 $\phi_{\lambda,*}(t)=\lambda^2\phi_*(t/\lambda)$。在 $W$ 中，$A_\lambda^2/P_\lambda$ 给三次因子，厚度换元再给一次，得到 $W(\lambda\Omega)=\lambda^4W(\Omega)$，和真实扭转刚度尺度一致。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 内平行域外圆半径为 $10-t$，两个孔半径各为 $1+t$。对 $0<t<1$ 两个扩孔未相交，也没有与收缩外圆相交。因此总周长为 $2\pi(10-t)+4\pi(1+t)=24\pi+2\pi t$，反而随着 $t$ 增大。凸集的包含关系才保证 Cauchy 宽度能控制周长；这里有独立的内边界，故用 $P(t)\le P(0)$ 的那一步不适用。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 由 $P(t)=-A'(t)$ 积分，得
+$$
+-\int_0^r(r-t)^2A'(t)dt
+=Ar^2-2\int_0^r(r-t)A(t)dt=Ar^2-2I.
+$$
+距离试函数的泛函值为 $I-(Ar^2-2I)/4=3I/2-Ar^2/4$。而 $A(t)\ge A(1-t/r)^2$ 给 $I\ge (A/r^2)\int_0^r(r-t)^3dt=Ar^2/4$，故该值至少 $Ar^2/8$。圆盘的每条内层确是原圆盘的等比缩像，面积界取等；所取距离函数又是真实扭转解，变分界也取等。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** $A=ab$，$r=b/2$，且 $\mathcal T\ge a^3b^3/[12(a+b)^2]$。相除得
+$$
+\frac{a^2}{3(a+b)^2}\le\frac{\mathcal T}{Ar^2}\le\frac13 .
+$$
+细长极限中左端也趋于 $1/3$，所以中间比值趋于同一个值，普适上界无法换成更小常数。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 圆心放到原点后，$d(x)>t$ 等价于所有单位外法向 $\nu_i$ 都满足 $\nu_i\cdot x<r-t$（到任一支撑线的内侧距离均大于 $t$）。令 $x=(1-t/r)y$，便等价于 $y$ 在原多边形内。故面积及周长分别乘 $(1-t/r)^2$ 和 $(1-t/r)$。三角形拆分得 $A=Pr/2$，代入 (32.2)，$W=(A^2/P)\int_0^r(1-t/r)^3dt=(A^2/P)r/4=Ar^2/8$。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 在标准三角形 $x,y\ge0,x+y\le1$，其面积为 $1/2$，故归一化平均为
+$$
+2\int_0^1\int_0^{1-x}xy(1-x-y)\,dy\,dx
+=\frac13\int_0^1 x(1-x)^3dx=\frac1{60}.
+$$
+任意三角形经仿射换元平均值不变。等边三角形的真实解为 $9r^2\lambda_1\lambda_2\lambda_3$，所以 $\mathcal T=3Ar^2/20$。距离最优值 $Ar^2/8$，其比 $\mathcal T/W=6/5$。固定最小距离即固定最小重心坐标，但另外两个重心坐标的乘积还会沿层变化，真实解不只是该最小值的函数。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 写 $\rho=|x|$，$d=\rho-a$。在所给区域内 $0<d<r$，且 $|\nabla d|=1$、$\Delta d=1/\rho>0$。于是
+$$
+-\Delta F(d)=1-(r-d)/\rho<1 .
+$$
+凸域论证用了 $\Delta d\le0$ 来保证比较函数是超解，而这里靠内圆的一段正好违反了该符号要求。不能根据凸域的同一比较证明得出圆环的上界。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 限定 $u=1+w$、$\int_\Omega w=0$，用 $v=1$ 得 $\beta(P+\int_{\partial\Omega}w)=A\lambda$，即 (34.2)。对任意均值零 $v$，右侧的 $\lambda\int_\Omega(1+w)v$ 只剩 $\lambda\int_\Omega wv$，左侧梯度也只剩 $\nabla w$，即 (34.3)。因为 $w(0)=0$ 且分支连续，(34.2) 给 $\lambda_1'(0+)=P/A$。均值零限制除去了 Neumann Laplace 算子的常数核，使初始线性化可逆，并固定振型归一化。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 设径向坐标为 $\rho$，解 $-(\rho w_1')'=(2/R)\rho$，中心正则性使 $w_1'=-\rho/R$。边界导数 $w_1'(R)=-1$；积分后 $w_1=c-\rho^2/(2R)$。圆盘上 $\rho^2$ 的平均值为 $R^2/2$，故 $c=R/4$ 给零均值。梯度平方为 $\rho^2/R^2$，平均值 $1/2$，于是首值展开 $2\beta/R-\beta^2/2+O(\beta^3)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 取
+$$
+w_1=(a+b)/12-x^2/a-y^2/b.
+$$
+在四条边上，其外法向导数均为负一；$-\Delta w_1=2/a+2/b=P/A$。两个坐标平方的平均值分别为 $a^2/12,b^2/12$，给零均值。梯度平方为 $4x^2/a^2+4y^2/b^2$，平均 $1/3+1/3=2/3$，所以
+$\lambda_1(\beta)=2(1/a+1/b)\beta-(2/3)\beta^2+O(\beta^3)$。多边形角点不影响弱边界等式，因为四边通量成立于几乎处处。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 令 $x=sy$，试函数 $u_s(x)=u(y)$，二维域内梯度积分不随 $s$ 变，边界积分乘 $s$，域内平方积分乘 $s^2$，所以 Rayleigh 商为原域中参数 $s\beta$ 的商再乘 $s^{-2}$，取极小即证缩放关系。放大后取 $w_{1,s}(x)=s w_1(x/s)$，其外法向导数仍为负一，Laplacian 乘 $s^{-1}$ 与 $P_s/A_s$ 的变化一致，域内均值仍零。其梯度平方的积分和面积都乘 $s^2$，故二阶系数不随尺度改变；第一阶系数则乘 $s^{-1}$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 若 $\int_\Omega|\nabla w_1|^2=0$，由连通性和均值零得 $w_1=0$。但 (34.4) 对域内有紧支撑且积分非零的测试函数 $v$ 给 $0=(P/A)\int_\Omega v\ne0$，不可能。故记 $D=A^{-1}\int|\nabla w_1|^2>0$，则 $\beta P/A-\lambda_1(\beta)=D\beta^2+O(\beta^3)$，充分小的正参数时严格为正。常试函数只给线性上界，不能取代变分极小者。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 将 $u_{\beta_2}$ 的归一 Rayleigh 商改用 $\beta_1$，内部梯度项不变，边界项少 $(\beta_2-\beta_1)\|u_{\beta_2}\|_{L^2(\partial\Omega)}^2$。由于较小参数处的首值不超过此商，即得 (35.1) 第一不等式。若要严格，必须知道首函数的迹非零；若迹为零且仍满足 Robin 弱方程，零延拓在全空间解同一个常系数特征值方程，其 $L^2$ Fourier 变换只能支撑在测度零的等能频率集合上，强制原函数为零，与归一化矛盾。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 对 $\beta+h$ 使用 $u_\beta$，得 $\lambda(\beta+h)\le\lambda(\beta)+h\int_\partial |u_\beta|^2$；对 $\beta$ 使用 $u_{\beta+h}$ 得反向夹界 $\lambda(\beta)\le\lambda(\beta+h)-h\int_\partial|u_{\beta+h}|^2$。取 $h>0$ 除以它并用首函数的强 $H^1$ 连续性、迹连续性，导数两端均趋到 $\int_\partial|u_\beta|^2$；左导数同理。严格凹的可微函数导数严格减小，否则两个不同参数的导数相同将使中间导数恒定、函数成线性段，违反严格凹性。因此边界质量也严格减小。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 取 $\beta=\theta\beta_1+(1-\theta)\beta_2$，$0<\theta<1$，其归一首函数 $u$ 的 Rayleigh 商恰是同一 $u$ 在两端的商按 $\theta,1-\theta$ 加权。若它等于两端首值的加权和，每个两端商都必须取到各自的最小值。于是 $u$ 同时满足两份弱方程。选域内紧支撑测试函数，使 $\int_\Omega uv\ne0$；它没有边界迹，两弱方程相减给 $(\lambda(\beta_1)-\lambda(\beta_2))\int uv=0$，故两首值相等。这与严格单调矛盾，证明凹性严格。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** Dirichlet 试函数无边界代价，故 $\int|\nabla u_\beta|^2+\beta\int_\partial|u_\beta|^2=\lambda(\beta)\le\lambda_D$，首先给边界平方质量 $\le\lambda_D/\beta\to0$。沿 $\beta\to\infty$ 的任意序列，可取弱 $H^1$、强 $L^2$ 收敛子序列；限函数归一且迹零。Dirichlet 变分原理给限函数梯度能量至少 $\lambda_D$，弱下半连续性及上界又给至多 $\lambda_D$。故首值和梯度积分都趋于 $\lambda_D$，再对总能量减去梯度能量，得到 $\beta\int_\partial |u_\beta|^2\to0$。子列任意使所得结论对整个参数极限成立。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 共同面积为 $A$，两域各自由 (34.5) 得 $\lambda_2(\beta)-\lambda_1(\beta)=\beta(P_2-P_1)/A+O(\beta^2)$，这里下标指域的编号。首项的系数严格正，故足够小的正 $\beta$ 上差严格正。但余项的常数依赖具体形状，此展开只在零附近控制误差；较大的参数下不能保证一阶项仍然支配，也不能由两域各自的单调凹性推出它们的差永远同号。全参数形状不等式需要另外的几何论证。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 阈值为 $a=2/L=1$，严格大于一时才有负的奇根。取 $u(x)=x-1$，则 $-u'(0)=-1=a u(0)$，$u'(2)=1=a u(2)$，且 $-u''=0$。所以在阈值处该奇模态的特征值恰为零，而非负数。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 因 $\tanh(k_+L/2)<1$，$a=k_+\tanh(k_+L/2)<k_+$。将双曲正切写成 $(e^{k_+L}-1)/(e^{k_+L}+1)$ 得
+
+$$
+k_+-a=\frac{2k_+}{e^{k_+L}+1}.
+$$
+
+由此可知 $k_+>a$ 且 $\lambda_1=-k_+^2<-a^2$；更精细解可给出相对于 $-a^2$ 的指数小改正。常函数只给出线性于 $a$ 的上界 $-2a/L$，在大吸引参数下尚看不见平方尺度。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 正方形的四边 Robin 形式分解为两份同长区间形式。Fubini 给二维能量下界为两倍区间首值，首模乘积给取等。由 (36.3)，
+
+$$
+\lambda_1(-a;(0,L)^2)=2\lambda_1(-a;(0,L))
+=-2a^2-8a^2e^{-aL}(1+o(1)).
+$$
+
+指数改正系数八来自两个同样的端点方向各贡献四。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** $\nabla u_*=-k b u_*$，$\Delta u_*=k^2\|b\|^2u_*=k^2u_*$；外法向导数为 $-k(b\cdot\nu)u_*=k\sin(\theta/2)u_*=a u_*$。故满足 Robin 条件且是负特征值 $-k^2$ 的可积函数。三个角分别由 $\sin(\pi/6)=1/2,\sin(\pi/4)=1/\sqrt2,\sin(\pi/3)=\sqrt3/2$ 给底部能量 $-4a^2,-2a^2,-4a^2/3$。平方完成已保证这些是最低值而非任意候选。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 在第一象限有 $b=(1,1)/\sqrt2,k=\sqrt2a$，所以
+
+$$
+Q_a(u)+2a^2\|u\|^2
+=\int_{x,y>0}\big(|\partial_xu+au|^2+|\partial_yu+au|^2\big)\,dxdy.
+$$
+
+两个平方同时为零时 $u$ 为 $C e^{-ax}e^{-ay}$，即各自半线指数函数的乘积；它平方可积且满足两边 Robin 条件。由恒等式最低能量为 $-2a^2$。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 交叉项为 $a\int_0^\delta w(|f|^2)'dt=a w(\delta)|f(\delta)|^2-a|f(0)|^2-a\int_0^\delta w'|f|^2dt$。故原法向能量等于 (37.1) 第一行的右侧再减去 $a w(\delta)|f(\delta)|^2$。这个额外项可能为负，不能仅凭平方项非负就丢开它。IMS 截断使边界层函数在 $t=\delta$ 消失，另外的内部函数无原边界项，同时将截断的梯度代价严格记录为 $O(\delta^{-2})$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 两项依次为 $a^{1-r}$ 与 $a^{2r}$，在 $a$ 大时最大幂次为 $\max(1-r,2r)$。$1-r$ 随 $r$ 减小，$2r$ 随 $r$ 增大，平衡点满足 $1-r=2r$，故 $r=1/3$，最小最大幂次为 $2/3$。若偏离这个点，至少一项给出更大的幂次。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 半径 $R$ 的圆盘曲率为 $1/R$，所以 $\lambda_1=-a^2-a/R+O(a^{2/3})$。环域外半径 $R$ 的边界曲率 $1/R$，内半径 $r$ 的边界曲率 $-1/r$，最大值仍 $1/R$，这两阶相同。放大两倍使曲率减半，主项 $-a^2$ 不变，下一项成为 $-a/(2R)$；常数依新区域而变，亦与 $\lambda_1(-a;2\Omega)=\tfrac14\lambda_1(-2a;\Omega)$ 一致。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 在支撑 $|s-s_0|\le\ell$ 内，曲率亏损至多为 $C\ell^2$，乘系数 $a$ 后为 $O(a\ell^2)=O(a^{1/2})$。切向导数平方的 Rayleigh 贡献为 $O(\ell^{-2})=O(a^{1/2})$。不过法向权重 $(1-t\kappa)^{-1}$ 的粗估计仍给 $O(a\delta)=O(a^{2/3})$；下界的 IMS 局部化误差也仍是 $O(a^{2/3})$。仅改切向尺度不能改进这两份估计，需要进一步利用法向指数分布或重新构造更锐的下界。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 固定光滑区域由 (37.3) 得 $\lim_{a\to\infty}\lambda_1(-a;\Omega)/a^2=-1$；固定矩形由上一章分离变量得相应极限 $-2$。Neumann 小参数展开只控制参数趋近零的局部扰动，首项由面积与周长比给出。大吸引参数使特征函数在边界和角附近集中，这时控制底部能量的是不同的局部几何，故即使平均几何量一致也不能由小参数结论推出大参数极限一致。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 转动 $F_t(x)=e^{tJ}x$ 保持欧氏梯度、边界面积、体积及固定 Robin 系数，因此 Rayleigh 商在原域与新域之间完全一致，$\lambda'(0)=0$。其速度 $W=Jx$，由 (38.1) 得 $\int_{\partial\Omega}G(Jx\cdot\nu)dS=0$。若绕点 $a$ 转动，替换 $Jx$ 为 $J(x-a)$，两式之差为 $-Ja\cdot\int G\nu$，正由平移恒等式 (38.2) 消失。这两份读数分别对应平移与旋转的不变性。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 作 $x=ry,\ v(y)=u(ry)$，梯度平方积分乘 $r^{n-2}$、边界平方积分乘 $r^{n-1}$、内部平方积分乘 $r^n$，故整个 Rayleigh 商成为 $r^{-2}$ 乘原域系数 $r\beta$ 的商。取全体非零函数的最小值即可。求导得 $-2\lambda+\beta\int_{\partial\Omega}u^2$，即 $-2\int_\Omega|\nabla u|^2-\beta\int_{\partial\Omega}u^2<0$，因为 $\beta>0$ 且 $u$ 边界严格正。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 由 $k\tan(kL)=\beta$ 有
+$$
+k'[\tan(kL)+kL\sec^2(kL)]=-k^2\sec^2(kL).
+$$
+再用 $\tan(kL)=\beta/k$ 和 $\sec^2(kL)=(k^2+\beta^2)/k^2$，得 $2kk'=-2k^2(k^2+\beta^2)/[\beta+L(k^2+\beta^2)]$。归一化有 $C^{-2}=L+\sin(2kL)/(2k)=L+\beta/(k^2+\beta^2)$，而 $\cos^2(kL)=k^2/(k^2+\beta^2)$。遂
+$$
+u(L)^2=\frac{k^2}{L(k^2+\beta^2)+\beta}.
+$$
+两端均向外移动单位速度，一维边界系数都是 $G=-(k^2+\beta^2)u(L)^2$，总导数 $2G$ 恰同隐式导数。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 简单首特征函数径向，边界上的 $G=-cU^2$。圆盘在原点居中，$x\cdot\nu=R$，故 (38.3) 左边为 $-2\pi R^2cU^2$，右边为 $-2\int|\nabla u|^2-\beta\int_{\partial B_R}u^2<0$。因此 $c>0$。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 由边界 Laplace 分解及 $\partial_\nu u=-\beta u$，得 $u_{\nu\nu}+\beta\partial_\nu u=-(\lambda+\beta^2-\beta H)u-\Delta_{\partial\Omega}u$。所以边界方程的右端
+$$
+b=V(\lambda+\beta^2-\beta H)u
++\operatorname{div}_{\partial\Omega}(V\nabla_\tau u).
+$$
+与 $u$ 作边界内积并分部积分，得 $\int_{\partial\Omega}ub=-\int_{\partial\Omega}GV=-\lambda'$。另一方面 Green 恒等式及原 Robin 条件给 $\int_\Omega u(-\Delta-\lambda)u'=-\int_{\partial\Omega}u(\partial_\nu+\beta)u'$；左边依 (38.4) 为 $\lambda'$。故相容条件恰同 (38.1)，不存在额外限制。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 径向特征函数满足 $u_{rr}+u_r/r+\lambda u=0$；求导给 $u_{rrr}+u_{rr}/r-u_r/r^2+\lambda u_r=0$，恰为 (39.2) 中 $m=1$ 的方程。$-u_r(R)/(\beta U)=1$，中心正则性给唯一 $f_1$。又 $f_1'(R)=-u_{rr}(R)/(\beta U)=(\lambda-\beta/R)/\beta$，加 $\beta$ 得 $(\lambda+\beta^2-\beta/R)/\beta=c/\beta$。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 角向正交积分给 $\int_{\partial B_R} V^2\,ds=\pi R(A^2+B^2)$。由 (39.7)，$\lambda''=\pi R U^2\gamma_m(A^2+B^2)$。因 $m>1$ 且 $D_m>c/\beta$，第二项严格正，所以 $\lambda''>\pi\beta U^2(m^2-1)(A^2+B^2)/R>0$。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 面积为 $\frac12\int_0^{2\pi}r_t^2\,d\theta$，故首导数为 $R\int\cos(m\theta)d\theta=0$（$m\ge1$），二阶导数为 $\int(\cos^2(m\theta)+RW)d\theta=\pi+2\pi RW$。令它为零即 $W=-1/(2R)$。可以用依赖 $t$ 的整体尺度进一步调成每一时刻精确等面积。在拉格朗日泛函中初始一阶形状系数为零，所以无论何种二阶补偿，乘该系数的加速度项都消失，只需计算给定首速度的二阶形式。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 对 $f=(r/R)^m$，$f'=mf/r$，故两项能量之和为 $2m^2\int_0^R(r/R)^{2m}dr/r=m$；质量为 $\int_0^R(r/R)^{2m}r\,dr=R^2/[2(m+1)]$。所以 $E_m(f)=m-\lambda R^2/[2(m+1)]$。另一方面 $\int f^2r\le R^2/m^2$ 乘无质量能量，故对 $m^2>\lambda R^2$ 有极小值下界 $m-\lambda R^2/m$。于是 $D_m=m/R+\beta+O(m^{-1})\to\infty$；(39.4) 的纯模随动边界值系数趋于 $-\beta U$。高频模的 Euler 导数边界值系数 $cU/D_m$ 趋于零，主要贡献仅来自将已有的径向梯度沿法向移过一小段距离。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 此速度 Fourier 模仅含 $m\ge2$，且 $m^2-1\ge3m^2/4$。代入 (39.8) 得
+$$
+\lambda''\ge\frac{3\beta U^2}{4}
+\sum_{m\ge2}\frac{m^2}{R^2}\int_{\partial B_R}V_m^2\,ds
+=\frac{3\beta U^2}{4}\int_{\partial B_R}|\partial_sV|^2\,ds.
+$$
+若速度非零，则至少一项非零，而该项的 $\gamma_m$ 严格大于 $\beta(m^2-1)/R^2$，故整个不等式严格。二阶导数只对固定方向的无穷小光滑变化给信息；没有统一的余项控制或对有限变化的比较，不能用它直接推出全局最优性。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** $\int\rho=0,\int\rho^2=\pi$。取 $\kappa=-1/2$ 常数，便有 $\int(\rho^2+\kappa)=0$。因此 $r_t=1+t\cos2\theta-t^2/4+O(t^3)$ 保持面积到二阶（也可将 $1+t\cos 2\theta$ 除以 $\sqrt{1+t^2/2}$ 得严格等面积路径）。由 (40.7) 只有第二模，故 $\lambda''_0=2\beta^2\pi(1+\tau_2)=2\lambda(1+\tau_2)$。练习 40.3 的递推又给 $1+\tau_2=j^2/2-1$，所以 $\lambda''_0=\lambda(j^2-2)>0$。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 平移后的圆方程为 $r^2-2tr\cos\theta+t^2=1$，正根 $r=t\cos\theta+\sqrt{1-t^2\sin^2\theta}$。展开得 $\rho=\cos\theta,\kappa=-\sin^2\theta$。两者满足 $\int\rho=0,\int(\rho^2+\kappa)=0$，后者因为正弦平方和余弦平方积分相等。只有平移第一模，$\tau_1=-1$，故 $\lambda''=0$，与任意大小的纯平移都不改变特征值完全相容。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** $j$ 为 $J_0$ 的零点，递推给 $J_2(j)=2J_1(j)/j$、$J_3(j)=4J_2(j)/j-J_1(j)$。故 $jJ_3(j)/J_2(j)=4-j^2/2$。再由导数式 $jJ'_2(j)=2J_2(j)-jJ_3(j)$，得到 $\tau_2=2-(4-j^2/2)=j^2/2-2$。因 $\tau_2>\tau_1=-1$，此表达给 $\lambda=j^2>2$（更强的 $j^2>4$ 会由下一章的对数斜率比较证明）。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 以 $r^m$ 为试探，梯度和角向两项总积分 $2m^2\int_0^1r^{2m-1}dr=m$，势项为 $-\lambda\int_0^1r^{2m+1}dr=-\lambda/(2m+2)$，故极小值 $\tau_m$ 不大于其和。当 $m>j$，取 $a=\sqrt{m^2-\lambda}$，用 $m^2/r-\lambda r\ge a^2/r$ 并配平方，$E_m(f_m)\ge a+\int_0^1r(f_m'-a f_m/r)^2dr\ge a$。于是 $0<m-\tau_m\le m-\sqrt{m^2-\lambda}=\lambda/(m+\sqrt{m^2-\lambda})=O(m^{-1})$。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 对该纯模 $\int\rho^2=\pi$、$\int|\partial_\theta\rho|^2=m^2\pi$；二阶导数为 $2\beta^2\pi(1+\tau_m)$，由 (40.8) 知 $\tau_m\sim m$。所以比值 $2\beta^2(1+\tau_m)/m^2\to0$。这不是说任何单个 $m$ 模的 Hessian 非正，而是说明不能取一个独立于所有 $m$ 的正下界，将整个 $H^1$ 范数平方控制住；实际正定性是在 $H^{1/2}$ 量级获得的。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 缩放后组合为 $a^{-2+\gamma(d+2)}\lambda_1 T^\gamma$。尺度不变要求指数为零，故 $\gamma=2/(d+2)$。二维 $d=2$ 时 $\gamma=1/2$，恰为本文的平方根组合。这里该指数只来自尺度分析，本身还没有证明哪种形状使组合极小。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** $\int\rho^2=\pi$，故 (41.3) 给 $\mathcal F''_0/\mathcal F_0=2(2-\xi_m)$。当 $m\to\infty$，$\xi_m\to0$，于是极限为四。相比之下 $\lambda''_0/\lambda=2(1+\tau_m)=2(1+m-O(m^{-1}))$ 随 $m$ 线性增长。归一化组合中的扭转平方根贡献 $-2(m-1)$ 正好抵消这项领先增长。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** 写 $L=g_m'/g_m$，则 $L'=-(2m+1)L/r-j^2-L^2$。令 $z=-rL$，求导得 $z'=-L-rL'=2mL+j^2r+rL^2$，代入 $L=-z/r$ 即 $rz'=z^2-2mz+j^2r^2$。对两个不同 $m$，若其正解首次相遇，在相等值 $z$ 上差的导数为 $-2(m'-m)z/r$。严格负性依赖 $z>0$；若共同值为零此比较不能立即产生矛盾。本题中正性由 $(r^{2m+1}g_m')'<0$、中心端点正则及 $g_m>0$ 得到。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 两个频率正交且各平方积分 $\pi$，故 $\mathcal F''_0/\mathcal F_0=2(2-\xi_2)+2(2-\xi_3)$。同均方的纯二阶模可取 $\sqrt2\cos2\theta$，归一化 Hessian 为 $4(2-\xi_2)$。由 $\xi_3<\xi_2$，原混合模代价严格更大，所以改为纯二阶模使 Hessian 变小，并保持其严格正性。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 对任意固定 $\alpha>0$，纯 $m$ 模的周期 $H^\alpha$ 范数平方与 $(1+m^2)^\alpha\pi$ 成比例（常数取决于 Fourier 归一化）。而组合 Hessian $\mathcal F''_0/\mathcal F_0=2(2-\xi_m)$ 有界且趋向四，两者比值趋零。因此不可能存在统一正常数使 Hessian 下界控制任何固定正指数 Sobolev 范数平方。但 $m\ge2$ 时它始终严格为正，并由 (41.8) 控制 $L^2$ 范数平方；更强的范数不能被控制，与这种严格正定性没有矛盾。
+
+</div>

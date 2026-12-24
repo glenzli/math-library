@@ -139,6 +139,96 @@
       "title": "第二十五章　奇数维自旋模的端同态为什么只需要半数外幂"
     },
     {
+      "id": "even-clifford-blocks-and-middle-exterior-power",
+      "file": "26_even_clifford_blocks_and_middle_exterior_power.md",
+      "title": "第二十六章　偶数维的外幂怎样分入四块半自旋同态"
+    },
+    {
+      "id": "type-d4-triality-and-three-eight-dimensional-modules",
+      "file": "27_type_d4_triality_and_three_eight_dimensional_modules.md",
+      "title": "第二十七章　D₄ 的三条臂为什么能交换三种八维表示"
+    },
+    {
+      "id": "type-a-harish-chandra-isomorphism",
+      "file": "28_type_a_harish_chandra_isomorphism.md",
+      "title": "第二十八章　为什么中心只能认出平移后的权"
+    },
+    {
+      "id": "quadratic-cubic-casimirs-and-central-character-calculations",
+      "file": "29_quadratic_cubic_casimirs_and_central_character_calculations.md",
+      "title": "第二十九章　二次读数碰在一起时，三次 Casimir 能区分谁"
+    },
+    {
+      "id": "rank-one-category-o-quiver-and-morita-presentation",
+      "file": "30_rank_one_category_o_quiver_and_morita_presentation.md",
+      "title": "第三十章　一个正则中心块可以只用两个顶点表示"
+    },
+    {
+      "id": "rank-one-category-o-projective-resolutions-and-yoneda-products",
+      "file": "31_rank_one_category_o_projective_resolutions_and_yoneda_products.md",
+      "title": "第三十一章　两条一阶扩张拼起来，为什么只有一个方向非零"
+    },
+    {
+      "id": "contravariant-forms-and-all-mixed-root-singular-vectors",
+      "file": "32_contravariant_forms_and_all_mixed_root_singular_vectors.md",
+      "title": "第三十二章　把最高权模中的子模看成一次配对的零方向"
+    },
+    {
+      "id": "rank-two-shapovalov-determinant-and-reducibility",
+      "file": "33_rank_two_shapovalov_determinant_and_reducibility.md",
+      "title": "第三十三章　怎样从奇异子模算出整张 Shapovalov 行列式"
+    },
+    {
+      "id": "jantzen-lattice-filtration-and-rank-one-deformations",
+      "file": "34_jantzen_lattice_filtration_and_rank_one_deformations.md",
+      "title": "第三十四章　反变配对消失几阶，怎样变成模的一层"
+    },
+    {
+      "id": "type-a2-jantzen-sum-and-weight-layer-calculations",
+      "file": "35_type_a2_jantzen_sum_and_weight_layer_calculations.md",
+      "title": "第三十五章　三条奇异线相交时，怎样把总次数拆回各层"
+    },
+    {
+      "id": "casimir-cochain-homotopy-and-nontrivial-coefficient-vanishing",
+      "file": "36_casimir_cochain_homotopy_and_nontrivial_coefficient_vanishing.md",
+      "title": "第三十六章　二次 Casimir 如何在上链上造出收缩同伦"
+    },
+    {
+      "id": "whitehead-lemmas-and-abelian-lie-algebra-extensions",
+      "file": "37_whitehead_lemmas_and_abelian_lie_algebra_extensions.md",
+      "title": "第三十七章　Whitehead 引理为何让阿贝尔理想的 Lie 代数扩张裂开"
+    },
+    {
+      "id": "sl2-symmetric-plethysm-and-hermite-reciprocity",
+      "file": "38_sl2_symmetric_plethysm_and_hermite_reciprocity.md",
+      "title": "第三十八章　矩形中的分拆怎样数出 sl₂ 的对称复合"
+    },
+    {
+      "id": "clebsch-gordan-highest-vectors-and-transvectants",
+      "file": "39_clebsch_gordan_highest_vectors_and_transvectants.md",
+      "title": "第三十九章　二元形式的显式最高向量与对合微分"
+    },
+    {
+      "id": "type-a-kostant-weight-multiplicity-formula",
+      "file": "40_type_a_kostant_weight_multiplicity_formula.md",
+      "title": "第四十章　A 型 Kostant 公式：在正根堆里数一个权"
+    },
+    {
+      "id": "racah-speiser-tensor-multiplicities-and-pieri-steps",
+      "file": "41_racah_speiser_tensor_multiplicities_and_pieri_steps.md",
+      "title": "第四十一章　张量积的各份最高权，怎样由有号折返读出来"
+    },
+    {
+      "id": "full-flags-dominant-borel-weil-and-kodaira",
+      "file": "42_full_flags_dominant_borel_weil_and_kodaira.md",
+      "title": "第四十二章　全旗标上的支配权：零次截面到底是谁的对偶"
+    },
+    {
+      "id": "type-a-borel-weil-bott-by-adjacent-reflections",
+      "file": "43_type_a_borel_weil_bott_by_adjacent_reflections.md",
+      "title": "第四十三章　A 型 Borel–Weil–Bott：为什么要先平移再排序"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

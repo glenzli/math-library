@@ -973,3 +973,857 @@ $$
 **解。** $\sin(2\pi(x+1/2))=-\sin(2\pi x)$，而 $dx,dy$ 不变，故 $\psi^*\omega_0=-\omega_0$。$\psi$ 交换两个圈，仍把 $Z$ 送到自身。对原来的圈分别以 $y$ 递增做同一标号定向，$-\omega_0$ 上的两个余留周期各变号，从 $(1/(2\pi),-1/(2\pi))$ 变成 $(-1/(2\pi),1/(2\pi))$。故两者 $b$ 类不同，不能通过自恒等起且全程固定 $Z$ 集合的同位实现拉回。直接沿平移从恒等走到 $\psi$，虽是曲面的普通同位，却会在中间时刻把圈移走，不符合条件。
 
 </div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+由 $\{x,y\}_1=x$，得到 $[\xi,\eta]=\xi$。对任意 $f$，$\rho_\xi f=x\partial_y f$，$\rho_\eta f=-x\partial_x f$。因此在 $x^a y^{m-a}$ 上，
+
+$$
+ \rho_\xi(x^a y^{m-a})=(m-a)x^{a+1}y^{m-a-1},\qquad
+ \rho_\eta(x^a y^{m-a})=-a x^a y^{m-a}.
+$$
+
+$a=m$ 时第一项读为零。两者都保持总次数，且对括号的验证例如是 $[x\partial_y,-x\partial_x]=x\partial_y=\rho_\xi$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+若首个非零项次数为 $k\ge2$，切于恒等的坐标变化有 Jacobian $I+O_{\ge1}(x)$。对双向量施加两个 Jacobian 并以逆坐标代入系数时，其 $k$ 次项只会乘两个恒等线性因子，且代入 $x=y+O_{\ge2}(y)$ 在次数 $k$ 的首项上不变。因此该项被保留。例如张量 $x^2\partial_x\wedge\partial_y$ 的二次项非零而线性项为零，不能切于恒等地化成零。即使允许其他可逆线性项，它也只能对首项施加可逆的线性坐标变换，不能把非零项变成零。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+取 $D(\xi)=-x^2,D(\eta)=-y^2/2$，则 $x\partial_yD(\eta)=-xy$，且 $(x\partial_x-1)D(\xi)=-x^2$。故 $\delta D$ 刚好抵消原 $C=x^2+xy$。直接置 $u=x-x^2,v=y-y^2/2$，有
+
+$$
+ \{u,v\}=(x+x^2+xy)(1-2x)(1-y)
+        =x-x^2+O_{\ge3}=u+O_{\ge3}.
+$$
+
+逆坐标切于恒等，三阶及以上的余项放回新坐标仍从三阶起。这个二次改动并没有声称清掉所有高次项。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+将定义代入一次微分，
+
+$$
+ (\delta D)(\xi,\eta)=
+ (\rho_\xi\rho_\eta-\rho_\eta\rho_\xi-\rho_{[\xi,\eta]})Q=0.
+$$
+
+这是由线性 Poisson 的 Jacobi 恒等式给出的表示性质。若采用 $X_Q f=\{Q,f\}_1$ 为 Hamilton 导数，则 $D(\xi)=\{\ell_\xi,Q\}_1=-X_Q\ell_\xi$。它描述 Hamilton 变换在线性坐标上的相反方向的无穷小改动，确实不在这一阶产生括号改变量。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+用 $x+V_m(x)+O_{\ge m+1}$ 代入 $U_m$。每个改动项至少把一个一次因子替成 $m$ 次因子，产生的最低次数是 $(m-1)+m=2m-1\ge m+1$。所以复合到 $m$ 次等于 $x+U_m+V_m$，逆到 $m$ 次等于 $x-U_m$。更高次的坐标修正不会再动这个喷流，因此逐次构造中，任意固定喷流在有限步后锁定，最后形成一列相容的有限喷流。这正确定了形式幂级数。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+取 $u=x/(1+x),v=y$。在 $x=0$ 附近，$u_x=1/(1+x)^2$，所以
+
+$$
+ \{u,v\}=\frac{x+x^2}{(1+x)^2}=\frac{x}{1+x}=u.
+$$
+
+且 $u(0)=0,u_x(0)=1$，两坐标的 Jacobian 在原点为恒等。由逆函数定理是实际坐标，而非仅有一个形式改动。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+因 $\{x+y,y\}=(x+y)e^y=u e^y$，取 $w=1-e^{-y}$，则 $w_y=e^{-y}$，给 $\{u,w\}=u$。原点处 $du=dx+dy,\ dw=dy$ 线性无关，因此确是局部坐标。前章方法每次只清楚描述一个有限阶改动，形式极限不自动收敛；这里给出一张明确的解析坐标图，并且等式是邻域内的实际等式。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+原半径 $r=\sqrt C$，映射 $y=x/(1+C)$ 保持方向，其新半径为 $\tilde r=r/(1+r^2)$。其导数为 $(1-r^2)/(1+r^2)^2$，在原点附近严格为正，但过 $r=1$ 后变为负。事实上 $r$ 和 $1/r$（$r>0,r\ne1$）给相同的新半径。在同一方向上二者映成同一点，所以不能全局取单值逆。原点处的 Jacobian 为恒等，局部线性化仍完全成立。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+对 $x\ne0$，每次对 $e^{-1/x^2}$ 求导仍是它乘一个 $1/x$ 的多项式。指数衰减快于任何 $1/|x|$ 的幂，故这些导数在趋于 $x=0$ 时都趋于零；逐阶延拓并用差商即可核对在 $x=0$ 的导数为零。因此所有 Taylor 系数为零。可是每个原点邻域都含 $x\ne0$ 的点，那里张量秩为二；实际微分同胚在每点的可逆微分保持张量的秩，不可能把那些点都送到秩处处为零的括号。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+两个相应的线性函数 $\ell_\xi=u,\ell_\eta=v$ 在第一阶括号 中是 Casimir，故 $\rho_\xi=\rho_\eta=0$ 且 $[\xi,\eta]=0$。于是任意一次余链都满足 $(\delta D)(\xi,\eta)=0$。另一方面原二次项在此对上为 $u^2\ne0$；根据第 20 章首个高次项公式，任何切于恒等的形式坐标均不能消掉它。若存在任意线性项的形式同构把整个括号送到其线性部分，则该线性项自身已在线性次满足相同的同构等式，即为目标线性括号的线性自同构。和它的逆复合便得到一个切于恒等的形式同构，矛盾。因此线性化无论允许哪种可逆线性起始项都不可能。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**练习 22.1 解。** 坐标括号只有 $\{x,y\}_s=1+sf$ 和 $\{z,w\}_s=1$。单独 $\pi_1$ 的 Jacobiator 在不同坐标三元组上总为零，因为它只对 $x,y$ 求导。对组合，含 $x,y,z$ 或 $x,y,w$ 的三元组分别给 $\{z,1+sf\}_s=s\partial_w f$ 与 $\{w,1+sf\}_s=-s\partial_z f$；其余两类含 $z,w$ 的三元组对常数作括号，故为零。于是相容当且仅当 $\partial_z f=\partial_w f=0$ 处处成立，亦即局部只随 $x,y$ 变。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**练习 22.2 解。** 选 $H_1=(q_1^2+q_2^2)/2$、$H_2=(q_1^3+q_2^3)/3$、$H_3=(q_1^4+q_2^4)/4$。每项有 $dH_k=q_1^k\,dq_1+q_2^k\,dq_2$，因 $\rho_0dq_i=\partial_{p_i}$、$\rho_1dq_i=q_i\partial_{p_i}$，三次递推成立。$\rho_0dH_2=q_1^2\partial_{p_1}+q_2^2\partial_{p_2}$，所以 $q_i$ 不动、$p_i(t)=p_i(0)+tq_i(0)^2$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**练习 22.3 解。** 两双向量系数常，任意常系数线性组合的坐标括号也常，故对任意三个坐标的 Jacobiator 为零。锚作用为 $\rho_0 dz=0,\ \rho_1 dz=-\partial_y,\ \rho_0 dx=-\partial_y,\ \rho_1 dx=0$。选 $H_1=x$，四个值代入（22.4）都满足边界与递推。也可直接算 $(\rho_1-t\rho_0)(t\,dz+dx)=-t\partial_y+t\partial_y=0$，所以 $C(t)=tz+x$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**练习 22.4 解。** 在二维，任何光滑双向量的 Jacobiator 是交错三导子，故自动为零，包括 $(1+sx)\pi_0$。若能找 $H_1$，利用 $\rho_0$ 可逆，等式 $\rho_0dH_1=x\rho_0dy$ 强制 $dH_1=x\,dy$。但 $d(x\,dy)=dx\wedge dy$ 在任一点都非零，而 $d(dH_1)=0$，所以没有任何点的邻域能继续这条链。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**练习 22.5 解。** 把 $C(t)$ 按系数写成（22.4）的形式。最高次项为 $-\rho_0dH_0=0$，可逆性推出 $dH_0=0$。再由中间各项 $\rho_0dH_{k+1}=\rho_1dH_k$ 归纳得所有 $dH_k=0$，连通性使它们都是常数。在例 22.4 的两个模式上，$H_0=q_1+q_2$，有 $\rho_0dH_0=\partial_{p_1}+\partial_{p_2}\ne0$；所以 $C(t)=tH_0+H_1$ 的锚像中，$t^2$ 系数非零。这个 $H_0,H_1$ 仍满足中间的递推，因而是一条非平凡链，不是一个多项式 Casimir。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**练习 23.1 解。** 因 $\rho_1=f\rho_0$，$N=f\,\mathrm{Id}$。展开
+$$
+[fX,fY]=f^2[X,Y]+fX(f)Y-fY(f)X,
+\quad
+[fX,Y]+[X,fY]=2f[X,Y]-Y(f)X+X(f)Y.
+$$
+代入（23.2），$f^2[X,Y]$ 的总系数为 $1-2+1=0$，两个含导数的项也消去。因此 $T_N=0$，只需 $\rho_0$ 可逆，不需 $f$ 不为零。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**练习 23.2 解。** 相对于原来的 $x,y$ 和 $z,w$ 两块，$N$ 在第一块为零，在第二块为 $x\,\mathrm{Id}$。于是 $NX=0,NY=x\partial_z$；$[NX,NY]=[NX,Y]=[X,Y]=0$，而 $[X,NY]=\partial_z$。由（23.2）得 $T_N(X,Y)=-N\partial_z=-x\partial_z$，在 $x\ne0$ 处非零。这与原来组合的混合 Jacobi 项不消失一致。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**练习 23.3 解。** 取 $p_i=v_i+v_i^3/3$，则 $dp_i=(1+v_i^2)dv_i$，且 $dq_i=du_i$。故标准式 $\omega_0=\sum_i dq_i\wedge dp_i$ 成立，每对坐标变换可逆，因为 $\partial p_i/\partial v_i>0$。在新坐标中 $N$ 分别乘 $q_1,q_2$，所以
+$$
+\pi_0=\partial_{q_1}\wedge\partial_{p_1}+\partial_{q_2}\wedge\partial_{p_2},\qquad
+\pi_1=q_1\partial_{q_1}\wedge\partial_{p_1}+q_2\partial_{q_2}\wedge\partial_{p_2}.
+$$
+这也验证了原数据确来自相容笔：各二维块的系数不依赖另一块。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**练习 23.4 解。** 由 $dH_k=\sum_j \lambda_j^k d\lambda_j$，系数阵是
+$$
+\begin{pmatrix}1&1&1\\\lambda_1&\lambda_2&\lambda_3\\
+\lambda_1^2&\lambda_2^2&\lambda_3^2\end{pmatrix}.
+$$
+第二、三列各减第一列，并提出 $\lambda_2-\lambda_1,\lambda_3-\lambda_1$；剩余二阶子式为 $\lambda_3-\lambda_2$，故行列式是三项之积。在 $d\lambda_2=0$ 的一点，尽管数值的三特征值仍可互异，三个 $dH_k$ 都落在 $d\lambda_1,d\lambda_3$ 的线性包中，故最多两维。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**练习 23.5 解。** $\pi_1=\partial_{q_1}\wedge\partial_{p_1}+2\partial_{q_2}\wedge\partial_{p_2}$，和 $\pi_0$ 的所有常系数组合仍有常系数，所以相容。谱函数 $H_k=(1+2^{k+1})/(k+1)$ 全为常数，谈不上独立。但 $q_1,q_2$ 的微分独立，两个双向量都只在同一块的位置和动量之间配对，故 $\{q_1,q_2\}_0=\{q_1,q_2\}_1=0$。
+
+</div>
+
+## 第二十四章　乘法双向量与 Lie 双代数
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+伴随作用平凡，右平移为恒等坐标，故 (24.2) 要求双向量的唯一系数是光滑加法函数。由 (24.3) 其导数恒定，故 $\pi=(ax+by)\partial_x\wedge\partial_y$，其中 $a,b$ 任意；这种公式也直接满足乘法。在二维 Jacobi 三向量恒零。若 $(a,b)\ne(0,0)$，在直线 $ax+by=0$ 上秩零，每点成叶；其余秩二，两个开半平面分别连通且各自成叶。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+左平移的两个基场为 $H^L=\partial_t$、$E^L=e^t\partial_b$。式 (24.5) 分别取值 $e^t\alpha H\wedge E$、$e^t\beta H\wedge E$，因此
+$$
+ \Theta=(\alpha e^t\,dt+\beta\,db)H\wedge E,\qquad
+ P=(\alpha(e^t-1)+\beta b)H\wedge E .
+$$
+它在单位元取零且导数是 $\delta$；由公式可直接代入 (24.2)，因为 $e^{t+u}-1=(e^t-1)+e^t(e^u-1)$，平移量也按相同乘法组合。右不变基的外积为 $\partial_t\wedge\partial_b$，所以 $\pi$ 是上式的系数乘此外积。因流形二维，全为 Poisson。任意乘法场的导数只可能由 $\alpha,\beta$ 描述，故没有漏掉其他场。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+加法圆柱的 $\operatorname{Ad}$ 平凡，因此 $\Theta=(a\,d\theta+b\,ds)e_\theta\wedge e_s$；这里 $d\theta$ 是圆上从覆盖坐标下传的全局一形式。沿一次绕环的积分是 $a\,e_\theta\wedge e_s$，故必要条件为 $a=0$。此时 $\Theta$ 有原函数 $bs\,e_\theta\wedge e_s$，所以存在唯一乘法场 $bs\,\partial_\theta\wedge\partial_s$。若 $b\ne0$，其零集合是 $s=0$ 的圆；若 $b=0$，张量恒零。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+曲线 $g\exp(tX)$ 在逆映射下成为 $\exp(-tX)g^{-1}$，所以 $d\iota_g\circ dL_g=-dR_{g^{-1}}$，在二阶外幂上的负号平方为一。式 (24.1) 对 $gg^{-1}$ 给
+$$
+ (L_g)_*\pi_{g^{-1}}=-(R_{g^{-1}})_*\pi_g .
+$$
+再选择 $\pi_g=(L_g)_*Q$ 表示它的左平移模型，其中 $Q=(L_{g^{-1}})_*\pi_g$。因左右平移可交换，上一等式右侧为 $-(L_g)_*(R_{g^{-1}})_*Q$，故 $\pi_{g^{-1}}=-(R_{g^{-1}})_*Q=-\iota_*\pi_g$。既然 $\iota$ 微分是可逆的，$\pi_g=0$ 当且仅当 $\pi_{g^{-1}}=0$，整个零集合在取逆下保持。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+伴随作用平凡，$\Theta$ 是常系数形式，积分得
+$$
+ \pi=x_1\,\partial_{x_1}\wedge\partial_{x_2}
+      +x_2\,\partial_{x_2}\wedge\partial_{x_3}.
+$$
+它的系数线性，故乘法成立。坐标括号为 $\{x_1,x_2\}=x_1$、$\{x_2,x_3\}=x_2$、$\{x_3,x_1\}=0$。Jacobi 和只剩 $\{x_1,x_2\}=x_1$ 一项，不恒零。命题 24.2 判定的是乘法，不要求所给 $\delta$ 的对偶括号满足 Jacobi；后一条件在定理 24.3 中才另外加上。
+
+</div>
+
+## 第二十五章　余边界 Poisson–Lie 张量
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+二维 Lie 代数上的任一双向量是 $r=\lambda H\wedge E$。伴随作用给 $\operatorname{Ad}_{(t,b)}r=e^t r$，所以 $P_r=\lambda(e^t-1)H\wedge E$。与题中公式先在 $t=0$、任意 $b$ 比较，得到必要条件 $\beta=0$；再取 $t\ne0$，得到 $\lambda=\alpha$。反过来这一 $r$ 给出的 $\pi_r$ 正是 $\beta=0$ 的张量。因此 $\beta\ne0$ 的 Poisson–Lie 结构并不是余边界。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+$P_r(g)=\operatorname{Ad}_g r-r$ 总满足群余循环式，因而乘法成立。由于 $[H,E+Z]=E$，
+$$
+ [r,r]=2E\wedge H\wedge(E+Z)=-2H\wedge E\wedge Z.
+$$
+伸缩 $t$ 的伴随作用在此顶次外积上乘 $e^t$，所以它并不固定，命题 25.1 排除 Poisson 性。坐标上用 $H^L=\partial_t,E^L=e^t\partial_b,Z^L=\partial_s$ 与 $H^R=\partial_t+b\partial_b,E^R=\partial_b,Z^R=\partial_s$，式 (25.1) 成为 $(e^t-1)\partial_t\wedge\partial_b-b\partial_b\wedge\partial_s$。于是 $\{t,\{b,s\}\}+\{b,\{s,t\}\}+\{s,\{t,b\}\}=-(e^t-1)$，确实不恒零。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+$[r,r]=2[H,E]\wedge H\wedge E=0$，故三角型。从 $\delta_r(X)=[X,H]\wedge E+H\wedge[X,E]$ 算得
+$$
+ \delta_r(H)=2H\wedge E,\quad \delta_r(E)=0,\quad
+ \delta_r(F)=2F\wedge E=-2E\wedge F.
+$$
+设对偶基为 $h,e,f$，逐个与 $H,E,F$ 配对，得到 $[h,e]_\delta=2h$、$[h,f]_\delta=0$、$[e,f]_\delta=-2f$。例如 $[e,f]_\delta(F)=-2$ 来自最后一条余括号，另外两项配对都为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+该部分满足 $d=1/a$，可用 $a\in\mathbb R\setminus\{0\}$、$b\in\mathbb R\setminus\{0\}$ 作坐标。由 (25.3)，$\{c,\cdot\}$ 在 $c=0$ 上为零，辛方向切于曲面；同时 $\{a,b\}=-ab$ 非零，故方向张满曲面的二维切空间。辛叶也不能越过 $b=0$，因为那里会与 $c=0$ 一起落入秩零点；在这一曲面内 $a=0$ 又不可能。因此由 $a,b$ 各自符号确定的四个连通分量就是四片叶。取 $p=\log|a|$、$q=-\log|b|$，则 $\{p,q\}=-\{a,b\}/(ab)=1$。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+若 $\pi_r=0$，则等价地 $\operatorname{Ad}_g r=r$。从 $\bigwedge^2\mathfrak{sl}_2$ 到 $\mathfrak{sl}_2$ 的映射 $X\wedge Y\mapsto[X,Y]$ 是伴随等变的，并把三基 $H\wedge E,H\wedge F,E\wedge F$ 分别送到 $2E,-2F,H$，所以可逆。于是 $r$ 的像被所有 $\operatorname{Ad}_g$ 固定，求导即落入 Lie 代数中心；从基的交换表可见该中心为零。因此 $r=0$。共轭 $C_h$ 是群自同构，在单位元的微分为 $\operatorname{Ad}_h$，它与左右平移都以 $g\mapsto C_h(g)$ 的方式交换，故 $(C_h)_*\pi_r=\pi_{\operatorname{Ad}_h r}$。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** $\delta=0$ 使 $[\alpha,\beta]_*=0$，因而双括号为 $[X+\alpha,Y+\beta]=[X,Y]+\operatorname{ad}_X^*\beta-\operatorname{ad}_Y^*\alpha$，自然配对为 $B(X+\alpha,Y+\beta)=\beta(X)+\alpha(Y)$。对偶分量内部括号为零，与任一原变量的括号仍在对偶分量，故是阿贝尔理想。原和对偶分量均只与另一侧可能非零配对，内部限制为零，而直和互补。这就是对应的 Manin 三元组。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** $[H,h]=E$、$[H,e]=-H-e$、$[E,h]=0$、$[E,e]=h$，以及 $[H,E]=E$、$[h,e]=h$。计算
+
+$$
+J(H,E,e)=[E,e]+[h,H]+[H+e,E]
+=h-E+(E-h)=0.
+$$
+
+第三项用了 $[e,H]=H+e$。这里两个原分量和一个对偶分量都真实参与了 Jacobi 的抵消。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** 令对偶基为 $x,y,z$，则 $[x,y]_*=z$、$z$ 中心，故对偶也是 Heisenberg Lie 代数。然而 $\delta([X,Y])=X\wedge Y$，而右边 $\operatorname{ad}_X\delta(Y)-\operatorname{ad}_Y\delta(X)=0$，所以余循环失败。应用定理证明中的恒等式，
+
+$$
+B(J(X,Y,x),y)=(X\wedge Y)(x,y)=1,
+$$
+
+因此直和上的反对称括号不满足 Jacobi。也可直接算，这个例子中 $[Y,x]=0$、$[X,x]=0$、$[Z,x]=Y$，所以 $J(X,Y,x)=Y$，与上述配对相同。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 原代数所有括号与伴随作用都为零，余循环条件的两边都为零。任何给定的对偶 Lie 括号均可取对偶得到 $\delta$ 并形成双代数。混合括号是 $[X,\alpha]=-\operatorname{ad}_\alpha^*X$，所以原分量 $\mathfrak g$ 内部阿贝尔且与整个双的括号仍留在原分量，是阿贝尔理想；双可视作对偶 Lie 代数作用于原分量的半直积。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** 令 $C=(A^{-1})^*$，则 $(C\alpha)(AX)=\alpha(X)$，故直和映射保持自然配对。原括号由 $A$ 保持；对偶括号也由 $C$ 保持，因为
+
+$$
+[C\alpha,C\beta]_{*,\mathfrak h}(AX)
+=\delta_{\mathfrak h}(AX)(C\alpha,C\beta)
+=\delta_\mathfrak g(X)(\alpha,\beta)
+=(C[\alpha,\beta]_{*,\mathfrak g})(AX).
+$$
+
+由于 $AX$ 遍历 $\mathfrak h$，两余向量相等。将 $\mathfrak h$ 的双括号通过 $A\oplus C$ 搬回后，分别在两个分量上与原括号一致且自然配对不变，故由命题26.1 的混合括号唯一性，混合部分也必相同。直和映射遂为保持配对的 Lie 代数同构。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1** 原代数括号全零，因此余伴随作用为零，余切半直积本身为阿贝尔 Lie 代数。任意反对称 $r$ 均有 $[r,r]=0$，图由命题27.1 互补各向同性，且阿贝尔代数的每个线性子空间都在括号下封闭。恢复的 $\delta_r(X)=\operatorname{ad}_Xr=0$，相应对偶括号也为零。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2** 由第二十五章约定直接算 $[r,r]=2[U,V]\wedge U\wedge V$。因 $U,V$ 独立，这个三向量为零当且仅当 $[U,V]$ 位于二者的线性张成内。反对称性使一切这二维空间内部括号都是 $[U,V]$ 的倍数，所以该条件又等价于二维空间为 Lie 子代数。用定理27.2 即得图闭合判据。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3** $[X,Z]=0$，故 $[r_1,r_1]=0$，图闭合；$[r_2,r_2]=2Z\wedge X\wedge Y\ne0$，所以图不闭合。令 $x,y,z$ 是对偶基，对 $r_2$ 有 $Rx=Y$、$Ry=-X$。相应两个图向量的括号原分量为 $[Y,-X]=Z$，对偶分量为 $\operatorname{ad}_Y^*y-\operatorname{ad}_{-X}^*x=0$，因为所有原括号都为中心 $Z$ 的倍数，而 $x,y$ 在 $Z$ 上为零。所得 $Z+0$ 非零且为纯原分量，不属于图。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4** $Rh=cE,Re=-cH$，图基为 $cE+h,-cH+e$。按公式 $[h,e]_r=\operatorname{ad}_{cE}^*e-\operatorname{ad}_{-cH}^*h=c h$。而 $[Rh,Re]=[cE,-cH]=c^2 E=R(c h)=R[h,e]_r$；两基自括号皆零，双线性和反对称性说明它确对全部余向量保持括号。两个图基的括号因此为 $c^2E+ch=c(cE+h)$，也直接显示闭合。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5** 将配对展开，
+
+$$
+B(T_r(X+\alpha),T_r(Y+\beta))
+=B(X+\alpha,Y+\beta)+\beta(R\alpha)+\alpha(R\beta)
+=B(X+\alpha,Y+\beta).
+$$
+
+最后两个项因反对称性相消；$T_r(0+\alpha)=R\alpha+\alpha$，所以它将原对偶分量搬到图。其逆映射为 $T_{-r}$，故是保持配对的线性同构。但在 $[H,E]=E$ 的仿射代数上取三角 $r=H\wedge E$，由于原 $\mathfrak g^*$ 在余切半直积中阿贝尔，$T_r[h,e]_0=0$；另一方面 $[T_rh,T_re]_0=[E+h,-H+e]_0=E+h\ne0$。所以 $T_r$ 一般不是余切 Lie 代数的自同构，即使它将一个 Lie 子代数送到另一个 Lie 子代数也不够。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+旧二次矩阵为 $Q=\begin{pmatrix}2&1\\1&3\end{pmatrix}$，行列式是 $5$。因此正规形系数为 $\sqrt5$，环带的对数增长系数为 $2\pi/\sqrt5$。代入 $x=u/2,y=v$ 后，还要将双向量系数乘以坐标 Jacobian $2$：新系数是 $u^2+2uv+6v^2+u^3/4$，二次矩阵为 $\begin{pmatrix}1&1\\1&6\end{pmatrix}$，行列式仍是 $5$。若忘掉 Jacobian，所得行列式会错误地缩小。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$c=1$，代入各次齐次项得
+$$
+\chi=\alpha x+\beta y+\tfrac12\gamma r^2,\qquad
+X_t=-\frac{\alpha x+\beta y+\gamma r^2/2}
+{1+t(\alpha x+\beta y+\gamma r^2)}(x\partial_x+y\partial_y).
+$$
+分母在充分小邻域内对 $t\in[0,1]$ 一致远离零；分子为 $O(r)$，乘径向场后各分量为 $O(r^2)$。因此 $X_t(0)=0$ 与 $DX_t(0)=0$。流在零点恒固定，其微分满足线性变分方程 $\frac{d}{dt}D\Phi_t(0)=DX_t(0)D\Phi_t(0)=0$，初值为恒等，故时间一的微分仍为恒等。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+取 $R(r)=r\exp(\kappa r^2/(2c))$。这使
+$$
+c\,d(\log R)=c\,\frac{dr}{r}+\kappa r\,dr=(c+\kappa r^2)\frac{dr}{r},
+$$
+故保持角度后得到所需形式。平面上这就是 $z\mapsto \exp(\kappa |z|^2/(2c))z$，不是在角坐标 $\theta$ 中作有分支的操作。它在零点光滑且微分为恒等，故在小圆盘内确实为局部微分同胚。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+按本书的 Hamilton 场号，$X_H(x)=-\lambda r^2y$、$X_H(y)=\lambda r^2x$，即 $X_H=\lambda r^2\partial_\theta$。于是半径 $r>0$ 的轨道周期为
+$$
+T(r)=\frac{2\pi}{\lambda r^2}=\frac{\pi}{\lambda H}.
+$$
+两条能量圆 $0<H_0<H_1$ 之间的面积为 $(2\pi/\lambda)\log(r_1/r_0)=(\pi/\lambda)\log(H_1/H_0)$；对 $H_1$ 求导就是那条圆的周期。靠近零点时，轨道的欧氏长度按 $r$ 缩小，速度的模却按 $r^3$ 更快趋零，所以二者比值按 $r^{-2}$ 发散。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+$x^2-y^2$ 的零集是两条过原点的交叉直线 $x=y$、$x=-y$，一个足够小圆盘的秩二部分被它们分成四个扇区。正定二次模型只在原点为零，穿孔小圆盘的秩二部分连通。Poisson 胚的等价微分同胚保持秩，尤其把局部零集双向送到局部零集，所以不可能把一对交叉线送成一个孤立点；各扇区的局部连通区别也随之保留。线性项为零的条件没有记下这些二阶信息。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+此时 $a_0=1$、$a_*=1+\rho s$、$R(s)=\kappa$，所以 $F(s)=\kappa s$。令 $a_t=1+\rho s+t\kappa s^2$，则
+$$
+X_t=-\frac{\kappa s^2}{2a_t}\,(x\partial_x+y\partial_y).
+$$
+面积形式为 $(r^{-3}+\rho r^{-1}+\kappa r)\,dr\wedge d\theta$。固定外半径后，内半径趋零时得到 $\pi\varepsilon^{-2}+2\pi\rho\log(1/\varepsilon)+O(1)$。最后一项的径向积分在零可积，所以 $\kappa$ 不贡献发散系数。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+有 $a_0=2$、$\rho=-5$，正规形式为 $(2-5s^2)\,ds\wedge d\theta/(2s^3)$。差函数为 $a-a_*=3s+7s^3$，除以 $s^3$ 后为 $3s^{-2}+7$，故 $F(s)=-3/s+7s$。式 (29.4) 中乘径向场的系数是 $-s^2 F/(2a_t)=(3s-7s^3)/(2a_t)$，光滑且在零为零。直接积分的径向密度为 $2r^{-5}+3r^{-3}-5r^{-1}+7r$，因此固定外圆后发散面积是
+$$
+\pi\varepsilon^{-4}+3\pi\varepsilon^{-2}-10\pi\log(1/\varepsilon)+O(1) .
+$$
+对数项系数虽为负，领头的正幂发散仍支配正面积。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+把第一种形式沿 $z\mapsto\mu z$ 拉回，$r^{-6}dx\wedge dy$ 的系数乘 $\mu^{-4}$。方程 $32\mu^{-4}=2$ 有正解 $\mu=2$。与此同时，$r^{-2}dx\wedge dy$ 的拉回不变，所以相同的 $\rho$ 留下；若两种正规形留数不同，任意这种伸缩都不能改掉差别。命题 29.2 还说明非径向换元也无能为力，因为面积渐近的同一对数项会保留。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+由 $1/(1+\lambda s+\nu s^2)=1-\lambda s+O(s^2)$，领头系数是 $a_0=1$，而 $\rho=-\lambda$ 与 $\nu$ 无关。只改变 $\nu$ 不改变正规形 (29.3)；两边各自用切于恒等的正规化，再将两变换复合，即得到仍切于恒等的等价。改变 $\lambda$ 则改变 $\rho$，由命题 29.2 即使任取正向坐标也不能消去。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+沿角 $\theta$ 的内半径为 $r_{\rm in}=\varepsilon/\sqrt{A^2\cos^2\theta+B^2\sin^2\theta}$。固定外圆，径向积分 $a_0r^{-3}+\rho/r$ 后，内端贡献 $a_0/(2r_{\rm in}^2)-\rho\log r_{\rm in}$。其第一部分角积分为
+$$
+\frac{a_0}{2\varepsilon^2}\int_0^{2\pi}
+(A^2\cos^2\theta+B^2\sin^2\theta)\,d\theta
+=\frac{\pi a_0(A^2+B^2)}{2\varepsilon^2}.
+$$
+对数部分中 $-\rho\log r_{\rm in}=\rho\log(1/\varepsilon)+(\rho/2)\log(A^2\cos^2\theta+B^2\sin^2\theta)$。第二项的角积分固定且有限，所以对数系数仍是 $2\pi\rho$。当 $A=B=1$ 时，上式的幂项退回圆形切口的 $\pi a_0/\varepsilon^2$。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** $\sin\theta$ 的整圈平均为零，所以 $b=2$。角度提升为 $\Theta=\theta+(x/2)(1-\cos\theta)$，于是 $\partial_\theta\Theta=1+(x/2)\sin\theta=a/2$，且 $x\theta$ 混合微分在与 $dx$ 楔乘时消掉。故 $2x^{-m}dx\wedge d\Theta=x^{-m}(2+x\sin\theta)dx\wedge d\theta$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** $b_*=3+5x^2$，需要消掉的原函数是 $F=-2/x$，因为 $F'=2/x^2=(b-b_*)/x^3$。于是
+$$
+X_t=\frac{2x^2}{3+2tx+5x^2}\,\partial_x.
+$$
+它在零圈外对应 $-F$ 的正分子，核对为 $\iota_{X_t}\omega_t=(2/x)\,d\Theta=-F\,d\Theta$。正规形是 $(3/x^3+5/x)\,dx\wedge d\Theta$，且横向微分在 $x=0$ 为恒等。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** $m=2$ 时 $x^{-2}$ 对应首项，$x^{-1}$ 已经是对数项，中间没有别的极点幂。差的原函数只有 $F(x)=\int_0^x R(s)\,ds=O(x)$。故 $X_t=-x^2F/b_t$ 至少三阶消失。没有中间幂不代表不能进一步消去光滑的面积项。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 因 $dx\wedge d\Theta=(\partial_\theta\Theta)\,dx\wedge d\theta$，若新系数为 $b(x)$，必满足 $b(x)\partial_\theta\Theta=a(x,\theta)$。把角度提升在一圈上积分，因度数为一知 $2\pi b=\int a$，所以先确定了 $b$；再积分确定 $\Theta$，只差随 $x$ 光滑变化的角度常量。取 $\Theta(x,0)=0$（模 $2\pi$）就固定了它。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 系数是 $x^m/a$，$a$ 为正，因此 $m$ 奇数时从负侧的负号变到正侧的正号，偶数时两侧都正。横向场在 $x=0$ 至少二阶消失，流固定零圈并在其附近保持两侧及法向取向；同一选择的角度也始终保向。它既不会互换两侧，也不会改变零点消失阶数，因此符号差异不变。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 分别用原函数 $-b_0/(2x^2)$ 与 $\rho\log x$，得到
+$$
+\mathcal A(\varepsilon)
+=2\pi\left(\frac{b_0}{2}(\varepsilon^{-2}-r^{-2})+\rho\log(r/\varepsilon)\right).
+$$
+故首幂系数为 $\pi b_0$，对数周期为 $2\pi\rho$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 对每个角度，以 $\varepsilon c(\theta)$ 代入下限。负二次幂的系数成为 $(b_0/2)\int_0^{2\pi}c(\theta)^{-2}\,d\theta$。对数部分为 $\rho\int_0^{2\pi}(\log(r/\varepsilon)-\log c(\theta))d\theta$，所以 $\log(1/\varepsilon)$ 的系数仍是 $2\pi\rho$。除非 $c^{-2}$ 的平均恰为一，首项系数会改变。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 令 $\phi(x,\theta)=(\frac52x,\theta)$。二阶首项的系数经拉回变为 $5(5/2)^{-1}=2$，对数项仍是 $3\,dx/x\wedge d\theta$，所以给出所求。法向微分是 $5/2$ 而非一；这正用了本章允许的横向缩放。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 虽然两者同为四阶，且首幂的差本可用法向缩放消去，但对数周期各为 $2\pi$ 和 $4\pi$。任意保持指定零圈、余定向和圆周定向的光滑变化都会给一个 $x=\varepsilon\beta(\varepsilon,\theta)$ 的新切口，按 (31.1) 的比较不会改变对数周期，故不能等价。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** $m=1$ 时首项就是 $b_0\,dx/x\wedge d\theta$；$d(\lambda x)/(\lambda x)=dx/x$，任意 $\lambda>0$ 都不会改变系数。对数周期为 $\int_0^{2\pi}a(0,\theta)d\theta=2\pi b_0$；因 $a>0$，它严格为正，不能为零。
+
+</div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** $\{xy,h\}=x(2y)+(-2x)y=0$。另有 $\{h^2,x\}=4hx,\ \{4xy,x\}=-4hx$，以及 $\{h^2,y\}=-4hy,\ \{4xy,y\}=4hy$，因此三括号均零。坐标括号矩阵反对称，三条不同的非对角元为 $2x,-2y,h$。它只在原点为零；其余至少有一个非零二阶子式，故复秩二。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 交换于该矩阵的变换必须各自保持它的两个特征线，故稳定子正是 $\operatorname{diag}(a,a^{-1})$，$a\in\mathbb C^\times$。该点 $h=2$，在 $x,y$ 坐标下 $\omega=\tfrac12 dx\wedge dy$（离开该点时系数随 $h$ 变化）。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** $q^2=-2,\ p=-2/q$，所以原像为 $(i\sqrt2,i\sqrt2)$ 与 $(-i\sqrt2,-i\sqrt2)$。目标矩阵是 $\begin{pmatrix}1&1\\-1&-1\end{pmatrix}$，核是 $\mathbb C(1,-1)$，像也是这条线。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 计算得 $\{-qp,q^2/2\}=q^2$，$\{-qp,-p^2/2\}=p^2$，$\{q^2/2,-p^2/2\}=-qp$，分别等于 $2x,-2y,h$。在 $q\ne0$ 时，
+$$
+\frac{d(-qp)\wedge d(q^2/2)}{q^2}
+=\frac{(-p\,dq-q\,dp)\wedge q\,dq}{q^2}=dq\wedge dp.
+$$
+在 $p\ne0$ 时改用 $-dh\wedge dy/(2y)$ 也给同一结果，故覆盖的无分支部分确实是局部辛同构。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** $2h\,dh+4y\,dx+4x\,dy=0$。当 $x,y\ne0$，和 $dh$ 作外积即得 $dh\wedge dx/x=-dh\wedge dy/y$。当 $h\ne0$，把 $dh=-2(y\,dx+x\,dy)/h$ 分别代入前两图，均得 $dx\wedge dy/h$。锥尖的三个坐标全零，且 $dC=0$，既没有这些图的非零分母，也不能把水平面在该点视作光滑二维叶。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 由矩阵的第一列，$L=\mathbb C(1,-1)$。根据 (33.2)，$z=-1,\lambda=y=1$。由 (33.3)，$w=-1,\mu=-1$，并与该图公式给出的 $\mu=x$ 一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** $dw=-z^{-2}dz$，所以 $\mu=-z^2\lambda$，且 $d\mu=-z^2d\lambda-2z\lambda\,dz$。因此 $dw\wedge d\mu=dz\wedge d\lambda$。零截面的法向是原纤维方向，其过渡规则就是余切线丛的规则。余切丛的亚纯截面 $dz$ 在有限图无零无极，在无穷远图有二阶极点，所以次数为 $-2$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 对 (33.2) 求导，在 $\lambda=0$ 时，$z$ 方向的微分为零，纤维方向的非零像是 $(-2z,-z^2,1)$，所以 $d\pi$ 的复秩为一。源的 Poisson 双向量为 $\partial_z\wedge\partial_\lambda$，由于其中一个方向被杀掉，推到目标得到零，恰等于锥尖的零 Poisson 张量。映射保持括号不要求其微分在每点可逆。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 矩阵可写为 $\tfrac12(-p,q)^{\mathsf T}(q,p)$，所以 $L=\mathbb C(-p,q)$。当 $p\ne0$ 时 $z=-q/p,\lambda=y=-p^2/2$，且
+$$
+d(-q/p)\wedge d(-p^2/2)=(-dq/p+q\,dp/p^2)\wedge(-p\,dp)=dq\wedge dp.
+$$
+沿 $q=0$ 趋零时，入射线始终为 $\mathbb C(1,0)$；沿 $p=0$ 则为 $\mathbb C(0,1)$。得到不同的极限，故即便允许任取例外曲线上的一个点，也没有连续延拓。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 将 $[-2st:-t^2:s^2]$ 代入，$4s^2t^2-4s^2t^2=0$。反过来若 $y\ne0$，归一成 $y=1$ 后令 $s=1,\ t=-h/2$，关系强制 $x=-t^2$；若 $y=0$，则 $h=0$ 且 $x\ne0$，对应 $s=0,t=1$。因此像恰是该圆锥曲线。对任一非零幂零矩阵 $A_0$，$(\varepsilon A_0,\operatorname{im}A_0)$ 在 $\varepsilon\to0$ 时趋向 $(0,\operatorname{im}A_0)$，方向保存在线坐标中。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 取 $q=2e_1$，$p=(3/2)e_1+(\sqrt{11}/2)e_2$，于是 $q\cdot p=3$，$|p|^2=(9+11)/4=5$。所以 $K=4\cdot2\cdot(5/2)-9=11$，也等于这两个向量只在第一、二坐标形成的面积平方。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 取 $(q,p)=(e_1,e_2)$ 与 $(q',p')=(e_1,-e_2)$，Gram 矩阵都为单位矩阵。若平面旋转固定第一矢量 $e_1$，它就是恒等，不能反转第二矢量。要记录有向面积 $\det(q,p)$ 的符号；在满秩情形，Gram 已给定其绝对值。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 各梯度依次为 $(q,0),(p,q),(0,p)$。代入典范式得 $\{a,b\}=|q|^2=2a$、$\{b,c\}=|p|^2=2c$、$\{a,c\}=q\cdot p=b$。于是 $\{-b,a\}=2a$、$\{-b,-c\}=2c=-2f$、$\{a,-c\}=-b=h$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 有 $\{K,a\}=4a(-b)-2b(-2a)=0$，$\{K,b\}=4(2ac-2ac)=0$，$\{K,c\}=4bc-2b(2c)=0$。若 $K>0$，$a=0$ 将逼 $b=0$ 且 $K=0$，故 $a>0$。给任意 $a>0,b\in\mathbb R$，取 $c=(\ell^2+b^2)/(4a)>0$ 即得唯一点，参数化和逆投影均光滑。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 此时 $b=0$。按 $(a,b,c)$ 的顺序，矩阵的非零项只有 $(2,3)$ 元 $2c$ 和 $(3,2)$ 元 $-2c$，秩为二；$dK=4c\,da$。水平面的切平面由 $db,dc$ 对应的方向张成，正是括号的像。退化的只是用 $|q|$ 除量的径向坐标，而不是辛叶。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** $a=2,b=-2,c=\tfrac12(1+9/4)=13/8$，故 $4ac-b^2=13-4=9$。取 $U=0$ 时 $\dot r=k=-1$，$\dot k=\ell^2/r^3=9/8$。虽然原自由轨道是直线，半径的二阶导数并不必为零。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 因 $\ell=0$，有 $c=k^2/2$，所以 $v=|k|$，$w=-rk/|k|$。在 $k>0$ 的分支，$(v,w)=(k,-r)$，括号为 $\{k,-r\}=1$；在 $k<0$ 处，$(v,w)=(-k,r)$，括号同为一。$k=0$ 不在 $v>0$ 的这一张图内。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 自由流使 $s(t)=1-2t$、$\xi(t)=-2$，在 $t=1/2$ 到中心。此刻 $(a,b,c)=(0,0,2)$，不在锥尖。其半径 $r=|1-2t|$ 在经过时呈 V 形，但连续的 $s(t)$ 和 Gram 三元组都光滑。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 有效势 $W(r)=\omega^2r^2/2+\ell^2/(2r^2)$，$W'(r)=\omega^2r-\ell^2/r^3$。驻点 $r_0^2=\ell/\omega$ 是唯一的，$W(r_0)=\omega\ell$，且 $W''(r_0)=\omega^2+3\ell^2/r_0^4=4\omega^2$。因此线性化小振动频率为 $2\omega$，与 (35.3) 给出的频率相同；在正的平衡半径附近，$a=r^2/2$ 与 $r$ 是光滑等价的坐标。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 有效势导数为 $4\gamma r^3-\ell^2/r^3$，故唯一驻点 $r_0=(\ell^2/(4\gamma))^{1/6}$。二阶导数为 $12\gamma r^2+3\ell^2/r^4$，对所有 $r>0$ 严格正；在驻点还可用 $\ell^2=4\gamma r_0^6$ 化为 $24\gamma r_0^2$。该点为严格极小，对小的径向扰动存在恢复式二阶势。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 初始 Gram 矩阵为 $\operatorname{diag}(1,4)$，双向量 $2e_1\wedge e_2$。$T$ 行列式为一，故 $q'=2e_1+2e_2$、$p'=e_1+2e_2$，得到
+
+$$
+g(Q')=\begin{pmatrix}8&6\\6&5\end{pmatrix},\qquad
+L(Q')=(4-2)e_1\wedge e_2=2e_1\wedge e_2.
+$$
+
+新 Gram 矩阵的行列式仍为四但矩阵本身改变，说明右变换只保持后一商的完整数据，而保持前一商的 Casimir。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 把 $L_{ij}=q_i p_j-q_jp_i$ 代入典范括号，先对 $q$ 求导再与另一函数的 $p$ 导数点乘，并减去反过来的项。第一对的结果是 $p_1q_3-q_1p_3=-L_{13}$；第二对为 $-p_2 q_3+q_2p_3=L_{23}$；第三对的两份内积分别为 $-p_1q_2$ 与 $-q_1p_2$，相减为 $q_1p_2-q_2p_1=L_{12}$。因此三个结果分别为 $-L_{13},L_{23},L_{12}$。而 $\{a,L_{12}\}=q\cdot(\partial_p L_{12})=-q_1q_2+q_2q_1=0$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 写 $\delta q=\alpha e_1+\lambda e_2+x$、$\delta p=\mu e_1+\beta e_2+y$，$x,y\perp\operatorname{span}(e_1,e_2)$。Gram 的变化为对角 $2\alpha,2\beta$ 与非对角 $\lambda+\mu$，故 $\ker dg$ 由 $\alpha=\beta=0,\lambda+\mu=0$ 描述，$x,y$ 任意。双向量变化为 $(\alpha+\beta)e_1\wedge e_2+x\wedge e_2+e_1\wedge y$，故 $\ker dL$ 由 $\alpha+\beta=0,x=y=0$ 描述，$\lambda,\mu$ 任意。交集剩 $\alpha=\beta=0,x=y=0,\mu=-\lambda$，即单个平面内旋转方向。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** $U$ 为八维开集；Gram 目标是三维正定锥，简单双向量目标的维数 $2n-3=5$，固定非零长度辛叶的维数四。Gram 的正 Casimir 叶只有二维，而四维有向二平面叶为四维光滑流形；由局部同调（或流形维数不变性），它们不能同胚。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 两者双向量都为零。右作用只在原两列的线性张成空间内重新组合，因此第一对的任何右轨道点的列空间都为 $\mathbb R e_1$；第二对的列空间为 $\mathbb R e_2$，没有同一右轨道。秩一处不能再把固定 $L=0$ 的整个纤维认作单个自由轨道，且秩、切空间维数均与正则开集不同，不能直接套用 (36.2)。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** $\alpha=2,\beta=1/2$，$\ell=\sqrt{8-1}=\sqrt7$，$\gamma=\sqrt7/2$。定 Gram 水平的标架表达中，限制辛形式仅依赖 $\alpha\gamma=\ell$；因此不同正定 Gram 矩阵但相同的 $\ell$，经标架识别并取同一个有向平面商后均给 $\Omega_\ell$，而不必具有相同的原始 $q,p$。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 两变化都水平。第一组代入 (37.2) 得 $\ell(e_3\cdot e_3)=\ell$。对应复水平切向量分别为 $e_3/\sqrt2,ie_3/\sqrt2$，Hermite 内积是 $i/2$，Fubini–Study 形式的值 $2\operatorname{Im}(i/2)=1$，乘 $\ell$ 得同一结果。若第二变化为 $ie_4/\sqrt2$，两轴内积为零，两形式都给零。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 设 $H=G^{1/2}$ 为正定平方根。$T^{\mathsf T}GT=G$ 等价于 $(HTH^{-1})^{\mathsf T}(HTH^{-1})=I_2$。共轭不变行列式，所以同时要求 $\det T=1$ 正好使 $HTH^{-1}\in SO(2)$。反向构造 $T=H^{-1}RH$ 对任意 $R\in SO(2)$ 都满足两个条件。若 $G$ 退化，$H$ 不可逆，不能作此共轭；在秩一 Gram 水平上的轨道及稳定子可能非紧，不能直接应用该圆周约化。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** $n=4$ 时复维 $d=2$，辛体积为 $2(6\pi)^2/2!=36\pi^2$；$n=5$ 时复维 $d=3$，辛体积为 $2(6\pi)^3/3!=72\pi^3$。按 (37.3)，缩放角动量长度使辛形式乘长度比例，故辛体积按 $\ell^d$ 缩放。Euclidean 度量诱导的 $2d$ 维体积在 $\Lambda^2$ 中缩放双向量时却按 $\ell^{2d}$ 缩放，所以两种量不是同一几何定义。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 在固定三维子空间中，用其定向叉乘把有向二平面识别为单位法向的二球面。其切向变化仍是 (37.2) 中 $x=sN,y=tN$ 的二维部分，限制形式为 $\ell$ 倍球面积且处处非退化，故这是辛嵌入的二球面，辛面积 $4\pi\ell$。将该三维空间复化得 $\mathbb{CP}^2$ 线性子空间，其中二次曲面的限制为光滑二次曲线（圆锥曲线）；其直线交数为二，Fubini–Study 面积为 $4\pi$，乘 $\ell$ 得同一值。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 对 $d_0 f=(zf_y,-zf_x,0)$，有 $z[(zf_y)_x+(-zf_x)_y]=z^2(f_{yx}-f_{xy})=0$，另外两项也零，所以 $d_1d_0=0$。对 $d_1(a,b,c)$ 的后两项，$d_2$ 给 $z[(zc_y)_x+(-zc_x)_y]=0$，故 $d_2d_1=0$。最后 $d_0 f=0$ 恰要求 $zf_x=zf_y=0$，多项式整环中 $z$ 不是零因子，遂 $f$ 只依赖 $z$，零阶上同调就是 $\mathbb R[z]$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 对 $(x,0,z)$，第一分量的微分 $z(1+0)-z=0$，后两项亦零，所以为余循环。其读数 $\gamma=c/z=1$，而每个 $d_0 f$ 的第三分量恒为零，因此此类非零。对 $(z,0,0)$，散度和第三分量全零，所以也是余循环；但它等于 $d_0 y=(z,0,0)$，故是余边界，上同调类为零。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** $d_2$ 不依赖第一项，故 $(x^2,0,0)$ 是余循环。原势 $F=0$，减去 $d_1(0,0,-x^2)$ 后得到 $(0,0,-2xz)$，其规范势为 $\widetilde F=zx^2$。在 (38.3) 中第一层 $A=0$、第二层 $B=x^2$ 非常数读数非零，故不能作为二次余边界消去。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** $q_x+r_y=0+0=0$，确是余循环。可取 $F=z^2(y+x^2)$，因为 $F_y=z^2$、$-F_x=-2z^2x$。此势全含 $z^2$，由 (38.3) 类为零。显式地取 $a=xy+x^3/3,b=0,c=z(y+x^2)$，则 $c=z(a_x+b_y)$，代入 $d_1$ 得 $(0,z^2,-2z^2x)$，也直接给出余边界。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 齐次二次多项式空间维数 $\binom42=6$，四个链群维数依次为 $6,18,18,6$。(38.5) 给四个上同调维数 $1,5,7,3$。$d_0$ 的核维数为一，所以秩为五；$d_1$ 的核维数为 $5+5=10$，秩八；$d_2$ 的像维数为 $6-3=3$，秩三，因而二次核维数十五、减去 $d_1$ 的八维像后为七，全部一致。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** $\{x,R\}=P R_y+Q R_z$，$\{y,-Q\}=P Q_x-R Q_z$，$\{z,P\}=-Q P_x-R P_y$。三项相加就是 (39.1)。任意由光滑双向量诱导的双导子，其 Jacobiator 为交错三导子，所以在三个坐标生成的切空间上，由唯一的三坐标组 $(x,y,z)$ 的值确定整个 Jacobiator；该值为零即全部 Jacobi 恒等式成立。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** $F=x^3/3+zy^2/2$，故 $q=zy$、$r=-x^2$、$p=0$，满足 $q_x+r_y=0$。由 (39.2)，二阶障碍为 $A_x B_y-A_y B_x=x^2 y$。这是不含 $z$ 的非零多项式，而二阶补项的线性 Jacobiator 总为 $z(q_{2,x}+r_{2,y})$，不可能与它相消。因此不存在该规范一阶代表的形式多项式延拓，甚至二阶方程就无解。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** $A=x^3/3$、$B=x^2/2$ 都不是常数，所以作为 (38.3) 的两个独立读数均非零。它们只依赖 $x$，Jacobian 为零。$F_y=0,F_x=x^2+zx$，故精确括号为 $\{x,y\}=z,\{x,z\}=0,\{y,z\}=-\varepsilon(x^2+zx)$，其余由反对称和导子规则确定。由 (39.1) 或 (39.2) 直接得 Jacobiator 为零，无须添加任何高阶补项。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 有 $A_y=y^3,A_x=x^3$，故 $\pi_\varepsilon=z\partial_x\wedge\partial_y+\varepsilon y^3\partial_x\wedge\partial_z-\varepsilon x^3\partial_y\wedge\partial_z$。一个 Casimir 为 $C=z^2/2-\varepsilon(x^4+y^4)/4$；其梯度为 $(-\varepsilon x^3,-\varepsilon y^3,z)$，直接代入括号可验证。非零实 $\varepsilon$ 时秩零集合恰由 $z=x^3=y^3=0$ 给出，只有原点；原线性括号的秩零集合为整张平面。任何局部 Poisson 微分同胚必须保持秩零集合，不可能把附近一个单点变成平面开片，故不能局部线性化。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 按第 20 章的坐标改动公式，形式参数变换 $x_i'=x_i-\varepsilon D_i(x)$ 将首阶改变量减去 $d_1D$，还原为 $\beta$。它对 $\varepsilon=0$ 为恒等，故存在逐阶形式逆，且换坐标保持 Jacobi 恒等式。若存在以 $\beta'$ 为首阶的形式多项式 Poisson 家族，改坐标后就得到以规范代表 $\beta$ 为首阶的家族。若其二阶障碍 $A_xB_y-A_yB_x$ 为非零，式 (39.3) 告诉我们后一家族不可能存在，矛盾。所以换同类首阶代表无法躲过该障碍。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** $s=|x|^2$ 在旋转下不变，而 $g\cdot\ell_a=\ell_{ga}$，故 $c(ga)=s^j\ell_{ga}=g\cdot c(a)$，确为等变。由 (40.3)，$(dc)(a,b)=c(a\times b)=s^j\ell_{a\times b}$。取 $a=e_1,b=e_2$ 得 $s^j x_3$，非零多项式，故 $c$ 不为余循环。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** 若 $f(s)\nu=db$，由于 $f(s)\nu$ 不变，旋转平均给 $f(s)\nu=\mathcal Pdb=d\mathcal P b$。但 $\mathcal P b$ 是不变二次余链，而不变复形的 $d_2=0$（因为其 $d_1$ 已满射且 $d^2=0$），于是 $f(s)\nu=0$，即 $f$ 在半线上恒零（多项式情形即零多项式）。全复形中的 $d_2$ 可以非零，但其像和不变余链的交仅为零，这正是平均投影保持微分所保证的。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 由 (40.5)，$m=0,2$ 时零阶和三阶各秩一，中间阶为零；$m=1,3$ 四阶全部秩零。两种情形上同调交错和都为零。齐次系数空间的维数为 $d_m=\binom{m+2}2$，原余链四阶的秩为 $d_m,3d_m,3d_m,d_m$，交错和也是 $d_m(1-3+3-1)=0$，核对一致。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** $g\cdot c(g^{-1}a)=\ell_{gB^{\mathsf T}g^{-1}a}$，所以平均对应矩阵是各旋转共轭 $B^{\mathsf T}$ 的积分。该矩阵与所有旋转交换；因任一轴的稳定子群只共同固定该轴，一个交换矩阵必保持每个一维方向，进而为标量恒等矩阵。迹在共轭下不变，求迹确定该标量为 $\operatorname{tr}B/3$。所以平均确为题目中的余链。若 $B=I$，平均保留原余链 $c(a)=\ell_a$ 而非零；它却不是余循环，因而这并不与 $H^1_\pi=0$ 矛盾。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** $F(s)=e^{-s}$，是闭半线上的光滑非零函数。三次多向量必为余循环（最高次数三），此处系数旋转不变，由 (40.4) 得 $F(s)\nu$ 上同调非零。若 $F(s)=s^2=(x_1^2+x_2^2+x_3^2)^2$，系数齐次次数四，而多向量次数三即上同调次数三。两种分次必须分开，不能把系数次数四误作四阶 Poisson 上同调。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 稳定 $x\ne0$ 的轴旋转迫使 $B(x)$ 平行于 $x$。在第一轴上 $B(re_1)=\varphi(r)e_1$，旋转将 $r$ 变为 $-r$ 说明 $\varphi$ 为奇多项式，故 $\varphi=r f(r^2)$，其中 $f$ 是多项式。通过旋转推广到任意 $x\ne0$，并由多项式连续性推广至零点，得到 $B(x)=f(s)x$。其对应括号为 $f(s)\pi_0$，因为 $s$ 在线性括号下为 Casimir，Jacobiator 只是原 Jacobiator 乘 $f^2$，故恒为零。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** 到标准线性括号的坐标是 $y=x/(2+s)$，原点导数 $I/2$；到自身线性部分 $2\pi_0$ 的坐标为 $z=2x/(2+s)$，原点导数 $I$。二者均因 $s$ 为 Casimir 有 $\{y_i,y_j\}=\sum\epsilon_{ijk}y_k$、$\{z_i,z_j\}=2\sum\epsilon_{ijk}z_k$，验证目标一致。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** $f(r^2)=r^2$，正叶面积为 $4\pi/r$，所以 $\rho(r)=1/r$ 是从 $(0,\infty)$ 到自身的光滑递减微分同胚。径向公式给 $T(x)=x/|x|^2$，它是到标准线性非零空间的 Poisson 同构，而 $|T(x)|=1/|x|$ 在 $x\to0$ 时趋无穷，不可能以有限点连续延拓。实际上 $\pi_f$ 在原点的一次项为零，标准 $\pi_0$ 的一次项非零；若要求通过原点的局部 Poisson 微分同胚，它也必须保持零点的线性近似，因此不可能存在其他这样的延拓。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 辛面积匹配为 $r/3=\rho(r)/2$，所以 $\rho(r)=2r/3$。$f<0,\widetilde f>0$，需要 $\sigma=-1$，给 $y=-2x/3$。原括号 $\{x_i,x_j\}=-3\sum\epsilon_{ijk}x_k$，因此 $\{y_i,y_j\}=(-2/3)^2(-3)\sum\epsilon_{ijk}x_k=2\sum\epsilon_{ijk}y_k$，正是目标括号。若不取负号，则目标系数变为负二，未达到指定同构。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** $A_f(r)=r/(1+r^4)$，导数 $(1-3r^4)/(1+r^4)^2$。唯一临界半径 $r_*=3^{-1/4}$，此处极大值 $r_* /(1+1/3)=3^{3/4}/4$。两个最大正半径单调开区间为 $(0,r_*)$ 和 $(r_*,\infty)$，在二者上 $A_f$ 都是到 $(0,3^{3/4}/4)$ 的区间微分同胚，径向变换可取 $T(x)=x/(1+|x|^4)$。在临界半径处 $A_f'$ 为零，不可能继续作为光滑区间微分同胚跨过去；由必要条件 (41.6)，任何 Poisson 同构到线性环带的诱导半径映射都必须等于 $A_f$，所以不仅是本构造失败，还排除了任意其他形状的同构。
+
+</div>

@@ -79,6 +79,36 @@
       "title": "第十三章　偶通道如何修正阈值，整条线又怎样合账"
     },
     {
+      "id": "reflection-phase-and-wavepacket-time-centroids",
+      "file": "14_reflection_phase_and_wavepacket_time_centroids.md",
+      "title": "第十四章　反射相位随能量转得快，波包的时间读数会差多少"
+    },
+    {
+      "id": "halfline-dwell-time-and-wronskian-bounds",
+      "file": "15_halfline_dwell_time_and_wronskian_bounds.md",
+      "title": "第十五章　延迟是负的，是否意味着波在势区待了负时间"
+    },
+    {
+      "id": "finite-periodic-cells-and-exact-transmission",
+      "file": "16_finite_periodic_cells_and_exact_transmission.md",
+      "title": "第十六章　把一个散射胞元重复许多次，透射一定越来越弱吗"
+    },
+    {
+      "id": "periodic-point-comb-and-bloch-band-edges",
+      "file": "17_periodic_point_comb_and_bloch_band_edges.md",
+      "title": "第十七章　点阵不再有尽头，同一个半迹怎样画出允许能带"
+    },
+    {
+      "id": "periodic-point-operator-selfadjoint-spectrum-and-green-gaps",
+      "file": "18_periodic_point_operator_selfadjoint_spectrum_and_green_gaps.md",
+      "title": "第十八章　周期点作用的自伴算子、Bloch 截断与谱隙 Green 核"
+    },
+    {
+      "id": "periodic-point-bands-monotone-dispersion-and-integrated-density",
+      "file": "19_periodic_point_bands_monotone_dispersion_and_integrated_density.md",
+      "title": "第十九章　周期点晶格的单调谱带与积分态密度"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -119,6 +119,36 @@
       "title": "第二十一章　对数凸的圆环域，边界为什么不能再填"
     },
     {
+      "id": "bochner-martinelli-boundary-formula",
+      "file": "22_bochner_martinelli_boundary_formula.md",
+      "title": "第二十二章　Bochner–Martinelli 边界公式与复维数的差别"
+    },
+    {
+      "id": "poisson-szego-kernel-and-invariant-boundary-means",
+      "file": "23_poisson_szego_kernel_and_invariant_boundary_means.md",
+      "title": "第二十三章　把球心的均匀平均搬到任意一点"
+    },
+    {
+      "id": "weighted-dbar-basic-identity-and-hormander-solvability",
+      "file": "24_weighted_dbar_basic_identity_and_hormander_solvability.md",
+      "title": "第二十四章　正的权重曲率怎样变成一个可控制的非齐次解"
+    },
+    {
+      "id": "gaussian-fock-kernel-and-canonical-dbar-solution",
+      "file": "25_gaussian_fock_kernel_and_canonical_dbar_solution.md",
+      "title": "第二十五章　在 Gaussian 权下，最小解可以精确到哪一项"
+    },
+    {
+      "id": "global-smooth-dbar-and-additive-cousin-gluing",
+      "file": "26_global_smooth_dbar_and_additive_cousin_gluing.md",
+      "title": "第二十六章　局部函数在重叠处有差，怎样补成全空间的解"
+    },
+    {
+      "id": "radial-transport-and-multiplicative-cousin-gluing",
+      "file": "27_radial_transport_and_multiplicative_cousin_gluing.md",
+      "title": "第二十七章　过渡函数不能直接取对数，怎样拼出全纯的非零截面"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

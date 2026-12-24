@@ -1116,3 +1116,441 @@ $$
 此时中心为 $ab=0.81$、半宽为 $\sqrt{0.19^2}=0.19$，正定区间是 $(0.62,1)$。填零不正定，可以填 $0.81$，也可以填如 $0.75$ 的其他区间内部值。所有这些不同的正定矩阵给出一模一样的两种可见二元边际；求解精度提高也无法凭空获得第三成对相关的资料。
 
 </div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+若 $W_{12}=w$，对偶目标为 $\log(1-w^2)$，故选择区间 $[s-\lambda,s+\lambda]$ 中最靠近零的点。它等于 $\operatorname{sign}(s)(|s|-\lambda)_+$，因 $|s|\le1$ 且 $\lambda>0$，其绝对值严格小于一（$x_+=\max(x,0)$）。逆矩阵的非对角项为 $-w/(1-w^2)$，非零时符号与 $s$ 相反。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+此时 $s=1$，上一题给 $w=3/4$，所以 $\widehat\Theta$ 的对角为 $16/7$、非对角为 $-12/7$。若 $\lambda=0$，可令 $\Theta$ 在零空间方向 $(1,-1)$ 上的本征值趋于无穷、另一方向固定为一。$\operatorname{tr}(S\Theta)$ 不变但 $-\log\det\Theta\to-\infty$，因此不存在有限最优解。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+$S$ 的二阶顺序主子式为 $0.75$，行列式为 $0.4896$；$W$ 的对应值为 $0.84$ 和 $0.6992$。两者首个顺序主子式都是一，故均正定。逆矩阵的非对角符号依次来自余子式 $0.08(0.4)-0.4<0$、$0.4(0.4)-0.08>0$、$0.4(0.08)-0.4<0$，对应 $12,13,23$。恰有 $W-S$ 在这些位置分别是 $-0.1,+0.1,-0.1$，故满足 (24.3)，是最优对偶。阈值图是三点路径，精度图是三角形，两图都只有一个连通分量，边集却不同。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+取 $\Theta$ 为对角矩阵，除第 $i$ 个对角为 $r$ 外其他均为一。所有非对角惩罚为零，迹中 $S_{ii}r=0$，故目标等于常数减 $\log r$，当 $r\to\infty$ 时无下界。如果还惩罚对角线，沿这条路径会额外增加 $\lambda r$，这个无下界论证就不成立。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+阈值图在严格不等式下没有边，故全为单点块。此时 $\widehat W=\operatorname{diag}(S)$，精度对角元为 $1/S_{ii}$，其余为零。等号 $|S_{ij}|=\lambda$ 只意味着跨块的次梯度达到端点，仍满足零条目的条件，而不会迫使非零。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+$\lambda=0.02$，故 $e=2(2)(0.02)=0.08$。真边绝对值严格大于 $2e=0.16$ 时必恢复，且符号正确。阈值后 $\|T-\Omega\|_{\mathrm{op}}\le2(3)(0.08)=0.48$，小于假定的最小特征值下界 $0.6$，所以 $T$ 必正定。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+约束给第 $j$ 项 $c_j$ 位于 $[1-\lambda,1+\lambda]$，其余项均可取零。因此 $\lambda<1$ 时解是 $(1-\lambda)e_j$，且零的其余分量使总绝对和最小。若 $\lambda\ge1$，零向量可行并使目标等于零，是唯一目标为零的点。即使 $S$ 本来可逆，受惩罚的反解也不等于直接求逆。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+恰好等于 $e$ 时删除，才能由 $|\Omega_{ij}|=0$ 推出不留假边。若真值为 $0.09$、估计为 $0.04$，差恰为 $e$，会被删除；若真值为 $0.11$，估计至少是 $0.06>e$，必保留且符号为正。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+对称化选非对角的 $2$，所得特征值为 $3,-1$，不是正定。这证明「取较小绝对值再镜像」本身不保证正定；它没有证明给定的 $C$ 真是某份数据的 CLIME 最优解，也没有违反正文带误差条件的正定性保证。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+$x=\log(4n^6)=O(\log n)$，故 $\delta=O(\sqrt{(\log n)/n})$，而 $e=2M^2\delta$ 仍是同阶。在显式概率至少 $1-n^{-2}$ 的事件上，谱误差为 $O(n^{-3/10}\sqrt{\log n})\to0$。若总体精度最小特征值由某个正常数统一下界，这个误差迟早小于该常数，所以阈值估计正定的概率趋一。
+
+</div>
+
+
+## 第二十六章
+
+[返回本章](26_weak_pca_direction_and_local_gap.md)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$R=2\lambda(Z_1^2+Z_2^2)^{1/2}$，故 $t\ge0$ 时 $\Pr(R\le t)=1-\exp[-t^2/(8\lambda^2)]$，期望为 $2\lambda\sqrt{\pi/2}=\lambda\sqrt{2\pi}$。标准二维高斯用极坐标写，角度均匀且与半径独立，故双角和无向轴都与间隔极限独立。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+更接近第一轴当且仅当 $|\cos\widehat\theta_N|>|\sin\widehat\theta_N|$，也就是 $\cos2\widehat\theta_N>0$。极限的分母正，故概率趋于 $\Pr(D>0)=\Phi(\kappa/(2\lambda))$；当 $\kappa=2\lambda$ 为 $\Phi(1)$。正概率的错误不会因增加样本而自动消失，因为真实间隔同时缩小。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+由样本协方差一致趋于 $\lambda I_2$，$\widehat\lambda\to_p\lambda$。极限是 $R^2/(4\lambda^2)=(Z_1+\kappa/(2\lambda))^2+Z_2^2$，自由度二、非中心参数 $\kappa^2/(4\lambda^2)$，$\kappa=0$ 时为中心卡方。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+下界为 $(1-\sqrt{1-e^{-1}})/2$。两个真投影 $P_1,P_2$ 的 Frobenius 距离为 $\sqrt2$。若估计距正确投影不到 $1/2$，由三角不等式，它距另一个至少 $\sqrt2-1/2>1/2$，选最近投影必定正确。这个事件在两个模型的概率若均趋一，就与等权下界冲突。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+两对角差为 $\delta_N+O_p(N^{-1/2})=\delta_N(1+o_p(1))$，而 $\sqrt N S_{12}\Rightarrow N(0,\lambda^2)$。因此双角的余弦趋一，靠近零的角度记法成立，而且 $\widehat\theta_N=S_{12}/(S_{11}-S_{22})+o_p((\sqrt N\delta_N)^{-1})$，由小角下 $\tan(2\theta)\sim2\theta$ 可知。乘 $\sqrt N\delta_N$ 后趋于 $N(0,\lambda^2)$。不是只要间隔缩小就必失去一致性，关键是它是否比采样误差大。
+
+</div>
+
+## 第二十七章
+
+[返回本章](27_gaussian_spectral_cluster_splitting_test.md)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+跨块分母 $2-1=1$，$K$ 两坐标独立、方差 $2\cdot1=2$。整个投影一阶项包含同一块的上下复制，故平方范数极限为 $2\|K\|^2\overset d=4\chi_2^2$。簇中心方差为 $2\lambda^2/r=4$，迹零对称二阶块维数 $2(2+1)/2-1=2$，即裂分检验自由度。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+$A_{11}=0$，两根的一阶变化都为零。外部间隔为二，故 $K=(3/2,0)$，投影的一阶变化在位置 $(3,1),(1,3)$ 为 $3/2$，其余为零。横跨到较低方向的扰动首先转动整个平面，但两条平面内的强度各自到二阶才受到影响。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+自由度为 $3\cdot4/2-1=5$。$A_{11}$ 已迹零，范数平方 $2a^2$，故非中心参数 $a^2/\lambda^2$。加上任何共同强度漂移，就是给块加常数单位阵，迹零投影将它完全删去，不会改变非中心参数。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+任一对称二乘二块 $H$ 的两个根中心是 $(H_{11}+H_{22})/2$，间隔是 $\sqrt{(H_{11}-H_{22})^2+4H_{12}^2}$。在极限块中两对角噪声独立同方差，所以其和与差协方差零，因是联合高斯而独立；非对角噪声与两者均独立。确定的 $A_{11}$ 各项只改均值，不改这个独立性。中心与间隔于是分别为独立坐标的函数。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+样本协方差依概率趋于固定的真实协方差，故各有序根也一致。前 $r$ 根不同意味着 $\sum_{i\le r}(\widehat\lambda_i-\bar\lambda_N)^2$ 趋于严格正常数，而 $\bar\lambda_N$ 的极限有限且正，所以 $T_N$ 随 $N$ 发散，最终越过任何固定卡方临界值。局部替代的裂分本身同时按 $N^{-1/2}$ 缩小，它的平方和只有 $N^{-1}$ 尺度，统计量才具有非退化极限。两者比较的是不同的参数序列。
+
+</div>
+
+
+## 第二十八章
+
+[返回本章](28_one_factor_identification_and_tetrad_constraints.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** $\ell_1^2=6\cdot8/12=4$，取 $\ell_1=2$ 后 $\ell_2=3,\ell_3=4$。交叉乘积 $3\cdot4=12$ 也对得上，三项误差分别是 $5-4=1,10-9=1,17-16=1$。全为正，故可以用一个因子加三项互不相关的误差精确实现。因子的总体符号改反也给同一协方差。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** $c_{12}\ne0$ 使 $\ell_1,\ell_2$ 非零，$c_{23}\ne0$ 又使 $\ell_3$ 非零，因而 $c_{13}=\ell_1\ell_3$ 必非零，矛盾。不管对角线怎样改，都不能修复非对角结构。若前三项形成合法的活跃三角形，另一个孤点 $i$ 与第一项交叉协方差为零，故 $0=c_{1i}=\ell_1\ell_i$ 迫使 $\ell_i=0$，其方差全部归入专属误差。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** 对任何向量 $x$，非对角交叉项绝对值至多 $\sum_{i<j}|c_{ij}|(x_i^2+x_j^2)=(2/5)\sum_i x_i^2$，故 $x^\top\Sigma x\ge(3/5)\|x\|^2$，正定。但 $c_{12}c_{13}/c_{23}=-1/5<0$，不能成为实载荷的平方。三项没有任何四个相异索引可用，不能指望靠积差找出这个不相容；三角形符号本来就是单独的条件。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 写 $\ell_1=u>0$，由交叉项必得 $\ell_2=-1/(2u)$。两误差方差分别为 $1-u^2$ 与 $1-1/(4u^2)$，均非负当且仅当 $u\in[1/2,1]$。区间上每个 $u$ 都给一个合法分解，正负的相对方向已知，但幅度非唯一，不是改一下整体符号能解决的问题。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 后三项子块不变且正定，Schur 补为 $v-(3/5)^2\cdot3/(3/2)=v-18/25$，故正定当且仅当 $v>18/25$。非对角锚点不变，仍只能取 $\ell_1=6/5$ 或整体变号。后三项的误差方差各为 $3/4$，而第一项需要 $v-36/25\ge0$，故合法因子分解要求 $v\ge36/25$。这里 $18/25<v<36/25$ 的区间中正定性和全部积差都通过，却不能得到非负的第一项专属误差。
+
+</div>
+
+## 第二十九章
+
+[返回本章](29_tetrad_covariance_wald_and_local_alternatives.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解 29.1。** 非锚项只剩 $24,34$。按式 (29.1) 去掉公共非零因子，
+$$
+g_{24}=c_{24}-c_{14}c_{23}/c_{13},\qquad
+g_{34}=c_{34}-c_{14}c_{23}/c_{12}.
+$$
+预测值为 $.3\cdot .2/.5=.12$ 和 $.3\cdot .2/.4=.15$。一般共 $p(p-3)/2$ 项，$p=5$ 有五项，$p=6$ 有九项。每项单独读取一个非锚坐标，故不存在因选择过多相同关系而人为凑大的自由度。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解 29.2。** 方差为 $\Sigma_{11}\Sigma_{22}+\Sigma_{12}^2$，交叉协方差为 $\Sigma_{11}\Sigma_{23}+\Sigma_{13}\Sigma_{12}$。独立且标准化时所有交叉项为零，第一方差为一；两个估计共享第一项观测这一事实，在这个特殊总体下没有留下极限协方差。因联合极限正态，零协方差还给这两个极限量独立，但不等于任意有限 $n$ 的两个样本协方差已独立。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解 29.3。** 以边 $(12,13,14,23,24,34)$ 排列，两个残差的梯度在全相等点为 $a=(0,1,-1,-1,1,0)$、$b=(1,0,-1,-1,0,1)$。记关联矩阵 $B$ 的每列在相应的两个端点放一。由式 (29.2)，相同边、共享一端的不同边、互不相交的边的协方差分别是 $1+\rho^2,\rho+\rho^2,2\rho^2$。因此
+$$
+\Omega=(1-\rho)^2I+(\rho-\rho^2)B^\top B+2\rho^2\mathbf1\mathbf1^\top .
+$$
+$a,b$ 的每个端点权重和、总权重和均为零，后两项无贡献。所以所求矩阵是 $(1-\rho)^2\begin{pmatrix}4&2\\2&4\end{pmatrix}$，$\rho=1/4$ 时为 $\begin{pmatrix}9/4&9/8\\9/8&9/4\end{pmatrix}$。两个积差明显不独立。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解 29.4。** 只有非锚项 $c_{24}$ 被改变，故极限均值漂移为 $(\delta,0)$。上一题的 $V$ 有逆矩阵第一对角元 $16/27$，所以 $\Lambda=16\delta^2/27$。若只改第一项方差，非对角向量 $\delta$ 为零；采样协方差的极限仍为基准 $V_0$，故 $\Lambda=0$。可见不同协方差方向的局部检测能力不一样。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解 29.5。** 锚点远离零且平方根取正时，式 (28.2) 是连续映射；样本协方差一致，故未约束的 $\hat\psi_1\xrightarrow{p}\psi_1>0$，取负概率趋零。若 $\psi_1=0$，正的极限方差给 $\sqrt n\hat\psi_1\Rightarrow N(0,v)$、$v>0$，而零不是极限原子，故 $\Pr(\hat\psi_1<0)\to1/2$。这个结论来自未约束的代入估计；若强制将负值截零，恰有约一半的极限质量会堆到零点，不能再报原来的正态误差条。
+
+</div>
+
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+剩余正交坐标数为 $m=n-q-1=15$，Student 自由度为 $m-1=14$，而 $r^2$ 在零假设下服从 $\operatorname{Beta}(1/2,7)$。截距消耗一维，从夹角变成 Student 统计再消耗一维，不能把自由度取成 $n-q$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+零假设时 $r^2\sim\operatorname{Beta}(1/2,1/2)$，正负等可能，故 $r$ 在 $(-1,1)$ 内有密度 $1/(\pi\sqrt{1-r^2})$，在区间外密度为零。直接积分得 $\mathbb P(|r|>1/2)=(2/\pi)(\arcsin(1)-\arcsin(1/2))=2/3$。两维中的随机方向往往会产生幅度很大的样本夹角余弦，所以这里的样本相关不能按大样本近零的直觉解释。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+控制变量每列平移都只加上截距列的倍数，非零比例换单位则保持同一列空间。因此残差投影 $M$ 不变。若 $X'=aX+b\mathbf1$、$Y'=cY+d\mathbf1$，由 $M\mathbf1=0$，得到 $MX'=aMX,MY'=cMY$。内积分子乘 $ac$，长度乘积乘 $|ac|$，故 $r'=\operatorname{sign}(ac)r$。绝对值不变，一列反向时符号翻转，两列同反向时不变。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+（30.3）的分母严格为正，所以给定 $V$ 后，$T>0$ 当且仅当 $G>-\rho\sqrt V/\sqrt{1-\rho^2}$。因此
+$$
+ \mathbb P(T>0)=\mathbb E\Phi\left(\frac{\rho\sqrt V}{\sqrt{1-\rho^2}}\right).
+$$
+在 $\rho>0$、$V>0$ 时，括号内严格为正，标准正态分布函数严格大于 $1/2$。而 $V>0$ 几乎处处，故取期望也严格大于 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+观测为零时，（30.4）简化为 $F_\rho(0)=\mathbb E\Phi(-\rho\sqrt V/\sqrt{1-\rho^2})$。由 $\Phi(-x)=1-\Phi(x)$，有 $F_{-\rho}(0)=1-F_\rho(0)$。若 $\rho_L$ 满足 $F_{\rho_L}(0)=1-\alpha/2$，则 $F_{-\rho_L}(0)=\alpha/2$。根的唯一性给 $\rho_U=-\rho_L$，所以区间关于零对称。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$m=3$ 时相关平方为 $\operatorname{Beta}(1/2,1)$，故 $H_3(u)=u$（$0\le u\le1$），也即有符号相关均匀于 $[-1,1]$。星形图为森林，四边独立，所求为 $0.8^4=0.4096$。共享同一中心方向不会改变这一结论，因为条件于任意中心方向时，每片叶子仍为独立均匀球面抽样。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+任意两条不同边组成森林，故期望乘积均为零（各自均值为零且独立）。命题 31.3 给出三条的乘积期望为 $1/m^2=1/25$。若它们三个相互独立，乘积期望就应为零；这与 $1/25$ 矛盾，所以只是两两独立而不是共同独立。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+由（31.5），$B_2\sim\operatorname{Beta}(3/2,1/2)$、$B_3\sim\operatorname{Beta}(1,1)$。两者独立，均值分别为 $3/4,1/2$，二阶矩分别为 $5/8,1/3$（利用 Beta 变量的 $\mathbb EB^2=a(a+1)/((a+b)(a+b+1))$）。因此 $\mathbb E\det R=3/8$，$\mathbb E(\det R)^2=5/24$，方差为 $5/24-9/64=13/192$。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+每条平方期望为 $1/m$，三条的乘积期望为 $1/m^2$（31.3），所以
+$$
+ \mathbb E\det R_3=1-3/m+2/m^2=(m-1)(m-2)/m^2.
+$$
+当 $m=2$ 时，三方向必然线性相关，故 Gram 行列式恒为零。这与计算均值为零、且行列式非负也完全一致。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+$p=2$ 时 $\det R=1-r_{12}^2$。任意下尾阈值 $c\in(0,1)$ 所对应的拒绝事件 $\det R<c$ 与 $|r_{12}|>\sqrt{1-c}$ 完全相同。事实上（31.5）正是（30.2）中相关平方的补量分布。若 $p>m$，Gram 矩阵的秩永不超过 $m$，在零假设与替代假设下行列式都恒为零；不存在按行列式大小区分两种情形的原下尾检验。
+
+</div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+$W=\sigma^2 Q$，$Q\sim\chi_\nu^2$，因此 $\mathbb EW^{-1}=\sigma^{-2}/(\nu-2)$ 当且仅当 $\nu>2$。$\nu\le2$ 时逆卡方一阶矩发散。在（32.5）中 $p=1$，分母 $\nu-p-1=\nu-2$，和直接计算完全一致。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+$d=\nu-p+1=7$，故（32.3）给精确区间 $[0.2\chi^2_{7,0.025},0.2\chi^2_{7,0.975}]$。无偏修正因子 $\nu-p-1=5$，无偏点估计为 $5(0.2)=1$，方向必须事先确定而非样本后挑选。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$S=W/15$，$q_u=u^\top I_pu=1$。逆的均值为 $\nu/(\nu-p-1)=15/4$。无偏估计为 $4u^\top W^{-1}u$，其方差由（32.6）为 $2/(\nu-p-3)=2/2=1$。样本逆的期望大于真值一，且无偏校正并未意味着误差一定很小。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+$\nu=p+2\ge p$，故散布几乎必然正定，逆可定义。$d=\nu-p+1=3>2$，方向均值存在，且无偏修正因子 $\nu-p-1=1$。但 $d=3\le4$，逆卡方二阶矩发散，所以每个非零固定方向的无偏估计方差仍为无穷大。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+$\Sigma^{-1}=\operatorname{diag}(1,1/4)$，故 $q_u=1+4/4=2$。$p=2,\nu=8$ 给 $d=7$，方向逆二次型与 $2/Q$ 同分布。均值 $2/(7-2)=2/5$，方差为 $4[1/(5\cdot3)-1/25]=8/75$。无偏修正因子五，方差乘二十五，得 $8/3$；也等于（32.6）的 $2q_u^2/(\nu-p-3)=8/3$。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+$\operatorname{tr}\hat\Sigma=2+1/2=5/2$，行列式一，故损失 $5/2-0-2=1/2$。交换两位置时乘积的特征值变为 $(1/2,2)$，本例恰只是交换特征值，所以损失仍为 $1/2$。这并非普遍性质：例如真实 $I_2$、估计 $2I_2$ 时损失为 $2-2\log2$，反向的值为 $-1+2\log2$，不同。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$a_1=8,a_2=6,a_3=4$，最佳三角矩阵为 $\operatorname{diag}(1/8,1/6,1/4)$，最佳标量为 $1/6$。按（33.5）风险改进量
+$$
+ 3\log6-\log(8\cdot6\cdot4)=\log(216/192)=\log(9/8)>0 .
+$$
+它是在所有正定总体上的同一风险差。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$p=1$ 给唯一 $a_1=\nu$，三角 $D_*=1/\nu$，规则 $LD_*L^\top=W/\nu$ 与最优标量完全相同。风险差 $\log\nu-\log\nu=0$。单维不存在列间不同的三角能量，增加三角系数等同于调整同一个标量，因而没有额外改进空间。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+按原排序 $D_*=\operatorname{diag}(1/6,1/4)$，$L=\operatorname{diag}(\sqrt6,2)$，故 $\hat\Sigma=I_2$，损失零。交换后散布 $\operatorname{diag}(4,6)$，同一三角规则产生 $\operatorname{diag}(4/6,6/4)$，变回原坐标为 $\operatorname{diag}(3/2,2/3)$；其行列式一，损失 $3/2+2/3-2=1/6$。两估计平均为 $\operatorname{diag}(5/4,5/6)$，损失 $1/12-\log(25/24)$，约 $0.0425$，小于两损失平均 $1/12$，符合严格凸性。该平均规则并不必然比每一种单独置换在每份样本上都好，因为原规则在此样本恰等于真实总体。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+$\nu-p-1=9-4-1=4$，精度目标最优为 $4W^{-1}$。将样本协方差 $W/9$ 直接求逆得 $9W^{-1}$，故最优规则是它的 $4/9$ 倍。若改为 $\nu=5,p=4$，逆散布仍几乎必然可定义，但 $d=\nu-p+1=2$，其方向一阶矩发散；按命题 33.8，迹项期望无穷，对数行列式项可积，故任何正标量下熵损失风险均无穷。
+
+</div>
+
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+以中间变量为分隔组，$K=1,U=a=2/3,V=b=1/2$，由（34.3），非相邻相关 $c=ab=1/3$。条件方差为 $D_0=1-a^2=5/9$ 与 $E_0=1-b^2=3/4$，故最大行列式 $(5/9)(3/4)=5/12$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+剩余跨块协方差为 $C=c-ab=c-1/4$，两个条件方差都为 $3/4$。由命题 34.1，合法条件 $|c-1/4|<3/4$。故正定区间为 $-1/2<c<1$，端点使条件 Schur 补奇异，不能纳入正定范围。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+补全 $C_0^*=UK^{-1}V=-1/2$；$D_0=D-U^2/K=2-1/2=3/2$，$E_0=E-V^2/K=3-1/2=5/2$。最大行列式由（34.4）为 $2(3/2)(5/2)=15/2$。负的跨块协方差来自两部分对共享变量的相关方向相反。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+两个局部协方差为 $\left(\begin{smallmatrix}1&a\\a&1\end{smallmatrix}\right)$、$\left(\begin{smallmatrix}1&b\\b&1\end{smallmatrix}\right)$，其逆分别为 $\frac1{1-a^2}\left(\begin{smallmatrix}1&-a\\-a&1\end{smallmatrix}\right)$ 及使用 $b$ 的相应形式。共同变量二的精度为一。嵌入并用（34.6）相加减，得到
+
+$$
+ K_{11}=\frac1{1-a^2},\quad
+ K_{22}=\frac1{1-a^2}+\frac1{1-b^2}-1,\quad
+ K_{33}=\frac1{1-b^2},
+$$
+$$
+ K_{12}=-\frac a{1-a^2},\quad
+ K_{23}=-\frac b{1-b^2},\quad K_{13}=0 .
+$$
+
+剩余元素由对称性确定。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+整体补全写成 $\left(\begin{smallmatrix}\Sigma_A&C\\C^\top&\Sigma_B\end{smallmatrix}\right)$，其行列式等于 $\det\Sigma_A\,\det\Sigma_B\,\det(I-W^\top W)$，其中 $W=\Sigma_A^{-1/2}C\Sigma_B^{-1/2}$。正定要求 $I-W^\top W>0$，故最后一项不超过一，等于一当且仅当 $W=0$。因此唯一最大值由 $C=0$ 达到，为 $\det\Sigma_A\det\Sigma_B$，形成两独立高斯块。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+由例题 35.3，三个非相邻协方差分别为 $\Sigma_{13}=(1/2)(1/3)=1/6$、$\Sigma_{24}=(1/3)(1/4)=1/12$、$\Sigma_{14}=(1/2)(1/3)(1/4)=1/24$。行列式 $(1-1/4)(1-1/9)(1-1/16)=(3/4)(8/9)(15/16)=5/8$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+将 $\{1,2,3\}$ 作为首团，第二团与旧变量交集为 $S=\{2,3\}$，包含在首团内，故运行交集成立。最大补全行列式为 $\det\Sigma_{123}\det\Sigma_{234}/\det\Sigma_{23}$，精度为
+
+$$
+ K^*=[\Sigma_{123}^{-1}]^\uparrow+
+     [\Sigma_{234}^{-1}]^\uparrow-
+     [\Sigma_{23}^{-1}]^\uparrow.
+$$
+
+图中唯一缺少的变量对 $1,4$ 在所有嵌入项均未共同出现，故相应精度为零。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+所有团均为单顶点，所有分隔集合均为空。若各边缘样本方差 $S_{ii}>0$，由（35.4）得 $\widehat K=\operatorname{diag}(1/S_{11},\ldots,1/S_{dd})$，逆为 $\widehat\Sigma=\operatorname{diag}(S_{11},\ldots,S_{dd})$。跨变量协方差全部为零，模型对应独立高斯变量。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+全局散布矩阵为四个七维向量的外积和，秩至多四，故事实上必奇异。然而每个团维数至多三，局部观测四个独立的非退化高斯向量，其前相应维数个样本列成的方阵几乎必然非奇异，因此局部样本散布列满秩、子矩阵正定。图中团数有限，所有局部正定事件可同时成立概率一，从而可用定理 35.4 构造正定最大似然估计。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+对任意保持图零模式的对称扰动 $H$，方向导数为 $(n/2)\operatorname{tr}((K^{-1}-S)H)$。自由位置均匹配，受限位置则 $H$ 为零，所以导数为零。参数空间是正定锥与图零线性子空间的交集，故凸；而 $\log\det K-\operatorname{tr}(SK)$ 沿任意非零对称方向的二阶导严格负。因此可行驻点是全局严格最大值，并是唯一最优解。此结论本身不需要图可分解；可分解条件在定理 35.4 中用来构造这样一个驻点。
+
+</div>

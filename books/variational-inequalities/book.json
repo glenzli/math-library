@@ -99,6 +99,46 @@
       "title": "第十七章　两次带噪查询，为什么还要给最坏对手另记一本账"
     },
     {
+      "id": "obstacle-weiss-monotonicity-and-homogeneous-blowups",
+      "file": "18_obstacle_weiss_monotonicity_and_homogeneous_blowups.md",
+      "title": "第十八章　放大障碍边界时，怎样知道极限真的只剩二次形状"
+    },
+    {
+      "id": "obstacle-monneau-uniqueness-and-planar-models",
+      "file": "19_obstacle_monneau_uniqueness_and_planar_models.md",
+      "title": "第十九章　接触边界变成一条线或一个点时，怎样认出唯一的二次模型"
+    },
+    {
+      "id": "moreau-sweeping-process-and-projection-catching-up",
+      "file": "20_moreau_sweeping_process_and_projection_catching_up.md",
+      "title": "第二十章　约束一直在移动，逐步投影会收敛到什么"
+    },
+    {
+      "id": "scalar-play-stop-and-hysteresis-loop-area",
+      "file": "21_scalar_play_stop_and_hysteresis_loop_area.md",
+      "title": "第二十一章　随输入平移的区间，怎样记住上一段运动"
+    },
+    {
+      "id": "vector-play-stop-support-dissipation-and-ball-loading",
+      "file": "22_vector_play_stop_support_dissipation_and_ball_loading.md",
+      "title": "第二十二章　向量 play 与 stop：支撑函数耗散和球形约束下的直线加载"
+    },
+    {
+      "id": "ball-stop-circular-periodic-response-and-contraction",
+      "file": "23_ball_stop_circular_periodic_response_and_contraction.md",
+      "title": "第二十三章　圆形输入让球面 stop 持续转动：周期相位与耗散的锐阈值"
+    },
+    {
+      "id": "scalar-play-nested-reversal-wiping-and-return-point-memory",
+      "file": "24_scalar_play_nested_reversal_wiping_and_return_point_memory.md",
+      "title": "第二十四章　标量 play 的嵌套回返记忆、擦除与初值遗忘"
+    },
+    {
+      "id": "positive-stop-superposition-loading-curves-and-work-spectra",
+      "file": "25_positive_stop_superposition_loading_curves_and_work_spectra.md",
+      "title": "第二十五章　正 stop 谱叠加：凹加载曲线与闭回线耗散谱"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

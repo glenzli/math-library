@@ -129,6 +129,66 @@
       "title": "第二十三章　两列从不同时出现，相关性真的可以从算法里补出来吗"
     },
     {
+      "id": "graphical-lasso-duality-and-exact-blocks",
+      "file": "24_graphical_lasso_duality_and_exact_blocks.md",
+      "title": "第二十四章　图形 Lasso 的协方差盒与精确分块"
+    },
+    {
+      "id": "clime-precision-error-and-support",
+      "file": "25_clime_precision_error_and_support.md",
+      "title": "第二十五章　逐列反解精度矩阵：CLIME 的误差与选边"
+    },
+    {
+      "id": "weak-pca-direction-and-local-gap",
+      "file": "26_weak_pca_direction_and_local_gap.md",
+      "title": "第二十六章　两条主轴的强度越靠越近，还能把第一条指出来吗"
+    },
+    {
+      "id": "gaussian-spectral-cluster-splitting-test",
+      "file": "27_gaussian_spectral_cluster_splitting_test.md",
+      "title": "第二十七章　谱簇整体很稳，里面的特征值却怎样裂开"
+    },
+    {
+      "id": "one-factor-identification-and-tetrad-constraints",
+      "file": "28_one_factor_identification_and_tetrad_constraints.md",
+      "title": "第二十八章　几支仪表一起偏，是共同因素还是每支自己的误差"
+    },
+    {
+      "id": "tetrad-covariance-wald-and-local-alternatives",
+      "file": "29_tetrad_covariance_wald_and_local_alternatives.md",
+      "title": "第二十九章　样本协方差的交叉乘积不可能恰好相同，偏差多大才算异常"
+    },
+    {
+      "id": "exact-sample-partial-correlation-and-conditional-t",
+      "file": "30_exact_sample_partial_correlation_and_conditional_t.md",
+      "title": "第三十章　消去共同预测变量后，样本偏相关该与什么分布比较"
+    },
+    {
+      "id": "null-correlation-forests-triangles-and-determinants",
+      "file": "31_null_correlation_forests_triangles_and_determinants.md",
+      "title": "第三十一章　多个零相关检验为什么在环路上不再独立"
+    },
+    {
+      "id": "inverse-wishart-directional-pivots-and-mean",
+      "file": "32_inverse_wishart_directional_pivots_and_mean.md",
+      "title": "第三十二章　逆 Wishart 散布的方向枢轴与无偏精度估计"
+    },
+    {
+      "id": "entropy-loss-and-triangular-covariance-estimators",
+      "file": "33_entropy_loss_and_triangular_covariance_estimators.md",
+      "title": "第三十三章　熵损失下的协方差估计与三角收缩"
+    },
+    {
+      "id": "gaussian-separator-conditional-independence-and-covariance-completion",
+      "file": "34_gaussian_separator_conditional_independence_and_covariance_completion.md",
+      "title": "第三十四章　只知道相互重叠的协方差子块，怎样补成一个完整高斯模型"
+    },
+    {
+      "id": "decomposable-gaussian-clique-tree-and-exact-mle",
+      "file": "35_decomposable_gaussian_clique_tree_and_exact_mle.md",
+      "title": "第三十五章　可分解高斯图为什么只需要计算局部团的似然"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

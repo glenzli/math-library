@@ -104,6 +104,356 @@
       "title": "第十八章　只有某几条轴难算，怎样把采样预算留给它们"
     },
     {
+      "id": "certified-adaptive-simpson-and-error-indicators",
+      "file": "19_certified_adaptive_simpson_and_error_indicators.md",
+      "title": "第十九章　自适应 Simpson：两次答案很近，什么时候才能停"
+    },
+    {
+      "id": "quadrature-information-bounds-and-lipschitz-minimax",
+      "file": "20_quadrature_information_bounds_and_lipschitz_minimax.md",
+      "title": "第二十章　只取有限个样点，积分误差能小到什么程度"
+    },
+    {
+      "id": "summation-tree-rounding-and-weighted-depth",
+      "file": "21_summation_tree_rounding_and_weighted_depth.md",
+      "title": "第二十一章　把加法排成树，能少丢多少个有效位"
+    },
+    {
+      "id": "error-free-two-sum-and-compensated-trees",
+      "file": "22_error_free_two_sum_and_compensated_trees.md",
+      "title": "第二十二章　加法里丢掉的那部分，能否用另一个浮点数接住"
+    },
+    {
+      "id": "clenshaw-curtis-positive-weights-and-chebyshev-aliases",
+      "file": "23_clenshaw_curtis_positive_weights_and_chebyshev_aliases.md",
+      "title": "第二十三章　余弦节点上的正权求积"
+    },
+    {
+      "id": "clenshaw-curtis-alias-error-rates-and-nested-diagnostics",
+      "file": "24_clenshaw_curtis_alias_error_rates_and_nested_diagnostics.md",
+      "title": "第二十四章　高频折到低频以后，求积还能有多准"
+    },
+    {
+      "id": "gauss-radau-lobatto-and-signed-remainders",
+      "file": "25_gauss_radau_lobatto_and_signed_remainders.md",
+      "title": "第二十五章　坚持把端点算进去，会失去几次精确性，换来什么"
+    },
+    {
+      "id": "gauss-kronrod-nesting-and-node-escape",
+      "file": "26_gauss_kronrod_nesting_and_node_escape.md",
+      "title": "第二十六章　已经算过的高斯点留下来，新增的点必须落在哪里"
+    },
+    {
+      "id": "hermite-genocchi-divided-differences-and-confluence",
+      "file": "27_hermite_genocchi_divided_differences_and_confluence.md",
+      "title": "第二十七章　差商的分母趋于零时，如何读出真正的导数信息"
+    },
+    {
+      "id": "peano-kernels-and-sharp-derivative-error-bounds",
+      "file": "28_peano_kernels_and_sharp_derivative_error_bounds.md",
+      "title": "第二十八章　一个求积公式究竟有多坏：Peano 核与锐导数误差"
+    },
+    {
+      "id": "arbitrary-node-derivative-weights-and-superconvergence",
+      "file": "29_arbitrary_node_derivative_weights_and_superconvergence.md",
+      "title": "第二十九章　任意节点差分的矩条件，以及误差首项何时自动消失"
+    },
+    {
+      "id": "noisy-central-differences-and-sharp-minimax-steps",
+      "file": "30_noisy_central_differences_and_sharp_minimax_steps.md",
+      "title": "第三十章　有界噪声下的中心差分：不仅有上界，而且有精确下界"
+    },
+    {
+      "id": "secant-convergence-and-false-position-stagnation",
+      "file": "31_secant_convergence_and_false_position_stagnation.md",
+      "title": "第三十一章　割线法为何超线性，试位法为何会卡在一端"
+    },
+    {
+      "id": "inverse-interpolation-and-certified-bisection-budgets",
+      "file": "32_inverse_interpolation_and_certified_bisection_budgets.md",
+      "title": "第三十二章　逆插值提出试点，二分预算守住最坏情形"
+    },
+    {
+      "id": "aitken-differences-and-perturbation-guards",
+      "file": "33_aitken_differences_and_perturbation_guards.md",
+      "title": "第三十三章　用三个迭代值消去线性误差：Aitken 加速"
+    },
+    {
+      "id": "steffensen-derivative-free-steps-and-inexact-values",
+      "file": "34_steffensen_derivative_free_steps_and_inexact_values.md",
+      "title": "第三十四章　Steffensen：不求导数的局部二阶校正"
+    },
+    {
+      "id": "multiple-root-newton-corrections-and-perturbation",
+      "file": "35_multiple_root_newton_corrections_and_perturbation.md",
+      "title": "第三十五章　重根附近：Newton 的误差为何只线性下降"
+    },
+    {
+      "id": "halley-cubic-error-and-safeguarded-steps",
+      "file": "36_halley_cubic_error_and_safeguarded_steps.md",
+      "title": "第三十六章　Halley 步：三阶局部修正与分母保护"
+    },
+    {
+      "id": "interval-newton-and-certified-scalar-roots",
+      "file": "37_interval_newton_and_certified_scalar_roots.md",
+      "title": "第三十七章　区间 Newton：抓住所有根，再证明其中一定有根"
+    },
+    {
+      "id": "residual-contraction-certificates-for-nonlinear-systems",
+      "file": "38_residual_contraction_certificates_for_nonlinear_systems.md",
+      "title": "第三十八章　残差小还不够：用收缩证明非线性方程组有解"
+    },
+    {
+      "id": "recessive-recurrences-and-miller-backward-normalization",
+      "file": "39_recessive_recurrences_and_miller_backward_normalization.md",
+      "title": "第三十九章　当正向递推偏离目标，反着算为什么能找回小解"
+    },
+    {
+      "id": "positive-bessel-ratios-and-certified-continued-fractions",
+      "file": "40_positive_bessel_ratios_and_certified_continued_fractions.md",
+      "title": "第四十章　只递推 Bessel 函数的正比值：怎样给连分式加上证书"
+    },
+    {
+      "id": "horner-rounding-and-polynomial-conditioning",
+      "file": "41_horner_rounding_and_polynomial_conditioning.md",
+      "title": "第四十一章　Horner 求值很稳定，为什么仍会丢掉相对精度"
+    },
+    {
+      "id": "interval-polynomial-evaluation-and-certified-signs",
+      "file": "42_interval_polynomial_evaluation_and_certified_signs.md",
+      "title": "第四十二章　区间 Horner 为什么会变宽，又怎样认证多项式的符号"
+    },
+    {
+      "id": "pade-coefficient-matching-and-residual-certificates",
+      "file": "43_pade_coefficient_matching_and_residual_certificates.md",
+      "title": "第四十三章　Padé 逼近：系数匹配、缺失与误差证书"
+    },
+    {
+      "id": "stieltjes-pade-and-gauss-radau-bounds",
+      "file": "44_stieltjes_pade_and_gauss_radau_bounds.md",
+      "title": "第四十四章　Stieltjes 型 Padé 逼近与 Gauss–Radau 夹逼"
+    },
+    {
+      "id": "floater-hormann-partial-fractions-and-real-pole-exclusion",
+      "file": "45_floater_hormann_partial_fractions_and_real_pole_exclusion.md",
+      "title": "第四十五章　Floater–Hormann 有理插值：为什么实轴上没有极点"
+    },
+    {
+      "id": "floater-hormann-error-and-logarithmic-conditioning",
+      "file": "46_floater_hormann_error_and_logarithmic_conditioning.md",
+      "title": "第四十六章　无极点之后：插值误差、对数条件数和求值检查"
+    },
+    {
+      "id": "sturm-sequences-and-exact-real-root-counts",
+      "file": "47_sturm_sequences_and_exact_real_root_counts.md",
+      "title": "第四十七章　Sturm 链：不求出根也能精确数出实根"
+    },
+    {
+      "id": "bernstein-descartes-subdivision-for-real-roots",
+      "file": "48_bernstein_descartes_subdivision_for_real_roots.md",
+      "title": "第四十八章　Bernstein–Descartes 隔离：分割区间时怎样更新根证书"
+    },
+    {
+      "id": "error-free-products-and-compensated-horner",
+      "file": "49_error_free_products_and_compensated_horner.md",
+      "title": "第四十九章　无误差乘积分解与补偿 Horner"
+    },
+    {
+      "id": "horner-dynamic-error-and-rounding-certificates",
+      "file": "50_horner_dynamic_error_and_rounding_certificates.md",
+      "title": "第五十章　Horner 的运行时证书：什么时候可以确认舍入"
+    },
+    {
+      "id": "complex-step-differentiation-and-roundoff-models",
+      "file": "51_complex_step_differentiation_and_roundoff_models.md",
+      "title": "第五十一章　复步长求导与分量舍入误差"
+    },
+    {
+      "id": "cauchy-coefficient-sampling-aliasing-and-radius",
+      "file": "52_cauchy_coefficient_sampling_aliasing_and_radius.md",
+      "title": "第五十二章　圆周取样提取 Taylor 系数与混叠界"
+    },
+    {
+      "id": "clenshaw-evaluation-and-chebyshev-residuals",
+      "file": "53_clenshaw_evaluation_and_chebyshev_residuals.md",
+      "title": "第五十三章　Clenshaw 递推与 Chebyshev 系数残差"
+    },
+    {
+      "id": "reinsch-near-endpoint-recursions-and-error-filters",
+      "file": "54_reinsch_near_endpoint_recursions_and_error_filters.md",
+      "title": "第五十四章　Reinsch 的端点递推与残差过滤"
+    },
+    {
+      "id": "convex-quadrature-midpoint-trapezoid-and-slope-certificates",
+      "file": "55_convex_quadrature_midpoint_trapezoid_and_slope_certificates.md",
+      "title": "第五十五章　凸函数求积的中点、梯形与割线证书"
+    },
+    {
+      "id": "convex-sample-envelopes-and-optimal-integral-bounds",
+      "file": "56_convex_sample_envelopes_and_optimal_integral_bounds.md",
+      "title": "第五十六章　凸数据的支持线包络与最优积分区间"
+    },
+    {
+      "id": "rouche-taylor-disk-certificates-and-root-clusters",
+      "file": "57_rouche_taylor_disk_certificates_and_root_clusters.md",
+      "title": "第五十七章　Rouché 圆盘证书与复根聚簇"
+    },
+    {
+      "id": "weierstrass-residual-disks-and-component-root-counts",
+      "file": "58_weierstrass_residual_disks_and_component_root_counts.md",
+      "title": "第五十八章　Weierstrass 残差圆盘与连通根簇的计数"
+    },
+    {
+      "id": "durand-kerner-simultaneous-root-refinement",
+      "file": "59_durand_kerner_simultaneous_root_refinement.md",
+      "title": "第五十九章　Durand–Kerner 同步多项式根迭代"
+    },
+    {
+      "id": "aberth-ehrlich-cubic-root-refinement",
+      "file": "60_aberth_ehrlich_cubic_root_refinement.md",
+      "title": "第六十章　Aberth–Ehrlich 迭代的相互校正与三阶收敛"
+    },
+    {
+      "id": "componentwise-backward-error-for-linear-systems",
+      "file": "61_componentwise_backward_error_for_linear_systems.md",
+      "title": "第六十一章　线性方程组的分量后向误差证书"
+    },
+    {
+      "id": "iterative-refinement-contraction-and-residual-accuracy",
+      "file": "62_iterative_refinement_contraction_and_residual_accuracy.md",
+      "title": "第六十二章　迭代修正的收缩证书与残差精度"
+    },
+    {
+      "id": "skeel-componentwise-condition-numbers-and-scaling",
+      "file": "63_skeel_componentwise_condition_numbers_and_scaling.md",
+      "title": "第六十三章　Skeel 分量条件数与行尺度不变性"
+    },
+    {
+      "id": "weighted-max-norm-contraction-and-vector-error-bounds",
+      "file": "64_weighted_max_norm_contraction_and_vector_error_bounds.md",
+      "title": "第六十四章　加权最大范数下的收缩与向量误差包围"
+    },
+    {
+      "id": "interval-linear-systems-and-residual-inclusions",
+      "file": "65_interval_linear_systems_and_residual_inclusions.md",
+      "title": "第六十五章　区间线性系统的残差包围与统一可逆性"
+    },
+    {
+      "id": "nonlinear-krawczyk-boxes-and-radius-certificates",
+      "file": "66_nonlinear_krawczyk_boxes_and_radius_certificates.md",
+      "title": "第六十六章　非线性 Krawczyk 箱与半径多项式证书"
+    },
+    {
+      "id": "poincare-miranda-face-sign-existence-certificates",
+      "file": "67_poincare_miranda_face_sign_existence_certificates.md",
+      "title": "第六十七章　Poincaré–Miranda 面符号证书与多变量零点存在性"
+    },
+    {
+      "id": "interval-exclusion-and-finite-global-root-covers",
+      "file": "68_interval_exclusion_and_finite_global_root_covers.md",
+      "title": "第六十八章　区间排除与紧域内全部零点的有限覆盖证书"
+    },
+    {
+      "id": "interval-branch-and-bound-global-minimum-certificates",
+      "file": "69_interval_branch_and_bound_global_minimum_certificates.md",
+      "title": "第六十九章　区间分支定界与全局最小值的有限误差证书"
+    },
+    {
+      "id": "box-constrained-gradient-faces-and-hessian-minimum-certificates",
+      "file": "70_box_constrained_gradient_faces_and_hessian_minimum_certificates.md",
+      "title": "第七十章　箱约束最小化的面梯度、Hessian 与唯一性证书"
+    },
+    {
+      "id": "constrained-minimization-dual-lower-bounds-and-residual-certificates",
+      "file": "71_constrained_minimization_dual_lower_bounds_and_residual_certificates.md",
+      "title": "第七十一章　约束最小化的对偶下界与残差认证"
+    },
+    {
+      "id": "active-set-kkt-systems-and-tangent-hessian-validation",
+      "file": "72_active_set_kkt_systems_and_tangent_hessian_validation.md",
+      "title": "第七十二章　活动集 KKT 方程与切向 Hessian 验证"
+    },
+    {
+      "id": "projected-gradient-contraction-and-residual-certificates",
+      "file": "73_projected_gradient_contraction_and_residual_certificates.md",
+      "title": "第七十三章　投影梯度的全局收缩与后验残差证书"
+    },
+    {
+      "id": "box-projected-gradient-finite-active-identification",
+      "file": "74_box_projected_gradient_finite_active_identification.md",
+      "title": "第七十四章　箱约束投影梯度的有限活动集识别"
+    },
+    {
+      "id": "proximal-gradient-composite-certificates-and-rates",
+      "file": "75_proximal_gradient_composite_certificates_and_rates.md",
+      "title": "第七十五章　复合凸优化的近端梯度、残差与收敛率"
+    },
+    {
+      "id": "accelerated-proximal-gradient-fista-potential",
+      "file": "76_accelerated_proximal_gradient_fista_potential.md",
+      "title": "第七十六章　加速近端梯度 FISTA 的势函数与二次收敛阶"
+    },
+    {
+      "id": "monotone-fista-accepted-iterates-and-potential",
+      "file": "77_monotone_fista_accepted_iterates_and_potential.md",
+      "title": "第七十七章　单调加速近端梯度的接受点与势函数"
+    },
+    {
+      "id": "restarted-acceleration-quadratic-growth-and-residual-certificates",
+      "file": "78_restarted_acceleration_quadratic_growth_and_residual_certificates.md",
+      "title": "第七十八章　二次增长下的周期重启加速与后验残差证书"
+    },
+    {
+      "id": "proximal-gradient-backtracking-local-majorization",
+      "file": "79_proximal_gradient_backtracking_local_majorization.md",
+      "title": "第七十九章　近端梯度的局部二次上界检验与回溯步长"
+    },
+    {
+      "id": "variable-step-monotone-acceleration-weighted-potential",
+      "file": "80_variable_step_monotone_acceleration_weighted_potential.md",
+      "title": "第八十章　可变步长单调加速近端梯度的加权势函数"
+    },
+    {
+      "id": "inexact-proximal-gradient-subgradient-and-error-budget",
+      "file": "81_inexact_proximal_gradient_subgradient_and_error_budget.md",
+      "title": "第八十一章 不精确近端梯度的次梯度残差与误差预算"
+    },
+    {
+      "id": "inexact-variable-step-acceleration-perturbed-potential",
+      "file": "82_inexact_variable_step_acceleration_perturbed_potential.md",
+      "title": "第八十二章 不精确变步长加速的扰动势函数"
+    },
+    {
+      "id": "primal-dual-hybrid-gradient-metric-prox-and-gap",
+      "file": "83_primal_dual_hybrid_gradient_metric_prox_and_gap.md",
+      "title": "第八十三章 原对偶混合梯度的度量近端点与间隙界"
+    },
+    {
+      "id": "douglas-rachford-splitting-firm-nonexpansive-and-residual",
+      "file": "84_douglas_rachford_splitting_firm_nonexpansive_and_residual.md",
+      "title": "第八十四章 Douglas–Rachford 分裂：反射近端算子与残差收敛"
+    },
+    {
+      "id": "consensus-admm-dual-douglas-rachford-and-residuals",
+      "file": "85_consensus_admm_dual_douglas_rachford_and_residuals.md",
+      "title": "第八十五章 一致性 ADMM、对偶 Douglas–Rachford 等价与残差"
+    },
+    {
+      "id": "admm-ergodic-saddle-gap-and-feasibility-certificates",
+      "file": "86_admm_ergodic_saddle_gap_and_feasibility_certificates.md",
+      "title": "第八十六章 ADMM 的遍历鞍点差、可行性与目标误差证书"
+    },
+    {
+      "id": "korpelevich-extragradient-monotone-vi-gap-and-rates",
+      "file": "87_korpelevich_extragradient_monotone_vi_gap_and_rates.md",
+      "title": "第八十七章 Korpelevich 额外梯度法、单调变分不等式及遍历差"
+    },
+    {
+      "id": "tseng-forward-backward-forward-monotone-composite-inclusions",
+      "file": "88_tseng_forward_backward_forward_monotone_composite_inclusions.md",
+      "title": "第八十八章 Tseng 前向–后向–前向法及单调复合包含"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

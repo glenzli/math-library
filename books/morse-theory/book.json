@@ -99,6 +99,126 @@
       "title": "第十七章　两棵互不抢边的树，怎样把曲面网格压到最少几张胞腔"
     },
     {
+      "id": "integral-morse-differentials-from-gradient-paths",
+      "file": "18_integral_morse_differentials_from_gradient_paths.md",
+      "title": "第十八章　被配掉的单形不见了，边界如何沿梯度路径改道"
+    },
+    {
+      "id": "persistence-barcodes-from-filtered-boundary-reduction",
+      "file": "19_persistence_barcodes_from_filtered_boundary_reduction.md",
+      "title": "第十九章　孔洞存活多久，怎样从边界矩阵读出整组条带"
+    },
+    {
+      "id": "finite-barcode-bottleneck-stability-and-endpoint-paths",
+      "file": "20_finite_barcode_bottleneck_stability_and_endpoint_paths.md",
+      "title": "第二十章　有限持久条带的瓶颈稳定"
+    },
+    {
+      "id": "rips-persistence-under-metric-correspondences",
+      "file": "21_rips_persistence_under_metric_correspondences.md",
+      "title": "第二十一章　用共同对应比较 Rips 持久条带"
+    },
+    {
+      "id": "witten-deformation-quadratic-models-and-hermite-spectrum",
+      "file": "22_witten_deformation_quadratic_models_and_hermite_spectrum.md",
+      "title": "第二十二章　把 Morse 函数放进微分算子的系数，怎样从谱里读出临界点指标"
+    },
+    {
+      "id": "witten-laplacian-on-circle-and-exponential-rayleigh-bounds",
+      "file": "23_witten_laplacian_on_circle_and_exponential_rayleigh_bounds.md",
+      "title": "第二十三章　在圆周的每座局部谷底附近，为什么能找到一个低能量方向"
+    },
+    {
+      "id": "real-grassmannian-trace-morse-hessian-and-indices",
+      "file": "24_real_grassmannian_trace_morse_hessian_and_indices.md",
+      "title": "第二十四章　实 Grassmann 流形上的迹函数与 Morse 指标"
+    },
+    {
+      "id": "grassmannian-linear-gradient-flow-and-echelon-cells",
+      "file": "25_grassmannian_linear_gradient_flow_and_echelon_cells.md",
+      "title": "第二十五章　Grassmann 负梯度流的线性表示与主元胞"
+    },
+    {
+      "id": "repeated-grassmann-spectra-and-morse-bott-indices",
+      "file": "26_repeated_grassmann_spectra_and_morse_bott_indices.md",
+      "title": "第二十六章　重特征值怎样把 Grassmann 临界点连成临界子流形"
+    },
+    {
+      "id": "complex-grassmannians-even-handles-and-integral-homology",
+      "file": "27_complex_grassmannians_even_handles_and_integral_homology.md",
+      "title": "第二十七章　复 Grassmann 流形的偶数维核心盘与整数同调"
+    },
+    {
+      "id": "plucker-quadric-and-two-families-of-planes",
+      "file": "28_plucker_quadric_and_two_families_of_planes.md",
+      "title": "第二十八章　复二平面空间为什么含有两种完全不同的射影平面"
+    },
+    {
+      "id": "grassmannian-integral-intersection-and-cup-ring",
+      "file": "29_grassmannian_integral_intersection_and_cup_ring.md",
+      "title": "第二十九章　数三次几何相交，把偶维同调补成整系数杯积"
+    },
+    {
+      "id": "full-flag-morse-indices-and-inversions",
+      "file": "30_full_flag_morse_indices_and_inversions.md",
+      "title": "第三十章　把一面完整的旗子扫过去，下降方向为什么是排列的逆序"
+    },
+    {
+      "id": "full-flag-integral-ring-and-vandermonde-integration",
+      "file": "31_full_flag_integral_ring_and_vandermonde_integration.md",
+      "title": "第三十一章　依次选线，怎样把完整旗的整数杯积补出来"
+    },
+    {
+      "id": "lagrangian-grassmannian-trace-and-weighted-indices",
+      "file": "32_lagrangian_grassmannian_trace_and_weighted_indices.md",
+      "title": "第三十二章　让 Lagrange 平面在坐标轴间转动，下降方向为什么由符号位置计数"
+    },
+    {
+      "id": "lagrangian-grassmannian-smith-perfectness-and-orientation",
+      "file": "33_lagrangian_grassmannian_smith_perfectness_and_orientation.md",
+      "title": "第三十三章　一串镜像固定点，怎样证明 Morse 计数在模二下刚好无损"
+    },
+    {
+      "id": "rotation-trace-height-and-procrustes-morse",
+      "file": "34_rotation_trace_height_and_procrustes_morse.md",
+      "title": "第三十四章　只用两根轴转一点，怎样读出旋转群上的 Morse 指标"
+    },
+    {
+      "id": "repeated-singular-values-and-rotation-bott-strata",
+      "file": "35_repeated_singular_values_and_rotation_bott_strata.md",
+      "title": "第三十五章　奇异值重合时，零 Hessian 方向怎样变成一座临界流形"
+    },
+    {
+      "id": "stiefel-rectangular-height-and-mod-two-perfection",
+      "file": "36_stiefel_rectangular_height_and_mod_two_perfection.md",
+      "title": "第三十六章　只选出一部分正交轴时，Morse 指标怎样读出标架空间的同调"
+    },
+    {
+      "id": "stiefel-rank-deficiency-and-bott-critical-strata",
+      "file": "37_stiefel_rank_deficiency_and_bott_critical_strata.md",
+      "title": "第三十七章　只要部分轴没有被数据确定，临界点就会变成怎样一座标架流形"
+    },
+    {
+      "id": "complex-stiefel-trace-height-and-integral-exterior-ring",
+      "file": "38_complex_stiefel_trace_height_and_integral_exterior_ring.md",
+      "title": "第三十八章　从实标架换成复标架，Morse 指标为什么恰好拼成一个外代数"
+    },
+    {
+      "id": "complex-stiefel-morse-bott-blocks-and-perfection",
+      "file": "39_complex_stiefel_morse_bott_blocks_and_perfection.md",
+      "title": "第三十九章　复标架的奇异值重复时，临界子流形的计数为何仍恰好完整"
+    },
+    {
+      "id": "quaternionic-grassmannian-morse-and-projective-bundle",
+      "file": "40_quaternionic_grassmannian_morse_and_projective_bundle.md",
+      "title": "第四十章　从复子空间换到四元数子空间，为什么核心盘的维数每次跳四格"
+    },
+    {
+      "id": "quaternionic-flags-coinvariant-ring-and-morse-inversions",
+      "file": "41_quaternionic_flags_coinvariant_ring_and_morse_inversions.md",
+      "title": "第四十一章　把四元数空间依次拆成有序直线，Morse 指标和整数杯积怎样互相核对"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

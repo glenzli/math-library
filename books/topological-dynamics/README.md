@@ -30,6 +30,22 @@
 20. [从任意位置截一段，词频为什么还是同一个数](20_uniform_substitution_word_frequencies.md)
 21. [从双侧字块恢复旋转相位](21_sturmian_rotation_factor_and_split_fibers.md)
 22. [旋转参数怎样约束移位上的全部自映射](22_sturmian_eigenvalues_conjugacy_and_endomorphisms.md)
+23. [环面上每一步都加上当前位置，为什么仍能均匀遍历](23_skew_shift_and_uniform_quadratic_equidistribution.md)
+24. [同一个斜移，底圆有特征值而纤维像双边移位](24_skew_shift_fourier_spectrum_and_distality.md)
+25. [转移不再等价时，最大熵变成最大压力](25_weighted_shift_pressure_and_markov_equilibria.md)
+26. [压力的曲率是把边界波动除掉后的方差](26_pressure_curvature_and_martingale_variance.md)
+27. [把所有迭代的极限收在一起，还剩哪一侧连续](27_ellis_enveloping_semigroups_and_minimal_idempotents.md)
+28. [什么时候每个包络元素都可逆，什么时候能选到一致回返点](28_distality_and_auslander_ellis_recurrence.md)
+29. [永远还能进一位的计数器，怎样在每一级都均匀巡回](29_inverse_limit_odometers_and_cylinder_spectrum.md)
+30. [每一格都有周期，却找不到整条序列的共同周期](30_dyadic_toeplitz_skeleton_and_split_odometer_fibers.md)
+31. [一维元胞自动机的有限窗口与重叠字图](31_cellular_automata_sliding_blocks_and_de_bruijn_images.md)
+32. [一维伊甸园定理与有限块平衡](32_one_dimensional_garden_of_eden_and_block_balance.md)
+33. [翻转每一个奇数位，怎样写出 Thue–Morse 的谱](33_thue_morse_autocorrelations_and_riesz_products.md)
+34. [相关不趋零的谱，怎样既没有原子又没有密度](34_thue_morse_singular_continuity_by_dyadic_averages.md)
+35. [只找原点两侧的邻点，就能算出无理旋转的全部间隔](35_rotation_three_gap_theorem_from_neighbors.md)
+36. [Sturmian 词的频率为什么最多只有三个值](36_sturmian_factor_frequencies_from_circle_gaps.md)
+37. [双曲环面自同构怎样混合，固定点却为何能精确计数](37_hyperbolic_toral_characters_mixing_and_periodic_points.md)
+38. [轨道前若干步都走得很近，Bowen 球会被压缩到多小](38_toral_bowen_ball_volume_and_entropy.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -48,3 +64,15 @@
 第十九章用本原替换的块结构证明线性回返、极小性和零熵；第二十章控制替换接缝的计数误差，从不同起点的一致词频推到唯一遍历。
 
 第二十一章反向从 Sturmian 字块恢复旋转相位和精确双点纤维；第二十二章据此分类连续特征值、斜率共轭以及全部连续移位自同态。
+
+第二十三章从斜移的显式迭代推出统一二次等分布和严格遍历；第二十四章把 Fourier 频率分解成底圆特征向量与纤维双边移位，区分纤维相关衰减和整体混合。
+
+第二十七章把轨道幂的逐点闭包组织为紧的单侧连续半群，从极小左理想提取幂等；第二十八章用它判别远端性与一致回返，并在斜移上区分代数群和拓扑群。
+
+第二十九章从有限循环读出加法机的均匀柱概率和纯点谱；第三十章由一洞 Toeplitz 骨架恢复加法机地址，辨认分裂纤维、唯一遍历和零熵。
+
+第三十一章由紧性推出元胞自动机的有限窗口，并用重叠字图描述输出语言；第三十二章双向计数证明一维伊甸园定理和满射规则的有限块平衡。
+
+第三十三章从二进相关递推构造 Thue–Morse 符号谱的 Riesz 乘积；第三十四章分别用 Fourier 平方平均和倍增轨道均值证明这一谱无原子且与长度测度奇异。
+
+第三十五章用原点两侧的最小间隔确定每个旋转落点的后继；第三十六章把三间隔定理用在 Sturmian 相位切分上，得到字块的精确频率。

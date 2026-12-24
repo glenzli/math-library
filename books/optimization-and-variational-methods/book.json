@@ -114,6 +114,26 @@
       "title": "第二十章　乘子降到谱的端点时，还差多少半径"
     },
     {
+      "id": "cubic-regularization-global-certificate-and-hard-case",
+      "file": "21_cubic_regularization_global_certificate_and_hard_case.md",
+      "title": "第二十一章　不给步长画一个球，三次项怎样自己决定走多远"
+    },
+    {
+      "id": "cubic-newton-second-order-complexity-and-inexact-steps",
+      "file": "22_cubic_newton_second_order_complexity_and_inexact_steps.md",
+      "title": "第二十二章　带三次正则的 Newton 步，怎样同时检查梯度和负曲率"
+    },
+    {
+      "id": "mosco-convergence-and-strong-proximal-response",
+      "file": "23_mosco_convergence_and_strong_proximal_response.md",
+      "title": "第二十三章　能量的极限允许弱收敛，近端点为什么会强收敛"
+    },
+    {
+      "id": "attouch-converse-and-moreau-normalization",
+      "file": "24_attouch_converse_and_moreau_normalization.md",
+      "title": "第二十四章　从近端点的响应倒推整份能量，还缺哪个常数"
+    },
+    {
       "id": "recent-research",
       "file": "FRONTIER.md",
       "title": "近年研究导读"
@@ -122,6 +142,26 @@
       "id": "sources",
       "file": "SOURCES.md",
       "title": "研究资料与来源"
+    },
+    {
+      "id": "ekeland-variational-principle-and-small-slopes",
+      "file": "25_ekeland_variational_principle_and_small_slopes.md",
+      "title": "第二十五章　最小值没有取到，还能找到一个几乎没有下坡的点吗"
+    },
+    {
+      "id": "mountain-pass-deformation-and-palais-smale",
+      "file": "26_mountain_pass_deformation_and_palais_smale.md",
+      "title": "第二十六章　走向另一侧必经的最低山口，为什么会出现驻点"
+    },
+    {
+      "id": "gradient-inequality-continuous-finite-length-and-rates",
+      "file": "27_gradient_inequality_continuous_finite_length_and_rates.md",
+      "title": "第二十七章　能量一直下降，为何还需要梯度不等式才能证明轨迹收敛"
+    },
+    {
+      "id": "descent-relative-error-and-discrete-gradient-inequality",
+      "file": "28_descent_relative_error_and_discrete_gradient_inequality.md",
+      "title": "第二十八章　迭代每步都下降，怎样证明所有步长之和有限"
     },
     {
       "id": "solutions",

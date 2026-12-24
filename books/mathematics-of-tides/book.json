@@ -99,6 +99,26 @@
       "title": "第十七章　内波照到斜坡时，为什么不能像镜面一样反射"
     },
     {
+      "id": "internal-wave-trapezoid-ray-returns",
+      "file": "18_internal_wave_trapezoid_ray_returns.md",
+      "title": "第十八章　一条内波绕海盆一圈，为什么能离邻线更近"
+    },
+    {
+      "id": "viscous-internal-wave-spectrum-and-cubic-cutoff",
+      "file": "19_viscous_internal_wave_spectrum_and_cubic_cutoff.md",
+      "title": "第十九章　越聚越窄的内波束，在哪里被黏性截住"
+    },
+    {
+      "id": "tidal-current-ellipse-and-rotary-decomposition",
+      "file": "20_tidal_current_ellipse_and_rotary_decomposition.md",
+      "title": "第二十章　一个频率的潮流为什么会在速度平面上画出椭圆"
+    },
+    {
+      "id": "damped-rotating-tidal-velocity-and-rotary-resonance",
+      "file": "21_damped_rotating_tidal_velocity_and_rotary_resonance.md",
+      "title": "第二十一章　地球旋转与线性阻尼为何使正反向潮流分量响应不同"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

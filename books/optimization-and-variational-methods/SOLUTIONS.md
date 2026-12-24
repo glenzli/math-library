@@ -1366,3 +1366,409 @@ $$
 **练习 20.5。** $\ell=4$。若 $g=(1,0)$，核投影非零，$\phi(\lambda)=1/(\lambda-4)$，求根得 $\lambda=7$、$x=(-1/3,0)$。式（20.2）所给的上端 $4+1/(1/3)=7$ 恰好就是根。若 $g=(0,1)$，核投影变成零，左极限 $\phi(4+)=1/6<1/3$，且 $\phi$ 往右递减，因此根不在 $(4,7]$，甚至不存在常规根。应取端点乘子四，最短解为 $(0,-1/6)$，再沿第一特征方向补长 $\sqrt{1/9-1/36}=\sqrt3/6$，得两解 $(\pm\sqrt3/6,-1/6)$。相同的 $\|g\|$ 保证相同的右端估计，却不保证左端高于目标半径。
 
 </div>
+
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1** 方程为 $(3+|p|)p=6$，所以 $p>0$ 且 $p^2+3p-6=0$。唯一解是 $p=(\sqrt{33}-3)/2$，移位量 $\lambda=p$。矩阵 $3+\lambda>0$，证书成立。利用 $6=3p+p^2$ 可直接化简最优值为 $-3p^2/2-2p^3/3$；这也等于把该根代回原模型所得的值。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2** $\ell=2$，端点矩阵为 $\operatorname{diag}(0,0,3)$，最短解 $p_0=(0,0,1)$。所需步长是 $\ell/\sigma=2$，故 (21.5) 给 $p=(u,v,1)$、$u^2+v^2=3$。它不是两个离散点，因为最低特征空间是二维。代入模型，线性项是 $-3$，二次项是 $(-2\cdot3+1)/2=-5/2$，三次项为 $8/3$，总值 $-17/6$。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3** 对 $p>0$，导数为 $1/2-2p+p^2$，取较大根 $p_+=1+1/\sqrt2$，二阶导数 $-2+2p_+>0$。但是移位量 $\lambda=p_+<2$，移位矩阵 $-2+\lambda<0$，故不是全局极小点。对 $p<0$，导数变为 $1/2-2p-p^2$，其负根为 $p_-=-1-\sqrt{3/2}$。此时 $\lambda=|p_-|>2$，方程与正定性均成立，故它是唯一的全局极小点。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4** 普通根时移位矩阵正定，$y\ne p$ 在 (21.3) 的第一项已给严格正差。谱端点由 (21.5)，若补量为零则只能取 $w=0$；若补量严格为正且核非零，任一补量都有不同的反号伙伴，故不唯一。在补量为零的奇异情形，第一项允许 $y-p\in W$，但 $p=p_0\perp W$，沿任意非零核向量去到 $y$ 会使 $\|y\|>\|p\|$，于是 (21.3) 的第二项严格为正。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5** $g=0$ 且 $\ell>0$ 时，证书要求在最低特征空间内取任一长度 $\ell/\sigma$ 的向量。因此
+$$
+ v(\sigma)=-\tfrac{\ell}{2}(\ell/\sigma)^2
+            +\tfrac{\sigma}{3}(\ell/\sigma)^3
+           =-\frac{\ell^3}{6\sigma^2},\qquad
+ v'(\sigma)=\frac{\ell^3}{3\sigma^3}=\frac{r(\sigma)^3}{3}.
+$$
+若 $H\succeq0$，二次与三次项都非负，三次项只在零点消失。唯一极小点为零，$v(\sigma)=0$、$r(\sigma)=0$，公式依然成立。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1** 对 $t\ne0$ 有 $f''(t)=L|t|$，连续延拓到零的值为零，也等于直接从 $f'$ 得到的二阶导数。因为 $\bigl||t|-|s|\bigr|\le |t-s|$ 且取 $s=0$ 时取等，Lipschitz 常数恰为 $L$。在零点梯度、Hessian 都是零，真实增量正是 $L|p|^3/6$；与 $\sigma|p|^3/3$ 比较，条件正好是 $\sigma\ge L/2$。这给的是统一上包络条件的锐性，不是在宣称更小的系数对每个函数都失败。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2** 此时 $g=\mu x>0$、$H=\mu>0$，所以移位方程令步为负，$p=-r$。证书等价于 $\mu r+\sigma r^2=\mu x$，正根唯一。故 $0<r<x$，且 $x_+=x-r=(\sigma/\mu)r^2\le(\sigma/\mu)x^2$。从任意正的 $x$ 开始新点都更小且仍为正，所以序列单调趋于某个非负极限；取步长方程的极限，因 $r=x-x_+\to0$，该极限只能为零。又 $x=r+(\sigma/\mu)r^2$ 给 $r/x\to1$，于是 $x_+/x^2\to\sigma/\mu$，近零处确为二次收敛。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3** 起点梯度为零、二阶导数为 $-1$，所以最优步为 $p=\pm1/\sigma$。在从零到这些步端点的线段上，$|x|\le 1/\sigma\le1$，而 $f''(x)=3x^2-1$ 在 $[-1,1]$ 上的 Lipschitz 常数为 $6$。因此这一步允许用相同 Taylor 估计，$\sigma\ge L/2$。直接计算
+$$
+ f(0)-f(p)=\frac{1}{2\sigma^2}-\frac{1}{4\sigma^4}
+           \ge \frac{1}{6\sigma^2}=\frac{\sigma}{6}|p|^3
+$$
+对 $\sigma\ge3$ 成立。另有 $|f'(p)|=|p|(1-p^2)\le1/\sigma\le(\sigma+3)|p|^2$，且 $f''(p)=-1+3/\sigma^2\ge-1-6/\sigma=-(\sigma+6)|p|$，三项均核对了。全空间的 Hessian 并不 Lipschitz，所以不能用这个局部估计直接声称适用于全空间迭代的统一常数。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4** 梯度界为 $2r^2$，要求 $r\le1/(2\sqrt2)$；曲率界为 $-3r$，要求 $r\le1/6$。因此同时达到两条的阈值是 $\rho=1/6$。代入 (22.4) 得 $N\ge6(1/6)/(1\cdot(1/6)^3)=216$。查的是某个同一新点对应的最小步长，并非分别找梯度最小和曲率最好的两个不相同的点。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5** $c=\sigma/6-\sigma/24-\sigma/24=\sigma/12>0$，所以模型残差与少量未消掉的负曲率一共只用掉原下降预算的一半。取一维 $g=0,H=-1$，$p=0$ 时模型梯度残差为零，但 $r=0$ 会把第二条变成 $-1\ge0$，不成立。只按梯度残差停，就在一个负曲率的驻点错误宣布「再也没有下降方向」；实际上 $p=\pm1/\sigma$ 在模型中都给严格下降。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1** 平移变量配方：
+$$
+ a\cdot y+b+\frac{\|y-x\|^2}{2\lambda}
+ =a\cdot x+b-\frac{\lambda\|a\|^2}{2}
+       +\frac{\|y-(x-\lambda a)\|^2}{2\lambda}.
+$$
+因此近端点为 $x-\lambda a$，包络为 $a\cdot x+b-\lambda\|a\|^2/2$。近端目标的超额恰好等于 (23.2) 的右侧平方项，故对每个测试点都是等号。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2** 指标函数始终非负，所以每个弱收敛序列都满足零函数的下界。对于任意固定 $x\in\ell^2$，取
+$$
+              y_n=x-\langle x,e_n\rangle e_n\in C_n.
+$$
+有 $F_n(y_n)=0$，并且 $\|y_n-x\|=|\langle x,e_n\rangle|\to0$。这给出强恢复。由正交投影的勾股分解，距 $x$ 最近的 $C_n$ 中点就是 $y_n$；任何 $\lambda>0$ 的近端点都等于它，直接得到强收敛到 $x$，即零函数的近端点。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3** 若 $x_n\to x$ 强，则
+$$
+   |\langle e_n,x_n\rangle|
+       \le \|x_n-x\|+|\langle e_n,x\rangle|\longrightarrow0.
+$$
+所以强下界和取 $x_n=x$ 的强恢复均指向零。任何 Mosco 极限的弱下界应用于常数列会给 $F(x)\le0$；任意强恢复列的值仍趋于零，又给 $F(x)\ge0$。可是一旦取 $x_n=-e_n\rightharpoonup0$，却有 $F_n(x_n)=-1$，违反这个唯一候选极限的弱下界。由 23.1，近端点 $x-\lambda e_n$ 距目标 $x$ 恒为 $\lambda$，包络 $\langle e_n,x\rangle-\lambda/2$ 趋于 $-\lambda/2$ 而非零。两种响应都能诊断缺失的弱下界。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4** 若 $x_n\rightharpoonup x$，每个固定坐标均收敛。对任意正整数 $k$，
+$$
+ \liminf_n F_n(x_n)
+       \ge \frac12\sum_{j=1}^k a_j|x_j|^2.
+$$
+令 $k\to\infty$ 得弱下界。若 $F(x)<\infty$，记 $x^{[k]}$ 为只取前 $k$ 坐标的截断；选严格递增的阈值 $N_k$，使 $n\ge N_k$ 就有 $|F_n(x^{[k]})-F(x^{[k]})|\le 1/k$。当 $N_k\le n<N_{k+1}$ 时取 $x^{[k]}$，所得序列在 $\ell^2$ 强收敛，同时能量趋于 $F(x)$。无限值时无需控制恢复的上界。
+
+各坐标的唯一最优点为 $y_{n,j}=x_j/(1+\lambda a_{n,j})$。它确实是整体候选：$|y_{n,j}|\le |x_j|$，而 $a/(1+\lambda a)^2\le 1/(4\lambda)$ 保证该点能量有限。逐项求和坐标最小值不等式便得全局最优；用 $a_j$ 替换 $a_{n,j}$ 得极限近端点。坐标逐点收敛和平方可和支配也直接验证了强收敛。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5** 在中间插入固定输入处的 $J_\lambda^{F_n}x$。由非扩张性，
+$$
+ \|J_\lambda^{F_n}x_n-J_\lambda^Fx\|
+   \le \|x_n-x\|+\|J_\lambda^{F_n}x-J_\lambda^Fx\|.
+$$
+第一项由输入强收敛趋于零；第二项是 (23.4) 的固定输入结论。并不需要 $F_n$ 可微。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** 配方或对近端目标求梯度得
+$$
+ J_\lambda^F x=\frac{x}{1+\alpha\lambda},\qquad
+ e_\lambda F(x)=\frac{\alpha\|x\|^2}{2(1+\alpha\lambda)}.
+$$
+关于 $x$ 的梯度为 $\alpha x/(1+\alpha\lambda)=(x-J_\lambda^Fx)/\lambda$，关于 $\lambda$ 的导数为 $-\alpha^2\|x\|^2/(2(1+\alpha\lambda)^2)$，是同一残差向量的负半平方范数。两个导数分别核对了 (24.1) 与 (24.2)。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 加法常数不影响极小点，所以任意输入、任意正参数的近端映射保持原样。极小值则平移，$e_\lambda F_n(x)=e_\lambda F(x)+(-1)^n$，任何固定参数、任何固定输入处都没有极限。若存在某个真下半连续凸的 Mosco 极限，定理 24.3 的必要方向会保证这些有限包络值收敛，矛盾。失败与所提名的极限函数无关。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** 指标函数的近端点是 $P_{C_n}x$，包络是 $\|x-P_{C_n}x\|^2/(2\lambda)$。因此任取一个正尺度及一个输入，投影的强收敛便同时给定理要求的近端映射收敛和高度归一化。所得 Mosco 条件为：(i) 每个沿指标趋于无穷的子列 $x_{n_k}\in C_{n_k}$ 若弱趋于 $x$，则 $x\in C$；(ii) 对每个 $x\in C$，存在 $x_n\in C_n$ 强趋于它。第一个条件保证指标在有有限下极限时不会在集合外取有限极限；反向可用同一个弱极限补齐漏掉的索引再应用弱下界。第二个条件就是在集合内取到有限恢复值；原恢复序列须最终在集合内，有限前缀可任选 $C_n$ 中的点。集合外没有额外恢复要求。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 固定 $\lambda$，所有 $J_\lambda^{F_n}$ 及极限映射都为 $1$-Lipschitz；再由逐点强收敛可用任意紧集的有限 $\delta$-网控制其余点，误差不超过网点误差加 $2\delta$。对包络，记梯度为 $u_n$。任选固定输入 $x_0$，$u_n(x_0)$ 强收敛，所以范数统一有界。若一个球半径 $R$、中心 $x_0$，则球内 $\|u_n(x)\|\le \sup_n\|u_n(x_0)\|+R/\lambda$，极限梯度也满足同样的界。沿球内线段积分，得到全体包络和极限共同的 Lipschitz 常数 $L$。对容纳紧集的球作同样的有限网估计，网外误差最多增加 $2L\delta$；网点处的包络值逐点收敛，最后令 $\delta$ 降为零。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 固定 $x$ 并记 $u_n=(x-J_\lambda^{F_n}x)/\lambda$。上一章的固定尺度强收敛使 $\sup_n\|u_n\|$ 有限。由 $(x-J_\lambda^{F_n}x)/\lambda\in\partial F_n(J_\lambda^{F_n}x)$，
+$$
+ J_\lambda^{F_n}x
+   =J_{\lambda_n}^{F_n}\bigl(x+(\lambda_n-\lambda)u_n\bigr).
+$$
+非扩张性给出
+$$
+ \|J_{\lambda_n}^{F_n}x_n-J_\lambda^Fx\|
+ \le \|x_n-x\|+|\lambda_n-\lambda|\|u_n\|
+                  +\|J_\lambda^{F_n}x-J_\lambda^Fx\|.
+$$
+三项依次由输入、尺度及固定输入尺度的近端结论趋于零。这里只需要固定尺度处的残差有界。
+
+</div>
+
+## 第二十五章
+
+[返回本章](25_ekeland_variational_principle_and_small_slopes.md)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 令 $x_*=\log\varepsilon-\max(0,\log\lambda)$。距离为 $\max(0,\log\lambda)\le\lambda$，函数值不增，且 $e^{x_*}\le\varepsilon/\lambda$。由严格凸性，
+$$
+ e^y>e^{x_*}+e^{x_*}(y-x_*)\ge e^{x_*}-(\varepsilon/\lambda)|y-x_*|
+                      \qquad(y\ne x_*).
+$$
+因此满足全部条件。下界零没有取到，证书限制的是下降斜率，不是声称找到了原函数的极小点。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 此时 $\kappa=\varepsilon/\lambda=1$。若 $x_*>0$，取 $0\le y<x_*$，则 $F(y)+|y-x_*|=x_*=F(x_*)$，违反严格不等式。而 $x_*=0$ 确有 $F(y)+|y|=2y>0$ 对 $y>0$ 成立。所需距离是 $d(x_*,x_0)=\varepsilon=\lambda$，所以不能普遍把 (25.1) 的距离区间再缩小。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 闭集 $C$ 用继承距离是完备的，故 (25.1) 在 $C$ 内成立。令 $z_t=x_*+t(y-x_*)$，对 $0<t\le1$ 凸性保证 $z_t\in C$。取 $y\ne x_*$ 时代入证书，除以 $t$ 后令 $t\downarrow0$，得到
+$$
+             DF(x_*)[y-x_*]\ge-(\varepsilon/\lambda)\|y-x_*\|.
+$$
+若 $y=x_*$ 两侧都为零。这只控制沿线段朝可行方向的下降，不能无条件沿相反方向测试。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 沿线段把梯度差积分，得到
+$$
+ F(x_0+h)\le F(x_0)+\langle\nabla F(x_0),h\rangle+\frac L2\|h\|^2 .
+$$
+取 $h=-\nabla F(x_0)/L$，右边为 $F(x_0)-\|\nabla F(x_0)\|^2/(2L)$。因左边至少为 $\inf F$，所以 $\|\nabla F(x_0)\|\le\sqrt{2L\varepsilon}$。这个直接上界控制的就是原点 $x_0$，但需要全局梯度 Lipschitz；Ekeland 可以只用可微性或只读度量斜率，却允许在所给距离内另找一点。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** $F(x)-F(T(x))=(1-e^{-1})e^{-x}>0$，但 $d(x,T(x))=1$。令 $x\to+\infty$，下降量趋零，不能用任何固定正的 $\kappa$ 下界它。虽然函数值按步下降到零，但每步仍走一单位，路程无限，$T$ 没有不动点并不反驳推论。
+
+</div>
+
+## 第二十六章
+
+[返回本章](26_mountain_pass_deformation_and_palais_smale.md)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+**26.1** 从 $0$ 到 $2$ 的每条连续路径都经过 $1$，故其最高能量至少为 $\Phi(1)=1/4$。直线路径只在 $[0,2]$ 内移动，该区间上 $\Phi$ 在 $1$ 处达最大值 $1/4$，所以 $c=1/4$。且 $\Phi'(1)=1-1^3=0$。路径最高值比较与全空间下确界无关；允许路径跑到负无穷的低能量区域也绕不开必经点。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+**26.2** 当能量仍在 $[c-\varepsilon,c+\varepsilon]$ 内，截断恰为一，故能量以速度一减小。起点不超过上端，到下端的最长期限就是两个端点的差 $2\varepsilon$。未经控制的 $-\nabla\Phi/\|\nabla\Phi\|^2$ 在梯度趋零时速度可能发散，在临界点甚至没有定义；不能用它来保证存在一个连续且有限时间内有界的形变。截断与梯度下界共同限定了这里可以使用单位能量下降的位置。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+**26.3** 一切路径在 $x=0$ 处的能量至少是一，沿 $y=0$ 的线段实现最大值一，故 $c=1$。$(0,0)$ 是临界点，Hessian 是 $\operatorname{diag}(-4,1)$，在两个坐标方向分别弯向相反，是鞍点。该函数的子水平集在 $\mathbb R^2$ 有界，因此每个能量趋到一的序列有收敛子列，尤其满足梯度也趋零的序列符合 $(\mathrm{PS})_1$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+**26.4** 写 $W_\rho(y)=e^{-y}+\rho y^2/2$。它严格凸且趋于无穷（两端），唯一最小点满足 $\rho y_\rho=e^{-y_\rho}$，所以 $y_\rho>0$。一切路径在 $x=0$ 处能量至少 $1+W_\rho(y_\rho)$；水平线段 $y=y_\rho$ 实现它。因此
+$$
+                 c_\rho=1+W_\rho(y_\rho),\qquad x_*=(0,y_\rho).
+$$
+该点确为临界点。若 $\rho\downarrow0$ 而 $y_\rho$ 有有界子列，等式左侧趋零、右侧保持正下界，矛盾，故 $y_\rho\to\infty$。又 $W_\rho(y_\rho)=e^{-y_\rho}(1+y_\rho/2)\to0$，所以 $c_\rho\to1$，虽有临界值收敛，临界点本身却向无穷远逃去。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+**26.5** $\nabla\Phi(x)=4(\|x\|^2-1)x$。对每个单位基向量 $e_j$，有 $\Phi(e_j)=0$、$\nabla\Phi(e_j)=0$。任意不同基向量间距离为 $\sqrt2$，故没有强收敛子列，$(\mathrm{PS})_0$ 失败。但对每个 $y\in\ell^2$，$\langle e_j,y\rangle=y_j\to0$，故弱极限为零，其能量 $\Phi(0)=1$。这也说明一般不能把形变论证最后所需的强紧性换成弱紧性。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**27.1 解。** 取 $v(t)=1/(1+t)$。平方积分为
+$$
+ \int_0^\infty v(t)^2dt=
+ \left[-\frac1{1+t}\right]_{0}^{\infty}=1 .
+$$
+然而任意 $T>0$，$\int_0^T v(t)dt=\log(1+T)$，当 $T\to\infty$ 趋于无穷。于是仅知道 $\int_0^\infty\|x'(t)\|^2dt$ 有限，不能由一般积分不等式推出 $\int_0^\infty\|x'(t)\|dt$ 有限。梯度不等式所提供的附加能量变换恰好补上这一缺口。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**27.2 解。** 梯度流满足 $x'=-x$，初值给 $x(t)=2e^{-t}$，故 $\ell=0$，$e(t)=2e^{-2t}$。梯度范数满足 $|F'(x)|=|x|=\sqrt{2F(x)}$，因此可取 $\theta=1/2,c=\sqrt2$。定理27.1 的尾长度界为
+$$
+ \frac{e(t)^{1/2}}{\sqrt2(1/2)}
+   =2e^{-t}.
+$$
+直接计算真实尾长 $\int_t^\infty|x'(s)|ds=\int_t^\infty 2e^{-s}ds=2e^{-t}$，故正好取等。能量衰减也满足命题27.2 的第二式 $e(t)=e(0)e^{-2t}$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**27.3 解。** 由 $x'=-x^3$ 得 $(x^{-2})'=2$，所以初值为一时
+$$
+ x(t)=(1+2t)^{-1/2},
+ \qquad e(t)=\tfrac14(1+2t)^{-2}.
+$$
+位置衰减为 $t^{-1/2}$，能量衰减为 $t^{-2}$。梯度范数 $|x|^3=(4e)^{3/4}$，可取 $\theta=3/4,c=4^{3/4}$。命题27.2 的能量指数 $1/(2\theta-1)=2$、位置指数 $(1-\theta)/(2\theta-1)=1/2$ 均相符；由于此例梯度不等式正好取等，代入常数与初始能量得到的能量上界也为其精确式。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**27.4 解。** 正半轴上的梯度为 $\sqrt x$，故 $x'=-\sqrt x$。在未到零以前，$(\sqrt x)'=-1/2$，由初值给 $\sqrt{x(t)}=1-t/2$。于是 $x(t)=(1-t/2)^2$ 当 $0\le t\le2$，之后取零，首次到零的时间为二。梯度不等式精确为
+$$
+ |F'(x)|=|x|^{1/2}=(3/2)^{1/3}F(x)^{1/3}.
+$$
+所以 $\theta=1/3,c=(3/2)^{1/3}$、$e_0=2/3$。由于 $1-2\theta=1/3$，命题27.2 给有限时间上界
+$$
+ \frac{e_0^{1/3}}{c^2(1/3)}
+ =3(2/3)^{1/3}(2/3)^{2/3}=2.
+$$
+该上界与精确到零时间相等。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**27.5 解。** 强凸性给任意 $y$
+$$
+ F(y)\ge F(x)+\langle\nabla F(x),y-x\rangle+\tfrac m2\|y-x\|^2 .
+$$
+对右侧的位移配方，
+$$
+ \langle\nabla F(x),z\rangle+\tfrac m2\|z\|^2
+ =\tfrac m2\|z+\nabla F(x)/m\|^2
+      -\frac{\|\nabla F(x)\|^2}{2m}
+ \ge-\frac{\|\nabla F(x)\|^2}{2m}.
+$$
+取 $y=x_*$ 得 $F(x_*)\ge F(x)-\|\nabla F(x)\|^2/(2m)$，即所求不等式。沿梯度流定义 $e_*(t)=F(x(t))-F(x_*)\ge0$，则 $e_*'\le-2me_*$，积分给 $e_*(t)\le e_*(0)e^{-2mt}$，从而极限能量确为 $F(x_*)$。此后可以采用定理27.1，令 $\theta=1/2,c=\sqrt{2m}$ 得位置尾距不超过 $\sqrt{2e_*(t)/m}$；强凸性也保证极小点唯一。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**28.1 解。** 固定步长 $h=1/5$、梯度 Lipschitz 常数 $L=4$，满足 $0<h<2/L=1/2$。由28.4节的计算可取
+$$
+         a=\frac1h-\frac L2=5-2=3>0,
+ \qquad b=\frac1h+L=5+4=9 .
+$$
+于是每步下降至少为 $3d_k^2$，下一点梯度范数至多为 $9d_k$。这两项均来自已验证的 Lipschitz 梯度条件及固定梯度步，而不是来自仅观察到目标函数在数值上逐次变小。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**28.2 解。** 先求 $\gamma=ac^2/b^2=2\cdot4/16=1/2$。在 $\theta=1/2$ 时 (28.7) 变为 $e_{k-1}-e_k\ge e_k/2$，因此
+$$
+          e_k\le\frac23 e_{k-1}.
+$$
+从 $e_K=1$ 起，$m$ 步后的上界为 $(2/3)^m$。要不超过 $1/100$，须 $m\log(3/2)\ge\log100$，所以可取
+$$
+           m=\left\lceil\frac{\log100}{\log(3/2)}\right\rceil=12.
+$$
+精确核对 $(2/3)^{11}>1/100$、$(2/3)^{12}<1/100$，因此十二步是这个统一上界保证的步数，实际序列可能更早满足要求。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**28.3 解。** 例28.3 已证明 $x_k\sim(2hk)^{-1/2}$，故
+$$
+ \lim_{k\to\infty}k x_k^2=\frac1{2h}=2.
+$$
+又 $F(x_k)=x_k^4/4$，因此
+$$
+ \lim_{k\to\infty}k^2 F(x_k)
+ =\frac14\left(\frac1{2h}\right)^2=1.
+$$
+两个极限都是严格正的有限数，所以能量 $k^{-2}$、位置 $k^{-1/2}$ 的上界幂次准确反映了这条具体迭代的真实速度，不能把此例误说成指数衰减。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**28.4 解。** 记点为 $x_k=(s_k,y_k)$，能量 $F(x_k)=1/(k+1)\downarrow0$，故 $e_k=1/(k+1)$。本步能量差为
+$$
+       e_k-e_{k+1}=\frac1{(k+1)(k+2)}.
+$$
+步长平方是 $(k+2)^{-2}+(y_k-y_{k+1})^2$。第一项不超过能量差；因 $y_k\ge y_{k+1}\ge0$，第二项也不超过 $y_k^2-y_{k+1}^2=e_k-e_{k+1}$。所以 $d_k^2\le2(e_k-e_{k+1})$，即充分下降可取 $a=1/2$。梯度 $\nabla F=(0,2y)$，在线段的这些点上精确满足 $\|\nabla F(x_k)\|=2e_k^{1/2}$，梯度不等式取 $c=2,\theta=1/2$。但相对误差比值为
+$$
+ \frac{\|\nabla F(x_{k+1})\|}{d_k}
+ \ge \frac{2/\sqrt{k+2}}{\sqrt{2/((k+1)(k+2))}}
+ =\sqrt{2(k+1)}\longrightarrow\infty.
+$$
+所以不存在统一常数 $b$。而 $s_k=\sum_{j=0}^{k-1}1/(j+2)$ 由调和级数发散而趋无穷，尽管 $y_k\to0$，整个位置序列并不收敛。此例明确展示相对误差条件不能省略。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**28.5 解。** 此处 $\Phi(e_N)=e_N^{1/2}/(1/2)=2/10=1/5$，$b/a=2$。由 (28.3) 直接得到
+$$
+ \sum_{k=N}^\infty d_k
+ \le \frac1{20}+2\cdot\frac15
+ =\frac9{20}.
+$$
+定理还给 $\|x_N-x_\infty\|\le9/20$。两者使用同一上界，但余下总步长可能大于直线距离，所以不能仅从距离界反向推出相同的总步长界。
+
+</div>

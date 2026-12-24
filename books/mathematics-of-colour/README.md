@@ -22,6 +22,14 @@
 13. [周期叠层要多厚，才能忘掉最下面的底色](13_periodic_diffuse_stacks_and_backing_memory.md)
 14. [两种油墨各印多少，不等于知道它们怎样重叠](14_halftone_spectral_area_and_overprint_overlap.md)
 15. [为什么先取幂再平均，可能更接近实际印样](15_yule_nielsen_power_means_and_identifiability.md)
+16. [两两叠印面积都一样，三墨同叠还能差多少](16_three_ink_overlap_bounds_and_spectral_interactions.md)
+17. [网点错开以后，重叠怎样从掩膜频谱读出](17_periodic_registration_pair_and_triple_mask_correlations.md)
+18. [换几盏灯再拍，哪些光谱成分就能分开](18_multiple_illuminants_and_spectral_identifiability.md)
+19. [总曝光时间固定，怎样把灯照在最缺信息的地方](19_illumination_exposure_design_and_noise_models.md)
+20. [纸面发出较长波的光，反射率为什么不再是一列数](20_fluorescent_bispectral_matrices_and_power_units.md)
+21. [发出来的荧光又被吸收，怎样把每一轮的去向算清](21_fluorescent_reabsorption_paths_and_energy_accounting.md)
+22. [连续光谱反射率怎样确定物体色立体的边界](22_continuous_reflectance_zonoid_support_faces_and_discretization.md)
+23. [物体色立体的体积与最优反射带的条件](23_object_colour_solid_volume_and_conditional_optimal_spectral_bands.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -32,3 +40,5 @@
 前三章把光谱、色度与原色的可配范围分开。第四章辨认线性光与数字编码；第五章在固定参考白下构造 CIELAB，说明它的可逆范围及色差度量。第六章用最小列依赖分类可精确换灯的照明倍数，并给出球模型的最坏误差；第七章在有界反射率集合上求给定读数的新通道范围。第八章比较线性显示色域的最近投影与保方向映射；第九章在固定白下推导编码舍入对 Lab 色差的最坏与均方影响。
 
 第十章用两股通量计算纸层等散射材料怎样反射和透射，第十一章给出两种有效光学厚度的唯一反演、可行域和变暗时的误差界限。
+
+第二十章把纸面荧光的输入/输出波段拆成双谱表，核对光子与功率、逐行辨识；第二十一章以内部再吸收路径、出口可达性及几何尾界核对能量账。

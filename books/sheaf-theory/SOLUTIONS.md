@@ -1000,3 +1000,466 @@ $$
 **解。** 两顶点都为 $k^2$，以 $1,y$ 为基，箭头为 $(I,N)$，$N=\left(\begin{smallmatrix}0&0\\1&0\end{smallmatrix}\right)$。交换第一条箭头迫使两个顶点的端同态是同一个矩阵；交换第二条则要求与 $N$ 交换。直接乘矩阵得到所有这样的矩阵为 $uI+vN$，端同态空间二维。对应于 $k(p)\oplus k(p)$ 的表示为 $(I,0)$，端同态可任取一个二阶矩阵，空间四维。两者不可同构；零点相同不意味着局部幂零结构相同。
 
 </div>
+
+
+
+## 第三十章
+
+[返回章末习题](30_projective_plane_diagonal_and_beilinson_filtration.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** 用第二条直线的标架 $(y_0,1,y_2)$ 将第一条的向量 $(1,x_1,x_2)$ 减去 $x_1$ 倍，剩下 $(1-x_1y_0,0,x_2-x_1y_2)$。因此两个分量是
+$$
+1-x_1y_0,\qquad x_2-x_1y_2 .
+$$
+第一条迫使 $x_1$ 为单位，且 $y_0=x_1^{-1}$；第二条给 $y_2=x_2/x_1$。所以双商环就是 $k[x_1,x_1^{-1},x_2]$，这也正是第一图中同时满足 $X_1\ne0$ 的环。第一条关系在原多项式整环中非零；模去后余环是 $k[x_1,x_1^{-1},x_2,y_2]$，仍为整环。第二条在其中非零，所以两者按所写顺序组成正则序列。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 不扭转时，(30.3) 在零次上同调的映射 $W\to H^0(\mathcal O(1))$ 把线性函数作为截面，正是恒等，其余线丛上同调为零，故 $Q^\vee$ 的全部上同调为零。扭转 $-1$ 时，中项 $W\otimes\mathcal O(-1)$ 无上同调，右项 $\mathcal O$ 只有一维零次，故 $Q^\vee(-1)$ 只有 $H^1=k$。扭转 $1$ 时，等式变为截面乘法 $W\otimes W\to\operatorname{Sym}^2 W$，是满射，两项的高次上同调均为零。故只有零次上同调，等于由 $w\otimes v-v\otimes w$ 张成的乘法核。取基，将六种无序二次基单项式分别读出，三个不同基对各有两个乘积相同的有序张量，它们的差各留一维，因此 $\bigwedge^2 W\to H^0(Q^\vee(1))$ 为同构。特征二中差写成和，三组支持在不同的基对上，仍线性独立；图式无需除以 $2$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 各扭转点层的高次上同调消失，因为它由仿射点的有限闭嵌入直接推出；零次分别为 $k,\mathcal L_p,\mathcal L_p^{\otimes2}$。因此三列直接组成局部自由分解
+$$
+0\longrightarrow \mathcal L_p^{\otimes2}\otimes\det Q^\vee
+ \longrightarrow \mathcal L_p\otimes Q^\vee
+ \longrightarrow\mathcal O
+ \longrightarrow k(p)\longrightarrow0 .
+$$
+中间到右边的映射将 $s\otimes\lambda$ 送到 $\lambda(s)$，其中 $s\in\mathcal L_p$ 被看作 $V$ 的向量，$\lambda$ 是消灭当前直线的泛函。以 $p$ 的向量 $(1,0,0)$ 标记 $\mathcal L_p$。在 $X_0\ne0$ 的图内，若当前直线向量是 $(1,u,v)$，则这样的泛函有以 $(-u,1,0)$、$(-v,0,1)$ 为基的标架。从而映射分量是 $-u,-v$，同时消去两个变量，余核为 $k[u,v]/(u,v)=k$。其余地方至少一个局部分量可逆，余核消失，故这确是一点的层。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** $r=2$ 时 $\mathcal O(-1)$ 无上同调；$r=1$ 时只保留 $H^0(\mathcal O)=k$，因移位而在总次数 $-1$；$r=0$ 时只保留 $H^0(\mathcal O(1))=W$，在总次数 $0$。于是所得短正合列是
+$$
+0\longrightarrow Q^\vee\longrightarrow W\otimes_k\mathcal O
+ \longrightarrow\mathcal O(1)\longrightarrow0 .
+$$
+在一个点代表的直线 $\ell$ 上，第一映射把 $(V/\ell)^\vee$ 的函数通过商映射延拓为 $V$ 上消灭 $\ell$ 的函数，第二个映射把这些函数限制到 $\ell$。所以这不是任意选取两项同维的序列，而正是 (30.3) 的对偶万有序列。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** $r=0,1$ 分别为 $\mathcal O(-1),\mathcal O(-2)$ 的全局复形，无上同调；只剩 $r=2$ 列的 $\mathcal O(-3)$。在三重交叠上，$X_0^{-1}X_1^{-1}X_2^{-1}$ 的总齐次次数为 $-3$，三个指数均负，故按 (30.5) 它给出 $H^2$ 的一个基。它的 Čech 次数是 $2$，列次数是 $-2$，总上同调次数为 $0$。保留的层为这条一维上同调线张量 $\det Q^\vee$；按式 (30.3)，选择坐标基以标记常数线后，得到的就是 $\mathcal O(-1)$，不带导出移位。
+
+</div>
+
+## 第三十一章
+
+[返回章末习题](31_beilinson_quiver_and_projective_plane_derived_equivalence.md#习题)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 取三个幂等元、六个箭头 $a_{x_i},b_{x_i}$，再取 $b_{x_j}a_{x_i}$（$0\le i\le j\le2$）作为二次基。未加关系时每个 $i<j$ 的两条路径对应同一个二次单项式 $x_i x_j$；唯一需要的就是 $b_{x_j}a_{x_i}-b_{x_i}a_{x_j}=0$，共三条，且分属不同基对所以独立。已选六个二次基元的像正好是六个单项式，没有再多关系。
+
+逐顶点取 $P_j e_i=e_j A e_i$，可得维数向量
+$$
+\dim P_0=(1,0,0),\quad
+\dim P_1=(3,1,0),\quad
+\dim P_2=(6,3,1).
+$$
+箭头 $a_w=e_1 a_w e_0$ 在右模上要从 $M e_1$ 开始右乘，结果落在 $M e_0$；$b_w$ 同理由顶点 $2$ 指向 $1$。这就是右模箭头与端同态本身方向相反的原因。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 对 $S_1$，(31.3) 给 $0\to W\otimes P_0\to P_1\to S_1\to0$。应用 $L$，成为放在 $-1,0$ 次的 $W\otimes\mathcal O\to\mathcal O(1)$；它是没有共同零点的坐标给出的评价满射，核为 $Q^\vee$。因此 $L(S_1)\simeq Q^\vee[1]$。
+
+对 $S_2$，同理有
+$$
+0\longrightarrow\bigwedge^2 W\otimes P_0\longrightarrow W\otimes P_1
+ \longrightarrow P_2\longrightarrow S_2\longrightarrow0 .
+$$
+在层侧它给出三项 $\bigwedge^2 W\otimes\mathcal O\to W\otimes\mathcal O(1)\to\mathcal O(2)$，位于 $-2,-1,0$ 次。这是三个坐标的 Koszul 序列去掉最左一项（若首个微分符号相反，将该项乘 $-1$ 即得同一复形）。完整序列左端为 $\bigwedge^3 W\otimes\mathcal O(-1)$。每点至少有一个坐标为单位，完整 Koszul 复形局部可收缩，故只有截断后 $-2$ 次保留这一核。结论为
+$$
+L(S_2)\simeq\bigl(\det W\otimes_k\mathcal O(-1)\bigr)[2].
+$$
+不选择 $W$ 的体积基，$\det W$ 就应保留。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 用非零泛函 $\alpha,\beta\in W^\vee$ 分别表示 $p,q$，两个模的相邻箭头族都用各自同一个泛函。对 $M_p$ 的投射分解取 $\operatorname{Hom}_A(-,M_q)$；每个 $\operatorname{Hom}_A(P_i,M_q)$ 按 $e_i$ 处的值认成 $k$。于是计算 Ext 的三项依次为 $k^3,\ W^\vee\oplus W^\vee,\ \bigwedge^2 W^\vee$，由 (31.4)–(31.5) 读出
+$$
+\begin{aligned}
+(c_0,c_1,c_2)&\longmapsto (c_1\beta-c_0\alpha,\ c_2\beta-c_1\alpha),\\
+(\xi,\eta)&\longmapsto \alpha\wedge\xi-\beta\wedge\eta .
+\end{aligned}
+$$
+若 $p=q$，可选 $\beta=\alpha$，首映射的核为三数全相同、秩为二；第二映射的像为 $\alpha\wedge W^\vee$，也有秩二。于是 $j=0,1,2$ 的维数为 $1,2,1$。若 $p\ne q$，两泛函线性无关，首映射单射，第二映射满射（补第三基向量，三个基本外积均可生成）。总维数依次是 $3,6,3$，故这一复形无上同调，所有 Ext 都为零。任何 $j>2$ 的 Ext 由投射分解的长度知为零。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 第 $i$ 个顶点的复形是 $R\Gamma(X,\mathcal O(3-i))$。三处扭转非负，高次均消失，$H^0$ 的维数按单项式为 $(10,6,3)$。路径长度为正的理想是幂零的，必杀死每个简单模；商代数 $k^3$ 的三个坐标简单模恰是 $S_i$。所以在有限右模的 Grothendieck 群中，逐点维数给出三个简单组分的重数。用解 31.1 的三个投射维数向量解方程：
+$$
+(10,6,3)=1(1,0,0)-3(3,1,0)+3(6,3,1),
+$$
+即 $[R(\mathcal O(3))]=[P_0]-3[P_1]+3[P_2]$。在几何侧，三个坐标无公共零点，因此完整 Koszul 复形在扭转后给
+$$
+0\longrightarrow\det W\otimes\mathcal O
+ \longrightarrow\bigwedge^2 W\otimes\mathcal O(1)
+ \longrightarrow W\otimes\mathcal O(2)
+ \longrightarrow\mathcal O(3)\longrightarrow0 .
+$$
+在 Grothendieck 群中取交替和，得到 $[\mathcal O]-3[\mathcal O(1)]+3[\mathcal O(2)]$，由 $L(P_i)=E_i$ 与模侧相合。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 对简单模 $S_2$ 的分解取 $\operatorname{Hom}_A(-,S_0)$。$S_0 e_1=S_0 e_2=0$，而 $S_0e_0=k$，所以前两项为零，末项为 $(\bigwedge^2 W)^\vee$。于是 $\operatorname{Ext}^2_A(S_2,S_0)$ 是一个三维非零空间。有此下界，再用定理 31.1 给出的长度二上界，有限维右模范畴的整体维数恰为二。
+
+几何侧 $L(S_0)=\mathcal O$，且解 31.2 给出 $L(S_2)=(\det W\otimes\mathcal O(-1))[2]$。因此二阶扩张在几何侧为从 $(\det W\otimes\mathcal O(-1))[2]$ 到 $\mathcal O[2]$ 的导出 Hom，也就是 $\operatorname{Hom}_k(\det W,W)$。将 $\varphi\in(\bigwedge^2 W)^\vee$ 送到对三向量外积的收缩，
+$$
+w_1\wedge w_2\wedge w_3\longmapsto
+\varphi(w_1,w_2)w_3-\varphi(w_1,w_3)w_2+\varphi(w_2,w_3)w_1 ,
+$$
+给出两个三维空间的自然同构：对一组基的三种对偶外积，收缩分别给三个基向量（可能差一个符号），所以这就是所需的行列式配对。
+
+</div>
+
+
+## 第三十二章
+
+[返回章末习题](32_relative_diagonal_and_rank_two_projective_bundles.md#习题)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 第二条线用 $(y,1)$ 张成，在商空间可用第一基向量标架；向量 $(a,b)$ 的商坐标是 $a-yb$。代入第一条线的 $(1,x)$ 得截面方程 $1-xy=0$。它使命题中的商环成为 $R[x,x^{-1}]$：在商中 $y$ 是 $x$ 的逆，反过来将 $y$ 送到 $x^{-1}$ 给逆同构。若 $m(x,y)\in M[x,y]$ 非零，取它的最高总次数非零齐次部分；乘 $-xy$ 后，该部分移到总次数高二的位置，非零且不被乘一的部分抵消。故即使 $M$ 有挠，乘 $1-xy$ 仍单射。两个同坐标图里用差变量，混合图里用 $1-xy$，所描述的同一个相对对角线有相同的方案结构。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** 两图交叠能同时来自两张图的齐次二次式，恰由 $X_0^2,X_0X_1,X_1^2$ 生成。若向量标架变换，线性坐标按其对偶变换，再对这些二次式作代入就是二阶对称幂的换基；这与特征无关，不需要在混合项上除以二。总次数为 $-1$ 时，没有两个非负指数之和为 $-1$，故核给的零次截面为零；也没有两个负整数之和为 $-1$，故交叠每一项都来自至少一张图，余核给的一次上同调同样为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** $Rp_*(\mathcal O_X(1)\otimes\mathcal L)=\mathcal O_Y$，$Rp_*\mathcal O_X(1)=\mathcal V^\vee$。所以三角来自
+$$
+0\longrightarrow\mathcal Q^\vee\longrightarrow p^*\mathcal V^\vee
+\longrightarrow\mathcal O_X(1)\longrightarrow0.
+$$
+(32.4) 中间箭头由限制到对角线而来，沿纤维便在所选子线上评价底向量的线性形式。在 $[1:x]$ 图中，若形式坐标为 $(a,b)$，评价是 $a+bx$；显然满射，核由 $(-x,1)$ 张成。这恰是在线上取零的形式，也正是商线的对偶 $\mathcal Q^\vee$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 把源的 $\mathcal L$ 移到目标变成 $\mathcal L^\vee=\mathcal O_X(1)$，再用拉回与推前的导出伴随和投影公式，得
+$$
+\operatorname{RHom}_X(\mathcal L\otimes p^*U,p^*W)
+=\operatorname{RHom}_Y(U,W\otimes\mathcal V^\vee).
+$$
+若底仅一点且 $U=W=k$，这是放在次数零的二维空间。反方向则是 $\operatorname{RHom}_Y(W,U\otimes Rp_*\mathcal L)$，因 $Rp_*\mathcal L=0$ 而全为零。因此半正交没有要求两方向都无态射，也不能用“直和互不相干”代替它。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 记纤维嵌入 $j:X_y\hookrightarrow X$，用 $k_y$ 表底点的结构层。$F\otimes\mathcal L=j_*\mathcal O_{X_y}$，其推前是 $k_y$；$F$ 的推前是该底点上带系数 $\mathcal V_y^\vee$ 的层。两个高次直像都为零，因为纤维上的 $\mathcal O$ 和 $\mathcal O(1)$ 无一次上同调。$p$ 平坦，故 $p^*k_y=j_*\mathcal O_{X_y}$，从而第一项为 $j_*(\mathcal Q^\vee|_{X_y})$，第二项为 $j_*(\mathcal V_y^\vee\otimes_k\mathcal O_{X_y})$。两项的映射就是该纤维上对选定子线的评价序列的直像，余核是 $F$。两项都仍以同一纤维为支撑，在底点以外拉回的是零层。
+
+</div>
+
+## 第三十三章
+
+[返回章末习题](33_hirzebruch_surface_cohomology_and_exceptional_blocks.md#习题)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 三个底次数为 $2,0,-2$。由 (33.3)，$h^0=3+1+0=4$，$h^1=0+0+1=1$，$h^2=0$。一次上同调来自 $j=2$ 的 $\mathcal O_Y(-2)$，正是该项没有系数截面的同一个底分量。可用的最大 $j=1$，所以全部全局截面含一个 $u$ 因子；取 $j=1$ 且系数为非零常数即只消失一次。这给沿 $\Sigma$ 的最小阶一。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 当 $a=1$，底次数 $1,0,-1$，零次维数为 $2+1=3$。可写的项是 $\lambda u^2+\mu uv$，其中 $\lambda$ 为一次底系数、$\mu$ 为常数；没有 $v^2$ 项，所以 $\Sigma$ 固定一次。除此没有底点：若 $u\ne0$，选择在指定底点非零的 $\lambda$，只保留首项即可。当 $a=2$，三个底次数为 $2,1,0$，零次维数为 $3+2+1=6$，二次纯项 $u^2,v^2$ 都有全局系数可用。任一点至少有其中一项的坐标非零，再选该底点非零的系数，故无底点。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** $D\cdot\Sigma=2(-3)+5=-1$，$D\cdot f=2$，而 $D\cdot\Sigma_\infty=D\cdot(\Sigma+3f)=-1+6=5$。任一有效代表若不含 $\Sigma$，与 $\Sigma$ 的交数是局部非负交数之和，不可能为负，故必含 $\Sigma$。式 (33.5) 则给 $2-\lfloor5/3\rfloor=1$，还证明存在恰含一次的代表，并未只说“至少一次”。另一条截线不是固定分量：只取 $u^2$ 并选非零底系数，在 $\Sigma_\infty$ 的一般点不消失。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 相对余切为 $\mathcal L\otimes\mathcal Q^\vee=\mathcal O_X(-2\Sigma-ef)$；底余切拉回是 $\mathcal O_X(-2f)$。在余切短正合列中取行列式就得 $K_X=-2\Sigma-(e+2)f$。由三只交数，
+$$
+(K_X+\Sigma)\cdot\Sigma=e-(e+2)=-2,\qquad
+(K_X+f)\cdot f=-2 .
+$$
+两者都与截线、纤维本身为射影直线的典范度数一致。对 $\omega_X=\mathcal M_{-e-2,-2}$，Serre 对偶转成 $\mathcal M_{0,0}=\mathcal O_X$。式 (33.3) 给 $h^0(\mathcal O_X)=1$、$h^1=h^2=0$，故对 $\omega_X$ 依次得到 $0,0,1$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 第一项 $\mathcal O_Y(\beta-\alpha)$ 的次数至少为 $-1$，不贡献一次。第二项一次维数为 $\max(e+\alpha-\beta-1,0)$。依 $\alpha$ 为行、$\beta$ 为列排列，得
+$$
+\begin{pmatrix}
+\max(e-1,0)&\max(e-2,0)\\
+e&\max(e-1,0)
+\end{pmatrix}.
+$$
+$\operatorname{Hom}_X(U_0,V_0)$ 的维数是 $1+\max(1-e,0)$，在 $e=0$ 时为二，其余为一。当 $e=0$，上表全零，且其他方向、同块的正次扩张也消失，例外列为强。当 $e=1$，$\alpha=1,\beta=0$ 的格已非零；当 $e=2$，这一格及两个对角格非零，因此两者均不强。生成性并不受这几个非零高次态射破坏。
+
+</div>
+
+
+## 第三十四章
+
+[返回章末习题](34_point_blowup_pushforward_and_exceptional_sheaf.md#习题)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解。** 第一图要求 $b\ge0$，第二图要求 $b\le a$，并把 $x^at^b$ 写成 $u^{a-b}y^a$。所以 $x^3t^2$ 来自两图，在第二图是 $uy^3$，其共同截面是 $xy^2$。$x^2t^{-3}$ 不来自第一图，来自第二图且为 $u^5y^2$。$x^2t^4$ 来自第一图，不来自第二图，因为其写法会要求 $u^{-2}y^2$ 而 $u$ 在第二整张仿射图上未必可逆。两个只来自一图的例子也都落在 Čech 差的像里，不会产生一阶上同调。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解。** 在第一图 $x$ 是 $E$ 的局部方程，在第二图局部方程为 $y$，所以 $\mathcal O_Y(E)$ 的标架分别可写为 $1/x,1/y$。交图上 $y=tx$ 给 $1/y=t^{-1}(1/x)$，在 $E$ 上正是 $\mathcal O_E(-1)$ 的标架关系。每张图里 $\mathcal O_Y\to\mathcal O_Y(E)$ 在标架下等于乘其局部方程，故余核分别是模 $x$ 或模 $y$ 的一条线。用刚得到的过渡因子粘合，就得到 $E$ 上的 $\mathcal O_E(-1)$，视为 $Y$ 上的层即 $T_E$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解。** 对线丛 $M$，第一个变量为 $M$ 的导出 Hom 可算 $R\Gamma(E,\mathcal O_E(-1)\otimes i^*M^{-1})$。当 $M=\mathcal O_Y(E)$，限制的逆是 $\mathcal O_E(1)$，得到 $R\Gamma(E,\mathcal O_E)=k[0]$，只有零次。若 $M=\mathcal O_Y(-E)$，逆的限制是 $\mathcal O_E(-1)$，得到 $R\Gamma(E,\mathcal O_E(-2))=k[-1]$，只有一次；例如用两图 Čech 算 $\mathcal O_E(-2)$ 时，交图的 Laurent 幂只剩 $t^{-1}$ 的余核类。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解。** 在 (34.1) 中 $R\pi_*T_E=0$，所以 $R\pi_*\mathcal O_Y\to R\pi_*\mathcal O_Y(E)$ 是同构，二者为 $\mathcal O_X[0]$。另一列中 $R\pi_*i_*\mathcal O_E$ 是 $k_p[0]$，因为 $H^0(E,\mathcal O_E)=k$ 且无高阶上同调。$\mathcal O_X\to k_p$ 是在 $p$ 取值：两张吹起图上的共同截面限制到 $E$ 都只读原函数的常数项。此态射满，核是 $I_p$。由长正合列得 $\pi_*\mathcal O_Y(-E)=I_p$，各正次数推前为零，故 $R\pi_*\mathcal O_Y(-E)\simeq I_p[0]$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解。** 由拉回全忠实性，前两个导出 Hom 分别等于 $R\Gamma(X,\mathcal O_X(-1))=0$ 和 $R\Gamma(X,\mathcal O_X(1))=k^3[0]$。前者全消失是射影平面的线丛计算，后者由三个独立的线性齐次坐标产生零次截面且无高阶项。第三者用伴随等于 $R\operatorname{Hom}_X(\mathcal O_X(1),R\pi_*T_E)=0$，消失原因是例外曲线上的 $\mathcal O_E(-1)$ 无上同调，并不依赖 $H$ 的截面维数。
+
+</div>
+
+## 第三十五章
+
+[返回章末习题](35_point_blowup_koszul_pullback_and_semiorthogonal_decomposition.md#习题)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解。** 在 $k[u,y]$ 的复形中，列箭头是 $y(-1,u)^{\mathsf T}$，行箭头是 $y(u,1)$。$y$ 非零因子，故次数 $-2$ 无核。行箭头的像为理想 $(y)$，余核为 $k[u]$；它的核是 $k[u,y](-1,u)^{\mathsf T}$，模掉列像后得到 $k[u](-1,u)^{\mathsf T}$。在第一图，中间向量为 $(-t,1)^{\mathsf T}$。由于 $ut=1$，有 $(-1,u)^{\mathsf T}=u(-t,1)^{\mathsf T}$，而第一图向量乘 $u^{-1}$ 不等于第二图向量。与齐次坐标的 tautological 标架 $(1,t)$、$(u,1)$ 对照，这是 $\mathcal O_E(-1)$ 的变换因子。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解。** 有短正合列
+$$
+0\to I_E/I_E^2\to\mathcal O_Y/I_E^2\to\mathcal O_Y/I_E\to0 .
+$$
+作为 $Y$ 上的层，两端分别是 $i_*\mathcal O_E(1)$ 和 $i_*\mathcal O_E$，都在 $\mathcal C$；中间因此也在 $\mathcal C$。若这条列分裂，理想 $I_E$ 会作用为零，因为两个直和分量都是从 $E$ 推前。可是在第一图，$x$ 乘 $\mathcal O_Y/(x^2)$ 中的 $1$ 得到非零的 $x$，而 $x$ 正是 $I_E$ 的局部生成元，所以不分裂。这里支撑滤过是扩张，不是逐层投影拆开。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解。** 把 (34.1) 张量 $\pi^*L$ 得
+$$
+0\to\pi^*L\to\pi^*L(E)\to T_E\otimes_k L_p\to0.
+$$
+右项的原因是 $\pi^*L|_E=\mathcal O_E\otimes_k L_p$。若此列分裂，右项会嵌入线丛 $\pi^*L(E)$。然而局部的 $I_E$ 非零因子在右项上作用为零，在线丛上却单射，故没有这样的非零嵌入。因此扩张类非零。由 (35.4)，该扩张空间同构于 $\operatorname{Hom}_k(L_p,L_p)$，是一维；任意平凡化只是改变生成元的表示，而不是改变是否非零。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解。** 对 $F=\mathcal O_Y(E)$，上一章通过 (34.1) 把 $\mathcal O_X$ 同构到其推前；此同构正由 $\mathcal O_Y\to\mathcal O_Y(E)$ 的推前得到。所以伴随余单位是 (34.1) 的首个箭头，锥为 $T_E$。
+
+对 $F=\mathcal O_Y(-E)$，余单位为 $L\pi^*I_p\to\mathcal O_Y(-E)$。在第一张图，用 Koszul 消解删除最右边的结构层便给 $L\pi^*I_p$ 的两项表示，其次数 $-1$ 到零的箭头是 $x(-t,1)^{\mathsf T}$，单射，所以它只有零次层。余单位在零次层由行 $(x,xt)$ 送到理想 $(x)$，满射，核由 $(-t,1)^{\mathsf T}$ 代表并被 $x$ 杀掉。另一图的核生成元为 $(-1,u)^{\mathsf T}$，过渡按 (35.1) 是 $\mathcal O_E(-1)$。所以余单位的核为 $T_E$、余核为零。把这条短正合列作成三角，所得锥是 $T_E[1]$，与刚才正扭转的情况相差一次移位。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解。** $R\pi_*F=0$ 由伴随给 $R\operatorname{Hom}_Y(L\pi^*B,F)=0$ 对每个 $B$。另一条件使从 $T_E$ 到 $F$ 的所有移位态射也消失。用 $R\operatorname{Hom}(-,F)$ 取三角得到长正合列，故对那些生成对象保持的零性质亦保持于有限锥、移位和直和因子。由定理 35.2 的生成性，所有对象到 $F$ 的态射都是零，特别是 $\operatorname{id}_F=0$，故 $F=0$。若只假设 $R\pi_*F=0$，可取 $F=T_E$；其恒等非零而推前为零。在 (35.3) 中第一项为零，第三项为 $T_E$ 自己，正落在例外块。
+
+</div>
+
+
+## 第三十六章
+
+[返回第三十六章](36_punctured_disk_perverse_stalks_and_intermediate_extension.md)
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** $T=1$，所以 $W_0=W_1=k^r$。$P_!$ 的茎全零、余茎在次数 $0,1$ 各为 $k^r$。$P_0$ 的茎只在次数 $-1$ 为 $k^r$、余茎只在次数 $1$ 为 $k^r$；事实上它是圆盘上的常值层 $[1]$。$P_*$ 的茎在次数 $-1,0$ 各为 $k^r$，余茎全零。两份发生在次数零的点贡献分别是 (36.4) 的子对象与商对象，不能根据在穿孔盘上三个限制一样就合并。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 在一维纤维上，$T-1$ 乘非零的 $\lambda-1$，于是 $W_0=W_1=0$。两条短正合列 (36.4) 的点层都只剩零，故三个反常对象同构。更直接地，$R^qj_*\mathcal L$ 对 $q>1$ 为零，且唯一可能的 $R^1$ 在原点为 $W_1=0$、开层也为零。故导出直像没有额外的正次层，平移后就是普通直像的平移。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** $T-1$ 把 $e_2$ 送到 $e_1$ 并杀掉 $e_1$，故 $W_0=ke_1$，$W_1=V/ke_1$，后者由 $[e_2]$ 生成。两份点层均是一维：$P_!$ 中被去掉的是以 $e_1$ 为基的子层；$P_*$ 中额外添上的是以 $[e_2]$ 为基的商层。不能说它们都由相同的纤维向量代表，因为 $e_1$ 经商映射恰为零。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 由伴随，$\operatorname{Hom}(i_*k,P)$ 的维数等于 $\dim H^0(i^!P)$；$\operatorname{Hom}(P,i_*k)$ 的维数等于 $\dim H^0(i^*P)$。因此依上题次序，$P_!$ 的两数为 $(\dim W_0,0)$，$P_0$ 为 $(0,0)$，$P_*$ 为 $(0,\dim W_1)$。这说明「没有原点的普通茎」并不能排除从点层进入的映射，必须检查余茎。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 在开层有平凡秩一系统为子和商的短正合列 $0\to k e_1\to V\to k[e_2]\to0$。假设套用 $j_{!*}(-[1])$ 后的三项在反常范畴仍组成短正合列，则给导出范畴中的三角。对它取原点茎，并取普通上同调。三个茎只在 $-1$ 次非零，故在该次数应得到不变向量的短正合列。但 $V^T=ke_1$ 到 $(V/ke_1)^T=k[e_2]$ 的映射是零，不满射，矛盾。这里不需要猜测哪个普通层的商仍是反常对象。
+
+</div>
+
+## 第三十七章
+
+[返回第三十七章](37_nodal_normalization_intersection_cohomology_and_ramified_pushforward.md)
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** 归一曲线连通，故全局截面在两个分支的值相同。长正合段为
+$$
+ 0\to k\xrightarrow{\simeq}k\xrightarrow{0}k
+    \xrightarrow{\simeq}H^1(X;k)\to H^1(\mathbf P^1;k)=0 .
+$$
+第三个 $k$ 是原点差值层的全局截面，连接同态把它变成新的普通一次类。自然映射 $H^q(X;k)\to IH^q(X;k)\cong H^q(\mathbf P^1;k)$ 来自 (37.2) 左箭头；在次数一目标为零，在次数二是同构，因为点层没有正次上同调。它精确忘掉了由支撑在结点的差值生出的一次类。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 正规化是两条 $\mathbf P^1$ 的不交并。差值层的全局映射现在是 $k^2\to k,(c_1,c_2)\mapsto c_1-c_2$，满射，核是对角的 $k$。所以匹配常值给 $H^0(X;k)=k$，连接同态没有剩余差值可产生，于是 $H^1(X;k)=0$；次数二仍给 $k^2$，更高为零。交叉上同调等于正规化的上同调，故次数 $0,1,2$ 分别为 $k^2,0,k^2$。上一题的两分支在同一连通分量，原全局截面没有办法改变其差；本题两分量可各选自己的值，这就是一次群差异。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 在三个根的基 $e_0,e_1,e_2$ 上取 $Te_j=e_{j+1\bmod3}$，令 $\zeta=e^{2\pi i/3}$。对 $\lambda=1,\zeta,\zeta^2$，向量 $e_0+\lambda^{-1}e_1+\lambda^{-2}e_2$ 是特征值为 $\lambda$ 的特征向量；循环移位后利用 $\lambda^3=1$ 即可核对。特征值互不相同，三向量成基。只有 $\lambda=1$ 的那一份沿穿孔不变，其中间延拓茎在 $-1$ 次为 $\mathbb C$；另外两份的 $T-1$ 可逆，茎和余茎都为零。相加后仍仅一维的原点茎，与分歧覆盖原像为一个圆盘的计算吻合。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** $T$ 互换 $e_0,e_1$，故在特征二中 $T-1$ 的核和像都为 $k(e_0+e_1)$，余核是一维，由 $[e_0]=[e_1]$ 生成。由定理 36.1，(37.3) 在原点的茎只在 $-1$ 次为核，余茎只在 $1$ 次为余核。若平凡子系统是直和因子，则有平行的等变收缩 $\rho$，在 $e_0,e_1$ 上取相同值，从而 $\rho(e_0+e_1)=0$。它在不变子线不是恒等，矛盾。原点茎的维数和复系数时一样，但分裂行为不同。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 归一曲线去掉两个分支点是 $\mathbb C^\times$；绕两个缺点的正向小圈在其基本群中互为逆元，故两个单值化为 $\lambda$ 与 $\lambda^{-1}$，均不等于一。于是两个穿孔圆盘的 $T-1$ 都可逆，(36.4) 的点层全为零，有 $IC_X(\mathcal L)=Rj_*\mathcal L[1]$。对全局取超上同调后，$IH^q(X;\mathcal L)=H^q(\mathbb C^\times;\mathcal L)$。后者由圆上的两项复形 $k\xrightarrow{\lambda-1}k$ 计算，微分为同构，故全部为零。
+
+</div>
+
+
+## 第三十八章
+
+[返回第三十八章](38_logarithmic_disk_connections_and_canonical_extensions.md)
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 取 $T$ 的辐角为 $\pi$，故满足 $e^{2\pi i R}=-2$ 且实部在 $[0,1)$ 的唯一值是
+$$
+ R=\frac12+\frac{\log 2}{2\pi i}=\frac12-\frac{i\log 2}{2\pi}.
+$$
+其指数的相位给 $-1$，绝对值给 $2$。方程为 $z y'=Ry$，联络则是 $\nabla=d-R\,dz/z$，所以从联络矩阵读出的留数为 $-R$ 而非 $R$。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 由于 $N^2=0$，$\log(1+N)=N$，所以规范 $R=I/2+N/(2\pi i)$。水平解矩阵在覆盖上是
+$$
+ z^{1/2}\left(I+\frac{\log z}{2\pi i}N\right).
+$$
+加 $2\pi i$ 到 $\log z$ 后，第一因子变号；第二因子变成原第二因子乘 $I+N$，因为交叉的 $N^2$ 项为零。于是得到 $T=-(I+N)$。若 $N\ne0$ 而丢掉 $\log z$ 项，就只剩标量单值化 $-I$，原来的幂零部分消失。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 记 $R=\operatorname{diag}(1/4,3/4)$，$[R,E_{12}]=-E_{12}/2$，故 (38.2) 在一次给 $G_1=(2/3)E_{12}$。因 $E_{12}G_1=0$，二次右边为零，而只有一项非恒定 $A_1$，归纳知以后各 $G_h=0$。把 $G=I+(2/3)zE_{12}$ 代回，右边 $A(z)G-GR=zE_{12}+(2/3)z[R,E_{12}]=(2/3)zE_{12}$，等于 $zG'$；矩阵也是处处可逆的上三角幺阵。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 水平解写为 $y_2=v$、$y_1=z(C+2v\log z)$。正向绕行使 $\log z$ 多 $2\pi i$，故在 $(C,v)$ 上作用为
+$$
+ \begin{pmatrix}1&4\pi i\\0&1\end{pmatrix}.
+$$
+留数 $R=\operatorname{diag}(1,0)$ 满足 $[R,E_{12}]=E_{12}$，所以一次递推中的 $I-\operatorname{ad}R$ 杀掉该方向。由对角基上的交换算子，其他方向不能产生这一项；右边 $2E_{12}$ 恰无法被消去，这便是解里留下对数项的原因。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 若 $u'=a u/z$ 且将 $u$ 乘 $g(z)$ 送去 $v'=b v/z$，必须 $z g'=(b-a)g$，在对数覆盖上的解为 $g=c z^{b-a}$。除零态射外，恰在 $b-a\in\mathbb Z$ 时它是穿孔盘的单值函数；整数为正则在零处有零点，为负则有极点。若 $a,b$ 皆在选定条带，差的实部严格介于 $-1$ 与 $1$，这个整数只能是零，所以非零态射为常数，不会在原点失去可逆性或产生极点。
+
+</div>
+
+## 第三十九章
+
+[返回第三十九章](39_logarithmic_de_rham_comparison_and_middle_extension.md)
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 在 (39.2) 中消去所有正幂后，常数微分为 $-R$。其核由第一坐标向量 $e_1$ 张成，余核由 $[e_1]$ 张成，所以 $\mathcal D_{\log}$ 的零次类代表为恒定截面 $e_1$，一次类代表为 $e_1\,dz/z$。中间延拓的未平移复形在常数项是 $V\xrightarrow{-R}RV$，其间仍有同一个零次核，但一次余核为零；具体而言 $e_1\,dz/z$ 的留数未落在后两个坐标张成的 $RV$ 中。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 若 $g(z)=\sum_{h\ge0}g_hz^h$，唯一全纯芽解是
+$$
+ f(z)=\sum_{h\ge0}\frac{g_h}{h-1/3}z^h .
+$$
+分母全非零，倒数有统一上界，故级数收敛。对数 de Rham 在原点的两个上同调群均为零。单值化 $T=e^{2\pi i/3}$，所以穿孔局部系统的 $T-I$ 也是可逆的；定理 36.1 的两份点层都消失，零延拓、中间延拓与导出直像同构（关于反常对象的共同平移都是 $[1]$）。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 因 $R^2=0$，积分 $e^{-sR}=I-sR$ 得
+$$
+ M(R)=2\pi i I-\frac{(2\pi i)^2}{2}R.
+$$
+一次常系数类是 $[e_2\,dz/z]$，因为 $RV=ke_1$。比较将它送到 $2\pi i e_2-\tfrac{(2\pi i)^2}2 e_1$ 的类；而 $T-I=2\pi i R$ 的像仍是 $ke_1$，所以在单值化余核中是 $2\pi i[e_2]$，非零。这样既看见幂零项在代表中出现，也看见它在余核中消失。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 此时 (39.2) 在所有 $h\ge0$ 的系数处乘 $h+1$，全为单位且倒数有界，故对数复形在原点无上同调。然而 $e^{2\pi iR}=1$，穿孔局部系统平凡，$Rj_*L$ 在原点的零次和一次各有一维。两者不可能拟同构。规范条件的重要之处是保住代表单值化不变与余不变的常数项；谱移到 $-1$ 后，即使单值化不变，选取的全纯延拓也已不同。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 在 $0$ 的方程留数已经是 $1/3$。令 $w=1/z$，在原标架 $e_0$ 下，无穷远的方程留数为 $-1/3$，因为 $dz/z=-dw/w$。若改标架 $e'=w^k e_0$，方程留数变为 $-1/3-k$；令 $k=-1$ 得规范值 $2/3$。因此无穷远延拓的标架是 $e_\infty=w^{-1}e_0=z e_0$，过渡函数正是 $\mathcal O_{\mathbf P^1}(1)$ 的过渡（例如标准标架分别由两齐次坐标给出），故次数是一。这也与按实际联络留数计算的和 $-1/3-2/3=-1$ 符号相反相吻合。
+
+</div>

@@ -25,6 +25,22 @@
 
 17. [粒子滤波看着很稳，为什么回头一查祖先只剩几条](17_particle_backward_smoothing_and_genealogy.md)
 18. [保留一条旧轨迹，怎样用粒子做出精确的 Gibbs 更新](18_conditional_smc_and_particle_gibbs.md)
+19. [高斯尾概率几乎抽不到，怎样让一条模拟带回信息](19_rare_gaussian_tail_importance_sampling.md)
+20. [可能有多种超标，怎样抽中至少一种又不重复计数](20_union_rare_event_conditional_mixtures.md)
+21. [经过一串中间模型，怎样把归一化常数乘回来](21_annealed_importance_weights_and_reverse_paths.md)
+22. [每一步都能重新混匀时，中间模型怎么摆才省方差](22_fully_refreshed_annealing_and_thermodynamic_length.md)
+23. [用动量提案移动远一点：跳蛙法与精确接受率](23_hamiltonian_monte_carlo_and_reversible_proposals.md)
+24. [把高斯 HMC 算到底：稳定、共振与维数步长](24_gaussian_leapfrog_stability_and_hmc_scaling.md)
+25. [两条链错开一步相遇，怎样精确消掉初值偏差](25_lagged_markov_coupling_and_unbiased_estimators.md)
+26. [把耦合修正摊进时间平均，再计算工作预算](26_averaged_coupling_corrections_and_cost_clt.md)
+27. [拉丁超立方为什么优先消掉一维波动](27_latin_hypercube_exact_covariance_anova.md)
+28. [光滑函数的分层速度，取决于是否有交互作用](28_latin_hypercube_additive_rates_and_cartesian_strata.md)
+29. [二进制位反转点网与矩形差异度](29_dyadic_hammersley_nets_and_discrepancy.md)
+30. [随机数字平移与 Walsh 谱的精确方差](30_random_digital_shifts_and_exact_walsh_variance.md)
+31. [分层模拟的最佳抽样比例未知，先做多少试验才合适](31_pilot_stratified_neyman_allocation_and_risk_ratios.md)
+32. [预试验样本能否重新计入正式均值，取决于哪些信息决定了配置](32_adaptive_stratified_sample_recycling_and_bias.md)
+33. [高斯线性控制变量的同样本拟合与精确风险](33_gaussian_estimated_control_variates_exact_risk.md)
+34. [交叉拟合控制变量的无偏性与风险](34_cross_fitted_control_variates_bias_and_variance.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -41,3 +57,19 @@
 第十五章以有限状态重抽粒子构造乘积归一化量并证明无偏，区分归一经验概率。第十六章给滤波误差逐步传播与充分稳定条件，再算独立刷新模型的精确似然相对方差。
 
 第十七章比较中性谱系合并与后向重新抽样，给平滑边际误差的几何传播。第十八章用保留谱系的条件 SMC 构造粒子 Gibbs，证明有限粒子数的不变目标及最早坐标的滞留。
+
+第十九章精确比较高斯尾的直接模拟、正态平移与边界指数提议，区分对数效率和相对方差。第二十章以条件事件混合和覆盖次数校正估计并集，给有限方差界、半空间条件抽样及重叠概率决定的渐近效率。
+
+第二十一章从有限离散路径推导退火重要性权重及无偏归一化比，用伴随逆路径刻画二阶误差与对数偏差。第二十二章在独立刷新假设下给出精确方差乘积，并证明按热力学长度等分的网格渐近最优，同时用不刷新例子说明限制。
+
+第二十三章由保体积剪切、动量反演与接受拒绝在一般光滑密度上构造可逆 HMC。第二十四章精算标准高斯的离散旋转、能量差和高维接受率，区分不变性与有效混合。
+
+第二十五、二十六章把无偏化用于平稳 Markov 链积分：用滞后一阶的忠实耦合截住期望望远镜级数，再推导区间平均修正、固定预算的首阶方差和完成样本均值的精确条件偏差。
+
+第二十七、二十八章从拉丁超立方的精确张量配对核出发，推导单变量方差消除、加法光滑分层的三次方速度以及完整网格的梯度平方常数，并解释用独立设计复本评估误差的条件。
+
+第二十九章由位反转和有限域秩证明二维数字网各互补尺度精确占用，推出星差异度和混合导数积分误差界。第三十章用共享随机数字位平移保留占用与无偏，证明 Walsh 谱方差、反转匹配条件及加法和乘积函数的精确方差。
+
+第三十一章推导独立预试验Neyman配置风险平方差与相对尺度误差界，正态卡方保证、整数分配和一阶预算最优。第三十二章利用正态均值与方差独立性证明条件无偏再利用，比较有限风险并给出一般数据依赖再利用偏差反例。
+
+第三十三章从高斯中心化设计的 Gram 逆精确期望推导同样本控制回归截距的风险、维数临界及独立先导风险。第三十四章证明一般正交残差下交叉拟合无偏、双折交叉矩精确方差、同样本偏差反例与固定多折最优一阶风险。

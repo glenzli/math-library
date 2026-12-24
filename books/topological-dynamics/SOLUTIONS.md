@@ -1123,3 +1123,641 @@ $$
 因此反向保留正常编码的集合。因 $J$ 是全移位空间的连续自逆映射，它保持该集合的闭包 $X_\alpha$。逐位置计算 $(J\sigma J u)_j=u_{j-1}$，故 $J\sigma J=\sigma^{-1}$。若 $K\sigma=\sigma^{-1}K$，则 $KJ$ 与 $\sigma$ 交换，定理 22.3 使 $KJ=\sigma^k$；再用 $J^2=\mathrm{id}$ 得 $K=\sigma^kJ$。反之每个这样的复合都满足给定的反向交织等式。
 
 </div>
+
+## 第二十三章
+
+[返回章末习题](23_skew_shift_and_uniform_quadratic_equidistribution.md#习题)
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解 23.1。** 逆映射为 $(x',y')\mapsto(x'-\alpha,y'-dx'+d\alpha)$。对任意整数 $n$，候选映射 $F_n$ 的两坐标取式 (23.1) 右边。因为 $\binom{n+1}2=\binom n2+n$ 对所有整数成立，所以 $S F_n=F_{n+1}$，且 $F_0$ 为恒等。从这里既能向正次数归纳，也能借 $S^{-1}$ 向负次数归纳，得到 $F_n=S^n$。代 $n=-1$ 时 $\binom{-1}2=1$，正是上式的逆映射。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解 23.2。** 令 $m_1$ 为圆周的 Haar 概率，取任意 $x_0$ 并定义
+$$
+\nu=\frac1b\sum_{j=0}^{b-1}\delta_{x_0+j\alpha}\otimes m_1.
+$$
+映射 $S$ 循环置换这些底点，而在每条纤维上只平移第二坐标，因此 $\nu$ 不变。它集中在有限条竖圆周，$m_2$ 却给那一并集零质量，所以两者不同。对 $e(bx)$，因 $b\alpha=a$ 为整数，所有轨道项始终为 $e(bx)$，而 $m_2$ 下积分为零。故该特征函数的平均不趋零。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解 23.3。** 由等比和，对固定 $k\ne0$ 有
+$$
+\left|\frac1N\sum_{n=0}^{N-1} e(k(x+n\alpha))\right|
+=\frac{|1-e(Nk\alpha)|}{N|1-e(k\alpha)|}
+\le\frac{2}{N|1-e(k\alpha)|}.
+$$
+初始相位的模是 $1$，故不影响界；分母却随 $\alpha$ 变化。取 $k=1$、$x=0$ 与无理数 $\alpha_N=\sqrt2/N^2$。对 $0\le n<N$，$|e(n\alpha_N)-1|\le2\pi n\alpha_N\le2\pi\sqrt2/N$，所以这列平均趋 $1$，反驳关于全部无理 $\alpha$ 的统一趋零断言。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解 23.4。** 写 $R_\delta(x,y)=(x+\delta,y)$。直接复合得到
+$$
+R_\delta S_\beta R_\delta^{-1}(x,y)
+=(x+\alpha,y+d x+\beta-d\delta).
+$$
+取 $\delta$ 使 $d\delta=\beta\bmod1$；非零整数倍在圆周上满射，所以一定可取。于是共轭结果正是 $S$。$R_\delta$ 是保 Haar 的同胚，极小性与唯一不变测度都随共轭传回，故 $S_\beta$ 也严格遍历，且唯一不变概率为 $m_2$。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解 23.5。** 对非零频率 $k$，取 $u_j=e(k(\xi j^2+\beta j+\gamma))$。固定步长 $h$ 的差分项为
+$$
+u_{j+h}\overline{u_j}
+=e(k(\xi h^2+\beta h))\,e(2k\xi h j).
+$$
+第一因子在单位圆上；第二因子的比值非 $1$。故差分和的模至多 $2/|1-e(2k\xi h)|$，不依赖 $\beta,\gamma$。固定 $H$ 应用式 (23.3)，令 $N\to\infty$ 后再令 $H\to\infty$，得对两个参数一致的 Fourier 平均趋零。零频率给常数，三角多项式的一致逼近传给任意连续 $f$，其统一极限是圆周 Haar 积分。
+
+</div>
+
+## 第二十四章
+
+[返回章末习题](24_skew_shift_fourier_spectrum_and_distality.md#习题)
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解 24.1。** 对任何整数 $n$，由式 (23.1) 在正负次数均适用，得到
+$$
+U^n\chi_{k,\ell}
+=e\!\left(\alpha\left[nk+d\ell\binom n2\right]\right)\chi_{k+nd\ell,\ell}.
+$$
+对 $\chi_{0,1}$，第 $n$ 次的第一频率为 $nd$，所以 $n\ne0$ 时与原模式正交，$n=0$ 时自相关为 $1$。这组谱 Fourier 系数恰是归一化 Haar 测度的系数；连续函数可由三角多项式逼近，故系数确定测度，谱测度就是圆周 Haar 概率。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解 24.2。** 此时 $m=d\ell=-2$，第一频率分成偶数链 $k=0-2j$ 与奇数链 $k=1-2j$，$j\in\mathbb Z$。对 $r=0,1$，基向量可取
+$$
+v_j^{(r)}=e\!\left(\alpha[jr-j(j-1)]\right)\chi_{r-2j,-1}.
+$$
+由式 (24.1)，$Uv_j^{(r)}=v_{j+1}^{(r)}$。若非零特征向量在一条链上的系数为 $a_j$，特征值为 $\lambda$，则 $a_{j-1}=\lambda a_j$。酉性使 $|\lambda|=1$，所以 $|a_j|$ 在整条链上恒定；平方可和迫使这常数为零。两条链都如此，便无非零特征向量。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解 24.3。** 纤维频率 $\ell$ 保持，只有同一个 $\ell$ 的模式可能内积非零。若 $f$ 中一个模式的第一频率为 $k$，则
+$$
+|k+nd\ell|\ge |n||d||\ell|-|k|\ge |n||d|-K .
+$$
+因为 $Pf=0$，所有参与的 $\ell\ne0$。若 $|n|>(K+L)/|d|$，新第一频率超过 $L$，不可能与 $g$ 的任何相关模式匹配，故整个相关为零。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解 24.4。** 写 $f=Pf+(f-Pf)$、$g=Pg+(g-Pg)$。底圆子空间与其正交补都在 $U$ 下不变，故两个交叉项均为零。在底圆令 $Vh(x)=h(x+\alpha)$，于是
+$$
+\langle U^n f,g\rangle
+=\langle V^n(Pf),Pg\rangle_{L^2(\mathbb T)}
++\langle U^n(f-Pf),g-Pg\rangle .
+$$
+末项随 $|n|\to\infty$ 趋零，前项可能不衰减。若 $Pf=0$ 或 $Pg=0$，前项恒为零，充分推出整体相关趋零，不必假设两者的投影都为零。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解 24.5。** 对平移 $R(x,y)=(x+a,y+b)$，有 $U_R\chi_{k,\ell}=e(ka+\ell b)\chi_{k,\ell}$。全部 Fourier 模式构成正交归一基，所以不论 $a,b$ 有何算术关系，特征向量的闭张成都是整个 $L^2(m_2)$。斜移却有非零的 $V_1$，正交于所有特征向量。一个保 Haar 的可测共轭会经函数复合给出酉同构，交织两边的 Koopman 算子，从而将特征向量的闭张成送到特征向量的闭张成。这两种闭张成一个等于全空间、另一个不等于全空间，故不存在这样的共轭。
+
+</div>
+
+## 第二十五章
+
+[返回章末习题](25_weighted_shift_pressure_and_markov_equilibria.md#习题)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+矩阵的两行同为 $(a,b)$，所以右 Perron 向量可取 $\mathbf1$、特征值为 $a+b$。转移各行均为 $(a/(a+b),b/(a+b))$，平稳向量也同这一行，压力为 $\log(a+b)$。每次按同样概率选下一字母且不看当前字母，故平衡测度是这两个参数的双向 Bernoulli 测度。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+矩阵为 $\begin{pmatrix}a&b\\c&0\end{pmatrix}$，其正 Perron 根是 $\Lambda=(a+\sqrt{a^2+4bc})/2$，压力为 $\log\Lambda$。改权后边势差在 $01$ 上为 $\log k$，在 $10$ 上为 $-\log k$，在 $00$ 上为零。取 $u_0=\log k,u_1=0$，这正是 $u_i-u_j$，故由定理 25.3，压力和平衡测度都不变。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+若相同测度，闭路条件给 $d_{00}=d_{11}=c$、$d_{01}+d_{10}=2c$。反过来若这两条成立，取 $u_0=d_{01}-c,u_1=0$，在自环上 $u_i-u_i=0$，在 $01$ 上给所需差额，而 $10$ 上的反号由二环等式保证。故所有边均有 (25.4)，足以得同一平衡测度。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+记 $m=\min_{i,j}\ell_{f,i}r_{f,j}>0$、$M=\max_{i,j}\ell_{f,i}r_{f,j}<\infty$。由 (25.2)，允许字圆柱概率夹在 $m e^{S_nf-n\mathcal P}$ 与 $M e^{S_nf-n\mathcal P}$ 之间，这两个常数不随字或长度变。若两个字长度和首尾都相同，概率之比精确为两者边势和之差的指数，因首尾因子及压力项全部相消，所以比较时无需先求本征向量。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+矩阵迹展开为 $\sum_{i_0,\ldots,i_{n-1}}(W_f)_{i_0i_1}\cdots(W_f)_{i_{n-1}i_0}$，每个合法的闭字周期延拓可标记一个原点固定的 $n$ 次移位固定点，权重恰为 $e^{S_nf}$。原始矩阵的 Perron 根是单根，其他特征值模严格更小，迹等于各特征值 $n$ 次幂的和（按代数重数），故 $\operatorname{tr}(W_f^n)/\Lambda_f^n\to1$。如果仅允许交替边，矩阵特征值成正负对，奇数步无闭路，迹为零；原始性和严格谱隙失效，不能在全体 $n$ 上对迹这样取对数极限。路径配分和仍可比较正 Perron 向量得到增长率。
+
+</div>
+
+## 第二十六章
+
+[返回章末习题](26_pressure_curvature_and_martingale_variance.md#习题)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+两行均为 $(1,e^t)$，故 $\Lambda_t=1+e^t$，$p(t)=\log(1+e^t)$。因此 $p'(t)=q=e^t/(1+e^t)$，$p''(t)=q(1-q)$。转移的两行相同，平衡测度是参数 $q$ 的 Bernoulli 测度；$S_ng$ 是 $n$ 个独立字母为 $1$ 的指示和，方差为 $nq(1-q)$，与曲率一致。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+矩阵为 $\begin{pmatrix}1&e^t\\1&0\end{pmatrix}$，所以 $\Lambda_t^2-\Lambda_t=e^t$（取大于一的根）。求导得 $\Lambda'_t=e^t/(2\Lambda_t-1)$，再除以 $\Lambda_t$，并用 $e^t/\Lambda_t=\Lambda_t-1$，得到 $p'=(\Lambda_t-1)/(2\Lambda_t-1)$。继续求导为 $\Lambda'_t/(2\Lambda_t-1)^2=e^t/(2\Lambda_t-1)^3$。$t\to-\infty$ 时 $\Lambda_t\to1$，占比趋零；$t\to+\infty$ 时 $\Lambda_t\to\infty$，占比趋于 $1/2$，也就是禁止相邻 $1$ 所允许的最大渐近占比。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+逐边相加后 $S_ng=nc+u_{X_0}-u_{X_n}$。平稳性使两端 $u$ 的期望相同，故平均每步恰是 $c$；边界差由 $2\max|u_i|$ 统一控制，方差除以 $n$ 趋零。给定 $X_0=i$ 时，$\sum_jP_{ij} g_{ij}-c=u_i-(Pu)_i$，所以 (26.3) 取 $v=u$ 即可，得到 $d_{ij}=0$。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+权矩阵对角为一、非对角为 $e^t$，故行和是 $\Lambda_t=1+e^t$ 且右向量可取常数。每行跳向异字母的概率是 $q=e^t/(1+e^t)$，留在原字母的概率为 $1-q$，平稳向量是 $(1/2,1/2)$。给定过去，下一步是否跳变都有同一概率 $q$；逐步乘起条件概率可知各跳变指示量独立。取常数 $v$，$d$ 的值为跳变时 $1-q$、不跳时 $-q$，每行二阶矩为 $q(1-q)$，所以 (26.4) 给 $p''(t)=q(1-q)$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+令 $s=\alpha+\beta$。平稳向量为 $(\beta/s,\alpha/s)$，从而 $a=p'(0)=\alpha/s$。在状态 $0$ 的行，(26.3) 成为 $\alpha(v_0-v_1)=-\alpha/s$，所以 $v_1-v_0=1/s$；在状态 $1$ 的行给 $\beta(v_1-v_0)=\beta/s$，一致。由于 $g$ 只依赖起点，$d_{ij}$ 的行条件方差恰是下一状态的 $v$ 的方差；其行均值为零。两行对应方差为 $\alpha(1-\alpha)/s^2$ 与 $\beta(1-\beta)/s^2$。乘平稳权相加，得到 $p''(0)=\alpha\beta(2-s)/s^3$，而没有求任何带参特征值。
+
+</div>
+
+
+## 第二十七章
+
+[返回章末习题](27_ellis_enveloping_semigroups_and_minimal_idempotents.md#习题)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+**解 27.1。** 一个幂同时在两个循环上成为恒等，当且仅当步数同时被 $4,6$ 整除，故最小正周期是 $\operatorname{lcm}(4,6)=12$。有限离散空间上的这 $12$ 个幂已成闭集，无新极限。它们是一个循环群，$p^2=p$ 可乘 $p^{-1}$ 得 $p=\operatorname{id}_X$。各幂都是置换，不能压合两个不同点；由命题 27.2，没有不相同的近端点。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+**解 27.2。** 映射 $D:E(X,T)\to(X\times X)^{X\times X}$，$D(p)(x,y)=(p(x),p(y))$，逐点评价连续，所以像是紧致闭集，且包含 $D(T^n)=(T\times T)^n$。这给平方的包络半群包含于像。反过来，对 $D(p)$ 的任一有限点评价条件，收集其中出现的所有第一、第二坐标，化成对同一个 $p$ 的有限点评价条件。由闭包定义，存在一个 $T^n$ 同时满足，故 $D(p)$ 也在平方系统的包络半群。取一个非平凡圆周旋转，独立乘积允许只平移第一坐标，平方系统却要求两边平移量相同，所以包含严格。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+**解 27.3。** 若时刻 $n_j$ 两两不同，可取 $x_{n_j}$ 在 $0,1$ 间交替，其余位置置零。则 $(T^{n_j}x)_0=x_{n_j}$ 不收敛，直接否定整个空间上的逐点收敛。任一含无限多不同迭代的一列都能抽出这样的子列；若只含有限多个不同迭代，必有一个幂反复出现，整列若收敛就只能以这个连续的幂为极限。因此本章用尾部闭包得到的不连续映射，不可能是一列迭代的逐点极限。这不违背紧性，因为包络半群不必可用序列描述其闭包。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+**解 27.4。** 在任意中心有限窗口内，当 $n$ 足够负，$T^n z$ 与常零相同；当 $n$ 足够正，则与常一相同。因此 $z$ 与两者分别近端。常零和常一各为不动点，互不近端，故近端关系不传递。若一个 $p$ 同时压合 $z$ 与两条常值序列，则由相等的传递性它也把常零与常一压合，矛盾于它必须分别固定这两个点。两份近端性用的是不同的包络元素。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+**解 27.5。** 若 $p$ 在两个极小左理想中，则两者都等于 $Ep$，因而相等。若 $u\in L$ 且 $uu=u$，由 $L=Eu$，任意 $p\in L$ 都形如 $au$，所以 $pu=(au)u=a(uu)=au=p$。这里用的是右边有 $u$，$up=uau$ 没有相同的消去步骤。抽象例子是两个不同常值映射加恒等映射所组成的有限复合半群：两个常值映射构成一个极小左理想，任一常值映射为幂等且是该理想的右单位，却不会是该理想的左单位。
+
+</div>
+
+## 第二十八章
+
+[返回章末习题](28_distality_and_auslander_ellis_recurrence.md#习题)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+**解 28.1。** 相位差 $y-x$ 不变。固定初值 $(x_0,y_0)$，因整数倍 $\alpha$ 在圆周稠密，其轨道闭包正是
+$$
+\{(x_0+t,y_0+t):t\in\mathbb T\}.
+$$
+这是一条真子圆，每一点都有同一闭包，故每条闭包极小但整系统不极小。两坐标平移保持最大圆周距离，故任意不同点对在全部迭代下距离恒正，系统远离。由命题 28.2，每一点都一致回返；这里的一致回返并不需要整个系统极小。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+**解 28.2。** 常零序列一致回返，且把唯一的 $1$ 移到远离原点的位置，可使 $T^n x$ 收敛到常零，所以它与 $x$ 近端。若另一个 $y$ 同时满足两个条件，定理 28.3 给 $y=ux\in Ex$。这个轨道闭包只含唯一的 $1$ 在任意位置的移位，以及常零：任何有限窗口至多出现一个 $1$，而保留一个 $1$ 就确定了一个具体移位。每个有 $1$ 的点都不一致回返，因为要求其特定坐标为 $1$ 的邻域只在时刻 $0$ 回返。因此唯一选择是常零序列。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+**解 28.3。** $m_j=9^j$ 被任意给定的 $3^r$ 整除，一旦 $2j\ge r$，所以对应的加性映射在 $a/3^r$ 上为零。而 $m_j$ 总为奇数，故它在 $1/2$ 上取 $1/2$。相反，$4^j$ 给出的加性映射在 $1/2$ 上为零。若 $p=q$，从第二坐标的差 $p_2(x,0)-p_2(0,0)$ 读出的加性映射必相同，所以两者不可能相等。比较差值是必要的，因为各自的常数平移量未必相同。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+**解 28.4。** 若 $\pi(x_1)=\pi(x_2)$，则每个 $T^n$ 都满足 $\pi T^n(x_1)=\pi T^n(x_2)$。两点评价连续且对角集闭，故闭包里的每个 $p$ 也满足，因而可定义 $\bar p(\pi x)=\pi p(x)$。在 $y=\pi x$ 处评价 $\bar p$，就是在固定的一个原像 $x$ 处评价 $p$ 再作 $\pi$，可见映射 $p\mapsto\bar p$ 连续。等式 $\pi pq=\bar p\bar q\pi$ 和满射性给半群同态。其像紧致闭，包含所有 $S^n$；而每个 $\bar p$ 的有限点评价条件可用选定的原像拉回为 $p$ 的条件，所以落在 $S^n$ 的闭包里。故像恰是整个 $E(Y,S)$。若 $X$ 远离，则 $E(X,T)$ 为群，满同态将逆元送成逆元，故 $E(Y,S)$ 是群，$Y$ 也远离。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+**解 28.5。** 满射的幂等映射只能是恒等：任取 $x$，写作 $x=u(z)$，则 $u(x)=u^2(z)=u(z)=x$。所以任一极小左理想因含幂等而含恒等，整个 $E$ 就是极小左理想。对每个 $p$，有 $Ep=E$，能找到 $q$ 使 $qp=\operatorname{id}_X$。这时 $(pq)p=p$，再由假设的 $p$ 满射，可从右侧消去 $p$，得 $pq=\operatorname{id}_X$。因此已证明代数群性质，再用定理 28.1 推出远离；并没有把一般满射事先当单射。
+
+</div>
+
+## 第二十九章
+
+[返回第二十九章习题](29_inverse_limit_odometers_and_cylinder_spectrum.md#习题)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+**解。** 在每层 $x_n+1=2^n$，取模后为零，故 $Tx$ 是全零相容元。$T^mx=x$ 要求 $2^n\mid m$ 对每个 $n$ 同时成立；没有正整数能做到。若只看任一个固定的第 $n$ 层，$m=2^n$ 就已经让这一层回原位，而在更高层还没有回原位。判断整个相容元的周期必须逐层同时成立。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+**解。** 数据是 $j\bmod9$（$j=0,\ldots,21$）。因 $22=2\cdot9+4$，每个余数先出现两次，余下的起始四个余数 $0,1,2,3$ 再出现一次。所以前四个各三次，$4,\ldots,8$ 各两次。相对 $1/9$ 的频率差分别为 $3/22-1/9=5/198$ 和 $2/22-1/9=-4/198$。绝对误差都小于 $1/22$。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+**解。** 每一位在均匀柱概率下等于一的概率都是 $1/2$，所以
+$$
+         \int f\,d\mu=\frac12\sum_{j\ge1}3^{-j}=\frac14 .
+$$
+设 $f_n$ 是前 $n$ 位的截断。$\|f-f_n\|_\infty\le 3^{-n}/2$，$\|f_n\|_\infty\le1/2$。先把原函数与截断函数的时间平均、空间平均分别比较，再对只看第 $n$ 层的截断函数用 (29.3)，总误差不超过 $3^{-n}+2^n/N$。选择固定足够深的层后再增大 $N$，就得到初始状态一致的收敛。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+**解。** $\chi_{3,6}=\exp(2\pi i\,6x_3/8)=\exp(2\pi i\,3x_3/4)$。由于 $x_3\equiv x_2\pmod4$，后面这一式等于 $\chi_{2,3}$。其特征值为 $\exp(2\pi i\,3/4)=-i$；虽然写成第三级的频率六，这个函数并没有读取更高一位。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+**解。** $\lambda=e^{2\pi i/3}$ 的阶为三，不整除任何 $2^n$，所以不同于所有层基函数的特征值。若存在 $L^2$ 非零特征函数 $f$ 对应 $\lambda$，由 Koopman 算子的酉性，$f$ 与所有这些基函数正交，进而与它们张成的稠密子空间正交，矛盾。只核对有限层没有它，仍可能遗漏一个不属于任何有限层的函数；正交性加上稠密性正是用来排除这种可能。
+
+</div>
+
+## 第三十章
+
+[返回第三十章习题](30_dyadic_toeplitz_skeleton_and_split_odometer_fibers.md#习题)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解。** 逐级在原解的两个提升中选使 $3r+1$ 被新模数整除的一个，得到 $(r_1,\ldots,r_5)=(1,1,5,5,21)$。对 $j=0,\ldots,7$，数 $3j+1$ 依次为 $(1,4,7,10,13,16,19,22)$，二幂指数为 $(0,2,0,1,0,4,0,1)$，取奇偶得到词 $00010001$。一个位置若有 $\nu_2(3j+1)=m$，它通过第 $1,\ldots,m$ 层的孔检查，直到 $H_m\setminus H_{m+1}$ 才填入；例如 $j=5$ 要等到第 $4$ 层孔中再区分。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解。** 取 $j=13$，$3j+1=40$ 中二幂指数为三；$j+12=25$，$3\cdot25+1=76$ 中二幂指数为二。所以 $w(13)=1,w(25)=0$，$12$ 不是周期。选择 $j$ 的方法是让 $3j+1\equiv8\pmod{16}$，令其二幂指数比 $12$ 的指数二恰好多一步。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解。** 原来 $r_3=5$，向前读七格后孔成了 $j\equiv5-7\equiv6\pmod8$。例如 $y(6)=w(13)=1$，$y(14)=w(21)=0$，后者因 $3\cdot21+1=64$ 的指数是六。这两格模八相同而异色，因而该类就是唯一的非常值类。地址为 $r_3-6\equiv7\pmod8$，与平移量一致。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解。** 取 $a_n=r_n$ 后，每层的孔都成为 $2^n\mathbb Z$，交集中只有 $j_*=0$。选
+$$
+        k_n\equiv r_{n+1}+2^n\pmod{2^{n+1}} .
+$$
+它模 $2^n$ 仍等于 $r_n$，却不等于 $r_{n+1}$ 模 $2^{n+1}$，故 $3k_n+1$ 的二幂指数恰为 $n$。在平移 $\sigma^{k_n}w$ 的第零位就读到 $n\bmod2$。对任何其他位置，某个固定层已经把它从孔中排除，而更晚的这些平移在该层同余于同一个地址；所以偶层、奇层子列在其余位置取得相同极限，给出恰异一位的两个纤维点。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解。** 模十六有 $16$ 种起点相位；长度 $30$ 的窗口每个相位至多遇到两个孔，故词数至多 $16\cdot2^2=64$。层 $H_n\setminus H_{n+1}$ 占整数的密度 $2^{-n}-2^{-n-1}=2^{-n-1}$。奇数 $n$ 的层填一，故字母一的频率为
+$$
+        \sum_{m\ge0}2^{-(2m+2)}
+              =\frac{1/4}{1-1/4}=\frac13 .
+$$
+先固定层数，每一层是周期集合，长窗口频率趋于其密度；未分辨的部分包含在一个模 $2^n$ 的孔类中，占比至多 $2^{-n}+1/N$（窗口长度 $N$）。再令 $n$ 增大，截断误差就被该孔类的密度压到零。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**31.1** 模二相加给
+$$
+ F^2(x)_i=(x_i+x_{i+1})+(x_{i+1}+x_{i+2})
+        =x_i+x_{i+2}\pmod2.
+$$
+两次读到 $x_{i+1}$，其系数为二，因而抵消。该式只需半径二；半径一不够，因为固定其窗口内所有符号而只翻转 $x_{i+2}$，会改变第 $i$ 个输出。所以最小对称半径是二，虽然向左的两格并未用到。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**31.2** 对最近邻的这条规则，边 $a\to b$ 的标签是 $ab$。所以 $0\to0,0\to1,1\to0$ 都贴标签 $0$，只有 $1\to1$ 贴标签 $1$。若要读 $101$，第一条边只能 $1\to1$，然后读 $0$ 必走 $1\to0$，从顶点 $0$ 却没有标签 $1$ 的边。因此该字禁止。要读 $1001$，路径 $1\to1\to0\to1\to1$ 合法，逐边标签正如所需。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**31.3** 在模二的两字母上，给定 $x_0$ 和整条 $y$，向右逐次用 $x_{i+1}=y_i-x_i$（$i\ge0$），向左用 $x_i=y_i-x_{i+1}$（$i<0$），都在同一字母表内唯一确定。所得每个坐标满足原局部式，故任意输出至少有一个原像，实际有两个，因为 $x_0=0,1$ 都合法且结果不同。反过来原像由这一步向两侧唯一延伸，不会还有别的原像。由此满射而非单射。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**31.4** 输入每个 $x_j=1$ 恰将输出里的 $j-1,j$ 这两格标成 $1$。由于输入没有相邻的 $1$，不同的这样的二格组不重叠；当两个输入的 $1$ 相距恰好两格时，两组相邻，合并成一个长度四的输出段。于是每段有限极大连续 $1$ 均由若干完整、不重叠的二格组拼成，长度为偶数。
+
+反向将每段有限的 $1$ 从左至右两两分组，令每对的右端是一个输入 $1$，其他输入位为零。半无限段从其有限端开始向里分组；若整条输出都是 $1$，按奇偶位置选一种二格分组；若没有 $1$，用零输入。各组的右端不相邻，因而构成合法输入；它们的每一对向左覆盖自己所处的二格，正好恢复给定输出。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**31.5** 从任意顶点开始读标签字，每一步都可按题设选择所需标签的出边，因此没有不可读的有限字。由推论 31.3，像为全移位。反之在二元全移位用恒等规则 $F(x)_i=x_i$，却选半径一的图：顶点为二字 $(a,b)$，出边对应 $(a,b,c)$，其标签无论 $c$ 取何值总是中间字母 $b$。每个顶点都缺少另一种标签，但规则显然满射。可见所需条件是从适当顶点出发读完一整段，不是要求从每个顶点直接读任意下一字母。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**32.1** 若 $\varphi$ 为置换，逐坐标应用 $\varphi^{-1}$ 给唯一原像，故既满射又预单射。若 $\varphi$ 不为置换，有限表上既会漏掉某个字母，也有两个不同字母 $a,b$ 同像；前者使任何含所漏字母的输出无原像，后者使两条只改第零格为 $a,b$ 的输入整条输出相同。因此两种性质都失败。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**32.2** 令 $x$ 全为零，令 $y$ 只在第零格取 $1$，其他全为零。两条输入任意相邻两格都至少有一格为零，所以相邻乘积全为零。它们只在一格不同而输出相同，否定预单射。上一章用标签字图已独立查出 $101$ 非法，因此不满射；这里分别以有限改动和禁字展示了定理 32.1 的两个等价障碍。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**32.3** 若两条输入 $x,y$ 有同一相邻和输出，在模二下令 $d_i=x_i-y_i$，则 $d_i+d_{i+1}=0$，即 $d_i=d_{i+1}$。从任一坐标向两侧递推得整条差是常数。若只在有限位置不同，至少有一个差值零，于是处处为零，证明预单射。若两条输入不同，则常数只能是 $1$，它们处处不同。与上一章的两条原像结论一致，但这里直接判断了局部可区分性。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**32.4** 半径一把 $31$ 格上的改动传到向两边各加一格的 $33$ 格区间。共 $2^{31}$ 个输入改动，区间外输出一致。由禁字的估计，可能的区间内长度 $33$ 输出字不超过
+$$
+ 2^{33}(1-2^{-3})^{11}=2^{33}(7/8)^{11}<2^{31}.
+$$
+最后一个严格不等式等价于 $4\cdot7^{11}<8^{11}$。于是有两个不同的区间输入给出同一个区间输出，外部早已一致，所以得到所求的碰撞。这是只根据一个禁字长度即可保证的有限实例大小上界，并非断言 $31$ 格是最小值。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**32.5** 令目标字占输出的坐标 $0,\ldots,n-1$。规则只用输入 $x_0,\ldots,x_n$，指定 $x_0$ 后由相邻和方程唯一确定 $x_1,\ldots,x_n$。写成半径一时输入窗为 $[-1,n]$，多出的 $x_{-1}$ 可任取，故有 $2\cdot2=4$ 个有限原像。写成半径二时输入窗为 $[-2,n+1]$，多出的 $x_{-2},x_{-1},x_{n+1}$ 都可任取，连同 $x_0$ 共给 $2^4=16$ 个。两种规则只是在输入窗里留了不同数目的无用坐标；相应概率分别为
+$$
+ \frac{4}{2^{n+2}}=\frac{16}{2^{n+4}}=2^{-n},
+$$
+与平衡式 (32.3) 一致。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** 每对 $(2j,2j+1)$ 的符号之和是零。从偶数指标开始且长度为偶数的块恰由这些完整的对组成，和为零。一般起点和长度至多在左右各留下一个未配对项，故绝对值至多二。例如指标 $1,2$ 的块给 $-1-1=-2$，确实达到这个界。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 在奇数关系里取 $k=0$，解 $\eta(1)=-(1+\eta(1))/2$ 得 $\eta(1)=-1/3$。偶数关系给 $\eta(2)=\eta(4)=\eta(8)=-1/3$、$\eta(6)=\eta(3)$。奇数关系依次给 $\eta(3)=-(-1/3-1/3)/2=1/3$，$\eta(5)=-(-1/3+1/3)/2=0$，$\eta(7)=-(1/3-1/3)/2=0$。总序列为 $(-1/3,-1/3,1/3,-1/3,0,1/3,0,-1/3)$。任意 $2^r$ 反复除以二均回到一，保持 $\eta$ 值不变。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 写 $z=e^{2\pi it}$，则 $P_2=(1-z)(1-z^2)=1-z-z^2+z^3$。密度是
+$$
+(1-\cos(2\pi t))(1-\cos(4\pi t))
+=1-\tfrac12\cos(2\pi t)-\cos(4\pi t)+\tfrac12\cos(6\pi t).
+$$
+Fourier 系数为各余弦系数的一半，故指标 $1,2,3$ 分别给 $-1/4,-1/2,1/4$。由块 $(1,-1,-1,1)$ 计算截断乘积和，三个未除以四的和为 $-1+1-1=-1$、$-1-1=-2$、$1$，一致。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 设 $\rho_m$ 为 $\mu_m$ 的密度，则 $\rho_{m+1}(t)=(1-\cos(2\pi t))\rho_m(2t)$. 将 $[0,1)$ 分成两半，用 $u=2t\bmod1$ 分别换元。$u$ 的两个逆像为 $u/2$、$(u+1)/2$，各有 Jacobian 因子 $1/2$。两项密度的公共因子是 $\rho_m(u)$，而额外因子的平均为
+$$
+\frac{(1-\cos(\pi u))+(1-\cos(\pi u+\pi))}{2}=1 .
+$$
+于是推前的密度恰是 $\rho_m$。弱取极限也再次得到 $D_*\mu=\mu$。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 长度 $2^{m+1}$ 的相邻对从指标 $0$ 起到 $2^{m+1}-2$。偶数起点给恰好 $2^m$ 个 $-1$；奇数起点 $2j+1$ 只取到 $j=2^m-2$，其乘积为 $-s(j)s(j+1)$，总和为 $-2^m c_m$。除以 $2^{m+1}$ 得 $c_{m+1}=-(1+c_m)/2$。$c_0=0$，故
+$$
+c_m=-\frac13+\frac13(-1/2)^m .
+$$
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** 对偶数指标，依次有 $\eta(4k)=a$、$\eta(4k+2)=\eta(2k+1)=-(a+b)/2$。相邻的奇数项分别为 $-(a-(a+b)/2)/2=(b-a)/4$ 与 $-(-(a+b)/2+b)/2=(a-b)/4$。四项平方和为 $a^2+(a+b)^2/4+(a-b)^2/8=3a^2/2+b^2/2-(a-b)^2/8$。因此求上界时，$a^2$ 的和是 $S(N)$，$b^2$ 的和是 $S(N)-\eta(0)^2+\eta(N)^2$；中间项都是同一个和，只换了首尾两项。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** $\widehat\nu(k)=\frac12(1+(-1)^k)$，所以偶数为一、奇数为零。对称区间 $[-N,N]$ 内偶数的比例趋于 $1/2$，故平方平均极限为 $1/2$。两个原子的平方和为 $(1/2)^2+(1/2)^2=1/2$，与核的对角线计算一致。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** 两列都满足 $b_r=1/6-b_{r-1}/2$，减去不动点 $1/9$ 后每步乘 $-1/2$。由初值分别为一与 $-1/3$，得到
+$$
+\eta(2^r-1)=1/9+(8/9)(-1/2)^r,\qquad
+\eta(2^r+1)=1/9-(4/9)(-1/2)^r .
+$$
+协方差等于两项的平均减 $1/9$，故 $C_\mu(1)=-1/9$、$C_\mu(2)=1/18$。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** 把方差公式乘 $N$，得到 $C_\nu(0)+2\sum_{r\ge1}(1-r/N)_+ C_\nu(r)$。系数有界且逐点趋于一，协方差绝对可求和，故极限为 $C_\nu(0)+2\sum_{r\ge1}C_\nu(r)$。对 $\lambda$，仅零滞后的 $1/2$ 留下。对 $\mu$，利用 $\sum_{r\ge1}(-1/2)^r=-1/3$ 得 $\frac29(1-2/3)=2/27$。符号交替减少了长期方差，不能换成绝对值。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 若 $\ell=0$，有 $\eta(2^rk)=\eta(k)$。若 $\ell=\pm1$，$b_r^\pm=\eta(2^rk\pm1)$ 满足 $b_r^\pm=-(\eta(k)+b_{r-1}^\pm)/2$，趋向 $-\eta(k)/3=\eta(k)\eta(\pm1)$。对其他 $\ell$ 以 $|\ell|$ 归纳。偶数 $\ell=2j$ 用 $\eta(2^rk+2j)=\eta(2^{r-1}k+j)$；奇数 $\ell=2j+1$ 用 $\eta(2^rk+2j+1)=-\tfrac12(\eta(2^{r-1}k+j)+\eta(2^{r-1}k+j+1))$。两个偏移绝对值都更小，取极限后恰由 (33.2) 复成 $\eta(k)\eta(\ell)$。因为 $e^{2\pi i kt}$ 成倍增复合后是 $e^{2\pi i2^rkt}$，对指数项的积分就是此极限；三角多项式有限相加即可。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 标点只有 $x_0=0$ 和 $x_1=\alpha$。$0$ 的后继为 $1$、距离 $\alpha$；$1$ 的后继为 $0$、距离 $1-\alpha$。这里 $a=b=1$，所以 $A+B=1$，次数为 $a+b-N=0$。绕完整一圈本身不是两个相邻的不同点之间的间隔。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 由 $2/5<\alpha<5/12$，坐标从小到大依次为
+$$
+0<5\alpha-2<3\alpha-1<\alpha<4\alpha-1<2\alpha<1.
+$$
+故 $a=5,A=5\alpha-2$，$b=2,B=1-2\alpha$。用相邻坐标直接相减，得到 $A$ 一次、$B$ 四次（包括最后到 $0$ 的间隔）、$3\alpha-1=A+B$ 一次；这与 $N-a=1,N-b=4,a+b-N=1$ 一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** 因为 $A=a\alpha-\lfloor a\alpha\rfloor$，而 $B=\lceil b\alpha\rceil-b\alpha$，代入 $bA+aB=1$，只留下整数等式 $a\lceil b\alpha\rceil-b\lfloor a\alpha\rfloor=1$。任何 $a,b$ 的公因子都整除左边，故只能是 $1$。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 原点不动；对 $j>0$，有 $\{j(1-\alpha)\}=1-\{j\alpha\}$，因为 $j\alpha$ 不是整数。这是圆周的反向等距映射，原来在负方向最近的 $b$ 变成正方向最近，反之亦然。$a,b$ 与 $A,B$ 都各自对换，前两种长度的次数随之互换，第三种长度和它的次数不变。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 若 $N<a+b$，指标 $i=N-a$ 满足 $N-a\le i<b$，所以旧后继为 $N-b$，二者至少为一。从 $x_{N-a}$ 向前 $A$ 到 $x_N$，再向前 $B$ 到 $x_{N-b}$；由于 $A+B<1$，新点确在该间隔内部。新点没分割与原点相接的间隔，两种短间隔各增一次，长间隔减一次，$a,b,A,B$ 不变。若 $N=a+b$，则 $x_N=\{A-B\}$。当 $A>B$ 时，$x_N=A-B$ 比 $A$ 更小，取 $a'=N,A'=A-B$，$b,B$ 不变；当 $A<B$ 时，$x_N=1-(B-A)$ 比 $1-B$ 更大，取 $b'=N,B'=B-A$，$a,A$ 不变。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 切点从小到大为 $0,1-2\alpha,2-4\alpha,1-\alpha,2-3\alpha$。用前缀和读词：在 $x=0$，四个前缀和为 $(0,0,1,1)$，词为 $0010$；越过其后四个切点依次给第 $2,4,1,3$ 个前缀和加一。因此最终词与长度如下：
+$$
+\begin{array}{c|c|c}
+\text{相位区间}&\text{词}&\text{长度}\\
+[0,1-2\alpha)&0010&1-2\alpha\\
+[1-2\alpha,2-4\alpha)&0100&1-2\alpha\\
+[2-4\alpha,1-\alpha)&0101&3\alpha-1\\
+[1-\alpha,2-3\alpha)&1001&1-2\alpha\\
+[2-3\alpha,1)&1010&3\alpha-1
+\end{array}
+$$
+频率计数可直接由表复核：$1-2\alpha$ 三次，$3\alpha-1$ 两次。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** 用反射回到步长 $\alpha$，套用练习 35.2：频率有 $5\alpha-2$ 一次，$1-2\alpha$ 四次，$3\alpha-1$ 一次。和为 $(5\alpha-2)+4(1-2\alpha)+(3\alpha-1)=1$，且三者均正。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** $1<4\alpha<2$，所以一个词里有一个或两个一；含两个一的相位从 $2-4\alpha$ 到 $1$，长度为 $4\alpha-1$。表中含两个一的三个词是 $0101,1001,1010$，频率之和为 $2(3\alpha-1)+(1-2\alpha)=4\alpha-1$。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 改写一个位置 $k$ 只能影响起点落在 $[k-n+1,k]$ 的词，至多 $n$ 个。取所有改写位置相应起点集合的并，受影响的起点至多 $Kn$ 个，因此频率之差至多 $\min(1,Kn/L)$。无理旋转每个分界点至多访问一次，所以两个分界点造成的频率变化至多 $\min(1,2n/L)$，趋于零。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 两个内部切点为 $1-2\alpha$ 与 $1-\alpha$。在 $[0,1-2\alpha)$，两个前缀和都为零，得词 $00$；在 $[1-2\alpha,1-\alpha)$，第二个前缀和先变一，得 $01$；在 $[1-\alpha,1)$，两个前缀和都为一，得 $10$。三频率为 $1-2\alpha,\alpha,\alpha$。也可由 $2\alpha<1$ 看出两步合计至多跨越一个整数，所以没有 $11$。
+
+</div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** $A^{\mathsf T}$ 保持整数格并可逆。稳定的非零整向量若存在，其迭代是范数至少一的整向量序列，不能趋零。若 $k_u$ 是非零不稳定投影，设 $U=A^{\mathsf T}|_{E^u}$，则 $|k_u|\le\|U^{-n}\||U^n k_u|$。左侧为正常数，逆幂范数趋零，所以 $|U^n k_u|\to\infty$；固定投影有界给整个向量也发散。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 特征值为 $\lambda=(3+\sqrt5)/2$ 与 $\lambda^{-1}$，故 $P_n=\lambda^n+\lambda^{-n}-2$。两幂次之和满足 $r_0=2,r_1=3,r_{n+1}=3r_n-r_{n-1}$，前三值 $r_1=3,r_2=7,r_3=18$，即 $P_1=1,P_2=5,P_3=16$。周期恰二的点有 $5-1=4$ 个，给两条轨道；周期恰三的点有 $16-1=15$ 个，给五条轨道。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 此矩阵对称，$A^{\mathsf T}k=(2,1)$，所以 $n=1$ 取一。下一次为 $(5,3)$；此后正坐标严格增加，故不再等于 $(2,1)$，所有 $n\ge2$ 的积分为零。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** $k=(1,0)$ 不动，(37.1) 失败。第一坐标在环面上不变，取第一坐标范围互不相交的两个开条带，则永远不能互相进入，故不混合。$A^n-I$ 总有零的第一行和第一列方向；不动点集合含整个第一圆，不能用一个有限格子指数计数。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 在零点附近，$-\log(1-w)=\sum_{n\ge1}w^n/n$，所以
+$$
+\sum_{n\ge1}\frac{P_n}{n}z^n
+=-\log(1-\lambda z)-\log(1-\lambda^{-1}z)+2\log(1-z).
+$$
+取指数得 $(1-z)^2/((1-\lambda z)(1-\lambda^{-1}z))=(1-z)^2/(1-3z+z^2)$。原序列里的 $-2$ 使对数项为正的 $2\log(1-z)$，因此出现分子。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 两个范数小于 $\varepsilon$ 的同类代表之差若为格点，其范数小于 $2\varepsilon<1$，故等于零，这证明唯一性。相邻步的代表之差 $v_{j+1}-Av_j$ 是格点，而范数小于 $\varepsilon+\|A\|\varepsilon<1$，故等于零。由此近轨道段的所有代表由同一个初始小向量决定。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 在这个正交基下，稳定坐标乘 $\lambda^{-1}$，不稳定坐标乘 $\lambda$。对最大范数，前 $n$ 步全小于 $\varepsilon$ 当且仅当 $|v_s|<\varepsilon,\ |v_u|<\varepsilon\lambda^{-(n-1)}$。在小尺度局部图中这是一个矩形，面积恰为 $4\varepsilon^2\lambda^{-(n-1)}$。用欧氏范数时形状不必是矩形，但同阶体积成立。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 直积的矩阵是 $\operatorname{diag}(A,B)$，其不稳定空间为两个不稳定空间的直和，不稳定限制行列式为两行列式的乘积。取绝对值后再取对数相加，得到两个熵之和。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 若 $k>0$，扩张特征值变成 $\lambda_i^k$，每项对数乘 $k$。若 $k<0$，原来收缩的方向变成扩张，其贡献为 $k\sum_{|\lambda_i|<1}\log|\lambda_i|$。因 $|\det A|=1$，这个和是扩张对数和的负值，所以总结果仍为 $|k|h_{\rm top}(T_A)$。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 设球的两个体积常数为 $c_A,C_A>0$。整半径覆盖给 $s_n(\varepsilon)\ge C_A^{-1}\varepsilon^{-d}|\det A_u|^{n-1}$；半半径打包给 $s_n(\varepsilon)\le c_A^{-1}(\varepsilon/2)^{-d}|\det A_u|^{n-1}$。取对数，两界与 $(n-1)\log|\det A_u|$ 的差分别为固定常数，故所求差一致有界。
+
+</div>

@@ -29,6 +29,38 @@
 21. [闭合 let 的独立实例与类型展开](21_closed_let_instances_and_typed_expansion.md)
 22. [乘法线性相继式与切消去](22_multiplicative_linear_sequents_and_cut_elimination.md)
 23. [线性 λ 项与节点下降](23_linear_lambda_terms_and_size_decreasing_reduction.md)
+24. [加法分支为什么可以共用前提而不许复制资源](24_additive_linear_rules_and_cut_elimination.md)
+25. [用可选资源束精确计算正线性相继式](25_positive_linear_formulas_and_resource_supports.md)
+26. [可重用前提为什么要单独放一边](26_exponentials_and_two_zone_linear_sequents.md)
+27. [哪些直觉主义推导要在分支上加叹号](27_intuitionistic_embedding_and_linear_resource_countermodels.md)
+28. [把乘法证明画成图：同一组原子怎样接成不同的证明结构](28_multiplicative_proof_structures_and_switching_trees.md)
+29. [从切换树找回推导：唯一的 par 怎样决定分割点](29_proof_net_sequentialization_with_at_most_one_par.md)
+30. [树边交换与乘法切换的无环依赖](30_switching_trees_and_exchange_dependencies.md)
+31. [局部消切与外部原子的路径配对](31_cut_elimination_and_boundary_wiring.md)
+32. [单位自由证明网的范畴、复合与张量](32_unit_free_proof_net_category_and_tensor.md)
+33. [证明网对偶、边界柯里化与求值](33_boundary_currying_and_multiplicative_duality.md)
+34. [有序 Lambek 演算与左右剩余](34_lambek_ordered_contexts_and_residuated_models.md)
+35. [有序消切、子公式与有限搜索](35_lambek_cut_elimination_and_finite_proof_search.md)
+36. [正规模态逻辑、Löb 公理与有限框架](36_normal_modal_rules_and_loeb_frames.md)
+37. [GL 有限型、见证后继与反模型界](37_gl_finite_types_and_countermodel_bounds.md)
+38. [守卫替换与方框不动点](38_guarded_modal_substitution_and_box_fixed_points.md)
+39. [同时消元与 GL 不动点定理](39_simultaneous_elimination_and_gl_fixed_point_theorem.md)
+40. [自然数越算越大，什么量却每次都下降](40_hereditary_bases_and_goodstein_descent.md)
+41. [从极限序数往下走，究竟该往哪一级走](41_fundamental_sequences_and_hardy_control.md)
+42. [有限类型递归与数值表示](42_finite_type_recursion_and_numeric_representation.md)
+43. [系统 T 的可约性与强规范化](43_system_t_reducibility_and_strong_normalization.md)
+44. [把公式的编号代回去，怎样得到真正的自指](44_diagonal_lemma_and_rosser_independence.md)
+45. [理论若证明“可证就真”，自己必须先证明什么](45_arithmetic_loeb_and_second_incompleteness.md)
+46. [给类型也设变量，化简还会保住原来的型吗](46_type_abstraction_erasure_and_subject_reduction.md)
+47. [类型可以代入自身，为什么规约还是会停](47_system_f_reducibility_candidates_and_strong_normalization.md)
+48. [没有布尔常量和自然数，闭合项还能剩下几种样子](48_system_f_church_data_and_closed_normal_forms.md)
+49. [不拆开函数体，能从一个多态型推出多少等式](49_syntactic_relational_parametricity_and_free_theorems.md)
+50. [不寻找第一个红项，先求值再读回开项](50_kripke_evaluation_and_readback_of_open_terms.md)
+51. [读回形状不够，还要证明它与原开项完全等价](51_nbe_logical_relations_and_beta_eta_decision.md)
+52. [单公式 omega 树与标准算术真理](52_omega_formula_trees_and_standard_arithmetic_truth.md)
+53. [保留式相继式与递归 omega 搜索](53_persistent_sequents_and_recursive_omega_search.md)
+54. [不仅遗忘变量，还要遗忘某些变量的使用方向](54_polarity_sensitive_propositional_interpolation.md)
+55. [从归结反证抽取插值电路：证明中的每一步究竟贡献什么](55_resolution_interpolation_and_monotone_circuits.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -47,3 +79,35 @@
 第二十章用有限项合一恢复简单类型，说明如何同时得到主上下文与主结果；第二十一章证明受限闭合 let 的独立实例与类型展开等价。
 
 第二十二章把乘法线性相继式中的切拆成较小的切；第二十三章用线性代入、节点下降和可证性对应连接带类型项。
+
+第二十四章加入加法分支并严格处理两类会复制子证明的切交换；第二十五章把正片段解释为有限资源多重集的支撑，证明支撑包含即是可证性，并指出这一判据在何处停止。
+
+第二十六章分开可重用与线性前提，证明两种指数相继式的可证性等价；第二十七章用指数嵌入直觉主义推导，再以整数加法模型反证未授权的复制、丢弃和提升。
+
+第二十八章把乘法证明的原子匹配画成带切换的图，并证明无切推导总给树；第二十九章在至多一个 par 的情形由切换树反向构造完整推导。
+
+第三十章用一棵基准树与其换边依赖图检查任意多个 par 的切换，不把检验当作一般序列化。第三十一章证明图上局部消切保持切换树，并用外部叶之间的路径判定最终公理匹配。
+
+第三十二章以外部原子路径给出证明网的合成、恒等及张量并排律；第三十三章由重新包装边界证明对偶、柯里化双射、对输入输出的自然性及求值。
+
+第三十四章用两条不同方向的余量不等式解释有序 Lambek 演算并构造代数模型；第三十五章逐项核对主要消切的输入次序，由严格递减的重度证明有限搜索。
+
+第三十六章用最靠后的反例验证 Löb 公理；第三十七章使正方框沿边严格增长，同时为每个假方框补上见证，得到 GL 有限反模型和尺寸界。
+
+第三十八章用生成锥证明有守卫的替换和方框不动点；第三十九章以同时消元证明 de Jongh–Sambin 定理及其同步方程推广。
+
+第四十章以遗传底数的不变量证明 Goodstein 过程终止；第四十一章指定极限序数的基本序列，严格区分下降次数、自然数输出和 Goodstein 借位。
+
+第四十二章把递归下标与结果类型分开，给出一阶原始递归表示及函数值迭代；第四十三章验证递归保持可约性，证明任意化简次序都终止、闭数值的数字读数唯一。
+
+第四十四章用算术对角构造和有限证明编号比较推出 Rosser 型第一不完备；第四十五章用标准可证性导出条件推出 Löb 与第二不完备，并分清标准检查和模型内见证。
+
+第四十六章给 System F 的类型构造与应用分别定型，证明两种代入及保型性；第四十七章遍历规约候选集，用擦除和类型节点下降分别控制两种规约。
+
+第四十八章依显式正规头分类多态布尔和 Church 迭代式；第四十九章在闭合带型项的类上证明关系抽象，固定双边类型与关系槽推出图关系等式。
+
+第五十章按世界求值并读回开项的 η 长形，明确新变量的层号；第五十一章以逻辑关系证明正确性与 βη 判等，并复原已经正规化的输入。
+
+第五十二章以有穷逻辑深度的单公式 omega 树刻画标准自然数真理，并说明递归析取选择的障碍；第五十三章用公平有限队列的保留式相继式构造递归规范树，由真公式下降证明良基性。
+
+第五十四章用真值拼接给经典命题极性插值的两种极端范式；第五十五章沿归结证明图抽取共享布尔电路，并在共同变量极性相反时保持单调门结构。

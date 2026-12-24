@@ -109,6 +109,116 @@
       "title": "第十九章　度量图的 Riemann–Hurwitz 公式与稳定子商"
     },
     {
+      "id": "metric-divisor-ranks-on-circles-and-cut-gluing",
+      "file": "20_metric_divisor_ranks_on_circles_and_cut_gluing.md",
+      "title": "第二十章　度量图除子的秩：从一条圆到共同的接点"
+    },
+    {
+      "id": "bouquet-divisor-ranks-and-special-classes",
+      "file": "21_bouquet_divisor_ranks_and_special_classes.md",
+      "title": "第二十一章　所有圆只接于一点时，精确秩由哪几个圆有周期决定"
+    },
+    {
+      "id": "banana-graph-reflection-and-hyperelliptic-divisor-ranks",
+      "file": "22_banana_graph_reflection_and_hyperelliptic_divisor_ranks.md",
+      "title": "第二十二章　把每条平行边折成一半，两枚筹码为什么能到任意地方"
+    },
+    {
+      "id": "equal-length-banana-endpoint-classes-and-ranks",
+      "file": "23_equal_length_banana_endpoint_classes_and_ranks.md",
+      "title": "第二十三章　只在两个端点放筹码，什么时候能抵扣整张图里的点"
+    },
+    {
+      "id": "metric-jacobian-covolume-and-complement-tree-polynomial",
+      "file": "24_metric_jacobian_covolume_and_complement_tree_polynomial.md",
+      "title": "第二十四章　度量图 Jacobian 的体积与生成树补集"
+    },
+    {
+      "id": "jacobian-edge-deletion-contraction-and-volume-variation",
+      "file": "25_jacobian_edge_deletion_contraction_and_volume_variation.md",
+      "title": "第二十五章　从单边删缩读出 Jacobian 体积变化"
+    },
+    {
+      "id": "tropical-convex-segments-residuation-and-projective-projection",
+      "file": "26_tropical_convex_segments_residuation_and_projective_projection.md",
+      "title": "第二十六章　热带凸组合与离点最近的向下投影"
+    },
+    {
+      "id": "tropical-polytope-types-caratheodory-and-separating-halfspaces",
+      "file": "27_tropical_polytope_types_caratheodory_and_separating_halfspaces.md",
+      "title": "第二十七章　热带凸包的类型胞腔、最少生成点与分离不等式"
+    },
+    {
+      "id": "tropical-determinants-and-singular-lifts",
+      "file": "28_tropical_determinants_and_singular_lifts.md",
+      "title": "第二十八章　最便宜的匹配不止一个，行列式才能消掉"
+    },
+    {
+      "id": "fano-incidence-and-simultaneous-rank-lifts",
+      "file": "29_fano_incidence_and_simultaneous_rank_lifts.md",
+      "title": "第二十九章　每个子式都能消掉，不代表可以同时消掉"
+    },
+    {
+      "id": "break-divisors-and-jacobian-cells",
+      "file": "30_break_divisors_and_jacobian_cells.md",
+      "title": "第三十章　从每条非树边选一个点，怎样铺满图的 Jacobian"
+    },
+    {
+      "id": "theta-graph-break-cells-and-boundary-identifications",
+      "file": "31_theta_graph_break_cells_and_boundary_identifications.md",
+      "title": "第三十一章　三条平行边的三个筹码格怎样拼成一个六边形"
+    },
+    {
+      "id": "balanced-plane-curves-and-global-gradient-reconstruction",
+      "file": "32_balanced_plane_curves_and_global_gradient_reconstruction.md",
+      "title": "第三十二章　只有画好的带权折线，怎样倒推出最大值函数"
+    },
+    {
+      "id": "weighted-plane-cycles-and-tropical-function-factorization",
+      "file": "33_weighted_plane_cycles_and_tropical_function_factorization.md",
+      "title": "第三十三章　把一条带权曲线拆开，正好怎样拆开它的函数"
+    },
+    {
+      "id": "tropical-canonical-coefficients-and-essential-slopes",
+      "file": "34_tropical_canonical_coefficients_and_essential_slopes.md",
+      "title": "第三十四章　只拿到一个最大值函数，怎样找回所有可以写进去的系数"
+    },
+    {
+      "id": "tropical-polynomial-products-and-continuous-roof-convolution",
+      "file": "35_tropical_polynomial_products_and_continuous_roof_convolution.md",
+      "title": "第三十五章　两张标准的热带多项式相乘，为什么仍可能需要补格点"
+    },
+    {
+      "id": "max-plus-cycle-mean-and-critical-eigencone",
+      "file": "36_max_plus_cycle_mean_and_critical_eigencone.md",
+      "title": "第三十六章　当矩阵乘法改成最大值加法，哪个圈决定长期增长"
+    },
+    {
+      "id": "max-plus-discounted-fixed-points-and-selected-eigenvector",
+      "file": "37_max_plus_discounted_fixed_points_and_selected_eigenvector.md",
+      "title": "第三十七章　折扣损失越来越小，当长期最优方向不唯一时会选出哪一个特征向量"
+    },
+    {
+      "id": "max-plus-eventual-periodicity-by-tight-path-skeletons",
+      "file": "38_max_plus_eventual_periodicity_by_tight_path_skeletons.md",
+      "title": "第三十八章　最大值加法迭代扣掉线性增长后，为何还能进入精确周期"
+    },
+    {
+      "id": "max-plus-matrix-power-cyclicity-and-minimal-period",
+      "file": "39_max_plus_matrix_power_cyclicity_and_minimal_period.md",
+      "title": "第三十九章　热带矩阵幂的最小最终周期，为何精确等于临界分量周期的最小公倍数"
+    },
+    {
+      "id": "cycle-lattice-voronoi-zonotope-and-simple-circuit-facets",
+      "file": "40_cycle_lattice_voronoi_zonotope_and_simple_circuit_facets.md",
+      "title": "第四十章　图的环流格中，离零点最近的区域为什么是一个投影盒"
+    },
+    {
+      "id": "metric-jacobian-coedge-recovery-and-series-contractions",
+      "file": "41_metric_jacobian_coedge_recovery_and_series_contractions.md",
+      "title": "第四十一章　从 Jacobian 的投影多面体可以读回哪些边，为什么有些边长只能以总和出现"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

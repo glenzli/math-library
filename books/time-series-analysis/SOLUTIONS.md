@@ -1370,3 +1370,356 @@ $$
 和项与首条读数独立，方差为 $v(1-a^{2g})/(1-a^2)$。条件均值是 $\mu+a^g(X_{t_1}-\mu)$，条件方差就是上面的和项方差。第一条方差 $v/(1-a^2)$；与第二条创新方差相乘得行列式 $v^2(1-a^{2g})/(1-a^2)^2$。将两条误当相邻就会使用 $a$ 和 $v$，而不是 $a^g$ 和上述方差；$g>1$ 且 $a\ne0$ 时至少条件方差必错。
 
 </div>
+
+
+## 第二十七章
+
+[返回本章](27_cross_spectra_and_noncausal_wiener_projection.md)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+$E[X_t\overline{Y_{t-k}}]=E[Y_{t+1}\overline{Y_{t-k}}]$ 在 $k=-1$ 时为 $v$，其余为零。使 Fourier 积分返回该系数的互谱是 $v e^{i\omega}$，双边行 $W=e^{i\omega}$ 真正取到的就是 $Y_{t+1}$，误差零。任何不晚于 $t$ 的观测均与目标正交，故它们的闭线性张成也与目标正交；仅用过去和当前的估计是零，误差为 $\operatorname{Var}(X_t)=v$。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+记 $u=(1,1)^\mathsf T$，则 $S_{YY}=f uu^*$，$S_{XY}=fu^*$。$S_{YY}$ 的正特征值是 $2f$，单位特征向量为 $u/\sqrt2$；伪逆为 $uu^*/(4f)$。乘互谱得 $W_*=(1/2,1/2)$。所有等效行是 $(1/2+\alpha(\omega),1/2-\alpha(\omega))$，取 $\alpha$ 为有限可测分量（必要时只在加权闭包中解释）。两通道的频率系数和恒为 $1$，其差行总在谱零方向；均方距离为零。逐频算普通范数，$\|W\|^2=1/2+2|\alpha|^2$，故最小范数行正是 $\alpha=0$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+在 $A$ 只剩第一观测的方差 $1$，有效二阶块为 $\begin{pmatrix}1&1/2\\1/2&1\end{pmatrix}$，特征值 $1\pm1/2$ 为正，另一方向零；在 $B$ 同理用 $3/4$ 替代 $1/2$，仍正半定。伪逆给 $W_*$ 在 $A$ 为 $(1/2,0)$、在 $B$ 为 $(0,3/4)$。两区误差谱为 $3/4,7/16$，各乘一半相加得 $19/32$。无需在频带外给不可见的通道求逆。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+联合谱是 $(1,a)^\mathsf T(1,a)$，正半定。除零点外，$W_*=a/a^2=1/a$，故普通平方积分含 $\int_0^\epsilon \omega^{-2}d\omega$，发散。但其加权平方能量 $W_*a^2W_*^*=1$ 几乎处处，且误差谱 $1-a^2/a^2=0$。将 $W_*$ 在 $a<b$ 的区域截成零，其中 $0<b\le1$，误差只剩该区的长度比例 $b$；这与最优估计存在于均方闭包并无冲突。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+扩展后的观测谱是旧 $2$ 阶谱与 $S_{UU}$ 的块对角和；目标互谱多出来的一项为零，因为所有时差交协方差均零，绝对连续谱的 Fourier 系数唯一。于是最优行变成 $(4/7,1/7,0)$，最小误差仍是 $4/7$。这些量完全由二阶联合谱确定，所有时差上的正交就够了；更强的统计独立与本题的线性最小误差无关。
+
+</div>
+
+## 第二十八章
+
+[返回本章](28_causal_wiener_filter_via_innovations.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+$Y_t=\sum_{j\ge0}a^j e_{t-j}$，而 $\eta_t$ 与每项创新正交，故 $K=\sum_{j\ge0}a^j z^j=(1-az)^{-1}$。从 $t$ 预测 $X_{t+h}$ 时只可保留创新 $e_{t-j}$ 的系数 $a^{h+j}$，故输出 $a^hY_t$。余项是 $\eta_{t+h}$ 和 $e_{t+h},\ldots,e_{t+1}$ 的加权和，误差为 $v+\sigma_e^2\sum_{j=0}^{h-1}|a|^{2j}=v+\sigma_e^2(1-|a|^{2h})/(1-|a|^2)$。$h=0$ 时求和为空，误差就是 $\eta_t$ 的方差 $v$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+$K=2z^{-2}+z^{-1}+3-z$。双边使用所有系数，恢复 $X_t$，误差零。截止 $t$ 保留 $3e_t-e_{t-1}$，缺两项，误差 $2^2+1^2=5$；截止 $t+1$ 再加 $e_{t+1}$，误差 $4$；截止 $t+2$ 再加 $2e_{t+2}$，恢复全部，误差零。每个允许的创新都能因果由截止该时刻的 $Y$ 取出，不需要未来的 $Y$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+只用一条观测的投影系数是 $\operatorname{Cov}(e_t,Y_t)/\operatorname{Var}(Y_t)=1/(5/4)=4/5$，其误差 $1-1/(5/4)=1/5$。无限滤波的常数项是 $1$，直接截短所得估计为 $Y_t$，误差是 $e_{t-1}/2$ 的平方均值 $1/4$。无限预测的最优系数本来配合其它观测一起抵消旧创新；只剩一条时需要重新求正规方程。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+尚不能用的是 $j=-(d+1),-(d+2),\ldots$，所以额外误差
+$$
+ R_d-R_\infty=\sigma_e^2|b|^2\sum_{j=d+1}^\infty |q|^{2(j-1)}
+             =\sigma_e^2|b|^2\frac{|q|^{2d}}{1-|q|^2}.
+$$
+它与不等待时的比值是 $|q|^{2d}$。取 $q=1/2$，$d=3$ 时为 $1/64>1/100$，而 $d=4$ 时为 $1/256<1/100$，故至少四期。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+因为 $\sigma_e^2>0$，误差差值 $\sigma_e^2\sum_{j<0}|k_j|^2$ 为零，恰当且仅当每个负编号 $k_{-j}=E[X_t\overline{e_{t+j}}]/\sigma_e^2$ 为零。若观测自身是白噪声，可直接取 $e=Y$；各非零滞后互协方差皆零，故唯一可能有贡献的是当期观测，输出为 $E[X_t\overline{Y_t}]Y_t/E|Y_t|^2$。若当期也正交，则输出为零。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+共同趋势载荷列为 $(1,2,-1)^{\mathsf T}$。例如 $(2,-1,0)^{\mathsf T}$ 与 $(1,0,1)^{\mathsf T}$ 都使载荷为零，彼此不成比例，故张成二维协整空间。$X_{t,2}-X_{t,1}=S_t+v_t-u_t$ 仍含一个单位方差的累加趋势，由独立性，方差是 $t+2$。同涨同落并不保证取系数 $1,-1$ 就消掉趋势。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+差值动态是 $Z_t=Z_{t-1}/4+\eta_{t,1}-\eta_{t,2}$，创新方差为 $2$，故平稳方差为 $2/(1-1/16)=32/15$。用独立的当前创新可知一阶自协方差为 $(1/4)(32/15)=8/15$。$P$ 两行相同且每行平方和为 $5/9$，长期矩阵为 $P I_2 P^{\mathsf T}=\frac59\begin{pmatrix}1&1\\1&1\end{pmatrix}$。它在差方向上为零，即使单日的差还有噪声。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+$\tilde\alpha\tilde\beta^{\mathsf T}=\alpha L^{-\mathsf T}L^{\mathsf T}\beta^{\mathsf T}=\alpha\beta^{\mathsf T}$；且 $\operatorname{im}(\beta L)=\operatorname{im}\beta$。新误差矩阵为 $\tilde M=I+L^{\mathsf T}(\beta^{\mathsf T}\alpha)L^{-\mathsf T}=L^{\mathsf T}M L^{-\mathsf T}$，只是在误差空间换基。永久投影由像空间 $\ker\beta^{\mathsf T}$ 与核 $\operatorname{im}\alpha$ 唯一决定，二者不变；也可将新矩阵直接代进 $P$ 公式化简为原式。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+现在 $\beta^{\mathsf T}\alpha=1/2$，误差系数 $M=3/2$，所以
+$$
+\operatorname{Var}(Z_t)=2\sum_{j=0}^{t-1}(9/4)^j
+=\frac85\bigl((9/4)^t-1\bigr).
+$$
+秩仍为一，但它只说明有一个反馈方向，不说明反馈把偏离拉回还是推得更远。若只看此模型，用 $(1,1)^{\mathsf T}$ 做组合得到有正方差创新的随机游走；它与爆炸差的创新不相关。任一非零线性组合至少保留一类非平稳波动，因此这里没有非零弱平稳组合。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+一阶差分的公共创新贡献为全一矩阵。两个白噪声的相邻差各增加方差 $2$，没有互协方差，因此 $\operatorname{Cov}(\Delta X_t)=\begin{pmatrix}3&1\\1&3\end{pmatrix}$，秩二。长差的方差矩阵除以 $h$ 为 $\begin{pmatrix}1&1\\1&1\end{pmatrix}+(2/h)I_2$，极限秩一；它给的是一条共同随机趋势。单步变化的秩把测量噪声也算进去了。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+累加得 $S=(1,0,2)$。所以 $D_n=5$、$S^{\mathsf T}Y=18$、$S^{\mathsf T}\xi=5$、$\xi^{\mathsf T}\xi=6$、$\xi^{\mathsf T}Y=17$。单列斜率为 $18/5$。联合回归的正规方程为 $5\tilde\theta+5\tilde\gamma=18$、$5\tilde\theta+6\tilde\gamma=17$，得 $\tilde\gamma=-1,\tilde\theta=23/5$。移除 $\xi$ 方向后 $D_n^*=5-25/6=5/6$，对应交叉内积为 $18-85/6=23/6$，相除得到同一斜率。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+对每个 $t$，$\mathbb E S_t^2=t$，故 $\mathbb E D_n=n(n+1)/2$，且 $\mathbb E I=\int_0^1 s\,ds=1/2$。方差是
+$$
+\operatorname{Var}(I)=4\int_0^1\int_0^t s^2\,ds\,dt=\frac13.
+$$
+这是严格正数，故归一化后的设计没有集中到常数。把设计用均值替代会丢掉混合正态中的随机尺度，即使在最简单的独立模型中也会丢掉。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+给定整组 $\xi$，$\hat\theta_n-\theta$ 为均值 $\gamma\sum S_t\xi_t/D_n$、方差 $\sigma^2/D_n$ 的正态。由 (30.6)，分子里的 $\sum S_t\xi_t$ 至少为 $\sum \xi_t^2/2>0$，故其均值严格为正，取正的概率严格超过 $1/2$。若 $\sigma=0$，只留下这个确定的条件偏移，故几乎必然 $\hat\theta_n>\theta$；虽然这个差仍按 $n^{-1}$ 缩小，有限样本里不会改变方向。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+由平方差 $S_t^2-S_{t-1}^2=2S_{t-1}\xi_t+\xi_t^2$，所以 $\sum S_{t-1}\xi_t=(S_n^2-\sum\xi_t^2)/2$。除以 $n$ 后联合布朗网格与大数律给极限 $(B(1)^2-1)/2$。正文的横坐标含当前增量，$\sum S_t\xi_t-\sum S_{t-1}\xi_t=\sum \xi_t^2$；除以 $n$ 后这个差仍趋于 $1$，所以替换不仅改符号，还会改变极限。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+新 $S_t/\sqrt n$ 同律于 $\omega B(t/n)$，故 $D_n/n^2\Rightarrow\omega^2 I$。交叉项仍 $O_p(n)$，而 $\sum\xi_t^2/n\to\omega^2$，所以 $D_n^*/n^2$ 极限也是 $\omega^2 I$。条件正态给极限 $\sigma G/(\omega\sqrt I)$；自由度只由设计秩决定，仍为 $n-2$，并不依赖于创新方差。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+只看 $Y_t$ 时，$X_t$ 与它独立，预测 $Y_{t+1}$ 的方差是 $4+3=7$；加入 $X_t$ 后只剩三。所以从 $X$ 到 $Y$ 的强度是 $\log(7/3)$，对应条件互信息 $\tfrac12\log(7/3)$。下一期 $X_{t+1}$ 是独立新息，只看 $X_t$ 或再看 $Y_t$ 都不改善，反向强度为零。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+$X^r=\xi$、$Y^r=3\xi+\epsilon$，$C=2$、$c=6$。基线最优预测是 $R$，$v_R=18+1=19$。加入 $X$ 后新增 $6X^r/2=3(X-2R)$，去掉了共享的 $\xi$，使 $v_F=1$。强度 $\log19$，条件互信息 $\tfrac12\log19$。回归新增的是 $X$ 中不由 $R$ 解释的那一部分，而不是直接加上三倍 $X$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+条件于过去，新一对的分布不变。看到同一时刻的另一路，条件方差成为 $1-(3/5)^2=16/25$，条件互信息为 $-\tfrac12\log(16/25)=\log(5/4)$。过去和新一对独立，所以仅添入过去的另一路并不改善误差，两个方向都为零。前一结论允许看到同时刻的信息，不是用旧记录预测未来。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+目标乘 $a\ne0$ 后，两个预测及其残差都按 $a$ 缩放，二者条件残差方差共同乘 $a^2$，比值不变。源向量用可逆矩阵变换不会改变其提供的信息，完整条件方差不变，基线更不受影响。只保留部分线性组合则可能真的丢失信息，例如 $X=(X_1,X_2)$ 为独立标准高斯，目标 $Y=X_1+\epsilon$ 且 $\epsilon$ 独立；若只保留 $X_2$，原来由 $X_1$ 带来的预测增量就消失。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+目标的过去由更早的独立环境驱动，给定这段过去最优预测为零。加入 $X_t$ 后，$Y_{t+1}$ 与它的协方差为一，$X_t$ 的方差为二，所以新预测是 $X_t/2$，误差方差 $2-1/2=3/2$，原方差与新方差之比为 $4/3$。这个比值并不表示改写传感器 $X_t$ 的读数会改变未来的 $Y$；共享环境 $Z_t$ 没有因改写读数而改变。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+$A_2=A^2=\begin{pmatrix}1/4&3/16\\0&1/16\end{pmatrix}$，$Q_2=I+AA^\top=\begin{pmatrix}21/16&1/16\\1/16&17/16\end{pmatrix}$。粗步创新仍是高斯白噪声，但两个坐标的协方差是 $1/16$，所以在同一粗步内不独立。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+细步 $Z_{t+1}=Y_t+\varepsilon^Z_{t+1}$，基线已经含 $Y_t$，是否添入 $X_t$ 都只剩新息，强度为零。粗步 $Z_{t+2}=2X_t+\varepsilon^Y_{t+1}+\varepsilon^Z_{t+2}$，若不加 $X_t$，基线不能解释其方差四，加上两方差一的新息后共六；加 $X_t$ 后只剩二，所以强度 $\log(6/2)=\log3$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+$A^2=I_2/9$，两条滞后交叉边都消失。$Q_2=I_2+AA^\top$，离对角为 $-ab=-1/12$，两方差是 $1+1/9+1/16=169/144$、$1+1/9=10/9$。相关系数 $\rho=(-1/12)/\sqrt{(169/144)(10/9)}=-3/(13\sqrt{10})$。这表明不会通过更早的源坐标改善预测，但同时刻的两个新息仍有统计联系。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+$Q_0=(15/16)I_2$，$Q_1=\begin{pmatrix}7/8&1/16\\1/16&15/16\end{pmatrix}$。二者粗步 $A_i^2=I_2/16$，粗创新方差均是 $(255/256)I_2$。在 $A_1$ 的细步模型中，两坐标的同刻平稳协方差为零、方差均一，扣掉第一坐标当前值后，第二坐标仍有方差一。它以系数 $1/4$ 进入第一坐标下一步，删去它使方差从 $7/8$ 升为 $7/8+1/16=15/16$。所求强度 $\log(15/14)$ 为正，虽不能由完整粗观测分布分辨。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+偶数点仍是方差一的白噪声，邻次协方差为零。非重叠平均的两项独立，方差各叠加权重平方，得到 $1/2$，相邻块没有共同数据，协方差零。滑动平均的方差同为 $1/2$，但相邻观测共享一个 $X$，两次权重都为 $1/2$，所以相邻协方差为 $1/4$。这点相关由记录方式产生，不是原白噪声跨期传递。
+
+</div>
+
+
+## 第三十三章
+
+[返回本章](33_hermite_rank_and_memory_transition.md)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+异阶配对期望为零，故第一问的协方差为零。二阶同阶协方差是 $2r^2$，每个标准正态的 $H_2$ 方差是二；除以边际标准差之积得到相关系数 $r^2$。因此反号相关经过平方也变成正相关。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+$H_4=x^4-6x^2+3$，故 $g=H_4+6H_2$，秩二，$\gamma_g(k)=24r(k)^4+72r(k)^2$。当 $\alpha=2/5$，$\delta=4/5$、$B_g=72c^2$，常数 $2B_g/[(1-\delta)(2-\delta)]$ 为 $600c^2$，方差首项是 $600c^2 n^{6/5}$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+临界为 $m(1-2d)=1$，即 $d=(m-1)/(2m)$。较小的 $d$ 给绝对可和协方差和 $O(n)$ 方差，临界给 $n\log n$，较大给 $n^{2-m(1-2d)}$。三种秩的分界依次为 $0,1/4,1/3$。在第十九章 $0<d<1/2$ 的正幂尾假设中，秩一的 $d=0$ 不包含；若另取 $d=0$ 的白噪声，它不是这里的正幂尾临界，而直接有线性方差。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+协方差为 $2r(k)^2+\varepsilon^2 r(k)$。固定 $\varepsilon\ne0$，后项最终占主导，秩为一。正幂尾上，相等约要求 $r(k)\simeq \varepsilon^2/2$，对应 $k\simeq (2c/\varepsilon^2)^{1/\alpha}$；严格说，在该尺度乘任何固定正常数取滞后，两项比值趋于这个常数的相应幂。$\varepsilon$ 很小时所需滞后很大，而有限记录在此之前可能几乎只见平方项。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+$x^3=H_3(x)+3H_1(x)$，两份累积量不相关。对一次项 $3H_1$，$B=9c$、$\delta=1/3$，方差首项为 $(81c/5)n^{5/3}$。三次项的 $B=6c^3$、$\delta=1$，首项为 $12c^3n\log n$。因此归一化后后一项在 $L^2$ 中趋零，前一项仍为正态且方差趋 $81c/5$；总和趋于 $N(0,81c/5)$。
+
+</div>
+
+## 第三十四章
+
+[返回本章](34_gaussian_square_sums_and_quadratic_limit.md)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+协方差矩阵为 $(1-\rho)I+\rho\,\mathbf 1\mathbf 1^\top$，权为 $1+(n-1)\rho$ 及重复 $n-1$ 次的 $1-\rho$。方差是 $2([1+(n-1)\rho]^2+(n-1)(1-\rho)^2)=2[n+n(n-1)\rho^2]$。除以 $n$ 后，大权趋于 $\rho$；其他权重之和对应的随机量方差为 $2(n-1)(1-\rho)^2/n^2\to0$。所以只有一个中心平方留在极限里。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+$2\operatorname{tr}(R_n^2)=2n+4\sum_{k<n}(n-k)r(k)^2\sim4c^2n\log n$。命题 34.1 给 $Q_n/\sqrt{n\log n}\Rightarrow N(0,4c^2)$。事件 $|Q_n|/\sqrt n\le M$ 等价于落在 $[-M/\sqrt{\log n},M/\sqrt{\log n}]$；先夹进任意固定的零点邻域，再缩小邻域，极限质量为零，因为极限正态在零无原子。仅有发散方差并不推出质量远离有限区间：很小概率的巨大值就能使方差很大。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+方差为 $4/[(1/2)(3/2)]=16/3$。常数函数一的 $L^2$ 范数为一，其 Rayleigh 商是 $\int_0^1\int_0^1|s-t|^{-1/4}dsdt=2/[(3/4)(7/4)]=32/21$，最大特征权至少这么大。因权均非负，极限第三矩 $8\sum \mu_j^3\ge8(32/21)^3$，明确不是高斯的第三矩零。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+按距离 $u=|s-t|$ 积分，带内平方积分是 $2c^2\int_0^\delta (1-u)u^{-2\alpha}du=2c^2[\delta^{1-2\alpha}/(1-2\alpha)-\delta^{2-2\alpha}/(2-2\alpha)]$。对 $\alpha<1/2$ 它随 $\delta$ 收缩而趋零。若 $\alpha=1/2$，任意正宽度内已含发散的 $\int_0^\delta du/u$，目标核不在 $L^2$；此时应使用命题 34.1 的对数方差尺度。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+展开得到
+$$
+Y_j^2-1=a^2(X_j^2-1)+2a\sqrt{1-a^2}\,X_j\epsilon_j
+ +(1-a^2)(\epsilon_j^2-1).
+$$
+交叉项序列的不同时间协方差为零，因为独立误差的乘积期望零；其单时点方差为一。末项未乘系数前的单时点方差是二，且各时点独立。两份和之间交叉协方差也为零，可对 $X$ 条件化，再用 $\mathbb E\epsilon_j(\epsilon_j^2-1)=0$ 或异时独立性。两份余项的合计方差为 $O(n)$，归一化后是 $O(n^{2\alpha-1})$，故在均方中消失，留下 $a^2 Q$。对应的新远滞后相关常数确实是 $a^2c$，与核公式相符。
+
+</div>
+
+## 第三十五章
+
+[返回第三十五章习题](35_single_mean_change_cusum_and_bridge_scaling.md#习题)
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解。** 总和为 $4$，前三个部分和为 $0,0,2$，故 $(C_1,C_2,C_3)=(-1,-2,-1)$。分母 $t(n-t)/n$ 依次是 $3/4,1,3/4$，因此残差减少量依次为 $4/3,4,4/3$。第 $2$ 个观测之后切开，两段恰为两个各自恒定的块，残差从全段的 $4$ 降到零，似然增益最大。确定这个位置不等于已经知道它在零假设下的扫描显著性。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解。** 两个方差都是 $\sigma^2(2-2^2/8)=3\sigma^2/2$（另一项为 $\sigma^2(6-6^2/8)$，结果同样）。协方差是 $\sigma^2(2-2\cdot6/8)=\sigma^2/2$，相关系数为 $1/3$。除以各自的正标准差只改变量纲，不改变相关系数。因此即使每个 $Z_t$ 本身都是标准正态，联合分布也并非独立标准正态的乘积。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解。** 对前两处用左段公式，得 $\mathbb E C_2=-2\cdot2\cdot7/10=-14/5$，$\mathbb E C_3=-2\cdot3\cdot7/10=-21/5$；第七处用右段公式，得 $\mathbb E C_7=-2\cdot3\cdot3/10=-9/5$。在 $\tau=3$ 处分母为 $\sigma\sqrt{21/10}$，故 $|\mathbb E Z_3|=2\sqrt{21/10}/\sigma$。正的均值跃升在中心累计和中表现为负峰，因为去掉的是夹在两水平之间的全段均值。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解。** 令 $40[1-\Phi(x)]=0.05$，得 $x=\Phi^{-1}(0.99875)$。每个候选的双侧尾概率是 $2[1-\Phi(x)]$，超过门槛至少一次的概率不超过二十个各自尾概率的和，故这是有效但可能保守的门槛。联合界不使用相关系数，甚至不需要知道具体的桥协方差；但各边缘为标准正态仍依赖题设无变点与独立高斯已知方差的模型。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解。** 每个 $n$ 的归一累积和在分布上等同于同一条标准桥的网格值。可把所有网格都读在同一条连续路径上；连续函数在闭区间上是一致连续的，当网格间隔趋零，网格最大绝对值几乎必然趋向全区间的上确界，因此在原问题中有分布收敛。这里没有再除以 $\sqrt{u(1-u)}$，端点值自然是零，无需截边。式 (35.5) 则让每个候选按自己的零假设标准差比较，并因此要避免分母在端点处消失，两种最大值的分布不会由同一门槛自动给出。
+
+</div>
+
+## 第三十六章
+
+[返回第三十六章习题](36_multiple_mean_changes_and_exact_pruned_segmentation.md#习题)
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解。** 全段 $P_4=4,Q_4=8$，所以 $c(0,4)=8-16/4=4$。前两点为零，$c(0,2)=0$；末两点的和为 $4$、平方和为 $8$，故 $c(2,4)=8-16/2=0$。两个子段均值相差 $2$，式 (36.3) 右端为 $(2\cdot2/4)2^2=4$，与拆段的收益一致。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解。** 不切时 $c(0,4)=18-36/4=9$。在第二项之后切一次，残差为零，惩罚成本为 $\beta$；另两个单切点的残差为正。切两处以上时，残差非负且惩罚至少 $2\beta>\beta$，所以最优值是 $\min(9,\beta)$。$\beta<9$ 时唯一的最优切点是第二项之后；$\beta>9$ 时无切点；$\beta=9$ 时这两种不同切点数的拟合并列。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解。** 前三个前缀均为常量零，所以 $V(1)=V(2)=V(3)=0$。在 $t=2$，$V(1)+c(1,2)=0=V(2)$，故对未来可以删 $s=1$，必要时用 $t=2$ 替代。终点 $4$ 不切的成本为 $9-9/4=27/4$；从 $s=1,2,3$ 作末段，候选成本分别是 $8,13/2,2$，最低仍从 $s=3$ 接上一个单点末段。所以 $V(4)=2$，最佳在第三项之后切一次。已经删掉的 $s=1$ 本来就不会影响该值。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解。** 前四点不切的残差为 $200-400/4=100$；在第二项后切一次，残差为零且代价 $40$，所以 $V(4)=40$。$V(0)+c(0,4)=-40+100=60\ge40$，若误用即时剪枝会删除 $s=0$。但后一终点 $5$ 若从 $t=4$ 接上，只剩一个点，不符合最短段长。对五个点，不切的成本为 $300-100/5=280$；可行单切点只有 $2$ 或 $3$，二者的残差合计都为 $800/3$，加惩罚同为 $920/3>280$。多于一个切点则至少需六个点。故五点的真正最优是不切，正依赖于 $s=0$；即时删除它会出错。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解。** 六点均值为 $7/2$，平方残差和为 $91-21^2/6=35/2<20$。所有前缀的不切残差不超过这个值，因为全段最优常数用在前缀上已经不超过全段损失，而前缀可另优化常数；任何有切点的成本至少 $20$，所以各前缀都不切最优。对 $s>0$，严格递增造成两段均值不同，式 (36.3) 严格，$V(s)+c(s,t)<V(t)$。$s=0$ 时同样因 $V(0)=-20$ 不能剪。故第 $t$ 个终点比较 $t$ 条边，总计 $1+2+\cdots+6=21$ 条。
+
+</div>

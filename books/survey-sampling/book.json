@@ -119,6 +119,56 @@
       "title": "第二十一章　每一对只少一点同抽机会，为什么总方差还是变了"
     },
     {
+      "id": "overlapping-sampling-frames-and-deduplication",
+      "file": "22_overlapping_sampling_frames_and_deduplication.md",
+      "title": "第二十二章　两张名单有重叠，合并估计不能计两次"
+    },
+    {
+      "id": "adaptive-cluster-network-inclusion-and-averaging",
+      "file": "23_adaptive_cluster_network_inclusion_and_averaging.md",
+      "title": "第二十三章　发现热点再往旁边查：自适应群抽样的网络权重"
+    },
+    {
+      "id": "randomized-followup-and-joint-variance",
+      "file": "24_randomized_followup_and_joint_variance.md",
+      "title": "第二十四章　直接随机追访最初缺答的单位"
+    },
+    {
+      "id": "followup-residuals-and-adaptive-allocation",
+      "file": "25_followup_residuals_and_adaptive_allocation.md",
+      "title": "第二十五章　追访补的是预测残差，名额按残差分"
+    },
+    {
+      "id": "two-visit-capture-recapture-and-exact-size-intervals",
+      "file": "26_two_visit_capture_recapture_and_exact_size_intervals.md",
+      "title": "第二十六章　两遍都没见到的对象，怎样从已知重叠推算"
+    },
+    {
+      "id": "hidden-capture-heterogeneity-and-size-sensitivity",
+      "file": "27_hidden_capture_heterogeneity_and_size_sensitivity.md",
+      "title": "第二十七章　两遍记录各有盲区，总量还能不能识别"
+    },
+    {
+      "id": "fixed-overlap-rotating-panels-and-change-variance",
+      "file": "28_fixed_overlap_rotating_panels_and_change_variance.md",
+      "title": "第二十八章　固定重叠的轮换面板与两期差值的方差"
+    },
+    {
+      "id": "multiwave-panel-covariance-and-gls-means",
+      "file": "29_multiwave_panel_covariance_and_gls_means.md",
+      "title": "第二十八章　多期轮换的协方差衰减与重复均值的合并"
+    },
+    {
+      "id": "finite-population-cdf-and-exact-quantile-rank-intervals",
+      "file": "30_finite_population_cdf_and_exact_quantile_rank_intervals.md",
+      "title": "第三十章　从一个有限总体的样本怎样估计分布及其中的分位点"
+    },
+    {
+      "id": "without-replacement-uniform-cdf-bands-and-quantile-inversion",
+      "file": "31_without_replacement_uniform_cdf_bands_and_quantile_inversion.md",
+      "title": "第三十一章　无放回样本怎样给整个固定总体分布同时加上置信带"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -22,6 +22,16 @@
 13. [平移周期也变大时的共同胞与位点计数](13_supercell_site_splitting_under_translation_loss.md)
 14. [平移在 Bloch 模态里没有消失，而是成了一项相位](14_bloch_little_groups_and_affine_translation_phases.md)
 15. [两次对称操作只差一个负号，谱为什么不得不成对](15_projective_commutation_and_glide_band_pairing.md)
+16. [方格旋转后，哪些位置还能精确重合](16_square_coincidence_lattices_and_gaussian_indices.md)
+17. [共用超胞与莫尔条纹，是两种不同的周期](17_common_periods_reciprocal_sums_and_moire_beats.md)
+18. [立方点群允许哪些多项式，去掉镜面对称又会多出什么](18_cubic_point_group_polynomial_invariants_and_orientation.md)
+19. [剥去径向因子，哪些角度项才真正是新的](19_cubic_harmonics_and_angular_anisotropy.md)
+20. [把立方晶粒转向各处后，弹性为什么只剩两个常数](20_cubic_elasticity_rotations_and_uniform_strain_average.md)
+21. [同一应力和同一应变，为什么给出不同的多晶弹性界](21_cubic_compliance_and_voigt_reuss_bounds.md)
+22. [平面晶格的约化胞、最近邻距离与圆形点阵密度](22_planar_crystal_reduced_cells_shortest_spacing_and_packing.md)
+23. [Voronoi 晶胞与第一布里渊区：六条垂直平分线如何足够](23_planar_voronoi_cells_covering_radius_and_brillouin_zones.md)
+24. [体心和面心立方格为何交换为彼此的倒格](24_bcc_fcc_reciprocal_lattices_and_voronoi_cells.md)
+25. [同样的格点密度，谁装球更满、谁离格点更近](25_cubic_lattice_packing_covering_and_second_moments.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -40,3 +50,7 @@
 - IUCr，[Atomic displacement parameters](https://xrpp.iucr.org/cgi-bin/itr?rft_dat=what%3Dchapter%26volid%3DDa%26chnumo%3D1o9%26chvers%3Dv0001&url_ver=Z39.88-2003)，了解位点对称在实际二阶位移参数中的含义；[An introduction to crystal physics](https://www.iucr.org/what-we-do/education/pamphlets/introduction-crystal-physics) 提供张量对称约束的物理背景。
 
 第十章用隔离参照从 Patterson 差矢图读出实际位置，并区分有限频带的平滑；第十一章研究复权散射的成对差、整体反演与区域混合。
+
+第二十章从立方群与球面四阶矩得到均匀应变平均；第二十一章对柔度求旋转平均，并用两个能量比较夹住真实的周期单元响应。
+
+第二十四章用奇偶条件求体心和面心格的互为倒格关系与精确 Voronoi 胞；第二十五章用同一套胞几何计算填充、覆盖与最近格点误差的归一二阶矩。

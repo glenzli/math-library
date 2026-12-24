@@ -109,6 +109,66 @@
       "title": "第十九章　两片贝塞尔曲面共用一条边，什么时候不会留下折痕"
     },
     {
+      "id": "spline-collocation-total-nonnegativity-from-insertion",
+      "file": "20_spline_collocation_total_nonnegativity_from_insertion.md",
+      "title": "第二十章　怎样从一次次插结看出样条配点矩阵的符号"
+    },
+    {
+      "id": "variation-diminishing-and-alternating-residual-certificates",
+      "file": "21_variation_diminishing_and_alternating_residual_certificates.md",
+      "title": "第二十一章　样条不添符号起伏，为什么求回系数时却怕交错噪声"
+    },
+    {
+      "id": "exact-knot-removal-and-local-compatibility",
+      "file": "22_exact_knot_removal_and_local_compatibility.md",
+      "title": "第二十二章　加结能保形，删掉这个结点还能保形吗"
+    },
+    {
+      "id": "approximate-knot-removal-and-uniform-curve-certificates",
+      "file": "23_approximate_knot_removal_and_uniform_curve_certificates.md",
+      "title": "第二十三章　结点不能精确删掉时，怎样给一个可用的误差承诺"
+    },
+    {
+      "id": "variable-stiffness-splines-and-moment-transmission",
+      "file": "24_variable_stiffness_splines_and_moment_transmission.md",
+      "title": "第二十四章　弯曲刚度变了，接缝处该连续的是哪个量"
+    },
+    {
+      "id": "tension-splines-and-the-piecewise-linear-limit",
+      "file": "25_tension_splines_and_the_piecewise_linear_limit.md",
+      "title": "第二十五章　给插值样条加张力，三次曲线怎样变成折线"
+    },
+    {
+      "id": "convex-cubic-hermite-and-slope-interval-propagation",
+      "file": "26_convex_cubic_hermite_and_slope_interval_propagation.md",
+      "title": "第二十六章　折线已经是凸的，为什么三次样条还可能接不出来"
+    },
+    {
+      "id": "convex-c1-interpolation-with-one-local-knot",
+      "file": "27_convex_c1_interpolation_with_one_local_knot.md",
+      "title": "第二十七章　允许补一个结点时，哪些凸数据终于能光滑地接上"
+    },
+    {
+      "id": "thin-plate-splines-biharmonic-energy-and-conditional-positivity",
+      "file": "28_thin_plate_splines_biharmonic_energy_and_conditional_positivity.md",
+      "title": "第二十八章　二维散乱点之间，怎样让一张曲面的总弯曲能量最小"
+    },
+    {
+      "id": "thin-plate-smoothing-affine-modes-and-leave-one-out",
+      "file": "29_thin_plate_smoothing_affine_modes_and_leave_one_out.md",
+      "title": "第二十九章　散乱点不必全部精确穿过时，平滑强度怎样只压缩非仿射方向"
+    },
+    {
+      "id": "cardinal-bspline-derivatives-and-coefficient-difference-penalties",
+      "file": "30_cardinal_bspline_derivatives_and_coefficient_difference_penalties.md",
+      "title": "第三十章　均匀 B 样条的导数，为什么能由系数的差分表示"
+    },
+    {
+      "id": "periodic-pspline-collocation-symbols-and-penalty-scaling",
+      "file": "31_periodic_pspline_collocation_symbols_and_penalty_scaling.md",
+      "title": "第三十一章　周期 P 样条的平滑增益，不仅取决于差分，还取决于如何采样"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

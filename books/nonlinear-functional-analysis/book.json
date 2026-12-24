@@ -129,6 +129,46 @@
       "title": "第二十三章　正与负两条解同时出现，三次项决定它们长在哪一侧"
     },
     {
+      "id": "local-degree-and-odd-multiplicity-bifurcation",
+      "file": "24_local_degree_and_odd_multiplicity_bifurcation.md",
+      "title": "第二十四章　奇数个谱方向翻转时，零解附近为什么会出现新解"
+    },
+    {
+      "id": "annular-degree-and-nontrivial-solution-accounting",
+      "file": "25_annular_degree_and_nontrivial_solution_accounting.md",
+      "title": "第二十五章　小球里的负度，怎样在外面逼出非零解"
+    },
+    {
+      "id": "kuratowski-noncompactness-and-nested-compactness",
+      "file": "26_kuratowski_noncompactness_and_nested_compactness.md",
+      "title": "第二十六章　集合不一定缩成一点，非紧性却可以缩到零"
+    },
+    {
+      "id": "darbo-fixed-points-and-approximate-compactness",
+      "file": "27_darbo_fixed_points_and_approximate_compactness.md",
+      "title": "第二十七章　让非紧性收缩：Darbo 不动点与近似解"
+    },
+    {
+      "id": "asymptotic-centers-and-nonexpansive-fixed-points",
+      "file": "28_asymptotic_centers_and_nonexpansive_fixed_points.md",
+      "title": "第二十八章　轨道不肯收敛，它的尾部还能有一个唯一中心吗"
+    },
+    {
+      "id": "asymptotically-nonexpansive-and-commuting-fixed-points",
+      "file": "29_asymptotically_nonexpansive_and_commuting_fixed_points.md",
+      "title": "第二十九章　允许中途扩张，或者换上很多条规则，还能找到不动点吗"
+    },
+    {
+      "id": "nonlinear-cesaro-means-and-uniform-shift-limits",
+      "file": "30_nonlinear_cesaro_means_and_uniform_shift_limits.md",
+      "title": "第三十章　轨道一直在转，为什么平均仍会靠近不动点"
+    },
+    {
+      "id": "stable-ergodic-means-for-almost-orbits-and-semigroups",
+      "file": "31_stable_ergodic_means_for_almost_orbits_and_semigroups.md",
+      "title": "第三十一章　每一步带小误差，或把步数换成连续时间，平均还能留下什么"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

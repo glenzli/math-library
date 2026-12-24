@@ -104,6 +104,56 @@
       "title": "第十八章　怎样在一棵小波包树里挑出最省的一组基"
     },
     {
+      "id": "bandlimited-dyadic-parseval-wavelet-frames",
+      "file": "19_bandlimited_dyadic_parseval_wavelet_frames.md",
+      "title": "第十九章　频段可以重叠，为什么小波系数还能恰好保能量"
+    },
+    {
+      "id": "wavelet-translation-jitter-and-stable-reconstruction",
+      "file": "20_wavelet_translation_jitter_and_stable_reconstruction.md",
+      "title": "第二十章　采样位置有一点漂移，小波还能不能稳定重建"
+    },
+    {
+      "id": "stein-risk-for-wavelet-thresholds",
+      "file": "21_stein_risk_for_wavelet_thresholds.md",
+      "title": "第二十一章　只有带噪的系数，能不能估计一个阈值的真实风险"
+    },
+    {
+      "id": "block-james-stein-and-positive-part-shrinkage",
+      "file": "22_block_james_stein_and_positive_part_shrinkage.md",
+      "title": "第二十二章　整组小波系数一起收缩，为什么能降低风险"
+    },
+    {
+      "id": "integer-lifting-five-three-and-rounding-offsets",
+      "file": "23_integer_lifting_five_three_and_rounding_offsets.md",
+      "title": "第二十三章　取整后仍可逆的五三提升"
+    },
+    {
+      "id": "integer-lifting-sharp-inverse-error-and-multilevel-budgets",
+      "file": "24_integer_lifting_sharp_inverse_error_and_multilevel_budgets.md",
+      "title": "第二十四章　整数提升的尖锐逆误差与多层预算"
+    },
+    {
+      "id": "nontight-bandlimited-wavelet-frames-and-canonical-duals",
+      "file": "25_nontight_bandlimited_wavelet_frames_and_canonical_duals.md",
+      "title": "第二十五章　频带平方和不再等于一，应该怎样选重建用的另一支小波"
+    },
+    {
+      "id": "finite-frame-coefficient-deletions-and-gram-certificates",
+      "file": "26_finite_frame_coefficient_deletions_and_gram_certificates.md",
+      "title": "第二十六章　冗余小波删掉有限个系数，哪些情况仍能准确恢复函数"
+    },
+    {
+      "id": "haar-wavelet-packets-and-orthogonal-basis-trees",
+      "file": "27_haar_wavelet_packets_and_orthogonal_basis_trees.md",
+      "title": "第二十七章　不只分解低频：小波包的正交树与多种可选基"
+    },
+    {
+      "id": "best-basis-dynamic-programming-and-leaf-budgets",
+      "file": "28_best_basis_dynamic_programming_and_leaf_budgets.md",
+      "title": "第二十八章　在小波包树上寻找最佳基：可加成本与严格预算"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

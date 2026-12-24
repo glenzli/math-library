@@ -89,6 +89,46 @@
       "title": "第十五章　同一批样本能不能既拟合控制系数，又估计均值"
     },
     {
+      "id": "leverage-weighted-sampling-and-empirical-gram-certificates",
+      "file": "16_leverage_weighted_sampling_and_empirical_gram_certificates.md",
+      "title": "第十六章　少数样本为什么会左右拟合，抽样时能不能先把这笔账摊平"
+    },
+    {
+      "id": "weighted-least-squares-risk-and-quadrature-aliasing",
+      "file": "17_weighted_least_squares_risk_and_quadrature_aliasing.md",
+      "title": "第十七章　经验矩阵已经很正交，为什么拟合仍会读错一个高次项"
+    },
+    {
+      "id": "gaussian-ridge-risk-and-active-subspaces",
+      "file": "18_gaussian_ridge_risk_and_active_subspaces.md",
+      "title": "第十八章　只保留几条输入方向，丢掉的预测精度怎么算"
+    },
+    {
+      "id": "paired-noisy-gradients-and-ridge-certificates",
+      "file": "19_paired_noisy_gradients_and_ridge_certificates.md",
+      "title": "第十九章　用两次有噪梯度测量，给降维误差开一张证书"
+    },
+    {
+      "id": "uniform-distribution-bands-and-quantile-inversion",
+      "file": "20_uniform_distribution_bands_and_quantile_inversion.md",
+      "title": "第二十章　怎样把整个分布函数的误差，变成一个分位点的置信区间"
+    },
+    {
+      "id": "atom-aware-upper-tail-means-and-stability-bounds",
+      "file": "21_atom_aware_upper_tail_means_and_stability_bounds.md",
+      "title": "第二十一章　有原子的分布，怎样准确算出最上面一段概率的平均读数"
+    },
+    {
+      "id": "order-statistic-tolerance-intervals-and-atoms",
+      "file": "22_order_statistic_tolerance_intervals_and_atoms.md",
+      "title": "第二十二章　随机区间装进总体多少概率，怎样不依赖分布地保证"
+    },
+    {
+      "id": "simultaneous-tolerance-windows-and-spacing-selection",
+      "file": "23_simultaneous_tolerance_windows_and_spacing_selection.md",
+      "title": "第二十三章　从几个样本区间里挑最短的，为什么需要重新核算覆盖概率"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

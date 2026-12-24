@@ -23,6 +23,14 @@
 15. [总体积守住以后，大液滴为什么吃掉小液滴](15_volume_constrained_ripening_and_finite_extinction.md)
 16. [弯曲膜的静态谱与粗糙度转折](16_bending_membrane_spectrum_and_roughness_crossover.md)
 17. [热膜回复、迁移机制和曝光窗口](17_thermal_membrane_relaxation_and_exposure_windows.md)
+18. [球形膜上的鼓包，为什么低阶不一定耗弯曲能](18_spherical_membrane_bending_and_shape_modes.md)
+19. [体积不变的球形膜，张力会压住哪些热涨落](19_fixed_volume_vesicle_tension_and_thermal_spectra.md)
+20. [扩散喂养一张平界面时，哪道波纹会先长大](20_planar_diffusive_growth_and_capillary_cutoffs.md)
+21. [扩散区有两侧时，界面自己的迟滞还能改变什么](21_two_sided_diffusion_and_interface_kinetics.md)
+22. [自由铰接链的端到端分布：球面随机步的精确几何](22_freely_jointed_chain_spherical_steps_and_exact_endpoint_law.md)
+23. [球面方向的 Langevin 倾斜：理想链的有限伸长与熵弹性](23_langevin_tilting_and_entropic_force_extension.md)
+24. [周期相场 Fourier Galerkin 梯度流](24_periodic_phase_field_galerkin_gradient_flow.md)
+25. [保质量凸分裂及初始失稳放大因子](25_mass_preserving_convex_splitting_and_spinodal_amplification.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -37,3 +45,7 @@
 第十章证明周期相场的紧性和界面计数下界；第十一章构造精确保平均值的恢复序列，比较单相、单段相域与多段相域。
 
 第十六章加入弯曲刚度并比较大盒子粗糙度；第十七章分开平衡谱、回复时间与曝光窗口的方差压低。
+
+第十八章由球面的无迹曲率推出弯曲模谱；第十九章加精确体积约束、张力与有限模热涨落。
+
+第二十四章证明周期相场的有限 Fourier 梯度流全局存在、耗散和短盒收缩；第二十五章以凸分裂实现严格质量守恒与能量耗散，并核对线性失稳区间。

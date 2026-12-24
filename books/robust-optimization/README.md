@@ -23,6 +23,12 @@
 15. [平方偏差预算怎样删掉低损失情景](15_chi_square_ambiguity_threshold_and_saturation.md)
 16. [球内的不定二次式，什么时候不能照着逆矩阵算](16_indefinite_trust_region_duals_and_hard_cases.md)
 17. [如何用一个半正定块保证椭球里的所有扰动](17_ellipsoidal_quadratic_robustness_and_exact_s_lemma.md)
+18. [整体算子扰动的最坏残差和对偶证书](18_operator_norm_robust_regression_and_dual_witnesses.md)
+19. [预算测量误差与排序残差罚](19_budgeted_response_errors_and_ordered_residual_penalties.md)
+20. [独立测试没有一次违反，可以把风险说到多低](20_independent_scenario_validation_and_exact_binomial_bounds.md)
+21. [凸情景训练并非没有保证：哪些少数情景足以重放解](21_helly_scenario_compression_and_distribution_free_bounds.md)
+22. [一维 Wasserstein 共同分位数耦合](22_one_dimensional_wasserstein_monotone_quantile_couplings.md)
+23. [谱型读数及上尾平均的精确运输界](23_wasserstein_spectral_functionals_and_tail_mean_exact_bounds.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -33,3 +39,9 @@
 第四章区分先期决策、观测信息和第二阶段补救，并比较有限场景、单纯形顶点与仿射规则的关系。第五章用对偶区分补救不可行和预算不足。第六、七章处理分段仿射补救和多阶段非前视递推；第八、九章转到分布的变化，分别用总变差搬移与 Wasserstein 距离给最坏期望定价。
 
 第十章从给定矩构造可达到的单侧尾界；第十一章加入有界支撑，给出最坏平均超出量的分支公式和两点达到者。
+
+第十八章将整体算子范数扰动化为范数罚，并给可核对的最优下界；第十九章把受预算的个别测量误差化为残差次序统计量和凸二次规划。
+
+第二十章用独立情景样本精确限制违反概率，并区别筛选与验收；第二十一章用 Helly 支撑子样本解释训练约束的统计保证及其边界。
+
+第二十二章证明一维一次及二次 Wasserstein 距离的共同分位数最优耦合；第二十三章求非负单调加权分位数读数在运输半径下的精确上界及可达条件。

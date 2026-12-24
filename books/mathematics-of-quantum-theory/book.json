@@ -79,6 +79,46 @@
       "title": "第十三章　给每次事件设一个计数器，怎样读出均值与方差"
     },
     {
+      "id": "purification-and-maximal-overlap",
+      "file": "14_purification_and_maximal_overlap.md",
+      "title": "第十四章　给混态添上环境，两种状态最多能重合多少"
+    },
+    {
+      "id": "trace-distance-and-fidelity-bounds",
+      "file": "15_trace_distance_and_fidelity_bounds.md",
+      "title": "第十五章　从测量的概率差读出迹距离"
+    },
+    {
+      "id": "choi-support-faces-and-extreme-channels",
+      "file": "16_choi_support_faces_and_extreme_channels.md",
+      "title": "第十六章　Choi 支撑面和量子通道的极端点"
+    },
+    {
+      "id": "unital-qubit-channels-and-antisymmetric-examples",
+      "file": "17_unital_qubit_channels_and_antisymmetric_examples.md",
+      "title": "第十七章　量子位的幺正混合和高维反对称反例"
+    },
+    {
+      "id": "relative-entropy-gibbs-variation-and-subadditivity",
+      "file": "18_relative_entropy_gibbs_variation_and_subadditivity.md",
+      "title": "第十八章　矩阵的相对熵为何非负，平衡态为何唯一"
+    },
+    {
+      "id": "joint-convexity-data-processing-and-strong-subadditivity",
+      "file": "19_joint_convexity_data_processing_and_strong_subadditivity.md",
+      "title": "第十九章　丢掉一个因子为什么不会增加相对熵"
+    },
+    {
+      "id": "projective-entropy-uncertainty-and-mutually-unbiased-bases",
+      "file": "20_projective_entropy_uncertainty_and_mutually_unbiased_bases.md",
+      "title": "第二十章　两组测量基相差很大时，读数的熵至少有多大"
+    },
+    {
+      "id": "conditional-entropy-uncertainty-with-quantum-side-information",
+      "file": "21_conditional_entropy_uncertainty_with_quantum_side_information.md",
+      "title": "第二十一章　若另一个量子系统保存了关联，测量不确定性还剩下多少"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -37,6 +37,16 @@
 26. [只共享几个邻居的稀有事件，还能不能用 Poisson 数](26_local_dependence_poisson_stein_bounds.md)
 27. [不能对似然求导时，两个模型也能限制估计方差](27_finite_difference_variance_lower_bounds.md)
 28. [把所有小组合都平均，为什么首阶误差可能突然消失](28_hoeffding_decomposition_and_degenerate_u_statistics.md)
+29. [有限秩以外，退化 U 统计量怎样得到谱极限](29_canonical_u_statistics_hilbert_schmidt_limit.md)
+30. [保留配对结构的高斯乘子校准](30_gaussian_multiplier_calibration_of_canonical_u_statistics.md)
+31. [样本均值接近正态之后，还要问整条分布差多少](31_berry_esseen_smoothing_and_uniform_normal_error.md)
+32. [二项尾概率已经很小，正态还能算对它的倍数吗](32_binomial_moderate_deviations_and_relative_tail_error.md)
+33. [一个格点的概率怎样从正态曲线读出](33_lattice_local_limit_and_exact_count_probabilities.md)
+34. [二项累计概率中的半格与偏斜](34_binomial_lattice_edgeworth_and_continuity_correction.md)
+35. [不指定总体密度，怎样直接比较某个候选均值的似然](35_empirical_likelihood_for_the_mean.md)
+36. [一组总体矩共同约束参数时，剩下的似然差为什么能检验模型](36_empirical_likelihood_linear_moments_and_overidentification.md)
+37. [分位数经验似然与精确秩区间](37_quantile_empirical_likelihood_and_exact_rank_inversion.md)
+38. [联合分位数经验似然与多项概率格子](38_joint_quantile_empirical_likelihood_and_multinomial_cells.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -63,3 +73,13 @@
 第二十五章用最紧的逐项配对证明独立稀有事件的 Poisson 全分布逼近。第二十六章以进出链证明 Stein 离散方程的差分控制，再处理邻域重叠与仅两两独立的反例。
 
 第二十七章从两点似然比与多点正交投影给无偏方差下界，并处理移动端点。第二十八章给出 U 统计的 Hoeffding 正交分解、精确方差及有限秩二阶退化极限。
+
+第二十九、三十章延续 Hoeffding 分解：用平方可积核的谱展开与统一截断界处理无限秩退化极限，再证明按观测加高斯乘子的条件校准，并用二点模型精确定位普通居中重抽的失败。
+
+第三十一章从紧频带平滑与特征函数证明 Berry–Esseen 一致绝对误差并给格点下界。第三十二章用二项倾斜和离散尾和计算相对误差，区分非对称三次和对称四次偏差窗口。
+
+第三十三章用整数 Fourier 反演和最大格距证明有限二阶矩下的一致局部中央极限，区分单点、短窗和条件和。第三十四章用二项 Stirling 展开与梯形求和得到一阶 Edgeworth 公式，分清整数半格、非整数锯齿与偏度修正，并给出一致余项。
+
+第三十五、三十六章建立均值经验似然的有限样本权重乘子、严证有界非退化抽样的 Wilks 极限，推广到向量矩约束与线性矩模型，利用相对熵定位全局解并证明参数与过识别检验的独立卡方极限。
+
+第三十七章将单分位数经验似然化为二格权重闭式，区分空格可行性与二项参数似然，证明精确秩反演和局部 Wilks。第三十八章推广至多项格子，严证联合秩反演、累积概率协方差的三对角精度及统一局部卡方近似。

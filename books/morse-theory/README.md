@@ -23,6 +23,33 @@
 15. [两片低地连起来时，哪条出生记录留下](15_merge_trees_and_zero_persistence.md)
 16. [给单形两两配对，什么时候真的能把它们折掉](16_acyclic_matchings_and_simplicial_collapses.md)
 17. [两棵互不抢边的树，怎样把曲面网格压到最少几张胞腔](17_surface_tree_cotree_discrete_morse_models.md)
+18. [被配掉的单形不见了，边界如何沿梯度路径改道](18_integral_morse_differentials_from_gradient_paths.md)
+19. [孔洞存活多久，怎样从边界矩阵读出整组条带](19_persistence_barcodes_from_filtered_boundary_reduction.md)
+20. [有限持久条带的瓶颈稳定](20_finite_barcode_bottleneck_stability_and_endpoint_paths.md)
+21. [用共同对应比较 Rips 持久条带](21_rips_persistence_under_metric_correspondences.md)
+22. [把 Morse 函数放进微分算子的系数，怎样从谱里读出临界点指标](22_witten_deformation_quadratic_models_and_hermite_spectrum.md)
+23. [在圆周的每座局部谷底附近，为什么能找到一个低能量方向](23_witten_laplacian_on_circle_and_exponential_rayleigh_bounds.md)
+24. [实 Grassmann 流形上的迹函数与 Morse 指标](24_real_grassmannian_trace_morse_hessian_and_indices.md)
+25. [Grassmann 负梯度流的线性表示与主元胞](25_grassmannian_linear_gradient_flow_and_echelon_cells.md)
+26. [重特征值怎样把 Grassmann 临界点连成临界子流形](26_repeated_grassmann_spectra_and_morse_bott_indices.md)
+27. [复 Grassmann 流形的偶数维核心盘与整数同调](27_complex_grassmannians_even_handles_and_integral_homology.md)
+28. [复二平面空间为什么含有两种完全不同的射影平面](28_plucker_quadric_and_two_families_of_planes.md)
+29. [数三次几何相交，把偶维同调补成整系数杯积](29_grassmannian_integral_intersection_and_cup_ring.md)
+30. [把一面完整的旗子扫过去，下降方向为什么是排列的逆序](30_full_flag_morse_indices_and_inversions.md)
+31. [依次选线，怎样把完整旗的整数杯积补出来](31_full_flag_integral_ring_and_vandermonde_integration.md)
+32. [让 Lagrange 平面在坐标轴间转动，下降方向为什么由符号位置计数](32_lagrangian_grassmannian_trace_and_weighted_indices.md)
+33. [一串镜像固定点，怎样证明 Morse 计数在模二下刚好无损](33_lagrangian_grassmannian_smith_perfectness_and_orientation.md)
+34. [只用两根轴转一点，怎样读出旋转群上的 Morse 指标](34_rotation_trace_height_and_procrustes_morse.md)
+35. [奇异值重合时，零 Hessian 方向怎样变成一座临界流形](35_repeated_singular_values_and_rotation_bott_strata.md)
+
+36. [只选出一部分正交轴时，Morse 指标怎样读出标架空间的同调](36_stiefel_rectangular_height_and_mod_two_perfection.md)
+37. [只要部分轴没有被数据确定，临界点就会变成怎样一座标架流形](37_stiefel_rank_deficiency_and_bott_critical_strata.md)
+
+38. [从实标架换成复标架，Morse 指标为什么恰好拼成一个外代数](38_complex_stiefel_trace_height_and_integral_exterior_ring.md)
+39. [复标架的奇异值重复时，临界子流形的计数为何仍恰好完整](39_complex_stiefel_morse_bott_blocks_and_perfection.md)
+
+40. [从复子空间换到四元数子空间，为什么核心盘的维数每次跳四格](40_quaternionic_grassmannian_morse_and_projective_bundle.md)
+41. [把四元数空间依次拆成有序直线，Morse 指标和整数杯积怎样互相核对](41_quaternionic_flags_coinvariant_ring_and_morse_inversions.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -39,3 +66,17 @@
 第十四章把简单 Morse 函数的等值分支压成 Reeb 图，由三叉与端点读出闭定向曲面的亏格；第十五章比较子水平合并树，用早生代表与点类差证明零维持久条带及跨层秩公式。
 
 第十六章用无环匹配的块顺序建立离散 Morse 胞腔模型；第十七章用树与对偶树在曲面三角剖分中构造这些匹配，并直接给出有边界情形的塌缩序列。
+
+第十八至二十一章完成离散 Morse 边界和有限持久条带的计算与稳定性。第二十二、二十三章进入 Witten 变形，从 Euclidean 二次临界模型的精确谱读出指标，再在圆周上以截断形式证明指数小特征值的变分下数界及准确零核。
+
+第二十四至二十七章用 Grassmann 流形上的迹函数把临界点、梯度流和同调连起来。由图坐标区分重谱下的切向零方向与法向下降方向，再借复子空间的偶数维核心盘计算整数同调。
+
+第二十八章将 $\operatorname{Gr}_{\mathbb C}(2,4)$ 写成 Plücker 二次曲面并分类其线性平面；第二十九章用两族平面的横截交、超平面限制和典范丛的零集恢复整系数杯积。
+
+第三十章在完整旗上把迹函数的指标化为两倍逆序数；第三十一章沿射影丛塔恢复整数杯积，再用 Vandermonde 取系数计算顶维交数。
+
+第三十六章分离部分正交标架的内旋与外转 Hessian，并利用交换对合的 Smith 不等式得到实 Stiefel 流形模二完美性；第三十七章分类重复和零奇异值下的全部 Morse–Bott 临界流形、正常指标与矩形配准最优族。
+
+第三十八章计算复 Stiefel 矩形迹高度的奇数指数权，以无 Euler 类球丛及 Leray–Hirsch 独立得到整系数外代数；第三十九章分类重复谱与亏秩 Morse–Bott 临界族，逐块多项式恒等式证明模二完美计数。
+
+第四十、四十一章以实迹计算四元数 Grassmann 和完整旗流形的四倍 Morse 指标，由球面丛与逐次选线得到整射影丛公式、旗流形余不变式环和 Vandermonde 顶维积分。

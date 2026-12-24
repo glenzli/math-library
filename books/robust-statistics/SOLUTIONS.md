@@ -1202,3 +1202,428 @@ $$
 $\operatorname{Var}(X)\le\mathbb E[(X-(a+b)/2)^2]\le(b-a)^2/4$。若 $a<b$，可把这个正的已知数直接用作定理 23.2 的 $v$；没有先导成本。命题 24.1 的总体类允许把质量放到任意远的位置，而这个类有已知共同支撑，不含那种污染替代分布。若 $a=b$，均值就是这个共同数，点区间总是正确。
 
 </div>
+
+
+## 第二十五章
+
+[返回本章](25_quantile_regression_check_loss_and_dual.md)
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+分布函数在 $[2,5)$ 取值 $0.7$，且 $F(2-)=0.3,F(5-)=0.7$。当 $\tau=0.7$，所有 $b\in[2,5]$ 都满足 $F(b-)\le0.7\le F(b)$，区间外不满足。尤其在 $(2,5)$，损失导数 $F(t)-\tau$ 恰为零。当 $\tau=0.75$，这段的导数变成 $-0.05$，一直要移动到 $5$，此处的左右导数夹住零，所以唯一截点是 $5$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+截距需满足严格在它以下的读数至多 $3$ 个、不严格在它以下的读数至少 $3$ 个，故极小集合是 $[6,9]$。在 $7$ 处前三个残差为负，最后一个为正，取 $a=(-1/4,-1/4,-1/4,3/4)$，总和为零且各得分到正确端点。原值是 $(7+5+1)/4+(3/4)\cdot2=19/4$，对偶值是 $-(0+2+6)/4+(3/4)9=19/4$。所以任取 $7$ 是有证书的，而且这个证书不要求最优参数唯一。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+直线为 $y=5+5x$，残差是 $(0,-5,0)$。取 $a=(1/4,-1/2,1/4)$，得分和为零，乘以横坐标的和也是零；中间点在负残差所需的下端点，其余两项在允许区间中。原值 $5/2$，对偶值为 $10/4=5/2$。两端点的得分严格在 $(-1/2,1/2)$ 中，因而任何最优线都必须经过两端点；两个不同横坐标上的两点确定唯一一条直线，所以无其它最优解。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+对任意原参数 $\beta$，新参数 $\widetilde\beta=s\beta+w$ 对应新残差 $s(y-X\beta)$。若 $s>0$，正齐次性给 $\rho_\tau(su)=s\rho_\tau(u)$，新 $\tau$ 解集就是原 $\tau$ 解集的像 $s\beta+w$。若 $s<0$，$\rho_\tau(su)=|s|\rho_{1-\tau}(u)$，新 $\tau$ 解集是原 $1-\tau$ 解集的像。仿射变换在 $s\ne0$ 时一一对应，所以不遗漏非唯一解。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+目标为 $2\rho_\tau(-\beta)+H\rho_\tau(B-\beta)$。在 $\beta<0$ 时两残差为正，斜率 $-(2+H)\tau<0$；在 $\beta>B$ 时两残差为负，斜率 $(2+H)(1-\tau)>0$。在 $0<\beta<B$，斜率是 $2(1-\tau)-H\tau$。故临界值为 $H_*=2(1-\tau)/\tau$。$H<H_*$ 时唯一解为 $0$，$H=H_*$ 时整个 $[0,B]$ 最优，$H>H_*$ 时唯一解为 $B$。$\tau=1/2$ 恢复阈值 $2$。
+
+</div>
+
+## 第二十六章
+
+[返回本章](26_quantile_regression_fixed_design_sandwich_limit.md)
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+在 $(0,-2)$，$\psi_\tau(0)=\tau-1$；有向区间几乎处处的差指标为 $-1$，积分 $2$，所以损失差 $2(\tau-1)+2=2\tau$，确为 $\rho_\tau(2)-\rho_\tau(0)$。在 $(1,2)$，积分只计算 $s\in[1,2]$，得 $1$；损失差 $1-2\tau=\rho_\tau(-1)-\rho_\tau(1)$。在 $(-1,-2)$，差指标在 $s<-1$ 时为 $-1$，有向积分为 $1$，故损失差 $2(\tau-1)+1=2\tau-1=\rho_\tau(1)-\rho_\tau(-1)$。三个例子都不应把负的 $d$ 当作无向区间。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+解 $1-e^{-\lambda b}=1/2$ 得 $\beta_0=(\log2)/\lambda$。误差分布在零处密度就是原分布在 $\beta_0$ 处的密度 $f_0=\lambda e^{-\lambda\beta_0}=\lambda/2$，其局部展开光滑。这里只有常数设计 $1$，所以 $C=1,D=f_0$，极限方差 $(1/4)/(\lambda/2)^2=1/\lambda^2$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$C=\tfrac12 I_2$，$D=\operatorname{diag}(1/2,1)$，所以
+$$
+ \tau(1-\tau)D^{-1}CD^{-1}
+   =\operatorname{diag}(1/2,1/8).
+$$
+共同密度 $f_0$ 会使 $D=f_0 C$ 而令两个方向的极限方差相同，不能同时复现 $1/2$ 和 $1/8$。虽然两组离线的计数波动相同，第二组在分位线附近的密度更大，所以挪动参数更容易遇到读数，估计波动更小。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+$|d_i|\le \|v\|\max_i\|x_{ni}\|/\sqrt n\le A\|v\| n^{\eta-1/2}\to0$，而 $\sum_i d_i^2\le \|v\|^2 B$。由于局部条件仍使每项穿越概率至多常数乘 $|d_i|$，积分的总方差不超过常数乘 $\sum_i |d_i|^3\le(\max_i|d_i|)\sum_i d_i^2$，因此是 $O(n^{\eta-1/2})$ 并趋零。仅此一步不确保极限信息矩阵非退化，仍需另外核对定理其余条件。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+分布在零点的导数是零，唯一真中位数为零。令 $U_i=Y_i^3$，则对 $u\in[-1,1]$，$\Pr(U_i\le u)=\Pr(Y_i\le \sqrt[3]u)=(1+u)/2$，所以 $U_i$ 为匀分布，零点密度 $1/2$。左中位数按顺序取，三次方严格单调，故若 $\widehat m_Y,\widehat m_U$ 为两列的左中位数，$\widehat m_U=\widehat m_Y^3$。应用本章正密度情形给 $\sqrt n\,\widehat m_U\Rightarrow Z\sim N(0,1)$。取连续的实三次根得 $n^{1/6}\widehat m_Y\Rightarrow\sqrt[3]Z$。这给出约 $n^{-1/6}$ 的波动尺度，极限也不是正态。
+
+</div>
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+令 $z=\sqrt{4\log4/3}\approx1.360$。单位方差密度在 $[-z,z]$ 中较大，此区间给全变差 $D_*=2[\Phi(z)-\Phi(z/2)]\approx0.323$。相交条件 $D_*\le\epsilon/(1-\epsilon)$ 等价于 $\epsilon\ge D_*/(1+D_*)$，故最小比例约为 $0.244$。端点的密度相等，区间是否含端点不改变答案。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+相对矩阵为 $\operatorname{diag}(9,1/2)$，故 $\rho(S,T)=\max(\log9,\log2)=\log9$，第一坐标达到它。设 $z_9=\sqrt{9\log9/8}$；第一坐标事件 $[-z_9,z_9]$ 的概率差给联合全变差不小于 $2[\Phi(z_9)-\Phi(z_9/3)]>0$。这不是把该方向的值当成整个二维全变差的等号。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+第一坐标的方差比为 $r$，若 $D(\log r)>\epsilon/(1-\epsilon)$，即 $r>e^{a_\epsilon}$，第一坐标已排除相交。两张矩阵的行列式都为一，但当 $r\to\infty$，仅这一坐标的全变差就趋一，故联合全变差也趋一。两个方向的变化可在行列式里正好抵消，投影却不会把它们相乘。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+令 $h=(1-\epsilon)\max(p_0,p_1)$。其积分是 $(1-\epsilon)(1+\operatorname{TV}(P_0,P_1))=1$。定义 $q_i=[h-(1-\epsilon)p_i]/\epsilon$，它非负且积分为一，因此 $h$ 由两份干净密度分别混合 $q_i$ 都可得到。换句话说，每份污染只填补它在密度比较时缺少的那一边。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+正定序在可逆合同变换下双向保持，所以 (27.1) 的最小 $a$ 不变；可逆线性变换把可测事件作一一对应，全变差的上确界也不变。由于 $D(a)/a\to\varphi(1)$ 且 $\epsilon/(1-\epsilon)\sim\epsilon$，半距下界为 $\epsilon/(2\varphi(1))+o(\epsilon)$。一阶系数是 $\sqrt{2\pi e}/2$。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+$G^{-1}(s)=\Phi^{-1}((1+s)/2)$，故 $q_-=\Phi^{-1}(0.70)\approx0.5244$、$q_+=\Phi^{-1}(0.80)\approx0.8416$，上界为 $2\log(q_+/q_-)\approx0.946$。由 (28.1)，真方差在 $[4/q_+^2,4/q_-^2]\approx[5.65,14.55]$ 内。误差比例 $0.10$ 对应的是分位数的概率尺度，不是直接给方差加减 $0.10$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+一维的 $m_u=|u|m_1$，除以 $u^2$ 后所有方向都给 $[m_1^2/q_+^2,m_1^2/q_-^2]$。对正方差只需最大化对数，故取上端 $m_1^2/q_-^2$。读数乘 $-3$ 时 $m_1$ 乘三，两端和输出都乘九，与矩阵变换式一致。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+原绝对读数排序为 $0,1,1,1,1$，替换后为 $0,1,1,1,M$，两次中位数都是一。二阶样本矩却从 $4/5$ 变为 $(3+M^2)/5$，随 $M$ 任意增大。这个例子展示单条远点不会必然移动中位数，不说明任何一条替换下中位数都不变，也不把这组确定读数当成已满足引理的高斯随机样本。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+对总体读数有 $m_u=\sigma_u q_0$，故 $S_{11}=4,S_{22}=1$，第三方向给 $(4+1+2S_{12})/2=3$，即 $S_{12}=1/2$。矩阵行列式为 $4-1/4=15/4>0$，第一主子式为正，所以所得矩阵确为正定。只读轴向没有这条第三约束，无法确定交叉项。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+写读数为 $\mu+Z$，其中 $Z\sim N(0,1)$。在 $|Z|\le2$ 的事件内，$|\mu+Z|$ 落在 $[\max(0,|\mu|-2),|\mu|+2]$，而该事件概率大于一半。于是总体中位数必在同一区间。按零中心公式将这个量除以固定的 $q_0$ 并平方，所谓方差就会随 $|\mu|\to\infty$ 发散而不接近一；即便总体分位数已知无误，中心设错仍使推断失效。
+
+</div>
+
+
+## 第二十九章
+
+[返回本章](29_exact_median_intervals_under_replacements.md)
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+$B\sim\operatorname{Bin}(21,1/2)$。$\Pr(B<6)=27896/2^{21}$，双尾约为 $0.0266$；$\Pr(B<7)=(27896+54264)/2^{21}$，双尾约为 $0.0784$。故最大 $r=6$，报告 $[Y_{(5)},Y_{(17)}]$。因 $r>2k=2$，固定干净样本时（29.4）把所有报告夹在 $[X_{(4)},X_{(18)}]$ 内，改单条不会把它拖到无穷长。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+对固定实阈值 $t$，没改动的坐标在两份样本产生同一指示值；改动的一项无论用 $1_{\{X_i<t\}}$ 还是 $1_{\{X_i\le t\}}$，单独差的绝对值都不超过一。故相应总计数差均至多 $k$，任意 $t$ 同时成立。后一计数除以 $n$ 就是经验分布函数，所以 $\|\widehat F_Y-\widehat F_X\|_\infty\le k/n$。这里并列点可能让两个版本的计数相差很大，但不会改变各自跨样本的界。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+最外围有限秩对应 $r=3,k=2$。左端排除可在 $B\le2$ 时做到，右端排除可在 $B\ge3$ 时做到；两者覆盖所有 $B\in\{0,\ldots,5\}$，最坏错误概率为一。就算将区间改为 $[Y_{(1)}-C,Y_{(5)}+C]$，对任何固定 $C\ge0$，可选一半质量在 $-\!C-1$ 左侧、一半在 $C+1$ 右侧的连续分布，把零取为其中位数。替换至多两条即可让五条都落在占多数的那一侧，替换值也可选到同一远半边，扩大固定距离后仍不含零。可让两尾都无界，因此没有分布自由的有限常数补偿。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+干净样本中 $\le\theta$ 的计数为 $K_{\le}\sim\operatorname{Bin}(n,0.7)$，$<\theta$ 的计数为 $K_{<}\sim\operatorname{Bin}(n,0.3)$。左端失败需 $K_{\le}<r$，右端失败需 $K_{<}\ge n-r+1$。故双尾上界为
+$$
+ P(\operatorname{Bin}(n,0.7)<r)+P(\operatorname{Bin}(n,0.3)\ge n-r+1).
+$$
+它等于 $2P(\operatorname{Bin}(n,0.7)<r)$，可由二项互补看出。并列在 $\theta$ 的质量影响了两个计数且使它们不同；用一份参数一半的计数得到的是统一保守界，不是该分布的实际等式。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+写 $B$ 为干净的严格左侧数，与 $\operatorname{Bin}(n,1/2)$ 同律。最小观测左侧数为 $\max(B-k,0)$，最大为 $\min(B+k,n)$，分别可由把至多 $k$ 条跨阈值替换而达到。所以最坏不覆盖概率为
+$$
+ P\big(\{B<\ell+k\}\cup\{B\ge u-k\}\big).
+$$
+若两事件不交，可逐尾相加；若 $\ell+k\ge u-k$，这两个可实现失败的范围盖住所有可能计数，最坏错误为一。依干净样本选择左败或右败的规则仍是一条满足预算的机制。
+
+</div>
+
+## 第三十章
+
+[返回本章](30_strong_contamination_median_rates_and_honesty.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$d=\varphi(1)=e^{-1/2}/\sqrt{2\pi}$，由（30.2）以至少 $1-\delta$ 概率有
+$$
+ |\hat\theta-\theta|\le
+     2\sqrt{2\pi}\,e^{1/2}
+       \left(\frac{k}{n}+\sqrt{\frac{\log(2/\delta)}{2n}}\right)
+$$
+只要右侧不超过一。$k=\lfloor n^{3/4}\rfloor$ 时，$k/n$ 为 $n^{-1/4}$ 阶，固定 $\delta$ 的抽样部分为 $n^{-1/2}$ 阶，总界最终小于一但由替换部分主导。没有替换时在同一高斯族可达到的抽样尺度因此不能直接沿用。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+两套样本的对数似然比（正位置对负位置）为 $2h\sum_iX_i$，分界是 $\bar X=0$。在正位置下 $P(\bar X>0)=\Phi(h\sqrt n)$，在负位置下同事件概率为 $1-\Phi(h\sqrt n)$。利用符号域是正密度差区域，得总变差 $2\Phi(h\sqrt n)-1$。把单条总变差乘 $n$ 可以经独立耦合与并界得到上界，不是联合最优判别的精确值；在 $h$ 小而 $h\sqrt n$ 也小时，联合差按 $h\sqrt n$ 起步，不是按 $hn$。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+用 $n$ 个独立最大耦合，差异数 $K\sim\operatorname{Bin}(n,v)$。若 $K\le k$，把第一世界的不同项换成第二世界的值，重合；否则不动第一份样本。第二世界仍保留原始记录。因此两观测律的距离至多 $P(\operatorname{Bin}(n,v)>k)$。若 $k\ge1$ 且 $nv\le k/4$，Markov 界给 $P(K>k)\le nv/k\le1/4$；若 $k=0$ 而条件成立，则 $v=0$，同样得到距离零。精确二项尾有时比这个统一常数更小。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+设位置为 $\theta_P,\theta_Q$。在 $P$ 下，$P(\theta_P\in I)\ge1-\alpha$；同时由 $Q(\theta_Q\in I)\ge1-\alpha$ 和总变差上界，$P(\theta_Q\in I)\ge1-\alpha-\eta$。所以在 $P$ 下两点同时覆盖的概率至少 $1-2\alpha-\eta$，其间隔为 $a$，故报告区间长度至少为 $a$。交换两种观测律可得 $Q$ 下同一结论。若右边是负数，则当然只给空泛的下界。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+误差率由 $\max(n^{-1/2},k/n)$ 给出：$k=o(\sqrt n)$ 时为 $n^{-1/2}$，$k\asymp\sqrt n$ 时两部分同阶仍为 $n^{-1/2}$，而 $\sqrt n\ll k=o(n)$ 时为 $k/n$。在后一情形，固定常数乘 $n^{-1/2}$ 比（30.5）的 $k/(4n)$ 小得多。在 $\alpha<7/16$ 时，式（30.5）的下界为正，诚实承诺要求在某干净世界里以正概率超过该更大长度，因此不能把全部或高概率的报告都压在固定抽样宽度内。
+
+</div>
+
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+两密度积分均为一，故 $\int(p_0-p_1)_+=\int(p_1-p_0)_+=\frac12\int|p_1-p_0|=D$。共同上包络 $(1-\epsilon)\max(p_0,p_1)$ 的总质量是 $(1-\epsilon)(1+D)$；当 $k\ge D$，其总质量不超过一。补上任意密度乘以剩余质量，就得到一份概率密度 $q$，且分别不小于 $(1-\epsilon)p_0$、$(1-\epsilon)p_1$。两种差量各有质量 $\epsilon$，因此 $q$ 同时属于两个邻域。任何检验面对这种共同分布时两类错误和恰为一。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+干净模型的全变差为 $3/5$，$k=1/3$，满足分离条件。零假设把全部污染质量放在成功处，得到 $q_0^*(1)=(3/4)(1/5)+1/4=2/5$；备择把全部污染放在失败处，得到 $q_1^*(1)=(3/4)(4/5)=3/5$。故高端比值 $b=(3/5)/(2/5)=5/3$、低端比值 $a=(2/5)/(3/5)=3/5$。这些值也由（31.1）得到：$(4/5)/b-1/5=1/3$、$(4/5)a-1/5=1/3$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+三个成功时拒绝是关于每条截断比的非降检验，故其两种最坏概率均在最不利分布处达到。最坏第一类错误是 $(2/5)^3=8/125=0.064$；最坏功效为 $(3/5)^3=27/125=0.216$。在其他允许的零分布中成功概率只会更低，在其他备择分布中成功概率只会更高。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+零假设最坏成功率为 $2/5$，于是最坏拒绝概率是
+$$
+ \frac8{125}+\gamma\,3(2/5)^2(3/5)=\frac8{125}+\frac{36}{125}\gamma.
+$$
+令其等于 $1/10$，得 $\gamma=1/8$。备择最坏成功率为 $3/5$，所以最坏功效为 $(3/5)^3+(1/8)3(3/5)^2(2/5)=27/100$。由于检验按成功数单调、只在一个阈值处随机化，定理 31.2 保证该功效在所给错误约束下已经最优。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+对数单调，故 $V_n$ 与正阈值的比较等价于 $\sum_j\log R(X_j)$ 和对数阈值的比较。每项都位于 $[\log a,\log b]$，替换任何一个读数只改变对应的一项，绝对变化至多 $\log b-\log a=\log(b/a)$。这里仅给出对固定数据和替换的确定性界；定理 31.2 的最坏分布比较还用到了独立的混合污染。选择看过全部样本后才作相关替换时，这个逐坐标期望比较不再直接成立，所以不能据此推出原定理仍成立。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+由（32.1），$D=2\Phi(1)-1$，分离条件等价于 $\epsilon<D/(1+D)=(2\Phi(1)-1)/(2\Phi(1))$，约为 $0.4057$。恰等于上限时邻域已相交，所以应严格小于。若 $b=e^2$，有 $u=1+2/2=2$，$l=2-u=0$。此阈值所对应的实际污染比例由（32.2）确定，并不等于分离上限。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+由 $q_0^*(\mu-x)=(1-\epsilon)\max(p_1(x),p_0(x)/b)=q_1^*(x)$，两密度在反射下互换。所以几何平均乘积不变，且 $R(\mu-x)=q_0^*(x)/q_1^*(x)=1/R(x)$，取对数便得 $\ell(\mu-x)=-\ell(x)$。这也证明对几何平均密度积分时对数证据的均值为零。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+在两个取值上，几何平均均是 $\sqrt{(2/5)(3/5)}=\sqrt6/5$，因此 $\mathcal A=2\sqrt6/5$。样本量一时，根据（32.5），两份质量的较小值之和为 $2/5+2/5=4/5$。所以实际最坏错误和 $0.8$ 小于上界 $2\sqrt6/5\approx0.9798$。亲和度界给出准确的渐近指数，却不要求在单次测量时取等号。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+对（32.4）取负对数再除以 $n$，得到
+$$
+ -\log\mathcal A\le -\frac{\log e_n}n
+ \le-\log\mathcal A+\frac{\log2}{n}+\frac{C}{\sqrt{2n}}.
+$$
+固定 $b$ 时误差上界为 $O(n^{-1/2})$。这只是由 Chebyshev 得到的指数近似误差界，不声称这个误差阶对所有参数都是最紧的。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+若 $n(-\log\mathcal A_n)\to\infty$，上界 $\mathcal A_n^n\to0$，故 $e_n\to0$。另一方面，由下界，若 $n(-\log\mathcal A_n)+(\log b_n)\sqrt{2n}/2$ 一致有有限上界 $K$，则 $e_n\ge e^{-K}/2>0$。这里每个 $n$ 都假定污染仍处在分离条件内，两项随样本数一起变化。这两条是由同一个有限样本不等式得到的充分条件，并不声称穷尽所有中间行为。
+
+</div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+总体中心一、分位边界 $a=1/2,b=3/2$，故截尾位置一。以 $X-1$ 为中心，它均匀于 $[-1,1]$，截平半宽 $c=1/2$。例题 33.6 给温莎化方差 $c^2(1-2c/3)=(1/4)(2/3)=1/6$，根号尺度方差为 $(1/6)/(1/2)^2=2/3$。平移只改中心不改方差。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+边界 $a=-1/2,b=1/2$，且对称性使截平均值零。由（33.6）影响函数为 $2\min(1/2,\max(-1/2,z))$，即在中心区等于 $2z$，两端分别截平到 $-1,1$。三种 $z$ 的影响依次为 $0.4,1,1$，故增加远端数值大小不再提高一阶污染影响。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$L_n=H_n=1=k$，所以（33.5）中两个括号均为零。温莎化值为 $(-1,-1,0,1,2,2)$，总和三；再减去 $k(a+b)=1$，得到二。截去两端后读数 $(-1,0,1,2)$ 的总和正为二，故 $T_1=1/2$，余项 $E_n=0$。这个例子没有位次错位，温莎恒等式不需要渐近近似。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+标准 Cauchy 的分布函数 $F(x)=1/2+\arctan(x)/\pi$，两端四分位点为 $-1,1$，密度 $1/[\pi(1+x^2)]$ 在它们附近连续严格正，满足假设。截平变量绝对值至多一，因此方差至多一，根号尺度方差至多 $1/(1/2)^2=4$。定理 33.4 完全适用；原分布普通均值不存在，不影响截尾位置与温莎化变量的矩存在性。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+渐近标准误为 $\sqrt{4/400}/(1-2(0.1))=0.1/0.8=0.125$。样本方差是对截平后的读数计算，固定边界下变量有界；随机边界与真边界一致，使所有截平值的差同时趋零，样本一二阶矩因此一致。全过程没有要求原始读数平方可积。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+干净区间外只有 $-4$ 一项，满足 $k-m_0=1$。替换后的排序为 $(-2,-1,0,1,2,3,100)$，截去首尾各二项，保留 $0,1,2$，均值一。干净截平样本为 $(-3,-2,-1,0,1,2,3)$，平均零。差为一，而（34.1）的上界 $(4\cdot2\cdot3+2\cdot1\cdot3)/7=30/7$，确实成立。上界没有使用 100 的大小。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+取 $t=\log(3/0.05)=\log60\approx4.094$，$k=\lceil20+4\log60\rceil=37$。$37\le250=n/4$，可行。由（34.4），对所有至多十项替换，误差以至少 $0.95$ 的干净样本概率不超过 $20\sigma\sqrt{37/1000}$（约 $3.85\sigma$）。常数很保守，结论给的是最坏替换保证而非通常观测误差的精确预测。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+$\mu=1$，原方差为 $16(1/4)(3/4)=3$。截平区间为 $[0,2]$，截后以概率 $1/4$ 为二、否则为零，均值 $1/2$，偏差绝对值 $1/2$，方差 $4(1/4)(3/4)=3/4$。它们分别不超过 $\sigma^2/R=3$ 和 $\sigma^2=3$，满足（34.2）。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$p=4/(2\cdot200)=1/100$，正值为 $A=2/\sqrt{(1/100)(99/100)}=200/\sqrt{99}$，故两均值差 $d=pA=2/\sqrt{99}$（约 $0.201$），最坏误差门槛为 $1/\sqrt{99}$。在 $P_1$ 下只在正值总数不超过四时把全部正值替换为零，否则不改；每次至多四替换，且正值计数期望为二，转成全零数据的概率至少一半。由命题 34.4 最坏误差门槛的超出概率至少四分之一。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+无替换时 $k=\lceil4t\rceil$ 是固定整数，充分大 $n$ 满足可行条件，误差上界为 $O(\sigma/\sqrt n)$。若 $m_0/n\to\epsilon>0$ 且足够小以满足 $k\le n/4$，则 $k/n\to2\epsilon$，上界趋向正的常数量级 $\sigma\sqrt\epsilon$。命题 34.4 表明在有限方差模型的最坏情况下，此项不能随 $n$ 自动消失；额外分布结构或更小的替换率才可能改变这一限制。
+
+</div>
+
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+标准差为二，取 $p=1/2$，由（35.1），$q_{1/2}=\sqrt2\cdot2\Phi^{-1}(3/4)$。除以归一化分母 $\sqrt2\Phi^{-1}(3/4)$，尺度泛函恰为二，与正态标准差相同；均值三不进入任何距离计算。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+六个距离为 $1,4,6,3,5,2$，从小到大为 $1,2,3,4,5,6$。经验分布的广义逆在概率 $p$ 处取第 $\lceil6p\rceil$ 小的距离，因此第一四分位点取第二小距离二，中位点取第三小距离三。注意这里用广义逆定义的中位点，不是偶数样本两个中间值的平均。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+当 $0<t<1$ 时，两个独立观测距离不超过 $t$ 当且仅当相等，所以 $H_F(t)=1/2$。给定 $X=0$ 或 $X=1$，另一观测相等概率均为 $1/2$，即 $\eta_t(0)=\eta_t(1)=1/2$，故 $v(t)=0$。核余量为 $\mathbf1_{\{X=X'\}}-1/2$，其二阶矩为 $1/4$，由（35.4）方差为 $1/[2n(n-1)]$，确为 $n^{-2}$ 阶。一阶投影退化，无法直接套用非退化 CLT。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+由（35.7），影响函数绝对值不超过 $2\max(1/4,3/4)/(1/2)=3$。若 $\eta_q(x)=0$，则影响函数为 $2(1/4-0)/(1/2)=1$。它为正，表示此点微小混入后会使距离分位点向较大方向变化。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+代入（35.5），极限方差 $4(1/16)/(1/4)^2=4$，所以正确的分位点标准误为 $n^{-1/2}$ 量级。若错误地把 $n(n-1)/2$ 个距离当作独立样本，则会认为标准误按该数量的平方根倒数、即 $n^{-1}$ 阶衰减；它忽略了共享观测形成的一阶投影方差。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+爆炸要求 $\binom{8-m}{2}<10$。$m=3$ 时剩五点、距离十，不能爆炸；$m=4$ 时剩四点、距离六，首次满足。因此 $m_{\rm up}=4$。塌缩要求 $\binom{m+1}{2}\ge10$，首次发生于 $m+1=5$，即 $m_{\rm down}=4$。双向比例为 $4/8=1/2$，此处 $k=10$ 正好是 $Q_n$ 型次序位置。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+共有 $N=10$ 个距离。最小距离 $k=1$ 的塌缩数为一：一次替换可令两个位置重合。爆炸需剩余距离数小于一，必须最多留一个原点，故爆炸数为四；双向比例为 $1/5$，主要薄弱方向为塌缩。最大距离 $k=10$ 的爆炸数为一，而塌缩需 $\binom{m+1}{2}\ge10$，即四次替换，双向比例也是 $1/5$，薄弱方向为爆炸。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+$h=\lfloor11/2\rfloor+1=6$，因此 $k_0=\binom62=15$。由（36.3），爆炸阈值 $11-6+1=6$，塌缩阈值 $6-1=5$。双向崩溃比例为 $5/11$；对于奇数样本量，本构造在塌缩侧比爆炸侧少需一次替换。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+代入（36.4），$\sqrt p=1/3$，所以爆炸比例趋 $2/3$，塌缩比例趋 $1/3$，双向崩溃比例趋 $1/3$。较低的距离分位点不容易被大距离推向无穷，却更容易因重复位置形成的小距离而塌缩。因此最小值由塌缩决定。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+$n=5$ 时 $h=\lfloor5/2\rfloor+1=3$，所以 $k_0=\binom32=3$。原样本三个零形成三个零距离，因此第三小距离已经为零，对应尺度也为零。本章定理 36.3 假设原样本两两互异，且原尺度必须严格正；此处违反条件，所以不存在矛盾。对这种原本有并列的样本，应重新分析初始成团结构，而不能直接套用互异样本的崩溃比例。
+
+</div>

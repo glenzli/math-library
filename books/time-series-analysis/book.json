@@ -144,6 +144,56 @@
       "title": "第二十六章　把整段高斯 ARMA 读数写成精确似然"
     },
     {
+      "id": "cross-spectra-and-noncausal-wiener-projection",
+      "file": "27_cross_spectra_and_noncausal_wiener_projection.md",
+      "title": "第二十七章　多支传感器的读数，在哪些频率真的提供了信息"
+    },
+    {
+      "id": "causal-wiener-filter-via-innovations",
+      "file": "28_causal_wiener_filter_via_innovations.md",
+      "title": "第二十八章　能等到明天再估昨天，与只能看今天差多少"
+    },
+    {
+      "id": "common-trends-and-error-correction",
+      "file": "29_common_trends_and_error_correction.md",
+      "title": "第二十九章　共同随机趋势怎样在协整差中消失"
+    },
+    {
+      "id": "cointegrating-regression-and-endogeneity",
+      "file": "30_cointegrating_regression_and_endogeneity.md",
+      "title": "第三十章　协整斜率收敛得快，为什么显著性检验仍会错"
+    },
+    {
+      "id": "conditional-granger-risk-and-gaussian-information",
+      "file": "31_conditional_granger_risk_and_gaussian_information.md",
+      "title": "第三十一章　测量另一条序列的过去，预测究竟能改善多少"
+    },
+    {
+      "id": "subsampled-var-and-directional-nonidentifiability",
+      "file": "32_subsampled_var_and_directional_nonidentifiability.md",
+      "title": "第三十二章　隔几步才读一次，原来的预测方向还在吗"
+    },
+    {
+      "id": "hermite-rank-and-memory-transition",
+      "file": "33_hermite_rank_and_memory_transition.md",
+      "title": "第三十三章　把读数平方之后，原来的长记忆还剩多少"
+    },
+    {
+      "id": "gaussian-square-sums-and-quadratic-limit",
+      "file": "34_gaussian_square_sums_and_quadratic_limit.md",
+      "title": "第三十四章　平方和的极限什么时候不再是高斯"
+    },
+    {
+      "id": "single-mean-change-cusum-and-bridge-scaling",
+      "file": "35_single_mean_change_cusum_and_bridge_scaling.md",
+      "title": "第三十五章　均值在哪一天变了：从累积和读出一座随机桥"
+    },
+    {
+      "id": "multiple-mean-changes-and-exact-pruned-segmentation",
+      "file": "36_multiple_mean_changes_and_exact_pruned_segmentation.md",
+      "title": "第三十六章　不止一个变点时，哪些分段历史可以提前丢掉"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

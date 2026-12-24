@@ -23,6 +23,14 @@
 15. [反复校准两边重量，什么时候才真的得到一张运输表](15_sinkhorn_scaling_and_feasible_rounding.md)
 16. [循环单调支集、凸势与 Brenier 映射](16_cyclically_monotone_support_and_brenier_maps.md)
 17. [高斯之间的二次最优搬运、距离与协方差测地线](17_gaussian_quadratic_transport_and_bures_geodesics.md)
+18. [把搬运展开成一段时间，最小动能从哪里来](18_lagrangian_transport_action_and_velocity_fields.md)
+19. [只做一次熵最小化，高斯云会扩散多远](19_gaussian_entropy_steps_and_heat_flow_limits.md)
+20. [图上运输、最小边通量与树切割](20_graph_transport_and_tree_cut_fluxes.md)
+21. [有限环与圆周的中位数运输公式](21_cycle_and_circle_transport_by_weighted_median.md)
+22. [熵和自由能的位移凸性](22_displacement_convexity_of_entropy_and_free_energy.md)
+23. [正则输运的 HWI、对数 Sobolev 与输运熵不等式](23_smooth_hwi_transport_entropy_and_log_sobolev.md)
+24. [实线上的凸序：从折线测试到积分分位数](24_convex_order_hinge_tests_and_integrated_quantiles.md)
+25. [有限鞅输运：凸序怎样变成保持条件均值的耦合](25_finite_martingale_transport_and_convex_envelope_separation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -40,3 +48,9 @@
 5. 经验律的速率：实线上的尾部条件与布朗桥面积、立方体上的分层误差及均匀体积的有限支撑下界（第十二、十三章）。
 
 6. 计算有限运输表：熵正则的偏差和对偶证书，交替边际缩放的收敛与可行舍入（第十四、十五章）。
+
+第十八章证明路径计划的最小动能并从最优线段构造弱速度场；第十九章在全体候选上求解高斯熵步并核对热流极限。
+
+第二十章将图上的距离运输化为边通量并用切边求树上精确距离；第二十一章以有限环的加权中位数推到连续圆周，构造同值的 Lipschitz 势。
+
+第二十二章沿正则位移测地线用行列式计算熵的曲率，并推出自由能的强凸性；第二十三章从相对熵的切向下界统一导出正则类的 HWI、对数 Sobolev 与输运熵界。

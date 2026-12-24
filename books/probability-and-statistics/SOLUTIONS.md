@@ -1857,3 +1857,401 @@ $\theta=0$，给定一份观测后，核对另一份的条件均值也是零，�
 不交叠者独立，协方差为零；共享一个下标时，例如 $X_1X_2$ 与 $X_1X_3$ 的乘积期望为 $(\mu^2+\sigma^2)\mu^2$，减 $\mu^4$ 得 $\mu^2\sigma^2$。同一对的方差为 $(\mu^2+\sigma^2)^2-\mu^4=2\mu^2\sigma^2+\sigma^4$。记 $C=\binom n2$；展开方差的双和共有 $C$ 个同一对和 $n(n-1)(n-2)$ 个有序、只共享一个下标的对（先选共享点，再顺序选另外两点），剩余 $C^2-C-n(n-1)(n-2)$ 个为不交叠。故精确方差为 $4\mu^2\sigma^2/n+\sigma^4/C$。正交分解给 $\psi_1(x)=\mu(x-\mu)$、$\psi_2(x,y)=(x-\mu)(y-\mu)$，代入 (28.3) 同值。
 
 </div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+对三点上的函数，$A_h f(x)=f(x)-\mathbb Ef(X)$，即投影到二维的零均值子空间。两个非零特征值均为一，因此极限是 $\chi^2_2-2$。核平方范数为 $2$（亦可按相同点对概率 $1/3$ 直接算 $4/3+2/3$），所以 $\operatorname{Var}(nU_n(h))=4n/(n-1)$。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+这组余弦函数的单积分为零，正交且单位范数，所以张量各项仍标准正交。$\sum_{\ell\ge1}\ell^{-2}<\infty$，级数在乘积空间 $L^2$ 中有极限；条件积分是连续算子，故每个截断的零积分传到极限。尾平方和至多 $\int_J^\infty x^{-2}\,dx=1/J$，因而 $\mathbb E|nU_n(h-h_J)|^2\le4/J$、$\mathbb E|L-L_J|^2\le2/J$。$\sum_\ell 1/\ell$ 发散并不破坏两条界。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+极限为 $2Z_1^2-Z_2^2-1$，方差为 $2(2^2+(-1)^2)=10$。限制 $Z_2^2\le1$ 再让 $Z_1^2$ 足够大能超过任意右阈值且概率为正；限制 $Z_1^2\le1$ 再让 $Z_2^2$ 足够大能低于任意左阈值且概率为正。二者均用到独立性，没有有限的左或右端点。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+无原子时，不同下标的观测几乎必不重合，所以两份 U 统计量相同。V 统计量中有 $n$ 个自配对，各多 $c$，故 $n(V_n(\widetilde h)-V_n(h))=c$ 几乎处处。若两个点各占一半，不同下标也会重合；例如所有 $n$ 个观测相同有正概率，且此时两份 U 统计量差为 $c$。在非原子情形成立的对角线忽略规则不能套给离散数据。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+线性部分平均后正好是 $2n^{-1}\sum_i q(X_i)$，用中心极限定理得其 $\sqrt n$ 倍趋于 $N(0,4)$。交互部分是秩一的典范核，乘 $n$ 后趋于 $a(Z^2-1)$，乘 $\sqrt n$ 则由 (29.2) 在均方中趋零。故两问的极限分别为 $N(0,4)$ 和 $a(Z^2-1)$。对整个核固定 $x$ 积分得 $q(x)$，不是零。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+乘子统计量是 $2a\xi_1\xi_2$，独立给条件方差 $4a^2$。矩阵为对角零、非对角 $a$，两个特征值为 $a,-a$，故分布为 $a(Z_1^2-Z_2^2)$，它的方差也是 $2a^2+2a^2=4a^2$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+各配对同时乘 $\xi^2$，得到 $\xi^2 nU_n(h)$，其条件期望是 $nU_n(h)$，一般不为零。它的条件方差为 $2(nU_n(h))^2$，来自整个配对和的平方而非逐对平方和，不同对之间的乘子正交性已经消失。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+重抽中心化均值满足 $\mathbb E_*(W_n^*)=0$、$\mathbb E_*[(W_n^*)^2]=1-\overline X^2$。因此 (30.4) 的条件均值为 $n(1-\overline X^2)/(n-1)$，趋于一，而目标均值为零。但弱收敛只控制有界连续测试函数，均值可能被小概率大值拖走；若没有一致可积性，只比均值不能推出不收敛。正文改用有界函数检测目标支撑以下的条件质量。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+三次幂尾使 $\mathbb E g^2$ 有限而 $\mathbb E g^4$ 无穷。正态乘子证明只用 $g^2$ 的样本平均与 $\max_i g(X_i)^2/n$，后一量由 $g^2$ 可积已能控制。核的平方期望是 $(\mathbb Eg^2)^2=1$，且单边积分为零，它唯一的非零谱权重是一。因此原统计量极限与乘子的条件极限均为 $Z^2-1$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+将样本写成向量 $x=(1,1,-1)^\top$，则 $H/(n-1)=(xx^\top-I_3)/2$。$xx^\top$ 的三个特征值为 $3,0,0$，因此二次型权重为 $1,-1/2,-1/2$。条件方差为 $2(1+1/4+1/4)=3$。固定后两份高斯平方后，第一份高斯平方没有原子，故整个条件分布也没有原子。
+
+</div>
+
+
+## 第三十一章
+
+[返回本章](31_berry_esseen_smoothing_and_uniform_normal_error.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 记 $q=1-p$。两个取值为 $q/\sqrt{pq}$ 与 $-p/\sqrt{pq}$，故第三绝对矩等于
+$$
+\frac{p q^3+q p^3}{(pq)^{3/2}}=\frac{q^2+p^2}{\sqrt{pq}}.
+$$
+$p$ 靠近零时，大多数样本取小的负值，少数成功有很大的标准化正值；普通样本量下成功次数过少，有限样本格点分布并不一定已近似正态。三阶绝对矩使上界能看见这一点。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 用 $(X_i-\mu)/\sigma$ 标准化，式 (31.2) 即给
+$$
+\sup_x\left|\Pr\!\left(\sqrt n\,(\bar X_n-\mu)/\sigma\le x\right)-\Phi(x)\right|
+\le \frac{C\,\mathbb E|X_1-\mu|^3}{\sigma^3\sqrt n}.
+$$
+正的尺度因子同时乘给偏差与标准差，三次方相消；整体平移只改 $\mu$ 而不改中心读数，所以这个标准化上界不变。若第三绝对中心矩不有限，这一证明不能直接给定量率。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 对 $a\le b$，$F$ 的闭区间概率是 $F(b)-F(a-)$，$G$ 的是 $G(b)-G(a)$，后者因连续不必区分左极限。$|F(b)-G(b)|\le\delta$，而让 $x\uparrow a$ 得 $|F(a-)-G(a)|\le\delta$。用三角不等式给总差不超过 $2\delta$，也可与一取小值。若错误使用 $F(a)$，会漏掉左端的跳幅。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 对称性给 $F(0)=\Pr(S_n=0)+\Pr(S_n<0)=[1+\Pr(S_n=0)]/2$。当 $n=2m$，所以 $F(0)-1/2=\frac12\binom{2m}{m}4^{-m}\sim1/(2\sqrt{\pi m})=1/\sqrt{2\pi n}$。参考正态在零的值恰为 $1/2$，所以这已经是实际在零的误差，不只是一处未指明位置的下界。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 对第 $n$ 行直接用统一常数的式 (31.2)，误差上界为 $C[p_n^2+(1-p_n)^2]/\sqrt{np_n(1-p_n)}$。故 $np_n(1-p_n)\to\infty$ 足以让误差趋零。若 $np_n\to\lambda\in(0,\infty)$，分母趋于 $\sqrt\lambda$，上界不趋零；这一尺度的次数仍稀少，另外的泊松极限说明不能仅凭正态近似取代它。
+
+</div>
+
+## 第三十二章
+
+[返回本章](32_binomial_moderate_deviations_and_relative_tail_error.md)
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** 直接把两个参数的二项质量相除，得 $(p/u)^{k+j}(q/(1-u))^{n-k-j}$。取对数，$j$ 的系数是 $\log[p(1-u)/(uq)]=-h$，其余部分为 $-nD(u\Vert p)$，因为 $k=nu$。在 $j=0$ 比值是 $e^{-nD}$，把 $j$ 加到一就额外乘一次 $p(1-u)/(uq)=e^{-h}$。二项系数没有导致另一个比例因子。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** $r_1=(n-k)u/[(k+1)(1-u)]=k/(k+1)$。一般 $r_j$ 是若干分式排列的乘积，取对数后每一项绝对值在该范围至多常数乘 $\ell/n$，总计至多 $Cj^2/n$。若 $j\le A/h$，这个界为 $O(1/(nh^2))\to0$。若 $j$ 在 $\sqrt n$ 尺度，该界只给常数，不能推出趋零；事实上若 $j/\sqrt n\to c>0$，将每个对数展开到一次，二阶余项的和是 $O(j^3/n^2)\to0$，主项趋于 $-c^2/(2pq)$，$r_j$ 的极限严格小于一。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 此时 $q=3/4$，$\sqrt{pq}=\sqrt3/4$，三次系数 $(1-2p)/(6\sqrt{pq})=1/(3\sqrt3)$。又有 $x_n^3/\sqrt n\to c^3$，故实际尾概率与正态尾的比值趋于 $\exp(c^3/(3\sqrt3))>1$，在该尺度二项右尾比正态给出的更厚。该判断比较的是两个都趋零的量，并不是说实际尾概率接近某个大于零的常数。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 当 $x_n=n^{1/5}$，$x_n^4/n=n^{-1/5}\to0$，所以比值趋一。若 $x_n=c n^{1/4}$，$x_n^4/n\to c^4$，所以比值趋于 $\exp(-c^4/12)$，严格小于一。两个阈值都趋于无穷大，对应正态尾都趋零，而二项尾由式 (32.5) 也趋零，因此绝对差的极限都为零；后一种的误差与尾概率是同量级的。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 用式 (32.1) 在 $j=0$ 的表达及 Stirling，单点质量等价于 $e^{-nD}/\sqrt{2\pi n u_n(1-u_n)}$。除以式 (32.2) 得单点占比与 $1-e^{-h_n}$ 等价，并且该占比趋零（$h_n\to0$）。因此 $\Pr_p(K_n>k_n)/\Pr_p(K_n\ge k_n)=1-\Pr_p(K_n=k_n)/\Pr_p(K_n\ge k_n)\to1$。相对意义下只改一个边界点，不会跨过本章的窗口门槛。
+
+</div>
+
+
+## 第三十三章
+
+[返回本章](33_lattice_local_limit_and_exact_count_probabilities.md)
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+可取 $a=1,h=2$，除以格距后的支撑为 $\{0,1,2\}$，支撑差生成整数，故最大格距是二。均值为三，方差 $[(1-3)^2+(3-3)^2+(5-3)^2]/3=8/3$。$3n$ 是允许格点，标准化坐标为零，因此
+$$
+ \Pr(S_n=3n)\sim\frac{2\phi(0)}{\sqrt{(8/3)n}}
+                  =\sqrt{\frac{3}{2n}}\,\phi(0).
+$$
+$3n+1$ 与 $n$ 奇偶性不同，始终不是格点，概率恒为零。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+若特征函数模为一，$e^{itY}$ 几乎必取同一个值。由于零有正质量，这个值必须为一，于是 $e^{6it}=e^{10it}=e^{15it}=1$。用整数关系 $6+10-15=1$，相应相位相乘得到 $e^{it}=1$，即 $t\in2\pi\mathbb Z$。在这些 $t$ 所有整数位置确也有相位一。关键是支撑差能整数线性组合出一，而不是某一对观测恰好相邻。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+Poisson 分布在每个非负整数有正质量，尤其零和一皆可行，所以最大格距是一。$S_n\sim\operatorname{Poisson}(n\lambda)$，且单项均值与方差均为 $\lambda$，于是
+$$
+ \sup_{k\in\mathbb Z}\left|\sqrt{n\lambda}\Pr(S_n=k)-
+ \phi\!\left(\frac{k-n\lambda}{\sqrt{n\lambda}}\right)\right|\to0 .
+$$
+取 $k=\lfloor n\lambda\rfloor$，标准化位置趋零，给 $\Pr(S_n=k)\sim\phi(0)/\sqrt{n\lambda}=(2\pi n\lambda)^{-1/2}$。不必要求 $n\lambda$ 恰为整数。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+新窗口宽度 $n^{1/4}$ 比 $\sqrt n$ 小却趋于无穷，合法位置个数为 $n^{1/4}/3+O(1)$。每个位置的首项为 $3\phi(0)/(4\sqrt n)$，一致相加得 $\tfrac14\phi(0)n^{-1/4}$。若宽度仅为一，窗口有时不包含任何合法位置，有时包含恰好一个；这时概率分别为零或约 $3\phi(0)/(4\sqrt n)$。「三分之一点」对具体一次窗口不提供正确首项。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+用前后两个半段的独立性，条件概率为
+$$
+ \frac{\Pr(S_{n/2}=k_n)\Pr(S_n-S_{n/2}=np-k_n)}
+      {\Pr(S_n=np)} .
+$$
+两个半段的标准化位置分别趋 $\sqrt2 x$、$-\sqrt2 x$，在各自的尺度 $1/(\sigma\sqrt{n/2})$ 上应用（33.2）。分母相当于 $\phi(0)/(\sigma\sqrt n)$，故题定条件极限是 $2\phi(\sqrt2 x)^2/\phi(0)=2\phi(2x)$。这是方差 $1/4$ 的密度；若不固定总数，半段在以 $\sigma\sqrt n$ 归一时方差为 $1/2$。后半段必须补足前半段留下的差，条件限制使分布更集中。
+
+</div>
+
+## 第三十四章
+
+[返回本章](34_binomial_lattice_edgeworth_and_continuity_correction.md)
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+偶数 $n$ 时，关于 $n/2$ 的对称给 $\Pr(K_n\le n/2)=\tfrac12+\tfrac12\Pr(K_n=n/2)$。中心质量首项为 $\Delta\phi(0)$，恰对应（34.2）的 $\Delta\phi(0)/2$；格点小数部分为零。奇数 $n$ 时没有中心点，左右恰各占一半；$\{np\}=1/2$，与半格项相抵。两种情形偏度都为零。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+两种 $p$ 都有 $\sigma=2/5$，整数均值处 $z_k=0$。以 $\Delta\phi(0)$ 为单位，连续性修正均为 $1/2$。偏斜修正分别是 $(1-2/5)/6=1/10$ 和 $(1-8/5)/6=-1/10$，所以总系数分别为 $3/5$、$2/5$。两种分布在中心门槛上的累计概率不互为「一减」，因为该门槛上的整格质量在两边的累计里都被计入。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+两点的 $z$ 坐标为 $z,-z$，$\phi$ 完全相同且 $H_3(z)=z^3-3z$ 是奇函数。因 $z$ 有界，把（34.1）两个修正括号相除，
+$$
+ \frac{\Pr(K_n=k_+)}{\Pr(K_n=k_-)}
+ =1+\frac{1-2p}{3}\Delta(z^3-3z)+O(n^{-1}).
+$$
+因此所求极限是 $(1-2p)(c^3-3c)/(3\sigma)$；它可随 $c$ 改变符号，不能把右偏理解成均值右侧每一个格点都比相同距离的左侧更重。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+半权累计等于普通累计减半份单点质量。对整数 $k$，普通累计由（34.2）有 $+\Delta\phi(z_k)/2$，而（34.1）给半份质量 $\Delta\phi(z_k)/2+O(n^{-1})$（在（34.1）的增长中心窗上由有界的多项式乘高斯密度给出；窗外两者都可用前述尾界控制）。于是
+$$
+ \Pr(K_n<k)+\tfrac12\Pr(K_n=k)
+  =\Phi(z_k)+\tfrac{1-2p}{6}\Delta(1-z_k^2)\phi(z_k)+O(n^{-1}).
+$$
+抵消的是如何计入末格的半格项，不是左右质量失衡造成的偏斜项。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+真实零点概率是 $(1-1/n)^n\to e^{-1}$。若套单格正态领头项，$\sigma_n^2=(1/n)(1-1/n)$，则 $\Delta_n\to1$ 且 $z_0=-np_n\Delta_n\to-1$，会给 $\Delta_n\phi(z_0)\to\phi(1)$。$e^{-1}$ 不等于 $(2\pi)^{-1/2}e^{-1/2}$。该序列的 $p_n$ 离端点越来越近，不在固定紧内区；$\Delta_n$ 不趋零，二项也在 Poisson 尺度上而非许多细格累加的正态尺度。
+
+</div>
+
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+均值约束给 $w_2=1/4$，故 $w_1=3/4$；两条权重已被约束唯一确定。最大乘积为 $(2w_1)(2w_2)=3/4$。中心化样本为 $g_1=-1/2,g_2=3/2$，取 $\lambda=2/3$，分母分别为 $2/3,2$，故 $g_1/(2/3)+g_2/2=-3/4+3/4=0$，所得乘子权重与上面一致。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+令第三条样本的权重为 $w_3$，归一与均值约束给 $1+3w_3=2$，所以 $w_3=1/3$，前两条权重和为 $2/3$。在该和下，两条相同取值样本的乘积以权重相等时最大，于是 $w_1=w_2=1/3$，$R_n(2)=1$。事实上二就是样本均值。候选均值为四时，权重必须全部放在第三条，前两项为零，故 $R_n(4)=0$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+候选均值等于 $\overline X$ 时，$\sum_i g_i=0$。故 $\lambda=0$ 满足（35.2），且全分母为一，由唯一性即为所求乘子。所得权重均为 $1/n$，乘积为一。也可直接由算术几何平均不等式证明，没有其它权重能得到大于一的乘积。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+每个一分到总质量 $p=1/2$ 的四分之一，即权重 $1/8$；每个零分到 $1/2$ 的六分之一，即 $1/12$。故
+$$
+ R_n(1/2)=(5/4)^4(5/6)^6,\qquad
+ -2\log R_n(1/2)=8\log(4/5)+12\log(6/5).
+$$
+后一数为正，因为候选均值 $1/2$ 与样本均值 $0.4$ 不同。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+令 $g_{i,n}=X_i-\mu_0-h/\sqrt n$。有界性仍保持在一个共同上界内，样本以趋一的概率在该候选均值两侧都有记录，因为真均值两侧各有严格正概率的固定小区段。故定理 35.3 中的根定位与 Taylor 余项证明仍成立，$s_n^2=n^{-1}\sum_i g_{i,n}^2\to\sigma^2$。而 $\sqrt n\bar g_n=\sqrt n(\overline X-\mu_0)-h\Longrightarrow N(-h,\sigma^2)$，所以 $-2\log R_n(\mu_0+h/\sqrt n)$ 依分布趋于 $(G-h/\sigma)^2$，其中 $G$ 为标准正态，即非中心参数为 $h^2/\sigma^2$ 的一维非中心卡方。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+设三个分量样本均值为 $\overline Y_1,\overline Y_2,\overline Y_3$，二次目标是 $n\sum_{j=1}^3(\overline Y_j-\theta)^2/\sigma^2$，最小点为 $\widetilde\theta=(\overline Y_1+\overline Y_2+\overline Y_3)/3$。剩余项为 $n\sum_j(\overline Y_j-\widetilde\theta)^2/\sigma^2$，在真共同均值下渐近服从两自由度卡方。真参数相对最优值的差则是 $3n(\widetilde\theta-\theta_0)^2/\sigma^2$ 的首阶近似，具有一自由度卡方极限。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$A$ 为可逆方阵时，取 $\widehat\theta=A^{-1}\overline Y$，对应候选均值就是样本均值。等权重满足全部矩约束并使乘积为一，而任何权重乘积都不超过一，所以最优 $R_n=1$、最小 $\ell_n=0$。这里的结论是精确有限样本事实，不需要正态近似；它说明没有多余矩约束可以用于这项拟合后检验。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+按逆方差加权，拟合均值为 $(2+3/4)/(1+1/4)=11/5=2.2$。二次主项的剩余为 $n(\overline Y_1-\overline Y_2)^2/(\sigma_1^2+\sigma_2^2)=n/5$。这是二次型的精确计算，不是一般经验似然在有限样本下的精确数值。只有在定理 36.2 的局部条件下，该主项才以 $o_{\mathbb P}(1)$ 误差近似真实最小经验似然比。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+定理把两项分别化为正交投影后的平方长度 $\|P U\|^2$ 和 $\|(I-P)U\|^2$，其中极限 $U\sim N_q(0,I)$。正交投影后两部分交叉协方差为 $P(I-P)=0$，联合高斯的零交叉协方差意味着独立，因此平方和也独立。有限样本均值未必高斯，零协方差便不推出独立；经验似然还另含 Taylor 余项。因此极限独立不能读成两个有限样本原统计量的严格独立性。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+此时两维数据完全一样，协方差矩阵秩为一，并非严格正定。要求其加权均值为 $(\mu_0,\mu_0)^\top$，恰好只是要求 $\sum_iw_i U_i=\mu_0$；重复的第二条约束没有新增任何限制。因此经验似然问题与上一章的标量均值完全一致，由定理 35.3 得一自由度卡方极限。自由度按真正独立且可识别的矩方向计算，而不是按写了几行相同的约束计算。
+
+</div>
+
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+左组质量 $1/2$ 均分给四个观察，故每个权重 $1/8$；右组质量 $1/2$ 均分给六个观察，故每个权重 $1/12$。由（37.2），
+
+$$
+ \ell_n=20[(2/5)\log(4/5)+(3/5)\log(6/5)]
+       =8\log(4/5)+12\log(6/5).
+$$
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+区间对应 $1\le K\le4$，真实计数服从 $\operatorname{Binomial}(5,1/2)$，故覆盖概率为 $1-2/32=15/16$。两种极端计数的合计概率为 $1/16$，它们使经验似然不可行。任意有限阈值都只能接受非极端计数中的某些或全部，所以覆盖至多 $15/16<0.99$。若需要更高有限样本覆盖，须使用能够纳入相应极端计数的秩区间规则，而不是硬将不可行经验似然阈值有限化。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+候选小于最小观测，左组为空，无法分配目标概率 $1/4$，故 $R_n=0$，对数经验似然比 $\ell_n=+\infty$。在独立二项参数模型下，观察到零成功仍可在候选概率 $1/4$ 下以概率 $(3/4)^n$ 发生，自由最大似然点为零成功概率；所以其负二倍对数似然比为 $-2n\log(3/4)=2n\log(4/3)$。两者不同，因为前者只允许重新分配已观察点上的质量，而后者保留对未观察类别的总体概率参数。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+$\theta_0=1/4$、$f_0=1$，$p(1-p)=3/16$。因此（37.5）给任意有界 $h$ 上的一致二次形式
+
+$$
+ \ell_n(1/4+h/\sqrt n)=\frac{16}{3}(Z_n+h)^2+o_{\mathbb P}(1),
+ \qquad Z_n\Longrightarrow N(0,3/16).
+$$
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+区间对应 $3\le K\le5$，所以覆盖为
+
+$$
+ 2^{-8}\left[\binom83+\binom84+\binom85\right]
+ =\frac{56+70+56}{256}
+ =\frac{91}{128}.
+$$
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+三个格的目标总概率都是 $1/3$。由定理 38.1，三组单点权重分别是 $(1/3)/2=1/6$、$(1/3)/3=1/9$、$(1/3)/5=1/15$。对数经验似然比为
+
+$$
+ 2[2\log(3/5)+3\log(9/10)+5\log(3/2)].
+$$
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+全部格非空时，计数组必为 $(2,1,1)$ 的三个排列。每个排列的多项概率为 $4!/(2!1!1!)\cdot(1/3)^4=12/81$，总概率为 $36/81=4/9$。有限经验似然阈值只能接受全部格非空的候选；由于这样的计数组只有三种且都有有限似然比，可选足够大有限阈值包含全部，最大真实覆盖概率恰为 $4/9$。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+格子概率为 $(1/4,1/4,1/2)$，因此
+
+$$
+ C^{-1}=\begin{pmatrix}8&-4\\-4&6\end{pmatrix},\qquad
+ C=\begin{pmatrix}3/16&1/8\\1/8&1/4\end{pmatrix}.
+$$
+
+相乘后 $(1,1)$ 元素 $8(3/16)-4(1/8)=1$，$(1,2)$ 元素 $8(1/8)-4(1/4)=0$，$(2,1)$ 元素 $-4(3/16)+6(1/8)=0$，$(2,2)$ 元素 $-4(1/8)+6(1/4)=1$。因此确实互逆。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+局部二次式是 $6u_1^2-4u_1u_2+6u_2^2$。对同向偏差 $(1,1)$，结果 $6-4+6=8$；对反向偏差 $(1,-1)$，结果 $6+4+6=16$。后者虽具有相同欧氏长度，但在联合概率约束下引起两倍的局部二次似然损失。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+累积计数均为二，依（38.3），两个候选都落在 $[X_{(2)},X_{(3)})$ 内，且严格满足 $\theta_1<\theta_2$。连续样本几乎必然使该间隔有正长度，所以存在满足秩反演条件的候选。可是两分位点之间没有观察（第二格为空），要求分配的质量 $\pi_2=p_2-p_1$ 仍严格正，因而经验权重约束不可行、$\ell_n=+\infty$，任何有限经验似然阈值都无法接受它。
+
+</div>

@@ -1358,3 +1358,855 @@ $$
 它关于 $f,g$ 对称，取 $f=g$ 时非正；零点没有额外 Dirichlet 能量或质量。
 
 </div>
+
+
+## 第三十章
+
+[返回本章](30_erlang_a_stationarity_and_tagged_abandonment.md)
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$\theta=\mu=1$ 给 $d_n=n$，故 $\pi$ 是 $\operatorname{Pois}(4)$。等待概率为 $\Pr(N\ge2)=1-5e^{-4}$。忙服务台数均值为 $2-2\pi_0-\pi_1=2-6e^{-4}$，由服务流守恒，
+$$
+ p_{\rm ab}=1-(2-6e^{-4})/4=\tfrac12+\tfrac32e^{-4}.
+$$
+$\theta=1$，所以所有到达者的平均等待时间也是 $\tfrac12+\tfrac32e^{-4}$。两种概率一个含所有等待者，另一个只含最终退出者，不应相等。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+此时 $s\mu=6$、$k=2$，成功概率为 $6/[6+(2+1)3]=2/5$，因此无条件平均等待为 $(1-2/5)/3=1/5$。已知得到服务时，三段条件时钟速率为 $15,12,9$，平均等待是 $1/15+1/12+1/9=47/180$。无条件平均包括在较早阶段放弃的人，所以它与完成全部三段所需的平均不一样。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+平稳权重每格为正，故 $0<\Pr(N\ge s)<1$（有状态 $s$ 也有状态零）。在 $s+k$ 时，标记顾客有严格介于零和一之间的放弃概率；在 $n<s$ 放弃概率为零。按 $\pi$ 取平均给 $0<p_{\rm ab}<\Pr(N\ge s)$。给定发生等待，所求概率为 $p_{\rm ab}/\Pr(N\ge s)$，或写成对截断平稳权重归一后、逐格放弃概率的平均。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+对 $0\le n\le s$，未归一权重恒为 $(\lambda/\mu)^n/n!$。其余满足 $w_{s+\ell}\le w_s(\lambda/\theta)^\ell/\ell!$，故总尾权重至多 $w_s(e^{\lambda/\theta}-1)\to0$。因此归一化后得到 Erlang B 的满员截断律，记其 $s$ 格质量为 $b_s$。等待概率 $\Pr(N\ge s)\to b_s$；放弃概率至少为 $\pi_s\theta/(s\mu+\theta)\to b_s$，又不超过等待概率，故也趋于 $b_s$。严格正耐心时顾客通常经历一点等待后离开，极限才与拒绝入内的阻塞比例相同。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+任意固定 $\ell$ 都有 $w_{s+\ell}\to w_s(\lambda/(s\mu))^\ell$，而 $\lambda/(s\mu)\ge1$，故这些极限权重的总和发散。给任意大常数 $A$，先选足够大的固定前缀使其极限总和超过 $A$，再令 $\theta$ 小可使真实总和也超过 $A$。于是归一分母趋无穷；任一固定 $K$ 的有限权重和有有限极限，所以 $\Pr(N\le K)\to0$。$\theta=0$ 时尾比率不小于一，所谓平稳归一式并无有限分母。
+
+</div>
+
+## 第三十一章
+
+[返回本章](31_erlang_a_qed_stationary_limit_and_abandonment_scale.md)
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$\theta=\mu$ 时 $d_n=\mu n$，$N_s\sim\operatorname{Pois}(s-\beta\sqrt s)$。中心化方差除以 $s$ 后趋于一；也可直接看固定 $t$ 下 $Z_s$ 的对数矩母函数：
+$$
+ (s-\beta\sqrt s)(e^{t/\sqrt s}-1)-t\sqrt s
+ \longrightarrow -\beta t+t^2/2.
+$$
+因此 $Z_s\Rightarrow N(-\beta,1)$。代入本章密度的 $\delta=1$，两侧都正比于 $e^{-\beta x-x^2/2}=e^{\beta^2/2}e^{-(x+\beta)^2/2}$，是同一个正态分布；延迟概率极限为 $\Pr(Z>0)=1-\Phi(\beta)$，其中 $\Phi$ 是标准正态分布函数。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+左积分为 $\sqrt{\pi/2}$，右积分换元 $y=2x$ 后为 $\sqrt{\pi/2}/2$。故 $C_0=(2/3)\sqrt{2/\pi}$，右侧概率为 $1/3$。又 $E Z^+=C_0\int_0^\infty x e^{-2x^2}\,dx=C_0/4$，所以放弃概率的缩放极限是 $\delta E Z^+=C_0$。名义负荷虽等于服务容量，右侧下降却比左侧快，因此延迟概率不等于一半。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+对数密度的导数在左侧为 $-\beta-x$，右侧为 $-\beta-\delta x$，在零连续，且处处严格递减。若 $\beta<0$，它在零为正、于正侧 $x=-\beta/\delta$ 过零，因此众数唯一且在队列一侧。若 $\beta=0$，众数为零；若 $\beta>0$，过零发生在负侧 $x=-\beta$，众数也就在那里。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+若 $\beta>0$，右半轴的未归一权重由 $e^{-\beta x}$ 控制，故右积分趋于 $1/\beta$，左半轴不变。极限密度左侧为 $e^{-\beta x-x^2/2}$、右侧为 $e^{-\beta x}$，共用归一常数 $\big[\int_{-\infty}^0 e^{-\beta x-x^2/2}dx+1/\beta\big]^{-1}$。若 $\beta\le0$，右半轴权重随 $\delta\downarrow0$ 单调趋于不可积的 $e^{-\beta x}$，故归一分母趋无穷。任一有界区间上权重积分有界，归一质量趋零，因此不紧。这是已经形成的极限密度族的陈述，不是两个极限次序可交换。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+在 $x>0$，有 $f_\beta'(x)=(-\beta-\delta x)f_\beta(x)$，所以从零到无穷积分、用 $f_\beta(\infty)=0$，得 $-C_\beta=-\beta\Pr(Z>0)-\delta E Z^+$。移项即所求。$\beta=0$ 时得到 $\delta E Z^+=C_0$，与练习 31.2 一致；若 $\beta<0$，右式为 $C_\beta+|\beta|\Pr(Z>0)>0$。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+平稳相位为 $(3/5,2/5)$，各相位的净流量为 $(-2,1)$，所以 $d=-4/5$。方程首行 $2(h_2-h_1)=-4/5+2=6/5$ 得 $h_2=3/5$；代第二行有 $3(h_1-h_2)=-9/5=d-1$。可用 $c=0$。从层 $6$ 到 $3$ 的均值界是 $(6-3+3/5)/(4/5)=9/2$，单位与原速率的时间单位相同。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+旧净平均差为 $17/5-13/5=4/5$。由空队账本得 $(4/5)/4=1/5\le \pi\{N=0\}\le(4/5)/3=4/15$。新服务率为常数，可直接把它从等式左侧提出：$(7/2)\pi\{N=0\}=7/2-13/5=9/10$，故新空队概率为 $9/35$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+新平均服务率为 $(3/5)3+(2/5)2=13/5$，与平均到达率相同。若平稳概率存在，对 $\min(n,K)$ 的有界生成元取平稳期望后令 $K\to\infty$，得 $3\pi_{0,1}+2\pi_{0,2}=0$，和不可约链的空态有正质量矛盾。不能将未证可积的 $N$ 直接代入「平稳时起末期望相减为零」：这可能是 $\infty-\infty$，并不是零。本解也没有据此断言临界链属于零常返还是暂留。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+令 $z=e^s>1$，则 $\kappa(s)=(z-1)(\lambda-\mu/z)$；在且仅在 $1<z<\mu/\lambda$ 时为负。稳态的质量为 $(1-\rho)\rho^n$，$\rho=\lambda/\mu$。其指数矩由几何级数给出，恰在 $s<\log(\mu/\lambda)$ 有限；端点每项大小不变，因而发散。一般相位定理只使用零点附近的符号，本例多算出了全部区间。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+因为 $\alpha(uG)=0$ 的解与 $\alpha G=0$ 相同，$\bar\lambda,\bar\mu$ 和 $\mu_{\min},\mu_{\max}$ 均不变；所以阈值与 (32.4) 的界不变。若旧解为 $h$，新解可选 $h/u$，原本令 $\min_i(h_i+c)=0$ 的校正现在也缩成 $(h_i+c)/u$。相位相关的击中时间上界因此改变。只由这些等式与界不能推出整个平稳队长分布不变：它们没有确定相位与队长的联合质量，而联合生成元中的相位切换块已经改变。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+因 $A=-(\lambda+\mu)$，二次式为 $(R-1)(\mu R-\lambda)=0$，根是 $1$ 与 $\rho=\lambda/\mu$。按最小非负解，或按可归一化 $\rho(R)<1$，取后者。边界式自动成为 $-\lambda+\rho\mu=0$，归一化给 $p_0=1-\rho$。于是尾概率是 $\rho^n$，平均队长为 $\rho/(1-\rho)=\lambda/(\mu-\lambda)$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+块矩阵和两步结果为
+$$
+A=\begin{pmatrix}-5&1\\1&-7\end{pmatrix},\qquad
+R_1=\frac1{34}\begin{pmatrix}7&1\\2&10\end{pmatrix},\qquad
+R_2=\frac1{13991}\begin{pmatrix}3366&646\\1360&5066\end{pmatrix}.
+$$
+确实 $-A-R_1D_\mu=\frac1{34}\begin{pmatrix}149&-38\\-40&198\end{pmatrix}$，行列式分子的值为 $149\cdot198-38\cdot40=27982$。对这块取逆并左乘 $D_\lambda$ 得 $R_2$。第二步的 $(1,1)$ 元比第一个大，因为 $3366\cdot34>7\cdot13991$。第一步在第一次到层 $2$ 时停止；第二步允许先上到 $2$、再回层 $1$ 并积累新的停留。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+$F\mathbf1=\mathbf1$，而 $F=HD_\mu=\mu H$，故 $H\mathbf1=\mathbf1/\mu$。到达率也为常数时，$R\mathbf1=(\lambda/\mu)\mathbf1$，同时最大行和也是 $\lambda/\mu$；本征值下界和范数上界相合，给出谱半径。当有多个相位且环境不可约时，可在同层从一相位走到另一相位并在那里停一段，再发生第一次向下穿越，因此 $H$、$R$ 的非对角条目都严格正，它们并不是对角矩阵。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+把环境链和常速率 $M/M/1$ 队长链用独立时钟构造，它们的联合生成元等于两个边际生成元之和，故独立地取 $\alpha$ 与几何稳态会给出联合稳态；由唯一性，这便是所求 $p_n$。也能直接代入：同相位的向上一层和向下一层的平稳流逐边相消，相位流由 $\alpha G=0$ 平衡。平稳确定时刻的两个坐标独立，不是在说环境不记得它的初相位；例如一场游程第一次跳就向下时，相位没有改变。下一题正给出实际游程中这种记忆未消失的定量例子。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+互换相位不改变游程律，所以 $R$ 与交换坐标的矩阵可交换，具有形式 $\begin{pmatrix}a&b\\b&a\end{pmatrix}$。对对称向量，$a+b=1/2$；对反对称向量，$G$ 的本征值为 $-2$，故 $A=G-3I$ 的本征值为 $-5$。设 $z=a-b$，(33.3) 给 $1-5z+2z^2=0$。谱半径小于 $1$ 排除较大的根，留下 $z=(5-\sqrt{17})/4$。因此 $a=1/4+z/2$、$b=1/4-z/2$。多走 $\ell$ 层时，$R^\ell$ 传递的对称质量按 $(1/2)^\ell$ 缩减，两相位的差额按 $z^\ell$ 缩减；其相对记忆按 $(2z)^\ell$ 衰减，而不是刚上一层就归零。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$\mathbb P(R>r)=(a-r)_+/a$ 对 $r\ge0$ 成立，所以 $R$ 在 $[0,a]$ 上均匀，均值为 $a/2$。平稳时点在任何一段确定长度休假内停留的位置是按时间均匀的，而不是总撞见刚启动的那一刻。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+$\nu(s)=\theta/(\theta+s)$、$\mathbb ES=1/\theta$，所以第二因子是 $\theta/(\theta+s)$。额外等待本身仍为速率 $\theta$ 的指数分布，均值是 $1/\theta$；这是指数休假的无记忆性在余寿上的表现。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+$\mathbb ES=1+\int_1^\infty x^{-3/2}\,dx=3$，故周期均值为 $3/(1-\rho)$，有限。但 $\mathbb ES^2=1+\int_1^\infty 2x\,x^{-3/2}\,dx=\infty$，独立余寿的平均也无穷。具体一次等待仍几乎处处有限，这和无穷均值不矛盾。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$\rho=0.8$，普通平均等待为 $0.4(2^2)/[2(1-0.8)]=4$，额外余寿均值是 $3/2$，故总平均等待 $5.5$。它止于这件工单开始服务，不含自己的工时二；包含自己服务后的平均逗留时间是 $7.5$。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+每周期确含一段休假 $S$，故时间占比 $\mathbb ES/[\mathbb ES/(1-\rho)]=1-\rho$，其余 $\rho$ 是连续处理工作阶段。休假期的正虚拟工作量包含到开工前剩余的休假，所以 $V>0$ 并非服务台正在加工某个工单的判据。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+$\rho=1/2$，普通平均等待 $W_0$ 的均值为 $0.5$。$a=e^{-1}$，$p=2/(2+2e^{-1})=1/(1+e^{-1})$。余寿均值为一，所以单次规则下总平均等待为 $0.5+1/(1+e^{-1})\approx1.2311$，反复规则下为 $1.5$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+$a=\theta/(\theta+\lambda)$，$\mathbb ES=1/\theta$，故 $p=\lambda(\theta+\lambda)/[\lambda(\theta+\lambda)+\theta^2]$。$R$ 与 $S$ 同为速率 $\theta$ 的指数，额外等待是概率 $p$ 的指数分量加概率 $1-p$ 的零点，均值为 $p/\theta$。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+普通平均等待趋零，$a\to1$、$p\to0$，单次平均等待也趋零，而反复平均等待趋于 $\mathbb ES^2/(2\mathbb ES)$。若仅放松休假二阶矩条件，仍有 $W_0\to0$ 依概率、$JR\to0$ 依概率（任意正阈值的越界概率至多 $p$），所以单次等待弱趋零，反复等待弱趋于 $R$。无需假设 $\mathbb E R<\infty$；均值结论则不能保留。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+每周期只有休假无到达时才出现真正空等，平均空等占用是 $a/\lambda$。除以平均周期 $(\mathbb ES+a/\lambda)/(1-\rho)$，得 $(1-\rho)(1-p)$。有到达的工单由 PASTA 以同样概率见到零虚拟等待。反复休假没有正长度的空等时间，触零便瞬间重置新休假，因此零点没有稳态质量。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+确定性休假的 $a=e^{-1}$，其额外项非零的概率为 $1/(1+e^{-1})$，平均额外等待为 $1/[2(1+e^{-1})]$。指数休假的 $a=1/2$，非零概率为 $2/3$，平均额外等待也是 $2/3$。因此指数休假使额外项为零的概率更高，却在非零时有更长的平均余寿，使总体额外平均等待反而更大。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+$\rho=(1/4)\cdot2=1/2$，整批工时 $J$ 是两个独立率一指数时长的和，故 $\mathbb EJ^2=6$。$\mathbb EV=(1/4)\cdot6/[2(1/2)]=3/2$。典型件等概率排第一或第二，批内平均等待 $1/2$，总平均等待二。它不等待的概率为 $(1-\rho)/2=1/4$。批内变换因子是 $(1+\beta(s))/2=(1+1/(1+s))/2$。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+$\Pr(B\ge k+1)=(1-p)^k$，$\mathbb EB=1/p$，因此 $\Pr(K=k)=p(1-p)^k$，$k\ge0$，是从零开始的几何分布。把 $z=\beta(s)$ 代入其生成函数，批内等待变换为 $p/[1-(1-p)\beta(s)]$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+$\rho=\gamma u$，每批的工作量恰为 $bu$，所以旧工作量均值是 $(\gamma/b)(bu)^2/[2(1-\gamma u)]=\gamma b u^2/[2(1-\gamma u)]$。典型件在 $b$ 个位置中均匀，其批内平均等待是 $u(b-1)/2$。二者相加为所求，它随 $b$ 增长，即使利用率始终相同。固定工作总速率不意味着固定到达时的工作量跳跃。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+因 $\Pr(V>0)=\lambda\mathbb EJ$，旧积压依概率消失。平均旧工作量 $\lambda\mathbb EJ^2/[2(1-\lambda\mathbb EJ)]$ 也趋零。于是典型件的平均等待趋于 $\mathbb ES_1\,\mathbb E[B(B-1)]/(2\mathbb EB)$，零等待概率趋于 $1/\mathbb EB$。若有正概率一批超过一件，则即使工位在多数批到来时是空的，仍有一部分物件要等同批前面的物件。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+$\mathbb EB=2$，典型件属于大小三的批的概率是 $(3/2)/2=3/4$。用尾概率公式得 $\Pr(K=0,1,2)$ 分别为 $1/2,1/4,1/4$，故平均批内等待是 $\mathbb EK=3/4$。先等概率挑批时，大小一的一半批没有等待，大小三时三个位置的前序均值是一；于是批内平均等待是 $1/2$，与典型件的平均并不同。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+长件先时，两个位置的前缀是零、三，完成时是三、四，分别给平均等待 $3/2$、平均逗留 $7/2$。短件先时，前缀零、一，完成时一、四，平均为 $1/2$ 与 $5/2$。随机排列是二者等权混合，平均分别是一与三。长件从第一位变到第二位，批内等待从零增为一，尽管典型件总体等待下降。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+$\beta(s)=(e^{-s}+e^{-3s})/2$。批内等待是零或 $S$，两种位置等概率，变换 $(1+\beta(s))/2$。批内逗留是 $S$ 或 $2S$，变换 $(\beta(s)+\beta(2s))/2$。错误的乘积是 $(\beta(s)+\beta(s)^2)/2$，漏掉 $(\beta(2s)-\beta(s)^2)/2=\operatorname{Var}(e^{-sS})/2$。若比较全逗留变换，漏项再乘 $V^*(s)$。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+第一小的时长 $\Delta_1$ 服从率 $3\mu$ 的指数；给定哪一项首先达到最小时刻及该时刻的值，无记忆性使另外两项的超额长度仍是独立率 $\mu$ 指数，所以第二、第一小之差 $\Delta_2$ 服从率 $2\mu$ 的指数，且独立于 $\Delta_1$。三个位置的批内等待是 $0,\Delta_1,2\Delta_1+\Delta_2$。变换为 $\{1+3\mu/(3\mu+s)+[3\mu/(3\mu+2s)] [2\mu/(2\mu+s)]\}/3$，平均等待为 $1/(2\mu)$。随机排序的平均先序数是一，故平均等待是 $1/\mu$。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+两个时长只有在取值不同才有绝对差二，而这发生的概率是 $1/2$，故 $\mathbb E|S_1-S_2|=1$。三对各贡献一半的均值改善，分摊到三件即 $1/2$。也可直接算：随机顺序的先序数均值一，即等待均值二；短工时顺序的每对贡献较短工时，其期望为 $1\cdot(3/4)+3\cdot(1/4)=3/2$，批内平均等待也为 $3/2$，相差 $1/2$。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+所有时长严格为正时，旧积压必须为零，且只有典型件所在的位置是第一位，才能不等。这个位置在典型件抽法下的概率为 $1/\mathbb EB$，与旧积压独立，因此零等待质量与次序无关。若两件时长是零与一，在旧积压为零时，先做零工时件会使两件都能在到达时开始；先做一工时件只使第一件立即开始。旧工作量在相同输入下不变，零等待概率却从 $(1-\rho)/2$ 变成 $1-\rho$。
+
+</div>
+
+
+## 第三十八章
+
+[返回本章](38_shortest_of_sampled_queues_fluid_limit.md)
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 由尾平方作相邻差，概率依序为 $1-.7^2=.51$、$.7^2-.3^2=.40$、$.3^2-.1^2=.08$ 和 $.1^2=.01$，和为一。$U_1^N$ 的漂移为 $.8(.51)-(.7-.3)=.008$；$U_2^N$ 的漂移为 $.8(.40)-(.3-.1)=.12$。虽然忙台比例短时间近乎不变，长度达到二的比例正在明显增加，两件事可以同时成立。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** 全空时 $F_1=\lambda$，故 $u_1(t)=\lambda t+o(t)$。由于 $0\le u_3\le u_2$，第二层有 $u_2'\le\lambda u_1^d$，积分先给 $u_2=O(t^{d+1})$。同时
+$$
+u_2'=\lambda u_1^d-\lambda u_2^d-u_2+u_3
+=\lambda^{d+1}t^d+o(t^d),
+$$
+因为后三项绝对值不超过 $(\lambda+2)u_2=O(t^{d+1})$。从零积分得到所求系数。这个推导保留了注意到的尺度差：第二层由多次同时发现非空台才开始累积。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 初始误差为零，定理 38.2 给最大误差至多 $e^{LT}\sup_{t\le T}\|M^N(t)\|_\infty$，$L=2\lambda d+2$。用式 (38.5) 与 Markov 不等式，所求事件概率至多
+$$
+\min\{1,4(\lambda+1)T e^{2LT}/(N\varepsilon^2)\}.
+$$
+指数系数在 $T$ 大时可能压过 $N$，所以这个证明控制固定时间窗的流体极限，不能据此把时间无穷和台数无穷调序。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 尾比例为 $u_k$，符合条件的台数 $m=Nu_k$ 是整数；无放回概率为 $(m)_d/(N)_d$，若 $m<d$ 则为零。可先生成有放回的 $d$ 个索引；若无重复，直接接受它作为无放回样本，否则重抽一个独立均匀无放回序列。无重复时的有放回索引条件于无重复正有无放回分布，因此此耦合具有正确边缘。它们的任意事件概率差不超过碰撞概率 $\binom d2/N$。对相邻两层的概率差，保守地加两次，漂移误差至多 $2\lambda\binom d2/N$；固定 $d$ 时趋零，服务项不变。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 每次到达令 $\bar Q_N$ 加 $1/N$，达到率 $N\lambda$；完成令它减 $1/N$，合强度为忙台数 $NU_1^N$。有限时间全部事件数由有限均值的 Poisson 时钟控制，故补偿鞅可取期望。于是
+$$
+\mathbb E\bar Q_N(t)-\mathbb E\bar Q_N(0)=\int_0^t(\lambda-\mathbb E U_1^N(s))\,ds.
+$$
+又有 $\bar Q_N=\sum_k U_k^N$，每台排 $q$ 项恰贡献 $q$ 个尾指示。式 (38.6) 是流体方程里的同一质量结构；仅由固定层的弱收敛不能反推总质量自动收敛，还需尾部一致可积一类控制。
+
+</div>
+
+## 第三十九章
+
+[返回本章](39_shortest_of_choices_stationary_double_exponential_tail.md)
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** $d=2$ 时四层分别为 $(3/4)^1,(3/4)^3,(3/4)^7,(3/4)^{15}$，约为 $.7500,.4219,.1335,.0134$。按式 (38.1) 和平稳极限，选中队长至少为二的概率趋于 $(u_2^*)^2=(3/4)^6$。这里 Poisson 到达见到的前一刻状态有平稳分布，或直接用平稳率 $N\lambda\,\mathbb E[(U_2^N)^2]$ 除以 $N\lambda$。$d=1$ 时相应概率只为 $u_2^*=(3/4)^2$。两种模型忙台比例相同，但敏感层的所见概率很不一样。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 引理 39.2 保证 $\bar Q_N$ 有有限期望，且平稳下各时刻的期望相等。上一章任务数账给任意 $t>0$ 有 $0=t(\lambda-\mathbb EU_1^N)$，故等式成立。平稳逐层方程用的是 $(U_k^N)^d$ 的期望，不是 $\mathbb E U_k^N$ 的 $d$ 次幂。精确望远镜化可得 $\mathbb EU_{k+1}^N=\lambda\mathbb E[(U_k^N)^d]$；至于能否把右边换成均值的幂，要用占用量集中而不是平稳性本身。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** 右移三层，超解前五层为 $1,1,1,3/4,(3/4)^3$。第三层上升项 $\lambda(1^2-1^2)=0$，下降项为 $1-3/4$，故漂移 $-1/4$；其他层由前几层取满以及平衡递推给零。初始尾逐层不超过超解，故任意时刻 $u_5(t)\le(3/4)^3=27/64$。此界虽然高于最终平衡的第五层，但精确体现了一个随时间不变的可和右尾控制。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** 取 $c=3(1-\lambda)/2$，由 $Aq\le c q^2+A^2/(4c)$，$A=3(1+\lambda)$，可取 $C'_\lambda=\lambda+A^2/(4c)$，于是 $C_\lambda=C'_\lambda/c$。根据定理 39.3 证明中的尾账，$\mathbb E_{\pi_N}\sum_{k>K}U_k^N\le C_\lambda/K$。用 Markov 不等式，概率至多 $\min(1,C_\lambda/(K\varepsilon))$，对所有 $N$ 同时成立。该粗界不是双指数的近似，但足以把有限截层的收敛提升为总尾质量的收敛。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 全部 $d$ 次都抽中 $i$ 的标记概率为 $N^{-d}$，所以对应到达经过独立 Poisson 稀释后的速率为 $\alpha=\lambda N^{1-d}\in(0,1)$。另构造一台只接这个流的辅助队列，初值取零，并和第 $i$ 台共享同一个完成时钟，以便逐路径比较。原台还接其他到达，且一次完成把正队长减一、不会颠倒大小，因此逐路径原台队长不小于这个辅助队长。将原系统置于平稳并让时间增加，辅助的单台 $M/M/1$ 收敛到尾为 $\alpha^k$ 的几何分布，从而得下界。固定 $N$ 时这是随 $k$ 单指数的正下界，不能被一条对任意深尾都双指数下降的上界所覆盖；大系统平衡公式先让 $N$ 对固定 $k$ 增长，顺序不同。
+
+</div>
+
+
+## 第四十章
+
+[返回本章](40_finite_buffer_eigenvalues_and_relaxation.md)
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+设满队概率为 $u(t)$。由前向方程，$u'=\lambda(1-u)-\mu u$，$u(0)=0$，故
+$$
+ u(t)=\frac{\lambda}{\lambda+\mu}(1-e^{-(\lambda+\mu)t}).
+$$
+两态总变差只是满队概率与平稳满队概率的差之绝对值，等于 $\lambda e^{-(\lambda+\mu)t}/(\lambda+\mu)$。定理 40.2 在 $m=2$ 时唯一非零衰减率为 $\lambda+\mu-2\sqrt{\lambda\mu}\cos(\pi/2)=\lambda+\mu$，正和方程一致。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+$\pi=(1,2,4)/7$，$\gamma_1=3-\sqrt2,\ \gamma_2=3+\sqrt2$。两条单位边模态在第零条边上的平方都为 $1/2$，人数模态在状态零的值为 $\sqrt\lambda\,u_j(0)/\sqrt{\gamma_j}$，故 $v_j(0)^2=1/\gamma_j$。于是
+$$
+ P_t(0,0)=\frac17+\frac{e^{-(3-\sqrt2)t}}{3-\sqrt2}
+                   +\frac{e^{-(3+\sqrt2)t}}{3+\sqrt2}.
+$$
+因 $\gamma_1+\gamma_2=6$、$\gamma_1\gamma_2=7$，两系数和为 $6/7$，故 $t=0$ 得一；长时两项均消失只余 $1/7$。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+设 $i=(m-1)/2$，则 $(i+1/2)\theta_j=j\pi/2$。第一模态和所有奇数模态在 $i$ 上为零，第二模态值为 $-\sqrt2$（$m\ge3$ 时它存在）。式（40.3）的等式给 $\chi^2(P_t(i,\cdot),\pi)=2 e^{-2\gamma_2t}+o(e^{-2\gamma_2t})$。这是 $\chi^2$ 值本身不是其平方根；衰减指数中因此有第二模态率的两倍。若只有一个非零偶数模态，首项已经是整个式子。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+令 $A=\{i:i\ge K/2\}$。从空出发，进入 $A$ 至少要累积 $K/2$ 次尝试到达；删除服务和阻塞只会增加最终人数。时刻 $t_K$ 的尝试数均值、方差都是 $K/4$，故 $P_{t_K}(0,A)\le4/K$ 由 Chebyshev 得到。另一方面 $\rho>1$，$\pi(A^c)\le (K+1)\rho^{-K/2}$，因为分母至少含 $\rho^K$，而 $A^c$ 里的所有幂不超过 $\rho^{K/2}$。所以 $\pi(A)\to1$，由一个集合的质量差即得总变差趋一。这没有违背谱隙：固定 $\rho>1$ 时空队平稳概率指数小，式（40.3）的起始常数也随容量指数增大，不能只看固定的指数率。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+最坏起点下（40.4）为 $\frac12 e^{-\gamma_1t}$，故混合至少需 $\log2/\gamma_1$；由 $\sin x\le x$，下界至少为 $m^2\log2/(a\pi^2)$。上界取 $c=1/2$，在 $t=m^2/(2a)$ 时，式（40.5）后的总变差界不超过 $\frac12(2/(e^4-1))^{1/2}<1/4$，用的是 $j^2\ge j$ 的几何和。于是
+$$
+ \frac{\log2}{\pi^2}\frac{m^2}{a}\le t_{\rm mix}\le\frac12\frac{m^2}{a}.
+$$
+这里的两个常数不是最优的，但对所有容量统一，不会多出 $\log m$。
+
+</div>
+
+## 第四十一章
+
+[返回本章](41_near_critical_finite_buffer_reflected_heat_kernel.md)
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+把 $x=1/2$ 代入例题 41.3，$\cos(j\pi/2)$ 对所有奇数为零，首先有 $j=2$ 的系数 $-1$。因此当 $s\to\infty$，
+$$
+ q_s(1/2,y)=1-2 e^{-4\pi^2s}\cos(2\pi y)+O(e^{-16\pi^2s})
+$$
+对所有 $y\in[0,1]$ 一致。余项从 $j=4$ 起，用 $|\cos|\le1$ 和指数尾和即可证明。衰减不是最坏起点的 $e^{-\pi^2s}$，因为中点使第一个模态恰好消失。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+当 $\beta\ne0$ 时，$p(0)=\beta/(e^\beta-1)$，$p(1)=\beta e^\beta/(e^\beta-1)$，两者在正负 $\beta$ 下都为正，差为 $\beta$。由流量平衡得到 $\lambda_m/\mu-1=(\lambda_m/\mu)B_m-I_m$。两边乘 $m$ 后，左边 $m(e^{\beta/m}-1)\to\beta$，右边由（41.8）的两个分别收敛量给 $p(1)-p(0)$。左边只用到有限队的到离守恒，提供独立的差值核对。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+写 $c=j\pi$，暂略去 $f_j$ 的常系数。$f_j=c\cos(cx)+b\sin(cx)$、$f'_j=-c^2\sin(cx)+bc\cos(cx)$，所以 $f'_j-bf_j=-(c^2+b^2)\sin(cx)$，在零、一同时为零。因 $h_j$ 是常数乘 $e^{-bx}f_j$，其导数端点也为零。再以 $\beta=2b$ 算 $\mathcal L(e^{-bx}f_j)=e^{-bx}(f''_j-b^2 f_j)=-a_j e^{-bx}f_j$。$f_j$ 本身一般满足 Robin 边界 $f'_j=b f_j$ 而不是零导数，缺少平稳权重的变换会换错算子。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+对任意格点 $y=x_k,z=x_\ell$，两时刻联合质量为 $P^{(m)}_{t_m(s_1)}(i_m,k) P^{(m)}_{t_m(s_2-s_1)}(k,\ell)$。把每项乘 $m$ 再用（41.4），得到在所有格点上两项乘积一致趋向 $q_{s_1}(x,y)q_{s_2-s_1}(y,z)$。用二维 Riemann 和对连续测试函数积分即得联合极限密度。两时刻甚至所有有限维分布都不能代替路径紧性；原过程还是跳路径，若想证明极限连续，还要控制小时间内的振幅或在适当路径空间处理插值。热核一致极限只覆盖时间离零固定正距离的情形。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+写 $b_m=(m/2)\log(\lambda_m/\mu)$。由初等对数展开，$b_m\to\beta/2=b$，且序列有界。在（41.5）和（41.6）置 $\delta_m=e^{b_m/m}$，仍有 $\delta_m\to1$、$m(\delta_m-1)\to b$，且所有大 $m$ 的 $\delta_m$ 有统一正下界。故逐模态极限、高频控制与指数尾和完全保留；平稳几何权的高度则变成与 $e^{2b_m x_i}$ 成比例的 Riemann 和，仍一致趋向 $p(x_i)$。因此核和两端高度都收敛到同一物件。两模型的有限谱率与阻塞概率可不同，论证只说明这种差异在所选尺度上消失。
+
+</div>
+
+
+## 第四十二章
+
+[返回本章](42_queue_occupation_poisson_equation_and_exact_variance.md)
+
+<div data-mb-solution="ch42-ex01-answer" data-mb-for="ch42-ex01">
+
+$\pi_0=\mu/(\lambda+\mu)$、$\pi_1=\lambda/(\lambda+\mu)$，边的 $c_0=\lambda\mu/(\lambda+\mu)$。满员中心读数在零状态为 $-\pi_1$，故 $F_0=-\pi_0\pi_1$。由（42.3）得 $2(\pi_0\pi_1)^2/c_0=2\lambda\mu/(\lambda+\mu)^3$。也可用两状态链只有一条中心方向，故满员中心读数的协方差是 $\pi_0\pi_1e^{-(\lambda+\mu)t}$；两倍时间积分给同一答案。
+
+</div>
+
+<div data-mb-solution="ch42-ex02-answer" data-mb-for="ch42-ex02">
+
+取 $N=K+1$。从 $F_i=-(i+1)/N^2$、$c_i=\mu/N$ 得 $h(i+1)-h(i)=(i+1)/(\mu N)$，累加得到 $h(i)=i(i+1)/(2\mu N)$。所以 $h(K)=(N-1)/(2\mu)$，而 $\sum_{i=0}^{N-1}h(i)=(N^2-1)/(6\mu)$。直接计算，两倍内积 $2h(K)/N-2\sum_i h(i)/N^2$ 等于 $(N-1)(2N-1)/(3\mu N^2)$，正好和例题一致。把 $h$ 整体加常数也不会改变这项，因为 $f$ 已中心化。
+
+</div>
+
+<div data-mb-solution="ch42-ex03-answer" data-mb-for="ch42-ex03">
+
+以 $\pi_i=1/N$ 累加 $g_i=i-(N-1)/2$，得到 $F_i=(i+1)(i+1-N)/(2N)$。将公式改写成 $(2\mu N)^{-1}[N^2\sum j^2-2N\sum j^3+\sum j^4]$，三个和均从 $1$ 到 $N-1$。代入 $N(N-1)(2N-1)/6$、$N^2(N-1)^2/4$ 和 $(N-1)N(2N-1)(3N^2-3N-1)/30$，得 $(N^4-1)/(60\mu)$。若观察的是 $i/N$，相当于 $g/N$，故方差再除以 $N^2$，其领头项为 $N^2/(60\mu)$。人数比例虽始终在单位区间，时间上的惯性仍随容量平方增长。
+
+</div>
+
+<div data-mb-solution="ch42-ex04-answer" data-mb-for="ch42-ex04">
+
+写 $P_i=\sum_{j=0}^i\pi_j$。对每条边 $i<K$，空队前缀为 $\pi_0(1-P_i)$，满队前缀为 $-\pi_K P_i$。不可约、容量至少一时 $P_i\in(0,1)$，所以每一项 $2F_i(f)F_i(g)/c_i$ 都严格负，长期协方差因此严格负。只加两份边际方差会漏掉两个交叉项，对两者之和高估长期方差，对两者之差则低估。
+
+</div>
+
+<div data-mb-solution="ch42-ex05-answer" data-mb-for="ch42-ex05">
+
+$C_f(t)=\|f\|_\pi^2 e^{-\gamma t}$。积分并化简，
+$$
+ T\operatorname{Var}(A_T(f)/T)
+  =2\|f\|_\pi^2
+   \left[\frac1\gamma-\frac{1-e^{-\gamma T}}{T\gamma^2}\right].
+$$
+长期极限为 $2\|f\|_\pi^2/\gamma$；有限记录比它少 $2\|f\|_\pi^2(1-e^{-\gamma T})/(T\gamma^2)$。若最慢衰减率很小，记录时间只有其倒数的量级就不能把这个差立刻忽略。
+
+</div>
+
+## 第四十三章
+
+[返回本章](43_diffusive_occupation_variance_and_boundary_regulators.md)
+
+<div data-mb-solution="ch43-ex01-answer" data-mb-for="ch43-ex01">
+
+无漂移时 $p=1$，$P(x)=x$，两个前缀为 $1-x$ 和 $-x$。两份自方差分别是 $2\int_0^1(1-x)^2dx=2/3$ 和 $2\int_0^1x^2dx=2/3$，互协方差 $-2\int_0^1x(1-x)dx=-1/3$。合成和时用两份自方差加两倍协方差，得到 $2/3$；合成差时减两倍协方差，得到 $2$。这也与前缀和 $1-2x$、前缀差 $1$ 的直接积分相同。
+
+</div>
+
+<div data-mb-solution="ch43-ex02-answer" data-mb-for="ch43-ex02">
+
+普通比例的平稳平均是 $1/2$，前缀为 $F(x)=-x(1-x)/2$。因此自方差 $2\int_0^1F^2=\tfrac12\int_0^1x^2(1-x)^2dx=1/60$。它和左推力的协方差为 $2\int_0^1F(1-x)dx=-\int_0^1x(1-x)^2dx=-1/12$；与右推力的协方差是 $2\int_0^1F(-x)dx=\int_0^1x^2(1-x)dx=1/12$。一负一正的符号来自同一份前缀积分，三个读数不能分别当成独立平均量。
+
+</div>
+
+<div data-mb-solution="ch43-ex03-answer" data-mb-for="ch43-ex03">
+
+差的前缀为 $p(0)(1-P(x))+p(1)P(x)$。因 $p(1)-p(0)=\beta$ 且 $p(x)-p(0)=\beta P(x)$，它恰等于 $p(x)$，故自方差 $2\int_0^1p=2$。另一方面，中心推力差由反射方程写成
+$$
+ K^0_T-K^1_T-[p(0)-p(1)]T=X_T-X_0-\sqrt2W_T .
+$$
+有界的状态差不贡献长期方差，且与 $W_T$ 的协方差除以 $T$ 趋零。因此只剩 $2\operatorname{Var}(W_T)/T=2$。
+
+</div>
+
+<div data-mb-solution="ch43-ex04-answer" data-mb-for="ch43-ex04">
+
+左、右前缀在内点分别是正的 $p(0)[1-P(x)]$ 与负的 $-p(1)P(x)$。因此互协方差为
+$$
+ -2p(0)p(1)\int_0^1\frac{P(x)[1-P(x)]}{p(x)}\,dx<0 .
+$$
+$p$ 在整个区间严格正，内点有 $0<P(x)<1$，所以积分是严格正的，前面的负号不能被漂移翻转。
+
+</div>
+
+<div data-mb-solution="ch43-ex05-answer" data-mb-for="ch43-ex05">
+
+若把扩散时钟记作 $s=\mu t/m^2$，在同样读数尺度下，高速走过更长的物理时间使物理长期方差等于扩散时钟长期方差的 $m^2/\mu$ 倍。普通比例不另缩放，因此物理长期方差为 $m^2/(60\mu)\,[1+o(1)]$。满队指示在定理里先乘了 $m$，恢复原读数还需除以 $m^2$，故物理长期方差趋于 $2/(3\mu)$。这与第四十二章用逐边和直接算出的等速有限队列极限一致；比较的仍是占用时间，不是拒绝顾客的计数。
+
+</div>
+
+
+## 第四十四章
+
+<div data-mb-solution="ch44-ex01-answer" data-mb-for="ch44-ex01">
+
+因为服务时间恒为二，时刻 $t$ 的活跃任务来自 $[\max(0,t-2),t]$ 的到达（端点不影响强度），所以 $m(t)=3\min(t,2)$。三个时刻的均值依次为三、六、六。$t=1,u=3$ 之间没有正长度的共同到达区间，因为早在一之前到达的任务到三时已结束，故 $b(1,3)=0$，占用协方差为零。
+
+</div>
+
+<div data-mb-solution="ch44-ex02-answer" data-mb-for="ch44-ex02">
+
+将强度和服务尾函数代入（44.1），得到
+$$
+ m(t)=4\int_0^t e^{-s}e^{-2(t-s)}\,ds
+ =4e^{-2t}(e^t-1)=4(e^{-t}-e^{-2t}).
+$$
+它从零增长，在 $t=\log2$ 附近达到最大值，然后因输入指数减弱而下降。与 $4e^{-t}/2$ 不同，不能直接把时变强度乘平均服务时长。
+
+</div>
+
+<div data-mb-solution="ch44-ex03-answer" data-mb-for="ch44-ex03">
+
+指数服务给共同占用均值 $b(1,2)=m(1)e^{-2}=4(e^{-3}-e^{-4})$。因此依（44.3），条件 $N(2)$ 等于两个独立计数之和：
+$$
+ \operatorname{Bin}(5,e^{-2})+
+ \operatorname{Pois}(m(2)-b(1,2))
+ =\operatorname{Bin}(5,e^{-2})+\operatorname{Pois}(4(e^{-2}-e^{-3})).
+$$
+前一项代表旧任务在两之间仍未完成，后一项代表之后到达且此刻仍占用的任务。
+
+</div>
+
+<div data-mb-solution="ch44-ex04-answer" data-mb-for="ch44-ex04">
+
+离开窗口 $[3,5]$ 的客户恰是从 $[1,3]$ 到达的客户。与输入窗口 $[0,3]$ 的交集长度为二，故由（44.5）协方差为 $3\cdot2=6$。两个计数边缘都是 Poisson，但共享了同一批任务，不相互独立。
+
+</div>
+
+<div data-mb-solution="ch44-ex05-answer" data-mb-for="ch44-ex05">
+
+由（44.6），平均值为 $6/2=3$，振幅为 $6(1/2)/\sqrt{2^2+2^2}=3/(2\sqrt2)$，相位滞后为 $\arctan(1)=\pi/4$。相对于平均值的振幅为 $1/(2\sqrt2)$，因此均值曲线是 $3+[3/(2\sqrt2)]\cos(2t-\pi/4)$。在时间单位上，$\pi/4$ 的相位滞后对应 $\pi/8$ 的高峰延时。
+
+</div>
+
+## 第四十五章
+
+<div data-mb-solution="ch45-ex01-answer" data-mb-for="ch45-ex01">
+
+给定 $L$ 后，平稳占用参数 $M=L/2$，所以 $\mathbb EN=\mathbb EM=3/2$。又 $\operatorname{Var}M=2/4=1/2$，由（45.1）得 $\operatorname{Var}N=3/2+1/2=2$。平均值相同的普通 Poisson 占用方差只有 $3/2$，额外的 $1/2$ 来自随机的长期强度。
+
+</div>
+
+<div data-mb-solution="ch45-ex02-answer" data-mb-for="ch45-ex02">
+
+$\pi_1=1/4,\pi_0=3/4,\gamma=4,\Delta=4$。于是 $\overline\lambda=2+4(1/4)=3$，$v_\Lambda=16(1/4)(3/4)=3$。由（45.3），$\mathbb EM=3/2$、$\operatorname{Var}M=3/[2(2+4)]=1/4$，故占用方差为 $3/2+1/4=7/4$。
+
+</div>
+
+<div data-mb-solution="ch45-ex03-answer" data-mb-for="ch45-ex03">
+
+$H\sim\operatorname{Beta}(1/2,3/2)$，由（45.6）得到均值 $m_1=(1/2)/2=1/4$，二阶矩 $m_2=m_1(1/2+1)/(2+1)=1/8$，故方差为 $1/8-1/16=1/16$。这里 $M=(2+4H)/2=1+2H$，所以 $\operatorname{Var}M=4(1/16)=1/4$，与上一题一致。
+
+</div>
+
+<div data-mb-solution="ch45-ex04-answer" data-mb-for="ch45-ex04">
+
+$M=cH$，Poisson 条件下降阶乘矩分别为 $M,M^2$。取期望及用（45.6），得
+$$
+ \mathbb EN=c\frac a{a+b},\qquad
+ \mathbb E[N(N-1)]=c^2\frac{a(a+\beta)}{(a+b)(a+b+\beta)}.
+$$
+后一项比第一项的平方多出 $c^2\operatorname{Var}H$；因 $a,b,\beta$ 严格正且 $c>0$，这个差严格正，而普通 Poisson 变量的二阶下降阶乘矩恒等于均值的平方。
+
+</div>
+
+<div data-mb-solution="ch45-ex05-answer" data-mb-for="ch45-ex05">
+
+慢环境令 $a+b=c\downarrow0$、平稳比例保持不变，由（45.3）与（45.1）得到占用方差极限
+$$
+ \overline\lambda/\beta+v_\Lambda/\beta^2.
+$$
+快环境令 $c\to\infty$ 时，附加项 $v_\Lambda/[\beta(\beta+c)]$ 趋零，极限只有 $\overline\lambda/\beta$。在两个强度不同且平稳比例均严格正时 $v_\Lambda>0$，故慢环境的方差严格更大；若强度恒定则两者相同。
+
+</div>
+
+
+## 第四十六章
+
+<div data-mb-solution="ch46-ex01-answer" data-mb-for="ch46-ex01">
+
+可行状态为 $(0,0),(1,0),(2,0),(0,1)$，乘积权重依次 $1,1,1/2,2$，故 $Z=9/2$。第一类可接受状态为 $(0,0),(1,0)$，接受率 $2/(9/2)=4/9$，阻塞率 $5/9$。第二类只有零状态可接受，接受率 $2/9$，阻塞率 $7/9$。两类由不同需求竞争同一容量。
+
+</div>
+
+<div data-mb-solution="ch46-ex02-answer" data-mb-for="ch46-ex02">
+
+$Z=(1+1)^2+1=5$。$q_1=q_2=2/5$、$q_3=1/5$。由 $\mathbb En_j=\rho_jq_j$，平均人数分别为 $2/5,2/5,1/5$。第一资源占用 $n_1+n_3$、第二资源占用 $n_2+n_3$，所以两者期望各为 $3/5$。
+
+</div>
+
+<div data-mb-solution="ch46-ex03-answer" data-mb-for="ch46-ex03">
+
+若某资源 $a_{\ell j}>C_\ell$，那么只要 $n_j\ge1$，第 $\ell$ 项资源需求至少 $a_{\ell j}$，不满足可行条件。故每个可行状态都满足 $n_j=0$，第 $j$ 类的任何到达均不能接纳，阻塞概率一。所有可行状态权重中 $\rho_j^{n_j}/n_j!=1$，$Z(C)$ 不依赖 $\rho_j$，因此 $\partial\log Z/\partial\theta_j=0$，亦与平均占用为零一致。
+
+</div>
+
+<div data-mb-solution="ch46-ex04-answer" data-mb-for="ch46-ex04">
+
+对函数 $f(n)=n_j$，链的生成元给
+$$
+ (\mathcal L f)(n)=\lambda_j I_j(n)-\mu_j n_j .
+$$
+平稳下有 $\mathbb E_\pi \mathcal L f=0$（有限状态交换求和或由平稳期望对时间的导数给出），所以 $\lambda_j\mathbb E I_j=\mu_j\mathbb En_j$。由 Poisson 到达观察 $\mathbb E I_j=q_j$，除以 $\mu_j$ 即 $\mathbb En_j=\rho_jq_j$。这一流量守恒证明不需要重新计算配分函数和。
+
+</div>
+
+<div data-mb-solution="ch46-ex05-answer" data-mb-for="ch46-ex05">
+
+三类负载一时五个可行状态权重均一；第一、二类同时在服仅有状态 $(1,1,0)$，所以 $\mathbb En_1n_2=1/5$，$\mathbb En_1=\mathbb En_2=2/5$，协方差 $1/5-4/25=1/25$。对 $Z=(1+\rho_1)(1+\rho_2)+\rho_3$，在此点 $\partial_{\theta_1}Z=\partial_{\theta_2}Z=2$，混合二阶导数为 $\rho_1\rho_2=1$，故 $\partial_{\theta_1}\partial_{\theta_2}\log Z=1/5-2\cdot2/25=1/25$，吻合（46.3）。
+
+</div>
+
+## 第四十七章
+
+<div data-mb-solution="ch47-ex01-answer" data-mb-for="ch47-ex01">
+
+递推给 $g(0)=1$、$g(1)=2$。$2g(2)=2g(1)+2g(0)=6$，所以 $g(2)=3$；$3g(3)=2g(2)+2g(1)=10$，所以 $g(3)=10/3$。总和 $Z(3)=1+2+3+10/3=28/3$。第一类阻塞只占最后一格，$B_1=(10/3)/(28/3)=5/14$；第二类占边界两格，$B_2=(3+10/3)/(28/3)=19/28$。
+
+</div>
+
+<div data-mb-solution="ch47-ex02-answer" data-mb-for="ch47-ex02">
+
+若 $b_j=1$，递推化为 $u g(u)=(\sum_j\rho_j)g(u-1)$，从 $g(0)=1$ 得 $g(u)=\rho^u/u!$，其中 $\rho=\sum_j\rho_j$。每类阻塞都恰在总占用为 $C$ 时发生，所以 $B_j=(\rho^C/C!)/\sum_{u=0}^C\rho^u/u!$，正是单位需求的 Erlang 损失概率。
+
+</div>
+
+<div data-mb-solution="ch47-ex03-answer" data-mb-for="ch47-ex03">
+
+$m=2+4(1/2)=4$，$v=2^2+4^2(1/2)=12$。需求最大公因数为二，改每两个旧单位作为一个新单位得到需求 $1,2$、$m'=2,v'=3,\beta'=\beta/2$。新容量是旧容量的除二下取整，仍给相同可行状态和阻塞事件。因为 $b'_j/\sqrt{v'}=b_j/\sqrt v$ 且 $\beta'/\sqrt{v'}=\beta/\sqrt v$，新网络的（47.5）正等于原单位公式，不会多出一个格点因子。
+
+</div>
+
+<div data-mb-solution="ch47-ex04-answer" data-mb-for="ch47-ex04">
+
+此处 $v=5,\beta=\sqrt5$，所以 $\beta/\sqrt v=1$。两个 $\sqrt h B_j$ 的极限依次为 $\varphi(1)/[\sqrt5\,\Phi(1)]$、$2\varphi(1)/[\sqrt5\,\Phi(1)]$。相对 $\beta=0$ 的共同变化因子为 $(\varphi(1)/\Phi(1))/(\varphi(0)/\Phi(0))=e^{-1/2}/[2\Phi(1)]<1$，表示增加容量备用有效降低首阶阻塞率。
+
+</div>
+
+<div data-mb-solution="ch47-ex05-answer" data-mb-for="ch47-ex05">
+
+记实际占用 $U_h$，由（47.3）它服从 $L_h\mid L_h\le C_h$。对任意 $x<\beta$，充分大 $h$ 时 $(U_h-hm)/\sqrt h\le x$ 的条件分子对应 $L_h\le hm+x\sqrt h$，中心极限定理给极限 $\Phi(x/\sqrt v)/\Phi(\beta/\sqrt v)$；若 $x>\beta$，极限为一。$x=\beta$ 处也连续，故得到截断正态弱极限。它只约束固定宽度的缩放区间概率；（47.3）的阻塞带在缩放后宽度为 $b_j/\sqrt h$ 趋零，且还要乘 $\sqrt h$ 提取首阶概率。弱收敛不保证这类缩小窗口的速率，需要引理 47.4 的局部概率极限。
+
+</div>
+
+
+## 第四十八章
+
+<div data-mb-solution="ch48-ex01-answer" data-mb-for="ch48-ex01">
+
+由（48.1），第一步工作量为 $(0+3-2)^+=1$，第二步为 $(1+1-2)^+=0$，第三步为 $(0+4-2)^+=2$。所以三步之后依次是 $1,0,2$。第二步到达时队列原有工作与新服务恰好在下一次到达前完成。
+
+</div>
+
+<div data-mb-solution="ch48-ex02-answer" data-mb-for="ch48-ex02">
+
+$\bar q=(1/4+3/4)/2=1/2$，且 $\operatorname{Var}(q)=(1/4)^2=1/16$，由（48.3）它就是两个阈值指示变量的协方差。最大时间的尾概率是
+
+$$
+ 1-\tfrac12[(3/4)^2+(1/4)^2]=1-5/16=11/16 .
+$$
+
+两个指示变量虽然条件独立，但边缘上一起超时的概率受到共同历史影响。
+
+</div>
+
+<div data-mb-solution="ch48-ex03-answer" data-mb-for="ch48-ex03">
+
+由（48.4），真实尾概率为 $1-\tfrac12[(3/4)^3+(1/4)^3]=1-7/32=25/32$。如果三条支路各自独立且具有同边缘尾概率 $1/2$，尾概率为 $1-(1/2)^3=7/8=28/32$。可见独立近似较大，差为 $3/32$。
+
+</div>
+
+<div data-mb-solution="ch48-ex04-answer" data-mb-for="ch48-ex04">
+
+对两条支路，共同历史下的真实尾概率 $\mathbb E[2q-q^2]=2\bar q-\mathbb E q^2$。独立同边缘近似为 $2\bar q-\bar q^2$。后者减去前者得 $\mathbb E q^2-\bar q^2=\operatorname{Var}(q)$，恰为非负差额；条件尾概率不随历史变化时差为零。
+
+</div>
+
+<div data-mb-solution="ch48-ex05-answer" data-mb-for="ch48-ex05">
+
+到达间隔确定意味着（48.2）中的过去间隔向量全为常数。每个 $W_j$ 只依赖各自独立的服务序列，再加入独立的新服务时间 $B_{0,j}$ 后，整个支路完成时间仍相互独立。于是给定共同历史的 $q_t$ 就是确定的边缘尾概率 $\bar q_t$，由（48.4）真实尾为 $1-(1-\bar q_t)^d$，正好达到（48.5）的右侧上界。
+
+</div>
+
+## 第四十九章
+
+<div data-mb-solution="ch49-ex01-answer" data-mb-for="ch49-ex01">
+
+（49.1）给 $\psi_1(\theta)=-\theta-\log(1-\theta/2)$，调整指数方程为 $-\log(1-\theta/2)=\theta$。在 $\theta=1$ 处 $\psi_1(1)=-1+\log2<0$，而 $\theta\uparrow2$ 时趋正无穷。由命题 49.1 唯一正根存在且严格位于一与二之间。
+
+</div>
+
+<div data-mb-solution="ch49-ex02-answer" data-mb-for="ch49-ex02">
+
+倾斜服务密度为 $\mu e^{-\theta_c c}e^{-(\mu-\theta_c)b}$（$b\ge0$）。正根满足 $e^{-\theta_c c}=1-\theta_c/\mu$，故此密度恰为 $(\mu-\theta_c)e^{-(\mu-\theta_c)b}$，即速率 $\mu-\theta_c$ 的指数律。增量均值 $1/(\mu-\theta_c)-c=\psi_c'(\theta_c)>0$；严格正性来自严格凸的 $\psi_c$ 在正根处已经越过其唯一最低点。
+
+</div>
+
+<div data-mb-solution="ch49-ex03-answer" data-mb-for="ch49-ex03">
+
+每连续两个间隔的和为四，所以任意前 $m$ 项间隔和与 $2m$ 的差为零或正负一（取决于起始相位），绝对值不超过一。因此对所有 $m\ge0$，$(2-\varepsilon)m-1\le \sum A_{-i}\le(2+\varepsilon)m+1$，满足所述夹逼。只要取 $0<\varepsilon<1$ 就可使用定理 49.3 证明中的固定间隔比较；令 $\varepsilon\downarrow0$，条件指数是 $-\log(1-\theta)=2\theta$ 的唯一正根。
+
+</div>
+
+<div data-mb-solution="ch49-ex04-answer" data-mb-for="ch49-ex04">
+
+给定历史后独立，故对 $x\ge0$，$\mathbb P(W^{(d)}\le x)=(1-e^{-2x})^d$；对 $x<0$ 为零。代入 $x=(\log d+y)/2$（固定 $y$，充分大 $d$ 时非负），得到 $(1-e^{-y}/d)^d\to\exp(-e^{-y})$，即 Gumbel 分布函数。这里条件尾部恰是完整指数形式，因而可推出比分布尾指数本身更强的中心化极限。
+
+</div>
+
+<div data-mb-solution="ch49-ex05-answer" data-mb-for="ch49-ex05">
+
+两系统单支路的 M/M/1 边缘尾指数均为 $\mu-\lambda=2$。共享到达平均间隔 $a=1$，固定间隔函数 $\psi_1(\theta)=-\theta-\log(1-\theta/3)$，在 $\theta=2$ 时等于 $-2+\log3<0$。由唯一正根性质，它的 $\theta_a$ 必严格大于二，且小于三。因此共享到达最大工作量的对数尺度 $1/\theta_a<1/2$，独立到达模型则为 $1/2$。
+
+</div>
+
+
+## 第五十章
+
+<div data-mb-solution="ch50-ex01-answer" data-mb-for="ch50-ex01">
+
+由推论 50.5，平均队长 $\mathbb EN=\lambda\mathbb ET=2\cdot3=6$，方差 $2\cdot3+2^2\cdot4=22$。同时 $\mathbb ET^2=\operatorname{Var}(T)+(\mathbb ET)^2=4+9=13$，故二阶阶乘矩 $\mathbb E[N(N-1)]=2^2\cdot13=52$。核对 $\operatorname{Var}(N)=52+6-6^2=22$。
+
+</div>
+
+<div data-mb-solution="ch50-ex02-answer" data-mb-for="ch50-ex02">
+
+逗留时间变换为 $\widetilde T(s)=3/(3+s)$。由（50.3），
+
+$$
+ G_N(z)=\frac3{4-z}=\frac34\sum_{k=0}^\infty(1/4)^kz^k.
+$$
+
+因此 $P(N=k)=(3/4)(1/4)^k$，几何尾给 $P(N\ge3)=(1/4)^3=1/64$。
+
+</div>
+
+<div data-mb-solution="ch50-ex03-answer" data-mb-for="ch50-ex03">
+
+由（50.2）令 $k=0$，直接得到 $P(N=0)=\mathbb E e^{-\lambda T}=\widetilde T(\lambda)$。函数 $t\mapsto e^{-\lambda t}$ 严格凸，若 $T$ 可积且非退化，Jensen 不等式给 $\mathbb E e^{-\lambda T}>e^{-\lambda\mathbb ET}$。故以均值代入指数会改变结果，只有逗留时间为常数时才相等。
+
+</div>
+
+<div data-mb-solution="ch50-ex04-answer" data-mb-for="ch50-ex04">
+
+命题 50.1 的关键步骤声称：比典型任务后到、又早于它完成的每个任务，都因严格 FCFS 不能先完成而仍留在系统内。若后来任务允许插队、先完成，某些后来到达的任务在典型任务离开前已经离开，此时离开后人数不再等于逗留区间内的后来到达数。此外在某些非 FCFS 规则下，逗留时间本身也可能受后来任务影响，进一步破坏条件 Poisson 关系。
+
+</div>
+
+<div data-mb-solution="ch50-ex05-answer" data-mb-for="ch50-ex05">
+
+固定区间内的批到达次数 $A_b(t)$ 服从均值 $\lambda_b t$ 的 Poisson 分布，每个批恰含二个任务，因此总任务数 $J=2A_b(t)$ 只能取偶数，不可能是非退化的普通 Poisson 分布。生成函数为
+
+$$
+ \mathbb Ez^J=\mathbb E(z^2)^{A_b(t)}
+  =e^{\lambda_b t(z^2-1)}.
+$$
+
+应在适当的批标记模型中重新推导整个任务计数关系，而不是直接代入普通 Poisson 计数。
+
+</div>
+
+## 第五十一章
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+$b_1=2,b_2=4,\lambda=1/4$，故 $\rho=1/2$。空系统概率 $1-\rho=1/2$。由（51.3），
+
+$$
+ \mathbb EN=\frac12+\frac{(1/4)^2\cdot4}{2(1-1/2)}
+           =\frac34.
+$$
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+$b_3=8$、$b_2-b_1^2=0$。由（51.4），
+
+$$
+ \operatorname{Var}(W)=\frac{(1/4)\cdot8}{3(1/2)}
+ +\frac{(1/4)^2\cdot4^2}{4(1/2)^2}
+ =\frac43+1=\frac73.
+$$
+
+队长方差为 $\mathbb EN+\lambda^2\operatorname{Var}(W)$（服务需求确定，故不增加逗留方差），即 $3/4+(1/16)(7/3)=43/48$。
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+形状二、速率二的 Gamma 变量均值为一，方差为 $1/2$，所以 $b_2=3/2$。定理 51.5 中极限指数均值为 $(3/2)/(2\cdot1^2)=3/4$。平均服务时间同为一的指数服务有 $b_2=2$，极限均值为一；确定服务有 $b_2=1$，极限均值为 $1/2$。Gamma 服务的极限尺度正好介于二者之间。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+服务二阶矩有限，故由（51.3）平稳人数均值有限。由于 $b_3=\infty$，平衡剩余服务的二阶矩无穷。由推论 51.4，队长的二阶普通矩也无穷；结合有限一阶矩，其方差为无穷大。不能因为平均队长有限就断言队长的波动具有有限方差。
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+平稳人数 $N$ 的生成函数为 $(1-\rho)/(1-\rho z)$，令 $\epsilon=1-\rho$，则对 $s>0$，
+
+$$
+ \mathbb E e^{-s\epsilon N}
+ =\frac{\epsilon}{1-\rho e^{-s\epsilon}}
+ =\frac{\epsilon}{\epsilon+\rho(s\epsilon+o(\epsilon))}
+ \longrightarrow \frac1{1+s}.
+$$
+
+极限为均值一的指数分布的 Laplace 变换，于零点连续且值为一。这与指数服务满足 $b_2/(2b_1^2)=1$ 的定理 51.5 完全一致。
+
+</div>

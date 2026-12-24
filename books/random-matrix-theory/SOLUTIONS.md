@@ -788,3 +788,353 @@ $$
 因此平方重叠极限再趋于一。这是在每个固定正宽高比上先用定理，再令宽高比趋零；定理不带关于宽高比的统一速率，且其假设明确要求极限宽高比为正，不能直接替代联合极限中的新证明。
 
 </div>
+
+## 第十八章
+
+[返回本章](18_hermitian_diffusions_and_dyson_coordinates.md)
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+$u_i^*E u_i=0$，一阶导都是零。小特征值的二阶导为 $2\cdot4/(1-4)=-8/3$，大特征值为 $8/3$。精确谱是 $(5\mp\sqrt{9+16s^2})/2$；用 $\sqrt{9+16s^2}=3+(8/3)s^2+O(s^4)$ 可看到两根的二阶系数依次是 $-4/3$、$4/3$，乘二即为所算导数。扰动虽然不改迹，却使间距开大。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+实情形对角方差率 $2/3$，非对角为 $1/3$。复情形对角方差率 $1/3$，而非对角每个实坐标为 $1/6$，总平方模方差率是 $1/6+1/6=1/3$。由（18.2），单个谱坐标的一阶项来自对角，故它的布朗方差不同；由二阶跨特征方向项，交叉漂移使用总平方模方差，故它相同。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+对 $\lambda_i^2$ 用 Itô，平方变差加 $2/(\beta n)$；成对的漂移和每对贡献 $2/n$，因为 $\lambda_i/(\lambda_i-\lambda_j)+\lambda_j/(\lambda_j-\lambda_i)=1$。所以总漂移为
+$$
+ (n-1)+2/\beta-\sum_i\lambda_i^2.
+$$
+平稳期望应为 $n-1+2/\beta$。从矩阵端，$\operatorname{tr}H^2=\sum_i H_{ii}^2+2\sum_{i<j}|H_{ij}|^2$，平稳对角之和期望 $2/\beta$，非对角项之和是 $2\binom n2/n=n-1$，核对相符。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+线性式（18.1）的积分解是 $e^{-t/2}H_0+\int_0^t e^{-(t-s)/2}\,dW_s$。每个独立实坐标的方差为其噪声方差率乘 $\int_0^t e^{-(t-s)}ds=1-e^{-t}$；不同坐标仍独立。若 $G$ 有相应的平稳矩阵律，则 $H_t\overset{\rm d}=e^{-t/2}H_0+\sqrt{1-e^{-t}}G$ 对每个固定 $t$ 成立。很短时间的方差从零线性增长，长期才到平稳值；此同律表示不说不同 $t$ 的噪声可以共用一个独立的固定矩阵 $G$ 作为整个过程。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+代换 $\lambda_1=c-g/2$、$\lambda_2=c+g/2$ 的绝对 Jacobian 为一，$g>0$。有 $\lambda_1^2+\lambda_2^2=2c^2+g^2/2$。在（18.4）取 $n=2$，密度拆成 $e^{-\beta c^2}$ 乘 $g^\beta e^{-\beta g^2/4}$，所以独立。前一项归一后方差为 $1/(2\beta)$；后一项就是所需未归一化的间距密度。
+
+</div>
+
+## 第十九章
+
+[返回本章](19_dyson_noncollision_and_two_eigenvalue_gaps.md)
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+$b_1=-1-1/3=-4/3$、$b_2=1-1/2=1/2$、$b_3=1/3+1/2=5/6$。平方和为 $16/9+1/4+25/36=49/18$，和逐对平方的两倍 $2(1+1/9+1/4)=49/18$ 相符。另 $(-1)(-4/3)+0(1/2)+2(5/6)=3=\binom32$。这里若将三元交叉项都取绝对值，就会比实际的平方和多出不必要的部分。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+$\beta=1$ 时，$\int_0^\infty g e^{-g^2/4}\,dg=2$，所以密度为 $\tfrac12 g e^{-g^2/4}$。再乘一个 $g$ 积分、令 $g=2x$ 用高斯积分，得到均值 $\sqrt\pi$。$\beta=2$ 时，$\int_0^\infty g^2e^{-g^2/2}dg=\sqrt{\pi/2}$，密度为 $\sqrt{2/\pi}\,g^2e^{-g^2/2}$；再乘 $g$ 后积分得 $2\sqrt{2/\pi}$。径向坐标为 $U=\sqrt{\beta/2}\,g$，复情形无差别，实情形的实际间距比径向尺度多乘了 $\sqrt2$，所以不能直接把两个径向均值认作间距均值。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+初始间距为一、二、三，$G(\lambda_0)=\log6$；$C=3$，$K=3\log20+3/2$。于是从 $\epsilon<1$ 开始，间距在到时刻一和到空间边界以前先落到 $\epsilon$ 的概率至多
+$$
+ \frac{3\log20+3/2-\log6}{\log(20/\epsilon)}.
+$$
+令 $\epsilon$ 趋零，上界趋零。它排除了在给定时间和有界窗之前碰撞的事件；要排除任意有限时刻还需扩大空间边界并遍历时间上限。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+由指数因子在零处等于一、误差为 $O(g^2)$，对区间 $[0,\epsilon]$ 积分得到
+$$
+ P_{\beta=1}(g\le\epsilon)=\epsilon^2/4+O(\epsilon^4),
+ \qquad
+ P_{\beta=2}(g\le\epsilon)=\frac{\sqrt{2/\pi}}{3}\epsilon^3+O(\epsilon^5).
+$$
+它们都只是某一确定时刻的边缘概率。无穷多个时刻可能共享相关性的极端事件；即使每个固定时刻精确为零，也不能对不可数个时刻直接取概率加总。正文用停止前的路径超鞅上界避免了这一错误。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+把两条方程相加再除以二，斥力抵消，得到 $dc=(1/\sqrt{2\beta})\,dB_c-c\,dt/2$。从矩阵看，中心只由两个对角的和驱动；去迹矩阵由两个对角的差及所有非对角分量驱动。高斯噪声下和与差的协方差为零，且与其他条目独立，所以这些布朗驱动相互独立。初始矩阵确定，间距全过程由去迹矩阵决定，因而同中心过程独立。相同的回拉系数 $1/2$ 使中心平稳方差等于它的噪声方差率 $1/(2\beta)$。
+
+</div>
+
+
+## 第二十章
+
+[返回本章](20_complex_ginibre_schur_and_circular_law.md)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+写 $z=re^{i\theta}$，角积分 $\int_0^{2\pi}e^{i(k-\ell)\theta}\,d\theta$ 当 $k\ne\ell$ 为零，当 $k=\ell$ 为 $2\pi$。同幂的径向积分为 $\int_0^\infty r^{2k+1}e^{-r^2}\,dr=k!/2$，故答案是 $\pi k!1_{\{k=\ell\}}$。对 $n=2$，$|z_1-z_2|^2=|z_1|^2+|z_2|^2-z_1\bar z_2-\bar z_1 z_2$。两交叉项分别在一个角上积分为零，余两项乘高斯权各积为 $\pi^2$，故归一化分母 $2\pi^2=2!\,(\pi\,0!)(\pi\,1!)$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+将 $n=2$ 代入（20.5），得面积密度 $\pi^{-1}e^{-|z|^2}(1+|z|^2)$。令 $s=R^2$，极坐标积分即 $\int_0^s e^{-u}(1+u)\,du=2-(2+s)e^{-s}$。在 $s=0$ 时为零，$s\to\infty$ 时趋二。这里 $K_2(z,z)$ 是全部点的一阶计数密度，不是某个随机标签的概率密度；若问单个标签落盘里的概率，才需要再除以二。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+在 $e^{tH}p_n$ 中高斯因子变成 $e^{-(1-t)\sum_j|z_j|^2}$。置 $w_j=\sqrt{1-t}\,z_j$，各面积因子共给 $(1-t)^{-n}$，每对的平方差给 $(1-t)^{-1}$，共 $n(n-1)/2$ 对。剩余积分恰回到归一化密度。写 $m=n(n+1)/2$，于是 $E e^{tH}=(1-t)^{-m}$。对数矩母函数 $-m\log(1-t)$ 在零的一、二阶导均为 $m$，故均值与方差都为 $n(n+1)/2$。推导用全部谱点的联合密度而不是单点独立性。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+若 $f=1_D$，给任何系数列 $v$，有 $v^* B_f v=\int_D|\sum_k v_k\psi_k(z)|^2\,d^2z$，在零与 $\|v\|^2$ 之间，因此所有特征值 $\alpha_k$ 都在 $[0,1]$。若 $N_D$ 是点数，在（20.3）取 $h=1+(u-1)1_D$，得到
+$$
+ E u^{N_D}=\det(I+(u-1)B_f)=\prod_k(1-\alpha_k+\alpha_k u).
+$$
+这与独立、分别以 $\alpha_k$ 为成功率的 Bernoulli 之和有相同概率生成式。那是单个总计数的分布表示；对原标签的联合指标，我们没有用过、也没推出独立性。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+用（20.5）缩放后的期望密度在固定有界环带内积分，支配收敛给极限为与单位盘交集的面积除以 $\pi$。它等于 $\min(b,1)^2-\min(a,1)^2$（若 $a\ge1$ 即为零）。方差由（20.4）对环带指示函数至多为 $n$，故比例的方差至多 $1/n$。于是比例依概率趋到该数，不需要用模糊边缘替代圆环指示。两条可能落在单位圆周上的边界都是面积零集，故没有额外质量。
+
+</div>
+
+## 第二十一章
+
+[返回本章](21_ginibre_radial_gamma_and_edge_counts.md)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+令 $s=R^2$。两个变量的生存概率分别为 $e^{-s}$ 和 $e^{-s}(1+s)$。故两个都在盘内的概率是
+$$
+ \Pr(\mathcal R_2\le R)=(1-e^{-s})[1-e^{-s}(1+s)],
+$$
+而两个都在盘外的概率为 $(1+s)e^{-2s}$。当 $R\downarrow0$，前者为零，后者为一。两者不是互补事件：还有恰好一个点在盘里，补集必须加上这部分。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+用 $\varphi'(u)=-u\varphi(u)$ 及 $\Phi'=\varphi$，求导得 $C'(t)=-4t\varphi(2t)-2\Phi(-2t)+4t\varphi(2t)=-2\Phi(-2t)$。也可在有限 $n$ 直接给外侧期望的积分求导：每把半径增 $dt$，少去的面积约为周长 $2\pi(\sqrt n+t)$ 乘 $dt$，故导数为 $-2\pi(\sqrt n+t)K_n(\sqrt n+t,\sqrt n+t)$。除以 $\sqrt n$ 后取点态边缘密度极限正是 $-2\Phi(-2t)$。这是对比两个已有极限，不是一般地把极限和求导交换。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+设 $p_k=P(Y_k\le s)=P(\operatorname{Pois}(s)\ge k)$。因整数变量的尾和等于期望，有 $\sum_{k\ge1}p_k=s<\infty$，且每项严格小于一。于是 $\prod_{k\ge1}(1-p_k)>0$：有限前缀各为正，尾端因 $p_k\to0$ 而有 $-\log(1-p_k)\le2p_k$ 可和。这正是空洞概率的极限。固定的未缩放圆盘上，单点密度按（20.5）趋向 $1/\pi$；期望非零不排斥一个正概率的空洞事件，其圆盘面积并未随 $n$ 放大。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+令 $F_k$ 为 $Y_k$ 分布函数。第 $k$ 个变量落在两块内的指标不能同时为一，其协方差为 $-F_k(a)[F_k(b)-F_k(a)]$。不同 $k$ 之间的项才相互独立，所以两点数的协方差为
+$$
+ -\sum_{k=1}^nF_k(a)[F_k(b)-F_k(a)]<0
+$$
+（$n\ge1$ 时每项严格负）。独立性是各形状变量之间，而两个区域对同一个变量是互斥分类。若将方差直接按独立区域相加，会漏掉这里的负交叉项。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+对任意有理 $0<\delta<1$，式（21.4）的右侧对 $n$ 可和，Borel–Cantelli 第一引理不要求各阶矩阵独立。于是最终都不再偏离超过 $\delta$；取可数个趋零的有理 $\delta$，得几乎处处比值收敛。另一方面，对任何固定实数 $t$，命题 21.4 给 $\Pr(\mathcal R_n-\sqrt n>t)\to1$，即差值向正无穷依概率发散。比值收敛只约束差值除以 $\sqrt n$；差值变大但更慢，完全可以同时成立。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+两个位置不同，故期望乘开，得 $(2!\,n^{-2})(1!\,n^{-1})=2n^{-3}$。在有向边配对里，第一位置两份共轭因子有两种匹配，另一位置仅一种，共两种。若两个位置改成同一位置，则成为该项的六次绝对矩，期望是 $3!\,n^{-3}=6n^{-3}$；这时三份同位置的边可以任意配。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+迹的一次幂是 $n$ 个相互独立对角元之和。各项的实、虚部分别独立，且各有方差 $1/(2n)$，总和的实、虚部仍独立正态，方差都为 $1/2$。所以是方差参数一的圆对称复 Gaussian。用公式核对四次绝对矩：两侧的长度表都是 $(1,1)$，有 $m=2$、$\alpha=\beta=1$，两个 $\sigma$ 都给两个自由标签，故矩恰为 $2$。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+两边各有一个三循环，取 $\alpha=\beta=(123)$。六个置换中，恰有三个在 $\alpha$ 的中心化子中（任意选 $1$ 的像便确定与 $\alpha$ 可交换的整个置换），给三份 $1$。其余三个把 $\alpha$ 共轭为另一个三循环 $\alpha^{-1}$，于是 $\alpha^{-1}\sigma^{-1}\beta\sigma=\alpha^{-2}$ 仍是三循环，只留一个自由标签。因此
+$$
+ \mathbb E|T_{n,3}|^2=3+\frac3{n^2}.
+$$
+这也在 $n=1$ 时给出复 Gaussian 单变量的六次绝对矩 $6$。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+同循环长度多重集意味着 $\alpha$ 和 $\beta$ 共轭，符号相同。所以 $\gamma=\alpha^{-1}\sigma^{-1}\beta\sigma$ 的符号为正。任一置换的符号等于 $(-1)^{m-c(\gamma)}$，因为长为 $k$ 的循环是 $k-1$ 个换位的积。因此 $m-c(\gamma)$ 为偶数。若不是首项，$\gamma\ne1$，所以该数至少为二。每个非首项至多 $n^{-2}$，共至多 $m!$ 项，故固定长度表的总误差为 $O(n^{-2})$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+由推论 22.3，向量 $(T_{n,1},T_{n,2})$ 收敛到独立的 $Z_1,Z_2$，方差参数分别为一、二。按连续映射，所求极限是 $aZ_1+bZ_2$。它是圆对称复 Gaussian，方差参数为 $|a|^2+2|b|^2$：乘复系数只给实平面上的旋转与尺度变化，而独立的两个分量协方差相加。它的实部与虚部独立，方差各为 $(|a|^2+2|b|^2)/2$。两系数都为零时按退化分布理解。
+
+</div>
+
+[返回第二十二章习题](22_ginibre_trace_wick_cycles_and_joint_gaussians.md#习题)
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+由 $\mathbb EX=1,\mathbb EX^2=2$ 得 $\mathbb E(X-1)^2=1$。展开四次，得到
+$$
+ \mathbb E(X-1)^4=24-4\cdot6+6\cdot2-4+1=9.
+$$
+将 $Y_k-k$ 写成 $k$ 个独立的这种中心变量之和。展开四次时单个变量的一次幂会把一项的期望变成零，余下 $k$ 个纯四次类型和 $\binom k2$ 个两变量各平方的类型。后者各有六种放置方式，故第四矩为 $9k+6\binom k2=3k^2+6k$，除以 $n^4$ 即得 $\mathbb E\Delta_{n,k}^4$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+独立的同率 Gamma 相加时形状参数相加，可直接用指数变量之和理解。因此 $\sum_{k=1}^n Y_k\sim\operatorname{Gamma}(n(n+1)/2,1)$，除以 $n$ 后的 $S_n(g)$ 的率为 $n$，形状不变。均值为 $(n+1)/2$，方差为 $(n+1)/(2n)$。定理 23.1 给以精确均值为中心的 $\mathcal N(0,1/2)$ 极限；只减 $n/2$ 则再加上常数 $1/2$，故极限为 $\mathcal N(1/2,1/2)$。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+率一形状 $k$ 的 Gamma 变量满足 $\mathbb E Y_k^j=k(k+1)\cdots(k+j-1)$，由积分分部得到。因此
+$$
+ \mathbb ES_n(g)=\frac1{n^2}\sum_{k=1}^n k(k+1)
+       =\frac{(n+1)(n+2)}{3n}=\frac n3+1+\frac{2}{3n}.
+$$
+各 $Y_k$ 独立，故方差为
+$$
+ \frac1{n^4}\sum_{k=1}^n
+       \left[k(k+1)(k+2)(k+3)-k^2(k+1)^2\right]
+  =\frac1{n^4}\sum_{k=1}^n (4k^3+10k^2+6k)
+  \longrightarrow 1.
+$$
+极限也等于 $\int_0^1 4t^3\,dt$；均值常数项 $1$ 恰是 $g'(1)/2$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+只有同一个 $Y_k$ 的交叉项留下，单项 $\operatorname{Cov}(Y_k,Y_k^2)=k(k+1)(k+2)-k^2(k+1)=2k(k+1)$。所以
+$$
+ \operatorname{Cov}(S_n(g),S_n(h))
+   =\frac{2}{n^3}\sum_{k=1}^n k(k+1)
+   =\frac{2(n+1)(n+2)}{3n^2}\longrightarrow\frac23.
+$$
+联合极限定理给出的交叉协方差是 $\int_0^1 t\cdot1\cdot 2t\,dt=2/3$，一致。这两个读数来自同一列半径，不能把它们当成用两列独立 Gamma 做出的统计。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+这里 $g'(1)=0$，故命题 23.2 给 $\mathbb ES_n(g)=n\int_0^1(t-1)^2\,dt+o(1)=n/3+o(1)$。方差极限却是
+$$
+ V_g=4\int_0^1 t(t-1)^2\,dt
+     =4\bigl(\tfrac14-\tfrac23+\tfrac12\bigr)=\tfrac13 .
+$$
+因此 $S_n(g)-n/3$ 趋于 $\mathcal N(0,1/3)$。均值中常数偏差只读边界导数，方差读整个半径区间内的平方梯度；边界导数为零并不要求区间内处处为零。
+
+</div>
+
+[返回第二十三章习题](23_ginibre_smooth_radial_statistics_and_centering.md#习题)
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$r_{11}^2\sim\chi^2_4$、$r_{22}^2\sim\chi^2_3$、$r_{12}\sim N(0,1)$，三者独立。行列式是前两个平方长度的乘积，所以一阶矩为 $4\cdot3=12$。自由度为 $\nu$ 的卡方分布二阶矩为 $\nu(\nu+2)$（由 Gamma 矩公式或均值方差），故二阶行列式矩为 $(4\cdot6)(3\cdot5)=360$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+现在两个独立对角平方为 $\operatorname{Gamma}(4,1)$、$\operatorname{Gamma}(3,1)$，严格上三角元素为标准复高斯。形状 $\nu$、尺度一的 Gamma 均值为 $\nu$、二阶矩为 $\nu(\nu+1)$。故行列式一阶矩仍为十二，二阶矩为 $(4\cdot5)(3\cdot4)=240$，小于实情形的三百六十。相同尺度下对角平方的均值相同但变异不同，正是该差别的来源。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+按 $(a,b,c)$ 为输入、$(W_{11},W_{12},W_{22})=(a^2,ab,b^2+c^2)$ 为输出，Jacobian 矩阵为
+$$
+ \begin{pmatrix}2a&0&0\\b&a&0\\0&2b&2c\end{pmatrix}.
+$$
+它为下三角，行列式 $4a^2c$ 严格正。这与一般公式 $2^2r_{11}^2r_{22}=4a^2c$ 完全吻合。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+$m=n+1$ 时实情形的阈值 $m>n+1$ 不满足，故逆矩阵迹期望发散；复情形满足 $m>n$，由定理 24.5 得 $\mathbb EW^{-1}=I/(m-n)=I$，迹期望为 $n$。归一化矩阵的逆是 $(W/m)^{-1}=mW^{-1}$，故实情形仍发散，复情形平均迹为 $mn$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+复情形的形状 $\nu_j=n-j+1$ 最小为一，因此有限负矩需要 $s>-1$。取 $s=-1/2$ 合法，有
+$$
+ \mathbb E(\det W)^{-1/2}
+  =\prod_{j=1}^n\frac{\Gamma(n-j+1/2)}{\Gamma(n-j+1)}.
+$$
+当 $s=-1$ 时，末对角平方为 $\operatorname{Gamma}(1,1)$，其负一阶矩在零点像 $\int_0^1t^{-1}dt$ 一样发散；由独立正因子的乘积期望发散性，整个行列式负一阶矩也发散。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+此时 $\alpha=m-1$，Vandermonde 空乘积为一，(25.4) 给 $Z_{1,\alpha}=\Gamma(m)$。唯一特征值的密度为 $x^{m-1}e^{-x}/\Gamma(m)$，即 $\operatorname{Gamma}(m,1)$。它实际上是唯一列的 $m$ 个独立标准复高斯模平方之和，由上一章 Bartlett 分解正给这一 Gamma 分布。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+$\alpha=0$，首两个 Laguerre 多项式是 $P_0=1$、$P_1=x-1$，范数 $h_0=h_1=1$。归一化常数 $Z_{2,0}=2$，所以无序联合密度为 $\frac12 e^{-(x+y)}(y-x)^2$（$x,y>0$）。谱强度为
+$$
+ K_{2,0}(x,x)=e^{-x}(1+(x-1)^2).
+$$
+积分其中两项，第一项为一，第二项由 $P_1$ 范数也为一，故总和二。不是归一化为一的单个随机标号特征值密度。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+由 (25.8)，未归一化的 $\Lambda$ 尾概率是 $e^{-5t}$。故 $\Pr(\Lambda>1/5)=e^{-1}$，其均值是 $\int_0^\infty e^{-5t}dt=1/5$。归一化矩阵的最小值为 $\Lambda/5$，均值 $1/25$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+由 (25.10)，尾概率 $Q(t)=e^{-2t}(1+2t+t^2/2)$。其密度为
+$$
+ -Q'(t)=e^{-2t}(3t+t^2)
+ \quad(t>0).
+$$
+又由尾积分等于非负变量的均值，
+$$
+ \mathbb E\Lambda=\int_0^\infty Q(t)\,dt
+ =\tfrac12+2\cdot\tfrac14+\tfrac12\cdot\tfrac{2!}{2^3}
+ =\tfrac98.
+$$
+密度非负、尾概率从一降至零，确实对应概率分布。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+(25.9) 在 $z=0$ 给 $(-1)^n\mathbb E\det W=P_n^{(\alpha)}(0)$。在 Rodrigues 公式 (25.2) 的 Leibniz 展开中，要求最终乘 $x^{-\alpha}$ 后为常数，必须把全部 $n$ 次导数落在 $x^{n+\alpha}$，所得为 $\frac{(n+\alpha)!}{\alpha!}$。因此 $P_n^{(\alpha)}(0)=(-1)^n\Gamma(n+\alpha+1)/\Gamma(\alpha+1)$，行列式均值为 $\Gamma(m+1)/\Gamma(m-n+1)$。上一章式 (24.4) 取 $s=1$，得到 $\prod_{j=1}^n \Gamma(\nu_j+1)/\Gamma(\nu_j)=\prod_{j=1}^n(m-j+1)=m!/(m-n)!$，两条路线完全一致。
+
+</div>

@@ -34,6 +34,27 @@
 23. [哪些换页是整张覆盖的对称性](23_deck_groups_and_regular_branched_covers.md)
 24. [循环分支覆盖上的全纯微分](24_cyclic_covers_and_holomorphic_eigenforms.md)
 25. [循环覆盖的本征线丛与迹配对](25_cyclic_cover_eigensheaves_and_trace_duality.md)
+26. [带边黎曼曲面的 Schottky 双面](26_schottky_doubles_of_bordered_surfaces.md)
+27. [圆盘映射的边界次数与内部总分歧](27_proper_disk_maps_and_boundary_ramification.md)
+28. [缺少独立条件的除子，截面也不能长得任意快](28_clifford_inequality_and_special_divisors.md)
+29. [两条没有共同零点的截面，怎样算出所有乘法关系](29_basepoint_free_pencil_trick_and_multiplication_defects.md)
+30. [重合的点仍有独立方向：对称积和 Abel–Jacobi 的高阶取值](30_symmetric_products_and_abel_jacobi_jet_differential.md)
+31. [让线丛动一个无穷小量：Petri 乘法与特殊除子切空间](31_picard_first_order_deformations_and_petri_tangent_spaces.md)
+
+32. [高亏格自同构群与 Hurwitz 上界](32_automorphism_groups_and_hurwitz_bound.md)
+33. [素数阶作用、分歧签名与单值实现](33_prime_order_actions_and_branch_signatures.md)
+34. [圆盘边缘为何在无穷远，全纯映射又为何只能缩短](34_poincare_metric_and_schwarz_pick_on_quotients.md)
+35. [缩小圆环的内圈，什么时候短闭曲线变成双曲尖点](35_hyperbolic_cusps_and_annular_core_geodesics.md)
+36. [沿双曲测地线量出法向距离，怎样算出领圈的共形模数](36_hyperbolic_fermi_cylinders_and_collar_modulus.md)
+37. [一条简单闭测地线，为什么能自带一条宽领圈](37_simple_geodesic_collars_from_axis_trace_bounds.md)
+38. [任意三个正长度，怎样定下一个双曲直角六边形](38_right_hyperbolic_hexagons_from_lorentz_normals.md)
+39. [三条闭测地线的长度，怎样决定一条双曲裤子的接缝](39_hyperbolic_pairs_of_pants_and_geodesic_gluing.md)
+
+40. [把双曲裤子的两条同长边缝起来，穿过缝线的测地线会增长多少](40_one_holed_torus_twist_and_crossing_length.md)
+41. [三条闭测地线的迹为什么满足一个三次方程，怎样反解扭转量](41_fricke_trace_relation_and_twist_reconstruction.md)
+
+42. [共形类没有固定的长度单位，如何从整个曲线族读出确定的长度比](42_extremal_length_annulus_and_flat_torus.md)
+43. [两个标记环面互相变形，最小可能的局部伸缩比为什么由仿射映射达到](43_marked_torus_optimal_quasiconformal_distortion.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -58,3 +79,19 @@
 第二十二章由路径作用和局部幂模型重建复解析分支覆盖；第二十三章将甲板群求成单值群的中心化子，再比较正则与非正则的球面实例。
 
 第二十四章把循环分支覆盖的局部幂指数化成球面各角色的全纯微分基；第二十五章在一般底曲面上粘合这些整阶条件，计算函数与微分直像的本征线丛及其迹配对。
+
+第二十六章用 Schwarz 反射把带边曲面沿边缝成 Schottky 双面；第二十七章把圆盘映射的正边界度数与双面 Riemann–Hurwitz 计数合起来。
+
+第二十八章以局部阶数证明特殊除子的 Clifford 维数界；第二十九章从无基点笔束的乘法关系读出核与余核，计算超椭圆二重覆盖上的典范截面乘法。
+
+第三十章用局部首一多项式系数证明对称积光滑，围道积分给重除子的 Abel–Jacobi 高阶微分；第三十一章在线丛双数变形上证明截面提升障碍、行列式秩界与 Petri 切空间公式相容。
+
+第三十二章由商曲面与稳定子求出 Hurwitz 上界；第三十三章用循环单值变换判断哪些素数阶分歧数据能真实实现。
+
+第三十四章将 Poincaré 度量下传到黎曼曲面并区分 Schwarz–Pick 的局部等号与全局距离；第三十五章精确比较双曲圆环的核心和穿孔圆盘的尖点。
+
+第三十六章在双曲轴的 Fermi 坐标计算法向带的面积、共形模数与横穿距离；第三十七章比较两份提升的平移矩阵迹，证明简单闭测地线的嵌入领圈及其短核心极限。
+
+第四十章用同长边自粘的一洞环面及相交双曲平移矩阵推导穿缝长度的扭转函数；第四十一章从 Cayley–Hamilton 得 Fricke 三次迹关系，证明正迹的扭转逆向实现和整圈多项式作用。
+
+第四十二章以曲线族长度平方除面积建立共形极值长度，精确计算圆环及平坦环面本原斜率；第四十三章由极值长度畸变求标记环面的最优仿射伸缩比及其上半平面距离公式。

@@ -879,3 +879,220 @@ $$
 $\ell\ne0,\ sr\ne1$，分母非零，故和为零当且仅当 $s=0$。只保持切向波数并不保证镜面反射；内波色散不是只依赖波数长度的圆对称色散。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**习题 18.1 解。** 从 $b=1/4$ 先到右壁的高度为 $Z_R=(5/4-1/4)/(3/2)=2/3$，因此右壁点为 $(11/12,2/3)$。顶点的 $x$ 坐标是 $1/4+(1/2)(2/3)=7/12$；再到左壁高度 $1-7/12=5/12$。故第一次回来 $b_1=5/12$，第二次用 $F(b)=b/3+1/3$ 得 $b_2=17/36$。每一圈的水平波数倍率三，且完整回到底面的方向与起点相同，故水平波数先为六、再为十八。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**习题 18.2 解。** 此时 $\kappa=(1+1/2)/(1-1/2)=3$，$F(b)=3b-1$，固定点为 $b_*=1/2$。右壁交点高度 $(3/4-1/2)/(1/2)=1/2$，对应横坐标一；顶面的 $x_T=3/4-1+(3/2)(1/2)=1/2$；左壁高度亦 $1/2$，底面返回坐标 $1/2<3/4$。每步均非角点，且连续性给固定点附近也有同样行程。但 $F(b)-b_*=3(b-b_*)$，一切非零小偏差在这一行程有效时都会放大三倍；闭合轨道是排斥的，并非吸引子。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**习题 18.3 解。** 取 $W=H,\sigma=0$，得 $Z_R=H-b\in(0,H)$、$x_T=H-b\in(0,H)$，故左壁高度 $b$，最后确实返回原底点。公式中 $\kappa=1$，所以 $F(b)=b$，完整一圈后水平波数大小不变。虽有一整段起点各自闭合，但两者间距再走一圈仍相同，不会共同靠向一条轨道。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**习题 18.4 解。** 向右上的候选右壁交点高度是 $(2-1/10)/(3/2)=19/15>H$，所以轮不到先右壁。到顶时 $x=b+H=11/10$，在顶的左右端 $0$ 与 $W+\sigma H=3/2$ 之间，故第一次实际碰到的是顶壁。代数式 (18.3) 若强代入得 $1/30-2/3=-19/30$，甚至落在盆外；错误来自它所推导的四次碰壁次序已经不适用，不能将越界值当成实际射线坐标。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**习题 18.5 解。** 对任意两个保持此行程的起点，仿射回归的常数项在相减时消失，因此 $\Delta b_n=\kappa^n\Delta b$。由沿坡相位条件右壁使水平波数的绝对值乘 $1/\kappa$，其他三壁只变号不改大小，故 $|k_n|=\kappa^{-n}|k_0|$。两者相乘是 $|k_n|\,|\Delta b_n|=|k_0|\,|\Delta b|$，在这一线性射线模型中保持不变。它是几何尺度与其共轭波数的互补，不是说加入黏性后振幅或能量也必不变。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**习题 19.1 解。** 当 $f=0$，$\omega=N|\cos\theta|$；题设对应 $|\cos\theta|=|\sin\theta|=1/\sqrt2$，所以 $C_\omega=N/\sqrt2$。角度固定后，它不随 $K$ 变，故 $K$ 加倍使传播用时 $\mathcal LK/C_\omega$ 加倍，而振幅指数的绝对值 $\nu\mathcal L K^3/C_\omega$ 成为原来的八倍。若论的是正比于振幅平方的能量，则在同一个 $K$ 下，衰减指数需再乘二；比较两个波数的倍数仍是八。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**习题 19.2 解。** 两次作用后 $\sqrt\kappa$ 的乘积为 $1/3$，输入波数缩为 $k/9$。指数由当前的 $k$ 和上一圈的 $k/3$ 分别贡献，所以
+$$
+(T^2b)(k)=\tfrac13 e^{-(14/27)|k|^3}\,b(k/9).
+$$
+长期 $k_c^3=(1-\kappa^3)/D=52/27$，长度尺度的立方相应为 $27/52$。一圈的几何增长三倍只给波数的变换；此前每圈的黏性损失发生在不一样的波数上，须按立方重新折算后相加。几何和不是只用最后一圈，也不是让每一圈都按最后波数扣同一笔。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**习题 19.3 解。** 作换元 $s=\kappa k$，有
+$$
+\|Tb\|_2^2=\int_{\mathbb R}e^{-2D|s/\kappa|^3}|b(s)|^2\,ds.
+$$
+指数因子除 $s=0$ 外严格小于一，而非零 $L^2$ 函数的平方积分不可能只集中在一个点上，所以严格下降。另一方面取 $b_\varepsilon=(2\varepsilon)^{-1/2}\mathbf1_{[-\varepsilon,\varepsilon]}$，其范数为一，输出范数平方至少为 $\exp[-2D(\varepsilon/\kappa)^3]$。当 $\varepsilon\downarrow0$，可使一步损失任意小，故算子范数为一。逐个向量的严格下降与整空间的统一严格收缩是两种条件。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**习题 19.4 解。** 记 $B=D/(1-\kappa^3)=1/k_c^3$，则
+$$
+T(e^{-B|k|^3})=\sqrt\kappa\,e^{-(D+\kappa^3B)|k|^3}
+=\sqrt\kappa\,e^{-B|k|^3}.
+$$
+这个剖面恰是 $T$ 的一个本征函数，注入谱只沿该方向添振幅。故唯一的有界定常谱为 $A(1-\sqrt\kappa)^{-1}e^{-B|k|^3}$。与普通输入相比，此特殊输入不会混入新的形状，所以它只改变幅度，不改变截止。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**习题 19.5 解。** 由 $b(0)=0$ 与可微性，固定 $k$ 时有 $b(\kappa^n k)/\kappa^n\to b'(0)k$。因此将 $T^n b$ 除以 $\kappa^{3n/2}$ 后，点态极限是
+$$
+b'(0)\,k\,e^{-D|k|^3/(1-\kappa^3)} .
+$$
+若 Lipschitz 常数为 $L$，则每个归一化谱在 $n\ge1$ 时被 $L|k|e^{-D|k|^3}$ 控制，因为几何和至少为一。这一上界与其平方皆可积，所以 $L^1$ 和 $L^2$ 也收敛。若原频谱偏离零的第一个非零量是斜率，衰减系数确实多出一份 $\kappa^n$，而截止立方因子不变。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1 解。** 采用 $e^{-\mathrm i\omega t}$ 时间因子，$U=2,V=\mathrm i$。所以
+$$
+ C_+=\frac{2+\mathrm i(-\mathrm i)}2=\frac32,\qquad
+ C_-=\frac{2+\mathrm i\cdot\mathrm i}2=\frac12.
+$$
+两转动幅值为 $r_+=3/2,r_-=1/2$，长半轴 $A=2$、带符号短半轴 $B=1$，故逆时针旋转。实矩阵 $M=\operatorname{diag}(2,1)$、行列式为二，所以有向面积为 $2\pi$（这里的面积位于速度坐标平面）。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2 解。** $U=1,V=-2\mathrm i$，计算得
+$$
+ C_+=\frac{1+\mathrm i(2\mathrm i)}2=-\frac12,\qquad
+ C_-=\frac{1+\mathrm i(-2\mathrm i)}2=\frac32.
+$$
+故 $r_+=1/2,r_-=3/2$，长半轴为二，带符号短半轴为负一，短半轴长度为一。由于负旋转分量更大，轨迹顺时针旋转；这也可由 $M=\operatorname{diag}(1,-2)$ 的负行列式核对。长轴为南北方向。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3 解。** 此时
+$$
+ (u,v)=(1,2)(\cos\theta+\sin\theta)
+ =\sqrt2\,(1,2)\cos(\theta-\pi/4).
+$$
+所以轨迹沿向量 $(1,2)$ 所在的直线，半长度为 $\sqrt2\sqrt5=\sqrt{10}$；长轴的单位方向可取 $(1,2)/\sqrt5$。矩阵 $M=\begin{pmatrix}1&1\\2&2\end{pmatrix}$，秩一，故短半轴零。周期速度协方差由 (20.5) 给出
+$$
+ \Gamma=\tfrac12MM^{\mathsf T}=\begin{pmatrix}1&2\\2&4\end{pmatrix}.
+$$
+两个本征值为五和零，长半轴平方的一半为五，与前述半长度相符。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4 解。** 两幅值为 $r_+=2,r_-=1$，故 $A=3,B=1$。系数极角分别为 $\alpha_+=\pi/3,\alpha_-=\pi/6$，由 (20.4)
+$$
+ \alpha=\frac{\pi/3+\pi/6}{2}=\frac\pi4,\qquad
+ \delta=\frac{\pi/3-\pi/6}{2}=\frac\pi{12}.
+$$
+因此
+$$
+ w(t)=e^{\mathrm i\pi/4}
+ [3\cos(\omega t+\pi/12)+\mathrm i\sin(\omega t+\pi/12)].
+$$
+长轴与东西方向夹角为 $\pi/4$（模 $\pi$），短半轴正值说明逆时针转动。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5 解。** 两者的矩阵分别为 $M_1=\operatorname{diag}(3,2)$、$M_2=\operatorname{diag}(3,-2)$。故共同协方差是
+$$
+ \Gamma=\frac12\operatorname{diag}(9,4).
+$$
+第一条轨迹的有向面积为 $\pi\det M_1=6\pi$，第二条为 $\pi\det M_2=-6\pi$。两者的周期平均动能均为 $(9+4)/4=13/4$。协方差和动能没有保留时间旋转方向的信息，有向面积却有相反符号，明确区分逆时针与顺时针。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1 解。** 当 $f=0$，直线驱动的两个旋转系数都为 $A/2$。稳态速度为
+$$
+ w_{\rm per}=\frac{A e^{\mathrm i\omega t}}{2(\gamma+\mathrm i\omega)}
+ +\frac{A e^{-\mathrm i\omega t}}{2(\gamma-\mathrm i\omega)} .
+$$
+两个加项互为共轭，因此其和为实数。取实部并整理给
+$$
+ u(t)=\frac{A[\gamma\cos\omega t+\omega\sin\omega t]}{\gamma^2+\omega^2},\qquad
+ v(t)=0.
+$$
+两个转动幅值均为 $A/(2\sqrt{\gamma^2+\omega^2})$，所以 $B=r_+-r_-=0$，速度椭圆退化成水平往复线段，半长度为 $A/\sqrt{\gamma^2+\omega^2}$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2 解。** $F_+=F_-=A/2=1$，所以
+$$
+ r_+=\frac1{\sqrt{1/4+4}}=\frac2{\sqrt{17}},\qquad
+ r_-=\frac1{1/2}=2 .
+$$
+长半轴 $A_{\rm ell}=2+2/\sqrt{17}$，带符号短半轴 $B_{\rm ell}=2/\sqrt{17}-2<0$。因顺时针转动分量更大，整个速度椭圆为顺时针旋转，且自然转频与外驱动频率匹配。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3 解。** 此时 $F_+=A,F_-=0$，周期解仅含正旋转分量：
+$$
+ w_{\rm per}(t)=
+ \frac{A}{\gamma+\mathrm i(f+\omega)}e^{\mathrm i\omega t}
+ =\frac{A}{\sqrt{\gamma^2+(f+\omega)^2}}
+ e^{\mathrm i[\omega t-\arctan((f+\omega)/\gamma)]}.
+$$
+它是逆时针圆形速度轨迹，输出相位相对驱动滞后 $\arctan((f+\omega)/\gamma)$。当 $\omega\to f>0$ 时，分母中频率差不是 $f-\omega$，而是 $f+\omega\to2f$；因此不会出现与顺时针自然转频匹配的共振。这个比较需要考虑旋转符号，而不只比较正频率大小。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4 解。** 对 $F_+=F_-=1$，有
+$$
+ W_+=\frac1{1+2\mathrm i}=\frac{1-2\mathrm i}5,\qquad W_-=1 .
+$$
+故 $|W_+|^2=1/5,\ |W_-|^2=1$，平均动能为 $(1/5+1)/2=3/5$，平均耗散为 $\gamma(1/5+1)=6/5$。平均驱动功率仅保留同旋转方向的系数乘积，交叉项为双频且平均为零：
+$$
+ \operatorname{Re}(F_+\bar W_+)+\operatorname{Re}(F_-\bar W_-)
+ =1/5+1=6/5.
+$$
+这与平均耗散恰好相等，Coriolis 转向项未额外产生能量损失。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5 解。** 当 $\gamma=0,f=\omega>0$ 且 $F=F_-e^{-\mathrm i ft}$ 时，乘积分因子后有 $(w e^{\mathrm i ft})'=F_-$，一般解为
+$$
+ w(t)=e^{-\mathrm i ft}(w(0)+F_-t).
+$$
+如果存在正周期 $T$，解应有界；但 $F_-\ne0$ 时 $|w(t)|\ge |F_-|t-|w(0)|$ 无界，矛盾。因此没有周期解。若驱动仅为 $F_+e^{\mathrm i ft}$，则
+$$
+ w_p(t)=\frac{F_+}{2\mathrm i f}e^{\mathrm i ft}
+$$
+是周期特解。任取常数 $C$，$w_p(t)+Ce^{-\mathrm i ft}$ 仍是解，且两项都以 $2\pi/f$ 为周期。因此没有阻尼时齐次转动不衰减，周期解一般不唯一，不同初值可以保留不同的自由旋转分量。
+
+</div>

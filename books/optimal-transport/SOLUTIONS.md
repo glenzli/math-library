@@ -985,3 +985,418 @@ $$
 **17.5。** 展开 $A_t=(1-t)I+tA$，并以 $\Sigma_1=A\Sigma_0 A$ 替换，差值为 $t(1-t)(\Sigma_0+A\Sigma_0 A-\Sigma_0 A-A\Sigma_0)$，即题式。对每个 $v$，此差值的二次型是 $t(1-t)((I-A)v)^{\mathsf T}\Sigma_0((I-A)v)\ge0$。由于 $\Sigma_0$ 正定且 $t(1-t)>0$，差值恒零当且仅当 $A=I$，也就是 $\Sigma_0=\Sigma_1$。把两份律作混合时，如果均值不同，混合协方差还包含 $t(1-t)(m_1-m_0)(m_1-m_0)^{\mathsf T}$。混合是随机从两端之一抽样，位移插值是把配好的两端点沿同一条路线移动，不能用一个协方差平均来代替。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+速度为 $1+2\pi\lambda\cos(2\pi t)$。因为一次余弦在整周期的积分为零，平方的积分为 $1/2$，所以总动能为
+$$
+ \int_0^1(1+2\pi\lambda\cos(2\pi t))^2\,dt
+ =1+2\pi^2\lambda^2 .
+$$
+两 Dirac 测度的二次距离为 $1$，故超出的动能是 $2\pi^2\lambda^2$，恰为速度相对匀速 $1$ 的平方差积分。只有 $\lambda=0$ 达到最小动能。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+Cauchy–Schwarz 在长为 $\tau$ 的时间区间上给
+$$
+ \int_0^\tau|\dot\gamma|^2\,dt\ge
+ \frac{|\gamma(\tau)-\gamma(0)|^2}{\tau}.
+$$
+对路径计划取平均，再最小化端点耦合，得到下界 $W_2(\mu_0,\mu_1)^2/\tau$。在任意最优端点耦合上，用匀速 $(y-x)/\tau$、路径 $\gamma(t)=x+t(y-x)/\tau$，即达到这个值，不是把原动能错误乘以 $\tau$。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+两粒子都留在原地时，路径动能为零，也符合两个端点测度相同。交叉交换时两路径的速度分别为 $2,-2$，每条动能为 $4$，加权后仍为 $4$。在 $t=1/2$ 二者重合，但当前位置的平均速度 $(2-2)/2=0$，其平方不同于平方速度的平均 $4$。这只是交叉瞬间的速度混叠，不是最优计划跨路径的对消；最优计划的中间位置可由 (18.1) 还原端点。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+中间位置是 $z=(1+t)x+tb$，所以 $x=(z-tb)/(1+t)$。速度
+$$
+ v_t(z)=y-x=x+b=\frac{z+b}{1+t}.
+$$
+这条仿射公式延拓到全实轴时的精确 Lipschitz 常数为 $1/(1+t)$；若支集含至少两点，限制在支集上同样精确。一般由 (18.1) 估出的常数是 $1/(1-t)+1/t$，在 $0<t<1$ 中明显更大；它没有使用当前耦合的特殊仿射结构。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+令 $D=W_2(\mu_0,\mu_1)$。相同最优端点耦合在 $s,t$ 间给出一份代价为 $(t-s)^2D^2$ 的耦合，所以 $W_2(\mu_s,\mu_t)\le(t-s)D$。同理端点的两段分别有上界 $sD$ 与 $(1-t)D$。如果中段严格小于 $(t-s)D$，三角不等式推出 $D<sD+(t-s)D+(1-t)D=D$，矛盾。因此已有中段耦合的代价正好为新的最优值。这只用原耦合最优性，不需要假定任一时刻存在唯一最优映射。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+第一步从标准差零出发，(19.1) 给 $s_1=\sqrt h,\ r_1=h$。第二步给
+$$
+ s_2=\frac{\sqrt h+\sqrt{5h}}2=\frac{1+\sqrt5}{2}\sqrt h,\qquad
+ r_2=\frac{3+\sqrt5}{2}h .
+$$
+真实热流在 $t=h,2h$ 的方差分别为 $2h,4h$，所以离散方差较少的量依次是 $h$ 和 $(5-\sqrt5)h/2$。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+线性势只依赖候选均值 $a$，因此用同均值、同方差的高斯替代时，不改势代价，并仍取到熵和输运下界。关于 $a$ 的部分可配方为
+$$
+ \frac{(a-m)^2}{2h}+ba=\frac{(a-m+hb)^2}{2h}+bm-\frac{hb^2}{2}.
+$$
+故新均值为 $m-hb$，有明确的有限下界；关于 $s$ 的部分未改，仍为 (19.1) 的正根。一般线性势单独可向负无穷下降，但此处的输运平方距离压住了均值漂移。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+二次势为 $\kappa(a^2+s^2)/2$，也只取决于同均值和同方差。降为高斯后对 $a,s$ 求导，有
+$$
+ (1+h\kappa)a=m,\qquad (1+h\kappa)s^2-\sigma s-h=0,\quad s>0.
+$$
+两变量的目标严格凸，故所给 $a$ 和唯一正根是最小者。若 $m=0$ 且 $\sigma=1/\sqrt\kappa$，则 $a=0$，将 $s=\sigma$ 代入后一式得到 $h\kappa\sigma^2-h=0$，所以原高斯固定不动。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+在 $[0,T]$ 内用左端时刻 $t_k$ 保持的离散方差是 $r_k$，比较真实方差 $q(t)=r_0+2t$。由 (19.4) 以及 $t-t_k\le h$，有 $0\le q(t)-r_k\le(2+T/r_0)h$。两方差都不低于 $r_0>0$，故
+$$
+ W_2\bigl(N(m,r_k),N(m,q(t))\bigr)
+ =\frac{q(t)-r_k}{\sqrt{q(t)}+\sqrt{r_k}}
+ \le \frac{(2+T/r_0)h}{2\sqrt{r_0}}.
+$$
+正初始方差使分母有与 $h,t$ 无关的正下界。在单点初值附近两平方根都可趋于零，这种线性估计没有统一保证。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+(19.3) 给每步方差增加不超过 $2h$，从零出发有 $r_j\le 2jh$。(19.4) 因而给
+$$
+ 2kh-r_k=h^2\sum_{j=1}^k\frac1{r_j}
+ \ge \frac h2\sum_{j=1}^k\frac1j
+ \ge \frac h2\log(k+1).
+$$
+上界是 $h(1+\log k)$。若 $kh$ 趋向固定正时刻，则 $k$ 与 $1/h$ 成同阶，误差上下都是 $h\log(1/h)$ 的常数倍。不能在单点初始条件下把所有这些时刻的方差误差压成 $O(h)$；这是方差层面的判别，并未把结论外推到任意非高斯初始数据。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1** 三条边的左侧前缀余量分别为 $1/2,1/4,1/4$，所以
+$$
+ W_1^G=2\cdot\tfrac12+1\cdot\tfrac14+3\cdot\tfrac14=2.
+$$
+从 $0$ 向 $1$ 送 $1/4$，向 $3$ 送 $1/4$，费用为 $\frac14\cdot2+\frac14\cdot6=2$；再分别在 $2,3$ 对角留置各 $1/4$，得到正确边缘。边长 $3$ 的最后一条边虽然远，但仍必须送过净余量 $1/4$。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2** 以 $o$ 为根，叶子余量分别为 $1/2,-3/4,1/4$。切割式给
+$$
+ W_1^G=1\cdot\tfrac12+2\cdot\tfrac34+4\cdot\tfrac14=3.
+$$
+取 $\phi(o)=0$、$\phi(A)=1$、$\phi(B)=-2$、$\phi(C)=4$。逐边势差绝对值不超过边长，且 $\sum_v\phi(v)b_v=3$，因此势是同值证据。原计划可将 $A$ 的 $1/2$ 搬向 $B$、从 $C$ 向 $B$ 搬 $1/4$、在 $C$ 留下 $1/4$；前两项费用为 $\frac12(1+2)$ 和 $\frac14(4+2)$，合计 $3$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3** 第一种流将一单位沿直接边 $A\to C$ 搬过，费用 $3$；第二种沿 $A\to B\to C$ 各送一单位，费用 $2$。两种流的散度都是 $b_A=1,b_B=0,b_C=-1$，但使用的边不同。对两份点质量，唯一可能的直接配对是从 $A$ 到 $C$ 的一整单位，地面费用为 $\min(3,1+1)=2$，故第二种达最优。第一种比第二种多出的差值流是在三角形上绕行的守恒流（带符号），不改变任何顶点的净收发量。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4** 对每条边，$|\delta_v(S_e)-\delta_w(S_e)|$ 为 $1$ 当且仅当 $S_e$ 恰含 $v,w$ 之一，否则为 $0$。树的唯一简单路径穿过该边恰当删除此边会将 $v,w$ 分到两侧。所以得到路径长度。换根后每条边的一侧不是原来的 $S_e$，就是它的补集。因两概率总质量相同，取补集只把切边差值乘 $-1$，绝对值保持。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5** 同一棵树各切割集合未变。写 $a_e=|\mu(S_e)-\nu(S_e)|$，则距离差等于 $\sum_e(\ell'_e-\ell_e)a_e$，取绝对值并用三角不等式得题设上界。若 $|\ell'_e-\ell_e|\le\varepsilon\ell_e$，这个界至多为 $\varepsilon\sum_e\ell_e a_e=\varepsilon W_1^G$；换言之新距离夹在 $(1-\varepsilon)W_1^G$ 与 $(1+\varepsilon)W_1^G$ 之间。零距离的情形也适用，不必除以 $W_1^G$。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1** 余量为 $(1/2,-1/2,1/2,-1/2)$，累计差为 $(1/2,0,1/2,0)$。值 $1/2$ 的累计差带有总长 $2+4=6$，值 $0$ 只带着总长 $1+1=2$，所以唯一中位数是 $m=1/2$。顺向参考下 $f=(0,-1/2,0,-1/2)$，从 $3$ 向 $2$、从 $1$ 向 $4$ 各送 $1/2$，费用均为 $1/2$。配对的总费用为 $1$，与中位数公式一致。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2** $F$ 的值仍是两个 $0$ 与两个 $1/2$，但两个值的总权重各为 $2$，故任意 $m\in[0,1/2]$ 都是中位数，费用为 $1$。端点 $m=0$ 的流为 $(1/2,0,1/2,0)$，全走顺向；端点 $m=1/2$ 的流为 $(0,-1/2,0,-1/2)$，全走反向。一般 $m$ 给两种端点流按权重 $1-2m$、$2m$ 的混合，且对应的两个配对也可按这些权重混合。边长全相等时这两种搬法用的路线不同，长度却相同。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3** 除不影响弧长积分的端点，$F(x)$ 在 $0<x<a$ 为 $1$、在 $a<x<L$ 为 $0$。若 $a<L/2$，中位数是 $0$，费用 $a$；若 $a>L/2$，中位数是 $1$，费用 $L-a$。若 $a=L/2$，$[0,1]$ 每一点都是中位数，费用恒为 $L/2$。因此量出的恰为两份点质量之间的较短弧长 $\min(a,L-a)$。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4** $F(x)=1-x/L$（$0<x<L$），弧长上中位数为 $1/2$。于是
+$$
+ \int_0^L|F(x)-1/2|\,dx
+   =2\int_0^{L/2}(1/2-x/L)\,dx=L/4.
+$$
+从点质量送往均匀概率没有可以改变的源位置。直接积分最短弧长，费用为 $L^{-1}\int_0^L\min(x,L-x)\,dx=L^{-1}2\int_0^{L/2}x\,dx=L/4$。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5** 在有限个 $F_i$ 中，按数值排序并累加对应的边长，第一次达到总长一半的那个 $F_i$ 是加权中位数。取它为 $m$，则这条边的最优净流为零；删掉该边不会影响剩下边流的可行性及费用，于是路径图的最低费用不超过原环。另一方面删边只会使最短距离不减，因此路径费用至少是原环费用，两边相等。反例是边长都为 $1$ 的四点环，从顶点 $1$ 到相邻的顶点 $2$ 原本只需 $1$；若正好删掉它们之间的边，便必须走其余三条边，费用为 $3$。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1 解。** 此时 $T_t(x)=(1-t+ta)x$，行列式是 $(1-t+ta)^d$。故
+$$
+ \mathcal H(\rho_t)-\mathcal H(\rho_0)=-d\log(1-t+ta),
+ \quad
+ \mathcal H''(t)=\frac{d(a-1)^2}{(1-t+ta)^2},
+ \qquad
+ W^2=(a-1)^2\int\|x\|^2\rho_0(x)\,dx .
+$$
+分母恒正，所以二阶导数为零当且仅当 $a=1$。此时映射为恒等，输运距离也为零。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2 解。** 由 $T_t(x)=x+tb$ 的单位 Jacobian，三份密度的熵相同。逐点展开平方得到
+$$
+ \|x+tb\|^2=(1-t)\|x\|^2+t\|x+b\|^2-t(1-t)\|b\|^2.
+$$
+对此式积分并乘 $\kappa/2$，再加初始熵。由于平移梯度凸且 $W^2=\int\|b\|^2\rho_0=\|b\|^2$，正好得到 (22.5) 的等号。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3 解。** 终点映射的行列式为 $2\cdot(1/2)=1$，所以终点与初始熵相等。但在 $t=1/2$，位移映射在两坐标方向的伸缩率分别为 $3/2$ 和 $3/4$，乘积为 $9/8$。因此
+$$
+ \mathcal H(\rho_{1/2})-\mathcal H(\rho_0)=-\log(9/8)<0 .
+$$
+沿途的熵严格下降到弦线下方，这与终点相同并不矛盾：行列式在两坐标方向线性插值后再相乘，与直接混合两个端点的行列式不是同一个运算。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4 解。** 沿 $y$ 到 $x$ 的线段，用 $DT_t\ge(1-t+tc)I$ 得
+$$
+ (T_t(x)-T_t(y))\cdot(x-y)\ge (1-t+tc)\|x-y\|^2 .
+$$
+若 $x\ne y$，用 Cauchy–Schwarz 并除以 $(1-t+tc)\|x-y\|$，得
+$$
+ \|x-y\|\le\frac{\|T_t(x)-T_t(y)\|}{1-t+tc}.
+$$
+当 $x=y$ 也自然成立。引理 22.1 保证映射全局满射，故这是其全局逆映射的 Lipschitz 界。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5 解。** 设两分布均取得同一个最小自由能值 $m$，但 $\rho_0dx\ne\rho_1dx$，于是其 Wasserstein 距离 $W>0$。中点属于给定集合，由 (22.5)
+$$
+ \mathcal F(\rho_{1/2})\le m-\frac\kappa8 W^2<m ,
+$$
+与最小性矛盾。线性混合封闭只保证 $(\rho_0+\rho_1)/2$ 在集合里，不能保证 $(T_{1/2})_\#\mu_0$ 在集合里；例如两份互为非零平移的同方差高斯，前者为双峰或非正态的混合，后者仍是同方差高斯。只掌握前章位移凸性，便不能以线性封闭替代所需的位移封闭。此处不主张自由能的其他凸性性质不能独立提供唯一性证明。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1 解。** 两高斯密度的对数比为
+$$
+ \log\frac{\rho(x)}{\gamma(x)}
+   =-\frac\kappa2(\|x-b\|^2-\|x\|^2)
+   =\kappa b\cdot x-\frac\kappa2\|b\|^2 .
+$$
+$\rho$ 下的均值为 $b$，故积分得 $H=\kappa\|b\|^2/2$。其梯度恒为 $\kappa b$，所以 $I=\kappa^2\|b\|^2$。平移配对的代价为 $\|b\|^2$；任意耦合的代价都至少是均值差平方（Jensen 不等式），所以 $W=\|b\|$。代入 (23.4) 得右侧恰为 $\kappa\|b\|^2/2$，在 (23.5) 两侧也都得到相同数值。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2 解。** 对数密度比及其梯度分别为
+$$
+ \log(\rho/\gamma)=-\log s+\frac{1-s^{-2}}2 x^2,
+ \qquad (\log(\rho/\gamma))'=(1-s^{-2})x .
+$$
+由于 $\int x^2\rho=s^2$，
+$$
+ H=\frac{s^2-1}2-\log s,\qquad I=(s-s^{-1})^2 .
+$$
+映射 $T(x)=x/s$ 从 $\rho$ 到 $\gamma$ 为凸梯度，故 $W=|s-1|$。当 $s=2$ 时，
+$$
+ H=\frac32-\log2,\quad \sqrt I=\frac32,\quad W=1 .
+$$
+三条界给 $1/2\le H\le 1$ 以及 $H\le9/8$。由于 $1/2<\log 2<1$（在 $[1,2]$ 积分 $x^{-1}$ 即证），这三个不等式都严格成立；此例中 HWI 的上界比对数 Sobolev 的更强。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3 解。** 函数 $g(r)=r\log r-r+1$ 在 $r>0$ 的导数为 $\log r$，二阶导数 $1/r>0$，故在 $r=1$ 取得唯一最小值零。对两份概率密度，令 $r=\rho/\gamma$，有
+$$
+ 0\le\int g(r)\gamma=\int\rho\log(\rho/\gamma)-\int\rho+\int\gamma=H .
+$$
+若 $H=0$，则非负被积函数为零 $\gamma$-几乎处处，从而 $r=1$ 且 $\rho=\gamma$ 几乎处处。反之显然。若不要求质量相等，例如 $\rho=\gamma/2$，则原来的对数比积分是 $-(\log2)/2<0$；此时应保留校正项 $-\int\rho+\int\gamma$，不能将其消去。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4 解。** 在给定归一化下，
+$$
+ H(f^2\gamma\mid\gamma)=\int f^2\log(f^2)\gamma,
+ \qquad
+ I(f^2\gamma\mid\gamma)=\int f^2\gamma\left\|\frac{2\nabla f}{f}\right\|^2
+                         =4\int\|\nabla f\|^2\gamma .
+$$
+代入 $H\le I/(2\kappa)$，得到
+$$
+ \int f^2\log(f^2)\gamma\le\frac2\kappa\int\|\nabla f\|^2\gamma .
+$$
+这次推导仍要求所得密度满足定理的正则输运条件，不是将这些技术条件自动消除。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5 解。** 平移映射从 $\gamma$ 到 $\rho$，位移恒为 $b$，为凸梯度并符合 (22.1)。逆平移同样正则；$\rho$ 的相对 Fisher 信息有限，因为 $\nabla\log(\rho/\gamma)=\nabla V(x)-\nabla V(x-b)$ 的范数至多为 $K\|b\|$。于是 $W=\|b\|$，(23.5) 右式给出所求界。
+
+独立地，换元 $x=y+b$ 得
+$$
+ H(\rho\mid\gamma)=\int\gamma(y)[V(y+b)-V(y)]\,dy .
+$$
+Hessian 下界保证 $V(y+b)-V(y)\ge\nabla V(y)\cdot b+\kappa\|b\|^2/2$。此外 $\nabla\gamma=-\gamma\nabla V$ 可积；对截断后的积分分部积分，边界项由密度在外层的质量与截断梯度控制，令半径趋于无穷得 $\int\nabla V\gamma=0$。积分 Taylor 下界，即再次得到 $H\ge\kappa\|b\|^2/2$。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**24.1** $H_\mu(t)=(-t)_+$。对 $\nu$，
+
+$$
+H_\nu(t)=
+\begin{cases}
+-t,&t\le-1,\\
+(1-t)/2,&-1<t<1,\\
+0,&t\ge1.
+\end{cases}
+$$
+
+区间外二者相等；当 $-1<t<0$ 时，差为 $(1+t)/2>0$；当 $0\le t<1$ 时，差为 $(1-t)/2>0$。二者均值为零，由定理24.1 得 $\mu\preceq_{\mathrm{cx}}\nu$。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**24.2** 均值均为零。对阈值 $t=-2,-1,0,1,2$，$H_\mu$ 的值依次为 $2,1,1/2,0,0$；$H_\nu$ 的值依次为 $2,5/4,1/2,1/4,0$。每个支持点上前者不超过后者，按有限铰链判据即得 $\mu\preceq_{\mathrm{cx}}\nu$；由于在 $t=-1$ 及 $1$ 处严格，反向凸序不成立。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**24.3** $Y$ 的均值为 $(6/7)(-1/2)+(1/7)3=0$，平方期望为 $(6/7)(1/4)+(1/7)9=3/2$。$X$ 则均值零、方差一。取 $t=-3/4$，只有 $X=1$ 的一半概率作贡献，所以 $H_\mu(t)=(1/2)(7/4)=7/8$；$Y$ 的两个可能值都超过阈值，故 $H_\nu(t)=\mathbb E Y+3/4=3/4$。破坏了铰链必要条件。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**24.4** 两分位数分别为 $Q_\mu(u)=2u-1$ 与 $Q_\nu(u)=4u-2$。积分得
+
+$$
+S_\mu(p)=p(1-p),\qquad S_\nu(p)=2p(1-p).
+$$
+
+二者均值均零，对于全部 $p\in[0,1]$ 有前者不超过后者，故由推论24.3 得 $\mu\preceq_{\mathrm{cx}}\nu$。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**24.5** 对任意凸 Lipschitz 函数，由条件 Jensen，
+
+$$
+\mathbb E[\varphi(X+Z)\mid X]
+\ge\varphi(\mathbb E[X+Z\mid X])=\varphi(X).
+$$
+
+这里独立性与 $\mathbb E Z=0$ 给 $\mathbb E[Z\mid X]=0$。取期望即得凸序；可积性保证全部凸 Lipschitz 函数的期望有限。真正需要的只是 $\mathbb E[Z\mid X]=0$，不要求 $Z$ 与 $X$ 独立。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**25.1** 以行顺序 $-1/2,1/2$ 和列顺序 $-1,0,1$，可取
+
+$$
+\pi=\begin{pmatrix}
+1/4&1/4&0\\
+0&1/4&1/4
+\end{pmatrix}.
+$$
+
+两行和分别是 $1/2$，列和为 $1/4,1/2,1/4$。第一行带终点位置的总和为 $-1/4=(1/2)(-1/2)$，第二行为 $1/4=(1/2)(1/2)$。故全部条件成立。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**25.2** 目标只有两个点，所以一行的条件均值唯一决定条件概率。若起点为 $x$，设向 $+2$ 的条件概率为 $a$，则 $2a-2(1-a)=x$，即 $a=(x+2)/4$。两行对应 $1/4,3/4$，乘各源概率 $1/2$ 得唯一表
+
+$$
+\pi=\begin{pmatrix}3/8&1/8\\1/8&3/8\end{pmatrix}.
+$$
+
+列和均为 $1/2$，故确可行。平方位移成本由恒等式为 $4-1=3$。普通输运把每个源点送同号的最近目标点，每点平方成本一，故总成本一；因为每个源点与任意目标的平方距离至少一，这已是全局最小。普通最优确定输运不是鞅耦合。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**25.3** 取阈值 $t=-3/4$，源铰链积分为 $7/8$，目标积分为 $3/4$，破坏凸序的必要条件，故不可能存在鞅耦合。直接从第一行看，起点 $-1$ 小于所有终点 $-1/2,3$，因此任何放在这些终点上的条件概率的均值至少为 $-1/2$，绝不可能等于 $-1$。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**25.4** 端点费用连线为 $\ell(x)=(x+3)/2$，在三个支持点满足 $\ell(y_j)\le z_j$（中点处 $3/2<3$），故由引理25.2 是下界。任意 $x\in[-1,1]$，只用端点混合可令均值为 $x$，而费用恰是该连线，所以 $\psi_z(x)=\ell(x)$。最小行分布为 $((1-x)/2,0,(1+x)/2)$，对三个所问位置分别为 $(3/4,0,1/4)$、$(1/2,0,1/2)$、$(1/4,0,3/4)$。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**25.5** 首段表为单行 $(1/2,1/2)$。中间边际两个分量均 $1/2$，所以串联公式把第二段两行各乘 $1/2$ 再除以 $1/2$，相当于直接相加两行，最终得到 $(1/2,1/2)$，终点为 $\pm2$，条件均值为零。第一段平方位移成本为 $1-0=1$，第二段为 $4-1=3$，和为四；总表从零送到 $\pm2$，平方位移成本确为四。
+
+</div>

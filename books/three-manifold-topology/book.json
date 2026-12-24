@@ -109,6 +109,126 @@
       "file": "19_product_thurston_norm_and_fibered_classes.md"
     },
     {
+      "id": "framed-link-fillings-and-integral-linking-matrices",
+      "file": "20_framed_link_fillings_and_integral_linking_matrices.md",
+      "title": "第二十章　给链环填充时，哪些子午线被一起约掉"
+    },
+    {
+      "id": "rational-link-surgery-and-meridian-linking-form",
+      "file": "21_rational_link_surgery_and_meridian_linking_form.md",
+      "title": "第二十一章　有理填充的配对不能直接拿整数关系矩阵去求逆"
+    },
+    {
+      "id": "acyclic-based-complexes-and-reidemeister-torsion",
+      "file": "22_acyclic_based_complexes_and_reidemeister_torsion.md",
+      "title": "第二十二章　同调已经为零，还能从边界矩阵读出什么"
+    },
+    {
+      "id": "lens-space-join-cells-and-reidemeister-torsion",
+      "file": "23_lens_space_join_cells_and_reidemeister_torsion.md",
+      "title": "第二十三章　透镜空间的三次边界保留了哪一个旋转量"
+    },
+    {
+      "id": "torus-bundle-cyclic-cover-torsion-growth",
+      "file": "24_torus_bundle_cyclic_cover_torsion_growth.md",
+      "title": "第二十四章　绕底圆越来越多次，挠同调的大小怎样增长"
+    },
+    {
+      "id": "surface-bundle-laurent-homology-module-and-reciprocity",
+      "file": "25_surface_bundle_laurent_homology_module_and_reciprocity.md",
+      "title": "第二十五章　无限循环覆盖只差一圈，为什么要用 Laurent 多项式记同调"
+    },
+    {
+      "id": "surface-bundle-integral-cup-pairing",
+      "file": "26_surface_bundle_integral_cup_pairing.md",
+      "title": "第二十六章　把杯积沿着一张纤维读出来"
+    },
+    {
+      "id": "symplectic-fixed-lattice-and-triple-cup",
+      "file": "27_symplectic_fixed_lattice_and_triple_cup.md",
+      "title": "第二十七章　不动的曲线也可能失去配对"
+    },
+    {
+      "id": "ideal-tetrahedron-cross-ratio-and-edge-equations",
+      "file": "28_ideal_tetrahedron_cross_ratio_and_edge_equations.md",
+      "title": "第二十八章　理想四面体只用一个复数，为什么粘合时要检查两件事"
+    },
+    {
+      "id": "ideal-bipyramid-flip-and-volume-additivity",
+      "file": "29_ideal_bipyramid_flip_and_volume_additivity.md",
+      "title": "第二十九章　把两块四面体换成三块，哪条新边把它们锁在一起"
+    },
+    {
+      "id": "horosphere-cusp-links-and-flat-tori",
+      "file": "30_horosphere_cusp_links_and_flat_tori.md",
+      "title": "第三十章　理想顶点切下的三角形，何时真的拼成一张平坦环面"
+    },
+    {
+      "id": "normalized-cusp-slopes-and-primitive-lattice-counts",
+      "file": "31_normalized_cusp_slopes_and_primitive_lattice_counts.md",
+      "title": "第三十一章　尖端截面可以任意缩小，怎样比较绕行斜率的真实长短"
+    },
+    {
+      "id": "torus-gluing-fiber-slopes-and-amalgam-centers",
+      "file": "32_torus_gluing_fiber_slopes_and_amalgam_centers.md",
+      "title": "第三十二章　接缝两边的圆纤维对不上，合并群为何不再有中心"
+    },
+    {
+      "id": "torus-gluing-peripheral-homology-and-torsion",
+      "file": "33_torus_gluing_peripheral_homology_and_torsion.md",
+      "title": "第三十三章　环面粘合矩阵的哪一项，真正控制一阶同调的挠部分"
+    },
+    {
+      "id": "tangle-branch-covers-and-pillowcase-slopes",
+      "file": "34_tangle_branch_covers_and_pillowcase_slopes.md",
+      "title": "第三十四章　球里有两条弧，为什么双分支覆盖的边界会成为环面"
+    },
+    {
+      "id": "two-bridge-link-covers-and-torsion-linking",
+      "file": "35_two_bridge_link_covers_and_torsion_linking.md",
+      "title": "第三十五章　两桥链环的双覆盖怎样同时记下斜率和分数配对"
+    },
+    {
+      "id": "seifert-surface-cutting-and-alexander-matrix",
+      "file": "36_seifert_surface_cutting_and_alexander_matrix.md",
+      "title": "第三十六章　沿结所围的曲面切开，为什么同调由一个 Laurent 矩阵记下"
+    },
+    {
+      "id": "cyclic-branched-cover-homology-and-symmetric-seifert-matrix",
+      "file": "37_cyclic_branched_cover_homology_and_symmetric_seifert_matrix.md",
+      "title": "第三十七章　循环覆盖填回分支圆，为什么二重情形留下对称矩阵"
+    },
+    {
+      "id": "prime-power-branched-cover-and-finite-field-elementary-divisors",
+      "file": "38_prime_power_branched_cover_and_finite_field_elementary_divisors.md",
+      "title": "第三十八章　素数幂重的分支覆盖，为什么一定看不到同一个素数的同调"
+    },
+    {
+      "id": "cyclic-cover-resultants-and-mahler-growth",
+      "file": "39_cyclic_cover_resultants_and_mahler_growth.md",
+      "title": "第三十九章　覆盖的层数越来越多，挠同调阶怎样由 Alexander 多项式的根控制"
+    },
+    {
+      "id": "odd-primary-linking-diagonalization-and-metabolizers",
+      "file": "40_odd_primary_linking_diagonalization_and_metabolizers.md",
+      "title": "第四十章　奇素数挠链环配对怎样化成一列分数，以及什么时候半数方向能够相消"
+    },
+    {
+      "id": "rational-homology-ball-boundary-linking-obstruction",
+      "file": "41_rational_homology_ball_boundary_linking_obstruction.md",
+      "title": "第四十一章　一个三维流形若能填成有理同调球，挠链环为何必须有半数方向相消"
+    },
+    {
+      "id": "negative-plumbing-chains-continued-fractions-and-linking",
+      "file": "42_negative_plumbing_chains_continued_fractions_and_linking.md",
+      "title": "第四十二章　圆盘丛连成一条负交链时，负连分数怎样同时给出边界群与链环"
+    },
+    {
+      "id": "star-plumbing-schur-complement-signature-and-fiber-order",
+      "file": "43_star_plumbing_schur_complement_signature_and_fiber_order.md",
+      "title": "第四十三章　多条负交链围绕一个中心，怎样只用一个有理数读出正负指数和中心边界类"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

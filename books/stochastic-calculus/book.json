@@ -129,6 +129,56 @@
       "title": "第二十三章　局部时走一格，现实中要等多久"
     },
     {
+      "id": "malliavin-derivative-and-gaussian-duality",
+      "file": "24_malliavin_derivative_and_gaussian_duality.md",
+      "title": "第二十四章　挪动整条布朗路径，怎样给终值求导"
+    },
+    {
+      "id": "clark-ocone-adapted-gradient-representation",
+      "file": "25_clark_ocone_adapted_gradient_representation.md",
+      "title": "第二十五章　终值可以依赖未来，为什么积分系数不用未来"
+    },
+    {
+      "id": "brownian-positive-occupation-and-arcsine-law",
+      "file": "26_brownian_positive_occupation_and_arcsine_law.md",
+      "title": "第二十六章　布朗运动在正半轴待多久：两只时钟给出的反正弦律"
+    },
+    {
+      "id": "brownian-bridge-cyclic-ranks-and-occupation",
+      "file": "27_brownian_bridge_cyclic_ranks_and_occupation.md",
+      "title": "第二十七章　把布朗桥转一个圈：占据时间等于随机秩"
+    },
+    {
+      "id": "bessel-radii-squared-diffusions-and-boundary",
+      "file": "28_bessel_radii_squared_diffusions_and_boundary.md",
+      "title": "第二十八章　多维布朗运动的半径、平方半径与零边界"
+    },
+    {
+      "id": "bes3-doob-transform-and-positive-conditioning",
+      "file": "29_bes3_doob_transform_and_positive_conditioning.md",
+      "title": "第二十九章　三维 Bessel 半径为何是长期保持正值的布朗路径"
+    },
+    {
+      "id": "euler-maruyama-strong-error-and-sharpness",
+      "file": "30_euler_maruyama_strong_error_and_sharpness.md",
+      "title": "第三十章　随机欧拉法怎样沿同一条布朗路径逼近"
+    },
+    {
+      "id": "scalar-milstein-and-missing-levy-area",
+      "file": "31_scalar_milstein_and_missing_levy_area.md",
+      "title": "第三十一章　补上平方增量以后，为什么还可能缺一块面积"
+    },
+    {
+      "id": "reflected-diffusion-invariant-density-and-neumann-poisson",
+      "file": "32_reflected_diffusion_invariant_density_and_neumann_poisson.md",
+      "title": "第三十二章　有反射边界的扩散，怎样直接求平衡密度和时间平均"
+    },
+    {
+      "id": "reflected-diffusion-occupation-clt-and-regulator-rates",
+      "file": "33_reflected_diffusion_occupation_clt_and_regulator_rates.md",
+      "title": "第三十三章　反射扩散的时间平均怎样波动，边界推动又有多快"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

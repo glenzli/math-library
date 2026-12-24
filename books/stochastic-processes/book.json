@@ -154,6 +154,46 @@
       "title": "第二十八章　只记回到几座站的时刻，距离不变，走的时间却变了"
     },
     {
+      "id": "empirical-occupation-and-flow-large-deviations",
+      "file": "29_empirical_occupation_and_flow_large_deviations.md",
+      "title": "第二十九章　一条长路径走得反常，停留与跳转分别付多少代价"
+    },
+    {
+      "id": "reversible-occupation-rate-and-reward-spectrum",
+      "file": "30_reversible_occupation_rate_and_reward_spectrum.md",
+      "title": "第三十章　只看各站停了多久，可逆链怎样把跳转消掉"
+    },
+    {
+      "id": "joint-jump-reward-covariance-and-central-limit",
+      "file": "31_joint_jump_reward_covariance_and_central_limit.md",
+      "title": "第三十一章　停留和跳转同时记账，怎样算出波动"
+    },
+    {
+      "id": "finite-chain-reward-moderate-deviations",
+      "file": "32_finite_chain_reward_moderate_deviations.md",
+      "title": "第三十二章　越过平方根的远尾，何时仍由同一份方差支配"
+    },
+    {
+      "id": "finite-ctmc-endpoint-bridges-and-exact-uniformization",
+      "file": "33_finite_ctmc_endpoint_bridges_and_exact_uniformization.md",
+      "title": "第三十三章　只知道一条连续时间链的两端，怎样补出中间的随机路径"
+    },
+    {
+      "id": "bridge-occupation-jump-counts-and-transition-scores",
+      "file": "34_bridge_occupation_jump_counts_and_transition_scores.md",
+      "title": "第三十四章　没有记录中间跳转，怎样估计停留时间和跳转率"
+    },
+    {
+      "id": "nonreversible-chain-additive-variance-symmetrization",
+      "file": "35_nonreversible_chain_additive_variance_symmetrization.md",
+      "title": "第三十五章　非可逆连续时间链的时间平均方差与对称化"
+    },
+    {
+      "id": "circulation-strength-and-cycle-variance-modes",
+      "file": "36_circulation_strength_and_cycle_variance_modes.md",
+      "title": "第三十六章　环流的强弱、方向频率与混合速度的区别"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

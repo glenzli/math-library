@@ -30,6 +30,29 @@
 21. [Dirichlet 共轭点与 Morse 指数](21_dirichlet_conjugate_points_and_morse_index.md)
 22. [从周期格得到 Liouville–Arnold 作用角坐标](22_liouville_arnold_action_angle_from_period_lattices.md)
 23. [整仿射坐标的转换与环面 monodromy](23_integral_affine_transitions_and_torus_monodromy.md)
+24. [为每条环面找到原点，什么时候还能把它们摆成 Lagrange 截面](24_cotangent_lattice_quotients_and_basic_twists.md)
+25. [环面丛的曲率：有时没有截面，有时连指定的辛形式也不存在](25_torus_bundle_curvature_and_global_section_obstructions.md)
+26. [紧支撑 Hamilton 流的端点作用与 Calabi 同态](26_compact_hamiltonian_action_and_calabi_homomorphism.md)
+27. [严格接触提升与圆纤维的周期障碍](27_strict_contact_lifts_and_circle_period_obstructions.md)
+28. [剪掉动量图的一角，为什么会多出一张球面](28_symplectic_cut_and_toric_corner_blow_up.md)
+29. [同一条边两端的切割要共享长度](29_multiple_toric_corner_cuts_and_edge_limits.md)
+
+30. [线性 Lefschetz 分解、本原形式与下降系数](30_linear_lefschetz_strings_and_primitive_forms.md)
+31. [Kodaira–Thurston 流形与 Hard Lefschetz 失败](31_kodaira_thurston_and_failure_of_hard_lefschetz.md)
+32. [换一个正则水平值，约化辛形式为何只沿一条直线变化](32_regular_circle_reduction_and_linear_form_classes.md)
+33. [把射影平面的动量三角形斜着切，体积密度为何只在墙上折弯](33_projective_circle_volume_density_and_walls.md)
+
+34. [三张 Lagrange 平面之间的关系，怎样变成一个二次型](34_lagrangian_triple_signature_and_graph_congruence.md)
+35. [换几张图坐标，为什么 Maslov 的穿越计数仍相同](35_lagrangian_signature_cocycle_and_relative_maslov_index.md)
+
+36. [辛路径从恒等矩阵出发，为什么起点的穿越只能记一半](36_half_endpoint_maslov_and_conley_zehnder_crossings.md)
+37. [只要路径远离特征值负一，怎样从终点的 Cayley 矩阵读取指标](37_symplectic_cayley_charts_and_conley_zehnder_parity.md)
+
+38. [近恒等的辛变换，为什么可以用中点上的闭一形式来表示](38_torus_midpoint_generating_forms_and_flux.md)
+39. [小 Hamilton 变换为何至少有这么多不动点，它们的辛指标怎样从 Hessian 读出](39_small_hamiltonian_torus_fixed_points_and_cz_index.md)
+
+40. [把很大的 Hamilton 变换切成小段，怎样把闭合轨道变成一个有限维临界点问题](40_mixed_generating_functions_and_broken_torus_action.md)
+41. [作用量虽然没有最低点，为什么仍能强迫环面 Hamilton 变换有许多不动点](41_quadratic_at_infinity_morse_and_global_torus_arnold_bound.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -50,3 +73,11 @@
 第二十章用行列式平方定义 Maslov 绕数并从对称酉矩阵证明穿越型计数；第二十一章把 Dirichlet 二次型的负方向跃迁精确识别为共轭点，并同该 Maslov 计数比较。
 
 第二十二章从正则紧纤维的周期格证明 Liouville–Arnold 作用角坐标；第二十三章用整仿射过渡分离周期格的单值障碍与作用一形式的正合性。
+
+第三十四章用不依赖矩阵可逆性的合同变换计算 Lagrange 三元二次型；第三十五章从四点余循环严格拼接局部图签名差，得到与绕数一致的相对 Maslov 指标并处理非正则穿越。
+
+第三十六章将局部 Maslov 签名拼接延至半端点，定义辛图的 Conley–Zehnder 指标并明算旋转与双曲块；第三十七章用 Cayley 图求完整局部签名，通过分段正则化和行列式变号给出一般路径的指标奇偶。
+
+第三十八章以近恒等环面变换的中点图识别辛性为闭一形式，算位移缩放路径之通量与小图 Hamilton 终点判据；第三十九章证明小图不动点的 Morse 计数下界、缩放路径 Conley–Zehnder 指标及局部符号。
+
+第四十、四十一章由短时混合坐标生成函数拼接可缩闭轨道的离散作用量，证明 Hessian 核对应；截断为无穷远二次型后计算相对同调与 Morse 指标平移，得平坦环面任意非退化 Hamilton 终点的可缩不动点整体下界。

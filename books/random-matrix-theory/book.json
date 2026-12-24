@@ -99,6 +99,46 @@
       "title": "第十七章　样本协方差的主方向，到底和尖峰有多近"
     },
     {
+      "id": "hermitian-diffusions-and-dyson-coordinates",
+      "file": "18_hermitian_diffusions_and_dyson_coordinates.md",
+      "title": "第十八章　矩阵元素各自抖动，为何特征值之间会互相推开"
+    },
+    {
+      "id": "dyson-noncollision-and-two-eigenvalue-gaps",
+      "file": "19_dyson_noncollision_and_two_eigenvalue_gaps.md",
+      "title": "第十九章　特征值能靠得很近，为什么始终不会碰上"
+    },
+    {
+      "id": "complex-ginibre-schur-and-circular-law",
+      "file": "20_complex_ginibre_schur_and_circular_law.md",
+      "title": "第二十章　非 Hermitian 高斯矩阵的谱为何铺成圆盘"
+    },
+    {
+      "id": "ginibre-radial-gamma-and-edge-counts",
+      "file": "21_ginibre_radial_gamma_and_edge_counts.md",
+      "title": "第二十一章　圆盘边缘还有点，怎么区分溢出和最外一颗"
+    },
+    {
+      "id": "ginibre-trace-wick-cycles-and-joint-gaussians",
+      "file": "22_ginibre_trace_wick_cycles_and_joint_gaussians.md",
+      "title": "第二十二章　许多闭路相加，为什么不同次的迹有独立的高斯极限"
+    },
+    {
+      "id": "ginibre-smooth-radial-statistics-and-centering",
+      "file": "23_ginibre_smooth_radial_statistics_and_centering.md",
+      "title": "第二十三章　只读谱点半径，光滑统计量的波动有多大"
+    },
+    {
+      "id": "gaussian-gram-bartlett-factorization-and-determinant-moments",
+      "file": "24_gaussian_gram_bartlett_factorization_and_determinant_moments.md",
+      "title": "第二十四章　高斯 Gram 矩阵的 Bartlett 分解与行列式矩"
+    },
+    {
+      "id": "complex-wishart-laguerre-kernel-and-smallest-eigenvalue",
+      "file": "25_complex_wishart_laguerre_kernel_and_smallest_eigenvalue.md",
+      "title": "第二十五章　复 Wishart 的 Laguerre 核与最小特征值精确分布"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

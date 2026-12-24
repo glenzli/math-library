@@ -114,6 +114,46 @@
       "title": "第二十章　有几条资源限制，才需要在哪几个状态投硬币"
     },
     {
+      "id": "constrained-average-occupations-unichain",
+      "file": "21_constrained_average_occupations_unichain.md",
+      "title": "第二十一章　短期超支可以忘掉，长期平均资源怎样入账"
+    },
+    {
+      "id": "vanishing-discount-resource-constraints",
+      "file": "22_vanishing_discount_resource_constraints.md",
+      "title": "第二十二章　折扣越来越慢时，刚好用光的额度会卡在哪里"
+    },
+    {
+      "id": "finite-horizon-lq-and-riccati-identity",
+      "file": "23_finite_horizon_lq_and_riccati_identity.md",
+      "title": "第二十三章　有限时段的线性二次调节，可从终点倒推"
+    },
+    {
+      "id": "kalman-filter-and-lqg-separation",
+      "file": "24_kalman_filter_and_lqg_separation.md",
+      "title": "第二十四章　只见到带噪读数，最优滤波和调节还能分开吗"
+    },
+    {
+      "id": "finite-inventory-convex-base-stock",
+      "file": "25_finite_inventory_convex_base_stock.md",
+      "title": "第二十五章　不收固定开单费时，为什么总能补到一条库存线"
+    },
+    {
+      "id": "fixed-setup-inventory-and-k-convexity",
+      "file": "26_fixed_setup_inventory_and_k_convexity.md",
+      "title": "第二十六章　有了固定开单费，为什么一条线变成两条"
+    },
+    {
+      "id": "static-expected-shortfall-and-precommitment",
+      "file": "27_static_expected_shortfall_and_precommitment.md",
+      "title": "第二十七章　只控制总成本的上尾，为什么要记住过去的账"
+    },
+    {
+      "id": "nested-expected-shortfall-and-rectangular-risk",
+      "file": "28_nested_expected_shortfall_and_rectangular_risk.md",
+      "title": "第二十八章　每一步都重新看尾部，会得到什么策略"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

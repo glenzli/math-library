@@ -27,6 +27,39 @@
 19. [怎样从稳定筹码中留下真正的群](19_burning_test_and_recurrent_sandpile_group.md)
 20. [把再现筹码换成停车数，怎样一边燃烧一边长出树](20_graph_parking_functions_and_burning_tree_bijection.md)
 21. [筹码层数为什么能用 Tutte 多项式整张数出来](21_sandpile_levels_and_tutte_activity.md)
+22. [知道一条边的概率，怎样再数同时出现的几条边](22_transfer_currents_and_spanning_tree_edge_laws.md)
+23. [钉住一条边，或者只给它多一点权](23_spanning_tree_conditioning_and_weight_response.md)
+24. [闭曲面上的环流怎样选一个最省能量的代表](24_surface_harmonic_currents_and_weighted_hodge.md)
+25. [穿过同一条边的对偶流，怎样把能量矩阵翻成逆矩阵](25_dual_hodge_star_and_period_energy_response.md)
+26. [给边端加一个标签，数出覆盖曲面的面](26_voltage_graph_lifts_and_branched_surface_covers.md)
+27. [偶数完全二分图的四边面与双色对偶](27_even_complete_bipartite_quadrangulations_and_dual_colors.md)
+28. [只把一部分边作对偶，曲面会增加几个把手](28_partial_duals_and_boundary_component_genus.md)
+29. [平面部分对偶何时还在平面上](29_planar_partial_duals_and_monochromatic_cycles.md)
+30. [无零流：从树上的守恒到 Tutte 代值](30_nowhere_zero_flows_and_tutte_evaluation.md)
+31. [给平面图的面着色，怎样得到边上的无零流](31_planar_dual_colorings_and_flow_potentials.md)
+
+32. [有符号对偶关联矩阵与曲面定向](32_signed_dual_incidence_and_orientability.md)
+33. [有符号子式与曲面一次同调的二阶挠](33_signed_incidence_minors_and_surface_torsion.md)
+34. [图除子的根约化与着火顺序](34_graph_divisors_and_root_reduced_representatives.md)
+35. [图的 Riemann–Roch 与全序障碍](35_graph_riemann_roch_and_ordered_obstructions.md)
+36. [图的调和态射与除子推拉](36_harmonic_graph_morphisms_and_divisor_transfer.md)
+37. [图的 Riemann–Hurwitz 与除子 gonality](37_graph_riemann_hurwitz_and_divisorial_gonality.md)
+38. [带子半扭一下，为什么只需要改交错矩阵的对角](38_twisted_ribbon_bouquets_diagonal_interlacement_and_euler_genus.md)
+39. [四价图每个口子换一次线，最后会有多少圈](39_euler_circuit_transitions_and_extended_circuit_nullity.md)
+40. [二元圈割交叠：为什么生成树的奇偶由一份零空间决定](40_binary_bicycles_and_critical_group_two_torsion.md)
+41. [Tutte 多项式在负一处：哪些偶圈能抵消，哪些会留下](41_tutte_minus_one_and_binary_characteristic_gauss_sum.md)
+42. [临界群的配对：一次电势计算为什么留下一个分数](42_critical_group_monodromy_pairing_and_resistance.md)
+43. [圈格与割格的判别配对：平面对偶保留群，却把分数变号](43_integral_cycle_cut_discriminants_and_planar_anti_isometry.md)
+44. [完全二分图的临界群：把同一侧的顶点相减](44_complete_bipartite_critical_groups_and_resistances.md)
+45. [割点把临界群正交拆开，却不一定缩短两点间的电阻](45_cut_vertex_orthogonal_splitting_and_cactus_pairings.md)
+46. [模素数的零空间：哪些解能提升到模素数平方](46_critical_group_prime_nullspace_and_first_lifting_obstruction.md)
+47. [逐层提升零空间：用高阶配对分辨每一个素数幂](47_liftable_nullspaces_and_higher_prime_pairings.md)
+48. [每条边都细分成若干段：旧临界群怎样嵌进新临界群](48_uniform_edge_subdivision_and_critical_group_extensions.md)
+49. [仅拉长一条边：临界群在一个素数上的秩怎样跳变](49_single_edge_subdivision_and_prime_rank_jumps.md)
+50. [第五十章　带符号的全子式矩阵树定理：不同根集合怎样在森林中配对](50_all_minors_matrix_tree_and_forest_matching_signs.md)
+51. [第五十一章　圆盘边界的响应矩阵与非交叉森林：Schur 补的子式为什么非负](51_boundary_response_minors_and_noncrossing_groves.md)
+52. [第五十二章　局部星形消元与边界电阻度量：Schur 补保存了什么](52_boundary_schur_reductions_and_resistance_metric.md)
+53. [第五十三章　加性树度量的四点条件与叶端重建：什么时候边界数据能恢复整棵树](53_four_point_tree_metrics_and_leaf_reconstruction.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -43,3 +76,9 @@
 第十四章用模二交错矩阵计算带状花束的亏格与边界圈；第十五章借整数交叉格的主子式计数生成拟树，并由反对称谱推出亏格系数的对数凹性。
 
 第十六章从关联矩阵证明加权多根森林公式，并把随机生成树边概率与二次型联系起来；第十七章在线性代数的整格层面建立平面对偶临界群同构。
+
+第二十二章以转移电流主子式求随机生成树的包含律及平面对偶补集；第二十三章用秩一修正描述边条件、删缩与改权。
+
+第二十八章用两套边界置换和组成关系计算部分对偶的亏格；第二十九章用双色分块图与圈空间正合列推导何时部分对偶仍平面。
+
+第三十八章在带状花束的交错矩阵中加入半扭转的对角，统一计算边界与 Euler 亏格；第三十九章把四价图的三个过渡译成带子，证明扩展圈–零度公式与欧拉回路反转的局部补图。

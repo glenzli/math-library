@@ -79,6 +79,46 @@
       "title": "第十三章　修正一个空间以后，再去看下一个空间，收缩怎样计算"
     },
     {
+      "id": "chebyshev-smoothing-and-certified-spectral-windows",
+      "file": "14_chebyshev_smoothing_and_certified_spectral_windows.md",
+      "title": "第十四章　几次平滑一起设计，为什么比反复用同一步更快"
+    },
+    {
+      "id": "coarse-space-angles-and-polynomial-two-grid-certificates",
+      "file": "15_coarse_space_angles_and_polynomial_two_grid_certificates.md",
+      "title": "第十五章　低谱有一截不在粗空间，会给两网格留下多少误差"
+    },
+    {
+      "id": "periodic-poisson-alias-pairs-and-exact-coarse-symbols",
+      "file": "16_periodic_poisson_alias_pairs_and_exact_coarse_symbols.md",
+      "title": "第十六章　粗网格把哪两条波纹看成同一条"
+    },
+    {
+      "id": "weighted-jacobi-two-grid-exact-factor-and-many-sweeps",
+      "file": "17_weighted_jacobi_two_grid_exact_factor_and_many_sweeps.md",
+      "title": "第十七章　周期两网格的一轮误差，为什么恰好剩九分之一"
+    },
+    {
+      "id": "hierarchical-harmonic-hats-and-energy-orthogonality",
+      "file": "18_hierarchical_harmonic_hats_and_energy_orthogonality.md",
+      "title": "第十八章　所有层的调和帽函数，为什么能在能量内积里完全正交"
+    },
+    {
+      "id": "weighted-chain-green-kernel-and-hierarchical-covariances",
+      "file": "19_weighted_chain_green_kernel_and_hierarchical_covariances.md",
+      "title": "第十九章　层次基怎样把逆矩阵、行列式和局部涨落一起读出来"
+    },
+    {
+      "id": "graph-aggregation-weak-approximation-and-two-grid-convergence",
+      "file": "20_graph_aggregation_weak_approximation_and_two_grid_convergence.md",
+      "title": "第二十章　将若干图顶点合成一块，怎样证明粗网格仍能接住低能量误差"
+    },
+    {
+      "id": "adaptive-aggregate-eigenmodes-and-contrast-independent-bounds",
+      "file": "21_adaptive_aggregate_eigenmodes_and_contrast_independent_bounds.md",
+      "title": "第二十一章　哪几个块内方向必须升到粗空间，可以让局部特征值自己决定吗"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

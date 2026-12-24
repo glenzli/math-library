@@ -99,6 +99,106 @@
       "title": "第十七章　有限饱和怎样读出无变量重写的全部后代"
     },
     {
+      "id": "polynomial-interpretations-and-exact-orientation-checks",
+      "file": "18_polynomial_interpretations_and_exact_orientation_checks.md",
+      "title": "第十八章　复制了变量，也可以用多项式证明重写停止"
+    },
+    {
+      "id": "triangular-matrix-interpretations-and-polynomial-derivation-bounds",
+      "file": "19_triangular_matrix_interpretations_and_polynomial_derivation_bounds.md",
+      "title": "第十九章　把变化放进矩阵，终止证明还能给出多少步"
+    },
+    {
+      "id": "lexicographic-path-order-and-well-foundedness",
+      "file": "20_lexicographic_path_order_and_well_foundedness.md",
+      "title": "第二十章　字典路径序与项树的良基性"
+    },
+    {
+      "id": "nested-ackermann-rewriting-and-derivation-growth",
+      "file": "21_nested_ackermann_rewriting_and_derivation_growth.md",
+      "title": "第二十一章　嵌套 Ackermann 改写与步数下界"
+    },
+    {
+      "id": "higman-subsequence-order-and-finite-obstructions",
+      "file": "22_higman_subsequence_order_and_finite_obstructions.md",
+      "title": "第二十二章　在无限多种有限字里，为什么一定有可嵌入的一对"
+    },
+    {
+      "id": "kruskal-ordered-tree-embeddings-and-finite-bases",
+      "file": "23_kruskal_ordered_tree_embeddings_and_finite_bases.md",
+      "title": "第二十三章　树比字多了分叉，有限模式的结论还成立吗"
+    },
+    {
+      "id": "dickson-multiset-order-and-explicit-antichain-operations",
+      "file": "24_dickson_multiset_order_and_explicit_antichain_operations.md",
+      "title": "第二十四章　Dickson 引理：用坐标反链表示无限多重集模式"
+    },
+    {
+      "id": "vector-multiset-rewriting-and-backward-upset-closure",
+      "file": "25_vector_multiset_rewriting_and_backward_upset_closure.md",
+      "title": "第二十五章　从向上闭的目标倒着计算：多重集改写的有限饱和"
+    },
+    {
+      "id": "regular-term-trees-and-ordered-unfoldings",
+      "file": "26_regular_term_trees_and_ordered_unfoldings.md",
+      "title": "第二十六章　有限张图能写出怎样的无限项"
+    },
+    {
+      "id": "cyclic-unification-and-principal-graph-solutions",
+      "file": "27_cyclic_unification_and_principal_graph_solutions.md",
+      "title": "第二十七章　允许循环项时，合一怎样交出能生成所有解的图"
+    },
+    {
+      "id": "top-down-tree-automata-and-path-closure",
+      "file": "28_top_down_tree_automata_and_path_closure.md",
+      "title": "第二十八章　事情先分给哪棵子树，会改变哪些树能被识别"
+    },
+    {
+      "id": "subtree-exchange-and-triple-state-certificates",
+      "file": "29_subtree_exchange_and_triple_state_certificates.md",
+      "title": "第二十九章　用三份根读数，核对换枝后会不会拒绝"
+    },
+    {
+      "id": "tree-myhill-nerode-and-hole-depth-minimization",
+      "file": "30_tree_myhill_nerode_and_hole_depth_minimization.md",
+      "title": "第三十章　把树放进哪一个槽，才能区分两个根状态"
+    },
+    {
+      "id": "productive-cycles-and-finite-tree-language-certificates",
+      "file": "31_productive_cycles_and_finite_tree_language_certificates.md",
+      "title": "第三十一章　看见环不等于可无限增长，哪些环真能泵高树"
+    },
+    {
+      "id": "infinite-ranked-terms-and-prefix-completion",
+      "file": "32_infinite_ranked_terms_and_prefix_completion.md",
+      "title": "第三十二章　只确定有限深度，怎样得到一棵真正的无穷项树"
+    },
+    {
+      "id": "strong-infinitary-reductions-and-normal-form-limits",
+      "file": "33_strong_infinitary_reductions_and_normal_form_limits.md",
+      "title": "第三十三章　极限看起来已停了，为什么还要记每一步改在多深"
+    },
+    {
+      "id": "size-change-graphs-and-thread-descent",
+      "file": "34_size_change_graphs_and_thread_descent.md",
+      "title": "第三十四章　参数互换以后，还能追踪哪一个量一直下降"
+    },
+    {
+      "id": "idempotent-size-change-closure-and-ramsey-criterion",
+      "file": "35_idempotent_size_change_closure_and_ramsey_criterion.md",
+      "title": "第三十五章　无穷下降能不能只检查有限多个重复图"
+    },
+    {
+      "id": "multiset-extension-and-replacement-forests",
+      "file": "36_multiset_extension_and_replacement_forests.md",
+      "title": "第三十六章　有限多重集替换的下降：从一次消去到整片替换森林"
+    },
+    {
+      "id": "multiset-path-order-on-permutation-classes",
+      "file": "37_multiset_path_order_on_permutation_classes.md",
+      "title": "第三十七章　参数交换不破坏下降：在置换等价类上构造多重集路径序"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

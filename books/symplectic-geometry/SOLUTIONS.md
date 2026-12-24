@@ -1217,3 +1217,647 @@ $$
 当 $I_1=3$，返回等价于 $3t$、$2t$ 都为整数。由于它们相减是 $t$，须有 $t\in\mathbb Z$；反过来 $t=1$ 可返回，故最小正周期为一。当 $I_1=\sqrt2$，若有正周期，则 $2t=k$ 是正整数且 $\sqrt2\,t=k/\sqrt2$ 也是整数，这与 $\sqrt2$ 无理矛盾。故这条环面上的该平移流没有闭轨；作用角坐标把流变成线性的，并没有把任何频率比变成有理数。
 
 </div>
+
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+**解 24.1。** $\alpha$ 的角平移是 $(p_1,p_2)\mapsto(p_1,p_2+I_1)$ 模一。拉回 $\omega_J$ 得 $\omega_J+dI_1\wedge dI_2$，和 $d\alpha$ 相符。对扭曲形式，在零截面基础上选 $\eta=-c I_1dI_2$；截面 $\theta_1=0,\theta_2=-c I_1$ 的拉回为 $d\eta+c\,dI_1\wedge dI_2=0$，故 Lagrange。这在任意实数 $c$ 时都良定义，因为 $I_1$ 是实底坐标。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+**解 24.2。** 在球面 $S_R^2$ 的外向法向为 $x/R$（这里 $x$ 表示整个三维位置向量）。对一组有向单位切向量 $e_1,e_2$，$e_1\times e_2=x/R$，所以 $\beta(e_1,e_2)=x\cdot(x/R)/R^3=1/R^2$。积分得 $R^{-2}\cdot4\pi R^2=4\pi$。若 $k\ne0$，$k\beta$ 的闭曲面积分为 $4\pi k$，不能正合，命题 24.2 排除 Lagrange 截面。若 $k=0$，标准乘积的零截面本来就是 Lagrange 的。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+**解 24.3。** 两个微分是 $2dq_2$ 与 $3dq_1$，故该截面的拉回为
+$$
+c\,dq_1\wedge dq_2+2dq_2\wedge dq_1+3dq_1\wedge dq_2
+=(c+1)dq_1\wedge dq_2 .
+$$
+恰在 $c=-1$ 时 Lagrange。第一角在 $q_2$ 圈上微分积分为 $2$，第二角在 $q_1$ 圈上为 $3$，都非零；若有全局实提升，其微分将正合并在所有闭路上积分为零，矛盾。这与 $c$ 的取值无关。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+**解 24.4。** 令 $Z=\sum_i c_i\partial_{p_i}$，其中 $c_i$ 是底函数微分相对局部余标架的系数。$Z$ 垂直，故收缩底项为零；收缩 $\omega_J$ 得 $\sum_i c_i\,dI_i$。由非退化性，它正是拉回函数的哈密顿场。指定纤维上，轨道在时刻 $t$ 返回恰当 $t/2$ 与 $t/3$ 都是整数，最小正值为 $6$。$t=6$ 时其前两角分别绕 $3$、$2$ 圈。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+**解 24.5。** 在覆盖上记
+$$
+\bar f(y)=\int_0^1f(x,y)\,dx,\qquad
+A(x,y)=\int_0^x(f(s,y)-\bar f(y))\,ds,\qquad
+D(y)=\int_0^y(\bar f(t)-c)\,dt.
+$$
+$A$ 在两个变量都周期一：在第一变量方向增加一的积分为零，在另一方向则被积函数本身周期。$D$ 也周期一，因为 $\bar f-c$ 的均值为零。故 $\eta=A\,dq_2-D\,dq_1$ 下降到环面，且
+$$
+d\eta=(f-\bar f)\,dq_1\wedge dq_2+(\bar f-c)\,dq_1\wedge dq_2
+=(f-c)\,dq_1\wedge dq_2 .
+$$
+若 $c\in\mathbb Z$，先沿 $-\eta$ 的模格类平移，再加 $\gamma_1=cq_2$、$\gamma_2=0$，两步依次消去正合项和常量项。若有 Lagrange 截面，积分必须满足 $c+a_{21}-a_{12}=0$，其中 $a_{ij}$ 是圆值角沿坐标圈的整数增量。因此恰在 $c$ 为整数时存在。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+**解 25.1。** 沿 $x$ 正向一周，$dy=0$，水平条件使两角保持不动。抵达覆盖中的 $x+1$ 后，用 $T_x^{-1}$ 送回出发底点，故 $\theta_1$ 变为 $\theta_1-m y_0$，第二角不变。沿 $y$ 正向一周且 $x=x_0$ 时，$d\theta_1=m x_0\,dy$，所以 $\theta_1$ 增加 $m x_0$；送回用的 $T_y^{-1}$ 不再改角。两个变换都是纤维内平移，从恒等连续变形而来，故对整数同调作用恒等。前者测量的是这组联络的水平输运，后者只测量绕行对整数周期方向的影响。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+**解 25.2。** 设 $p:\widetilde B\to B$ 是次数 $d\ge1$ 的连通有限覆盖，以拉回 $dx\wedge dy$ 给 $\widetilde B$ 定向。曲率变成 $p^*F_1$。在底的可均匀覆盖小开集上用换元并对 $d$ 张提升求和，得到 $\int_{\widetilde B}p^*F_1=d\int_B F_1=-dm$。若有光滑截面，沿截面拉回连接一形式会使 $p^*F_1$ 正合，其积分为零，矛盾。故有限覆盖不会消除这个非零整数障碍。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+**解 25.3。** $c\,dx\wedge dy$ 是底上闭二形式，加入后对垂直向量的收缩不变，仍由定理 25.1 得到辛形式，故任意实 $c$ 都允许。若 $m\ne0$，一开始便没有光滑截面，无论 $c$ 取何值都没有 Lagrange 截面。若 $m=0$，是标准乘积丛加底扭曲，第二十四章的环面积分判别给出恰当 $c\in\mathbb Z$ 时存在。此时可取 $\theta_1=cy$、$\theta_2=0$ 模一为截面。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+**解 25.4。** 因其余曲率为零，待消掉的三形式只来自第一项：
+$$
+F_1\wedge\alpha_1=-m\,dy\wedge dz\wedge(a\,dx+b\,dy+c\,dz)
+=-ma\,dx\wedge dy\wedge dz.
+$$
+若 $a\ne0$，在底的积分非零，故不正合，无法闭合。若 $a=0$，三形式为零，取 $\beta=0$ 即可。各个 $\alpha_i$ 都闭只控制了 $d(\pi^*\alpha_i)$；联络形式的微分还会被楔进来，正是剩余的三形式。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+**解 25.5。** $F_1=g'(y)\,dy\wedge dz$，其余为零，所以和为 $g'(y)\,dy\wedge dz\wedge dx$；即使此形式非零，它也是 $d(g(y)\,dz\wedge dx)$，因 $g$ 周期，原函数全局定义。取 $\beta=-g(y)\,dz\wedge dx$，它的微分恰解决（25.3），同时 $\beta$ 抵消原第一项中的 $g(y)\,dz\wedge dx$。于是留下 $d\theta_1\wedge dx+d\theta_2\wedge dy+d\theta_3\wedge dz$。
+
+</div>
+
+## 第二十六章　紧支撑 Hamilton 流的端点作用与 Calabi 同态
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+生成向量场是 $c h'(p)\partial_\theta$，所以端点为 $(\theta+c h'(p),p)$。由 $\lambda=-p\,d\theta$，作用函数是 $c(h(p)-p h'(p))$，在 $h$ 支撑外为零。按定义对辛面积积分，Calabi 值为 $2\pi c\int h(p)\,dp=2\pi c$。取所有实数 $c$，这些值遍历 $\mathbb R$。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+共轭流的速度场为 $\eta_*X_{H_t}$。对任一切向量 $v$，辛性质给 $\omega(\eta_*X_{H_t},v)=dH_t(D\eta^{-1}v)$，故生成函数为 $H_t\circ\eta^{-1}$，支撑仍被一个紧集包含。由于 $\eta$ 保持 $\mu$，每个时刻都有 $\int_M H_t\circ\eta^{-1}\,\mu=\int_M H_t\,\mu$。对时间积分即得辛共轭不变，不需比较两个 Liouville 原始形式。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$a_\phi$ 支撑在第一族的共同紧集 $K_\phi$ 中，而 $\psi$ 固定该紧集的每一点。它又是双射，所以不可能把某个外部点送入已被固定的 $K_\phi$。因此在 $K_\phi$ 内外均有 $a_\phi\circ\psi=a_\phi$，式（26.3）逐点化为普通相加。一般两支撑可重叠，$a_\phi(\psi(x))$ 与 $a_\phi(x)$ 并不相等，只能在积分中依靠体积保持来换点。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+沿流动量 $p$ 固定，角位移为 $h'(p)\int_0^t\sin(2\pi s)\,ds$。在某个 $h'(p)\ne0$ 的点，对足够小的正 $t$ 该位移非零且不是 $2\pi$ 的整数倍，所以路径非平凡。$t=1$ 的时间积分为零，端点为恒等；其作用函数是唯一紧支撑的常数，即零。也可直接看 Calabi 的积分含因子 $\int_0^1\sin(2\pi t)\,dt=0$。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+向量场为 $h'(I)\sum_j(p_j\partial_{q_j}-q_j\partial_{p_j})$，维持 $I$ 不变，且 $\lambda(X_H)=-Ih'(I)$。所以时间一作用为 $h(I)-Ih'(I)$。设 $I_j=(q_j^2+p_j^2)/2$，在每个坐标平面中，辛面积是 $dI_j\,d\vartheta_j$。将全体角度积分，再用 $\sum I_j\le I$ 在非负象限内的单纯形体积 $I^n/n!$，得径向权为 $(2\pi)^n I^{n-1}/(n-1)!$。按此权积分，分部积分给 $-\int_0^\infty I^n h'(I)\,dI=n\int_0^\infty I^{n-1}h(I)\,dI$，端点项由 $n\ge1$ 与紧支撑消失。故作用的体积积分恰为 Hamilton 体积积分的 $n+1$ 倍。
+
+</div>
+
+## 第二十七章　严格接触提升与圆纤维的周期障碍
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+取 $F(\theta,p,z)=(\theta,p+c,z-c\theta\bmod L)$。$\theta$ 增加 $2\pi$ 时，竖直位移减 $L$，仍是同一个圆点。三次复合给 $(\theta,p+3c,z-3c\theta\bmod L)$，因为 $\theta$ 不动。三倍底平移的一形式差是 $-3c\,d\theta$，沿基本圆的积分为 $-3L\ne0$，所以虽在圆上可吸收，在实纤维上仍没有严格提升。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+图上 $\lambda=-(b+\cos\theta)\,d\theta$，周期为 $-2\pi b$。候选高度是 $z(\theta)=-b\theta-\sin\theta+C$。实值周期函数存在当且仅当 $b=0$，此时取 $-\sin\theta+C$ 即可。模 $L$ 后只须 $2\pi b\in L\mathbb Z$，便可取同一表达式的模 $L$ 类。显式微分给 $dz=-(b+\cos\theta)\,d\theta$，所以提升拉回的接触形式为零。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+由保持 Reeb 场，底恒等的变换只能是 $(x,z)\mapsto(x,z+A(x))$。严格保形式要求 $dA=0$；圆值时是在任一局部实提升上导数零，也等价于局部常值。底空间连通，故 $A$ 为全局常量。反过来常量垂直平移显然保形式，而且与任一形如 $(\phi(x),z+a(x))$ 的提升交换，因为双方只是在同一纤维里把常数与 $a(x)$ 相加。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+取 $T_G(x,z)=(x,z+G(x))$，它把旧接触化送到新接触化，且 $T_G^*(dz-\lambda-dG)=dz-\lambda$。若原提升位移为 $A$，则 $T_GF T_G^{-1}$ 的新位移是 $A-G+G\circ\phi$。它的微分等于 $\phi^*(\lambda+dG)-(\lambda+dG)$，与端点作用公式一致；若原来 $A$ 是紧支撑规范化，新添的 $G\circ\phi-G$ 在底变换支撑外为零，规范化也保留下来。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+底点在每一时刻固定意味着 $X_{H_t}(x_0)=0$，所以式（27.2）在该纤维的竖直速度只剩 $H_t(x_0)$，时间一位移是 $\int_0^1H_t(x_0)\,dt$。实纤维中只要这个数非零，点就移动；圆纤维中若这个数恰为 $L$ 的非零整数倍，绕圈后却回到同一点。例如取在 $x_0$ 邻域恒定为 $L$ 的紧支撑自治 $H$，底点确实不动，实位移为 $L$，而圆位移为零。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+此时三个复坐标均乘 $e^{-is}$，所以和动量确实为 $h+I_w$，而不是 $h-I_w$。水平等式写成 $|z_1|^2+|z_2|^2+|w|^2=2\varepsilon$，给半径 $\sqrt{2\varepsilon}$ 的 $S^5$，圆作用自由，商是 $\mathbb{CP}^2$。在 $w\ne0$ 处可把它唯一选成正实 $\sqrt{2(\varepsilon-h)}$，留下原来的开球 $h<\varepsilon$；在 $w=0$ 处得到约化 $\mathbb{CP}^1$。剩余角作用可取只旋转 $z_1,z_2$，相应动量为 $I_1,I_2$。它们都非负且和至多 $\varepsilon$，反过来给定满足条件的 $I_1,I_2$ 可选三个坐标的模长，所以像正是闭三角形。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+新不等式为 $x+y\ge1$，故原始内法向为 $(1,1)$。底边从 $(1,0)$ 到 $(4,0)$，格长 $3$；左边从 $(0,1)$ 到 $(0,3)$，格长 $2$。新边从 $(1,0)$ 到 $(0,1)$，原始方向 $(-1,1)$，格长为 $1$，所以对应球面面积为 $2\pi$。去掉的动量三角形面积为 $1/2$，辛体积减少 $(2\pi)^2/2=2\pi^2$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+切割圆在 $(z_1,z_2,w)$ 上作用为 $(e^{-2is}z_1,e^{-is}z_2,e^{is}w)$。当 $w=z_2=0$ 时水平层要求 $I_1=\varepsilon/2$，所以 $z_1\ne0$。其稳定子恰为 $s=0,\pi$ 模 $2\pi$。此处 $dG=2\,dI_1$ 不为零，因为可沿非零 $z_1$ 的模长变化方向取值；即便有有限稳定子，水平层仍正则。动量图上新边 $2x+y=\varepsilon$ 和底边 $y=0$ 交于 $(\varepsilon/2,0)$，两原始内法向 $(2,1)$、$(0,1)$ 的格行列式绝对值是 $2$。这与有限稳定子的阶一致，不是自由商。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+这里 $\|\xi\|^2=2|s|^2$，故令 $r^2=\varepsilon+\sqrt{\varepsilon^2+2|s|^2}$，取
+$$
+z=\frac r{\sqrt2}(1,i),\qquad w=\frac{\sqrt2\,s}{r}.
+$$
+直接相乘得 $wz=(s,is)$，且 $r^4-2\varepsilon r^2=2|s|^2$，所以 $|z|^2-|w|^2=r^2-2|s|^2/r^2=2\varepsilon$。若把单位代表改为 $e^{-i\theta}u$，$z$ 随之乘同一因子，因内积对第一变量共轭线性而 $w$ 乘 $e^{i\theta}$。这正是改变圆轨道代表，两乘子在 $wz$ 中抵消。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+在重叠处 $(\eta,1)=\zeta^{-1}(1,\zeta)$；因此第二标架是第一标架乘以 $\zeta^{-1}$。将 $(0,1)$ 投影到各条直线，在第一张图以 $(1,\zeta)$ 展开的系数是 $\bar\zeta/(1+|\zeta|^2)$，只在 $\zeta=0$，即 $[1:0]$ 处有零点。第二张图中系数是 $1/(1+|\eta|^2)$，处处非零。第一图的零点局部线性项为复共轭，实行列式 $-1$，所以截面的指数和为 $-1$。按复线丛定向，该指数和就是 Euler 数。
+
+</div>
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+下、右、上、左四边两端的切割和依次为 $5,4,5/2,7/2$，分别小于 $8,6,8,6$。故四条旧边剩余格长 $3,2,11/2,5/2$。四条新边按题中顶点顺序的格长是 $2,3,1,3/2$，相应球面面积为 $4\pi,6\pi,2\pi,3\pi$。动量图面积剩
+$$
+48-\tfrac12(4+9+1+9/4)=\frac{319}{8}.
+$$
+辛体积因此为 $(2\pi)^2(319/8)$，不是只把球面面积相加。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+两块去除区分别满足 $x+y<2$ 和 $3-x+y<2$。重叠要求 $1+y<x<2-y$ 且 $0\le y<1/2$，故面积
+$$
+\int_0^{1/2}(1-2y)\,dy=\tfrac14.
+$$
+每块三角形各有面积 $2$，并集面积 $4-\tfrac14=15/4$，实际剩余 $9-15/4=21/4$；若独立相减则误算成 $5$。两新线相交于 $(3/2,1/2)$，其内法向 $(1,1),(-1,1)$ 的格行列式的绝对值为 $2$，所以相交角不是 Delzant 角。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+每条旧边两端共切 $2d$，故精确范围是 $0<d<L/2$，此时剩下的格边长为 $L-2d$，辛体积为 $(2\pi)^2(L^2-2d^2)$。到 $d=L/2$，余图顶点依次为 $(L/2,0),(L,L/2),(L/2,L),(0,L/2)$。以第一个点为例，新角两条法向为 $(1,1),(-1,1)$，格行列式绝对值 $2$；其余角由正方形的格对称得到，同样不满足 Delzant 条件。极限动量面积仍为 $L^2/2$，可见因体积趋零而退化的情形与本例不同。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+三条旧边各格长 $5$：斜边从 $(5,0)$ 到 $(0,5)$ 的格方向为 $(-1,1)$。两端切割和分别为 $3,4,3$，都小于 $5$，故沿底、斜、左边依次剩 $2,1,2$ 的格长度。边界按次序的新顶点是
+$$
+(1,0),\ (3,0),\ (3,2),\ (2,3),\ (0,3),\ (0,1).
+$$
+动量面积 $25/2-(1+4+4)/2=8$。斜边格长度为 $1$，欧氏长度是 $\sqrt2$，恰为原始整数方向 $(-1,1)$ 的范数；沿斜边的周期角积分按格步长，不按这个欧氏长度。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+若两个大值沿对角放，每条边都连接一个大值和一个小值，两端和 $5/2<3$，均可独立切割。面积为 $9-\frac12(4+4+1/4+1/4)=19/4$。若两个大值相邻，它们共享的边上切割和为 $4>3$，所以不能按约定保留每条边再分别切两个独立的角。两种排法的原面积相同，切割量的平方和也相同；但在相邻排法中，两刀重叠，不能用独立三角形差公式。必须知道哪些尺度共用一条边。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+**解 30.1。** $1$ 的两对均空，贡献 $1+1=2$。$x_1$ 的第一对占一项、第二对为空，贡献 $0+1=1$。$x_1\wedge y_1$ 的第一对占满、第二对为空，贡献 $-1+1=0$。$x_1\wedge y_1\wedge x_2$ 的第一对占满、第二对只占一项，贡献 $-1+0=-1$。分别是 $H$ 作用的标量，也正是 $2-k$。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+**解 30.2。** 此处 $n=k=2$，故由定理 30.3，$P^2=\ker L$。对前一形式，$\omega\wedge(x_1\wedge y_1-x_2\wedge y_2)$ 的两项混合外积抵消，因为两个二形式互换无符号；两项自乘都为零。对后一形式，每一项 $\omega$ 外乘后都重复 $x_1$ 或 $x_2$，也为零。因此二者都是本原形式。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+**解 30.3。** 一形式自动本原，此处 $n=3,k=1$。由 (30.2) 得 $\Lambda L\eta=2\eta$，$\Lambda L^2\eta=2L\eta$，串尾后 $L^3\eta=0$。伴随范数递推给 $\|L\eta\|^2=2$、$\|L^2\eta\|^2=2\|L\eta\|^2=4$。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+**解 30.4。** 当 $k\le n$，$L$ 在次数 $k-2$ 上单射：该次数每一非零本原串成分还可以至少上升一步，而且不同串的像不抵消。由 $\bigwedge^k=P^k\oplus L(\bigwedge^{k-2})$，得到
+$$
+\dim P^k=\binom{2n}{k}-\binom{2n}{k-2},
+$$
+负下标的二项系数取零。六维中 $P^2$ 的维数是 $15-1=14$，$P^3$ 的维数是 $20-6=14$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+**解 30.5。** 由于 $x_1\wedge x_2$ 不含完整的一对，$\Lambda(x_1\wedge x_2)=0$。而每一对贡献一，$\Lambda\omega=3$。故 $\Lambda\beta=3a$，$\beta$ 本原当且仅当 $a=0$。对次数二的六维情形，本原形式被 $L^{3-2+1}=L^2$ 杀掉；所以 $L^2\beta=a\omega^3$，非零的 $a$ 给非零顶维形式。
+
+</div>
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+**解 31.1。** 由乘法式，$(x,y,z,t)^{-1}=(-x,-y,-z+xy,-t)$。将两元素 $g,g'$ 依次代入 $gg'g^{-1}g'^{-1}$，得 $(0,0,xy'-x'y,0)$，而 $z$ 轴与任意元素可交换。整数左平移把 $(x,y,z)$ 改成 $(x+m,y+n,z+k+my)$，因此 $c$ 的拉回是 $d(z+k+my)-(x+m)d(y+n)=dz-x\,dy$，确实不变。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+**解 31.2。** 二次基础外积共有六个，其中只有 $c\wedge\tau$ 不闭，因为其微分为 $-a\wedge b\wedge\tau$。二次边界由 $dc=-a\wedge b$ 张成，所以五维闭空间商去一维，得到 $b_2=4$。三次四个基础外积全部闭：含 $c$ 的项中除了它还至少有 $a,b$ 的一个，代进 $dc$ 后有重复因子。三次边界正由 $a\wedge b\wedge\tau$ 张成，故 $b_3=4-1=3$。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+**解 31.3。** 以 $([a],[b],[\tau])$ 为源基，$([a\wedge b\wedge c],[a\wedge c\wedge\tau],[b\wedge c\wedge\tau])$ 为目标基，三条像依次是零、第一基向量的负值、第二基向量。矩阵为
+$$
+\begin{pmatrix}0&-1&0\\0&0&1\\0&0&0\end{pmatrix},
+$$
+秩为二，核为 $[a]$ 张成的一维空间。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+**解 31.4。** 两项都是闭形式，且 $(\omega')^2=2a\wedge b\wedge c\wedge\tau$ 处处非零，故为辛形式。三条像依次是 $[a\wedge b\wedge c]$、$-[a\wedge b\wedge\tau]=0$、$[b\wedge c\wedge\tau]$。第一与第三独立，核是 $[b]$ 的直线。换辛形式让核从 $a$ 方向移到了 $b$ 方向，失败的维数在这两例却相同。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+**解 31.5。** 四环面的 de Rham 上同调由四个坐标的平移不变一形式及其外积表示，常系数子复形的微分为零，并计算全部上同调。因此乘以 $\omega_0$ 在这些代表上就是外代数中的线性 Lefschetz 同构，降到 $H^1\to H^3$ 仍是同构。Kodaira–Thurston 的不变形式也是一组全局余标架，但 $dc=-a\wedge b$ 非零，产生了使某个非零乘积变为边界的额外机制。
+
+</div>
+
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+**解 32.1。** $dt(X)=0$、$\alpha(X)=1$，故 $\iota_X(\alpha\wedge dt)=dt$，符合动量约定。对 (32.1) 求导，$d(\pi^*\omega_t)$ 的时间项是 $dt\wedge\pi^*(\partial_t\omega_t)$；后一项的时间导数再与 $dt$ 外积消失，而水平导数给 $\pi^*(c+d\eta_t)\wedge dt=dt\wedge\pi^*(c+d\eta_t)$。所以闭性给 $\partial_t\omega_t=-c-d\eta_t$，去掉恰当项并积分得 (32.2)。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+**解 32.2。** $\widetilde c=c+d\gamma$。为了保留同一 $\beta_t$，必须取 $\widetilde\eta_t=\eta_t-\gamma$。因此 $\widetilde c+d\widetilde\eta_t=c+d\eta_t$，逐点导数相同；曲率代表之差为恰当形式，上同调斜率也完全一样。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+**解 32.3。** 生成元是 $\partial_\theta$，收缩得 $dt=d\mu$。水平限制正好是底面形式的拉回，各 $\omega_t=\omega_B$。连接可取 $d\theta$，曲率为零，密度为常数 $\int_B\omega_B^{n-1}/(n-1)!$。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+**解 32.4。** 这是半径 $\sqrt{t/\pi}$ 的实四维球，标准辛体积就是欧氏体积，等于 $\pi^2(t/\pi)^2/2=t^2/2$。在 $t>0$ 的密度是 $t$。圆在非零坐标对上自由，(32.3) 适用，所以该水平值的约化曲面面积就是 $t$。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+**解 32.5。** 四维时底面为二维，密度是 $\int_B\omega_t=7-2(t-t_0)$。一张非空紧辛曲面具有严格正面积，因此这条正则自由区间不能包含 $t=t_0+7/2$ 这个零点；该线性式只在相应约化结构存在的区间内有效。
+
+</div>
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+**解 33.1。** $f(t)=t/2$（$0<t<a$），$f(t)=a-t/2$（$a<t<2a$），其余为零。最大值在 $t=a$，值 $a/2$；左右斜率为 $1/2,-1/2$，所以右减左为 $-1$。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+**解 33.2。** 第一段为 $t/6$，$0<t<2a$，其积分为 $a^2/3$。第二段为 $(3a-t)/3$，$2a<t<3a$，其积分为 $a^2/6$。相加得到 $a^2/2$，两段在中点壁的同一高度是 $a/3$。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+**解 33.3。** 换成 $t=x+y$ 与 $y$，Jacobian 为一，$0<t<a$ 上有 $0\le y\le t$，密度为 $t$，其余为零。在 $t=a$ 的原像对应三角形的一条边，辛体积为零，所以没有原子；尽管密度在端点的内侧极限为 $a$。$s=r$ 会使原来两个高动量顶点合并到同一水平，(33.1) 的第二段长度为零且含 $s-r$ 作分母，不能直接代入。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+**解 33.4。** 射影点稳定当且仅当所有非零坐标的相位相同。三对分别须使 $r\theta,(s-r)\theta,s\theta$ 为整数，所以稳定子阶分别为 $r,s-r,s$。若三坐标都非零，则同时要求 $r\theta,s\theta$ 为整数，互素性使稳定子平凡。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+**解 33.5。** 在 $z_1\ne0$ 图中，除以同一个相位 $e^{-2\pi i r\theta}$，使 $z_0/z_1$ 的权成为 $-r$，$z_2/z_1$ 的权成为 $s-r$。两权乘积的倒数是 $-1/(r(s-r))$，确等于右斜率减左斜率。在本章中这一关系是由射影三角形的具体切片算出的；一般流形可能有多个固定分支或更高维的固定集合，不能靠这一个二维切片推出其壁公式。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+**解 34.1。** $\operatorname{sgn}S=1-1=0$，故 $\tau=0$。按 (34.2) 前的换元，三元型由 $u\cdot v$ 和 $-z^{\mathsf T}Sz$ 两部分组成。前者正负各三个方向，后者正负各一个并含一维核，因此三元二次型正、负、零惯性数依次为 $4,4,1$。这里 $\tau=0$ 不等于二次型为零。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+**解 34.2。** 依次差为 $0-(-2)=2$、$3-0=3$ 与 $-2-3=-5$，符号差依次为 $1,1,-1$，总量为一。循环置换只改变三项排列，仍为一；交换最后两张所得三个差的符号恰整体反向，总量为负一。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+**解 34.3。** $B-A$ 是秩一的半正定矩阵，符号差一；$C-B=\begin{pmatrix}1&1\\1&1\end{pmatrix}$ 仍秩一半正定，符号差一；$A-C=-C$ 负定（$C$ 的首个主子式二，行列式一），故符号差负二。总量为零。两份半正定差矩阵有一维核，所以 $L_A,L_B$ 不横截，$L_B,L_C$ 也不横截；$L_C,L_A$ 因差矩阵可逆而横截。这验证了公式可以在包含零方向的情形直接使用。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+**解 34.4。** $N_t$ 对任意有限实 $t$ 都与竖直平面 $N$ 横截；与 $H$ 的交非零当且仅当 $t=0$。和第三张图的交空间同 $\ker(\operatorname{diag}(2,-1)-tI)$，因此又排除 $t=2,-1$。全部坏值为 $0,2,-1$，可如取 $t=1$，得到所需共同横截 Lagrange 补空间。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+**解 34.5。** 在共同图坐标中，两两横截说明三份差矩阵都是 $n$ 阶可逆实对称矩阵，任一符号差 $p-q=n-2q$ 与 $n$ 同奇偶。因此三项符号差相加仍同 $n$ 奇偶。选三张图矩阵 $0,I,2I$，三个差分别为 $I,I,-2I$，符号差为 $n,n,-n$，得到 $\tau=n$；而交换任意两张又给 $-n$，故一般范围 $|\tau|\le n$ 的两端都可达。
+
+</div>
+
+## 第三十五章
+
+<div data-mb-solution="ch35-ex01-answer" data-mb-for="ch35-ex01">
+
+**解 35.1。** 用三个斜率差的符号求和，依次有 $\tau(1,-1,2)=-1$，$\tau(0,-1,2)=-1$，$\tau(0,1,2)=1$，$\tau(0,1,-1)=1$。四点式左侧为 $-1-(-1)+1-1=0$。
+
+</div>
+
+<div data-mb-solution="ch35-ex02-answer" data-mb-for="ch35-ex02">
+
+**解 35.2。** 整个路径都写在同一个竖直补空间的图中。$t=-1$ 时三对角元均为负，读数 $-3$；$t=1$ 时前两元正、末元负，读数 $1$。故 $\mu_{\rm sig}=(1-(-3))/2=2$。中间 $t=0$ 的三次项有非正则穿越，第三个对角元又在 $t=\pm1/2$ 各穿越一次、净效应为零。端点符号差仍然正确处理了这些中间变化。
+
+</div>
+
+<div data-mb-solution="ch35-ex03-answer" data-mb-for="ch35-ex03">
+
+**解 35.3。** $S(-1)$ 的读数零，$S(0)$ 含一个零特征值及一个正特征值，读数一，$S(1)$ 的读数二。两段局部贡献分别为 $(1-0)/2=1/2$、$(2-1)/2=1/2$，总指标是一。中间分点不必横截，因为它的那份签名在两段中带相反号，最终消掉。整个路径的端点仍横截，所以得到整数。
+
+</div>
+
+<div data-mb-solution="ch35-ex04-answer" data-mb-for="ch35-ex04">
+
+**解 35.4。** 对每次正向半圈，只有第一坐标线的一处水平穿越。在邻近穿越的图中其斜率从负到正，其他各项恒定，符号差增二，贡献一；负向半圈则贡献负一。拼接 $k$ 次带符号半圈，(35.3) 总值为 $k$。相位平方在第一坐标的辐角净增为 $2k\pi$，固定其余坐标只给常数因子，绕数也为 $k$。
+
+</div>
+
+<div data-mb-solution="ch35-ex05-answer" data-mb-for="ch35-ex05">
+
+**解 35.5。** 对竖直补空间，由 (34.2) 有 $\sigma_N=\operatorname{sgn}t=1$。斜率一的补空间也始终横截参考平面及该段路径，用 (34.3) 得 $\tau(L_0,L_1,L_t)=\operatorname{sgn}1+\operatorname{sgn}(t-1)+\operatorname{sgn}(-t)=1+1-1=1$，因此 $\sigma_{N'}=-1$。两读数始终差二，但从 $t=2$ 到 $t=3$ 的读数变化均为零。这说明不同补空间可以改变局部读数的绝对值，却不会改变该段的 Maslov 贡献。
+
+</div>
+
+## 第三十六章
+
+<div data-mb-solution="ch36-ex01-answer" data-mb-for="ch36-ex01">
+
+**解 36.1。** 初始核由前两坐标组成，穿越型 $\operatorname{diag}(1,-1)$，签名零；终点签名为一，起点签名也为一，故指标 $(1-1)/2=0$。改为 $S(t)=\operatorname{diag}(t,t,1)$ 时初端穿越型正定二维，签名二；初端贡献一。图方法给终点签名三、起点签名一，半差为一。
+
+</div>
+
+<div data-mb-solution="ch36-ex02-answer" data-mb-for="ch36-ex02">
+
+**解 36.2。** $\pi/3$ 没有内部穿越，初端正贡献一，指标一。$7\pi/2$ 内部恰过一次 $2\pi$，初端一加内部二为三。$-\pi/3$ 没有内部穿越，初端负贡献 $-1$。$-5\pi$ 内部过 $-2\pi,-4\pi$ 两次，每次贡献 $-2$，与初端 $-1$ 相加为 $-5$。
+
+</div>
+
+<div data-mb-solution="ch36-ex03-answer" data-mb-for="ch36-ex03">
+
+**解 36.3。** 旋转块总角 $5\pi$，按 (36.3) 得指标 $2\lfloor5/2\rfloor+1=5$；双曲块指标零。因此直和指标为五。旋转块末端为 $-I_2$ 无特征值一；双曲块末端特征值 $e^2,e^{-2}$ 也都不等于一。整个终点非退化，故定义可用。
+
+</div>
+
+<div data-mb-solution="ch36-ex04-answer" data-mb-for="ch36-ex04">
+
+**解 36.4。** 考虑固定端点同伦 $R(\phi[(1-s)t^3+st])$，$0\le s\le1$。初端始终为 $I$，末端始终为 $R(\phi)$ 且非退化。到 $s=1$ 的直旋转指标一，故原路径也有指标一。原路径初端一阶导数为零，穿越型退化；正则公式假设未成立，在该型上计算签名零不是原指标的合法计算。
+
+</div>
+
+<div data-mb-solution="ch36-ex05-answer" data-mb-for="ch36-ex05">
+
+**解 36.5。** 若固定辛矩阵为 $B$，则 $A'(t)=BA(t)B^{-1}$ 的图等于 $(B\oplus B)\Gamma_{A(t)}$。后者是在 $-\omega\oplus\omega$ 下的辛变换，且保持参考对角线。三元符号差在同时辛变换下不变，故把原细分的各补空间也作这一变换，局部读数与半差均不变。又 $\ker(A'-I)=B\ker(A-I)$，各时刻交维数相同；特别保持起点全交叠及终点横截。
+
+</div>
+
+## 第三十七章
+
+<div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
+
+**解 37.1。** $C=\operatorname{diag}(1/2,-1/2)$，故
+
+$$
+S(A)=2JC=\begin{pmatrix}0&-1\\-1&0\end{pmatrix}.
+$$
+
+特征值为一及负一，签名零。路径 $A(t)=\operatorname{diag}(3^t,3^{-t})$ 各时刻正特征值，故从不经过负一；终点没有特征值一。由 (37.2) 指标为零，与上一章正双曲块的初端半符号差计算相同。
+
+</div>
+
+<div data-mb-solution="ch37-ex02-answer" data-mb-for="ch37-ex02">
+
+**解 37.2。** 令 $C_0=-JS_0/2$，它与实反对称矩阵 $-S_0^{1/2}JS_0^{1/2}/2$ 相似。后者特征值纯虚，故前者不可能有实的正特征值 $1/t$；所有 $I-tC_0$（包括 $t=0$）可逆。于是 $A(t)=(I+tC_0)(I-tC_0)^{-1}$ 为辛路径且 $A(t)+I$ 可逆。$S_0$ 可逆保证终点无特征值一，且全正签名四，故指标为二。
+
+</div>
+
+<div data-mb-solution="ch37-ex03-answer" data-mb-for="ch37-ex03">
+
+**解 37.3。** 二维 $C_0=-JS_0/2=\operatorname{diag}(-2,2)$，故 $I-tC_0=\operatorname{diag}(1+2t,1-2t)$。在 $t=1/2$ 处第二个分母为零，Cayley 逆图不能成为有限矩阵。虽然 $t=1$ 时两个分母都非零，仍不能将穿过奇点的插值当作连续辛路径。这说明终点 Cayley 矩阵有定义不保证整段都位于这张图内。
+
+</div>
+
+<div data-mb-solution="ch37-ex04-answer" data-mb-for="ch37-ex04">
+
+**解 37.4。** 正双曲块的 $\det(I-A)=(1-2)(1-1/2)=-1/2<0$，在 $n=1$ 时 (37.3) 给 $(-1)^\mu=+1$，指标偶；例如上一章的正双曲直伸缩路径指标零。负双曲块的 $\det(I-A)=(1+2)(1+1/2)=9/2>0$，故指标奇。正小角旋转的指标一，也满足末端 $\det(I-R(\phi))=2-2\cos\phi>0$ 和相同奇偶。它们的动力学并不因此相同；公式只判断指数奇偶。
+
+</div>
+
+<div data-mb-solution="ch37-ex05-answer" data-mb-for="ch37-ex05">
+
+**解 37.5。** 按 (36.3)，$R(\pi t/3)$ 指标一，$R(7\pi t/3)$ 指标三，差二。两条路径的末端旋转矩阵一样，$\det(I-A)=2-2\cos(\pi/3)=1$。因此 (37.3) 对两条路径都给 $(-1)^\mu=-1$，只说明指标均为奇数，无法读出多出的完整一圈。
+
+</div>
+
+## 第三十八章
+
+<div data-mb-solution="ch38-ex01-answer" data-mb-for="ch38-ex01">
+
+**解 38.1。** 在 $\omega_0=dq\wedge dp$ 的约定下，$\omega_0(w,\cdot)=w_q\,dp-w_p\,dq=\tfrac13dp+\tfrac14dq$。由 (38.5) 这就是缩放同位的实通量代表，其两个坐标周期分别为 $1/4,1/3$，并非整数，故终点不属于 Hamilton 群。实际上 $\phi$ 就是以此位移的平移映射。
+
+</div>
+
+<div data-mb-solution="ch38-ex02-answer" data-mb-for="ch38-ex02">
+
+**解 38.2。** $\|Dw\|_\infty=2\pi|a|<2$，且 $\|w\|_\infty=|a|<1$。中点一形式为 $a\sin(2\pi p)\,dp=d[-a\cos(2\pi p)/(2\pi)]$，生成函数全局周期。由 (38.1)，初始中点关系为 $x_q=m_q-a\sin(2\pi m_p)/2,x_p=m_p$，终点为 $y_q=m_q+a\sin(2\pi m_p)/2,y_p=m_p$。故消去中点得到 $(q,p)\mapsto(q+a\sin(2\pi p),p)$，为保辛且 Hamilton 的环面剪切。
+
+</div>
+
+<div data-mb-solution="ch38-ex03-answer" data-mb-for="ch38-ex03">
+
+**解 38.3。** 此时同样有 $\|Dw\|_\infty<2$，所以图的初点和终点坐标都能建立全局微分同胚。然而 $\alpha=a\sin(2\pi q)dp$，故 $d\alpha=2\pi a\cos(2\pi q)\,dq\wedge dp$，不是零形式。按 (38.3) 该图给一般环面微分同胚而非保辛变换。小导数只保证图坐标合法，不自动保证辛条件。
+
+</div>
+
+<div data-mb-solution="ch38-ex04-answer" data-mb-for="ch38-ex04">
+
+**解 38.4。** 无穷小辛条件给 $\omega_0((I-B)a,v)=\omega_0(a,(I+B)v)$，令 $a=(I-B)^{-1}w$ 立得所需恒等式。并且展开 $\omega_0((I\pm B)v,(I\pm B)z)$，交叉项 $\pm[\omega_0(Bv,z)+\omega_0(v,Bz)]$ 为零，两个符号得到相同值。用 $v=(I-B)^{-1}v',z=(I-B)^{-1}z'$ 即得 $(I+B)(I-B)^{-1}$ 保持 $\omega_0$；因为 $\omega_0$ 非退化，保持它的方阵必可逆，所以确为辛矩阵。
+
+</div>
+
+<div data-mb-solution="ch38-ex05-answer" data-mb-for="ch38-ex05">
+
+**解 38.5。** 零提升的缩放同位恒定为恒等，$\alpha=0$，实通量及模格读数全零，路径为 Hamilton。整位移提升 $w=(1,0)$ 给 $\alpha=dp$，缩放路径为 $(q,p)\mapsto(q+s,p)$，实通量 $[dp]\ne0$，但模整数格读数为零，终点仍恒等且属于 Hamilton 群；该平移回路本身不是 Hamilton 路径。因为 $\|w\|_\infty=1$ 不满足严格式 $\|w\|_\infty<1$，所以不能用 (38.6) 判定这一提升的 $\alpha$ 应正合。
+
+</div>
+
+## 第三十九章
+
+<div data-mb-solution="ch39-ex01-answer" data-mb-for="ch39-ex01">
+
+**解 39.1。** 临界点为 $(0,0),(0,1/2),(1/2,0),(1/2,1/2)$。Hessian 在坐标零处给负项，在半处给正项，故四点 Morse 指标依次为二、一、一、零。由 (39.6)，其 Conley–Zehnder 指标依次为一、零、零、负一；由 (39.7)，局部符号依次为正一、负一、负一、正一。全部四个固定点的符号和为零，数目恰达到二维下界四。
+
+</div>
+
+<div data-mb-solution="ch39-ex02-answer" data-mb-for="ch39-ex02">
+
+**解 39.2。** 这里 $2n=4$，Betti 数按指数零到四为 $1,4,6,4,1$。由生成函数非退化性对应及 Morse 不等式，各指数的不动点数至少为相应数目，总数至少 $1+4+6+4+1=16$。第 39.2 节的分离余弦函数给精确达到这些下界的一个小图实例。
+
+</div>
+
+<div data-mb-solution="ch39-ex03-answer" data-mb-for="ch39-ex03">
+
+**解 39.3。** $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，所以 $W=\begin{pmatrix}0&-1/2\\-1/2&0\end{pmatrix}$。由 (39.2)，
+$$
+D\phi=\begin{pmatrix}17/15&-8/15\\-8/15&17/15\end{pmatrix}.
+$$
+该矩阵特征值为 $5/3,3/5$，从而 $\det(I-D\phi)=(1-5/3)(1-3/5)=-4/15<0$，局部符号负一。Hessian 一正一负，Morse 指标一，辛维数参数 $n=1$，故缩放路径的 Conley–Zehnder 指标为零。
+
+</div>
+
+<div data-mb-solution="ch39-ex04-answer" data-mb-for="ch39-ex04">
+
+**解 39.4。** $dF=-2\pi\varepsilon\sin(2\pi q)dq$，故不动点集是两条圆 $\{q=0\}\cup\{q=1/2\}$，其中 $p$ 任意。Hessian 在 $p$ 方向始终为零，故对应 $D\phi-I$ 有非零核，每个不动点均退化。生成函数不是 Morse 函数，不能使用孤立非退化临界点的逐指数 Morse 数；这里有整条固定圆，无需这种计数也知不动点存在。
+
+</div>
+
+<div data-mb-solution="ch39-ex05-answer" data-mb-for="ch39-ex05">
+
+**解 39.5。** 非退化使 $W$ 可逆，而 $\|W\|<2$ 使 $I-sW/2$ 对 $0\le s\le1$ 可逆。因此 $A(s)-I=sW(I-sW/2)^{-1}$ 对所有 $s>0$ 可逆，无内部或终端穿越。初端 $\dot A(0)=W$，穿越型 $\omega_0(v,Wz)=-\omega_0(Wz,v)=-H(z,v)=-H(v,z)$。故初端半签名为 $(2j-2n)/2=j-n$。代入 $n=3,j=4$ 得 Conley–Zehnder 指标一，局部符号 $(-1)^4$ 为正一。
+
+</div>
+
+## 第四十章
+
+<div data-mb-solution="ch40-ex01-answer" data-mb-for="ch40-ex01">
+
+**解 40.1。** Hamilton 方程给 $\dot p=0,\dot q=H'(p)$，所以 $P=p,Q=q+hH'(p)$（覆盖坐标）。混合坐标中的 $y_s=(q+sH'(P),P)$，$H(y_s)=H(P)$，相应生成函数是 $F(q,P)=hH(P)$。因此 $p=P+0$、$Q=q+hH'(P)$，完全重现短段流。取时长足够短便满足章节的小导数条件；此剪切例子的混合坐标实际上对任意时长仍然存在。
+
+</div>
+
+<div data-mb-solution="ch40-ex02-answer" data-mb-for="ch40-ex02">
+
+**解 40.2。** $\mathcal Q=\xi_1\eta_1+(\xi_2-\xi_1)\eta_2$，按题目顺序的 Hessian 为
+
+$$
+\begin{pmatrix}
+0&0&1&-1\\
+0&0&0&1\\
+1&0&0&0\\
+-1&1&0&0
+\end{pmatrix}.
+$$
+
+非对角块可逆，所以秩四。差分变量 $\zeta_1=\xi_1,\zeta_2=\xi_2-\xi_1$ 化为 $\zeta_1\eta_1+\zeta_2\eta_2$，每对变量经和差变换各给一个正、一个负方向。故两正两负，零指数为零。
+
+</div>
+
+<div data-mb-solution="ch40-ex03-answer" data-mb-for="ch40-ex03">
+
+**解 40.3。** 第零段给 $q_1=q_0,p_1=p_0+2\pi\varepsilon\sin(2\pi q_0)$；第一段给 $p_2=p_1,q_2=q_1-2\pi\varepsilon\sin(2\pi p_2)$。覆盖闭合要求 $p_2=p_0,q_2=q_0$，因此两个正弦均零。模对角格平移恰四条轨道，其初值 $(q_0,p_0)$ 每坐标取零或 $1/2$，此时所有端点相同。设 $a=4\pi^2\varepsilon\cos(2\pi q_0)$、$b=-4\pi^2\varepsilon\cos(2\pi p_0)$，合成导数为 $\begin{pmatrix}1&b\\0&1\end{pmatrix}\begin{pmatrix}1&0\\a&1\end{pmatrix}=\begin{pmatrix}1+ab&b\\a&1\end{pmatrix}$。减恒等后行列式 $-ab\ne0$，四点皆非退化。
+
+</div>
+
+<div data-mb-solution="ch40-ex04-answer" data-mb-for="ch40-ex04">
+
+**解 40.4。** 恒等生成函数可取零（加常数不影响作用量的临界点）。由 (40.10) 得作用量仅为相对端点二次型 $\mathcal Q$，它在纤维的唯一临界点是 $\xi=\eta=0$，基底 $x\in T^{2n}$ 任意。因此临界集为整座零截面环面，Hessian 纤维部分非退化、基底方向全零，核维数 $2n$，与 (40.9) 的 $\ker(I-I)$ 一致。非退化性必须在整个作用量变量上检查，而非仅实纤维。
+
+</div>
+
+<div data-mb-solution="ch40-ex05-answer" data-mb-for="ch40-ex05">
+
+**解 40.5。** 每短段的 (40.4) 等价于 $x_{i+1}=\widetilde\psi_i(x_i)$，因为混合图坐标与初始坐标由全局微分同胚相连。故其方程组的线性化解正是 $\delta x_{i+1}=D\widetilde\psi_i\delta x_i$。给 $\delta x_0$ 即唯一得到 $\delta x_1,\delta x_2$，后者为 $D\widetilde\psi_1D\widetilde\psi_0\delta x_0$。要求 $\delta x_2=\delta x_0$ 等价于 $(D\phi_1-I)\delta x_0=0$；于是周期 Hessian 的核维数正是该线性固定方向维数。
+
+</div>
+
+## 第四十一章
+
+<div data-mb-solution="ch41-ex01-answer" data-mb-for="ch41-ex01">
+
+**解 41.1。** 代入估计 $\|\partial_y S_L\|\ge 2|y|-C_1-cC_0/L$。若 $L=4$ 且 $|y|\ge4$，右边至少为 $8-5-6/4=3/2>0$。原函数的纤维梯度在 $|y|\ge4$ 时也至少为 $8-5=3>0$。球内截断恒一，两函数相同，球外二者均无临界点，故临界集完全不变。
+
+</div>
+
+<div data-mb-solution="ch41-ex02-answer" data-mb-for="ch41-ex02">
+
+**解 41.2。** $Q=u^2-v^2$。第一步 $(u,v)\mapsto((1-s)u,v)$ 保持 $Q\le1$ 与 $Q\le-1$，将对收缩为 $(\mathbb R,\{v:|v|\ge1\})$。第二步保持 $|v|\le1$ 不动，对 $|v|>1$ 令 $v\mapsto [(1-s)|v|+s]\operatorname{sgn}v$，它保持外部集合并在终点压到两端点 $\{-1,1\}$。得到 $([-1,1],\{-1,1\})$，其相对同调在次数一为 $\mathbb Z$（可由长正合列中 $H_0(S^0)=\mathbb Z^2\to H_0(D^1)=\mathbb Z$ 的一维核得到），其余为零。
+
+</div>
+
+<div data-mb-solution="ch41-ex03-answer" data-mb-for="ch41-ex03">
+
+**解 41.3。** $n=1,N=4$ 时 $r=3$，环面 $T^2$ 的 Betti 数 $1,2,1$ 搬到实指标三、四、五，得 $c_3\ge1,c_4\ge2,c_5\ge1$。相对 Betti 数只在这三个次数分别为 $1,2,1$，其他全零。插入恒等短段后 $N=5,r=4$，这三个下界随之变成 $c_4\ge1,c_5\ge2,c_6\ge1$，总数下界仍四；相对同调统一平移反映多增加了一对正负实二次变量，而未改变原周期轨道。
+
+</div>
+
+<div data-mb-solution="ch41-ex04-answer" data-mb-for="ch41-ex04">
+
+**解 41.4。** 取 $S(y)=y^2+\sin(y^3)$，扰动模长不超过一，但其导数为 $3y^2\cos(y^3)$。当 $y_k=(2k\pi)^{1/3}$ 时，$S'(y_k)=2y_k+3y_k^2>0$；在 $z_k=((2k+1)\pi)^{1/3}$ 处 $S'(z_k)=2z_k-3z_k^2<0$（充分大的 $k$）。故每个这样的相邻区间有导数零点，且这些区间逃向无穷远。有界函数值本身不能保障梯度由二次项主导。
+
+</div>
+
+<div data-mb-solution="ch41-ex05-answer" data-mb-for="ch41-ex05">
+
+**解 41.5。** 驻点方程为 $df(x)=0$、$2u=0$、$-2v=0$，故临界点恰为 $(x,0,0)$，其中 $x$ 是 $f$ 的临界点。Hessian 为 $\operatorname{Hess}f\oplus2I_r\oplus(-2I_r)$；若 $f$ 在 $x$ 的指标是 $k$，总指标就是 $k+r$，且完全非退化。相对同调 (41.6) 将 $H_k(T^{2n})$ 移到次数 $k+r$，因此离散指标平移在此模型中就是显式的 $r$ 个负纤维方向。普通环面 Morse 不等式与相对计数逐项一致。
+
+</div>

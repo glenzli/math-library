@@ -33,6 +33,16 @@
 24. [知道预测误差以后，怎样把具体预测系数算出来](24_causal_spectral_factors_and_prediction_determinants.md)
 25. [逐条剥掉旧信息：有限创新算法](25_finite_innovations_and_banded_covariance.md)
 26. [把整段高斯 ARMA 读数写成精确似然](26_exact_gaussian_arma_likelihood_and_profiling.md)
+27. [多支传感器的读数，在哪些频率真的提供了信息](27_cross_spectra_and_noncausal_wiener_projection.md)
+28. [能等到明天再估昨天，与只能看今天差多少](28_causal_wiener_filter_via_innovations.md)
+29. [共同随机趋势怎样在协整差中消失](29_common_trends_and_error_correction.md)
+30. [协整斜率收敛得快，为什么显著性检验仍会错](30_cointegrating_regression_and_endogeneity.md)
+31. [测量另一条序列的过去，预测究竟能改善多少](31_conditional_granger_risk_and_gaussian_information.md)
+32. [隔几步才读一次，原来的预测方向还在吗](32_subsampled_var_and_directional_nonidentifiability.md)
+33. [把读数平方之后，原来的长记忆还剩多少](33_hermite_rank_and_memory_transition.md)
+34. [平方和的极限什么时候不再是高斯](34_gaussian_square_sums_and_quadratic_limit.md)
+35. [均值在哪一天变了：从累积和读出一座随机桥](35_single_mean_change_cusum_and_bridge_scaling.md)
+36. [不止一个变点时，哪些分段历史可以提前丢掉](36_multiple_mean_changes_and_exact_pruned_segmentation.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -57,3 +67,13 @@
 第二十三章证明含奇异谱时无限过去预测误差仍是密度的几何平均；第二十四章用对数谱构造实际创新滤波，区分截断与有限最优，并从偏自相关得到归一化 Toeplitz 行列式的精确乘积。
 
 第二十五章从任意有限观测的正交创新得到带状递推与跳过零方向的预测。第二十六章保留平稳 ARMA 的开头不确定性，先把协方差变带状，再由高斯创新得到整段似然与均值、尺度的解析剖面。
+
+第二十七章建立多通道互谱的双边最小均方投影，证明逐频退化用伪逆及加权闭包处理，区分传递函数和信号可恢复性。第二十八章借可逆的观测创新因子证明因果维纳公式，准确计入未来不可用、允许延迟和多步预测的误差。
+
+第二十九章从协方差的增长率识别共同趋势，并用斜投影显式分解误差修正系统的永久冲击与平稳价差。第三十章证明高斯协整斜率的超一致和混合正态，用同创新构造非标准检验反例，再通过可观察增量给出该模型内的精确修正。
+
+第三十一章把有限历史的条件 Granger 强度化为残差投影与高斯条件互信息，区分同刻相关和干预。第三十二章给出 VAR 的精确下采样、跨步路径与抵消，并构造完全同分布的粗时序不能辨认细尺度预测方向的例子。
+
+第三十三章用 Hermite 秩从同一条高斯记录推出非线性读数的三种方差尺度，区分微弱线性项和真正的秩变换。第三十四章对平方和以协方差谱证明短记忆与临界的高斯极限，并以 Hilbert–Schmidt 核给出长记忆下方差可算、第三矩为正的非高斯极限。
+
+第三十五章用高斯中心累积和与随机桥校准单变点扫描；第三十六章建立多变点惩罚分段和保最优的剪枝，并处理最短段长限制。

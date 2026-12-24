@@ -856,3 +856,440 @@ $$
 故一轮的精确最坏值是 $1-1/K$。这个例子解释了为何普遍下界需要 $\min(T,\sqrt{KT})$ 中的 $T$ 分支，而非无条件把 $\sqrt{KT}$ 放到底。
 
 </div>
+
+## 第十六章
+
+[返回第十六章习题](16_exp_concave_online_newton_and_log_determinant.md#习题)
+
+<div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
+
+**16.1。** 二阶导数为
+$$
+\frac{d^2}{dx^2}e^{-\alpha f_y(x)}
+=\alpha e^{-\alpha f_y(x)}\bigl(\alpha(x-y)^2-1\bigr).
+$$
+当 $\alpha\le1$ 时，因 $|x-y|\le1$，乘积始终非正，函数凹。若 $\alpha>1$，取 $y=0$，再取 $1/\sqrt\alpha<x<1$，二阶导数为正，故这次损失已不是 $\alpha$-指数凹。因此最大共同参数为 $1$。在 $x=y$ 处，二阶导数对所有 $\alpha>0$ 都为负，该单点不能约束离预测正确点较远时的曲率。
+
+</div>
+
+<div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
+
+**16.2。** 两个累积矩阵与第二个逆矩阵分别是
+$$
+A_1=\begin{pmatrix}2&0\\0&1\end{pmatrix},\qquad
+A_2=\begin{pmatrix}3&1\\1&2\end{pmatrix},\qquad
+A_2^{-1}=\frac15\begin{pmatrix}2&-1\\-1&3\end{pmatrix}.
+$$
+于是两个二次型为 $1/2$ 和 $(2-1-1+3)/5=3/5$，和为 $11/10$。两轮行列式比分别是 $2$、$5/2$，因此两个比值的对数加起来是 $\log5$，是所求上界。也可验证白化前的量分别为 $1$ 和 $3/2$，代入 $s/(1+s)$ 得同样二次型。
+
+</div>
+
+<div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
+
+**16.3。** 写候选点 $(b,0)$，则平方 $A$-距离为 $2(b-1)^2-2(b-1)+2$，最小点 $b=3/2$ 落在允许的区间内。欧氏目标换成 $(b-1)^2+1$，最小点为 $b=1$。取 $u=0$，所求不等式两边分别为 $2(3/2)^2=9/2$ 与 $(1,1)A(1,1)^\top=6$，故成立。投影的差来自 $A$ 非对角的交叉项。
+
+</div>
+
+<div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
+
+**16.4。** 令 $L_t=\sum_{j=1}^t\xi_j^2$。$A_t$ 沿 $v$ 的特征值是 $\varepsilon+L_t$，在 $v^\perp$ 上都是 $\varepsilon$，故
+$$
+g_t^\top A_t^{-1}g_t=\frac{\xi_t^2}{\varepsilon+L_t},\qquad
+\log\frac{\det A_T}{\det A_0}=\log(1+L_T/\varepsilon).
+$$
+其他方向没有出现梯度，二次型不取到它们，行列式里的那些 $\varepsilon$ 也以比值形式抵消。所以把同一问题装进更大的空间不会改变这两项。
+
+</div>
+
+<div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
+
+**16.5。** 对全部 $d$ 个特征值（含零值）应用对数的凹性，得 $\log(\det A_T/\det A_0)\le d\log(1+TG^2/(d\varepsilon))$。又 $\|x_1-u\|\le D$，故代入所给岭得到
+$$
+R_T(u)\le\frac1{2\gamma}
++\frac{d}{2\gamma}\log\left(1+\frac{TG^2\gamma^2D^2}{d}\right).
+$$
+岭由 $D,\gamma$ 决定，$\gamma$ 可由已有的 $\alpha,D,G$ 取出，更新式也没有未来轮数。$T$ 只出现在事后写出的上界里；即使没有预告结束时刻，也可以照常产生各轮决策。
+
+</div>
+
+## 第十七章
+
+[返回第十七章习题](17_full_matrix_adagrad_and_effective_gradient_rank.md#习题)
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+**17.1。** $S_1=\operatorname{diag}(4,1)$，$S_2=\operatorname{diag}(4,9)$，所以 $A_1=\operatorname{diag}(2,1)$，$A_2=\operatorname{diag}(2,3)$。两次二次型分别是 $3/2$ 和 $8/3$，和为 $25/6$。累计上界从两次的 $2\operatorname{tr}(A_t-A_{t-1})$ 相消后变成 $2(5-2)=6$，确实大于 $25/6$。分别看两个方向，第二个方向直到第二轮才出现，所以第一轮其尺度仍为初始的 $1$。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+**17.2。** $XY$ 的两个非对角项是 $2,1$，$YX$ 的两个是 $1,2$，所以不交换。平方差和逆矩阵是
+$$
+X^2-Y^2=\begin{pmatrix}9&6\\6&6\end{pmatrix},\qquad
+X^{-1}=\frac18\begin{pmatrix}3&-1\\-1&3\end{pmatrix}.
+$$
+平方差首主子式为 $9$、行列式为 $18$，故正定。式 (17.2) 的两侧分别是 $(27-6-6+18)/8=33/8$ 和 $2(6-3)=6$。不能把 $X^2-Y^2$ 分解成标量式的 $(X-Y)(X+Y)$，因为相乘会多出 $XY-YX$；教材中的迹平方恒等式避免了这一步。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+**17.3。** 新梯度为 $Qg_t$，所以逐轮累加给 $S'_t=QS_tQ^\top$，且岭满足 $Q(\delta^2 I)Q^\top=\delta^2I$。正定平方根的唯一性给 $A'_t=Q A_tQ^\top$。若 $x'_t=Qx_t$，新试探点就是旧试探点乘 $Q$；对任意旧候选点 $z\in K$，变换后的平方距离保持 $\|Qz-Qy\|_{A'_t}^2=\|z-y\|_{A_t}^2$。最小点唯一，故新的投影为 $Q$ 乘旧投影，由初始点出发归纳即可。固定各向同性岭自然满足此式；若用一般固定的各向异性岭，只有连它也一并旋转，才能沿用同一证明。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+**17.4。** 累积梯度矩阵为 $na^2 vv^\top+nb^2ww^\top$，两个非零特征值就是 $na^2,nb^2$，其余为零。因此差迹为
+$$
+\sqrt{\delta^2+na^2}+\sqrt{\delta^2+nb^2}-2\delta .
+$$
+岭趋零时，此式趋于 $\sqrt n(|a|+|b|)$，而秩二的上界为 $\sqrt{2n(a^2+b^2)}$。两侧平方之差为 $n(|a|-|b|)^2$，它为零当且仅当 $|a|=|b|$，这也就是二项 Cauchy–Schwarz 取等时两项相同的条件。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+**17.5。** 梯度恒为 $e_1=(1,0)^\top$，$A_t=\operatorname{diag}(\sqrt{1+t},1)$。在这个对角度量下，对横轴上的试探点作球投影，只需把第一坐标裁到 $[-1,1]$：纵坐标改成零会降低平方误差，仍在球内。第一步给 $x_2=(-1/\sqrt2,0)^\top$，第二步试探第一坐标为 $-1/\sqrt2-1/\sqrt3<-1$，得 $x_3=(-1,0)^\top$；随后每轮从该点试探越界，投影仍是该点。相对于每轮损失为 $-1$ 的比较策略，前两轮差为 $1$ 和 $1-1/\sqrt2$，以后为零。因此 $R_T=2-1/\sqrt2$ 对所有 $T\ge2$ 都成立；相比之下，差迹 $\sqrt{1+T}-1$ 继续增长。它只是用以控制各种序列的上界组成项，不是这一序列的实际后悔增长率。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1 解。** 因 $\mathbb E Z=0,\mathbb E Z^2=1$，总体风险为
+$$
+ F(w)=\tfrac14\mathbb E(w^2-2wZ+Z^2)=\frac{w^2+1}{4}.
+$$
+在 $[-1,1]$ 上唯一最优点为 $u=0$，风险值 $1/4$。对任何允许的 $w,Z$，有 $|w-Z|\le2$，因此 $0\le f(w,Z)\le1$，且平方函数在参数上凸。损失差的风险期望为 $F(w)-F(0)=w^2/4$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2 解。** 当前选择等于当前样本时，样本损失 $f(Z_t,Z_t)=0$，而 $f(0,Z_t)=1/4$，逐轮损失差恒为 $-1/4$。但 $w_t^2=1$，从独立新样本计算的总体风险是 $F(w_t)=1/2$，风险差为 $1/4$。因此
+$$
+ \mathbb E f(w_t,Z_t)=0\ne \mathbb E F(w_t)=1/2.
+$$
+违背的是使用当前样本之前确定 $w_t$ 的条件。即使逐轮后悔非常有利，也不能在这个非法时间顺序下用命题 18.1 控制新样本风险。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3 解。** 此时 $T=100,r_T=5,\eta=1/20$。由定理 18.3，以概率至少 $19/20$，
+$$
+ F(\bar w_{100})-F(u)\le\frac1{20}+\sqrt{\frac{\log20}{50}} .
+$$
+命题 18.1 则直接给 $\mathbb E[F(\bar w_{100})-F(u)]\le1/20$。第一项约束一次随机训练之后所得风险差，容许少量失败概率；第二项只约束所有随机训练的平均风险差，不说明单次运行一定达到这个较小界。两者不是同一种概率陈述。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4 解。** 给定一条输出记录，从均匀索引取出的条件风险均值为 $(1+T^{-1}\sum_t w_t^2)/4$；平均点风险为 $(1+\bar w_T^2)/4$。两者相减并用
+$$
+ \frac1T\sum_t(w_t-\bar w_T)^2=\frac1T\sum_t w_t^2-\bar w_T^2,
+$$
+即得所求。比如 $T=2,w_1=-1,w_2=1$，则随机索引的风险恒为 $1/2$，平均点是零、风险为 $1/4$，二者之差为 $1/4>0$。因此平均点在凸损失下可能严格改善输出。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5 解。** 定义正文的条件中心差 $Y_t$。因 $a_t$ 是确定非负权重，用引理 18.2 对 $a_tY_t$ 得
+$$
+ \mathbb E\left[\exp(\theta a_tY_t)\mid\mathcal F_{t-1}\right]
+     \le\exp(\theta^2a_t^2/2).
+$$
+反复条件化并使用 Markov 不等式，$\sum_t a_tY_t$ 的上尾界为 $\exp[-s^2/(2\sum_t a_t^2)]$（令 $\theta=s/\sum_t a_t^2$）。这里分母正，因为至少一个权重为正。令 $s=\sqrt{2\log(1/\eta)\sum_t a_t^2}$，以至少 $1-\eta$ 的概率，
+$$
+ \sum_t a_t[F(w_t)-F(u)]\le R_a+s .
+$$
+再用加权 Jensen 不等式，$F(\widetilde w)-F(u)\le A^{-1}\sum_t a_t[F(w_t)-F(u)]$，得到所求。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1 解。** $F$ 在 $[1,2]$ 上严格增大，所以 $u=1$。对任何 $w\in[1,2]$，
+$$
+ F(w)-F(1)=\frac{w^2-1}2
+          =\frac{(w-1)^2}2+(w-1)\ge\frac{(w-1)^2}2 .
+$$
+但 $F'(1)=1\ne0$，因为该最优点位于可行域边界。这里多出的线性项在允许方向上非负；引理 19.1 利用可行线段和最小性，亦不依赖最优点梯度为零。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2 解。** 在允许区间中，$|\partial f/\partial w|=|w-Z|\le2$，所以可用 $G=2$；区间直径为二。令 $m=\mathbb E Z\in[-1,1]$，则
+$$
+ F(w)=\tfrac12(w^2-2wm+\mathbb E Z^2),\qquad
+ u=m,\qquad F(w)-F(u)=\tfrac12(w-m)^2 .
+$$
+二阶导数为一，故强凸参数可取一。定理中的指数参数取
+$$
+ \theta=\min\{1/8,1/16\}=1/16.
+$$
+因此以概率至少 $1-\eta$，有 $F(\bar w_T)-F(u)\le 2R_T(u)/T+32\log(1/\eta)/T$。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3 解。** 由上一题的 $\theta=1/16$，在定理 19.2 的界上用 $R_T(u)\le2(1+\log T)$，得
+$$
+ F(\bar w_T)-F(u)\le\frac{4(1+\log T)+32\log(1/\eta)}{T}
+$$
+以至少 $1-\eta$ 的概率成立。对固定 $\eta$，这个上界的阶为 $O((1+\log T)/T)$，比平方根项 $O(T^{-1/2})$ 具有更快的渐近衰减。第十八章的损失范围条件在本例需相应缩放：当前平方损失取值于 $[0,2]$，除以二后可直接使用第十八章，再乘回二；阶数仍是平方根。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4 解。** $\mathbb E Z=0$，故 $u=0$。给定固定 $w$，
+$$
+ g=f(w,Z)-f(0,Z)=w^2/2-wZ,qquad
+ \Delta=F(w)-F(0)=w^2/2.
+$$
+因此 $\operatorname{Var}(g)=w^2\operatorname{Var}(Z)=w^2=2\Delta$。引理 19.1 用 $G=2,\lambda=1$ 给一般界 $8\Delta$。这里强凸所给的距离平方界恰取等；较粗之处在用整个参数区间上的最大斜率约束样本差的二阶矩，并进一步以二阶矩上界方差，没有利用本例的随机波动只是线性项 $-wZ$。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5 解。** 损失在 $[-1,1]$ 上为仿射函数，Lipschitz 常数是 $1/2$，且 $F(w)=1/2$ 恒定。所有点都是最优点，取 $u=0$ 后风险差恒为零。可是样本损失差为 $wZ/2$，均值零、方差 $w^2/4$。例如 $w=1$ 时，左侧方差为 $1/4$，右侧 $C_0(F(w)-F(0))=0$ 对任何有限 $C_0$ 都成立，矛盾。因此单纯的凸性与 Lipschitz 条件并不保证自控制方差。额外的风险曲率或其他能把统计波动与超额风险关联起来的条件确有作用。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1 解。** 展开过去两轮对应的势函数，
+$$
+ F_2(\beta)=\varepsilon[1+(g_1+g_2)\beta+g_1g_2\beta^2].
+$$
+乘 $\beta$ 积分，奇次幂为零，二次矩为 $1/12$，于是 $x_3=\varepsilon(g_1+g_2)/12$。由势递推及 $W_2=\varepsilon(1+g_1g_2/12)$ 得
+$$
+ W_3=W_2+g_3x_3
+ =\varepsilon[1+(g_1g_2+g_1g_3+g_2g_3)/12].
+$$
+直接展开 $F_3$ 后积分也得到相同结果，因为三次项依旧消失。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2 解。** 第一轮决策 $x_1=0$，第二轮决策 $x_2=\varepsilon/12$，第二轮势为 $W_2=\varepsilon(1-1/12)=11\varepsilon/12$。两轮累计反馈 $G_2=0$，因此对每个比较对象 $u$，
+$$
+ R_2(u)=\varepsilon+uG_2-W_2=\varepsilon/12.
+$$
+核对线性损失的斜率为 $\ell_1=-1,\ell_2=1$，算法损失为 $0+\varepsilon/12$，比较对象损失为 $-u+u=0$，恰得到该后悔。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3 解。** 若所有 $g_t=0$，乘积因子均为一，故每轮在整个参数区间内 $F_t(\beta)=\varepsilon$，混合势 $W_t=\varepsilon$，且由对称性 $x_t=\varepsilon\int_{-1/2}^{1/2}\beta d\beta=0$。此时每个线性损失都为零，所以 $R_T(u)=0$ 对任意 $u$ 成立。也可由势恒等式 $\varepsilon+u\cdot0-\varepsilon=0$ 得到。定理给的是保证上界，不需要在每条特殊序列上与真实后悔相等。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4 解。** $r=2$、$\sqrt T=10$，把数值代入 (20.5) 得
+$$
+ R_{100}(2)\le1+40\max\{1,\sqrt{2\log(1+800e^{1/4})}\}.
+$$
+其中根式大于一，因此也可简写为 $1+40\sqrt{2\log(1+800e^{1/4})}$。只有初始势 $\varepsilon$ 与反馈尺度需要在运行前约定；第一轮决策由过去的空乘积计算，并未使用 $T$ 或 $u$。这两个量只在事后计算某个比较对象的上界时出现。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5 解。** 在每轮 $x_t$ 处选次梯度
+$$
+ \ell_t=\begin{cases}
+ a_t,& x_t>b_t,\\
+ -a_t,&x_t<b_t,\\
+ 0,&x_t=b_t .
+ \end{cases}
+$$
+当二者相等时零是允许的次梯度，且 $a_t\in[0,1]$ 保证所有 $\ell_t\in[-1,1]$。将 $g_t=-\ell_t$ 输入标量混合策略。由凸性的次梯度不等式，
+$$
+ \sum_{t=1}^T(f_t(x_t)-f_t(u))\le\sum_t\ell_t(x_t-u)=R_T(u).
+$$
+因此对所有 $u\in\mathbb R$，其凸损失后悔由 (20.5) 右端控制。这不要求 $b_t$ 有界，因为实际反馈的次梯度尺度仍有上界一。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1 解。** 100轮相同反馈给 $G_T=100/10=10$、$V_T=100(1/10)^2=1$，$M_T=1$，所以 $|G_T|>M_T$。二次配方中心 $G_T/(2M_T)=5$ 离开许可参数区间，不能用 (21.2) 的中心论证。应使用单边指数界 (21.3)，得
+$$
+ W_T\ge\frac\varepsilon4 e^{3\cdot10/16}=\frac\varepsilon4 e^{15/8}.
+$$
+对应后悔可按定理21.2 用 $B_\varepsilon(|u|)$ 控制。这表明在小但同号的持续反馈中，平方和不一定与线性和相同量级。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2 解。** $k$ 对交替的 $1,-1$ 给出 $G_T=0$、$V_T=T=2k$。但势在参数区间上的函数成为
+$$
+ F_T(\beta)=\varepsilon(1-\beta^2)^k.
+$$
+对于 $k\ge1$，除了 $\beta=0$ 外都严格小于 $\varepsilon$，故积分 $W_T<\varepsilon$ 且 $W_T>0$。势恒等式给 $R_T(u)=\varepsilon-W_T>0$ 对任意 $u$ 成立，且上界仍为 $\varepsilon$。因此累计反馈抵消只说明各固定比较对象总损失相同，不会消除动态策略已经累积的损失。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3 解。** 对 $i=2,3$，所有归一化 $g_{t,i}=0$，故 $F_{t,i}(\beta)=\varepsilon_i$、$W_{t,i}=\varepsilon_i$，对称积分给每轮 $x_{t,i}=0$。实际坐标线性反馈恒零，所以无论 $u_i$ 取何值，均有 $\sum_t\ell_{t,i}(x_{t,i}-u_i)=0$。式 (21.6) 使用通用上界，其对应项为
+$$
+ L_i\varepsilon_i+L_i\max\{A_{\varepsilon_i}(|u_i|,1),B_{\varepsilon_i}(|u_i|)\},
+$$
+可能严格大于零；对这种完全无反馈坐标，实际可以直接以零取代该上界。通用上界没有要求每个常数在退化序列上取等。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4 解。** 按 $\varepsilon_i=1/(3L_i)$ 分配，得到 $\varepsilon_1=1/3,\varepsilon_2=1/6,\varepsilon_3=1/12$，且 $\sum_i L_i\varepsilon_i=1$。平方和为 $1,9,0$，故 $M$ 向量为 $(1,9,1)$。因为第二坐标的比较对象为零，式 (21.6) 右侧为
+$$
+ \begin{aligned}
+ 1&+\max\{A_{1/3}(2,1),B_{1/3}(2)\}\\
+ &+4\max\{A_{1/12}(1,1),B_{1/12}(1)\}.
+ \end{aligned}
+$$
+第二坐标尽管反馈平方和大，也不产生非零比较对象项。第三坐标的实际梯度完全为零，所以还可按21.3以零替代第三坐标的通用线性反馈上界；上式只是按定理统一代入的合法界。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5 解。** 各 $L_i=1$，取 $\varepsilon_i=\varepsilon/d$ 后基础项为 $\varepsilon$。零比较坐标的两个函数值均为零。对非零坐标，$A_{\varepsilon_i}(r,M)$ 对非负 $r$ 及 $M\ge1$ 均不减，$B_{\varepsilon_i}(r)$ 对 $r$ 不减，这些性质由 (21.4) 各因子非负且不减直接得到。故
+$$
+ \begin{aligned}
+ \sum_t(f_t(x_t)-f_t(u))
+ \le\varepsilon+k\max\bigg\{&
+ 2r\sqrt M\max\left(1,\sqrt{2\log(1+4e^{1/4}rMd/\varepsilon)}\right),\\
+ &\frac{32r}{3}\log(1+64rd/(3\varepsilon))\bigg\}.
+ \end{aligned}
+$$
+维数 $d$ 仍在初始势分配造成的对数因子中，不能说整个界与维数完全无关；但显式线性求和只随着非零比较坐标数 $k$ 增长，而不是所有坐标数 $d$。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1 解。** 最大延迟为 $D=2$，故 $J=D+1=3$。第1至9轮的线程分配依次为 $1,2,3,1,2,3,1,2,3$。同一个线程若在第 $s$ 轮作预测，后一预测为第 $s+3$ 轮，前一梯度最迟在第 $s+2$ 轮结束后收到，在下一预测之前必已可用。因而每个线程的本地序列都有所选梯度先处理、再作下一本地预测的普通投影更新机会。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2 解。** 共有 $J_0=4$ 条使用的线程。最优共同固定步长为
+$$
+ \eta=\frac{R\sqrt{J_0}}{G\sqrt T}
+     =\frac{2\cdot2}{3\cdot10}=\frac{2}{15}.
+$$
+代入 (22.2) 得
+$$
+ \mathcal R_T(u)\le RG\sqrt{4\cdot100}
+ =6\cdot20=120.
+$$
+无延迟时 $J_0=1$，对应步长 $2/(3\cdot10)=1/15$，上界 $RG\sqrt{100}=60$。在这个最大延迟保证下，轮询界比即时反馈的同型上界放大两倍。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3 解。** 第一轮的反馈在第10轮结束后收到，故 $d_1=9$；其他 $d_t=0$。从第2轮到第10轮预测之前，恰有第一轮梯度仍未收到，其他旧梯度均已收到；第1轮以及第11、12轮预测前，旧未反馈集合为空。因此最大未反馈旧回合数为 $B=1$。按照固定最大延迟轮询，需要 $D+1=10$ 条线程；而自适应线程法第一次使用线程一，第二次预测前它还忙，于是开线程二。之后只要第一条线程尚未收到第一次反馈，第二条线程每轮立即反馈、下一预测前又空闲，可以反复使用。收到第一次反馈后两条都可用，故实际只需两条。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4 解。** 只有一个块，符号 $\sigma\in\{-1,1\}$ 恒定四轮，所有梯度到第四轮结束才揭示。事后最优固定比较对象为 $u^*=-(R/2)\sigma$，它的总损失为
+$$
+ 4G\sigma u^*=-2RG.
+$$
+学习者的四个预测都在获得该块符号之前作出，故每轮期望损失为零、总期望损失为零。因此期望后悔精确为 $2RG$。这里符号和 $S$ 的绝对值恒为一，无需使用四阶矩或 Hölder 不等式来下界其期望。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5 解。** 本地次数分别为一、四、九，若事先知道这些次数，各线程选步长 $\eta_i=R/(G\sqrt{L_i})$，三条线程后悔界相加得到
+$$
+ RG(\sqrt1+\sqrt4+\sqrt9)=6RG .
+$$
+总回合数 $T=1+4+9=14$，若共享步长，界为 $RG\sqrt{3\cdot14}=RG\sqrt{42}$，约 $6.481RG$。单独按预知次数选步在该不均匀例中略优。一般由 Cauchy–Schwarz，总有 $\sum_i\sqrt{L_i}\le\sqrt{J_*T}$；当各线程次数完全相同才取等。若未来次数未知，则这些逐线程最优固定步长不能直接事先确定。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**23.1 解。** 四回合反馈实际到达轮结束时间分别为 $(3,2,4,4)$，所以处理次序为 $(2,1,3,4)$。因 $\pi(t)$ 表示第 $t$ 个梯度在处理序中的编号，故 $\pi=(2,1,3,4)$。每次预测前已处理数为 $j_1=0,j_2=0,j_3=1,j_4=2$，其中第4轮预测之前第一、二轮反馈已处理。于是四个错位计数分别为
+$$
+ \pi(t)-1-j_t=(1,0,1,1),
+$$
+总为三。累积重叠数由 (23.2) 计算为 $\min(2,3)+\min(0,2)+\min(1,1)+\min(0,0)=3$。两个结果一致；重叠对具体为 $(1,2),(1,3),(3,4)$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**23.2 解。** 此处 $d_1=99$，其余均为零。虽然第一反馈在地平线外非常久以后才到，但与第一回合重叠的后续预测只有第2至10轮，因此
+$$
+ D_T=\min(99,10-1)=9 .
+$$
+若将 $\overline D=9$ 视为在事前给定的预算（而不是事后调参），取 $\eta=R/(G\sqrt{T+2\overline D})=2/\sqrt{28}=1/\sqrt7$。则后悔上界为
+$$
+ RG\sqrt{T+2\overline D}=2\sqrt{28}=4\sqrt7 .
+$$
+若错误地把地平线外的全部等待纳入累积项，则会使用99而非9的延迟预算，得到明显更松的界。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**23.3 解。** 第1至10轮各有两个后续预测在它们的反馈到达前进行；第11轮只有第12轮属于地平线内的重叠，而第12轮之后没有任何前 $T$ 轮内的预测。因此
+$$
+ D_T=10\cdot2+1+0=21 .
+$$
+粗最大延迟上界为 $TD=12\cdot2=24$，比精确地平线内的计数大三。两者的差来自最后两次反馈晚于第12轮结束，它们地平线之外的等待不再造成新的前十二轮预测误差。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**23.4 解。** $d_t=0$ 意味着每次梯度在其产生回合的结束后立即处理。在第 $t$ 轮预测前，恰已处理前 $t-1$ 次梯度，因此 $j_t=t-1$；处理顺序就是产生顺序，所以 $\pi(t)=t$。从而 $\pi(t)-1-j_t=0$，预测点 $x_t=y_{t-1}$ 正是这份梯度将用来更新的状态。此时不存在位置错位误差，也有 $D_T=0$，(23.4) 退化为
+$$
+ \mathcal R_T(u)\le\frac{R^2}{2\eta}+\frac{\eta G^2T}{2},
+$$
+即普通的即时反馈投影梯度后悔界。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**23.5 解。** 每块延迟依次为 $3,2,1,0$，所以每块贡献六个重叠回合对，五个块共有 $D_T=5\cdot6=30$。总轮数 $T=20$，累积延迟界为
+$$
+ RG\sqrt{20+2\cdot30}=RG\sqrt{80}=4RG\sqrt5 .
+$$
+最大延迟为三，轮询所需线程数四，得到 $RG\sqrt{4\cdot20}=4RG\sqrt5$，与上述界相同。上一章块构造的期望下界为 $RG\sqrt{JT}/(2\sqrt3)=2RG\sqrt{5/3}$。可见该批量延迟情形下两种上界都与最坏情形下界相差仅一个固定常数倍。
+
+</div>

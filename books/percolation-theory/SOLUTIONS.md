@@ -810,3 +810,277 @@ $$
 **解 17.5。** 水平对偶边横穿竖直原边，所以水平对偶赔率为 $q/v_{\rm v}$，竖直对偶赔率为 $q/v_{\rm h}$。要求方向参数分别与原来的相同，两式都化成 $v_{\rm h}v_{\rm v}=q$。换回开概率即 $p_{\rm h}p_{\rm v}=q(1-p_{\rm h})(1-p_{\rm v})$；当 $q=1$，消去两侧公共的乘积项，得 $p_{\rm h}+p_{\rm v}=1$。这是参数在平面对偶下不变，既不保证任意有限盒的边界也自对偶，更不保证有或没有无穷簇。要判定临界性，还需要将有限越境等性质控制到无限尺度。
 
 </div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+**18.1。** 负边图为两个单点簇，权重 $4(1-p)$；开边图为一簇，权重 $2p$。开边概率为 $p/[p+2(1-p)]=(1-e^{-2\beta})/(1+e^{-2\beta})=\tanh\beta$。自旋端，同号和异号各有两种配置，相应总权重 $2e^\beta,2e^{-\beta}$，故乘积期望为 $(e^\beta-e^{-\beta})/(e^\beta+e^{-\beta})=\tanh\beta$。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+**18.2。** 任一开边集在树上都是森林；每多一条开边就少一个分量，故 $k(\omega)=|V|-\sum_e\omega_e$。权重变为常因子 $2^{|V|}$ 乘 $\prod_e(p_e/2)^{\omega_e}(1-p_e)^{1-\omega_e}$，逐边归一得到独立开边，概率为 $p_e/[p_e+2(1-p_e)]=\tanh\beta_e$。两点必须沿唯一的路径全开才连通，故两点相关为这条路径上的 $\tanh\beta_e$ 之积。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+**18.3。** 令 $t=\tanh\beta$，则 $0<t<1$。距零点 $k$ 的两个候选点各以 $t^k$ 与零点连通，零点本身计一次。零场导数为
+$$
+1+2\sum_{k=1}^m t^k
+=1+\frac{2t(1-t^m)}{1-t}\ \longrightarrow\ \frac{1+t}{1-t}.
+$$
+这里算的是单点磁化对均匀无量纲外场的导数，没有再除以顶点数。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+**18.4。** 若一条闭边切开路径，那么它左方的每个簇都必须含偶数个指定点，故该边左方的指定点总数也必为偶数。于是 $x_1$ 与 $x_2$ 之间、$x_3$ 与 $x_4$ 之间不能有闭边。反过来，只要这两个区间全开，四点就只能全部入一个簇，或分成两份各两点的簇，因此条件满足。中间 $x_2$ 到 $x_3$ 的区段不必全开。概率为前两对的连线区段中所有 $\tanh\beta_e$ 的乘积。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+**18.5。** 记 $r_{ij}=\langle\sigma_i\sigma_j\rangle$ 为自由模型的两点相关，即树上唯一通路的权积。条件事件的示性函数是 $(1+\sigma_a)(1+\sigma_b)/4$，同时翻转全部自旋会使所有奇阶矩为零。因此条件均值为
+$$
+\frac{r_{xa}+r_{xb}}{1+r_{ab}}.
+$$
+只固定 $a$ 时均值为 $r_{xa}$；多出的量为 $(r_{xb}-r_{xa}r_{ab})/(1+r_{ab})$，而不是把 $r_{xb}$ 不加归一地直接加上去。若 $v$ 是三点通路分叉的交汇点，分解三段权积可写 $r_{xa}r_{ab}=r_{xb}r_{av}^2$，也看出增加量非负。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1。** 单边流的偶数项给 $Z(\varnothing)=\cosh\beta$，奇数项给 $Z(\{x,y\})=\sinh\beta$。两份独立无源流都不占据边的概率是 $1/\cosh^2\beta$；其余情况两点相连，概率为 $1-1/\cosh^2\beta=\tanh^2\beta$。另一方面（19.1）给相关为 $\tanh\beta$，二者正好相差一个平方。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2。** 删边后，在任一侧将所有顶点的入射总份数相加，侧内每条边计两次、被删的边计一次；模二后只余被删边的份数。因此其奇偶等于该侧的源数奇偶。特别地，树上无源流的每条边都取偶数份；反过来所有边都偶便没有源。权重逐边分解，所以每边独立，取零的概率 $1/\cosh\beta_e$。两流相加后的正边独立，开边概率 $\tanh^2\beta_e$；两点连通概率就是路径上这些平方的乘积。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3。** 给两份的编号为 $1,2$。无源时红份集合只能是 $\varnothing$ 或 $\{1,2\}$，蓝色是其补集。两份都有 $x,y$ 为源时，红份集合只能是 $\{1\}$ 或 $\{2\}$。把编号 $1$ 的颜色反转，正好作 $\varnothing\leftrightarrow\{1\}$ 与 $\{1,2\}\leftrightarrow\{2\}$。若额外要求第一流为零，左侧剩一个染色，右侧一个也没有；这个限制依赖颜色而非只依赖总流，不能用引理。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4。** 四点矩是 $t_1t_3$，两点配对的第一种乘积也是 $t_1t_3$，另外两种均为 $t_1t_2^2t_3$，故左边为 $-2t_1t_2^2t_3$。对源 $\{a,b,c,d\}$ 的第一流，删边侧的源奇偶依次为奇、偶、奇；第二流各边均偶。两条外侧边在第一流中至少各有一份，所以四点相通当且仅当中间边在至少一份流中有正份数。两份流的中间边相互独立、都按偶数权重归一，故该事件概率为 $1-1/\cosh^2\beta_{bc}=t_2^2$。代回右边，得到同一个值。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5。** 对有限 Gibbs 和求导，得到 $\langle\sigma_A\rangle-\langle\sigma_a\sigma_b\rangle\langle\sigma_c\sigma_d\rangle$，其中 $A=\{a,b,c,d\}$。在 $A,\varnothing$ 两流上沿 $a,b$ 连通路径切换，如命题 19.2 证明的第一步，第二项恰是 $\langle\sigma_A\rangle\Pr_{A,\varnothing}(a\leftrightarrow_{\mathbf m}b)$。因此导数等于 $\langle\sigma_A\rangle\Pr_{A,\varnothing}(a\not\leftrightarrow_{\mathbf m}b)\ge0$，非负性由流权重给出的式（19.1）保证。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1 解。** 两条边都是桥。逐次收缩它们，剩余图是单个顶点，配分函数为 $q$。故由桥公式 $Z_G=(q+a)(q+b)q$。直接枚举空边集、仅第一条、仅第二条及两条均开，得到
+$$
+ Z_G=q^3+q^2a+q^2b+qab=q(q+a)(q+b).
+$$
+含第一条边的两项权重和为 $q^2a+qab=qa(q+b)$，除以 $Z_G$，得开概率为 $a/(q+a)$，与桥概率公式一致。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2 解。** 删除指定边，得到二边路径，配分函数为 $q(q+v)^2$；收缩该边，得到两顶点、两平行边，其配分函数为 $q^2+2qv+qv^2$。于是
+$$
+ Z_{C_3}=q(q+v)^2+v(q^2+2qv+qv^2)
+       =q^3+3q^2v+3qv^2+qv^3.
+$$
+含指定边的总权重由收缩项给出，故其开概率为
+$$
+ \frac{v(q+2v+v^2)}{q^2+3qv+3v^2+v^3}.
+$$
+这里已经将分子和分母约去公共因子 $q$；一般它并不等于 $v/(1+v)$。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3 解。** 删除自环所得连接边为桥，故
+$$
+ Z_G=(1+b)q(q+a).
+$$
+由桥和自环各自的公式，两边开概率分别为 $a/(q+a)$、$b/(1+b)$。两边均开的权重为 $qab$，其概率为
+$$
+ \frac{qab}{q(q+a)(1+b)}
+    =\frac a{q+a}\frac b{1+b}.
+$$
+因此联合开概率为两边各自开概率的乘积。两个 Bernoulli 指示数由此独立（其余三个联合概率也可通过减法由这一等式得到）。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4 解。** 三角形整体秩为二。零边集的秩为零，贡献 $(x-1)^2$；三个一边集秩为一，各贡献 $x-1$；三个两边集秩为二，各贡献一；三边集秩为二，边数比秩多一，贡献 $y-1$。故
+$$
+ T_{C_3}(x,y)=(x-1)^2+3(x-1)+3+(y-1)=x^2+x+y.
+$$
+整体分量数为一，(20.6) 给
+$$
+ qv^2[(1+q/v)^2+(1+q/v)+(1+v)]
+      =q^3+3q^2v+3qv^2+qv^3.
+$$
+与直接枚举完全相同。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5 解。** 在 $q=1$ 时，簇数因子等于一，对所有边集的权重求和正是有限乘积展开
+$$
+ Z_G(1,\boldsymbol v)=\prod_{e\in E}(1+v_e).
+$$
+因此任一指定边集 $A$ 的概率是
+$$
+ \frac{\prod_{e\in A}v_e}{\prod_{e\in E}(1+v_e)}
+ =\prod_{e\in A}\frac{v_e}{1+v_e}
+   \prod_{e\notin A}\frac1{1+v_e}.
+$$
+这恰是相互独立的 Bernoulli 边指示数的联合概率，开参数 $p_e=v_e/(1+v_e)$，与通常独立边渗流一致。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1 解。** 用 (20.4)，替换 $q=t^2,v=t$ 即得
+$$
+ Z_{C_3}=t^6+3t^5+3t^4+t^5=3t^4+4t^5+t^6 .
+$$
+三棵生成树对应两边连通项，权重总和恰为 $3t^4$。所以生成树总概率为 $3/(3+4t+t^2)$，在 $t\downarrow0$ 时趋于一；由于三棵树同权，单棵树概率各趋于 $1/3$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2 解。** 三棵树分别由边权 $a,b$、$a,c$、$b,c$ 的两边组成，故 $\tau=ab+ac+bc$。含第一条边的总权重为 $a(b+c)$，其概率为 $a(b+c)/\tau$。将边 $a$ 取为 $1-2$，边 $b$ 取为 $2-3$，边 $c$ 取为 $3-1$，以顶点三接地，则
+$$
+ L=\begin{pmatrix}a+c&-a\\-a&a+b\end{pmatrix},
+ \quad
+ L^{-1}=\frac1\tau\begin{pmatrix}a+b&a\\a&a+c\end{pmatrix}.
+$$
+行列式恰是 $\tau$。第一条边的关联列可选 $(1,-1)^{\mathsf T}$，所以有效电阻为 $(b+c)/\tau$，乘 $a$ 得同一开概率。两种独立计算吻合。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3 解。** 删除桥 $e$ 后，原图失去两个部分之间的连通性。任何不含 $e$ 的子图都包含于删除图里，因此不连通，不可能是一棵生成树。所以 $I_e=1$ 在生成树律下几乎处处成立。代入 (21.2) 得 $w_eR_e=1$，即 $R_e=1/w_e$。此时有效电阻与孤立边电阻相等，符合两侧之间没有其他连通路径的桥条件。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4 解。** 三角形的三棵生成树等概率；每条边在其中两棵出现，而任意指定的两条不同边恰共同构成一棵树。故边际概率均为 $2/3$，联合概率为 $1/3$，协方差为 $1/3-(2/3)^2=-1/9$。再取习题 21.2 中的权重均为一，
+$$
+ L^{-1}=\frac13\begin{pmatrix}2&1\\1&2\end{pmatrix}.
+$$
+可选择关联列 $b_e=(1,-1)^{\mathsf T}$、$b_f=(0,1)^{\mathsf T}$，则 $b_e^{\mathsf T}L^{-1}b_f=-1/3$。代入 (21.3)得 $-(1/3)^2=-1/9$，与枚举一致。图对称性保证其他不同边对也具有相同数值。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5 解。** 每棵生成树的边数恰为 $n-1$，即 $\sum_e I_e=n-1$ 恒成立。取期望并用 (21.2)，得到 $\sum_e w_eR_e=n-1$。对固定边 $e$，利用与常数的协方差为零，
+$$
+ 0=\operatorname{Cov}\left(I_e,\sum_f I_f\right)
+  =\operatorname{Var}(I_e)+\sum_{f\ne e}\operatorname{Cov}(I_e,I_f).
+$$
+由于 (21.3) 中每个非对角协方差非正，所以
+$$
+ \operatorname{Var}(I_e)=\sum_{f\ne e}|\operatorname{Cov}(I_e,I_f)|.
+$$
+它既包含定理的符号性质，也体现了固定生成树边数所产生的精确总量约束。若 $e$ 为桥，指示数恒为一，方差以及各对应的协方差都等于零，仍满足该式。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**解。** 任意真边子集无环，只有四条边全取时环秩一。因此
+$$
+ q^{-4}Z_G(q,qw)=(1+w)^4-w^4+q w^4 .
+$$
+无根森林配分函数是 $\Phi_G=(1+w)^4-w^4$，异于森林的总概率（也是精确总变差）为 $q w^4/(\Phi_G+q w^4)$。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**解。** 总顶点数为六、原连通分量数为二、最大秩 $R=4$。$\alpha=0$ 时最低指数为二，每个三角形都必须连通，三种两边树或一个三边环共四种，整体 $4^2=16$ 种。$\alpha=1/2$ 时最低指数为 $6-4/2=4$，每个分量恰为一棵生成树，各三种，故九种。$\alpha=1$ 时最低指数为六，每个三角形任意真边子集（七种），整体四十九种。$\alpha=2$ 时最低指数也是六，但只有空边集一种。权重一使每一型内部归一化后均匀。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**解。** 枚举真子集给 $\Phi_G=1+a+b+c+ab+ac+bc$。选择权 $a$ 的边删除后两条边形成一棵树，配分 $(1+b)(1+c)$；收缩后两条保留标签的边 $b,c$ 平行在两个顶点之间，同时选会形成长度二的环，故配分 $1+b+c$。两项合并为 $(1+b)(1+c)+a(1+b+c)$，与枚举相同。若合并两条边后只保留一种标签而不合并权重，将漏掉一个合法单边森林；若允许同时取两条，则会多一个含环项 $bc$（在收缩项中连带多出 $abc$）。可用总权重 $b+c$ 的单边代替仅为计算这一步配分，但不保留原边身份的边际概率。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**解。** 令 $B$ 为不含桥 $e$ 的任意合法森林边集，由桥的性质 $B$ 的两端不连通，所以 $B\cup\{e\}$ 总是森林。固定其他边状态为 $B$ 时，纳入与不纳入 $e$ 的权重分别为 $w_e\prod_{f\in B}w_f$ 和 $\prod_{f\in B}w_f$。条件概率恒为 $w_e/(1+w_e)$，与任一有正概率的 $B$ 无关，故纳入指示独立于所有其他边。桥的删除配分因子也由此得到 $1+w_e$。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**解。** 因底图无环，每边独立，开放概率 $1/2,2/3,3/4$。分量数为四减开边数，故均值 $4-(1/2+2/3+3/4)=25/12$，方差 $1/4+2/9+3/16=95/144$。只有三边全开才只剩一个分量，故概率 $(1/2)(2/3)(3/4)=1/4$。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+**解。** 三种对象为空边集、两点均为根（权 $t_1t_2$），选边、第一点为根（权 $wt_1$），选边、第二点为根（权 $wt_2$）。设 $Z=t_1t_2+w(t_1+t_2)$。三种所问概率分别为 $w(t_1+t_2)/Z$、$(t_1t_2+wt_1)/Z$、$wt_1/Z$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+**解。** 三角形 $L=3I-\boldsymbol1\boldsymbol1^\mathsf T$，特征值为 $0,3,3$。配分函数 $\det(L+I)=1\cdot4\cdot4=16$。根数生成函数 $z(3+z)^2/16$，所以 $C=1,2,3$ 的概率为 $9/16,6/16,1/16$。由 (23.7) 根数期望 $1+2/4=3/2$，方差 $2\cdot(1/4)(3/4)=3/8$。无根配分为 $1+3+3=7$；有根的三个生成树每棵可选三个根，单边森林每个有两种根选择，空森林只一种选择，合计 $9+6+1=16$，说明两配分不同。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+**解。** 取两边关联向量 $b_1=(1,-1,0)^\mathsf T$、$b_2=(0,1,-1)^\mathsf T$。矩阵及其逆为
+$$
+ M=\begin{pmatrix}2&-1&0\\-1&3&-1\\0&-1&2\end{pmatrix},
+ \qquad M^{-1}=\frac18\begin{pmatrix}5&2&1\\2&4&2\\1&2&5\end{pmatrix}.
+$$
+根边际是 $5/8,4/8,5/8$；两边边际由 $b_1^\mathsf TM^{-1}b_1=b_2^\mathsf TM^{-1}b_2=5/8$ 得出。混合项为 $b_1^\mathsf TM^{-1}b_2=-1/8$，所以两边同时出现概率 $(5/8)^2-(1/8)^2=3/8$。直接枚举时若两边都选，三种根选择各权一，配分为八，所以再次得到 $3/8$。五个项目边际求和 $(5+4+5+5+5)/8=3$。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+**解。** 第一题取 $w=t_1=t_2=1$，三种对象等可能，边和第一根的边际均为 $2/3$，联合概率 $1/3$，所以协方差 $1/3-4/9=-1/9$。矩阵逆为 $M^{-1}=\frac13\begin{pmatrix}2&1\\1&2\end{pmatrix}$，边列 $(1,-1)^\mathsf T$ 与第一根列 $(1,0)^\mathsf T$ 的混合项为 $1/3$，故负平方也等于 $-1/9$。这个非正相关既可以直接计数也可以由投影矩阵计算。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+**解。** 有根森林的统一根权因子为 $t^{k(F)}$；连通底图使最小可能分量数一恰在生成树上取得。每棵生成树的 $n$ 种根位置权重全相同，内部树权为 $\prod_{e\in F}w_e$。故最低项总和为 $nt\,\tau_G(\boldsymbol w)$（$\tau_G$ 为第二十一章的树配分），其余项至少含二次 $t$；图固定有限，所以 $\Psi_G/t\to n\tau_G(\boldsymbol w)$，其余有根森林概率趋零。条件于只一分量，相对权重恰是上述树权乘每根的相同因子，给所述极限。反之 $t\to\infty$ 时最高分量数为 $n$，唯一边集为空且所有顶点都选为根，权重 $t^n$；其余项较低次，故概率趋一。
+
+</div>

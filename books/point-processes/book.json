@@ -129,6 +129,66 @@
       "title": "第二十三章　不算整张点图的归一常数，也能估局部排斥"
     },
     {
+      "id": "poisson-close-pair-insertion-and-stein-bound",
+      "file": "24_poisson_close_pair_insertion_and_stein_bound.md",
+      "title": "第二十四章　强制插入一条短边，会在原点图上多添几条"
+    },
+    {
+      "id": "shortest-distances-and-poisson-order-limits",
+      "file": "25_shortest_distances_and_poisson_order_limits.md",
+      "title": "第二十五章　很多距离共享端点，为何最短的几对仍像泊松到达"
+    },
+    {
+      "id": "spatial-gibbs-birth-death-reversibility",
+      "file": "26_spatial_gibbs_birth_death_reversibility.md",
+      "title": "第二十六章　用添加与删除动态保持 Gibbs 点图"
+    },
+    {
+      "id": "common-proposal-disagreement-contraction",
+      "file": "27_common_proposal_disagreement_contraction.md",
+      "title": "第二十七章　共享同一批提议，点图差异何时会消失"
+    },
+    {
+      "id": "signed-nonlinear-hawkes-and-shared-poisson-clock",
+      "file": "28_signed_nonlinear_hawkes_and_shared_poisson_clock.md",
+      "title": "第二十八章　旧脉冲有时促进、有时抑制，怎样构造一个不会乱长的点过程"
+    },
+    {
+      "id": "nonlinear-hawkes-memory-resolvent-and-future-coupling",
+      "file": "29_nonlinear_hawkes_memory_resolvent_and_future_coupling.md",
+      "title": "第二十九章　一段旧记录留下的影响，会不会很久以后再带来新的不同"
+    },
+    {
+      "id": "poisson-event-likelihood-and-binning-information",
+      "file": "30_poisson_event_likelihood_and_binning_information.md",
+      "title": "第三十章　只存每段的事件数，究竟丢掉哪些统计信息"
+    },
+    {
+      "id": "poisson-high-resolution-optimal-time-bins",
+      "file": "31_poisson_high_resolution_optimal_time_bins.md",
+      "title": "第三十一章　计数格应该在哪里切得更密"
+    },
+    {
+      "id": "joint-displaced-poisson-marginals-and-cross-covariance",
+      "file": "32_joint_displaced_poisson_marginals_and_cross_covariance.md",
+      "title": "第三十二章　点的位置各自随机移动，两张泊松点图之间还剩什么联系"
+    },
+    {
+      "id": "stationary-poisson-diffusion-and-fourier-correlations",
+      "file": "33_stationary_poisson_diffusion_and_fourier_correlations.md",
+      "title": "第三十三章　许多独立扩散粒子怎样保持泊松平衡并忘掉局部波动"
+    },
+    {
+      "id": "poisson-voronoi-palm-cell-volume-moments",
+      "file": "34_poisson_voronoi_palm_cell_volume_moments.md",
+      "title": "第三十四章　Poisson–Voronoi 典型胞的体积矩"
+    },
+    {
+      "id": "poisson-voronoi-zero-cell-and-length-bias",
+      "file": "35_poisson_voronoi_zero_cell_and_length_bias.md",
+      "title": "第三十五章　Poisson–Voronoi 零胞与体积偏倚"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

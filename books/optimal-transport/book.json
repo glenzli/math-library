@@ -99,6 +99,46 @@
       "title": "第十七章　两片高斯云之间，怎样既搬对形状又少走路"
     },
     {
+      "id": "lagrangian-transport-action-and-velocity-fields",
+      "file": "18_lagrangian_transport_action_and_velocity_fields.md",
+      "title": "第十八章　把搬运展开成一段时间，最小动能从哪里来"
+    },
+    {
+      "id": "gaussian-entropy-steps-and-heat-flow-limits",
+      "file": "19_gaussian_entropy_steps_and_heat_flow_limits.md",
+      "title": "第十九章　只做一次熵最小化，高斯云会扩散多远"
+    },
+    {
+      "id": "graph-transport-and-tree-cut-fluxes",
+      "file": "20_graph_transport_and_tree_cut_fluxes.md",
+      "title": "第二十章　在树上搬货，为什么每条边只需看一侧还缺多少"
+    },
+    {
+      "id": "cycle-and-circle-transport-by-weighted-median",
+      "file": "21_cycle_and_circle_transport_by_weighted_median.md",
+      "title": "第二十一章　沿圆周搬运，为什么不是从任意一点剪开都一样"
+    },
+    {
+      "id": "displacement-convexity-of-entropy-and-free-energy",
+      "file": "22_displacement_convexity_of_entropy_and_free_energy.md",
+      "title": "第二十二章　沿着质量实际移动，熵为什么是一条凸曲线"
+    },
+    {
+      "id": "smooth-hwi-transport-entropy-and-log-sobolev",
+      "file": "23_smooth_hwi_transport_entropy_and_log_sobolev.md",
+      "title": "第二十三章　由自由能的斜率控制偏离平衡的距离"
+    },
+    {
+      "id": "convex-order-hinge-tests-and-integrated-quantiles",
+      "file": "24_convex_order_hinge_tests_and_integrated_quantiles.md",
+      "title": "第二十四章　实线上的凸序：从折线测试到积分分位数"
+    },
+    {
+      "id": "finite-martingale-transport-and-convex-envelope-separation",
+      "file": "25_finite_martingale_transport_and_convex_envelope_separation.md",
+      "title": "第二十五章　有限鞅输运：凸序怎样变成保持条件均值的耦合"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

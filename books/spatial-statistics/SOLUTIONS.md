@@ -1140,3 +1140,487 @@ $$
 若视野只覆盖很小半径，二阶展开主要给出 $a=1/(4\kappa\sigma^2)$，不能从这个主项分开两个参数；大半径还可能方向缺失、重叠权重很大，而且窗中点对彼此依赖。理论上由整条无误差曲线恢复参数，不是有限样本精度保证。
 
 </div>
+
+
+## 第二十一章
+
+[返回本章](21_log_gaussian_cox_factorial_densities.md)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+两处强度的归一化因子给均值 $2,3$。各自的随机强度方差为 $2^2(e^v-1)=4$、$3^2(e^v-1)=9$，加上条件 Poisson 贡献得方差 $6,12$。强度乘积恒等于 $6e^{-v}=3$，所以跨区协方差 $3-2\cdot3=-3$（条件噪声协方差为零）。总点数均值 $5$、方差 $6+12-2\cdot3=12$。因此跨区负联系和总点数过度离散可以同时出现。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+三阶密度为 $3^3(2)(1/2)(3/2)=81/2$。若只乘前两个相关因子，就得到 $27$，少了 $27/2$，是正确值的 $2/3$。三项协方差分别为 $C_{12}=\log2$、$C_{13}=-\log2$、$C_{23}=\log(3/2)$。这里没有给对角方差，不能单靠三个数检验全场的正半定；题设已假定模型成立。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+第一个候选的对角 $\log g(x,x)=0$，所以每个位置的高斯方差只能为零；Cauchy–Schwarz 要求任意两个位置的协方差也为零，但 $x\ne y$ 时该候选给 $(x-y)^2>0$，矛盾。第二个候选可取 $Z(x)=(2x-1)Y$、$Y\sim N(0,1)$。它是连续退化高斯场，协方差正是 $(2x-1)(2y-1)$；放入本章构造便得到所需点对相关。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+给定随机强度，条件独立抽稀把 Poisson 强度换成 $p(x)\Lambda(x)$：例如对有限个不交区域的计数生成函数，每个候选点的条件因子由生成函数变为“不留”与“留”的加权和，从而 Poisson 指数里的强度乘 $p$。于是平均强度换成 $p\rho$，场 $Z$ 与 $C$ 不变，$g$ 仍为 $e^C$；第 $k$ 阶产物密度乘 $\prod_i p(x_i)$。若观测平均强度为 $r(x)>0$，可用 $p=1,\rho=r$，也可用 $p=1/2,\rho=2r$ 得到完全相同的保留强度图（取同一场 $Z$），所以未知保留概率时不唯一。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+条件 Poisson 的下降阶乘矩是条件强度的 $k$ 次方，故 $E N^{\underline k}=a^k\exp(v(k^2-k)/2)$。级数第 $k+1$ 项与第 $k$ 项之比为 $au e^{v k}/(k+1)\to\infty$，所以项不趋于零，对每个 $u>0$ 发散。每一固定阶都有限，只给出了有限的单项系数，没有给这些系数统一的指数增长界。实际上对 $u>0$，逐点二项式展开 $(1+u)^N$ 后非负求和，可用单调收敛看到 $E(1+u)^N$ 本身是无穷大。
+
+</div>
+
+## 第二十二章
+
+[返回本章](22_log_gaussian_cox_palm_and_window_likelihood.md)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+任意两位置的场协方差都是 $v$，所以偏移 $B_{\mathbf x}(u)=kv$ 不随 $u$ 变化。Palm 强度为 $e^{kv}\Lambda$，平均强度 $\rho e^{kv}$，剩余点数均值 $\rho e^{kv}|D|$。对 $k\ge1$ 且 $|D|>0$，每条场路径上 $M=\rho |D|e^{U-v/2}>0$，所以 $e^{-e^{kv}M}<e^{-M}$；取期望得 Palm 空窗概率严格小。被抽取的原来 $k$ 个点没有算进剩余点数。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+$C(u,x)=ux$。单独抽到 $1$ 时偏移是 $u$，平均强度为 $\rho(u)e^u$；单独抽到 $-1$ 时偏移是 $-u$，平均强度为 $\rho(u)e^{-u}$。联合抽到两点时偏移完全抵消，余图的律等于背景图的律。也可直接检验 $\Lambda(1)\Lambda(-1)=\rho(1)\rho(-1)e^{-1}$ 是常数，因此点团权重为一。不过完整两点图还要求其余位置没有点，场权重还乘 $e^{-\int_W\Lambda}$，一般不为常数。例如取 $\rho=1$，当 $|Y|$ 增大时，上下对称的积分 $\int_{-1}^1e^{uY-u^2/2}du=2\int_0^1e^{-u^2/2}\cosh(uY)du$ 严格上升，此空白信息会压低大 $|Y|$ 的权重。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+场为零且没有 Palm 偏移，所以 $\rho^{(n)}=\rho^n$，$q^{!\mathbf x}(D)=e^{-\rho V}$。完整图密度 $j_{n,D}=\rho^n e^{-\rho V}$。在 $D^n$ 上积分并除以 $n!$ 得 $e^{-\rho V}(\rho V)^n/n!$；$n=0$ 相应直接为零计数概率 $e^{-\rho V}$。即便背景确定，若忘掉这个空白因子，就得不到归一化的计数律。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+令 $Y=e^{-M}\in(0,1]$。它不退化，且 $b>1$ 时 $y^b$ 严格凸，故 $E Y^b>(E Y)^b$。因有正概率 $M>0$，$Y^b\le Y$ 且有正概率严格小，得 $q(D)^b<q^{!}(D)<q(D)$。范例中 $M=\rho |D|e^{U-v/2}$、$b=e^v$ 且 $v,|D|>0$。随机空窗概率不能直接改写成平均概率的固定方幂。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+设 $E_!$ 为 Palm 加权后的期望，权重与 $L$ 成正比。完整窗内只有一个点的条件律再乘 $w(L)=e^{-VL}$，故其均值为 $E_![Lw(L)]/E_![w(L)]$，和 $E_!L$ 的差是 $\operatorname{Cov}_!(L,w(L))/E_![w(L)]$。取独立的 $L,L'$，分子可写为 $\tfrac12 E_![(L-L')(w(L)-w(L'))]$。$w$ 严格下降、$L$ 不退化，故该协方差严格为负；分母为正。于是明确观察到其余位置为空，对强度的判断严格低于单点 Palm。所有期望存在，因为加权 lognormal 有有限一阶矩且 $w\le1$。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+同分布各处的曝光倾斜后，区域合并点的平均值为 $\mu+\beta v=1+(1/2)2=2$，而区域平均的先验期望仍为一。噪声方差换成三仍为零均值的独立标记误差，增加的是波动，不改变合并读数均值的极限。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+面积各占一半，所以面积均值 $(0+2)/2=1$。强度分别为 $1$ 与 $e^{2\log2}=4$。独立重复时，合并样点来自第二块的比例趋于 $4/(1+4)=4/5$，故平均为 $(4/5)\cdot2=8/5$。这个算式只用 Poisson 面积强度，不要求这道确定场例子本身来自高斯分布。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+点数 $N\sim\operatorname{Pois}(4)$，每点贡献 $3/2$，再除窗面积二，得 $\widehat M_0=3N/4$。其条件均值为三，方差为 $(3/4)^2\cdot4=9/4$。若一条记录都没有，估计是零，条件无偏说的是重复随机点图的平均，不是每张图上都填三。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+坐标强度为 $e^2$。用指数倾斜，$\mathbb E[Y e^{-Y}]=e^{-2+1/2}(2-1)$，故错误的单位体积贡献期望为 $e^{1/2}$。正确贡献为 $e^{-Y-1/2}(Y+1)$，其期望乘 $e^2$ 后恰为 $2$。校正既包括指数常数，也包括读数里的加一，少做任一项都不能复原这次均值。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+代 (23.5)，积分的被积常数为 $(0-1)^2+1=2$，指数系数 $e^{\beta^2\tau^2}=e$，面积因子为一，故方差为 $2e$。无标记噪声时，每次采到的真场都为零，整个无偏估计恒为零，条件方差也是零。无偏修正并不保证低方差。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+方程是 $z+e^z=0$，在 $-1$ 的值为 $-1+e^{-1}<0$、在 $0$ 的值为 $1>0$，且导数 $1+e^z>0$，所以唯一根在 $(-1,0)$。若忽略已观察到的零点数，只剩标准正态先验，众数为零。全空与从未观察的意义不同。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+$\beta=0$ 时计数不含 $z$，后验来自 $z^2/2+(1-z)^2/2+(3-z)^2/2$。整平方后准确的正态均值为 $(1+3)/3=4/3$，方差 $1/3$。改变曝光只改变 $z$ 无关的计数项，不改此处给定参数时的后验；若还要估 $a$，那份次数信息当然不能扔掉。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+原点的梯度为 $(-2,1)^{\mathsf T}$，Hessian 为 $\begin{pmatrix}4&-1\\-1&3\end{pmatrix}$，因为第一格还有一个读数的曲率，第二格只加 Poisson 曲率。Newton 步从零走到 $-\frac1{11}\begin{pmatrix}3&1\\1&4\end{pmatrix}(-2,1)^{\mathsf T}=(5,-2)^{\mathsf T}/11$。$Q$ 的最小本征值为一，原点的平方梯度范数为五，所以 (24.3) 给原点代价差至多 $5/2$；这个界并不声称单一步就已经在众数。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+分母的加权后验均值为 $2(3/2)+1(2)=5$；新基线是 $\log(5/5)=0$。若给出的后验确是在 $a_{\rm old}=\log2$ 处算得，则旧分数为 $5-2\cdot5=-5$。后验平均要按旧值提供，不能拿已经切到新值的不同后验当固定分母。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+全空使分数为 $-e^a\sum_i c_i\mathbb E_a[e^{\beta Z_i}\mid\text{全空}]<0$，因此降低 $a$ 会一直提高似然；当 $a\to-\infty$，空图概率趋于一，无有限最优值。另一方面，固定 $a$ 后，关于 $z$ 的 Hessian 仍至少为 $Q\succ0$，并有先验二次项保证目标趋于无穷，故存在唯一众数。前者优化的是未知基线的边际似然，后者条件于已给基线优化场值，并不矛盾。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+原来是 AR(1) 型相关，可由方差一的平稳递推 $X_{i+1}=(4/5)X_i+(3/5)Z_{i+1}$ 产生，其中 $Z$ 独立标准正态。硬删后相邻两项都是 $4/5$，不相邻项为零，行列式 $1-2(4/5)^2=-7/25<0$，不是正半定矩阵。三角渐消在距离一的乘子为 $1/3$，距离二为零，故行列式 $1-2(4/15)^2=193/225>0$，且首两阶顺序主子式也为正。合法性亦可直接由 Gram 性保证。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+原权重 $w=3/5$，原最优风险 $1-(3/5)^2=16/25$。渐消权重是 $u=3/10$，真实超额风险是 $(3/10-3/5)^2=9/100$，故真实风险 $73/100$。在渐消模型里交叉协方差只有 $3/10$，它算得的条件方差是 $1-(3/10)^2=91/100$，不是采用同一权重在原模型中的误差。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+只保留整数间隔 $|i-j|<nR$；至多 $n(1+2\lfloor nR\rfloor)$ 个条目。至少中间一半的站点到网格端点距离近似 $1/4$ 以上，在固定 $R<1/4$ 时它们左右各有至少 $\lfloor nR/2\rfloor$ 个支持内邻站，因此有常数乘 $n^2$ 的下界。若 $R_n=4/n$，仅间隔 $0,1,2,3$ 保留。$n\ge4$ 时总数为 $n+2[(n-1)+(n-2)+(n-3)]=7n-12$，为线性。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+$K=2I_2$、$k=(1/2,1/2)^\top$，所以 $w=(1/3,1/3)^\top$、$u=(1/4,1/4)^\top$。原矩阵沿两坐标相加方向的特征值为 $3$，所以超额风险 $3\cdot2(1/12)^2=1/24$。白化矩阵 $M$ 的特征值为 $2/3,2$，故 $\gamma=2/3$ 而 $\epsilon=1$，简便判据不成立。右端位移 $(k-c)-(K-C)w=(-1/6,-1/6)^\top$，白化后平方范数是 $1/54$，乘 $\gamma^{-2}=9/4$ 为 $1/24$，这个例子恰好等于真值。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+$c-k=(1/2,1/2)^\top$，$(K-C)b=(-1/5,-1/4)^\top$，$k-Kb=(0,1/10)^\top$。三项和是 $e=(3/10,7/20)^\top$，也等于直接算的 $c-Cb$。由 $C^{-1}=\tfrac13\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$，超额风险 $e^\top C^{-1}e=43/600$，超过准确渐消解的 $1/24=25/600$。模型项与计算项是向量贡献，二者平方一般不能简单相加。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+令 $M=\begin{pmatrix}1&t\rho\\t\rho&1\end{pmatrix}$，则 $K=sM$。两个准则的均值中，依赖 $s$ 的部分形如 $-\log s-A/(2s)$，其中单渐消的 $A$ 是 $r^{-1}\sum_iY^{(i)\top}M^{-1}Y^{(i)}$，双渐消的 $A$ 则用 $M^{-1}\circ T$。因 $A>0$ 几乎处处，唯一最大点是 $A/2$。取迹得到单渐消的期望比例 $(1-t\rho^2)/(1-t^2\rho^2)=82/91$，双渐消则为 $\operatorname{tr}(M^{-1}M)/2=1$。所以同一批读数在单渐消下拟合到平均偏低的尺度。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+$K=sI_2$，不依赖 $\rho$，所以不存在从该准则辨认 $\rho$ 的唯一最大点。对 $\vartheta=\log s$，$K_\vartheta=K$，故 $H=\operatorname{tr}(I_2)/2=1$；分数为 $(Y_1^2+Y_2^2)/(2s)-1$。两个标准化平方的方差各为 $2$，协方差为 $2\rho^2$，所以 $J=1+\rho^2$。每 $r$ 次独立复测的首阶方差是 $(1+\rho^2)/r$，高于直接用曲率所得的 $1/r$。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+真值处 $K=C_0=I_2$，$K_\rho=t\begin{pmatrix}0&1\\1&0\end{pmatrix}$。再渐消一次得到 $Q_\rho=t^2\begin{pmatrix}0&1\\1&0\end{pmatrix}$，而迹中心项为零。因此 $U=t^2Y_1Y_2$，$H=t^2$，$J=t^4$。夹心方差是 $H^{-2}J=1$，所以标准化 $\sqrt r(\widehat\rho-\rho_0)$ 的渐近方差不变；分数波动与曲率一起按 $t^2$ 缩小。$t=0$ 时两者都为零，参数不可辨识，不是同一极限公式的有效取值。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+$K^{-1}\circ T=(1-t^2\rho^2)^{-1}\begin{pmatrix}1&-t^2\rho\\-t^2\rho&1\end{pmatrix}$。它的行列式是 $(1-t^4\rho^2)/(1-t^2\rho^2)^2$，而 $\det K=1-t^2\rho^2$。对高斯二次型积分，所求为 $[\det K\det(K^{-1}\circ T)]^{-1/2}=\sqrt{(1-t^2\rho^2)/(1-t^4\rho^2)}$。它随候选 $\rho$ 变化，不是只差与参数无关的归一化常数。因此不能把这个准则当成通常的观测似然。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+按群排序，$K_\theta$ 与 $YY^\top\circ T$ 都是两块对角。对数行列式等于两块之和，迹也是两块之和，所以准则是两个群内准则相加，完全不含跨组协方差信息。若两组各只有一个站，在真值为单位方差处，分别用各自的对数方差当参数，两分数为 $(Y_1^2-1)/2$ 与 $(Y_2^2-1)/2$。若真实读数的相关为 $\rho\ne0$，它们的协方差为 $\rho^2/2>0$。矩阵的零块只出现在拟合准则，不会替读数制造独立性。
+
+</div>
+
+
+## 第二十七章
+
+[返回本章](27_matrix_normal_flip_flop_and_geodesic_uniqueness.md)
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+$\det A=16$，故 $A$ 除以四得到 $\operatorname{diag}(1/2,2)$，同时 $B$ 乘四得 $\operatorname{diag}(12,20)$。原联合行列式为 $16^2\cdot15^2=57600$；新因子行列式分别为一和 $240$，联合行列式 $240^2=57600$，乘积矩阵本身也完全相同。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+因为 $Y$ 的第 $i,j$ 列之间的协方差块是 $(B_0)_{ij}A_0$，有 $\mathbb E[YB^{-1}Y^\top]=\operatorname{tr}(B^{-1}B_0)A_0$。第一步给 $A=cA_0$，$c=\operatorname{tr}(B^{-1}B_0)/q>0$。再按同行块的同样计算，$B^+(A)=\operatorname{tr}(A^{-1}A_0)B_0/p=B_0/c$。联合乘积为真值。有限样本的两个散布没有这份精确因子关系，所以通常不止一轮。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+若乘积等于 $S$，任一对角块是 $B_{jj}A$，且 $B_{jj}>0$，所以 $A$ 必须对角。由于 $A$ 可逆，所有非对角块为零迫使 $B$ 也对角。乘积的四个对角元应排成一个秩一的 $2\times2$ 表；这里两个列块分别为 $(1,2)$ 与 $(3,5)$，行列式 $1\cdot5-2\cdot3=-1$。因此不存在所设分解。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+沿因子曲线 $\det A(t)=\det A_0[\det(A_0^{-1/2}A_1A_0^{-1/2})]^t=(\det A_0)^{1-t}(\det A_1)^t=1$。这里只使用了行列式乘法、正定矩阵幂的谱意义。矩阵本身不需要可交换；先做夹心共轭再取幂，正是避免将非交换因子直接并作 $A_0^{1-t}A_1^t$。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+整体改成 $u\widehat C$ 后，目标的变化部分为 $d\log u+u^{-1}\operatorname{tr}(S\widehat C^{-1})$。在 $u=1$ 导数为零，故迹等于 $d=pq$。固定 $\det A=1$ 不会禁止这条路径，只要用 $u\widehat B$ 替换 $\widehat B$，不动 $\widehat A$ 即可。
+
+</div>
+
+## 第二十八章
+
+[返回本章](28_gaussian_covariance_separability_likelihood_test.md)
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+$d=6$，全空间维数 $6\cdot7/2=21$；因子维数分别为三和六，但相反尺度变化抵消，故可分维数为 $3+6-1=8$。相减得到自由度十三。若直接加三和六，会把不改联合协方差的一维变化错误计入。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+两偏迹是 $\operatorname{diag}(4,7)$ 与 $\operatorname{diag}(3,8)$，减去的标量是 $11/4$。投影对角元为 $(3,9,13,19)/4$，残差为 $(1,-1,-1,1)/4$，范数平方 $1/4$。局部替代的非中心参数取一半，即 $1/8$。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+$(J\otimes J)^\top=(-J)\otimes(-J)=J\otimes J$，而两边任一偏迹都乘了 $\operatorname{tr}(J)=0$，因此是对称且正交于 $\mathcal T$。其 Frobenius 范数平方为 $\|J\|_F^4=4$。方向乘 $a$，平方范数乘 $a^2$，非中心参数为 $2a^2$。只考虑两个对称迹零矩阵的张量积，会漏掉这一类方向。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+记 $H=I_q\otimes U+V\otimes I_p$。第一个是 $\exp(V/\sqrt N)\otimes\exp(U/\sqrt N)$，必可分。第二个只在 $N$ 大时保证正定，不保证可分；如 $U,V$ 都为 $\operatorname{diag}(1,-1)$，它的对角元 $(1+2/\sqrt N,1,1,1-2/\sqrt N)$ 排成的因子表行列式为 $-4/N$。但两者 $\sqrt N(C_N-I_d)$ 都趋于 $H\in\mathcal T$，残差局部移位为零，故检验都趋于同一个中心卡方。二阶偏离在这一局部尺度上看不见。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+对任意正定 $C$，公共均值的极大似然估计都是 $\bar z$，从平方和分解可知换其它均值会额外增加 $N(\bar z-\mu)^\top C^{-1}(\bar z-\mu)$。于是两模型仍可共享同一个散布，换成 $S_{\rm cent}=N^{-1}\sum_i(z_i-\bar z)(z_i-\bar z)^\top$ 即可；$N>d$ 时这个中心化高斯散布几乎处处正定。在真实均值中心化的坐标下，$S_{\rm cent}-S=-\bar z\bar z^\top=O_p(N^{-1})$，故乘 $\sqrt N$ 后消失，局部高斯矩阵与两个协方差空间都没变，自由度不变。
+
+</div>
+
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+取位置零、一，只使用第一种读数，所声称协方差为 $\left(\begin{smallmatrix}1&2\\2&1\end{smallmatrix}\right)$，特征值为三和负一，因而不是半正定矩阵。等价地，两个位置读数之差的方差应为 $1+1-2\cdot2=-2$，不可能成立。每个滞后处的矩阵正定并不能保证跨位置的整个方差结构合法。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+两个系数矩阵都是秩一半正定矩阵，故可由定理 29.2 构造合法模型。由于 $c_1(0)=c_2(0)=1$，同位置协方差为 $B_1+B_2=2I_2$；两个读数同站点不相关。任意滞后处的交叉协方差为 $c_1(h)-c_2(h)$，在两标量函数值不同的滞后上却一般非零。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+独立潜场 $U,V$ 的点方差均为一，所以 $Z_1$ 方差为二、$Z_2$ 方差为五。同站点协方差 $1-2=-1$，相关系数为 $-1/\sqrt{10}$。交叉协方差 $e^{-|h|}-2e^{-2|h|}=e^{-2|h|}(e^{|h|}-2)$，在 $|h|=\log2$ 时为零，距离较小时负，较大时正。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+当 $c_1=c_2=c$ 时，两项的总贡献为 $(B_1+B_2)c$，且 $c(0)=1$。若其它成分已固定，则这两个成分的矩阵和可由同位置协方差减去其它项得到，但分拆并不唯一。例如对任意固定非零半正定矩阵 $B$，选 $B_1=t B,B_2=(1-t)B$，$0<t<1$，均得到相同的矩阵和及相同的完整协方差。潜场高斯时，整个观察分布也相同。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+由标量偶协方差，$K_{12}(-h)=c(-h+a)=c(h-a)=K_{21}(h)$，对另一交叉项同理，对角项本身为偶函数。所以合法的滞后转置关系成立。取 $h=a\ne0$，$K_{12}(a)=c(2a)$、$K_{21}(a)=c(0)$；对 $c(h)=e^{-|h|}$ 二者不同。因此 $K(a)$ 不对称，而实偶标量协方差和对称矩阵的有限乘积和在每个滞后处都对称，故不能给出上述反例。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+单站点的 $C=(1)$、$k=(1/2)$。由高斯条件公式，预测均值为 $\frac12 Z_1(x_1)$，预测方差为 $4[1-(1/2)^2]=3$。在可分、完整、无噪同站条件下，定理 30.1 给加上所有其它读数后均值和方差保持不变。不能把同站额外读数当成新的独立第一类观测来重复降低方差。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+设 $z=x_i$，则 $k_z$ 为 $C$ 的第 $i$ 列，故 $C^{-1}k_z=e_i$，于是 $k^\top C^{-1}k_z=k_i=c(x_0-z)$。所以剩余交叉协方差 $B_{12}(c_{0z}-k^\top C^{-1}k_z)$ 为零。若剩余方差正，（30.3）给出零增益；若剩余方差为零，新增读数本来已完全确定，同样不增加信息。两种结论都不需要限制 $B_{12}$ 的具体大小，只需它满足模型正定性。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+仅用第一类读数时方差是 $1-(1/2)^2/(1+1)=7/8$。将给定数值代入（30.4），得增益为 $(1/4)(1/4)/[2(2-1/4)]=1/56$，故加入第二类读数后的方差为 $7/8-1/56=6/7$。原站点含噪，使原本同站抵消的交叉信息重新产生作用。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+目标和原观测方差均为二，交叉协方差是 $c_1+c_2=1$，所以只用第一类读数时方差为 $2-1^2/2=3/2$。第二类读数与第一类站点读数独立，和目标的协方差却是 $c_1-c_2=1/2$；由（30.5）方差再减少 $(1/2)^2/2=1/8$，得到 $11/8$。两者方差差额恰为 $1/8$。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+令 $t=\tau^2$，则（30.4）中分子分母的最高次数都是 $t^2$，所以 $\lim_{t\to\infty}G_{\rm noise}=r^2\rho^2$。同时第一类含噪读数单独提供的方差降低量 $\rho^2/(1+t)$ 趋零。因此在此极限下，仅有第二类无噪声读数的目标交叉协方差 $r\rho$ 和观测方差一，给出相同的降低量 $(r\rho)^2/1$，正好与（30.4）的极限吻合。
+
+</div>
+
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+三个方向的距离平方分别为 $1,4,7$，由（31.2）得 $A_{12}=(7-1-4)/2=1$，所以 $A=\left(\begin{smallmatrix}1&1\\1&4\end{smallmatrix}\right)$。首主子式为一、行列式为三，故对称矩阵正定。差方向的距离平方为 $1+4-2=3$，因此 $C(e_1-e_2)=e^{-3}$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+相关等值椭圆写成 $h_1^2/9+h_2^2=r^2$。横轴半长 $3r$，纵轴半长 $r$，比例为三。相同长度 $t>0$ 的横向和纵向位移，变换半径分别为 $t/3,t$。严格递减的径向函数在前者处数值更大，因此横向相关衰减较慢。这一结论不需要知道曲线的具体衰减速率。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+$\det A_1=16$，其二维尺度归一化因子为四。取 $A_2=A_1/4=\operatorname{diag}(1/2,2)$，行列式为一。对于同一位移，新半径是原半径的一半，故应取 $\phi_2(r)=\phi_1(2r)=e^{-4r^2}$。于是 $\phi_2(\sqrt{h^\top A_2h})=e^{-4h^\top A_2h}=e^{-h^\top A_1h}$，确实给出相同协方差。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+设 $B=c^2A$。由（31.3），$g(u)^2=u^\top B u$，故 $B_{11}=4,B_{22}=9$，且 $(4+9+2B_{12})/2=15/2$，从而 $B_{12}=1$。所以 $B=\left(\begin{smallmatrix}4&1\\1&9\end{smallmatrix}\right)$，首主子式为四、行列式为三十五，正定。以上数据确定的是 $c^2A$，并未分别决定 $c$ 与 $A$。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+非零滞后的观测半变异函数 $\gamma_{\rm obs}(ru)=\tau^2+a(u)r^2+o(r^2)$，所以 $\gamma_{\rm obs}(2ru)/\gamma_{\rm obs}(ru)\to1$。扣除非零滞后处共同的噪声项 $\tau^2$ 后，分子为 $4a(u)r^2+o(r^2)$，分母为 $a(u)r^2+o(r^2)$，比值趋四。直接对未扣噪数据套用幂次估计会把块金截距错误解释成连续场的短距离变化。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+由（32.1），$K_{11}=2(1-1/2)=1,K_{22}=2(1-1/4)=3/2$，而 $K_{12}=1/8-1/2-1/4+1=3/8$，故
+
+$$
+ K=\begin{pmatrix}1&3/8\\3/8&3/2\end{pmatrix}.
+$$
+
+代入（32.2），两估计量的方差分别为 $1/(2N),9/(8N)$，协方差为 $9/(128N)$。它们跨场独立平均，但同一场中的方向误差不独立。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+$K_{ii}=2\gamma_i=3/2$，故 $V_{ii}=K_{ii}^2/2=9/8$。变换导数 $(\sigma^2-\gamma_i)^{-1}=4$，由（32.3）得到渐近方差 $4^2(9/8)=18$。因此所求中心化乘 $\sqrt N$ 的极限分布为 $N(0,18)$。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+两方向距离平方只是 $a_1=A_{11},a_2=A_{22}$，不含非对角元素。因此任取 $|b|<1$，矩阵 $\left(\begin{smallmatrix}1&b\\b&1\end{smallmatrix}\right)$ 均正定且在两方向给出同一半变异函数 $\sigma^2(1-e^{-1})$。例如 $b=0$ 和 $b=1/2$。增加重复次数只改善这两个边缘量的精度，不会在这两个方程中加入新的未知量信息；若还利用同一地图两个增量的联合协方差，则（32.1）中可出现差方向，属于另外的信息来源。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+约束差为 $v^\top\widehat{\mathbf a}=-2-4+4+2.3=0.3$。因此
+
+$$
+ J_N=\frac{100(0.3)^2}{4}=2.25 .
+$$
+
+根据给定的渐近临界值 $3.84$，本次不拒绝模型，但这不证明模型严格为真；统计量也可能因为样本误差或检验功效不足而较小。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+新增滞后若与旧滞后完全相同，在每份地图上两个增量、其平方以及平均估计量都逐项相等。于是 $K$ 的对应行列重复，且 $V=(K_{ij}^2/2)_{ij}$ 的相同行列重复；两条方向的真半变异函数相同，因此 $T$ 的对应对角项也相同，$\Omega=TVT$ 仍有重复行列。差向量（对应两个位置取一、负一，其余为零）属于 $\Omega$ 的核，并湮灭设计矩阵 $H$。新增的一行只重写原约束，既没有独立观测误差，也没有独立的二次型限制。
+
+</div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+最近邻的条件系数均为 $1/2$，首创新方差为一，后两个为 $1-(1/2)^2=3/4$。因此
+
+$$
+ L=\begin{pmatrix}1&0&0\\-1/2&1&0\\0&-1/2&1\end{pmatrix},
+ \qquad D=\operatorname{diag}(1,3/4,3/4).
+$$
+
+按创新生成 $Y_1=\eta_1,Y_2=Y_1/2+\eta_2,Y_3=Y_2/2+\eta_3$，各创新独立。逐项计算得三者方差均为一，相邻协方差均为 $1/2$，非相邻为 $1/4$，恰与给定协方差一致。高斯向量的均值和协方差唯一决定其分布，所以近似精确。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+近似非相邻协方差为 $ab=1/6$。原协方差行列式为 $1-a^2-b^2=23/36$，近似行列式为 $(1-a^2)(1-b^2)=(8/9)(3/4)=2/3$。由例题 33.6，前向 KL 为
+
+$$
+ \frac12\log\frac{2/3}{23/36}=\frac12\log\frac{24}{23}.
+$$
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+独立模型对应两个空父集。最优边缘分别为真实的标准正态，实际联合行列式为 $1-r^2$，近似行列式为一，故 KL 为 $-\frac12\log(1-r^2)$。若分别以任意密度 $g_1,g_2$ 代替真实边缘，依据（33.4），总 KL 还要增加 $D_{\rm KL}(N(0,1)\|G_1)+D_{\rm KL}(N(0,1)\|G_2)$，非负且只有两个边缘真实一致时为零。因此任意其他高斯边缘都不能改进。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+空邻域给 $v_{iN_i}=\Sigma_{ii}$。完整前序分解产生条件方差乘积 $\prod_i v_{iF_i}=\det\Sigma$，因为逐步取 Schur 补等价于单位下三角行列式分解。代入（33.5）得所需公式。KL 为零恰实际联合分布与独立真实边缘的乘积分布相同；对于高斯，等价于所有非对角协方差为零。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+由（33.3），$(\widetilde\Sigma^{-1})_{12}=\sum_iL_{i1}L_{i2}/d_i$。只有第三行同时含这两列的非零元素，贡献 $(-\alpha)(-\beta)/d_3=\alpha\beta/d_3$。因此若两个系数非零，精度中出现两父节点之间的非零项，即使下三角因子中它们之间没有直接的父关系。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+由（34.4），平均 KL 为 $\frac12\log(3/2)$；由（34.3），两个条件均值的均方差为 $3-2=1$。后者精确表明完全观测线性预测相对于邻域预测所减少的均方误差。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+条件相关系数为 $3/\sqrt{4\cdot9}=1/2$。由（34.5），新条件方差为 $4-3^2/9=3$。由（34.6），KL 收益为 $-\frac12\log(1-(1/2)^2)=\frac12\log(4/3)$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+$Y=B+E$ 与 $X_2=A+2B$ 的协方差为二、后者方差五，故 $v_{\{2\}}=2-4/5=6/5$。加入 $X_1=A$ 后，$B=(X_2-X_1)/2$ 已确定，目标只剩 $E$ 的方差一。因此加入 $X_1$ 的收益为 $6/5-1=1/5$，仍大于从空集单独加入 $X_1$ 的零收益。改动系数并未消除信息互补，边际收益递减仍失败。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+$\Gamma=(1/2)I+(1/2)\mathbf1\mathbf1^\top$，在常数方向的特征值为二，在正交补的两个特征值各为 $1/2$，故行列式为 $1/2$。式（34.7）给平均 KL 为 $\frac12\log2$。真实目标和的方差是 $\mathbf1^\top\Gamma\mathbf1=6$，独立预测将协方差交叉项置零，给方差三。均正确的三个边缘不确定性低估了目标总和的联合波动。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+联合近似为 $q_X(x)p(y_1|x)p(y_2|x,y_1)$。后两个因子逐步积分都是一，故其观测边缘就是 $q_X(x)$。给定 $X=x$，该边缘约去，剩余 $p(y_1|x)p(y_2|x,y_1)=p(y_1,y_2|x)$，完全正确。若 $q_X\ne p_X$（在非零测度集合上），联合近似仍不同于实际联合分布，而且其联合 KL 恰等于 $D_{\rm KL}(P_X\|Q_X)>0$，也可能无穷大。
+
+</div>

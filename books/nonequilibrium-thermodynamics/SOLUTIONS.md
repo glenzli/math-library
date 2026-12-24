@@ -858,58 +858,58 @@ $$
 
 <div data-mb-solution="ch15-ex01-answer" data-mb-for="ch15-ex01">
 
-取 \(r_i=e^{-\theta u_i}\)。对每条正边，\(e^{\theta(u_j-u_i)}r_j=r_i\)，故
-\[
+取 $r_i=e^{-\theta u_i}$。对每条正边，$e^{\theta(u_j-u_i)}r_j=r_i$，故
+$$
  (L_\theta r)(i)=(\lambda_i-\lambda_i+\theta c)r_i=\theta c\,r_i .
-\]
-这个向量严格正，所以 \(\psi=\theta c\) 是主特征值。新的速率乘子 \(e^{\theta(u_j-u_i)}r_j/r_i\) 等于 1；变化只来自路径的端点和确定项 \(cT\)，不需要改动动力学。
+$$
+这个向量严格正，所以 $\psi=\theta c$ 是主特征值。新的速率乘子 $e^{\theta(u_j-u_i)}r_j/r_i$ 等于 1；变化只来自路径的端点和确定项 $cT$，不需要改动动力学。
 
 </div>
 
 <div data-mb-solution="ch15-ex02-answer" data-mb-for="ch15-ex02">
 
-\(L_\theta\) 每一行的和都等于
-\(\psi=a(e^\theta-1)+b(e^{-\theta}-1)\)，故 \({\bf1}\) 是主右特征向量。Doob 速率是 \(a_\theta=ae^\theta\) 和 \(b_\theta=be^{-\theta}\)。每点的总入率和总出率相等，因而平稳分布仍为均匀分布。总顺跳率为 \(a_\theta\)，逆跳率为 \(b_\theta\)，电流的均值除以 \(T\) 得 \(a_\theta-b_\theta=\psi'(\theta)\)。
+$L_\theta$ 每一行的和都等于
+$\psi=a(e^\theta-1)+b(e^{-\theta}-1)$，故 ${\bf1}$ 是主右特征向量。Doob 速率是 $a_\theta=ae^\theta$ 和 $b_\theta=be^{-\theta}$。每点的总入率和总出率相等，因而平稳分布仍为均匀分布。总顺跳率为 $a_\theta$，逆跳率为 $b_\theta$，电流的均值除以 $T$ 得 $a_\theta-b_\theta=\psi'(\theta)$。
 
 </div>
 
 <div data-mb-solution="ch15-ex03-answer" data-mb-for="ch15-ex03">
 
-按 \(0,1\) 排列，
-\[
+按 $0,1$ 排列，
+$$
  L_\theta=\begin{pmatrix}-1&1\\1&-1+\theta\end{pmatrix},
  \qquad\psi(\theta)=\frac{-2+\theta+\sqrt{\theta^2+4}}{2}.
-\]
-最大根给出 \(r=(1,1+\psi)^\mathsf T>0\)，矩阵对称使归一化左向量为 \(r^\mathsf T/(r^\mathsf T r)\)，故 \(\pi^{\rm dr}_1=(1+\psi)^2/(1+(1+\psi)^2)\)。令 \(A=1+\psi\) 与 \(\Delta=\sqrt{\theta^2+4}\)，则 \(A+A^{-1}=\Delta\) 和 \(A-A^{-1}=\theta\)。于是
-\[
+$$
+最大根给出 $r=(1,1+\psi)^\mathsf T>0$，矩阵对称使归一化左向量为 $r^\mathsf T/(r^\mathsf T r)$，故 $\pi^{\rm dr}_1=(1+\psi)^2/(1+(1+\psi)^2)$。令 $A=1+\psi$ 与 $\Delta=\sqrt{\theta^2+4}$，则 $A+A^{-1}=\Delta$ 和 $A-A^{-1}=\theta$。于是
+$$
  \pi^{\rm dr}_1=\frac{A}{A+A^{-1}}
            =\frac12\left(1+\frac{\theta}{\Delta}\right)=\psi'(\theta).
-\]
-当 \(\theta>0\) 时，驱动链确实会提高在状态 1 的停留比例。
+$$
+当 $\theta>0$ 时，驱动链确实会提高在状态 1 的停留比例。
 
 </div>
 
 <div data-mb-solution="ch15-ex04-answer" data-mb-for="ch15-ex04">
 
-均匀替代链的 \(\tilde\pi\) 仍均匀，目标为
-\[
+均匀替代链的 $\tilde\pi$ 仍均匀，目标为
+$$
  \theta(\alpha-\beta)
   -\alpha\log(\alpha/a)+\alpha-a
   -\beta\log(\beta/b)+\beta-b .
-\]
-两偏导分别是 \(\theta-\log(\alpha/a)\) 和 \(-\theta-\log(\beta/b)\)，所以驻点为 \((ae^\theta,be^{-\theta})\)。Hessian 对角元为 \(-1/\alpha,-1/\beta\) 且非对角元为零，整个正象限上严格凹；驻点正，故它是唯一全局极大点。代入得 \(a(e^\theta-1)+b(e^{-\theta}-1)\)。
+$$
+两偏导分别是 $\theta-\log(\alpha/a)$ 和 $-\theta-\log(\beta/b)$，所以驻点为 $(ae^\theta,be^{-\theta})$。Hessian 对角元为 $-1/\alpha,-1/\beta$ 且非对角元为零，整个正象限上严格凹；驻点正，故它是唯一全局极大点。代入得 $a(e^\theta-1)+b(e^{-\theta}-1)$。
 
 </div>
 
 <div data-mb-solution="ch15-ex05-answer" data-mb-for="ch15-ex05">
 
-令 \(P_T^{\rm dr}=e^{TQ^{\rm dr}}\)；端点联合质量与 \(\nu_i P_T^{\rm dr}(i,j)r_i/r_j\) 成正比。有限不可约连续时间链的 \(P_T^{\rm dr}(i,j)\) 收敛到 \(\pi^{\rm dr}_j\)：例如任一固定正时间的转移矩阵严格为正（沿有限正边路径且停留适当时间的概率为正），其 Perron–Frobenius 分解给出整数倍时间的收敛，剩余有界时段由平稳性和随机矩阵的最大范数收缩控制。归一化后极限为
-\[
+令 $P_T^{\rm dr}=e^{TQ^{\rm dr}}$；端点联合质量与 $\nu_i P_T^{\rm dr}(i,j)r_i/r_j$ 成正比。有限不可约连续时间链的 $P_T^{\rm dr}(i,j)$ 收敛到 $\pi^{\rm dr}_j$：例如任一固定正时间的转移矩阵严格为正（沿有限正边路径且停留适当时间的概率为正），其 Perron–Frobenius 分解给出整数倍时间的收敛，剩余有界时段由平稳性和随机矩阵的最大范数收缩控制。归一化后极限为
+$$
  \frac{\nu_i r_i}{\sum_h \nu_h r_h}\,
  \frac{\pi^{\rm dr}_j/r_j}{\sum_h\pi^{\rm dr}_h/r_h}
  =\frac{\nu_i r_i}{\sum_h\nu_h r_h}\,\frac{\ell_j}{\sum_h\ell_h}.
-\]
-驱动链的端点极限是 \(\nu_i\pi_j^{\rm dr}\)。第 3 题非零 \(\theta\) 时 \(r_0\ne r_1\)，两个状态都有正的驱动质量；将其按 \(1/r_j\) 重加权确会改变终点边际，所以两种端点极限不同，即使 \(\nu\) 是点质量也是如此。
+$$
+驱动链的端点极限是 $\nu_i\pi_j^{\rm dr}$。第 3 题非零 $\theta$ 时 $r_0\ne r_1$，两个状态都有正的驱动质量；将其按 $1/r_j$ 重加权确会改变终点边际，所以两种端点极限不同，即使 $\nu$ 是点质量也是如此。
 
 </div>
 
@@ -917,49 +917,363 @@ $$
 
 <div data-mb-solution="ch16-ex01-answer" data-mb-for="ch16-ex01">
 
-用向量 \((\sqrt{q^+},-\sqrt{q^-})\) 和 \((\sqrt{q^+}b_+,\sqrt{q^-}b_-)\) 的 Cauchy–Schwarz 不等式：
-\[
+用向量 $(\sqrt{q^+},-\sqrt{q^-})$ 和 $(\sqrt{q^+}b_+,\sqrt{q^-}b_-)$ 的 Cauchy–Schwarz 不等式：
+$$
  j^2\le(q^++q^-)(q^+b_+^2+q^-b_-^2).
-\]
-第一个向量非零，所以取等要求第二个向量是其倍数，即 \(b_+=-b_-\)。约束把这个倍数唯一固定为 \(j/(q^++q^-)=j/s\)（\(j=0\) 时两者皆零）。故最小值为 \(j^2/s\)。
+$$
+第一个向量非零，所以取等要求第二个向量是其倍数，即 $b_+=-b_-$。约束把这个倍数唯一固定为 $j/(q^++q^-)=j/s$（$j=0$ 时两者皆零）。故最小值为 $j^2/s$。
 
 </div>
 
 <div data-mb-solution="ch16-ex02-answer" data-mb-for="ch16-ex02">
 
-对 \(|x|<1\) 积分几何级数 \(1/(1-x^2)\)，得 \(\operatorname{artanh}x=\sum_{n\ge0}x^{2n+1}/(2n+1)\)。取 \(x=j/s\)，乘 \(2sx\) 得
-\[
+对 $|x|<1$ 积分几何级数 $1/(1-x^2)$，得 $\operatorname{artanh}x=\sum_{n\ge0}x^{2n+1}/(2n+1)$。取 $x=j/s$，乘 $2sx$ 得
+$$
  j\log(q^+/q^-)=\frac{2j^2}{s}+\frac{2j^4}{3s^3}
                +2s\sum_{n\ge2}\frac{(j/s)^{2n+2}}{2n+1}.
-\]
-各个附加项非负，若 \(j\ne0\)，四次项严格为正。于是 \(\sigma=2C\) 当且仅当每条边 \(j_e=0\)，也就是 \(\pi_i k_{ij}=\pi_j k_{ji}\) 对每条边都成立。
+$$
+各个附加项非负，若 $j\ne0$，四次项严格为正。于是 $\sigma=2C$ 当且仅当每条边 $j_e=0$，也就是 $\pi_i k_{ij}=\pi_j k_{ji}$ 对每条边都成立。
 
 </div>
 
 <div data-mb-solution="ch16-ex03-answer" data-mb-for="ch16-ex03">
 
-用两个独立泊松时钟，速率分别为 \(a,b\)，顺钟鸣响走一步顺时针，逆钟鸣响走一步逆时针。它实现题给链；\(m\ge3\) 保证两向邻点不重合。故
-\[
+用两个独立泊松时钟，速率分别为 $a,b$，顺钟鸣响走一步顺时针，逆钟鸣响走一步逆时针。它实现题给链；$m\ge3$ 保证两向邻点不重合。故
+$$
  J_T=N_a(T)-N_b(T),\qquad
  \operatorname{Var}(J_T)=T(a+b),\qquad j_d=a-b.
-\]
-均匀 \(\pi\) 下每边净流和活动度为 \((a-b)/m,(a+b)/m\)，所以 \(C=(a-b)^2/(a+b)\)。当 \(a\ne b\)，更强的活动度界恰为真实方差，熵版本严格较小，因为 \(\sigma>2C\)。当 \(a=b\) 时，两个带分母的表达式不适用；取近相等的非平衡速率，熵界与真实方差之比 \(2C/\sigma\) 趋于 1。
+$$
+均匀 $\pi$ 下每边净流和活动度为 $(a-b)/m,(a+b)/m$，所以 $C=(a-b)^2/(a+b)$。当 $a\ne b$，更强的活动度界恰为真实方差，熵版本严格较小，因为 $\sigma>2C$。当 $a=b$ 时，两个带分母的表达式不适用；取近相等的非平衡速率，熵界与真实方差之比 $2C/\sigma$ 趋于 1。
 
 </div>
 
 <div data-mb-solution="ch16-ex04-answer" data-mb-for="ch16-ex04">
 
-将各跳的状态差首尾相加，\(J_T=u(X_T)-u(X_0)\)，所以 \(|J_T|\le\max u-\min u\)。平稳性使两项同分布，因此均值为零。例取两态互跳速率均为 1，\(u(0)=0,u(1)=1\)，平稳分布各半。跃迁数是明确速率 1 的泊松计数；奇数次时端点不同，否则相同。由泊松生成函数，奇数概率为 \((1-e^{-2T})/2\)。于是 \(J_T^2\) 的期望即此概率，且均值为零，方差对 \(T>0\) 严格为正。
+将各跳的状态差首尾相加，$J_T=u(X_T)-u(X_0)$，所以 $|J_T|\le\max u-\min u$。平稳性使两项同分布，因此均值为零。例取两态互跳速率均为 1，$u(0)=0,u(1)=1$，平稳分布各半。跃迁数是明确速率 1 的泊松计数；奇数次时端点不同，否则相同。由泊松生成函数，奇数概率为 $(1-e^{-2T})/2$。于是 $J_T^2$ 的期望即此概率，且均值为零，方差对 $T>0$ 严格为正。
 
 </div>
 
 <div data-mb-solution="ch16-ex05-answer" data-mb-for="ch16-ex05">
 
-各边的环向净流均为 \(2\)，每点的流出与流入差为零。选 \(\pi_i=1/3\)，令对应的跃迁率等于流量乘 \(3\)，该链不可约，且这个 \(\pi\) 满足平衡方程。只记第一条边时 \(j_d=2\)。其余各边虽不直接记录，仍贡献维持扰动的路径信息，具体为
-\[
+各边的环向净流均为 $2$，每点的流出与流入差为零。选 $\pi_i=1/3$，令对应的跃迁率等于流量乘 $3$，该链不可约，且这个 $\pi$ 满足平衡方程。只记第一条边时 $j_d=2$。其余各边虽不直接记录，仍贡献维持扰动的路径信息，具体为
+$$
  C=\frac{4}{4}+\frac{4}{8}+\frac{4}{12}=\frac{11}{6},
  \qquad \sigma=2\bigl[\log 3+\log(5/3)+\log(7/5)\bigr]=2\log7 .
-\]
-故两下界依次为 \(24T/11\) 和 \(4T/\log7\)。第一条较大，对应记录同一电流时可用更精细的活动度和净流量信息。
+$$
+故两下界依次为 $24T/11$ 和 $4T/\log7$。第一条较大，对应记录同一电流时可用更精细的活动度和净流量信息。
+
+</div>
+
+## 第十七章
+
+<div data-mb-solution="ch17-ex01-answer" data-mb-for="ch17-ex01">
+
+详细平衡给 $2\pi(0)=3\pi(1)$，归一后 $\pi=(3/5,2/5)$。生成元矩阵为 $\begin{pmatrix}-2&2\\3&-3\end{pmatrix}$，迹负五、行列式零，故 $-L$ 的谱隙为五。$\pi_{\min}=2/5$，于是 (17.4) 给 $2\le\alpha_*\le10$。由定理 17.2，任意概率密度均有 $H(P_tf)\le e^{-2t}H(f)$；这个指数是由比较所得的保守速率，并非已求出最佳速率。
+
+</div>
+
+<div data-mb-solution="ch17-ex02-answer" data-mb-for="ch17-ex02">
+
+当 $x\ne y$，跳率为 $c\pi(y)$，所以 $\pi(x)q(x,y)=c\pi(x)\pi(y)$ 对称，满足详细平衡。对均值零的 $g$ 有 $Lg=-cg$，常函数为零核。因此将归一密度 $f$ 写成 $1+(f-1)$，后项均值零，即得 $P_tf=1+e^{-ct}(f-1)$。这是以权 $1-e^{-ct}$ 与 $e^{-ct}$ 混合两个概率密度 $1,f$，熵凸性与 $H(1)=0$ 给 $H(P_tf)\le e^{-ct}H(f)$，所以 $\alpha_*\ge c$。此界适用于含零值的初态，因 $s\log s$ 在零处的延拓仍凸。
+
+</div>
+
+<div data-mb-solution="ch17-ex03-answer" data-mb-for="ch17-ex03">
+
+这里
+$$
+ -L=\begin{pmatrix}1&-1&0\\-1&2&-1\\0&-1&1\end{pmatrix}.
+$$
+直接相乘可知 $(1,1,1),(1,0,-1),(1,-2,1)$ 分别为零、一、三的特征向量，线性无关，故列完全部特征值。谱隙一、$\pi_{\min}=1/3$，所以 $1/3\le\alpha_*\le2$。取 $f_\varepsilon=1+\varepsilon(1,0,-1)$，$|\varepsilon|<1$ 则为正归一密度。其二阶熵曲率非零，且扰动方向的谱值为一；定理 17.3 的 Taylor 比值极限正好为二。
+
+</div>
+
+<div data-mb-solution="ch17-ex04-answer" data-mb-for="ch17-ex04">
+
+对严格正密度，逐项微分两次可得
+$$
+ \frac{d^2}{ds^2}H(f_s)=
+ \sum_x \pi(x)\frac{(g(x)-f(x))^2}{f_s(x)}\ge0 .
+$$
+若 $f\ne g$，严格正 $\pi$ 使至少一项严格为正，因而在整个 $0<s<1$ 上严格凸；若两密度相同则是常函数。允许零值时，可将每个密度与常密度一以小权混合得到严格正密度，再让小权趋零，由有限和的连续性保持凸性。重置链的半群混合公式随可测密度成立，故凸性给同一指数界。
+
+</div>
+
+<div data-mb-solution="ch17-ex05-answer" data-mb-for="ch17-ex05">
+
+新生成元为 $L'=bL$，详细平衡的原 $\pi$ 仍成立。新 Dirichlet 形式为 $b\mathcal E$，而方差和熵不变，所以定义中的两个比值逐一乘 $b$，各自下确界也乘 $b$。另一方面 $e^{tL'}=e^{btL}=P_{bt}$，故单位时间尺度变化并不改变轨道，只改变沿轨道行进的速度。若不区分跳率的时间规范，同一条抽象链就可能被报告成两个数值不同的指数常数，不能直接比较。
+
+</div>
+
+## 第十八章
+
+<div data-mb-solution="ch18-ex01-answer" data-mb-for="ch18-ex01">
+
+此时 $a=3$，线性方程给 $P_tf=(1+0.6e^{-6t},1-0.6e^{-6t})$，因为常向量的谱值为零、反对称方向的生成元谱值为 $-6$。记 $u_t=0.6e^{-6t}$，则
+$$
+ H(f_t)=\tfrac12[(1+u_t)\log(1+u_t)+(1-u_t)\log(1-u_t)].
+$$
+定理 18.1 给最优统一熵指数速率 $4a=12$。该特定初态的熵在长时间也以首项 $(0.6)^2 e^{-12t}/2$ 衰减，但最优统一结论依赖对全部密度的证明，而非只看这一条轨道。
+
+</div>
+
+<div data-mb-solution="ch18-ex02-answer" data-mb-for="ch18-ex02">
+
+两因子各自最优常数为四、八，故由 (18.5) 整体为四。令 $f_\varepsilon(x,y)=1+\varepsilon(-1)^x$，$0<|\varepsilon|<1$，它对均匀积测度为严格正归一密度。由于只依赖第一坐标，整体的耗散及熵等于第一因子的相应数值。由定理 18.1 的展开，比值当 $\varepsilon\to0$ 时趋于四，故该列密度证实整体常数不能更大。
+
+</div>
+
+<div data-mb-solution="ch18-ex03-answer" data-mb-for="ch18-ex03">
+
+联合均值为一，四个输入中两个取 $1+\varepsilon$、两个取 $1-\varepsilon$。记
+$$
+ h_\varepsilon=\tfrac12[(1+\varepsilon)\log(1+\varepsilon)
+                          +(1-\varepsilon)\log(1-\varepsilon)] .
+$$
+联合熵就是 $h_\varepsilon$。固定任一坐标后，另一坐标的函数值仍是 $1+\varepsilon,1-\varepsilon$（可能调换顺序），均值一，所以两个条件熵各恒为 $h_\varepsilon$，其平均和为 $2h_\varepsilon$。若 $\varepsilon\ne0$，$h_\varepsilon>0$，于是 (18.3) 严格；若为零则两侧都零。每个边缘密度恒为一，边缘熵均零，但非零 $\varepsilon$ 时联合熵严格为正，所以单从边缘熵无法识别这份坐标依赖。
+
+</div>
+
+<div data-mb-solution="ch18-ex04-answer" data-mb-for="ch18-ex04">
+
+各因子归一，所以乘积归一。将 $\log f=\sum_i\log g_i$ 代入并逐坐标求和，其余因子的期望均为一，得 $\operatorname{Ent}_\Pi(f)=\sum_i H_{\pi_i}(g_i)$。固定其他坐标时 $f=g_i\prod_{j\ne i}g_j(x_j)$，由齐次熵的缩放关系，该坐标的条件熵恰为 $H_{\pi_i}(g_i)\prod_{j\ne i}g_j(x_j)$。取其余坐标平均，仍为原单坐标熵。因此 (18.3) 两侧相等。对应的 Dirichlet 形式有相同的齐次缩放关系；固定其他坐标后，该坐标耗散为 $\mathcal E_i(g_i,\log g_i)\prod_{j\ne i}g_j(x_j)$，求平均及求和给整体耗散 $\sum_i\mathcal E_i(g_i,\log g_i)$。
+
+</div>
+
+<div data-mb-solution="ch18-ex05-answer" data-mb-for="ch18-ex05">
+
+单坐标有两个特征函数 $1$ 与 $(-1)^{x_i}$，对应 $-L_i$ 的谱值零和 $2a$。对每个坐标集合 $S$ 取函数 $\prod_{i\in S}(-1)^{x_i}$，这些函数在均匀积测度下彼此正交，共 $2^m$ 个构成整空间的一组基。乘积链的生成元是坐标生成元的和，故对应 $-\mathcal L$ 的谱值为 $2a|S|$，最小正值为 $2a$。由 $\pi_{\min}=2^{-m}$，(17.4) 给粗略下界 $2a/2^m$；定理 18.4 与 18.1 却给精确常数 $4a$，恒等于两倍谱隙，不随 $m$ 变。粗略下界按维数指数趋零，但真实衰减率未退化。
+
+</div>
+
+## 第十九章
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+**19.1 解。** 所有速率同乘 $s$ 不改变详细平衡的概率，电导则全部乘 $s$。在 (19.3) 中取 $m_0=M_0=1$、$\ell=u=s$，上下界相同，故新常数恰为 $s\alpha$。直接由齐次变分式，新的耗散为 $s\mathcal D_c(f)$，分母熵不变，对正非常数函数的比值全部乘 $s$，其下确界也精确乘 $s$。两种计算吻合。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+**19.2 解。** 对 $\pi$，极小参照值为 $\pi(f)=(1+3)/2=2$，所以
+$$
+ \operatorname{Ent}_\pi(f)=\tfrac32\log3-2\log2 .
+$$
+对 $\nu$，极小参照值为 $\nu(f)=1/4+9/4=5/2$，所以
+$$
+ \operatorname{Ent}_\nu(f)=\tfrac94\log3-\tfrac52\log(5/2) .
+$$
+两点的测度比依次为 $1/2,3/2$，故 $m_0=1/2,M_0=3/2$。核对时，固定 $a=2$，有 $\operatorname{Ent}_\nu(f)\le\sum_x\nu(x)D(f(x),2)\le(3/2)\operatorname{Ent}_\pi(f)$；固定 $a=5/2$，有 $\operatorname{Ent}_\nu(f)=\sum_x\nu(x)D(f(x),5/2)\ge(1/2)\operatorname{Ent}_\pi(f)$。这给出对具体表达式的严谨比较，而无需近似对数读数。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+**19.3 解。** 参考链电导为 $1/2$，由定理18.1 其修正常数为四。保持电导不变，目标跳率应满足 $(1/4)\widetilde q(0,1)=1/2$、$(3/4)\widetilde q(1,0)=1/2$，所以分别为二和 $2/3$。测度比范围 $[1/2,3/2]$，电导比为一，于是
+$$
+ 8/3\le\widetilde\alpha\le8 .
+$$
+目标生成元的负矩阵特征值为零和两速率之和 $8/3$，所以定理17.3 的上界为 $2\lambda=16/3$，比八更紧。相应已证区间为 $[8/3,16/3]$，没有求出精确最优常数。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+**19.4 解。** 未归一权重为 $1/2,1/4$，总和 $3/4$，故 $\nu=(2/3,1/3)$。实际测度比分别为 $4/3,2/3$，所以 $m_0=2/3,M_0=4/3$。只按势振幅 $\log2$ 得到的通用倍数为 $1/2,2$，较不精细。若 $\widetilde c\ge c/2$，下侧电导系数 $\ell=1/2$，(19.3) 用实际 $M_0$ 给
+$$
+ \widetilde\alpha\ge\frac{1/2}{4/3}\alpha=\frac38\alpha,
+$$
+而势振幅的通用估计只给 $\widetilde\alpha\ge\alpha/4$。两种都能保证指数衰减，但保留归一化后的实际测度比会更紧。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+**19.5 解。** 平衡分布不变时熵分母相同；电导增加使每个非负的逐边耗散项都不减小，所以修正常数的下确界也不减小。作为等号例子，取两个独立对称双状态链，双向速率为一与二。由定理18.1，两因子的常数为四、八；由定理18.4，乘积链最优常数为四。把第二因子的双向速率从二增加至三，乘积平衡分布仍为均匀分布，第二坐标方向的电导增加，第一坐标方向不变。但新的两个因子常数为四、十二，乘积链仍为四。故确实有电导严格增加而总体最佳熵速率保持的实例。
+
+</div>
+
+## 第二十章
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+**20.1 解。** 此时三函数值为 $1,1/10,\exp(-10)$。三份耗散为
+$$
+ \Phi(1,\exp(-10))=10(1-\exp(-10)),
+$$
+$$
+ \Phi(1,1/10)=\tfrac9{10}\log10,\qquad
+ \Phi(1/10,\exp(-10))=(1/10-\exp(-10))(10-\log10).
+$$
+后两项之和不超过 $\log10+1<4$（因为 $\exp(3)>10$）；前一项大于九（因为 $\exp(-10)<1/10$）。因此端点耗散大于两段耗散之和的两倍。对平方差，二边路径的 Cauchy–Schwarz 允许系数二；本例表明该系数不能原样用于乘积型熵耗散。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+**20.2 解。** 记三个点为 $0,1,2$。每条目标边用于自身对应的参考边，权重贡献为一；也用于缺失边 $\{0,2\}$ 长为二的路径，贡献为二。目标电导为一，故两条目标边的拥塞比均为三，即 $B=3$。取 $g(0)=0,g(1)=1,g(2)=2$，参考电导能量为
+$$
+ (1-0)^2+(2-1)^2+(2-0)^2=6,
+$$
+目标电导能量为前两项之和二。因此 $\mathcal E_c(g,g)=3\mathcal E_{\widetilde c}(g,g)$，确实取等；对这两个具体图，所选路径的平方能量比较常数已经最优。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+**20.3 解。** 上一题得到 $B=3$，这里 $M/m=2/(1/2)=4$，所以
+$$
+ \mathcal D_c(f)\le3\cdot4\mathcal D_{\widetilde c}(f)
+                 =12\mathcal D_{\widetilde c}(f).
+$$
+证明中用了对数差商在 $[1/2,2]$ 的全程界。任意正归一密度的最小值可能任意接近零，即使状态集有限，此区间的下界也不会自动成立。反例 20.2 还说明，在相同的三点图对上不可能存在不依赖密度动态范围的直接耗散比较常数。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+**20.4 解。** 设 $a>b>0$，由积分 Cauchy–Schwarz，
+$$
+ (a-b)\int_b^a s^{-1}ds\ge\left(\int_b^a s^{-1/2}ds\right)^2
+        =4(\sqrt a-\sqrt b)^2 .
+$$
+若 $a<b$ 交换两数，若相等两边均零。取 $b=1,a=1+\epsilon$ 且 $\epsilon>0$ 趋于零。因为 $\sqrt{1+\epsilon}-1=\epsilon/(\sqrt{1+\epsilon}+1)$，比值为
+$$
+ \frac{\Phi(1+\epsilon,1)}{(\sqrt{1+\epsilon}-1)^2}
+ =(\sqrt{1+\epsilon}+1)^2\frac{\log(1+\epsilon)}\epsilon\longrightarrow4.
+$$
+这证明非常数正数对可以任意接近等号，所以常数不能一概提高。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+**20.5 解。** 参考图为三点完全图，平衡概率均为 $1/3$、每条电导为一，故每条有向跳率为三。参考生成元对任一函数 $g$ 满足 $L_cg(i)=3\sum_{j\ne i}[g(j)-g(i)]=9(\pi(g)-g(i))$，所以均值零空间的负生成元特征值为九，谱隙 $\lambda=9$。由正文的粗 Gross 型估计，可取
+$$
+ \beta=\pi_{\min}\lambda/4=(1/3)\cdot9/4=3/4.
+$$
+目标平衡权重同为均匀，故 $M_0=1$；习题20.2 已证 $B=3$。于是 (20.7) 给 $\widetilde\alpha\ge4(3/4)/(3\cdot1)=1$。因此任意目标链初始概率密度 $f$ 均有 $H(P_tf)\le\exp(-t)H(f)$。此结果只是有严格证明的统一下界，不等于目标最佳常数的计算。
+
+</div>
+
+## 第二十一章
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+**21.1 解。** 每个完整周期的积分为三；余下长度 $r$ 的时间中，有效速率为三的部分长度为 $\min(r,1)$。因此
+$$
+ \int_0^{2n+r}a(s)ds=3n+3\min(r,1),
+ \qquad H(f_{2n+r})\le H(f_0)e^{-3n-3\min(r,1)}.
+$$
+完整周期 $t=2n$ 时指数为 $-3n=-(3/2)t$，故平均指数率为 $3/2$。在周期后半段不增加耗散积分，但前半段已经积累的指数收缩仍保留。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+**21.2 解。** 当 $c(t)=1/(1+t)$ 时，$\int_0^t c(s)ds=\log(1+t)$，代入精确二态公式和熵界有
+$$
+ p(t)-\tfrac12=\frac1{4(1+t)^2},
+ \qquad H(f_t)\le\frac{H(f_0)}{(1+t)^4}.
+$$
+初始熵为 $H(f_0)=\tfrac34\log(3/2)+\tfrac14\log(1/2)$。这一衰减在原始时间中是幂函数，并非固定率的指数函数。若改取 $c(t)=1/(1+t)^2$，累积积分为 $1-1/(1+t)$，故
+$$
+ \lim_{t\to\infty}(p(t)-\tfrac12)=\tfrac14e^{-2}>0 .
+$$
+尽管每个有限时刻的速率均为正，但由于总运行速率有限，系统不必趋于平衡。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+**21.3 解。** 第一列的共同下界是 $1/2$，第二列的共同下界是 $1/4$。在分解 (21.3) 中，$\delta\rho(y)$ 在每列都不能超过该列最小值，所以 $\delta\le3/4$；取共同成分正好为这两个列最小值时达到上界，即 $\delta=3/4$、$\rho=(2/3,1/3)$。每行减去 $(1/2,1/4)$ 后得到剩余矩阵 $\operatorname{diag}(1/4,1/4)$，除以 $1-\delta=1/4$ 得 $Q=I$，确为随机矩阵。因此对任意 $\mu$、严格正 $\nu$，
+$$
+ H(\mu P\mid\nu P)\le\tfrac14H(\mu\mid\nu).
+$$
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+**21.4 解。** 此时 $e^{-2\tau}=1/2$，故 $k=1/4$。按先 $P_{12}$ 后 $P_{23}$ 的顺序，显式矩阵乘法给出
+$$
+ P=\begin{pmatrix}
+ 3/4&3/16&1/16\\
+ 1/4&9/16&3/16\\
+ 0&1/4&3/4
+ \end{pmatrix}.
+$$
+每行及每列的和都为一，故 $\pi P=(1/3,1/3,1/3)=\pi$。第二列最小值为 $3/16=k(1-k)$，所以 (21.5) 给出的系数为 $1-3/16=13/16$，即 $H(\mu P\mid\pi)\le(13/16)H(\mu\mid\pi)$。这只是经过明确公共成分证明的收缩上界，而非断言它是最优常数。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+**21.5 解。** 原顺序下，从状态一出发，第一半段以概率 $1/4$ 到状态二，后半段再以概率 $1/4$ 从状态二到状态三，故总概率为 $1/16$。反过来，第一半段只开放边二、三，起在状态一的概率保持在状态一；后一半段只开放边一、二，最多到状态二，故到状态三的概率为零。具体地，
+$$
+ (P_{12}P_{23})(1,3)=1/16,\qquad
+ (P_{23}P_{12})(1,3)=0 .
+$$
+两乘积有不同矩阵元，因此不交换；即使每段速率同样大小、时间同样长，转移效果仍可能依赖时间顺序。
+
+</div>
+
+## 第二十二章
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+**22.1 解。** 若 $\mu_t=\pi_t$ 在整段成立，则前向方程及瞬时详细平衡给 $\dot\pi_t=\pi_tL_t=0$ 几乎处处。由于 $\pi_t$ 连续可微，所以必为常函数，与假定移动矛盾。若只在某一时刻相等，则 $f_t=1$，(22.1) 的逐边差为零，且 $\mu_t-\pi_t=0$，故收支右侧为零。此时概率自身瞬时无净变化，但参考仍可能移动。例如二态模型在 $s$ 时刻有 $p(s)=r(s)$ 且 $\dot r(s)\ne0$，则误差导数为 $\dot g(s)=-\dot r(s)\ne0$，随后误差非零。相对熵在相等时取最小值零且一阶导数为零，并不意味着沿移动参考继续保持零；由 (22.7)，小误差一般带来二次量级的正熵。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+**22.2 解。** $A(u,t)=2(t-u)$，代入 (22.4) 后初值项为零，其余项为
+$$
+ \sqrt{H_t}\le\frac1{\sqrt2}\int_0^t e^{-(t-u)}e^{-u}du
+ =\frac{te^{-t}}{\sqrt2}.
+$$
+所以 $H_t\le t^2e^{-2t}/2$；再由 Pinsker 界得到 $\|\mu_t-\pi_t\|_1\le te^{-t}$。虽然参考仍有时间依赖，但其移动速率趋零而松弛率保持为正，故以上两种距离均趋零。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+**22.3 解。** 当前参考的两个对数导数为 $\dot r/r$ 和 $-\dot r/(1-r)$，分母均至少 $1/4$，故 $B_0=(1/20)/(1/4)=1/5$ 可用。二态生成元的非零特征值为 $-\lambda=-2$，由 (17.4) 有修正常数至少 $\pi_{\min}\lambda\ge(1/4)\cdot2=1/2$，可取 $a_0=1/2$。由 (22.5) 及 Pinsker，
+$$
+ \limsup_{t\to\infty}\sqrt{H_t}\le\frac{2\sqrt2}{5},
+ \quad \limsup_{t\to\infty}\|\mu_t-\pi_t\|_1\le\frac45.
+$$
+这意味着 $\limsup|p-r|\le2/5$。而直接使用 (22.6)，得到更好的 $\limsup|p-r|\le(1/20)/2=1/40$。一般熵法保守的瞬时常数和绝对值界牺牲了部分信息；二态误差的闭合方程能更直接地利用本模型结构。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+**22.4 解。** 将参数代入周期解，得
+$$
+ p_{\rm per}(t)=\tfrac12+\tfrac15\sin t-\tfrac1{10}\cos t,
+ \qquad g_{\rm per}(t)=-\tfrac1{20}\sin t-\tfrac1{10}\cos t .
+$$
+误差最大绝对值为 $\sqrt{(1/20)^2+(1/10)^2}=1/(4\sqrt5)$。由于 $r(t)\in[1/4,3/4]$，(22.7) 对整个周期给
+$$
+ H((1-p_{\rm per},p_{\rm per})\mid(1-r,r))
+ \le\frac{(1/(4\sqrt5))^2}{(1/4)(3/4)}
+ =\frac1{15}.
+$$
+这一上界统一覆盖每个时刻，并不声称在最大误差时刻恰好等于实际相对熵。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+**22.5 解。** 此时 $\dot r=\varepsilon$、$g(0)=0$，由 (22.6) 或直接解常系数方程得到
+$$
+ g(t)=-\frac{\varepsilon}{\lambda}(1-e^{-\lambda t}),
+ \qquad |g(t)|\le\frac{|\varepsilon|}{\lambda}
+                   (1-e^{-\lambda T})\quad(0\le t\le T).
+$$
+对 $\lambda t\gg1$ 的合法时间区间，偏差接近常值 $-\varepsilon/\lambda$，正负符号与参考移动方向相反。只要 $\varepsilon\ne0$，线性参考 $r_0+\varepsilon t$ 随 $t$ 足够大就会越过零或一，不再定义概率分布，也使某条跃迁率变成负数，故不能把有限时间模型直接延拓到无穷远来宣称长期概率误差极限。$\varepsilon=0$ 时参考恒定，给定初态一直处在平衡。
 
 </div>

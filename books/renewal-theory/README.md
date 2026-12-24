@@ -25,6 +25,22 @@
 17. [间隔有长尾，更新概率还可能指数回稳吗](17_renewal_exponential_moments_and_abel_bias.md)
 18. [有限均值 Pareto 更新的稳定波动](18_pareto_renewal_counts_and_stable_fluctuations.md)
 19. [无穷均值更新的逆稳定极限与矩](19_infinite_mean_renewals_and_inverse_stable_limits.md)
+20. [无穷平均等待下，观测时刻落在长区间的哪里](20_infinite_mean_age_residual_and_arcsine_law.md)
+21. [相同的等待长度，为什么在很晚以后显得更短](21_renewal_aging_and_two_time_mark_correlations.md)
+22. [只记下每次响铃的时刻，频谱会记住哪些等待规律](22_stationary_renewal_point_spectra.md)
+23. [设备开着还是关着，和切换的那一刻是两份频谱](23_alternating_renewal_occupancy_spectra.md)
+24. [余寿的分布形状接近，不代表所有事件的概率都接近](24_residual_semigroup_minorization_and_total_variation.md)
+25. [余寿可能很长，先等回到一起能切换的范围再尝试对齐](25_renewal_coupling_exponential_moments_and_return_attempts.md)
+26. [交替等待没有均值时，时间比例还会不会稳定](26_heavy_alternating_renewal_occupation_limit.md)
+27. [同一个幂指数，也可以有很不对称的占用图](27_lamperti_density_and_occupation_asymmetry.md)
+28. [平均等待有限，更新次数的平均还会多出一笔长尾偏差](28_heavy_tail_renewal_mean_second_order.md)
+29. [长尾更新的均方波动，为何比典型波动尺度还大](29_heavy_tail_renewal_count_variance_and_stable_scale.md)
+30. [每次响铃的力度也随机变化，频谱中会添上哪一份波动](30_independent_marked_renewal_covariance_and_noise.md)
+31. [每次响铃留下逐渐衰减的记忆，长期波动取决于哪些间隔矩](31_exponential_renewal_shot_noise_and_memory_limits.md)
+32. [有界等待时间的更新计数与 Cramér 大偏差反演](32_bounded_renewal_counts_and_cramer_inversion.md)
+33. [有界再生周期报酬的指数时钟与联合倾斜](33_bounded_cycle_rewards_and_exponential_clock_tilts.md)
+34. [相关周期报酬的折现矩与长期方差](34_dependent_cycle_discounted_reward_moments.md)
+35. [平稳观察的折现报酬与长度偏倚](35_stationary_discounted_reward_and_length_bias.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -37,3 +53,15 @@
 第十六章对有限支撑离散间隔用极点求更新概率的尖锐指数速度；第十七章将指数回稳与指数矩作双向刻画，并用 Abel 折扣区分累计误差与指数速度。
 
 第十八章从 Pareto 稳定和反演有限均值的更新波动；第十九章对无穷均值给出逆稳定分布、统一尾界与全部正阶矩。
+
+第二十四章从平稳首延迟和密度区间建立有界余寿的共同转移，给非格点纯点律的全变差反例。第二十五章用指数漂移控制多次失败和回返，证明无界轻尾的余寿与未来时间表耦合。
+
+第二十六章用双重 Laplace 变换和单调矩去随机时钟证明无穷均值交替占用的稳定比极限，并比较不同尾指数。第二十七章反演稳定比的 Lamperti 密度，给端点首项、均值方差及可辨的尾参数。
+
+第二十八章从尾函数的二进积分与缩放更新测度严格控制端层，得有限均值重尾下的计数偏差首项。第二十九章以阶乘矩卷积与一致比例极限求计数方差精确首项，区分稳定分布的典型尺度与均方尺度。
+
+第三十、三十一章为平稳更新测度加独立标记，以全协方差分开时钟波动与标记噪声；给标记谱、长窗方差和不独立反例，再由更新 Laplace 变换求指数记忆精确矩及长短记忆极限。
+
+第三十二章以有界等待的指数倾斜证明内部单侧 Cramér 指数，反演真实时间计数的速率函数、曲率及端点格点限制。第三十三章构造有界相关周期报酬的联合指数时钟，用有界越界停时证明长期对数矩母函数与倾斜局部概率指数，并核对计数特例。
+
+第三十四章以首段拆分和中心化创新计算相关周期报酬的折现矩、跨折现率协方差及小折现率波动系数。第三十五章通过平稳首段长度偏倚和余寿联合规律，证明折现均值的精确消偏、首段方差分解与同一长时波动系数。

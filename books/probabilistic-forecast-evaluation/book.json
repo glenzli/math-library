@@ -119,6 +119,86 @@
       "title": "第二十一章　整体分布看着没错，分情景就错了怎么办"
     },
     {
+      "id": "outcome-weighting-and-threshold-weighted-crps",
+      "file": "22_outcome_weighting_and_threshold_weighted_crps.md",
+      "title": "第二十二章　更在乎极端读数，怎样加权才不奖励夸报"
+    },
+    {
+      "id": "censored-and-conditional-tail-scores",
+      "file": "23_censored_and_conditional_tail_scores.md",
+      "title": "第二十三章　超阈值发生得准，和发生后报得准，是两件事"
+    },
+    {
+      "id": "log-and-brier-expert-aggregation",
+      "file": "24_log_and_brier_expert_aggregation.md",
+      "title": "第二十四章　只公布一条概率，怎样跟上最好的预测者"
+    },
+    {
+      "id": "switching-experts-and-adaptive-fixed-share",
+      "file": "25_switching_experts_and_adaptive_fixed_share.md",
+      "title": "第二十五章　今天的好预测者会变：逐轮更新切换路径"
+    },
+    {
+      "id": "upper-tail-mean-and-convex-level-set-obstruction",
+      "file": "26_upper_tail_mean_and_convex_level_set_obstruction.md",
+      "title": "第二十六章　只报一个上尾均值，为什么不能独立公平评分"
+    },
+    {
+      "id": "joint-quantile-and-tail-mean-proper-scores",
+      "file": "27_joint_quantile_and_tail_mean_proper_scores.md",
+      "title": "第二十七章　把分位点和上尾均值一起报，怎样写出适当分数"
+    },
+    {
+      "id": "fitted-pit-and-projected-empirical-bridge",
+      "file": "28_fitted_pit_and_projected_empirical_bridge.md",
+      "title": "第二十八章　同一批数据既拟合又验收，PIT 就不再像独立均匀样本"
+    },
+    {
+      "id": "holdout-pit-and-refitted-reference",
+      "file": "29_holdout_pit_and_refitted_reference.md",
+      "title": "第二十九章　换一批读数验收，仍要记住它们共用一套拟合参数"
+    },
+    {
+      "id": "missing-outcomes-inverse-probability-forecast-scores",
+      "file": "30_missing_outcomes_inverse_probability_forecast_scores.md",
+      "title": "第三十章　不是每次预报都拿到了真实结果，平均评分还能直接比较吗"
+    },
+    {
+      "id": "doubly-robust-paired-score-inference",
+      "file": "31_doubly_robust_paired_score_inference.md",
+      "title": "第三十一章　核对概率需要估计时，怎样同时利用已经知道的预报场景"
+    },
+    {
+      "id": "crps-information-projection-reliability-and-resolution",
+      "file": "32_crps_information_projection_reliability_and_resolution.md",
+      "title": "第三十二章　CRPS 的信息投影、可靠性与分辨率分解"
+    },
+    {
+      "id": "threshold-calibration-and-coherent-cdf-projection",
+      "file": "33_threshold_calibration_and_coherent_cdf_projection.md",
+      "title": "第三十三章　逐阈值再校准与一致累计分布的投影"
+    },
+    {
+      "id": "multivariate-energy-and-variogram-scores",
+      "file": "34_multivariate_energy_and_variogram_scores.md",
+      "title": "第三十四章　多变量预报怎样用能量分数比较整个联合分布"
+    },
+    {
+      "id": "fair-ensemble-energy-scores-and-gaussian-dispersion-bias",
+      "file": "35_fair_ensemble_energy_scores_and_gaussian_dispersion_bias.md",
+      "title": "第三十五章　只有有限预报集合时，为什么评分必须区分对角项"
+    },
+    {
+      "id": "dawid-sebastiani-moment-score-and-affine-invariance",
+      "file": "36_dawid_sebastiani_moment_score_and_affine_invariance.md",
+      "title": "第三十六章　均值—协方差评分与仿射不变性"
+    },
+    {
+      "id": "gaussian-ensemble-moment-score-exact-fair-correction",
+      "file": "37_gaussian_ensemble_moment_score_exact_fair_correction.md",
+      "title": "第三十七章　高斯有限集合的均值—协方差评分公平修正"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

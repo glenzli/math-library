@@ -890,3 +890,628 @@ $$
 **练习 18.5 解答。** 有一半概率参考末槽把时刻零的第 2 槽当父亲，这时它记录的轨迹是 $(1,1)$，不是固定的 $(0,1)$。扩展目标的条件律按整条参考路径和各代参考槽位来定，里面 $a_1^{k_1}=k_0$ 是概率为一的约束；错误程序把这条约束当成了一次普通重抽样。其他粒子可以照常抽祖先，但不能放开这条保留轨迹的父链接还继续使用同一证明。
 
 </div>
+
+
+## 第十九章
+
+[返回本章](19_rare_gaussian_tail_importance_sampling.md)
+
+<div data-mb-solution="ch19-ex01-answer" data-mb-for="ch19-ex01">
+
+直接指标的方差为 $p_u(1-p_u)$，$n$ 条独立样本的均值除以真值后的方差是 $(1-p_u)/(np_u)$。要使其平方根至多 $\epsilon$，需取 $n=\max\{1,\lceil (1-p_u)/(\epsilon^2p_u)\rceil\}$。固定 $\epsilon$ 时，(19.1) 给 $p_u\sim (1/\sqrt{2\pi}u)e^{-u^2/2}$，所以 $n\sim \sqrt{2\pi}\,\epsilon^{-2} u e^{u^2/2}$。这就是仅靠增加原分布抽样数很快不可行的原因。
+
+</div>
+
+<div data-mb-solution="ch19-ex02-answer" data-mb-for="ch19-ex02">
+
+用 (19.1) 在 $x=u$ 与 $x=u+\mu=2u+d$ 的近似，得到
+$$
+ \frac{E L_\mu^2}{p_u^2}
+   \sim \frac{\sqrt{2\pi}u^2}{2u+d}
+          \exp\!\big((u+d)^2-(2u+d)^2/2+u^2\big)
+   \sim \sqrt{\pi/2}\,u\,e^{d^2/2}.
+$$
+因此与 $d=0$ 的比值趋于 $e^{d^2/2}$。固定量偏差只损失常数倍，与固定比例偏差在 (19.2) 中引起的指数损失不同。
+
+</div>
+
+<div data-mb-solution="ch19-ex03-answer" data-mb-for="ch19-ex03">
+
+一次接受率 $q=2\bar\Phi(2)/\phi(2)>4/5$；严格性因分部积分中用 $1/x^2\le1/4$ 时在正量区域严格。尝试次数是以 $q$ 为参数的正整几何变量，均值 $1/q<5/4$。从原正态抽直到超过 $2$ 时，成功率只是 $\bar\Phi(2)$，均值 $1/\bar\Phi(2)$；由 (19.1) 它大于 $2/\phi(2)=2\sqrt{2\pi}e^2$。这里不需要知道尾积分的十进制值。
+
+</div>
+
+<div data-mb-solution="ch19-ex04-answer" data-mb-for="ch19-ex04">
+
+在 $y=E_\lambda=u(x-u)>0$ 时，提议密度按 $x$ 为 $\lambda u e^{-\lambda y}$，故
+$$
+ L={\phi(u)\over \lambda u}\exp[-(1-\lambda)y-y^2/(2u^2)].
+$$
+以速率 $\lambda$ 的指数密度取二阶矩，并除以 $p_u^2$，得到
+$$
+ \left(\frac{\phi(u)}{u p_u}\right)^2 \frac1\lambda
+   \int_0^\infty e^{-(2-\lambda)y-y^2/u^2}\,dy .
+$$
+前因子中的平方项趋于一。若 $0<\lambda<2$，被积函数由可积的 $e^{-(2-\lambda)y}$ 控制，极限为 $1/[\lambda(2-\lambda)]$；只有 $\lambda=1$ 给极限 $1$。若 $\lambda\ge2$，当 $u$ 增大，被积函数单调趋向不可积的 $e^{-(2-\lambda)y}$，故该比值趋于无穷。每个有限 $u$ 的高斯二次项仍使积分有限。
+
+</div>
+
+<div data-mb-solution="ch19-ex05-answer" data-mb-for="ch19-ex05">
+
+在目标区域，$Q$ 的密度是 $\phi(x)/p_u$，因此把事件质量还回原分布的权重恒为 $p_u$，方差零。但构造权重需要的正是未知的归一化常数 $p_u$；只会模拟条件律，并不等于已经会求这个常数。定理 19.2 的指数提议归一化常数已知，权重 $\phi(u)e^{-E^2/(2u^2)}/u$ 可以计算，虽非严格常数，却有趋零的相对方差。
+
+</div>
+
+## 第二十章
+
+[返回本章](20_union_rare_event_conditional_mixtures.md)
+
+<div data-mb-solution="ch20-ex01-answer" data-mb-for="ch20-ex01">
+
+互斥使每个样本只有一个事件编号 $i$，权重 $p_i/w_i$，以概率 $w_i$ 出现。二阶矩为 $\sum_i p_i^2/w_i$。由 Cauchy–Schwarz，
+$$
+ \left(\sum_i p_i\right)^2
+ \le \left(\sum_i p_i^2/w_i\right)\left(\sum_i w_i\right)
+ =\sum_i p_i^2/w_i.
+$$
+等号当且仅当 $p_i/w_i$ 常数，即 $w_i=p_i/s$。此时二阶矩 $s^2=p^2$，方差零。
+
+</div>
+
+<div data-mb-solution="ch20-ex02-answer" data-mb-for="ch20-ex02">
+
+$s=E_P M=(p/2)+2(p/2)=3p/2$。密度比 $M/s$ 给 $Q(M=1)=1/3,Q(M=2)=2/3$。权重分别为 $3p/2$、$3p/4$，所以
+$$
+ E_Q L^2/p^2=\frac13(3/2)^2+\frac23(3/4)^2=\frac98.
+$$
+相对方差 $1/8$，等于 $k=2$ 时 $(k-1)^2/(4k)$。在这个例子里，权重只取允许区间的两个端点，正好可使方差的区间界饱和。
+
+</div>
+
+<div data-mb-solution="ch20-ex03-answer" data-mb-for="ch20-ex03">
+
+$p=2q-q^2=q(2-q)$，$s=2q$。提议下命中两条的概率是 $2P(A_1\cap A_2)/s=q$，权重此时为 $q$；仅命中一条时权重 $2q$。于是 $E_QL^2=q^2(4-3q)$，相对方差为
+$$
+ \frac{4-3q}{(2-q)^2}-1=\frac{q(1-q)}{(2-q)^2}\sim q/4.
+$$
+交叠是 $q^2$，比 $s=2q$ 小一阶，所以与推论 20.2 一致；本题还给出精确首项。
+
+</div>
+
+<div data-mb-solution="ch20-ex04-answer" data-mb-for="ch20-ex04">
+
+取另一单位向量 $w=(1/\sqrt2,-1/\sqrt2)^\mathsf T$。独立生成 $T\sim N(0,1)$ 截在 $u$ 以上与 $R\sim N(0,1)$，取 $Z=T v+R w$。这对恰是由条件事件只作用于 $T$ 的原高斯正交分解得到的。于是 $Z_1-Z_2=\sqrt2R\sim N(0,2)$，而 $Z_1+Z_2=\sqrt2 T$；两者在给定告警后仍独立。单变量截断 $T$ 可用上一章的指数候选和接受公式抽取。
+
+</div>
+
+<div data-mb-solution="ch20-ex05-answer" data-mb-for="ch20-ex05">
+
+$\rho_*=1/2$ 给 $c=1/(1+\rho_*)-1/2=1/6$。若 $k-1=\lfloor e^{u^2/12}\rfloor$，则 $(k-1)u e^{-u^2/6}\le u e^{-u^2/12}\to0$，可由证书推出相对方差趋零。若 $k-1=\lfloor e^{u^2/5}\rfloor$，证书中的量约为 $u e^{u^2/30}$，不趋于零，故该界不能给同样结论。也许实际几何配置的多数两两交叠比最坏相关界小得多，不能从这一上界失败反推出真实相对方差大。
+
+</div>
+
+## 第二十一章
+
+[返回本章](21_annealed_importance_weights_and_reverse_paths.md)
+
+<div data-mb-solution="ch21-ex01-answer" data-mb-for="ch21-ex01">
+
+$X_0$ 公平取零和一，$X_1=X_0$；权重分别为一和三。平均二即 $Z_1/Z_0=4/2$，方差一，故相对方差 $1/4$。权重乘终态指标的期望依次为 $1/2,3/2$，除以平均二得到 $(1/4,3/4)=\pi_1$。倒序律下 $X_1$ 从 $\pi_1$ 取，仍有 $X_0=X_1$，倒数权重均值为 $(1/4)\cdot1+(3/4)\cdot(1/3)=1/2$，即 $Z_0/Z_1$。
+
+</div>
+
+<div data-mb-solution="ch21-ex02-answer" data-mb-for="ch21-ex02">
+
+轮转置换保持均匀分布 $\pi_1$，故可作为 $P_1$，但它不是可逆核。其伴随转移是 $0\to2\to1\to0$。从 $x_0=2$ 的正向路径只能是 $(2,0)$，正向概率 $\pi_0(2)=1/6$，正确倒序时这一路的概率是 $\pi_1(0)=1/3$，密度比为二；也等于权重 $\gamma_1(2)/\gamma_0(2)=2$，因为两归一化常数皆为六。若倒序仍沿正向轮转，从 $x_1=0$ 得 $x_0=1$，产生正向律下不可能的路径，密度比公式因此无效。
+
+</div>
+
+<div data-mb-solution="ch21-ex03-answer" data-mb-for="ch21-ex03">
+
+刷新后状态服从 $\pi_1=(1/4,3/4)$。用新状态乘权会使权重均值成为 $(1/4)\cdot1+(3/4)\cdot3=5/2$，而正确值是二。正确顺序是在仍服从 $\pi_0$ 的旧状态上计算权重；随后的刷新负责改变终态，不再影响本步已算出的权重。
+
+</div>
+
+<div data-mb-solution="ch21-ex04-answer" data-mb-for="ch21-ex04">
+
+正向两种权重各半，故对数平均为 $\tfrac12\log3$；倒序中权重三以 $3/4$ 概率出现，故对数平均为 $\tfrac34\log3$。有 $\tfrac12\log3<\log2<\tfrac34\log3$：第一不等式相当于 $3<4$，第二相当于 $16<27$。正向的算术平均权重等于二，对数不与平均交换；倒序律另改变了各路径的概率。两种对数有不同偏差，与原估计无偏完全相容。
+
+</div>
+
+<div data-mb-solution="ch21-ex05-answer" data-mb-for="ch21-ex05">
+
+一条路径时自归一化估计是 $W_1 1_{\{X_1=1\}}/W_1=1_{\{X_1=1\}}$，其期望为 $1/2$，而 $\pi_1(1)=3/4$。若已知归一化比二，使用 $W_1 1_{\{X_1=1\}}/2$，平均为 $(1/2)\cdot3/2=3/4$。这个无偏量在单次抽样时可以大于一，不是一个要求落在 $[0,1]$ 的自己归一化概率。
+
+</div>
+
+## 第二十二章
+
+[返回本章](22_fully_refreshed_annealing_and_thermodynamic_length.md)
+
+<div data-mb-solution="ch22-ex01-answer" data-mb-for="ch22-ex01">
+
+此时 $Z(\beta)=1+3^\beta$，两个局部二阶因子由（22.2）指数化分别为
+$$
+ \frac{8}{(1+\sqrt3)^2},\qquad
+ \frac{(1+3\sqrt3)(1+\sqrt3)}{16}.
+$$
+故 $R_2=(1+3\sqrt3)/[2(1+\sqrt3)]$。直接抽样的一段因子为 $Z(2)Z(0)/Z(1)^2=10\cdot2/16=5/4$。前者严格较小，因为 $4(1+3\sqrt3)<10(1+\sqrt3)$ 等价于 $\sqrt3<3$。相对方差都需从这些数中减一。
+
+</div>
+
+<div data-mb-solution="ch22-ex02-answer" data-mb-for="ch22-ex02">
+
+单步权重为 $e^{c(\beta_j-\beta_{j-1})}$，不依赖抽到的状态。乘完得到 $e^c$，方差为零，无论是否独立刷新都一样。$v(\beta)=\operatorname{Var}_{\pi_\beta}c=0$，每段长度都已等于零，任意网格都叫等长度；这里不存在一个要通过方差优化来选择的唯一网格。
+
+</div>
+
+<div data-mb-solution="ch22-ex03-answer" data-mb-for="ch22-ex03">
+
+写 $p(\beta)=3^\beta/(1+3^\beta)$，$H=(0,\log3)$，则 $v=(\log3)^2p(1-p)$，而 $dp/d\beta=(\log3)p(1-p)>0$。从零温度走到 $\beta$ 的长度是
+$$
+ \int_{1/2}^{p(\beta)}\frac{dp}{\sqrt{p(1-p)}}
+ =2\left(\arcsin\sqrt{p(\beta)}-\frac\pi4\right).
+$$
+端点为 $p(1)=3/4$，给 $\mathcal L=2(\pi/3-\pi/4)=\pi/6$，故 $p_j=\sin^2(\pi/4+j\pi/(12m))$；若要温度本身，可用 $\beta_j=\log(p_j/(1-p_j))/\log3$。等长度首项为 $\pi^2/(36m)$，均匀参数的首项 $\int_0^1v/m=(\log3)(p(1)-p(0))/m=\log3/(4m)$。由于 $v$ 不恒定，Cauchy–Schwarz 严格，前者较小。
+
+</div>
+
+<div data-mb-solution="ch22-ex04-answer" data-mb-for="ch22-ex04">
+
+条件于第一步的硬币，若刷新则两次取权状态相互独立，归一化二阶矩是练习 22.1 的 $R_{\rm ref}=(1+3\sqrt3)/[2(1+\sqrt3)]$；若不变，二段权重合并成 $\gamma_1(X_0)/\gamma_0(X_0)$，归一化二阶矩是 $5/4$。两种情况下均值都为 $Z(1)/Z(0)=2$，所以
+$$
+ R_2(h)=(1-h)R_{\rm ref}+h\cdot\frac54 .
+$$
+它随 $h$ 增大而增大，且与第二步取权之后的末态转移无关。第一步经常不动时，控制局部目标差异并不让旧读数独立刷新。
+
+</div>
+
+<div data-mb-solution="ch22-ex05-answer" data-mb-for="ch22-ex05">
+
+第 $j$ 项的双重积分下界为 $v_{\min}\delta_j^2$，因为所有被积温度都在 $[0,2]$。求和，再用 $m\sum_j\delta_j^2\ge(\sum_j\delta_j)^2=1$，得到 $\log R_m\ge v_{\min}/m$。若 $R_m-1\le\varepsilon$，必须有 $m\ge v_{\min}/\log(1+\varepsilon)$（步数是整数时向上取整）；当 $\varepsilon$ 小，其阶是 $v_{\min}/\varepsilon$。此必要条件只计独立刷新次数，不计每次刷新自身需要的计算量。
+
+</div>
+
+## 第二十三章
+
+<div data-mb-solution="ch23-ex01-answer" data-mb-for="ch23-ex01">
+
+位置剪切的 Jacobian 为 $\begin{pmatrix}I&aM^{-1}\\0&I\end{pmatrix}$，为块上三角；动量剪切为 $\begin{pmatrix}I&0\\-a\nabla^2U(q)&I\end{pmatrix}$，为块下三角。两者均保持行列式一。因每步固定了计算平移量所需的那个坐标，逆恰把 $a$ 换成 $-a$：$Q_a^{-1}=Q_{-a},P_a^{-1}=P_{-a}$。
+
+</div>
+
+<div data-mb-solution="ch23-ex02-answer" data-mb-for="ch23-ex02">
+
+半步 $p_{1/2}=-1/2$，再得 $q'=1/2$，最后 $p'=-3/4$。翻转给 $F(1,0)=(1/2,3/4)$。原能量 $1/2$，新能量 $\tfrac12(1/4+9/16)=13/32$，正向差 $-3/32$，必接受。反向提案回到 $(1,0)$，差为 $3/32$，接受概率 $e^{-3/32}$。两向接受率虽一边为一、一边小于一，乘初态密度之后的概率流正好一致。
+
+</div>
+
+<div data-mb-solution="ch23-ex03-answer" data-mb-for="ch23-ex03">
+
+每个固定步数都给一个位置可逆核。若权重为常数 $w,1-w$，合成核的双点测度是两个对称双点测度的同样加权，仍然对称，从而不变。若权重随当前位置 $q$ 变，交换 $(q,q')$ 时常数 $w$ 变成了不同的 $w(q')$，不能像常数那样提出来；单支路可逆不自动保证整个状态相关核可逆。
+
+</div>
+
+<div data-mb-solution="ch23-ex04-answer" data-mb-for="ch23-ex04">
+
+第一步从 $(1,-1)$ 开始，半步动量 $-3/2$，新位置 $-1/2$，完整步的动量 $-5/4$，翻转后是 $5/4$。新位置为负，故重新提案要走两步。从 $(-1/2,5/4)$ 出发，第一步位置为 $(-1/2)/2+5/4=1$、动量为 $(-3/4)(-1/2)+(5/4)/2=1$；第二步位置为 $1/2+1=3/2$。翻转后位置还是 $3/2\ne1$，没有回到起点；所以原来的一步倒回关系已不能用于整个分支选择。
+
+</div>
+
+<div data-mb-solution="ch23-ex05-answer" data-mb-for="ch23-ex05">
+
+将指数乘上 $\rho(z)=Z_H^{-1}e^{-H(z)}$，积分变为 $Z_H^{-1}\int e^{-H(Fz)}\,dz$。保体积换元就是 $Z_H^{-1}\int e^{-H(w)}\,dw=1$。若能量差可积，Jensen 给 $e^{-\mathbb E\Delta H}\le\mathbb E e^{-\Delta H}=1$，所以其期望非负；这并不排除许多单步能量差为负。
+
+</div>
+
+## 第二十四章
+
+<div data-mb-solution="ch24-ex01-answer" data-mb-for="ch24-ex01">
+
+$h=1$ 时 $\theta=2\arcsin(1/2)=\pi/3$。所以 $L=3$ 给 $q'=-q$，$L=6$ 给 $q'=q$。公式 (24.3) 两种情况都给 $\Delta H=0$，接受率均为一。无论每次怎样重新抽动量，第一种只在两个符号间交替，后一种永远不动；固定初始位置无法探索其他半径。
+
+</div>
+
+<div data-mb-solution="ch24-ex02-answer" data-mb-for="ch24-ex02">
+
+$Q_2=-I+N$，$N(q,p)=(2p,0)$ 且 $N^2=0$，因此 $Q_2^L(q,p)=((-1)^L(q-2Lp),\,(-1)^L p)$。体积保持只约束伸缩的乘积，并不禁止剪切逐渐把一个方向拉长；只要初始 $p\ne0$，位置长度就随步数线性变大。
+
+</div>
+
+<div data-mb-solution="ch24-ex03-answer" data-mb-for="ch24-ex03">
+
+设 $\bar q=\sqrt\lambda\,q$、$\bar p=p/\sqrt m$。在这两个标准高斯坐标上，半步改动量及全步改位置恰是单位振子的对应操作，但有效步长换成 $\bar h=h\sqrt{\lambda/m}$。故稳定要求 $h<2\sqrt{m/\lambda}$。两个坐标质量都取一时，陡的一维限制 $h<2/3$；质量取 $9,1$ 时，两有效频率都变成一，统一限制为 $h<2$。这仍只是稳定条件，不自动选择了合适的轨迹路程。
+
+</div>
+
+<div data-mb-solution="ch24-ex04-answer" data-mb-for="ch24-ex04">
+
+$\sin^2\tau=1,\ \ell^4=16$，故 $v=1$。极限能量差均值为 $1/2$，方差为一，接受率为 $2\Phi(-1/2)$，约 $0.617$。这是在平稳高斯初值下的平均接受率，并非一个固定起点每次都以这个概率接受。
+
+</div>
+
+<div data-mb-solution="ch24-ex05-answer" data-mb-for="ch24-ex05">
+
+$L_d\theta_d\to\tau$，均值和方差分别与 $d h_d^4$ 同阶，且其比例常数为正。当 $\gamma>1/4$，$d h_d^4\to0$，均值方差都消失，$D_d\to0$ 依概率，平均接受率趋于一。当 $\gamma<1/4$，$d h_d^4\to\infty$，总体均值趋于无穷，而方差除以均值平方为 $O(1/(d h_d^4))\to0$，所以由 Chebyshev 不等式，$D_d\to+\infty$ 依概率，平均接受率趋于零。两处都用接受函数有界，把依概率收敛转为期望极限。
+
+</div>
+
+## 第二十五章
+
+<div data-mb-solution="ch25-ex01-answer" data-mb-for="ch25-ex01">
+
+期望为 $\mu K^k h+\sum_{t=k+1}^m(\mu K^t h-\mu K^{t-1}h)=\mu K^m h$。耦合可以减少差值波动并在相遇后使其逐项为零，但不改变任何边缘期望，所以有限望远镜的最后一项仍是 $\mu K^m h$，不必已等于 $\pi h$。
+
+</div>
+
+<div data-mb-solution="ch25-ex02-answer" data-mb-for="ch25-ex02">
+
+因为 $\tau\ge1$，$\mathbb E\tau=\sum_{t=0}^\infty\mathbb P(\tau>t)\le1+\sum_{t\ge1}(4/5)^{t-1}=6$，而 $\mathbb P(\tau>10)\le(4/5)^9$。二阶矩有和式 $\mathbb E\tau^2=\sum_{t\ge0}(2t+1)\mathbb P(\tau>t)$，线性因子乘几何尾仍可求和。
+
+</div>
+
+<div data-mb-solution="ch25-ex03-answer" data-mb-for="ch25-ex03">
+
+第一步 $X_1=0$ 的概率为 $1-\epsilon p$，此时和 $Y_0=0$ 已相遇，$H_0=0$。若 $X_1=1$，则相遇前两边一直分别保持一和零，直到第一次共同刷新。于是给定这一分支，$H_0=\tau-1\sim\mathrm{Geom}(\epsilon)$，其取值从一开始。混合的均值是 $\epsilon p/\epsilon=p$，二阶矩是 $\epsilon p(2-\epsilon)/\epsilon^2$，所以方差为 $p(2-\epsilon)/\epsilon-p^2$。该估计有时大于一，完全不妨碍其无偏。
+
+</div>
+
+<div data-mb-solution="ch25-ex04-answer" data-mb-for="ch25-ex04">
+
+同下标的两边期望同为 $\mu K^t h$，故修正总期望为零。取两点链每步有 $1/2$ 概率保持、否则独立刷新到公平 Bernoulli，且初始为零、$h(x)=x$。在 $k=0$ 时原估计均值为零，目标却是 $1/2$；两条同下标链若始终共用抽样，其差值甚至恒为零。
+
+</div>
+
+<div data-mb-solution="ch25-ex05-answer" data-mb-for="ch25-ex05">
+
+修正量的期望绝对值至多 $2B\sum_{t\ge k+1}\mathbb P(\tau>t)\le 2B(1-\epsilon)^k/\epsilon$。几何因子使迟一些取基础值时，需要补的期望绝对量下降；但就算两条链很早相遇，仍须让 $X$ 至少走到 $k$，其成本并不随这条界同步减少。
+
+</div>
+
+## 第二十六章
+
+<div data-mb-solution="ch26-ex01-answer" data-mb-for="ch26-ex01">
+
+$L=3$，对应权重为 $1/3,2/3,1,1$。若 $\tau=4$，$t\ge4$ 时差值恒为零，故只有 $t=3$ 的修正出现，系数 $1/3$。基础平均仍有下标 $2,3,4$ 的三个 $X$ 读数。
+
+</div>
+
+<div data-mb-solution="ch26-ex02-answer" data-mb-for="ch26-ex02">
+
+代入 $r\le4$ 得 $B r(r-1)_+/L\le B(4)(3)/20=0.6B$。该不等式只控制这条已走路径的修正幅度，不能代替两条边缘期望的望远镜等式；无偏性是对所有路径取平均后得到的。
+
+</div>
+
+<div data-mb-solution="ch26-ex03-answer" data-mb-for="ch26-ex03">
+
+$T=2$ 时，只有第一份成本为一才至少完成一份，概率 $1/2$。此时所有已完成的结果值都是零，条件期望为零，与 $\mathbb EH=1/2$ 不同。$T=3$ 足以完成第一份，无论其成本取哪一个值，(26.2) 因而给完成均值的期望恰为 $1/2$，尽管完成份数仍可能随第一份的成本变化。
+
+</div>
+
+<div data-mb-solution="ch26-ex04-answer" data-mb-for="ch26-ex04">
+
+首阶方差系数分别为 $2(6)=12$ 和 $0.8(12)=9.6$，故方案乙较小。乙对甲的渐近标准差之比为 $\sqrt{9.6/12}=\sqrt{0.8}\approx0.894$。只比较单份的方差会夸大乙在同预算下的改善。
+
+</div>
+
+<div data-mb-solution="ch26-ex05-answer" data-mb-for="ch26-ex05">
+
+在完成概率为正时，由 (26.2) 条件均值等于 $\mathbb E(H\mid C\le T)$；独立性使其等于 $\mathbb EH$，所以没有该条件均值偏差。完成份数仍由成本序列和截止时限决定，因而会随预算变，估计的波动也不会因此变成恒定。
+
+</div>
+
+
+## 第二十七章
+
+<div data-mb-solution="ch27-ex01-answer" data-mb-for="ch27-ex01">
+
+对固定非边界点 $x$，除去其所在的宽 $1/n$ 分层后，剩余集合长度为 $(n-1)/n$。条件密度在这一集合上为常数 $n/(n-1)$，在原分层内为零，所以它的积分为一。再对 $x$ 积分，得到联合密度（27.1）的积分也为一。第一坐标的边缘密度为一，故上述固定 $x$ 的核就是条件密度。
+
+</div>
+
+<div data-mb-solution="ch27-ex02-answer" data-mb-for="ch27-ex02">
+
+在两格设计中，第二行的每个中心指示函数都等于第一行相应中心指示函数的相反数。因此两个变量相乘后，第二行函数值与第一行相同。第一行取 $1/4$ 或 $-1/4$，各概率 $1/2$，估计量也具有该分布，方差为 $1/16$，而两条独立读数的平均方差为 $1/32$。
+
+</div>
+
+<div data-mb-solution="ch27-ex03-answer" data-mb-for="ch27-ex03">
+
+每格恰有一个样本，函数在第 $i$ 格上的常值记为 $a_i$，估计量永远等于 $n^{-1}\sum_i a_i=\mu$。另一方面 $P_n f=f$，中心分层分量为 $g_{\{1\},n}=f-\mu$。所以（27.3）给 $n\operatorname{Var}(\widehat\mu_n)=\|f-\mu\|_2^2-\|f-\mu\|_2^2=0$。
+
+</div>
+
+<div data-mb-solution="ch27-ex04-answer" data-mb-for="ch27-ex04">
+
+加法形式与各自零均值给出 $\sigma_f^2=\|g\|_2^2+\|h\|_2^2$。只有单坐标分量非零，它们分别是 $P_ng,P_nh$；双坐标中心分层算子消掉两个单变量项。于是 $n\operatorname{Var}(\widehat\mu_n)=\|g\|_2^2-\|P_ng\|_2^2+\|h\|_2^2-\|P_nh\|_2^2$。应用正交投影的勾股等式就得到所求。
+
+</div>
+
+<div data-mb-solution="ch27-ex05-answer" data-mb-for="ch27-ex05">
+
+两个独立均匀坐标各有均值 $1/2$，故 $\mu=1/4$。两个单变量效应分别是 $(x-1/2)/2$ 和 $(y-1/2)/2$。交互剩余为 $(x-1/2)(y-1/2)$，其平方积分为 $(1/12)^2=1/144$，故（27.4）给 $n\operatorname{Var}(\widehat\mu_n)\to1/144$。
+
+</div>
+
+## 第二十八章
+
+<div data-mb-solution="ch28-ex01-answer" data-mb-for="ch28-ex01">
+
+令 $V_{i}=c_i+Z$，其中 $c_i=(i+1/2)/n$，$Z$ 均匀于 $[-1/(2n),1/(2n)]$。有 $\mathbb EZ^2=1/(12n^2)$、$\mathbb EZ^4=1/(80n^4)$；奇数阶矩为零，故
+$$
+ \operatorname{Var}(V_i^2)=4c_i^2\operatorname{Var}(Z)+\operatorname{Var}(Z^2)
+ =\frac{c_i^2}{3n^2}+\frac1{180n^4}.
+$$
+再用 $\sum_i c_i^2=n/3-1/(12n)$ 和（28.1），得到
+$$
+ \operatorname{Var}(\widehat\mu_n)=\frac1{9n^3}-\frac1{45n^5}.
+$$
+乘 $n^3$ 后极限为 $1/9$，也等于 $(1/12)\int_0^1(2x)^2\,dx$。
+
+</div>
+
+<div data-mb-solution="ch28-ex02-answer" data-mb-for="ch28-ex02">
+
+每层内 $a_jV_{ij}$ 的方差为 $a_j^2/(12n^2)$。重排后所有 $dn$ 个格内抽样变量独立，代入（28.1）得到 $\operatorname{Var}(\widehat\mu_n)=\sum_j a_j^2/(12n^3)$。这是精确等式，无需忽略任何高阶项。
+
+</div>
+
+<div data-mb-solution="ch28-ex03-answer" data-mb-for="ch28-ex03">
+
+写 $n=m^2$，格中心为 $(c_i,c_j)$，令 $s^2=1/(12m^2)$ 为各坐标分层内方差。格内坐标独立，故 $\operatorname{Var}(XY)=(c_i^2+s^2)(c_j^2+s^2)-c_i^2c_j^2=s^2(c_i^2+c_j^2)+s^4$。对全部 $m^2$ 格求和再除以 $m^4$；用 $\sum_i c_i^2=m/3-1/(12m)$，得
+$$
+ \operatorname{Var}(\widetilde\mu_n)=\frac1{18m^4}-\frac1{144m^6}
+ =\frac1{18n^2}-\frac1{144n^3}.
+$$
+所以 $n^2$ 倍方差趋 $1/18$，却不该直接与拉丁超立方的 $n$ 倍方差常数按大小比较。因后者的方差首项为 $1/(144n)$，前者与后者方差之比渐近为 $8/n$，最终完整网格更精确。
+
+</div>
+
+<div data-mb-solution="ch28-ex04-answer" data-mb-for="ch28-ex04">
+
+拉丁超立方由练习 28.2 的线性公式得到 $4/(12n^3)$。完整网格内四个独立坐标各有方差 $1/(12m^2)$，因此估计量的方差为 $4/(12nm^2)=4/(12n^{3/2})$。完整网格方差除以拉丁超立方方差是 $n^{3/2}$，随相同的读数总数增大而上升。
+
+</div>
+
+<div data-mb-solution="ch28-ex05-answer" data-mb-for="ch28-ex05">
+
+令每份估计量的均值、方差为 $\mu,v$。独立性给 $\operatorname{Var}(\overline\mu)=v/B$（这里用到交叉协方差均为零）。恒等式 $\sum_b(\widehat\mu_b-\overline\mu)^2=\sum_b(\widehat\mu_b-\mu)^2-B(\overline\mu-\mu)^2$ 取期望得 $Bv-v=(B-1)v$。除以 $B(B-1)$ 后恰为 $v/B$，即（28.6）无偏。如果设计之间共享随机变量，平均量方差还需要协方差项，上述期望也随之改变，因此不能照搬结论。
+
+</div>
+
+
+## 第二十九章
+
+<div data-mb-solution="ch29-ex01-answer" data-mb-for="ch29-ex01">
+
+第一坐标前两位固定为 $10$，第二坐标前两位固定为 $01$，故 $b_1=1,b_2=0,b_4=0,b_3=1$，唯一字为 $1010$。第一坐标 $10/16=5/8$，第二坐标取反转字 $0101$，为 $5/16$。两者确实落入指定半开矩形。
+
+</div>
+
+<div data-mb-solution="ch29-ex02-answer" data-mb-for="ch29-ex02">
+
+堆叠行是 $(1,0,0),(1,0,0),(0,1,0)$，秩二；给定的三个前缀位存在一个重复约束。按命题 29.4，$2^2=4$ 个矩形非空，各含 $2^{3-2}=2$ 个点，其余四个为空。这虽两坐标边际各自分层，二维分辨率 $(1,2)$ 却不能满足精确占用。
+
+</div>
+
+<div data-mb-solution="ch29-ex03-answer" data-mb-for="ch29-ex03">
+
+矩形要求 $8x<5,8y<3$。例题列表中符合的是 $(0,0),(2,2),(4,1)$，故点占比 $3/8$，面积 $15/64$，差为 $3/8-15/64=9/64$。式（29.3）给较粗上界 $(3+1)/8=1/2$，而这里实际误差约 $0.141$，在界内。
+
+</div>
+
+<div data-mb-solution="ch29-ex04-answer" data-mb-for="ch29-ex04">
+
+$f_x(u,1)=1,f_y(1,v)=1,f_{xy}(u,v)=1$，三项积分之和为三。$m=8,N=256$，由（29.3）、（29.4）得误差不超过 $3\cdot9/256=27/256$。真实积分为 $\int_0^1x\,dx\int_0^1y\,dy=1/4$。这个粗界只利用一般混合导数与矩形差异度，不表示实际误差必达到它。
+
+</div>
+
+<div data-mb-solution="ch29-ex05-answer" data-mb-for="ch29-ex05">
+
+面积 $1/N$ 的基本矩形固定 $i+j=m$ 个坐标前缀位。共同模二加法在每组前缀上是双射，取该矩形的原像仍为同一分辨率的基本矩形，原来恰含一个点，故变换后亦如此。有限位之后继续全零，半开区间解释没有歧义。定理 29.6 不需要具体的点坐标，故差异度仍不超过 $(m+1)/N$。
+
+</div>
+
+## 第三十章
+
+<div data-mb-solution="ch30-ex01-answer" data-mb-for="ch30-ex01">
+
+$m=3$ 时前三位按最低有效位到最高位排序。$1$ 的位串为 $(1,0,0)$、$4$ 为 $(0,0,1)$，互为反转，第一字符均值一；$2$ 为 $(0,1,0)$，反转不变，第二也为一。$1$ 与 $2$ 不匹配，第三为零。$8$ 的一位在第四位，前三位均零，与 $0$ 的前三位匹配，第四为一。可见超过 $m$ 的高位不参与基点平均，却影响随机位平移误差。
+
+</div>
+
+<div data-mb-solution="ch30-ex02-answer" data-mb-for="ch30-ex02">
+
+两个单侧字符分别使用第 $1$ 位和第 $m$ 位，均在前 $m$ 位范围内，另一侧为零，故（30.2）给各自字符平均零。相加仍为零。乘积对应匹配的双侧低位 $1,m$，字符平均一；平移后估计等于 $(-1)^{\Delta_{1,1}+\Delta_{2,m}}$。两个公平位独立，奇偶各半，因此其均值零、方差一。该反例说明精确低矩形占用并不自动消掉所有涉及两坐标前 $m$ 位的交互函数。
+
+</div>
+
+<div data-mb-solution="ch30-ex03-answer" data-mb-for="ch30-ex03">
+
+平移后第一坐标的前两位遍历全部四个二进制前缀，平均为 $(0+1/4+1/2+3/4)/4=3/8$；它们共享剩余位形成的尾部 $V/4$，其中 $V$ 均匀于 $[0,1)$，独立于前两位平移。因此条件估计为 $3/8+V/4$，即均匀分布于 $[3/8,5/8)$，均值 $1/2$、方差 $(1/4)^2/12=1/192$。这也等于一维式 $1/(12N^2)$。
+
+</div>
+
+<div data-mb-solution="ch30-ex04-answer" data-mb-for="ch30-ex04">
+
+代 $m=1,N=2$ 到（30.5），方差为
+$$
+ 1/256+1/96+1/2304=34/2304=17/1152 .
+$$
+单个独立均匀二维点的 $XY$ 均值 $1/4$、二阶矩 $\mathbb EX^2\mathbb EY^2=1/9$，故方差 $1/9-1/16=7/144$，两个独立点平均方差为 $7/288=28/1152$。随机位平移网在此函数上的实际方差更小；它的两个点并不独立，因此不能使用后一个独立方差公式。
+
+</div>
+
+<div data-mb-solution="ch30-ex05-answer" data-mb-for="ch30-ex05">
+
+由命题 30.1，每个 $Q_l$ 无偏且同分布，彼此独立。若单网方差为 $\sigma^2$，平均 $\bar Q=L^{-1}\sum_l Q_l$ 无偏，方差 $\sigma^2/L$。令 $S_Q^2=(L-1)^{-1}\sum_l(Q_l-\bar Q)^2$，借独立性有 $\mathbb ES_Q^2=\sigma^2$（将围绕真均值的平方和减去 $L(\bar Q-I)^2$ 即可验证）。故 $S_Q^2/L$ 是平均估计方差的无偏估计；它是整网复本间的波动，而非单个点的波动。
+
+</div>
+
+
+## 第三十一章
+
+<div data-mb-solution="ch31-ex01-answer" data-mb-for="ch31-ex01">
+
+$A=1+3=4$，最佳比例 $(1/4,3/4)$，风险系数 $A^2=16$。各半配置的风险系数为 $1/(1/2)+9/(1/2)=20$，额外风险系数四，相对方差比 $20/16=5/4$，即多 $25\%$。
+
+</div>
+
+<div data-mb-solution="ch31-ex02-answer" data-mb-for="ch31-ex02">
+
+$\delta=1/3$，由定理 31.2，相对风险上界 $1/(1-1/9)=9/8$，最多增加 $1/8$（$12.5\%$）。该上界只使用尺度估计相对误差，而不要求知道各层权重的具体值。
+
+</div>
+
+<div data-mb-solution="ch31-ex03-answer" data-mb-for="ch31-ex03">
+
+先保留三层各一个样本，余下 $20-3=17$ 按比例下取整，初始配置 $(1+\lfloor17/2\rfloor,1+\lfloor17/3\rfloor,1+\lfloor17/6\rfloor)=(9,6,3)$。总数十八，尚余两个样本，可按固定规则补入以达二十。
+
+</div>
+
+<div data-mb-solution="ch31-ex04-answer" data-mb-for="ch31-ex04">
+
+$H=4,\delta=1/2$，坏事件概率界为 $8e^{-(m-1)/32}$。令其不超过 $0.05$，得 $(m-1)/32\ge\log160$，即 $m\ge1+32\log160\approx163.41$。取整数 $164$ 即为充分预试验量；该指数界可能保守，不声称这是最小所需样本数。
+
+</div>
+
+<div data-mb-solution="ch31-ex05-answer" data-mb-for="ch31-ex05">
+
+若 $s_h=2\sigma_h$，则 $\widehat w_h=2p_h\sigma_h/(2\sum_jp_j\sigma_j)=a_h/A=w_h^*$，归一化比例相同。代入（31.2），各项分子 $a_h-Aw_h^*=0$，因此 $V(\widehat w)-A^2=0$，达到最佳值。
+
+</div>
+
+## 第三十二章
+
+<div data-mb-solution="ch32-ex01-answer" data-mb-for="ch32-ex01">
+
+总样本数 $n_1=4+4=8,n_2=4+12=16$。由（32.2），等权再利用估计的条件方差为 $\frac14(1/8+4/16)=3/32$。条件无偏性由仅依正态预试验方差的配置保证。
+
+</div>
+
+<div data-mb-solution="ch32-ex02-answer" data-mb-for="ch32-ex02">
+
+只用追加部分时两层样本数分别为四与十二，故条件方差 $\frac14(1/4+4/12)=7/48$。它比再利用的 $3/32$ 大 $7/48-3/32=5/96$。两方案使用相同追加配置和相同的先期抽样成本，前者未用预试验均值参与最终估计。
+
+</div>
+
+<div data-mb-solution="ch32-ex03-answer" data-mb-for="ch32-ex03">
+
+正态样本均值与样本方差独立，各层预试验又彼此独立，因此 $\bar Z_h$ 独立于全部方差信息 $\mathcal G$。于是 $d_h(\mathcal G)=\mathbb E[\bar Z_h\mid\mathcal G]-\mu_h=\mu_h-\mu_h=0$。代入（32.4），各层贡献均为零，估计条件无偏，解除条件后也无偏。
+
+</div>
+
+<div data-mb-solution="ch32-ex04-answer" data-mb-for="ch32-ex04">
+
+第一层在预试验为一时追加公平 Bernoulli，此时合并均值期望 $(1+1/2)/2=3/4$；预试验为零时不追加，均值为零。第一层期望 $(1/2)(3/4)=3/8$。第二层追加与否与其自身输出独立，期望仍 $1/2$。等权估计期望 $(3/8+1/2)/2=7/16$，相对真实目标 $1/2$ 的偏差为 $-1/16$。
+
+</div>
+
+<div data-mb-solution="ch32-ex05-answer" data-mb-for="ch32-ex05">
+
+条件方差 $1^2/5+3^2/15=1/5+3/5=4/5$。总尺度权重 $A=4$，最佳连续总预算方差 $A^2/B=16/20=4/5$。所选整数数量比例恰为 $(1/4,3/4)$，达到 Neyman 连续最佳比例，因此舍入没有增加风险。
+
+</div>
+
+
+## 第三十三章
+
+<div data-mb-solution="ch33-ex01-answer" data-mb-for="ch33-ex01">
+
+$n=8,d=1,\sigma^2=4$，满足 $n>d+2$。由（33.5），风险为
+
+$$
+ \frac48\left(1+\frac1{8-1-2}\right)=\frac35.
+$$
+
+已知真系数时风险为 $4/8=1/2$。所以估计斜率使风险增加 $1/10$，即增加理想风险的五分之一。
+
+</div>
+
+<div data-mb-solution="ch33-ex02-answer" data-mb-for="ch33-ex02">
+
+由（33.6），严格改善要求 $\beta^\top\Sigma\beta>10/(30-10-2)=5/9$。若信号方差正好等于 $5/9$，则控制削减的原始信号方差正好抵消系数估计的附加风险，两种估计的风险相等，不构成严格改善。
+
+</div>
+
+<div data-mb-solution="ch33-ex03-answer" data-mb-for="ch33-ex03">
+
+中心化后独立高斯矩阵有 $m=n-1=5$ 行、$d=4$ 列；$m\ge d$ 使其几乎必然列满秩，Gram 矩阵可逆。不过引理 33.2 中每个逆矩阵对角元分母是自由度 $m-d+1=2$ 的卡方变量。其反幂一阶矩发散，故 $\mathbb E\operatorname{tr}(W^{-1}\Sigma)=\infty$。由条件风险的公式以及 $\sigma^2>0$，无条件截距均方风险发散。
+
+</div>
+
+<div data-mb-solution="ch33-ex04-answer" data-mb-for="ch33-ex04">
+
+独立先导估计使用 $m=20,n=30$，代入（33.7）得到
+
+$$
+ \frac2{30}\left(1+\frac5{20-5-2}\right)=\frac6{65}.
+$$
+
+在相同严格线性高斯模型下，把五十个观察共同使用，代入（33.5）得
+
+$$
+ \frac2{50}\left(1+\frac5{50-5-2}\right)=\frac{48}{1075}.
+$$
+
+所以在这个模型和固定总预算下，同样本拟合风险更小；这依赖模型的条件线性，无从自动推广到任意目标函数。
+
+</div>
+
+<div data-mb-solution="ch33-ex05-answer" data-mb-for="ch33-ex05">
+
+作白化 $\widetilde X=\Sigma^{-1/2}X$ 后，$\widetilde X$ 为标准高斯，且原散布矩阵是 $W=\Sigma^{1/2}A^\top A\Sigma^{1/2}$。给定 $W$，$\mathbb E(\bar X^\top W^{-1}\bar X|W)=\operatorname{tr}(W^{-1}\Sigma)/n$，由迹的循环性质等于 $\operatorname{tr}((A^\top A)^{-1})/n$。故（33.5）确实与 $\Sigma$ 无关，但最优斜率 $\beta=\Sigma^{-1}\operatorname{Cov}(X,Y)$ 会依着控制坐标、尺度与协方差而改变。风险不变反映已估计控制系数下的白化不变性，不意味着其数值不变。
+
+</div>
+
+## 第三十四章
+
+<div data-mb-solution="ch34-ex01-answer" data-mb-for="ch34-ex01">
+
+$K=0$ 使交叉矩项为零，由（34.2），风险为
+
+$$
+ \frac2{100}+\frac1{100}=\frac3{100}.
+$$
+
+其中理想固定控制系数的风险是 $2/100$，估计斜率后附加风险为 $1/100$。
+
+</div>
+
+<div data-mb-solution="ch34-ex02-answer" data-mb-for="ch34-ex02">
+
+在单控制情形 $\operatorname{tr}(K^2)=K^2=1/100$。故精确风险
+
+$$
+ \frac1{40}+\frac{1/2}{40}+\frac1{200}
+ =\frac{17}{400}.
+$$
+
+通用下界为 $1/40$，上界为 $1/40+(1/2)/20=1/20$，精确结果 $17/400$ 位于二者之间。交叉矩项为正，确实比 $K=0$ 的风险增加 $1/200$。
+
+</div>
+
+<div data-mb-solution="ch34-ex03-answer" data-mb-for="ch34-ex03">
+
+直接同样本估计的均值为 $\mu(1-1/n)$，所以 $n=4,\mu=2$ 时偏差为 $-2/4=-1/2$。采用每折 $m=2$ 的交叉拟合后，无偏性由两折平均的独立性给出，风险为例题 34.2 的 $\mu^2/m^2=4/4=1$。交叉拟合消除了系统偏差，但仍有估计系数引入的随机误差。
+
+</div>
+
+<div data-mb-solution="ch34-ex04-answer" data-mb-for="ch34-ex04">
+
+该模型的理想风险为 $4/1000$。五折的系数风险之和至多 $5(0.1)=0.5$，所以（34.5）给
+
+$$
+ \operatorname{Var}(\widehat\mu_J)\le
+       \frac4{1000}+\frac{0.5}{1000}=\frac9{2000}.
+$$
+
+这是一个保证，而不是没有检查折间交叉关系就能断言的等式。
+
+</div>
+
+<div data-mb-solution="ch34-ex05-answer" data-mb-for="ch34-ex05">
+
+最优残差恒零给 $\sigma_*^2=0$。交叉拟合本身无偏，由（34.5），其平方风险不超过 $(1/n)\sum_{j=1}^J r_j$。$J$ 固定且每个 $r_j\to0$，故有限和也趋零。因此平方风险确为 $o(1/n)$，相应归一化误差 $\sqrt n(\widehat\mu_J-\mu)$ 在 $L^2$ 中趋于零。
+
+</div>

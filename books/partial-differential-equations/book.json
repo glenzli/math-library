@@ -119,6 +119,196 @@
       "title": "第二十一章　把源放进球里，怎样让边界恰好归零"
     },
     {
+      "id": "removable-harmonic-singularities-and-bocher",
+      "file": "22_removable_harmonic_singularities_and_bocher.md",
+      "title": "第二十二章　穿孔球里的调和函数，何时只剩一个点源"
+    },
+    {
+      "id": "kelvin-transform-and-exterior-dirichlet-problem",
+      "file": "23_kelvin_transform_and_exterior_dirichlet_problem.md",
+      "title": "第二十三章　Kelvin 反演与球外的 Dirichlet 问题"
+    },
+    {
+      "id": "perron-method-and-harmonic-lifting",
+      "file": "24_perron_method_and_harmonic_lifting.md",
+      "title": "第二十四章　在没有显式核的区域里，怎样用下解托起调和函数"
+    },
+    {
+      "id": "boundary-barriers-and-point-capacity",
+      "file": "25_boundary_barriers_and_point_capacity.md",
+      "title": "第二十五章　外球障壁、边界恢复与一个会丢失读数的点"
+    },
+    {
+      "id": "half-space-poisson-and-dirichlet-to-neumann",
+      "file": "26_half_space_poisson_and_dirichlet_to_neumann.md",
+      "title": "第二十六章　半空间的边界给一张图，能不能读出穿过边界的通量"
+    },
+    {
+      "id": "fractional-laplacian-weighted-extension-and-energy",
+      "file": "27_fractional_laplacian_weighted_extension_and_energy.md",
+      "title": "第二十七章　给高度换一种权重，法向读数怎样变成任意分数阶"
+    },
+    {
+      "id": "spherical-single-double-layers-and-jumps",
+      "file": "28_spherical_single_double_layers_and_jumps.md",
+      "title": "第二十八章　把源放在球面上，函数值与法向导数各跳哪一个"
+    },
+    {
+      "id": "boundary-integral-solvers-and-spherical-trace-energy",
+      "file": "29_boundary_integral_solvers_and_spherical_trace_energy.md",
+      "title": "第二十九章　四种球面边值问题，哪一些少了一条常数方向"
+    },
+    {
+      "id": "weak-robin-limit-and-neumann-constant-pole",
+      "file": "30_weak_robin_limit_and_neumann_constant_pole.md",
+      "title": "第三十章　边界几乎不漏时，解中是哪一部分在发散"
+    },
+    {
+      "id": "strong-robin-limit-and-boundary-resolvent-correction",
+      "file": "31_strong_robin_limit_and_boundary_resolvent_correction.md",
+      "title": "第三十一章　边界越绑越紧，距离零边值还差哪一项"
+    },
+    {
+      "id": "campanato-oscillation-and-morrey-regularities",
+      "file": "32_campanato_oscillation_and_morrey_regularities.md",
+      "title": "第三十二章　每个小球上的平均起伏不大，能不能恢复点值"
+    },
+    {
+      "id": "newtonian-gradient-modulus-and-dini-hessian",
+      "file": "33_newtonian_gradient_modulus_and_dini_hessian.md",
+      "title": "第三十三章　右端只是连续，Poisson 解就一定有连续二阶导数吗"
+    },
+    {
+      "id": "critical-sobolev-bubbles-and-loss-of-compactness",
+      "file": "34_critical_sobolev_bubbles_and_loss_of_compactness.md",
+      "title": "第三十四章　量没有变少，为什么弱极限里却什么都没留下"
+    },
+    {
+      "id": "brezis-lieb-and-critical-palais-smale-threshold",
+      "file": "35_brezis_lieb_and_critical_palais_smale_threshold.md",
+      "title": "第三十五章　若能量不够一整个气泡，近似临界点还能逃掉吗"
+    },
+    {
+      "id": "pohozaev-identity-and-critical-nonexistence",
+      "file": "36_pohozaev_identity_and_critical_nonexistence.md",
+      "title": "第三十六章　临界方程有没有解，有时得先看边界朝哪边"
+    },
+    {
+      "id": "annulus-critical-profiles-and-boundary-flux",
+      "file": "37_annulus_critical_profiles_and_boundary_flux.md",
+      "title": "第三十七章　挖去中心以后，临界方程为何能有正解"
+    },
+    {
+      "id": "elliptic-moser-iteration-and-soft-power-tests",
+      "file": "38_elliptic_moser_iteration_and_soft_power_tests.md",
+      "title": "第三十八章　系数不光滑，怎样把局部平均推成最大值控制"
+    },
+    {
+      "id": "parabolic-moser-iteration-and-local-smoothing",
+      "file": "39_parabolic_moser_iteration_and_local_smoothing.md",
+      "title": "第三十九章　热方程的局部平滑，为什么时间要算作两维"
+    },
+    {
+      "id": "elliptic-harnack-via-log-bmo-and-reciprocal",
+      "file": "40_elliptic_harnack_via_log_bmo_and_reciprocal.md",
+      "title": "第四十章　正解的最大与最小，怎样通过一份对数联系起来"
+    },
+    {
+      "id": "harnack-oscillation-and-holder-representatives",
+      "file": "41_harnack_oscillation_and_holder_representatives.md",
+      "title": "第四十一章　比较正解的上下界，怎样逼出连续的普通点值"
+    },
+    {
+      "id": "gehring-self-improvement-and-reverse-holder",
+      "file": "42_gehring_self_improvement_and_reverse_holder.md",
+      "title": "第四十二章　已知局部平均能彼此控制，为什么能多积分一个小指数"
+    },
+    {
+      "id": "meyers-gradient-integrability-and-a-sharp-cusp",
+      "file": "43_meyers_gradient_integrability_and_a_sharp_cusp.md",
+      "title": "第四十三章　系数不连续时，梯度还能比能量要求的多可积多少"
+    },
+    {
+      "id": "sobolev-extension-by-lipschitz-graph-reflection",
+      "file": "44_sobolev_extension_by_lipschitz_graph_reflection.md",
+      "title": "第四十四章　把函数翻过一条有折角的边，怎样不让弱导数断掉"
+    },
+    {
+      "id": "boundary-trace-zero-extension-and-hardy-distance",
+      "file": "45_boundary_trace_zero_extension_and_hardy_distance.md",
+      "title": "第四十五章　函数在边界贴到零时，补零为什么才不产生一层质量"
+    },
+    {
+      "id": "lorentz-endpoint-sobolev-continuity-and-sharp-constant",
+      "file": "46_lorentz_endpoint_sobolev_continuity_and_sharp_constant.md",
+      "title": "第四十六章　到了临界维数，梯度还需要怎样的可积性才能保证连续"
+    },
+    {
+      "id": "logarithmic-sobolev-profiles-and-critical-moser-bound",
+      "file": "47_logarithmic_sobolev_profiles_and_critical_moser_bound.md",
+      "title": "第四十七章　梯度只有临界的 n 次可积时，还能控制什么"
+    },
+    {
+      "id": "hopf-lax-infimum-semigroup-and-corner-profiles",
+      "file": "48_hopf_lax_infimum_semigroup_and_corner_profiles.md",
+      "title": "第四十八章　从每个出发点都算一次代价，怎样得到一条演化"
+    },
+    {
+      "id": "viscosity-comparison-and-cole-hopf-limit",
+      "file": "49_viscosity_comparison_and_cole_hopf_limit.md",
+      "title": "第四十九章　到了没有梯度的折角，方程该怎么检验"
+    },
+    {
+      "id": "abp-gradient-image-and-critical-drift",
+      "file": "50_abp_gradient_image_and_critical_drift.md",
+      "title": "第五十章　最大值不靠系数连续：由支撑斜率数出内峰"
+    },
+    {
+      "id": "aleksandrov-monge-ampere-measure-and-comparison",
+      "file": "51_aleksandrov_monge_ampere_measure_and_comparison.md",
+      "title": "第五十一章　尖点的曲率没有消失：Monge–Ampère 测度与比较"
+    },
+    {
+      "id": "plaplacian-monotonicity-and-dirichlet-energy",
+      "file": "52_plaplacian_monotonicity_and_dirichlet_energy.md",
+      "title": "第五十二章　当通量不再正比于梯度，Dirichlet 问题怎样保持唯一"
+    },
+    {
+      "id": "plaplacian-radial-flux-and-point-capacity",
+      "file": "53_plaplacian_radial_flux_and_point_capacity.md",
+      "title": "第五十三章　一个点到底能不能承受单位通量"
+    },
+    {
+      "id": "wave-energy-cones-and-kirchhoff-spherical-means",
+      "file": "54_wave_energy_cones_and_kirchhoff_spherical_means.md",
+      "title": "第五十四章　缩小的能量球与三维波的球面传播"
+    },
+    {
+      "id": "dirichlet-string-profiles-and-sharp-observation-time",
+      "file": "55_dirichlet_string_profiles_and_sharp_observation_time.md",
+      "title": "第五十五章　在一根固定弦的端点，需要观察多久才能读出全部能量"
+    },
+    {
+      "id": "heat-kernel-covariance-and-euclidean-li-yau",
+      "file": "56_heat_kernel_covariance_and_euclidean_li_yau.md",
+      "title": "第五十六章　正热方程解的对数梯度，怎样记录初始质量的条件方差"
+    },
+    {
+      "id": "heat-flow-fisher-dissipation-and-entropy-power",
+      "file": "57_heat_flow_fisher_dissipation_and_entropy_power.md",
+      "title": "第五十七章　热流的熵功率为什么以越来越小的斜率增加"
+    },
+    {
+      "id": "semilinear-subsupersolutions-and-monotone-iteration",
+      "file": "58_semilinear_subsupersolutions_and_monotone_iteration.md",
+      "title": "第五十八章　上下解怎样围出半线性椭圆方程的极小解"
+    },
+    {
+      "id": "bratu-exact-fold-and-principal-linearization",
+      "file": "59_bratu_exact_fold_and_principal_linearization.md",
+      "title": "第五十九章　一维 Bratu 方程的精确折叠与线性化符号"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

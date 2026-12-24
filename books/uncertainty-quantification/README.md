@@ -21,6 +21,14 @@
 13. [罕见事件有两头时，不能只搬一次均值](13_mixed_tail_proposals_and_vanishing_relative_error.md)
 14. [控制变量的投影方差与独立训练预算](14_control_variate_projection_and_training_budget.md)
 15. [同样本控制回归的偏差、逆卡方门槛与精确风险](15_reused_gaussian_controls_and_exact_intercept_risk.md)
+16. [少数样本为什么会左右拟合，抽样时能不能先把这笔账摊平](16_leverage_weighted_sampling_and_empirical_gram_certificates.md)
+17. [经验矩阵已经很正交，为什么拟合仍会读错一个高次项](17_weighted_least_squares_risk_and_quadrature_aliasing.md)
+18. [只保留几条输入方向，丢掉的预测精度怎么算](18_gaussian_ridge_risk_and_active_subspaces.md)
+19. [用两次有噪梯度测量，给降维误差开一张证书](19_paired_noisy_gradients_and_ridge_certificates.md)
+20. [分布函数一致置信带与广义逆分位数](20_uniform_distribution_bands_and_quantile_inversion.md)
+21. [带原子的上尾均值与两类稳定性界](21_atom_aware_upper_tail_means_and_stability_bounds.md)
+22. [次序统计量容忍区间与原子](22_order_statistic_tolerance_intervals_and_atoms.md)
+23. [同时容忍窗口与间隔筛选](23_simultaneous_tolerance_windows_and_spacing_selection.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -33,3 +41,11 @@
 第八章从条件方差增益建立相依输入的 Shapley 分配，第九章把联合高斯线性模型的增量化为一个条件残差公式。
 
 第十章把不同离散层的耦合差和成本分开；第十一章考察随机抽层如何去偏，以及何时仍可有有限二阶矩与平均成本。
+
+第十六章证明杠杆采样的经验 Gram 二阶误差与最优行界；第十七章区分通过样本的拟合风险、回退损失和求积混叠。
+
+第十八章用 Gaussian Hermite 展开给出脊预测误差与弃置梯度能量的精确式，区分活跃子空间与最优低维预测。第十九章用成对有噪梯度去除二阶偏差，给出有限样本风险与子空间证书，并将差分偏差单列。
+
+第二十章将有限概率网和广义逆耦合用于任意分布的统一置信带、分位数区间与局部斜率误差；第二十一章用阈值凸优化解释原子上尾均值，给出分布函数带和一次耦合误差的稳定性。
+
+第二十二章用均匀间隔与广义逆推导固定秩容忍区间的精确及保守内容保证；第二十三章校准数据依赖窗口选择，并计算均匀最小间隔的精确分布。

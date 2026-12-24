@@ -84,6 +84,46 @@
       "title": "第十四章　均匀介质中的退偏速率和连续叠层"
     },
     {
+      "id": "rotating-depolarization-and-the-generator-cone",
+      "file": "15_rotating_depolarization_and_the_generator_cone.md",
+      "title": "第十五章　偏振一边转、一边退，哪些生成速率可实现"
+    },
+    {
+      "id": "thickness-embedding-and-rotational-aliases",
+      "file": "16_thickness_embedding_and_rotational_aliases.md",
+      "title": "第十六章　测几个层厚，才能分清连续旋转和退偏"
+    },
+    {
+      "id": "mueller-diattenuation-removal-and-singular-input",
+      "file": "17_mueller_diattenuation_removal_and_singular_input.md",
+      "title": "第十七章　从 Mueller 矩阵剥离二向衰减"
+    },
+    {
+      "id": "mueller-polar-decomposition-and-retarder-identifiability",
+      "file": "18_mueller_polar_decomposition_and_retarder_identifiability.md",
+      "title": "第十八章　退偏与相位延迟的带符号极分解"
+    },
+    {
+      "id": "spectrally-unresolved-retardance-and-characteristic-function",
+      "file": "19_spectrally_unresolved_retardance_and_characteristic_function.md",
+      "title": "第十九章　每个频率上的光都是纯偏振，不分辨频率时为什么可能去偏"
+    },
+    {
+      "id": "narrowband-rotation-dispersion-and-depolarization-orders",
+      "file": "20_narrowband_rotation_dispersion_and_depolarization_orders.md",
+      "title": "第二十章　延迟轴也随频率转动，窄带平均的去偏究竟从哪一阶开始"
+    },
+    {
+      "id": "integer-retardance-moments-and-toeplitz-positivity",
+      "file": "21_integer_retardance_moments_and_toeplitz_positivity.md",
+      "title": "第二十一章　几次不分辨频率的偏振读数，怎样判断来自同一份相位谱"
+    },
+    {
+      "id": "finite-phase-measure-annihilators-and-aliasing",
+      "file": "22_finite_phase_measure_annihilators_and_aliasing.md",
+      "title": "第二十二章　Toeplitz 矩阵何时能唯一反演出有限相位点"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"

@@ -20,6 +20,14 @@
 12. [测出来的 Mueller 表不合法，怎样改动最少](12_noisy_mueller_fits_and_intensity_constraints.md)
 13. [无损 Jones 混合的带符号四面体](13_lossless_jones_mixtures_and_signed_tetrahedron.md)
 14. [均匀介质中的退偏速率和连续叠层](14_homogeneous_depolarization_rates_and_embedding.md)
+15. [偏振一边转、一边退，哪些生成速率可实现](15_rotating_depolarization_and_the_generator_cone.md)
+16. [测几个层厚，才能分清连续旋转和退偏](16_thickness_embedding_and_rotational_aliases.md)
+17. [从 Mueller 矩阵剥离二向衰减](17_mueller_diattenuation_removal_and_singular_input.md)
+18. [退偏与相位延迟的带符号极分解](18_mueller_polar_decomposition_and_retarder_identifiability.md)
+19. [不分辨频率的固定轴延迟与谱特征函数](19_spectrally_unresolved_retardance_and_characteristic_function.md)
+20. [窄带频率旋转色散与去偏阶](20_narrowband_rotation_dispersion_and_depolarization_orders.md)
+21. [整数延迟矩与 Toeplitz 正性](21_integer_retardance_moments_and_toeplitz_positivity.md)
+22. [有限相位测度消去多项式及混叠](22_finite_phase_measure_annihilators_and_aliasing.md)
 
 [习题解答](SOLUTIONS.md)
 
@@ -28,3 +36,9 @@
 各章从所需先修与可检验的例子出发。
 
 第七章从理想投影读数推导 Stokes 测量矩阵、噪声与条件数；第八章用数据给出的度量约束重建到物理锥。仪器误差和非等方差噪声须另选观测模型。第九章从无损 Jones 矩阵导出偏振球双覆盖与波片合成；第十章用三态重叠和连续路径解释有向干涉相位。
+
+第十五章用对称衰减锥刻画带转动的无损混合生成元；第十六章比较单厚度候选、整数圈别名与不通约双厚度的精确唯一性。
+
+第十九章推导频率不分辨的固定轴相位延迟谱平均与特征函数；第二十章用向量方差恒等式证明窄带光滑旋转的二阶及四阶去偏。
+
+第二十一章由整数阶相位读数的 Toeplitz 正性判定共同相位谱的相容性；第二十二章以秩亏损和消去多项式恢复唯一有限相位分布，并区分近节点与整周频率混叠。
