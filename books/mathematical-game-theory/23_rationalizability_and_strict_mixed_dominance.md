@@ -26,7 +26,7 @@ $$
 
 $$
 R_i^{k+1}
-=\left\{a\in A_i:\ 
+=\left\{a\in A_i:\space
 \exists q\in\Delta(R_j^k),\
 u_i(a,q)=\max_{c\in A_i}u_i(c,q)\right\}.
 \tag{23.2}

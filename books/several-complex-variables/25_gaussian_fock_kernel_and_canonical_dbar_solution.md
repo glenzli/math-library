@@ -6,7 +6,7 @@
 
 固定 $\alpha>0$，使用上一章的体积与内积约定，令
 $$
- \mathcal F_\alpha^2=\left\{f\ {\text{整}}:\ 
+ \mathcal F_\alpha^2=\left\{f\ {\text{整}}:\space
            \int_{\mathbb C^n}|f(z)|^2 e^{-\alpha |z|^2}dV(z)<\infty\right\}.
 $$
 这是加权平方空间的闭子空间。确切说，局部平方可积函数若在分布意义满足所有 $\partial_{\bar z_j}f=0$，则有整函数代表：在紧集附近卷积得到光滑解，Cauchy–Riemann 方程使它们全纯；局部 $L^2$ 收敛再由全纯函数的局部均值估计推出在稍小紧集上一致 Cauchy，故极限是原函数的全纯代表。这也说明上一章的 $\ker T$ 在此正是 $\mathcal F_\alpha^2$。

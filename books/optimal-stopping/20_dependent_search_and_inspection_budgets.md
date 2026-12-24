@@ -17,7 +17,7 @@ $$
 
 **定理 20.1（相关搜索的后验 Bellman 方程）。** 在以上有限模型中，
 $$
-U(S,x,\pi)=\max\left\{x,\ 
+U(S,x,\pi)=\max\left\{x,\space
 \max_{i\in S}\left[-c_i+\sum_{v:q_\pi^i(v)>0}
 q_\pi^i(v)\,U(S\setminus\{i\},\max(x,v),\pi_v^i)\right]\right\},
 \tag{20.2}

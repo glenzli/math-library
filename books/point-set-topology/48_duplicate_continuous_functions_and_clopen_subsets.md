@@ -12,7 +12,7 @@ $$
 考虑集合
 $$
 c_0(X)=\left\{b:X\to\mathbb R:
-\text{ 对每个 }\varepsilon>0,\ 
+\text{ 对每个 }\varepsilon>0,\space
 \{x:|b(x)|\geq\varepsilon\}\text{ 有限}\right\}.
 \tag{48.2}
 $$

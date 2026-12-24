@@ -36,7 +36,7 @@ $$
 **命题 19.2（预测和子空间误差）。** 在 $\|\widehat C-C\|_{\rm F}\le\varepsilon$ 的事件上，
 $$
 R(\widehat P)\le
-\min\left\{T_r+2\sqrt r\,\varepsilon,\ 
+\min\left\{T_r+2\sqrt r\,\varepsilon,\space
 \operatorname{tr}((I_d-\widehat P)\widehat C)+\sqrt{d-r}\,\varepsilon\right\}.
 $$
 若 $\Delta=\lambda_r(C)-\lambda_{r+1}(C)>0$，则还有 $\|\widehat P-P_*\|_{\rm F}\le2\varepsilon/\Delta$。

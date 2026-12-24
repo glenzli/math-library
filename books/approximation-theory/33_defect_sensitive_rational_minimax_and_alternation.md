@@ -7,7 +7,7 @@
 令 $I=[a,b]$，$a<b$。设 $f\in C(I;\mathbb R)$，权函数 $w\in C(I)$ 满足 $w(x)>0$。取非负整数 $m,n$，定义
 $$
  \mathcal R_{m,n}=
- \left\{\frac P Q:P\in\mathcal P_m,\ Q\in\mathcal P_n,\ 
+ \left\{\frac P Q:P\in\mathcal P_m,\ Q\in\mathcal P_n,\space
                        Q(x)>0\ \text{对所有 }x\in I\right\}.
 $$
 其中 $\mathcal P_j$ 是实系数次数不超过 $j$ 的多项式空间。两个表示若给出相同的函数，就视为同一逼近函数。约掉公因子后可以选择互素的 $P,Q$ 并调整共同符号使 $Q>0$；这一表示只差一个正常数倍。零函数采用 $(P,Q)=(0,1)$。误差定义为

@@ -13,7 +13,7 @@
 - 每个有界 $\mathcal F$ 鞅都是 $\mathcal G$ 鞅；
 - 对任意有界 $\mathcal F_N$ 可测的 $X$，每个 $t$ 都有 $\mathbb E(X|\mathcal G_t)=\mathbb E(X|\mathcal F_t)$；
 - 给定 $\mathcal F_t$，终点信息 $\mathcal F_N$ 与额外信息 $\mathcal G_t$ 条件独立，即对任意有界 $\mathcal F_N$ 可测的 $X$ 与 $\mathcal G_t$ 可测的 $Y$，
-  
+
 $$
  \mathbb E(XY|\mathcal F_t)
    =\mathbb E(X|\mathcal F_t)\mathbb E(Y|\mathcal F_t).

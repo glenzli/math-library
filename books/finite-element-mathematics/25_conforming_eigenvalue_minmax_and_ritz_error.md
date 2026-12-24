@@ -32,7 +32,7 @@ $$
 **定理 25.1（极小极大原理）。** 第 $k$ 个 Dirichlet 特征值满足
 $$
  \lambda_k=
- \min_{\substack{W\subset V\\\dim W=k}}\ 
+ \min_{\substack{W\subset V\\\dim W=k}}\space
          \max_{v\in W\setminus\{0\}}\mathcal R(v).
 $$
 

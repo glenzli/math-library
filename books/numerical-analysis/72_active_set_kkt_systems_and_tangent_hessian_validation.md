@@ -39,7 +39,7 @@ $$
 设可行点 $x_*$ 满足 KKT 条件和 LICQ，并且对每个活动不等式乘子有严格性 $\beta_i>0$（严格互补；没有活动不等式时此条件为空）。定义活动与等式的公共切空间
 
 $$
-T=\{d:\nabla h_j(x_*)\cdot d=0\ \forall j,\ 
+T=\{d:\nabla h_j(x_*)\cdot d=0\ \forall j,\space
 \nabla g_i(x_*)\cdot d=0\ \forall i\in\mathcal A\}.
 $$
 

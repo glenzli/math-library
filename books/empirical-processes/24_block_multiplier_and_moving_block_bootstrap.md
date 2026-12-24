@@ -37,7 +37,7 @@ $$
 
 **推论 24.2（固定有限阈值的联合覆盖）。** 若 $K\ne0$，令 $q^*_{1-\alpha}$ 为任一上述条件重抽中 $\max_j|G_j^*|$ 的 $1-\alpha$ 分位数，$0<\alpha<1$ 固定。记 $\widehat\mu_j=n^{-1}\sum_t f_j(X_t)$，则对每个 $j$ 报告
 $$
-\left[\widehat\mu_j-q^*_{1-\alpha}/\sqrt n,\ 
+\left[\widehat\mu_j-q^*_{1-\alpha}/\sqrt n,\space
       \widehat\mu_j+q^*_{1-\alpha}/\sqrt n\right]
 $$
 时，全部区间一起覆盖各自真值的概率趋于 $1-\alpha$。

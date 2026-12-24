@@ -57,7 +57,7 @@ $$
 
 记 $T_m(U)=\operatorname{tr}(U^m)$，其中 $m$ 为正整数。前一章的成对谱给 $T_m=2\sum_a\cos(m\theta_a)$，它是实随机变量。令 $f_m(x)=2\cos(mx)$。
 
-**推论 25.3（所有正整数次迹的均值）。** 
+**推论 25.3（所有正整数次迹的均值）。**
 $$
  \mathbb E T_m=
  \begin{cases}

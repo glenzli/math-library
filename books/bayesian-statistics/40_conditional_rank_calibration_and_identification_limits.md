@@ -74,7 +74,7 @@ $$
 在正确后验下，有精确的条件二项计数律，其成功概率 $p_A=|A|/(M+1)$。故对任意 $0<\delta<1$，Hoeffding 不等式给
 $$
  \mathbb P\left(
- |\widehat p_{B,A}-p_A|>\sqrt{\frac{\log(2/\delta)}{2n_B}}\ 
+ |\widehat p_{B,A}-p_A|>\sqrt{\frac{\log(2/\delta)}{2n_B}}\space
  \middle|\ Y_1,\ldots,Y_n\right)\le\delta
 $$
 在 $n_B>0$ 时成立。若同时检查事先选定的 $L$ 个（组、名次集合）组合，可把每项的误报率分配为 $\delta/L$，使用并集界得到同时保证，不要求各组互不相交。未出现模拟记录的组不能据此报告合格，应标为未检查。在看到名次后才挑选最显著的组，必须重新控制这种数据驱动选择，不能仍把它当成预先指定的单项条件检查。

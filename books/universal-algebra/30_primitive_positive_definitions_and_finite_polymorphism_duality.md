@@ -7,7 +7,7 @@
 固定非空有限集合 $A$、有限关系族 $\Gamma$，每个关系具有正有限元数。在本章，原始正公式（primitive positive formula，简称 pp 公式）是形如
 
 $$
-\exists z_1\cdots\exists z_t\ 
+\exists z_1\cdots\exists z_t\space
 \bigwedge_{l=1}^L \alpha_l
 $$
 

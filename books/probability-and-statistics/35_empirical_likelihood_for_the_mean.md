@@ -73,7 +73,7 @@ $$
 $$
 这里余项绝对值至多 $2K^3\lambda^2$，因为 $1/(1+j)=1-j+j^2/(1+j)$。对任意高概率事件，可取固定 $C$ 使 $|\sqrt n\,\bar g|\le C$、$s_n^2\ge\sigma^2/2$ 同时成立。选择足够大的常数 $L>2C/\sigma^2$，在 $\lambda=\pm L/\sqrt n$ 处，$H_n$ 分别为负与正（当 $n$ 足够大）。根的单调唯一性于是给 $\lambda=O_{\mathbb P}(n^{-1/2})$。再把根代入展开，得
 $$
- \lambda=\bar g/s_n^2+O_{\mathbb P}(n^{-1}), 
+ \lambda=\bar g/s_n^2+O_{\mathbb P}(n^{-1}),
 $$
 其中分母以高概率远离零。
 

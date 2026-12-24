@@ -73,7 +73,7 @@ $$
  \mathcal N(X+Y)\ge\mathcal N(X)+\mathcal N(Y).
  \tag{20.5}
 $$
-等号当且仅当 $X,Y$ 为高斯向量且协方差矩阵成正比例。 
+等号当且仅当 $X,Y$ 为高斯向量且协方差矩阵成正比例。
 
 **证明。** 令 $p=\mathcal N(X)>0,q=\mathcal N(Y)>0$，规范化 $\widehat X=X/\sqrt p,\widehat Y=Y/\sqrt q$。两者熵功率都为一，熵均为 $\frac d2\log(2\pi e)$。取 $\lambda=p/(p+q)$，则
 $$
