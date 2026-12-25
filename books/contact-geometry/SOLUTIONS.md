@@ -1666,6 +1666,45 @@ $$
 
 </div>
 
+<div data-mb-solution="ch36-ex06-answer" data-mb-for="ch36-ex06">
+
+**解 36.6。** 置 $c=\cos\epsilon>0$、$s=\sin\epsilon>0$。推开曲线的 $y_2=s\cos t$，所以落在 $D$ 的候选参数是 $\pi/2$ 与 $3\pi/2$。其中 $y_1=-s\sin t$，故只有 $t=3\pi/2$ 的点 $p=(0,s,-c,0)$ 属于 $D$。用 $q(t,u)=\cos u\,K(t)+\sin u\,\partial_{y_1}$ 参数化盘，$\partial_u$ 在边界指向盘内，所以 $(\partial_tq,\partial_uq)$ 给出诱导边界方向 $T$ 的盘定向。交点处三根向量在 $(x_1,y_1,x_2,y_2)$ 顺序下为 $\partial_tq=(c,0,0,0)$、$\partial_uq=(0,c,s,0)$、$K_\epsilon'=(c,0,0,s)$。把外法向 $p$ 放在首列，有
+$$
+\det(p,\partial_tq,\partial_uq,K_\epsilon')=-cs(c^2+s^2)=-cs<0.
+$$
+交点横截，交号是 $-1$，故 $\operatorname{lk}(K,K_\epsilon)=-1$。
+
+</div>
+
+<div data-mb-solution="ch36-ex07-answer" data-mb-for="ch36-ex07">
+
+**解 36.7。** 每次稳定化都使 $\operatorname{tb}$ 降一，旋转数在正、负稳定化下分别增一、减一。由 (36.6)，结果是 $\operatorname{tb}=-1-a-b$、$\operatorname{rot}=a-b$。稳定化保持普通零结的类型，仍有示性数一的 Seifert 盘。式 (36.5) 左边为 $-1-a-b+|a-b|=-1-2\min(a,b)$，等号恰在 $a=0$ 或 $b=0$ 时成立。
+
+</div>
+
+<div data-mb-solution="ch36-ex08-answer" data-mb-for="ch36-ex08">
+
+**解 36.8。** 参数 $t$ 增加时，$\alpha_{\mathrm{std}}(\dot C)=1$。沿 $C(t)=(e^{it},0)$ 有 $W(C(t))=(0,e^{-it})$，所以小推离可取 $C_\epsilon(t)=(\cos\epsilon\,e^{it},\sin\epsilon\,e^{-it})$。全局 $W$ 延伸到任一 Seifert 盘，故用这份推离计算自链绕。补集的坐标是 $z_1$（$|z_1|<1$）与 $z_2/|z_2|$，后者正向绕一圈给正子午圈，因为在 $(1,0)$ 处 $z_2$ 的复坐标方向是 $C$ 的正法向方向。因此 $\operatorname{sl}(C)$ 就是 $C_\epsilon$ 的第二坐标的辐角绕数，为 $-1$。这条正横截零结同样达到 Bennequin 的盘上界。
+
+</div>
+
+<div data-mb-solution="ch36-ex09-answer" data-mb-for="ch36-ex09">
+
+**解 36.9。** 若单位根 $\zeta$ 固定球面上一点，则 $(\zeta-1)z_1=(\zeta-1)z_2=0$。两坐标不同时为零，故 $\zeta=1$。有限群自由作用给光滑商及覆盖映射。乘同一个单位复数保持每一项 $x_jdy_j-y_jdx_j$，故 $\alpha_{\mathrm{std}}$ 是一份商形式的拉回。覆盖是局部微分同胚，商形式满足接触条件。若商中有嵌入过旋盘 $D$，固定一个提升点，盘单连通使其嵌入映射可提升到 $S^3$。提升是单射，因为两个参数点若在提升处相同，则它们在原盘也相同。覆盖为局部微分同胚，所以提升是浸入，而定义域紧使这份单射浸入是嵌入。边界的接触相切条件也随覆盖提升，于是在标准三球面得到过旋盘，违反定理 36.1。故商是紧的。
+
+</div>
+
+<div data-mb-solution="ch36-ex10-answer" data-mb-for="ch36-ex10">
+
+**解 36.10。** 写 $z=\arg z_1$。两个商坐标 $\varphi=mz\pmod{2\pi}$、$u=e^{-iz}z_2$ 在群作用下不变。给定 $(\varphi,u)$，任取 $mz=\varphi$ 的一个解便得 $(z_1,z_2)=\bigl(e^{iz}\sqrt{1-|u|^2},e^{iz}u\bigr)$，其它解恰遍历同一轨道。局部挑选光滑的角度支给出坐标的光滑逆。写 $u=\rho e^{i\vartheta}$，代入 $\arg z_2=z+\vartheta$，球面形式变成
+$$
+(1-\rho^2)\,dz+\rho^2(dz+d\vartheta)
+=\frac{1}{m}(d\varphi+r^2\,d\vartheta),\qquad r=\sqrt m\,\rho.
+$$
+在足够小的核心实体环面内，取 (36.1) 的 $k=1$ 形式并乘 $1/m$，外领仍与上式相同，故与其余商空间的形式光滑粘合。第一次 $\beta_1=\pi$ 的子午盘是过旋盘。第 36.3 节的固定外领同伦延拓到整个商，给出同一余定向平面场的同伦类。由练习 36.9，原来的商接触结构是紧的，因此两种接触结构不接触同胚。
+
+</div>
+
 ## 第三十七章
 
 <div data-mb-solution="ch37-ex01-answer" data-mb-for="ch37-ex01">
