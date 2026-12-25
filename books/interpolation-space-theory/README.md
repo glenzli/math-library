@@ -1,8 +1,14 @@
 # 插值空间理论
 
-本书从具体例子进入插值空间理论，逐步建立定义与基本结论。
+本书从同一对象在两个范数下的拆分代价出发，建立实插值和复插值，随后用这两种方法计算 Lorentz 和 Schatten 范数，并考察端点控制怎样传递到紧性、有限秩逼近与覆盖数。
 
-当前版本为扩写中的阶段稿。
+## 先修与阅读路线
+
+阅读第一至第五章需要 Banach 空间、Lebesgue 积分与 Hölder 不等式。可先读[《泛函分析》的赋范空间与 Banach 空间](https://github.com/glenzli/math-library/blob/main/books/functional-analysis/01_norms_and_banach_spaces.md)及[《测度与积分》的非负积分](https://github.com/glenzli/math-library/blob/main/books/measure-and-integration/04_nonnegative_lebesgue_integrals.md)。第七章和第十二章用到[复线积分与 Cauchy 定理](https://github.com/glenzli/math-library/blob/main/books/complex-analysis/02_complex_line_integrals_and_cauchy.md)、[Cauchy 积分公式](https://github.com/glenzli/math-library/blob/main/books/complex-analysis/03_primitives_and_cauchy_formula.md)和[Hahn–Banach 定理](https://github.com/glenzli/math-library/blob/main/books/functional-analysis/04_hahn_banach_real_extension.md)。
+
+- 实插值从第二、四、五章的算子界、完备性和头尾计算开始。第十一章处理重插值，第二十、二十一章补充 J 方法和对偶。
+- 复插值先在第七章掌握三线引理，再读第十二、十三章的条带构造和加权空间。比较第五、十三章可看清为何同一对端点产生相同的中间主指数，却允许不同的范数。
+- 第十四至十九章把两种方法移到奇异值、Schatten 类和迹配对。第二十二至二十七章阅读紧性、逼近数与熵数。
 
 ## 正文
 
@@ -43,7 +49,7 @@
 
 第八章在共同坐标的 Hilbert 刻度上算清二次实插值和重插值。第九章给出周期频箱范数、不同累加指标的严格区别及热流的阶数。第十章用随输出阈值变化的输入拆分证明非对角弱型插值，第十一章用二进差值证明一般 Banach 对的实重插值。
 
-第十二章把复条带上的三线估计变成一个完备空间的构造，第十三章精确计算加权序列空间的复插值范数。
+第五章用价格对应的测度阈值推导一般 Lebesgue 对的 Lorentz 范数。第十二章用高斯卷积证明交空间在复插值范数中稠密，第十三章把加权序列的计算推广到带权 Lebesgue 空间，并用双无穷端点的例子说明闭包条件怎样进入结论。
 
 第十八章从外幂的部分乘积推出 Schatten 乘法界；第十九章用一致有限压缩建立无限维迹对偶并区分紧、有界两个端点。
 

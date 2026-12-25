@@ -427,6 +427,23 @@ $$
 
 </div>
 
+<div data-mb-solution="ch05-ex06-answer" data-mb-for="ch05-ex06">
+
+**练习 5.6 题解。** 这里 $\delta=1/2$，所以 $s=t^2=2$。递减重排在 $(0,1)$ 上等于 $4$，在 $[1,4)$ 上等于 $1$，此后为零。于是
+$$
+A_f(2)=5,\qquad B_f(2)=\sqrt2,\qquad A_f(2)+tB_f(2)=7.
+$$
+原空间没有测度为 $2$ 的可测子集，但可以用高度 $c=f^*(2)=1$ 削顶。取 $u=(3,0)$、$v=(1,1)$，则 $\|u\|_1=3$、$\|v\|_2=2$，费用为 $3+2\sqrt2$。
+
+为求精确值，取测试函数 $\phi=(1,1/\sqrt3)$。带原子测度计算得 $\|\phi\|_\infty=1$、$\|\phi\|_2=\sqrt2$，故对所有 $f=u+v$，
+$$
+4+\sqrt3=\int f\phi\,d\mu
+\le\|u\|_1+\sqrt2\,\|v\|_2 .
+$$
+取 $v=(\sqrt3,1)$、$u=(4-\sqrt3,0)$ 时，$\|v\|_2=\sqrt6$，费用正好是 $4+\sqrt3$，故这就是 $K(\sqrt2,f)$。头尾公式给出等价估计。本题的最优拆分要把第一原子的高度削至 $\sqrt3$。
+
+</div>
+
 ## 第六章
 
 <div data-mb-solution="ch06-ex01-answer" data-mb-for="ch06-ex01">
@@ -753,6 +770,27 @@ $j=m$ 项是 $2^{-2ma}/2$，给下界；将 $j\le m$ 部分用 $2^{-2m}\sum_{j\l
 
 </div>
 
+<div data-mb-solution="ch12-ex06-answer" data-mb-for="ch12-ex06">
+
+**解答 12.6。** 由（12.4）和插值范数的定义，在该式右端用 $L|t|^\alpha$ 并代入 $t=\varepsilon u$，得到
+$$
+\|H_\varepsilon(\theta)-H(\theta)\|_\theta
+\le\|H_\varepsilon-H\|_{\mathcal F}
+\le \frac{L\varepsilon^\alpha}{\sqrt\pi}
+      \int_{\mathbb R}e^{-u^2}|u|^\alpha\,du .
+$$
+当 $\alpha=1$ 时，积分为 $2\int_0^\infty e^{-u^2}u\,du=1$，所求上界为 $L\varepsilon/\sqrt\pi$。
+
+（12.5）的指数模为 $e^{(j-\theta)^2/\varepsilon^2}e^{-t^2/\varepsilon^2}$。第二个因子经原高斯常数归一化后积分为一，因此
+$$
+\|H_\varepsilon(\theta)\|_{A_j}
+\le e^{(j-\theta)^2/\varepsilon^2}
+       \sup_{y\in\mathbb R}\|H(j+iy)\|_{A_j},\qquad j=0,1 .
+$$
+减小 $\varepsilon$ 会改进插值范数的误差上界，同时放宽本构造给出的两个端点上界。
+
+</div>
+
 [返回第十二章习题](12_calderon_strip_interpolation_spaces.md#习题)
 
 ## 第十三章
@@ -788,6 +826,26 @@ $$
 <div data-mb-solution="ch13-ex05-answer" data-mb-for="ch13-ex05">
 
 **解答 13.5。** 正确的中间权重是几何平均 $v_\theta(n)=n$，故 $v_\theta(n)x_n=1/n$，平方和有限。右端点却给 $v_1(n)x_n=1$，平方和发散。若错误地取算术平均 $(1+n^2)/2$ 为乘子，所得坐标为 $(1+n^{-2})/2\ge1/2$，同样不平方可和。这不仅改变数值，还把属于中间空间的序列排除了。
+
+</div>
+
+<div data-mb-solution="ch13-ex06-answer" data-mb-for="ch13-ex06">
+
+**解答 13.6。** 中间指数为 $2$，乘子为 $v_\theta=(\sqrt2,2)$，所以由定理 13.2，
+$$
+\|f\|_\theta=\left(\tfrac12\cdot2+\tfrac12\cdot4\right)^{1/2}=\sqrt3.
+$$
+令 $g=v_\theta/\sqrt3$，则 $\int_0^1 g^2\,dx=1$。在两个半区间上用各自的正底幂定义
+$$
+F(z,x)=\sqrt3\,g(x)^{2(1-z)}v_0(x)^{z-1}v_1(x)^{-z}.
+$$
+这是有限个区间指示函数与标量全纯函数的线性组合，条带路径在两端范数下连续且有界。它在 $z=1/2$ 的值为 $\sqrt3\,g/v_\theta=1$。第一条边界乘 $v_0$ 后的模为 $\sqrt3\,g^2$，故 $L^1$ 代价为 $\sqrt3$。第二条边界乘 $v_1$ 后的模恒为 $\sqrt3$，故 $L^\infty$ 代价也为 $\sqrt3$。
+
+</div>
+
+<div data-mb-solution="ch13-ex07-answer" data-mb-for="ch13-ex07">
+
+**解答 13.7。** 在右端点，$2^n|x_n|=2^{(1-\theta)n}/n$ 趋于无穷，所以该范数为无穷。中间权重下 $2^{\theta n}|x_n|=1/n\to0$，由式（13.5）属于中间空间且 $\|x\|_\theta=1$。令 $x^{(N)}$ 保留前 $N$ 项，则其余坐标的加权模为 $1/n$（$n>N$），故 $\|x-x^{(N)}\|_\theta=1/(N+1)$。
 
 </div>
 

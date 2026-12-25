@@ -65,6 +65,36 @@ $$
 
 如果起初只给两端的限制算子，两者须在交空间上相同，才能用 $T(a_0+a_1)=T_0a_0+T_1a_1$ 定义同一映射：任意两种拆分之差是一对互相抵消的交空间元素。没有这个一致性，根本没有一个可以沿路径作用的 $T$。[下一章](13_complex_interpolation_of_weighted_sequences.md)将用同一构造精确计算一般加权序列的中间范数。
 
+## 12.4 从条带的两条边得到同一个逼近元
+
+给出插值空间的显式公式后，往往希望先对同时属于两个端点的元素做计算，再取极限。这里要控制的是插值范数内的逼近。和空间中的收敛本身太弱，边界路径才决定中间的逼近代价。
+
+**定理 12.3（交空间在复插值空间中稠密）。** 对第 12.1 节的相容复 Banach 对 $(A_0,A_1)$ 与 $0<\theta<1$，$A_0\cap A_1$ 在 $[A_0,A_1]_\theta$ 中按插值范数稠密。这里不要求交空间已在任一原端点中稠密。
+
+**证明。** 对 $a=F(\theta)$，先令 $H(z)=e^{(z-\theta)^2}F(z)$。这条路径仍被允许且 $H(\theta)=a$。在边界 $j+it$ 上，指数因子的模是 $e^{(j-\theta)^2-t^2}$，所以边界函数在各自端点范数下趋于零。结合边界连续性，它在整条实轴上是一致连续的。
+
+设 $k_\varepsilon(t)=(\sqrt{\pi}\varepsilon)^{-1}e^{-t^2/\varepsilon^2}$，取 $\varepsilon>0$，令
+$$
+H_\varepsilon(z)=\int_{\mathbb R} k_\varepsilon(t)H(z+it)\,dt.
+$$
+这里先在 $A_\Sigma$ 中取 Bochner 积分。被积函数连续且范数由一个可积函数控制，所以积分存在。由同一统一界和支配收敛，$H_\varepsilon$ 在闭条带上连续且有界。在内部固定一个小圆，虚向平移后仍在内部，故可交换小圆上的 Cauchy 积分与高斯积分。这样得到 $H_\varepsilon$ 的 Cauchy 公式，因而它全纯。在第 $j$ 条边界，高斯积分可直接在 $A_j$ 中计算，同样给出按端点范数连续且有界的函数。通过连续嵌入可将它识别成 $H_\varepsilon$ 的对应边界值。这说明 $H_\varepsilon$ 也是允许的路径。由边界函数的一致连续性，
+$$
+\sup_{y\in\mathbb R}\|H_\varepsilon(j+iy)-H(j+iy)\|_{A_j}
+\le \int k_\varepsilon(t)\sup_y\|H(j+i(y+t))-H(j+iy)\|_{A_j}\,dt
+\longrightarrow 0.
+\tag{12.4}
+$$
+在 $|t|$ 小的部分用一致连续性，在其余部分用边界的统一界和趋零的高斯尾质量，即得极限。
+
+关键是 $H_\varepsilon(\theta)$ 同时属于两个端点。对和空间值函数 $z\mapsto e^{(z-\theta)^2/\varepsilon^2}H(z)$，沿窄矩形用 Cauchy 定理，将直线 $\operatorname{Re}z=\theta$ 的竖直积分移到 $\operatorname{Re}z=j$。如果矩形的一边在条带边界，可先稍向内移动后凭连续性取极限。水平两边上的范数界含因子 $e^{-T^2/\varepsilon^2}$，当高度 $T\to\infty$ 时它们的积分消失。于是对 $j=0,1$ 都有
+$$
+H_\varepsilon(\theta)
+=\frac1{\sqrt{\pi}\varepsilon}\int_{\mathbb R}
+e^{(j-\theta+it)^2/\varepsilon^2}H(j+it)\,dt.
+\tag{12.5}
+$$
+右侧在 $A_j$ 范数下绝对可积，故这个值属于交空间。由（12.4），$\|H_\varepsilon(\theta)-a\|_\theta\le\|H_\varepsilon-H\|_{\mathcal F}\to0$。当端点不允许有限支撑在全空间稠密时，这个结论仍可限制中间空间的闭包，下一章的双无穷端点会用到它。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第十二章)
@@ -96,5 +126,11 @@ $$
 <div data-mb-exercise="ch12-ex05">
 
 **练习 12.5。** 对 $a\in A_0\cap A_1$，不引用任何空间识别公式，直接构造 $F$ 证明 $\|a\|_\theta\le\|a\|_{A_0}^{1-\theta}\|a\|_{A_1}^\theta$。零向量怎样处理？
+
+</div>
+
+<div data-mb-exercise="ch12-ex06">
+
+**练习 12.6。** 对定理 12.3 中衰减后的路径 $H$，再假设两边界在各自端点范数下满足同一个全局 Hölder 界 $\|H(j+iy)-H(j+iy')\|_{A_j}\le L|y-y'|^\alpha$，其中 $0<\alpha\le1$。由（12.4）求 $\|H_\varepsilon(\theta)-H(\theta)\|_\theta$ 的误差上界，给出 $\alpha=1$ 时的常数，再由（12.5）分别估计 $\|H_\varepsilon(\theta)\|_{A_j}$。
 
 </div>
