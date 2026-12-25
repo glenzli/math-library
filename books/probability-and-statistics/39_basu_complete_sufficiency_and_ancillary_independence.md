@@ -6,7 +6,7 @@
 
 在参数族 $\{P_\theta\}$ 中，若统计量 $A$ 的边缘分布不依赖 $\theta$，称它为**辅助统计量**。它不一定是常数；一批数据去除共同的地点偏移，或除去共同的尺度，常能得到这种有波动的量。辅助性只谈边缘分布，不谈与别的量的依赖。
 
-沿用[第十一章](11_sufficient_statistics_and_unbiased_estimation.md)的充分性、完备性概念。这里允许连续数据：充分性解释为给定 $S$ 的原始数据条件分布可取一个对所有参数相同的概率核。完备性仍是：任一在各参数下均可积的 $g(S)$，若在每个参数下期望都为零，就在每个参数下几乎必然为零。样本和统计量取通常的 Borel 空间，所用条件概率均可取这些共同版本。
+沿用[第十一章](11_sufficient_statistics_and_unbiased_estimation.md)的充分性、完备性概念。样本 $X$ 取值于 Borel 空间 $\mathcal X$，统计量 $S,A$ 是 $X$ 的可测函数。这里的充分性要求存在共同的概率核 $K(s,D)$，其中 $s$ 是 $S$ 的取值，$D\subseteq\mathcal X$ 为任意可测集。对固定 $s$，$K(s,\cdot)$ 是 $\mathcal X$ 上的概率测度。对固定 $D$，$K(\cdot,D)$ 可测，而且对每个参数 $\theta$，$K(S,D)$ 都是 $P_\theta(X\in D\mid\sigma(S))$ 的版本。条件概率的检验式见[第五十一章](51_conditional_expectation_and_observed_information.md)定义 51.1。完备性则指，任一在各参数下均可积的 $g(S)$，若在每个参数下期望都为零，就在每个参数下几乎必然为零。
 
 **定理 39.1（Basu：完备充分量与辅助量独立）。** 若 $S$ 完备且充分，$A$ 辅助，则每个 $P_\theta$ 下 $S$ 和 $A$ 独立。
 
@@ -22,11 +22,13 @@ $$
 
 ## 39.2 能用指数重新称重时，完备性怎样检查
 
-一种常用核对来自变换唯一性。若有有限符号测度 $\eta$ 在零附近有绝对指数矩，且 $\int e^{ts}\,\eta(ds)=0$ 在零附近对实数 $t$ 都成立，便有 $\eta=0$。理由是 $\eta$ 的正负部分由 $t=0$ 有相同质量；若不为零，归一化为两个概率，矩母函数在零附近相同，于是分布相同。矩母函数的这一唯一性可由解析延拓到包含虚轴的竖条带，再用[特征函数唯一性](09_characteristic_functions_and_moments.md)验证。
+一种常用核对来自变换唯一性。设有限符号测度 $\eta$ 在实轴上满足 $\int e^{a|s|}\,|\eta|(\mathrm ds)<\infty$（某个 $a>0$），且 $\int e^{ts}\,\eta(\mathrm ds)=0$ 对零附近的每个实数 $t$ 成立，则 $\eta=0$。事实上，$F(z)=\int e^{zs}\,\eta(\mathrm ds)$ 在条带 $|\operatorname{Re}z|<a$ 上全纯。在任一条带内点附近选 $b<a$ 使实部的绝对值都小于 $b$，差商由 $|s|e^{b|s|}$ 支配。这个函数对 $|\eta|$ 可积，因为 $|s|e^{-(a-b)|s|}$ 有界，所以可在积分下求复导数。$F$ 在含零的实区间上为零，由[全纯函数恒等定理](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/complex-analysis/05_zeros_and_identity_theorem.md#L69)，$F$ 在整个条带上为零，特别是 $F(it)=0$ 对实数 $t$ 成立。$\eta$ 的正、负部分由 $F(0)=0$ 有相同总质量。若该质量为正，归一化成两个概率，两者的特征函数由 $F(it)=0$ 相同。按[第十章定理 10.2](10_de_moivre_laplace_from_characteristic_functions.md)的唯一性，这两个概率相等，所以 $\eta=0$。质量为零时结论也成立。
 
-**例 39.2（正态位置）。** 设 $n\ge2$，$X_i$ 独立同分布于 $N(\mu,\sigma^2)$，$\sigma^2$ 已知且 $\mu$ 可取任意实数。取 $S=\bar X$，残差向量 $A=(X_i-\bar X)_{i=1}^n$ 的分布不随 $\mu$ 变。由正态样本密度的平方和分解，$S$ 充分。$S$ 的方差为 $v=\sigma^2/n$；从 $\mu=0$ 的密度到 $\mu$ 的密度，乘子是 $e^{\mu S/v-\mu^2/(2v)}$。若 $\mathbb E_\mu g(S)=0$ 对所有 $\mu$ 成立，把 $g(s)$ 乘入零均值的基准测度得符号测度，各指数矩有限且在实轴上都为零。由上述唯一性，$g(S)=0$，故 $S$ 完备。于是样本均值与整份残差向量独立。这也可由正态向量的两份正交投影直接核对。
+**例 39.2（正态位置）。** 设 $n\ge2$，$X_i$ 独立同分布于 $N(\mu,\sigma^2)$，$\sigma^2>0$ 已知且 $\mu$ 可取任意实数。取 $S=\bar X$，残差向量 $A=(X_i-\bar X)_{i=1}^n$ 的分布 $Q$ 不随 $\mu$ 变。按[第十九章定理 19.1](19_exact_normal_confidence_and_prediction.md)的正交换基，$S$ 用第一条坐标轴，$A$ 只用其余独立坐标。故给定 $S=s$ 时，样本的共同条件核是 $K(s,D)=\int\mathbf1_D(s\mathbf1_n+a)\,Q(\mathrm da)$，其中 $\mathbf1_n$ 是全一向量。独立性与 $X=S\mathbf1_n+A$ 给出条件概率检验式，所以 $S$ 充分。
 
-**例 39.3（指数尺度）。** 设 $X_i$ 独立同分布于速率 $\lambda>0$ 的指数律，$S=\sum_iX_i$。联合密度在正坐标上为 $\lambda^n e^{-\lambda S}$，故 $S$ 充分；其分布为形状 $n$、速率 $\lambda$ 的 Gamma 律，可由指数变换相乘得到。以 $\lambda=1$ 的律为基准，密度乘子为 $\lambda^n e^{-(\lambda-1)S}$。当 $\lambda$ 在 1 附近变化，零均值条件使 $g(S)$ 乘基准测度的双边变换在零附近为零；同一唯一性证明 $S$ 完备。
+$S$ 的方差为 $v=\sigma^2/n$，从 $\mu=0$ 的密度到 $\mu$ 的密度，乘子是 $e^{\mu S/v-\mu^2/(2v)}$。若 $\mathbb E_\mu g(S)=0$ 对所有 $\mu$ 成立，把 $g(s)$ 乘入零均值的基准测度得符号测度 $\eta$。$g$ 在所有位置参数下可积，所以 $\int e^{ts}|\eta|(\mathrm ds)<\infty$ 对任意实 $t$ 成立。将 $t=\pm a$ 两式相加可上界 $\int e^{a|s|}|\eta|(\mathrm ds)$。同一密度乘子又给出 $\int e^{ts}\eta(\mathrm ds)=0$。由变换唯一性，$g$ 在基准分布下几乎处处为零。各位置下的分布都对基准分布绝对连续，所以 $S$ 完备。这样也可用定理 39.1 从完备充分性和辅助性得到样本均值与残差向量独立。
+
+**例 39.3（指数尺度）。** 设 $n\ge2$，$X_i$ 独立同分布于速率 $\lambda>0$ 的指数律，$S=\sum_iX_i$。[第四十章式（40.1）](40_exponential_proportions_spacings_and_exact_maximum_test.md)直接从联合密度得出 $S$ 与比例向量 $U=X/S$ 独立，且 $U$ 的分布 $Q$ 与 $\lambda$ 无关。于是 $K(s,D)=\int\mathbf1_D(su)\,Q(\mathrm du)$ 给出样本的共同条件核，故 $S$ 充分。$S$ 的分布为形状 $n$、速率 $\lambda$ 的 Gamma 律。以 $\lambda=1$ 的律为基准，密度乘子为 $\lambda^n e^{-(\lambda-1)S}$。$g(S)$ 在各参数下可积，给出乘基准测度所得符号测度在零附近的绝对指数矩。零均值条件使其变换在同一区间为零。变换唯一性与各速率下分布的绝对连续性随即证明 $S$ 完备。
 
 而 $U_i=X_i/S$ 同时放大所有 $X_i$ 时不变，$\lambda X_i$ 又具有固定的速率 1 指数分布，故整组比例 $U$ 是辅助统计量。Basu 定理说明比例形状与总时长独立；下一章从坐标变换进一步读出比例的联合分布，并给一个尺度无关的检验。
 

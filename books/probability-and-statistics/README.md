@@ -4,6 +4,12 @@
 
 当前版本为扩写中的阶段稿。
 
+## 阅读顺序
+
+- 从第一至六章进入有限概率、联合分布、估计量和连续密度。熟悉 [Lebesgue 积分与 Radon–Nikodym 定理](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/measure-and-integration/README.md)后，可在第四章之后接读[第五十一章](51_conditional_expectation_and_observed_information.md)，从分组平均推广到任意子 $\sigma$-代数，并为[随机过程](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/stochastic-processes/01_stochastic_processes_foundations.md)和[鞅](https://github.com/glenzli/math-library/blob/3d168f1f9c5c91646fef8acdae71728fced63090/books/martingale-theory/01_introduction_to_martingale_theory.md)准备条件期望。
+- 第七至十章讨论均值的稳定与一维正态极限。接着读[第五十二章](52_vector_limits_and_delta_method.md)可由一维投影推得向量极限，并把极限传给统计量。之后读第十一至二十章的估计、置信区间和检验，向量极限在第十五章的多项计数中有具体应用。
+- 第二十一至五十章按问题接读。固定幅度和渐近衰减的偏差见第二十一、二十二、三十一至三十四章，重抽与经验似然见第二十三、二十四、三十五至三十八章，路径上的概率极限见第四十五至四十八章。
+
 ## 正文
 
 1. [有限概率空间与条件概率](01_finite_probability_and_conditioning.md)
@@ -30,9 +36,6 @@
 22. [频数表整体偏了，最常见的偏法是哪一种](22_finite_alphabet_sanov_and_typical_rare_compositions.md)
 23. [原始样本只有一份，怎样重抽出均值的误差](23_empirical_bootstrap_for_the_mean.md)
 24. [用重抽估计最大值，为什么反而要少抽一些](24_endpoint_bootstrap_failure_and_small_resamples.md)
-
-- [近年研究导读](FRONTIER.md)
-- [研究资料与来源](SOURCES.md)
 25. [很多种罕见事件加起来，Poisson 近似有多准](25_poisson_binomial_and_coupling_bounds.md)
 26. [只共享几个邻居的稀有事件，还能不能用 Poisson 数](26_local_dependence_poisson_stein_bounds.md)
 27. [不能对似然求导时，两个模型也能限制估计方差](27_finite_difference_variance_lower_bounds.md)
@@ -59,8 +62,12 @@
 48. [第四十八章　有界的独立增量没有正态尾，怎样仍得到同一重对数常数](48_bounded_iid_iterated_logarithm_and_moderate_tilts.md)
 49. [第四十九章　顺序不重要，不等于样本是条件独立的](49_finite_exchangeability_and_sampling_with_replacement.md)
 50. [第五十章　一小段可交换的零一序列，怎样判断能否无限延长](50_binary_extendibility_and_truncated_hausdorff_moment_tests.md)
+51. [第五十一章　只看到部分记录，怎样计算条件平均](51_conditional_expectation_and_observed_information.md)
+52. [第五十二章　从一条投影到整组抽样误差](52_vector_limits_and_delta_method.md)
 
-[习题解答](SOLUTIONS.md)
+- [习题解答](SOLUTIONS.md)
+- [近年研究导读](FRONTIER.md)
+- [研究资料与来源](SOURCES.md)
 
 ## 继续阅读
 
@@ -71,16 +78,6 @@
 第二十一章用指数倾斜分清固定偏差和中偏差；第二十二章用有限字母型概率求整张频数表的罕见事件及其条件典型组成。
 
 第二十三章用有限方差证明经验重抽下均值的条件极限和标准化；第二十四章算出普通重抽估计端点的零原子，再用较小重抽规模恢复极限与区间。
-
-概率的测度化将与数学分析续册并读。
-
-下一批章节依学科主线安排如下。
-
-1. 常见离散与连续分布
-2. 联合分布、条件期望
-3. 大数定律与中心极限定理
-4. 参数估计、区间估计和假设检验
-5. 续册：测度概率、随机过程、高维统计
 
 第二十五章用最紧的逐项配对证明独立稀有事件的 Poisson 全分布逼近。第二十六章以进出链证明 Stein 离散方程的差分控制，再处理邻域重叠与仅两两独立的反例。
 

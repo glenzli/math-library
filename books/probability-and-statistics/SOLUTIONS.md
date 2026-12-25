@@ -2663,3 +2663,92 @@ $$
 其行列式 $-1/144<0$。因此四项前缀是否可延拓，不能只由它的较短前缀是否可延拓决定。
 
 </div>
+
+## 第五十一章
+
+[返回第五十一章习题](51_conditional_expectation_and_observed_information.md#习题)
+
+<div data-mb-solution="ch51-ex01-answer" data-mb-for="ch51-ex01">
+
+组 $\{a,b\}$ 的概率为 $1/2$，组内的 $X$ 总贡献是 $(1/8)0+(3/8)4=3/2$，所以条件均值为 $3$。组 $\{c\}$ 的均值为 $2$。组 $\{d\}$ 概率为零，任意实数都满足式（51.1）。故所有版本的取值依次是 $(3,3,2,r)$，$r\in\mathbb R$。按命题 51.4，最小均方误差为
+$$
+\tfrac18(0-3)^2+\tfrac38(4-3)^2+\tfrac12(2-2)^2=\tfrac32.
+$$
+
+</div>
+
+<div data-mb-solution="ch51-ex02-answer" data-mb-for="ch51-ex02">
+
+给定 $0<y<1$，条件分布在 $(0,y)$ 上均匀。若 $y\le1/3$，尾概率是零。若 $y>1/3$，尾概率是区间长度的比 $(y-1/3)/y$。用 $Y$ 的密度 $2y$ 重新平均，得到
+$$
+\mathbb P(X\ge1/3)=\int_{1/3}^1\frac{y-1/3}{y}\,2y\,\mathrm dy
+=(1-1/3)^2=\frac49.
+$$
+
+</div>
+
+<div data-mb-solution="ch51-ex03-answer" data-mb-for="ch51-ex03">
+
+$U$ 独立于 $\sigma(Y)$，所以其条件均值为 $\mathbb E U=0$。因 $1+Y$ 是有界已知因子，命题 51.3 给出 $\mathbb E[X\mid\sigma(Y)]=(1+Y)0=0$。又 $U^2=1$，所以 $X^2=(1+Y)^2$ 已经是 $\sigma(Y)$-可测的，其条件期望在 $Y=0,1$ 时分别为 $1,4$。事实上 $\{|X|=2\}=\{Y=1\}$，概率是 $1/2$，二者的交仍有概率 $1/2$，故 $X$ 与 $Y$ 不独立。
+
+</div>
+
+<div data-mb-solution="ch51-ex04-answer" data-mb-for="ch51-ex04">
+
+令 $\mathcal G=\sigma(\mathbf1_{\{Y>1/2\}})$，$M=Y/2$ 为完整上限下的预测。塔式法则给出标签下的条件平均 $V=\mathbb E[M\mid\mathcal G]$。$Y\le1/2$ 的概率为 $1/4$，此时组内的 $M$ 总贡献为 $\int_0^{1/2}(y/2)2y\,\mathrm dy=1/24$，所以 $V=1/6$。另一组概率为 $3/4$，$M$ 总贡献为 $1/3-1/24=7/24$，所以 $V=7/18$。用式（51.3）看增加的误差，它等于 $\mathbb E[(M-V)^2]$。由于 $V$ 也是 $M$ 对粗信息 $\mathcal G$ 的预测，命题 51.4 给出 $\mathbb E[(M-V)^2]=\mathbb E[M^2]-\mathbb E[V^2]$。代入数值得
+$$
+\frac18-\left(\frac14\cdot\frac1{36}+\frac34\cdot\frac{49}{324}\right)
+=\frac1{216}.
+$$
+
+</div>
+
+<div data-mb-solution="ch51-ex05-answer" data-mb-for="ch51-ex05">
+
+对任意 Borel 集 $A$，$K(y,A)=\mathbf1_A(y^2)$ 是 Borel 函数，并且 $K(Y,A)=\mathbf1_{\{X\in A\}}$，故在每个 $\{Y\in B\}$ 上满足式（51.1）。$K'(Y,A)$ 只可能在 $\{Y=0\}$ 上与它不同，这个事件概率为零，所以所有检验式仍成立。联合分布则全部集中在闭集 $\{(x,y):x=y^2\}$。对每个 $y$，它的 $x$ 截面只有一个点，由 Tonelli 定理该图形的平面 Lebesgue 测度为零。因此联合分布没有平面密度，式（51.5）的假设不成立。
+
+</div>
+
+## 第五十二章
+
+[返回第五十二章习题](52_vector_limits_and_delta_method.md#习题)
+
+<div data-mb-solution="ch52-ex01-answer" data-mb-for="ch52-ex01">
+
+令 $v=(1,2,0)^\top$，则 $\mathbb EZ_1=(0,0,3)^\top$，$Z_i-\mathbb EZ_1=vY_i$，而 $Y_i$ 的均值为零、方差为一。由一维中心极限定理及连续映射，$\sqrt n(\bar Z_n-\mathbb EZ_1)\Rightarrow vG$，其中 $G\sim N(0,1)$。协方差 $vv^\top$ 的秩为一。方向 $u=(u_1,u_2,u_3)^\top$ 上的极限方差为 $(u^\top v)^2$，恰在 $u_1+2u_2=0$ 时为零。
+
+</div>
+
+<div data-mb-solution="ch52-ex02-answer" data-mb-for="ch52-ex02">
+
+记 $p_n=\lambda/n$。行的总方差为 $np_n(1-p_n)\to\lambda$，所以式（52.3）成立。取 $\varepsilon=1/2$，当 $n$ 足够大时 $p_n<1/2$，只有 $B_{nj}=1$ 的项满足 $|X_{nj}|>\varepsilon$，故式（52.4）左边为 $np_n(1-p_n)^2\to\lambda>0$。直接求和的特征函数为
+$$
+\varphi_{\sum_j X_{nj}}(t)
+=e^{-it\lambda}\big(1+(\lambda/n)(e^{it}-1)\big)^n
+\longrightarrow \exp\big(\lambda(e^{it}-1-it)\big).
+$$
+幂的极限用第十章引理 10.5。将 Poisson$(\lambda)$ 的概率 $e^{-\lambda}\lambda^k/k!$ 代入特征函数并求级数，知上式是 $P_\lambda-\lambda$ 的特征函数，其中 $P_\lambda\sim\operatorname{Poisson}(\lambda)$。因此由一维 Lévy 连续性定理得到依分布收敛到 $P_\lambda-\lambda$。该分布有原子。
+
+</div>
+
+<div data-mb-solution="ch52-ex03-answer" data-mb-for="ch52-ex03">
+
+将 $s_n^2$ 写成 $n^{-1}\sum_i Z_i^2-\bar Z_n^2$。由第四十六章的一阶矩强大数定律，第一项几乎必然收敛到 $\mathbb E Z_1^2$，因为这里使用的观测是 $Z_i^2$，它的可积性只要求 $Z_1$ 有二阶矩。同理 $\bar Z_n\to\mu$ 几乎必然成立，故 $s_n\xrightarrow{\mathbb P}\sigma>0$。分子 $\sqrt n(\bar Z_n-\mu)$ 收敛到 $N(0,\sigma^2)$。命题 52.5 给出它们的联合极限为 $(G,\sigma)$，其中 $G\sim N(0,\sigma^2)$。按正分母处的连续比值取极限，所得 $G/\sigma$ 服从标准正态。$s_n=0$ 的概率趋于零，题设的取值约定不影响该极限。
+
+</div>
+
+<div data-mb-solution="ch52-ex04-answer" data-mb-for="ch52-ex04">
+
+在 $x,y>0$ 上令 $g(x,y)=\log x-\log y$，在 $(a,b)$ 处的导数是 $J=(1/a,-1/b)$。零计数意味着样本频率落在该开集外，题设的补值符合定理 52.6。由例题 52.7 的向量中心极限定理，中心化常数为 $\log(a/b)$。使用该例的协方差，$J(a,b)^\top=0$，故极限方差为 $J\operatorname{diag}(a,b)J^\top=1/a+1/b$。所求极限是 $N(0,1/a+1/b)$。
+
+</div>
+
+<div data-mb-solution="ch52-ex05-answer" data-mb-for="ch52-ex05">
+
+$g'(1/2)=0$，定理 52.6 给出根号样本量尺度上的极限是零点质量。二次多项式可以直接展开：
+$$
+g(\hat p_n)-1/4=-(\hat p_n-1/2)^2.
+$$
+由一维中心极限定理，$\sqrt n(\hat p_n-1/2)\Rightarrow G/2$，其中 $G\sim N(0,1)$。对连续映射 $u\mapsto-u^2$ 取极限，得 $n(g(\hat p_n)-1/4)\Rightarrow-G^2/4$，即 $-\frac14\chi_1^2$。零导数使线性项消失，误差的第一项因此是频率误差的平方。
+
+</div>

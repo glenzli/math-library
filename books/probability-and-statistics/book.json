@@ -134,16 +134,6 @@
       "title": "第二十四章　用重抽估计最大值，为什么反而要少抽一些"
     },
     {
-      "id": "recent-research",
-      "file": "FRONTIER.md",
-      "title": "近年研究导读"
-    },
-    {
-      "id": "sources",
-      "file": "SOURCES.md",
-      "title": "研究资料与来源"
-    },
-    {
       "id": "poisson-binomial-and-coupling-bounds",
       "file": "25_poisson_binomial_and_coupling_bounds.md",
       "title": "第二十五章　很多种罕见事件加起来，Poisson 近似有多准"
@@ -274,9 +264,29 @@
       "title": "第五十章　一小段可交换的零一序列，怎样判断能否无限延长"
     },
     {
+      "id": "conditional-expectation-and-observed-information",
+      "file": "51_conditional_expectation_and_observed_information.md",
+      "title": "第五十一章　只看到部分记录，怎样计算条件平均"
+    },
+    {
+      "id": "vector-limits-and-delta-method",
+      "file": "52_vector_limits_and_delta_method.md",
+      "title": "第五十二章　从一条投影到整组抽样误差"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
+    },
+    {
+      "id": "recent-research",
+      "file": "FRONTIER.md",
+      "title": "近年研究导读"
+    },
+    {
+      "id": "sources",
+      "file": "SOURCES.md",
+      "title": "研究资料与来源"
     }
   ]
 }
