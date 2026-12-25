@@ -77,9 +77,11 @@ m\log p_X(n)\le
 \sum_{i=0}^{n-1} H_m\bigl((\sigma^i)_*\nu_n\bigr)+2m^2\log q
 \le nH_m(\mu_n)+2m^2\log q.
 $$
-除以 $n$ 后沿弱子列取极限：$m$ 固定，$H_m$ 连续，误差消失，所以 $H_m(\mu)\ge m\,h_{\rm top}(\sigma|_X)$。这对每个 $m\ge1$ 成立。取下确界即得 $h_\mu\ge h_{\rm top}$，证明所求。更一般的紧致系统变分原理见 [Goodman 的论文](https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms/3.2.176)；这里利用有限字母直接控制窗口。
+除以 $n$ 后沿弱子列取极限。因为 $m$ 固定、$H_m$ 连续而误差消失，所以 $H_m(\mu)\ge m\,h_{\rm top}(\sigma|_X)$。这对每个 $m\ge1$ 成立。取下确界即得 $h_\mu\ge h_{\rm top}$，证明所求。
 
 命题 9.1 还给出一个顺带的性质：若不变概率 $\eta_j$ 弱收敛到 $\eta$，则对任意固定 $m$，$\limsup_j h_{\eta_j}\le H_m(\eta)/m$；取 $m$ 的下确界，便有 $\limsup_j h_{\eta_j}\le h_\eta$。这是熵率的**上半连续性**，不是熵率连续。有限窗口的概率连续，取无穷多窗口速度的下确界后，不能反推熵率也连续。
+
+对非空紧度量空间上的连续自映射，一般变分原理取不变概率的测度熵上确界，其中测度熵由所有有限 Borel 划分的熵率取上确界定义。上面的分块估计仍能使用。一般证明先由分离轨道段构造弱极限，再选边界在该极限下质量为零的小直径划分，让每块的有限时间概率可沿子列传递。两个方向的证明见[《点集拓扑》第272章](https://github.com/glenzli/math-library/blob/main/books/point-set-topology/272_measure_entropy_upper_bound_by_topological_entropy.md)和[第273章](https://github.com/glenzli/math-library/blob/main/books/point-set-topology/273_variational_principle_for_topological_entropy.md)。原始文献可参见 [Goodman 的论文](https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms/3.2.176)。
 
 ## 习题
 

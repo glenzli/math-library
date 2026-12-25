@@ -534,6 +534,14 @@ $$
 
 </div>
 
+<div data-mb-solution="ch08-ex06-answer" data-mb-for="ch08-ex06">
+
+**练习 8.6 题解。** 每张圆周都会被 $T$ 送到下一张，所以不变概率给各张相同的质量，均为 $1/q$。$T^q$ 将每张带回自身，在其上是绕 $q\alpha$ 的旋转。因 $q\alpha$ 无理，命题 8.5 表明每张上的归一化限制只能是长度测度。因此候选只有 $\frac1q\sum_{i=0}^{q-1}\lambda\otimes\delta_i$，逐张检验可见它确实不变，投影为 $\lambda$。从任一起点出发，轨道按余数类进入每张圆周；进入之后每隔 $q$ 步回到该张，并由无理旋转在这张稠密。故全轨道稠密，系统严格遍历。
+
+若标签固定，每张上的旋转本身已使非零的归一化限制为 $\lambda$，而不变性允许任意一组张间质量 $p_i\ge0$、$\sum_i p_i=1$。此时所有提升正是 $\sum_i p_i\lambda\otimes\delta_i$。不同的质量向量给出不同的不变概率。
+
+</div>
+
 ## 第九章
 
 <div data-mb-solution="ch09-ex01-answer" data-mb-for="ch09-ex01">
