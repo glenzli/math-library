@@ -32,7 +32,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -75,7 +75,7 @@ done
 
 [DualNumberExt.lean](DualNumberExt.lean) 以 Mathlib 的对偶数表示 $R=k[\epsilon]/(\epsilon^2)$，把 $k$ 视为通过常数项作用的余系数模。逐次乘 $\epsilon$ 的核与像都是 $\epsilon R$，配上零次的常数项增广给出真正的周期投射分解。
 
-应用 $\operatorname{Hom}_R(-,R)$ 时，在每项自由生成元 $1$ 上取值，把预合成微分化为乘 $\epsilon$。每个正次循环因而是余边界。零次的取值为 $\epsilon$ 的倍数，取其系数给出到 $k$ 的线性同构。复核覆盖题面与配对题解。正文中对偶数自扩张的一次类及其幂尚待对应。
+应用 $\operatorname{Hom}_R(-,R)$ 时，在每项自由生成元 $1$ 上取值，把预合成微分化为乘 $\epsilon$。每个正次循环因而是余边界。零次的取值为 $\epsilon$ 的倍数，取其系数给出到 $k$ 的线性同构。复核覆盖题面与配对题解。正文中对偶数自扩张及其幂见末节。
 
 第六批验收时共登记 20 个来源对象，其中 3 个完整复用 Mathlib，9 个包含新增证明并完整匹配，7 个部分匹配，1 个待实现。八份登记题解中，六份结论已匹配，两份部分匹配。
 
@@ -83,4 +83,12 @@ done
 
 [CyclicExtConnecting.lean](CyclicExtConnecting.lean) 以 $1$ 的取值为投射分解上 Hom 的坐标，得到乘 $m$ 的两项上链。系数短正合列逐次给出上链短正合列。表示恒等的零次循环是整数约化，提升取整数恒等。其微分为乘 $m$，沿首箭头的前像还是整数恒等。Mathlib 的上链连接公式把这个前像送到次数一的同调，在模 $m$ 约化坐标中是 $[1]_m$。结论使用第二批的投射分解 Ext 余核坐标。
 
-教材上链坐标与 Mathlib 映射锥扩张类之间的符号比较仍待核对。本册累计 20 个来源对象，其中 3 个完整复用 Mathlib，10 个包含新增证明并完整匹配，6 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+教材上链坐标与 Mathlib 映射锥扩张类之间的符号比较仍待核对。第七批验收时共登记 20 个来源对象，其中 3 个完整复用 Mathlib，10 个包含新增证明并完整匹配，6 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+
+## 第 6.4 节的对偶数自扩张与 Yoneda 幂
+
+[DualNumberYoneda.lean](DualNumberYoneda.lean) 取 $R=k[\epsilon]/(\epsilon^2)$ 的实际短正合列 $0\to k\to R\to k\to0$。左箭头送 $1$ 到 $\epsilon$，右箭头是常数项。每次拼接在接缝处复合这两个箭头，得到原周期分解的乘 $\epsilon$。最高关系模取纯 $\epsilon$ 的系数，送 $\epsilon$ 到 1。应用 $\operatorname{Hom}_R(-,k)$ 后所有微分为零。
+
+设 $e$ 是这条短正合列的 Ext 类。若 $e=0$，余系数的恒等必须沿常数项箭头提升。从余系数到正则模的任何同态在 1 上的值都在 $\epsilon R$，其常数项为零，与恒等的取值矛盾。正次右复合 $e$ 后若得到零，协变 Ext 正合要求原类来自 $\operatorname{Ext}^n_R(k,R)$，该群已在练习 6.3 中核对为零。因此从同一个 $e$ 逐次复合得到的所有 $e^n$ 均非零。
+
+固定来源仅登记第 130 行的具体周期例。本册累计 21 个来源对象，其中 3 个完整复用 Mathlib，11 个包含新增证明并完整匹配，6 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
