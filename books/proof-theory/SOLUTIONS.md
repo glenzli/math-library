@@ -2301,3 +2301,52 @@ $$
 例如，取 $\Gamma'=\{\forall xP(x)\}$。$\Gamma',P(f(a))\Rightarrow\top$ 是右初始式，从它用 $\forall L$ 得 $\Gamma'\Rightarrow\top$。树中 $P(f(a))$ 在末相继式里没有字面出现，它是子公式 $P(x)$ 的代换实例。
 
 </div>
+
+## 第五十七章
+
+[返回第五十七章习题](57_classical_single_sided_first_order_cut_elimination.md#习题)
+
+<div data-mb-solution="ch57-ex01-answer" data-mb-for="ch57-ex01">
+
+**练习 57.1 题解。** 对偶为 $\bar F=\exists x(\neg P(x)\land\neg Q(x))$。从根向上读，先在 $F$ 上使用全称规则，以未在 $\{F,\bar F\}$ 出现的 $a$ 加入 $P(a)\lor Q(a)$。接着在 $\bar F$ 上用同一个 $a$ 作存在见证，加入 $\neg P(a)\land\neg Q(a)$。拆析取给两个正文字，拆合取给两条分支。一支加入 $\neg P(a)$，与 $P(a)$ 闭合；另一支加入 $\neg Q(a)$，与 $Q(a)$ 闭合。在全称步检查鲜性，在存在步使用已有参数没有鲜性要求。
+
+</div>
+
+<div data-mb-solution="ch57-ex02-answer" data-mb-for="ch57-ex02">
+
+**练习 57.2 题解。** $\Gamma,F$ 的末步读 $p\land q$，给出 $\Gamma,F,p$ 与 $\Gamma,F,q$ 两支。第一支因 $\bar p,p$ 闭合。第二支可拆 $\bar q\lor p$，加入 $\bar q,p$ 后闭合。另一棵树的末步读 $\bar F=\bar p\lor\bar q$，其前提为 $\Gamma,\bar F,\bar p,\bar q$。拆 $q\lor p$，加入 $q,p$ 即可闭合该支。
+
+清除两边保留的公式后得到 $\Gamma,p$、$\Gamma,q$ 和 $\Gamma,\bar p,\bar q$。先以 $\Gamma,\bar q$ 为背景切 $p$，相继式为
+$$
+\frac{\Gamma,\bar q,p\qquad\Gamma,\bar q,\bar p}{\Gamma,\bar q}.
+$$
+因为 $\bar p$ 已在背景中，第二棵树本身就是这一步的结论。这一步遇到的 $\bar p$ 正是用于闭合提供 $p$ 那支的文字。再以 $\Gamma,q$ 与 $\Gamma,\bar q$ 切 $q$。得到的端相继式 $\Gamma$ 也可直接拆 $q\lor p$，用其中的 $p$ 与原有 $\bar p$ 闭合。
+
+</div>
+
+<div data-mb-solution="ch57-ex03-answer" data-mb-for="ch57-ex03">
+
+**练习 57.3 题解。** 记 $G=\exists x(\neg P(x)\lor\neg Q(x))$、$K=P(t)\land Q(t)$。在 $D$ 中，$\Gamma,F,P(a)$ 可从 $G$ 以 $a$ 作见证，拆实例后得到 $\neg P(a)$ 并闭合。接全称规则得到 $\Gamma,F$。在 $E$ 中，从 $\Gamma,\bar F$ 以项 $t$ 展开 $\bar F$，加入 $\neg P(t)$。拆 $K$ 后，$P(t)$ 支立即闭合。$Q(t)$ 支在 $G$ 上取 $t$，再拆实例获得 $\neg Q(t)$，同样闭合。
+
+把保留式清去，分别得到 $\Gamma,P(a)$ 与 $\Gamma,\neg P(t)$。对前者作 $a\mapsto t$，可在一对文字 $P(t),\neg P(t)$ 上作级数为零的切。直接证明 $\Gamma$ 时可以先用项 $t$ 展开 $G$，拆析取使同一支含 $\neg P(t),\neg Q(t)$，再拆 $K$，两个分支分别被 $P(t)$ 和 $Q(t)$ 闭合。
+
+</div>
+
+<div data-mb-solution="ch57-ex04-answer" data-mb-for="ch57-ex04">
+
+**练习 57.4 题解。** 两次存在展开得到
+$$
+\neg P(c)\lor P(f(c)),\qquad
+\neg P(f(c))\lor P(f(f(c))).
+$$
+它们进入同一个相继式，因为首次展开保留了存在句。依次拆开两项析取后，相继式同时含 $P(f(c))$ 与 $\neg P(f(c))$，所以是初始式。反向接回两个析取步和两个存在步便得到无切证明。
+
+第一条可被 $P(c)$ 真而 $P(f(c))$ 假的命题赋值证伪。第二条可被 $P(f(c))$ 真而 $P(f(f(c)))$ 假的赋值证伪。两条析取的析取则含一对相反文字，故是命题重言式。
+
+</div>
+
+<div data-mb-solution="ch57-ex05-answer" data-mb-for="ch57-ex05">
+
+**练习 57.5 题解。** 违规步骤把 $\Gamma=\{\neg P(a),\forall x P(x)\}$ 当作全称规则的结论，再用 $a$ 作本征参数。声称的前提 $\Gamma,P(a)$ 的确是初始式，但结论在 $\neg P(a)$ 中已经出现该参数。取两元素域 $\{0,1\}$，令 $a$ 指 $0$，且 $P$ 的解释为 $\{0\}$。由于 $P(0)$ 真，$\neg P(a)$ 假；由于 $P(1)$ 假，$\forall x P(x)$ 也假。因此结论无效。
+
+</div>

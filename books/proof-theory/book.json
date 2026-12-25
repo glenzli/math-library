@@ -294,6 +294,11 @@
       "title": "第五十六章　一阶单后件相继式怎样逐步消去切"
     },
     {
+      "id": "classical-single-sided-first-order-cut-elimination",
+      "file": "57_classical_single_sided_first_order_cut_elimination.md",
+      "title": "第五十七章　经典一阶消切怎样留下有限见证"
+    },
+    {
       "id": "solutions",
       "file": "SOLUTIONS.md",
       "title": "习题解答"
