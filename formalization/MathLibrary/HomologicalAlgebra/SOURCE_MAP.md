@@ -34,7 +34,7 @@ homological_output=$(mktemp -d)
 homological_dependencies=$(lake env printenv LEAN_PATH)
 homological_module_dir="$homological_output/MathLibrary/HomologicalAlgebra"
 mkdir -p "$homological_module_dir"
-for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison CyclicTorConnecting IntegerSmithTor; do
+for homological_module in FlatModules IntegerResolutions CyclicModules CyclicPushout CyclicTotalComplex CyclicInjectiveResolution DualNumberExt CyclicExtConnecting DualNumberYoneda PolynomialCyclicTor AugmentedComparison CyclicTorConnecting IntegerSmithTor IntegerSmithExt; do
   LEAN_PATH="$homological_output:$homological_dependencies" lean --root="$PWD" \
     -o "$homological_module_dir/$homological_module.olean" \
     "MathLibrary/HomologicalAlgebra/$homological_module.lean" || exit
@@ -125,4 +125,12 @@ done
 
 模六的两个旧关系循环是 $(3,0)$ 和 $(-2,1)$，分别有阶二与阶六并生成一次核。沿系数短正合列提升到整数对，$A$ 分别作用为 $6(1,2)$ 与 $6(0,-1)$。链连接把相应左端前像送入零次同调，再经分解增广和张量右单位得到呈示余核中的 $[(1,2)]$ 与 $[(0,-1)]$。施加 $U$ 后分别得到 $(1,0)$ 与 $(0,1)$。
 
-固定范围为第 100–115 行。此后的 Ext、推出扩张及凝聚转接仍待对应。累计 24 个来源对象，其中 3 个完整复用 Mathlib，15 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+固定范围为第 100–115 行。第 117–124 行的 Hom 与 Ext 计算见下节。第十二批验收时共登记 24 个来源对象，其中 3 个完整复用 Mathlib，15 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
+
+## 第 7.5 节的行泛函与一次 Ext
+
+[IntegerSmithExt.lean](IntegerSmithExt.lean) 沿用同一整数呈示和两项投射分解。对系数模 $N$，一个行泛函由两个标准生成元的值决定。次数零的坐标是 $\mu U^{-1}$，次数一的坐标是 $\lambda V$。因此旧坐标的上链微分 $\mu\mapsto\mu A$ 在新坐标中逐分量乘 $2$ 和 $6$。
+
+通过呈示的余核泛性质，核中的新坐标与实际 $\operatorname{Hom}(M,N)$ 相互对应。对实际 $\operatorname{Ext}^1(M,N)$，分解上的每个关系泛函给出一个类，零类恰来自生成元上的泛函。于是 Ext 对应两个分量余核。给旧关系行 $(1,0)$ 乘 $V$ 得到 $(1,-2)$，模六系数下对应 $([1]_{N/2N},[-2]_{N/6N})$。第一分量非零；加入旧坐标的余边界后整个 Ext 类保持不变。
+
+固定范围为第 117–124 行。第 126 行的推出扩张与后续凝聚转接仍待对应。累计 25 个来源对象，其中 3 个完整复用 Mathlib，16 个包含新增证明并完整匹配，5 个部分匹配，1 个待实现。八份登记题解中，七份结论已匹配，一份部分匹配。
