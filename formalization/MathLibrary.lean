@@ -22,6 +22,7 @@ import MathLibrary.Analysis.DirectionalDerivativesExample
 import MathLibrary.Analysis.DirectionalFiniteNet
 import MathLibrary.Analysis.DirichletLogIntegral
 import MathLibrary.Analysis.ExponentialIntegralMoments
+import MathLibrary.Analysis.FiniteWhitneyGradientJets
 import MathLibrary.Analysis.FrullaniIntegral
 import MathLibrary.Analysis.FunctionSequenceExamples
 import MathLibrary.Analysis.FunctionSequences
@@ -84,11 +85,16 @@ import MathLibrary.Analysis.TrigonometricAbelBoundary
 import MathLibrary.Analysis.TrigonometricAbelExamples
 import MathLibrary.Analysis.UniformConvergenceExamples
 import MathLibrary.Analysis.UniformImproperIntegrals
+import MathLibrary.Analysis.WhitneyAbsStripExample
 import MathLibrary.Analysis.WhitneyCantorStaircase
 import MathLibrary.Analysis.WhitneyCompatibility
+import MathLibrary.Analysis.WhitneyCubeCutoff
+import MathLibrary.Analysis.WhitneyCubePartitionBounds
+import MathLibrary.Analysis.WhitneyDyadicCover
 import MathLibrary.Analysis.WhitneyExtension
 import MathLibrary.Analysis.WhitneyFiniteCompatibility
 import MathLibrary.Analysis.WhitneyGapGeometry
+import MathLibrary.Analysis.WhitneyGradientCompatibility
 import MathLibrary.Analysis.WhitneyHermiteEndpointStability
 import MathLibrary.Analysis.WhitneyHermiteGap
 import MathLibrary.Analysis.WhitneyReciprocalExamples
@@ -113,6 +119,7 @@ import MathLibrary.Geometry.RoundedCubeMixedVolume
 import MathLibrary.Geometry.SegmentMixedVolume
 import MathLibrary.Geometry.SimplexSegmentCut
 import MathLibrary.Geometry.SquarePyramidCurvature
+import MathLibrary.Geometry.TetrahedronThreeFaceDisk
 import MathLibrary.Geometry.WallSpectrum
 import MathLibrary.HomologicalAlgebra.AugmentedComparison
 import MathLibrary.HomologicalAlgebra.CyclicExtConnecting
@@ -138,6 +145,8 @@ import MathLibrary.InformationTheory.BernoulliTailBoundaries
 import MathLibrary.InformationTheory.BernoulliTailExamples
 import MathLibrary.InformationTheory.BernoulliTilt
 import MathLibrary.InformationTheory.BinarySymmetricInformation
+import MathLibrary.InformationTheory.ChannelCoarseningExamples
+import MathLibrary.InformationTheory.ChannelRecovery
 import MathLibrary.InformationTheory.ChannelRelativeEntropy
 import MathLibrary.InformationTheory.CoinCountEntropy
 import MathLibrary.InformationTheory.ConditionalKLAverage
@@ -149,6 +158,7 @@ import MathLibrary.InformationTheory.DeterministicEntropy
 import MathLibrary.InformationTheory.ErasureAndFlipExamples
 import MathLibrary.InformationTheory.ErasureExamples
 import MathLibrary.InformationTheory.ErasureOutputEntropy
+import MathLibrary.InformationTheory.ErasureRelativeEntropy
 import MathLibrary.InformationTheory.FiniteBernoulliSample
 import MathLibrary.InformationTheory.FiniteChannel
 import MathLibrary.InformationTheory.FiniteChannelCapacity
@@ -191,6 +201,7 @@ import MathLibrary.LinearAlgebra.LinearMaps
 import MathLibrary.LinearAlgebra.LinearSystems
 import MathLibrary.LinearAlgebra.LowRankApproximation
 import MathLibrary.LinearAlgebra.LowRankApproximationExamples
+import MathLibrary.LinearAlgebra.LowRankUpdates
 import MathLibrary.LinearAlgebra.Majorization
 import MathLibrary.LinearAlgebra.MatrixFunctionDerivatives
 import MathLibrary.LinearAlgebra.MatrixGeometricMean
@@ -199,6 +210,7 @@ import MathLibrary.LinearAlgebra.MaximumDeterminantCompletion
 import MathLibrary.LinearAlgebra.NilpotentJordanChains
 import MathLibrary.LinearAlgebra.NumericalRange
 import MathLibrary.LinearAlgebra.Orthogonality
+import MathLibrary.LinearAlgebra.PeriodicNonnegativeMatrices
 import MathLibrary.LinearAlgebra.PerronFrobenius
 import MathLibrary.LinearAlgebra.PerronFrobeniusExamples
 import MathLibrary.LinearAlgebra.PolarDecomposition
@@ -206,6 +218,7 @@ import MathLibrary.LinearAlgebra.PositiveMatrixOrder
 import MathLibrary.LinearAlgebra.PrincipalAngles
 import MathLibrary.LinearAlgebra.QuadraticForms
 import MathLibrary.LinearAlgebra.RationalCanonicalForm
+import MathLibrary.LinearAlgebra.ResolventPseudospectra
 import MathLibrary.LinearAlgebra.SchurExamples
 import MathLibrary.LinearAlgebra.SchurForms
 import MathLibrary.LinearAlgebra.SchurHorn
@@ -217,6 +230,8 @@ import MathLibrary.LinearAlgebra.SingularValues
 import MathLibrary.LinearAlgebra.SpectralExamples
 import MathLibrary.LinearAlgebra.SpectralTheorem
 import MathLibrary.LinearAlgebra.TensorProducts
+import MathLibrary.LinearAlgebra.VariationalEigenvalueExamples
+import MathLibrary.LinearAlgebra.VariationalEigenvalues
 import MathLibrary.LinearAlgebra.VectorSpaces
 import MathLibrary.Probability.BernoulliTailBounds
 import MathLibrary.Probability.ConditionalExpectation.CoarseTriangle
@@ -264,6 +279,10 @@ import MathLibrary.Probability.JointDistributions.Exercises.ThreeColumnTable
 import MathLibrary.Probability.JointDistributions.GeometricGroupMoments
 import MathLibrary.Probability.JointDistributions.JointTables
 import MathLibrary.Probability.JointDistributions.SixCards
+import MathLibrary.Probability.NormalLimits.CdfWeakEquivalence
+import MathLibrary.Probability.NormalLimits.ImaginaryExponentialBound
+import MathLibrary.Probability.NormalLimits.LevyLimit
+import MathLibrary.Probability.NormalLimits.UniformEscape
 import MathLibrary.Probability.OrderedUrnDraws
 import MathLibrary.Probability.ReadoutMomentExamples
 import MathLibrary.Probability.ScratchBayes
@@ -302,6 +321,7 @@ import MathLibrary.StochasticProcesses.SampleReversal
 import MathLibrary.StochasticProcesses.SecondMoment
 import MathLibrary.StochasticProcesses.StationaryReversal
 import MathLibrary.StochasticProcesses.TotalVariation
+import MathLibrary.StochasticProcesses.TriangleReversal
 import MathLibrary.StochasticProcesses.TwoStateExercise
 import MathLibrary.StochasticProcesses.TwoStateMixingExamples
 import MathLibrary.StochasticProcesses.UniformMixing
@@ -312,6 +332,7 @@ import MathLibrary.Topology.BurauExamples
 import MathLibrary.Topology.BurauRepresentation
 import MathLibrary.Topology.CommutatorPresentation
 import MathLibrary.Topology.FoxDerivative
+import MathLibrary.Topology.MetabolicSeifertLagrangian
 import MathLibrary.Topology.MetabolicSeifertNorm
 import MathLibrary.Topology.SeifertBasisChange
 import MathLibrary.Topology.SeifertEnlargement
