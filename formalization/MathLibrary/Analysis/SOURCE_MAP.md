@@ -26,10 +26,11 @@
 | 20 Riemann–Stieltjes 和与分部积分 | 0 | 11 | 0 | 0 |
 | 21 Helly 选择与 Stieltjes 积分收敛 | 0 | 8 | 0 | 0 |
 | 22 Borel 光滑导数实现与平坦截断 | 1 | 8 | 0 | 0 |
-| 23 一维闭集 Whitney 延拓 | 0 | 9 | 0 | 0 |
-| 合计 | 70 | 221 | 0 | 0 |
+| 23 一维闭集 Whitney 延拓 | 0 | 10 | 0 | 0 |
+| 24 Rademacher 可微性与方向一致性 | 2 | 7 | 0 | 0 |
+| 合计 | 72 | 229 | 0 | 0 |
 
-前 12 章已有索引中的 180 项和第 13 章的 15 个编号对象与习题均完整匹配。第 14 至 21 章的索引覆盖多重积分、换元、反常积分、幂级数、Abel 端点以及 Stieltjes 积分和 Helly 选择。累计 291 项中有 291 项完整匹配。114 份配对题解中有 114 份结论通过核验。验收粒度为索引中的数学对象和配对题解，整章级验收数为 0。
+前 12 章已有索引中的 180 项和第 13 章的 15 个编号对象与习题均完整匹配。第 14 至 21 章的索引覆盖多重积分、换元、反常积分、幂级数、Abel 端点以及 Stieltjes 积分和 Helly 选择。累计 301 项中有 301 项完整匹配。119 份配对题解中有 119 份结论通过核验。验收粒度为索引中的数学对象和配对题解，整章级验收数为 0。
 
 ## 后续章节的核验范围
 
@@ -40,7 +41,8 @@
 - 第 20 章已核验严格递增闭端点划分给出的总变差、规范 Jordan 分解、Stieltjes 标记和、存在性、两类公式、线性、正性、跳跃和点值改动，以及五道习题。光滑和带跳跃的多项式习题均实算两条积分路径。
 - 第 21 章已核验 Helly 逐点选择及选取子列的变差下极限、Helly–Bray 积分收敛、移动跳跃例，以及练习 21.1、21.2、21.4、21.5。还核验了任意有限非负权重的同子列紧性，两端点的原子权重都计入。
 - 第 22 章已核验平坦基函数、显式截断、一维 Borel 定理及带参数版本。联合光滑、各参数的真实逐阶导数、公共横向支撑和紧参数集上的混合导数一致可和均有对应。已核验练习 22.1、22.2、22.3、22.4、22.5 与配对解答。
-- 第 23 章已核验 Whitney 余项的统一条件、可数开空隙分解、Hermite 两端数据与实际导数界，以及完整的非空紧集一维 C¹ 延拓。在闭集积点用小空隙余项和长空隙端点估计求出真实导数。已核验练习 23.1、23.2、23.3、23.4、23.5 与配对解答。
+- 第 23 章已核验 Whitney 余项的统一条件、可数开空隙分解、Hermite 两端数据与实际导数界，以及完整的非空紧集一维 C¹ 延拓。在闭集积点用小空隙余项和长空隙端点估计求出真实导数。构造对固定紧集上的数据线性，并满足教材给出的函数值与导数一致范数界。已核验练习 23.1、23.2、23.3、23.4、23.5 与配对解答。
+- 第 24 章已核验真实线导数的可测性、存在性、线性相容与弱积分恒等式，以及有限维开集上局部 Lipschitz 映射的 Rademacher 定理。相应标量弱导数以实际 Fréchet 导数表示。全方向可导却不全微分的连续函数反例与有限方向网升级也有精确核验。已核验练习 24.1、24.2、24.3、24.4、24.5 与配对解答。
 
 ## 来源身份
 
@@ -55,11 +57,11 @@ Math Workspace `prepare`、`lean verify` 与 `lean coverage` 在固定来源的�
 
 ## 复验
 
-累计 88 个分析模块通过 Lake 构建，本轮新增的 114 个公开声明和 76 个私有具名声明通过严格签名与公理检查。合并索引重放覆盖 291 条源记录与 1288 个去重声明。公理依赖限于 `propext`、`Classical.choice` 和 `Quot.sound`。固定基线的严谨性与教材叙事脚本均通过严格检查。
+累计 94 个分析模块通过 Lake 构建，本轮新增的 63 个公开声明和 20 个私有具名声明通过严格签名与公理检查。合并索引重放覆盖 301 条源记录与 1405 个去重声明。公理依赖限于 `propext`、`Classical.choice` 和 `Quot.sound`。固定基线的严谨性与教材叙事脚本均通过严格检查。
 
 在 `formalization` 内可运行模块目标和对应索引验证。
 
 ```sh
-lake build MathLibrary.Analysis.BorelCutoffScaling MathLibrary.Analysis.BorelJetParity MathLibrary.Analysis.WhitneyGapGeometry MathLibrary.Analysis.SmoothFlatNonanalyticExample MathLibrary.Analysis.SmoothJetNoContinuousSection MathLibrary.Analysis.WhitneyHermiteGap MathLibrary.Analysis.ParametricBorelSmoothJets MathLibrary.Analysis.WhitneyCompatibility MathLibrary.Analysis.WhitneyReciprocalExamples MathLibrary.Analysis.WhitneyHermiteEndpointStability MathLibrary.Analysis.WhitneyExtension MathLibrary.Analysis.ParametricBorelJetExample MathLibrary.Analysis.WhitneyFiniteCompatibility MathLibrary.Analysis.WhitneyCantorStaircase
+lake build MathLibrary.Analysis.WhitneyExtension MathLibrary.Analysis.RademacherLocal MathLibrary.Analysis.DirectionalDerivativesExample MathLibrary.Analysis.MaxCoordinateDifferentiability MathLibrary.Analysis.DirectionalFiniteNet MathLibrary.Analysis.L1IndicatorNoDerivative MathLibrary.Analysis.DiagonalWeakDerivative
 python3 verify_sources.py --index MathLibrary/Analysis/SOURCE_INDEX.jsonl
 ```

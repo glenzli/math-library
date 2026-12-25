@@ -370,4 +370,147 @@ theorem exists_c1_extension_of_whitney_compatibility (hE : IsCompact E) (hNonemp
   obtain ⟨hF, hVal, hDeriv, _⟩ := compactWhitneyJet_spec hE ha hb f g hf hg hω
   exact ⟨_, hF, hVal, hDeriv⟩
 
+open scoped ENNReal
+
+/-- The extension rule is additive in the value and slope data. -/
+theorem compactWhitneyJet_add (f₁ f₂ g₁ g₂ : ℝ → ℝ) (x : ℝ) :
+    compactWhitneyJet hE ha hb (f₁ + f₂) (g₁ + g₂) x =
+      compactWhitneyJet hE ha hb f₁ g₁ x + compactWhitneyJet hE ha hb f₂ g₂ x := by
+  classical
+  unfold compactWhitneyJet
+  split_ifs
+  all_goals
+    apply Prod.ext
+    · first | rfl | (simp only [localHermiteJet, hermiteGap, hermiteGapA, hermiteGapB, Prod.fst_add,
+        Pi.add_apply]; ring)
+    · first | rfl | (simp only [localHermiteJet, hermiteGapDerivative, hermiteGapA, hermiteGapB, Prod.snd_add,
+        Pi.add_apply]; ring)
+
+/-- Scaling the value and slope data scales the whole extension. -/
+theorem compactWhitneyJet_smul (c : ℝ) (f g : ℝ → ℝ) (x : ℝ) :
+    compactWhitneyJet hE ha hb (c • f) (c • g) x = c • compactWhitneyJet hE ha hb f g x := by
+  classical
+  unfold compactWhitneyJet
+  split_ifs
+  all_goals
+    apply Prod.ext
+    · first | rfl | (simp only [localHermiteJet, hermiteGap, hermiteGapA, hermiteGapB, Prod.smul_fst,
+        Pi.smul_apply, smul_eq_mul]; ring)
+    · first | rfl | (simp only [localHermiteJet, hermiteGapDerivative, hermiteGapA, hermiteGapB, Prod.smul_snd,
+        Pi.smul_apply, smul_eq_mul]; ring)
+
+private theorem uniform_whitney_modulus_bound {F₀ G₀ : ℝ}
+    (hF₀ : 0 ≤ F₀) (hF : ∀ x ∈ E, |f x| ≤ F₀) (hG : ∀ x ∈ E, |g x| ≤ G₀)
+    (hω : Tendsto (whitneyRemainderModulus E f g) (𝓝[>] 0) (𝓝 0)) :
+    ∃ B : ℝ, ∀ δ : ℝ, whitneyRemainderModulus E f g δ ≤ ENNReal.ofReal B := by
+  obtain ⟨d, hd, hSmall⟩ := tendsto_whitneyRemainderModulus_iff.mp hω 1 zero_lt_one
+  let B := max 1 (2 * F₀ / d + G₀)
+  have hB : 0 ≤ B := zero_le_one.trans (le_max_left _ _)
+  refine ⟨B, fun δ => (whitney_modulus_le_ofReal_iff hB).mpr ?_⟩
+  intro x hx y hy hDist _
+  by_cases hxy : |y - x| ≤ d
+  · exact (hSmall x hx y hy hDist hxy).trans (le_max_left _ _)
+  · have hNear : d ≤ |y - x| := le_of_not_ge hxy
+    have hNum : |f y - f x - g x * (y - x)| ≤ 2 * F₀ + G₀ * |y - x| := by
+      calc
+        _ ≤ |f y - f x| + |-(g x * (y - x))| := abs_add_le _ _
+        _ ≤ |f y| + |f x| + |g x| * |y - x| := by
+          rw [abs_neg, abs_mul]
+          have hSub : |f y - f x| ≤ |f y| + |f x| := by
+            simpa only [sub_eq_add_neg, abs_neg] using abs_add_le (f y) (-f x)
+          exact add_le_add hSub le_rfl
+        _ ≤ _ := by linarith [hF x hx, hF y hy,
+          mul_le_mul_of_nonneg_right (hG x hx) (abs_nonneg (y - x))]
+    change |f y - f x - g x * (y - x)| / |y - x| ≤ B
+    calc
+      _ ≤ (2 * F₀ + G₀ * |y - x|) / |y - x| := div_le_div_of_nonneg_right hNum hDist.le
+      _ = 2 * F₀ / |y - x| + G₀ := by rw [add_div, mul_div_cancel_right₀ _ hDist.ne']
+      _ ≤ 2 * F₀ / d + G₀ :=
+        add_le_add (div_le_div_of_nonneg_left (show 0 ≤ 2 * F₀ by positivity) hd hNear) le_rfl
+      _ ≤ B := le_max_right _ _
+
+/-- The derivative and value bounds for the same Whitney extension, using
+actual data suprema and the actual supremum over positive scales. -/
+theorem compactWhitneyJet_bounds (hf : ContinuousOn f E) (hg : ContinuousOn g E)
+    (hω : Tendsto (whitneyRemainderModulus E f g) (𝓝[>] 0) (𝓝 0)) :
+    let H := fun t => (compactWhitneyJet hE ha hb f g t).1
+    let F₀ := sSup ((fun t => |f t|) '' E)
+    let G₀ := sSup ((fun t => |g t|) '' E)
+    let W₀ := ⨆ d : Ioi (0 : ℝ), whitneyRemainderModulus E f g d
+    W₀ ≠ ∞ ∧
+      sSup ((fun t => |deriv H t|) '' Icc a b) ≤ 3 * G₀ + (3 / 2) * W₀.toReal ∧
+      sSup ((fun t => |H t|) '' Icc a b) ≤ F₀ + (b - a) * (3 * G₀ + (3 / 2) * W₀.toReal) := by
+  intro H F₀ G₀ W₀
+  have hab : a ≤ b := ha.2 hb.1
+  have hA : a ∈ Icc a b := ⟨le_rfl, hab⟩
+  have hFSet := (hE.image_of_continuousOn (continuous_abs.comp_continuousOn hf)).bddAbove
+  have hGSet := (hE.image_of_continuousOn (continuous_abs.comp_continuousOn hg)).bddAbove
+  have hF (x : ℝ) (hx : x ∈ E) : |f x| ≤ F₀ := le_csSup hFSet (mem_image_of_mem _ hx)
+  have hG (x : ℝ) (hx : x ∈ E) : |g x| ≤ G₀ := le_csSup hGSet (mem_image_of_mem _ hx)
+  have hF₀ := (abs_nonneg (f a)).trans (hF a ha.1)
+  have hG₀ := (abs_nonneg (g a)).trans (hG a ha.1)
+  obtain ⟨B, hUniform⟩ := uniform_whitney_modulus_bound f g hF₀ hF hG hω
+  have hW : W₀ ≠ ∞ := ne_top_of_le_ne_top ENNReal.ofReal_ne_top (iSup_le fun d => hUniform d)
+  have hωW (d : ℝ) (hd : 0 < d) : whitneyRemainderModulus E f g d ≤ W₀ :=
+    le_iSup (fun r : Ioi (0 : ℝ) => whitneyRemainderModulus E f g r) ⟨d, hd⟩
+  have hωSlope (d : ℝ) : whitneySlopeModulus E g d ≤ ENNReal.ofReal (2 * G₀) := by
+    refine sSup_le ?_
+    rintro _ ⟨x, hx, y, hy, _, rfl⟩
+    apply ENNReal.ofReal_le_ofReal
+    calc
+      |g y - g x| ≤ |g y| + |g x| := by simpa only [sub_eq_add_neg, abs_neg] using abs_add_le (g y) (-g x)
+      _ ≤ 2 * G₀ := by linarith [hG x hx, hG y hy]
+  let K := 3 * G₀ + (3 / 2) * W₀.toReal
+  have hK : 0 ≤ K := by dsimp [K]; positivity
+  have hSpec := compactWhitneyJet_spec hE ha hb f g hf hg hω
+  have hDeriv (x : ℝ) (hx : x ∈ Icc a b) : |deriv H x| ≤ K := by
+    have h := (hSpec.2.2.2 x).deriv
+    rw [h]
+    change |(compactWhitneyJet hE ha hb f g x).2| ≤ K
+    by_cases hxE : x ∈ E
+    · rw [compactWhitneyJet_mem hE ha hb f g hxE]
+      exact (hG x hxE).trans (by dsimp [K]; linarith [ENNReal.toReal_nonneg (a := W₀)])
+    have hxL : ¬ x < a := not_lt_of_ge hx.1
+    have hxR : ¬ b < x := not_lt_of_ge hx.2
+    let q := gapAt hE ha hb hxE hxL hxR
+    have hq : x ∈ Ioo q.left q.right := mem_gapAt hE ha hb hxE hxL hxR
+    have hlen := sub_pos.mpr q.left_lt_right
+    have hFinit : whitneyRemainderModulus E f g (q.right - q.left) ≠ ∞ :=
+      ne_top_of_le_ne_top hW (hωW _ hlen)
+    have hSlopeFin : whitneySlopeModulus E g (q.right - q.left) ≠ ∞ :=
+      ne_top_of_le_ne_top ENNReal.ofReal_ne_top (hωSlope _)
+    have hLocal := hermiteGap_deriv_bound_moduli_real q.left_lt_right q.left_mem q.right_mem
+      (Ioo_subset_Icc_self hq) hFinit hSlopeFin
+    rw [compactWhitneyJet_inside_gap hE ha hb f g q hq]
+    let D := (localHermiteJet f g q x).2
+    change |D| ≤ K
+    have hD' : deriv (hermiteGap q.left q.right (f q.left) (f q.right) (g q.left) (g q.right)) x = D :=
+      (hasDerivAt_hermiteGap q.left_lt_right).deriv
+    rw [hD'] at hLocal
+    have hR : (whitneyRemainderModulus E f g (q.right - q.left)).toReal ≤ W₀.toReal :=
+      ENNReal.toReal_mono hW (hωW _ hlen)
+    have hS : (whitneySlopeModulus E g (q.right - q.left)).toReal ≤ 2 * G₀ :=
+      (ENNReal.toReal_mono ENNReal.ofReal_ne_top (hωSlope _)).trans_eq
+        (ENNReal.toReal_ofReal (by positivity))
+    calc
+      |D| = |(D - g q.left) + g q.left| := by rw [sub_add_cancel]
+      _ ≤ |D - g q.left| + |g q.left| := abs_add_le _ _
+      _ ≤ K := by dsimp [K]; linarith [hG q.left q.left_mem]
+  refine ⟨hW, csSup_le ((nonempty_Icc.mpr hab).image _) ?_, csSup_le ((nonempty_Icc.mpr hab).image _) ?_⟩
+  · rintro _ ⟨x, hx, rfl⟩
+    exact hDeriv x hx
+  · rintro _ ⟨x, hx, rfl⟩
+    have hMV := (convex_Icc a b).norm_image_sub_le_of_norm_deriv_le
+      (f := H) (fun t _ => (hSpec.2.2.2 t).differentiableAt)
+      (fun t ht => by simpa only [Real.norm_eq_abs] using hDeriv t ht) hA hx
+    have hAt : H a = f a := hSpec.2.1 ha.1
+    rw [Real.norm_eq_abs, Real.norm_eq_abs, abs_of_nonneg (sub_nonneg.mpr hx.1), hAt] at hMV
+    change |H x| ≤ F₀ + (b - a) * K
+    calc
+      _ = |(H x - f a) + f a| := by rw [sub_add_cancel]
+      _ ≤ |H x - f a| + |f a| := abs_add_le _ _
+      _ ≤ K * (x - a) + F₀ := add_le_add hMV (hF a ha.1)
+      _ ≤ K * (b - a) + F₀ := add_le_add (mul_le_mul_of_nonneg_left (sub_le_sub_right hx.2 a) hK) le_rfl
+      _ = _ := by ring
+
 end MathLibrary.Analysis.Whitney
