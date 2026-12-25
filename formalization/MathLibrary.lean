@@ -19,8 +19,12 @@ import MathLibrary.Analysis.SeriesIntegralExamples
 import MathLibrary.Analysis.Taylor
 import MathLibrary.Analysis.TaylorCubic
 import MathLibrary.Analysis.UniformConvergenceExamples
+import MathLibrary.Geometry.BoxMixedVolume
 import MathLibrary.Geometry.ConicNucleus
 import MathLibrary.Geometry.DicksonPlane
+import MathLibrary.Geometry.DiscreteGaussBonnet
+import MathLibrary.Geometry.WallSpectrum
+import MathLibrary.HomologicalAlgebra.CyclicModules
 import MathLibrary.HomologicalAlgebra.FlatModules
 import MathLibrary.HomologicalAlgebra.IntegerResolutions
 import MathLibrary.InformationTheory.FiniteEntropy
@@ -40,6 +44,7 @@ import MathLibrary.LinearAlgebra.NilpotentJordanChains
 import MathLibrary.LinearAlgebra.Orthogonality
 import MathLibrary.LinearAlgebra.QuadraticForms
 import MathLibrary.LinearAlgebra.SchurExamples
+import MathLibrary.LinearAlgebra.SchurForms
 import MathLibrary.LinearAlgebra.SingularValueExamples
 import MathLibrary.LinearAlgebra.SingularValueTruncationExamples
 import MathLibrary.LinearAlgebra.SingularValues
@@ -52,6 +57,8 @@ import MathLibrary.Probability.FiniteConditioning
 import MathLibrary.Probability.FiniteMoments
 import MathLibrary.StochasticProcesses.Absorption
 import MathLibrary.StochasticProcesses.FiniteChains
+import MathLibrary.Topology.AlexanderPresentation
+import MathLibrary.Topology.FoxDerivative
 
 /-! # Math Library
 
