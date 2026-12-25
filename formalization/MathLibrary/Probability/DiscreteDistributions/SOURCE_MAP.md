@@ -4,22 +4,23 @@
 
 | 原对象 | 完整复用 Mathlib | 完整匹配且用到新证明 | 部分匹配 | 待匹配 |
 | --- | ---: | ---: | ---: | ---: |
-| 第 3 章 16 个登记对象 | 4 | 4 | 4 | 4 |
+| 第 3 章 16 个登记对象 | 4 | 7 | 2 | 3 |
 
-练习 3.5 的题解完整匹配，其余四道习题的具体模型或求和待形式化。例题 3.1、3.2 和练习 3.1–3.4 的分数、有限计数和截尾期望另以精确算术复算。索引中还逐项标明扩展期望及附带反例的待核部分。 [逐对象索引](SOURCE_INDEX.jsonl)
+两道例题和练习 3.4、3.5 的题解完整匹配。练习 3.1 的级数、练习 3.2 的条件计数和练习 3.3 的放回对照另以精确算术复算，具体模型仍待形式化。索引逐项标明扩展期望及附带反例的待核部分。 [逐对象索引](SOURCE_INDEX.jsonl)
 
-## 两个 Lean 模块
+## Lean 模块
 
 - 成功位置子集与独立 Bool 试验记录逐一对应。产品测度按成功数推送到 Mathlib 的二项 PMF，任意独立试验族由其坐标边缘得到同一结果。均值使用单次 Bernoulli 的期望，方差复用产品测度上的方差和公式。专门核对 `n=0`、`p=0` 和 `p=1` 的点质量。 [BernoulliBinomial.lean](BernoulliBinomial.lean)
 - 几何模型把 Mathlib 的失败次数 `n` 平移为教材的总试验次数 `n+1`。首次成功的质量来自有限前缀独立性，归一化给出几乎必然成功。严格尾和用非负积分表示，几何均值有限。无记忆性在正质量条件事件上给出条件剩余量的推送律。反过来，零概率尾部也满足递推，正整数概率律的单位总质量排除退化的 `q=1`。 [GeometricWaiting.lean](GeometricWaiting.lean)
+- 五次试验例题给出点概率 `80/243`、均值 `5/3` 和方差 `10/9`。四次全败例题由条件剩余律得到两次内成功概率 `5/9`，从最初计数的条件均值为 `7`。截尾试验在长度 `N` 的独立记录上区分作满和全败，保留正质量条件，并验证 `p=0`、`p=1` 和 `N=1`。 [ChapterThreeExamples.lean](ChapterThreeExamples.lean)
 
 ## 验证
 
-使用 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。两个模块分别在临时目录内编译，逐一重放 52 个相关声明的 `#check` 和 `#print axioms`。公理清单限于 `propext`、`Classical.choice` 和 `Quot.sound`。同册前两章的证据见 [第 1–2 章来源映射](../SOURCE_MAP.md)。
+使用 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。三个模块在临时目录内编译，逐一重放 58 个相关声明的 `#check` 和 `#print axioms`。公理清单限于 `propext`、`Classical.choice` 和 `Quot.sound`。同册前两章的证据见 [第 1–2 章来源映射](../SOURCE_MAP.md)。
 
 在 `formalization` 目录运行以下目标可复核本批。 [工程验证说明](../../../README.md)
 
 ```sh
-lake build MathLibrary.Probability.DiscreteDistributions.BernoulliBinomial MathLibrary.Probability.DiscreteDistributions.GeometricWaiting
+lake build MathLibrary.Probability.DiscreteDistributions.ChapterThreeExamples
 python3 verify_sources.py --index MathLibrary/Probability/DiscreteDistributions/SOURCE_INDEX.jsonl
 ```
