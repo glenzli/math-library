@@ -187,3 +187,19 @@ $$
 本批登记 §39.3 的第 71–103 行。原书第 105 行所用的几何 $S$-等价定理及覆盖空间的配对比较仍待对应。
 
 复制原 30 条索引字节，新增一条正文构造。隔离构建 12 个模块，重放 31 条来源、13 组题解配对和 334 个声明；718 个本地内核声明的传递公理均通过检查。
+
+
+## 第十三批 定向反转和镜像的配对共轭
+
+用题设的两个整数矩阵 $V^{\mathsf T}$ 和 $-V^{\mathsf T}$ 作为输入。定向反转给 $M_{\mathrm{rev}}=M^{\mathsf T}=-t\overline M$，镜像给 $M_{\mathrm{mir}}=-M^{\mathsf T}=t\overline M$。两个 Laurent 单位 $-t,t$ 都能在关系映射的参数上消去，故列系数共轭分别下降为实际列关系商的半线性等价，逆映射仍逐列取共轭。[SeifertPairingConjugation.lean](SeifertPairingConjugation.lean)
+
+在分式域，$B_{\mathrm{rev}}=B^{\mathsf T}=\overline B$，$B_{\mathrm{mir}}=-B^{\mathsf T}=-\overline B$。代表上的转置读数给出交换两个原变量的值，再用实际值商的 Hermitian 公式，得到
+$$
+\mathcal B_{\mathrm{rev}}([\overline x],[\overline y])=\overline{\mathcal B([x],[y])},\qquad
+\mathcal B_{\mathrm{mir}}([\overline x],[\overline y])=-\overline{\mathcal B([x],[y])}.
+$$
+镜像的行列式总与原行列式相差一个 Laurent 单位。交叉型行列式为一时，交叉型的斜对称性给出 $(-1)^n=1$，两 Laurent 行列式由此精确相等。
+
+核对 §39.4 第 128–135 行的代数内容及练习 39.4 和原题解。隔离算例沿用三叶矩阵的两个标准列，在同一个分式值商中，反转和镜像分别得到 $[t(t-1)/D]$ 和 $[-t(t-1)/D]$。该段所引用的第 9 章几何矩阵识别仍待独立对应。
+
+保留原 31 条索引字节，新增一条正文和一组题解配对。隔离构建 13 个模块，重放 33 条来源、14 组题解配对和 355 个声明，逐项核验 780 个本地内核声明的传递公理。
