@@ -5,10 +5,10 @@
 | 章节 | 完整复用 Mathlib | 完整匹配且用到新证明 | 部分匹配 | 待匹配 |
 | --- | ---: | ---: | ---: | ---: |
 | 1 有限概率空间与条件概率 | 3 | 12 | 0 | 0 |
-| 2 随机变量、期望与方差 | 7 | 6 | 3 | 2 |
-| 合计 | 10 | 18 | 3 | 2 |
+| 2 随机变量、期望与方差 | 7 | 11 | 0 | 0 |
+| 合计 | 10 | 23 | 0 | 0 |
 
-第一章 15 个登记对象及其五份配对题解已完整匹配。第二章五道练习及五份配对题解也已完整匹配。正文的主命题与同一登记对象内的反例一起计入状态。命题 2.4、2.5 和 2.6 的主结论已对应，附带的反例或边界变体仍待核验。 [题解](../../../books/probability-and-statistics/SOLUTIONS.md)
+第一章 15 个登记对象、第二章 18 个登记对象及两章各五份配对题解均已完整匹配。正文中的附带反例与边界断言计入所属对象。 [题解](../../../books/probability-and-statistics/SOLUTIONS.md)
 
 ## Lean 模块
 
@@ -23,12 +23,14 @@
 - 练习 2.1 的五点概率空间把两个零读数的质量相加，同时保留零概率的读数 5。核对值域、分布、期望 `3/8`、二阶矩 `9/8` 和方差 `63/64`。取到 5 的指标在样本点上有两个不同值，几乎处处为零，均值和方差也为零。 [DiscreteReadout.lean](DiscreteReadout.lean)
 - 练习 2.2 的无放回抽样均匀取二十个不同球的有序对。两次红色指标的协方差为 `−3/50`，总次数方差为 `9/25`。放回抽样使用可含相同球的二十五个有序对的产品律，两指标独立，总次数方差为 `12/25`。 [TwoDrawMoments.lean](TwoDrawMoments.lean)
 - 练习 2.4 的重复抛投使用实际 Bernoulli 乘积律，复用计数的 Binomial 推送与两矩，保留 `p=0`、`p=1` 的退化读数。把频率偏差阈值换算成次数阈值后应用 Chebyshev 不等式。对全部 `p`，偏差至少 `1/10` 的 Chebyshev 上界不超过 `1/20` 的最小样本量是 `500`。 [BernoulliTailBounds.lean](BernoulliTailBounds.lean)
+- 命题 2.4 的三点反例中第二读数是第一读数的平方，协方差为零。两个零读数的联合质量为 `1/3`，两个边缘质量的乘积为 `1/9`。例题 2.1 和 2.2 使用真实的四条公平抛投记录，核对独立、复制、固定分的方差 `1/2`、`1`、`0`。在偏离均值至少一分的事件上，Chebyshev 界恰好取到 `1/2`；偏离严格超过一分的事件为空。 [ReadoutMomentExamples.lean](ReadoutMomentExamples.lean)
+- 命题 2.5 和 2.6 的非严格主界沿用 Mathlib。附带声明验证 Markov 的负值反例、两界的严格尾和概率上限、Chebyshev 的开区间下界，以及零阈值与零方差的区别。只有方差和系数严格正时才能把阈值写为标准差的倍数。 [TailInequalityBoundaries.lean](TailInequalityBoundaries.lean)
 
-第二章正文的两道例题和命题 2.4 至 2.6 中的补充断言仍列为待匹配或部分匹配。 [第 1 章](../../../books/probability-and-statistics/01_finite_probability_and_conditioning.md) · [第 2 章](../../../books/probability-and-statistics/02_random_variables_and_moments.md)
+[第 1 章](../../../books/probability-and-statistics/01_finite_probability_and_conditioning.md) · [第 2 章](../../../books/probability-and-statistics/02_random_variables_and_moments.md)
 
 ## 验证
 
-工程使用 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。本批三个新模块用固定环境在临时目录编译，来源重放逐一核验本索引中 220 个不同声明的 `#check` 和 `#print axioms`。声明所用公理均在 `propext`、`Classical.choice` 和 `Quot.sound` 内。题解所处的 `SOLUTIONS.md` 自教材登记后有更新，来源与题解哈希据固定修订的实际字节和原有标识核验。
+工程使用 Lean `4.29.1` 和 Mathlib `5e932f97dd25535344f80f9dd8da3aab83df0fe6`。本批两个新模块用固定环境在临时目录编译，来源重放逐一核验本索引中 246 个不同声明的 `#check` 和 `#print axioms`。声明所用公理均在 `propext`、`Classical.choice` 和 `Quot.sound` 内。题解所处的 `SOLUTIONS.md` 自教材登记后有更新，来源与题解哈希据固定修订的实际字节和原有标识核验。
 
 在 `formalization` 目录运行以下目标可复核本批。 [工程验证说明](../../README.md)
 
@@ -44,6 +46,8 @@ lake build \
   MathLibrary.Probability.ScratchBayes \
   MathLibrary.Probability.DiscreteReadout \
   MathLibrary.Probability.TwoDrawMoments \
-  MathLibrary.Probability.BernoulliTailBounds
+  MathLibrary.Probability.BernoulliTailBounds \
+  MathLibrary.Probability.ReadoutMomentExamples \
+  MathLibrary.Probability.TailInequalityBoundaries
 python3 verify_sources.py --index MathLibrary/Probability/SOURCE_INDEX.jsonl
 ```
