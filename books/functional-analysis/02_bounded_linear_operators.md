@@ -167,6 +167,34 @@ f_n(t)=\frac{t^n}{n},\qquad (Df_n)(t)=t^{n-1}.
 $$
 两者的最大模都在 $t=1$ 处取得，所以 $\|f_n\|_\infty=1/n$，而 $\|Df_n\|_\infty=1$。若定义 2.1 的常数 $C$ 存在，就有 $1\le C/n$ 对每个 $n\ge 2$ 成立；取 $n>C$ 即得矛盾。由命题 2.2，$D$ 在零点也不连续：这些函数的高度趋于零，右端点的斜率却一直是 $1$。问题不是某个输出没有有限的最大模，而是输入的最大模不能统一控制输出的最大模。
 
+## 5　算子序列的极限
+
+设一列算子把单位球上的输入送到越来越接近的位置。构造极限时，可以先固定一个输入，在陪域中求出相应输出的极限，再用算子的共同估计把逐点得到的极限提升为算子范数下的极限。
+
+**定理 2.11（有界算子空间的完备性）。** 设 $X,Y$ 是同一数域 $\mathbb F$ 上的赋范空间，且 $Y$ 是 Banach 空间，则 $\mathcal B(X,Y)$ 在算子范数下是 Banach 空间。
+
+**证明。** 由命题 2.5，$\mathcal B(X,Y)$ 已经是赋范空间。取其中任意 Cauchy 序列 $(T_n)_{n\ge 1}$。由命题 2.4，对每个 $x\in X$ 都有
+$$
+\|T_nx-T_mx\|_Y\le \|T_n-T_m\|\,\|x\|_X.
+$$
+所以 $(T_nx)_{n\ge 1}$ 是 $Y$ 中的 Cauchy 序列。由 $Y$ 的完备性，可以定义 $T:X\to Y$、$Tx=\lim_{n\to\infty}T_nx$。对任意 $\alpha,\beta\in\mathbb F$ 和 $x,y\in X$，由加法和数乘的连续性，对 $T_n(\alpha x+\beta y)=\alpha T_nx+\beta T_ny$ 取极限，得到 $T(\alpha x+\beta y)=\alpha Tx+\beta Ty$。
+
+范数 Cauchy 序列有界，故 $M=\sup_n\|T_n\|<\infty$。令 $n\to\infty$，将估计 $\|T_nx\|_Y\le M\|x\|_X$ 传给极限，得到 $\|Tx\|_Y\le M\|x\|_X$，所以 $T\in\mathcal B(X,Y)$。
+
+给定 $\varepsilon>0$，选择 $N$ 使得对所有 $n,m\ge N$ 都有 $\|T_n-T_m\|\le\varepsilon$。固定 $n\ge N$，对每个 $x\in X$ 令 $m\to\infty$，得到
+$$
+\|T_nx-Tx\|_Y\le\varepsilon\|x\|_X.
+$$
+这里 $N$ 对所有输入都有效。由命题 2.4，$\|T_n-T\|\le\varepsilon$。故 $T_n$ 在算子范数下收敛于 $T$，完备性得证。
+
+证明只在 $Y$ 中求向量序列的极限，因此定义域 $X$ 可以是任意赋范空间。特别地，当 $X$ 是 Banach 空间时，$\mathcal B(X)=\mathcal B(X,X)$ 完备。结合命题 2.6，便可在[第十五章](15_resolvent_and_spectral_radius.md)对算子几何级数取范数极限，并将极限传给复合运算。
+
+**反例 2.12（陪域缺少极限）。** 取 $X=\mathbb F$，$Y=c_{00}(\mathbb F)$ 为有限支撑的标量序列空间，赋范数 $\|y\|_Y=\sup_{j\ge 1}|y_j|$。令
+$$
+y^{(n)}=(1,1/2,\ldots,1/n,0,0,\ldots),\qquad T_n(t)=t\,y^{(n)}\quad(t\in X).
+$$
+每个 $T_n:X\to Y$ 都是有界线性算子。对 $m>n$，在闭单位球上乘以模不超过 $1$ 的标量，并在 $t=1$ 处取等，得到 $\|T_m-T_n\|=\|y^{(m)}-y^{(n)}\|_Y=1/(n+1)$。所以 $(T_n)$ 在算子范数下是 Cauchy 序列。若它收敛于某个 $T\in\mathcal B(X,Y)$，则 $y^{(n)}=T_n(1)$ 会在 $Y$ 的范数下收敛于 $T(1)$。对每个固定坐标 $j$，坐标差的模不超过范数差，故 $T(1)_j=1/j$。这样的序列有无限支撑，与 $T(1)\in Y$ 矛盾。这也说明 $Y$ 本身不完备，即使 $X=\mathbb F$ 完备也不能补上这些输出极限。
+
 ## 习题
 
 [查看本章题解](SOLUTIONS.md#第二章)
