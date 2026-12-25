@@ -1,6 +1,6 @@
 # 最优停止
 
-先处理一个可完全计算的例子，再建立最优停止的定义、直观和核心工具。
+从有限轮次的停止决策起步，用条件价值和鞅找出最优规则，再进入连续观测、多个选择名额、后验更新和带成本的检查。
 
 当前版本为扩写中的阶段稿。
 
@@ -30,12 +30,13 @@
 22. [读数越高越容易回落，值得等到哪一条线](22_ou_stopping_threshold_and_discount_comparison.md)
 23. [候选项随机到来时，接受门槛怎样随剩余时间变化](23_poisson_arrival_reservation_value_equation.md)
 24. [等待很久以后，离最高分还会差多少](24_poisson_selection_upper_endpoint_gap_asymptotics.md)
+25. [网格越加越细，连续时间究竟该何时停](25_continuous_snell_envelope_and_first_contact.md)
 
 [习题解答](SOLUTIONS.md)
 
 ## 继续阅读
 
-与 Math Library 的对应基础数学卷并读；先修结论在正文中明确指出。
+第一至三章使用条件期望和离散鞅，可以并读[《概率论与数理统计》的条件期望](https://github.com/glenzli/math-library/blob/main/books/probability-and-statistics/51_conditional_expectation_and_observed_information.md)与[《鞅论》的离散 Snell 包络](https://github.com/glenzli/math-library/blob/main/books/martingale-theory/35_snell_envelope_and_finite_optimal_stopping.md)。从第五章进入连续时间时，可查[《鞅论》的有界停时取样](https://github.com/glenzli/math-library/blob/main/books/martingale-theory/44_continuous_time_optional_sampling.md)。第二十一、二十二章的扩散模型可并读[《随机微积分》的 Itô 公式](https://github.com/glenzli/math-library/blob/main/books/stochastic-calculus/07_ito_formula_for_continuous_ito_processes.md)。需要选择持续改变过程演化的动作时，见[《随机控制》](https://github.com/glenzli/math-library/blob/main/books/stochastic-control/README.md)。
 
 第五章由网格推出有界可选停止和停止值的量化近似；第六章计算布朗首达的折扣变换，并用上鞅验证一类连续时间的最优阈值。第七章构造有界布朗观测的凹包络和接触停时；第八章吸收线性时间成本，推出双侧阈值及外边界截断。
 
@@ -50,3 +51,5 @@
 第二十一章用两条有界折扣调和鞅构造变换弦与全体停时上界，证明正则有界扩散的贴合条件。第二十二章从均值回归模型的积分求首达折扣，验算全局阈值、严格折扣比较和小折扣极限。
 
 第二十三章从标记 Poisson 候选推导有限截止的剩余时间价值和接受门槛；第二十四章用上端点尾比较在线选择与事后最大值的长时缺口、常数和原子情形。
+
+连续观察的核心路线可按第五章、第二十五章、第六至八章阅读。第五章控制网格对初始停止值的误差，第二十五章把误差推广到整条条件价值曲线，构造连续 Snell 包络并证明最早接触最优。随后可用首达与阈值的例子练习直接找出可行停时和同值上界。
